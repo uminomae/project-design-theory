@@ -39,3 +39,15 @@
 ## 2010 年代の使い方
 
 Hacker News の検索で 2025-09-30 より前は 0 件、Web の検索でも 2025 年より前の使い方は出なかった。SNS・書籍・論文の全文検索まではしていないので、無いとは言い切れない。
+
+## 追加（2026-11-29・pjdhiro が渡した Osmani の X の記事から芋づるで）
+
+| 文献 | 写し | 状態 | 使った所 |
+|---|---|---|---|
+| Osmani 2026-11-03「Critical thinking when agents do the work」（X の記事） | X の本文（ブラウザで開いた） | 本文照合済 | 任せ方の帯（offloading・deferral・surrender）・理解負債はこうして積もる・要るときに理解を作り直す・語は Jeremy Twei が作ったという帰属 |
+| Jeremy（@jeremytwei）2026-01-26 世界時の X の投稿 | X の本文（ブラウザで開いた） | 本文照合済 | Karpathy への問いかけで語を使う。Gorman 2025-09-30 より四か月ほど遅い。定義の文は無い |
+| Osmani 2026-01-28「The 80% Problem in Agentic Coding」 | 著者の Substack | 本文照合済 | Twei に帰した最初の文。Osmani のブログ（2026-03-14）と O'Reilly 版（2026-04-13）は作った人を書いていない |
+| Shaw & Nave 2026「Thinking—Fast, Slow, and Artificial…the Rise of Cognitive Surrender」PsyArXiv DOI 10.31234/osf.io/yk25n_v1 | 著者が置いた OSF の PDF（v20260111） | 本文照合済（査読前。SSRN 版 10.2139/ssrn.6097646 は開けず、同じ版か未確認） | 定義・オフロードとの違い・三つの実験（N = 1,372）・誤りに従った 73.2% |
+| Huang ほか 2025-12-02「How AI is transforming work at Anthropic」 | Anthropic の公式の頁 | 本文照合済 | 監督の逆説 |
+| Clark の delegating と cooperating の区別 | TIME 2026-05-04 の記者の地の文（Pillay「Are We Losing Our Minds to AI?」） | 二次資料のみ | 使わない。Clark 2025 *Nature Communications* 16, 4627（DOI 10.1038/s41467-025-59906-9、Europe PMC で本文照合済）には、この対も「mutual amplification」の語も無い |
+
