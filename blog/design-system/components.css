@@ -131,6 +131,17 @@
 .bl-input { flex: 1 1 14rem; min-width: 0; }
 .bl-input:focus, .bl-select:focus { border-color: var(--bl-accent); outline: none; }
 .bl-filter__status { color: var(--bl-ink-sub); }
+/* 「Claude に聞く」：欄の横の、claude.ai のチャットへのリンク */
+.bl-ask {
+  color: var(--bl-ink);
+  background: var(--bl-surface);
+  border: 1px solid var(--bl-rule);
+  border-radius: var(--bl-radius);
+  padding: var(--bl-space-2) var(--bl-space-3);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.bl-ask:hover, .bl-ask:focus-visible { border-color: var(--bl-accent); color: var(--bl-accent); outline: none; }
 
 /* タグの選び札。aria-pressed="true" で選んだ状態 */
 .bl-chip {
