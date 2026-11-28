@@ -12,7 +12,7 @@
 | `theme.js` | 明るい・暗いの切り替えボタン。選んだものはその端末にだけ覚える |
 | `menu.js` | 帯の Menu。行き先はサイト（pd/）の Menu と同じものを写して持ち（サイトの Menu を変えたら、ここの `ITEMS` も直す）、開閉（外を押す・Escape で閉じる）を受け持つ |
 | `dialog.js` | 開く窓（モーダル）。URL の `#窓の id` で開いた状態で出せる |
-| `list.js` | 一覧の絞り込み（記事の状態・タグ・語・日付の並べ替え）。URL の `?stage=`・`?tag=`・`?q=`・`?sort=old` で選んだものを渡せる |
+| `list.js` | 一覧の絞り込み（記事の状態・タグ・語・日付の並べ替え）。URL の `?stage=`（`all` で全部）・`?tag=`・`?q=`・`?sort=old` で選んだものを渡せる。何も絞り込んでいない一覧では種を隠す。欄の語から「Claude に聞く」の問いも作る |
 
 読み込む順は `tokens.css` → `base.css` → `components.css`。ページの中の `<style>` でも、色や大きさは `var(--bl-…)` で書き、値を直に書かない。
 
@@ -40,12 +40,13 @@
 | `bl-menu-toggle`・`bl-menu`（`__label`） | 帯の Menu のボタンと、帯の下に開く行き先の一覧。行き先はサイトの Menu と同じ（`menu.js`） |
 | `bl-main`（`--wide`） | 本文の柱。一覧は `--wide` |
 | `bl-page-title`・`bl-page-lede` | 一覧のページの題と添え書き |
-| `bl-filter`・`bl-input`・`bl-select`・`bl-chip` | 一覧の絞り込み。`bl-chip` は `aria-pressed="true"` で選んだ状態 |
+| `bl-filter`・`bl-input`・`bl-select`・`bl-chip` | 一覧の絞り込み。`bl-chip` は `aria-pressed="true"` で選んだ状態。タグの札は藍の丸い札、状態の札（`bl-chip--stage`）は墨の長四角で、形と色で分ける |
+| `bl-ask` | 欄の横の「Claude に聞く」。claude.ai のチャットを、問いと一覧の URL を入れて開く（`https://claude.ai/new?q=`）。読む人に claude.ai のアカウントが要る。キーも費用もこのサイトには要らない |
 | `bl-cards`・`bl-card`（`__thumb`・`__date`・`__title`・`__lede`） | 記事のカード。題のリンクがカード全体を覆い、タグはその上で押せる |
 | `bl-empty` | 当てはまるものが無いとき |
 | `bl-post`（`__head`・`__title`・`__meta`・`__actions`・`__body`） | 記事。`__actions` は日付の下のボタン（解説を開く など） |
 | `bl-tags`・`bl-tag` | タグ。リンクにすると絞り込んだ一覧へ飛ぶ |
-| `bl-status`（`data-status`） | 記事の状態の印（種・推敲中・まとめ）。記事の頭とカードに出す。推敲中は朱、まとめは藍、種は線だけ |
+| `bl-status`（`data-status`） | 記事の状態の印（種・推敲中・まとめ）。記事の頭とカードに出す。推敲中は朱、まとめは藍、種は線だけ。形は状態の札と同じ長四角（タグの丸い札と分ける） |
 | `bl-card__meta`・`bl-card__updated`・`bl-post__updated-wrap`（`bl-post__updated`） | カードの状態と日付の並び・更新日 |
 | `bl-revisions` | 本文の下の「改稿の記録」。`bl-details` と組み、日付と何を直したかを一行ずつ |
 | `bl-quote` | 引用。`<cite>` で出どころ |
