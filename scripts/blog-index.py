@@ -6,10 +6,10 @@
 
 記事の正本は、記事の頭の meta だけ：
   og:title（題）・description（概要）・og:image（サムネイル。assets/thumbs/ の 1200×630 の .png・.jpg）
-  article:published_time（日付 YYYY-MM-DD）・article:tag（タグ。一つにつき一行）
+  article:published_time（記事を作った日時 YYYY-MM-DDTHH:MM+09:00。時刻の無い YYYY-MM-DD も読む）・article:tag（タグ。一つにつき一行）
   bl:status（状態。種・推敲中・まとめ のどれか。日記など状態を持たない記事は書かない）
   article:modified_time（更新日 YYYY-MM-DD。直したときだけ）
-カードは日付の新しい順（同じ日はファイル名の逆順）に、index.html の
+カードは作った日時の新しい順（同じ日時はファイル名の逆順）に、index.html の
 <!-- BLOG-CARDS:START --> と <!-- BLOG-CARDS:END --> のあいだへ置く。
 一覧のページ（index.html）の頭の og（ブログ全体の一枚）も見る。
 あわせて、記事の中で同じ値を二度書いている所（<title>・h1・og:description・本文の日付とタグ）が meta と合うかを見る。
@@ -28,6 +28,7 @@ INDEX = BLOG / "index.html"
 START = "<!-- BLOG-CARDS:START -->"
 END = "<!-- BLOG-CARDS:END -->"
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+PUBLISHED = re.compile(r"^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}[+-]\d{2}:\d{2})?$")
 STAGES = ("種", "推敲中", "まとめ")
 
 
@@ -128,7 +129,8 @@ def read_post(path, problems):
     name = path.relative_to(REPO)
     title = p.meta.get("og:title", "")
     desc = p.meta.get("description", "")
-    date = p.meta.get("article:published_time", "")
+    published = p.meta.get("article:published_time", "")
+    date = published[:10]
     image = p.meta.get("og:image", "")
     stage = p.meta.get("bl:status", "")
     updated = p.meta.get("article:modified_time", "")
@@ -143,8 +145,8 @@ def read_post(path, problems):
         bad("og:title が無い")
     if not desc:
         bad("description が無い")
-    if not DATE.match(date):
-        bad(f"article:published_time が YYYY-MM-DD でない（{date!r}）")
+    if not PUBLISHED.match(published):
+        bad(f"article:published_time が YYYY-MM-DDTHH:MM+09:00（か YYYY-MM-DD）でない（{published!r}）")
     if not p.tags or any(not t or re.search(r"\s", t) for t in p.tags):
         bad(f"article:tag が無いか、空白を含む（{p.tags}）")
     for msg in check_image(image):
@@ -165,11 +167,11 @@ def read_post(path, problems):
     if p.h1.strip() != title:
         bad(f"h1 が og:title と違う（{p.h1.strip()!r}）")
     if p.body_time != date:
-        bad(f"本文の日付（{p.body_time}）が article:published_time と違う")
+        bad(f"本文の日付（{p.body_time}）が article:published_time の日付（{date}）と違う")
     if p.body_tags != p.tags:
         bad(f"本文のタグ {p.body_tags} が article:tag {p.tags} と違う")
 
-    return {"file": path.name, "title": title, "desc": desc, "date": date, "tags": p.tags, "thumb": thumb, "stage": stage, "updated": updated}
+    return {"file": path.name, "title": title, "desc": desc, "date": date, "published": published, "tags": p.tags, "thumb": thumb, "stage": stage, "updated": updated}
 
 
 def card(post):
@@ -179,7 +181,7 @@ def card(post):
     )
     stage = f'<span class="bl-status" data-status="{e(post["stage"])}">{e(post["stage"])}</span>\n            ' if post["stage"] else ""
     updated = f'\n            <span class="bl-card__updated">更新 <time datetime="{e(post["updated"])}">{e(post["updated"])}</time></span>' if post["updated"] else ""
-    return f"""    <li data-date="{e(post['date'])}" data-stage="{e(post['stage'])}" data-tags="{e(' '.join(post['tags']))}" data-text="{e(post['title'] + ' ' + post['desc'])}">
+    return f"""    <li data-date="{e(post['published'])}" data-stage="{e(post['stage'])}" data-tags="{e(' '.join(post['tags']))}" data-text="{e(post['title'] + ' ' + post['desc'])}">
       <article class="bl-card">
         <img class="bl-card__thumb" src="assets/thumbs/{e(post['thumb'])}" alt="" width="1200" height="630" loading="lazy">
         <div class="bl-card__body">
@@ -201,7 +203,7 @@ def main():
     check = "--check" in sys.argv[1:]
     problems = []
     posts = [read_post(p, problems) for p in sorted(POSTS.glob("*.html"))]
-    posts.sort(key=lambda x: (x["date"], x["file"]), reverse=True)
+    posts.sort(key=lambda x: (x["published"], x["file"]), reverse=True)
 
     index = INDEX.read_text(encoding="utf-8")
     if index.count(START) != 1 or index.count(END) != 1:

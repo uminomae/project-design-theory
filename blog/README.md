@@ -26,7 +26,7 @@ pd/ のサイトの見た目（`pd/design-system/`・`pd/src/`）は読み込ま
    - `og:title`：題（`<title>` と h1 も同じ題に）
    - `description`：概要（`og:description` も同じ文に）。カードに出る
    - `og:image`：サムネイル（`…/blog/assets/thumbs/<ファイル名>`）
-   - `article:published_time`：`YYYY-MM-DD`。並べ替えはこれで行う
+   - `article:published_time`：記事を作った日時 `YYYY-MM-DDTHH:MM+09:00`（記事のファイルを作った時刻）。一覧の並べ替えはこれで行うので、同じ日に何本あっても作った順に並ぶ。本文の日付（`<time>`）とカードに出すのは日付だけ（2026-11-29・同じ日の記事がファイル名の順に並び、新しい順にならなかった）
    - `article:tag`：タグ一つにつき一行。`#` は付けない。空白を入れない。本文の頭のタグ（`bl-tags`）も同じ並びで書く
    - `bl:status`：状態（種・推敲中・まとめ）。本文の頭の印（`bl-status`）も同じ語で書く。日記など状態を持たない記事は、どちらも書かない。下の「記事の状態と改稿」
    - `article:modified_time`：直したときだけ、更新日を書く。本文の頭の更新日（`bl-post__updated`）も同じ日付に

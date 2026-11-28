@@ -1,5 +1,5 @@
 // 一覧のページの絞り込み。カードは HTML に書いてあり、これは並べ替えと出し入れだけをする。
-//   カード：<li data-date="YYYY-MM-DD" data-stage="種|推敲中|まとめ|（空）" data-tags="タグ1 タグ2" data-text="題 概要">
+//   カード：<li data-date="YYYY-MM-DDTHH:MM+09:00（作った日時。時刻の無い YYYY-MM-DD もある）" data-stage="種|推敲中|まとめ|（空）" data-tags="タグ1 タグ2" data-text="題 概要">
 //   URL：?stage=状態&tag=タグ&q=語&sort=new|old（選んだ状態をリンクで渡せる）
 // script が動かなくても、カードは新しい順で全部見える。
 (function () {
