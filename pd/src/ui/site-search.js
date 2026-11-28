@@ -5,6 +5,8 @@
 const SITE_URL = 'https://uminomae.github.io/project-design-theory/';
 const LLMS_URL = SITE_URL + 'llms.txt';
 const BLOG_URL = SITE_URL + 'blog/';
+// 問いは改行と続く空白を一つの空白にし、400 字で切る（長い指示を紛れ込ませにくくする）
+const QUESTION_MAX = 400;
 
 function buildPrompt(question, lang) {
     if (lang === 'en') {
@@ -26,7 +28,8 @@ export function bindSiteSearch(root = document) {
     form.addEventListener('submit', (event) => {
         event.preventDefault();
         const lang = document.documentElement.lang === 'en' ? 'en' : 'ja';
-        const prompt = buildPrompt((input?.value || '').trim(), lang);
+        const question = (input?.value || '').replace(/\s+/g, ' ').trim().slice(0, QUESTION_MAX);
+        const prompt = buildPrompt(question, lang);
         window.open('https://claude.ai/new?q=' + encodeURIComponent(prompt), '_blank', 'noopener');
     });
 }

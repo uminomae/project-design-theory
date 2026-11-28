@@ -31,7 +31,7 @@
     var state = {
       stage: params.get("stage") || "",
       tag: params.get("tag") || "",
-      q: params.get("q") || "",
+      q: (params.get("q") || "").slice(0, 400),
       sort: params.get("sort") === "old" ? "old" : "new"
     };
     if (state.tag && !count[state.tag]) state.tag = "";
@@ -84,9 +84,11 @@
     // 「Claude に聞く」：claude.ai のチャットを、問いと一覧の URL を入れて開く（?q= に問いを渡す）
     var ask = document.querySelector("[data-bl-ask]");
     var BLOG_URL = "https://uminomae.github.io/project-design-theory/blog/";
+    // 問いは改行と続く空白を一つの空白にし、400 字で切る（?q= のリンクで長い指示を紛れ込ませにくくする）
+    var ASK_MAX = 400;
     function updateAsk() {
       if (!ask) return;
-      var w = state.q.trim();
+      var w = state.q.replace(/\s+/g, " ").trim().slice(0, ASK_MAX);
       var prompt = w
         ? "このブログの記事から、「" + w + "」に関わるものを探して、記事の題と URL を挙げてください。\n" + BLOG_URL
         : "このブログの記事の一覧を読んで、どんな記事があるかを教えてください。\n" + BLOG_URL;
