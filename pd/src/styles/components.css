@@ -240,6 +240,10 @@
     outline: none;
 }
 
+.site-search__how {
+    margin-top: 0.25rem;
+}
+
 .site-search__note {
     margin: 0.5rem 0 0;
     font-size: 0.8rem;

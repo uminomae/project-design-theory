@@ -67,6 +67,11 @@ if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
     <div class="bl-filter__row" data-bl-stages aria-label="状態で絞り込む（思いつき・推敲中・まとめ）"></div>
     <div class="bl-filter__row" data-bl-chips aria-label="タグで絞り込む"></div>
     <div class="bl-filter__status" data-bl-status aria-live="polite"></div>
+    <!-- 読む人が作り手を信頼できるか分からない前提で、仕組みで保証されることと、されないことを分けて書く -->
+    <details class="bl-details">
+      <summary>「Claude に聞く」を押すと何が起きるか</summary>
+      <div class="bl-details__body"><p>このサイトの作り手を信じなくても、仕組みで決まっていること：</p><ul><li>このサイトは GitHub Pages の静的なページで、サーバーで動くプログラムを持てません。問いや答えを受け取る受け口がありません。</li><li>claude.ai は新しいタブで、このページとのつながりを切って開きます。ブラウザの決まりで、このページから claude.ai のタブの中身（Claude の答え・あなたのアカウント）は読めません。</li><li>いまの claude.ai は、問いを入力欄に入れるだけで、送るのはあなたです。送る前に全文を読み、直したり消したりできます。</li></ul><p>仕組みでは保証されないこと：</p><ul><li>問いの文面と、Claude が読みに行く記事の中身は、このサイトの作り手が書いたものです。悪意のある作り手なら、Claude への指示を紛れ込ませることができます。送る前に問いを読み、答えをうのみにしないでください。</li><li>このページの script が何をするかは、<a href="https://github.com/uminomae/project-design-theory">公開のソース</a>で確かめられます。ブログはアクセス数の計測を置いていません。</li></ul></div>
+    </details>
   </div>
 
   <!--
