@@ -443,6 +443,12 @@ PAGES = [
         "flow",
     ),
     (
+        ROOT / "knowledge/research/comprehension-debt/READER-comprehension-debt.md",
+        ROOT / "scripts/reader-comprehension-debt-template.html",
+        ROOT / "reader/comprehension-debt.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/breath-filter/READER-breath-filter.md",
         ROOT / "scripts/reader-breath-filter-template.html",
         ROOT / "reader/breath-filter.html",
