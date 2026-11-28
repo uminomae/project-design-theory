@@ -47,7 +47,7 @@ description: 公開ページ（読み物・四つの入口・wiki・cs/as/ks の
 ## 2. 載せてはいけないもの（毎回）
 
 - [ ] 作業の印・内部連絡：照合中・判断が要る・司令塔が直す の節、Issue の番号、モデルの名前、生成の記録、`access_status`、進み具合の板（f870559・cdc4a4c・stance 2-7）
-- [ ] 道具の呼び出しの文字の残り（invoke・parameter の閉じタグ。b03be3d で正本と精読ノートの終わりに残り、公開ページに出ていた。check.sh が見る）
+- [ ] 道具の呼び出しの文字の残り（invoke・parameter の閉じタグ。b03be3d で正本と精読ノートの終わりに残り、公開ページに出ていた。check.sh が見る。2026-11-29 に、新しく作った正本と調べの記録の終わりに content の閉じタグが残り、develop に入った。check.sh の検査が git に入っていないファイルを見ていなかったので、`--untracked` を足した・理解負債は、昔からあったのか）
 - [ ] 今までの repo の名前と URL（project-design・creation-space・awareness-space・kesson-space。meta・llms.txt・aria の文言・テストの例も。aed76ee・7ba5240・607202a・ae86a76）
 - [ ] 読者が開けないリンク：非公開のアーカイブの Issue、claude.ai のアーティファクト（8adbbb4・3d97f55・stance 2-7）
 - [ ] 作業の途中の Issue（番号もリンクも。工事中の印の「（#64）」「（探索：#89）」「追跡 Issue」「検証プログラム #5」）と、探索・調べの記録（`knowledge/research/` の EXPLORE・SURVEY・RR などの md）を、読者に指す文やリンク。工事中は「🚧 工事中」とだけ書く。載せない中身を記録へのリンクで代えない。引いてよい md は、ページの原稿（正本）・本人の言葉の出所（発言集）・原典の訳・誰でも回せる計算。対話録（もとの `pd/knowledge/notes/dialogue/`）は 2026-11-28 に手元へ移したので、GitHub へのリンクを張らない（軌跡の出典で 2 本を外した）。経緯そのものが中身のページ（軌跡・申し送り・cs の記録の窓）は別。もう一つの例外は、pjdhiro が読み物からの参照として名指しした調べの記録で、`docs/rules/decisions.md` に行があり、`scripts/check-public-notices.mjs` の `RECORD_ALLOW` に一本ずつ載せたものだけ。今は「呼吸は、何と何の境目として取り上げられてきたか」（`breath/SURVEY-breath-boundaries-20261127.md`）の一本で、to-james と breath-filter から指す。添え文は、読者がそこで何を得られるかを書き、作業の途中の言い方を入れない（2026-11-27・Claude がこの行を理由に、名指しの記録を読み物から指さずにいた）。名指しの無い記録には広げない（2026-11-26・付箋 i20261126111918wjk・stance 2-7「読者は管理者ではない」。機械が見る：`node scripts/check-public-notices.mjs --list` の workrefs）

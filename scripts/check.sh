@@ -86,7 +86,7 @@ run "公開するファイルの文字化け" mojibake
 # この検査自身と、検査の説明を書く docs/TESTING.md は除く。
 tool_residue() {
   local hits
-  hits=$(git grep -n -I -E '</?(antml:)?(invoke|parameter|function_calls)[ >]|</content>|<parameter name=' -- . ':!scripts/check.sh' ':!docs/TESTING.md')
+  hits=$(git grep -n -I --untracked -E '</?(antml:)?(invoke|parameter|function_calls)[ >]|</content>|<parameter name=' -- . ':!scripts/check.sh' ':!docs/TESTING.md')
   [ -z "$hits" ] || { echo "$hits" | cut -c1-200; echo "   道具の呼び出しの文字が残っている。その行を消す（正本なら、消したあと生成し直す）"; return 1; }
 }
 run "道具の呼び出しの文字の紛れ込み" tool_residue
