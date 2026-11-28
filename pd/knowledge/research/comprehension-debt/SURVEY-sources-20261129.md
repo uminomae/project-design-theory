@@ -16,7 +16,7 @@
 | Naur 1985「Programming as Theory Building」 | Cockburn 2002 の付録への再録。ウィスコンシン大学の教員の頁の PDF | 本文照合済（再録。1985 年の誌面の頁は未確認） | 再録 p.231（理論は文書を超える）・p.234（プログラムの死と蘇り） |
 | Kegan 2000「What "form" transforms?」 | Illeris 編 2009 の第 3 章の再録（少し縮めた版）。バース大学の教員の頁の写しの Wayback（2025-01-21） | 本文照合済（再録。2000 年の初出の頁は未確認） | 再録 pp.40・45・46・49・51–52 |
 | Debold「…How the Self Evolves with Robert Kegan」*What Is Enlightenment?* 第 22 号 | 発行元のサイトの頁の Wayback（2003-07-02）。一頁目だけ | 本文照合済 | 周りに形づくられる構えは現代の生活に足りない |
-| Wilber『Kosmic Karma and Creativity』抜粋 A（Part I・II・III-2・IV-1） | Shambhala が運営した著者のサイトの Wayback（2006） | 本文照合済 | 含まないと解離と抑圧・さもなければ病理・後の波が正すが代価が大きい・段階ごとに病理。瞬間の受け継ぎと文化の波の段で、個人の段階の病理の段ではない |
+| Wilber『Kosmic Karma and Creativity』抜粋 A（Part I・II・III-2・IV-1） | Shambhala が運営した著者のサイトの Wayback（2006） | 本文照合済 | 含まないと解離と抑圧・さもなければ病理・後の波が正すが代価が大きい・段階ごとに病理。Part I・II・IV は瞬間の受け継ぎと文化の波の段。III-2 は一人一人が段階を一から上ることに触れるが、段階ごとの病理の中身を論じた段ではない（2026-11-29 のレビューで直した） |
 | プラトン『パイドロス』274e・275a（Burnet の校訂） | Perseus | 本文照合済 | φάρμακον が二度出る |
 | ジョウエット訳（Gutenberg #1636）・ファウラー訳（Loeb 1925） | gutenberg.pglaf.org のミラー・Perseus | 本文照合済 | 「specific」「elixir」 |
 | Christensen「Disruptive Innovation」 | 生産装置の変化の読み物で照合済のもの（IxDF の百科の第 17 章） | 本文照合済（生産装置の変化の照合） | 表のイノベーションのジレンマの列 |
@@ -30,7 +30,7 @@
 | Toffler 1965「The Future as a Way of Life」*Horizon* 7(3) | 未照合（確認画面）。Internet Archive の号のスキャンは貸出だけ | 語を 1965 年に作ったことは本の序文で本人が言っている |
 | Derrida「La pharmacie de Platon」（1968・1972）／Johnson 訳 1981 | 未照合（書籍）。Internet Archive は貸出だけ。Monoskop の PDF は個人が上げたもの | 薬と毒の両方として読む節は工事中。英文の要旨で読める Urbonienė 2009（Problemos 76、DOI 10.15388/Problemos.2009.0.1932。本文はリトアニア語）は二次資料のみ |
 | LSJ の φάρμακον の項 | 未照合（確認画面）。Perseus は 403、Logeion は本文が描かれなかった | 薬と毒の両義を辞書で確かめるときに引き直す |
-| Wilber *Integral Psychology* 2000 第 8 章 pp.92–94（支点ごとの病理） | 未照合（上げた人の分からない写しで読んだ） | 個人の発達段階の病理を本人が書いた箇所。載せてよい写しが見つかれば、差を含みそこなう章に足す |
+| Wilber *Integral Psychology* 2000 第 8 章 pp.92–94（支点ごとの病理） | 未照合（上げた人の分からない写しで読んだ） | 個人の発達段階の病理を本人が書いた箇所。載せてよい写しが見つかれば、理解しないまま超えると、何が残るのかの章に足す |
 | Wilber *Sex, Ecology, Spirituality* 1995 の二十の原則 | 未照合（書籍） | 第三者のサイトの一覧だけ読んだ |
 | Gorman 2025-01-11「The LLM in the Room」 | 本文照合済 | 今の本文に comprehension debt の一文があるが、Wayback の 2025-01〜2026-02 の写しには無く、2026-03-08 の更新で足されたもの。初出に使わない |
 | Lyu ほか arXiv:2607.10856 | 本文照合済 | エージェントの生成するコードで積み上がる、の文。読み物では Gorman と Storey で足りたので使わなかった |

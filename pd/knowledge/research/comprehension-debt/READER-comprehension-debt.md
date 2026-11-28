@@ -11,18 +11,18 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>AI エージェントで加速すると言われる理解負債は、発達の段階としても、情報社会の問題としても、昔からあったのではないでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-似た形の差は、昔からあったように見えます。プログラムについては、1985 年にピーター・ナウアが、プログラムの理論は人の中にあって文書に写しきれない、と書いていました。発達の側では、ロバート・キーガンが、現代の大人の生活は、多くの大人がまだ育てている途中の心を求めている、と書いています。道具の側では、プラトンの『パイドロス』で、文字が記憶の「薬」として差し出され、王がそれを別の薬だと言い直します。AI は、差を広げる速さも、差を埋めるのに使える力も、これまでとは別の大きさです。それでも、同じ道具が差を広げもし、埋めもする、という形は昔と同じかもしれない、とこのページは仮に置きます。
+使っているものに理解が追いつかない差は、AI の前からあったように見えます。理解負債の語を使ったジェイソン・ゴーマン自身が、他人の書いた古いコードでも同じことは起きてきた、新しいのは規模だ、と書いています。1985 年には、ピーター・ナウアが、プログラムの理論は人の中にあって文書に写しきれない、と書いていました。ロバート・キーガンは、現代の大人の生活が求める心と、人が育ててきた心とのあいだに差がある、と見ています。どれも、動いているあいだは差が見えにくく、変える時や求めが来た時に表に出る形をしているようです。pjdhiro は、AI が差を広げる速さも、差に対処する力も、これまでとは別の次元だと見ています。そのうえで、差を広げる矛と差に対処する盾が同じ能力を持つという形は、過去と同じかもしれない、と見ています。
 </div>
 
 <details><summary>要点 — 語の定義・よくある誤解・このページの視点・効く条件</summary>
 
 <div class="tablefit cols-2">
 
-| このページの語の定義 | 理解負債は、使っているもの（コード・道具・言葉・暮らしの仕組み）の量や難しさと、人がそれを理解している量との差が積み上がったものを指します。語はソフトウェアの話から生まれましたが、このページでは、同じ形の差をソフトウェアの外にも当ててみます |
+| このページの語の定義 | 理解負債は、使っているもの（コード・道具・言葉・暮らしの仕組み）の量や難しさと、人がそれを理解している量との差が積み上がったものを指します。語はソフトウェアの話から生まれましたが、このページでは、同じ形の差をソフトウェアの外にも当ててみます。差は、量の差としてだけでなく、何を眺められ、何に動かされているかという、知り方の違いとしても見ます |
 |---|---|
 | よくある誤解 | 理解負債は AI が生んだ新しい問題だ。技術的負債の言い換えだ。理解が追いつかないのは、その人の怠けだ |
-| このページの視点 | 同じ形の差を、プログラム・発達の段階・情報社会・道具の四つの所で探します。どこか一つを正しい見方とはしません |
-| 効く条件 | AI の出力を使うときに、何が自分の理解の外に積もっているかを考える足場になります。過去の対処を、今の対処の手がかりとして読み直すときにも使えます |
+| このページの視点 | 同じ形の差を、プログラム・発達の段階・情報社会・道具の四つの所で探します |
+| 効く条件 | AI の出力を使うときに、何が自分の理解の外に積もっているか、これから何が積もりそうかを考える足場になります。過去の対処を、今の対処の手がかりとして読み直すときにも使えます |
 
 </div>
 
@@ -32,29 +32,31 @@
 
 <!--OPEN-->
 
-このページは、AI エージェントが理解負債を加速させる、という話を受けて、pjdhiro が問いを立て直したところから始まりました。
+このページは、AI エージェントが理解負債を加速させる、という話を受けて、pjdhiro が立てた問いから始まりました。
 
 <a id="cd-question"></a><strong>pjdhiro の問い：</strong>私がここに着目するのは、AI エージェントによって促進されると喧伝されていることです。一方で、これまでもずっとあったのかもしれない。歴史的に、発達段階として、また情報社会の問題として。
 
 もし昔からあったのなら、二つのことに役立つかもしれません。一つは、これまで人がどう対処してきたかが、今の対処の手がかりになることです。もう一つは、これまで差がどう広がり、どう埋まってきたかが、これから起きることの見通しになることです。
 
-pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろうと見ています。同時に、差に対処する道具としての AI も、これまでと別の次元だと見ています。差を広げる矛と、差を埋める盾が、同じ力を持っている、という形は、過去と同じかもしれません。キーガンが成人の発達について書いたことも、この問いに関わりそうだ、と pjdhiro は見ています。
+pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろうと見ています。同時に、差に対処する道具としての AI も、これまでと別の次元だと見ています。差を広げる矛と、差に対処する盾が同じ能力を持つ、という形は過去と同じかもしれない、とも見ています。キーガンが成人の発達について書いたことも、この問いに関わりそうだ、と pjdhiro は見ています。
 
-このページは、まず理解負債の語が何を指してきたかを確かめ、似た語との違いを分けます。そのあとで、同じ形の差を、プログラムの外で探します。
+まず、理解負債の語が何を指してきたかから見ます。
 
 ## 理解負債とは、何と何の差か
 
 <!--OPEN-->
 
-<a id="cd-term"></a>理解負債（comprehension debt）の語を確かめられたいちばん早い使い方は、ジェイソン・ゴーマンが、2025 年 9 月 30 日に自分のブログに書いた記事です。ゴーマンは、チームがコードを理解できる速さより速くコードを作ると、自分が理解負債と呼んできたものが生まれる、と書きました。負債を払うのは、生成されたコードを人が直すときです。AI の道具が直せなくなったとき、人が手を入れる前に、まず理解するための時間がかかります。ゴーマンは、その余分な時間を負債と見ています。
+<a id="cd-term"></a>理解負債（comprehension debt）は、コードを作る速さに、人がそれを理解する速さが追いつかないときに積もる差の名前です。この語の使い方として確かめられたいちばん早いものは、ジェイソン・ゴーマンが 2025 年 9 月 30 日に自分のブログに書いた記事です。ゴーマンは、チームがコードを理解できるより速くコードを作ると、自分が理解負債と呼んできたものが生まれる、と書きました。生成されたコードは、使われていれば、いつか変える時が来ます。AI の道具では変えられない時には、人が自分で手を入れる前に、まずコードを理解しなければなりません。ゴーマンは、そのための余分な時間を負債と見ています。
 
-ゴーマンは、同じことは他人が書いた古いコードでも起きてきた、とも書いています。新しいのは規模で、読まれないまま大量のコードが入っていく、という見方です。翌月の記事では、コードを生成する消防ホースを開発につなぐことは、理解負債を生む促進剤になる、と書いています。
+語を使ったゴーマン自身は、この差を新しいものとは見ていません。変える前にまず理解が要る、という意味では、他人が何十年も前に書いた古いシステムでも同じことが起きてきた、と書いています。新しいのは規模です。とても速い生成の道具が、読まれないままのコードを、数えきれないほどのプロジェクトに送り込んでいる、とゴーマンは書きます。
 
-語を広めた文の一つは、アディ・オスマニが 2026 年 3 月に書いた記事です。オスマニは、理解負債を、システムにあるコードの量と、人が本当に理解している量との、広がっていく差と定義しています。ソフトウェア工学の研究者のマーガレット＝アン・ストーリーは、同じものを認知の負債（cognitive debt）と呼び、生成 AI は技術的負債を減らしながら、認知の負債の積み上がりを速めるかもしれない、と書いています。
+翌月の記事では、ゴーマンは AI を、もとからあった差を速めるものとして書いています。まず、理解負債を、壊さずに変えるために理解するのにかかる余分な時間、と書き直しました。誰が書いたコードかは問わない書き方です。そのうえで、AI の生成を開発につなぐことを、消防ホースをつなぐことにたとえています。水が一度に大量に噴き出すように、コードが一度に大量に出てくる、というたとえです。ゴーマンは、それが理解負債を生む促進剤（火を燃え広がらせるもの）になる、と書いています。AI がコードを書く前から古いコードは業界の大きな問題で、それが今は社会への脅威になりつつある、というのがゴーマンの見方です。
+
+2026 年には、ほかの人たちもこの語や近い語を使っています。アディ・オスマニは、3 月の記事で、理解負債を、システムにあるコードの量と、人が本当に理解している量との、広がっていく差と定義しています。ソフトウェア工学の研究者のマーガレット＝アン・ストーリーは、近い差をチームの側から見て、認知の負債（cognitive debt）と呼びます。一人が作れるコードと理解の差を指す理解負債とは分けて、チームが共有する理解が時間とともに削れていくことを指す語です。ストーリーも、認知の負債は新しくなく、新しいのは差が積もる速さと見つけにくさだ、と書いています。そのうえで、生成 AI は、技術的負債を減らしながら、認知の負債と意図の負債の積み上がりを速めるかもしれない、としています。
 
 <details><summary>詳しく — 語は誰が作ったと言われているか</summary>
 
-オスマニは、2026 年 1 月の記事と 11 月の X の記事で、理解負債の語を作ったのはジェレミー（X の名は @jeremytwei）だと書いています。指しているのは、2026 年 1 月 26 日（世界時）の X の投稿です。その投稿は、AI エージェントでコードを書く割合が増えていくなかで、理解負債を積み上げていないか、とアンドレイ・カルパシーに問いかけるものでした。このページが確かめられた範囲では、ゴーマンの記事のほうが、それより四か月ほど早く同じ語を使っています。同じ語が、別の人の口から、近い時期に出てきていたことになります。
+理解負債の語は、一人が作ったというより、近い時期に別々の人の口から出てきたようです。オスマニは、2026 年 1 月の記事と 11 月の X の記事で、語を作ったのはジェレミー・トウェイ（Jeremy Twei。X の名は @jeremytwei）だと書いています。指しているのは、2026 年 1 月 26 日（世界時）の X の投稿です。AI エージェントでコードを書く割合が増えていくなかで、理解負債を積み上げていないか、と AI 研究者のアンドレイ・カルパシーに問いかけた投稿でした。ゴーマンの記事は、それより四か月ほど早く同じ語を使っています。
 
 出典：Jeremy（[@jeremytwei の X の投稿](https://x.com/jeremytwei/status/2015886793955229705)、2026-01-26 世界時。本文で確認。「do you find yourself accumulating "comprehension debt"」）／Osmani (2026)「[The 80% Problem in Agentic Coding](https://addyo.substack.com/p/the-80-problem-in-agentic-coding)」著者の Substack、2026-01-28（本文で確認。「Jeremy Twei coined the perfect term for this: comprehension debt.」）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。「comprehension debt (a term coined by Jeremy Twei)」）
 
@@ -62,15 +64,15 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 <details><summary>詳しく — 文書に写せない理論（ナウア 1985）</summary>
 
-ストーリーは、チームが共有する理解を、ナウアの言う「システムの理論」と呼んでいます。ナウアは 1985 年の論文で、プログラムを書くことを、理論を作ることとして見ました。理論を持つプログラマの知識は、文書に記録されたものを、本質的に超えている、と書いています。理論は言い表しようがなく、人に結びついているので、理論を持つチームが解けると、プログラムは死ぬ、とも書いています。死は、変更の求めに賢く応えられなくなったときに表に出ます。新しいチームが理論を作り直すには、文書を読むだけでは足りず、理論を持つ人のそばで働くことが要る、とされます。
+ナウアは 1985 年の論文で、プログラムを書くことを、理論を作ることとして見ました。理論を持つプログラマの知識は、文書に記録されたものを本質的に超えている、とナウアは書いています。プログラムの理論は言い表しようがなく、人に結びついています。ナウアは、理論を持つチームが解けると、プログラムは死ぬ、と書きます。死んだプログラムも、コンピュータの上では動き続け、役に立つ結果を出し続けることがあります。死が表に出るのは、変更の求めに賢く応えられなくなったときです。プログラムが生き続けるには、新しい人が理論を受け継ぐことが要ります。そのためには、プログラムの文と文書を読むだけでは足りず、理論を持つ人のそばで働くことが要る、とナウアは書いています。チームが解けたあとに、文書だけから理論を立て直すこと（蘇り）は、厳密には不可能だ、とまで書いています。ストーリーが言うチームの共有の理解は、このナウアの「システムの理論」のことです。
 
-ナウアの論文は、理解負債の語より四十年早く、コードの量と人の理解の差を扱っていた、と読めます。
+ナウアの論文には、四十年後に理解負債と呼ばれた差の一つの面が、もう書かれていたと読めます。ナウアが書いたのは、コードの量の差でなく、プログラムの文や文書と、人の中にある理論との差でした。
 
 </details>
 
 <details><summary>出典</summary>
 
-出典：Gorman (2025)「[Comprehension Debt: The Ticking Time Bomb of LLM-Generated Code](https://codemanship.wordpress.com/2025/09/30/comprehension-debt-the-ticking-time-bomb-of-llm-generated-code/)」Codemanship's Blog, 2025-09-30（著者のブログ。当日の [Wayback の記録](https://web.archive.org/web/20250930125313/https://codemanship.wordpress.com/2025/09/30/comprehension-debt-the-ticking-time-bomb-of-llm-generated-code/)で本文を確認。定義の文は「When teams produce code faster than they can understand it, it creates what I've been calling "comprehension debt".」）／Gorman (2025)「[The AI-Ready Software Developer #10 – Comprehension Debt](https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/)」2025-10-26（本文で確認。「an accelerant for the creation of comprehension debt」）／Osmani (2026)「[Comprehension Debt - the hidden cost of AI generated code.](https://addyosmani.com/blog/comprehension-debt/)」2026-03-14（著者のブログ。本文で確認）／Storey (2026)「[From Technical Debt to Cognitive and Intent Debt: Rethinking Software Health in the Age of AI](https://doi.org/10.48550/arXiv.2603.22106)」arXiv:2603.22106（著者が置いた版の本文で確認。「generative AI may reduce technical debt while simultaneously accelerating the accumulation of cognitive and intent debt」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8)「Programming as Theory Building」*Microprocessing and Microprogramming* 15(5), pp.253–261（Cockburn『Agile Software Development』2002 の付録への再録を、ウィスコンシン大学の教員の頁に置かれた[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)で確認。再録の pp.231・234。1985 年の誌面の頁とは照らしていない）
+出典：Gorman (2025)「[Comprehension Debt: The Ticking Time Bomb of LLM-Generated Code](https://codemanship.wordpress.com/2025/09/30/comprehension-debt-the-ticking-time-bomb-of-llm-generated-code/)」Codemanship's Blog, 2025-09-30（著者のブログ。当日の [Wayback の記録](https://web.archive.org/web/20250930125313/https://codemanship.wordpress.com/2025/09/30/comprehension-debt-the-ticking-time-bomb-of-llm-generated-code/)で本文を確認。定義の文は「When teams produce code faster than they can understand it, it creates what I've been calling "comprehension debt".」。古いシステムと規模の段は「If you've worked on legacy systems that were written by other people, perhaps decades ago, you'll recognise this phenomenon. … In that sense, this is nothing new. What is new is the scale of the problem」）／Gorman (2025)「[The AI-Ready Software Developer #10 – Comprehension Debt](https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/)」2025-10-26（本文で確認。「The extra time it takes to understand code so that we can change it without breaking it is what I call comprehension debt.」「Attaching a code-generating firehose to our development process is an accelerant for the creation of comprehension debt. Pre-LLMs, legacy code was a big problem for our industry.」）／Osmani (2026)「[Comprehension Debt - the hidden cost of AI generated code.](https://addyosmani.com/blog/comprehension-debt/)」2026-03-14（著者のブログ。本文で確認）／Storey (2026)「[From Technical Debt to Cognitive and Intent Debt: Rethinking Software Health in the Age of AI](https://doi.org/10.48550/arXiv.2603.22106)」arXiv:2603.22106（著者が置いた版の本文で確認。理解負債と分けるのは p.2 の「Related work describes 'comprehension debt' as … Our use of the term, however, focuses on the team-level and longitudinal dimension」、新しくないのは「Cognitive debt is not new; … What is new is the rate at which this gap can accumulate」、加速は「generative AI may reduce technical debt while simultaneously accelerating the accumulation of cognitive and intent debt」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8)「Programming as Theory Building」*Microprocessing and Microprogramming* 15(5), pp.253–261（Cockburn『Agile Software Development』2002 の付録への再録を、ウィスコンシン大学の教員の頁に置かれた[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)で確認。文書を超える知識は再録の p.231、死と受け継ぎは p.234、蘇りが「strictly impossible」なのは p.235。1985 年の誌面の頁とは照らしていない）
 
 </details>
 
@@ -80,29 +82,31 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 <a id="cd-three"></a>理解負債は、技術的負債とも、イノベーションのジレンマとも、関わっているように見えます。三つは何が違うのでしょうか。
 
-技術的負債の語は、プログラマのウォード・カニンガムが、1992 年の報告で使ったたとえから来ています。カニンガムは、最初のコードを出荷することは借金をするようなもので、すぐに書き直して返すなら、少しの負債は開発を速める、と書きました。危ないのは返さないときで、正しくないコードに使う一分一分が利息になる、と続けます。イノベーションのジレンマは、経営学者のクレイトン・クリステンセンの説明で、[生産装置の変化](production-apparatus.html#生産装置が変わるときいつも起きること)の章で見ています。既存の企業が合理的に動き続けるからこそ、足元から来る新しい製品に後れを取る、という形です。
+技術的負債は、プログラマのウォード・カニンガムが 1992 年の報告で使ったたとえから来た語です。最初のコードを出荷することは、借金をするようなものだ、とカニンガムは書きました。すぐに書き直して返すなら、少しの負債は開発を速めます。危ないのは返さないときで、まだ少しずれたコードに使う一分一分が利息になります。負債は、避けるものとしてだけでなく、うまく使えば開発を速めるものとしても置かれていました。
 
-次の表は、三つを同じ項目で並べたものです。項目は、理解負債と技術的負債を比べた研究（ストーリー 2026・アフマド 2026）とオスマニが挙げた違い（どこに積もるか・どう見えるか・どう積もるか）から取り、どう返すかを足しました。イノベーションのジレンマは負債の語で書かれた説明ではないので、その列は、クリステンセンの説明をこの項目に当ててみたものです。
+イノベーションのジレンマは、経営学者のクレイトン・クリステンセンの説明です。既存の企業は、合理的に動き続けるからこそ、足元から来る新しい製品に後れを取ります（参考：[生産装置の変化](production-apparatus.html#生産装置が変わるときいつも起きること)）。
+
+次の表は、三つを同じ項目で並べたものです。項目は、アフマド 2026 が理解負債と技術的負債の違いとして挙げた三つ（どこに積もるか・どう見えるか・どう積もるか）から取り、ストーリーとオスマニの記述も当てました。何と何の差かと、どう返すかの行は、このページが足したものです。イノベーションのジレンマの列も、負債の語で書かれた説明ではないので、クリステンセンの説明をこの項目に当ててみたものです。
 
 <div class="tablefit ks-stack">
 
 | 項目 | 技術的負債 | 理解負債 | イノベーションのジレンマ（当ててみたもの） |
 |---|---|---|---|
-| 何と何の差か | 出荷した最初のコードと、書き直して整えた形との差（カニンガム 1992） | システムにあるコードの量と、人が理解している量との差（オスマニ 2026） | 既存の企業が投資する先と、足元から来る新しい製品が満たすものとの差（クリステンセン） |
-| どこに積もるか | コードの中（ストーリー 2026） | 開発者の頭の中、チームの共有の理解の中（ストーリー 2026・アフマド 2026） | 企業の、合理的な投資の判断の中 |
-| どう見えるか | 遅くなる・直しにくくなる、という摩擦として表に出る（オスマニ 2026） | テストが通ったまま見えにくく、理解の要る場面が来るまで表に出ない（オスマニ 2026・アフマド 2026） | 合理的に動いているあいだは、誤りとして見えない |
-| どう積もるか | 返さずに放っておくと、利息が積もる（カニンガム 1992） | 理解が、コードの伸びに遅れる（アフマド 2026）。生成の速さで加速する（ゴーマン 2025） | いちばん要求の高い顧客と、利益の大きい所に投資し続けることで積もる |
+| 何と何の差か | 出荷した最初のコードのまま、書き直してまとめていない分（カニンガム 1992 のたとえから） | システムにあるコードの量と、人が理解している量との差（オスマニ 2026） | 企業が出す改善の速さと、顧客が使いこなせる改善の速さとの差（クリステンセン 17.2） |
+| どこに積もるか | コードの中（ストーリー 2026・アフマド 2026） | チームの頭の中と、共有の理解の中（アフマド 2026。ストーリー 2026 は認知の負債について同じ所を挙げる） | 企業の、資源配分の仕組みと、上の市場へ向かう動機の中 |
+| どう見えるか | ビルドが遅い・依存が絡む・触るのが怖い、という摩擦として表に出る（オスマニ 2026） | テストが通ったまま見えにくく、理解の要る場面が来るまで表に出ない（オスマニ 2026・アフマド 2026） | 下の市場を手放すことが、利の大きい合理的な選択として見える |
+| どう積もるか | 返さずに放っておくと、利息が積もる（カニンガム 1992） | 理解が、コードの伸びに遅れる（アフマド 2026）。生成の速さで加速する（ゴーマン 2025） | いちばん大事な顧客を満たし、利益のいちばん魅力のある所に投資し続けることで積もる（クリステンセン 17.5） |
 | どう返すか | 書き直し、まとめ直す（カニンガム 1992） | 手を入れる前に理解する時間を払う（ゴーマン 2025） | 🚧 工事中 |
 
 </div>
 
-分けてみると、技術的負債は物（コード）の側に、理解負債は人の側に積もります。技術的負債は摩擦として見えますが、理解負債は見えにくい、という違いもあります。
+研究は、技術的負債はコードの中に、理解負債はチームの頭と共有の理解の中に積もる、と書き分けています。技術的負債は摩擦として見えますが、理解負債は見えにくい、という違いもあります。ただ、ナウアの見方では、プログラムは理論を持つ人と切り離せず、理論を持つチームが解けるとプログラムも死ぬのでした。カニンガムも、同じ報告で、まだ熟していないコードが多すぎると、プログラムは手に負えなくなり、プログラマの極端な専門化を招く、と書いています。二つの負債は、積もる所で分けられても、切り離されてはいないのかもしれません。
 
-一方で、三つには重なりもありそうです。イノベーションのジレンマでは、企業は合理的に動いたまま崩れます。理解負債では、システムは動いたまま、人の理解だけが追いつかなくなります。どちらも、動いているあいだは差が見えず、差が育ってから表に出る、という形をしているのではないか、とこのページは読んでいます。次の章からは、この見えにくい差を、プログラムの外で探します。
+理解負債とイノベーションのジレンマには、重なりもありそうです。イノベーションのジレンマでは、企業は合理的に動いたまま崩れます。理解負債では、システムは動いたまま、人の理解だけが追いつかなくなります。どちらも、動いているあいだは差が見えず、差が育ってから表に出るのかもしれません。次の章からは、この見えにくい差を、プログラムの外で探します。
 
 <details><summary>出典</summary>
 
-出典：Cunningham (1992)「[The WyCash Portfolio Management System](http://c2.com/doc/oopsla92.html)」OOPSLA '92 Experience Report（著者のサイトの全文で確認。「Shipping first time code is like going into debt. A little debt speeds development so long as it is paid back promptly with a rewrite.」。DOI は [10.1145/157709.157715](https://doi.org/10.1145/157709.157715)）／Storey (2026) の本文と、著者のブログの記事「[How Generative and Agentic AI Shift Concern from Technical Debt to Cognitive Debt](https://margaretstorey.com/blog/2026/02/09/cognitive-debt/)」（2026-02-09）の図「Technical debt lives in the code; cognitive debt lives in developers' minds」／Ahmad (2026)「[Comprehension Debt in GenAI-Assisted Software Engineering Projects](https://arxiv.org/abs/2604.13277)」arXiv:2604.13277（著者が置いた版の本文で確認。技術的負債との三つの違いを挙げる段）／[Osmani (2026)](https://addyosmani.com/blog/comprehension-debt/) の本文（技術的負債は摩擦として表に出る、理解負債は偽りの安心を生む、という段）／クリステンセンの説明は、生産装置の変化の章が出典に挙げた Christensen「[Disruptive Innovation](https://ixdf.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/disruptive-innovation)」（*The Encyclopedia of Human-Computer Interaction* 第 2 版の第 17 章。17.2・17.5 節）
+出典：Cunningham (1992)「[The WyCash Portfolio Management System](http://c2.com/doc/oopsla92.html)」OOPSLA '92 Experience Report（著者のサイトの全文で確認。「Shipping first time code is like going into debt. A little debt speeds development so long as it is paid back promptly with a rewrite.」「Every minute spent on not-quite-right code counts as interest on that debt.」「excess quantities will make a program unmasterable, leading to extreme specialization of programmers」。DOI は [10.1145/157709.157715](https://doi.org/10.1145/157709.157715)）／Storey (2026) の本文と、著者のブログの記事「[How Generative and Agentic AI Shift Concern from Technical Debt to Cognitive Debt](https://margaretstorey.com/blog/2026/02/09/cognitive-debt/)」（2026-02-09）の図「Technical debt lives in the code; cognitive debt lives in developers' minds」／Ahmad (2026)「[Comprehension Debt in GenAI-Assisted Software Engineering Projects](https://arxiv.org/abs/2604.13277)」arXiv:2604.13277（著者が置いた版の本文で確認。§2 の「CD differs from TD in three key ways: (1) TD resides in artifacts; CD resides in cognition; (2) TD can be inspected; CD remains invisible until cognitive demand exceeds understanding; (3) TD accrues through design shortcuts; CD accrues when understanding lags behind code growth.」）／[Osmani (2026)](https://addyosmani.com/blog/comprehension-debt/) の本文（技術的負債は摩擦として表に出る、理解負債は偽りの安心を生む、という段）／クリステンセンの説明は、生産装置の変化の章が出典に挙げた Christensen「[Disruptive Innovation](https://ixdf.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/disruptive-innovation)」（*The Encyclopedia of Human-Computer Interaction* 第 2 版の第 17 章。改善の速さが使いこなせる速さを追い越すのは 17.2 の「this pace of technological progress almost always outstrips the ability of customers … to use it」、資源配分の仕組みと非対称な動機は 17.2、下の市場を手放して喜ぶのは 17.2.1 の「the integrated mills were happy to be rid of」、いちばん大事な顧客は 17.5 の「satisfying their most important customers and investing where profits are most attractive」）
 
 </details>
 
@@ -110,41 +114,41 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 <!--OPEN-->
 
-<a id="cd-kegan"></a>pjdhiro がキーガンとの関わりを見ているのは、この章のことです。キーガンは、1994 年の本『In Over Our Heads』（題は、頭まで水に浸かって、手に負えない、という意味の言い回し）で、現代の大人の生活が人に何を求めているかを問いました。
+<a id="cd-kegan"></a>pjdhiro が関わりそうだと見ていたキーガンは、現代の大人の生活が、人に何を求めているかを問いました。問いを立てたのは、1994 年の本『In Over Our Heads』（題は、頭まで水に浸かって、手に負えない、という意味の言い回し）です。
 
-キーガンは、2000 年の章で、その本の問いをこうまとめています。今の西洋の文化を一つの学校と見ると、親になること、パートナーであること、働くこと、多様になる社会で生きることは、ほとんどの大人が同時に取っている科目にあたります。キーガンは、これを大人の生活の隠れたカリキュラムと呼びます。そこで成功するには何が要るのかが、本の問いでした。
+キーガンは、大人の生活を、誰もが同時に取っている難しい科目にたとえます。今の西洋の文化を一つの学校と見ると、親になること、パートナーであること、働くこと、多様になる社会で生きることは、ほとんどの大人が同時に取っている科目にあたります。キーガンはこれを、大人の生活の隠れたカリキュラムと呼びました。そこで成功するには何が要るのか、が本の問いでした（2000 年の章での本人のまとめ）。
 
-キーガンの見立てでは、多くの大人がたどる移り変わりは、周りの価値と期待に書かれる心から、自分の信念の体系で書く心への移り変わりです。周りに作られる心は、思春期の隠れたカリキュラムにはよく合います。けれども、現代の大人のカリキュラムには合わない、とキーガンは書いています。足りないのは知識の量ではなく、違う仕方で知ることだ、ともしています。インタビューでは、周りに形づくられる構えは、現代の生活を扱うのに足りない、と話しています。
+キーガンの見立てでは、多くの大人がたどるのは、周りの価値と期待に書き込まれる心から、それらについて自分の信念の体系で選び、書き込む心への移り変わりです。周りに形づくられる心は、それ自体が十分に尊重できる複雑な心です。ただ、現代の大人のカリキュラムよりも、思春期の隠れたカリキュラムのほうによく合う、とキーガンは書いています。今の課題は、もっと多く知ることだけでなく、違う仕方で知ることを求める、ともしています（政治学者のロナルド・ハイフェッツの言う適応の課題を借りた言い方です）。
 
-この形を理解負債に当ててみると、暮らしの仕組みが求める心と、人が育ててきた心との差、と読めそうです。この差は、誰かが怠けたから生まれるのではなく、カリキュラムのほうが難しくなったから生まれます。キーガンは、自分の信念で書く心も到達点ではなく、そのあとの課題もある、と書いています。差は一度埋めれば済むものではなく、生活の求めが変わるたびに、また開くのかもしれません。
+キーガンが例に挙げたピーターは、長く勤めた会社で、一つの製品の事業を任されて難しさに向き合います。キーガンは、それはピーターの学び方が悪かったからでも、足りなかったからでもない、と書いています。向き合う生活のカリキュラムが、質的に難しくなったからだ、というのです。この形を理解負債に当ててみると、暮らしの仕組みが求める心と、人が育ててきた心との差、と読めそうです。差は、誰かの怠けとしてだけ見ると見落とすものがあり、求めのほうが変わったところからも生まれる、と読めるかもしれません。キーガンは、自分の信念で書き込む心も到達点ではなく、そのあとの課題もある、と書いています。差は一度埋めれば済むものではなく、生活の求めが変わるたびに、また開くのかもしれません。
 
-語を知っていることと、その段階から見ていることの違いも、同じ形をしています。言葉が広まるほど、言葉の量と、言葉を支える理解との差が開くことは、[精神の発達段階とは](developmental-stages.html#言葉の定義を正してもすれ違いは残る)と、[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)の段階の章で見ています。
+ここで言う心の違いは、上下の優劣ではありません（参考：[段階は、上下の優劣ではない](developmental-stages.html#段階は上下の優劣ではない)）。同じ言葉が、受け取る人の段階で違って受け取られることもあります。言葉が広まるほど、言葉の量と、言葉を支える理解との差が開くこともあるのかもしれません（参考：[精神の発達段階とは](developmental-stages.html#言葉の定義を正してもすれ違いは残る)・[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)）。
 
 <details><summary>詳しく — 主体と客体：眺められるものと、それに動かされるもの</summary>
 
-キーガンは、知ることの形を、主体と客体のつり合いで見ます。客体は、私たちが眺め、責任を持ち、振り返り、扱えるものです。主体は、私たちがそれに動かされ、それと一体になっているものです。私たちは、自分が主体として一体になっているものには、責任を持てない、とキーガンは書きます。発達は、主体だったものが少しずつ客体になっていく過程として見られます。この見方は、[メタ認知とは](metacognition.html#mc-self-object)で、自己の対象化として見ています。
+キーガンは、知ることの形を、主体と客体のつり合いで見ます。客体は、人が眺め、責任を持ち、振り返り、扱えるものです。主体は、人がそれに動かされ、それと一体になっているものです（ふつうの日本語の「主体的」とは向きが逆です）。人は、自分が一体になっているものには責任を持てない、とキーガンは書きます。キーガンは、発達を、主体だったものが少しずつ客体になっていく過程として見ています。この見方は、[メタ認知とは](metacognition.html#mc-self-object)で、自己の対象化として見ています。
 
 </details>
 
 <details><summary>出典</summary>
 
-出典：Kegan (2000)「What "form" transforms? A constructive-developmental approach to transformative learning」Mezirow 編『Learning as Transformation』Jossey-Bass（Illeris 編『Contemporary Theories of Learning』Routledge, 2009 の第 3 章への再録で確認。再録は少し縮めた版。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)〔2025-01-21〕。隠れたカリキュラムと 1994 年の本の問いは再録の p.40、主体と客体は p.45、書かれる心から書く心へは p.46、思春期と現代の大人のカリキュラムは p.49、その先の課題は pp.51–52。2000 年の初出の頁は確かめていない）／Debold「Epistemology, Fourth Order Consciousness, and the Subject-Object Relationship, or… How the Self Evolves with Robert Kegan」*What Is Enlightenment?* 第 22 号（発行元のサイトの頁の [Wayback の記録](https://web.archive.org/web/20030702110017/http://wie.org:80/j22/kegan.asp)〔2003-07-02〕の一頁目で確認。「the stance of being shaped by our surround is actually insufficient to handle modern life」）
+出典：Kegan (2000)「What "form" transforms? A constructive-developmental approach to transformative learning」Mezirow 編『Learning as Transformation』Jossey-Bass（Illeris 編『Contemporary Theories of Learning』Routledge, 2009 の第 3 章への再録で確認。再録は少し縮めた版。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)〔2025-01-21〕。隠れたカリキュラムと 1994 年の本の問いは再録の p.40、主体と客体は p.45、書き込まれる心から書き込む心へは p.46〔「from being psychologically "written by" the socializing press to "writing upon" it」〕、思春期と現代の大人のカリキュラム・違う仕方で知ること・学び方が悪かったからではないことは p.49〔「not merely knowing more but knowing differently」「it does not mean he did not learn well or did not learn enough」〕、その先の課題は pp.51–52。2000 年の初出の頁は確かめていない）／Debold「Epistemology, Fourth Order Consciousness, and the Subject-Object Relationship, or… How the Self Evolves with Robert Kegan」*What Is Enlightenment?* 第 22 号（発行元のサイトの頁の [Wayback の記録](https://web.archive.org/web/20030702110017/http://wie.org:80/j22/kegan.asp)〔2003-07-02〕の一頁目で確認。「the stance of being shaped by our surround is actually insufficient to handle modern life」）
 
 </details>
 
-## 差を含みそこなうと、何が残るのか
+## 理解しないまま超えると、何が残るのか
 
 <!--OPEN-->
 
-<a id="cd-wilber"></a>差が開いたまま進むと、何が起きるのでしょうか。思想家のケン・ウィルバーは、発達を、前のものを超えて含むことと見ています。そのうえで、前のものを含みそこなうと、何かが残ると書いています。
+<a id="cd-wilber"></a>差が開いたまま進むと、何が起きるのでしょうか。思想家のケン・ウィルバーは、前のものを含みそこなうと、病理になる、と書いています。ウィルバーがここで書いているのは、一人の人の発達というより、瞬間から瞬間への受け継ぎと、文化の波のことです。
 
-ウィルバーは、前の瞬間の全体は、ある程度は超えられるが、含まれなければならない、と書いています。含まないと、今は自分の昨日を解離し、抑圧する、とされます。次の瞬間は前の瞬間を含まなければならず、さもなければ病理になる、とも書いています。ある時代の波が歪んだ形で現れると、その形は後に受け継がれます。後の波は超えて含むので、前の病理をある程度は正せますが、その代価は大きい、とウィルバーは書きます。段階ごとに固有の病理があるので、多くの段階を含む文化ほど、病む仕方も多い、ともしています。
+ウィルバーの見方では、前の瞬間の全体は、ある程度は超えられても、含まれなければなりません。含まないと、今は自分の昨日を解離し、抑圧します。ある時代の波が歪んだ形で現れると、その形は後に受け継がれます。後の波は前の病理をある程度は正せますが、その代価は大きい、とウィルバーは書きます。
 
-これを理解負債に当ててみると、理解しないまま超えたものは、消えずに残り、あとで別の形で表に出る、と読めそうです。ナウアの言う、理論を失ったプログラムが変更の求めに応えられなくなることも、同じ形に見えます。返すことはできても、遅れて返すほど代価が大きくなるところは、カニンガムの利息のたとえにも重なります。
+これを理解負債に当ててみると、理解しないまま超えたものは、消えずに残り、あとで別の形で表に出る、と読めそうです。ナウアの言う、理論を失ったプログラムが動き続けながら、変更の求めに応えられなくなることも、同じ形に見えます。後から正せても代価は大きい、という言い方は、返さずに置くほど利息が積もる、というカニンガムのたとえと、向きが近いかもしれません。ここでの病理の語は、悪いものの名としてでなく、超えたものが含まれずに切り離されたまま残る形の名として借りています。
 
 <details><summary>出典</summary>
 
-出典：Wilber『Kosmic Karma and Creativity』（Kosmos 三部作の第二巻）の抜粋 A「An Integral Age at the Leading Edge」（出版社 Shambhala が運営した著者のサイト「Ken Wilber Online」に著者が出した抜粋。2006 年の Wayback の記録で確認。頁番号は無い）。含まないと解離と抑圧になる、は [Part I](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part1.cfm)（「it also must be included, or the present suffers a dissociation and repression of its own yesterday」）。さもなければ病理、は [Part IV の 1 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part4-1.cfm)。後の波が前の病理を正すが代価が大きい、は [Part II](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part2.cfm)。段階ごとに病理がある、は [Part III の 2 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part3-2.cfm)。どれも、瞬間から瞬間への受け継ぎと、文化の波についての段で、個人の発達段階の病理を論じた段ではない
+出典：Wilber『Kosmic Karma and Creativity』（Kosmos 三部作の第二巻）の抜粋 A「An Integral Age at the Leading Edge」（出版社 Shambhala が運営した著者のサイト「Ken Wilber Online」に著者が出した抜粋。2006 年の Wayback の記録で確認。頁番号は無い）。含まないと解離と抑圧になる、は [Part I](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part1.cfm)（「it also must be included, or the present suffers a dissociation and repression of its own yesterday」）。さもなければ病理、は [Part IV の 1 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part4-1.cfm)（「which the succeeding moment must include, on pain of pathology」）。後の波が前の病理を正すが代価が大きい、は [Part II](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part2.cfm)（「subsequent waves can, to some extent, transcend and redress previous pathologies: but at what a cost!」）。Part I・II・IV は、瞬間から瞬間への受け継ぎと、文化の波についての段。[Part III の 2 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part3-2.cfm)は、一人一人が段階を一から上ることに触れ、段階ごとに病理があるので、多くの段階を含む文化ほど病む仕方も多い、と書くが、段階ごとの病理の中身を論じた段ではない
 
 </details>
 
@@ -154,21 +158,21 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 🚧 工事中
 
-<a id="cd-info"></a>情報社会の側でも、作られる量と、受け止める力の差は話題になってきました。経済学者のハーバート・サイモンが、情報の豊かさは注意の貧しさを生む、と書いたことは、[AI の時代に、差になるスキルは何か](capacity-after-ai.html#注意は思考の手前にあるのかもしれない)で見ています。字面が量産され、満足が本物のまま誤解が広がる流れは、[生産装置の変化](production-apparatus.html#pa-flow)で見ています。
+<a id="cd-info"></a>情報社会の側でも、作られる量と、受け止める力の差は話題になってきました。たとえば、経済学者のハーバート・サイモンは、情報の豊かさは注意の貧しさを生む、と書いています（参考：[AI の時代に、差になるスキルは何か](capacity-after-ai.html#注意は思考の手前にあるのかもしれない)）。言葉が大量に作られて広まり、分かったという満足は本物のまま、誤解も一緒に広がる流れもあります（参考：[生産装置の変化](production-apparatus.html#pa-flow)）。
 
 ## 道具は、薬でもあり毒でもあるのか
 
 <!--OPEN-->
 
-<a id="cd-pharmakon"></a>差を広げる道具と、差を埋める道具が同じものだ、という形は、古くから語られてきました。プラトンの『パイドロス』で、文字を発明した神テウトが王タモスに文字を差し出す話は、[AI の時代に、差になるスキルは何か](capacity-after-ai.html#道具はどの量を引き受けてきたか)で見ています。
+<a id="cd-pharmakon"></a>同じ道具が、使う人に益にも害にもなる、という形は、文字についての古い話にもあります。プラトンの『パイドロス』で、文字を発明した神テウトが、王タモスに文字を差し出す話です（参考：[AI の時代に、差になるスキルは何か](capacity-after-ai.html#道具はどの量を引き受けてきたか)）。
 
-ギリシア語の原文で読むと、この話には同じ語が二度出ます。テウトは、文字は記憶と知恵の薬（φάρμακον、パルマコン）として見つけられた、と言います（274e）。王は、あなたが見つけたのは記憶の薬ではなく、思い出させることの薬だ、と答えます（275a）。王は、文字を薬でないとは言っていません。同じ語のまま、何に効く薬なのかを言い直しています。英訳を見ると、ジョウエットは二度とも「specific」（特効薬）と訳し、ファウラーは二度とも「elixir」（霊薬）と訳しています。
+王は、文字を薬でないとは言っていません。何に効く薬なのかを言い直しています。テウトは、文字は記憶と知恵の薬（φάρμακον、パルマコン）として見つけられた、と言います（274e）。王はまず、技術を生む者と、その技術が使う人に害になるか益になるかを判じる者は別だ、と前置きします（274e）。そのうえで、テウトは好意から、文字の力の反対を言ったと答えます。文字は、学ぶ人の魂に忘れることをもたらし、知恵そのものでなく、知恵の見かけを与える、というのです。王は、あなたが見つけたのは記憶の薬ではなく、思い出させることの薬だ、と言います（275a）。原文では、同じ薬の語が二度出ます。
 
-この形を AI に当ててみると、理解負債を速める道具と、理解を助ける道具が、同じ AI であることになります。pjdhiro が、矛と盾が同じ力を持つのは過去と同じかもしれない、と見ているのは、この形のことではないか、とこのページは読んでいます。
+この形を AI に当ててみると、理解負債を速める道具と、理解を助ける道具が、同じ AI だと読めそうです。このページは、pjdhiro の言う、矛と盾が同じ能力を持つ形を、同じ道具が益にも害にも働く形としても読んでみます。
 
 <details><summary>出典</summary>
 
-出典：プラトン『パイドロス』のギリシア語原文（Burnet の校訂。Perseus Digital Library の [274e](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0173:text=Phaedrus:section=274e)「μνήμης τε γὰρ καὶ σοφίας φάρμακον ηὑρέθη」と [275a](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0173:text=Phaedrus:section=275a)「οὔκουν μνήμης ἀλλὰ ὑπομνήσεως φάρμακον ηὗρες」）／ジョウエットの英訳（[Project Gutenberg #1636](https://www.gutenberg.org/ebooks/1636)。本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/1/6/3/1636/1636.txt) の写しで確認。「a specific both for the memory and for the wit」「The specific which you have discovered is an aid not to memory, but to reminiscence」）／ファウラーの英訳（Loeb 1925。Perseus の [274e](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Phaedrus:section=274e)。「an elixir of memory and wisdom」「an elixir not of memory, but of reminding」）。日本語は Claude の訳です
+出典：プラトン『パイドロス』のギリシア語原文（Burnet の校訂。Perseus Digital Library の [274e](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0173:text=Phaedrus:section=274e)「μνήμης τε γὰρ καὶ σοφίας φάρμακον ηὑρέθη」「κρῖναι τίν᾽ ἔχει μοῖραν βλάβης τε καὶ ὠφελίας τοῖς μέλλουσι χρῆσθαι」と [275a](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0173:text=Phaedrus:section=275a)「τοῦτο γὰρ τῶν μαθόντων λήθην μὲν ἐν ψυχαῖς παρέξει」「οὔκουν μνήμης ἀλλὰ ὑπομνήσεως φάρμακον ηὗρες」。英訳では、ジョウエットは二度の薬の語を二度とも「specific」〔特効薬〕、ファウラーは二度とも「elixir」〔霊薬〕と訳している）／ジョウエットの英訳（[Project Gutenberg #1636](https://www.gutenberg.org/ebooks/1636)。本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/1/6/3/1636/1636.txt) の写しで確認。「a specific both for the memory and for the wit」「The specific which you have discovered is an aid not to memory, but to reminiscence」）／ファウラーの英訳（Loeb 1925。Perseus の [274e](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Phaedrus:section=274e)・[275a](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Phaedrus:section=275a)。「an elixir of memory and wisdom」「the ability to judge of their usefulness or harmfulness to their users belongs to another」「a power the opposite of that which they really possess. For this invention will produce forgetfulness」「an elixir not of memory, but of reminding」）。日本語は Claude の訳です
 
 </details>
 
@@ -180,15 +184,21 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 <!--OPEN-->
 
-<a id="cd-object"></a>ここまでの材料から、理解負債を AI に当ててみます。この章は、pjdhiro の見立てではなく、Claude が当ててみた仮説です。
+<a id="cd-object"></a>ここまでの材料から、理解負債を AI に当ててみます。この章は、Claude が当ててみた仮説です。
 
-キーガンの主体と客体の見方を借りると、AI の出力には二つの受け取り方がありそうです。一つは、出力を眺め、振り返り、扱える客体として受け取ることです。もう一つは、出力と一体になり、それに動かされる主体として受け取ることです。キーガンは、主体として一体になっているものには責任を持てない、と書いていました。理解負債が見えにくいのは、出力を客体にできないまま使っているからではないか、と仮に置きます。
+理解負債が見えにくいのは、AI の出力の一部を、眺められるものとして扱えないまま使っているからかもしれません。キーガンの主体と客体は、何年もかけて組み替わる心の形についての見方で、一回ごとの出力の受け取り方を書いたものではありません。ここでは、その見方を、短い時間の受け取り方に借りて当ててみます。すると、AI の出力との関わり方には、二つの面がありそうです。一つは、出力を眺め、振り返り、扱えるもの（客体）として持つ面です。もう一つは、出力と一体になって、それに動かされる面（キーガンの語では主体。ふつうの日本語の「主体的」とは向きが逆です）です。キーガンは、一体になっているものには責任を持てない、と書いていました。
 
-この受け取り方の違いを、実験で見た研究があります。ウォートン校のスティーヴン・ショウとギデオン・ネイヴは、AI の出力に、判断と努力と責任を委ねてしまう傾向を、認知の降伏（cognitive surrender）と名付けました。課題の一部を外の道具に任せる認知のオフロードでは、自分の推論は働いたままです。降伏では、AI の答えを確かめずに自分のものとして受け取る、と二人は分けています。事前登録した三つの実験（1,372 人）では、AI が誤った答えを返した試行の 73.2% で、参加者がその誤りに従いました。AI を使った人は、誤ったあとでも自信が上がっていました。
+この違いに近いものを、実験で測った研究があります。ウォートン校のスティーヴン・ショウとギデオン・ネイヴは、AI の出力に、判断と努力と責任を委ねてしまう傾向を、認知の降伏（cognitive surrender）と名付けました。課題の一部を外の道具に任せる認知のオフロードでは、自分の推論は働いたままです。降伏では、AI の答えを確かめずに、自分の推論の代わりに受け取る、と二人は分けています。事前登録した三つの実験（1,372 人）では、参加者が AI に尋ね、AI が誤った答えを返した試行の 73.2% で、参加者がその誤りに従いました。AI を使うと、誤ったあとでも自信が上がっていました。降伏の語は負けや弱さを思わせますが、二人の定義は、委ねる傾向を指していて、人の良し悪しの判定ではない、と読めます。
 
-オスマニは、2026 年 11 月の記事で、この語を使って、任せ方を一続きの帯として書いています。いちばん上は、AI に作業を任せても、結果を自分のものとして持っている状態です。真ん中は、道具の出力が自分の次の入力になり、仮説ではなくなった状態です。いちばん下が認知の降伏で、AI の出力が黙って自分のものになり、確かめる必要を感じなくなります。信頼が増すにつれて、人はこの帯を下へ流れていき、その移り変わりはめったに気づかれない、とオスマニは書きます。理解負債はこうして積もる、ともしています。
+オスマニは、AI への任せ方を一続きの帯と見て、信頼が増すと、人は気づかないうちに帯を下へ流れる、と書いています（2026 年 11 月の記事）。帯のいちばん上は、作業を任せても、結果を自分のものとして持っている状態です。真ん中は、道具の出力を、確かめる仮説としてでなく、そのまま次の作業の入力に使う状態です。いちばん下が認知の降伏で、AI の出力が黙って自分のものになり、確かめる必要を感じなくなります。理解負債はこうして積もる、とオスマニは書きます。
 
-キーガンの語を当てると、帯の上の端では出力が客体のまま残り、下の端では出力が主体になって、使う人を動かしている、と読めそうです。
+キーガンの語を当てると、帯の上の端では出力が眺められるもののまま残り、下の端では出力に使う人が動かされている、と読めそうです。帯は一続きなので、一回の使い方の中にも、眺められている所と、動かされている所が混ざっているのかもしれません。
+
+<details><summary>詳しく — 確かめずに受け取ることと、心の守り</summary>
+
+確かめずに受け取ること、誤ったあとでも自信が上がること、移り変わりに気づかないことは、心の守りの動きとしても読めるのかもしれません。現実の一部を認めない否認や、良い面だけを大きく見る理想化は、[心理的防衛機制とは](defense-mechanisms.html)で見ています。本人の中では信頼の感じのまま、別のものに頼っていることがあるのは、Love駆動開発の章「[信頼と似た感じは、なぜ見分けにくいのか](love-driven-dev.html#ldd-discern)」で見ています。ショウとネイヴも、オスマニも、この傾向を防衛の語では書いていません。ここで重ねたのは、このページの当てはめです。
+
+</details>
 
 <details><summary>出典</summary>
 
@@ -196,7 +206,7 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 </details>
 
-[Vibe to Code](vibe-to-code.html#vc-mirror) が引いた論文は、AI を確率の鏡と呼んでいました。AI は言葉をそのまま受け取って返すので、使う人は自分の言葉の曖昧さに向き合わされます。鏡として使えば、AI の出力は、自分を眺めるための客体になるのかもしれません。道具としてだけ使えば、出力は眺められないまま積もり、使う人を動かすのかもしれません。差を分けるのは、AI を道具として使うか、鏡として使うかではないか、と仮に置きます。
+同じ出力を、自分を眺める鏡としても使えます。読み物「[Vibe to Code](vibe-to-code.html#vc-mirror)」が引いた論文は、AI を確率の鏡と呼んでいました。AI は共感せず、言葉をそのまま受け取って返すので、使う人は自分の言葉の曖昧さに向き合わされる、という意味です。鏡として向き合うと、AI の出力は、自分を眺めるための客体になるのかもしれません。道具として使うことと、鏡として使うことは、一回の使い方の中で重なっているのかもしれません。出力のどこが眺められ、どこに動かされているかは、帯の上下のように動き、使う人の段階や、そのときの守りの強さでも変わりそうだ、と仮に置きます。
 
 ## 対処の手がかりと、これから起きること
 
@@ -206,27 +216,28 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 <a id="cd-coping"></a>この章には、これまでの対処を並べ、これから起きることの見通しを置く予定です。今あるのは、ここまでの章から出てくる手がかりだけです。
 
-ゴーマンは、小さく刻むこと、読みやすいコード、速い自動テストで、理解負債を抑えると書いています。ナウアは、理論を作り直すには、理論を持つ人のそばで働くことが要る、と書いていました。キーガンは、足りないのは知識の量でなく、違う仕方で知ることだ、としていました。三つとも、量を増やすことより、理解の仕方を変えることに向いているように見えます。
+ここまでに出てきた対処は、二つの向きに分かれて見えます。一つは、理解できる量に合わせて、作る量と速さを絞る向きです。ゴーマンは、AI の提案を自分が理解して同意するまで入れないこと、小さく刻んで理解する量を減らすこと、読みやすいコード、速い自動テストを挙げています。テストについては、古いコードのときと同じく、と書いています。もう一つは、理解の仕方を変える向きです。ナウアは、理論を受け継ぐには、理論を持つ人のそばで働くことが要る、と書いていました。キーガンは、もっと多く知ることだけでなく、違う仕方で知ることが求められる、としていました。二つの向きは、どちらか一つを選ぶものでなく、同じ差に両側から近づくものなのかもしれません。
 
-オスマニは、大きなコードの全体を頭に持ち続けることはもうできない、と書いています。そのうえで、理解が要るときに、その部分だけを AI に説明させて作り直すやり方を挙げ、この種の負債は、多くの技術者が思うより取り戻しやすい、としています。理論を持つ人のそばで働いて理論を作り直す、というナウアの蘇りを、AI を相手にして行っている形とも読めます。
+オスマニは、大きなコードの全体を頭に持ち続けることはもうできない、と書いています。そのうえで、理解が要るときに、その部分だけを AI に説明させて作り直すやり方を挙げ、この種の負債は、多くの技術者が思うより取り戻しやすい、としています。ナウアは、チームが解けたあとに文書だけから理論を立て直すことは厳密には不可能で、高くつき、元と違う理論になりうる、と書いていました。AI の説明が、理論を持つ人のそばで働くことの代わりになるのかは、まだ分かりません。
 
-一方で、Anthropic が自社のエンジニアと研究者を調べた報告は、監督の逆説（paradox of supervision）と呼ぶものを挙げています。Claude をうまく使うには監督が要り、Claude を監督するには、AI に頼りすぎると衰えるかもしれない、まさにそのコーディングの技能が要る、という形です。差を埋める盾として AI を使うほど、盾を使うための力が細るのかもしれません。pjdhiro の言う、矛と盾が同じ力を持つ、という形は、この逆説にも表れているように見えます。
+一方で、Anthropic が自社のエンジニアと研究者を調べた報告は、監督の逆説（paradox of supervision）と呼ぶものを挙げています。Claude（Anthropic の AI）をうまく使うには、人が監督することが要ります。その監督には、コーディングの技能が要ります。その技能は、AI に頼りすぎると衰えるかもしれない、まさにその技能です。差に対処する盾として AI を使うほど、盾を使うための力が細るのかもしれません。pjdhiro の言う、矛と盾が同じ能力を持つ形は、この逆説にも表れているように見えます。
 
 <details><summary>出典</summary>
 
-出典：Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。要るときに理解を作り直す段）／Huang ほか (2025)「[How AI is transforming work at Anthropic](https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic)」Anthropic、2025-12-02（企業の公式の頁の本文で確認。社員 132 人への調査・53 人へのインタビュー・社内の Claude Code の記録の分析。「supervising Claude requires the very coding skills that may atrophy from AI overuse」）
+出典：Gorman (2025)「[The AI-Ready Software Developer #10 – Comprehension Debt](https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/)」2025-10-26（本文で確認。「This is the main reason I don't let "AI" coding assistants directly affect my source code without running suggestions by me first.」「Working in small steps, solving one problem at a time, really helps here.」「And, just as with legacy code, the big one is fast automated tests.」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8) の再録 p.235（[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)。「program revival, that is reestablishing the theory of a program merely from the documentation, is strictly impossible」。書誌と写しは「理解負債とは、何と何の差か」の出典）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。要るときに理解を作り直す段）／Huang ほか (2025)「[How AI is transforming work at Anthropic](https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic)」Anthropic、2025-12-02（企業の公式の頁の本文で確認。社員 132 人への調査・53 人へのインタビュー・社内の Claude Code の記録の分析。「supervising Claude requires the very coding skills that may atrophy from AI overuse」）
 
 </details>
 
-これから起きることとしては、AI が差を広げる速さも、差を埋める力も、これまでより大きくなりそうです。どちらが先に育つかは、まだ起きていないことです。差が開く場面と、差が埋まる場面の両方が、同時に起きるのかもしれません。
+これから起きることとしては、AI が差を広げる速さも、差に対処する力も、これまでより大きくなりそうです。どちらが先に育つかは、まだ分かりません。差が開く場面と、差が埋まる場面が、同時に起きるのかもしれません。分からないまま使うなら、どこが自分の理解の外に積もっているかを、要るときに確かめ直せる力を残しておけるかが、問われるのかもしれません。
 
 ## 保持論点
 
-- 理解負債の語より前に、同じ差を別の語で呼んできた分野は、ほかにあるのか。
-- 理解負債は、返せるものなのか。返すとしたら、誰が、何で返すのか。
+- 理解負債と呼ばれた差の、ほかの面は、どんな分野のどんな語の中に見つかるのか。
+- 理解負債は、返せるものなのか。返すとしたら、誰が、何で返すのか。返さずに抱えたまま進むことは、どんなときに起きるのか。
 - イノベーションのジレンマの差は、どう返されてきたのか。
 - キーガンの言う、生活のカリキュラムが求める心と育った心との差は、どんな対処で埋まってきたのか。
 - 理解しないまま超えたものは、いつ、どんな形で表に出るのか。
-- 差を分けるのは、AI を道具として使うか、鏡として使うかなのか。
-- 認知の降伏の帯を下へ流れていくことは、どこで止められるのか。
+- AI の出力のどこが眺められ、どこに動かされているかは、何で変わるのか。
+- 認知の降伏の帯を下へ流れていくことは、どんなときに起き、どんなときに戻るのか。
+- AI の説明は、理論を持つ人のそばで働くことの代わりになるのか。
 - AI が差を広げる力と、差を埋める力は、どちらが速く育つのか。
