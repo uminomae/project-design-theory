@@ -1,7 +1,7 @@
 // 一覧のページの絞り込み。カードは HTML に書いてあり、これは並べ替えと出し入れだけをする。
-//   カード：<li data-date="YYYY-MM-DDTHH:MM+09:00（作った日時。時刻の無い YYYY-MM-DD もある）" data-stage="種|推敲中|まとめ|（空）" data-tags="タグ1 タグ2" data-text="題 概要">
+//   カード：<li data-date="YYYY-MM-DDTHH:MM+09:00（作った日時。時刻の無い YYYY-MM-DD もある）" data-stage="思いつき|推敲中|まとめ|（空）" data-tags="タグ1 タグ2" data-text="題 概要">
 //   URL：?stage=状態|all&tag=タグ&q=語&sort=new|old（選んだ状態をリンクで渡せる）
-//   種は、何も絞り込んでいない一覧では隠す（stage・tag・q のどれも無いとき）。種の札か「すべての状態」（stage=all）で見える（2026-11-29）
+//   思いつきは、何も絞り込んでいない一覧では隠す（stage・tag・q のどれも無いとき）。思いつきの札か「すべての状態」（stage=all）で見える（2026-11-29）
 // script が動かなくても、カードは新しい順で全部見える。
 (function () {
   document.addEventListener("DOMContentLoaded", function () {
@@ -12,7 +12,7 @@
     var sort = document.querySelector("[data-bl-sort]");
     var chipsBox = document.querySelector("[data-bl-chips]");
     var stagesBox = document.querySelector("[data-bl-stages]");
-    var STAGES = ["種", "推敲中", "まとめ"];
+    var STAGES = ["思いつき", "推敲中", "まとめ"];
     var status = document.querySelector("[data-bl-status]");
     var empty = document.querySelector("[data-bl-empty]");
 
@@ -23,7 +23,7 @@
     items.forEach(function (li) { tagsOf(li).forEach(function (t) { count[t] = (count[t] || 0) + 1; }); });
     var tags = Object.keys(count).sort(function (a, b) { return count[b] - count[a] || a.localeCompare(b, "ja"); });
 
-    // 状態の札（記事に出てくる状態だけ、種 → 推敲中 → まとめ の順）
+    // 状態の札（記事に出てくる状態だけ、思いつき → 推敲中 → まとめ の順）
     var stageCount = {};
     items.forEach(function (li) { var s = li.getAttribute("data-stage"); if (s) stageCount[s] = (stageCount[s] || 0) + 1; });
     var stages = STAGES.filter(function (s) { return stageCount[s]; });
@@ -56,7 +56,7 @@
     }
     if (stagesBox) {
       if (stages.length) {
-        if (stageCount["種"]) {
+        if (stageCount["思いつき"]) {
           var allChip = stageChip("all", items.length);
           allChip.firstChild.textContent = "すべての状態";
           stagesBox.appendChild(allChip);
@@ -85,7 +85,7 @@
       return b;
     }
     if (chipsBox) {
-      // 「すべて」は数を出さない（何も絞り込んでいない一覧は種を隠すので、記事の数と合わなくなる）
+      // 「すべて」は数を出さない（何も絞り込んでいない一覧は思いつきを隠すので、記事の数と合わなくなる）
       chipsBox.appendChild(chip("", "すべて", null));
       tags.forEach(function (t) { chipsBox.appendChild(chip(t, "#" + t, count[t])); });
     }
@@ -133,11 +133,11 @@
       });
       var shown = 0;
       var hidSeeds = 0;
-      // 何も絞り込んでいない一覧では、種を隠す
+      // 何も絞り込んでいない一覧では、思いつきを隠す
       var hideSeeds = !state.stage && !state.tag && !words.length;
       sorted.forEach(function (li) {
         var text = ((li.getAttribute("data-text") || "") + " " + tagsOf(li).join(" ")).toLowerCase();
-        var seedHidden = hideSeeds && li.getAttribute("data-stage") === "種";
+        var seedHidden = hideSeeds && li.getAttribute("data-stage") === "思いつき";
         if (seedHidden) hidSeeds++;
         var ok = !seedHidden &&
           (!state.stage || state.stage === "all" || li.getAttribute("data-stage") === state.stage) &&
@@ -160,7 +160,7 @@
       if (status) {
         var label = (state.stage && state.stage !== "all" ? state.stage + " の" : "") + (state.tag ? "#" + state.tag + " の" : "");
         status.textContent = (label ? label + "記事 " : "記事 ") + shown + " 件" +
-          (hidSeeds ? "（種の " + hidSeeds + " 件は隠しています。「すべての状態」か「種」で見られます）" : "");
+          (hidSeeds ? "（思いつきの " + hidSeeds + " 件は隠しています。「すべての状態」か「思いつき」で見られます）" : "");
       }
       if (empty) empty.hidden = shown !== 0;
       updateAsk();

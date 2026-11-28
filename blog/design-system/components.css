@@ -167,7 +167,7 @@
   color: var(--bl-bg);
 }
 .bl-chip__count { opacity: 0.7; margin-left: 0.3em; font-variant-numeric: tabular-nums; }
-/* 状態の札（種・推敲中・まとめ・すべての状態）：タグの札（藍の丸い札）と分けて、墨の長四角にする */
+/* 状態の札（思いつき・推敲中・まとめ・すべての状態）：タグの札（藍の丸い札）と分けて、墨の長四角にする */
 .bl-chip--stage {
   border-radius: var(--bl-radius);
   border-color: var(--bl-ink-sub);
@@ -343,7 +343,7 @@ a.bl-tag:hover { background: var(--bl-accent); color: var(--bl-bg); }
   color: var(--bl-mark);
 }
 
-/* ---------- 記事の状態（種・推敲中・まとめ）と更新日 ---------- */
+/* ---------- 記事の状態（思いつき・推敲中・まとめ）と更新日 ---------- */
 
 /* 状態の印。記事の頭と一覧のカードに出す。data-status で色を分ける */
 .bl-status {
