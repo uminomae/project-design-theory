@@ -88,6 +88,11 @@ OG_PREFIX = "https://uminomae.github.io/project-design-theory/blog/assets/thumbs
 OG_EXT = (".png", ".jpg", ".jpeg")
 
 
+# アクセス解析（Google Analytics）の id。サイトのほかのページ（pd/index.html ほか）と同じもの。
+# 記事・一覧・雛形の <head> の頭に、手元（localhost）では読み込まない形で置く（2026-11-29・blog に無かった）
+GA_ID = "G-X5WQCB3JYT"
+
+
 def image_size(path):
     """PNG・JPG の幅と高さを、ファイルの頭から読む（標準だけで）。読めなければ None。"""
     data = path.read_bytes()
@@ -141,6 +146,8 @@ def read_post(path, problems):
 
     if "{{" in text:
         bad("雛形の {{…}} が残っている")
+    if GA_ID not in text:
+        bad(f"アクセス解析のタグ（{GA_ID}）が無い。雛形の <head> の頭の <script> を写す")
     if not title:
         bad("og:title が無い")
     if not desc:
@@ -208,6 +215,8 @@ def main():
     index = INDEX.read_text(encoding="utf-8")
     if index.count(START) != 1 or index.count(END) != 1:
         problems.append(f"{INDEX.relative_to(REPO)}: 印 {START} と {END} が一つずつ無い")
+    if GA_ID not in index:
+        problems.append(f"{INDEX.relative_to(REPO)}: アクセス解析のタグ（{GA_ID}）が無い")
     ih = Head()
     ih.feed(index)
     for key in ("og:title", "og:description", "og:image"):
