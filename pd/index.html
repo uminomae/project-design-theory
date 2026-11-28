@@ -265,6 +265,15 @@
                     <p data-i18n-key="hero.notice"><a href="./reader/love-driven-dev.html">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>
                     ここでいうプロジェクトは「やること（Doing）」だけでなく「起きていること（Being）」まで含む出来事です。</p>
                 </div>
+                <!-- このサイトについて Claude に質問する（探す・意味を聞く・読む順を相談する）：claude.ai のチャットを、問いとこのサイトの URL を入れて開く（src/ui/site-search.js が問いを作る）。JS が動かないときは、問いだけを渡す -->
+                <form class="site-search" data-site-search role="search" action="https://claude.ai/new" method="get" target="_blank" rel="noopener">
+                    <label class="site-search__label glow-heading" for="site-search-q" data-i18n-key="search.label">このサイトについて、Claude に質問する</label>
+                    <div class="site-search__row">
+                        <input id="site-search-q" class="site-search__input" type="search" name="q" autocomplete="off">
+                        <button type="submit" class="site-search__button" data-i18n-key="search.button">聞く</button>
+                    </div>
+                    <p class="site-search__note glow-text" data-i18n-key="search.note">ページを探す・言葉の意味を聞く・読む順を相談するなど。claude.ai のチャットが開き、Claude がこのサイトを読んで答えます（claude.ai のアカウントが要ります）。</p>
+                </form>
                 <details class="misconception">
                     <summary class="glow-heading" data-i18n-key="love.faq.summary">よくある誤解</summary>
                     <div class="misconception-body prose-block glow-text section-prose" data-i18n-key="love.faq.body">

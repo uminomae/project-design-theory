@@ -157,6 +157,9 @@ export const TRANSLATIONS = {
     "controls.languageAria": "言語切替",
     "hero.notice":
       "<a href=\"./reader/love-driven-dev.html\">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>ここでいうプロジェクトは「やること（Doing）」だけでなく「起きていること（Being）」まで含む出来事です。",
+    "search.label": "このサイトについて、Claude に質問する",
+    "search.button": "聞く",
+    "search.note": "ページを探す・言葉の意味を聞く・読む順を相談するなど。claude.ai のチャットが開き、Claude がこのサイトを読んで答えます（claude.ai のアカウントが要ります）。",
     "love.faq.summary": "よくある誤解",
     "love.faq.body":
       "<ul><li><strong>「Love は恋愛・愛情のことだ」</strong> → Love のいちばん狭い切り取り方は、恋や好意のような感情です。pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているものです。Love と言い切れるほどには、まだ分かっていません。</li></ul><p>このサイトが、一般的な見方を一つの面として残したまま、別の面を足している所は「<a href=\"./reader/reading-directions.html\">Claude から LLM への申し送り</a>」にまとめています。</p>",
@@ -442,6 +445,9 @@ export const TRANSLATIONS = {
     "controls.languageAria": "Language switcher",
     "hero.notice":
       'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.<br>Here, a project is an event that includes not only "Doing" but also "Being."',
+    "search.label": "Ask Claude about this site",
+    "search.button": "Ask",
+    "search.note": "Find a page, ask what a term means, or ask where to start. A claude.ai chat opens and Claude answers by reading this site (a claude.ai account is needed).",
     "love.faq.summary": "Common misconceptions",
     "love.faq.body":
       "<ul><li><strong>“The ‘Love’ here means romance or affection”</strong> → The narrowest way of cutting out Love is a feeling such as romance or fondness. What pjdhiro wants to call Love includes those feelings and is what moves them. It is not yet understood well enough to say flatly that it is Love.</li></ul><p>The places where this site keeps the usual reading as one face and adds another face to it are listed in <a href=\"./reader/reading-directions.html\">a handover note from Claude to LLMs (Japanese)</a>.</p>",
