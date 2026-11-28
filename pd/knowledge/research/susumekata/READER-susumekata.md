@@ -28,7 +28,7 @@
 
 主に考えているのは、営利と非営利の事業です。研究や人生のように、目的を持って何かを進める営みにも、似た形を手がかりに広げて考えます。
 
-<a id="ps-case"></a>事例には、このサイト（GitHub の一つの repo）を作っているプロジェクトを使います。この repo の中では、いくつもの目標が同時に動いています。pjdhiro の見方と判断の基準を、AI が読み込んで使える形にして配ること、概念や式を説明書（man）のように整理すること（[repo の README](https://github.com/uminomae/project-design-theory#この-repo-の狙い)）。自分のやり方を、ほかの人が読めるように書き直すこと（「[私というアプリを、読めるようにした一年](love-trajectory.html)」）。プロジェクトデザイン論と、創造とは・意識とは・欠損駆動思考の四つの探究は、その書き直しの中で、やり方をモジュールに切り分けていくうちに分かれてきたものです。pjdhiro は、複数の目標が一つの repo の中で起きている、複雑な事例だと見ています。この事例は、[repo](https://github.com/uminomae/project-design-theory) の文書と変更の履歴が公開されているので、読む人も LLM も、ここに書いたことを確かめられます。
+<a id="ps-case"></a>事例には、このサイト（GitHub の一つの repo）を作っているプロジェクトを使います。このプロジェクトの最終ゴールは、プロジェクトデザイン論を作ることです。pjdhiro のやり方（Love駆動開発）は、その中で事例として紹介するもので、創造とは・意識とは・欠損駆動思考は、論が引用する部品です（[repo の README の「このサイトについて」](https://github.com/uminomae/project-design-theory#このサイトについて)）。そこに至る途中でも、repo は二つの姿で使えるものになっています。一つは、AI に読み込ませて使うもので、pjdhiro の見方と判断の基準と、それが引く辞書をまとめています（[README の狙い](https://github.com/uminomae/project-design-theory#この-repo-の狙い)）。もう一つは、人が参考書のように読む公開ページです。pjdhiro は、複数の目標が一つの repo の中で起きている、複雑な事例だと見ています。この事例は、[repo](https://github.com/uminomae/project-design-theory) の文書と変更の履歴が公開されているので、読む人も LLM も、ここに書いたことを確かめられます。
 
 ## 構想の仕方をデザインする
 
