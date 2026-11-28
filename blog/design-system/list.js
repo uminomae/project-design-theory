@@ -1,6 +1,7 @@
 // 一覧のページの絞り込み。カードは HTML に書いてあり、これは並べ替えと出し入れだけをする。
 //   カード：<li data-date="YYYY-MM-DDTHH:MM+09:00（作った日時。時刻の無い YYYY-MM-DD もある）" data-stage="種|推敲中|まとめ|（空）" data-tags="タグ1 タグ2" data-text="題 概要">
-//   URL：?stage=状態&tag=タグ&q=語&sort=new|old（選んだ状態をリンクで渡せる）
+//   URL：?stage=状態|all&tag=タグ&q=語&sort=new|old（選んだ状態をリンクで渡せる）
+//   種は、何も絞り込んでいない一覧では隠す（stage・tag・q のどれも無いとき）。種の札か「すべての状態」（stage=all）で見える（2026-11-29）
 // script が動かなくても、カードは新しい順で全部見える。
 (function () {
   document.addEventListener("DOMContentLoaded", function () {
@@ -35,7 +36,7 @@
       sort: params.get("sort") === "old" ? "old" : "new"
     };
     if (state.tag && !count[state.tag]) state.tag = "";
-    if (state.stage && !stageCount[state.stage]) state.stage = "";
+    if (state.stage && state.stage !== "all" && !stageCount[state.stage]) state.stage = "";
 
     function stageChip(name, n) {
       var b = document.createElement("button");
@@ -54,7 +55,14 @@
       return b;
     }
     if (stagesBox) {
-      if (stages.length) stages.forEach(function (s) { stagesBox.appendChild(stageChip(s, stageCount[s])); });
+      if (stages.length) {
+        if (stageCount["種"]) {
+          var allChip = stageChip("all", items.length);
+          allChip.firstChild.textContent = "すべての状態";
+          stagesBox.appendChild(allChip);
+        }
+        stages.forEach(function (s) { stagesBox.appendChild(stageChip(s, stageCount[s])); });
+      }
       else stagesBox.hidden = true;
     }
 
@@ -77,7 +85,8 @@
       return b;
     }
     if (chipsBox) {
-      chipsBox.appendChild(chip("", "すべて", items.length));
+      // 「すべて」は数を出さない（何も絞り込んでいない一覧は種を隠すので、記事の数と合わなくなる）
+      chipsBox.appendChild(chip("", "すべて", null));
       tags.forEach(function (t) { chipsBox.appendChild(chip(t, "#" + t, count[t])); });
     }
 
@@ -123,9 +132,15 @@
         return state.sort === "old" ? d : -d;
       });
       var shown = 0;
+      var hidSeeds = 0;
+      // 何も絞り込んでいない一覧では、種を隠す
+      var hideSeeds = !state.stage && !state.tag && !words.length;
       sorted.forEach(function (li) {
         var text = ((li.getAttribute("data-text") || "") + " " + tagsOf(li).join(" ")).toLowerCase();
-        var ok = (!state.stage || li.getAttribute("data-stage") === state.stage) &&
+        var seedHidden = hideSeeds && li.getAttribute("data-stage") === "種";
+        if (seedHidden) hidSeeds++;
+        var ok = !seedHidden &&
+          (!state.stage || state.stage === "all" || li.getAttribute("data-stage") === state.stage) &&
           (!state.tag || tagsOf(li).indexOf(state.tag) !== -1) &&
           words.every(function (w) { return text.indexOf(w.replace(/^#/, "")) !== -1; });
         li.hidden = !ok;
@@ -143,8 +158,9 @@
         });
       }
       if (status) {
-        var label = (state.stage ? state.stage + " の" : "") + (state.tag ? "#" + state.tag + " の" : "");
-        status.textContent = (label ? label + "記事 " : "記事 ") + shown + " 件";
+        var label = (state.stage && state.stage !== "all" ? state.stage + " の" : "") + (state.tag ? "#" + state.tag + " の" : "");
+        status.textContent = (label ? label + "記事 " : "記事 ") + shown + " 件" +
+          (hidSeeds ? "（種の " + hidSeeds + " 件は隠しています。「すべての状態」か「種」で見られます）" : "");
       }
       if (empty) empty.hidden = shown !== 0;
       updateAsk();
