@@ -7,7 +7,7 @@
 記事の正本は、記事の頭の meta だけ：
   og:title（題）・description（概要）・og:image（サムネイル。assets/thumbs/ の 1200×630 の .png・.jpg）
   article:published_time（記事を作った日時 YYYY-MM-DDTHH:MM+09:00。時刻の無い YYYY-MM-DD も読む）・article:tag（タグ。一つにつき一行）
-  bl:status（状態。種・推敲中・まとめ のどれか。日記など状態を持たない記事は書かない）
+  bl:status（状態。思いつき・推敲中・まとめ のどれか。日記など状態を持たない記事は書かない）
   article:modified_time（更新日 YYYY-MM-DD。直したときだけ）
 カードは作った日時の新しい順（同じ日時はファイル名の逆順）に、index.html の
 <!-- BLOG-CARDS:START --> と <!-- BLOG-CARDS:END --> のあいだへ置く。
@@ -29,7 +29,7 @@ START = "<!-- BLOG-CARDS:START -->"
 END = "<!-- BLOG-CARDS:END -->"
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 PUBLISHED = re.compile(r"^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}[+-]\d{2}:\d{2})?$")
-STAGES = ("種", "推敲中", "まとめ")
+STAGES = ("思いつき", "推敲中", "まとめ")
 
 
 class Head(HTMLParser):
