@@ -84,6 +84,11 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 - Status: under construction. Written by Claude; pjdhiro's views are quoted and marked.
 - English version: https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html — "What Is Psychological Safety", translated by Claude from the Japanese version 1.000 (2026-11-14). The Japanese page may be newer.
 
+### 自己実現とは
+- URL: https://uminomae.github.io/project-design-theory/reader/self-realization.html
+- One-line: What is it that becomes real in self-realization? The page traces the word (British idealist ethics, the 1895 Japanese translation, Goldstein, Jung's individuation, Maslow) and sets pjdhiro's view — self-realization is the self as it is appearing in reality: accepting weakness, badness and anxiety, recognizing oneself, and then a self without defenses appears — beside theories read in the original texts (Jung, Ryff, Ellis, Morita, Goldstein, ACT, Neff, Rogers, Beisser, Maslow 1956, Winnicott, self-affirmation research). Theories not yet checked against the original text are kept apart in a "still under investigation" section.
+- Status: under construction. Written by Claude; pjdhiro's views are quoted and marked.
+
 ### メタ認知とは
 - URL: https://uminomae.github.io/project-design-theory/reader/metacognition.html
 - One-line: Is seeing oneself the same work as seeing through another's eyes? Metacognition (Flavell 1979) is set as self-objectification — what one was embedded in becomes an object (Kegan's subject–object) — and distinguished from perspective taking (Davis 1980). Mead (1934) shows why the two blur: one becomes an object to oneself by taking others' attitudes. pjdhiro's view: perspective taking is growth for one developmental stage and stagnation for those who have reached it. Ends with a common pattern of confusing the two.
