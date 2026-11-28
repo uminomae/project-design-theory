@@ -81,6 +81,18 @@
       tags.forEach(function (t) { chipsBox.appendChild(chip(t, "#" + t, count[t])); });
     }
 
+    // 「Claude に聞く」：claude.ai のチャットを、問いと一覧の URL を入れて開く（?q= に問いを渡す）
+    var ask = document.querySelector("[data-bl-ask]");
+    var BLOG_URL = "https://uminomae.github.io/project-design-theory/blog/";
+    function updateAsk() {
+      if (!ask) return;
+      var w = state.q.trim();
+      var prompt = w
+        ? "このブログの記事から、「" + w + "」に関わるものを探して、記事の題と URL を挙げてください。\n" + BLOG_URL
+        : "このブログの記事の一覧を読んで、どんな記事があるかを教えてください。\n" + BLOG_URL;
+      ask.href = "https://claude.ai/new?q=" + encodeURIComponent(prompt);
+    }
+
     if (q) {
       q.value = state.q;
       q.addEventListener("input", function () { state.q = q.value; render(true); });
@@ -133,6 +145,7 @@
         status.textContent = (label ? label + "記事 " : "記事 ") + shown + " 件";
       }
       if (empty) empty.hidden = shown !== 0;
+      updateAsk();
       if (push) {
         var p = new URLSearchParams();
         if (state.stage) p.set("stage", state.stage);
