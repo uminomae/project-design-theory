@@ -5,13 +5,13 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 工事中の章（設計の章の一部）があるが、index する（Issue #218 の SEO の項目。sitemap.xml・llms.txt・llms-full.txt に入れた）
+  - 書き直したあと pjdhiro が見るまで noindex。外すときに sitemap.xml・llms.txt・llms-full.txt に入れる
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  この文書は「プロジェクトデザインの進め方」のページです（一部工事中）。プロジェクトデザインの進め方を、考える順番（構想する → 設計する → 実行する → 振り返って次の構想へ）に沿って一枚にまとめた入口のページ。各段を、やること（Doing）・起きていること（Being）・引かれて起きてしまうこと（Falling）の三つの視点で見て、詳しいことは「構想とは」「意思決定とは」「Love駆動開発と呼びたいもの β」ほかのページへつなぐ。並びは考える順番で、実際には折り返しながら同時に進み、振り返りは螺旋のように次の構想へつながる。
+  この文書は「プロジェクトデザインの進め方」のページです（一部工事中）。プロジェクトの構想・設計・実行の段階を一つずつ対象として指さし、それぞれの仕方を構想し、設計し、実行してフィードバックする、入れ子（メタ）の営みとして、プロジェクトデザインの進め方を一枚にまとめた入口のページ。章は、プロジェクトデザインとは・構想の仕方をデザインする・設計の仕方をデザインする・実行の仕方をデザインする・まとめ。段階を順に進めることは指さされる対象の側にあり、フィードバックは段階の仕方を書き換え、螺旋のように次の構想へつながる。実行してフィードバックするところで、Being（起きていること）と Falling（引かれて起きてしまうこと）を受け取る。詳しいことは「構想とは」「意思決定とは」「Love駆動開発と呼びたいもの β」ほかのページへつなぐ。
   本文は Claude が、このサイトの読み物の今の答えをつないで書いた道案内で、各章の中身は一文とリンクで呼んでいる。pjdhiro の見方は「pjdhiro は〜と見ています」と帰属を付けて書き、本人の言葉は小窓で読み込む Love駆動開発の段にある。
   文責は Claude。
   ============================================================================
@@ -32,18 +32,19 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
     <title>プロジェクトデザインの進め方｜プロジェクトデザイン論</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/susumekata.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="プロジェクトデザインの進め方を、考える順番（構想する・設計する・実行する・振り返って次の構想へ）で一枚にまとめた入口。各段を、やること・起きていること・引かれて起きてしまうことの三つの視点で見て、詳しい読み物へつなぐ。">
+    <meta name="description" content="プロジェクトデザインとは何をすることか。構想・設計・実行の段階を一つずつ指さし、それぞれの仕方を構想し、設計し、実行してフィードバックする、入れ子の営みとして一枚にまとめた入口。">
     <meta property="og:title" content="プロジェクトデザインの進め方">
-    <meta property="og:description" content="プロジェクトデザインの進め方を、考える順番（構想する・設計する・実行する・振り返って次の構想へ）で一枚にまとめた入口。各段を、やること・起きていること・引かれて起きてしまうことの三つの視点で見て、詳しい読み物へつなぐ。">
+    <meta property="og:description" content="プロジェクトデザインとは何をすることか。構想・設計・実行の段階を一つずつ指さし、それぞれの仕方を構想し、設計し、実行してフィードバックする、入れ子の営みとして一枚にまとめた入口。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/susumekata.html">
     <meta property="og:site_name" content="Project Design">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="プロジェクトデザインの進め方">
-    <meta name="twitter:description" content="プロジェクトデザインの進め方を、考える順番（構想する・設計する・実行する・振り返って次の構想へ）で一枚にまとめた入口。各段を、やること・起きていること・引かれて起きてしまうことの三つの視点で見て、詳しい読み物へつなぐ。">
+    <meta name="twitter:description" content="プロジェクトデザインとは何をすることか。構想・設計・実行の段階を一つずつ指さし、それぞれの仕方を構想し、設計し、実行してフィードバックする、入れ子の営みとして一枚にまとめた入口。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-29">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -67,9 +68,9 @@
         {
           "@type": "Article",
           "headline": "プロジェクトデザインの進め方",
-          "alternativeHeadline": "プロジェクトデザインとは — 構想・設計・実行・振り返りを、考える順番で",
-          "description": "プロジェクトデザインの進め方を、考える順番（構想する → 設計する → 実行する → 振り返って次の構想へ）に沿って一枚にまとめた入口のページ。各段を、やること（Doing）・起きていること（Being）・引かれて起きてしまうこと（Falling）の三つの視点で見て、詳しいことは「構想とは」「意思決定とは」「Love駆動開発と呼びたいもの β」ほかのページへつなぐ。並びは考える順番で、実際には折り返しながら同時に進み、振り返りは螺旋のように次の構想へつながる。",
-          "keywords": "プロジェクトデザイン, プロジェクトデザインとは, プロジェクトの進め方, 構想とは, 設計, 実行, 振り返り, 意思決定, Doing, Being, Falling, Love駆動開発, プロジェクトデザイン論",
+          "alternativeHeadline": "プロジェクトデザインとは — 構想・設計・実行の仕方を、入れ子でデザインする",
+          "description": "プロジェクトの構想・設計・実行の段階を一つずつ対象として指さし、それぞれの仕方を構想し、設計し、実行してフィードバックする、入れ子（メタ）の営みとして、プロジェクトデザインの進め方を一枚にまとめた入口のページ。章は、プロジェクトデザインとは・構想の仕方をデザインする・設計の仕方をデザインする・実行の仕方をデザインする・まとめ。段階を順に進めることは指さされる対象の側にあり、フィードバックは段階の仕方を書き換え、螺旋のように次の構想へつながる。実行してフィードバックするところで、Being（起きていること）と Falling（引かれて起きてしまうこと）を受け取る。詳しいことは「構想とは」「意思決定とは」「Love駆動開発と呼びたいもの β」ほかのページへつなぐ。",
+          "keywords": "プロジェクトデザイン, プロジェクトデザインとは, プロジェクトの進め方, プロジェクトマネジメント, 構想とは, 設計, 実行, フィードバック, メタ, 意思決定, Doing, Being, Falling, Love駆動開発, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
           "inLanguage": "ja",
@@ -79,11 +80,10 @@
           "about": [{"@type": "Thing", "name": "プロジェクトデザイン"}, {"@type": "Thing", "name": "プロジェクトの進め方"}],
           "hasPart": [
             {"@type": "WebPageElement", "position": 1, "name": "プロジェクトデザインとは", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-intro"},
-            {"@type": "WebPageElement", "position": 2, "name": "構想するとは、何をすることか", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-kousou"},
-            {"@type": "WebPageElement", "position": 3, "name": "設計するとは、何をすることか", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-sekkei"},
-            {"@type": "WebPageElement", "position": 4, "name": "実行するとは、何をすることか", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-jikkou"},
-            {"@type": "WebPageElement", "position": 5, "name": "振り返ると、何が次の構想になるのか", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-furikaeri"},
-            {"@type": "WebPageElement", "position": 6, "name": "まとめ", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-matome"}
+            {"@type": "WebPageElement", "position": 2, "name": "構想の仕方をデザインする", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-kousou"},
+            {"@type": "WebPageElement", "position": 3, "name": "設計の仕方をデザインする", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-sekkei"},
+            {"@type": "WebPageElement", "position": 4, "name": "実行の仕方をデザインする", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-jikkou"},
+            {"@type": "WebPageElement", "position": 5, "name": "まとめ", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-matome"}
           ],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。帰属を付けて書いた見方"},
@@ -101,7 +101,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「プロジェクトデザインの進め方」のページです（一部工事中）。プロジェクトデザインの進め方を、考える順番（構想する → 設計する → 実行する → 振り返って次の構想へ）に沿って一枚にまとめた入口のページ。各段を、やること（Doing）・起きていること（Being）・引かれて起きてしまうこと（Falling）の三つの視点で見て、詳しいことは「構想とは」「意思決定とは」「Love駆動開発と呼びたいもの β」ほかのページへつなぐ。並びは考える順番で、実際には折り返しながら同時に進み、振り返りは螺旋のように次の構想へつながる。</p>
+        <p>これは「プロジェクトデザインの進め方」のページです（一部工事中）。プロジェクトの構想・設計・実行の段階を一つずつ対象として指さし、それぞれの仕方を構想し、設計し、実行してフィードバックする、入れ子（メタ）の営みとして、プロジェクトデザインの進め方を一枚にまとめた入口のページ。章は、プロジェクトデザインとは・構想の仕方をデザインする・設計の仕方をデザインする・実行の仕方をデザインする・まとめ。段階を順に進めることは指さされる対象の側にあり、フィードバックは段階の仕方を書き換え、螺旋のように次の構想へつながる。実行してフィードバックするところで、Being（起きていること）と Falling（引かれて起きてしまうこと）を受け取る。詳しいことは「構想とは」「意思決定とは」「Love駆動開発と呼びたいもの β」ほかのページへつなぐ。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -112,7 +112,7 @@
             </div>
             <header class="reader-hero">
                 <h1>プロジェクトデザインの進め方</h1>
-                <p class="reader-subtitle">構想する・設計する・実行する・振り返る、を考える順番で</p>
+                <p class="reader-subtitle">構想・設計・実行の仕方を、入れ子でデザインする</p>
                 <p class="reader-meta">
                     最終更新: <!--UPDATED--> ／ 状態: 一部工事中<br>
                     <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/susumekata/READER-susumekata.md">正本 (GitHub)</a>

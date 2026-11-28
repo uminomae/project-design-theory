@@ -64,12 +64,6 @@ A phenomenon where relationships, emotions, and intent become the driving forces
 
 Public explainer pages, written to be uniquely readable by LLMs without external context. Each states its verification status honestly, including retracted readings.
 
-### プロジェクトデザインの進め方
-- URL: https://uminomae.github.io/project-design-theory/reader/susumekata.html
-- One-line: A textbook-style entry page that puts Project Design Theory in the order of thinking: introduction (what project design is) → envisioning → designing → executing → looking back, toward the next vision → summary. The order is the order of thinking, not the order in which things happen; in practice the steps fold back and run at the same time, and looking back leads to the next vision like a spiral, not a closed cycle. Each chapter is seen from the three viewpoints of the home page — Doing (what we do), Being (what is happening), Falling (what happens as we are drawn in) — only where they fit, not as a grid. Each chapter calls the existing pages in one sentence and a link instead of copying them (What Is Kōsō, What Is Decision-Making, What I Want to Call Love-Driven Development β, Psychological Safety, Anxiety, Defense Mechanisms, Kesson-Driven Thinking).
-- Chapters (anchors): #ps-intro what project design is / #ps-kousou what envisioning is / #ps-sekkei what designing is / #ps-jikkou what executing is / #ps-furikaeri what looking back turns into the next vision / #ps-matome summary.
-- Status: partly under construction (how to design the way of proceeding itself, in the designing chapter). Written by Claude as a guide; pjdhiro's views are attributed, and his words are on the linked pages.
-
 ### なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説
 - URL: https://uminomae.github.io/project-design-theory/reader/three-and-seven.html
 - One-line: From the felt experience "teams work best at 3, cap at 7" and a two-axis view of consciousness, the page asks whether "multiplicative management" could literally be rotation multiplication — and walks the ladder of division algebras (ℝ→ℂ→ℍ→𝕆, Hurwitz's theorem) against team-size research, keeping theorem / strong reading / weak reading strictly separated.
