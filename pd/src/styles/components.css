@@ -224,6 +224,13 @@
 .site-search__button {
     cursor: pointer;
     white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.site-search__icon {
+    flex: none;
 }
 
 .site-search__input:focus,
