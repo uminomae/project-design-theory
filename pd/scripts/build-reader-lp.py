@@ -1442,6 +1442,26 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
         # flow 型（DESIGN-RULES §13）: 一枚ガラスカラム上なので glow クラスは付けない。
         # 表は garage 型の横スクロール枠、引用はコールアウト、MD の畳みは .acc カードに
         html = re.sub(r"(<table\b.*?</table>)", r'<div class="tablewrap">\1</div>', html, flags=re.S)
+        # 狭い幅で行を積む表（.ks-stack など）が列の名を出せるよう、各セルに見出しの文字を data-label で持たせる。
+        # CSS に列の名を書き込むと、ほかのページの表に別の表の列の名が出る（2026-11-29・理解負債のページで構想とはの列の名が出た）
+        def _label_cells(m):
+            table = m.group(0)
+            heads = [
+                htmllib.escape(htmllib.unescape(re.sub(r"<[^>]+>", "", h)).strip(), quote=True)
+                for h in re.findall(r"<th\b[^>]*>(.*?)</th>", table, flags=re.S)
+            ]
+            if not heads:
+                return table
+            def _row(rm):
+                cells = iter(heads)
+                def _td(cm):
+                    label = next(cells, None)
+                    if label is None or "data-label" in cm.group(1):
+                        return cm.group(0)
+                    return f'<td{cm.group(1)} data-label="{label}">'
+                return re.sub(r"<td(\b[^>]*)>", _td, rm.group(0))
+            return re.sub(r"<tr\b.*?</tr>", _row, table, flags=re.S)
+        html = re.sub(r"<table\b.*?</table>", _label_cells, html, flags=re.S)
         html = html.replace("<blockquote>", '<blockquote class="reader-callout">')
         # pjdhiro 本人の言葉（「pjdhiro の問い：」等で始まる段落）は gravity-love と同じ引用カードに載せる（#20）
         html = re.sub(
