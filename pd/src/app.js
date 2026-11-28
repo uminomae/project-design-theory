@@ -10,6 +10,7 @@ import { createI18n, detectLang } from './ui/i18n.js';
 import { createMenuController, renderSiteMenu } from './ui/menu.js';
 import { createModalController } from './ui/modal.js';
 import { createSlideViewer } from './ui/slide-viewer.js';
+import { bindSiteSearch } from './ui/site-search.js';
 
 try {
     await loadRandomShader(SHADER_PATHS, import.meta.url);
@@ -78,6 +79,8 @@ modalRouter = createModalRouter({
     slideViewer,
     slidesModal,
 });
+
+bindSiteSearch();
 
 bindAppEvents({
     i18n,

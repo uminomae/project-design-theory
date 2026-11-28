@@ -186,6 +186,66 @@
     padding-left: 1.75rem;
 }
 
+/* HOME の「このサイトについて、Claude に質問する」（src/ui/site-search.js） */
+.site-search {
+    margin: 0 0 1.5rem;
+    max-width: 680px;
+}
+
+.site-search__label {
+    display: block;
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.site-search__row {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.site-search__input,
+.site-search__button {
+    font: inherit;
+    font-family: var(--sans);
+    font-size: 0.95rem;
+    color: var(--ink);
+    background: var(--glass-bg-medium);
+    border: 1px solid var(--glass-border-faint);
+    border-radius: 6px;
+    min-height: 44px;
+    padding: 0.4rem 0.8rem;
+}
+
+.site-search__input {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.site-search__button {
+    cursor: pointer;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.site-search__icon {
+    flex: none;
+}
+
+.site-search__input:focus,
+.site-search__button:hover,
+.site-search__button:focus-visible {
+    border-color: var(--navy);
+    outline: none;
+}
+
+.site-search__note {
+    margin: 0.5rem 0 0;
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
 /* 誤解FAQ アコーディオン（DESIGN-RULES §9 / pd#110） */
 .misconception {
     margin-top: 1.25rem;

@@ -419,6 +419,12 @@ PAGES = [
         "flow",
     ),
     (
+        ROOT / "knowledge/research/susumekata/READER-susumekata.md",
+        ROOT / "scripts/reader-susumekata-template.html",
+        ROOT / "reader/susumekata.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/kousou/READER-kousou.md",
         ROOT / "scripts/reader-kousou-template.html",
         ROOT / "reader/kousou.html",
