@@ -16,7 +16,8 @@
 <meta property="og:image" content="https://uminomae.github.io/project-design-theory/blog/assets/thumbs/{{サムネイルのファイル名（.png か .jpg）}}">
 <meta name="twitter:card" content="summary_large_image">
 <!-- 一覧のカードは、ここまでの題（og:title）・概要（description）・サムネイル（og:image）と、下の日付・タグから scripts/blog-index.py が作る -->
-<meta property="article:published_time" content="{{YYYY-MM-DD}}">
+<!-- 作った日時（記事のファイルを作った時刻）。一覧はこれで新しい順に並ぶ。本文の <time> は日付だけ -->
+<meta property="article:published_time" content="{{YYYY-MM-DDTHH:MM+09:00}}">
 <meta property="article:tag" content="{{タグ}}">
 <!-- 状態（どこまで育ったか）：種・推敲中・まとめ のどれか。日記など状態を持たない記事は、この行と本文の bl-status を消す -->
 <meta name="bl:status" content="{{状態}}">
