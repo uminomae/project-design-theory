@@ -173,6 +173,8 @@ export const TRANSLATIONS = {
     "section.overview.title": "プロジェクトデザインとは",
     "overview.p1":
       "プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。ここでいうデザインは、見た目の形でなく、構想し、先々まで配慮する働きです。",
+    "overview.p2":
+      "このサイトでは、定義・射程・領域で枠を決め、思考のフローと経験のフローの視点で整理しています。",
     "overview.flow.label": "思考のフロー",
     "overview.flow.s1": "構想する",
     "overview.flow.s2": "設計する",
@@ -492,6 +494,8 @@ export const TRANSLATIONS = {
     "section.overview.title": "What is project design",
     "overview.p1":
       "The work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Design here means not visible form but the work of envisioning and caring for what lies ahead.",
+    "overview.p2":
+      "On this site, we set the frame with the definition, scope, and domain, and organize what lies within it from the viewpoints of the flow of thought and the flow of experience.",
     "overview.flow.label": "The flow of thought",
     "overview.flow.s1": "Envision",
     "overview.flow.s2": "Design",
