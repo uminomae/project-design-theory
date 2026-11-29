@@ -207,13 +207,19 @@ export const TRANSLATIONS = {
     "doing.communication.title": "コミュニケーション",
     "doing.communication.body":
       "情報処理と感情処理。心の反応を通じて感じ取る感情の側面を中心に扱います。",
-    "pill.kesson": "欠損駆動思考",
+    "repo.kesson": "欠損駆動思考",
+    "repo.kessonDesc":
+      "記号の上では 0 と出るところで、人は何を感じているのか。欠けている感じや違和感を駆動源にする、思考や精神の構えを見る探究",
     "section.being.label": "Being",
     "section.being.title": "起きていること",
     "section.being.body":
       "私には、プロジェクトで起きていることが、こう見えています。波が立つ前の安定した海のような場に、差が生まれて波が立ち、異質なものが縁で出会ってぶつかり、渦としてひとつのまとまりが立ち上がり、束として新しい形が残ります。そう見えるのは、私が、生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号で世界を切り取っているからではないか、と思います。意識も、そうして切り取られた渦の一つかもしれません。",
-    "pill.creationModel": "創造のモデル",
-    "pill.awarenessModel": "意識とは",
+    "repo.creationModel": "創造とは",
+    "repo.creationModelDesc":
+      "物事が生まれるとき、どんな構造と過程をたどるのか。30 の分野の論を並べ、五つの段（場 → 波 → 縁 → 渦 → 束）で書く探究",
+    "repo.awarenessModel": "意識とは",
+    "repo.awarenessModelDesc":
+      "人は、何で世界を切り取っているのか。生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号から見る探究",
     "section.direction.label": "Drivers",
     "section.direction.title": "プロジェクトの駆動源",
     "section.falling.label": "Falling (Becoming)",
@@ -522,13 +528,19 @@ export const TRANSLATIONS = {
     "doing.communication.title": "Communication",
     "doing.communication.body":
       "Information processing and emotional processing. We focus on the emotional aspects perceived through our inner responses.",
-    "pill.kesson": "Kesson-Driven Thinking",
+    "repo.kesson": "Kesson-Driven Thinking",
+    "repo.kessonDesc":
+      "What do people sense where symbols read zero? An exploration of a stance of mind driven by a sense of lack or unease",
     "section.being.label": "Being",
     "section.being.title": "Being",
     "section.being.body":
       "To me, what happens in a project looks like this. In a field, a stable state like the sea before waves rise, differences arise as waves, unlike things meet and collide at the edge, a whole stands up as a vortex, and a new form remains as a bundle. I think it may look this way because I cut the world with two signals: whether I can survive, and whether I can stay connected (trust). Consciousness, too, may be one of the vortices cut out in this way.",
-    "pill.creationModel": "Model of Creation",
-    "pill.awarenessModel": "What Is Consciousness",
+    "repo.creationModel": "What Is Creation",
+    "repo.creationModelDesc":
+      "What structure and process does something follow when it comes into being? An exploration that sets theories from 30 fields side by side and writes them in five stages (Field → Wave → Edge → Vortex → Bundle)",
+    "repo.awarenessModel": "What Is Consciousness",
+    "repo.awarenessModelDesc":
+      "What do people cut the world with? An exploration through two signals: whether we can survive, and whether we can stay connected (trust)",
     "section.direction.label": "Drivers",
     "section.direction.title": "What Drives Projects",
     "section.falling.label": "Falling (Becoming)",

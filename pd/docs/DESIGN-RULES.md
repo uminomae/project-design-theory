@@ -58,7 +58,7 @@ CSS/HTML を編集する際はこのルールに準拠すること。
 
 ### 禁止事項
 
-- グロークラス以外で `text-shadow`, `backdrop-filter`, `background: rgba(255,255,255,*)` を使わない（menu-toggle / site-menu / lang-toggle / pill / about-trigger / about-modal / knowledge-modal は例外）
+- グロークラス以外で `text-shadow`, `backdrop-filter`, `background: rgba(255,255,255,*)` を使わない（menu-toggle / site-menu / lang-toggle / about-trigger / about-modal / knowledge-modal は例外）
 - `.glow-card` と `.glow-link` を同じ要素に付けない
 - `.glow-text` にパネル系プロパティ（background, backdrop-filter）を付けない
 
@@ -77,7 +77,7 @@ CSS/HTML を編集する際はこのルールに準拠すること。
 - `.grid` は md 以下で `grid-template-columns: 1fr`
 - 本文ブロックの `max-width` はビューポート幅を超えないこと
 - `.container` の padding は sm で `0 1rem` 以上
-- タッチターゲット（pill, glow-link, menu-toggle, about-trigger 等）は最小 44x44px
+- タッチターゲット（glow-link, menu-toggle, about-trigger 等）は最小 44x44px
 
 ### 実装値一覧
 
@@ -109,14 +109,13 @@ CSS/HTML を編集する際はこのルールに準拠すること。
 | `section` | padding | `3rem 0` |
 | `.glow-card` | padding | `1.25rem` |
 | `.glow-link` | padding | `0.75rem 1rem` |
-| `.pills` | gap | `0.5rem` |
 | `footer a` | margin / font-size | `0 0.75rem` / `0.85rem` |
 
 #### タッチターゲット（全幅共通）
 
 | 対象 | min-height |
 |------|-----------|
-| `.pill`, `.glow-link`, `.menu-toggle`, `.lang-toggle button`, `.about-trigger`, `.about-modal__close`, `.knowledge-modal__close` | `44px` |
+| `.glow-link`, `.menu-toggle`, `.lang-toggle button`, `.about-trigger`, `.about-modal__close`, `.knowledge-modal__close` | `44px` |
 
 ## 4. タイポグラフィ
 
@@ -125,7 +124,7 @@ CSS/HTML を編集する際はこのルールに準拠すること。
 | 階層 | サイズ | 対象 |
 |------|--------|------|
 | 最小（prose block） | 0.95rem | hero-notice, overview-text, being-desc, future-text の p |
-| 標準 | 1rem | タップ対象（pill, menu-toggle, lang-toggle button, footer a, site-menu a）、カード内（card p, card li, repo-card__desc）、h3 |
+| 標準 | 1rem | タップ対象（menu-toggle, lang-toggle button, footer a, site-menu a）、カード内（card p, card li, repo-card__desc）、h3 |
 | ラベル（例外） | 0.75-0.8rem | hero-label, section-label, menu-label（装飾ラベルはタップ対象外のため例外） |
 
 **ルール**: prose block（0.95rem）が本文の最小値。タップ対象・カード内・見出しは 1rem 以上。ラベル類のみ例外。

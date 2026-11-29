@@ -47,50 +47,6 @@
     background: var(--mute);
 }
 
-/* === Pill Links === */
-.pills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.625rem;
-    margin-top: 2rem;
-}
-
-.pill {
-    display: inline-flex;
-    align-items: center;
-    padding: 0.5rem 1.25rem;
-    border-radius: 2rem;
-    font-family: var(--sans);
-    font-size: 1rem;
-    font-weight: 400;
-    text-decoration: none;
-    letter-spacing: 0.03em;
-    transition: all 0.3s ease;
-    background: rgba(255, 255, 255, 0.85);
-}
-
-.pill--doing {
-    color: var(--coral);
-    border: 1px solid rgba(176, 64, 80, 0.3);
-}
-
-.pill--doing:hover {
-    background: var(--coral);
-    color: #fff;
-    border-color: var(--coral);
-}
-
-.pill--being {
-    color: var(--navy);
-    border: 1px solid rgba(46, 58, 110, 0.3);
-}
-
-.pill--being:hover {
-    background: var(--navy);
-    color: #fff;
-    border-color: var(--navy);
-}
-
 /* === Repos === */
 .repo-card {
     display: block;

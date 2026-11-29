@@ -24,7 +24,6 @@
     .noscript-fallback { padding: 3rem 1rem; }
     .glow-card { padding: 1.25rem; }
     .glow-link { padding: 0.75rem 1rem; }
-    .pills { gap: 0.5rem; }
     .site-footer a { margin: 0 0.75rem; font-size: 1rem; }
     .modal__panel { width: calc(100% - 1.5rem); padding: 1.5rem; }
     .knowledge-modal__body table { font-size: 0.8rem; }
@@ -33,7 +32,6 @@
 }
 
 /* Touch targets: min 44px */
-.pill,
 .glow-link,
 .menu-toggle,
 .lang-toggle button,
