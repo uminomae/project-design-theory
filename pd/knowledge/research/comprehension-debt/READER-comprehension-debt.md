@@ -11,7 +11,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>AI エージェントで加速すると言われる理解負債は、発達の段階としても、情報社会の問題としても、昔からあったのではないでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-使っているものに理解が追いつかない差は、AI の前からあったように見えます。理解負債の語を使ったジェイソン・ゴーマン自身が、他人の書いた古いコードでも同じことは起きてきた、新しいのは規模だ、と書いています。1985 年には、ピーター・ナウアが、プログラムの理論は人の中にあって文書に写しきれない、と書いていました。ロバート・キーガンは、現代の大人の生活が求める心と、人が育ててきた心とのあいだに差がある、と見ています。どれも、動いているあいだは差が見えにくく、変える時や求めが来た時に表に出る形をしているようです。pjdhiro は、AI が差を広げる速さも、差に対処する力も、これまでとは別の次元だと見ています。そのうえで、AI が理解負債という問題を生むだけでなく、その解決にも AI を使えること、つまり矛と盾が同じ能力を持つことは、過去と同じかもしれない、と見ています。
+使っているものに理解が追いつかない差は、AI の前からあったように見えます。理解負債の語を使ったジェイソン・ゴーマン自身が、他人の書いた古いコードでも同じことは起きてきた、新しいのは規模だ、と書いています。1985 年には、ピーター・ナウアが、プログラムの理論は人の中にあって文書に写しきれない、と書いていました。ロバート・キーガンは、現代の大人の生活が求める心と、人が育ててきた心とのあいだに差がある、と見ています。エンジニアの技術的負債、経営の組織の負債、心の固着にも、似た形が見えます。どれも、動いているあいだは差が見えにくく、変える時や求めが来た時に表に出る形をしているようです。pjdhiro は、AI が差を広げる速さも、差に対処する力も、これまでとは別の次元だと見ています。そのうえで、AI が理解負債という問題を生むだけでなく、その解決にも AI を使えること、つまり矛と盾が同じ能力を持つことは、過去と同じかもしれない、と見ています。
 </div>
 
 <details><summary>要点 — 語の定義・よくある誤解・このページの視点・効く条件</summary>
@@ -76,37 +76,44 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 </details>
 
-## 技術的負債・イノベーションのジレンマと、どう違うのか
+## 技術的負債・組織の負債・固着は、同じ形をしているのか
 
 <!--OPEN-->
 
-<a id="cd-three"></a>理解負債は、技術的負債とも、イノベーションのジレンマとも、関わっているように見えます。三つは何が違うのでしょうか。
+<a id="cd-three"></a>理解負債と似た「負債」の形は、ほかの所にもありそうです。エンジニアの側には技術的負債があり、経営の側には組織の負債と呼ばれるものがあり、心の側には精神分析の固着があります。どれも、いま手早く進むために先へ送ったものが積もり、圧のかかった場面で表に出る、という形に見えます。経営の側では、イノベーションのジレンマも近い形をしています。
 
 技術的負債は、プログラマのウォード・カニンガムが 1992 年の報告で使ったたとえから来た語です。最初のコードを出荷することは、借金をするようなものだ、とカニンガムは書きました。すぐに書き直して返すなら、少しの負債は開発を速めます。危ないのは返さないときで、まだ少しずれたコードに使う一分一分が利息になります。負債は、避けるものとしてだけでなく、うまく使えば開発を速めるものとしても置かれていました。
 
+組織の負債は、技術的負債を組織の側に重ねた言い方です。投資家のベン・ホロウィッツは、2012 年の記事で、技術的負債と同じように、手早い短期の経営の決定が高くつく長期の帰結を生むことを、マネジメントの負債と呼びました（語を作ったのは友人のジョアン・ブラッドフォードだ、と書いています）。借りたまま計上しないでいると、いずれ経営の破産に至る、とホロウィッツは書きます。起業家のスティーブ・ブランクは、2015 年の記事で、スタートアップが初めのころ、とにかく片付けるために人と文化の面でした妥協のすべてを、組織の負債と呼びました。技術的負債をリファクタリング（外から見える働きを変えずに中を作り直すこと）で返すように、組織の負債も作り直して返す、とブランクは書いています。二人とも、新しい会社が大きくなる場面の話として書いています。
+
+固着は、フロイトが、発達の二つの危うさの一つとして書いたものです。働きの一部が早い段階に止まって残り、外の大きな困難に出会うと、先へ進んだ働きもそこへ戻ります（退行）。詳しくは、章「[理解しないまま超えると、何が残るのか](#理解しないまま超えると何が残るのか)」で見ます。
+
 イノベーションのジレンマは、経営学者のクレイトン・クリステンセンの説明です。既存の企業は、合理的に動き続けるからこそ、足元から来る新しい製品に後れを取ります（参考：[生産装置の変化](production-apparatus.html#生産装置が変わるときいつも起きること)）。
 
-次の表は、三つを同じ項目で並べたものです。項目は、アフマド 2026 が理解負債と技術的負債の違いとして挙げた三つ（どこに積もるか・どう見えるか・どう積もるか）から取り、ストーリーとオスマニの記述も当てました。何と何の差かと、どう返すかの行は、このページが足したものです。イノベーションのジレンマの列も、負債の語で書かれた説明ではないので、クリステンセンの説明をこの項目に当ててみたものです。
+次の表は、エンジニア・経営・心の三本と理解負債を、同じ項目で並べたものです。項目は、アフマド 2026 が理解負債と技術的負債の違いとして挙げた三つ（どこに積もるか・どう見えるか・どう積もるか）から取り、ストーリーとオスマニの記述も当てました。何と何の差か・いつ表に出るか・どう返すかの行は、このページが足したものです。組織の負債と固着の列は、ホロウィッツ・ブランク・フロイトの文を、この項目に当ててみたものです。イノベーションのジレンマの列も、負債の語で書かれた説明ではないので、クリステンセンの説明を当ててみたものです。原典の文で埋まらない所は、工事中のまま空けてあります。
 
 <div class="tablefit ks-stack">
 
-| 項目 | 技術的負債 | 理解負債 | イノベーションのジレンマ（当ててみたもの） |
-|---|---|---|---|
-| 何と何の差か | 出荷した最初のコードのまま、書き直してまとめていない分（カニンガム 1992 のたとえから） | システムにあるコードの量と、人が理解している量との差（オスマニ 2026） | 企業が出す改善の速さと、顧客が使いこなせる改善の速さとの差（クリステンセン 17.2） |
-| どこに積もるか | コードの中（ストーリー 2026・アフマド 2026） | チームの頭の中と、共有の理解の中（アフマド 2026。ストーリー 2026 は認知の負債について同じ所を挙げる） | 企業の、資源配分の仕組みと、上の市場へ向かう動機の中 |
-| どう見えるか | ビルドが遅い・依存が絡む・触るのが怖い、という摩擦として表に出る（オスマニ 2026） | テストが通ったまま見えにくく、理解の要る場面が来るまで表に出ない（オスマニ 2026・アフマド 2026） | 下の市場を手放すことが、利の大きい合理的な選択として見える |
-| どう積もるか | 返さずに放っておくと、利息が積もる（カニンガム 1992） | 理解が、コードの伸びに遅れる（アフマド 2026）。生成の速さで加速する（ゴーマン 2025） | いちばん大事な顧客を満たし、利益のいちばん魅力のある所に投資し続けることで積もる（クリステンセン 17.5） |
-| どう返すか | 書き直し、まとめ直す（カニンガム 1992） | 手を入れる前に理解する時間を払う（ゴーマン 2025） | 🚧 工事中 |
+| 項目 | 技術的負債（エンジニア） | 組織の負債（経営） | 固着（心） | 理解負債 | イノベーションのジレンマ（当ててみたもの） |
+|---|---|---|---|---|---|
+| 何と何の差か | 出荷した最初のコードのまま、書き直してまとめていない分（カニンガム 1992 のたとえから） | 手早い短期の決定と、高くつく長期の帰結との差（ホロウィッツ 2012） | 早い段階に止まって残った働きと、先へ進んだ働きとの差（フロイト 1916–17） | システムにあるコードの量と、人が理解している量との差（オスマニ 2026） | 企業が出す改善の速さと、顧客が使いこなせる改善の速さとの差（クリステンセン 17.2） |
+| どこに積もるか | コードの中（ストーリー 2026・アフマド 2026） | 人と文化、組織の決め方の中（ブランク 2015・ホロウィッツ 2012） | 心の働きの、発達の途中の段階（フロイト 1916–17） | チームの頭の中と、共有の理解の中（アフマド 2026。ストーリー 2026 は認知の負債について同じ所を挙げる） | 企業の、資源配分の仕組みと、上の市場へ向かう動機の中 |
+| どう見えるか | ビルドが遅い・依存が絡む・触るのが怖い、という摩擦として表に出る（オスマニ 2026） | 会社の出来が少しずつ落ちる、目に見えない税として表に出る（ホロウィッツ 2012） | 🚧 工事中 | テストが通ったまま見えにくく、理解の要る場面が来るまで表に出ない（オスマニ 2026・アフマド 2026） | 下の市場を手放すことが、利の大きい合理的な選択として見える |
+| どう積もるか | 返さずに放っておくと、利息が積もる（カニンガム 1992） | 時とともに悪くなり、会社が伸びるほど大きくなる（ホロウィッツ 2012・ブランク 2015） | 途中に残したものが多いほど、強くなる（フロイト 1916–17） | 理解が、コードの伸びに遅れる（アフマド 2026）。生成の速さで加速する（ゴーマン 2025） | いちばん大事な顧客を満たし、利益のいちばん魅力のある所に投資し続けることで積もる（クリステンセン 17.5） |
+| いつ表に出るか | 返さないまま重くなると、開発の組織ごと止まりうる（カニンガム 1992） | 会社が伸びて規模を支える段に移るとき、思うより早く来る（ブランク 2015） | 外の大きな困難に出会ったとき、残した所へ戻る（フロイト 1916–17） | コードを変える時に、まず理解する時間として払う（ゴーマン 2025） | 足元から来る新しい製品に、後れを取るとき |
+| どう返すか | 書き直し、まとめ直す（カニンガム 1992） | 難しい決定を一度に下す（ホロウィッツ 2012）。組織を作り直す（ブランク 2015） | 🚧 工事中 | 手を入れる前に理解する時間を払う（ゴーマン 2025） | 🚧 工事中 |
 
 </div>
 
-研究は、技術的負債はコードの中に、理解負債はチームの頭と共有の理解の中に積もる、と書き分けています。技術的負債は摩擦として見えますが、理解負債は見えにくい、という違いもあります。ただ、ナウアの見方では、プログラムは理論を持つ人と切り離せず、理論を持つチームが解けるとプログラムも死ぬのでした。カニンガムも、同じ報告で、まだ熟していないコードが多すぎると、プログラムは手に負えなくなり、プログラマの極端な専門化を招く、と書いています。二つの負債は、積もる所で分けられても、切り離されてはいないのかもしれません。
+pjdhiro は、三本が同じ形に見えることを、フラクタルとも創造の渦とも言い切れないが、ここでも似ているものを見つけた、と見ています。類推に使えそうな構造の類似で、歴史や対処の手がかりにつながるかもしれない、という見方です。読む人は、なじんだ一本（エンジニアなら技術的負債、経営なら組織の負債、心理なら固着）から、残りの二本と理解負債へ類推して読めるかもしれません。どの行が同じ形と言えるかは、表の原典で埋まった所までです。
+
+分けて見ることもできます。研究は、技術的負債はコードの中に、理解負債はチームの頭と共有の理解の中に積もる、と書き分けています。技術的負債は摩擦として見えますが、理解負債は見えにくい、という違いもあります。ただ、ナウアの見方では、プログラムは理論を持つ人と切り離せず、理論を持つチームが解けるとプログラムも死ぬのでした。カニンガムも、同じ報告で、まだ熟していないコードが多すぎると、プログラムは手に負えなくなり、プログラマの極端な専門化を招く、と書いています。二つの負債は、積もる所で分けられても、切り離されてはいないのかもしれません。
 
 理解負債とイノベーションのジレンマには、重なりもありそうです。イノベーションのジレンマでは、企業は合理的に動いたまま崩れます。理解負債では、システムは動いたまま、人の理解だけが追いつかなくなります。どちらも、動いているあいだは差が見えず、差が育ってから表に出るのかもしれません。次の章からは、この見えにくい差を、プログラムの外で探します。
 
 <details><summary>出典</summary>
 
-出典：Cunningham (1992)「[The WyCash Portfolio Management System](http://c2.com/doc/oopsla92.html)」OOPSLA '92 Experience Report（著者のサイトの全文で確認。「Shipping first time code is like going into debt. A little debt speeds development so long as it is paid back promptly with a rewrite.」「Every minute spent on not-quite-right code counts as interest on that debt.」「excess quantities will make a program unmasterable, leading to extreme specialization of programmers」。DOI は [10.1145/157709.157715](https://doi.org/10.1145/157709.157715)）／Storey (2026) の本文と、著者のブログの記事「[How Generative and Agentic AI Shift Concern from Technical Debt to Cognitive Debt](https://margaretstorey.com/blog/2026/02/09/cognitive-debt/)」（2026-02-09）の図「Technical debt lives in the code; cognitive debt lives in developers' minds」／Ahmad (2026)「[Comprehension Debt in GenAI-Assisted Software Engineering Projects](https://arxiv.org/abs/2604.13277)」arXiv:2604.13277（著者が置いた版の本文で確認。§2 の「CD differs from TD in three key ways: (1) TD resides in artifacts; CD resides in cognition; (2) TD can be inspected; CD remains invisible until cognitive demand exceeds understanding; (3) TD accrues through design shortcuts; CD accrues when understanding lags behind code growth.」）／[Osmani (2026)](https://addyosmani.com/blog/comprehension-debt/) の本文（技術的負債は摩擦として表に出る、理解負債は偽りの安心を生む、という段）／クリステンセンの説明は、生産装置の変化の章が出典に挙げた Christensen「[Disruptive Innovation](https://ixdf.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/disruptive-innovation)」（*The Encyclopedia of Human-Computer Interaction* 第 2 版の第 17 章。改善の速さが使いこなせる速さを追い越すのは 17.2 の「this pace of technological progress almost always outstrips the ability of customers … to use it」、資源配分の仕組みと非対称な動機は 17.2、下の市場を手放して喜ぶのは 17.2.1 の「the integrated mills were happy to be rid of」、いちばん大事な顧客は 17.5 の「satisfying their most important customers and investing where profits are most attractive」）
+出典：Cunningham (1992)「[The WyCash Portfolio Management System](http://c2.com/doc/oopsla92.html)」OOPSLA '92 Experience Report（著者のサイトの全文で確認。「Shipping first time code is like going into debt. A little debt speeds development so long as it is paid back promptly with a rewrite.」「Every minute spent on not-quite-right code counts as interest on that debt.」「Entire engineering organizations can be brought to a stand-still under the debt load of an unconsolidated implementation」「excess quantities will make a program unmasterable, leading to extreme specialization of programmers」。DOI は [10.1145/157709.157715](https://doi.org/10.1145/157709.157715)）／Horowitz (2012)「[Management Debt](https://a16z.com/management-debt/)」a16z、2012-01-19（著者の会社のサイトの本文で確認。「Like technical debt, management debt is incurred when you make an expedient, short-term management decision with an expensive, long-term consequence.」。破産は「you will eventually go management bankrupt」、見えない税は「the larger payment will be a silent tax」、一度の支払いは「make a lump sum payment by making the hard decision」。語を作ったのは Joanne Bradford と末尾に書く）／Blank (2015)「[Organizational Debt is like Technical debt – but worse](https://steveblank.com/2015/05/19/organizational-debt-is-like-technical-debt-but-worse/)」著者のブログ、2015-05-19（本文で確認。「Organizational debt is all the people/culture compromises made to "just get it done" in the early stages of a startup.」。思うより早く来るは「organizational debt was going to hit faster than they could imagine」、作り直すは「refactor」）／フロイトの固着と退行は、1920 年の英訳『A General Introduction to Psychoanalysis』の第 22 講 pp.294–296（[Internet Archive の写し](https://archive.org/details/generalintroduct00freuiala)。引いた文は章「理解しないまま超えると、何が残るのか」の出典）／Storey (2026) の本文と、著者のブログの記事「[How Generative and Agentic AI Shift Concern from Technical Debt to Cognitive Debt](https://margaretstorey.com/blog/2026/02/09/cognitive-debt/)」（2026-02-09）の図「Technical debt lives in the code; cognitive debt lives in developers' minds」／Ahmad (2026)「[Comprehension Debt in GenAI-Assisted Software Engineering Projects](https://arxiv.org/abs/2604.13277)」arXiv:2604.13277（著者が置いた版の本文で確認。§2 の「CD differs from TD in three key ways: (1) TD resides in artifacts; CD resides in cognition; (2) TD can be inspected; CD remains invisible until cognitive demand exceeds understanding; (3) TD accrues through design shortcuts; CD accrues when understanding lags behind code growth.」）／[Osmani (2026)](https://addyosmani.com/blog/comprehension-debt/) の本文（技術的負債は摩擦として表に出る、理解負債は偽りの安心を生む、という段）／クリステンセンの説明は、生産装置の変化の章が出典に挙げた Christensen「[Disruptive Innovation](https://ixdf.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/disruptive-innovation)」（*The Encyclopedia of Human-Computer Interaction* 第 2 版の第 17 章。改善の速さが使いこなせる速さを追い越すのは 17.2 の「this pace of technological progress almost always outstrips the ability of customers … to use it」、資源配分の仕組みと非対称な動機は 17.2、下の市場を手放して喜ぶのは 17.2.1 の「the integrated mills were happy to be rid of」、いちばん大事な顧客は 17.5 の「satisfying their most important customers and investing where profits are most attractive」）
 
 </details>
 
@@ -239,6 +246,8 @@ pjdhiro は、この感覚に覚えがあるそうです。AI が書く文章は
 </details>
 
 これから起きることとしては、AI が差を広げる速さも、差に対処する力も、これまでより大きくなりそうです。どちらが先に育つかは、まだ分かりません。差が開く場面と、差が埋まる場面が、同時に起きるのかもしれません。分からないまま使うなら、どこが自分の理解の外に積もっているかを、要るときに確かめ直せる力を残しておけるかが、問われるのかもしれません。
+
+pjdhiro は、対処の行き着く所は、おそらく現場で対処することになりそうだ、と見ています。それはマネージャーの役割で、株主とのあいだでは経営者の役割にもなりそうだ、という見通しです。pjdhiro は、不確実なことへの対処を、現場に行って判断し、適応することをくり返しているだけの、簡単な過程なのかもしれない、とも見ています。先の差を全部見通してから動くのでなく、現場で確かめ直すことをくり返す、という向きです。AI が理解負債を生むだけでなく、その解決にも使えるなら、その確かめ直しにも AI を使えることになりそうです。
 
 ## 保持論点
 
