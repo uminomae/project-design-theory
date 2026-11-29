@@ -357,6 +357,12 @@ export const TRANSLATIONS = {
     "section.tools.title": "ツール",
     "section.tools.body":
       "自分で試して、自分のものの見方に気づくきっかけにするページです。",
+    "section.aboutSite.label": 'About this site',
+    "section.aboutSite.title": 'このサイトについて',
+    "section.aboutSite.p1": 'Love駆動開発は、この論の中で引く事例の一つです。創造とは・意識とは・欠損駆動思考の三つの探究は、論が引く部品です。このサイトを作るプロジェクトそのものも、事例に引きます。',
+    "section.aboutSite.p2": 'pjdhiro の見方と判断の基準を AI が読める形にした設定と、それが引く辞書も公開しています。思考・心理・文章の誤解を見つけるチェッカーの一つとして、ほかのチェッカーと並べて使うことを想定しています。',
+    "section.aboutSite.p3": 'この論がどう作られてきたか、読む前に見るページ、外の物差しで測った評価は、「このサイトについて」のページにまとめています。',
+    "section.aboutSite.link": 'このサイトについて',
     "section.references.label": "Influences",
     "section.references.title": "影響を受けた論",
     "section.references.body":
@@ -668,6 +674,12 @@ export const TRANSLATIONS = {
     "section.tools.title": "Tools",
     "section.tools.body":
       "Pages to try for yourself, as prompts to notice how you see.",
+    "section.aboutSite.label": 'About this site',
+    "section.aboutSite.title": 'About This Site',
+    "section.aboutSite.p1": 'Love-Driven Development is one of the cases this theory cites. The three explorations, Creation, Consciousness and Kesson-Driven Thinking, are parts the theory cites. The project of making this site is itself cited as a case.',
+    "section.aboutSite.p2": 'The settings that put pjdhiro\'s ways of seeing and criteria for judgment into a form AI can read, and the dictionary they draw on, are also published. They are meant to be used as one checker for finding misunderstandings in thinking, the mind and writing, side by side with other checkers.',
+    "section.aboutSite.p3": 'How this theory has been made, the page to read first, and the assessment against outside yardsticks are gathered on the About this site page (in Japanese).',
+    "section.aboutSite.link": 'About this site (in Japanese)',
     "section.references.label": "Influences",
     "section.references.title": "Influences",
     "section.references.body":
