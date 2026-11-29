@@ -136,7 +136,7 @@ Seth, A. K. (2013). Interoceptive inference, emotion, and the embodied self. *Tr
 
 <a id="bf-me"></a>ここまでで、体の信号は、耳と脳の見込みで弱められ、組み直されてから意識に昇る、という見方を並べました。では、そのことと、見られる私（me）は、どうかかわるのでしょうか。
 
-me という語を、見られる私・知られる私の意味で使い分けた一人が、哲学者・心理学者のウィリアム・ジェームズ（1842–1910）です。ジェームズは、1890 年の『心理学原理』の自己の章のまとめで、「me」の芯は、いつも、その時に在ると感じられる体の存在だ、と書きました（[p.400](william-james-self-ja.html#sp16)）。同じ章で、私たちは体の立体の全体をいつも感じていて、それが、自分が人として在ることの絶え間ない感じを与えている、とも書きます（[p.333](william-james-self-ja.html#sp8)）。
+me という語を、見られる私・知られる私の意味で使い分けた一人が、哲学者・心理学者のウィリアム・ジェームズ（1842–1910）です。ジェームズは、1890 年の『心理学原理』の自己の章のまとめで、「me」の芯は、いつも、その時に在ると感じられる体の存在だ、と書きました（[p.400](../translations/william-james-self-ja.html#sp16)）。同じ章で、私たちは体の立体の全体をいつも感じていて、それが、自分が人として在ることの絶え間ない感じを与えている、とも書きます（[p.333](../translations/william-james-self-ja.html#sp8)）。
 
 ジェームズは、自分の内側をよく観察すると、いちばん奥の自己の感じは、主に頭やのどの奥の動きの集まりでできている、とも書きました。少なくとも一人、自分の場合は、と断っています。その中で、声門が、考えのためらいや嫌な思いのたびに息を止め、それが過ぎるとすぐ開いて空気を通す、と書き、その空気の動きの感じが、同意の感じ（assent）の強い要素だと言います（p.301）。ジェームズにとって、me のいちばん近い所には、呼吸が入っていた、と読めます。
 
@@ -160,7 +160,7 @@ pjdhiro は、起きがけの経験を、次のようなたとえで見ていま
 
 <details><summary>出典 — ジェームズの me の芯と、現前の感じの模型</summary>
 
-James, W. (1890). *The Principles of Psychology*, vol.1. New York: Holt, 第 10 章「The Consciousness of Self」（[psychclassics の第 10 章](http://psychclassics.yorku.ca/James/Principles/prin10.htm)と[トロント大の走査](https://archive.org/details/theprinciplesofp01jameuoft)。本文照合済）。「The nucleus of the 'me' is always the bodily existence felt to be present at the time.」（p.400）。「we feel the whole cubic mass of our body all the while, it gives us an unceasing sense of personal existence」（p.333）。「My glottis is like a sensitive valve, intercepting my breath instantaneously at every mental hesitation or felt aversion to the objects of my thought」「the 'Self of selves,' when carefully examined, is found to consist mainly of the collection of these peculiar motions in the head or between the head and throat」（p.301）。p.400 と p.333 の原文と訳は「[ウィリアム・ジェームズの「I と Me」を、原典で読む](william-james-self-ja.html)」にある。
+James, W. (1890). *The Principles of Psychology*, vol.1. New York: Holt, 第 10 章「The Consciousness of Self」（[psychclassics の第 10 章](http://psychclassics.yorku.ca/James/Principles/prin10.htm)と[トロント大の走査](https://archive.org/details/theprinciplesofp01jameuoft)。本文照合済）。「The nucleus of the 'me' is always the bodily existence felt to be present at the time.」（p.400）。「we feel the whole cubic mass of our body all the while, it gives us an unceasing sense of personal existence」（p.333）。「My glottis is like a sensitive valve, intercepting my breath instantaneously at every mental hesitation or felt aversion to the objects of my thought」「the 'Self of selves,' when carefully examined, is found to consist mainly of the collection of these peculiar motions in the head or between the head and throat」（p.301）。p.400 と p.333 の原文と訳は「[ウィリアム・ジェームズの「I と Me」を、原典で読む](../translations/william-james-self-ja.html)」にある。
 
 Seth, A. K., Suzuki, K., & Critchley, H. D. (2012). An interoceptive predictive coding model of conscious presence. *Frontiers in Psychology* 2, 395. DOI [10.3389/fpsyg.2011.00395](https://doi.org/10.3389/fpsyg.2011.00395)（[Europe PMC の全文](https://europepmc.org/articles/PMC3254200)。出版社の版。本文照合済：要旨・節「Introduction」「Depersonalization, derealization, and DPD」）。「The model associates presence with successful suppression by top-down predictions of informative interoceptive signals」（要旨）。「disorders of presence (as in DPD) follow from pathologically imprecise interoceptive predictive signals」（Introduction）。著者は、模型は確かめられる形の提案だと書く。
 
@@ -182,7 +182,7 @@ Seth, A. K., Suzuki, K., & Critchley, H. D. (2012). An interoceptive predictive 
 
 <details><summary>寄り道 — ほかの人の目の中の me</summary>
 
-ジェームズの me には、体の感じのほかに、ほかの人とのあいだで決まる側もあります。ジェームズは、人を認め、心の中にその人の像を持つ人の数だけ、その人の社会の自己がある、と書きました（[p.294](william-james-self-ja.html#sp3)）。社会学者のクーリーは、1902 年の本で、人は想像の中で、ほかの人の心に映る自分の姿や行いを感じ取る、と書き、それを「鏡に映る自己」と呼びました（pp.151–152）。このページが見たのは、体の信号のほうの me です。
+ジェームズの me には、体の感じのほかに、ほかの人とのあいだで決まる側もあります。ジェームズは、人を認め、心の中にその人の像を持つ人の数だけ、その人の社会の自己がある、と書きました（[p.294](../translations/william-james-self-ja.html#sp3)）。社会学者のクーリーは、1902 年の本で、人は想像の中で、ほかの人の心に映る自分の姿や行いを感じ取る、と書き、それを「鏡に映る自己」と呼びました（pp.151–152）。このページが見たのは、体の信号のほうの me です。
 
 出典：James (1890) 第 10 章 p.294（上の出典の畳みと同じ写し）。Cooley, C. H. (1902). *Human Nature and the Social Order*. New York: Charles Scribner's Sons, 第 5 章 pp.151–152（[Internet Archive のコーネル大の所蔵](https://archive.org/details/cu31924032559316)。本文照合済）。「A social self of this sort might be called the reflected or looking-glass self」（p.152）。訳は Claude。
 

@@ -42,6 +42,7 @@ const results = {};
 {
   const files = [
     ...ls('pd/reader', /\.html$/),
+    ...ls('pd/translations', /\.html$/),
     ...['pd/index.html', 'cs/index.html', 'as/index.html', 'ks/index.html'].filter((f) => existsSync(join(ROOT, f))),
   ];
   const NAME = /(?<![A-Za-z0-9_-])(project-design(?!-theory)|creation-space|awareness-space|kesson-space)(?![A-Za-z0-9_])/g;
@@ -93,7 +94,7 @@ const results = {};
 // ---- tables
 {
   const hits = [];
-  for (const f of ls('pd/reader', /\.html$/)) {
+  for (const f of [...ls('pd/reader', /\.html$/), ...ls('pd/translations', /\.html$/)]) {
     const html = read(f);
     if (!/<body[^>]*class="[^"]*\breader-flow\b/.test(html)) continue;
     const wraps = (html.match(/<div class="tablewrap"/g) || []).length;
@@ -113,6 +114,7 @@ const results = {};
 {
   const files = [
     ...ls('pd/reader', /\.html$/),
+    ...ls('pd/translations', /\.html$/),
     ...ls('cs/reader', /\.html$/),
     ...ls('pd/scripts', /template.*\.html$/),
     ...['pd/index.html', 'cs/index.html', 'as/index.html', 'ks/index.html'].filter((f) => existsSync(join(ROOT, f))),

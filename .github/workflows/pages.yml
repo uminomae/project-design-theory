@@ -45,7 +45,9 @@ jobs:
         run: |
           mkdir -p _site
           cd pd
-          cp -r index.html src/ content/ assets/ reader/ ../_site/
+          cp -r index.html src/ content/ assets/ reader/ translations/ ../_site/
+          # 訳のページを /reader/ から /translations/ へ移した（2026-11-30）。古い URL には転送のページを置く
+          cp redirects/reader/*.html ../_site/reader/
           cp robots.txt llms.txt llms-full.txt sitemap.xml favicon.ico ../_site/
           cp -r wiki-out/ ../_site/wiki/
           cd ..

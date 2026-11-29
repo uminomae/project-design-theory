@@ -11,7 +11,7 @@ page	anshin	01020 01040 10010	reader/anshin.html	達磨安心・語の来歴・�
 page	anxiety	10030 52030	reader/anxiety.html	新田（精神科医）の定義
 page	beauty	01050	reader/beauty.html	美学
 page	breath-filter	10040 80030	reader/breath-filter.html	止観の体験・知覚
-page	buckle-history-of-civilization-ja	01040 03010	reader/buckle-history-of-civilization-ja.html	対訳・統計の規則性
+page	buckle-history-of-civilization-ja	01040 03010	translations/buckle-history-of-civilization-ja.html	対訳・統計の規則性
 page	business-design-syllabus	07060 09050	reader/business-design-syllabus.html	事業構想の授業
 page	capacity-after-ai	01080	reader/capacity-after-ai.html	道具と人の分担・労働・能力
 page	comprehension-debt-term	60050	reader/comprehension-debt-term.html	理解負債の語の定義と帰属（ソフトウェア開発）
@@ -23,9 +23,9 @@ page	self-realization	10030 01010	reader/self-realization.html	自己受容と�
 page	psychological-well-being	10030 10010	reader/psychological-well-being.html	リフの六つの面の出どころ（マズロー・ロジャーズ・ユングほか）・心のよい状態の測りと因子の構造の批判
 page	kousou	10020 07060	reader/kousou.html	構想の語と成人の自我発達（時間と未来の扱い）・事業の構想
 page	design	80010	reader/design.html	デザインの語の来歴と、デザインの研究（ブキャナン 1992 の四つの領域・構想と計画）
-page	carus-onslaught-on-necessity-ja	01080 01040 01010	reader/carus-onslaught-on-necessity-ja.html	対訳・必然論
-page	clausius-art-der-bewegung-ja	01080 13010	reader/clausius-art-der-bewegung-ja.html	対訳・気体の運動論
-page	clausius-bewegende-kraft-der-warme-ja	01080 19020	reader/clausius-bewegende-kraft-der-warme-ja.html	対訳・熱力学
+page	carus-onslaught-on-necessity-ja	01080 01040 01010	translations/carus-onslaught-on-necessity-ja.html	対訳・必然論
+page	clausius-art-der-bewegung-ja	01080 13010	translations/clausius-art-der-bewegung-ja.html	対訳・気体の運動論
+page	clausius-bewegende-kraft-der-warme-ja	01080 19020	translations/clausius-bewegende-kraft-der-warme-ja.html	対訳・熱力学
 page	cognitive-abilities	-	reader/cognitive-abilities.html	道案内のページ（頭脳の能力のガイド。中身は呼ぶ先のページの側）
 page	executive-functions	10040	reader/executive-functions.html	実行機能と作業記憶
 page	intelligence-structure	10020 10040	reader/intelligence-structure.html	知能の因子
@@ -34,12 +34,12 @@ page	unsupported-ability-models	10020 10040	reader/unsupported-ability-models.ht
 page	competency-frameworks	-	reader/competency-frameworks.html	測った結果（このサイトを公的な能力の枠組みで測った表）
 page	complex-plane	-	reader/complex-plane.html	目次のページ（複素数の法則十七）
 page	creative-thinking	10020 09010 01010	reader/creative-thinking.html	PISA の定義・創造性の心理
-page	darwin-historical-sketch-ja	45020 01080	reader/darwin-historical-sketch-ja.html	対訳
-page	darwin-wallace-1858-ja	45020 01080	reader/darwin-wallace-1858-ja.html	対訳
+page	darwin-historical-sketch-ja	45020 01080	translations/darwin-historical-sketch-ja.html	対訳
+page	darwin-wallace-1858-ja	45020 01080	translations/darwin-wallace-1858-ja.html	対訳
 page	decision-making	07060 10040 07010	reader/decision-making.html	意思決定
 page	defense-mechanisms	10030	reader/defense-mechanisms.html	防衛機制
 page	developmental-stages	10020	reader/developmental-stages.html	成人の自我発達
-page	draper-intellectual-development-ja	03040 01030 01080	reader/draper-intellectual-development-ja.html	対訳
+page	draper-intellectual-development-ja	03040 01030 01080	translations/draper-intellectual-development-ja.html	対訳
 page	emerging-abilities	09010 07030	reader/emerging-abilities.html	公的な能力の枠組み
 page	empathy	10010 10030 80030 01010	reader/empathy.html	共感
 page	euler-formula	12010	reader/euler-formula.html	複素数
@@ -50,19 +50,19 @@ page	fundamental-theorem-of-algebra	11010 12010	reader/fundamental-theorem-of-al
 page	fundamental-theorem-of-algebra-analogy	11010	reader/fundamental-theorem-of-algebra-analogy.html	構造の類似
 page	gravity-love	16010 07060 01010	reader/gravity-love.html	重力
 page	gravity-well	16010	reader/gravity-well.html	重力の井戸
-page	hamilton-philosophy-of-the-unconditioned-ja	01010 01040	reader/hamilton-philosophy-of-the-unconditioned-ja.html	対訳
-page	helmholtz-erhaltung-der-kraft-ja	01080 13010	reader/helmholtz-erhaltung-der-kraft-ja.html	対訳・力の保存
-page	herapath-mathematical-physics-ja	01080 13010	reader/herapath-mathematical-physics-ja.html	対訳・気体の運動論
-page	herschel-quetelet-probabilities-ja	01080 12030 12010	reader/herschel-quetelet-probabilities-ja.html	対訳・確率論
+page	hamilton-philosophy-of-the-unconditioned-ja	01010 01040	translations/hamilton-philosophy-of-the-unconditioned-ja.html	対訳
+page	helmholtz-erhaltung-der-kraft-ja	01080 13010	translations/helmholtz-erhaltung-der-kraft-ja.html	対訳・力の保存
+page	herapath-mathematical-physics-ja	01080 13010	translations/herapath-mathematical-physics-ja.html	対訳・気体の運動論
+page	herschel-quetelet-probabilities-ja	01080 12030 12010	translations/herschel-quetelet-probabilities-ja.html	対訳・確率論
 page	influences-management	-	reader/influences-management.html	並びのページ（影響を受けた経営学の本の並び。中身は呼ぶ先のページの側）
 page	influences-psychology	10030 10020	reader/influences-psychology.html	影響を受けた心理学
 page	interpersonal-abilities	10010 10020 07060	reader/interpersonal-abilities.html	社会的知能・情動知能・社会情動的スキル・集団の知能（社会心理学・知能と性格の測定・組織のチーム）
 page	intrinsic-motivation	10020 10010	reader/intrinsic-motivation.html	自己決定理論
-page	james-substance-and-shadow-ja	01030 01040	reader/james-substance-and-shadow-ja.html	対訳
+page	james-substance-and-shadow-ja	01030 01040	translations/james-substance-and-shadow-ja.html	対訳
 page	julia-potential	12020 07060 01050	reader/julia-potential.html	複素力学系・起業家
 page	kaken-map	-	reader/kaken-map.html	測った結果（この地図そのもの）
-page	kolliker-darwinsche-schopfungstheorie-ja	45020 01080	reader/kolliker-darwinsche-schopfungstheorie-ja.html	対訳・発生学
-page	kronig-theorie-der-gase-ja	01080 13010	reader/kronig-theorie-der-gase-ja.html	対訳
+page	kolliker-darwinsche-schopfungstheorie-ja	45020 01080	translations/kolliker-darwinsche-schopfungstheorie-ja.html	対訳・発生学
+page	kronig-theorie-der-gase-ja	01080 13010	translations/kronig-theorie-der-gase-ja.html	対訳
 page	life-drivers	01010 01040 01030 01020	reader/life-drivers.html	哲学・宗教の駆動源の見方
 page	love-driven-dev	07060 10030 01020 01010 10010 80030 60050 09010	reader/love-driven-dev.html	Love駆動開発そのものは区分に無い。触れる区分だけ
 page	love-driven-dev-en	07060 10030 01020 01010 10010 80030 60050 09010	reader/love-driven-dev-en.html	英語版
@@ -70,27 +70,27 @@ page	love-history	01020 01010 01040 01030	reader/love-history.html	仏教と西�
 page	love-trajectory	-	reader/love-trajectory.html	pjdhiro の一年の記録。区分に入らない
 page	man	12010	reader/man.html	目次（説明書を集めるガイド）。exp(z) の説明書を自分の中身として持つ
 page	management-drivers	07060	reader/management-drivers.html	経営学
-page	mandeville-grumbling-hive-ja	07010 02020 01040	reader/mandeville-grumbling-hive-ja.html	対訳・経済学史
-page	mansel-limits-of-religious-thought-ja	01030 01010 01040	reader/mansel-limits-of-religious-thought-ja.html	対訳
-page	maxwell-dynamical-theory-of-gases-ja	01080 13010	reader/maxwell-dynamical-theory-of-gases-ja.html	対訳
+page	mandeville-grumbling-hive-ja	07010 02020 01040	translations/mandeville-grumbling-hive-ja.html	対訳・経済学史
+page	mansel-limits-of-religious-thought-ja	01030 01010 01040	translations/mansel-limits-of-religious-thought-ja.html	対訳
+page	maxwell-dynamical-theory-of-gases-ja	01080 13010	translations/maxwell-dynamical-theory-of-gases-ja.html	対訳
 page	metacognition	10020 10010	reader/metacognition.html	メタ認知
 page	middle-voice	02040	reader/middle-voice.html	中動（章の主題は態の定め方。言語学）
-page	mill-examination-of-hamilton-ja	01010 01040 01030	reader/mill-examination-of-hamilton-ja.html	対訳
+page	mill-examination-of-hamilton-ja	01010 01040 01030	translations/mill-examination-of-hamilton-ja.html	対訳
 page	mintzberg-schools	07060	reader/mintzberg-schools.html	戦略論の学派
-page	naegeli-abstammungslehre-ja	45020 01080	reader/naegeli-abstammungslehre-ja.html	対訳
-page	newcomb-political-economy-ja	07010 01040	reader/newcomb-political-economy-ja.html	対訳・経済学史
+page	naegeli-abstammungslehre-ja	45020 01080	translations/naegeli-abstammungslehre-ja.html	対訳
+page	newcomb-political-economy-ja	07010 01040	translations/newcomb-political-economy-ja.html	対訳・経済学史
 page	no-road-ahead	02010 10040	reader/no-road-ahead.html	時間の向き・「道程」
 page	nonaka-complement	07060	reader/nonaka-complement.html	知識創造の論
 page	nondual	01020 01010	reader/nondual.html	不二
-page	peirce-evolutionary-love-ja	01010 01040 01030 01080	reader/peirce-evolutionary-love-ja.html	対訳
-page	peirce-glassy-essence-ja	01010 01040 01080	reader/peirce-glassy-essence-ja.html	対訳
-page	peirce-law-of-mind-ja	01010 01040 12030	reader/peirce-law-of-mind-ja.html	対訳
+page	peirce-evolutionary-love-ja	01010 01040 01030 01080	translations/peirce-evolutionary-love-ja.html	対訳
+page	peirce-glassy-essence-ja	01010 01040 01080	translations/peirce-glassy-essence-ja.html	対訳
+page	peirce-law-of-mind-ja	01010 01040 12030	translations/peirce-law-of-mind-ja.html	対訳
 page	peirce-love-abduction	01010 01080	reader/peirce-love-abduction.html	アガパズム・アブダクション
 page	personality	10020 10030	reader/personality.html	パーソナリティ（区分表は 10020 の例に置く）
 page	psychological-safety	10010 07060 10020 10030	reader/psychological-safety.html	チームの信念・組織行動
 page	psychological-safety-en	10010 07060 10020 10030	reader/psychological-safety-en.html	英語版
-page	quetelet-lettres-probabilites-ja	12030 01080	reader/quetelet-lettres-probabilites-ja.html	対訳・平均と誤差
-page	rankine-mechanical-action-of-heat-ja	01080 19020	reader/rankine-mechanical-action-of-heat-ja.html	対訳
+page	quetelet-lettres-probabilites-ja	12030 01080	translations/quetelet-lettres-probabilites-ja.html	対訳・平均と誤差
+page	rankine-mechanical-action-of-heat-ja	01080 19020	translations/rankine-mechanical-action-of-heat-ja.html	対訳
 page	reading-directions	-	reader/reading-directions.html	道案内のページ（各ページの読み方の一覧。中身は呼ぶ先のページの側）
 page	reasoning	01010	reader/reasoning.html	推論の種類
 page	rotation-multiplication	11010	reader/rotation-multiplication.html	数学 III の前提
@@ -110,13 +110,13 @@ page	subtraction-kinds	11010 12010	reader/subtraction-kinds.html	引き算の種
 page	thinking	01010 01040 10040 80030	reader/thinking.html	思考とは（「考える」の語）
 page	thinking-definitions	-	reader/thinking-definitions.html	転送のページ（思考とはへ）
 page	thinking-dispositions	10020 10040	reader/thinking-dispositions.html	考える気質と構え・認知欲求・やり抜く力と成長の構え・努力と容量・睡眠不足とストレスと認知の疲れ（教育心理学・実験心理学・脳科学）
-page	thomson-heat-ja	01080 19020 30030	reader/thomson-heat-ja.html	対訳
+page	thomson-heat-ja	01080 19020 30030	translations/thomson-heat-ja.html	対訳
 page	three-and-seven	11010 07060	reader/three-and-seven.html	可除代数・チームの大きさ
 page	to-james	01010	reader/to-james.html	I と me・ジェームズ
 page	via-vulnerability	01080 10030 51010 60070	reader/via-vulnerability.html	病理から全体を知る方法
 page	vibe-to-code	61020 80010	reader/vibe-to-code.html	生成 AI との対話
-page	weismann-significance-of-sexual-reproduction-ja	45020 45010	reader/weismann-significance-of-sexual-reproduction-ja.html	対訳
-page	william-james-self-ja	01040 01010 10010	reader/william-james-self-ja.html	対訳
+page	weismann-significance-of-sexual-reproduction-ja	45020 45010	translations/weismann-significance-of-sexual-reproduction-ja.html	対訳
+page	william-james-self-ja	01040 01010 10010	translations/william-james-self-ja.html	対訳
 page	zen-circle-hs	01020 11020 12010	reader/zen-circle-hs.html	禅の円・高校の数学
 page	julia-potential-hs	12020 07060 01050	reader/julia-potential-hs.html	複素力学系・起業家・美（julia-potential の高校生向けの解説。章の並びが同じ）
 page	nonaka-complement-hs	07060	reader/nonaka-complement-hs.html	知識創造の論（nonaka-complement の高校生向けの解説）

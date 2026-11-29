@@ -28,7 +28,8 @@
         var ul = el('ul');
         c.p.forEach(function (id) {
             var li = el('li');
-            li.appendChild(link(id + '.html', data.pages[id] || id));
+            // 訳のページ（名前が -ja で終わる）は translations/ にある（2026-11-30）
+            li.appendChild(link((/-ja$/.test(id) ? '../translations/' : '') + id + '.html', data.pages[id] || id));
             ul.appendChild(li);
         });
         panel.appendChild(ul);

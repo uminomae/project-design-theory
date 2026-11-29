@@ -35,11 +35,11 @@ I と me の区別は、体では、どう感じられるのか。
 
 <strong>pjdhiro の体験：</strong>文法だと思っていた。そういうものだと。
 
-英語の I は主語に立つ形（主格）で、me は動詞や前置詞の目的語に立つ形（目的格）です。ジェームズは、1892 年の『心理学 短縮版』で、この二つの語を、自己の二つの面の名に使いました。自己の全体は、知るものと知られるもの、主体と対象の二重になっているので、短く、一方を Me、もう一方を I と呼ぶ、と書いています（[p.176](william-james-self-ja.html#bp1)）。知る側が I で、知られる側が Me です。
+英語の I は主語に立つ形（主格）で、me は動詞や前置詞の目的語に立つ形（目的格）です。ジェームズは、1892 年の『心理学 短縮版』で、この二つの語を、自己の二つの面の名に使いました。自己の全体は、知るものと知られるもの、主体と対象の二重になっているので、短く、一方を Me、もう一方を I と呼ぶ、と書いています（[p.176](../translations/william-james-self-ja.html#bp1)）。知る側が I で、知られる側が Me です。
 
 <details><summary>出典 — ジェームズ『心理学 短縮版』</summary>
 
-James, W. (1892). *Psychology: Briefer Course*. London: Macmillan, 第 12 章「The Self」p.176（[Internet Archive のロンドン大の所蔵](https://archive.org/details/b21293648)。本文照合済）。「the total self of me, being as it were duplex, partly known and partly knower, partly object and partly subject, must have two aspects discriminated in it, of which for shortness we may call one the Me and the other the I.」訳は Claude。原文と訳は「[ウィリアム・ジェームズの「I と Me」を、原典で読む](william-james-self-ja.html)」の第 1 章にあります。
+James, W. (1892). *Psychology: Briefer Course*. London: Macmillan, 第 12 章「The Self」p.176（[Internet Archive のロンドン大の所蔵](https://archive.org/details/b21293648)。本文照合済）。「the total self of me, being as it were duplex, partly known and partly knower, partly object and partly subject, must have two aspects discriminated in it, of which for shortness we may call one the Me and the other the I.」訳は Claude。原文と訳は「[ウィリアム・ジェームズの「I と Me」を、原典で読む](../translations/william-james-self-ja.html)」の第 1 章にあります。
 
 </details>
 
@@ -51,7 +51,7 @@ James, W. (1892). *Psychology: Briefer Course*. London: Macmillan, 第 12 章「
 
 オブジェクト指向は、プログラムを、データとそれを扱う手続きを一つにまとめた「オブジェクト」の集まりとして組む書き方です。書く人は、一つ一つのオブジェクトを名前で指して扱います。
 
-ジェームズは『心理学原理』で、Me を、その人が「me」の名で呼びたくなるもの全部だ、と書きました（[p.291](william-james-self-ja.html#sp1)）。広く言えば、その人が「自分の」と呼びうるものの総和で、体や心の力だけでなく、服・家・家族・評判・仕事まで入ります（[p.291](william-james-self-ja.html#sp2)）。ジェームズの言い方に当てると、指さして「ソレ」と言えるものは、知られる側の Me に当たりそうです。
+ジェームズは『心理学原理』で、Me を、その人が「me」の名で呼びたくなるもの全部だ、と書きました（[p.291](../translations/william-james-self-ja.html#sp1)）。広く言えば、その人が「自分の」と呼びうるものの総和で、体や心の力だけでなく、服・家・家族・評判・仕事まで入ります（[p.291](../translations/william-james-self-ja.html#sp2)）。ジェームズの言い方に当てると、指さして「ソレ」と言えるものは、知られる側の Me に当たりそうです。
 
 pjdhiro は、止観の作業も「心で指さしていく」と言います。その言葉は、独立ページ「[止観とは](shikan.html#sk-pjdhiro)」に、本人の言葉で置いてあります。
 
@@ -69,7 +69,7 @@ James, W. (1890). *The Principles of Psychology*, vol.1. New York: Holt, 第 10 
 
 止観がどんな修行かは、独立ページ「[止観とは](shikan.html)」にまとめています。pjdhiro は、この分離を、Love駆動開発の章「[Love は、重力に似ていないか](love-driven-dev.html#ldd-shikan)」に書いた体験（自分の中を指さすように観ていくと、最後に観察する私が残る）の延長だ、と言います。
 
-ジェームズは、第 10 章のまとめで、Me は対象として知られたものの経験的な集まりで、それを知る I は、それ自体が集まりではありえない、と書きました（[pp.400–401](william-james-self-ja.html#sp17)）。I は、瞬間ごとに前の瞬間と違う思考で、前の思考を自分のものとして引き受ける、とも書きます。今の瞬間の意識は、つながり全体の中でいちばん暗く、過ぎてから知られる、とも書いています（[p.341](william-james-self-ja.html#sp13)）。ジェームズの言い方に当てると、指さして知られたものは、Me の側に入ることになります。
+ジェームズは、第 10 章のまとめで、Me は対象として知られたものの経験的な集まりで、それを知る I は、それ自体が集まりではありえない、と書きました（[pp.400–401](../translations/william-james-self-ja.html#sp17)）。I は、瞬間ごとに前の瞬間と違う思考で、前の思考を自分のものとして引き受ける、とも書きます。今の瞬間の意識は、つながり全体の中でいちばん暗く、過ぎてから知られる、とも書いています（[p.341](../translations/william-james-self-ja.html#sp13)）。ジェームズの言い方に当てると、指さして知られたものは、Me の側に入ることになります。
 
 <details><summary>詳しく — 止観と禅の原典は、観る私をどう書いたか</summary>
 
@@ -115,7 +115,7 @@ Spiegel, D.（執筆）・Zimmerman, M.（査読）「離人症性障害」『MS
 
 ふだん聞こえていない呼吸の音が、なぜこの朝は聞こえたのか。体の信号が意識に昇る前に弱められることと、me とのかかわりは、独立ページ「[聞こえていなかった呼吸の音](breath-filter.html)」で見ています。
 
-<a id="tj-ibreathe"></a>ジェームズは、1904 年の論文「「意識」は存在するか」で、意識を、ものではなく、知るというはたらきとして書き直しました。その終わりで、自分の場合、思考の流れは、よく調べると、主に呼吸の流れでできている、と書きます。カントが、すべての対象に伴いうるはずだと言った「我思う」は、実際に伴っている「我呼吸す（I breathe）」だ、と続けます（[p.491](william-james-self-ja.html#cp4)）。
+<a id="tj-ibreathe"></a>ジェームズは、1904 年の論文「「意識」は存在するか」で、意識を、ものではなく、知るというはたらきとして書き直しました。その終わりで、自分の場合、思考の流れは、よく調べると、主に呼吸の流れでできている、と書きます。カントが、すべての対象に伴いうるはずだと言った「我思う」は、実際に伴っている「我呼吸す（I breathe）」だ、と続けます（[p.491](../translations/william-james-self-ja.html#cp4)）。
 
 pjdhiro は、このくだりを読んで、自分の呼吸の体験を挙げました。
 
@@ -147,13 +147,13 @@ James, W. (1904). Does 'Consciousness' Exist? *Journal of Philosophy, Psychology
 
 <strong>pjdhiro の体験：</strong>そのことで、I と me の合成で生きていることに気づいた。
 
-ジェームズも、I と Me を「見分けられた面」と呼び、別々のものとは呼びませんでした。見分けているまさにその時にも、I と me が同じであることは、常識のいちばん根の深い言い分だから、と書いています（[p.176](william-james-self-ja.html#bp2)）。
+ジェームズも、I と Me を「見分けられた面」と呼び、別々のものとは呼びませんでした。見分けているまさにその時にも、I と me が同じであることは、常識のいちばん根の深い言い分だから、と書いています（[p.176](../translations/william-james-self-ja.html#bp2)）。
 
 このページの副題は「ウォーミーな私の感覚と、乾いた呼吸音」です。ウォーミーな感じがどこから来るのかを、pjdhiro は次のように見ています。
 
 <strong>pjdhiro の見方：</strong>今のところ、me の側は、I から見て乾いていました。I 単独で暖かさを生んでいると思う論拠です。
 
-ジェームズも、温かさを、I と me の関わりの中で書いています。一つ一つの思考は、ほかの思考の中から、自分の自我に属するものを見分けられます。属するものには「温かさと親しさ（warmth and intimacy）」があります。属さないものは、冷たくよそよそしく思い描かれるだけだ、とジェームズは書きます（[p.331](william-james-self-ja.html#sp7)）。温かさの出どころは、考えていることそのものの感じか、今この時に体が在る感じか、その両方だ、とも書きます（[p.333](william-james-self-ja.html#sp8)）。Claude なりにまとめると、ジェームズでは、温かさを感じるのは今の思考で、温かさが付くのは、その思考が自分のものとして引き受ける体や過去の自己です。ジェームズは、常識が使う、牛の群れの持ち主と焼き印のたとえを借りました。そのうえで、別の持ち主を立てずに、今の思考そのものが持ち主だ、と答えました（[p.337](william-james-self-ja.html#sp11)）。
+ジェームズも、温かさを、I と me の関わりの中で書いています。一つ一つの思考は、ほかの思考の中から、自分の自我に属するものを見分けられます。属するものには「温かさと親しさ（warmth and intimacy）」があります。属さないものは、冷たくよそよそしく思い描かれるだけだ、とジェームズは書きます（[p.331](../translations/william-james-self-ja.html#sp7)）。温かさの出どころは、考えていることそのものの感じか、今この時に体が在る感じか、その両方だ、とも書きます（[p.333](../translations/william-james-self-ja.html#sp8)）。Claude なりにまとめると、ジェームズでは、温かさを感じるのは今の思考で、温かさが付くのは、その思考が自分のものとして引き受ける体や過去の自己です。ジェームズは、常識が使う、牛の群れの持ち主と焼き印のたとえを借りました。そのうえで、別の持ち主を立てずに、今の思考そのものが持ち主だ、と答えました（[p.337](../translations/william-james-self-ja.html#sp11)）。
 
 ジェームズの書き方を読んで、pjdhiro は、I と me をどう分けるかに戻りました。
 
@@ -161,7 +161,7 @@ James, W. (1904). Does 'Consciousness' Exist? *Journal of Philosophy, Psychology
 
 目撃者の軸では、見る側を I とします。指させるものは、考えも「私」という思いも、全部 me です。止観で、I だと思っていたものが me に分かれていった体験は、この軸で書けそうです。ジェームズの 1892 年の分け方（知る側が I、知られる側が Me）と、軸は同じに見えます。
 
-違うのは、I の続き方です。ジェームズの I は、瞬間ごとに入れ替わる思考で、変わらない実体と考える必要は無い、と書かれます（[pp.400–401](william-james-self-ja.html#sp17)）。ジェームズでは、「同じ私だ」という感じは、me に付く温かさと続きぐあいから来ます（[pp.334–335](william-james-self-ja.html#sp9)・[p.337](william-james-self-ja.html#sp11)）。
+違うのは、I の続き方です。ジェームズの I は、瞬間ごとに入れ替わる思考で、変わらない実体と考える必要は無い、と書かれます（[pp.400–401](../translations/william-james-self-ja.html#sp17)）。ジェームズでは、「同じ私だ」という感じは、me に付く温かさと続きぐあいから来ます（[pp.334–335](../translations/william-james-self-ja.html#sp9)・[p.337](../translations/william-james-self-ja.html#sp11)）。
 
 <a id="tj-witness"></a>pjdhiro は、「同じ私だ」という感じを、見る側に置いています。
 
@@ -181,7 +181,7 @@ James (1890) 第 10 章 pp.331・333・337・400–401（[psychclassics の第 1
 
 社会学者・哲学者のミードも、I と me を分けました。ジェームズとは分け方が違います。ミードの me は、他者の態度を自分の中に取り込んだ、まとまった社会の側です。I は、それに応える、前もって計算できない側です。ジェームズでは、社会の自己は Me の一つの部分でしたが、ミードでは me の全体が社会から組まれます。今の I はその場ではつかまえられない、という所は、二人で近く見えます（ミード「I cannot turn around quick enough to catch myself.」、ジェームズ「the darkest in the whole series」）。この近さは Claude の読みです。
 
-ミードの I と me は、読み物「[不二（非二元）とは](nondual.html#nd-mead)」の節「「I」と「me」」に一段で書いてあります。二人の並べ方は、「[ウィリアム・ジェームズの「I と Me」を、原典で読む](william-james-self-ja.html)」の第 7 章にもあります。
+ミードの I と me は、読み物「[不二（非二元）とは](nondual.html#nd-mead)」の節「「I」と「me」」に一段で書いてあります。二人の並べ方は、「[ウィリアム・ジェームズの「I と Me」を、原典で読む](../translations/william-james-self-ja.html)」の第 7 章にもあります。
 
 出典：Mead, G. H. (1934). *Mind, Self, and Society*, ed. C. W. Morris. Chicago: University of Chicago Press, 第 22 節「The 'I' and the 'me'」pp.173–178（[Mead Project の頁の Wayback の写し](http://web.archive.org/web/20261005153913/https://brocku.ca/MeadProject/Mead/pubs2/mindself/Mead_1934_22.html)。本文照合済）。p.174・175。
 

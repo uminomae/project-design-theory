@@ -46,6 +46,11 @@ def resolve(request_path):
             html = candidate.with_suffix(".html")
             if html.is_file():
                 return html
+        # 公開の手順が _site/reader/ に写す転送のページ（pd/redirects/reader/）を、手元でも同じ所で見せる（2026-11-30）
+        if not candidate.exists() and prefix == "" and relative.startswith("reader/"):
+            stub = (REPO / "pd" / "redirects" / relative).resolve()
+            if stub.is_file():
+                return stub
         return candidate
     return None
 

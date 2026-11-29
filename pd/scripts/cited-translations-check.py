@@ -7,7 +7,7 @@
 
 1. 訳の本文（peirce-1893-evolutionary-love.md）の段と注からの `*-ja.html` へのリンク。
    注の中のリンクは、その注の印（「注N」）がある段に置く。
-2. 訳のページの正本（pd/knowledge/translations/READER-*-ja.md）のうち、「進化的な愛」の対訳へ戻るリンクを持つもの。
+2. 訳のページの正本（pd/knowledge/research/translation-pages/READER-*-ja.md）のうち、「進化的な愛」の対訳へ戻るリンクを持つもの。
 3. 冒頭の一覧（READER-peirce-evolutionary-love-ja.md の id="cited-translations" の <ul>）。
    並びは、本文で初めて出る段の順（同じ段の中は出てくる順）。各行の ¶ の印は、その行の訳が初めて出る段で、
    訳文の中でその訳を初めて引くリンク（build-reader-lp.py が id="cite-<ページ名>" を付ける）へ飛ぶ（2026-11-25）。
@@ -21,9 +21,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 TR = ROOT / "pd/knowledge/translations"
 BODY = TR / "peirce-1893-evolutionary-love.md"
-LIST = TR / "READER-peirce-evolutionary-love-ja.md"
+PAGES = ROOT / "pd/knowledge/research/translation-pages"
+LIST = PAGES / "READER-peirce-evolutionary-love-ja.md"
 SELF = "peirce-evolutionary-love-ja.html"
-PAGE = ROOT / "pd/reader" / SELF
+PAGE = ROOT / "pd/translations" / SELF
 LINK = re.compile(r"\]\(([a-z0-9-]+-ja\.html)(?:#[^)]*)?\)")
 
 
@@ -90,7 +91,7 @@ def list_items():
 
 def backlinked():
     out = set()
-    for f in TR.glob("READER-*-ja.md"):
+    for f in PAGES.glob("READER-*-ja.md"):
         if f == LIST:
             continue
         if SELF in f.read_text(encoding="utf-8"):

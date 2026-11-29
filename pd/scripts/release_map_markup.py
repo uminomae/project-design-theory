@@ -72,7 +72,8 @@ def kaken_markup(data: dict) -> str:
     rows = []
     for code in sorted(listed):
         s = listed[code]
-        links = [f'<a href="{esc(p)}.html">{esc(titles[p])}</a>' for p in s["pages"]]
+        # 訳のページ（名前が -ja で終わる）は translations/ にある（2026-11-30）
+        links = [f'<a href="{"../translations/" if p.endswith("-ja") else ""}{esc(p)}.html">{esc(titles[p])}</a>' for p in s["pages"]]
         rows.append(f'<li><strong>{esc(code)} {esc(s["name"])}</strong>：{"・".join(links)}</li>')
     out.append(
         '<details class="acc"><summary>触れている小区分の一覧</summary>'

@@ -279,11 +279,11 @@ I は me を呼び出し、me に応えます。応える側の I は、me が�
 
 二つの福音は、どちらも、進歩がどこから来るかを言う説として並べられています。パースは論文の後半で、偶然による進化も愛による進化の一種だ、と書きます。愛は反対のものを持つことができず、自分に最も対立するものを、自分の形のくずれた一つの場合（退化した場合）として抱きしめなければならない、という理由です。論文の初めには、愛の運動は円を描き、ただ一つの衝動で、創ったものを独立へ送り出すと同時に調和へ引き寄せる、という文もあります。パース自身は、二つの福音の段のすぐあとで、どちらの側にも言うべきことは多いと認めたうえで、自分が愛の側を強く好んでいることを隠さずに告白しています。
 
-二つの福音は、向きの違う二つとして見分けられます。パースの書き方では、愛の側は、もう一方を外に置いて争うのでなく、自分の一つの場合として包んでいます。対訳と、パースの愛の論の読み方は、「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-love)」と「[パース「進化的な愛」の日本語訳](peirce-evolutionary-love-ja.html#p16)」に置いています。
+二つの福音は、向きの違う二つとして見分けられます。パースの書き方では、愛の側は、もう一方を外に置いて争うのでなく、自分の一つの場合として包んでいます。対訳と、パースの愛の論の読み方は、「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-love)」と「[パース「進化的な愛」の日本語訳](../translations/peirce-evolutionary-love-ja.html#p16)」に置いています。
 
 <details><summary>出典</summary>
 
-出典：Peirce (1893) "Evolutionary Love", *The Monist* 3(2), pp.176–200（[Internet Archive の初出の誌面の走査](https://archive.org/details/jstor-27897058)。JSTOR Early Journal Content・パブリックドメイン。本文照合済）。愛の運動は円を描く、は ¶4（pp.177–178。"The movement of love is circular, at one and the same impulse projecting creations into independency and drawing them into harmony."）、二つの福音は ¶16（p.182。"This may accurately be called the Gospel of Greed."）、どちらの側にも言うべきことは多い、は ¶17（p.182）、偶然の進化と必然の進化は愛による進化の退化した形、は ¶25（pp.188–189）、愛は反対を持てず最も対立するものを抱きしめる、は ¶26（p.189。"just as love cannot have a contrary, but must embrace what is most opposed to it, as a degenerate case of it, so tychasm is a kind of agapasm."）。訳は Claude。段の番号（¶）は「[パース「進化的な愛」を、日本語で読む](peirce-evolutionary-love-ja.html)」のもので、全文の訳を原文と並べて読めます（人の校閲はまだです）。
+出典：Peirce (1893) "Evolutionary Love", *The Monist* 3(2), pp.176–200（[Internet Archive の初出の誌面の走査](https://archive.org/details/jstor-27897058)。JSTOR Early Journal Content・パブリックドメイン。本文照合済）。愛の運動は円を描く、は ¶4（pp.177–178。"The movement of love is circular, at one and the same impulse projecting creations into independency and drawing them into harmony."）、二つの福音は ¶16（p.182。"This may accurately be called the Gospel of Greed."）、どちらの側にも言うべきことは多い、は ¶17（p.182）、偶然の進化と必然の進化は愛による進化の退化した形、は ¶25（pp.188–189）、愛は反対を持てず最も対立するものを抱きしめる、は ¶26（p.189。"just as love cannot have a contrary, but must embrace what is most opposed to it, as a degenerate case of it, so tychasm is a kind of agapasm."）。訳は Claude。段の番号（¶）は「[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)」のもので、全文の訳を原文と並べて読めます（人の校閲はまだです）。
 
 </details>
 

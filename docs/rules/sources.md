@@ -153,7 +153,7 @@
 
 原文と Claude の訳を段ごとに並べた対訳は、原典を読むための足場で、論拠ではない。論拠にするときは原文で読み、原文で引く（stance 2-6 の対訳の行）。細かい作り方・用語集・置いたものの表は `pd/knowledge/translations/README.md`。（pjdhiro の判断で 2026-11-18・付箋 i20261118021606gqf の判断のページで決めた。置き場は「一か所に、平らに置く」、本の範囲は「論文は全文、本は参照される章・頁だけ」を選んだ。公開してよいものは公開ページに、そうでないものは GitHub の README に書いた Cloudflare の場所に置く。Claude の推奨は、置き場が「一か所に、著者ごとに置く」で、範囲は同じ）
 
-1. 置き場は `pd/knowledge/translations/` の一か所に、平らに置く。話題や著者のディレクトリを作らない。対訳の正本は `<著者>-<年>-<題>.md`（著者は姓の小文字のローマ字・年は初出・題は原題を小文字とハイフンで短く。例 `peirce-1893-evolutionary-love.md`）。読み物ページの正本も同じ所に `READER-<著者>-<題>-ja.md`、ページは `pd/reader/<著者>-<題>-ja.html`。
+1. 置き場は `pd/knowledge/translations/` の一か所に、平らに置く。話題や著者のディレクトリを作らない。対訳の正本は `<著者>-<年>-<題>.md`（著者は姓の小文字のローマ字・年は初出・題は原題を小文字とハイフンで短く。例 `peirce-1893-evolutionary-love.md`）。この置き場は他者の文（原文の書き写しと訳）だけにする。訳のページの原稿は `pd/knowledge/research/translation-pages/READER-<著者>-<題>-ja.md`、公開のページは `pd/translations/<著者>-<題>-ja.html`（URL は `/translations/`。読み物の `/reader/` と分ける。古い `/reader/…-ja.html` は `pd/redirects/reader/` の転送のページが送る。2026-11-30）。
 2. 公開の repo に置いてよいのは、原文が米国でも日本でもパブリックドメインのもの（米国で 1931 年より前の出版、かつ日本で著者が 1967 年以前に没）。英語以外は原語の本文から訳す。権利の残る訳（日本語訳も英訳も）を元にしない。
 3. それ以外（権利が残るもの、どちらか一方の国だけで PD のもの）は、訳を git に入れず、本体の `.local-books/` に置いて pjdhiro-shelf に上げる。公開の場に題を書かない（stance 2-6 の pjdhiro-shelf の行）。
 4. 公開の repo に置いた対訳は、初めから公開ページにする（noindex を付けず、sitemap.xml・llms.txt・llms-full.txt に入れる）。「訳は AI によるもので、人の校閲はまだ」の帯と JSON-LD の Draft は残す。

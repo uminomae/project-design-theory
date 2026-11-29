@@ -5,7 +5,7 @@
 // ままクリックできない欠陥が公開まで通ってしまった（回遊性/内部リンク健全性が
 // 品質ループのブラインドスポットだった）。その回帰を構造的に防ぐ。
 //
-// 検査対象: reader/*.html の内部リンク href="#..." が、同ページ内の実在 id に
+// 検査対象: reader/*.html と translations/*.html（訳のページ・2026-11-30）の内部リンク href="#..." が、同ページ内の実在 id に
 // 解決するか。解決しない（宙に浮いた）リンクがあれば FAIL する。
 // ページをまたぐリンク href="<ほかの読み物>.html#..." も、行き先のページの実在 id に
 // 解決するかを見る（2026-11-10・#111。Love駆動開発の章題が変わって、ほかの読み物からの
@@ -20,14 +20,16 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const pdRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
-const readerDir = join(pdRoot, 'reader');
+// 訳のページは translations/ にある（2026-11-30）。reader/ と translations/ を一緒に見る。
+// ページの鍵は「ディレクトリ/名前.html」。
+const DIRS = ['reader', 'translations'].filter((d) => existsSync(join(pdRoot, d)));
 
-if (!existsSync(readerDir)) {
+if (!DIRS.includes('reader')) {
   console.log('SKIP — reader/ なし');
   process.exit(0);
 }
 
-const files = readdirSync(readerDir).filter((x) => x.endsWith('.html'));
+const files = DIRS.flatMap((d) => readdirSync(join(pdRoot, d)).filter((x) => x.endsWith('.html')).map((x) => `${d}/${x}`));
 if (!files.length) {
   console.log('SKIP — reader/*.html なし');
   process.exit(0);
@@ -39,7 +41,7 @@ const decode = (x) => { try { return decodeURIComponent(x); } catch { return x; 
 // 場合に壊れアンカーを見逃す（偽陰性）——今回直した「観点の穴」の縮小版を塞ぐ。
 const pages = new Map();
 for (const f of files) {
-  const html = readFileSync(join(readerDir, f), 'utf8');
+  const html = readFileSync(join(pdRoot, f), 'utf8');
   const ids = new Set(
     [...html.matchAll(/\bid\s*=\s*(["'])(.*?)\1/gi)].map((m) => m[2]),
   );
@@ -58,14 +60,15 @@ for (const f of files) {
     .filter((h) => h);
   totalLinks += hrefs.length;
   const missing = hrefs.filter((h) => !ids.has(h)).map((h) => `#${h}`);
-  // ページをまたぐリンク（同じ reader/ の中の <名前>.html#id。./ は許す。../ や URL は見ない）。
-  const cross = [...html.matchAll(/\bhref\s*=\s*(["'])(?:\.\/)?([^"'\/:#?]+\.html)#(.*?)\1/gi)]
-    .map((m) => [decode(m[2]), decode(m[3])])
+  // ページをまたぐリンク（同じディレクトリの <名前>.html#id と、../reader/・../translations/ の <名前>.html#id。URL は見ない）。
+  const here = f.split('/')[0];
+  const cross = [...html.matchAll(/\bhref\s*=\s*(["'])(?:\.\/|\.\.\/(reader|translations)\/)?([^"'\/:#?]+\.html)#(.*?)\1/gi)]
+    .map((m) => [`${m[2] || here}/${decode(m[3])}`, decode(m[4])])
     .filter(([, h]) => h);
   totalCross += cross.length;
   for (const [page, h] of cross) {
     const target = pages.get(page);
-    if (!target) missing.push(`${page}#${h}（行き先のページが reader/ に無い）`);
+    if (!target) missing.push(`${page}#${h}（行き先のページが無い）`);
     else if (!target.ids.has(h)) missing.push(`${page}#${h}`);
   }
   if (missing.length) {

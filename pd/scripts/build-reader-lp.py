@@ -146,198 +146,198 @@ PAGES = [
     ),
     (
         # 訳の本文は peirce-1893-evolutionary-love.md（原文と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-peirce-evolutionary-love-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-peirce-evolutionary-love-ja.md",
         ROOT / "scripts/reader-peirce-evolutionary-love-ja-template.html",
-        ROOT / "reader/peirce-evolutionary-love-ja.html",
+        ROOT / "translations/peirce-evolutionary-love-ja.html",
         "flow",
     ),
     (
         # 訳の本文は peirce-1892-law-of-mind.md（原文と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-peirce-law-of-mind-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-peirce-law-of-mind-ja.md",
         ROOT / "scripts/reader-peirce-law-of-mind-ja-template.html",
-        ROOT / "reader/peirce-law-of-mind-ja.html",
+        ROOT / "translations/peirce-law-of-mind-ja.html",
         "flow",
     ),
     (
         # 訳の本文は peirce-1892-mans-glassy-essence.md（原文と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-peirce-glassy-essence-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-peirce-glassy-essence-ja.md",
         ROOT / "scripts/reader-peirce-glassy-essence-ja-template.html",
-        ROOT / "reader/peirce-glassy-essence-ja.html",
+        ROOT / "translations/peirce-glassy-essence-ja.html",
         "flow",
     ),
     (
         # 訳の本文は carus-1892-onslaught-on-necessity.md（原文と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-carus-onslaught-on-necessity-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-carus-onslaught-on-necessity-ja.md",
         ROOT / "scripts/reader-carus-onslaught-on-necessity-ja-template.html",
-        ROOT / "reader/carus-onslaught-on-necessity-ja.html",
+        ROOT / "translations/carus-onslaught-on-necessity-ja.html",
         "flow",
     ),
     (
         # 訳の本文は james-1863-substance-and-shadow.md（原文と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-james-substance-and-shadow-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-james-substance-and-shadow-ja.md",
         ROOT / "scripts/reader-james-substance-and-shadow-ja-template.html",
-        ROOT / "reader/james-substance-and-shadow-ja.html",
+        ROOT / "translations/james-substance-and-shadow-ja.html",
         "flow",
     ),
     (
         # 訳の本文は newcomb-1886-principles-of-political-economy.md（原文と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-newcomb-political-economy-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-newcomb-political-economy-ja.md",
         ROOT / "scripts/reader-newcomb-political-economy-ja-template.html",
-        ROOT / "reader/newcomb-political-economy-ja.html",
+        ROOT / "translations/newcomb-political-economy-ja.html",
         "flow",
     ),
     (
         # 訳の本文は darwin-1861-historical-sketch.md（原文と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-darwin-historical-sketch-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-darwin-historical-sketch-ja.md",
         ROOT / "scripts/reader-darwin-historical-sketch-ja-template.html",
-        ROOT / "reader/darwin-historical-sketch-ja.html",
+        ROOT / "translations/darwin-historical-sketch-ja.html",
         "flow",
     ),
     (
         # 訳の本文は darwin-1858-tendency-of-species.md（原文と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-darwin-wallace-1858-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-darwin-wallace-1858-ja.md",
         ROOT / "scripts/reader-darwin-wallace-1858-ja-template.html",
-        ROOT / "reader/darwin-wallace-1858-ja.html",
+        ROOT / "translations/darwin-wallace-1858-ja.html",
         "flow",
     ),
     (
         # 訳の本文は herschel-1850-quetelet-on-probabilities.md（原文と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-herschel-quetelet-probabilities-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-herschel-quetelet-probabilities-ja.md",
         ROOT / "scripts/reader-herschel-quetelet-probabilities-ja-template.html",
-        ROOT / "reader/herschel-quetelet-probabilities-ja.html",
+        ROOT / "translations/herschel-quetelet-probabilities-ja.html",
         "flow",
     ),
     (
         # 訳の本文は mandeville-1714-fable-of-the-bees.md（原文と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-mandeville-grumbling-hive-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-mandeville-grumbling-hive-ja.md",
         ROOT / "scripts/reader-mandeville-grumbling-hive-ja-template.html",
-        ROOT / "reader/mandeville-grumbling-hive-ja.html",
+        ROOT / "translations/mandeville-grumbling-hive-ja.html",
         "flow",
     ),
     (
         # 訳の本文は kolliker-1864-darwinsche-schopfungstheorie.md（原文〔独語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-kolliker-darwinsche-schopfungstheorie-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-kolliker-darwinsche-schopfungstheorie-ja.md",
         ROOT / "scripts/reader-kolliker-darwinsche-schopfungstheorie-ja-template.html",
-        ROOT / "reader/kolliker-darwinsche-schopfungstheorie-ja.html",
+        ROOT / "translations/kolliker-darwinsche-schopfungstheorie-ja.html",
         "flow",
     ),
     (
         # 訳の本文は helmholtz-1847-erhaltung-der-kraft.md（原文〔独語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-helmholtz-erhaltung-der-kraft-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-helmholtz-erhaltung-der-kraft-ja.md",
         ROOT / "scripts/reader-helmholtz-erhaltung-der-kraft-ja-template.html",
-        ROOT / "reader/helmholtz-erhaltung-der-kraft-ja.html",
+        ROOT / "translations/helmholtz-erhaltung-der-kraft-ja.html",
         "flow",
     ),
     (
         # 訳の本文は clausius-1850-bewegende-kraft-der-warme.md（原文〔独語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-clausius-bewegende-kraft-der-warme-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-clausius-bewegende-kraft-der-warme-ja.md",
         ROOT / "scripts/reader-clausius-bewegende-kraft-der-warme-ja-template.html",
-        ROOT / "reader/clausius-bewegende-kraft-der-warme-ja.html",
+        ROOT / "translations/clausius-bewegende-kraft-der-warme-ja.html",
         "flow",
     ),
     (
         # 訳の本文は rankine-1850-mechanical-action-of-heat.md（原文〔英語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-rankine-mechanical-action-of-heat-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-rankine-mechanical-action-of-heat-ja.md",
         ROOT / "scripts/reader-rankine-mechanical-action-of-heat-ja-template.html",
-        ROOT / "reader/rankine-mechanical-action-of-heat-ja.html",
+        ROOT / "translations/rankine-mechanical-action-of-heat-ja.html",
         "flow",
     ),
     (
         # 訳の本文は mansel-1858-limits-of-religious-thought.md（原文〔英語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-mansel-limits-of-religious-thought-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-mansel-limits-of-religious-thought-ja.md",
         ROOT / "scripts/reader-mansel-limits-of-religious-thought-ja-template.html",
-        ROOT / "reader/mansel-limits-of-religious-thought-ja.html",
+        ROOT / "translations/mansel-limits-of-religious-thought-ja.html",
         "flow",
     ),
     (
         # 訳の本文は mill-1865-examination-of-hamilton.md（原文〔英語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-mill-examination-of-hamilton-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-mill-examination-of-hamilton-ja.md",
         ROOT / "scripts/reader-mill-examination-of-hamilton-ja-template.html",
-        ROOT / "reader/mill-examination-of-hamilton-ja.html",
+        ROOT / "translations/mill-examination-of-hamilton-ja.html",
         "flow",
     ),
     (
         # 訳の本文は hamilton-1829-philosophy-of-the-unconditioned.md（原文〔英語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-hamilton-philosophy-of-the-unconditioned-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-hamilton-philosophy-of-the-unconditioned-ja.md",
         ROOT / "scripts/reader-hamilton-philosophy-of-the-unconditioned-ja-template.html",
-        ROOT / "reader/hamilton-philosophy-of-the-unconditioned-ja.html",
+        ROOT / "translations/hamilton-philosophy-of-the-unconditioned-ja.html",
         "flow",
     ),
     (
         # 訳の本文は kronig-1856-theorie-der-gase.md（原文〔独語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-kronig-theorie-der-gase-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-kronig-theorie-der-gase-ja.md",
         ROOT / "scripts/reader-kronig-theorie-der-gase-ja-template.html",
-        ROOT / "reader/kronig-theorie-der-gase-ja.html",
+        ROOT / "translations/kronig-theorie-der-gase-ja.html",
         "flow",
     ),
     (
         # 訳の本文は clausius-1857-art-der-bewegung.md（原文〔独語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-clausius-art-der-bewegung-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-clausius-art-der-bewegung-ja.md",
         ROOT / "scripts/reader-clausius-art-der-bewegung-ja-template.html",
-        ROOT / "reader/clausius-art-der-bewegung-ja.html",
+        ROOT / "translations/clausius-art-der-bewegung-ja.html",
         "flow",
     ),
     (
         # 訳の本文は maxwell-1860-dynamical-theory-of-gases.md（原文〔英語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-maxwell-dynamical-theory-of-gases-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-maxwell-dynamical-theory-of-gases-ja.md",
         ROOT / "scripts/reader-maxwell-dynamical-theory-of-gases-ja-template.html",
-        ROOT / "reader/maxwell-dynamical-theory-of-gases-ja.html",
+        ROOT / "translations/maxwell-dynamical-theory-of-gases-ja.html",
         "flow",
     ),
     (
         # 訳の本文は buckle-1857-history-of-civilization-in-england.md（原文〔英語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-buckle-history-of-civilization-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-buckle-history-of-civilization-ja.md",
         ROOT / "scripts/reader-buckle-history-of-civilization-ja-template.html",
-        ROOT / "reader/buckle-history-of-civilization-ja.html",
+        ROOT / "translations/buckle-history-of-civilization-ja.html",
         "flow",
     ),
     (
         # 訳の本文は herapath-1847-mathematical-physics.md（原文〔英語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-herapath-mathematical-physics-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-herapath-mathematical-physics-ja.md",
         ROOT / "scripts/reader-herapath-mathematical-physics-ja-template.html",
-        ROOT / "reader/herapath-mathematical-physics-ja.html",
+        ROOT / "translations/herapath-mathematical-physics-ja.html",
         "flow",
     ),
     (
         # 訳の本文は quetelet-1846-lettres-sur-la-theorie-des-probabilites.md（原文〔仏語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-quetelet-lettres-probabilites-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-quetelet-lettres-probabilites-ja.md",
         ROOT / "scripts/reader-quetelet-lettres-probabilites-ja-template.html",
-        ROOT / "reader/quetelet-lettres-probabilites-ja.html",
+        ROOT / "translations/quetelet-lettres-probabilites-ja.html",
         "flow",
     ),
     (
         # 訳の本文は draper-1863-history-of-intellectual-development-of-europe.md（原文〔英語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-draper-intellectual-development-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-draper-intellectual-development-ja.md",
         ROOT / "scripts/reader-draper-intellectual-development-ja-template.html",
-        ROOT / "reader/draper-intellectual-development-ja.html",
+        ROOT / "translations/draper-intellectual-development-ja.html",
         "flow",
     ),
     (
         # 訳の本文は thomson-1880-heat.md（原文〔英語〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-thomson-heat-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-thomson-heat-ja.md",
         ROOT / "scripts/reader-thomson-heat-ja-template.html",
-        ROOT / "reader/thomson-heat-ja.html",
+        ROOT / "translations/thomson-heat-ja.html",
         "flow",
     ),
     (
         # 訳の本文は weismann-1886-significance-of-sexual-reproduction.md（原文〔英訳 1889〕と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-weismann-significance-of-sexual-reproduction-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-weismann-significance-of-sexual-reproduction-ja.md",
         ROOT / "scripts/reader-weismann-significance-of-sexual-reproduction-ja-template.html",
-        ROOT / "reader/weismann-significance-of-sexual-reproduction-ja.html",
+        ROOT / "translations/weismann-significance-of-sexual-reproduction-ja.html",
         "flow",
     ),
     (
         # 訳の本文は naegeli-1884-mechanisch-physiologische-theorie-der-abstammungslehre.md（独語の原文と訳の対訳）から <!--JA-TEXT:…--> で差し込む
-        ROOT / "knowledge/translations/READER-naegeli-abstammungslehre-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-naegeli-abstammungslehre-ja.md",
         ROOT / "scripts/reader-naegeli-abstammungslehre-ja-template.html",
-        ROOT / "reader/naegeli-abstammungslehre-ja.html",
+        ROOT / "translations/naegeli-abstammungslehre-ja.html",
         "flow",
     ),
     (
         # 読む順のリンク集。鍵の文の対訳は william-james-*.md（原文と訳）から <!--JA-TEXT:…--> で差し込む（#189）
-        ROOT / "knowledge/translations/READER-william-james-self-ja.md",
+        ROOT / "knowledge/research/translation-pages/READER-william-james-self-ja.md",
         ROOT / "scripts/reader-william-james-self-ja-template.html",
-        ROOT / "reader/william-james-self-ja.html",
+        ROOT / "translations/william-james-self-ja.html",
         "flow",
     ),
     (
@@ -1589,7 +1589,7 @@ def update_sitemap_lastmod(out: Path, updated: str) -> None:
         return
     sm = ROOT / "sitemap.xml"
     xml = sm.read_text(encoding="utf-8")
-    loc = f"https://uminomae.github.io/project-design-theory/reader/{out.name}"
+    loc = f"https://uminomae.github.io/project-design-theory/{out.parent.name}/{out.name}"
     pattern = re.compile(
         r"(<loc>" + re.escape(loc) + r"</loc>\s*<lastmod>)[^<]+(</lastmod>)"
     )

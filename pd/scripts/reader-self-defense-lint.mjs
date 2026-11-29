@@ -3,7 +3,7 @@
 // 根拠: two-axis-closure/README.md 執筆ルール 24（2026-11-03 pjdhiro 指示）。
 // 使い方: node scripts/reader-self-defense-lint.mjs [reader/*.html ...]  （無指定なら reader/ 全部）
 // 判定は候補の列挙。読者向けの内容（例: 4章の「看板＝分かったと言える安心」）は人が残す判断をする。
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
 const PATTERNS = [
@@ -41,7 +41,7 @@ const PATTERNS = [
 
 const files = process.argv.slice(2).length
   ? process.argv.slice(2)
-  : readdirSync('reader').filter(f => f.endsWith('.html')).map(f => join('reader', f));
+  : ['reader', 'translations'].filter(d => existsSync(d)).flatMap(d => readdirSync(d).filter(f => f.endsWith('.html')).map(f => join(d, f)));
 
 let hits = 0;
 for (const f of files) {

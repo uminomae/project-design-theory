@@ -8,7 +8,7 @@
 出力：docs/release-stages/kaken-map.md・kokoro-scale-map.md（下書きの表）と
       kaken-map.json・kokoro-scale-map.json（公開ページ pd/reader/kaken-map.html・kokoro-scale-map.html の材料。
       pd/scripts/build-reader-lp.py が読んでページに埋める）
-kaken-assign.tsv の page の行は、pd/reader/*.html と一つずつ合っていなければ止まる（ページを足した・外したら行も直す）。
+kaken-assign.tsv の page の行は、pd/reader/*.html と pd/translations/*.html と一つずつ合っていなければ止まる（ページを足した・外したら行も直す）。
 """
 import collections
 import glob
@@ -20,10 +20,13 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(ROOT, "docs", "release-stages")
 READER = os.path.join(ROOT, "pd", "reader")
+# 訳のページは pd/translations にある（2026-11-30）。page の行は二つを合わせたものと合わせる
+TRANSLATIONS = os.path.join(ROOT, "pd", "translations")
 
 
 def page_title(ident):
-    with open(os.path.join(READER, ident + ".html"), encoding="utf-8") as f:
+    d = TRANSLATIONS if os.path.exists(os.path.join(TRANSLATIONS, ident + ".html")) else READER
+    with open(os.path.join(d, ident + ".html"), encoding="utf-8") as f:
         m = re.search(r"<title>(.*?)</title>", f.read(), re.S)
     return re.sub(r"\s*\|\s*Project Design\s*$", "", m.group(1).strip()) if m else ident
 
@@ -55,7 +58,7 @@ def kaken():
                 sys.exit(f"区分表に無い番号：{c}（{ident}）")
             hits[c].append(ident)
     pages = [a for a in assign if a[0] == "page"]
-    have = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(READER, "*.html"))}
+    have = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(READER, "*.html")) + glob.glob(os.path.join(TRANSLATIONS, "*.html"))}
     listed = {a[1] for a in pages}
     if have != listed:
         sys.exit(f"kaken-assign.tsv の page の行が pd/reader と合わない。行が無いページ：{sorted(have - listed)}・ページが無い行：{sorted(listed - have)}")
