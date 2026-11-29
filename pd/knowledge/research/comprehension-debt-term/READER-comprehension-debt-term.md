@@ -54,7 +54,7 @@
 
 <details><summary>詳しく — 文書に写せない理論（ナウア 1985）</summary>
 
-<a id="cdt-naur"></a>ナウアは 1985 年の論文で、プログラムを書くことを、理論を作ることとして見ました。理論を持つプログラマの知識は、文書に記録されたものを本質的に超えている、とナウアは書いています。プログラムの理論は言い表しようがなく、人に結びついています。ナウアは、理論を持つチームが解けると、プログラムは死ぬ、と書きます。死んだプログラムも、コンピュータの上では動き続け、役に立つ結果を出し続けることがあります。死が表に出るのは、変更の求めに賢く応えられなくなったときです。プログラムが生き続けるには、新しい人が理論を受け継ぐことが要ります。そのためには、プログラムの文と文書を読むだけでは足りず、理論を持つ人のそばで働くことが要る、とナウアは書いています。チームが解けたあとに、文書だけから理論を立て直すこと（蘇り）は、厳密には不可能だ、とまで書いています。ストーリーが言うチームの共有の理解は、このナウアの「システムの理論」のことです。
+<a id="cdt-naur"></a>M.-A. ストーリーは、チームが共有する理解（システムがどう動き、どう考えればよいかについて、開発者や関わる人が持つ頭の中の像）を、ピーター・ナウアが「システムの理論」と呼んだもの、と書いています。そのナウアは、1985 年の論文で、プログラムを書くことを、理論を作ることとして見ました。理論を持つプログラマの知識は、文書に記録されたものを本質的に超えている、とナウアは書いています。プログラムの理論は言い表しようがなく、人に結びついています。ナウアは、理論を持つチームが解けると、プログラムは死ぬ、と書きます。死んだプログラムも、コンピュータの上では動き続け、役に立つ結果を出し続けることがあります。死が表に出るのは、変更の求めに賢く応えられなくなったときです。プログラムが生き続けるには、新しい人が理論を受け継ぐことが要ります。そのためには、プログラムの文と文書を読むだけでは足りず、理論を持つ人のそばで働くことが要る、とナウアは書いています。チームが解けたあとに、文書だけから理論を立て直すこと（蘇り）は、厳密には不可能だ、とまで書いています。
 
 ナウアの論文には、四十年後に理解負債と呼ばれた差の一つの面が、もう書かれていたと読めます。ナウアが書いたのは、コードの量の差でなく、プログラムの文や文書と、人の中にある理論との差でした。
 
@@ -62,7 +62,7 @@
 
 <details><summary>出典</summary>
 
-出典：[Gorman (2025-09-30)](https://codemanship.wordpress.com/2025/09/30/comprehension-debt-the-ticking-time-bomb-of-llm-generated-code/) の古いシステムと規模の段は「If you've worked on legacy systems that were written by other people, perhaps decades ago, you'll recognise this phenomenon. … In that sense, this is nothing new. What is new is the scale of the problem」（書誌は章「[理解負債の語は、何を指すのか](#理解負債の語は何を指すのか)」の出典）／[Gorman (2025-10-26)](https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/) の促進剤の段は「Attaching a code-generating firehose to our development process is an accelerant for the creation of comprehension debt. Pre-LLMs, legacy code was a big problem for our industry.」／Storey (2026)「[From Technical Debt to Cognitive and Intent Debt: Rethinking Software Health in the Age of AI](https://doi.org/10.48550/arXiv.2603.22106)」arXiv:2603.22106（著者が置いた版の本文で確認。「Cognitive debt is not new; … What is new is the rate at which this gap can accumulate」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8)「Programming as Theory Building」*Microprocessing and Microprogramming* 15(5), pp.253–261（Cockburn『Agile Software Development』2002 の付録への再録を、ウィスコンシン大学の教員の頁に置かれた[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)で確認。文書を超える知識は再録の p.231、死と受け継ぎは p.234、蘇りが「strictly impossible」なのは p.235。1985 年の誌面の頁とは照らしていない）
+出典：[Gorman (2025-09-30)](https://codemanship.wordpress.com/2025/09/30/comprehension-debt-the-ticking-time-bomb-of-llm-generated-code/) の古いシステムと規模の段は「If you've worked on legacy systems that were written by other people, perhaps decades ago, you'll recognise this phenomenon. … In that sense, this is nothing new. What is new is the scale of the problem」（書誌は章「[理解負債の語は、何を指すのか](#理解負債の語は何を指すのか)」の出典）／[Gorman (2025-10-26)](https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/) の促進剤の段は「Attaching a code-generating firehose to our development process is an accelerant for the creation of comprehension debt. Pre-LLMs, legacy code was a big problem for our industry.」／Storey (2026)「[From Technical Debt to Cognitive and Intent Debt: Rethinking Software Health in the Age of AI](https://doi.org/10.48550/arXiv.2603.22106)」arXiv:2603.22106（著者が置いた版の本文で確認。「Cognitive debt is not new; … What is new is the rate at which this gap can accumulate」。共有の理解をナウアのシステムの理論とするのは p.2 の「Shared understanding: the dynamic mental models that developers, architects, product managers, and other stakeholders hold about how the system works and how it can be reasoned about, what Naur called the "theory of the system"」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8)「Programming as Theory Building」*Microprocessing and Microprogramming* 15(5), pp.253–261（Cockburn『Agile Software Development』2002 の付録への再録を、ウィスコンシン大学の教員の頁に置かれた[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)で確認。文書を超える知識は再録の p.231、死と受け継ぎは p.234、蘇りが「strictly impossible」なのは p.235。1985 年の誌面の頁とは照らしていない）
 
 </details>
 
@@ -70,7 +70,7 @@
 
 <!--OPEN-->
 
-<a id="cdt-others"></a>2026 年には、ほかの人たちもこの語や近い語を使っています。アディ・オスマニは、3 月の記事で、理解負債を、システムにあるコードの量と、人が本当に理解している量との、広がっていく差と定義しています。ストーリーは、近い差をチームの側から見て、認知の負債（cognitive debt）と呼びます。一人が作れるコードと理解の差を指す理解負債とは分けて、チームが共有する理解が時間とともに削れていくことを指す語です。そのうえでストーリーは、生成 AI は、技術的負債を減らしながら、認知の負債と意図の負債の積み上がりを速めるかもしれない、としています。
+<a id="cdt-others"></a>2026 年には、ほかの人たちもこの語や近い語を使っています。アディ・オスマニは、3 月の記事で、理解負債を、システムにあるコードの量と、人が本当に理解している量との、広がっていく差と定義しています。M.-A. ストーリーは、近い差をチームの側から見て、認知の負債（cognitive debt）と呼びます。一人が作れるコードと理解の差を指す理解負債とは分けて、チームが共有する理解が時間とともに削れていくことを指す語です。そのうえでM.-A. ストーリーは、生成 AI は、技術的負債を減らしながら、認知の負債と意図の負債の積み上がりを速めるかもしれない、としています。
 
 <a id="cdt-coined"></a>理解負債の語は、一人が作ったというより、近い時期に別々の人の口から出てきたようです。
 
