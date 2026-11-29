@@ -62,6 +62,8 @@ PMI は、この定義に続けて、プロジェクトの進め方に三つの�
 
 意思決定の研究の側からも、デザインに近い働きが論じられてきました。意思決定を研究したサイモンが座長を務めた、米国の全米科学アカデミーの 1986 年の報告は、課題を決めること、目標を置くこと、行為をデザインすることを、ふつう問題解決と呼ぶ、と書いています。
 
+この概論のデザインは、見た目の形でなく、形や設計の大元にある、構想し、計画する働きを指しています。デザインの語が何を指してきたかは、「[デザインとは](design.html)」にあります。
+
 <details><summary>出典</summary>
 
 出典：Rittel & Webber (1973) "Dilemmas in a General Theory of Planning", *Policy Sciences* 4(2):155–169（[DOI 10.1007/BF01405730](https://doi.org/10.1007/BF01405730)。誌面の前の版である、カリフォルニア大学バークレー校 IURD Working Paper 194〔1972〕の [Wayback の記録](https://web.archive.org/web/20260815003023/https://escholarship.org/content/qt01v4t1c9/qt01v4t1c9.pdf)で本文を確認。p.10「Planning problems are inherently wicked.」）／Buchanan (1992) "Wicked Problems in Design Thinking", *Design Issues* 8(2):5–21（[DOI 10.2307/1511637](https://doi.org/10.2307/1511637)。[MIT の教員のページに置かれた誌面の写し](https://web.mit.edu/jrankin/www/engin_as_lib_art/Design_thinking.pdf)で本文を確認。p.16）／Cross (1982) "Designerly ways of knowing", *Design Studies* 3(4):221–227（[DOI 10.1016/0142-694X(82)90040-0](https://doi.org/10.1016/0142-694X(82)90040-0)。誌面の前の版である、Open University の Design Education Research Note 9〔1982 年 1 月〕の [Wayback の記録](https://web.archive.org/web/20240330215527/https://oro.open.ac.uk/88976/1/DERN09.pdf)で本文を確認。第 1 節）／National Academy of Sciences ほか (1986)「Report of the Research Briefing Panel on Decision Making and Problem Solving」, *Research Briefings 1986*（[DOI 10.17226/911](https://doi.org/10.17226/911)。本文の照合は「[意思決定とは](decision-making.html)」の出典による）。サイモンの『システムの科学』（The Sciences of the Artificial）のデザインの定義は、本文を確かめられていないので、このページでは引いていません。
