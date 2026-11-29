@@ -6,7 +6,7 @@
 
 ## Site Overview
 
-This is the hub site of pjdhiro presenting **Project Design Theory (プロジェクトデザイン論)** — the practice of designing not only projects but the very methods by which projects are run and managed (プロジェクトの実行・管理の方法そのものを対象化し、構想・設計する営み). It encompasses both Doing (actions) and Being (phenomena).
+This is the hub site of pjdhiro presenting **Project Design Theory (プロジェクトデザイン論)** — the work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself (プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営み). It encompasses both Doing (actions) and Being (phenomena).
 
 - **Primary Language**: Japanese (日本語), with English summaries
 - **Site URL**: https://uminomae.github.io/project-design-theory/
