@@ -307,6 +307,11 @@
     display: flex;
     align-items: flex-end;
     gap: 1rem;
+    margin-bottom: 48px;
+}
+
+.hero-title-row h1 {
+    margin-bottom: 0;
 }
 
 .hero-title-row .about-trigger {
