@@ -156,7 +156,7 @@ export const TRANSLATIONS = {
     "controls.topBarAria": "サイト操作",
     "controls.languageAria": "言語切替",
     "hero.notice":
-      "<a href=\"./reader/love-driven-dev.html\">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>ここでいうプロジェクトは「やること（Doing）」だけでなく「起きていること（Being）」まで含む出来事です。<br>ゴリラの意識を AI が翻訳できる世界なら、ゴリラ学は、かなりの箇所でゴリラが書いた方が良い面もあると思います。このサイトは、私の素朴な体験を、その一つの事例として置いています。",
+      "<a href=\"./reader/love-driven-dev.html\">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>ここでいうプロジェクトは「やること（Doing）」だけでなく「起きていること（Being）」まで含む出来事です。",
     "search.label": "このサイトについて、Claude に質問する",
     "search.button": "聞く",
     "search.note": "ページを探す・言葉の意味を聞く・読む順を相談するなど。claude.ai のチャットが開き、Claude がこのサイトを読んで答えます（claude.ai のアカウントが要ります）。",
@@ -454,7 +454,7 @@ export const TRANSLATIONS = {
     "controls.topBarAria": "Site controls",
     "controls.languageAria": "Language switcher",
     "hero.notice":
-      'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.<br>Here, a project is an event that includes not only "Doing" but also "Being."<br>In a world where AI could translate a gorilla\'s mind, I think gorilla studies would, in many places, be better written by gorillas themselves. This site sets out my plain experience as one such case.',
+      'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.<br>Here, a project is an event that includes not only "Doing" but also "Being."',
     "search.label": "Ask Claude about this site",
     "search.button": "Ask",
     "search.note": "Find a page, ask what a term means, or ask where to start. A claude.ai chat opens and Claude answers by reading this site (a claude.ai account is needed).",
