@@ -233,10 +233,6 @@ export const TRANSLATIONS = {
     "log.tagA": "今の答え",
     "log.modalTitle": "探索ログ",
     "log.more": "ほかの探索ログを開く（5 件）",
-    "repo.trajectory": "私というアプリを、読めるようにした一年",
-    "repo.trajectoryDesc": "Love駆動開発と呼びたいものが生まれるまでの、pjdhiro の一年を、そのときの言葉でたどる",
-    "repo.vibeToCode": "Vibe to Code と並べて見る、pjdhiro のやり方",
-    "repo.vibeToCodeDesc": "生成 AI との対話で言葉にならないものを言葉にしていく、ほかの人の作業と並べて、pjdhiro のやり方を見る",
     "log.eulerUnfolded.q": "禅の円と単位円は、似ていないか。",
     "log.eulerUnfolded.a": "円の式なのに e が出てくる。四元数の側を基本に、平面と数直線をその下の段と見て並べ直すと、e は円の世界とまっすぐな座標のあいだの通訳に、オイラーの等式は二つの輪が重なる一点に見えてくる。",
     "log.eulerUnfolded.t": "オイラーの等式が、たたんだもの",
@@ -343,9 +339,6 @@ export const TRANSLATIONS = {
     "section.references.title": "影響を受けた論",
     "section.references.body":
       "pjdhiro が影響を受けてきた論を分野ごとにまとめたページと、原典を日本語で読むページです。",
-    "section.making.label": "How this was made",
-    "section.making.title": "作り方",
-    "section.making.body": "この論がどう作られてきたかを見るページです。",
     "repo.refPsychology": "心理学",
     "repo.refPsychologyDesc":
       "精神分析と発達心理。学者の名前、主要な論の短い説明、pjdhiro の印象の順に紹介する",
@@ -529,10 +522,6 @@ export const TRANSLATIONS = {
     "log.tagA": "Current answer",
     "log.modalTitle": "Exploration Log",
     "log.more": "Open the rest of the log (5)",
-    "repo.trajectory": "A year of making \"the app called me\" readable",
-    "repo.trajectoryDesc": "pjdhiro's year until what I want to call Love-Driven Development took shape, traced in the words of the time",
-    "repo.vibeToCode": "pjdhiro's way, seen beside Vibe to Code",
-    "repo.vibeToCodeDesc": "Sets pjdhiro's way beside other people's work of putting the unspoken into words in dialogue with generative AI",
     "log.eulerUnfolded.q": "Doesn't the Zen circle look like the unit circle?",
     "log.eulerUnfolded.a": "The identity is an equation about a circle, yet e appears in it. Take the quaternions as the base, with the plane and the number line as the levels below, and e starts to look like the interpreter between the circle's world and straight coordinates, with Euler's identity as the one point where two circles meet.",
     "log.eulerUnfolded.t": "What Euler's identity folds away",
@@ -639,9 +628,6 @@ export const TRANSLATIONS = {
     "section.references.title": "Influences",
     "section.references.body":
       "Pages that gather, by field, the theories that have influenced pjdhiro, and source texts read in Japanese translation.",
-    "section.making.label": "How this was made",
-    "section.making.title": "How This Was Made",
-    "section.making.body": "Pages that look at how this theory has been made.",
     "repo.refPsychology": "Psychology",
     "repo.refPsychologyDesc":
       "Psychoanalysis and developmental psychology: the scholar, a short note on the main theory, and pjdhiro's impression (Japanese)",
