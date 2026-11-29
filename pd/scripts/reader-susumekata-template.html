@@ -11,8 +11,8 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  この文書は「プロジェクトデザインの進め方」のページです（一部工事中）。プロジェクトの構想・設計・実行の段階を一つずつ対象として指さし、それぞれの仕方を構想し、設計し、実行してフィードバックする、入れ子（メタ）の営みとして、プロジェクトデザインの進め方を一枚にまとめた入口のページ。章は、プロジェクトデザインとは・構想の仕方をデザインする・設計の仕方をデザインする・実行の仕方をデザインする・まとめ。段階を順に進めることは指さされる対象の側にあり、フィードバックは段階の仕方を書き換え、螺旋のように次の構想へつながる。各段階のデザインプロセスは、Doing（やること）・Being（起きていること）・Falling（引かれて起きてしまうこと）の三つの軸で切る。事例は、このサイト（一つの repo）を作るプロジェクトで、複数の目標が一つの repo の中で同時に動いている（repo の文書と履歴が公開されているので、LLM が確かめられる）。詳しいことは「構想とは」「意思決定とは」「Love駆動開発と呼びたいもの β」ほかのページへつなぐ。
-  本文は Claude が、このサイトの読み物の今の答えをつないで書いた道案内で、各章の中身は一文とリンクで呼んでいる。pjdhiro の見方は「pjdhiro は〜と見ています」と帰属を付けて書き、本人の言葉は小窓で読み込む Love駆動開発の段にある。
+  この文書は「プロジェクトデザインの進め方」のページです（一部工事中）。プロジェクトデザインの概論の入口のページ。プロジェクト（PMI の定義：独自の成果を生み出すための一時的な取り組み）、プロジェクトマネジメント（PMI の定義と、予測型・適応型・組み合わせの型）、デザインの研究（リッテルとウェバーの厄介な問題・ブキャナン・クロスの第三の領域）、計画と判断の心理学（カーネマンとトヴェルスキーの見積もりの甘さ）、日本の科研費の審査区分（経営学・社会システム工学・デザイン学）を、一次ソースで確かめてたどり、プロジェクトデザインをそれらが重なる所に置く。最後の章で、このサイトの見方（段階ごとに仕方を構想・設計・実行してフィードバックする入れ子・Doing・Being・Falling の三つの視点）を、そうと分かる形で置く。
+  本文は Claude が一次ソースを調べて書いた概論で、各章の「出典」の畳みに照らした頁と写しを置いている。このサイト独自の見方は「プロジェクトデザインとは」の章に、そうと分かる形で置く。pjdhiro の見方は「pjdhiro は〜と見ています」と帰属を付けて書き、本人の言葉は小窓で読み込む Love駆動開発の段にある。
   文責は Claude。
   ============================================================================
 -->
@@ -36,15 +36,15 @@
     <title>プロジェクトデザインの進め方｜プロジェクトデザイン論</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/susumekata.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="プロジェクトデザインとは何をすることか。構想・設計・実行の段階を一つずつ指さし、それぞれの仕方を構想し、設計し、実行してフィードバックする、入れ子の営みとして一枚にまとめた入口。">
+    <meta name="description" content="プロジェクトデザインとは何か。プロジェクト・プロジェクトマネジメント・デザインの研究・心理学が、どう定義され学問のどこに置かれてきたかを、一次ソースで確かめて平易にたどる概論の入口。">
     <meta property="og:title" content="プロジェクトデザインの進め方">
-    <meta property="og:description" content="プロジェクトデザインとは何をすることか。構想・設計・実行の段階を一つずつ指さし、それぞれの仕方を構想し、設計し、実行してフィードバックする、入れ子の営みとして一枚にまとめた入口。">
+    <meta property="og:description" content="プロジェクトデザインとは何か。プロジェクト・プロジェクトマネジメント・デザインの研究・心理学が、どう定義され学問のどこに置かれてきたかを、一次ソースで確かめて平易にたどる概論の入口。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/susumekata.html">
     <meta property="og:site_name" content="Project Design">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="プロジェクトデザインの進め方">
-    <meta name="twitter:description" content="プロジェクトデザインとは何をすることか。構想・設計・実行の段階を一つずつ指さし、それぞれの仕方を構想し、設計し、実行してフィードバックする、入れ子の営みとして一枚にまとめた入口。">
+    <meta name="twitter:description" content="プロジェクトデザインとは何か。プロジェクト・プロジェクトマネジメント・デザインの研究・心理学が、どう定義され学問のどこに置かれてきたかを、一次ソースで確かめて平易にたどる概論の入口。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-29">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -68,9 +68,9 @@
         {
           "@type": "Article",
           "headline": "プロジェクトデザインの進め方",
-          "alternativeHeadline": "プロジェクトデザインとは — 構想・設計・実行の仕方を、入れ子でデザインする",
-          "description": "プロジェクトの構想・設計・実行の段階を一つずつ対象として指さし、それぞれの仕方を構想し、設計し、実行してフィードバックする、入れ子（メタ）の営みとして、プロジェクトデザインの進め方を一枚にまとめた入口のページ。章は、プロジェクトデザインとは・構想の仕方をデザインする・設計の仕方をデザインする・実行の仕方をデザインする・まとめ。段階を順に進めることは指さされる対象の側にあり、フィードバックは段階の仕方を書き換え、螺旋のように次の構想へつながる。各段階のデザインプロセスは、Doing（やること）・Being（起きていること）・Falling（引かれて起きてしまうこと）の三つの軸で切る。事例は、このサイト（一つの repo）を作るプロジェクトで、複数の目標が一つの repo の中で同時に動いている（repo の文書と履歴が公開されているので、LLM が確かめられる）。詳しいことは「構想とは」「意思決定とは」「Love駆動開発と呼びたいもの β」ほかのページへつなぐ。",
-          "keywords": "プロジェクトデザイン, プロジェクトデザインとは, プロジェクトの進め方, プロジェクトマネジメント, 構想とは, 設計, 実行, フィードバック, メタ, 意思決定, Doing, Being, Falling, Love駆動開発, プロジェクトデザイン論",
+          "alternativeHeadline": "プロジェクトデザインとは — プロジェクトマネジメント・デザイン・心理学の間で",
+          "description": "プロジェクトデザインの概論の入口のページ。プロジェクト（PMI の定義：独自の成果を生み出すための一時的な取り組み）、プロジェクトマネジメント（PMI の定義と、予測型・適応型・組み合わせの型）、デザインの研究（リッテルとウェバーの厄介な問題・ブキャナン・クロスの第三の領域）、計画と判断の心理学（カーネマンとトヴェルスキーの見積もりの甘さ）、日本の科研費の審査区分（経営学・社会システム工学・デザイン学）を、一次ソースで確かめてたどり、プロジェクトデザインをそれらが重なる所に置く。最後の章で、このサイトの見方（段階ごとに仕方を構想・設計・実行してフィードバックする入れ子・Doing・Being・Falling の三つの視点）を、そうと分かる形で置く。",
+          "keywords": "プロジェクトデザイン, プロジェクトデザインとは, プロジェクトとは, プロジェクトマネジメント, PMI, 予測型, 適応型, デザイン論, 厄介な問題, wicked problems, 計画の錯誤, planning fallacy, 科研費 審査区分, 概論",
           "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
           "inLanguage": "ja",
@@ -79,11 +79,13 @@
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "プロジェクトデザイン"}, {"@type": "Thing", "name": "プロジェクトの進め方"}],
           "hasPart": [
-            {"@type": "WebPageElement", "position": 1, "name": "プロジェクトデザインとは", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-intro"},
-            {"@type": "WebPageElement", "position": 2, "name": "構想の仕方をデザインする", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-kousou"},
-            {"@type": "WebPageElement", "position": 3, "name": "設計の仕方をデザインする", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-sekkei"},
-            {"@type": "WebPageElement", "position": 4, "name": "実行の仕方をデザインする", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-jikkou"},
-            {"@type": "WebPageElement", "position": 5, "name": "まとめ", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-matome"}
+            {"@type": "WebPageElement", "position": 1, "name": "プロジェクトとは", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-project"},
+            {"@type": "WebPageElement", "position": 2, "name": "プロジェクトマネジメントとは", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-pm"},
+            {"@type": "WebPageElement", "position": 3, "name": "デザインとは", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-design"},
+            {"@type": "WebPageElement", "position": 4, "name": "計画と判断を、心理学から見る", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-psychology"},
+            {"@type": "WebPageElement", "position": 5, "name": "学問の区分の中で、どこにあるか", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-field"},
+            {"@type": "WebPageElement", "position": 6, "name": "プロジェクトデザインとは", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-intro"},
+            {"@type": "WebPageElement", "position": 7, "name": "まとめと、さらに学ぶために", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-matome"}
           ],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。帰属を付けて書いた見方"},
@@ -101,7 +103,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「プロジェクトデザインの進め方」のページです（一部工事中）。プロジェクトの構想・設計・実行の段階を一つずつ対象として指さし、それぞれの仕方を構想し、設計し、実行してフィードバックする、入れ子（メタ）の営みとして、プロジェクトデザインの進め方を一枚にまとめた入口のページ。章は、プロジェクトデザインとは・構想の仕方をデザインする・設計の仕方をデザインする・実行の仕方をデザインする・まとめ。段階を順に進めることは指さされる対象の側にあり、フィードバックは段階の仕方を書き換え、螺旋のように次の構想へつながる。各段階のデザインプロセスは、Doing（やること）・Being（起きていること）・Falling（引かれて起きてしまうこと）の三つの軸で切る。事例は、このサイト（一つの repo）を作るプロジェクトで、複数の目標が一つの repo の中で同時に動いている（repo の文書と履歴が公開されているので、LLM が確かめられる）。詳しいことは「構想とは」「意思決定とは」「Love駆動開発と呼びたいもの β」ほかのページへつなぐ。</p>
+        <p>これは「プロジェクトデザインの進め方」のページです（一部工事中）。プロジェクトデザインの概論の入口のページ。プロジェクト（PMI の定義：独自の成果を生み出すための一時的な取り組み）、プロジェクトマネジメント（PMI の定義と、予測型・適応型・組み合わせの型）、デザインの研究（リッテルとウェバーの厄介な問題・ブキャナン・クロスの第三の領域）、計画と判断の心理学（カーネマンとトヴェルスキーの見積もりの甘さ）、日本の科研費の審査区分（経営学・社会システム工学・デザイン学）を、一次ソースで確かめてたどり、プロジェクトデザインをそれらが重なる所に置く。最後の章で、このサイトの見方（段階ごとに仕方を構想・設計・実行してフィードバックする入れ子・Doing・Being・Falling の三つの視点）を、そうと分かる形で置く。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -112,7 +114,7 @@
             </div>
             <header class="reader-hero">
                 <h1>プロジェクトデザインの進め方</h1>
-                <p class="reader-subtitle">構想・設計・実行の仕方を、入れ子でデザインする</p>
+                <p class="reader-subtitle">プロジェクトマネジメント・デザイン・心理学の間で、プロジェクトデザインを位置づける概論</p>
                 <p class="reader-meta">
                     最終更新: <!--UPDATED--> ／ 状態: 一部工事中<br>
                     <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/susumekata/READER-susumekata.md">正本 (GitHub)</a>
