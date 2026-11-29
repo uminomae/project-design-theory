@@ -192,8 +192,8 @@ export const TRANSLATIONS = {
     "overview.faq.body":
       "<ul><li><strong>「Doing/Being と 環境適応/コミュニケーション は四象限に組める」</strong> → これらは直交軸ではなく、一つの全体への相補的な切り口です。四象限に押し込むと現象が痩せます。</li><li><strong>「主観・客観、個はどこまでかをクリアに線引きできる」</strong> → 微細な領域では量子と古典の境界のように揺れます。切り口であって実在の分割ではありません。</li><li><strong>「構想→設計→実行は決まった順序で循環する」</strong> → 実行と設計はメタとオブジェクトをまたいで折り返す、止揚を伴うスパイラルです。同じ所に戻る循環ではありません。</li></ul>",
     "section.flow.label": "Flow",
-    "section.flow.title": "進め方",
-    "section.flow.body": "プロジェクトデザインの概論のページ「<a href=\"./reader/susumekata.html\">プロジェクトデザインの進め方</a>」の章です。プロジェクト・プロジェクトマネジメント・デザイン・心理学が、どう定義され、学問のどこに置かれてきたかをたどり、その重なる所にプロジェクトデザインを置きます。",
+    "section.flow.title": "概論",
+    "section.flow.body": "「<a href=\"./reader/susumekata.html\">プロジェクトデザイン概論</a>」の章です。プロジェクト・プロジェクトマネジメント・デザイン・心理学が、どう定義され、学問のどこに置かれてきたかをたどり、その重なる所にプロジェクトデザインを置きます。",
     "flow.project.t": "プロジェクトとは",
     "flow.project.d": "独自の成果を生み出すために行う、期限のある取り組みと定義されています。",
     "flow.pm.t": "プロジェクトマネジメントとは",
@@ -504,8 +504,8 @@ export const TRANSLATIONS = {
     "overview.faq.body":
       "<ul><li><strong>“Doing/Being and adaptation/communication form a 2×2 grid”</strong> → They are not orthogonal axes but complementary cuts of one whole; forcing a grid starves the phenomenon.</li><li><strong>“Subject/object, and where the individual ends, can be drawn cleanly”</strong> → At fine scales they waver like the quantum/classical boundary. They are cuts, not divisions in reality.</li><li><strong>“Envision → design → execute is a fixed cyclical order”</strong> → Execution and design fold across meta and object levels — a spiral with sublation, not a loop back to the same point.</li></ul>",
     "section.flow.label": "Flow",
-    "section.flow.title": "How to proceed",
-    "section.flow.body": "The chapters of “<a href=\"./reader/susumekata.html\">How Project Design Proceeds</a>” (in Japanese), an introductory page. It traces how projects, project management, design and psychology have been defined and placed among academic fields, and places project design where they overlap.",
+    "section.flow.title": "Introduction",
+    "section.flow.body": "The chapters of “<a href=\"./reader/susumekata.html\">Introduction to Project Design</a>” (in Japanese). It traces how projects, project management, design and psychology have been defined and placed among academic fields, and places project design where they overlap.",
     "flow.project.t": "What is a project",
     "flow.project.d": "Defined as a temporary endeavor undertaken to create a unique product, service, or result.",
     "flow.pm.t": "What is project management",
