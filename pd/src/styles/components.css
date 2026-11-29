@@ -393,6 +393,15 @@
     justify-content: center;
     color: var(--mute);
     text-decoration: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+/* 下へ scroll して、下の真ん中の scroll が消えるのと同じときに出す（events.js の handleScroll が body に is-scrolled を付ける） */
+body.is-scrolled .page-top {
+    opacity: 1;
+    visibility: visible;
 }
 
 .page-top__label {

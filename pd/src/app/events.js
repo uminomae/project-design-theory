@@ -129,7 +129,11 @@ export function bindAppEvents({ i18n, menuController, modalRouter, slideViewer }
 
         scrollHintHidden = shouldHide;
         scrollHint.classList.toggle('visible', !shouldHide);
+        // 右下の「ページの先頭へ」は、scroll が消えるのと同じときに出す
+        document.body.classList.toggle('is-scrolled', shouldHide);
     }
+
+    handleScroll();
 
     document.addEventListener('click', handleDocumentClick);
     document.addEventListener('keydown', handleKeydown);
