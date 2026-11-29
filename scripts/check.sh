@@ -36,6 +36,9 @@ run "目標の段：学問の地図と誤解の台帳の表が TSV と合う（R
 run "blog：一覧のカードが記事の頭の meta と合う" python3 -I scripts/blog-index.py --check
 # 対話の形の読み物で、pjdhiro の発言の引用カードの直前が見出し・畳みの題・組む道具の印になっていないか（文脈なしの発言・型 R・2026-11-10）。
 run "pd：引用カードの前の文脈" node scripts/check-quote-context.mjs
+# サイトの JavaScript（pd/src）の構文。文の中の一重引用符（gorilla's など）が、一重引用符の文字列を閉じて
+# モジュールごと読めなくなり、HOME の言語の切り替えが止まった（2026-11-29・site-data.mjs）。
+run "pd：src の JavaScript の構文" bash -c 'git ls-files -z "pd/src/*.js" "pd/src/*.mjs" | xargs -0 -n1 node --check'
 run "pd：wiki の孤立ページ・不在の出典・旧用語" bash -c 'cd pd && node scripts/wiki-lint.mjs --check --quiet'
 run "pd：wiki が読めない原典を出典にしていない" bash -c 'cd pd && node scripts/wiki-access-lint.mjs'
 # 出典が compiled 日より後に変わった wiki のページの数。止めずに知らせるだけ（2026-11-10。一覧は pd/wiki/health/freshness-report.md）。

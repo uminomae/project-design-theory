@@ -42,6 +42,7 @@ description: 公開ページ（読み物・四つの入口・wiki・cs/as/ks の
 | `node pd/scripts/reader-self-defense-lint.mjs pd/reader/<ページ>.html` | Claude が Claude に説明している地の文（型 F。ba223be「この見方も、同時に持っておきます」） |
 | `node pd/scripts/reader-attribution-audit.mjs <正本.md>` | pjdhiro の言葉・出典を足したとき。一文ごとの帰属と、表のセル |
 | `node scripts/check-public-notices.mjs` | 読者に見える文字に今までの repo の名前、記録の見出しに作業の節、横に送る表。数が増えていないか |
+| check.sh の「pd：src の JavaScript の構文」 | `pd/src` の文（`site-data.mjs` の各国語の文など）を足したとき。英語の文の一重引用符（gorilla's）が一重引用符の文字列を閉じると、モジュールごと読めなくなる。HOME は日本語の静的な文で出るので画面では気づきにくく、言語の切り替えが止まる。3001 で切り替えも押して確かめる（2026-11-29・HOME の頭の文） |
 | `scripts/publish-check.sh --all` | 手元だけの語を足したとき・書庫を入れたとき |
 
 ## 2. 載せてはいけないもの（毎回）

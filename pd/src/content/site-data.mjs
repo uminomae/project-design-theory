@@ -467,7 +467,7 @@ export const TRANSLATIONS = {
     "controls.topBarAria": "Site controls",
     "controls.languageAria": "Language switcher",
     "hero.notice":
-      'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.<br>Here, a project is an event that includes not only "Doing" but also "Being."<br>In a world where AI could translate a gorilla's mind, I think gorilla studies would, in many places, be better written by gorillas themselves. This site sets out my plain experience as one such case.',
+      'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.<br>Here, a project is an event that includes not only "Doing" but also "Being."<br>In a world where AI could translate a gorilla\'s mind, I think gorilla studies would, in many places, be better written by gorillas themselves. This site sets out my plain experience as one such case.',
     "search.label": "Ask Claude about this site",
     "search.button": "Ask",
     "search.note": "Find a page, ask what a term means, or ask where to start. A claude.ai chat opens and Claude answers by reading this site (a claude.ai account is needed).",
