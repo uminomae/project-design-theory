@@ -174,8 +174,6 @@ export const TRANSLATIONS = {
       "プロジェクトデザインとは、プロジェクトの構想・設計・実行だけでなく、実行・管理の方法そのものを対象化し、構想・設計する営みです。",
     "overview.p2":
       "定義・射程・領域で枠を決め、その中を、Doing（やること）・Being（起きていること）・Falling（引かれて起きてしまうこと）の三つを基底として整理します。",
-    "overview.p3":
-      "やることには、経営学・能力・感情処理を置きます。PMBOK などの物質的条件は、前提知とします。",
     "overview.definition.title": "定義",
     "overview.definition.item1": "プロジェクトの構想・設計・実行",
     "overview.definition.item2": "実行・管理方法の構想・設計",
@@ -474,8 +472,6 @@ export const TRANSLATIONS = {
       "Project Design is a practice that not only envisions, designs, and executes projects, but also takes the methods of execution and management themselves as its object of inquiry, and envisions and designs them.",
     "overview.p2":
       "We set the frame with the definition, scope, and domain, and organize what lies within it on three bases: Doing (what we do), Being (what is happening), and Falling (what happens as we are drawn in).",
-    "overview.p3":
-      "Doing holds management studies, abilities, and emotional processing. Material conditions such as PMBOK are treated as prerequisite knowledge.",
     "overview.definition.title": "Definition",
     "overview.definition.item1":
       "Envisioning, designing, and executing projects",
