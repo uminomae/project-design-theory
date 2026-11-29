@@ -182,9 +182,9 @@ export const TRANSLATIONS = {
     "overview.flow2.s2": "Being",
     "overview.flow2.s3": "Doing",
     "overview.flow.cap": "二つは、同じ営みを別の向きから並べたものです。思考のフローで進めているあいだも、経験のフローは同じ時間に進んでいます。",
-    "overview.more": "「<a href=\"./reader/susumekata.html\">プロジェクトデザイン概論</a>」では、この定義の説明に要るプロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、そのあと、進め方そのものをデザインする見方を詳しく見ます。",
-    "overview.p2":
-      "定義・射程・領域で枠を決め、その中を、Doing（やること）・Being（起きていること）・Falling（引かれて起きてしまうこと）の三つを基底として整理します。",
+    "repo.gairon": "プロジェクトデザイン概論",
+    "repo.gaironDesc":
+      "この定義の説明に要るプロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、そのあと、進め方そのものをデザインする見方を詳しく見る概論",
     "overview.definition.title": "定義",
     "overview.definition.item1": "プロジェクトの構想・設計・実行",
     "overview.definition.item2": "実行・管理方法の構想・設計",
@@ -503,9 +503,9 @@ export const TRANSLATIONS = {
     "overview.flow2.s2": "Being",
     "overview.flow2.s3": "Doing",
     "overview.flow.cap": "The two lay out the same work from different directions. While we proceed by the flow of thought, the flow of experience is moving at the same time.",
-    "overview.more": "“<a href=\"./reader/susumekata.html\">Introduction to Project Design</a>” (in Japanese) gives working definitions of the terms needed to explain this definition (project, project management, plan, design), and then looks closely at the view of designing the way of proceeding itself.",
-    "overview.p2":
-      "We set the frame with the definition, scope, and domain, and organize what lies within it on three bases: Doing (what we do), Being (what is happening), and Falling (what happens as we are drawn in).",
+    "repo.gairon": "Introduction to Project Design",
+    "repo.gaironDesc":
+      "Gives working definitions of the terms needed to explain this definition (project, project management, plan, design), then looks closely at designing the way of proceeding itself (in Japanese)",
     "overview.definition.title": "Definition",
     "overview.definition.item1":
       "Envisioning, designing, and executing projects",
