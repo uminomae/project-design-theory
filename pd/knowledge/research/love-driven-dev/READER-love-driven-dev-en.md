@@ -3303,6 +3303,10 @@ This reader has cited words from many fields, such as physics, psychology, manag
 
 <strong>pjdhiro's view (translated by Claude):</strong>Going to look in various fields was probably partly intellectual curiosity, and partly being drawn in like gravity, but the big thing was being troubled when conversations did not mesh. Because it got in the way, I looked for a common vocabulary; that is the background.
 
+This reader is written as pjdhiro's theory from naive personal experience. pjdhiro writes as follows about what lies beneath that name.
+
+<strong>pjdhiro's view (translated by Claude):</strong>Into the name "theory from naive personal experience" I have also put my despair and resignation. That is because I could not rule out something like a brain in a vat. However hard I try to keep a scientific attitude, however objective the things I show, I cannot reach it. Whether I experience, consult, ask, or am taught, I just cannot reach it. I think it is a resignation like Descartes'. If there is meaning in a gorilla writing gorilla studies, perhaps that much I can offer the world. That is something like a last hope.
+
 <a id="ldd-name"></a>The name Love-Driven Development was given afterward to events encountered again and again. As pjdhiro remembers it, pjdhiro was calling it "Love駆動開発" (Love-Driven Development) to friends around 2022–2023. Writing it in blogs and posts came after that: it appeared as "LOVE駆動開発" (LOVE-driven development) in the tags of a post in May 2025, and became "Love駆動開発" in February 2026.
 
 The name came first, and this year has been a search for what it is that I want to call by that name. The course of it is placed in the folds below.
