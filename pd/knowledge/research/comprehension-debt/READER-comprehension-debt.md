@@ -3,7 +3,7 @@
 <div class="reader-lead glow-card" id="cd-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>AI がコードを書く速さに、人の理解が追いつかない。その差は理解負債と呼ばれ、いつか返す借金のように語られます。けれども、ファイナンスの見方では、負債を負うことは、うまくいけば大きく得て、駄目なら差し出して終わる、という形を手に入れることでもあります。</p>
 <p>では、人はなぜ、負債を負ってまで進むのでしょうか。技術的負債・組織の負債・心の固着にも、同じ形が見えます。負債という一つの語を、返す面と、進むための面に分けてから包むと、何が人やプロジェクトを動かしているのかが、一つの面から見えてくるかもしれません。pjdhiro の問いに、Claude が調べて答えています。</p>
-<p>🚧 まだ中途半端なページです。恥として受け取られる面、情報社会の章、薬と毒の両方として読む節、対処の章は工事中です。</p>
+<p>🚧 まだ中途半端なページです。恥として受け取られる面、社会の変化の表の一部、薬と毒の両方として読む節、対処の章は工事中です。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -152,6 +152,38 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 <!--PART:第二部|同じ形の差は、昔からあったのか-->
 
+## 社会が変わるたびに、同じ形の差は起きてきたか
+
+<!--OPEN-->
+
+<a id="cd-info"></a><a id="cd-eras"></a>使うものが速く、多くなり、人の受け止め方が追いつかない、という話は、社会が大きく変わるたびに書かれてきたようです。次の表は、その一部を、当時の人が書いた文から並べたものです。
+
+<div class="tablefit ks-stack">
+
+| 変化 | 何が速く、多くなったか | 追いつかないものとして書かれたこと |
+|---|---|---|
+| 文字 | 書かれて残る言葉 | 学ぶ人の魂に忘れることをもたらし、知恵でなく知恵の見かけを与える（プラトン『パイドロス』の王の言葉。章「[道具は、薬でもあり毒でもあるのか](#道具は薬でもあり毒でもあるのか)」） |
+| 活版印刷 | 本の数 | 🚧 工事中 |
+| 蒸気と機械 | 手でしていた仕事を、機械がより速く行う。外の仕事だけでなく、内の働きも機械で扱われる（カーライル 1829） | 人は、手だけでなく、頭と心まで機械のようになった（カーライル 1829） |
+| 蒸気・新聞・電信・電話 | 値の動きが、一時間もしないうちに国じゅうに伝わる（ビアード 1881） | 神経の疲れが急に増えたいちばんの原因は、蒸気の力・定期の新聞・電信・科学・女性の知的な活動を持つ近代の文明だ（ビアード 1881） |
+| 株主資本主義 | 経営が、株主の取り分のために動く形。マートン 1974 は、経営は株主に選ばれるので株主の利益のために動く、と置いて式を立てた | 🚧 工事中 |
+| 情報の豊かさ | 情報 | 情報の豊かさは、注意の貧しさを生む（サイモン。参考：[AI の時代に、差になるスキルは何か](capacity-after-ai.html#注意は思考の手前にあるのかもしれない)） |
+| AI | 生成されるコード | チームが理解できるより速くコードを作ると、理解負債が生まれる（ゴーマン 2025） |
+
+</div>
+
+差は、得と一緒に語られています。文字は、記憶と知恵の薬として差し出されました。カーライルも、機械が人の力を大きくし、より良く食べ、着て、住めるようにしたことを先に認めてから、頭と心の話に移っています。負債の二つの面と同じく、進む面と、あとに残る面が、一つの変化の中に並んでいるようです。
+
+ビアードは、負債の形にも触れています。証拠金で株を買うこと（借りて買うこと）は、ふつうの賭け事より神経に悪い、とビアードは書きました。賭ける人は持っているものを賭けるが、証拠金で買う人は、持っているよりずっと多くを賭けるからだ、という理由です。マートンが、借りた会社の株主の取り分を、証拠金で借りて作れる形として書いていたのと、同じ形です。
+
+言葉が大量に作られて広まり、分かったという満足は本物のまま、誤解も一緒に広がる流れもあります（参考：[生産装置の変化](production-apparatus.html#pa-flow)）。
+
+<details><summary>出典</summary>
+
+出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、値の動きが伝わる速さは p.105、証拠金は pp.117–118 の「the gambler risks usually all that he has; while the stock buyer risks very much more than he has」）／マートンの前提は p.453 の「management is elected by the equity owners and hence, must act in their best interests」（書誌は章「[負債は、進むための梃子でもあるのか](#負債は進むための梃子でもあるのか)」の出典）。日本語は Claude の訳
+
+</details>
+
 ## 技術的負債・組織の負債・固着は、同じ形をしているのか
 
 <!--OPEN-->
@@ -242,14 +274,6 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 出典：Wilber『Kosmic Karma and Creativity』（Kosmos 三部作の第二巻）の抜粋 A「An Integral Age at the Leading Edge」（出版社 Shambhala が運営した著者のサイト「Ken Wilber Online」に著者が出した抜粋。2006 年の Wayback の記録で確認。頁番号は無い）。含まないと解離と抑圧になる、は [Part I](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part1.cfm)（「it also must be included, or the present suffers a dissociation and repression of its own yesterday」）。さもなければ病理、は [Part IV の 1 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part4-1.cfm)（「which the succeeding moment must include, on pain of pathology」）。後の波が前の病理を正すが代価が大きい、は [Part II](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part2.cfm)（「subsequent waves can, to some extent, transcend and redress previous pathologies: but at what a cost!」）。Part I・II・IV は、瞬間から瞬間への受け継ぎと、文化の波についての段。[Part III の 2 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part3-2.cfm)は、一人一人が段階を一から上ることに触れ、段階ごとに病理があるので、多くの段階を含む文化ほど病む仕方も多い、と書くが、段階ごとの病理の中身を論じた段ではない／Freud『A General Introduction to Psychoanalysis』（Boni and Liveright, 1920。G. Stanley Hall の序を付けた英訳。米国でパブリックドメイン。Internet Archive の [1920 年版の写し](https://archive.org/details/generalintroduct00freuiala)で確認）。第 22 講「Theories of Development and Regression」pp.294–296。移る民のたとえは「small groups or associations of these wandering peoples would stop on the way, and, while the majority passes on, they would settle down at these way-stations」、固着と退行の結びは「The stronger the fixations in the process of development prove to be, the more readily will the function evade external difficulties by a regression back to those fixations」「The more they have left on the way, however, the greater is their chance of defeat」。日本語は Claude の訳
 
 </details>
-
-## 情報社会で、同じ形の差は起きてきたか
-
-<!--OPEN-->
-
-🚧 工事中
-
-<a id="cd-info"></a>情報社会の側でも、作られる量と、受け止める力の差は話題になってきました。たとえば、経済学者のハーバート・サイモンは、情報の豊かさは注意の貧しさを生む、と書いています（参考：[AI の時代に、差になるスキルは何か](capacity-after-ai.html#注意は思考の手前にあるのかもしれない)）。言葉が大量に作られて広まり、分かったという満足は本物のまま、誤解も一緒に広がる流れもあります（参考：[生産装置の変化](production-apparatus.html#pa-flow)）。
 
 ## 道具は、薬でもあり毒でもあるのか
 
