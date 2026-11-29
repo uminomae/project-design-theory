@@ -197,7 +197,7 @@ export const TRANSLATIONS = {
     "overview.domain.body":
       "コミュニケーション（情報処理＋感情処理）と環境適応（経営学など）",
     "section.doing.label": "Doing",
-    "section.doing.title": "やること",
+    "section.doing.title": "やること - Doing",
     "section.doing.body": "私には、やることが、こう見えています。経営学は、解くべき問題が見えたあとの進め方に、多くの知見を積んできました。私が足せるのは、その手前かもしれません。生き延びられるか（生存）と、つながっていられるか（信頼）の見込みと経験がずれたときに湧く欠けや違和感を、すぐに解かずに問いのまま持っておくと（欠損駆動思考）、そこから構想や計画が始まります。進め方そのものも、そうして進めながら構想し直せるのではないか、と思います。",
     "doing.principles.title": "行動原理",
     "doing.principles.item1": "多様な価値観を受容れる",
@@ -213,7 +213,7 @@ export const TRANSLATIONS = {
     "repo.kessonDesc":
       "記号の上では 0 と出るところで、人は何を感じているのか。欠けている感じや違和感を駆動源にする、思考や精神の構えを見る探究",
     "section.being.label": "Being",
-    "section.being.title": "起きていること",
+    "section.being.title": "起きていること - Being",
     "section.being.body":
       "私には、プロジェクトで起きていることが、こう見えています。波が立つ前の安定した海のような場に、差が生まれて波が立ち、異質なものが縁で出会ってぶつかり、渦としてひとつのまとまりが立ち上がり、束として新しい形が残ります。そう見えるのは、私が、生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号で世界を切り取っているからではないか、と思います。意識も、そうして切り取られた渦の一つかもしれません。",
     "repo.creationModel": "創造とは",
@@ -225,7 +225,7 @@ export const TRANSLATIONS = {
     "section.direction.label": "Drivers",
     "section.direction.title": "プロジェクトの駆動源",
     "section.falling.label": "Falling (Becoming)",
-    "section.falling.title": "引かれて起きてしまうこと",
+    "section.falling.title": "引かれて起きてしまうこと - Falling",
     "section.falling.body":
       "意図してすること（Doing）でも、ただ起きていること（Being）でもなく、Love と呼びたい何かに引かれて、私という場所で起きてしまうこと。恋に落ちる（fall in love）、惚れる、のように、私は起きていることの外にいるのでなく、その内側にいると感じます。そして、なってしまうことと、なろうとすることが、見分けられるまま、一つの動きになっているように見えます。どちらも、中動と呼ばれる動きの面かもしれません。プロジェクトの駆動源は、ここにあるのではないかと思います。",
     "repo.loveDrivenDev": "Love駆動開発と呼びたいもの β",
@@ -522,7 +522,7 @@ export const TRANSLATIONS = {
     "overview.domain.body":
       "Communication (information processing + emotional processing) and environmental adaptation (management studies, etc.)",
     "section.doing.label": "Doing",
-    "section.doing.title": "Doing",
+    "section.doing.title": "What We Do - Doing",
     "section.doing.body": "To me, doing looks like this. Management studies have built up much knowledge on how to proceed once the problem to solve is in view. What I can add may lie before that. When the outlook for whether I can survive and whether I can stay connected (trust) drifts from what I actually experience, a sense of lack or unease arises. If I hold it as a question instead of resolving it at once (Kesson-Driven Thinking), envisioning and planning begin from there. I think the way of proceeding itself can also be re-envisioned in this way, while proceeding.",
     "doing.principles.title": "Principles of Action",
     "doing.principles.item1": "Embrace diverse values",
@@ -538,7 +538,7 @@ export const TRANSLATIONS = {
     "repo.kessonDesc":
       "What do people sense where symbols read zero? An exploration of a stance of mind driven by a sense of lack or unease",
     "section.being.label": "Being",
-    "section.being.title": "Being",
+    "section.being.title": "What Is Happening - Being",
     "section.being.body":
       "To me, what happens in a project looks like this. In a field, a stable state like the sea before waves rise, differences arise as waves, unlike things meet and collide at the edge, a whole stands up as a vortex, and a new form remains as a bundle. I think it may look this way because I cut the world with two signals: whether I can survive, and whether I can stay connected (trust). Consciousness, too, may be one of the vortices cut out in this way.",
     "repo.creationModel": "What Is Creation",
@@ -550,7 +550,7 @@ export const TRANSLATIONS = {
     "section.direction.label": "Drivers",
     "section.direction.title": "What Drives Projects",
     "section.falling.label": "Falling (Becoming)",
-    "section.falling.title": "Falling",
+    "section.falling.title": "What We Are Drawn Into - Falling",
     "section.falling.body":
       "Neither what we intend to do (Doing) nor what is simply happening (Being): being drawn by something I want to call Love, so that it happens, with me as the place where it happens. As in falling in love, I feel I am not outside what is happening but inside it. And what I end up becoming and what I try to become seem to stay distinguishable while moving as one. Both may be faces of what is called the middle voice. I think what drives projects may lie here.",
     "repo.loveDrivenDev": "What I Want to Call Love-Driven Development (beta)",

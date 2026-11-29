@@ -19,12 +19,12 @@
     HOME の組み立ての決まり（このページを作る・直す人と AI へ。ここが正本）
 
     HOME はプロジェクトデザイン論のガイドで、教科書の目次のようなもの。骨格は、章題・ガイド文・コンテンツへのリンクの三つ。
-    題だけで流れが読めるように並べる。目次の背骨は Doing・Being・Falling の三つの基底。一つのページは HOME に一度だけ置く。ツールは論の章に混ぜない。
+    題だけで流れが読めるように並べる。目次の背骨は三つの基底で、経験の並び（Falling → Being → Doing）に置く。定義の章の経験のフローと同じ順。一つのページは HOME に一度だけ置く。ツールは論の章に混ぜない。
     見た目は pd/docs/DESIGN-RULES.md、個別の判定の経緯は docs/rules/decisions.md の HOME の行に従う。食い違ったら、それらとこの決まりをそろえる。
 
     章の種類（ガイド文の書き方が分かれる）
     ・定義の章：プロジェクトデザインとは（#overview）
-    ・基底の章：やること（#doing）・起きていること（#being）・引かれて起きてしまうこと（#direction）
+    ・基底の章：引かれて起きてしまうこと（#direction）・起きていること（#being）・やること（#doing）の順
     ・案内の章：探索ログ（#questions）・ツール（#tools）・影響を受けた論（#references）・このサイトについて（#about-site）
 
     章の中の並び（上から。無い部品は飛ばす）
@@ -33,7 +33,7 @@
 
     章の中の部品
     ・英字のラベル（.section-label）：章の英語の呼び名。日本語の画面でも英語のまま。説明や文は書かない。
-    ・章題（h2）：そのまま目次の一項になる（目次は各章の h2 から作る）。単独で読める題にし、中身より大きく構えない。軸の名を箱にした題にしない。
+    ・章題（h2）：そのまま目次の一項になる（目次は各章の h2 から作る）。単独で読める題にし、中身より大きく構えない。軸の名を箱にした題にしない。 基底の章の章題は「日本語 - 英語」の形（やること - Doing）で、英語の画面も同じ形（What We Do - Doing）。
     ・ガイド文（.section-prose）：その章の先にあるページを読む前の案内。
       定義の章は一旦の定義の一文とその説明に、このサイトが論をどう整理しているか（定義・射程・領域で枠を決め、思考のフローと経験のフローの視点で整理する）を添える。この章はサイト全体の論の紹介でもある。基底の章は、その基底がどう見えているかを書いた一人称の見方の文（骨格の文で、直すのは作者の判断）。案内の章は、そこから読むものが何のためにあるか・読む前に知っておくとよいこと。
       書かないこと：リンク先にまとめていることの言い直しや目次（「下のページにまとめています」「〜を〜の順に紹介するページです」）。リンク先のガイドであることは前提にして言わない。個別の節や項目へのリンクの一覧。内容が変わると古びる細部。
@@ -99,7 +99,7 @@
           "author": {
             "@type": "Person",
             "name": "pjdhiro",
-            "description": "プロジェクトデザイン論の提唱者。Doing・Being・Falling を包含するプロジェクトの構想・設計・実行を理論化。",
+            "description": "プロジェクトデザイン論の提唱者。Falling・Being・Doing を包含するプロジェクトの構想・設計・実行を理論化。",
             "jobTitle": "Project Design Theorist",
             "knowsAbout": ["Project Design", "Kesson-Driven Thinking", "Love-Driven Development", "Emotional Processing in Projects", "Beauty-Driven Thinking"],
             "sameAs": [
@@ -115,7 +115,7 @@
           "@type": "DefinedTerm",
           "name": "プロジェクトデザイン",
           "alternateName": "Project Design",
-          "description": "Doing（やること）・Being（起きていること）・Falling（引かれて起きてしまうこと）を包含するプロジェクトの構想・設計・実行の理論体系",
+          "description": "Falling（引かれて起きてしまうこと）・Being（起きていること）・Doing（やること）を包含するプロジェクトの構想・設計・実行の理論体系",
           "inDefinedTermSet": {
             "@type": "DefinedTermSet",
             "name": "プロジェクトデザイン論用語集",
@@ -411,10 +411,79 @@
             </section>
 
 
+            <!-- Falling（Becoming）：引かれて起きてしまうこと。Doing・Being に並ぶ三つ目の基底。プロジェクトの駆動源（Love駆動開発）をここに置く（2026-11-27） -->
+            <section class="content-section content-section--direction" id="direction" aria-labelledby="direction-title">
+                <span class="section-label glow-heading" data-i18n-key="section.falling.label">Falling (Becoming)</span>
+                <h2 class="glow-heading" id="direction-title" data-i18n-key="section.falling.title">引かれて起きてしまうこと - Falling</h2>
+                <div class="being-desc prose-block glow-text section-prose">
+                    <p data-i18n-key="section.falling.body">意図してすること（Doing）でも、ただ起きていること（Being）でもなく、Love と呼びたい何かに引かれて、私という場所で起きてしまうこと。恋に落ちる（fall in love）、惚れる、のように、私は起きていることの外にいるのでなく、その内側にいると感じます。そして、なってしまうことと、なろうとすることが、見分けられるまま、一つの動きになっているように見えます。どちらも、中動と呼ばれる動きの面かもしれません。プロジェクトの駆動源は、ここにあるのではないかと思います。</p>
+                </div>
+                <div class="grid repo-grid">
+                    <a href="./reader/love-driven-dev.html" class="repo-card repo-card--feature glow-link">
+                        <span class="repo-card__title" data-i18n-key="repo.loveDrivenDev">Love駆動開発と呼びたいもの β</span>
+                        <span class="repo-card__desc" data-i18n-key="repo.loveDrivenDevDesc">何に駆られてプロジェクトを行うのか。人やプロジェクトを動かしているもの（駆動源）が何かを探す読み物</span>
+                    </a>
+                </div>
+                <div class="shelf-grid glow-text">
+                    <div class="shelf-group">
+                        <h3 class="shelf-group__title glow-heading"><a href="./reader/shelf-love.html" data-i18n-key="shelf.love">Love と駆動源</a></h3>
+                        <ul class="shelf-group__list">
+                            <li><a href="./reader/love-history.html" data-i18n-key="shelfItem.loveHistory">Love とは、どう言われてきたか</a></li>
+                            <li><a href="./reader/life-drivers.html" data-i18n-key="shelfItem.lifeDrivers">人生の駆動源は、何として見られてきたか</a></li>
+                            <li><a href="./reader/good-self-destruction.html" data-i18n-key="shelfItem.goodSelfDestruction">良いの自滅</a></li>
+                            <li><a href="./reader/beauty.html" data-i18n-key="shelfItem.beauty">美とは</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Being -->
+            <section class="content-section content-section--being" id="being" aria-labelledby="being-title">
+                <span class="section-label glow-heading" data-i18n-key="section.being.label">Being</span>
+                <h2 class="glow-heading" id="being-title" data-i18n-key="section.being.title">起きていること - Being</h2>
+                <div class="being-desc prose-block glow-text section-prose">
+                    <p data-i18n-key="section.being.body">私には、プロジェクトで起きていることが、こう見えています。波が立つ前の安定した海のような場に、差が生まれて波が立ち、異質なものが縁で出会ってぶつかり、渦としてひとつのまとまりが立ち上がり、束として新しい形が残ります。そう見えるのは、私が、生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号で世界を切り取っているからではないか、と思います。意識も、そうして切り取られた渦の一つかもしれません。</p>
+                </div>
+                <div class="grid repo-grid">
+                    <a href="/project-design-theory/cs/" class="repo-card repo-card--feature glow-link">
+                        <span class="repo-card__title" data-i18n-key="repo.creationModel">創造とは</span>
+                        <span class="repo-card__desc" data-i18n-key="repo.creationModelDesc">物事が生まれるとき、どんな構造と過程をたどるのか。30 の分野の論を並べ、五つの段（場 → 波 → 縁 → 渦 → 束）で書く探究</span>
+                    </a>
+                    <a href="/project-design-theory/as/" class="repo-card repo-card--feature glow-link">
+                        <span class="repo-card__title" data-i18n-key="repo.awarenessModel">意識とは</span>
+                        <span class="repo-card__desc" data-i18n-key="repo.awarenessModelDesc">人は、何で世界を切り取っているのか。生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号から見る探究</span>
+                    </a>
+                </div>
+                <div class="shelf-grid glow-text">
+                    <div class="shelf-group">
+                        <h3 class="shelf-group__title glow-heading"><a href="./reader/shelf-number.html" data-i18n-key="being.sub.mathPhysics">環境</a></h3>
+                        <ul class="shelf-group__list">
+                            <li class="shelf-group__parent"><a href="./reader/complex-plane.html" data-i18n-key="shelfItem.complexPlane">複素平面で考える</a>
+                                <ul class="shelf-group__children">
+                                    <li><a href="./reader/rotation-multiplication.html" data-i18n-key="shelfItem.rotationMultiplication">回転の掛け算</a></li>
+                                    <li><a href="./reader/angle-rotation.html" data-i18n-key="shelfItem.angleRotation">三角関数から複素平面まで、回転を扱うための角度の話だった</a></li>
+                                    <li><a href="./reader/euler-formula.html" data-i18n-key="shelfItem.eulerFormula">オイラーの式</a></li>
+                                    <li><a href="./reader/fundamental-theorem-of-algebra.html" data-i18n-key="shelfItem.fundamentalTheoremOfAlgebra">代数学の基本定理</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="./reader/subtraction-kinds.html" data-i18n-key="shelfItem.subtractionKinds">いろんな引き算</a></li>
+                            <li class="shelf-group__parent"><a href="./reader/gravity-well.html" data-i18n-key="shelfItem.gravityWell">重力の井戸とは</a>
+                                <ul class="shelf-group__children">
+                                    <li><a href="./reader/einstein-rosen-bridge.html" data-i18n-key="shelfItem.einsteinRosenBridge">つながっているのに、通れない橋</a></li>
+                                    <li><a href="./reader/looking-closer.html" data-i18n-key="shelfItem.lookingCloser">細かく見ていくと、何が起きるか</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+
             <!-- Doing -->
             <section class="content-section content-section--doing" id="doing" aria-labelledby="doing-title">
                 <span class="section-label glow-heading" data-i18n-key="section.doing.label">Doing</span>
-                <h2 class="glow-heading" id="doing-title" data-i18n-key="section.doing.title">やること</h2>
+                <h2 class="glow-heading" id="doing-title" data-i18n-key="section.doing.title">やること - Doing</h2>
                 <div class="being-desc prose-block glow-text section-prose">
                     <p data-i18n-key="section.doing.body">私には、やることが、こう見えています。経営学は、解くべき問題が見えたあとの進め方に、多くの知見を積んできました。私が足せるのは、その手前かもしれません。生き延びられるか（生存）と、つながっていられるか（信頼）の見込みと経験がずれたときに湧く欠けや違和感を、すぐに解かずに問いのまま持っておくと（欠損駆動思考）、そこから構想や計画が始まります。進め方そのものも、そうして進めながら構想し直せるのではないか、と思います。</p>
                 </div>
@@ -540,73 +609,6 @@
                             <li><a href="./reader/via-vulnerability.html" data-i18n-key="shelfItem.viaVulnerability">脆弱性から、全体を知る</a></li>
                         </ul>
                         </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Being -->
-            <section class="content-section content-section--being" id="being" aria-labelledby="being-title">
-                <span class="section-label glow-heading" data-i18n-key="section.being.label">Being</span>
-                <h2 class="glow-heading" id="being-title" data-i18n-key="section.being.title">起きていること</h2>
-                <div class="being-desc prose-block glow-text section-prose">
-                    <p data-i18n-key="section.being.body">私には、プロジェクトで起きていることが、こう見えています。波が立つ前の安定した海のような場に、差が生まれて波が立ち、異質なものが縁で出会ってぶつかり、渦としてひとつのまとまりが立ち上がり、束として新しい形が残ります。そう見えるのは、私が、生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号で世界を切り取っているからではないか、と思います。意識も、そうして切り取られた渦の一つかもしれません。</p>
-                </div>
-                <div class="grid repo-grid">
-                    <a href="/project-design-theory/cs/" class="repo-card repo-card--feature glow-link">
-                        <span class="repo-card__title" data-i18n-key="repo.creationModel">創造とは</span>
-                        <span class="repo-card__desc" data-i18n-key="repo.creationModelDesc">物事が生まれるとき、どんな構造と過程をたどるのか。30 の分野の論を並べ、五つの段（場 → 波 → 縁 → 渦 → 束）で書く探究</span>
-                    </a>
-                    <a href="/project-design-theory/as/" class="repo-card repo-card--feature glow-link">
-                        <span class="repo-card__title" data-i18n-key="repo.awarenessModel">意識とは</span>
-                        <span class="repo-card__desc" data-i18n-key="repo.awarenessModelDesc">人は、何で世界を切り取っているのか。生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号から見る探究</span>
-                    </a>
-                </div>
-                <div class="shelf-grid glow-text">
-                    <div class="shelf-group">
-                        <h3 class="shelf-group__title glow-heading"><a href="./reader/shelf-number.html" data-i18n-key="being.sub.mathPhysics">環境</a></h3>
-                        <ul class="shelf-group__list">
-                            <li class="shelf-group__parent"><a href="./reader/complex-plane.html" data-i18n-key="shelfItem.complexPlane">複素平面で考える</a>
-                                <ul class="shelf-group__children">
-                                    <li><a href="./reader/rotation-multiplication.html" data-i18n-key="shelfItem.rotationMultiplication">回転の掛け算</a></li>
-                                    <li><a href="./reader/angle-rotation.html" data-i18n-key="shelfItem.angleRotation">三角関数から複素平面まで、回転を扱うための角度の話だった</a></li>
-                                    <li><a href="./reader/euler-formula.html" data-i18n-key="shelfItem.eulerFormula">オイラーの式</a></li>
-                                    <li><a href="./reader/fundamental-theorem-of-algebra.html" data-i18n-key="shelfItem.fundamentalTheoremOfAlgebra">代数学の基本定理</a></li>
-                                </ul>
-                            </li>
-                            <li><a href="./reader/subtraction-kinds.html" data-i18n-key="shelfItem.subtractionKinds">いろんな引き算</a></li>
-                            <li class="shelf-group__parent"><a href="./reader/gravity-well.html" data-i18n-key="shelfItem.gravityWell">重力の井戸とは</a>
-                                <ul class="shelf-group__children">
-                                    <li><a href="./reader/einstein-rosen-bridge.html" data-i18n-key="shelfItem.einsteinRosenBridge">つながっているのに、通れない橋</a></li>
-                                    <li><a href="./reader/looking-closer.html" data-i18n-key="shelfItem.lookingCloser">細かく見ていくと、何が起きるか</a></li>
-                                </ul>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Falling（Becoming）：引かれて起きてしまうこと。Doing・Being に並ぶ三つ目の基底。プロジェクトの駆動源（Love駆動開発）をここに置く（2026-11-27） -->
-            <section class="content-section content-section--direction" id="direction" aria-labelledby="direction-title">
-                <span class="section-label glow-heading" data-i18n-key="section.falling.label">Falling (Becoming)</span>
-                <h2 class="glow-heading" id="direction-title" data-i18n-key="section.falling.title">引かれて起きてしまうこと</h2>
-                <div class="being-desc prose-block glow-text section-prose">
-                    <p data-i18n-key="section.falling.body">意図してすること（Doing）でも、ただ起きていること（Being）でもなく、Love と呼びたい何かに引かれて、私という場所で起きてしまうこと。恋に落ちる（fall in love）、惚れる、のように、私は起きていることの外にいるのでなく、その内側にいると感じます。そして、なってしまうことと、なろうとすることが、見分けられるまま、一つの動きになっているように見えます。どちらも、中動と呼ばれる動きの面かもしれません。プロジェクトの駆動源は、ここにあるのではないかと思います。</p>
-                </div>
-                <div class="grid repo-grid">
-                    <a href="./reader/love-driven-dev.html" class="repo-card repo-card--feature glow-link">
-                        <span class="repo-card__title" data-i18n-key="repo.loveDrivenDev">Love駆動開発と呼びたいもの β</span>
-                        <span class="repo-card__desc" data-i18n-key="repo.loveDrivenDevDesc">何に駆られてプロジェクトを行うのか。人やプロジェクトを動かしているもの（駆動源）が何かを探す読み物</span>
-                    </a>
-                </div>
-                <div class="shelf-grid glow-text">
-                    <div class="shelf-group">
-                        <h3 class="shelf-group__title glow-heading"><a href="./reader/shelf-love.html" data-i18n-key="shelf.love">Love と駆動源</a></h3>
-                        <ul class="shelf-group__list">
-                            <li><a href="./reader/love-history.html" data-i18n-key="shelfItem.loveHistory">Love とは、どう言われてきたか</a></li>
-                            <li><a href="./reader/life-drivers.html" data-i18n-key="shelfItem.lifeDrivers">人生の駆動源は、何として見られてきたか</a></li>
-                            <li><a href="./reader/good-self-destruction.html" data-i18n-key="shelfItem.goodSelfDestruction">良いの自滅</a></li>
-                            <li><a href="./reader/beauty.html" data-i18n-key="shelfItem.beauty">美とは</a></li>
-                        </ul>
                     </div>
                 </div>
             </section>
@@ -1037,9 +1039,9 @@ LLMと協働して調べ・書くための規約
 
 <noscript>
   <section class="noscript-fallback">
-    <h2>プロジェクトデザイン論 — Doing・Being・Falling を包含する事業構想と設計</h2>
-    <p>Project Design Theory explores the envisioning, design, and execution of projects that encompass both Doing (what we do) and Being (what is happening). It focuses on Love-Driven Development, emotional processing, and Kesson-Driven Thinking.</p>
-    <p>プロジェクトデザイン論は、Doing（やること）・Being（起きていること）・Falling（引かれて起きてしまうこと）を包含する事業構想・設計・実行を探索します。Love駆動開発、感情処理、欠損駆動思考を軸に、その構造を言語化しようとしています。</p>
+    <h2>プロジェクトデザイン論 — Falling・Being・Doing を包含する事業構想と設計</h2>
+    <p>Project Design Theory explores the envisioning, design, and execution of projects that encompass Falling (what we are drawn into), Being (what is happening), and Doing (what we do). It focuses on Love-Driven Development, emotional processing, and Kesson-Driven Thinking.</p>
+    <p>プロジェクトデザイン論は、Falling（引かれて起きてしまうこと）・Being（起きていること）・Doing（やること）を包含する事業構想・設計・実行を探索します。Love駆動開発、感情処理、欠損駆動思考を軸に、その構造を言語化しようとしています。</p>
     <h3>プロジェクト管理手法をどう設計するか</h3>
     <p>プロジェクトデザインとは、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。PMBOK 第7版の環境適応を前提知とし、Doing（やること）に Being（起きていること）と Falling（引かれて起きてしまうこと）を加え、とくに感情処理とコミュニケーションを設計対象にします。</p>
     <p>Project design envisions, designs and, while proceeding, remakes both the shape of a project and its way of proceeding itself — building on PMBOK 7, adding Being to Doing, and treating emotional processing as a design concern.</p>
