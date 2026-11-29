@@ -355,3 +355,51 @@
     line-height: 1.9;
 }
 
+/* プロジェクトデザインとは（HOME の #overview・2026-11-30）：定義の文の動きを、思考のフローとして横に並べる。
+   経験する順番（Falling → Being → Doing）とは別のものなので、その断りを下に一行で */
+.pd-flow {
+    margin: 2rem 0;
+    max-width: 44rem;
+}
+
+.pd-flow__label {
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    color: var(--mid);
+    margin: 0 0 0.6rem;
+}
+
+.pd-flow__steps {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.pd-flow__steps > li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.pd-flow__step {
+    font-family: var(--serif-jp);
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    padding: 0.35rem 1rem;
+}
+
+.pd-flow__steps > li:not(:last-child)::after {
+    content: "→";
+    color: var(--mid);
+}
+
+.pd-flow__cap {
+    font-size: 0.85rem;
+    color: var(--mid);
+    line-height: 1.8;
+    margin: 0.8rem 0 0;
+}

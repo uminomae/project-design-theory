@@ -172,6 +172,11 @@ export const TRANSLATIONS = {
     "section.overview.title": "プロジェクトデザインとは",
     "overview.p1":
       "プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。ここでいうデザインは、見た目の形でなく、構想し、先々まで配慮する働きです。",
+    "overview.flow.label": "思考のフロー",
+    "overview.flow.s1": "構想する",
+    "overview.flow.s2": "設計する",
+    "overview.flow.s3": "進めながら作り直す",
+    "overview.flow.cap": "これは考える順番（思考のフロー）で、経験する順番（概論では、Falling → Being → Doing かもしれない、と仮に置いています）とは別のものです。",
     "overview.more": "「<a href=\"./reader/susumekata.html\">プロジェクトデザイン概論</a>」では、この定義の説明に要るプロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、そのあと、進め方そのものをデザインする見方を詳しく見ます。",
     "overview.p2":
       "定義・射程・領域で枠を決め、その中を、Doing（やること）・Being（起きていること）・Falling（引かれて起きてしまうこと）の三つを基底として整理します。",
@@ -457,6 +462,11 @@ export const TRANSLATIONS = {
     "section.overview.title": "What is project design",
     "overview.p1":
       "The work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Design here means not visible form but the work of envisioning and caring for what lies ahead.",
+    "overview.flow.label": "The flow of thought",
+    "overview.flow.s1": "Envision",
+    "overview.flow.s2": "Design",
+    "overview.flow.s3": "Remake while proceeding",
+    "overview.flow.cap": "This is the order of thinking (the flow of thought), separate from the order of experience (which the Introduction tentatively places as Falling → Being → Doing).",
     "overview.more": "“<a href=\"./reader/susumekata.html\">Introduction to Project Design</a>” (in Japanese) gives working definitions of the terms needed to explain this definition (project, project management, plan, design), and then looks closely at the view of designing the way of proceeding itself.",
     "overview.p2":
       "We set the frame with the definition, scope, and domain, and organize what lies within it on three bases: Doing (what we do), Being (what is happening), and Falling (what happens as we are drawn in).",
