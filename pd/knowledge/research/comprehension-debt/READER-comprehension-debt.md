@@ -3,7 +3,7 @@
 <div class="reader-lead glow-card" id="cd-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>AI がコードを書く速さに、人の理解が追いつかない。その差は理解負債と呼ばれ、いつか返す借金のように語られます。けれども、ファイナンスの見方では、負債を負うことは、うまくいけば大きく得て、駄目なら差し出して終わる、という形を手に入れることでもあります。</p>
 <p>技術的負債・組織の負債・心の固着にも、文字や蒸気機関が広まった時代にも、同じ形が見えます。理解負債のようなものは、昔からあったのかもしれません。では、人はなぜ、負債を負ってまで進んできたのでしょうか。負債という一つの語を、返す面と、進むための面に分けてから包むと、何が人やプロジェクトを動かしているのかが、一つの面から見えてくるかもしれません。pjdhiro の問いに、Claude が調べて答えています。</p>
-<p>🚧 まだ中途半端なページです。恥として受け取られる面、社会の変化の表の一部、薬と毒の両方として読む節、対処の章は工事中です。</p>
+<p>🚧 まだ中途半端なページです。負債の形を並べた表の一部は工事中です。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -11,7 +11,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>AI で加速すると言われる理解負債のようなものは、昔からあったのではないでしょうか。あったのなら、人はなぜ、負債を負ってまで進んできたのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-使っているものに理解が追いつかない差は、AI の前からあったように見えます。語を使ったゴーマン自身が、古いコードでも同じことは起きてきた、新しいのは規模だ、と書いています（参考：[理解負債とは](comprehension-debt-term.html#理解負債は新しい差なのか)）。技術的負債・組織の負債・心の固着にも、文字や蒸気機関や電信が広まった時代の言葉にも、同じ形が見えます。その負債には、いつか返すものという面と、先へ進むための形という面があります。カニンガムは技術的負債のたとえを、返さなければ利息が積もる話としても、少しの負債は開発を速める話としても書きました。マートンは、借りた側の株主の取り分が、会社の資産へのコールオプションと同じ形になることを示しました。人が負債を負うのは、先へ進みたい欲の現れでもあり、危うさを高めるので恐れの原因でもある、と pjdhiro は見ています。この二つの面は、Love駆動開発が答えとして置いた、人は足りなさを感じると動く、という見方につながるのかもしれません。AI が理解負債を生むだけでなく、その解決にも使えること、つまり矛と盾が同じ能力を持つことは、過去と同じかもしれない、とも pjdhiro は見ています。
+使っているものに理解が追いつかない差は、AI の前からあったように見えます。語を使ったゴーマン自身が、古いコードでも同じことは起きてきた、新しいのは規模だ、と書いています（参考：[理解負債とは](comprehension-debt-term.html#理解負債は新しい差なのか)）。技術的負債・組織の負債・心の固着にも、文字や活版印刷や蒸気機関や電信が広まった時代の言葉にも、同じ形が見えます。その負債には、いつか返すものという面と、先へ進むための形という面があります。カニンガムは技術的負債のたとえを、返さなければ利息が積もる話としても、少しの負債は開発を速める話としても書きました。マートンは、借りた側の株主の取り分が、会社の資産へのコールオプションと同じ形になることを示しました。人が負債を負うのは、先へ進みたい欲の現れでもあり、危うさを高めるので恐れの原因でもある、と pjdhiro は見ています。この二つの面は、Love駆動開発が答えとして置いた、人は足りなさを感じると動く、という見方につながるのかもしれません。これまでの対処には、作る量を絞る向きと、理解の仕方を変える向きが見えます。AI が理解負債を生むだけでなく、その解決にも使えること、つまり矛と盾が同じ能力を持つことは、過去と同じかもしれない、とも pjdhiro は見ています。
 </div>
 
 <details><summary>要点 — 語の定義・よくある誤解・このページの視点・効く条件</summary>
@@ -64,11 +64,17 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 ### 恥として受け取られる面
 
-🚧 工事中
+<a id="cd-shame"></a>返せないことは、利息や取り立てだけでなく、恥や罪の感じとしても受け取られます。ドイツ語の Schuld は、負債と罪（責め）の両方を言う語です。哲学者のフリードリヒ・ニーチェは、1887 年の『道徳の系譜』の第二論文で、道徳の大事な概念である Schuld（罪）は、Schulden（負債）というごく物質的な概念から出てきた、と書きました（§4）。
+
+ニーチェは続けて、古い取り決めの中の、返せない債務者の扱いを書いています（§5）。債権者は、返してもらえない埋め合わせとして、相手を自分より下のものとして見下し、痛めつけてよい、という感じを受け取った、というのです。返せないことは、見下される側に置かれることでもあった、という見方です。
+
+段階の研究にも、近い記述があります。クック＝グロイターは、順応の段階では、決まりを破ったときや、自分の行いが望まない結果を招いたときに、恥がよくある反応だ、と書いています（p.32）。「〜すべき」を果たせないときの恥と気まずさは、押しつぶすほどにもなりうる、ともあります（p.34）。達成者の段階では、意図しない、避けられない結果にさえ罪を感じることがあり（p.48）、目標や理想を果たせなかったことへの罪の形で、抑うつに陥る、と書いています（p.50）。
+
+これを負債に当ててみると、返せないことは、ある段階では仲間の前の恥として、別の段階では自分の目標に対する罪として、受け取られるのかもしれません。Schuld の一語が負債と罪を一緒に言うことも、その受け取られ方の一つが語の中に残った形に見えます。この重ね方は、このページの読みです。段階ごとの受け取られ方は、章「[負債という語は、段階ごとにどう受け取られうるか](#負債という語は段階ごとにどう受け取られうるか)」でも見ます。
 
 <details><summary>出典</summary>
 
-出典：Cunningham (1992)・Horowitz (2012) の書誌と引いた文は、章「[技術的負債・組織の負債・固着は、同じ形をしているのか](#技術的負債組織の負債固着は同じ形をしているのか)」の出典にあります。ゴーマンの書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典にあります。
+出典：Cunningham (1992)・Horowitz (2012) の書誌と引いた文は、章「[技術的負債・組織の負債・固着は、同じ形をしているのか](#技術的負債組織の負債固着は同じ形をしているのか)」の出典にあります。ゴーマンの書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典にあります／Nietzsche『Zur Genealogie der Moral. Eine Streitschrift』第 2 版（Leipzig: C. G. Naumann, 1892。初版は 1887）の第二論文（[Internet Archive の写し](https://archive.org/details/zurgenealogieder00niet)〔ノースカロライナ大学図書館の本〕で本文を確認）。§4 の「jener moralische Hauptbegriff „Schuld" seine Herkunft aus dem sehr materiellen Begriff „Schulden" genommen hat」、§5 の「ein Wesen als ein „Untersich" verachten und misshandeln zu dürfen」。英訳は Samuel 訳『The Genealogy of Morals』（T. N. Foulis, 1913。[Project Gutenberg #52319](https://www.gutenberg.org/ebooks/52319)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/3/1/52319/52319-0.txt) の写しで確認）で、訳者の注に「"schuld" means both debt and guilt」／[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) の p.32「Shame is a common response to transgressions and for undesired consequences of one's actions」、p.34「The sense of "shoulds" and "oughts" and sense of shame and embarrassment if those shoulds are not fulfilled can be crushing」、p.48「They now may feel guilt for consequences of actions even when these were unintentional or unavoidable」、p.50「Conscientious persons most often suffer depression in the form of guilt for not having fulfilled their goals and ideals」（頁は論文の刷りの頁）。日本語は Claude の訳
 
 </details>
 
@@ -135,10 +141,10 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 | 変化 | 何が速く、多くなったか | 追いつかないものとして書かれたこと |
 |---|---|---|
 | 文字 | 書かれて残る言葉 | 学ぶ人の魂に忘れることをもたらし、知恵でなく知恵の見かけを与える（プラトン『パイドロス』の王の言葉。章「[道具は、薬でもあり毒でもあるのか](#道具は薬でもあり毒でもあるのか)」） |
-| 活版印刷 | 本の数 | 🚧 工事中 |
+| 活版印刷 | 刷る人と、新しい本。どこにでも新しい本の群れが飛んでくる（エラスムス『格言集』） | 一冊ずつに知る価値があっても、その数そのものが学ぶことを大きく妨げる。群れのせいで、実りのある本までが実りを失う（エラスムス『格言集』） |
 | 蒸気と機械 | 手でしていた仕事を、機械がより速く行う。外の仕事だけでなく、内の働きも機械で扱われる（カーライル 1829） | 人は、手だけでなく、頭と心まで機械のようになった（カーライル 1829） |
 | 蒸気・新聞・電信・電話 | 値の動きが、一時間もしないうちに国じゅうに伝わる（ビアード 1881） | 神経の疲れが急に増えたいちばんの原因は、蒸気の力・定期の新聞・電信・科学・女性の知的な活動を持つ近代の文明だ（ビアード 1881） |
-| 株主資本主義 | 経営が、株主の取り分のために動く形。マートン 1974 は、経営は株主に選ばれるので株主の利益のために動く、と置いて式を立てた | 🚧 工事中 |
+| 株主資本主義 | 所有と経営が分かれ、株を売り買いする市場が育つ（ケインズ 1936）。経営が、株主の取り分のために動く形。マートン 1974 は、経営は株主に選ばれるので株主の利益のために動く、と置いて式を立てた | 経営せず、会社の事情も知らない人の持ち分が増え、株を持つ人の値付けの中にある本当の知識が、大きく減った（ケインズ 1936） |
 | 情報の豊かさ | 情報 | 情報の豊かさは、注意の貧しさを生む（サイモン。参考：[AI の時代に、差になるスキルは何か](capacity-after-ai.html#注意は思考の手前にあるのかもしれない)） |
 | AI | 生成されるコード | チームが理解できるより速くコードを作ると、理解負債が生まれる（ゴーマン 2025） |
 
@@ -152,7 +158,7 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 <details><summary>出典</summary>
 
-出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、値の動きが伝わる速さは p.105、証拠金は pp.117–118 の「the gambler risks usually all that he has; while the stock buyer risks very much more than he has」）／マートンの前提は p.453 の「management is elected by the equity owners and hence, must act in their best interests」（書誌は章「[負債は、進むための梃子でもあるのか](#負債は進むための梃子でもあるのか)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
+出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、値の動きが伝わる速さは p.105、証拠金は pp.117–118 の「the gambler risks usually all that he has; while the stock buyer risks very much more than he has」）／Erasmus『Adagiorum chiliades quatuor cum sesquicenturia』（Oliva Roberti Stephani, 1558。ナポリ国立図書館の本を走査した [Internet Archive の写し](https://archive.org/details/bub_gb_q9o5RQWC6M8C)で本文を確認）の「Festina lente」（ゆっくり急げ。Chil. II, Cent. I, 1）の項。「Iam typographorum innumerabilis turba contundit omnia」「Vbi terrarum non volitant nouorum libellorum examina? quorum si singuli adferrent aliquid scitu dignum, tamen ipsa turba studiis vehementer officeret」「horum turba facit vt frugiferis etiam libellis suus pereat fructus」。この段が何年の版で足されたかは確かめていない／Keynes『The General Theory of Employment, Interest and Money』（Macmillan, 1936。インドのデジタル図書館の [Internet Archive の写し](https://archive.org/details/in.ernet.dli.2015.50092)で本文を確認）の第 12 章。所有と経営の分かれは p.150 の「With the separation between ownership and management which prevails to-day and with the development of organised investment markets」、知識が減ったことは p.153 の「the element of real knowledge in the valuation of investments by those who own them or contemplate purchasing them has seriously declined」／マートンの前提は p.453 の「management is elected by the equity owners and hence, must act in their best interests」（書誌は章「[負債は、進むための梃子でもあるのか](#負債は進むための梃子でもあるのか)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
 
 </details>
 
@@ -265,7 +271,17 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 
 ### 薬と毒の両方として読むこと
 
-🚧 工事中
+<a id="cd-both"></a>パルマコンの語は、もともと、効くものと害になるものの両方を指します。リデルとスコットの古代ギリシア語の辞書は、この語の第一の意味を、癒すものであれ害するものであれ、薬、と書いています。ホメロスの『オデュッセイア』には、良いものも多く、ひどいものも多い薬、という句があります（4.230）。同じ語は、治す薬の意味にも、毒の意味にも使われました。辞書は、病より強すぎる薬、つまり病より悪い治し方、という言い方も挙げています（ソポクレスの断片）。
+
+テウトと王は、同じ語を使いながら、文字が何に効くのかを言い合っていました。語が薬と毒の両方を指すなら、王が言い直したのは、文字が薬か毒かではなく、文字がどちらの向きに効くか、だったと読めそうです。英訳の特効薬や霊薬は、片方の向きだけを訳しています。原文の一語は、両方の向きを持ったままです。
+
+この読みを AI に当ててみると、同じ AI が、理解負債を積もらせる向きにも、理解を助ける向きにも効く、と言えそうです。どちらに効くかは、道具の側だけでなく、使い方と使う人の側でも決まるのかもしれません。王が、技術を生む者と、その害と益を判じる者は別だ、と前置きしていたことも、ここにつながって見えます。この読みは、このページのものです。
+
+<details><summary>出典</summary>
+
+出典：Liddell & Scott『A Greek-English Lexicon』（Jones と McKenzie の改訂版）の φάρμακον の項（[Perseus の版](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=fa/rmakon)で確認。「drug, whether healing or noxious」、Od.4.230 の「φάρμακα, πολλὰ μὲν ἐσθλὰ .., πολλὰ δὲ λυγρά」、「healing remedy, medicine」、「poison」、「μεῖζον .. τῆς νόσου τὸ φ. the cure too strong for, i. e. worse than, the disease, S. Fr. 589.4」）。『パイドロス』の書誌と引いた文は、すぐ上の出典にあります。日本語は Claude の訳
+
+</details>
 
 ## AI の出力を、眺められるか
 
@@ -317,11 +333,17 @@ pjdhiro は、計画が要ると感じることも、先が見えないことへ
 
 <!--OPEN-->
 
-🚧 工事中
+<a id="cd-coping"></a>社会の変化の表に並べた時代にも、追いつかない差への対処が書かれていました。
 
-<a id="cd-coping"></a>この章には、これまでの対処を並べ、これから起きることの見通しを置く予定です。今あるのは、ここまでの章から出てくる手がかりだけです。
+文字については、『パイドロス』の同じ場面の続きで、ソクラテスが語っています。書かれた言葉は絵に似ていて、問いかけても、いつも同じ一つの答えしか返さない、とソクラテスは言います。書かれたものは、分かる人のあいだにも分からない人のあいだにも転がっていき、誰に答えるべきかを知らない、とも言います。そのうえで、より良い言葉として、学ぶ人の魂に知識とともに書き込まれ、自分を守ることができる言葉を挙げました（275d–276a）。書かれたものを置いておくだけでなく、問いに答えられる言葉のそばで学ぶ、という向きです。
 
-ここまでに出てきた対処は、二つの向きに分かれて見えます。一つは、理解できる量に合わせて、作る量と速さを絞る向きです。ゴーマンは、AI の提案を自分が理解して同意するまで入れないこと、小さく刻んで理解する量を減らすこと、読みやすいコード、速い自動テストを挙げています。テストについては、古いコードのときと同じく、と書いています。もう一つは、理解の仕方を変える向きです。ナウアは、理論を受け継ぐには、理論を持つ人のそばで働くことが要る、と書いています（参考：[理解負債とは](comprehension-debt-term.html#cdt-naur)）。キーガンは、もっと多く知ることだけでなく、違う仕方で知ることが求められる、としていました。二つの向きは、どちらか一つを選ぶものでなく、同じ差に両側から近づくものなのかもしれません。
+活版印刷については、エラスムスが、刷る者の罰せられない勝手が、悪の一部をもたらしている、と書きました。誰でもパン屋になれるわけではないのに、刷る仕事は誰にも禁じられていない、とも書いています。作る側の量と質を絞る、という向きです。
+
+情報の豊かさについては、サイモンが、組織を設計する原則として書いています。情報を処理する仕組み（コンピュータや新しい部署）が、組織のほかの所の注意の求めを減らすのは、作り出すより多くの情報を吸い込むときだけだ、というのです。サイモンは、これを、話すより多く聞いて考えるとき、と言い換えています（p.42）。注意を節約するには、その仕組みは情報を濃くするものでなければならない、ともしています（p.43）。
+
+サイモンの原則を AI に当ててみると、AI が矛になるか盾になるかの分かれ目が、一つ見えるかもしれません。人が読める量より多くのコードや文章を作り出す使い方は、注意の求めを増やし、理解負債を積もらせる向きに働きそうです。読んだものを吸い込み、要る所へ濃くして返す使い方は、反対に、注意の求めを減らす向きに働きそうです。同じ AI が両方に使えるという点で、矛と盾が同じ能力を持つ、という pjdhiro の見方とも重なって見えます。この当てはめは Claude のものです。
+
+これまでの対処は、二つの向きに分かれて見えます。一つは、理解できる量に合わせて、作る量と速さを絞る向きです。エラスムスが刷る者の勝手を嘆いたのも、この向きに近く見えます。ゴーマンは、AI の提案を自分が理解して同意するまで入れないこと、小さく刻んで理解する量を減らすこと、読みやすいコード、速い自動テストを挙げています。テストについては、古いコードのときと同じく、と書いています。もう一つは、理解の仕方を変える向きです。ソクラテスが、問いに答えられる言葉のそばで学ぶことを上に置いたのは、この向きに近く見えます。ナウアは、理論を受け継ぐには、理論を持つ人のそばで働くことが要る、と書いています（参考：[理解負債とは](comprehension-debt-term.html#cdt-naur)）。キーガンは、もっと多く知ることだけでなく、違う仕方で知ることが求められる、としていました。二つの向きは、どちらか一つを選ぶものでなく、同じ差に両側から近づくものなのかもしれません。
 
 オスマニは、大きなコードの全体を頭に持ち続けることはもうできない、と書いています。そのうえで、理解が要るときに、その部分だけを AI に説明させて作り直すやり方を挙げ、この種の負債は、多くの技術者が思うより取り戻しやすい、としています。ナウアは、チームが解けたあとに文書だけから理論を立て直すことは厳密には不可能で、高くつき、元と違う理論になりうる、と書いています。AI の説明が、理論を持つ人のそばで働くことの代わりになるのかは、まだ分かりません。
 
@@ -329,7 +351,7 @@ pjdhiro は、計画が要ると感じることも、先が見えないことへ
 
 <details><summary>出典</summary>
 
-出典：Gorman (2025)「[The AI-Ready Software Developer #10 – Comprehension Debt](https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/)」2025-10-26（本文で確認。「This is the main reason I don't let "AI" coding assistants directly affect my source code without running suggestions by me first.」「Working in small steps, solving one problem at a time, really helps here.」「And, just as with legacy code, the big one is fast automated tests.」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8) の再録 p.235（[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)。「program revival, that is reestablishing the theory of a program merely from the documentation, is strictly impossible」。書誌と写しは[理解負債とは](comprehension-debt-term.html#理解負債は新しい差なのか)の出典）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。要るときに理解を作り直す段）／Huang ほか (2025)「[How AI is transforming work at Anthropic](https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic)」Anthropic、2025-12-02（企業の公式の頁の本文で確認。社員 132 人への調査・53 人へのインタビュー・社内の Claude Code の記録の分析。「supervising Claude requires the very coding skills that may atrophy from AI overuse」）
+出典：『パイドロス』275d–276a は、ジョウエットの英訳（[Project Gutenberg #1636](https://www.gutenberg.org/ebooks/1636)。本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/1/6/3/1636/1636.txt) の写しで確認。「if you want to know anything and put a question to one of them, the speaker always gives one unvarying answer」「they are tumbled about anywhere among those who may or may not understand them, and know not to whom they should reply」「an intelligent word graven in the soul of the learner, which can defend itself」）／エラスムスは、章「[社会が変わるたびに、同じ形の差は起きてきたか](#社会が変わるたびに同じ形の差は起きてきたか)」の出典の版の同じ項（「Non licet cuiuis pistorem esse」「quaestus est nulli mortalium interdictus」「nonnullam mali partem inuehit horum impunita licentia」）／Simon (1971) の書誌と写しは、[AI の時代に、差になるスキルは何か](capacity-after-ai.html#注意は思考の手前にあるのかもしれない)の出典（p.42 の「An information-processing subsystem (a computer or new organization unit) will reduce the net demand on the rest of the organization's attention only if it absorbs more information previously received by others than it produces—that is, if it listens and thinks more than it speaks」、p.43 の「To be an attention conserver for an organization, an information-processing system … must be an information condenser」）／Gorman (2025)「[The AI-Ready Software Developer #10 – Comprehension Debt](https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/)」2025-10-26（本文で確認。「This is the main reason I don't let "AI" coding assistants directly affect my source code without running suggestions by me first.」「Working in small steps, solving one problem at a time, really helps here.」「And, just as with legacy code, the big one is fast automated tests.」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8) の再録 p.235（[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)。「program revival, that is reestablishing the theory of a program merely from the documentation, is strictly impossible」。書誌と写しは[理解負債とは](comprehension-debt-term.html#理解負債は新しい差なのか)の出典）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。要るときに理解を作り直す段）／Huang ほか (2025)「[How AI is transforming work at Anthropic](https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic)」Anthropic、2025-12-02（企業の公式の頁の本文で確認。社員 132 人への調査・53 人へのインタビュー・社内の Claude Code の記録の分析。「supervising Claude requires the very coding skills that may atrophy from AI overuse」）
 
 </details>
 
