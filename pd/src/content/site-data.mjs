@@ -163,6 +163,7 @@ export const TRANSLATIONS = {
     "search.how.summary": "押すと何が起きるか",
     "search.how.body":
       "<p>このサイトの作り手を信じなくても、仕組みで決まっていること：</p><ul><li>このサイトは GitHub Pages の静的なページで、サーバーで動くプログラムを持てません。問いや答えを受け取る受け口がありません。</li><li>claude.ai は新しいタブで、このページとのつながりを切って開きます。ブラウザの決まりで、このページから claude.ai のタブの中身（Claude の答え・あなたのアカウント）は読めません。</li><li>いまの claude.ai は、問いを入力欄に入れるだけで、送るのはあなたです。送る前に全文を読み、直したり消したりできます。</li></ul><p>仕組みでは保証されないこと：</p><ul><li>問いの文面と、Claude が読みに行くページの中身は、このサイトの作り手が書いたものです。悪意のある作り手なら、Claude への指示を紛れ込ませることができます。送る前に問いを読み、答えをうのみにしないでください。</li><li>このページの script が何をするかは、<a href=\"https://github.com/uminomae/project-design-theory\">公開のソース</a>で確かめられます。HOME はアクセス数の計測に Google アナリティクスを使っています（問いの文は、このサイトの script からは送りません）。</li></ul>",
+    "hero.aiDisclaimer": "AIが執筆しているため間違いがある場合があります。",
     "hero.aboutAria": "このサイトについて",
     "toc.title": "目次",
     "pageTop.aria": "ページの先頭へ",
@@ -222,8 +223,6 @@ export const TRANSLATIONS = {
     "repo.awarenessModel": "意識とは",
     "repo.awarenessModelDesc":
       "人は、何で世界を切り取っているのか。生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号から見る探究",
-    "section.direction.label": "Drivers",
-    "section.direction.title": "プロジェクトの駆動源",
     "section.falling.label": "Falling (Becoming)",
     "section.falling.title": "引かれて起きてしまうこと - Falling",
     "section.falling.body":
@@ -234,7 +233,7 @@ export const TRANSLATIONS = {
     "section.questions.label": "Exploration log",
     "section.questions.title": "探索ログ",
     "section.questions.body":
-      "プロジェクトデザイン論の途中で立った問いと、今の答えです。どれも読み物にして、調べながら更新しています。新しく置いたものから並べています。",
+      "プロジェクトデザイン論の途中で立った問いと、今の答えです。どれも読み物にして、調べながら更新しています。",
     "shelf.self": "私を見る",
     "shelf.number": "数と回転",
     "shelf.org": "経営と組織",
@@ -366,7 +365,7 @@ export const TRANSLATIONS = {
     "section.tools.label": "Tools",
     "section.tools.title": "ツール",
     "section.tools.body":
-      "自分で試して、自分のものの見方に気づくきっかけにするページです。",
+      "自分で試して、自分のものの見方に気づくきっかけにします。",
     "section.aboutSite.label": 'About this site',
     "section.aboutSite.title": 'このサイトについて',
     "section.aboutSite.toc": "<p>このサイトの最終の目的は、プロジェクトデザイン論を作ることです。HOME は、その論の教科書のようなものの目次です。論はまだできあがる途中ですが、今も二つの使い方ができます。一つは、出典から原典へと辿って読む参考書としての使い方です。もう一つは、pjdhiro の見方と判断の基準を書いた設定と辞書を、手元の AI に読み込ませる使い方です。</p><p>文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたもので、pjdhiro がすべてを確かめてはいません。一般的な見方に別の面を足している所もあります。</p>",
@@ -374,7 +373,7 @@ export const TRANSLATIONS = {
     "section.references.label": "Influences",
     "section.references.title": "影響を受けた論",
     "section.references.body":
-      "pjdhiro が影響を受けてきた論を分野ごとにまとめたページと、原典を日本語で読むページです。",
+      "pjdhiro が影響を受けてきた論です。原典の一部は、日本語で読めます。",
     "repo.refPsychology": "心理学",
     "repo.refPsychologyDesc":
       "精神分析と発達心理。学者の名前、主要な論の短い説明、pjdhiro の印象の順に紹介する",
@@ -486,6 +485,7 @@ export const TRANSLATIONS = {
     "search.how.summary": "What happens when you press it",
     "search.how.body":
       "<p>What is fixed by how the systems work, without having to trust the author of this site:</p><ul><li>This site is a set of static pages on GitHub Pages and cannot run a program on a server. There is nowhere for your question or the answer to be received.</li><li>claude.ai opens in a new tab with its link to this page cut. By the rules of the browser, this page cannot read what is in the claude.ai tab (Claude's answer or your account).</li><li>claude.ai currently only puts the question into the input box; you are the one who sends it. You can read the whole text and edit or delete it before sending.</li></ul><p>What is not guaranteed by the systems:</p><ul><li>The wording of the question and the pages Claude reads are written by the author of this site. A malicious author could slip instructions to Claude into them. Read the question before sending, and do not take the answer on trust.</li><li>You can check what the scripts on this page do in <a href=\"https://github.com/uminomae/project-design-theory\">the public source</a>. The HOME page uses Google Analytics to count visits (the scripts of this site do not send the text of your question).</li></ul>",
+    "hero.aiDisclaimer": "Written by AI, so it may contain errors.",
     "hero.aboutAria": "About this site",
     "toc.title": "Contents",
     "pageTop.aria": "Back to the top of the page",
@@ -547,8 +547,6 @@ export const TRANSLATIONS = {
     "repo.awarenessModel": "What Is Consciousness",
     "repo.awarenessModelDesc":
       "What do people cut the world with? An exploration through two signals: whether we can survive, and whether we can stay connected (trust)",
-    "section.direction.label": "Drivers",
-    "section.direction.title": "What Drives Projects",
     "section.falling.label": "Falling (Becoming)",
     "section.falling.title": "What We Are Drawn Into - Falling",
     "section.falling.body":
@@ -559,7 +557,7 @@ export const TRANSLATIONS = {
     "section.questions.label": "Exploration log",
     "section.questions.title": "Exploration Log",
     "section.questions.body":
-      "Questions that came up along the way in Project Design, with their current answers. Each one is a reader that is being researched and updated. The newest come first. The pages are in Japanese.",
+      "Questions that came up along the way in Project Design, with their current answers. Each one is a reader that is being researched and updated. The pages are in Japanese.",
     "shelf.self": "Looking at the self",
     "shelf.number": "Numbers and rotation",
     "shelf.org": "Management and organizations",
@@ -691,7 +689,7 @@ export const TRANSLATIONS = {
     "section.tools.label": "Tools",
     "section.tools.title": "Tools",
     "section.tools.body":
-      "Pages to try for yourself, as prompts to notice how you see.",
+      "Try it for yourself, as a prompt to notice how you see.",
     "section.aboutSite.label": 'About this site',
     "section.aboutSite.title": 'About This Site',
     "section.aboutSite.toc": "<p>The final aim of this site is to build a theory of project design. HOME is the table of contents of something like a textbook of that theory. The theory is still being made, but the site can already be used in two ways. One is as a reference, following the citations back to the original sources. The other is to load into your own AI the settings and dictionary that write down pjdhiro's way of seeing and judging.</p><p>Most of the text was written by Claude (an AI by Anthropic), which researched the questions pjdhiro asked, and pjdhiro has not checked everything. In places the text adds another face to the usual view.</p>",
@@ -699,7 +697,7 @@ export const TRANSLATIONS = {
     "section.references.label": "Influences",
     "section.references.title": "Influences",
     "section.references.body":
-      "Pages that gather, by field, the theories that have influenced pjdhiro, and source texts read in Japanese translation.",
+      "The theories that have influenced pjdhiro. Some of the source texts can be read in Japanese translation.",
     "repo.refPsychology": "Psychology",
     "repo.refPsychologyDesc":
       "Psychoanalysis and developmental psychology: the scholar, a short note on the main theory, and pjdhiro's impression (Japanese)",

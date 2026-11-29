@@ -23,6 +23,13 @@
     text-shadow: none;
 }
 
+/* スマートフォンの幅では、上の帯（Menu と言語）に掛からない所まで下げる */
+@media (max-width: 600px) {
+    .hero-label--ai {
+        margin-top: 2rem;
+    }
+}
+
 .page-hero h1,
 .hero h1 {
     font-size: clamp(3.5rem, 10vw, 6rem);

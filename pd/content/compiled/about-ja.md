@@ -7,7 +7,5 @@
 
 文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。pjdhiro の判断と読めるのは、pjdhiro の言葉として引いた所だけです。
 
-読む前に見るページ・AI に読ませる入口・評価は、「このサイトについて」のページにまとめています。
-
 
 <a href="/project-design-theory/reader/about.html">このサイトについて（道案内のページ）</a>

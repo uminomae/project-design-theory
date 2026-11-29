@@ -11,8 +11,6 @@ Even before the theory is finished, it can be used in two ways. For readers, as 
 
 Most of the writing was done by Claude (Anthropic's AI), researching questions that pjdhiro asked. Only the parts quoted as pjdhiro's own words can be read as pjdhiro's judgment.
 
-The page to read before reading, the entry points for having an AI read this site, and the assessment are gathered on the "About this site" page (in Japanese).
-
 ---
 
 <a href="/project-design-theory/reader/about.html" hreflang="ja" lang="ja">About this site (guide page, in Japanese)</a>
