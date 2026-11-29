@@ -223,7 +223,7 @@ export const TRANSLATIONS = {
     "section.falling.label": "Falling (Becoming)",
     "section.falling.title": "引かれて起きてしまうこと",
     "section.falling.body":
-      "意図してすること（Doing）でも、ただ起きていること（Being）でもなく、Love と呼びたい何かに引かれて、私という場所で起きてしまうこと。恋に落ちる（fall in love）、惚れる、のように、私は起きていることの外にいるのでなく、その内側にいます。そして、なってしまうことと、なろうとすることが、見分けられるまま、一つの動きになっています。どちらも、中動と呼ばれる動きの面です。プロジェクトの駆動源は、ここにあります。",
+      "意図してすること（Doing）でも、ただ起きていること（Being）でもなく、Love と呼びたい何かに引かれて、私という場所で起きてしまうこと。恋に落ちる（fall in love）、惚れる、のように、私は起きていることの外にいるのでなく、その内側にいると感じます。そして、なってしまうことと、なろうとすることが、見分けられるまま、一つの動きになっているように見えます。どちらも、中動と呼ばれる動きの面かもしれません。プロジェクトの駆動源は、ここにあるのではないかと思います。",
     "repo.loveDrivenDev": "Love駆動開発と呼びたいもの β",
     "repo.loveDrivenDevDesc":
       "何に駆られてプロジェクトを行うのか。人やプロジェクトを動かしているもの（駆動源）が何かを探す読み物",
@@ -249,7 +249,7 @@ export const TRANSLATIONS = {
     "log.ftaAnalogy.a": "答えが無いのでなく、探す軸が一本足りないのではないか。自己もいくつかが同じ資格で並んでいて、いま認知できるのはその一つではないか、と仮に置く。",
     "log.ftaAnalogy.t": "代数学の基本定理から、構造の類似を考える",
     "log.noRoadAhead.q": "時間は、未来へ向かうのか、未来がやってくるのか。",
-    "log.noRoadAhead.a": "時間を見る基準は二つあり、どちらも正しい。どちらで見ているかが曖昧なまま話したり決めたりすることが、取り違えを生みやすいのではないか。",
+    "log.noRoadAhead.a": "時間を見る基準は二つあり、どちらも正しいと私は見ています。どちらで見ているかが曖昧なまま話したり決めたりすることが、取り違えを生みやすいのではないか。",
     "log.noRoadAhead.t": "時間の向き - 僕の前に道はない",
     "log.juliaPotential.q": "起業家を駆るものは、ジュリア集合のような、神・愛・美のポテンシャルか。",
     "log.juliaPotential.a": "起業家の一歩の中で、自己と自己の掛け算のようなものが起きている、と見る。自己が一つでないなら、掛け合わさる自己達そのものが、まだ形になっていない可能性なのかもしれない。",
@@ -258,7 +258,7 @@ export const TRANSLATIONS = {
     "log.peirceLove.a": "パースは 1893 年に、成長は愛からしか来ない、という説を、証明はできないと断ったうえで出した。その中で、考えが心に持たれる前から、その考えに引き寄せられる、と書いている。",
     "log.peirceLove.t": "パースの創造的な愛と、アブダクション",
     "log.gravityLove.q": "動かず、何もなく、自分からは見えないのに、周りのすべてを回す中心。愛は、それに似ていないか。",
-    "log.gravityLove.a": "経営者の役割は意思決定だが、存在についての役割はまだ分からない。存在そのものが源で、経営者すらも愛のような中心に引き寄せられているのかもしれない。",
+    "log.gravityLove.a": "経営者の役割は意思決定だと私は見ているが、存在についての役割はまだ分からない。存在そのものが源で、経営者すらも愛のような中心に引き寄せられているのかもしれない。",
     "log.gravityLove.t": "愛は、重力に似ていないか",
     "log.threeSeven.q": "チームは 3 人がベスト、7 人が上限、という体感は、どこから来るのか。",
     "log.threeSeven.a": "ベストな人数は言えない。けれど、人数ごとに効き方が違うことは見えてくる。掛け算を回転の掛け算と読み、ある前提のもとで、閉じたまま成り立つ人数が 3 と 7 に絞られることを確かめている途中。",
@@ -524,7 +524,7 @@ export const TRANSLATIONS = {
     "section.falling.label": "Falling (Becoming)",
     "section.falling.title": "Falling",
     "section.falling.body":
-      "Neither what we intend to do (Doing) nor what is simply happening (Being): being drawn by something I want to call Love, so that it happens, with me as the place where it happens. As in falling in love, I am not outside what is happening but inside it. And what I end up becoming and what I try to become stay distinguishable while moving as one. Both are faces of what is called the middle voice. What drives projects lies here.",
+      "Neither what we intend to do (Doing) nor what is simply happening (Being): being drawn by something I want to call Love, so that it happens, with me as the place where it happens. As in falling in love, I feel I am not outside what is happening but inside it. And what I end up becoming and what I try to become seem to stay distinguishable while moving as one. Both may be faces of what is called the middle voice. I think what drives projects may lie here.",
     "repo.loveDrivenDev": "What I Want to Call Love-Driven Development (beta)",
     "repo.loveDrivenDevDesc":
       "What am I driven by when I carry out a project? A reader that looks for what moves people and projects (the driving source)",
@@ -550,7 +550,7 @@ export const TRANSLATIONS = {
     "log.ftaAnalogy.a": "Perhaps it is not that there is no answer, but that one axis to search along is missing. The self, too, may be several selves standing on equal terms, of which we can perceive only one right now.",
     "log.ftaAnalogy.t": "Structural analogies from the fundamental theorem of algebra",
     "log.noRoadAhead.q": "Do we move toward the future, or does the future come to us?",
-    "log.noRoadAhead.a": "There are two frames for seeing time, and both are right. Talking and deciding without knowing which one we are using may be what breeds misunderstanding.",
+    "log.noRoadAhead.a": "I see two frames for seeing time, and I think both are right. Talking and deciding without knowing which one we are using may be what breeds misunderstanding.",
     "log.noRoadAhead.t": "The direction of time",
     "log.juliaPotential.q": "Is what drives an entrepreneur a potential like a Julia set, felt as God, love or beauty?",
     "log.juliaPotential.a": "Within each step of an entrepreneur, something like the self multiplying with the self seems to happen. If the self is not one, the selves being multiplied may themselves be possibilities not yet given form.",
@@ -559,7 +559,7 @@ export const TRANSLATIONS = {
     "log.peirceLove.a": "In 1893 Peirce put forward, while granting it could not be proved, that growth comes only from love. There he wrote that we are drawn to an idea even before we hold it.",
     "log.peirceLove.t": "Peirce's creative love and abduction",
     "log.gravityLove.q": "A center that does not move, holds nothing, cannot see itself, yet turns everything around it. Is love like that?",
-    "log.gravityLove.a": "A leader's role is to decide, but the role of their being is still unknown. Being itself may be the source, and even the leader may be drawn toward a love-like center.",
+    "log.gravityLove.a": "I see a leader's role as deciding, but the role of their being is still unknown. Being itself may be the source, and even the leader may be drawn toward a love-like center.",
     "log.gravityLove.t": "Is love like gravity?",
     "log.threeSeven.q": "Where does the felt sense come from that a team is best at 3 and tops out at 7?",
     "log.threeSeven.a": "No best size can be named, but each size works differently. Reading multiplication as rotation, and under one stated assumption, the sizes that stay closed narrow to 3 and 7; this is still being checked.",
