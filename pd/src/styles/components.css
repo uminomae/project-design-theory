@@ -378,28 +378,38 @@
     margin-bottom: 0.5rem;
 }
 
-/* 右下の「ページの先頭へ」（2026-11-29・HOME から。行き先はページの URL）。スマホの目次ボタンが出ているときは、その上に置く */
+/* 右下の「ページの先頭へ」（2026-11-29・HOME から。行き先はページの URL）。下の真ん中の scroll と同じ書式で目立たなくする。スマホの目次ボタンが出ているときは、その上に置く */
 .page-top {
     position: fixed;
     right: 16px;
     bottom: 16px;
     z-index: 58;
-    padding: 10px 14px;
-    border-radius: 99px;
-    border: 1px solid var(--glass-border-soft);
-    background: var(--glass-bg-strong);
-    color: var(--ink);
-    font-family: var(--sans);
-    font-size: 0.8rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
+    color: var(--mute);
     text-decoration: none;
-    box-shadow: var(--glass-shadow);
+}
+
+.page-top__label {
+    font-family: var(--serif-en);
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.page-top__arrow {
+    font-size: 0.85rem;
+    line-height: 1;
 }
 
 .page-top:hover,
 .page-top:focus-visible {
-    background: var(--glass-bg-soft);
+    color: var(--ink);
 }
 
 body.home-toc:not(.toc-fits) .page-top {
