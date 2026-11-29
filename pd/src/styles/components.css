@@ -281,6 +281,10 @@
 }
 
 .site-search__how-pop {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    height: fit-content;
     width: min(36rem, calc(100vw - 32px));
     max-height: calc(100vh - 64px);
     overflow: auto;
