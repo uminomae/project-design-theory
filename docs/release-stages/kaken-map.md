@@ -13,7 +13,7 @@
 | 小区分 | 触れている 40 / 296（触れていない 256） |
 | 中区分 | 触れている 18 / 66 |
 | 大区分 | 触れている 8 / 13（触れていない：E・G・H・J・M） |
-| 読み物のページ | 119（区分に当てた 99・当てない 20） |
+| 読み物のページ | 120（区分に当てた 100・当てない 20） |
 
 区分に当てないページ：about・abilities・ai-society・cognitive-abilities・susumekata・competency-frameworks・complex-plane・influences-management・kaken-map・love-trajectory・reading-directions・shelf-love・shelf-mind・shelf-number・shelf-org・shelf-self・shelf-translations・material-checklist・site-evaluation・thinking-definitions。並び・目次・道案内・転送のページ（中身は呼ぶ先のページの側）と、このサイトを測った結果のページと、pjdhiro の一年の記録（love-trajectory）。
 
@@ -143,7 +143,7 @@
 
 | 中区分 | 触れている | 小区分 |
 |---|---|---|
-| 60 情報科学、情報工学およびその関連分野 | 2 / 10 | ○ 60010 情報学基礎論<br>○ 60020 数理情報学<br>○ 60030 統計科学<br>○ 60040 計算機システム<br>● 60050 ソフトウェア（comprehension-debt・love-driven-dev・love-driven-dev-en）<br>○ 60060 情報ネットワーク<br>● 60070 情報セキュリティ（via-vulnerability）<br>○ 60080 データベースおよびビッグデータ<br>○ 60090 高性能計算<br>○ 60100 計算科学 |
+| 60 情報科学、情報工学およびその関連分野 | 2 / 10 | ○ 60010 情報学基礎論<br>○ 60020 数理情報学<br>○ 60030 統計科学<br>○ 60040 計算機システム<br>● 60050 ソフトウェア（comprehension-debt-term・comprehension-debt・love-driven-dev・love-driven-dev-en）<br>○ 60060 情報ネットワーク<br>● 60070 情報セキュリティ（via-vulnerability）<br>○ 60080 データベースおよびビッグデータ<br>○ 60090 高性能計算<br>○ 60100 計算科学 |
 | 61 人間情報学およびその関連分野 | 3 / 8 | ● 80010 デザイン学（vibe-to-code）<br>● 80030 認知科学（analogy・breath-filter・empathy・love-driven-dev・love-driven-dev-en・thinking・inseparable-abilities）<br>○ 61010 知覚情報処理<br>● 61020 ヒューマンインタフェースおよびインタラクション（vibe-to-code）<br>○ 61030 知能情報学<br>○ 61040 ソフトコンピューティング<br>○ 61050 知能ロボティクス<br>○ 61060 感性情報学 |
 | 62 応用情報学およびその関連分野 | 0 / 5 | ○ 80020 人文社会情報学および図書館情報学<br>○ 62010 生命、健康および医療情報学<br>○ 62020 ウェブ情報学およびサービス情報学<br>○ 62030 学習支援システム<br>○ 62040 エンタテインメントおよびゲーム情報学 |
 

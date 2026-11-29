@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 119,
-  "mapped_pages": 99,
+  "pages": 120,
+  "mapped_pages": 100,
   "sho": 296,
   "touched": 40,
   "chu": 66,
@@ -2109,6 +2109,7 @@
        "id": "60050",
        "name": "ソフトウェア",
        "pages": [
+        "comprehension-debt-term",
         "comprehension-debt",
         "love-driven-dev",
         "love-driven-dev-en"
@@ -2312,6 +2313,7 @@
   "buckle-history-of-civilization-ja": "バックル『イギリス文明史』（1857）の、統計が示す規則性の所を、日本語で読む",
   "business-design-syllabus": "Love駆動開発は、事業構想の授業になるか",
   "capacity-after-ai": "AI の時代に、差になるスキルは何か",
+  "comprehension-debt-term": "理解負債とは",
   "comprehension-debt": "なぜ、負債を負ってまで進むのか",
   "production-apparatus": "生産装置の変化",
   "good-self-destruction": "良いの自滅",
