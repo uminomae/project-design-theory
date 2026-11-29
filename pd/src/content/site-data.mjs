@@ -215,7 +215,7 @@ export const TRANSLATIONS = {
     "section.being.label": "Being",
     "section.being.title": "起きていること",
     "section.being.body":
-      "場は、波が立つ前の安定した海のような状態。そこに差が生まれて波が立ち、異質なものが縁で出会ってぶつかり、渦としてひとつのまとまりが立ち上がり、束として新しい形が残る。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。プロジェクトの現在地を知ること。",
+      "私には、プロジェクトで起きていることが、こう見えています。波が立つ前の安定した海のような場に、差が生まれて波が立ち、異質なものが縁で出会ってぶつかり、渦としてひとつのまとまりが立ち上がり、束として新しい形が残ります。そう見えるのは、私が、生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号で世界を切り取っているからではないか、と思います。意識も、そうして切り取られた渦の一つかもしれません。",
     "pill.creationModel": "創造のモデル",
     "pill.awarenessModel": "意識とは",
     "section.direction.label": "Drivers",
@@ -516,7 +516,7 @@ export const TRANSLATIONS = {
     "section.being.label": "Being",
     "section.being.title": "Being",
     "section.being.body":
-      "A field is a stable state, like the sea before waves rise. Differences arise in it as waves, unlike things meet and collide at the edge, a whole stands up as a vortex, and a new form remains as a bundle. The five stages do not necessarily proceed in order; they run at once and enter into one another. To know where the project stands.",
+      "To me, what happens in a project looks like this. In a field, a stable state like the sea before waves rise, differences arise as waves, unlike things meet and collide at the edge, a whole stands up as a vortex, and a new form remains as a bundle. I think it may look this way because I cut the world with two signals: whether I can survive, and whether I can stay connected (trust). Consciousness, too, may be one of the vortices cut out in this way.",
     "pill.creationModel": "Model of Creation",
     "pill.awarenessModel": "What Is Consciousness",
     "section.direction.label": "Drivers",
