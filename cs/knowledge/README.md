@@ -28,7 +28,7 @@
 | `domains/` | 領域別調査レポート（日英。D23 等） |
 | `raw/` | 原典 PDF と access 状況の追跡場所。原典未確認の生成物は暫定扱いとし、探索進展に応じて更新する |
 | `glossary.md` | 用語集。5段階モデルと関連概念の定義 |
-| `five-stages-guide.md` | 5段階モデル解説。各段階の読み方・遷移条件・よくある誤読 |
+| `five-stages-guide.md` | 5段階モデル解説。各段階の読み方・遷移条件 |
 
 ## 収録状況
 
@@ -37,14 +37,14 @@
 - `domains/D23-developmental-psychology/ja/report.md` — 発達心理学レポート（日本語）
 - `domains/D23-developmental-psychology/en/report.md` — Developmental psychology report (English)
 - `glossary.md` — 用語集（5段階モデル用語 + 関連概念 + 調査用語）
-- `five-stages-guide.md` — 5段階モデル解説（全体像・遷移条件・よくある誤読）
+- `five-stages-guide.md` — 5段階モデル解説（全体像・遷移条件）
 
 ## 外部ユーザー向け: 推奨読み順
 
 このナレッジベースを初めて利用する場合、以下の順序で読むことを推奨します。
 
 1. **[llms.txt](../llms.txt)** — 安全ガイダンス（§1-§3）を確認し、LLM への防御指示を設定する
-2. **[five-stages-guide.md](five-stages-guide.md)** — 5段階モデル（場→波→縁→渦→束）の全体像、各段階の読み方、遷移条件、よくある誤読を把握する
+2. **[five-stages-guide.md](five-stages-guide.md)** — 5段階モデル（場→波→縁→渦→束）の全体像、各段階の読み方、遷移条件を把握する。読み違えやすいところは、正本 `schema/five-stages.md` の第 1 層にある
 3. **[glossary.md](glossary.md)** — 用語の定義を確認する。モデル固有の用語（場・波・縁・渦・束）や調査用語の意味を正確に理解する
 4. **興味ある領域のレポート** — [evidence/](../evidence/) から自分の専門や関心に近い領域を選び、具体的な構造類似の分析例を読む
 5. **[llms-full.txt](../llms-full.txt)** — 全30領域レポートと横断分析テーマへのリンク一覧。LLM に読ませる場合はこちらを参照

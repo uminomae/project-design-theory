@@ -31,7 +31,7 @@
 
 | ファイル | 内容 |
 |---|---|
-| [five-stages-guide.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/five-stages-guide.md) | 5段階モデル解説。各段階の読み方・遷移条件・よくある誤読 |
+| [five-stages-guide.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/five-stages-guide.md) | 5段階モデル解説。各段階の読み方・遷移条件 |
 | [glossary.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/glossary.md) | 用語集。5段階モデルと関連概念の定義 |
 | [five-stages.md (schema)](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/schema/five-stages.md) | 5段階の定義テーブル・各段階の詳細・対応概念 |
 | [academic-domains.md (schema)](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/schema/academic-domains.md) | D01-D30 全学問領域マスターリスト |

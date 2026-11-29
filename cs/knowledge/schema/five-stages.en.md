@@ -1,4 +1,4 @@
-<!-- ja-source-sha: 7d04fa27ecc376c0 -->
+<!-- ja-source-sha: 33ab09ccb539b282 -->
 # Five Stages of Creation — English copy of the current definition
 
 This file is the English translation of the part of `five-stages.md` that appears on the "Current Definition" page. The Japanese file is the source. `python3 cs/scripts/build-five-stages.py` builds `cs/reader/five-stages-en.html` from the text below the line. When the Japanese source changes, the build stops and prints a new hash: translate the changed part again and put that hash on the first line.
@@ -59,9 +59,16 @@ A bundle has two sides, and both hold. One is the side that remains as a product
 
 ### Easy misreadings
 
+- It is easy to read the five stages as one road walked in a fixed order. The five stages do not always proceed in order. They run at the same time and enter into one another.
+- It is easy to read the borders between stages as sharp lines. Just as Edge and Vortex happen almost at the same time, the stages overlap.
+- It is easy to read Edge as any kind of relating. Edge is the border where unlike things meet and collide, and where new relations and laws arise.
 - It is easy to read the "integration" of the Vortex as things mixing until the difference disappears. Integration here means that the two that collided become inseparable while staying distinguishable.
+- It is easy to read the Bundle as the goal to reach. A bundle becomes a new stability and then the next field.
 - It is easy to read the step from Bundle to Field either as a closed loop back to the same field, or as a spiral that always moves forward. A bundle becomes a new stability and then the next field, so the five stages form a loop. The view that it never returns to the same place (a spiral) is among the Layer 2 candidates.
 - It is easy to read rotation as something that belongs only to the Vortex. Rotation can be seen at every stage, the Wave included.
+- It is easy to read every phenomenon as explainable by the five stages. It can end without reaching integration, and a form in which something new arises without passing through opposition or collision does not resemble these five stages.
+- It is easy to read the five stages as applying only to creation that people intend. Similar forms are also being looked for in what happens without intention, and in the changes of things and living beings (the survey of 30 fields).
+- It is easy to read the five stages as derived from a theory, or as a model better than other theories. The five stages are written from a felt sense; other theories are set beside them by analogy, as pointing at one face of the same phenomenon, without ranking them.
 
 ## Layer 2: Cases where other theories describe it differently (candidates to discuss)
 
@@ -113,3 +120,4 @@ Features reported in the survey of 30 fields, to be discussed alongside Layer 1.
 |------|------|
 | 2026-11-10 | First version. Layer 1 written as five one-sentence definitions with notes, the situation words, the sea image, structure and process, and three sentences for all five stages. The English word for 縁 set to Edge. Layer 2 given candidates to discuss, taken from the aggregate made before re-checking against original sources. |
 | 2026-11-29 | Three easy misreadings placed in Layer 1 (integration, Bundle to Field, rotation). |
+| 2026-11-30 | Seven more easy misreadings brought in from the earlier guide's "common misreadings", making ten. |
