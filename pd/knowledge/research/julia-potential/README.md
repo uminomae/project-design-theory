@@ -436,7 +436,7 @@ pjdhiro「第二部は、平面の数で、式を一歩ずつ見るまでにし�
 
 エンペドクレスはバーネットの英訳。断片の番号はバーネットの本の番号。訳は Claude。
 
-出典：Burnet (1920) *Early Greek Philosophy*, 3rd ed., London: A. & C. Black（本文照合済。[Wikisource の翻刻](https://en.wikisource.org/wiki/Early_Greek_Philosophy/Empedokles_of_Akragas)。断片 17 は p.207、断片 35 は p.211）／Peirce (1893) "Evolutionary Love", *The Monist* 3(2):176–200（本文照合済。原文と対訳は「[パース「進化的な愛」を日本語で読む](peirce-evolutionary-love-ja.html)」。p.177）
+出典：Burnet (1920) *Early Greek Philosophy*, 3rd ed., London: A. & C. Black（本文照合済。[Wikisource の翻刻](https://en.wikisource.org/wiki/Early_Greek_Philosophy/Empedokles_of_Akragas)。断片 17 は p.207、断片 35 は p.211）／Peirce (1893) "Evolutionary Love", *The Monist* 3(2):176–200（本文照合済。原文と対訳は「[パース「進化的な愛」を日本語で読む](../../../translations/peirce-evolutionary-love-ja.html)」。p.177）
 
 </details>
 ```
