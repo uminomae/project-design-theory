@@ -355,11 +355,16 @@
     line-height: 1.9;
 }
 
-/* プロジェクトデザインとは（HOME の #overview・2026-11-30）：定義の文の動きを、思考のフローとして横に並べる。
-   経験する順番（Falling → Being → Doing）とは別のものなので、その断りを下に一行で */
+/* プロジェクトデザインとは（HOME の #overview・2026-11-30）：定義の文の動きを思考のフローとして、
+   経験する順番（Falling → Being → Doing）を経験のフローとして、二段に並べる（概論の三つの視点と、二つの順番） */
 .pd-flow {
     margin: 2rem 0;
     max-width: 44rem;
+}
+
+.pd-flow {
+    display: grid;
+    gap: 1.2rem;
 }
 
 .pd-flow__label {
