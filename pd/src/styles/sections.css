@@ -280,10 +280,14 @@
     opacity: 0.8;
 }
 
-/* === やること：行動原理を全幅、その下に環境適応とコミュニケーション（二列分）、
-   その下にサブセット（経営学・能力とは・感情処理。2026-11-27 に記号情報処理を能力とはに改めた）を三列で（2026-11-26 home-rethink） === */
-/* 節の頭のガイド文と欠損駆動思考のカードのあとに並べるので、起きていることの棚（.shelf-grid）と同じ間をあける（2026-11-30） */
-.repo-grid + .doing-grid {
+/* === やること：章題のすぐ後に白いカード（行動原理を全幅、その下に環境適応とコミュニケーション（二列分））。
+   ガイド文と欠損駆動思考のカードのあとに、サブセット（経営学・AI 社会とは・能力とは・感情処理）の棚を三列で（2026-11-26 home-rethink・2026-11-30 に白いカードと棚を分けた） === */
+.doing-grid {
+    margin-bottom: 3rem;
+}
+
+/* ガイド文と欠損駆動思考のカードのあとに並べるので、起きていることの棚（.shelf-grid）と同じ間をあける */
+.repo-grid + .doing-subgrid {
     margin-top: 3rem;
 }
 
@@ -295,7 +299,7 @@
     grid-column: 2 / 4;
 }
 
-.doing-grid .sub-col {
+.doing-subgrid .sub-col {
     min-width: 0;
     align-self: start;
     padding: 0.5rem 1rem 0;
@@ -357,9 +361,20 @@
 
 /* プロジェクトデザインとは（HOME の #overview・2026-11-30）：定義の文の動きを思考のフローとして、
    経験する順番（Falling → Being → Doing）を経験のフローとして、二段に並べる（概論の三つの視点と、二つの順番） */
+/* 流れの図のコンテナ（2026-11-30）：白いカード（論の枠）でもリンクのカードでもない、定義の動きを見せる図。
+   白い地を敷かず（白いカードと見分ける）、細い枠で一つの図として囲む。図と添え書きは figure と figcaption。
+   白いカードの下、ガイド文の上に置く */
 .pd-flow {
-    margin: 2rem 0;
-    max-width: 44rem;
+    margin: 2rem 0 3rem;
+    padding: 1.5rem 2rem;
+    border: 1px solid var(--glass-border-soft);
+    border-radius: 6px;
+}
+
+@media (max-width: 480px) {
+    .pd-flow {
+        padding: 1.25rem 1rem;
+    }
 }
 
 .pd-flow {
