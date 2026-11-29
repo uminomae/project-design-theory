@@ -284,12 +284,6 @@
     font-size: 0.9rem;
 }
 
-/* HOME の Love の節の下から、申し送りを指す一文（2026-11-29 によくある誤解の畳みを外したあと） */
-.home-reading-directions {
-    margin-top: 1.25rem;
-    font-size: 0.9rem;
-}
-
 .misconception-body ul {
     padding-left: 1.2rem;
     margin: 0;
