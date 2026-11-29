@@ -330,7 +330,7 @@
 }
 
 .site-search__note {
-    margin: 0.5rem 0 0;
+    margin: 0 0 0.75rem;
     font-size: 0.8rem;
     opacity: 0.8;
 }
@@ -376,4 +376,32 @@
 
 .misconception-body li {
     margin-bottom: 0.5rem;
+}
+
+/* 右下の「ページの先頭へ」（2026-11-29・HOME から。行き先はページの URL）。スマホの目次ボタンが出ているときは、その上に置く */
+.page-top {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 58;
+    padding: 10px 14px;
+    border-radius: 99px;
+    border: 1px solid var(--glass-border-soft);
+    background: var(--glass-bg-strong);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+    box-shadow: var(--glass-shadow);
+}
+
+.page-top:hover,
+.page-top:focus-visible {
+    background: var(--glass-bg-soft);
+}
+
+body.home-toc:not(.toc-fits) .page-top {
+    bottom: 72px;
 }
