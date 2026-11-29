@@ -172,15 +172,7 @@ export const TRANSLATIONS = {
     "section.overview.title": "プロジェクトデザインとは",
     "overview.p1":
       "プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。ここでいうデザインは、見た目の形でなく、構想し、先々まで配慮する働きです。",
-    "overview.step.project.t": "プロジェクト",
-    "overview.step.project.d": "独自の成果とその先の価値に向けて、始まりと終わりを区切って行う取り組みです。",
-    "overview.step.pm.t": "プロジェクトマネジメントと計画",
-    "overview.step.pm.d": "期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みです。計画は、行う前に、目指すものと、そこへ向かう手段や順序を考えておくことです。",
-    "overview.step.design.t": "デザイン",
-    "overview.step.design.d": "まだ無いものを発想し、その姿と道筋を構想し、先々に起きうることまで多くの面から配慮して決めていく働きです。",
-    "overview.step.pd.t": "プロジェクトデザイン",
-    "overview.step.pd.d": "プロジェクトとデザインを合わせ、プロジェクトの形だけでなく、その進め方そのものもデザインの対象にします。",
-    "overview.more": "「<a href=\"./reader/susumekata.html\">プロジェクトデザイン概論</a>」は、この順に語を一旦定義し、そのあと「<a href=\"./reader/susumekata.html#ps-how\">進め方そのものをデザインする</a>」と「<a href=\"./reader/susumekata.html#ps-matome\">まとめと、さらに学ぶために</a>」の章が続きます。",
+    "overview.more": "「<a href=\"./reader/susumekata.html\">プロジェクトデザイン概論</a>」では、この定義の説明に要るプロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、そのあと、進め方そのものをデザインする見方を詳しく見ます。",
     "overview.p2":
       "定義・射程・領域で枠を決め、その中を、Doing（やること）・Being（起きていること）・Falling（引かれて起きてしまうこと）の三つを基底として整理します。",
     "overview.definition.title": "定義",
@@ -465,15 +457,7 @@ export const TRANSLATIONS = {
     "section.overview.title": "What is project design",
     "overview.p1":
       "The work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Design here means not visible form but the work of envisioning and caring for what lies ahead.",
-    "overview.step.project.t": "Project",
-    "overview.step.project.d": "An undertaking with a set beginning and end, aimed at a unique result and the value beyond it.",
-    "overview.step.pm.t": "Project management and planning",
-    "overview.step.pm.d": "The work of applying knowledge, techniques and the abilities of people to a time-bound undertaking to obtain results under agreed aims and conditions. A plan is thinking out, before acting, what to aim for and the means and order for getting there.",
-    "overview.step.design.t": "Design",
-    "overview.step.design.d": "The work of conceiving what does not yet exist, envisioning its shape and path, and deciding with care from many sides, up to what may happen ahead.",
-    "overview.step.pd.t": "Project design",
-    "overview.step.pd.d": "Joining project and design, it takes not only the shape of a project but its way of proceeding itself as an object of design.",
-    "overview.more": "“<a href=\"./reader/susumekata.html\">Introduction to Project Design</a>” (in Japanese) gives these working definitions in this order, followed by the chapters “<a href=\"./reader/susumekata.html#ps-how\">Designing the way of proceeding itself</a>” and “<a href=\"./reader/susumekata.html#ps-matome\">Summary and further reading</a>”.",
+    "overview.more": "“<a href=\"./reader/susumekata.html\">Introduction to Project Design</a>” (in Japanese) gives working definitions of the terms needed to explain this definition (project, project management, plan, design), and then looks closely at the view of designing the way of proceeding itself.",
     "overview.p2":
       "We set the frame with the definition, scope, and domain, and organize what lies within it on three bases: Doing (what we do), Being (what is happening), and Falling (what happens as we are drawn in).",
     "overview.definition.title": "Definition",
