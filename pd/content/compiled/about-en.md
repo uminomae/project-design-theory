@@ -3,23 +3,9 @@
 
 I have experienced what I want to call Love-Driven Development many times.
 
-Every project has "Doing" and "Being."
-PMBOK manages schedule, cost, and quality,
-but most of what actually happens in a project isn't covered there.
-
-The moment something shifts in dialogue.
-The stretch of time spent holding an unanswerable question.
-The turning point when emotions become signals, not noise.
-
-This site attempts to articulate that structure.
-Emotional processing, Kesson-Driven Thinking, intersubjectivity,
-the Five Stages of Creation —
-starting from lived experience, working toward theory.
+On this site, starting from that experience, I am trying to put into words what happens in projects. Most of the writing is done by AI (Claude): I ask the questions, and it researches and writes.
 
 Not yet complete. Thinking while writing.
-
-
-<a href="#" data-modal-open="slides">View Slides</a> / <a href="#" data-modal-open="howto">Feed to AI</a> / <a href="/project-design-theory/wiki/" target="_blank" rel="noopener">Wiki</a> / <a href="/project-design-theory/reader/about.html">Guide to this site (Japanese)</a>
 
 
 pjdhiro

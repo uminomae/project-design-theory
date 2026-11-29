@@ -24,6 +24,7 @@
 <!--OPEN-->
 
 - [この repo を知識として使うとき](https://github.com/uminomae/project-design-theory#この-repo-を知識として使うとき)：このサイトの元の文書（repo）を、LLM にレビューや調べの知識として読ませるときの入口です。repo の文書は一度には読めないので、最初に読む芯と、問いに合わせて辿る順が書いてあります。
+- [AI に読ませる手順](../index.html?howto=)：手元の LLM（Claude・ChatGPT・Gemini など）に、このサイトを読ませて使うときのプロンプトの例です。
 - [llms.txt](../llms.txt)：AI にこのサイトの組み立てを伝えるための案内です（英語）。
 - [人類の man](man.html)：数学の関数や式を、プログラムの説明書（man ページ）の形で並べたページです。
 
