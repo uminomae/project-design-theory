@@ -2,7 +2,7 @@
 
 <div class="reader-lead glow-card" id="ps-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>プロジェクトの進め方を扱う学問としては、プロジェクトマネジメントがよく知られています。けれど、どの進め方で進めるかは、どう決めればよいのでしょうか。進め方そのものも、構想し、設計できるのでしょうか。</p>
-<p>このページは、経営学・デザインの研究・心理学が、プロジェクトのどの面を見てきたかを平易にたどり、進め方そのものを構想するという見方を置く、概論の入口です。Claude が原典を調べて書いています。</p>
+<p>このページは、経営学・デザインの研究・心理学が、プロジェクトのどの面を見てきたかを平易にたどり、進め方そのものを構想するという見方を置く、概論の入口です。同じ進め方の話が、人の発達の段階によって、駆け引きにも、決まりにも、戦略にも、見直し続ける構えにも見えうることを、表にして並べています。Claude が原典を調べて書いています。</p>
 <p>🚧 まだ中途半端なページで、プロジェクトを一時的な組織として見る経営学の研究は、原典を確かめられていないので工事中です。</p>
 </div>
 
@@ -11,7 +11,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトデザインとは何で、学問のどこに位置づけられるのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-プロジェクトデザインは、プロジェクトを構想し、設計し、実行するだけでなく、その進め方そのものも構想し、設計する営みです。ここでいうデザインは、見た目の形でなく、その大元にある、構想し、先々まで多くの面から配慮する働きです。プロジェクトマネジメントは、予測型や適応型のような進め方を、場面に合わせて選び、仕立てるものとされています。デザインの研究は、計画の問題は定まらず、デザインする人が対象を見出すと論じてきました。プロジェクトデザインは、この選び、仕立てる段をデザインの問題として広げ、構想・設計・実行の一つ一つの仕方を、入れ子のように構想し直していく見方として、経営学・デザイン学・心理学の間に立ちます。入れ子は、すべてを先に決めて思いどおりにするためでなく、現場に行き、判断し、適応することをくり返しながら、いま要るところまで考えて動き、外れたら戻って別の道を試すためのもので、このサイトはこの働きを対処と呼んでいます。計画という語には、思いどおりにしたい、責任をどこかに置きたい、といった心も乗る、と pjdhiro は見ています。このサイトは、この営みを Doing（やること）・Being（起きていること）・Falling（引かれて起きてしまうこと）の三つの視点で見ています。考える順番は構想 → 設計 → 実行でも、経験する順番は Falling → Being → Doing かもしれず、二つは同じ時間に進んでいる、と仮に置いています。このページは、プロジェクト・プロジェクトマネジメント・デザイン・心理学・学問の区分と語の使われ方を順にたどり、最後にこのサイトの見方を置きます。どの章も、読む人によって違う形で読まれうるので、章ごとに「こう読まれることもある」を添えています。
+プロジェクトデザインは、プロジェクトを構想し、設計し、実行するだけでなく、その進め方そのものも構想し、設計する営みです。ここでいうデザインは、見た目の形でなく、その大元にある、構想し、先々まで多くの面から配慮する働きです。プロジェクトマネジメントは、予測型や適応型のような進め方を、場面に合わせて選び、仕立てるものとされています。デザインの研究は、計画の問題は定まらず、デザインする人が対象を見出すと論じてきました。心理学は、似た計画の多くが遅れたと知っていても自分の計画は予定どおりに進むと信じやすいこと（計画錯誤）と、外れたときに原因を外の事情に置き、前の判断を正当化しようとして深入りしやすいことを示してきました。プロジェクトデザインは、この選び、仕立てる段をデザインの問題として広げ、構想・設計・実行の一つ一つの仕方を、入れ子のように構想し直していく見方として、経営学・デザイン学・心理学の間に立ちます。入れ子は、すべてを先に決めて思いどおりにするためでなく、現場に行き、判断し、適応することをくり返しながら、いま要るところまで考えて動き、外れたら戻って別の道を試すためのもので、このサイトはこの働きを対処と呼んでいます。計画という語には、思いどおりにしたい、責任をどこかに置きたい、といった心も乗る、と pjdhiro は見ています。このサイトは、この営みを Doing（やること）・Being（起きていること）・Falling（引かれて起きてしまうこと）の三つの視点で見ています。考える順番は構想 → 設計 → 実行でも、経験する順番は Falling → Being → Doing かもしれず、二つは同じ時間に進んでいる、と仮に置いています。このページは、プロジェクト・プロジェクトマネジメント・デザイン・心理学・学問の区分と語の使われ方を順にたどり、最後にこのサイトの見方を置きます。どの章も、読む人によって違う形で読まれうるので、章ごとに「こう読まれることもある」を添え、最後の章では、発達の段階ごとに、何をおそれ、何を良い進め方と見るかによって、この営みがどう捉えられうるかの推測を表にしています。
 </div>
 
 ## プロジェクトとは
@@ -109,15 +109,53 @@ PMI のプロジェクトマネジメントの知識体系の手引き（PMBOK �
 
 <!--OPEN-->
 
-<a id="ps-psychology"></a>心理学は、計画の見積もりが甘くなりやすいことを示してきました。
+<a id="ps-psychology"></a>心理学は、計画の見積もりが甘くなりやすいこと、そのわけ、そして計画が外れたときに人がどう振る舞いやすいかを示してきました。
+
+このページのいうデザインは、先々まで多くの面から配慮する働きです。先を見積もる心の働きも、その一部に入ります。
+
+### 見積もりは、なぜ甘くなるのか
 
 心理学者のカーネマンとトヴェルスキーは、1977 年の報告書で、科学者や書き手は、仕事を終えるのにかかる時間を少なく見積もりやすいことで知られている、と書きました。目の前の計画の中身から先を見積もり、似た事例の結果の分布を見ないことから、この見積もりの甘さが生まれる、という見方です。
 
+心理学者のビューラーたちは、1994 年の論文で、この傾向を確かめました。似た計画のほとんどが遅れたと知っていても、自分の計画は予定どおり進むと自信を持って信じる傾向を、計画錯誤（planning fallacy）と呼びます。卒業論文を書く学生に、書き終える日を見積もってもらった調査では、見積もりの平均は 33.9 日で、実際にかかったのは平均 55.5 日でした。いちばん確かだと答えた見込みまでに書き終えた学生は、3 割に届きませんでした（29.7%）。
+
+カーネマンとロヴァロは、1993 年の論文で、見積もりの二つの見方を分けました。内からの見方は、その件の細部、いまある計画の中身、起こりそうな障害と、その越え方の考えから先を描きます。外からの見方は、似た件と比べる統計の見方で、先の筋書きを細かく描こうとはしません。楽観しすぎた見積もりは、計画と筋書きに見込みを繋ぎとめる、内からの見方から生まれる、と二人は書いています。
+
+大きな事業の計画を研究してきたフリュヴビヤは、2006 年の論文で、この考えを大きな事業の見積もりに当てました。見積もりの外れには、二つの説明があります。一つは楽観の偏りで、多くの人が、実際の経験が支える以上に先の出来事を明るく見る傾向です。もう一つは戦略的な虚偽で、自分の事業が承認され、資金を得られるように、便益を大きく、費用を小さく見積もることです。前者は意図しない自己欺瞞で、後者は意図した嘘だ、とフリュヴビヤは分けています。そのうえで、外からの見方を実務に移す手順として、参照クラス予測を挙げています。似た過去の事業の集まり（参照クラス）を決め、その結果の分布を立て、当の事業をその分布の中に置く、という三つの手順です。
+
+### 計画が外れたとき、人はどう振る舞いやすいか
+
+ビューラーたちは、帰属（出来事の原因をどこに置くか）も調べました。人は、自分の過去の遅れを、外の、一時的で、その時だけの事情で説明しやすく、知り合いの同じ遅れは、それより内の事情で説明しやすい、という結果です。周りからは先延ばしをする人に見えても、本人は自分を事情の犠牲者と見ている、と書いています。そうして過去の遅れが次の見積もりに生かされないことも、計画錯誤が続くわけの一つとされます。
+
+組織行動の研究者のストーは、1976 年の論文で、経営学部の学生に事業への投資の判断を演じてもらう実験をしました。前に自分が選んだ道で悪い結果が出たとき、その結果に自分が責任を負う人ほど、同じ道に多くの資源を注ぎ込みました。前の判断を正当化したいために、悪い結果を前にして関与を強め、それがさらに悪い結果を招くことがある、という見方です。
+
+### 人は、どう決めているのか
+
 人がどう決めているかの研究も、プロジェクトの進め方に関わります。人は、選択肢を全部は知らないまま十分によいところで探すのを止め、慣れた現場では、比べずに状況の型を見分けて決めている、と報告されてきました（「[意思決定とは](decision-making.html)」）。
+
+ここまでの研究は、計画の中身の良し悪しより、計画を立て、見積もり、外れを受け止める人の心のくせを見てきました。予測型と適応型のどちらを選ぶかも、その人が先の分からなさをどう感じているかと無関係ではないのかもしれません。このサイトが計画と構想に見る心の働きは、最後の章の「計画の語に乗る心」で扱います。
 
 <details><summary>出典</summary>
 
-出典：Kahneman & Tversky (1977) *Intuitive Prediction: Biases and Corrective Procedures*, Decision Research Technical Report PTR-1042-77-6（[DTIC ADA047747 の PDF の Wayback の記録](https://web.archive.org/web/20150204120725/http://www.dtic.mil/dtic/tr/fulltext/u2/a047747.pdf)で本文を確認。p.2-2）。
+出典：Kahneman & Tversky (1977) *Intuitive Prediction: Biases and Corrective Procedures*, Decision Research Technical Report PTR-1042-77-6（[DTIC ADA047747 の PDF の Wayback の記録](https://web.archive.org/web/20150204120725/http://www.dtic.mil/dtic/tr/fulltext/u2/a047747.pdf)で本文を確認。p.2-2）／[Buehler, Griffin & Ross (1994)](https://doi.org/10.1037/0022-3514.67.3.366) "Exploring the 'planning fallacy': Why people underestimate their task completion times", *Journal of Personality and Social Psychology* 67(3):366–381（[フロリダ大学の授業の資料に置かれた誌面の写し](https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf)で本文を確認。定義は p.366、卒業論文の調査〔Study 1〕は p.369、事情の犠牲者の段は p.368、帰属の結果のまとめは p.379）／[Kahneman & Lovallo (1993)](https://doi.org/10.1287/mnsc.39.1.17) "Timid choices and bold forecasts: A cognitive perspective on risk taking", *Management Science* 39(1):17–31（[stafforini.com に置かれた誌面の写し](https://pdf.stafforini.com/kahneman-1993-timid-choices-bold.pdf)で本文を確認。要旨は p.17、内からの見方と外からの見方の定義は p.25）／[Flyvbjerg (2006)](https://doi.org/10.1177/875697280603700302) "From Nobel Prize to project management: Getting risks right", *Project Management Journal* 37(3):5–15（[著者の大学の頁に置かれた誌面の写しの Wayback の記録](http://web.archive.org/web/20161010033456/http://flyvbjerg.plan.aau.dk/Publications2006/Nobel-PMJ2006.pdf)で本文を確認。楽観の偏りと戦略的な虚偽は p.6、自己欺瞞と嘘の区別は p.7、参照クラス予測の三つの手順は p.8）／[Staw (1976)](https://doi.org/10.1016/0030-5073(76)90005-2) "Knee-deep in the big muddy: A study of escalating commitment to a chosen course of action", *Organizational Behavior and Human Performance* 16(1):27–44（[gwern.net に置かれた誌面の写し](https://gwern.net/doc/psychology/cognitive-bias/sunk-cost/1976-staw.pdf)で本文を確認。実験の結果は p.27、前の判断を正当化する見方は p.29）。
+
+</details>
+
+<details><summary>詳しく — 原文</summary>
+
+- Buehler ほか (1994) p.366：「The tendency to hold a confident belief that one's own project will proceed as planned, even while knowing that the vast majority of similar projects have run late, has been termed the planning fallacy」
+- p.368：「observers may see actors as procrastinators or as dilatory, but actors see themselves as the victims of circumstances.」
+- p.369：「respondents predicted, on average, that they would finish in 33.9 days, but they actually took 55.5 days」「Fewer than one third of the respondents (29.7%) finished in the time they reported as their most accurate prediction.」
+- p.379：自分の過去の失敗の説明は、知人の同じ遅れの説明より「more external, transitory, and specific」と判定された。
+- Kahneman & Lovallo (1993) p.17：「Overly optimistic forecasts result from the adoption of an inside view of the problem, which anchors predictions on plans and scenarios.」
+- p.25：「An inside view forecast draws on knowledge of the specifics of the case, the details of the plan that exists, some ideas about likely obstacles and how they might be overcome.」「In contrast, the outside view is essentially statistical and comparative, and involves no attempt to divine future history at any level of detail.」
+- Flyvbjerg (2006) p.6：「a cognitive predisposition found with most people to judge future events in a more positive light than is warranted by actual experience.」「forecasters and managers deliberately and strategically overestimate benefits and underestimate costs in order to increase the likelihood that it is their projects, and not the competition's, that gain approval and funding.」
+- p.7：「where the latter is intentional—i.e., lying—the first is not. Optimism bias is self-deception.」
+- p.8：外からの見方は「the cure to the planning fallacy」で、参照クラス予測は「the following three steps」を要する。
+- Staw (1976) p.27：「Results showed that persons committed the greatest amount of resources to a previously chosen course of action when they were personally responsible for negative consequences.」
+- p.29：「due to a need to justify prior behavior, a decision maker may increase his commitment in the face of negative consequences, and this higher level of commitment may, in turn, lead to further negative consequences.」
+
+日本語の筋は、原文から Claude が訳したものです。
 
 </details>
 
@@ -127,7 +165,10 @@ PMI のプロジェクトマネジメントの知識体系の手引き（PMBOK �
 
 - 見積もりの甘さを、直すべき誤りとして読む。
 - 見積もりの甘さを、始めるための期待の一面として読む。
+- 外からの見方を、自分の計画を疑う冷たい物差しとして読む。あるいは、似た例の中に自分を置いて落ち着く手がかりとして読む。
 - 判断のくせの話を、人の失敗を説明する道具として読む。あるいは、自分の判断を振り返る手がかりとして読む。
+
+段階の側から並べた読まれ方は、最後の章の「[段階ごとに、この営みはどう捉えられうるか](#ps-stages)」にあります。
 
 </details>
 
@@ -203,10 +244,10 @@ pjdhiro は、自分のことを、未来の像と計画と信念を持つ力強
 
 前の章で見た予測型と適応型の違いを、このサイトは、計画という語に対する見方の違いとしても読んでいます。計画という語には、環境を思いどおりにしたい、責任をどこかに置きたい、合意したい、といった心が乗る、と pjdhiro は見ています（[計画の語の段](love-driven-dev.html#ldd-plan-word)）。
 
-心理学の章で見た見積もりの甘さのほかにも、このサイトは、計画と構想に働く心を、次のように見ています。
+心理学の章では、見積もりの甘さと、外れたときの帰属と、前の判断を正当化するための関与の強まりを見ました。このサイトは、計画と構想に働く心を、それと重なるところも含めて、次のように見ています。
 
 - 構想は、先を見通す働きでもあり、不安から身を守る働きでもありうる（[構想の段](love-driven-dev.html#ldd-vision)）。
-- 期待が外れたときに、人や計画のせいにしやすい（[期待の段](love-driven-dev.html#ldd-uncertain-practice)）。
+- 期待が外れたときに、人や計画のせいにしやすい（[期待の段](love-driven-dev.html#ldd-uncertain-practice)）。心理学の章の帰属の研究と、向きの近い見方です。
 - 先が見えない怖さが、計画を求めることがある。その不安は、消すものでなく、大事な感情として扱う（「[不安とは](anxiety.html)」）。
 
 プロジェクトの範囲も、このサイトは、事業を主な対象にしつつ、研究や人生や家族のような営みへ、似た形を手がかりに広げて考えています。意図して進めるものだけでなく、意図しないまま育つもの、変わっていくものも、開発に入れます（[開発の広さの表](love-driven-dev.html#ldd-development-scope)）。
@@ -236,6 +277,70 @@ pjdhiro は、ここに一つの仮説を置いています。経営学が対象
 
 事例として、このサイトを作っているプロジェクトがあります。最終ゴールはプロジェクトデザイン論を作ることで、その途中でも、AI に読み込ませて使うものと、人が読む公開ページの二つの姿で使えるようになっています。文書と変更の履歴が公開されているので、読む人も LLM も、進め方がどう書き換わってきたかを確かめられます（「[私というアプリを、読めるようにした一年](love-trajectory.html)」）。
 
+### 段階ごとに、この営みはどう捉えられうるか
+
+<a id="ps-stages"></a>同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[精神の発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」）。プロジェクトデザインの営みも、何をおそれ、何を良い進め方と見るかによって、違う形に見えるのかもしれません。各章に添えた「こう読まれることもある」は、段階の名を出さずに並べた読まれ方です。この表は、それを段階の側から並べ直したものです。
+
+表の中身は推測です。「（原典）」と付けた列は、成人の発達の研究者クック＝グロイターの 2013 年の論文の記述を短くしたもので、「（推測）」と付けた列は、それをプロジェクトデザインに当てた Claude の推測です。研究者がプロジェクトデザインについて書いたものではありません。段階の上下は、優劣ではありません（「[精神の発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。表は、読む人がどの段階にいるかを決めるためのものでもありません。一人の中にも、いくつもの行の見え方があり、場面によって前に出るものが移るのかもしれません。
+
+おそれの列は一言だけにしています。段階ごとの主な不安と防衛は「[精神の発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」に、構想の語の受け取られ方と先の時間の見え方は「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」の表にあります。構想の列は、その表の推測を一言に縮めて呼んでいます。
+
+<div class="tablefit ks-stack">
+
+| 段階 | 何をおそれるか（原典） | 「構想」の語の受け取られ方（推測） | 良い進め方と、先の分からなさの扱い（原典） | プロジェクトデザインがどう見えうるか（推測） |
+|---|---|---|---|---|
+| 衝動 | まだ形にならない、漠とした脅かされる感じが、いつもあります（p.23）。 | 構想とはの表には無い段階です。先の像より、いま満たされるかどうかが前に出るのかもしれません。 | 今と過去の言い分けがまだ無く、自分で決めることが難しく、ほかの人の支えが要ります（p.23）。時間は、その瞬間だけの、流れの無いものとして経験されます（オファロン 2020、p.23）。 | 進め方を選ぶことそのものは、周りの人が担うものとして映るのかもしれません。 |
+| 自己保護 | 人に支配され、操られ、だまされることをおそれます（p.27）。 | 目の前で相手に呑まれないための手立てとして掴まれるのかもしれません。 | 考えと計画の人でなく、行動の人です（p.25）。決まりは、目先の得のためか、罰を避けるために守られます（p.25）。 | 進め方を選ぶ段は、先に動いて得をとる駆け引きに見えるのかもしれません。進め方を見直すことは、相手につけこまれる隙に感じられるのかもしれません。 |
+| 順応 | 集まりに属せないこと、仲間から追い出されることをおそれます（p.34）。 | 自分が属する集まりで示された筋書きとして、そのまま受け取られるのかもしれません。 | 決まりに沿って動きたがり（p.29）、自分で始める自由より、はっきりした指示と助言を好みます（p.34）。不確かさや揺れる気持ちは、まだ心に留めにくいとされます（p.31）。 | 正しい進め方は「ここでのやり方」で、進め方を選び直すことは、決まりを外れることに見えるのかもしれません。 |
+| 専門家 | 見つけたばかりの自分らしさと、いまの確かさを失うことをおそれます（p.40）。 | 自分の腕と正しさで描く筋として掴まれるのかもしれません。 | 正しいことをするより、物事を正しく、きちんとすることに目が向きます（p.37）。手順を磨き、効率を上げることを得意とし、ほかのやり方でもうまくできるとは、まだ思い描きにくいとされます（p.38）。 | 進め方のデザインは、手順を磨く技術として掴まれやすいのかもしれません。ほかの進め方と並べられると、自分のやり方が崩されるように感じられるのかもしれません。 |
+| 達成者 | 前進と統制を失うこと、依存と服従へ引き戻されることをおそれます（p.50）。 | 内容と実現の方法の骨組みという辞書の意味が、いちばん自然に使える語になるのかもしれません。 | 5 年から 10 年の先を思い描き、計画的に動き、優先順位をつけ、見直せます（pp.41–42）。一方で、人が持つ統制の度合いを高く見積もりやすい、とも書かれています（p.48）。 | 進め方を選び、仕立てる段は、目標に効率よく届くための戦略として、いちばん受け取られやすいのかもしれません。入れ子は、統制を強める技法として読まれうるのかもしれません。 |
+| 多元 | 達成者の競争へ吸い戻されることや、一方的と見られることをおそれて、先に立って決められなくなることがあります（pp.58–59）。 | 知りえない先についての、仮の像になるのかもしれません。 | 関心は、成果や納品物から、過程と関係と、要素どうしの直線でない影響へ移ります（p.57）。過去は過ぎ去り、未来は本当には知りえない、と見ます（p.61）。 | 進め方そのものを見ることは、近しく感じられるのかもしれません。その一方で、決めて進める段が、誰かを押さえつける動きに見え、止まりやすいのかもしれません。 |
+| 戦略家 | 自分の可能性を果たせないこと、大切にする原理に沿って生きられないこと、勇気を失うことをおそれます（p.72）。 | 未来は知りえないと見たうえで、像をもう一度持つ形になるのかもしれません。 | 歴史の視野と一生の見通しで、長い傾向を見ます（pp.62–63）。統制の限りを知ったうえで（p.64）、逆説と解けない問いを、状況の見積もりの一部として抱えます（p.71）。 | 予測と適応を場面ごとに組み合わせ、進め方を見直し続ける入れ子が、そのまま進め方の考え方として受け取られるのかもしれません。 |
+| 構成への気づき | ほとんど誰にも理解されないことをおそれます（p.85）。 | 構想を、人が作った物語として見るのかもしれません。 | 行き渡った先の分からなさが、この段階の特徴の一つとされます（p.76）。芽が出るまで長くかかる、あるいは出ないかもしれない種をまくことも、することの一部になります（p.84）。 | 計画も構想も、目的や直線の時間と同じく、人が作ったものとして見えるのかもしれません。それでも、種をまくように進め方を置くのかもしれません。 |
+| ユニティブ | この段階の主な不安の項目は、原典には見当たりません。 | 構想とはの表には無い段階です。先の像も、いまのこの瞬間の中にあるものとして受け取られるのかもしれません。 | 地球の過去と未来を、この瞬間の一部として含む時間の枠で動きます（p.89）。目標に届くことに過剰な緊張を作らず、成果に執着しないことが、要るところでの、より直接で力のある行為を許す、とされます（p.88）。ほかの段階の人からは、目標に十分に関わっていないように見えることもあります（p.88）。 | 進め方を選ぶことも対処も、起きていることを見守る中で行われるのかもしれません。 |
+
+</div>
+
+表の推測の列を縦に読むと、同じ「進め方を選び、仕立てる」段が、駆け引きにも、決まりからの外れにも、手順を磨く技術にも、戦略にも、押さえつける動きにも、見直し続ける構えにも、人の作った物語にも見えうることになります。そのどれもが、その段階で失いたくないものを守る形と結びついているのかもしれません。前の小見出しの、経営学の世界とキーガンの大人のカリキュラムの違いという仮説も、この表の達成者のあたりの見え方と、その先の見え方の違いに重なるのかもしれません。
+
+<details><summary>出典</summary>
+
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。pp.23, 25, 27, 29, 31, 34, 37–38, 40–42, 48, 50, 57–59, 61–64, 71–72, 76, 84–85, 88–89。頁は論文の刷りの頁）／O'Fallon (2020) [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf), *Integral Review* 16(1)（本文で確認。p.23。頁は雑誌の刷りの頁）。段階の名と順は「[精神の発達段階とは](developmental-stages.html)」の最初の章の表と同じです。
+
+</details>
+
+<details><summary>詳しく — 原文</summary>
+
+- Cook-Greuter (2013) p.23（衝動）：「Main anxiety: not yet differentiated out. A constant and vague sense of threat and insecurity is ever-present.」「They need legal guardians as they cannot make decisions for themselves.」
+- p.25（自己保護）：「They are people of action, not of thought and planning.」「Rules are recognized, but mostly followed for immediate advantage or to avoid punishment.」
+- p.27（自己保護）：「Self-protective people are always fearful that someone else is trying to dominate, control or deceive them.」
+- p.29（順応）：「They now actively want to play by the rules.」
+- p.31（順応）：「Uncertainty and conflicting feelings cannot yet be registered as they threaten the very being of a Conformist.」
+- p.34（順応）：「Clear instructions, advice and guidance are preferred over freedom to show initiative.」「Main anxiety: not to belong and to be cast out.」
+- p.37（専門家）：「Experts tend to focus on doing things right or correctly, not yet on doing the right things.」
+- p.38（専門家）：「Creating efficiencies, perfecting processes and steps to run things more smoothly, is part of their many gifts.」「They cannot yet conceive of the possibility that things could be done well in more than one way or that others could also do them adequately.」
+- p.40（専門家）：「they might lose their current certainty and strong sense of self.」
+- pp.41–42（達成者）：「Five to ten years backwards and forwards is now a regularly envisioned timeframe.」「Overall, Achievers are planful about their actions, concerned about priorities and consequence, and capable of revision and iterative assessment」
+- p.48（達成者）：「Achievers tend to overestimate the level of control human beings have.」
+- p.50（達成者）：「Fear of loss of progress, control, and clear boundaries are overcome with action and relentless forward moving.」
+- p.57（多元）：「Their attention turns from outcomes and deliverables to an interest in the processes, the relationships and the complex, non-linear influences among variables.」
+- pp.58–59（多元）：「sucked back into the “rat race” of the Achiever mindset」「executive decision for fear to be seen as unilateral, uncooperative, or oppressive」
+- p.61（多元）：「The past is gone and the future cannot really be known.」
+- pp.62–63（戦略家）：「Time frame: “historical perspective, lifetime view”」「Autonomous persons can perceive systemic patterns or long-term trends」
+- p.64（戦略家）：「much more aware of the limits of one’s control.」
+- p.71（戦略家）：「Strategists develop a new capacity and strength to see and embrace paradox and insolvable issues as part of a realistic appraisal of situations.」
+- p.72（戦略家）：「d) loss of courage.」
+- p.76（構成への気づき）：「Indeed, an all-pervasive uncertainty is one of the characteristics of this stage.」
+- p.84（構成への気づき）：「Sowing seeds that may take a long time to germinate if at all, is part of what one does」
+- p.85（構成への気づき）：「Fearing that almost nobody understands them in their complexity」
+- p.88（ユニティブ）：「create no undue tension around goal achievement. Rather than being passive, the non-attached, impersonal stance allows for greater and more direct and powerful action where action is needed.」「may be perceived as “aloof,” as not enough engaged in the goals, pursuits, concerns of common humanity」
+- p.89（ユニティブ）：「They operate within an expanded time frame which includes all of earth’s history and its future as a part of this moment.」
+- O'Fallon (2020) p.23：「we experience “in-the-moment” timelessness at 1.0 Impulsive and 1.5 Egocentric.」
+
+日本語の筋は、原文から Claude が訳したものです。
+
+</details>
+
 <details class="ps-readings" id="ps-intro-readings"><summary>こう読まれることもある</summary>
 
 このサイトの見方も、さまざまに読まれます。
@@ -256,7 +361,7 @@ pjdhiro は、ここに一つの仮説を置いています。経営学が対象
 
 <a id="ps-matome"></a>プロジェクトデザインは、プロジェクトマネジメント・デザインの研究・心理学が重なる所に立ち、進め方そのものをデザインの対象にする見方です。
 
-プロジェクトは期限のある独自の取り組みと定義され、その進め方には、予測型と適応型があるとされています。デザインの研究は、計画の問題が科学の問題のようには定まらないことを論じ、心理学は、計画の見積もりが甘くなりやすいことを示してきました。日本の学術の区分では、これらは経営学・経営工学・デザイン学の間にまたがっています。プロジェクトデザインは、その間に立ち、進め方そのものを、構想し設計し、実行して直していく対象として見ます。経営学が対象にしてきた世界と、キーガンが大人のカリキュラムと呼んだ領域とを橋渡しするのかもしれない、という仮説も置いています。
+プロジェクトは期限のある独自の取り組みと定義され、その進め方には、予測型と適応型があるとされています。デザインの研究は、計画の問題が科学の問題のようには定まらないことを論じ、心理学は、計画の見積もりが甘くなりやすいことと、外れたときの帰属や深入りのくせを示してきました。日本の学術の区分では、これらは経営学・経営工学・デザイン学の間にまたがっています。プロジェクトデザインは、その間に立ち、進め方そのものを、構想し設計し、実行して直していく対象として見ます。経営学が対象にしてきた世界と、キーガンが大人のカリキュラムと呼んだ領域とを橋渡しするのかもしれない、という仮説も置いています。
 
 この見方が役に立つ場面として、pjdhiro は、プロジェクトを発注する側の人の視点と、不安が湧いたときに、焦りや責任の回避という守りに頼らずに向き合いたい場面を挙げています（「[Love駆動開発と呼びたいもの β](love-driven-dev.html#ldd-scenes)」）。
 
