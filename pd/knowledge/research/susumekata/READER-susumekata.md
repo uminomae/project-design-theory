@@ -279,17 +279,16 @@ pjdhiro は、ここに一つの仮説を置いています。経営学が対象
 
 ### 段階ごとに、この営みはどう捉えられうるか
 
-<a id="ps-stages"></a>同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[精神の発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」）。プロジェクトデザインの営みも、何をおそれ、何を良い進め方と見るかによって、違う形に見えるのかもしれません。各章に添えた「こう読まれることもある」は、段階の名を出さずに並べた読まれ方です。この表は、それを段階の側から並べ直したものです。
+<a id="ps-stages"></a>同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[精神の発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」）。プロジェクトデザインの営みも、何をおそれ、何を良い進め方と見るかによって、違う形に見えるのかもしれません。
 
 表の中身は推測です。「（原典）」と付けた列は、成人の発達の研究者クック＝グロイターの 2013 年の論文の記述を短くしたもので、「（推測）」と付けた列は、それをプロジェクトデザインに当てた Claude の推測です。研究者がプロジェクトデザインについて書いたものではありません。段階の上下は、優劣ではありません（「[精神の発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。表は、読む人がどの段階にいるかを決めるためのものでもありません。一人の中にも、いくつもの行の見え方があり、場面によって前に出るものが移るのかもしれません。
 
-おそれの列は一言だけにしています。段階ごとの主な不安と防衛は「[精神の発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」に、構想の語の受け取られ方と先の時間の見え方は「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」の表にあります。構想の列は、その表の推測を一言に縮めて呼んでいます。
+段階ごとの主な不安と防衛は「[精神の発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」に、構想の語の受け取られ方と先の時間の見え方は「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」にあります。
 
 <div class="tablefit ks-stack">
 
 | 段階 | 何をおそれるか（原典） | 「構想」の語の受け取られ方（推測） | 良い進め方と、先の分からなさの扱い（原典） | プロジェクトデザインがどう見えうるか（推測） |
 |---|---|---|---|---|
-| 衝動 | まだ形にならない、漠とした脅かされる感じが、いつもあります（p.23）。 | 構想とはの表には無い段階です。先の像より、いま満たされるかどうかが前に出るのかもしれません。 | 今と過去の言い分けがまだ無く、自分で決めることが難しく、ほかの人の支えが要ります（p.23）。時間は、その瞬間だけの、流れの無いものとして経験されます（オファロン 2020、p.23）。 | 進め方を選ぶことそのものは、周りの人が担うものとして映るのかもしれません。 |
 | 自己保護 | 人に支配され、操られ、だまされることをおそれます（p.27）。 | 目の前で相手に呑まれないための手立てとして掴まれるのかもしれません。 | 考えと計画の人でなく、行動の人です（p.25）。決まりは、目先の得のためか、罰を避けるために守られます（p.25）。 | 進め方を選ぶ段は、先に動いて得をとる駆け引きに見えるのかもしれません。進め方を見直すことは、相手につけこまれる隙に感じられるのかもしれません。 |
 | 順応 | 集まりに属せないこと、仲間から追い出されることをおそれます（p.34）。 | 自分が属する集まりで示された筋書きとして、そのまま受け取られるのかもしれません。 | 決まりに沿って動きたがり（p.29）、自分で始める自由より、はっきりした指示と助言を好みます（p.34）。不確かさや揺れる気持ちは、まだ心に留めにくいとされます（p.31）。 | 正しい進め方は「ここでのやり方」で、進め方を選び直すことは、決まりを外れることに見えるのかもしれません。 |
 | 専門家 | 見つけたばかりの自分らしさと、いまの確かさを失うことをおそれます（p.40）。 | 自分の腕と正しさで描く筋として掴まれるのかもしれません。 | 正しいことをするより、物事を正しく、きちんとすることに目が向きます（p.37）。手順を磨き、効率を上げることを得意とし、ほかのやり方でもうまくできるとは、まだ思い描きにくいとされます（p.38）。 | 進め方のデザインは、手順を磨く技術として掴まれやすいのかもしれません。ほかの進め方と並べられると、自分のやり方が崩されるように感じられるのかもしれません。 |
@@ -297,7 +296,7 @@ pjdhiro は、ここに一つの仮説を置いています。経営学が対象
 | 多元 | 達成者の競争へ吸い戻されることや、一方的と見られることをおそれて、先に立って決められなくなることがあります（pp.58–59）。 | 知りえない先についての、仮の像になるのかもしれません。 | 関心は、成果や納品物から、過程と関係と、要素どうしの直線でない影響へ移ります（p.57）。過去は過ぎ去り、未来は本当には知りえない、と見ます（p.61）。 | 進め方そのものを見ることは、近しく感じられるのかもしれません。その一方で、決めて進める段が、誰かを押さえつける動きに見え、止まりやすいのかもしれません。 |
 | 戦略家 | 自分の可能性を果たせないこと、大切にする原理に沿って生きられないこと、勇気を失うことをおそれます（p.72）。 | 未来は知りえないと見たうえで、像をもう一度持つ形になるのかもしれません。 | 歴史の視野と一生の見通しで、長い傾向を見ます（pp.62–63）。統制の限りを知ったうえで（p.64）、逆説と解けない問いを、状況の見積もりの一部として抱えます（p.71）。 | 予測と適応を場面ごとに組み合わせ、進め方を見直し続ける入れ子が、そのまま進め方の考え方として受け取られるのかもしれません。 |
 | 構成への気づき | ほとんど誰にも理解されないことをおそれます（p.85）。 | 構想を、人が作った物語として見るのかもしれません。 | 行き渡った先の分からなさが、この段階の特徴の一つとされます（p.76）。芽が出るまで長くかかる、あるいは出ないかもしれない種をまくことも、することの一部になります（p.84）。 | 計画も構想も、目的や直線の時間と同じく、人が作ったものとして見えるのかもしれません。それでも、種をまくように進め方を置くのかもしれません。 |
-| ユニティブ | この段階の主な不安の項目は、原典には見当たりません。 | 構想とはの表には無い段階です。先の像も、いまのこの瞬間の中にあるものとして受け取られるのかもしれません。 | 地球の過去と未来を、この瞬間の一部として含む時間の枠で動きます（p.89）。目標に届くことに過剰な緊張を作らず、成果に執着しないことが、要るところでの、より直接で力のある行為を許す、とされます（p.88）。ほかの段階の人からは、目標に十分に関わっていないように見えることもあります（p.88）。 | 進め方を選ぶことも対処も、起きていることを見守る中で行われるのかもしれません。 |
+| ユニティブ | 原典は、この段階の主な不安を挙げていません。 | 先の像も、いまのこの瞬間の中にあるものとして受け取られるのかもしれません。 | 地球の過去と未来を、この瞬間の一部として含む時間の枠で動きます（p.89）。目標に届くことに過剰な緊張を作らず、成果に執着しないことが、要るところでの、より直接で力のある行為を許す、とされます（p.88）。ほかの段階の人からは、目標に十分に関わっていないように見えることもあります（p.88）。 | 進め方を選ぶことも対処も、起きていることを見守る中で行われるのかもしれません。 |
 
 </div>
 
@@ -305,14 +304,13 @@ pjdhiro は、ここに一つの仮説を置いています。経営学が対象
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。pp.23, 25, 27, 29, 31, 34, 37–38, 40–42, 48, 50, 57–59, 61–64, 71–72, 76, 84–85, 88–89。頁は論文の刷りの頁）／O'Fallon (2020) [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf), *Integral Review* 16(1)（本文で確認。p.23。頁は雑誌の刷りの頁）。段階の名と順は「[精神の発達段階とは](developmental-stages.html)」の最初の章の表と同じです。
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。pp.25, 27, 29, 31, 34, 37–38, 40–42, 48, 50, 57–59, 61–64, 71–72, 76, 84–85, 88–89。頁は論文の刷りの頁）。段階の名と順は「[精神の発達段階とは](developmental-stages.html)」の最初の章の表と同じです。
 
 </details>
 
 <details><summary>詳しく — 原文</summary>
 
-- Cook-Greuter (2013) p.23（衝動）：「Main anxiety: not yet differentiated out. A constant and vague sense of threat and insecurity is ever-present.」「They need legal guardians as they cannot make decisions for themselves.」
-- p.25（自己保護）：「They are people of action, not of thought and planning.」「Rules are recognized, but mostly followed for immediate advantage or to avoid punishment.」
+- Cook-Greuter (2013) p.25（自己保護）：「They are people of action, not of thought and planning.」「Rules are recognized, but mostly followed for immediate advantage or to avoid punishment.」
 - p.27（自己保護）：「Self-protective people are always fearful that someone else is trying to dominate, control or deceive them.」
 - p.29（順応）：「They now actively want to play by the rules.」
 - p.31（順応）：「Uncertainty and conflicting feelings cannot yet be registered as they threaten the very being of a Conformist.」
@@ -335,7 +333,6 @@ pjdhiro は、ここに一つの仮説を置いています。経営学が対象
 - p.85（構成への気づき）：「Fearing that almost nobody understands them in their complexity」
 - p.88（ユニティブ）：「create no undue tension around goal achievement. Rather than being passive, the non-attached, impersonal stance allows for greater and more direct and powerful action where action is needed.」「may be perceived as “aloof,” as not enough engaged in the goals, pursuits, concerns of common humanity」
 - p.89（ユニティブ）：「They operate within an expanded time frame which includes all of earth’s history and its future as a part of this moment.」
-- O'Fallon (2020) p.23：「we experience “in-the-moment” timelessness at 1.0 Impulsive and 1.5 Egocentric.」
 
 日本語の筋は、原文から Claude が訳したものです。
 
