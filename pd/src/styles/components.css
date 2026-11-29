@@ -240,13 +240,31 @@
     outline: none;
 }
 
-.site-search__how {
-    margin-top: 0.25rem;
+.site-search__head {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
 }
 
-/* 押すと何が起きるか：字の代わりに丸の中の ? だけを出す（名前は aria-label） */
-.site-search__how > .site-search__how-summary::before {
-    content: none;
+/* 押すと何が起きるか：題の隣の丸の中の ?。押すと説明が浮いて出る（popover。外を押すか Esc で閉じる） */
+.site-search__how-btn {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0;
+    border: none;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+    opacity: 0.85;
+}
+
+.site-search__how-btn:hover,
+.site-search__how-btn:focus-visible {
+    opacity: 1;
 }
 
 .site-search__how-icon {
@@ -262,8 +280,39 @@
     line-height: 1;
 }
 
-.site-search__how[open] > .site-search__how-summary {
-    opacity: 1;
+.site-search__how-pop {
+    width: min(36rem, calc(100vw - 32px));
+    max-height: calc(100vh - 64px);
+    overflow: auto;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--glass-border-soft);
+    border-radius: 12px;
+    background: var(--glass-bg-strong);
+    color: var(--ink);
+    box-shadow: var(--glass-shadow-modal);
+    font-size: 0.9rem;
+}
+
+.site-search__how-pop ul {
+    padding-left: 1.2rem;
+    margin: 0;
+}
+
+.site-search__how-pop::backdrop {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+/* HOME の題の隣の i（このサイトについて） */
+.hero-title-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 1rem;
+}
+
+.hero-title-row .about-trigger {
+    flex: none;
+    margin-top: 0;
+    margin-bottom: 0.4rem;
 }
 
 .site-search__note {
