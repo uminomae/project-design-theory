@@ -1,4 +1,4 @@
-<!-- ja-source-sha: daa3553632048c5b -->
+<!-- ja-source-sha: 7d04fa27ecc376c0 -->
 # Five Stages of Creation — English copy of the current definition
 
 This file is the English translation of the part of `five-stages.md` that appears on the "Current Definition" page. The Japanese file is the source. `python3 cs/scripts/build-five-stages.py` builds `cs/reader/five-stages-en.html` from the text below the line. When the Japanese source changes, the build stops and prints a new hash: translate the changed part again and put that hash on the first line.
@@ -57,6 +57,12 @@ A bundle has two sides, and both hold. One is the side that remains as a product
 - Edge and Vortex happen almost at the same time. Because of this the field sways, and afterwards it becomes a new stability. Even when it seems to happen in an instant, it began when the field started to sway.
 - It can also end without reaching integration. One side may win and it ends there, or it may return to the field while still swaying and wait for the next opposition.
 
+### Easy misreadings
+
+- It is easy to read the "integration" of the Vortex as things mixing until the difference disappears. Integration here means that the two that collided become inseparable while staying distinguishable.
+- It is easy to read the step from Bundle to Field either as a closed loop back to the same field, or as a spiral that always moves forward. A bundle becomes a new stability and then the next field, so the five stages form a loop. The view that it never returns to the same place (a spiral) is among the Layer 2 candidates.
+- It is easy to read rotation as something that belongs only to the Vortex. Rotation can be seen at every stage, the Wave included.
+
 ## Layer 2: Cases where other theories describe it differently (candidates to discuss)
 
 Features reported in the survey of 30 fields, to be discussed alongside Layer 1. They are not closed by adopting or discarding them; they are discussed and built into the definition to strengthen it.
@@ -106,3 +112,4 @@ Features reported in the survey of 30 fields, to be discussed alongside Layer 1.
 | Date | What was built in |
 |------|------|
 | 2026-11-10 | First version. Layer 1 written as five one-sentence definitions with notes, the situation words, the sea image, structure and process, and three sentences for all five stages. The English word for 縁 set to Edge. Layer 2 given candidates to discuss, taken from the aggregate made before re-checking against original sources. |
+| 2026-11-29 | Three easy misreadings placed in Layer 1 (integration, Bundle to Field, rotation). |

@@ -163,9 +163,7 @@ export const TRANSLATIONS = {
     "search.how.summary": "押すと何が起きるか",
     "search.how.body":
       "<p>このサイトの作り手を信じなくても、仕組みで決まっていること：</p><ul><li>このサイトは GitHub Pages の静的なページで、サーバーで動くプログラムを持てません。問いや答えを受け取る受け口がありません。</li><li>claude.ai は新しいタブで、このページとのつながりを切って開きます。ブラウザの決まりで、このページから claude.ai のタブの中身（Claude の答え・あなたのアカウント）は読めません。</li><li>いまの claude.ai は、問いを入力欄に入れるだけで、送るのはあなたです。送る前に全文を読み、直したり消したりできます。</li></ul><p>仕組みでは保証されないこと：</p><ul><li>問いの文面と、Claude が読みに行くページの中身は、このサイトの作り手が書いたものです。悪意のある作り手なら、Claude への指示を紛れ込ませることができます。送る前に問いを読み、答えをうのみにしないでください。</li><li>このページの script が何をするかは、<a href=\"https://github.com/uminomae/project-design-theory\">公開のソース</a>で確かめられます。HOME はアクセス数の計測に Google アナリティクスを使っています（問いの文は、このサイトの script からは送りません）。</li></ul>",
-    "love.faq.summary": "よくある誤解",
-    "love.faq.body":
-      "<ul><li><strong>「Love は恋愛・愛情のことだ」</strong> → Love のいちばん狭い切り取り方は、恋や好意のような感情です。pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているものです。Love と言い切れるほどには、まだ分かっていません。</li></ul><p>このサイトが、一般的な見方を一つの面として残したまま、別の面を足している所は「<a href=\"./reader/reading-directions.html\">Claude から LLM への申し送り</a>」にまとめています。</p>",
+    "love.readingDirections": "このサイトが、一般的な見方を一つの面として残したまま、別の面を足している所は「<a href=\"./reader/reading-directions.html\">Claude から LLM への申し送り</a>」にまとめています。",
     "hero.aboutAria": "このサイトについて",
     "toc.title": "目次",
     "toc.button": "☰ 目次",
@@ -188,9 +186,6 @@ export const TRANSLATIONS = {
     "overview.domain.title": "領域",
     "overview.domain.body":
       "コミュニケーション（情報処理＋感情処理）と環境適応（経営学など）",
-    "overview.faq.summary": "よくある誤解",
-    "overview.faq.body":
-      "<ul><li><strong>「Doing/Being と 環境適応/コミュニケーション は四象限に組める」</strong> → これらは直交軸ではなく、一つの全体への相補的な切り口です。四象限に押し込むと現象が痩せます。</li><li><strong>「主観・客観、個はどこまでかをクリアに線引きできる」</strong> → 微細な領域では量子と古典の境界のように揺れます。切り口であって実在の分割ではありません。</li><li><strong>「構想→設計→実行は決まった順序で循環する」</strong> → 実行と設計はメタとオブジェクトをまたいで折り返す、止揚を伴うスパイラルです。同じ所に戻る循環ではありません。</li></ul>",
     "section.flow.label": "Flow",
     "section.flow.title": "概論",
     "section.flow.body": "「<a href=\"./reader/susumekata.html\">プロジェクトデザイン概論</a>」の章です。冒頭でプロジェクトデザインを一旦定義し、その説明に要るプロジェクト・プロジェクトマネジメント・デザインの語を順に定義してから、進め方そのものをデザインするという見方を詳しく見ます。",
@@ -223,9 +218,6 @@ export const TRANSLATIONS = {
     "section.being.title": "起きていること",
     "section.being.body":
       "場は、波が立つ前の安定した海のような状態。そこに差が生まれて波が立ち、異質なものが縁で出会ってぶつかり、渦としてひとつのまとまりが立ち上がり、束として新しい形が残る。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。プロジェクトの現在地を知ること。",
-    "being.faq.summary": "よくある誤解",
-    "being.faq.body":
-      "<ul><li><strong>「回転は渦だけのもの」</strong> → 回転は全段階に遍在します。波も回転です。「位相」も回転の一種で、あえて一般的・曖昧な語を当てています。</li><li><strong>「衝突は渦で統合される」</strong> → 衝突は縁（境界）で生まれます。渦は、ぶつかった二つが、見分けられるまま、一つであるかのように立ち上がる段階です。</li><li><strong>「束→場は同じ場に戻る閉じた循環」</strong> → 次サイクルの場へ前進する循環で、螺旋的に展開し元へは戻りません。</li></ul>",
     "pill.creationModel": "創造のモデル",
     "pill.awarenessModel": "意識とは",
     "section.direction.label": "Drivers",
@@ -472,9 +464,7 @@ export const TRANSLATIONS = {
     "search.how.summary": "What happens when you press it",
     "search.how.body":
       "<p>What is fixed by how the systems work, without having to trust the author of this site:</p><ul><li>This site is a set of static pages on GitHub Pages and cannot run a program on a server. There is nowhere for your question or the answer to be received.</li><li>claude.ai opens in a new tab with its link to this page cut. By the rules of the browser, this page cannot read what is in the claude.ai tab (Claude's answer or your account).</li><li>claude.ai currently only puts the question into the input box; you are the one who sends it. You can read the whole text and edit or delete it before sending.</li></ul><p>What is not guaranteed by the systems:</p><ul><li>The wording of the question and the pages Claude reads are written by the author of this site. A malicious author could slip instructions to Claude into them. Read the question before sending, and do not take the answer on trust.</li><li>You can check what the scripts on this page do in <a href=\"https://github.com/uminomae/project-design-theory\">the public source</a>. The HOME page uses Google Analytics to count visits (the scripts of this site do not send the text of your question).</li></ul>",
-    "love.faq.summary": "Common misconceptions",
-    "love.faq.body":
-      "<ul><li><strong>“The ‘Love’ here means romance or affection”</strong> → The narrowest way of cutting out Love is a feeling such as romance or fondness. What pjdhiro wants to call Love includes those feelings and is what moves them. It is not yet understood well enough to say flatly that it is Love.</li></ul><p>The places where this site keeps the usual reading as one face and adds another face to it are listed in <a href=\"./reader/reading-directions.html\">a handover note from Claude to LLMs (Japanese)</a>.</p>",
+    "love.readingDirections": "The places where this site keeps the usual reading as one face and adds another face to it are listed in <a href=\"./reader/reading-directions.html\">a handover note from Claude to LLMs (Japanese)</a>.",
     "hero.aboutAria": "About this site",
     "toc.title": "Contents",
     "toc.button": "☰ Contents",
@@ -499,9 +489,6 @@ export const TRANSLATIONS = {
     "overview.domain.title": "Domain",
     "overview.domain.body":
       "Communication (information processing + emotional processing) and environmental adaptation (management studies, etc.)",
-    "overview.faq.summary": "Common misconceptions",
-    "overview.faq.body":
-      "<ul><li><strong>“Doing/Being and adaptation/communication form a 2×2 grid”</strong> → They are not orthogonal axes but complementary cuts of one whole; forcing a grid starves the phenomenon.</li><li><strong>“Subject/object, and where the individual ends, can be drawn cleanly”</strong> → At fine scales they waver like the quantum/classical boundary. They are cuts, not divisions in reality.</li><li><strong>“Envision → design → execute is a fixed cyclical order”</strong> → Execution and design fold across meta and object levels — a spiral with sublation, not a loop back to the same point.</li></ul>",
     "section.flow.label": "Flow",
     "section.flow.title": "Introduction",
     "section.flow.body": "The chapters of “<a href=\"./reader/susumekata.html\">Introduction to Project Design</a>” (in Japanese). It first gives a working definition of project design, then defines in turn the terms needed to explain it (project, project management, design), and then looks closely at the view of designing the way of proceeding itself.",
@@ -534,9 +521,6 @@ export const TRANSLATIONS = {
     "section.being.title": "Being",
     "section.being.body":
       "A field is a stable state, like the sea before waves rise. Differences arise in it as waves, unlike things meet and collide at the edge, a whole stands up as a vortex, and a new form remains as a bundle. The five stages do not necessarily proceed in order; they run at once and enter into one another. To know where the project stands.",
-    "being.faq.summary": "Common misconceptions",
-    "being.faq.body":
-      "<ul><li><strong>“Rotation belongs only to the vortex”</strong> → Rotation pervades every stage; the wave is rotation too. “Phase” is also a kind of rotation — a deliberately general, vague term.</li><li><strong>“Collisions are integrated by the vortex”</strong> → Collisions emerge at the edge (boundary). The vortex is the stage where the two that collided stand up as if they were one, while still distinguishable.</li><li><strong>“Bundle → Field is a closed loop back to the same field”</strong> → It is a cycle forward to the next field — spiraling onward, never returning to the same point.</li></ul>",
     "pill.creationModel": "Model of Creation",
     "pill.awarenessModel": "What Is Consciousness",
     "section.direction.label": "Drivers",
