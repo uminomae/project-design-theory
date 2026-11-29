@@ -244,6 +244,28 @@
     margin-top: 0.25rem;
 }
 
+/* 押すと何が起きるか：字の代わりに丸の中の ? だけを出す（名前は aria-label） */
+.site-search__how > .site-search__how-summary::before {
+    content: none;
+}
+
+.site-search__how-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.4rem;
+    height: 1.4rem;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    font-size: 0.8rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.site-search__how[open] > .site-search__how-summary {
+    opacity: 1;
+}
+
 .site-search__note {
     margin: 0.5rem 0 0;
     font-size: 0.8rem;
