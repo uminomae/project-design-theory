@@ -9,10 +9,13 @@ export function createModalRouter({
     exploreModal,
     howtoModal,
     knowledgeModal,
+    shelfMoreModal,
+    shelfOverflow,
     slideViewer,
     slidesModal,
 }) {
     let activeKnowledgeKey = null;
+    let shelfMoreOpener = null;
 
     async function openAbout({ pushHistory = true } = {}) {
         const loaded = await contentLoader.loadAboutContent(getCurrentLang());
@@ -111,6 +114,10 @@ export function createModalRouter({
             if (aboutModal.isOpen()) {
                 revealAboutContent(aboutBody);
             }
+        }
+
+        if (shelfOverflow) {
+            shelfOverflow.refresh();
         }
 
         if (knowledgeModal.isOpen() && activeKnowledgeKey) {
@@ -233,7 +240,66 @@ export function createModalRouter({
         }
     }
 
+    // 棚の「その他（N 件）」のモーダル（?shelf=<棚の鍵>）。開いたら閉じるボタンへ、閉じたら押したボタンへフォーカスを戻す
+    function openShelfMore(key, { pushHistory = true } = {}) {
+        if (!shelfMoreModal || !shelfOverflow || !shelfOverflow.has(key)) return;
+        closeAbout({ updateHistory: false });
+        closeKnowledge({ updateHistory: false });
+        closeHowto({ updateHistory: false });
+        closeExplore({ updateHistory: false });
+        if (!shelfOverflow.render(key)) return;
+        const active = document.activeElement;
+        shelfMoreOpener = active instanceof HTMLElement && !shelfMoreModal.element?.contains(active)
+            ? active
+            : shelfOverflow.buttonFor(key);
+        shelfMoreModal.open();
+        // 開いた直後は visibility の切り替えの途中でフォーカスが乗らないことがあるので、次の描画で閉じるボタンへ
+        const closeButton = shelfMoreModal.element?.querySelector('.modal__close');
+        if (closeButton) {
+            closeButton.focus();
+            requestAnimationFrame(() => {
+                if (shelfMoreModal.isOpen() && document.activeElement !== closeButton) closeButton.focus();
+            });
+            setTimeout(() => {
+                if (shelfMoreModal.isOpen() && !shelfMoreModal.element.contains(document.activeElement)) closeButton.focus();
+            }, 120);
+        }
+
+        if (pushHistory && getSearchParams().get('shelf') !== key) {
+            updateSearchParams(
+                { shelf: key, explore: null, about: null, knowledge: null, howto: null },
+                { state: { modal: 'shelf', key } },
+            );
+        }
+    }
+
+    function closeShelfMore({ updateHistory = true } = {}) {
+        if (!shelfMoreModal || !shelfMoreModal.isOpen()) {
+            return;
+        }
+
+        shelfMoreModal.close();
+        shelfOverflow.clear();
+        const opener = shelfMoreOpener;
+        shelfMoreOpener = null;
+        if (opener && document.contains(opener)) opener.focus();
+
+        if (!updateHistory) {
+            return;
+        }
+
+        if (getSearchParams().has('shelf')) {
+            if (history.state?.modal === 'shelf') {
+                history.back();
+                return;
+            }
+
+            updateSearchParams({ shelf: null }, { replace: true });
+        }
+    }
+
     function handleEscape() {
+        closeShelfMore();
         closeExplore();
         closeSlides();
         closeHowto();
@@ -285,6 +351,16 @@ export function createModalRouter({
         } else {
             closeSlides({ updateHistory: false });
         }
+
+        const shelfKey = params.get('shelf');
+
+        if (shelfKey && shelfOverflow?.has(shelfKey)) {
+            if (!shelfMoreModal.isOpen() || shelfOverflow.activeKey() !== shelfKey) {
+                openShelfMore(shelfKey, { pushHistory: false });
+            }
+        } else {
+            closeShelfMore({ updateHistory: false });
+        }
     }
 
     async function hydrateFromLocation() {
@@ -316,6 +392,13 @@ export function createModalRouter({
             history.replaceState({ modal: 'slides' }, '', window.location.href);
             await openSlides({ pushHistory: false });
         }
+
+        const shelfKey = params.get('shelf');
+
+        if (shelfKey && shelfOverflow?.has(shelfKey)) {
+            history.replaceState({ modal: 'shelf', key: shelfKey }, '', window.location.href);
+            openShelfMore(shelfKey, { pushHistory: false });
+        }
     }
 
     function preloadSlides() {
@@ -329,16 +412,19 @@ export function createModalRouter({
         closeExplore,
         closeHowto,
         closeKnowledge,
+        closeShelfMore,
         closeSlides,
         handleEscape,
         handleLanguageChange,
         handlePopState,
         hydrateFromLocation,
+        isShelfMoreOpen: () => Boolean(shelfMoreModal?.isOpen()),
         isSlidesOpen: () => slidesModal.isOpen(),
         openAbout,
         openExplore,
         openHowto,
         openKnowledge,
+        openShelfMore,
         openSlides,
         preloadSlides,
     };

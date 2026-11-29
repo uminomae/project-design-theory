@@ -24,6 +24,14 @@ export function bindAppEvents({ i18n, menuController, modalRouter, slideViewer }
             slides: () => modalRouter.openSlides(),
         };
 
+        const shelfMoreTrigger = target.closest('[data-shelf-more]');
+        if (shelfMoreTrigger) {
+            event.preventDefault();
+            menuController.close();
+            modalRouter.openShelfMore(shelfMoreTrigger.dataset.shelfMore);
+            return;
+        }
+
         const openTrigger = target.closest('[data-modal-open]');
         if (openTrigger) {
             event.preventDefault();
@@ -37,6 +45,7 @@ export function bindAppEvents({ i18n, menuController, modalRouter, slideViewer }
             about: () => modalRouter.closeAbout(),
             explore: () => modalRouter.closeExplore(),
             knowledge: () => modalRouter.closeKnowledge(),
+            shelf: () => modalRouter.closeShelfMore(),
             howto: () => modalRouter.closeHowto(),
             slides: () => modalRouter.closeSlides(),
         };
@@ -93,6 +102,27 @@ export function bindAppEvents({ i18n, menuController, modalRouter, slideViewer }
     function handleKeydown(event) {
         if (event.key === 'Escape') {
             modalRouter.handleEscape();
+            return;
+        }
+
+        // 棚の「その他」のモーダルが開いているあいだは、Tab のフォーカスをモーダルの中で回す
+        if (event.key === 'Tab' && modalRouter.isShelfMoreOpen()) {
+            const panel = document.querySelector('#shelf-more-modal .modal__panel');
+            const focusables = panel ? Array.from(panel.querySelectorAll('a[href], button:not([disabled])')) : [];
+            if (focusables.length) {
+                const first = focusables[0];
+                const last = focusables[focusables.length - 1];
+                if (!panel.contains(document.activeElement)) {
+                    event.preventDefault();
+                    first.focus();
+                } else if (event.shiftKey && document.activeElement === first) {
+                    event.preventDefault();
+                    last.focus();
+                } else if (!event.shiftKey && document.activeElement === last) {
+                    event.preventDefault();
+                    first.focus();
+                }
+            }
             return;
         }
 

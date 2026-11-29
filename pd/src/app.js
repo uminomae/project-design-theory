@@ -9,6 +9,7 @@ import { createHomeToc } from './ui/home-toc.js';
 import { createI18n, detectLang } from './ui/i18n.js';
 import { createMenuController, renderSiteMenu } from './ui/menu.js';
 import { createModalController } from './ui/modal.js';
+import { createShelfOverflow } from './ui/shelf-overflow.js';
 import { createSlideViewer } from './ui/slide-viewer.js';
 import { bindSiteSearch } from './ui/site-search.js';
 
@@ -29,6 +30,7 @@ const aboutModal = createModalController(dom.aboutModalElement);
 const howtoModal = createModalController(dom.howtoModalElement);
 const exploreModal = dom.exploreModalElement ? createModalController(dom.exploreModalElement) : null;
 const knowledgeModal = createModalController(dom.knowledgeModalElement);
+const shelfMoreModal = dom.shelfMoreModalElement ? createModalController(dom.shelfMoreModalElement) : null;
 const slidesModal = createModalController(dom.slidesModalElement);
 
 const slideViewer = createSlideViewer({
@@ -60,6 +62,11 @@ renderSiteMenu({
 });
 i18n.applyTranslations(dom.menuElement, i18n.getCurrentLang());
 
+// 棚（モジュールの木）が 10 件を超えたら、残りを「その他（N 件）」のモーダルへ
+const shelfOverflow = shelfMoreModal
+    ? createShelfOverflow({ modalElement: dom.shelfMoreModalElement, translate: (key) => i18n.translate(key) })
+    : null;
+
 const contentLoader = createContentLoader({
     aboutBody: dom.aboutBody,
     knowledgeBody: dom.knowledgeBody,
@@ -76,6 +83,8 @@ modalRouter = createModalRouter({
     exploreModal,
     howtoModal,
     knowledgeModal,
+    shelfMoreModal,
+    shelfOverflow,
     slideViewer,
     slidesModal,
 });

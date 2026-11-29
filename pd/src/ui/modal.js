@@ -64,6 +64,7 @@ export function createModalController(rootElement) {
 
     return {
         close,
+        element: rootElement,
         isOpen,
         open,
     };
