@@ -42,6 +42,7 @@
       題は行き先のページの題のまま。説明は一行で、何の問いに答えるか・何をするページか。兄弟の探究のサイトの名前と一文は docs/site-intros.md から写す。ガイド文を繰り返さない。
     ・探索ログのカード（a.log-card）：問いの読み物を一問一答（問い・今の答え・ページの題）で並べる。役が違うので、カードの形は同じまま問いと答えの印を付ける。HOME には最初の数枚、残りは「ほかの探索ログを開く」の窓。新しく置いたものから。
     ・棚（.shelf-group・.card-sub と、その下の木）：モジュール（一つの主題を一ページにまとめたページ）の置き場。主な入口ではなく一覧なので、カードにせず題を一行ずつ並べる。親の下の子は一段下げる。見出しは並びのページか親のページへのリンク。「目次」「ポータル」の札や説明の文を付けない。
+    ・棚の残り（button.shelf-more とモーダル #shelf-more-modal。src/ui/shelf-overflow.js）：一つの棚が 10 件を超えたら、先頭の 10 件だけを出し、残りを「その他（N 件）」から開く。件は木の行を上から数え、子も一件。並びの順は変えない。隠すのは JavaScript が付けるクラスだけにし、棚の HTML には全件を置いたまま（noscript と機械向けの読み取りで全件が読めるように）。
     ・白いカード（.card.glow-card）：定義・射程・領域と、行動原理・環境適応・コミュニケーション。論の枠そのもので、リンクではない。白い地を敷いて、透明なカードと見分ける。直しは論の組み立ての判断。
     ・流れの図のコンテナ（figure.pd-flow）：定義の章の、思考のフローと経験のフロー（かもしれない）の二段と、その添え書き（figcaption）。ほかの部品と役が違う：論の枠（白いカード）でも、入口（透明なカード）でも、案内の文でもなく、定義の動きを一枚の図として見せる。
       置き場は白いカードのすぐ下。見た目は、白い地を敷かずに細い枠で囲む（白いカードと見分け、図として一つにまとめる）。段の中は、動きの語を枠付きの丸い札で矢印でつなぐ。札はリンクではない。添え書きは小さめの字で、二つの段の関係だけを書く。語の定義の積み上げを流れとして並べない。
@@ -735,6 +736,7 @@
             <p>プロジェクトデザインとは、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。PMBOK などの既存の手法を選んで当てはめるだけでなく、「このプロジェクトをどう進め、どう管理するか」を設計の対象にします。</p>
             <p>PMBOK 第7版が扱う環境適応（物質的条件）は前提知として使い、置き換えません。そのうえで Doing（やること）の計画と管理に Being（起きていること）を加え、コミュニケーションを情報処理と感情処理に分けて、とくに感情処理（情動伝染、感情メタ認知、心理的境界、受容）を設計対象にします。主な対象は営利・非営利の事業で、研究や人生など目的を持って構想・意思決定・実行・調整を繰り返す営みにも枠組みを当てられます。</p>
             <p>Project design is the work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Rather than just picking an existing method such as PMBOK and applying it, it treats "how this project should be run and managed" as a design object. It takes the environmental adaptation covered by PMBOK 7th edition as a premise, adds Being (what is happening) to Doing (what we do), splits communication into information processing and emotional processing, and focuses on emotional processing as a design concern.</p>
+            <p>HOME のモジュールの木（棚）は、一つの群が 10 件を超えると、画面では先頭の 10 件だけを出し、残りを「その他」のボタンから開きます。この HTML の棚には全件が入っています。On HOME, a module tree with more than 10 entries shows its first 10 and opens the rest from a "More" button; this HTML lists every entry.</p>
             <h2>プロジェクトデザイン概論</h2>
             <p>プロジェクトデザインの概論のページ: <a href="./reader/susumekata.html">reader/susumekata.html</a>。冒頭でプロジェクトデザインを、プロジェクトの形と進め方そのものを構想し、設計し、進めながら作り直していく営みと一旦定義し、その説明に要る語として、プロジェクト（PMI の定義）・プロジェクトマネジメント（予測型と適応型・計画とは）・デザイン（まだ無いものを思い描き組み立てる働き）を順に定義する。そのうえで、進め方そのものを入れ子のように構想する見方を、Doing・Being・Falling の三つの視点と、考える順番（構想 → 設計 → 実行）・経験する順番（Falling → Being → Doing）の対比で詳しく見る。心理学（計画の見積もりの甘さ）と、日本の学術の区分と「プロジェクトデザイン」の語の使われ方（JICA の PDM・欧州委員会の PCM 指針・金沢工業大学ほか）は、その章の補足に置く。章ごとに「こう読まれることもある」を添える。章：<a href="./reader/susumekata.html#ps-intro">プロジェクトデザインとは</a>／<a href="./reader/susumekata.html#ps-project">プロジェクトとは</a>／<a href="./reader/susumekata.html#ps-pm">プロジェクトマネジメントとは</a>／<a href="./reader/susumekata.html#ps-design">デザインとは</a>／<a href="./reader/susumekata.html#ps-how">進め方そのものをデザインする</a>／<a href="./reader/susumekata.html#ps-matome">まとめと、さらに学ぶために</a>。</p>
             <h2>About — Project Design</h2>
@@ -832,6 +834,23 @@
                     <span class="log-card__page" data-i18n-key="log.waveVortex.t">波間の渦（創造とは）</span>
                 </a>
             </div>
+        </div>
+    </div>
+
+    <!-- Shelf More Modal（棚が 10 件を超えたときの残り。中身は src/ui/shelf-overflow.js が棚から写す。HTML の棚には全件が入ったまま） -->
+    <div id="shelf-more-modal" class="modal modal--howto" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="shelf-more-modal-title" aria-describedby="shelf-more-modal-count">
+        <div class="modal__backdrop" data-modal-close="shelf"></div>
+        <div class="modal__panel modal__panel--howto">
+            <div class="howto-modal__header">
+                <div class="shelf-more-modal__head">
+                    <h2 id="shelf-more-modal-title"></h2>
+                    <p id="shelf-more-modal-count" class="shelf-more-modal__count"></p>
+                </div>
+                <button class="modal__close" type="button" data-modal-close="shelf" data-i18n-aria-label-key="modal.close" aria-label="閉じる">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                </button>
+            </div>
+            <div id="shelf-more-body" class="howto-modal__body shelf-more-modal__body"></div>
         </div>
     </div>
 

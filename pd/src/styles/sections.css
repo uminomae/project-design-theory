@@ -423,3 +423,39 @@
     line-height: 1.8;
     margin: 0.8rem 0 0;
 }
+
+/* === 棚が 10 件を超えたら、残りは「その他（N 件）」のモーダルへ（2026-11-30・付箋 i20261129204000xx3）。
+   隠すのは src/ui/shelf-overflow.js が付けるクラスだけで、HTML には全件が入ったまま === */
+.shelf-group__list .shelf-overflow,
+.shelf-group__children.shelf-overflow-empty {
+    display: none;
+}
+
+.shelf-more-wrap {
+    margin: 0.9rem 0 0;
+}
+
+.shelf-more {
+    font-size: 0.88rem;
+}
+
+.shelf-more-modal__head {
+    min-width: 0;
+}
+
+.shelf-more-modal__count {
+    margin: 0.25rem 0 0;
+    font-size: 0.8rem;
+    color: var(--mid);
+}
+
+.shelf-more-modal__body .shelf-group__list,
+.shelf-more-modal__body .shelf-group__children {
+    color: var(--ink);
+}
+
+/* 残りの行の親（先頭の 10 件に入った親）は、つながりが分かるよう薄く残す */
+.shelf-more-modal__body .shelf-more__context > a,
+.shelf-more-modal__body .shelf-more__context > span {
+    opacity: 0.55;
+}
