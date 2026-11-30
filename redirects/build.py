@@ -3,14 +3,20 @@
 
     python3 redirects/build.py
 
-redirects/<今までの repo の名前>/ に index.html・404.html・README.md を書く。
-今までの repo を名前を変えて非公開にしたあと、同じ名前で公開 repo を作り直し、
-このディレクトリの中身だけを置いて Pages で出す（docs/BUILD-PLAN.md）。
+redirects/<今までの repo の名前>/ に、公開 repo に置いているものと同じ形の一式を書く。
+404.html・README.md・.nojekyll はここで、トップと主な旧 URL の転送ページは build-pages.py が
+対応表（redirect-map.tsv）から書く（index.html の形の正本は build-pages.py の PAGE だけ）。
+公開 repo には、このディレクトリの中身だけを置いて Pages で出す（docs/BUILD-PLAN.md）。
+ここで書くのは手元の写しで、公開 repo には何も送らない。
 
 404.html は、今までの URL の下の階層（/awareness-space/reader/x.html など）も、
 新しい場所の同じ階層へ送る。GitHub Pages は、無いページに 404.html を返すため。
 """
+import subprocess, sys
 from pathlib import Path
+
+if len(sys.argv) > 1:  # 引数は取らない。--help などで書き始めないように止める
+    sys.exit(__doc__)
 
 BASE = "https://uminomae.github.io/project-design-theory/"
 SITES = {
@@ -65,7 +71,9 @@ for repo, (sub, title) in SITES.items():
     out = root / repo
     out.mkdir(exist_ok=True)
     page = PAGE.format(title=title, dest=dest, repo=repo)
-    (out / "index.html").write_text(page, encoding="utf-8")
     (out / "404.html").write_text(page, encoding="utf-8")
     (out / "README.md").write_text(README.format(repo=repo, title=title, dest=dest), encoding="utf-8")
+    (out / ".nojekyll").touch()
     print(f"{repo} -> {dest}")
+sys.stdout.flush()
+subprocess.run([sys.executable, "-I", str(root / "build-pages.py"), str(root)], check=True)

@@ -3,7 +3,7 @@
 
     python3 -I redirects/build-pages.py [--wiki] <書き出す先> [今までの repo の名前 …]
 
-index.html と 404.html・README.md は build.py が作る。ここで作るのは、200 で返り、個別の
+404.html・README.md は build.py が作る（build.py は、終わりにこれを redirects/ に向けて走らせる）。ここで作るのは、200 で返り、個別の
 canonical を持ち、noindex の無いページ（トップの index.html を含む）。404.html には触らない。
 新しいページが noindex のものは作らない（404.html の転送のままにする）。wiki は --wiki を付けたときだけ作る。
 """
@@ -32,6 +32,8 @@ PAGE = """<!doctype html>
 
 root = Path(__file__).resolve().parent
 args = [a for a in sys.argv[1:] if a != "--wiki"]
+if not args or any(a.startswith("-") for a in args):  # --help などの名のディレクトリを作らない
+    sys.exit(__doc__)
 out = Path(args[0])
 repos = args[1:] or ["project-design", "creation-space", "kesson-space", "awareness-space"]
 count = dict.fromkeys(repos, 0)

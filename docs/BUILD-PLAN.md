@@ -17,7 +17,7 @@
 - 今までの公開ページ（`uminomae.github.io/project-design/` ほか四つ）は、転送元として残す。中身は持たず、新しい場所へのリンクと転送だけのシンプルなページにする。公開ページは公開 repo からしか出せない。また GitHub Pages の URL は repo の名前で決まる。なので、次の順で行う。（pjdhiro 2026-11-07）
   1. 今までの repo の名前を変え（アーカイブ用の名前は、末尾に `-archive` を付ける。例：`awareness-space-archive`）、非公開にする。
   2. 同じ名前（project-design ほか）で、中身のない公開 repo を作り直す。
-  3. `python3 redirects/build.py` で作った `redirects/<名前>/` の中身だけを置き、Pages で出す。今までの URL の下の階層も、新しい場所の同じ階層へ送る（404.html）。
+  3. `python3 redirects/build.py` で作った `redirects/<名前>/` の中身だけを置き、Pages で出す。トップと主な旧 URL は、一枚ずつの転送ページ（`redirects/build-pages.py`。0 秒の転送と canonical・noindex 無し）で送る。それ以外の今までの URL の下の階層も、新しい場所の同じ階層へ送る（404.html）。
 - リンクは一度に揃えない。徐々に更新していき、そのたびに要るリンクを張り直す。（pjdhiro 2026-11-07）
 
 ## サイトの骨格
