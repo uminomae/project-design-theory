@@ -33,7 +33,7 @@ PAGE = """<!doctype html>
 root = Path(__file__).resolve().parent
 args = [a for a in sys.argv[1:] if a != "--wiki"]
 out = Path(args[0])
-repos = args[1:] or ["project-design", "creation-space", "kesson-space"]
+repos = args[1:] or ["project-design", "creation-space", "kesson-space", "awareness-space"]
 count = dict.fromkeys(repos, 0)
 for line in (root / "redirect-map.tsv").read_text(encoding="utf-8").splitlines()[1:]:
     _old, file, dest, state, title = line.split("\t")
