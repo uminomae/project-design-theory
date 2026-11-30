@@ -194,7 +194,7 @@ export const TRANSLATIONS = {
     "doing.principles.item3": "状況に常に適応する",
     "doing.environment.title": "環境適応",
     "doing.environment.body":
-      "「PMBOK第7版」等に基づく物質的条件の整理。本サイトでは前提知とし、非物質的条件へ焦点を当てます。",
+      "「PMBOK第7版」等に基づく物質的条件の整理。本サイトでは、非物質的条件へ焦点を当てます。",
     "doing.communication.title": "コミュニケーション",
     "doing.communication.body":
       "情報処理と感情処理。心の反応を通じて感じ取る感情の側面を中心に扱います。",
@@ -503,7 +503,7 @@ export const TRANSLATIONS = {
     "doing.principles.item3": "Continuously adapt to the situation",
     "doing.environment.title": "Environmental Adaptation",
     "doing.environment.body":
-      "Organization of material conditions based on PMBOK 7th Edition, etc. This site treats these as prerequisite knowledge and focuses on non-material conditions.",
+      "Organization of material conditions based on PMBOK 7th Edition, etc. This site focuses on non-material conditions.",
     "doing.communication.title": "Communication",
     "doing.communication.body":
       "Information processing and emotional processing. We focus on the emotional aspects perceived through our inner responses.",
