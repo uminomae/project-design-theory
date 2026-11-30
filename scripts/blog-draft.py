@@ -58,7 +58,7 @@ def main():
 </style>
 <header class="bl-header">
   <div class="bl-header__inner">
-    <span class="bl-header__name">Blog</span>
+    <span class="bl-header__name">pjdhiro blog</span>
     <nav class="bl-header__nav" aria-label="見た目"><button type="button" class="bl-theme-toggle" data-bl-theme-toggle>暗く</button></nav>
   </div>
 </header>

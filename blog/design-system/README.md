@@ -42,6 +42,8 @@
 | `bl-page-title`・`bl-page-lede` | 一覧のページの題と添え書き |
 | `bl-filter`・`bl-input`・`bl-select`・`bl-chip` | 一覧の絞り込み。`bl-chip` は `aria-pressed="true"` で選んだ状態。タグの札は藍の丸い札、状態の札（`bl-chip--stage`）は墨の長四角で、形と色で分ける |
 | `bl-ask` | 欄の横の「Claude に聞く」。claude.ai のチャットを、問いと一覧の URL を入れて開く（`https://claude.ai/new?q=`）。読む人に claude.ai のアカウントが要る。キーも費用もこのサイトには要らない |
+| `bl-ask-group`・`bl-ask-help` | 「Claude に聞く」と、右隣の ?。? は、押すと何が起きるかを説明する窓（`bl-dialog`）を開く |
+| `bl-listbar` | カードのすぐ上の行。左に件数、右に並べ方（`bl-select`） |
 | `bl-cards`・`bl-card`（`__thumb`・`__date`・`__title`・`__lede`） | 記事のカード。題のリンクがカード全体を覆い、タグはその上で押せる |
 | `bl-empty` | 当てはまるものが無いとき |
 | `bl-post`（`__head`・`__title`・`__meta`・`__actions`・`__body`） | 記事。`__actions` は日付の下のボタン（解説を開く など） |

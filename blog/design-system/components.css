@@ -148,6 +148,35 @@
 .bl-ask__icon { flex: none; }
 .bl-ask:hover, .bl-ask:focus-visible { border-color: var(--bl-accent); color: var(--bl-accent); outline: none; }
 
+/* 「Claude に聞く」の右隣の ?。押すと何が起きるかの窓を開く。ボタンと離れて折り返さない */
+.bl-ask-group { display: inline-flex; align-items: center; gap: var(--bl-space-2); }
+.bl-ask-help {
+  font: inherit;
+  line-height: 1;
+  flex: none;
+  width: 1.9rem;
+  height: 1.9rem;
+  padding: 0;
+  color: var(--bl-ink-sub);
+  background: none;
+  border: 1px solid var(--bl-rule);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.bl-ask-help:hover, .bl-ask-help:focus-visible { color: var(--bl-accent); border-color: var(--bl-accent); outline: none; }
+
+/* カードのすぐ上の行：左に件数、右に並べ方 */
+.bl-listbar {
+  display: flex;
+  align-items: center;
+  gap: var(--bl-space-3);
+  margin-bottom: var(--bl-space-4);
+  font-family: var(--bl-font-ui);
+  font-size: var(--bl-size-sm);
+}
+.bl-listbar .bl-filter__status { flex: 1 1 auto; min-width: 0; }
+.bl-listbar .bl-select { flex: none; margin-left: auto; }
+
 /* タグの選び札。aria-pressed="true" で選んだ状態 */
 .bl-chip {
   font: inherit;
@@ -552,3 +581,6 @@ a.bl-tag:hover { background: var(--bl-accent); color: var(--bl-bg); }
 }
 .bl-dialog__close:hover { color: var(--bl-accent); border-color: var(--bl-accent); }
 .bl-dialog__body { padding: var(--bl-space-6) var(--bl-space-5) var(--bl-space-7); }
+
+/* 窓の題が長いとき、狭い幅で「閉じる」を折らない */
+.bl-dialog__close { flex: none; white-space: nowrap; }

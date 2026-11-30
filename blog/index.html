@@ -15,11 +15,11 @@ if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blog | Project Design</title>
-<meta name="description" content="Project Design のブログ。">
+<title>pjdhiro blog | Project Design</title>
+<meta name="description" content="pjdhiro のブログ。">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Blog | Project Design">
-<meta property="og:description" content="Project Design のブログ。">
+<meta property="og:title" content="pjdhiro blog | Project Design">
+<meta property="og:description" content="pjdhiro のブログ。">
 <meta property="og:url" content="https://uminomae.github.io/project-design-theory/blog/">
 <meta property="og:image" content="https://uminomae.github.io/project-design-theory/blog/assets/thumbs/blog.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -33,12 +33,13 @@ if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
 <link rel="stylesheet" href="design-system/components.css">
 <script src="design-system/theme.js"></script>
 <script src="design-system/menu.js" defer></script>
+<script src="design-system/dialog.js" defer></script>
 <script src="design-system/list.js" defer></script>
 </head>
 <body>
 <header class="bl-header">
   <div class="bl-header__inner">
-    <a class="bl-header__name" href="./">Blog</a>
+    <a class="bl-header__name" href="./">pjdhiro blog</a>
     <nav class="bl-header__nav" aria-label="サイト">
       <button type="button" class="bl-menu-toggle" data-bl-menu-toggle aria-expanded="false" aria-controls="bl-menu">Menu</button>
       <button type="button" class="bl-theme-toggle" data-bl-theme-toggle>暗く</button>
@@ -49,7 +50,7 @@ if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
 </header>
 
 <main class="bl-main bl-main--wide">
-  <h1 class="bl-page-title">Blog</h1>
+  <h1 class="bl-page-title">pjdhiro blog</h1>
   <p class="bl-page-lede">記事の一覧。思いつきから、直しを重ねている途中のものまで、そのまま置いています。状態・タグ・語で絞り込めます。</p>
 
   <div class="bl-filter" role="search">
@@ -57,23 +58,23 @@ if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
       <label class="bl-visually-hidden" for="bl-q">記事を語で探す</label>
       <input id="bl-q" class="bl-input" type="search" maxlength="400" placeholder="語で探す（題・概要・タグ）" data-bl-q>
       <!-- claude.ai のチャットを、問いとこの一覧の URL を入れて開く。問いは欄の語から design-system/list.js が作る。JS が動かないときは、一覧の案内を頼む問い -->
-      <a class="bl-ask" data-bl-ask href="https://claude.ai/new?q=%E3%81%93%E3%81%AE%E3%83%96%E3%83%AD%E3%82%B0%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%AE%E4%B8%80%E8%A6%A7%E3%82%92%E8%AA%AD%E3%82%93%E3%81%A7%E3%80%81%E3%81%A9%E3%82%93%E3%81%AA%E8%A8%98%E4%BA%8B%E3%81%8C%E3%81%82%E3%82%8B%E3%81%8B%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%0Ahttps%3A%2F%2Fuminomae.github.io%2Fproject-design-theory%2Fblog%2F" target="_blank" rel="noopener" title="claude.ai のチャットを開き、この一覧を読んで探してもらいます（claude.ai のアカウントが要ります）"><svg class="bl-ask__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>Claude に聞く</a>
-      <label class="bl-visually-hidden" for="bl-sort">並べ方</label>
-      <select id="bl-sort" class="bl-select" data-bl-sort>
-        <option value="new">新しい順</option>
-        <option value="old">古い順</option>
-      </select>
+      <span class="bl-ask-group">
+        <a class="bl-ask" data-bl-ask href="https://claude.ai/new?q=%E3%81%93%E3%81%AE%E3%83%96%E3%83%AD%E3%82%B0%E3%81%AE%E8%A8%98%E4%BA%8B%E3%81%AE%E4%B8%80%E8%A6%A7%E3%82%92%E8%AA%AD%E3%82%93%E3%81%A7%E3%80%81%E3%81%A9%E3%82%93%E3%81%AA%E8%A8%98%E4%BA%8B%E3%81%8C%E3%81%82%E3%82%8B%E3%81%8B%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%0Ahttps%3A%2F%2Fuminomae.github.io%2Fproject-design-theory%2Fblog%2F" target="_blank" rel="noopener" title="claude.ai のチャットを開き、この一覧を読んで探してもらいます（claude.ai のアカウントが要ります）"><svg class="bl-ask__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>Claude に聞く</a>
+        <button type="button" class="bl-ask-help" data-bl-open="ask-help" aria-haspopup="dialog" aria-label="「Claude に聞く」を押すと何が起きるか" title="「Claude に聞く」を押すと何が起きるか">?</button>
+      </span>
     </div>
     <div class="bl-filter__row" data-bl-stages aria-label="状態で絞り込む（思いつき・推敲中・まとめ）"></div>
     <div class="bl-filter__row" data-bl-chips aria-label="タグで絞り込む"></div>
-    <div class="bl-filter__status" data-bl-status aria-live="polite"></div>
-    <!-- 読む人が作り手を信頼できるか分からない前提で、仕組みで保証されることと、されないことを分けて書く -->
-    <details class="bl-details">
-      <summary>「Claude に聞く」を押すと何が起きるか</summary>
-      <div class="bl-details__body"><p>このサイトの作り手を信じなくても、仕組みで決まっていること：</p><ul><li>このサイトは GitHub Pages の静的なページで、サーバーで動くプログラムを持てません。問いや答えを受け取る受け口がありません。</li><li>claude.ai は新しいタブで、このページとのつながりを切って開きます。ブラウザの決まりで、このページから claude.ai のタブの中身（Claude の答え・あなたのアカウント）は読めません。</li><li>いまの claude.ai は、問いを入力欄に入れるだけで、送るのはあなたです。送る前に全文を読み、直したり消したりできます。</li></ul><p>仕組みでは保証されないこと：</p><ul><li>問いの文面と、Claude が読みに行く記事の中身は、このサイトの作り手が書いたものです。悪意のある作り手なら、Claude への指示を紛れ込ませることができます。送る前に問いを読み、答えをうのみにしないでください。</li><li>このページの script が何をするかは、<a href="https://github.com/uminomae/project-design-theory">公開のソース</a>で確かめられます。ブログはアクセス数の計測を置いていません。</li></ul></div>
-    </details>
   </div>
 
+  <div class="bl-listbar">
+    <div class="bl-filter__status" data-bl-status aria-live="polite"></div>
+    <label class="bl-visually-hidden" for="bl-sort">並べ方</label>
+    <select id="bl-sort" class="bl-select" data-bl-sort>
+      <option value="new">新しい順</option>
+      <option value="old">古い順</option>
+    </select>
+  </div>
   <!--
     記事のカード。手で書かない。記事の頭の meta から scripts/blog-index.py が作り直す（印のあいだを置き換える）。
     書き方は blog/README.md。
@@ -140,9 +141,18 @@ if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
   <p class="bl-empty" data-bl-empty hidden>当てはまる記事はありません。</p>
 </main>
 
+<!-- 読む人が作り手を信頼できるか分からない前提で、仕組みで保証されることと、されないことを分けて書く -->
+<dialog class="bl-dialog" id="ask-help" aria-labelledby="ask-help-title">
+  <div class="bl-dialog__bar">
+    <span id="ask-help-title">「Claude に聞く」を押すと何が起きるか</span>
+    <button type="button" class="bl-dialog__close" data-bl-close>閉じる</button>
+  </div>
+  <div class="bl-dialog__body"><p>このサイトの作り手を信じなくても、仕組みで決まっていること：</p><ul><li>このサイトは GitHub Pages の静的なページで、サーバーで動くプログラムを持てません。問いや答えを受け取る受け口がありません。</li><li>claude.ai は新しいタブで、このページとのつながりを切って開きます。ブラウザの決まりで、このページから claude.ai のタブの中身（Claude の答え・あなたのアカウント）は読めません。</li><li>いまの claude.ai は、問いを入力欄に入れるだけで、送るのはあなたです。送る前に全文を読み、直したり消したりできます。</li></ul><p>仕組みでは保証されないこと：</p><ul><li>問いの文面と、Claude が読みに行く記事の中身は、このサイトの作り手が書いたものです。悪意のある作り手なら、Claude への指示を紛れ込ませることができます。送る前に問いを読み、答えをうのみにしないでください。</li><li>このページの script が何をするかは、<a href="https://github.com/uminomae/project-design-theory">公開のソース</a>で確かめられます。アクセス数の計測には Google アナリティクスを使っています。</li></ul></div>
+</dialog>
+
 <footer class="bl-footer">
   <div class="bl-footer__inner">
-    <span>Blog</span>
+    <span>pjdhiro blog</span>
     <a href="../">Project Design</a>
   </div>
 </footer>

@@ -4,6 +4,8 @@ GitHub Pages で出す静的なページの置き場。build は無く、置い�
 
 公開の URL は `https://uminomae.github.io/project-design-theory/blog/`。手元では `http://localhost:3001/blog/`（worktree では `.claude/launch.json` のポート）。
 
+ブログの名前は「pjdhiro blog」。一覧の題・上の帯・足・`<title>`・og・一覧のサムネイルで同じ名前を使う（2026-12-01）。
+
 ## 置き場
 
 | 場所 | 中身 |
