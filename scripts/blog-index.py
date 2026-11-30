@@ -25,6 +25,7 @@ REPO = Path(__file__).resolve().parent.parent
 BLOG = REPO / "blog"
 POSTS = BLOG / "posts"
 INDEX = BLOG / "index.html"
+SITEMAP = REPO / "pd" / "sitemap.xml"
 START = "<!-- BLOG-CARDS:START -->"
 END = "<!-- BLOG-CARDS:END -->"
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -152,6 +153,9 @@ def read_post(path, problems):
     canonical = f'<link rel="canonical" href="{BLOG_URL}posts/{path.name}">'
     if canonical not in text:
         bad(f"canonical が無いか、ファイル名と違う。<head> に {canonical} を置く")
+    loc = f"<loc>{BLOG_URL}posts/{path.name}</loc>"
+    if "noindex" not in p.meta.get("robots", "") and loc not in SITEMAP.read_text(encoding="utf-8"):
+        bad(f"pd/sitemap.xml に無い。{loc} の一件を足す（載せないなら記事を noindex にする）")
     if not title:
         bad("og:title が無い")
     if not desc:
