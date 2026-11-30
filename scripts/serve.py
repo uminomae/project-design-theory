@@ -61,6 +61,19 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         resolved = resolve(request_path)
         return str(resolved) if resolved else str(REPO / "__not_found__")
 
+    def send_error(self, code, message=None, explain=None):
+        """無い URL には、公開と同じく pd/404.html を返す。"""
+        page = REPO / "pd" / "404.html"
+        if code != 404 or not page.is_file():
+            return super().send_error(code, message, explain)
+        body = page.read_bytes()
+        self.send_response(404, message)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        if self.command != "HEAD":
+            self.wfile.write(body)
+
     def end_headers(self):
         self.send_header("Cache-Control", "no-cache, no-store, must-revalidate")
         self.send_header("Pragma", "no-cache")
