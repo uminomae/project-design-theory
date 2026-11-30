@@ -55,6 +55,11 @@ const results = {};
     ].map((m) => m[0].replace(/<[^>]+>/g, '')).join(' ');
     if (noindex && /随時更新中|[Uu]pdated over time/.test(marks)) hits.push(`${f}: noindex なのに「随時更新中」`);
     if (!noindex && /工事中|[Uu]nder construction/.test(marks)) hits.push(`${f}: 検索に出るのに「工事中」`);
+    // JSON-LD：随時更新中は Published、工事中は Published にしない
+    const raw = [...read(f).matchAll(/"creativeWorkStatus":\s*"(\w+)"/g)].map((m) => m[1]);
+    const updating = /随時更新中|[Uu]pdated over time/.test(marks);
+    if (updating && (raw.length === 0 || raw.some((s) => s !== 'Published'))) hits.push(`${f}: 随時更新中なのに JSON-LD が Published でない`);
+    if (!updating && /工事中|[Uu]nder construction/.test(marks) && raw.includes('Published')) hits.push(`${f}: 工事中なのに JSON-LD が Published`);
   }
   results.stage = { title: '読み物の印（工事中＝noindex・随時更新中＝検索に出す）の食い違い', unit: 'か所', total: hits.length, files: hits.map((h) => ({ file: h.split(': ')[0], n: 1, lines: [h] })) };
 }

@@ -37,7 +37,7 @@
 
 <!--OPEN-->
 
-- [メタ認知とは](metacognition.html)（随時更新中・ベータ版）：自分を見ることと、相手の目で見ることは、同じ働きなのでしょうか。
+- [メタ認知とは](metacognition.html)（随時更新中）：自分を見ることと、相手の目で見ることは、同じ働きなのでしょうか。
 - [AI の時代に、差になるスキルは何か](capacity-after-ai.html)（工事中）：道具が進化するたびに、人の差になるスキルは、どう変わってきたのでしょうか。AI の時代には、何が差になりそうでしょうか。
 
 能力の受け取り方や働き方に関わるページには、ほかに、[心理的防衛機制とは](defense-mechanisms.html)・[精神の発達段階とは](developmental-stages.html)・[脆弱性から、全体を知る](via-vulnerability.html)・[パースの創造的な愛と、アブダクション](peirce-love-abduction.html)・[欠損駆動思考](../ks/)があります。
