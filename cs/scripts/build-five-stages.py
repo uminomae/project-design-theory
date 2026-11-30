@@ -22,6 +22,7 @@
 import argparse
 import hashlib
 import html
+import json
 import re
 import sys
 from pathlib import Path
@@ -38,6 +39,13 @@ CHROME = {
         "lang": "ja",
         "title": "創造の5段階 — 現在の定義",
         "page_title": "創造の5段階 — 現在の定義 | 創造とは",
+        "site": "創造とは",
+        "site_url": "https://uminomae.github.io/project-design-theory/cs/",
+        "locale": "ja_JP",
+        # 書き手の記載（#228 の 10）。形は、pd の読み物の JSON-LD にそろえる
+        "author": "Anthropic の AI。本文の文責",
+        "contributor": "対話の相手。帰属を付けて書いた見方",
+        "credit": "文責: Claude。第 1 層は、pjdhiro の体感から書いた定義です。",
         "description": "創造の5段階（場・波・縁・渦・束）の今の定義。pjdhiro の体感から書いた暫定の定義と、ほかの論ではこう言うケースもある、という論じる候補の二つの層で書く。",
         "lead": [
             "創造の5段階（場・波・縁・渦・束）の、今の定義です。定義は暫定で、二つの層で書いています。",
@@ -56,6 +64,12 @@ CHROME = {
         "lang": "en",
         "title": "Five Stages of Creation — Current Definition",
         "page_title": "Five Stages of Creation — Current Definition | What Is Creation",
+        "site": "What Is Creation",
+        "site_url": "https://uminomae.github.io/project-design-theory/cs/?lang=en",
+        "locale": "en_US",
+        "author": "Anthropic's AI. Responsible for the text and the translation",
+        "contributor": "Dialogue partner. The views written with attribution (translated by Claude)",
+        "credit": "Text and translation: Claude. Layer 1 is the definition written from pjdhiro's own felt sense.",
         "description": "The current definition of the Five Stages of Creation (Field, Wave, Edge, Vortex, Bundle), written in two layers: a provisional definition from pjdhiro's own felt sense, and candidates to discuss, from cases where other theories describe it differently.",
         "lead": [
             "This is the current definition of the Five Stages of Creation (Field, Wave, Edge, Vortex, Bundle). The definition is provisional and is written in two layers.",
@@ -232,7 +246,29 @@ def render(md: str, chrome: dict) -> tuple[str, list]:
     return "\n".join(out), toc
 
 
-def build_page(lang: str, body_md: str, updated: str) -> str:
+def json_ld(lang: str, updated: str, published: str) -> str:
+    c = CHROME[lang]
+    url = "https://uminomae.github.io/project-design-theory/cs/reader/" + OUT[lang].name
+    data = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": c["site"], "item": c["site_url"]},
+                {"@type": "ListItem", "position": 2, "name": c["title"], "item": url},
+            ]},
+            {
+                "@type": "Article", "headline": c["title"], "description": c["description"], "url": url,
+                "mainEntityOfPage": url, "inLanguage": lang, "datePublished": published, "dateModified": updated,
+                "author": {"@type": "Person", "name": "Claude", "description": c["author"]},
+                "contributor": {"@type": "Person", "name": "pjdhiro", "description": c["contributor"]},
+                "isPartOf": {"@type": "WebSite", "name": c["site"], "url": c["site_url"]},
+            },
+        ],
+    }
+    return json.dumps(data, ensure_ascii=False, indent=2).replace("<", "\\u003c")
+
+
+def build_page(lang: str, body_md: str, updated: str, published: str) -> str:
     c = CHROME[lang]
     body, toc = render(body_md, c)
     toc_html = (
@@ -247,6 +283,8 @@ def build_page(lang: str, body_md: str, updated: str) -> str:
         "DESCRIPTION": html.escape(c["description"]), "CANONICAL": OUT[lang].name,
         "LEAD": lead, "TOC": toc_html, "BODY": body, "UPDATED_LABEL": c["updated"], "UPDATED": updated,
         "OTHER_LANG": c["other_lang"], "HOME": c["home"], "SOURCE_LABEL": c["source"], "FOOTER": c["footer"],
+        "SITE_NAME": html.escape(c["site"]), "OG_LOCALE": c["locale"], "OG_LOCALE_ALT": CHROME["en" if lang == "ja" else "ja"]["locale"],
+        "JSON_LD": json_ld(lang, updated, published), "CREDIT": html.escape(c["credit"], quote=False),
     }.items():
         page = page.replace("{{" + key + "}}", val)
     if "{{" in page:
@@ -259,6 +297,11 @@ def build_page(lang: str, body_md: str, updated: str) -> str:
 def latest_record_date(body_md: str) -> str:
     dates = re.findall(r"^\|\s*(\d{4}-\d{2}-\d{2})\s*\|", body_md, flags=re.M)
     return max(dates) if dates else "unknown"
+
+
+def first_record_date(body_md: str) -> str:
+    dates = re.findall(r"^\|\s*(\d{4}-\d{2}-\d{2})\s*\|", body_md, flags=re.M)
+    return min(dates) if dates else "unknown"
 
 
 def main() -> None:
@@ -279,7 +322,8 @@ def main() -> None:
 
     # 最終更新は、版の記録のいちばん新しい日付（コミットの日付は、中身の変わらない引っ越しでも進むため）
     updated = latest_record_date(ja_md)
-    pages = {"ja": build_page("ja", ja_md, updated)}
+    published = first_record_date(ja_md)
+    pages = {"ja": build_page("ja", ja_md, updated, published)}
     problems = []
     if m.group(1) != ja_sha:
         problems.append(
@@ -287,7 +331,7 @@ def main() -> None:
             f"{SRC_EN.relative_to(ROOT)} を訳し直し、頭のハッシュを {ja_sha} にする"
         )
     else:
-        pages["en"] = build_page("en", en_md, updated)
+        pages["en"] = build_page("en", en_md, updated, published)
 
     for lang, page in pages.items():
         out = OUT[lang]

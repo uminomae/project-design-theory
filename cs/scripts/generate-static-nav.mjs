@@ -149,7 +149,8 @@ function renderHtmlNav(groups, localPages, indent) {
     lines.push(`${pad(1)}<ul>`);
     for (const item of group.items) {
       const parts = [];
-      if (item.ja) parts.push(`<a href="${escapeHtml(item.ja.url)}">${escapeHtml(item.ja.title)}</a>`);
+      // noscript は JS の無い読み手のための一覧なので、JS で開くページでなく、記録の md へ向ける（#228 の 9）
+      if (item.ja) parts.push(`<a href="${escapeHtml(item.ja.mdUrl || item.ja.url)}">${escapeHtml(item.ja.title)}</a>`);
       if (item.en) {
         const enLink = `<a href="${escapeHtml(item.en.url)}" hreflang="en" lang="en">${escapeHtml(item.en.title)}</a>`;
         parts.push(item.ja ? `（English: ${enLink}）` : enLink);
