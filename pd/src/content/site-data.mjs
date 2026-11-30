@@ -155,6 +155,7 @@ export const TRANSLATIONS = {
     "menu.toolScreener": "ものの見方の広さスクリーナー",
     "controls.topBarAria": "サイト操作",
     "controls.languageAria": "言語切替",
+    "hero.titleName": "プロジェクトデザイン論",
     "hero.notice":
       "<a href=\"./reader/love-driven-dev.html\">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>ここでいうプロジェクトは「やること（Doing）」だけでなく「起きていること（Being）」まで含む出来事です。",
     "search.label": "このサイトについて、Claude に質問する",
@@ -477,6 +478,7 @@ export const TRANSLATIONS = {
     "menu.toolScreener": "Breadth-of-View Screener",
     "controls.topBarAria": "Site controls",
     "controls.languageAria": "Language switcher",
+    "hero.titleName": "Project Design Theory",
     "hero.notice":
       'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.<br>Here, a project is an event that includes not only "Doing" but also "Being."',
     "search.label": "Ask Claude about this site",

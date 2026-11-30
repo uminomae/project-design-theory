@@ -28,7 +28,7 @@ def page_title(ident):
     d = TRANSLATIONS if os.path.exists(os.path.join(TRANSLATIONS, ident + ".html")) else READER
     with open(os.path.join(d, ident + ".html"), encoding="utf-8") as f:
         m = re.search(r"<title>(.*?)</title>", f.read(), re.S)
-    return re.sub(r"\s*\|\s*Project Design\s*$", "", m.group(1).strip()) if m else ident
+    return re.sub(r"\s*\|\s*(?:Project Design|プロジェクトデザイン論)\s*$", "", m.group(1).strip()) if m else ident
 
 
 def rows(name):
