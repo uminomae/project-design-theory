@@ -11,8 +11,8 @@
 The survey reads theories from 30 fields in the original and sets them side by side; the features found there are discussed and built into the definition. Courses that end without reaching a new form (one side wins, hardens or disappears) are set out as well.
 
 ### Key Concepts
-- **Five Stages of Creation** (創造の5段階モデル): Field (場) -- undifferentiated potential; Wave (波) -- separation into opposites; Edge (縁) -- connecting at boundaries; Vortex (渦) -- integrating into a whole; Bundle (束) -- converging into lasting structure.
-- **Cross-Domain Survey** (領域横断の調査): Since 2026-11, each theory is being re-checked against the full text of its primary sources (Issue #73).
+- **Five Stages of Creation** (創造の5段階モデル): Field (場): A stable state, like the sea before waves rise. A starting point in theory. / Wave (波): Differences arise in the field and rise as a sway. The situation changes; the differences part and face each other. / Edge (縁): The border where different things meet and collide. New relations and rules arise there. / Vortex (渦): Rises as one whole. The two remain distinguishable, yet it is as if they were one. / Bundle (束): Vortices affect one another and remain together as a new form. It becomes the next field.
+- **Cross-Domain Survey** (領域横断の調査): In 2026-11, the re-check of each theory against the full text of its primary sources went once through all 30 fields. Theories whose text could not be read are kept apart.
 
 ### Related Projects
 - [project-design](https://uminomae.github.io/project-design-theory/) (`pd/` in this repo): Project Design Theory -- the overarching framework
@@ -33,11 +33,11 @@ The survey reads theories from 30 fields in the original and sets them side by s
 
 | 段階 / Stage | 日本語 | English | 構造 / Structure | プロセス / Process |
 |:---:|--------|---------|---------|---------|
-| 1 | 場 | Field | 無 — まだ分かれていない海のような状態 | 漂う — Drifting in undifferentiated potential |
+| 1 | 場 | Field | 無（認知しづらい） — 波が立つ前の、安定した海のような状態 | 漂う — Drifting |
 | 2 | 波 | Wave | ゆれ・対立 — 場の中に差が生まれる | 分離 — Separating into opposites |
 | 3 | 縁 | Edge | 境界・関係 — 異質なものが出会い、ぶつかる境目 | 出会い・衝突 — Meeting and colliding at the border |
 | 4 | 渦 | Vortex | 個・立ち上がり — ひとつのまとまりが立ち上がる | 包摂 — Distinguishable, yet as if one |
-| 5 | 束 | Bundle | 方向 — 渦どうしが構造として残る集まり | 集合 — Converging into lasting structure |
+| 5 | 束 | Bundle | 方向 — 渦どうしが影響し合い、新しい形として残る集まり | 集合 — Remaining together as a new form |
 
 ## 30の調査領域 / 30 Domains
 
@@ -74,7 +74,7 @@ The survey reads theories from 30 fields in the original and sets them side by s
 | D29 | 複雑系 | Complexity Science |
 | D30 | 伝統知 | Traditional Knowledge |
 
-2026-02〜03 に、各領域を複数の AI エンジンで調べた（幅優先スキャン、独立照合、深掘り調査、領域横断探索）。2026-11 から、論ごとに原典の本文で照合し直している（Issue #73）。
+2026-02〜03 に、各領域を複数の AI エンジンで調べた（幅優先スキャン、独立照合、深掘り調査、領域横断探索）。2026-11 に、論ごとの原典の本文での照合を、30 分野で一巡した。本文を読めなかった論は、分けて書いている。
 
 ## 調査方法 / Methodology
 
