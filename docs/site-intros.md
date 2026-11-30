@@ -18,6 +18,8 @@
 
 ほかのサイトから Love駆動開発を一文で紹介するとき（部品のサイトの冒頭）は、「Love駆動開発の読み物は、人やプロジェクトを動かしているもの（駆動源）が何かを探しています。」と書く。「構想の手前で動いている見えないもの」とは書かない（`docs/rules/stance.md` 2-4。問いは駆動源で、構想の手前に置いていない）。
 
+英語の文から Love駆動開発を指すときの行き先は、英語版（`reader/love-driven-dev-en.html`）にし、「in Japanese」を添えない（2026-11-30）。
+
 ## 名前と訳語
 
 - 日本語の画面では、読者に見える題（プロジェクトデザイン論・創造とは・意識とは・欠損駆動思考）で呼ぶ。今までの repo の名前（creation-space・awareness-space・kesson-space）や、英語の内部名（kesson-driven・creation・AWARENESS）で呼ばない（`docs/rules/writing.md` 6-3）。
