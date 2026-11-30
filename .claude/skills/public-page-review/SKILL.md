@@ -161,6 +161,7 @@ description: 公開ページ（読み物・四つの入口・wiki・cs/as/ks の
 ## 6. ページの外側（題・要約・日付を触ったとき）
 
 - [ ] meta・JSON-LD・noscript・llms.txt・機械向けの要約・読解テストの質問が、今の本文と題に合う（41698fa・14fa676）
+- [ ] 題・説明・定義を直したら、同じことを言う写しを、旧い言い方の語で `pd`・`cs`・`as`・`ks`・`README.md`・`redirects` から引いて見る：JSON-LD（用語・FAQ）・llms.txt と llms-full.txt・各 README・英語の meta と写し。旧い定義が場所ごとに残り、AI が読むと別々の定義に読めていた（#228 の 1〜3・2026-11-30）
 - [ ] 公開してよいページに `noindex` が残っていない（5dab4b0）
 - [ ] 最終更新の日付と sitemap は、中身が変わったときだけ進む（fe2644f）
 

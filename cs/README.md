@@ -6,7 +6,9 @@
 
 ## Overview (English)
 
-**What is Creativity?** This project explores creative processes across 30 academic domains, structured through the Five Stages of Creation model (Field, Wave, Edge, Vortex, Bundle). By collecting and analyzing structural similarity patterns across disciplines -- from mathematics and physics to philosophy, aesthetics, and traditional knowledge -- it validates a cross-domain framework for understanding how creation unfolds.
+**What is Creativity?** This project explores creative processes across 30 academic domains, structured through the Five Stages of Creation model. The model is a provisional definition that writes the structure and process something follows when it comes into being, in five stages: Field (場), Wave (波), Edge (縁), Vortex (渦) and Bundle (束). It is a hypothesis from pjdhiro's own felt sense and was there before the survey of 30 fields.
+
+The survey reads theories from 30 fields in the original and sets them side by side; the features found there are discussed and built into the definition. Courses that end without reaching a new form (one side wins, hardens or disappears) are set out as well.
 
 ### Key Concepts
 - **Five Stages of Creation** (創造の5段階モデル): Field (場) -- undifferentiated potential; Wave (波) -- separation into opposites; Edge (縁) -- connecting at boundaries; Vortex (渦) -- integrating into a whole; Bundle (束) -- converging into lasting structure.
@@ -23,9 +25,13 @@
 
 ## 概要 / Overview
 
-30の学術領域から創造プロセスの構造類似パターンを収集・分析し、領域横断的に共通する「創造の5段階モデル」の妥当性を検証するプロジェクト。
+「創造の5段階モデル」は、場（Field）→ 波（Wave）→ 縁（Edge）→ 渦（Vortex）→ 束（Bundle）の五つの段で、物事が生まれるときの構造と過程を書く、暫定の定義です。pjdhiro の体感から来た仮説で、30 の分野を調べる前からありました。
 
-This project collects and analyzes structural similarity patterns of creative processes across 30 academic domains, validating the "Five-Stage Model of Creation" as a cross-domain framework.
+調べでは、30 の分野の論を原典で読んで並べ、見つかった特徴を論じて、定義に組み込んでいきます。新しい形に至らずに終わる形（片方が勝つ・固まる・消える）も並べています。
+
+The "Five-Stage Model of Creation" is a provisional definition that writes the structure and process something follows when it comes into being, in five stages: Field (場), Wave (波), Edge (縁), Vortex (渦) and Bundle (束). It is a hypothesis from pjdhiro's own felt sense and was there before the survey of 30 fields.
+
+The survey reads theories from 30 fields in the original and sets them side by side; the features found there are discussed and built into the definition. Courses that end without reaching a new form (one side wins, hardens or disappears) are set out as well.
 
 特定の思想体系に依存しない独立モジュールであり、調査データと Web UI を同梱する。
 

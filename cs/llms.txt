@@ -4,7 +4,9 @@
 
 ## Site Overview
 
-This is the research site of pjdhiro exploring **what creation is** — structural similarity patterns in creative processes across 30 academic domains.
+This is the research site of pjdhiro exploring **what creation is** — a provisional definition that writes the structure and process something follows when it comes into being, in five stages: Field (場), Wave (波), Edge (縁), Vortex (渦) and Bundle (束). It is a hypothesis from pjdhiro's own felt sense and was there before the survey of 30 fields.
+
+The survey reads theories from 30 fields in the original and sets them side by side; the features found there are discussed and built into the definition. Courses that end without reaching a new form (one side wins, hardens or disappears) are set out as well.
 
 - **Primary Language**: Japanese (日本語), with English summaries
 - **Site URL**: https://uminomae.github.io/project-design-theory/cs/
