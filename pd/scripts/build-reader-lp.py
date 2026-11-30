@@ -765,7 +765,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 教材としての評価チェックシート（ベータ版。docs/release-stages/material-criteria.md・pjdhiro 2026-11-28「ベータ版の評価チェックシートとしてはもう活用していきましょう」）
+        # 教材としての評価チェックシート（工事中。docs/release-stages/material-criteria.md・pjdhiro 2026-11-28「ベータ版の評価チェックシートとしてはもう活用していきましょう」）
         ROOT / "knowledge/research/material-checklist/READER-material-checklist.md",
         ROOT / "scripts/reader-material-checklist-template.html",
         ROOT / "reader/material-checklist.html",
