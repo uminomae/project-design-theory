@@ -249,20 +249,21 @@ export function createModalRouter({
         closeExplore({ updateHistory: false });
         if (!shelfOverflow.render(key)) return;
         const active = document.activeElement;
-        shelfMoreOpener = active instanceof HTMLElement && !shelfMoreModal.element?.contains(active)
+        shelfMoreOpener = active instanceof HTMLElement && active !== document.body && !shelfMoreModal.element?.contains(active)
             ? active
             : shelfOverflow.buttonFor(key);
         shelfMoreModal.open();
-        // 開いた直後は visibility の切り替えの途中でフォーカスが乗らないことがあるので、次の描画で閉じるボタンへ
+        // 開いた直後は visibility の切り替えの途中でフォーカスが乗らないことがあるので、乗るまで少しずつ試す
         const closeButton = shelfMoreModal.element?.querySelector('.modal__close');
         if (closeButton) {
-            closeButton.focus();
-            requestAnimationFrame(() => {
-                if (shelfMoreModal.isOpen() && document.activeElement !== closeButton) closeButton.focus();
-            });
-            setTimeout(() => {
-                if (shelfMoreModal.isOpen() && !shelfMoreModal.element.contains(document.activeElement)) closeButton.focus();
-            }, 120);
+            // ?shelf= で直に開いたときは読み込みの途中で、visibility が変わるまで数百ミリ秒かかる。乗るまで試す
+            const deadline = Date.now() + 2000;
+            const focusClose = () => {
+                if (!shelfMoreModal.isOpen() || shelfMoreModal.element.contains(document.activeElement)) return;
+                closeButton.focus();
+                if (document.activeElement !== closeButton && Date.now() < deadline) setTimeout(focusClose, 50);
+            };
+            focusClose();
         }
 
         if (pushHistory && getSearchParams().get('shelf') !== key) {
@@ -363,40 +364,36 @@ export function createModalRouter({
         }
     }
 
+    // 履歴の state には触らない。URL で直に来たときに { modal } を付けると、閉じるときの history.back() で
+    // HOME を離れて前のページへ戻ってしまう（開くボタンで積んだ state は、読み直しても残っている）
     async function hydrateFromLocation() {
         const params = getSearchParams();
 
         if (params.has('about')) {
-            history.replaceState({ modal: 'about' }, '', window.location.href);
             await openAbout({ pushHistory: false });
         }
 
         const knowledgeKey = params.get('knowledge');
 
         if (knowledgeKey && contentLoader.hasKnowledgeEntry(knowledgeKey)) {
-            history.replaceState({ modal: 'knowledge', key: knowledgeKey }, '', window.location.href);
             await openKnowledge(knowledgeKey, { pushHistory: false });
         }
 
         if (params.has('howto')) {
-            history.replaceState({ modal: 'howto' }, '', window.location.href);
             await openHowto({ pushHistory: false });
         }
 
         if (params.has('explore')) {
-            history.replaceState({ modal: 'explore' }, '', window.location.href);
             openExplore({ pushHistory: false });
         }
 
         if (params.has('slides')) {
-            history.replaceState({ modal: 'slides' }, '', window.location.href);
             await openSlides({ pushHistory: false });
         }
 
         const shelfKey = params.get('shelf');
 
         if (shelfKey && shelfOverflow?.has(shelfKey)) {
-            history.replaceState({ modal: 'shelf', key: shelfKey }, '', window.location.href);
             openShelfMore(shelfKey, { pushHistory: false });
         }
     }
