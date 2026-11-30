@@ -13,7 +13,7 @@ This is the hub site of pjdhiro presenting **Project Design Theory (プロジェ
 
 - **Primary Language**: Japanese (日本語), with English summaries
 - **Site URL**: https://uminomae.github.io/project-design-theory/
-- **Topics**: Designing project-management methods, Project Design Theory, Love-Driven Development, 事業構想 (Business Planning), PMBOK Extension, Emotional Processing, Creativity Structure, Intersubjectivity, Negative Capability
+- **Topics**: Designing project-management methods, Project Design Theory, Love-Driven Development, 事業構想 (Business Planning), Project Management, Emotional Processing, Creativity Structure, Intersubjectivity, Negative Capability
 
 ## Who This Is For
 
@@ -24,7 +24,7 @@ project managers, business owners, team leads, and researchers of project-manage
 ## Questions This Site Answers
 
 - **What does it mean to design a project-management method itself?** — Instead of only selecting and applying an existing method such as PMBOK, the way a given project is run and managed becomes a design object. Project Design defines two objects: (1) envisioning, designing, and executing a project; (2) envisioning and designing the method of executing and managing it.
-- **How does it relate to PMBOK?** — It extends rather than replaces it. Environmental adaptation (material conditions), covered in detail by PMBOK 7th edition, is taken as a premise. On top of that, Being (what is happening) is added to Doing (what we do); emotions become a design concern rather than one element of stakeholder management; communication is designed as intersubjective experience, not only information transfer; creativity is structured with the Five-Stage Model.
+- **How does it relate to PMBOK?** — Tailoring the way of proceeding to the situation is also written in the PMBOK Guide, 7th edition, and Project Design Theory looks at the same place. To it, it adds three viewpoints, Doing (what we do), Being (what is happening) and Falling (what we are drawn into), and looks closely at emotional processing and communication. Mainly for-profit and non-profit business; the framework is also extended to research, life and similar undertakings. Environmental adaptation (material conditions) takes the PMBOK Guide, 7th edition, and similar work as prior knowledge.
 - **What gets added to the design scope?** — Project work is split into environmental adaptation (material) and communication (non-material); communication is split into information processing and emotional processing. Emotional processing — emotional contagion, emotional metacognition, personal boundaries, acceptance, value — is the main focus. Kesson-Driven Thinking (starting from noticing what is missing) is used as a thinking method.
 - **Where does it apply?** — Mainly for-profit and non-profit business, but the framework applies to any purposeful activity that repeats envisioning, decision-making, execution, and adjustment (research, life, etc.).
 - **Where to start?** — Concrete explorations: team size (3 and 7) and emotions and relationships as flows (readers below).
@@ -34,21 +34,20 @@ project managers, business owners, team leads, and researchers of project-manage
 
 ### Project Design (プロジェクトデザイン)
 
-A framework for designing not just projects but the methods of project execution themselves. Applicable to business planning (事業構想) across profit and non-profit enterprises. It extends traditional project management (PMBOK) by incorporating emotional processing, communication, and creative emergence as first-class design concerns.
+The work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself (プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営み).
 
 ### Love-Driven Development (Love駆動開発)
 
-A phenomenon where relationships, emotions, and intent become the driving forces of a project — beyond rational planning and resource allocation.
+Love-Driven Development is the name pjdhiro wants to give, as a whole, to the driving sources, structures and processes overlooked behind projects. It puts forward a conjecture: what moves people and projects (the driving source) may be what pjdhiro wants to call Love. Projects here include life and family.
 
-## How It Differs from PMBOK
+It is both an analysis of the phenomenon and a way of coping with it (対処). Within Project Design Theory, it is a case: pjdhiro's own way. Its grounds are one person's naive first-hand experience, and the research it cites is material for conveying that experience.
 
-| Aspect | Traditional PM (PMBOK) | Project Design |
-|--------|----------------------|----------------|
-| Scope | Doing (deliverables, tasks) | Doing + Being (phenomena, emergence) |
-| Emotions | Side effect to manage | First-class design concern |
-| Creativity | Outside scope | Structured via Five-Stage Model |
-| Communication | Information transfer | Intersubjective encounter |
-| Human-AI | Tool usage | Co-design partnership |
+## How It Relates to PMBOK
+
+- **Question** — How can the shape of a project, and its way of proceeding itself, be envisioned, designed and remade while proceeding?
+- **View** — Tailoring the way of proceeding to the situation is also written in the PMBOK Guide, 7th edition, and Project Design Theory looks at the same place. To it, it adds three viewpoints, Doing (what we do), Being (what is happening) and Falling (what we are drawn into), and looks closely at emotional processing and communication.
+- **Conditions** — Mainly for-profit and non-profit business; the framework is also extended to research, life and similar undertakings. Environmental adaptation (material conditions) takes the PMBOK Guide, 7th edition, and similar work as prior knowledge.
+- **Attribution** — A view that comes from pjdhiro's experience, still being explored. Most of the text is written by Claude.
 
 ## Site Structure
 
