@@ -25,7 +25,7 @@
 
 <!--OPEN-->
 
-文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。pjdhiro がすべてを確かめているわけではなく、pjdhiro が判断していない下書きのようなページも多くあります。pjdhiro の判断と読めるのは、pjdhiro の言葉として引いた所と、repo の規約（stance・corrections・decisions）に書いた見方と判定だけです。作りながら直していて、変更の履歴はすべて GitHub に残っています。
+文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。AIが執筆しているため間違いがある場合があります。作りながら直していて、変更の履歴はすべて GitHub に残っています。
 
 この論がどう作られてきたかは、次の二つのページで見られます。
 

@@ -346,7 +346,7 @@ export const TRANSLATIONS = {
     "section.tools.body":
       "自分で試して、自分のものの見方に気づくきっかけにします。",
     "section.aboutSite.title": 'このサイトについて',
-    "section.aboutSite.toc": "<p>このサイトの最終の目的は、プロジェクトデザイン論を作ることです。HOME は、その論の教科書のようなものの目次です。論はまだできあがる途中ですが、今も二つの使い方ができます。一つは、出典から原典へと辿って読む参考書としての使い方です。もう一つは、pjdhiro の見方と判断の基準を書いた設定と辞書を、手元の AI に読み込ませる使い方です。</p><p>文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたもので、pjdhiro がすべてを確かめてはいません。一般的な見方に別の面を足している所もあります。</p>",
+    "section.aboutSite.toc": "<p>このサイトの最終の目的は、プロジェクトデザイン論を作ることです。HOME は、その論の教科書のようなものの目次です。論はまだできあがる途中ですが、今も二つの使い方ができます。一つは、出典から原典へと辿って読む参考書としての使い方です。もう一つは、pjdhiro の見方と判断の基準を書いた設定と辞書を、手元の AI に読み込ませる使い方です。</p><p>文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。一般的な見方に別の面を足している所もあります。</p>",
     "section.aboutSite.link": 'このサイトについて',
     "section.references.title": "影響を受けた論",
     "section.references.body":
@@ -655,7 +655,7 @@ export const TRANSLATIONS = {
     "section.tools.body":
       "Try it for yourself, as a prompt to notice how you see.",
     "section.aboutSite.title": 'About This Site',
-    "section.aboutSite.toc": "<p>The final aim of this site is to build a theory of project design. HOME is the table of contents of something like a textbook of that theory. The theory is still being made, but the site can already be used in two ways. One is as a reference, following the citations back to the original sources. The other is to load into your own AI the settings and dictionary that write down pjdhiro's way of seeing and judging.</p><p>Most of the text was written by Claude (an AI by Anthropic), which researched the questions pjdhiro asked, and pjdhiro has not checked everything. In places the text adds another face to the usual view.</p>",
+    "section.aboutSite.toc": "<p>The final aim of this site is to build a theory of project design. HOME is the table of contents of something like a textbook of that theory. The theory is still being made, but the site can already be used in two ways. One is as a reference, following the citations back to the original sources. The other is to load into your own AI the settings and dictionary that write down pjdhiro's way of seeing and judging.</p><p>Most of the text was written by Claude (an AI by Anthropic), which researched the questions pjdhiro asked. In places the text adds another face to the usual view.</p>",
     "section.aboutSite.link": 'About this site (in Japanese)',
     "section.references.title": "Influences",
     "section.references.body":

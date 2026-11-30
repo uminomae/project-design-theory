@@ -100,7 +100,7 @@ Value is a polysemous term bundling at least five problem domains: price, utilit
 
 ### Long-form Readers (読み物)
 
-Standalone explainer pages generated from `knowledge/` research notes. Written in Japanese, designed to be uniquely readable by an LLM with zero external context (README rule 16). Most of the writing was done by Claude (Anthropic's AI), researching questions that pjdhiro asked. Only the parts quoted as pjdhiro's own words, and the views and decisions written in the repo's rules, can be read as pjdhiro's judgment. Verification status — including retracted strong readings — is published on each page.
+Standalone explainer pages generated from `knowledge/` research notes. Written in Japanese, designed to be uniquely readable by an LLM with zero external context (README rule 16). Most of the writing was done by Claude (Anthropic's AI), researching questions that pjdhiro asked. Do not treat what is written here as pjdhiro's judgment as it stands. Verification status — including retracted strong readings — is published on each page.
 
 #### なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説
 URL: https://uminomae.github.io/project-design-theory/reader/three-and-seven.html
