@@ -103,11 +103,12 @@ LLM のプロジェクト知識として使う場合:
 
 ## Related Projects
 
-- プロジェクトデザイン論: https://uminomae.github.io/project-design-theory/
+- プロジェクトデザイン論（プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営み）: https://uminomae.github.io/project-design-theory/
 - 欠損駆動思考（記号の上では 0 と出るところで、人は何を感じているのか。欠けている感じや違和感を駆動源にする、思考や精神の構えを見る探究）: https://uminomae.github.io/project-design-theory/ks/
 - 意識とは（人は、何で世界を切り取っているのか。生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号から見る探究）: https://uminomae.github.io/project-design-theory/as/
 
 ## License & Attribution
 
 著者: pjdhiro
+記録は Claude（AI）が書いたもので、誤りがありうる（The records are written by Claude (AI) and may contain errors.）
 リポジトリ: https://github.com/uminomae/project-design-theory（cs/）

@@ -21,7 +21,7 @@ project managers, business owners, team leads, and researchers of project-manage
 
 ## Questions This Site Answers
 
-- **What does it mean to design a project-management method itself?** — Including the choice among existing methods, the way a given project is run and managed itself becomes a design object. Project Design defines two objects: (1) envisioning, designing, and executing a project; (2) envisioning and designing the method of executing and managing it.
+- **What does it mean to design a project-management method itself?** — Including the choice among existing methods, the way a given project is run and managed itself becomes a design object. Project Design names two objects: (1) envisioning, designing, and executing a project; (2) envisioning and designing the method of executing and managing it.
 - **How does it relate to PMBOK?** — Tailoring the way of proceeding to the situation is also written in the PMBOK Guide, 7th edition, and Project Design Theory looks at the same place. To it, it adds three viewpoints, Falling (what we are drawn into), Being (what is happening) and Doing (what we do), and looks closely at emotional processing and communication. Mainly for-profit and non-profit business; the framework is also extended to research, life and similar undertakings.
 - **What gets added to the design scope?** — Project work is split into environmental adaptation (material) and communication (non-material); communication is split into information processing and emotional processing. Emotional processing — emotional contagion, emotional metacognition, personal boundaries, acceptance, value — is the main focus. Kesson-Driven Thinking (starting from noticing what is missing) is used as a thinking method.
 - **Where does it apply?** — Mainly for-profit and non-profit business, but the framework applies to any purposeful activity that repeats envisioning, decision-making, execution, and adjustment (research, life, etc.).
@@ -100,7 +100,7 @@ Value is a polysemous term bundling at least five problem domains: price, utilit
 
 ### Long-form Readers (読み物)
 
-Standalone explainer pages generated from `knowledge/` research notes. Written in Japanese, designed to be uniquely readable by an LLM with zero external context (README rule 16). Authorship: main text by Claude (Fable 5); questions posed and readings adjudicated by pjdhiro. Verification status — including retracted strong readings — is published on each page.
+Standalone explainer pages generated from `knowledge/` research notes. Written in Japanese, designed to be uniquely readable by an LLM with zero external context (README rule 16). Most of the writing was done by Claude (Anthropic's AI), researching questions that pjdhiro asked. Only the parts quoted as pjdhiro's own words, and the views and decisions written in the repo's rules, can be read as pjdhiro's judgment. Verification status — including retracted strong readings — is published on each page.
 
 #### なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説
 URL: https://uminomae.github.io/project-design-theory/reader/three-and-seven.html

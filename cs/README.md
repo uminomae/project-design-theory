@@ -76,7 +76,9 @@ The survey reads theories from 30 fields in the original and sets them side by s
 
 2026-02〜03 に、各領域を複数の AI エンジンで調べた（幅優先スキャン、独立照合、深掘り調査、領域横断探索）。2026-11 に、論ごとの原典の本文での照合を、30 分野で一巡した。本文を読めなかった論は、分けて書いている。
 
-## 調査方法 / Methodology
+## 2026-02〜03 の調査方法 / Methodology (Feb–Mar 2026)
+
+今は、論ごとに原典の本文を読んで照合している。今の調べ方は、[llms.txt の Research Methodology](llms.txt) と[全体レビューの計画](../docs/cs-review/README.md)にある。次は 2026-02〜03 の調べ方。
 
 1. **幅優先スキャン (Phase 1-2)**: 各領域の候補理論を抽出
 2. **独立照合 (Phase 3-4)**: 複数AIエンジンによるクロスレビュー
@@ -102,7 +104,7 @@ Three.js による創造プロセスの視覚表現と、全30領域の調査レ
 |---|---|
 | [awareness-space](https://uminomae.github.io/project-design-theory/as/)（この repo の `as/`） | 「意識とは何か」の探索 — 内受容感覚・予測-誤差ループ・生存-信頼評価・抱持の4層モデル |
 | [kesson-space](https://uminomae.github.io/project-design-theory/ks/)（この repo の `ks/`） | 欠損駆動思考の3D体験空間 |
-| [project-design](https://uminomae.github.io/project-design-theory/)（この repo の `pd/`） | プロジェクトデザイン論 — Doing と Being を包含する構想・設計・実行 |
+| [project-design](https://uminomae.github.io/project-design-theory/)（この repo の `pd/`） | プロジェクトデザイン論 — プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営み |
 
 ## Author
 
