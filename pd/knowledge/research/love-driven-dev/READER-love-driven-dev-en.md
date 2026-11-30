@@ -2380,7 +2380,7 @@ Next, the field on the making side. The previous chapter read the person who mak
 
 <details class="pd-column"><summary>The "design" that the top page of Project Design Theory sets out</summary>
 
-[The top page of Project Design Theory](../index.html), where this page is placed, sets out project design as "the work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself". The same page also writes that a project here is an event that includes not only "what we do (Doing)" but also "what is happening (Being)". pjdhiro sees it as envisioning and designing not only what is happening but also what will likely happen and what may happen, and calls this dealing with uncertainty. Then what it engages with is not limited to the content of what is done or the things that get made.
+[The top page of Project Design Theory](../index.html), where this page is placed, sets out project design as "the work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself". The same page also writes that a project here is an event that includes "what we are drawn into (Falling)", "what is happening (Being)" and "what we do (Doing)". pjdhiro sees it as envisioning and designing not only what is happening but also what will likely happen and what may happen, and calls this dealing with uncertainty. Then what it engages with is not limited to the content of what is done or the things that get made.
 
 </details>
 

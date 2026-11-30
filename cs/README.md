@@ -29,12 +29,6 @@ The survey reads theories from 30 fields in the original and sets them side by s
 
 調べでは、30 の分野の論を原典で読んで並べ、見つかった特徴を論じて、定義に組み込んでいきます。新しい形に至らずに終わる形（片方が勝つ・固まる・消える）も並べています。
 
-The "Five-Stage Model of Creation" is a provisional definition that writes the structure and process something follows when it comes into being, in five stages: Field (場), Wave (波), Edge (縁), Vortex (渦) and Bundle (束). It is a hypothesis from pjdhiro's own felt sense and was there before the survey of 30 fields.
-
-The survey reads theories from 30 fields in the original and sets them side by side; the features found there are discussed and built into the definition. Courses that end without reaching a new form (one side wins, hardens or disappears) are set out as well.
-
-特定の思想体系に依存しない独立モジュールであり、調査データと Web UI を同梱する。
-
 ## 創造の5段階モデル / Five-Stage Model of Creation
 
 | 段階 / Stage | 日本語 | English | 構造 / Structure | プロセス / Process |

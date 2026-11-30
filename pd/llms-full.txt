@@ -6,7 +6,7 @@
 
 ## Site Overview
 
-This is the hub site of pjdhiro presenting **Project Design Theory (プロジェクトデザイン論)** — the work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself (プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営み). It encompasses both Doing (actions) and Being (phenomena).
+This is the hub site of pjdhiro presenting **Project Design Theory (プロジェクトデザイン論)** — the work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself (プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営み). It encompasses Falling (what we are drawn into), Being (what is happening) and Doing (what we do).
 
 - **Primary Language**: Japanese (日本語), with English summaries
 - **Site URL**: https://uminomae.github.io/project-design-theory/
@@ -22,7 +22,7 @@ project managers, business owners, team leads, and researchers of project-manage
 ## Questions This Site Answers
 
 - **What does it mean to design a project-management method itself?** — Instead of only selecting and applying an existing method such as PMBOK, the way a given project is run and managed becomes a design object. Project Design defines two objects: (1) envisioning, designing, and executing a project; (2) envisioning and designing the method of executing and managing it.
-- **How does it relate to PMBOK?** — Tailoring the way of proceeding to the situation is also written in the PMBOK Guide, 7th edition, and Project Design Theory looks at the same place. To it, it adds three viewpoints, Doing (what we do), Being (what is happening) and Falling (what we are drawn into), and looks closely at emotional processing and communication. Mainly for-profit and non-profit business; the framework is also extended to research, life and similar undertakings. Environmental adaptation (material conditions) takes the PMBOK Guide, 7th edition, and similar work as prior knowledge.
+- **How does it relate to PMBOK?** — Tailoring the way of proceeding to the situation is also written in the PMBOK Guide, 7th edition, and Project Design Theory looks at the same place. To it, it adds three viewpoints, Falling (what we are drawn into), Being (what is happening) and Doing (what we do), and looks closely at emotional processing and communication. Mainly for-profit and non-profit business; the framework is also extended to research, life and similar undertakings. Environmental adaptation (material conditions) takes the PMBOK Guide, 7th edition, and similar work as prior knowledge.
 - **What gets added to the design scope?** — Project work is split into environmental adaptation (material) and communication (non-material); communication is split into information processing and emotional processing. Emotional processing — emotional contagion, emotional metacognition, personal boundaries, acceptance, value — is the main focus. Kesson-Driven Thinking (starting from noticing what is missing) is used as a thinking method.
 - **Where does it apply?** — Mainly for-profit and non-profit business, but the framework applies to any purposeful activity that repeats envisioning, decision-making, execution, and adjustment (research, life, etc.).
 - **Where to start?** — Concrete explorations: team size (3 and 7) and emotions and relationships as flows (readers below).
@@ -37,7 +37,7 @@ The work of envisioning, designing and, while proceeding, remaking both the shap
 How it relates to PMBOK:
 
 - **Question** — How can the shape of a project, and its way of proceeding itself, be envisioned, designed and remade while proceeding?
-- **View** — Tailoring the way of proceeding to the situation is also written in the PMBOK Guide, 7th edition, and Project Design Theory looks at the same place. To it, it adds three viewpoints, Doing (what we do), Being (what is happening) and Falling (what we are drawn into), and looks closely at emotional processing and communication.
+- **View** — Tailoring the way of proceeding to the situation is also written in the PMBOK Guide, 7th edition, and Project Design Theory looks at the same place. To it, it adds three viewpoints, Falling (what we are drawn into), Being (what is happening) and Doing (what we do), and looks closely at emotional processing and communication.
 - **Conditions** — Mainly for-profit and non-profit business; the framework is also extended to research, life and similar undertakings. Environmental adaptation (material conditions) takes the PMBOK Guide, 7th edition, and similar work as prior knowledge.
 - **Attribution** — A view that comes from pjdhiro's experience, still being explored. Most of the text is written by Claude.
 

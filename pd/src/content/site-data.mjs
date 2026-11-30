@@ -51,8 +51,6 @@ const SITE_MENU_LINKS = [
   },
 ];
 
-const KNOWLEDGE_MENU_KEYS = ["design-thinking", "trust", "value"];
-
 // 読み物（pjdhiro 2026-11-13・違和感帳「menu にLove駆動開発と呼びたいものベータへのリンクを追加して」）。
 // トップ・読み物・wiki のどのメニューにも出す
 // 読み物の欄。Love駆動開発は 2026-11-26 に Sites へ移したので、今は空（空なら欄を出さない）
@@ -108,13 +106,6 @@ export function getMenuItems({ currentSite = "home", context = "main" } = {}) {
 
   if (context === "main") {
     items.push(
-      { type: "separator" },
-      { type: "label", labelKey: "menu.researchNotes" },
-      ...KNOWLEDGE_MENU_KEYS.map((key) => ({
-        type: "knowledge-link",
-        key,
-        href: `?knowledge=${key}`,
-      })),
       ...toolMenuItems(),
       { type: "separator" },
       { type: "action", labelKey: "slides.trigger", modalOpen: "slides" },
@@ -146,10 +137,8 @@ export const TRANSLATIONS = {
     "menu.kesson": "欠損駆動思考",
     "menu.creation": "創造とは",
     "menu.awareness": "意識とは",
-    "menu.researchNotes": "調査ノート",
     "menu.readings": "読み物",
     "menu.loveDrivenDev": "Love駆動開発と呼びたいもの β",
-    "menu.handover": "Claude から LLM への申し送り",
     "menu.about": "このサイトについて",
     "menu.tools": "ツール",
     "menu.toolScreener": "ものの見方の広さスクリーナー",
@@ -157,7 +146,7 @@ export const TRANSLATIONS = {
     "controls.languageAria": "言語切替",
     "hero.titleName": "プロジェクトデザイン論",
     "hero.notice":
-      "<a href=\"./reader/love-driven-dev.html\">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>ここでいうプロジェクトは「やること（Doing）」だけでなく「起きていること（Being）」まで含む出来事です。",
+      "<a href=\"./reader/love-driven-dev.html\">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>ここでいうプロジェクトは、「引かれて起きてしまうこと（Falling）」「起きていること（Being）」「やること（Doing）」を含む出来事です。",
     "search.label": "このサイトについて、Claude に質問する",
     "search.button": "聞く",
     "search.note": "ページを探す・言葉の意味を聞く・読む順を相談するなど。claude.ai のチャットが開き、Claude がこのサイトを読んで答えます（claude.ai のアカウントが要ります）。",
@@ -175,7 +164,7 @@ export const TRANSLATIONS = {
     "overview.p1":
       "プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。ここでいうデザインは、見た目の形でなく、構想し、先々まで配慮する働きです。",
     "overview.p2":
-      "このサイトでは、定義・射程・領域で枠を決め、思考のフローと経験のフローの視点で整理しています。",
+      "このサイトでは、対象・射程・領域で枠を決め、思考のフローと経験のフローの視点で整理しています。",
     "overview.flow.label": "思考のフロー",
     "overview.flow.s1": "構想する",
     "overview.flow.s2": "設計する",
@@ -188,7 +177,7 @@ export const TRANSLATIONS = {
     "repo.gairon": "プロジェクトデザイン概論",
     "repo.gaironDesc":
       "この定義の説明に要るプロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、そのあと、進め方そのものをデザインする見方を詳しく見る概論",
-    "overview.definition.title": "定義",
+    "overview.definition.title": "対象",
     "overview.definition.item1": "プロジェクトの構想・設計・実行",
     "overview.definition.item2": "実行・管理方法の構想・設計",
     "overview.scope.title": "射程",
@@ -230,9 +219,6 @@ export const TRANSLATIONS = {
     "section.questions.title": "探索ログ",
     "section.questions.body":
       "プロジェクトデザイン論の途中で立った問いと、今の答えです。どれも読み物にして、調べながら更新しています。",
-    "shelf.self": "私を見る",
-    "shelf.number": "数と回転",
-    "shelf.org": "経営と組織",
     "log.tagQ": "問い",
     "log.tagA": "今の答え",
     "log.modalTitle": "探索ログ",
@@ -263,12 +249,10 @@ export const TRANSLATIONS = {
     "log.waveVortex.q": "宇宙は「モノ」でできているか、「流れ」でできているか。",
     "log.waveVortex.a": "「宇宙は海の渦のような現象でできている」という直観を、物理学と思想史のどこまでが支えるかを、実証・解釈・推測に分けて確かめている。",
     "log.waveVortex.t": "波間の渦（創造とは）",
-    "shelf.mind": "心の動き",
     "doing.sub.environment": "経営学",
     "doing.sub.abilities": "能力とは",
     "doing.sub.emotional": "感情処理",
     "being.sub.mathPhysics": "環境",
-    "shelf.thinking": "思考とは",
     "shelf.love": "Love と駆動源",
     "shelf.translations": "原典を日本語で読む",
     "shelfItem.managementDrivers": "経営学の考え方は、どこまで効くか",
@@ -367,10 +351,10 @@ export const TRANSLATIONS = {
     "section.references.title": "影響を受けた論",
     "section.references.body":
       "pjdhiro が影響を受けてきた論です。原典の一部は、日本語で読めます。",
-    "repo.refPsychology": "心理学",
+    "repo.refPsychology": "影響を受けた心理学",
     "repo.refPsychologyDesc":
       "精神分析と発達心理。学者の名前、主要な論の短い説明、pjdhiro の印象の順に紹介する",
-    "repo.refManagement": "経営学",
+    "repo.refManagement": "影響を受けた経営学",
     "repo.refManagementDesc":
       "戦略・ファイナンス・マーケティング・プロジェクトマネジメント・イノベーション・組織。読んだ版と、pjdhiro の印象の順に紹介する",
     "repo.screener": "ものの見方の広さスクリーナー",
@@ -384,7 +368,6 @@ export const TRANSLATIONS = {
     "modal.knowledgeTitle": "調査ノート",
     "knowledge.pdf.pending": "PDF準備中",
     "knowledge.pdf.open": "PDFで読む",
-    "howto.triggerLabel": "AIに読ませる",
     "howto.title": "このプロジェクトを AI に読ませる",
     "howto.steps.heading": "3ステップで始める",
     "howto.steps.1": "LLM（Claude.ai / ChatGPT / Gemini 等）を開く",
@@ -399,7 +382,7 @@ export const TRANSLATIONS = {
     "howto.research.desc":
       "このプロジェクトの理論構造や調査手法を、自分のテーマに転用できます。",
     "howto.research.ex1":
-      "「Doing・Being・Falling の三つの基底で、自分のプロジェクトを見直したい」",
+      "「Falling・Being・Doing の三つの基底で、自分のプロジェクトを見直したい」",
     "howto.research.ex2":
       "「30領域の三角測量手法を参考に、○○を多角的に調査して」",
     "howto.research.ex3":
@@ -408,7 +391,7 @@ export const TRANSLATIONS = {
       "「生存と信頼の信号の見方で、チームの関係性を分析したい」",
     "howto.prompt.research.label": "調査向けプロンプト",
     "howto.prompt.research.code":
-      "https://github.com/uminomae/project-design-theory\n\nこのrepoを読んで、中にある理論構造\n（Doing/Being/Falling の三つの基底、創造の5段階モデル、\n生存と信頼の信号、三角測量など）を参考に、\n「○○」というテーマを多角的に分析してください。",
+      "https://github.com/uminomae/project-design-theory\n\nこのrepoを読んで、中にある理論構造\n（Falling/Being/Doing の三つの基底、創造の5段階モデル、\n生存と信頼の信号、三角測量など）を参考に、\n「○○」というテーマを多角的に分析してください。",
     "howto.harness.heading": "B. LLM協働環境を自分のプロジェクトに導入する",
     "howto.harness.desc":
       "CLAUDE.md と docs/rules/（判断の仕方・誤りの型・書き方・調べ方）の設計を参考にできます。",
@@ -434,7 +417,7 @@ export const TRANSLATIONS = {
     "howto.map.colTitle": "ページタイトル",
     "howto.map.colContent": "コンテンツ概要",
     "howto.map.pd":
-      "Doing（やること）・Being（起きていること）・Falling（引かれて起きてしまうこと）を包含するプロジェクトの構想・設計・実行の理論",
+      "Falling（引かれて起きてしまうこと）・Being（起きていること）・Doing（やること）を包含するプロジェクトの構想・設計・実行の理論",
     "howto.map.cs.title": "創造とは",
     "howto.map.cs":
       "物事が生まれるとき、どんな構造と過程をたどるのか。30 の分野の論を並べ、五つの段（場 → 波 → 縁 → 渦 → 束）で書く探究",
@@ -461,10 +444,8 @@ export const TRANSLATIONS = {
     "menu.kesson": "KESSON-DRIVEN",
     "menu.creation": "CREATION",
     "menu.awareness": "CONSCIOUSNESS",
-    "menu.researchNotes": "Research Notes",
     "menu.readings": "Readings",
     "menu.loveDrivenDev": "What I Want to Call Love-Driven Development (beta)",
-    "menu.handover": "HANDOVER TO LLMS (JA)",
     "menu.about": "ABOUT THIS SITE (JA)",
     "menu.tools": "Tools",
     "menu.toolScreener": "Breadth-of-View Screener",
@@ -472,7 +453,7 @@ export const TRANSLATIONS = {
     "controls.languageAria": "Language switcher",
     "hero.titleName": "Project Design Theory",
     "hero.notice":
-      'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.<br>Here, a project is an event that includes not only "Doing" but also "Being."',
+      'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.<br>Here, a project is an event that includes "what we are drawn into (Falling)," "what is happening (Being)," and "what we do (Doing)."',
     "search.label": "Ask Claude about this site",
     "search.button": "Ask",
     "search.note": "Find a page, ask what a term means, or ask where to start. A claude.ai chat opens and Claude answers by reading this site (a claude.ai account is needed).",
@@ -490,7 +471,7 @@ export const TRANSLATIONS = {
     "overview.p1":
       "The work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Design here means not visible form but the work of envisioning and caring for what lies ahead.",
     "overview.p2":
-      "On this site, we set the frame with the definition, scope, and domain, and organize what lies within it from the viewpoints of the flow of thought and the flow of experience.",
+      "On this site, we set the frame with the objects, scope, and domain, and organize what lies within it from the viewpoints of the flow of thought and the flow of experience.",
     "overview.flow.label": "The flow of thought",
     "overview.flow.s1": "Envision",
     "overview.flow.s2": "Design",
@@ -503,7 +484,7 @@ export const TRANSLATIONS = {
     "repo.gairon": "Introduction to Project Design",
     "repo.gaironDesc":
       "Gives working definitions of the terms needed to explain this definition (project, project management, plan, design), then looks closely at designing the way of proceeding itself (in Japanese)",
-    "overview.definition.title": "Definition",
+    "overview.definition.title": "Objects",
     "overview.definition.item1":
       "Envisioning, designing, and executing projects",
     "overview.definition.item2":
@@ -547,9 +528,6 @@ export const TRANSLATIONS = {
     "section.questions.title": "Exploration Log",
     "section.questions.body":
       "Questions that came up along the way in Project Design, with their current answers. Each one is a reader that is being researched and updated. The pages are in Japanese.",
-    "shelf.self": "Looking at the self",
-    "shelf.number": "Numbers and rotation",
-    "shelf.org": "Management and organizations",
     "log.tagQ": "Question",
     "log.tagA": "Current answer",
     "log.modalTitle": "Exploration Log",
@@ -580,12 +558,10 @@ export const TRANSLATIONS = {
     "log.waveVortex.q": "Is the universe made of \"things\" or of \"flows\"?",
     "log.waveVortex.a": "It checks how far physics and the history of ideas support the intuition that the universe is made of phenomena like vortices in the sea, keeping evidence, interpretation and conjecture apart.",
     "log.waveVortex.t": "Vortices between waves (What Is Creation)",
-    "shelf.mind": "Workings of the mind",
     "doing.sub.environment": "Management",
     "doing.sub.abilities": "What Are Abilities",
     "doing.sub.emotional": "Emotional processing",
     "being.sub.mathPhysics": "Environment",
-    "shelf.thinking": "What Is Thinking",
     "shelf.love": "Love and driving sources",
     "shelf.translations": "Source texts in Japanese translation",
     "shelfItem.managementDrivers": "How far do management ideas work?",
@@ -684,10 +660,10 @@ export const TRANSLATIONS = {
     "section.references.title": "Influences",
     "section.references.body":
       "The theories that have influenced pjdhiro. Some of the source texts can be read in Japanese translation.",
-    "repo.refPsychology": "Psychology",
+    "repo.refPsychology": "Psychology That Influenced pjdhiro",
     "repo.refPsychologyDesc":
       "Psychoanalysis and developmental psychology: the scholar, a short note on the main theory, and pjdhiro's impression (Japanese)",
-    "repo.refManagement": "Management",
+    "repo.refManagement": "Management That Influenced pjdhiro",
     "repo.refManagementDesc":
       "Strategy, finance, marketing, project management, innovation, and organizations: the edition pjdhiro read, and pjdhiro's impression (Japanese)",
     "repo.screener": "Breadth-of-View Screener",
@@ -701,7 +677,6 @@ export const TRANSLATIONS = {
     "modal.knowledgeTitle": "Research note",
     "knowledge.pdf.pending": "PDF pending",
     "knowledge.pdf.open": "Open PDF",
-    "howto.triggerLabel": "Let AI Read",
     "howto.title": "Let AI Read This Project",
     "howto.steps.heading": "Start in 3 Steps",
     "howto.steps.1": "Open an LLM (Claude.ai / ChatGPT / Gemini, etc.)",
@@ -716,7 +691,7 @@ export const TRANSLATIONS = {
     "howto.research.desc":
       "Apply the theoretical structures and research methods in this project to your own topic.",
     "howto.research.ex1":
-      '"I want to review my project through the three foundations of Doing, Being, and Falling"',
+      '"I want to review my project through the three foundations of Falling, Being, and Doing"',
     "howto.research.ex2":
       '"Research ○○ from multiple angles using the 30-domain triangulation method"',
     "howto.research.ex3":
@@ -725,7 +700,7 @@ export const TRANSLATIONS = {
       '"I want to analyze team dynamics through the signals of survival and trust"',
     "howto.prompt.research.label": "Research Prompt",
     "howto.prompt.research.code":
-      "https://github.com/uminomae/project-design-theory\n\nPlease read this repo, and using the\ntheoretical structures within (the three foundations of Doing/Being/Falling,\nFive-Stage Model of Creation, the signals of\nsurvival and trust, triangulation, etc.), analyze the topic\n\"○○\" from multiple perspectives.",
+      "https://github.com/uminomae/project-design-theory\n\nPlease read this repo, and using the\ntheoretical structures within (the three foundations of Falling/Being/Doing,\nFive-Stage Model of Creation, the signals of\nsurvival and trust, triangulation, etc.), analyze the topic\n\"○○\" from multiple perspectives.",
     "howto.harness.heading": "B. Set Up LLM Collaboration in Your Project",
     "howto.harness.desc":
       "Reference the design of CLAUDE.md and docs/rules/ (how to judge, recurring error types, how to write, how to research).",
@@ -752,7 +727,7 @@ export const TRANSLATIONS = {
     "howto.map.colTitle": "Page Title",
     "howto.map.colContent": "Content Overview",
     "howto.map.pd":
-      "Theory of project envisioning, design, and execution encompassing Doing, Being, and Falling",
+      "Theory of project envisioning, design, and execution encompassing Falling, Being, and Doing",
     "howto.map.cs.title": "What Is Creation",
     "howto.map.cs":
       "What structure and process does something follow when it comes into being? An exploration that sets theories from 30 fields side by side and writes them in five stages (Field → Wave → Edge → Vortex → Bundle)",
