@@ -7,6 +7,9 @@
 - docs/rules/stance.md      → docs/rules/stance-core.md
     見出しと、各項目の頭の一文（上の段の「- 」の行）だけを並べる。日付・発言の出所の括弧は外す。
     言葉は変えない。下の段の補いは載せず、件数を「〔補い n〕」で示す。
+    題材の束を別の文書（stance-unit-circle.md・stance-euler.md・stance-julia.md）に移した案内の行
+    （「- 【移した束】」）だけは、下の段でもそのまま載せる（2026-12-01）。移した文書の中身は載せない
+    （元から芯に載らない、下の段の行だけなので）。
 - docs/rules/corrections.md → docs/rules/corrections-core.md
     型の表の「型・やりがちなこと・pjdhiro の構え」の三列だけを並べる。「書く前の確認」は正本で読む。
 
@@ -61,15 +64,19 @@ def stance_core() -> str:
         l = body[i]
         if l.startswith("- "):
             n = 0
+            moved = []
             j = i + 1
             while j < len(body) and body[j].startswith("  "):
-                if body[j].lstrip().startswith("- "):
+                if body[j].lstrip().startswith("- 【移した束】"):
+                    moved.append("  " + strip_sources(body[j].lstrip()))
+                elif body[j].lstrip().startswith("- "):
                     n += 1
                 j += 1
             t = strip_sources(l)
             if n:
                 t += f"〔補い {n}〕"
             out.append(t)
+            out.extend(moved)
             i = j
             continue
         if l.startswith("  "):

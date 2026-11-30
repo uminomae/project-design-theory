@@ -69,7 +69,7 @@ repo を取得できない LLM には、上の節の raw の URL か、[llms.txt
 
 読む量は、窓の大きさに合わせて三段にします。
 
-1. 必ず（約 7〜8 万トークン）：`stance.md` と `corrections.md` の全文（上の節の raw）、読み物の公開ページの冒頭の概要と各部の頭。
+1. 必ず（約 10 万トークン）：`stance.md` と `corrections.md` の全文（上の節の raw）、読み物の公開ページの冒頭の概要と各部の頭。
 2. 余裕があれば（約 20 万トークン）：正本 `READER-love-driven-dev.md` の全文（[raw](https://raw.githubusercontent.com/uminomae/project-design-theory/main/pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md)）。窓に入りきらなければ、部（`<!--PART:` の印）ごとに読みます。
 3. あとは題材に合わせて開きます。
    - 題材が repo の中で扱われているか：DOI・題・著者名で repo を検索します。読み物がすでに扱っていれば、それをなぞらず、足せる所を書きます。
@@ -78,6 +78,7 @@ repo を取得できない LLM には、上の節の raw の URL か、[llms.txt
    - 共感：[共感とは](https://uminomae.github.io/project-design-theory/reader/empathy.html)
    - 心理的安全性：[心理的安全性とは](https://uminomae.github.io/project-design-theory/reader/psychological-safety.html)
    - 不安：[不安とは](https://uminomae.github.io/project-design-theory/reader/anxiety.html)
+   - `stance.md` の「【移した束】」の題材に当てるとき：`docs/rules/stance-unit-circle.md`（単位円の図）・`docs/rules/stance-euler.md`（複素数・オイラーの等式と、思考・推論・能力）・`docs/rules/stance-julia.md`（ジュリア集合の漸化式）
    - 既存の理論・東洋思想・創造の五段階の語に当てるとき：`docs/rules/stance-theories.md`
    - その読み物で何を決めたかを知りたいとき：`docs/rules/decisions.md` のそのページの行
 

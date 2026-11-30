@@ -37,14 +37,15 @@
 
 毎回読むのは最初の行の二つの正本（`stance.md`・`corrections.md`）の全文。芯だけで始めない。残りは、その作業をするときに読む（2026-11-19。芯だけで始めると、それまでの議論が読めていない返事になったため）。
 
-**読みに行くのをためらわない。** 分けて置いたもの（`stance-theories.md`・`corrections-examples.md`・`corrections-rg.md`・`corrections-k.md` ほか）も、少しでも関わりそうなら開く。判断を仰ぐ前・案を出す前・公開文を書く前・pjdhiro の言葉の読みに迷ったときは、関わる節を必ず開く。トークンの節約を、判断の精度より先にしない（2026-11-19。読みに行く手間より、判断の精度を保つことを先にする）。
+**読みに行くのをためらわない。** 分けて置いたもの（`stance-unit-circle.md`・`stance-euler.md`・`stance-julia.md`・`stance-theories.md`・`corrections-examples.md`・`corrections-rg.md`・`corrections-k.md` ほか）も、少しでも関わりそうなら開く。判断を仰ぐ前・案を出す前・公開文を書く前・pjdhiro の言葉の読みに迷ったときは、関わる節を必ず開く。トークンの節約を、判断の精度より先にしない（2026-11-19。読みに行く手間より、判断の精度を保つことを先にする）。
 
 | いつ | 読むもの |
 |---|---|
-| 毎回 | `docs/rules/stance.md` の全文：pjdhiro の見方と判断の仕方（各項目と、その下の段の補い。決めた見方を一般にした行で、発言の原文と場面は書かない）。迷ったら、pjdhiro ならどう判断するかをここで確かめる。`docs/rules/corrections.md` の全文：Claude が繰り返す誤りの型。自分の案がどの型に当たるかを見て、「書く前の確認」を読む。芯（`stance-core.md`・`corrections-core.md`）は `scripts/rules-core.py` が正本から作る目次で、手で直さない。芯だけで済ませない |
+| 毎回 | `docs/rules/stance.md` の全文：pjdhiro の見方と判断の仕方（各項目と、その下の段の補い。決めた見方を一般にした行で、発言の原文と場面は書かない）。迷ったら、pjdhiro ならどう判断するかをここで確かめる。`docs/rules/corrections.md` の全文：Claude が繰り返す誤りの型。自分の案がどの型に当たるかを見て、「書く前の確認」を読む。どちらも一度の Read に入りきらないので、`offset`・`limit` で分けて終わりまで読む。芯（`stance-core.md`・`corrections-core.md`）は `scripts/rules-core.py` が正本から作る目次で、手で直さない。芯だけで済ませない |
 | 公開文を書く・直す | `docs/rules/writing.md`：公開文の書き方。`docs/rules/corrections-examples.md`：当たりそうな型の行だけ。`docs/rules/corrections-rg.md`：型 R・G の確認のうち、当たる節だけ（pjdhiro に手作業を頼むときは R5）。main に出す前に念入りに見るときは `docs/rules/review.md`：レビューの手順 |
 | 公開ページを作る・直す（commit の前と main に送る前。必ず） | `.claude/skills/public-page-review/SKILL.md`：これまで公開ページで起きた誤りから溜めた点検の表。§1・§2 は毎回、残りは触ったものの節。直しや指摘があったら、同じ作業で表に足す。通したら `bash scripts/public-page-review.sh --done`（無いと pre-commit が止める）（pjdhiro 2026-11-10） |
 | 手を動かす作業（git の取り込み・push、生成・検査、画面、調べと記録）を始める | `docs/rules/corrections-k.md`：型 K の確認のうち、K0 と、その作業の節だけ。worktree で始めるときは、取り込みを回す前に K1 を読む |
+| 題材の束に少しでも関わる（`stance.md` の「【移した束】」の行。2026-12-01 に分けた） | その文書の全部。`docs/rules/stance-unit-circle.md`：単位円の図（HOME の流れの図、Being・Doing・Falling・人間・私の置き方、段階や学問を図に並べる話）。`docs/rules/stance-euler.md`：複素数・オイラーの等式と、思考・推論・能力（複素平面・四元数・回転・ゼロとイチ・美・演繹力、読み物「オイラーの等式が、たたんだもの」、#204〜#206）。`docs/rules/stance-julia.md`：ジュリア集合の漸化式（読み物 julia-potential、意思決定、起業家の歩み、円の雲の「私」、渦と雲） |
 | 既存の理論・東洋思想・五段階の語を扱う | `docs/rules/stance-theories.md`：理論との距離 |
 | 調べる・引用する | `docs/rules/sources.md`：調べ方と原典の照合 |
 | wiki を作り直す・ページを足す | `.claude/skills/wiki-compile/SKILL.md`：作り直しは週に一度、別のセッションにまとめて出す（「週の作り直し」）。正本を直して wiki の知らせが出ても、その作業では作り直さない（pjdhiro 2026-11-24） |
