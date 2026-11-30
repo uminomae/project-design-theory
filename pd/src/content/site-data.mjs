@@ -171,7 +171,6 @@ export const TRANSLATIONS = {
     "toc.button": "☰ 目次",
     "toc.open": "目次を開く",
     "toc.close": "閉じる",
-    "section.overview.label": "Overview",
     "section.overview.title": "プロジェクトデザインとは",
     "overview.p1":
       "プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。ここでいうデザインは、見た目の形でなく、構想し、先々まで配慮する働きです。",
@@ -198,7 +197,6 @@ export const TRANSLATIONS = {
     "overview.domain.title": "領域",
     "overview.domain.body":
       "コミュニケーション（情報処理＋感情処理）と環境適応（経営学など）",
-    "section.doing.label": "Doing",
     "section.doing.title": "やること - Doing",
     "section.doing.body": "私には、やることが、こう見えています。経営学は、解くべき問題が見えたあとの進め方に、多くの知見を積んできました。私が足せるのは、その手前かもしれません。生き延びられるか（生存）と、つながっていられるか（信頼）の見込みと経験がずれたときに湧く欠けや違和感を、すぐに解かずに問いのまま持っておくと（欠損駆動思考）、そこから構想や計画が始まります。進め方そのものも、そうして進めながら構想し直せるのではないか、と思います。",
     "doing.principles.title": "行動原理",
@@ -214,7 +212,6 @@ export const TRANSLATIONS = {
     "repo.kesson": "欠損駆動思考",
     "repo.kessonDesc":
       "記号の上では 0 と出るところで、人は何を感じているのか。欠けている感じや違和感を駆動源にする、思考や精神の構えを見る探究",
-    "section.being.label": "Being",
     "section.being.title": "起きていること - Being",
     "section.being.body":
       "私には、プロジェクトで起きていることが、こう見えています。波が立つ前の安定した海のような場に、差が生まれて波が立ち、異質なものが縁で出会ってぶつかり、渦としてひとつのまとまりが立ち上がり、束として新しい形が残ります。そう見えるのは、私が、生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号で世界を切り取っているからではないか、と思います。意識も、そうして切り取られた渦の一つかもしれません。",
@@ -224,14 +221,12 @@ export const TRANSLATIONS = {
     "repo.awarenessModel": "意識とは",
     "repo.awarenessModelDesc":
       "人は、何で世界を切り取っているのか。生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号から見る探究",
-    "section.falling.label": "Falling (Becoming)",
     "section.falling.title": "引かれて起きてしまうこと - Falling",
     "section.falling.body":
       "意図してすること（Doing）でも、ただ起きていること（Being）でもなく、Love と呼びたい何かに引かれて、私という場所で起きてしまうこと。恋に落ちる（fall in love）、惚れる、のように、私は起きていることの外にいるのでなく、その内側にいると感じます。そして、なってしまうことと、なろうとすることが、見分けられるまま、一つの動きになっているように見えます。どちらも、中動と呼ばれる動きの面かもしれません。プロジェクトの駆動源は、ここにあるのではないかと思います。",
     "repo.loveDrivenDev": "Love駆動開発と呼びたいもの β",
     "repo.loveDrivenDevDesc":
       "何に駆られてプロジェクトを行うのか。人やプロジェクトを動かしているもの（駆動源）が何かを探す読み物",
-    "section.questions.label": "Exploration log",
     "section.questions.title": "探索ログ",
     "section.questions.body":
       "プロジェクトデザイン論の途中で立った問いと、今の答えです。どれも読み物にして、調べながら更新しています。",
@@ -363,15 +358,12 @@ export const TRANSLATIONS = {
     "shelfItem.psychologicalSafety": "<a href=\"./reader/psychological-safety.html\">心理的安全性とは</a>",
     "shelfItem.conjugateVector": "共役のベクトルを当てる力（🚧 工事中）",
     "shelfItem.lookingAtAbilities": "能力を見る",
-    "section.tools.label": "Tools",
     "section.tools.title": "ツール",
     "section.tools.body":
       "自分で試して、自分のものの見方に気づくきっかけにします。",
-    "section.aboutSite.label": 'About this site',
     "section.aboutSite.title": 'このサイトについて',
     "section.aboutSite.toc": "<p>このサイトの最終の目的は、プロジェクトデザイン論を作ることです。HOME は、その論の教科書のようなものの目次です。論はまだできあがる途中ですが、今も二つの使い方ができます。一つは、出典から原典へと辿って読む参考書としての使い方です。もう一つは、pjdhiro の見方と判断の基準を書いた設定と辞書を、手元の AI に読み込ませる使い方です。</p><p>文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたもので、pjdhiro がすべてを確かめてはいません。一般的な見方に別の面を足している所もあります。</p>",
     "section.aboutSite.link": 'このサイトについて',
-    "section.references.label": "Influences",
     "section.references.title": "影響を受けた論",
     "section.references.body":
       "pjdhiro が影響を受けてきた論です。原典の一部は、日本語で読めます。",
@@ -494,7 +486,6 @@ export const TRANSLATIONS = {
     "toc.button": "☰ Contents",
     "toc.open": "Open contents",
     "toc.close": "Close",
-    "section.overview.label": "Overview",
     "section.overview.title": "What is project design",
     "overview.p1":
       "The work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Design here means not visible form but the work of envisioning and caring for what lies ahead.",
@@ -523,7 +514,6 @@ export const TRANSLATIONS = {
     "overview.domain.title": "Domain",
     "overview.domain.body":
       "Communication (information processing + emotional processing) and environmental adaptation (management studies, etc.)",
-    "section.doing.label": "Doing",
     "section.doing.title": "What We Do - Doing",
     "section.doing.body": "To me, doing looks like this. Management studies have built up much knowledge on how to proceed once the problem to solve is in view. What I can add may lie before that. When the outlook for whether I can survive and whether I can stay connected (trust) drifts from what I actually experience, a sense of lack or unease arises. If I hold it as a question instead of resolving it at once (Kesson-Driven Thinking), envisioning and planning begin from there. I think the way of proceeding itself can also be re-envisioned in this way, while proceeding.",
     "doing.principles.title": "Principles of Action",
@@ -539,7 +529,6 @@ export const TRANSLATIONS = {
     "repo.kesson": "Kesson-Driven Thinking",
     "repo.kessonDesc":
       "What do people sense where symbols read zero? An exploration of a stance of mind driven by a sense of lack or unease",
-    "section.being.label": "Being",
     "section.being.title": "What Is Happening - Being",
     "section.being.body":
       "To me, what happens in a project looks like this. In a field, a stable state like the sea before waves rise, differences arise as waves, unlike things meet and collide at the edge, a whole stands up as a vortex, and a new form remains as a bundle. I think it may look this way because I cut the world with two signals: whether I can survive, and whether I can stay connected (trust). Consciousness, too, may be one of the vortices cut out in this way.",
@@ -549,14 +538,12 @@ export const TRANSLATIONS = {
     "repo.awarenessModel": "What Is Consciousness",
     "repo.awarenessModelDesc":
       "What do people cut the world with? An exploration through two signals: whether we can survive, and whether we can stay connected (trust)",
-    "section.falling.label": "Falling (Becoming)",
     "section.falling.title": "What We Are Drawn Into - Falling",
     "section.falling.body":
       "Neither what we intend to do (Doing) nor what is simply happening (Being): being drawn by something I want to call Love, so that it happens, with me as the place where it happens. As in falling in love, I feel I am not outside what is happening but inside it. And what I end up becoming and what I try to become seem to stay distinguishable while moving as one. Both may be faces of what is called the middle voice. I think what drives projects may lie here.",
     "repo.loveDrivenDev": "What I Want to Call Love-Driven Development (beta)",
     "repo.loveDrivenDevDesc":
       "What am I driven by when I carry out a project? A reader that looks for what moves people and projects (the driving source)",
-    "section.questions.label": "Exploration log",
     "section.questions.title": "Exploration Log",
     "section.questions.body":
       "Questions that came up along the way in Project Design, with their current answers. Each one is a reader that is being researched and updated. The pages are in Japanese.",
@@ -688,15 +675,12 @@ export const TRANSLATIONS = {
     "shelfItem.psychologicalSafety": "<a href=\"./reader/psychological-safety-en.html\" hreflang=\"en\">What Is Psychological Safety</a>",
     "shelfItem.conjugateVector": "The ability to apply a conjugate vector (🚧 under construction)",
     "shelfItem.lookingAtAbilities": "Looking at abilities",
-    "section.tools.label": "Tools",
     "section.tools.title": "Tools",
     "section.tools.body":
       "Try it for yourself, as a prompt to notice how you see.",
-    "section.aboutSite.label": 'About this site',
     "section.aboutSite.title": 'About This Site',
     "section.aboutSite.toc": "<p>The final aim of this site is to build a theory of project design. HOME is the table of contents of something like a textbook of that theory. The theory is still being made, but the site can already be used in two ways. One is as a reference, following the citations back to the original sources. The other is to load into your own AI the settings and dictionary that write down pjdhiro's way of seeing and judging.</p><p>Most of the text was written by Claude (an AI by Anthropic), which researched the questions pjdhiro asked, and pjdhiro has not checked everything. In places the text adds another face to the usual view.</p>",
     "section.aboutSite.link": 'About this site (in Japanese)',
-    "section.references.label": "Influences",
     "section.references.title": "Influences",
     "section.references.body":
       "The theories that have influenced pjdhiro. Some of the source texts can be read in Japanese translation.",

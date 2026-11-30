@@ -125,7 +125,7 @@ CSS/HTML を編集する際はこのルールに準拠すること。
 |------|--------|------|
 | 最小（prose block） | 0.95rem | hero-notice, overview-text, being-desc, future-text の p |
 | 標準 | 1rem | タップ対象（menu-toggle, lang-toggle button, footer a, site-menu a）、カード内（card p, card li, repo-card__desc）、h3 |
-| ラベル（例外） | 0.75-0.8rem | hero-label, section-label, menu-label（装飾ラベルはタップ対象外のため例外） |
+| ラベル（例外） | 0.75-0.8rem | hero-label, menu-label（装飾ラベルはタップ対象外のため例外） |
 
 **ルール**: prose block（0.95rem）が本文の最小値。タップ対象・カード内・見出しは 1rem 以上。ラベル類のみ例外。
 
@@ -175,7 +175,7 @@ CSS 変数のみ使用。ハードコードされた色は禁止。
 
 ### 7a. 静的チェック（今までは ui-lint.sh — PostToolUse hook。今は無い）
 
-1. index.html 内の `h1`, `h2`, `span.section-label`, `span.hero-label` に `.glow-heading` が付いているか
+1. index.html 内の `h1`, `h2`, `span.hero-label` に `.glow-heading` が付いているか
 2. 本文ブロック（`.overview-text`, `.hero-notice`, `.being-desc`, `.future-text`）に `.glow-text` が付いているか
 3. `.card` に `.glow-card` が付いているか
 4. `.repo-card` に `.glow-link` が付いているか

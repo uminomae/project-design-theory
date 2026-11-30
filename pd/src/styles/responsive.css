@@ -20,7 +20,8 @@
     .page-hero h1,
     .hero h1 { font-size: 2.5rem; margin-bottom: 2rem; }
     h2 { font-size: 1.5rem; margin-bottom: 1.5rem; }
-    .content-section { padding: 3rem 0; }
+    /* 目次や #… から跳んだとき、章題が右上の Menu の下に入らないように */
+    .content-section { padding: 3rem 0; scroll-margin-top: 2rem; }
     .noscript-fallback { padding: 3rem 1rem; }
     .glow-card { padding: 1.25rem; }
     .glow-link { padding: 0.75rem 1rem; }
