@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """対応表（redirect-map.tsv）から、旧 URL ごとの転送ページを作る。
 
-    python3 -I redirects/build-pages.py <書き出す先> [今までの repo の名前 …]
+    python3 -I redirects/build-pages.py [--wiki] <書き出す先> [今までの repo の名前 …]
 
 index.html と 404.html・README.md は build.py が作る。ここで作るのは、200 で返り、個別の
 canonical を持ち、noindex の無いページ（トップの index.html を含む）。404.html には触らない。
-新しいページが noindex のものは作らない（404.html の転送のままにする）。
+新しいページが noindex のものは作らない（404.html の転送のままにする）。wiki は --wiki を付けたときだけ作る。
 """
 import html, json, sys
 from pathlib import Path
@@ -31,13 +31,14 @@ PAGE = """<!doctype html>
 """
 
 root = Path(__file__).resolve().parent
-out = Path(sys.argv[1])
-repos = sys.argv[2:] or ["project-design", "creation-space", "kesson-space"]
+args = [a for a in sys.argv[1:] if a != "--wiki"]
+out = Path(args[0])
+repos = args[1:] or ["project-design", "creation-space", "kesson-space"]
 count = dict.fromkeys(repos, 0)
 for line in (root / "redirect-map.tsv").read_text(encoding="utf-8").splitlines()[1:]:
     _old, file, dest, state, title = line.split("\t")
     repo = file.split("/")[0]
-    if repo not in count or state != "index":
+    if repo not in count or state != "index" or ("/wiki/" in file and "--wiki" not in sys.argv):
         continue
     path = out / file
     path.parent.mkdir(parents=True, exist_ok=True)
