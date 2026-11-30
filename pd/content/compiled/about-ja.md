@@ -5,7 +5,7 @@
 
 論ができあがる途中でも、二つの使い方があります。読者には、概説から独立ページへ、出典から原典へ辿れる参考書として。AI には、pjdhiro の見方と判断の基準を読み込ませる設定と辞書として（dotfiles に近いもの）。
 
-文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。pjdhiro の判断と読めるのは、pjdhiro の言葉として引いた所だけです。
+文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。pjdhiro の判断と読めるのは、pjdhiro の言葉として引いた所と、repo の規約に書いた見方と判定だけです。
 
 
 <a href="/project-design-theory/reader/about.html">このサイトについて（道案内のページ）</a>

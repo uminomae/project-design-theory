@@ -80,6 +80,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="src/style.css">
+    <!-- JavaScript を切った画面では、押しても何も起きないボタン（Menu・言語・i・ほかの探索ログ）を出さない -->
+    <noscript><style>[data-menu-toggle],[data-lang-button],.about-trigger,.log-more{display:none !important}</style></noscript>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -154,7 +156,7 @@
           "@type": "AboutPage",
           "name": "このサイトについて",
           "url": "https://uminomae.github.io/project-design-theory/reader/about.html",
-          "description": "このサイトは、プロジェクトデザイン論を作り続けている場所です。HOME は、その論の教科書のようなものの目次です。文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。pjdhiro の判断と読めるのは、pjdhiro の言葉として引いた所だけです。",
+          "description": "このサイトは、プロジェクトデザイン論を作り続けている場所です。HOME は、その論の教科書のようなものの目次です。文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。pjdhiro の判断と読めるのは、pjdhiro の言葉として引いた所と、repo の規約に書いた見方と判定だけです。",
           "inLanguage": ["ja", "en"],
           "author": {"@type": "Person", "name": "pjdhiro"}
         },
@@ -188,7 +190,7 @@
           "name": "プロジェクトデザイン論の構成要素",
           "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "欠損駆動思考 (Kesson-Driven Thinking)", "url": "https://uminomae.github.io/project-design-theory/ks/"},
-            {"@type": "ListItem", "position": 2, "name": "創造の5段階モデル (Five Stages of Creation)", "url": "https://uminomae.github.io/project-design-theory/cs/"},
+            {"@type": "ListItem", "position": 2, "name": "創造とは (What Is Creation)", "url": "https://uminomae.github.io/project-design-theory/cs/"},
             {"@type": "ListItem", "position": 3, "name": "意識とは (What Is Consciousness)", "url": "https://uminomae.github.io/project-design-theory/as/"}
           ]
         },
@@ -299,7 +301,7 @@
 <body>
 
     <!-- Top Bar -->
-    <div class="top-bar" role="group" data-i18n-aria-label-key="controls.topBarAria" aria-label="Site controls">
+    <div class="top-bar" role="group" data-i18n-aria-label-key="controls.topBarAria" aria-label="サイト操作">
         <button
             class="menu-toggle"
             type="button"
@@ -308,7 +310,7 @@
             aria-expanded="false"
             aria-controls="site-menu"
         >Menu</button>
-        <div class="lang-toggle" data-i18n-aria-label-key="controls.languageAria" aria-label="Language toggle">
+        <div class="lang-toggle" data-i18n-aria-label-key="controls.languageAria" aria-label="言語切替">
             <button type="button" class="active" data-lang-button="ja">JA</button>
             <button type="button" data-lang-button="en">EN</button>
         </div>
@@ -725,19 +727,19 @@
         <a class="page-top" href="./" data-i18n-aria-label-key="pageTop.aria" aria-label="ページの先頭へ"><span class="page-top__arrow" aria-hidden="true">&#9652;</span><span class="page-top__label">top</span></a>
 
         <!-- SEO: About コンテンツの静的要約（クローラー向け） -->
-        <div class="visually-hidden" aria-hidden="true" id="seo-content-summary">
+        <div class="visually-hidden" aria-hidden="true" inert id="seo-content-summary">
             <h2>プロジェクト管理手法をどう設計するか — このサイトが扱う問い</h2>
             <p>プロジェクトデザインとは、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。PMBOK などの既存の手法を選んで当てはめるだけでなく、「このプロジェクトをどう進め、どう管理するか」を設計の対象にします。</p>
-            <p>PMBOK 第7版が扱う環境適応（物質的条件）は前提知として使い、置き換えません。そのうえで Doing（やること）の計画と管理に Being（起きていること）を加え、コミュニケーションを情報処理と感情処理に分けて、とくに感情処理（情動伝染、感情メタ認知、心理的境界、受容）を設計対象にします。主な対象は営利・非営利の事業で、研究や人生など目的を持って構想・意思決定・実行・調整を繰り返す営みにも枠組みを当てられます。</p>
-            <p>Project design is the work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Rather than just picking an existing method such as PMBOK and applying it, it treats "how this project should be run and managed" as a design object. It takes the environmental adaptation covered by PMBOK 7th edition as a premise, adds Being (what is happening) to Doing (what we do), splits communication into information processing and emotional processing, and focuses on emotional processing as a design concern.</p>
+            <p>PMBOK 第7版が扱う環境適応（物質的条件）は前提知として使い、置き換えません。そのうえで Doing（やること）の計画と管理に Being（起きていること）と Falling（引かれて起きてしまうこと）を加え、コミュニケーションを情報処理と感情処理に分けて、とくに感情処理（情動伝染、感情メタ認知、心理的境界、受容）を設計対象にします。主な対象は営利・非営利の事業で、研究や人生など目的を持って構想・意思決定・実行・調整を繰り返す営みにも枠組みを当てられます。</p>
+            <p>Project design is the work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Rather than just picking an existing method such as PMBOK and applying it, it treats "how this project should be run and managed" as a design object. It takes the environmental adaptation covered by PMBOK 7th edition as a premise, adds Being (what is happening) and Falling (what we are drawn into) to Doing (what we do), splits communication into information processing and emotional processing, and focuses on emotional processing as a design concern.</p>
             <p>HOME のモジュールの木（棚）は、一つの群が 10 件を超えると、画面では先頭の 10 件だけを出し、残りを「その他」のボタンから開きます。この HTML の棚には全件が入っています。On HOME, a module tree with more than 10 entries shows its first 10 and opens the rest from a "More" button; this HTML lists every entry.</p>
             <h2>プロジェクトデザイン概論</h2>
             <p>プロジェクトデザインの概論のページ: <a href="./reader/susumekata.html">reader/susumekata.html</a>。冒頭でプロジェクトデザインを、プロジェクトの形と進め方そのものを構想し、設計し、進めながら作り直していく営みと一旦定義し、その説明に要る語として、プロジェクト（PMI の定義）・プロジェクトマネジメント（予測型と適応型・計画とは）・デザイン（まだ無いものを思い描き組み立てる働き）を順に定義する。そのうえで、進め方そのものを入れ子のように構想する見方を、Doing・Being・Falling の三つの視点と、考える順番（構想 → 設計 → 実行）・経験する順番（Falling → Being → Doing）の対比で詳しく見る。心理学（計画の見積もりの甘さ）と、日本の学術の区分と「プロジェクトデザイン」の語の使われ方（JICA の PDM・欧州委員会の PCM 指針・金沢工業大学ほか）は、その章の補足に置く。章ごとに「こう読まれることもある」を添える。章：<a href="./reader/susumekata.html#ps-intro">プロジェクトデザインとは</a>／<a href="./reader/susumekata.html#ps-project">プロジェクトとは</a>／<a href="./reader/susumekata.html#ps-pm">プロジェクトマネジメントとは</a>／<a href="./reader/susumekata.html#ps-design">デザインとは</a>／<a href="./reader/susumekata.html#ps-how">進め方そのものをデザインする</a>／<a href="./reader/susumekata.html#ps-matome">まとめと、さらに学ぶために</a>。</p>
             <h2>About — Project Design</h2>
             <p>このサイトについて（道案内のページ）: <a href="./reader/about.html">reader/about.html</a>。このサイトが何か・途中での使い方・どう作っているか・読む前に見るページ・AI に読ませる入口・評価をまとめている。</p>
-            <p>このサイトは、プロジェクトデザイン論を作り続けている場所です。HOME は、その論の教科書のようなものの目次です。論ができあがる途中でも、二つの使い方があります。読者には、概説から独立ページへ、出典から原典へ辿れる参考書として。AI には、pjdhiro の見方と判断の基準を読み込ませる設定と辞書として（dotfiles に近いもの）。文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。pjdhiro の判断と読めるのは、pjdhiro の言葉として引いた所だけです。</p>
+            <p>このサイトは、プロジェクトデザイン論を作り続けている場所です。HOME は、その論の教科書のようなものの目次です。論ができあがる途中でも、二つの使い方があります。読者には、概説から独立ページへ、出典から原典へ辿れる参考書として。AI には、pjdhiro の見方と判断の基準を読み込ませる設定と辞書として（dotfiles に近いもの）。文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。pjdhiro の判断と読めるのは、pjdhiro の言葉として引いた所と、repo の規約に書いた見方と判定だけです。</p>
             <p>Love駆動開発と呼びたいもの β の解説ページ: <a href="./reader/love-driven-dev.html">reader/love-driven-dev.html</a>。Love駆動開発は、pjdhiro がそう呼びたいプロジェクトの一つのやり方で、プロジェクトデザインを構成する一例。問いは「何に駆られてプロジェクトを行うのか」と「なぜ、過去とは違うものになろうとするのか」（駆動源の何かとなぜか）。人やプロジェクトを動かしているものを駆動源と呼び、それが何かを探す読み物。見立ては、その駆動源は「Love と呼びたいもの」ではないか、というもので、Love と言い切れるほどには、まだ分かっていない。プロジェクトは事業に限らず、人生や家族も含む。</p>
-            <p>This site is where the Project Design theory keeps being built. HOME is the contents of something like a textbook of that theory. Even before the theory is finished, it can be used in two ways. For readers, as a reference book in which you can follow overviews to standalone pages and sources to the originals. For AI, as settings and a dictionary that load pjdhiro's ways of seeing and criteria for judgment (close to dotfiles). Most of the writing was done by Claude (Anthropic's AI), researching questions that pjdhiro asked. Only the parts quoted as pjdhiro's own words can be read as pjdhiro's judgment.</p>
+            <p>This site is where the Project Design theory keeps being built. HOME is the contents of something like a textbook of that theory. Even before the theory is finished, it can be used in two ways. For readers, as a reference book in which you can follow overviews to standalone pages and sources to the originals. For AI, as settings and a dictionary that load pjdhiro's ways of seeing and criteria for judgment (close to dotfiles). Most of the writing was done by Claude (Anthropic's AI), researching questions that pjdhiro asked. Only the parts quoted as pjdhiro's own words, and the views and decisions written in the repo's rules, can be read as pjdhiro's judgment.</p>
             <p>参考文献 — 影響を受けた心理学（工事中）: <a href="./reader/influences-psychology.html">reader/influences-psychology.html</a>。pjdhiro が影響を受けてきた心理学の論を、学者の名前、主要な論の短い説明、pjdhiro の印象の順に紹介する。精神分析（フロイト・ユング・河合隼雄・クライン・ウィニコット・ビオン・新田信也）と発達心理（クック＝グロイター・ウィルバー・リソ）。</p>
             <p>参考文献 — 影響を受けた経営学（工事中）: <a href="./reader/influences-management.html">reader/influences-management.html</a>。pjdhiro が影響を受けてきた経営学の本を、読んだ版と pjdhiro の印象の順に紹介する。戦略（ミンツバーグほか『戦略サファリ』初版）・ファイナンス（ブリーリーとマイヤーズ『コーポレート・ファイナンス』第 6 版）・マーケティング（コトラー『マーケティング・マネジメント』第 7 版）・プロジェクトマネジメント（PMI『PMBOK ガイド』第 1 版と第 7 版）・イノベーション（クリステンセン『イノベーションのジレンマ』）・組織（野中郁次郎と竹内弘高『知識創造企業』、コリンズとポラス『ビジョナリー・カンパニー』）。</p>
             <h2>デザイン思考とは — 調査ノート</h2>
@@ -768,7 +770,7 @@
     <div id="about-modal" class="modal modal--about" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="about-modal-title">
         <div class="modal__backdrop" data-modal-close="about"></div>
         <div class="modal__panel modal__panel--about">
-            <h2 id="about-modal-title" class="visually-hidden" data-i18n-key="modal.aboutTitle">About this site</h2>
+            <h2 id="about-modal-title" class="visually-hidden" data-i18n-key="modal.aboutTitle">このサイトについて</h2>
             <button class="modal__close" type="button" data-modal-close="about" data-i18n-aria-label-key="modal.close" aria-label="閉じる">
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
             </button>
@@ -780,7 +782,7 @@
     <div id="knowledge-modal" class="modal modal--knowledge" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="knowledge-modal-title">
         <div class="modal__backdrop" data-modal-close="knowledge"></div>
         <div class="modal__panel modal__panel--knowledge">
-            <h2 id="knowledge-modal-title" class="visually-hidden" data-i18n-key="modal.knowledgeTitle">Knowledge note</h2>
+            <h2 id="knowledge-modal-title" class="visually-hidden" data-i18n-key="modal.knowledgeTitle">調査ノート</h2>
             <div class="knowledge-modal__header">
                 <a id="knowledge-pdf-link" class="knowledge-modal__pdf" href="#" target="_blank" rel="noopener" aria-disabled="true" hidden data-i18n-key="knowledge.pdf.pending">PDF準備中</a>
                 <button class="modal__close" type="button" data-modal-close="knowledge" data-i18n-aria-label-key="modal.close" aria-label="閉じる">
@@ -1049,7 +1051,7 @@ LLMと協働して調べ・書くための規約
     </ol>
     <h3>About</h3>
     <p>このサイトについて（道案内のページ）: <a href="./reader/about.html">reader/about.html</a></p>
-    <p>このサイトは、プロジェクトデザイン論を作り続けている場所です。HOME は、その論の教科書のようなものの目次です。論ができあがる途中でも、二つの使い方があります。読者には、概説から独立ページへ、出典から原典へ辿れる参考書として。AI には、pjdhiro の見方と判断の基準を読み込ませる設定と辞書として（dotfiles に近いもの）。文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。pjdhiro の判断と読めるのは、pjdhiro の言葉として引いた所だけです。</p>
+    <p>このサイトは、プロジェクトデザイン論を作り続けている場所です。HOME は、その論の教科書のようなものの目次です。論ができあがる途中でも、二つの使い方があります。読者には、概説から独立ページへ、出典から原典へ辿れる参考書として。AI には、pjdhiro の見方と判断の基準を読み込ませる設定と辞書として（dotfiles に近いもの）。文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。pjdhiro の判断と読めるのは、pjdhiro の言葉として引いた所と、repo の規約に書いた見方と判定だけです。</p>
     <p>Love駆動開発と呼びたいもの β（解説ページ）: <a href="./reader/love-driven-dev.html">reader/love-driven-dev.html</a></p>
     <p>English: <a href="./reader/love-driven-dev-en.html" hreflang="en" lang="en">What I Want to Call Love-Driven Development β</a> (reader/love-driven-dev-en.html). The whole home page is also available in English at <a href="./?lang=en" hreflang="en" lang="en">?lang=en</a>.</p>
     <h3>デザイン思考とは — 調査ノート</h3>
