@@ -23,6 +23,9 @@
 //            「Issue #N」「（#N）」「（探索：#N）」「pd#N」のような番号、knowledge/research/ の記録（EXPLORE・SURVEY・RR・PLAN・
 //            ANALYSIS・REVIEW・DRAFT・LOG）の md へのリンク。HTML の注記（<!-- -->）・script・style は外して見る。
 //            決まり：stance.md 2-7「公開ページから、作業の途中の Issue と、探索・調べの記録を、読者に指さない」（2026-11-26）。
+//   stage    読み物（pd/reader/*.html）の帯と状態の印が、検索に出すかどうかと合うか。工事中（下書き）は noindex、随時更新中は検索に出す。
+//            見るのは帯（.draft-banner）・「状態:」「Status:」・.reader-status-badge だけで、章の「🚧 工事中」は見ない。
+//            決まり：docs/rules/writing.md §6-7（2026-12-01）。
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
@@ -37,6 +40,24 @@ const read = (rel) => readFileSync(join(ROOT, rel), 'utf8');
 const ls = (rel, re) => (existsSync(join(ROOT, rel)) ? readdirSync(join(ROOT, rel)).filter((n) => re.test(n)).sort().map((n) => `${rel}/${n}`) : []);
 
 const results = {};
+
+// ---- stage
+{
+  const hits = [];
+  for (const f of ls('pd/reader', /\.html$/)) {
+    const html = read(f).replace(/<!--[\s\S]*?-->/g, ' ');
+    if (/http-equiv="refresh"/.test(html)) continue;
+    const noindex = /<meta\s+name="robots"\s+content="[^"]*noindex/.test(html);
+    const marks = [
+      ...html.matchAll(/<div class="draft-banner">[\s\S]*?<\/div>/g),
+      ...html.matchAll(/<span class="reader-status-badge">[\s\S]*?<\/span>/g),
+      ...html.matchAll(/(?:状態|Status):[^<\n]*/g),
+    ].map((m) => m[0].replace(/<[^>]+>/g, '')).join(' ');
+    if (noindex && /随時更新中|[Uu]pdated over time/.test(marks)) hits.push(`${f}: noindex なのに「随時更新中」`);
+    if (!noindex && /工事中|[Uu]nder construction/.test(marks)) hits.push(`${f}: 検索に出るのに「工事中」`);
+  }
+  results.stage = { title: '読み物の印（工事中＝noindex・随時更新中＝検索に出す）の食い違い', unit: 'か所', total: hits.length, files: hits.map((h) => ({ file: h.split(': ')[0], n: 1, lines: [h] })) };
+}
 
 // ---- names
 {
