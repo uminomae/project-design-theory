@@ -25,6 +25,7 @@ pd/ のサイトの見た目（`pd/design-system/`・`pd/src/`）は読み込ま
 
 1. `_template/post.html` を `posts/YYYY-MM-DD-<名前>.html` に写す。日付は記事の日付。同じ日に二本なら `-2` を付ける。
 2. 雛形の `{{…}}` を全部埋める。頭の meta が一覧のもとになる：
+   - `canonical`：この記事の URL（ファイル名まで。無いか違えば `scripts/blog-index.py` が止める・2026-12-01）
    - `og:title`：題（`<title>` と h1 も同じ題に）
    - `description`：概要（`og:description` も同じ文に）。カードに出る
    - `og:image`：サムネイル（`…/blog/assets/thumbs/<ファイル名>`）

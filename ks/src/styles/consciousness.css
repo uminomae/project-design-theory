@@ -32,6 +32,12 @@ body {
     color: #9ed9ff;
 }
 
+/* 上の帯の題は、見出しの段だけ h1 で、見た目は前のまま */
+.topbar-h1 {
+    all: unset;
+    display: contents;
+}
+
 #taglines {
     color: rgba(211, 238, 255, 0.92);
     text-shadow: 0 0 14px rgba(94, 200, 255, 0.35);

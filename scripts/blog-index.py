@@ -29,6 +29,7 @@ START = "<!-- BLOG-CARDS:START -->"
 END = "<!-- BLOG-CARDS:END -->"
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 PUBLISHED = re.compile(r"^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}[+-]\d{2}:\d{2})?$")
+BLOG_URL = "https://uminomae.github.io/project-design-theory/blog/"
 STAGES = ("思いつき", "推敲中", "まとめ")
 
 
@@ -148,6 +149,9 @@ def read_post(path, problems):
         bad("雛形の {{…}} が残っている")
     if GA_ID not in text:
         bad(f"アクセス解析のタグ（{GA_ID}）が無い。雛形の <head> の頭の <script> を写す")
+    canonical = f'<link rel="canonical" href="{BLOG_URL}posts/{path.name}">'
+    if canonical not in text:
+        bad(f"canonical が無いか、ファイル名と違う。<head> に {canonical} を置く")
     if not title:
         bad("og:title が無い")
     if not desc:

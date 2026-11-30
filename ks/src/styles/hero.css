@@ -24,7 +24,8 @@
     /* ============================
        h1 / subtitle — 白くクッキリ
        ============================ */
-    h1 {
+    /* 本文の題（.reading-title）は、見出しの段だけ h1 で、見た目は spaces-reading.css に任せる */
+    h1:where(:not(.reading-title)) {
       color: rgba(var(--color-heading), 0.95);
       font-family: "Noto Serif JP", "Yu Mincho", "MS PMincho", serif;
       font-weight: 400;
@@ -77,7 +78,7 @@
     /* ============================
        英語オーバーライド
        ============================ */
-    html[lang="en"] h1 {
+    html[lang="en"] h1:where(:not(.reading-title)) {
       font-size: clamp(0.85rem, 5.0vmin, 1.8rem);
       letter-spacing: clamp(0.05em, 0.4vmin, 0.15em);
       line-height: 1.3;

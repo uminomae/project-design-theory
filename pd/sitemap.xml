@@ -6,11 +6,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://uminomae.github.io/project-design-theory/?about</loc>
-    <lastmod>2026-03-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://uminomae.github.io/project-design-theory/?knowledge=design-thinking</loc>
     <lastmod>2026-03-28</lastmod>
     <priority>0.8</priority>
@@ -24,11 +19,6 @@
     <loc>https://uminomae.github.io/project-design-theory/?knowledge=value</loc>
     <lastmod>2026-03-28</lastmod>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://uminomae.github.io/project-design-theory/?about&amp;lang=en</loc>
-    <lastmod>2026-04-05</lastmod>
-    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/?knowledge=design-thinking&amp;lang=en</loc>
