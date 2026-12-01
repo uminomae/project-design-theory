@@ -234,9 +234,9 @@ pjdhiro の見方とは、進めながら見て、判断し、適応する所が
 
 <p class="ps-def-head"><strong>ミンツバーグとウォーターズ（1983）・ミンツバーグ（1994）</strong>：意図されないまま形になる戦略がある。</p>
 
-対象は、会社・新聞社・大学・政府などの組織の戦略です。創発的戦略の原文は "patterns realized although never specifically intended"（1983 年、p.60）です。1994 年の論文は、戦略計画の落とし穴を論じたもので、原文は "Strategies inevitably exhibit some emergent qualities, and even when largely deliberate, they often appear less formally planned than informally visionary." と "We think in order to act, to be sure, but we also act in order to think." です。
+対象は、会社・新聞社・大学・政府などの組織の戦略です。創発的戦略の原文は "patterns realized although never specifically intended"（1983 年、p.60）です。1994 年の論文は、戦略計画の落とし穴を論じたもので、原文は "Strategies inevitably exhibit some emergent qualities, and even when largely deliberate, they often appear less formally planned than informally visionary." と "We think in order to act, to be sure, but we also act in order to think. We try things, and when something works, our experiments gradually converge into viable patterns that become strategies." です。
 
-出典：Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, *The Executive Mind*, Jossey-Bass, pp.58–83（[著者のサイトにある本のスキャン](https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf)で本文を確認。図と定義は p.60、調べた組織は p.61）／[Mintzberg (1994)](https://doi.org/10.1016/0024-6301(94)90185-6) "Rethinking Strategic Planning Part I: Pitfalls and Fallacies", *Long Range Planning* 27(3):12–21（[著者のサイトに置かれた誌面の写し](https://mintzberg.org/sites/default/files/article/download/rethinking_strategic_planning_1.pdf)で本文を確認。"We think" の文は p.17、"Strategies" の文は p.19）。
+出典：Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, *The Executive Mind*, Jossey-Bass, pp.58–83（[著者のサイトにある本のスキャン](https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf)で本文を確認。図と定義は p.60、調べた組織は p.61）／[Mintzberg (1994)](https://doi.org/10.1016/0024-6301(94)90185-6) "Rethinking Strategic Planning Part I: Pitfalls and Fallacies", *Long Range Planning* 27(3):12–21（[著者のサイトに置かれた誌面の写し](https://mintzberg.org/sites/default/files/article/download/rethinking_strategic_planning_1.pdf)で本文を確認。"We think" と "We try things" の文は p.17、"Strategies" の文は p.19）。
 
 <p class="ps-def-head"><strong>ショーン（1992）</strong>：意図は、設計の途中で育つ。</p>
 
