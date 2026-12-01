@@ -270,7 +270,7 @@ function mountQuaternionOrder(host) {
     function setStatus(finished) {
         if (finished) {
             st.innerHTML = '同じ2つの回転を、順序だけ変えました。<b>手前に来る面が違います</b>——順序が効く。'
-                + 'これが <code>i·j = k</code> と <code>j·i = −k</code> の身体版です。';
+                + '三次元の回転に、順序が効くことの例です。';
         } else if (playing) {
             st.textContent = '回転中…（左は 前→右、右は 右→前）';
         } else {
@@ -317,7 +317,7 @@ function mountZeroDivisor(host) {
     const st = status(host);
     const wbtns = {};
     Object.keys(worlds).forEach(k => { wbtns[k] = button(wrow, k, () => { key = k; t = 0; sl.value = 0; markWorld(); draw(); }); });
-    const sl = slider(row, { label: '二人の向きを近づける', min: 0, max: 100, value: 0, onInput: v => { t = v / 100; draw(); } });
+    const sl = slider(row, { label: 'y を、相手に近づける', min: 0, max: 100, value: 0, onInput: v => { t = v / 100; draw(); } });
     button(row, 'リセット', () => { t = 0; sl.value = 0; draw(); });
     function markWorld() { Object.entries(wbtns).forEach(([k, b]) => b.classList.toggle('is-on', k === key)); }
 
@@ -356,11 +356,11 @@ function mountZeroDivisor(host) {
         if (composition) {
             st.innerHTML = '<b>' + key + '</b>：向きをどう近づけても、比は <b>1.00 のまま</b>。'
                 + '非ゼロ×非ゼロは<b>絶対にゼロになりません</b>——だから割り戻せます（割れる世界）。';
-        } else if (r < 0.02) {
+        } else if (r < 1e-9) {
             st.innerHTML = '<b>' + key + '</b>：二人とも非ゼロなのに、積が <b>ゼロ</b>になりました。'
                 + '結果のゼロからは元を割り戻せません——<b>零因子</b>（割れない世界）。';
         } else {
-            st.innerHTML = '<b>' + key + '</b>：向きを近づけると比が下がっていきます。'
+            st.innerHTML = '<b>' + key + '</b>：<code>y</code> を零因子の相手に近づけると、比が下がっていきます。'
                 + 'スライダーを右端まで動かすと…（8 を超えた数の世界だけで起きます）';
         }
     }
@@ -855,7 +855,7 @@ function mountComplexPlane(host) {
 
         if (angle == null) {
             st.innerHTML = '横（実軸）の値は <b>' + signed(a) + '</b>、縦（虚軸）の値は <b>' + signed(b) + '</b> です。この点の数は <b>'
-                + numText(a, b) + '</b> です。平面のどこかを押すと、点がそこへ移ります。';
+                + numText(a, b) + '</b> です。平面のどこかを押すと、点が、その近くの格子点へ移ります。';
         }
     }
     view.canvas.setAttribute('aria-label', '実軸（横）と虚軸（縦）の平面。点を置くと、横と縦の値とその点の数が出る。× i で点が 0 を中心に 90 度回る。');
@@ -987,7 +987,7 @@ function mountProjectToReal(host) {
         ctx.fillStyle = P.ink; ctx.beginPath(); ctx.arc(cx, cy, 3, 0, Math.PI * 2); ctx.fill();
 
         const fmt = v => (Math.abs(v) < 0.05 ? '0' : v.toFixed(1));
-        st.innerHTML = '実軸の上で測った値は 3 × cos ' + deg + ' 度 = <b>' + fmt(a) + '</b> です。'
+        st.innerHTML = '実軸の上で測った値は 3 × cos ' + deg + ' 度 ' + (deg === 0 || deg === 60 || deg === 90 ? '=' : '≈') + ' <b>' + fmt(a) + '</b> です。'
             + (deg === 90 ? '矢印は虚軸の上の 3i で、cos 90 度 = 0 です。' : '');
     }
     view.canvas.setAttribute('aria-label', '長さ 3 の矢印を実軸から虚軸の向きへ起こす。実軸の上で測った値は小さくなり、真上の 90 度で 0 になる。');
