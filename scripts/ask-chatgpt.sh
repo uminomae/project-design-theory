@@ -79,7 +79,12 @@ tree="$exports/$ref"
 if [ ! -d "$tree" ]; then
   part="$(mktemp -d "$exports/.part.XXXXXX")"
   if ! git -C "$main" archive "$ref" | tar -xf - -C "$part"; then rm -rf "$part"; die "書き出しに失敗した：$ref"; fi
-  mv "$part" "$tree"
+  # 同じ版を並べて送ると、書き出しが重なる。mv は先にできた $tree の中へ入れてしまうので、rename(2) で置き換え、
+  # 先に置かれていたら（空でないディレクトリなので失敗する）自分の分を捨てて、そちらを使う
+  if ! /usr/bin/perl -e 'rename($ARGV[0], $ARGV[1]) or exit 1' "$part" "$tree"; then
+    rm -rf "$part"
+    [ -d "$tree" ] || die "書き出しを置けなかった：$tree"
+  fi
 fi
 # 計算に使う python のために、開発ツールの置き場も読ませる。
 # /tmp と /var/tmp は :minimal のままだと読み書きでき、ほかのセッションの scratchpad が見えるので止める
