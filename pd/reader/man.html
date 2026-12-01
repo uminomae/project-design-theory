@@ -47,7 +47,7 @@
     <meta name="twitter:title" content="人類の man">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-26">
-    <meta property="article:modified_time" content="2026-11-27">
+    <meta property="article:modified_time" content="2026-12-01">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -67,7 +67,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/man.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-26",
-          "dateModified": "2026-11-27",
+          "dateModified": "2026-12-01",
                     "about": [{"@type": "Thing", "name": "指数関数"}, {"@type": "Thing", "name": "複素数"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
@@ -96,7 +96,7 @@
             <header class="reader-hero">
                 <h1>人類の man</h1>
                 <p class="reader-meta">
-                    最終更新: 2026-11-27 ／ 状態: 工事中<br>
+                    最終更新: 2026-12-01 ／ 状態: 工事中<br>
                     <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/man/READER-man.md">正本 (GitHub)</a>
                 </p>
             </header>
@@ -231,13 +231,14 @@
 
   注意
     複素数では、(e^z)^w = e^(zw) がいつも成り立つとは限らない。
-    たとえば e^(2πi) = 1 なので、1 の 1/2 乗を (e^(2πi))^(1/2) と読むと e^(πi) = −1 になり、
-    ふつうに決める値（主値）の 1 と食い違う。
+    たとえば z = 2πi、w = 1/2 のとき、左辺は (e^(2πi))^(1/2) = 1^(1/2) で、
+    ふつうに決める値（主値）は 1。右辺は e^(πi) = −1 で、食い違う。
     多くのライブラリの複素数の log は、何周したかを一つに決めた値（主値）を返す。
     主値の虚の部分は、−π より大きく π 以下。
     符号付きのゼロを区別するライブラリでは、負の実軸の下側から来ると −π になる。
     log 0 は定まらない。
-    実数の exp(x) は、倍精度の数では x が約 709.78 を超えると大きすぎて表せず、無限大になる。
+    実数の exp(x) は、倍精度の数では x が約 709.78 を超えると大きすぎて有限の数では表せず、
+    ライブラリによって、無限大になるか、あふれたというエラーになる。
 
   関連
     log（逆の関数）、sin、cos、べき乗<span class="help-add">、四元数の回転 q v q⁻¹</span></pre>
