@@ -96,7 +96,7 @@ Ginzburg-Landau の現象論的超伝導方程式（式 (2), (3)）を出発点�
 - 本論文は Ginzburg-Landau の現象論的理論に基づいており、微視的（BCS 的）基礎づけは含まれていない。著者自身も kappa が非常に大きくない場合の定量的限界を認めている。
 - 実験との比較は主に Pb-Tl 合金系に限られ、他の材料系への一般化は本論文の射程外である。
 - この論文は、上部臨界磁場の近くでは正方格子を選び（beta = 1.18。三角格子は beta = 1.32）、三角格子は磁束の少ない所でだけ有利とする（p.1180「for sufficiently small B there should be a transition to the triangular modification」）。著者は「the lattice is actually not a square one」の可能性も書いている（p.1180）。三角格子が全体として有利だという結果は、この論文には無い（2026-11-10・#111 で直した）。
-- 翻訳版（英語）を読解しており、ロシア語原文との差異が存在する可能性がある。翻訳者は E. S. Troubetskoy および E. J. Saletan。
+- 翻訳版（英語）を読解しており、ロシア語原文との差異が存在する可能性がある。翻訳者は E. J. Saletan（p.1182 の署名）。
 
 ## 7. 未読解セクション
 

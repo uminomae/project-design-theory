@@ -3,7 +3,7 @@ file_id: EV-D29
 domain: complexity-science
 domain_id: D29
 title: "複雑系科学：論ごとの照合の記録"
-last_updated: 2026-11-10
+last_updated: 2026-12-01
 status: reviewed
 source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D29-complexity-science.md"
 ---
@@ -139,7 +139,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D29-compl
 
 **一次情報**：
 
-- Wilson, K. G. (1971). Renormalization Group and Critical Phenomena. I. *Phys. Rev. B* 4, 3174–3183. DOI: [10.1103/PhysRevB.4.3174](https://doi.org/10.1103/PhysRevB.4.3174)。APS で有料。物理学の記録の新しい原典（台帳の「Wilson 1971」の行）。
+- Wilson, K. G. (1971). Renormalization Group and Critical Phenomena. I. Renormalization Group and the Kadanoff Scaling Picture. *Phys. Rev. B* 4, 3174–3183. DOI: [10.1103/PhysRevB.4.3174](https://doi.org/10.1103/PhysRevB.4.3174)。APS で有料。物理学の記録の新しい原典（台帳の「Wilson 1971」の行）。
 - Wilson, K. G. (1983). The renormalization group and critical phenomena（ノーベル講演、1982 年 12 月 8 日）. *Rev. Mod. Phys.* 55, 583–600. DOI: [10.1103/RevModPhys.55.583](https://doi.org/10.1103/RevModPhys.55.583)。https://www.nobelprize.org/uploads/2018/06/wilson-lecture-2.pdf 。物理学の記録の新しい原典（台帳の「Wilson 1983」の行）。著者のまとめ直し。頁は講演集（Physics 1982）の頁です。読んだ頁：p.104（高温では熱のゆらぎが磁気の秩序を妨げる。冷やすと一つの向きのそろいが相関長まで届き、キュリー温度で相関長が無限になる）、pp.111–112（物理学の記録と同じ所。固定点が普遍性を説明する。固定点に達するのは臨界温度ちょうどのときだけ）。
 
 **照合の状態**：Wilson の講演は本文照合済（著者のまとめ直し。pp.104・111–112）。Wilson 1971 は未照合（有料）。くりこみ群の芯は[物理学の記録の 6](evidence-D02-physics.md)（Kadanoff 1966 は本文照合済）を参照しています。
