@@ -80,6 +80,7 @@ const { run } = await import('../src/page-check.js'); await run();
 | cs の検査（`cs/scripts/qc-all.sh` ほか） | cs を直したとき | cs の全体のレビューで、今の形に合わせる（`docs/cs-review/README.md` の段 0）。それまではここで扱わない |
 | `NODE_USE_ENV_PROXY=1 node scripts/check-as-evidence.mjs --crossref` | as の領域を回して台帳に行を足したとき | 台帳の DOI を Crossref で引き、題の頭と年が台帳と合うかを見る。年は号とオンラインの公開で違うことがあるので、合わない行は台帳の書誌の注記と見比べる（2026-11-10 に A01 の 18 本で回し、すべて合った） |
 | `NODE_USE_ENV_PROXY=1 node scripts/check-cs-evidence.mjs --crossref` | cs の台帳に DOI のある行を足した・直したとき | 台帳（`cs/knowledge/raw/manifest.md`）の書誌の欄か注記にある DOI を Crossref で引き、題の頭と年が台帳の書誌と合うかを見る。書誌の欄の DOI を先に、注記では「DOI」の語のあとを先に見る。2026-11-11 に回し、題の入れ替わり（D10-S11・S12）と、題が無いか略しすぎた行（7 行）を直した。直したあとは 427 本のうち 19 件が合わないと出るが、どれも誤りではない：版の違い（電子版・再刊・working paper・号とオンラインの年）、Crossref に無い登録先（DataCite・JaLC の DOI）、大文字・記号・Crossref の側の綴り。一覧は Issue #111 のコメント。意識とはの点検 10（台帳の行が記録に出てくるか）は、cs の台帳に記録が使う行を見分ける列が無い（`linked_evidence` は 864 行すべてでその分野の記録を指す）ので入れていない |
+| `python3 -I scripts/check-cs-bib.py --crossref Dxx` | cs の記録を ChatGPT にレビューさせる前（2026-12-01） | 書誌の副題・始めと終わりの頁・巻号を Crossref と、一面の表の頁を節の読んだ頁と照らす。出るのは候補で、誌面で確かめる |
 | `bash scripts/find-source.sh check <PDF> --cite "<台帳の書誌の一行>"` | 原典の PDF を手元に足したとき・台帳の行を直したとき | 判定が「合わない」「注意がある」の行を目で見る。画像だけの PDF は「機械では確かめられない」と出るので、表紙を見る。手元の全部に流す形はスキル `find-source`（2026-11-09 に 223 本に流し、版の違い 7 と取り違え 2 が出た） |
 
 ### 自動で動くもの
