@@ -3,7 +3,7 @@
 <div class="reader-lead glow-card" id="ps-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>プロジェクトの進め方を扱う学問としては、プロジェクトマネジメントがよく知られています。けれど、どの進め方で進めるかは、どう決めればよいのでしょうか。進め方そのものも、構想し、設計できるのでしょうか。</p>
 <p>このページは、経営学・デザイン学・心理学がプロジェクトのどこを見てきたかをたどり、進め方そのものを構想する見方を置く概論の入口です。同じ進め方が、発達の段階で、駆け引きにも決まりにも戦略にも、人の作った物語にも見えうることも表にしました。Claude が原典を調べて書いています。</p>
-<p>🚧 まだ中途半端なページで、プロジェクトを一時的な組織として見る経営学の研究は、原典を確かめられていないので工事中です。</p>
+<p>🚧 まだ中途半端なページで、全体を書き直している途中です。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -88,7 +88,15 @@ AXELOS は、プロジェクトマネジメントの手法 PRINCE2 の資格を�
 
 PMI の例のように、事業の中の仕事に限らず、幅の広い取り組みがプロジェクトと呼ばれています。このサイトは、さらに研究や人生のような営みにも、似た形を手がかりに広げて考えています（[HOME のプロジェクトデザインとは](../index.html#overview)）。
 
-プロジェクトを、会社のような長く続く組織とは別の「一時的な組織」として見る研究が、経営学の中にあります。その原典は、まだこのページで確かめられていないので、🚧 工事中です。
+プロジェクトを、会社のような長く続く組織とは別の「一時的な組織」として見る研究が、経営学の中にあります。たとえば経営学者のバッカーは、2010 年の総説で、研究開発のプロジェクト・演劇や映画の制作・緊急対応のチームなどを、限られた期間に複雑な課題へ一緒に取り組む人の集まりとしてまとめました。時間・チーム・課題に加えて、その集まりを取り巻く、長く続く組織や社会とのつながりも見ています。一旦の定義に「人の一時的な組み方」を入れたのは、この面に当たります。
+
+<details><summary>出典と詳しく — 一時的な組織として見る</summary>
+
+バッカーは、一時的な組織の形を、"a set of organizational actors working together on a complex task over a limited period of time" と定義しています。1964 年から 2008 年までの 95 の研究を、時間・チーム・課題・文脈の四つに分けて読んだ総説です。同じ総説は、期間が限られていることは、短いことと同じではない、とも書いています。5 年や 12 年続くものを一時的と呼ぶかには議論があり、呼ぶ見方のほうが優勢だ、としています。
+
+出典：[Bakker (2010)](https://doi.org/10.1111/j.1468-2370.2010.00281.x) "Taking Stock of Temporary Organizational Forms: A Systematic Review and Research Agenda", *International Journal of Management Reviews* 12(4):466–486（[クイーンズランド工科大学の機関リポジトリにある著者稿](https://eprints.qut.edu.au/47593/1/47593.pdf)で本文を確認。頁は誌面と違うので節で示す。定義は "Defining temporary organizational forms"、四つの分け方は "Research approach"、期間の話は "Theme 1: Time" の節）。日本語の筋は、原文から Claude が訳したものです。
+
+</details>
 
 <details class="ps-readings" id="ps-project-readings"><summary>こう読まれることもある</summary>
 
@@ -189,6 +197,68 @@ PMI のプロジェクトマネジメントの知識体系の手引き（PMBOK �
 リッテルとウェバーは、都市計画の研究者です。科学の問題は定義でき、解が見つかりうるのに対して、社会の計画の問題は、はっきりと定義できない、という対比で書いています。原文は "Planning problems are inherently wicked." です。この考え方は、次の章のデザインの研究に受け継がれました。
 
 出典：Rittel & Webber (1973) "Dilemmas in a General Theory of Planning", *Policy Sciences* 4(2):155–169（[DOI 10.1007/BF01405730](https://doi.org/10.1007/BF01405730)。誌面の前の版である、カリフォルニア大学バークレー校 IURD Working Paper 194〔1972〕の [Wayback の記録](https://web.archive.org/web/20260815003023/https://escholarship.org/content/qt01v4t1c9/qt01v4t1c9.pdf)で本文を確認。p.10）。
+
+</details>
+
+### 計画と管理の見方は、どう見直されてきたか
+
+<a id="ps-plan-views"></a>ここまでの定義には、計画を立て、管理して実行する、という筋が通っています。では、計画どおりに進まないとき、その計画と進め方は、どう扱えばよいのでしょうか。
+
+この問いには、組織・設計・ソフトウェア開発・人と機械のやりとりなど、別々の場所から答えが寄せられてきました。重なって見えるのは、計画や意図を、始めるときに出来上がったものとしてだけでなく、進める中での人の行いと合わせて見る所です。プロジェクトマネジメントの側の予測型・適応型・仕立ても、この幅を、進め方の選び方として扱ってきたものと読めます。
+
+見ている所は、二つに分けられます。一つは、起きていることの記述です。
+
+- **指図と行為**：人類学から人と機械のやりとりを研究したサッチマンは、あらかじめ書かれた指図は、その場の事情で変わる行為を前提にしていて、その行為を言い切ることはできない、と 2007 年に自分の 1987 年の本の論点をまとめました。調べたのは、複写機を使おうとする人のやりとりです。
+- **意図と実現**：ミンツバーグとウォーターズは、組織の戦略を長い期間にわたって追い、意図して実現した戦略、意図したが実現しなかった戦略、とくに意図されないまま形になった戦略（創発的戦略）を分けました（1983 年）。ミンツバーグは、主に意図して作られた戦略も、創発の性質をいくらか帯びる、と書いています（1994 年）。
+- **現場と力関係**：シクミルたちは、プロジェクトを、予測できないこと・統制・多様な人の協力の間に緊張のある、込み入った社会的な場と見ました。そこで人が実際に経験していることや、力関係がどう働いているかを調べる研究を、ほかの研究を補うものとして提案しています（2006 年）。
+
+もう一つは、進めている人の次の一手です。
+
+- **動かして、見直す**：ショーンは、設計する人が、見て、手を動かし、もう一度見る、という繰り返しの中で、意図しなかった結果に気づき、意図そのものを育てていく様子を描きました（1992 年）。次の一手としては、結果を、目標に届いたかだけでなく、思わず起きたことも含めて見ること、と読めます。
+- **試して、形にする**：ミンツバーグは、人は行うために考えるだけでなく、考えるためにも行う、と書きました。試したことのうち働いたものが、だんだんと形になり、戦略になります。
+- **要求を受け入れ、やり方を見直す**：アジャイルソフトウェア開発宣言（2001 年）は、計画に従うことに価値を認めながら、変化への対応により価値を置きました。原則には、開発の後の段階でも要求の変更を受け入れることと、チームが定期的に振り返り、自分たちのやり方を調整することが入っています。
+- **遅れの取り戻し方を疑う**：シクミルたちの論文は、構造が込み入り、不確かで、期限の厳しいプロジェクトでは、遅れを取り戻そうとするふつうの手が、かえって遅れを大きくしうる、という分析を紹介しています。従来の方法を捨てるのではなく、プロジェクトの性質によって、どの方法をどの割合で使うかを選ぶ、という提案です。
+- **誰のためかを問う**：同じ論文は、このプロジェクトでどこへ向かうのか、誰が得て誰が失うのか、それは望ましいのか、何をするべきか、という問いを挙げています。
+
+ここから、このページは次の仮説を置きます。計画は、先々に起きるかもしれないことを見えるようにし、人の間で考えを合わせ、外れたことに気づく物差しになるときに、助けになります。計画に合わせることが目的になり、外れたことが見えなくなるときや、書き換えてよい人がいないときに、縛りになります。同じ計画が、場面によってどちらにもなるのかもしれません。だとすれば、計画を立てるかどうかだけでなく、いつ、何を見て、誰が書き換えるかも、先に構想しておけます。「[進め方そのものをデザインする](#ps-how)」の章で見る、実行したことを設計へ戻していく入れ子は、この構想に当たる、と読めます。
+
+pjdhiro の見方とは、進めながら見て、判断し、適応する所が重なります（[Love駆動開発の家政婦さんの段](love-driven-dev.html#ldd-housekeeper)）。人を動かしているもの（駆動源）は何か、という問いは、ここに並べた論から出てくるものではなく、このサイトが別に立てている問いです。
+
+<details><summary>出典と詳しく — 計画と管理の見方の見直し（原文）</summary>
+
+<p class="ps-def-head"><strong>サッチマン（2007 年の増補版の序論）</strong>：指図は、その場しだいの行為を前提にしている。</p>
+
+対象は、人工知能と、人と機械のやりとりの設計です。1987 年の初版は、計画をもとに人の行為を捉える、当時の人工知能の計画の考え方を、複写機を使う人の録画から問い直しました。原文は "the ways in which prescriptive representations presuppose contingent forms of action that they cannot fully specify"（p.3）です。計画をもとにした設計の説明は p.10、初版の章の組み立ては pp.3–4 にあります。プロジェクトの計画に当てたのは、このページの読みです。
+
+出典：Suchman (2007) *Human–Machine Reconfigurations: Plans and Situated Actions, 2nd Edition*, Cambridge University Press（[出版社の公開の抜粋](https://assets.cambridge.org/97805218/58915/excerpt/9780521858915_excerpt.pdf)で pp.1–10 の本文を確認）。
+
+<p class="ps-def-head"><strong>ミンツバーグとウォーターズ（1983）・ミンツバーグ（1994）</strong>：意図されないまま形になる戦略がある。</p>
+
+対象は、会社・新聞社・大学・政府などの組織の戦略です。創発的戦略の原文は "patterns realized although never specifically intended"（1983 年、p.60）です。1994 年の論文は、戦略計画の落とし穴を論じたもので、原文は "Strategies inevitably exhibit some emergent qualities, and even when largely deliberate, they often appear less formally planned than informally visionary." と "We think in order to act, to be sure, but we also act in order to think." です。
+
+出典：Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, *The Executive Mind*, Jossey-Bass, pp.58–83（[著者のサイトにある本のスキャン](https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf)で本文を確認。図と定義は p.60、調べた組織は p.61）／[Mintzberg (1994)](https://doi.org/10.1016/0024-6301(94)90185-6) "Rethinking Strategic Planning Part I: Pitfalls and Fallacies", *Long Range Planning* 27(3):12–21（[著者のサイトに置かれた誌面の写し](https://mintzberg.org/sites/default/files/article/download/rethinking_strategic_planning_1.pdf)で本文を確認。"We think" の文は p.17、"Strategies" の文は p.19）。
+
+<p class="ps-def-head"><strong>ショーン（1992）</strong>：意図は、設計の途中で育つ。</p>
+
+対象は、建築の設計です。設計の授業で、学生が小さすぎると見た六つの教室を L 字の形に並べ直し、思っていなかった良さに気づく場面を分析しています。原文は "A designer sees, moves, and sees again."（p.133）、"An evolving intention is one of the outputs of her designing."（p.135）です。考えに入れる面を一度に全部並べず、動かすたびに気づいた面を一つずつ入れていくことが、複雑さを扱えるようにする、とも書いています（p.136）。
+
+出典：[Schön (1992)](https://doi.org/10.1007/BF01580516) "Designing as Reflective Conversation with the Materials of a Design Situation", *Research in Engineering Design* 3:131–147（[オスロ大学の授業の頁に置かれた誌面の写し](https://www.uio.no/studier/emner/matnat/ifi/IN1060/v25/pensum/schon_design-conversation.pdf)で本文を確認）。
+
+<p class="ps-def-head"><strong>シクミルほか（2006）・シクミルとホジソン（2006）</strong>：プロジェクトで実際に何が起きているかを見る。</p>
+
+対象は、プロジェクトの研究と実務です。英国の研究のネットワーク Rethinking Project Management の議論をもとにした論文で、ほかの研究の流れと競うものでなく補うものだ、と断っています（"complementary to (and not competing with)"、pp.675–676）。プロジェクトの見方の原文は "complex social settings characterized by tensions between unpredictability, control and collaborative interaction among diverse participants"（p.676）、誰が得て誰が失うかの問いは "Who gains and who loses while going there, and by which mechanisms of power?"（p.681 の表 2）です。遅れを取り戻す手の分析は pp.682–684 にあり、従来の方法を無視して移ればよいのではない、という断りと、釣り合い（"an appropriate balance"）の話が続きます（pp.683–684）。
+
+同じ年のシクミルとホジソンの論文は、プロジェクトマネジメントの側が自分の限界に気づいていないと言うのではない、と断ったうえで（p.115）、今のやり方が保たれることで誰の利害が満たされているのか、と問いました（"Whose interests are being served by the reproduction of the status quo in the field?"、p.112）。
+
+出典：[Cicmil, Williams, Thomas & Hodgson (2006)](https://doi.org/10.1016/j.ijproman.2006.08.006) "Rethinking Project Management: Researching the actuality of projects", *International Journal of Project Management* 24(8):675–686（[マンチェスター大学の機関リポジトリにある誌面](https://pure.manchester.ac.uk/ws/files/28767190/POST-PEER-REVIEW-PUBLISHERS-DOCUMENT.PDF)で本文を確認）／[Cicmil & Hodgson (2006)](https://doi.org/10.1177/875697280603700311) "New Possibilities for Project Management Theory: A Critical Engagement", *Project Management Journal* 37(3):111–122（[同じリポジトリにある誌面](https://pure.manchester.ac.uk/ws/files/28830984/POST-PEER-REVIEW-PUBLISHERS-DOCUMENT.PDF)で本文を確認）。
+
+<p class="ps-def-head"><strong>アジャイルソフトウェア開発宣言（2001）</strong>：計画に従うことよりも、変化への対応を。</p>
+
+対象は、ソフトウェアの開発です。原文は "Responding to change over following a plan" で、すぐあとに "while there is value in the items on the right, we value the items on the left more." と続きます。原則には "Welcome changing requirements, even late in development." と "At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly." があります。起草に加わったハイスミスは、成り立ちの文で "We plan, but recognize the limits of planning in a turbulent environment." と書いています。
+
+出典：Beck ほか (2001) "Manifesto for Agile Software Development"（[公式の頁](https://agilemanifesto.org/)と[公式の日本語訳](https://agilemanifesto.org/iso/ja/manifesto.html)で本文を確認）／[原則の頁](https://agilemanifesto.org/principles.html)／Highsmith (2001) "History: The Agile Manifesto"（[公式の頁](https://agilemanifesto.org/history.html)で本文を確認）。
+
+宣言のほかの日本語の筋は、原文から Claude が訳したものです。
 
 </details>
 
