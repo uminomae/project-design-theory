@@ -100,6 +100,30 @@
 
 </details>
 
+## 同じ中動を、ほかの人はどう定めてきたか
+
+ここまでの四つのほかにも、中動を定めた人がいます。目を向ける所の違いが見えるように、一人ずつ短く並べます。
+
+<a id="mv-others-schauplatz"></a>**主語の領分が、行いの起こる場所になる。** ギリシア語文法のブルークマン（1900 年）は、能動と中動の両方の形を持つ動詞について書いています。そこでの中動の形は、動詞の表すことが主語の領分（Sphäre）を舞台（Schauplatz）とすることを際立たせる、という説明です。能動の形は、働きの向きを決めないままにします。「私は洗う」の中動は、洗うことを自分の身に行う、という色合いを添えます。
+
+**主語から出て、主語へ戻る。** キューナーとゲルトのギリシア語文法（1898 年）は、中動の形を、主語から出て、また主語へ戻る働きの表れとします。働きは、主語だけにとどまることも、主語の領分にある物に結びつくこともあります。中動そのものは決まった格の関係を表さず、ごく一般に、行為が主語の領分の内で起こるものとして示すだけだ、とも書いています。
+
+<a id="mv-others-vorgang"></a>**行為でなく、主語が参与する出来事。** 印欧語を比べたデルブリュック（1897 年）は、能動の主な役割を、人を行う者として示すこととし、中動は、主語が参与する出来事（Vorgang）を表すとします。たとえばサンスクリット語の「食べる」は、食べる行いだけを見る行為で、「享受する」は、主語の全体が参与する出来事です。行為から出来事を経て状態までは切れ目なく続いていて、どちらとも決めにくい動詞もある、と断っています。
+
+**主語が、特に巻き込まれ、関心を持つ。** ギルダースリーヴのギリシア語の文法（1900 年）は、中動を、主語が動詞の行いに、何か特別な形で巻き込まれ、または関心を持つことを表す、とします。再帰（自分を洗う）より意味はずっと広く、能動と訳し分けられない所にまで移っていく、と書いています。
+
+<a id="mv-others-personal-sphere"></a>**行いの展開が、行為者の領分の中に閉じる。** タガログ語を調べたナガヤ（2009 年）は、柴谷の態の枠組みに立って、中動では、行いの展開が行為者の個人の領分（personal sphere）の中に閉じ、その効果が行為者自身に返るとします。バンヴェニストなどの昔からの説明と響き合う、とも書いています。
+
+<a id="mv-others-jihatsu"></a>**日本語の自発は、動作主の側から述べる。** 志波（2020 年）は、日本語の「れる・られる」の表す自発（思い出される、など）を、動作主（行いの主。典型的には話し手）に視点があり、その側から「自分に意志がないのに自分の行為が自然に発生する」と述べるものとします。「動作主の介在なしに変化が実現する」ことを表す自動詞の文とは、見る側が違います。
+
+中動を、どの動詞から定めるかでも分かれています。デルブリュックは、中動の形だけを持つ動詞にいちばん古い使い方があると見ました。ブルークマンは、起源ははっきりしないとして、両方の形を持つ動詞から始めます。そこでなら、中動の形の意味をいちばん確かに捉えられるからです。
+
+<details><summary>出典</summary>
+
+出典：Brugmann, K. (1900) *[Griechische Grammatik](https://archive.org/details/griechischegramm00brug)*, 3. Aufl., München: Beck（Internet Archive の走査の読み取り文で本文照合済。§519 の注と §520）。／Kühner, R., &amp; Gerth, B. (1898) *[Ausführliche Grammatik der griechischen Sprache](https://archive.org/details/p1ausfhrlichegra02khuoft)*, II.1, 3. Aufl., Hannover: Hahn（同じく本文照合済。§374・p.100）。／Delbrück, B. (1897) *[Vergleichende Syntax der indogermanischen Sprachen](https://archive.org/details/vergleichendesyn02delb)*, II, Strassburg: Trübner（同じく本文照合済。pp.424–425。中動だけの動詞から始める点は、Brugmann §519 の注の紹介による）。／Gildersleeve, B. L. (1900) *[Syntax of Classical Greek](https://archive.org/details/syntaxofclassica01gildiala)*, I, American Book Company（同じく本文照合済。§145）。／Nagaya, N. (2009) "[The Middle Voice in Tagalog](https://doi.org/10.5281/zenodo.5527386)", *Journal of the Southeast Asian Linguistics Society* 1:159–188（Zenodo の公開版で本文照合済。p.164。柴谷の枠組みは Shibatani 2006 をナガヤの紹介で読んだ）。／志波彩子（2020）「[受身・可能とその周辺構文によるヴォイス体系の対照言語学的考察](https://ls-japan.org/wp-content/uploads/2024/02/158_shiba.pdf)」『言語研究』158（日本言語学会の公開版で本文照合済。p.93）。独語・英語の訳は Claude。
+
+</details>
+
 ## 巻末
 
 ### 保持論点
