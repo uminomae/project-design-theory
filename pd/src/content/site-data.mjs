@@ -176,7 +176,7 @@ export const TRANSLATIONS = {
     "overview.flow.cap": "二つは、同じ営みを別の向きから並べたものです。思考のフローで進めているあいだも、経験のフローは同じ時間に進んでいます。",
     "repo.gairon": "プロジェクトデザイン概論",
     "repo.gaironDesc":
-      "この定義の説明に要るプロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、そのあと、進め方そのものをデザインする見方を詳しく見る概論",
+      "この定義の説明に要るプロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、言葉がすれ違うわけを考えたあと、進め方そのものをデザインする見方を詳しく見る概論",
     "overview.definition.title": "対象",
     "overview.definition.item1": "プロジェクトの構想・設計・実行",
     "overview.definition.item2": "実行・管理方法の構想・設計",
@@ -484,7 +484,7 @@ export const TRANSLATIONS = {
     "overview.flow.cap": "The two lay out the same work from different directions. While we proceed by the flow of thought, the flow of experience is moving at the same time.",
     "repo.gairon": "Introduction to Project Design",
     "repo.gaironDesc":
-      "Gives working definitions of the terms needed to explain this definition (project, project management, plan, design), then looks closely at designing the way of proceeding itself (in Japanese)",
+      "Gives working definitions of the terms needed to explain this definition (project, project management, plan, design), considers why these words are taken differently, then looks closely at designing the way of proceeding itself (in Japanese)",
     "overview.definition.title": "Objects",
     "overview.definition.item1":
       "Envisioning, designing, and executing projects",

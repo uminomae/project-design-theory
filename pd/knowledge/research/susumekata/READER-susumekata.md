@@ -11,7 +11,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトデザインとは何で、学問のどこに位置づけられるのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-プロジェクトデザインは、プロジェクトを構想し、設計し、実行するだけでなく、その進め方そのものも構想し、設計する営みです。ここでいうデザインは、見た目の形でなく、構想し、先々まで多くの面から配慮する働きです。プロジェクト・プロジェクトマネジメント・計画・デザインの語は、論者ごとに重心が違うので、このページは、定義に共通する所から、それぞれを一旦定義しています。プロジェクトマネジメントには、予測型や適応型のような進め方を場面に合わせて選び、仕立てる段があります。プロジェクトデザインは、この段をデザインの問題として広げ、心理学が示してきた見積もりの甘さや外れたときの振る舞いのくせも視野に入れて、経営学・デザイン学・心理学の間に立ちます。このサイトは、この営みを Doing（やること）・Being（起きていること）・Falling（引かれて起きてしまうこと）の三つの視点で見ていて、「進め方そのものをデザインする」の章では、発達の段階ごとにこの営みがどう捉えられうるかの推測を表にしています。
+プロジェクトデザインは、プロジェクトを構想し、設計し、実行するだけでなく、その進め方そのものも構想し、設計する営みです。ここでいうデザインは、見た目の形でなく、構想し、先々まで多くの面から配慮する働きです。プロジェクト・プロジェクトマネジメント・計画・デザインの語は、論者ごとに重心が違うので、このページは、定義に共通する所から、それぞれを一旦定義しています。プロジェクトマネジメントには、予測型や適応型のような進め方を場面に合わせて選び、仕立てる段があります。プロジェクトデザインは、この段をデザインの問題として広げ、心理学が示してきた見積もりの甘さや外れたときの振る舞いのくせも視野に入れて、経営学・デザイン学・心理学の間に立ちます。言葉は、定義してもすれ違います。このページは、そのわけの一つを、人が失いたくないものを守る形で言葉を受け取ることに見て、発達の段階ごとの見え方の推測を表にしています。このサイトは、この営みを Doing（やること）・Being（起きていること）・Falling（引かれて起きてしまうこと）の三つの視点で見ています。
 </div>
 
 <div class="reader-lead" id="ps-definitions"><span class="reader-lead__label">一旦の定義</span>
@@ -40,7 +40,7 @@
 
 このサイトは、プロジェクトデザインの対象を二つ挙げています。一つは、プロジェクトの構想・設計・実行です。もう一つは、プロジェクトの実行・管理の方法そのものの構想・設計です（[HOME のプロジェクトデザインとは](../index.html#overview)）。後の章で見る分野に重ねると、一つめはプロジェクトマネジメントが扱ってきた所に、二つめは、PMI が進め方を場面に合わせて選び、仕立てると書いた所（「[プロジェクトマネジメントとは](#ps-pm)」）を、デザインの問題として広げた所に当たる、と読めます。
 
-この定義の解説に、プロジェクト・プロジェクトマネジメント・計画・デザインの語を使用しています。どの語も、論者ごとに重心が違います。次の章から、この順に、それぞれの語を一旦定義していきます。そのうえで「[進め方そのものをデザインする](#ps-how)」の章で、この定義の中身を詳しく見ます。
+この定義の解説に、プロジェクト・プロジェクトマネジメント・計画・デザインの語を使用しています。どの語も、論者ごとに重心が違います。次の章から、この順に、それぞれの語を一旦定義していきます。続けて「[プロジェクトの言葉は、なぜすれ違うのか](#ps-words)」の章で、定義しても言葉がすれ違うわけを考えます。そのうえで「[進め方そのものをデザインする](#ps-how)」の章で、この定義の中身を詳しく見ます。
 
 ## プロジェクトとは
 
@@ -347,6 +347,137 @@ pjdhiro の見方とは、進めながら見て、判断し、適応する所が
 
 </details>
 
+## プロジェクトの言葉は、なぜすれ違うのか
+
+<!--OPEN-->
+
+<p class="reader-lead"><a id="ps-words"></a><span class="reader-lead__label">問い</span>ここまで、語を一つずつ定義してきました。定義を共有すれば、話はそろうのでしょうか。</p>
+
+**失いたくないものが違えば、同じ言葉が別のものに見える。** この章は、言葉のすれ違いを、発達の段階と、心の守りから、そう読んでみます。
+
+### 定義しても、言葉の輪郭は定まらない
+
+プロジェクトも、計画も、デザインも、定義を並べると共通する所がありました。それでも、論者ごとに重心が違い、このページは一旦の定義を置くところまででした。言葉の輪郭が定まりきらないのは、定義が足りないからとは限りません。言葉や記号は、つながっているものの一面の切り取りだ、と pjdhiro は見ています（「[言葉は、波間に見えた渦の名前](love-driven-dev.html#ldd-vortex)」）。そう見ると、どこで切るかは、見る人によって変わるのかもしれません。
+
+では、どこで切るかは、何によって変わるのでしょうか。その一つとして、このページは、その人が何を失いたくないと感じているかを見てみます。
+
+### 計画の語に乗る心
+
+たとえば、計画という語です。計画を当てにならないと思う人もいれば、そうあってほしいと願うことを力にする人もいる、と pjdhiro は見ています（[計画の語の段](love-driven-dev.html#ldd-plan-word)）。
+
+「[プロジェクトマネジメントとは](#ps-pm)」の章で見た予測型と適応型の違いを、このサイトは、計画という語に対する見方の違いとしても読んでいます。計画という語には、環境を思いどおりにしたい、責任をどこかに置きたい、合意したい、といった心が乗る、とも pjdhiro は見ています。
+
+このサイトは、計画と構想に働く心を、次のように見ています。
+
+- 構想は、先を見通す働きでもあり、不安から身を守る働きでもありうる（[構想の段](love-driven-dev.html#ldd-vision)）。
+- 期待が外れたときに、人や計画のせいにしやすい（[期待の段](love-driven-dev.html#ldd-uncertain-practice)）。次の章の補足「[計画と判断を、心理学から見る](#ps-psychology)」で見る帰属の研究と、向きの近い見方です。
+- 先が見えない怖さや不安が、計画を求めることがある。不安は、消すものでなく、大事な感情として扱う（「[不安とは](anxiety.html)」）。
+
+### 脅かされると、心は今の見方を守る
+
+心には、不安や苦痛から自分を守る動きがあり、防衛と呼ばれます。自分の意志とは別に起きる動きです（「[心理的防衛機制とは](defense-mechanisms.html)」）。発達の研究者クック＝グロイターは、次のように書いています。いまの意味づけの仕組みが乱されると、人は、知っていることの中に安全にとどまろうとして、乱すものを否認したり、見ないでいたりしやすい。脅威が大きく感じられるほど、今の見方を固めることがある。一方で、防衛は、生きのびることとストレスへの対処に欠かせない、とも書いています（2013 年、p.9）。
+
+これを、プロジェクトの言葉に当ててみます。たとえば「進め方を見直そう」と言われたとき、その言葉が自分の失いたくないものを脅かすように聞こえれば、聞き流したり、別の意味に受け取ったりするかもしれません。そのとき、言葉の定義をもう一度説明しても、話はそろわないのかもしれません。
+
+### 段階ごとに、この営みはどう捉えられうるか
+
+<a id="ps-stages"></a>何を失いたくないかは、発達の段階によっても違うと書かれています。クック＝グロイターは、ほとんどどんな概念との関わり方も、発達の道のりに沿って違って見える、と書いています（p.10）。同じ言葉が段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説でもあります（「[精神の発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」）。その仮説を、プロジェクトデザインの「進め方を選び、仕立てる」段に当ててみます。
+
+表のうち「（原典）」と付けた列は、クック＝グロイターの 2013 年の論文の記述を短くしたもので、「（推測）」と付けた列は、それをプロジェクトデザインに当てた Claude の推測です。研究者がプロジェクトデザインについて書いたものではありません。段階の上下は、優劣ではありません（「[精神の発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。
+
+<div class="tablefit ks-stack">
+
+| 段階 | 不安とおそれ（原典） | プロジェクトデザインがどう見えうるか（推測） |
+|---|---|---|
+| 自己保護 | 主な不安は、滅ぼされること、隷属させられること（p.27）。人に支配され、操られ、だまされることを、いつもおそれています（p.27）。 | 進め方を選ぶ段は、先に動いて得をとる駆け引きに見えるのかもしれません。進め方を見直すことは、相手につけこまれる隙に感じられるのかもしれません。 |
+| 順応 | 主な不安は、集まりに属せないこと、追い出されること（p.34）。 | 正しい進め方は「ここでのやり方」で、進め方を選び直すことは、決まりを外れることに見えるのかもしれません。 |
+| 専門家 | 主な不安は、見つけたばかりの自分らしさと、いまの確かさを失うおそれとして書かれています（p.40）。 | 進め方のデザインは、手順を磨く技術として掴まれやすいのかもしれません。ほかの進め方と並べられると、自分のやり方が崩されるように感じられるのかもしれません。 |
+| 達成者 | 前進と統制とはっきりした境目を失うことをおそれ、そのおそれを、行動と前へ進み続けることで乗り越えようとします（p.50）。 | 進め方を選び、仕立てる段は、目標に効率よく届くための戦略として、いちばん受け取られやすいのかもしれません。進め方を見直すことは、統制を強める技法として読まれうるのかもしれません。 |
+| 多元 | 達成者の競争へ吸い戻されるおそれが、抑うつの一面として書かれています（p.58）。一方的と見られることへのおそれから、先に立って決められなくなることもあります（p.59）。 | 進め方そのものを見ることは、近しく感じられるのかもしれません。その一方で、決めて進める段が、誰かを押さえつける動きに見え、止まりやすいのかもしれません。 |
+| 戦略家 | 主な不安は、自分の可能性を果たせないこと、大切にする原理に沿って生きられないこと、勇気を失うこと（p.72）。 | 予測と適応を場面ごとに組み合わせ、進め方を見直し続ける構えが、そのまま進め方の考え方として受け取られるのかもしれません。その一方で、見通しの広さが、ほかの人の進め方を自分の枠の中に入れる動きになりうるのかもしれません。 |
+| 構成への気づき | 主な不安は、ほとんど誰にも理解されないこと。そうおそれること自体が傲慢ではないか、ということも挙げられています（p.85）。 | 計画も構想も、目的や直線の時間と同じく、人が作ったものとして見えるのかもしれません。それでも、種をまくように進め方を置くのかもしれません。その一方で、どの計画も物語に見えることが、ほかの人と決めて進める段から距離を置かせるのかもしれません。 |
+| ユニティブ | 原典は、この段階の主な不安を挙げていません。 | 進め方を選ぶことも見直すことも、起きていることを見守る中で行われるのかもしれません。その一方で、決める段を急ぐ周りからは、何もしていないように見えるのかもしれません。 |
+
+</div>
+
+表の推測の列を縦に読むと、同じ「進め方を選び、仕立てる」段が、駆け引きにも、決まりからの外れにも、手順を磨く技術にも、戦略にも、押さえつける動きにも、見直し続ける構えにも、人の作った物語にも見えうることになります。自分には当たり前に見えるものが、隣の人には、失いたくないものを脅かす動きに見えているのかもしれません。
+
+<details><summary>詳しく — 段階ごとの、良い進め方と、先の分からなさの扱い（原典）</summary>
+
+表の推測は、不安とおそれに加えて、次の記述をもとにしています。
+
+- 自己保護：考えと計画の人でなく、行動の人とされます（p.25）。決まりは、目先の得のためか、罰を避けるために守られます（p.25）。
+- 順応：決まりに沿って動きたがり（p.29）、自分で始める自由より、はっきりした指示と助言を好みます（p.34）。不確かさや揺れる気持ちは、まだ心に留めにくいとされます（p.31）。
+- 専門家：正しいことをするより、物事を正しく、きちんとすることに目が向きます（p.37）。手順を磨き、効率を上げることを得意とし、ほかのやり方でもうまくできるとは、まだ思い描きにくいとされます（p.38）。
+- 達成者：5 年から 10 年の先を思い描き、計画的に動き、優先順位をつけ、見直せます（pp.41–42）。一方で、人が持つ統制の度合いを高く見積もりやすい、とも書かれています（p.48）。
+- 多元：関心は、成果や納品物から、過程と関係と、要素どうしの直線でない影響へ移ります（p.57）。過去は過ぎ去り、未来は本当には知りえない、と見ます（p.61）。
+- 戦略家：歴史の視野と一生の見通しで、長い傾向を見ます（pp.62–63）。統制の限りを知ったうえで（p.64）、逆説と解けない問いを、状況の見積もりの一部として抱えます（p.71）。
+- 構成への気づき：行き渡った先の分からなさが、この段階の特徴の一つとされます（p.76）。芽が出るまで長くかかる、あるいは出ないかもしれない種をまくことも、することの一部になります（p.84）。
+- ユニティブ：地球の過去と未来を、この瞬間の一部として含む時間の枠で動きます（p.89）。目標に届くことに過剰な緊張を作らず、成果に執着しないことが、要るところでの、より直接で力のある行為を許す、とされます（p.88）。ほかの段階の人からは、目標に十分に関わっていないように見えることもあります（p.88）。
+
+段階ごとの主な不安と防衛は「[精神の発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」に、構想の語の受け取られ方と先の時間の見え方は「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」にあります。
+
+</details>
+
+<details><summary>出典</summary>
+
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。pp.9–10, 25, 27, 29, 31, 34, 37–38, 40–42, 48, 50, 57–59, 61–64, 71–72, 76, 84–85, 88–89。頁は論文の刷りの頁）。段階の名と順は「[精神の発達段階とは](developmental-stages.html)」の最初の章の表と同じです。
+
+</details>
+
+<details><summary>詳しく — 原文</summary>
+
+- Cook-Greuter (2013) p.25（自己保護）：「They are people of action, not of thought and planning.」「Rules are recognized, but mostly followed for immediate advantage or to avoid punishment.」
+- p.9：「When our current meaning making system is disturbed, we tend to deny or ignore the intrusion in order to remain safely with what we know. The greater the perceived threat, the more we may cement our current way of seeing things」「Defenses are vital for survival and for coping with stressors.」
+- p.10：「the relationship to almost any concept can be shown to differ along the developmental path.」
+- p.27（自己保護）：「Main anxiety: Threat of annihilation or enslavement.」「Self-protective people are always fearful that someone else is trying to dominate, control or deceive them.」
+- p.29（順応）：「They now actively want to play by the rules.」
+- p.31（順応）：「Uncertainty and conflicting feelings cannot yet be registered as they threaten the very being of a Conformist.」
+- p.34（順応）：「Clear instructions, advice and guidance are preferred over freedom to show initiative.」「Main anxiety: not to belong and to be cast out.」
+- p.37（専門家）：「Experts tend to focus on doing things right or correctly, not yet on doing the right things.」
+- p.38（専門家）：「Creating efficiencies, perfecting processes and steps to run things more smoothly, is part of their many gifts.」「They cannot yet conceive of the possibility that things could be done well in more than one way or that others could also do them adequately.」
+- p.40（専門家）：「they might lose their current certainty and strong sense of self.」
+- pp.41–42（達成者）：「Five to ten years backwards and forwards is now a regularly envisioned timeframe.」「Overall, Achievers are planful about their actions, concerned about priorities and consequence, and capable of revision and iterative assessment」
+- p.48（達成者）：「Achievers tend to overestimate the level of control human beings have.」
+- p.50（達成者）：「Fear of loss of progress, control, and clear boundaries are overcome with action and relentless forward moving.」
+- p.57（多元）：「Their attention turns from outcomes and deliverables to an interest in the processes, the relationships and the complex, non-linear influences among variables.」
+- pp.58–59（多元）：「sucked back into the “rat race” of the Achiever mindset」「executive decision for fear to be seen as unilateral, uncooperative, or oppressive」
+- p.61（多元）：「The past is gone and the future cannot really be known.」
+- pp.62–63（戦略家）：「Time frame: “historical perspective, lifetime view”」「Autonomous persons can perceive systemic patterns or long-term trends」
+- p.64（戦略家）：「much more aware of the limits of one’s control.」
+- p.71（戦略家）：「Strategists develop a new capacity and strength to see and embrace paradox and insolvable issues as part of a realistic appraisal of situations.」
+- p.72（戦略家）：「Chief anxiety: a) not to fulfill one’s personal potential」「d) loss of courage.」
+- p.76（構成への気づき）：「Indeed, an all-pervasive uncertainty is one of the characteristics of this stage.」
+- p.84（構成への気づき）：「Sowing seeds that may take a long time to germinate if at all, is part of what one does」
+- p.85（構成への気づき）：「Chief anxiety:」「they are culpable of hubris」「Fearing that almost nobody understands them in their complexity」
+- p.88（ユニティブ）：「create no undue tension around goal achievement. Rather than being passive, the non-attached, impersonal stance allows for greater and more direct and powerful action where action is needed.」「may be perceived as “aloof,” as not enough engaged in the goals, pursuits, concerns of common humanity」
+- p.89（ユニティブ）：「They operate within an expanded time frame which includes all of earth’s history and its future as a part of this moment.」
+
+日本語の筋は、原文から Claude が訳したものです。
+
+</details>
+
+### 人を判定するためでなく、自分の読みを振り返るために
+
+この表は、読む人や、周りの人がどの段階にいるかを決めるためのものではありません。一人の中にも、いくつもの行の見え方があり、場面によって前に出るものが移るのかもしれません。同じ段階でも、失いたくないものは人によって違うのかもしれません。違って受け取ることは、誤りや劣っていることを意味しません。
+
+役に立つのは、話が食い違ったときかもしれません。自分は、この言葉で何を守ろうとしているのか。この言い方は、相手には何を失うことのように聞こえうるのか。そう問うてみると、定義をもう一度説明することのほかに、次にできることが見えてくるかもしれません。これから起きうる食い違いに、前もって備える手がかりにもなります。
+
+<details class="ps-readings" id="ps-intro-readings"><summary>こう読まれることもある</summary>
+
+このページと、次の章で見るこのサイトの見方も、さまざまに読まれます。
+
+- 進め方そのものをデザインすることを、すべてを先に決めて統制するための、より強い技法として読む。
+- 反対に、計画をしなくてよい、という意味として読む。
+- 進め方を見直すことを、終わりのない考えすぎとして読む。
+- 次の章の三つの視点（Doing・Being・Falling）を、人や出来事を振り分ける三つの箱として読む。
+- 次の章の二つの順番（考える順番と、経験する順番）を、どちらが正しいかを決める対立として読む。
+- 考える順番（構想 → 設計 → 実行）を、決まった順に一度ずつ通れば済む手順として読む。
+- <a id="ps-matome-readings"></a>このページを、正しい進め方を一つ教える教科書として読む。
+- このページを、いくつもの学問がプロジェクトのどの面を見てきたかを並べた入口として読む。
+
+</details>
+
 ## 進め方そのものをデザインする
 
 <!--OPEN-->
@@ -379,7 +510,7 @@ pjdhiro の見方とは、進めながら見て、判断し、適応する所が
 
 人がどう決めているかの研究も、プロジェクトの進め方に関わります。意思決定の研究は、人が選択肢を全部は知らないまま十分によいところで探すのを止め、慣れた現場では、比べずに状況の型を見分けて決めていることを報告してきました（「[意思決定とは](decision-making.html)」）。
 
-ここまでの研究は、計画の中身の良し悪しより、計画を立て、見積もり、外れを受け止める人の心のくせを見てきました。予測型と適応型のどちらを選ぶかも、その人が先の分からなさをどう感じているかと無関係ではないのかもしれません。このサイトが計画と構想に見る心の働きは、このあとの「計画の語に乗る心」で扱います。
+ここまでの研究は、計画の中身の良し悪しより、計画を立て、見積もり、外れを受け止める人の心のくせを見てきました。予測型と適応型のどちらを選ぶかも、その人が先の分からなさをどう感じているかと無関係ではないのかもしれません。このサイトが計画と構想に見る心の働きは、前の章の「[計画の語に乗る心](#計画の語に乗る心)」で見ました。
 
 <details><summary>出典</summary>
 
@@ -414,7 +545,7 @@ pjdhiro の見方とは、進めながら見て、判断し、適応する所が
 - 外からの見方を、自分の計画を疑う冷たい物差しとして読む。あるいは、似た例の中に自分を置いて落ち着く手がかりとして読む。
 - 判断のくせの話を、人の失敗を説明する道具として読む。あるいは、自分の判断を振り返る手がかりとして読む。
 
-段階の側から並べた読まれ方は、「進め方そのものをデザインする」の章の「[段階ごとに、この営みはどう捉えられうるか](#ps-stages)」にあります。
+段階の側から並べた読まれ方は、「[プロジェクトの言葉は、なぜすれ違うのか](#ps-words)」の章の「[段階ごとに、この営みはどう捉えられうるか](#ps-stages)」にあります。
 
 </details>
 
@@ -504,16 +635,6 @@ pjdhiro は、考える順番は、程度の差はあれ、構想・設計・実
 
 pjdhiro は、自分のことを、未来の像と計画と信念を持つ力強いリーダーでなく、家政婦さんのようなことが得意な人だ、と紹介しています。先の分からないことには、現場に行き、判断し、適応することをくり返しているだけかもしれない、という見方です（[同じページの家政婦さんの段](love-driven-dev.html#ldd-housekeeper)）。このサイトは、思いどおりにならないものに向き合うこの働きを「対処」と呼んでいます。対処は、すでに起きたことだけでなく、起きるであろうことや、起きるかもしれないことにも向きます（[対処の段](love-driven-dev.html#ldd-taisho)）。
 
-### 計画の語に乗る心
-
-「[プロジェクトマネジメントとは](#ps-pm)」の章で見た予測型と適応型の違いを、このサイトは、計画という語に対する見方の違いとしても読んでいます。計画という語には、環境を思いどおりにしたい、責任をどこかに置きたい、合意したい、といった心が乗る、と pjdhiro は見ています（[計画の語の段](love-driven-dev.html#ldd-plan-word)）。
-
-心理学の補足では、見積もりの甘さと、外れたときの帰属と、前の判断を正当化するための関与の強まりを見ました。このサイトは、計画と構想に働く心を、それと重なるところも含めて、次のように見ています。
-
-- 構想は、先を見通す働きでもあり、不安から身を守る働きでもありうる（[構想の段](love-driven-dev.html#ldd-vision)）。
-- 期待が外れたときに、人や計画のせいにしやすい（[期待の段](love-driven-dev.html#ldd-uncertain-practice)）。心理学の補足の帰属の研究と、向きの近い見方です。
-- 先が見えない怖さが、計画を求めることがある。その不安は、消すものでなく、大事な感情として扱う（「[不安とは](anxiety.html)」）。
-
 プロジェクトの範囲も、このサイトは、事業を主な対象にしつつ、研究や人生や家族のような営みへ、似た形を手がかりに広げて考えています。意図して進めるものだけでなく、意図しないまま育つもの、変わっていくものも、開発に入れます（[開発の広さの表](love-driven-dev.html#ldd-development-scope)）。
 
 ### 三つの視点と、二つの順番
@@ -543,80 +664,6 @@ pjdhiro は、ここに一つの仮説を置いています。経営学が対象
 
 事例として、このサイトを作っているプロジェクトがあります。最終ゴールはプロジェクトデザイン論を作ることで、その途中でも、AI に読み込ませて使うものと、人が読む公開ページの二つの姿で使えるようになっています。文書と変更の履歴が公開されているので、読む人も LLM も、進め方がどう書き換わってきたかを確かめられます（「[私というアプリを、読めるようにした一年](love-trajectory.html)」）。
 
-### 段階ごとに、この営みはどう捉えられうるか
-
-<a id="ps-stages"></a>同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[精神の発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」）。プロジェクトデザインの営みも、何をおそれ、何を良い進め方と見るかによって、違う形に見えるのかもしれません。
-
-表のうち「（原典）」と付けた列は、成人の発達の研究者クック＝グロイターの 2013 年の論文の記述を短くしたもので、「（推測）」と付けた列は、それをプロジェクトデザインに当てた Claude の推測です。研究者がプロジェクトデザインについて書いたものではありません。段階の上下は、優劣ではありません（「[精神の発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。表は、読む人がどの段階にいるかを決めるためのものでもありません。一人の中にも、いくつもの行の見え方があり、場面によって前に出るものが移るのかもしれません。
-
-段階ごとの主な不安と防衛は「[精神の発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」に、構想の語の受け取られ方と先の時間の見え方は「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」にあります。
-
-<div class="tablefit ks-stack">
-
-| 段階 | 何をおそれるか（原典） | 「構想」の語の受け取られ方（推測） | 良い進め方と、先の分からなさの扱い（原典） | プロジェクトデザインがどう見えうるか（推測） |
-|---|---|---|---|---|
-| 自己保護 | 人に支配され、操られ、だまされることをおそれます（p.27）。 | 目の前で相手に呑まれないための手立てとして掴まれるのかもしれません。 | 考えと計画の人でなく、行動の人とされます（p.25）。決まりは、目先の得のためか、罰を避けるために守られます（p.25）。 | 進め方を選ぶ段は、先に動いて得をとる駆け引きに見えるのかもしれません。進め方を見直すことは、相手につけこまれる隙に感じられるのかもしれません。 |
-| 順応 | 集まりに属せないこと、仲間から追い出されることをおそれます（p.34）。 | 自分が属する集まりで示された筋書きとして、そのまま受け取られるのかもしれません。 | 決まりに沿って動きたがり（p.29）、自分で始める自由より、はっきりした指示と助言を好みます（p.34）。不確かさや揺れる気持ちは、まだ心に留めにくいとされます（p.31）。 | 正しい進め方は「ここでのやり方」で、進め方を選び直すことは、決まりを外れることに見えるのかもしれません。 |
-| 専門家 | 見つけたばかりの自分らしさと、いまの確かさを失うことをおそれます（p.40）。 | 自分の腕と正しさで描く筋として掴まれるのかもしれません。 | 正しいことをするより、物事を正しく、きちんとすることに目が向きます（p.37）。手順を磨き、効率を上げることを得意とし、ほかのやり方でもうまくできるとは、まだ思い描きにくいとされます（p.38）。 | 進め方のデザインは、手順を磨く技術として掴まれやすいのかもしれません。ほかの進め方と並べられると、自分のやり方が崩されるように感じられるのかもしれません。 |
-| 達成者 | 前進と統制とはっきりした境目を失うことをおそれ、そのおそれを、行動と前へ進み続けることで乗り越えようとします（p.50）。 | 目標と、それを実現する方法の骨組みとして、そのまま使いやすい語になるのかもしれません。 | 5 年から 10 年の先を思い描き、計画的に動き、優先順位をつけ、見直せます（pp.41–42）。一方で、人が持つ統制の度合いを高く見積もりやすい、とも書かれています（p.48）。 | 進め方を選び、仕立てる段は、目標に効率よく届くための戦略として、いちばん受け取られやすいのかもしれません。入れ子は、統制を強める技法として読まれうるのかもしれません。 |
-| 多元 | 達成者の競争へ吸い戻されることや、一方的と見られることをおそれて、先に立って決められなくなることがあります（pp.58–59）。 | 知りえない先についての、仮の像になるのかもしれません。 | 関心は、成果や納品物から、過程と関係と、要素どうしの直線でない影響へ移ります（p.57）。過去は過ぎ去り、未来は本当には知りえない、と見ます（p.61）。 | 進め方そのものを見ることは、近しく感じられるのかもしれません。その一方で、決めて進める段が、誰かを押さえつける動きに見え、止まりやすいのかもしれません。 |
-| 戦略家 | 自分の可能性を果たせないこと、大切にする原理に沿って生きられないこと、勇気を失うことをおそれます（p.72）。 | 未来は知りえないと見たうえで、像をもう一度持つ形になるのかもしれません。 | 歴史の視野と一生の見通しで、長い傾向を見ます（pp.62–63）。統制の限りを知ったうえで（p.64）、逆説と解けない問いを、状況の見積もりの一部として抱えます（p.71）。 | 予測と適応を場面ごとに組み合わせ、進め方を見直し続ける入れ子が、そのまま進め方の考え方として受け取られるのかもしれません。その一方で、見通しの広さが、ほかの人の進め方を自分の枠の中に入れる動きになりうるのかもしれません。 |
-| 構成への気づき | ほとんど誰にも理解されないことをおそれます（p.85）。 | 構想を、人が作った物語として見るのかもしれません。 | 行き渡った先の分からなさが、この段階の特徴の一つとされます（p.76）。芽が出るまで長くかかる、あるいは出ないかもしれない種をまくことも、することの一部になります（p.84）。 | 計画も構想も、目的や直線の時間と同じく、人が作ったものとして見えるのかもしれません。それでも、種をまくように進め方を置くのかもしれません。その一方で、どの計画も物語に見えることが、ほかの人と決めて進める段から距離を置かせるのかもしれません。 |
-| ユニティブ | 原典は、この段階の主な不安を挙げていません。 | 先の像も、いまのこの瞬間の中にあるものとして受け取られるのかもしれません。 | 地球の過去と未来を、この瞬間の一部として含む時間の枠で動きます（p.89）。目標に届くことに過剰な緊張を作らず、成果に執着しないことが、要るところでの、より直接で力のある行為を許す、とされます（p.88）。ほかの段階の人からは、目標に十分に関わっていないように見えることもあります（p.88）。 | 進め方を選ぶことも対処も、起きていることを見守る中で行われるのかもしれません。その一方で、決める段を急ぐ周りからは、何もしていないように見えるのかもしれません。 |
-
-</div>
-
-表の推測の列を縦に読むと、同じ「進め方を選び、仕立てる」段が、駆け引きにも、決まりからの外れにも、手順を磨く技術にも、戦略にも、押さえつける動きにも、見直し続ける構えにも、人の作った物語にも見えうることになります。そのどれもが、その段階で失いたくないものを守る形と結びついているのかもしれません。
-
-<details><summary>出典</summary>
-
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。pp.25, 27, 29, 31, 34, 37–38, 40–42, 48, 50, 57–59, 61–64, 71–72, 76, 84–85, 88–89。頁は論文の刷りの頁）。段階の名と順は「[精神の発達段階とは](developmental-stages.html)」の最初の章の表と同じです。
-
-</details>
-
-<details><summary>詳しく — 原文</summary>
-
-- Cook-Greuter (2013) p.25（自己保護）：「They are people of action, not of thought and planning.」「Rules are recognized, but mostly followed for immediate advantage or to avoid punishment.」
-- p.27（自己保護）：「Self-protective people are always fearful that someone else is trying to dominate, control or deceive them.」
-- p.29（順応）：「They now actively want to play by the rules.」
-- p.31（順応）：「Uncertainty and conflicting feelings cannot yet be registered as they threaten the very being of a Conformist.」
-- p.34（順応）：「Clear instructions, advice and guidance are preferred over freedom to show initiative.」「Main anxiety: not to belong and to be cast out.」
-- p.37（専門家）：「Experts tend to focus on doing things right or correctly, not yet on doing the right things.」
-- p.38（専門家）：「Creating efficiencies, perfecting processes and steps to run things more smoothly, is part of their many gifts.」「They cannot yet conceive of the possibility that things could be done well in more than one way or that others could also do them adequately.」
-- p.40（専門家）：「they might lose their current certainty and strong sense of self.」
-- pp.41–42（達成者）：「Five to ten years backwards and forwards is now a regularly envisioned timeframe.」「Overall, Achievers are planful about their actions, concerned about priorities and consequence, and capable of revision and iterative assessment」
-- p.48（達成者）：「Achievers tend to overestimate the level of control human beings have.」
-- p.50（達成者）：「Fear of loss of progress, control, and clear boundaries are overcome with action and relentless forward moving.」
-- p.57（多元）：「Their attention turns from outcomes and deliverables to an interest in the processes, the relationships and the complex, non-linear influences among variables.」
-- pp.58–59（多元）：「sucked back into the “rat race” of the Achiever mindset」「executive decision for fear to be seen as unilateral, uncooperative, or oppressive」
-- p.61（多元）：「The past is gone and the future cannot really be known.」
-- pp.62–63（戦略家）：「Time frame: “historical perspective, lifetime view”」「Autonomous persons can perceive systemic patterns or long-term trends」
-- p.64（戦略家）：「much more aware of the limits of one’s control.」
-- p.71（戦略家）：「Strategists develop a new capacity and strength to see and embrace paradox and insolvable issues as part of a realistic appraisal of situations.」
-- p.72（戦略家）：「d) loss of courage.」
-- p.76（構成への気づき）：「Indeed, an all-pervasive uncertainty is one of the characteristics of this stage.」
-- p.84（構成への気づき）：「Sowing seeds that may take a long time to germinate if at all, is part of what one does」
-- p.85（構成への気づき）：「Fearing that almost nobody understands them in their complexity」
-- p.88（ユニティブ）：「create no undue tension around goal achievement. Rather than being passive, the non-attached, impersonal stance allows for greater and more direct and powerful action where action is needed.」「may be perceived as “aloof,” as not enough engaged in the goals, pursuits, concerns of common humanity」
-- p.89（ユニティブ）：「They operate within an expanded time frame which includes all of earth’s history and its future as a part of this moment.」
-
-日本語の筋は、原文から Claude が訳したものです。
-
-</details>
-
-<details class="ps-readings" id="ps-intro-readings"><summary>こう読まれることもある</summary>
-
-このサイトの見方も、さまざまに読まれます。
-
-- 進め方そのものをデザインすることを、すべてを先に決めて統制するための、より強い技法として読む。
-- 反対に、計画をしなくてよい、という意味として読む。
-- 入れ子を、終わりのない考えすぎとして読む。
-- 三つの視点を、人や出来事を振り分ける三つの箱として読む。
-- 二つの順番を、どちらが正しいかを決める対立として読む。
-- 考える順番（構想 → 設計 → 実行）を、決まった順に一度ずつ通れば済む手順として読む。
-
-</details>
-
 ## まとめと、さらに学ぶために
 
 <!--OPEN-->
@@ -637,9 +684,3 @@ pjdhiro は、ここに一つの仮説を置いています。経営学が対象
 - このサイトの中心の読み物（プロジェクトを動かしているもの〔駆動源〕を探す）：「[Love駆動開発と呼びたいもの β](love-driven-dev.html#ldd-what)」
 - デザインの語が何を指してきたか：「[デザインとは](design.html)」
 
-<details class="ps-readings" id="ps-matome-readings"><summary>こう読まれることもある</summary>
-
-- このページを、正しい進め方を一つ教える教科書として読む。
-- このページを、いくつもの学問がプロジェクトのどの面を見てきたかを並べた入口として読む。
-
-</details>
