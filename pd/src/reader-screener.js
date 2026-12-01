@@ -10,7 +10,7 @@ const KEYS = ['A', 'B', 'C', 'D', 'E'];
 export const MIN_FOR_POSITION = 8;
 const CARE = '数字は優劣ではありません。どの帯も、次の見方へ移る途中の一つの場所です。';
 
-// answers: 問ごとの帯 id（未回答は null）。bands: points（6.5 への近さ 0〜4）の昇順
+// answers: 問ごとの帯 id（未回答は null）。bands: points（0〜4）の昇順
 export function score(answers, bands) {
     const byId = Object.fromEntries(bands.map(b => [b.id, b]));
     const picked = answers.filter(a => a && byId[a]);
@@ -146,7 +146,7 @@ function mount(root, data) {
 
     function exportText(r) {
         const lines = [];
-        lines.push(r.closeness == null ? '6.5 への近さ：回答なし' : `6.5 への近さ：${r.closeness}（0〜100・${r.answered}問に回答）`);
+        lines.push(r.closeness == null ? '選んだ帯の平均点：回答なし' : `選んだ帯の平均点：${r.closeness}（0〜100・${r.answered}問に回答）`);
         lines.push(CARE);
         if (r.top.length) lines.push(`いまの位置（参考）：${r.top.map(id => byId[id].label).join('・')}`);
         lines.push(`帯ごとの回答数：${bands.map(b => `${b.label}=${r.counts[b.id]}`).join(' ')}`);
@@ -164,7 +164,7 @@ function mount(root, data) {
         const r = score(answers, bands);
         const parts = [];
 
-        const label = el('p', 'screener-label', '6.5 への近さ');
+        const label = el('p', 'screener-label', '選んだ帯の平均点');
         label.tabIndex = -1;
         parts.push(label);
         const big = el('p', 'screener-closeness', r.closeness == null ? '—' : String(r.closeness));
@@ -237,7 +237,7 @@ function mount(root, data) {
         parts.push(again);
 
         ui.replaceChildren(...parts);
-        status.textContent = `結果：6.5 への近さ ${r.closeness ?? '—'}。いまの位置（参考）：${pos}`;
+        status.textContent = `結果：選んだ帯の平均点 ${r.closeness ?? '—'}。いまの位置（参考）：${pos}`;
         root.scrollIntoView({ block: 'start' });
         label.focus({ preventScroll: true });
     }

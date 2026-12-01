@@ -165,7 +165,7 @@ textarea{font:inherit;width:100%;box-sizing:border-box;min-height:56px;padding:1
   <section id="result" hidden>
     <div class="wrap" style="max-width:none">
       <div class="card">
-        <h3>6.5 への近さ</h3>
+        <h3>選んだ帯の平均点</h3>
         <p class="big" id="closeness"></p>
         <div class="meter" style="height:10px"><i id="closenessBar"></i></div>
         <p class="small">数字は優劣ではありません。どの帯も、次の見方へ移る途中の一つの場所です。</p>
@@ -332,7 +332,7 @@ textarea{font:inherit;width:100%;box-sizing:border-box;min-height:56px;padding:1
     <details>
       <summary>採点のしかた</summary>
       <ul class="notes">
-        <li>選んだ選択肢の帯を 〜3.5=0、4.0〜4.5=1、5.0〜5.5=2、6.0=3、6.5=4 として平均し、100 点に換算したものが「6.5 への近さ」です。飛ばした問は数えません。</li>
+        <li>選んだ選択肢の帯を 〜3.5=0、4.0〜4.5=1、5.0〜5.5=2、6.0=3、6.5=4 として平均し、100 点に換算したものが「選んだ帯の平均点」です。飛ばした問は数えません。</li>
         <li>帯ごとに何問選んだかを数え、回答が 8 問以上なら、いちばん多い帯を「いまの位置（参考）」とします。移行期などの判定はしません。</li>
       </ul>
     </details>
@@ -491,7 +491,7 @@ function exportText(f) {
   const rows = QS.map((q, i) => { const a = answers[i]; const o = a && q.options.find(x => x.band === a); return { q: `Q${i + 1}`, text: q.text, answer: o ? o.text : null, band: a ? BY[a].label : null }; });
   if (f === "csv") return ["問,問い,選んだ選択肢,帯", ...rows.map(x => `${x.q},"${x.text}","${x.answer ?? "（飛ばした）"}",${x.band ?? ""}`)].join("\n");
   if (f === "json") return JSON.stringify({ version: DATA.version, closeness: r.closeness, answered: r.answered, position: r.top.map(id => BY[id].label), counts: Object.fromEntries(BANDS.map(b => [b.label, r.counts[b.id]])), answers: rows }, null, 2);
-  return [r.closeness == null ? "6.5 への近さ：回答なし" : `6.5 への近さ：${r.closeness}（0〜100・${r.answered}問に回答）`, CARE,
+  return [r.closeness == null ? "選んだ帯の平均点：回答なし" : `選んだ帯の平均点：${r.closeness}（0〜100・${r.answered}問に回答）`, CARE,
     r.top.length ? `いまの位置（参考）：${r.top.map(id => BY[id].label).join("・")}` : "いまの位置（参考）：回答が少ないため出していません",
     `帯ごとの回答数：${BANDS.map(b => `${b.label}=${r.counts[b.id]}`).join(" ")}`, "回答：",
     ...rows.map(x => `${x.q} ${x.text} → ${x.answer ? `${x.answer}（${x.band}）` : "（飛ばした）"}`),
