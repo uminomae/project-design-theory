@@ -35,6 +35,11 @@
   --ds-focus-ring-soft: rgba(var(--ds-color-accent), 0.8);
   --ds-ui-label-color: rgba(var(--ds-color-sub-text), 0.3);
   --ds-ui-arrow-color: rgba(var(--ds-color-sub-text), 0.25);
+
+  /* 右下の「ページの先頭へ」（../src/styles/page-top.css・#222）の色 */
+  --page-top-color: rgba(var(--ds-color-sub-text), 0.7);
+  --page-top-hover: rgba(var(--ds-color-sub-text), 1);
+  --page-top-bg: rgba(10, 14, 26, 0.85);
   --ds-ui-label-hover-color: rgba(var(--ds-color-sub-text), 0.6);
   --ds-card-border: rgba(var(--ds-color-accent), 0.1);
   --ds-card-border-strong: rgba(var(--ds-color-accent), 0.28);

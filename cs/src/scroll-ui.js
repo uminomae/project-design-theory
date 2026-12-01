@@ -1,63 +1,39 @@
 // scroll-ui.js — スクロール連動のHTML UI制御
-// overlay, control-guide, scroll hints, surface button の表示/非表示を一元管理
+// overlay, control-guide, scroll hints の表示/非表示を一元管理
 //
 // Scroll fade targets (must be checked when layout/classes are changed):
 // - IDs: #overlay, #control-guide
-// - Hint visibility by class toggle: #scroll-hint.visible（上の #scroll-hint-top は 2026-11-17 に外した。↑ surface と役が重なり、五段階の欄のボタンに被っていた）
+// - Hint visibility by class toggle: #scroll-hint.visible（上の #scroll-hint-top は 2026-11-17 に外した。右下の先頭へ戻る印と役が重なり、五段階の欄のボタンに被っていた）
 //
 // Update-time manual test checklist:
 // 1) At page top, bottom hint is visible and fade targets are visible.
 // 2) After downward scroll, fade targets lose opacity and bottom hint hides.
 // 3) Top hint appears only after leaving top and fade behavior remains stable.
-// 4) Near bottom, surface button behavior remains unchanged.
 
 import { toggles, breathConfig } from './config.js';
-import { requestScroll } from './scroll-coordinator.js';
 import { pxFromViewportHeight } from './nav/responsive.js';
 
 // --- DOM要素キャッシュ ---
 let _overlay;
 let _controlGuide;
 let _scrollHintBottom;
-let _surfaceBtn;
 let _graphicSwitcher;
-
-// --- T-014: クリーンアップ ---
-let _cleanup = null;
 
 /**
  * DOM要素の取得とイベント登録
  */
 export function initScrollUI() {
-    _cleanup?.();
-
     _overlay = document.getElementById('overlay');
     _controlGuide = document.getElementById('control-guide');
     _scrollHintBottom = document.getElementById('scroll-hint');
-    _surfaceBtn = document.getElementById('surface-btn');
     _graphicSwitcher = document.getElementById('graphic-switcher');
-
-    // 浮上ボタン: クリックでページ最上部へ
-    if (_surfaceBtn) {
-        _surfaceBtn.addEventListener('click', scrollToTop);
-    }
-
-    // --- クリーンアップ関数を登録 ---
-    _cleanup = () => {
-        if (_surfaceBtn) _surfaceBtn.removeEventListener('click', scrollToTop);
-    };
 }
 
 /**
- * 全リスナーを解除。
+ * 取得した要素を手放す。
  */
 export function destroyScrollUI() {
-    _cleanup?.();
-    _cleanup = null;
-}
-
-function scrollToTop() {
-    requestScroll(0, 'scroll-ui:scroll-to-top', { behavior: 'smooth' });
+    _overlay = _controlGuide = _scrollHintBottom = _graphicSwitcher = null;
 }
 
 /**
@@ -106,12 +82,6 @@ export function updateScrollUI(scrollProg, breathVal) {
         _scrollHintBottom.classList.toggle('visible', showBottomHint);
     }
 
-    // --- 浮上ボタン: 80%以上で表示 ---
-    if (_surfaceBtn) {
-        const showSurface = scrollProg > 0.8;
-        _surfaceBtn.style.opacity = showSurface ? '1' : '0';
-        _surfaceBtn.style.pointerEvents = showSurface ? 'auto' : 'none';
-    }
 }
 
 /**

@@ -155,6 +155,7 @@ export default (() => {
 
   .pd-top-nav__summary {
     width: 100%;
+    box-sizing: border-box;
     justify-content: space-between;
   }
 

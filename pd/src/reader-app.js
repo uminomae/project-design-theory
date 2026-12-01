@@ -4,6 +4,7 @@
 // ページ固有の背景：body の data-background が `love-…` のとき、または `?bg=membrane|gemini|gemini2|gemini3|orbit|lens|binary`
 // のときは、Love駆動開発の背景（backgrounds/love-gemini.js＝Gemini 作、love-field.js＝Claude の見本）を使う。
 // 失敗したら、いつものランダムなシェーダー背景に戻す。
+import './page-top.js';
 import { loadRandomShader } from './bootstrap/shaders.js';
 import { SHADER_PATHS } from './content/site-data.mjs';
 

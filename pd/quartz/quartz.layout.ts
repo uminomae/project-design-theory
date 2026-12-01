@@ -5,7 +5,7 @@ import * as Component from "./quartz/components"
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [Component.ProjectDesignTopNav()],
-  afterBody: [],
+  afterBody: [Component.PageTop()],
   footer: Component.Footer({
     links: {
       "← Project Design": "https://uminomae.github.io/project-design-theory/",

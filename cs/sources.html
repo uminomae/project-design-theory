@@ -22,6 +22,7 @@
 
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./src/styles/tokens.css">
+<link rel="stylesheet" href="../src/styles/page-top.css">
 
 <style>
   /* creation-space design-system aligned palette (cosmic blue).
@@ -66,6 +67,8 @@
   .dom{flex:0 0 auto;font-size:11px;color:var(--gold);font-weight:700;width:38px;}
   .ti{flex:1 1 auto;} .ti .src{color:var(--faint);font-size:11.5px;}
   .lk{flex:0 0 auto;font-size:12px;}
+  /* 狭い幅で題と状態が横にはみ出さない（はみ出すと、右下の固定の部品も画面の外に出る） */
+  @media (max-width:600px){.ti{min-width:0;overflow-wrap:anywhere;}.lk{flex:0 1 auto;}}
   .muted{color:var(--faint);} .hint{color:var(--faint);font-size:12px;margin:4px 0 0;}
   #status{color:var(--muted);font-size:13px;}
 </style>
@@ -189,5 +192,6 @@ async function load(){
 }
 load();
 </script>
+<script type="module" src="../src/page-top.js"></script>
 </body>
 </html>

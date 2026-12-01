@@ -473,19 +473,6 @@ html[lang="en"] #taglines {
   outline: none;
 }
 
-#surface-btn {
-  position: fixed;
-  bottom: 24px;
-  right: 24px;
-  z-index: var(--cs-z-ui-mid-2);
-  font-size: var(--ds-surface-btn, 0.80rem);
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.6s ease, background 0.3s ease, color 0.3s ease;
-  background: transparent;
-  border-color: transparent;
-}
-
 .section-content-wrap {
   position: relative;
   z-index: var(--cs-z-ui-mid-2);

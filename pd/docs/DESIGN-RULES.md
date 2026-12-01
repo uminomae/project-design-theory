@@ -358,3 +358,27 @@ pjdhiro 指示（2026-10-24、ものの見方の広さスクリーナーの対�
 - 本文中の目次カード（glow 型の `<!--TOC-->`）は、答える章までの距離を伸ばすので、ツールページでは使わない
 
 追記（2026-11-03・love-driven-dev）: 読み物ページにも同じ Menu を置く場合、冒頭の草稿バナー（`.draft-banner`）が fixed の Menu ボタンの下に潜る。`reader-flow.css` で `.top-bar ~ #content .reader-wrap > .draft-banner:first-child` にだけ上余白を足して避ける（スクリーナーはバナーを持たないので影響なし）。
+
+## 15. 右下の「ページの先頭へ」（`.page-top`・2026-12-01・#222）
+
+HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の共通の部品にした。
+
+| 要素 | 決まり | 実装 |
+|------|--------|------|
+| 書式 | 上向きの小さな三角と「top」の字だけ。下の真ん中の scroll と同じ書式で、地や枠を持たない。押せる広さは 44px 四方 | `src/styles/page-top.css` |
+| 出す時 | 画面の高さの 15% を超えて下へ送ったとき（HOME では scroll が消えるのと同じ時）。それまでは `visibility: hidden` で、Tab も止まらない | HOME は `app/events.js`、ほかは `src/page-top.js` が `body.is-scrolled` を付ける |
+| 行き先 | ページ自身の URL。章へのリンク（`#…`）と窓のクエリは落とし、言語（`?lang=`）だけ残す | `src/page-top.js`（HOME は `href="./"`） |
+| 読み上げ | `site-data.mjs` の `pageTop.aria`（日英）。`<html lang>` が変わったら合わせる | 同上。字を別の所に書かない |
+| JavaScript の無い画面 | 出ない（働かないボタンを置かない） | 要素を JS で作る。HOME と wiki は初めから隠れている |
+| 置き場 | 右下（右 16px・下 16px）。目次のボタン（`#toc-btn`）が出ているときはその上（下 72px）。呼び出しの棚（`.peek-dock`）も目次のボタンの上に立つ幅（601px 以上）では、目次のボタンの左 | `page-top.css` |
+| 常設の目次 | 読み物の常設の目次は、この部品の上で止める（`max-height: calc(100vh - 168px)`） | `page-top.css` |
+| 狭い幅（1023px 以下） | 本文に重なるので、字の後ろに地の色を淡く敷く。HOME は敷かない | `--page-top-bg` |
+| 色 | 明るい地は `--mute`／`--ink`。地の暗いページは `--page-top-color`・`--page-top-hover`・`--page-top-bg` だけを替え、形は替えない | cs・as・ks の `tokens.css`、Love駆動開発は `DESIGN-RULES-LDD.md` の 3 |
+
+どこから入るか（出来上がりに手で足さない）：
+
+- 読み物と訳：`src/reader-app.js` が `page-top.js` を読む。新しいページは何もしなくてよい。
+- cs・as・ks：トップと ks の読み物はページの html に、cs の読み物は雛形（`cs/scripts/*-template.html`）に、`page-top.css` の `<link>` と `page-top.js` の `<script type="module">` を置く。前に cs・ks のトップにあった「↑ surface」は、役と置き場が同じなので外した。
+- wiki：Quartz の部品 `quartz/quartz/components/PageTop.tsx`。書式と出す位置は上と同じで、片方を直したらもう片方もそろえる。
+
+右下に別の固定の部品を足すときは、この部品と重ならないかを 375px・1280px・目次が常設になる幅で見る。横にはみ出すページでは、スマートフォンで固定の部品が画面の外に出る（2026-12-01・wiki の Menu と cs の台帳）。

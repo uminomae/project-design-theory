@@ -1,0 +1,82 @@
+/* page-top.css — 右下の「ページの先頭へ」。サイト全体で共用する（#222・2026-12-01）。決まりは docs/DESIGN-RULES.md §15。
+   HOME と読み物・訳は style.css から、cs・as・ks は各ページの <link> から読む（どれも src/page-top.js が要素を作る。HOME だけは index.html に書いてある）。
+   wiki は Quartz の部品 PageTop.tsx に同じ書式を置く。
+   下の真ん中の scroll と同じ書式で目立たなくし、下へ scroll して scroll が消えるのと同じときに出す（body.is-scrolled）。
+   地の暗いページは --page-top-color・--page-top-hover・--page-top-bg で色だけを替える */
+.page-top {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 58;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
+    color: var(--page-top-color, var(--mute, var(--reading-sub, currentColor)));
+    text-decoration: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+body.is-scrolled .page-top {
+    opacity: 1;
+    visibility: visible;
+}
+
+.page-top__label {
+    font-family: var(--serif-en, "EB Garamond", Georgia, serif);
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.page-top__arrow {
+    font-size: 0.85rem;
+    line-height: 1;
+}
+
+.page-top:hover,
+.page-top:focus-visible {
+    color: var(--page-top-hover, var(--ink, var(--reading-text, currentColor)));
+    text-decoration: none;
+}
+
+/* Love駆動開発（暗い地）は、リンクの青（html.ldd-dark a・a:visited）でなく控えめな色のままにする */
+html.ldd-dark body a.page-top { color: var(--mute); }
+html.ldd-dark body a.page-top:hover,
+html.ldd-dark body a.page-top:focus-visible { color: var(--ink); }
+
+/* 狭い幅では本文の上に重なるので、字の後ろに地の色を淡く敷いて読めるようにする（HOME は敷かない） */
+@media (max-width: 1023px) {
+    body:not(.home-toc) .page-top {
+        background: radial-gradient(closest-side, var(--page-top-bg, rgba(255, 255, 255, 0.88)) 55%, transparent);
+    }
+}
+html.ldd-dark .page-top { --page-top-bg: rgba(8, 12, 28, 0.85); }
+
+/* 右下に目次のボタンが出ているときは、その上に置く（目次を持たない読み物では右下のまま） */
+body.home-toc:not(.toc-fits) .page-top,
+body.reader-flow:has(#toc-btn):not(.toc-fits) .page-top {
+    bottom: 72px;
+}
+
+/* 呼び出しの棚（.peek-dock）も目次のボタンの上に立つ幅では、目次のボタンの左に置く */
+@media (min-width: 601px) {
+    body.reader-flow:has(#toc-btn):has(.peek-dock):not(.toc-fits) .page-top {
+        right: 124px;
+        bottom: 16px;
+    }
+}
+
+/* 読み物の常設の目次（長いと右下まで伸びる）は、この部品の上で止める。HOME は toc.css のまま */
+body.reader-flow.toc-fits #toc {
+    max-height: calc(100vh - 168px);
+}
+
+@media print {
+    .page-top { display: none; }
+}

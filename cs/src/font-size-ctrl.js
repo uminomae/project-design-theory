@@ -25,7 +25,6 @@ const CLASS_VARS = {
     '--ds-overlay-tagline': 0.92,
     '--ds-overlay-tagline-en': 0.88,
     '--ds-control-guide': 0.82,
-    '--ds-surface-btn': 0.88,
 
     // -- Footer --
     '--ds-footer-line': 0.82,
