@@ -3,7 +3,7 @@
    <div class="ssc" data-self-stage-circle></div> の中に図を描く。
    元は pjdhiro と組んだ作業用の図（図 1−17・2026-12-02）。公開にあたって、軸の語（自分／自分以外・内側／外側）を足し、
    端の「内部世界」「外部世界」を外した（pjdhiro 2026-12-02）。
-   四つの輪の語の縮めと訳・段階の名の訳・φ・ψ・Being の値・6 の帯を 6.5〜7 の枠まで広げた読み・名の角度は Claude の仮。
+   四つの輪の語の縮めと訳・段階の名の訳・φ・ψ・Being の値・名の角度は Claude の仮。6 の帯を 6.5〜7 の枠まで広げる範囲は pjdhiro の解釈（6.5・7 は pjdhiro の仮説）。
    語の出どころは Cook-Greuter 2013（頁は独立ページの出典の段）。 */
 (function () {
   'use strict';
@@ -73,7 +73,7 @@
       var b = document.createElement('button');
       b.type = 'button';
       b.textContent = g.stage + '　' + g.name + (g.other ? '／' + g.other : '');
-      /* 年齢の目安は、原典が書いている早い段階（1〜2/3）にだけ添える（pjdhiro 2026-12-03） */
+      /* 1〜4 は原典の年齢の目安、4/5〜6 は p.19 の標本での割合を添える（pjdhiro 2026-12-03） */
       if (g.age) {
         var a = document.createElement('span');
         a.className = 'ssc__age';
