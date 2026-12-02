@@ -21,7 +21,7 @@
 | 語 | このページの一旦の定義 |
 |---|---|
 | [プロジェクトデザイン](#ps-intro) | プロジェクトデザインとは、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。ここでいうデザインは、見た目の形でなく、構想し、先々まで配慮する働きです。 |
-| [プロジェクト](#ps-project) | プロジェクトとは、独自の成果とその先の価値に向けて、始まりと終わりを区切って行う取り組みです。そのために集まる人の一時的な組み方と、先に立てる計画の両方を含みます。 |
+| [プロジェクト](#ps-project) | プロジェクトとは、独自の成果とその先の価値に向けて、始まりと終わりを区切って行う取り組みです。そのために人が一時的に集まる組み方として見ることも、先に立てる計画として見ることもあります。 |
 | [プロジェクトマネジメント](#ps-pm) | プロジェクトマネジメントとは、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みです。 |
 | [計画](#ps-plan) | 計画とは、行う前に、目指すものと、そこへ向かう手段や順序を考えておくこと、またその考えの中身です。段階に分けて形式化した手続きは、計画の一つの形と見ます。 |
 | [デザイン](#ps-design) | デザインとは、まだ無いものを発想し、その姿と道筋を構想し、先々に起きうることまで多くの面から配慮して決めていく働き、またその案です。 |
@@ -70,7 +70,7 @@
 
 <!--OPEN-->
 
-<p class="reader-lead"><a id="ps-project"></a><span class="reader-lead__label">一旦の定義</span>プロジェクトとは、独自の成果とその先の価値に向けて、始まりと終わりを区切って行う取り組みです。そのために集まる人の一時的な組み方と、先に立てる計画の両方を含みます。</p>
+<p class="reader-lead"><a id="ps-project"></a><span class="reader-lead__label">一旦の定義</span>プロジェクトとは、独自の成果とその先の価値に向けて、始まりと終わりを区切って行う取り組みです。そのために人が一時的に集まる組み方として見ることも、先に立てる計画として見ることもあります。</p>
 
 プロジェクトは、独自の成果を生み出すために行う、期限のある取り組みと定義されています。
 
@@ -112,11 +112,11 @@ AXELOS は、プロジェクトマネジメントの手法 PRINCE2 の資格を�
 
 PMI の例のように、事業の中の仕事に限らず、幅の広い取り組みがプロジェクトと呼ばれています。このサイトは、さらに研究や人生のような営みにも、似た形を手がかりに広げて考えています（[HOME のプロジェクトデザインとは](../index.html#overview)）。
 
-プロジェクトを、会社のような長く続く組織とは別の「一時的な組織」として見る研究が、経営学の中にあります。たとえば経営学者のバッカーは、2010 年の総説で、研究開発のプロジェクト・演劇や映画の制作・緊急対応のチームなどを、限られた期間に複雑な課題へ一緒に取り組む人の集まりとしてまとめました。時間・チーム・課題に加えて、その集まりを取り巻く、長く続く組織や社会とのつながりも見ています。一旦の定義に「人の一時的な組み方」を入れたのは、この面に当たります。
+プロジェクトを、会社のような長く続く組織とは別の「一時的な組織」として見る研究が、経営学の中にあります。たとえば経営学者のバッカーは、2010 年の総説で、研究開発のプロジェクト・演劇や映画の制作・緊急対応のチームなどを、前もって区切られた期間に、複雑な課題へ一緒に取り組む人の集まりとしてまとめました。時間・チーム・課題に加えて、その集まりを取り巻く、長く続く組織や社会とのつながりも見ています。一旦の定義に「人が一時的に集まる組み方」を入れたのは、この面に当たります。
 
 <details><summary>出典と詳しく — 一時的な組織として見る</summary>
 
-バッカーは、グッドマンとグッドマン（1976）などを参照して、一時的な組織の形を、"a set of organizational actors working together on a complex task over a limited period of time" と定義しています。1964 年から 2008 年までの 95 の研究を、時間・チーム・課題・文脈の四つに分けて読んだ総説です。同じ総説は、期間が限られていることは、短いことと同じではない、とも書いています。5 年や 12 年続くものを一時的と呼ぶかには議論があり、呼ぶ見方のほうが優勢だ、としています。
+バッカーは、グッドマンとグッドマン（1976）などを参照して、一時的な組織の形を、"a set of organizational actors working together on a complex task over a limited period of time" と定義しています。1964 年から 2008 年までの 95 の研究を、時間・チーム・課題・文脈の四つに分けて読んだ総説です。同じ総説は、期間が限られていることは、短いことと同じではない、とも書いています。5 年や、長いものでは 12 年続くものを一時的と呼ぶかには議論があり、呼ぶ見方のほうが優勢だ、としています。
 
 出典：[Bakker (2010)](https://doi.org/10.1111/j.1468-2370.2010.00281.x) "Taking Stock of Temporary Organizational Forms: A Systematic Review and Research Agenda", *International Journal of Management Reviews* 12(4):466–486（[クイーンズランド工科大学の機関リポジトリにある著者稿](https://eprints.qut.edu.au/47593/1/47593.pdf)で本文を確認。頁は誌面と違うので節で示す。定義は "Defining temporary organizational forms"、四つの分け方は "Research approach"、期間の話は "Theme 1: Time" の節）。日本語の筋は、原文から Claude が訳したものです。
 
@@ -225,13 +225,13 @@ PMI のプロジェクトマネジメントの知識体系の手引き（PMBOK �
 
 <p class="ps-def-head"><strong>ミンツバーグ（1994）</strong>：計画とは、統合された決定の体系の形で、言葉にされた結果を生み出すための、形式化された手続き。つまり、過程をはっきりした段階に分けること。</p>
 
-ミンツバーグは、経営の戦略と組織を研究してきた経営学者です。戦略計画の落とし穴を論じた論文で、この定義を、議論のために要る狭い定義だと断って置いています。原文は "I define planning as formalized procedure to produce articulated result, in the form of an integrated system of decisions. In other words, planning is about formalization, which means the decomposition of a process into clearly articulated steps." です。続けて、計画の語はもっと広く使われることもあるが、広くとりすぎるとマネジメントと同じになり、別の語が要らなくなる、と書いています。
+ミンツバーグは、経営の戦略と組織を研究してきた経営学者です。戦略計画の落とし穴を論じた論文で、この定義を、議論のために要る狭い定義だと断って置いています。原文は "I define planning as formalized procedure to produce articulated result, in the form of an integrated system of decisions. In other words, planning is about formalization, which means the decomposition of a process into clearly articulated steps." です。続けて、計画の語はもっと広く使われることもあるが、広くとりすぎてマネジメントと同じになるなら、なぜ別の語が要るのか、と問うています。
 
 出典：Mintzberg (1994) "Rethinking Strategic Planning Part I: Pitfalls and Fallacies", *Long Range Planning* 27(3):12–21（[DOI 10.1016/0024-6301(94)90185-6](https://doi.org/10.1016/0024-6301(94)90185-6)。[著者のサイトに置かれた誌面の写し](https://mintzberg.org/sites/default/files/article/download/rethinking_strategic_planning_1.pdf#page=2)で本文を確認。定義は p.13）。
 
-<p class="ps-def-head"><strong>リッテルとウェバー（1973）</strong>：計画の問題は、本質的に「厄介な（wicked）」問題である。</p>
+<p class="ps-def-head"><strong>リッテルとウェバー（1973）</strong>：社会の計画（政策）の問題は、本質的に「厄介な（wicked）」問題である。</p>
 
-リッテルとウェバーは、都市計画の研究者です。科学の問題は定義でき、解が見つかりうるのに対して、社会の計画の問題は、はっきりと定義できない、という対比で書いています。原文は "Planning problems are inherently wicked." です。この考え方は、次の章のデザインの研究に受け継がれました。
+リッテルとウェバーは、都市計画の研究者です。自然科学の問題は定義でき、解が見つかりうるのに対して、社会の計画の問題は、はっきりと定義できない、という対比で書いています。原文は "Planning problems are inherently wicked." です。この考え方は、次の章のデザインの研究に受け継がれました。
 
 出典：Rittel & Webber (1973) "Dilemmas in a General Theory of Planning", *Policy Sciences* 4(2):155–169（[DOI 10.1007/BF01405730](https://doi.org/10.1007/BF01405730)。誌面の前の版である、カリフォルニア大学バークレー校 IURD Working Paper 194〔1972〕の [Wayback の記録](https://web.archive.org/web/20260815003023/https://escholarship.org/content/qt01v4t1c9/qt01v4t1c9.pdf)で本文を確認。p.10）。
 
@@ -245,17 +245,17 @@ PMI のプロジェクトマネジメントの知識体系の手引き（PMBOK �
 
 このページは、二つに分けて並べます。一つは、起きていることの記述として読める所です。
 
-- **指図と行為**：人類学から人と機械のやりとりを研究したサッチマンは、あらかじめ書かれた指図は、その場の事情で変わる行為を前提にしていて、その行為を言い切ることはできない、と 2007 年に自分の 1987 年の本の論点をまとめました。調べたのは、複写機を使おうとする人のやりとりです。
-- **意図と実現**：ミンツバーグとウォーターズは、戦略を計画と見る定義と、行いの型と見る定義を合わせて、意図して実現した戦略、意図したが実現しなかった戦略、とくに意図されないまま形になった戦略（創発的戦略）を分け、組織の戦略を長い期間にわたって追いました（1983 年）。ミンツバーグは、戦略は創発の性質をいくらか帯びずにはいない、と書いています。主に意図して作られた戦略でも、形式立てて計画されたというより、形式ばらない先の見通しから来たように見えることが多い、と続きます（1994 年）。
+- **指図と行為**：人類学から人と機械のやりとりを研究したサッチマンは、行為を前もって指図する表現は、その場の事情で変わる行為を前提にしていて、その行為を完全には書き尽くせない、と 2007 年に自分の 1987 年の本の論点をまとめました。調べたのは、複写機を使おうとする人のやりとりです。
+- **意図と実現**：ミンツバーグとウォーターズは、戦略を計画と見る定義と、行いの型と見る定義を合わせて、意図して実現した戦略、意図したが実現しなかった戦略、とくに、前もってはっきりとは意図されていなかったのに、行いの型として形になった戦略（創発的戦略）を分け、組織の戦略を長い期間にわたって追いました（1983 年）。ミンツバーグは、戦略は創発の性質をいくらか帯びずにはいない、と書いています。主に意図して作られた戦略でも、形式立てて計画されたというより、形式ばらない先の見通しから来たように見えることが多い、と続きます（1994 年）。
 - **現場と力関係**：シクミルたちは、プロジェクトを、予測できないこと・統制・多様な人の協力の間に緊張のある、込み入った社会的な場と見ました。そこで人が実際に経験していることや、力関係がどう働いているかを調べる研究を、ほかの研究を補うものとして提案しています（2006 年）。
 
 もう一つは、進めている人の次の一手として読める所です。
 
 - **動かして、見直す**：ショーンは、設計する人が、見て、手を動かし、もう一度見る、という繰り返しの中で、意図しなかった結果に気づき、意図そのものを育てていく様子を描きました（1992 年）。次の一手としては、結果を、目標に届いたかだけでなく、思わず起きたことも含めて見ること、と読めます。
 - **試して、形にする**：ミンツバーグは、人は行うために考えるだけでなく、考えるためにも行う、と書きました。試したことのうち働いたものが、だんだんと形になり、戦略になります。
-- **要求を受け入れ、やり方を見直す**：アジャイルソフトウェア開発宣言（2001 年）は、計画に従うことに価値を認めながら、変化への対応により価値を置きました。原則には、開発の後の段階でも要求の変更を受け入れることと、チームが定期的に振り返り、自分たちのやり方を調整することが入っています。
-- **遅れの取り戻し方を疑う**：シクミルたちの論文は、構造が込み入り、不確かで、期限の厳しいプロジェクトでは、遅れを取り戻そうとするふつうの手が、かえって遅れを大きくしうる、というウィリアムズの分析を紹介しています。従来の方法を捨てるのではなく、プロジェクトの性質によって、どの方法をどの割合で使うかを選ぶ、という提案です。ただし、いったん混乱と遅れの動きに入ったプロジェクトには、従来の道具はおそらく合わない、とも書いています。
-- **誰のためかを問う**：同じ論文は、このプロジェクトの背後にあるような意図で、どこへ向かうのか、誰が得て誰が失うのか、それは望ましいのか、何をするべきか、という問いを挙げています。
+- **要求の変更を受け入れ、やり方を見直す**：アジャイルソフトウェア開発宣言（2001 年）は、計画に従うことに価値を認めながら、変化への対応により価値を置きました。原則には、開発の後の段階でも要求の変更を受け入れることと、チームが定期的に、どうすればもっとうまく働けるかを振り返り、自分たちのやり方を調整することが入っています。
+- **遅れの取り戻し方を疑う**：シクミルたちの論文は、構造が込み入り、不確かで、期限の厳しいプロジェクトでは、遅れを取り戻そうとするふつうの手が、かえって遅れを大きくしうる、という、ウィリアムズたちの事後分析を紹介しています。従来の方法を捨てるのではなく、プロジェクトを性質で分け、従来の方法と新しい方法の釣り合いを決められるようにする、という提案です。ただし、いったん混乱と遅れの動きに入ったプロジェクトには、従来の道具はおそらく合わない、とも書いています。
+- **誰のためかを問う**：同じ論文は、このプロジェクトの背後にあるような意図で、どこへ向かうのか、誰が得て誰が失うのか、それはどんな力の働きによるのか、それは望ましいのか、何をするべきか、という問いを挙げています。
 
 ここから、このページは次の仮説を置きます。計画は、先々に起きるかもしれないことを見えるようにし、人の間で考えを合わせ、外れたことに気づく物差しになるときに、助けになります。計画に合わせることが目的になり、外れたことが見えなくなるときや、書き換えてよい人がいないときに、縛りになります。同じ計画が、場面によってどちらにもなるのかもしれません。だとすれば、計画を立てるかどうかだけでなく、いつ、何を見て、誰が書き換えるかも、先に構想しておけます。
 
@@ -263,13 +263,13 @@ pjdhiro の見方とは、進めながら見て、判断し、適応する所が
 
 <details><summary>出典と詳しく — 計画と管理の見方の見直し（原文）</summary>
 
-<p class="ps-def-head"><strong>サッチマン（2007 年の増補版の序論）</strong>：指図は、その場しだいの行為を前提にしている。</p>
+<p class="ps-def-head"><strong>サッチマン（2007 年の増補版の序論と第 1 章）</strong>：行為を指図する表現は、その場しだいの行為を前提にしている。</p>
 
 対象は、人工知能と、人と機械のやりとりの設計です。1987 年の初版は、計画をもとに人の行為を捉える、当時の人工知能の計画の考え方を、複写機を使う人の録画から問い直しました。原文は "the ways in which prescriptive representations presuppose contingent forms of action that they cannot fully specify"（p.3）です。計画をもとにした設計の説明は p.10、初版の章の組み立ては pp.3–4 にあります。ふだんの仕事の中で機械を使う様子でなく、指図に従って使ってみる場面を細かく見たものだ、と著者は書いています（p.4）。
 
 出典：Suchman (2007) *Human–Machine Reconfigurations: Plans and Situated Actions, 2nd Edition*, Cambridge University Press（[出版社の公開の抜粋](https://assets.cambridge.org/97805218/58915/excerpt/9780521858915_excerpt.pdf)で pp.1–10 の本文を確認）。
 
-<p class="ps-def-head"><strong>ミンツバーグとウォーターズ（1983）・ミンツバーグ（1994）</strong>：意図されないまま形になる戦略がある。</p>
+<p class="ps-def-head"><strong>ミンツバーグとウォーターズ（1983）・ミンツバーグ（1994）</strong>：前もってはっきりとは意図されていなかったのに、形になる戦略がある。</p>
 
 対象は、会社・新聞社・大学・政府などの組織の戦略です。創発的戦略の原文は "patterns realized although never specifically intended"（1983 年、p.60）です。1994 年の論文は、戦略計画の落とし穴を論じたもので、原文は "Strategies inevitably exhibit some emergent qualities, and even when largely deliberate, they often appear less formally planned than informally visionary." と "We think in order to act, to be sure, but we also act in order to think. We try things, and when something works, our experiments gradually converge into viable patterns that become strategies." です。
 
@@ -279,13 +279,13 @@ pjdhiro の見方とは、進めながら見て、判断し、適応する所が
 
 対象は、建築の設計です。設計の授業で、学生が小さすぎると見た六つの教室を L 字の形に並べ直し、思っていなかった良さに気づく場面を分析しています。原文は "A designer sees, moves, and sees again."（p.133）、"An evolving intention is one of the outputs of her designing."（p.135）です。考えに入れる面を一度に全部並べず、動かすたびに気づいた面を一つずつ入れていくことが、複雑さを扱えるようにする、とも書いています（p.136）。
 
-出典：[Schön (1992)](https://doi.org/10.1007/BF01580516) "Designing as Reflective Conversation with the Materials of a Design Situation", *Research in Engineering Design* 3:131–147（[オスロ大学の授業の頁に置かれた誌面の写し](https://www.uio.no/studier/emner/matnat/ifi/IN1060/v25/pensum/schon_design-conversation.pdf)で本文を確認）。
+出典：[Schön (1992)](https://doi.org/10.1007/BF01580516) "Designing as Reflective Conversation with the Materials of a Design Situation", *Research in Engineering Design* 3(3):131–147（[オスロ大学の授業の頁に置かれた誌面の写し](https://www.uio.no/studier/emner/matnat/ifi/IN1060/v25/pensum/schon_design-conversation.pdf)で本文を確認）。
 
 <p class="ps-def-head"><strong>シクミルほか（2006）・シクミルとホジソン（2006）</strong>：プロジェクトで実際に何が起きているかを見る。</p>
 
 対象は、プロジェクトの研究と実務です。英国の研究のネットワーク Rethinking Project Management の議論をもとにした論文で、ほかの研究の流れと競うものでなく補うものだ、と断っています（"complementary to (and not competing with)"、pp.675–676）。プロジェクトの見方の原文は "complex social settings characterized by tensions between unpredictability, control and collaborative interaction among diverse participants"（p.676）、誰が得て誰が失うかの問いは "Who gains and who loses while going there, and by which mechanisms of power?"（p.681 の表 2）です。遅れを取り戻す手の分析は pp.682–684 にあり、従来の方法を無視して移ればよいのではない、という断りと、釣り合い（"an appropriate balance"）の話が続きます（pp.683–684）。混乱と遅れの動きに入ったあとの、従来の道具についての原文は "probably inappropriate for managing the project" です（p.684）。感情や動機を挙げた所は p.676 にあります（"the experience of emotions and feelings that drive action in complex environments"）。
 
-同じ年のシクミルとホジソンの論文は、今のやり方が保たれることで誰の利害が満たされているのか、と問いました（"Whose interests are being served by the reproduction of the status quo in the field?"、p.112）。あとの節で、プロジェクトマネジメントの側が自分の限界に気づいていないと言うのではない、と断り、ただし、これまでの応じ方は技術的な解決をさらに強めることだった、と書いています（p.115）。
+同じ年のシクミルとホジソンの論文は、今のやり方が保たれることで誰の利害が満たされているのか、と問いました（"Whose interests are being served by the reproduction of the status quo in the field?"、p.112）。あとの節で、プロジェクトマネジメントの側が自分の限界に気づいていないと言うのではない、と断り、ただし、これまでの応じ方は技術に頼る解決や量的な方法を、いっそう強めることだった、と書いています（p.115）。
 
 出典：[Cicmil, Williams, Thomas & Hodgson (2006)](https://doi.org/10.1016/j.ijproman.2006.08.006) "Rethinking Project Management: Researching the actuality of projects", *International Journal of Project Management* 24(8):675–686（[マンチェスター大学の機関リポジトリにある誌面](https://pure.manchester.ac.uk/ws/files/28767190/POST-PEER-REVIEW-PUBLISHERS-DOCUMENT.PDF)で本文を確認）／[Cicmil & Hodgson (2006)](https://doi.org/10.1177/875697280603700311) "New Possibilities for Project Management Theory: A Critical Engagement", *Project Management Journal* 37(3):111–122（[同じリポジトリにある誌面](https://pure.manchester.ac.uk/ws/files/28830984/POST-PEER-REVIEW-PUBLISHERS-DOCUMENT.PDF)で本文を確認）。
 
