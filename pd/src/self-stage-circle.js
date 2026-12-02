@@ -36,17 +36,18 @@
       (m ? ' class="ssc-m"' : '') + (extra || '') + '>' + t + '</text>';
   }
   /* 矢じりは id で引く marker を使わず、path で描く（小窓の写しで id が外れても消えないように） */
-  function head(tip, from, c) {
+  function head(tip, from, c, sw) {
+    sw = sw || 2;
     var dx = tip[0] - from[0], dy = tip[1] - from[1], L = Math.sqrt(dx * dx + dy * dy) || 1;
     dx /= L; dy /= L;
-    var s = 11, w = 6;
+    var s = 11 + sw * 1.5, w = 6 + sw;
     var b1 = [tip[0] - dx * s - dy * w, tip[1] - dy * s + dx * w], b2 = [tip[0] - dx * s + dy * w, tip[1] - dy * s - dx * w];
     return '<path d="M' + f1(b1[0]) + ' ' + f1(b1[1]) + 'L' + f1(tip[0]) + ' ' + f1(tip[1]) + 'L' + f1(b2[0]) + ' ' + f1(b2[1]) +
-      '" fill="none" stroke="' + c + '" stroke-width="2"/>';
+      '" fill="none" stroke="' + c + '" stroke-width="' + sw + '" stroke-linejoin="round"/>';
   }
   function curve(A, C, B, c, w) {
     return '<path d="M' + f1(A[0]) + ' ' + f1(A[1]) + 'Q' + f1(C[0]) + ' ' + f1(C[1]) + ' ' + f1(B[0]) + ' ' + f1(B[1]) +
-      '" fill="none" stroke="' + c + '" stroke-width="' + w + '"/>' + head(B, C, c);
+      '" fill="none" stroke="' + c + '" stroke-width="' + w + '"/>' + head(B, C, c, w > 5 ? w * .7 : 2);
   }
   function ev(a, b, t, c, kind) {
     var p = P(a, R - 26), q = P(b, R - 26), m = P((a + b) / 2, R - 92);
@@ -61,6 +62,7 @@
   function build(root) {
     var cur = DEFAULT;
     root.innerHTML =
+      '<div class="ssc__bar"><button type="button" class="ssc__zoom" aria-expanded="false">拡大して見る</button></div>' +
       '<div class="ssc__body">' +
       '<svg class="ssc__svg" viewBox="-560 -540 1010 1050" role="img" aria-label="自己と発達段階の円の図"></svg>' +
       '<div class="ssc__stages" role="group" aria-label="段階を選ぶ">' +
@@ -122,7 +124,8 @@
       var sp = y - f;
       o += ev(f + sp * .15, f - 35, '能動＝Doing', '#1a8f3c', 'a') + ev(f - 80, f + sp * .45, '受動', '#1f5fd0', 'p');
       var Bf = P(f + (y - f) * .8, R - 30), A = P(180, R - 6), C = P((f + y) / 2 + 40, R - 150);
-      o += curve(A, C, Bf, '#e00020', 3.6);
+      /* Falling はどの線よりも太く（pjdhiro 2026-12-02：3 倍） */
+      o += curve(A, C, Bf, '#e00020', 10.8);
       o += tx([.25 * A[0] + .5 * C[0] + .25 * Bf[0] - 10, .25 * A[1] + .5 * C[1] + .25 * Bf[1]], 'Falling', 'end', '#e00020');
       /* 四つの輪：−i から i までを十二の枠に割り、1〜6 を 0°〜150° に置く。6 の語は 6.5 の枠の真ん中（Claude の置き方） */
       RINGS.forEach(function (gr, ri) {
@@ -145,6 +148,39 @@
       });
     }
 
+    /* 拡大：図をほぼ画面いっぱいの窓（modal）に出す。もう一度押す・Esc・外側のクリックで戻る */
+    var zoom = root.querySelector('.ssc__zoom'), back = null, place = null;
+    function close() {
+      if (!root.classList.contains('is-modal')) return;
+      root.classList.remove('is-modal');
+      root.removeAttribute('role'); root.removeAttribute('aria-modal');
+      if (back) { back.remove(); back = null; }
+      if (place) { place.parentNode.insertBefore(root, place); place.remove(); place = null; }
+      document.documentElement.style.overflow = '';
+      zoom.textContent = '拡大して見る'; zoom.setAttribute('aria-expanded', 'false');
+      document.removeEventListener('keydown', onKey);
+      zoom.focus();
+    }
+    function onKey(e) { if (e.key === 'Escape') close(); }
+    zoom.addEventListener('click', function () {
+      if (root.classList.contains('is-modal')) { close(); return; }
+      back = document.createElement('div');
+      back.className = 'ssc-backdrop';
+      back.addEventListener('click', close);
+      document.body.appendChild(back);
+      /* 読み物の欄の中では fixed が欄に閉じるので、開くあいだは body の直下へ移す */
+      place = document.createComment('ssc');
+      root.parentNode.insertBefore(place, root);
+      document.body.appendChild(root);
+      root.classList.add('is-modal');
+      root.setAttribute('role', 'dialog'); root.setAttribute('aria-modal', 'true');
+      root.setAttribute('aria-label', '自己と発達段階の円（拡大）');
+      document.documentElement.style.overflow = 'hidden';
+      zoom.textContent = '閉じる'; zoom.setAttribute('aria-expanded', 'true');
+      document.addEventListener('keydown', onKey);
+      root.scrollTop = 0;
+      zoom.focus();
+    });
     draw();
   }
 
