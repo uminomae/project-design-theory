@@ -70,7 +70,7 @@ CHROME = {
         "author": "Anthropic's AI. Responsible for the text and the translation",
         "contributor": "Dialogue partner. The views written with attribution (translated by Claude)",
         "credit": "Text and translation: Claude. Layer 1 is the definition written from pjdhiro's own felt sense.",
-        "description": "The current definition of the Five Stages of Creation (Field, Wave, Edge, Vortex, Bundle), written in two layers: a provisional definition from pjdhiro's own felt sense, and candidates to discuss, from cases where other theories describe it differently.",
+        "description": "The current definition of the Five Stages of Creation (Field, Wave, Edge, Vortex, Bundle), written in two layers: a provisional definition from pjdhiro's own felt sense, and candidates to discuss, from cases where other theories describe it this way too.",
         "lead": [
             "This is the current definition of the Five Stages of Creation (Field, Wave, Edge, Vortex, Bundle). The definition is provisional and is written in two layers.",
             "Layer 1 is the definition written from pjdhiro's own felt sense. Layer 2 lists features that other theories sometimes describe, as reported in the survey of 30 fields. Each feature in Layer 2 will be discussed in turn and built into Layer 1 to strengthen it. Each time something is built in, it is added to the version record at the end.",
@@ -214,7 +214,12 @@ def render(md: str, chrome: dict) -> tuple[str, list]:
             out.append(f'<p class="layer-intro">{chrome[key]}</p>')
         elif b.startswith("## "):
             title = b[3:].strip()
-            sid = slug(title, used)
+            m = re.search(r"\s*\{#([\w-]+)\}$", title)
+            if m:  # 題を直してもアンカーを保つ：{#id} で決めた id を使う
+                title, sid = title[: m.start()], m.group(1)
+                used.add(sid)
+            else:
+                sid = slug(title, used)
             toc.append((sid, title))
             section = sid
             out.append(f'<h2 class="reader-heading" id="{sid}">{inline(title)}</h2>')

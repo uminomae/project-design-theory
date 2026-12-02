@@ -70,7 +70,7 @@ A bundle has two sides, and both hold. One is the side that remains as a product
 - It is easy to read the five stages as applying only to creation that people intend. Similar forms are also being looked for in what happens without intention, and in the changes of things and living beings (the survey of 30 fields).
 - It is easy to read the five stages as derived from a theory, or as a model better than other theories. The five stages are written from a felt sense; other theories are set beside them by analogy, as pointing at one face of the same phenomenon, without ranking them.
 
-## Layer 2: Cases where other theories describe it differently (candidates to discuss)
+## Layer 2: Cases where other theories describe it this way too (candidates to discuss) {#layer-2-cases-where-other-theories-describe-it-differently-candidates-to-discuss}
 
 Features reported in the survey of 30 fields, to be discussed alongside Layer 1. They are not closed by adopting or discarding them; they are discussed and built into the definition to strengthen it.
 

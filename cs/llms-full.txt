@@ -15,6 +15,8 @@
 
 - 30 分野の記録（一次情報で確かめ直したもの。日本語）の一覧: [llms.txt の Report Pages](https://uminomae.github.io/project-design-theory/cs/llms.txt)
 - 読者別の解説・横断分析・領域横断テーマとその検証・調査概要は、照合し直す前の版だったので、2026-11-10 に公開の一覧から外しました。
+- 創造の5段階 — 現在の定義: [日本語](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html)・[English](https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html)
+- [調査の経緯：創造の五段階は、どこから来て、どう調べられてきたか](https://uminomae.github.io/project-design-theory/cs/reader/research-history.html)
 - テーマ解説（READER）: [波間の渦 — 宇宙は「モノ」でできているか、「流れ」でできているか（調査中の草稿）](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html)
 
 ## Five-Stage Model (5段階モデル)
@@ -33,7 +35,7 @@
 
 | ファイル | 内容 |
 |---|---|
-| [five-stages-guide.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/five-stages-guide.md) | 5段階モデル解説。各段階の読み方・遷移条件 |
+| [five-stages-guide.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/five-stages-guide.md) | 5段階モデルの解説。§2 は正本の第 1 層の写し、§3〜§5 は今までの版の解説（見直す予定）。今の定義は下の five-stages.md (schema) |
 | [glossary.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/glossary.md) | 用語集。5段階モデルと関連概念の定義 |
 | [five-stages.md (schema)](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/schema/five-stages.md) | 5段階の定義テーブル・各段階の詳細・対応概念 |
 | [academic-domains.md (schema)](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/schema/academic-domains.md) | D01-D30 全学問領域マスターリスト |
@@ -77,14 +79,14 @@
 
 ## Deep Research Sources
 
-GPT Deep Research による30領域の一次ソース集:
+2026-02 に 30 領域で行った ChatGPT Deep Research の出力原文（原典で照らし直す前の下調べで、各論の原典そのものではない）:
 [Deep Research Index](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/evidence/202602-deep-research-30domains-gpt/README.md)
 
 ## How to Use (活用例)
 
 ### 1. 5段階モデルで自分の領域を分析する
 
-1. [five-stages-guide.md](https://raw.githubusercontent.com/uminomae/project-design-theory/main/cs/knowledge/five-stages-guide.md) でモデルの全体像を把握する
+1. 公開ページ「[創造の5段階 — 現在の定義](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html)」か、正本 `knowledge/schema/five-stages.md` で、今の定義を読む
 2. 自分の専門に近い領域のレポート（上記30領域）を読み、構造類似の探し方を確認する
 3. 自分の領域で「場→波→縁→渦→束」に対応するプロセスを探す
 
@@ -92,7 +94,7 @@ GPT Deep Research による30領域の一次ソース集:
 
 LLM のプロジェクト知識として使う場合:
 1. まず `llms.txt` を読ませて全体像と公開ページの一覧を把握させる
-2. `knowledge/glossary.md` と `knowledge/five-stages-guide.md` を読ませて用語とモデルを把握させる
+2. `knowledge/schema/five-stages.md`（今の定義の正本）と `knowledge/glossary.md` を読ませて、定義と用語を把握させる（`knowledge/five-stages-guide.md` の §3〜§5 は今までの版の解説）
 3. 必要な領域のレポートを選択的に読ませる
 
 ### 3. 調査方法論を参考にする

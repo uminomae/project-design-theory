@@ -6,7 +6,7 @@
 
 This is the research site of pjdhiro exploring **what creation is** — a provisional definition that writes the structure and process something follows when it comes into being, in five stages: Field (場), Wave (波), Edge (縁), Vortex (渦) and Bundle (束). It is a hypothesis from pjdhiro's own felt sense and was there before the survey of 30 fields.
 
-The survey reads theories from 30 fields in the original and sets them side by side; the features found there are discussed and built into the definition. Courses that end without reaching a new form (one side wins, hardens or disappears) are set out as well.
+The survey reads theories from 30 fields in the original and sets them side by side; the features found there will be discussed and built into the definition. Courses that end without reaching a new form (one side wins, hardens or disappears) are set out as well.
 
 - **Primary Language**: Japanese (日本語), with English summaries
 - **Site URL**: https://uminomae.github.io/project-design-theory/cs/
@@ -24,7 +24,7 @@ Field (場) → Wave (波) → Edge (縁) → Vortex (渦) → Bundle (束)
 - Vortex (渦): Rises as one whole. The two remain distinguishable, yet it is as if they were one.
 - Bundle (束): Vortices affect one another and remain together as a new form. It becomes the next field.
 
-The five stages do not always proceed in order; they run at the same time and interpenetrate. The definitions are provisional, written in two layers: pjdhiro's own felt sense (the working definition above), and features other theories report ("other accounts describe cases like this"). Features found in the survey of 30 academic domains are discussed and built in to strengthen the definition. The canonical source is `knowledge/schema/five-stages.md`.
+The five stages do not always proceed in order; they run at the same time and interpenetrate. The definitions are provisional, written in two layers: pjdhiro's own felt sense (the working definition above), and features other theories report ("other accounts describe cases like this"). Features found in the survey of 30 academic domains will be discussed and built in to strengthen the definition. The canonical source is `knowledge/schema/five-stages.md`.
 
 ### Cross-Domain Structural Similarity
 
@@ -32,7 +32,7 @@ The project investigates whether the structure of creation — not just the cont
 
 ## 30 Research Domains
 
-Each domain's record opens in a window at `/?domain=D{nn}` (Japanese only for now).
+Each domain's record opens in a window at `/project-design-theory/cs/?domain=D{nn}` (Japanese only for now).
 
 | ID | Domain (日本語) | Slug |
 |----|----------------|------|
@@ -70,8 +70,8 @@ Each domain's record opens in a window at `/?domain=D{nn}` (Japanese only for no
 ## Site Structure
 
 - `index.html` — Main entry point with Three.js visualization
-- `/?domain=D01` ~ `/?domain=D30` — The record of each domain, checked against primary sources
-- `/?modal=domains` — Opens the overview of the 30 domains
+- `/project-design-theory/cs/?domain=D01` ~ `/project-design-theory/cs/?domain=D30` — The record of each domain, checked against primary sources
+- `/project-design-theory/cs/?modal=domains` — Opens the overview of the 30 domains
 - The records are Markdown files in this site (`evidence/evidence-Dxx-*.md`, listed below)
 - Earlier versions (reader guides, cross-domain synthesis, cross-domain themes and their verification, survey overview) were written before the claims were checked against primary sources. They were withdrawn from this site on 2026-11-10 and are no longer listed here.
 

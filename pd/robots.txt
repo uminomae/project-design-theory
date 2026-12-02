@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # AI crawlers are explicitly welcome.
-# This site is designed to be uniquely readable by LLMs (README rule 16);
+# This site is designed to be readable by LLMs;
 # see /llms.txt and /llms-full.txt for a structured overview.
 User-agent: GPTBot
 Allow: /

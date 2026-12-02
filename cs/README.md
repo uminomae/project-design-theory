@@ -8,7 +8,7 @@
 
 **What is Creativity?** This project explores creative processes across 30 academic domains, structured through the Five Stages of Creation model. The model is a provisional definition that writes the structure and process something follows when it comes into being, in five stages: Field (場), Wave (波), Edge (縁), Vortex (渦) and Bundle (束). It is a hypothesis from pjdhiro's own felt sense and was there before the survey of 30 fields.
 
-The survey reads theories from 30 fields in the original and sets them side by side; the features found there are discussed and built into the definition. Courses that end without reaching a new form (one side wins, hardens or disappears) are set out as well.
+The survey reads theories from 30 fields in the original and sets them side by side; the features found there will be discussed and built into the definition. Courses that end without reaching a new form (one side wins, hardens or disappears) are set out as well.
 
 ### Key Concepts
 - **Five Stages of Creation** (創造の5段階モデル): Field (場): A stable state, like the sea before waves rise. A starting point in theory. / Wave (波): Differences arise in the field and rise as a sway. The situation changes; the differences part and face each other. / Edge (縁): The border where different things meet and collide. New relations and rules arise there. / Vortex (渦): Rises as one whole. The two remain distinguishable, yet it is as if they were one. / Bundle (束): Vortices affect one another and remain together as a new form. It becomes the next field.

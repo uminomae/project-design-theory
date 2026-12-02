@@ -24,13 +24,13 @@ project managers, business owners, team leads, and researchers of project-manage
 - **What does it mean to design a project-management method itself?** — Including the choice among existing methods, the way a given project is run and managed itself becomes a design object. Project Design names two objects: (1) envisioning, designing, and executing a project; (2) envisioning and designing the method of executing and managing it.
 - **How does it relate to PMBOK?** — Tailoring the way of proceeding to the situation is also written in the PMBOK Guide, 7th edition, and Project Design Theory looks at the same place. To it, it adds three viewpoints, Falling (what we are drawn into), Being (what is happening) and Doing (what we do), and looks closely at emotional processing and communication. Mainly for-profit and non-profit business; the framework is also extended to research, life and similar undertakings.
 - **What gets added to the design scope?** — Project work is split into environmental adaptation (material) and communication (non-material); communication is split into information processing and emotional processing. Emotional processing — emotional contagion, emotional metacognition, personal boundaries, acceptance, value — is the main focus. Kesson-Driven Thinking (starting from noticing what is missing) is used as a thinking method.
-- **Where does it apply?** — Mainly for-profit and non-profit business, but the framework applies to any purposeful activity that repeats envisioning, decision-making, execution, and adjustment (research, life, etc.).
+- **Where does it apply?** — Mainly for-profit and non-profit business, and the framework is extended, by structural analogy, to other purposeful activities that repeat envisioning, decision-making, execution, and adjustment (research, life, etc.) — an attempt, not a proof.
 - **Where to start?** — Before reading, see the page 「Claude から LLM への申し送り」 (https://uminomae.github.io/project-design-theory/reader/reading-directions.html). Then read 「Love駆動開発と呼びたいもの β」 (https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html), which within Project Design Theory is a case: pjdhiro's own way.
 - **Status** — Exploratory and unfinished; the inquiry is published in progress, including retracted readings.
 
 ## Core Concepts (Detailed)
 
-### Project Design (プロジェクトデザイン)
+### Project Design Theory (プロジェクトデザイン論)
 
 The work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself (プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営み).
 
@@ -49,7 +49,7 @@ It is both an analysis of the phenomenon and a way of coping with it (対処). W
 
 ### Kesson-Driven Thinking (欠損駆動思考)
 
-A thinking framework where the starting point is not empathy (as in design thinking) but the noticing of what is missing — absence, meaninglessness, discomfort, and deficiency. While design thinking asks "What do people need?", Kesson-Driven Thinking asks "What is missing that nobody has noticed?"
+A thinking framework that starts from noticing what is missing — absence, meaninglessness, discomfort, and deficiency — and asks "What is missing that nobody has noticed?"
 
 ### Five-Stage Model of Creation (創造の5段階モデル)
 
@@ -57,22 +57,22 @@ Field (場) → Wave (波) → Edge (縁) → Vortex (渦) → Bundle (束)
 
 A provisional definition that writes the structure and process something follows when it comes into being, in five stages: Field (場), Wave (波), Edge (縁), Vortex (渦) and Bundle (束). It is a hypothesis from pjdhiro's own felt sense and was there before the survey of 30 fields.
 
-The survey reads theories from 30 fields in the original and sets them side by side; the features found there are discussed and built into the definition. Courses that end without reaching a new form (one side wins, hardens or disappears) are set out as well.
+The survey reads theories from 30 fields in the original and sets them side by side; the features found there will be discussed and built into the definition. Courses that end without reaching a new form (one side wins, hardens or disappears) are set out as well.
 
 ### Intersubjectivity (間主観性)
 
-The shared experiential space between subjects — a foundation for understanding consciousness and communication in project contexts. Grounded in phenomenological traditions, it provides the theoretical basis for how collaboration and mutual understanding emerge.
+The sharing of experience and meaning between people (人と人のあいだで、経験や意味が分かち合われること).
 
 ### Negative Capability (ネガティブケイパビリティ)
 
-答えの出ない状態に耐える力。Keatsが提唱しBionが精神分析に導入。欠損駆動思考のContainment（抱持）と構造的に対応する。
+事実や理由へ苛立って手を伸ばさずに、不確かさや神秘や疑いの中にいられること。詩人のキーツが 1817 年の手紙で名づけた。精神分析や臨床でどう使われてきたか、欠損駆動思考の抱持とどう関わるかは、調べている途中。
 
 ## Site Structure
 
 ### Main Page (index.html)
 
 The main page presents Project Design Theory through an interactive web application with:
-- About modal (`?about`) — Personal introduction and theory overview
+- About modal (`?about`) — A short guide to the site: its purpose, how to use it, and who writes what
 - Knowledge notes (`?knowledge=design-thinking`, `?knowledge=trust`, `?knowledge=value`) — Research summaries
 - How-to modal (`?howto`) — Guide for using the content with AI assistants
 
@@ -100,17 +100,17 @@ Value is a polysemous term bundling at least five problem domains: price, utilit
 
 ### Long-form Readers (読み物)
 
-Standalone explainer pages generated from `knowledge/` research notes. Written in Japanese, designed to be uniquely readable by an LLM with zero external context (README rule 16). Most of the writing was done by Claude (Anthropic's AI), researching questions that pjdhiro asked. Do not treat what is written here as pjdhiro's judgment as it stands. Verification status — including retracted strong readings — is published on each page.
+Standalone explainer pages, written in Japanese and designed to be readable by an LLM with zero external context. Most are generated from source manuscripts in `knowledge/`; some early pages were written by hand. Most of the writing was done by Claude (Anthropic's AI), researching questions that pjdhiro asked. Do not treat what is written here as pjdhiro's judgment as it stands. Verification status — including retracted strong readings — is published on each page.
 
 #### なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説
 URL: https://uminomae.github.io/project-design-theory/reader/three-and-seven.html
 
-Starting from two felt experiences — a two-axis sense of consciousness (survival-trust axis, from "What Is Consciousness") and "teams work best at 3, cap at 7" — the page asks whether multiplicative (rotational) composition explains why 3 and 7 are special. Mathematical core: division algebras exist only in dimensions 1, 2, 4, 8 (Hurwitz's theorem), giving 3 and 7 imaginary directions for ℍ and 𝕆. This is compared against team-size research (optimum 3–5, ceiling 7–9), cabinet-size studies, and structural balance theory. pjdhiro asked the questions; Claude researched and wrote the answers. The page separates theorems, assumptions, and readings that failed against the evidence or were withdrawn, and includes interactive micro-worlds and comprehension quizzes.
+Starting from two felt experiences — a two-axis sense of consciousness (survival-trust axis, from "What Is Consciousness") and "teams work best at 3, cap at 7" — the page asks whether multiplicative (rotational) composition explains why 3 and 7 are special. Mathematical core: among finite-dimensional real number systems with a unit, those that keep size under multiplication (|x·y| = |x|·|y|) exist only in dimensions 1, 2, 4, 8 (Hurwitz's theorem), giving ℍ and 𝕆 3 and 7 imaginary directions. This is compared against team-size research (which does not single out exactly 3 or exactly 7, nor show a sudden cliff at 8), cabinet-size studies, and structural balance theory. pjdhiro asked the questions; Claude researched and wrote the answers. The page separates theorems, assumptions, and readings that failed against the evidence or were withdrawn, and includes interactive micro-worlds and comprehension quizzes.
 
 #### 愛は、重力に似ていないか — 動かず、何もなく、自分からは見えないのに、すべてを回す中心
 URL: https://uminomae.github.io/project-design-theory/reader/gravity-love.html
 
-Is love like gravity? The interest is the driving force that moves things around: we usually think what moves is what drives, but perhaps it is the unmoving center. In the second half the page brings this likeness to one focused question within the larger category of a leader's role; it does not cover the leader's role as a whole. A management and project-design reader; physics and love serve as auxiliary lines, not goals. The question: is a leader's role only decision-making? pjdhiro's reading is that decision-making is the role, yet something is missing. Step 1 splits "decision-making", which holds Doing and Being undivided, the way metacognition splits the self. pjdhiro likens metacognition to probing an electron ever more finely until the classical picture gives way to the quantum one; the page states the physics (observation disturbs the observed; no electron substructure down to ~1e-19–1e-20 m; below the Compton wavelength ~2.4e-12 m probing creates pairs and the effective charge grows; the classical–quantum boundary is gradual, via decoherence) and suggests, speculatively, that splitting decision-making far enough reveals a Being layer — an unmoving center — that was missing. Step 2 uses the center of a gravity well (never moves yet drives every orbit; holds nothing, the shape of the well does the turning; the place from which everything is seen but which never appears in its own view, cf. Tractatus 5.633), with black holes and elementary particles as an aside. Step 3 asks whether that center is like love (Aristotle's unmoved mover moving "as being loved"; Dante's last line). Step 4 returns to management: is the leader like that center and like love — shaping the field rather than pushing each person, least able to see the well they make (Laozi ch.11 and 17)? Step 5 leaves pjdhiro's root question open: humans exist between persons, and the self exists where one divides oneself — with precedents in Watsuji Tetsurō, the Yogācāra four-part theory of cognition (Hossō school), and Nishida Kitarō; reading the "bun" of jibun as "dividing oneself" is noted as pjdhiro's reading, not dictionary etymology.
+Is love like gravity? The interest is the driving force that moves things around: we usually think what moves is what drives, but perhaps it is the unmoving center. In the second half the page brings this likeness to one focused question within the larger category of a leader's role; it does not cover the leader's role as a whole. A management and project-design reader; physics and love serve as auxiliary lines, not goals. The question: is a leader's role only decision-making? pjdhiro's reading is that decision-making is the role, yet something is missing. Step 1 splits "decision-making", which holds Doing and Being undivided, the way metacognition splits the self. pjdhiro likens metacognition to probing an electron ever more finely until the classical picture gives way to the quantum one; the page states the physics (observation disturbs the observed; no electron substructure down to ~1e-19–1e-20 m; below the Compton wavelength ~2.4e-12 m probing creates pairs and the effective charge grows; the classical–quantum boundary is gradual, via decoherence) and suggests, speculatively, that splitting decision-making far enough reveals a Being layer — an unmoving center — that was missing. Step 2 uses the center of a gravity well (never moves yet drives every orbit; seems to hold nothing in the picture, the shape of the well does the turning; the place from which everything is seen but which never appears in its own view, cf. Tractatus 5.633), with black holes and elementary particles as an aside. Step 3 asks whether that center is like love (Aristotle's unmoved mover moving "as being loved"; Dante's last line). Step 4 returns to management: is the leader like that center and like love — shaping the field rather than pushing each person, least able to see the well they make (Laozi ch.11 and 17)? Step 5 leaves pjdhiro's root question open: humans exist between persons, and the self exists where one divides oneself — with precedents in Watsuji Tetsurō, the Yogācāra four-part theory of cognition (Hossō school), and Nishida Kitarō; reading the "bun" of jibun as "dividing oneself" is noted as pjdhiro's reading, not dictionary etymology.
 
 #### パース「進化的な愛」を、日本語で読む
 URL: https://uminomae.github.io/project-design-theory/translations/peirce-evolutionary-love-ja.html
@@ -270,7 +270,7 @@ An independent page, subtitled "the correction before signals rise to consciousn
 
 To review a paper or text using the view of "Love駆動開発と呼びたいもの β" as the yardstick, use an LLM that can fetch the repository (e.g. Claude Code, Codex) and follow the README section 「Love駆動開発の視点でレビューに使うとき」: https://github.com/uminomae/project-design-theory#love駆動開発の視点でレビューに使うとき
 - Fetch (or read the raw URLs below without cloning): `git clone --depth 1 https://github.com/uminomae/project-design-theory`
-- Must read (about 70-80k tokens): the full `docs/rules/stance.md` (https://raw.githubusercontent.com/uminomae/project-design-theory/main/docs/rules/stance.md, pjdhiro's view and way of judging) and `docs/rules/corrections.md` (https://raw.githubusercontent.com/uminomae/project-design-theory/main/docs/rules/corrections.md, misreadings LLMs tend to repeat), and the overview of the reader page. If the window allows: the full source `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md` (about 200k tokens). Open the rest only when the README's signposts say a topic needs it. The repository as a whole is far larger than any context window.
+- Must read (about 100k tokens): the full `docs/rules/stance.md` (https://raw.githubusercontent.com/uminomae/project-design-theory/main/docs/rules/stance.md, pjdhiro's view and way of judging) and `docs/rules/corrections.md` (https://raw.githubusercontent.com/uminomae/project-design-theory/main/docs/rules/corrections.md, misreadings LLMs tend to repeat), and the overview at the top of the reader page and the opening of each part. If the window allows: the full source `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md` (about 200k tokens). Open the rest only when the README's signposts say a topic needs it. The repository as a whole is far larger than any context window.
 - The conditions and nuances of the view (what each statement answered, which readings were rejected) are in those rule files, not in the public pages. This file and the public pages alone are not enough for such a review.
 - Love-Driven Development is pjdhiro's theory from naive personal experience, offered as a hypothesis. A review written this way is the LLM's reading, not pjdhiro's judgment.
 

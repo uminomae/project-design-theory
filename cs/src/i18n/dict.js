@@ -240,7 +240,7 @@ export const dict = {
         },
         prologue: {
             timelineAria: 'Five Stages of Creation',
-            note: 'These definitions are provisional. Features found in the survey of 30 fields are discussed and built in to strengthen them.',
+            note: 'These definitions are provisional. Features found in the survey of 30 fields will be discussed and built in to strengthen them.',
             definitionLink: 'Read the current definition',
             definitionHref: './reader/five-stages-en.html',
             definitionModalTitle: 'Five Stages of Creation — Current Definition',
