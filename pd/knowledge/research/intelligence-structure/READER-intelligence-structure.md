@@ -7,7 +7,7 @@
 このページは、「[頭脳の能力とされてきたもの](cognitive-abilities.html)」から呼ばれるページの一つです。pjdhiro の問いに、Claude が原典を読んで答える形で書いています。
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-いちばん長く信頼を積んできたのは、知能検査の点の相関から能力を分ける整理です。スピアマンは 1904 年に、どの試験にも共通の働きが顔を出すと書きました。のちに、その場で新しい問題を解く流動性知能と、身につけた知識の結晶性知能が分けられ、いまは、狭い能力・広い能力・一般の能力の三つの層で並べる CHC と呼ばれる整理が、この分野の共通の言葉になっています。
+いちばん長く研究が積み重ねられてきたのは、知能検査の点の相関から能力を分ける整理です。スピアマンは 1904 年に、どの試験にも共通の働きが顔を出すと書きました。のちに、その場で新しい問題を解く流動性知能と、身につけた知識の結晶性知能が分けられ、いまは、狭い能力・広い能力・一般の能力の三つの層で並べる CHC と呼ばれる整理が、この分野で最も広く認められた分類になっています。
 <ul class="reader-lead__list">
 <li><b><a href="#ca-g">一つの働きが、どの試験にも顔を出す</a></b>：スピアマンの一般因子です。</li>
 <li><b><a href="#ca-gfgc">新しい問題を解く力と、身につけた知識</a></b>：流動性知能と結晶性知能です。</li>
@@ -21,9 +21,9 @@
 
 <!--OPEN-->
 
-<a id="ca-g"></a>たとえば、国語のよくできる生徒が、数学もそこそこできる、ということはよくあります。科目は違うのに、点どうしが同じ向きにそろう。この「そろい方」から、頭の能力の分け方の研究は始まりました。
+<a id="ca-g"></a>たとえば、国語のよくできる生徒が、数学もそこそこできる、ということはよくあります。科目は違うのに、点どうしが同じ向きにそろう。頭の能力の分け方の研究は、ふつう、この「そろい方」を調べたスピアマンに始まるとされます。
 
-心理学者のスピアマンは、1904 年の論文で、学校の生徒の古典語・フランス語・英語・数学の成績と、音の高さなどを聞き分ける感覚の弁別の成績とのあいだの相関を調べました。そして、知的な活動がどれほど違って見えても、それらの相関は、みな共通の根本の働き（または働きの群）を、それぞれ違う程度に含んでいることから来ている、と書きました。個々の試験は、その一つの大きな共通の働きを、別々に見積もったものだ、というのです。残りの部分は、活動ごとにまったく違う、特殊な要素だとしました。
+心理学者のスピアマンは、1904 年の論文で、学校の生徒の古典語・フランス語・英語で行う授業（歴史・地理など）・数学の成績と、音の高さなどを聞き分ける感覚の弁別の成績とのあいだの相関を調べました。そして、互いに違う種類の知的な活動どうしなら、それらの相関は、みな共通の根本の働き（または働きの群）を、それぞれ違う程度に含んでいることから来ている、と書きました。個々の試験は、その一つの大きな共通の働きを、別々に見積もったものだ、というのです。残りの部分は、活動ごとに違う特殊な要素だとしました。ただ、ラテン語の二科目のようによく似た活動どうしには、その組だけが共有する部分もあると書いています。
 
 この共通の働きは、のちに一般因子、記号で g と呼ばれるようになります。ただ、スピアマン自身は、この論文の結論で、その働きの物理的な性質を論じるのは、もっと事実が分かるまで控える、と書いています。本文でも、共通の働きを「一つ（または働きの群）」と書いています。
 
@@ -39,7 +39,7 @@
 
 <details><summary>出典</summary>
 
-出典：Spearman, C. ([1904](https://doi.org/10.2307/1412107)) "General intelligence," objectively determined and measured. *American Journal of Psychology* 15(2), 201–293（[York 大学の Classics in the History of Psychology の転記](https://psychclassics.yorku.ca/Spearman/)と、JSTOR Early Journal Content の誌面の走査〔[Internet Archive](https://archive.org/details/jstor-1412107)・パブリックドメイン〕で本文照合済。比べた学業と弁別は第 5 章、「one great common Intellective Function」は p.272、「variously saturated with some common fundamental Function (or group of Functions)」は p.273、働きの性質の議論を控える結論 VI は p.284）。van der Maas, H. L. J., Dolan, C. V., Grasman, R. P. P. P., Wicherts, J. M., Huizenga, H. M., & Raijmakers, M. E. J. ([2006](https://doi.org/10.1037/0033-295X.113.4.842)) A dynamical model of general intelligence: The positive manifold of intelligence by mutualism. *Psychological Review* 113(4), 842–861（第一著者の大学の頁に置かれた出版社の版の [Wayback の記録](https://web.archive.org/web/20140322174858/http://hvandermaas.socsci.uva.nl:80/Homepage_Han_van_der_Maas/Intelligence_files/psyrev4.pdf)で本文照合済。「A single underlying g factor plays no role in the model」は p.842、三つの説明の要素は p.856）。
+出典：Spearman, C. ([1904](https://doi.org/10.2307/1412107)) "General intelligence," objectively determined and measured. *American Journal of Psychology* 15(2), 201–292（[York 大学の Classics in the History of Psychology の転記](https://psychclassics.yorku.ca/Spearman/)と、JSTOR Early Journal Content の誌面の走査〔[Internet Archive](https://archive.org/details/jstor-1412107)・パブリックドメイン〕で本文照合済。比べた学業と弁別は第 5 章、「one great common Intellective Function」は p.272、「variously saturated with some common fundamental Function (or group of Functions)」とよく似た活動の組の断りは p.273、「English」が英語で行う授業の総和であることは pp.276–277、働きの性質の議論を控える結論 VI は p.284。研究の始まりをスピアマンに置く見方は McGrew〔2009〕p.1）。van der Maas, H. L. J., Dolan, C. V., Grasman, R. P. P. P., Wicherts, J. M., Huizenga, H. M., & Raijmakers, M. E. J. ([2006](https://doi.org/10.1037/0033-295X.113.4.842)) A dynamical model of general intelligence: The positive manifold of intelligence by mutualism. *Psychological Review* 113(4), 842–861（第一著者の大学の頁に置かれた出版社の版の [Wayback の記録](https://web.archive.org/web/20140322174858/http://hvandermaas.socsci.uva.nl:80/Homepage_Han_van_der_Maas/Intelligence_files/psyrev4.pdf)で本文照合済。「A single underlying g factor plays no role in the model」は p.842、三つの説明の要素は p.856）。
 
 </details>
 
@@ -51,13 +51,13 @@
 
 レーヴンの行列検査（図形の並びの決まりを見つけて、欠けた所に入る図形を選ぶ検査）を調べたカーペンターらは、1990 年の報告で、この分け方をこう紹介しています。学校や前の経験から得た知識にあまり頼らずに、新しい情報で推論し、問題を解く力を、キャッテルの理論は流動性知能と呼び、経験で結晶した知識と技能をより直に映す結晶性知能と対にしてきた。
 
-いまの整理の言葉では、流動性知能（Gf）は、自動ではできない新しい問題を、意図して制御した心の操作で解くこと、結晶性知能（Gc）は、文化の中で身につけて、自分のものにした知識です。
+いまの整理の言葉では、流動性知能（Gf。CHC の名は流動性推論）は、自動ではできない新しい問題を、意図して制御した心の操作で解くこと、結晶性知能（Gc。CHC の名は理解・知識）は、文化の中で身につけて、自分のものにした知識です。
 
 カーペンターらが調べたレーヴンの行列検査は、流動性知能を測る代表の検査です。報告は、その問題を「視覚の類推の問題」の集まりと呼んでいます。報告の結論では、この検査が測っているのは、問題を扱える区切りに分けて一つずつ攻める、だれにも共通の力と、目標と下位の目標の階層を扱う力の差、高い抽象を作る力の差だ、としています。
 
 <details><summary>出典</summary>
 
-出典：Carpenter, P. A., Just, M. A., & Shell, P. ([1990](https://doi.org/10.1037/0033-295X.97.3.404)) What one intelligence test measures: A theoretical account of the processing in the Raven Progressive Matrices Test. *Psychological Review* 97(3), 404–431（同じ題の技術報告 ONR90-1〔Carnegie Mellon 大学・1990-04-03・公開の許し付き〕を、米国国防技術情報センター〔DTIC〕に置かれた版の [Wayback の記録](https://web.archive.org/web/20210408070750/https://apps.dtic.mil/sti/pdfs/ADA221448.pdf)で本文照合済。頁は報告の頁。流動性知能と結晶性知能の紹介は p.2、「visual analogy problems」は表紙の要旨、測っているものの結論は p.33）。Gf と Gc の今の定義は、次の章の McGrew (2009) の表 1（p.5）。キャッテルの 1963 年の論文そのものは、出版社の有料の版のほかに、無料で読める版が見つからず、読んでいません。
+出典：Carpenter, P. A., Just, M. A., & Shell, P. ([1990](https://doi.org/10.1037/0033-295X.97.3.404)) What one intelligence test measures: A theoretical account of the processing in the Raven Progressive Matrices Test. *Psychological Review* 97(3), 404–431（同じ題の技術報告 ONR90-1〔Carnegie Mellon 大学・1990-04-03・公開の許し付き〕を、米国国防技術情報センター〔DTIC〕に置かれた版の [Wayback の記録](https://web.archive.org/web/20210408070750/https://apps.dtic.mil/sti/pdfs/ADA221448.pdf)で本文照合済。頁は報告の頁。流動性知能と結晶性知能の紹介は p.2、「visual analogy problems」は p.3（課題の分析の節）、測っているものの結論は p.33）。Gf と Gc の今の定義は、次の章の McGrew (2009) の表 1（p.5）。キャッテルの 1963 年の論文そのものは、出版社の有料の版のほかに、無料で読める版が見つからず、読んでいません。
 
 </details>
 
@@ -65,11 +65,11 @@
 
 <!--OPEN-->
 
-<a id="ca-chc"></a>キャッテルとホーンの二つの知能の論と、キャロルが 1993 年の本で、それまでの因子分析の研究の 460 を超えるデータを分析し直して組んだ論は、いまは CHC（三人の頭文字）という一つの傘の名で呼ばれています。心理学者のマグルーは 2009 年に、この二つが、人の知能の組み立てを理解するための、心理測定にもとづく合意の模型になった、と書きました。
+<a id="ca-chc"></a>キャッテルの二つの知能の区別から始まり、ホーンらが多くの広い能力へ広げた論と、キャロルが 1993 年の本で、それまでの因子分析の研究の 460 を超えるデータを分析し直して組んだ論は、いまは CHC（三人の頭文字）という一つの傘の名で呼ばれています。心理学者のマグルーは 2009 年に、この二つが、人の知能の組み立てを理解するための、心理測定にもとづく合意の模型になった、と書きました。
 
-CHC の整理では、能力を三つの層で並べます。一番下の第一層に、それぞれの検査が測る狭い能力を、その上の第二層に、狭い能力を束ねる広い能力（流動性知能 Gf・結晶性知能 Gc・視覚の処理・聴覚の処理・記憶の能力 など）を、一番上の第三層に一般の能力 g を置きます。マグルーは、キャロルとキャッテル・ホーンの違いの一つ目に、この第三層に g を置くか置かないかを挙げています。ホーンは g に強く反対し、統計から出てくる抽象と見ていました。
+キャロルの論では、能力を三つの層で並べます。CHC は、その広い能力の並びをキャッテル・ホーンの論と重ねたものです。一番下の第一層に、それぞれの検査が測る狭い能力を、その上の第二層に、狭い能力を束ねる広い能力（流動性知能 Gf・結晶性知能 Gc・視覚の処理・聴覚の処理・記憶の能力 など）を、一番上の第三層に一般の能力 g を置きます。マグルーは、キャロルとキャッテル・ホーンの違いの一つ目に、この第三層に g を置くか置かないかを挙げています。ホーンは g に強く反対し、統計から出てくる抽象と見ていました。
 
-推論は、流動性知能（Gf）の下の狭い能力として置かれています。狭い能力は五つあり、そのうち推論の形に当てられるのは次の三つです。定義は、マグルーの定義の稿のとおりです。ほかの二つは、ピアジェの発達の理論の概念で測る推論と、推論の速さです。
+流動性知能（Gf）の下には、推論をより狭く分けた能力が置かれています。マグルーの 2009 年の定義の稿では、狭い能力は五つあり、そのうち推論の形に当てられるのは次の三つです。定義は、マグルーの定義の稿のとおりです。ほかの二つは、ピアジェの発達の理論の概念で測る推論と、推論の速さです。
 
 <div class="tablefit">
 
@@ -81,15 +81,15 @@ CHC の整理では、能力を三つの層で並べます。一番下の第一�
 
 </div>
 
-表の右の列は、このページが推論の形に当てて並べたものです。演繹・帰納・仮説・類推がどう分けられてきたかは「[推論とは](reasoning.html)」で見ています。
+表の右の列は、定義の稿が RG を演繹、I を事例から決まりへの推論と書いているのを、このページが推論の形の名で短く並べたものです。演繹・帰納・仮説・類推がどう分けられてきたかは「[推論とは](reasoning.html)」で見ています。
 
-マグルーは 2023 年に、キャロルの整理の三十年を振り返った論文で、ウッドコック・ジョンソンという一つの知能検査の組の分析を並べています。そこでは、流動性知能の因子を最も強く定めたのは、帰納の課題（例から概念を見つける課題）でした。一方、言葉の類推の課題（「AとBの関係は、CとDの関係」のような問題）は、流動性知能への結びつきが弱く出ています。この課題は、原典でもはじめから、流動性知能と結晶性知能の両方に掛かる、言葉の類推の検査とされています。類推の形の問題は、図形で出すと流動性知能の代表になり、言葉で出すと知識の側にも寄る、ということかもしれません。これは、この一つの検査の組の結果から、このページが推し量ったものです。離れたものの構造を重ねる働きは「[類推と、構造の類似を見抜く力](analogy.html)」で見ます。
+マグルーは 2023 年に、キャロルの整理の三十年を振り返った論文で、ウッドコック・ジョンソンという知能検査の組の、二つの版（WJ-R と WJ III）の因子分析を並べています。そこでは、流動性知能の因子を最も強く定めたのは、帰納の課題（例から概念を見つける課題）でした。一方、言葉の類推の課題（「AとBの関係は、CとDの関係」のような問題）は、キャロルの WJ-R の分析で、流動性知能への結びつきが弱く出ています。この課題は、原典でもはじめから、流動性知能と結晶性知能の両方に掛かる、言葉の類推の検査とされています。類推の形の問題は、図形で出すと流動性知能の代表になり、言葉で出すと知識の側にも寄る、ということかもしれません。これは、この検査の組の結果から、このページが推し量ったものです。離れたものの構造を重ねる働きは「[類推と、構造の類似を見抜く力](analogy.html)」で見ます。
 
 マグルーは 2023 年の論文で、キャッテル・ホーン・キャロルの論を、一つの CHC 理論でなく、互いに関わり合う「CHC の諸理論」の一族として見るように勧めています。三つの違いで最も目立つのは、ここでも g を置くかどうかです。広い能力の表も、感情の知能を新しく足すなど、改めが続いています。
 
 <details><summary>詳しく — 創造に当たる能力は、どこに置かれているか</summary>
 
-CHC の表で、創造性の研究に関わるとされているのは、長期の記憶から取り出す力（Glr。2018 年の改訂で Gl と Gr の二つに分けられ、着想を出す力は Gr の側に置かれた）の下の狭い能力です。マグルーの表は、「Glr のいくつかの狭い能力は、創造性の研究で目立ってきた」と添えています。
+CHC の表で、創造性の研究に関わるとされているのは、長期の記憶に蓄え、取り出す力（Glr。2018 年の改訂で Gl と Gr の二つに分けられ、着想を出す力は Gr の側に置かれた）の下の狭い能力です。マグルーの表は、「Glr のいくつかの狭い能力は、創造性の研究で目立ってきた」と添えています。
 
 マグルーの定義の稿から、三つを挙げます。
 
@@ -97,13 +97,13 @@ CHC の表で、創造性の研究に関わるとされているのは、長期�
 - 独創性・創造性（FO）：与えられた題や場面に、ふつうでない・独創的な・気の利いた・拡散的な答えを、速く出す力。
 - 問題への感受性（SP）：実際の問題に、別の解き方を速くいくつも考える力。問題がそこにあると気づくことが要る。
 
-どれも、限られた時間に、どれだけ多く・どれだけ珍しく出せるかで測る形です。マグルーの 2023 年の論文は、着想を出す力（Gr）と、創造性をよく理解して育てたいという社会の求めとの関係を、これからの課題に挙げています。
+どれも速く出す力として定義されていますが、重きは、着想の流暢さが数、独創性が答えの質、問題への感受性が別の解き方をいくつ出せるか、にあります。マグルーの 2023 年の論文は、ウィルヘルムとキロネンが 2021 年に挙げたこれからの課題の一つとして、着想を出す力（Gr）と、創造性をよく理解して育てたいという社会の求めとの関係を紹介しています。
 
 </details>
 
 <details><summary>出典</summary>
 
-出典：McGrew, K. S. ([2009](https://doi.org/10.1016/j.intell.2008.08.004)) CHC theory and the human cognitive abilities project: Standing on the shoulders of the giants of psychometric intelligence research. *Intelligence* 37(1), 1–10（著者の研究所のサイトに置かれた出版社の版の [Wayback の記録](https://web.archive.org/web/20120423142925/http://www.iapsych.com/articles/mcgrew2009.pdf)で本文照合済。合意の模型は p.1 の要旨、第三層の g の有無は p.3、Gf・Gc・Glr の定義と狭い能力の名は表 1〔pp.5–6〕、創造性の研究の一文は p.6）。McGrew, K. S. CHC broad and narrow cognitive ability definitions（作業稿「3rd draft; 3-11-09」。著者の研究所のサイトの写しの [Wayback の記録](https://web.archive.org/web/20171215033954/http://www.iapsych.com:80/articles/chcdefs031109.pdf)で本文照合済。Gf の下の五つ〔I・RG・RQ・RP・RE〕は p.1、FI・FO・SP は pp.5–6）。McGrew, K. S. ([2023](https://doi.org/10.3390/jintelligence11020032)) Carroll's three-stratum (3S) cognitive ability theory at 30 years. *Journal of Intelligence* 11(2), 32（CC BY 4.0。[PMC の全文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9959556/)で本文照合済。Gl と Gr の分割と、着想を出す力と創造性の課題は §2、ホーンと g・「CHC theories」は §2.3、ウッドコック・ジョンソンの分析での帰納の課題と言葉の類推の課題の負荷は §3.2）。Carroll, J. B. ([1993](https://doi.org/10.1017/CBO9780511571312)) *Human cognitive abilities: A survey of factor-analytic studies*. Cambridge University Press（出版社が無料で置いた前付け〔目次と序文〕の [PDF](https://assets.cambridge.org/97805213/82755/frontmatter/9780521382755_frontmatter.pdf)で本文照合済。460 を超えるデータの分析し直しと、探索的な因子分析を使ったことは序文 p.vi、g を含む高次の因子が第 15 章で、三つの層の論が第 16 章で出されることは序文 p.v と目次。第 16 章の本文は無料で読める版が見つからず、三つの層の中身はマグルーの論文で書きました）。
+出典：McGrew, K. S. ([2009](https://doi.org/10.1016/j.intell.2008.08.004)) CHC theory and the human cognitive abilities project: Standing on the shoulders of the giants of psychometric intelligence research. *Intelligence* 37(1), 1–10（著者の研究所のサイトに置かれた出版社の版の [Wayback の記録](https://web.archive.org/web/20120423142925/http://www.iapsych.com/articles/mcgrew2009.pdf)で本文照合済。合意の模型は p.1 の要旨、第三層の g の有無は p.3、Gf・Gc・Glr の定義と狭い能力の名は表 1〔pp.5–6〕、創造性の研究の一文は p.6）。McGrew, K. S. CHC broad and narrow cognitive ability definitions（作業稿「3rd draft; 3-11-09」。著者の研究所のサイトの写しの [Wayback の記録](https://web.archive.org/web/20171215033954/http://www.iapsych.com:80/articles/chcdefs031109.pdf)で本文照合済。Gf の下の五つ〔I・RG・RQ・RP・RE〕は p.1、FI・FO・SP は pp.5–6）。McGrew, K. S. ([2023](https://doi.org/10.3390/jintelligence11020032)) Carroll's three-stratum (3S) cognitive ability theory at 30 years: Impact, 3S-CHC theory clarification, structural replication, and cognitive–achievement psychometric network analysis extension. *Journal of Intelligence* 11(2), 32（CC BY 4.0。[PMC の全文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9959556/)で本文照合済。最も広く認められた分類は §1、Gl と Gr の分割と、着想を出す力と創造性の課題は §2、ホーンと g・「CHC theories」は §2.3、ウッドコック・ジョンソンの分析での帰納の課題と言葉の類推の課題の負荷は §3.1・§3.2）。Carroll, J. B. ([1993](https://doi.org/10.1017/CBO9780511571312)) *Human cognitive abilities: A survey of factor-analytic studies*. Cambridge University Press（出版社が無料で置いた前付け〔目次と序文〕の [PDF](https://assets.cambridge.org/97805213/82755/frontmatter/9780521382755_frontmatter.pdf)で本文照合済。460 を超えるデータの分析し直しと、探索的な因子分析を使ったことは序文 p.vi、g を含む高次の因子が第 15 章で、三つの層の論が第 16 章で出されることは序文 p.v と目次。第 16 章の本文は無料で読める版が見つからず、三つの層の中身はマグルーの論文で書きました）。
 
 </details>
 
@@ -118,4 +118,4 @@ CHC の表で、創造性の研究に関わるとされているのは、長期�
 
 ## このページの作り方
 
-<a id="ca-method"></a>このページは、pjdhiro の問いに、Claude が原典を読んで書いたものです。原典の写しは、著者・大学・公的機関・出版社が置いたものか、その Wayback の記録を探し、引いた文は本文で一字ずつ確かめました。英文の訳は、どれも Claude です。章の並べ方と、CHC の推論の能力を推論の形に当てた表の右の列は、Claude がしたものです。キャッテルの 1963 年の論文は、無料で読める版が見つからず、それを紹介した文献の本文で書きました。キャロルの 1993 年の本は、出版社が無料で置いた目次と序文だけを読み、三つの層の中身は、それを紹介した文献の本文で書きました。
+<a id="ca-method"></a>このページは、pjdhiro の問いに、Claude が原典を読んで書いたものです。原典の写しは、著者・大学・公的機関・出版社が置いたものか、その Wayback の記録を探し、引いた文は本文で一字ずつ確かめました。英文の訳は、どれも Claude です。章の並べ方と、CHC の推論の能力の表の右の列の短い言い方は、Claude がしたものです。キャッテルの 1963 年の論文は、無料で読める版が見つからず、それを紹介した文献の本文で書きました。キャロルの 1993 年の本は、出版社が無料で置いた目次と序文だけを読み、三つの層の中身は、それを紹介した文献の本文で書きました。
