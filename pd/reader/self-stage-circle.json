@@ -3,41 +3,38 @@
   "page": "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
   "status": "試し（工事中）。語・値は変わることがある",
   "license": "MIT（https://github.com/uminomae/project-design-theory/blob/main/LICENSE）",
-  "authorship": "このファイルの語・名・値は、pjdhiro の指示で Claude が仮に決めたもの（四つの輪の語の縮めと訳・輪の名・段階の名の訳・φ・ψ・Being の値・6 の帯を 6.5〜7 の枠まで広げる描き方・名を置く角度）。円の周りの語（around）は pjdhiro の指示で置いた語で、角度は Claude が決めた。軸の語（axes）は Claude の案を pjdhiro が選んだもの。pjdhiro の言葉の引用は含まない。",
-  "source": "Cook-Greuter, S. R. (2013). Nine Levels of Increasing Embrace in Ego Development (prepublication version). https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf 。段階の名は p.6 の表 1 と本文、5/6 と 6 の名は p.51。輪の語の頁は page の出典の段にある。",
+  "authorship": "段階の名の日本語訳・四つの輪の語（原典の記述を Claude が縮めて訳したもの）と輪の名・φ・ψ・Being の値・6 の帯を 6.5〜7 の枠まで広げる描き方・名を置く角度は、pjdhiro の指示で Claude が仮に決めた。円の周りの語（around）は pjdhiro の指示で置いた語で、角度は Claude が決めた。軸の語（axes）は Claude の案を pjdhiro が選んだもの。pjdhiro の言葉の引用は含まない。",
+  "source": "Cook-Greuter, S. R. (2013). Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making (prepublication version, revised Dec. 2013). https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf 。段階の名は p.6 の表 1 とその下の文、5/6 は p.77、6 は p.86 の節の見出し（5/6 と 6 が Loevinger の Integrated に代わる段階であることは p.52）。輪の語の頁は page の出典の段にある。",
   "angle": "角度は度。円の下の −i を 0、左の −1 を 90、上の i を 180 とし、右の 1 の側は負の数で表す。",
-  "axes": {
-    "horizontal": { "left": "自分", "right": "自分以外" },
-    "vertical": { "top": ["内側", "認知しづらい"], "bottom": ["認知しやすい", "外側"] }
-  },
+  "axes": {"horizontal": {"left": "自分", "right": "自分以外"}, "vertical": {"top": ["内側", "認知しづらい"], "bottom": ["認知しやすい", "外側"]}},
   "around": [
-    { "angle": 155, "word": "深層心理" },
-    { "angle": 135, "word": "観る私" },
-    { "angle": -135, "word": "原子・素粒子" },
-    { "angle": 102, "word": "思考、感情" },
-    { "angle": 25, "word": "身体" },
-    { "angle": 10, "word": "皮膚、爪、髪" },
-    { "angle": -45, "word": "他者、身近な世界" }
+    {"angle": 155, "word": "深層心理"},
+    {"angle": 135, "word": "観る私"},
+    {"angle": -135, "word": "原子・素粒子"},
+    {"angle": 102, "word": "思考、感情"},
+    {"angle": 25, "word": "身体"},
+    {"angle": 10, "word": "皮膚、爪、髪"},
+    {"angle": -45, "word": "他者、身近な世界"}
   ],
-  "stages_note": "phi・psi は自己の帯の両端（境目 φ・ψ）。being は Being の線の外の端と内の端。ring は四つの輪で目立たせる枠の番号（0〜9）。",
+  "stages_note": "name はクック＝グロイター（2013）が使う段階の名の訳（多くは Loevinger の名と同じ。3/4 の Self-conscious、5/6、6 の Unitive はクック＝グロイターの名）。other はもう一つの名で、other_by がその出どころ（Torbert＝トーバートの行為の論理の名、Cook-Greuter＝同じ段階のもう一つの現れ方としてクック＝グロイターが並べる名、空＝並べる名が無い・同じ名）。phi・psi は自己の帯の両端（境目 φ・ψ）の角度。being は Being の線の両端の角度で、[外の端, 内の端] の順。ring は、四つの輪に共通する、0 から数えた語の番号（words の何番目の語を目立たせるか）。",
   "stages": [
-    { "stage": "1", "loevinger": "共生的", "other": "", "phi": -90, "psi": 15, "being": [-20, -90], "ring": 0 },
-    { "stage": "2", "loevinger": "衝動", "other": "", "phi": 0, "psi": 21, "being": [8, -95], "ring": 1 },
-    { "stage": "2/3", "loevinger": "自己保護", "other": "日和見", "phi": 2, "psi": 37, "being": [19, -100], "ring": 2 },
-    { "stage": "3", "loevinger": "順応", "other": "外交官", "phi": 25, "psi": 52, "being": [38, -110], "ring": 3 },
-    { "stage": "3/4", "loevinger": "自意識的", "other": "専門家", "phi": 48, "psi": 70, "being": [59, -120], "ring": 4 },
-    { "stage": "4", "loevinger": "良心的", "other": "達成者", "phi": 65, "psi": 88, "being": [77, -135], "ring": 5 },
-    { "stage": "4/5", "loevinger": "個人主義的", "other": "多元", "phi": 77, "psi": 101, "being": [88, -145], "ring": 6 },
-    { "stage": "5", "loevinger": "自律的", "other": "戦略家", "phi": 82, "psi": 117, "being": [99, -155], "ring": 7 },
-    { "stage": "5/6", "loevinger": "構成への気づき", "other": "自我への気づき", "phi": 102, "psi": 132, "being": [117, -165], "ring": 8 },
-    { "stage": "6", "loevinger": "ユニティブ", "other": "", "phi": 135, "psi": 180, "being": [170, -175], "ring": 9 }
+    {"stage": "1", "name": "共生的", "other": "", "other_by": "", "phi": -90, "psi": 15, "being": [-20, -90], "ring": 0},
+    {"stage": "2", "name": "衝動", "other": "", "other_by": "", "phi": 0, "psi": 21, "being": [8, -95], "ring": 1},
+    {"stage": "2/3", "name": "自己保護", "other": "日和見", "other_by": "Torbert", "phi": 2, "psi": 37, "being": [19, -100], "ring": 2},
+    {"stage": "3", "name": "順応", "other": "外交官", "other_by": "Torbert", "phi": 25, "psi": 52, "being": [38, -110], "ring": 3},
+    {"stage": "3/4", "name": "自意識的", "other": "専門家", "other_by": "Torbert", "phi": 48, "psi": 70, "being": [59, -120], "ring": 4},
+    {"stage": "4", "name": "良心的", "other": "達成者", "other_by": "Torbert", "phi": 65, "psi": 88, "being": [77, -135], "ring": 5},
+    {"stage": "4/5", "name": "個人主義的", "other": "多元", "other_by": "Cook-Greuter", "phi": 77, "psi": 101, "being": [88, -145], "ring": 6},
+    {"stage": "5", "name": "自律的", "other": "戦略家", "other_by": "Torbert", "phi": 82, "psi": 117, "being": [99, -155], "ring": 7},
+    {"stage": "5/6", "name": "構成への気づき", "other": "自我への気づき", "other_by": "Cook-Greuter", "phi": 102, "psi": 132, "being": [117, -165], "ring": 8},
+    {"stage": "6", "name": "ユニティブ", "other": "", "other_by": "", "phi": 135, "psi": 180, "being": [170, -175], "ring": 9}
   ],
   "default_stage": "4",
-  "rings_note": "四つの輪を内から並べる。−i から i まで（0〜180）を十二の枠に分け、words の n 番目を n の枠の真ん中に置く。ただし 6（n=9）の語は 10.5 の位置に置き、6 を選ぶと 9〜12 の枠を目立たせる。1 の「眺められるもの」は原典に書かれていないので「—」。",
+  "rings_note": "四つの輪を内から並べる。−i から i まで（0〜180）を十二の枠に分ける。枠は 0 から数え（枠 0〜11、一つ 15 度）、words の n 番目（0 から）の語は枠 n の真ん中に置く。ただし 6（n=9）の語は枠 10 の真ん中（157.5 度）に置き、6 を選ぶと枠 9・10・11（135〜180 度）を目立たせる。1 の「眺められるもの」は、原典で自己への見方が「なし」（p.22）とされるので「—」。6 の「主な関心」は、原典では関心の対象より、経験への姿勢として書かれている（p.86）。",
   "rings": [
-    { "name": "私の中心", "words": ["未分化", "からだ", "意志と望み", "集団の期待", "外から見た特徴", "人生の主人", "いくつもの声", "まとまった自己", "流れる自己", "自我に中心なし"] },
-    { "name": "眺められるもの", "words": ["—", "体で言う気持ち", "洞察はまだ", "大まかな気持ち", "物のように自分", "動機と過去", "感情・身体・思考", "意味づけ", "思考と感情の習慣", "経験の目撃"] },
-    { "name": "他者の見え方", "words": ["生きるための源", "求めを満たす物", "競い合う者", "混ざり合う仲間", "自分と違う人", "志の似た人", "独自の見方の人", "系の中で結び合う", "分かりきれない人", "すべてと同一化"] },
-    { "name": "主な関心", "words": ["生存", "欲求の充足", "支配と優位", "所属", "人と違うこと", "目標の達成", "今を感じること", "自己実現", "理性と言葉の限界", "意志を離れる"] }
+    {"name": "私の中心", "words": ["未分化", "からだ", "意志と望み", "集団の期待", "外から見た特徴", "人生の主人", "いくつもの声", "まとまった自己", "流れる自己", "自我だけを中心にしない"]},
+    {"name": "眺められるもの", "words": ["—", "体で感じる気持ち", "洞察はまだ", "大まかな気持ち", "離れて見た自分", "動機と過去", "感情・身体・思考", "意味づけ", "思考と感情の習慣", "経験の目撃"]},
+    {"name": "他者の見え方", "words": ["生きるための源", "求めを満たす物", "競い合う者", "仲間とよそ者", "自分と違う人", "志の似た人", "独自の見方の人", "系の中で結び合う", "決めつけずに見る", "固有さと、生きものとの一体"]},
+    {"name": "主な関心", "words": ["生存", "欲求の充足", "支配と優位", "所属", "人と違うこと", "目標の達成", "今を感じること", "自己実現", "理性と言葉の限界", "力まずに経験を受け取る"]}
   ]
 }

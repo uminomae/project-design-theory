@@ -16,8 +16,8 @@
   var STAGES, RINGS, AROUND, AXES, DEFAULT;
 
   function load(d) {
-    /* 段階のボタン：[番号, Loevinger の名, もう一つの名, [φ, ψ, Being の外の端, Being の内の端, 輪の目立たせの番号]] */
-    STAGES = d.stages.map(function (g) { return [g.stage, g.loevinger, g.other, [g.phi, g.psi, g.being[0], g.being[1], g.ring]]; });
+    /* 段階のボタン：[番号, Cook-Greuter の名, もう一つの名, [φ, ψ, Being の外の端, Being の内の端, 輪の目立たせの番号]] */
+    STAGES = d.stages.map(function (g) { return [g.stage, g.name, g.other, [g.phi, g.psi, g.being[0], g.being[1], g.ring]]; });
     RINGS = d.rings.map(function (g) { return [g.name, g.words]; });
     AROUND = d.around.map(function (z) { return [z.angle, z.word]; });
     AXES = d.axes;
@@ -67,7 +67,7 @@
       '<div class="ssc__body">' +
       '<svg class="ssc__svg" viewBox="-560 -540 1010 1050" role="img" aria-label="自己と発達段階の円の図"></svg>' +
       '<div class="ssc__stages" role="group" aria-label="段階を選ぶ">' +
-      '<p class="ssc__stages-title">段階（Loevinger の名／Cook-Greuter が並べるもう一つの名）</p></div>' +
+      '<p class="ssc__stages-title">段階（Cook-Greuter の名／もう一つの名）</p></div>' +
       '</div>';
     var s = root.querySelector('svg'), r = root.querySelector('.ssc-f'), w = root.querySelector('.ssc-y'),
       k = root.querySelector('.ssc-k'), k2 = root.querySelector('.ssc-k2'), box = root.querySelector('.ssc__stages');
