@@ -3,9 +3,9 @@
   "page": "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
   "status": "試し（工事中）。語・値は変わることがある",
   "license": "MIT（https://github.com/uminomae/project-design-theory/blob/main/LICENSE）",
-  "authorship": "段階の名の日本語訳・四つの輪の語（原典の記述を Claude が縮めて訳したもの）と輪の名・φ・ψ・Being の値・6 の帯を 6.5〜7 の枠まで広げる描き方・名を置く角度、自己の帯の形と、同一化する相手・持つことの線の範囲（図 1−13 の値）は、pjdhiro の指示で Claude が仮に決めた。円の周りの語（around）は pjdhiro の指示で置いた語で、角度は Claude が決めた。軸の語（axes）は Claude の案を pjdhiro が選んだもので、縦の軸の語（上の「内側？」「小さい？」、下の「大きい？」「外側？」）は pjdhiro の指示で問いのまま置いた語。pjdhiro の言葉の引用は含まない。",
-  "source": "Cook-Greuter, S. R. (2013). Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making (prepublication version, revised Dec. 2013). https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf 。段階の名は p.6 の表 1 とその下の文、5/6 は p.77、6 は p.86 の節の見出し（5/6 と 6 が Loevinger の Integrated に代わる段階であることは p.52）。輪の語の頁は page の出典の段にある。",
-  "angle": "角度は度。円の下の −i を 0、左の −1 を 90、上の i を 180 とし、右の 1 の側は負の数で表す。",
+  "authorship": "段階の名の日本語訳・四つの輪の語（原典の記述を Claude が縮めて訳したもの）と輪の名・φ・ψ・Being の値・6 の帯を 6.5〜7 の枠まで広げる描き方・前の段階を含む線をどの段階から見せるか・名を置く角度、自己の帯の形と、同一化する相手・持つことの線の範囲（図 1−13 の値）は、pjdhiro の指示で Claude が仮に決めた。円の周りの語（around）は pjdhiro の指示で置いた語で、角度は Claude が決めた。軸の語（axes）は Claude の案を pjdhiro が選んだもので、縦の軸の語（上の「内側？」「小さい？」、下の「大きい？」「外側？」）は pjdhiro の指示で問いのまま置いた語。pjdhiro の言葉の引用は含まない。",
+  "source": "Cook-Greuter, S. R. (2013). Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making (prepublication version, revised Dec. 2013). https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf 。段階の名は p.6 の表 1 とその下の文と、節の見出し（1 は p.22、2/3 は p.24、4/5 は p.52、5/6 は p.75、6 は p.86）。4/5 の二つの現れ方は pp.56・59、5/6 の二つの現れ方と、2013 年の改訂で段階全体を Ego-aware と呼びたいとすることは p.77。5/6 と 6 が Loevinger の Integrated に代わる段階であることは p.52。輪の語の頁は page の出典の段にある。",
+  "angle": "角度は度。円の下の −i を 0、左の −1 を 90、上の i を 180 とし、右の 1 の側は負の数で表す。弧は、角度の小さい端から大きい端へ、角度が増える向きに描く（例：6 の being は −175 から 170 までの 345 度の弧で、短い側の 15 度ではない）。",
   "axes": {"horizontal": {"left": "自分", "right": "自分以外"}, "vertical": {"top": ["内側？", "小さい？"], "bottom": ["大きい？", "外側？"]}},
   "around": [
     {"angle": 155, "word": "深層心理"},
@@ -16,10 +16,10 @@
     {"angle": 10, "word": "皮膚、爪、髪"},
     {"angle": -45, "word": "他者、身近な世界"}
   ],
-  "stages_note": "name はクック＝グロイター（2013）が使う段階の名の訳（多くは Loevinger の名と同じ。3/4 の Self-conscious、5/6、6 の Unitive はクック＝グロイターの名）。other はもう一つの名で、other_by がその出どころ（Torbert＝トーバートの行為の論理の名、Cook-Greuter＝同じ段階のもう一つの現れ方としてクック＝グロイターが並べる名、空＝並べる名が無い・同じ名）。phi・psi は自己の帯の両端（境目 φ・ψ）の角度。being は Being の線の両端の角度で、[外の端, 内の端] の順。ring は、四つの輪に共通する、0 から数えた語の番号（words の何番目の語を目立たせるか）。 self_form は自己の帯の形（one＝一つ、two＝内と外の二面、several＝いくつもの声、mixed＝周りと混ざる、flowing＝流れる）。includes_previous は、前の段階を部分として含むこと（0 から φ までを淡い線で描く）。identify は同一化する相手の範囲（kind：fused＝溶け合う、mixed＝仲間と混ざる、bounded＝境目を保つ、joined＝系の中で結び合う、open＝境目が開く。from・to は角度）。own は持つことの範囲（style：own＝所有する、non-possessive＝所有しない愛）。null は原典に書かれていない所。",
+  "stages_note": "stages は十個で、原典の成人の九段階（2〜6）に、出発点として 1 を足したもの。name はクック＝グロイター（2013）が使う段階の名の訳（多くは Loevinger の名と同じ。3/4 の Self-conscious、5/6、6 の Unitive はクック＝グロイターの名）。5/6 は二つの現れ方を name と other に並べる。著者は 2013 年の改訂で、段階全体を Ego-aware（自我への気づき）と呼びたいとしている（p.77）。other はもう一つの名で、other_by がその出どころ（Torbert＝トーバートの行為の論理の名、Cook-Greuter＝同じ段階のもう一つの現れ方としてクック＝グロイターが並べる名、空＝並べる名が無い・同じ名・この図では省いた名〈6 のトーバートの名〉）。phi・psi は自己の帯の両端（境目 φ・ψ）の角度。being は Being の線の両端の角度で、[外の端, 内の端] の順。ring は、四つの輪に共通する、0 から数えた語の番号（words の何番目の語を目立たせるか）。 self_form は自己の帯の形（one＝一つ、two＝内と外の二面、several＝いくつもの声、mixed＝周りと混ざる、flowing＝流れる）。includes_previous は、前の段階を部分として含むこと（原典 p.8 では、どの段階も前の段階を含む。0 から φ までを淡い線で描くので、φ が 0 の 1・2 では線が見えない）。identify は、同一化や自他の境目についての原典の記述から選んだ例の範囲（kind：fused＝溶け合う、mixed＝仲間と混ざる、bounded＝境目を保つ、joined＝系の中で結び合う、open＝境目が開く。from・to は角度）。own は、物を持つことと、相手を所有しない関わりの例の範囲（style：own＝所有する、non-possessive＝所有しない愛）。null は、この図で例を選んでいない所。self_form の two・several・flowing も、原典で一部の人に見られるとされる自己の感じ方を例として描いたもの。",
   "stages": [
     {"stage": "1", "name": "共生的", "other": "", "other_by": "", "phi": -90, "psi": 15, "being": [-20, -90], "ring": 0, "self_form": "mixed", "includes_previous": false, "identify": {"kind": "fused", "from": -120, "to": 20}, "own": null},
-    {"stage": "2", "name": "衝動", "other": "", "other_by": "", "phi": 0, "psi": 21, "being": [8, -95], "ring": 1, "self_form": "one", "includes_previous": false, "identify": null, "own": {"from": -45, "to": 0, "style": "own"}},
+    {"stage": "2", "name": "衝動", "other": "", "other_by": "", "phi": 0, "psi": 21, "being": [8, -95], "ring": 1, "self_form": "one", "includes_previous": true, "identify": null, "own": {"from": -45, "to": 0, "style": "own"}},
     {"stage": "2/3", "name": "自己保護", "other": "日和見", "other_by": "Torbert", "phi": 2, "psi": 37, "being": [19, -100], "ring": 2, "self_form": "two", "includes_previous": true, "identify": null, "own": {"from": -50, "to": 0, "style": "own"}},
     {"stage": "3", "name": "順応", "other": "外交官", "other_by": "Torbert", "phi": 25, "psi": 52, "being": [38, -110], "ring": 3, "self_form": "mixed", "includes_previous": true, "identify": {"kind": "mixed", "from": -50, "to": 30}, "own": {"from": -70, "to": -50, "style": "own"}},
     {"stage": "3/4", "name": "自意識的", "other": "専門家", "other_by": "Torbert", "phi": 48, "psi": 70, "being": [59, -120], "ring": 4, "self_form": "one", "includes_previous": true, "identify": null, "own": null},
@@ -32,8 +32,8 @@
   "default_stage": "4",
   "rings_note": "四つの輪を内から並べる。−i から i まで（0〜180）を十二の枠に分ける。枠は 0 から数え（枠 0〜11、一つ 15 度）、words の n 番目（0 から）の語は枠 n の真ん中に置く。ただし 6（n=9）の語は枠 10 の真ん中（157.5 度）に置き、6 を選ぶと枠 9・10・11（135〜180 度）を目立たせる。1 の「眺められるもの」は、原典で自己への見方が「なし」（p.22）とされるので「—」。6 の「主な関心」は、原典では関心の対象より、経験への姿勢として書かれている（p.86）。",
   "rings": [
-    {"name": "私の中心", "words": ["未分化", "からだ", "意志と望み", "集団の期待", "外から見た特徴", "人生の主人", "いくつもの声", "まとまった自己", "流れる自己", "自我だけを中心にしない"]},
-    {"name": "眺められるもの", "words": ["—", "体で感じる気持ち", "洞察はまだ", "大まかな気持ち", "離れて見た自分", "動機と過去", "感情・身体・思考", "意味づけ", "思考と感情の習慣", "経験の目撃"]},
+    {"name": "私の中心", "words": ["未分化", "からだ", "意志と望み", "集団の期待", "外から見た特徴", "人生の主人", "いくつもの声", "まとまった自己", "流れる自己", "自我を中心としない"]},
+    {"name": "眺められるもの", "words": ["—", "身体感覚", "洞察はまだ", "大まかな気持ち", "離れて見た自分", "動機と過去", "感情・身体・思考", "意味づけ", "思考と感情の習慣", "経験の目撃"]},
     {"name": "他者の見え方", "words": ["生きるための源", "求めを満たす物", "競い合う者", "仲間とよそ者", "自分と違う人", "志の似た人", "独自の見方の人", "系の中で結び合う", "決めつけずに見る", "固有さと、生きものとの一体"]},
     {"name": "主な関心", "words": ["生存", "欲求の充足", "支配と優位", "所属", "人と違うこと", "目標の達成", "今を感じること", "自己実現", "理性と言葉の限界", "力まずに経験を受け取る"]}
   ]
