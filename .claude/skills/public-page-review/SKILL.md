@@ -47,7 +47,7 @@ description: 公開ページ（読み物・四つの入口・wiki・cs/as/ks の
 
 ## 2. 載せてはいけないもの（毎回）
 
-- [ ] 作業の印・内部連絡：照合中・判断が要る・司令塔が直す の節、Issue の番号、モデルの名前、生成の記録、`access_status`、進み具合の板（f870559・cdc4a4c・stance 2-7）
+- [ ] 作業の印・内部連絡：照合中・判断が要る・司令塔が直す の節、Issue の番号、モデルの名前、生成の記録、`access_status`、進み具合の板（f870559・cdc4a4c・stance 2-7）。モデルの名前の例外は、Love駆動開発の章「AI協働の進め方」の注記と、ChatGPT のレビューで直したページの頭の断り（`decisions.md` の行・2026-12-02）だけ
 - [ ] 道具の呼び出しの文字の残り（invoke・parameter の閉じタグ。b03be3d で正本と精読ノートの終わりに残り、公開ページに出ていた。check.sh が見る。2026-11-29 に、新しく作った正本と調べの記録の終わりに content の閉じタグが残り、develop に入った。check.sh の検査が git に入っていないファイルを見ていなかったので、`--untracked` を足した・理解負債は、昔からあったのか）
 - [ ] 今までの repo の名前と URL（project-design・creation-space・awareness-space・kesson-space。meta・llms.txt・aria の文言・テストの例も。aed76ee・7ba5240・607202a・ae86a76）
 - [ ] 読者が開けないリンク：非公開のアーカイブの Issue、claude.ai のアーティファクト（8adbbb4・3d97f55・stance 2-7）
