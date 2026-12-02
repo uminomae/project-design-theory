@@ -182,7 +182,7 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 <div class="ssc" data-self-stage-circle></div>
 
-図の読み方と、Claude が仮に決めたところ（輪の語の訳・角度の値など）は、[自己と発達段階の円（試し）](self-stage-circle.html)にあります。
+図の読み方と、Claude が仮に決めたところ（輪の語の訳・角度の値など）は、[能動・受動と Falling を、発達の円に置く（試し）](self-stage-circle.html)にあります。
 
 <!--REF:発達-->
 

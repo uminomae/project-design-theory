@@ -795,7 +795,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 自己と発達段階の円（試し・工事中）。図は src/self-stage-circle.js。精神の発達段階とはにも埋め込む（pjdhiro 2026-12-02）
+        # 能動・受動と Falling を、発達の円に置く（試し・工事中。旧題 自己と発達段階の円）。図は src/self-stage-circle.js。精神の発達段階とはにも埋め込む（pjdhiro 2026-12-02）
         ROOT / "knowledge/research/self-stage-circle/READER-self-stage-circle.md",
         ROOT / "scripts/reader-self-stage-circle-template.html",
         ROOT / "reader/self-stage-circle.html",

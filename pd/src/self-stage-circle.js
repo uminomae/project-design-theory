@@ -1,4 +1,4 @@
-/* 自己と発達段階の円（試し）
+/* 能動・受動と Falling を、発達の円に置く（試し）
    独立ページ reader/self-stage-circle.html と、精神の発達段階とは（reader/developmental-stages.html）の両方で、
    <div class="ssc" data-self-stage-circle></div> の中に図を描く。
    元は pjdhiro と組んだ作業用の図（図 1−17・2026-12-02）。公開にあたって、軸の語（自分／自分以外・内側／外側）を足し、
@@ -64,7 +64,7 @@
     root.innerHTML =
       '<div class="ssc__bar"><button type="button" class="ssc__zoom" aria-expanded="false">拡大して見る</button></div>' +
       '<div class="ssc__body">' +
-      '<svg class="ssc__svg" viewBox="-560 -540 1010 1050" role="img" aria-label="自己と発達段階の円の図"></svg>' +
+      '<svg class="ssc__svg" viewBox="-560 -540 1010 1050" role="img" aria-label="能動・受動と Falling を発達の円に置いた図"></svg>' +
       '<div class="ssc__stages" role="group" aria-label="段階を選ぶ">' +
       '<p class="ssc__stages-title">段階（Cook-Greuter の名／もう一つの名）</p></div>' +
       '</div>';
@@ -174,7 +174,7 @@
       document.body.appendChild(root);
       root.classList.add('is-modal');
       root.setAttribute('role', 'dialog'); root.setAttribute('aria-modal', 'true');
-      root.setAttribute('aria-label', '自己と発達段階の円（拡大）');
+      root.setAttribute('aria-label', '能動・受動と Falling の円（拡大）');
       document.documentElement.style.overflow = 'hidden';
       zoom.textContent = '閉じる'; zoom.setAttribute('aria-expanded', 'true');
       document.addEventListener('keydown', onKey);

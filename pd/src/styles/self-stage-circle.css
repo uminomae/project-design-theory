@@ -1,4 +1,4 @@
-/* 自己と発達段階の円（src/self-stage-circle.js が描く）。地は白にして、作業用の図と同じ色で見せる */
+/* 能動・受動と Falling を、発達の円に置く図（src/self-stage-circle.js が描く）。地は白にして、作業用の図と同じ色で見せる */
 .ssc {
   background: #fff;
   color: #17211f;
