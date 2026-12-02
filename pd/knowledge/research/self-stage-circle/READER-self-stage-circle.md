@@ -97,6 +97,8 @@ pjdhiro は、Falling と Doing の違いを、問いの形で置いています
 
 ## 参考
 
+<!--OPEN-->
+
 <figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/vGJTaP6anOU" title="Can't Help Falling In Love（Official Audio・Elvis Presley）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>音源「<a href="https://www.youtube.com/watch?v=vGJTaP6anOU">Can't Help Falling In Love (Official Audio)</a>」（Elvis Presley・ElvisPresleyVEVO・YouTube）</figcaption></figure>
 
 ## 関連
