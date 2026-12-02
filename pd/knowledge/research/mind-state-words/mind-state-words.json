@@ -719,6 +719,167 @@
       "term": "構想",
       "stage": "construct-aware",
       "ja": "構想を、人が作った物語として見る。そう見ていることが、人と通じ合えないおそれに結びつくのかもしれない"
+    },
+    {
+      "id": "comprehension-debt-self-protective",
+      "page": "comprehension-debt",
+      "term": "負債",
+      "stage": "self-protective",
+      "ja": "借りることは、相手に握られることとして感じられるのかもしれない。借りるなら、目の前で得るための手立てとして"
+    },
+    {
+      "id": "comprehension-debt-conformist",
+      "page": "comprehension-debt",
+      "term": "負債",
+      "stage": "conformist",
+      "ja": "返さないことが、仲間から外れることとして、まず負の面で受け取られるのかもしれない"
+    },
+    {
+      "id": "comprehension-debt-expert",
+      "page": "comprehension-debt",
+      "term": "負債",
+      "stage": "expert",
+      "ja": "負債は、自分の腕の正しさに付いた傷として、直すべき誤りに見えるのかもしれない"
+    },
+    {
+      "id": "comprehension-debt-achiever",
+      "page": "comprehension-debt",
+      "term": "負債",
+      "stage": "achiever",
+      "ja": "目標に届くための梃子として、正の面が先に見えるのかもしれない。同時に、統制を失うおそれから、返す計画で縛ろうとするのかもしれない"
+    },
+    {
+      "id": "comprehension-debt-pluralist",
+      "page": "comprehension-debt",
+      "term": "負債",
+      "stage": "pluralist",
+      "ja": "誰が負い、誰が払うのかという関係として、借りる側と貸す側の両方から見えるのかもしれない"
+    },
+    {
+      "id": "comprehension-debt-strategist",
+      "page": "comprehension-debt",
+      "term": "負債",
+      "stage": "strategist",
+      "ja": "返す面と進む面を両方持ったまま、どの負債をどれだけ負うかを選ぶ形として見えるのかもしれない"
+    },
+    {
+      "id": "comprehension-debt-construct-aware",
+      "page": "comprehension-debt",
+      "term": "負債",
+      "stage": "construct-aware",
+      "ja": "負債という語そのものを、借金のたとえから名が渡ってきた、人が作った言葉として見るのかもしれない"
+    },
+    {
+      "id": "psychological-safety-self-protective",
+      "page": "psychological-safety",
+      "term": "「心理的安全性を高めよう」",
+      "stage": "self-protective",
+      "ja": "自分が責められない、罰されないこと。言ったことで自分が不利にならないこと",
+      "title": "「心理的安全性を高めよう」の聞こえ方（推測）"
+    },
+    {
+      "id": "psychological-safety-conformist",
+      "page": "psychological-safety",
+      "term": "「心理的安全性を高めよう」",
+      "stage": "conformist",
+      "ja": "みんなで仲良くし、仲間外れにしないこと。波風を立てず、角の立つことは言わないこと",
+      "title": "「心理的安全性を高めよう」の聞こえ方（推測）"
+    },
+    {
+      "id": "psychological-safety-expert",
+      "page": "psychological-safety",
+      "term": "「心理的安全性を高めよう」",
+      "stage": "expert",
+      "ja": "自分の専門や判断を否定されないこと。分かっていない人に口を出されないこと",
+      "title": "「心理的安全性を高めよう」の聞こえ方（推測）"
+    },
+    {
+      "id": "psychological-safety-achiever",
+      "page": "psychological-safety",
+      "term": "「心理的安全性を高めよう」",
+      "stage": "achiever",
+      "ja": "成果に口を出されないこと。成果を上げるために高める手段",
+      "title": "「心理的安全性を高めよう」の聞こえ方（推測）"
+    },
+    {
+      "id": "psychological-safety-pluralist",
+      "page": "psychological-safety",
+      "term": "「心理的安全性を高めよう」",
+      "stage": "pluralist",
+      "ja": "一つの正解を押しつけられないこと。上からの「高めよう」という号令そのものが、押しつけに聞こえることもある",
+      "title": "「心理的安全性を高めよう」の聞こえ方（推測）"
+    },
+    {
+      "id": "psychological-safety-strategist",
+      "page": "psychological-safety",
+      "term": "「心理的安全性を高めよう」",
+      "stage": "strategist",
+      "ja": "異論や失敗を、学びと変化の材料として出し合えること",
+      "title": "「心理的安全性を高めよう」の聞こえ方（推測）"
+    },
+    {
+      "id": "psychological-safety-construct-aware",
+      "page": "psychological-safety",
+      "term": "「心理的安全性を高めよう」",
+      "stage": "construct-aware",
+      "ja": "言葉にしきれないことも、決めつけずに受け止め合えること",
+      "title": "「心理的安全性を高めよう」の聞こえ方（推測）"
+    },
+    {
+      "id": "psychological-safety-policy-self-protective",
+      "page": "psychological-safety",
+      "term": "施策やルール",
+      "stage": "self-protective",
+      "ja": "罰と監視で守らせる規則。破った人を探す仕組み",
+      "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
+    },
+    {
+      "id": "psychological-safety-policy-conformist",
+      "page": "psychological-safety",
+      "term": "施策やルール",
+      "stage": "conformist",
+      "ja": "「みんなで仲良く」「波風を立てない」を正解とするルール。異論を、和を乱すものとして扱う",
+      "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
+    },
+    {
+      "id": "psychological-safety-policy-expert",
+      "page": "psychological-safety",
+      "term": "施策やルール",
+      "stage": "expert",
+      "ja": "一つの正しい手順やチェックリストとしての施策。手順どおりかで評価する",
+      "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
+    },
+    {
+      "id": "psychological-safety-policy-achiever",
+      "page": "psychological-safety",
+      "term": "施策やルール",
+      "stage": "achiever",
+      "ja": "成果を上げるための指標としての施策。数値の目標を置いて高める",
+      "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
+    },
+    {
+      "id": "psychological-safety-policy-pluralist",
+      "page": "psychological-safety",
+      "term": "施策やルール",
+      "stage": "pluralist",
+      "ja": "全員の声を等しく聞く場づくり。決めることや評価することが止まりやすい",
+      "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
+    },
+    {
+      "id": "psychological-safety-policy-strategist",
+      "page": "psychological-safety",
+      "term": "施策やルール",
+      "stage": "strategist",
+      "ja": "場面に合わせて形を変える施策。異論を、決めるための材料にする仕組み",
+      "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
+    },
+    {
+      "id": "psychological-safety-policy-construct-aware",
+      "page": "psychological-safety",
+      "term": "施策やルール",
+      "stage": "construct-aware",
+      "ja": "正解を置かない施策。言葉にしにくいものを残す余地",
+      "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
     }
   ],
   "tables": {
@@ -735,7 +896,7 @@
           "key": "fear"
         },
         {
-          "head": "見え方（推測）",
+          "head": "感じ方（推測）",
           "type": "reading"
         }
       ],
@@ -975,6 +1136,866 @@
             "text": "主な不安は、ほとんど誰にも理解されないこと。そうおそれること自体が傲慢ではないか、という不安（p.85）"
           },
           "reading": "kousou-construct-aware"
+        }
+      ]
+    },
+    "comprehension-debt": {
+      "page_check": "cell",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage"
+        },
+        {
+          "head": "不安とおそれ（原典）",
+          "type": "items",
+          "key": "fear"
+        },
+        {
+          "head": "負債（推測）",
+          "type": "reading",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "fear": {
+            "items": [
+              "sp-main"
+            ],
+            "text": "滅ぼされること、隷属させられること（p.27）"
+          },
+          "reading": "comprehension-debt-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "fear": {
+            "items": [
+              "conf-main",
+              "conf-main-2"
+            ],
+            "text": "属せないこと、追い出されること。大事な人や仲間に見捨てられること（p.34）"
+          },
+          "reading": "comprehension-debt-conformist"
+        },
+        {
+          "stage": "expert",
+          "fear": {
+            "items": [
+              "ex-main",
+              "ex-main-3"
+            ],
+            "text": "見つけたばかりの自分らしさを失うこと。人の見方に開くと、いまの確かさを失うこと（p.40）"
+          },
+          "reading": "comprehension-debt-expert"
+        },
+        {
+          "stage": "achiever",
+          "fear": {
+            "items": [
+              "ach-dep"
+            ],
+            "text": "目標や理想を果たせないこと。統制と自律を失うおそれ（p.50）"
+          },
+          "reading": "comprehension-debt-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "fear": {
+            "items": [
+              "pl-dep-a",
+              "pl-text"
+            ],
+            "text": "世の求めで、達成者の競争へ吸い戻されるおそれ（p.58）。一方的と見られるおそれ（p.59）"
+          },
+          "reading": "comprehension-debt-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "fear": {
+            "items": [
+              "st-main",
+              "st-main-3",
+              "st-main-4"
+            ],
+            "text": "自分の可能性を果たせないこと。原理に沿って生きられないこと。勇気を失うこと（p.72）"
+          },
+          "reading": "comprehension-debt-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "構成への気づき以降",
+          "fear": {
+            "items": [
+              "ca-main"
+            ],
+            "text": "ほとんど誰にも理解されないこと（p.85）"
+          },
+          "reading": "comprehension-debt-construct-aware"
+        }
+      ]
+    },
+    "developmental-stages": {
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage"
+        },
+        {
+          "head": "不安とおそれ",
+          "type": "items",
+          "key": "fear"
+        },
+        {
+          "head": "防衛",
+          "type": "items",
+          "key": "defense"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "fear": {
+            "items": [
+              "sp-main"
+            ],
+            "text": "消されること、隷属させられること"
+          },
+          "defense": {
+            "items": [
+              "sp-def"
+            ],
+            "text": "人のせいにする。空想、行動化、投影"
+          }
+        },
+        {
+          "stage": "conformist",
+          "fear": {
+            "items": [
+              "conf-main",
+              "conf-main-2"
+            ],
+            "text": "集団に属せないこと、大切な人や集団に見捨てられること"
+          },
+          "defense": {
+            "items": [
+              "conf-def"
+            ],
+            "text": "問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける"
+          }
+        },
+        {
+          "stage": "expert",
+          "fear": {
+            "items": [
+              "ex-main"
+            ],
+            "text": "手に入れたばかりの特別さを失うこと"
+          },
+          "defense": {
+            "items": [
+              "ex-def"
+            ],
+            "text": "知性化、合理化、言い逃れ。構造や道具や他人の無能のせいにする"
+          }
+        },
+        {
+          "stage": "achiever",
+          "fear": {
+            "items": [
+              "ach-fear",
+              "ach-fear-2"
+            ],
+            "text": "依存や服従の枠へ引き戻されること。前進と統制を失うこと"
+          },
+          "defense": {
+            "items": [
+              "ach-def"
+            ],
+            "text": "知性化、合理化、影の抑え込み"
+          }
+        },
+        {
+          "stage": "pluralist",
+          "fear": {
+            "items": [
+              "pl-box"
+            ],
+            "text": "慣習の枠へ引き戻されること"
+          },
+          "defense": {
+            "items": [
+              "pl-def"
+            ],
+            "text": "皮肉とニヒリズム"
+          }
+        },
+        {
+          "stage": "strategist",
+          "fear": {
+            "items": [
+              "st-main",
+              "st-main-3"
+            ],
+            "text": "自分の可能性を果たせないこと。普遍的な原理に背くこと"
+          },
+          "defense": {
+            "items": [
+              "st-def"
+            ],
+            "text": "主に、抑制、肯定的な捉え直し、利他、敵意のないユーモア"
+          }
+        },
+        {
+          "stage": "construct-aware",
+          "label": "構成への気づき以降",
+          "fear": {
+            "items": [
+              "ca-main"
+            ],
+            "text": "ほとんど誰にも理解されないこと"
+          },
+          "defense": {
+            "items": [
+              "ca-def"
+            ],
+            "text": "昇華、敵意のないユーモア、括弧に入れる"
+          }
+        }
+      ]
+    },
+    "psychological-safety-top": {
+      "page": "psychological-safety",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage"
+        },
+        {
+          "head": "いちばん脅威に見えるもの（不安とおそれ）",
+          "type": "items",
+          "key": "fear"
+        },
+        {
+          "head": "「心理的安全性を高めよう」がどう聞こえやすいか（Claude の整理）",
+          "type": "reading",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "fear": {
+            "items": [
+              "sp-main"
+            ],
+            "text": "消されること、隷属させられること"
+          },
+          "reading": "psychological-safety-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "fear": {
+            "items": [
+              "conf-main",
+              "conf-main-2"
+            ],
+            "text": "集団に属せないこと、大切な人や集団に見捨てられること"
+          },
+          "reading": "psychological-safety-conformist"
+        },
+        {
+          "stage": "expert",
+          "fear": {
+            "items": [
+              "ex-main"
+            ],
+            "text": "手に入れたばかりの特別さを失うこと"
+          },
+          "reading": "psychological-safety-expert"
+        },
+        {
+          "stage": "achiever",
+          "fear": {
+            "items": [
+              "ach-fear",
+              "ach-fear-2"
+            ],
+            "text": "依存や服従の枠へ引き戻されること。前進と統制を失うこと"
+          },
+          "reading": "psychological-safety-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "fear": {
+            "items": [
+              "pl-box"
+            ],
+            "text": "慣習の枠へ引き戻されること"
+          },
+          "reading": "psychological-safety-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "fear": {
+            "items": [
+              "st-main",
+              "st-main-3"
+            ],
+            "text": "自分の可能性を果たせないこと。普遍的な原理に背くこと"
+          },
+          "reading": "psychological-safety-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "構成への気づき以降",
+          "fear": {
+            "items": [
+              "ca-main"
+            ],
+            "text": "ほとんど誰にも理解されないこと"
+          },
+          "reading": "psychological-safety-construct-aware"
+        }
+      ]
+    },
+    "psychological-safety-all": {
+      "page": "psychological-safety",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage"
+        },
+        {
+          "head": "不安とおそれ",
+          "type": "items",
+          "key": "fear"
+        },
+        {
+          "head": "防衛",
+          "type": "items",
+          "key": "defense"
+        },
+        {
+          "head": "引き寄せられる組織",
+          "type": "text",
+          "key": "org"
+        },
+        {
+          "head": "「心理的安全性を高めよう」がどう聞こえやすいか（Claude の整理）",
+          "type": "reading",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "fear": {
+            "items": [
+              "sp-main"
+            ],
+            "text": "消されること、隷属させられること"
+          },
+          "defense": {
+            "items": [
+              "sp-def"
+            ],
+            "text": "人のせいにする。空想、行動化、投影"
+          },
+          "org": "—",
+          "reading": "psychological-safety-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "fear": {
+            "items": [
+              "conf-main",
+              "conf-main-2"
+            ],
+            "text": "集団に属せないこと、大切な人や集団に見捨てられること"
+          },
+          "defense": {
+            "items": [
+              "conf-def"
+            ],
+            "text": "問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける"
+          },
+          "org": "明確な同一性と階層のある組織。指示と導きを好む。命令と統制の軍",
+          "reading": "psychological-safety-conformist"
+        },
+        {
+          "stage": "expert",
+          "fear": {
+            "items": [
+              "ex-main"
+            ],
+            "text": "手に入れたばかりの特別さを失うこと"
+          },
+          "defense": {
+            "items": [
+              "ex-def"
+            ],
+            "text": "知性化、合理化、言い逃れ。構造や道具や他人の無能のせいにする"
+          },
+          "org": "技術者、官僚、各種の専門職",
+          "reading": "psychological-safety-expert"
+        },
+        {
+          "stage": "achiever",
+          "fear": {
+            "items": [
+              "ach-fear",
+              "ach-fear-2"
+            ],
+            "text": "依存や服従の枠へ引き戻されること。前進と統制を失うこと"
+          },
+          "defense": {
+            "items": [
+              "ach-def"
+            ],
+            "text": "知性化、合理化、影の抑え込み"
+          },
+          "org": "—",
+          "reading": "psychological-safety-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "fear": {
+            "items": [
+              "pl-box"
+            ],
+            "text": "慣習の枠へ引き戻されること"
+          },
+          "defense": {
+            "items": [
+              "pl-def"
+            ],
+            "text": "皮肉とニヒリズム"
+          },
+          "org": "—",
+          "reading": "psychological-safety-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "fear": {
+            "items": [
+              "st-main",
+              "st-main-3"
+            ],
+            "text": "自分の可能性を果たせないこと。普遍的な原理に背くこと"
+          },
+          "defense": {
+            "items": [
+              "st-def"
+            ],
+            "text": "主に、抑制、肯定的な捉え直し、利他、敵意のないユーモア"
+          },
+          "org": "—",
+          "reading": "psychological-safety-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "構成への気づき以降",
+          "fear": {
+            "items": [
+              "ca-main"
+            ],
+            "text": "ほとんど誰にも理解されないこと"
+          },
+          "defense": {
+            "items": [
+              "ca-def"
+            ],
+            "text": "昇華、敵意のないユーモア、括弧に入れる"
+          },
+          "org": "—",
+          "reading": "psychological-safety-construct-aware"
+        }
+      ]
+    },
+    "psychological-safety-policy": {
+      "page": "psychological-safety",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage"
+        },
+        {
+          "head": "何が脅威に見えるか（クック＝グロイター）",
+          "type": "items",
+          "key": "fear"
+        },
+        {
+          "head": "どう心を守るか（クック＝グロイター）",
+          "type": "items",
+          "key": "defense"
+        },
+        {
+          "head": "規則や正しさとの関わり（クック＝グロイター）",
+          "type": "text",
+          "key": "rules"
+        },
+        {
+          "head": "施策やルールがなりやすい形（Claude の整理）",
+          "type": "reading",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "fear": {
+            "items": [
+              "sp-main"
+            ],
+            "text": "消されること、隷属させられること"
+          },
+          "defense": {
+            "items": [
+              "sp-def"
+            ],
+            "text": "人のせいにする。空想、行動化、投影"
+          },
+          "rules": "規則は知っているが、目先の得のためか、罰を避けるために守る",
+          "reading": "psychological-safety-policy-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "fear": {
+            "items": [
+              "conf-main",
+              "conf-main-2"
+            ],
+            "text": "集団に属せないこと、大切な人や集団に見捨てられること"
+          },
+          "defense": {
+            "items": [
+              "conf-def"
+            ],
+            "text": "問題を否認し、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける"
+          },
+          "rules": "規則を取り込み、問わずに従う。正しいか間違いかの二つに分け、自分たちのやり方を正しいと見る",
+          "reading": "psychological-safety-policy-conformist"
+        },
+        {
+          "stage": "expert",
+          "fear": {
+            "items": [
+              "ex-main"
+            ],
+            "text": "手に入れたばかりの特別さを失うこと"
+          },
+          "defense": {
+            "items": [
+              "ex-def"
+            ],
+            "text": "知性化、合理化、言い逃れ。構造や道具や他人の無能のせいにする"
+          },
+          "rules": "自分のやり方を唯一の正しいやり方と見て、手順を完璧にしようとする",
+          "reading": "psychological-safety-policy-expert"
+        },
+        {
+          "stage": "achiever",
+          "fear": {
+            "items": [
+              "ach-fear",
+              "ach-fear-2"
+            ],
+            "text": "依存や服従の枠へ引き戻されること。前進と統制を失うこと"
+          },
+          "defense": {
+            "items": [
+              "ach-def"
+            ],
+            "text": "知性化、合理化、影の抑え込み"
+          },
+          "rules": "目標や理想のためなら、理由を添えて規則を曲げ、破る",
+          "reading": "psychological-safety-policy-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "fear": {
+            "items": [
+              "pl-box"
+            ],
+            "text": "慣習の枠へ引き戻されること"
+          },
+          "defense": {
+            "items": [
+              "pl-def"
+            ],
+            "text": "皮肉とニヒリズム"
+          },
+          "rules": "どの見方も等しく、確かに評価できる場所は無いと見る。序列を抑圧と見やすく、決めることが止まりやすい",
+          "reading": "psychological-safety-policy-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "fear": {
+            "items": [
+              "st-main",
+              "st-main-3"
+            ],
+            "text": "自分の可能性を果たせないこと。普遍的な原理に背くこと"
+          },
+          "defense": {
+            "items": [
+              "st-def"
+            ],
+            "text": "主に、抑制、肯定的な捉え直し、利他、敵意のないユーモア"
+          },
+          "rules": "偏った判断と賢い見極めを分け、評価し選ぶことを欠かせないと見る。いくつもの見方を比べてまとめる",
+          "reading": "psychological-safety-policy-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "構成への気づき以降",
+          "fear": {
+            "items": [
+              "ca-main"
+            ],
+            "text": "ほとんど誰にも理解されないこと"
+          },
+          "defense": {
+            "items": [
+              "ca-def"
+            ],
+            "text": "昇華、敵意のないユーモア、括弧に入れる"
+          },
+          "rules": "良い・悪いを自動で判断する癖そのものに気づく",
+          "reading": "psychological-safety-policy-construct-aware"
+        }
+      ]
+    },
+    "anxiety": {
+      "page_check": "label",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage"
+        },
+        {
+          "head": "不安とおそれ",
+          "type": "items",
+          "key": "fear"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "label": "自己保護（p.27）",
+          "fear": {
+            "items": [
+              "sp-main"
+            ],
+            "text": "消されること、隷属させられること"
+          }
+        },
+        {
+          "stage": "conformist",
+          "label": "順応（p.34）",
+          "fear": {
+            "items": [
+              "conf-main",
+              "conf-main-2"
+            ],
+            "text": "属せないこと、追い出されること。大切な人や集団に認められなくなること"
+          }
+        },
+        {
+          "stage": "expert",
+          "label": "専門家（pp.39–40）",
+          "fear": {
+            "items": [
+              "ex-main",
+              "ex-main-3"
+            ],
+            "text": "やっと手に入れた特別さを失うこと。他人の見方に開くと確かさを失うこと"
+          }
+        },
+        {
+          "stage": "achiever",
+          "label": "達成者（pp.49–50）",
+          "fear": {
+            "items": [
+              "ach-fear",
+              "ach-fear-2"
+            ],
+            "text": "依存と服従へ引き戻されること。前進と統制を失うこと"
+          }
+        },
+        {
+          "stage": "pluralist",
+          "label": "多元（pp.53・58–59）",
+          "fear": {
+            "items": [
+              "pl-box"
+            ],
+            "text": "慣習の枠へ引き戻されること"
+          }
+        },
+        {
+          "stage": "strategist",
+          "label": "戦略家（pp.71–72）",
+          "fear": {
+            "items": [
+              "st-main",
+              "st-main-3"
+            ],
+            "text": "自分の可能性を果たせないこと。何より大切にしている普遍的な原理に沿って生きられないこと"
+          }
+        },
+        {
+          "stage": "construct-aware",
+          "label": "構成への気づき（pp.84–85）",
+          "fear": {
+            "items": [
+              "ca-main"
+            ],
+            "text": "ほとんど誰にも理解されないこと"
+          }
+        }
+      ]
+    },
+    "intrinsic-motivation": {
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage"
+        },
+        {
+          "head": "不安とおそれ",
+          "type": "items",
+          "key": "fear"
+        },
+        {
+          "head": "防衛",
+          "type": "items",
+          "key": "defense"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "fear": {
+            "items": [
+              "sp-main"
+            ],
+            "text": "消されること、従わされること"
+          },
+          "defense": {
+            "items": [
+              "sp-def"
+            ],
+            "text": "他人のせいにする。空想、行動化、投影"
+          }
+        },
+        {
+          "stage": "conformist",
+          "fear": {
+            "items": [
+              "conf-main",
+              "conf-main-2"
+            ],
+            "text": "集団に属せないこと、大切な人や集団に見捨てられること"
+          },
+          "defense": {
+            "items": [
+              "conf-def"
+            ],
+            "text": "問題を否認し、言い換え、白く塗る。葛藤を避ける"
+          }
+        },
+        {
+          "stage": "expert",
+          "fear": {
+            "items": [
+              "ex-main"
+            ],
+            "text": "手に入れたばかりの特別さを失うこと"
+          },
+          "defense": {
+            "items": [
+              "ex-def"
+            ],
+            "text": "知性化、合理化、言い逃れ"
+          }
+        },
+        {
+          "stage": "achiever",
+          "fear": {
+            "items": [
+              "ach-fear",
+              "ach-fear-2"
+            ],
+            "text": "依存や服従の枠へ引き戻されること。前進と統制を失うこと"
+          },
+          "defense": {
+            "items": [
+              "ach-def"
+            ],
+            "text": "知性化、合理化、影の抑え込み"
+          }
+        },
+        {
+          "stage": "pluralist",
+          "fear": {
+            "items": [
+              "pl-box"
+            ],
+            "text": "慣習の枠へ引き戻されること"
+          },
+          "defense": {
+            "items": [
+              "pl-def"
+            ],
+            "text": "皮肉とニヒリズム"
+          }
+        },
+        {
+          "stage": "strategist",
+          "fear": {
+            "items": [
+              "st-main",
+              "st-main-3"
+            ],
+            "text": "自分の可能性を果たせないこと。普遍的な原理に背くこと"
+          },
+          "defense": {
+            "items": [
+              "st-def"
+            ],
+            "text": "主に成熟した防衛（抑制、肯定的な捉え直し、利他、敵意のないユーモア）"
+          }
+        },
+        {
+          "stage": "construct-aware",
+          "label": "構成への気づき以降",
+          "fear": {
+            "items": [
+              "ca-main"
+            ],
+            "text": "ほとんど誰にも理解されないこと"
+          },
+          "defense": {
+            "items": [
+              "ca-def"
+            ],
+            "text": "成熟した防衛（昇華、敵意のないユーモア、括弧に入れる）"
+          }
         }
       ]
     }

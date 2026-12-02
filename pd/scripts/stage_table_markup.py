@@ -33,7 +33,24 @@ def _pages(s):
     return out
 
 
-def _cell_items(cell, data, end, stage_note, where=""):
+def _ids(cell):
+    return cell["items"] if isinstance(cell, dict) else cell
+
+
+def _span(tok):
+    a, _, b = tok.partition("–")
+    return int(a), int(b or a)
+
+
+def _check_within(label, pages, where):
+    spans = [_span(t) for t in _pages(label)]
+    for p in pages:
+        lo, hi = _span(p)
+        if not any(a <= lo and hi <= b for a, b in spans):
+            raise ValueError(f"{where}: 記述の頁 {p} が、段階の欄の頁 {label} の中に無い")
+
+
+def _cell_items(cell, data, end, stage_note, where="", check_pages=True):
     items = {it["id"]: it for it in data["items"]}
     if isinstance(cell, dict):
         ids, text = cell["items"], cell.get("text")
@@ -42,6 +59,8 @@ def _cell_items(cell, data, end, stage_note, where=""):
     for i in ids:
         if i not in items:
             raise KeyError(f"{where}: 無い記述の id {i}")
+    if text is not None and not check_pages:
+        return text
     if text is not None:
         want = {items[i]["page"] for i in ids}
         got = _pages(text)
@@ -73,21 +92,33 @@ def table_md(name, data):
     end = spec.get("end", "")
     lines = ["| " + " | ".join(c["head"] for c in spec["columns"]) + " |",
              "|" + "---|" * len(spec["columns"])]
+    page = spec.get("page", name)
+    check = spec.get("page_check", "cell")
+    items = {it["id"]: it for it in data["items"]}
     for row in spec["rows"]:
         st = stages[row["stage"]]
         cells = []
         for col in spec["columns"]:
+            where = f"{name} の {row['stage']} の {col.get('key', col['type'])}"
             if col["type"] == "stage":
-                cells.append(row.get("label", st["ja"]))
+                label = row.get("label", st["ja"])
+                if check == "label":
+                    # 段階の欄に頁を書く表（不安とは）：結んだ記述の頁が、欄の頁の中に入っているか
+                    _check_within(label, [items[i]["page"] for c in spec["columns"] if c["type"] == "items"
+                                          for i in _ids(row.get(c["key"], []))], where)
+                cells.append(label)
             elif col["type"] == "items":
                 note = st.get("note") if col["key"] == "fear" else None
-                cells.append(_cell_items(row.get(col["key"], []), data, end, note,
-                                         f"{name} の {row['stage']} の {col['key']}"))
+                cells.append(_cell_items(row.get(col["key"], []), data, end, note, where,
+                                         check_pages=(check == "cell")))
             elif col["type"] == "reading":
-                r = readings[row["reading"]]
-                if r["page"] != name or r["stage"] != row["stage"]:
+                r = readings[row[col.get("key", "reading")]]
+                if r["page"] != page or r["stage"] != row["stage"]:
                     raise ValueError(f"reading {r['id']} は {name} の {row['stage']} の行のものではない")
                 cells.append(r["ja"])
+            elif col["type"] == "text":
+                # まだ原典の記述に結んでいない列（組織・規則 など）。文だけをページごとに持つ
+                cells.append(row[col["key"]])
             else:
                 raise ValueError(f"unknown column type {col['type']!r}")
         for c in cells:
@@ -98,7 +129,13 @@ def table_md(name, data):
 
 
 SUMMARY = "<!--MIND-STATE-SUMMARY-->"
-PAGE_TITLES = {"susumekata": "プロジェクトデザイン概論", "kousou": "構想とは"}
+
+
+def _page_title(page):
+    """読み物の題は、正本 md の頭の「# 題」から取る（ここに題を写さない）"""
+    p = DATA.parents[1] / page / f"READER-{page}.md"
+    first = p.read_text(encoding="utf-8").split("\n", 1)[0]
+    return first[2:].strip() if first.startswith("# ") else page
 
 
 def summary_md(data):
@@ -127,10 +164,11 @@ def summary_md(data):
         if (r["page"], r["term"]) not in terms:
             terms.append((r["page"], r["term"]))
     for page, term in terms:
-        rows = [f"| {stages[r['stage']]['ja']} | {r['ja']} |" for r in data["readings"]
-                if r["page"] == page and r["term"] == term]
-        title = PAGE_TITLES.get(page, page)
-        out += [f"<details><summary>「{term}」の受け取られ方（推測）</summary>", "",
+        rs = [r for r in data["readings"] if r["page"] == page and r["term"] == term]
+        rows = [f"| {stages[r['stage']]['ja']} | {r['ja']} |" for r in rs]
+        title = _page_title(page)
+        head = rs[0].get("title") or f"「{term}」の受け取られ方（推測）"
+        out += [f"<details><summary>{head}</summary>", "",
                 f"「[{title}]({page}.html)」の段階の表の、推測の列です。", "",
                 '<div class="tablefit cols-2">', "", "| 段階 | 受け取られ方（推測） |", "|---|---|", *rows, "",
                 "</div>", "", "</details>", ""]
