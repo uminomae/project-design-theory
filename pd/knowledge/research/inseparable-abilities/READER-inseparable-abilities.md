@@ -144,19 +144,27 @@
 
 日本のものづくりの場では、同じ区別が、技術と技能の区別として使われています。経済産業省などの『2019 年版ものづくり白書』は、技術は形式知を主にしていて、人を離れて伝わる、と書きました。それに対して、技能は、人に内在する、暗黙知を主にする能力で、その人を離れてはありえず、実際の体験などを通じて人から人へ受け継がれる、と書いています。白書は、暗黙知に支えられてきた「匠の技」を、生産性の高い技術へ移していくことが大事だ、とも書いています。
 
-現場力の語は、こうした文脈で使われてきました。『2018 年版ものづくり白書』は、日本の強みとして、高い「技術力」と高度な「現場力」を挙げ、熟練技能者の知を形式知にして、組織の知として使える仕組みを作ることを勧めています。同じ白書は、別の節で、現場力は一義的に定義することは難しいとしたうえで、アンケートをもとに、「暗黙知や職人技」も使いながら、問題を見つけ、部門を超えて連携し、解決の道筋を見いだせる力、と仮に置いています。
+現場力の語は、こうした文脈で使われてきました。『2018 年版ものづくり白書』は、日本の強みとして、高い「技術力」と高度な「現場力」を挙げ、熟練技能者の知を形式知にして、組織の知として使える仕組みを作ることを勧めています。
+
+同じ白書は、別の節で、現場力に仮の定義を置いています。現場は生産の場に限らず、人が関わって活動するところはすべて現場になりうるので、一義的に定義するのは難しい、と断ったうえでのことです。経済産業省のアンケートで「現場力として重視するもの」に挙がった答えをもとに、従来の現場力を、「暗黙知や職人技」も使いながら、問題を見つけ、企業や部門を超えて連携・協力し、課題を解決する道筋を見いだせる力、と仮に置きました。「カイゼン」や「すり合わせ」にも通じる力だ、とも書いています。そのうえで、これからの現場力には、現場のデータを取って資産にする力や、職人の技を技術に、暗黙知を形式知にしていく力も要る、としています。
 
 pjdhiro は、思考や推論を整理しようとしていたとき、思考を支えるものとして、現場力の語を挙げていました。
 
 <strong>pjdhiro の見方：</strong>思考をさせる心構えや体力のようなものもあったと思う。現場力のような曖昧な形で。
 
-読んだ原典を並べると、現場力の語は、少なくとも二つのものを一緒に指しているように見えます。一つは、このページで見てきた、経験の中で身体と一緒に育つ暗黙の知です。もう一つは、pjdhiro の言う、考えることを動かす心構えや体力です。後者は「[思考を動かす構えと体力](thinking-dispositions.html)」が受け持ちます。一義的に定めにくいまま強みの名前として使われていることは、この語が、分けられないものを分けずにまとめて指すのに便利だったから、なのかもしれません。これは、このページの仮説です。
+白書の仮の定義を、このページの面と pjdhiro の見方に照らしてみます。
+
+一つ目は、暗黙の知です。仮の定義は、「暗黙知や職人技」を、力そのものでなく、使いこなす手立てとして置いています。これは、このページで見てきた、経験の中で身体と一緒に育つ知に当たります。白書がこれからの現場力に挙げた、暗黙知を形式知にしていく力も、この知を相手にしています。
+
+二つ目は、考えることを動かす構えや体力です。仮の定義の中身は、問題を見つけること、人と組むこと、道筋を見いだすことで、心構えや体力という名前は出てきません。けれども、問題を見つけ続け、部門を超えて人と組み、解けるまで道筋を探し続けるには、pjdhiro の言う心構えや体力のようなものが要りそうです。この面は「[思考を動かす構えと体力](thinking-dispositions.html)」が受け持ちます。
+
+こう並べると、現場力の語は、少なくとも二つのものを一緒に指しているように見えます。白書が一義的に定めにくいと断ったのは、現場の広さのためでしたが、この語が、分けられないものを分けずにまとめて指すのに便利だったから、でもあるのかもしれません。これは、このページの仮説です。
 
 時間に追われる現場の人たちが、実際にどう決めているかの研究（クラインら）は、「[意思決定とは](decision-making.html#dm-klein)」にあります。
 
 <details><summary>出典</summary>
 
-出典：Horvath, J. A., Williams, W. M., Forsythe, G. B., Sweeney, P. J., Sternberg, R. J., McNally, J. A., & Wattendorf, J. (1994) *Tacit Knowledge in Military Leadership: A Review of the Literature*. Technical Report 1017, U.S. Army Research Institute for the Behavioral and Social Sciences（表紙に「Approved for public release」。[Internet Archive の DTIC の収集にある文字起こし](https://archive.org/details/DTIC_ADA291140)で本文照合済。暗黙知の定義は p.3、三つの性質と「It takes the form of "knowing how" rather than "knowing that."」は p.4）。Hedlund, J., Antonakis, J., & Sternberg, R. J. (2002) *Tacit Knowledge and Practical Intelligence: Understanding the Lessons of Experience*. Research Note 2003-04, U.S. Army Research Institute（[DTIC ADA412016 の公開 PDF の Wayback の記録](https://web.archive.org/web/20231119052216/https://apps.dtic.mil/sti/pdfs/ADA412016.pdf)で本文照合済。経験から来る知は p.8、「drawn primarily from personal experience rather than formal instruction」は p.9）。Nonaka, I. ([1994](https://doi.org/10.1287/orsc.5.1.14)) A dynamic theory of organizational knowledge creation. *Organization Science* 5(1), 14–37（[ケンタッキー大学の授業の頁に置かれた誌面の Wayback の記録](https://web.archive.org/web/20261009125025/https://www.uky.edu/~gmswan3/EDC608/Nonaka_1994.pdf)で本文照合済。「a continuous dialogue between tacit and explicit knowledge」は p.14、二つの知の定義は p.16）。経済産業省・厚生労働省・文部科学省（2019）『2019年版ものづくり白書』第 1 部第 3 章第 1 節（[経済産業省の PDF の Wayback の記録](https://web.archive.org/web/20200529034124/https://www.meti.go.jp/report/whitepaper/mono/2019/honbun_pdf/pdf/honbun_01_03_01.pdf)で本文照合済。技術と技能の区別は p.199、「匠の技」の段は p.217）。同（2018）『2018年版ものづくり白書』第 1 部第 1 章第 3 節（[経済産業省の PDF の Wayback の記録](https://web.archive.org/web/20180728045031/http://www.meti.go.jp/report/whitepaper/mono/2018/honbun_pdf/pdf/honbun01_01_03.pdf)で本文照合済。「技術力」と「現場力」は p.129、熟練技能者の知の形式知化は p.131）。同（2018）『2018年版ものづくり白書』第 1 部第 1 章第 2 節（[経済産業省の PDF の Wayback の記録](https://web.archive.org/web/20180728002241/http://www.meti.go.jp/report/whitepaper/mono/2018/honbun_pdf/pdf/honbun01_01_02.pdf)で本文照合済。現場力を一義的に定義するのが難しいことは p.86、図 121-3「現場力の再定義」は p.87）。
+出典：Horvath, J. A., Williams, W. M., Forsythe, G. B., Sweeney, P. J., Sternberg, R. J., McNally, J. A., & Wattendorf, J. (1994) *Tacit Knowledge in Military Leadership: A Review of the Literature*. Technical Report 1017, U.S. Army Research Institute for the Behavioral and Social Sciences（表紙に「Approved for public release」。[Internet Archive の DTIC の収集にある文字起こし](https://archive.org/details/DTIC_ADA291140)で本文照合済。暗黙知の定義は p.3、三つの性質と「It takes the form of "knowing how" rather than "knowing that."」は p.4）。Hedlund, J., Antonakis, J., & Sternberg, R. J. (2002) *Tacit Knowledge and Practical Intelligence: Understanding the Lessons of Experience*. Research Note 2003-04, U.S. Army Research Institute（[DTIC ADA412016 の公開 PDF の Wayback の記録](https://web.archive.org/web/20231119052216/https://apps.dtic.mil/sti/pdfs/ADA412016.pdf)で本文照合済。経験から来る知は p.8、「drawn primarily from personal experience rather than formal instruction」は p.9）。Nonaka, I. ([1994](https://doi.org/10.1287/orsc.5.1.14)) A dynamic theory of organizational knowledge creation. *Organization Science* 5(1), 14–37（[ケンタッキー大学の授業の頁に置かれた誌面の Wayback の記録](https://web.archive.org/web/20261009125025/https://www.uky.edu/~gmswan3/EDC608/Nonaka_1994.pdf)で本文照合済。「a continuous dialogue between tacit and explicit knowledge」は p.14、二つの知の定義は p.16）。経済産業省・厚生労働省・文部科学省（2019）『2019年版ものづくり白書』第 1 部第 3 章第 1 節（[経済産業省の PDF の Wayback の記録](https://web.archive.org/web/20200529034124/https://www.meti.go.jp/report/whitepaper/mono/2019/honbun_pdf/pdf/honbun_01_03_01.pdf)で本文照合済。技術と技能の区別は p.199、「匠の技」の段は p.217）。同（2018）『2018年版ものづくり白書』第 1 部第 1 章第 3 節（[経済産業省の PDF の Wayback の記録](https://web.archive.org/web/20180728045031/http://www.meti.go.jp/report/whitepaper/mono/2018/honbun_pdf/pdf/honbun01_01_03.pdf)で本文照合済。「技術力」と「現場力」は p.129、熟練技能者の知の形式知化は p.131）。同（2018）『2018年版ものづくり白書』第 1 部第 1 章第 2 節（[経済産業省の PDF の Wayback の記録](https://web.archive.org/web/20180728002241/http://www.meti.go.jp/report/whitepaper/mono/2018/honbun_pdf/pdf/honbun01_01_02.pdf)で本文照合済。現場力を一義的に定義するのが難しいことと、その理由「人が介在して活動が行われているすべてが現場になりえ」と、アンケートをもとにした仮の定義の前置きは p.86、図 121-3「現場力の再定義」〔従来の現場力の仮の定義と、デジタルの時代の現場力〕は p.87）。
 
 </details>
 
