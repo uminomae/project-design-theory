@@ -365,14 +365,14 @@ HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の
 
 | 要素 | 決まり | 実装 |
 |------|--------|------|
-| 書式 | 上向きの小さな三角と「top」の字だけ。下の真ん中の scroll と同じ書式で、地や枠を持たない。押せる広さは 44px 四方 | `src/styles/page-top.css` |
+| 書式 | 上向きの小さな三角と「top」の字だけ。HOME・cs・as・ks・wiki は、下の真ん中の scroll と同じ書式で、地や枠を持たない。押せる広さは 44px 四方。読み物と訳（`body.reader-flow`）は、本文の外が暗い背景で灰色の字が溶けるので、目次のボタンと同じ丸い形の淡い地の札（48px・紺の字・影）にする。Love駆動開発は暗い札に明るい字（pjdhiro 2026-12-03・全ページで見えやすく） | `src/styles/page-top.css` |
 | 出す時 | 画面の高さの 15% を超えて下へ送ったとき（HOME では scroll が消えるのと同じ時）。それまでは `visibility: hidden` で、Tab も止まらない | HOME は `app/events.js`、ほかは `src/page-top.js` が `body.is-scrolled` を付ける |
 | 行き先 | ページ自身の URL。章へのリンク（`#…`）と窓のクエリは落とし、言語（`?lang=`）だけ残す | `src/page-top.js`（HOME は `href="./"`） |
 | 読み上げ | `site-data.mjs` の `pageTop.aria`（日英）。`<html lang>` が変わったら合わせる | 同上。字を別の所に書かない |
 | JavaScript の無い画面 | 出ない（働かないボタンを置かない） | 要素を JS で作る。HOME と wiki は初めから隠れている |
 | 置き場 | 右下（右 16px・下 16px）。目次のボタン（`#toc-btn`）が出ているときはその上（下 72px）。呼び出しの棚（`.peek-dock`）も目次のボタンの上に立つ幅（601px 以上）では、目次のボタンの左 | `page-top.css` |
 | 常設の目次 | 読み物の常設の目次は、この部品の上で止める（`max-height: calc(100vh - 168px)`） | `page-top.css` |
-| 狭い幅（1023px 以下） | 本文に重なるので、字の後ろに地の色を淡く敷く。HOME は敷かない | `--page-top-bg` |
+| 狭い幅（1023px 以下） | 本文に重なるので、字の後ろに地の色を淡く敷く。HOME は敷かない。読み物と訳は幅によらず札の地を敷く | `--page-top-bg`・`--page-top-chip` |
 | 色 | 明るい地は `--mute`／`--ink`。地の暗いページは `--page-top-color`・`--page-top-hover`・`--page-top-bg` だけを替え、形は替えない | cs・as・ks の `tokens.css`、Love駆動開発は `DESIGN-RULES-LDD.md` の 3 |
 
 どこから入るか（出来上がりに手で足さない）：

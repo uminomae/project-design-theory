@@ -58,6 +58,31 @@ html.ldd-dark body a.page-top:focus-visible { color: var(--ink); }
 }
 html.ldd-dark .page-top { --page-top-bg: rgba(8, 12, 28, 0.85); }
 
+/* 読み物と訳は、本文の外が暗い背景なので、地も枠も無い灰色の字では溶けて見えない。
+   目次のボタンと同じ丸い形の、淡い地を敷いた小さな札にする（pjdhiro 2026-12-03・全ページで見えやすく）。HOME・cs・as・ks・wiki は今の書式のまま */
+body.reader-flow .page-top {
+    min-width: 48px;
+    min-height: 48px;
+    gap: 0.1rem;
+    border-radius: 99px;
+    background: var(--page-top-chip, rgba(255, 255, 255, 0.94));
+    color: var(--page-top-chip-color, var(--navy, #1e2a4a));
+    box-shadow: var(--glass-shadow-modal, 0 4px 16px rgba(0, 0, 0, 0.25));
+}
+body.reader-flow .page-top:hover,
+body.reader-flow .page-top:focus-visible {
+    color: var(--page-top-chip-color, var(--navy, #1e2a4a));
+    background: var(--page-top-chip-hover, #fff);
+}
+body.reader-flow .page-top .page-top__label { font-weight: 600; }
+/* Love駆動開発（ページ全体が暗い地）は、暗い札に明るい字 */
+html.ldd-dark body.reader-flow a.page-top {
+    --page-top-chip: rgba(20, 26, 48, 0.92);
+    --page-top-chip-hover: rgba(36, 44, 76, 0.96);
+    color: var(--ink);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
 /* 右下に目次のボタンが出ているときは、その上に置く（目次を持たない読み物では右下のまま） */
 body.home-toc:not(.toc-fits) .page-top,
 body.reader-flow:has(#toc-btn):not(.toc-fits) .page-top {
