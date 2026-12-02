@@ -1062,7 +1062,6 @@ function keyframes(p, pts) {
     }
     return pts[pts.length - 1][1];
 }
-const fmt1 = v => (Math.abs(v) < 0.05 ? '0' : (v < 0 ? '−' : '') + Math.abs(v).toFixed(1).replace(/\.0$/, ''));
 
 // 大きさの差と、差の大きさ：右へ 3 の矢印と、0 のまわりを回る長さ 3 の矢印
 function mountMagnitudeVsDifference(host) {
@@ -1147,17 +1146,21 @@ function mountRootsMerge(host) {
         const roots = x >= 0 ? [[s, 0], [-s, 0]] : [[0, s], [0, -s]];
         ctx.fillStyle = P.coral;
         roots.forEach(([a, b]) => { ctx.beginPath(); ctx.arc(cx + a * unit, cy - b * unit, 7, 0, Math.PI * 2); ctx.fill(); });
-        if (Math.abs(x) < 0.05) {   // 二つの根が重なっている印：二重の輪と「×2」
+        if (Math.abs(x) < 0.005) {   // 二つの根が重なっている印：二重の輪と「×2」（x がちょうど 0 のときだけ）
             ctx.strokeStyle = P.coral; ctx.lineWidth = 1.5;
             ctx.beginPath(); ctx.arc(cx, cy, 15, 0, Math.PI * 2); ctx.stroke();
             ctx.fillStyle = P.coral; ctx.font = 'bold 13px sans-serif'; ctx.textAlign = 'left';
             ctx.fillText('根 ×2', cx + 18, cy - 16);
         }
-        const im = v => (Math.abs(Math.abs(v) - 1) < 0.05 ? (v < 0 ? '−' : '') + 'i' : fmt1(v) + 'i');
-        const xs = fmt1(x);
+        // x はつまみと同じ 0.01 の細かさで出し、丸めた根には「約」を付ける
+        const f2 = v => (v < 0 ? '−' : '') + Math.abs(v).toFixed(2).replace(/\.?0+$/, '');
+        const exact = v => Math.abs(Math.round(v * 100) / 100 - v) < 1e-9;
+        const re = v => (exact(v) ? '' : '約 ') + f2(v);
+        const im = v => (exact(v) ? '' : '約 ') + (Math.abs(Math.abs(v) - 1) < 1e-9 ? (v < 0 ? '−' : '') : f2(v)) + 'i';
+        const xs = f2(x);
         let msg;
-        if (Math.abs(x) < 0.05) msg = 'x は 0 です。二つの根は 0 で一つに重なっています（二重根）。二つの根が重なるのは、ここだけです。';
-        else if (x > 0) msg = 'x は ' + xs + ' です。2 乗して x になる二つの根は、' + fmt1(s) + ' と ' + fmt1(-s) + ' で、実軸の上にあります。';
+        if (Math.abs(x) < 0.005) msg = 'x は 0 です。二つの根は 0 で一つに重なっています（二重根）。二つの根が重なるのは、ここだけです。';
+        else if (x > 0) msg = 'x は ' + xs + ' です。2 乗して x になる二つの根は、' + re(s) + ' と ' + re(-s) + ' で、実軸の上にあります。';
         else msg = 'x は ' + xs + ' です。二つの根は ' + im(s) + ' と ' + im(-s) + ' で、虚軸の上にあります。実軸の向きの値は 0 です。';
         st.innerHTML = msg.replace(/(二重根|実軸の上|虚軸の上)/, '<b>$1</b>');
     }
@@ -1219,7 +1222,7 @@ function mountRoot720(host) {
             msg += '追いかけた根（赤の点）は、その半分の ' + (deg / 2) + ' 度だけ回っています。';
             if (deg === 360) msg += '一周したところで、根は 2 でなく <b>−2</b>、もう一方の根になっています。';
             else if (deg === 720) msg += '二周（<b>720 度</b>）で、ようやく 2 に戻りました。';
-            else if (deg > 0 && deg < 720) msg += deg < 360 ? '一周すると、どこに着くでしょう。' : 'もう一周すると、2 に戻ります。';
+            else if (deg > 0 && deg < 720) msg += deg < 360 ? '一周すると、どこに着くでしょう。' : '通算 720 度まで回すと、2 に戻ります。';
         } else {
             msg += '追いかけた根（赤の点）は約 1.2 から出て、小さな輪を描きます。' + (deg >= 360 ? '輪の内側に 0 が無いので、<b>一周で元の根に戻ります</b>。' : '輪の内側に 0 が無いので、一周すると元の根に戻ります。');
         }
@@ -2015,13 +2018,13 @@ function mountAngleFaces(host) {
 
         const pi = arPi(th);
         let msg = '回った量：<b>' + (th < 0 ? '−' + (-th) : th) + '°</b>（' + arTurns(th) + '）。';
-        msg += '円の上の道のり（弧度法）：<b>' + (pi ? pi + ' ≈ ' : '') + arNum(rad(th)) + '</b>。';
-        msg += '棒の先の横 cos θ = <b>' + arNum(c) + '</b>、縦 sin θ = <b>' + arNum(s) + '</b>。';
-        msg += '複素数で書くと <b>' + ftaComplex(c, s) + '</b>（= cos θ + i sin θ = e<sup>iθ</sup>）。';
+        msg += '回った向きを付けた、円の上の道のり（弧度法。右回りはマイナス）：<b>' + (pi ? pi + ' ≈ ' : '') + arNum(rad(th)) + '</b>。';
+        msg += '棒の先の横 cos θ ≈ <b>' + arNum(c) + '</b>、縦 sin θ ≈ <b>' + arNum(s) + '</b>。';
+        msg += '複素数で書くと、およそ <b>' + ftaComplex(c, s) + '</b>（cos θ + i sin θ = e<sup>iθ</sup>）。';
         msg += ' 円をクリックするか、つまみで θ を選べます。';
         st.innerHTML = msg;
     }
-    view.canvas.setAttribute('aria-label', '半径 1 の円と、0 から伸びる長さ 1 の棒。棒の先の横の長さ（赤・cos θ）と縦の長さ（紺・sin θ）、1 から棒の先まで円の上を進んだ道のり（金）、真ん中に回った量の印（赤い渦巻き。一回転ごとに外へずれる）を描く。');
+    view.canvas.setAttribute('aria-label', '半径 1 の円と、0 から伸びる長さ 1 の棒。棒の先の横の位置（赤・cos θ）と縦の位置（紺・sin θ）、1 から棒の先まで円の上を進んだ道のり（金）、真ん中に回った量の印（赤い渦巻き。一回転ごとに外へずれる）を描く。');
     view.onResize = draw;
     draw();
 }
@@ -2066,8 +2069,8 @@ function mountAngleAdd(host) {
         const ca = Math.cos(rad(a)), sa = Math.sin(rad(a)), cb = Math.cos(rad(b)), sb = Math.sin(rad(b));
         const re = ca * cb - sa * sb, im = sa * cb + ca * sb;
         let msg = '角度 a = <b>' + a + '°</b> の点に、角度 b = <b>' + b + '°</b> の点を掛けると、角度 a + b = <b>' + (a + b) + '°</b> の点（金）に行きます。';
-        msg += '横：cos a cos b − sin a sin b = <b>' + arNum(re) + '</b>、cos(a + b) = <b>' + arNum(Math.cos(rad(a + b))) + '</b>。';
-        msg += '縦：sin a cos b + cos a sin b = <b>' + arNum(im) + '</b>、sin(a + b) = <b>' + arNum(Math.sin(rad(a + b))) + '</b>。';
+        msg += '横：cos a cos b − sin a sin b ≈ <b>' + arNum(re) + '</b>、cos(a + b) ≈ <b>' + arNum(Math.cos(rad(a + b))) + '</b>。';
+        msg += '縦：sin a cos b + cos a sin b ≈ <b>' + arNum(im) + '</b>、sin(a + b) ≈ <b>' + arNum(Math.sin(rad(a + b))) + '</b>。';
         st.innerHTML = msg;
     }
     view.canvas.setAttribute('aria-label', '半径 1 の円の上に、角度 a の点（紺）、角度 b の点（灰）、二つを掛けた角度 a + b の点（金）と、a から a + b へ回る弧を描く。');
