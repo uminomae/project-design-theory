@@ -61,3 +61,16 @@
 「主な関心」の語は、各段階の関心（preoccupation）などの記述から取りました：生存（1・p.22）／欲求の充足（2・p.22）／支配と優位（2/3・p.27）／所属（3・p.34）／人と違うこと（3/4・p.35）／目標の達成（4・p.49）／今を感じること（4/5・p.61）／自己実現（5・p.72）／理性と言葉の限界（5/6・p.85）／力まずに経験を受け取る（6・p.86。6 は、関心の対象の記述もありますが、ここでは経験への姿勢の記述から取りました）。
 
 </details>
+
+## 参考
+
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/vGJTaP6anOU" title="Can't Help Falling In Love（Official Audio・Elvis Presley）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>音源「<a href="https://www.youtube.com/watch?v=vGJTaP6anOU">Can't Help Falling In Love (Official Audio)</a>」（Elvis Presley・ElvisPresleyVEVO・YouTube）</figcaption></figure>
+
+## 関連
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか。人やプロジェクトを動かしているもの（駆動源）が何かを探す読み物</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
+</div>
