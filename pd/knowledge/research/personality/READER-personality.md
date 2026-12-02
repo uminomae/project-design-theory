@@ -128,7 +128,7 @@ pjdhiro は、性格を次のように見ています。
 
 <details><summary>出典</summary>
 
-出典：[Hook et al. (2021)](https://doi.org/10.1002/jclp.23097)（出版社の版の PDF の写しで確認。上げた人は未確認。来歴 p.2・強みと囚われ p.3・性格構造と成長の理論 p.5）／[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301)（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。型の恐れと願いの表 Table 1 p.3・ストレスと安心 p.2）／章の頭の pjdhiro の見方は、[精神の発達段階とは](developmental-stages.html#ds-sharing)にも引いています
+出典：[Hook et al. (2021)](https://doi.org/10.1002/jclp.23097)（出版社の版の PDF の写しで確認。上げた人は未確認。来歴 p.2・強みと囚われ p.3・性格構造と成長の理論 p.5）／[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301)（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。型の恐れと願いの表 Table 1 p.3・ストレスと安心 p.2）／章の頭の pjdhiro の見方は、[発達段階とは](developmental-stages.html#ds-sharing)にも引いています
 
 </details>
 

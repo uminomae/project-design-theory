@@ -364,7 +364,7 @@ Nonaka, I. & Takeuchi, H. (2021)（[DOI](https://doi.org/10.1016/j.lrp.2021.1020
 
 <strong>pjdhiro の見方：</strong>私が心理のところでたくさん細かく書いたのは、その誤解が大きく効くからだと思います。人生を生きるのに、量子論や相対性理論は浅い解説記事でも十分で、判断を間違わないし、経営学の知見はコンサルティングなどのサービスに溢れている。一方で、致命的に差がつくのは、発達段階と防衛機制で、受け止め方も解釈も真逆になる。むしろ、野中が説明しないので、私が探索せざるを得なかったのが、精神分析論と発達理論という感じです。
 
-防衛機制と発達の段階のくわしい説明は、独立ページの「[心理的防衛機制とは](defense-mechanisms.html)」「[精神の発達段階とは](developmental-stages.html)」にあります。
+防衛機制と発達の段階のくわしい説明は、独立ページの「[心理的防衛機制とは](defense-mechanisms.html)」「[発達段階とは](developmental-stages.html)」にあります。
 
 <details><summary>詳しく — 低い段階の読みを当てても、筋が通ってしまう</summary>
 
@@ -619,4 +619,4 @@ Kruse, D. (2022). Does employee ownership improve performance? *IZA World of Lab
 
 8 本の論文：Nonaka 1994（[DOI](https://doi.org/10.1287/orsc.5.1.14)）／Nonaka, Umemoto & Senoo 1996（[DOI](https://doi.org/10.1016/0160-791X(96)00001-2)）／Nonaka, Toyama & Konno 2000（[DOI](https://doi.org/10.1016/S0024-6301(99)00115-6)）／Nonaka, Toyama & Nagata 2000（[DOI](https://doi.org/10.1093/icc/9.1.1)）／Nonaka & Toyama 2003（[DOI](https://doi.org/10.1057/palgrave.kmrp.8500001)）／Nonaka & Toyama 2005（[DOI](https://doi.org/10.1093/icc/dth058)）／Nonaka & von Krogh 2009（[DOI](https://doi.org/10.1287/orsc.1080.0412)）／Nonaka & Takeuchi 2021（[DOI](https://doi.org/10.1016/j.lrp.2021.102070)）
 
-関わる読み物：[Love駆動開発と呼びたいもの β](love-driven-dev.html)（第四部の防衛と段階・「どう鍛えるのか、どう修行するのか」）／[起業家の漸化式と、ジュリア集合](julia-potential.html)（野中の知識創造の畳み）／[共感とは](empathy.html)／[心理的防衛機制とは](defense-mechanisms.html)／[精神の発達段階とは](developmental-stages.html)／[心理的安全性とは](psychological-safety.html)
+関わる読み物：[Love駆動開発と呼びたいもの β](love-driven-dev.html)（第四部の防衛と段階・「どう鍛えるのか、どう修行するのか」）／[起業家の漸化式と、ジュリア集合](julia-potential.html)（野中の知識創造の畳み）／[共感とは](empathy.html)／[心理的防衛機制とは](defense-mechanisms.html)／[発達段階とは](developmental-stages.html)／[心理的安全性とは](psychological-safety.html)

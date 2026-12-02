@@ -74,7 +74,7 @@ repo を取得できない LLM には、上の節の raw の URL か、[llms.txt
 3. あとは題材に合わせて開きます。
    - 題材が repo の中で扱われているか：DOI・題・著者名で repo を検索します。読み物がすでに扱っていれば、それをなぞらず、足せる所を書きます。
    - 心の守り：[心理的防衛機制とは](https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html)
-   - 発達の段階：[精神の発達段階とは](https://uminomae.github.io/project-design-theory/reader/developmental-stages.html)
+   - 発達の段階：[発達段階とは](https://uminomae.github.io/project-design-theory/reader/developmental-stages.html)
    - 共感：[共感とは](https://uminomae.github.io/project-design-theory/reader/empathy.html)
    - 心理的安全性：[心理的安全性とは](https://uminomae.github.io/project-design-theory/reader/psychological-safety.html)
    - 不安：[不安とは](https://uminomae.github.io/project-design-theory/reader/anxiety.html)

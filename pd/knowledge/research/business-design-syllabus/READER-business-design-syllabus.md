@@ -66,7 +66,7 @@ Love駆動開発は、事業構想学の特論にあたる。総論と呼ぶな�
 
 - 広さを見る：[プロジェクトデザイン論 トップページ](https://uminomae.github.io/project-design-theory/)
 - PMI『PMBOK ガイド 第 7 版』（プロジェクト管理の、世界で使われている手引き）／Mintzberg, Ahlstrand & Lampel『戦略サファリ』（このサイトの紹介：[ミンツバーグの学派を、駆動源と創造の流れで見る](mintzberg-schools.html)・[経営学の考え方は、どこまで効くか](management-drivers.html)）
-- [ものの見方の広さスクリーナー](stages-screener.html)・[精神の発達段階とは](developmental-stages.html)
+- [ものの見方の広さスクリーナー](stages-screener.html)・[発達段階とは](developmental-stages.html)
 
 ### 受ける前に知っておくこと
 

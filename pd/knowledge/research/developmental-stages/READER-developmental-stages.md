@@ -1,4 +1,4 @@
-# 精神の発達段階とは
+# 発達段階とは
 
 <div class="reader-lead glow-card" id="ds-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>「心理的安全性を高めよう」という呼びかけは、ある人には仲間外れにしないことに、別の人には自分の成果に口を出されないことに聞こえるかもしれません（<a href="psychological-safety.html#ps-stage-table">心理的安全性とは</a>の冒頭の表）。「内発的動機」や「信頼」でも、同じことが起きます。</p>

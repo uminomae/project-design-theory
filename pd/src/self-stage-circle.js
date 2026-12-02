@@ -1,5 +1,5 @@
 /* 能動・受動と Falling を、発達の円に置く（試し）
-   独立ページ reader/self-stage-circle.html と、精神の発達段階とは（reader/developmental-stages.html）の両方で、
+   独立ページ reader/self-stage-circle.html と、発達段階とは（reader/developmental-stages.html）の両方で、
    <div class="ssc" data-self-stage-circle></div> の中に図を描く。
    元は pjdhiro と組んだ作業用の図（図 1−17・2026-12-02）。公開にあたって、軸の語（自分／自分以外・内側／外側）を足し、
    端の「内部世界」「外部世界」を外した（pjdhiro 2026-12-02）。

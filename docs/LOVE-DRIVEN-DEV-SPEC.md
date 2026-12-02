@@ -57,7 +57,7 @@ Love駆動開発は、プロジェクト（事業・人生・家族・社会を�
 | 意識とは | 世界の切り取り方の型（生存と信頼の二軸） | `as/` |
 | 欠損駆動思考 | 違和感を問いとして抱える型 | `ks/` |
 | 心理的防衛機制とは | 防衛の種類と成熟の水準 | `pd/reader/defense-mechanisms.html` |
-| 精神の発達段階とは | 段階ごとの見え方と言葉の受け取られ方 | `pd/reader/developmental-stages.html` |
+| 発達段階とは | 段階ごとの見え方と言葉の受け取られ方 | `pd/reader/developmental-stages.html` |
 | 発達段階と心理的防衛機制 | 段階 × 防衛の翻訳テーブル | `pd/reader/stages-defense.html` |
 | 心理的安全性とは | 防衛の成熟としての心理的安全性 | `pd/reader/psychological-safety.html` |
 | 不安とは | 不安の定義の並び | `pd/reader/anxiety.html` |
