@@ -161,6 +161,8 @@ def summary_md(data):
                 "| 段階 | 原典の記述 |", "|---|---|", *rows, "", "</div>", "", "</details>", ""]
     terms = []
     for r in data["readings"]:
+        if r.get("lang", "ja") != "ja":
+            continue  # 英語版の推測は、日本語のまとめに出さない
         if (r["page"], r["term"]) not in terms:
             terms.append((r["page"], r["term"]))
     for page, term in terms:
@@ -175,10 +177,27 @@ def summary_md(data):
     return "\n".join(out)
 
 
+RENDERED = DATA.parent / "rendered"
+
+
+def _keep(name, text, used):
+    """組んだ表を rendered/<名前>.md に置く（中身が変わったときだけ書く）。
+    ページの最終更新の日付は、JSON 全体でなく、このファイルの履歴から取る。JSON のほかのページの所を
+    直しても、表の変わらないページの日付は進まない（stance 2-6・#236）。"""
+    p = RENDERED / f"{name}.md"
+    if not p.exists() or p.read_text(encoding="utf-8") != text + "\n":
+        RENDERED.mkdir(exist_ok=True)
+        p.write_text(text + "\n", encoding="utf-8")
+    used.append(p)
+    return text
+
+
 def expand(md):
-    """md の印を表に置き換える。戻り値は (md, 使ったか)。"""
+    """md の印を表に置き換える。戻り値は (md, 日付を取るファイルの並び)。印が無ければ空の並び。"""
     if not MARK.search(md) and SUMMARY not in md:
-        return md, False
+        return md, []
     data = json.loads(DATA.read_text(encoding="utf-8"))
-    md = md.replace(SUMMARY, summary_md(data))
-    return MARK.sub(lambda m: table_md(m.group(1), data), md), True
+    used = []
+    if SUMMARY in md:
+        md = md.replace(SUMMARY, _keep("summary", summary_md(data), used))
+    return MARK.sub(lambda m: _keep(m.group(1), table_md(m.group(1), data), used), md), used

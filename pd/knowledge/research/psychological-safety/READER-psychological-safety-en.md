@@ -11,15 +11,7 @@ note: "English version of READER-psychological-safety.md (translated by Claude, 
 
 <div class="tablefit">
 
-| Stage | What looks most threatening (main fear) | How "Let's raise psychological safety" tends to sound (Claude's arrangement) |
-|---|---|---|
-| Self-protective | Being annihilated, being enslaved | Not being blamed or punished myself. Not being put at a disadvantage for what I say |
-| Conformist | Not belonging to the group; being abandoned by important people or the group | Everyone getting along and nobody being left out. Not rocking the boat, not saying anything abrasive |
-| Expert | Losing the special status one has just acquired | Not having my expertise or judgment denied. Not having people who don't understand interfere |
-| Achiever | Being pulled back into dependence or subordination. Losing progress and control | Nobody interfering with my results. A means to raise in order to get results |
-| Pluralist | Being pulled back into conventional frames | Not having a single right answer imposed. The top-down order to "raise it" may itself sound like an imposition |
-| Strategist | Failing to fulfil one's potential. Going against universal principles | Being able to bring out dissent and failure as material for learning and change |
-| Construct-aware and later | Being understood by hardly anyone | Being able to receive one another, without labelling, even what cannot be fully put into words |
+<!--STAGE-TABLE:psychological-safety-en-top-->
 
 </div>
 
@@ -102,15 +94,7 @@ As in the opening table, the right-hand column was arranged by Claude from the c
 
 <div class="tablefit">
 
-| Stage | Main fear | Defenses | Organizations people are drawn to | How "Let's raise psychological safety" tends to sound (Claude's arrangement) |
-|---|---|---|---|---|
-| Self-protective | Being annihilated, being enslaved | Blaming others. Fantasy, acting out, projection | — | Not being blamed or punished myself. Not being put at a disadvantage for what I say |
-| Conformist | Not belonging to the group; being abandoned by important people or the group | Denying problems, rephrasing them, seeing only the good side. Asking those above when in trouble. Avoiding conflict | Organizations with clear identity and hierarchy. A preference for direction and guidance. The command-and-control military | Everyone getting along and nobody being left out. Not rocking the boat, not saying anything abrasive |
-| Expert | Losing the special status one has just acquired | Intellectualization, rationalization, evasion. Blaming structures, tools or other people's incompetence | Engineers, bureaucrats, the various professions | Not having my expertise or judgment denied. Not having people who don't understand interfere |
-| Achiever | Being pulled back into dependence or subordination. Losing progress and control | Intellectualization, rationalization, suppression of the shadow | — | Nobody interfering with my results. A means to raise in order to get results |
-| Pluralist | Being pulled back into conventional frames | Cynicism and nihilism | — | Not having a single right answer imposed. The top-down order to "raise it" may itself sound like an imposition |
-| Strategist | Failing to fulfil one's potential. Going against universal principles | Mainly suppression, positive reframing, altruism, non-hostile humor | — | Being able to bring out dissent and failure as material for learning and change |
-| Construct-aware and later | Being understood by hardly anyone | Sublimation, non-hostile humor, bracketing | — | Being able to receive one another, without labelling, even what cannot be fully put into words |
+<!--STAGE-TABLE:psychological-safety-en-all-->
 
 </div>
 
@@ -162,15 +146,7 @@ The people who make and push measures and rules are also at some stage. The tabl
 
 <div class="tablefit">
 
-| Stage | What looks threatening (Cook-Greuter) | How people protect themselves (Cook-Greuter) | Relation to rules and rightness (Cook-Greuter) | Shapes that measures and rules tend to take (Claude's arrangement) |
-|---|---|---|---|---|
-| Self-protective | Being annihilated, being enslaved | Blaming others. Fantasy, acting out, projection | Knows the rules, but keeps them for immediate gain or to avoid punishment | Rules enforced by punishment and surveillance. Systems for finding who broke them |
-| Conformist | Not belonging to the group; being abandoned by important people or the group | Denying problems, seeing only the good side. Asking those above when in trouble. Avoiding conflict | Takes in the rules and follows them without question. Divides things into right and wrong, and sees one's own group's way as right | Rules that make "everyone getting along" and "not rocking the boat" the right answer. Dissent treated as disturbing the harmony |
-| Expert | Losing the special status one has just acquired | Intellectualization, rationalization, evasion. Blaming structures, tools or other people's incompetence | Sees one's own way as the only right way and tries to perfect procedures | Measures as one right procedure or checklist. Evaluation by whether the procedure was followed |
-| Achiever | Being pulled back into dependence or subordination. Losing progress and control | Intellectualization, rationalization, suppression of the shadow | Will bend and break rules, giving reasons, for the sake of goals or ideals | Measures as indicators for getting results. Raising it by setting numerical targets |
-| Pluralist | Being pulled back into conventional frames | Cynicism and nihilism | Sees all views as equal, with no place from which one can evaluate with certainty. Tends to see hierarchy as oppression; deciding tends to stall | Spaces that hear everyone's voice equally. Deciding and evaluating tend to stall |
-| Strategist | Failing to fulfil one's potential. Going against universal principles | Mainly suppression, positive reframing, altruism, non-hostile humor | Distinguishes biased judgment from wise discernment, and sees evaluating and choosing as indispensable. Compares and integrates many views | Measures that change shape to fit the situation. Systems that make dissent material for deciding |
-| Construct-aware and later | Being understood by hardly anyone | Sublimation, non-hostile humor, bracketing | Becomes aware of the very habit of automatically judging good and bad | Measures that set no right answer. Room left for what is hard to put into words |
+<!--STAGE-TABLE:psychological-safety-en-policy-->
 
 </div>
 

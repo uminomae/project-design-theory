@@ -1389,9 +1389,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     date_paths = [str(SRC)] + [str(p) for p in ja_paths]
     # 段階の表は、一つの JSON（#236）から <!--STAGE-TABLE:名前--> に差し込む
     import stage_table_markup
-    body_md, used_stage = stage_table_markup.expand(body_md)
-    if used_stage:
-        date_paths.append(str(stage_table_markup.DATA))
+    # 日付は、そのページの表を組んだ写し（rendered/<名前>.md）から取る。JSON 全体の履歴は使わない
+    body_md, stage_files = stage_table_markup.expand(body_md)
+    date_paths += [str(p) for p in stage_files]
     rmap = RELEASE_MAPS.get(OUT.name)
     if rmap:
         date_paths.append(str(rmap[1]))

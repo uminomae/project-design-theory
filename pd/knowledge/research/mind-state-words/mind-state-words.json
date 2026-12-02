@@ -880,6 +880,118 @@
       "stage": "construct-aware",
       "ja": "正解を置かない施策。言葉にしにくいものを残す余地",
       "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
+    },
+    {
+      "id": "psychological-safety-en-self-protective",
+      "page": "psychological-safety-en",
+      "term": "\"Let's raise psychological safety\"",
+      "stage": "self-protective",
+      "lang": "en",
+      "ja": "Not being blamed or punished myself. Not being put at a disadvantage for what I say"
+    },
+    {
+      "id": "psychological-safety-en-conformist",
+      "page": "psychological-safety-en",
+      "term": "\"Let's raise psychological safety\"",
+      "stage": "conformist",
+      "lang": "en",
+      "ja": "Everyone getting along and nobody being left out. Not rocking the boat, not saying anything abrasive"
+    },
+    {
+      "id": "psychological-safety-en-expert",
+      "page": "psychological-safety-en",
+      "term": "\"Let's raise psychological safety\"",
+      "stage": "expert",
+      "lang": "en",
+      "ja": "Not having my expertise or judgment denied. Not having people who don't understand interfere"
+    },
+    {
+      "id": "psychological-safety-en-achiever",
+      "page": "psychological-safety-en",
+      "term": "\"Let's raise psychological safety\"",
+      "stage": "achiever",
+      "lang": "en",
+      "ja": "Nobody interfering with my results. A means to raise in order to get results"
+    },
+    {
+      "id": "psychological-safety-en-pluralist",
+      "page": "psychological-safety-en",
+      "term": "\"Let's raise psychological safety\"",
+      "stage": "pluralist",
+      "lang": "en",
+      "ja": "Not having a single right answer imposed. The top-down order to \"raise it\" may itself sound like an imposition"
+    },
+    {
+      "id": "psychological-safety-en-strategist",
+      "page": "psychological-safety-en",
+      "term": "\"Let's raise psychological safety\"",
+      "stage": "strategist",
+      "lang": "en",
+      "ja": "Being able to bring out dissent and failure as material for learning and change"
+    },
+    {
+      "id": "psychological-safety-en-construct-aware",
+      "page": "psychological-safety-en",
+      "term": "\"Let's raise psychological safety\"",
+      "stage": "construct-aware",
+      "lang": "en",
+      "ja": "Being able to receive one another, without labelling, even what cannot be fully put into words"
+    },
+    {
+      "id": "psychological-safety-en-policy-self-protective",
+      "page": "psychological-safety-en",
+      "term": "measures and rules",
+      "stage": "self-protective",
+      "lang": "en",
+      "ja": "Rules enforced by punishment and surveillance. Systems for finding who broke them"
+    },
+    {
+      "id": "psychological-safety-en-policy-conformist",
+      "page": "psychological-safety-en",
+      "term": "measures and rules",
+      "stage": "conformist",
+      "lang": "en",
+      "ja": "Rules that make \"everyone getting along\" and \"not rocking the boat\" the right answer. Dissent treated as disturbing the harmony"
+    },
+    {
+      "id": "psychological-safety-en-policy-expert",
+      "page": "psychological-safety-en",
+      "term": "measures and rules",
+      "stage": "expert",
+      "lang": "en",
+      "ja": "Measures as one right procedure or checklist. Evaluation by whether the procedure was followed"
+    },
+    {
+      "id": "psychological-safety-en-policy-achiever",
+      "page": "psychological-safety-en",
+      "term": "measures and rules",
+      "stage": "achiever",
+      "lang": "en",
+      "ja": "Measures as indicators for getting results. Raising it by setting numerical targets"
+    },
+    {
+      "id": "psychological-safety-en-policy-pluralist",
+      "page": "psychological-safety-en",
+      "term": "measures and rules",
+      "stage": "pluralist",
+      "lang": "en",
+      "ja": "Spaces that hear everyone's voice equally. Deciding and evaluating tend to stall"
+    },
+    {
+      "id": "psychological-safety-en-policy-strategist",
+      "page": "psychological-safety-en",
+      "term": "measures and rules",
+      "stage": "strategist",
+      "lang": "en",
+      "ja": "Measures that change shape to fit the situation. Systems that make dissent material for deciding"
+    },
+    {
+      "id": "psychological-safety-en-policy-construct-aware",
+      "page": "psychological-safety-en",
+      "term": "measures and rules",
+      "stage": "construct-aware",
+      "lang": "en",
+      "ja": "Measures that set no right answer. Room left for what is hard to put into words"
     }
   ],
   "tables": {
@@ -1996,6 +2108,716 @@
             ],
             "text": "成熟した防衛（昇華、敵意のないユーモア、括弧に入れる）"
           }
+        }
+      ]
+    },
+    "love-driven-dev": {
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "段階",
+          "type": "stage"
+        },
+        {
+          "head": "不安とおそれ",
+          "type": "items",
+          "key": "fear"
+        },
+        {
+          "head": "防衛",
+          "type": "items",
+          "key": "defense"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "fear": {
+            "items": [
+              "sp-main"
+            ],
+            "text": "消されること、隷属させられること"
+          },
+          "defense": {
+            "items": [
+              "sp-def"
+            ],
+            "text": "他人のせいにすることと、歪めて受け取る体系。空想、行動化、投影（「未熟な」水準）"
+          }
+        },
+        {
+          "stage": "conformist",
+          "fear": {
+            "items": [
+              "conf-main",
+              "conf-main-2",
+              "conf-main-3"
+            ],
+            "text": "属せないこと、追い出されること。大切な人や集団に認められなくなること。「他者に受け入れられている私」を失うこと"
+          },
+          "defense": {
+            "items": [
+              "conf-def"
+            ],
+            "text": "問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける"
+          }
+        },
+        {
+          "stage": "expert",
+          "fear": {
+            "items": [
+              "ex-main",
+              "ex-main-2",
+              "ex-main-3",
+              "ex-main-4"
+            ],
+            "text": "やっと手に入れた特別さを失うこと。群れに引き戻されること。他人の見方に開くと確かさを失うこと。弱さを見せない構えで打ち消す"
+          },
+          "defense": {
+            "items": [
+              "ex-def"
+            ],
+            "text": "知性化、合理化、説明して片づける。構造、道具、他人の無能のせいにする"
+          }
+        },
+        {
+          "stage": "achiever",
+          "fear": {
+            "items": [
+              "ach-fear",
+              "ach-fear-2"
+            ],
+            "text": "順応の依存と服従へ引き戻されること。前進と統制とはっきりした境界を失うこと"
+          },
+          "defense": {
+            "items": [
+              "ach-def"
+            ],
+            "text": "知性化、合理化、影の抑え込み"
+          }
+        },
+        {
+          "stage": "pluralist",
+          "fear": {
+            "items": [
+              "pl-box",
+              "pl-dep-c"
+            ],
+            "text": "慣習の枠へ引き戻されること。ばらばらに見えてきた自分の部分をまとめること"
+          },
+          "defense": {
+            "items": [
+              "pl-def",
+              "pl-text"
+            ],
+            "text": "「すべては相対的だ」という感じに対する皮肉と虚無。公平さと声の尊重が強すぎると、一方的と見られる恐れから決められなくなる"
+          }
+        },
+        {
+          "stage": "strategist",
+          "fear": {
+            "items": [
+              "st-main",
+              "st-main-3",
+              "st-main-4"
+            ],
+            "text": "自分の可能性を果たせないこと。正義や寛容のように、何より大切にしている普遍的な原理に沿って生きられないこと、それをおろそかにすること。勇気を失うこと"
+          },
+          "defense": {
+            "items": [
+              "st-def"
+            ],
+            "text": "主に「成熟した」水準。抑制、肯定的な捉え直し、利他、敵意のないユーモア。未熟な防衛が出ても一時の後戻りと気づける"
+          }
+        },
+        {
+          "stage": "construct-aware",
+          "fear": {
+            "items": [
+              "ca-main",
+              "ca-main-2"
+            ],
+            "text": "ほとんど誰にも理解されないこと。そう恐れること自体が傲慢ではないか、という不安"
+          },
+          "defense": {
+            "items": [
+              "ca-def"
+            ],
+            "text": "昇華、敵意のないユーモア、括弧に入れる。守って良く見せる必要そのものが薄れる"
+          }
+        }
+      ]
+    },
+    "love-driven-dev-en": {
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "Anxiety and fear",
+          "type": "items",
+          "key": "fear"
+        },
+        {
+          "head": "Defense",
+          "type": "items",
+          "key": "defense"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "label": "Self-protective",
+          "fear": {
+            "items": [
+              "sp-main"
+            ],
+            "text": "Being annihilated, being enslaved"
+          },
+          "defense": {
+            "items": [
+              "sp-def"
+            ],
+            "text": "Blaming others, and a system of receiving things distorted. Fantasy, acting out, projection (the \"immature\" level)"
+          }
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist",
+          "fear": {
+            "items": [
+              "conf-main",
+              "conf-main-2",
+              "conf-main-3"
+            ],
+            "text": "Not belonging, being cast out. No longer being accepted by important people or the group. Losing \"the me accepted by others\""
+          },
+          "defense": {
+            "items": [
+              "conf-def"
+            ],
+            "text": "Denying problems, rephrasing, seeing only the good side. Asking those above when in trouble. Avoiding conflict"
+          }
+        },
+        {
+          "stage": "expert",
+          "label": "Expert",
+          "fear": {
+            "items": [
+              "ex-main",
+              "ex-main-2",
+              "ex-main-3",
+              "ex-main-4"
+            ],
+            "text": "Losing the specialness just acquired. Being pulled back into the herd. Losing certainty by opening to others' views. Countered by a posture of not showing weakness"
+          },
+          "defense": {
+            "items": [
+              "ex-def"
+            ],
+            "text": "Intellectualization, rationalization, explaining things away. Blaming structures, tools, others' incompetence"
+          }
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever",
+          "fear": {
+            "items": [
+              "ach-fear",
+              "ach-fear-2"
+            ],
+            "text": "Being pulled back into the dependence and subordination of conformity. Losing progress, control and clear boundaries"
+          },
+          "defense": {
+            "items": [
+              "ach-def"
+            ],
+            "text": "Intellectualization, rationalization, suppression of the shadow"
+          }
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist",
+          "fear": {
+            "items": [
+              "pl-box",
+              "pl-dep-c"
+            ],
+            "text": "Being pulled back into conventional frames. Integrating the parts of oneself that have come to look scattered"
+          },
+          "defense": {
+            "items": [
+              "pl-def",
+              "pl-text"
+            ],
+            "text": "Cynicism and nihilism against the feeling that \"everything is relative\". When fairness and respect for voices are too strong, being unable to decide for fear of being seen as one-sided"
+          }
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist",
+          "fear": {
+            "items": [
+              "st-main",
+              "st-main-3",
+              "st-main-4"
+            ],
+            "text": "Not fulfilling one's potential. Not being able to live by, or neglecting, the universal principles one values above all, such as justice and tolerance. Losing courage"
+          },
+          "defense": {
+            "items": [
+              "st-def"
+            ],
+            "text": "Mainly the \"mature\" level. Suppression, positive reframing, altruism, humor without hostility. Even when an immature defense comes out, one can notice it as a temporary regression"
+          }
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware",
+          "fear": {
+            "items": [
+              "ca-main",
+              "ca-main-2"
+            ],
+            "text": "Being understood by hardly anyone. The anxiety that fearing so may itself be arrogant"
+          },
+          "defense": {
+            "items": [
+              "ca-def"
+            ],
+            "text": "Sublimation, humor without hostility, bracketing. The very need to protect oneself and look good fades"
+          }
+        }
+      ]
+    },
+    "psychological-safety-en-top": {
+      "page": "psychological-safety-en",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "What looks most threatening (anxiety and fear)",
+          "type": "items",
+          "key": "fear"
+        },
+        {
+          "head": "How \"Let's raise psychological safety\" tends to sound (Claude's arrangement)",
+          "type": "reading",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "label": "Self-protective",
+          "fear": {
+            "items": [
+              "sp-main"
+            ],
+            "text": "Being annihilated, being enslaved"
+          },
+          "reading": "psychological-safety-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist",
+          "fear": {
+            "items": [
+              "conf-main",
+              "conf-main-2"
+            ],
+            "text": "Not belonging to the group; being abandoned by important people or the group"
+          },
+          "reading": "psychological-safety-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "label": "Expert",
+          "fear": {
+            "items": [
+              "ex-main"
+            ],
+            "text": "Losing the special status one has just acquired"
+          },
+          "reading": "psychological-safety-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever",
+          "fear": {
+            "items": [
+              "ach-fear",
+              "ach-fear-2"
+            ],
+            "text": "Being pulled back into dependence or subordination. Losing progress and control"
+          },
+          "reading": "psychological-safety-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist",
+          "fear": {
+            "items": [
+              "pl-box"
+            ],
+            "text": "Being pulled back into conventional frames"
+          },
+          "reading": "psychological-safety-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist",
+          "fear": {
+            "items": [
+              "st-main",
+              "st-main-3"
+            ],
+            "text": "Failing to fulfil one's potential. Going against universal principles"
+          },
+          "reading": "psychological-safety-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware and later",
+          "fear": {
+            "items": [
+              "ca-main"
+            ],
+            "text": "Being understood by hardly anyone"
+          },
+          "reading": "psychological-safety-en-construct-aware"
+        }
+      ]
+    },
+    "psychological-safety-en-all": {
+      "page": "psychological-safety-en",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "Anxiety and fear",
+          "type": "items",
+          "key": "fear"
+        },
+        {
+          "head": "Defenses",
+          "type": "items",
+          "key": "defense"
+        },
+        {
+          "head": "Organizations people are drawn to",
+          "type": "text",
+          "key": "org"
+        },
+        {
+          "head": "How \"Let's raise psychological safety\" tends to sound (Claude's arrangement)",
+          "type": "reading",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "label": "Self-protective",
+          "fear": {
+            "items": [
+              "sp-main"
+            ],
+            "text": "Being annihilated, being enslaved"
+          },
+          "defense": {
+            "items": [
+              "sp-def"
+            ],
+            "text": "Blaming others. Fantasy, acting out, projection"
+          },
+          "org": "—",
+          "reading": "psychological-safety-en-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist",
+          "fear": {
+            "items": [
+              "conf-main",
+              "conf-main-2"
+            ],
+            "text": "Not belonging to the group; being abandoned by important people or the group"
+          },
+          "defense": {
+            "items": [
+              "conf-def"
+            ],
+            "text": "Denying problems, rephrasing them, seeing only the good side. Asking those above when in trouble. Avoiding conflict"
+          },
+          "org": "Organizations with clear identity and hierarchy. A preference for direction and guidance. The command-and-control military",
+          "reading": "psychological-safety-en-conformist"
+        },
+        {
+          "stage": "expert",
+          "label": "Expert",
+          "fear": {
+            "items": [
+              "ex-main"
+            ],
+            "text": "Losing the special status one has just acquired"
+          },
+          "defense": {
+            "items": [
+              "ex-def"
+            ],
+            "text": "Intellectualization, rationalization, evasion. Blaming structures, tools or other people's incompetence"
+          },
+          "org": "Engineers, bureaucrats, the various professions",
+          "reading": "psychological-safety-en-expert"
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever",
+          "fear": {
+            "items": [
+              "ach-fear",
+              "ach-fear-2"
+            ],
+            "text": "Being pulled back into dependence or subordination. Losing progress and control"
+          },
+          "defense": {
+            "items": [
+              "ach-def"
+            ],
+            "text": "Intellectualization, rationalization, suppression of the shadow"
+          },
+          "org": "—",
+          "reading": "psychological-safety-en-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist",
+          "fear": {
+            "items": [
+              "pl-box"
+            ],
+            "text": "Being pulled back into conventional frames"
+          },
+          "defense": {
+            "items": [
+              "pl-def"
+            ],
+            "text": "Cynicism and nihilism"
+          },
+          "org": "—",
+          "reading": "psychological-safety-en-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist",
+          "fear": {
+            "items": [
+              "st-main",
+              "st-main-3"
+            ],
+            "text": "Failing to fulfil one's potential. Going against universal principles"
+          },
+          "defense": {
+            "items": [
+              "st-def"
+            ],
+            "text": "Mainly suppression, positive reframing, altruism, non-hostile humor"
+          },
+          "org": "—",
+          "reading": "psychological-safety-en-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware and later",
+          "fear": {
+            "items": [
+              "ca-main"
+            ],
+            "text": "Being understood by hardly anyone"
+          },
+          "defense": {
+            "items": [
+              "ca-def"
+            ],
+            "text": "Sublimation, non-hostile humor, bracketing"
+          },
+          "org": "—",
+          "reading": "psychological-safety-en-construct-aware"
+        }
+      ]
+    },
+    "psychological-safety-en-policy": {
+      "page": "psychological-safety-en",
+      "page_check": "none",
+      "end": "",
+      "columns": [
+        {
+          "head": "Stage",
+          "type": "stage"
+        },
+        {
+          "head": "What looks threatening (Cook-Greuter)",
+          "type": "items",
+          "key": "fear"
+        },
+        {
+          "head": "How people protect themselves (Cook-Greuter)",
+          "type": "items",
+          "key": "defense"
+        },
+        {
+          "head": "Relation to rules and rightness (Cook-Greuter)",
+          "type": "text",
+          "key": "rules"
+        },
+        {
+          "head": "Shapes that measures and rules tend to take (Claude's arrangement)",
+          "type": "reading",
+          "key": "reading"
+        }
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "label": "Self-protective",
+          "fear": {
+            "items": [
+              "sp-main"
+            ],
+            "text": "Being annihilated, being enslaved"
+          },
+          "defense": {
+            "items": [
+              "sp-def"
+            ],
+            "text": "Blaming others. Fantasy, acting out, projection"
+          },
+          "rules": "Knows the rules, but keeps them for immediate gain or to avoid punishment",
+          "reading": "psychological-safety-en-policy-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "label": "Conformist",
+          "fear": {
+            "items": [
+              "conf-main",
+              "conf-main-2"
+            ],
+            "text": "Not belonging to the group; being abandoned by important people or the group"
+          },
+          "defense": {
+            "items": [
+              "conf-def"
+            ],
+            "text": "Denying problems, seeing only the good side. Asking those above when in trouble. Avoiding conflict"
+          },
+          "rules": "Takes in the rules and follows them without question. Divides things into right and wrong, and sees one's own group's way as right",
+          "reading": "psychological-safety-en-policy-conformist"
+        },
+        {
+          "stage": "expert",
+          "label": "Expert",
+          "fear": {
+            "items": [
+              "ex-main"
+            ],
+            "text": "Losing the special status one has just acquired"
+          },
+          "defense": {
+            "items": [
+              "ex-def"
+            ],
+            "text": "Intellectualization, rationalization, evasion. Blaming structures, tools or other people's incompetence"
+          },
+          "rules": "Sees one's own way as the only right way and tries to perfect procedures",
+          "reading": "psychological-safety-en-policy-expert"
+        },
+        {
+          "stage": "achiever",
+          "label": "Achiever",
+          "fear": {
+            "items": [
+              "ach-fear",
+              "ach-fear-2"
+            ],
+            "text": "Being pulled back into dependence or subordination. Losing progress and control"
+          },
+          "defense": {
+            "items": [
+              "ach-def"
+            ],
+            "text": "Intellectualization, rationalization, suppression of the shadow"
+          },
+          "rules": "Will bend and break rules, giving reasons, for the sake of goals or ideals",
+          "reading": "psychological-safety-en-policy-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "label": "Pluralist",
+          "fear": {
+            "items": [
+              "pl-box"
+            ],
+            "text": "Being pulled back into conventional frames"
+          },
+          "defense": {
+            "items": [
+              "pl-def"
+            ],
+            "text": "Cynicism and nihilism"
+          },
+          "rules": "Sees all views as equal, with no place from which one can evaluate with certainty. Tends to see hierarchy as oppression; deciding tends to stall",
+          "reading": "psychological-safety-en-policy-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "label": "Strategist",
+          "fear": {
+            "items": [
+              "st-main",
+              "st-main-3"
+            ],
+            "text": "Failing to fulfil one's potential. Going against universal principles"
+          },
+          "defense": {
+            "items": [
+              "st-def"
+            ],
+            "text": "Mainly suppression, positive reframing, altruism, non-hostile humor"
+          },
+          "rules": "Distinguishes biased judgment from wise discernment, and sees evaluating and choosing as indispensable. Compares and integrates many views",
+          "reading": "psychological-safety-en-policy-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "label": "Construct-aware and later",
+          "fear": {
+            "items": [
+              "ca-main"
+            ],
+            "text": "Being understood by hardly anyone"
+          },
+          "defense": {
+            "items": [
+              "ca-def"
+            ],
+            "text": "Sublimation, non-hostile humor, bracketing"
+          },
+          "rules": "Becomes aware of the very habit of automatically judging good and bad",
+          "reading": "psychological-safety-en-policy-construct-aware"
         }
       ]
     }
