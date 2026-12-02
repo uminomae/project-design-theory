@@ -4,12 +4,12 @@
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>頭の働きを、心や身体から切り離せないと見てきた論は、何を言ってきたのでしょうか。「暗黙知」や「現場力」と呼ばれるものは、その中のどこにあるのでしょうか。</p>
 
-このページは、能力にまつわるページの一つで、「[能力とは](abilities.html)」から呼ばれています。「[思考とは](thinking.html)」の章「頭だけでは分けきれないところ」からも呼ばれています。pjdhiro の問いに、Claude が原典を読んで答える形で書いています。始まりは、創造的思考を、思考・心理・感覚の視点ごとに部品へ分けていく話をしていたときの、pjdhiro の次の言葉です。
+このページは、能力にまつわるページの一つで、「[能力とは](abilities.html)」から呼ばれています。「[思考とは](thinking.html#th-extended)」の章「「考える」ことは、頭の中だけで起きているのか」とつながっています。pjdhiro の問いに、Claude が原典を読んで答える形で書いています。始まりは、創造的思考を、思考・心理・感覚の視点ごとに部品へ分けていく話をしていたときの、pjdhiro の次の言葉です。
 
 <strong>pjdhiro の見方：</strong>感覚と心理と思考はセットで☯️（陰陽）だと思うから、分けづらい。
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-頭の働きを心や身体から切り離さずに見てきた論は、哲学・心理学・認知科学・技能の研究・東洋の身体論にまたがっています。どの論も、「考える」ことを頭の中だけに閉じず、身体や、感じや、置かれた状況との行き来の中に置いています。このページは、その面を六つに並べます。言葉にできない知、経験で育つ技能と知恵、身体と世界の中で働く心、感じから考えること、感情と身体の内側の感覚、修行で心と身体を一緒に鍛えること、です。暗黙知は、この並びの一つ目の名前で、技能の研究ではやり方の知として、仕事の場では熟練の技能の名前として使われてきました。現場力は、日本の仕事の場で強みの名前として使われていますが、読んだ公的な文書に定義はありませんでした。
+頭の働きを心や身体から切り離さずに見てきた論は、哲学・心理学・認知科学・技能の研究・東洋の身体論にまたがっています。どの論も、「考える」ことを頭の中だけに閉じず、身体や、感じや、置かれた状況との行き来の中に置いています。このページは、その面を六つに並べます。言葉にできない知、経験で育つ技能と知恵、身体と世界の中で働く心、感じから考えること、感情と身体の内側の感覚、修行で心と身体を一緒に鍛えること、です。暗黙知は、この並びの一つ目の名前で、技能の研究ではやり方の知として、仕事の場では熟練の技能を支える知として使われてきました。現場力は、日本の仕事の場で強みの名前として使われていますが、読んだ公的な文書は、一義的に定めるのは難しいとしたうえで、仮の定義を置いています。
 <ul class="reader-lead__list">
 <li><b><a href="#ia-tacit">言葉にできるより多くを知っている</a></b>：ポランニーの暗黙知です。</li>
 <li><b><a href="#ia-skill">規則から、状況を丸ごと見る動きへ</a></b>：ドレイファス兄弟の技能の段と、アリストテレスの実践知です。</li>
@@ -34,7 +34,7 @@
 
 ポランニーは 1964 年の講演で、「私たちは、語れるより多くを知ることができる」と言いました。暗黙知には二つの項がある、とポランニーは説明します。一つは、私たちがそれに頼っている手がかり（近接項）です。もう一つは、手がかりを通して注意を向けている先（遠隔項）です。顔の例なら、目や鼻の細かな形が近接項で、見分けた顔が遠隔項です。言葉にできないのは、近接項の側の知です。
 
-ポランニーは、この知り方を身体と結びつけました。何かを近接項として使うとき、私たちはそれを自分の身体に取り込むか、身体をそれを含むところまで広げる、と言います。杖を使い慣れた人が、手のひらの感触でなく杖の先の地面を感じるのは、その例です。1965 年の論文では、世界との意識的なやりとりはどれも、身体をそれと気づかずに使うことを含む、と書いています。私たちは、まとまったものを、その部分の中に住み込むことで知る、とも書いています。
+ポランニーは、この知り方を身体と結びつけました。何かを近接項として使うとき、私たちはそれを自分の身体に取り込むか、身体をそれを含むところまで広げる、と言います。杖を使い慣れた人が、手のひらの感触でなく杖の先が物に触れるのを感じるのは、その例です。1965 年の論文では、世界との意識的なやりとりはどれも、身体に注意を向けずに、手がかりとして使うことを含む、と書いています。私たちは、まとまったものを、その部分の中に住み込むことで知る、とも書いています。
 
 ここでは、知ることと、身体と、注意を向けることが、一つの働きとして書かれています。考えることを、身体の外で起きる言葉の操作として切り出していません。
 
@@ -50,11 +50,11 @@
 
 <a id="ia-skill"></a>車の運転を習い始めたころは、ミラーを見て、合図を出して、と手順を一つずつ頭の中で確かめます。慣れると、そうした確かめなしに、道の状況に体が応じます。この移り変わりを段に分けたのが、数学者のスチュアート・ドレイファスと、哲学者のヒューバート・ドレイファスの兄弟です。
 
-兄弟は 1980 年の報告で、技能を身につける過程を五つの段に分けました。初心者・一人前・上手・熟達・名人です。初心者は、仕事の場を、文脈から切り離した特徴に分けて見て、規則を当てはめます。段が上がるにつれて、抽象的な原理に頼る度合いが減り、具体的な経験に頼る度合いが増える、と兄弟は書いています。熟達の段では、経験した状況の蓄えがとても大きくなり、ふつうは、目の前の状況そのものが、直観的にふさわしい動きを指し示すようになります。名人の段の操縦士は、飛行機を操縦していると意識するのでなく、自分が飛んでいるという経験をしている、と書いています。報告の表では、状況の見方が「分解した見方」から「全体の見方」へ、決め方が「分析」から「直観」へ移ります。
+兄弟は 1980 年の報告で、技能を身につける過程を五つの段に分けました。初心者・一人前・上手・熟達・名人です。初心者は、仕事の場を、文脈から切り離した特徴に分けて見て、規則を当てはめます。段が上がるにつれて、抽象的な原理に頼る度合いが減り、具体的な経験に頼る度合いが増える、と兄弟は書いています。熟達の段では、経験した状況の蓄えがとても大きくなり、ふつうは、目の前の状況そのものが、直観的にふさわしい動きを指し示すようになります。熟達の段の操縦士は、飛行機を操縦していると意識するのでなく、自分が飛んでいるという経験をしている、と書いています。報告の表では、状況の見方が「分解した見方」から「全体の見方」へ、決め方が「分析」から「直観」へ移ります。
 
-経験の中で育つ知は、古くから知られていました。アリストテレスは『ニコマコス倫理学』の第 6 巻で、ものを作る力（技術）と、人にとって善いことと悪いことについて行う力（実践知）を分けました。実践知は、一般的なことだけでなく、個別のことも見分けなければなりません。だから、経験のある人の方が、知識だけを持つ人より実践に長けている、とアリストテレスは書いています。若者は幾何学や数学には長じても、実践知を持つ若者は見つからない、とも書いています。個別のことは経験から身につくもので、若者にはその経験がないからです。
+経験の中で育つ知は、古くから知られていました。アリストテレスは『ニコマコス倫理学』の第 6 巻で、ものを作る力（技術）と、人にとって善いことと悪いことについて行う力（実践知）を分けました。実践知は、一般的なことだけでなく、個別のことも見分けなければなりません。だから、一般のことを知っているだけの人より、経験のある人の方が実践に長けていることがある、とアリストテレスは書いています。若者は幾何学や数学には長じても、実践知を持つ若者は見つからないと考えられている、とも書いています。個別のことは経験から身につくもので、若者にはその経験がないからです。
 
-二つの論は、規則や原理を知っていることと、その場で善く動けることを分けています。そして、後者は身体と経験の中でしか育たない、という所で重なります。
+二つの論は、規則や原理を知っていることと、その場で善く動けることを分けています。そして、後者は経験の中で育つ、という所で重なります。
 
 <details><summary>出典</summary>
 
@@ -76,7 +76,7 @@
 
 <details><summary>出典</summary>
 
-出典：Thompson, E., & Varela, F. J. ([2001](https://doi.org/10.1016/S1364-6613(00)01750-2)) Radical embodiment: neural dynamics and consciousness. *Trends in Cognitive Sciences* 5(10), 418–425（[著者トンプソンのサイトに置かれた出版社の誌面](https://evanthompson.me/wp-content/uploads/2012/11/thompson-varela-tics-2001.pdf)で本文照合済。「cut across the brain–body–world divisions, rather than being brain-bound neural events」と「'enactive' cognitive science」は p.418、身体と環境を剥がせるかは p.423）。Thompson, E. ([2025](https://doi.org/10.1007/s11097-025-10079-2)) Enaction as the bringing forth of worlds. *Phenomenology and the Cognitive Sciences*（先行公開。[著者のサイトの写し](https://evanthompson.me/wp-content/uploads/2025/09/thompson-enaction-as-the-bringing-forth-of-worlds.pdf)で本文照合済。頁は PDF の頁。1991 年の共著の本〔2017 年の改訂版の p.xx〕から引いた定義は p.3）。Barsalou, L. W. ([2008](https://doi.org/10.1146/annurev.psych.59.103006.093639)) Grounded cognition. *Annual Review of Psychology* 59, 617–645（[著者の研究室のサイトに置かれた出版社の誌面](http://barsaloulab.org/Online_Articles/2008-Barsalou-ARP-grounded_cognition.pdf)で本文照合済。「modal simulations, bodily states, and situated action underlie cognition」は p.617、模擬の定義は p.618、「Bodily states are not necessary for cognitive activity, although they can be closely related to it」は p.620）。
+出典：Thompson, E., & Varela, F. J. ([2001](https://doi.org/10.1016/S1364-6613(00)01750-2)) Radical embodiment: neural dynamics and consciousness. *Trends in Cognitive Sciences* 5(10), 418–425（[著者トンプソンのサイトに置かれた出版社の誌面](https://evanthompson.me/wp-content/uploads/2012/11/thompson-varela-tics-2001.pdf)で本文照合済。「cut across the brain–body–world divisions, rather than being brain-bound neural events」と「'enactive' cognitive science」は p.418、身体と環境を剥がせるかは p.423）。Thompson, E. ([2025](https://doi.org/10.1007/s11097-025-10079-2)) Enaction as the bringing forth of worlds. *Phenomenology and the Cognitive Sciences*（先行公開。[著者のサイトの写し](https://evanthompson.me/wp-content/uploads/2025/09/thompson-enaction-as-the-bringing-forth-of-worlds.pdf)で本文照合済。頁は PDF の頁。1991 年の共著の本から引いた定義は p.3）。Barsalou, L. W. ([2008](https://doi.org/10.1146/annurev.psych.59.103006.093639)) Grounded cognition. *Annual Review of Psychology* 59, 617–645（[著者の研究室のサイトに置かれた出版社の誌面](http://barsaloulab.org/Online_Articles/2008-Barsalou-ARP-grounded_cognition.pdf)で本文照合済。「modal simulations, bodily states, and situated action underlie cognition」は p.617、模擬の定義は p.618、「Bodily states are not necessary for cognitive activity, although they can be closely related to it」は p.620）。
 
 </details>
 
@@ -88,13 +88,13 @@
 
 ジェンドリンは 1992 年の論文で、自分の置かれた状況の込み入りぐあいを、身体で感じている、ごく馴染みの感じがある、と書きました。それを指す普通の言葉は無く、心理療法の場では「フェルトセンス（感じられた意味）」と呼んでいる、というのです。ジェンドリンは、この身体の感じは状況そのもので、もともとやりとりであり、二つのものが混ざったものではない、とも書いています。
 
-2004 年には、この感じから新しい言葉を作っていく方法を「辺縁で考える（Thinking at the Edge）」としてまとめました。言われる必要があるのに、はじめは形にならない身体の感じでしかないものを、新しい言葉で言い表す、体系だった方法です。フェルトセンスから話された言葉は、フェルトセンスに働きかけ、感じが動き、開き、育つことで分かる、とジェンドリンは書いています。そして、置かれた状況と、身体と、言葉は、一つの系をなす、と言います。言葉は身体の感じを写すのでなく、身体を先へ運ぶ、というのです。
+2004 年には、この感じから新しい言葉を作っていく方法「辺縁で考える（Thinking at the Edge）」を紹介する文を書きました。方法のもとはジェンドリンの大学の授業で、方法として構想して作ったのはメアリー・ヘンドリックスだ、とジェンドリンは書いています。言われる必要があるのに、はじめは形にならない身体の感じでしかないものを、新しい言葉で言い表す、体系だった方法です。フェルトセンスから話された言葉は、フェルトセンスに働きかけ、感じが動き、開き、育つことで分かる、とジェンドリンは書いています。そして、置かれた状況と、身体と、言葉は、一つの系をなす、と言います。言葉は身体の感じを写すのでなく、身体を先へ運ぶ、というのです。
 
 ここでは、考えることと、感じることと、言葉にすることが、行き来しながら一緒に進むものとして書かれています。
 
 <details><summary>出典</summary>
 
-出典：Gendlin, E. T. ([1992](https://doi.org/10.1007/BF01252424)) The primacy of the body, not the primacy of perception. *Man and World* 25(3–4), 341–353（[国際フォーカシング研究所の The Gendlin Online Library の頁の Wayback の記録](https://web.archive.org/web/20190422010959/http://www.focusing.org/gendlin/docs/gol_2162.html)で本文照合済。この写しは pp.343–353 の抜粋を少し改めたもので、頁の印は無い。「there is no common word for this utterly familiar bodily sense of the intricacy of our situations」「In therapy we now call it a "felt sense."」「The body-sense is the situation, inherently an interaction, not a mix of two things.」）。Gendlin, E. T. (2004) Introduction to 'Thinking at the Edge'. *The Folio* 19(1), 1–8（[同じ文庫の頁の Wayback の記録](https://web.archive.org/web/20161026215641/http://www.focusing.org/gendlin/docs/gol_2160.html)で本文照合済。「an inchoate 'bodily sense.'」「It moves, opens, and develops.」「The situations in which we find ourselves, the body, and the language form a single system together.」「What we say doesn't represent the bodily sense. Rather it carries the body forward.」）。
+出典：Gendlin, E. T. ([1992](https://doi.org/10.1007/BF01252424)) The primacy of the body, not the primacy of perception. *Man and World* 25(3–4), 341–353（[国際フォーカシング研究所の The Gendlin Online Library の頁の Wayback の記録](https://web.archive.org/web/20190422010959/http://www.focusing.org/gendlin/docs/gol_2162.html)で本文照合済。この写しは pp.343–353 の抜粋を少し改めたもので、頁の印は無い。「there is no common word for this utterly familiar bodily sense of the intricacy of our situations」「In therapy we now call it a "felt sense."」「The body-sense is the situation, inherently an interaction, not a mix of two things.」）。Gendlin, E. T. (2004) Introduction to 'Thinking at the Edge'. *The Folio* 19(1), 1–8（[同じ文庫の頁の Wayback の記録](https://web.archive.org/web/20161026215641/http://www.focusing.org/gendlin/docs/gol_2160.html)で本文照合済。「an inchoate 'bodily sense.'」「It moves, opens, and develops.」「The situations in which we find ourselves, the body, and the language form a single system together.」「What we say doesn't represent the bodily sense. Rather it carries the body forward.」「TAE stems from my course called "Theory Construction"」「TAE was envisioned and created by Mary Hendricks.」）。
 
 </details>
 
@@ -104,7 +104,7 @@
 
 <a id="ia-feeling"></a>緊張すると心臓が速く打ちます。そのとき私たちは、心臓が速いと感じているのでしょうか、それとも緊張を感じているのでしょうか。心臓の鼓動や呼吸、胃の具合のような、身体の内側の変化を感じることを、研究者は内受容（interoception）と呼んでいます。
 
-心理学者のサラ・ガーフィンケルらは、2015 年の論文で、内受容は身体の内側の変化を感じることで、認知や感情と相互に作用する、と書きました。同じ論文は、内受容を測ると、正確さと、自分で感じていると思う度合いと、自分の正確さへの自覚の三つが、互いに分かれて別々に動く、と報告しています。
+心理学者のサラ・ガーフィンケルらは、2015 年の論文で、内受容は身体の内側の変化を感じることで、認知や感情と相互に作用する、と書きました。同じ論文は、健康な参加者 80 人で心拍を感じ取る力を測ると、正確さと、自分で感じていると思う度合いと、自分の正確さへの自覚の三つは区別でき、どれか一つからほかを十分には言い当てられなかった、と報告しています。
 
 神経科学者のアニル・セスは、2013 年の論文で、感情の中身は、身体の状態の変化が何によって起きたかを、脳が内と外の原因から推し量ることで決まる、という仮説を出しました。この見方では、心臓が速いという身体の信号と、それを何と読むかという推し量りとが、一緒になって一つの感情になります。
 
@@ -122,13 +122,13 @@
 
 <a id="ia-practice"></a>ここまでの論は、主に西洋の哲学と科学から来ています。東洋の思想には、はじめから心と身体を分けずに鍛える伝統があります。
 
-哲学者の湯浅泰雄は、1987 年の論文で、東洋の身体観の特徴は、身体を外から見るだけでなく、内側から見ることだ、と書きました。修行とは、身体の訓練を通して心を訓練し、迷いを去って悟りに至ることだ、とも書いています。修行によって至る理想の状態は、心の働きと身体の働きが一つになるような境地だ、と湯浅は言います。
+哲学者の湯浅泰雄は、1986 年の学会の講演（1987 年の誌面）で、東洋の身体観の特徴は、身体を外から見るだけでなく、内側から見ることだ、と書きました。修行とは、身体の訓練を通して心を訓練し、迷いを去って悟りに至ることだ、とも書いています。修行によって至る理想の状態は、心の働きと身体の働きが一つになるような境地だ、と湯浅は言います。
 
 湯浅の言う修行は、考え方を頭で学ぶことではなく、坐る・息をする・動くといった身体の訓練を通して、心の働き方が変わっていくことです。止観（瞑想）のような修行が、何をしているのかは「[止観とは](shikan.html)」にあります。
 
 <details><summary>出典</summary>
 
-出典：湯浅泰雄（[1987](https://doi.org/10.5432/jjpehss.KJ00003405618)）東洋の身体論と現代. 『体育学研究』32(1), 1–10（J-STAGE の出版社の公開版で本文照合済。文字の層が崩れているので、頁の画像で読みました。身体を内側から見ることと修行の定義は p.5、心の働きと身体の働きが一つになる境地は p.10）。
+出典：湯浅泰雄（[1987](https://doi.org/10.5432/jjpehss.KJ00003405618)）東洋の身体論と現代. 『体育学研究』32(1), 1–10（日本体育学会第 37 回大会の特別講演〔1986 年 11 月 27 日〕の記録。p.1 の注。J-STAGE の出版社の公開版で本文照合済。文字の層が崩れているので、頁の画像で読みました。身体を内側から見ることと修行の定義は p.5、心の働きと身体の働きが一つになる境地は p.10）。
 
 </details>
 
@@ -138,25 +138,25 @@
 
 <a id="ia-place"></a>暗黙知の語は、ポランニーの哲学から、心理学の測定と、仕事の場へ広がりました。広がった先で、何を指す名前になったかを見ます。
 
-心理学者のロバート・スタンバーグらは、仕事の場で働く暗黙知を測ろうとしました。スタンバーグが加わった米陸軍の研究所の 1994 年の報告は、暗黙知を、行為や言葉から推し量られる知と定めました。そして、三つの性質を挙げています。手続きの形をしていること、人が大事にする目的に届くのに役立つこと、他人の助けをほとんど借りずに身につくこと、です。暗黙知は「何であるかを知ること」でなく、「どうやるかを知ること」の形をとる、とも書いています。2002 年の同じ研究所の報告は、暗黙知は、正式な教えよりも、主に自分の経験から得られる、と書いています。
+心理学者のロバート・スタンバーグらは、仕事の場で働く暗黙知を測ろうとしました。スタンバーグが加わった米陸軍の研究所の 1994 年の報告は、辞書の定義を引いて、暗黙知を、行為や言葉から推し量られる知としました。そして、三つの性質を挙げています。手続きの形をしていること、人が大事にする目的に届くのに役立つこと、他人の助けをほとんど借りずに身につくこと、です。暗黙知は「何であるかを知ること」でなく、「どうやるかを知ること」の形をとる、とも書いています。2002 年の同じ研究所の報告は、暗黙知は、正式な教えよりも、主に自分の経験から得られる、と書いています。
 
 経営学者の野中郁次郎は、1994 年の論文で、組織の知識は、暗黙知と形式知の絶え間ない対話から生まれる、と書きました。形式知は、形式的で体系だった言葉で伝えられる知で、暗黙知は、人に結びついていて、形にしにくく伝えにくい知です。野中の論を目指すときに何に気をつけるかは、「[野中郁次郎の理想を目指すとき、どこに気をつけるか](nonaka-complement.html)」にあります。
 
 日本のものづくりの場では、同じ区別が、技術と技能の区別として使われています。経済産業省などの『2019 年版ものづくり白書』は、技術は形式知を主にしていて、人を離れて伝わる、と書きました。それに対して、技能は、人に内在する、暗黙知を主にする能力で、その人を離れてはありえず、実際の体験などを通じて人から人へ受け継がれる、と書いています。白書は、暗黙知に支えられてきた「匠の技」を、生産性の高い技術へ移していくことが大事だ、とも書いています。
 
-現場力の語は、こうした文脈で使われてきました。『2018 年版ものづくり白書』は、日本の強みとして、高い「技術力」と高度な「現場力」を挙げ、熟練技能者の知を形式知にして、組織の知として使える仕組みを作ることを勧めています。ただ、読んだ白書は、現場力を強みの名前として使っていて、それが何を指すかの定義は書いていません。
+現場力の語は、こうした文脈で使われてきました。『2018 年版ものづくり白書』は、日本の強みとして、高い「技術力」と高度な「現場力」を挙げ、熟練技能者の知を形式知にして、組織の知として使える仕組みを作ることを勧めています。同じ白書は、別の節で、現場力は一義的に定義することは難しいとしたうえで、アンケートをもとに、「暗黙知や職人技」も使いながら、問題を見つけ、部門を超えて連携し、解決の道筋を見いだせる力、と仮に置いています。
 
 pjdhiro は、思考や推論を整理しようとしていたとき、思考を支えるものとして、現場力の語を挙げていました。
 
 <strong>pjdhiro の見方：</strong>思考をさせる心構えや体力のようなものもあったと思う。現場力のような曖昧な形で。
 
-読んだ原典を並べると、現場力の語は、少なくとも二つのものを一緒に指しているように見えます。一つは、このページで見てきた、経験の中で身体と一緒に育つ暗黙の知です。もう一つは、pjdhiro の言う、考えることを動かす心構えや体力です。後者は「[思考を動かす構えと体力](thinking-dispositions.html)」が受け持ちます。定義が無いまま強みの名前として使われていることは、この語が、分けられないものを分けずにまとめて指すのに便利だったから、なのかもしれません。これは、このページの仮説です。
+読んだ原典を並べると、現場力の語は、少なくとも二つのものを一緒に指しているように見えます。一つは、このページで見てきた、経験の中で身体と一緒に育つ暗黙の知です。もう一つは、pjdhiro の言う、考えることを動かす心構えや体力です。後者は「[思考を動かす構えと体力](thinking-dispositions.html)」が受け持ちます。一義的に定めにくいまま強みの名前として使われていることは、この語が、分けられないものを分けずにまとめて指すのに便利だったから、なのかもしれません。これは、このページの仮説です。
 
 時間に追われる現場の人たちが、実際にどう決めているかの研究（クラインら）は、「[意思決定とは](decision-making.html#dm-klein)」にあります。
 
 <details><summary>出典</summary>
 
-出典：Horvath, J. A., Williams, W. M., Forsythe, G. B., Sweeney, P. J., Sternberg, R. J., McNally, J. A., & Wattendorf, J. (1994) *Tacit Knowledge in Military Leadership: A Review of the Literature*. Technical Report 1017, U.S. Army Research Institute for the Behavioral and Social Sciences（表紙に「Approved for public release」。[Internet Archive の DTIC の収集にある文字起こし](https://archive.org/details/DTIC_ADA291140)で本文照合済。暗黙知の定義は p.3、三つの性質と「It takes the form of "knowing how" rather than "knowing that."」は p.4）。Hedlund, J., Antonakis, J., & Sternberg, R. J. (2002) *Understanding the Lessons of Experience*. Research Note 2003-04, U.S. Army Research Institute（[DTIC ADA412016 の公開 PDF の Wayback の記録](https://web.archive.org/web/20231119052216/https://apps.dtic.mil/sti/pdfs/ADA412016.pdf)で本文照合済。経験から来る知は p.8、「drawn primarily from personal experience rather than formal instruction」は p.9）。Nonaka, I. ([1994](https://doi.org/10.1287/orsc.5.1.14)) A dynamic theory of organizational knowledge creation. *Organization Science* 5(1), 14–37（[ケンタッキー大学の授業の頁に置かれた誌面の Wayback の記録](https://web.archive.org/web/20261009125025/https://www.uky.edu/~gmswan3/EDC608/Nonaka_1994.pdf)で本文照合済。「a continuous dialogue between tacit and explicit knowledge」は p.14、二つの知の定義は p.16）。経済産業省・厚生労働省・文部科学省（2019）『2019年版ものづくり白書』第 1 部第 3 章第 1 節（[経済産業省の PDF の Wayback の記録](https://web.archive.org/web/20200529034124/https://www.meti.go.jp/report/whitepaper/mono/2019/honbun_pdf/pdf/honbun_01_03_01.pdf)で本文照合済。技術と技能の区別は p.199、「匠の技」の段は p.217）。同（2018）『2018年版ものづくり白書』第 1 部第 1 章第 3 節（[経済産業省の PDF の Wayback の記録](https://web.archive.org/web/20180728045031/http://www.meti.go.jp/report/whitepaper/mono/2018/honbun_pdf/pdf/honbun01_01_03.pdf)で本文照合済。「技術力」と「現場力」は p.129、熟練技能者の知の形式知化は p.131）。
+出典：Horvath, J. A., Williams, W. M., Forsythe, G. B., Sweeney, P. J., Sternberg, R. J., McNally, J. A., & Wattendorf, J. (1994) *Tacit Knowledge in Military Leadership: A Review of the Literature*. Technical Report 1017, U.S. Army Research Institute for the Behavioral and Social Sciences（表紙に「Approved for public release」。[Internet Archive の DTIC の収集にある文字起こし](https://archive.org/details/DTIC_ADA291140)で本文照合済。暗黙知の定義は p.3、三つの性質と「It takes the form of "knowing how" rather than "knowing that."」は p.4）。Hedlund, J., Antonakis, J., & Sternberg, R. J. (2002) *Tacit Knowledge and Practical Intelligence: Understanding the Lessons of Experience*. Research Note 2003-04, U.S. Army Research Institute（[DTIC ADA412016 の公開 PDF の Wayback の記録](https://web.archive.org/web/20231119052216/https://apps.dtic.mil/sti/pdfs/ADA412016.pdf)で本文照合済。経験から来る知は p.8、「drawn primarily from personal experience rather than formal instruction」は p.9）。Nonaka, I. ([1994](https://doi.org/10.1287/orsc.5.1.14)) A dynamic theory of organizational knowledge creation. *Organization Science* 5(1), 14–37（[ケンタッキー大学の授業の頁に置かれた誌面の Wayback の記録](https://web.archive.org/web/20261009125025/https://www.uky.edu/~gmswan3/EDC608/Nonaka_1994.pdf)で本文照合済。「a continuous dialogue between tacit and explicit knowledge」は p.14、二つの知の定義は p.16）。経済産業省・厚生労働省・文部科学省（2019）『2019年版ものづくり白書』第 1 部第 3 章第 1 節（[経済産業省の PDF の Wayback の記録](https://web.archive.org/web/20200529034124/https://www.meti.go.jp/report/whitepaper/mono/2019/honbun_pdf/pdf/honbun_01_03_01.pdf)で本文照合済。技術と技能の区別は p.199、「匠の技」の段は p.217）。同（2018）『2018年版ものづくり白書』第 1 部第 1 章第 3 節（[経済産業省の PDF の Wayback の記録](https://web.archive.org/web/20180728045031/http://www.meti.go.jp/report/whitepaper/mono/2018/honbun_pdf/pdf/honbun01_01_03.pdf)で本文照合済。「技術力」と「現場力」は p.129、熟練技能者の知の形式知化は p.131）。同（2018）『2018年版ものづくり白書』第 1 部第 1 章第 2 節（[経済産業省の PDF の Wayback の記録](https://web.archive.org/web/20180728002241/http://www.meti.go.jp/report/whitepaper/mono/2018/honbun_pdf/pdf/honbun01_01_02.pdf)で本文照合済。現場力を一義的に定義するのが難しいことは p.86、図 121-3「現場力の再定義」は p.87）。
 
 </details>
 
@@ -172,9 +172,9 @@ pjdhiro は、思考や推論を整理しようとしていたとき、思考を
 |---|---|---|
 | 言葉にできない知 | ポランニー | 知ることは、身体を手がかりとして使い、注意を先へ向ける働き |
 | 経験で育つ技能と知恵 | ドレイファス兄弟・アリストテレス | 規則を知ることと、その場で善く動けることは別で、後者は経験の中で育つ |
-| 身体と世界の中の心 | トンプソンとヴァレラ・バーサルー | 認知は、脳と身体と世界の区切りを横切る。身体の模擬と状況の中の行為が土台になる |
+| 身体と世界の中の心 | トンプソンとヴァレラ・バーサルー | 意識に大事な働きは、脳と身体と世界の区切りを横切る。感覚の模擬と、身体の状態と、状況の中の行為が、認知の土台になる |
 | 感じから考える | ジェンドリン | 言葉になる前の身体の感じと、言葉と、状況が、一つの系として一緒に進む |
-| 感情と身体の内側の感覚 | ガーフィンケルら・セス | 身体の内側の信号と、それを推し量る働きが、一緒に感情になる |
+| 感情と身体の内側の感覚 | ガーフィンケルら・セス | 身体の内側の感覚には、分けて測れる面がある。セスの仮説では、身体の信号と、その原因を推し量る働きが、一緒に感情になる |
 | 修行で心と身体を一緒に鍛える | 湯浅 | 身体の訓練を通して、心の働き方が変わる |
 
 </div>
@@ -187,4 +187,4 @@ pjdhiro は、思考や推論を整理しようとしていたとき、思考を
 
 <strong>pjdhiro の見方：</strong>暗黙知の形式化。基本的な作業だと思いますが、AI がないと大変ですね。逆にいえば、これからは楽になる。
 
-このページが並べた六つの面は、形式知にしにくい所がどこにあるかの一覧として読むこともできます。分けて並べたので、別々のものに見えるかもしれません。けれども、どの面も、ほかの面と行き来しながら働いているものとして書かれていました。
+このページが並べた六つの面は、形式知にしにくい所がどこにあるかの一覧として読むこともできます。分けて並べたので、別々のものに見えるかもしれません。けれども、このページは、これらの面が互いに行き来しながら働いているものとして読んでいます。
