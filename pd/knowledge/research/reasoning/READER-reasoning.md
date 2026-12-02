@@ -11,7 +11,7 @@
 このページは、そのうちの推論を、これまでどう数えられ、どう言われてきたかから見ます。答えは、Claude が原典を読んで書いています。
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-読んだ論者はみな、最初に、結論が前提から必ず出るかで推論を切っています。アリストテレスは前提から「必ず出てくる」シュロギスモス（三段論法とも訳されます）を帰納から分け、カントは結論に必然を与えるかで、パースは分析的か総合的かで、いまの哲学の事典は前提が結論を必ず支えるか、確からしくするだけかで分けました。分け方が割れるのは、必ず出ない側、つまり知識を広げる側です。アリストテレスとミルはこの側を帰納にまとめ、カントは帰納と類推に、パースは、引くのが数えられるものか性質かで、帰納と仮説に分けました。数が二つにも三つにもなるのは、ここをどう切るかの違いです。類推の置き場はさらに割れ、帰納の一つ、あるいは完全な帰納に届かない議論（アリストテレス・ミル）、帰納と並ぶ一つ（カント）、三つの形の組み合わせ（パース）、事実についての推論すべての土台（ヒューム）と、互いに食い違います。必ず出る側にも異論があり、ミルは、三段論法の結論は前提に先に入っているという批判に、反論できないと認めました。<br><br>ここから、このページは次のように定めます（このページの読み）。推論とは、分かっていることから分かっていないことを引き出す働きです。その形は、まず結論が前提から必ず出るかで二つに分かれ、ここは論者が一致します。必ず出ない側は、何が似ていると当てにするかで分かれます。見ていない事例が見た事例に似ていること（帰納）、性質の合う説明が当たっていること（仮説）、似ている一つが別の一つに似ていること（類推）です。必ず出る側は前提の外へ出ず、広げる側はどれも「似ている」ことを当てにするので、どの形も、それだけでは結論を確かにしきれません。
+読んだ論者の多くは、結論が前提から必ず出るかを、推論を分ける切れ目の一つにしています。アリストテレスは前提から「必ず出てくる」シュロギスモス（三段論法とも訳されます）を帰納から分け、パースは分析的か総合的かで分けました。カントは、まず間に立つ判断が要るかで直接と間接の推理に分け、そのあとで、結論に必然を与えるかで理性の推理と判断力の推理を分けました。いまの哲学の事典は、前提が結論を必ず支えるか、確からしくするだけかで分ける説明を、いくつかある案の一つとして紹介し、分け方に合意は無いと書いています。分け方が割れるのは、必ず出ない側です。この側は知識を広げる側とほぼ重なりますが、ぴったりとは重なりません。パースは、確からしくしか出ない演繹（袋の豆の大部分が白いなら、この一握りもおそらく大部分が白い）も挙げています。ミルは、推論はふつう帰納と推理の二つと言われる、と紹介したうえで、その両方の基礎に、個別のことから個別のことへ進む推論を置きました。アリストテレスは必ず出ない側を帰納にまとめ、カントは帰納と類推に、パースは 1883 年の論文で、引くのが数えられるものか性質かで、帰納と仮説に分けました。数が二つにも三つにもなるのは、ここをどう切るかの違いです。類推の置き場はさらに割れ、帰納の一つ、あるいは完全な帰納に届かない議論（アリストテレス・ミル）、帰納と並ぶ一つ（カント）、三つの形の組み合わせ（パース）、事実についての推論すべての土台（ヒューム）と、互いに食い違います。必ず出る側にも異論があり、ミルは、三段論法の結論は前提に先に入っているという批判に、反論できないと認めました。<br><br>ここから、このページは次のように定めます（このページの読み）。推論とは、分かっていることから分かっていないことを引き出す働きです。その形を、このページでは、まず結論が前提から必ず出るかで二つに分けます。必ず出ない側は、何が似ていると当てにするかで分かれます。見ていない事例が見た事例に似ていること（帰納）、性質の合う説明が当たっていること（仮説）、似ている一つが別の一つに似ていること（類推）です。必ず出る側は前提の外へ出ず、広げる側はどれも「似ている」ことを当てにするので、どの形も、それだけでは結論を確かにしきれません。
 <ul class="reader-lead__list">
 <li><b><a href="#rs-count">推論は、いくつに数えられてきたか</a></b>：二つ・三つの数え方と二段の分け方を、誰が、何を単位に数えたかで並べます。</li>
 <li><b><a href="#rs-map">四つの形を、何から何へ推すかで並べる</a></b>：このページが並べる四つの形を、何から何へ推すかと、それだけでは何を確かにできないかで見ます。</li>
@@ -34,12 +34,12 @@
 | 誰が・どこで | 数 | 何で分けたか | 類推（似たものから推すこと）の置き場 |
 |---|---|---|---|
 | アリストテレス『トピカ』『分析論前書』『弁論術』 | 二つ：シュロギスモス（三段論法）と帰納 | 置いたことから必ず出るか、個別から一般へ進むか | 「例」は、弁論での帰納 |
-| カント『論理学』（1800） | 二段の二分：直接の推理と間接の推理。間接の推理は理性の推理と判断力の推理。判断力の推理は帰納と類推 | 間に立つ判断が要るか。結論に必然を与えるか | 帰納と並ぶ、判断力の推理の一つ |
-| ミル『論理学体系』（1843） | 二つ：推理（三段論法）と帰納。本の題も「推理と帰納の論理学の体系」 | — | ふつうの使い方では、完全な帰納に届かない議論。数学者のもとの意味（関係の類似）なら、完全な帰納にもなりうる |
+| カント『論理学』（1800） | 三段の二分：直接の推理と間接の推理。間接の推理は理性の推理と判断力の推理。判断力の推理は帰納と類推 | 間に立つ判断が要るか。結論に必然を与えるか | 帰納と並ぶ、判断力の推理の一つ |
+| ミル『論理学体系』（1843） | ふつうは二つ（推理と帰納）と言われる、と紹介する。本の題も「推理と帰納の論理学の体系」。ミル自身は、その両方の基礎に個別から個別への推論を置く（第 2 巻 第 1 章 §3） | — | ふつうの使い方では、完全な帰納に届かない議論。数学者のもとの意味（関係の類似）なら、完全な帰納にもなりうる |
 | パース（1878・1883） | 三つ：演繹・帰納・仮説 | 演繹か、知識を広げる推論か。広げるなら、引くのが数えられるものか、性質か | 帰納と仮説のあとに演繹が続く、組み合わせ |
-| 『インターネット哲学百科事典』の項目「演繹的な論証と帰納的な論証」 | 二つ：演繹と帰納（哲学者がふつう分けるものとして。二つに収まらない論証がある、という批判も紹介） | 前提が結論を必ず支えると言うか、確からしくすると言うだけか | — |
+| 『インターネット哲学百科事典』の項目「演繹的な論証と帰納的な論証」 | 二つ：演繹と帰納（哲学者がふつう分けるものとして。二つに収まらない論証がある、という批判も紹介） | 分け方に合意は無いとし、前提が結論を必ず支えると言うか、確からしくすると言うだけか、をその案の一つとして紹介 | — |
 | 『スタンフォード哲学百科事典』の項目「アブダクション」（2011・2025 改訂） | 三つ：演繹・帰納・アブダクション | 帰納とアブダクションはどちらも知識を広げ、説明の良さを頼りにするかで分かれる | — |
-| 心理測定の CHC の整理（マグルー 2009） | 流動性知能（Gf）の下に、狭い能力を五つ（一般的な系列推論・帰納・量的推論・ピアジェ的推論・推論の速さ） | 試験で測れて、別の因子として出るか | 名の付いた能力は無い |
+| 心理測定の CHC の整理（マグルー 2009） | 流動性知能（Gf）の下に、狭い能力を五つ（一般的な系列推論・帰納・量的推論・ピアジェ的推論・推論の速さ） | 知能検査の因子分析の研究を踏まえ、狭い能力として分類されているか | 名の付いた能力は無い |
 
 </div>
 
@@ -51,7 +51,7 @@
 
 いまの数え方も一つではありません。『インターネット哲学百科事典』の項目は、演繹と帰納の二つの区別が、多くの入門の教科書で当たり前のように示されている、と書き、二つしかないとする見方には批判もあることを紹介しています。『スタンフォード哲学百科事典』の項目「アブダクション」は、アブダクションはふつう、演繹・帰納と並ぶ三つの主な推論の一つと考えられている、と書きます。心理学で頭の能力を測る研究の整理（CHC）は、新しい問題を解く力（流動性知能）の下に、帰納や一般的な系列推論など、測れる推論の能力を五つ並べています。そこに、仮説を思いつく力や類推の名の付いた能力はありません。詳しくは「[知能は、どう分けられてきたか](intelligence-structure.html#ca-chc)」にあります。
 
-並べてみると、数が分かれるのは、何を単位に数えるかが違うからのように見えます（このページの読み）。結論が必ず出るかで切ると、二つになります。広げる推論を、何を引くかでさらに切ると、パースの三つになります。間に立つ判断が要るかと、必然を与えるかで切ると、カントの形になります。試験で別の因子として出るかで切ると、心理測定の狭い能力になります。類推は、どの単位で数えるかによって、帰納の一種にも、独立の一つにも、三つの組み合わせにもなってきました。
+並べてみると、数が分かれるのは、何を単位に数えるかが違うからのように見えます（このページの読み）。結論が必ず出るかで切ると、二つになります。広げる推論を、何を引くかでさらに切ると、パースの三つになります。間に立つ判断が要るかと、必然を与えるかで切ると、カントの形になります。知能検査の因子分析の研究を踏まえた分類で切ると、心理測定の狭い能力になります。類推は、どの単位で数えるかによって、帰納の一種にも、独立の一つにも、三つの組み合わせにもなってきました。
 
 <details><summary>詳しく — 原文の鍵の文</summary>
 
@@ -76,7 +76,7 @@
 |---|---|---|---|
 | 演繹 | 決まりと事例から、結果へ | 前提が正しいこと | 結論は前提に含まれていたものの外へ出ない、と問われてきた（ミル） |
 | 帰納 | 事例と結果から、決まりへ | 見た事例が、見ていない事例に似ていること | 未来が過去に似ることは、事例からの議論では示せない（ヒューム） |
-| 仮説（アブダクション） | 決まりと結果から、事例へ。目の前の結果を説明するものを推し量る | 性質がいくつも合うこと | 引くのは性質で、厳密には数え上げられず、ほかのやり方で見積もる（パース 1883） |
+| 仮説（アブダクション） | 決まりと結果から、事例へ。目の前の結果を説明するものを推し量る | 性質がいくつも合うこと | 1883 年のパースでは、引くのは性質で、厳密には数え上げられず、ほかのやり方で見積もる。パースはのちに、この頃の仮説は帰納と混ざっていた、と書いた |
 | 類推 | 似ている一つから、似ている別の一つへ | 似ている所が、結論で言いたい性質とつながっていること | 似ている所・違う所・まだ調べていない所の比べで、強さが決まる（ミル） |
 
 </div>
@@ -119,13 +119,13 @@
 
 </details>
 
-## 仮説は、性質を引くので、厳密には数えられない
+## 1883 年のパースでは、仮説は性質を引くので、厳密には数えられない
 
 <!--OPEN-->
 
 <a id="rs-hypothesis"></a>仮説は、目の前の結果から、それを説明するものを推し量ります。パースは 1878 年の論文で、仮説は帰納とよく似ていて、二つを取り違えた論理学者もいる、と書き、仮説は「性質の帰納」と呼ばれてきた、と添えています。ある種類に属するものの性質がいくつも目の前のものに見つかるので、その種類の性質を全部持っているだろう、と推すからです。
 
-1883 年の論文では、二つの違いを、何を引くかで書き分けました。帰納で無作為に引くのは、数えられるものです。仮説で引くのは性質で、性質は厳密には数え上げられず、ほかのやり方で見積もるしかない、とパースは書きました。
+1883 年の論文では、二つの違いを、何を引くかで書き分けました。帰納で無作為に引くのは、数えられるものです。仮説で引くのは性質で、性質は厳密には数え上げられず、ほかのやり方で見積もるしかない、とパースは書きました。ただしパースはのちに、二十世紀の初めまでに書いたものの多くで仮説と帰納を混ぜていた、と振り返り、1883 年の論文で仮説と呼んだものは、むしろ量の帰納に近い、と書いています。
 
 仮説が探究の中で何をするのか、どんな心の働きから生まれるのかは、「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-musement)」の章「遊びの中で、仮説が生まれる」にあります。
 
@@ -133,6 +133,7 @@
 
 - パース「演繹、帰納、仮説」（1878）：「The analogy of hypothesis with induction is so strong that some logicians have confounded them. Hypothesis has been called an induction of characters.」
 - パース「蓋然的推論の理論」（1883, p.143）：「In induction, the instances drawn at random are numerable things; in hypothesis they are characters, which are not capable of strict enumeration, but have to be otherwise estimated」。
+- パース、ポール・ケーラスへの手紙の下書き（1910 年ごろ。*Collected Papers* 8.227・8.234）：「in almost everything I printed before the beginning of this century I more or less mixed up Hypothesis and Induction」。1883 年の論文について「what I there call hypothesis is so far from being that, that it is rather Quantitative than Qualitative Induction」。
 
 </details>
 
@@ -146,7 +147,7 @@
 
 ヒュームは、事実についての推論はみな、一種の類推に立っている、と書きました。似た原因からは同じ結果が出る、と期待することです。原因がまったく似ていれば類推は完全で、似かたが落ちるほど推論の力も落ちる、と見ます。『人間知性研究』には帰納の語は出てきませんが、経験から推す推論の土台に、類推を置いたことになります。
 
-カントは、類推を、帰納と並ぶ判断力の推理の一つとしました。帰納は、同じ種類の多くのものに当てはまることから、残りのものにも当てはまると推します。類推は、同じ種類の二つのものが多くの点で合うことから、一方で知っている残りの点も、もう一方で合うと推します。カントは二つの違いを、帰納は「多くの中の一つ、だからすべてに」、類推は「一つの中の多く、だから残りも」と書き分けました。どちらも結論に必然を与えないので、経験の知識を広げるのに欠かせないが、用心して使うべきだ、とも書いています。
+カントは、類推を、帰納と並ぶ判断力の推理の一つとしました。帰納は、同じ種類の多くのものに当てはまることから、残りのものにも当てはまると推します。類推は、同じ種類の二つのものが多くの点で合うことから、一方で知っている残りの点も、同じ原理に属する限り、もう一方で合うと推します。カントは二つの違いを、帰納は「多くの中の一つ、だからすべてに」、類推は「一つの中の多く、だから残りも」と書き分けました。どちらも結論に必然を与えないので、経験の知識を広げるのに欠かせないが、用心して使うべきだ、とも書いています。
 
 ミルは、類推の語は、ふつう、帰納に似ているが完全な帰納には届かない議論の名として取られている、と書き、これほど緩く、いろいろな意味で使われる語は無い、と断りました。ウェイトリーが、数学者が使ったもとの意味に従って、類推を「関係の類似」と定めたことも紹介しています。もの同士が似ているのでなく、関係の置かれ方が似ていることです。この意味の類推は、似ている所が肝心な所だと示せれば、完全な帰納にもなりうる、とミルは書きます。そのうえでミルが扱うのは、ふつうの使い方の、完全な帰納に届かない、どんな種類の似かたからの議論です。二つのものが一つかいくつかの点で似ていて、一方について言えることを、他方についても言う、という形です。強さは、確かめた似ている所と違う所、まだ調べていない所の広さの比べで決まります。完全な帰納が得られるときには、研究者は類推を、もっと厳しい調べの向きを示す道しるべとしか見ない、とミルは書きます。それでも、どれほど薄い類推も、次に試す実験や観察を思いつかせる点で、この上ない値打ちを持ちうる、と書いています。
 
@@ -161,7 +162,7 @@
 - カント『論理学』§84 注 1（アカデミー版 第 9 巻 p.133）：帰納は「Eines in Vielen, also in Allen」、類推は「Vieles in Einem (was auch in Andern ist), also auch das Übrige in demselben」。注 3：二つは経験の知識を広げるのに「nützlich und unentbehrlich」だが、経験の確かさしか与えないので「mit Behutsamkeit und Vorsicht」使う。
 - ミル『論理学体系』第 3 巻 第 20 章 §1（p.393）：類推の語は、ふつう「some kind of argument supposed to be of an inductive nature, but not amounting to a complete induction」と取られている。ウェイトリーは、数学者のもとの意味に従って「Resemblance of Relations」と定めた。この意味の類推は「it may amount to nothing, or it may be a perfect and conclusive induction」。§2（pp.393–394）：ふつうは、完全な帰納に届かない、どんな種類の似かたからの議論にも、類推の名を広げる。
 - 同 §3（pp.396–397）：完全な帰納が得られるときには、研究者は類推を「a mere guide-post, pointing out the direction in which more rigorous investigations should be prosecuted」とする。どれほど薄い類推も、実験や観察を思いつかせる点で「of the utmost value」でありうる。
-- パース「蓋然的推論の理論」（1883, pp.158–160）：「reasoning from analogy」では「the class sampled is small, and no instance is taken twice」。類推の式について「We have evidently here an induction and an hypothesis followed by a deduction」。事例を足していくと、類推は知識を広げる性格を失い、完全帰納という演繹になる、とも書く。
+- パース「蓋然的推論の理論」（1883, pp.158–160）：「reasoning from analogy」では「the class sampled is small, and no instance is taken twice」。類推の式について「We have evidently here an induction and an hypothesis followed by a deduction」。有限の集まりの事例を足していき、集まりを尽くすと（「by the exhaustion of the class」）、類推は知識を広げる性格を失い、完全帰納という演繹になる、とも書く。
 
 </details>
 
@@ -169,7 +170,7 @@
 
 <!--OPEN-->
 
-<a id="rs-wrap"></a>冒頭の問いは、推論はいくつの種類に数えられてきたか、その中で四つの形はどういう関係に置かれ、それぞれ、それだけでは何を確かにできないか、でした。答えは冒頭に置いたとおりで、結論が前提から必ず出るかの切れ目では論者が一致し、知識を広げる側の分け方と、類推の置き場で割れます。
+<a id="rs-wrap"></a>冒頭の問いは、推論はいくつの種類に数えられてきたか、その中で四つの形はどういう関係に置かれ、それぞれ、それだけでは何を確かにできないか、でした。答えは冒頭に置いたとおりで、多くの論者が、結論が前提から必ず出るかを切れ目の一つにし、必ず出ない側の分け方と、類推の置き場で割れます。
 
 並べてみると、読んだ論者に共通するのは、形を区別しながら、一つの形の芯に別の形を見つけていることです。アリストテレスは例を帰納の中に、ミルは演繹の芯に個別から個別への推論を、ヒュームは経験から推す推論の芯に類推を見つけました。パースは、仮説が性質の帰納と呼ばれてきたことを紹介し、類推の中に三つの形を見つけました。推論の形は、分けて名前を付けられてきましたが、互いから切り離されて働いてはいない、と読めます（このページの読み）。
 
@@ -194,7 +195,7 @@
 
 <details><summary>出典</summary>
 
-出典：Aristotle, *Prior Analytics*, trans. A. J. Jenkinson（[The Internet Classics Archive・全文](http://classics.mit.edu/Aristotle/prior.mb.txt)で本文照合済（訳）。I.1・II.23–27）。Aristotle, *Topics*, trans. W. A. Pickard-Cambridge（[全文](http://classics.mit.edu/Aristotle/topics.mb.txt)で本文照合済（訳）。I.12）。Aristotle, *Rhetoric*, trans. W. Rhys Roberts（[全文](http://classics.mit.edu/Aristotle/rhetoric.mb.txt)で本文照合済（訳）。I.2）。Kant, I. (1800) *Logik. Ein Handbuch zu Vorlesungen*, hrsg. G. B. Jäsche（Akademie-Ausgabe Bd. IX。[Kant im Korpus](https://korpora.org/kant/aa09/114.html) で本文照合済。§§41–44 pp.114–115・§§81–84 pp.131–133）。Hume, D. (1748) *An Enquiry Concerning Human Understanding*（Chicago: Open Court, 1907。[Internet Archive `cu31924014603967`](https://archive.org/details/cu31924014603967)・Cornell 大学図書館の走査で本文照合済。§IV Part II p.37・§IX p.108）。Mill, J. S. (1843) *A System of Logic, Ratiocinative and Inductive*（8th ed., New York: Harper & Brothers, 1874。[Internet Archive `systemoflogicrat01mill`](https://archive.org/details/systemoflogicrat01mill)・米国議会図書館の走査で本文照合済。Book II ch.III pp.140–146・Book III ch.XX §§1–3 pp.393–397）。Peirce, C. S. (1878) "Deduction, Induction, and Hypothesis", *Popular Science Monthly* 13, pp.470–482（[Wikisource](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_13/August_1878/Illustrations_of_the_Logic_of_Science_VI) で本文照合済）。Peirce, C. S. (1883) "A Theory of Probable Inference", in *Studies in Logic by Members of the Johns Hopkins University*, Boston: Little, Brown, pp.126–181（[Internet Archive `studiesinlogic00peiruoft`](https://archive.org/details/studiesinlogic00peiruoft)・Toronto 大学の走査で本文照合済。pp.143・158–160）。Shanahan, T. "Deductive and Inductive Arguments", *Internet Encyclopedia of Philosophy*（[iep.utm.edu](https://iep.utm.edu/deductive-inductive-arguments/) で本文照合済）。Douven, I. (2011, substantive revision 2025) "Abduction", *Stanford Encyclopedia of Philosophy*（[plato.stanford.edu](https://plato.stanford.edu/entries/abduction/) で本文照合済。§1）。CHC の整理は「頭脳の能力は、どう分けられてきたか」の出典（McGrew 2009）による。
+出典：Aristotle, *Prior Analytics*, trans. A. J. Jenkinson（[The Internet Classics Archive・全文](http://classics.mit.edu/Aristotle/prior.mb.txt)で本文照合済（訳）。I.1・II.23–27）。Aristotle, *Topics*, trans. W. A. Pickard-Cambridge（[全文](http://classics.mit.edu/Aristotle/topics.mb.txt)で本文照合済（訳）。I.12）。Aristotle, *Rhetoric*, trans. W. Rhys Roberts（[全文](http://classics.mit.edu/Aristotle/rhetoric.mb.txt)で本文照合済（訳）。I.2）。Kant, I. (1800) *Logik. Ein Handbuch zu Vorlesungen*, hrsg. G. B. Jäsche（Akademie-Ausgabe Bd. IX。[Kant im Korpus](https://korpora.org/kant/aa09/114.html) で本文照合済。§§41–44 pp.114–115・§§81–84 pp.131–133）。Hume, D. (1748) *An Enquiry Concerning Human Understanding*（Chicago: Open Court, 1907。[Internet Archive `cu31924014603967`](https://archive.org/details/cu31924014603967)・Cornell 大学図書館の走査で本文照合済。§IV Part II p.37・§IX p.108）。Mill, J. S. (1843) *A System of Logic, Ratiocinative and Inductive*（8th ed., New York: Harper & Brothers, 1874。[Internet Archive `systemoflogicrat01mill`](https://archive.org/details/systemoflogicrat01mill)・米国議会図書館の走査で本文照合済。Book II ch.III pp.140–146・Book III ch.XX §§1–3 pp.393–397）。Peirce, C. S. (1878) "Deduction, Induction, and Hypothesis", *Popular Science Monthly* 13, pp.470–482（[Wikisource](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_13/August_1878/Illustrations_of_the_Logic_of_Science_VI) で本文照合済）。Peirce, C. S. (1883) "A Theory of Probable Inference", in *Studies in Logic by Members of the Johns Hopkins University*, Boston: Little, Brown, pp.126–181（[Internet Archive `studiesinlogic00peiruoft`](https://archive.org/details/studiesinlogic00peiruoft)・Toronto 大学の走査で本文照合済。pp.143・158–160）。Shanahan, T. "Deductive and Inductive Arguments", *Internet Encyclopedia of Philosophy*（[iep.utm.edu](https://iep.utm.edu/deductive-inductive-arguments/) で本文照合済）。Douven, I. (2011, substantive revision 2025) "Abduction", *Stanford Encyclopedia of Philosophy*（[plato.stanford.edu](https://plato.stanford.edu/entries/abduction/) で本文照合済。§1）。CHC の整理は「[知能は、どう分けられてきたか](intelligence-structure.html)」の出典（McGrew 2009）による。
 
 </details>
 

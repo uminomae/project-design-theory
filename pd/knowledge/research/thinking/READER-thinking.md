@@ -11,7 +11,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>「考える」は、哲学の歴史と心理学で、何を指す言葉として使われてきたのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-一つのものを指してきたわけではありません。二十の定義（デューイの四つの意味やカーネマンの二つの系を、別に数えたもの）は七つの群に分かれ、どれも考える働きの一つの面に触れている、とこのページは読みます。このページが置いた三十一の問いで数えると、時代をまたいでいちばん多く出たのは、判断することでした。考える場所は、魂から、意識、頭と脳へと時代とともに移り、この 50 年には体と頭の外も入りました。
+一つのものを指してきたわけではありません。二十の定義（デューイの四つの意味やカーネマンの二つの系を、別に数えたもの）は七つの群に分かれ、どれも考える働きの一つの面に触れている、とこのページは読みます。このページが置いた三十一の問いで数えると、時代をまたいでいちばん多く出たのは、判断することでした。ここで選んだ二十の箇所を年の順に並べると、考える場所の言い方は、古代は魂、近代の哲学は意識、1900 年ごろからは頭と脳が目立ち、この 50 年には体と頭の外も出てきます。
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">年表</span></p>
@@ -32,13 +32,13 @@
 | 2002 年 | カーネマン | 速く自動の系 1 と、遅く意図して進める系 2 |
 | 2002 年 | ウィルソン | 今ここに無いものを考えるときも、体の仕組みを使う |
 | 2012 年 | ホリオークとモリソン | 世界を描くために、知識の心の表象を系統立てて変えていくこと |
-| 2018 年 | アメリカ心理学会の心理学辞典 | 考え・像・心の表象を経験し、操作する認知の働き。外からは見えない |
+| 2018 年 | アメリカ心理学会の心理学辞典 | 考え・像・心の表象を経験したり、操作したりする認知の働き。外からは見えない |
 | 2020 年 | 心理学の教科書 | 認知とは考えること。知覚・知識・問題解決・判断・言語・記憶に関わる |
 | 今 | 国語辞典 | 「考える」は知的に分析すること、「思う」は情や感覚の働き |
 
 </div>
 
-## 日本語の「考える」は、引き比べて調べることから
+## 日本語の「考える」には、引き比べて調べる意味がある
 
 <!--OPEN-->
 
@@ -80,7 +80,7 @@
 
 </details>
 
-## 像を受け取り、像の中で考える（アリストテレス）
+## 形を受け取り、像の中で考える（アリストテレス）
 
 <!--OPEN-->
 
@@ -102,13 +102,13 @@
 
 <a id="th-descartes"></a>17 世紀のフランスの哲学者デカルトは、「考えるもの」としての私を、広く取りました。『省察』の第二で、考えるものとは何かと問い、疑い、理解し、肯定し、否定し、意志し、拒み、さらに想像し、感覚するものだ、と答えます。『哲学原理』では、思考の語で、私たちの中で起きて、私たち自身が直接に意識しているもの全部を指す、と書きました。理解すること・意志すること・想像することだけでなく、感覚することも、ここでは考えることと同じだ、と続けます。
 
-アメリカの心理学者ジェームズも、1890 年の『心理学原理』で、「考える」の語を、意識のどの形にも区別なく使う、と書いています。英語で「雨が降る」と言うように「それが考える」と言えれば、いちばん少ない仮定で事実を言えるのだが、それはできないので、「思考が進んでいる」と言うしかない、と。ジェームズは、この思考が継ぎ目でできておらず、川のように流れる、と書きました。
+アメリカの心理学者ジェームズも、1890 年の『心理学原理』で、「考える」の語を、意識のどの形にも区別なく使う、と書いています。英語で「雨が降る」と言うように「それが考える」と言えれば、いちばん少ない仮定で事実を言えるのだが、それはできないので、「思考が進んでいる」と言うしかない、と。ジェームズは、一人ひとりの意識の中で、思考は継ぎ目なく続いて感じられ、川のように流れる、と書きました。
 
 たとえば、ぼんやり窓の外を見ていたときに「何を考えてたの？」と聞かれて、「別に、いろいろ」と答えることがあります。この広い使い方では、そのぼんやりした時間も、考えていたことに入ります。ジェームズの流れの見方は、独立ページ「[ジェームズに辿り着くまで](to-james.html)」に書いています。
 
 <details><summary>出典</summary>
 
-出典：デカルト『省察』第二・『哲学原理』第 1 部 第 9 節（Veitch 訳『The Meditations, and Selections from the Principles』Everyman's Library 1913。[Internet Archive のトロント大学の所蔵の走査](https://archive.org/details/themeditatiions00descuoft)で本文照合済。pp.34–35 の「It is a thing that doubts, understands, [conceives], affirms, denies, wills, refuses, that imagines also, and perceives.」、pp.133–134 の「By the word thought, I understand all that which so takes place in us that we of ourselves are immediately conscious of it」）。／ジェームズ『心理学原理』1890 第 9 章「The Stream of Thought」（[psychclassics の第 9 章](http://psychclassics.yorku.ca/James/Principles/prin9.htm)で本文照合済。pp.224–225 の「I use the word thinking … for every form of consciousness indiscriminately」「we must simply say that thought goes on」、p.239 の流れのたとえ）。
+出典：デカルト『省察』第二・『哲学原理』第 1 部 第 9 節（Veitch 訳『The Meditations, and Selections from the Principles』Chicago: Open Court Publishing Company, 1913。[Internet Archive のトロント大学の所蔵の走査](https://archive.org/details/themeditatiions00descuoft)で本文照合済。pp.34–35 の「It is a thing that doubts, understands, [conceives], affirms, denies, wills, refuses, that imagines also, and perceives.」、pp.133–134 の「By the word thought, I understand all that which so takes place in us that we of ourselves are immediately conscious of it」）。／ジェームズ『心理学原理』1890 第 9 章「The Stream of Thought」（[psychclassics の第 9 章](http://psychclassics.yorku.ca/James/Principles/prin9.htm)で本文照合済。pp.224–225 の「I use the word thinking … for every form of consciousness indiscriminately」「we must simply say that thought goes on」、p.239 の流れのたとえ）。
 
 </details>
 
@@ -200,7 +200,7 @@
 
 </details>
 
-## 心理学の教科書では、思考は認知の一部
+## 心理学の教科書では、認知とは考えること
 
 <!--OPEN-->
 
@@ -229,9 +229,9 @@
 | 群 | 入る定義 | 目立つ問い |
 |---|---|---|
 | 魂の中の対話と知 | プラトン（二つ）・アリストテレス | 魂・心の内・問いと答え・形を受け取る・学問 |
-| 意識のすべて | デカルト・ジェームズ | 意識が前提・心の働きのすべて・流れる |
+| 意識のすべて | デカルト・ジェームズ・デューイの一つ目 | 意識が前提・心の働きのすべて・流れる |
 | 比べて結び、判断する | 国語辞典の古い意味・カント・カーネマンの系 1 | 比べる・結ぶ・判断する |
-| 頭の中の表象と問題解決 | 国語辞典の今の意味・デューイの一つ目・サイモン・ホリオークとモリソン・心理学辞典・教科書 | 頭・脳・探す・解く・目的に向かう・表象を作り替える |
+| 頭の中の表象と問題解決 | 国語辞典の今の意味・サイモン・ホリオークとモリソン・心理学辞典・教科書 | 頭・脳・探す・解く・目的に向かう・表象を作り替える |
 | 根拠に照らす | デューイの二つ目〜四つ目 | 根拠・確かめる・努力と意図 |
 | 体と頭の外 | クラークとチャルマーズ・ウィルソン | 頭の外・外の道具・体 |
 | 一つずつ意図して進める | カーネマンの系 2 | 努力と意図・段を踏む |
@@ -240,14 +240,14 @@
 
 <figure class="reader-figure">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 490" role="img" aria-label="思考の定義の樹形図（コサイン距離・群平均法）" style="max-width:100%;height:auto;font-family:sans-serif">
-<text x="192" y="35.0" font-size="12" text-anchor="end" fill="#805ad5">デカルト</text>
-<text x="192" y="57.0" font-size="12" text-anchor="end" fill="#805ad5">ジェームズ</text>
-<text x="192" y="79.0" font-size="12" text-anchor="end" fill="#c05621">デューイ一</text>
-<text x="192" y="101.0" font-size="12" text-anchor="end" fill="#c05621">ホリオークとモリソン</text>
-<text x="192" y="123.0" font-size="12" text-anchor="end" fill="#c05621">APA 心理学辞典</text>
-<text x="192" y="145.0" font-size="12" text-anchor="end" fill="#c05621">サイモン</text>
-<text x="192" y="167.0" font-size="12" text-anchor="end" fill="#c05621">大辞泉</text>
-<text x="192" y="189.0" font-size="12" text-anchor="end" fill="#c05621">教科書</text>
+<text x="192" y="35.0" font-size="12" text-anchor="end" fill="#c05621">ホリオークとモリソン</text>
+<text x="192" y="57.0" font-size="12" text-anchor="end" fill="#c05621">APA 心理学辞典</text>
+<text x="192" y="79.0" font-size="12" text-anchor="end" fill="#c05621">サイモン</text>
+<text x="192" y="101.0" font-size="12" text-anchor="end" fill="#c05621">大辞泉</text>
+<text x="192" y="123.0" font-size="12" text-anchor="end" fill="#c05621">教科書</text>
+<text x="192" y="145.0" font-size="12" text-anchor="end" fill="#805ad5">デューイ一</text>
+<text x="192" y="167.0" font-size="12" text-anchor="end" fill="#805ad5">デカルト</text>
+<text x="192" y="189.0" font-size="12" text-anchor="end" fill="#805ad5">ジェームズ</text>
 <text x="192" y="211.0" font-size="12" text-anchor="end" fill="#2b6cb0">カーネマン系1</text>
 <text x="192" y="233.0" font-size="12" text-anchor="end" fill="#2b6cb0">国語辞典</text>
 <text x="192" y="255.0" font-size="12" text-anchor="end" fill="#2b6cb0">カント</text>
@@ -260,31 +260,31 @@
 <text x="192" y="409.0" font-size="12" text-anchor="end" fill="#b83280">デューイ三</text>
 <text x="192" y="431.0" font-size="12" text-anchor="end" fill="#b83280">デューイ二</text>
 <text x="192" y="453.0" font-size="12" text-anchor="end" fill="#b83280">デューイ四</text>
-<path d="M200.0,339.0H330.5V361.0H200.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M200.0,31.0H365.0V53.0H200.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M200.0,229.0H386.2V251.0H200.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M200.0,97.0H387.1V119.0H200.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M200.0,163.0H447.8V185.0H200.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M200.0,295.0H450.6V317.0H200.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M200.0,75.0H454.2V108.0H387.1" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M200.0,427.0H477.1V449.0H200.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M200.0,141.0H481.9V174.0H447.8" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M200.0,207.0H487.1V240.0H386.2" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M454.2,91.5H519.4V157.5H481.9" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M200.0,273.0H562.3V306.0H450.6" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M200.0,405.0H589.2V438.0H477.1" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M365.0,42.0H591.8V124.5H519.4" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M487.1,223.5H601.3V289.5H562.3" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M591.8,83.2H624.4V256.5H601.3" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M200.0,383.0H651.5V421.5H589.2" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M330.5,350.0H671.1V402.2H651.5" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-<path d="M624.4,169.9H680.0V376.1H671.1" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M200.0,339.0H330.6V361.0H200.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M200.0,163.0H365.1V185.0H200.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M200.0,31.0H366.2V53.0H200.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M200.0,97.0H373.8V119.0H200.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M200.0,229.0H386.3V251.0H200.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M200.0,75.0H443.0V108.0H373.8" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M200.0,295.0H450.7V317.0H200.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M366.2,42.0H464.3V91.5H443.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M200.0,427.0H477.2V449.0H200.0" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M200.0,207.0H487.2V240.0H386.3" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M200.0,141.0H507.5V174.0H365.1" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M200.0,273.0H562.4V306.0H450.7" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M200.0,405.0H589.3V438.0H477.2" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M464.3,66.8H594.3V157.5H507.5" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M487.2,223.5H601.5V289.5H562.4" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M594.3,112.1H625.3V256.5H601.5" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M200.0,383.0H651.6V421.5H589.3" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M330.6,350.0H671.2V402.2H651.6" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+<path d="M625.3,184.3H680.0V376.1H671.2" fill="none" stroke="currentColor" stroke-opacity=".6"/>
 <text x="200" y="482" font-size="11" fill="currentColor" fill-opacity=".6">0</text><text x="680" y="482" font-size="11" text-anchor="end" fill="currentColor" fill-opacity=".6">距離 0.96</text>
 </svg>
 <figcaption>二十の定義の樹形図。線のつながる位置が左にあるほど、二つの定義の答えが似ています。色は七つの群です。</figcaption>
 </figure>
 
-群の中には、分かれ方の確かなものと、そうでないものがあります。問いを選び直して計算をくり返すと、体と頭の外の群は 86% の回で同じ群に残りましたが、根拠に照らす群は 36% にとどまりました。この群に入るデューイの二つ目の意味（直接には見ていないものを思うこと）が、どの問いにもほとんど当たらなかったためです。この意味に当たる問いを、このページが置いていませんでした。
+群の中には、分かれ方の確かなものと、そうでないものがあります。問いを選び直して計算をくり返すと、体と頭の外の群は 86% の回で同じ群に残りましたが、根拠に照らす群は 36% にとどまりました。この群に入るデューイの二つ目の意味（直接には見ていないものを思うこと）が、どの問いにもほとんど当たらなかったことが、一因かもしれません。この意味に当たる問いを、このページが置いていませんでした。
 
 定義を分ける軸も探しました。大きい順に三つの軸を取り出すと、ばらつきの 37% を説明しました。ここでは、軸の両端に何が来るかだけを見ます。三つの軸の両端は、次のとおりでした。
 
@@ -294,7 +294,7 @@
 |---|---|---|
 | 1（16%） | 体・頭の外・外の道具（ウィルソン・クラークとチャルマーズ） | そのほかの定義 |
 | 2（12%） | 根拠・確かめる・努力と意図（デューイの三つ目と四つ目・カーネマンの系 2） | 意識のすべて・魂（ジェームズ・プラトン・デカルト） |
-| 3（10%） | 魂・問いと答え・学問（プラトン・アリストテレス） | 流れる・心の働きのすべて・頭・脳（ジェームズとこの 50 年の定義） |
+| 3（10%） | 魂・問いと答え・学問（プラトン・アリストテレス） | 流れる・意識が前提・心の働きのすべて（ジェームズ・デカルトほか） |
 
 </div>
 
@@ -312,11 +312,13 @@
 |---|---|
 | 魂・心の内 | プラトン（二つ）・アリストテレス・デューイの一つ目〔½〕 |
 | 意識の場 | デカルト・カント・ジェームズ |
-| 頭・脳 | デューイの一つ目・サイモン・国語辞典の今の意味・ホリオークとモリソン・心理学辞典 |
+| 頭・脳（情報の処理・心の表象） | デューイの一つ目・サイモン・国語辞典の今の意味・ホリオークとモリソン・心理学辞典・教科書 |
 | 体 | ウィルソン |
-| 頭の外 | クラークとチャルマーズ・ウィルソン |
+| 頭の外（外の道具が、考える働きに入る） | クラークとチャルマーズ・ウィルソン |
 
 </div>
+
+頭の外の升は、外の道具が考える働きに入る、と書く定義に付けました。ウィルソンは、考える仕事を環境に預けること（六つの主張の三つ目）は少なくとも一部で支えられるとし、環境そのものが認知の系の一部だとする主張（四つ目）には深い問題があると書いています。ウィルソンの升は、三つ目の主張の側です。
 
 <div class="tablefit cols-2">
 
@@ -368,11 +370,11 @@
 | 努力と意図 | デューイの四つ目・カーネマンの系 2 |
 | 目的に向かう | サイモン・国語辞典の今の意味〔½〕・ホリオークとモリソン |
 | 速く自動 | カーネマンの系 1 |
-| 心の働きのすべて | デカルト・ジェームズ・デューイの一つ目・ホリオークとモリソン・教科書〔½〕 |
+| 心の働きのすべて | デカルト・ジェームズ・デューイの一つ目・教科書〔½〕 |
 
 </div>
 
-並べると、考える場所の問いに当たる定義が、時代とともに移ってきたことが見えます。古代は魂、近代の哲学は意識、1900 年ごろからは頭と脳、この 50 年には体と頭の外も入りました。道具では、経験則と外の道具が、この 50 年の定義にだけ出ます。働きでは、判断することが、古代からこの 50 年まで、いちばん多く出ました。探すこと・解くことは、この 50 年に集まっています。
+ここで選んだ箇所を年の順に並べると、考える場所の言い方は、古代は魂、近代の哲学は意識、1900 年ごろからは頭と脳が目立ち、この 50 年には体と頭の外も出てきます。二十の箇所の並びで、場所の考え方の歴史そのものを測ったものではありません。道具では、経験則と外の道具が、この 50 年の定義にだけ出ます。働きでは、判断することが、古代からこの 50 年まで、いちばん多く出ました。探すこと・解くことは、この 50 年に集まっています。
 
 空いているところもあります。感情・他の人とのやりとり・東洋の思想での考える働きは、問いに入れていないので、この表には出てきません。「考える」と「思う」の境のように、「考える」ことを感じることから分けきれるのかも、この表では見えません。
 
@@ -413,7 +415,7 @@
 
 <div class="tablefit cols-2">
 
-| 1. 使われ方の四つを読む | デューイ 1910『How We Think』第 1 章（[Internet Archive](https://archive.org/details/howwethink03dewegoog)）。pp.1–9 の短い章で、このページの並べ方のいちばんの足場です |
+| 1. 使われ方の四つを読む | デューイ 1910『How We Think』第 1 章（[Internet Archive](https://archive.org/details/howwethink03dewegoog)）。第 1 章は pp.1–13 で、このページが主に引いたのは pp.1–9 です。このページの並べ方のいちばんの足場です |
 |---|---|
 | 2. 声の無い対話を読む | プラトン『テアイテトス』189e–190a と『ソフィスト』263e（Jowett 訳 第 4 巻 [Internet Archive](https://archive.org/details/b24750189_0004)） |
 | 3. 像と知性を読む | アリストテレス『魂について』第 3 巻 第 4〜8 章（[MIT の Internet Classics Archive](http://classics.mit.edu/Aristotle/soul.3.iii.html)） |
@@ -432,7 +434,7 @@
 - 二人の符号化：Claude と、Claude の答えを見ない別の Claude（エージェント）が、それぞれ行いました。偶然の一致を除いて測る一致の度合い κ（カッパ）は 0.85 でした。場面の視点だけは κ が 0.36 と低く、当てにできません。620 の升のうち 22 で食い違い、食い違った升は 0.5 として平均しました。視点の表の〔½〕は、この升です。
 - 群分け：定義どうしの近さはコサイン距離で測り、似た定義どうしを順につないでいく群平均法で分けました。群の数は 5〜7 を試し、いちばん読みやすい 7 を取りました。体と頭の外・根拠に照らす・一つずつ意図して進める（カーネマンの系 2）の三つの群は、5〜7 のどの数でも分かれます。魂の中の対話と知の群は、5 群では、比べて結び、判断する群と一つになります。
 - 確かさ：問いを選び直して同じ計算を 1000 回くり返すと、体と頭の外の群は 86% の回で同じ群に残り、根拠に照らす群は 36% にとどまりました。根拠に照らす群は、群の数を変えても分かれますが、問いの選び方では揺れます。
-- 軸：0 と 1 の表によく使われる、対応分析（日本では数量化 III 類とも呼ばれます）を使いました。当てにできない場面の視点を外して計算し直しても、三つの軸の定義の並びは、元の軸と相関 0.99・0.98・0.87 で重なりました。
+- 軸：0 と 1 の表によく使われる、対応分析（日本では数量化 III 類とも呼ばれます）を使いました。当てにできない場面の視点を外して計算し直すと、軸 1 と軸 2 の定義の並びは、元の軸と相関 0.99・0.97 で重なりましたが、軸 3 は 0.23 で重なりませんでした。軸 3 は、場面の視点に引かれた軸だと見るのがよさそうです。比べたのは、場面を外すと答えがすべて 0 になるデューイの二つ目の意味を除いた、十九の定義です。
 - 限り：定義の数が二十と少なく、問いを決めたのも符号化したのも Claude です。統計は、Claude が置いた物差しの上で、偏りと空きを見るための足場で、思考の分け方の答えではありません。計算は標準の Python だけで書きました。
 
 ## 保持論点

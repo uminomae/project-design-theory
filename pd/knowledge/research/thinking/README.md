@@ -20,7 +20,7 @@ pjdhiro の言葉（#206 の本文・2026-11-25）：
 | 魂が自分と交わす対話 | プラトン『テアイテトス』189e–190a・『ソフィスト』263e | Jowett 訳 第 3 版 第 4 巻（Oxford 1892）。[Internet Archive（ウェルカム図書館の所蔵の走査）](https://archive.org/details/b24750189_0004) | 本文照合済（訳） |
 | 仮設から下る思考 | プラトン『国家』第 6 巻 511d–e | Jowett 訳。[MIT の Internet Classics Archive](http://classics.mit.edu/Plato/republic.7.vi.html) | 本文照合済（訳） |
 | 知性と像 | アリストテレス『魂について』第 3 巻 第 4 章 429a–430a・第 7 章 431a | J. A. Smith 訳。[MIT の Internet Classics Archive](http://classics.mit.edu/Aristotle/soul.3.iii.html) | 本文照合済（訳） |
-| 意識されることのすべて | デカルト『省察』第二・『哲学原理』第 1 部 第 9 節 | Veitch 訳（Everyman 1913）。[Internet Archive（トロント大の所蔵）](https://archive.org/details/themeditatiions00descuoft) | 本文照合済（訳） |
+| 意識されることのすべて | デカルト『省察』第二・『哲学原理』第 1 部 第 9 節 | Veitch 訳（Chicago: Open Court, 1913）。[Internet Archive（トロント大の所蔵）](https://archive.org/details/themeditatiions00descuoft) | 本文照合済（訳） |
 | 表象を結ぶこと＝判断 | カント『プロレゴメナ』§22 | Carus 訳（Open Court 1902）。[Internet Archive（トロント大の所蔵）](https://archive.org/details/kantsprolegomena00kantuoft) | 本文照合済（訳） |
 | 感性と悟性・規則と原理 | カント『純粋理性批判』A51/B75・A126・A299/B356 | Max Müller 訳（1881）第 2 巻。[Internet Archive（トロント大の所蔵）](https://archive.org/details/immanuelkantscri02kantuoft) | 本文照合済（訳） |
 | 意識のあらゆる形・流れ | ジェームズ『心理学原理』1890 第 9 章 | [psychclassics の第 9 章](http://psychclassics.yorku.ca/James/Principles/prin9.htm) | 本文照合済。第 9 章のほかの所は `pd/knowledge/research/william-james/README.md` §3 で照合済（sources §4-5。読み直したのは pp.224–225 だけ） |
@@ -62,7 +62,7 @@ Gutenberg は 2026-11-25 にメンテナンス中で取れなかった。どれ�
 
 ## 5. デカルト：意識されることのすべて
 
-- 『省察』第二（Veitch 訳 Everyman 1913 pp.34–35）：「But what is a thinking thing? It is a thing that doubts, understands, [conceives], affirms, denies, wills, refuses, that imagines also, and perceives.」訳：では、考えるものとは何か。疑い、理解し、肯定し、否定し、意志し、拒み、さらに想像し、感覚するものである。
+- 『省察』第二（Veitch 訳 Open Court 1913 pp.34–35）：「But what is a thinking thing? It is a thing that doubts, understands, [conceives], affirms, denies, wills, refuses, that imagines also, and perceives.」訳：では、考えるものとは何か。疑い、理解し、肯定し、否定し、意志し、拒み、さらに想像し、感覚するものである。
 - 『哲学原理』第 1 部 第 9 節（同じ本 pp.133–134）：「By the word thought, I understand all that which so takes place in us that we of ourselves are immediately conscious of it」訳：思考の語で、私たちの中で起きて、私たち自身がそれを直接に意識しているもの全部を指す。理解・意志・想像だけでなく、感覚することも、ここでは考えることと同じだ、と続ける。
 
 ## 6. カント：表象を一つの意識の中で結ぶこと
