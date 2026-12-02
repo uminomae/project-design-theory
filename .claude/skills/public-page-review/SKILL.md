@@ -47,7 +47,7 @@ description: 公開ページ（読み物・四つの入口・wiki・cs/as/ks の
 
 ## 2. 載せてはいけないもの（毎回）
 
-- [ ] 作業の印・内部連絡：照合中・判断が要る・司令塔が直す の節、Issue の番号、モデルの名前、生成の記録、`access_status`、進み具合の板（f870559・cdc4a4c・stance 2-7）。モデルの名前の例外は、Love駆動開発の章「AI協働の進め方」の注記と、ChatGPT のレビューで直したページの頭の断り（`decisions.md` の行・2026-12-02）だけ
+- [ ] 作業の印・内部連絡：照合中・判断が要る・司令塔が直す の節、Issue の番号、モデルの名前、生成の記録、`access_status`、進み具合の板（f870559・cdc4a4c・stance 2-7）。モデルの名前の例外は、Love駆動開発の章「AI協働の進め方」の注記と、頭の断りの下の、書いたモデルとレビューしたモデルの行（`writing.md` §6-8・2026-12-02）だけ
 - [ ] 道具の呼び出しの文字の残り（invoke・parameter の閉じタグ。b03be3d で正本と精読ノートの終わりに残り、公開ページに出ていた。check.sh が見る。2026-11-29 に、新しく作った正本と調べの記録の終わりに content の閉じタグが残り、develop に入った。check.sh の検査が git に入っていないファイルを見ていなかったので、`--untracked` を足した・理解負債は、昔からあったのか）
 - [ ] 今までの repo の名前と URL（project-design・creation-space・awareness-space・kesson-space。meta・llms.txt・aria の文言・テストの例も。aed76ee・7ba5240・607202a・ae86a76）
 - [ ] 読者が開けないリンク：非公開のアーカイブの Issue、claude.ai のアーティファクト（8adbbb4・3d97f55・stance 2-7）
@@ -178,6 +178,8 @@ description: 公開ページ（読み物・四つの入口・wiki・cs/as/ks の
 - [ ] ページの段の印（工事中＝noindex／随時更新中＝検索に出す。`writing.md` §6-7）が、帯・状態・JSON-LD・棚の札・llms でそろっている。帯と noindex の食い違いは check.sh が止める（2026-12-01）
 - [ ] 最終更新の日付と sitemap は、中身が変わったときだけ進む（fe2644f）
 - [ ] ひな形をほかの読み物から写したら、JSON-LD の `contributor` などの決まり文句（「引用した見方と問いの言葉」）が、このページの実際の役割に合う（2026-12-02・自己と発達段階の円）
+- [ ] 頭の断りの下に、書いたモデルとレビューしたモデルが、記録にある名と日で書いてある（`writing.md` §6-8・2026-12-02）
+- [ ] ページの中に横幅 1200px 以上の画像（図を描いたものを含む）があれば、それを 1200×630 に切り取った OG 画像（og:image・twitter:image・summary_large_image）にしている（`writing.md` §6-9・2026-12-02）
 
 ## 7. 終わりに
 
