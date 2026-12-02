@@ -73,6 +73,13 @@
       var b = document.createElement('button');
       b.type = 'button';
       b.textContent = g.stage + '　' + g.name + (g.other ? '／' + g.other : '');
+      /* 年齢の目安は、原典が書いている早い段階（1〜2/3）にだけ添える（pjdhiro 2026-12-03） */
+      if (g.age) {
+        var a = document.createElement('span');
+        a.className = 'ssc__age';
+        a.textContent = g.age;
+        b.appendChild(a);
+      }
       b.addEventListener('click', function () { cur = g; draw(); });
       box.appendChild(b);
       return b;
