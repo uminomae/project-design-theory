@@ -89,7 +89,7 @@
 
 </details>
 
-<div class="tablefit ks-stack">
+<div class="tablefit ks-stack ks-label-once">
 
 <!--STAGE-TABLE:kousou-->
 
