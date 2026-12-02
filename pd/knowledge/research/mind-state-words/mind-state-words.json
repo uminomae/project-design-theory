@@ -1,0 +1,155 @@
+{
+  "title": "心の状態で言葉はどう誤解されるのか（仮の題）",
+  "version": "2026-12-02",
+  "about": [
+    "段階ごとの言葉の受け取られ方の元。各ページの表（正本 md の <!--STAGE-TABLE:名前-->）と、まとめのページを、ここから作る（#236・pd/scripts/build-reader-lp.py）。",
+    "items は原典の記述。一つの記述を一つの項目にし、原典の見出し（heading）と頁を持つ。見出しの無い本文の記述は heading を null にする。訳は一つの原文に一つ。",
+    "states は、記述に後から付ける札（心の状態の括り）。このページが並べたもので、原典の分け方ではない。一つの記述が複数の札に入ってよい。札は仮で、まとめのページを作るときに見直す。札は恐れに限らず、発達段階に限らない。",
+    "readings は推測（Claude）。どのページのどの語の推測かを持つ。原典の記述と混ぜない。",
+    "段階 × 札の升を埋めない。原典に記述の無い所は空きのまま。性格の恐れの種類（#235）は、まだ調べていないので入れない。"
+  ],
+  "sources": {
+    "cg2013": {
+      "cite": "Cook-Greuter (2013)",
+      "url": "https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf",
+      "pages": "論文の刷りの頁",
+      "short": ""
+    },
+    "ofallon2020": {
+      "cite": "O'Fallon (2020)",
+      "url": "https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf",
+      "pages": "雑誌の刷りの頁",
+      "short": "オファロン"
+    }
+  },
+  "stages": [
+    {"id": "self-protective", "ja": "自己保護"},
+    {"id": "conformist", "ja": "順応"},
+    {"id": "expert", "ja": "専門家"},
+    {"id": "achiever", "ja": "達成者"},
+    {"id": "pluralist", "ja": "多元"},
+    {"id": "strategist", "ja": "戦略家"},
+    {"id": "construct-aware", "ja": "構成への気づき"},
+    {"id": "unitive", "ja": "ユニティブ", "note": "原典は、この段階の主な不安を挙げていない"}
+  ],
+  "states": [
+    {"id": "annihilated", "ja": "滅ぼされること・支配されること", "defenses": []},
+    {"id": "not-belonging", "ja": "属せないこと・見捨てられること", "defenses": []},
+    {"id": "losing-ground", "ja": "いま立っている所を失うこと", "defenses": []},
+    {"id": "pulled-back", "ja": "引き戻されること", "defenses": []},
+    {"id": "unfulfilled", "ja": "果たせないこと", "defenses": []},
+    {"id": "seen-as-imposing", "ja": "押しつけていると見られること", "defenses": []},
+    {"id": "not-understood", "ja": "理解されないこと・独りであること", "defenses": []}
+  ],
+  "items": [
+    {"id": "sp-main", "stage": "self-protective", "aspect": "fear", "source": "cg2013", "page": "27", "heading": "主な不安", "ja": "滅ぼされること、隷属させられること", "states": ["annihilated"]},
+    {"id": "sp-preocc", "stage": "self-protective", "aspect": "fear", "source": "cg2013", "page": "27", "heading": "関心事", "ja": "誰かに支配され、操られ、だまされるのではないかと、いつもおそれている", "states": ["annihilated"]},
+    {"id": "sp-dep", "stage": "self-protective", "aspect": "fear", "source": "cg2013", "page": "27", "heading": "抑うつ", "ja": "欲しいものが手に入らないのは、何かがおかしいからだ、支配され縛られていると感じるのは嫌だ、という形で出る。悲しみは、自分や他人への攻撃として表れることがある", "states": ["annihilated"]},
+    {"id": "sp-def", "stage": "self-protective", "aspect": "defense", "source": "cg2013", "page": "27", "heading": "防衛", "ja": "人のせいにすることと、歪めて受け取る体系。空想、行動化、投影", "states": []},
+
+    {"id": "conf-main", "stage": "conformist", "aspect": "fear", "source": "cg2013", "page": "34", "heading": "主な不安", "ja": "属せないこと、追い出されること", "states": ["not-belonging"]},
+    {"id": "conf-main-2", "stage": "conformist", "aspect": "fear", "source": "cg2013", "page": "34", "heading": "主な不安", "ja": "大事な人や仲間に認められず、見捨てられること", "states": ["not-belonging"]},
+    {"id": "conf-main-3", "stage": "conformist", "aspect": "fear", "source": "cg2013", "page": "34", "heading": "主な不安", "ja": "「他者に受け入れられている私」を失い、自分が無くなるかのように感じること", "states": ["not-belonging", "losing-ground"]},
+    {"id": "conf-def", "stage": "conformist", "aspect": "defense", "source": "cg2013", "page": "34", "heading": "問題の解き方", "ja": "問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける", "states": []},
+
+    {"id": "ex-main", "stage": "expert", "aspect": "fear", "source": "cg2013", "page": "40", "heading": "主な不安", "ja": "見つけたばかりの、自分の特別さを失うこと", "states": ["losing-ground"]},
+    {"id": "ex-main-2", "stage": "expert", "aspect": "fear", "source": "cg2013", "page": "40", "heading": "主な不安", "ja": "人の群れの中へ引き戻され、ふたたび呑み込まれること", "states": ["pulled-back"]},
+    {"id": "ex-main-3", "stage": "expert", "aspect": "fear", "source": "cg2013", "page": "40", "heading": "主な不安", "ja": "人の見方に開くと、いまの確かさと強い自分の感じを失うこと", "states": ["losing-ground"]},
+    {"id": "ex-main-4", "stage": "expert", "aspect": "fear", "source": "cg2013", "page": "40", "heading": "主な不安", "ja": "このおそれを、強い構えを見せ、知らないことや弱さを認めないことで打ち消す", "states": []},
+    {"id": "ex-def", "stage": "expert", "aspect": "defense", "source": "cg2013", "page": "39", "heading": "防衛", "ja": "知性化、合理化、言い逃れ。構造や道具や他人の無能のせいにする", "states": []},
+
+    {"id": "ach-dep", "stage": "achiever", "aspect": "fear", "source": "cg2013", "page": "50", "heading": "抑うつ", "ja": "目標や理想を果たせなかったこと、果たせる感じを失ったことへの罪悪感。統制と自律を失うことへの、深く続くおそれ", "states": ["unfulfilled", "losing-ground"]},
+    {"id": "ach-fear", "stage": "achiever", "aspect": "fear", "source": "cg2013", "page": "50", "heading": "おそれ", "ja": "順応の段階の依存と服従へ引き戻されること", "states": ["pulled-back"]},
+    {"id": "ach-fear-2", "stage": "achiever", "aspect": "fear", "source": "cg2013", "page": "50", "heading": "おそれ", "ja": "前進と統制とはっきりした境目を失うこと。そのおそれを、行動と前へ進み続けることで乗り越えようとする", "states": ["losing-ground"]},
+    {"id": "ach-def", "stage": "achiever", "aspect": "defense", "source": "cg2013", "page": "49", "heading": "防衛", "ja": "知性化、合理化、影の抑え込み", "states": []},
+
+    {"id": "pl-box", "stage": "pluralist", "aspect": "fear", "source": "cg2013", "page": "53", "heading": "段階の要約", "ja": "慣習の枠へ引き戻され、その求めに縛られること", "states": ["pulled-back"]},
+    {"id": "pl-dep-a", "stage": "pluralist", "aspect": "fear", "source": "cg2013", "page": "58", "heading": "抑うつ", "ja": "世の求めで、達成者の競争へ吸い戻されるおそれ", "states": ["pulled-back"]},
+    {"id": "pl-dep-b", "stage": "pluralist", "aspect": "fear", "source": "cg2013", "page": "58", "heading": "抑うつ", "ja": "自分を表し、創ることをほとんど許さない、決まりきった仕事の暮らしへの恐れ", "states": ["losing-ground"]},
+    {"id": "pl-dep-c", "stage": "pluralist", "aspect": "fear", "source": "cg2013", "page": "58", "heading": "抑うつ", "ja": "一貫した自分の感じのもとになる、はっきりした自分の定義を見つけられないのではないか、という気がかり", "states": ["losing-ground"]},
+    {"id": "pl-dep-d", "stage": "pluralist", "aspect": "fear", "source": "cg2013", "page": "58", "heading": "抑うつ", "ja": "慣習のものの見方を越えて育つことから来る、深い悩みと張りつめ。親しい関係では特に", "states": ["not-understood"]},
+    {"id": "pl-text", "stage": "pluralist", "aspect": "fear", "source": "cg2013", "page": "59", "heading": null, "ja": "一方的・非協力的・抑圧的と見られることをおそれて、先に立って決められなくなる", "states": ["seen-as-imposing"]},
+    {"id": "pl-def", "stage": "pluralist", "aspect": "defense", "source": "cg2013", "page": "58", "heading": null, "ja": "「すべては相対的だ」と感じて寄る辺が無くなると、皮肉と虚無が、その感じから守る動きになる", "states": []},
+
+    {"id": "st-dep", "stage": "strategist", "aspect": "fear", "source": "cg2013", "page": "71", "heading": "抑うつ", "ja": "自分のかけがえのない可能性を果たせていない、自分に期待する大きさに届いていないと感じると、暮らしに満たされなくなる。勇気と、自分で動かせる感じを失うことが、大きな重荷になる", "states": ["unfulfilled"]},
+    {"id": "st-main", "stage": "strategist", "aspect": "fear", "source": "cg2013", "page": "72", "heading": "主な不安", "ja": "自分の可能性を果たせないこと", "states": ["unfulfilled"]},
+    {"id": "st-main-2", "stage": "strategist", "aspect": "fear", "source": "cg2013", "page": "72", "heading": "主な不安", "ja": "自分を実現できないこと", "states": ["unfulfilled"]},
+    {"id": "st-main-3", "stage": "strategist", "aspect": "fear", "source": "cg2013", "page": "72", "heading": "主な不安", "ja": "正義や寛容のように、何より大切にしている普遍的な原理に沿って生きられないこと、それをおろそかにすること", "states": ["unfulfilled"]},
+    {"id": "st-main-4", "stage": "strategist", "aspect": "fear", "source": "cg2013", "page": "72", "heading": "主な不安", "ja": "勇気を失うこと", "states": ["losing-ground"]},
+    {"id": "st-def", "stage": "strategist", "aspect": "defense", "source": "cg2013", "page": "72", "heading": "防衛", "ja": "主に成熟したもの。抑制、肯定的な捉え直し、利他、敵意のないユーモア", "states": []},
+
+    {"id": "ca-dep", "stage": "construct-aware", "aspect": "fear", "source": "cg2013", "page": "85", "heading": "抑うつ", "ja": "人が本質的に独りであること、理性の営みでは長く続く意味を作れないことへの絶望", "states": ["not-understood"]},
+    {"id": "ca-main", "stage": "construct-aware", "aspect": "fear", "source": "cg2013", "page": "85", "heading": "主な不安", "ja": "その複雑さのまま理解し、経験に寄り添ってくれる人が、ほとんどいないこと", "states": ["not-understood"]},
+    {"id": "ca-main-2", "stage": "construct-aware", "aspect": "fear", "source": "cg2013", "page": "85", "heading": "主な不安", "ja": "そうおそれること自体が、傲慢ではないかという不安", "states": ["not-understood"]},
+    {"id": "ca-main-3", "stage": "construct-aware", "aspect": "fear", "source": "cg2013", "page": "85", "heading": "主な不安", "ja": "理解されない感じに伴う、深い孤独", "states": ["not-understood"]},
+    {"id": "ca-def", "stage": "construct-aware", "aspect": "defense", "source": "cg2013", "page": "84", "heading": "防衛", "ja": "成熟したもの。昇華、敵意のないユーモア、括弧に入れる", "states": []},
+
+    {"id": "tm-sp", "stage": "self-protective", "aspect": "time", "source": "cg2013", "page": "25", "heading": null, "ja": "考えと計画の人でなく行動の人", "states": []},
+    {"id": "tm-sp-2", "stage": "self-protective", "aspect": "time", "source": "cg2013", "page": "27", "heading": null, "ja": "自分を、いましていること・いましたいことで捉え、心の状態や計画、長い先の目標では捉えない", "states": []},
+    {"id": "tm-conf", "stage": "conformist", "aspect": "time", "source": "cg2013", "page": "29", "heading": null, "ja": "日々のことをこなし、身近な具体的なものごとを扱え、決まりに沿って動きたがる", "states": []},
+    {"id": "tm-conf-2", "stage": "conformist", "aspect": "time", "source": "cg2013", "page": "34", "heading": null, "ja": "関心は、具体的で目に見えるものに向く", "states": []},
+    {"id": "tm-ex", "stage": "expert", "aspect": "time", "source": "cg2013", "page": "36–37", "heading": null, "ja": "自分の人生を直線の時間の中で捉え始め、前にこうふるまったから、またそうふるまうだろうと見込める", "states": []},
+    {"id": "tm-ach", "stage": "achiever", "aspect": "time", "source": "cg2013", "page": "41", "heading": null, "ja": "5 年から 10 年の先と後が、いつも思い描く枠になる", "states": []},
+    {"id": "tm-ach-2", "stage": "achiever", "aspect": "time", "source": "cg2013", "page": "42", "heading": null, "ja": "行動を計画的に進め、見直し、新しい目標へ向き直れる", "states": []},
+    {"id": "tm-ach-3", "stage": "achiever", "aspect": "time", "source": "ofallon2020", "page": "30", "heading": null, "ja": "思い描いた未来の目標を、着けば届く現実と取り違えることがある", "states": []},
+    {"id": "tm-pl", "stage": "pluralist", "aspect": "time", "source": "cg2013", "page": "61", "heading": null, "ja": "過去は過ぎ去り、未来は本当には知りえない", "states": []},
+    {"id": "tm-st", "stage": "strategist", "aspect": "time", "source": "cg2013", "page": "64", "heading": null, "ja": "何でありうるかの像と、大きな目的に動かされる", "states": []},
+    {"id": "tm-ca", "stage": "construct-aware", "aspect": "time", "source": "cg2013", "page": "73", "heading": null, "ja": "目的や直線の時間や自我まで、人が作った構成物だと気づく", "states": []}
+  ],
+  "readings": [
+    {"id": "susumekata-self-protective", "page": "susumekata", "term": "プロジェクトデザイン", "stage": "self-protective", "ja": "進め方を選ぶ段は、先に動いて得をとる駆け引きに見えるのかもしれません。進め方を見直すことは、相手につけこまれる隙に感じられるのかもしれません。"},
+    {"id": "susumekata-conformist", "page": "susumekata", "term": "プロジェクトデザイン", "stage": "conformist", "ja": "正しい進め方は「ここでのやり方」で、進め方を選び直すことは、決まりを外れることに見えるのかもしれません。"},
+    {"id": "susumekata-expert", "page": "susumekata", "term": "プロジェクトデザイン", "stage": "expert", "ja": "進め方のデザインは、手順を磨く技術として掴まれやすいのかもしれません。ほかの進め方と並べられると、自分のやり方が崩されるように感じられるのかもしれません。"},
+    {"id": "susumekata-achiever", "page": "susumekata", "term": "プロジェクトデザイン", "stage": "achiever", "ja": "進め方を選び、仕立てる段は、目標に効率よく届くための戦略として、いちばん受け取られやすいのかもしれません。進め方を見直すことは、統制を強める技法として読まれうるのかもしれません。"},
+    {"id": "susumekata-pluralist", "page": "susumekata", "term": "プロジェクトデザイン", "stage": "pluralist", "ja": "進め方そのものを見ることは、近しく感じられるのかもしれません。その一方で、決めて進める段が、誰かを押さえつける動きに見え、止まりやすいのかもしれません。"},
+    {"id": "susumekata-strategist", "page": "susumekata", "term": "プロジェクトデザイン", "stage": "strategist", "ja": "進め方を場面ごとに組み合わせ、見直し続ける構えが、そのまま進め方の考え方として受け取られるのかもしれません。その一方で、見通しの広さが、ほかの人の進め方を自分の枠の中に入れる動きになりうるのかもしれません。"},
+    {"id": "susumekata-construct-aware", "page": "susumekata", "term": "プロジェクトデザイン", "stage": "construct-aware", "ja": "計画も構想も、目的や直線の時間と同じく、人が作ったものとして見えるのかもしれません。それでも、種をまくように進め方を置くのかもしれません。その一方で、どの計画も物語に見えることが、ほかの人と決めて進める段から距離を置かせるのかもしれません。"},
+    {"id": "susumekata-unitive", "page": "susumekata", "term": "プロジェクトデザイン", "stage": "unitive", "ja": "進め方を選ぶことも見直すことも、起きていることを見守る中で行われるのかもしれません。その一方で、決める段を急ぐ周りからは、何もしていないように見えるのかもしれません。"},
+
+    {"id": "kousou-self-protective", "page": "kousou", "term": "構想", "stage": "self-protective", "ja": "先の枠を組むものとしてより、目の前で相手に呑まれないための手立てとして掴まれるのかもしれない"},
+    {"id": "kousou-conformist", "page": "kousou", "term": "構想", "stage": "conformist", "ja": "構想は、自分が属する集まりで示された筋書きとして、そのまま受け取られるのかもしれない。それに沿わないことは、仲間から外れることに感じられるのかもしれない"},
+    {"id": "kousou-expert", "page": "kousou", "term": "構想", "stage": "expert", "ja": "構想は、自分の腕と正しさで描く筋として掴まれるのかもしれない。ほかの人の構想と並べられると、その確かさをおびやかすものに見えるのかもしれない"},
+    {"id": "kousou-achiever", "page": "kousou", "term": "構想", "stage": "achiever", "ja": "辞書の意味の構想（内容と実現の方法の骨組み）が、いちばん自然に使える語になるのかもしれない。自分の手で進めている、という統制の感じを守る像として掴まれ、像を現実と取り違えているあいだは、そのおそれに触れずに済むのかもしれない"},
+    {"id": "kousou-pluralist", "page": "kousou", "term": "構想", "stage": "pluralist", "ja": "像は、知りえない先についての仮のものになる。構想を立てることそのものが、競争へ戻る動きとして避けられることもあるのかもしれない"},
+    {"id": "kousou-strategist", "page": "kousou", "term": "構想", "stage": "strategist", "ja": "未来は知りえないと見たうえで、像をもう一度持つ形と読める。大きな構想は、原理に沿って生きていることを確かめる像として掴まれるのかもしれない"},
+    {"id": "kousou-construct-aware", "page": "kousou", "term": "構想", "stage": "construct-aware", "ja": "構想を、人が作った物語として見る。そう見ていることが、人と通じ合えないおそれに結びつくのかもしれない"}
+  ],
+  "tables": {
+    "susumekata": {
+      "end": "。",
+      "columns": [
+        {"head": "段階", "type": "stage"},
+        {"head": "不安とおそれ（原典）", "type": "items", "key": "fear"},
+        {"head": "プロジェクトデザインがどう見えうるか（推測）", "type": "reading"}
+      ],
+      "rows": [
+        {"stage": "self-protective", "fear": ["sp-main", "sp-preocc"], "reading": "susumekata-self-protective"},
+        {"stage": "conformist", "fear": ["conf-main"], "reading": "susumekata-conformist"},
+        {"stage": "expert", "fear": ["ex-main", "ex-main-3"], "reading": "susumekata-expert"},
+        {"stage": "achiever", "fear": ["ach-fear-2"], "reading": "susumekata-achiever"},
+        {"stage": "pluralist", "fear": ["pl-text", "pl-dep-a"], "reading": "susumekata-pluralist"},
+        {"stage": "strategist", "fear": ["st-main", "st-main-3", "st-main-4"], "reading": "susumekata-strategist"},
+        {"stage": "construct-aware", "fear": ["ca-main", "ca-main-2"], "reading": "susumekata-construct-aware"},
+        {"stage": "unitive", "fear": [], "reading": "susumekata-unitive"}
+      ]
+    },
+    "kousou": {
+      "end": "",
+      "columns": [
+        {"head": "段階", "type": "stage"},
+        {"head": "先の時間の見え方（原典）", "type": "items", "key": "time"},
+        {"head": "不安とおそれ（原典）", "type": "items", "key": "fear"},
+        {"head": "構想の受け取られ方（推測）", "type": "reading"}
+      ],
+      "rows": [
+        {"stage": "self-protective", "label": "自己保護（日和見の型）", "time": ["tm-sp", "tm-sp-2"], "fear": ["sp-main"], "reading": "kousou-self-protective"},
+        {"stage": "conformist", "time": ["tm-conf", "tm-conf-2"], "fear": ["conf-main", "conf-main-2"], "reading": "kousou-conformist"},
+        {"stage": "expert", "time": ["tm-ex"], "fear": ["ex-main", "ex-main-2", "ex-main-3"], "reading": "kousou-expert"},
+        {"stage": "achiever", "label": "達成者（オファロンの STAGES の段階の番号で 3.5 のあたり）", "time": ["tm-ach", "tm-ach-2", "tm-ach-3"], "fear": ["ach-dep", "ach-fear"], "reading": "kousou-achiever"},
+        {"stage": "pluralist", "time": ["tm-pl"], "fear": ["pl-text", "pl-dep-a"], "reading": "kousou-pluralist"},
+        {"stage": "strategist", "time": ["tm-st"], "fear": ["st-main", "st-main-3", "st-main-4"], "reading": "kousou-strategist"},
+        {"stage": "construct-aware", "label": "構成への気づき以降", "time": ["tm-ca"], "fear": ["ca-main", "ca-main-2"], "reading": "kousou-construct-aware"}
+      ]
+    }
+  }
+}

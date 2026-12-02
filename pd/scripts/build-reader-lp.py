@@ -1379,6 +1379,11 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     body_md = md[m.end():] if m else md
     body_md, ja_paths = expand_ja_text(body_md, SRC)
     date_paths = [str(SRC)] + [str(p) for p in ja_paths]
+    # 段階の表は、一つの JSON（#236）から <!--STAGE-TABLE:名前--> に差し込む
+    import stage_table_markup
+    body_md, used_stage = stage_table_markup.expand(body_md)
+    if used_stage:
+        date_paths.append(str(stage_table_markup.DATA))
     rmap = RELEASE_MAPS.get(OUT.name)
     if rmap:
         date_paths.append(str(rmap[1]))
