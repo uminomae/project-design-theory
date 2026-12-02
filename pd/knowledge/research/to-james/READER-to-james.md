@@ -49,7 +49,7 @@ James, W. (1892). *Psychology: Briefer Course*. London: Macmillan, 第 12 章「
 
 <strong>pjdhiro の体験：</strong>オブジェクト指向で、指さすように「ソレ」という感覚を再認識した。
 
-オブジェクト指向は、プログラムを、データとそれを扱う手続きを一つにまとめた「オブジェクト」の集まりとして組む書き方です。書く人は、一つ一つのオブジェクトを名前で指して扱います。
+オブジェクト指向は、プログラムを、データとそれを扱う手続きを一つにまとめた「オブジェクト」の集まりとして組む書き方です。書く人は、ふつう、オブジェクトを変数などの名前で指して扱います。
 
 ジェームズは『心理学原理』で、Me を、その人が「me」の名で呼びたくなるもの全部だ、と書きました（[p.291](../translations/william-james-self-ja.html#sp1)）。広く言えば、その人が「自分の」と呼びうるものの総和で、体や心の力だけでなく、服・家・家族・評判・仕事まで入ります（[p.291](../translations/william-james-self-ja.html#sp2)）。ジェームズの言い方に当てると、指さして「ソレ」と言えるものは、知られる側の Me に当たりそうです。
 
@@ -69,15 +69,15 @@ James, W. (1890). *The Principles of Psychology*, vol.1. New York: Holt, 第 10 
 
 止観がどんな修行かは、独立ページ「[止観とは](shikan.html)」にまとめています。pjdhiro は、この分離を、Love駆動開発の章「[Love は、重力に似ていないか](love-driven-dev.html#ldd-shikan)」に書いた体験（自分の中を指さすように観ていくと、最後に観察する私が残る）の延長だ、と言います。
 
-ジェームズは、第 10 章のまとめで、Me は対象として知られたものの経験的な集まりで、それを知る I は、それ自体が集まりではありえない、と書きました（[pp.400–401](../translations/william-james-self-ja.html#sp17)）。I は、瞬間ごとに前の瞬間と違う思考で、前の思考を自分のものとして引き受ける、とも書きます。今の瞬間の意識は、つながり全体の中でいちばん暗く、過ぎてから知られる、とも書いています（[p.341](../translations/william-james-self-ja.html#sp13)）。ジェームズの言い方に当てると、指さして知られたものは、Me の側に入ることになります。
+ジェームズは、第 10 章のまとめで、Me は対象として知られたものの経験的な集まりで、それを知る I は、それ自体が集まりではありえない、と書きました（[pp.400–401](../translations/william-james-self-ja.html#sp17)）。I は、瞬間ごとに前の瞬間と違う思考で、前の思考を自分のものとして引き受ける、とも書きます。ホジソンの言葉を借りて、今の瞬間の意識は、つながり全体の中でいちばん暗く、過ぎてから知られる、とも書いています（[p.341](../translations/william-james-self-ja.html#sp13)）。ジェームズの言い方に当てると、指さして知られたものは、Me の側に入ることになります。
 
 <details><summary>詳しく — 止観と禅の原典は、観る私をどう書いたか</summary>
 
-観る私を振り返る段は、仏教の原典にもあります。天台宗の智顗の『摩訶止観』は、観ることのできる心そのものを振り返って照らすと、とどまる所も見えず、つまるところ、観る者も観ない者も無い、と書きます（巻第二下、p.16c13–c14）。その前には、「私が心を観ることができる」と考えて、それを優れた智慧だと思うのは、智障（智慧の障り）だ、と書きます（p.16c11–c12）。
+観る私を振り返る段は、仏教の原典にもあります。天台宗の智顗の『摩訶止観』は、観ることのできる心そのものを振り返って照らすと、とどまる所も見えず、つまるところ、観る者も観ない者も無い、と書きます（巻第二下、p.16c13–c14）。その前には、まだ悟っていない行者が、「私が心を観ることができる」と考えて、それを優れた智慧だと思い、その智慧に執着して自らを高くするのを、智障（智慧の障り）と呼ぶ、と書きます（p.16c11–c12）。
 
-禅の語録『臨済録』は、法を聴いているのは、体でも内臓でも虚空でもなく、目の前にありありとして、一つの形も無く、ひとり明らかなものだ、と指さします（p.497b28–b29）。別の段では、それに「無位の真人」と名を与えた僧を、なんという乾屎橛（乾いた糞かきべら）か、と突き放します（p.496c13）。
+禅の語録『臨済録』は、法を説き、法を聴いているのは、体でも内臓でも虚空でもなく、目の前にありありとして、一つの形も無く、ひとり明らかなものだ、と指さします（p.497b26–b29）。別の段では、臨済が「無位の真人」と言い、それは何かと問うた僧を、つかんで答えを迫ります。僧が詰まると、押し放して、無位の真人とは、なんという乾屎橛（乾いた棒状の糞。糞かきべらとする説もある）か、と言います（p.496c10–c14）。
 
-どちらも、観ている側を一度は指さし、指さした先に形が見つからない所まで進みます。止観は天台宗で体系立てられた修行で、禅宗のものではありません（来歴は「[止観とは](shikan.html#sk-tiantai)」）。pjdhiro の止観の体験が、二つの原典の段のどこに当たるかは、まだ確かめていません。
+どちらも、観ている側を一度は指さし、指さした先に形が見つからない所まで進みます。ここで見た止観の体系は天台宗で立てられたもので、禅宗は別の宗です（来歴は「[止観とは](shikan.html#sk-tiantai)」）。pjdhiro の止観の体験が、二つの原典の段のどこに当たるかは、まだ確かめていません。
 
 出典：智顗『摩訶止観』（大正新脩大蔵経 第 46 巻 No.1911、巻第二下 p.16c11–c15。[CBETA の本文](https://cbetaonline.dila.edu.tw/zh/T1911_002)。本文照合済）。『鎮州臨濟慧照禪師語録』（大正新脩大蔵経 第 47 巻 No.1985、p.496c10–c14・p.497b26–b29。[CBETA の本文](https://cbetaonline.dila.edu.tw/zh/T1985_001)。本文照合済）。訳は Claude。
 
@@ -115,7 +115,7 @@ Spiegel, D.（執筆）・Zimmerman, M.（査読）「離人症性障害」『MS
 
 ふだん聞こえていない呼吸の音が、なぜこの朝は聞こえたのか。体の信号が意識に昇る前に弱められることと、me とのかかわりは、独立ページ「[聞こえていなかった呼吸の音](breath-filter.html)」で見ています。
 
-<a id="tj-ibreathe"></a>ジェームズは、1904 年の論文「「意識」は存在するか」で、意識を、ものではなく、知るというはたらきとして書き直しました。その終わりで、自分の場合、思考の流れは、よく調べると、主に呼吸の流れでできている、と書きます。カントが、すべての対象に伴いうるはずだと言った「我思う」は、実際に伴っている「我呼吸す（I breathe）」だ、と続けます（[p.491](../translations/william-james-self-ja.html#cp4)）。
+<a id="tj-ibreathe"></a>ジェームズは、1904 年の論文「「意識」は存在するか」で、意識を、ものではなく、知るというはたらきとして書き直しました。その終わりで、自分の場合、思考の流れは、よく調べると、主に呼吸の流れでできている、と書きます。カントが、私のすべての対象に伴いうるはずだと言った「我思う」は、実際に伴っている「我呼吸す（I breathe）」だ、と続けます（[p.491](../translations/william-james-self-ja.html#cp4)）。
 
 pjdhiro は、このくだりを読んで、自分の呼吸の体験を挙げました。
 
@@ -127,7 +127,7 @@ pjdhiro は、このくだりを読んで、自分の呼吸の体験を挙げま
 
 <details><summary>詳しく — me のない経験は、研究ではどう書き分けられているか</summary>
 
-哲学者のギヨ（Marie Guillot）は、2017 年の論文で、経験の「主観的な性格」と呼ばれてきたものに、三つの違う考えが混ざっている、と書きました。経験が私に現れること（for-me-ness）、経験を通して私が私に現れること（me-ness）、経験が私のものとして示されること（mineness）です。三つは同じ考えではなく、少なくとも一つ目から、ほかの二つは出てこない、とします。ギヨは、離人の報告を、経験は本人に現れているが、自分のものと感じられず、自分が在る感じも無いことがある、と三つの語で書き分けています。
+哲学者のギヨ（Marie Guillot）は、2017 年の論文で、経験の「主観的な性格」と呼ばれてきたものに、三つの違う考えが混ざっている、と書きました。経験が私に現れること（for-me-ness）、経験を通して私が私に現れること（me-ness）、経験が私のものとして示されること（mineness）です。三つは同じ考えではなく、少なくとも一つ目から、ほかの二つは出てこない、とします。ギヨは、ビヨン（Alexandre Billon）の仕事に拠りながら、離人の報告を、経験は本人に現れているが、自分のものと感じられず、自分が在る感じも無いことがあるのかもしれない、と三つの語で書き分けています。
 
 起きがけの経験は、呼吸の音は現れていたが（for-me-ness はある）、見られる私が現れていなかった（me-ness が無い）、と読めるかもしれません。この重ね方は Claude の読みで、ギヨが書いたことではありません。ギヨが扱ったのは離人の報告で、起きがけの経験ではありません。
 
@@ -147,13 +147,13 @@ James, W. (1904). Does 'Consciousness' Exist? *Journal of Philosophy, Psychology
 
 <strong>pjdhiro の体験：</strong>そのことで、I と me の合成で生きていることに気づいた。
 
-ジェームズも、I と Me を「見分けられた面」と呼び、別々のものとは呼びませんでした。見分けているまさにその時にも、I と me が同じであることは、常識のいちばん根の深い言い分だから、と書いています（[p.176](../translations/william-james-self-ja.html#bp2)）。
+ジェームズも、I と Me を「見分けられた面」と呼び、別々のものとは呼びませんでした。見分けているまさにその時にも、I と me が同じであることは、おそらく常識のいちばん根の深い言い分で、最初から言葉づかいで崩してはならないから、と書いています（[p.176](../translations/william-james-self-ja.html#bp2)）。
 
 このページの副題は「ウォーミーな私の感覚と、乾いた呼吸音」です。ウォーミーな感じがどこから来るのかを、pjdhiro は次のように見ています。
 
 <strong>pjdhiro の見方：</strong>今のところ、me の側は、I から見て乾いていました。I 単独で暖かさを生んでいると思う論拠です。
 
-ジェームズも、温かさを、I と me の関わりの中で書いています。一つ一つの思考は、ほかの思考の中から、自分の自我に属するものを見分けられます。属するものには「温かさと親しさ（warmth and intimacy）」があります。属さないものは、冷たくよそよそしく思い描かれるだけだ、とジェームズは書きます（[p.331](../translations/william-james-self-ja.html#sp7)）。温かさの出どころは、考えていることそのものの感じか、今この時に体が在る感じか、その両方だ、とも書きます（[p.333](../translations/william-james-self-ja.html#sp8)）。Claude なりにまとめると、ジェームズでは、温かさを感じるのは今の思考で、温かさが付くのは、その思考が自分のものとして引き受ける体や過去の自己です。ジェームズは、常識が使う、牛の群れの持ち主と焼き印のたとえを借りました。そのうえで、別の持ち主を立てずに、今の思考そのものが持ち主だ、と答えました（[p.337](../translations/william-james-self-ja.html#sp11)）。
+ジェームズも、温かさを、I と me の関わりの中で書いています。一つ一つの思考は、ほかの思考の中から、自分の自我に属するものを見分けられます。属するものには「温かさと親しさ（warmth and intimacy）」があります。属さないものは、冷たくよそよそしく思い描かれるだけだ、とジェームズは書きます（[p.331](../translations/william-james-self-ja.html#sp7)）。今の自己の温かさの出どころは、考えていることそのものの感じか、今この時に体が在る感じか、その両方だ、とも書きます（[p.333](../translations/william-james-self-ja.html#sp8)）。Claude なりにまとめると、ジェームズでは、温かさを感じるのは今の思考で、温かさが付くのは、その思考が自分のものとして引き受ける体や過去の自己です。ジェームズは、自分のものを見分けることを、牛の群れの持ち主が焼き印で牛を選り分けることにたとえました（pp.333–334）。常識は、そのたとえを使って、別に本当の持ち主が要る、と言い返します（pp.337–338）。ジェームズは、別の持ち主を立てずに、今の思考そのものが持ち主だ、と答えました（[pp.338–339](../translations/william-james-self-ja.html#sp11)）。
 
 ジェームズの書き方を読んで、pjdhiro は、I と me をどう分けるかに戻りました。
 
@@ -161,7 +161,7 @@ James, W. (1904). Does 'Consciousness' Exist? *Journal of Philosophy, Psychology
 
 目撃者の軸では、見る側を I とします。指させるものは、考えも「私」という思いも、全部 me です。止観で、I だと思っていたものが me に分かれていった体験は、この軸で書けそうです。ジェームズの 1892 年の分け方（知る側が I、知られる側が Me）と、軸は同じに見えます。
 
-違うのは、I の続き方です。ジェームズの I は、瞬間ごとに入れ替わる思考で、変わらない実体と考える必要は無い、と書かれます（[pp.400–401](../translations/william-james-self-ja.html#sp17)）。ジェームズでは、「同じ私だ」という感じは、me に付く温かさと続きぐあいから来ます（[pp.334–335](../translations/william-james-self-ja.html#sp9)・[p.337](../translations/william-james-self-ja.html#sp11)）。
+違うのは、I の続き方です。ジェームズの I は、瞬間ごとに入れ替わる思考で、心理学の目的のためには、変わらない実体と考える必要は無い、と書かれます（[pp.400–401](../translations/william-james-self-ja.html#sp17)）。ジェームズでは、「同じ私だ」という感じは、me に付く温かさと続きぐあいから来ます（[pp.334–335](../translations/william-james-self-ja.html#sp9)・p.337）。
 
 <a id="tj-witness"></a>pjdhiro は、「同じ私だ」という感じを、見る側に置いています。
 
@@ -173,7 +173,7 @@ James, W. (1904). Does 'Consciousness' Exist? *Journal of Philosophy, Psychology
 
 <details><summary>出典 — ジェームズ『心理学原理』第 10 章の温かさと親しさ</summary>
 
-James (1890) 第 10 章 pp.331・333・337・400–401（[psychclassics の第 10 章](http://psychclassics.yorku.ca/James/Principles/prin10.htm)と[トロント大の走査](https://archive.org/details/theprinciplesofp01jameuoft)。本文照合済）。「Each thought, out of a multitude of other thoughts of which it may think, is able to distinguish those which belong to its own Ego from those which do not. The former have a warmth and intimacy about them of which the latter are completely devoid, being merely conceived, in a cold and foreign fashion」（p.331）。「The character of 'warmth,' then, in the present self, reduces itself to either of two things, — something in the feeling which we have of the thought itself, as thinking, or else the feeling of the body's actual existence at the moment, — or finally to both.」（p.333）。「The 'owner' symbolized here that 'section' of consciousness, or pulse of thought … and the 'brand' symbolizes the characters of warmth and continuity」（p.337）。「It is a Thought, at each moment different from that of the last moment, but appropriative of the latter」（p.401）。短縮版 p.176「I call these 'discriminated aspects,' and not separate things, because the identity of I with me, even in the very act of their discrimination, is perhaps the most ineradicable dictum of common-sense」。訳は Claude。
+James (1890) 第 10 章 pp.331・333・337–339・400–401（[psychclassics の第 10 章](http://psychclassics.yorku.ca/James/Principles/prin10.htm)と[トロント大の走査](https://archive.org/details/theprinciplesofp01jameuoft)。本文照合済）。「Each thought, out of a multitude of other thoughts of which it may think, is able to distinguish those which belong to its own Ego from those which do not. The former have a warmth and intimacy about them of which the latter are completely devoid, being merely conceived, in a cold and foreign fashion」（p.331）。「The character of 'warmth,' then, in the present self, reduces itself to either of two things, — something in the feeling which we have of the thought itself, as thinking, or else the feeling of the body's actual existence at the moment, — or finally to both.」（p.333）。「The 'owner' symbolizes here that 'section' of consciousness, or pulse of thought … and the 'brand' symbolizes the characters of warmth and continuity」（p.337）。「It is a Thought, at each moment different from that of the last moment, but appropriative of the latter」（p.401）。短縮版 p.176「I call these 'discriminated aspects,' and not separate things, because the identity of I with me, even in the very act of their discrimination, is perhaps the most ineradicable dictum of common-sense」。訳は Claude。
 
 </details>
 
