@@ -176,6 +176,14 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 </details>
 
+### 自己と感じる範囲を、円に置いてみる（試し）
+
+自己と感じる範囲が段階でどう動くかを、一つの円に置いてみた試しの図です。pjdhiro が描いている図を、pjdhiro の指示で Claude が組みました。図の下の段階のボタンをクリックすると、自己の帯と Being の線が動き、クック＝グロイターの記述から取った四つの輪の語のうち、その段階の語が目立ちます。
+
+<div class="ssc" data-self-stage-circle></div>
+
+図の読み方と、Claude が仮に決めたところ（輪の語の訳・角度の値など）は、[自己と発達段階の円（試し）](self-stage-circle.html)にあります。
+
 <!--REF:発達-->
 
 出典：O'Fallon, T. (2020). [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf). *Integral Review* 16(1)（本文で確認。pp.18, 22, 26, 28–29）／Barta, K. (2020). [Seven Perspectives on the STAGES Developmental Model](https://integral-review.org/issues/vol_16_no_1_barta_seven_perspectives_on_the_stages_developmental_model.pdf). *Integral Review* 16(1)（pp.73, 78, 79, 101。ものの見方の広さスクリーナーの表と同じ）／Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego Development*](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（prepublication version・著者のサイトに置かれていた版の写しで、本文で確認。pp.3, 4, 7。頁は論文の刷りの頁）

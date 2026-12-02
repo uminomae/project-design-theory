@@ -794,6 +794,13 @@ PAGES = [
         ROOT / "reader/kaken-map.html",
         "flow",
     ),
+    (
+        # 自己と発達段階の円（試し・工事中）。図は src/self-stage-circle.js。精神の発達段階とはにも埋め込む（pjdhiro 2026-12-02）
+        ROOT / "knowledge/research/self-stage-circle/READER-self-stage-circle.md",
+        ROOT / "scripts/reader-self-stage-circle-template.html",
+        ROOT / "reader/self-stage-circle.html",
+        "flow",
+    ),
 ]
 
 # RELEASE-STAGES の段 1 の地図と表（出力 HTML 名 → 種類と JSON）。正本 MD の <!--N:…--> と <!--RELEASE-MAP…--> を
