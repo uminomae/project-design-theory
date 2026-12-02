@@ -3,10 +3,10 @@
   "page": "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
   "status": "試し（工事中）。語・値は変わることがある",
   "license": "MIT（https://github.com/uminomae/project-design-theory/blob/main/LICENSE）",
-  "authorship": "段階の名の日本語訳・四つの輪の語（原典の記述を Claude が縮めて訳したもの）と輪の名・φ・ψ・Being の値・6 の帯を 6.5〜7 の枠まで広げる描き方・名を置く角度、自己の帯の形と、同一化する相手・持つことの線の範囲（図 1−13 の値）は、pjdhiro の指示で Claude が仮に決めた。円の周りの語（around）は pjdhiro の指示で置いた語で、角度は Claude が決めた。軸の語（axes）は Claude の案を pjdhiro が選んだもの。pjdhiro の言葉の引用は含まない。",
+  "authorship": "段階の名の日本語訳・四つの輪の語（原典の記述を Claude が縮めて訳したもの）と輪の名・φ・ψ・Being の値・6 の帯を 6.5〜7 の枠まで広げる描き方・名を置く角度、自己の帯の形と、同一化する相手・持つことの線の範囲（図 1−13 の値）は、pjdhiro の指示で Claude が仮に決めた。円の周りの語（around）は pjdhiro の指示で置いた語で、角度は Claude が決めた。軸の語（axes）は Claude の案を pjdhiro が選んだもので、縦の軸の語（上の「内側？」「小さい？」、下の「大きい？」「外側？」）は pjdhiro の指示で問いのまま置いた語。pjdhiro の言葉の引用は含まない。",
   "source": "Cook-Greuter, S. R. (2013). Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making (prepublication version, revised Dec. 2013). https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf 。段階の名は p.6 の表 1 とその下の文、5/6 は p.77、6 は p.86 の節の見出し（5/6 と 6 が Loevinger の Integrated に代わる段階であることは p.52）。輪の語の頁は page の出典の段にある。",
   "angle": "角度は度。円の下の −i を 0、左の −1 を 90、上の i を 180 とし、右の 1 の側は負の数で表す。",
-  "axes": {"horizontal": {"left": "自分", "right": "自分以外"}, "vertical": {"top": ["内側", "認知しづらい"], "bottom": ["認知しやすい", "外側"]}},
+  "axes": {"horizontal": {"left": "自分", "right": "自分以外"}, "vertical": {"top": ["内側？", "小さい？"], "bottom": ["大きい？", "外側？"]}},
   "around": [
     {"angle": 155, "word": "深層心理"},
     {"angle": 135, "word": "観る私"},
