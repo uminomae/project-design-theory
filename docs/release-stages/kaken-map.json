@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 121,
-  "mapped_pages": 101,
+  "pages": 122,
+  "mapped_pages": 102,
   "sho": 296,
   "touched": 40,
   "chu": 66,
@@ -549,6 +549,7 @@
        "pages": [
         "comprehension-debt",
         "kousou",
+        "mind-state-words",
         "intelligence-structure",
         "unsupported-ability-models",
         "creative-thinking",
@@ -2323,6 +2324,7 @@
   "self-realization": "自己実現とは",
   "psychological-well-being": "心理的ウェルビーイングとは",
   "kousou": "構想とは",
+  "mind-state-words": "心の状態で言葉はどう誤解されるのか",
   "design": "デザインとは",
   "carus-onslaught-on-necessity-ja": "ケーラス「パース氏の必然論への猛攻」を、日本語で読む",
   "clausius-art-der-bewegung-ja": "クラウジウス「熱と呼ぶ運動の種類について」（1857）を、日本語で読む",

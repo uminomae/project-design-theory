@@ -54,6 +54,8 @@
 
 </div>
 
+原典の不安・おそれ・抑うつの記述を、段階でなく心の状態ごとに並べたものは、「<a href="mind-state-words.html#msw-body" data-peek-remote>心の状態で言葉はどう誤解されるのか</a>」にあります。
+
 </details>
 
 <details><summary>出典</summary>

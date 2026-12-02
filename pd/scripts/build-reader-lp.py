@@ -431,6 +431,14 @@ PAGES = [
         "flow",
     ),
     (
+        # まとめのページ（#236）。表は mind-state-words.json から <!--MIND-STATE-SUMMARY--> に差し込む。
+        # 中身の #msw-body を、ほかのページから小窓（reader-peek.js の data-peek-remote）で開く
+        ROOT / "knowledge/research/mind-state-words/READER-mind-state-words.md",
+        ROOT / "scripts/reader-mind-state-words-template.html",
+        ROOT / "reader/mind-state-words.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/design/READER-design.md",
         ROOT / "scripts/reader-design-template.html",
         ROOT / "reader/design.html",

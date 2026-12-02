@@ -71,9 +71,48 @@ def table_md(name, data):
     return "\n".join(lines)
 
 
+SUMMARY = "<!--MIND-STATE-SUMMARY-->"
+PAGE_TITLES = {"susumekata": "プロジェクトデザイン概論", "kousou": "構想とは"}
+
+
+def summary_md(data):
+    """まとめのページ：心の状態の札ごとに、原典の記述を段階の順に並べる。どれも畳んで出す（pjdhiro 2026-12-02）。
+    段階は記述が原典のどこにあるかの印で、段階 × 札の升は作らない（札に記述の無い段階は行を出さない）。
+    防衛の記述は、まだ札に結んでいないので出さない。"""
+    order = [s["id"] for s in data["stages"]]
+    stages = {s["id"]: s for s in data["stages"]}
+    out = []
+    for st in data["states"]:
+        its = [it for it in data["items"] if it["aspect"] == "fear" and st["id"] in it["states"]]
+        if not its:
+            continue
+        its.sort(key=lambda it: order.index(it["stage"]))
+        rows = []
+        for sid in order:
+            ids = [it["id"] for it in its if it["stage"] == sid]
+            if ids:
+                rows.append(f"| {stages[sid]['ja']} | {_cell_items(ids, data, '', None)} |")
+        out += [f"<details><summary>{st['ja']}</summary>", "", '<div class="tablefit cols-2">', "",
+                "| 段階 | 原典の記述 |", "|---|---|", *rows, "", "</div>", "", "</details>", ""]
+    terms = []
+    for r in data["readings"]:
+        if (r["page"], r["term"]) not in terms:
+            terms.append((r["page"], r["term"]))
+    for page, term in terms:
+        rows = [f"| {stages[r['stage']]['ja']} | {r['ja']} |" for r in data["readings"]
+                if r["page"] == page and r["term"] == term]
+        title = PAGE_TITLES.get(page, page)
+        out += [f"<details><summary>「{term}」の受け取られ方（推測）</summary>", "",
+                f"「[{title}]({page}.html)」の段階の表の、推測の列です。", "",
+                '<div class="tablefit cols-2">', "", "| 段階 | 受け取られ方（推測） |", "|---|---|", *rows, "",
+                "</div>", "", "</details>", ""]
+    return "\n".join(out)
+
+
 def expand(md):
     """md の印を表に置き換える。戻り値は (md, 使ったか)。"""
-    if not MARK.search(md):
+    if not MARK.search(md) and SUMMARY not in md:
         return md, False
     data = json.loads(DATA.read_text(encoding="utf-8"))
+    md = md.replace(SUMMARY, summary_md(data))
     return MARK.sub(lambda m: table_md(m.group(1), data), md), True

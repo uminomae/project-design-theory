@@ -224,6 +224,50 @@
     }
   }
 
+  /* ---------- 1c. ほかのページの一部を小窓で開く（2026-12-02・#236） ----------
+     <a href="mind-state-words.html#msw-body" data-peek-remote> のように、ほかのページの id の要素を、
+     読み込んで同じ小窓に写す。まとめのページを、どのページからでも一つの小窓で呼べるようにするため
+     （pjdhiro 2026-12-02：まとめは汎用的なものを一つ、modal で）。題は data-peek-title か、跳び先の
+     data-peek-title。読めないとき・跳び先が無いときは、ふつうのリンクとしてそのページへ移る。 */
+  var remoteCache = {};
+  function openRemote(a, from) {
+    var url = new URL(a.getAttribute('href'), location.href);
+    var id = decodeURIComponent(url.hash.slice(1));
+    url.hash = '';
+    var key = url.href;
+    if (!remoteCache[key]) {
+      remoteCache[key] = fetch(key).then(function (r) {
+        if (!r.ok) throw new Error(String(r.status));
+        return r.text();
+      }).then(function (t) { return new DOMParser().parseFromString(t, 'text/html'); });
+    }
+    remoteCache[key].then(function (doc) {
+      var el = id && doc.getElementById(id);
+      if (!el) { location.href = a.href; return; }
+      restoreMoved();
+      bodyEl.innerHTML = '';
+      leadTarget = null;
+      footEl.hidden = true;
+      titleEl.textContent = a.getAttribute('data-peek-title') || el.getAttribute('data-peek-title') || '';
+      var k = document.importNode(el, true);
+      k.removeAttribute('id');
+      Array.prototype.forEach.call(k.querySelectorAll('[id]'), function (x) { x.removeAttribute('id'); });
+      /* 写した先のページの中のリンク（#…）は、そのページへのリンクに直す */
+      Array.prototype.forEach.call(k.querySelectorAll('a[href^="#"]'), function (x) {
+        x.setAttribute('href', url.pathname.split('/').pop() + x.getAttribute('href'));
+      });
+      bodyEl.appendChild(k);
+      opener = from;
+      if (typeof dlg.showModal === 'function') { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
+      document.documentElement.classList.add('peek-open');
+      bodyEl.scrollTop = 0;
+      dlg.querySelector('.peek__close').focus();
+    }).catch(function () { delete remoteCache[key]; location.href = a.href; });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('a[data-peek-remote]'), function (a) {
+    a.classList.add('peek-link');
+  });
+
   /* ---------- 2. 戻るボタン ---------- */
   var back = document.createElement('div');
   back.className = 'jump-back';
@@ -267,6 +311,13 @@
   var skipNext = false;
   document.addEventListener('click', function (e) {
     if (skipNext) { skipNext = false; return; }
+    var ra = e.target.closest ? e.target.closest('a[data-peek-remote]') : null;
+    if (ra && !(e.metaKey || e.ctrlKey || e.shiftKey)) {
+      e.preventDefault();
+      e.stopPropagation();
+      openRemote(ra, dlg.contains(ra) ? opener : ra);
+      return;
+    }
     var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
     if (!a || a.closest('#toc')) return;
     var el = targetOf(a);
