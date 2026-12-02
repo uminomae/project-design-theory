@@ -89,11 +89,11 @@
       });
       o += arc(-180, Math.max(f, -180), R, '#c9d1ce', 3) + arc(y, 180, R, '#c9d1ce', 3);
       /* 前の段階を含む（0 から φ まで）・同一化する相手・持つこと（図 1−13 の値） */
-      if (cur.includes_previous && f > 0) o += arc(0, f, R, '#e9b8d6', 4);
+      if (cur.includes_previous && f > 0) o += arc(0, f, R, '#cfa6ee', 5);
       var idn = cur.identify;
-      if (idn) o += arc(idn.from, idn.to, R + 12, '#6b5fb5', 6, idn.kind === 'bounded' || idn.kind === 'joined' ? '' : DASH);
+      if (idn) o += arc(idn.from, idn.to, R + 12, '#00a0a8', 6, idn.kind === 'bounded' || idn.kind === 'joined' ? '' : DASH);
       var own = cur.own;
-      if (own) o += arc(own.from, own.to, R + 24, '#c67a1e', 3, own.style === 'non-possessive' ? DASH : '');
+      if (own) o += arc(own.from, own.to, R + 24, '#7a4a1e', 3, own.style === 'non-possessive' ? DASH : '');
       o += arc(cur.being[1], j, R - 16, '#f0b400', 8);
       var gaps = GAPS[cur.self_form] || [], dashed = cur.self_form === 'mixed' || cur.self_form === 'flowing';
       for (var g = 0; g < 24; g++) {
@@ -110,13 +110,13 @@
       o += tx([-8, -250], AXES.vertical.top[0], 'end', 0, 0, B) + tx([-8, -228], AXES.vertical.top[1], 'end', 0, 0, B);
       o += tx([-8, 222], AXES.vertical.bottom[0], 'end', 0, 0, B) + tx([-8, 244], AXES.vertical.bottom[1], 'end', 0, 0, B);
       var q = P(f), l = P(f, R + 18);
-      o += '<circle cx="' + f1(q[0]) + '" cy="' + f1(q[1]) + '" r="7" fill="#c05a00"/>' + tx([l[0], l[1] + 5], '境目 φ', l[0] < 0 ? 'end' : 'start', '#c05a00');
+      o += '<circle cx="' + f1(q[0]) + '" cy="' + f1(q[1]) + '" r="7" fill="#17211f"/>' + tx([l[0], l[1] + 5], '境目 φ', l[0] < 0 ? 'end' : 'start');
       var q2 = P(y), l2 = P(y, R + 18);
-      o += '<circle cx="' + f1(q2[0]) + '" cy="' + f1(q2[1]) + '" r="7" fill="#00838f"/>' + tx([l2[0], l2[1] + 5], '境目 ψ', l2[0] < 0 ? 'end' : 'start', '#00838f');
+      o += '<circle cx="' + f1(q2[0]) + '" cy="' + f1(q2[1]) + '" r="7" fill="#17211f"/>' + tx([l2[0], l2[1] + 5], '境目 ψ', l2[0] < 0 ? 'end' : 'start');
       [['紫の帯：自己（境目 φ から境目 ψ まで）', '#8e2fc9'], ['　破線：混ざる・流れる／切れ目：二面・複数', '#8e2fc9'],
         ['黄の線：Being（対象化できる範囲）', '#a87b00'], ['赤の線：Falling。i から自己へ向かう', '#e00020'],
-        ['青紫の線：同一化する相手（破線：混ざる・開く）', '#6b5fb5'], ['橙の線：持つこと（破線：所有しない愛）', '#c67a1e'],
-        ['淡い桃の線：前の段階を含む', '#c27aa5']].forEach(function (z, i) {
+        ['青緑の線：同一化する相手（破線：混ざる・開く）', '#00848b'], ['茶の線：持つこと（破線：所有しない愛）', '#7a4a1e'],
+        ['淡い紫の線：前の段階を含む', '#a77bd0']].forEach(function (z, i) {
         o += tx([80, 300 + i * 22], z[0], 'start', z[1]);
       });
       var sp = y - f;
