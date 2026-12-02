@@ -1,7 +1,7 @@
 # AI の時代に、差になるスキルは何か
 
 <div class="reader-lead glow-card" id="ca-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>馬や鉄道、文字、印刷、計算機、検索。道具が新しくなるたびに、人が自分で担っていた量の一つを、道具が引き受けてきました。そのたびに、人の差になるスキルは別の所へ移りました。</p>
+<p>馬や鉄道、文字、印刷、計算機、検索。道具が新しくなるたびに、人が自分で担っていた量の一つを、道具が引き受けてきました。そのたびに、人の差になるスキルも別の所へ移ってきたように見えます。</p>
 <p>AI が引き受けるのは、もっともらしい答えを作る量です。答えを作る手間も確かめる手間も下がると、これまで確かめられないまま正解として通ってきたものが、照らされていくかもしれません。</p>
 <p>このページは、その中で身体・思考・心のどの量が差になっていくのか、という pjdhiro の問いに、Claude が道具の歴史を調べて答えています。</p>
 </div>
@@ -24,7 +24,7 @@
 
 <strong>pjdhiro の問い：</strong>心に関するナニカで量的にすごいとはどんなことだろうか？ 幕末、坂本龍馬は、移動した距離が凄かったと聞いたことがある。思考や精神もだが体力が重要だった時代には必須のスキルだったのだろう。同様に思考量がすごかった人はいただろうか？ コンピュータや AI が登場する以前に。今後は、心や精神の量が差別化するスキルかもしれない。それはどんなことだろうか？
 
-この問いは、スキルの差を量で見ています。ある働きを、どれだけ多く、どれだけ長く、くり返し続けられるか、という見方です。たとえば、一日にどれだけ歩けるか、一年に何冊の本を読めるか、という差です。龍馬の時代には、歩いて移動できる距離が、そのままスキルの差になりました。このページは、この見方のまま、道具が変わるとどの量が差になるのかを見ていきます。
+この問いは、スキルの差を量で見ています。ある働きを、どれだけ多く、どれだけ長く、くり返し続けられるか、という見方です。たとえば、一日にどれだけ歩けるか、一年に何冊の本を読めるか、という差です。龍馬の時代には、移動できる距離が、そのままスキルの差になったのかもしれません。このページは、この見方のまま、道具が変わるとどの量が差になるのかを見ていきます。
 
 ## 道具は、どの量を引き受けてきたか
 
@@ -41,7 +41,7 @@
 
 この表は、このページが歴史を一つの見方で並べたもので、どの行もこのページの見立てです。どの道具も、引き受けた量のほかに多くのことを変えました。並べてみると、差が移った先の多くは、量というより、何を選ぶかになっています。選び方をどれだけ続けられるかが、次の量になるのかもしれません。
 
-道具が量を引き受けるたびに、失われるものを心配する声もありました。たとえば、プラトンの『パイドロス』には、文字を発明した神テウトに、エジプトの王タモスが答える話があります。王は、文字は記憶の助けではなく、思い出すきっかけにすぎないと言います。文字に頼る人は自分で覚えなくなり、知恵の見かけだけを持つようになる、とも言います。今、電話番号を覚えている人が少ないのと同じ形の心配です。覚える量を文字が引き受けたあと、人の差は、読む量や書き残す量へ移った、と見ることができます。AI で人が考えなくなるという今の心配も、同じ形をしているのかもしれません。
+道具が量を引き受けるたびに、失われるものを心配する声もありました。たとえば、プラトンの『パイドロス』には、文字を発明した神テウトに、エジプトの王タモスが答える話があります。王は、文字は記憶の助けではなく、思い出すきっかけにすぎないと言います。文字に頼る人は自分で覚えなくなり、知恵の見かけだけを持つようになる、とも言います。今、電話番号を電話に任せて、自分では覚えていない番号があるのと同じ形の心配です。覚える量を文字が引き受けたあと、人の差は、読む量や書き残す量へ移った、と見ることができます。AI で人が考えなくなるという今の心配も、同じ形をしているのかもしれません。
 
 <details><summary>出典</summary>
 
@@ -54,7 +54,7 @@
 <a id="ca-people"></a>pjdhiro の問いには、AI の前に思考量がすごかった人はいたか、という問いも入っていました。残した仕事の量で知られる人を挙げると、考える量は一人の頭の中だけでなく、人と人のあいだにも積もっていたように見えます。
 
 - オイラー（18 世紀の数学者）：エネストレームが 1910・1913 年に作った目録は、本・論文・一部の手紙を合わせて 866 の仕事を数えています。手紙は、書いたものがおよそ千通、受け取ったものがさらに二千通近くあります。
-- ライプニッツ（17〜18 世紀の哲学者・数学者）：約 1,100 人の相手とのあいだに、約 15,000 通の手紙が残っています。この手紙の束は、2007 年にユネスコの世界の記憶（残すべき記録を登録する事業）に登録されました。
+- ライプニッツ（17〜18 世紀の哲学者・数学者）：ハノーファーの図書館に残る遺稿には、約 1,100 人の相手とのあいだの、約 15,000 通の手紙が含まれます。この手紙の束は、2007 年にユネスコの世界の記憶（残すべき記録を登録する事業）に登録されました。
 - ダーウィン（19 世紀の博物学者）：1821 年から亡くなる 1882 年までに、2,000 人近くの相手と 15,000 通を超える手紙をやりとりしました。自然選択の考えに 1838 年に行き着き、公にしたのは 1858 年です。
 - パース（19〜20 世紀の哲学者）：生前に出したのは約 12,000 ページです。晩年の仕事にあたる約 5 万ページの草稿は、今も刊行されていません。ハーバード大学の図書館にある草稿の全体は、約 10 万ページと見積もられています。
 - 南方熊楠（明治から昭和の博物学者）：1895 年から 1900 年にロンドンで、英・仏・独語の本を書き写したノート「ロンドン抜書」は、52 冊になります。
@@ -65,11 +65,11 @@
 <details><summary>出典</summary>
 
 - オイラー：Euler Archive の「[The Eneström Index](http://eulerarchive.maa.org/resources/enestrom/index.html)」（「He counted and enumerated 866 distinct works」）と「[Correspondence](http://eulerarchive.maa.org/correspondence/index.html)」（「Euler wrote a thousand letters, and received almost two thousand more」）。
-- ライプニッツ：ユネスコ世界の記憶の登録ページ「[Letters from and to Gottfried Wilhelm Leibniz within the collection of manuscript papers of Gottfried Wilhelm Leibniz](https://www.unesco.org/en/memory-world/letters-and-gottfried-wilhelm-leibniz-within-collection-manuscript-papers-gottfried-wilhelm-leibniz)」（「about 15,000 letters from and to about 1,100 correspondents」。本文は [Internet Archive の写し](https://web.archive.org/web/20261114063842/https://www.unesco.org/en/memory-world/letters-and-gottfried-wilhelm-leibniz-within-collection-manuscript-papers-gottfried-wilhelm-leibniz)で読んだ）。ハノーファー市の頁「[Leibniz-Archiv](https://www.hannover.de/Wirtschaft-Wissenschaft/Wissenschaft/Initiative-Wissenschaft-Hannover/Leibniz-in-Hannover/Leibniz-Forschung/Leibniz-Archiv)」には約 20,000 通・約 1,300 人とあり、数え方で違います。
-- ダーウィン：Darwin Correspondence Project の「[History of the project](https://www.darwinproject.ac.uk/about/history-project)」（「More than 15,000 letters exchanged with nearly 2000 correspondents」）と「[Natural selection](https://www.darwinproject.ac.uk/commentary/evolution/natural-selection)」（1838 年の気づきと、1858 年のリンネ協会での発表）。ダーウィンが発表を恐れて遅らせたとする通説について、van Wyhe は、避けた証拠は無く、むしろ逆だと論じています（[van Wyhe 2007](https://doi.org/10.1098/rsnr.2006.0171)。本文は著者が運営する [Darwin Online の写し](https://darwin-online.org.uk/converted/Ancillary/2007_MindtheGap_A544.html)で読んだ。「there is no evidence that Darwin avoided publishing his theory for many years」）。
+- ライプニッツ：ユネスコ世界の記憶の登録ページ「[Letters from and to Gottfried Wilhelm Leibniz within the collection of manuscript papers of Gottfried Wilhelm Leibniz](https://www.unesco.org/en/memory-world/letters-and-gottfried-wilhelm-leibniz-within-collection-manuscript-papers-gottfried-wilhelm-leibniz)」（「about 15,000 letters from and to about 1,100 correspondents」。本文は [Internet Archive の写し](https://web.archive.org/web/20261114063842/https://www.unesco.org/en/memory-world/letters-and-gottfried-wilhelm-leibniz-within-collection-manuscript-papers-gottfried-wilhelm-leibniz)で読んだ）。ハノーファー市の頁「[Leibniz-Archiv](https://www.hannover.de/Wirtschaft-Wissenschaft/Wissenschaft/Initiative-Wissenschaft-Hannover/Leibniz-in-Hannover/Leibniz-Forschung/Leibniz-Archiv)」には、遺稿の紹介として約 20,000 通・約 1,300 人とあります。二つの数の違いの理由は、どちらの頁にも書かれていません。
+- ダーウィン：Darwin Correspondence Project の「[History of the project](https://www.darwinproject.ac.uk/about/history-project)」（「More than 15,000 letters exchanged with nearly 2000 correspondents」）と「[Natural selection](https://www.darwinproject.ac.uk/commentary/evolution/natural-selection)」（1838 年の気づきと、1858 年のリンネ協会での発表）。ダーウィンが発表を恐れて遅らせたとする通説について、van Wyhe は、避けた証拠は無く、むしろ逆だと論じています（[van Wyhe 2007](https://doi.org/10.1098/rsnr.2006.0171)。本文は著者が運営する [Darwin Online の写し](https://darwin-online.org.uk/converted/Ancillary/2007_MindtheGap_A544.html)で読んだ。p.178「not only is there no evidence that Darwin avoided publishing his theory for many years」）。
 - パース：Harvard Library の「[Charles S. Peirce papers](https://library.harvard.edu/collections/charles-s-peirce-papers)」（「Peirce published some 12,000 pages」「some 50,000 manuscript pages, remain unpublished」「an estimated 100,000 pages」）。
 - 南方熊楠：南方熊楠顕彰館の「[ロンドン抜書](https://www.minakata.org/facility/collections/londonnukigaki/)」（全 52 巻・1895〜1900 年・英・仏・独語の筆写）。
-- 伊能忠敬：香取市『市政要覧 2018』の特集（[PDF](https://www.city.katori.lg.jp/government/koho/siseiyouran2018.files/tokushuu1.pdf)。「歩いた距離は地球一周とほぼ同じ約4万㎞」）。
+- 伊能忠敬：香取市『市勢要覧 2018』の特集（[PDF](https://www.city.katori.lg.jp/government/koho/siseiyouran2018.files/tokushuu1.pdf)。「歩いた距離は地球一周とほぼ同じ約4万㎞」）。
 
 </details>
 
@@ -113,14 +113,14 @@ AI は確かめる手間を下げます。それでも、何を確かめに回�
 
 サイモンは、組織が情報を処理して決める話の中で、注意を扱っています。その枠では、注意は考えるための資源の側に置かれます。
 
-注意と意識の関係を扱う研究には、注意を、何を意識にもたらすかを選ぶ働きとして書くものがあります。たとえば Hohwy（2012）は、注意を、入ってくる信号をどれだけ確かなものとして扱うかを調える働きと見ています。Hohwy は、強い信号でも意識に上るとは限らないと書き、注意の無い意識もありうると論じています。Anderson ら（2011）は、注意が、感覚の入力のどの面を気づきにもたらすかを選ぶ、という前提から実験を組んでいます。
+注意と意識の関係を扱う研究には、注意を、何を意識にもたらすかを選ぶ働きとして書くものがあります。たとえば Anderson ら（2011）は、注意が、感覚の入力のどの面を気づきにもたらすかを選ぶ、という前提から実験を組んでいます。Hohwy（2012）は、どの内容が意識に上るかを注意と知覚が合わせて決める、と見たうえで、注意を、入ってくる信号をどれだけ確かなものとして扱うかを調える働きと見ています。Hohwy は、雑音に比べていちばん強い信号でも意識に上るとは限らないと書き、注意の無い意識もありうると論じています。
 
 このページの仮説として、研究が注意として描く働きの中に、pjdhiro が意と呼びたい信号の面も見つかるかもしれない、と置きます。そうだとすると、注意は、考える働きと、考える前に何かに向く働きにまたがっていることになります。AI の時代に乏しくなる資源は、思考の量だけでなく、その手前の心の側にもあるのかもしれません。
 
 <details><summary>出典</summary>
 
 - Simon, H. A. (1971). Designing Organizations for an Information-Rich World. In M. Greenberger (Ed.), *Computers, Communications, and the Public Interest*. Johns Hopkins Press. 鍵の文は pp.40–41 の「a wealth of information creates a poverty of attention」。本文は、カーネギーメロン大学図書館の Herbert Simon の文書の電子コレクションにある写し（[Internet Archive の記録](https://web.archive.org/web/20150722072757/http://digitalcollections.library.cmu.edu/awweb/awarchive?type=file&item=33748)）で読みました。
-- Hohwy, J. (2012). Attention and conscious perception in the hypothesis testing brain. *Frontiers in Psychology*, 3, 96. [DOI](https://doi.org/10.3389/fpsyg.2012.00096)（出版社の PDF・CC BY）。注意は「the optimization of precision expectations」（p.1）。注意の無い意識と、意識の無い注意を両方扱う段は p.5、強い信号が意識に上ることは保証されない、という段は p.6。
+- Hohwy, J. (2012). Attention and conscious perception in the hypothesis testing brain. *Frontiers in Psychology*, 3, 96. [DOI](https://doi.org/10.3389/fpsyg.2012.00096)（出版社の PDF・CC BY-NC 3.0）。注意は「the optimization of precision expectations」（p.1）。注意の無い意識と、意識の無い注意を両方扱う段は p.5、信号対雑音比がいちばん高いもの（「what has the highest signal to noise ratio」）が意識に上ることは保証されない、という段は p.6。どの内容が意識に上るかを注意と知覚が合わせて決める、という見方は序論（p.1）。
 - Anderson, B. A., Laurent, P. A., & Yantis, S. (2011). Value-driven attentional capture. *PNAS*, 108(25), 10367–10371. [DOI](https://doi.org/10.1073/pnas.1104047108)（[PMC3121816](https://pmc.ncbi.nlm.nih.gov/articles/PMC3121816/) の出版社の版で読んだ）。注意が、感覚の入力のどの面を「awareness」にもたらすかを選ぶ、という文は要旨の一文目（p.10367）。
 
 </details>
@@ -133,7 +133,7 @@ AI は確かめる手間を下げます。それでも、何を確かめに回�
 
 <details><summary>出典</summary>
 
-- スコットランド国立図書館の記事「[How Martin Luther sparked the reformation](https://www.nls.uk/collections/stories/scottish-history/how-martin-luther-sparked-the-reformation/)」。ルターの 95 か条は印刷で「widely copied and shared」され、その結果は「a very public challenge against the Church」だった、と書いています。1522 年に出たルターのドイツ語訳の聖書は「sold out almost at once」で、一年のうちに正規の版が 13、海賊版が 50 出ました。
+- スコットランド国立図書館の記事「[How Martin Luther sparked the reformation](https://www.nls.uk/collections/stories/scottish-history/how-martin-luther-sparked-the-reformation/)」。ルターの 95 か条は印刷で「widely copied and shared」され、その結果は「a very public challenge against the Church」だった、と書いています。1522 年に出たルターのドイツ語訳の新約聖書は（記事は同じ節で「he translated the New Testament」と書き、続く文では Bible と呼んでいます）「sold out almost at once」で、一年のうちに正規の版が 13、海賊版が 50 出ました。
 
 </details>
 
@@ -153,7 +153,7 @@ AI は確かめる手間を下げます。それでも、何を確かめに回�
 
 AI は、他人の誤りを見つける手間を下げてくれます。けれども、自分の誤りが見えたときの痛みは、誰も代わりに持てません。乏しくなる注意を、自分の穴にも向けられるかどうかに、AI の時代の差が出るのではないかと考えます。
 
-心は、自分の穴を見たときに、自分を守る動きをします。見なかったことにする（否認）、ほかの人の穴だとする（投影）、理屈で塞ぐ（合理化）などです。守る動きそのものは、悪いものではありません。ただ、守りが固いほど、照らされた穴を受け容れにくくなります。受容の量は、この守りをどれだけゆるめられるかの量、とも言えそうです。守る動きは、[心理的防衛機制とは](defense-mechanisms.html)で詳しく見ています。
+心は、自分の穴を見たときに、自分を守る動きをします。見なかったことにする（否認）、ほかの人の穴だとする（投影）、もっともらしい理由で正当化する（合理化）などです。守る動きそのものは、悪いものではありません。ただ、守りが固いほど、照らされた穴を受け容れにくくなります。受容の量は、この守りをどれだけゆるめられるかの量、とも言えそうです。守る動きは、[心理的防衛機制とは](defense-mechanisms.html)で詳しく見ています。
 
 前の章の三つの量を振り返ると、どれも、照らされたものを受け止める量でした。その場に身を置く身体、確かめて捨てる思考、崩れに耐えて直す心です。受け止める量は、次に何を作るかを決めます。作る量を道具が引き受けるほど、作ることと受け止めることの回りのうち、受け止める側の量が、人の差として目立ってくるのかもしれません。
 
