@@ -4,12 +4,15 @@
 表を包む <div class="tablefit ks-stack"> などは正本 MD の側に書く（印の前後）。
 
 セルの組み方（items の列）：
-- 原典の記述を、表の指定の順に並べる。見出し（主な不安・抑うつ・おそれ など）と頁が同じ記述が続くときは、
-  見出しを頭に一度だけ、頁を終わりに一度だけ書く（「主な不安：A。B（p.34）」）。
-- 見出しの無い本文の記述（heading が null）は、見出しを付けずに書く。
+- セルは {"items": [記述の id…], "text": "そのページの文"}。元を一つにするのは、どの記述をどの頁で引いたかの側だけで、
+  文の言い方はページごとに持つ（ページごとの揺れ。pjdhiro 2026-12-02 の判断のページ q2）。
+- text のセルは、文に出る頁（p.27・pp.36–37・オファロン p.30 の数）が、結んだ記述の頁と食い違えば止める。
+- text の無いセル（id の並びだけ）と、まとめのページは、元の短い言い方を並べる。頁が同じ記述が続くときは、
+  頁を終わりに一度だけ書く（「A。B（p.34）」）。原典の見出し（主な不安・抑うつ・おそれ）は、セルに付けない
+  （見出しの違いは、表の前の畳みで一度だけ断る。q3）。
 - 頁は「（p.27）」、範囲は「（pp.36–37）」。既定でない出典は、その短い名を添える（「（オファロン p.30）」）。
 - 記述の無いセルは、段階の note（「原典は、この段階の主な不安を挙げていない」）を書く。
-- 表の end（「。」か空）を、セルの終わりに付ける。
+- 表の end（「。」か空）を、自動で組んだセルの終わりに付ける。
 """
 import json
 import re
@@ -19,25 +22,47 @@ DATA = Path(__file__).resolve().parents[1] / "knowledge/research/mind-state-word
 MARK = re.compile(r"<!--STAGE-TABLE:([a-z0-9-]+)-->")
 
 
-def _cell_items(ids, data, end, stage_note):
+PAGE_REF = re.compile(r"pp?\.\s*([0-9][0-9–・,\s]*)")
+
+
+def _pages(s):
+    """「p.27」「pp.36–37」「pp.53・58–59」から頁の札の集まりを取る（範囲は一つの札のまま）"""
+    out = set()
+    for m in PAGE_REF.finditer(s):
+        out |= {x.strip() for x in re.split(r"[・,]", m.group(1)) if x.strip()}
+    return out
+
+
+def _cell_items(cell, data, end, stage_note, where=""):
     items = {it["id"]: it for it in data["items"]}
-    groups = []  # [(heading, source, page, [texts])]
+    if isinstance(cell, dict):
+        ids, text = cell["items"], cell.get("text")
+    else:
+        ids, text = cell, None
     for i in ids:
-        it = items[i]  # 無い id は KeyError で止める
-        key = (it["heading"], it["source"], it["page"])
-        if groups and groups[-1][:3] == key:
-            groups[-1][3].append(it["ja"])
+        if i not in items:
+            raise KeyError(f"{where}: 無い記述の id {i}")
+    if text is not None:
+        want = {items[i]["page"] for i in ids}
+        got = _pages(text)
+        if got != want:
+            raise ValueError(f"{where}: 文の頁 {sorted(got)} と、結んだ記述の頁 {sorted(want)} が食い違う：{text}")
+        return text
+    groups = []  # [(source, page, [texts])]
+    for i in ids:
+        it = items[i]
+        key = (it["source"], it["page"])
+        if groups and groups[-1][:2] == key:
+            groups[-1][2].append(it["ja"])
         else:
             groups.append((*key, [it["ja"]]))
     if not groups:
         return (stage_note or "") + end
     parts = []
-    for heading, source, page, texts in groups:
+    for source, page, texts in groups:
         short = data["sources"][source]["short"]
         pp = "pp." if re.search(r"[–・,]", page) else "p."
-        ref = f"（{short + ' ' if short else ''}{pp}{page}）"
-        body = "。".join(texts) + ref
-        parts.append(f"{heading}：{body}" if heading else body)
+        parts.append("。".join(texts) + f"（{short + ' ' if short else ''}{pp}{page}）")
     return "。".join(parts) + end
 
 
@@ -56,7 +81,8 @@ def table_md(name, data):
                 cells.append(row.get("label", st["ja"]))
             elif col["type"] == "items":
                 note = st.get("note") if col["key"] == "fear" else None
-                cells.append(_cell_items(row.get(col["key"], []), data, end, note))
+                cells.append(_cell_items(row.get(col["key"], []), data, end, note,
+                                         f"{name} の {row['stage']} の {col['key']}"))
             elif col["type"] == "reading":
                 r = readings[row["reading"]]
                 if r["page"] != name or r["stage"] != row["stage"]:
@@ -91,7 +117,9 @@ def summary_md(data):
         for sid in order:
             ids = [it["id"] for it in its if it["stage"] == sid]
             if ids:
-                rows.append(f"| {stages[sid]['ja']} | {_cell_items(ids, data, '', None)} |")
+                # 見出しを付けないので、記述どうしが一つの文に読めないよう、一つずつ行を分け、頁もそれぞれに付ける
+                cell = "<br>".join(_cell_items([i], data, "", None) for i in ids)
+                rows.append(f"| {stages[sid]['ja']} | {cell} |")
         out += [f"<details><summary>{st['ja']}</summary>", "", '<div class="tablefit cols-2">', "",
                 "| 段階 | 原典の記述 |", "|---|---|", *rows, "", "</div>", "", "</details>", ""]
     terms = []

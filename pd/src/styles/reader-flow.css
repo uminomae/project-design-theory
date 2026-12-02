@@ -749,7 +749,4 @@ body.reader-flow .rmap-list li { margin: 0.2rem 0; }
         content: attr(data-label);
         display: block; font-size: 0.72rem; color: var(--navy); opacity: 0.7; margin-top: 6px;
     }
-    /* 列の名を冒頭の一枚にだけ出す（ks-label-once。段階の表・#236）。どの枚も列の順は同じなので、二枚目からは名を外し、間だけ空ける（pjdhiro 2026-12-02：同じ列の名が何度も出るのは冗長） */
-    body.reader-flow .reader-article .tablefit.ks-stack.ks-label-once tbody tr:not(:first-child) td:nth-child(n+2)::before { display: none; }
-    body.reader-flow .reader-article .tablefit.ks-stack.ks-label-once tbody tr:not(:first-child) td:nth-child(n+2) { margin-top: 8px; }
 }
