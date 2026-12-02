@@ -308,9 +308,9 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <a id="dm-emotion"></a>この章では、感情と体の信号が、意思決定にどう関わると考えられてきたかを見ます。
 
-感情を抑えて冷静に考えれば、よい決定ができるのでしょうか。神経科学者のアントニオ・ダマシオは、脳を損ねた人の観察から、この問いに別の見方を出しました。1996 年の論文で、前頭葉の腹内側という所を損ねた患者たちについて書いています。知能も、言葉も、短い記憶も、社会についての知識も保たれているのに、暮らしと人づきあいの場での決め方が損なわれ、同時に、感情と感じも損なわれていました。ダマシオは、同じ論文で、体の印の仮説をこうまとめています。ある選択肢を思い浮かべたとき、その結果と過去に結びついた体の状態（実際の体の反応か、脳の中のその写し）の信号が呼び起こされます。その信号が、選択肢の空間を、論理に基づく損得の分析で扱える大きさに絞るのを助ける、という仮説です。信号は意識されることも、意識されないこともあります。印が無いと、選択肢と結果はほぼ等しくなり、決め方は遅く、誤りやすくなる、とダマシオは書いています。
+感情を抑えて冷静に考えれば、よい決定ができるのでしょうか。神経科学者のアントニオ・ダマシオは、脳を損ねた人の観察から、この問いに別の見方を出しました。1996 年の論文で、前頭葉の腹内側という所を損ねた患者たちについて書いています。知能も、言葉も、基本的な作業記憶も、社会についての知識も保たれているのに、暮らしと人づきあいの場での決め方が損なわれ、同時に、感情と感じも損なわれていました。ダマシオは、同じ論文で、体の印の仮説をこうまとめています。ある選択肢を思い浮かべたとき、その結果と過去に結びついた体の状態（実際の体の反応か、脳の中のその写し）の信号が呼び起こされます。その信号が、選択肢の空間を、論理に基づく損得の分析で扱える大きさに絞るのを助ける、という仮説です。信号は意識されることも、意識されないこともあります。印が無いと、選択肢と結果はほぼ等しくなり、決め方は遅く、誤りやすくなる、とダマシオは書いています。
 
-この仮説を支える実験として知られるのが、アイオワ・ギャンブル課題です。参加者は、四つの山からカードを一枚ずつ引いていきます。二つの山は一枚ごとの儲けが大きいが、ときに大きな罰があり、続けると損をします。ほかの二つの山は儲けが小さいが罰も小さく、続けると得をします。ベカラやダマシオらは、2005 年の文章で、自分たちの 1997 年の実験をこう記しています。健康な人は、危ない山から引こうと思案するとき、選ぶ前から皮膚の電気の反応を出しはじめ、十分な知識を持つ前に得な山を好みはじめた。腹内側を損ねた患者には、その反応が出なかった。
+この仮説を支える実験として知られるのが、アイオワ・ギャンブル課題です。参加者は、四つの山からカードを一枚ずつ引いていきます。二つの山は一枚ごとの儲けが大きいが、ときに大きな罰があり、続けると損をします。ほかの二つの山は儲けが小さいが罰も小さく、続けると得をします。ベカラやダマシオらは、2005 年の文章で、自分たちの 1997 年の実験をこう記しています。健康な人は、危ない山から引こうと思案するとき、選ぶ前から皮膚の電気の反応を出しはじめ、状況を十分に意識して知る前に得な山を好みはじめた。腹内側を損ねた患者には、その反応が出なかった。
 
 この実験の読みには、強い反論が出ました。ティアゴ・マイアとジェイムズ・マクレランドは 2004 年に、参加者に何を知っているかを細かく問うと、参加者は得な方略を、得な振る舞いよりも確かに言えていた、と報告しました。無意識の体の印を持ち出す必要はない、と書いています。ベカラやダマシオらは 2005 年に、仮説の芯は、知識の無いところで無意識が決めることでなく、感情に結びついた信号が、意識されなくても認知の働きを助けることだ、と応えました。仮説の主な証拠は課題でなく、知能は保たれ感情が損なわれた患者の研究だ、とも書いています。バーナビー・ダンらは、2006 年の総説で、課題の初めに無意識の印が決定を調整するという主張を、もう自信をもって支持できない、と書いています。そのうえで、どの留保も仮説を反証するものではなく、支えるには別の証拠を集める必要があることを示すだけだ、とまとめています。
 
@@ -333,7 +333,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 </div>
 
-ダマシオは、この仮説が腹内側の患者についてのもので、前頭前野の全体の理論ではない、と断っています（1996、p.1414）。マイアとマクレランドは、参加者が選ぶ時点で、意識の形で持っていた知識に実際に基づいて振る舞ったのかは開いた問いのままだ、とも書いています（2004、p.16079）。
+ダマシオは、この論文では腹内側以外を損ねた患者の状態は扱わず、この仮説を前頭前野の働きの一般の理論と見るべきではない、と断っています（1996、p.1414）。マイアとマクレランドは、参加者が選ぶ時点で、意識の形で持っていた知識に実際に基づいて振る舞ったのかは開いた問いのままだ、とも書いています（2004、p.16079）。
 
 ローウェンスタインらは、自分たちの図で「決定」の語をわざと「行動」に置き換えています。パニックで急ブレーキを踏むことや、広場恐怖の人が家を出られないことは、ふつうの意味での決定に見えないから、と書いています（写しの 7/44 頁）。ラーナーらは、目の前の決定から生じる感情（投資を選ぶときの、損をする恐れなど）と、関係のない所から持ち越される感情を分けています（pp.33.4–33.5）。
 
@@ -341,7 +341,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <details><summary>出典</summary>
 
-出典：[Damasio, A. R. (1996)](https://doi.org/10.1098/rstb.1996.0125) "The somatic marker hypothesis and the possible functions of the prefrontal cortex", *Philosophical Transactions of the Royal Society B* 351, 1413–1420（出版社の版の Wayback の記録で本文照合済。pp.1413–1418。課題の手順は pp.1417–1418 の記述による）。[Maia & McClelland (2004)](https://doi.org/10.1073/pnas.0406666101) "A reexamination of the evidence for the somatic marker hypothesis", *PNAS* 101(45), 16075–16080（[出版社の版の Wayback の記録](https://web.archive.org/web/20231017013253/https://www.pnas.org/doi/pdf/10.1073/pnas.0406666101)で本文照合済。pp.16075・16079）。Bechara, Damasio, Tranel & Damasio (2005) "The Iowa Gambling Task and the somatic marker hypothesis: some questions and answers", *Trends in Cognitive Sciences* 9(4), 159–162（[マクレランドのスタンフォード大学の頁に置かれた出版社の組版](https://stanford.edu/~jlmcc/papers/BecharaEtAl05_TiCS.pdf)で本文照合済。pp.159–162。健康な人の皮膚の電気の反応は、1997 年の実験を著者らが記した Box 1 による）。[Dunn, Dalgleish & Lawrence (2006)](https://doi.org/10.1016/j.neubiorev.2005.07.001) "The somatic marker hypothesis: A critical evaluation", *Neuroscience & Biobehavioral Reviews* 30(2), 239–271（[著者ダルグリーシュのケンブリッジの研究所の頁の著者稿](https://www.mrc-cbu.cam.ac.uk/personal/tim.dalgleish/dunnsmhreview.pdf)で本文照合済。頁は原稿の番号。pp.2・17・57）。[Loewenstein, Weber, Hsee & Welch (2001)](https://doi.org/10.1037/0033-2909.127.2.267) "Risk as feelings", *Psychological Bulletin* 127(2), 267–286（[コロンビア大学ビジネススクールの研究所の写しの Wayback の記録](https://web.archive.org/web/20240410233305/https://business.columbia.edu/sites/default/files-efs/imce-uploads/CDS/Risk%20as%20Feelings.PDF)で本文照合済。頁は写しの番号）。Slovic, Peters, Finucane & MacGregor (2005) "Affect, risk, and decision making", *Health Psychology* 24(4S)（[オレゴン大学の機関リポジトリの著者稿の Wayback の記録](https://web.archive.org/web/20220123051411/https://scholarsbank.uoregon.edu/xmlui/bitstream/handle/1794/22607/Slovic_538.pdf)で本文照合済。頁は原稿の番号。pp.3・6・8・12）。[Lerner, Li, Valdesolo & Kassam (2015)](https://doi.org/10.1146/annurev-psych-010213-115043) "Emotion and decision making", *Annual Review of Psychology* 66, 799–823（[著者ラーナーのハーバード大学の頁の版の Wayback の記録](https://web.archive.org/web/20170812171758/http://scholar.harvard.edu/files/jenniferlerner/files/annual_review_emotion_and_decision_making_combined.pdf)で本文照合済。頁は早期公開の番号。pp.33.1–33.5）。訳は Claude。
+出典：[Damasio, A. R. (1996)](https://doi.org/10.1098/rstb.1996.0125) "The somatic marker hypothesis and the possible functions of the prefrontal cortex", *Philosophical Transactions of the Royal Society B* 351, 1413–1420（出版社の版の Wayback の記録で本文照合済。pp.1413–1418。課題の手順は pp.1417–1418 の記述による）。[Maia & McClelland (2004)](https://doi.org/10.1073/pnas.0406666101) "A reexamination of the evidence for the somatic marker hypothesis: What participants really know in the Iowa gambling task", *PNAS* 101(45), 16075–16080（[出版社の版の Wayback の記録](https://web.archive.org/web/20231017013253/https://www.pnas.org/doi/pdf/10.1073/pnas.0406666101)で本文照合済。pp.16075・16079）。Bechara, Damasio, Tranel & Damasio (2005) "The Iowa Gambling Task and the somatic marker hypothesis: some questions and answers", *Trends in Cognitive Sciences* 9(4), 159–162（[マクレランドのスタンフォード大学の頁に置かれた出版社の組版](https://stanford.edu/~jlmcc/papers/BecharaEtAl05_TiCS.pdf)で本文照合済。pp.159–162。健康な人の皮膚の電気の反応は、1997 年の実験を著者らが記した Box 1 による）。[Dunn, Dalgleish & Lawrence (2006)](https://doi.org/10.1016/j.neubiorev.2005.07.001) "The somatic marker hypothesis: A critical evaluation", *Neuroscience & Biobehavioral Reviews* 30(2), 239–271（[著者ダルグリーシュのケンブリッジの研究所の頁の著者稿](https://www.mrc-cbu.cam.ac.uk/personal/tim.dalgleish/dunnsmhreview.pdf)で本文照合済。頁は原稿の番号。pp.2・17・57）。[Loewenstein, Weber, Hsee & Welch (2001)](https://doi.org/10.1037/0033-2909.127.2.267) "Risk as feelings", *Psychological Bulletin* 127(2), 267–286（[コロンビア大学ビジネススクールの研究所の写しの Wayback の記録](https://web.archive.org/web/20240410233305/https://business.columbia.edu/sites/default/files-efs/imce-uploads/CDS/Risk%20as%20Feelings.PDF)で本文照合済。頁は写しの番号）。Slovic, Peters, Finucane & MacGregor (2005) "Affect, risk, and decision making", *Health Psychology* 24(4S)（[オレゴン大学の機関リポジトリの著者稿の Wayback の記録](https://web.archive.org/web/20220123051411/https://scholarsbank.uoregon.edu/xmlui/bitstream/handle/1794/22607/Slovic_538.pdf)で本文照合済。頁は原稿の番号。pp.3・6・8・12）。[Lerner, Li, Valdesolo & Kassam (2015)](https://doi.org/10.1146/annurev-psych-010213-115043) "Emotion and decision making", *Annual Review of Psychology* 66, 799–823（[著者ラーナーのハーバード大学の頁の版の Wayback の記録](https://web.archive.org/web/20170812171758/http://scholar.harvard.edu/files/jenniferlerner/files/annual_review_emotion_and_decision_making_combined.pdf)で本文照合済。頁は早期公開の番号。pp.33.1–33.5）。訳は Claude。
 
 </details>
 
@@ -353,7 +353,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 第三部では、決定を、組織の中に置いて見ます。政府の決定の研究、ゴミ箱モデル、選ぶことの前と外を見た研究の順です。
 
-国が何かを決めたというニュースは、「アメリカは〜を選んだ」のように、国を一人の人のように書きます。その国が目的を持ち、損得を比べて選んだ、と読めます。政治学者のグレアム・アリソンは、1962 年のキューバのミサイル危機を例に、この読み方を問いました。アリソンは、ソ連がキューバにミサイルを置いたのに対して、アメリカが海の上でキューバへの船を止める封鎖で応えた決定を、三つの見方（模型）で説明し直しています。
+国が何かを決めたというニュースは、「アメリカは〜を選んだ」のように、国を一人の人のように書きます。その国が目的を持ち、損得を比べて選んだ、と読めます。政治学者のグレアム・アリソンは、1962 年のキューバのミサイル危機を例に、この読み方を問いました。アリソンは、ソ連がキューバにミサイルを置いたのに対して、アメリカが海の上でキューバへ攻撃用の兵器を運ぶ船を止める封鎖で応えた決定を、三つの見方（模型）で説明し直しています。
 
 1968 年に RAND から出した論文で、アリソンは、政府の政策をつくる者は、合理的で単一の意思決定者ではなく、大きな組織と政治の担い手の寄せ集めだ、と書きます。一つめの合理的政策の模型は、政府を一人の合理的な選び手と見て、行為を目的に照らした選択として説明します。二つめの組織過程の模型は、選択と見えるものを、決まった行動の型に従って働く大きな組織の出力として説明します。三つめの官僚政治の模型は、起きたことを、選択とも出力とも見ず、政府の中の担い手どうしの、重なり合う駆け引きの帰結として説明します。三つめの見方で読むと、ケネディが 10 月 22 日に世界に発表した決定は、誤認・誤った伝達・誤った情報・駆け引き・押し引きの混ざりあいから出てきたものになる、とアリソンは書いています。
 
@@ -375,7 +375,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <details><summary>出典</summary>
 
-出典：Allison, G. T. (1968) *Conceptual Models and the Cuban Missile Crisis: Rational Policy, Organization Process, and Bureaucratic Politics*, RAND P-3919（[Wayback に残った RAND の PDF](https://web.archive.org/web/20130309221704/http://www.rand.org/content/dam/rand/pubs/papers/2008/P3919.pdf)を頁の画像で読み、本文照合済。pp.2–3・55–56。三つの模型の名は題による）。同じ題の論文が [*American Political Science Review* 63(3), 1969](https://doi.org/10.2307/1954423) に載っている（語や頁が違いうるので、このページは 1968 年の版として引く）。訳は Claude。
+出典：Allison, G. T. (1968) *Conceptual Models and the Cuban Missile Crisis: Rational Policy, Organization Process, and Bureaucratic Politics*, RAND P-3919（[Wayback に残った RAND の PDF](https://web.archive.org/web/20130309221704/http://www.rand.org/content/dam/rand/pubs/papers/2008/P3919.pdf)を頁の画像で読み、本文照合済。pp.2–3・55–56。三つの模型の名は題による）。同じ主題名（副題なし）の論文が [*American Political Science Review* 63(3), 1969](https://doi.org/10.2307/1954423) に載っている（語や頁が違いうるので、このページは 1968 年の版として引く）。訳は Claude。
 
 </details>
 
@@ -398,7 +398,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 | 組織とは | 「an organization is a collection of choices looking for problems, issues and feelings looking for decision situations in which they might be aired, solutions looking for issues to which they might be the answer, and decision makers looking for work」（p.2）<br>訳：組織は、問題を探す選択、表に出る場を探す論点と感情、答えになれる論点を探す解、仕事を探す意思決定者の寄せ集めである |
 | ゴミ箱 | 「one can view a choice opportunity as a garbage can into which various kinds of problems and solutions are dumped by participants as they are generated」（p.2）<br>訳：選択の機会を、参加者が、さまざまな問題と解を生まれるそばから投げ込むゴミ箱と見ることができる |
 | 決定とは | 「a decision is an outcome or interpretation of several relatively independent streams within an organization」（pp.2–3）<br>訳：決定は、組織の中のいくつかの相対的に独立した流れの帰結、あるいはその解釈である |
-| 解決は多数派でない | 「resolution of problems as a style for making decisions is not the most common style, except under conditions where flight is severely restricted」（p.9）<br>訳：問題を解決することは、決定のしかたとして最も多いものではない |
+| 解決は最も多い形でない | 「resolution of problems as a style for making decisions is not the most common style, except under conditions where flight is severely restricted (for instance, specialized access) or a few conditions under light load」（p.9）<br>訳：問題を解決することは、逃避がきびしく限られる条件（たとえば、専門に分けた参加の構造）と、負荷の軽い一部の条件を除いて、決定のしかたとして最も多いものではない |
 | 物差しが合わない | 「Measured against a conventional normative model of rational choice, the garbage can process does appear pathological, but such standards are not really appropriate.」（p.16）<br>訳：通常の合理的選択の規範の模型で測ると、ゴミ箱の過程は病的に見えるが、その物差しはふさわしくない |
 | 選ぶことを可能にする | 「It is clear that the garbage can process does not resolve problems well. But it does enable choices to be made and problems resolved, even when the organization is plagued with goal ambiguity and conflict」（p.16）<br>訳：ゴミ箱の過程が問題をうまく解かないことははっきりしている。けれど、組織が目標の曖昧さと対立に悩まされているときでも、選択がなされ、問題が解かれることを可能にする |
 
@@ -416,9 +416,9 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <a id="dm-beyond"></a>この章では、選ぶ一瞬の外にある働きに目を向けた、組織の研究を三つ見ます。
 
-決定がうまくいかなかったとき、選択肢の比べ方がまずかったのでは、と振り返ることがあります。この章の三つの研究は、比べる一瞬より前と外に目を向けました。ミンツバーグらは、1976 年の論文で、25 の戦略的な決定を現場で追いました。前もって決まった手順の無い、構造化されていない決定です。そうした決定にも、識別・展開・選択の三つの位相があることを示しました。ただし、位相を描き分けることには筋があるが、位相のあいだに単純な順を置くことには筋がない、と書いています。この論文が決定を「行為への特定の約束」と定義したことは、章「[意思決定という語は、何を指してきたか](#dm-words)」で見ました。
+決定がうまくいかなかったとき、選択肢の比べ方がまずかったのでは、と振り返ることがあります。この章の三つの研究は、比べる一瞬より前と外に目を向けました。ミンツバーグらは、1976 年の論文で、組織に入った学生のチームが、決定のあとか終わり近くに関わった人たちに聞き取って組み立て直した、25 の戦略的な決定の過程を分析しました。前もって決まった手順の無い、構造化されていない決定です。そうした決定にも、識別・展開・選択の三つの位相があることを示しました。ただし、位相を描き分けることには筋があるが、位相のあいだに単純な順を置くことには筋がない、と書いています。この論文が決定を「行為への特定の約束」と定義したことは、章「[意思決定という語は、何を指してきたか](#dm-words)」で見ました。
 
-ジェイムズ・マーチとヨハン・オルセンは、結果を見積もって選ぶ見方と並べて、もう一つの行為のしかたを置きました。結果の論理では、人は、選択肢は何か、自分は何を大事にするか、選択肢はそれにどんな結果をもたらすかを問い、いちばんよいものを選びます。適切さの論理では、人は、これはどんな状況か、私はどんな者か、私のような者はこういう状況で何をするか、の三つの問いに答えて行為します。二人は、適切だとされる規則が、技術上の効率や道徳上の受け入れられやすさを保証するわけではない、と断っています。二人は 2004 年の作業論文で、どちらか一方を他方の特殊な場合とみなす扱いを、論理の違いを打ち消すので満足のいくものでない、と書いています。そして、より見込みのある道かもしれないとして、はっきりした論理のほうが、はっきりしない論理より優る、という仮説を出しています。
+ジェイムズ・マーチとヨハン・オルセンは、結果を見積もって選ぶ見方と並べて、もう一つの行為のしかたを置きました。結果の論理では、人は、選択肢は何か、自分は何を大事にするか、選択肢はそれにどんな結果をもたらすかを問い、いちばんよいものを選びます。適切さの論理では、人は、これはどんな状況か、私はどんな者か、私のような者はこういう状況で何をするか、の三つの問いに答えて行為します。二人は、適切だとされる規則が、技術上の効率や道徳上の受け入れられやすさを保証するわけではない、と断っています。二人は 2004 年の作業論文で、どちらか一方を他方の特殊な場合とみなす扱いを、論理の違いを打ち消すので満足のいくものでない、と書いています。そして、より見込みのある道かもしれないとして、何をすべきかの示し方のはっきりさで論理を分け、はっきりした論理のほうが、はっきりしない論理を押さえて行為を導く、という仮説を出しています。
 
 カール・ワイクは、1993 年の論文で、組織の分析の多くは意思決定に始まり意思決定に終わるが、その正統への不満が高まっている、と書きました。ワイクが分析したのは、1949 年にアメリカのマン渓谷で起きた山火事です。降下した消防隊などのうち 13 人が亡くなりました。隊長は、道具を捨てろと叫び、続けて自分で火を放って、その焼け跡に伏せろと命じました。誰も従いませんでした。ワイクは、道具を捨てたら隊員たちは何者になるのか、と問いを立てています。ワイクは、組織は意思決定が上手でも、意味づけ（センスメイキング）が足りないとつまずく、と書きます。意思決定の世界は、無知を取り除こうとする、はっきりした問いとはっきりした答えでできている。意味づけの世界は、混乱を減らそうとする、ぼんやりした問いと濁った答えと、話し合ってできた合意でできている、と対比しています。
 
@@ -429,7 +429,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 | 順は単純でない | 「We find logic in delineating distinct phases of the strategic decision process, but not in postulating a simple sequential relationship between them.」（ミンツバーグら 1976、p.252）<br>訳：戦略的な決定の過程に別々の位相を描き分けることには筋があるが、位相のあいだに単純な順の関係を置くことには筋がない |
 |---|---|
 | 三つの問い | 「What kind of a situation is this? What kind of a person am I? What does a person such as I do in a situation such as this」（マーチとオルセン 2004、p.4）<br>訳：これはどんな状況か。私はどんな者か。私のような者は、こういう状況で何をするか |
-| はっきりした論理 | 「a clear logic will dominate a less clear logic」（マーチとオルセン 2004、p.20）<br>訳：はっきりした論理が、はっきりしない論理より優る |
+| はっきりした論理 | 「a clear logic will dominate a less clear logic」（マーチとオルセン 2004、p.20）<br>訳：はっきりした論理が、はっきりしない論理を押さえて（行為を導く側に立つ） |
 | 正統への不満 | 「Although most organizational analyses begin and end with decision making, there is growing dissatisfaction with this orthodoxy.」（ワイク 1993、再録 p.6）<br>訳：組織の分析の多くは意思決定に始まり意思決定に終わるが、この正統への不満が高まっている |
 | 意味づけの不足 | 「organizations can be good at decision making and still falter. They falter because of deficient sensemaking.」（ワイク 1993、再録 p.8）<br>訳：組織は意思決定が上手でも、つまずくことがある。意味づけが足りないからつまずく |
 
