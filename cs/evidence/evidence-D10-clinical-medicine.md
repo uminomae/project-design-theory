@@ -149,13 +149,15 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 
 **要旨**：骨折の修復は、胚の骨格発生の出来事をくり返す、生後の再生の過程だ、という総説です。
 
-**一次情報**：Einhorn, T. A., & Gerstenfeld, L. C. (2015). Fracture healing: mechanisms and interventions. *Nat. Rev. Rheumatol.* 11, 45–54. doi:10.1038/nrrheum.2014.164（Crossref の発行年は 2014 年のオンライン）。PMC4464690（著者稿）。要旨・「Phases of fracture healing」「Innate and adaptive immune functions」と力学の段落、図の説明を読みました。
+**一次情報**：Einhorn, T. A., & Gerstenfeld, L. C. (2015). Fracture healing: mechanisms and interventions. *Nat. Rev. Rheumatol.* 11, 45–54. doi:10.1038/nrrheum.2014.164（Crossref の発行年は 2014 年のオンライン）。PMC4464690（著者稿）。要旨・Key points・「Phases of fracture healing」「Innate and adaptive immune functions」と力学の段落、図の説明を読みました。
 
 **照合の状態**：本文照合済（PMC の著者稿。節で控えた）。
 
 **原典に書いてあること**：
 - 修復は、組織が増える同化の相と、それに続く長い異化の相からなる。図の説明は、三つの生物学的な段階（炎症・軟骨内骨化・連動した再構築）と重ねて示す。
 - 同化の相は軟骨細胞のアポトーシスで終わり、軟骨は吸収され、骨に置き換わる。初めにできた骨も破骨細胞に吸収される。
+- 異化が優位な時期にも、作る働きは続く。軟骨が吸収されるにつれて二次骨形成が始まる。この長い時期は、骨芽細胞と破骨細胞が連動してはたらく周期で、仮骨を元の皮質の構造に作り直す（連動した再構築）。
+- 骨折の修復は、たいていは（usually）元の細胞の構成・構造・力学の働きに戻すが、約 1 割の骨折は正常に治らない（要旨・Key points）。
 - 骨折は免疫を抑え、仮骨の中で iTreg が増えて、活性化した適応免疫の応答を抑える。一方、初めの炎症期の細胞性免疫は、壊死組織を除き、血管新生を促し、修復を始める。感染などで炎症が収まらないと、治癒は失敗しうる。
 - 固定が不安定だと軟骨が多くでき、安定だと骨が多くできる。動きが多すぎると軟骨の置き換えが妨げられ、骨がつながらない。正常な仮骨ができて安定して骨折部を橋渡しするには、最適な動きの「窓」が要るらしい、と書く（マウスの研究から）。
 
@@ -171,16 +173,18 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 **要旨**：アレルゲンをくり返し与えて、アレルゲンへの寛容を作る治療の仕組みの総説です。
 
 **一次情報**：
-- Akdis, C. A., & Akdis, M. (2015). Mechanisms of allergen-specific immunotherapy and immune tolerance to allergens. *World Allergy Organ. J.* 8, 17. doi:10.1186/s40413-015-0063-2。PMC4430874（OA）。要旨・寛容の定義・Treg と IgG4 の節を読んだ。
-- Akdis, M. (2014). New treatments for allergen immunotherapy. *World Allergy Organ. J.* 7, 23. doi:10.1186/1939-4551-7-23。台帳に行がある。手元の PDF（p.1）と PMC4174392 を読んだ。
+- Akdis, C. A., & Akdis, M. (2015). Mechanisms of allergen-specific immunotherapy and immune tolerance to allergens. *World Allergy Organ. J.* 8, 17. doi:10.1186/s40413-015-0063-2。PMC4430874（OA）。要旨・寛容の定義（序）・Treg と IgG4 の節・高用量の曝露の節を読んだ。
+- Akdis, M. (2014). New treatments for allergen immunotherapy. *World Allergy Organ. J.* 7, 23. doi:10.1186/1939-4551-7-23。台帳に行がある。手元の PDF（p.1 と p.4 の結び）と PMC4174392 を読んだ。
 
 **照合の状態**：本文照合済（二本とも）。
 
 **原典に書いてあること**：
 - 免疫療法は 100 年ほど使われている（Akdis & Akdis 要旨。Akdis 2014 は「102 年」、治療期間は 3〜5 年、p.1）。
+- アレルゲンへの免疫の寛容を、長い臨床的な寛容と定義する。免疫の面では、記憶型のアレルゲン特異的な T 細胞と B 細胞の応答と、肥満細胞・好塩基球の活性化の閾値が変わり、アレルギーの症状を起こさなくなることを指す（Akdis & Akdis の序）。定義の文で、治療の結果を測った文ではない。
 - アレルゲンに特異的なエフェクター T 細胞を制御性の型へ傾けることが鍵になる（要旨）。Th2 細胞と Treg の釣り合いが、アレルギー性炎症が起きるか抑えられるかを決める（図 2 の説明）。
 - 治療の初めに特異的 IgE は一時的に増え、月から年をかけて減る。IL-10 は IgE を抑え、IgG4 を増やす。
 - 高用量の曝露の模型として、養蜂家の蜂毒への応答と、猫を飼う人の猫の抗原への応答が挙がる。応答が検出される場合、よくある環境アレルゲンに特異的な Tr1 細胞が、健康な人で一貫して優位な部分集団になる。
+- 至らない形も書かれている。一部の場合と型の免疫療法では、Th2 細胞の抑制は一過性だった（Akdis & Akdis、高用量の曝露の節）。抽出物によるワクチンは、重く、しばしば命に関わるアナフィラキシーと、抽出物の中の別のアレルゲンへの新しい IgE 感作を起こしうる。効き目にも限りがある（Akdis 2014 の要旨、p.1）。治りうる人もいるが、治療に反応しない人もいる（同 p.4）。
 
 **対立・衝突・統合の読み**：原典は、症状を起こすアレルゲンそのものをくり返し与える治療で、寛容が作られる仕組みを書いています。報告は「アレルギー感作状態（誤った束）」と書き（159 行）、善悪の判断を語に入れています（stance 1-2）。
 
