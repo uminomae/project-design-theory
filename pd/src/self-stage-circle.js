@@ -9,28 +9,20 @@
   'use strict';
 
   var R = 170;
-  /* 段階のボタン：[φ, ψ, Being の外の端, Being の内の端, 輪の目立たせの番号] */
-  var STAGES = [
-    ['1', '共生的', '', [-90, 15, -20, -90, 0]],
-    ['2', '衝動', '', [0, 21, 8, -95, 1]],
-    ['2/3', '自己保護', '日和見', [2, 37, 19, -100, 2]],
-    ['3', '順応', '外交官', [25, 52, 38, -110, 3]],
-    ['3/4', '自意識的', '専門家', [48, 70, 59, -120, 4]],
-    ['4', '良心的', '達成者', [65, 88, 77, -135, 5]],
-    ['4/5', '個人主義的', '多元', [77, 101, 88, -145, 6]],
-    ['5', '自律的', '戦略家', [82, 117, 99, -155, 7]],
-    ['5/6', '構成への気づき', '自我への気づき', [102, 132, 117, -165, 8]],
-    ['6', 'ユニティブ', '', [135, 180, 170, -175, 9]]
-  ];
-  /* 四つの輪（内から）。語は Cook-Greuter 2013 の段階ごとの記述を Claude が縮めて訳したもの */
-  var RINGS = [
-    ['私の中心', ['未分化', 'からだ', '意志と望み', '集団の期待', '外から見た特徴', '人生の主人', 'いくつもの声', 'まとまった自己', '流れる自己', '自我に中心なし']],
-    ['眺められるもの', ['—', '体で言う気持ち', '洞察はまだ', '大まかな気持ち', '物のように自分', '動機と過去', '感情・身体・思考', '意味づけ', '思考と感情の習慣', '経験の目撃']],
-    ['他者の見え方', ['生きるための源', '求めを満たす物', '競い合う者', '混ざり合う仲間', '自分と違う人', '志の似た人', '独自の見方の人', '系の中で結び合う', '分かりきれない人', 'すべてと同一化']],
-    ['主な関心', ['生存', '欲求の充足', '支配と優位', '所属', '人と違うこと', '目標の達成', '今を感じること', '自己実現', '理性と言葉の限界', '意志を離れる']]
-  ];
-  /* 円の周りの語（軸を説明するための補足の語。pjdhiro の指示で置いた。角度は Claude） */
-  var AROUND = [[155, '深層心理'], [135, '観る私'], [-135, '原子・素粒子'], [102, '思考、感情'], [25, '身体'], [10, '皮膚、爪、髪'], [-45, '他者、身近な世界']];
+  /* 段階・四つの輪・円の周りの語・軸の語は reader/self-stage-circle.json から読む（同じデータを誰でも使えるように、ページの横に置いて公開する）。
+     JSON の場所は、この js の場所から引く（読み物のどのページに埋め込んでも同じ JSON を読む） */
+  var SCRIPT = document.currentScript;
+  var DATA_URL = new URL('../reader/self-stage-circle.json', SCRIPT ? SCRIPT.src : location.href).href;
+  var STAGES, RINGS, AROUND, AXES, DEFAULT;
+
+  function load(d) {
+    /* 段階のボタン：[番号, Loevinger の名, もう一つの名, [φ, ψ, Being の外の端, Being の内の端, 輪の目立たせの番号]] */
+    STAGES = d.stages.map(function (g) { return [g.stage, g.loevinger, g.other, [g.phi, g.psi, g.being[0], g.being[1], g.ring]]; });
+    RINGS = d.rings.map(function (g) { return [g.name, g.words]; });
+    AROUND = d.around.map(function (z) { return [z.angle, z.word]; });
+    AXES = d.axes;
+    DEFAULT = STAGES.filter(function (g) { return g[0] === d.default_stage; })[0] || STAGES[0];
+  }
 
   function P(t, k) { var a = (-90 - t) * Math.PI / 180; k = k || R; return [k * Math.cos(a), -k * Math.sin(a)]; }
   function f1(v) { return v.toFixed(1); }
@@ -64,7 +56,7 @@
   }
 
   function build(root) {
-    var S = 5;
+    var S = DEFAULT[3][4];
     root.innerHTML =
       '<div class="ssc__ctrl">' +
       '<label>φ<input class="ssc-f" type="range" min="-90" max="180" aria-label="境目 φ の角度"><b class="ssc-fo"></b></label>' +
@@ -116,9 +108,9 @@
       o += tx([68, -178], 'i', 'start') + tx([8, 198], '−i', 'start') + tx([178, -8], '1', 'start') + tx([-178, -8], '−1', 'end');
       /* 軸の語（pjdhiro 2026-12-02：横は自分と自分以外、縦は内側と外側を併記する） */
       var B = ' font-weight="bold"';
-      o += tx([-240, 6], '自分', 'end', 0, 0, B) + tx([262, 6], '自分以外', 'start', 0, 0, B);
-      o += tx([-8, -250], '内側', 'end', 0, 0, B) + tx([-8, -228], '認知しづらい', 'end', 0, 0, B);
-      o += tx([-8, 222], '認知しやすい', 'end', 0, 0, B) + tx([-8, 244], '外側', 'end', 0, 0, B);
+      o += tx([-240, 6], AXES.horizontal.left, 'end', 0, 0, B) + tx([262, 6], AXES.horizontal.right, 'start', 0, 0, B);
+      o += tx([-8, -250], AXES.vertical.top[0], 'end', 0, 0, B) + tx([-8, -228], AXES.vertical.top[1], 'end', 0, 0, B);
+      o += tx([-8, 222], AXES.vertical.bottom[0], 'end', 0, 0, B) + tx([-8, 244], AXES.vertical.bottom[1], 'end', 0, 0, B);
       var q = P(f), l = P(f, R + 18);
       o += '<circle cx="' + f1(q[0]) + '" cy="' + f1(q[1]) + '" r="7" fill="#c05a00"/>' + tx([l[0], l[1] + 5], '境目 φ', l[0] < 0 ? 'end' : 'start', '#c05a00');
       var q2 = P(y), l2 = P(y, R + 18);
@@ -152,7 +144,7 @@
       });
     }
 
-    r.value = 65; w.value = 88; k.value = 77; k2.value = -135;
+    r.value = DEFAULT[3][0]; w.value = DEFAULT[3][1]; k.value = DEFAULT[3][2]; k2.value = DEFAULT[3][3];
     k2.addEventListener('input', draw);
     k.addEventListener('input', draw);
     r.addEventListener('input', function () { if (+w.value < +r.value) w.value = r.value; draw(); });
@@ -161,8 +153,19 @@
   }
 
   function init() {
-    Array.prototype.forEach.call(document.querySelectorAll('[data-self-stage-circle]'), function (el) {
-      if (!el.getAttribute('data-ssc-ready')) { el.setAttribute('data-ssc-ready', '1'); build(el); }
+    var els = Array.prototype.filter.call(document.querySelectorAll('[data-self-stage-circle]'), function (el) {
+      return !el.getAttribute('data-ssc-ready');
+    });
+    if (!els.length) return;
+    els.forEach(function (el) { el.setAttribute('data-ssc-ready', '1'); });
+    fetch(DATA_URL).then(function (res) {
+      if (!res.ok) throw new Error(res.status);
+      return res.json();
+    }).then(function (d) {
+      load(d);
+      els.forEach(build);
+    }).catch(function () {
+      els.forEach(function (el) { el.textContent = '図のデータ（self-stage-circle.json）を読めませんでした。'; });
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

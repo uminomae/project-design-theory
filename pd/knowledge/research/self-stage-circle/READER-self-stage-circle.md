@@ -34,6 +34,12 @@
 
 段階そのものの説明と、段階が上下の優劣ではないことは、[精神の発達段階とは](developmental-stages.html)にあります。
 
+## 図のデータ
+
+<!--OPEN-->
+
+図に描いている語と値（段階の名・φ・ψ・Being の端・四つの輪の語・円の周りの語・軸の語）は、[self-stage-circle.json](self-stage-circle.json) に一つにまとめています。この図は、この JSON を読んで描いています。ほかの図や試しにも使えます（MIT ライセンス）。JSON の頭に、どの語と値を Claude が仮に決めたかを書いています。
+
 <details><summary>出典</summary>
 
 段階の記述は、Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego Development*](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（prepublication version。本文で確認）から取りました。段階の名は p.6 の表 1 と本文、5/6 と 6 の名は p.51。
