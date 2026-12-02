@@ -16,12 +16,11 @@
   var STAGES, RINGS, AROUND, AXES, DEFAULT;
 
   function load(d) {
-    /* 段階のボタン：[番号, Cook-Greuter の名, もう一つの名, [φ, ψ, Being の外の端, Being の内の端, 輪の目立たせの番号]] */
-    STAGES = d.stages.map(function (g) { return [g.stage, g.name, g.other, [g.phi, g.psi, g.being[0], g.being[1], g.ring]]; });
+    STAGES = d.stages;
     RINGS = d.rings.map(function (g) { return [g.name, g.words]; });
     AROUND = d.around.map(function (z) { return [z.angle, z.word]; });
     AXES = d.axes;
-    DEFAULT = STAGES.filter(function (g) { return g[0] === d.default_stage; })[0] || STAGES[0];
+    DEFAULT = STAGES.filter(function (g) { return g.stage === d.default_stage; })[0] || STAGES[0];
   }
 
   function P(t, k) { var a = (-90 - t) * Math.PI / 180; k = k || R; return [k * Math.cos(a), -k * Math.sin(a)]; }
@@ -55,40 +54,30 @@
     return curve(p, m, q, c, 2.2) + tx(lp, t, 'middle', c);
   }
 
+  /* 自己の帯の形（図 1−13 から）：二面・いくつもの声は切れ目、混ざる・流れるは破線で描く */
+  var GAPS = { two: [11, 12], several: [7, 8, 15, 16] };
+  var DASH = ' stroke-dasharray="2 4"';
+
   function build(root) {
-    var S = DEFAULT[3][4];
+    var cur = DEFAULT;
     root.innerHTML =
-      '<div class="ssc__ctrl">' +
-      '<label>φ<input class="ssc-f" type="range" min="-90" max="180" aria-label="境目 φ の角度"><b class="ssc-fo"></b></label>' +
-      '<label>ψ<input class="ssc-y" type="range" min="-90" max="180" aria-label="境目 ψ の角度"><b class="ssc-yo"></b></label>' +
-      '<label class="ssc__being">Being<input class="ssc-k2" type="range" min="-180" max="-90" aria-label="Being の内の端の角度">〜' +
-      '<input class="ssc-k" type="range" min="-90" max="180" aria-label="Being の外の端の角度"><b class="ssc-ko"></b></label>' +
-      '</div>' +
       '<div class="ssc__body">' +
       '<svg class="ssc__svg" viewBox="-560 -540 1010 1050" role="img" aria-label="自己と発達段階の円の図"></svg>' +
       '<div class="ssc__stages" role="group" aria-label="段階を選ぶ">' +
       '<p class="ssc__stages-title">段階（Cook-Greuter の名／もう一つの名）</p></div>' +
       '</div>';
-    var s = root.querySelector('svg'), r = root.querySelector('.ssc-f'), w = root.querySelector('.ssc-y'),
-      k = root.querySelector('.ssc-k'), k2 = root.querySelector('.ssc-k2'), box = root.querySelector('.ssc__stages');
+    var s = root.querySelector('svg'), box = root.querySelector('.ssc__stages');
     var buttons = STAGES.map(function (g) {
       var b = document.createElement('button');
       b.type = 'button';
-      b.textContent = g[0] + '　' + g[1] + (g[2] ? '／' + g[2] : '');
-      b.addEventListener('click', function () {
-        var v = g[3];
-        r.value = v[0]; w.value = v[1]; k.value = v[2]; k2.value = v[3]; S = v[4];
-        draw();
-      });
+      b.textContent = g.stage + '　' + g.name + (g.other ? '／' + g.other : '');
+      b.addEventListener('click', function () { cur = g; draw(); });
       box.appendChild(b);
       return b;
     });
 
     function draw() {
-      var f = +r.value, y = +w.value, j = +k.value;
-      root.querySelector('.ssc-ko').textContent = j + '°';
-      root.querySelector('.ssc-yo').textContent = y + '°';
-      root.querySelector('.ssc-fo').textContent = f + '°';
+      var f = cur.phi, y = cur.psi, j = cur.being[0], S = cur.ring;
       var o = '';
       /* 軸 */
       o += '<path d="M-235 0H235" stroke="#17211f"/>' + head([235, 0], [200, 0], '#17211f');
@@ -98,8 +87,17 @@
         var q = P(z[0], R + 115);
         o += '<text x="' + f1(q[0]) + '" y="' + f1(q[1] + 5) + '" text-anchor="middle" class="ssc-around">' + z[1] + '</text>';
       });
-      o += arc(-180, Math.max(f, -180), R, '#c9d1ce', 3) + arc(y, 180, R, '#c9d1ce', 3) + arc(+k2.value, j, R - 16, '#f0b400', 8);
+      o += arc(-180, Math.max(f, -180), R, '#c9d1ce', 3) + arc(y, 180, R, '#c9d1ce', 3);
+      /* 前の段階を含む（0 から φ まで）・同一化する相手・持つこと（図 1−13 の値） */
+      if (cur.includes_previous && f > 0) o += arc(0, f, R, '#e9b8d6', 4);
+      var idn = cur.identify;
+      if (idn) o += arc(idn.from, idn.to, R + 12, '#6b5fb5', 6, idn.kind === 'bounded' || idn.kind === 'joined' ? '' : DASH);
+      var own = cur.own;
+      if (own) o += arc(own.from, own.to, R + 24, '#c67a1e', 3, own.style === 'non-possessive' ? DASH : '');
+      o += arc(cur.being[1], j, R - 16, '#f0b400', 8);
+      var gaps = GAPS[cur.self_form] || [], dashed = cur.self_form === 'mixed' || cur.self_form === 'flowing';
       for (var g = 0; g < 24; g++) {
+        if (gaps.indexOf(g) >= 0 || (dashed && g % 2)) continue;
         var d = (y - f) / 24, g1 = P(f + g * d), g2 = P(f + (g + 1) * d + .15);
         o += '<path d="M' + f1(g1[0]) + ' ' + f1(g1[1]) + 'L' + f1(g2[0]) + ' ' + f1(g2[1]) + '" stroke="#8e2fc9" stroke-width="10" stroke-opacity="' +
           (.15 + .85 * Math.sin(Math.PI * (g + .5) / 24)).toFixed(2) + '"/>';
@@ -115,9 +113,12 @@
       o += '<circle cx="' + f1(q[0]) + '" cy="' + f1(q[1]) + '" r="7" fill="#c05a00"/>' + tx([l[0], l[1] + 5], '境目 φ', l[0] < 0 ? 'end' : 'start', '#c05a00');
       var q2 = P(y), l2 = P(y, R + 18);
       o += '<circle cx="' + f1(q2[0]) + '" cy="' + f1(q2[1]) + '" r="7" fill="#00838f"/>' + tx([l2[0], l2[1] + 5], '境目 ψ', l2[0] < 0 ? 'end' : 'start', '#00838f');
-      o += tx([100, -320], '紫の帯：自己（境目 φ から境目 ψ まで）', 'start', '#8e2fc9');
-      o += tx([100, -297], '黄の線：Being（対象化できる範囲）', 'start', '#a87b00');
-      o += tx([100, -274], '赤の線：Falling。i から自己へ向かう', 'start', '#e00020');
+      [['紫の帯：自己（境目 φ から境目 ψ まで）', '#8e2fc9'], ['　破線：混ざる・流れる／切れ目：二面・複数', '#8e2fc9'],
+        ['黄の線：Being（対象化できる範囲）', '#a87b00'], ['赤の線：Falling。i から自己へ向かう', '#e00020'],
+        ['青紫の線：同一化する相手（破線：混ざる・開く）', '#6b5fb5'], ['橙の線：持つこと（破線：所有しない愛）', '#c67a1e'],
+        ['淡い桃の線：前の段階を含む', '#c27aa5']].forEach(function (z, i) {
+        o += tx([80, 300 + i * 22], z[0], 'start', z[1]);
+      });
       var sp = y - f;
       o += ev(f + sp * .15, f - 35, '能動＝Doing', '#1a8f3c', 'a') + ev(f - 80, f + sp * .45, '受動', '#1f5fd0', 'p');
       var Bf = P(f + (y - f) * .8, R - 30), A = P(180, R - 6), C = P((f + y) / 2 + 40, R - 150);
@@ -138,17 +139,12 @@
       });
       s.innerHTML = o;
       buttons.forEach(function (b, i) {
-        var on = STAGES[i][3][4] === S;
+        var on = STAGES[i] === cur;
         b.classList.toggle('is-on', on);
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
     }
 
-    r.value = DEFAULT[3][0]; w.value = DEFAULT[3][1]; k.value = DEFAULT[3][2]; k2.value = DEFAULT[3][3];
-    k2.addEventListener('input', draw);
-    k.addEventListener('input', draw);
-    r.addEventListener('input', function () { if (+w.value < +r.value) w.value = r.value; draw(); });
-    w.addEventListener('input', function () { if (+w.value < +r.value) r.value = w.value; draw(); });
     draw();
   }
 

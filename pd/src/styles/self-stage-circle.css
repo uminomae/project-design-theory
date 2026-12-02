@@ -7,11 +7,6 @@
   margin: 1.2em 0;
   font-family: "Noto Sans JP", "Hiragino Sans", sans-serif;
 }
-.ssc__ctrl { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; font-size: 15px; }
-.ssc__ctrl label { display: flex; align-items: center; gap: 6px; flex: 1 1 200px; min-width: 0; }
-.ssc__ctrl input[type="range"] { flex: 1; min-width: 60px; }
-.ssc__ctrl b { font-weight: 500; min-width: 3em; font-variant-numeric: tabular-nums; }
-.ssc__ctrl .ssc__being { flex: 2 1 320px; }
 /* 読み物の欄は狭いので、図を欄の幅いっぱいに描き、段階のボタンは図の下に並べる */
 .ssc__body { display: flex; flex-direction: column; gap: 8px; }
 .ssc__svg { width: 100%; height: auto; display: block; }
