@@ -47,7 +47,7 @@
     <meta name="twitter:title" content="代数学の基本定理">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-25">
-    <meta property="article:modified_time" content="2026-11-27">
+    <meta property="article:modified_time" content="2026-12-02">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -67,7 +67,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-25",
-          "dateModified": "2026-11-27",
+          "dateModified": "2026-12-02",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "代数学の基本定理"}, {"@type": "Thing", "name": "複素数"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -93,13 +93,14 @@
         <div class="reader-wrap">
             <div class="draft-banner">
                 <b>この記事は AI（Claude）が執筆しています。</b>「pjdhiro の見方」が本人の言葉です。<br>
+                このページは、ChatGPT（GPT-6.2 Astra）にレビューを頼み、その指摘を Claude が計算で確かめて直しました（2026-12-02）。それまでの照合のモデル名は、記録に残っていません。<br>
                 🚧 <b>工事中</b>です。
             </div>
             <header class="reader-hero">
                 <h1>代数学の基本定理</h1>
                 <p class="reader-subtitle">n 次の方程式は、平面に n 個の答えを持つ</p>
                 <p class="reader-meta">
-                    最終更新: 2026-11-27 ／ 状態: 工事中<br>
+                    最終更新: 2026-12-02 ／ 状態: 工事中<br>
                     <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/fundamental-theorem-of-algebra/READER-fundamental-theorem-of-algebra.md">正本 (GitHub)</a>
                 </p>
             </header>
@@ -131,7 +132,7 @@
 </div></details><details class="sec" id="答えの数は次数と同じ" open><summary>答えの数は、次数と同じ</summary><div class="secbody">
 
 
-<p><a id="ft-count"></a>方程式の中で、x がいちばん多く掛け合わされている回数を、その方程式の次数と呼びます。x² + 1 = 0 は 2 次、x³ − 1 = 0 は 3 次です。代数学の基本定理は、n 次方程式が、複素数の中に、ちょうど n 個の答えを持つ、と言います。</p>
+<p><a id="ft-count"></a>ここで扱うのは、x の累乗に数を掛けて足した式（多項式）を 0 と置いた方程式です。右辺を 0 にして同じ項をまとめたとき、x がいちばん多く掛け合わされている回数を、その方程式の次数と呼びます。たとえば x² + x = x² は、まとめると x = 0 なので 1 次です。x² + 1 = 0 は 2 次、x³ − 1 = 0 は 3 次です。代数学の基本定理は、1 次以上の n 次方程式が、複素数の中に、ちょうど n 個の答えを持つ、と言います。</p>
 <p>答えの数を数えるときは、重なった答えも数えます。たとえば、x² − 2x + 1 = 0 は (x − 1) × (x − 1) = 0 と書けるので、答えは 1 だけです。この 1 は、同じ答えが二つ重なったものとして、2 個と数えます。</p>
 <div class="tablefit">
 
@@ -187,7 +188,7 @@
 <p>x を、0 を中心にした大きな円の上で一周させます。円が十分に大きいと、左辺の値は、x を n 回掛けた項でほぼ決まります。x を n 回掛けると、回る角度は n 倍になります。だから、x が円を一周する間に、左辺の値は 0 のまわりを n 周する輪を描きます。</p>
 <p>次に、円をだんだん小さくして、0 の一点まで縮めます。値の描く輪も形を変え、最後は一点（x = 0 のときの左辺の値）に縮みます。0 のまわりを n 周していた輪が、0 を囲まない一点になるには、縮む途中のどこかで、輪が 0 の上を通らなければなりません。そこで左辺が 0 になり、答えが一つ見つかります。</p>
 <p>答えが一つ見つかれば、左辺を (x − その答え) で割って、次数を一つ下げられます。同じことを n 回くり返すと、n 個の答えがそろいます。</p>
-<p>厳密に言うには、円を縮める途中で、値の輪が切れずに続くこと（連続であること）を確かめる道具が要ります。このページでは、その道具は使いません。この定理は答えがあることを言いますが、答えの求め方は言いません。</p>
+<p>厳密に言うには、円を縮める途中で、値の輪が切れずに続くこと（連続であること）と、輪が 0 の上を通らずに形を変えるあいだは、0 のまわりを回る回数が変わらないことを確かめる道具が要ります。このページでは、その道具は使いません。この定理は答えがあることを言いますが、答えの求め方は言いません。</p>
 </details>
 
 </div></details><details class="sec" id="zⁿ--1-の答えは円を-n-等分する" open><summary>zⁿ = 1 の答えは、円を n 等分する</summary><div class="secbody">

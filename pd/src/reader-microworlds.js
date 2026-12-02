@@ -1232,25 +1232,37 @@ function mountRoot720(host) {
 
 // ============================================================
 // 代数学の基本定理（reader/fundamental-theorem-of-algebra.html・#204）
-// 共通：数を「a + bi」の字にする（小数は 2 桁まで・末尾の 0 を落とす）
+// 共通：数を「a + bi」の字にする（小数は d 桁まで〔既定 2〕・末尾の 0 を落とす）
 // ============================================================
-function ftaNum(v) {
-    const r = Math.round(v * 100) / 100;
+function ftaNum(v, d = 2) {
+    const m = Math.pow(10, d);
+    const r = Math.round(v * m) / m;
     const t = Math.abs(r) < 1e-9 ? 0 : r;
     return String(t);
+}
+// 距離などの正の量：丸めて 0 になるときは「0.005 未満」と書き、ちょうど 0 に見せない
+function ftaPos(v) {
+    if (v > 1e-12 && Math.abs(Math.round(v * 100)) === 0) return '0.005 未満';
+    return ftaNum(v);
+}
+// 丸めで変わる値には「約」を付ける
+function ftaApprox(v, d = 2) {
+    const s = ftaNum(v, d);
+    return Math.abs(+s - v) > 1e-9 ? '約 ' + s : s;
 }
 function ftaSup(n) {
     const d = '⁰¹²³⁴⁵⁶⁷⁸⁹';
     return String(n).split('').map(c => d[+c]).join('');
 }
-function ftaComplex(re, im) {
-    const R = Math.round(re * 100) / 100, I = Math.round(im * 100) / 100;
+function ftaComplex(re, im, d = 2) {
+    const m = Math.pow(10, d);
+    const R = Math.round(re * m) / m, I = Math.round(im * m) / m;
     const r0 = Math.abs(R) < 1e-9, i0 = Math.abs(I) < 1e-9;
     if (r0 && i0) return '0';
-    const rs = r0 ? '' : signed(+ftaNum(R));
+    const rs = r0 ? '' : signed(+ftaNum(R, d));
     let is = '';
     if (!i0) {
-        const mag = Math.abs(I) === 1 ? 'i' : ftaNum(Math.abs(I)) + 'i';
+        const mag = Math.abs(I) === 1 ? 'i' : ftaNum(Math.abs(I), d) + 'i';
         is = rs === '' ? (I < 0 ? '−' + mag : mag) : (I < 0 ? ' − ' : ' + ') + mag;
     }
     return rs + is;
@@ -1389,14 +1401,14 @@ function mountFtaSquarePlusOne(host) {
         ctx.fillStyle = P.gold; ctx.fillRect(X(xp) - 6, Y(xp) - 6, 12, 12);
         ctx.fillText('x', X(xp) - 16, Y(xp) - 8);
 
-        const xs = ftaComplex(a, b), s2 = ftaComplex(sq[0], sq[1]), vs = ftaComplex(v[0], v[1]);
+        const xs = ftaComplex(a, b, 4), s2 = ftaComplex(sq[0], sq[1], 4), vs = ftaComplex(v[0], v[1], 4);
         let msg = 'x = <b>' + xs + '</b> のとき、x² = ' + s2 + '、x² + 1 = <b>' + vs + '</b> です。';
         const zero = Math.abs(v[0]) < 1e-9 && Math.abs(v[1]) < 1e-9;
         if (sweep) msg = 'x を数直線の上で動かしています。x² + 1（赤の跡）は 1 より左へ行きません。';
         else if (zero) msg += '<b>0 になりました。x = ' + xs + ' は答えです。</b>';
         else if (b === 0) msg += trail.length ? 'x を数直線の上で −1.5 から 1.5 まで動かしても、x² + 1 は 1 から 3.25 のあいだにあり、0 に届きませんでした。' : 'x が数直線の上にあるあいだは、x² + 1 は 1 以上で、0 に届きません。';
-        else msg += '0 からの距離は ' + ftaNum(Math.hypot(v[0], v[1])) + ' です。';
-        if (!sweep) msg += ' 平面をクリックすると、x がそこへ移ります。';
+        else msg += '0 からの距離は ' + ftaApprox(Math.hypot(v[0], v[1])) + ' です。';
+        if (!sweep) msg += ' 平面をクリックすると、x がその近くの点（横も縦も −1.5 から 1.5 まで・0.25 刻み）へ移ります。';
         st.innerHTML = msg;
     }
     view.canvas.setAttribute('aria-label', '平面をクリックして x（金の四角）を決めると、x²（白抜きの赤）と x² + 1（赤の点）が出る。x が数直線の上にあると x² + 1 は 1 以上で 0 に届かない。x = i と x = −i のとき x² + 1 は 0 になる。');
@@ -1512,7 +1524,7 @@ function mountFtaRootsOfUnity(host) {
 
         // 状態の文
         const onLine = n % 2 === 0 ? '1 と −1 ' : '1 だけ';
-        const deg = ftaNum(k * th);
+        const deg = ftaApprox(k * th);
         let msg = '';
         if (n === 1) {
             msg = 'n = 1 のとき、z = 1 の答えは <b>1</b> だけです。「n + 1」をクリックすると、答えが増えます。';
@@ -1523,10 +1535,10 @@ function mountFtaRootsOfUnity(host) {
         } else {
             const s = pos != null ? Math.floor(pos) : step;
             const total = s * k * th;
-            msg = '1 に選んだ点を <b>' + s + ' 回</b>掛けました。回った角度は、合わせて <b>' + ftaNum(total) + ' 度</b>です。';
+            msg = '1 に選んだ点を <b>' + s + ' 回</b>掛けました。回った角度は、合わせて <b>' + ftaApprox(total) + ' 度</b>です。';
             if (step === n && pos == null) {
                 const m = n / gcd(n, k);
-                msg = '1 に選んだ点を <b>' + n + ' 回</b>掛けて、合わせて <b>' + ftaNum(n * k * th) + ' 度</b>（' + k + ' 周）回り、<b>1 に戻りました</b>。';
+                msg = '1 に選んだ点を <b>' + n + ' 回</b>掛けて、合わせて <b>' + ftaApprox(n * k * th) + ' 度</b>（' + k + ' 周）回り、<b>1 に戻りました</b>。';
                 if (k !== 0 && m < n) msg += '（' + m + ' 回目で、もう 1 に戻っていました。）';
                 if (k === 0) msg = '選んだ点は 1 なので、何回掛けても 1 のままです。';
             }
@@ -1636,10 +1648,10 @@ function mountEulerRepeat(host) {
         const deg = Math.round(Math.atan2(w[1], w[0]) * 180 / Math.PI);
         const cur = pts[k];
         const rc = Math.hypot(cur[0], cur[1]);
-        let msg = '掛ける数（金）は、0 からの距離 <b>' + ftaNum(r) + '</b>、角度 <b>' + signed(deg) + ' 度</b>です。';
+        let msg = '掛ける数（金）は、0 からの距離 <b>' + ftaApprox(r) + '</b>、角度 <b>' + signed(deg) + ' 度</b>です。';
         if (k === 0) msg += '「1 回掛ける」をクリックすると、1 にこの数を掛けていきます。';
         else {
-            msg += '1 に <b>' + k + ' 回</b>掛けると、0 からの距離は <b>' + ftaNum(rc) + '</b> です。';
+            msg += '1 に <b>' + k + ' 回</b>掛けると、0 からの距離は <b>' + ftaPos(rc) + '</b> です。';
             if (Math.abs(w[1]) < 1e-9) msg += '掛ける数が数直線の上にあるので、点は数直線の上から出ません。';
             else if (Math.abs(r - 1) < 1e-9) msg += '距離が 1 なので、点は円の上を <b>' + Math.abs(deg) + ' 度ずつ</b>回るだけです。';
             else if (r > 1) msg += '距離が 1 より大きいので、点は回りながら外へ広がります。';
@@ -1871,9 +1883,9 @@ function mountEulerCompound(host) {
         const ends = ftaComplex(end[0], end[1]);
         const dist = Math.hypot(end[0] - tgt[0], end[1] - tgt[1]);
         let msg = 'θ = <b>' + name + '</b>、n = <b>' + n + '</b> です。1 に 1 + iθ/n を ' + n + ' 回掛けた行き着く先（赤）は <b>' + ends + '</b>'
-            + (inV ? '' : '（図の外）') + ' で、0 からの距離は ' + ftaNum(Math.hypot(end[0], end[1])) + ' です。';
-        msg += '円の上の、道のり θ の点（金の輪）e<sup>iθ</sup> = ' + ftaComplex(tgt[0], tgt[1]) + ' まで、あと ' + ftaNum(dist) + ' です。';
-        if (n < 200) msg += ' n を大きくすると、行き着く先は金の輪に近づきます。';
+            + (inV ? '' : '（図の外）') + ' で、0 からの距離は ' + ftaPos(Math.hypot(end[0], end[1])) + ' です（数は小数第 2 位までの概数）。';
+        msg += '円の上の、道のり θ の点（金の輪）e<sup>iθ</sup> = ' + ftaComplex(tgt[0], tgt[1]) + ' まで、あと ' + ftaPos(dist) + ' です。';
+        if (n < 200) msg += ' 途中で遠ざかることもありますが、n を十分大きくすると、行き着く先は金の輪に近づきます。';
         msg += ' 円の上をクリックすると、θ を選べます。';
         st.innerHTML = msg;
     }

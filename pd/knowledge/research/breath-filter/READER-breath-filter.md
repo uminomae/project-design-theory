@@ -12,10 +12,10 @@
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-呼吸の音は、耳の中では、ふだん閉じている管（耳管）が遠ざけています。脳では、自分の動きが生む感覚は、その結果を先に見込まれ、弱められて届く、と多くの研究が書いています。体の感じの多くも、体の状態についての脳の予測から組まれる、と考える研究者がいます。ジェームズは、me の芯を、その時に在ると感じられる体の存在だと書きました。そうであれば、体の信号を見込んで整えるはたらき（補正）が止まっていた朝には、呼吸の音が弱められずに届き、同時に、体の感じから組まれる me も現れなかったのではないか。これが、このページの仮説です。
+呼吸の音は、耳の中では、ふだん閉じている管（耳管）が遠ざけています。脳では、自分の動きが生む感覚は、その結果を先に見込まれ、弱められて届く、と多くの研究が書いています。体の感じの多くも、体の状態についての脳の予測から組まれる、と考える研究者がいます。ジェームズは、me の芯を、その時に在ると感じられる体の存在だと書きました。そうであれば、体の信号を見込んで整えるはたらき（補正）が止まっていた朝には、呼吸の音が弱められずに届き、同時に、体の感じを芯とする me も現れなかったのではないか。これが、このページの仮説です。
 </div>
 
-<p class="reader-lead"><span class="reader-lead__label">注意</span>一人の素朴な体験から立てた問いへの答えで、論証ではありません。研究は、体験を説明する足場として並べています。研究が測ったのは、一秒に満たない脳の働きで、本人には感じられないものです。体験は、本人が感じたものです。二つを重ねるのは、このページの仮説です。英語の文の訳は Claude の訳です。医学の記述は、体験の形を並べるためのもので、診断ではありません。</p>
+<p class="reader-lead"><span class="reader-lead__label">注意</span>一人の素朴な体験から立てた問いへの答えで、論証ではありません。研究は、体験を説明する足場として並べています。研究が測ったのは、装置で捉えた脳の応答や活動で（音の実験の一つは、音が鳴って約 0.1 秒後の応答）、本人が内側から感じ取れる大きさのものではありません。体験は、本人が感じたものです。二つを重ねるのは、このページの仮説です。英語の文の訳は Claude の訳です。医学の記述は、体験の形を並べるためのもので、診断ではありません。</p>
 
 ## 起きがけに、呼吸の音が聞こえた
 
@@ -35,11 +35,11 @@
 
 <a id="bf-self"></a>呼吸は、自分の体の動きです。自分の動きが生む感覚については、よく知られた実験があります。人は、自分で自分をくすぐっても、くすぐったくありません。
 
-認知神経科学者のブレイクモアらは、1998 年の実験で、同じ触れ方でも、自分で起こすと、人に起こされるよりくすぐったくないことを、脳の画像で調べました。自分で起こした触覚では、触覚を受け取る脳の場所の活動が小さくなっていました（[p.637](#bf-self-src)）。著者たちは、小脳が自分の動きの感覚の結果を予測し、その予測が、自分で起こした感覚への応答を打ち消すための信号になる、と書きます（p.635）。
+同じ触れ方でも、自分で起こすと、人に起こされるよりくすぐったくないと評定されることが、先の研究で知られていました。認知神経科学者のブレイクモアらは、1998 年の実験で、この違いに対応する脳の活動を、脳の画像で調べました。自分で起こした触覚では、触覚を受け取る脳の場所の活動が小さくなっていました（[p.637](#bf-self-src)）。著者たちは、この差から、小脳が自分の動きの感覚の結果を予測し、その予測が、自分で起こした感覚への応答を打ち消すための信号になる、と解釈しています（p.635）。
 
 音でも同じことが測られています。マルティカイネンらは、2005 年に、自分でボタンを押して鳴らした音と、外から鳴った同じ音とで、聴覚の脳の応答を比べました。音が鳴って約 0.1 秒後の応答は、自分で鳴らした音のほうが、左で 24%、右で 18% 弱くなっていました（p.299）。話している自分の声への応答も、その声の録音を聞き返すときより小さくなります（ヴェンチュラら 2009）。
 
-しくみは、次のように説明されます。体を動かすとき、脳は動きの指令を出し、その写しを感覚の側にも送ります。感覚の側は、写しから、どんな感覚が返ってくるかを先に見込みます。返ってきた感覚が見込みと合えば、それは自分の動きの結果として弱められます。神経科学者のクラプスとゾマーは、2008 年の総説で、この指令の写し（随伴発射）を、線虫から霊長類まで広く見られるやり方として書きました。マーモセットというサルでは、自分が声を出す約 0.2 秒前から、声を出しているあいだずっと、聴覚の脳の多くの細胞の応答が抑えられます（p.591）。
+しくみは、次のように説明されます。体を動かすとき、脳は動きの指令を出し、その写しを感覚の側にも送ります。感覚の側は、写しから、どんな感覚が返ってくるかを先に見込みます。返ってきた感覚が見込みと合えば、それは自分の動きの結果として弱められます。神経科学者のクラプスとゾマーは、2008 年の総説で、運動の側から感覚の処理へ送られて、それを抑えたり変えたりする信号を広く随伴発射と呼び、その例を線虫から霊長類まで挙げました。マーモセットというサルでは、自分が声を出す約 0.2 秒前から、声を出しているあいだずっと、聴覚の脳の多くの細胞の応答が抑えられます（p.591）。
 
 呼吸も、自分の動きが音を生むものです。ここで読んだ研究は、くすぐり・ボタンで鳴らす音・自分の声を測っていて、呼吸の音は扱っていません。呼吸の音も同じように見込まれて弱められている、というのは、このページの仮説です。
 
@@ -47,7 +47,7 @@
 
 自分の動きの感覚が弱まる理由には、二つの説明があります。一つは、上に書いた、見込みと合った感覚を打ち消す、という説明です（ブレイクモアら 1998）。もう一つは、脳の予測のはたらきを広く説明しようとする側（能動的推論）からの説明です。ブラウンらは、2013 年の論文で、動いているあいだは感覚の手がかりの重み（精度）を下げる、言いかえれば、自分の動きが生む感覚から注意をそらす、それが感覚の減衰だ、と書きました（p.411・p.425）。著者たちは、打ち消しの説明は、予測できないはずの外からの刺激も動いているあいだは弱まること、などを説明しきれない、とします（p.413）。この論文は人で測った実験でなく、計算の模擬です。
 
-どちらの説明でも、自分が出す信号は、そのままの強さでは意識に届かない、というところは同じです。
+どちらの説明も、自分の動きに伴う感覚が弱く感じられることを説明しようとしている、というところは同じです。ただし、ボタンで鳴らす音で測ったのは脳の応答の大きさで、音が同じ割合だけ小さく聞こえた、という値ではありません。
 
 </details>
 
@@ -92,7 +92,7 @@ Brown, H., Adams, R. A., Parees, I., Edwards, M., & Friston, K. (2013). Active i
 
 Bance, M., Tysome, J. R., & Smith, M. E. (2019). Patulous Eustachian tube (PET), a practical overview. *World Journal of Otorhinolaryngology - Head and Neck Surgery* 5(3), 137–142. DOI [10.1016/j.wjorl.2019.08.003](https://doi.org/10.1016/j.wjorl.2019.08.003)（[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6849362/)。出版社の版。本文照合済：導入・節「Symptoms and signs」）。「The closed ET also protects the middle ear from unwanted acoustic energy from self-vocalization and breathing」（導入）。「hearing one's own respiration is the most specific for PET」（Symptoms and signs）。
 
-Kawamura, K., Ikeda, R., Kikuchi, T., Miyazaki, H., Kawase, T., Katori, Y., & Kobayashi, T. (2019). The characteristic of patulous eustachian tube patients diagnosed by the JOS diagnostic criteria. *PLOS ONE* 14(12), e0226908. DOI [10.1371/journal.pone.0226908](https://doi.org/10.1371/journal.pone.0226908)（[出版社の頁](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0226908)。CC BY。本文照合済：節「Introduction」・「Results」）。日本耳科学会の基準で診断した 78 耳の後ろ向きの調べ。
+Kawamura, Y., Ikeda, R., Kikuchi, T., Miyazaki, H., Kawase, T., Katori, Y., & Kobayashi, T. (2019). The characteristic of patulous eustachian tube patients diagnosed by the JOS diagnostic criteria. *PLOS ONE* 14(12), e0226908. DOI [10.1371/journal.pone.0226908](https://doi.org/10.1371/journal.pone.0226908)（[出版社の頁](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0226908)。CC BY。本文照合済：節「Introduction」・「Results」）。日本耳科学会の基準で診断した 78 耳の後ろ向きの調べ。
 
 Ward, B. K., Carey, J. P., & Minor, L. B. (2017). Superior Canal Dehiscence Syndrome: Lessons from the First 20 Years. *Frontiers in Neurology* 8, 177. DOI [10.3389/fneur.2017.00177](https://doi.org/10.3389/fneur.2017.00177)（[出版社の PDF](https://www.frontiersin.org/articles/10.3389/fneur.2017.00177/pdf)。CC BY。本文照合済：pp.1–3）。著者は、この症候群で呼吸の音が聞こえることは少ない、とも書く（p.3）。
 
@@ -106,21 +106,21 @@ Potter, D., Summerfelt, A., Gold, J., & Buchanan, R. W. (2006). Review of Clinic
 
 ## 意識に昇るのは、信号をいちばんよく説明する見込み
 
-<a id="bf-predict"></a>耳と脳の両方で弱められたあとも、届いた信号がすべて意識に昇るわけではありません。何が昇るかについて、脳を予測の機械と見る研究者たちは、門のような別のしかけを置かずに説明します。
+<a id="bf-predict"></a>耳と脳の両方で弱められうるとして、そのあとも、届いた信号がすべて意識に昇るわけではありません。何が昇るかについて、脳を予測の機械と見る研究者たちは、門のような別のしかけを置かずに説明します。
 
-哲学者のホーウィは、2012 年の論文で、意識に昇る知覚は、入ってくる信号をいちばんよく説明する見込み（仮説）で決まる、と置きました（p.4）。見込みと信号のずれが無ければ、気づくものも無い、とも書きます（p.6）。特別に選ぶしかけは要らず、ずれをいちばんよく減らす見込みが中身を決める、とします（p.6）。思いがけない信号でも、脳がその重みを低く見積もると、目の前にあっても見落とされます（p.9）。
+哲学者のホーウィは、2012 年の論文で、意識に昇る知覚は、入ってくる信号をいちばんよく説明する見込み（仮説）で決まる、と置きました（p.4）。ずれがすべて説明され、新しく感覚を取り込むこともできなくなれば、その対象は意識から消えるかもしれない、とも書きます（p.6）。特別に選ぶしかけは要らず、ずれをいちばんよく減らす見込みが中身を決める、とします（p.6）。思いがけない信号でも、脳がその重みを低く見積もると、目の前にあっても見落とされます（p.9）。
 
 この見方に当てると、意識に昇る信号のフィルターは、一つの門というより、見込みと信号の重みの付け方そのものだ、と言えるかもしれません。
 
-呼吸そのものも、ふだんは意識の外で動いています。エレーロらは、2018 年に、ふだんの呼吸は脳幹の自動のはたらきが担い、呼吸に注意を向けると、脳の別の場所（帯状回など）の活動が呼吸のリズムとそろってくることを、頭の中に電極を入れた患者で測りました（pp.145・156）。呼吸に意識を集中すると、考えが保てなくなる、という pjdhiro の体験は、「[ジェームズに辿り着くまで](to-james.html#tj-ibreathe)」の「我呼吸す」の段にあります。
+呼吸そのものも、ふだんは意識の外で動いています。ふだんの呼吸には、脳幹の自動のはたらきが関わります。エレーロらが、2018 年に、頭の中に電極を入れた患者で測ったのは、呼吸に注意を向けると、脳の別の場所（前帯状皮質など）の活動と呼吸のリズムとのそろい方が強まることです（pp.145・156）。呼吸に意識を集中すると、考えが保てなくなる、という pjdhiro の体験は、「[ジェームズに辿り着くまで](to-james.html#tj-ibreathe)」の「我呼吸す」の段にあります。
 
 呼吸は、ひとりでに動く道と、意図して動かす道を両方持っています。二つの道の違いを、ほかの研究や、ほかの分野で呼吸が何と何の境目として扱われてきたかと並べた調べは、「[呼吸は、何と何の境目として取り上げられてきたか](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/breath/SURVEY-breath-boundaries-20261127.md)」（GitHub）の §4 にあります。
 
-体の感じについても、同じ見方が広げられています。心理学者のバレットと神経科学者のシモンズは、2015 年の論文で、体の内側の感じ（内受容）の経験の多くは、体の状態についての脳の予測を映していて、体から上がってくる信号は、その予測を抑えるはたらきをしているのかもしれない、と書きました。神経科学者のセスは、2013 年の論文で、感情や、体が自分のものだという感じも、体の信号の原因についての予測から推し量られて生まれる、と論じました。セスは、この見方を支える証拠は、まだ間接のものだと書いています（p.569）。
+体の感じについても、同じ見方が広げられています。心理学者のバレットと神経科学者のシモンズは、2015 年の論文で、体の内側の感じ（内受容）の経験の多くは、体の状態についての脳の予測を映していて、体から上がってくる信号は、その予測を制約し、必要に応じて直すはたらきをしているのかもしれない、と書きました。神経科学者のセスは、2013 年の論文で、感情には体の内側の信号の原因についての予測が、体が自分のものだという感じには、体の内側の信号とほかの感覚（目・触れる感じ・体の位置の感じ）を合わせた予測がかかわる、と論じました。セスは、この見方を支える証拠は、まだ間接のものだと書いています（p.569）。
 
 <details><summary>出典 — 意識に昇るものと、体の感じの予測</summary>
 
-Hohwy, J. (2012). Attention and conscious perception in the hypothesis testing brain. *Frontiers in Psychology* 3, 96. DOI [10.3389/fpsyg.2012.00096](https://doi.org/10.3389/fpsyg.2012.00096)（[出版社の PDF](https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00096/pdf)。CC BY。本文照合済：pp.1・4–6・8–9）。「conscious perception is determined by the prediction or hypothesis with the highest overall posterior probability」（p.4）。「if there is no prediction error to explain away, then there is nothing to be aware of」（p.6）。著者は推測の段階だと書く（p.5）。
+Hohwy, J. (2012). Attention and conscious perception in the hypothesis testing brain. *Frontiers in Psychology* 3, 96. DOI [10.3389/fpsyg.2012.00096](https://doi.org/10.3389/fpsyg.2012.00096)（[出版社の PDF](https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00096/pdf)。CC BY-NC 3.0。本文照合済：pp.1・4–6・8–9）。「conscious perception is determined by the prediction or hypothesis with the highest overall posterior probability」（p.4）。「if there is no prediction error to explain away, then there is nothing to be aware of」（p.6）。著者は推測の段階だと書く（p.5）。
 
 Herrero, J. L., Khuvis, S., Yeagle, E., Cerf, M., & Mehta, A. D. (2018). Breathing above the brain stem: volitional control and attentional modulation in humans. *Journal of Neurophysiology* 119(1), 145–159. DOI [10.1152/jn.00551.2017](https://doi.org/10.1152/jn.00551.2017)（[出版社の PDF の Wayback の記録](https://web.archive.org/web/20210715050109/https://journals.physiology.org/doi/pdf/10.1152/jn.00551.2017)・2021-07-15 の写し。本文照合済：pp.145・147・156）。てんかんの手術の前に電極を入れた患者で測った。呼吸の音は扱っていない。
 
@@ -140,7 +140,7 @@ me という語を、見られる私・知られる私の意味で使い分け�
 
 ジェームズは、自分の内側をよく観察すると、いちばん奥の自己の感じは、主に頭やのどの奥の動きの集まりでできている、とも書きました。少なくとも一人、自分の場合は、と断っています。その中で、声門が、考えのためらいや嫌な思いのたびに息を止め、それが過ぎるとすぐ開いて空気を通す、と書き、その空気の動きの感じが、同意の感じ（assent）の強い要素だと言います（p.301）。ジェームズにとって、me のいちばん近い所には、呼吸が入っていた、と読めます。
 
-ジェームズの書き方に当てると、me は、体の感じから組まれていることになります。そして前の章までの研究に当てると、その体の感じは、体の信号を見込んで整えるはたらきを通ってきたものです。
+ジェームズの書き方に当てると、me の芯には、その時に感じている体があることになります（ジェームズの me には、服・持ち物・人から見られる自分なども入ります）。そして前の章までの研究に当てると、その体の感じは、体の信号を見込んで整えるはたらきを通ってきたものです。
 
 pjdhiro は、起きがけの経験を、次のようなたとえで見ています。
 
@@ -148,7 +148,7 @@ pjdhiro は、起きがけの経験を、次のようなたとえで見ていま
 
 見る側を目撃者（I）と置き、指させるものは全部 me に入る、という pjdhiro の見方は、「[ジェームズに辿り着くまで](to-james.html#tj-composite)」の「I と me の合成で生きている」の章にあります。
 
-体の感じの予測が、自分が在る感じにかかわる、という仮説を立てた研究者もいます。セスらは、2012 年の論文で、自分と世界が現実に在るという感じ（現前の感じ）は、体の内側の信号のずれが、上からの予測でうまく打ち消されることと結びつく、という模型を出しました。離人の状態は、その予測の精度が病的に低いことから起きる、とします（節「Introduction」）。セスらが引く米国精神医学会の記述では、慢性の離人は、自分の心の動きから切り離され、それを外から見る人のように感じること、とされています（節「Depersonalization, derealization, and DPD」）。この模型が扱うのは、長く続く離人で、起きがけの一回の経験に当てるものではありません。
+体の感じの予測が、自分が在る感じにかかわる、という仮説を立てた研究者もいます。セスらは、2012 年の論文で、自分と世界が現実に在るという感じ（現前の感じ）は、体の内側の信号のずれが、上からの予測でうまく打ち消されることと結びつく、という模型を出しました。離人の状態は、その予測の精度が病的に低いことから起きる、とします（節「Introduction」）。セスらが引く米国精神医学会の記述では、慢性の離人は、自分の心の動きから切り離され、それを外から見る人のように感じること、とされています（節「Depersonalization, derealization, and DPD」）。この模型が臨床の例として扱うのは、長く続く離人で、起きがけの一回の経験は調べていません。
 
 <details><summary>離人について — pjdhiro の言葉</summary>
 
@@ -160,7 +160,7 @@ pjdhiro は、起きがけの経験を、次のようなたとえで見ていま
 
 <details><summary>出典 — ジェームズの me の芯と、現前の感じの模型</summary>
 
-James, W. (1890). *The Principles of Psychology*, vol.1. New York: Holt, 第 10 章「The Consciousness of Self」（[psychclassics の第 10 章](http://psychclassics.yorku.ca/James/Principles/prin10.htm)と[トロント大の走査](https://archive.org/details/theprinciplesofp01jameuoft)。本文照合済）。「The nucleus of the 'me' is always the bodily existence felt to be present at the time.」（p.400）。「we feel the whole cubic mass of our body all the while, it gives us an unceasing sense of personal existence」（p.333）。「My glottis is like a sensitive valve, intercepting my breath instantaneously at every mental hesitation or felt aversion to the objects of my thought」「the 'Self of selves,' when carefully examined, is found to consist mainly of the collection of these peculiar motions in the head or between the head and throat」（p.301）。p.400 と p.333 の原文と訳は「[ウィリアム・ジェームズの「I と Me」を、原典で読む](../translations/william-james-self-ja.html)」にある。
+James, W. (1890). *The Principles of Psychology*, vol.1. New York: Holt, 第 10 章「The Consciousness of Self」（[psychclassics の第 10 章](http://psychclassics.yorku.ca/James/Principles/prin10.htm)と[トロント大の走査](https://archive.org/details/theprinciplesofp01jameuoft)〔1931 年の刷〕。本文照合済）。「The nucleus of the 'me' is always the bodily existence felt to be present at the time.」（p.400）。「we feel the whole cubic mass of our body all the while, it gives us an unceasing sense of personal existence」（p.333）。「My glottis is like a sensitive valve, intercepting my breath instantaneously at every mental hesitation or felt aversion to the objects of my thought」「the 'Self of selves,' when carefully examined, is found to consist mainly of the collection of these peculiar motions in the head or between the head and throat」（p.301）。p.400 と p.333 の原文と訳は「[ウィリアム・ジェームズの「I と Me」を、原典で読む](../translations/william-james-self-ja.html)」にある。
 
 Seth, A. K., Suzuki, K., & Critchley, H. D. (2012). An interoceptive predictive coding model of conscious presence. *Frontiers in Psychology* 2, 395. DOI [10.3389/fpsyg.2011.00395](https://doi.org/10.3389/fpsyg.2011.00395)（[Europe PMC の全文](https://europepmc.org/articles/PMC3254200)。出版社の版。本文照合済：要旨・節「Introduction」「Depersonalization, derealization, and DPD」）。「The model associates presence with successful suppression by top-down predictions of informative interoceptive signals」（要旨）。「disorders of presence (as in DPD) follow from pathologically imprecise interoceptive predictive signals」（Introduction）。著者は、模型は確かめられる形の提案だと書く。
 
@@ -170,19 +170,19 @@ Seth, A. K., Suzuki, K., & Critchley, H. D. (2012). An interoceptive predictive 
 
 ## 補正が止まった朝に、重ねる
 
-<a id="bf-core"></a>ここまでの章を、起きがけの経験に重ねてみます。研究が測ったのは一秒に満たない脳の働きで、体験は本人が感じたものなので、二つを重ねるのは、このページの仮説です。ここで止まっていたと考えるのは、耳管ではなく、脳が自分の動きと体の状態を見込むはたらきのほうです。
+<a id="bf-core"></a>ここまでの章を、起きがけの経験に重ねてみます。研究が測ったのは装置で捉えた脳の応答や活動で、体験は本人が感じたものなので、二つを重ねるのは、このページの仮説です。ここで止まっていたと考えるのは、耳管ではなく、脳が自分の動きと体の状態を見込むはたらきのほうです。
 
 ふだん、自分の呼吸の音は、何重にも遠ざけられているのではないか。耳の中では、閉じた耳管が呼吸の音のエネルギーを遠ざけています。脳では、呼吸は自分の動きなので、その音も先に見込まれ、弱められているのかもしれません。意識に昇るのは信号をいちばんよく説明する見込みで、見込みどおりの音は、気づくものにならないのかもしれません。
 
-同じ見込みは、体の感じを組むはたらきでもある、と考える研究者がいます。ジェームズは、me の芯を、その時に在ると感じられる体の存在だと書きました。そうであれば、呼吸の音を弱めている補正と、me を現している体の感じとは、同じ所から来ているのかもしれません。
+同じ見込みは、体の感じを組むはたらきでもある、と考える研究者がいます。ジェームズは、me の芯を、その時に在ると感じられる体の存在だと書きました。そうであれば、呼吸の音を弱めている補正と、me の芯を現している体の感じとは、同じ所から来ているのかもしれません。
 
-起きがけに、その補正が止まっていたとしたら、呼吸の音は弱められずに届くかもしれません。同時に、体の感じから組まれる me も、現れていなかったのかもしれません。残るのは、見る側だけです。pjdhiro のたとえ（上の章）は、この形に当たるのではないか。
+起きがけに、その補正が止まっていたとしたら、呼吸の音は弱められずに届くかもしれません。同時に、体の感じを芯とする me も、現れていなかったのかもしれません。残るのは、見る側だけです。pjdhiro のたとえ（上の章）は、この形に当たるのではないか。
 
 「聴覚の補正を止めた」という pjdhiro の結論から、音が聞こえたことだけでなく、me がいなかったことも、同じ一つの補正で説明できるかもしれません。これは Claude の読みで、pjdhiro の結論は音についてのものです。
 
 <details><summary>寄り道 — ほかの人の目の中の me</summary>
 
-ジェームズの me には、体の感じのほかに、ほかの人とのあいだで決まる側もあります。ジェームズは、人を認め、心の中にその人の像を持つ人の数だけ、その人の社会の自己がある、と書きました（[p.294](../translations/william-james-self-ja.html#sp3)）。社会学者のクーリーは、1902 年の本で、人は想像の中で、ほかの人の心に映る自分の姿や行いを感じ取る、と書き、それを「鏡に映る自己」と呼びました（pp.151–152）。このページが見たのは、体の信号のほうの me です。
+ジェームズの me には、体の感じのほかに、ほかの人とのあいだで決まる側もあります。ジェームズは、人を認め、心の中にその人の像を持つ人の数だけ、その人の社会の自己がある、と書きました（[p.294](../translations/william-james-self-ja.html#sp3)）。社会学者のクーリーは、1902 年の本で、人は想像の中で、ほかの人の心に映る自分の姿や行いと、それへの判断を感じ取り、そこから誇りや恥ずかしさのような感情が湧く、と書き、そうした社会の自己を「鏡に映る自己」と呼びました（pp.151–152）。このページが見たのは、体の信号のほうの me です。
 
 出典：James (1890) 第 10 章 p.294（上の出典の畳みと同じ写し）。Cooley, C. H. (1902). *Human Nature and the Social Order*. New York: Charles Scribner's Sons, 第 5 章 pp.151–152（[Internet Archive のコーネル大の所蔵](https://archive.org/details/cu31924032559316)。本文照合済）。「A social self of this sort might be called the reflected or looking-glass self」（p.152）。訳は Claude。
 
