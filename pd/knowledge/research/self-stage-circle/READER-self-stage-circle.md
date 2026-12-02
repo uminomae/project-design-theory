@@ -25,7 +25,7 @@
 - 紫の帯は、自分だと感じている範囲です。黄の線は Being です。
 - 緑の矢印が能動、青の矢印が受動で、二つは向きが逆の一対です。
 - 赤い太い線が Falling で、円の上（i）から自分の帯へ向かいます。
-- 下のボタンは、発達の段階です。人のものの見方や、自分のとらえ方が、成長とともにどう変わるかを、研究者（クック＝グロイター、2013 年）が段階に分けてまとめています。ボタンを押すと、紫の帯と黄の線が動きます。赤い線は、どの段階でも上から来ます。
+- 下のボタンは、発達の段階です。人のものの見方や、自分のとらえ方が、成長とともにどう変わるかを、研究者（クック＝グロイター、2013 年）が段階に分けてまとめています（段階とは何かは、[精神の発達段階とは](developmental-stages.html)にあります）。ボタンを押すと、紫の帯と黄の線が動きます。赤い線は、どの段階でも上から来ます。
 - 年齢の目安は、早い段階にだけ書かれています。1 は生まれてから言葉を使い始めるまで、2 と 2/3 は 2 歳ごろから 12 歳ごろまでの子どもの育ちに当たります。3 から 4 は 12 歳ごろより後の多くの人の段階で、大人のおよそ 8 割がここにいます。4/5 より後は年齢では書かれておらず、大人の中でも少ないとされています。どの段階も、大人に現れることがあります（クック＝グロイター、2013 年、pp.20–21・29）。
 
 <p><b>このページの問い</b></p>
@@ -110,5 +110,8 @@ pjdhiro は、Falling と Doing の違いを、問いの形で置いています
 <a class="reader-linkcard glow-link" href="love-driven-dev.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか。人やプロジェクトを動かしているもの（駆動源）が何かを探す読み物</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="developmental-stages.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">精神の発達段階とは</span><span class="reader-linkcard__sub">成人の発達の段階が、何を対象にでき、何の中から見ているかで決まり、上下の優劣ではないことを見る読み物</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html</span></span>
 </a>
 </div>
