@@ -1996,17 +1996,17 @@ Procedures are written on the premise that the person moving things can manipula
 
 <details><summary>More — names of methods, and the name Love-Driven Development</summary>
 
-In test-driven development, test code is written before the body of the program, and the body is written so as to pass those tests. The tests placed at the start are written in the symbols of code, and they are in the developer's hands. The "driven" in the name of the method points to this: what is placed at the start and pulls the development along.
+"X-driven" is a phrase often used in the names of software development methods.
 
-Can the "driven" in Love-Driven Development be read the same way? pjdhiro says this.
+- Test-driven development: test code is written before the body, and the body is written so as to pass those tests.
+- Behaviour-driven development: the next most important behaviour the system does not yet have is written as a sentence, and the code is written to meet it (begun by North in 2006, replacing the word "test" in test-driven development with "behaviour").
+- Domain-driven design: the business domain the software deals with is analysed with people versed in it and made into a model, and its structure is carried over into the code.
 
-<a id="ldd-drive-moon"></a><strong>pjdhiro's view (translated by Claude):</strong>The "driven" in Love-Driven Development, too, speaks of what people place at the very start. It's just that it can't be shown in symbols. It points to what lies ahead of people. All along. To the moon.
-
-That it is placed at the start is the same as in test-driven development. What differs is that it cannot be written in symbols and held in one's hands, as tests can. The moon is the moon of [the finger pointing at the moon](#ldd-finger). The finger pointing at the moon is not the moon itself.
+In each, development proceeds as if pulled along by tests, behaviour or the domain. The phrase "X-driven" can be read as saying that development does not proceed only by the developer's intent, but moves on pulled by X. Following this phrasing, the name Love-Driven Development would speak of development moving on as if pulled by what one wants to call Love.
 
 <!--REF:Words and dictionaries-->
 
-Sources: [IT glossary e-Words, "Test-driven development"](https://e-words.jp/w/%E3%83%86%E3%82%B9%E3%83%88%E9%A7%86%E5%8B%95%E9%96%8B%E7%99%BA.html) (in Japanese; checked against the text, 2026-11-10).
+Sources: [IT glossary e-Words, "Test-driven development"](https://e-words.jp/w/%E3%83%86%E3%82%B9%E3%83%88%E9%A7%86%E5%8B%95%E9%96%8B%E7%99%BA.html) (in Japanese; checked against the text, 2026-11-10) / [the same, "Domain-driven design"](https://e-words.jp/w/%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E9%A7%86%E5%8B%95%E8%A8%AD%E8%A8%88.html) (in Japanese; checked against the text, 2026-12-04) / North (2006) ["Introducing BDD"](https://dannorth.net/blog/introducing-bdd/) (checked against the text on the author's site, 2026-12-04; the passages replacing "test" with "behaviour" and asking for the next most important behaviour).
 
 </details>
 
