@@ -1126,7 +1126,7 @@ Emotional metacognition is watching one's own emotions as objects. Even if they 
 
 <!--REF:Psychology-->
 
-Sources: Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version, revised Dec. 2013 (full text checked; pages are printed pages; low trust at the Self-protective stage p.25, simple feelings p.27, rule-oriented trust p.28, feelings at the Conformist stage pp.33–35, Expert pp.39–40, Achiever pp.44, 49, Pluralist pp.56–57, Strategist pp.67, 69, Construct-aware pp.80, 83; the copy read is the [Wayback Machine capture of 28 October 2021](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) of the PDF that the author's site cook-greuter.com had published).
+Sources: Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version, revised Dec. 2013 (full text checked; pages are printed pages; low trust at the Self-protective stage p.25, simple feelings p.27, trust at the Conformist stage p.28, feelings at the Conformist stage pp.33–35, Expert pp.39–40, Achiever pp.44, 49, Pluralist pp.56–57, Strategist pp.67, 69, Construct-aware pp.80, 83; the copy read is the [Wayback Machine capture of 28 October 2021](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) of the PDF that the author's site cook-greuter.com had published).
 
 <!--REF:Psychology-->
 
@@ -1474,7 +1474,6 @@ Aspects of trust touched:
 - Difference from expectation: expectation is the movement in which a self trying to be perfect counts on the other as omnipotent; trust, Shinya Nitta writes, wells up when the other supports one's fragility, and is born from relationships of mutual help.
 - The side of acceptance: pjdhiro also calls self-acceptance trust in oneself, and sees it as the attitude of being convinced of oneself including what one cannot do and one's bad parts (the chapter "[How do acceptance and trust differ?](#how-do-acceptance-and-trust-differ)").
 - Difference from faith: a way of believing in which the fulfilment of a wish comes to the fore (illusion) dispenses with verifying itself, Freud writes.
-- Difference from idealization: idealization is the movement of selecting and enlarging only the good aspects and keeping the opposite side split off. On the axis in the working notes of "What Is Consciousness" (the side that sees only good outcomes and the side that holds good and bad together), which side trust is on is not yet decided.
 - The side of attachment: expectations about the other and oneself accumulated through repetition. Experiences of not being responded to are included too.
 - Within the classification of emotions: where it is placed differs with the way of dividing, but in several ways of dividing it is placed right beside love (Plutchik, Fredrickson).
 - How pjdhiro applies the word: pjdhiro feels something like a vector heading toward stability and integration, and applies "trust" to it. There are things the person feels as trust that others cannot call so.
@@ -1496,7 +1495,16 @@ Trust and reassurance can be written as two, but may not be separable. With eith
 
 The psychology of the premises was also preparation for looking again at trust and reassurance from the viewpoints of stages and personality. Does the same word "trust" point to the same thing whoever says it?
 
-When people say "I trust you", they assume it gets across to the other with the same meaning. Even with the same "I trust that person", someone who says it about a boss they cannot go against may be pointing to being protected as long as they obey. Someone who has everything decided for them may be pointing to not having to decide for themselves, and someone who says it about a person who shares the blame for failures with them may be pointing to their own position being protected. Someone in a relationship where the other also knows their weak points may be pointing to being accepted as they are; someone confident in themselves, to feeling that they could recover even if betrayed; someone with strong anxiety, to being able to calm down when the other is nearby. Domination and submission, dependence, self-protection, acceptance, self-confidence, anxiety and reassurance: what lies behind the word differs from person to person.
+When people say "I trust you", they assume it gets across to the other with the same meaning. Yet even the same "I trust that person" may point to different things for different people.
+
+- Someone who says it about a boss they cannot go against: being protected as long as they obey
+- Someone who has everything decided for them: not having to decide for themselves
+- Someone who says it about a person who shares the blame for failures with them: their own position being protected
+- Someone in a relationship where the other also knows their weak points: being accepted as they are
+- Someone confident in themselves: feeling that they could recover even if betrayed
+- Someone with strong anxiety: being able to calm down when the other is nearby
+
+Domination and submission, dependence, self-protection, acceptance, self-confidence, anxiety and reassurance. What lies behind the word differs from person to person.
 
 Here the views that appeared in the chapters so far are rearranged from the viewpoints of stages and personality.
 
@@ -1507,12 +1515,12 @@ From the side of stages. In Cook-Greuter's paper, what the word trust points to 
 | Stage | What the word trust points to (Cook-Greuter's description) |
 |---|---|
 | Self-protective | Feeling that one alone is different from those around, it becomes "always me against everyone else", and low trust and excessive wariness perpetuate themselves |
-| Rule-oriented | Following the rules means being accepted and protected, so one comes to trust the world more. Asking friends about oneself does not make the world collapse, so "I can trust them" |
+| Conformist | Following the rules means being accepted and protected, so one comes to trust the world more. Asking friends about oneself does not make the world collapse, so "I can trust them" |
 | Pluralist | What one can trust is one's own experience, sensations, thoughts and feelings here and now |
 
 </div>
 
-In Cook-Greuter's framework of leadership maturity, the rule-oriented stage is included in the Conformist stage. That what is called trust is written differently by stage can be read as in the same direction as pjdhiro's view that the word trust occurs in every kind of case depending on the subject's state.
+That what is called trust is written differently by stage can be read as in the same direction as pjdhiro's view that the word trust occurs in every kind of case depending on the subject's state.
 
 The side of reassurance connects to the table in the chapter "[What looks threatening changes with the stage of development](#ldd-stages)". If what it is threatening to lose differs, what brings reassurance should also look different. Reading from the table, at the Conformist stage being let into the group, at the Expert stage having one's expertise recognized, and at the Achiever stage being able to move forward may look close to reassurance.
 
@@ -1528,7 +1536,7 @@ Research examining trust and reassurance by stage or personality has not yet bee
 
 <!--REF:Psychology-->
 
-Sources: Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version, revised Dec. 2013 (full text checked; pages are printed pages; low trust at the Self-protective stage p.25, rule-oriented trust p.28, trust at the Pluralist stage p.56).
+Sources: Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version, revised Dec. 2013 (full text checked; pages are printed pages; low trust at the Self-protective stage p.25, trust at the Conformist stage p.28, trust at the Pluralist stage p.56).
 
 </details>
 
