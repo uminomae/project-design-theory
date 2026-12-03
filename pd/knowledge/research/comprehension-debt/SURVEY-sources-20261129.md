@@ -6,8 +6,7 @@
 
 | 文献 | 写し | 状態 | 使った所 |
 |---|---|---|---|
-| Gorman 2025-09-30「Comprehension Debt: The Ticking Time Bomb of LLM-Generated Code」 | 著者のブログ。当日の Wayback（20250930125313） | 本文照合済 | AI が生むコードに語を結びつけた、確かめられた最も早い使い方（2026-12-02 の照合で、語そのものの早い使い方は下の Ko 2017 と分かり、直した）。日付は記事の表示・Wayback の最初の写し・Hacker News の投稿（2025-09-30 10:37 UTC）で確かめた |
-| Ko 2017「A three-year participant observation of software startup software evolution」ICSE-SEIP pp.3–12（DOI 10.1109/ICSE-SEIP.2017.29） | 著者の大学の頁の PDF（faculty.washington.edu/ajko）。Crossref で書誌を確認 | 本文照合済 | Claim 4 の節で comprehension debt の語を使う（技術者の頭の中の像と実装の振る舞いのずれ）。ソフトウェアでの早い使い方。2026-12-02 に ChatGPT のレビューの指摘で見つけ、足した |
+| Gorman 2025-09-30「Comprehension Debt: The Ticking Time Bomb of LLM-Generated Code」 | 著者のブログ。当日の Wayback（20250930125313） | 本文照合済 | AI が生むコードに語を当てた、確かめられた早い使い方（語そのものは Ko 2017 が先。下の行）。日付は記事の表示・Wayback の最初の写し・Hacker News の投稿（2025-09-30 10:37 UTC）で確かめた |
 | Gorman 2025-10-26「The AI-Ready Software Developer #10 – Comprehension Debt」 | 著者のブログ。2025-10-29 の Wayback にも同じ文 | 本文照合済 | 「an accelerant」・抑える手立て（小さく刻む・読みやすいコード・速い自動テスト） |
 | Osmani 2026-03-14「Comprehension Debt - the hidden cost of AI generated code.」 | 著者のブログ | 本文照合済 | 定義（コードの量と理解の量の差）・技術的負債は摩擦として表に出る |
 | Storey 2026 arXiv:2603.22106「From Technical Debt to Cognitive and Intent Debt」（v4） | 著者が arXiv に置いた版 | 本文照合済 | 加速の文・Naur の「theory of the system」 |
@@ -41,7 +40,8 @@
 
 Hacker News の検索で 2025-09-30 より前は 0 件、Web の検索でも 2025 年より前の使い方は出なかった。SNS・書籍・論文の全文検索まではしていないので、無いとは言い切れない。
 
-2026-12-02 の照合で、Ko 2017（上の表）が同じ語をソフトウェアで使っていると分かった。Web の検索で落としていたので、「2025 年より前は 0 件」は誤りとして直す。Ko 2017 より前の使い方は、まだ探していない。
+2026-12-03 の追記：Ko (2017)「A Three-Year Participant Observation of Software Startup Software Evolution」ICSE-SEIP 2017 pp.3–12（DOI 10.1109/ICSE-SEIP.2017.29。著者の PDF https://faculty.washington.edu/ajko/papers/Ko2017AnswerDashReflection.pdf の Claim 4）が、技術者の頭の中の実装の像と実際の振る舞いのずれを comprehension debt と呼んでいる（本文照合済）。ChatGPT のレビューの照合で見つかった。
+上の表の検索で「2025 年より前は 0 件」としたのは、Web の検索で Ko 2017 を落としていたためで、誤り。Ko 2017 より前の使い方は、まだ探していない。
 
 ## 追加（2026-11-29・pjdhiro が渡した Osmani の X の記事から芋づるで）
 
