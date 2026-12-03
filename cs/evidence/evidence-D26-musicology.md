@@ -20,30 +20,31 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 
 調べた論は 11 です。
 
-本文を読めた論は 7 つ（ITPRA・ソナタ形式・グルーヴ・聴覚景分析・歌の普遍性・ラーガ・協和と不協和）で、一面の表に並べています。本文を読めなかった論は 4（期待・阻害・遅延（Meyer）・即興の情報処理（Pressing）・Tonal Pitch Space・生態学的音楽知覚）で、表の下に分け、論の数に入れていません。期待理論と即興は、提唱者の本（Meyer 1956・Pressing 1988）を開けず、同じ論を確かめた実験の論文（Egermann ら 2013・Limb & Braun 2008）を本文で読みました。Tonal Pitch Space と生態学的音楽知覚は、書籍と有料の論文だけで、本文に当たれませんでした。協和と不協和（Helmholtz 1895）は、台帳の似た論文の行から論として足しました。
+本文を読めた論は 7 つ（ITPRA・ソナタ形式・グルーヴ・聴覚景分析・歌の普遍性・ラーガ・協和と不協和）で、一面の表に並べています。
+
+この記録に置くのは、原典の本文を、無料で読める写しか手元の PDF で読めた論だけです。本文に当たれなかった四つの論（期待・阻害・遅延（Meyer）・即興の情報処理（Pressing）・Tonal Pitch Space・生態学的音楽知覚）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。
+
+協和と不協和（Helmholtz 1895）は、台帳の似た論文の行から論として足しました。
+
+この調査は、中心の問いと似た構造を書いている論を探すものです。似ていない論も多くあるはずですが、それがどれだけあるかは調べていません。ここに並ぶ論の数は、分野全体に対する割合ではありません。中心の問いに当たらない論は、該当しないものとして調査の対象から外しています（pjdhiro 2026-12-03）。
+
+一次情報に挙げるのは、無料で読める写し（公開の URL）か手元の PDF があるものだけです。有料で読めなかった文献と、読んでいない書籍は挙げません（pjdhiro 2026-12-03）。
 
 論ごとの節の「旧報告から変わったこと」は、旧報告のどの記述が、原典と照らしてどう変わったかの控えです。判定は、一致・言い過ぎ・取り違え・帰属違い・付け足し・抜け・未判定で書きます。「抜け」は、原典にある衝突や至らない形を旧報告が落としていることです。日本語版・英語版・プレゼン版は旧報告の三つの版で、行の番号はその版の行です。「退避版」は 2026-04-07 までのこの分野の記録、「調べた跡」（phase5〜7）は旧報告を作る途中で LLM が出した下書き、「DR」は 2026-02 に LLM にさせた下調べを指します。どれも今は入口から外してあり、この記録の根拠にはしていません。
 
 ## 一面の表
 
-照合の状態は調べ方の規約 §3 の四つで書きます。論の微細さは、その論が見ている単位の大きさです。ページ（ページの無い原典は節）は、論ごとの節に控えました。この表には、提唱者か同じ論の著者の本文を読めた論だけを置き、本文を読めなかった論は表の下に分けています。番号は論ごとの節の番号です。各行の「対立」「衝突」は原典の構造で、それを対立・衝突・統合と呼ぶのは Claude の読み替えです。どの行も、聴き手の過程か、作品の構造か、演奏者の過程かを、論の微細さの欄に書き添えました。
+照合の状態は調べ方の規約 §3 の四つで書きます。論の微細さは、その論が見ている単位の大きさです。ページ（ページの無い原典は節）は、論ごとの節に控えました。この表には、提唱者か同じ論の著者の本文を読めた論だけを置いています。番号は論ごとの節の番号です。各行の「対立」「衝突」は原典の構造で、それを対立・衝突・統合と呼ぶのは Claude の読み替えです。どの行も、聴き手の過程か、作品の構造か、演奏者の過程かを、論の微細さの欄に書き添えました。
 
 | 論 | 対立 | 衝突 | 統合／新たな安定、または統合に至らずにどう終わったか | 論の微細さ | 照合の状態 |
 |---|---|---|---|---|---|
-| 2. ITPRA（Huron 2006。Huron & Margulis 2010） | 速く粗い反応（最悪を想定する）と、遅く確かな評価 | 二つは「usually contradictory」な目的（できるだけ速く・できるだけ正しく）に応える。評価は反応を抑える | 一つの出来事への感じは五つの応答の混ざり合い。悪い反応のあとに良い評価が来ると、良い感じが強まる（対照的情動価）。至らない形として、慣れても様式からの驚きは消えきらない（Bharucha の区別） | 出来事の前後の数百ミリ秒から数秒。聴き手の過程 | 本文照合済（Huron & Margulis 2010。著者の研究室のサイトの校正刷り、Wayback の記録）・未照合（書籍。Huron 2006） |
-| 4. ソナタ形式（Rosen 1988・Hepokoski & Darcy 2006。Hepokoski 2010） | 時代の型（主題の区域・推移などの規範）と、作曲家の一回ごとの選択 | 作曲家の選択は、規範とそうでない選択肢との「tense dialogue」に入る。規範に逆らう形（deformation）もある | 型は固い鋳型でなく、柔らかい規範の空間（action-space）として残り、選択はその上に重なる。Dahlhaus は型を「thwarts and negates」する弁証法の過程と読み、Hepokoski はその読みを退けずに補う形で dialogic form を置く。至らない形（閉じない提示部・解決しない再現部）は、原典で確かめていない | 一楽章の数分から、様式の数十年。作品の構造と、作曲家の過程 | 本文照合済（Hepokoski 2010。Music Theory Online、Wayback の記録）・未照合（書籍と書誌だけ。書籍は Rosen 1988・Hepokoski & Darcy 2006、書誌だけは Hepokoski 2001・2002） |
-| 5. グルーヴ（Witek ら 2014・Vuust & Witek 2014。Matthews ら 2019） | 拍の予測（拍子）と、リズムのずれ（シンコペーション） | ずれが予測誤差を生む。ずれが多すぎると、拍子の予測が崩れる | 中くらいのずれで、動きたい気持ちと快が最も高い（逆 U 字）。至らない形として、ずれが少ないと予測誤差がほとんど無く何も起きない、多いと予測の型そのものが崩れる。繰り返しで驚きが減るはずなのに効果が残る、という難しさを著者は書く | 数秒のドラムの一節。聴き手の評定 | 本文照合済（Witek ら 2014・Vuust & Witek 2014・Matthews ら 2019。いずれも CC BY）・未照合（書誌だけ。Madison 2006・Janata ら 2012・Keil 1987） |
-| 6. 聴覚景分析（Bregman 1990。Bregman & Campbell 1971・Bregman 2008・Pressnitzer & Hupé 2006） | 音を前後でつなぐまとまり方と、同時に重ねて一つにするまとまり方。手がかりどうし | 二つのまとまり方は競り合い、手がかりは「vote」するように互いを強めたり競ったりする | 今の聞こえ方を、反対の証拠がたまるまで保つ。至らない形として、別の流れに分かれた音の順序は聞き取れない。流れが一つか二つかの聞こえ方は、意図があっても入れ替わり続け、最初の一回のあとは長さに傾向が出ない | 数百ミリ秒の音の列から数十秒。聴き手の知覚の過程 | 本文照合済（Bregman & Campbell 1971・Bregman 2008。著者の McGill の頁の写し、Wayback の記録。Pressnitzer & Hupé 2006。HAL の著者稿）・未照合（書籍。Bregman 1990 と van Noorden 1975 の学位論文） |
+| 2. ITPRA（Huron & Margulis 2010） | 速く粗い反応（最悪を想定する）と、遅く確かな評価 | 二つは「usually contradictory」な目的（できるだけ速く・できるだけ正しく）に応える。評価は反応を抑える | 一つの出来事への感じは五つの応答の混ざり合い。悪い反応のあとに良い評価が来ると、良い感じが強まる（対照的情動価）。至らない形として、慣れても様式からの驚きは消えきらない（Bharucha の区別） | 出来事の前後の数百ミリ秒から数秒。聴き手の過程 | 本文照合済（Huron & Margulis 2010。著者の研究室のサイトの校正刷り、Wayback の記録） |
+| 4. ソナタ形式（Hepokoski 2010） | 時代の型（主題の区域・推移などの規範）と、作曲家の一回ごとの選択 | 作曲家の選択は、規範とそうでない選択肢との「tense dialogue」に入る。規範に逆らう形（deformation）もある | 型は固い鋳型でなく、柔らかい規範の空間（action-space）として残り、選択はその上に重なる。Dahlhaus は型を「thwarts and negates」する弁証法の過程と読み、Hepokoski はその読みを退けずに補う形で dialogic form を置く。至らない形（閉じない提示部・解決しない再現部）は、原典で確かめていない | 一楽章の数分から、様式の数十年。作品の構造と、作曲家の過程 | 本文照合済（Hepokoski 2010。Music Theory Online、Wayback の記録） |
+| 5. グルーヴ（Witek ら 2014・Vuust & Witek 2014。Matthews ら 2019） | 拍の予測（拍子）と、リズムのずれ（シンコペーション） | ずれが予測誤差を生む。ずれが多すぎると、拍子の予測が崩れる | 中くらいのずれで、動きたい気持ちと快が最も高い（逆 U 字）。至らない形として、ずれが少ないと予測誤差がほとんど無く何も起きない、多いと予測の型そのものが崩れる。繰り返しで驚きが減るはずなのに効果が残る、という難しさを著者は書く | 数秒のドラムの一節。聴き手の評定 | 本文照合済（Witek ら 2014・Vuust & Witek 2014・Matthews ら 2019。いずれも CC BY） |
+| 6. 聴覚景分析（Bregman & Campbell 1971・Bregman 2008・Pressnitzer & Hupé 2006） | 音を前後でつなぐまとまり方と、同時に重ねて一つにするまとまり方。手がかりどうし | 二つのまとまり方は競り合い、手がかりは「vote」するように互いを強めたり競ったりする | 今の聞こえ方を、反対の証拠がたまるまで保つ。至らない形として、別の流れに分かれた音の順序は聞き取れない。流れが一つか二つかの聞こえ方は、意図があっても入れ替わり続け、最初の一回のあとは長さに傾向が出ない | 数百ミリ秒の音の列から数十秒。聴き手の知覚の過程 | 本文照合済（Bregman & Campbell 1971・Bregman 2008。著者の McGill の頁の写し、Wayback の記録。Pressnitzer & Hupé 2006。HAL の著者稿） |
 | 7. 歌の普遍性と多様性（Mehr ら 2019・Savage ら 2015） | どの社会にもあることと、社会の内と間の違い。単調と混沌 | 民族誌では、社会の内の違いが、社会の間の違いの六倍ほど。旋律とリズムは、単調と混沌の間で釣り合う | 歌はどの社会にもあるが、決まった生物の反応ではない（Mehr ら）。絶対の普遍は無く、統計の普遍が多くある（Savage ら）。至らない形として、普遍と予想された八つの特徴は基準に届かなかった。方法への批判（社会どうしの独立・「普遍」の定義）が査読の公開版に残る | 60 の社会・118 の録音・304 の録音。研究の手続きでなく、歌そのものについての論 | 本文照合済（Mehr ら 2019。PMC の著者稿の HTML。Savage ら 2015。PMC の HTML。Savage の査読の公開版。PsyArXiv） |
-| 9. ラーガの段階（アーラープ・ジョール・ジャーラー） | 拍を立てない美の決まりと、拍を刻もうとする体の傾き。主音の持続音と、ラーガの核の音（アンシャ） | アーラープは拍を持たないとされるが、聴き手は規則的に拍を打つ。著者らは、拍の無さを、体の規則性を隠すか越える美の要請と読む | アーラープで核の音と持続音の関係をはっきりさせ、そのあと曲の本体に入る（Fox Strangways）。至らない形として、アーラープを欠くと、聴き手は調の中心を知らずに旋律が「aimless」になり、演奏者はラーガの外の音を弾いて「unity」を壊しうる | 一つの演奏の数十分。演奏者と聴き手の過程 | 本文照合済（Fox Strangways 1914。パブリックドメイン。OCR の文字で読んだ。Will ら 2015。CC BY。Widdess 2011。機関リポジトリの刊行前の版、Wayback の記録）・未照合（書籍。Clayton 2000・Powers & Widdess 2001） |
+| 9. ラーガの段階（アーラープ・ジョール・ジャーラー） | 拍を立てない美の決まりと、拍を刻もうとする体の傾き。主音の持続音と、ラーガの核の音（アンシャ） | アーラープは拍を持たないとされるが、聴き手は規則的に拍を打つ。著者らは、拍の無さを、体の規則性を隠すか越える美の要請と読む | アーラープで核の音と持続音の関係をはっきりさせ、そのあと曲の本体に入る（Fox Strangways）。至らない形として、アーラープを欠くと、聴き手は調の中心を知らずに旋律が「aimless」になり、演奏者はラーガの外の音を弾いて「unity」を壊しうる | 一つの演奏の数十分。演奏者と聴き手の過程 | 本文照合済（Fox Strangways 1914。パブリックドメイン。OCR の文字で読んだ。Will ら 2015。CC BY。Widdess 2011。機関リポジトリの刊行前の版、Wayback の記録） |
 | 11. 協和と不協和（Helmholtz 1895。似た論文から足した論） | 同時に鳴る二つの音（とその倍音） | 近い高さの音はうなりを生み、速いうなりは神経を途切れ途切れに刺激して、粗さとして感じられる | 協和は途切れない感覚、不協和は途切れる感覚。協和では二つの音が「flow on quietly side by side」、不協和では互いを脈に切る。とても遅いうなりは粗さにならず、毎秒 30〜40 回で最も鋭い | 一つの和音の数十ミリ秒。音と耳の生理 | 本文照合済（訳）（Ellis 訳、第 3 版 1895。パブリックドメイン。OCR の文字で読んだ） |
-
-本文を読めなかった論（4）は、表に並べず、論の数に入れていません。読めた範囲と読めなかった理由は、論ごとの節の最後の「本文を読めなかった論」に書いています。
-
-- 1\. 期待・阻害・遅延（Meyer 1956。Egermann ら 2013）：本文照合済（Egermann ら 2013。著者の研究室の頁）・二次資料のみ（Huron & Margulis 2010 による Meyer の要約）・未照合（書籍と有料。1956 は本、1957 は論文）
-- 3\. 即興の情報処理（Pressing 1988。Limb & Braun 2008）：未照合（書籍と有料。Pressing 1988 の章と Johnson-Laird 2002）・本文照合済（Limb & Braun 2008。関わる実験）
-- 8\. Tonal Pitch Space（Lerdahl 2001）：未照合（書籍と有料）
-- 10\. 生態学的音楽知覚（Clarke 2005）：未照合（書籍。Windsor & de Bézenac 2012 は機関リポジトリで公開されていない）
 
 ここまでで見えたことを、見立てとして書きます。本文で確かめた論の多くは、二つの働きが同じ時に働いて競り合う形を書いていて、片方だけでは何も起きないか、型が崩れるか、という両端を論の中に置いていました（期待の banal と不確かさ、グルーヴの逆 U 字の両端、流れの行き来、うなりの速さ）。報告はこれらを「縁」の「どちらにも収束しない緊張状態」とまとめていますが、原典が書く分かれ目（中くらいのずれ、反対の証拠がたまるまで保つ、遅すぎるうなり）は、統合に至る形と至らない形の境目として読めるかもしれません。どの段に当たるかは保留にします。
 
@@ -55,10 +56,9 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 
 **一次情報**：
 
-- Huron, D. (2006). *Sweet Anticipation: Music and the Psychology of Expectation*. MIT Press. DOI 10.7551/mitpress/6575.001.0001。台帳に行がある（自動では取れない）。MIT Press Direct に OA の版は見つからなかった。Internet Archive の写しは貸出の形。Huron の研究室の二つのドメイン（musiccog.ohio-state.edu・csml.som.ohio-state.edu）の Wayback の PDF の一覧に、書籍の章は無かった。
 - Huron & Margulis (2010)。上の節と同じ確かめ先。著者の一人が書いた ITPRA の説明として読んだ。
 
-**照合の状態**：Huron & Margulis（2010）は本文照合済です（著者の研究室のサイトの写し、Wayback の記録）。Huron 2006 は未照合（書籍）です。
+**照合の状態**：Huron & Margulis（2010）は本文照合済です（著者の研究室のサイトの写し、Wayback の記録）。
 
 **原典に書いてあること**：
 
@@ -87,12 +87,9 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 
 **一次情報**：
 
-- Rosen, C. (1988). *Sonata Forms* (Revised ed.). Norton。台帳に行がある（自動では取れない）。
-- Hepokoski, J. & Darcy, W. (2006). *Elements of Sonata Theory: Norms, Types, and Deformations in the Late-Eighteenth-Century Sonata*. Oxford University Press。台帳に行がある（自動では取れない）。
-- Hepokoski, J. & Darcy, W. (1997). The medial caesura and its role in the eighteenth-century sonata exposition. *Music Theory Spectrum* 19(2), 115–154. DOI 10.2307/745751。Hepokoski, J. (2001). Back and forth from Egmont: Beethoven, Mozart, and the nonresolving recapitulation. *19th-Century Music* 25(2–3), 127–154. DOI 10.1525/ncm.2001.25.2-3.127。Hepokoski, J. (2002). Beyond the sonata principle. *JAMS* 55(1), 91–154. DOI 10.1525/jams.2002.55.1.91。三つとも Crossref で書誌を確かめたが、有料で OA の写しは見つからなかった（題は Crossref の返事で確かめていない部分がある）。
 - Hepokoski, J. (2010). Formal process, Sonata Theory, and the first movement of Beethoven's "Tempest" Sonata. *Music Theory Online* 16(2). DOI 10.30535/mto.16.2.7（Crossref で確かめた）。Society for Music Theory の OA の誌（https://mtosmt.org/issues/mto.10.16.2/mto.10.16.2.hepokoski.html ）。2026-11-09 は mtosmt.org への接続が時間切れになったので、Wayback の記録（2026-07-27）で読んだ。誌面に頁が無いので、段落の番号 [1]〜[20] で控えた。
 
-**照合の状態**：Hepokoski（2010）は本文照合済です（学会の OA の誌、Wayback の記録）。Rosen 1988 と Hepokoski & Darcy 2006 は未照合（書籍）、2001・2002・1997 の論文は未照合です。
+**照合の状態**：Hepokoski（2010）は本文照合済です（学会の OA の誌、Wayback の記録）。
 
 **原典に書いてあること**（Hepokoski 2010）：
 
@@ -123,10 +120,9 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 - Witek, M. A. G., Clarke, E. F., Wallentin, M., Kringelbach, M. L. & Vuust, P. (2014). Syncopation, body-movement and pleasure in groove music. *PLoS ONE* 9(4), e94446. DOI 10.1371/journal.pone.0094446。PLOS の PDF（12 頁、CC BY）。台帳には台帳の「Madison 2006」の行の備考の「OA代替」としてだけある。
 - Vuust, P. & Witek, M. A. G. (2014). Rhythmic complexity and predictive coding: a novel approach to modeling rhythm and meter perception in music. *Frontiers in Psychology* 5, 1111. DOI 10.3389/fpsyg.2014.01111。Frontiers の PDF（14 頁、CC BY）。
 - Matthews, T. E., Witek, M. A. G., Heggli, O. A., Penhune, V. B. & Vuust, P. (2019). The sensation of groove is affected by the interaction of rhythmic and harmonic complexity. *PLoS ONE* 14(1), e0204539. DOI 10.1371/journal.pone.0204539（Crossref で確かめた）。PLOS の PDF（17 頁）。
-- Madison, G. (2006). Experiencing groove induced by music. *Music Perception* 24(2), 201–208. DOI 10.1525/mp.2006.24.2.201。台帳に行がある（自動では取れない）。Janata, P., Tomic, S. T. & Haberman, J. M. (2012). *J. Exp. Psychol. Gen.* 141(1), 54–75. DOI 10.1037/a0024208。Zenodo の写しは上げた人が分からず、取っていない。Keil (1987). *Cultural Anthropology* 2(3). DOI 10.1525/can.1987.2.3.02a00010。
 - 集団の同期：Ellamil, M. ら (2016). One in the dance. *PLOS ONE* 11(10), e0164783. DOI 10.1371/journal.pone.0164783。台帳に行がある。
 
-**照合の状態**：Witek ら 2014・Vuust & Witek 2014・Matthews ら 2019・Ellamil ら 2016 は本文照合済です。Madison 2006・Janata ら 2012・Keil 1987 は未照合です。
+**照合の状態**：Witek ら 2014・Vuust & Witek 2014・Matthews ら 2019・Ellamil ら 2016 は本文照合済です。
 
 **原典に書いてあること**：
 
@@ -155,13 +151,11 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 
 **一次情報**：
 
-- Bregman, A. S. (1990). *Auditory Scene Analysis*. MIT Press. DOI 10.7551/mitpress/1486.001.0001。Internet Archive の写しは貸出の形（auditorysceneana0000breg）で、読んでいない。
 - Bregman, A. S. & Campbell, J. (1971). Primary auditory stream segregation and perception of order in rapid sequences of tones. *Journal of Experimental Psychology* 89(2), 244–249. DOI 10.1037/h0031163。Bregman の McGill の頁（http://webpages.mcgill.ca/staff/Group2/abregm1/web/pdf/1971_Bregman_Campbell.pdf ）。2026-11-09 はこの頁の置き場が「Web Hosting Unavailable」を返したので、Wayback の記録（2025-08-11）で読んだ。誌面の走査（6 頁）。
 - Bregman, A. S. (2008). Auditory scene analysis. In L. Squire (Ed.), *New Encyclopedia of Neuroscience*. Elsevier。同じ頁の著者稿（2008-New-Encyclopedia-Neuroscience.pdf、21 頁）を Wayback の記録（2025-08-11）で読んだ。頁は著者稿の「Page n of 21」で控えた。刊行版の頁と DOI は確かめていない。
 - Pressnitzer, D. & Hupé, J.-M. (2006). Temporal dynamics of auditory and visual bistability reveal common principles of perceptual organization. *Current Biology* 16(13), 1351–1357. DOI 10.1016/j.cub.2006.05.054（Crossref で確かめた）。Cell の PDF は確認画面の扱い。HAL の著者稿（https://hal.science/hal-00111082v1/document 、27 頁）で読んだ。頁は著者稿の頁で控えた。
-- van Noorden, L. P. A. S. (1975). *Temporal coherence in the perception of tone sequences*（学位論文、TU Eindhoven）。OpenAlex が挙げた DOI 10.6100/ir152538 は、TU/e のリポジトリで別の学位論文（半導体レーザー）に飛んだ。読んでいない。
 
-**照合の状態**：Bregman & Campbell 1971・Bregman 2008・Pressnitzer & Hupé 2006 は本文照合済です（著者の頁と機関リポジトリの写し）。Bregman 1990 と van Noorden 1975 は未照合です。
+**照合の状態**：Bregman & Campbell 1971・Bregman 2008・Pressnitzer & Hupé 2006 は本文照合済です（著者の頁と機関リポジトリの写し）。
 
 **原典に書いてあること**：
 
@@ -228,10 +222,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 - Fox Strangways, A. H. (1914). *The Music of Hindostan*. Oxford: Clarendon Press。Internet Archive の Universal Digital Library の走査（musicofhindostan000108mbp）の OCR の文字（_djvu.txt）で読んだ。1929 年より前の刊行でパブリックドメイン。頁は OCR の文字に残る誌面の頁の番号で控えた。
 - Will, U., Clayton, M., Wertheim, I., Leante, L. & Berg, E. (2015). Pulse and entrainment to non-isochronous auditory stimuli: The case of North Indian alap. *PLoS ONE* 10(4), e0123247. DOI 10.1371/journal.pone.0123247（Crossref で確かめた）。PLOS の PDF（26 頁、CC BY）。
 - Widdess, R. (2011). Dynamics of melodic discourse in Indian music. In Tenzer & Roeder (Eds.), *Analytical and Cross-Cultural Studies in World Music*. Oxford University Press. DOI 10.1093/acprof:oso/9780195384581.003.0005。SOAS Research Online の刊行前の版（https://eprints.soas.ac.uk/13295/ ）は、2026-11-09 に接続が 502 で切れた（落ちていた）。読んでいない。 追記（2026-11-09）：eprints.soas.ac.uk は、引き直すとホスト名が引けませんでした（落ちていたのでなく、リポジトリが移った見込み）。同じ PDF の Wayback Machine の記録（2024-04-15 の取得。https://web.archive.org/web/20240415004247/https://eprints.soas.ac.uk/13295/1/Dynamics%20of%20melodic%20discourse%20%5Bpre-proof%20version.pdf ）を取って読みました。機関リポジトリの刊行前の版（34 頁。PDF の作者の欄は Richard Widdess）で、題は「Dynamics of melodic discourse in Indian music: Budhaditya Mukherjee's ālāp in rāg Pūriyā-Kalyān」。読んだ頁：刊行前の版の PDF の 1〜4 頁。台帳に行がある。
-- Napier, J. (2019). Structure and proportion in Hindustani ālāp. *Empirical Musicology Review* 14(1–2), 53–65. DOI 10.18061/emr.v14i1-2.5502。雑誌の頁と UNSW の機関リポジトリの取得先は、どちらも PDF でなく案内の頁を返した。読んでいない。
-- 英語版が挙げる Powers & Widdess (2001, *New Grove*)・Jairazbhoy (1971)・Clayton (2000, *Time in Indian Music*) は書籍で、読んでいない。
 
-**照合の状態**：Fox Strangways（1914）は本文照合済（パブリックドメイン、OCR の文字で読んだ）、Will ら（2015）は本文照合済です。Napier 2019・Clayton 2000・Powers & Widdess 2001・Jairazbhoy 1971 は未照合です。 Widdess 2011 は本文照合済（機関リポジトリの刊行前の版、Wayback の記録。追記 2026-11-09）です。
+**照合の状態**：Fox Strangways（1914）は本文照合済（パブリックドメイン、OCR の文字で読んだ）、Will ら（2015）は本文照合済です。 Widdess 2011 は本文照合済（機関リポジトリの刊行前の版、Wayback の記録。追記 2026-11-09）です。
 
 **原典に書いてあること**：
 
@@ -274,112 +266,3 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 **対立・衝突・統合の読み**：Helmholtz は、二つの音が同時に鳴るときの干渉（うなり）を、粗さとして書いていて、二つが乱さずに並んで流れる形（協和）と、互いを切る形（不協和）を、同じ仕組みの両側として書いています（原典の構造）。うなりの速さに分かれ目があり、とても遅いと粗さにならず、毎秒 30〜40 回で最も鋭くなります（p.170。うなりと粗さで不協和を説明すること自体は、今の心理音響でも教科書に載る説明の一つですが、ほかの説明と並ぶ研究の一線でもあります）。協和を「混ざる」と書くのは Euclid の定義で、Helmholtz は二つの音が区別を残したまま乱さずに並ぶ形として書いている、と Claude は読みます。この論は報告に無く、台帳の似た論文の行から足しました。
 
 **旧報告から変わったこと**：報告に無い論です。報告の「調性対立の生成」（日本語版 55 行）と「協和」の関係は、原典で確かめていません。
-
-### 本文を読めなかった論
-
-提唱者か同じ論の著者の本文に当たれなかった論です。一面の表には並べず、分野の論の数にも入れていません。書いてあるのは、読めた範囲（要旨・二次資料・権利の分からない写しの頁など）と、読めなかった理由です。本文を読めたら、表に戻します。
-
-#### 1. 期待・阻害・遅延（Meyer）
-
-**要旨**（Huron & Margulis 2010 が Meyer 1956 をまとめた所）：Meyer は、Dewey の葛藤説（MacCurdy が直したもの）から、傾向が妨げられたときに情動が生まれると考えた。様式から学んだ規範のもとで、ある出来事は別の出来事を含意し、そこへ向かう傾向を生む。その傾向が妨げられると情動が生まれる。偽終止で主和音への解決が拒まれる例、ロンドで主題の戻りが遅れて緊張が生まれる例が挙げられる。
-
-**一次情報**：
-
-- Meyer, L. B. (1956). *Emotion and Meaning in Music*. University of Chicago Press。台帳に行がある（自動では取れない）。Internet Archive の写しは貸出の形（emotionmeaningin0000meye ほか）で、読んでいない。
-- Meyer, L. B. (1957). Meaning in music and information theory. *Journal of Aesthetics and Art Criticism* 15(4), 412–424. DOI 10.2307/427154（Crossref で書誌を確かめた）。JSTOR と Wiley で有料。原典を探す道具 で OA の写しは見つからなかった。
-- Huron, D. & Margulis, E. H. (2010). Musical expectancy and thrills. In Juslin & Sloboda (Eds.), *Handbook of Music and Emotion* (pp.575–604). Oxford University Press. DOI 10.1093/acprof:oso/9780199230143.003.0021（Crossref で書誌と頁を確かめた）。Ohio State の Huron の研究室のサイトに置かれた校正刷り（http://www.musiccog.ohio-state.edu/home/data/_uploaded/pdf/LabPublications%28DanEdit%29/Huron_Margulis_proofs.pdf ）を Wayback の記録（2017-07-05）で読んだ。PDF の 1 頁目が誌面の p.575 で、頁の下の組版の番号（「Ch-21.indd 575」）で対応を確かめた。誌面の頁は PDF の頁に 574 を足したもの。校正刷りなので、刊行版と文字が違う所があるかもしれない。
-- Egermann, H., Pearce, M. T., Wiggins, G. A. & McAdams, S. (2013). Probabilistic models of expectation violation predict psychophysiological emotional responses to live concert music. *Cognitive, Affective, & Behavioral Neuroscience* 13(3), 533–553. DOI 10.3758/s13415-013-0161-y（Crossref で確かめた）。台帳に行がある。McGill の研究室の頁の PDF（https://www.mcgill.ca/mpcl/files/mpcl/egermann_2013_cabn.pdf ）は、出版社の「Author's personal copy」（23 頁、誌面の頁番号が無い版）。頁は PDF の頁で控えた。
-
-**照合の状態**：Meyer 1956・1957 は未照合です。Meyer の主張は、Huron & Margulis（2010）の要約で読んだので二次資料のみ（Huron & Margulis 2010）です。Egermann ら（2013）は本文照合済です。
-
-**原典に書いてあること**：
-
-- Huron & Margulis（p.584）：Meyer は「conflict theory of emotions」から、情動は「the inhibition of tendency」から生まれると考えた。タバコを探して見つかる場面と、見つからない場面の比べ方が例。
-- Huron & Margulis（p.585）：Meyer は、期待が拒まれる場合のほかに、不確かさから生まれる「apprehension and anxiety」も挙げる。不確かさは、はっきりした期待が無いこと（なじみのない様式を聴くとき）か、互いに排し合う複数の期待が立つこと。期待がはっきり立って満たされる場合は情動が生まれない既定の場面で、そのような「banal music」はまれだとされる。
-- Huron & Margulis（p.584）：Meyer は、聴き手の反応を、聴き手でなく音楽そのものを調べて論じられるようにした。理想の有能な聴き手を置いたことで、心理の分析の難しさを避けた。
-- Egermann ら（PDF p.3 の要旨）：50 人の聴き手のライブのフルートの演奏会で、情報量の高い音、聴き手の予期しなかったという評定、情動の反応（主観の覚醒と自律神経の働き）の関係が予測どおり出た。
-- Egermann ら（PDF p.19）：とても予期しない区間では、覚醒の評定と皮膚の電気反応が上がり、心拍は下がった。とても予期した区間でも皮膚の電気反応は上がった。表情筋の筋電図には、どの分析でも反応が出なかった。結果は「corroborate parts of the theory proposed by Huron (2006)」。
-- Egermann ら（PDF p.20）：演奏会の場なので、参加者の振る舞いを統制しきれない。区間どうしが、予期の度合い以外の演奏の表現でも違うかもしれない。
-
-**対立・衝突・統合の読み**：Meyer の論は、Huron & Margulis の要約では、傾向とそれを妨げるものの「conflict」を情動の源に置いていて、衝突が欠かせない形になっています（二次資料による）。原典に書かれた至らない形は二つで、期待が満たされるだけで何も起きない形（banal）と、期待が立たない形（様式を知らない聴き手）です。互いに排し合う期待が並ぶ形は、Meyer では不確かさとして情動を生む側に置かれています。報告が縁に当てる「代替的継続可能性の並立」は、この不確かさの記述に近いかもしれませんが、Meyer 1956 の本文で確かめていません。Egermann らは、期待の違反が生理の反応と関わることを示しましたが、確かめたのは理論の一部で、表情には出なかったと書いています（研究の一線）。
-
-**旧報告から変わったこと**：
-
-| 旧報告の記述 | 判定 | 重さ | 中身 |
-|---|---|---|---|
-| 日本語版 94 行「構造対応が最も直接的な理論」、日本語版 84 行「最も堅い接続点」、日本語版 231 行「一次文献がプロセスの段階性を明示しており、5段階との全段階対応が堅く成立」 | 言い過ぎ | 中 | Meyer 1956 は読まれていない（台帳の「Meyer 1956」の行は 自動では取れない）。DR の「最強候補（🔴）」と退避版の Accept 🔴 から来ている。どの段に当たるかの判定は保留 |
-| 日本語版 100 行「Meyer自身が一次文献の中で明示しており…縁の定義…と直接合致」 | 未判定 | 中 | 「alternative continuations」の語は Meyer 1956 で確かめていない。DR 101 行前後の「遅延の瞬間に代替的継続可能性が立ち上がる」が出どころ |
-| 日本語版 96 行 Egermann et al. (2013)「ライブ演奏実験において期待違反と生理反応（皮膚電気反応・心拍数）の対応を実験的に確認」 | 一致 | ― | PDF p.3・p.19 と合う。ただし筋電図には反応が無く、予期した区間でも皮膚の電気反応が上がった（抜けとして下の行） |
-| 日本語版 96〜100 行（至らない形を書いていない） | 抜け | 中 | Meyer は、期待が満たされるだけの banal な場合と、期待が立たない場合を書いている（Huron & Margulis p.585 の要約）。報告は阻害→解決の一本の流れだけを書く |
-| 日本語版 96 行「聴取者は経験を既存の信念体系に統合します」 | 未判定 | 低 | DR の「信念体系の中へ"急速に適合させようとする"」が出どころ。Meyer 1956 で確かめていない |
-
-#### 3. 即興の情報処理（Pressing）
-
-**要旨**（報告による）：Pressing は即興を、出来事の生成・感覚の見張り・認知の表象・評価・次の行為の計画・次の行為・フィードバックの循環として書いた。この要旨は原典で確かめていません。
-
-**一次情報**：
-
-- Pressing, J. (1988). Improvisation: methods and models. In J. Sloboda (Ed.), *Generative Processes in Music* (pp.129–178). Oxford University Press。再刊の DOI 10.1093/acprof:oso/9780198508465.003.0007（Crossref は 2001 年の Oxford の電子版として返す）。台帳に行がある（自動では取れない）。OA の写しは見つからなかった。
-- Johnson-Laird, P. N. (2002). How jazz musicians improvise. *Music Perception* 19(3), 415–442. DOI 10.1525/mp.2002.19.3.415。有料。著者の Princeton のサイトの Wayback の一覧にも見つからなかった。
-- Limb, C. J. & Braun, A. R. (2008). Neural substrates of spontaneous musical performance: An fMRI study of jazz improvisation. *PLoS ONE* 3(2), e1679. DOI 10.1371/journal.pone.0001679。台帳に行がある。PLOS の PDF（9 頁。米国政府の職員の研究で、パブリックドメインの表示）。
-- 精読ノート：精読ノート「Limb 2008」。
-
-**照合の状態**：Pressing の章と Johnson-Laird（2002）は未照合です。Limb & Braun（2008）は本文照合済で、即興の脳の働きの実験です。Pressing のモデルを確かめた論文ではありません。
-
-**原典に書いてあること**（Limb & Braun）：
-
-- p.1（要旨）・p.2（方法）：プロのジャズのピアニスト 6 人で、覚えた型の演奏と比べ、即興では背外側前頭前野と外側眼窩野が広く働きを下げ、内側前頭前野（前頭極）が働きを上げた。自分を見張り、意識して演奏を制御する中心の働きが無いところで、内から動機づけられた振る舞いが広がると著者は読む。
-- p.4：外側の働きは自分の見張りと集中した注意を支え、その働きが下がると、焦点の緩い注意が、計画しない連想や突然の気づきを許すのかもしれない。他の分野では、集中と意識した見張りが「can inhibit spontaneity and impair performance」と示されている。
-
-**対立・衝突・統合の読み**：Limb & Braun が書くのは、見張る働きと内から湧く働きが逆向きに動く形で、見張りが強すぎると自発性が妨げられるという、片方が他方を抑える関係です（原典の読み）。報告の「誤差が修正対象ではなく次の創造の入力になる」は、この論文にも書かれていません。即興が破綻する形や、型の繰り返しに落ちる形は、読めた原典には書かれていません。
-
-**旧報告から変わったこと**：
-
-| 旧報告の記述 | 判定 | 重さ | 中身 |
-|---|---|---|---|
-| 日本語版 114 行「誤差が修正対象ではなく次の創造の入力になる点が即興の本質です」、英語版 81 行「error is taken up and incorporated」、プレゼン版 72 行 | 付け足し | 高 | Pressing の章で確かめていない。出どころは退避版 33 行の [P]。phase6 18 行はこの語を欠損駆動思考の旧い定義（「棄却される誤差を問いとして拾う態度」）と直接つなぎ、「即興演奏は欠損駆動思考の身体的実践」と書く。報告はつなぎの語を消して写している |
-| 日本語版 114 行「7ステップ循環」、日本語版 73 行「全5段階」 | 未判定 | 中 | Pressing の章で確かめていない。DR と退避版 32 行から来ている |
-| 日本語版 116 行「束から場への循環的回帰がPressingモデルに内在している点は…循環的であることの傍証」 | 言い過ぎ | 中 | 読んでいない原典を傍証に数えている。phase6 10 行の「強い傍証」から来ている |
-| 英語版 59 行 Pressing「Strong」、英語版 64 行 グルーヴの提唱者に「Pressing (2002)」 | 未判定（版の食い違い） | 低 | 日本語版 は「部分的な対応」。Pressing (2002) の書誌は確かめていない |
-
-#### 8. Tonal Pitch Space（Lerdahl）
-
-**要旨**（報告による）：音高・和音・調・地域の層にわたる距離の空間を定め、音楽の緊張を距離の関数として量にするモデル。この要旨は原典で確かめていません。
-
-**一次情報**：
-
-- Lerdahl, F. (2001). *Tonal Pitch Space*. Oxford University Press。台帳に行が無い。
-- Lerdahl, F. (1988). Tonal pitch space. *Music Perception* 5(3), 315–349. DOI 10.2307/40285402。Lerdahl, F. & Krumhansl, C. L. (2007). Modeling tonal tension. *Music Perception* 24(4), 329–366. DOI 10.1525/mp.2007.24.4.329。どちらも Crossref で書誌を確かめたが、有料。Cornell の二つのドメインの Wayback の PDF の一覧に、題の語の合う写しは無かった。Columbia の頁の一覧は、引いたときに Internet Archive が「Temporarily Offline」を返した。
-
-**照合の状態**：未照合（書籍と有料）です。
-
-**対立・衝突・統合の読み**：原典を読めていないので書きません。報告は、TPS を「空間的モデル」と「時間的プロセス」の記述水準の違いで「限定的」としています（日本語版 158 行）。これは原典の中身ではなく、調べた跡（phase5 97 行・phase6 の「分析生成 vs 存在生成」）の分け方です。
-
-**旧報告から変わったこと**：
-
-| 旧報告の記述 | 判定 | 重さ | 中身 |
-|---|---|---|---|
-| 日本語版 154 行「音高・和音・調・地域の4層」「同じ距離概念が異なるスケールで再帰的に適用」 | 未判定 | 低 | 原典で確かめていない |
-| 日本語版 156〜158 行「事後的に分析するモデル…プロセス理論ではありません」「直接的な構造対応は限定的」 | 未判定 | 中 | 「分析生成と存在生成」の区別は phase5・phase7（89 行）と退避版 17 行の方法の語で、原典の主張ではない。緊張と解決を扱う論を、記述の水準を理由に外に置いている |
-| 英語版 65 行の提唱者「Lerdahl & Jackendoff (1983)」を足す | 未判定（版の食い違い） | 低 | 日本語版 は Lerdahl (2001) だけ |
-
-#### 10. 生態学的音楽知覚（Clarke）
-
-**要旨**（報告による）：Gibson の生態学的知覚論を音楽に当て、聴き手と音楽を分けず、音楽の環境のアフォーダンスを直接知覚するとする。この要旨は原典で確かめていません。Gibson のアフォーダンスは、心理学の記録（心理学の記録の 5）でも未照合です。
-
-**一次情報**：
-
-- Clarke, E. F. (2005). *Ways of Listening: An Ecological Approach to the Perception of Musical Meaning*. Oxford University Press. DOI 10.1093/acprof:oso/9780195151947.001.0001。台帳に行が無い。OA の写しは見つからなかった。
-- Windsor, W. L. & de Bézenac, C. (2012). Music and affordances. *Musicae Scientiae* 16(1), 102–120. DOI 10.1177/1029864911435734。White Rose Research Online の行（https://eprints.whiterose.ac.uk/75863/ ）は、本文のファイルが公開されていない（restricted）。
-
-**照合の状態**：未照合（書籍）です。
-
-**対立・衝突・統合の読み**：原典を読めていないので書きません。
-
-**旧報告から変わったこと**：
-
-| 旧報告の記述 | 判定 | 重さ | 中身 |
-|---|---|---|---|
-| 日本語版 172 行「『有機体-環境結合系』という前提が5段階モデルの非二元的理解と共鳴」、日本語版 174 行「5段階の場（主客未分の全体性）から始まるプロセスと構造的に一致」 | 付け足し | 高 | 原典を読まずに、5段階の側の語（非二元・主客未分）を Clarke に重ねている（writing §7-3・§7-5）。出どころは退避版の CHK-A（非二元性）の欄（50・91・125・168・223・281 行、486 行「主客非分離」）と phase6 168 行 |
-| 日本語版 170 行「Clarkeの理論は離散的な『段階』モデルを明示的に批判」、日本語版 221 行 | 未判定 | 中 | 原典で確かめていない。退避版 493 行の「学び」から来ている |
-| 日本語版 203〜205 行「情報処理的記述と生態学的記述の両方から対応が成立…5段階が特定の認識論に依存しない構造的記述である可能性」 | 付け足し | 中 | 原典の主張ではない。phase6 199 行と 243 行の構成。対応を両方に見つけたことを、5段階の側の性質に格上げしている |
