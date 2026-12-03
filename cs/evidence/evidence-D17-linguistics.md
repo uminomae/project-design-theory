@@ -18,32 +18,34 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D17-lingu
 
 調べた論は 11 です。
 
-本文を読めた論は 10 で、一面の表に並べています。本文を読めなかった論は 1（語用論の推論と意味の変化）で、表の下に分け、論の数に入れていません。
+本文を読めた論は 10 で、一面の表に並べています。
 
-10 のうち 9 つ（構文の創発・反復学習・音変化・臨界期・最適性理論・クレオール形成・言語相対性・弁別素性・文法化）は、その論の原典を本文で読みました。残る一つのニカラグア手話の論は、原典は要旨までですが、新しい手話が生まれる論の一つの事例（ベドウィンの手話。Sandler ら 2005）を提唱者の本文で読めたので、表に並べています。文法化の語の出どころの Meillet (1912) は Internet Archive のイリノイ大学の蔵書の走査で、臨界期の Johnson & Newport (1989) は Wayback Machine の記録で読みました。文法化の Haspelmath（1999）は、Zenodo の写しで本文まで読みましたが、上げた人が著者と確かめられないので未照合と書いています。語用論は書籍と書籍の章だけで、本文に当たれませんでした。
+この記録に置くのは、原典の本文を、無料で読める写しか手元の PDF で読めた論だけです。本文に当たれなかった一つの論（語用論の推論と意味の変化）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。
+
+この調査は、中心の問いと似た構造を書いている論を探すものです。似ていない論も多くあるはずですが、それがどれだけあるかは調べていません。ここに並ぶ論の数は、分野全体に対する割合ではありません。中心の問いに当たらない論は、該当しないものとして調査の対象から外しています（pjdhiro 2026-12-03）。
+
+一次情報に挙げるのは、無料で読める写し（公開の URL）か手元の PDF があるものだけです。有料で読めなかった文献と、読んでいない書籍は挙げません（pjdhiro 2026-12-03）。
+
+10 のうち 9 つ（構文の創発・反復学習・音変化・臨界期・最適性理論・クレオール形成・言語相対性・弁別素性・文法化）は、その論の原典を本文で読みました。残る一つのニカラグア手話の論は、原典は要旨までですが、新しい手話が生まれる論の一つの事例（ベドウィンの手話。Sandler ら 2005）を提唱者の本文で読めたので、表に並べています。文法化の語の出どころの Meillet (1912) は Internet Archive のイリノイ大学の蔵書の走査で、臨界期の Johnson & Newport (1989) は Wayback Machine の記録で読みました。文法化の Haspelmath（1999）は、Zenodo の写しで本文まで読みましたが、上げた人が著者と確かめられないので未照合と書いています。
 
 論ごとの節の「旧報告から変わったこと」は、旧報告のどの記述が、原典と照らしてどう変わったかの控えです。判定は、一致・言い過ぎ・取り違え・帰属違い・付け足し・抜け・未判定で書きます。「抜け」は、原典にある衝突や至らない形を旧報告が落としていることです。日本語版・英語版・プレゼン版は旧報告の三つの版で、行の番号はその版の行です。「退避版」は 2026-04-07 までのこの分野の記録、「調べた跡」（phase5〜7）は旧報告を作る途中で LLM が出した下書き、「DR」は 2026-02 に LLM にさせた下調べを指します。どれも今は入口から外してあり、この記録の根拠にはしていません。
 
 ## 一面の表
 
-照合の状態は調べ方の規約 §3 の四つで書きます。論の微細さは、その論が見ている単位の大きさです。ページ（ページの無い原典は節）は、論ごとの節に控えました。この表には、提唱者か同じ論の著者の本文を読めた論だけを置き、本文を読めなかった論は表の下に分けています。番号は論ごとの節の番号です。各行の「対立」「衝突」は原典の構造で、それを対立・衝突・統合と呼ぶのは Claude の読み替えです。
+照合の状態は調べ方の規約 §3 の四つで書きます。論の微細さは、その論が見ている単位の大きさです。ページ（ページの無い原典は節）は、論ごとの節に控えました。この表には、提唱者か同じ論の著者の本文を読めた論だけを置いています。番号は論ごとの節の番号です。各行の「対立」「衝突」は原典の構造で、それを対立・衝突・統合と呼ぶのは Claude の読み替えです。
 
 | 論 | 対立 | 衝突 | 統合／新たな安定、または統合に至らずにどう終わったか | 論の微細さ | 照合の状態 |
 |---|---|---|---|---|---|
 | 1. ニカラグア手話の出現（Senghas ら 2004）と、ベドウィンの手話（Sandler ら 2005） | 要旨からは読めない。周りの話し言葉の身ぶりと、子どもが分けて組み直す表現 | 要旨からは読めない | 子どもが出来事を要素に分け、階層に組み、後の学年がそれを広げて、身ぶりの形から言語の体系に変えた（要旨）。ベドウィンの手話では、一世代のうちに語順が定まった。至らない形として、Sandler らはマーサズ・ヴィニヤードの手話が一世紀ほど前に消えたと書く | 学年（コホート）・一つの村の三世代 | 要旨照合済（Senghas ら 2004）・本文照合済（Sandler ら 2005。別の手話） |
-| 2. 構文の創発（用法基盤。Bybee 2006） | 古くからの頻度の高い形と、新しく生産的な形 | 新しい形の圧力。低い頻度の語は規則の形に作り直され（weep→weeped）、高い頻度の語は逆らう | 高い頻度の例は古い形を長く保つ。古い否定（no-negation）は高い頻度の言い回しに残り、新しい否定（not-negation）が広がる。片方が広がり、もう片方が限られた所に残る形 | 一つの語・言い回しから、数世紀の英語まで | 本文照合済（Bybee 2006。著者の学科のサイト）・未照合（書籍。Tomasello 2003・Goldberg 1995） |
+| 2. 構文の創発（用法基盤。Bybee 2006） | 古くからの頻度の高い形と、新しく生産的な形 | 新しい形の圧力。低い頻度の語は規則の形に作り直され（weep→weeped）、高い頻度の語は逆らう | 高い頻度の例は古い形を長く保つ。古い否定（no-negation）は高い頻度の言い回しに残り、新しい否定（not-negation）が広がる。片方が広がり、もう片方が限られた所に残る形 | 一つの語・言い回しから、数世紀の英語まで | 本文照合済（Bybee 2006。著者の学科のサイト） |
 | 3. 反復学習（Kirby ら 2008・2015。Beckner ら 2017・Raviv ら 2020） | 学びやすさ（圧縮）と、伝わりやすさ（表現力） | 学ぶ圧力だけでは、曖昧さが増えて語の数が 27 から 2〜5 に減る。伝える圧力だけでは、丸ごとの覚えにくい言語になる | 二つがそろうと、部分を組み合わせる構造が出る。至らない形として、退化した言語（2008 の実験 1）と丸ごとの言語が書かれている。後の追試では、組み合わせの度合いが上がったあと下がる・頭打ちになる（Beckner ら 2017）、ネットワークの形の効果は出ない（Raviv ら 2020） | 実験室の 10 世代の連鎖・小さな集団 | 本文照合済（PMC の HTML・機関リポジトリの写し） |
-| 4. 文法化（Meillet 1912・Haspelmath 1999） | 話し手の目立とうとする言い方（extravagance）と、使われるほど縮む形。伝統の説明では、省力と分かりやすさ | 頻度が上がると形が縮み、新しい言い方がまた入る（Gabelentz の循環として紹介され、Haspelmath は不可逆の説明としては退ける） | 文法化はほぼ戻らない。戻す力（anti-extravagance）が無いため。逆向きの例はとても少ない。不可逆を疑う側（Newmeyer 1998）の反例の一覧にも触れる | 一つの語から言語の歴史まで | 本文照合済（Meillet 1912。イリノイ大学の蔵書の走査の OCR の文字で読んだ。追記 2026-11-09）。Haspelmath 1999 は未照合（上げた人の分からない写しで読んだ。Zenodo）、Hopper & Traugott 2003 は未照合（書籍） |
+| 4. 文法化（Meillet 1912・Haspelmath 1999） | 話し手の目立とうとする言い方（extravagance）と、使われるほど縮む形。伝統の説明では、省力と分かりやすさ | 頻度が上がると形が縮み、新しい言い方がまた入る（Gabelentz の循環として紹介され、Haspelmath は不可逆の説明としては退ける） | 文法化はほぼ戻らない。戻す力（anti-extravagance）が無いため。逆向きの例はとても少ない。不可逆を疑う側（Newmeyer 1998）の反例の一覧にも触れる | 一つの語から言語の歴史まで | 本文照合済（Meillet 1912。イリノイ大学の蔵書の走査の OCR の文字で読んだ。追記 2026-11-09）。Haspelmath 1999 は未照合（上げた人の分からない写しで読んだ。Zenodo） |
 | 5. 音変化の広がり（Weinreich, Labov & Herzog 1968） | 共同体の中で共にある、言い方のばらつき。言語の構造と社会の構造 | ある下位集団で広がった形が社会の意味を帯び、評価される。新しい集団が入って、進行中の変化を読み替える | 変化が終わると、ばらつきは定数になり、社会の意味を失い、ばらつきの片方が選ばれる（片方の勝利）。至らない形として、ほかの共同体に広がると構造が失われる（Labov 2007 の要旨）、競う変化で取り残される語（Wang 1969 の要旨） | 話者・下位集団・共同体・数世代 | 本文照合済（UT Austin の公開の全文。頁は節で控えた） |
 | 7. 臨界期（Lenneberg 1969・Hartshorne ら 2018） | 学ぶ力の成熟と、入力に触れる時期 | 早い十代を過ぎると、損傷から言語が戻る力が失われ、外国語の訛りと母語の干渉を越えにくくなる | 窓の中では言語が自然に身に付く。至らない形として、窓を過ぎた損傷は言語を永く損なう（Lenneberg）。文法を学ぶ力は 17.4 歳ごろまで保たれ、そのあと下がり続ける。母語話者並みに届くのは、それよりかなり前に始めた人（Hartshorne ら） | 一人の生涯。66 万 9498 人の集まり | 本文照合済（授業用の写し・著者のサイトの写し） |
 | 8. 最適性理論（Prince & Smolensky 1993／ROA 版 2002） | 普遍の制約どうし。出力の形を整える制約（有標性）と、入力を保つ制約（忠実性） | 制約は「highly conflicting」で、ほとんどの入力で、どの候補も多くの制約を破る | 制約の順位（厳密な支配）が衝突を解き、最も調和の高い候補が出力になる。言語の違いは順位の違い。破られた制約は消えずに残る | 一つの語の音節から、言語の類型まで | 本文照合済（著者版。ROA-537） |
-| 9. クレオール形成（Bickerton 1981・2016 年の再刊） | 構造の乏しいピジンと、子どもが持つ文法のしくみ（bioprogram）。親の言語（基層） | 伝達が大きく途切れた接触の場。前の世代の言葉に証拠の無い規則を、最初のクレオールの世代が作る | クレオールは一世代で、子どもが作る（Bickerton の説）。至らない形として、移民の大人の世代のピジンは限られ、ばらついたまま残る。Thomason & Kaufman（1988）は未照合 | 移民の世代と、その子の世代 | 本文照合済（Language Science Press の CC BY の再刊）・未照合（書籍。Thomason & Kaufman 1988） |
+| 9. クレオール形成（Bickerton 1981・2016 年の再刊） | 構造の乏しいピジンと、子どもが持つ文法のしくみ（bioprogram）。親の言語（基層） | 伝達が大きく途切れた接触の場。前の世代の言葉に証拠の無い規則を、最初のクレオールの世代が作る | クレオールは一世代で、子どもが作る（Bickerton の説）。至らない形として、移民の大人の世代のピジンは限られ、ばらついたまま残る | 移民の世代と、その子の世代 | 本文照合済（Language Science Press の CC BY の再刊） |
 | 10. 言語相対性（Boroditsky 2001・Winawer ら 2007） | 話す言語の分け方（時間の縦と横、青の二つの語）と、言語によらない知覚や推論 | ― | 言語の分け方が、判断の速さに差を生む。ただし、色の効果は言葉を使う課題を同時にすると消える（Winawer ら）。時間の効果は、英語の話者に縦の言い方を教えると同じ偏りが出る（Boroditsky）。至らない形として、Boroditsky 2001 は追試で再現されなかったと題に書く論文が二つある（January & Kako 2007・Chen 2007。書誌のみ） | 一人の判断の数百ミリ秒 | 本文照合済（著者のサイトの写し・PMC の HTML） |
 | 11. 弁別素性の二項対立（Jakobson & Halle 1956） | 一つの素性の二つの極（低い音と高い音、有声と無声） | 聞き手は素性ごとに「yes-no decision」を迫られる | 二項の対立が音の体系を組む。至らない形として、失語では、子どもが身に付けた順と逆の順で区別が失われ、回復は身に付けた順に進む | 一つの音素から、世界の言語の音の体系まで | 本文照合済（著者 Halle の MIT の頁の写し） |
-
-本文を読めなかった論（1）は、表に並べず、論の数に入れていません。読めた範囲と読めなかった理由は、論ごとの節の最後の「本文を読めなかった論」に書いています。
-
-- 6\. 語用論の推論と意味の変化（Grice 1975・Sperber & Wilson 1986・Horn 1984）：未照合（書籍）
 
 ## 論ごとの節
 
@@ -86,10 +88,9 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D17-lingu
 **一次情報**：
 
 - Bybee, J. (2006). From usage to grammar: The mind's response to repetition. *Language* 82(4), 711–733. DOI 10.1353/lan.2006.0186（Crossref で書誌を確かめた）。ニューメキシコ大学の言語学科のサイトの写し（https://ling.unm.edu/assets/documents/bybee2006fromusage.pdf ）。先頭が %PDF で、題と著者を確かめた。誌面の頁番号がある。台帳に行は無い。読んだ頁：p.711・p.715・pp.728–729。
-- Tomasello, M. (2003). *Constructing a Language*. Harvard UP、Goldberg, A. E. (1995). *Constructions*. Chicago UP は書籍で、開ける版を探していない。Goldberg (2003) *TiCS* 7(5), 219–224（DOI 10.1016/S1364-6613(03)00080-9）は、著者の Princeton の頁に PDF が見つからず、著者が許したポルトガル語訳がリオグランデ・ド・スル連邦大学の機関リポジトリ（https://lume.ufrgs.br/bitstream/10183/249233/1/000987282.pdf ）にあるが、接続できなかった（SSL の誤り）。
 - Bybee & Beckner (2010) は、報告が引くが、書誌を確かめていない。
 
-**照合の状態**：Bybee 2006 は本文照合済（著者の学科のサイトの写し）。Tomasello と Goldberg は未照合（書籍）。
+**照合の状態**：Bybee 2006 は本文照合済（著者の学科のサイトの写し）。
 
 **原典に書いてあること**：
 
@@ -156,11 +157,9 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D17-lingu
 **一次情報**：
 
 - Haspelmath, M. (1999). Why is grammaticalization irreversible? *Linguistics* 37(6), 1043–1068. DOI 10.1515/ling.37.6.1043（Crossref で書誌を確かめた）。Zenodo の記録 571365（https://zenodo.org/records/571365 ）の PDF。誌面の組みで、頁番号がある。Zenodo の記録の作者は Haspelmath で、ライセンスは CC BY 4.0 と表示されている。上げたアカウントは Haspelmath を第一著者とする記録を 9 件持つが、著者本人かは確かめられなかった。読んだ頁：p.1043・p.1048・pp.1050–1052。
-- Hopper, P. J. & Traugott, E. C. (2003). *Grammaticalization*. 2nd ed. CUP（台帳に行がある）。書籍。Traugott (1989) *Language* 65(1), 31–55は JSTOR の壁。Meillet (1912)「L'évolution des formes grammaticales」は、はじめの照合の日は Internet Archive が「Temporarily Offline」で探せなかった。
 - 追記（2026-11-09）：Meillet, A. (1912). L'évolution des formes grammaticales. *Scientia* 12, n° 26（再録：*Linguistique historique et linguistique générale*. Paris: Champion, 1921, pp.130–148）。台帳に行がある。Internet Archive の資料 linguistiquehist00meil（https://archive.org/details/linguistiquehist00meil 。イリノイ大学アーバナ・シャンペーン校の蔵書の走査。著者は 1936 年没）の OCR の文字（`_djvu.txt`）で読んだ。初出の書誌は、再録の p.130 の脚注（「Scientia (Rivista di scienza), vol. XII (1912), n° XXVI, 6」）による。読んだ頁：p.130〜131・p.133・pp.140–141（頁は OCR の文字の頁の頭の番号で数えた）。
-- 不可逆を疑う側の Newmeyer (2001)・Campbell (2001)（*Language Sciences* 23）は、Elsevier の壁の見込みで、試していない。
 
-**照合の状態**：本文照合済（Meillet 1912。OCR の文字で読んだ。追記 2026-11-09）。Haspelmath 1999 は未照合で、上げた人の分からない写しで本文を読み、上の頁を控えました（調べ方の計画と規約「規約で決めたこと」2026-11-09 複雑系科学の行）。Hopper & Traugott は未照合（書籍）。不可逆をめぐる議論は Haspelmath の側だけで読んでいて、Meillet で確かめたのは、語の出どころと、弱まりと足し直しのくり返しです。
+**照合の状態**：本文照合済（Meillet 1912。OCR の文字で読んだ。追記 2026-11-09）。Haspelmath 1999 は未照合で、上げた人の分からない写しで本文を読み、上の頁を控えました（調べ方の計画と規約「規約で決めたこと」2026-11-09 複雑系科学の行）。不可逆をめぐる議論は Haspelmath の側だけで読んでいて、Meillet で確かめたのは、語の出どころと、弱まりと足し直しのくり返しです。
 
 **原典に書いてあること**（誌面の頁）：
 
@@ -191,10 +190,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D17-lingu
 - Weinreich, U., Labov, W. & Herzog, M. I. (1968). Empirical foundations for a theory of language change. In W. P. Lehmann & Y. Malkiel (Eds.), *Directions for Historical Linguistics* (pp.97–195). University of Texas Press。テキサス大学オースティン校の Linguistics Research Center の公開の全文（https://lrc.la.utexas.edu/books/directions/5-weinreich ）。HTML で、誌面の頁番号が無い。節の名前で控えた：§1（冒頭）・§3.4「The Evaluation Problem」「The Actuation Problem」・§3.5「Some General Principles for the Study of Language Change」。台帳に行は無い。
 - Labov, W. (2007). Transmission and diffusion. *Language* 83(2), 344–387. DOI 10.1353/lan.2007.0082。著者のペンシルベニア大学の頁（https://www.ling.upenn.edu/~wlabov/Papers/TD.html ）は 403 を返した。Internet Archive はその日落ちていた。要旨は OpenAlex で読んだ。
 - Wang, W. S.-Y. (1969). Competing changes as a cause of residue. *Language* 45(1), 9–25. DOI 10.2307/411748、Labov, W. (1981). Resolving the Neogrammarian controversy. *Language* 57(2), 267–308. DOI 10.2307/413692。どちらも JSTOR の壁。要旨は OpenAlex で読んだ。
-- Labov, W. (1963). The social motivation of a sound change. *Word* 19(3), 273–309. DOI 10.1080/00437956.1963.11659799。Taylor & Francis で、試していない。
-- Labov (1994・2001)『Principles of Linguistic Change』（台帳に行がある）は書籍。
 
-**照合の状態**：Weinreich, Labov & Herzog 1968 は本文照合済（UT Austin の公開の全文。頁は節で控えた）。Labov 2007・Wang 1969・Labov 1981 は要旨照合済。Labov 1994・2001 は未照合（書籍）。
+**照合の状態**：Weinreich, Labov & Herzog 1968 は本文照合済（UT Austin の公開の全文。頁は節で控えた）。Labov 2007・Wang 1969・Labov 1981 は要旨照合済。
 
 **原典に書いてあること**：
 
@@ -229,7 +226,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D17-lingu
 - Johnson, J. S. & Newport, E. L. (1989). *Cognitive Psychology* 21(1), 60–99。台帳の UT Dallas の授業の頁の URL は、別の案内の頁（atlas.utdallas.edu）に飛ばされた。Internet Archive はその日落ちていた。追記（2026-11-09）：Wayback Machine の記録（2026-04-11 の取得。https://web.archive.org/web/20260411195607/https://personal.utdallas.edu/~assmann/hcs6367/johnson_newport89.pdf ）で取れた。UT Dallas の授業の頁の写し（権利は未確認）で、誌面の走査。PDF の頁に 59 を足すと誌面の頁（表 3 の頁の頭の「78」で確かめた）。読んだ頁：p.60（要旨）・p.78。
 - Newport, E. L. (1990). Maturational constraints on language learning. *Cognitive Science* 14(1), 11–28. DOI 10.1207/s15516709cog1401_2。要旨は OpenAlex で読んだ。Mayberry, Lock & Kazmi (2002) *Nature* 417, 38 は壁。
 
-**照合の状態**：Lenneberg 1969 は本文照合済（授業用の写し。台帳による）。Hartshorne ら 2018 は本文照合済（著者のサイトの写し）。Newport 1990 は要旨照合済。Johnson & Newport 1989 は本文照合済（授業用の写しの Wayback の記録。追記 2026-11-09）。Lenneberg 1967 の書籍は未照合。
+**照合の状態**：Lenneberg 1969 は本文照合済（授業用の写し。台帳による）。Hartshorne ら 2018 は本文照合済（著者のサイトの写し）。Newport 1990 は要旨照合済。Johnson & Newport 1989 は本文照合済（授業用の写しの Wayback の記録。追記 2026-11-09）。
 
 **原典に書いてあること**：
 
@@ -291,10 +288,9 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D17-lingu
 **一次情報**：
 
 - Bickerton, D. (1981/2016). *Roots of Language*（Classics in Linguistics 3）. Berlin: Language Science Press. DOI 10.17169/langsci.b91.109。CC BY 4.0。初版は 1981 年の Karoma。台帳に行がある（台帳の書誌は Karoma で、手元の PDF は 2016 年の再刊）。読んだ頁：pp.vii–ix（2016 年の序文）・p.1・p.9・p.11・p.17。
-- Thomason, S. G. & Kaufman, T. (1988). *Language Contact, Creolization, and Genetic Linguistics*. UC Press（台帳に行がある）。de Gruyter の再刊（DOI 10.1525/9780520912793）は前付けだけが公開。OA の版は見つからなかった。
 - DeGraff, M. (2003). Against Creole exceptionalism. *Language* 79(2), 391–410. DOI 10.1353/lan.2003.0114。著者の MIT の頁に PDF は見つからなかった。OpenAlex が要旨の欄に載せる冒頭の文だけを読んだ。McWhorter (2001) は試していない。
 
-**照合の状態**：Bickerton は本文照合済（Language Science Press の CC BY の再刊）。Thomason & Kaufman は未照合（書籍）。DeGraff 2003 は要旨照合済（OpenAlex の冒頭の文）。
+**照合の状態**：Bickerton は本文照合済（Language Science Press の CC BY の再刊）。DeGraff 2003 は要旨照合済（OpenAlex の冒頭の文）。
 
 **原典に書いてあること**：
 
@@ -326,10 +322,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D17-lingu
 
 - Boroditsky, L. (2001). Does language shape thought?: Mandarin and English speakers' conceptions of time. *Cognitive Psychology* 43(1), 1–22. DOI 10.1006/cogp.2001.0748。著者のサイトの写し（https://lera.ucsd.edu/papers/mandarin.pdf ）。出版社の版で、誌面の頁がある。読んだ頁：p.1・p.3。
 - Winawer, J., Witthoft, N., Frank, M. C., Wu, L., Wade, A. R. & Boroditsky, L. (2007). Russian blues reveal effects of language on color discrimination. *PNAS* 104(19), 7780–7785. DOI 10.1073/pnas.0701644104。PMC1876524 の記事の頁（HTML）。節で控えた：Abstract。
-- January, D. & Kako, E. (2007). Re-evaluating evidence for linguistic relativity: Reply to Boroditsky (2001). *Cognition* 104(2), 417–426. DOI 10.1016/j.cognition.2006.07.008、Chen, J.-Y. (2007). Do Chinese and English speakers think about time differently? Failure of replicating Boroditsky (2001). *Cognition* 104(2), 427–436. DOI 10.1016/j.cognition.2006.09.012。どちらも Crossref で書誌だけ確かめた。OA の版は見つからず、OpenAlex に要旨も無かった。
-- Slobin (1996)・Whorf (1940)・Regier & Kay (2009) は試していない。
 
-**照合の状態**：Boroditsky 2001 は本文照合済（著者のサイトの写し）。Winawer ら 2007 は本文照合済（PMC。要旨の節）。January & Kako 2007 と Chen 2007 は未照合（書誌だけ）。
+**照合の状態**：Boroditsky 2001 は本文照合済（著者のサイトの写し）。Winawer ら 2007 は本文照合済（PMC。要旨の節）。
 
 **原典に書いてあること**：
 
@@ -364,26 +358,3 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D17-lingu
 **対立・衝突・統合の読み**：原典は、二項の対立を音の体系の芯に置き、体系が壊れる順（失語）と育つ順（子ども）を同じ法則の両側として書いています。壊れる形が過程の外でなく、同じ法則の中に置かれています。二項の対立を「衝突」と読むかは Claude の読み替えで、原典は選ぶことと区別を書いていて、ぶつかり合いは書いていません。報告には入っていない論で、本文に当たれて、壊れる形をはっきり書いているので足しました（README「調査の手順」1）。
 
 **旧報告から変わったこと**：報告に無い論です。直すことはありません。
-
-### 本文を読めなかった論
-
-提唱者か同じ論の著者の本文に当たれなかった論です。一面の表には並べず、分野の論の数にも入れていません。書いてあるのは、読めた範囲（要旨・二次資料・権利の分からない写しの頁など）と、読めなかった理由です。本文を読めたら、表に戻します。
-
-#### 6. 語用論の推論と意味の変化
-
-**一次情報**：
-
-- Grice, H. P. (1975). Logic and conversation. In P. Cole & J. L. Morgan (Eds.), *Syntax and Semantics 3: Speech Acts* (pp.41–58). Academic Press。パーズマーニ・ペーテル・カトリック大学のサイトの写しの URL は 404 を返した。
-- Sperber, D. & Wilson, D. (1986). *Relevance*. Blackwell（書籍）。Wilson & Sperber (2004) は Horn & Ward 編『The Handbook of Pragmatics』の章。著者のサイトは探していない。
-- Horn, L. R. (1984). Toward a new taxonomy for pragmatic inference: Q-based and R-based implicature. In D. Schiffrin (Ed.), *Meaning, Form, and Use in Context* (GURT '84). Georgetown UP。頁は pp.11–42 と pp.11–48 の二つが流布している。Georgetown のリポジトリでは見つけていない。
-- Traugott & Dasher (2002) は書籍。
-
-**照合の状態**：未照合（書籍）。
-
-**旧報告から変わったこと**：
-
-| 旧報告の記述 | 判定 | 重さ | 中身 |
-|---|---|---|---|
-| 日本語版 150 行 Grice の協調の原則と四つの格率、Sperber & Wilson の関連性 | 未判定 | 中 | 未照合 |
-| 日本語版 152〜154 行「格率からの逸脱が推論を生む→推論の反復が意味を固定する」 | 未判定 | 中 | 未照合。報告は話し手の省力と聞き手の分かりやすさの兼ね合い（Horn の Q と R）に触れていない。Horn 1984 は題そのものが二つの原理の分け方で、本文に当たれれば兼ね合いを確かめられる |
-| 日本語版 79 行「部分的な対応」、英語版 58 行「Partial, but strong」、プレゼン版 51 行「部分的な対応」 | 未判定（版の食い違い） | 低 | 英語版 だけが強めている |
