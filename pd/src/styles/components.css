@@ -258,6 +258,16 @@
     margin: 0;
 }
 
+/* 見出し（仕組み・注意）。一語だけなので太字で箇条と分ける */
+.site-search__how-pop > p {
+    margin: 0 0 0.3rem;
+    font-weight: 600;
+}
+
+.site-search__how-pop ul + p {
+    margin-top: 0.9rem;
+}
+
 .site-search__how-pop::backdrop {
     background: rgba(0, 0, 0, 0.2);
 }

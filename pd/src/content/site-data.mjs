@@ -152,7 +152,7 @@ export const TRANSLATIONS = {
     "search.account": "claude.ai が新しいタブで開き、Claude がこのサイトを読んで答えます（アカウントが要ります）。",
     "search.how.summary": "押すと何が起きるか",
     "search.how.body":
-      "<p>作り手を信じなくても、仕組みで決まっていること：</p><ul><li>このサイトは静的なページで、問いや答えを受け取る仕組みがありません。</li><li>このページから、claude.ai のタブの中身（答え・アカウント）は読めません。</li><li>問いは入力欄に入るだけで、送るのはあなたです。</li></ul><p>保証されないこと：</p><ul><li>問いの文面とサイトの中身は作り手が書いたもので、Claude への指示を紛れ込ませることもできます。送る前に問いを読み、答えをうのみにしないでください。</li><li>script は<a href=\"https://github.com/uminomae/project-design-theory\">公開のソース</a>で確かめられます。アクセス数の計測に Google アナリティクスを使っています（問いは送りません）。</li></ul>",
+      "<p>仕組み</p><ul><li>このサイトは静的なページで、問いや答えを受け取る仕組みがありません。</li><li>このページから、claude.ai のタブの中身（答え・アカウント）は読めません。</li><li>問いは入力欄に入るだけで、送るのはあなたです。</li></ul><p>注意</p><ul><li>問いの文面とサイトの中身は作り手が書いたもので、Claude への指示を紛れ込ませることもできます。送る前に問いを読み、答えをうのみにしないでください。</li><li>script は<a href=\"https://github.com/uminomae/project-design-theory\">公開のソース</a>で確かめられます。アクセス数の計測に Google アナリティクスを使っています（問いは送りません）。</li></ul>",
     "hero.aiDisclaimer": "AIが執筆しているため間違いがある場合があります。",
     "hero.aboutAria": "このサイトについて",
     "toc.title": "目次",
@@ -461,7 +461,7 @@ export const TRANSLATIONS = {
     "search.account": "Opens claude.ai in a new tab, where Claude answers by reading this site (account needed).",
     "search.how.summary": "What happens when you press it",
     "search.how.body":
-      "<p>Fixed by how the systems work, without trusting the author:</p><ul><li>This site is static pages, with nothing that can receive your question or the answer.</li><li>This page cannot read the claude.ai tab (the answer or your account).</li><li>The question only goes into the input box; you are the one who sends it.</li></ul><p>Not guaranteed:</p><ul><li>The question and the site's pages are written by the author, who could slip instructions to Claude into them. Read the question before sending, and do not take the answer on trust.</li><li>You can check the scripts in <a href=\"https://github.com/uminomae/project-design-theory\">the public source</a>. Google Analytics counts visits (your question is not sent).</li></ul>",
+      "<p>How it works</p><ul><li>This site is static pages, with nothing that can receive your question or the answer.</li><li>This page cannot read the claude.ai tab (the answer or your account).</li><li>The question only goes into the input box; you are the one who sends it.</li></ul><p>Caution</p><ul><li>The question and the site's pages are written by the author, who could slip instructions to Claude into them. Read the question before sending, and do not take the answer on trust.</li><li>You can check the scripts in <a href=\"https://github.com/uminomae/project-design-theory\">the public source</a>. Google Analytics counts visits (your question is not sent).</li></ul>",
     "hero.aiDisclaimer": "Written by AI, so it may contain errors.",
     "hero.aboutAria": "About this site",
     "toc.title": "Contents",
