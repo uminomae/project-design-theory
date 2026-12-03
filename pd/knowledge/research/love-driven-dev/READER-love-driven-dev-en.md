@@ -1710,9 +1710,7 @@ pjdhiro has likened the stability felt beyond metacognition to the umbilical cor
 
 <a id="ldd-love-like"></a><strong>pjdhiro's image (translated by Claude):</strong>As an expression I used the analogy of the umbilical cord and the mother, but a fetus probably does not recognize that there is a mother in the first place. In the same way, the field or the great ocean is something one does not know.
 
-pjdhiro has used many analogies: gravity; the sea, waves and vortices; a field made of grains; the umbilical cord; the wormhole. The analogy of gravity shows that an unmoving center moves everything around it, and that from inside, its distortion cannot be seen. The analogy of the sea, waves and vortices shows that it is the vortex that gets a name, and that vortices are continuous with waves, and waves with the sea. Each analogy is one aspect of what it points to, and what the field or the great ocean beyond the analogy is remains unknown. pjdhiro does not settle on any one of them, and wants to call the whole of the aspects lined up here Love. This is similar to the way physics has likened light both to particles and to waves, and has used both without settling on one.
-
-<details><summary>More — the analogies and what they are meant to show</summary>
+pjdhiro has used many analogies: gravity; the sea, waves and vortices; a field made of grains; the umbilical cord; the wormhole. What each analogy is meant to show is as follows.
 
 <div class="tablefit cols-3">
 
@@ -1726,7 +1724,8 @@ pjdhiro has used many analogies: gravity; the sea, waves and vortices; a field m
 
 </div>
 
-</details>
+Each analogy is one aspect of what it points to, and what the field or the great ocean beyond the analogy is remains unknown. pjdhiro does not settle on any one of them, and wants to call the whole of the aspects lined up here Love. This is similar to the way physics has likened light both to particles and to waves, and has used both without settling on one.
+
 
 <details><summary>More — placing the explorations so far on the single picture of the gravity well</summary>
 
