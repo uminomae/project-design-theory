@@ -18,11 +18,11 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D14-psych
 
 本文を読めた論は 8（2026-11-17 に足したロジャーズの人格の変化の条件を含む）で、一面の表に並べています。
 
-この記録に置くのは、原典の本文を、無料で読める写しか手元の PDF で読めた論だけです。本文に当たれなかった四つの論（フロー体験・アフォーダンス・概念メタファー・スキーマ理論）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。2026-12-04 に、いちど外した論のうち、読者が開ける URL で本文が読める写しがあるものを、上げた人の分からない写しで読んだことと読んだ頁を書いたうえで、一面の表に戻しました（pjdhiro 2026-12-04）。
+この記録に置くのは、読者が開ける URL で原典の本文を読める論だけです（pjdhiro 2026-12-04）。本文に当たれなかった四つの論（フロー体験・アフォーダンス・概念メタファー・スキーマ理論）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。2026-12-04 に、いちど外した論のうち、読者が開ける URL で本文が読める写しがあるものを、上げた人の分からない写しで読んだことと読んだ頁を書いたうえで、一面の表に戻しました（pjdhiro 2026-12-04）。
 
 この調査は、中心の問いと似た構造を書いている論を探すものです。似ていない論も多くあるはずですが、それがどれだけあるかは調べていません。ここに並ぶ論の数は、分野全体に対する割合ではありません。中心の問いに当たらない論は、該当しないものとして調査の対象から外しています（pjdhiro 2026-12-03）。
 
-一次情報に挙げるのは、無料で読める写し（公開の URL）か手元の PDF があるものだけです。有料で読めなかった文献と、読んでいない書籍は挙げません（pjdhiro 2026-12-03）。
+一次情報に挙げるのは、読者が開ける URL で本文を読めるものだけです。手元の写しだけのもの、有料・書籍・ログインの要る貸し出し・確認画面で開けないものは挙げません（pjdhiro 2026-12-03・12-04）。
 
 論ごとの節の「旧報告から変わったこと」は、旧報告のどの記述が、原典と照らしてどう変わったかの控えです。判定は、一致・言い過ぎ・取り違え・帰属違い・付け足し・抜け・未判定で書きます。「抜け」は、原典にある衝突や至らない形を旧報告が落としていることです。日本語版・英語版・プレゼン版は旧報告の三つの版で、行の番号はその版の行です。「退避版」は 2026-04-07 までのこの分野の記録、「調べた跡」（phase5〜7）は旧報告を作る途中で LLM が出した下書き、「DR」は 2026-02 に LLM にさせた下調べを指します。どれも今は入口から外してあり、この記録の根拠にはしていません。
 
@@ -157,7 +157,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D14-psych
 
 **一次情報**：神経科学の記録（神経科学の記録の 2 の節）で本文照合済の原典を、読み直さずに参照した。
 
-- Friston, K. (2010). The free-energy principle: a unified brain theory? *Nature Reviews Neuroscience* 11(2), 127–138. DOI 10.1038/nrn2787。著者の UCL の頁の PDF。神経科学の記録で pp.127–129・132 を照合済。
+- Friston, K. (2010). The free-energy principle: a unified brain theory? *Nature Reviews Neuroscience* 11(2), 127–138. DOI 10.1038/nrn2787。著者の UCL の頁の PDF（https://www.fil.ion.ucl.ac.uk/~karl/The%20free-energy%20principle%20A%20unified%20brain%20theory.pdf ）。神経科学の記録で pp.127–129・132 を照合済。
 - Clark, A. (2013). Whatever next? Predictive brains, situated agents, and the future of cognitive science. *Behavioral and Brain Sciences* 36(3), 181–204. DOI 10.1017/S0140525X12000477。台帳の神経科学の行にある。神経科学の記録で p.185・p.197 ほかを照合済。
 - Feldman, H., & Friston, K. J. (2010). Attention, uncertainty, and free-energy. *Frontiers in Human Neuroscience* 4, 215. DOI 10.3389/fnhum.2010.00215。PMC3001758。要旨だけ（Europe PMC）。
 
@@ -211,7 +211,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D14-psych
 
 **一次情報**：
 
-- Diamond, A. (2013). Executive functions. *Annual Review of Psychology* 64, 135–168. DOI 10.1146/annurev-psych-113011-143750（Crossref で一致）。PMC4084861（NIH の著者稿 NIHMS602706）。NCBI の efetch で本文の XML を取った。著者稿なので誌面の頁は無く、節の名前で控えた。読んだ節：序、COGNITIVE FLEXIBILITY、IT IS NOT ALWAYS BENEFICIAL TO EXERT EXECUTIVE FUNCTIONS OR TOP-DOWN CONTROL、CANARY IN THE COAL MINE。
+- Diamond, A. (2013). Executive functions. *Annual Review of Psychology* 64, 135–168. DOI 10.1146/annurev-psych-113011-143750（Crossref で一致）。PMC4084861（NIH の著者稿 NIHMS602706）。読者が開けるのは https://pmc.ncbi.nlm.nih.gov/articles/PMC4084861/ です（2026-12-04 に開いて本文が読めることを確かめました）。NCBI の efetch で本文の XML を取った。著者稿なので誌面の頁は無く、節の名前で控えた。読んだ節：序、COGNITIVE FLEXIBILITY、IT IS NOT ALWAYS BENEFICIAL TO EXERT EXECUTIVE FUNCTIONS OR TOP-DOWN CONTROL、CANARY IN THE COAL MINE。
 - Monsell, S. (2003). Task switching. *Trends in Cognitive Sciences* 7(3), 134–140. DOI 10.1016/S1364-6613(03)00028-7。要旨だけ（Europe PMC、PMID 12639695）。公開の写しは見つからなかった。
 
 **照合の状態**：本文照合済（Diamond、著者稿）。Monsell は要旨照合済。

@@ -20,11 +20,11 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D17-lingu
 
 本文を読めた論は 10 で、一面の表に並べています。
 
-この記録に置くのは、原典の本文を、無料で読める写しか手元の PDF で読めた論だけです。本文に当たれなかった一つの論（語用論の推論と意味の変化）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。
+この記録に置くのは、読者が開ける URL で原典の本文を読める論だけです（pjdhiro 2026-12-04）。本文に当たれなかった一つの論（語用論の推論と意味の変化）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。
 
 この調査は、中心の問いと似た構造を書いている論を探すものです。似ていない論も多くあるはずですが、それがどれだけあるかは調べていません。ここに並ぶ論の数は、分野全体に対する割合ではありません。中心の問いに当たらない論は、該当しないものとして調査の対象から外しています（pjdhiro 2026-12-03）。
 
-一次情報に挙げるのは、無料で読める写し（公開の URL）か手元の PDF があるものだけです。有料で読めなかった文献と、読んでいない書籍は挙げません（pjdhiro 2026-12-03）。
+一次情報に挙げるのは、読者が開ける URL で本文を読めるものだけです。手元の写しだけのもの、有料・書籍・ログインの要る貸し出し・確認画面で開けないものは挙げません（pjdhiro 2026-12-03・12-04）。
 
 10 のうち 9 つ（構文の創発・反復学習・音変化・臨界期・最適性理論・クレオール形成・言語相対性・弁別素性・文法化）は、その論の原典を本文で読みました。残る一つのニカラグア手話の論は、原典は要旨までですが、新しい手話が生まれる論の一つの事例（ベドウィンの手話。Sandler ら 2005）を提唱者の本文で読めたので、表に並べています。文法化の語の出どころの Meillet (1912) は Internet Archive のイリノイ大学の蔵書の走査で、臨界期の Johnson & Newport (1989) は Wayback Machine の記録で読みました。文法化の Haspelmath（1999）は、Zenodo の写しで本文まで読みましたが、上げた人が著者と確かめられないので未照合と書いています。
 
@@ -287,7 +287,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D17-lingu
 
 **一次情報**：
 
-- Bickerton, D. (1981/2016). *Roots of Language*（Classics in Linguistics 3）. Berlin: Language Science Press. DOI 10.17169/langsci.b91.109。CC BY 4.0。初版は 1981 年の Karoma。台帳に行がある（台帳の書誌は Karoma で、手元の PDF は 2016 年の再刊）。読んだ頁：pp.vii–ix（2016 年の序文）・p.1・p.9・p.11・p.17。
+- Bickerton, D. (1981/2016). *Roots of Language*（Classics in Linguistics 3）. Berlin: Language Science Press. DOI 10.17169/langsci.b91.109。CC BY 4.0。初版は 1981 年の Karoma。読者が開けるのは https://langsci-press.org/catalog/book/91 です（2026-12-04 に開いて本文が読めることを確かめました）。台帳に行がある（台帳の書誌は Karoma で、手元の PDF は 2016 年の再刊）。読んだ頁：pp.vii–ix（2016 年の序文）・p.1・p.9・p.11・p.17。
 - DeGraff, M. (2003). Against Creole exceptionalism. *Language* 79(2), 391–410. DOI 10.1353/lan.2003.0114。著者の MIT の頁に PDF は見つからなかった。OpenAlex が要旨の欄に載せる冒頭の文だけを読んだ。McWhorter (2001) は試していない。
 
 **照合の状態**：Bickerton は本文照合済（Language Science Press の CC BY の再刊）。DeGraff 2003 は要旨照合済（OpenAlex の冒頭の文）。

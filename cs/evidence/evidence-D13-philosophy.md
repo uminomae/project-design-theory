@@ -20,11 +20,11 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D13-philo
 
 本文を読めた論は 9 つ（シモンドン（訳）・デューイ・ホワイトヘッド・シェリング・メルロ＝ポンティ・パース・西田（1939 年の論文）・アドルノ・ヘーゲル）で、一面の表に並べています。
 
-この記録に置くのは、原典の本文を、無料で読める写しか手元の PDF で読めた論だけです。本文に当たれなかった三つの論（フッサール・ガダマー・ドゥルーズ＝ガタリ）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。2026-12-04 に、いちど外した論のうち、読者が開ける URL で本文が読める写しがあるものを、上げた人の分からない写しで読んだことと読んだ頁を書いたうえで、一面の表に戻しました（pjdhiro 2026-12-04）。
+この記録に置くのは、読者が開ける URL で原典の本文を読める論だけです（pjdhiro 2026-12-04）。本文に当たれなかった三つの論（フッサール・ガダマー・ドゥルーズ＝ガタリ）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。2026-12-04 に、いちど外した論のうち、読者が開ける URL で本文が読める写しがあるものを、上げた人の分からない写しで読んだことと読んだ頁を書いたうえで、一面の表に戻しました（pjdhiro 2026-12-04）。
 
 この調査は、中心の問いと似た構造を書いている論を探すものです。似ていない論も多くあるはずですが、それがどれだけあるかは調べていません。ここに並ぶ論の数は、分野全体に対する割合ではありません。中心の問いに当たらない論は、該当しないものとして調査の対象から外しています（pjdhiro 2026-12-03）。
 
-一次情報に挙げるのは、無料で読める写し（公開の URL）か手元の PDF があるものだけです。有料で読めなかった文献と、読んでいない書籍は挙げません（pjdhiro 2026-12-03）。
+一次情報に挙げるのは、読者が開ける URL で本文を読めるものだけです。手元の写しだけのもの、有料・書籍・ログインの要る貸し出し・確認画面で開けないものは挙げません（pjdhiro 2026-12-03・12-04）。
 
 論ごとの節の「旧報告から変わったこと」は、旧報告のどの記述が、原典と照らしてどう変わったかの控えです。判定は、一致・言い過ぎ・取り違え・帰属違い・付け足し・抜け・未判定で書きます。「抜け」は、原典にある衝突や至らない形を旧報告が落としていることです。日本語版・英語版・プレゼン版は旧報告の三つの版で、行の番号はその版の行です。「退避版」は 2026-04-07 までのこの分野の記録、「調べた跡」（phase5〜7）は旧報告を作る途中で LLM が出した下書き、「DR」は 2026-02 に LLM にさせた下調べを指します。どれも今は入口から外してあり、この記録の根拠にはしていません。
 
@@ -87,9 +87,9 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D13-philo
 
 **一次情報**：
 
-- Dewey, J. (1910). *How We Think*. Boston: D. C. Heath。台帳に行がある。手元の PDF は、コーネル大学図書館の本の走査（Internet Archive の cu31924014133221、表紙の頁に「There are no known copyright restrictions」）。読んだ頁：pp.72–77（第 6 章）。
+- Dewey, J. (1910). *How We Think*. Boston: D. C. Heath。台帳に行がある。手元の PDF は、コーネル大学図書館の本の走査（Internet Archive の cu31924014133221、表紙の頁に「There are no known copyright restrictions」）。読者が開けるのは https://archive.org/details/cu31924014133221 です（2026-12-04 に開いて本文が読めることを確かめました）。読んだ頁：pp.72–77（第 6 章）。
 - 同じ 1910 年版の別の走査（ロンドンの D. C. Heath 版。台帳の「Dewey 1910」の行の別の走査）は開いていません。1933 年の改訂版は読めていません。
-- Dewey, J. (1938). *Logic: The Theory of Inquiry*. Henry Holt（1939 年 1 月の刷）。台帳に行がある。Internet Archive の JohnDeweyLogicTheTheoryOfInquiry は利用者が上げた写し（上げた人と権利は未確認）で、`_djvu.txt` で読みました。読んだ頁：pp.104–106。
+- Dewey, J. (1938). *Logic: The Theory of Inquiry*. Henry Holt（1939 年 1 月の刷）。台帳に行がある。Internet Archive の JohnDeweyLogicTheTheoryOfInquiry は利用者が上げた写し（上げた人と権利は未確認）で、`_djvu.txt` で読みました。読者が開けるのは https://archive.org/details/JohnDeweyLogicTheTheoryOfInquiry です（2026-12-04 に開いて本文が読めることを確かめました）。読んだ頁：pp.104–106。
 
 **照合の状態**：本文照合済（1910。図書館の走査）。1938 年の本は未照合（上げた人の分からない写しで読んだ）。
 
@@ -122,7 +122,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D13-philo
 
 **一次情報**：
 
-- Whitehead, A. N. (1929). *Process and Reality: An Essay in Cosmology*. New York: Macmillan（初版）。台帳に行がある。手元の PDF（564 頁、Internet Archive の走査）の表紙と著作権の頁で初版を確かめた。台帳は Wikimedia Commons の経路と書くが、元の走査の出どころは確かめていない。1929 年の刊行（README の目安の 1930 年より前）。読んだ頁：pp.32・35・107・170–171・433–434。
+- Whitehead, A. N. (1929). *Process and Reality: An Essay in Cosmology*. New York: Macmillan（初版）。台帳に行がある。手元の PDF（564 頁、Internet Archive の走査）の表紙と著作権の頁で初版を確かめた。台帳は Wikimedia Commons の経路と書くが、元の走査の出どころは確かめていない。読者が開けるのは https://archive.org/details/processrealityes0000alfr_z8u0 （Macmillan の初版の走査）です（2026-12-04 に開いて本文〔文字の層〕が読めることを確かめました。手元で読んだ写しとは別の走査で、頁の対応は確かめていません）。1929 年の刊行（README の目安の 1930 年より前）。読んだ頁：pp.32・35・107・170–171・433–434。
 
 **照合の状態**：本文照合済（1929 年の初版）。
 
