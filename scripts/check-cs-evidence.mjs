@@ -31,9 +31,12 @@
 //     repo のパス・ファイル名（pjdhiro/assets/…・cs/knowledge/…・docs/…・*.md など）が無い。公開文に記号を出さない
 //     決まり（docs/rules/writing.md §6-3・§6-5）を、機械で止める（corrections の型 R の繰り返し。2026-11-09）。
 //     本文では、分野の名前と、著者・年・題で書く。台帳との対応は「台帳の「著者 年」の行」のように書く。
-// 11. 一面の表の各行の照合の状態に「本文照合済」がある。本文を読めなかった論（未照合・要旨照合済・二次資料のみだけの論）は、
-//     表に置かず、表の下の一覧と、論ごとの節の最後の「### 本文を読めなかった論」に分ける（pjdhiro 2026-11-10「読めなかったものは、
-//     明確にして。10本に入れたくないのです。できれば」。線の引き方は docs/cs-review/README.md「規約で決めたこと」）。
+// 11. 一面の表の各行の照合の状態に「本文照合済」がある。本文を読めなかった論（要旨照合済・二次資料のみだけの論、
+//     本文を開けていない未照合の論）は、表に置かない（pjdhiro 2026-11-10「読めなかったものは、明確にして。10本に
+//     入れたくないのです。できれば」。線の引き方は docs/cs-review/README.md「規約で決めたこと」）。
+//     例外（pjdhiro 2026-12-04）：上げた人の分からない写しで本文を読み、読者が開ける URL が節にあるものは、
+//     「未照合（上げた人の分からない写しで読んだ。◯◯頁）」のまま表に置ける。権利の確かめられない写しで読んだものを
+//     未照合とする決め（2026-11-09）はそのままで、表の行には未照合の理由と読んだ頁を書く。
 //     関わる実験の論文や別の著者の要約だけを本文で読めた論は、機械では見分けられないので人が見る。
 // 12. 「未照合（…）」の括弧の頭が、docs/rules/sources.md §3 の 7 の語（記憶・書誌だけ・書籍・有料・確認画面・
 //     上げた人の分からない写しで読んだ・原典が特定できない）か。語の前には年だけを置いてよく、二つ以上は「と」でつなぎ、
@@ -147,6 +150,20 @@ function checkRecord(file, domainId) {
   const lines = body.split('\n');
   const tables = findTables(lines);
 
+  // 論ごとの節の本文を番号で引けるようにする（決まり 11 の例外を見るため）
+  const sectionTexts = new Map();
+  {
+    const start = lines.findIndex((l) => l.startsWith('## 論ごとの節'));
+    if (start >= 0) {
+      let num = null;
+      for (let i = start + 1; i < lines.length && !lines[i].startsWith('## '); i++) {
+        const m = lines[i].match(/^### (\d+)\. /);
+        if (m) { num = m[1]; sectionTexts.set(num, ''); }
+        else if (num) sectionTexts.set(num, `${sectionTexts.get(num)}${lines[i]}\n`);
+      }
+    }
+  }
+
   // 4. 一面の表
   const faceIdx = lines.findIndex((l) => l.startsWith('## 一面の表'));
   const faceTable = tables.find((t) => t.lineNo > faceIdx + 1 + offset);
@@ -162,7 +179,18 @@ function checkRecord(file, domainId) {
         if (!STATUS_TERMS.some((t) => cell.includes(t))) err(file, `一面の表 ${row.lineNo} 行の照合の状態が四つの語のどれでもない（${cell}）`);
         if (cell.includes('精読ノートのみ')) err(file, `一面の表 ${row.lineNo} 行：「精読ノートのみ」は「二次資料のみ（精読ノート）」と書く`);
         if (OLD_TERMS.test(cell)) err(file, `一面の表 ${row.lineNo} 行の照合の状態に旧い語（${cell}）`);
-        if (!cell.includes('本文照合済')) err(file, `一面の表 ${row.lineNo} 行に「本文照合済」が無い。本文を読めなかった論は表に置かず、表の下と論ごとの節の最後の「本文を読めなかった論」に分ける（11）`);
+        if (!cell.includes('本文照合済')) {
+          // 例外（2026-12-04）：上げた人の分からない写しで本文を読み、読者が開ける URL が節にあるものは置ける。
+          const num = (row.cells[0] || '').match(/^(\d+)\./)?.[1];
+          const sec = num ? sectionTexts.get(num) : undefined;
+          const copyRead = /未照合（[^）]*上げた人の分からない写しで読んだ/.test(cell);
+          const hasUrl = !!sec && /https?:\/\//.test(sec);
+          if (!copyRead || !hasUrl) {
+            err(file, `一面の表 ${row.lineNo} 行に「本文照合済」が無い。本文を読めなかった論は表に置かない。上げた人の分からない写しで本文を読んだものは、節に読者が開ける URL を書けば置ける（11）`);
+          } else if (!/上げた人の分からない写しで読んだ。[^）]+/.test(cell)) {
+            err(file, `一面の表 ${row.lineNo} 行：上げた人の分からない写しで読んだ論は、読んだ頁も書く（11）`);
+          }
+        }
       }
     }
   } else if (faceIdx >= 0) {

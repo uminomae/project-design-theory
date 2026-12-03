@@ -22,13 +22,13 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 
 本文を読めた論は 7 つ（ITPRA・ソナタ形式・グルーヴ・聴覚景分析・歌の普遍性・ラーガ・協和と不協和）で、一面の表に並べています。
 
-この記録に置くのは、原典の本文を、無料で読める写しか手元の PDF で読めた論だけです。本文に当たれなかった四つの論（期待・阻害・遅延（Meyer）・即興の情報処理（Pressing）・Tonal Pitch Space・生態学的音楽知覚）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。
+この記録に置くのは、読者が開ける URL で原典の本文を読める論だけです（pjdhiro 2026-12-04）。本文に当たれなかった四つの論（期待・阻害・遅延（Meyer）・即興の情報処理（Pressing）・Tonal Pitch Space・生態学的音楽知覚）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。
 
 協和と不協和（Helmholtz 1895）は、台帳の似た論文の行から論として足しました。
 
 この調査は、中心の問いと似た構造を書いている論を探すものです。似ていない論も多くあるはずですが、それがどれだけあるかは調べていません。ここに並ぶ論の数は、分野全体に対する割合ではありません。中心の問いに当たらない論は、該当しないものとして調査の対象から外しています（pjdhiro 2026-12-03）。
 
-一次情報に挙げるのは、無料で読める写し（公開の URL）か手元の PDF があるものだけです。有料で読めなかった文献と、読んでいない書籍は挙げません（pjdhiro 2026-12-03）。
+一次情報に挙げるのは、読者が開ける URL で本文を読めるものだけです。手元の写しだけのもの、有料・書籍・ログインの要る貸し出し・確認画面で開けないものは挙げません（pjdhiro 2026-12-03・12-04）。
 
 論ごとの節の「旧報告から変わったこと」は、旧報告のどの記述が、原典と照らしてどう変わったかの控えです。判定は、一致・言い過ぎ・取り違え・帰属違い・付け足し・抜け・未判定で書きます。「抜け」は、原典にある衝突や至らない形を旧報告が落としていることです。日本語版・英語版・プレゼン版は旧報告の三つの版で、行の番号はその版の行です。「退避版」は 2026-04-07 までのこの分野の記録、「調べた跡」（phase5〜7）は旧報告を作る途中で LLM が出した下書き、「DR」は 2026-02 に LLM にさせた下調べを指します。どれも今は入口から外してあり、この記録の根拠にはしていません。
 
@@ -38,8 +38,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 
 | 論 | 対立 | 衝突 | 統合／新たな安定、または統合に至らずにどう終わったか | 論の微細さ | 照合の状態 |
 |---|---|---|---|---|---|
-| 2. ITPRA（Huron & Margulis 2010） | 速く粗い反応（最悪を想定する）と、遅く確かな評価 | 二つは「usually contradictory」な目的（できるだけ速く・できるだけ正しく）に応える。評価は反応を抑える | 一つの出来事への感じは五つの応答の混ざり合い。悪い反応のあとに良い評価が来ると、良い感じが強まる（対照的情動価）。至らない形として、慣れても様式からの驚きは消えきらない（Bharucha の区別） | 出来事の前後の数百ミリ秒から数秒。聴き手の過程 | 本文照合済（Huron & Margulis 2010。著者の研究室のサイトの校正刷り、Wayback の記録） |
-| 4. ソナタ形式（Hepokoski 2010） | 時代の型（主題の区域・推移などの規範）と、作曲家の一回ごとの選択 | 作曲家の選択は、規範とそうでない選択肢との「tense dialogue」に入る。規範に逆らう形（deformation）もある | 型は固い鋳型でなく、柔らかい規範の空間（action-space）として残り、選択はその上に重なる。Dahlhaus は型を「thwarts and negates」する弁証法の過程と読み、Hepokoski はその読みを退けずに補う形で dialogic form を置く。至らない形（閉じない提示部・解決しない再現部）は、原典で確かめていない | 一楽章の数分から、様式の数十年。作品の構造と、作曲家の過程 | 本文照合済（Hepokoski 2010。Music Theory Online、Wayback の記録） |
+| 2. ITPRA（Huron & Margulis 2010） | 速く粗い反応（最悪を想定する）と、遅く確かな評価 | 二つは「usually contradictory」な目的（できるだけ速く・できるだけ正しく）に応える。評価は反応を抑える | 一つの出来事への感じは五つの応答の混ざり合い。悪い反応のあとに良い評価が来ると、良い感じが強まる（対照的情動価）。至らない形として、慣れても様式からの驚きは消えきらない（Bharucha の区別） | 出来事の前後の数百ミリ秒から数秒。聴き手の過程 | 本文照合済（Huron & Margulis 2010。著者の研究室のサイトの校正刷り、Wayback の記録。本の Huron 2006 は読めず、同じ著者の章で代替） |
+| 4. ソナタ形式（Hepokoski 2010） | 時代の型（主題の区域・推移などの規範）と、作曲家の一回ごとの選択 | 作曲家の選択は、規範とそうでない選択肢との「tense dialogue」に入る。規範に逆らう形（deformation）もある | 型は固い鋳型でなく、柔らかい規範の空間（action-space）として残り、選択はその上に重なる。Dahlhaus は型を「thwarts and negates」する弁証法の過程と読み、Hepokoski はその読みを退けずに補う形で dialogic form を置く。至らない形（閉じない提示部・解決しない再現部）は、原典で確かめていない | 一楽章の数分から、様式の数十年。作品の構造と、作曲家の過程 | 本文照合済（Hepokoski 2010。Music Theory Online、Wayback の記録。書籍の Rosen 1988・Hepokoski & Darcy 2006 は読めず代替） |
 | 5. グルーヴ（Witek ら 2014・Vuust & Witek 2014。Matthews ら 2019） | 拍の予測（拍子）と、リズムのずれ（シンコペーション） | ずれが予測誤差を生む。ずれが多すぎると、拍子の予測が崩れる | 中くらいのずれで、動きたい気持ちと快が最も高い（逆 U 字）。至らない形として、ずれが少ないと予測誤差がほとんど無く何も起きない、多いと予測の型そのものが崩れる。繰り返しで驚きが減るはずなのに効果が残る、という難しさを著者は書く | 数秒のドラムの一節。聴き手の評定 | 本文照合済（Witek ら 2014・Vuust & Witek 2014・Matthews ら 2019。いずれも CC BY） |
 | 6. 聴覚景分析（Bregman & Campbell 1971・Bregman 2008・Pressnitzer & Hupé 2006） | 音を前後でつなぐまとまり方と、同時に重ねて一つにするまとまり方。手がかりどうし | 二つのまとまり方は競り合い、手がかりは「vote」するように互いを強めたり競ったりする | 今の聞こえ方を、反対の証拠がたまるまで保つ。至らない形として、別の流れに分かれた音の順序は聞き取れない。流れが一つか二つかの聞こえ方は、意図があっても入れ替わり続け、最初の一回のあとは長さに傾向が出ない | 数百ミリ秒の音の列から数十秒。聴き手の知覚の過程 | 本文照合済（Bregman & Campbell 1971・Bregman 2008。著者の McGill の頁の写し、Wayback の記録。Pressnitzer & Hupé 2006。HAL の著者稿） |
 | 7. 歌の普遍性と多様性（Mehr ら 2019・Savage ら 2015） | どの社会にもあることと、社会の内と間の違い。単調と混沌 | 民族誌では、社会の内の違いが、社会の間の違いの六倍ほど。旋律とリズムは、単調と混沌の間で釣り合う | 歌はどの社会にもあるが、決まった生物の反応ではない（Mehr ら）。絶対の普遍は無く、統計の普遍が多くある（Savage ら）。至らない形として、普遍と予想された八つの特徴は基準に届かなかった。方法への批判（社会どうしの独立・「普遍」の定義）が査読の公開版に残る | 60 の社会・118 の録音・304 の録音。研究の手続きでなく、歌そのものについての論 | 本文照合済（Mehr ら 2019。PMC の著者稿の HTML。Savage ら 2015。PMC の HTML。Savage の査読の公開版。PsyArXiv） |
@@ -56,9 +56,9 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 
 **一次情報**：
 
-- Huron & Margulis (2010)。上の節と同じ確かめ先。著者の一人が書いた ITPRA の説明として読んだ。
+- Huron, D. & Margulis, E. H. (2010). Musical expectancy and thrills. In Juslin & Sloboda (Eds.), *Handbook of Music and Emotion* (pp.575–604). Oxford University Press. DOI 10.1093/acprof:oso/9780199230143.003.0021（Crossref で書誌と頁を確かめた）。Ohio State の Huron の研究室のサイトに置かれた校正刷りを Wayback の記録（2017-07-05）で読んだ。PDF の 1 頁目が誌面の p.575 で、誌面の頁は PDF の頁に 574 を足したもの。校正刷りなので、刊行版と文字が違う所があるかもしれない。著者の一人が書いた ITPRA の説明として読んだ。読者が開けるのは https://web.archive.org/web/2017/http://www.musiccog.ohio-state.edu/home/data/_uploaded/pdf/LabPublications%28DanEdit%29/Huron_Margulis_proofs.pdf です（2026-12-04 に開いて本文が読めることを確かめました）。
 
-**照合の状態**：Huron & Margulis（2010）は本文照合済です（著者の研究室のサイトの写し、Wayback の記録）。
+**照合の状態**：この理論の本（Huron 2006『Sweet Anticipation』）は OA の版が見つからなかったので、同じ著者が理論をまとめた Huron & Margulis（2010）で代替しています。Huron & Margulis（2010）は本文照合済です（著者の研究室のサイトの写し、Wayback の記録）。
 
 **原典に書いてあること**：
 
@@ -89,7 +89,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 
 - Hepokoski, J. (2010). Formal process, Sonata Theory, and the first movement of Beethoven's "Tempest" Sonata. *Music Theory Online* 16(2). DOI 10.30535/mto.16.2.7（Crossref で確かめた）。Society for Music Theory の OA の誌（https://mtosmt.org/issues/mto.10.16.2/mto.10.16.2.hepokoski.html ）。2026-11-09 は mtosmt.org への接続が時間切れになったので、Wayback の記録（2026-07-27）で読んだ。誌面に頁が無いので、段落の番号 [1]〜[20] で控えた。
 
-**照合の状態**：Hepokoski（2010）は本文照合済です（学会の OA の誌、Wayback の記録）。
+**照合の状態**：報告が挙げる Rosen（1988）と Hepokoski & Darcy（2006）はどちらも書籍で開けなかったので、同じ著者の論文 Hepokoski（2010）で代替しています。Hepokoski（2010）は本文照合済です（学会の OA の誌、Wayback の記録）。
 
 **原典に書いてあること**（Hepokoski 2010）：
 
@@ -117,9 +117,9 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 
 **一次情報**：
 
-- Witek, M. A. G., Clarke, E. F., Wallentin, M., Kringelbach, M. L. & Vuust, P. (2014). Syncopation, body-movement and pleasure in groove music. *PLoS ONE* 9(4), e94446. DOI 10.1371/journal.pone.0094446。PLOS の PDF（12 頁、CC BY）。台帳には台帳の「Madison 2006」の行の備考の「OA代替」としてだけある。
-- Vuust, P. & Witek, M. A. G. (2014). Rhythmic complexity and predictive coding: a novel approach to modeling rhythm and meter perception in music. *Frontiers in Psychology* 5, 1111. DOI 10.3389/fpsyg.2014.01111。Frontiers の PDF（14 頁、CC BY）。
-- Matthews, T. E., Witek, M. A. G., Heggli, O. A., Penhune, V. B. & Vuust, P. (2019). The sensation of groove is affected by the interaction of rhythmic and harmonic complexity. *PLoS ONE* 14(1), e0204539. DOI 10.1371/journal.pone.0204539（Crossref で確かめた）。PLOS の PDF（17 頁）。
+- Witek, M. A. G., Clarke, E. F., Wallentin, M., Kringelbach, M. L. & Vuust, P. (2014). Syncopation, body-movement and pleasure in groove music. *PLoS ONE* 9(4), e94446. DOI 10.1371/journal.pone.0094446。PLOS の PDF（12 頁、CC BY。https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0094446 ）。台帳には台帳の「Madison 2006」の行の備考の「OA代替」としてだけある。
+- Vuust, P. & Witek, M. A. G. (2014). Rhythmic complexity and predictive coding: a novel approach to modeling rhythm and meter perception in music. *Frontiers in Psychology* 5, 1111. DOI 10.3389/fpsyg.2014.01111。Frontiers の PDF（14 頁、CC BY。https://www.frontiersin.org/articles/10.3389/fpsyg.2014.01111/full ）。
+- Matthews, T. E., Witek, M. A. G., Heggli, O. A., Penhune, V. B. & Vuust, P. (2019). The sensation of groove is affected by the interaction of rhythmic and harmonic complexity. *PLoS ONE* 14(1), e0204539. DOI 10.1371/journal.pone.0204539（Crossref で確かめた）。PLOS の PDF（17 頁。https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0204539 ）。
 - 集団の同期：Ellamil, M. ら (2016). One in the dance. *PLOS ONE* 11(10), e0164783. DOI 10.1371/journal.pone.0164783。台帳に行がある。
 
 **照合の状態**：Witek ら 2014・Vuust & Witek 2014・Matthews ら 2019・Ellamil ら 2016 は本文照合済です。
@@ -253,7 +253,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 
 **一次情報**：
 
-- Helmholtz, H. von (1895). *On the Sensations of Tone as a Physiological Basis for the Theory of Music*. Trans. A. J. Ellis. Third edition（Second Edition 1885 からの再刷）. Longmans, Green。台帳に行がある。台帳の取得先の Internet Archive の写し（onsensationston02helmgoog。Google の走査で、どの図書館の本かは「unknown library」）の OCR の文字（_djvu.txt）で読んだ。パブリックドメイン。頁は OCR の文字に残る頁の番号で控えた。
+- Helmholtz, H. von (1895). *On the Sensations of Tone as a Physiological Basis for the Theory of Music*. Trans. A. J. Ellis. Third edition（Second Edition 1885 からの再刷）. Longmans, Green。台帳に行がある。台帳の取得先の Internet Archive の写し（onsensationston02helmgoog。Google の走査で、どの図書館の本かは「unknown library」）の OCR の文字（_djvu.txt）で読んだ。読者が開けるのは https://archive.org/details/onsensationston02helmgoog です（2026-12-04 に開いて本文が読めることを確かめました）。パブリックドメイン。頁は OCR の文字に残る頁の番号で控えた。
 - 精読ノート：精読ノート「Helmholtz 1895」。
 
 **照合の状態**：本文照合済（訳）です。OCR の文字で読みました。

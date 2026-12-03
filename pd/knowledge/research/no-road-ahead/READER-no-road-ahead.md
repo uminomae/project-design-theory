@@ -32,7 +32,7 @@ pjdhiro は、この詩を読み直して、こう見ました。
 
 <strong>pjdhiro の見方：</strong>道程はもしかすると恐怖を表すかもね。本当は善悪判断のない事実。でも、目の前が崖っぷちのような、道がない感じの恐怖を感じる人のシステムがあるかもね。生存の信号として。希望と絶望の二つがあるのは、心理のバグかもね。
 
-「前に道がない」は善悪のない事実なのに、[生存の信号](https://uminomae.github.io/project-design-theory/as/#as-signals)が強く立つ人には崖のような恐怖として、立たない人には道を作る希望として届くのかもしれず、受け止め方が二つに分かれること自体が、心理のバグの一つかもしれません。102 行の初出の形には、その両方が書かれています。振り返った自分の道を「戰慄に値ひする」と書き、前を見て「恐ろしい世界の果へ行つてしまふのかと思ふ時もある」と書き、それでも「歩け、歩け」と結びます。
+「前に道がない」は善悪のない事実なのに、[生存の信号](https://uminomae.github.io/project-design-theory/as/#as-signals)が強く立つ人には崖のような恐怖として、立たない人には道を作る希望として届くのかもしれず、受け止め方が二つに分かれること自体が、心理のバグの一つかもしれません。102 行の初出の形には、その両方が書かれています。振り返った自分の道を「戰慄に値ひする」と書き、前を見て「恐ろしい世界の果へ行つてしまふのかと思ふ時もある」と書き、それでも終わり近くで「歩け、歩け」と自分を促します。
 
 では、詩そのものは、二つの受け止め方のどちらを書いているのか。pjdhiro は、この詩をこう解釈しています。
 
@@ -60,7 +60,7 @@ pjdhiro は、この詩を読み直して、こう見ました。
 
 <strong>pjdhiro の見方：</strong>まずは、未来に向かうのか、未来がやってくるのか、という基準系の違い。どちらも正解。どちらで見ているのかが曖昧なことが問題ではないか。バグを生みやすい原因。
 
-この二つの見方の違いは、心理学の実験で使われてきた問いで見えます。「来週の水曜日の会議が、二日前へ（forward）動きました。会議は何曜日になりましたか」と英語で聞くと、答えが金曜日と月曜日に分かれます。自分が時間の中を進んでいると見る人には、前は進む向きなので、会議は金曜日へ動きます。時間が自分のほうへやってくると見る人には、前は自分に近づく向きなので、会議は月曜日へ動きます。どちらで答えても、本人は自分の答えに自信を持っていることが多い、と報告されています。
+この二つの見方の違いは、心理学の実験で使われてきた問いで見えます。「来週の水曜日の会議が、moved forward 2 days と言われました。会議は何曜日になりましたか」と英語で聞くと、答えが金曜日と月曜日に分かれます。自分が時間の中を進んでいると見る人には、前は進む向きなので、会議は金曜日へ動きます。時間が自分のほうへやってくると見る人には、前は自分に近づく向きなので、会議は月曜日へ動きます。文脈で答えが変わっても、本人の確かさはたいてい変わらない、と著者たちは書いています。
 
 日本語でも、「この先」は未来を指し、「先日」「先頃」は過去を指します。同じ「先」が、どちらの向きにも使われています。
 
@@ -68,7 +68,7 @@ pjdhiro は、この詩を読み直して、こう見ました。
 
 ボロディツキーとラムスカーは 2002 年の論文で、この問いを使った実験を報告しました。問いの曖昧さを、自分が時間の中を進む見方（ego-moving）と、時間が自分のほうへ来る見方（time-moving）の違いとして説明しています。
 
-スタンフォード大学の学生 239 人に、先に空間の図（自分が椅子に乗って進む図か、椅子を自分のほうへ引き寄せる図）を思い描いてもらってから同じ問いに答えてもらうと、引き寄せる図のあとでは 67% が月曜日と答え、自分が進む図のあとでは 57% が金曜日と答えました。空港で 333 人に聞いた調べでは、飛行機を降りたばかりの人の 76% が金曜日と答え、これから飛ぶ人では 62%、迎えに来た人では 51% でした。ふだんの空間の体験で、時間の見方が知らないうちに変わっている、と著者たちは見ています。
+スタンフォード大学の学生 239 人に、先に空間の図（自分が椅子に乗って進む図か、椅子を自分のほうへ引き寄せる図）を思い描いてもらってから同じ問いに答えてもらうと、引き寄せる図のあとでは 67% が月曜日と答え、自分が進む図のあとでは 57% が金曜日と答えました。空港で 333 人に聞いた調べでは、飛行機を降りたばかりの人の 76% が金曜日と答え、これから飛ぶ人では 62%、迎えに来た人では 51% でした。まだ飛んでいない人の答えも偏っていたことから、著者たちは、空間を動くことを思い描くだけでも、時間の見方が変わると見ています。
 
 <p><b>原文</b></p>
 
@@ -118,7 +118,7 @@ pjdhiro は、この詩を読み直して、こう見ました。
 
 意思決定の論は、決めて進む形を、分かれ道の木として描いてきました。下の図は、[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-others)の章「補足：木で意思決定を見る、経営学のほかの見方」の図を写したものです。どの論をどの位置に置いたかの詳細は、そちらにあります。
 
-<figure class="glow-card reader-figure" id="nr-trees"><div class="jp-trees"><svg viewBox="0 0 260 270" role="img" aria-label="一つ目の木。木の全部が描かれ、先の端の八つの点がどれも見込みで比べられ、根元から一本の道が太く選ばれている" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="260" height="270" rx="10" fill="#ffffff"/><text x="12" y="22" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#1d2433">① 木の全部を見比べる</text><text x="12" y="40" font-family="Noto Sans JP, sans-serif" font-size="10.5" fill="#5b6476">決定ツリー・リアルオプション・コーゼーション</text><g stroke="#9aa3b5" stroke-width="1.4"><line x1="130" y1="70" x2="70" y2="120"/><line x1="130" y1="70" x2="190" y2="120"/><line x1="70" y1="120" x2="40" y2="170"/><line x1="70" y1="120" x2="100" y2="170"/><line x1="190" y1="120" x2="160" y2="170"/><line x1="190" y1="120" x2="220" y2="170"/><line x1="40" y1="170" x2="25" y2="220"/><line x1="40" y1="170" x2="55" y2="220"/><line x1="100" y1="170" x2="85" y2="220"/><line x1="100" y1="170" x2="115" y2="220"/><line x1="160" y1="170" x2="145" y2="220"/><line x1="160" y1="170" x2="175" y2="220"/><line x1="220" y1="170" x2="205" y2="220"/><line x1="220" y1="170" x2="235" y2="220"/></g><g stroke="#24407a" stroke-width="3.2" stroke-linecap="round"><line x1="130" y1="70" x2="190" y2="120"/><line x1="190" y1="120" x2="160" y2="170"/><line x1="160" y1="170" x2="175" y2="220"/></g><g fill="#24407a"><circle cx="130" cy="70" r="5"/><circle cx="70" cy="120" r="4"/><circle cx="190" cy="120" r="4"/><circle cx="40" cy="170" r="4"/><circle cx="100" cy="170" r="4"/><circle cx="160" cy="170" r="4"/><circle cx="220" cy="170" r="4"/><circle cx="25" cy="220" r="4"/><circle cx="55" cy="220" r="4"/><circle cx="85" cy="220" r="4"/><circle cx="115" cy="220" r="4"/><circle cx="145" cy="220" r="4"/><circle cx="175" cy="220" r="5.5"/><circle cx="205" cy="220" r="4"/><circle cx="235" cy="220" r="4"/></g><text x="130" y="252" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="11" fill="#24407a">先の端を全部、見込みで比べて選ぶ</text></svg><svg viewBox="0 0 260 270" role="img" aria-label="二つ目の木。同じ形の木の中ほどに、歩いている人の点がある。点の周りの数手先だけが濃く見え、その先は薄い点線。数手先の一つの点で、十分として止まっている" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="260" height="270" rx="10" fill="#ffffff"/><text x="12" y="22" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#1d2433">② 迷路の中から数手先を見る</text><text x="12" y="40" font-family="Noto Sans JP, sans-serif" font-size="10.5" fill="#5b6476">サイモン（満足化）</text><g stroke="#d9dde5" stroke-width="1.2" stroke-dasharray="3 3"><line x1="130" y1="70" x2="190" y2="120"/><line x1="190" y1="120" x2="160" y2="170"/><line x1="190" y1="120" x2="220" y2="170"/><line x1="40" y1="170" x2="25" y2="220"/><line x1="40" y1="170" x2="55" y2="220"/><line x1="100" y1="170" x2="85" y2="220"/><line x1="100" y1="170" x2="115" y2="220"/><line x1="160" y1="170" x2="145" y2="220"/><line x1="160" y1="170" x2="175" y2="220"/><line x1="220" y1="170" x2="205" y2="220"/><line x1="220" y1="170" x2="235" y2="220"/></g><circle cx="70" cy="120" r="58" fill="#c4573f" fill-opacity="0.06" stroke="#c4573f" stroke-width="1" stroke-dasharray="4 3"/><g stroke="#9aa3b5" stroke-width="1.4"><line x1="70" y1="120" x2="40" y2="170"/><line x1="70" y1="120" x2="100" y2="170"/></g><g stroke="#c4573f" stroke-width="3.2" stroke-linecap="round"><line x1="130" y1="70" x2="70" y2="120"/><line x1="70" y1="120" x2="100" y2="170"/></g><g fill="#d9dde5"><circle cx="190" cy="120" r="4"/><circle cx="160" cy="170" r="4"/><circle cx="220" cy="170" r="4"/><circle cx="25" cy="220" r="4"/><circle cx="55" cy="220" r="4"/><circle cx="85" cy="220" r="4"/><circle cx="115" cy="220" r="4"/><circle cx="145" cy="220" r="4"/><circle cx="175" cy="220" r="4"/><circle cx="205" cy="220" r="4"/><circle cx="235" cy="220" r="4"/></g><circle cx="130" cy="70" r="4" fill="#9aa3b5"/><circle cx="40" cy="170" r="4" fill="#24407a"/><circle cx="70" cy="120" r="6.5" fill="#c4573f"/><path d="M100,160 l2.9,6 6.6,1 -4.8,4.6 1.1,6.6 -5.8,-3.1 -5.8,3.1 1.1,-6.6 -4.8,-4.6 6.6,-1 z" fill="#9a7d0a"/><text x="112" y="186" font-family="Noto Sans JP, sans-serif" font-size="11" fill="#9a7d0a">十分</text><text x="130" y="252" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="11" fill="#c4573f">見える数手先で、十分な道を選んで止まる</text></svg><svg viewBox="0 0 260 270" role="img" aria-label="三つ目の絵。小さな木を深く進み、外れの枝には×が付く。見つけた所の星から、条件を変えた次の木が立ち、そこでも外れと星があり、さらに次の木が立っていく" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="260" height="270" rx="10" fill="#ffffff"/><text x="12" y="22" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#1d2433">③ 見つけた所から次の木へ</text><text x="12" y="40" font-family="Noto Sans JP, sans-serif" font-size="10.5" fill="#5b6476">エフェクチュエーション・入れ子の深さ優先探索</text><g stroke-width="2.4" stroke-linecap="round"><line x1="50" y1="62" x2="28" y2="104" stroke="#24407a"/><line x1="50" y1="62" x2="74" y2="104" stroke="#24407a"/><line x1="142" y1="126" x2="120" y2="168" stroke="#c4573f"/><line x1="142" y1="126" x2="166" y2="168" stroke="#c4573f"/><line x1="222" y1="190" x2="204" y2="228" stroke="#9a7d0a" stroke-dasharray="3 3"/><line x1="222" y1="190" x2="242" y2="228" stroke="#9a7d0a" stroke-dasharray="3 3"/></g><g fill="none" stroke="#5b6476" stroke-width="1.2" stroke-dasharray="4 3"><path d="M80,100 Q120,96 136,120"/><path d="M172,164 Q206,160 217,184"/></g><path d="M136,120 l-6,-2 3,-5 z" fill="#5b6476"/><path d="M217,184 l-6,-2 3,-5 z" fill="#5b6476"/><circle cx="50" cy="62" r="5" fill="#24407a"/><circle cx="142" cy="126" r="5" fill="#c4573f"/><circle cx="222" cy="190" r="5" fill="#9a7d0a"/><g stroke="#5b6476" stroke-width="2"><line x1="22" y1="98" x2="34" y2="110"/><line x1="34" y1="98" x2="22" y2="110"/><line x1="114" y1="162" x2="126" y2="174"/><line x1="126" y1="162" x2="114" y2="174"/></g><path d="M74,95 l2.9,6 6.6,1 -4.8,4.6 1.1,6.6 -5.8,-3.1 -5.8,3.1 1.1,-6.6 -4.8,-4.6 6.6,-1 z" fill="#9a7d0a"/><path d="M166,159 l2.9,6 6.6,1 -4.8,4.6 1.1,6.6 -5.8,-3.1 -5.8,3.1 1.1,-6.6 -4.8,-4.6 6.6,-1 z" fill="#9a7d0a"/><text x="14" y="128" font-family="Noto Sans JP, sans-serif" font-size="10.5" fill="#5b6476">外れ・戻る</text><text x="88" y="90" font-family="Noto Sans JP, sans-serif" font-size="10.5" fill="#5b6476">次の木</text><text x="180" y="156" font-family="Noto Sans JP, sans-serif" font-size="10.5" fill="#5b6476">次の木</text><text x="130" y="252" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="11" fill="#9a7d0a">見つけた所から、条件を変えた木が立つ</text></svg></div><figcaption>同じ形の木を、三つの位置から見た図です。①は、先に木の全部を描いて、先の端を全部見込みで比べ、一本を選びます（太線）。②は、木の中を歩く人（赤い点）から見ます。見えるのは数手先まで（丸の中）で、十分な道が見つかれば、そこで止まります。③は、深く進み、外れなら戻り（×）、何かを見つけたら（星）、そこから条件を変えた次の木で、また探します。木ははじめから一本あるのでなく、進むうちに立っていきます。論の中身から Claude が描いた図で、どの論の図の写しでもありません。</figcaption></figure>
+<figure class="glow-card reader-figure" id="nr-trees"><div class="jp-trees"><svg viewBox="0 0 260 270" role="img" aria-label="一つ目の木。木の全部が描かれ、先の端の八つの点がどれも見込みで比べられ、根元から一本の道が太く選ばれている" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="260" height="270" rx="10" fill="#ffffff"/><text x="12" y="22" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#1d2433">① 木の全部を見比べる</text><text x="12" y="40" font-family="Noto Sans JP, sans-serif" font-size="10.5" fill="#5b6476">決定ツリー・リアルオプション・コーゼーション</text><g stroke="#9aa3b5" stroke-width="1.4"><line x1="130" y1="70" x2="70" y2="120"/><line x1="130" y1="70" x2="190" y2="120"/><line x1="70" y1="120" x2="40" y2="170"/><line x1="70" y1="120" x2="100" y2="170"/><line x1="190" y1="120" x2="160" y2="170"/><line x1="190" y1="120" x2="220" y2="170"/><line x1="40" y1="170" x2="25" y2="220"/><line x1="40" y1="170" x2="55" y2="220"/><line x1="100" y1="170" x2="85" y2="220"/><line x1="100" y1="170" x2="115" y2="220"/><line x1="160" y1="170" x2="145" y2="220"/><line x1="160" y1="170" x2="175" y2="220"/><line x1="220" y1="170" x2="205" y2="220"/><line x1="220" y1="170" x2="235" y2="220"/></g><g stroke="#24407a" stroke-width="3.2" stroke-linecap="round"><line x1="130" y1="70" x2="190" y2="120"/><line x1="190" y1="120" x2="160" y2="170"/><line x1="160" y1="170" x2="175" y2="220"/></g><g fill="#24407a"><circle cx="130" cy="70" r="5"/><circle cx="70" cy="120" r="4"/><circle cx="190" cy="120" r="4"/><circle cx="40" cy="170" r="4"/><circle cx="100" cy="170" r="4"/><circle cx="160" cy="170" r="4"/><circle cx="220" cy="170" r="4"/><circle cx="25" cy="220" r="4"/><circle cx="55" cy="220" r="4"/><circle cx="85" cy="220" r="4"/><circle cx="115" cy="220" r="4"/><circle cx="145" cy="220" r="4"/><circle cx="175" cy="220" r="5.5"/><circle cx="205" cy="220" r="4"/><circle cx="235" cy="220" r="4"/></g><text x="130" y="252" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="11" fill="#24407a">先の端を全部、見込みで比べて選ぶ</text></svg><svg viewBox="0 0 260 270" role="img" aria-label="二つ目の木。同じ形の木の中ほどに、歩いている人の点がある。点の周りの数手先だけが濃く見え、その先は薄い点線。数手先の一つの点で、十分として止まっている" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="260" height="270" rx="10" fill="#ffffff"/><text x="12" y="22" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#1d2433">② 迷路の中から数手先を見る</text><text x="12" y="40" font-family="Noto Sans JP, sans-serif" font-size="10.5" fill="#5b6476">サイモン（満足化）</text><g stroke="#d9dde5" stroke-width="1.2" stroke-dasharray="3 3"><line x1="130" y1="70" x2="190" y2="120"/><line x1="190" y1="120" x2="160" y2="170"/><line x1="190" y1="120" x2="220" y2="170"/><line x1="40" y1="170" x2="25" y2="220"/><line x1="40" y1="170" x2="55" y2="220"/><line x1="100" y1="170" x2="85" y2="220"/><line x1="100" y1="170" x2="115" y2="220"/><line x1="160" y1="170" x2="145" y2="220"/><line x1="160" y1="170" x2="175" y2="220"/><line x1="220" y1="170" x2="205" y2="220"/><line x1="220" y1="170" x2="235" y2="220"/></g><circle cx="70" cy="120" r="58" fill="#c4573f" fill-opacity="0.06" stroke="#c4573f" stroke-width="1" stroke-dasharray="4 3"/><g stroke="#9aa3b5" stroke-width="1.4"><line x1="70" y1="120" x2="40" y2="170"/><line x1="70" y1="120" x2="100" y2="170"/></g><g stroke="#c4573f" stroke-width="3.2" stroke-linecap="round"><line x1="130" y1="70" x2="70" y2="120"/><line x1="70" y1="120" x2="100" y2="170"/></g><g fill="#d9dde5"><circle cx="190" cy="120" r="4"/><circle cx="160" cy="170" r="4"/><circle cx="220" cy="170" r="4"/><circle cx="25" cy="220" r="4"/><circle cx="55" cy="220" r="4"/><circle cx="85" cy="220" r="4"/><circle cx="115" cy="220" r="4"/><circle cx="145" cy="220" r="4"/><circle cx="175" cy="220" r="4"/><circle cx="205" cy="220" r="4"/><circle cx="235" cy="220" r="4"/></g><circle cx="130" cy="70" r="4" fill="#9aa3b5"/><circle cx="40" cy="170" r="4" fill="#24407a"/><circle cx="70" cy="120" r="6.5" fill="#c4573f"/><path d="M100,160 l2.9,6 6.6,1 -4.8,4.6 1.1,6.6 -5.8,-3.1 -5.8,3.1 1.1,-6.6 -4.8,-4.6 6.6,-1 z" fill="#9a7d0a"/><text x="112" y="186" font-family="Noto Sans JP, sans-serif" font-size="11" fill="#9a7d0a">十分</text><text x="130" y="252" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="11" fill="#c4573f">見える数手先で、十分な道を選んで止まる</text></svg><svg viewBox="0 0 260 270" role="img" aria-label="三つ目の絵。小さな木を深く進み、外れの枝には×が付く。見つけた所の星から、条件を変えた次の木が立ち、そこでも外れと星があり、さらに次の木が立っていく" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="260" height="270" rx="10" fill="#ffffff"/><text x="12" y="22" font-family="Noto Sans JP, sans-serif" font-size="13" font-weight="700" fill="#1d2433">③ 見つけた所から次の木へ</text><text x="12" y="40" font-family="Noto Sans JP, sans-serif" font-size="10.5" fill="#5b6476">エフェクチュエーション・入れ子の深さ優先探索</text><g stroke-width="2.4" stroke-linecap="round"><line x1="50" y1="62" x2="28" y2="104" stroke="#24407a"/><line x1="50" y1="62" x2="74" y2="104" stroke="#24407a"/><line x1="142" y1="126" x2="120" y2="168" stroke="#c4573f"/><line x1="142" y1="126" x2="166" y2="168" stroke="#c4573f"/><line x1="222" y1="190" x2="204" y2="228" stroke="#9a7d0a" stroke-dasharray="3 3"/><line x1="222" y1="190" x2="242" y2="228" stroke="#9a7d0a" stroke-dasharray="3 3"/></g><g fill="none" stroke="#5b6476" stroke-width="1.2" stroke-dasharray="4 3"><path d="M80,100 Q120,96 136,120"/><path d="M172,164 Q206,160 217,184"/></g><path d="M136,120 l-6,-2 3,-5 z" fill="#5b6476"/><path d="M217,184 l-6,-2 3,-5 z" fill="#5b6476"/><circle cx="50" cy="62" r="5" fill="#24407a"/><circle cx="142" cy="126" r="5" fill="#c4573f"/><circle cx="222" cy="190" r="5" fill="#9a7d0a"/><g stroke="#5b6476" stroke-width="2"><line x1="22" y1="98" x2="34" y2="110"/><line x1="34" y1="98" x2="22" y2="110"/><line x1="114" y1="162" x2="126" y2="174"/><line x1="126" y1="162" x2="114" y2="174"/></g><path d="M74,95 l2.9,6 6.6,1 -4.8,4.6 1.1,6.6 -5.8,-3.1 -5.8,3.1 1.1,-6.6 -4.8,-4.6 6.6,-1 z" fill="#9a7d0a"/><path d="M166,159 l2.9,6 6.6,1 -4.8,4.6 1.1,6.6 -5.8,-3.1 -5.8,3.1 1.1,-6.6 -4.8,-4.6 6.6,-1 z" fill="#9a7d0a"/><text x="14" y="128" font-family="Noto Sans JP, sans-serif" font-size="10.5" fill="#5b6476">外れ・戻る</text><text x="88" y="90" font-family="Noto Sans JP, sans-serif" font-size="10.5" fill="#5b6476">次の木</text><text x="180" y="156" font-family="Noto Sans JP, sans-serif" font-size="10.5" fill="#5b6476">次の木</text><text x="130" y="252" text-anchor="middle" font-family="Noto Sans JP, sans-serif" font-size="11" fill="#9a7d0a">見つけた所から、条件を変えた木が立つ</text></svg></div><figcaption>同じ形の木を、三つの位置から見た図です。①は、先に木の全部を描いて、先の端を全部見込みで比べ、今の一手を選びます（太線）。②は、木の中を歩く人（赤い点）から見ます。見えるのは数手先まで（丸の中）で、十分な道が見つかれば、そこで止まります。③は、深く進み、外れなら戻り（×）、何かを見つけたら（星）、そこから条件を変えた次の木で、また探します。木ははじめから一本あるのでなく、進むうちに立っていきます。論の中身から Claude が描いた図で、どの論の図の写しでもありません。</figcaption></figure>
 
 ①の全探索は、先の分かれ道を全部描いてから、見込みで比べて今の一手を選びます。木の外から全体を見下ろす位置です。③の入れ子の深さ優先探索は、木の中を歩きます。一つの枝を深く試し、外れなら戻って次の枝へ、何かを見つけたら条件を変えた次の木で、また試します。戻ってくるときに、たどった先のものを一つにまとめます（後置再帰）。同じ読み物は、これを「商いは、飽きない」として、次の疑似コードに書いています。
 
@@ -169,7 +169,7 @@ function 試す(いまの所):
 
 <strong>pjdhiro の見方：</strong>全探索と DFS（深さ優先探索）は似たものだが、ジュリアの逆写像は全く別のツリー。
 
-ジュリア集合を描く式 `z → z² + c` は、一歩前へ進むと、値が一つに決まります。逆に一段遡ると、二乗して同じ値になる数は二つある（2 と −2 を二乗すると、どちらも 4 になる）ので、一つ前は二通りに分かれます。もう一段遡ると四通り、k 段遡ると 2 の k 乗通りです。前へは決まり、後ろへは分かれる木です。下の図は、[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-btree)の図「遡りの木」を写したものです。図では、形が見えるように、式に一つの数 `c` を足しています。その数が何に当たるかは、このページでは扱いません。
+ジュリア集合を描く式 `z → z² + c` は、一歩前へ進むと、値が一つに決まります。逆に一段遡ると、二乗して同じ値になる数は二つある（2 と −2 を二乗すると、どちらも 4 になる）ので、一つ前は二通りに分かれます（0 だけは、二乗して 0 になる数が 0 しかないので、一通りです）。もう一段遡ると四通り、k 段遡ると 2 の k 乗通りです。前へは決まり、後ろへは分かれる木です。下の図は、[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-btree)の図「遡りの木」を写したものです。図では、形が見えるように、式に一つの数 `c` を足しています。その数が何に当たるかは、このページでは扱いません。
 
 <figure class="glow-card reader-figure jp-fig" id="jp-btree">
 <p class="jp-fig__title">遡りの木：赤の一点から、一段ごとに +√ と −√ の二つに分かれる</p>
@@ -179,7 +179,7 @@ function 試す(いまの所):
 </div>
 <div class="jp-media" role="group" aria-label="遡りの操作"><button type="button" id="jp-btree-reset" class="jp-media__icon" aria-label="最初から" title="最初から"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2.4v14H6zM19 5v14L9 12z"/></svg></button><button type="button" id="jp-btree-play" class="jp-media__play" aria-pressed="false" aria-label="再生" title="再生・止める"><svg class="jp-media__on" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="jp-media__off" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button><button type="button" id="jp-btree-back" class="jp-media__word">一段戻す</button><button type="button" id="jp-btree-step" class="jp-media__word">一段遡る</button></div>
 <p class="jp-fig__readout jp-fig__readout--pre" id="jp-btree-out">図はページの中の JavaScript で描きます。</p>
-<figcaption>根は、0 から 5 歩前へ打った赤の一点 <code>z₅</code> です。一段遡るごとに、どの点も <code>+√(w − c)</code> と <code>−√(w − c)</code> の二つに分かれ、k 段目は 2 の k 乗の点になります。木は 5 段まで、平面には 10 段まで同じ点を打ちます（紺が浅い段、金が深い段）。赤い太線は、実際に前へ通ってきた道で、5 段で出発の 0 に着きます。ほかの枝は、通らなかった一つ前です。木の点か平面の点をクリックすると、その点と、根からの +√・−√ の道が出ます。図は「起業家の漸化式と、ジュリア集合」のものと同じで、<code>c</code> = −0.79 + 0.13i で計算しています（計算は Claude）。</figcaption>
+<figcaption>根は、0 から 5 歩前へ打った赤の一点 <code>z₅</code> です。一段遡るごとに、どの点も <code>+√(w − c)</code> と <code>−√(w − c)</code> の二つに分かれ（w = c のときだけは、二つが 0 で重なります）、k 段目は、重なりも数えて 2 の k 乗の点になります。木は 5 段まで、平面には 10 段まで同じ点を打ちます（紺が浅い段、金が深い段）。赤い太線は、実際に前へ通ってきた道で、5 段で出発の 0 に着きます。ほかの枝は、通らなかった一つ前です。木の点か平面の点をクリックすると、その点と、根からの +√・−√ の道が出ます。図は「起業家の漸化式と、ジュリア集合」のものと同じで、<code>c</code> = −0.79 + 0.13i で計算しています（計算は Claude）。</figcaption>
 </figure>
 
 探索の木の枝は、打てる手で、歩く人が選ぶものです。遡りの木の枝は、ありえた一つ前で、誰も選んでいません。二乗が符号を捨てたので、今から見ると、出どころが二通りに見えるだけです。実際に通ってきた道は、赤い太線の一本だけです。それでも今からは、どの枝を通ってきたかが決まりません。
@@ -190,10 +190,10 @@ function 試す(いまの所):
 
 | | 探索の木（全探索・入れ子の深さ優先探索） | 遡りの木（逆写像） |
 |---|---|---|
-| 枝は何か | 打てる手。選べるもの | ありえた一つ前。誰も選んでいない |
+| 枝は何か | 打てる手。選べるもの（決定ツリーには、運で分かれる枝もある） | ありえた一つ前。誰も選んでいない |
 | 誰が分けるか | 歩く人が、どれを試すかで | 式が。歩く人はいない |
-| どう在るか | 一本ずつたどられる。全探索と深さ優先探索の違いは、たどり方 | 2 の k 乗の点が、平面の上に一度に在る |
-| 深い所に何があるか | 先の端（見込みの値・見つけたもの） | 境目の形。どこから遡っても同じ形に寄る |
+| どう在るか | 一本ずつたどられる。①は先を全部描いて比べ、③は一枝ずつ試して次の木を立てる | 2 の k 乗の点（重なりも数えて）が、平面の上に一度に在る |
+| 深い所に何があるか | 先の端（見込みの値・見つけたもの） | 境目の形。ほとんどどこから遡っても、同じ形に寄る（c = 0 で 0 から遡るような例外がある） |
 
 </div>
 
@@ -219,7 +219,7 @@ function 試す(いまの所):
 
 <strong>pjdhiro の見方：</strong>未来が向こうからやってくるかのように前を向くとき、その視界の世界は過去の光。そういう逆説的なことを探している。
 
-前に見えるものは、届くまでに時間のかかった光なので、どれも少し前の姿です。全探索の木も、これに似ているかもしれません。先の枝に置く見込みや確率は、過去の頻度や経験から作られます。未来の木を見ているつもりで、材料は過去で、描いているのは今です。遡りの木も、ベルトの上では、今している前向きの計算です。過去を見ているつもりで、今の計算を見ています。
+前に見えるものは、届くまでに時間のかかった光なので、どれも少し前の姿です。全探索の木も、これに似ているかもしれません。先の枝に置く見込みや確率の多くは、過去の頻度や経験から作られます。未来の木を見ているつもりで、材料は過去で、描いているのは今です。遡りの木も、ベルトの上では、今している前向きの計算です。過去を見ているつもりで、今の計算を見ています。
 
 ベルトの上で見直すと、深さ優先探索の「戻る」も、時間が戻ることではありません。とっておいた前の分かれ目を取り出して、次の処理にかけることです。戻っているのは、記憶の中の位置です。
 
@@ -229,7 +229,7 @@ pjdhiro は、起業家の漸化式と、ジュリア集合の読み物を振り
 
 <strong>pjdhiro の見方：</strong>今は、ジュリア集合の逆写像が何を意味するのかを考えることで、未来というものの誤解を解こうとしているのだと思う。最低限それだけはできる。（起業家の漸化式と、ジュリア集合の）仮説が全て間違っていたとしても。
 
-式の上で言えるのは、`z → z²` のような一歩では、前へは一通りに決まり、遡ると二通りに分かれる、ということです。だから「過去は一本で、未来は枝分かれする」という像は、必ずそうなるものではなく、見方の一つです。
+式の上で言えるのは、`z → z²` のような一歩では、前へは一通りに決まり、遡ると（0 を除いて）二通りに分かれる、ということです。だから「過去は一本で、未来は枝分かれする」という像は、必ずそうなるものではなく、見方の一つです。
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>いま、前に見えているものは、いつの光ですか。</p>
 
@@ -245,15 +245,15 @@ pjdhiro は、起業家の漸化式と、ジュリア集合の読み物を振り
 
 <details><summary>先行研究 — 失敗を避けるより、扱っていく（サラスバシー）</summary>
 
-起業家の意思決定を調べたサラスバシーは、エフェクチュエーションの規範の面は、失敗を避けることより、失敗を扱っていくことにかかわる、と書いています（2001）。
+起業家の意思決定を調べたサラスバシーは、成功する企業を作ることについて、エフェクチュエーションに規範の面があるとすれば、それは失敗を避けることより、失敗を扱っていくことにかかわるだろう、と書いています（2001）。その中身は、今後の実証に残しています。
 
 <p><b>原文</b></p>
 
-- p.259："The normative aspects of effectuation ... would have to do with the 'management' of failures rather than with their avoidance."
+- p.259："The normative aspects of effectuation, if any, for the creation of successful firms would have to do with the 'management' of failures rather than with their avoidance."
 
 訳は Claude。
 
-出典：Sarasvathy (2001) "Causation and Effectuation", *Academy of Management Review* 26(2):243–263（本文照合済。[effectuation.org が置いた誌面の写し](https://effectuation.org/hubfs/Journal%20Articles/2016/06/amr01-inevitability-to-contingency-1.pdf)。p.259）
+出典：Sarasvathy (2001) "Causation and Effectuation: Toward a Theoretical Shift from Economic Inevitability to Entrepreneurial Contingency", *Academy of Management Review* 26(2):243–263（本文照合済。[effectuation.org が置いた誌面の写し](https://effectuation.org/hubfs/Journal%20Articles/2016/06/amr01-inevitability-to-contingency-1.pdf)。p.259）
 
 </details>
 
@@ -273,7 +273,7 @@ pjdhiro は、起業家の漸化式と、ジュリア集合の読み物を振り
 
 <strong>pjdhiro の見方：</strong>バックミラーだけ見ながら車を運転するなら、恐怖ですからね。計画の必要性をマクルーハンで解くと、そういうことかなと。怖いからなんとかしたい、という支配欲や防衛。
 
-マクルーハンは、カナダの英文学の教授で、のちにメディアが人の知覚や社会に及ぼす働きを分析した人です。1964 年に『メディア論』（Understanding Media）を出しました。マクルーハンの財団がまとめた言葉の一覧には、次の一文があります。私たちはバックミラー越しに現在を見ていて、うしろ向きに未来へ行進している。
+マクルーハンは、カナダの英文学の教授で、のちにメディアが人の知覚や社会に及ぼす働きを分析した人です。1964 年に『メディア論』（Understanding Media）を出しました。マクルーハンの遺産を管理する団体（The Estate of Marshall McLuhan）がまとめた言葉の一覧には、次の一文があります。私たちはバックミラー越しに現在を見ていて、うしろ向きに未来へ行進している。
 
 車の前の窓に見えるのは今で、バックミラーに映るのは通り過ぎたものです。この一文を、このページは次のように読みます。人は新しい今を、見慣れた過去の像を通して見ていて、未来へ進んでいるのに、顔は過去のほうを向いている。pjdhiro の言うように、バックミラーだけを見て運転するのは怖いことです。その怖さが、前の窓に道を描きたくなる気持ち（計画）を生むのかもしれません。
 
@@ -283,9 +283,9 @@ pjdhiro は、起業家の漸化式と、ジュリア集合の読み物を振り
 
 - "We look at the present through a rear-view mirror. We march backwards into the future."
 
-訳は Claude。財団のサイトの一覧「McLuhanisms」に載っている一文で、一覧には本の名や頁が付いていません。一文の読みは、このページのものです。
+訳は Claude。その団体のサイトの一覧「McLuhanisms」に載っている一文で、一覧には本の名や頁が付いていません。一文の読みは、このページのものです。
 
-出典：マクルーハンの財団（The Estate of Marshall McLuhan）のサイトの「[McLuhanisms](https://marshallmcluhan.com/mcluhanisms/)」（本文照合済。一覧の頭に「Quotations are copyright © 1986, McLuhan Associates, Ltd.」）と、「[Biography](https://marshallmcluhan.com/biography/)」（本文照合済。マニトバ大学とケンブリッジ大学で学び、英文学の教授になり、メディアの分析へ進んだこと、Understanding Media の初版が 1964 年であること）
+出典：マクルーハンの遺産を管理する団体（The Estate of Marshall McLuhan）のサイトの「[McLuhanisms](https://marshallmcluhan.com/mcluhanisms/)」（本文照合済。一覧の頭に「Quotations are copyright © 1986, McLuhan Associates, Ltd.」）と、「[Biography](https://marshallmcluhan.com/biography/)」（本文照合済。マニトバ大学とケンブリッジ大学で学び、英文学の教授になり、メディアの分析へ進んだこと、Understanding Media の初版が 1964 年であること）
 
 </details>
 
@@ -340,7 +340,7 @@ pjdhiro は、起業家の漸化式と、ジュリア集合の読み物を振り
 
 第一部の二つの基準（向かう・やってくる）と同じ形が、ここでもう一度出ているように見えます。どちらも正しい二つの見方があり、片方だけを持つか、どちらで見ているかが曖昧になると、取り違えが生まれる。だから両方を持つ。二つを一つに混ぜるのでなく、区別を残したまま、切り離さずに持つ、ということかもしれません。
 
-こうした逆説の先例として、pjdhiro は、キルケゴールとマクルーハンの名を挙げていました。マクルーハンのバックミラーの言葉は、章「[計画は、怖いから前に道を描くことでもある](#nr-plan)」で見ました。キルケゴールは 1843 年の日記に、哲学の言うとおり、人生はうしろ向きに理解されねばならない、けれどそのために人は、人生は前向きに生きられねばならないという、もう一つの命題を忘れる、と書いています。そして、その命題を考えるほど、時間の中の人生は決して本当には理解できなくなる、うしろ向きの位置に立つための休みを、一瞬も得られないから、と続けます。
+こうした逆説の先例として、pjdhiro は、キルケゴールとマクルーハンの名を挙げていました。マクルーハンのバックミラーの言葉は、章「[計画は、怖いから前に道を描くことでもある](#nr-plan)」で見ました。キルケゴールは 1843 年の日記に、哲学の言うとおり、人生はうしろ向きに理解されねばならない、けれどそのために人は、人生は前向きに生きられねばならないという、もう一つの命題を忘れる、と書いています。そして、その命題を考えるほど、時間の中の人生は決して本当には理解できなくなる、私は、うしろ向きの位置に立つための、すっかり落ち着いた時を、一瞬も得られないから、と続けます。
 
 <details><summary>出典 — キルケゴールの日記（Journalen JJ:167）</summary>
 
