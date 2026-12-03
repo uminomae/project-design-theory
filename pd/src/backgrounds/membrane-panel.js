@@ -33,6 +33,8 @@ function addStyle() {
             cursor: pointer; opacity: 0.55; transition: opacity 0.2s;
         }
         .love-dev-btn:hover, .love-dev-btn:focus-visible, .love-dev-btn[aria-expanded="true"] { opacity: 1; }
+        /* 目次の引き出しを開いている間は隠す（引き出しの右端の項目に重なるため。2026-12-04） */
+        body.toc-open .love-dev-btn { visibility: hidden; }
         .lil-gui.love-panel { --width: 300px; --name-width: 44%; z-index: 1001; }
         .lil-gui.love-panel.autoPlace { top: 56px; right: 34px; max-height: calc(100vh - 120px); overflow: auto; }
         .love-panel-out {
