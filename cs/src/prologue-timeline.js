@@ -50,22 +50,29 @@ export function initPrologueTimeline() {
 
         _timeline.appendChild(_nodesRow);
         _timeline.appendChild(_descArea);
-        // 「現在の定義を読む」は、押すとモーダルで定義のページを開くボタン（付箋帳 i2026111711421795p）
-        _linkEl = document.createElement('button');
-        _linkEl.type = 'button';
+        // 「現在の定義を読む」は、押すとモーダルで定義のページを開く（付箋帳 i2026111711421795p）。
+        // 定義のページへの素のリンク（href）にしておき、ふつうに押したときだけモーダルで開く（#229。新しいタブで開く押し方はそのまま通す）
+        _linkEl = document.createElement('a');
         _linkEl.className = 'btn btn-lg btn-kesson-action btn-kesson-action--primary prologue-definition-btn';
         _linkEl.setAttribute('aria-haspopup', 'dialog');
-        _linkEl.addEventListener('click', () => openDefinitionModal(_linkEl));
+        _linkEl.addEventListener('click', (event) => {
+            if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            openDefinitionModal(_linkEl);
+        });
 
         _timeline.appendChild(_noteEl);
         _timeline.appendChild(_linkEl);
     }
 
-    // feature cards の前に挿入
+    // JS なしでも読める静的な五段の定義（#model-static）があれば、そこをタイムラインに置き換える（#229）
     const container = contentWrap.querySelector('.container');
+    const staticBlock = document.getElementById('model-static');
     const featureCards = document.getElementById('reports-feature-cards');
     if (_timeline && !container?.contains(_timeline)) {
-        if (container && featureCards) {
+        if (staticBlock) {
+            staticBlock.replaceWith(_timeline);
+        } else if (container && featureCards) {
             container.insertBefore(_timeline, featureCards.closest('.reports-tab-content') || featureCards);
         } else if (container) {
             container.appendChild(_timeline);
@@ -85,6 +92,7 @@ function renderTimeline(lang) {
     if (_noteEl) _noteEl.textContent = prologueStrings.note || dict.ja.prologue.note || '';
     if (_linkEl) {
         _linkEl.textContent = prologueStrings.definitionLink || dict.ja.prologue.definitionLink;
+        _linkEl.href = normalized === 'en' ? './reader/five-stages-en.html' : './reader/five-stages.html';
     }
     _nodesRow.innerHTML = '';
 

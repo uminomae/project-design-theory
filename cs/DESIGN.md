@@ -66,7 +66,7 @@ Letter spacing scale:
 
 | 種類 | class | 使う所 |
 |---|---|---|
-| 主のボタン | `btn btn-lg btn-kesson-action btn-kesson-action--primary` | その欄で一番に押してほしいもの（五段階の欄の「現在の定義を読む」、REPORTS の「30領域調査報告」） |
+| 主のボタン | `btn btn-lg btn-kesson-action btn-kesson-action--primary` | その欄で一番に押してほしいもの（五段階の欄の「現在の定義を読む」、30 分野の記録の「30領域調査報告」） |
 | 従のボタン | `btn btn-sm btn-kesson-action` | 補助の操作（記録のモーダルの PDF を開く） |
 
 - 字体：`--ds-font-serif-ui`（Georgia＋Noto Serif JP）・普通の太さ・字間 `--ds-letter-ui-wide`。ゴシック（`--cs-font-sans-ui`）や太字のボタンを新しく作らない
