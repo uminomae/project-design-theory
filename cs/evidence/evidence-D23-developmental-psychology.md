@@ -16,13 +16,19 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D23-devel
 
 この分野には、2026-03-18 に LLM が生成した旧報告（「30 領域調査報告」の発達心理学の日本語版・英語版・プレゼン版）がありました。原典と合わない所が見つかったので、2026-11-10 に公開をやめ、この記録に置き換えました。以下「報告」は、この旧報告を指します。報告は、15 の理論を取り上げ、9 つを「強い対応」（うち 5 つは「限定的射程」つき）としています。報告は、どの論でも、段が次へ進む側だけを五つの段に当てていて、原典にある衝突と至らない形（取り戻せない喪失・古い型の勝利・ずれが直らない形・反芻的な探求・退行）を落としていました。ピアジェの節の「5段階は不均衡を問いとして保持する」という対比は、調べた跡（phase6）が欠損駆動思考の語で書いた対比を、語を替えて写したものでした。原典では、均衡化は「安定した状態への回復」でなく、補いによって次の水準へ進む自己調整として書かれています。5段階の定義は暫定なので、どの段に当たるかの判定は、この記録ではしていません。
 
-本文を読めた論は 11 で、一面の表に並べています。Stern と Tronick を一つにまとめていた論は、Tronick を別の論として立てました。本文を読めなかった論は 5（Kegan・Stern・Erikson・Wilber・Kohlberg）で、表の下に分け、論の数に入れていません。Kegan は Internet Archive に利用者が上げた写しで読んだので未照合とし、読んだ頁を書いています。Stern は書籍で、未照合（書籍）です。成人の発達段階の論（Kegan・Cook-Greuter）では、原典が後の段階を「良い」と書いていない所を控えました（Cook-Greuter 2013、p.3・p.17・p.87）。この記録でも、高い段階や安定した愛着の型を良いものとしては扱いません。
+本文を読めた論は 11 で、一面の表に並べています。Stern と Tronick を一つにまとめていた論は、Tronick を別の論として立てました。成人の発達段階の論（Cook-Greuter）では、原典が後の段階を「良い」と書いていない所を控えました（Cook-Greuter 2013、p.3・p.17・p.87）。この記録でも、高い段階や安定した愛着の型を良いものとしては扱いません。
+
+この記録に置くのは、原典の本文を、無料で読める写しか手元の PDF で読めた論だけです。本文に当たれなかった五つの論（Kegan・Stern・Erikson・Wilber・Kohlberg）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。
+
+この調査は、中心の問いと似た構造を書いている論を探すものです。似ていない論も多くあるはずですが、それがどれだけあるかは調べていません。ここに並ぶ論の数は、分野全体に対する割合ではありません。中心の問いに当たらない論は、該当しないものとして調査の対象から外しています（pjdhiro 2026-12-03）。
+
+一次情報に挙げるのは、無料で読める写し（公開の URL）か手元の PDF があるものだけです。有料で読めなかった文献と、読んでいない書籍は挙げません（pjdhiro 2026-12-03）。
 
 論ごとの節の「旧報告から変わったこと」は、旧報告のどの記述が、原典と照らしてどう変わったかの控えです。判定は、一致・言い過ぎ・取り違え・帰属違い・付け足し・抜け・未判定で書きます。「抜け」は、原典にある衝突や至らない形を旧報告が落としていることです。日本語版・英語版・プレゼン版は旧報告の三つの版で、行の番号はその版の行です。「退避版」は 2026-04-07 までのこの分野の記録、「調べた跡」（phase5〜7）は旧報告を作る途中で LLM が出した下書き、「DR」は 2026-02 に LLM にさせた下調べを指します。どれも今は入口から外してあり、この記録の根拠にはしていません。
 
 ## 一面の表
 
-照合の状態は調べ方の規約 §3 の四つで書きます。論の微細さは、その論が見ている単位の大きさです。ページ（ページの無い原典は節）は、論ごとの節に控えました。この表には、提唱者か同じ論の著者の本文を読めた論だけを置き、本文を読めなかった論は表の下に分けています。番号は論ごとの節の番号です。原典の構造（何と何の兼ね合いか）と Claude の読み替えは各節で分けて書き、この表には原典に書いてあることだけを短く置きます。括弧の中の並べ方の名（片方の勝利など）は、Claude の読み替えです。
+照合の状態は調べ方の規約 §3 の四つで書きます。論の微細さは、その論が見ている単位の大きさです。ページ（ページの無い原典は節）は、論ごとの節に控えました。この表には、提唱者か同じ論の著者の本文を読めた論だけを置いています。番号は論ごとの節の番号です。原典の構造（何と何の兼ね合いか）と Claude の読み替えは各節で分けて書き、この表には原典に書いてあることだけを短く置きます。括弧の中の並べ方の名（片方の勝利など）は、Claude の読み替えです。
 
 | 論 | 対立 | 衝突 | 統合／新たな安定、または統合に至らずにどう終わったか | 論の微細さ | 照合の状態 |
 |---|---|---|---|---|---|
@@ -38,14 +44,6 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D23-devel
 | 11. Luyckx の DIDS（中間ら 2015 の日本語版） | 探求（広い・深い）と、コミットメント（形成・同一化） | 二重のサイクル。探求の中に、不安の高い反芻的な探求が混ざる | コミットメントの形成と同一化に至る。至らない形として、反芻的な探求はコミットメントに寄与せず、自尊感情と負の、抑うつと正の関係を持つ。拡散型拡散・無問題化型拡散の類型も出る | 一人の青年の数年 | 本文照合済（日本語版の論文） |
 | 12. Maslow：動機づけの理論（1943） | 優勢な欲求と、その上に現れる欲求 | 満たされない欲求は、再び現れて人を支配する。葛藤や欲求不満は、基本の欲求を脅かすときだけ病を生む | 下の欲求がある程度満たされると、上の欲求が少しずつ現れる。順は固定でなく、逆転もある。至らない形として、基本の欲求を阻まれた人を「病んだ人」と見る、と書かれる | 一人の動機。生涯 | 本文照合済（大学のサイトの写し） |
 
-本文を読めなかった論（5）は、表に並べず、論の数に入れていません。読めた範囲と読めなかった理由は、論ごとの節の最後の「本文を読めなかった論」に書いています。本文に当たれないものは引用に使わない、という原則のとおりです（pjdhiro 2026-11-09）。
-
-- 1\. Kegan：主体と客体のつり合い（1982）：未照合（書籍。利用者が上げた写しで読んだ）
-- Stern：乳児の対人的世界（1985）：未照合（書籍）
-- Erikson：心理社会的発達段階（1950・1959）：未照合（書籍）
-- Wilber：AQAL：未照合（書籍）
-- Kohlberg：道徳発達段階（Kohlberg & Hersh 1977）：未照合（書誌だけ）
-
 ## 論ごとの節
 
 ### 2. 動的システムアプローチ：A-not-B の誤り
@@ -58,9 +56,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D23-devel
 - Thelen, E., Schöner, G., Scheier, C. & Smith, L. B. (2001). The dynamics of embodiment: A field theory of infant perseverative reaching. *Behavioral and Brain Sciences* 24(1), 1–34. DOI 10.1017/S0140525X01003910。同じ研究室の誌面の PDF（https://web.archive.org/web/20151222143714/http://www.indiana.edu/~cogdev/labwork/DynamicsEmbodiment.pdf 、論評と応答を含む 86 頁）。読んだ頁：p.2・pp.4–9・p.17・pp.21–26。
 - van Geert, P. (1998). A dynamic systems model of basic developmental mechanisms: Piaget, Vygotsky, and beyond. *Psychological Review* 105(4), 634–677. DOI 10.1037/0033-295X.105.4.634-677。台帳に行がある。手元の PDF は Groningen 大学のリポジトリの出版社版で、表紙と書誌が合う。読んだ頁：p.634・pp.644–645・p.655・p.661・p.665。
 - van Geert, P. (2019). Dynamic systems, process and development. *Human Development* 63(3–4), 153–179. DOI 10.1159/000503825。台帳に行がある。台帳の取得先（Karger の PDF）は自動取得に 403 を返した。PMC7050700 の記事の頁（HTML。CC BY-NC-ND）で読んだ。頁が無いので節で控えた：Causality and Complex Dynamic Systems・Process and Structure。
-- Thelen & Smith (1994) の書籍（台帳に行がある）と Thelen (2005)（DOI 10.1080/10481881509348831）は開けていません。
 
-**照合の状態**：Smith & Thelen 2003・Thelen ら 2001 は本文照合済（著者の研究室の写し）。van Geert 1998 は本文照合済（大学のリポジトリ）。van Geert 2019 は本文照合済（PMC の記事の頁。節で控えた）。Thelen & Smith 1994 は未照合（書籍）。
+**照合の状態**：Smith & Thelen 2003・Thelen ら 2001 は本文照合済（著者の研究室の写し）。van Geert 1998 は本文照合済（大学のリポジトリ）。van Geert 2019 は本文照合済（PMC の記事の頁。節で控えた）。
 
 **原典に書いてあること**：
 
@@ -90,9 +87,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D23-devel
 
 - Vygotsky, L. S. (1978). Interaction between learning and development. In M. Cole ら (Eds.), *Mind in Society*（第 6 章）. Harvard University Press。OER Africa が公開している読本の Reading 4（https://www.oerafrica.org/system/files/2024-01/l-l-readersection-one-reading4.pdf ）で読んだ。読本の注に、1978 年の Harvard 版からの編集した抄録とある（[…] の省略がある）。英訳の訳者・編者は Cole ら。先頭が %PDF。頁は読本の頁（pp.29–39）で、原書の頁は控えられていません。
 - 露語の原文（1934 年の『思考と言語』ほか）は探していません。
-- Wood, D., Bruner, J. S. & Ross, G. (1976). The role of tutoring in problem solving. *Journal of Child Psychology and Psychiatry* 17(2), 89–100. DOI 10.1111/j.1469-7610.1976.tb00381.x（Crossref で確かめた）。OpenAlex は Wiley の PDF を OA と挙げるが、自動取得に Cloudflare の確認画面（「Just a moment」）を返した。ブラウザでの保存が要る。
 
-**照合の状態**：Vygotsky 1978 第 6 章は本文照合済（訳。教育の公開読本に載った編集した抄録。頁は読本の頁）。Wood ら 1976 は未照合（書誌だけ）。
+**照合の状態**：Vygotsky 1978 第 6 章は本文照合済（訳。教育の公開読本に載った編集した抄録。頁は読本の頁）。
 
 **原典に書いてあること**（読本の頁）：
 
@@ -122,7 +118,6 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D23-devel
 
 - Tomasello, M., Carpenter, M., Call, J., Behne, T. & Moll, H. (2005). Understanding and sharing intentions: The origins of cultural cognition. *Behavioral and Brain Sciences* 28(5), 675–691（論評と応答を含めて 675–735）. DOI 10.1017/S0140525X05000129。著者の研究所（MPI for Evolutionary Anthropology）のサイトに置かれていた誌面の PDF を、Wayback Machine の記録（https://web.archive.org/web/20161213115758/http://www.eva.mpg.de/documents/Cambridge/Tomasello_Understanding_BehBrainSci_2005_1555292.pdf ）で読んだ。今の URL は 404。MPG PuRe の写しは Anubis の確認画面を返した。読んだ頁：p.675・p.679・pp.681–682・pp.684–685・p.692（Boesch の論評）。
 - Tomasello, M. & Carpenter, M. (2007). Shared intentionality. *Developmental Science* 10(1), 121–125. DOI 10.1111/j.1467-7687.2007.00573.x。同じ研究所のサイトの写し（Wayback：https://web.archive.org/web/20180219135220/http://www.eva.mpg.de:80/documents/Wiley-Blackwell/Tomasello_Shared_DevScience_2007_1554748.pdf ）。読んだ頁：pp.121–123。
-- Carpenter, Nagell & Tomasello (1998) と、「9 か月革命」の語の出どころの書籍（Tomasello 1999）は開けていません。
 
 **照合の状態**：本文照合済（研究所のサイトの写し）。
 
@@ -155,9 +150,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D23-devel
 - Ainsworth, M. D. S. & Bowlby, J. (1991). An ethological approach to personality development. *American Psychologist* 46(4), 333–341. DOI 10.1037/0003-066X.46.4.333。同じサイトの組み直しの写し（https://psychology.psy.sunysb.edu/attachment/online/ainsworth_bowlby_1991.pdf 、12 頁。誌面の頁は無く、写しの頁で控えた）。読んだ頁：写しの p.2・pp.6–9。
 - Bretherton, I. (1992). The origins of attachment theory: John Bowlby and Mary Ainsworth. *Developmental Psychology* 28(5), 759–775. DOI 10.1037/0012-1649.28.5.759。同じサイトの組み直しの写し（https://psychology.psy.sunysb.edu/attachment/online/inge_origins.pdf 、44 頁）。二次資料。読んだ頁：写しの p.1・p.11・pp.19–20・pp.23–24・p.27・p.30。
 - Waters, E., Merrick, S., Treboux, D., Crowell, J. & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. *Child Development* 71(3), 684–689. DOI 10.1111/1467-8624.00176。同じサイトの写し（https://psychology.psy.sunysb.edu/attachment/online/ew_stability.pdf ）。読んだ頁：写しの pp.1–3。
-- Bowlby の『Attachment and Loss』（1969・1973・1980）と、Ainsworth & Bell (1970)（DOI 10.2307/1127388）は開けていません。
 
-**照合の状態**：Bowlby 1958・Ainsworth & Bowlby 1991・Waters ら 2000 は本文照合済（大学のサイトの写し）。Bretherton 1992 は二次資料のみ（Bowlby の三部作の要約として）。『Attachment and Loss』は未照合（書籍）。
+**照合の状態**：Bowlby 1958・Ainsworth & Bowlby 1991・Waters ら 2000 は本文照合済（大学のサイトの写し）。Bretherton 1992 は二次資料のみ（Bowlby の三部作の要約として）。
 
 **原典に書いてあること**：
 
@@ -185,7 +179,6 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D23-devel
 **一次情報**：
 
 - Cook-Greuter, S. R. (2013). *Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making*. 刊行前の版（2013 年 12 月改訂）。著者が cook-greuter.com に置いていた版の Wayback Machine の記録（https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf 、97 頁）。この repo の手元の索引（Cook-Greuter 2013）が同じ版で本文を確かめている。頁は論文の刷りの頁（PDF の頁 − 2）。表紙に許可なく配布しないこととあるので、要約と頁の指示にとどめる。読んだ頁：pp.3–5・pp.7–10・pp.16–17・pp.19–20・p.29・pp.73–79・p.87。
-- Cook-Greuter (2004)（DOI 10.1108/00197850410563902）と Loevinger (1966)（DOI 10.1037/h0023376）は開けていません。
 
 **照合の状態**：本文照合済（著者のサイトの写し）。
 
@@ -217,9 +210,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D23-devel
 **一次情報**：
 
 - Tronick, E. & Beeghly, M. (2011). Infants' meaning-making and the development of mental health problems. *American Psychologist* 66(2), 107–119. DOI 10.1037/a0021631。PMC3135310 の XML（NCBI の efetch）で読んだ。節で控えた：The Mutual Regulation Model・Functions of Reparation・Failed Reparations・The Emergence of Mental Health Problems。
-- Tronick (1989)（DOI 10.1037/0003-066X.44.2.112）と Tronick ら (1978)（DOI 10.1016/S0002-7138(09)62273-1）は、開ける写しが見つかりませんでした（検索に出たのは、ログインの要る個人のサイトだけ）。
 
-**照合の状態**：Tronick & Beeghly 2011 は本文照合済（PMC の XML。節で控えた）。Stern（1985）は、Tronick が退けた同期の見方の側にあり、同じ論の確かめ先にはならないので、本文を読めなかった論として分けました（下の「本文を読めなかった論」）。
+**照合の状態**：Tronick & Beeghly 2011 は本文照合済（PMC の XML。節で控えた）。Stern（1985）は、Tronick が退けた同期の見方の側にあり、同じ論の確かめ先にはならないので、この記録では扱いません（本文を読めていません）。
 
 **原典に書いてあること**（Tronick & Beeghly 2011）：
 
@@ -243,7 +235,6 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D23-devel
 **一次情報**：
 
 - Piaget, J. (1964). Development and learning（Part I: Cognitive development in children）. *Journal of Research in Science Teaching* 2(3), 176–186. DOI 10.1002/tea.3660020306（Crossref で確かめた）。2003 年の同誌 40 周年の付録に再録された誌面（Vol. 40, Supplement, pp.S8–S18）を、Western Oregon University の教員の授業の頁（https://people.wou.edu/~girodm/611/Piaget.pdf ）で読んだ。PDF は付録の 50 頁で、Piaget は PDF の 8〜18 頁。文字の層が無く、頁の画像で読んだ。頁は再録の頁。読んだ頁：pp.S8・S10・S11・S13–S15。
-- Piaget (1952) の書籍と Piaget (1972)（DOI 10.1159/000271225）は開けていません。心理学の記録は、Piaget 1952 を未照合（書籍）としています。
 
 **照合の状態**：本文照合済（授業用の写し。権利は未確認。頁は 2003 年の再録の頁で、頁の画像で読んだ）。
 
@@ -334,7 +325,6 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D23-devel
 **一次情報**：
 
 - 中間玲子・杉村和美・畑野快・溝上慎一・都筑学 (2015). 多次元アイデンティティ発達尺度（DIDS）によるアイデンティティ発達の検討と類型化の試み. 心理学研究 85(6), 549–559. DOI 10.4992/jjpsy.85.13074。J-STAGE の早期公開は 2014 年 11 月 11 日。台帳に行がある。手元の PDF は J-STAGE の誌面。読んだ頁：pp.549–553。
-- Luyckx ら (2006)（台帳に行がある）と Luyckx ら (2008)（台帳に行がある）は開けていません。2008 年の論文は、OpenAlex が Ghent 大学の書誌の頁を挙げたが、本文のファイルは置かれていなかった。Marcia (1966)（DOI 10.1037/h0023281）も開けていません。
 - 精読ノート：精読ノート「Nakama 2014」（書誌は 2015 年と書く）。
 
 **照合の状態**：中間ら 2015 は本文照合済。Luyckx ら 2006・2008 は二次資料のみ（中間ら 2015 の中の要約）。
@@ -383,63 +373,3 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D23-devel
 | 日本語版 65 行「対応なし」、プレゼン版 47 行「条件つき」 | 未判定（版の食い違い） | 中 | 版で格が違う。原典は欲求の阻害・葛藤・病を書いており、「対応なし」とする理由は原典からは出ない |
 | 日本語版 201 行「マズローの自己超越」 | 未判定 | 低 | 1943 年の論文に無い。後の著作の語と見られるが、確かめていない（未照合（記憶）） |
 | 退避版の九つ目の行・phase5 の「段階数の近似」「5欲求」 | 未判定 | 低 | 原典は段の数より、優勢さと少しずつの出方を書く |
-
-### 本文を読めなかった論
-
-提唱者か同じ論の著者の本文に当たれなかった論です。一面の表には並べず、分野の論の数にも入れていません。書いてあるのは、読めた範囲（要旨・二次資料・権利の分からない写しの頁など）と、読めなかった理由です。本文を読めたら、表に戻します。
-
-#### 1. Kegan：主体と客体のつり合い
-
-**要旨**：人は意味を組み立てる存在で、発達は、それまで主体として埋め込まれていたものが、新しい主体の客体になる過程です。つり合いの一つ一つは「進化の休戦」と呼ばれる一時の安定です。人が埋め込まれている環境（culture of embeddedness）は、確認・矛盾・その場にとどまること、の三つの働きをします。
-
-**一次情報**：
-
-- Kegan, R. (1982). *The Evolving Self: Problem and Process in Human Development*. Harvard University Press。台帳に行がある。手元の PDF は Internet Archive に利用者が上げた写し（ファイル名が「_compress.pdf」）で、上げた人と権利は確かめていません。335 頁で、書籍の頁が写しに刷られています。読んだ頁：p.31・p.44・p.86（表 6）・pp.118–120（表 7）・p.121・p.127・pp.129–130・p.149。
-- 著者の論文版 Kegan, R. (1980). Making meaning: The constructive-developmental approach to persons and practice. *The Personnel and Guidance Journal* 58(5), 373–380 は、検索では書誌だけが出て、開ける写しは見つかりませんでした（DOI を確かめていません）。
-- Kegan (1994) *In Over Our Heads*（台帳に行がある）と Lahey ら (1988)（台帳に行がある）は開けていません。
-- 精読ノート：精読ノート「Kegan 1982」（pp.vii–98 を読んだと書く）。ノートの p.31・p.44 の引用は写しの本文と合います。
-
-**照合の状態**：未照合（書籍）。利用者が上げた写しで上の頁を読みました。報告が書く「意識の秩序（orders of consciousness）」の語、Subject-Object Interview、「成人の多くは秩序 3〜4」は 1982 年の本の本文に見当たらず（写しの全文を検索）、1994 年の本か Lahey ら 1988 の内容と見られます。これらは未照合（書籍）です。
-
-**原典に書いてあること**（1982 年の写しの頁）：
-
-- 成長は、埋め込まれた状態から分かれ出ることで、前の主体から新しい客体を作る（p.31）。つり合いの期間は「a kind of evolutionary truce」（p.44）。
-- 表 6（p.86）は 0 から 5 までの六つの段（Incorporative・Impulsive・Imperial・Interpersonal・Institutional・Interindividual）を並べる。表 7（pp.118–120）は、埋め込みの環境の働きを Function 1: Confirmation (holding on)・Function 2: Contradiction (letting go)・Function 3: Continuity（再統合のためにその場にとどまる）とする。
-- holding on は Winnicott の語を引いて書かれる（p.121）。二つ目の働きは手放すこと（p.127）。環境が手放せないとき、環境の側が自分を失うような体験をする（p.127）。手放しに失敗すると、乳児期の三つの主題が否定の形で現れる（p.149）。
-- 三つ目の働き：成長は分離と否認だけでなく、前に自分と混ざっていたものを取り戻し、認め直すこと。「the normal experiences of evolution involve recoverable loss」。移り変わりの最中に環境が消えると「unrecoverable loss」になり、喪（悲嘆）と抑うつを分けるのはこの体験だと書く。二歳の子の「いや」は、取り込み直されるのを防ぐための、古い自分への宣言とされる（pp.129–130）。
-
-**対立・衝突・統合の読み**：原典の兼ね合いは、一人の人と、その人が埋め込まれている環境（家族・学校・仲間など）のあいだにあり、単位は一人の生涯です。確認と矛盾は、どちらも環境の働きとして並べて書かれ、子の側の「いや」という逆らいが移り変わりに欠かせないものとして書かれています。至らない形も書かれています。環境が手放さない形と、環境が早く消えて取り戻せない喪失になる形です。分かれ目は、喪失が取り戻せるかどうかで、移り変わりの時期に環境がその場にとどまるかが条件として書かれています（Claude の読み。教科書の記述ではなく、Kegan の立場です）。Kegan の holding は Winnicott の語で、ここでは原典の語として写すだけにし、ほかの論の語との対応には数えません。主体と客体の面接による段の測り方の妥当性には争いがある、という立場があります（研究の一線。この記録では原典を確かめていません）。
-
-**旧報告から変わったこと**：
-
-| 旧報告の記述 | 判定 | 重さ | 中身 |
-|---|---|---|---|
-| 日本語版 87 行 主体が客体になる変化・段の並び | 一致 | ― | 1982 年の写しの p.31・p.86 と合う。照合の状態は未照合（書籍） |
-| 日本語版 87 行「意識の秩序」「成人の多くは秩序3から4…秩序5に達する人は少数」「Subject-Object Interview」、英語版 41 行 | 未判定 | 中 | 1982 年の本に無い。1994 年の本（台帳に行がある）と Lahey らの内容で、どちらも開けていない。退避版の claims（「Kegan 1994」と書く）から来ている |
-| 日本語版 87〜91 行 確認・矛盾・連続と、移り変わりの喪失に触れない | 抜け | 中 | 原典は、環境の三つの働きと、取り戻せる喪失・取り戻せない喪失を書く（pp.118–130）。報告は段が進む側だけを段に当てている |
-| 日本語版 91 行 秩序3＝縁・秩序4＝渦・秩序5＝束、プレゼン版 55・57 行「最も強いのは 縁→渦→束」「後半三段階の骨格を最も明確に示す理論の一つ」 | 言い過ぎ | 中 | 段の当てはめは 5 段階の定義が決まってから。「最も」と言える比較の跡は無い。出どころは退避版 44 行と phase5 の「Anchor」 |
-| 退避版の最初の行の claims「5つの『意識の秩序』」と、同じ行の 0〜5 の六つ | 取り違え | 低 | 原典の表 6 は 0 から 5 の六つ（p.86） |
-
-#### Stern：乳児の対人的世界（1985）
-
-**要旨**：乳児の自己感を層として書き、情動調律を二者のあいだの強さやリズムの共有として書いた、とされます（報告の言い分。確かめていません）。
-
-**一次情報**：
-
-- Stern, D. N. (1985). *The Interpersonal World of the Infant*. Basic Books。OA の版・著者の論文版を探していません（書籍だけの論）。台帳に行が無い。
-
-**照合の状態**：未照合（書籍）。Tronick は、Stern の同期の見方を名指しで退けているので、Tronick & Beeghly（2011）は Stern の確かめ先になりません。Tronick は別の論（7）として表に並べました。
-
-**旧報告から変わったこと**：
-
-| 旧報告の記述 | 判定 | 重さ | 中身 |
-|---|---|---|---|
-| 日本語版 135 行 五つの自己感・情動調律 | 未判定 | 低 | 未照合（書籍）。五つ目の narrative self が 1985 年の初版にあるかは確かめていない（未照合（記憶）） |
-| 日本語版 137〜139 行「縁は個の成立以前から作動しうる」「個の立ち上がりそのものの条件」、日本語版 197 行 | 付け足し | 中 | Stern の本を確かめておらず、語は phase6 の B1・phase7 の A2 から来ている |
-
-#### Erikson・Wilber・Kohlberg
-
-- Erikson の心理社会的発達段階（『Childhood and Society』1950・『Identity and the Life Cycle』1959）：書籍で、開ける版を探しましたが見つからず、未照合（書籍）です。報告の「各段階の危機が波に集中」（日本語版 64 行）は確かめていません。
-- Wilber の AQAL：学術の論文でなく、書籍だけの論で、未照合（書籍）です。報告も「チェック枠としてのみ」「対応なし」としています（日本語版 67 行）。
-- Kohlberg の道徳発達段階（Kohlberg & Hersh 1977, *Theory Into Practice* 16(2), 53–59, DOI 10.1080/00405847709542675）：Crossref で書誌だけを確かめ、本文は開けていません。未照合です。Gilligan の批判も確かめていません。
-- 三つとも、本文に当たれないものは引用に使わない原則のとおり、表の外のままにします（pjdhiro 2026-11-09）。ウィルバーは、pjdhiro が本を読んで感想を持っているので、Claude が解説するのでなく、あとで pjdhiro の感想を聞く対話に回します。
