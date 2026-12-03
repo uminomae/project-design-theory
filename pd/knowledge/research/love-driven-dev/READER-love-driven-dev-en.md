@@ -1996,13 +1996,13 @@ Procedures are written on the premise that the person moving things can manipula
 
 <details><summary>More — names of methods, and the name Love-Driven Development</summary>
 
-Test-driven development is a way of working in which test code is written before the program itself, and the program code is written so as to pass those tests. A method is something people choose, use following a procedure, and use to come closer to the result they want. The "driven" in the name can be read as saying what the developer places first and proceeds from.
+In test-driven development, test code is written before the body of the program, and the body is written so as to pass those tests. The tests placed at the start are written in the symbols of code, and they are in the developer's hands. The "driven" in the name of the method points to this: what is placed at the start and pulls the development along.
 
-About this reading, pjdhiro says this of the "driven" in Love-Driven Development.
+Can the "driven" in Love-Driven Development be read the same way? pjdhiro says this.
 
 <a id="ldd-drive-moon"></a><strong>pjdhiro's view (translated by Claude):</strong>The "driven" in Love-Driven Development, too, speaks of what people place at the very start. It's just that it can't be shown in symbols. It points to what lies ahead of people. All along. To the moon.
 
-(See also: [the finger pointing at the moon](#ldd-finger))
+That it is placed at the start is the same as in test-driven development. What differs is that it cannot be written in symbols and held in one's hands, as tests can. The moon is the moon of [the finger pointing at the moon](#ldd-finger). The finger pointing at the moon is not the moon itself.
 
 <!--REF:Words and dictionaries-->
 
