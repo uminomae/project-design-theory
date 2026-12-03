@@ -1,7 +1,7 @@
 # 自己実現とは
 
 <div class="reader-lead glow-card" id="sr-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>「自己実現」と聞くと、夢や目標をかなえることを思い浮かべるかもしれません。けれど、この語のもとの意味は、自己が現実のものになること、本来の自己になることでした。</p>
+<p>「自己実現」と聞くと、夢や目標をかなえることを思い浮かべるかもしれません。けれど、この語のもとの意味は、自己が現実のものになること、本来の自己になることでした。19 世紀の倫理学では、その自己は普遍的・絶対的な自我で、社会や全体との調和の中で実現するものでした。</p>
 <p>このページは、自己実現を「ありのままの自己が現実に現れること」と見る pjdhiro の見方に、Claude が、これまでの言われ方と、同じ向きの論を調べて答えています。</p>
 <p>🚧 調べている途中のページです。本文で確かめられていない論は、終わりの「調査中の論」の章に分けて置いています。</p>
 </div>
@@ -13,18 +13,18 @@
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-自己実現の語は、19 世紀の哲学では本来の自己の実現を、20 世紀の心理学では生き物が自分の本性を現実にする働きを指してきました。pjdhiro は、弱さも悪さも不安も受け容れて自分を認めると、守りを外した自己が現れる、と見ています。心理学と臨床の論には、受け容れることを自己実現の大事な要素に置くもの、受け容れたあとに守りがほどけて変化が起きるとするものがあります。受け容れることを自己実現の始まりに置くところは、このページの仮説です。
+自己実現の語は、19 世紀の哲学では、普遍的・絶対的な自我を、社会や全体との調和の中で実現することを指していました。20 世紀の心理学では、ゴールドスタインが、生き物が自分の本性を現実にする働きをこの語で呼び、マズローはそれを人の一つの欲求に限って使いました。pjdhiro は、弱さも悪さも不安も受け容れて自分を認めると、守りを外した自己が現れる、と見ています。心理学と臨床の論には、受け容れることを自己実現の大事な要素に置くもの、受け容れたあとに変化が起きるとするものがあります。受け容れることを自己実現の始まりに置くところと、そのあいだに守りがほどける段を置くところは、このページの仮説です。
 </div>
 
 <details><summary>要点 — 定義・よくある誤解・このページの見方・効く条件</summary>
 
 <div class="tablefit cols-2">
 
-| 定義 | 哲学の倫理説では、人が自分の能力を実現することが本当の善だとした（グリーン 1883）。心理学では、生き物が自分の本性を現実にしようとする傾向で、ただ一つの駆動だとした（ゴールドスタイン 1939）。ユングは個性化を、本来の自己になること、自己実現と言い換えた（1928） |
+| 定義 | 哲学の倫理説では、人が自分の能力を実現することが本当の善だとした（グリーン 1883）。そこで実現する自己は、普遍的・絶対的な自我で、社会や全体との調和の中で実現するものだった。心理学では、生き物が自分の本性を現実にしようとする傾向で、ただ一つの駆動だとした（ゴールドスタイン 1939）。ユングは個性化を、本来の自己になること、自己実現と言い換えた（1928） |
 |---|---|
 | よくある誤解 | 自己実現は、夢や目標を成し遂げることである。辞書は、その意味を、もとの意味から「転じて」生まれた意味として載せている |
 | このページの見方 | pjdhiro は、ありのままの自己が現実に現れること、と見ている。弱さも悪さも不安も受け容れ、自分が自分を認めると、そのあとに守りを外した自己が現れる |
-| 効く条件 | 受け容れることは、守りを責めて外すことではない。ネフは自分への思いやりが、責められる恐れなしに自分を見る安心をつくると書き、シャーマンとコーエンは、自分の値打ちを確かめたあとでは、脅かす知らせを守りに頼らずに受け取れるとまとめている |
+| 効く条件 | 受け容れることは、守りを責めて外すことではない。ネフは自分への思いやりが、自分で自分を責める恐れなしに自分を見る安心をつくると書き、シャーマンとコーエンは、自分の値打ちを確かめたあとでは、脅かす知らせを守りに頼らずに受け取れるようになりうる、とまとめている |
 
 </div>
 
@@ -46,13 +46,13 @@
 
 <a id="sr-history"></a>「自己実現」と聞くと、マズローの欲求の段階のいちばん上を思い浮かべる人が多いかもしれません。けれど、語の来歴は、マズローより古いところから始まっています。
 
-19 世紀の英国の哲学者ブラッドリーは、なぜ道徳的であるべきかという問いに、目的は自己実現だと答えました（1876 年）。同じ時代のグリーンは、人の能力の実現が、その人の本当の善になると書きました（1883 年）。グリーンは、能力は実現されるまで、それが何かは分からない、とも書いています。
+19 世紀の英国の哲学者ブラッドリーは、なぜ道徳的であるべきかを論じました（1876 年）。そこでは「何のために」という問いの形を退け、道徳の目的とは何かと問い直しています。そして、その目的は自己実現としか言い表せない、と書きました。同じ時代のグリーンは、人の能力の実現が、その人の本当の善になると書きました（1883 年）。グリーンは、能力は実現されるまで、それが何かは分からない、とも書いています。
 
-日本語の「自己実現」は、この流れの訳語として生まれました。教育学者の佐々木英和は、中島力造がグリーンの流れの self-realisation を「自我実現」と訳した 1895 年の論文を、この語の初めと見ています。佐々木は、この語の大本を心理学の通念と決めつけるのは誤りである可能性が極めて高い、と書いています（2021 年）。
+日本語の「自己実現」は、この流れの訳語として生まれました。教育学者の佐々木英和は、中島力造が 1895 年に、ミューアヘッドの倫理学書を紹介した文の中で、グリーンの流れの self-realisation を「自我実現」と訳したことを、この語の初めと見ています。佐々木は、当時の自己実現を、個人と社会との調和を説く思想と見ています。また、この語の大本を心理学の通念と決めつけるのは誤りである可能性が極めて高い、と書いています（2021 年）。
 
-心理学では、神経学者のゴールドスタインが、生き物が自分の本性を現実にしようとする傾向を、ただ一つの駆動に置きました（1939 年）。ユングは、個性化（本来の自己になること）を、自己実現とも訳せると書きました（1928 年）。マズローは 1943 年に、生理・安全・愛・承認の欲求が満たされたあとにも、人は自分がなりうるものになろうとする、と書き、これを自己実現の欲求と呼びました。
+心理学では、神経学者のゴールドスタインが、生き物が自分の本性を現実にしようとする傾向を、ただ一つの駆動に置きました（1939 年）。ユングは、個性化（本来の自己になること）を、自己実現とも訳せると書きました（1928 年）。マズローは 1943 年に、生理・安全・愛・承認の欲求が満たされても、その人に合ったことをしていなければ、たいてい新しい不満が生まれる、と書きました。人は自分がなりうるものにならなければならない、とも書き、これを自己実現の欲求と呼びました。
 
-いまの辞書には、二つの意味が並んでいます。一つは、自己が本来もっている真の自我を完全に実現すること、というグリーンやブラッドリーの倫理説の意味です。もう一つは、転じて、自分の目的や理想の実現に向けて努力し、成し遂げること、という意味です。夢や目標をかなえる、という読みは、あとから生まれたほうの意味です。pjdhiro の「ありのままの自己が現実に現れる」は、もとの意味の側に近いと読めます。
+いまの辞書には、二つの意味が並んでいます。一つは、自己が本来もっている真の絶対的な自我を完全に実現すること、というグリーンやブラッドリーの倫理説の意味です。もう一つは、転じて、自分の目的や理想の実現に向けて努力し、成し遂げること、という意味です。夢や目標をかなえる、という読みは、あとから生まれたほうの意味です。pjdhiro の「ありのままの自己が現実に現れる」は、もとの意味の側に近いと読めます。
 
 辞書に二つの意味が並んでいるのを見て、pjdhiro は、こう問いました。
 
@@ -60,7 +60,7 @@
 
 同じ言葉が、心の発達の段階によって違う意味で受け取られる、という見方です。この問いを仮説として置き、成人の発達の段階の研究に当ててみます。
 
-発達心理学者のクック＝グロイターは、自分で選んだ基準で目標と成果を追う段階を「達成者」と呼び、西洋の文化の多くが目指してきた段階だと書いています（2013 年）。この段階の人は、目標や理想を果たせないことに罪の意識を抱きやすく、前進と統制を失うことを恐れます。守りの一つには、影（自分の受け容れにくい面）を抑え込むことが挙がっています。夢や目標を成し遂げることを自己実現と呼ぶ読みは、この段階から見たときに、いちばん自然に立つ読みではないでしょうか。
+発達心理学者のクック＝グロイターは、自分で選んだ基準で目標と成果を追う段階を「達成者」と呼び、西洋の文化の多くが目指してきた段階だと書いています（2013 年）。この段階の人の抑うつは、目標や理想を果たせないことへの罪の意識の形をとりやすい、と書いています。前進と統制を失うことへの恐れも挙がっています。守りの一つには、影（自分の受け容れにくい面）を抑え込むことが挙がっています。夢や目標を成し遂げることを自己実現と呼ぶ読みは、この段階から見たときに、いちばん自然に立つ読みではないでしょうか。
 
 クック＝グロイターは、その先の「戦略家」の段階の主な関心に、自己実現と、影を自分のものとし始めることを並べています。この段階の人は、これまで切り離してきた自分の部分を見つけ直して自分のものにし、影の側をより認められるようになる、とも書いています。そして、達成者が「なれる限り最善であろう」とするのに対して、戦略家は「なりうる限りのものになろう」とする、と二つを対比しています。最善を目指して影を抑え込む段階と、影を自分のものにしていく段階とでは、同じ「自己実現」の語が指すものも、違って見えるのかもしれません。
 
@@ -68,11 +68,11 @@
 
 <details><summary>出典</summary>
 
-出典：[Bradley (1876)](https://archive.org/details/ethicalstudies00bradgoog) *Ethical Studies*, Essay II "Why should I be moral?"（本文照合済。パブリックドメイン。Internet Archive にある Google の走査で読んだ。pp.68–69 に「'Realize yourself' does not mean merely 'Be a whole,' but 'Be an infinite whole.'」、p.76 に最終の目的は self-realization としてしか言い表せない、という段。奇数頁の柱が写しに出ないので、頁には幅がある）。
+出典：[Bradley (1876)](https://archive.org/details/ethicalstudies00bradgoog) *Ethical Studies*, Essay II "Why should I be moral?"（本文照合済。パブリックドメイン。Internet Archive にある Google の走査で読んだ。pp.68–69 に「'Realize yourself' does not mean merely 'Be a whole,' but 'Be an infinite whole.'」、pp.75–76 に、「'what for?'」の問いの形はどの倫理説にも通るわけではないとして退け、目的があるならそれは何かと問い直して、最終の目的は self-realization としてしか言い表せない、という段。奇数頁の柱が写しに出ないので、頁には幅がある）。
 
 出典：[Green (1883)](https://archive.org/details/prolegomenatoe00greeuoft) *Prolegomena to Ethics*（本文照合済。パブリックドメイン。Internet Archive にあるトロント大学の走査で読んだ。§180, p.189 に「man has definite capabilities, the realisation of which, since in it alone he can satisfy himself, forms his true good」、§194, p.204 に「he cannot know what his capabilities are till they are realised」）。
 
-出典：佐々木英和 (2021)「[日本語「自己実現」の歴史的原点についての実証研究](https://uuair.repo.nii.ac.jp/record/12725/files/71-1-17-sasaki.pdf)」『宇都宮大学共同教育学部研究紀要』71（本文照合済。宇都宮大学の機関リポジトリ。初出を『哲学雑誌』1895 年 12 月号の中島力造の訳と見る段と、心理学の通念と決めつけるのは誤りの可能性が極めて高い、という段）。佐々木英和 (2023)「[辞書活用的に進める言葉の探索法](https://uuair.repo.nii.ac.jp/record/13713/files/73-1-07_sasaki.pdf)」『宇都宮大学共同教育学部研究紀要』73（本文照合済。同じリポジトリ）。
+出典：佐々木英和 (2021)「[日本語「自己実現」の歴史的原点についての実証研究](https://uuair.repo.nii.ac.jp/record/12725/files/71-1-17-sasaki.pdf)」『宇都宮大学共同教育学部研究紀要』71（本文照合済。宇都宮大学の機関リポジトリ。初出を『哲学雑誌』1895 年 12 月号の中島力造の訳（ミューアヘッドの倫理学書の紹介）と見る段と、当時の自己実現を個人と社会との調和の思想とする段〔要約・p.374 前後〕と、心理学の通念と決めつけるのは誤りの可能性が極めて高い、という段）。佐々木英和 (2023)「[辞書活用的に進める言葉の探索法](https://uuair.repo.nii.ac.jp/record/13713/files/73-1-07_sasaki.pdf)」『宇都宮大学共同教育学部研究紀要』73（本文照合済。同じリポジトリ）。
 
 出典：[Goldstein (1939)](https://archive.org/details/organismholistic00gold) *The Organism*（本文照合済。Internet Archive にあるデューク大学図書館の走査で読んだ。p.196 に「This tendency to actualize its nature, to actualize "itself," is the basic drive, the only drive by which the life of the organism is determined.」、p.197 の見出し「ONLY ONE DRIVE: SELF-ACTUALIZATION」）。
 
@@ -82,7 +82,7 @@
 
 出典：デジタル大辞泉「自己実現」（本文照合済。[コトバンクの「自己実現」の頁](https://kotobank.jp/word/%E8%87%AA%E5%B7%B1%E5%AE%9F%E7%8F%BE-70868)。ブリタニカ国際大百科事典 小項目事典の項も同じ頁にある）。一つめの意味に「自己が本来もっている真の絶対的な自我を完全に実現すること」、二つめに「転じて、自分の目的、理想の実現に向けて努力し、成し遂げること」。
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) *Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making*（本文照合済。著者が配っていた刊行前の版で、読んだのは、著者のサイト cook-greuter.com にあった版の Wayback の記録。達成者は p.40 に「It is the target stage for much of Western culture.」、p.49 に守りの「suppression of shadow」、p.50 に目標と理想を果たせないことの罪の意識と「Fear of loss of progress, control」。戦略家は p.62 の「Chief concern: development of self and others, self-actualization, integration, beginning to own shadow」、p.67 に、切り離してきた部分を自分のものにし「The shadow side of the self can be acknowledged to a greater degree」、同じ頁に「trying "to become the most one can become" in contrast to the goal of Achievers hoping to be the best one can be」）。
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) *Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making*（本文照合済。著者が配っていた刊行前の版で、読んだのは、著者のサイト cook-greuter.com にあった版の Wayback の記録。達成者は p.40 に「It is the target stage for much of Western culture.」、p.49 に守りの「suppression of shadow」、p.50 の「Depression:」の項に「Conscientious persons most often suffer depression in the form of guilt…」と、目標と理想を果たせないことの罪の意識、同じ頁に「Fear of loss of progress, control」。戦略家は p.62 の「Chief concern: development of self and others, self-actualization, integration, beginning to own shadow」、p.67 に、切り離してきた部分を自分のものにし「The shadow side of the self can be acknowledged to a greater degree」、同じ頁に「trying "to become the most one can become" in contrast to the goal of Achievers hoping to be the best one can be」）。
 
 原典を読むなら：ブラッドリーとグリーンはパブリックドメインで、Internet Archive で全文を読めます。ユングの英訳の初版も同じです。語の来歴は、佐々木 2021 が日本語で読めます。
 
@@ -92,7 +92,7 @@
 
 <a id="sr-accept"></a>pjdhiro の見方の一つめの部分は、弱さも悪さも受け容れることです。自分の悪いところまで受け容れる、と聞くと、開き直りや甘えのように聞こえるかもしれません。けれど、自己実現を論じてきた人たちの中には、まさにそこを大事な所に置いた人がいます。
 
-ユングは、人の本性は光だけでできているのでなく、影にも満ちている、と書きました（1928 年）。無意識の中身を意識に取り込んでいくと、ある種の思慮深い寛容が生まれ、受け容れにくい性格の要素も受け容れられるようになる、とも書いています。ユングにとって、個性化（自己実現）は、この取り込みの先にあります。
+ユングは、人の本性は光だけでできているのでなく、影にも満ちている、と書きました（1928 年）。無意識の中身を意識に取り込んでいくと、ある種の思慮深い寛容が生まれ、受け容れにくい性格の要素も受け容れられるようになる、とも書いています。ただしユングは、この寛容は立派に見えても、しばしば美しい身振りにすぎない、と留保しています。ユングにとって、個性化（自己実現）は、この取り込みの先にあります。
 
 このユングの個性化の過程は、pjdhiro がこの見方に行き着いたきっかけでもあります。
 
@@ -110,7 +110,7 @@
 
 <details><summary>出典</summary>
 
-出典：[Jung (1928)](https://archive.org/details/dli.ministry.24254) *Two Essays on Analytical Psychology*（本文照合済。上の章と同じ写し。p.143 に「human nature is not constituted wholly of light, but also abounds in shadows」、p.142 に、無意識の中身を取り込むと「a certain thoughtful tolerance」が生まれる、という段）。
+出典：[Jung (1928)](https://archive.org/details/dli.ministry.24254) *Two Essays on Analytical Psychology*（本文照合済。上の章と同じ写し。p.143 に「human nature is not constituted wholly of light, but also abounds in shadows」、p.142 に、無意識の中身を取り込むと「a certain thoughtful tolerance」が生まれる、という段と、すぐ続く文の「often little more than a beautiful gesture」）。
 
 出典：[Ryff (2014)](https://doi.org/10.1159/000353263) "Psychological well-being revisited: Advances in the science and practice of eudaimonia", *Psychotherapy and Psychosomatics* 83(1):10–28（本文照合済。読んだのは [PMC の NIH 著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC4241300/)で、頁は出ていない）。序の節「Conceptual Foundations and Empirical Indicators」に「Such points of convergence became the basis for distilling six key components of well-being」と、Table 1 の自己受容の高い人「acknowledges and accepts multiple aspects of self including good and bad qualities」。
 
@@ -126,9 +126,9 @@
 
 この言葉にある、不安と共にいること・勇気・安心の三つは、それぞれ、これまでの論の言葉とつながります。
 
-安心とのつながりを書いたのは、精神科医の森田正馬です。森田は、不安を取り除こうとするのでなく、あるがままに受け容れるように説きました。いつも不安心である、という心に住みついていれば、そこに初めて大きな安心がある、と書いています（1928 年）。苦しいことも忍耐して、毎日のなすべきことをなし、自分の人生の欲望を追っていく、とも続けます。
+安心とのつながりを書いたのは、精神科医の森田正馬です。森田は、いつも不安心である、という心に住みついていれば、そこに初めて大きな安心がある、と書いています（1928 年）。苦しいことも忍耐して、毎日のなすべきことをなし、自分の人生の欲望を追っていく、とも続けます。
 
-勇気の側では、ゴールドスタインが、不安に耐える力を本当の勇気と呼びました（1939 年）。勇気とは、存在の衝撃に「はい」と答えることで、その衝撃は、自分の本性を実現するために担わなければならないものだ、と書いています。ゴールドスタインにとって、不安に耐えることは、自己実現の外でなく、その中にあります。
+勇気の側では、ゴールドスタインが、不安に耐える力を、本当の勇気の現れと呼びました（1939 年）。勇気とは、存在の衝撃に「はい」と答えることで、その衝撃は、自分の本性を実現するために担わなければならないものだ、と書いています。ゴールドスタインにとって、不安に耐えることは、自己実現の外でなく、その中にあります。
 
 不安と勇気を一組にして見ることについて、pjdhiro は、こうも話しています。
 
@@ -136,15 +136,15 @@
 
 不安を、まず消したいものとして感じる人にとっては、不安を消さないまま、その中にいることが、勇気に等しいのかもしれません。不安をそれほど消したいと感じない人には、不安と勇気が一組だという言葉は、ぴんとこないのでしょう。人による違いの見方は、「[性格とは](personality.html)」で見ています。
 
-不安と共にいることそのものは、心理療法のアクセプタンス＆コミットメント・セラピー（ACT）が手立てとして教えてきました。ACT は、心の中に湧く不快なものを、形や頻度を変えようとせずに抱きとめることを、受容と呼んでいます。不安の強い人に、不安を一つの感じとして、守りなしに十分に感じるよう伝える、と書いています（ヘイズたち、2006 年）。
+不安と共にいることそのものは、心理療法のアクセプタンス＆コミットメント・セラピー（ACT）が手立てとして教えてきました。ACT は、心の中に湧く不快なものを、形や頻度を、必要もないのに変えようとはせずに抱きとめることを、受容と呼んでいます。不安の強い人に、不安を一つの感じとして、守りなしに十分に感じるよう伝える、と書いています（ヘイズたち、2006 年）。
 
-森田は安心を、ゴールドスタインは勇気を、ACT は守りなしに感じることを書きました。三つの論は、pjdhiro が一つの状態に重ねて呼んだものを、それぞれ別の面から書いてきたのかもしれません。不安とは何かは、「[不安とは](anxiety.html)」で見ています。
+森田は安心を、ゴールドスタインは存在が脅かされる場面での勇気を、ACT は守りなしに感じることを書きました。三つの論は、pjdhiro が一つの状態に重ねて呼んだものを、それぞれ別の面から書いてきたのかもしれません。不安とは何かは、「[不安とは](anxiety.html)」で見ています。
 
 <details><summary>出典</summary>
 
 出典：森田正馬 (1928)『神經質ノ本態及療法』（本文照合済。[国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/1049833)。p.210 に「常に不安心である、といふ心に常住して居れば、其處に初めて大なる安心がある」、p.216 に「恐怖の苦しい事も忍耐して、每日のなすべき事をなし、更に自分の人生の慾望を追ふて」）。
 
-出典：[Goldstein (1939)](https://archive.org/details/organismholistic00gold) *The Organism*（本文照合済。上の章と同じ写し。pp.305–306 に、勇気は「an affirmative answer to the shocks of existence, which must be borne for the actualization of one's own nature」）。
+出典：[Goldstein (1939)](https://archive.org/details/organismholistic00gold) *The Organism*（本文照合済。上の章と同じ写し。p.306 に、不安を担う力は本当の勇気の現れで、存在が脅かされる場面の話だという段。pp.305–306 に、勇気は「an affirmative answer to the shocks of existence, which must be borne for the actualization of one's own nature」）。
 
 出典：[Hayes, Luoma, Bond, Masuda & Lillis (2006)](https://doi.org/10.1016/j.brat.2005.06.006) "Acceptance and commitment therapy: Model, processes and outcomes", *Behaviour Research and Therapy* 44(1):1–25（本文照合済。読んだのは[ジョージア州立大学の機関リポジトリの著者稿](https://hdl.handle.net/20.500.14694/13122)で、頁は著者稿の頁。p.7 に受容は「the active and aware embrace of those private events … without unnecessary attempts to change their frequency or form」、「anxiety patients are taught to feel anxiety, as a feeling, fully and without defense」）。
 
@@ -160,7 +160,7 @@ pjdhiro は、前に、自己受容について次のように話しています
 
 ここで認める人は、自分です。人に認められるかどうかに関わらない、という点では、前の章のエリスの「人に認められるかどうかに関わらず、自分を無条件に受け容れる」が近いところです。
 
-心理学者のネフは、自分への思いやり（セルフ・コンパッション）を、自分を高く評価すること（自尊感情）と分けて論じました（2003 年）。自分を高く評価しようとすると、評価を守るために、自分の至らなさが自分の目から隠されることがある、とネフは書きます。自分に思いやりを向けると、責められる恐れなしに、自分をはっきり見るための心の安心が生まれる、と続けます。自分を認めることと、自分を高く評価することは、似ているようで違う働きをするのかもしれません。
+心理学者のネフは、自分への思いやり（セルフ・コンパッション）を、自分を高く評価すること（自尊感情）と分けて論じました（2003 年）。失敗で自分をきびしく責めるときには、自尊感情が脅かされないように、自分の至らなさが自分の目から隠されることがよくある、とネフは書きます。自分に思いやりを向けると、自分で自分を責める恐れなしに、自分をはっきり見るための心の安心が生まれる、と続けます。自分を認めることと、自分を高く評価することは、似ているようで違う働きをするのかもしれません。
 
 <details><summary>出典</summary>
 
@@ -168,7 +168,7 @@ pjdhiro は、前に、自己受容について次のように話しています
 
 出典：自己受容の pjdhiro の見方＝Love駆動開発の発言集（[pd/knowledge/research/love-driven-dev/README.md](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/README.md)）の「自己受容」の項。
 
-出典：[Neff (2003)](https://doi.org/10.1080/15298860390129863) "Self-compassion: An alternative conceptualization of a healthy attitude toward oneself", *Self and Identity* 2(2):85–101（本文照合済。読んだのは[著者のサイト self-compassion.org の写し](https://self-compassion.org/wp-content/uploads/publications/SCtheoryarticle.pdf)。p.87 に「the protective functions of the ego will often act to screen inadequacies from self-awareness so that one's self-esteem is not threatened」と「By giving compassion to oneself, however, one provides the emotional safety needed to see the self clearly without fear of self-condemnation」）。
+出典：[Neff (2003)](https://doi.org/10.1080/15298860309032) "Self-compassion: An alternative conceptualization of a healthy attitude toward oneself", *Self and Identity* 2(2):85–101（本文照合済。読んだのは[著者のサイト self-compassion.org の写し](https://self-compassion.org/wp-content/uploads/publications/SCtheoryarticle.pdf)。p.87 に、「When the self is harshly judged for its failings」という条件のもとで「the protective functions of the ego will often act to screen inadequacies from self-awareness so that one's self-esteem is not threatened」と「By giving compassion to oneself, however, one provides the emotional safety needed to see the self clearly without fear of self-condemnation」）。
 
 </details>
 
@@ -176,25 +176,25 @@ pjdhiro は、前に、自己受容について次のように話しています
 
 <a id="sr-defense"></a>pjdhiro の見方の終わりの部分は、順番です。受け容れて自分を認めた、そのあとに、守りを外した自己が現れる、という順です。守りを外そうとして外すのでなく、受け容れたあとに、守りが要らなくなる、と読めます。
 
-来談者中心療法のロジャーズは、自分の歩みを振り返る講演で、同じ順番を自分の体験として語っています（1961 年の本の第 1 章）。自分を、はっきり不完全な人間として受け容れやすくなってきた、と言い、そのうえで「不思議な逆説は、私がありのままの自分を受け容れると、私は変わる、ということだ」と続けます。同じ本の第 8 章では、キルケゴールの「本当にそうである自己であること」を引き、変化は、人が本当にそうであるものであろうとするとき、いちばん起きやすくなるのだろう、と書いています。ありのままであろうとすることは、悪く、破壊的になることではないか、という恐れにも答えています。性の気持ちも、怠けたい気持ちも、敵意も、感じてよいし、そうであってよい。それでも世界の屋根は落ちてこない、とロジャーズは書きます。
+来談者中心療法のロジャーズは、二つの講演を編んだ章で、受け容れることと変わることの順を、来談者からも、自分の経験からも学んだこととして語っています（1961 年の本の第 1 章）。自分を、はっきり不完全な人間として受け容れやすくなってきた、と言い、そのうえで「不思議な逆説は、私がありのままの自分を受け容れると、私は変わる、ということだ」と続けます。同じ本の第 8 章では、キルケゴールの「本当にそうである自己であること」を引き、変化は、人が本当にそうであるものであろうとするとき、いちばん起きやすくなるのだろう、と書いています。ありのままであろうとすることは、悪く、破壊的になることではないか、という恐れにも答えています。療法の中で来談者は、性の気持ちも、怠けたい気持ちも、敵意も感じ、そうであっても、世界の屋根は落ちてこないと知っていく、とロジャーズは書きます。
 
-ゲシュタルト療法の心理療法家ベイサーは、これを変化の逆説と呼びました（1970 年）。変化は、自分でないものになろうとするときではなく、自分であるものになるときに起きる、と書いています。なりたい自分をいったん置いて、いまの自分であろうとするとき、変化が起きる、という見方です。
+ゲシュタルト療法の心理療法家ベイサーは、ロジャーズとは別の流派で、同じ向きのことを書いています（1970 年）。ベイサーは、パールズの仕事に暗に含まれていた変化の理論を、変化の逆説と呼びました。変化は、自分でないものになろうとするときではなく、自分であるものになるときに起きる、と書いています。なりたい自分をいったん置いて、いまの自分であろうとするとき、変化が起きる、という見方です。
 
 マズローも、守りと成長の関係を論じた論文で、守りを責めずに先に安全を置く順番を書いています（1956 年）。人は、成長の喜びと安全の不安が、成長の不安と安全の喜びを上回るときに、前へ育つ、とマズローは書きます。そして、安全の欲求は成長の欲求より強く働く、と続けます。よい親や治療者や教育者は、恐れへの敬意と、守りや退行の力が自然なものだという理解が要ることを知っているかのようにふるまう。成長は安全からしか生まれないと分かっていて、守りがとても固いなら、それには十分な理由があると考える、とも書いています。
 
-社会心理学の自己肯定化の研究は、実験の側から近いことを報告してきました。シャーマンとコーエンのまとめによると、人は、自分の値打ちを脅かす知らせを受けると、それを歪めたり退けたりして自分を守ろうとします。けれど、先に自分の大事にしている価値を確かめておくと、同じ知らせに、守りの偏りに頼らずに向き合えるようになります（2006 年）。自分の値打ちが、目の前の場面の評価だけに懸かっていないと分かると、脅かしを歪める必要が減る、と書いています。
+社会心理学の自己肯定化の研究は、実験の側から近いことを報告してきました。シャーマンとコーエンのまとめによると、人は、自分の値打ちを脅かす知らせを受けると、それを歪めたり退けたりして自分を守ろうとします。けれど、先に自分の大事にしている価値を確かめておくと、同じ知らせに、守りの偏りに頼らずに向き合えるようになりえます（2006 年）。自分の値打ちが、目の前の場面の評価だけに懸かっていないと分かると、脅かしを歪める必要が減る、と書いています。
 
-守りを外したあとに現れる自己を、ユングは、ペルソナ（人に見せる仮面）の偽りの覆いから解き放たれた自己として書きました（1928 年）。ゴールドスタインは、いまある状態をただ保とうとすることを、病んだ生き物に特徴的なふるまいとし、自己実現の働きが狭まった形と見ました（1939 年）。守ることそのものが、自己が現れることを狭めることがある、という見方として読めます。
+ユングは、個性化の目的を、自己を二つのものから解き放つことだと書きました（1928 年）。一つはペルソナ（人に見せる仮面）の偽りの覆いで、もう一つは無意識のイメージの暗示する力です。ゴールドスタインは、いまある状態をただ保とうとすることを、病んだ生き物に特徴的なふるまいとし、自己実現の働きが狭まった形と見ました（1939 年）。守ることそのものが、自己が現れることを狭めることがある、という見方として読めます。
 
-精神分析家のウィニコットは、守りと、その奥の自己を、偽りの自己と本当の自己という言葉で書きました（1960 年）。偽りの自己は、周りに合わせることからできあがり、本当の自己を隠して守る働きをする、とウィニコットは書きます。健康に近い場合には、偽りの自己は、本当の自己が自分のものとして生き始められる条件を探すことを、いちばんの関心にしている、とも書いています。そして、自発的な身振りこそが本当の自己の働きで、創造的でありうるのも、本物だと感じられるのも、本当の自己だけだ、と続けます。ウィニコットが本当の自己の現れる条件に置いたのは、応えてくれる環境でした。ほどよい母親が、乳児の万能の表現に応えることをくり返すと、そのくり返しが乳児の弱い自我に力を与え、本当の自己が生き始める、と書いています。自分で自分を受け容れることより、受け容れてくれる他者の側に重みがあります。
+精神分析家のウィニコットは、守りと、その奥の自己を、偽りの自己と本当の自己という言葉で書きました（1960 年）。偽りの自己は、周りに合わせることからできあがり、本当の自己を隠して守る働きをする、とウィニコットは書きます。偽りの自己の五つの配置のうち、健康の側に寄った三つめでは、偽りの自己は、本当の自己が自分のものとして生き始められる条件を探すことを、いちばんの関心にしている、とも書いています。そして、自発的な身振りこそが本当の自己の働きで、創造的でありうるのも、本物だと感じられるのも、本当の自己だけだ、と続けます。ウィニコットが本当の自己の現れる条件に置いたのは、応えてくれる環境でした。ほどよい母親が、乳児の万能の表現に応えることをくり返すと、そのくり返しが乳児の弱い自我に力を与え、本当の自己が生き始める、と書いています。自分で自分を受け容れることより、受け容れてくれる他者の側に重みがあります。
 
-このように、受け容れる → 守りがほどける → 自己が現れる、という順番には、臨床と実験の両方に、同じ向きの論があります。ただ、シャーマンとコーエンが確かめさせたのは、弱さそのものでなく、弱さとは別の所にある自分の値打ちでした。弱さそのものを受け容れることが、同じように守りをほどくのかは、まだ確かめていないところです。守りの働きそのものは、「[心理的防衛機制とは](defense-mechanisms.html)」で見ています。
+このように、受け容れる → 守りがほどける → 自己が現れる、という順番には、臨床と実験の両方に、同じ向きの論があります。ただ、ロジャーズとベイサーが書いているのは、受け容れると変わる、というところまでです。そのあいだに守りがほどける段を置くのは、このページの見方です。また、シャーマンとコーエンが確かめさせたのは、弱さそのものでなく、弱さとは別の所にある自分の値打ちでした。弱さそのものを受け容れることが、同じように守りをほどくのかは、まだ確かめていないところです。守りの働きそのものは、「[心理的防衛機制とは](defense-mechanisms.html)」で見ています。
 
 <details><summary>出典</summary>
 
-出典：Rogers (1961) *On Becoming a Person: A Therapist's View of Psychotherapy*, Houghton Mifflin（本文照合済。ただし読んだのは、米国の公立カレッジ Spokane Falls Community College の教員が授業用に置いた、1961 年の版の走査。第 1 章「This is me」は[授業用の写しの PDF](https://faculty.sfcc.spokane.edu/InetShare/AutoWebs/kimt/rogers%20this%20is%20me.pdf)で、p.17 に「It becomes easier for me to accept myself as a decidedly imperfect person」と「the curious paradox is that when I accept myself as I am, then I change.」。第 8 章「"To be that self which one truly is"」は[同じ教員の写しの PDF](https://faculty.sfcc.spokane.edu/InetShare/AutoWebs/kimt/rogers%20to%20be%20that%20self.pdf)で、p.166 にキルケゴールの引用、p.176 に「Change is facilitated, probably maximized, when one is willing to be what he truly is.」、p.177 の節「Does it imply being evil?」に「to be what one truly is would mean to be bad, evil, uncontrolled, destructive」という恐れと「the roof of the world does not fall in」。出版社・著者・大学の機関リポジトリの写しは見つからず、授業の写しの性格を添えて載せている）。
+出典：Rogers (1961) *On Becoming a Person: A Therapist's View of Psychotherapy*, Houghton Mifflin（本文照合済。ただし読んだのは、米国の公立カレッジ Spokane Falls Community College の教員が授業用に置いた、1961 年の版の走査。第 1 章「This is me」は[授業用の写しの PDF](https://faculty.sfcc.spokane.edu/InetShare/AutoWebs/kimt/rogers%20this%20is%20me.pdf)で、p.3 に「This chapter combines two very personal talks」、p.17 に「It becomes easier for me to accept myself as a decidedly imperfect person」と「the curious paradox is that when I accept myself as I am, then I change.」と「I have learned this from my clients as well as within my own experience」。第 8 章「"To be that self which one truly is"」は[同じ教員の写しの PDF](https://faculty.sfcc.spokane.edu/InetShare/AutoWebs/kimt/rogers%20to%20be%20that%20self.pdf)で、p.166 にキルケゴールの引用、p.176 に「Change is facilitated, probably maximized, when one is willing to be what he truly is.」、p.177 の節「Does it imply being evil?」に「to be what one truly is would mean to be bad, evil, uncontrolled, destructive」という恐れと、療法の中の来談者について「the whole course of his experience in therapy contradicts these fears」と「the roof of the world does not fall in」。出版社・著者・大学の機関リポジトリの写しは見つからず、授業の写しの性格を添えて載せている）。
 
-出典：Beisser (1970) "The paradoxical theory of change", Fagan & Shepherd 編 *Gestalt Therapy Now*（本文照合済。読んだのは [The Gestalt Journal Press のサイトの版](https://gestalt.org/arnie.htm)で、原典の頁は写しに無い。「change occurs when one becomes what he is, not when he tries to become what he is not.」、「change can occur when the patient abandons, at least for the moment, what he would like to become and attempts to be what he is.」）。
+出典：Beisser (1970) "The paradoxical theory of change", Fagan & Shepherd 編 *Gestalt Therapy Now*（本文照合済。読んだのは [The Gestalt Journal Press のサイトの版](https://gestalt.org/arnie.htm)で、原典の頁は写しに無い。冒頭の段で、パールズの仕事に暗に含まれていた変化の理論を「I will call it the paradoxical theory of change」と名付ける。「change occurs when one becomes what he is, not when he tries to become what he is not.」、「change can occur when the patient abandons, at least for the moment, what he would like to become and attempts to be what he is.」）。
 
 出典：Maslow (1956) "Defense and growth", *Merrill-Palmer Quarterly* 3(1):36–47（本文照合済。パブリックドメイン。読んだのは [Internet Archive が走査した誌面](https://archive.org/details/sim_merrill-palmer-quarterly_fall-1956_3_1)。ペンシルベニア大学の Online Books Page が、この誌の号も寄稿も著作権の更新が無い、として公開の写しに挙げている。p.38 に「We grow forward when the delights of growth and anxieties of safety are greater than the anxieties of growth and the delights of safety.」、p.40 に「Safety needs are prepotent over growth needs.」、p.43 に、よい親や治療者や教育者は「He implies that he understands that growth can emerge only from safety. He feels that if a person's defenses are very rigid this is for a good reason」。のちに *Toward a Psychology of Being*〔1962〕の第 4 章に入った）。
 
@@ -214,9 +214,9 @@ pjdhiro は、前に、自己受容について次のように話しています
 
 一つは、受け容れることを、自己実現の始まりでなく、良く生きている人の特徴の一つとして並べる切り取り方です。リフの六つの面では、自己受容は、人生の目的や人としての成長などと並ぶ一つの面です。どれが先に来るかは書かれていません（六つの面は「[心理的ウェルビーイングとは](psychological-well-being.html#pwb-acceptance)」）。
 
-もう一つは、受け容れることを、行動のための手立てとして置く切り取り方です。ACT は、受容はそれ自体が目的ではなく、自分の大事にしていることに沿った行動を増やすためのものだ、と書いています。森田が、不安をあるがままにしたうえで、毎日のなすべきことをなす、と続けたのも、同じ向きに読めます。
+もう一つは、受け容れることを、行動のための手立てとして置く切り取り方です。ACT は、受容はそれ自体が目的ではなく、自分の大事にしていることに沿った行動を増やすためのものだ、と書いています。森田が、恐怖の苦しさも忍耐して、毎日のなすべきことをなす、と続けたのも、同じ向きに読めます。
 
-さらに、19 世紀の哲学の自己実現は、受け容れることより、より大きな全体に加わって自己を広げることに重みを置いていました。ブラッドリーは、全体の一員にならなければ全体にはなれない、と書いています。グリーンは、悪徳と徳は同じ一つの衝動から出る、とも書いています。悪さを自己の外へ切り離さないところは、このページの見方とも響き合います。
+さらに、19 世紀の哲学の自己実現は、受け容れることより、より大きな全体に加わって自己を広げることに重みを置いていました。ブラッドリーは、全体の一員にならなければ全体にはなれない、と書いています。グリーンは、悪徳と徳は同じ一つの衝動から出て、その衝動の向かう先によってどちらにもなる、とも書いています。グリーンは悪徳を、自己の実現が見つからない向きに求める、自らを損なう探し方として書いています。悪さを自己の外へ切り離さないところは、このページの見方とも響き合います。
 
 どの論も、自己実現という同じものの、違う面に触れているのかもしれません。受け容れることを始まりに置くか、特徴に置くか、手立てに置くかは、過程のどこから見たかの違いとして読めます。
 
@@ -226,7 +226,7 @@ pjdhiro は、前に、自己受容について次のように話しています
 
 出典：[Hayes ほか (2006)](https://doi.org/10.1016/j.brat.2005.06.006)（本文照合済。上の章と同じ著者稿。p.8 に「Acceptance … in ACT is not an end in itself」）。
 
-出典：[Bradley (1876)](https://archive.org/details/ethicalstudies00bradgoog)（本文照合済。上の章と同じ写し。p.73 に「You can not be a whole, unless you join a whole.」）。[Green (1883)](https://archive.org/details/prolegomenatoe00greeuoft)（本文照合済。上の章と同じ写し。§176, p.183 の、悪徳と徳の源は同じ一つの衝動だ、という段）。
+出典：[Bradley (1876)](https://archive.org/details/ethicalstudies00bradgoog)（本文照合済。上の章と同じ写し。p.73 に「You can not be a whole, unless you join a whole.」）。[Green (1883)](https://archive.org/details/prolegomenatoe00greeuoft)（本文照合済。上の章と同じ写し。§176, pp.182–183 に「the impulse which becomes the source, according to the direction it takes, both of vice and of virtue」と、悪徳を自らを損なう探し方として書く段）。
 
 </details>
 
@@ -252,6 +252,6 @@ pjdhiro は、前に、自己受容について次のように話しています
 
 ## 集め方と出典
 
-<a id="sr-method"></a>このページの文責は Claude にあります。pjdhiro の言葉は「pjdhiro の見方」として引いた所だけです。
+<a id="sr-method"></a>このページの文責は Claude にあります。pjdhiro の言葉は「pjdhiro の見方」「pjdhiro の問い」「pjdhiro の体験」として引いた所だけです。
 
 語の来歴・人間性心理学・受容から変化が起きるとする臨床の論・実証の研究と批判、の四つに分けて原典を探し、本文で確かめられたものだけを各章に置きました。出典は、各章の終わりの「出典」の畳みにあります。各章で論を並べた切り取り方（受け容れる・認める・守りがほどける）は、pjdhiro の見方の言葉に沿って、このページが分けたものです。

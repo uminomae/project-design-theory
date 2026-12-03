@@ -1,9 +1,9 @@
 # 理解負債とは
 
 <div class="reader-lead glow-card" id="cdt-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>AI がコードを書く速さに、人の理解が追いつかない。その差に、2025 年から理解負債という名が付きました。AI が生んだ新しい問題のように聞こえますが、語を使った人たち自身は、そうは見ていません。</p>
+<p>AI がコードを書く速さに、人の理解が追いつかない。その差は、2025 年から、AI と結びついて理解負債の名で語られるようになりました。AI が生んだ新しい問題のように聞こえますが、語を使った人たち自身は、そうは見ていません。</p>
 <p>語がどこから出てきて、何と何の差を指すのかを知っておくと、AI で加速すると言われる話を、昔からあった差の続きとして読めます。原典を、Claude が調べてまとめています。</p>
-<p>🚧 まだ確かめの途中のページです。2025 年より前にこの語が使われていなかったかは、まだ探しきれていません。</p>
+<p>🚧 まだ確かめの途中のページです。2017 年より前にこの語が使われていなかったかは、まだ探しきれていません。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -11,7 +11,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>理解負債とは、何と何の差でしょうか。この語は、誰が、いつから使ってきたのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-理解負債は、コードを作る速さに、人がそれを理解する速さが追いつかないときに積もる差の名前です。確かめられたいちばん早い使い方は、ジェイソン・ゴーマンの 2025 年 9 月の記事です。オスマニは、システムにあるコードの量と、人が本当に理解している量との差、と定義しています。語を使った人たちは、差そのものは新しくなく、新しいのは規模と速さだ、と書いています。四十年前のナウアの論文にも、文書に写せない理論として、同じ差の一つの面が書かれていたと読めます。
+理解負債は、コードを作る速さに、人がそれを理解する速さが追いつかないときに積もる差の名前です。ソフトウェアでの早い使い方には、エイミー・J・コーの 2017 年の論文があります。AI が生むコードにこの語を結びつけたのは、ジェイソン・ゴーマンの 2025 年 9 月の記事です。オスマニは、システムにあるコードの量と、人が本当に理解している量との差、と定義しています。語を使った人たちは、差そのものは新しくなく、新しいのは規模と速さだ、と書いています。四十年前のナウアの論文にも、文書に写せない理論として、同じ差の一つの面が書かれていたと読めます。
 </div>
 
 <details><summary>要点 — 語の定義・よくある誤解・このページの視点・効く条件</summary>
@@ -32,13 +32,15 @@
 
 <!--OPEN-->
 
-<a id="cdt-term"></a>理解負債（comprehension debt）は、コードを作る速さに、人がそれを理解する速さが追いつかないときに積もる差の名前です。この語の使い方として確かめられたいちばん早いものは、ジェイソン・ゴーマンが 2025 年 9 月 30 日に自分のブログに書いた記事です。ゴーマンは、チームがコードを理解できるより速くコードを作ると、自分が理解負債と呼んできたものが生まれる、と書きました。生成されたコードは、使われていれば、いつか変える時が来ます。AI の道具では変えられない時には、人が自分で手を入れる前に、まずコードを理解しなければなりません。ゴーマンは、そのための余分な時間を負債と見ています。
+<a id="cdt-term"></a>理解負債（comprehension debt）は、コードを作る速さに、人がそれを理解する速さが追いつかないときに積もる差の名前です。この語は、AI の前にも使われていました。ソフトウェア工学の研究者のエイミー・J・コーは、2017 年の論文で、スタートアップの開発に三年加わって見たことを報告しています。その中でコーは、技術者が頭に持つ実装の振る舞いの像と、実際の振る舞いとのずれを、理解負債と呼びました。
+
+AI が生むコードにこの語を結びつけたのは、ジェイソン・ゴーマンが 2025 年 9 月 30 日に自分のブログに書いた記事です。ゴーマンは、チームがコードを理解できるより速くコードを作ると、自分が理解負債と呼んできたものが生まれる、と書きました。生成されたコードは、使われていれば、いつか変える時が来ます。AI の道具では変えられない時には、人が自分で手を入れる前に、まずコードを理解しなければなりません。ゴーマンは、そのための余分な時間を負債と見ています。
 
 翌月の記事で、ゴーマンは、理解負債を、壊さずに変えるために理解するのにかかる余分な時間、と書き直しました。誰が書いたコードかは問わない書き方です。
 
 <details><summary>出典</summary>
 
-出典：Gorman (2025)「[Comprehension Debt: The Ticking Time Bomb of LLM-Generated Code](https://codemanship.wordpress.com/2025/09/30/comprehension-debt-the-ticking-time-bomb-of-llm-generated-code/)」Codemanship's Blog, 2025-09-30（著者のブログ。当日の [Wayback の記録](https://web.archive.org/web/20250930125313/https://codemanship.wordpress.com/2025/09/30/comprehension-debt-the-ticking-time-bomb-of-llm-generated-code/)で本文を確認。定義の文は「When teams produce code faster than they can understand it, it creates what I've been calling "comprehension debt".」）／Gorman (2025)「[The AI-Ready Software Developer #10 – Comprehension Debt](https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/)」2025-10-26（本文で確認。「The extra time it takes to understand code so that we can change it without breaking it is what I call comprehension debt.」）
+出典：Ko (2017)「[A three-year participant observation of software startup software evolution](https://doi.org/10.1109/ICSE-SEIP.2017.29)」*2017 IEEE/ACM 39th International Conference on Software Engineering: Software Engineering in Practice Track (ICSE-SEIP)*, pp.3–12（著者の大学の頁に置かれた [PDF](https://faculty.washington.edu/ajko/papers/Ko2017AnswerDashReflection.pdf) で本文を確認。「D. Claim 4: Debt is both technical and cognitive」の節の「I regularly encountered comprehension debt, which reflected the extent to which engineers' mental models of our implementation's behavior was out of sync with its actual behavior」）／Gorman (2025)「[Comprehension Debt: The Ticking Time Bomb of LLM-Generated Code](https://codemanship.wordpress.com/2025/09/30/comprehension-debt-the-ticking-time-bomb-of-llm-generated-code/)」Codemanship's Blog, 2025-09-30（著者のブログ。当日の [Wayback の記録](https://web.archive.org/web/20250930125313/https://codemanship.wordpress.com/2025/09/30/comprehension-debt-the-ticking-time-bomb-of-llm-generated-code/)で本文を確認。定義の文は「When teams produce code faster than they can understand it, it creates what I've been calling "comprehension debt".」）／Gorman (2025)「[The AI-Ready Software Developer #10 – Comprehension Debt](https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/)」2025-10-26（本文で確認。「The extra time it takes to understand code so that we can change it without breaking it is what I call comprehension debt.」）
 
 </details>
 
@@ -92,5 +94,5 @@
 
 ## 保持論点
 
-- 2025 年 9 月より前に、理解負債の語は使われていたのか。
+- 2017 年より前に、理解負債の語は使われていたのか。
 - 時間で言う定義（変える前に理解するのにかかる余分な時間）と、量で言う定義（コードの量と理解の量の差）は、同じ差の、どんな二つの面なのか。

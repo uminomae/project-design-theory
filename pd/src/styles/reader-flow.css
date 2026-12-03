@@ -680,6 +680,7 @@ body.reader-flow .rmap-legend { display: flex; flex-wrap: wrap; align-items: cen
 body.reader-flow .rmap-key { display: inline-block; width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; border: 1px solid var(--glass-border-soft); border-radius: 3px; background: var(--glass-bg-faint); }
 body.reader-flow .rmap-key.is-page, body.reader-flow .rmap-cell.is-page { background: var(--navy); border-color: var(--navy); }
 body.reader-flow .rmap-dai { margin: 0 0 1.2rem; }
+body.reader-flow .rmap-note { font-size: 0.8rem; color: var(--mid); margin: 0.4rem 0 1rem; }
 body.reader-flow .rmap-dai__title { font-family: var(--serif-jp); color: var(--navy); font-size: 1rem; margin: 0 0 0.4rem; }
 body.reader-flow .rmap-count { margin-left: 0.6em; font-size: 0.75rem; color: var(--mid); font-family: var(--sans); }
 body.reader-flow .rmap-chus { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }

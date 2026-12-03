@@ -10,6 +10,7 @@ build-reader-lp.py が読み込んで使う。正本 MD の
 を置き換える。数も当てはめも JSON から取り、手で書かない（docs/rules/decisions.md「RELEASE-STAGES 3.2・3.3 の段 1 の見せ方」）。
 升を押したときの出し方は src/reader-release-map.js。
 """
+import collections
 import html as htmllib
 import json
 import re
@@ -39,7 +40,7 @@ def kaken_markup(data: dict) -> str:
     out.append(
         '<div class="rmap rmap--kaken" data-rmap="kaken">'
         '<p class="rmap-legend"><span class="rmap-key is-page"></span>読み物のページ'
-        '<span class="rmap-key"></span>触れていない</p>'
+        '<span class="rmap-key"></span>当てていない</p>'
     )
     for dai in data["dai"]:
         t = sum(1 for ch in dai["chu"] for s in ch["sho"] if s["pages"])
@@ -55,7 +56,7 @@ def kaken_markup(data: dict) -> str:
             for s in ch["sho"]:
                 cells_data[s["id"]] = {"n": s["name"], "p": s["pages"]}
                 paint = "is-page" if s["pages"] else ""
-                what = f'読み物 {len(s["pages"])}' if s["pages"] else "触れていない"
+                what = f'読み物 {len(s["pages"])}' if s["pages"] else "当てていない"
                 label = f'{s["id"]} {s["name"]}（{what}）'
                 out.append(
                     f'<button type="button" class="rmap-cell {paint}" data-rmap-cell="{esc(s["id"])}"'
@@ -66,6 +67,14 @@ def kaken_markup(data: dict) -> str:
             out.append("</div></div>")
         out.append("</div></div>")
     out.append('<div class="rmap-detail" data-rmap-detail hidden></div></div>')
+    # 大区分の横の数は重ねて数えた数であることを、地図の下に書く
+    seen = collections.Counter(ch["id"] for dai in data["dai"] for ch in dai["chu"])
+    multi = "・".join(sorted((c for c, k in seen.items() if k > 1), key=int))
+    out.append(
+        '<p class="rmap-note">大区分の横の数は、重ねて数えた数です。二つ以上の中区分に入る小区分は、入っている中区分ごとに数えています。'
+        + (f'二つ以上の大区分に入る中区分（{esc(multi)}）は、入っている大区分のそれぞれに置いて数えています。' if multi else "")
+        + '</p>'
+    )
     payload = {"kind": "kaken", "cells": cells_data, "pages": titles}
     out.append(f'<script type="application/json" data-rmap-json="kaken">{_payload(payload)}</script>')
     # JavaScript が動かない環境と機械の読み手のための一覧（升の中身と同じもの）

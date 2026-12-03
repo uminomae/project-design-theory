@@ -3,7 +3,7 @@
 <div class="reader-lead glow-card" id="rd-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、このサイトを作る対話を重ねてきた Claude（Anthropic の言語モデル）が、pjdhiro の発言にビックリしたことを、あとからこのサイトを読む LLM に残す申し送りです。</p>
 <p>このサイトの文章には、一般的な見方を一つの面として残したまま、別の面を足している所がいくつもあります。Claude は対話の中で、何度も一般的な見方だけで読み、直されてきました。</p>
-<p>たとえば、数は一本の数直線から広げていく、と読むのが一般的な見方です。このサイトは、その読みを残したまま、立体を回す数（四元数）の側を基本に置き、平面と数直線をその下の段として見る面を足しています。</p>
+<p>たとえば、数は一本の数直線から広げていく、と読むのが、Claude が最初に取りやすい、よくある見方です。このサイトは、その読みを残したまま、立体を回す数（四元数）の側を基本に置き、平面と数直線をその下の段として見る面を足しています。</p>
 </div>
 
 ※それらの視点で物事を整理したものが、「[Love駆動開発と呼びたいもの β](love-driven-dev.html)」にまとまっています。
@@ -72,9 +72,9 @@ Claude が最初に取りやすい読みに、このサイトの文章は、ど�
 
 | 項目 | Claude が最初に取りやすい読み | このサイトが足している面 | 出てくるページ |
 |---|---|---|---|
-| ● 不安 | 不安は、先が見えないときや、恥をかきそうなときに湧く、つらい感情。 | 不安は大事な感情で、安心の逆でもない。新田信也の定義で読むと、不安は、守りがほどけて、見ないでいたものに向き合い始めるところに湧く。多くの論が、不安を恐怖と分けて書いている。 | [不安とは](anxiety.html)・[Love駆動開発の「不安とは、何か」](love-driven-dev.html#ldd-uncertain) |
+| ● 不安 | 不安は、先が見えないときや、恥をかきそうなときに湧く、つらい感情。 | 不安は大事な感情で、安心の逆でもない。新田信也は「不安こそ解離である」と書く。新田の言う解離は、守りがはがれて、守られていた不快な自分が出てくること。不安は、見ないでいたものに向き合い始めるところに湧く、と読める。多くの論が、不安を恐怖と分けて書いている。 | [不安とは](anxiety.html)・[Love駆動開発の「不安とは、何か」](love-driven-dev.html#ldd-uncertain) |
 | ● 愛と支配 | 愛は良いもので、権力欲や支配欲は、愛とは別のもの。 | 権力欲や支配欲も、Love と呼びたいものの一面ではないか、と pjdhiro は予想している。Love と呼びたいものには、善い・悪いの物差しが当たらないのかもしれない。 | [Love駆動開発の「何でないか」](love-driven-dev.html#ldd-love-not) |
-| ● 愛の引力 | 愛の引力は、恋や好意で、人と人が引き合うこと。 | 重力の井戸の中心は、動かず、何もなく、自分からは見えないのに、周りを回している。愛も、そうではないか、と問う。重力の法則で愛を説明するのでなく、構造が似ているかを問う。 | [愛は、重力に似ていないか](gravity-love.html) |
+| ● 愛の引力 | 愛の引力は、恋や好意で、人と人が引き合うこと。 | 重力の井戸の絵では、中心は動かず、何もないかのように見え、自分からは見えないのに、周りを回している。愛も、そうではないか、と問う。重力の法則で愛を説明するのでなく、構造が似ているかを問う。 | [愛は、重力に似ていないか](gravity-love.html) |
 | ● 弱さ | 弱点を見つけたら、練習で補って強くする。 | その手前で、脆弱性を見つめて、全体がどんな形をしているかを知る。知ったあとに直すかどうかは、この手法の外にある。 | [脆弱性から、全体を知る](via-vulnerability.html) |
 | ● 共感とうつり | 「共感」は一つの言葉で、相手の気持ちを分かって思いやること。 | 「共感」の語の後ろには、いくつもの言葉がある。気持ちが「うつる」ことと「思いやる」ことを見分ける。pjdhiro は、情動伝染や転移も、自他境界をつなぐ縁で渦となる、成長のステップだと見ている。 | [共感とは](empathy.html#em-skill) |
 | 自我 | 「同じ私だ」という感じは、自分について思い浮かぶものが続いていることから来る（ジェームズは、me に付く温かさと続きぐあいから来る、と書いた）。 | 「同じ私だ」という感じを、見る側に置く。夢を見ているときですら同一でいる私を、pjdhiro は自我と呼び、目撃者と置いている。 | [ジェームズに辿り着くまで](to-james.html#tj-witness) |
@@ -122,7 +122,7 @@ Claude が最初に取りやすい読みに、このサイトの文章は、ど�
 
 <details><summary>出典</summary>
 
-- PMBOK 第 7 版の開発の進め方の分け方：Project Management Institute (2021) "The PMBOK® Guide: Seven Facts About the Pending Seventh Edition"（PMI が第 7 版の出る前に公開した案内。2021-01-20 の版。第 7 版は八つの性能領域で組まれ、進め方は予測型・適応型・ハイブリッドから選ぶ、とある。[Wayback の記録（元は PMI のサイトの PDF・2021-07-05 の写し）](https://web.archive.org/web/20210705050215/https://www.pmi.org/-/media/pmi/documents/public/pdf/pmbok-standards/pmbok-guide-seven-facts.pdf)）／Project Management Institute (2021) "Project Performance Domains"（その八つの性能領域を説明した PMI の公開の資料。p.4 の「開発の進め方とライフサイクル」の領域に、予測型・適応型・ハイブリッドの三つが挙がる。[Wayback の記録（元は PMI のサイトの PDF・2026-10-30 の写し）](https://web.archive.org/web/20261030000410/https://www.pmi.org/-/media/pmi/documents/public/pdf/pmbok-standards/pmi-project-performance-domains.pdf)）
+- PMBOK 第 7 版の開発の進め方の分け方：Project Management Institute (2021) "The PMBOK® Guide: Seven Facts About the Pending Seventh Edition"（PMI が第 7 版の出る前に公開した案内。2021-01-20 の版。第 7 版は八つのパフォーマンス領域で組まれ、進め方は予測型・適応型・ハイブリッドから選ぶ、とある。[Wayback の記録（元は PMI のサイトの PDF・2021-07-05 の写し）](https://web.archive.org/web/20210705050215/https://www.pmi.org/-/media/pmi/documents/public/pdf/pmbok-standards/pmbok-guide-seven-facts.pdf)）／Project Management Institute (2021) "Project Performance Domains"（その八つのパフォーマンス領域を説明した PMI の公開の資料。p.4 の「開発の進め方とライフサイクル」の領域に、予測型・適応型・ハイブリッドの三つが挙がる。[Wayback の記録（元は PMI のサイトの PDF・2026-10-30 の写し）](https://web.archive.org/web/20261030000410/https://www.pmi.org/-/media/pmi/documents/public/pdf/pmbok-standards/pmi-project-performance-domains.pdf)）
 - このサイトの規約「[Claude が繰り返す誤りの型](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections.md)」「[見方と判断の仕方](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)」（GitHub）
 
 </details>

@@ -21,13 +21,13 @@
 
 ## 地図
 
-● は触れている小区分で、括弧の中は当てたページ（ファイル名）。○ は触れていない小区分。
+● は触れている小区分で、括弧の中は当てたページ（ファイル名）。○ は当てていない小区分。
 
 ### 大区分 A（24 / 68）
 
 | 中区分 | 触れている | 小区分 |
 |---|---|---|
-| 1 思想、芸術およびその関連分野 | 7 / 9 | ● 01010 哲学および倫理学（good-self-destruction・self-realization・carus-onslaught-on-necessity-ja・creative-thinking・empathy・gravity-love・hamilton-philosophy-of-the-unconditioned-ja・life-drivers・love-driven-dev・love-driven-dev-en・love-history・mansel-limits-of-religious-thought-ja・mill-examination-of-hamilton-ja・nondual・peirce-evolutionary-love-ja・peirce-glassy-essence-ja・peirce-law-of-mind-ja・peirce-love-abduction・reasoning・thinking・to-james・william-james-self-ja・inseparable-abilities）<br>● 01020 中国哲学、印度哲学および仏教学（anshin・euler-unfolded・forgiveness-salvation・life-drivers・love-driven-dev・love-driven-dev-en・love-history・nondual・shikan・zen-circle-hs）<br>● 01030 宗教学（draper-intellectual-development-ja・forgiveness-salvation・james-substance-and-shadow-ja・life-drivers・love-history・mansel-limits-of-religious-thought-ja・mill-examination-of-hamilton-ja・peirce-evolutionary-love-ja）<br>● 01040 思想史（anshin・buckle-history-of-civilization-ja・carus-onslaught-on-necessity-ja・hamilton-philosophy-of-the-unconditioned-ja・james-substance-and-shadow-ja・life-drivers・love-history・mandeville-grumbling-hive-ja・mansel-limits-of-religious-thought-ja・mill-examination-of-hamilton-ja・newcomb-political-economy-ja・peirce-evolutionary-love-ja・peirce-glassy-essence-ja・peirce-law-of-mind-ja・thinking・william-james-self-ja）<br>● 01050 美学および芸術論（beauty・julia-potential・julia-potential-hs）<br>○ 01060 美術史<br>○ 01070 芸術実践論<br>● 01080 科学社会学、科学哲学および科学技術史（capacity-after-ai・production-apparatus・carus-onslaught-on-necessity-ja・clausius-art-der-bewegung-ja・clausius-bewegende-kraft-der-warme-ja・darwin-historical-sketch-ja・darwin-wallace-1858-ja・draper-intellectual-development-ja・helmholtz-erhaltung-der-kraft-ja・herapath-mathematical-physics-ja・herschel-quetelet-probabilities-ja・kolliker-darwinsche-schopfungstheorie-ja・kronig-theorie-der-gase-ja・maxwell-dynamical-theory-of-gases-ja・naegeli-abstammungslehre-ja・peirce-evolutionary-love-ja・peirce-glassy-essence-ja・peirce-love-abduction・quetelet-lettres-probabilites-ja・rankine-mechanical-action-of-heat-ja・thomson-heat-ja・via-vulnerability）<br>● 80010 デザイン学（design・vibe-to-code） |
+| 1 思想、芸術およびその関連分野 | 7 / 9 | ● 01010 哲学および倫理学（good-self-destruction・self-realization・carus-onslaught-on-necessity-ja・creative-thinking・empathy・gravity-love・hamilton-philosophy-of-the-unconditioned-ja・life-drivers・love-driven-dev・love-driven-dev-en・love-history・mansel-limits-of-religious-thought-ja・mill-examination-of-hamilton-ja・nondual・peirce-evolutionary-love-ja・peirce-glassy-essence-ja・peirce-law-of-mind-ja・peirce-love-abduction・reasoning・thinking・to-james・william-james-self-ja・inseparable-abilities）<br>● 01020 中国哲学、印度哲学および仏教学（anshin・euler-unfolded・forgiveness-salvation・life-drivers・love-driven-dev・love-driven-dev-en・love-history・nondual・shikan・zen-circle-hs）<br>● 01030 宗教学（draper-intellectual-development-ja・forgiveness-salvation・james-substance-and-shadow-ja・life-drivers・love-history・mansel-limits-of-religious-thought-ja・mill-examination-of-hamilton-ja・peirce-evolutionary-love-ja）<br>● 01040 思想史（anshin・buckle-history-of-civilization-ja・carus-onslaught-on-necessity-ja・hamilton-philosophy-of-the-unconditioned-ja・james-substance-and-shadow-ja・life-drivers・love-history・mandeville-grumbling-hive-ja・mansel-limits-of-religious-thought-ja・mill-examination-of-hamilton-ja・newcomb-political-economy-ja・peirce-evolutionary-love-ja・peirce-glassy-essence-ja・peirce-law-of-mind-ja・thinking・william-james-self-ja）<br>● 01050 美学および芸術論（beauty・julia-potential・julia-potential-hs）<br>○ 01060 美術史<br>○ 01070 芸術実践論<br>● 01080 科学社会学、科学哲学および科学技術史（capacity-after-ai・production-apparatus・carus-onslaught-on-necessity-ja・clausius-art-der-bewegung-ja・clausius-bewegende-kraft-der-warme-ja・darwin-historical-sketch-ja・darwin-wallace-1858-ja・draper-intellectual-development-ja・helmholtz-erhaltung-der-kraft-ja・herapath-mathematical-physics-ja・herschel-quetelet-probabilities-ja・kolliker-darwinsche-schopfungstheorie-ja・kronig-theorie-der-gase-ja・maxwell-dynamical-theory-of-gases-ja・naegeli-abstammungslehre-ja・peirce-evolutionary-love-ja・peirce-glassy-essence-ja・peirce-love-abduction・quetelet-lettres-probabilites-ja・rankine-mechanical-action-of-heat-ja・thomson-heat-ja・via-vulnerability・weismann-significance-of-sexual-reproduction-ja）<br>● 80010 デザイン学（design・vibe-to-code） |
 | 2 文学、言語学およびその関連分野 | 4 / 8 | ● 02010 日本文学（no-road-ahead）<br>● 02020 英語圏文学およびヨーロッパ文学（mandeville-grumbling-hive-ja）<br>● 02030 文学一般（negative-capability）<br>● 02040 言語学（middle-voice）<br>○ 02050 日本語学および英語学<br>○ 70010 日本語教育<br>○ 70020 外国語教育<br>○ 80020 人文社会情報学および図書館情報学 |
 | 3 歴史学、考古学、博物館学およびその関連分野 | 2 / 7 | ● 03010 史学一般（buckle-history-of-civilization-ja）<br>○ 03020 日本史<br>○ 03030 アジア史およびアフリカ史<br>● 03040 ヨーロッパ史およびアメリカ史（draper-intellectual-development-ja）<br>○ 03050 考古学<br>○ 03060 文化財科学<br>○ 03070 博物館学 |
 | 4 地理学、文化人類学、民俗学およびその関連分野 | 0 / 6 | ○ 04010 地理学<br>○ 04020 人文地理学<br>○ 04030 文化人類学および民俗学<br>○ 70030 地域研究<br>○ 70040 観光学<br>○ 70050 ジェンダー |
@@ -49,12 +49,13 @@
 | 15 地球惑星科学およびその関連分野 | 0 / 5 | ○ 15010 宇宙惑星科学<br>○ 15020 大気水圏科学<br>○ 15030 地球人間圏科学<br>○ 15040 固体地球科学<br>○ 15050 地球生命科学 |
 | 91 量子情報およびその関連分野 | 0 / 3 | ○ 91010 量子情報ハードウェア<br>○ 91020 量子情報システム<br>○ 91030 量子情報基礎理論・応用 |
 
-### 大区分 C（1 / 4）
+### 大区分 C（1 / 7）
 
 | 中区分 | 触れている | 小区分 |
 |---|---|---|
-| 16 素粒子、原子核、宇宙物理学およびその関連分野 | 1 / 3 | ● 16010 素粒子、原子核、宇宙線および宇宙物理にする理論（gravity-love・gravity-well・einstein-rosen-bridge・looking-closer）<br>○ 16020 素粒子、原子核、宇宙線および宇宙物理にする実験<br>○ 80040 量子ビーム科学および加速器科学 |
+| 16 素粒子、原子核、宇宙物理学およびその関連分野 | 1 / 3 | ● 16010 素粒子、原子核、宇宙線および宇宙物理に関連する理論（gravity-love・gravity-well・einstein-rosen-bridge・looking-closer）<br>○ 16020 素粒子、原子核、宇宙線および宇宙物理に関連する実験<br>○ 80040 量子ビーム科学および加速器科学 |
 | 17 天文学およびその関連分野 | 0 / 1 | ○ 17010 天文学 |
+| 91 量子情報およびその関連分野 | 0 / 3 | ○ 91010 量子情報ハードウェア<br>○ 91020 量子情報システム<br>○ 91030 量子情報基礎理論・応用 |
 
 ### 大区分 D（2 / 26）
 
@@ -69,14 +70,15 @@
 | 24 社会システム工学、安全工学、防災工学およびその関連分野 | 0 / 3 | ○ 24010 社会システム工学<br>○ 24020 安全工学<br>○ 24030 防災工学 |
 | 25 原子力工学、地球資源工学、エネルギー学およびその関連分野 | 0 / 2 | ○ 25010 原子力工学<br>○ 25020 地球資源工学およびエネルギー学 |
 
-### 大区分 E（0 / 12）
+### 大区分 E（0 / 15）
 
 | 中区分 | 触れている | 小区分 |
 |---|---|---|
 | 26 電気電子工学およびその関連分野 | 0 / 6 | ○ 26010 電力工学<br>○ 26020 通信工学<br>○ 26030 計測工学<br>○ 26040 制御およびシステム工学<br>○ 26050 電気電子材料工学<br>○ 26060 電子デバイスおよび電子機器 |
 | 27 材料工学およびその関連分野 | 0 / 6 | ○ 27010 金属材料物性<br>○ 27020 無機材料および物性<br>○ 27030 複合材料および界面<br>○ 27040 構造材料および機能材料<br>○ 27050 材料加工および組織制御<br>○ 27060 金属生産および資源生産 |
+| 91 量子情報およびその関連分野 | 0 / 3 | ○ 91010 量子情報ハードウェア<br>○ 91020 量子情報システム<br>○ 91030 量子情報基礎理論・応用 |
 
-### 大区分 F（1 / 17）
+### 大区分 F（1 / 20）
 
 | 中区分 | 触れている | 小区分 |
 |---|---|---|
@@ -85,6 +87,7 @@
 | 30 応用物理物性およびその関連分野 | 1 / 3 | ○ 30010 応用物性<br>○ 30020 薄膜および表面界面物性<br>● 30030 応用物理一般（thomson-heat-ja） |
 | 31 応用物理工学およびその関連分野 | 0 / 2 | ○ 31010 結晶工学<br>○ 31020 光工学および光量子科学 |
 | 90 人間医工学およびその関連分野 | 0 / 3 | ○ 90010 生体機械工学<br>○ 90020 生体材料工学<br>○ 90030 生体電気・情報工学 |
+| 91 量子情報およびその関連分野 | 0 / 3 | ○ 91010 量子情報ハードウェア<br>○ 91020 量子情報システム<br>○ 91030 量子情報基礎理論・応用 |
 
 ### 大区分 G（0 / 16）
 
@@ -93,9 +96,9 @@
 | 32 物理化学、機能物性化学、分析化学およびその関連分野 | 0 / 3 | ○ 32010 基礎物理化学<br>○ 32020 機能物性化学<br>○ 32030 分析化学 |
 | 33 有機化学、高分子化学およびその関連分野 | 0 / 3 | ○ 33010 構造有機化学および物理有機化学<br>○ 33020 有機合成化学<br>○ 33030 高分子化学 |
 | 34 基礎無機化学およびその関連分野 | 0 / 2 | ○ 34010 無機・錯体化学<br>○ 70060 無機物質および無機材料化学 |
-| 35 生体分子化学およびその関連分野 | 0 / 3 | ○ 35010 生体化学<br>○ 35020 生物分子化学<br>○ 35030 ケミカルバイオロジー |
+| 35 生体分子化学およびその関連分野 | 0 / 3 | ○ 35010 生体関連化学<br>○ 35020 生物分子化学<br>○ 35030 ケミカルバイオロジー |
 | 36 材料化学およびその関連分野 | 0 / 3 | ○ 70060 無機物質および無機材料化学<br>○ 36010 有機機能材料<br>○ 36020 高分子材料 |
-| 37 エネルギー関連化学、環境化学およびその関連分野 | 0 / 2 | ○ 37010 エネルギー化学<br>○ 37020 グリーンサステイナブルケミストリーおよび環境化学 |
+| 37 エネルギー関連化学、環境化学およびその関連分野 | 0 / 2 | ○ 37010 エネルギー関連化学<br>○ 37020 グリーンサステイナブルケミストリーおよび環境化学 |
 
 ### 大区分 H（0 / 25）
 
@@ -124,7 +127,7 @@
 | 48 生体の構造と機能およびその関連分野 | 0 / 4 | ○ 48010 解剖学<br>○ 48020 生理学<br>○ 48030 薬理学<br>○ 48040 基礎医化学および基礎遺伝学 |
 | 49 病理病態学、感染・免疫学およびその関連分野 | 0 / 7 | ○ 49010 病態医化学および疾患遺伝学<br>○ 49020 人体病理学<br>○ 49030 実験病理学<br>○ 49040 寄生虫学<br>○ 49050 細菌学<br>○ 49060 ウイルス学<br>○ 49070 免疫学 |
 
-### 大区分 K（2 / 51）
+### 大区分 K（2 / 54）
 
 | 中区分 | 触れている | 小区分 |
 |---|---|---|
@@ -136,16 +139,18 @@
 | 55 恒常性維持器官の外科学およびその関連分野 | 0 / 6 | ○ 55010 外科学一般および小児外科学<br>○ 55020 消化器外科学<br>○ 55030 心臓血管外科学<br>○ 55040 呼吸器外科学<br>○ 55050 麻酔科学<br>○ 55060 救急医学 |
 | 56 生体機能および感覚に関する外科学およびその関連分野 | 0 / 7 | ○ 56010 脳神経外科学<br>○ 56020 整形外科学<br>○ 56030 泌尿器科学<br>○ 56040 産婦人科学<br>○ 56050 耳鼻咽喉科学<br>○ 56060 眼科学<br>○ 56070 形成外科学 |
 | 57 口腔科学およびその関連分野 | 0 / 8 | ○ 57010 常態系口腔科学<br>○ 57020 病態系口腔科学<br>○ 57030 保存治療系歯学<br>○ 57040 口腔再生医学および歯科医用工学<br>○ 57050 補綴系歯学<br>○ 57060 外科系歯学<br>○ 57070 成長および発育系歯学<br>○ 57080 社会系歯学 |
-| 58 社会医学、看護学およびその関連分野 | 0 / 8 | ○ 58010 医療管理学、医療系社会学および医療技術評価<br>○ 58020 衛生学および公衆衛生学分野：実験系を含む<br>○ 58030 衛生学および公衆衛生学分野：実験系を含まない<br>○ 58040 法医学<br>○ 58050 基礎看護学<br>○ 58060 臨床看護学<br>○ 58070 生涯発達看護学<br>○ 58080 高齢者看護学および地域看護学 |
+| 58 社会医学、看護学およびその関連分野 | 0 / 8 | ○ 58010 医療管理学、医療系社会学および医療技術評価<br>○ 58020 衛生学および公衆衛生学分野関連：実験系を含む<br>○ 58030 衛生学および公衆衛生学分野関連：実験系を含まない<br>○ 58040 法医学<br>○ 58050 基礎看護学<br>○ 58060 臨床看護学<br>○ 58070 生涯発達看護学<br>○ 58080 高齢者看護学および地域看護学 |
 | 59 リハビリテーション科学、スポーツ科学、体育、健康科学およびその関連分野 | 0 / 4 | ○ 59010 リハビリテーション科学および医療福祉<br>○ 59020 スポーツ科学<br>○ 59030 体育および身体教育学<br>○ 59040 健康科学および栄養学 |
+| 90 人間医工学およびその関連分野 | 0 / 3 | ○ 90010 生体機械工学<br>○ 90020 生体材料工学<br>○ 90030 生体電気・情報工学 |
 
-### 大区分 L（5 / 23）
+### 大区分 L（5 / 26）
 
 | 中区分 | 触れている | 小区分 |
 |---|---|---|
 | 60 情報科学、情報工学およびその関連分野 | 2 / 10 | ○ 60010 情報学基礎論<br>○ 60020 数理情報学<br>○ 60030 統計科学<br>○ 60040 計算機システム<br>● 60050 ソフトウェア（comprehension-debt-term・comprehension-debt・love-driven-dev・love-driven-dev-en）<br>○ 60060 情報ネットワーク<br>● 60070 情報セキュリティ（via-vulnerability）<br>○ 60080 データベースおよびビッグデータ<br>○ 60090 高性能計算<br>○ 60100 計算科学 |
 | 61 人間情報学およびその関連分野 | 3 / 8 | ● 80010 デザイン学（design・vibe-to-code）<br>● 80030 認知科学（analogy・breath-filter・empathy・love-driven-dev・love-driven-dev-en・thinking・inseparable-abilities）<br>○ 61010 知覚情報処理<br>● 61020 ヒューマンインタフェースおよびインタラクション（vibe-to-code）<br>○ 61030 知能情報学<br>○ 61040 ソフトコンピューティング<br>○ 61050 知能ロボティクス<br>○ 61060 感性情報学 |
 | 62 応用情報学およびその関連分野 | 0 / 5 | ○ 80020 人文社会情報学および図書館情報学<br>○ 62010 生命、健康および医療情報学<br>○ 62020 ウェブ情報学およびサービス情報学<br>○ 62030 学習支援システム<br>○ 62040 エンタテインメントおよびゲーム情報学 |
+| 91 量子情報およびその関連分野 | 0 / 3 | ○ 91010 量子情報ハードウェア<br>○ 91020 量子情報システム<br>○ 91030 量子情報基礎理論・応用 |
 
 ### 大区分 M（0 / 10）
 
@@ -154,5 +159,5 @@
 | 63 環境解析評価およびその関連分野 | 0 / 4 | ○ 63010 環境動態解析<br>○ 63020 放射線影響<br>○ 63030 化学物質影響<br>○ 63040 環境影響評価 |
 | 64 環境保全対策およびその関連分野 | 0 / 6 | ○ 64010 環境負荷およびリスク評価管理<br>○ 64020 環境負荷低減技術および保全修復技術<br>○ 64030 環境材料およびリサイクル技術<br>○ 64040 自然共生システム<br>○ 64050 循環型社会システム<br>○ 64060 環境政策および環境配慮型社会 |
 
-複数の中区分に現れる小区分は、それぞれの中区分の行に出す（大区分の数は、出た行で数える）。上の「数」の小区分は、重ねずに数えた。
+複数の中区分に現れる小区分は、それぞれの中区分の行に出す。複数の大区分に属する中区分（90・91）は、それぞれの大区分に出す。大区分の数は、出た行ごとに重ねて数えた数。上の「数」の小区分は、重ねずに数えた。
 

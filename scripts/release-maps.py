@@ -74,6 +74,12 @@ def kaken():
         dai_untouched=[d for d in dai_all if d not in dai_touched],
         unmapped_n=len(pages) - len(mapped_pages),
     )
+    multi = sorted((ch for ch, v in chu.items() if "・" in v[1]), key=int)
+
+    def sho_name(c):
+        # 小区分の名の末尾の「関連」だけを外す（名の中の「関連」は原典のまま残す）
+        return re.sub("関連$", "", sho[c][0])
+
     out = []
     w = out.append
     w("# 学問の地図の下書き（科研費の審査区分表の小区分）")
@@ -99,11 +105,13 @@ def kaken():
     w("")
     w("## 地図")
     w("")
-    w("● は触れている小区分で、括弧の中は当てたページ（ファイル名）。○ は触れていない小区分。")
+    w("● は触れている小区分で、括弧の中は当てたページ（ファイル名）。○ は当てていない小区分。")
     w("")
+    # 二つ以上の大区分に属する中区分（90・91）は、属する大区分のそれぞれに置く（審査区分表の「複数の大区分に現れる中区分」）
     by_dai = collections.defaultdict(list)
     for ch, (nm, dai) in chu.items():
-        by_dai[dai.split("・")[0]].append(ch)
+        for d in dai.split("・"):
+            by_dai[d].append(ch)
     for dai in sorted(by_dai):
         chs = sorted(by_dai[dai], key=int)
         t = sum(1 for ch in chs for c in order if ch in sho[c][1] and c in touched)
@@ -117,21 +125,21 @@ def kaken():
             k = sum(1 for c in cs_in if c in touched)
             cells = []
             for c in cs_in:
-                nm = sho[c][0].replace("関連", "")
+                nm = sho_name(c)
                 if c in touched:
                     cells.append(f"● {c} {nm}（{'・'.join(hits[c])}）")
                 else:
                     cells.append(f"○ {c} {nm}")
             w(f"| {ch} {chu[ch][0]} | {k} / {len(cs_in)} | {'<br>'.join(cells)} |")
         w("")
-    w("複数の中区分に現れる小区分は、それぞれの中区分の行に出す（大区分の数は、出た行で数える）。上の「数」の小区分は、重ねずに数えた。")
+    w(f"複数の中区分に現れる小区分は、それぞれの中区分の行に出す。複数の大区分に属する中区分（{'・'.join(multi)}）は、それぞれの大区分に出す。大区分の数は、出た行ごとに重ねて数えた数。上の「数」の小区分は、重ねずに数えた。")
     w("")
     data = dict(
         counts={k: v for k, v in n.items() if not isinstance(v, list)},
         dai=[
             dict(id=dai, chu=[
                 dict(id=ch, name=chu[ch][0], sho=[
-                    dict(id=c, name=sho[c][0].replace("関連", ""),
+                    dict(id=c, name=sho_name(c),
                          pages=hits.get(c, []))
                     for c in order if ch in sho[c][1]
                 ]) for ch in sorted(by_dai[dai], key=int)

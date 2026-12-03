@@ -1,7 +1,7 @@
 # 理解負債のようなものは、昔からあったのか
 
 <div class="reader-lead glow-card" id="cd-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>AI がコードを書く速さに、人の理解が追いつかない。その差は理解負債と呼ばれ、いつか返す借金のように語られます。けれども、ファイナンスの見方では、負債を負うことは、うまくいけば大きく得て、駄目なら差し出して終わる、という形を手に入れることでもあります。</p>
+<p>AI がコードを書く速さに、人の理解が追いつかない。その差は理解負債と呼ばれ、いつか返す借金のように語られます。けれども、ファイナンスの見方では、有限責任の会社が負債を負うことは、うまくいけば大きく得て、駄目なら差し出して終わる、という形を手に入れることでもあります。</p>
 <p>技術的負債・組織の負債・心の固着にも、文字や蒸気機関が広まった時代にも、同じ形が見えます。理解負債のようなものは、昔からあったのかもしれません。では、人はなぜ、負債を負ってまで進んできたのでしょうか。負債という一つの語を、返す面と、進むための面に分けてから包むと、何が人やプロジェクトを動かしているのかが、一つの面から見えてくるかもしれません。pjdhiro の問いに、Claude が調べて答えています。</p>
 <p>🚧 まだ中途半端なページです。負債の形を並べた表の一部は工事中です。</p>
 </div>
@@ -11,7 +11,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>AI で加速すると言われる理解負債のようなものは、昔からあったのではないでしょうか。あったのなら、人はなぜ、負債を負ってまで進んできたのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-使っているものに理解が追いつかない差は、AI の前からあったように見えます。語を使ったゴーマン自身が、古いコードでも同じことは起きてきた、新しいのは規模だ、と書いています（参考：[理解負債とは](comprehension-debt-term.html#理解負債は新しい差なのか)）。技術的負債・組織の負債・心の固着にも、文字や活版印刷や蒸気機関や電信が広まった時代の言葉にも、同じ形が見えます。仕事で先へ進むために関係や暮らしを後回しにした差が、人生の後半に孤独として表に出る形も、同じ形として読めるかもしれません。その負債には、いつか返すものという面と、先へ進むための形という面があります。カニンガムは技術的負債のたとえを、返さなければ利息が積もる話としても、少しの負債は開発を速める話としても書きました。マートンは、借りた側の株主の取り分が、会社の資産へのコールオプションと同じ形になることを示しました。人が負債を負うのは、先へ進みたい欲の現れでもあり、危うさを高めるので恐れの原因でもある、と pjdhiro は見ています。この二つの面は、Love駆動開発が答えとして置いた、人は足りなさを感じると動く、という見方につながるのかもしれません。これまでの対処には、作る量を絞る向きと、理解の仕方を変える向きが見えます。AI が理解負債を生むだけでなく、その解決にも使えること、つまり矛と盾が同じ能力を持つことは、過去と同じかもしれない、とも pjdhiro は見ています。
+使っているものに理解が追いつかない差は、AI の前からあったように見えます。語を使ったゴーマン自身が、古いコードでも同じことは起きてきた、新しいのは規模だ、と書いています（参考：[理解負債とは](comprehension-debt-term.html#理解負債は新しい差なのか)）。技術的負債・組織の負債・心の固着にも、文字や活版印刷や蒸気機関や電信が広まった時代の言葉にも、同じ形が見えます。仕事で先へ進むために関係や暮らしを後回しにした差が、人生の後半に孤独として表に出る形も、同じ形として読めるかもしれません。その負債には、いつか返すものという面と、先へ進むための形という面があります。カニンガムは技術的負債のたとえを、返さなければ利息が積もる話としても、すぐに書き直して返すなら少しの負債は開発を速める話としても書きました。マートンは、借りた側の株主の取り分が、会社の資産へのコールオプションと同じ形になることを示しました。人が負債を負うのは、先へ進みたい欲の現れでもあり、危うさを高めるので恐れの原因でもある、と pjdhiro は見ています。この二つの面は、Love駆動開発が答えとして置いた、人は足りなさを感じると動く、という見方につながるのかもしれません。これまでの対処には、作る量を絞る向きと、理解の仕方を変える向きが見えます。AI が理解負債を生むだけでなく、その解決にも使えること、つまり矛と盾が同じ能力を持つことは、過去と同じかもしれない、とも pjdhiro は見ています。
 </div>
 
 <details><summary>要点 — 語の定義・よくある誤解・このページの視点・効く条件</summary>
@@ -48,7 +48,13 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 <!--OPEN-->
 
-<a id="cd-term"></a>理解負債は、コードを作る速さに、人がそれを理解する速さが追いつかないときに積もる差の名前です。この語の確かめられたいちばん早い使い方は、ジェイソン・ゴーマンの 2025 年 9 月の記事です。ゴーマンは、コードを変える前にまず理解するための余分な時間を負債と見ています。語を使ったゴーマン自身は、他人が何十年も前に書いた古いシステムでも同じことは起きてきた、新しいのは規模だ、と書いています。語の出どころ、ほかの人の言い方（オスマニ・M.-A. ストーリーの認知の負債）、文書に写せない理論を書いたナウア 1985 は、[理解負債とは](comprehension-debt-term.html)で見ています。
+<a id="cd-term"></a>理解負債は、コードを作る速さに、人がそれを理解する速さが追いつかないときに積もる差の名前です。この語は、ソフトウェアの話では、AI の前にも使われていました。ソフトウェア工学の研究者のエイミー・J・コーは、2017 年の論文で、スタートアップの開発に三年加わって見たことを報告しています。その中でコーは、技術者が頭に持つ実装の振る舞いの像と、実際の振る舞いとのずれを、理解負債と呼びました。AI が生むコードにこの語を結びつけたのは、ジェイソン・ゴーマンの 2025 年 9 月の記事です。ゴーマンは、コードを変える前にまず理解するための余分な時間を負債と見ています。語を使ったゴーマン自身は、他人が何十年も前に書いた古いシステムでも同じことは起きてきた、新しいのは規模だ、と書いています。語の出どころ、ほかの人の言い方（オスマニ・M.-A. ストーリーの認知の負債）、文書に写せない理論を書いたナウア 1985 は、[理解負債とは](comprehension-debt-term.html)で見ています。
+
+<details><summary>出典</summary>
+
+出典：Ko (2017) とゴーマンの書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典にあります
+
+</details>
 
 ## 負債は、いつか返すものなのか
 
@@ -58,7 +64,7 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 技術的負債の語も、この借金のたとえから来ました。プログラマのウォード・カニンガムは、1992 年の報告で、最初のコードを出荷することは、借金をするようなものだ、と書きました。危ないのは返さないときで、まだ少しずれたコードに使う一分一分が、その負債の利息になります。まとめ直さないままの実装の負債が重くなると、開発の組織ごと止まりうる、とも書いています。
 
-組織の負債は、技術的負債の名を組織の側に借りた言い方です。投資家のベン・ホロウィッツは、2012 年の記事で、技術的負債と同じように、手早い短期の経営の決定が高くつく長期の帰結を生むことを、マネジメントの負債と呼びました（語を作ったのは友人のジョアン・ブラッドフォードだ、と書いています）。借りたまま計上しないでいると、いずれ経営の破産に至る、とホロウィッツは書きます。払いは、会社の出来を少しずつ落とす、目に見えない税として来る、とも書いています。
+経営の側にも、技術的負債の名を借りた言い方があります。投資家のベン・ホロウィッツは、2012 年の記事で、技術的負債と同じように、手早い短期の経営の決定が高くつく長期の帰結を生むことを、マネジメントの負債と呼びました（語を作ったのは友人のジョアン・ブラッドフォードだ、と書いています）。借りたまま計上しないでいると、いずれ経営の破産に至る、とホロウィッツは書きます。評価と意見を返す仕組みを作らない例では、払いは、会社の出来を少しずつ落とす、目に見えない税として来る、とも書いています。
 
 理解負債の側では、ゴーマンが、コードを変える前にまず理解するための余分な時間を負債と呼んでいました。借りたものは、いつか、理解する時間として払うことになります。
 
@@ -86,11 +92,11 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 ファイナンスでは、負債のこの面を、式で見てきました。経済学者のロバート・マートンは、1974 年の論文で、会社の負債の値段を、オプション（決まった値段で売り買いする権利）の値段の式で解きました。会社が、満期に決まった額を返す約束で借りたとします。満期に会社の価値が約束の額を上回れば、会社は返し、残りは株主のものになります。下回れば、会社は返さずに債権者のものになり、株主は何も受け取りません。株主の取り分は、ゼロより下には下がりません。
 
-マートンは、この株主の取り分の式が、会社の価値を株の値段、約束の額を行使価格と見たときの、コールオプション（決まった値段で買う権利）の式と同じだと示しました。借りた側は、うまくいけば約束を超えた分を全部受け取り、駄目なら会社を渡してそこで終わる、という形を持つことになります。負債を負うことは、この形を手に入れることでもある、と読めます。
+マートンは、この株主の取り分の式が、会社の価値を株の値段、約束の額を行使価格と見たときの、コールオプション（決まった値段で買う権利）の式と同じだと示しました。借りた側は、うまくいけば約束を超えた分を全部受け取り、駄目なら会社を渡してそこで終わる、という形を持つことになります。会社が負債を負うことは、この形を手に入れることでもある、と読めます。
 
 梃子（レバレッジ）の面も、同じ論文にあります。借りた会社の株主の取り分は、会社全体と少なくとも同じだけ危うい、とマートンは書いています。借りて進むことは、先の幅を広げると同時に、危うさも引き受けることになります。
 
-<a id="cd-credit"></a>貸す側から見ると、負債は別の顔も持っています。英語の credit（信用・貸し）は、ラテン語の crēdere の過去分詞から来た語です。ラテン語の辞書は、crēdere を、もとは商いの語で、貸すことを言い、そこから、任せること、頼ること、信じることへ広がった、と書いています。貸すことと信じることを、一つの動詞で言っていたことになります。信頼は、一つの言葉で定義しづらいものですが、負債を貸す側から見ると、その一つの面を指し示しているのかもしれません（参考：[信頼と似た感じは、なぜ見分けにくいのか](love-driven-dev.html#ldd-discern)）。
+<a id="cd-credit"></a>貸す側から見ると、負債は別の顔も持っています。英語の credit（信用・貸し）は、ラテン語の crēdere の過去分詞から来た語です。1879 年のラテン語の辞書は、crēdere を、もとは商いの語で、貸すことを言い、そこから、任せること、頼ること、信じることへ広がった、と書いています。貸すことと信じることを、この辞書は、同じ一つの動詞の意味として並べています。信頼は、一つの言葉で定義しづらいものですが、負債を貸す側から見ると、その一つの面を指し示しているのかもしれません（参考：[信頼と似た感じは、なぜ見分けにくいのか](love-driven-dev.html#ldd-discern)）。
 
 <details><summary>出典</summary>
 
@@ -116,7 +122,7 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)「Nine Levels of Increasing Embrace in Ego Development」（本文で確認。pp.27, 34, 40, 50, 58–59, 72, 85。頁は論文の刷りの頁）。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。原文は、読み物「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」の段階の章の畳み「原文」にあります。日本語は Claude の訳
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)「Nine Levels of Increasing Embrace in Ego Development」（本文で確認。pp.27, 34, 40, 50, 58, 72, 85。頁は論文の刷りの頁）。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。原文は、読み物「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」の段階の章の畳み「原文」にあります。日本語は Claude の訳
 
 </details>
 
@@ -133,10 +139,10 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 | 変化 | 何が速く、多くなったか | 追いつかないものとして書かれたこと |
 |---|---|---|
 | 文字 | 書かれて残る言葉 | 学ぶ人の魂に忘れることをもたらし、知恵でなく知恵の見かけを与える（プラトン『パイドロス』の王の言葉。章「[道具は、薬でもあり毒でもあるのか](#道具は薬でもあり毒でもあるのか)」） |
-| 活版印刷 | 刷る人と、新しい本。どこにでも新しい本の群れが飛んでくる（エラスムス『格言集』） | 一冊ずつに知る価値があっても、その数そのものが学ぶことを大きく妨げる。群れのせいで、実りのある本までが実りを失う（エラスムス『格言集』） |
+| 活版印刷 | 刷る人と、新しい本。とくにドイツで、刷る人が数えきれないほどいる。どこにでも新しい本の群れが飛んでくる（エラスムス『格言集』） | 一冊ずつに知る価値があっても、その数そのものが学ぶことを大きく妨げる。無学で、人をそしり、あおるような小冊子の群れのせいで、実りのある本までが実りを失う（エラスムス『格言集』） |
 | 蒸気と機械 | 手でしていた仕事を、機械がより速く行う。外の仕事だけでなく、内の働きも機械で扱われる（カーライル 1829） | 人は、手だけでなく、頭と心まで機械のようになった（カーライル 1829） |
-| 蒸気・新聞・電信・電話 | 値の動きが、一時間もしないうちに国じゅうに伝わる（ビアード 1881） | 神経の疲れが急に増えたいちばんの原因は、蒸気の力・定期の新聞・電信・科学・女性の知的な活動を持つ近代の文明だ（ビアード 1881） |
-| 株主資本主義 | 所有と経営が分かれ、株を売り買いする市場が育つ（ケインズ 1936）。経営が、株主の取り分のために動く形。マートン 1974 は、経営は株主に選ばれるので株主の利益のために動く、と置いて式を立てた | 経営せず、会社の事情も知らない人の持ち分が増え、株を持つ人の値付けの中にある本当の知識が、大きく減った（ケインズ 1936） |
+| 蒸気・新聞・電信・電話 | 西部の小さな町の卸の値下げまで、一時間もしないうちに国じゅうに知られる（ビアード 1881） | 神経質（nervousness）が急に増えたいちばんの原因は、蒸気の力・定期の新聞・電信・科学・女性の知的な活動を持つ近代の文明だ（ビアード 1881） |
+| 所有と経営の分かれ | 所有と経営が分かれ、株を売り買いする市場が育つ（ケインズ 1936）。経営が、株主の取り分のために動く形。マートン 1974 は、経営は株主に選ばれるので株主の利益のために動く、と置いて式を立てた | 経営せず、会社の事情も知らない人の持ち分が増え、株を持つ人や買おうとしている人の値付けの中にある、本当の知識が、大きく減った（ケインズ 1936） |
 | 情報の豊かさ | 情報 | 情報の豊かさは、注意の貧しさを生む（サイモン。参考：[AI の時代に、差になるスキルは何か](capacity-after-ai.html#注意は思考の手前にあるのかもしれない)） |
 | AI | 生成されるコード | チームが理解できるより速くコードを作ると、理解負債が生まれる（ゴーマン 2025） |
 
@@ -144,13 +150,13 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 差は、得と一緒に語られています。文字は、記憶と知恵の薬として差し出されました。カーライルも、機械が人の力を大きくし、より良く食べ、着て、住めるようにしたことを先に認めてから、頭と心の話に移っています。負債の二つの面と同じく、進む面と、あとに残る面が、一つの変化の中に並んでいるようです。
 
-ビアードは、負債の形にも触れています。証拠金で株を買うこと（借りて買うこと）は、ふつうの賭け事より神経に悪い、とビアードは書きました。賭ける人は持っているものを賭けるが、証拠金で買う人は、持っているよりずっと多くを賭けるからだ、という理由です。マートンが、借りた会社の株主の取り分を、証拠金で借りて作れる形として書いていたのと、同じ形です。
+ビアードは、負債の形にも触れています。証拠金で株を買うこと（借りて買うこと）は、ふつうの賭け事より神経に悪い、とビアードは書きました。理由は二つあります。一つは、賭ける人はふつう持っているものを賭けるが、証拠金で買う人は、持っているよりずっと多くを賭けることです。もう一つは、株を買う人はふつう、商い・社会・宗教の上の立場を持っていて、それも危うさの中に入れることです。借りて買う点は、マートンが書いた、借りた会社の株主の形と同じです。ただ、ビアードの言う信用買いでは、持っているより多くを失いえます。マートンが、株と借り入れの割合を組み直し続けて写した株主の取り分は、ゼロより下には下がりません。損の側の向きは、二つで逆です。
 
 言葉が大量に作られて広まり、分かったという満足は本物のまま、誤解も一緒に広がる流れもあります（参考：[生産装置の変化](production-apparatus.html#pa-flow)）。
 
 <details><summary>出典</summary>
 
-出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、値の動きが伝わる速さは p.105、証拠金は pp.117–118 の「the gambler risks usually all that he has; while the stock buyer risks very much more than he has」）／Erasmus『Adagiorum chiliades quatuor cum sesquicenturia』（Oliva Roberti Stephani, 1558。ナポリ国立図書館の本を走査した [Internet Archive の写し](https://archive.org/details/bub_gb_q9o5RQWC6M8C)で本文を確認）の「Festina lente」（ゆっくり急げ。Chil. II, Cent. I, 1）の項。「Iam typographorum innumerabilis turba contundit omnia」「Vbi terrarum non volitant nouorum libellorum examina? quorum si singuli adferrent aliquid scitu dignum, tamen ipsa turba studiis vehementer officeret」「horum turba facit vt frugiferis etiam libellis suus pereat fructus」。この段が何年の版で足されたかは確かめていない／Keynes『The General Theory of Employment, Interest and Money』（Macmillan, 1936。インドのデジタル図書館の [Internet Archive の写し](https://archive.org/details/in.ernet.dli.2015.50092)で本文を確認）の第 12 章。所有と経営の分かれは p.150 の「With the separation between ownership and management which prevails to-day and with the development of organised investment markets」、知識が減ったことは p.153 の「the element of real knowledge in the valuation of investments by those who own them or contemplate purchasing them has seriously declined」／マートンの前提は p.453 の「management is elected by the equity owners and hence, must act in their best interests」（書誌は章「[負債は、進むための梃子でもあるのか](#負債は進むための梃子でもあるのか)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
+出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、卸の値下げが知られる速さは p.105 の「every cut in prices in wholesale lines in the smallest of any of the Western cities, becomes known in less than an hour all over the Union」、証拠金の二つの理由は pp.117–118 の「the gambler risks usually all that he has; while the stock buyer risks very much more than he has」「Secondly. The stock buyer usually has a certain commercial, social, and religious position, which is thrown into the risk」）／Erasmus『Adagiorum chiliades quatuor cum sesquicenturia』（Oliva Roberti Stephani, 1558。ナポリ国立図書館の本を走査した [Internet Archive の写し](https://archive.org/details/bub_gb_q9o5RQWC6M8C)で本文を確認）の「Festina lente」（ゆっくり急げ。Chil. II, Cent. I, 1）の項。「Iam typographorum innumerabilis turba contundit omnia, praesertim apud Germanos」「Vbi terrarum non volitant nouorum libellorum examina? quorum si singuli adferrent aliquid scitu dignum, tamen ipsa turba studiis vehementer officeret」「horum turba facit vt frugiferis etiam libellis suus pereat fructus」。horum が指すのは、直前に並ぶ「ineptis, indoctis, maledicis, famosis, rabiosis, impiis ac seditiosis」の小冊子。この段が何年の版で足されたかは確かめていない／Keynes『The General Theory of Employment, Interest and Money』（Macmillan, 1936。インドのデジタル図書館の [Internet Archive の写し](https://archive.org/details/in.ernet.dli.2015.50092)で本文を確認）の第 12 章。所有と経営の分かれは p.150 の「With the separation between ownership and management which prevails to-day and with the development of organised investment markets」、知識が減ったことは p.153 の「the element of real knowledge in the valuation of investments by those who own them or contemplate purchasing them has seriously declined」／マートンの前提は p.453 の「management is elected by the equity owners and hence, must act in their best interests」、株と借り入れの割合を組み直し続けて借りた会社の株の取り分を写す段は p.461（書誌は章「[負債は、進むための梃子でもあるのか](#負債は進むための梃子でもあるのか)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
 
 </details>
 
@@ -158,28 +164,28 @@ pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろ
 
 <!--OPEN-->
 
-<a id="cd-three"></a>理解負債と似た「負債」の形は、ほかの所にもありそうです。エンジニアの側には技術的負債があり、経営の側には組織の負債と呼ばれるものがあり、心の側には精神分析の固着があります。どれも、いま手早く進むために先へ送ったものが積もり、圧のかかった場面で表に出る、という形に見えます。経営の側では、イノベーションのジレンマも近い形をしています。
+<a id="cd-three"></a>理解負債と似た「負債」の形は、ほかの所にもありそうです。エンジニアの側には技術的負債があり、経営の側には組織の負債と呼ばれるものがあり、心の側には精神分析の固着があります。技術的負債と組織の負債は、いま手早く進むために先へ送ったものが積もったものです。固着は、先へ進むときに途中に残ったものです。どれも、圧のかかった場面で表に出る、という形に見えます。経営の側では、イノベーションのジレンマも近い形をしています。
 
-名の渡り方は、原典で言える所までたどれます。カニンガムは、技術的負債を借金のたとえで語りました。ホロウィッツは「技術的負債と同じように」と書き、ブランクは記事の題で、組織の負債は技術的負債に似ている、と書いています。借金のたとえから技術的負債へ、技術的負債から組織の負債へ、という向きです。pjdhiro は、技術的負債や理解負債というキャッチーな名は、経営の負債との構造の類似から付けられたのではないか、と推測しています。どちらが先かは、原典ではまだ確かめられていません。
+名の渡り方は、原典で言える所までたどれます。カニンガムは、技術的負債を借金のたとえで語りました。ホロウィッツは「技術的負債と同じように」と書き、ブランクは記事の題で、組織の負債は技術的負債に似ている、と書いています。マネジメントの負債と組織の負債は、別の人が別に付けた名です。どちらも技術的負債になぞらえていますが、ブランクの記事の本文は、ホロウィッツに触れていません。借金のたとえから技術的負債へ、技術的負債から経営の側の二つの名へ、という向きです。pjdhiro は、技術的負債や理解負債というキャッチーな名は、経営の負債との構造の類似から付けられたのではないか、と推測しています。どちらが先かは、原典ではまだ確かめられていません。
 
 ブランクは、技術的負債をリファクタリング（外から見える働きを変えずに中を作り直すこと）で返すように、組織の負債も作り直して返す、と書いています。ホロウィッツもブランクも、新しい会社が大きくなる場面の話として書いています。
 
-固着は、フロイトが、発達の二つの危うさの一つとして書いたものです。働きの一部が早い段階に止まって残り、外の大きな困難に出会うと、先へ進んだ働きもそこへ戻ります（退行）（参考：[発達段階とは](developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある)）。
+フロイトは、発達には二つの危うさ（制止と退行）がある、と書いています。働きの一部が早い段階に止まって残ることを、固着と呼びます。外の大きな困難に出会うと、先へ進んだ働きもそこへ戻ります（退行）（参考：[発達段階とは](developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある)）。
 
 イノベーションのジレンマは、経営学者のクレイトン・クリステンセンの説明です。既存の企業は、合理的に動き続けるからこそ、足元から来る新しい製品に後れを取ります（参考：[生産装置の変化](production-apparatus.html#生産装置が変わるときいつも起きること)）。
 
-次の表は、エンジニア・経営・心の三本と理解負債を、同じ項目で並べたものです。項目は、アフマド 2026 が理解負債と技術的負債の違いとして挙げた三つ（どこに積もるか・どう見えるか・どう積もるか）から取り、M.-A. ストーリーとオスマニの記述も当てました。何と何の差か・いつ表に出るか・どう返すかの行は、このページが足したものです。組織の負債と固着の列は、ホロウィッツ・ブランク・フロイトの文を、この項目に当ててみたものです。イノベーションのジレンマの列も、負債の語で書かれた説明ではないので、クリステンセンの説明を当ててみたものです。原典の文で埋まらない所は、工事中のまま空けてあります。
+次の表は、エンジニア・経営・心の三本と理解負債を、同じ項目で並べたものです。項目は、アフマド 2026 が理解負債と技術的負債の違いとして挙げた三つ（どこに積もるか・どう見えるか・どう積もるか）から取り、M.-A. ストーリーとオスマニの記述も当てました。何と何の差か・いつ表に出るか・どう返すかの行は、このページが足したものです。マネジメント・組織の負債と固着の列は、ホロウィッツ・ブランク・フロイトの文を、この項目に当ててみたものです。イノベーションのジレンマの列も、負債の語で書かれた説明ではないので、クリステンセンの説明を当ててみたものです。原典の文で埋まらない所は、工事中のまま空けてあります。
 
 <div class="tablefit ks-stack">
 
-| 項目 | 技術的負債（エンジニア） | 組織の負債（経営） | 固着（心） | 理解負債 | イノベーションのジレンマ（当ててみたもの） |
+| 項目 | 技術的負債（エンジニア） | マネジメント・組織の負債（経営） | 固着（心） | 理解負債 | イノベーションのジレンマ（当ててみたもの） |
 |---|---|---|---|---|---|
 | 何と何の差か | 出荷した最初のコードのまま、書き直してまとめていない分（カニンガム 1992 のたとえから） | 手早い短期の決定と、高くつく長期の帰結との差（ホロウィッツ 2012） | 早い段階に止まって残った働きと、先へ進んだ働きとの差（フロイト 1916–17） | システムにあるコードの量と、人が理解している量との差（オスマニ 2026） | 企業が出す改善の速さと、顧客が使いこなせる改善の速さとの差（クリステンセン 17.2） |
 | どこに積もるか | コードの中（M.-A. ストーリー 2026・アフマド 2026） | 人と文化、組織の決め方の中（ブランク 2015・ホロウィッツ 2012） | 心の働きの、発達の途中の段階（フロイト 1916–17） | チームの頭の中と、共有の理解の中（アフマド 2026。M.-A. ストーリー 2026 は認知の負債について同じ所を挙げる） | 企業の、資源配分の仕組みと、上の市場へ向かう動機の中 |
-| どう見えるか | ビルドが遅い・依存が絡む・触るのが怖い、という摩擦として表に出る（オスマニ 2026） | 会社の出来が少しずつ落ちる、目に見えない税として表に出る（ホロウィッツ 2012） | 🚧 工事中 | テストが通ったまま見えにくく、理解の要る場面が来るまで表に出ない（オスマニ 2026・アフマド 2026） | 下の市場を手放すことが、利の大きい合理的な選択として見える |
-| どう積もるか | 返さずに放っておくと、利息が積もる（カニンガム 1992） | 時とともに悪くなり、会社が伸びるほど大きくなる（ホロウィッツ 2012・ブランク 2015） | 途中に残したものが多いほど、強くなる（フロイト 1916–17） | 理解が、コードの伸びに遅れる（アフマド 2026）。生成の速さで加速する（ゴーマン 2025） | いちばん大事な顧客を満たし、利益のいちばん魅力のある所に投資し続けることで積もる（クリステンセン 17.5） |
+| どう見えるか | ビルドが遅い・依存が絡む・触るのが怖い、という摩擦として表に出る（オスマニ 2026） | 評価の仕組みを作らない例では、会社の出来が少しずつ落ちる、目に見えない税として表に出る（ホロウィッツ 2012） | 🚧 工事中 | テストが通ったまま見えにくく、理解の要る場面が来るまで表に出ない（オスマニ 2026・アフマド 2026） | 下の市場を手放すことが、利の大きい合理的な選択として見える |
+| どう積もるか | まだ少しずれたコードに使う一分一分が、利息になる（カニンガム 1992） | 一つの職に二人を置く例では、時とともに悪くなる（ホロウィッツ 2012）。伸びている会社を、混乱に変えうる（ブランク 2015） | 途中に残したものが多いほど、強くなる（フロイト 1916–17） | 理解が、コードの伸びに遅れる（アフマド 2026）。生成の速さで加速する（ゴーマン 2025） | いちばん大事な顧客を満たし、利益のいちばん魅力のある所に投資し続けることで積もる（クリステンセン 17.5） |
 | いつ表に出るか | 返さないまま重くなると、開発の組織ごと止まりうる（カニンガム 1992） | 会社が伸びて規模を支える段に移るとき、思うより早く来る（ブランク 2015） | 外の大きな困難に出会ったとき、残した所へ戻る（フロイト 1916–17） | コードを変える時に、まず理解する時間として払う（ゴーマン 2025） | 足元から来る新しい製品に、後れを取るとき |
-| どう返すか | 書き直し、まとめ直す（カニンガム 1992） | 難しい決定を一度に下す（ホロウィッツ 2012）。組織を作り直す（ブランク 2015） | 🚧 工事中 | 手を入れる前に理解する時間を払う（ゴーマン 2025） | 🚧 工事中 |
+| どう返すか | 書き直し、まとめ直す（カニンガム 1992） | 一つの職に二人を置く例では、一人に決める難しい決定で、まとめて払う（ホロウィッツ 2012）。組織を作り直す（ブランク 2015） | 🚧 工事中 | 手を入れる前に理解する時間を払う（ゴーマン 2025） | 🚧 工事中 |
 
 </div>
 
@@ -191,7 +197,7 @@ pjdhiro は、三本が同じ形に見えることを、フラクタルとも創
 
 <details><summary>出典</summary>
 
-出典：Cunningham (1992)「[The WyCash Portfolio Management System](http://c2.com/doc/oopsla92.html)」OOPSLA '92 Experience Report（著者のサイトの全文で確認。「Shipping first time code is like going into debt. A little debt speeds development so long as it is paid back promptly with a rewrite.」「Every minute spent on not-quite-right code counts as interest on that debt.」「Entire engineering organizations can be brought to a stand-still under the debt load of an unconsolidated implementation」「excess quantities will make a program unmasterable, leading to extreme specialization of programmers」。DOI は [10.1145/157709.157715](https://doi.org/10.1145/157709.157715)）／Horowitz (2012)「[Management Debt](https://a16z.com/management-debt/)」a16z、2012-01-19（著者の会社のサイトの本文で確認。「Like technical debt, management debt is incurred when you make an expedient, short-term management decision with an expensive, long-term consequence.」。破産は「you will eventually go management bankrupt」、見えない税は「the larger payment will be a silent tax」、一度の支払いは「make a lump sum payment by making the hard decision」。語を作ったのは Joanne Bradford と末尾に書く）／Blank (2015)「[Organizational Debt is like Technical debt – but worse](https://steveblank.com/2015/05/19/organizational-debt-is-like-technical-debt-but-worse/)」著者のブログ、2015-05-19（本文で確認。「Organizational debt is all the people/culture compromises made to "just get it done" in the early stages of a startup.」。思うより早く来るは「organizational debt was going to hit faster than they could imagine」、作り直すは「refactor」）／Freud『A General Introduction to Psychoanalysis』（Boni and Liveright, 1920。G. Stanley Hall の序を付けた英訳。米国でパブリックドメイン。Internet Archive の [1920 年版の写し](https://archive.org/details/generalintroduct00freuiala)で確認）。第 22 講「Theories of Development and Regression」pp.294–296。早い段階に止まって残ることは、移っていく民のたとえの「small groups or associations of these wandering peoples would stop on the way, and, while the majority passes on, they would settle down at these way-stations」、困難の前で戻ることと、途中に残したものが多いほど効くことは「The stronger the fixations in the process of development prove to be, the more readily will the function evade external difficulties by a regression back to those fixations」「The more they have left on the way, however, the greater is their chance of defeat」／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典／[Storey (2026)](https://doi.org/10.48550/arXiv.2603.22106) の本文と、著者のブログの記事「[How Generative and Agentic AI Shift Concern from Technical Debt to Cognitive Debt](https://margaretstorey.com/blog/2026/02/09/cognitive-debt/)」（2026-02-09）の図「Technical debt lives in the code; cognitive debt lives in developers' minds」／Ahmad (2026)「[Comprehension Debt in GenAI-Assisted Software Engineering Projects](https://arxiv.org/abs/2604.13277)」arXiv:2604.13277（著者が置いた版の本文で確認。§2 の「CD differs from TD in three key ways: (1) TD resides in artifacts; CD resides in cognition; (2) TD can be inspected; CD remains invisible until cognitive demand exceeds understanding; (3) TD accrues through design shortcuts; CD accrues when understanding lags behind code growth.」）／[Osmani (2026)](https://addyosmani.com/blog/comprehension-debt/) の本文（技術的負債は摩擦として表に出る、理解負債は偽りの安心を生む、という段）／クリステンセンの説明は、生産装置の変化の章が出典に挙げた Christensen「[Disruptive Innovation](https://ixdf.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/disruptive-innovation)」（*The Encyclopedia of Human-Computer Interaction* 第 2 版の第 17 章。改善の速さが使いこなせる速さを追い越すのは 17.2 の「this pace of technological progress almost always outstrips the ability of customers … to use it」、資源配分の仕組みと非対称な動機は 17.2、下の市場を手放して喜ぶのは 17.2.1 の「the integrated mills were happy to be rid of」、いちばん大事な顧客は 17.5 の「satisfying their most important customers and investing where profits are most attractive」）
+出典：Cunningham (1992)「[The WyCash Portfolio Management System](http://c2.com/doc/oopsla92.html)」OOPSLA '92 Experience Report（著者のサイトの全文で確認。「Shipping first time code is like going into debt. A little debt speeds development so long as it is paid back promptly with a rewrite.」「Every minute spent on not-quite-right code counts as interest on that debt.」「Entire engineering organizations can be brought to a stand-still under the debt load of an unconsolidated implementation」「excess quantities will make a program unmasterable, leading to extreme specialization of programmers」。DOI は [10.1145/157709.157715](https://doi.org/10.1145/157709.157715)）／Horowitz (2012)「[Management Debt](https://a16z.com/management-debt/)」a16z、2012-01-19（著者の会社のサイトの本文で確認。「Like technical debt, management debt is incurred when you make an expedient, short-term management decision with an expensive, long-term consequence.」。破産は「you will eventually go management bankrupt」、見えない税は、評価と意見を返す仕組みを作らない例の「the larger payment will be a silent tax」、時とともに悪くなることとまとめての支払いは、一つの職に二人を置く例の「they tend to get worse over time」「make a lump sum payment by making the hard decision and putting one in the box」。語を作ったのは Joanne Bradford と末尾に書く）／Blank (2015)「[Organizational Debt is like Technical debt – but worse](https://steveblank.com/2015/05/19/organizational-debt-is-like-technical-debt-but-worse/)」著者のブログ、2015-05-19（本文で確認。「Organizational debt is all the people/culture compromises made to "just get it done" in the early stages of a startup.」。伸びている会社を混乱に変えうるは「organizational debt can turn a growing company into a chaotic nightmare」、思うより早く来るは「organizational debt was going to hit faster than they could imagine」、作り直すは「refactor」）／Freud『A General Introduction to Psychoanalysis』（Boni and Liveright, 1920。G. Stanley Hall の序を付けた英訳。米国でパブリックドメイン。Internet Archive の [1920 年版の写し](https://archive.org/details/generalintroduct00freuiala)で確認）。第 22 講「Theories of Development and Regression」pp.293–296。二つの危うさは pp.293–294 の「this development involves two dangers, inhibition and regression」。早い段階に止まって残ることは、移っていく民のたとえの「small groups or associations of these wandering peoples would stop on the way, and, while the majority passes on, they would settle down at these way-stations」、困難の前で戻ることと、途中に残したものが多いほど効くことは「The stronger the fixations in the process of development prove to be, the more readily will the function evade external difficulties by a regression back to those fixations」「The more they have left on the way, however, the greater is their chance of defeat」／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典／[Storey (2026)](https://doi.org/10.48550/arXiv.2603.22106) の本文と、著者のブログの記事「[How Generative and Agentic AI Shift Concern from Technical Debt to Cognitive Debt](https://margaretstorey.com/blog/2026/02/09/cognitive-debt/)」（2026-02-09）の図「Technical debt lives in the code; cognitive debt lives in developers' minds」／Ahmad (2026)「[Comprehension Debt in GenAI-Assisted Software Engineering Projects](https://arxiv.org/abs/2604.13277)」arXiv:2604.13277（著者が置いた版の本文で確認。§2 の「CD differs from TD in three key ways: (1) TD resides in artifacts; CD resides in cognition; (2) TD can be inspected; CD remains invisible until cognitive demand exceeds understanding; (3) TD accrues through design shortcuts; CD accrues when understanding lags behind code growth.」）／[Osmani (2026)](https://addyosmani.com/blog/comprehension-debt/) の本文（技術的負債は摩擦として表に出る、理解負債は偽りの安心を生む、という段）／クリステンセンの説明は、生産装置の変化の章が出典に挙げた Christensen「[Disruptive Innovation](https://ixdf.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/disruptive-innovation)」（*The Encyclopedia of Human-Computer Interaction* 第 2 版の第 17 章。改善の速さが使いこなせる速さを追い越すのは 17.2 の「this pace of technological progress almost always outstrips the ability of customers … to use it」、資源配分の仕組みと非対称な動機は 17.2、下の市場を手放して喜ぶのは 17.2.1 の「the integrated mills were happy to be rid of」、いちばん大事な顧客は 17.5 の「satisfying their most important customers and investing where profits are most attractive」）
 
 </details>
 
@@ -205,7 +211,7 @@ pjdhiro は、三本が同じ形に見えることを、フラクタルとも創
 
 pjdhiro は、この科目の一つ一つを、どれもプロジェクトとして見ています。親になることも、パートナーであることも、働くことも、多様な社会で生きることも、プロジェクトの対象に入ります。そう見ると、キーガンの言う生活の求めと人の心との差は、プロジェクトが求めるものと、それを進める人の心との差としても読めるかもしれません（参考：[Love駆動開発と呼びたいもの](love-driven-dev.html)）。
 
-キーガンの見立てでは、多くの大人がたどるのは、周りの価値と期待に書き込まれる心から、それらについて自分の信念の体系で選び、書き込む心への移り変わりです。周りに形づくられる心は、それ自体が十分に尊重できる複雑な心です。ただ、現代の大人のカリキュラムよりも、思春期の隠れたカリキュラムのほうによく合う、とキーガンは書いています。今の課題は、もっと多く知ることだけでなく、違う仕方で知ることを求める、ともしています（政治学者のロナルド・ハイフェッツの言う適応の課題を借りた言い方です）。
+キーガンの見立てでは、多くの大人がたどるのは、周りの価値と期待に書き込まれる心から、それらについて自分の信念の体系で選び、書き込む心への移り変わりです。周りに形づくられる心は、それ自体が十分に尊重できる複雑な心です。ただ、現代の大人のカリキュラムよりも、思春期の隠れたカリキュラムのほうによく合う、とキーガンは書いています。今の課題は、もっと多く知ることだけでなく、違う仕方で知ることを求める、ともしています（リーダーシップ研究者のロナルド・ハイフェッツの言う適応の課題を借りた言い方です）。
 
 キーガンが例に挙げたピーターは、長く勤めた会社で、一つの製品の事業を任されて難しさに向き合います。キーガンは、それはピーターの学び方が悪かったからでも、足りなかったからでもない、と書いています。向き合う生活のカリキュラムが、質的に難しくなったからだ、というのです。この形を理解負債に当ててみると、暮らしの仕組みが求める心と、人が育ててきた心との差、と読めそうです。差は、誰かの怠けとしてだけ見ると見落とすものがあり、求めのほうが変わったところからも生まれる、と読めるかもしれません。キーガンは、自分の信念で書き込む心も到達点ではなく、そのあとの課題もある、と書いています。差は一度埋めれば済むものではなく、生活の求めが変わるたびに、また開くのかもしれません。
 
@@ -347,7 +353,7 @@ pjdhiro は、この感覚に覚えがあるそうです。AI が書く文章は
 
 <a id="cd-why"></a>ここで、はじめの問いに戻ります。人は、なぜ負債を負ってまで進むのでしょうか。
 
-第一部では、負債を二つの面に分けました。一つは、いつか返すもので、利息が積もり、返せなければ取り立てが来る面です。もう一つは、先へ進むための形で、うまくいけば大きく得て、駄目なら差し出して終わる面です。第二部では、技術的負債・組織の負債・固着・理解負債に、同じ形を見ました。どれも、いま手早く進むために先へ送ったものが積もり、圧のかかった場面で表に出ます。
+第一部では、負債を二つの面に分けました。一つは、いつか返すもので、利息が積もり、返せなければ取り立てが来る面です。もう一つは、先へ進むための形の面です。有限責任の会社が借りるときには、うまくいけば大きく得て、駄目なら差し出して終わる形になります。第二部では、技術的負債・組織の負債・固着・理解負債に、同じ形を見ました。技術的負債と組織の負債は、いま手早く進むために先へ送ったものが積もったものでした。固着は、先へ進むときに途中に残ったものでした。どれも、圧のかかった場面で表に出ます。
 
 pjdhiro は、負債は危うさを高めるので恐れの原因であり、同時に欲の現れでもある、と見ています。先へ進みたいから負い、負ったから恐れる。欲と恐れは、別々のものというより、同じ負債の両面に見えます。マートンの形で言えば、上へは開いていて、下は閉じている形を手に入れたいのが欲の面で、借りたぶん危うさが大きくなるのが恐れの面です。
 

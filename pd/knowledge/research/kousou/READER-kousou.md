@@ -11,7 +11,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>構想という言葉は、誰にとっても同じものを指しているのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-同じ構想の語でも、聞く人ごとに、同じものの違う面を指しているのかもしれない、というのが今の答えです。成人の発達の研究は、先の時間の扱い方が段階で違うと書いています。そこから、構想の語も、ある人には向かう先の道筋として、別の人には人が組み立てた物語として届くのかもしれない、と推測しています。このページでは、辞書の言葉から、構想をひとまず「これからすることの中身と道筋を、先に組み立てて思い描くこと、またその像」と置きます。照らし合わせると、構想は、骨組みにも、像にも、叡智にも、心の守りにも、動いた先で形をとるものにも見えます。構想が何なのかは、その手前で働く駆動源（プロジェクトを動かしているもの。このサイトでは「Love と呼びたいもの」と言っています）が分かるまで分からないのではないか、と pjdhiro は見ています。
+同じ構想の語でも、聞く人ごとに、同じものの違う面を指しているのかもしれない、というのが今の答えです。成人の発達の研究のうち、クック＝グロイターとオファロンの段階の論は、先の時間の扱い方が段階で違うと書いています。そこから、構想の語も、ある人には向かう先の道筋として、別の人には人が組み立てた物語として届くのかもしれない、と推測しています。このページでは、辞書の言葉から、構想をひとまず「これからすることの中身と道筋を、先に組み立てて思い描くこと、またその像」と置きます。照らし合わせると、構想は、骨組みにも、像にも、叡智にも、心の守りにも、動いた先で形をとるものにも見えます。構想が何なのかは、その手前で働く駆動源（プロジェクトを動かしているもの。このサイトでは「Love と呼びたいもの」と言っています）が分かるまで分からないのではないか、と pjdhiro は見ています。
 </div>
 
 <details><summary>要点 — 定義・視点・よくある誤解・効く条件</summary>
@@ -43,9 +43,9 @@
 
 <blockquote>すべて運命が脚色した自然の事実は、人間の構想で作り上げた小説よりも無法則である。だから神秘である。</blockquote>
 
-この一文では、構想は、人が組み立てて作り上げる側に置かれています。その外に、運命が筋をつける出来事があり、そちらは構想よりも法則が無い、と言われています。
+この一文では、構想は、人が組み立てて作り上げる側に置かれています。その外に、運命が筋をつける出来事があり、そちらは、人が構想で作り上げた小説よりも法則が無い、と言われています。
 
-事業の進め方としてよく示されるのは、まず市場を調べて先の像と計画を立て、それから動き出す、という順番で、構想はその最初に置かれます。この順番を問い直した研究もあります。デューやサラスバシーたちは、会社をいくつも興してきた起業家と、経営大学院の学生に、同じ新しい製品で事業を立ち上げる課題を解いてもらいました。起業家の多くは、市場の予測の数字を信じず、手元にある手段から始めて、新しい目的を生み出していく考え方をしていました（調査の数字と、起業家の言葉は「[Love駆動開発と呼びたいもの](love-driven-dev.html#ldd-vision)」の構想の段に書いています）。
+事業の進め方としてよく示されるのは、まず市場を調べて先の像と計画を立て、それから動き出す、という順番で、構想はその最初に置かれます。この順番を問い直した研究もあります。デューやサラスバシーたちは、会社をいくつも興してきた起業家と、経営大学院の学生に、同じ新しい製品で事業を立ち上げる仮想の課題を解いてもらいました。起業家の半数あまりは市場の予測の数字を信じないと言い、学生より、自分の経験などの手元の手段から考え始める傾向がありました（調査の数字と、起業家の言葉は「[Love駆動開発と呼びたいもの](love-driven-dev.html#ldd-vision)」の構想の段に書いています）。
 
 先の像の確かさについても、研究があります。カーネマンとトヴェルスキーは 1977 年の報告書で、目の前の計画の中身から先を見積もる見方と、似た事例の結果の分布から見る見方とを分け、前者に頼ると見積もりは甘くなりやすい、と書きました。
 
@@ -55,7 +55,7 @@
 
 <details><summary>出典</summary>
 
-出典：『デジタル大辞泉』「構想」、『精選版 日本国語大辞典』「構想」（[コトバンクの「構想」の頁](https://kotobank.jp/word/%E6%A7%8B%E6%83%B3-494946)で本文を確認）／夏目漱石『坑夫』（1908 年。[青空文庫の本文](https://www.aozora.gr.jp/cards/000148/files/774_14943.html)で確認。新字新仮名の版）／[Dew, Read, Sarasvathy & Wiltbank (2009)](https://doi.org/10.1016/j.jbusvent.2008.02.002) *Journal of Business Venturing* 24(4):287–309（[誌面の PDF](https://effectuation.org/hubfs/Journal%20Articles/Other%20Unfiled%20Articles/Effectual-versus-predictive-logics-copy-1.pdf) で本文を確認。pp.287–288・293・298）／Kahneman & Tversky (1977) *Intuitive Prediction: Biases and Corrective Procedures*, Decision Research Technical Report PTR-1042-77-6（[DTIC ADA047747 の PDF の Wayback の記録](https://web.archive.org/web/20150204120725/http://www.dtic.mil/dtic/tr/fulltext/u2/a047747.pdf)で本文を確認。p.2-2）
+出典：『デジタル大辞泉』「構想」、『精選版 日本国語大辞典』「構想」（[コトバンクの「構想」の頁](https://kotobank.jp/word/%E6%A7%8B%E6%83%B3-494946)で本文を確認）／夏目漱石『坑夫』（1908 年。[青空文庫の本文](https://www.aozora.gr.jp/cards/000148/files/774_14943.html)で確認。新字新仮名の版）／[Dew, Read, Sarasvathy & Wiltbank (2009)](https://doi.org/10.1016/j.jbusvent.2008.02.002) *Journal of Business Venturing* 24(4):287–309（[誌面の PDF](https://effectuation.org/hubfs/Journal%20Articles/Other%20Unfiled%20Articles/Effectual-versus-predictive-logics-copy-1.pdf) で本文を確認。pp.287–288・293・296–299）／Kahneman & Tversky (1977) *Intuitive Prediction: Biases and Corrective Procedures*, Decision Research Technical Report PTR-1042-77-6（[DTIC ADA047747 の PDF の Wayback の記録](https://web.archive.org/web/20150204120725/http://www.dtic.mil/dtic/tr/fulltext/u2/a047747.pdf)で本文を確認。p.2-2）
 
 </details>
 
@@ -77,7 +77,7 @@
 
 では、この定義は、誰にとっても同じように読めるのでしょうか。
 
-構想は先のことを思い描く語なので、先の時間の見え方が段階で違えば、構想の語の届き方も違うのかもしれません。次の表は、段階ごとの先の時間の見え方と、不安やおそれを原典から並べ、そのとき構想の語がどう受け取られうるかの推測を添えたものです。段階の上下は、優劣ではありません（「[発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。
+構想は先のことを思い描く語なので、先の時間の見え方が段階で違えば、構想の語の届き方も違うのかもしれません。次の表は、段階ごとの先の時間に関わる記述と、不安やおそれを原典から並べ、そのとき構想の語がどう受け取られうるかの推測を添えたものです。段階の上下は、優劣ではありません（「[発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。
 
 <details><summary>詳しく — この表の前提と、列の読み方</summary>
 
@@ -97,7 +97,7 @@
 
 原典の不安・おそれ・抑うつの記述を、段階でなく心の状態ごとに並べたものは、「<a href="mind-state-words.html#msw-body" data-peek-remote>心の状態で言葉はどう誤解されるのか</a>」にあります。
 
-表の推測を並べると、同じ構想の語が、どの段階で聞かれるかで、目の前の手立てにも、集まりの筋書きにも、自分の腕で描く筋にも、向かう先の枠にも、知りえない先の仮の像にも、人の作った物語にもなるのかもしれません。辞書の意味（内容と実現の方法の骨組み）にいちばん近い形で受け取られるのは、達成者の段階のあたりかもしれません。クック＝グロイターは、ベッドのような日々の語でさえ、誰の頭の中の像も同じではないのに、私たちはその語で十分に通じ合っている、と書いています（p.73）。構想の話も、互いに別のものを指したまま進むことがありそうです。
+表の推測を並べると、同じ構想の語が、どの段階で聞かれるかで、目の前の手立てにも、集まりの筋書きにも、自分の腕で描く筋にも、向かう先の枠にも、知りえない先の仮の像にも、人の作った物語にもなるのかもしれません。辞書の意味（内容と実現の方法の骨組み）にいちばん近い形で受け取られるのは、達成者の段階のあたりかもしれません。クック＝グロイターは、ベッドのような日々の語でさえ、誰の頭の中の像も同じではないのに、その語はたいていの用には足りている、と書いています（p.73）。構想の話も、互いに別のものを指したまま進むことがありそうです。
 
 表の推測の列は、どれも、その段階の不安やおそれと結びつけて構想を読んでいます。そう読むと、多くの段階で、構想は、そのとき失いたくないものを守る像として掴まれうるのかもしれません。次の章の「叡智として、心の守りとして、行動の先として」の節の、心の守りの面は、この掴まれ方に当たるのかもしれません。段階ごとの主な不安と防衛は、「[Love駆動開発と呼びたいもの](love-driven-dev.html#発達の段階で何が脅威に見えるかが変わる)」の章「発達の段階で、何が脅威に見えるかが変わる」の表にまとめてあります。
 
@@ -109,7 +109,7 @@
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。pp.10, 25, 27, 29, 34, 36–37, 40, 41–42, 50, 58–59, 61, 64, 72–73, 85, 93 の注 8, 94–95 の注 24。頁は論文の刷りの頁）／O'Fallon (2020) [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf), *Integral Review* 16(1)（本文で確認。pp.23, 30。頁は雑誌の刷りの頁）
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。pp.10, 25, 27, 29, 34, 36–37, 40, 41–42, 50, 58–59, 61, 64, 72–73, 85, 93 の注 8, 94–95 の注 24。頁は論文の刷りの頁）／O'Fallon (2020) [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf), *Integral Review* 16(1)（本文で確認。pp.23, 29–30。頁は雑誌の刷りの頁）
 
 </details>
 
@@ -133,7 +133,8 @@
 - p.73（戦略家のあとの二つの段階の初め）：「all objects are human-made constructs, including for instance such abstract constructs as purpose, linear time and the ego.」「No two people’s mental picture of a bed is alike and no two beds in the world are identical. And yet we all use the term “bed” and it works well for most purposes of communication.」
 - p.85（構成への気づき）：「Chief anxiety: Fearing that almost nobody understands them in their complexity and sympathizes with their experience, and that by fearing this, they are culpable of hubris.」
 - pp.94–95 の注 24：「a strategic planner is not necessarily making meaning from the Strategist level.」
-- O'Fallon (2020) p.30：「3.5 Confuses the fantasy/visualizations of the future with reality: They visualize a goal in the future and believe that it represents the reality that they will reach once the goal is achieved.」
+- O'Fallon (2020) p.29（表 2 の前置き）：「Below I describe some of the stage confusions that seem to arise at the beginning of each developmental level and are resolved by the end of that level」
+- O'Fallon (2020) p.30：「3.5 Confuses the fantasy/visualizations of the future with reality: They visualize a goal in the future and believe that it represents the reality that they will reach once the goal is achieved. When they reach their goal, they find that the reality is not the same as their visualizations of the future.」
 
 日本語の筋は、原文から Claude が訳したものです。
 
@@ -149,7 +150,7 @@
 
 ### 骨組みを組む働きとして
 
-辞書の一つめの意味です。小説の主題や構成を組み立てるように、これからすることの骨組みをまとめます。この面からは、骨組みをどう組むかはよく見えますが、組み立てる像がどこから来たのかは見えにくくなります。まだ無いものの姿と道筋を先に組み立てる働きは、デザインの語の大元にも置かれてきました（「[デザインとは](design.html)」）。
+辞書の一つめの意味です。小説の主題や構成を組み立てるように、これからすることの骨組みをまとめます。この面からは、骨組みをどう組むかはよく見えますが、組み立てる像がどこから来たのかは見えにくくなります。まだ無いものの姿と道筋を先に組み立てる働きは、デザインの語とも重なって見えます。世界大百科事典は、デザインそのものが計画と意匠の二重の操作の結合だ、と書いています（『改訂新版 世界大百科事典』「デザイン」〔多木浩二〕。「[デザインとは](design.html)」）。
 
 ### 思い描かれた像として
 
@@ -161,7 +162,7 @@ pjdhiro は、構想の出どころについて、叡智のような素晴らし
 
 叡智の面では、構想は、先を見通して形にする力として見えるのかもしれません（叡智をこう読むのは Claude の読みです）。心の守りの面では、先が見えない怖さを埋めるために、像が保たれていることがあります。pjdhiro は、計画の必要性を、バックミラーだけを見て車を運転する怖さにたとえ、怖いからなんとかしたい、という支配欲や防衛でもある、と見ています（「[時間の向き - 僕の前に道はない](no-road-ahead.html#nr-plan)」）。像の中身だけでは、先を見通したものか、怖さから保たれているものかを見分けにくいところがあります（「[Love駆動開発と呼びたいもの](love-driven-dev.html#ldd-vision)」の構想の段）。
 
-行動の先の面では、構想は、動いた先で形をとります。デューたちの調査の起業家は、予測より手元の手段から始めていました。pjdhiro が自己紹介で「家政婦さんみたいなことが得意です」と言うのも、この面に近いところにあります（Love駆動開発の構想の段の、体験の言葉です）。先の像を先に持つより、現場に行って判断し、適応することをくり返すうちに、構想が形をとっていく、と読めます。
+行動の先の面では、構想は、動いた先で形をとります。デューたちの調査の起業家は、学生にくらべて、予測より手元の手段から考え始める傾向がありました。pjdhiro が自己紹介で「家政婦さんみたいなことが得意です」と言うのも、この面に近いところにあります（Love駆動開発の構想の段の、体験の言葉です）。先の像を先に持つより、現場に行って判断し、適応することをくり返すうちに、構想が形をとっていく、と読めます。
 
 ### 構想の手前の動きとして
 
@@ -183,7 +184,7 @@ pjdhiro は、構想がどこから、なぜ、どのように湧くのかは、
 
 ## 保持論点
 
-- 辞書の二つの意味（組み立てる働きと、思い描かれた像）は、段階によって、どちらが前に出て受け取られるのか。
+- 辞書の二つの意味（組み立てる働きと、想像）は、段階によって、どちらが前に出て受け取られるのか。
 - 構想の語が段階でどう受け取られるかの推測は、人の言葉（文章完成法の答えなど）で確かめられるのか。
 - 構想が心の守りとして働いているか、先を見通したものかは、何で見分けられるのか。
 - 言葉になった構想と、その手前の動きとは、どこでつながっているのか。
