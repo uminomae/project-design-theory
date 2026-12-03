@@ -30,7 +30,11 @@ page:
   issue: 168
   noindex: true
   banner: |-
-    🚧 工事中です。心理の面は、論を二つ置いたところです。
+    <b>この記事は AI（Claude Opus 5.5 ほか）が執筆しています。</b>最終更新：<!--UPDATED--><br>
+    最終レビュー：まだ受けていません。<br>
+    状態：🚧 <b>工事中</b>です。<br>
+    正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/themes/TH-003-creative-drivers/READER-creative-drivers.md">GitHub の原稿</a><br>
+    注記：心理の面は、論を二つ置いたところです。
   footer: この読み物は、駆動源の調べを進めるたびに書き足します。<br>
 ---
 

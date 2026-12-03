@@ -25,7 +25,11 @@ page:
   subtitle: 仮説が生まれ、30 の分野で確かめ直されていく道のりを、順にたどる読み物
   issue: 73
   banner: |-
-    随時更新中（ベータ版）です。「補強されたこと」と「まだ論じていないこと」は、調べを論じるたびに書き足します。
+    <b>この記事は AI（Claude Opus 5.5 ほか）が執筆しています。</b>最終更新：<!--UPDATED--><br>
+    最終レビュー：まだ受けていません。<br>
+    状態：<b>随時更新中（ベータ版）</b>です。<br>
+    正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/themes/TH-002-research-history/READER-research-history.md">GitHub の原稿</a><br>
+    注記：「補強されたこと」と「まだ論じていないこと」は、調べを論じるたびに書き足します。
   footer: この読み物は、30 の分野の調べを論じる進みに合わせて書き足します。<br>
 ---
 
