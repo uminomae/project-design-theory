@@ -45,9 +45,9 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 | 4. 構成された情動（Barrett 2017） | 過去の経験から用意された、競合する複数のシミュレーション | 今の入力に最も似ているのはどれかを競う | 一つが選ばれて実行され、予測誤差で補われて知覚や情動の事例になる。勝ち負けと補い合いの両方がある | 一人・秒 | 本文照合済（PMC5390700、節「An internal model is predictive, not reactive」「The theory of constructed emotion」） |
 | 5. 前頭前野の統合理論（Miller & Cohen 2001） | 習慣で強い経路と、課題に合う弱い経路（ストループ課題の文字と色） | 行動の出口を奪い合う。勝つのは支えの強い経路 | 片方の勝利。前頭前野が目標を保ち続け、そのバイアスで弱い経路が勝つ。抑制は、競争に負けた側に起きる結果として書かれている | 一人・秒、課題 | 本文照合済（pp.167・170–171・186） |
 | 6. グローバル神経ワークスペース（Dehaene & Changeux 2011） | ワークスペースに入ろうとする複数の入力。外からの刺激と、自発の活動 | 上位の領域で、入力どうしが抑制を通じて競い合う。自発の点火が、外からの刺激の点火を妨げることがある | 片方の勝利と共有。勝った表象が広い網に点火し、自分で続く反響の状態になる。至らない形として、弱い刺激の波は、反響を集められずに消える | 一人・数百ミリ秒。実験の総説とシミュレーション | 本文照合済（機関リポジトリの著者稿 pp.15・24–27） |
-| 7. 夢（Nir & Tononi 2010） | 外向きのネットワークと既定モードネットワーク。夢は下（感覚）から生まれるか上（願いや記憶）から生まれるか、の二説 | 二つのネットワークの拮抗は「可能性」として書かれている | 原典は、二分そのものが誤りかもしれず、夢は多くの領域で同時に立ち上がる大域的なアトラクタかもしれない、と書く。そのうえで想像に近いという証拠を並べる。至らない形は、読んだ節に書かれていない | 一晩・分 | 本文照合済（PMC2814941、節「Are dreams more like perception or imagination?」） |
-| 8. ポリヴェーガル理論（Porges 2009） | 系統的に新しい回路（社会的関与）と、古い回路（闘争・逃走、不動化） | 環境の手がかりを、意識に上らずに安全・危険・命の危険に分ける（neuroception） | 片方の勝利。新しい回路が働かなくなると古い回路が立ち上がる（Jackson の解体の原理）。安全と判断されれば、新しい回路が古い回路を抑える | 一人と対人・秒〜年、系統発生 | 本文照合済（PMC3108032、節「Consistency with Jacksonian dissolution」「Neuroception」） |
-| 11. 同期による通信（Fries 2015） | 一つの受け手に届こうとする複数の入力群 | 興奮の短い窓と長い抑制の律動 | 片方の勝利。受け手の律動と位相が合った入力が通り、ほかの入力は抑制で締め出される | 神経群・ミリ秒 | 本文照合済（PMC4605134、節「The essence of CTC」「Gamma-band coherence renders communication selective」）。研究の一線 |
+| 7. 夢（Nir & Tononi 2010） | 外向きのネットワークと既定モードネットワーク。夢は下（感覚）から生まれるか上（願いや記憶）から生まれるか、の二説 | 二つのネットワークの拮抗は「可能性」として書かれている | 原典は、二分そのものが誤りかもしれず、夢は多くの領域で同時に立ち上がる大域的なアトラクタかもしれない、と書く。そのうえで想像に近いという証拠を並べる。至らない形は、読んだ節に書かれていない | 一晩・分 | 本文照合済（PMC2814941、節「Are dreams more like perception or imagination?」）。報告が引く Hobson ら 2000 は読めず代替 |
+| 8. ポリヴェーガル理論（Porges 2009） | 系統的に新しい回路（社会的関与）と、古い回路（闘争・逃走、不動化） | 環境の手がかりを、意識に上らずに安全・危険・命の危険に分ける（neuroception） | 片方の勝利。新しい回路が働かなくなると古い回路が立ち上がる（Jackson の解体の原理）。安全と判断されれば、新しい回路が古い回路を抑える | 一人と対人・秒〜年、系統発生 | 本文照合済（PMC3108032、節「Consistency with Jacksonian dissolution」「Neuroception」。書籍の Porges 2011 は読めず、同じ著者の論文で代替） |
+| 11. 同期による通信（Fries 2015） | 一つの受け手に届こうとする複数の入力群 | 興奮の短い窓と長い抑制の律動 | 片方の勝利。受け手の律動と位相が合った入力が通り、ほかの入力は抑制で締め出される | 神経群・ミリ秒 | 本文照合済（PMC4605134、節「The essence of CTC」「Gamma-band coherence renders communication selective」。原論文 Fries 2005 は読めず、同じ著者の総説で代替）。研究の一線 |
 
 ## 論ごとの節
 
@@ -176,7 +176,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 
 **読んだ節**：「Phenomenology of dreams」の記憶の項（"a dream is not like an episode of life being 'replayed'"）、既定モードネットワークの項（"the putative antagonism between externally oriented cortical networks and internally oriented, default-mode networks"）、「Are dreams more like perception or imagination?」（Hobson の AIM モデルを、脳幹から生じる信号が視覚皮質を興奮させ、上位の領域が後でまとめる説として紹介。"it is possible that such a dichotomy is misguided, and dreams may be best conceptualized as global attractors"）。
 
-**照合の状態**：Nir & Tononi 2010 は本文照合済。
+**照合の状態**：報告が引く Hobson ら（2000）は無料で読める写しが見つからず、本文を読めていないので、題と一次情報には Nir & Tononi（2010）だけを置いています。Nir & Tononi 2010 は本文照合済。
 
 **対立・衝突・統合の読み**：原典が書く対立は、外向きの網と内向きの網の拮抗（可能性として）と、夢の生まれ方をめぐる二説（Hobson の下からと Freud の上から）です。原典は二分を誤りかもしれないとし、多くの領域で同時に立ち上がる形を候補に挙げます。予測と誤差の話は、読んだ範囲には出てきません。
 
@@ -197,7 +197,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 
 **読んだ節**：「The polyvagal theory: three phylogenetic response systems」、「Consistency with Jacksonian dissolution」（"higher (ie, phylogenetically newer) neural circuits inhibit lower ... 'when the higher are suddenly rendered functionless, the lower rise in activity'"）、「Neuroception」（"if the environment is perceived as safe, inhibit the more primitive limbic structures that control fight, flight, or freeze behaviors"）。
 
-**照合の状態**：Porges 2009 は本文照合済。理論の神経解剖の細部には争いがあり、研究の一線として扱います。
+**照合の状態**：理論をまとめた Porges（2011）は書籍で読めなかったので、同じ著者の論文 Porges（2009）で代替しています。Porges 2009 は本文照合済。理論の神経解剖の細部には争いがあり、研究の一線として扱います。
 
 **対立・衝突・統合の読み**：原典に書いてあるのは、三つの系が階層をなし、状況の判断で上下が入れ替わることです。Claude の読み替えでは、これは統合でなく片方の勝利の形で、脅威のもとで古い回路が勝つことも、安全のもとで新しい回路が勝つことも、どちらも適応の反応として過程の中に書かれています。節の見出しも「適応的・不適応的な生理状態」と並べています。
 
@@ -218,7 +218,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 
 **読んだ節**：「The essence of CTC」（"communication requires coherence"）、「Challenges for the original CTC hypothesis」（ゼロ位相の同期から向きのある同期への改め）、「Gamma-band coherence renders communication selective」（"two neuronal groups in a lower visual area compete to communicate with one target group"、"The ensuing inhibition essentially closes the door in front of other inputs"）、「Theta-rhythmic gamma-band synchronization implements attentional sampling」。
 
-**照合の状態**：Fries 2015 は本文照合済。Canolty ら 2006、Yamamoto ら 2014 は未照合。同期と通信の因果は研究の一線。
+**照合の状態**：この論の原論文は Fries（2005）ですが、無料で読める写しが見つからなかったので、同じ著者の後の総説 Fries（2015）で代替しています。Fries 2015 は本文照合済。Canolty ら 2006、Yamamoto ら 2014 は未照合。同期と通信の因果は研究の一線。
 
 **対立・衝突・統合の読み**：原典に書いてあるのは、複数の入力群が一つの受け手を競い、位相の合った側が通り、ほかは抑制で締め出されることです。興奮と抑制の拮抗が律動そのものを作ります。Claude の読み替えでは、これは統合でなく片方の勝利で、勝ち負けは律動ごとに決まり直します。
 
