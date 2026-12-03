@@ -1,7 +1,7 @@
 {
- "version": "rev6",
+ "version": "rev7",
  "status": "draft",
- "updated": "2026-10-25",
+ "updated": "2026-12-04",
  "note": "選択肢は改訂6（改訂5＋#13 の 6 選択肢の直し：6.5 に他者の層を入れる 5・Q15 の 4.0〜4.5・README §8「改訂6（確定版）」）。note/example はこれから書く。points は 6.5 への近さ（0〜4）。",
  "sources": {
   "O": "O'Fallon, T. (2020). States and STAGES: Waking up Developmentally. Integral Review 16(1). https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf",
@@ -40,7 +40,7 @@
    "points": 2,
    "perspective": "5人称",
    "metacognition": "言葉や境界や意味を心が作っていると見える。気づきそのものに気づく",
-   "inclusion": "意味づけの仕組み。時間や境界を超えたもの（ただし日常とは切り離されている）",
+   "inclusion": "意味づけの仕組み。時間や境界のなさが観えるが、まだつながっていない",
    "source": "O p.29, O p.32, B p.73"
   },
   {
@@ -51,7 +51,7 @@
    "points": 3,
    "perspective": "6人称",
    "metacognition": "時間や境界に限られないものと、日常の現実が別々になっていない",
-   "inclusion": "自分と相手の、気づいている意識そのものが響き合う全体",
+   "inclusion": "時間や境界のなさと、相対の現実とが統合され、相互に働き合う",
    "source": "O p.29, B p.78"
   },
   {
@@ -239,7 +239,7 @@
     },
     {
      "band": "b60",
-     "text": "自分と相手の、気づいている意識そのものが響き合っている",
+     "text": "自分と相手の、気づいている意識そのものが、境界のないものから離れずに響き合っている",
      "note": "",
      "example": ""
     },
@@ -572,7 +572,7 @@
     },
     {
      "band": "b60",
-     "text": "互いの、気づいている意識そのものが出会うところから、具体的に手を貸す",
+     "text": "具体的に手を貸すことが、互いの気づいている意識そのものが出会う、境界のないところから離れていない",
      "note": "",
      "example": ""
     },

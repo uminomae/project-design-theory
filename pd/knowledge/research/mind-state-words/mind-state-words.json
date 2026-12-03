@@ -306,6 +306,18 @@
       ]
     },
     {
+      "id": "pl-parts",
+      "stage": "pluralist",
+      "aspect": "fear",
+      "source": "cg2013",
+      "page": "58",
+      "heading": "段階の記述",
+      "ja": "自分の中の違う部分をまとめることが、いちばんの不安。古い合理の自分と新しい自分の両方でいられるが、本当の自分が分からない",
+      "states": [
+        "losing-ground"
+      ]
+    },
+    {
       "id": "pl-dep-a",
       "stage": "pluralist",
       "aspect": "fear",
@@ -1434,9 +1446,10 @@
           "stage": "pluralist",
           "fear": {
             "items": [
+              "pl-parts",
               "pl-box"
             ],
-            "text": "慣習の枠へ引き戻されること"
+            "text": "自分の中の違う部分をまとめられないこと。慣習の枠へ引き戻されること"
           },
           "defense": {
             "items": [
@@ -1546,9 +1559,10 @@
           "stage": "pluralist",
           "fear": {
             "items": [
+              "pl-parts",
               "pl-box"
             ],
-            "text": "慣習の枠へ引き戻されること"
+            "text": "自分の中の違う部分をまとめられないこと。慣習の枠へ引き戻されること"
           },
           "reading": "psychological-safety-pluralist"
         },
@@ -1681,9 +1695,10 @@
           "stage": "pluralist",
           "fear": {
             "items": [
+              "pl-parts",
               "pl-box"
             ],
-            "text": "慣習の枠へ引き戻されること"
+            "text": "自分の中の違う部分をまとめられないこと。慣習の枠へ引き戻されること"
           },
           "defense": {
             "items": [
@@ -1837,9 +1852,10 @@
           "stage": "pluralist",
           "fear": {
             "items": [
+              "pl-parts",
               "pl-box"
             ],
-            "text": "慣習の枠へ引き戻されること"
+            "text": "自分の中の違う部分をまとめられないこと。慣習の枠へ引き戻されること"
           },
           "defense": {
             "items": [
@@ -1951,9 +1967,10 @@
           "label": "多元（pp.53・58–59）",
           "fear": {
             "items": [
+              "pl-parts",
               "pl-box"
             ],
-            "text": "慣習の枠へ引き戻されること"
+            "text": "自分の中の違う部分をまとめられないこと。慣習の枠へ引き戻されること"
           }
         },
         {
@@ -2066,9 +2083,10 @@
           "stage": "pluralist",
           "fear": {
             "items": [
+              "pl-parts",
               "pl-box"
             ],
-            "text": "慣習の枠へ引き戻されること"
+            "text": "自分の中の違う部分をまとめられないこと。慣習の枠へ引き戻されること"
           },
           "defense": {
             "items": [
@@ -2466,9 +2484,10 @@
           "label": "Pluralist",
           "fear": {
             "items": [
+              "pl-parts",
               "pl-box"
             ],
-            "text": "Being pulled back into conventional frames"
+            "text": "Being unable to integrate the different parts of oneself. Being pulled back into conventional frames"
           },
           "reading": "psychological-safety-en-pluralist"
         },
@@ -2607,9 +2626,10 @@
           "label": "Pluralist",
           "fear": {
             "items": [
+              "pl-parts",
               "pl-box"
             ],
-            "text": "Being pulled back into conventional frames"
+            "text": "Being unable to integrate the different parts of oneself. Being pulled back into conventional frames"
           },
           "defense": {
             "items": [
@@ -2769,9 +2789,10 @@
           "label": "Pluralist",
           "fear": {
             "items": [
+              "pl-parts",
               "pl-box"
             ],
-            "text": "Being pulled back into conventional frames"
+            "text": "Being unable to integrate the different parts of oneself. Being pulled back into conventional frames"
           },
           "defense": {
             "items": [
