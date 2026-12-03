@@ -180,7 +180,7 @@ function mount(root, data) {
 
         parts.push(el('p', 'screener-label', 'いまの位置（参考）'));
         let pos;
-        if (r.answered < MIN_FOR_POSITION) pos = `回答が ${MIN_FOR_POSITION} 問に満たないため、位置は出していません。下の分布だけを見てください。`;
+        if (r.answered < MIN_FOR_POSITION) pos = `回答が ${MIN_FOR_POSITION} 問に満たないため、位置は出していません。平均点と下の分布を見てください。`;
         else pos = r.top.map(id => bandName(byId[id])).join('／');
         parts.push(el('p', 'screener-position', pos));
         const dist = el('table', 'screener-dist');

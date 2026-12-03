@@ -185,9 +185,9 @@
       "stage": "conformist",
       "aspect": "defense",
       "source": "cg2013",
-      "page": "34",
-      "heading": "問題の解き方",
-      "ja": "問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける",
+      "page": "33–34",
+      "heading": "主な対処と、問題の解き方",
+      "ja": "投影と取り入れ。問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける",
       "states": []
     },
     {
@@ -1396,7 +1396,7 @@
             "items": [
               "conf-def"
             ],
-            "text": "問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける"
+            "text": "投影と取り入れ。問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける"
           }
         },
         {
@@ -1442,7 +1442,7 @@
             "items": [
               "pl-def"
             ],
-            "text": "皮肉とニヒリズム"
+            "text": "極端な場合、「すべては相対的だ」という感じに対する皮肉と虚無"
           }
         },
         {
@@ -1637,7 +1637,7 @@
             "items": [
               "conf-def"
             ],
-            "text": "問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける"
+            "text": "投影と取り入れ。問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける"
           },
           "org": "明確な同一性と階層のある組織。指示と導きを好む。命令と統制の軍",
           "reading": "psychological-safety-conformist"
@@ -1689,7 +1689,7 @@
             "items": [
               "pl-def"
             ],
-            "text": "皮肉とニヒリズム"
+            "text": "極端な場合、「すべては相対的だ」という感じに対する皮肉と虚無"
           },
           "org": "—",
           "reading": "psychological-safety-pluralist"
@@ -1793,7 +1793,7 @@
             "items": [
               "conf-def"
             ],
-            "text": "問題を否認し、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける"
+            "text": "投影と取り入れ。問題を否認し、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける"
           },
           "rules": "規則を取り込み、問わずに従う。正しいか間違いかの二つに分け、自分たちのやり方を正しいと見る",
           "reading": "psychological-safety-policy-conformist"
@@ -1845,7 +1845,7 @@
             "items": [
               "pl-def"
             ],
-            "text": "皮肉とニヒリズム"
+            "text": "極端な場合、「すべては相対的だ」という感じに対する皮肉と虚無"
           },
           "rules": "どの見方も等しく、確かに評価できる場所は無いと見る。序列を抑圧と見やすく、決めることが止まりやすい",
           "reading": "psychological-safety-policy-pluralist"
@@ -1962,9 +1962,10 @@
           "fear": {
             "items": [
               "st-main",
-              "st-main-3"
+              "st-main-3",
+              "st-main-4"
             ],
-            "text": "自分の可能性を果たせないこと。何より大切にしている普遍的な原理に沿って生きられないこと"
+            "text": "自分の可能性を果たせないこと。何より大切にしている普遍的な原理に沿って生きられないこと。勇気を失うこと"
           }
         },
         {
@@ -2027,7 +2028,7 @@
             "items": [
               "conf-def"
             ],
-            "text": "問題を否認し、言い換え、白く塗る。葛藤を避ける"
+            "text": "投影と取り入れ。問題を否認し、言い換え、白く塗る。葛藤を避ける"
           }
         },
         {
@@ -2073,7 +2074,7 @@
             "items": [
               "pl-def"
             ],
-            "text": "皮肉とニヒリズム"
+            "text": "極端な場合、「すべては相対的だ」という感じに対する皮肉と虚無"
           }
         },
         {
@@ -2159,7 +2160,7 @@
             "items": [
               "conf-def"
             ],
-            "text": "問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける"
+            "text": "投影と取り入れ。問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける"
           }
         },
         {
@@ -2299,7 +2300,7 @@
             "items": [
               "conf-def"
             ],
-            "text": "Denying problems, rephrasing, seeing only the good side. Asking those above when in trouble. Avoiding conflict"
+            "text": "Projection and introjection. Denying problems, rephrasing, seeing only the good side. Asking those above when in trouble. Avoiding conflict"
           }
         },
         {
@@ -2559,7 +2560,7 @@
             "items": [
               "conf-def"
             ],
-            "text": "Denying problems, rephrasing them, seeing only the good side. Asking those above when in trouble. Avoiding conflict"
+            "text": "Projection and introjection. Denying problems, rephrasing them, seeing only the good side. Asking those above when in trouble. Avoiding conflict"
           },
           "org": "Organizations with clear identity and hierarchy. A preference for direction and guidance. The command-and-control military",
           "reading": "psychological-safety-en-conformist"
@@ -2614,7 +2615,7 @@
             "items": [
               "pl-def"
             ],
-            "text": "Cynicism and nihilism"
+            "text": "In the extreme, cynicism and nihilism against the feeling that \"everything is relative\""
           },
           "org": "—",
           "reading": "psychological-safety-en-pluralist"
@@ -2721,7 +2722,7 @@
             "items": [
               "conf-def"
             ],
-            "text": "Denying problems, seeing only the good side. Asking those above when in trouble. Avoiding conflict"
+            "text": "Projection and introjection. Denying problems, seeing only the good side. Asking those above when in trouble. Avoiding conflict"
           },
           "rules": "Takes in the rules and follows them without question. Divides things into right and wrong, and sees one's own group's way as right",
           "reading": "psychological-safety-en-policy-conformist"
@@ -2776,7 +2777,7 @@
             "items": [
               "pl-def"
             ],
-            "text": "Cynicism and nihilism"
+            "text": "In the extreme, cynicism and nihilism against the feeling that \"everything is relative\""
           },
           "rules": "Sees all views as equal, with no place from which one can evaluate with certainty. Tends to see hierarchy as oppression; deciding tends to stall",
           "reading": "psychological-safety-en-policy-pluralist"

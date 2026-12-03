@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「Vibe to Code と並べて見る、pjdhiro のやり方」のページです（工事中）。生成 AI と対話しながら言葉にしにくい意図を言葉にしていく過程を調べた論文（Sato 2026「Vibe to Code」・Jxiv）と、pjdhiro がこのサイトを作ってきたやり方を並べる独立ページ。ずれを手がかりにする・曖昧と具体を行き来する・決めは人の側に残す・言葉の中身を先にすり合わせる・条件と限りを先に書く、の重なりを先に見て、違って見える所を同じことの別の面として並べる。
+この文書は「Vibe to Code と並べて見る、pjdhiro のやり方」のページです（工事中）。生成 AI と対話しながら言葉にしにくい意図を言葉にしていく過程を調べた論文（Sato 2026「Vibe to Code」・Jxiv）と、pjdhiro がこのサイトを作ってきたやり方を並べる独立ページ。ずれを手がかりにする・曖昧と具体を行き来する・決めは人の側に残す・言葉の中身を先にすり合わせる・対話の中で言葉にする・条件と限りを先に書く、の重なりを先に見て、違って見える所を同じことの別の面として並べる。
   論文と pjdhiro のやり方の当てはめは Claude の読み。論文は pjdhiro に触れていない。論文の訳は Claude。
   pjdhiro 本人の言葉は「pjdhiro の見方：」で引用。
   文責は Claude。
@@ -37,9 +37,9 @@
     <meta name="robots" content="noindex">
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="生成 AI と対話しながら言葉にしにくい意図を言葉にしていく過程を調べた論文（Sato 2026「Vibe to Code」・Jxiv）と、pjdhiro がこのサイトを作ってきたやり方を並べる独立ページ。ずれを手がかりにする・曖昧と具体を行き来する・決めは人の側に残す・言葉の中身を先にすり合わせる・条件と限りを先に書く、の重なりを先に見て、違って見える所を同じことの別の面として並べる。">
+    <meta name="description" content="生成 AI と対話しながら言葉にしにくい意図を言葉にしていく過程を調べた論文（Sato 2026「Vibe to Code」・Jxiv）と、pjdhiro がこのサイトを作ってきたやり方を並べる独立ページ。ずれを手がかりにする・曖昧と具体を行き来する・決めは人の側に残す・言葉の中身を先にすり合わせる・対話の中で言葉にする・条件と限りを先に書く、の重なりを先に見て、違って見える所を同じことの別の面として並べる。">
     <meta property="og:title" content="Vibe to Code と並べて見る、pjdhiro のやり方">
-    <meta property="og:description" content="生成 AI と対話しながら言葉にしにくい意図を言葉にしていく過程を調べた論文（Sato 2026「Vibe to Code」・Jxiv）と、pjdhiro がこのサイトを作ってきたやり方を並べる独立ページ。ずれを手がかりにする・曖昧と具体を行き来する・決めは人の側に残す・言葉の中身を先にすり合わせる・条件と限りを先に書く、の重なりを先に見て、違って見える所を同じことの別の面として並べる。">
+    <meta property="og:description" content="生成 AI と対話しながら言葉にしにくい意図を言葉にしていく過程を調べた論文（Sato 2026「Vibe to Code」・Jxiv）と、pjdhiro がこのサイトを作ってきたやり方を並べる独立ページ。ずれを手がかりにする・曖昧と具体を行き来する・決めは人の側に残す・言葉の中身を先にすり合わせる・対話の中で言葉にする・条件と限りを先に書く、の重なりを先に見て、違って見える所を同じことの別の面として並べる。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html">
     <meta property="og:site_name" content="Project Design">
@@ -61,7 +61,7 @@
         {
           "@type": "Article",
           "headline": "Vibe to Code と並べて見る、pjdhiro のやり方",
-          "description": "生成 AI と対話しながら言葉にしにくい意図を言葉にしていく過程を調べた論文（Sato 2026「Vibe to Code」・Jxiv）と、pjdhiro がこのサイトを作ってきたやり方を並べる独立ページ。ずれを手がかりにする・曖昧と具体を行き来する・決めは人の側に残す・言葉の中身を先にすり合わせる・条件と限りを先に書く、の重なりを先に見て、違って見える所を同じことの別の面として並べる。",
+          "description": "生成 AI と対話しながら言葉にしにくい意図を言葉にしていく過程を調べた論文（Sato 2026「Vibe to Code」・Jxiv）と、pjdhiro がこのサイトを作ってきたやり方を並べる独立ページ。ずれを手がかりにする・曖昧と具体を行き来する・決めは人の側に残す・言葉の中身を先にすり合わせる・対話の中で言葉にする・条件と限りを先に書く、の重なりを先に見て、違って見える所を同じことの別の面として並べる。",
           "keywords": "Vibe to Code, vibe coding, 戦略的な振動, Strategic Oscillation, 暗黙知, 表出化, SECI, 生成 AI, AI 協働, 思考発話, メタ認知, Love駆動開発, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html",
@@ -86,13 +86,14 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「Vibe to Code と並べて見る、pjdhiro のやり方」のページです（工事中）。生成 AI と対話しながら言葉にしにくい意図を言葉にしていく過程を調べた論文（Sato 2026「Vibe to Code」・Jxiv）と、pjdhiro がこのサイトを作ってきたやり方を並べる独立ページ。ずれを手がかりにする・曖昧と具体を行き来する・決めは人の側に残す・言葉の中身を先にすり合わせる・条件と限りを先に書く、の重なりを先に見て、違って見える所を同じことの別の面として並べる。</p>
+        <p>これは「Vibe to Code と並べて見る、pjdhiro のやり方」のページです（工事中）。生成 AI と対話しながら言葉にしにくい意図を言葉にしていく過程を調べた論文（Sato 2026「Vibe to Code」・Jxiv）と、pjdhiro がこのサイトを作ってきたやり方を並べる独立ページ。ずれを手がかりにする・曖昧と具体を行き来する・決めは人の側に残す・言葉の中身を先にすり合わせる・対話の中で言葉にする・条件と限りを先に書く、の重なりを先に見て、違って見える所を同じことの別の面として並べる。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude）が執筆しています。</b>「pjdhiro の見方」が本人の言葉です。<br>
+                <b>この記事は AI（Claude。記録にあるモデルは Claude Opus 5.5。モデルの記録が無い直しもあります）が執筆しています。</b>「pjdhiro の見方」が本人の言葉です。<br>
+                最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-04。<br>
                 🚧 <b>工事中</b>です。
             </div>
             <header class="reader-hero">

@@ -1,7 +1,7 @@
 | Stage | Anxiety and fear | Defense |
 |---|---|---|
 | Self-protective | Being annihilated, being enslaved | Blaming others, and a system of receiving things distorted. Fantasy, acting out, projection (the "immature" level) |
-| Conformist | Not belonging, being cast out. No longer being accepted by important people or the group. Losing "the me accepted by others" | Denying problems, rephrasing, seeing only the good side. Asking those above when in trouble. Avoiding conflict |
+| Conformist | Not belonging, being cast out. No longer being accepted by important people or the group. Losing "the me accepted by others" | Projection and introjection. Denying problems, rephrasing, seeing only the good side. Asking those above when in trouble. Avoiding conflict |
 | Expert | Losing the specialness just acquired. Being pulled back into the herd. Losing certainty by opening to others' views. Countered by a posture of not showing weakness | Intellectualization, rationalization, explaining things away. Blaming structures, tools, others' incompetence |
 | Achiever | Being pulled back into the dependence and subordination of conformity. Losing progress, control and clear boundaries | Intellectualization, rationalization, suppression of the shadow |
 | Pluralist | Being pulled back into conventional frames. Integrating the parts of oneself that have come to look scattered | Cynicism and nihilism against the feeling that "everything is relative". When fairness and respect for voices are too strong, being unable to decide for fear of being seen as one-sided |
