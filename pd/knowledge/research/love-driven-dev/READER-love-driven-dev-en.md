@@ -1726,9 +1726,6 @@ pjdhiro has used many analogies: gravity; the sea, waves and vortices; a field m
 
 Each analogy is one aspect of what it points to, and what the field or the great ocean beyond the analogy is remains unknown. pjdhiro does not settle on any one of them, and wants to call the whole of the aspects lined up here Love. This is similar to the way physics has likened light both to particles and to waves, and has used both without settling on one.
 
-
-<details><summary>More — placing the explorations so far on the single picture of the gravity well</summary>
-
 <a id="ldd-summary"></a>Let us place the explorations so far on the single picture of the [gravity well](gravity-well.html) (in Japanese), the [well in the figure](#ldd-well) in the chapter "Isn't Love like gravity?". Which part of the picture, whether the shape of the hollow a mass makes, its center, or the picture as a whole, corresponds to what I want to call Love is not yet known. The [four explorations](#ldd-four) look at the same picture from different sides. pjdhiro sees oneself, standing in the hollow, as also in the picture, and that self as being among people.
 
 <div class="tablefit cols-3">
@@ -1744,7 +1741,6 @@ Each analogy is one aspect of what it points to, and what the field or the great
 
 </div>
 
-</details>
 
 ## Isn't it like Peirce's agapasm?
 
