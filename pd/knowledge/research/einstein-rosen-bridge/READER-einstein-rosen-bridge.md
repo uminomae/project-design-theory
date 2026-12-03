@@ -1,7 +1,7 @@
 # つながっているのに、通れない橋
 
 <div class="reader-lead glow-card" id="erb-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>ブラックホールの理論には、二つの離れた場所が、細い喉のような所でつながっている解があります。それなのに、向こうへは人も光も渡れません。</p>
+<p>ブラックホールの理論には、二つの離れた場所が、細い喉のような所でつながっている解があります。それなのに、向こうへは人も光も渡れません（ずっとあり続けるブラックホールを理想化した解での話です）。</p>
 <p>1935 年にアインシュタインとローゼンが「橋」と呼んだこの形は、今ではアインシュタイン＝ローゼン橋、またはワームホールと呼ばれます。このページは、それを Claude が原典で読んで書いています。</p>
 <p>つながっていることと、行き来できることは、物理では別のことです。その違いが、どんな条件の下で言えるのかが分かります。</p>
 </div>
@@ -54,6 +54,8 @@ Maldacena, J. & Susskind, L. (2013). [Cool horizons for entangled black holes](h
 
 このシュヴァルツシルトの解で渡れないことは、図の因果の形から分かります。もっと一般の時空で、橋に物質を足しても通れないと言えるのは、光の道筋に沿って足し合わせたエネルギーが負にならない、という条件などが守られるときです。マルダセナとサスキンドは、この条件を古典の理論では正しい条件としています（古典でも、これを破る場の例は知られています）。量子の理論ではわずかに破れうるが、知られている限り、通れるようになるほどではない、と二人は 2013 年の時点で書いています。
 
+<a id="erb-coupled"></a>ここまでは、二つの外側を互いに働きかけさせない場合の話です。2016 年に、ガオとジャフェリスとウォールは、二つの外側の境界を相互作用でつなぐと、光の道筋に沿って平均したエネルギーが負になる量子の物質が現れ、その重力の働きで橋が通れるようになる例を計算しました。三次元の反ド・ジッター空間にある、ずっとあり続けるブラックホール（BTZ ブラックホール）での計算です。つながなければ通れず、つなげば通れる、と分けて言えます。ただ、これを使って因果を破ることはできない、と三人は書いています。
+
 つながっているのに行き来できない、という性質は、量子のもつれとよく似ています。もつれた二つの粒子も、片方への操作で、もう片方へ光より速く信号を送ることはできません。
 
 <details><summary>出典</summary>
@@ -62,7 +64,7 @@ Carroll（1997）第 7 章（[arXiv の本文](https://arxiv.org/abs/gr-qc/97120
 
 Maldacena & Susskind（2013。[arXiv の本文](https://arxiv.org/abs/1306.0533)）p.2：「Einstein Rosen bridges do not allow us to send a signal from one asymptotic region to the other, at least when suitable positive energy conditions are obeyed」。同じ頁の注 1：古典の理論では正しい条件で、量子の理論ではわずかに破れうるが「not by enough to make wormholes traversable」。p.16（§3.1）：「no signal can propagate through the wormhole from one exterior region to the other」、もつれについて「no local operation on one member of a entangled pair can influence the other, before a classical signal can propagate between them」。訳は Claude。
 
-のちに、二つの側を相互作用でつなぐと橋が通れるようになる例が計算された（Gao, P., Jafferis, D. L. & Wall, A. C. (2016). [Traversable Wormholes via a Double Trace Deformation](https://arxiv.org/abs/1608.05687)。要旨：「After turning on an interaction that couples the two boundaries … renders the Einstein-Rosen bridge traversable」）。これは因果を破るものではない（同じ要旨：「cannot be used to violate causality」）。訳は Claude。
+のちに、二つの側を相互作用でつなぐと橋が通れるようになる例が計算された（Gao, P., Jafferis, D. L. & Wall, A. C. (2016). [Traversable Wormholes via a Double Trace Deformation](https://arxiv.org/abs/1608.05687)。要旨：「After turning on an interaction that couples the two boundaries of an eternal BTZ black hole, we find a quantum matter stress tensor with negative average null energy, whose gravitational backreaction renders the Einstein-Rosen bridge traversable」）。これは因果を破るものではない（同じ要旨：「cannot be used to violate causality」）。訳は Claude。
 
 </details>
 
