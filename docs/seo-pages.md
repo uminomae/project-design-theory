@@ -1,0 +1,58 @@
+# 検索の入口の水準と、満たしているページ
+
+検索や AI から来た人が最初に着くページ（検索の入口）を、HOME と同じ水準にそろえるための表（pjdhiro 2026-12-03・付箋 i20261203062425rp3。#229・#228）。水準は、今 HOME・Love駆動開発・プロジェクトデザイン概論がしていることを物差しにした。ページを足す・直したら、同じ作業でこの表の列と行を直す。
+
+- 列はページ。入口に足すページは、右に列を足す。
+- 行は物差しの項目。新しく決めたことや、点検で見つかったことは、下に行を足す（決めた日と、出所の Issue・付箋を添える）。
+- 印：○ 満たす／△ 一部だけ／× まだ／— 当たらない（理由を書く）。最後に見た日を列の見出しに書く。
+- 目的は順位でなく、人と AI が、どのページでも食い違わない一つの説明を読み取れること（#228）。キーワードの足し算・字数合わせ・順位の追跡はしない。
+
+## 1. 物差しと、ページごとの状態
+
+| 項目 | HOME の水準（満たす形） | HOME `pd/index.html`（12-03） | Love駆動開発 `pd/reader/love-driven-dev.html`（12-03） | 概論 `pd/reader/susumekata.html`（12-03） | 創造とは `cs/index.html`（12-03） | 五段階の定義 `cs/reader/five-stages.html`・`-en`（12-03） |
+|---|---|---|---|---|---|---|
+| 題（title） | 単独で何のページか分かる。名 — 副題（問い・見方） \| サイト名 | ○ | ○ | △ 副題なし。区切りが全角の「｜」 | △ 「創造とは — pjdhiro」だけで、問いも五段階も見えない（判断待ち） | ○ |
+| description | 一つだけ。日本語。冒頭に問い。見える本文と同じことを言う | ○（英語の二つ目は 11-30 に外した） | ○ | ○ | ○（12-03 に英語の二つ目を外した） | ○ |
+| canonical | 自分の URL | ○ | ○ | ○ | ○ | ○ |
+| og:title・description・type・url・locale | そろっている | ○ | ○ | ○ | ○ | ○ |
+| og:site_name | ある | ○ Project Design | ○ Project Design | ○ Project Design | ○ 創造とは（12-03） | ○ 創造とは／What Is Creation |
+| twitter:card・title・description | そろっている | ○ | △ description なし | ○ | ○（12-03 に description） | ○（12-03 に title・description） |
+| 共有画像（og:image） | ページに横 1200px 以上の画像があれば 1200×630 に切って使う（`writing.md` §6-9）。無ければ置かない | — 画像なし | ○ summary_large_image | — 画像なし | — 背景は WebGL で画像なし | — 画像なし |
+| article:modified_time | 記事のページは、画面の最終更新と同じ日 | — サイトの頭 | ○ | ○ | — サイトの頭 | ○（12-03） |
+| JSON-LD | 種類がページの役に合う（サイトの頭は WebSite と用語、記事は Article）。名は題とそろえ、説明は見える本文と食い違わない。記事は creativeWorkStatus を帯と noindex にそろえる | ○ WebSite（名＝サイト名）・DefinedTerm ほか | ○ Article・DefinedTerm・Published | ○ Article・Breadcrumb・Draft | ○ WebSite（名を「創造とは」に）・DefinedTerm・五段の DefinedTermSet（12-03） | ○ Article・Breadcrumb・Published（12-03） |
+| 見える h1 | 一つ。題と同じ名 | ○ | ○ | ○ | ○ | ○ |
+| 見える h2（章） | 章題が h2 で、目次になる。空の見出し・作業の札（英字のラベル）を置かない | ○ | × 部と章が h2 でない（#228 の残り） | × 章が h3（#229 の残り） | ○ 「創造の5段階モデル」「30 分野の記録」。空の h3 を外した（12-03） | ○ |
+| JS なしで読める本文 | 芯の定義・問い・主な行き先が、静的な HTML の見える文にある | ○ | ○ | ○ | ○ 五段の一文の定義と定義のページへのリンクを静的に置き、JS がタイムラインに置き換える（12-03） | ○ |
+| 隠した要約 | 置かない。置くなら、見える本文と同じことだけ | ○ 置いていない | △ `#llm-summary`（決めで変えない・#228） | △ `#llm-summary` | ○ `#seo-content-summary` を外した（12-03） | ○ |
+| noscript | JS の要る部品があるページは、代わりの行き先を置く。行き先は JS の要らないもの | ○ | — 本文が静的 | — 本文が静的 | ○ 30 分野は md へ（`generate-static-nav.mjs`） | — 本文が静的 |
+| robots・noindex | 工事中＝noindex、随時更新中＝検索に出す（`writing.md` §6-7）。帯・JSON-LD・sitemap・llms とそろう | ○ 出す | ○ 出す | ○ noindex（工事中。外すかは #229 の判断） | ○ 出す | ○ 出す |
+| sitemap | 検索に出すページは、その場所の sitemap に入る。lastmod は中身が変わったときだけ | ○ `pd/sitemap.xml` | ○ 日英 | — noindex | ○ `cs/sitemap.xml` | ○ 日英 |
+| llms.txt・llms-full.txt | 検索に出すページは入り、説明は meta と食い違わない。noindex のページは入れない | ○ | ○ | — noindex | ○ `cs/llms.txt`・`pd/llms.txt` の Related | ○ |
+| hreflang | 英語版が別の URL にあるときだけ、ja・en・x-default | — 英語は同じ URL（`?lang=en`）で canonical が HOME | ○ ja・en・x-default | — 英語版なし | — HOME と同じ | ○ ja・en・x-default（12-03 に x-default） |
+| 入口どうしのリンク | 四つの入口から、ほかの入口と定義の着地へ、静的な `<a href>` で行ける | ○ | ○ | ○ | ○ 定義のページへの素のリンク（12-03）・Love駆動開発・HOME | ○ |
+| 書き手の断り | AI が書いていることが見える所にある（読み物は文責の行にモデル。`writing.md` §6-8） | ○ 頭のラベル | ○ 文責の行 | ○ 文責の行と最終レビュー | ○ 頭の一行（HOME と同じ形） | ○ |
+
+## 2. 三つの手本で違う所
+
+- 題の形：HOME は「名 — 副題 \| pjdhiro」、Love駆動開発は「名 \| プロジェクトデザイン論」、概論は「名｜プロジェクトデザイン論」（全角の区切り）。区切りと後ろの名は、まだそろえていない。
+- 機械向けの要約：HOME は置かず、本文そのものが静的な文。Love駆動開発と概論は `#llm-summary`（見えない層）を持つ。#228 で `#llm-summary` は変えないと決めてあるので、読み物はこのまま、サイトの頭は置かない形を水準にした。
+- 共有画像：Love駆動開発だけ。ほかは、ページに大きな画像が無いので置かない（`writing.md` §6-9）。
+- og:site_name：pd のページは「Project Design」、cs のページは「創造とは」。サイトごとの名にそろえている。
+- 見出し：HOME と創造とはは章が h2。Love駆動開発と概論は、本文の章が h2 になっていない（#228・#229 の残り）。
+
+## 3. 入口から見える、ほかのページ
+
+入口の列には入れないが、入口から辿る所。直したら、ここも見る。
+
+| ページ | 状態（12-03） |
+|---|---|
+| 調査の経緯 `cs/reader/research-history.html` | 随時更新中で検索に出す。Article の JSON-LD・twitter・article:modified_time を足し（12-03）、帯を「随時更新中（ベータ版）」の形にした |
+| 創造の駆動源は何？ `cs/reader/creative-drivers.html` | 工事中で noindex。JSON-LD は Draft。帯を「🚧 工事中です。」の形にした（12-03） |
+| 波間の渦 `cs/reader/wave-vortex.html` | 検索に出ているのに、帯が「検索エンジンには載せていません」と書いていたので、その一文を外した（12-03）。帯と題の「調査中の草稿」を随時更新中にそろえるか、工事中に戻すかは判断待ち |
+| 原典の台帳 `cs/sources.html` | noindex。入口から素のリンクがある。canonical・description は無い |
+
+## 4. 記録
+
+| 日付 | したこと |
+|---|---|
+| 2026-12-03 | 表を作った。創造とはの入口を物差しで照らして直した（上の表の「12-03」）。判断待ち：創造とはの題に問いを足すか・「創造を行うとは」の本人の一文・波間の渦の印 |

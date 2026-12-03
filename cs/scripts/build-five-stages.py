@@ -263,7 +263,8 @@ def json_ld(lang: str, updated: str, published: str) -> str:
             ]},
             {
                 "@type": "Article", "headline": c["title"], "description": c["description"], "url": url,
-                "mainEntityOfPage": url, "inLanguage": lang, "datePublished": published, "dateModified": updated,
+                "mainEntityOfPage": url, "inLanguage": lang, "creativeWorkStatus": "Published",
+                "datePublished": published, "dateModified": updated,
                 "author": {"@type": "Person", "name": "Claude", "description": c["author"]},
                 "contributor": {"@type": "Person", "name": "pjdhiro", "description": c["contributor"]},
                 "isPartOf": {"@type": "WebSite", "name": c["site"], "url": c["site_url"]},

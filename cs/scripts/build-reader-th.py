@@ -18,6 +18,7 @@ pd の scripts/build-reader-lp.py の cs 移植（cs#259）。
 - 色・面はテンプレート側で token 変数経由で定義する（本スクリプトは構造フックのみ付与）
 """
 import argparse
+import json
 import re
 import subprocess
 import sys
@@ -118,7 +119,46 @@ def page_fields(fm_text: str, src: Path, out: Path) -> dict:
         "ISSUE": str(page["issue"]),
         "BANNER": "\n".join("    " + line for line in str(page["banner"]).splitlines()),
         "FOOTER": "    " + str(page["footer"]).strip(),
+        "JSON_LD": json_ld(page, out.stem, noindex, first_date(src)),
     }
+
+
+SITE_URL = "https://uminomae.github.io/project-design-theory/cs/"
+
+
+def first_date(src: Path) -> str:
+    """正本が repo に入った日（git の最初の commit）。取れなければ空。"""
+    r = subprocess.run(
+        ["git", "log", "--follow", "--reverse", "--format=%ad", "--date=format:%Y-%m-%d", "--", str(src)],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    return (r.stdout.split() or [""])[0]
+
+
+def json_ld(page: dict, slug: str, noindex: bool, published: str) -> str:
+    """機械向けの記事の情報（HOME・Love駆動開発・五段階の定義のページと同じ形。#229）。
+    dateModified は画面の最終更新と同じ <!--UPDATED--> を後で入れる。状態は帯と noindex にそろえる（writing.md §6-7）"""
+    url = f"{SITE_URL}reader/{slug}.html"
+    article = {
+        "@type": "Article", "headline": str(page["title"]), "description": str(page["description"]),
+        "url": url, "mainEntityOfPage": url, "inLanguage": "ja",
+        "creativeWorkStatus": "Draft" if noindex else "Published",
+        "dateModified": "@@UPDATED@@",
+        "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+        "contributor": {"@type": "Person", "name": "pjdhiro", "description": "問いを出した。帰属を付けて書いた見方"},
+        "isPartOf": {"@type": "WebSite", "name": "創造とは", "url": SITE_URL},
+    }
+    if published:
+        article["datePublished"] = published
+    data = {"@context": "https://schema.org", "@graph": [
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "創造とは", "item": SITE_URL},
+            {"@type": "ListItem", "position": 2, "name": str(page["title"]), "item": url},
+        ]},
+        article,
+    ]}
+    text = json.dumps(data, ensure_ascii=False, indent=2).replace("<", "\\u003c")
+    return text.replace('"@@UPDATED@@"', '"<!--UPDATED-->"')
 
 
 def fill_template(tpl: str, fields: dict) -> str:
