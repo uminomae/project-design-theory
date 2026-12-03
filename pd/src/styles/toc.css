@@ -22,7 +22,9 @@
     position: fixed;
     inset: 0;
     background: rgba(15, 23, 42, 0.35);
-    z-index: 59;
+    /* 引き出しを開いたら、右上の Menu・JA/EN（.top-bar・z-index 100）より前に出す。
+       幕も上に置き、Menu を押せないようにする（2026-12-04・1280×720 で最初の項目が、390px で「閉じる」が隠れていた） */
+    z-index: 101;
     opacity: 0;
     visibility: hidden;
     transition: opacity 0.2s;
@@ -34,7 +36,7 @@
     right: 0;
     height: 100%;
     width: min(84vw, 330px);
-    z-index: 61;
+    z-index: 102;
     background: var(--glass-bg-strong);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
@@ -47,7 +49,12 @@
     transition: transform 0.26s ease, visibility 0.26s;
     box-shadow: var(--glass-shadow-modal);
 }
-:is(body.reader-flow, body.home-toc).toc-open #toc { transform: translateX(0); visibility: visible; }
+:is(body.reader-flow, body.home-toc).toc-open #toc {
+    transform: translateX(0);
+    visibility: visible;
+    /* 開くときは visibility をすぐ切り替える。遅れると、開いた直後にフォーカスを中へ移せない */
+    transition: transform 0.26s ease, visibility 0s;
+}
 :is(body.reader-flow, body.home-toc) #toc .toc-h {
     display: flex;
     justify-content: space-between;
@@ -135,6 +142,8 @@
     height: auto;
     max-height: calc(100vh - 116px);
     width: 206px;
+    /* 常設のときは Menu の開いた欄（.site-menu・99）より後ろに置く */
+    z-index: 61;
     transform: none;
     visibility: visible;
     transition: none;

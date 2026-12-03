@@ -31,7 +31,16 @@ export function createHomeToc({ root = document } = {}) {
     const ol = document.createElement('ol');
     nav.appendChild(ol);
 
-    const close = () => document.body.classList.remove('toc-open');
+    let btn = null;
+    const isDrawer = () => !document.body.classList.contains('toc-fits');
+    /* 閉じる。目次の中にフォーカスがあったときは「目次」ボタンへ戻す（restore）。
+       項目へ跳んだときは、行き先の見出しへ移す（下の click） */
+    const close = (restore = false) => {
+        const wasInside = nav.contains(document.activeElement);
+        document.body.classList.remove('toc-open');
+        btn?.setAttribute('aria-expanded', 'false');
+        if (restore && wasInside && btn) btn.focus({ preventScroll: true });
+    };
     const links = sections.map((sec) => {
         const h2 = sec.querySelector('h2');
         const li = document.createElement('li');
@@ -47,6 +56,9 @@ export function createHomeToc({ root = document } = {}) {
             event.preventDefault();
             close();
             sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            /* キーボードで跳んだ人が続きを読めるよう、フォーカスを行き先の章題へ移す */
+            if (!h2.hasAttribute('tabindex')) h2.setAttribute('tabindex', '-1');
+            h2.focus({ preventScroll: true });
             history.replaceState?.(null, '', `#${sec.id}`);
         });
         li.appendChild(a);
@@ -55,9 +67,11 @@ export function createHomeToc({ root = document } = {}) {
     });
     document.body.appendChild(nav);
 
-    const btn = document.createElement('button');
+    btn = document.createElement('button');
     btn.type = 'button';
     btn.id = 'toc-btn';
+    btn.setAttribute('aria-controls', 'toc');
+    btn.setAttribute('aria-expanded', 'false');
     btn.setAttribute('aria-label', '目次を開く');
     btn.dataset.i18nAriaLabelKey = 'toc.open';
     btn.textContent = '☰ 目次';
@@ -66,11 +80,45 @@ export function createHomeToc({ root = document } = {}) {
     bd.id = 'toc-bd';
     document.body.append(btn, bd);
 
-    btn.addEventListener('click', () => document.body.classList.toggle('toc-open'));
-    bd.addEventListener('click', close);
-    xbtn.addEventListener('click', close);
+    /* 開く。引き出し（狭い幅）のときは、フォーカスを目次の中（今いる章の行、無ければ最初の行）へ移す。
+       開いているあいだは、目次が Menu・JA/EN より前に出る（toc.css の z-index・2026-12-04） */
+    const open = () => {
+        document.body.classList.add('toc-open');
+        btn.setAttribute('aria-expanded', 'true');
+        requestAnimationFrame(() => {
+            const first = nav.querySelector('a.active') || nav.querySelector('a');
+            first?.focus({ preventScroll: true });
+        });
+    };
+    btn.addEventListener('click', () => {
+        if (document.body.classList.contains('toc-open')) close(true);
+        else open();
+    });
+    bd.addEventListener('click', () => close(true));
+    xbtn.addEventListener('click', () => close(true));
     document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape') close();
+        if (!document.body.classList.contains('toc-open') || !isDrawer()) return;
+        if (event.key === 'Escape') {
+            close(true);
+            return;
+        }
+        /* 開いているあいだは、Tab を目次の中で回す（背景の本文へ抜けない） */
+        if (event.key === 'Tab') {
+            const items = [...nav.querySelectorAll('a[href], button')].filter((el) => el.offsetParent !== null);
+            if (!items.length) return;
+            const firstItem = items[0];
+            const lastItem = items[items.length - 1];
+            if (!nav.contains(document.activeElement)) {
+                event.preventDefault();
+                firstItem.focus();
+            } else if (event.shiftKey && document.activeElement === firstItem) {
+                event.preventDefault();
+                lastItem.focus();
+            } else if (!event.shiftKey && document.activeElement === lastItem) {
+                event.preventDefault();
+                firstItem.focus();
+            }
+        }
     });
 
     /* スクロール位置に応じて現在地をハイライト */

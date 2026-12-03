@@ -291,6 +291,16 @@
     opacity: 0.8;
 }
 
+/* 外の claude.ai が開く印（↗）と、ボタンのすぐ下の「アカウントが要る」の一行（2026-12-04） */
+.site-search__ext {
+    font-size: 0.85em;
+}
+
+.site-search__account {
+    margin: 0.45rem 0 0;
+    font-size: 0.8rem;
+}
+
 /* 誤解FAQ アコーディオン（DESIGN-RULES §9 / pd#110） */
 .misconception {
     margin-top: 1.25rem;

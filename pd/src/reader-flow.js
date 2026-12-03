@@ -187,16 +187,59 @@
   var btn = document.createElement('button');
   btn.id = 'toc-btn';
   btn.setAttribute('aria-label', T.open);
+  btn.setAttribute('aria-controls', 'toc');
+  btn.setAttribute('aria-expanded', 'false');
   btn.textContent = '☰ ' + T.toc;
   var bd = document.createElement('div');
   bd.id = 'toc-bd';
   document.body.appendChild(btn);
   document.body.appendChild(bd);
-  function close() { document.body.classList.remove('toc-open'); }
-  btn.addEventListener('click', function () { document.body.classList.toggle('toc-open'); });
-  bd.addEventListener('click', close);
-  xbtn.addEventListener('click', close);
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  /* 開くと、目次が Menu・JA/EN より前に出る（toc.css の z-index）。引き出し（狭い幅）のときは、
+     フォーカスを目次の中（今いる章の行、無ければ最初の行）へ移し、閉じたら「目次」ボタンへ戻す。
+     項目へ跳んだときは、行き先の章題へ移す（2026-12-04） */
+  function isOpen() { return document.body.classList.contains('toc-open'); }
+  function isDrawer() { return !document.body.classList.contains('toc-fits'); }
+  function close(restore) {
+    var wasInside = nav.contains(document.activeElement);
+    document.body.classList.remove('toc-open');
+    btn.setAttribute('aria-expanded', 'false');
+    if (restore && wasInside) btn.focus({ preventScroll: true });
+  }
+  function open() {
+    document.body.classList.add('toc-open');
+    btn.setAttribute('aria-expanded', 'true');
+    requestAnimationFrame(function () {
+      var first = ol.querySelector('a.active') || ol.querySelector('a');
+      if (first) first.focus({ preventScroll: true });
+    });
+  }
+  btn.addEventListener('click', function () { if (isOpen()) close(true); else open(); });
+  bd.addEventListener('click', function () { close(true); });
+  xbtn.addEventListener('click', function () { close(true); });
+  document.addEventListener('keydown', function (e) {
+    if (!isOpen() || !isDrawer()) return;
+    if (e.key === 'Escape') { close(true); return; }
+    if (e.key !== 'Tab') return;
+    /* 開いているあいだは、Tab を目次の中で回す（背景の本文へ抜けない） */
+    var items = [].slice.call(nav.querySelectorAll('a[href], button')).filter(function (el) { return el.offsetParent !== null; });
+    if (!items.length) return;
+    var first = items[0], last = items[items.length - 1];
+    if (!nav.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+    else if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+  /* 項目を押したら（各項目の跳ぶ処理のあと）、フォーカスを行き先へ移す。畳みの章は summary へ */
+  ol.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a) return;
+    btn.setAttribute('aria-expanded', 'false');
+    var t = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
+    if (!t) return;
+    var f = t.matches('details') ? t.querySelector(':scope>summary') : t;
+    if (!f) return;
+    if (!f.matches('summary, a, button') && !f.hasAttribute('tabindex')) f.setAttribute('tabindex', '-1');
+    f.focus({ preventScroll: true });
+  });
 
   /* ---- スクロール位置に応じて現在地をハイライト ---- */
   var links = [].slice.call(ol.querySelectorAll('a[data-target]'));

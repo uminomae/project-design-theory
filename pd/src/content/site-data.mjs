@@ -148,8 +148,9 @@ export const TRANSLATIONS = {
     "hero.notice":
       "<a href=\"./reader/love-driven-dev.html\">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>ここでいうプロジェクトは、「引かれて起きてしまうこと（Falling）」「起きていること（Being）」「やること（Doing）」を含む出来事です。",
     "search.label": "このサイトについて、Claude に質問する",
-    "search.button": "聞く",
-    "search.note": "ページを探す・言葉の意味を聞く・読む順を相談するなど。claude.ai のチャットが開き、Claude がこのサイトを読んで答えます（claude.ai のアカウントが要ります）。",
+    "search.button": "Claude で聞く",
+    "search.note": "ページを探す・言葉の意味を聞く・読む順を相談するなど。Claude がこのサイトを読んで答えます。",
+    "search.account": "claude.ai が新しいタブで開きます。claude.ai のアカウントが要ります。",
     "search.how.summary": "押すと何が起きるか",
     "search.how.body":
       "<p>このサイトの作り手を信じなくても、仕組みで決まっていること：</p><ul><li>このサイトは GitHub Pages の静的なページで、サーバーで動くプログラムを持てません。問いや答えを受け取る受け口がありません。</li><li>claude.ai は新しいタブで、このページとのつながりを切って開きます。ブラウザの決まりで、このページから claude.ai のタブの中身（Claude の答え・あなたのアカウント）は読めません。</li><li>いまの claude.ai は、問いを入力欄に入れるだけで、送るのはあなたです。送る前に全文を読み、直したり消したりできます。</li></ul><p>仕組みでは保証されないこと：</p><ul><li>問いの文面と、Claude が読みに行くページの中身は、このサイトの作り手が書いたものです。悪意のある作り手なら、Claude への指示を紛れ込ませることができます。送る前に問いを読み、答えをうのみにしないでください。</li><li>このページの script が何をするかは、<a href=\"https://github.com/uminomae/project-design-theory\">公開のソース</a>で確かめられます。HOME はアクセス数の計測に Google アナリティクスを使っています（問いの文は、このサイトの script からは送りません）。</li></ul>",
@@ -457,8 +458,9 @@ export const TRANSLATIONS = {
     "hero.notice":
       'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.<br>Here, a project is an event that includes "what we are drawn into (Falling)," "what is happening (Being)," and "what we do (Doing)."',
     "search.label": "Ask Claude about this site",
-    "search.button": "Ask",
-    "search.note": "Find a page, ask what a term means, or ask where to start. A claude.ai chat opens and Claude answers by reading this site (a claude.ai account is needed).",
+    "search.button": "Ask Claude",
+    "search.note": "Find a page, ask what a term means, or ask where to start. Claude answers by reading this site.",
+    "search.account": "claude.ai opens in a new tab. A claude.ai account is needed.",
     "search.how.summary": "What happens when you press it",
     "search.how.body":
       "<p>What is fixed by how the systems work, without having to trust the author of this site:</p><ul><li>This site is a set of static pages on GitHub Pages and cannot run a program on a server. There is nowhere for your question or the answer to be received.</li><li>claude.ai opens in a new tab with its link to this page cut. By the rules of the browser, this page cannot read what is in the claude.ai tab (Claude's answer or your account).</li><li>claude.ai currently only puts the question into the input box; you are the one who sends it. You can read the whole text and edit or delete it before sending.</li></ul><p>What is not guaranteed by the systems:</p><ul><li>The wording of the question and the pages Claude reads are written by the author of this site. A malicious author could slip instructions to Claude into them. Read the question before sending, and do not take the answer on trust.</li><li>You can check what the scripts on this page do in <a href=\"https://github.com/uminomae/project-design-theory\">the public source</a>. The HOME page uses Google Analytics to count visits (the scripts of this site do not send the text of your question).</li></ul>",
