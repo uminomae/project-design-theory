@@ -305,7 +305,7 @@ date: 2026-11-09
 
 ## ストア派 — エロスと、自分への親和（オイケイオーシス）
 
-<a id="lh-stoa"></a>この章は、ストア派がエロスと、自分への親和（オイケイオーシス）をどう書いたかを見ます。ゼノンやクリュシッポスの著作そのものは残っておらず、3 世紀ごろのディオゲネス・ラエルティオスの要約や、キケロの対話篇で伝わっています。
+<a id="lh-stoa"></a>この章は、ストア派がエロスと、自分への親和（オイケイオーシス）をどう書いたかを見ます。ゼノンやクリュシッポスの著作は完本では残っておらず（クリュシッポスにはパピルスの断片があります）、この章で扱う教えは主に、3 世紀ごろのディオゲネス・ラエルティオスの要約や、キケロの対話篇で伝わっています。
 
 ### ディオゲネス・ラエルティオス『ギリシア哲学者列伝』第 7 巻（3 世紀ごろ）
 
@@ -327,7 +327,7 @@ date: 2026-11-09
 | 出どころ | キケロ『善と悪の究極について（De finibus）』III.16・62–63。作中でストア派の説を語るのは小カトーで、キケロ自身の立場ではありません |
 |---|---|
 | 何を Love と呼んだか | 生き物は自分を保つよう自分自身に結びつけられ、原理は自分を愛することから引き出される、と語ります（III.16）。親が子を愛するのは自然によることで、そこから人と人との共通の結びつきが生まれる、とします（III.62–63） |
-| Love を何として書いているか | 自然による結びつき（conciliatio・commendatio）。自分への愛から、子へ、人どうしへと広がるもの |
+| Love を何として書いているか | 自然による結びつき（conciliatio・commendatio）。自分を保とうとする出発点としての自分への愛と、人の共同性の出発点としての親の子への愛 |
 | 鍵の文 | 「principium ductum esse a se diligendo」（III.16）訳：原理は自分を愛することから引き出された<br>「natura fieri ut liberi a parentibus amentur」（III.62）訳：子が親に愛されるのは自然によって起こる |
 | 出典と照合の状態 | 本文照合済（ラテン語）。[The Latin Library](https://www.thelatinlibrary.com/cicero/fin3.shtml) |
 
@@ -366,7 +366,7 @@ date: 2026-11-09
 
 | 出どころ | 『告白』13.9.10（397〜401 年ごろ）、『キリスト教の教え』1.4.4・1.27.28（396〜397 年ごろ）、『ヨハネの手紙一講解』7.7–8（407 年ごろ）、『神の国』14.28・15.22（413〜426 年） |
 |---|---|
-| 何を Love と呼んだか | 『告白』では、物体は自分の重さによって自分の場所へ向かい、秩序づけられると憩う、と書いたうえで、「わが重さはわが愛。どこへ運ばれるにせよ、それによって運ばれる」と書きます。『キリスト教の教え』では、享受する（frui）とはあるものにそのもの自身のために愛をもって寄りすがることで、使用する（uti）とは使うものを愛するものを得ることへ向けること、と分けます。正しく生きる人は秩序づけられた愛を持つ人だ、とも書きます。『ヨハネの手紙一講解』では、同じ「引き渡す」という行いでも父なる神は愛からし、ユダは裏切りからした、と比べ、「愛せ、そして欲することをなせ」と書きます。『神の国』では、二つの愛が二つの国を作った、神を軽んじるまでの自己愛が地の国を、自分を軽んじるまでの神への愛が天の国を作った、と書き、徳の短く真実な定義は愛の秩序である、とします |
+| 何を Love と呼んだか | 『告白』では、物体は自分の重さによって自分の場所へ向かい、秩序づけられると憩う、と書いたうえで、「わが重さはわが愛。どこへ運ばれるにせよ、それによって運ばれる」と書きます。『キリスト教の教え』では、享受する（frui）とはあるものにそのもの自身のために愛をもって寄りすがることで、使用する（uti）とは使うものを愛するものを得ることへ向けること（ただし、それが愛すべきものである場合に限る）、と分けます。正しく生きる人は秩序づけられた愛を持つ人だ、とも書きます。『ヨハネの手紙一講解』では、同じ「引き渡す」という行いでも父なる神は愛からし、ユダは裏切りからした、と比べ、「愛せ、そして欲することをなせ」と書きます。『神の国』では、二つの愛が二つの国を作った、神を軽んじるまでの自己愛が地の国を、自分を軽んじるまでの神への愛が天の国を作った、と書き、徳の短く真実な定義は愛の秩序である、とします |
 | Love を何として書いているか | 重さ（pondus）。何に寄りすがるかという向きと、目的と手段の秩序。行いの根（radix）。国（共同体）を作る力。pondus は古代の自然学（物は自分の場所へ向かう）の上に立つ語で、近代の重力ではありません |
 | 鍵の文 | 「pondus meum amor meus; eo feror, quocumque feror.」（『告白』13.9.10）訳：わが重さはわが愛。どこへ運ばれるにせよ、私はそれによって運ばれる<br>「Dilige, et quod vis fac」（『ヨハネの手紙一講解』7.8）訳：愛せ、そして欲することをなせ<br>「definitio breuis et uera uirtutis ordo est amoris」（『神の国』15.22）訳：徳の短く真実な定義は、愛の秩序である |
 | 出典と照合の状態 | 本文照合済（ラテン語）。[『告白』13](https://www.thelatinlibrary.com/augustine/conf13.shtml)・[『神の国』14](https://www.thelatinlibrary.com/augustine/civ14.shtml)・[15](https://www.thelatinlibrary.com/augustine/civ15.shtml)（The Latin Library）、[『キリスト教の教え』1](https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_1_libro.htm)・[『ヨハネの手紙一講解』7](https://www.augustinus.it/latino/commento_lsg/omelia_07_testo.htm)（augustinus.it）。「愛せ、そして欲することをなせ」はよく「Ama et fac quod vis」の形で引かれますが、この版の本文は「Dilige, et quod vis fac」です。「何をしてもよい」の意味で引くと、直前の文脈から離れます |
@@ -401,7 +401,7 @@ date: 2026-11-09
 | 出どころ | 『神曲』煉獄篇 17.91–139・18.19–75、天国篇 1.103–141・33.145 |
 |---|---|
 | 何を Love と呼んだか | 煉獄篇 17 歌で、ウェルギリウスは「創造主も被造物も愛を欠いたことはない」と述べ、愛を自然の愛（naturale）と魂の愛（d'animo）に分けます。自然の愛は誤りません。魂の愛は、悪い対象へ向かったり、強すぎたり弱すぎたりして誤ります。だから愛は、すべての徳と、罰に値するすべての行いの両方の「種」だ、と結びます。18 歌は、魂は愛するように造られていて好ましいものへ動く、その「傾き（piegare）」が愛だ、と書き、それを抑える力（libero arbitrio）が人にはある、と続けます。天国篇 1 歌は、万物には秩序があり、それぞれが与えられた本能（istinto）に運ばれて違う港へ向かう、と書きます。33 歌の最後の一行は、神を「太陽とほかの星を動かす愛」と呼びます |
-| Love を何として書いているか | 魂の傾き、霊的な動き（moto spiritale）、徳と罪の種（sementa）。天国篇 33 では、宇宙を動かすもので、神の言い換え（Digital Dante の解説による）。天国篇 1 歌で万物を運ぶものの語は istinto で、amore ではありません |
+| Love を何として書いているか | 魂の傾き。そこから生じる欲求が「霊的な動き」（moto spiritale）と呼ばれます。徳と罪の種（sementa）。天国篇 33 では、宇宙を動かすもので、神の言い換え（Digital Dante の解説による）。天国篇 1 歌で万物を運ぶものの語は istinto で、amore ではありません |
 | 鍵の文 | 「Né creator né creatura mai, … fu sanza amore, / o naturale o d'animo」（煉獄篇 17.91–93）山川丙三郎訳：造主にも被造物にも未だ愛なきことなかりき、これに自然の愛あり、魂より出づる愛あり<br>「amor sementa in voi d'ogne virtute / e d'ogne operazion che merta pene」（17.104–105）山川訳：愛は必ず汝等の中にて凡ての徳の種となり、また罰をうくるに當るすべての行爲の種となる<br>「l'amor che move il sole e l'altre stelle」（天国篇 33.145）山川訳：日やそのほかのすべての星を動かす愛 |
 | 出典と照合の状態 | 本文照合済。Digital Dante（コロンビア大学。Petrocchi 版の原文と Longfellow 英訳）の [煉獄篇 17](https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-17/)・[18](https://digitaldante.columbia.edu/dante/divine-comedy/purgatorio/purgatorio-18/)・[天国篇 1](https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-1/)・[33](https://digitaldante.columbia.edu/dante/divine-comedy/paradiso/paradiso-33/)、青空文庫の山川丙三郎訳 [『浄火』](https://www.aozora.gr.jp/cards/000961/card42184.html)・[『天堂』](https://www.aozora.gr.jp/cards/000961/card4820.html)。煉獄篇 17 の講義は、愛の誤り方から七つの大罪の配置を説明する文脈にあります |
 
@@ -457,7 +457,7 @@ date: 2026-11-09
 
 | 出どころ | C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。のちに Cohen 編『Chance, Love, and Logic』（1923）に収録 |
 |---|---|
-| 何を Love と呼んだか | 書き出しで、神話から抜け出たばかりの哲学は、宇宙の進化を進める大きなはたらきを愛だと宣言した、と述べ、その愛を「あふれ出る愛（Eros, the exuberance-love）」と言い直します。続けて、ヨハネが神を「慈しむ愛（cherishing-love）」としたことを置きます。ヨハネの言う愛は、憎しみを反対物として持たず、不完全な段階として抱きこみ、憎しみと憎むべきものを対象として必要とする、と読みます。そこから、成長は愛からしか来ないという進化の哲学を立てます。自分の考えを育てるのは冷たい正義ではなく、庭の花のように慈しみ世話することだ、と書きます。進化には三つの様式がある、とします。偶然の変異による進化（tychasm）、機械的な必然による進化（anancasm）、創造的な愛による進化（agapasm）です。前の二つは agapasm の退化した形だと位置づけます。経済学とダーウィンの自然選択がもたらした、各人が自分のために努め、隣人を踏みつけることで進歩が起こる、という確信を「貪欲の福音（Gospel of Greed）」と呼びます |
+| 何を Love と呼んだか | 書き出しで、神話から抜け出たばかりの哲学は、宇宙の進化を進める大きなはたらきを愛だと宣言した、と述べ、その愛を「あふれ出る愛（Eros, the exuberance-love）」と言い直します。続けて、ヨハネが神を「慈しむ愛（cherishing-love）」としたことを置きます。ヨハネの言う愛は、憎しみを反対物として持たず、不完全な段階として抱きこみ、憎しみと憎むべきものを対象として必要とする、と読みます。そこから、成長は愛からしか来ないという進化の哲学を立てます。自分の考えを育てるのは冷たい正義ではなく、庭の花のように慈しみ世話することだ、と書きます。進化には三つの様式がある、とします。偶然の変異による進化（tychasm）、機械的な必然による進化（anancasm）、創造的な愛による進化（agapasm）です。前の二つは agapasm の退化した形だと位置づけます。各人が自分のために努め、隣人を踏みつけることで進歩が起こる、という 19 世紀の確信を「貪欲の福音（Gospel of Greed）」と呼び、経済思想や、ダーウィンの自然選択の説が受け入れられたことと結びつけます |
 | Love を何として書いているか | 宇宙と心の進化の様式（evolution by creative love・the law of love）。働き方は、作ったものを独立させつつ調和へ引き寄せる「円い運動」。支えは、作られたもの同士の共感（sympathy）と心の連続性（continuity of mind） |
 | 鍵の文 | 「The movement of love is circular, at one and the same impulse projecting creations into independency and drawing them into harmony.」（p.177）<br>訳：愛の運動は円い。同じ一つの衝動で、作ったものを独立へ押し出し、調和へ引き寄せる<br>「Love, recognising germs of loveliness in the hateful, gradually warms it into life, and makes it lovely.」（p.178）<br>訳：愛は、憎むべきものの中に愛らしさの芽を認め、少しずつ温めて命を与え、愛らしいものにする<br>「tychasm and anancasm are degenerate forms of agapasm」（p.189） |
 | 出典と照合の状態 | 本文照合済。[The Monist 第 3 巻第 2 号の原誌（Internet Archive）](https://archive.org/details/sim_monist_1893-01_3_2)と、[Cohen 編『Chance, Love, and Logic』（1923・パブリックドメイン）](https://archive.org/details/chanceloveandlog00peiruoft)。パースは語を三段に呼び分けています。様式は tychasm / anancasm / agapasm、それを主とする学説は tychasticism / anancasticism / agapasticism、その様式が宇宙で働いているとだけ言う命題は tychism / anancism / agapism（1923 年版 pp.283–284） |
@@ -472,7 +472,7 @@ date: 2026-11-09
 
 <div class="tablefit cols-2">
 
-| 出どころ | 『現象としての人間（Le Phénomène humain）』（1955 年）。英訳 The Phenomenon of Man（Bernard Wall 訳・1959 年）第 4 部 第 2 章の節「Love as Energy」、pp.264–267 |
+| 出どころ | 『現象としての人間（Le Phénomène humain）』（1955 年）。英訳 The Phenomenon of Man（Bernard Wall 訳・1959 年）第 4 部 第 2 章の節「Love as Energy」、pp.264–268 |
 |---|---|
 | 何を Love と呼んだか | 生物としての全体で見た愛、つまり存在と存在の親和性は、人だけのものではない、と書きます。分子の中にさえ、結びつこうとする内からの傾きが無ければ、上の段で、人の形の愛が現れることはありえない、と続けます。愛の力に動かされて、世界の断片は互いを求める、とも書きます |
 | Love を何として書いているか | エネルギー（節の題）。宇宙の進化を通じて働く、結びつこうとする傾き。物体の万有引力は、力として見ても曲がりとして見ても、自然を本当に動かしているものの裏側か影にすぎない、と置いています |
