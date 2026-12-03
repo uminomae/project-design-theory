@@ -1965,7 +1965,7 @@ On this page, the three can be read as names that touch one event from different
 
 <details><summary>More — the relation of the three as generally put, and how this page reads it</summary>
 
-The words project and plan are given working definitions in "[An Introduction to Project Design](susumekata.html#ps-definitions)" (in Japanese), which sets the definitions of associations and dictionaries side by side and starts from what they share. The current definitions are as follows (translated by Claude). The original sources, and how the authors differ, are explained on that page.
+The current definitions of project and plan are as follows (translated by Claude). The details are in "[An Introduction to Project Design](susumekata.html#ps-definitions)" (in Japanese).
 
 - [Project](susumekata.html#ps-project): an undertaking with a set beginning and end, aimed at a unique result and the value beyond it. It may also be seen as a way people come together temporarily for it, or as a plan made in advance.
 - [Plan](susumekata.html#ps-plan): thinking out, before acting, what one aims at and the means and order of getting there, and also the content of that thinking. A formalized procedure divided into steps is seen as one form of planning.
