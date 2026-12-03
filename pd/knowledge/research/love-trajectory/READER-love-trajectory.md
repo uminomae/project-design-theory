@@ -54,8 +54,8 @@ date: 2026-11-10
 - 2025-01-14：ページ「[感情処理](https://uminomae.github.io/pjdhiro/emotional-processing/)」
 - 2025-04-29：投稿「[日記：人生の60/40ポートフォリオ](https://uminomae.github.io/pjdhiro/20250429AlternativeInvestment/)」に「虚軸のような無相関の方向に正解のヒントがあると思う。」
 - 2025-05-14：投稿「[発散：創造の「構え」-As is/To beフレームワーク-](https://uminomae.github.io/pjdhiro/20250517AsistobeEuler/)」のタグに「LOVE駆動開発」が現れる（2026-02-09 に「Love駆動開発」の表記に変わる）
-- 2025-06-12・06-17：投稿「[WoodWideWeb](https://uminomae.github.io/pjdhiro/20250612WoodWideWeb/)」「[baToMinwa](https://uminomae.github.io/pjdhiro/20250616baToMinwa/)」。虚軸・直交する軸・スピノル
-- 2025-12-18〜23：pjdhiro のブログの記録（[GitHub の履歴](https://github.com/uminomae/pjdhiro/commits/main/)）に、「創造とは」「私の場合」「中庸」「儒教」「事業構想とは」「海の比喩２」「群盲 link」「be/do」「Being」「総論」などの短い題が並ぶ。どれも本人の手のもの
+- 2025-06-12・06-17：投稿「[対話：「森の木」 Wood Wide Webと陰陽なフラクタルの青山常運歩](https://uminomae.github.io/pjdhiro/20250612WoodWideWeb/)」「[スピノル場の理解のために民話をあててみる](https://uminomae.github.io/pjdhiro/20250616baToMinwa/)」。虚軸・直交する軸・スピノル
+- 2025-12-18〜23：pjdhiro のブログの記録（[GitHub の履歴](https://github.com/uminomae/pjdhiro/commits/main/)）に、「創造とは」「私の場合」「中庸」「儒教」「事業構想とは」「海の比喩２」「群盲 link」「be/do」「Being」「総論」などの短い題が並ぶ。どれも pjdhiro のアカウントの記録
 
 </details>
 
@@ -67,7 +67,7 @@ date: 2026-11-10
 
 <strong>pjdhiro の言葉：</strong>「このフレームワークは自分自身に効くのか？」を確かめるため、私自身を最初のテスターとしています。
 
-この月、自分の考え方に、欠損駆動思考、私のデザイン思考、のような名前が付いていきます。考え方をフレームワークとしてまとめ、自分を最初の試し手にして効くかを確かめる、という形がここで始まります。ChatGPT の GPTs（目的に合わせて指示を書いたチャットボット）の作り方も、この月に投稿しています。
+この月、自分の考え方に、欠損駆動思考、私のデザイン思考、のような名前が付いていきます。考え方をフレームワークとしてまとめ、この月の投稿では、自分を最初の試し手にして効くかを確かめています。ChatGPT の GPTs（目的に合わせて指示を書いたチャットボット）の作り方も、この月に投稿しています。
 
 <details><summary>詳しく — 2026 年 1 月の跡</summary>
 
@@ -85,7 +85,7 @@ date: 2026-11-10
 
 <strong>pjdhiro の気づき：</strong>コンテキストってアルゴリズムと同等じゃ、と湧いた
 
-この月から、文章を書く手は、pjdhiro から AI（Claude や Codex）に移っていきます。pjdhiro は、AI に読ませる文書（コンテキスト）を整えることが、プログラムを書くことと同じように働く、と気づきました。そこから、AI と一緒に回る作業の仕方そのものを組み立てていきます。
+この月から、記事の本文を AI（Claude）に任せる投稿が増え、Codex は資料集めやレビューに使われていきます。pjdhiro は、AI に読ませる文書（コンテキスト）を整えることが、プログラムを書くことと同じように働く、と気づきました。その運用を続けながら、AI と一緒に回る作業の仕方そのものを組み立てていきます。
 
 <details><summary>詳しく — 2026 年 2 月の跡</summary>
 
@@ -104,7 +104,7 @@ date: 2026-11-10
 
 <strong>pjdhiro の振り返り：</strong>私がしてきたプロジェクトのやり方をモジュールに切り分けるリファクタリングのような、可読性を高めたり、構造をシンプルにしたり、相互の接続を明確にしたり。それが創造や意識といった切り分けになっていった。欠損駆動思考は上手く書けなくてあっちこっちいったり描き直したり。全く同じ振る舞いを記述したかったのに全然違うものを作っちゃった。そんな紆余曲折ですね。
 
-一つの作業場が、「[創造とは](https://uminomae.github.io/project-design-theory/cs/)」「[意識とは](https://uminomae.github.io/project-design-theory/as/)」「[欠損駆動思考](https://uminomae.github.io/project-design-theory/ks/)」「[プロジェクトデザイン論](https://uminomae.github.io/project-design-theory/)」の四つに分かれました。分けると、それぞれの持ち場と、つながり方が見えてきます。3 月には、AI が 10 時間ほど自分で作業を続け、創造に似た形を 30 の学問領域で調べた報告が公開されました。
+一つの作業場が、「[創造とは](https://uminomae.github.io/project-design-theory/cs/)」「[意識とは](https://uminomae.github.io/project-design-theory/as/)」「[欠損駆動思考](https://uminomae.github.io/project-design-theory/ks/)」「[プロジェクトデザイン論](https://uminomae.github.io/project-design-theory/)」の四つに分かれました。分けると、それぞれの持ち場と、つながり方が見えてきます。3 月には、pjdhiro が途中で方針を確かめ、手順のずれを指摘しながら、AI が 10 時間ほど調べから公開までの作業を続け、創造に似た形を 30 の学問領域で調べた報告が公開されました。
 
 <details><summary>詳しく — 2026 年 3 月の跡</summary>
 
@@ -125,9 +125,9 @@ date: 2026-11-10
 
 <details><summary>詳しく — 2026 年 4〜6 月の跡</summary>
 
-この時期の記録は、今は公開していない作業場にあります。そこで pjdhiro が言ったことは、このサイトの調べ方の決まりに、日付つきで残っています（[調べ方と原典の照合](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md) の §2）。
+この時期の記録は、今は公開していない作業場にあります。そこで pjdhiro が言ったことは、このサイトの調べ方の決まりに、決まりの形に直して、日付つきで残っています（[調べ方と原典の照合](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md) の §2 の 1〜3 と、§5 の「決まり」の 1）。
 
-- 2026-04：AI が作った体系（「5 つの柱」「4 層モデル」など）を、原典に根拠が無いとして削る
+- 2026-04：AI が作った体系（「5 つの柱」「4 層モデル」など）は、原典に根拠が無ければ削る、と決める
 - 2026-04-16：上の指摘。同じ日に、言葉一つ一つの定義を大切にすること
 - 2026-06-26：取得できないと言って早く諦めない
 
@@ -150,7 +150,7 @@ date: 2026-11-10
 - 2026-07-05：「作業手順が大混乱。Issue に記述し、計画的に骨格を見直し…」（場当たりで改稿したとき）
 - 2026-07-08：「わかりづらい」（数理の正しい対話図に）
 
-指摘の言葉は、このサイトの規約に、日付と場面つきで残っています（[誤りの型の代表例](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections-examples.md)）。
+指摘の日付と、何が起きたかの要約は、このサイトの規約に残っています（[誤りの型の代表例](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections-examples.md)。規約は発言の原文を写さない決まりです）。
 
 </details>
 
@@ -158,17 +158,17 @@ date: 2026-11-10
 
 <!--OPEN-->
 
-<a id="lt-field"></a>8 月と 9 月は、公開の記録がほとんど動いていません。このページを作るとき、この二か月に何をしていたかを Claude が尋ねると、pjdhiro はこう答えました。
+<a id="lt-field"></a>8 月と 9 月は、pjdhiro のブログに新しい投稿がありません。このページを作るとき、この二か月に何をしていたかを Claude が尋ねると、pjdhiro はこう答えました。
 
 <strong>pjdhiro の答え：</strong>畑の管理をLLMに管理するアプリを構築していたのと、裏山の地形を把握するためにチェーンソーで伐採作業をして敷地の構想を練ってました。
 
-公開の記録が止まっていても、手は別の場所で動いていました。
+ブログが止まっていても、手は別の場所で動いていました。
 
 ## 自分の見方そのものを、確かめにいった
 
 <!--OPEN-->
 
-<a id="lt-check"></a>10 月、pjdhiro は、2025 年に ChatGPT の GPTs で作っていた道具を、作り直しました。ものの見方の広さを、成人の発達の段階で見立てる道具（[スクリーナー](stages-screener.html)）です。論文と照らしてみると、いちばん広い段階（6.5）の目印にしていた「発達の軌道」は、論文では 4.5 の段階の特徴でした。段階の移り変わりの途中にいる人をどう判定するかを決めるところで、pjdhiro はこう言っています。
+<a id="lt-check"></a>10 月、pjdhiro は、2025 年に ChatGPT の GPTs で作っていた道具を、作り直しました。ものの見方の広さを、成人の発達の段階で見立てる道具（[スクリーナー](stages-screener.html)）です。論文と照らしてみると、元の版で 6.5 の段階の目印にしていた「発達の軌道」は、論文では 4.5 の段階の特徴（自分と相手の発達の軌道）でした。6.5 の軌道は、物質・生命・心の進化の流れです。段階の移り変わりの途中にいる人をどう判定するかを決めるところで、pjdhiro はこう言っています。
 
 <strong>pjdhiro の判断：</strong>移行期の判定は削除。グラデーションとして本人に判断を委ねたほうがいい
 
@@ -176,7 +176,7 @@ date: 2026-11-10
 
 <details><summary>詳しく — 2026 年 10 月の跡</summary>
 
-- 2026-10-24・25：スクリーナーを論文と照らして作り直す（[作り直しの記録](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/stages-screener/README.md)。上の判断は 2026-10-24。「発達の軌道」のずれは、記録の「結果」の 1）
+- 2026-10-24・25：スクリーナーを論文と照らして作り直す（[作り直しの記録](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/stages-screener/README.md)。上の判断は 2026-10-24。「発達の軌道」のずれは、記録の §6「旧版の照合で分かったこと」の 1）
 
 </details>
 
@@ -184,7 +184,7 @@ date: 2026-11-10
 
 <!--OPEN-->
 
-<a id="lt-line"></a>11 月 1 日、読み物「[愛は、重力に似ていないか](gravity-love.html)」が書かれました。11 月 3 日の対話では、四つの探究の持ち場が、一つの過程の順として並びます（[Love駆動開発の巻末](love-driven-dev.html#ldd-background)の「四つの持ち場が、一本の線に並んだ」）。同じ日、この一年の作業をリファクタリング、デバッグとたとえ直していった末に、pjdhiro はこう言い直しました。
+<a id="lt-line"></a>11 月 1 日、読み物「[愛は、重力に似ていないか](gravity-love.html)」が書かれました。11 月 3 日の対話では、四つの探究の持ち場が、一つの過程の順として並びます（[Love駆動開発の巻末](love-driven-dev.html#ldd-my-app)の畳み「私というアプリ — 一年の軌跡」）。同じ日、この一年の作業をリファクタリング、デバッグとたとえ直していった末に、pjdhiro はこう言い直しました。
 
 <strong>pjdhiro の言い直し：</strong>私というアプリがブラックボックスで、振る舞いと機能を品質テストとして新たな言語でコーディングした、とも言える作業でした。
 
@@ -209,4 +209,4 @@ date: 2026-11-10
 
 ## このページの材料
 
-<a id="lt-materials"></a>このページは、公開されているものだけで組んでいます。pjdhiro のブログの投稿とその記録（GitHub の履歴）、このサイトの対話録と規約です。章 7 の言葉は、このページを作るときに pjdhiro が答えたものです。月ごとの作業の量の数え直しは、研究ノート（[一年の git から辿る軌跡](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/TRAJECTORY-git-2025-11-to-2026-11.md)）に置きました。
+<a id="lt-materials"></a>このページは、pjdhiro のブログの投稿とその記録（GitHub の履歴）、このサイトの規約と、公開していない対話の記録から引いた pjdhiro の言葉で組んでいます。章 7 の言葉は、このページを作るときに pjdhiro が答えたものです。月ごとの作業の量の数え直しは、研究ノート（[一年の git から辿る軌跡](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/TRAJECTORY-git-2025-11-to-2026-11.md)）に置きました。
