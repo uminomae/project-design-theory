@@ -38,8 +38,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 
 | 論 | 対立 | 衝突 | 統合／新たな安定、または統合に至らずにどう終わったか | 論の微細さ | 照合の状態 |
 |---|---|---|---|---|---|
-| 2. ITPRA（Huron & Margulis 2010） | 速く粗い反応（最悪を想定する）と、遅く確かな評価 | 二つは「usually contradictory」な目的（できるだけ速く・できるだけ正しく）に応える。評価は反応を抑える | 一つの出来事への感じは五つの応答の混ざり合い。悪い反応のあとに良い評価が来ると、良い感じが強まる（対照的情動価）。至らない形として、慣れても様式からの驚きは消えきらない（Bharucha の区別） | 出来事の前後の数百ミリ秒から数秒。聴き手の過程 | 本文照合済（Huron & Margulis 2010。著者の研究室のサイトの校正刷り、Wayback の記録） |
-| 4. ソナタ形式（Hepokoski 2010） | 時代の型（主題の区域・推移などの規範）と、作曲家の一回ごとの選択 | 作曲家の選択は、規範とそうでない選択肢との「tense dialogue」に入る。規範に逆らう形（deformation）もある | 型は固い鋳型でなく、柔らかい規範の空間（action-space）として残り、選択はその上に重なる。Dahlhaus は型を「thwarts and negates」する弁証法の過程と読み、Hepokoski はその読みを退けずに補う形で dialogic form を置く。至らない形（閉じない提示部・解決しない再現部）は、原典で確かめていない | 一楽章の数分から、様式の数十年。作品の構造と、作曲家の過程 | 本文照合済（Hepokoski 2010。Music Theory Online、Wayback の記録） |
+| 2. ITPRA（Huron & Margulis 2010） | 速く粗い反応（最悪を想定する）と、遅く確かな評価 | 二つは「usually contradictory」な目的（できるだけ速く・できるだけ正しく）に応える。評価は反応を抑える | 一つの出来事への感じは五つの応答の混ざり合い。悪い反応のあとに良い評価が来ると、良い感じが強まる（対照的情動価）。至らない形として、慣れても様式からの驚きは消えきらない（Bharucha の区別） | 出来事の前後の数百ミリ秒から数秒。聴き手の過程 | 本文照合済（Huron & Margulis 2010。著者の研究室のサイトの校正刷り、Wayback の記録。本の Huron 2006 は読めず、同じ著者の章で代替） |
+| 4. ソナタ形式（Hepokoski 2010） | 時代の型（主題の区域・推移などの規範）と、作曲家の一回ごとの選択 | 作曲家の選択は、規範とそうでない選択肢との「tense dialogue」に入る。規範に逆らう形（deformation）もある | 型は固い鋳型でなく、柔らかい規範の空間（action-space）として残り、選択はその上に重なる。Dahlhaus は型を「thwarts and negates」する弁証法の過程と読み、Hepokoski はその読みを退けずに補う形で dialogic form を置く。至らない形（閉じない提示部・解決しない再現部）は、原典で確かめていない | 一楽章の数分から、様式の数十年。作品の構造と、作曲家の過程 | 本文照合済（Hepokoski 2010。Music Theory Online、Wayback の記録。書籍の Rosen 1988・Hepokoski & Darcy 2006 は読めず代替） |
 | 5. グルーヴ（Witek ら 2014・Vuust & Witek 2014。Matthews ら 2019） | 拍の予測（拍子）と、リズムのずれ（シンコペーション） | ずれが予測誤差を生む。ずれが多すぎると、拍子の予測が崩れる | 中くらいのずれで、動きたい気持ちと快が最も高い（逆 U 字）。至らない形として、ずれが少ないと予測誤差がほとんど無く何も起きない、多いと予測の型そのものが崩れる。繰り返しで驚きが減るはずなのに効果が残る、という難しさを著者は書く | 数秒のドラムの一節。聴き手の評定 | 本文照合済（Witek ら 2014・Vuust & Witek 2014・Matthews ら 2019。いずれも CC BY） |
 | 6. 聴覚景分析（Bregman & Campbell 1971・Bregman 2008・Pressnitzer & Hupé 2006） | 音を前後でつなぐまとまり方と、同時に重ねて一つにするまとまり方。手がかりどうし | 二つのまとまり方は競り合い、手がかりは「vote」するように互いを強めたり競ったりする | 今の聞こえ方を、反対の証拠がたまるまで保つ。至らない形として、別の流れに分かれた音の順序は聞き取れない。流れが一つか二つかの聞こえ方は、意図があっても入れ替わり続け、最初の一回のあとは長さに傾向が出ない | 数百ミリ秒の音の列から数十秒。聴き手の知覚の過程 | 本文照合済（Bregman & Campbell 1971・Bregman 2008。著者の McGill の頁の写し、Wayback の記録。Pressnitzer & Hupé 2006。HAL の著者稿） |
 | 7. 歌の普遍性と多様性（Mehr ら 2019・Savage ら 2015） | どの社会にもあることと、社会の内と間の違い。単調と混沌 | 民族誌では、社会の内の違いが、社会の間の違いの六倍ほど。旋律とリズムは、単調と混沌の間で釣り合う | 歌はどの社会にもあるが、決まった生物の反応ではない（Mehr ら）。絶対の普遍は無く、統計の普遍が多くある（Savage ら）。至らない形として、普遍と予想された八つの特徴は基準に届かなかった。方法への批判（社会どうしの独立・「普遍」の定義）が査読の公開版に残る | 60 の社会・118 の録音・304 の録音。研究の手続きでなく、歌そのものについての論 | 本文照合済（Mehr ら 2019。PMC の著者稿の HTML。Savage ら 2015。PMC の HTML。Savage の査読の公開版。PsyArXiv） |
@@ -58,7 +58,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 
 - Huron & Margulis (2010)。上の節と同じ確かめ先。著者の一人が書いた ITPRA の説明として読んだ。
 
-**照合の状態**：Huron & Margulis（2010）は本文照合済です（著者の研究室のサイトの写し、Wayback の記録）。
+**照合の状態**：この理論の本（Huron 2006『Sweet Anticipation』）は OA の版が見つからなかったので、同じ著者が理論をまとめた Huron & Margulis（2010）で代替しています。Huron & Margulis（2010）は本文照合済です（著者の研究室のサイトの写し、Wayback の記録）。
 
 **原典に書いてあること**：
 
@@ -89,7 +89,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D26-music
 
 - Hepokoski, J. (2010). Formal process, Sonata Theory, and the first movement of Beethoven's "Tempest" Sonata. *Music Theory Online* 16(2). DOI 10.30535/mto.16.2.7（Crossref で確かめた）。Society for Music Theory の OA の誌（https://mtosmt.org/issues/mto.10.16.2/mto.10.16.2.hepokoski.html ）。2026-11-09 は mtosmt.org への接続が時間切れになったので、Wayback の記録（2026-07-27）で読んだ。誌面に頁が無いので、段落の番号 [1]〜[20] で控えた。
 
-**照合の状態**：Hepokoski（2010）は本文照合済です（学会の OA の誌、Wayback の記録）。
+**照合の状態**：報告が挙げる Rosen（1988）と Hepokoski & Darcy（2006）はどちらも書籍で開けなかったので、同じ著者の論文 Hepokoski（2010）で代替しています。Hepokoski（2010）は本文照合済です（学会の OA の誌、Wayback の記録）。
 
 **原典に書いてあること**（Hepokoski 2010）：
 
