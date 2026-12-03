@@ -1388,9 +1388,9 @@ When one feels helpless, someone who is beside one and holds one's hand is a sup
 
 Attachment research has written that as children repeatedly experience their relationship with those who raise them, they come to hold that relationship as expectations about themselves and the other. Bowlby called these expectations internal working models. Internal working model is a term for a relationship remaining in the mind, and it works even when the other is not present. The accumulation includes not only experiences of feeling reassured but also experiences of not being responded to. Seeing trust as expectations accumulated through repetition like this is one aspect seen from the side of attachment research.
 
-The experiment at the head of the chapter was a small study of only seventeen women, and the partners were limited to people the women had rated highly as supportive. The authors think that long-term partners, having accumulated over the years evidence that they stay and are there beside one, probably become stronger safety signals. That a partner's photograph eases pain had also appeared in the authors' earlier study (Master and colleagues, 2009), and this study was also a re-confirmation of it.
-
 <details><summary>Sources</summary>
+
+Limits of the experiment: The experiment at the head of the chapter was a small study of only seventeen women, and the partners were limited to people the women had rated highly as supportive. The authors think that long-term partners, having accumulated over the years evidence that they stay and are there beside one, probably become stronger safety signals. That a partner's photograph eases pain had also appeared in the authors' earlier study (Master and colleagues, 2009), and this study was also a re-confirmation of it.
 
 <!--REF:Psychology-->
 
@@ -1436,7 +1436,7 @@ Taking out two pairs is pjdhiro's hypothesis. The figure below draws that hypoth
 
 About badness and weakness, and forgiveness and salvation, in the figure, pjdhiro speaks like this.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Badness and weakness are what one wants to defend. This is from Shinya Nitta. Not unhealthy defense, but as healthy emotional processing, forgiveness and salvation too. Forgiveness is gratitude and apology. This is also Shinya Nitta.
+<strong>pjdhiro's view (translated by Claude):</strong>Badness and weakness are what one wants to defend. This is from Shinya Nitta. Not unhealthy defense, but as healthy emotional processing, forgiveness and salvation too. Forgiveness is gratitude and apology. Shinya Nitta is also the hint for this.
 
 The movement by which the mind protects itself from anxiety and pain (defense) was seen in the chapter "[The mind has mechanisms to protect itself](#ldd-defense)". The side of loosening the guard, accepting one's own weakness and badness, and processing emotions is seen in the chapter "[How does one train it, how does one practice?](#ldd-practice)".
 
