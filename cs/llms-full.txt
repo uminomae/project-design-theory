@@ -17,7 +17,7 @@
 - 読者別の解説・横断分析・領域横断テーマとその検証・調査概要は、照合し直す前の版だったので、2026-11-10 に公開の一覧から外しました。
 - 創造の5段階 — 現在の定義: [日本語](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html)・[English](https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html)
 - [調査の経緯：創造の五段階は、どこから来て、どう調べられてきたか](https://uminomae.github.io/project-design-theory/cs/reader/research-history.html)
-- テーマ解説（READER）: [波間の渦 — 宇宙は「モノ」でできているか、「流れ」でできているか（調査中の草稿）](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html)
+- テーマ解説（READER）: [波間の渦 — 宇宙は「モノ」でできているか、「流れ」でできているか](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html)
 
 ## Five-Stage Model (5段階モデル)
 

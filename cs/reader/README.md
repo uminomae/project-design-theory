@@ -17,7 +17,7 @@ READER の正本から作るページ（五段階の定義のページの外）�
 
 `wave-vortex.html` は **TH-001 wave-vortex-ontology（波間の渦）調査の万人向け解説ページ（草稿）**。
 調査の進行（#72。今までは cs#258 / cs#259）に合わせて正本 MD が更新され、本ページはそれに追随する。
-草稿だが検索には出す（2026-10-23 pjdhiro 判断で noindex を外した・#59）。草稿であることは題名の「（調査中の草稿）」で示す。
+随時更新中（ベータ版）で、検索に出す（2026-10-23 に noindex を外した・#59。2026-12-03 に題の「（調査中の草稿）」を外し、帯を随時更新中の印にそろえた）。
 トップの `<noscript>`・`sitemap.xml`・`llms.txt` からのリンクは `node scripts/generate-static-nav.mjs` が自動で張る（noindex のページは sitemap・llms.txt に載らない）。
 
 ## 更新手順
