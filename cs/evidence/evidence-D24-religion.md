@@ -22,13 +22,13 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D24-relig
 
 本文を読めた論は 10 で、一面の表に並べています。ただし、ランボーは 1999 年の論文のトルコ語訳で読みました。ターナーは人類学・民族学の記録が本文で読んだ 1974 年の論文を参照しています。
 
-この記録に置くのは、原典の本文を、無料で読める写しか手元の PDF で読めた論だけです。本文に当たれなかった一つの論（エリアーデ）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。
+この記録に置くのは、読者が開ける URL で原典の本文を読める論だけです（pjdhiro 2026-12-04）。本文に当たれなかった一つの論（エリアーデ）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。
 
 5段階の定義は暫定なので、どの段に当たるかの判定は、この記録ではしていません。一面の表は、原典の構造と Claude の読み替えを分けて書きます。高い段・悟り・合一・完成を良いものとしては扱いません。段の数が違う体系を、同じものを指すとは書きません。
 
 この調査は、中心の問いと似た構造を書いている論を探すものです。似ていない論も多くあるはずですが、それがどれだけあるかは調べていません。ここに並ぶ論の数は、分野全体に対する割合ではありません。中心の問いに当たらない論は、該当しないものとして調査の対象から外しています（pjdhiro 2026-12-03）。
 
-一次情報に挙げるのは、無料で読める写し（公開の URL）か手元の PDF があるものだけです。有料で読めなかった文献と、読んでいない書籍は挙げません（pjdhiro 2026-12-03）。
+一次情報に挙げるのは、読者が開ける URL で本文を読めるものだけです。手元の写しだけのもの、有料・書籍・ログインの要る貸し出し・確認画面で開けないものは挙げません（pjdhiro 2026-12-03・12-04）。
 
 論ごとの節の「旧報告から変わったこと」は、旧報告のどの記述が、原典と照らしてどう変わったかの控えです。判定は、一致・言い過ぎ・取り違え・帰属違い・付け足し・抜け・未判定で書きます。「抜け」は、原典にある衝突や至らない形を旧報告が落としていることです。日本語版・英語版・プレゼン版は旧報告の三つの版で、行の番号はその版の行です。「退避版」は 2026-04-07 までのこの分野の記録、「調べた跡」（phase5〜7）は旧報告を作る途中で LLM が出した下書き、「DR」は 2026-02 に LLM にさせた下調べを指します。どれも今は入口から外してあり、この記録の根拠にはしていません。
 
@@ -106,7 +106,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D24-relig
 
 **一次情報**：
 
-- St. Teresa of Jesus. *The Interior Castle or The Mansions*. The Benedictines of Stanbrook 訳、Benedict Zimmerman 編・注。第 3 版、Thomas Baker, London, 1921（Imprimatur 1921 年 2 月 24 日）。手元の PDF は Christian Classics Ethereal Library（CCEL）の組み直しで、印刷版の頁の番号が本文の欄外に入っています。台帳に行がある。パブリックドメイン。頁は印刷版（1921）の頁で控え、括弧に CCEL の頁を添えます。読んだ頁：pp.58–60（第二の住まい）、pp.88–93（第四の住まい第一章）、p.114（第四の住まい第三章）、pp.275–277・pp.283–284（第七の住まい第二・三章）、pp.291–294（第七の住まい第四章）。
+- St. Teresa of Jesus. *The Interior Castle or The Mansions*. The Benedictines of Stanbrook 訳、Benedict Zimmerman 編・注。第 3 版、Thomas Baker, London, 1921（Imprimatur 1921 年 2 月 24 日）。手元の PDF は Christian Classics Ethereal Library（CCEL）の組み直しで、印刷版の頁の番号が本文の欄外に入っています。読者が開けるのは https://ccel.org/ccel/teresa/castle2 です（2026-12-04 に開いて本文が読めることを確かめました）。台帳に行がある。パブリックドメイン。頁は印刷版（1921）の頁で控え、括弧に CCEL の頁を添えます。読んだ頁：pp.58–60（第二の住まい）、pp.88–93（第四の住まい第一章）、p.114（第四の住まい第三章）、pp.275–277・pp.283–284（第七の住まい第二・三章）、pp.291–294（第七の住まい第四章）。
 
 **照合の状態**：本文照合済（訳）。
 
@@ -230,7 +230,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D24-relig
 
 **要旨**：ギフォード講義（1901–1902）。個人の宗教的な経験を、自伝や手紙の記述から集めて心理学的に分類した講義録。第 VIII 講で分裂した自己とその統一、第 IX・X 講で回心を扱います。
 
-**一次情報**：James, W. (1902). *The Varieties of Religious Experience: A Study in Human Nature*. New York: Longmans, Green, and Co. 手元の PDF は Internet Archive のトロント大学の走査（varietiesofrelig00jameuoft）で、文字の層があります（OCR）。台帳に行がある。パブリックドメイン。目次の p.x は頁の画像でも確かめました。読んだ頁：pp.viii–x（目次）、pp.175–177、pp.204–208、pp.257–258、pp.271–272（注）。
+**一次情報**：James, W. (1902). *The Varieties of Religious Experience: A Study in Human Nature*. New York: Longmans, Green, and Co. 手元の PDF は Internet Archive のトロント大学の走査（varietiesofrelig00jameuoft）で、文字の層があります（OCR）。読者が開けるのは https://archive.org/details/varietiesofrelig00jameuoft です（2026-12-04 に開いて本文が読めることを確かめました）。台帳に行がある。パブリックドメイン。目次の p.x は頁の画像でも確かめました。読んだ頁：pp.viii–x（目次）、pp.175–177、pp.204–208、pp.257–258、pp.271–272（注）。
 
 **照合の状態**：本文照合済。
 

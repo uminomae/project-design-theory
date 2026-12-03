@@ -20,11 +20,11 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 
 本文を読めた論は 9 で、一面の表に並べています。
 
-この記録に置くのは、原典の本文を、無料で読める写しか手元の PDF で読めた論だけです。本文に当たれなかった二つの論（がん免疫編集・移植の拒絶と寛容）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。
+この記録に置くのは、読者が開ける URL で原典の本文を読める論だけです（pjdhiro 2026-12-04）。本文に当たれなかった二つの論（がん免疫編集・移植の拒絶と寛容）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。
 
 この調査は、中心の問いと似た構造を書いている論を探すものです。似ていない論も多くあるはずですが、それがどれだけあるかは調べていません。ここに並ぶ論の数は、分野全体に対する割合ではありません。中心の問いに当たらない論は、該当しないものとして調査の対象から外しています（pjdhiro 2026-12-03）。
 
-一次情報に挙げるのは、無料で読める写し（公開の URL）か手元の PDF があるものだけです。有料で読めなかった文献と、読んでいない書籍は挙げません（pjdhiro 2026-12-03）。
+一次情報に挙げるのは、読者が開ける URL で本文を読めるものだけです。手元の写しだけのもの、有料・書籍・ログインの要る貸し出し・確認画面で開けないものは挙げません（pjdhiro 2026-12-03・12-04）。
 
 論ごとの節の「旧報告から変わったこと」は、旧報告のどの記述が、原典と照らしてどう変わったかの控えです。判定は、一致・言い過ぎ・取り違え・帰属違い・付け足し・抜け・未判定で書きます。「抜け」は、原典にある衝突や至らない形を旧報告が落としていることです。日本語版・英語版・プレゼン版は旧報告の三つの版で、行の番号はその版の行です。「退避版」は 2026-04-07 までのこの分野の記録、「調べた跡」（phase5〜7）は旧報告を作る途中で LLM が出した下書き、「DR」は 2026-02 に LLM にさせた下調べを指します。どれも今は入口から外してあり、この記録の根拠にはしていません。
 
@@ -81,7 +81,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 **要旨**：急性炎症の収束は、受け身に薄まるのではなく、脂質メディエーター（リポキシン・レゾルビン・プロテクチン・マレシン）が働く能動的な過程かもしれない、という論です。
 
 **一次情報**：
-- Serhan, C. N. (2014). Pro-resolving lipid mediators are leads for resolution physiology. *Nature* 510, 92–101. doi:10.1038/nature13479。PMC4263681（著者稿。PMC 版の題は "Novel Pro-Resolving Lipid Mediators in Inflammation Are Leads for Resolution Physiology"）。台帳に行がある。PMC の OAI で本文を取り、序・図 1 の説明と、「Cellular Events in Resolution of Acute Inflammation」「Resolution Agonists and Resolution Disruptors」「Chronic Inflammatory Disease Models」の節を読んだ。著者稿なので雑誌のページは控えられない。
+- Serhan, C. N. (2014). Pro-resolving lipid mediators are leads for resolution physiology. *Nature* 510, 92–101. doi:10.1038/nature13479。PMC4263681（著者稿。PMC 版の題は "Novel Pro-Resolving Lipid Mediators in Inflammation Are Leads for Resolution Physiology"）。読者が開けるのは https://pmc.ncbi.nlm.nih.gov/articles/PMC4263681/ です（2026-12-04 に開いて本文が読めることを確かめました）。台帳に行がある。PMC の OAI で本文を取り、序・図 1 の説明と、「Cellular Events in Resolution of Acute Inflammation」「Resolution Agonists and Resolution Disruptors」「Chronic Inflammatory Disease Models」の節を読んだ。著者稿なので雑誌のページは控えられない。
 - Serhan, C. N., & Savill, J. (2005). Resolution of inflammation: the beginning programs the end. *Nat. Immunol.* 6, 1191–1197. doi:10.1038/ni1276。要旨だけ（Europe PMC）。
 
 **照合の状態**：本文照合済（Serhan 2014 の PMC の著者稿。節で控えた）。2005 は要旨照合済。
@@ -105,8 +105,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 
 **一次情報**：
 - Guo, S., & DiPietro, L. A. (2010). Factors affecting wound healing. *J. Dent. Res.* 89, 219–229. doi:10.1177/0022034509359125。PMC2903966（PMC では無料だが、自動取得では取れなかった）。要旨は Europe PMC。
-- Landén, N. X., Li, D., & Ståhle, M. (2016). Transition from inflammation to proliferation: a critical step during wound healing. *Cell. Mol. Life Sci.* 73, 3861–3885. doi:10.1007/s00018-016-2268-0。PMC5021733（CC BY）。序・炎症期・マクロファージの節を読んだ。
-- Rodrigues, M., Kosaric, N., Bonham, C. A., & Gurtner, G. C. (2019). Wound healing: a cellular perspective. *Physiol. Rev.* 99, 665–706. doi:10.1152/physrev.00067.2017。台帳に行がある（[similar-papers]）。手元の PDF で pp.665–666 と p.688 を読んだ。
+- Landén, N. X., Li, D., & Ståhle, M. (2016). Transition from inflammation to proliferation: a critical step during wound healing. *Cell. Mol. Life Sci.* 73, 3861–3885. doi:10.1007/s00018-016-2268-0。PMC5021733（CC BY）。読者が開けるのは https://pmc.ncbi.nlm.nih.gov/articles/PMC5021733/ です（2026-12-04 に開いて本文が読めることを確かめました）。序・炎症期・マクロファージの節を読んだ。
+- Rodrigues, M., Kosaric, N., Bonham, C. A., & Gurtner, G. C. (2019). Wound healing: a cellular perspective. *Physiol. Rev.* 99, 665–706. doi:10.1152/physrev.00067.2017。台帳に行がある（[similar-papers]）。手元の PDF で pp.665–666 と p.688 を読んだ。読者が開けるのは https://europepmc.org/articles/PMC6442927 です（2026-12-04 に開いて本文が読めることを確かめました）。
 
 **照合の状態**：本文照合済（Landén・Rodrigues）。Guo & DiPietro は要旨照合済。
 
@@ -128,7 +128,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 
 **要旨**：敗血症の患者の多くは初めの過剰な炎症を乗り越えるが、その後の長い免疫抑制の中で亡くなる人が多い、という総説です。
 
-**一次情報**：Hotchkiss, R. S., Monneret, G., & Payen, D. (2013). Sepsis-induced immunosuppression: from cellular dysfunctions to immunotherapy. *Nat. Rev. Immunol.* 13, 862–874. doi:10.1038/nri3552。PMC4077177（著者稿）。序・「Controversies on host immunity in sepsis」の節・図 1 の説明を読みました。
+**一次情報**：Hotchkiss, R. S., Monneret, G., & Payen, D. (2013). Sepsis-induced immunosuppression: from cellular dysfunctions to immunotherapy. *Nat. Rev. Immunol.* 13, 862–874. doi:10.1038/nri3552。PMC4077177（著者稿）。読者が開けるのは https://pmc.ncbi.nlm.nih.gov/articles/PMC4077177/ です（2026-12-04 に開いて本文が読めることを確かめました）。序・「Controversies on host immunity in sepsis」の節・図 1 の説明を読みました。
 
 **照合の状態**：本文照合済（PMC の著者稿。節で控えた）。
 
@@ -149,7 +149,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 
 **要旨**：骨折の修復は、胚の骨格発生の出来事をくり返す、生後の再生の過程だ、という総説です。
 
-**一次情報**：Einhorn, T. A., & Gerstenfeld, L. C. (2015). Fracture healing: mechanisms and interventions. *Nat. Rev. Rheumatol.* 11, 45–54. doi:10.1038/nrrheum.2014.164（Crossref の発行年は 2014 年のオンライン）。PMC4464690（著者稿）。要旨・Key points・「Phases of fracture healing」「Innate and adaptive immune functions」と力学の段落、図の説明を読みました。
+**一次情報**：Einhorn, T. A., & Gerstenfeld, L. C. (2015). Fracture healing: mechanisms and interventions. *Nat. Rev. Rheumatol.* 11, 45–54. doi:10.1038/nrrheum.2014.164（Crossref の発行年は 2014 年のオンライン）。PMC4464690（著者稿）。読者が開けるのは https://pmc.ncbi.nlm.nih.gov/articles/PMC4464690/ です（2026-12-04 に開いて本文が読めることを確かめました）。要旨・Key points・「Phases of fracture healing」「Innate and adaptive immune functions」と力学の段落、図の説明を読みました。
 
 **照合の状態**：本文照合済（PMC の著者稿。節で控えた）。
 
@@ -173,8 +173,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 **要旨**：アレルゲンをくり返し与えて、アレルゲンへの寛容を作る治療の仕組みの総説です。
 
 **一次情報**：
-- Akdis, C. A., & Akdis, M. (2015). Mechanisms of allergen-specific immunotherapy and immune tolerance to allergens. *World Allergy Organ. J.* 8, 17. doi:10.1186/s40413-015-0063-2。PMC4430874（OA）。要旨・寛容の定義（序）・Treg と IgG4 の節・高用量の曝露の節を読んだ。
-- Akdis, M. (2014). New treatments for allergen immunotherapy. *World Allergy Organ. J.* 7, 23. doi:10.1186/1939-4551-7-23。台帳に行がある。手元の PDF（p.1 と p.4 の結び）と PMC4174392 を読んだ。
+- Akdis, C. A., & Akdis, M. (2015). Mechanisms of allergen-specific immunotherapy and immune tolerance to allergens. *World Allergy Organ. J.* 8, 17. doi:10.1186/s40413-015-0063-2。PMC4430874（OA）。読者が開けるのは https://pmc.ncbi.nlm.nih.gov/articles/PMC4430874/ です（2026-12-04 に開いて本文が読めることを確かめました）。要旨・寛容の定義（序）・Treg と IgG4 の節・高用量の曝露の節を読んだ。
+- Akdis, M. (2014). New treatments for allergen immunotherapy. *World Allergy Organ. J.* 7, 23. doi:10.1186/1939-4551-7-23。台帳に行がある。手元の PDF（p.1 と p.4 の結び）と PMC4174392 を読んだ。読者が開けるのは https://pmc.ncbi.nlm.nih.gov/articles/PMC4174392/ です（2026-12-04 に開いて本文が読めることを確かめました）。
 
 **照合の状態**：本文照合済（二本とも）。
 
@@ -196,7 +196,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 
 **要旨**：自己免疫は、エフェクターと制御の応答の釣り合いが崩れたもので、発症・進展・収束の相を通る、という総説です。
 
-**一次情報**：Rosenblum, M. D., Remedios, K. A., & Abbas, A. K. (2015). Mechanisms of human autoimmunity. *J. Clin. Invest.* 125, 2228–2233. doi:10.1172/JCI78088。PMC4518692。台帳に行がある。手元の PDF で pp.2228–2229 と p.2231、図 1 の説明を読みました。
+**一次情報**：Rosenblum, M. D., Remedios, K. A., & Abbas, A. K. (2015). Mechanisms of human autoimmunity. *J. Clin. Invest.* 125, 2228–2233. doi:10.1172/JCI78088。PMC4518692。台帳に行がある。読者が開けるのは https://pmc.ncbi.nlm.nih.gov/articles/PMC4518692/ です（2026-12-04 に開いて本文が読めることを確かめました）。手元の PDF で pp.2228–2229 と p.2231、図 1 の説明を読みました。
 
 **照合の状態**：本文照合済。
 
@@ -221,7 +221,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 
 **一次情報**：
 - Victora, G. D., & Nussenzweig, M. C. (2012). Germinal centers. *Annu. Rev. Immunol.* 30, 429–457. doi:10.1146/annurev-immunol-020711-075032。要旨だけ（Europe PMC）。著者の公開版は見つからなかった。
-- Mesin, L., Ersching, J., & Victora, G. D. (2016). Germinal center B cell dynamics. *Immunity* 45, 471–482. doi:10.1016/j.immuni.2016.09.001。PMC5123673（著者稿）。区域・選択・自己反応・クローンの多様性の節と図の説明を読んだ。
+- Mesin, L., Ersching, J., & Victora, G. D. (2016). Germinal center B cell dynamics. *Immunity* 45, 471–482. doi:10.1016/j.immuni.2016.09.001。PMC5123673（著者稿）。読者が開けるのは https://pmc.ncbi.nlm.nih.gov/articles/PMC5123673/ です（2026-12-04 に開いて本文が読めることを確かめました）。区域・選択・自己反応・クローンの多様性の節と図の説明を読んだ。
 
 **照合の状態**：本文照合済（Mesin 2016 の PMC の著者稿。節で控えた）。Victora & Nussenzweig 2012 は要旨照合済。
 
@@ -243,7 +243,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 
 **要旨**：生物医学のモデルは教条になり、説明できない心理・社会の事実を、型に押し込むか、病気の外に除いています。それを中に含める生物心理社会モデルが要る、という提案です。
 
-**一次情報**：Engel, G. L. (1977). The need for a new medical model: a challenge for biomedicine. *Science* 196, 129–136. doi:10.1126/science.847460（Crossref で書誌を確かめました）。台帳に行がある。University of Rochester の公開 PDF（*Psychodynamic Psychiatry* 40, 377–396, 2012 の再録）を取り、pp.377–382・p.386・pp.391–392 を読みました。
+**一次情報**：Engel, G. L. (1977). The need for a new medical model: a challenge for biomedicine. *Science* 196, 129–136. doi:10.1126/science.847460（Crossref で書誌を確かめました）。台帳に行がある。University of Rochester の公開 PDF（*Psychodynamic Psychiatry* 40, 377–396, 2012 の再録）を取り、pp.377–382・p.386・pp.391–392 を読みました。読者が開けるのは https://www.urmc.rochester.edu/MediaLibraries/URMCMedia/medical-humanities/documents/Engle-Challenge-to-Biomedicine-Biopsychosicial-Model.pdf です（2026-12-04 に開いて本文が読めることを確かめました）。
 
 **照合の状態**：本文照合済（2012 年の再録。1977 年の原ページは控えていません）。
 

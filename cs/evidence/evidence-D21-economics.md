@@ -18,11 +18,11 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D21-econo
 
 本文を読めた論は 7 で、一面の表に並べています。
 
-この記録に置くのは、原典の本文を、無料で読める写しか手元の PDF で読めた論だけです。本文に当たれなかった四つの論（ネルソン＆ウィンター・ノース・セン・ペンローズ）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。
+この記録に置くのは、読者が開ける URL で原典の本文を読める論だけです（pjdhiro 2026-12-04）。本文に当たれなかった四つの論（ネルソン＆ウィンター・ノース・セン・ペンローズ）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。
 
 この調査は、中心の問いと似た構造を書いている論を探すものです。似ていない論も多くあるはずですが、それがどれだけあるかは調べていません。ここに並ぶ論の数は、分野全体に対する割合ではありません。中心の問いに当たらない論は、該当しないものとして調査の対象から外しています（pjdhiro 2026-12-03）。
 
-一次情報に挙げるのは、無料で読める写し（公開の URL）か手元の PDF があるものだけです。有料で読めなかった文献と、読んでいない書籍は挙げません（pjdhiro 2026-12-03）。
+一次情報に挙げるのは、読者が開ける URL で本文を読めるものだけです。手元の写しだけのもの、有料・書籍・ログインの要る貸し出し・確認画面で開けないものは挙げません（pjdhiro 2026-12-03・12-04）。
 
 論ごとの節の「旧報告から変わったこと」は、旧報告のどの記述が、原典と照らしてどう変わったかの控えです。判定は、一致・言い過ぎ・取り違え・帰属違い・付け足し・抜け・未判定で書きます。「抜け」は、原典にある衝突や至らない形を旧報告が落としていることです。日本語版・英語版・プレゼン版は旧報告の三つの版で、行の番号はその版の行です。「退避版」は 2026-04-07 までのこの分野の記録、「調べた跡」（phase5〜7）は旧報告を作る途中で LLM が出した下書き、「DR」は 2026-02 に LLM にさせた下調べを指します。どれも今は入口から外してあり、この記録の根拠にはしていません。
 
@@ -89,8 +89,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D21-econo
 
 **一次情報**：
 
-- Hayek, F. A. (1945). The Use of Knowledge in Society. *American Economic Review* 35(4), 519–530. 台帳に行がある。手元の PDF（Liberty Fund の Online Library of Liberty の版）。先頭は %PDF で、著者・題・年が一致しました。この版には AER の頁が無いので、節の番号で控えます。読んだ所：§I・§II・§IV・§V・§VI。
-- Hayek, F. A. (2002 [1968]). Competition as a Discovery Procedure. Translated by M. S. Snow. *Quarterly Journal of Austrian Economics* 5(3), 9–23. DOI 10.1007/s12113-002-1029-0（Crossref で誌・巻・号・頁・年が一致。Crossref の著者の欄は訳者の Snow になっている）。台帳に行がある。手元の PDF（Mises Institute の版）。読んだ頁：p.10・p.14・p.15・pp.19–20。
+- Hayek, F. A. (1945). The Use of Knowledge in Society. *American Economic Review* 35(4), 519–530. 台帳に行がある。手元の PDF（Liberty Fund の Online Library of Liberty の版）。先頭は %PDF で、著者・題・年が一致しました。この版には AER の頁が無いので、節の番号で控えます。読者が開けるのは https://www.econlib.org/library/Essays/hykKnw.html （Liberty Fund の Econlib の全文。節の番号で読める）です（2026-12-04 に開いて本文が読めることを確かめました）。読んだ所：§I・§II・§IV・§V・§VI。
+- Hayek, F. A. (2002 [1968]). Competition as a Discovery Procedure. Translated by M. S. Snow. *Quarterly Journal of Austrian Economics* 5(3), 9–23. DOI 10.1007/s12113-002-1029-0（Crossref で誌・巻・号・頁・年が一致。Crossref の著者の欄は訳者の Snow になっている）。台帳に行がある。手元の PDF（Mises Institute の版）。読んだ頁：p.10・p.14・p.15・pp.19–20。読者が開けるのは https://cdn.mises.org/qjae5_3_3.pdf です（2026-12-04 に開いて本文が読めることを確かめました）。
 
 **照合の状態**：本文照合済。
 
@@ -152,7 +152,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D21-econo
 
 **要旨**：測れる不確かさ（リスク）は、実際には不確かさではない。測れない「真の」不確実性が、企業という経済の組織の形と、企業家の特別な所得（利潤）を生む。人は自分の判断にどれだけ自信があるかで違い、自信のある人が不確実性を引き受け、臆病な人に決まった所得を保証する。
 
-**一次情報**：Knight, F. H. (1921). *Risk, Uncertainty and Profit*. Boston: Houghton Mifflin. 台帳に行がある。手元の PDF（手元の PDF、Internet Archive）。先頭は %PDF で、表紙は London School of Economics の「Series of Reprints of Scarce Tracts」の版（1933 年の新しい序文つき）でした。本文の頁は 1921 年の版と同じと見られますが、確かめていません。読んだ頁：p.20・pp.232–233・pp.269–270・pp.295–296。
+**一次情報**：Knight, F. H. (1921). *Risk, Uncertainty and Profit*. Boston: Houghton Mifflin. 台帳に行がある。手元の PDF（手元の PDF、Internet Archive）。先頭は %PDF で、表紙は London School of Economics の「Series of Reprints of Scarce Tracts」の版（1933 年の新しい序文つき）でした。本文の頁は 1921 年の版と同じと見られますが、確かめていません。読者が開けるのは https://archive.org/details/riskuncertaintyp00knig （1921 年の Houghton Mifflin の版の走査）です（2026-12-04 に開いて本文〔文字の層〕が読めることを確かめました。手元で読んだ写しとは別の走査で、頁の対応は確かめていません）。読んだ頁：p.20・pp.232–233・pp.269–270・pp.295–296。
 
 **照合の状態**：本文照合済（LSE の再刊の版）。
 
