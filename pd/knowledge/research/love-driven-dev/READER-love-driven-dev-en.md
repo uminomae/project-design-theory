@@ -1888,12 +1888,12 @@ Sources: [*Seisenban Nihon kokugo daijiten*, "開発 (kaihatsu)"](https://kotoba
 
 | Question | Development as this page uses it |
 |---|---|
-| What | What is moved along intentionally. What grows and changes without intention |
+| What | Not limited to businesses and products. Organizations, the projects of life and family, and oneself too |
 | Who | One person, a group of people, or society. Even the people making something sometimes cannot tell whether they are making it or it is arising from what surrounds them |
 | When | Neither its beginning nor its end is settled as one. Since before the vision is put into words. Beneath envisioning, planning and executing while they go on. Also toward what will likely happen and what may happen |
-| Where | Not limited to business. In the projects of life and family too |
+| Where | In the workplace, at home, in communities and society. Between people |
 | Why | The question is the driving source. The first half answered that it may be what I want to call Love ([That is the driving source of projects](#ldd-conclusion)) |
-| How | It proceeds by procedures that can be written in words and numbers. It also proceeds by what one does unconsciously, what is tacit, what is irrational, by feelings and motivation, and by readiness of mind. Force majeure and events not well understood also pile up. It also proceeds by dealing with what cannot be known ahead (dealing with uncertainty) |
+| How | It may be moved along intentionally, or grow and change without intention. It proceeds by procedures that can be written in words and numbers. It also proceeds by what one does unconsciously, what is tacit, what is irrational, by feelings and motivation, and by readiness of mind. Force majeure and events not well understood also pile up. It also proceeds by dealing with what cannot be known ahead (dealing with uncertainty) |
 
 </div>
 
