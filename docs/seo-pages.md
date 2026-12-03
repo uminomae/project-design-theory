@@ -9,7 +9,7 @@
 
 ## 1. 物差しと、ページごとの状態
 
-| 項目 | HOME の水準（満たす形） | HOME `pd/index.html`（12-03） | Love駆動開発 `pd/reader/love-driven-dev.html`（12-03） | 概論 `pd/reader/susumekata.html`（12-03） | 創造とは `cs/index.html`（12-03） | 五段階の定義 `cs/reader/five-stages.html`・`-en`（12-03） |
+| 項目 | HOME の水準（満たす形） | HOME `pd/index.html`（12-03） | Love駆動開発 `pd/reader/love-driven-dev.html`（12-04） | 概論 `pd/reader/susumekata.html`（12-03） | 創造とは `cs/index.html`（12-03） | 五段階の定義 `cs/reader/five-stages.html`・`-en`（12-03） |
 |---|---|---|---|---|---|---|
 | 題（title） | 単独で何のページか分かる。名 — 副題（問い・見方） \| サイト名 | ○ | ○ | △ 副題なし。区切りが全角の「｜」 | ○ 「創造とは — 物事が生まれるとき、どんな構造と過程をたどるのか \| pjdhiro」（12-03。英語も同じ形） | ○ |
 | description | 一つだけ。日本語。冒頭に問い。見える本文と同じことを言う | ○（英語の二つ目は 11-30 に外した） | ○ | ○ | ○（12-03 に英語の二つ目を外した） | ○ |
@@ -30,7 +30,7 @@
 | llms.txt・llms-full.txt | 検索に出すページは入り、説明は meta と食い違わない。noindex のページは入れない | ○ | ○ | — noindex | ○ `cs/llms.txt`・`pd/llms.txt` の Related | ○ |
 | hreflang | 英語版が別の URL にあるときだけ、ja・en・x-default | — 英語は同じ URL（`?lang=en`）で canonical が HOME | ○ ja・en・x-default | — 英語版なし | — HOME と同じ | ○ ja・en・x-default（12-03 に x-default） |
 | 入口どうしのリンク | 四つの入口から、ほかの入口と定義の着地へ、静的な `<a href>` で行ける | ○ | ○ | ○ | ○ 定義のページへの素のリンク（12-03）・Love駆動開発・HOME | ○ |
-| 書き手の断り | AI が書いていることが見える所にある（読み物は文責の行にモデル。`writing.md` §6-8） | ○ 頭のラベル | ○ 文責の行 | ○ 文責の行と最終レビュー | ○ 頭の一行（HOME と同じ形） | ○ |
+| 書き手の断り | AI が書いていることが見える所にある（読み物は文責の行にモデル。`writing.md` §6-8） | ○ 頭のラベル | ○ 文責の行（モデル）と最終レビュー（まだ受けていない）（12-04・頭の注意書きの四行の試し） | ○ 文責の行と最終レビュー | ○ 頭の一行（HOME と同じ形） | ○ |
 
 ## 2. 三つの手本で違う所
 
