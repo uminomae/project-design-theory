@@ -16,10 +16,14 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 
 この分野には、2026-03-18 に LLM が生成した旧報告（「30 領域調査報告」の神経科学の日本語版・英語版・プレゼン版）がありました。原典と合わない所が見つかったので、2026-11-10 に公開をやめ、この記録に置き換えました。以下「報告」は、この旧報告を指します。報告は、このうち良い側だけを5段階に当てています。衝突は「波」に、選ぶ仕組みは「縁」に当て、病理や脅威は「健常な神経系を前提」「安全でなければ創造は始まらない」として過程の外に置いています。この記録は、報告が取り上げた 11 の論を、一次情報で確かめ直したものです。
 
-本文を読めた論は 9 で、一面の表に並べています。本文を読めなかった論は 3（エナクティヴィズム・STDP・神経雪崩）で、表の下に分け、論の数に入れていません。
+本文を読めた論は 9 で、一面の表に並べています。
+
+この記録に置くのは、原典の本文を、無料で読める写しか手元の PDF で読めた論だけです。本文に当たれなかった三つの論（エナクティヴィズム・STDP・神経雪崩）は、2026-12-03 にこの記録から外しました（pjdhiro 2026-12-03）。
 
 ## 読み方
 
+- この調査は、中心の問いと似た構造を書いている論を探すものです。似ていない論も多くあるはずですが、それがどれだけあるかは調べていません。ここに並ぶ論の数は、分野全体に対する割合ではありません。中心の問いに当たらない論は、該当しないものとして調査の対象から外しています（pjdhiro 2026-12-03）。
+- 一次情報に挙げるのは、無料で読める写し（公開の URL）か手元の PDF があるものだけです。有料で読めなかった文献と、読んでいない書籍は挙げません（pjdhiro 2026-12-03）。
 - 照合の状態は四つで書く。本文照合済（原典の本文を読み、該当箇所を控えた）・要旨照合済（要旨まで）・二次資料のみ（精読ノートなど）・未照合。未照合には、読めなかった理由（書籍・有料・記憶 など）を括弧で添える。
 - 論ごとの節の「旧報告から変わったこと」は、旧報告のどの記述が、原典と照らしてどう変わったかの控えです。判定は、一致・言い過ぎ・取り違え・帰属違い・付け足し・抜け・未判定で書きます。「抜け」は、原典にある衝突や至らない形を旧報告が落としていることです。日本語版・英語版・プレゼン版は旧報告の三つの版で、行の番号はその版の行です。「退避版」は 2026-04-07 までのこの分野の記録、「調べた跡」（phase5〜7）は旧報告を作る途中で LLM が出した下書き、「DR」は 2026-02 に LLM にさせた下調べを指します。どれも今は入口から外してあり、この記録の根拠にはしていません。
 - 物理寄りの主張には、教科書（分野で確立した記述）・研究の一線（争いがある、または一つの研究が示した）・Claude の読み替え のどれかを添える。
@@ -28,7 +32,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 
 ## 一面の表
 
-照合の状態は調べ方の規約 §3 の四つで書きます。論の微細さは、その論が見ている単位の大きさです。ページ（ページの無い原典は節）は、論ごとの節に控えました。この表には、提唱者か同じ論の著者の本文を読めた論だけを置き、本文を読めなかった論は表の下に分けています。この表で、原典の構造を対立・衝突・統合と呼ぶことと、括弧の中の並べ方の名（片方の勝利・固着など）は、Claude の読み替えです。自由エネルギー原理と予測処理（2）と内受容的推論（3）は、原典が結末の違う現象を分けて書いているので、現象ごとに行を分けています。表は 12 行で、論は 9 です。
+照合の状態は調べ方の規約 §3 の四つで書きます。論の微細さは、その論が見ている単位の大きさです。ページ（ページの無い原典は節）は、論ごとの節に控えました。この表には、提唱者か同じ論の著者の本文を読めた論だけを置いています。この表で、原典の構造を対立・衝突・統合と呼ぶことと、括弧の中の並べ方の名（片方の勝利・固着など）は、Claude の読み替えです。自由エネルギー原理と予測処理（2）と内受容的推論（3）は、原典が結末の違う現象を分けて書いているので、現象ごとに行を分けています。表は 12 行で、論は 9 です。
 
 | 論 | 対立 | 衝突 | 統合／新たな安定、または統合に至らずにどう終わったか | 論の微細さ | 照合の状態 |
 |---|---|---|---|---|---|
@@ -44,12 +48,6 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 | 7. 夢（Nir & Tononi 2010） | 外向きのネットワークと既定モードネットワーク。夢は下（感覚）から生まれるか上（願いや記憶）から生まれるか、の二説 | 二つのネットワークの拮抗は「可能性」として書かれている | 原典は、二分そのものが誤りかもしれず、夢は多くの領域で同時に立ち上がる大域的なアトラクタかもしれない、と書く。そのうえで想像に近いという証拠を並べる。至らない形は、読んだ節に書かれていない | 一晩・分 | 本文照合済（PMC2814941、節「Are dreams more like perception or imagination?」） |
 | 8. ポリヴェーガル理論（Porges 2009） | 系統的に新しい回路（社会的関与）と、古い回路（闘争・逃走、不動化） | 環境の手がかりを、意識に上らずに安全・危険・命の危険に分ける（neuroception） | 片方の勝利。新しい回路が働かなくなると古い回路が立ち上がる（Jackson の解体の原理）。安全と判断されれば、新しい回路が古い回路を抑える | 一人と対人・秒〜年、系統発生 | 本文照合済（PMC3108032、節「Consistency with Jacksonian dissolution」「Neuroception」） |
 | 11. 同期による通信（Fries 2015） | 一つの受け手に届こうとする複数の入力群 | 興奮の短い窓と長い抑制の律動 | 片方の勝利。受け手の律動と位相が合った入力が通り、ほかの入力は抑制で締め出される | 神経群・ミリ秒 | 本文照合済（PMC4605134、節「The essence of CTC」「Gamma-band coherence renders communication selective」）。研究の一線 |
-
-本文を読めなかった論（3）は、表に並べず、論の数に入れていません。読めた範囲と読めなかった理由は、論ごとの節の最後の「本文を読めなかった論」に書いています。
-
-- 9\. エナクティヴィズム（Varela, Thompson & Rosch 1991）：未照合（上げた人の分からない写しで読んだ。pp.186–188）
-- 10\. STDP（Bi & Poo 1998）：要旨照合済。教科書
-- 12\. 神経雪崩（Beggs & Plenz 2003）：要旨照合済（暴走の側は二次資料のみ（精読ノート））。研究の一線
 
 ## 論ごとの節
 
@@ -100,12 +98,11 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 
 - Seth, A.K. & Friston, K.J. (2016). Active interoceptive inference and the emotional brain. *Phil. Trans. R. Soc. B* 371(1708), 20160007. DOI: [10.1098/rstb.2016.0007](https://doi.org/10.1098/rstb.2016.0007)。PMC5062097（Europe PMC の全文 XML）。
 - Barrett, L.F. & Simmons, W.K. (2015). Interoceptive predictions in the brain. *Nature Reviews Neuroscience* 16(7), 419–429. DOI: [10.1038/nrn3950](https://doi.org/10.1038/nrn3950)。PMC4731102（NCBI の全文 XML、著者稿）。
-- Craig, A.D. (2009). How do you feel — now? *Nature Reviews Neuroscience* 10(1), 59–70. DOI: [10.1038/nrn2555](https://doi.org/10.1038/nrn2555)。台帳に行がある（「自動では取れない」）。書誌だけ Crossref で確かめました。
 - 台帳は Seth & Friston 2016・Barrett & Simmons 2015 を台帳の「Craig 2009」の行の代わりとして notes に書きますが、行はありません（下の案）。
 
 **読んだ節**：Seth & Friston の要旨、「Interoceptive inference」（"there is a circular causality, where neuronally encoded predictions about bodily states engage autonomic reflexes ... while interoceptive signals inform and update these predictions"）、「Depression and fatigue」（"this process could set up a positive feedback loop ... At some point, the ensuing dyshomoeostasis will tip over into fatigue and sickness behaviour"）。Barrett & Simmons の「Interoceptive sensation is largely prediction」「Implications for illnesses」（"This prediction error may then be ignored"、"the system tips into depression"）。
 
-**照合の状態**：Seth & Friston 2016・Barrett & Simmons 2015 は本文照合済。Craig 2009 は未照合（書誌だけ）。
+**照合の状態**：Seth & Friston 2016・Barrett & Simmons 2015 は本文照合済。
 
 **対立・衝突・統合の読み**：原典では、予測と身体の信号は互いに直し合う循環で、片方だけが正しいとは書かれていません。うつの説明では、予測が誤差に勝ち続けることがかえって誤差を大きくし、ある点で別の状態に傾きます。Claude の読み替えでは、これは統合でなく、片方の勝利が暴走を経て固着に至る形です。傾く点が個人差で変わるという記述は、至るか至らないかの分かれ目の一つの例になります。
 
@@ -124,7 +121,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 
 **読んだ節**：「An internal model is predictive, not reactive」（"the brain prepares multiple competing simulations ... a brain uses pattern completion to decide among simulations and implement one of them"、"all classical theories of emotion are called into question"）、「The theory of constructed emotion」（"Once prediction error is minimized, a prediction becomes a perception or an experience"）。
 
-**照合の状態**：論文は本文照合済。書籍は未照合。
+**照合の状態**：論文は本文照合済。
 
 **対立・衝突・統合の読み**：原典に書いてあるのは、競合するシミュレーションの中から一つが選ばれること、選ばれた予測が誤差で補われること。Claude の読み替えでは、ここには片方の勝利（選ばれる）と、予測と入力の補い合い（誤差で直される）の二つが重なっています。どちらを渦に当てるかは定義待ち。
 
@@ -169,18 +166,17 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 - 日本語版 132 行「DMN が漂っている状態で活性化することから、場との対応が仮説として考えられます」：付け足し。DMN（Raichle et al. 2001）は Dehaene & Changeux の論の芯ではありません（低）。
 - 日本語版 128 行の統合情報理論（Tononi 2008）：未照合。似た論文の Tononi 2004は台帳にありますが、報告は 2008 を引いています。
 
-### 7. 夢（Hobson ら 2000 と Nir & Tononi 2010）
+### 7. 夢（Nir & Tononi 2010）
 
 **要旨（Nir & Tononi 2010）**：夢と覚醒の経験の似ている所と違う所を並べ、睡眠中の意識の水準を決めるもの、環境から切り離される理由、夢が知覚と想像のどちらに近いか、を論じる総説。夢は想像に近い、という証拠を挙げます。
 
 **一次情報**：
 
 - Nir, Y. & Tononi, G. (2010). Dreaming and the brain: from phenomenology to neurophysiology. *Trends in Cognitive Sciences* 14(2), 88–100. DOI: [10.1016/j.tics.2009.12.001](https://doi.org/10.1016/j.tics.2009.12.001)。PMC2814941（NCBI の全文 XML、著者稿）。台帳の「Hobson ら 2000」の行の notes に代わりとして書かれています。
-- Hobson, J.A., Pace-Schott, E.F. & Stickgold, R. (2000). Dreaming and the brain: toward a cognitive neuroscience of conscious states. *Behavioral and Brain Sciences* 23(6), 793–842. DOI: [10.1017/S0140525X00003976](https://doi.org/10.1017/S0140525X00003976)。台帳に行がある（「自動では取れない」）。書誌だけ Crossref で確かめました。
 
 **読んだ節**：「Phenomenology of dreams」の記憶の項（"a dream is not like an episode of life being 'replayed'"）、既定モードネットワークの項（"the putative antagonism between externally oriented cortical networks and internally oriented, default-mode networks"）、「Are dreams more like perception or imagination?」（Hobson の AIM モデルを、脳幹から生じる信号が視覚皮質を興奮させ、上位の領域が後でまとめる説として紹介。"it is possible that such a dichotomy is misguided, and dreams may be best conceptualized as global attractors"）。
 
-**照合の状態**：Nir & Tononi 2010 は本文照合済。Hobson 2000 は未照合。
+**照合の状態**：Nir & Tononi 2010 は本文照合済。
 
 **対立・衝突・統合の読み**：原典が書く対立は、外向きの網と内向きの網の拮抗（可能性として）と、夢の生まれ方をめぐる二説（Hobson の下からと Freud の上から）です。原典は二分を誤りかもしれないとし、多くの領域で同時に立ち上がる形を候補に挙げます。予測と誤差の話は、読んだ範囲には出てきません。
 
@@ -191,19 +187,17 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 - 日本語版 136 行「REM 睡眠中も予測的処理は作動し続け（Domhoff & Fox 2015）」：未照合。
 - 版の食い違い：日本語版 77 行「場・波・部分的対応」、プレゼン版 52 行「場・波・渦・強い対応」。
 
-### 8. ポリヴェーガル理論（Porges 2009・2011）
+### 8. ポリヴェーガル理論（Porges 2009）
 
 **要旨**：自律神経系には、系統発生の順に並ぶ三つの反応の系があります。社会的なやりとり（有髄の迷走神経）、動員（闘争・逃走、交感神経）、不動化（無髄の迷走神経）。新しい回路は古い回路を抑えており、新しい回路が働かなくなると古い回路が立ち上がります（Jackson の解体の原理）。危険の手がかりは、意識に上らずに判断されます（neuroception）。
 
 **一次情報**：
 
 - Porges, S.W. (2009). The polyvagal theory: new insights into adaptive reactions of the autonomic nervous system. *Cleveland Clinic Journal of Medicine* 76(Suppl 2), S86–S90. DOI: [10.3949/ccjm.76.s2.17](https://doi.org/10.3949/ccjm.76.s2.17)。PMC3108032（全文 XML、著者稿）。台帳に行がありません（下の案）。
-- Porges, S.W. (2011). *The Polyvagal Theory*. Norton. 台帳に行がある（「自動では取れない」、書籍）。
-- Grossman, P. & Taylor, E.W. (2007). Toward understanding respiratory sinus arrhythmia. *Biological Psychology* 74(2), 263–285. DOI: [10.1016/j.biopsycho.2005.11.014](https://doi.org/10.1016/j.biopsycho.2005.11.014)。書誌だけ Crossref で確かめました。
 
 **読んだ節**：「The polyvagal theory: three phylogenetic response systems」、「Consistency with Jacksonian dissolution」（"higher (ie, phylogenetically newer) neural circuits inhibit lower ... 'when the higher are suddenly rendered functionless, the lower rise in activity'"）、「Neuroception」（"if the environment is perceived as safe, inhibit the more primitive limbic structures that control fight, flight, or freeze behaviors"）。
 
-**照合の状態**：Porges 2009 は本文照合済。書籍（2011）と批判（Grossman & Taylor 2007）は未照合（書誌だけ）。理論の神経解剖の細部には争いがあり、研究の一線として扱います。
+**照合の状態**：Porges 2009 は本文照合済。理論の神経解剖の細部には争いがあり、研究の一線として扱います。
 
 **対立・衝突・統合の読み**：原典に書いてあるのは、三つの系が階層をなし、状況の判断で上下が入れ替わることです。Claude の読み替えでは、これは統合でなく片方の勝利の形で、脅威のもとで古い回路が勝つことも、安全のもとで新しい回路が勝つことも、どちらも適応の反応として過程の中に書かれています。節の見出しも「適応的・不適応的な生理状態」と並べています。
 
@@ -214,18 +208,17 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 - 日本語版 144 行の三つの系の並べ方は、Porges 2009 と一致。
 - 版の食い違い：日本語版 78 行「場・縁」、プレゼン版 53 行「場・波・縁・渦・束」。
 
-### 11. 同期による通信（Fries 2005・2015）
+### 11. 同期による通信（Fries 2015）
 
 **要旨（Fries 2015）**：活動している神経群は律動的に同期しやすいです。律動は短い興奮と長い抑制の繰り返しを作り、受け手の入力の利得を周期的に変えます。受け手の律動と位相の合った入力だけが強く通り、合わない入力は抑制で締め出されます。注意による選択はこの仕組みで実現される、という仮説。2005 年の初めの形（ゼロ位相の同期）は、のちの実験で改められました。
 
 **一次情報**：
 
 - Fries, P. (2015). Rhythms for cognition: communication through coherence. *Neuron* 88(1), 220–235. DOI: [10.1016/j.neuron.2015.09.034](https://doi.org/10.1016/j.neuron.2015.09.034)。PMC4605134（全文 XML、著者稿）。台帳の「Fries 2005」の行の notes に代わりとして書かれています。
-- Fries, P. (2005). A mechanism for cognitive dynamics: neuronal communication through neuronal coherence. *Trends in Cognitive Sciences* 9(10), 474–480. DOI: [10.1016/j.tics.2005.08.011](https://doi.org/10.1016/j.tics.2005.08.011)。台帳に行がある（「自動では取れない」）。
 
 **読んだ節**：「The essence of CTC」（"communication requires coherence"）、「Challenges for the original CTC hypothesis」（ゼロ位相の同期から向きのある同期への改め）、「Gamma-band coherence renders communication selective」（"two neuronal groups in a lower visual area compete to communicate with one target group"、"The ensuing inhibition essentially closes the door in front of other inputs"）、「Theta-rhythmic gamma-band synchronization implements attentional sampling」。
 
-**照合の状態**：Fries 2015 は本文照合済。Fries 2005、Canolty ら 2006、Yamamoto ら 2014 は未照合。同期と通信の因果は研究の一線。
+**照合の状態**：Fries 2015 は本文照合済。Canolty ら 2006、Yamamoto ら 2014 は未照合。同期と通信の因果は研究の一線。
 
 **対立・衝突・統合の読み**：原典に書いてあるのは、複数の入力群が一つの受け手を競い、位相の合った側が通り、ほかは抑制で締め出されることです。興奮と抑制の拮抗が律動そのものを作ります。Claude の読み替えでは、これは統合でなく片方の勝利で、勝ち負けは律動ごとに決まり直します。
 
@@ -234,62 +227,3 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D08-neuro
 - 日本語版 178 行・英語版 61 行「位相同期が縁、関係による選別」：未判定（定義待ち）。原典の芯は選別だが、その前にある競争（衝突）が報告に書かれていません（中）。
 - 日本語版 180 行「異なる物理量でありながら、『関係が構造を生む』という同じパターンが現れる点が重要」、日本語版 200 行「縁の多重実装」：言い過ぎ。STDP（結合の長期の変化）と CTC（その時々の通りやすさ）は変わるものが違い、「構造を生む」は CTC には当てはまりにくいです（中。Claude の読み替え）。
 - 版の食い違い：日本語版 81 行「波・縁」、プレゼン版 56 行「場・波・縁・渦・束」。
-
-### 本文を読めなかった論
-
-提唱者か同じ論の著者の本文に当たれなかった論です。一面の表には並べず、分野の論の数にも入れていません。書いてあるのは、読めた範囲（要旨・二次資料・権利の分からない写しの頁など）と、読めなかった理由です。本文を読めたら、表に戻します。
-
-#### 9. エナクティヴィズム（Varela, Thompson & Rosch 1991）
-
-**要旨**：認知は、あらかじめ与えられた世界を表すことでなく、身体を持つ生物と環境との構造的カップリングの歴史の中で世界が立ち現れること（enaction）とします。進化も最適な適応でなく、生存と生殖の制約に合うものが残る「自然の漂流」として書き直します。
-
-**一次情報**：Varela, F.J., Thompson, E. & Rosch, E. (1991). *The Embodied Mind*. MIT Press. ISBN 0-262-72021-3。台帳に行がある（「手元に保存した」、手元の PDF は心理学と共用）。台帳は、手元の PDF の出どころを「Monoskop 公開 PDF」と書く。Monoskop は利用者が文書を上げる置き場で、上げた人と権利は確かめていない。MIT Press の版は有料で、出版社・著者・大学の公開の版は見つからなかった（2026-11-09）。
-
-**読んだ頁**：p.186（"selection discards what is not compatible with survival and reproduction"）、p.187（"satisficing (taking a suboptimal solution that is satisfactory) rather than optimizing"）、p.188（自然の漂流の三つの条件）。手元の PDF の文字は画像から起こしたもので、pdftotext で読みました。頁は本の頁。
-
-**照合の状態**：未照合（上げた人の分からない写しで読んだ。上の頁）。2026-11-09 の一巡で、本文照合済から改めた（調べ方の計画と規約「規約で決めたこと」複雑系科学の行）。Thompson (2007)、Maturana & Varela (1980)、Allen & Friston (2018) は未照合（書籍と書誌だけ。書誌だけは Allen & Friston）。Allen & Friston は、書誌を Crossref で確かめました（*Synthese* 195(6), 2459–2482、DOI: [10.1007/s11229-016-1288-5](https://doi.org/10.1007/s11229-016-1288-5)）。
-
-**対立・衝突・統合の読み**：原典の対立は、生物の自己組織と、生存・生殖という制約です。合わないものは捨てられるが、選びは最適化でなく、続けられるものなら何でも通す広い濾し器として働きます（p.187）。Claude の読み替えでは、ここは制約という良いこと以外とのぶつかりを含んだまま、多様さが残る形で、衝突が過程の中にある論に当たります。
-
-**旧報告から変わったこと**：
-
-- 日本語版 154・156 行、プレゼン版 106 行「オートポイエーシスの『膜』（自己／非自己の境界）が縁」を、Varela ら 1991 の論として当てる：帰属違いの見込み。手元の PDF の本文を「membrane」で探すと、当たりがありませんでした（文字起こしの漏れの可能性は残ります）。膜の話は Maturana & Varela（1980）や Varela ら（1974）のオートポイエーシスの論で、1974 年の論文は手元に PDF があるが画像だけで文字が取れず、確かめていません（中）。
-- 日本語版 152 行「Allen & Friston（2018）により、自由エネルギー原理とエナクティヴィズムの理論的接続が示されています」：未照合。書誌は実在します。
-- 英語版 81 行「この枠組みは、欠損がまず身体で感じられるという主張の哲学的な地盤を与える」：付け足し（高。2 の 英語版 の項と同じ出どころ。退避版 337 行の「欠損は身体的プロセスなしには生じない」から）。
-
-#### 10. STDP（Markram ら 1997、Bi & Poo 1998）
-
-**要旨（Bi & Poo 1998 の要旨）**：培養した海馬のニューロンで、前後のニューロンの発火の相対的な時刻がシナプスの変化の向きと大きさを決めました。後ろのニューロンが前の活動の 20 ms 以内に後で発火すると長期増強、20 ms 以内に先に発火すると長期抑圧が起きました。有意な長期増強は、初めの強さが比較的低いシナプスでだけ起きました。
-
-**一次情報**：
-
-- Bi, G.-Q. & Poo, M.-M. (1998). Synaptic modifications in cultured hippocampal neurons: dependence on spike timing, synaptic strength, and postsynaptic cell type. *Journal of Neuroscience* 18(24), 10464–10472. DOI: [10.1523/JNEUROSCI.18-24-10464.1998](https://doi.org/10.1523/JNEUROSCI.18-24-10464.1998)。PMC6793365。NCBI からは要旨だけが取れました（本文は PDF だけで、出版社と PMC の PDF は自動取得の確認画面で取れませんでした）。台帳に行がありません（下の案）。
-- Markram, H., Lübke, J., Frotscher, M. & Sakmann, B. (1997). Regulation of synaptic efficacy by coincidence of postsynaptic APs and EPSPs. *Science* 275(5297), 213–215. DOI: [10.1126/science.275.5297.213](https://doi.org/10.1126/science.275.5297.213)。台帳に行がある（「自動では取れない」）。書誌だけ Crossref で確かめました。
-
-**照合の状態**：Bi & Poo 1998 は要旨照合済。Markram 1997 は未照合。STDP の現象そのものは教科書の記述として扱います。
-
-**対立・衝突・統合の読み**：要旨に書いてあるのは、時刻の順序で変化の向きが決まることと、初めの強さで増強の起きやすさが違うことです。前後の発火を「対立」と呼ぶのは Claude の読み替えで、原典は相関した発火の時刻の差として書きます。良い・悪いの区別は無く、増強も抑圧も同じ規則の二つの結果です。
-
-**旧報告から変わったこと**：
-
-- 日本語版 162・168 行「この時間窓はおよそ±20-40ミリ秒」：取り違え。Bi & Poo の要旨は「20 msec」の窓と書きます。±20-40 ms は調べた跡（phase6 の 150 行・215 行、phase7 の 44 行）に初めて出る数で、出典がありません。退避版 391 行は「〜数十ms」（高）。
-- 日本語版 168 行「差異が大きすぎると関係が成立しない（無関係）、差異が小さすぎると区別がつかない（場に留まる）という『縁の有限性』を具体的に示す事例」：取り違え（出典を主張と逆向きに当てている）。要旨は、20 ms 以内の時刻の差で変化が起きると書いており、差が小さいと変化しないとは書いていません。STDP の古典的な図では、差がゼロに近いほど変化が大きい、と記憶しています（未照合）。この読みは phase6 の 215 行の「仮説」が、本文で事例に格上げされたもの（高）。
-- 日本語版 170 行「シナプス・回路・行動の各スケールで同型的に現れるとされ」：未判定。出典は2026-02 の DRの「フラクタル注記」で、文献がありません（中）。
-- 要旨にある条件（初めの強さが低いシナプスでだけ増強、GABA 作動性の後ろのニューロンでは起きない）は、報告にありません。至るか至らないかの分かれ目として一面に入る材料です。
-
-#### 12. 神経雪崩とクリティカリティ（Beggs & Plenz 2003）
-
-**要旨**：ラットの皮質の培養と切片で、自発の活動が雪崩の式に従って広がりました。事象の大きさは指数 −3/2 のべき則に従い、分枝比は臨界値 1 に近いものでした。シミュレーションでは、分枝比がこの値のとき情報の伝達が最も良く、網の暴走も防がれました。臨界状態では、情報の伝達と網の安定という競合する要求が両方満たされえます。
-
-**一次情報**：Beggs, J.M. & Plenz, D. (2003). Neuronal avalanches in neocortical circuits. *Journal of Neuroscience* 23(35), 11167–11177. DOI: [10.1523/JNEUROSCI.23-35-11167.2003](https://doi.org/10.1523/JNEUROSCI.23-35-11167.2003)。PMC6741045。台帳に行がある（「取得先を確かめた」）。今回は要旨だけが取れました（本文の PDF は確認画面で取れませんでした）。
-
-**照合の状態**：要旨照合済。考察の「supercritical」の引用は精読ノート「Beggs & Plenz 2003」 69 行）だけで、原典で確かめていません。臨界性の主張は研究の一線（べき則の判定には統計の争いがある、と報告自身も書いています）。
-
-**対立・衝突・統合の読み**：原典は「競合する要求」（"the competing demands of information transmission and network stability"）と書きます。Claude の読み替えでは、分枝比 1 の近くは二つの要求が切り離されずに両方満たされる所で、1 を超えると暴走、下回ると消えます。至るか至らないかの分かれ目が数（分枝比）で書かれた例になります。
-
-**旧報告から変わったこと**：
-
-- 日本語版 184 行「べき則（指数が約-3/2）」「分枝比が臨界値1に近く」「情報伝達の最適化と活動の暴走抑制の両立」：一致（要旨）。
-- 日本語版 186・188 行「興奮と抑制が釣り合った状態が情報処理の最適条件」「安定すぎれば波が立たず、不安定すぎれば暴走します」：要旨は興奮と抑制の釣り合いを分枝比で書いており、「波が立たず」は 5段階の語での読み替えです（低）。
-- 日本語版 227〜232 行「神経雪崩とポリヴェーガル理論は、異なるスケールで同じ『場の条件』を記述」、日本語版 272 行「二つの独立した系統から…同じ結論が導かれました」：言い過ぎ。ポリヴェーガル理論の原典に、動的均衡や臨界の話はありません（Porges 2009 の読んだ範囲）。二つを結んだのは調べた跡（phase7 のパターン3）です（中）。
-- 版の食い違い：日本語版 82 行「場」、プレゼン版 57 行「場・波・縁・渦・束」、2026-02 の DRは縁（分枝）・渦（カスケード）・束（スケール不変性）まで当てています。
