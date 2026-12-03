@@ -1983,7 +1983,7 @@ Sources: (in Japanese) *Seisenban Nihon kokugo daijiten* and *Dejitaru Daijisen*
 
 <a id="ldd-development-name"></a>A name of the form "X-driven development" is usually the name of a development method, such as test-driven development. Then is Love-Driven Development also the name of a way of doing things?
 
-The name Love-Driven Development was given afterward to events encountered again and again ([background and history](#ldd-name)). The driving source is what I want to call Love, and people are inside it. On whether people place it first, pjdhiro says this.
+The name Love-Driven Development was given afterward to events encountered again and again ([background and history](#ldd-name)). The driving source is what I want to call Love, and people are inside it. The "driven" in a method's name says what the developer places first and proceeds from (in test-driven development, the tests are written before the program itself). Then do people place what they want to call Love first? pjdhiro sees it this way.
 
 <strong>pjdhiro's view (translated by Claude):</strong>You can't consciously, actively place it first, but sometimes it has already been placed first unconsciously, and from others' point of view, that is the person's own doing.
 
@@ -1995,7 +1995,7 @@ Test-driven development is a way of working in which test code is written before
 
 About this reading, pjdhiro says this of the "driven" in Love-Driven Development.
 
-<a id="ldd-drive-moon"></a><strong>pjdhiro's view (translated by Claude):</strong>The "driven" in Love-Driven Development does speak of what people place first. It's just that it can't be shown in symbols. It points to what lies ahead of people. All along. To the moon.
+<a id="ldd-drive-moon"></a><strong>pjdhiro's view (translated by Claude):</strong>The "driven" in Love-Driven Development, too, speaks of what people place at the very start. It's just that it can't be shown in symbols. It points to what lies ahead of people. All along. To the moon.
 
 (See also: [the finger pointing at the moon](#ldd-finger))
 
