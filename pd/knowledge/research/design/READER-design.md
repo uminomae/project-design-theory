@@ -96,13 +96,13 @@
 
 デザインがまだ無いものに向かう働きであることは、ブキャナンの論の芯にもあります。デザインの問題が定まらないのは、デザインには、デザインする人が構想するもののほかに、決まった対象が無いからだ、と彼は書いています。この論点は、デザインの研究者のリッテルと、都市計画の研究者のウェバーが、社会の計画（政策）の問題を「厄介な（wicked）」問題と呼んだことを受けています（「[プロジェクトデザイン概論](susumekata.html#ps-plan)」の章「計画とは」）。デザインする人は、まだ存在しない一つのものを構想し、計画することに関わる、と同じ論文の注は書いています。職業のデザイナーは、物を計画する力だけでなく、構想する力でも認められるべきだ、というのが、同じ頁の別の注の主張です。
 
-ブキャナンは、意思決定の研究者のサイモンが『システムの科学』で書いた、人間の固有の研究はデザインの科学だ、技術の教育の一部としてだけでなく、教養ある人すべての芯の学として、という一文も引いています。サイモンのデザインの定義そのものは、本文を確かめられていないので、このページでは引いていません。
+ブキャナンは、意思決定の研究者のサイモンが『システムの科学』で書いた、人間の固有の研究はデザインの科学だ、技術の教育の一部としてだけでなく、教養ある人すべての芯の学として、という一文も引いています。サイモン自身のデザインの定義は、次の章で見ます。
 
 日本の設計学の論は、🚧 工事中です。
 
 <details><summary>出典</summary>
 
-出典：Buchanan (1992) "Wicked Problems in Design Thinking", *Design Issues* 8(2):5–21（[DOI 10.2307/1511637](https://doi.org/10.2307/1511637)。[MIT の教員のページに置かれた誌面の写し](https://web.mit.edu/jrankin/www/engin_as_lib_art/Design_thinking.pdf)で本文を確認。p.5〔一つの定義では覆いきれないこと・職人の仕事から新しい教養へ〕、p.8〔「the plan, project, or working hypothesis which constitutes the "intention" in intentional operations」〕、pp.9–10〔四つの領域・「places of invention」〕、p.16〔「design has no special subject matter of its own apart from what a designer conceives it to be」〕、p.17 の注 42〔「conceiving and planning a particular that does not yet exist」〕と注 44〔「conceive products as well as plan them」〕、p.9 と注 11〔Simon の注の表記は 1968, p.83〕）。リッテルとウェバーの出典は「[プロジェクトデザイン概論](susumekata.html#ps-plan)」の章「計画とは」の出典による。
+出典：Buchanan (1992) "Wicked Problems in Design Thinking", *Design Issues* 8(2):5–21（[DOI 10.2307/1511637](https://doi.org/10.2307/1511637)。[MIT の教員のページに置かれた誌面の写し](https://web.mit.edu/jrankin/www/engin_as_lib_art/Design_thinking.pdf)で本文を確認。p.5〔一つの定義では覆いきれないこと・職人の仕事から新しい教養へ〕、p.8〔「the plan, project, or working hypothesis which constitutes the "intention" in intentional operations」〕、pp.9–10〔四つの領域・「places of invention」〕、p.16〔「design has no special subject matter of its own apart from what a designer conceives it to be」〕、p.17 の注 42〔「conceiving and planning a particular that does not yet exist」〕と注 44〔「conceive products as well as plan them」〕、p.9 と注 11〔Simon の注の表記は 1968, p.83。初版の刊行は 1969 年〕）。リッテルとウェバーの出典は「[プロジェクトデザイン概論](susumekata.html#ps-plan)」の章「計画とは」の出典による。
 
 </details>
 
@@ -126,11 +126,13 @@
 
 五つの流れは、どれも、デザインを、創る・省みる・問題を解く・意味をつかむ・意味を創る、という働きの側から書いています。見た目の形は、どの流れでも、芯の語に置かれていません。一方で、経営の側の語りのうち、IDEO の仕事のやり方から出た語りは、デザインを、段取りとして持ち運べるやり方の側に寄せて語ってきました。著者たちは、ボーランドとコロピーの語りを、段取りより考え方の構えの側に寄るものとして分けています。デザインを見た目の形だけに狭める読みと、段取りのパッケージだけに狭める読みは、向きは違っても、手前の働きの広さを落とす所が似ているのかもしれません。
 
-著者たちは、サイモンのデザインの定義として、今ある状態を、より好ましい状態へ変えること、という言い方を挙げています（著者たちは、サイモンの 1996 年の版の 4 ページからの引用としていますが、その頁にこの文はありません）。
+著者たちは、サイモンのデザインの定義として、今ある状態を、より好ましい状態へ変えること、という言い方を挙げています（著者たちは、サイモンの 1996 年の版の 4 ページからの引用としていますが、その頁にこの文はありません）。サイモン自身は、その版の 111 ページで、職業のデザイナーは技術者だけではない、今ある状況を、より好ましいものへ変えることを目指して、行為の道筋を考え出す人は、みなデザインしている、と書いています。
 
 <details><summary>出典</summary>
 
 出典：[Johansson-Sköldberg, Woodilla & Çetinkaya (2013)](https://doi.org/10.1111/caim.12023) "Design Thinking: Past, Present and Possible Futures", *Creativity and Innovation Management* 22(2):121–146（[教員のサイトに置かれた誌面の写し](https://www.punyamishra.com/wp-content/uploads/2018/08/Johansson-Sk%C3%B6ldberg_2013_DT_past_present_future.pdf)で本文を確認。p.121〔要旨：五つの流れは競い合わず並んで育ちうること・経営の語りは表面的で学問の根が浅く、デザイナーらしい考え方をほとんど引かないこと〕、p.122〔168 の文献〕、p.123〔二つの語りの定義。「a simplified version of 'designerly thinking'」〕、p.124〔五つの流れ・サイモンの定義の引用「the transformation of existing conditions into preferred ones」(Simon, 1996: 4)〕、p.128〔経営の側の三つの出どころ〕）。日本語の訳は Claude によります。
+
+出典：Simon (1996) *The Sciences of the Artificial*, 3rd ed., MIT Press（[コーネル大学の研究室（Architectural Robotics Lab）のサイトに置かれた写し](https://arl.human.cornell.edu/linked%20docs/Simon_Sciences_of_the_Artificial.pdf)で本文を確認。p.111〔「Everyone designs who devises courses of action aimed at changing existing situations into preferred ones.」〕、p.113〔初版の刊行は 1969 年〕、p.138〔人間の固有の研究はデザインの科学だ、の文。この版では「in large part」が付く〕）。日本語の訳は Claude によります。
 
 </details>
 
