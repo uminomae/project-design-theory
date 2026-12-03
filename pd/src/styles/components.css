@@ -253,7 +253,7 @@
     font-size: 0.9rem;
 }
 
-.site-search__how-pop ul {
+.site-search__how-pop :is(ul, ol) {
     padding-left: 1.2rem;
     margin: 0;
 }
@@ -264,7 +264,7 @@
     font-weight: 600;
 }
 
-.site-search__how-pop ul + p {
+.site-search__how-pop :is(ul, ol) + p {
     margin-top: 0.9rem;
 }
 
