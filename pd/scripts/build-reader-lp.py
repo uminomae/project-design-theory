@@ -1280,6 +1280,7 @@ def fold_sections(html: str) -> str:
 
 def collect_refs(html: str) -> str:
     """正本 MD で「出典：」段落の前に <!--REF:分野--> を置くと、巻末の <!--REFS--> に分野ごとに集める。
+    「出典」の畳みの中の「ベックの路線図：…」のような、題を付けた段落も、印を置けば集める（2026-12-04）。
 
     各行には出典が置かれた章（h2）へのリンクを付ける。章の中の出典はそのまま残す
     （#20「論文的な参照を見やすくしたい」）。<!--REFS--> が無いページは何もしない。
@@ -1291,7 +1292,7 @@ def collect_refs(html: str) -> str:
              for m in re.finditer(r'<h2 id="([^"]+)">(.*?)</h2>', html, flags=re.S)]
     groups: dict[str, list[str]] = {}
     # 英語版は「Sources: 」で始まる段落（2026-11-14・Love駆動開発の英語版）
-    for m in re.finditer(r"<!--REF:(.*?)-->\s*<p>(?:出典：|Sources: )(.*?)</p>", html, flags=re.S):
+    for m in re.finditer(r"<!--REF:(.*?)-->\s*<p>(?:出典：|Sources: )?(.*?)</p>", html, flags=re.S):
         before = [h for h in heads if h[0] < m.start()]
         where = ""
         if before:

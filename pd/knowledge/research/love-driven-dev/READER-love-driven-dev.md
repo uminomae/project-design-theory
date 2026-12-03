@@ -925,13 +925,21 @@ pjdhiro は、人の心について、こう見ています。
 
 原典を読むなら：フロイトの論文は、日本語訳が『フロイト全集 14』（岩波書店、2010）に「無意識」の題で入っています（[CiNii Books](https://ci.nii.ac.jp/ncid/BB03371699)）。ユングの論文は、Project Gutenberg の英訳の第 5 節から読めます。のちに書き改められた版（*Über die Psychologie des Unbewussten*）の日本語訳は、『無意識の心理』（高橋義孝訳、人文書院）です（[CiNii Books](https://ci.nii.ac.jp/ncid/BB24397125)）。
 
+<!--REF:心理学-->
+
 出典：章の終わりの夢の段＝Freud (1900) [*Die Traumdeutung*](https://archive.org/details/Freud_1900_Die_Traumdeutung_k), Leipzig und Wien: Franz Deuticke（本文照合済。独語の初版を読んだ。自分の夢を材料にすることと自己分析は第 2 章 p.71、最初の夢の意味が見えてきたことと、中身は願望の充足・動機は願望は p.82。写しは、[Internet Archive にある国際精神分析大学ベルリンのコレクション](https://archive.org/details/Freud_1900_Die_Traumdeutung_k)）／Jung "The Psychology of Dreams"（Dora Hecht 訳。1914 年のベルンの医学会のために準備され、戦争で会が延びた講演）, *Collected Papers on Analytical Psychology*, 2nd ed., London: Baillière, Tindall and Cox, 1920, 第 12 章 pp.299–311（本文照合済（訳）。たまたま起きたように見えることは p.299、無意識の補う働きと、頭で理解しなくても影響を受けることは p.307。写しは [Internet Archive の Universal Library の版](https://archive.org/details/CollectedPapersOnAnalyticalPsychology)）。
+
+<!--REF:心理学-->
 
 出典：コラム「夢は、どう研究されてきたか」＝Jung (1917) "The Psychology of the Unconscious Processes"（Dora Hecht 訳）, *Collected Papers on Analytical Psychology*, 2nd ed., 1920（本文照合済（訳）。集合的な像を個人のことに引き戻すのは適さないことと、蟹の夢は pp.417–418、蟹を、外の対象に当てて読む分析では汲み尽くせない無意識の中身と読むことは p.435、英雄の神話と「民族の夢」は pp.436–437。写しは章の頭と同じ [Internet Archive の Universal Library の版](https://archive.org/details/CollectedPapersOnAnalyticalPsychology)）／[Siclari et al. (2017)](https://doi.org/10.1038/nn.4545) "The neural correlates of dreaming", *Nature Neuroscience* 20(6):872–878（本文照合済。[PMC5462120](https://pmc.ncbi.nlm.nih.gov/articles/PMC5462120/) の著者稿。レム睡眠と結びつけられてきたこととレム睡眠でない眠りの夢・後ろの側の領域・その場で当てたことは要旨、起こして聞いた三つの答えは結果の節の頭、別の 7 人で当てた割合 87% は三つ目の実験の節）／[Konkoly et al. (2021)](https://doi.org/10.1016/j.cub.2021.01.026) "Real-time dialogue between experimenters and dreamers during REM sleep", *Current Biology* 31(7):1417–1427.e6（本文照合済。[PMC8162929](https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/) の著者稿。起きてからの報告のゆがみと忘れ・36 人・6 人で 29 回・四つの研究室は要旨、合図で確かめられた明晰夢のあいだの 158 回のうち 18.4% は結果の節）。
 
 原典を読むなら：『夢解釈』の初版の日本語訳は、『夢解釈　初版』上・下（金関猛訳、中央公論新社、2012）です（[CiNii Books](https://ci.nii.ac.jp/ncid/BB09485996)）。
 
+<!--REF:心理学-->
+
 出典：章の頭のスティーヴンソンの随筆＝Stevenson (1888) "A Chapter on Dreams", *Scribner's Magazine* 3(1):122–128（本文照合済。初出の誌面を読んだ。写しは [Internet Archive にある 1888 年 1 月号](https://archive.org/details/sim_scribners-magazine_1888-01_3_1)。のちに *Across the Plains*（1892）に収められた。頁は、同じ文を照らした [Biographical Edition（Scribner、1905 年の版権）](https://archive.org/details/acrossplainswith00stevuoft) のもので、連載のように語り、行き先を知らせないことと、彼らは誰か・夢を見ているのは誰かの問いは pp.224–225、夢を見ているのは自分で、起きているときにも手を貸していることは p.225、残りは起きたまま意識して作ったが、その多くに小さな人たちのやり方が見えることは p.228、二日頭を絞って二晩めに窓の場面と姿を変える場面を夢に見たことは pp.227–228。パブリックドメイン）。
+
+<!--REF:心理学-->
 
 出典：第四部の頭の、Love と信頼・安心を重ねて書いてきた研究の段＝[Plutchik (2001)](https://kli.ac.at/webroot/files/file/Evolution%20%26%20Cognition/2001%207-2.pdf) "Integration, differentiation, and derivatives of emotion", *Evolution and Cognition* 7(2):114–125（本文照合済。喜びと受容の混ざりは愛 p.118 の図 2、混ざりの表 p.119 の表 3、受容から派生した「信頼する」は p.123 の表 5。くわしくは「[信頼は、感情の中で、どこにあるのか](#ldd-emotion)」の章）／Bowlby (1958) "The nature of the child's tie to his mother", *International Journal of Psycho-Analysis* 39:350–373（本文照合済。[Stony Brook 大学の愛着研究のサイトにある組み直しの写し](https://psychology.psy.sunysb.edu/attachment/online/Bowlby_1958_childs%20tie.pdf)）／[Fisher (1998)](https://doi.org/10.1007/s12110-998-1010-5) "Lust, attraction, and attachment in mammalian reproduction", *Human Nature* 9(1):23–52（本文照合済。pp.23–24。[著者のサイトの PDF](https://helenfisher.com/downloads/articles/10lustattraction.pdf)。三つの系は本文で仮説として出されている）／[Acevedo, Aron, Fisher & Brown (2012)](https://doi.org/10.1093/scan/nsq092) "Neural correlates of long-term intense romantic love", *Social Cognitive and Affective Neuroscience* 7(2):145–159（本文照合済。[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3277362/)。強い恋を自己申告した人だけを選んだ研究）／Fredrickson (2016) "Love: Positivity resonance as a fresh, evidence-based perspective on an age-old topic"（本文照合済。[著者の研究室のサイトにある、刊行前の原稿](https://peplab.web.unc.edu/wp-content/uploads/sites/18901/2019/06/Fredrickson2016ChapteronLoveforHandbookofEmotions.pdf)。「愛している」が指すものと、積み重ねでできる思い・絆・親しさ・約束は p.3）。ボウルビィ・フィッシャー・アセベドらの三つは、独立ページ「[Love とは、どう言われてきたか](love-history.html#愛着--ボウルビィ1958-年)」の表にも並べています。
 
@@ -961,9 +969,15 @@ pjdhiro は、人の心について、こう見ています。
 
 出典：Freud (1912) "Zur Dynamik der Übertragung", *Zentralblatt für Psychoanalyse* [2(4):167–173](https://archive.org/details/zb219124)（本文照合済。型と刷り直し p.167、期待を帯びた思い描きと父の像 p.168、共感（Sympathie）・友情・信頼の結びつき p.171、陽性と陰性・両価性 pp.171–172）／Freud (1915) "Bemerkungen über die Übertragungsliebe", *Internationale Zeitschrift für ärztliche Psychoanalyse* [3(1):1–11](https://archive.org/details/z319151)（本文照合済。子どもの頃の手本をくり返さない恋は無い p.8、本物の恋ではないとは言えない p.9）。どちらも、Internet Archive にある国際精神分析大学ベルリンのコレクションの写し（パブリックドメインの表示）の文字で読んだ。
 
+<!--REF:心理学-->
+
 出典：Klein (1946) "Notes on some schizoid mechanisms", *International Journal of Psycho-Analysis* [27:99–110](https://pep-web.org/browse/document/IJP.027.0099A)（PEP-Web の記録・本文は有料。本文照合済。良い乳房と悪い乳房、愛と憎しみの分かれ目 p.99、分析から推し量った仮説だという断り p.99、満たされているときと満たされないとき・空想の中で分ける・良い面を大きくして迫害の恐れから守る p.101、理想化された対象へ逃げ込む p.103。読んだ写しは、上げた人と権利が確かめられないので、リンクを張りません（Internet Archive の走査））。
 
+<!--REF:心理学-->
+
 出典：Jung (1917) "The Psychology of the Unconscious Processes"（Dora Hecht 訳）, *Collected Papers on Analytical Psychology*, 2nd ed., London: Baillière, Tindall and Cox, 1920, pp.354–444（本文照合済（訳）。親の権威の代わり p.408、父の像 p.409、原初の像 p.410、周りの人への持ち上げと見下し pp.432–433。写しは [Internet Archive の Universal Library の版](https://archive.org/details/CollectedPapersOnAnalyticalPsychology)。訳者名は 1922 年刷の写しでも確かめた）／Jung (1919) "Instinct and the Unconscious", *British Journal of Psychology* 10(1):15–23, [doi:10.1111/j.2044-8295.1919.tb00003.x](https://doi.org/10.1111/j.2044-8295.1919.tb00003.x)（本文照合済。元型と集合的無意識 p.19、アウグスティヌスから取った語 p.21。写しは Zenodo にあるパブリックドメインの版。リンク先は確かめ直している途中で、いまは出版社の DOI のリンクだけを張っています）。
+
+<!--REF:心理学-->
 
 出典：章の頭のベルリオーズ＝Berlioz, *Mémoires de Hector Berlioz*, Paris: Michel Lévy frères, 1870, 第 18 章（本文照合済。仏語の最初の公刊の版を読んだ。章の見出し「シェイクスピアの出現。スミスソン嬢。死ぬほどの恋」と、オデオン座の『ハムレット』でオフィーリア役のスミスソンを見たこと・五年後に妻になったこと・彼女の演技の効果はシェイクスピアの衝撃にしか比べられないことは p.65、翌日に『ロミオとジュリエット』の上演が告げられ、その第三幕で「ああ、私はもうだめだ」と思ったこと・英語をひと言も知らず仏訳の霧ごしにしか見えていなかったことは p.67。写しは、[Internet Archive にあるオタワ大学の蔵書の版](https://archive.org/details/mmoiresdehecto00berl)。パブリックドメイン）。
 
@@ -993,7 +1007,11 @@ pjdhiro は、こうした動きの出方と性格の関係を、自分の用語
 
 出典：章の頭の、性格についての pjdhiro の見方＝pjdhiro「用語: その他」の「性格」の項（[uminomae.github.io/pjdhiro/word-other/](https://uminomae.github.io/pjdhiro/word-other/)）。
 
+<!--REF:心理学-->
+
 出典：章の頭の寓話＝イソップ「狐と葡萄（Ἀλώπηξ καὶ βότρυς）」、Chambry 校訂 *Ésope, Fables*, Paris: Les Belles Lettres, 1927, 第 32 話（本文照合済。腹をすかせた狐・届かない・去りぎわに自分に向かって「熟れていない（ὄμφακές εἰσιν）」と言う・結びの、力が足りずに果たせない人が時のせいにする、は pp.17–18。写しは [Wikisource のギリシア語版](https://el.wikisource.org/wiki/Αισώπου_Μύθοι/Αλώπηξ_και_βότρυς)）／英訳 Townsend, *Three Hundred Æsop's Fables*, London: George Routledge and Sons, 1887, p.128（本文照合済（訳）。「beguiling herself of her disappointment」。写しは [Wikisource の英語版](https://en.wikisource.org/wiki/Three_Hundred_Æsop%27s_Fables/The_Fox_and_the_Grapes)）。
+
+<!--REF:心理学-->
 
 出典：[Vaillant (2011)](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant) "Involuntary coping mechanisms: a psychodynamic perspective", *Dialogues in Clinical Neuroscience* 13(3):366（本文照合済。[PMC3182012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3182012/) の全文。不随意の対処・熱のたとえ・孫の例・フロイト 1894 年は冒頭の節「What are involuntary coping mechanisms?」、六つの性質・四つの水準・三つの道・成人発達研究は「Classification of defenses」の節。pp.366–370）。
 
@@ -1033,7 +1051,11 @@ pjdhiro は、守りをゆるめる、包み込むようなことの例として
 
 出典：章の頭の寓話＝イソップ「北風と太陽」、英訳 Townsend, *Three Hundred Æsop's Fables*, London: George Routledge and Sons, 1887, pp.154–155（本文照合済（訳）。北風が強く吹くほど旅人はマントを固く巻きつけ、太陽が照らすと自分から脱いだ。写しは [Wikisource の英語版](https://en.wikisource.org/wiki/Three_Hundred_Æsop%27s_Fables/The_North_Wind_and_the_Sun)）。
 
+<!--REF:心理学-->
+
 出典：章の頭の研究＝ミラーらの 1993 年の研究を、著者のミラー自身が書いた次の二つの本文で読んだ。Miller & Rose (2009) "Toward a theory of motivational interviewing", *American Psychologist* 64(6):527–537, [doi:10.1037/a0016830](https://doi.org/10.1037/a0016830)（本文照合済。[PMC2759607](https://pmc.ncbi.nlm.nih.gov/articles/PMC2759607/) の著者原稿。調べた結果を返す面接の二つの型・聞く型で抵抗がおよそ半分、は節「MI Plus Assessment Feedback: The Drinker's Check-Up」のあとの節）／Miller (1995) *Motivational Enhancement Therapy with Drug Abusers*, Albuquerque: CASAA, University of New Mexico（本文照合済。米国立薬物乱用研究所の助成で作られたパブリックドメインの手引き。1993 年の研究で、突きつける型の組で抵抗が多かったこと、抵抗を性格の印と見る通念との対比は p.16、ロジャーズが共感の語に聞き返しの聞き方の意味を与えたこと・積極的傾聴とも呼ばれること・抵抗を呼びにくいことは p.10。写しは [CASAA の PDF](https://casaa.unm.edu/assets/docs/metmanual.pdf)）。
+
+<!--REF:心理学-->
 
 出典：Winnicott (1960) "The theory of the parent-infant relationship", *International Journal of Psycho-Analysis* 41:585–595（本文照合済。分析者のあてにできる感じは p.585、「赤ん坊というものはいない」・乳児と世話のまとまり・依存の語の意味は p.586、絶対的な依存から相対的な依存を経て独立へ、は p.588、抱えることの定義は p.589、依存の三つは pp.589–590、抱える環境の働きは p.590、あてにできるが機械のようにではない・愛を示す形・指導だけではほどよい世話にならない、は p.591、乳児の自我の強さは p.594 の要約。写しは、西ベンガル州政府の教育研究訓練評議会が走査した[同じ巻](https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960)を、公開資料の団体 Servants of Knowledge が Internet Archive に上げたもの。権利は確かめていない）。
 
@@ -1074,6 +1096,8 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 <!--REF:心理学-->
 
 出典：Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version, revised Dec. 2013（本文照合済。頁は刷りの頁。防衛の総論（逃げる・闘う・固まる反射と心の防衛、意味づけが乱されたときの否認、脅威が大きいほど今の見方を固めること、段階が後になるほど防衛的な動きの必要が減ることは p.9。不適応や病理がどの時期にも起きうることは p.10）、自己保護 p.27、順応 p.34、専門家 pp.39–40、達成者 pp.49–50、多元 pp.53・58–59、戦略家 pp.71–72、構成への気づき pp.84–85、概念との関係が段階で違う p.10、文章完成法 p.10。読んだ写しは、著者のサイト cook-greuter.com が公開していた PDF の、[Wayback Machine による 2021 年 10 月 28 日の保存](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)）／O'Fallon (2020) "[States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf)", *Integral Review* 16(1)（本文照合済。段階を視点として定義する三つの問い p.18、一時的な状態と段階の区別 p.22、各段階の定義 pp.28–29）。
+
+<!--REF:心理学-->
 
 出典：章の頭の乳児の育ち＝Bowlby (1958) "The nature of the child's tie to his mother", *International Journal of Psycho-Analysis* 39:350–373（本文照合済。[Stony Brook 大学の愛着研究のサイトにある組み直しの写し](https://psychology.psy.sunysb.edu/attachment/online/Bowlby_1958_childs%20tie.pdf)で読んだ。写しには誌面の頁が無いので、写しの枚数で示す。六か月ころからの中間の時期に、見知らぬ人を怖がって避け、母親へはっきり向くこと〔スピッツ 1946 ほかの研究〕は 11 枚目、六週ころから顔を見るとよく笑い、目を二つ描いた程度のお面にも笑うこと〔スピッツとウルフ 1946・アーレンス〕は 12 枚目）。
 
@@ -1170,6 +1194,8 @@ pjdhiro は、信頼という語を何に当てているかを、こう言って
 出典：ストックデールの話＝Collins (2001) *Good to Great*, HarperBusiness（邦訳『ビジョナリー・カンパニー2 飛躍の法則』）の第 4 章。コリンズのウェブサイトの頁「[The Stockdale Paradox](https://www.jimcollins.com/concepts/Stockdale-Concept.html)」で、収容の年・楽観していた人たちとクリスマス・復活祭・感謝祭・信念と現実の直視のくだりを照合した。
 
 出典：期待と信頼の軸＝「意識とは」の作業ノート「[信頼とは何か — 軸による多元的記述](https://github.com/uminomae/project-design-theory/blob/main/as/knowledge/concepts/CN-006_trust-analysis-axes.md)」。
+
+<!--REF:心理学-->
 
 出典：新田信也のウェブサイト「精神分析統合理論」の頁「[価値観を生み出す精神力動](https://www.seishin-bunseki.jp/category/2122026.html)」（期待〔当て〕と依存型病的同一化。節「信仰の価値観」）・「[様々な人格傾向の精神力動](https://www.seishin-bunseki.jp/category/2103476.html)」（強迫の源は期待。節「様々な強迫」）・「[尊敬の精神分析学](https://www.seishin-bunseki.jp/category/2114846.html)」（信頼は助け合う関係から生まれる。節「失われつつある尊敬」）・「[情動と精神分析](https://www.seishin-bunseki.jp/category/2102846.html)」（救いの環・情動認知と情動認識・脆さを支持されて湧く信頼）（本文照合済。著者本人のサイト）。「期待は悪である」と本に書かれていることは、同じサイトの「[心の理解度チェック（Ⅰ）](https://www.seishin-bunseki.jp/category/1201054.html)」の問 35 で確かめた。
 
@@ -1289,9 +1315,13 @@ Brosschot、Verkuil、Thayer（2018 年）は、ストレスの反応を、い�
 
 出典：否認がかなり頻繁に見られるという pjdhiro の見方＝Love駆動開発の発言集（[pd/knowledge/research/love-driven-dev/README.md](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/README.md)）の 2026-11-17 の「信仰は足場、見せたいのは否認」の項（この章の頭の例を直したときに「信仰というのはわかりやすい足場なだけで、本当は防衛機制を出したいから。否認はかなり頻繁に見られる。」）。
 
+<!--REF:心理学-->
+
 出典：章の頭のキャンピングの言葉＝どちらも、キャンピングが率いた Family Radio のサイトに載った文で、Wayback Machine の保存で読んだ（本文照合済）。2011 年 11 月の「A Message from Mr. Camping」（[2011 年 11 月 22 日の保存](https://web.archive.org/web/20111122212540/http://www.familyradio.com/announcement.html)。5 月 21 日と 10 月 21 日は聖書の暦でとても大切な日だと結論した・神がその日へ導いたが、すっかり分からせてはくれなかった・その日の正しい意味を少しも分かっていなかった・聖書の暦が間違っているとは思わない〔"We do not believe the Biblical calendar is incorrect."〕）／2012 年 3 月の「An Important Letter from Mr. Camping」（[2012 年 3 月 10 日の保存](https://web.archive.org/web/20120310220717/http://www.familyradio.com:80/announcement2.html)。5 月 21 日の呼びかけが世界に届いたこと・時を誤ったと認める〔"we humbly acknowledge we were wrong about the timing"〕・聖書が 5 月 21 日のキリストの再臨と信者の引き上げを約束すると言い張ったこと・それを誤った罪のある言葉と呼ぶこと〔"this incorrect and sinful statement"〕）。
 
 前の版で章の頭に置いていた、フェスティンガーらの『予言がはずれるとき』（1956）の、予言が外れた朝から、集まりがそれまで避けていた報道に自分から働きかけ、教えを広め始めたという記述は、保管資料をもとに、集まりは外れる前から広めていて、外れたあとはすぐ信じるのをやめていた、と示す論文が出たので外した（Kelly (2025) "Debunking 'When Prophecy Fails'", *Journal of the History of the Behavioral Sciences* 62:e70043, [doi:10.1002/jhbs.70043](https://doi.org/10.1002/jhbs.70043)。本文照合済。外れる前から広めていたことは節 3「Behavior Before the Prophecy Failed」、中心の女性が信じたことを取り下げ、ほかの人も広めるのを断ったことは節 5「Behavior After the Prophecy」の 5.1・5.2）。
+
+<!--REF:心理学-->
 
 出典：Freud (1927) *Die Zukunft einer Illusion*, Internationaler Psychoanalytischer Verlag（本文照合済。[初版の写真版](https://archive.org/details/Freud_1927_Die_Zukunft_einer_Illusion_k)で、Internet Archive にある国際精神分析大学ベルリンのコレクション。作品はパブリックドメイン。宗教の考えを経験の沈殿でも考えの結果でもないとする箇所と、寄る辺なさと父の箇所は p.47、錯覚と誤りの例は p.48、錯覚の定め方は pp.49–50、証明も反証もできない箇所は p.50、宗教を父との関係から来る人類全体の強迫神経症にたとえることは p.79、願いの錯覚と現実の否認、このたとえで宗教が言い尽くされないことは p.80。寄る辺なさと愛による守り・より力のある父は p.47）。
 
@@ -1329,6 +1359,8 @@ pjdhiro は、創造の五段階を図にしたページで、この動きを、
 
 出典：章の頭の pjdhiro の見方の二つは、2026-11-14 の言葉。一つめの「野中の3つの過剰」は、野中郁次郎 (2019)「共感の経営によって集合イノベーションを起こせ」（巻頭言）『研究 技術 計画』[34(1):2–3](https://doi.org/10.20801/jsrpim.34.1_2)（本文照合済。p.2 に、ここしばらく日本は「オーバー・プラニング（過剰計画），オーバー・アナリシス（過剰分析），オーバー・ガバナンス（過剰統治）という 3 つの過剰」に苦しんでいて、サイエンス偏重の経営に走った結果、日本企業のイノベーション創出力が劣化しつつある、とある）と、野中郁次郎・沼上幹の対談（2021-11-05。『生産性新聞』2021-12-05 号）の野中の文「[マネジメントの軸足は人間らしさへ](https://www.k-academy.jp/president_dialogue/)」（本文照合済。経営アカデミーのページ。日本の国際競争力が下がった背景に「オーバー・プランニング（過剰計画）」「オーバー・コンプライアンス（過剰規制）」「オーバー・アナリシス（過剰分析）」の三つの過剰があり、人間は未来に向かって意味づけと価値づけを探求する創造的主体だという視点が欠けていたために招いたのではないか、と書く）。三つめの語は、2019 年はガバナンス（過剰統治）、2021 年はコンプライアンス（過剰規制）。元になった「「良い」の自滅」の項は、pjdhiro「[対話：創造とは](https://uminomae.github.io/pjdhiro/dialogueCreation/)」（「特に注意したい現象」の「波」の項）／Freud (1914) "Zur Einführung des Narzißmus"（[Internet Archive にある 1924 年の Internationaler Psychoanalytischer Verlag の版](https://archive.org/details/Freud_1924_Narzissmus_k) で本文照合済。独語の原文を読んだ。理想化を、対象がその性質を変えずに大きくされ、心の中で高められる過程とする箇所は第 III 節）／Klein (1946) "Notes on some schizoid mechanisms", *International Journal of Psycho-Analysis* [27:99–110](https://pep-web.org/browse/document/IJP.027.0099A)（PEP-Web の記録・本文は有料。本文照合済。対象を良い面と悪い面に分けることに理想化が結びつき、理想化は迫害されるおそれと一組だとすることは p.101、良い対象を理想化する傾向と、内なる理想化された対象への逃げ込みは p.103、愛する面と憎む面が離れていないと感じられること・失う恐れ・罪の感じ・喪に近い状態・償いの動き・分ける動きが形を変えて残り、不安の場面がくり返し経験されること・不安が弱まると理想化も恐ろしさも少なくなることは p.105、分ける機制と防衛が正常な発達の一部で、のちの病の土台にもなることは p.109。読んだ写しは、上げた人と権利が確かめられないので、リンクを張りません（Internet Archive の走査））／良い結果だけ・良いも悪いもの軸＝「意識とは」の作業ノート「[信頼とは何か — 軸による多元的記述](https://github.com/uminomae/project-design-theory/blob/main/as/knowledge/concepts/CN-006_trust-analysis-axes.md)」。
 
+<!--REF:心理学-->
+
 出典：章の頭の『オセロー』＝Shakespeare, *Othello*, 第 3 幕第 3 場（本文照合済。英語の原文を読んだ。「おまえを愛さなくなったら、また混沌が来る」〔“when I love thee not, / Chaos is come again”〕は、デズデモーナとエミーリアが退場した直後のオセローの台詞。オセローが押しのけて落ちたハンカチをエミーリアが拾ってイアーゴーに渡し、イアーゴーがキャシオーの宿に落としておこうと決め、嫉妬する者には空気のように軽いつまらぬものも聖書の証しのように強い証拠になる、と独り言を言うこと、キャシオーがハンカチでひげを拭くのを見たというイアーゴーの話、「愛はすべて天へ吹き飛ばした」と黒い復讐を呼ぶ台詞は、どれもこの場。読んだ写しは、[MIT の The Complete Works of William Shakespeare の第 3 幕第 3 場](https://shakespeare.mit.edu/othello/othello.3.3.html)。パブリックドメイン）。オセローがデズデモーナを手にかけるのは第 5 幕第 2 場。
 
 原典を読むなら：クラインの論文は、『メラニー・クライン著作集 4　妄想的・分裂的世界』（誠信書房、1985）に「分裂的機制についての覚書」の題で入っています（[CiNii Books](https://ci.nii.ac.jp/ncid/BN00630900)）。
@@ -1365,7 +1397,11 @@ pjdhiro は、創造の五段階を図にしたページで、この動きを、
 
 出典：Winnicott (1960) "The theory of the parent-infant relationship", *International Journal of Psycho-Analysis* 41:585–595（本文照合済。分析者のあてにできる感じは p.585、「赤ん坊というものはいない」・乳児と世話のまとまり・依存の語の意味は p.586、絶対的な依存から相対的な依存を経て独立へ、は p.588、抱えることの定義は p.589、依存の三つは pp.589–590、抱える環境の働きは p.590、あてにできるが機械のようにではない・愛を示す形・指導だけではほどよい世話にならない、は p.591、乳児の自我の強さは p.594 の要約。写しは、西ベンガル州政府の教育研究訓練評議会が走査した[同じ巻](https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960)を、公開資料の団体 Servants of Knowledge が Internet Archive に上げたもの。権利は確かめていない）。
 
+<!--REF:心理学-->
+
 出典：[Maslow (1943)](https://doi.org/10.1037/h0054346) "A theory of human motivation", *Psychological Review* 50(4):370–396（本文照合済。[York University の Classics in the History of Psychology の HTML](http://psychclassics.yorku.ca/Maslow/motivation.htm)（原典の頁番号つき）。安全の欲求は pp.376–380、決まった流れと予測できる世界は p.377、拒まれた子が憎む親にしがみつくことは p.378、健康な大人では満たされていることは pp.378–379、慣れたものの好み・保障と保険は p.379、守ってくれる人・頼れる強い人を探すことは pp.379–380、所属と愛の欲求と、与えることと受け取ることは pp.380–381、同時に部分的に満たされることは pp.388–389）。
+
+<!--REF:心理学-->
 
 出典：章の頭の子猿＝[Harlow (1958)](https://doi.org/10.1037/h0047884) "The nature of love", *American Psychologist* 13(12):673–685（本文照合済。読んだ写しは、[Classics in the History of Psychology（ヨーク大学）の本文](http://psychclassics.yorku.ca/Harlow/love.htm)で、誌面の頁は無い。布でくるんだ代わりの母は、二つの代わりの母の節、知らない部屋〔open-field test〕で布の母を拠り所にして物を調べに出ては戻ること、いないと固まってうずくまり、声・揺れ・指しゃぶりが急に増えたことは、安心の拠り所を述べた節）。
 
@@ -1392,6 +1428,8 @@ pjdhiro は、創造の五段階を図にしたページで、この動きを、
 <!--REF:心理学-->
 
 出典：章の頭の写真の実験＝[Eisenberger, Master, Inagaki, Taylor, Shirinyan, Lieberman & Naliboff (2011)](https://doi.org/10.1073/pnas.1108239108) "Attachment figures activate a safety signal-related neural region and reduce pain experience", *PNAS* 108(28):11721–11726（本文照合済。[UCLA の研究所のサイトにある PDF](https://teams.semel.ucla.edu/sites/default/files/publications/June%202011%20-%20Attachment%20figures%20activate%20a%20safety%20signal-related%20neural%20region%20and%20reduce%20pain%20experience..pdf)で読んだ。長く付き合っている女性・相手と知らない人と物の写真・腹内側前頭前野〔VMPFC〕を安全の合図にかかわる領域として見たことは要旨 p.11721、相手の写真で痛みの報告が下がったこと・痛みにかかわる領域〔背側前帯状皮質・前島〕の動きが小さくなったこと・付き合った年数が長いほど VMPFC が強く動いたこと〔r = 0.43〕は p.11723、長い相手は年月のあいだに関与とそばにいることの証しを重ねてきたので、より強い安全の合図になるのだろう、という著者の考えは p.11724、二十一人が手順を終え、終わるまでに別れた四人を除いた十七人・付き合った長さは平均 3.52 年〔9 か月から 13 年〕・三人が結婚していたことは p.11725 の「Methods」、支えの評定が高い人を選んだことは p.11723 の注、前の研究〔マスターら 2009〕を確かめ直したことは p.11723）。
+
+<!--REF:心理学-->
 
 出典：[Ainsworth & Bowlby (1991)](https://doi.org/10.1037/0003-066X.46.4.333) "An ethological approach to personality development", *American Psychologist* 46(4):333–341（ストーニーブルック大学の愛着研究のサイトにあった[打ち直しの写しの Wayback の記録](https://web.archive.org/web/20050514233234/http://www.psychology.sunysb.edu:80/attachment/online/ainsworth_bowlby_1991.pdf)（2005 年 5 月 14 日）で本文照合済。頁は写しの頁。安全基地 pp.2・6、愛着の行動の働き p.5、再会の振る舞い p.7、内的作業モデル pp.7–8、不安定な型の二つ p.8、関係への見込み p.9）。
 
@@ -1449,9 +1487,15 @@ pjdhiro は、創造の五段階を図にしたページで、この動きを、
 
 出典：Plutchik (2001) "Integration, differentiation, and derivatives of emotion", *Evolution and Cognition* 7(2):114–125（[コンラート・ローレンツ研究所が公開している号の PDF](https://kli.ac.at/webroot/files/file/Evolution%20%26%20Cognition/2001%207-2.pdf) で本文照合済。円錐の模型と反対の感情 pp.117–118、喜びと受容の混ざりは愛 p.118、混ざりの表 p.119（驚きと悲しみの混ざりは、図 2 では disappointment〔失望〕。描き直しの図の「不承認」は、ウィキペディア日本語版の図の訳語）、感情と性格の語 p.119、適応の元の形の表 p.117、感情の一続きの表 p.121、派生の表 p.123、言い表しにくさ p.114、混ざりと葛藤 p.123）。
 
+<!--REF:心理学-->
+
 出典：Panksepp (2001) "The neuro-evolutionary cusp between emotions and cognitions: Implications for understanding consciousness and the emergence of a unified mind science", *Evolution and Cognition* 7(2):141–163（2000 年に *Consciousness & Emotion* 1:15–54 に載った論文の再録。[コンラート・ローレンツ研究所が公開している号の PDF](https://kli.ac.at/webroot/files/file/Evolution%20%26%20Cognition/2001%207-2.pdf) で本文照合済。系と感情の表と大文字の意味 p.156）／[Ortony & Turner (1990)](https://doi.org/10.1037/0033-295X.97.3.315) "What's basic about basic emotions?", *Psychological Review* 97(3):315–331（[第一著者の大学のサイトの写し](https://users.cs.northwestern.edu/~ortony/Andrew_Ortony_files/1990%20-%20Basic%20emotions.pdf)で本文照合済。基本の感情の一覧の表 p.316、受容はプルチックだけ p.315、シェイヴァーらの五つ p.319、混ざりへの疑問 p.326）。
 
+<!--REF:心理学-->
+
 出典：Fredrickson (2016) "Love: Positivity resonance as a fresh, evidence-based perspective on an age-old topic", in Barrett, Lewis & Haviland-Jones (eds.) *Handbook of Emotions* (4th ed.), Guilford Press（[著者の研究室のサイトにある、刊行前の原稿](https://peplab.web.unc.edu/wp-content/uploads/sites/18901/2019/06/Fredrickson2016ChapteronLoveforHandbookofEmotions.pdf)で本文照合済。頁は原稿の頁。「愛している」が指すもの p.3、思い・絆・親しさ・約束は積み重ねでできる p.3、愛の定義 p.16、くり返しが信頼と誠実さを築く p.19）。
+
+<!--REF:心理学-->
 
 出典：新田信也のウェブサイト「精神分析統合理論」の頁「[精神分析統合理論の大綱](https://www.seishin-bunseki.jp/category/1299253.html)」（節「三、許しの環と救いの環」。本文照合済。著者本人のサイト）／同「[新しい心の分析教室：ノート（Ⅵ）](https://www.seishin-bunseki.jp/category/1338732.html)」（節「『老』と『死』」。感謝の一文。本文照合済）
 
@@ -1583,6 +1627,8 @@ Love と呼びたいものは、恋愛や好意の感情に限らず、感情は
 
 <details><summary>出典</summary>
 
+<!--REF:心理学-->
+
 アインシュタインとフロイトの手紙：Albert Einstein & Sigmund Freud, *Warum Krieg?*, Internationales Institut für geistige Zusammenarbeit, Völkerbund, 1933（[Internet Archive にある刊本の写し](https://archive.org/details/freud_1933_warum)で本文照合済）。アインシュタインの手紙（Caputh, 30. Juli 1932）の問い「Gibt es einen Weg, die Menschen von dem Verhängnis des Krieges zu befreien?」と、フロイトの返事（Wien, im September 1932）の、二つの欲動は一方だけで働くことはほとんど無く、互いに混ざっている（legiert）という箇所、対象に向かう愛の欲動（Liebestrieb）は、対象を手に入れるのに支配の欲動（Bemächtigungstrieb）を加えなければならない、という箇所を照らしました。日本語は Claude の訳です。
 
 </details>
@@ -1699,6 +1745,8 @@ Zilcha-Mano、Mikulincer、Shaver（2012 年）は、犬か猫の飼い主に難
 
 <details><summary>出典</summary>
 
+<!--REF:心理学-->
+
 『から騒ぎ』：William Shakespeare, *Much Ado About Nothing*, 第 4 幕第 1 場の修道士フランシスの台詞（"for it so falls out / That what we have we prize not to the worth / Whiles we enjoy it, but being lack'd and lost, / Why, then we rack the value, then we find / The virtue that possession would not show us / Whiles it was ours."）。[MIT の The Complete Works of William Shakespeare の本文](http://shakespeare.mit.edu/much_ado/much_ado.4.1.html)で照らしました。日本語は Claude の訳です。
 
 </details>
@@ -1768,6 +1816,8 @@ Love と呼びたいものと同じものを、ほかの人がすでに論じて
 パースの原文の鍵の文と、この並べ方の詳しいところは、独立ページ「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-similar)」に置いています。
 
 <details><summary>出典</summary>
+
+<!--REF:哲学-->
 
 C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進化の三つの様式（tychasm・anancasm・agapasm）と、前の二つを agapasm の退化した形とする文、愛の運動は円いという文を、[The Monist 第 3 巻第 2 号の原誌（Internet Archive）](https://archive.org/details/sim_monist_1893-01_3_2)と、再録の [Cohen 編『Chance, Love, and Logic』（1923・パブリックドメイン）](https://archive.org/details/chanceloveandlog00peiruoft)で本文と照らしました。直接の努力・持つ前の引き寄せ・憎しみを反対物に持たない愛の箇所と頁は、独立ページ「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-love)」に置いています。全文の日本語訳を原文と並べたページは「[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)」です（訳は Claude によるもので、人の校閲はまだです）。
 
@@ -2140,6 +2190,8 @@ pjdhiro は、期待外れになるかどうかは、能力と、心理防衛機
 
 <details><summary>出典</summary>
 
+<!--REF:経営学・起業研究-->
+
 起業家と MBA の学生の課題の調査：[Dew, Read, Sarasvathy & Wiltbank (2009)](https://doi.org/10.1016/j.jbusvent.2008.02.002) "Effectual versus predictive logics in entrepreneurial decision-making: Differences between experts and novices", *Journal of Business Venturing* 24(4):287–309（著者らの研究の拠点 effectuation.org に置かれた[誌面の PDF](https://effectuation.org/hubfs/Journal%20Articles/Other%20Unfiled%20Articles/Effectual-versus-predictive-logics-copy-1.pdf) で本文照合済。27 人と 37 人は p.287 の要旨、起業家の概説は p.288、選んだ条件（会社を興し、その一社に十年を超えてとどまり、株式公開まで導いたこと）と標本の数は p.294 の 5.2 節と表 2、市場調査を退けたことと予測の数字を信じなかった人数は p.298、まず売りに行くという起業家の言葉は p.298 の表 5、起業家の考え方をエフェクチュアルと呼ぶところは p.288、手段から始めて新しい目的を生む論理と料理人のたとえは p.293）。
 
 </details>
@@ -2335,6 +2387,8 @@ GRIT を読み解くとき、pjdhiro が先に気にかけているのは、そ�
 
 <details><summary>出典</summary>
 
+<!--REF:組織論-->
+
 Google のチームの調査：Julia Rozovsky "The five keys to a successful Google team", re:Work（Google の人事の部門のサイト）, 2015 年 11 月 17 日（[Wayback の記録](https://web.archive.org/web/20160113235433/https://rework.withgoogle.com/blog/five-keys-to-a-successful-google-team/)（2016 年 1 月 13 日）で本文照合済。2 年・200 を超える聞き取り・180 を超えるチーム、個人の特性と技能の組み合わせが見つかると思っていたこと、誰がいるかより関わり方が効いたこと、五つの要素と心理的安全性がいちばん大きかったこと）。
 
 </details>
@@ -2372,6 +2426,8 @@ pjdhiro は、Love駆動開発を理解すると、善いとされることが�
 </details>
 
 <details><summary>出典</summary>
+
+<!--REF:意思決定とバイアス-->
 
 折り紙の実験：[Norton, Mochon & Ariely (2012)](https://doi.org/10.1016/j.jcps.2011.08.002) "The IKEA effect: When labor leads to love", *Journal of Consumer Psychology* 22(3):453–460（[ハーバード大学の機関リポジトリ DASH にある著者稿](http://nrs.harvard.edu/urn-3:HUL.InstRepos:12136084)で本文照合済。実験 1B の 23 セント・5 セント・上手な人の作品の 27 セントは著者稿の pp.10–11）。
 
@@ -2442,11 +2498,15 @@ pjdhiro は、[言語や記号や数値は一面の切り取りで、場の渦�
 
 <strong>pjdhiro の見方：</strong>思考も駆動源は謎なんですよね。Loveかもしれない。知への欲望や欠乏、安心感のための。
 
+<!--REF:哲学-->
+
 出典：Dewey (1910) *[How We Think](https://www.gutenberg.org/ebooks/37423)*, Chapter I（Project Gutenberg にあるパブリックドメインの D. C. Heath 1910 年の版で本文照合済。第 1 章の第 1 節と第 4 節）／Seibt (2022) "[Process Philosophy](https://plato.stanford.edu/entries/process-philosophy/)", *Stanford Encyclopedia of Philosophy*（公開の項で本文照合済。冒頭の節）／Adcock, Wells & Lawson (2026) "[What is Systems Thinking?](https://sebokwiki.org/wiki/What_is_Systems_Thinking%3F)", *SEBoK*（公開の項の 2026-11-13 の版で本文照合済。節 Thoughts on Systems Thinking。センゲの言い方は Senge 2006, pp.68–69 からの、この項の引用）／IDEO "[Design thinking](https://designthinking.ideo.com/)"（IDEO が公開している頁で本文照合済）／Baldwin & Clark (2000) "[More Than the Sum of Its Parts: The Impact of Modularity on the Computer Industry](https://www.library.hbs.edu/working-knowledge/more-than-the-sum-of-its-parts-the-impact-of-modularity-on-the-computer-industry)", *HBS Working Knowledge*, 2000-09-25（二人の本『Design Rules, Vol. 1』を紹介した対談。HBS が公開している頁で本文照合済。本そのものは読めていない）
 
 </details>
 
 <details><summary>出典</summary>
+
+<!--REF:デザイン-->
 
 ベックの路線図：London Museum "How Harry Beck revolutionised the Tube map"（[ロンドン博物館が公開している頁](https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/)で本文照合済。1931 年の図、地理の正確さにこだわらずつながりと乗り換えを分かりやすくしたこと、はじめ急進的すぎるとして退けられたこと、1932 年の試しと乗客の声、1933 年に刷られたこと）。
 
@@ -2887,21 +2947,39 @@ pjdhiro は、計算機科学の分野を、人間や組織の模倣とも言え
 
 出典：M. E. Conway (1968) "How Do Committees Invent?", *Datamation* 14(4)。著者のサイトの[本文](https://www.melconway.com/Home/Committees_Paper.html)（出版社の許しを得た再録）で本文照合済。八人で COBOL と ALGOL のコンパイラを作り、五人と三人に分け、五つと三つの段階で動いた例は「Examples」の段、設計は組織の意思の通い方の形を写すように縛られる（"organizations which design systems ... are constrained to produce designs which are copies of the communication structures of these organizations"）は結びの段（Conclusion）。最初の設計が最善であることはほとんどなく、組織が柔らかいことが大切だ（"Because the design which occurs first is almost never the best possible, the prevailing system concept may need to change. Therefore, flexibility of organization is important to effective design."）も結びの段。二つの部分がつながっていれば、作った二つのグループはインターフェースを話し合って決めたはずだ（"must have negotiated and agreed upon an interface specification"）は「Relating the Two」の段。意思の通い方が柔らかくない組織は、作る設計のすべてに自分の姿を押し付ける（"will stamp out an image of itself in every design it produces"）は「Systems Image Their Design Groups」の段。コンウェイの法則という呼び名は、ブルックスが『人月の神話』で付けたと、著者のサイトの「[Conway's Law](https://www.melconway.com/Home/Conways_Law.html)」の頁にあります。
 
+<!--REF:計算機科学-->
+
 逆コンウェイの作戦：M. Fowler (2022) "[Conway's Law](https://martinfowler.com/bliki/ConwaysLaw.html)"（著者のサイト。本文照合済）。ほしい設計を促すように開発チームの組織の形を変えること（"deliberately alter the development team's organization structure to encourage the desired software architecture"）、小さく長続きし、顧客に価値を届けるのに要る技能をそろえたチームで、独立して直せるサービスを促す使い方は本文、名付けたのはリーロイとサイモンズで、Cutter IT Journal の 2010 年 12 月号の記事、はこの頁の注 4。
+
+<!--REF:計算機科学-->
 
 DevOps：J. Allspaw, P. Hammond (2009) "10+ Deploys Per Day: Dev and Ops Cooperation at Flickr"（O'Reilly Velocity 2009 の講演）。ハモンドのサイトの[講演の資料](https://paulhammond.org/2009/06/velocity/10deploys.pdf)で本文照合済。開発と運用の協力、道具と文化（"Lowering risk of change through tools and culture"）、文化の四つ（"1. Respect"・"2. Trust"・"3. Healthy attitude about failure"・"4. Avoiding Blame"）は資料の中ほど。
 
+<!--REF:計算機科学-->
+
 アメーバ経営：稲盛和夫オフィシャルサイトの「[アメーバ経営](https://www.kyocera.co.jp/inamori/about/manager/amoeba/)」と「[市場に直結した部門別採算制度の確立](https://www.kyocera.co.jp/inamori/about/manager/amoeba/amoeba01.html)」の頁で本文照合済。小集団に分けて独立採算で運営する、アメーバ間で売買を発生させる、全員参加経営、「アメーバ経営においても、人の心がベースとなっている」（稲盛『アメーバ経営』からの引用として頁に載るもの）。
+
+<!--REF:計算機科学-->
 
 責めない振り返り：J. Allspaw (2012) "Blameless PostMortems and a Just Culture"（Etsy の技術ブログ Code as Craft、2012 年 5 月 22 日。[Wayback の記録](http://web.archive.org/web/20261025192059/https://www.etsy.com/codeascraft/blameless-postmortems)で本文照合済）。叱られると思う技術者は、しくみを知るのに要る細部を話さなくなる（"an engineer who thinks they're going to be reprimanded are disincentivized to give the details necessary to get an understanding of the mechanism"）は「A Blameless Post-Mortem」の段、誤りを学びの見方で見る（"view mistakes, errors, slips, lapses, etc. with a perspective of learning"）は冒頭の近く。
 
+<!--REF:計算機科学-->
+
 ミラーリングの検証：A. MacCormack, C. Baldwin, J. Rusnak (2012) "Exploring the duality between product and organizational architectures: A test of the 'mirroring' hypothesis", *Research Policy* 41(8), 1309–1324（出版社の版は有料。ハーバード・ビジネス・スクールのサイトに置かれた[掲載版の写し](https://www.hbs.edu/ris/Publication%20Files/Research%20Policy%2041%20%282012%29%201309%E2%80%93%201324_c5c2350e-013c-4065-a2f9-d95eb32177d5.pdf)で本文照合済）。どの対でも緩く結びついた組織の製品がはっきりと部分ごとに分かれ、変更の広がりうる度合いで最大およそ六倍の差（"In all of the pairs we examine, the product developed by the loosely-coupled organization is significantly more modular"・"up to a factor of six"）は p.1309 の要旨、五つの分野の対の一覧は p.1315 の Table 2、Solaris が Linux よりずっと大きいので XNU とも比べたことと、対ごとの値は Table 4 とその前後。もとの[作業論文 08-039](https://www.hbs.edu/ris/Publication%20Files/08-039_1861e507-1dc1-4602-85b8-90d71559d85b.pdf)（著者の並びは MacCormack, Rusnak, Baldwin）の要旨は "up to a factor of eight" と書いていて、掲載版で改められています。
+
+<!--REF:計算機科学-->
 
 ミラーリングの例外：L. J. Colfer, C. Y. Baldwin (2016) "The mirroring hypothesis: theory, evidence, and exceptions", *Industrial and Corporate Change* 25(5)（出版社の版は有料。[作業論文 16-124](https://www.hbs.edu/ris/Publication%20Files/16-124_7ae90679-0ce6-4d72-9e9d-828872c7af49.pdf)で本文照合済。頁は作業論文のもの）。142 の研究、企業と業界の記述的研究の 70%・22%・8% は p.3、開かれた共同のプロジェクトの記述的研究の 56% が支持しないことは p.4（支持しない 10 件の内訳〔一時的な集まりの短い密な協働・多くの部分に手を入れる中心の開発者 ほか〕は掲載版の Table 6）、作りかけのものが見えて手を入れられること（"actionable transparency"）は p.37、作りかけのもの自体を通した調整（"stigmergy"）は p.39。
 
+<!--REF:計算機科学-->
+
 AI の助け（顧客対応）：E. Brynjolfsson, D. Li, L. Raymond (2023) "Generative AI at Work", NBER Working Paper 31161（[arXiv:2304.11771 の 2023 年 4 月の版](https://arxiv.org/pdf/2304.11771v1)で本文照合済。頁は PDF のもの）。5,179 人、平均 14%、経験の浅い人と腕の低い人に大きく、経験と腕のある人にはわずか、AI が腕のある人の暗黙知を広げているという示唆（"the AI model disseminates the potentially tacit knowledge of more able workers"）は p.1 の要旨、下から五分の一の 35%（"who see a 35 percent increase in resolutions per hour"）は p.15。2024 年 11 月の改めた版では 5,172 人・平均 15% で、要旨に暗黙知の文が無い。
 
+<!--REF:計算機科学-->
+
 AI の補助（プログラミング）：S. Peng, E. Kalliamvakou, P. Cihon, M. Demirer (2023) "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot"（[arXiv:2302.06590](https://arxiv.org/pdf/2302.06590) で本文照合済）。HTTP サーバーの課題と 55.8% 速く（"completed the task 55.8% faster than the control group"）は p.1、95 人を二つの組に分けたことと、課題を終えた人どうしで比べた時間（"Conditioning on completing the task"）は p.5、経験の年数による差は表 1（p 値は 0.0629）、経験の浅い人ほど効き目が大きい（"less experienced programmers benefit more from Copilot"）は p.8。
+
+<!--REF:計算機科学-->
 
 AI の得意な範囲の内と外：F. Dell'Acqua ほか (2023) "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality", Harvard Business School Working Paper 24-013（[MIT Sloan のサイトに置かれた SSRN の版](https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf)で本文照合済。頁は PDF のもの）。758 人、範囲の内の 12.2%・25.1%・40% を超える質（"they completed 12.2% more tasks on average, and completed tasks 25.1% more quickly"）、範囲の外の 19 ポイント（"consultants using AI were 19 percentage points less likely to produce correct solutions"）、ぎざぎざの境目（"jagged technological frontier"）は p.4 の要旨。25.1% は要旨のまとめで、本文では、最初の 17 問を終えて最後の問いに着くまでの時間（"the amount of time that they took to reach this last question"）が、二つの AI の組でそれぞれ 22.5%・27.63% 短い。質の 40% 超は人の採点で、GPT-4 の採点では平均 20.2%。
 
@@ -2949,11 +3027,17 @@ AI の得意な範囲の内と外：F. Dell'Acqua ほか (2023) "Navigating the 
 
 <details><summary>出典</summary>
 
+<!--REF:哲学-->
+
 C. S. Peirce, "The Fixation of Belief", *Popular Science Monthly* 12, 1877・"How to Make Our Ideas Clear", 同 12, 1878。どちらも、再録の [Cohen 編『Chance, Love, and Logic』（1923・パブリックドメイン。Internet Archive にあるトロント大学の蔵書の走査）](https://archive.org/details/chanceloveandlog00peiruoft)で本文と照らしました。疑いの苛立ちと探究の目的（"the sole object of inquiry is the settlement of opinion"）は p.16、信念は習慣を据えるもの（"The essence of belief is the establishment of a habit"）は p.41、考えの意味は考えられる効果の全体という規則は p.45 です。
+
+<!--REF:言葉と辞書-->
 
 章の頭の哲学の説明：[デジタル大辞泉・精選版 日本国語大辞典「哲学」](https://kotobank.jp/word/%E5%93%B2%E5%AD%A6)（コトバンクで本文照合済。philosophia は「愛智」から、世界・人生などの根本原理を追求する学問）。
 
 章の頭の徐愛と王陽明の問答：この章の節「東洋の古典では」の出典（『伝習録』巻上の段 5）を見てください。
+
+<!--REF:哲学-->
 
 William James, *Pragmatism: A New Name for Some Old Ways of Thinking*, Longmans, Green, 1907。[Project Gutenberg のパブリックドメインの本文](https://www.gutenberg.org/ebooks/5116)で照らしました。パースの 1878 年の論文を挙げるところと、向きの構え（"THE ATTITUDE OF LOOKING AWAY FROM FIRST THINGS, PRINCIPLES, 'CATEGORIES,' SUPPOSED NECESSITIES; AND OF LOOKING TOWARDS LAST THINGS, FRUITS, CONSEQUENCES, FACTS."）は第二講「What Pragmatism Means」、真理は観念に起こる（"Truth HAPPENS to an idea."）は第六講「Pragmatism's Conception of Truth」です。
 
@@ -3003,11 +3087,19 @@ William James, *Pragmatism: A New Name for Some Old Ways of Thinking*, Longmans,
 
 <details><summary>出典</summary>
 
+<!--REF:哲学-->
+
 William James, "Does 'Consciousness' Exist?"・"A World of Pure Experience"（*Journal of Philosophy, Psychology and Scientific Methods* 1, 1904）・"The Thing and Its Relations"（同 2, 1905）。どれも再録の *Essays in Radical Empiricism*（1912）の、[Project Gutenberg のパブリックドメインの本文](https://www.gutenberg.org/ebooks/32547)で照らしました。仮に置いた元の素材と知ること（"if we start with the supposition that there is only one primal stuff"）は "Does 'Consciousness' Exist?" の §I、二度数えられる部屋は §II、まだ主でも客でもない今の場（"only virtually or potentially either object or subject as yet"）は §III、関係も経験されるという根本的経験論の定義と、土台を置かないモザイクのたとえは "A World of Pure Experience" の §I と §VII、生まれたばかりの子やまどろむ人に仮に考える純粋な経験、一でも多でもあり、移り変わりが入り混じる流れ（"its phases interpenetrate"）、純粋さの相対性（"Its purity is only a relative term"）は "The Thing and Its Relations" の序に続く §I の最初の段落です。
+
+<!--REF:哲学-->
 
 西田幾多郎『善の研究』（弘道館、1911）。[青空文庫の本文](https://www.aozora.gr.jp/cards/000182/card946.html)（底本は岩波文庫）で照らしました。純粋経験の定義・崖と音楽家の例・経験は区別を備えるという文・ジェームズ「純粋経験の世界」の名指しは第一編第一章、二度目の名指しは第一編第二章、主客の別は統一を失ったときの相対的な形という文は第一編第四章、宇宙は唯一実在の唯一活動という文は第二編第六章、矛盾と統一は両面という文は第二編第五章、愛は主客合一という文は第四編第五章「知と愛」です。
 
+<!--REF:哲学-->
+
 新井潤「純粋経験の分岐点 — ジェイムズと西田の比較における経験の事実」『西田哲学会年報』21, 2024, pp.83–99。[J-STAGE の公開版](https://www.jstage.jst.go.jp/article/jnpa/21/0/21_83/_article/-char/ja)で、序論と結論を照らしました。
+
+<!--REF:哲学-->
 
 和辻哲郎『風土』（岩波書店、1935）と『人間の学としての倫理学』（岩波書店、1934）の段は、国立国会図書館デジタルコレクションでインターネット公開されている和辻の手書きの稿本で照らしました（[『風土』の稿本](https://dl.ndl.go.jp/pid/2532455)・[『人間の学としての倫理学』の稿本](https://dl.ndl.go.jp/pid/2532453)）。『風土』の稿本は、国立国会図書館の解題によれば、単行本に先立って『思想』1929 年 4 月号に出た論文「風土」の原稿です。刊行本はインターネット公開でないので、字句が稿本と同じかは確かめていません。寒さの段（主観と客観の区別は一つの誤解・寒さのうちへ出ている）は『風土』の稿本のコマ 5–6、「人間」が世間と人の二重の意味を持つという段は『人間の学としての倫理学』の稿本のコマ 83、人と人との間の段はコマ 90 です。
 
@@ -3035,7 +3127,11 @@ William James, "Does 'Consciousness' Exist?"・"A World of Pure Experience"（*J
 
 <details><summary>出典</summary>
 
+<!--REF:哲学-->
+
 Kevin Aho, "Existentialism", *Stanford Encyclopedia of Philosophy*, 2023。[スタンフォード哲学百科事典の項](https://plato.stanford.edu/entries/existentialism/)で照らしました。重なる六つの考えは冒頭、実存は本質に先立つという考えと、その言い直しと、事実性は §3、問いが向かう自由と責任・意味の無さ・不安・本来性は冒頭と §4・§5 です。
+
+<!--REF:哲学-->
 
 Søren Kierkegaard, *Begrebet Angest*（不安の概念）, 1844。デンマーク王立図書館が公開する [Søren Kierkegaards Skrifter 第 4 巻の本文](https://tekster.kb.dk/text/sks-ba-txt-root)（デンマーク語の原文）で照らしました。訳は Claude です。不安と恐れの区別と、可能性に対する可能性としての自由の現実性（"Angest er Frihedens Virkelighed som Mulighed for Muligheden"）、共感的な反感は第一章 §5、不安を学ぶことと、正しく不安になることを学んだ者は最高のことを学んだ（"hvo der derfor lærte at ængstes retteligen, han har lært det Høieste"）は第五章「信仰によって救うものとしての不安」（"Angest som frelsende ved Troen"）です。
 
@@ -3079,11 +3175,19 @@ Søren Kierkegaard, *Begrebet Angest*（不安の概念）, 1844。デンマー�
 
 <details><summary>出典</summary>
 
+<!--REF:東洋の思想-->
+
 王守仁（陽明）『伝習録』。[中文 Wikisource の巻上](https://zh.wikisource.org/wiki/傳習錄/卷上)・[巻下](https://zh.wikisource.org/wiki/傳習錄/卷下)のパブリックドメインの本文で照らし、鍵の文は Chinese Text Project の維基の本文と突き合わせました。段の番号は Wikisource がふった番号です。知行合一の問答（「知而不行，只是未知」「知是行之始，行是知之成」・対病の薬）は巻上の段 5、根と枝葉（「須先有根，然後有枝葉」）は巻上の段 3、事の上で磨く（「人須在事上磨」）は巻上の段 23、外から好く見せようとすることは巻下の段 321、根の無い木は巻下の段 239 です。書き下しは塚本哲三 編『近思録・伝習録』（有朋堂書店、1919。[国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/958948)）、英訳は F. G. Henke, *The Philosophy of Wang Yang-ming*（Open Court, 1916。[Internet Archive](https://archive.org/details/philosophyofwang00wangiala)。pp.53–56）でも照らしました。
+
+<!--REF:東洋の思想-->
 
 Bryan Van Norden, "Wang Yangming", *Stanford Encyclopedia of Philosophy*, 2014（2024 改訂）。[スタンフォード哲学百科事典の項](https://plato.stanford.edu/entries/wang-yangming/)で照らしました。『大学』の八つの条目を、朱熹は時間の上の段として、王陽明は一つの工夫として読んだ、という見取りは、この項によります。
 
+<!--REF:東洋の思想-->
+
 『礼記』中庸篇・大学篇。[中文 Wikisource の「禮記/中庸」](https://zh.wikisource.org/wiki/禮記/中庸)と[「禮記/大學」](https://zh.wikisource.org/wiki/禮記/大學)で照らしました。章の番号は朱熹の分け方です。未発の中と已発の和（「喜怒哀樂之未發，謂之中；發而皆中節，謂之和」）は中庸の第 1 章、夫婦より始まる君子の道と、聖人にも知らないところ（「君子之道，造端乎夫婦」）は第 12 章、学の五つ（「博學之，審問之，慎思之，明辨之，篤行之」）と困って知る（「或困而知之…及其知之，一也」）は第 20 章です。大学は、誠意の段（「毋自欺也，如惡惡臭，如好好色」）・湯王の盤の銘（「苟日新，日日新，又日新」）・八つの条目の段です。朱熹の注は、[中文 Wikisource の『中庸章句』](https://zh.wikisource.org/wiki/四書章句集註/中庸章句)の第 1 章の注（「其實亦非有兩事也」）で照らしました。英訳は J. Legge, *The Chinese Classics*, vol. 1（Clarendon Press, 1893。[Internet Archive](https://archive.org/details/chineseclassics01legg)）でも照らしました。朱熹が四書をまとめて注したことは、[スタンフォード哲学百科事典の「Zhu Xi」の項](https://plato.stanford.edu/entries/zhu-xi/)（Thompson）の冒頭によります。
+
+<!--REF:東洋の思想-->
 
 『老子』（王弼本）。[Chinese Text Project の『道德經』](https://ctext.org/dao-de-jing/zh)の本文（底本は正統道蔵本の王弼注）で、第 1・2・25・48 章を照らしました。『荘子』（郭象本）。[Chinese Text Project の『莊子』](https://ctext.org/zhuangzi/zh)と中文 Wikisource の[齊物論](https://zh.wikisource.org/wiki/莊子/齊物論)・[養生主](https://zh.wikisource.org/wiki/莊子/養生主)・[外物](https://zh.wikisource.org/wiki/莊子/外物)で照らしました。彼是方生と胡蝶の夢（「周與胡蝶，則必有分矣。此之謂物化」）は内篇の齊物論、庖丁は内篇の養生主、筌と言葉（「得意而忘言」）は雑篇の外物の終わりです。英訳は J. Legge, *The Texts of Taoism*（Sacred Books of the East 39・40, 1891。[Internet Archive の第 39 巻](https://archive.org/details/1922707.0039.001.umich.edu)・[第 40 巻](https://archive.org/details/1922707.0040.002.umich.edu)）でも照らしました。成り立ちの見取りは、[スタンフォード哲学百科事典の「Laozi」の項](https://plato.stanford.edu/entries/laozi/)（Alan Chan）の §2 と、[「Zhuangzi」の項](https://plato.stanford.edu/entries/zhuangzi/)（Chad Hansen）の §2 によります。
 
@@ -3300,6 +3404,8 @@ c によって、残る形は二つに分かれます。z → z² + c では、0
 
 <details><summary>出典</summary>
 
+<!--REF:物理と科学史-->
+
 出典：R. P. Feynman (1974) "Cargo Cult Science", *Engineering and Science* 37(7)（カリフォルニア工科大学の 1974 年の卒業式の講演）。大学の雑誌の保管庫の[本文](https://calteches.library.caltech.edu/51/2/CargoCult.htm)で本文照合済。滑走路と火、木の小屋と木のヘッドホン、竹のアンテナ、形は申し分ない（"The form is perfect."）、飛行機は降りない、研究の決まりや形に従っているのに肝心なものが欠けている（"they follow all the apparent precepts and forms of scientific investigation, but they're missing something essential"）は講演の中ほどの段。
 
 </details>
@@ -3342,6 +3448,8 @@ pjdhiro は、修行を、心のシステムからバグを取ることとして
 🚧 工事中：止観のやり方は、独立ページ「[止観とは](shikan.html#sk-pjdhiro)」で書いていきます。
 
 <details><summary>出典</summary>
+
+<!--REF:心理学-->
 
 白い熊を思い出さない課題：Ф. М. Достоевский (1863)「Зимние заметки о летних впечатлениях」（邦題『冬に記す夏の印象』）第六章。初出は雑誌『Время』。パブリックドメイン。『全集』30 巻本の第 5 巻（1973）に拠る[ロシア語版 Wikisource の本文](https://ru.wikisource.org/wiki/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B5_%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8_%D0%BE_%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D1%85_%D0%B2%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%D1%85_%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29)で本文照合済（"Попробуйте задать себе задачу: не вспоминать о белом медведе, и увидите, что он, проклятый, будет поминутно припоминаться."）。訳は Claude。
 
@@ -3429,6 +3537,8 @@ pjdhiro は、修行を、心のシステムからバグを取ることとして
 駆動源を探している最中に、pjdhiro は、人の心と心が無意識のうちに作用し合っているように見える現象や、論理的にも合理的にも進まない感情の動きを、目にしていました。それを扱うために、感情を処理するしくみのようなものに取り組みました。プロジェクトデザイン論の感情処理です。その流れと、pjdhiro の実践は、第七部の章「[どう鍛えるのか、どう修行するのか](#ldd-practice)」で見ます。
 
 その取り組みの中で、二つでないもの（非二元）に出会い、善い・悪いという物差しが、だんだん外れていきました。<a id="ldd-shingyo"></a>手がかりになったのが般若心経です。般若心経は、「不生不滅 不垢不浄 不増不減」と、生まれると滅する、汚れると浄らか、増えると減る、という対を一つずつ打ち消していきます。分けた二つのどちらかに立つのをやめる、という形と読めます。
+
+<!--REF:東洋の思想-->
 
 出典：『般若波羅蜜多心経』玄奘訳（大正蔵 8 巻 No.251、848 頁下段「不生不滅，不垢不淨，不增不減」。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T0251_001)で本文照合済）。
 
