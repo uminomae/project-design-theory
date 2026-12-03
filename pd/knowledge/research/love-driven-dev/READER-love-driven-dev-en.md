@@ -1764,8 +1764,6 @@ Lining up where the theories are alike and where they differ gives the following
 
 The key sentences of Peirce's original text and the details of this comparison are on the separate page "[Peirce's creative love and abduction](peirce-love-abduction.html#pa-similar)" (in Japanese).
 
-How pjdhiro noticed that they may resemble Peirce not only in theory but even in temperament and personality is on the same separate page, in the chapter "[Isn't it like Peirce even in temperament?](peirce-love-abduction.html#pa-temperament)" (in Japanese).
-
 <details><summary>Sources</summary>
 
 C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200. The three modes of evolution (tychasm, anancasm, agapasm), the sentence that makes the first two degenerate forms of agapasm, and the sentence that the movement of love is circular were checked against the text in [the original issue of The Monist vol. 3 no. 2 (Internet Archive)](https://archive.org/details/sim_monist_1893-01_3_2) and in the reprint, [*Chance, Love, and Logic*, edited by Cohen (1923, public domain)](https://archive.org/details/chanceloveandlog00peiruoft). The passages and pages on direct effort, the attraction before possessing, and the love that does not have hatred as its contrary are on the separate page "[Peirce's creative love and abduction](peirce-love-abduction.html#pa-love)" (in Japanese). The page that sets a full Japanese translation beside the original is "[Reading Peirce's 'Evolutionary Love' in Japanese](../translations/peirce-evolutionary-love-ja.html)" (the translation is by Claude and has not yet been reviewed by a person).
