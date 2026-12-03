@@ -74,8 +74,8 @@
   /* 英語版の読み物（<html lang="en">）では目次の言葉も英語にする（2026-11-14・心理的安全性とはの英語版） */
   var EN = (document.documentElement.lang || '').slice(0, 2) === 'en';
   var T = EN
-    ? { toc: 'Contents', close: 'Close', open: 'Open contents', chapter: 'Chapter ' }
-    : { toc: '目次', close: '閉じる', open: '目次を開く', chapter: '章' };
+    ? { toc: 'Contents', btn: 'On this page', close: 'Close', open: 'Open contents', chapter: 'Chapter ' }
+    : { toc: '目次', btn: 'このページの目次', close: '閉じる', open: '目次を開く', chapter: '章' };
   var nav = document.createElement('nav');
   nav.id = 'toc';
   nav.setAttribute('aria-label', T.toc);
@@ -189,7 +189,8 @@
   btn.setAttribute('aria-label', T.open);
   btn.setAttribute('aria-controls', 'toc');
   btn.setAttribute('aria-expanded', 'false');
-  btn.textContent = '☰ ' + T.toc;
+  /* ボタンは「このページの目次」。サイト全体の行き先（Menu）と見分ける（pjdhiro 2026-12-04） */
+  btn.textContent = '☰ ' + T.btn;
   var bd = document.createElement('div');
   bd.id = 'toc-bd';
   document.body.appendChild(btn);

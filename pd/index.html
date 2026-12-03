@@ -51,10 +51,10 @@
     ・頭のラベル：AI が書いていることの断りと、作り手の名。
     ・題と i：サイトの名と、「このサイトについて」の小窓を開く入口。i は題の右。
     ・頭の文（.hero-notice）：何の場所かを、細部に触れない概要だけで短く。
-    ・Claude に質問する欄と ?：このサイトについての問い（探す・意味を聞く・読む順の相談）を claude.ai に渡す。説明の文は入力の欄の上。ボタンの文は「Claude で聞く ↗」で、外の claude.ai が開くことを ↗ で示し、新しいタブで開くこととアカウントが要ることは、ボタンのすぐ下に一行で置く（2026-12-04）。? は押すと何が起きるかを浮かせて見せ、作り手を信じなくても仕組みで決まっていることと、保証されないことを分けて書く。問いは改行なし・400 字まで。
+    ・Claude に質問する欄と ?：このサイトについての問い（探す・意味を聞く・読む順の相談）を claude.ai に渡す。ボタンの文は「Claude で聞く ↗」で、外の claude.ai が開くことを ↗ で示す。説明は、ボタンのすぐ下の一文だけにする（新しいタブで開くこと・Claude がこのサイトを読んで答えること・アカウントが要ること。2026-12-04）。? は押すと何が起きるかを浮かせて見せ、作り手を信じなくても仕組みで決まっていることと、保証されないことを分けて書く。問いは改行なし・400 字まで。
     ・「このサイトについて」の小窓（pd/content/about-*.md）：i から開く短い版。細部とリンクの行を置かず、about のページへのリンクを一つだけ。
     ・右下の top：ページの先頭へ戻る。下の scroll と同じ控えめな書式で、scroll が消えるときに出る。
-    ・目次：章題から作る。手で項目を足さない。狭い幅で開いた引き出しは、右上の Menu・JA/EN より前に出し、フォーカスを中へ移す。Esc・×・幕で閉じたら「目次」ボタンへ、項目を押したら行き先の章題へフォーカスを戻す（pd/src/ui/home-toc.js・読み物は reader-flow.js。形は styles/toc.css。2026-12-04）。
+    ・目次：章題から作る。手で項目を足さない。右下の開くボタンは「☰ このページの目次」（Menu と見分ける）。狭い幅で開いた引き出しは、右上の Menu・JA/EN より前に出し、フォーカスを中へ移す。Esc・×・幕で閉じたら「目次」ボタンへ、項目を押したら行き先の章題へフォーカスを戻す（pd/src/ui/home-toc.js・読み物は reader-flow.js。形は styles/toc.css。2026-12-04）。
 
     機械向けの写し
     meta の description・JSON-LD・#seo-content-summary・noscript は、画面に出ない写し。章題とガイド文を直したら、同じことを言っている所をそろえる。
@@ -355,13 +355,12 @@
                         <label class="site-search__label glow-heading" for="site-search-q" data-i18n-key="search.label">このサイトについて、Claude に質問する</label>
                         <button type="button" class="site-search__how-btn glow-heading" popovertarget="site-search-how" data-i18n-aria-label-key="search.how.summary" aria-label="押すと何が起きるか"><span class="site-search__how-icon" aria-hidden="true">?</span></button>
                     </div>
-                    <p class="site-search__note glow-text" data-i18n-key="search.note">ページを探す・言葉の意味を聞く・読む順を相談するなど。Claude がこのサイトを読んで答えます。</p>
                     <div class="site-search__row">
                         <input id="site-search-q" class="site-search__input" type="search" name="q" maxlength="400" autocomplete="off">
                         <button type="submit" class="site-search__button" aria-describedby="site-search-account"><svg class="site-search__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><span data-i18n-key="search.button">Claude で聞く</span><span class="site-search__ext" aria-hidden="true">↗</span></button>
                     </div>
-                    <!-- 押すと外の claude.ai が開くことと、アカウントが要ることを、ボタンのすぐ下に置く（2026-12-04） -->
-                    <p id="site-search-account" class="site-search__account glow-text" data-i18n-key="search.account">claude.ai が新しいタブで開きます。claude.ai のアカウントが要ります。</p>
+                    <!-- 説明はボタンのすぐ下の一文だけ（何が開くか・誰が答えるか・アカウントが要ること。2026-12-04） -->
+                    <p id="site-search-account" class="site-search__account glow-text" data-i18n-key="search.account">claude.ai が新しいタブで開き、Claude がこのサイトを読んで答えます（アカウントが要ります）。</p>
                     <!-- 読む人が作り手を信頼できるか分からない前提で、仕組みで保証されることと、されないことを分けて書く -->
                     <div id="site-search-how" class="site-search__how-pop prose-block glow-text section-prose" popover data-i18n-key="search.how.body"><p>このサイトの作り手を信じなくても、仕組みで決まっていること：</p><ul><li>このサイトは GitHub Pages の静的なページで、サーバーで動くプログラムを持てません。問いや答えを受け取る受け口がありません。</li><li>claude.ai は新しいタブで、このページとのつながりを切って開きます。ブラウザの決まりで、このページから claude.ai のタブの中身（Claude の答え・あなたのアカウント）は読めません。</li><li>いまの claude.ai は、問いを入力欄に入れるだけで、送るのはあなたです。送る前に全文を読み、直したり消したりできます。</li></ul><p>仕組みでは保証されないこと：</p><ul><li>問いの文面と、Claude が読みに行くページの中身は、このサイトの作り手が書いたものです。悪意のある作り手なら、Claude への指示を紛れ込ませることができます。送る前に問いを読み、答えをうのみにしないでください。</li><li>このページの script が何をするかは、<a href="https://github.com/uminomae/project-design-theory">公開のソース</a>で確かめられます。HOME はアクセス数の計測に Google アナリティクスを使っています（問いの文は、このサイトの script からは送りません）。</li></ul></div>
                 </form>

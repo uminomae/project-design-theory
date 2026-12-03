@@ -74,7 +74,7 @@ export function createHomeToc({ root = document } = {}) {
     btn.setAttribute('aria-expanded', 'false');
     btn.setAttribute('aria-label', '目次を開く');
     btn.dataset.i18nAriaLabelKey = 'toc.open';
-    btn.textContent = '☰ 目次';
+    btn.textContent = '☰ このページの目次';
     btn.dataset.i18nKey = 'toc.button';
     const bd = document.createElement('div');
     bd.id = 'toc-bd';

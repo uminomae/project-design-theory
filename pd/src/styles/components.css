@@ -151,7 +151,7 @@
 .site-search__label {
     display: block;
     font-size: 0.85rem;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.25rem;
 }
 
 .site-search__row {
@@ -285,13 +285,7 @@
     margin-bottom: 0.4rem;
 }
 
-.site-search__note {
-    margin: 0 0 0.75rem;
-    font-size: 0.8rem;
-    opacity: 0.8;
-}
-
-/* 外の claude.ai が開く印（↗）と、ボタンのすぐ下の「アカウントが要る」の一行（2026-12-04） */
+/* 外の claude.ai が開く印（↗）と、ボタンのすぐ下の説明の一文（2026-12-04） */
 .site-search__ext {
     font-size: 0.85em;
 }
