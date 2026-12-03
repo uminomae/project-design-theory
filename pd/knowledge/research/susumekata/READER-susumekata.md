@@ -231,7 +231,7 @@ PMI のプロジェクトマネジメントの知識体系の手引き（PMBOK �
 
 <p class="ps-def-head"><strong>リッテルとウェバー（1973）</strong>：社会の計画（政策）の問題は、本質的に「厄介な（wicked）」問題である。</p>
 
-リッテルとウェバーは、都市計画の研究者です。自然科学の問題は定義でき、解が見つかりうるのに対して、社会の計画の問題は、はっきりと定義できない、という対比で書いています。原文は "Planning problems are inherently wicked." です。この考え方は、次の章のデザインの研究に受け継がれました。
+リッテルはデザインの研究者、ウェバーは都市計画の研究者です。自然科学の問題は定義でき、解が見つかりうるのに対して、社会の計画の問題は、はっきりと定義できない、という対比で書いています。原文は "Planning problems are inherently wicked." です。この考え方は、次の章のデザインの研究に受け継がれました。
 
 出典：Rittel & Webber (1973) "Dilemmas in a General Theory of Planning", *Policy Sciences* 4(2):155–169（[DOI 10.1007/BF01405730](https://doi.org/10.1007/BF01405730)。誌面の前の版である、カリフォルニア大学バークレー校 IURD Working Paper 194〔1972〕の [Wayback の記録](https://web.archive.org/web/20260815003023/https://escholarship.org/content/qt01v4t1c9/qt01v4t1c9.pdf)で本文を確認。p.10）。
 
