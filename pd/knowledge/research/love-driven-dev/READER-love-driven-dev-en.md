@@ -1891,7 +1891,7 @@ Sources: [*Seisenban Nihon kokugo daijiten*, "開発 (kaihatsu)"](https://kotoba
 | What | Not limited to businesses and products. Organizations, the projects of life and family, and oneself too |
 | Who | One person, a group of people, or society. Even the people making something sometimes cannot tell whether they are making it or it is arising from what surrounds them |
 | When | Neither its beginning nor its end is settled as one. Since before the vision is put into words. Beneath envisioning, planning and executing while they go on. Also toward what will likely happen and what may happen |
-| Where | In the workplace, at home, in communities and society. Between people |
+| Where | In the workplace, at home, in communities and society. Between people, and within oneself |
 | Why | The question is the driving source. The first half answered that it may be what I want to call Love ([That is the driving source of projects](#ldd-conclusion)) |
 | How | It may be moved along intentionally, or grow and change without intention. It proceeds by procedures that can be written in words and numbers. It also proceeds by what one does unconsciously, what is tacit, what is irrational, by feelings and motivation, and by readiness of mind. Force majeure and events not well understood also pile up. It also proceeds by dealing with what cannot be known ahead (dealing with uncertainty) |
 
@@ -1965,7 +1965,12 @@ On this page, the three can be read as names that touch one event from different
 
 <details><summary>More — the relation of the three as generally put, and how this page reads it</summary>
 
-In Japanese dictionaries, a project is "a development plan for research, business and the like", and also "a plan; a planned undertaking; a research and development plan". In the field of project management, the outline is clearer. A public document of the Project Management Association of Japan, citing the definition in a 1985 glossary, writes of project work as non-routine, non-repetitive, one-time work to achieve a specific goal within certain limits of time, money and quality, and continues that, to complete that work as initially targeted, one plans, organizes, coordinates and controls. Creation, in the dictionary, is "making something new for the first time by one's own ideas or skills" and "God making the universe and all things" (all translated by Claude).
+The words project and plan are given working definitions in "[An Introduction to Project Design](susumekata.html#ps-definitions)" (in Japanese), which sets the definitions of associations and dictionaries side by side and starts from what they share. The current definitions are as follows (translated by Claude). The original sources, and how the authors differ, are explained on that page.
+
+- [Project](susumekata.html#ps-project): an undertaking with a set beginning and end, aimed at a unique result and the value beyond it. It may also be seen as a way people come together temporarily for it, or as a plan made in advance.
+- [Plan](susumekata.html#ps-plan): thinking out, before acting, what one aims at and the means and order of getting there, and also the content of that thinking. A formalized procedure divided into steps is seen as one form of planning.
+
+Creation, in the dictionary, is "making something new for the first time by one's own ideas or skills" and "God making the universe and all things" (translated by Claude).
 
 Generally, the three are placed as if nested. A project is the frame of a plan with a beginning, an end and a goal. Development is the act of putting something new to practical use within it, and creation is bringing something new into being for the first time. Each is spoken of as an act of an intending subject (a person, or God).
 
@@ -1973,11 +1978,11 @@ After reading this section, pjdhiro pointed out that the image of the word plan 
 
 <a id="ldd-plan-word"></a><strong>pjdhiro's view (translated by Claude):</strong>Whether "a plan with a beginning, an end and a goal" refers to the ideal when tackling something for the first time, or to a routine one has done for years — I think the term plan has something psychological in it. Wanting to control the environment, wanting to put responsibility somewhere, wanting agreement. What everyone was faintly aware of, PMBOK 7 brought in line with reality as predictive and adaptive. There must have been people for whom that was inconvenient. To give an analogy, in the project called life, how does each of us think about the significance of making plans? Some of us think they're unreliable, and for others, wishing it would be so becomes energy.
 
-On this page, people are both subjects of action and one vortex swirling within events. The divisions differ too. A project in general is one-time and aims at completion as initially targeted. In this page's table, neither the beginning nor the end of development is settled as one. In the five stages of "[What Is Creation](https://uminomae.github.io/project-design-theory/cs/)", the bundle becomes the next field again, and may return to the field without reaching integration. What Is Creation writes the five stages as the process by which beings come into being, not limited to human ideas or skills but including matter, phenomena and the mind.
+On this page, people are both subjects of action and one vortex swirling within events. The divisions differ too. A project in general has a set beginning and end. In this page's table, neither the beginning nor the end of development is settled as one. In the five stages of "[What Is Creation](https://uminomae.github.io/project-design-theory/cs/)", the bundle becomes the next field again, and may return to the field without reaching integration. What Is Creation writes the five stages as the process by which beings come into being, not limited to human ideas or skills but including matter, phenomena and the mind.
 
 <!--REF:Words and dictionaries-->
 
-Sources: (in Japanese) *Seisenban Nihon kokugo daijiten* and *Dejitaru Daijisen*, ["プロジェクト (project)"](https://kotobank.jp/word/%E3%81%B7%E3%82%8D%E3%81%98%E3%81%88%E3%81%8F%E3%81%A8-3218152) and ["創造 (creation)"](https://kotobank.jp/word/%E5%89%B5%E9%80%A0) (checked against the text on Kotobank, 2026-11-10) / Hiroyuki Hazama, "PM resource guide: project management" (Project Management Association of Japan, Rev.0, 11 March 2001; full text checked against [the public PDF on the association's site](https://pmaj.or.jp/archives/JPMF/library/open/education/PMGuide-01pm-1.pdf); the passage citing the definition in the Engineering Advancement Association of Japan's *Glossary of Engineering Project Management*, 1985).
+Sources: (in Japanese) *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*, ["創造 (creation)"](https://kotobank.jp/word/%E5%89%B5%E9%80%A0) (checked against the text on Kotobank, 2026-11-10). The sources for the definitions of project and plan are in the folds of each chapter of [An Introduction to Project Design](susumekata.html#ps-definitions) (in Japanese).
 
 </details>
 
