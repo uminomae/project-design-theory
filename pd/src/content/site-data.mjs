@@ -228,7 +228,7 @@ export const TRANSLATIONS = {
       "人は、何で世界を切り取っているのか。生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号から見る探究",
     "section.falling.title": "引かれてなってしまうこと - Falling",
     "section.falling.body":
-      "意図してすること（Doing）でも、ただ起きていること（Being）でもなく、Love と呼びたい何かに引かれて、私という場所で起きてしまうこと。恋に落ちる（fall in love）、惚れる、のように、私は起きていることの外にいるのでなく、その内側にいると感じます。そして、なってしまうことと、なろうとすることが、見分けられるまま、一つの動きになっているように見えます。どちらも、中動と呼ばれる動きの面かもしれません。プロジェクトの駆動源は、ここにあるのではないかと思います。",
+      "意図してすること（Doing）でも、ただ起きていること（Being）でもなく、Love と呼びたい何かに引かれて、私という場所で起きてしまうこと。恋に落ちる（fall in love）、惚れる、のように、私は起きていることの外にいるのでなく、その内側にいると感じます。そして、なってしまうことと、なろうとすることが、見分けられるまま、一つの動きになっているように見えます。どちらも、する（能動）とも、される（受動）とも分けきれない動きの面かもしれません。プロジェクトの駆動源は、ここにあるのではないかと思います。",
     "repo.loveDrivenDev": "Love駆動開発と呼びたいもの β",
     "repo.loveDrivenDevHref": "./reader/love-driven-dev.html",
     "repo.loveDrivenDevDesc":
@@ -314,7 +314,6 @@ export const TRANSLATIONS = {
     "shelfItem.toJames": "ジェームズに辿り着くまで",
     "shelfItem.breathFilter": "聞こえていなかった呼吸の音",
     "shelfItem.nondual": "不二（非二元）とは",
-    "shelfItem.middleVoice": "中動とは",
     "shelfItem.selfStageCircle": "能動・受動と Falling を、発達の円に置く（試し）",
     "shelfItem.viaVulnerability": "脆弱性から、全体を知る",
     "shelfItem.complexPlane": "複素平面で考える",
@@ -556,7 +555,7 @@ export const TRANSLATIONS = {
       "What do people cut the world with? An exploration through two signals: whether we can survive, and whether we can stay connected (trust)",
     "section.falling.title": "What We Are Drawn Into - Falling",
     "section.falling.body":
-      "Neither what we intend to do (Doing) nor what is simply happening (Being): being drawn by something I want to call Love, so that it happens, with me as the place where it happens. As in falling in love, I feel I am not outside what is happening but inside it. And what I end up becoming and what I try to become seem to stay distinguishable while moving as one. Both may be faces of what is called the middle voice. I think what drives projects may lie here.",
+      "Neither what we intend to do (Doing) nor what is simply happening (Being): being drawn by something I want to call Love, so that it happens, with me as the place where it happens. As in falling in love, I feel I am not outside what is happening but inside it. And what I end up becoming and what I try to become seem to stay distinguishable while moving as one. Both may be faces of a movement that cannot be split cleanly into doing (active) and being done to (passive). I think what drives projects may lie here.",
     "repo.loveDrivenDev": "What I Want to Call Love-Driven Development (beta)",
     "repo.loveDrivenDevHref": "./reader/love-driven-dev-en.html",
     "repo.loveDrivenDevDesc":
@@ -642,7 +641,6 @@ export const TRANSLATIONS = {
     "shelfItem.toJames": "The road to James",
     "shelfItem.breathFilter": "The sound of breathing that went unheard",
     "shelfItem.nondual": "What Is Funi (Nonduality)",
-    "shelfItem.middleVoice": "What Is the Middle Voice",
     "shelfItem.selfStageCircle": "Active, Passive, and Falling on the Developmental Circle (Trial)",
     "shelfItem.viaVulnerability": "Knowing the whole from its vulnerabilities",
     "shelfItem.complexPlane": "Thinking on the complex plane",
