@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>読み物の部品の見本｜pd デザインシステム</title>
+    <!--
+      読み物の部品の見本帳（pd/docs/DESIGN-RULES.md §16 の見本）。
+      人：ブラウザで見て「この部品のこの見た目を変えたい」を指さすためのページ。
+      AI：各部品の data-component・下の「クラス」「決まり」を読んで、CSS の置き場と部品の対応を掴む。
+      このページはサイトに出さない（pages.yml が pd/ の根から写すのは index.html と 404.html だけ）。3001 で見る。
+      読み込むのは読み物と同じ三つ（style.css・reader.css・reader-flow.css）。部品の見た目をここに書き足さない。
+      ここの <style> は見本帳の枠（部品名の札）だけで、部品そのものには当てない。
+    -->
+    <link rel="stylesheet" href="src/style.css">
+    <link rel="stylesheet" href="src/styles/reader.css">
+    <link rel="stylesheet" href="src/styles/reader-flow.css">
+    <style>
+        body.reader-flow { background: var(--glass-bg-faint); }
+        .ds-tag { margin: 2.2rem 0 0.4rem; padding-top: 0.8rem; border-top: 2px solid var(--ink); font-family: var(--sans); font-size: 0.82rem; color: var(--mid); line-height: 1.7; }
+        .ds-tag b { display: block; font-size: 1rem; color: var(--ink); }
+        .ds-tag code { font-size: 0.78rem; color: var(--navy); }
+        .ds-sample { padding: 0.2rem 0 0.6rem; }
+    </style>
+</head>
+<body class="reader-flow">
+    <div id="content">
+        <div class="reader-wrap">
+            <header class="reader-hero">
+                <h1>読み物の部品の見本</h1>
+                <p class="reader-subtitle">pd の独立した読み物（<code>reader/*.html</code>）に出てくる部品を、本物の CSS で並べたもの</p>
+            </header>
+            <article class="reader-article prose-block">
+
+<p>決まりの正本は <code>pd/docs/DESIGN-RULES.md</code> の §16（読み物の部品）。色と字は <code>src/styles/tokens.css</code> の変数だけを使う。見本の文は形を見せるための仮の文で、どのページの文でもない。</p>
+
+<!-- ===== 章題 ===== -->
+<div class="ds-tag" data-component="chapter"><b>章（章題の畳み）</b>クラス <code>details.sec</code> ＞ <code>summary</code>・<code>.secbody</code>／置き場 <code>reader-flow.css</code>／正本 MD の h2 から build が作る。目次に出るのは章題だけ</div>
+<div class="ds-sample">
+<details class="sec" open><summary>章題の見本：この章は何に答えるのか</summary><div class="secbody">
+<p>章の本文は明朝で置く。読み物の本文の地の文はこの大きさと色。</p>
+</div></details>
+</div>
+
+<!-- ===== 一旦の定義のリード ===== -->
+<div class="ds-tag" data-component="lead"><b>リード（一旦の定義・問い・今の答え）</b>クラス <code>.reader-lead</code> ＋ <code>.reader-lead__label</code>／置き場 <code>reader-flow.css</code>／ラベルは金の小さな字。章の頭では「一旦の定義」、冒頭の概要では「問い」「今の答え」</div>
+<div class="ds-sample">
+<p class="reader-lead"><span class="reader-lead__label">一旦の定義</span>見本の語とは、見本のために一旦こう置く営みです。ここに章の頭の一旦の定義が一文で入ります。</p>
+</div>
+
+<!-- ===== 小見出しと段の頭のラベル ===== -->
+<div class="ds-tag" data-component="sub"><b>小見出し と 段の頭のラベル</b>クラス <code>details.ps-sub</code>（小見出し）、その中の <code>p &gt; strong:first-child</code>（段の頭のラベル）／置き場 <code>reader-flow.css</code> の「読み物の部品」（2026-12-04 に概論の埋め込みから移した）／小見出しは「詳しく」の畳みの形を借りる。ラベルはゴシックの太め（500）・紺・字間 0.04em で、本文の明朝と分ける。ラベルのあとは <code>&lt;br&gt;</code> で改行して本文へ</div>
+<div class="ds-sample">
+<details class="ps-sub" open><summary>小見出しの見本：何を見本にするのか</summary>
+<p>見本が並べる対象は、二つあります。</p>
+<p><strong>一つめのラベル</strong><br>ラベルの下に、その段の本文が続きます。ラベルは本文の明朝から分けて、ゴシックで立てます。</p>
+<p><strong>二つめのラベル</strong><br>同じ型の段が並ぶときに、頭のラベルで見分けられるようにします。</p>
+</details>
+</div>
+
+<!-- ===== 畳み と 原文と出典の区切り ===== -->
+<div class="ds-tag" data-component="acc"><b>畳み と 原文と出典の区切り</b>クラス <code>details.acc</code>（畳み）、その中の <code>p.ps-def-head</code>（論者ごとの区切り）／置き場 <code>reader-flow.css</code>（区切りは「読み物の部品」。2026-12-04 に概論の埋め込みから移した）／区切りは段の上に淡い線（<code>--glass-border-soft</code>）と余白。最初の段の上には引かない</div>
+<div class="ds-sample">
+<details class="acc" open><summary>原文と出典（見本）</summary>
+<p class="ps-def-head"><strong>論者 A</strong>：一つめの論者の定義が入ります。</p>
+<p>原文と頁がここに続きます。</p>
+<p class="ps-def-head"><strong>論者 B</strong>：二つめの論者の定義が入ります。上に淡い線が引かれ、論者ごとに分かれて見えます。</p>
+<p>原文と頁がここに続きます。</p>
+</details>
+</div>
+
+<!-- ===== こう読まれることもある ===== -->
+<div class="ds-tag" data-component="readings"><b>「こう読まれることもある」</b>クラス <code>details.ps-readings</code>／置き場：独自の CSS は無く、<code>reader.css</code> の「詳しく」の畳み（素の <code>details</code>）の形で出る／概論の各章の終わりに置く。同じ定義が、何を確かめたいかで違って読まれる形を箇条で並べる</div>
+<div class="ds-sample">
+<details class="ps-readings"><summary>こう読まれることもある</summary>
+<p>同じ定義も、何を確かめたいかによって、違う形で読まれます（見本）。</p>
+<ul><li>一つめの読まれ方。</li><li>二つめの読まれ方。</li></ul>
+</details>
+</div>
+
+<!-- ===== 寄り道・ⓘ補足 ===== -->
+<div class="ds-tag" data-component="column-info"><b>寄り道 と ⓘ 補足</b>クラス <code>details.pd-column</code>・<code>details.pd-info</code>／置き場 <code>reader.css</code>（DESIGN-RULES §9a）／「詳しく」より一段ずつ控えめにする</div>
+<div class="ds-sample">
+<details class="pd-column"><summary>寄り道 — 本筋から離れた補足の見本</summary><p>本筋から独立した寄り道が入ります。</p></details>
+<details class="pd-info"><summary>図の見方（見本）</summary><p>論と関わらない操作の説明や出典の列が入ります。</p></details>
+</div>
+
+<!-- ===== 本人の言葉のカード ===== -->
+<div class="ds-tag" data-component="request"><b>本人の言葉のカード</b>クラス <code>blockquote.reader-callout.reader-request</code>／置き場 <code>reader.css</code>・<code>reader-flow.css</code>（DESIGN-RULES §13）／正本 MD で <code>&lt;strong&gt;pjdhiro の…：&lt;/strong&gt;</code> で始まる段を build が包む</div>
+<div class="ds-sample">
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>（見本の枠。ここに pjdhiro が出すと決めた言葉が入ります）</p>
+</blockquote>
+</div>
+
+<!-- ===== 段階の表 ===== -->
+<div class="ds-tag" data-component="stack-table"><b>行を積む表（段階の表ほか）</b>クラス <code>div.tablefit.ks-stack</code>（各 <code>td</code> に <code>data-label</code>）／置き場 <code>reader-flow.css</code>／PC では表、狭い幅では一行を一枚に積み、二列目からは列の名を頭に出す（stance 2-7「表は横スクロールさせない」）</div>
+<div class="ds-sample">
+<div class="tablefit ks-stack"><div class="tablewrap"><table>
+<thead><tr><th>段階</th><th>原典の要約</th><th>このページの推測</th></tr></thead>
+<tbody>
+<tr><td data-label="段階">見本の段階 1</td><td data-label="原典の要約">原典の要約が入ります（頁）</td><td data-label="このページの推測">推測が入ります。</td></tr>
+<tr><td data-label="段階">見本の段階 2</td><td data-label="原典の要約">原典の要約が入ります（頁）</td><td data-label="このページの推測">推測が入ります。</td></tr>
+</tbody></table></div></div>
+</div>
+
+<!-- ===== 転回点 ===== -->
+<div class="ds-tag" data-component="turn"><b>転回点（部と部のあいだ）</b>クラス <code>.reader-turn</code>／置き場 <code>reader-flow.css</code>（DESIGN-RULES §13）／正本 MD の <code>&lt;!--TURN--&gt;</code>。金の細線で上下を区切る</div>
+<div class="ds-sample">
+<div class="reader-turn"><p>部と部のあいだの一文の見本です。細部に入った視点を、全体へ戻します。</p></div>
+</div>
+
+            </article>
+        </div>
+    </div>
+</body>
+</html>
