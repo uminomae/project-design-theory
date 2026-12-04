@@ -196,10 +196,14 @@ AXELOS は、プロジェクトマネジメントの手法 PRINCE2 の資格を�
 
 プロジェクトマネジメントには、実務の知識を体系にまとめ、資格を出している専門の団体や、方法論の持ち主があります。ここでは、その四つが出している定義を参照し、どう書かれているかを並べます。
 
+<details><summary>参照した四つ</summary>
+
 - **PMI**（Project Management Institute）：アメリカに本部を置く専門家の団体。知識体系の手引き「PMBOK ガイド」を出している。
 - **APM**（Association for Project Management）：イギリスの専門家の団体。知識体系「APM Body of Knowledge」を出している。
 - **AXELOS**：イギリスの方法論「PRINCE2」を持つ会社。2021 年に PeopleCert が買収した。
 - **P2M**：日本プロジェクトマネジメント協会（PMAJ）がまとめた、日本の知識体系。
+
+</details>
 
 <details class="ps-sub" id="何に届くことを目指すのか" open><summary>何に届くことを目指すのか</summary>
 
