@@ -1579,7 +1579,7 @@
         },
         {
           "stage": "construct-aware",
-          "label": "構成への気づき以降",
+          "label": "構成への気づき",
           "fear": {
             "items": [
               "ca-main"
@@ -1729,7 +1729,7 @@
         },
         {
           "stage": "construct-aware",
-          "label": "構成への気づき以降",
+          "label": "構成への気づき",
           "fear": {
             "items": [
               "ca-main"
@@ -1886,7 +1886,7 @@
         },
         {
           "stage": "construct-aware",
-          "label": "構成への気づき以降",
+          "label": "構成への気づき",
           "fear": {
             "items": [
               "ca-main"
@@ -2505,7 +2505,7 @@
         },
         {
           "stage": "construct-aware",
-          "label": "Construct-aware and later",
+          "label": "Construct-aware",
           "fear": {
             "items": [
               "ca-main"
@@ -2661,7 +2661,7 @@
         },
         {
           "stage": "construct-aware",
-          "label": "Construct-aware and later",
+          "label": "Construct-aware",
           "fear": {
             "items": [
               "ca-main"
@@ -2824,7 +2824,7 @@
         },
         {
           "stage": "construct-aware",
-          "label": "Construct-aware and later",
+          "label": "Construct-aware",
           "fear": {
             "items": [
               "ca-main"

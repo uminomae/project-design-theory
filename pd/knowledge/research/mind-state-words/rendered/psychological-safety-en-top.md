@@ -6,4 +6,4 @@
 | Achiever | Being pulled back into dependence or subordination. Losing progress and control | Nobody interfering with my results. A means to raise in order to get results |
 | Pluralist | Being unable to integrate the different parts of oneself. Being pulled back into conventional frames | Not having a single right answer imposed. The top-down order to "raise it" may itself sound like an imposition |
 | Strategist | Failing to fulfil one's potential. Going against universal principles | Being able to bring out dissent and failure as material for learning and change |
-| Construct-aware and later | Being understood by hardly anyone | Being able to receive one another, without labelling, even what cannot be fully put into words |
+| Construct-aware | Being understood by hardly anyone | Being able to receive one another, without labelling, even what cannot be fully put into words |
