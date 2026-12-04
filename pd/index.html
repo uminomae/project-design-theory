@@ -54,7 +54,7 @@
     ・頭の文（.hero-notice）：何の場所かを、細部に触れない概要だけで短く。
     ・Claude に質問する（ボタンとモーダル #ask-modal）：頭の文の下には「Claude に質問する」の控えめなボタンを一つだけ置き、入力欄・説明の一文・? はいつもは出さない（最初の画面で背景の模様をひと続きに見せるため。2026-12-04）。ボタンはモーダルを開くだけなので ↗ を付けない。開いたら入力欄へ、× と Esc で閉じたら HOME のボタンへフォーカスを戻し、開いている間は Tab をモーダルの中で回す。JavaScript が動かないときはボタンを出さない。
       モーダルの中の欄と ?：このサイトについての問い（探す・意味を聞く・読む順の相談）を claude.ai に渡す。ボタンの文は「Claude で聞く ↗」で、外の claude.ai が開くことを ↗ で示す。説明は、ボタンのすぐ下の一文だけにする（新しいタブで開くこと・Claude がこのサイトを読んで答えること・アカウントが要ること。2026-12-04）。? は押すと何が起きるかを浮かせて見せる。「仕組み」は claude.ai が開いてから答えが出るまでを順に平易に書き、サイトが問いも答えも受け取らないことで結ぶ。「注意」は、送る前に全文を確かめることと、答えをうのみにしないことなど、読む人がすることを書く（2026-12-04）。問いは改行なし・400 字まで。
-    ・「このサイトについて」の小窓（pd/content/about-*.md）：i から開く短い版。細部とリンクの行を置かず、about のページへのリンクを一つだけ。
+    ・「このサイトについて」の小窓（pd/content/about-*.md）：i から開く短い版。細部とリンクの行を置かず、about のページへのリンクを一つだけ。見える題は置かない。HOME の最終レビューの行（ChatGPT のレビュー・日付・版）は、この小窓の終わりに置く（2026-12-04）。
     ・右下の top：ページの先頭へ戻る。下の scroll と同じ控えめな書式で、scroll が消えるときに出る。
     ・目次：章題から作る。手で項目を足さない。右下の開くボタンは「☰ このページの目次」（Menu と見分ける）。狭い幅で開いた引き出しは、右上の Menu・JA/EN より前に出し、フォーカスを中へ移す。Esc・×・幕で閉じたら「目次」ボタンへ、項目を押したら行き先の章題へフォーカスを戻す（pd/src/ui/home-toc.js・読み物は reader-flow.js。形は styles/toc.css。2026-12-04）。
 
@@ -385,7 +385,7 @@
                         <ol class="pd-flow__steps">
                         <li><span class="pd-flow__step" data-i18n-key="overview.flow.s1">構想する</span></li>
                         <li><span class="pd-flow__step" data-i18n-key="overview.flow.s2">設計する</span></li>
-                        <li><span class="pd-flow__step" data-i18n-key="overview.flow.s3">進めながら作り直す</span></li>
+                        <li><span class="pd-flow__step" data-i18n-key="overview.flow.s3">実行する</span></li>
                         </ol>
                     </div>
                     <div class="pd-flow__row" role="group" aria-labelledby="pd-flow2-label">
@@ -461,7 +461,7 @@
                 </div>
                 <div class="shelf-grid glow-text">
                     <div class="shelf-group">
-                        <h3 class="shelf-group__title glow-heading"><a href="./reader/shelf-number.html" data-i18n-key="being.sub.mathPhysics">環境</a></h3>
+                        <h3 class="shelf-group__title glow-heading"><a href="./reader/shelf-number.html" data-i18n-key="being.sub.mathPhysics">数と回転</a></h3>
                         <ul class="shelf-group__list">
                             <li class="shelf-group__parent"><a href="./reader/complex-plane.html" data-i18n-key="shelfItem.complexPlane">複素平面で考える</a>
                                 <ul class="shelf-group__children">
@@ -517,7 +517,7 @@
                 <div class="grid doing-subgrid">
                     <div class="sub-col doing-env-sub">
                         <div class="card-sub">
-                            <h4 class="card-sub__title"><a href="./reader/shelf-org.html" data-i18n-key="doing.sub.environment">経営学</a></h4>
+                            <h4 class="card-sub__title"><a href="./reader/shelf-org.html" data-i18n-key="doing.sub.environment">経営と組織</a></h4>
                             <ul class="shelf-group__list">
                             <li class="shelf-group__parent"><a href="./reader/management-drivers.html" data-i18n-key="shelfItem.managementDrivers">経営学の考え方は、どこまで効くか</a>
                                 <ul class="shelf-group__children">
@@ -578,7 +578,7 @@
                     </div>
                     <div class="sub-col doing-emo-sub">
                         <div class="card-sub">
-                            <h4 class="card-sub__title"><a href="./reader/shelf-mind.html" data-i18n-key="doing.sub.emotional">感情処理</a></h4>
+                            <h4 class="card-sub__title"><a href="./reader/shelf-mind.html" data-i18n-key="doing.sub.emotional">心の動き</a></h4>
                             <ul class="shelf-group__list">
                             <li class="shelf-group__parent"><a href="./reader/developmental-stages.html" data-i18n-key="shelfItem.developmentalStages">発達段階とは</a>
                                 <ul class="shelf-group__children">
@@ -735,7 +735,7 @@
         <div class="visually-hidden" aria-hidden="true" inert id="seo-content-summary">
             <h2>形と進め方を、進めながら作り直す — このサイトが扱う問い</h2>
             <p>プロジェクトデザインとは、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。既存の手法を選ぶことも含めて、「このプロジェクトをどう進め、どう管理するか」を設計の対象にします。</p>
-            <p>Falling（引かれて起きてしまうこと）・Being（起きていること）・Doing（やること）の三つの視点を重ね、とくに感情処理とコミュニケーションを詳しく見ます。コミュニケーションは情報処理と感情処理に分けて、感情処理（情動伝染、感情メタ認知、心理的境界、受容）を設計対象にします。主な対象は営利・非営利の事業です（論証の射程）。研究や人生など目的を持って構想・意思決定・実行・調整を繰り返す営みへは、構造の類似を手がかりに広げて考えます（論証ではなく試み）。</p>
+            <p>Falling（引かれて起きてしまうこと）・Being（起きていること）・Doing（やること）の三つの視点を重ね、とくに感情処理とコミュニケーションを詳しく見ます。コミュニケーションは情報処理と感情処理に分けて、感情処理（情動伝染、感情メタ認知、心理的境界、受容、価値）を設計対象にします。主な対象は営利・非営利の事業です（論証の射程）。研究や人生など目的を持って構想・意思決定・実行・調整を繰り返す営みへは、構造の類似を手がかりに広げて考えます（論証ではなく試み）。</p>
             <p>Project design is the work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Including the choice among existing methods, it treats "how this project should be run and managed" as a design object. It looks at projects through three viewpoints, Falling (what we are drawn into), Being (what is happening) and Doing (what we do), and looks closely at emotional processing and communication. It splits communication into information processing and emotional processing, and focuses on emotional processing as a design concern. It is primarily applicable to profit and non-profit enterprises (the scope of demonstration); to purposeful endeavors such as research or life itself, it extends by structural analogy (an attempt, not a proof).</p>
             <p>HOME のモジュールの木（棚）は、一つの群が 10 件を超えると、画面では先頭の 10 件だけを出し、残りを「その他」のボタンから開きます。この HTML の棚には全件が入っています。On HOME, a module tree with more than 10 entries shows its first 10 and opens the rest from a "More" button; this HTML lists every entry.</p>
             <h2>プロジェクトデザイン概論</h2>
@@ -843,7 +843,7 @@
                 </a>
                 <a href="./reader/peirce-love-abduction.html" class="repo-card log-card">
                     <span class="log-card__row"><span class="log-card__tag" data-i18n-key="log.tagQ">問い</span><span class="repo-card__title log-card__q" data-i18n-key="log.peirceLove.q">パースの創造的な愛は、Love と呼びたいものと、どこまで近いのか。</span></span>
-                    <span class="log-card__row"><span class="log-card__tag" data-i18n-key="log.tagA">今の答え</span><span class="repo-card__desc log-card__a" data-i18n-key="log.peirceLove.a">パースは 1893 年に、成長は愛からしか来ない、という説を出し、決め手の論証は示せないと認めた。その中で、考えの性質は心がそれを持つ前に察せられ、その考えそのものに引き寄せられる、と書いている。</span></span>
+                    <span class="log-card__row"><span class="log-card__tag" data-i18n-key="log.tagA">今の答え</span><span class="repo-card__desc log-card__a" data-i18n-key="log.peirceLove.a">Claude の読みでは、パースの創造的な愛は、力んでも育たないこと、形になる前から引き寄せられること、対立するものを抱くこと、愛と欠けを一つの動きに置くことが、Love と呼びたいものに近い。善い向きを持つか、宇宙論として論じるか、三つに分けて見分けるかが違う。</span></span>
                     <span class="log-card__page" data-i18n-key="log.peirceLove.t">パースの創造的な愛と、アブダクション</span>
                 </a>
                 <a href="./reader/gravity-love.html" class="repo-card log-card">
