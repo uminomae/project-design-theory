@@ -192,11 +192,30 @@ AXELOS は、プロジェクトマネジメントの手法 PRINCE2 の資格を�
 
 <!--OPEN-->
 
-<p class="reader-lead"><a id="ps-pm"></a><span class="reader-lead__label">一旦の定義</span>プロジェクトマネジメントとは、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みです。</p>
+<p class="reader-lead"><a id="ps-pm"></a>プロジェクトマネジメントには、実務の知識を体系にまとめ、資格を出している専門の団体や、方法論の持ち主があります。ここでは、その四つが出している定義を参照し、どう書かれているかを並べます。</p>
 
-プロジェクトマネジメントは、知識と技能と道具と技法を当てて、プロジェクトの要求を満たすことと定義されています。
+- **PMI**（Project Management Institute）：アメリカに本部を置く専門家の団体。知識体系の手引き「PMBOK ガイド」を出している。
+- **APM**（Association for Project Management）：イギリスの専門家の団体。知識体系「APM Body of Knowledge」を出している。
+- **AXELOS**：イギリスの方法論「PRINCE2」を持つ会社。2021 年に PeopleCert が買収した。
+- **P2M**：日本プロジェクトマネジメント協会（PMAJ）がまとめた、日本の知識体系。
 
-団体の定義を並べると、どれも、何かをプロジェクトに当てて、目的や要求に届くことを目指す形で書かれています。違いは、当てるものと、届く先です。PMI は知識と技法を当てて要求を満たし、APM はプロセスから経験までを当てて、合意した条件の中で目的を果たします。AXELOS は計画から人の意欲を引き出すことまでの働きを並べ、P2M はチームを組んで成果を得る実践の能力として書いています。APM は、終わりのある成果物と限られた期間を、日々のマネジメントとの違いに挙げています。ぶつかりやすいのは、プロジェクトマネジメントを、体系にまとめた知識と技法を当てることとして見るか、人を組み、動かしていく実践の力として見るか、の所です。
+<details class="ps-sub" id="何に届くことを目指すのか" open><summary>何に届くことを目指すのか</summary>
+
+**届く先**<br>PMI は、プロジェクトの要求を満たすこと、と書いています。APM は、合意した条件の中で、受け入れの基準に沿って、プロジェクトの目的を達成すること、と書いています。AXELOS も、プロジェクトの目的を達成すること、と書いています。
+
+**見ていく面**<br>AXELOS は、管理する面として、時間・費用・範囲・品質・リスク・ベネフィットを挙げています。
+
+**日々のマネジメントとの違い**<br>APM は、プロジェクトマネジメントには、限られた期間と予算の中で仕上げる最後の成果物があり、そこが、続いていく日々のマネジメントとの違いだ、と書いています。
+
+</details>
+
+<details class="ps-sub" id="何を当てるのか" open><summary>何を当てるのか</summary>
+
+**知識と技法**<br>PMI は、知識・技能・道具・技法を当てる、と書いています。APM は、知識体系の第 8 版の定義で、プロセス・方法・技能・知識・経験を当てる、と書いています。
+
+**人を組み、動かす働き**<br>AXELOS は、プロジェクトのあらゆる面を計画し、任せ、見守り、制御することに加えて、関わる人の意欲を引き出すことを挙げています。P2M は、期限のあるチームを組み、専門の職能を使って確かな成果を得る実践の能力を、プロジェクトに当てること、と書いています。
+
+</details>
 
 <details><summary>団体は、プロジェクトマネジメントをどう定義しているか（原文と出典）</summary>
 
@@ -216,7 +235,7 @@ APM の頁は、この定義を知識体系（APM Body of Knowledge）第 8 版�
 
 原文は "Project management involves the planning, delegating, monitoring and controlling of all aspects of the project, and motivating those involved to achieve the project objectives." です。同じ頁は、その前に、新しい取り組みや変化を組織の中で始め、計画し、実行し、管理するための、決まったプロセスと原則を当てる専門の領域だ、とも書いています。管理する面には、時間・費用・範囲・品質・リスク・ベネフィットを挙げています。
 
-出典：AXELOS「What is Project Management?」（[Wayback の 2024-02-22 の記録](https://web.archive.org/web/20240222021124/https://www.axelos.com/certifications/prince2/what-is-project-management#:~:text=Project%20management%20involves)で本文を確認）。
+出典：AXELOS「What is Project Management?」（AXELOS は PRINCE2 を持つ会社で、2021 年に PeopleCert が買収した。今の PRINCE2 の版は PeopleCert が案内している。[Wayback の 2024-02-22 の記録](https://web.archive.org/web/20240222021124/https://www.axelos.com/certifications/prince2/what-is-project-management#:~:text=Project%20management%20involves)で本文を確認）。
 
 <p class="ps-def-head"><strong>P2M（日本プロジェクトマネジメント協会）</strong>：特定の使命を果たすために期限のあるチームを組み、専門の職能を使って公正な手段で効率よく効果的に進め、確かな成果を得る実践の能力を、プロジェクトに当てること。</p>
 
@@ -226,26 +245,25 @@ P2M は、日本でまとめられたプロジェクトとプログラムのマ�
 
 </details>
 
-PMI は、同じ頁の進め方の節で、どのプロジェクトも、その固有の必要に合わせて進め方を仕立てる（tailor）必要がある、と書いています。そのうえで、プロジェクトマネジャーがよく頼る主な三つの型を挙げています。予測型は、要求が初めからはっきりしていて変わりにくいときに向き、最初の要求にもとづく詳しい計画と実行を重んじ、一つの段階を終えてから次の段階へ進みます。適応型は、要求が不確かで、途中で変わりそうなときに向き、繰り返し少しずつ作ることで、変化に合わせます。三つめは、両方を組み合わせる型です。PMI は、どの型にも良さがあり、どれを選ぶかはプロジェクトを進める人たちが決めることだ、と書いています。
+<details class="ps-sub" id="進め方はどう選ぶとされているか" open><summary>進め方は、どう選ぶとされているか</summary>
 
-PMI のプロジェクトマネジメントの知識体系の手引き（PMBOK ガイド）も、2021 年の第 7 版で、12 の原則と八つの実践の領域を示す形に変わりました。PMI の紹介の頁によると、この版は、進め方とプロセスの仕立て（テーラリング）に一つの部を当てています。
+PMI・APM・AXELOS は、どれも、進め方は一つに決まっておらず、プロジェクトに合わせて選ぶものだ、と書いています。
 
-つまり、プロジェクトマネジメントの中にも、「どう進めるか」を選び、仕立てる段があります。このページがのちに扱う「進め方そのものを設計する」という見方は、この段を、デザインの問題として広げて考えるものです。
+**PMI**<br>どのプロジェクトも、その固有の必要に合わせて進め方を仕立てる（tailor）必要がある、と書いています。そのうえで、プロジェクトマネジャーがよく頼る主な三つの型を挙げています。要求が初めからはっきりしていて変わりにくいときに向く予測型（最初の要求にもとづく詳しい計画を重んじ、一つの段階を終えてから次へ進む）、要求が不確かで途中で変わりそうなときに向く適応型（繰り返し少しずつ作り、変化に合わせる）、二つを組み合わせる型です。どの型にも良さがあり、どれを選ぶかはプロジェクトを進める人たちが決めることだ、と書いています。PMBOK ガイドも、2021 年の第 7 版で、12 の原則と八つの実践の領域を示す形に変わり、進め方とプロセスの仕立て（テーラリング）に一つの部を当てています。
 
-<details><summary>出典</summary>
+**APM**<br>プロジェクトの流れ（ライフサイクル）の型として、段階を順に進める直線型（ウォーターフォール）、利用者の声を受けて段階を繰り返す反復型（アジャイル）、二つの要素を合わせる組み合わせ型（ハイブリッド）を挙げています。どれを使うかは、求める成果と、見込まれる不確かさ・新しさ・どこまでリスクを取るかによる、と書いています。どこにでも通じる最善の進め方は無く、実際には、型の特徴を組み合わせることが多い、とも書いています。
 
-出典：PMI「What is Project Management?」（[Wayback の 2026-10-30 の記録](https://web.archive.org/web/20261030212850/https://www.pmi.org/about/what-is-project-management)で本文を確認。進め方の節の "each one needs to be tailored according to its unique needs" と "one of three primary approaches"、予測型・適応型・組み合わせの型の段）／PMI「PMBOK Guide」の紹介の頁（[Wayback の 2021-10-01 の記録](https://web.archive.org/web/20211001193133/https://www.pmi.org/pmbok-guide-standards/foundational/pmbok)。"12 principles of project management and eight project performance domains"、"an entire section devoted to tailoring the development approach and processes"）。PMBOK ガイドの本文は有料で、このページでは確かめていません。
+**AXELOS**<br>方法論 PRINCE2 の原則の一つに、プロジェクトの環境に合わせて仕立てること（Tailor to suit the project environment）を置いています。仕立てるとは、好きな所だけを選んで使うことではなく、プロジェクトの複雑さに合わせて、計画と管理の度合いを整えることだ、としています。
 
 </details>
 
-<details class="ps-readings" id="ps-pm-readings"><summary>こう読まれることもある</summary>
+<details><summary>出典（進め方の選び方）</summary>
 
-予測型と適応型の話は、先の時間がどう見えているか、何を守りたいかによって、読まれ方が分かれます。
+出典：PMI「What is Project Management?」（[Wayback の 2026-10-30 の記録](https://web.archive.org/web/20261030212850/https://www.pmi.org/about/what-is-project-management)で本文を確認。進め方の節の "each one needs to be tailored according to its unique needs" と "one of three primary approaches"、予測型・適応型・組み合わせの型の段）／PMI「PMBOK Guide」の紹介の頁（[Wayback の 2021-10-01 の記録](https://web.archive.org/web/20211001193133/https://www.pmi.org/pmbok-guide-standards/foundational/pmbok)。"12 principles of project management and eight project performance domains"、"an entire section devoted to tailoring the development approach and processes"）。PMBOK ガイドの本文は有料で、このページでは確かめていません。
 
-- 予測型を、計画どおりに進めるために人や作業を統制する技法として読む。
-- 適応型を、計画を立てなくてよいという許しとして読む。
-- 型を選ぶことを、うまくいかなかったときの責任の置き場として読む。
-- 型を選ぶ段を、その場に合わせて進め方を作り直してよい余地として読む。
+APM「What is a project management life cycle?」（[APM の公式の頁](https://www.apm.org.uk/resources/what-is-project-management/what-is-a-life-cycle/)で本文を確認。2026-12-04 に開いた。"Linear (waterfall) life cycles"・"Iterative (agile) life cycles"・"Hybrid life cycles" の段と、"depending on the desired outputs, benefits and outcomes and the expected uncertainty, novelty and risk appetite"、"There is no universal best approach"）。
+
+AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publications.axelos.com/PRINCE2Agile2016/content.aspx?showNav=true&expandNav=true&page=PRA_46)。"Tailor to suit the project environment"）／AXELOS「PRINCE2 2017 Update: balancing minimum requirements and tailoring」（[AXELOS の頁](https://www.axelos.com/news/blogs/september-2017/prince2-2017-balancing-min-requirements-tailoring)。仕立ては "pick and mix" ではないこと）。今の版の PRINCE2 7 の原則の書き方は、このページでは確かめていません。P2M は、公開の資料で、進め方の選び方の記述を見つけられていません。
 
 </details>
 
