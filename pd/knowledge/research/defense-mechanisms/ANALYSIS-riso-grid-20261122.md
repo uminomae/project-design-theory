@@ -14,7 +14,7 @@ pjdhiro の言葉（2026-11-22）：「リソのエニアグラムは、出発�
 
 - **九つは人の型でなく、現象。** 一人の中にあって、状況と防衛と他者との関係で出方が変わる、現れやすい九つの現象として置く（`docs/rules/stance-theories.md` のリソの行）。番号は、リソの型の番号を照らし合わせの目印として残しただけ。障害の名は、その現れの位置を指す足場で、診断でも、病理を言い当てる名でもない。どの升も、善い・悪いの判定を持たない（stance 1-2）。
 - **リソ自身の書き方とのずれ。** リソとハドソンは、人は一つの基本の型から別の型へは移らず、その型のまま一生を送る、と書く（第 3 章 pp.30–31）。一方で、人は日ごと刻々と自分の型のレベルを上下する、とも書く（第 13 章 pp.419–420。「we constantly move along the Levels of our personality type」）。この記録は、レベルの動きの書き方を借り、型を人に付ける書き方は借りない。九つを一人の中の現象として読むのは pjdhiro の見方で、リソの本文の主張ではない。
-- **足場の名**：リソとハドソン 1996 の対応の表（第 14 章 Table 14.3・p.444 頃）を既定にし、ユルマズたち 2016 の名を添える。リソは、この対応を「the roughest of approximations」（同じ頁）と断っている。
+- **足場の名**：リソとハドソン 1996 の対応の表（第 14 章 Table 14.3・pp.444–445）を既定にし、ユルマズたち 2016 の名を添える。リソは、この対応を「the roughest of approximations」（表のすぐ後）と断っている。
 - **穴（根の恐れ）**：アレクサンダーとシュニプケ 2020 の Table 1（p.3。独立ページ「性格とは」の訳）。前の版 §3-5 と同じ。
 - **レベルと題**：リソとハドソン 1996 の型の章の、九つのレベルの節（健全 1〜3・通常 4〜6・不健全 7〜9）の題。訳は Claude。巻末の Core Dynamics の表は、読んだ版で段の並びが崩れているので使っていない（前の版 §6）。
 - **頁**：その節の範囲（読んだ版の頁の印から）。印が一頁おきの所があるので、前後一頁ずれることがある。
@@ -395,4 +395,4 @@ pjdhiro の言葉（「リソのエニアグラムは脆弱性と発達段階で
 - この格子は、独立ページ「発達段階と心理的防衛機制」（仮の題・#186）に入れる一歩目の材料。作業の流れは、リソで一歩目 → 調べで明らかになることを書き足す → 試行錯誤のあとに整理する（pjdhiro 2026-11-22・`docs/rules/decisions.md` の「心のセキュリティホール」の行）。
 - 図に載せる代表の防衛は、この格子から pjdhiro が選ぶ。
 
-材料：Riso, D. R., & Hudson, R. (1996). *Personality Types: Using the Enneagram for Self-Discovery* (Revised ed.). Houghton Mifflin（本文で確認。型の章の九つのレベルの節・第 13 章 pp.419–424・第 14 章 Table 14.3）／Alexander & Schnipke (2020)・Yilmaz ら (2016)（独立ページ「性格とは」で照合済み）／[Di Giuseppe & Perry (2021)](https://doi.org/10.3389/fpsyg.2021.718440)（本文で確認）／Cook-Greuter (2013)（前の版と `SURVEY-stage-linkage-20261122.md` §2-2 の頁）。
+材料：Riso, D. R., & Hudson, R. (1996). *Personality Types: Using the Enneagram for Self-Discovery* (Revised ed.). Houghton Mifflin（本文で確認。型の章の九つのレベルの節・第 13 章 pp.419–425・第 14 章 Table 14.3）／Alexander & Schnipke (2020)・Yilmaz ら (2016)（独立ページ「性格とは」で照合済み）／[Di Giuseppe & Perry (2021)](https://doi.org/10.3389/fpsyg.2021.718440)（本文で確認）／Cook-Greuter (2013)（前の版と `SURVEY-stage-linkage-20261122.md` §2-2 の頁）。
