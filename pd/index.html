@@ -52,11 +52,12 @@
     ・頭のラベル：AI が書いていることの断りと、作り手の名。
     ・題と i：サイトの名と、「このサイトについて」の小窓を開く入口。i は題の右。
     ・頭の文（.hero-notice）：何の場所かを、細部に触れない概要だけで短く。
+    ・頭の図（.hero-gallery）：目次とは別に、読み物の図を一度に一枚だけ紹介する。最初の画面ではガラス面を全幅に敷いて図版を置き、問いを図版に重ね、その下に行き先のページ題で冒頭へのリンクを置く。サイト名・頭の文・質問ボタンは上部に置く。図版は左右の矢印と時間経過で切り替わる。図の動きと自動送りは一時停止できる。
     ・Claude に質問する（ボタンとモーダル #ask-modal）：頭の文の下には「Claude に質問する」の控えめなボタンを一つだけ置き、入力欄・説明の一文・? はいつもは出さない（最初の画面で背景の模様をひと続きに見せるため。2026-12-04）。ボタンはモーダルを開くだけなので ↗ を付けない。開いたら入力欄へ、× と Esc で閉じたら HOME のボタンへフォーカスを戻し、開いている間は Tab をモーダルの中で回す。JavaScript が動かないときはボタンを出さない。
       モーダルの中の欄と ?：このサイトについての問い（探す・意味を聞く・読む順の相談）を claude.ai に渡す。ボタンの文は「Claude で聞く ↗」で、外の claude.ai が開くことを ↗ で示す。説明は、ボタンのすぐ下の一文だけにする（新しいタブで開くこと・Claude がこのサイトを読んで答えること・アカウントが要ること。2026-12-04）。? は押すと何が起きるかを浮かせて見せる。「仕組み」は claude.ai が開いてから答えが出るまでを順に平易に書き、サイトが問いも答えも受け取らないことで結ぶ。「注意」は、送る前に全文を確かめることと、答えをうのみにしないことなど、読む人がすることを書く（2026-12-04）。問いは改行なし・400 字まで。
     ・「このサイトについて」の小窓（pd/content/about-*.md）：i から開く短い版。細部とリンクの行を置かず、about のページへのリンクを一つだけ。見える題は置かない。HOME の最終レビューの行（ChatGPT のレビュー・日付・版）は、この小窓の終わりに置く（2026-12-04）。
     ・右下の top：ページの先頭へ戻る。下の scroll と同じ控えめな書式で、scroll が消えるときに出る。
-    ・目次：章題から作る。手で項目を足さない。右下の開くボタンは「☰ このページの目次」（Menu と見分ける）。狭い幅で開いた引き出しは、右上の Menu・JA/EN より前に出し、フォーカスを中へ移す。Esc・×・幕で閉じたら「目次」ボタンへ、項目を押したら行き先の章題へフォーカスを戻す（pd/src/ui/home-toc.js・読み物は reader-flow.js。形は styles/toc.css。2026-12-04）。
+    ・目次：章題から作る。手で項目を足さない。最初は畳んだ状態で、右下に「☰ このページの目次」ボタンを出す（右上のサイトメニューと見分ける）。広い画面ではスクロール後に右の余白に出す。開いた引き出しは、右上の Menu・JA/EN より前に出し、フォーカスを中へ移す。Esc・×・幕で閉じたら「目次」ボタンへ、項目を押したら行き先の章題へフォーカスを戻す（pd/src/ui/home-toc.js・読み物は reader-flow.js。形は styles/toc.css。2026-12-04）。
 
     機械向けの写し
     meta の description・JSON-LD・#seo-content-summary・noscript は、画面に出ない写し。章題とガイド文を直したら、同じことを言っている所をそろえる。
@@ -310,13 +311,16 @@
     <!-- Top Bar -->
     <div class="top-bar" role="group" data-i18n-aria-label-key="controls.topBarAria" aria-label="サイト操作">
         <button
-            class="menu-toggle"
+            class="menu-toggle home-menu-toggle"
             type="button"
             data-menu-toggle
-            data-i18n-key="menu.toggle"
+            data-i18n-aria-label-key="controls.siteMenu"
+            aria-label="サイトメニュー"
             aria-expanded="false"
             aria-controls="site-menu"
-        >Menu</button>
+        >
+            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+        </button>
         <div class="lang-toggle" data-i18n-aria-label-key="controls.languageAria" aria-label="言語切替">
             <button type="button" class="active" data-lang-button="ja">JA</button>
             <button type="button" data-lang-button="en">EN</button>
@@ -339,20 +343,78 @@
 
             <!-- Hero -->
             <header class="hero page-hero" id="hero">
-                <span class="hero-label glow-heading hero-label--ai" data-i18n-key="hero.aiDisclaimer">AIが執筆しているため間違いがある場合があります。</span>
-                <span class="hero-label glow-heading">Love-Driven Dev — pjdhiro</span>
-                <div class="hero-title-row">
-                    <h1 class="glow-heading"><span class="visually-hidden" data-i18n-key="hero.titleName">プロジェクトデザイン論</span> Project <br>Design</h1>
-                    <button class="about-trigger" type="button" data-modal-open="about" data-i18n-aria-label-key="hero.aboutAria" aria-label="このサイトについて">
-                        <span class="about-trigger__letter">i</span>
-                    </button>
+                <div class="hero-masthead">
+                    <div class="hero-title-row">
+                        <h1><span class="visually-hidden" data-i18n-key="hero.titleName">プロジェクトデザイン論</span> Project Design</h1>
+                        <button class="about-trigger" type="button" data-modal-open="about" data-i18n-aria-label-key="hero.aboutAria" aria-label="このサイトについて">
+                            <span class="about-trigger__letter">i</span>
+                        </button>
+                    </div>
+                    <span class="hero-masthead__byline">Love-Driven Dev — pjdhiro</span>
                 </div>
-                <div class="hero-notice prose-block glow-text section-prose">
-                    <p data-i18n-key="hero.notice"><a href="./reader/love-driven-dev.html">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>
-                    ここでいうプロジェクトは、「引かれて起きてしまうこと（Falling）」「起きていること（Being）」「やること（Doing）」を含む出来事です。</p>
+
+                <div class="hero-intro">
+                    <span class="hero-label hero-label--ai" data-i18n-key="hero.aiDisclaimer">AIが執筆しているため間違いがある場合があります。</span>
+                    <div class="hero-notice prose-block section-prose">
+                        <p data-i18n-key="hero.notice"><a href="./reader/love-driven-dev.html">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>
+                        ここでいうプロジェクトは、「引かれて起きてしまうこと（Falling）」「起きていること（Being）」<span class="hero-notice__keep">「やること（Doing）」を含む出来事です。</span><br>
+                        進め方そのものをどう設計するかは、<a href="./reader/susumekata.html">プロジェクトデザイン概論</a>で考えます。</p>
+                    </div>
+                    <p class="ask-claude"><button type="button" class="ask-claude__trigger glow-heading" data-modal-open="ask" aria-haspopup="dialog" data-i18n-key="search.open">Claude に質問する</button></p>
                 </div>
-                <!-- このサイトについて Claude に質問する：HOME にはモーダルを開くボタンだけを置く（背景の模様をひと続きに見せるため。2026-12-04）。入力欄・説明・? は #ask-modal の中 -->
-                <p class="ask-claude"><button type="button" class="ask-claude__trigger glow-heading" data-modal-open="ask" aria-haspopup="dialog" data-i18n-key="search.open">Claude に質問する</button></p>
+
+                <div class="hero-gallery" role="group" aria-labelledby="hero-gallery-label" data-hero-gallery>
+                    <span class="visually-hidden" id="hero-gallery-label" data-i18n-key="heroGallery.label">図</span>
+                    <div class="hero-gallery__slides">
+                        <div class="hero-gallery__slide" data-gallery-slide="18">
+                            <div class="hero-gallery__art hero-gallery__art--circle">
+                                <img src="./assets/ogp/self-stage-circle.png" alt="" width="1200" height="630" loading="lazy" decoding="async">
+                                <canvas class="hero-gallery__canvas" data-gallery-timeline aria-hidden="true"></canvas>
+                                <span class="hero-gallery__age" aria-hidden="true"><span data-i18n-key="heroGallery.age">架空の一人の年齢</span> <span data-gallery-age>0</span></span>
+                            </div>
+                            <div class="hero-gallery__caption">
+                                <span class="hero-gallery__title" data-i18n-key="heroGallery.circleTitle">「してしまう」と「選んでする」は、何が違うのか</span>
+                                <a class="hero-gallery__action" href="./reader/self-stage-circle.html"><span data-i18n-key="shelfItem.selfStageCircle">能動・受動と Falling を、発達の円に置く（試し）</span> <span aria-hidden="true">→</span></a>
+                            </div>
+                        </div>
+                        <div class="hero-gallery__slide" data-gallery-slide="15" hidden>
+                            <div class="hero-gallery__art hero-gallery__art--julia">
+                                <img src="./assets/img/julia-set-c-right.png" alt="" width="520" height="520" loading="lazy" decoding="async">
+                                <canvas class="hero-gallery__canvas" data-gallery-julia aria-hidden="true"></canvas>
+                            </div>
+                            <div class="hero-gallery__caption">
+                                <span class="hero-gallery__title" data-i18n-key="heroGallery.juliaTitle">起業家を駆るものは、ジュリア集合のような、神・愛・美のポテンシャルか</span>
+                                <a class="hero-gallery__action" href="./reader/julia-potential.html"><span data-i18n-key="heroGallery.juliaPage">起業家の漸化式と、ジュリア集合</span> <span aria-hidden="true">→</span></a>
+                            </div>
+                        </div>
+                        <div class="hero-gallery__slide" data-gallery-slide="12" hidden>
+                            <div class="hero-gallery__art hero-gallery__art--well">
+                                <img src="./assets/img/home-gravity-well.svg" alt="" width="480" height="220">
+                                <svg class="hero-gallery__orbit" viewBox="0 0 480 220" aria-hidden="true" focusable="false" data-gallery-orbit>
+                                    <circle cx="185" cy="109.8" r="2.7" data-orbit-radius=".43" data-orbit-angle="3.1" data-orbit-period="10"/>
+                                    <circle cx="154.5" cy="126.1" r="2.7" data-orbit-radius=".62" data-orbit-angle="1.7" data-orbit-period="14"/>
+                                    <circle cx="364.4" cy="118.1" r="2.7" data-orbit-radius=".8" data-orbit-angle="-.32" data-orbit-period="18"/>
+                                </svg>
+                            </div>
+                            <div class="hero-gallery__caption">
+                                <span class="hero-gallery__title" data-i18n-key="heroGallery.gravityTitle">周りを動かすのは、動かない中心なのか</span>
+                                <a class="hero-gallery__action" href="./reader/gravity-love.html"><span data-i18n-key="heroGallery.gravityPage">愛は、重力に似ていないか</span> <span aria-hidden="true">→</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-gallery__controls" data-gallery-controls hidden>
+                        <button class="hero-gallery__arrow" type="button" data-gallery-step="-1" data-i18n-aria-label-key="heroGallery.previous" aria-label="前の図">
+                            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M14 4.5 5 10l9 5.5z"/></svg>
+                        </button>
+                        <button class="hero-gallery__motion" type="button" data-gallery-pause hidden aria-pressed="false" data-i18n-aria-label-key="heroGallery.pause" aria-label="自動再生を一時停止">
+                            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path class="hero-gallery__pause-icon" d="M7 5v10m6-10v10"/><path class="hero-gallery__play-icon" d="m7 5 8 5-8 5z"/></svg>
+                        </button>
+                        <button class="hero-gallery__arrow" type="button" data-gallery-step="1" data-i18n-aria-label-key="heroGallery.next" aria-label="次の図">
+                            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="m6 4.5 9 5.5-9 5.5z"/></svg>
+                        </button>
+                    </div>
+                    <span class="visually-hidden" role="status" data-gallery-status></span>
+                </div>
             </header>
 
             <!-- Overview -->

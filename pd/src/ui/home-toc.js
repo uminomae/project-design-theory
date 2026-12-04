@@ -1,4 +1,4 @@
-/* home-toc.js — HOME の目次（読み物と同じ形：PC=右に常設 / スマホ=右下ボタン＋ドロワー）
+/* home-toc.js — HOME の目次（先頭と狭い画面は右下ボタン、広い画面ではスクロール後に右へ常設）
    見た目は styles/toc.css（読み物と共用）。項目は #main-content の各節の h2 から作り、
    data-i18n-key を写して JA/EN の切り替えに付いていく（2026-11-08）。 */
 
@@ -32,7 +32,7 @@ export function createHomeToc({ root = document } = {}) {
     nav.appendChild(ol);
 
     let btn = null;
-    const isDrawer = () => !document.body.classList.contains('toc-fits');
+    const isDrawer = () => !document.body.matches('.toc-fits.is-scrolled');
     /* 閉じる。目次の中にフォーカスがあったときは「目次」ボタンへ戻す（restore）。
        項目へ跳んだときは、行き先の見出しへ移す（下の click） */
     const close = (restore = false) => {
@@ -80,7 +80,7 @@ export function createHomeToc({ root = document } = {}) {
     bd.id = 'toc-bd';
     document.body.append(btn, bd);
 
-    /* 開く。引き出し（狭い幅）のときは、フォーカスを目次の中（今いる章の行、無ければ最初の行）へ移す。
+    /* 開く。引き出しのときは、フォーカスを目次の中（今いる章の行、無ければ最初の行）へ移す。
        開いているあいだは、目次が Menu・JA/EN より前に出る（toc.css の z-index・2026-12-04） */
     const open = () => {
         document.body.classList.add('toc-open');
@@ -125,6 +125,7 @@ export function createHomeToc({ root = document } = {}) {
     let ticking = false;
     function spy() {
         ticking = false;
+        if (!isDrawer() && document.body.classList.contains('toc-open')) close();
         let current = null;
         let best = -Infinity;
         for (const sec of sections) {
@@ -152,6 +153,7 @@ export function createHomeToc({ root = document } = {}) {
         /* .container は左右に padding を持つので、文字の終わる位置で測る */
         const textRight = content.getBoundingClientRect().right - parseFloat(getComputedStyle(content).paddingRight || 0);
         document.body.classList.toggle('toc-fits', document.documentElement.clientWidth - textRight >= 242);
+        if (!isDrawer() && document.body.classList.contains('toc-open')) close();
     };
     window.addEventListener('resize', fit, { passive: true });
     fit();

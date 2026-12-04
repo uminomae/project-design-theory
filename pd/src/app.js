@@ -6,12 +6,15 @@ import { loadRandomShader } from './bootstrap/shaders.js';
 import { KNOWLEDGE_ENTRIES, MENU_ITEMS, SHADER_PATHS, TRANSLATIONS } from './content/site-data.mjs';
 import { getSearchParams } from './lib/query-state.js';
 import { createHomeToc } from './ui/home-toc.js';
+import { createHeroGallery } from './ui/hero-gallery.js';
 import { createI18n, detectLang } from './ui/i18n.js';
 import { createMenuController, renderSiteMenu } from './ui/menu.js';
 import { createModalController } from './ui/modal.js';
 import { createShelfOverflow } from './ui/shelf-overflow.js';
 import { createSlideViewer } from './ui/slide-viewer.js';
 import { bindSiteSearch } from './ui/site-search.js';
+
+createHeroGallery(document.querySelector('[data-hero-gallery]'));
 
 try {
     await loadRandomShader(SHADER_PATHS, import.meta.url);
