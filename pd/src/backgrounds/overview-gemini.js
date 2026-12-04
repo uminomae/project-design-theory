@@ -21,10 +21,25 @@ const VORTEX_INWARD_PULL = 0.035;   // 中心へ緩やかに引き寄せる力�
 const JAGGEDNESS = 0.38;            // 稲妻のギザギザの折れ幅（ラジアン）
 const Z_DRIFT_SCALE = 0.42;         // 奥行き（Z軸）のゆらぎの強さ
 
-const COLOR_CORE_FLASH = 0xf8f9ff;  // 走った瞬間の芯の色（白に近い淡い青白）
-const COLOR_CORE_AFTER = 0x434d7a;  // 残光の芯の色（白いすりガラス上で沈まない淡い藍）
-const COLOR_GLOW_VIOLET = 0x7b6ea8; // にじみ光の色（すみれ色）
-const COLOR_GLOW_PEARL = 0x9fa8bd;  // 外縁の淡い光・粒子の色（パールグレー）
+const COLOR_CORE_FLASH = 0xffffff;  // 走った瞬間の芯の色（白）
+const COLOR_CORE_AFTER = 0x2a2f6e;  // 残光の芯の色（白いすりガラス上で沈まない深い藍）
+const COLOR_GLOW_VIOLET = 0x6b5cf0; // にじみ光の色（電気のすみれ色）
+const COLOR_GLOW_PEARL = 0x8f9cc8;  // 外縁の淡い光の色（青みのパール）
+const COLOR_GLOW_FLASH = 0x4fc3ff;  // 閃光のにじみの色（青白い電光）
+
+const HALO_SCALE = 7.0;            // にじみの幅（芯の幅の何倍まで光を広げるか）
+const LEADER_DURATION = 0.11;      // 稲妻が先端まで伸びきる時間（秒）
+const FLICKER_PULSES = [           // 一本の稲妻の瞬き（走ってからの時刻と強さ）
+  [0.0, 1.0],
+  [0.075, 0.55],
+  [0.19, 0.32],
+];
+
+const DUST_COUNT = 2200;           // 渦の場を満たす細かな粒の数
+const DUST_ARMS = 2;               // 粒が寄る渦の腕の本数
+const DUST_WIND = 2.3;             // 腕の巻き具合
+const COLOR_DUST_CORE = 0x5b64c4;  // 粒の芯の色
+const COLOR_DUST_HALO = 0xb6c0f4;  // 粒のにじみの色
 
 // ============================================================================
 // シード付き決定論的乱数（Mulberry32）
@@ -245,6 +260,8 @@ const lightningFragmentShader = /* glsl */ `
   uniform vec3 uColorCoreAfter;
   uniform vec3 uColorGlowViolet;
   uniform vec3 uColorGlowPearl;
+  uniform vec3 uColorGlowFlash;
+  uniform float uCoreRatio;
 
   varying vec2 vUv;
   varying float vAlpha;
@@ -255,20 +272,31 @@ const lightningFragmentShader = /* glsl */ `
   void main() {
     float dist = abs(vUv.y);
 
-    float coreWidth = mix(0.11, 0.19, vFlash) * mix(1.0, 0.72, clamp(vAge * 0.12, 0.0, 1.0));
-    float core = exp(-pow(dist / max(coreWidth, 0.02), 2.0) * 3.2);
+    // 芯：にじみの帯の中央の細い線。走った瞬間は太く白く光る
+    float coreR = uCoreRatio * mix(1.0, 1.7, vFlash);
+    float core = exp(-pow(dist / coreR, 2.0) * 2.2);
 
-    float halo = exp(-dist * dist * 4.2) * (1.0 - smoothstep(0.65, 1.0, dist));
+    // にじみ：芯の外へ広がる光。時間がたつと薄れていき、芯の線だけが残る
+    float halo = exp(-dist * dist * 5.0) * (1.0 - smoothstep(0.72, 1.0, dist));
+    float haloLife = 0.28 + 0.72 * exp(-vAge * 0.55);
 
-    vec3 afterGlowColor = mix(uColorGlowViolet, uColorGlowPearl, clamp(vAge * 0.14 + vDepth * 0.25, 0.0, 1.0));
-    vec3 glowColor = mix(afterGlowColor, uColorFlash, vFlash * 0.82);
-    vec3 coreColor = mix(uColorCoreAfter, uColorFlash, clamp(vFlash * 1.15 + (1.0 - clamp(vAge * 0.6, 0.0, 1.0)) * 0.35, 0.0, 1.0));
+    vec3 afterGlowColor = mix(uColorGlowViolet, uColorGlowPearl, clamp(vAge * 0.10 + vDepth * 0.3, 0.0, 1.0));
+    vec3 glowColor = mix(afterGlowColor, uColorGlowFlash, clamp(vFlash * 1.2, 0.0, 1.0));
+    // 芯は、走ってしばらくは深い藍で、時間とともに淡い光の線へ退く
+    vec3 agedCore = mix(uColorCoreAfter, mix(uColorGlowViolet, uColorGlowPearl, 0.55), clamp(vAge * 0.16 + vDepth * 0.15, 0.0, 0.85));
+    vec3 coreColor = mix(agedCore, uColorFlash, clamp(vFlash * 1.3, 0.0, 1.0));
+    // 芯のすぐ外に、明るい縁を一重だけ置く（光が芯からあふれる感じ）
+    float rim = exp(-pow(dist / (coreR * 2.6), 2.0) * 2.0) - core;
+    vec3 rimColor = mix(glowColor, vec3(1.0), 0.35 + 0.5 * vFlash);
 
-    vec3 finalColor = mix(glowColor, coreColor, clamp(core * 1.1, 0.0, 1.0));
+    vec3 finalColor = glowColor;
+    finalColor = mix(finalColor, rimColor, clamp(rim * 0.9, 0.0, 1.0));
+    finalColor = mix(finalColor, coreColor, clamp(core * 1.15, 0.0, 1.0));
 
-    float haloOpacity = halo * mix(0.26, 0.55, vFlash);
-    float coreOpacity = core * mix(0.58, 0.98, vFlash);
-    float alpha = (haloOpacity + coreOpacity) * vAlpha;
+    float haloOpacity = halo * mix(0.16, 0.55, vFlash) * haloLife;
+    float rimOpacity = max(rim, 0.0) * mix(0.28, 0.7, vFlash) * haloLife;
+    float coreOpacity = core * mix(0.4 + 0.5 * exp(-vAge * 0.22), 1.0, vFlash);
+    float alpha = (haloOpacity + rimOpacity + coreOpacity) * vAlpha;
 
     if (alpha < 0.003) discard;
     gl_FragColor = vec4(finalColor, clamp(alpha, 0.0, 1.0));
@@ -328,6 +356,81 @@ const sparkFragmentShader = /* glsl */ `
   }
 `;
 
+const dustVertexShader = /* glsl */ `
+  attribute float aSize;
+  attribute float aAlpha;
+  varying float vAlpha;
+  varying float vFade;
+
+  void main() {
+    vAlpha = aAlpha;
+    vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
+    // 手前の粒は大きく濃く、奥の粒は小さく淡く
+    vFade = clamp(1.25 - (-mvPosition.z - 3.1) * 0.9, 0.35, 1.0);
+    gl_PointSize = aSize * (260.0 / max(0.5, -mvPosition.z));
+    gl_Position = projectionMatrix * mvPosition;
+  }
+`;
+
+const dustFragmentShader = /* glsl */ `
+  uniform vec3 uColorCore;
+  uniform vec3 uColorHalo;
+  varying float vAlpha;
+  varying float vFade;
+
+  void main() {
+    vec2 p = gl_PointCoord * 2.0 - 1.0;
+    float r = length(p);
+    if (r > 1.0) discard;
+    float core = exp(-r * r * 14.0);
+    float halo = pow(1.0 - r, 2.0) * 0.35;
+    vec3 col = mix(uColorHalo, uColorCore, core);
+    float alpha = (core + halo) * vAlpha * vFade;
+    if (alpha < 0.004) discard;
+    gl_FragColor = vec4(col, alpha);
+  }
+`;
+
+// ============================================================================
+// 渦の場の粒（時刻に依存しない初期配置）
+// ============================================================================
+function buildDustField(seed) {
+  const rng = createRng(seed);
+  const dust = [];
+  for (let i = 0; i < DUST_COUNT; i++) {
+    const r = 0.16 + Math.pow(rng(), 0.8) * 0.95;
+    const arm = Math.floor(rng() * DUST_ARMS);
+    // 腕に寄る粒と、場に散る粒を混ぜる
+    const onArm = rng() < 0.4;
+    const scatter = onArm ? (rng() - 0.5) * 1.1 : rng() * Math.PI * 2;
+    const theta = arm * (Math.PI * 2 / DUST_ARMS) + DUST_WIND * Math.log(r / 0.16) + scatter;
+    dust.push({
+      r,
+      theta,
+      z: (rng() - 0.5) * 0.5 * (0.4 + r),
+      omega: 0.11 * Math.pow(0.35 / r, 1.1),
+      inward: 0.004 + rng() * 0.006,
+      size: (onArm ? 0.13 : 0.09) + rng() * 0.16,
+      bright: onArm ? 0.55 + rng() * 0.45 : 0.25 + rng() * 0.35,
+      phase: rng() * Math.PI * 2,
+      twinkle: 0.6 + rng() * 1.8,
+    });
+  }
+  return dust;
+}
+
+function flashAt(age) {
+  let f = 0;
+  for (let i = 0; i < FLICKER_PULSES.length; i++) {
+    const [t0, amp] = FLICKER_PULSES[i];
+    const d = age - t0;
+    if (d < 0) continue;
+    const v = amp * Math.exp(-d / (FLASH_DURATION * 0.42));
+    if (v > f) f = v;
+  }
+  return Math.min(1, f);
+}
+
 // ============================================================================
 // メインエクスポート関数
 // ============================================================================
@@ -344,7 +447,7 @@ export function createOverviewPreview(canvas) {
   const scene = new THREE.Scene();
 
   const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 20);
-  camera.position.set(0, 0, 3.6);
+  camera.position.set(0, 0, 3.8);
   camera.lookAt(0, 0, 0);
 
   const vortexGroup = new THREE.Group();
@@ -406,6 +509,8 @@ export function createOverviewPreview(canvas) {
       uColorCoreAfter: { value: new THREE.Color(COLOR_CORE_AFTER) },
       uColorGlowViolet: { value: new THREE.Color(COLOR_GLOW_VIOLET) },
       uColorGlowPearl: { value: new THREE.Color(COLOR_GLOW_PEARL) },
+      uColorGlowFlash: { value: new THREE.Color(COLOR_GLOW_FLASH) },
+      uCoreRatio: { value: 1.0 / HALO_SCALE },
     },
     transparent: true,
     depthWrite: false,
@@ -418,12 +523,12 @@ export function createOverviewPreview(canvas) {
   lightningMesh.frustumCulled = false;
   vortexGroup.add(lightningMesh);
 
-  const auraGeometry = new THREE.PlaneGeometry(1.45, 1.45);
+  const auraGeometry = new THREE.PlaneGeometry(2.4, 2.4);
   const auraMaterial = new THREE.ShaderMaterial({
     vertexShader: auraVertexShader,
     fragmentShader: auraFragmentShader,
     uniforms: {
-      uColor: { value: new THREE.Color(0xeef1ff) },
+      uColor: { value: new THREE.Color(0xa9c8ff) },
       uIntensity: { value: 0.0 },
     },
     transparent: true,
@@ -460,6 +565,31 @@ export function createOverviewPreview(canvas) {
   const sparkPoints = new THREE.Points(sparkGeometry, sparkMaterial);
   sparkPoints.frustumCulled = false;
   vortexGroup.add(sparkPoints);
+
+  const dustField = buildDustField(20261204);
+  const dustPositions = new Float32Array(DUST_COUNT * 3);
+  const dustSizes = new Float32Array(DUST_COUNT);
+  const dustAlphas = new Float32Array(DUST_COUNT);
+  const dustGeometry = new THREE.BufferGeometry();
+  dustGeometry.setAttribute("position", new THREE.BufferAttribute(dustPositions, 3));
+  dustGeometry.setAttribute("aSize", new THREE.BufferAttribute(dustSizes, 1));
+  dustGeometry.setAttribute("aAlpha", new THREE.BufferAttribute(dustAlphas, 1));
+  const dustMaterial = new THREE.ShaderMaterial({
+    vertexShader: dustVertexShader,
+    fragmentShader: dustFragmentShader,
+    uniforms: {
+      uColorCore: { value: new THREE.Color(COLOR_DUST_CORE) },
+      uColorHalo: { value: new THREE.Color(COLOR_DUST_HALO) },
+    },
+    transparent: true,
+    depthWrite: false,
+    depthTest: false,
+    blending: THREE.NormalBlending,
+  });
+  const dustPoints = new THREE.Points(dustGeometry, dustMaterial);
+  dustPoints.frustumCulled = false;
+  dustPoints.renderOrder = -1;
+  vortexGroup.add(dustPoints);
 
   let cachedCycleIndex = -1;
   let cachedStrikes = [];
@@ -524,6 +654,7 @@ export function createOverviewPreview(canvas) {
     let segCount = 0;
     let sparkCount = 0;
     let maxAuraIntensity = 0;
+    let maxFlash = 0;
     const auraCenter = new THREE.Vector3();
 
     for (let s = 0; s < strikes.length; s++) {
@@ -532,20 +663,23 @@ export function createOverviewPreview(canvas) {
 
       if (age < 0) continue;
 
-      const strikeReveal = THREE.MathUtils.clamp(age / 0.028, 0.0, 1.0);
+      // 先端へ伸びる（段階的に伸びる前駆の放電のように、早く始まり先で緩む）
+      const leader = THREE.MathUtils.clamp(age / LEADER_DURATION, 0.0, 1.0);
+      const strikeReveal = 1.0 - Math.pow(1.0 - leader, 2.2);
       if (strikeReveal <= 0) continue;
 
-      const flashRaw = Math.max(0, 1.0 - age / FLASH_DURATION);
-      const flash = Math.pow(flashRaw, 1.6);
+      // 伸びきった瞬間に光り、二、三度瞬く
+      const flash = flashAt(age - LEADER_DURATION * 0.85) * (0.35 + 0.65 * strikeReveal);
+      if (flash > maxFlash) maxFlash = flash;
 
       const afterglowDecay = Math.exp(-age * 0.115);
       const baseAlpha =
-        (flash * 0.55 + afterglowDecay * 0.58) * strikeReveal * globalDissolve;
+        (flash * 0.45 + afterglowDecay * 0.75) * Math.min(1.0, 0.4 + strikeReveal) * globalDissolve;
 
       if (baseAlpha < 0.004) continue;
 
       if (flash > 0.02) {
-        const intensity = flash * 0.22 * globalDissolve;
+        const intensity = flash * 0.32 * globalDissolve;
         if (intensity > maxAuraIntensity) {
           maxAuraIntensity = intensity;
           auraCenter.copy(strike.origin);
@@ -560,7 +694,7 @@ export function createOverviewPreview(canvas) {
         if (segCount >= MAX_SEGMENTS) break;
         const seg = segs[i];
 
-        if (seg.orderRatio > strikeReveal * 1.15) continue;
+        if (seg.orderRatio > strikeReveal * 1.08 - seg.depth * 0.08) continue;
 
         const swayA = Math.sin(t * 1.45 + seg.phase) * swayAmplitude;
         const swayB = Math.sin(t * 1.45 + seg.phase + 0.6) * swayAmplitude;
@@ -569,8 +703,10 @@ export function createOverviewPreview(canvas) {
         tmpA.set(seg.a.x + swayA, seg.a.y - swayA * 0.7, seg.a.z + swayZ);
         tmpB.set(seg.b.x + swayB, seg.b.y - swayB * 0.7, seg.b.z + swayZ);
 
-        const halfWidth =
-          (0.011 + flash * 0.019) * seg.thickness * ageThinning * (0.65 + 0.35 * globalDissolve);
+        // 帯の半幅＝芯の半幅 × にじみの倍率。芯は細く、にじみは広く
+        const coreHalf =
+          (0.0058 + flash * 0.0055) * (0.35 + 0.65 * seg.thickness) * ageThinning * (0.65 + 0.35 * globalDissolve);
+        const halfWidth = coreHalf * HALO_SCALE * (1.0 + flash * 0.5);
 
         tmpDir.set(tmpB.x - tmpA.x, tmpB.y - tmpA.y);
         if (tmpDir.lengthSq() < 1e-8) {
@@ -636,6 +772,25 @@ export function createOverviewPreview(canvas) {
         sparkCount++;
       }
     }
+
+    // 渦の場の粒：稲妻が増えるにつれて濃くなり、閃光のたびに明るむ
+    const build = THREE.MathUtils.smoothstep(t, 0.0, 7.0);
+    const dustGain = (0.18 + 0.62 * build) * globalDissolve * (1.0 + maxFlash * 0.9);
+    for (let i = 0; i < DUST_COUNT; i++) {
+      const d = dustField[i];
+      const r = Math.max(0.08, d.r - d.inward * t);
+      const theta = d.theta + d.omega * t;
+      const idx = i * 3;
+      dustPositions[idx + 0] = Math.cos(theta) * r;
+      dustPositions[idx + 1] = Math.sin(theta) * r;
+      dustPositions[idx + 2] = d.z + Math.sin(t * 0.4 + d.phase) * 0.03;
+      const tw = 0.65 + 0.35 * Math.sin(t * d.twinkle + d.phase);
+      dustSizes[i] = d.size * (0.85 + 0.3 * tw);
+      dustAlphas[i] = d.bright * tw * dustGain * 0.55;
+    }
+    dustGeometry.attributes.position.needsUpdate = true;
+    dustGeometry.attributes.aSize.needsUpdate = true;
+    dustGeometry.attributes.aAlpha.needsUpdate = true;
 
     if (maxAuraIntensity > 0.002) {
       auraMesh.visible = true;
