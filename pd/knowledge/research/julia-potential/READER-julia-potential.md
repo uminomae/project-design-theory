@@ -29,6 +29,8 @@
 <figcaption>ジュリア集合は、<code>z → z² + c</code> のような簡単な式をくり返すと現れる形です。名は、フランスの数学者ガストン・ジュリアにちなみます。二乗のはたらきは図「<a href="#jp-sq">二乗を手で動かす</a>」で、遡る一段は章「<a href="#jp-back">ジュリア集合を、逆にたどる</a>」で、手で動かして見られます。図は、このページで計算して描きました（計算は Claude）。出典：J. Milnor (1990) "<a href="https://arxiv.org/abs/math/9201272">Dynamics in One Complex Variable: Introductory Lectures</a>"（arXiv の本文で照合済）。くり返しても遠くへ行かない点の集まり（充填ジュリア集合）の縁がジュリア集合であることは、§17 の補題 17.1（p.17-1）。マンデルブロ集合の定め（0 から打った値が遠くへ行かない <code>c</code> の集まりで、そのとき形がひとつながりになる）は、付録 F（p.F-1）。</figcaption>
 </figure>
 
+<figure class="reader-video" id="jp-reference-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/wjWa7iUuq1A" title="参考動画「Left of Centre - A Julia Set Fractal Zoom」（Maths Town・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>参考動画「<a href="https://www.youtube.com/watch?v=wjWa7iUuq1A">Left of Centre - A Julia Set Fractal Zoom</a>」（Maths Town・YouTube）</figcaption></figure>
+
 <a id="jp-main-q"></a>この見立てから、次の問いが立ちました。
 
 <strong>pjdhiro の問い：</strong>ジュリア集合のような何かが、神・愛・美のポテンシャルなのではないか。
@@ -1169,7 +1171,9 @@ pjdhiro は、縁が「場そのものか、場が作り出したものかは保
 
 <!--TURN-->当初の直感の側から、骨組みの行を一つずつ確かめ、円の雲の「私」を人一般へ広げてみました。次は、同じ複素平面と単位円が出てくる素数の話に、足場があるかを、AI に考えてもらう入口を置きます。<!--/TURN-->
 
-<!--PART:第六部|AI に、リーマン予想で考えてもらう-->
+<!--PART:第六部（工事中）|AI に、リーマン予想で考えてもらう-->
+
+<!--PARTFOLD:未推敲の本文を読む-->
 
 <!--PARTLEAD-->
 <a id="jp-riemann"></a>第五部までは、ジュリア集合の式だけで、起業家を駆るものを読んできました。第六部は、素数の波とジュリア集合の波を比べ、起業家を駆るものの読みに当ててみる入口です。続きは、AI に考えてもらうことを考えています。

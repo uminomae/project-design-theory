@@ -1227,24 +1227,34 @@ def fold_sections(html: str) -> str:
     # 部の区切りのあとに <!--PARTLEAD-->…<!--/PARTLEAD--> を置くと、章にせず、部の頭の文として
     # 部の見出しの下に出す（章を閉じていても見える。2026-11-21・付箋 i20261121041141s2r
     # 「…の章は、第三部の冒頭文のような位置付けにして。章ではなく。」）
-    def take_part(seg: str) -> tuple[str, str]:
-        m = re.search(r"(?:<p>)?<!--PART:(.*?)-->(?:</p>)?", seg, flags=re.S)
+    def take_part(seg: str) -> tuple[str, str, bool]:
+        m = re.search(
+            r"(?:<p>)?<!--PART:(.*?)-->(?:</p>)?"
+            r"(?:\s*(?:<p>)?<!--PARTFOLD:([^\n]*?)-->(?:</p>)?)?",
+            seg, flags=re.S,
+        )
         if not m:
-            return seg, ""
+            return seg, "", False
         rest = seg[:m.start()] + seg[m.end():]
         ph = part_html(m.group(1))
+        # <!--PARTFOLD:工事中--> は、部の導入と全章をまとめて閉じる。
+        folded = m.group(2) is not None
+        if folded:
+            label = htmllib.escape(m.group(2).strip())
+            ph += f'<details class="acc reader-part-fold"><summary>{label}</summary>'
         lm = re.search(r"(?:<p>)?<!--PARTLEAD-->(?:</p>)?(.*?)(?:<p>)?<!--/PARTLEAD-->(?:</p>)?", rest, flags=re.S)
         if lm:
-            ph = ph[:-len("</div>")] + f'<div class="reader-part__lead">{lm.group(1).strip()}</div></div>'
+            part_lead = f'<div class="reader-part__lead">{lm.group(1).strip()}</div>'
+            ph = ph + part_lead if folded else ph[:-len("</div>")] + part_lead + "</div>"
             rest = rest[:lm.start()] + rest[lm.end():]
-        return rest, ph
+        return rest, ph, folded
 
-    lead, lead_part = take_part(parts[0])
+    lead, lead_part, part_folded = take_part(parts[0])
     out = [lead + lead_part]
     for i in range(1, len(parts), 2):
         h2 = parts[i]
         body = parts[i + 1] if i + 1 < len(parts) else ""
-        body, next_part = take_part(body)
+        body, next_part, next_folded = take_part(body)
         hid = re.search(r'id="([^"]+)"', h2).group(1)
         label = re.sub(r"<[^>]+>", "", h2).strip()
         # 正本 MD で h2 直後に <!--OPEN--> を置いた章は、最初から開いておく
@@ -1271,10 +1281,15 @@ def fold_sections(html: str) -> str:
                     f'<p class="reader-lens__no">{no.strip()}</p>{t}'
                     f'<div class="reader-lens__guide">{m.group(2).strip()}</div></div>')
             body = body[:m.start()] + body[m.end():]
+        close_part = "</details>" if part_folded and next_part else ""
         out.append(
             f'<details class="sec" id="{hid}"{" open" if opened else ""}><summary>{label}</summary>'
-            f'<div class="secbody">{body}</div></details>{turn}{next_part}{lens}'
+            f'<div class="secbody">{body}</div></details>{turn}{close_part}{next_part}{lens}'
         )
+        if next_part:
+            part_folded = next_folded
+    if part_folded:
+        out.append("</details>")
     return "".join(out)
 
 

@@ -108,7 +108,8 @@
   var partOf = new Map();
   [].slice.call(document.querySelectorAll('.reader-part, .reader-lens')).forEach(function (pt) {
     var nx = pt.nextElementSibling;
-    while (nx && !(nx.matches && nx.matches('details.sec'))) nx = nx.nextElementSibling;
+    while (nx && !nx.matches('details.sec, .reader-part-fold')) nx = nx.nextElementSibling;
+    if (nx && nx.matches('.reader-part-fold')) nx = nx.querySelector('details.sec');
     if (nx) { if (!partOf.has(nx)) partOf.set(nx, []); partOf.get(nx).push(pt); }
   });
 
@@ -175,9 +176,8 @@
     ol.appendChild(li);
     a.addEventListener('click', function (e) {
       e.preventDefault();
-      sec.open = true;
       document.body.classList.remove('toc-open');
-      requestAnimationFrame(function () { smoothTo(sec, true); });
+      jumpTo(id, true);
       if (history.replaceState) history.replaceState(null, '', '#' + id);
     });
   });

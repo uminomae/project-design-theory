@@ -52,7 +52,7 @@
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/img/julia-post-order.jpg">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-20">
-    <meta property="article:modified_time" content="2026-12-01">
+    <meta property="article:modified_time" content="2026-12-04">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/julia-potential.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-20",
-          "dateModified": "2026-12-01",
+          "dateModified": "2026-12-04",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "ジュリア集合"}, {"@type": "Thing", "name": "美"}, {"@type": "Thing", "name": "愛"}, {"@type": "Thing", "name": "神"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -174,7 +174,7 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が執筆しています。</b>最終更新：2026-12-01<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が執筆しています。</b>最終更新：2026-12-04<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-01・版 <a href="https://github.com/uminomae/project-design-theory/blob/954242bab90a8123231ae29beeea2f7a6d5b3d33/pd/knowledge/research/julia-potential/READER-julia-potential.md">954242ba</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/julia-potential/READER-julia-potential.md">GitHub の原稿</a><br>
@@ -212,6 +212,8 @@
 <div class="jp-media" role="group" aria-label="再生の操作"><button type="button" id="jp-intro-reset" class="jp-media__icon" aria-label="最初から" title="最初から"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2.4v14H6zM19 5v14L9 12z"/></svg></button><button type="button" id="jp-intro-play" class="jp-media__play" aria-pressed="false" aria-label="再生" title="再生・止める"><svg class="jp-media__on" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="jp-media__off" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button><button type="button" id="jp-intro-back" class="jp-media__word">一場面戻す</button><button type="button" id="jp-intro-step" class="jp-media__word">一場面進める</button></div>
 <figcaption>ジュリア集合は、<code>z → z² + c</code> のような簡単な式をくり返すと現れる形です。名は、フランスの数学者ガストン・ジュリアにちなみます。二乗のはたらきは図「<a href="#jp-sq">二乗を手で動かす</a>」で、遡る一段は章「<a href="#jp-back">ジュリア集合を、逆にたどる</a>」で、手で動かして見られます。図は、このページで計算して描きました（計算は Claude）。出典：J. Milnor (1990) "<a href="https://arxiv.org/abs/math/9201272">Dynamics in One Complex Variable: Introductory Lectures</a>"（arXiv の本文で照合済）。くり返しても遠くへ行かない点の集まり（充填ジュリア集合）の縁がジュリア集合であることは、§17 の補題 17.1（p.17-1）。マンデルブロ集合の定め（0 から打った値が遠くへ行かない <code>c</code> の集まりで、そのとき形がひとつながりになる）は、付録 F（p.F-1）。</figcaption>
 </figure>
+
+<figure class="reader-video" id="jp-reference-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/wjWa7iUuq1A" title="参考動画「Left of Centre - A Julia Set Fractal Zoom」（Maths Town・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>参考動画「<a href="https://www.youtube.com/watch?v=wjWa7iUuq1A">Left of Centre - A Julia Set Fractal Zoom</a>」（Maths Town・YouTube）</figcaption></figure>
 
 <p><a id="jp-main-q"></a>この見立てから、次の問いが立ちました。</p>
 <blockquote class="reader-callout reader-request">
@@ -1267,7 +1269,7 @@ while 続ける:
 
 
 
-</div></details><div class="reader-turn">当初の直感の側から、骨組みの行を一つずつ確かめ、円の雲の「私」を人一般へ広げてみました。次は、同じ複素平面と単位円が出てくる素数の話に、足場があるかを、AI に考えてもらう入口を置きます。</div><div class="reader-part" id="part-6"><p class="reader-part__no">第六部</p><p class="reader-part__title">AI に、リーマン予想で考えてもらう</p><div class="reader-part__lead"><p><a id="jp-riemann"></a>第五部までは、ジュリア集合の式だけで、起業家を駆るものを読んできました。第六部は、素数の波とジュリア集合の波を比べ、起業家を駆るものの読みに当ててみる入口です。続きは、AI に考えてもらうことを考えています。</p></div></div><details class="sec" id="素数と関係するなら足場になるだろうか" open><summary>素数と関係するなら、足場になるだろうか</summary><div class="secbody">
+</div></details><div class="reader-turn">当初の直感の側から、骨組みの行を一つずつ確かめ、円の雲の「私」を人一般へ広げてみました。次は、同じ複素平面と単位円が出てくる素数の話に、足場があるかを、AI に考えてもらう入口を置きます。</div><div class="reader-part" id="part-6"><p class="reader-part__no">第六部（工事中）</p><p class="reader-part__title">AI に、リーマン予想で考えてもらう</p></div><details class="acc reader-part-fold"><summary>未推敲の本文を読む</summary><div class="reader-part__lead"><p><a id="jp-riemann"></a>第五部までは、ジュリア集合の式だけで、起業家を駆るものを読んできました。第六部は、素数の波とジュリア集合の波を比べ、起業家を駆るものの読みに当ててみる入口です。続きは、AI に考えてもらうことを考えています。</p></div><details class="sec" id="素数と関係するなら足場になるだろうか" open><summary>素数と関係するなら、足場になるだろうか</summary><div class="secbody">
 
 
 <p class="reader-lead"><span class="reader-lead__label">工事中</span>この部は、考えを広げるための入口です。表の当てはめは、どれも仮に置いたものです。</p>
@@ -1431,7 +1433,7 @@ while 続ける:
 
 
 
-</div></details><div class="reader-turn">素数の波とジュリア集合の波を比べ、駆動源の読みに当て、美と畏怖が選ばれた所に現れることを見ました。最後に、第五部までの二つの読みを重ねて、冒頭の問いに答えます。</div><div class="reader-part" id="part-7"><p class="reader-part__no">結び</p></div><details class="sec" id="三つの星を結び全体を感じる" open><summary>三つの星を結び、全体を感じる</summary><div class="secbody">
+</div></details><div class="reader-turn">素数の波とジュリア集合の波を比べ、駆動源の読みに当て、美と畏怖が選ばれた所に現れることを見ました。最後に、第五部までの二つの読みを重ねて、冒頭の問いに答えます。</div></details><div class="reader-part" id="part-7"><p class="reader-part__no">結び</p></div><details class="sec" id="三つの星を結び全体を感じる" open><summary>三つの星を結び、全体を感じる</summary><div class="secbody">
 
 
 <p><a id="jp-close"></a>このページは、同じ式 <code>z → z² + c</code> を打った点を、二通りに眺めてきました。第一部から第四部では、一つの出発点から前へ打った値が一点へ寄る渦になり、遡ると枝が境目に散ることを見て、その境目を、起業家を駆るものが出てくる場と読み、美は起業家のエネルギーに近いのかもしれない、と置きました。第五部では、たくさんの点をいっせいに前へ打ち、散るもの、届かない一点へ寄るもの、縁に残り続けるものに分かれることを見ました。そして、いろいろな <code>c</code> の縁の点が半径 2 の線の内に横に長い雲を形作る、その円の雲を「私」と読みました。</p>
