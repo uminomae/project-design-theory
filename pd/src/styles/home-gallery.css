@@ -213,6 +213,32 @@ body.is-scrolled #hero::before {
     opacity: 1;
 }
 
+.hero-gallery__slide--overview:not([hidden]) {
+    inset: 0.8rem var(--home-hero-inset) 0;
+    isolation: isolate;
+    grid-template-rows: minmax(0, 1fr) auto;
+    place-items: center;
+}
+
+.hero-gallery__art--overview {
+    position: relative;
+    inset: auto;
+    grid-row: 1;
+    width: min(100%, 64rem);
+    height: 100%;
+}
+
+.hero-gallery__art--overview .hero-gallery__canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-gallery__art--overview[data-preview-ready] > img {
+    opacity: 0;
+}
+
 .hero-gallery__art--ldd {
     mask-image: linear-gradient(to bottom, transparent, black 24%, black 71%, transparent);
 }
@@ -289,11 +315,20 @@ body.is-scrolled #hero::before {
     text-underline-offset: 0.25em;
 }
 
-.hero-gallery__slide--ldd .hero-gallery__caption {
+:is(.hero-gallery__slide--ldd, .hero-gallery__slide--overview) .hero-gallery__caption {
     width: min(100%, 54rem);
     min-height: 0;
     gap: 0.15rem;
     padding-inline: 0.65rem;
+}
+
+.hero-gallery__slide--overview .hero-gallery__caption {
+    grid-row: 2;
+}
+
+:is(.hero-gallery__slide--ldd, .hero-gallery__slide--overview) .hero-gallery__title {
+    max-width: 13em;
+    font-size: clamp(1.45rem, 3.5vw, 3.2rem);
 }
 
 .hero-gallery__slide--ldd .hero-gallery__title {
@@ -303,14 +338,24 @@ body.is-scrolled #hero::before {
     word-break: keep-all;
 }
 
-.hero-gallery__slide--ldd .hero-gallery__action {
+.hero-gallery__slide--overview .hero-gallery__title {
+    max-width: 24em;
+    font-size: clamp(1.32rem, 3vw, 2.65rem);
+    text-wrap: wrap;
+}
+
+.hero-gallery__slide--overview .hero-gallery__title > span {
+    white-space: nowrap;
+}
+
+:is(.hero-gallery__slide--ldd, .hero-gallery__slide--overview) .hero-gallery__action {
     display: inline-flex;
     gap: 0.5ch;
     align-items: center;
     min-height: 44px;
 }
 
-.hero-gallery__slide--ldd .hero-gallery__action:focus-visible {
+:is(.hero-gallery__slide--ldd, .hero-gallery__slide--overview) .hero-gallery__action:focus-visible {
     outline-offset: 3px;
 }
 
@@ -459,6 +504,13 @@ body.is-scrolled #hero::before {
 
     #hero .about-trigger {
         width: 38px;
+    }
+
+    .hero-gallery__slide--overview .hero-gallery__caption {
+        justify-items: center;
+        width: 100%;
+        padding-inline: 0.9rem;
+        text-align: center;
     }
 
     #scroll-hint {

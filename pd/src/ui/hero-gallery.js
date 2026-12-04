@@ -28,6 +28,7 @@ export function createHeroGallery(root) {
     if (slides.length < 2 || steps.length !== 2 || !controls) return;
 
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    const overview = root.querySelector('[data-gallery-overview]');
     const ldd = root.querySelector('[data-gallery-ldd]');
     const orbit = root.querySelector('[data-gallery-orbit]');
     const timeline = root.querySelector('[data-gallery-timeline]');
@@ -46,6 +47,15 @@ export function createHeroGallery(root) {
     function register(el, create) {
         if (el) previews.set(el.closest('[data-gallery-slide]'), { el, create });
     }
+    register(overview, async () => {
+        const { createOverviewPreview } = await import('../backgrounds/overview-gemini.js');
+        const { draw } = createOverviewPreview(overview);
+        return seconds => {
+            if (!overview.clientWidth || !overview.clientHeight) return false;
+            draw(seconds);
+            return true;
+        };
+    });
     register(ldd, async () => (await import('./hero-ldd-preview.js')).createLddPreview(ldd));
     if (orbit) register(orbit, () => createOrbit(orbit));
     register(timeline, async () => (await import('./hero-timeline-preview.js')).createTimelinePreview(timeline));

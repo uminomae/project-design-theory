@@ -152,6 +152,8 @@ export const TRANSLATIONS = {
     "hero.noticeGuide":
       '進め方そのものをどう設計するかは、<a href="./reader/susumekata.html">プロジェクトデザイン概論</a>で考えます。',
     "heroGallery.label": "図",
+    "heroGallery.overviewTitleFirst": "プロジェクトデザイン",
+    "heroGallery.overviewTitleLast": "とはなにか？",
     "heroGallery.lddTitle": "何に駆られて<wbr>プロジェクトを行うのか？",
     "heroGallery.lddPage": "Love駆動開発と呼びたいもの β",
     "heroGallery.age": "架空の一人の年齢",
@@ -483,6 +485,8 @@ export const TRANSLATIONS = {
     "hero.noticeGuide":
       'The <a href="./reader/susumekata.html">Introduction to Project Design</a> explores how to design the way we proceed.',
     "heroGallery.label": "Figures",
+    "heroGallery.overviewTitleFirst": "What is project",
+    "heroGallery.overviewTitleLast": " design?",
     "heroGallery.lddTitle": "What drives us to undertake projects?",
     "heroGallery.lddPage": "What I Want to Call Love-Driven Development β",
     "heroGallery.age": "Age of a fictional person",
