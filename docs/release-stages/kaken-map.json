@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 124,
-  "mapped_pages": 104,
+  "pages": 125,
+  "mapped_pages": 105,
   "sho": 296,
   "touched": 40,
   "chu": 66,
@@ -542,6 +542,7 @@
         "psychological-safety",
         "psychological-safety-en",
         "emotional-processing",
+        "self-other-boundary",
         "william-james-self-ja"
        ]
       },
@@ -586,6 +587,7 @@
         "psychological-safety",
         "psychological-safety-en",
         "emotional-processing",
+        "self-other-boundary",
         "stages-defense",
         "via-vulnerability"
        ]
@@ -2500,6 +2502,7 @@
   "reasoning": "推論とは",
   "rotation-multiplication": "回転の掛け算",
   "emotional-processing": "感情処理とは",
+  "self-other-boundary": "自他境界とは",
   "shikan": "止観とは",
   "soft-skills": "ソフトスキル・非認知能力とは",
   "stages-defense": "発達段階と心理的防衛機制",

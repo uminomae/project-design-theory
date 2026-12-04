@@ -487,6 +487,12 @@ PAGES = [
         "flow",
     ),
     (
+        ROOT / "knowledge/research/self-other-boundary/READER-self-other-boundary.md",
+        ROOT / "scripts/reader-self-other-boundary-template.html",
+        ROOT / "reader/self-other-boundary.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/einstein-rosen-bridge/READER-einstein-rosen-bridge.md",
         ROOT / "scripts/reader-einstein-rosen-bridge-template.html",
         ROOT / "reader/einstein-rosen-bridge.html",
