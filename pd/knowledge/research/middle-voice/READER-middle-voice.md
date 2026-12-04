@@ -18,11 +18,11 @@
 
 <div class="tablefit cols-2">
 
-| 古い文法 | 中動は、一部は能動を、一部は受動を表す態（トラクス『文法の技術』） |
+| 古い文法 | 中動は、あるときは能動を、あるときは受動を表す態（トラクス『文法の技術』） |
 |---|---|
 | 主語の位置 | 能動では過程は主語から出て外で成し遂げられ、中動では主語が過程の内にいる（バンヴェニスト 1950） |
-| 作用を受ける主語 | 中動は、行為が主語に特別に関わって行われることを示す（スマイス 1920）。行為者である主語が、行為からも作用を受ける（バーバー 1975） |
-| 見分けにくさ | 出来事を始める者と行き着く先が、はっきり分かれていない（ベック 1998 が紹介するケマー 1993 の枠組み） |
+| 作用を受ける主語 | 中動は、行為が主語に特別に関わって行われることを示す（スマイス 1920）。行為者である主語が、行為からも作用を受ける（バーバー 1975 が紹介する、ギリシア語の教師たちの説明） |
+| 見分けにくさ | いちばん典型には、出来事を始める者と行き着く先が、はっきり分かれていない（ベック 1998 が紹介するケマー 1993 の枠組み） |
 
 </div>
 
@@ -32,15 +32,15 @@
 
 <!--OPEN-->
 
-<a id="mv-thrax"></a>中動という名前は、古代ギリシアの文法から来ています。紀元前 2 世紀ごろの文法家ディオニュシオス・トラクスの『文法の技術』は、態を三つ数えました。能動・受動・中動です。そして中動を、一部は能動を、一部は受動を表すもの、と書いています。
+<a id="mv-thrax"></a>中動という名前は、古代ギリシアの文法から来ています。紀元前 2 世紀ごろの文法家ディオニュシオス・トラクスの『文法の技術』は、態を三つ数えました。能動・受動・中動です。そして中動を、あるときは能動を、あるときは受動を表すもの、と書いています。
 
-たとえば日本語の「惚れる」は、自分がすることでも、誰かにされることでもないように感じられます。自分から惚れようとして惚れるわけでもなく、誰かに惚れさせられたとも言い切れません。古い文法の言い方で言えば、能動と受動のあいだにある動きです。
+たとえば日本語の「惚れる」は、自分がすることでも、誰かにされることでもないように感じられます。自分から惚れようとして惚れるわけでもなく、誰かに惚れさせられたとも言い切れません。このページの問いに引き寄せて言えば、能動と受動のあいだにある動きです。
 
-<a id="mv-older"></a>ただ、言語学の研究は、能動と受動の対よりも前に、能動と中動の対があったと見ています。印欧語族のもとの言葉（印欧祖語）では、より根本の区別は能動と中動のあいだにあった、とバーバーは書きます。スマイスのギリシア語の文法書も、受動は中動から発達した、と書きます。ルラーギらの 2021 年の論文は、古い印欧語は、少なくとも現在とアオリスト（時の形の一つ）では能動と中動の二つの態を形として完全に持っていて、受動の働きはあとの発達だ、と今の研究の見方をまとめています。受動が中動から分かれたのなら、中動は、能動と受動を混ぜてできたものではないことになります。
+<a id="mv-older"></a>ただ、印欧語の歴史の研究は、能動と受動の対よりも前に、能動と中動の対があったと見ています。印欧語族のもとの言葉（印欧祖語）では、より根本の区別は能動と中動のあいだにあった、とバーバーは書きます。スマイスのギリシア語の文法書も、受動は中動から発達した、と書きます。ルラーギらの 2021 年の論文は、古い印欧語は、少なくとも現在とアオリスト（時の形の一つ）では能動と中動の二つの態を形として完全に持っていて、受動の働きはあとの発達だ、と今の研究の見方をまとめています。受動が中動から分かれたのなら、中動は、能動と受動を混ぜてできたものではないことになります。
 
 <details><summary>出典</summary>
 
-出典：ディオニュシオス・トラクス『文法の技術』§15。Davidson, T.（訳）(1874) *[The Grammar of Dionysios Thrax](https://archive.org/details/grammarofdionysi00dionuoft)*, St. Louis: Studley（Internet Archive のトロント大学の蔵書の走査で本文照合済。pp.11–12 の「There are three Dispositions: Activity, Passivity, and Mediality」と、中動を「partly activity and partly passivity」とする段。英語の訳を Claude が日本語にした）。／Barber, E. J. W. (1975) "[Voice—Beyond the Passive](https://journals.linguisticsociety.org/proceedings/index.php/BLS/article/download/2356/2126)", *Proceedings of the First Annual Meeting of the Berkeley Linguistics Society*, 16–24（米国言語学会の論文集の公開版で本文照合済。p.16）。／Smyth, H. W. (1920) *[A Greek Grammar for Colleges](https://archive.org/details/agreekgrammarfo02smytgoog)*, American Book Company（Internet Archive の走査で本文照合済。§1735 a「The passive has been developed from the middle」）。／Luraghi, S., Inglese, G., & Kölligan, D. (2021) "[The passive voice in ancient Indo-European languages](https://doi.org/10.1515/flin-2021-2033)", *Folia Linguistica Historica* 42(2):339–391（[KU Leuven の大学リポジトリの版](https://lirias.kuleuven.be/retrieve/2eec418d-037e-4edd-9940-e035de3b0eb2)で本文照合済。p.340・p.342）。
+出典：ディオニュシオス・トラクス『文法の技術』§15。Davidson, T.（訳）(1874) *[The Grammar of Dionysios Thrax](https://archive.org/details/grammarofdionysi00dionuoft)*, St. Louis: Studley（Internet Archive のトロント大学の蔵書の走査で本文照合済。pp.11–12 の「There are three Dispositions: Activity, Passivity, and Mediality」と、中動を「partly activity and partly passivity」とする段。英語の訳を Claude が日本語にした。中動の段は、ギリシア語の本文〔[ウィキソースの版](https://el.wikisource.org/wiki/%CE%A4%CE%AD%CF%87%CE%BD%CE%B7_%CE%93%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AE)で照合〕の「ποτὲ μὲν ἐνέργειαν ποτὲ δὲ πάθος」に合わせて、「あるときは…あるときは…」と訳した）。／Barber, E. J. W. (1975) "[Voice—Beyond the Passive](https://journals.linguisticsociety.org/proceedings/index.php/BLS/article/download/2356/2126)", *Proceedings of the First Annual Meeting of the Berkeley Linguistics Society*, 16–24（米国言語学会の論文集の公開版で本文照合済。p.16）。／Smyth, H. W. (1920) *[A Greek Grammar for Colleges](https://archive.org/details/agreekgrammarfo02smytgoog)*, American Book Company（Internet Archive の走査で本文照合済。§1735 a「The passive has been developed from the middle」）。／Luraghi, S., Inglese, G., & Kölligan, D. (2021) "[The passive voice in ancient Indo-European languages: inflection, derivation, periphrastic verb forms](https://doi.org/10.1515/flin-2021-2033)", *Folia Linguistica Historica* 42(2):339–391（[KU Leuven の大学リポジトリの版](https://lirias.kuleuven.be/retrieve/2eec418d-037e-4edd-9940-e035de3b0eb2)で本文照合済。p.340・p.342）。
 
 </details>
 
@@ -60,7 +60,7 @@
 
 <details><summary>出典</summary>
 
-出典：Benveniste, É. (1950) "Actif et moyen dans le verbe"（[Bader 1997 の引用で読んだ](https://journals.openedition.org/linx/966)）, *Journal de Psychologie* 43:121–129。再録：*Problèmes de linguistique générale* I, Gallimard 1966, pp.168–175（Bader が頁つきで逐語に引いた文で読んだ。PLG I p.172 の「le sujet est intérieur au procès」、p.173 の、能動では主語が行い、中動では主語が自らに作用を受けながら行う、とする文と、主語が過程の外か内かで位置を定める、とする文、p.174 の外の態・内の態の呼び替え、pp.172–173 の「眠る」と「眠らせる」の例）。／Bader, F. (1997) "[Actif et moyen dans le verbe](https://doi.org/10.4000/linx.966)", *Linx* 9:41–59（[OpenEdition の出版社の版](https://journals.openedition.org/linx/966)で本文照合済。pp.42–48）。仏語の訳は Claude。
+出典：Benveniste, É. (1950) "Actif et moyen dans le verbe"（[Bader 1997 の引用で読んだ](https://journals.openedition.org/linx/966)）, *Journal de psychologie normale et pathologique* 43:121–129。再録：*Problèmes de linguistique générale* I, Gallimard 1966, pp.168–175（Bader が頁つきで逐語に引いた文で読んだ。PLG I p.172 の「le sujet est intérieur au procès」、p.173 の、能動では主語が行い、中動では主語が自らに作用を受けながら行う、とする文と、主語が過程の外か内かで位置を定める、とする文、p.174 の外の態・内の態の呼び替え、pp.172–173 の「眠る」と「眠らせる」の例）。／Bader, F. (1997) "[Actif et moyen dans le verbe](https://doi.org/10.4000/linx.966)", *Linx* 9:41–59（[OpenEdition の出版社の版](https://journals.openedition.org/linx/966)で本文照合済。pp.42–48）。仏語の訳は Claude。
 
 </details>
 
@@ -68,15 +68,15 @@
 
 <a id="mv-affected"></a>バンヴェニストが主語の位置で定めたのに対して、ギリシア語を教える文法書は、行いが主語にどう返ってくるかに目を向けてきました。スマイスの文法書は、中動は、行為が主語に特別に関わって行われることを示す、と書きます。主語が、自分に利害のあることをしているように表す、とも書きます。
 
-バーバーは、ギリシア語の教師たちの説明をまとめて、中動の芯を主語の関与と呼びます。行為者である主語が、行為からも何らかの作用を受ける、という意味です。さらに、再帰や相互を表す印は、主語が行為者であってもなくても、主語が行為に作用を受ける状況を表す印として捉え直され、中動の印になっていきうる、と書いています。
+バーバーは、ギリシア語の教師たちの説明をまとめて、中動の芯を主語の関与と呼びます。行為者である主語が、行為からも何らかの作用を受ける、という意味です。バーバー自身は、中動を、主語と、文の中のほかの名詞句が同じものだと示す印として捉えます。妻をめとるの中動なら、「自分のために」の「自分」が主語と同じだと示している、という読みです。さらに、ロマンス語で再帰の形が受動に使われる例（フランス語の「扉は二時に閉まる」）を挙げ、再帰や相互を表す印が受動の領分へ広がると、主語が行為者であってもなくても、主語が行為に作用を受ける状況を表す印として捉え直され、中動の印になっていきうる、と書いています。
 
-この見方では、中動の主語は、自分のために意図して行う者でもありえます。バーバーの挙げる例には、妻をめとる、自分のために分け前を取る、があります。中動は、意図しないことの印ではありません。
+この見方では、中動の主語は、自分のために意図して行う者でもありえます。バーバーの挙げる例には、妻をめとる、自分のために分け前を取る、があります。中動は、意図しないことの印とは限りません。
 
-もう一つ、ルラーギらは、印欧祖語の中動のもとの意味について議論は続いているが、少なくとも一部は、制御されない出来事（状態と、状態の変わり始め）や再帰とつながる、という点では研究者の意見が一致している、と書きます。する者が出来事を握っているかどうか、という問いが、ここで出てきます。
+もう一つ、ルラーギらは、印欧祖語の中動のもとの意味について議論は続いているが、少なくとも一部は、制御されない出来事（状態と、状態の変化）や再帰とつながる、という点では研究者の意見がおおむね一致している、と書きます。する者が出来事を握っているかどうか、という問いが、ここで出てきます。
 
 <details><summary>出典</summary>
 
-出典：Smyth (1920) *[A Greek Grammar for Colleges](https://archive.org/details/agreekgrammarfo02smytgoog)*（上の章の出典と同じ版。§1713「The middle voice shows that the action is performed with special reference to the subject」と §1714）。／Barber (1975) "[Voice—Beyond the Passive](https://journals.linguisticsociety.org/proceedings/index.php/BLS/article/download/2356/2126)"（上の章の出典と同じ版。p.17 の主語の「involvement」と「the agentive subject is also affected in some way by the action」、p.18 の例、p.23 の「any situation in which the subject is affected by the action, whether or not it is also the agent of the action」）。／Luraghi ら (2021) "[The passive voice in ancient Indo-European languages](https://doi.org/10.1515/flin-2021-2033)"（上の章の出典と同じ版。p.342 の「uncontrolled events, both stative and inchoative」）。
+出典：Smyth (1920) *[A Greek Grammar for Colleges](https://archive.org/details/agreekgrammarfo02smytgoog)*（上の章の出典と同じ版。§1713「The middle voice shows that the action is performed with special reference to the subject」と §1714）。／Barber (1975) "[Voice—Beyond the Passive](https://journals.linguisticsociety.org/proceedings/index.php/BLS/article/download/2356/2126)"（上の章の出典と同じ版。p.17 の主語の「involvement」と「the agentive subject is also affected in some way by the action」、p.17 の「marking identities between the surface subject and other NP's」と p.18 の「signaling that some nonsubject NP in the sentence proposition is identical with the surface subject」、p.18 の例、p.23 の「any situation in which the subject is affected by the action, whether or not it is also the agent of the action」）。／Luraghi ら (2021) "[The passive voice in ancient Indo-European languages](https://doi.org/10.1515/flin-2021-2033)"（上の章の出典と同じ版。p.342 の「uncontrolled events, both stative and inchoative」）。
 
 </details>
 
@@ -84,19 +84,19 @@
 
 <a id="mv-kemmer"></a>多くの言語を比べて中動を定め直したのが、言語学者のケマーの 1993 年の本です。ここでは、ベラクーラ語（カナダ西岸の言葉）の中動を調べたベックの 1998 年の論文が、ケマーの枠組みを紹介し、使っている文から見ます。
 
-ベックの紹介では、ケマーは中動を、出来事の精緻化（どれだけ細かく分けて言い表すか）が比較的低いこととして定めます。いちばん典型なのは、節が二つの参与者、つまり出来事を始める者と行き着く先を、はっきり分けないことです。他動詞の文では、始める者から行き着く先へ働きかけが向かい、二つは別々の者として言い表されます。中動は、再帰（自分を洗う、のような形）と並んで、一人の出来事と二人の出来事のあいだに置かれます。
+ベックの紹介では、ケマーは中動を、出来事の精緻化（どれだけ細かく分けて言い表すか）が比較的低いこととして定めます。いちばん典型なのは、節が二つの参与者、つまり出来事を始める者と行き着く先を、はっきり分けないことです。典型的な他動の出来事では、始める者から行き着く先へ働きかけが向かい、二つは別々の者として言い表されます。中動は、再帰（自分を洗う、のような形）と並んで、参与者が一つの出来事と二つの出来事のあいだに置かれます。
 
-<a id="mv-kemmer-kinds"></a>ベックは、この枠組みで、中動のいくつかの使い方を説明します。
+<a id="mv-kemmer-kinds"></a>ベックは、この枠組みで、中動の使い方と、その読みを説明します。
 
 - 認知と感情の動詞（腹を立てる など）に中動が付くのは、主語を、自分の認知や感情のはたらきと幾らか分かれたものとして表すからだ、とケマーは見る、とベックは書きます。行き着く先は、主語自身の心になります。
-- 状態の変わり始めを、表に出た行為者や原因なしに起きるものとして言う使い方を、ケマーは自発の出来事の中動と呼ぶ、とベックは書きます。ベックはそこに、主語の性質が、ふつうなら行為者がするように出来事を起こしている、という読みを足します。
-- ベック自身は、変わり始めの中動について、出来事の始めと終わりで主語が同じでないことが、主語を一つでないものとして言い表させているのではないか、と読みます。
+- 状態の変化を、表に出た行為者や原因なしに起きるものとして言う使い方を、ケマーは自発の出来事の中動と呼ぶ、とベックは書きます。ベックはそこに、主語の性質が、ふつうなら行為者がするように出来事を起こしている、という、デイヴィスとサンダース（1989）の読みを引きます。
+- ベック自身は、同じ類のうち変わり始めの中動について、別の読みとして、出来事の始めと終わりで主語が同じでないことが、主語を一つでないものとして言い表させているのではないか、と読みます。
 
-一つめの使い方は、私を、心のはたらきの私と、それを持つ私とに分けて言い表している、と読めそうです。二つめの使い方では、出来事を起こしているのが、私の意図でなく、私の性質や、私を含む周りの何かであるように言い表されます。三つめの使い方は、なってしまうことを、始めと終わりで同じでない私として言い表しています。
+一つめの使い方は、私を、心のはたらきの私と、それを持つ私とに分けて言い表している、と読めそうです。二つめの読みでは、出来事を起こしているのが、私の意図でなく、私の性質や、私を含む周りの何かであるように言い表されます。三つめの読みは、なってしまうことを、始めと終わりで同じでない私として言い表しています。
 
 <details><summary>出典</summary>
 
-出典：Beck, D. (1998) "Unitariness of participant and event in the Bella Coola middle voice"（ブリティッシュコロンビア大学の言語学の論文の置き場に公開されていた版の [Wayback の記録](https://web.archive.org/web/20250814222012/https://lingpapers.sites.olt.ubc.ca/files/2018/03/1998_Beck.pdf)〔2025 年 8 月 14 日〕で本文照合済。12 頁。冒頭の「relatively low elaboration of events」の紹介、低い参与者の見分けやすさ、再帰と中動を一人と二人の出来事のあいだに置く段、自発の出来事の中動〔3.3 節〕、時間の上で一つでない主語の読み、認知と感情の動詞の段）。ケマーの本は Kemmer, S. (1993) *[The Middle Voice](https://doi.org/10.1075/tsl.23)*, John Benjamins（このページはベックの紹介で読んだ）。英語の訳は Claude。
+出典：Beck, D. (1998) "Unitariness of participant and event in the Bella Coola middle voice"（ブリティッシュコロンビア大学の言語学の論文の置き場に公開されていた版の [Wayback の記録](https://web.archive.org/web/20250814222012/https://lingpapers.sites.olt.ubc.ca/files/2018/03/1998_Beck.pdf)〔2025 年 8 月 14 日〕で本文照合済。印刷の pp.12–34。冒頭の「relatively low elaboration of events」の紹介、低い参与者の見分けやすさ、再帰と中動を一人と二人の出来事のあいだに置く段、自発の出来事の中動と、そこで引かれる Davis & Saunders (1989) の読み〔3.3 節〕、時間の上で一つでない主語の読み、認知と感情の動詞の段）。ケマーの本は Kemmer, S. (1993) *[The Middle Voice](https://doi.org/10.1075/tsl.23)*, John Benjamins（このページはベックの紹介で読んだ）。英語の訳は Claude。
 
 </details>
 
@@ -104,23 +104,23 @@
 
 ここまでの四つのほかにも、中動を定めた人がいます。目を向ける所の違いが見えるように、一人ずつ短く並べます。
 
-<a id="mv-others-schauplatz"></a>**主語の領分が、行いの起こる場所になる。** ギリシア語文法のブルークマン（1900 年）は、能動と中動の両方の形を持つ動詞について書いています。そこでの中動の形は、動詞の表すことが主語の領分（Sphäre）を舞台（Schauplatz）とすることを際立たせる、という説明です。能動の形は、働きの向きを決めないままにします。「私は洗う」の中動は、洗うことを自分の身に行う、という色合いを添えます。
+<a id="mv-others-schauplatz"></a>**主語の領分が、行いの起こる場所になる。** ギリシア語文法のブルークマン（1900 年）は、能動と中動の両方の形を持つ動詞について書いています。そこでの中動の形は、動詞の表すことが主語の領分（Sphäre）を舞台（Schauplatz）とすることを際立たせる、という説明です。動詞が他動詞なら、能動の形は、働きの向きを決めないままにします。「私は洗う」の中動は、洗うことを自分の身に行う、という色合いを添えます。
 
-**主語から出て、主語へ戻る。** キューナーとゲルトのギリシア語文法（1898 年）は、中動の形を、主語から出て、また主語へ戻る働きの表れとします。働きは、主語だけにとどまることも、主語の領分にある物に結びつくこともあります。中動そのものは決まった格の関係を表さず、ごく一般に、行為が主語の領分の内で起こるものとして示すだけだ、とも書いています。
+**主語から出て、主語へ戻る。** キューナーとゲルトのギリシア語文法（1898 年）は、中動の形を、主語から出て、また主語へ戻る働きの表れとします。働きは、主語だけにとどまることも、主語の領分に関わる物（そこへ引き込まれる物や、そこから離される物も）に結びつくこともあります。中動そのものは決まった格の関係を表さず、ごく一般に、行為が主語の領分の内で起こるものとして示すだけだ、とも書いています。
 
-<a id="mv-others-vorgang"></a>**行為でなく、主語が参与する出来事。** 印欧語を比べたデルブリュック（1897 年）は、能動の主な役割を、人を行う者として示すこととし、中動は、主語が参与する出来事（Vorgang）を表すとします。たとえばサンスクリット語の「食べる」は、食べる行いだけを見る行為で、「享受する」は、主語の全体が参与する出来事です。行為から出来事を経て状態までは切れ目なく続いていて、どちらとも決めにくい動詞もある、と断っています。
+<a id="mv-others-vorgang"></a>**主語が参与する出来事。** 印欧語を比べたデルブリュック（1897 年）は、能動の主な役割を、人を行う者として示すこととし、中動は、主語が参与する出来事（Vorgang）を表すとします。たとえばサンスクリット語の「食べる」は、食べる行いだけを見る行為で、「享受する」は、主語の全体が参与する出来事です。行為から出来事を経て状態までは切れ目なく続いていて、どちらとも決めにくい動詞もある、と断っています。
 
 **主語が、特に巻き込まれ、関心を持つ。** ギルダースリーヴのギリシア語の文法（1900 年）は、中動を、主語が動詞の行いに、何か特別な形で巻き込まれ、または関心を持つことを表す、とします。再帰（自分を洗う）より意味はずっと広く、能動と訳し分けられない所にまで移っていく、と書いています。
 
 <a id="mv-others-personal-sphere"></a>**行いの展開が、行為者の領分の中に閉じる。** タガログ語を調べたナガヤ（2009 年）は、柴谷の態の枠組みに立って、中動では、行いの展開が行為者の個人の領分（personal sphere）の中に閉じ、その効果が行為者自身に返るとします。バンヴェニストなどの昔からの説明と響き合う、とも書いています。
 
-<a id="mv-others-jihatsu"></a>**日本語の自発は、動作主の側から述べる。** 志波（2020 年）は、日本語の「れる・られる」の表す自発（思い出される、など）を、動作主（行いの主。典型的には話し手）に視点があり、その側から「自分に意志がないのに自分の行為が自然に発生する」と述べるものとします。「動作主の介在なしに変化が実現する」ことを表す自動詞の文とは、見る側が違います。
+<a id="mv-others-jihatsu"></a>**日本語の自発は、動作主の側から述べる。** 志波（2020 年）は、中動そのものでなく、日本語の「れる・られる」の表す自発（思い出される、など）を、動作主（行いの主。典型的には話し手）に視点があり、その側から「自分に意志がないのに自分の行為が自然に発生する」と述べるものとします。「動作主の介在なしに変化が実現する」ことを表す自動詞の文とは、見る側が違います。
 
-中動を、どの動詞から定めるかでも分かれています。デルブリュックは、中動の形だけを持つ動詞にいちばん古い使い方があると見ました。ブルークマンは、起源ははっきりしないとして、両方の形を持つ動詞から始めます。そこでなら、中動の形の意味をいちばん確かに捉えられるからです。
+中動を、どの動詞から定めるかでも分かれています。デルブリュックは、能動だけ・中動だけの形を持つ動詞から始め、中動の形だけを持つ動詞にいちばん古い使い方があると見ました。ブルークマンは、起源ははっきりしないとして、両方の形を持つ動詞から始めます。そこでなら、中動の形の意味をいちばん確かに捉えられるからです。
 
 <details><summary>出典</summary>
 
-出典：Brugmann, K. (1900) *[Griechische Grammatik](https://archive.org/details/griechischegramm00brug)*, 3. Aufl., München: Beck（Internet Archive の走査の読み取り文で本文照合済。§519 の注と §520）。／Kühner, R., &amp; Gerth, B. (1898) *[Ausführliche Grammatik der griechischen Sprache](https://archive.org/details/p1ausfhrlichegra02khuoft)*, II.1, 3. Aufl., Hannover: Hahn（同じく本文照合済。§374・p.100）。／Delbrück, B. (1897) *[Vergleichende Syntax der indogermanischen Sprachen](https://archive.org/details/vergleichendesyn02delb)*, II, Strassburg: Trübner（同じく本文照合済。pp.424–425。中動だけの動詞から始める点は、Brugmann §519 の注の紹介による）。／Gildersleeve, B. L. (1900) *[Syntax of Classical Greek](https://archive.org/details/syntaxofclassica01gildiala)*, I, American Book Company（同じく本文照合済。§145）。／Nagaya, N. (2009) "[The Middle Voice in Tagalog](https://doi.org/10.5281/zenodo.5527386)", *Journal of the Southeast Asian Linguistics Society* 1:159–188（Zenodo の公開版で本文照合済。p.164。柴谷の枠組みは Shibatani 2006 をナガヤの紹介で読んだ）。／志波彩子（2020）「[受身・可能とその周辺構文によるヴォイス体系の対照言語学的考察](https://ls-japan.org/wp-content/uploads/2024/02/158_shiba.pdf)」『言語研究』158（日本言語学会の公開版で本文照合済。p.93）。独語・英語の訳は Claude。
+出典：Brugmann, K. (1900) *[Griechische Grammatik](https://archive.org/details/griechischegramm00brug)*, 3. Aufl., München: Beck（Internet Archive の走査の読み取り文で本文照合済。§519 の注と §520）。／Kühner, R., &amp; Gerth, B. (1898) *[Ausführliche Grammatik der griechischen Sprache](https://archive.org/details/p1ausfhrlichegra02khuoft)*, II.1, 3. Aufl., Hannover: Hahn（同じく本文照合済。§374・p.100）。／Delbrück, B. (1897) *[Vergleichende Syntax der indogermanischen Sprachen](https://archive.org/details/vergleichendesyn02delb)*, II, Strassburg: Trübner（同じく本文照合済。pp.415–416・pp.424–425。能動だけ・中動だけの動詞から始める点は p.415、中動だけの動詞にいちばん古い使い方を見る点は Brugmann §519 の注の紹介による）。／Gildersleeve, B. L.（with C. W. E. Miller）(1900) *[Syntax of Classical Greek](https://archive.org/details/syntaxofclassica01gildiala)*, I, American Book Company（同じく本文照合済。§145）。／Nagaya, N. (2009) "[The Middle Voice in Tagalog](https://doi.org/10.5281/zenodo.5527386)", *Journal of the Southeast Asian Linguistics Society* 1:159–188（Zenodo の公開版で本文照合済。p.164。柴谷の枠組みは Shibatani 2006 をナガヤの紹介で読んだ）。／志波彩子（2020）「[受身・可能とその周辺構文によるヴォイス体系の対照言語学的考察――古代日本語と現代スペイン語――](https://ls-japan.org/wp-content/uploads/2024/02/158_shiba.pdf)」『言語研究』158:91–116（日本言語学会の公開版で本文照合済。p.93）。独語・英語の訳は Claude。
 
 </details>
 
@@ -128,7 +128,7 @@
 
 ### 保持論点
 
-- 四つの定め方は、互いにどう重なるか。バンヴェニストの主語の内と外、古い文法のする・される、は二つの極の対の形をしている。ケマーの言う、始める者と行き着く先の見分けにくさは、多い少ないの度合いの形をしていて、形が違う。
+- 四つの定め方は、互いにどう重なるか。バンヴェニストの主語の内と外は、二つの極の対の形をしている。古い文法は、する・されるの二つを立て、中動を三つめに数える。ケマーの言う、始める者と行き着く先の見分けにくさは、多い少ないの度合いの形をしていて、形が違う。
 - 自発の出来事の中動で、出来事を起こしているように言い表される主語の性質は、pjdhiro の言う「周りの環境」とどう重なるか。
 
 ### 原典の読み方

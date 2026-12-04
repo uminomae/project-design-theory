@@ -162,7 +162,7 @@
       "source": "cg2013",
       "page": "34",
       "heading": "主な不安",
-      "ja": "大事な人や仲間に認められず、見捨てられること",
+      "ja": "大事な人に認められないこと、見捨てられること。自分の集団から拒まれること",
       "states": [
         "not-belonging"
       ]
@@ -312,7 +312,7 @@
       "source": "cg2013",
       "page": "58",
       "heading": "段階の記述",
-      "ja": "自分の中の違う部分をまとめることが、いちばんの不安。古い合理の自分と新しい自分の両方でいられるが、本当の自分が分からない",
+      "ja": "自分の中の違う部分をまとめることが、この段階に広く見られる不安。古い合理の自分と新しい自分の両方でいられるが、いくつもの人格があるのではとおそれ、混乱し、引き裂かれる",
       "states": [
         "losing-ground"
       ]
@@ -372,7 +372,7 @@
       "source": "cg2013",
       "page": "59",
       "heading": null,
-      "ja": "全員の声を等しく扱おうとする集団で、一方的・非協力的・抑圧的と見られることをおそれて、誰も先に立って決めなくなる",
+      "ja": "全員の声を等しく扱おうとする集団で、公平さと声を重んじることが行き過ぎると、一方的・非協力的・抑圧的と見られることをおそれて、誰も先に立って決めなくなることがある",
       "states": [
         "seen-as-imposing"
       ]
@@ -394,7 +394,7 @@
       "source": "cg2013",
       "page": "71",
       "heading": "抑うつ",
-      "ja": "自分のかけがえのない可能性を果たせていない、自分に期待する大きさに届いていないと感じると、暮らしに満たされなくなる。勇気と、自分で動かせる感じを失うことが、大きな重荷になる",
+      "ja": "自分のかけがえのない可能性を果たせていない、自分に期待する大きさに届いていないと感じると、暮らしに満たされなくなる。勇気と、自分で動かせる感じと力を失うことが、大きな重荷になりうる",
       "states": [
         "unfulfilled"
       ]
@@ -476,7 +476,7 @@
       "source": "cg2013",
       "page": "85",
       "heading": "主な不安",
-      "ja": "その複雑さのまま理解し、経験に寄り添ってくれる人が、ほとんどいないこと",
+      "ja": "その複雑さのまま理解し、経験に寄り添ってくれる人は、ほとんどいないのではないか、ということ",
       "states": [
         "not-understood"
       ]
@@ -500,7 +500,7 @@
       "source": "cg2013",
       "page": "85",
       "heading": "主な不安",
-      "ja": "理解されない感じに伴う、深い孤独",
+      "ja": "認められない、理解されないという感じに伴うことのある、深い孤独",
       "states": [
         "not-understood"
       ]
@@ -2023,7 +2023,7 @@
             "items": [
               "sp-main"
             ],
-            "text": "消されること、従わされること"
+            "text": "滅ぼされること、隷属させられること"
           },
           "defense": {
             "items": [
@@ -2045,7 +2045,7 @@
             "items": [
               "conf-def"
             ],
-            "text": "投影と取り入れ。問題を否認し、言い換え、白く塗る。葛藤を避ける"
+            "text": "投影と取り入れ（主な対処）。問題は否認し、言い換え、白く塗る（問題の解き方）。葛藤を避ける"
           }
         },
         {
@@ -2113,7 +2113,7 @@
         },
         {
           "stage": "construct-aware",
-          "label": "構成への気づき以降",
+          "label": "構成への気づき",
           "fear": {
             "items": [
               "ca-main"
@@ -2220,7 +2220,7 @@
           "fear": {
             "items": [
               "pl-box",
-              "pl-dep-c"
+              "pl-parts"
             ],
             "text": "慣習の枠へ引き戻されること。ばらばらに見えてきた自分の部分をまとめること"
           },
@@ -2363,7 +2363,7 @@
           "fear": {
             "items": [
               "pl-box",
-              "pl-dep-c"
+              "pl-parts"
             ],
             "text": "Being pulled back into conventional frames. Integrating the parts of oneself that have come to look scattered"
           },
@@ -2463,7 +2463,7 @@
             "items": [
               "ex-main"
             ],
-            "text": "Losing the special status one has just acquired"
+            "text": "Losing the newly found sense of one's own specialness"
           },
           "reading": "psychological-safety-en-expert"
         },
@@ -2591,7 +2591,7 @@
             "items": [
               "ex-main"
             ],
-            "text": "Losing the special status one has just acquired"
+            "text": "Losing the newly found sense of one's own specialness"
           },
           "defense": {
             "items": [
@@ -2754,7 +2754,7 @@
             "items": [
               "ex-main"
             ],
-            "text": "Losing the special status one has just acquired"
+            "text": "Losing the newly found sense of one's own specialness"
           },
           "defense": {
             "items": [
