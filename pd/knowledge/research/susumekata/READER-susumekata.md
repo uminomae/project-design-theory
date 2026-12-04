@@ -331,35 +331,35 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 </details>
 
-### 計画どおりに進まないことは、どう書かれてきたか
+<details id="ps-plan-views"><summary>計画どおりに進まないことは、どう書かれてきたか</summary>
 
-<a id="ps-plan-views"></a>計画と、実際に起きることの間を扱った研究と実践を、分野ごとに並べます。
+計画と、実際に起きることの間を扱った研究と実践を、分野ごとに並べます。
 
-<details class="ps-sub" id="指図とその場の行為" open><summary>指図と、その場の行為（人と機械のやりとり）</summary>
+<details class="ps-sub" id="指図とその場の行為"><summary>指図と、その場の行為（人と機械のやりとり）</summary>
 
 人類学から人と機械のやりとりを研究したサッチマンは、複写機を使おうとする人のやりとりを調べました。手順書や計画のように、何をするかを前もって書いたものは、実際に行う人が、その場の事情に合わせて足りない所を埋めることを、あてにしている。そして、その埋め方までは書き尽くせない、と 2007 年に自分の 1987 年の本の論点をまとめています。
 
 </details>
 
-<details class="ps-sub" id="意図した戦略と形になった戦略" open><summary>意図した戦略と、形になった戦略（組織の戦略）</summary>
+<details class="ps-sub" id="意図した戦略と形になった戦略"><summary>意図した戦略と、形になった戦略（組織の戦略）</summary>
 
 ミンツバーグとウォーターズは、組織の戦略を長い期間にわたって追い、意図して実現した戦略、意図したが実現しなかった戦略、前もってはっきりとは意図されていなかったのに、行いの型として形になった戦略（創発的戦略）を分けました（1983 年）。ミンツバーグは、戦略は創発の性質をいくらか帯びずにはいない、と書いています（1994 年）。人は行うために考えるだけでなく、考えるためにも行い、試したことのうち働いたものが、だんだんと形になって戦略になる、とも書いています。
 
 </details>
 
-<details class="ps-sub" id="設計の中で育つ意図" open><summary>設計の中で育つ意図（建築の設計）</summary>
+<details class="ps-sub" id="設計の中で育つ意図"><summary>設計の中で育つ意図（建築の設計）</summary>
 
 ショーンは、設計する人が、見て、手を動かし、もう一度見る、という繰り返しの中で、意図しなかった結果に気づき、意図そのものを育てていく様子を描きました（1992 年）。
 
 </details>
 
-<details class="ps-sub" id="計画に従うことより変化への対応" open><summary>計画に従うことより、変化への対応（ソフトウェアの開発）</summary>
+<details class="ps-sub" id="計画に従うことより変化への対応"><summary>計画に従うことより、変化への対応（ソフトウェアの開発）</summary>
 
 アジャイルソフトウェア開発宣言（2001 年）は、計画に従うことに価値を認めながら、変化への対応により価値を置きました。原則には、開発の後の段階でも要求の変更を受け入れることと、チームが定期的に、どうすればもっとうまく働けるかを振り返り、自分たちのやり方を調整することが入っています。
 
 </details>
 
-<details class="ps-sub" id="プロジェクトで実際に起きていること" open><summary>プロジェクトで実際に起きていること（プロジェクトの研究）</summary>
+<details class="ps-sub" id="プロジェクトで実際に起きていること"><summary>プロジェクトで実際に起きていること（プロジェクトの研究）</summary>
 
 シクミルたちは、プロジェクトを、予測できないこと・統制・多様な人の協力の間に緊張のある、込み入った社会的な場と見ました。そこで人が実際に経験していることや、力関係がどう働いているか、行為を動かす感情や動機を調べる研究を、ほかの研究を補うものとして提案しています（2006 年）。
 
@@ -405,69 +405,89 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 </details>
 
+</details>
+
 ## デザインとは
 
 <!--OPEN-->
 
 <p class="reader-lead"><a id="ps-design"></a><span class="reader-lead__label">一旦の定義</span>デザインとは、まだ無いものを発想し、その姿と道筋を構想し、先々に起きうることまで多くの面から配慮して決めていく働き、またその案です（「<a href="design.html#デザインを一旦どう定義するか">デザインとは</a>」の一旦の定義）。</p>
 
-この概論がデザインの研究から参照するのは、何を設計するのかを見定め、まだ無いものや、その働き方を組み立てる過程についての議論です。
+この概論がデザインの研究から参照するのは、何を設計するのかを見定め、まだ無いものや、その働き方を組み立てる過程についての議論です。その議論を、辞書と、デザインや問題解決の研究者がどう書いているかを並べます。語の来歴や、デザイン思考の語られ方まで含めた詳しい話は、「[デザインとは](design.html)」にあります。
 
-辞書は、デザインの意味として意匠と計画を挙げています。ここでは計画や設計に関わる議論を取り上げます。研究によって、重心を置くところは異なります。全米科学アカデミーの報告は、行為をデザインすることを問題解決の中に数えています。サイモンは、構造の定まらない問題も、問題を解く仕組みの中で扱えると見ています。ブキャナンは、そのつど主題を見出すことに、ショーンは、している最中の省察に重心を置いています。クロスは、デザインを、科学や人文と並ぶ一つの領域として立てようとしました。ぶつかりやすいのは、デザインを、定まらない問題を解く問題解決の一つの型として見るか、問題そのものを見出し、作り直していく働きとして見るか、の所です（この対比は、このページの読みです）。語の来歴や、デザイン思考の語られ方まで含めた詳しい話は、「[デザインとは](design.html)」にあります。
+<details class="ps-sub" id="辞書はデザインをどう書いているか" open><summary>辞書は、どう書いているか</summary>
+
+**意匠と計画**<br>デジタル大辞泉と日本国語大辞典は、デザインの意味として、意匠と、計画や立案の二つを並べています。世界大百科事典の「デザイン」の項（執筆は多木浩二）は、英語のデザインの語には、もともと意匠と計画の二つの意味があった、と書き、デザインを、計画と意匠の二重の操作の結合と書いています。この概論は、このうち計画や設計に関わる側を取り上げます。
+
+</details>
+
+<details class="ps-sub" id="デザインは何を対象にするとされているか" open><summary>デザインは、何を対象にするとされているか</summary>
+
+**固有の主題は無い**<br>デザインの研究者ブキャナンは、デザインには、デザインする人が思い描くもののほかに固有の主題が無く、デザインする人は、そのつどの状況から主題を見出すか、作り出す、と書いています（1992 年）。
+
+**広がってきた四つの領域**<br>ブキャナンは、デザインが広がってきた領域として、記号と視覚の伝達、物、活動と組織されたサービス、複雑なシステムや環境の四つを挙げています。活動とサービスのデザインには、意思決定と戦略の計画も入る、と書いています。
+
+**第三の領域**<br>デザインの研究者クロスは、教育には、科学と人文に並ぶ「第三の領域」が欠けていて、それがデザインである、と書いています（1982 年）。
+
+</details>
+
+<details class="ps-sub" id="定まらない問題とデザイン" open><summary>定まらない問題と、デザイン</summary>
+
+**構造の定まらない問題**<br>意思決定と問題解決を研究したサイモンは、家を設計するような仕事は、はじめは案を試す決まった基準も、問題の広がりも定まらない、構造の定まらない問題の側にある、と書いています（1973 年）。構造の定まった問題と定まらない問題の境目はあいまいだとし、そうした問題を人工知能の仕組みで扱うのに、これまで知られていない新しい概念や技法が要ると考える理由は無い、としています。
+
+**問題解決の一部として**<br>サイモンが座長を務めた全米科学アカデミーの報告は、課題を決めること、目標を置くこと、行為をデザインすることを、ふつう問題解決と呼ぶ、と書いています（1986 年）。
+
+**厄介な問題をデザインへ**<br>ブキャナンは、前の章のリッテルとウェバーの「厄介な問題」の考え方を、デザインに広げました。
+
+</details>
+
+<details class="ps-sub" id="デザインする人はどう進めるとされているか" open><summary>デザインする人は、どう進めるとされているか</summary>
+
+**行為の中の省察**<br>専門家が実践の中でどう考えるかを研究したショーンは、思わぬことに出会うと、デザインする人は、している最中に、していることを考え、それをその先のすることに生かすことで応じることがある、と書いています（1996 年）。例に、互いと自分の音を聴きながら演奏を変えていく、即興のジャズの奏者たちを挙げています。
+
+**何をと、どのようにを同時に**<br>デザインの研究者ドルストは、目指す価値だけが分かっているときに、作るもの（何を）とその働き方（どのように）を同時に作り出すことが、デザイン思考の芯と見られることが多い、と書いています（2010 年）。
+
+</details>
 
 <details><summary>辞書と研究者は、デザインをどう書いているか（原文と出典）</summary>
 
 <p class="ps-def-head"><strong>辞書と百科事典</strong>：意匠することと、目的をもって立案・設計することの両方を指す。世界大百科事典は、デザインを計画と意匠の二重の操作の結合と書く。</p>
 
-デジタル大辞泉と精選版 日本国語大辞典は、意匠と、計画や立案の二つを並べています。改訂新版 世界大百科事典の「デザイン」の項（執筆は多木浩二）は、英語のデザインの語には、もともと意匠と計画の二つの意味があった、と書いています。詳しくは「[デザインとは](design.html#デザインはこれまでどう言われてきたか)」の章「デザインは、これまでどう言われてきたか」にあります。
+詳しくは「[デザインとは](design.html#デザインはこれまでどう言われてきたか)」の章「デザインは、これまでどう言われてきたか」にあります。
 
 出典：『デジタル大辞泉』『精選版 日本国語大辞典』『改訂新版 世界大百科事典』「デザイン」（[コトバンクの「デザイン」の頁](https://kotobank.jp/word/%E3%81%A7%E3%81%96%E3%81%84%E3%82%93-3160320)で本文を確認）。
 
 <p class="ps-def-head"><strong>ブキャナン（1992）</strong>：デザインには、デザインする人が思い描くもののほかに固有の主題が無く、デザインする人は、そのつどの状況から主題を見出すか、作り出す。</p>
 
-ブキャナンは、デザインの研究者です。リッテルとウェバーの厄介な問題の考え方を、デザインに広げました。原文は "design has no special subject matter of its own apart from what a designer conceives it to be" で、主題を見出すか作り出す、は "discover or invent" です。デザインが広がってきた領域として、記号と視覚の伝達、物、活動と組織されたサービス、複雑なシステムや環境の四つを挙げ、活動とサービスのデザインには、意思決定と戦略の計画も入る、と書いています。四つの領域は、「[デザインとは](design.html#デザインの研究はデザインをどう扱ってきたか)」の章「デザインの研究は、デザインをどう扱ってきたか」にあります。
+原文は "design has no special subject matter of its own apart from what a designer conceives it to be" で、主題を見出すか作り出す、は "discover or invent" です。四つの領域は、「[デザインとは](design.html#デザインの研究はデザインをどう扱ってきたか)」の章「デザインの研究は、デザインをどう扱ってきたか」にあります。
 
 出典：Buchanan (1992) "Wicked Problems in Design Thinking", *Design Issues* 8(2):5–21（[DOI 10.2307/1511637](https://doi.org/10.2307/1511637)。[MIT の教員のページに置かれた誌面の写し](https://web.mit.edu/jrankin/www/engin_as_lib_art/Design_thinking.pdf)で本文を確認。四つの領域は pp.9–10、主題の段は p.16）。
 
 <p class="ps-def-head"><strong>クロス（1982）</strong>：教育には、科学と人文に並ぶ「第三の領域」が欠けていて、それがデザインである。</p>
 
-クロスは、デザインの研究者です。デザインを、一つの学問の領域として置こうとしました。
-
 出典：Cross (1982) "Designerly ways of knowing", *Design Studies* 3(4):221–227（[DOI 10.1016/0142-694X(82)90040-0](https://doi.org/10.1016/0142-694X(82)90040-0)。誌面の前の版である、Open University の Design Education Research Note 9〔1982 年 1 月〕の [Wayback の記録](https://web.archive.org/web/20240330215527/https://oro.open.ac.uk/88976/1/DERN09.pdf)で本文を確認。第 1 節）。
 
 <p class="ps-def-head"><strong>サイモン（1973）</strong>：家を設計するような仕事は、はじめは案を試す決まった基準も、問題の広がりも定まらない、構造の定まらない問題の側にある。</p>
 
-サイモンは、意思決定と問題解決を研究した学者です。この論文で、構造の定まった問題と定まらない問題の境目はあいまいで、形式化できない、と書きました（p.181）。構造の定まった問題として扱われがちな多くの問題も、構造の定まらない問題と見たほうがよい、とも書いています（p.182）。そのうえで、人工知能の仕組みがそうした問題を扱うのに、これまで知られていない新しい概念や技法が要ると考える理由は無い、としています。家の設計の節（p.188）の原文は "There is initially no definite criterion to test a proposed solution, much less a mechanizeable process to apply the criterion. The problem space is not defined in any meaningful way" です。
+家の設計の節（p.188）の原文は "There is initially no definite criterion to test a proposed solution, much less a mechanizeable process to apply the criterion. The problem space is not defined in any meaningful way" です。
 
 出典：Simon (1973) "The Structure of Ill Structured Problems", *Artificial Intelligence* 4(3–4):181–201（[DOI 10.1016/0004-3702(73)90011-8](https://doi.org/10.1016/0004-3702(73)90011-8)。[カーネギーメロン大学図書館のサイモン文書にある刷りの写し](https://iiif.library.cmu.edu/file/Simon_box00085_fld06830_bdl0008_doc0001/Simon_box00085_fld06830_bdl0008_doc0001.pdf#page=8)で本文を確認）。
 
 <p class="ps-def-head"><strong>全米科学アカデミーの報告（1986）</strong>：課題を決めること、目標を置くこと、行為をデザインすることを、ふつう問題解決と呼ぶ。</p>
 
-サイモンが座長を務めた、意思決定と問題解決の研究の報告です。
-
 出典：National Academy of Sciences ほか (1986)「Report of the Research Briefing Panel on Decision Making and Problem Solving」, *Research Briefings 1986*（[DOI 10.17226/911](https://doi.org/10.17226/911)。全米アカデミーズ出版の本文の頁の [Wayback の記録](https://web.archive.org/web/20220321063405/https://www.nap.edu/read/911/chapter/3)の文字起こしで確認。座長の記載は p.18 の委員の一覧、問題解決の段は p.19）。
 
 <p class="ps-def-head"><strong>ショーン（1996 年の対談）</strong>：思わぬことに出会うと、デザインする人は、している最中に、していることを考え、それをその先のすることに生かすことで応じることがある（行為の中の省察）。</p>
 
-ショーンは、専門家が実践の中でどう考えるかを研究した学者です。原文は "When performance leads to surprise-pleasant or unpleasant-the designer may respond by reflection in action: by thinking about what she is doing while doing it, in such a way as to influence further doing." です。例に、即興で合奏するジャズの奏者たちが、互いと自分の音を聴きながら演奏を変えていく場面を挙げています。
+原文は "When performance leads to surprise-pleasant or unpleasant-the designer may respond by reflection in action: by thinking about what she is doing while doing it, in such a way as to influence further doing." です。
 
 出典：Schön & Bennett (1996) "Reflective Conversation with Materials", in Winograd (ed.) *Bringing Design to Software*, Addison-Wesley, ch.9（[スタンフォード大学の HCI のグループが公開している本文](https://hci.stanford.edu/publications/bds/9-schon.html#:~:text=When%20performance%20leads)で確認。頁の記載なし）。
 
 <p class="ps-def-head"><strong>ドルスト（2010）</strong>：目指す価値だけが分かっているときに、作るもの（何を）とその働き方（どのように）を同時に作り出すことが、デザイン思考の芯と見られることが多い。</p>
 
-ドルストは、デザインの研究者です。推論の形から、デザイン思考を論じました。分かっているのが目指す価値だけの形を、二つめのアブダクション（仮説を立てる推論）と呼んでいます。原文は "In the second form of Abduction-2, we ONLY know the end value we want to achieve."（p.132）と、"Performing this complex creative feat of the creation of a thing (object, service, system) and its way of working in parallel is often seen as the core of design thinking."（p.133）です。
+分かっているのが目指す価値だけの形を、二つめのアブダクション（仮説を立てる推論）と呼んでいます。原文は "In the second form of Abduction-2, we ONLY know the end value we want to achieve."（p.132）と、"Performing this complex creative feat of the creation of a thing (object, service, system) and its way of working in parallel is often seen as the core of design thinking."（p.133）です。
 
 出典：Dorst (2010) "The Nature of Design Thinking", *Proceedings of the 8th Design Thinking Research Symposium (DTRS8)*, pp.131–139（[シドニー工科大学の機関リポジトリ OPUS の公開 PDF](https://opus.lib.uts.edu.au/handle/10453/16590)で本文を確認。[p.132](https://opus.lib.uts.edu.au/bitstream/10453/16590/1/2010000367OK.pdf#page=2)・[p.133](https://opus.lib.uts.edu.au/bitstream/10453/16590/1/2010000367OK.pdf#page=3)）。
-
-</details>
-
-<details class="ps-readings" id="ps-design-readings"><summary>こう読まれることもある</summary>
-
-デザインの語は、日本語では、とくに読まれ方の幅が大きい語です（「[デザインとは](design.html)」）。
-
-- デザインを、見た目や意匠の形を整えることとして読む。
-- デザイン思考を、決まった手順を踏めば新しい答えが出る方法として読む。
-- 問題が定まらないことを、定めきれない不安として読む。あるいは、まだ見出されていない余地として読む。
 
 </details>
 
