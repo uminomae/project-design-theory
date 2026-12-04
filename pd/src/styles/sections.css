@@ -357,7 +357,8 @@
 }
 
 /* プロジェクトデザインとは（HOME の #overview・2026-11-30）：定義の文の動きを思考のフローとして、
-   経験する順番（Falling → Being → Doing）を経験のフローとして、二段に並べる（概論の三つの視点と、二つの順番） */
+   経験する順番（Falling → Being → Doing）を経験のフローとして、心の段（体と頭脳の信号 → 深層心理 → 認識する感情）を
+   心理のフローとして、並列の三段に並べる（2026-12-04 に心理のフローを足した） */
 /* 流れの図のコンテナ（2026-11-30）：白いカード（論の枠）でもリンクのカードでもない、定義の動きを見せる図。
    白い地を敷かず（白いカードと見分ける）、細い枠で一つの図として囲む。図と添え書きは figure と figcaption。
    白いカードの下、透明なカードの上に置く */
@@ -412,6 +413,13 @@
 .pd-flow__steps > li:not(:last-child)::after {
     content: "→";
     color: var(--mid);
+}
+
+/* 段のあいだのつながりが分かっていない流れ（心理のフロー）は、矢印を点線にする */
+.pd-flow__steps--open > li:not(:last-child)::after {
+    content: "›";
+    padding-left: 1.4rem;
+    background: repeating-linear-gradient(90deg, var(--mid) 0 4px, transparent 4px 8px) left center / 1.3rem 1px no-repeat;
 }
 
 .pd-flow__cap {

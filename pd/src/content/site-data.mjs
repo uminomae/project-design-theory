@@ -164,7 +164,7 @@ export const TRANSLATIONS = {
     "overview.p1":
       "プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。ここでいうデザインは、見た目の形でなく、構想し、先々まで配慮する働きです。",
     "overview.p2":
-      "このサイトでは、対象・射程・領域で枠を決め、思考のフローと経験のフローの視点で整理しています。",
+      "このサイトでは、対象・射程・領域で枠を決め、思考のフロー・経験のフロー・心理のフローの視点で整理しています。",
     "overview.flow.label": "思考のフロー",
     "overview.flow.s1": "構想する",
     "overview.flow.s2": "設計する",
@@ -173,7 +173,11 @@ export const TRANSLATIONS = {
     "overview.flow2.s1": "Falling",
     "overview.flow2.s2": "Being",
     "overview.flow2.s3": "Doing",
-    "overview.flow.cap": "二つは、同じ営みを別の向きから並べたものです。思考のフローで進めているあいだも、経験のフローは同じ時間に進んでいます。",
+    "overview.flow3.label": "心理のフロー（かもしれない）",
+    "overview.flow3.s1": "体と頭脳の信号",
+    "overview.flow3.s2": "深層心理",
+    "overview.flow3.s3": "認識する感情",
+    "overview.flow.cap": "三つは、同じ営みを別の向きから並べたものです。思考のフローで進めているあいだも、経験のフローと心理のフローは同じ時間に進んでいます。心理のフローの段のあいだが、どうつながっているかは、まだ分かっていません。",
     "repo.gairon": "プロジェクトデザイン概論",
     "repo.gaironDesc":
       "この定義の説明に要るプロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、言葉がすれ違うわけを考えたあと、進め方そのものをデザインする見方を詳しく見る概論",
@@ -473,7 +477,7 @@ export const TRANSLATIONS = {
     "overview.p1":
       "The work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Design here means not visible form but the work of envisioning and caring for what lies ahead.",
     "overview.p2":
-      "On this site, we set the frame with the objects, scope, and domain, and organize what lies within it from the viewpoints of the flow of thought and the flow of experience.",
+      "On this site, we set the frame with the objects, scope, and domain, and organize what lies within it from the viewpoints of the flow of thought, the flow of experience, and the flow of the psyche.",
     "overview.flow.label": "The flow of thought",
     "overview.flow.s1": "Envision",
     "overview.flow.s2": "Design",
@@ -482,7 +486,11 @@ export const TRANSLATIONS = {
     "overview.flow2.s1": "Falling",
     "overview.flow2.s2": "Being",
     "overview.flow2.s3": "Doing",
-    "overview.flow.cap": "The two lay out the same work from different directions. While we proceed by the flow of thought, the flow of experience is moving at the same time.",
+    "overview.flow3.label": "The flow of the psyche (perhaps)",
+    "overview.flow3.s1": "Signals between body and brain",
+    "overview.flow3.s2": "The depths of the psyche",
+    "overview.flow3.s3": "Feelings we recognize",
+    "overview.flow.cap": "The three lay out the same work from different directions. While we proceed by the flow of thought, the flow of experience and the flow of the psyche are moving at the same time. How the stages of the flow of the psyche connect is not yet known.",
     "repo.gairon": "Introduction to Project Design",
     "repo.gaironDesc":
       "Gives working definitions of the terms needed to explain this definition (project, project management, plan, design), considers why these words are taken differently, then looks closely at designing the way of proceeding itself (in Japanese)",
