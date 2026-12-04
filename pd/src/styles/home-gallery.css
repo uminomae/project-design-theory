@@ -74,6 +74,13 @@
     font: 400 0.73rem/1.5 var(--sans);
 }
 
+.hero-utility a {
+    margin-left: 0.4em;
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+}
+
 .home-top-bar .lang-toggle {
     padding: 2px;
 }
