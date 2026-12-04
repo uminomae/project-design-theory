@@ -37,6 +37,12 @@ export function createI18n({ langButtons, translations, onLanguageChange }) {
         for (const element of root.querySelectorAll('[data-i18n-aria-label-key]')) {
             element.setAttribute('aria-label', translate(element.dataset.i18nAriaLabelKey, lang));
         }
+
+        // 言語ごとに行き先が違うリンク（英語の画面では英語版のページへ。docs/site-intros.md）
+        for (const element of root.querySelectorAll('[data-i18n-href-key]')) {
+            const href = translate(element.dataset.i18nHrefKey, lang);
+            if (href) element.setAttribute('href', href);
+        }
     }
 
     async function switchLang(lang) {

@@ -159,11 +159,11 @@ This note is based primarily on secondary literature. Tracing back to primary so
 
 ### 5W1H
 
-**What**: A cross-disciplinary survey of "What is trust?" based on academic literature. Covered more than 12 fields including psychology, sociology, philosophy, economics, neuroscience, HCI/AI, attachment theory, and neurophenomenology.
+**What**: A cross-disciplinary survey of "What is trust?" based on academic literature. Covered at least 12 fields including psychology, sociology, philosophy, economics, neuroscience, HCI/AI, attachment theory, and neurophenomenology.
 
 **Why**: Trust is one of the core concepts in Project Design Theory, and building a theoretical foundation with an eye toward connecting it to Kesson-Driven Thinking was necessary. The goal was to reveal the multi-layered nature that no single discipline's definition can capture.
 
-**Who**: pjdhiro led the design and verification, integrating broad surveys from three engines: Claude (Codex), ChatGPT, and ChatGPT Pro.
+**Who**: pjdhiro led the design and verification, integrating broad surveys from three engines: Codex, ChatGPT, and ChatGPT Pro.
 
 **When**: Initiated on February 8, 2026 (conceptual foundations CN-005/006); broad surveys and nine deep dives were conducted intensively on March 26–27; the first phase was completed with the necessary and sufficient conditions report on March 31.
 

@@ -6,11 +6,11 @@ This note is a cross-disciplinary survey of academic literature on the definitio
 
 ## Summary
 
-Design thinking is not a single methodology; at least three distinct layers coexist (Johansson-Sköldberg et al. 2013). Its core lies in the interplay of abduction, framing, and problem-setting — the five-stage process is an introductory recipe, not the essence. Design thinking is not the opposite of logical thinking; it is most accurately understood as a practice of hypothesis formation and problem redefinition that complements deduction and induction.
+Design thinking is not a single methodology; at least three distinct layers coexist (this note's arrangement; Johansson-Sköldberg et al. 2013 distinguish two discourses, designerly thinking in design research and design thinking in management). Its core lies in the interplay of abduction, framing, and problem-setting — the five-stage process is an introductory recipe, not the essence. Design thinking is not the opposite of logical thinking; it is most accurately understood as a practice of hypothesis formation and problem redefinition that complements deduction and induction.
 
 ## The Three Layers of Design Thinking
 
-Based on the distinction by Johansson-Sköldberg et al. 2013.
+Johansson-Sköldberg et al. 2013 distinguish two discourses: designerly thinking in design research (five sub-discourses) and design thinking in management (three origins) (checked against the abstract). The table below is this note's arrangement, which sets educational practice (Stanford-IDEO) apart as a separate layer.
 
 | Layer | Content | Key Figures | Period |
 |---|---|---|---|
@@ -85,7 +85,7 @@ Design thinking is not the opposite of logical thinking but its complement. What
 1. **Method, ability, or attitude?** — The d.school has advocated a shift from process to abilities. Kimbell organized three ways in which DT is narrated (2011).
 2. **Are abduction and framing identical?** — Dorst positions framing as the design-specific extension of abduction, but framing involves value judgments and externalization, making it broader than Peircean abduction.
 3. **Is hollowing-out an inherent defect or a distortion of the diffusion process?** — The split between designerly thinking and management DT (Johansson-Sköldberg et al.). Packaging has an unavoidable aspect in education and diffusion.
-4. **Is HCD the whole or a part?** — IDEO frames HCD as a part of design thinking, but in the popularized version, HCD = DT tends to be consumed as equivalent.
+4. **Is HCD the whole or a part?** — IDEO describes design thinking as a human-centered approach to innovation and says successful innovations rely on some element of HCD research (without saying which is the whole), but in the popularized version, HCD = DT tends to be consumed as equivalent.
 5. **The scope of wicked problems** — Originally from social planning theory (Rittel & Webber). Not every design problem is wicked.
 
 

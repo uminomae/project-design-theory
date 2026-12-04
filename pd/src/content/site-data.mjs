@@ -153,7 +153,7 @@ export const TRANSLATIONS = {
     "search.account": "claude.ai が新しいタブで開き、Claude がこのサイトを読んで答えます。claude.ai のアカウントが必要です。",
     "search.how.summary": "押すと何が起きるか",
     "search.how.body":
-      "<p>仕組み</p><ol><li>ボタンを押すと、claude.ai が新しいタブで開きます。</li><li>入力欄には、あなたの質問と、このサイトを読んで答えるよう Claude にお願いする文が、あらかじめ入っています。</li><li>送信するのはあなたです。内容を確認し、必要なら書き直してから送信できます。送信すると、Claude がこのサイトを読んで答えます。</li><li>このサイトは GitHub Pages で公開している静的なページで、サーバー上でプログラムを動かすことができません。そのため、質問や答えを受け取ることはできず、claude.ai のタブの中を見ることもできません。</li></ol><p>注意</p><ul><li>claude.ai が開いたら、送信する前に全文を読み、内容を確認してください。Claude の答えには、間違いが含まれることがあります。</li></ul>",
+      "<p>仕組み</p><ol><li>ボタンを押すと、claude.ai が新しいタブで開きます。</li><li>入力欄には、あなたの質問と、このサイトを読んで答えるよう Claude にお願いする文が、あらかじめ入っています。</li><li>送信するのはあなたです。内容を確認し、必要なら書き直してから送信できます。送信すると、Claude がこのサイトを読んで答えます（claude.ai の側で Web 検索が有効になっているときに限ります）。</li><li>このサイトは GitHub Pages で公開している静的なページで、サーバー上でプログラムを動かすことができません。そのため、質問や答えを受け取ることはできず、claude.ai のタブの中を見ることもできません。</li></ol><p>注意</p><ul><li>claude.ai が開いたら、送信する前に全文を読み、内容を確認してください。Claude の答えには、間違いが含まれることがあります。</li></ul>",
     "hero.aiDisclaimer": "AIが執筆しているため間違いがある場合があります。",
     "hero.aboutAria": "このサイトについて",
     "toc.title": "目次",
@@ -219,6 +219,7 @@ export const TRANSLATIONS = {
     "section.falling.body":
       "意図してすること（Doing）でも、ただ起きていること（Being）でもなく、Love と呼びたい何かに引かれて、私という場所で起きてしまうこと。恋に落ちる（fall in love）、惚れる、のように、私は起きていることの外にいるのでなく、その内側にいると感じます。そして、なってしまうことと、なろうとすることが、見分けられるまま、一つの動きになっているように見えます。どちらも、中動と呼ばれる動きの面かもしれません。プロジェクトの駆動源は、ここにあるのではないかと思います。",
     "repo.loveDrivenDev": "Love駆動開発と呼びたいもの β",
+    "repo.loveDrivenDevHref": "./reader/love-driven-dev.html",
     "repo.loveDrivenDevDesc":
       "何に駆られてプロジェクトを行うのか。人やプロジェクトを動かしているもの（駆動源）が何かを探す読み物",
     "section.questions.title": "探索ログ",
@@ -243,7 +244,7 @@ export const TRANSLATIONS = {
     "log.juliaPotential.a": "起業家の一歩の中で、自己と自己の掛け算のようなものが起きている、と見る。自己が一つでないなら、掛け合わさる自己達そのものが、まだ形になっていない可能性なのかもしれない。",
     "log.juliaPotential.t": "起業家の漸化式と、ジュリア集合",
     "log.peirceLove.q": "パースの創造的な愛は、Love と呼びたいものと、どこまで近いのか。",
-    "log.peirceLove.a": "パースは 1893 年に、成長は愛からしか来ない、という説を、証明はできないと断ったうえで出した。その中で、考えが心に持たれる前から、その考えに引き寄せられる、と書いている。",
+    "log.peirceLove.a": "パースは 1893 年に、成長は愛からしか来ない、という説を出し、決め手の論証は示せないと認めた。その中で、考えの性質は心がそれを持つ前に察せられ、その考えそのものに引き寄せられる、と書いている。",
     "log.peirceLove.t": "パースの創造的な愛と、アブダクション",
     "log.gravityLove.q": "動かず、何もなく、自分からは見えないのに、周りのすべてを回す中心。愛は、それに似ていないか。",
     "log.gravityLove.a": "経営者の役割は意思決定だと私は見ているが、存在についての役割はまだ分からない。存在そのものが源で、経営者すらも愛のような中心に引き寄せられているのかもしれない。",
@@ -360,10 +361,10 @@ export const TRANSLATIONS = {
       "pjdhiro が影響を受けてきた論です。原典の一部は、日本語で読めます。",
     "repo.refPsychology": "影響を受けた心理学",
     "repo.refPsychologyDesc":
-      "精神分析と発達心理。学者の名前、主要な論の短い説明、pjdhiro の印象の順に紹介する",
+      "精神分析・発達心理・幸せになるための心理学。学者の名前、主要な論の短い説明、pjdhiro の印象の順に紹介する（説明と印象は一部が工事中）",
     "repo.refManagement": "影響を受けた経営学",
     "repo.refManagementDesc":
-      "戦略・ファイナンス・マーケティング・プロジェクトマネジメント・イノベーション・組織。読んだ版と、pjdhiro の印象の順に紹介する",
+      "戦略・ファイナンス・マーケティング・プロジェクトマネジメント・イノベーション・組織。読んだ版と、pjdhiro の印象の順に紹介する（印象は一部が工事中）",
     "repo.screener": "ものの見方の広さスクリーナー",
     "repo.screenerDesc":
       "視座・メタ認知・インクルーシブ（包摂）の三つから、どこまでを含めて観ているかを 16 問×5 択で確かめる。6.0・6.5 の帯では、区別を残したまま切り離さずに見ているかも見る",
@@ -417,7 +418,7 @@ export const TRANSLATIONS = {
       "「5段階モデル（場→波→縁→渦→束）で創作プロセスを設計して」",
     "howto.era.heading": "D. AI の時代に、このサイトをどう使うか",
     "howto.era.desc":
-      "AI によって、確かめられないまま通ってきた正解めいたものが照らされていきます。そのとき差になるのは、受け止める側の量かもしれません。読み物「<a href=\"./reader/capacity-after-ai.html\">AI の時代に、差になるスキルは何か</a>」に、その見立てと、このサイトが手伝えることを置いています。",
+      "AI で確かめる手間が下がると、確かめられないまま通ってきた正解めいたものが、照らされていくかもしれません。そのとき差になるのは、受け止める側の量かもしれません。読み物「<a href=\"./reader/capacity-after-ai.html\">AI の時代に、差になるスキルは何か</a>」に、その見立てと、このサイトが手伝えることを置いています。",
     "howto.map.heading": "なぜ1つのURLで済むのか",
     "howto.map.desc":
       "四つの論を一つのrepoにまとめています（pd/・cs/・as/・ks/）。LLMがそれらを辿り、目的に合う知見を引き出します。",
@@ -436,7 +437,7 @@ export const TRANSLATIONS = {
       "記号の上では 0 と出るところで、人は何を感じているのか。欠けている感じや違和感を駆動源にする、思考や精神の構えを見る探究",
     "howto.tips.1": "具体的に「何をしたいか」を伝えるほど良い結果が出ます",
     "howto.tips.2": "「cs/・as/・ks/ も見て」と追加すると、深掘りされます",
-    "howto.tips.3": "Claude.ai、ChatGPT、Gemini など、どのLLMでも使えます",
+    "howto.tips.3": "Claude.ai、ChatGPT、Gemini など、URL を読める設定の LLM で使えます",
     "howto.note":
       "MIT License — 商用利用・改変・再配布すべて自由です。コピーや改変したものを配るときは、著作権表示と許諾の文（LICENSE）を残してください。詳細は repo の LICENSE ファイルをご覧ください。",
     "slides.trigger": "プレゼン資料",
@@ -467,7 +468,7 @@ export const TRANSLATIONS = {
     "search.account": "Opens claude.ai in a new tab, where Claude reads this site and answers. You need a claude.ai account.",
     "search.how.summary": "What happens when you press it",
     "search.how.body":
-      "<p>How it works</p><ol><li>Pressing the button opens claude.ai in a new tab.</li><li>The input box already contains your question, together with a request asking Claude to read this site and answer.</li><li>You send it yourself. You can check the text and edit it before sending. Claude then reads this site and answers.</li><li>This site is a set of static pages published on GitHub Pages and cannot run programs on a server. It therefore cannot receive your question or the answer, and cannot see inside the claude.ai tab.</li></ol><p>Caution</p><ul><li>When claude.ai opens, read the whole text and check it before sending. Claude's answers may contain mistakes.</li></ul>",
+      "<p>How it works</p><ol><li>Pressing the button opens claude.ai in a new tab.</li><li>The input box already contains your question, together with a request asking Claude to read this site and answer.</li><li>You send it yourself. You can check the text and edit it before sending. Claude then reads this site and answers (only when web search is turned on in claude.ai).</li><li>This site is a set of static pages published on GitHub Pages and cannot run programs on a server. It therefore cannot receive your question or the answer, and cannot see inside the claude.ai tab.</li></ol><p>Caution</p><ul><li>When claude.ai opens, read the whole text and check it before sending. Claude's answers may contain mistakes.</li></ul>",
     "hero.aiDisclaimer": "Written by AI, so it may contain errors.",
     "hero.aboutAria": "About this site",
     "toc.title": "Contents",
@@ -535,6 +536,7 @@ export const TRANSLATIONS = {
     "section.falling.body":
       "Neither what we intend to do (Doing) nor what is simply happening (Being): being drawn by something I want to call Love, so that it happens, with me as the place where it happens. As in falling in love, I feel I am not outside what is happening but inside it. And what I end up becoming and what I try to become seem to stay distinguishable while moving as one. Both may be faces of what is called the middle voice. I think what drives projects may lie here.",
     "repo.loveDrivenDev": "What I Want to Call Love-Driven Development (beta)",
+    "repo.loveDrivenDevHref": "./reader/love-driven-dev-en.html",
     "repo.loveDrivenDevDesc":
       "What am I driven by when I carry out a project? A reader that looks for what moves people and projects (the driving source)",
     "section.questions.title": "Exploration Log",
@@ -550,19 +552,19 @@ export const TRANSLATIONS = {
     "log.eulerUnfolded.a": "The identity is an equation about a circle, yet e appears in it. Take the quaternions as the base, with the plane and the number line as the levels below, and e starts to look like the interpreter between the circle's world and straight coordinates, with Euler's identity as the one point where two circles meet.",
     "log.eulerUnfolded.t": "What Euler's identity folds away",
     "log.ftaAnalogy.q": "When a question searched only on the knowable side shows \"no answer\", is there really none?",
-    "log.ftaAnalogy.a": "Perhaps it is not that there is no answer, but that one axis to search along is missing. The self, too, may be several selves standing on equal terms, of which we can perceive only one right now.",
+    "log.ftaAnalogy.a": "Perhaps it is not that there is no answer, but that one axis to search along is missing. The self, too, may be several selves standing on equal terms, of which we can perceive only one right now. I set this down provisionally.",
     "log.ftaAnalogy.t": "Structural analogies from the fundamental theorem of algebra",
     "log.noRoadAhead.q": "Do we move toward the future, or does the future come to us?",
     "log.noRoadAhead.a": "I see two frames for seeing time, and I think both are right. Talking and deciding without knowing which one we are using may be what breeds misunderstanding.",
-    "log.noRoadAhead.t": "The direction of time",
+    "log.noRoadAhead.t": "The direction of time - There is no road ahead of me",
     "log.juliaPotential.q": "Is what drives an entrepreneur a potential like a Julia set, felt as God, love or beauty?",
     "log.juliaPotential.a": "Within each step of an entrepreneur, something like the self multiplying with the self seems to happen. If the self is not one, the selves being multiplied may themselves be possibilities not yet given form.",
     "log.juliaPotential.t": "The entrepreneur's recurrence and the Julia set",
     "log.peirceLove.q": "How close is Peirce's creative love to what I want to call Love?",
-    "log.peirceLove.a": "In 1893 Peirce put forward, while granting it could not be proved, that growth comes only from love. There he wrote that we are drawn to an idea even before we hold it.",
+    "log.peirceLove.a": "In 1893 Peirce put forward that growth comes only from love, admitting he could not give a cogent demonstration of it. There he wrote of an immediate attraction to an idea whose nature is divined before the mind possesses it.",
     "log.peirceLove.t": "Peirce's creative love and abduction",
     "log.gravityLove.q": "A center that does not move, holds nothing, cannot see itself, yet turns everything around it. Is love like that?",
-    "log.gravityLove.a": "I see a leader's role as deciding, but the role of their being is still unknown. Being itself may be the source, and even the leader may be drawn toward a love-like center.",
+    "log.gravityLove.a": "I see a business executive's role as deciding, but the role of their being is still unknown. Being itself may be the source, and even the executive may be drawn toward a love-like center.",
     "log.gravityLove.t": "Is love like gravity?",
     "log.threeSeven.q": "Where does the felt sense come from that a team is best at 3 and tops out at 7?",
     "log.threeSeven.a": "No best size can be named, but each size works differently. Reading multiplication as rotation, and under one stated assumption, the sizes that stay closed narrow to 3 and 7; this is still being checked.",
@@ -676,10 +678,10 @@ export const TRANSLATIONS = {
       "The theories that have influenced pjdhiro. Some of the source texts can be read in Japanese translation.",
     "repo.refPsychology": "Psychology That Influenced pjdhiro",
     "repo.refPsychologyDesc":
-      "Psychoanalysis and developmental psychology: the scholar, a short note on the main theory, and pjdhiro's impression (Japanese)",
+      "Psychoanalysis, developmental psychology, and psychology for becoming happy: the scholar, a short note on the main theory, and pjdhiro's impression; some notes are still under construction (Japanese)",
     "repo.refManagement": "Management That Influenced pjdhiro",
     "repo.refManagementDesc":
-      "Strategy, finance, marketing, project management, innovation, and organizations: the edition pjdhiro read, and pjdhiro's impression (Japanese)",
+      "Strategy, finance, marketing, project management, innovation, and organizations: the edition pjdhiro read, and pjdhiro's impression; some impressions are still under construction (Japanese)",
     "repo.screener": "Breadth-of-View Screener",
     "repo.screenerDesc":
       "Perspective, metacognition, and inclusiveness — 16 questions with 5 options each to see how much you take in. The 6.0 and 6.5 bands also look at whether things are seen as distinct yet not separate. (Japanese only)",
@@ -734,7 +736,7 @@ export const TRANSLATIONS = {
       '"Design a creative process using the 5-stage model (Field → Wave → Edge → Vortex → Bundle)"',
     "howto.era.heading": "D. How to Use This Site in the AI Era",
     "howto.era.desc":
-      "With AI, “correct-looking” answers that were never checked are coming to light. What sets people apart then may be the capacity to receive rather than to produce. The reader “<a href=\"./reader/capacity-after-ai.html\">AI の時代に、差になるスキルは何か</a>” (in Japanese) sets out this view and what this site can help with.",
+      "As AI lowers the cost of checking, “correct-looking” answers that were never checked may come to light. What sets people apart then may be the capacity to receive rather than to produce. The reader “<a href=\"./reader/capacity-after-ai.html\">AI の時代に、差になるスキルは何か</a>” (in Japanese) sets out this view and what this site can help with.",
     "howto.map.heading": "Why One URL Is Enough",
     "howto.map.desc":
       "The four theories live in one repo (pd/, cs/, as/, ks/). The LLM follows them to find knowledge that fits your purpose.",
@@ -755,7 +757,7 @@ export const TRANSLATIONS = {
       "The more specific you are about your goal, the better the results",
     "howto.tips.2":
       "Adding \"also check cs/, as/, ks/\" enables deeper exploration",
-    "howto.tips.3": "Works with any LLM: Claude.ai, ChatGPT, Gemini, etc.",
+    "howto.tips.3": "Works with LLMs set up to read URLs: Claude.ai, ChatGPT, Gemini, etc.",
     "howto.note":
       "MIT License — Free for commercial use, modification, and redistribution. When you share copies or modified versions, keep the copyright and permission notice (LICENSE). See the LICENSE file in the repo for details.",
     "slides.trigger": "Slides",

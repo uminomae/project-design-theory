@@ -6,11 +6,11 @@
 
 ## 要約
 
-デザイン思考は単一の方法論ではなく、少なくとも3つの層が混在している（Johansson-Sköldberg et al. 2013）。核心は abduction・framing・問題設定の往還にあり、5段階プロセスは導入用の recipe であって本質ではない。論理的思考の対立物ではなく、deduction・induction を補う仮説形成と問題再定義の実践として理解するのが最も正確である。
+デザイン思考は単一の方法論ではなく、少なくとも3つの層が混在している（このノートの整理。Johansson-Sköldberg et al. 2013 は、設計研究の designerly thinking と経営の design thinking の二つの言説を分ける）。核心は abduction・framing・問題設定の往還にあり、5段階プロセスは導入用の recipe であって本質ではない。論理的思考の対立物ではなく、deduction・induction を補う仮説形成と問題再定義の実践として理解するのが最も正確である。
 
 ## デザイン思考の3層
 
-Johansson-Sköldberg et al. 2013 の区分に基づく。
+Johansson-Sköldberg et al. 2013 は、設計研究の designerly thinking（五つの言説）と、経営の design thinking（三つの起源）の二つを分ける（要旨で確認）。下の表は、そこから教育の実践（Stanford-IDEO）を別の層に立てた、このノートの整理。
 
 | 層 | 内容 | 代表的論者 | 時期 |
 |---|---|---|---|
@@ -85,7 +85,7 @@ Johansson-Sköldberg et al. 2013 の区分に基づく。
 1. **方法か、能力か、態度か** — d.school は process から abilities への転換を提唱。Kimbell は3つの語られ方を整理（2011）
 2. **Abduction と framing は同一か** — Dorst は framing を abduction の設計的拡張として位置づけるが、framing は[価値](/project-design-theory/wiki/concepts/%E4%BE%A1%E5%80%A4)判断・外化を含むため Peirce 的 abduction より広い
 3. **形骸化は本質的欠陥か、普及過程の歪みか** — designerly thinking と management DT の分断（Johansson-Sköldberg et al.）。パッケージ化は教育・普及に不可避な側面もある
-4. **HCD は全体か一部か** — IDEO は HCD を design thinking の一部と整理するが、流通版では HCD = DT として消費されやすい
+4. **HCD は全体か一部か** — IDEO は design thinking を人間中心のイノベーションの方法と説明し、成功したイノベーションは HCD の調べの一部に頼ると書く（どちらが全体かは言っていない）が、流通版では HCD = DT として消費されやすい
 5. **Wicked problems の射程** — 元来は社会計画論（Rittel & Webber）。あらゆる設計問題が wicked であるわけではない
 
 

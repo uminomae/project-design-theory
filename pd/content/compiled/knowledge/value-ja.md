@@ -36,7 +36,7 @@
 | 理論 | 提唱者 | 要点 |
 |---|---|---|
 | Basic Human Values | Schwartz (1992) | 10基本価値の円環構造。対立と両立を4高次元で記述 |
-| 4資本理論 | Bourdieu (1986) | 経済/文化/社会/象徴の4形態。資本間転換と再生産 |
+| 資本の形態 | Bourdieu (1986) | 経済/文化/社会の3つの基本形態と、それが象徴資本として働く仕方。資本間転換と再生産 |
 | 人類学的価値論 | Graeber (2001) | 社会学的/経済学的/言語学的の3伝統を統合 |
 | 正当化レジーム | Boltanski & Thevenot (1991) | 6つの正当化秩序。価値衝突を文法として記述 |
 | プロスペクト理論 | Kahneman & Tversky (1979) | 参照点依存、損失回避、確率加重 |
@@ -77,7 +77,7 @@
 
 - Schwartz, S. H. (1992). "Universals in the Content and Structure of Values."
 - Bourdieu, P. (1986). "The Forms of Capital."
-- Boltanski, L. & Thevenot, L. (1991). *On Justification*.
+- Boltanski, L. & Thévenot, L. (2006). *On Justification: Economies of Worth*（C. Porter 訳。仏語の原著の英訳）. Princeton University Press.
 
 ### 人類学
 
@@ -85,7 +85,7 @@
 
 ### 認知科学・AI
 
-- Friston, K. et al. *Active Inference*. MIT Press.
+- Parr, T., Pezzulo, G., & Friston, K. J. (2022). *Active Inference: The Free Energy Principle in Mind, Brain, and Behavior*. MIT Press.
 - Friedman, B. et al. (2006). Value Sensitive Design.
 
 ### 環境

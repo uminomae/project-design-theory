@@ -36,7 +36,7 @@ The translation of "価値がある" (has value) diverges by context: if expensi
 | Theory | Author | Key point |
 |---|---|---|
 | Basic Human Values | Schwartz (1992) | Circular structure of 10 basic values. Oppositions and compatibilities described in 4 higher-order dimensions |
-| Four Forms of Capital | Bourdieu (1986) | Economic / cultural / social / symbolic. Inter-capital conversion and reproduction |
+| Forms of Capital | Bourdieu (1986) | Three fundamental guises (economic / cultural / social), and how any of them functions as symbolic capital. Inter-capital conversion and reproduction |
 | Anthropological Value Theory | Graeber (2001) | Integration of three traditions: sociological, economic, and linguistic |
 | Orders of Justification | Boltanski & Thévenot (1991) | Six orders of justification. Describes value conflicts as grammar |
 | Prospect Theory | Kahneman & Tversky (1979) | Reference-point dependence, loss aversion, probability weighting |
@@ -77,7 +77,7 @@ This note is based primarily on secondary literature. Tracing back to primary so
 
 - Schwartz, S. H. (1992). "Universals in the Content and Structure of Values."
 - Bourdieu, P. (1986). "The Forms of Capital."
-- Boltanski, L. & Thévenot, L. (1991). *On Justification*.
+- Boltanski, L. & Thévenot, L. (2006). *On Justification: Economies of Worth* (C. Porter, Trans.; English translation of the French original). Princeton University Press.
 
 ### Anthropology
 
@@ -85,7 +85,7 @@ This note is based primarily on secondary literature. Tracing back to primary so
 
 ### Cognitive science and AI
 
-- Friston, K. et al. *Active Inference*. MIT Press.
+- Parr, T., Pezzulo, G., & Friston, K. J. (2022). *Active Inference: The Free Energy Principle in Mind, Brain, and Behavior*. MIT Press.
 - Friedman, B. et al. (2006). Value Sensitive Design.
 
 ### Environment
