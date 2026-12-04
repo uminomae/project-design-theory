@@ -388,7 +388,7 @@ HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の
 独立した読み物（`reader/*.html`。生成は `scripts/build-reader-lp.py` と雛形 `scripts/*-template.html`）に出てくる部品の決まり。色と字は §5・§4 の変数だけを使い、§0a の 6（埋め込みの standalone CSS を新造しない）を部品の単位で守るための節。
 
 - **見本**：`pd/dev-components.html`。読み物と同じ三つの CSS（`src/style.css`・`src/styles/reader.css`・`src/styles/reader-flow.css`）だけを読み、部品を本物の見た目で並べる。サイトには出ない（`pages.yml` は pd の根から `index.html`・`404.html` だけを写す）ので、3001 で見る。部品ごとに `data-component` を付け、クラスと置き場と決まりを札に書く。
-- **置き場**：部品の見た目は `reader-flow.css`（flow 型）か `reader.css`（両方の型）に置く。ページの埋め込みから移した部品は、`reader-flow.css` の終わりの「読み物の部品」の節に足す。HOME（`index.html`）と部品を共有するかは、pjdhiro の判断を待っている（2026-12-04）。決まるまでは、HOME と読み物が共有するのは今までどおり `src/style.css` が読む層（tokens・base・layout・components ほか）だけ。
+- **置き場**：HOME と読み物は、部品の層だけを共有する（pjdhiro 2026-12-04。読み物の部品を分ける・部品の層だけ共有する・一つにする、の三つから選んだ）。共有の層は `src/styles/parts.css` で、`src/style.css` が読むので HOME とすべての読み物に効く。ここに置くのは、地（HOME の背景の上の glow・読み物の白いガラス）を問わずに読める部品（ラベル・区切りなど）だけで、ページの中の場所（`.reader-article` など）で絞らず、部品のクラスで絞る。白いガラスの欄に頼る部品（章・畳み・表など）は、今までどおり `reader-flow.css`（flow 型）か `reader.css`（両方の型）に置く。ページの埋め込みから部品を移すときは、地を問わないなら `parts.css`、そうでなければ `reader-flow.css` に置く。HOME で `parts.css` の部品を使うときは、HOME の背景の上で読めるかを 3001 で見る。
 - **名前**：読み物の共通の部品は `reader-` で始める（`reader-lead`・`reader-turn` など）。一つのページで生まれた部品は、そのページの頭字（概論は `ps-`）のまま共通の CSS に移してよい。二つめのページで使うときに `reader-` の名に改め、正本 MD と CSS を同じ commit で直す。
 - **移すとき**：埋め込みの `<style>` から部品を移したら、雛形の `<style>` を消して生成し直し、3001 で移す前と後の計算された見た目（字体・太さ・色・字間・線・余白）が同じかを見る。見本に部品を足し、下の表に行を足す。
 
@@ -397,12 +397,12 @@ HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の
 | 章（章題の畳み） | `details.sec` ＞ `summary`・`.secbody` | `reader-flow.css` | 正本 MD の h2 から build が作る。目次に出るのは章題だけ（§13） |
 | リード（一旦の定義・問い・今の答え） | `.reader-lead`・`.reader-lead__label` | `reader-flow.css` | ラベルは金・0.8rem・字間 0.2em。本文は明朝 1rem・`--ink`。概要の囲みは `.reader-lead.glow-card` |
 | 小見出し | `details.ps-sub` | `reader.css`（素の「詳しく」の畳みの形） | 章の中の言っていることごとに立てる。開いて置く（`open`）。目次には出ない |
-| 段の頭のラベル | `details.ps-sub p > strong:first-child` | `reader-flow.css`「読み物の部品」 | 本文の明朝から分けて `--sans`・500・`--navy`・字間 0.04em。ラベルのあとは `<br>` で本文へ。2026-12-04 に概論の埋め込みから移した |
+| 段の頭のラベル | `.ps-sub p > strong:first-child` | `parts.css`（共有） | 本文の明朝から分けて `--sans`・500・`--navy`・字間 0.04em。ラベルのあとは `<br>` で本文へ。2026-12-04 に概論の埋め込みから移した |
 | 畳み | `details.acc` | `reader-flow.css` | 正本 MD の `<details>` に build が付ける。白いガラス・紺の太字の題・右に＋／− |
-| 原文と出典の区切り | `details.acc p.ps-def-head` | `reader-flow.css`「読み物の部品」 | 畳みの中で論者ごとに段を分ける。段の上に `--glass-border-soft` の線と余白。最初の段の上には引かない。2026-12-04 に概論の埋め込みから移した |
+| 原文と出典の区切り | `p.ps-def-head` | `parts.css`（共有） | 畳みの中で論者ごとに段を分ける。段の上に `--glass-border-soft` の線と余白。最初の段の上には引かない。2026-12-04 に概論の埋め込みから移した |
 | こう読まれることもある | `details.ps-readings` | `reader.css`（素の「詳しく」の畳みの形） | 概論の章の終わりに置き、同じ定義の違う読まれ方を箇条で並べる。独自の CSS は持たない |
 | 寄り道・ⓘ 補足 | `details.pd-column`・`details.pd-info` | `reader.css` | §9a |
-| 本人の言葉のカード | `blockquote.reader-callout.reader-request` | `reader.css`・`reader-flow.css` | §13。正本 MD は段落のまま書き、build が包む |
+| 本人の言葉のカード | `blockquote.reader-callout.reader-request` | `reader.css`・`reader-flow.css` | §13。正本 MD は段落のまま書き、build が包む。`parts.css` へ移す候補（63 ページに効くので、移すときは読み物を数ページ並べて見る） |
 | 行を積む表（段階の表ほか） | `div.tablefit.ks-stack`（`td[data-label]`） | `reader-flow.css` | 狭い幅で一行を一枚に積み、列の名を `attr(data-label)` で出す。列の名を CSS に書かない |
 | 転回点 | `.reader-turn` | `reader-flow.css` | §13。部と部のあいだに一つずつ |
 

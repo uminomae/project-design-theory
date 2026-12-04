@@ -3,6 +3,7 @@
 @import url('./layout.css');
 @import url('./sections.css');
 @import url('./components.css');
+@import url('./parts.css');
 @import url('./modals.css');
 @import url('./slide-viewer.css');
 @import url('./scroll-hint.css');

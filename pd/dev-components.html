@@ -10,7 +10,7 @@
       人：ブラウザで見て「この部品のこの見た目を変えたい」を指さすためのページ。
       AI：各部品の data-component・下の「クラス」「決まり」を読んで、CSS の置き場と部品の対応を掴む。
       このページはサイトに出さない（pages.yml が pd/ の根から写すのは index.html と 404.html だけ）。3001 で見る。
-      読み込むのは読み物と同じ三つ（style.css・reader.css・reader-flow.css）。部品の見た目をここに書き足さない。
+      読み込むのは読み物と同じ三つ（style.css・reader.css・reader-flow.css）。HOME と共有する部品の層 parts.css は style.css が読む。部品の見た目をここに書き足さない。
       ここの <style> は見本帳の枠（部品名の札）だけで、部品そのものには当てない。
     -->
     <link rel="stylesheet" href="src/style.css">
@@ -50,7 +50,7 @@
 </div>
 
 <!-- ===== 小見出しと段の頭のラベル ===== -->
-<div class="ds-tag" data-component="sub"><b>小見出し と 段の頭のラベル</b>クラス <code>details.ps-sub</code>（小見出し）、その中の <code>p &gt; strong:first-child</code>（段の頭のラベル）／置き場 <code>reader-flow.css</code> の「読み物の部品」（2026-12-04 に概論の埋め込みから移した）／小見出しは「詳しく」の畳みの形を借りる。ラベルはゴシックの太め（500）・紺・字間 0.04em で、本文の明朝と分ける。ラベルのあとは <code>&lt;br&gt;</code> で改行して本文へ</div>
+<div class="ds-tag" data-component="sub"><b>小見出し と 段の頭のラベル</b>クラス <code>details.ps-sub</code>（小見出し）、その中の <code>p &gt; strong:first-child</code>（段の頭のラベル）／置き場 <code>parts.css</code>（HOME と共有する部品の層。2026-12-04 に概論の埋め込みから移した）／小見出しは「詳しく」の畳みの形を借りる。ラベルはゴシックの太め（500）・紺・字間 0.04em で、本文の明朝と分ける。ラベルのあとは <code>&lt;br&gt;</code> で改行して本文へ</div>
 <div class="ds-sample">
 <details class="ps-sub" open><summary>小見出しの見本：何を見本にするのか</summary>
 <p>見本が並べる対象は、二つあります。</p>
@@ -60,7 +60,7 @@
 </div>
 
 <!-- ===== 畳み と 原文と出典の区切り ===== -->
-<div class="ds-tag" data-component="acc"><b>畳み と 原文と出典の区切り</b>クラス <code>details.acc</code>（畳み）、その中の <code>p.ps-def-head</code>（論者ごとの区切り）／置き場 <code>reader-flow.css</code>（区切りは「読み物の部品」。2026-12-04 に概論の埋め込みから移した）／区切りは段の上に淡い線（<code>--glass-border-soft</code>）と余白。最初の段の上には引かない</div>
+<div class="ds-tag" data-component="acc"><b>畳み と 原文と出典の区切り</b>クラス <code>details.acc</code>（畳み）、その中の <code>p.ps-def-head</code>（論者ごとの区切り）／置き場 畳みは <code>reader-flow.css</code>、区切りは <code>parts.css</code>（HOME と共有する部品の層。2026-12-04 に概論の埋め込みから移した）／区切りは段の上に淡い線（<code>--glass-border-soft</code>）と余白。最初の段の上には引かない</div>
 <div class="ds-sample">
 <details class="acc" open><summary>原文と出典（見本）</summary>
 <p class="ps-def-head"><strong>論者 A</strong>：一つめの論者の定義が入ります。</p>

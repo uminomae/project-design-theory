@@ -1,0 +1,26 @@
+/* parts.css — HOME と読み物が共有する部品の層（DESIGN-RULES §16・pjdhiro 2026-12-04 の判断で B「部品の層だけ共有」）
+   src/style.css が読むので、HOME（index.html）とすべての読み物に効く。見本は pd/dev-components.html。
+   置くのは、地（HOME の glow・読み物の白いガラス）を問わずに読める部品だけ。色と字は tokens.css の変数だけを使う。
+   ページの中の場所（.reader-article など）で絞らず、部品のクラスで絞る。 */
+
+/* 段の頭のラベル：小見出し（details.ps-sub）の中の段の頭の strong を、本文の明朝から分けて、ゴシックの太めで立てる
+   （2026-12-04・概論の埋め込みから移した。ラベルのあとは <br> で本文へ） */
+.ps-sub p > strong:first-child {
+    font-family: var(--sans);
+    font-weight: 500;
+    color: var(--navy);
+    letter-spacing: 0.04em;
+}
+
+/* 原文と出典の区切り（p.ps-def-head）：論者ごとに段を分ける。段の上に淡い線と余白。最初の段の上には引かない
+   （2026-12-04・概論の埋め込みから移した） */
+p.ps-def-head {
+    margin-top: 1.4em;
+    padding-top: 0.9em;
+    border-top: 1px solid var(--glass-border-soft);
+}
+p.ps-def-head:first-of-type {
+    margin-top: 0.4em;
+    padding-top: 0;
+    border-top: 0;
+}

@@ -751,23 +751,3 @@ body.reader-flow .rmap-list li { margin: 0.2rem 0; }
         display: block; font-size: 0.72rem; color: var(--navy); opacity: 0.7; margin-top: 6px;
     }
 }
-
-/* ===== 読み物の部品（DESIGN-RULES §16。見本は dev-components.html。ページの埋め込みの <style> から移したもの） ===== */
-/* 小見出し（details.ps-sub）の中の、段の頭のラベル：本文の明朝から分けて、ゴシックの太めで立てる（2026-12-04・概論から移した） */
-body.reader-flow .reader-article details.ps-sub p > strong:first-child {
-    font-family: var(--sans);
-    font-weight: 500;
-    color: var(--navy);
-    letter-spacing: 0.04em;
-}
-/* 原文と出典の区切り（畳みの中で論者ごとに段を分ける p.ps-def-head）。最初の段の上には線を引かない（2026-12-04・概論から移した） */
-body.reader-flow .reader-article details.acc p.ps-def-head {
-    margin-top: 1.4em;
-    padding-top: 0.9em;
-    border-top: 1px solid var(--glass-border-soft);
-}
-body.reader-flow .reader-article details.acc p.ps-def-head:first-of-type {
-    margin-top: 0.4em;
-    padding-top: 0;
-    border-top: 0;
-}
