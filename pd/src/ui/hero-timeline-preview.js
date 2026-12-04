@@ -36,15 +36,21 @@ function createTimelinePreview(canvas, stages, data) {
     });
     let width = 0;
     let height = 0;
+    let lastFrame = -1;
+    // スマートフォン（指で触る画面か、幅 768px 未満）では、描く画素を約 16 万までに抑え、一秒に 30 回だけ描く。
+    const coarsePointer = matchMedia('(pointer: coarse)');
+    const isSmallScreen = () => coarsePointer.matches || width < 768;
 
     return (seconds) => {
         const w = canvas.clientWidth;
         const h = canvas.clientHeight;
         if (!w || !h || renderer.getContext().isContextLost()) return false;
-        if (w !== width || h !== height) {
+        const resized = w !== width || h !== height;
+        if (resized) {
             width = w;
             height = h;
-            const ratio = Math.min(devicePixelRatio || 1, 1.75);
+            let ratio = Math.min(devicePixelRatio || 1, 1.75);
+            if (isSmallScreen()) ratio = Math.min(ratio, Math.sqrt(160000 / (w * h)));
             renderer.setPixelRatio(ratio);
             renderer.setSize(w, h, false);
             timeline.setPixelRatio(ratio);
@@ -54,6 +60,12 @@ function createTimelinePreview(canvas, stages, data) {
             camera.top = h / (2 * scale);
             camera.bottom = -camera.top;
             camera.updateProjectionMatrix();
+        }
+        if (isSmallScreen()) {
+            const frame = Math.floor(seconds * 30);
+            if (!resized && frame === lastFrame) return true;
+            lastFrame = frame;
+            seconds = frame / 30;
         }
         const cycle = seconds % 18;
         const age = timeline.endAge * Math.min(cycle / 15, 1);
