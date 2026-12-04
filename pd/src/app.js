@@ -27,6 +27,7 @@ const menuController = createMenuController({
 });
 
 const aboutModal = createModalController(dom.aboutModalElement);
+const askModal = dom.askModalElement ? createModalController(dom.askModalElement) : null;
 const howtoModal = createModalController(dom.howtoModalElement);
 const exploreModal = dom.exploreModalElement ? createModalController(dom.exploreModalElement) : null;
 const knowledgeModal = createModalController(dom.knowledgeModalElement);
@@ -78,6 +79,7 @@ const contentLoader = createContentLoader({
 modalRouter = createModalRouter({
     aboutBody: dom.aboutBody,
     aboutModal,
+    askModal,
     contentLoader,
     getCurrentLang: () => i18n.getCurrentLang(),
     exploreModal,

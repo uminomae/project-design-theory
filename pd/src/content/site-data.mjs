@@ -147,6 +147,7 @@ export const TRANSLATIONS = {
     "hero.titleName": "プロジェクトデザイン論",
     "hero.notice":
       "<a href=\"./reader/love-driven-dev.html\">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>ここでいうプロジェクトは、「引かれて起きてしまうこと（Falling）」「起きていること（Being）」「やること（Doing）」を含む出来事です。",
+    "search.open": "Claude に質問する",
     "search.label": "このサイトについて、Claude に質問する",
     "search.button": "Claude で聞く",
     "search.account": "claude.ai が新しいタブで開き、Claude がこのサイトを読んで答えます。claude.ai のアカウントが必要です。",
@@ -460,6 +461,7 @@ export const TRANSLATIONS = {
     "hero.titleName": "Project Design Theory",
     "hero.notice":
       'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.<br>Here, a project is an event that includes "what we are drawn into (Falling)," "what is happening (Being)," and "what we do (Doing)."',
+    "search.open": "Ask Claude a question",
     "search.label": "Ask Claude about this site",
     "search.button": "Ask Claude",
     "search.account": "Opens claude.ai in a new tab, where Claude reads this site and answers. You need a claude.ai account.",

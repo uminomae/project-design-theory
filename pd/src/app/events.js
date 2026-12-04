@@ -19,6 +19,7 @@ export function bindAppEvents({ i18n, menuController, modalRouter, slideViewer }
 
         const modalOpeners = {
             about: () => modalRouter.openAbout(),
+            ask: () => modalRouter.openAsk(),
             explore: () => modalRouter.openExplore(),
             howto: () => modalRouter.openHowto(),
             slides: () => modalRouter.openSlides(),
@@ -43,6 +44,7 @@ export function bindAppEvents({ i18n, menuController, modalRouter, slideViewer }
 
         const modalClosers = {
             about: () => modalRouter.closeAbout(),
+            ask: () => modalRouter.closeAsk(),
             explore: () => modalRouter.closeExplore(),
             knowledge: () => modalRouter.closeKnowledge(),
             shelf: () => modalRouter.closeShelfMore(),
@@ -105,10 +107,11 @@ export function bindAppEvents({ i18n, menuController, modalRouter, slideViewer }
             return;
         }
 
-        // 棚の「その他」のモーダルが開いているあいだは、Tab のフォーカスをモーダルの中で回す
-        if (event.key === 'Tab' && modalRouter.isShelfMoreOpen()) {
-            const panel = document.querySelector('#shelf-more-modal .modal__panel');
-            const focusables = panel ? Array.from(panel.querySelectorAll('a[href], button:not([disabled])')) : [];
+        // 棚の「その他」と「Claude に質問する」のモーダルが開いているあいだは、Tab のフォーカスをモーダルの中で回す
+        const trapId = modalRouter.isShelfMoreOpen() ? 'shelf-more-modal' : modalRouter.isAskOpen() ? 'ask-modal' : null;
+        if (event.key === 'Tab' && trapId) {
+            const panel = document.querySelector(`#${trapId} .modal__panel`);
+            const focusables = panel ? Array.from(panel.querySelectorAll('a[href], button:not([disabled]), input:not([disabled])')) : [];
             if (focusables.length) {
                 const first = focusables[0];
                 const last = focusables[focusables.length - 1];

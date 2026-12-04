@@ -4,6 +4,7 @@ import { resetReveal, revealAboutContent } from '../ui/modal.js';
 export function createModalRouter({
     aboutBody,
     aboutModal,
+    askModal,
     contentLoader,
     getCurrentLang,
     exploreModal,
@@ -16,6 +17,36 @@ export function createModalRouter({
 }) {
     let activeKnowledgeKey = null;
     let shelfMoreOpener = null;
+    let askOpener = null;
+
+    // HOME の「Claude に質問する」のモーダル。URL には載せない。開いたら入力欄へ、閉じたら開いたボタンへフォーカスを移す
+    function openAsk() {
+        if (!askModal || askModal.isOpen()) return;
+        const active = document.activeElement;
+        askOpener = active instanceof HTMLElement && active !== document.body
+            ? active
+            : document.querySelector('[data-modal-open="ask"]');
+        askModal.open();
+        const input = askModal.element?.querySelector('input[name="q"]');
+        if (input) {
+            // 開いた直後は visibility の切り替えの途中で乗らないことがあるので、乗るまで少しずつ試す
+            const deadline = Date.now() + 2000;
+            const focusInput = () => {
+                if (!askModal.isOpen() || document.activeElement === input) return;
+                input.focus();
+                if (document.activeElement !== input && Date.now() < deadline) setTimeout(focusInput, 50);
+            };
+            focusInput();
+        }
+    }
+
+    function closeAsk() {
+        if (!askModal || !askModal.isOpen()) return;
+        askModal.close();
+        const opener = askOpener;
+        askOpener = null;
+        if (opener && document.contains(opener)) opener.focus();
+    }
 
     async function openAbout({ pushHistory = true } = {}) {
         const loaded = await contentLoader.loadAboutContent(getCurrentLang());
@@ -300,6 +331,9 @@ export function createModalRouter({
     }
 
     function handleEscape() {
+        // ? の説明（popover）が開いているときの Esc は、説明だけを閉じる（ブラウザが閉じる）
+        if (askModal?.element?.querySelector(':popover-open')) return;
+        closeAsk();
         closeShelfMore();
         closeExplore();
         closeSlides();
@@ -406,6 +440,7 @@ export function createModalRouter({
 
     return {
         closeAbout,
+        closeAsk,
         closeExplore,
         closeHowto,
         closeKnowledge,
@@ -415,9 +450,11 @@ export function createModalRouter({
         handleLanguageChange,
         handlePopState,
         hydrateFromLocation,
+        isAskOpen: () => Boolean(askModal?.isOpen()),
         isShelfMoreOpen: () => Boolean(shelfMoreModal?.isOpen()),
         isSlidesOpen: () => slidesModal.isOpen(),
         openAbout,
+        openAsk,
         openExplore,
         openHowto,
         openKnowledge,

@@ -52,7 +52,8 @@
     ・頭のラベル：AI が書いていることの断りと、作り手の名。
     ・題と i：サイトの名と、「このサイトについて」の小窓を開く入口。i は題の右。
     ・頭の文（.hero-notice）：何の場所かを、細部に触れない概要だけで短く。
-    ・Claude に質問する欄と ?：このサイトについての問い（探す・意味を聞く・読む順の相談）を claude.ai に渡す。ボタンの文は「Claude で聞く ↗」で、外の claude.ai が開くことを ↗ で示す。説明は、ボタンのすぐ下の一文だけにする（新しいタブで開くこと・Claude がこのサイトを読んで答えること・アカウントが要ること。2026-12-04）。? は押すと何が起きるかを浮かせて見せる。「仕組み」は claude.ai が開いてから答えが出るまでを順に平易に書き、サイトが問いも答えも受け取らないことで結ぶ。「注意」は、送る前に全文を確かめることと、答えをうのみにしないことなど、読む人がすることを書く（2026-12-04）。問いは改行なし・400 字まで。
+    ・Claude に質問する（ボタンとモーダル #ask-modal）：頭の文の下には「Claude に質問する」の控えめなボタンを一つだけ置き、入力欄・説明の一文・? はいつもは出さない（最初の画面で背景の模様をひと続きに見せるため。2026-12-04）。ボタンはモーダルを開くだけなので ↗ を付けない。開いたら入力欄へ、× と Esc で閉じたら HOME のボタンへフォーカスを戻し、開いている間は Tab をモーダルの中で回す。JavaScript が動かないときはボタンを出さない。
+      モーダルの中の欄と ?：このサイトについての問い（探す・意味を聞く・読む順の相談）を claude.ai に渡す。ボタンの文は「Claude で聞く ↗」で、外の claude.ai が開くことを ↗ で示す。説明は、ボタンのすぐ下の一文だけにする（新しいタブで開くこと・Claude がこのサイトを読んで答えること・アカウントが要ること。2026-12-04）。? は押すと何が起きるかを浮かせて見せる。「仕組み」は claude.ai が開いてから答えが出るまでを順に平易に書き、サイトが問いも答えも受け取らないことで結ぶ。「注意」は、送る前に全文を確かめることと、答えをうのみにしないことなど、読む人がすることを書く（2026-12-04）。問いは改行なし・400 字まで。
     ・「このサイトについて」の小窓（pd/content/about-*.md）：i から開く短い版。細部とリンクの行を置かず、about のページへのリンクを一つだけ。
     ・右下の top：ページの先頭へ戻る。下の scroll と同じ控えめな書式で、scroll が消えるときに出る。
     ・目次：章題から作る。手で項目を足さない。右下の開くボタンは「☰ このページの目次」（Menu と見分ける）。狭い幅で開いた引き出しは、右上の Menu・JA/EN より前に出し、フォーカスを中へ移す。Esc・×・幕で閉じたら「目次」ボタンへ、項目を押したら行き先の章題へフォーカスを戻す（pd/src/ui/home-toc.js・読み物は reader-flow.js。形は styles/toc.css。2026-12-04）。
@@ -82,7 +83,7 @@
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="src/style.css">
     <!-- JavaScript を切った画面では、押しても何も起きないボタン（Menu・言語・i・ほかの探索ログ）を出さない -->
-    <noscript><style>[data-menu-toggle],[data-lang-button],.about-trigger,.log-more{display:none !important}</style></noscript>
+    <noscript><style>[data-menu-toggle],[data-lang-button],.about-trigger,.log-more,.ask-claude{display:none !important}</style></noscript>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -350,21 +351,8 @@
                     <p data-i18n-key="hero.notice"><a href="./reader/love-driven-dev.html">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>
                     ここでいうプロジェクトは、「引かれて起きてしまうこと（Falling）」「起きていること（Being）」「やること（Doing）」を含む出来事です。</p>
                 </div>
-                <!-- このサイトについて Claude に質問する（探す・意味を聞く・読む順を相談する）：claude.ai のチャットを、問いとこのサイトの URL を入れて開く（src/ui/site-search.js が問いを作る）。JS が動かないときは、問いだけを渡す -->
-                <form class="site-search" data-site-search role="search" action="https://claude.ai/new" method="get" target="_blank" rel="noopener">
-                    <div class="site-search__head">
-                        <label class="site-search__label glow-heading" for="site-search-q" data-i18n-key="search.label">このサイトについて、Claude に質問する</label>
-                        <button type="button" class="site-search__how-btn glow-heading" popovertarget="site-search-how" data-i18n-aria-label-key="search.how.summary" aria-label="押すと何が起きるか"><span class="site-search__how-icon" aria-hidden="true">?</span></button>
-                    </div>
-                    <div class="site-search__row">
-                        <input id="site-search-q" class="site-search__input" type="search" name="q" maxlength="400" autocomplete="off">
-                        <button type="submit" class="site-search__button" aria-describedby="site-search-account"><svg class="site-search__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><span data-i18n-key="search.button">Claude で聞く</span><span class="site-search__ext" aria-hidden="true">↗</span></button>
-                    </div>
-                    <!-- 説明はボタンのすぐ下の一文だけ（何が開くか・誰が答えるか・アカウントが要ること。2026-12-04） -->
-                    <p id="site-search-account" class="site-search__account glow-text" data-i18n-key="search.account">claude.ai が新しいタブで開き、Claude がこのサイトを読んで答えます。claude.ai のアカウントが必要です。</p>
-                    <!-- 読む人が作り手を信頼できるか分からない前提で、仕組みで保証されることと、されないことを分けて書く -->
-                    <div id="site-search-how" class="site-search__how-pop prose-block glow-text section-prose" popover data-i18n-key="search.how.body"><p>仕組み</p><ol><li>ボタンを押すと、claude.ai が新しいタブで開きます。</li><li>入力欄には、あなたの質問と、このサイトを読んで答えるよう Claude にお願いする文が、あらかじめ入っています。</li><li>送信するのはあなたです。内容を確認し、必要なら書き直してから送信できます。送信すると、Claude がこのサイトを読んで答えます。</li><li>このサイトは GitHub Pages で公開している静的なページで、サーバー上でプログラムを動かすことができません。そのため、質問や答えを受け取ることはできず、claude.ai のタブの中を見ることもできません。</li></ol><p>注意</p><ul><li>claude.ai が開いたら、送信する前に全文を読み、内容を確認してください。Claude の答えには、間違いが含まれることがあります。</li></ul></div>
-                </form>
+                <!-- このサイトについて Claude に質問する：HOME にはモーダルを開くボタンだけを置く（背景の模様をひと続きに見せるため。2026-12-04）。入力欄・説明・? は #ask-modal の中 -->
+                <p class="ask-claude"><button type="button" class="ask-claude__trigger glow-heading" data-modal-open="ask" aria-haspopup="dialog" data-i18n-key="search.open">Claude に質問する</button></p>
             </header>
 
             <!-- Overview -->
@@ -781,6 +769,33 @@
             <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             <div class="site-footer__license">MIT License</div>
         </footer>
+    </div>
+
+    <!-- Ask Modal（このサイトについて Claude に質問する。HOME の「Claude に質問する」から開く。問いを作って claude.ai を開く処理は src/ui/site-search.js のまま。JS が動かないときは、HOME のボタンを出さない） -->
+    <div id="ask-modal" class="modal modal--ask" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="ask-modal-title">
+        <div class="modal__backdrop" data-modal-close="ask"></div>
+        <div class="modal__panel modal__panel--ask">
+            <div class="howto-modal__header">
+                <div class="site-search__head">
+                    <h2 id="ask-modal-title" data-i18n-key="search.label">このサイトについて、Claude に質問する</h2>
+                    <button type="button" class="site-search__how-btn" popovertarget="site-search-how" data-i18n-aria-label-key="search.how.summary" aria-label="押すと何が起きるか"><span class="site-search__how-icon" aria-hidden="true">?</span></button>
+                </div>
+                <button class="modal__close" type="button" data-modal-close="ask" data-i18n-aria-label-key="modal.close" aria-label="閉じる">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                </button>
+            </div>
+            <!-- 探す・意味を聞く・読む順を相談する：claude.ai のチャットを、問いとこのサイトの URL を入れて開く（src/ui/site-search.js が問いを作る） -->
+            <form class="site-search" data-site-search role="search" action="https://claude.ai/new" method="get" target="_blank" rel="noopener">
+                <div class="site-search__row">
+                    <input id="site-search-q" class="site-search__input" aria-labelledby="ask-modal-title" type="search" name="q" maxlength="400" autocomplete="off">
+                    <button type="submit" class="site-search__button" aria-describedby="site-search-account"><svg class="site-search__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><span data-i18n-key="search.button">Claude で聞く</span><span class="site-search__ext" aria-hidden="true">↗</span></button>
+                </div>
+                <!-- 説明はボタンのすぐ下の一文だけ（何が開くか・誰が答えるか・アカウントが要ること。2026-12-04） -->
+                <p id="site-search-account" class="site-search__account" data-i18n-key="search.account">claude.ai が新しいタブで開き、Claude がこのサイトを読んで答えます。claude.ai のアカウントが必要です。</p>
+                <!-- 読む人が作り手を信頼できるか分からない前提で、仕組みで保証されることと、されないことを分けて書く -->
+                <div id="site-search-how" class="site-search__how-pop prose-block section-prose" popover data-i18n-key="search.how.body"><p>仕組み</p><ol><li>ボタンを押すと、claude.ai が新しいタブで開きます。</li><li>入力欄には、あなたの質問と、このサイトを読んで答えるよう Claude にお願いする文が、あらかじめ入っています。</li><li>送信するのはあなたです。内容を確認し、必要なら書き直してから送信できます。送信すると、Claude がこのサイトを読んで答えます。</li><li>このサイトは GitHub Pages で公開している静的なページで、サーバー上でプログラムを動かすことができません。そのため、質問や答えを受け取ることはできず、claude.ai のタブの中を見ることもできません。</li></ol><p>注意</p><ul><li>claude.ai が開いたら、送信する前に全文を読み、内容を確認してください。Claude の答えには、間違いが含まれることがあります。</li></ul></div>
+            </form>
+        </div>
     </div>
 
     <!-- About Modal -->
