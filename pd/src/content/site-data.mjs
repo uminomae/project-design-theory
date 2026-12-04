@@ -146,7 +146,7 @@ export const TRANSLATIONS = {
     "controls.languageAria": "言語切替",
     "hero.titleName": "プロジェクトデザイン論",
     "hero.notice":
-      "<a href=\"./reader/love-driven-dev.html\">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>ここでいうプロジェクトは、「引かれて起きてしまうこと（Falling）」「起きていること（Being）」<span class=\"hero-notice__keep\">「やること（Doing）」を含む出来事です。</span><br>進め方そのものをどう設計するかは、<a href=\"./reader/susumekata.html\">プロジェクトデザイン概論</a>で考えます。",
+      "<a href=\"./reader/love-driven-dev.html\">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>ここでいうプロジェクトは、「引かれてなってしまうこと（Falling）」「起きていること（Being）」<span class=\"hero-notice__keep\">「やること（Doing）」を含む出来事です。</span><br>進め方そのものをどう設計するかは、<a href=\"./reader/susumekata.html\">プロジェクトデザイン概論</a>で考えます。",
     "heroGallery.label": "図",
     "heroGallery.age": "架空の一人の年齢",
     "controls.siteMenu": "サイトメニュー",
@@ -226,7 +226,7 @@ export const TRANSLATIONS = {
     "repo.awarenessModel": "意識とは",
     "repo.awarenessModelDesc":
       "人は、何で世界を切り取っているのか。生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号から見る探究",
-    "section.falling.title": "引かれて起きてしまうこと - Falling",
+    "section.falling.title": "引かれてなってしまうこと - Falling",
     "section.falling.body":
       "意図してすること（Doing）でも、ただ起きていること（Being）でもなく、Love と呼びたい何かに引かれて、私という場所で起きてしまうこと。恋に落ちる（fall in love）、惚れる、のように、私は起きていることの外にいるのでなく、その内側にいると感じます。そして、なってしまうことと、なろうとすることが、見分けられるまま、一つの動きになっているように見えます。どちらも、中動と呼ばれる動きの面かもしれません。プロジェクトの駆動源は、ここにあるのではないかと思います。",
     "repo.loveDrivenDev": "Love駆動開発と呼びたいもの β",
@@ -436,7 +436,7 @@ export const TRANSLATIONS = {
     "howto.map.colTitle": "ページタイトル",
     "howto.map.colContent": "コンテンツ概要",
     "howto.map.pd":
-      "Falling（引かれて起きてしまうこと）・Being（起きていること）・Doing（やること）を包含するプロジェクトの構想・設計・実行の理論",
+      "Falling（引かれてなってしまうこと）・Being（起きていること）・Doing（やること）を包含するプロジェクトの構想・設計・実行の理論",
     "howto.map.cs.title": "創造とは",
     "howto.map.cs":
       "物事が生まれるとき、どんな構造と過程をたどるのか。30 の分野の論を並べ、五つの段（場 → 波 → 縁 → 渦 → 束）で書く探究",
