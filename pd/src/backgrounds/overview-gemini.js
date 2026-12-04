@@ -26,9 +26,9 @@
 //
 // 【残っている気がかり（次に磨くときの候補）】
 //   ・雲が渦に流された筋に寄り、刷毛で塗ったように見えるところがある。粒立った塊に寄せる余地。
-//   ・雲の描画が重くなった。古いスマートフォンでの滑らかさは試していない。
+//   ・雲の描画が重くなった。スマートフォンでは描く画素を約 16 万・一秒 30 回に抑えた
+//     （MOBILE_MAX_PIXELS・MOBILE_FPS。2026-12-05）。実機での滑らかさは試していない。
 //   ・3D の背景は Gemini に作ってもらうのが本来の分担（stance §2-8）。Claude が磨いているのは今の版。
-//   ・本体の checkout に、同じ図の別案の書きかけ（overview-spiral-preview・hero-overview-preview）がある。
 //
 // 【試し方】http://localhost:3001/ の HOME で次の図へ送る。時刻を止めて見たいときは、
 //   createOverviewPreview(canvas).draw(秒) を呼ぶだけの試しのページを手元に作る（commit しない）。
@@ -69,6 +69,9 @@ const COLOR_DUST_HALO = 0xb6c0f4;
 
 const CLOUD_SIZE = 3.4;            // 雲の板の一辺
 const MAX_FLASH_LIGHTS = 6;        // 雲を内側から照らす閃光の数
+
+const MOBILE_MAX_PIXELS = 160000;  // スマートフォンで描く画素の上限（雲のシェーダーが全面に掛かるため）
+const MOBILE_FPS = 30;             // スマートフォンで一秒に描く回数
 
 // ============================================================================
 // シード付き決定論的乱数（Mulberry32）
@@ -720,13 +723,21 @@ export function createOverviewPreview(canvas) {
     return cachedStrikes;
   }
 
+  // スマートフォン（指で触る画面か、幅 768px 未満）では、描く画素を MOBILE_MAX_PIXELS までに抑え、
+  // 一秒に MOBILE_FPS 回だけ描く。PC は今までどおり。
+  const coarsePointer = window.matchMedia('(pointer: coarse)');
+  function isSmallScreen(width) {
+    return coarsePointer.matches || width < 768;
+  }
+
   let lastWidth = 0;
   let lastHeight = 0;
   let lastDpr = 0;
   function syncSize() {
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
     const width = canvas.clientWidth || canvas.width || 800;
     const height = canvas.clientHeight || canvas.height || 600;
+    let dpr = Math.min(window.devicePixelRatio || 1, 2);
+    if (isSmallScreen(width)) dpr = Math.min(dpr, Math.sqrt(MOBILE_MAX_PIXELS / (width * height)));
     if (width !== lastWidth || height !== lastHeight || dpr !== lastDpr) {
       lastWidth = width;
       lastHeight = height;
@@ -736,17 +747,27 @@ export function createOverviewPreview(canvas) {
       camera.aspect = width / Math.max(1, height);
       cloudMaterial.uniforms.uResolution.value.set(width * dpr, height * dpr);
       camera.updateProjectionMatrix();
+      return true;
     }
+    return false;
   }
+
+  let lastFrame = -1;
 
   const tmpA = new THREE.Vector3();
   const tmpB = new THREE.Vector3();
   const lights = [];
 
   function draw(elapsedSeconds) {
-    syncSize();
+    const resized = syncSize();
 
-    const safeTime = Math.max(0, Number.isFinite(elapsedSeconds) ? elapsedSeconds : 0);
+    let safeTime = Math.max(0, Number.isFinite(elapsedSeconds) ? elapsedSeconds : 0);
+    if (isSmallScreen(lastWidth)) {
+      const frame = Math.floor(safeTime * MOBILE_FPS);
+      if (!resized && frame === lastFrame) return;
+      lastFrame = frame;
+      safeTime = frame / MOBILE_FPS;
+    }
     const cycleIndex = Math.floor(safeTime / CYCLE_DURATION);
     const t = safeTime - cycleIndex * CYCLE_DURATION;
     const strikes = getCycleData(cycleIndex);
