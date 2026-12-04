@@ -44,9 +44,9 @@
     ・棚（.shelf-group・.card-sub と、その下の木）：モジュール（一つの主題を一ページにまとめたページ）の置き場。主な入口ではなく一覧なので、カードにせず題を一行ずつ並べる。親の下の子は一段下げる。見出しは並びのページか親のページへのリンク。「目次」「ポータル」の札や説明の文を付けない。
     ・棚の残り（button.shelf-more とモーダル #shelf-more-modal。src/ui/shelf-overflow.js）：一つの棚が 10 件を超えたら、先頭の 10 件だけを出し、残りを「その他（N 件）」から開く。件は木の行を上から数え、子も一件。並びの順は変えない。隠すのは JavaScript が付けるクラスだけにし、棚の HTML には全件を置いたまま（noscript と機械向けの読み取りで全件が読めるように）。
     ・白いカード（.card.glow-card）：対象・射程・領域と、行動原理・環境適応・コミュニケーション。論の枠そのもので、リンクではない。白い地を敷いて、透明なカードと見分ける。直しは論の組み立ての判断。
-    ・流れの図のコンテナ（figure.pd-flow）：定義の章の、思考のフロー・経験のフロー（かもしれない）・心理のフロー（かもしれない）の三段と、その添え書き（figcaption）。ほかの部品と役が違う：論の枠（白いカード）でも、入口（透明なカード）でも、案内の文でもなく、定義の動きを一枚の図として見せる。
+    ・流れの図のコンテナ（figure.pd-flow）：定義の章の、思考のフロー・経験のフロー（仮説）・心理のフローの三段と、その添え書き（figcaption）。ほかの部品と役が違う：論の枠（白いカード）でも、入口（透明なカード）でも、案内の文でもなく、定義の動きを一枚の図として見せる。
       置き場は白いカードのすぐ下。見た目は、白い地を敷かずに細い枠で囲む（白いカードと見分け、図として一つにまとめる）。段の中は、動きの語を枠付きの丸い札で矢印でつなぐ。札はリンクではない。添え書きは小さめの字で、三つの関係だけを書く。語の定義の積み上げを流れとして並べない。
-      組み方は並列の三段（2026-12-04）：思考のフロー・経験のフロー（かもしれない）・心理のフロー（かもしれない）を、この順に同じ幅で並べる。思考のフローを Doing だけに入れる入れ子にはしない（Falling にも入る）。心理のフローも Falling・Being・Doing のどれにも当てない（語がどこに重なるかは、発達段階で人によって割れる）。心理のフローの段は、体と頭脳の信号・深層心理・認識する感情の三つで、Love駆動開発の本文が段のあいだのつながりを「まだ分かっていない」とするので、矢印は点線（.pd-flow__steps--open）にし、本文に無いつなぎを埋めない。予測とのずれは認知できない速さの働きで、気づける驚きの語に言い換えない。
+      組み方は並列の三段（2026-12-04）：思考のフロー・経験のフロー（仮説）・心理のフローを、この順に同じ幅で並べる。思考のフローを Doing だけに入れる入れ子にはしない（Falling にも入る）。心理のフローも Falling・Being・Doing のどれにも当てない（語がどこに重なるかは、発達段階で人によって割れる）。心理のフローの段は、体と頭脳の信号・深層心理・認識する感情の三つ。大きな流れはこれでよいとして、「かもしれない」も点線も付けない（2026-12-04）。経験のフローは「（仮説）」と添える。予測とのずれは認知できない速さの働きで、気づける驚きの語に言い換えない。
 
     頭と、ページに一つの部品
     ・頭のラベル：AI が書いていることの断りと、作り手の名。
@@ -389,7 +389,7 @@
                         </ol>
                     </div>
                     <div class="pd-flow__row" role="group" aria-labelledby="pd-flow2-label">
-                        <p class="pd-flow__label" id="pd-flow2-label" data-i18n-key="overview.flow2.label">経験のフロー（かもしれない）</p>
+                        <p class="pd-flow__label" id="pd-flow2-label" data-i18n-key="overview.flow2.label">経験のフロー（仮説）</p>
                         <ol class="pd-flow__steps">
                         <li><span class="pd-flow__step" data-i18n-key="overview.flow2.s1">Falling</span></li>
                         <li><span class="pd-flow__step" data-i18n-key="overview.flow2.s2">Being</span></li>
@@ -397,14 +397,14 @@
                         </ol>
                     </div>
                     <div class="pd-flow__row" role="group" aria-labelledby="pd-flow3-label">
-                        <p class="pd-flow__label" id="pd-flow3-label" data-i18n-key="overview.flow3.label">心理のフロー（かもしれない）</p>
-                        <ol class="pd-flow__steps pd-flow__steps--open">
+                        <p class="pd-flow__label" id="pd-flow3-label" data-i18n-key="overview.flow3.label">心理のフロー</p>
+                        <ol class="pd-flow__steps">
                         <li><span class="pd-flow__step" data-i18n-key="overview.flow3.s1">体と頭脳の信号</span></li>
                         <li><span class="pd-flow__step" data-i18n-key="overview.flow3.s2">深層心理</span></li>
                         <li><span class="pd-flow__step" data-i18n-key="overview.flow3.s3">認識する感情</span></li>
                         </ol>
                     </div>
-                    <figcaption class="pd-flow__cap" data-i18n-key="overview.flow.cap">三つは、同じ営みを別の向きから並べたものです。思考のフローで進めているあいだも、経験のフローと心理のフローは同じ時間に進んでいます。心理のフローの段のあいだが、どうつながっているかは、まだ分かっていません。</figcaption>
+                    <figcaption class="pd-flow__cap" data-i18n-key="overview.flow.cap">三つは、同じ営みを別の向きから並べたものです。思考のフローで進めているあいだも、経験のフローと心理のフローは同じ時間に進んでいます。</figcaption>
                 </figure>
                 <div class="grid repo-grid">
                     <a href="./reader/susumekata.html" class="repo-card repo-card--feature glow-link">
