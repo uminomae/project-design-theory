@@ -1,10 +1,14 @@
 import * as THREE from '../../ks/vendor/three@0.183.0/build/three.module.js';
 import { createTimeline, DEPTH } from '../self-stage-circle-timeline.js';
 
-export async function createTimelinePreview(canvas) {
+export async function loadTimelinePreview() {
     const response = await fetch(new URL('../../reader/self-stage-circle.json', import.meta.url));
     if (!response.ok) throw new Error('Timeline data could not be loaded');
     const { stages, timeline: data } = await response.json();
+    return (canvas) => createTimelinePreview(canvas, stages, data);
+}
+
+function createTimelinePreview(canvas, stages, data) {
     const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
     const timeline = createTimeline(THREE, 170, 0, 0, stages, data);
     const scene = new THREE.Scene();

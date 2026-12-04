@@ -1,4 +1,4 @@
-import { bindAppEvents } from './app/events.js';
+import { bindAppEvents, bindHomeScroll } from './app/events.js';
 import { getAppDom } from './app/dom.js';
 import { createContentLoader } from './app/content-loader.js';
 import { createModalRouter } from './app/modal-router.js';
@@ -14,7 +14,8 @@ import { createShelfOverflow } from './ui/shelf-overflow.js';
 import { createSlideViewer } from './ui/slide-viewer.js';
 import { bindSiteSearch } from './ui/site-search.js';
 
-const setGalleryScrollHidden = createHeroGallery(document.querySelector('[data-hero-gallery]'));
+// 背景の読み込み中にも、スクロールに合わせてスライダーを止める。
+bindHomeScroll(createHeroGallery(document.querySelector('[data-hero-gallery]')));
 
 try {
     await loadRandomShader(SHADER_PATHS, import.meta.url);
@@ -100,7 +101,6 @@ bindAppEvents({
     i18n,
     menuController,
     modalRouter,
-    setGalleryScrollHidden,
     slideViewer,
 });
 

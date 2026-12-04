@@ -21,11 +21,12 @@ function createOrbit(svg) {
 
 export function createHeroGallery(root) {
     if (!root) return;
+    const slideArea = root.querySelector('.hero-gallery__slides');
     const slides = [...root.querySelectorAll('[data-gallery-slide]')];
     const controls = root.querySelector('[data-gallery-controls]');
     const steps = [...root.querySelectorAll('[data-gallery-step]')];
     const status = root.querySelector('[data-gallery-status]');
-    if (slides.length < 2 || steps.length !== 2 || !controls) return;
+    if (!slideArea || slides.length < 2 || steps.length !== 2 || !controls) return;
 
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
     const overview = root.querySelector('[data-gallery-overview]');
@@ -44,29 +45,57 @@ export function createHeroGallery(root) {
     let frame = 0;
     let previous = null;
 
-    function register(el, create) {
-        if (el) previews.set(el.closest('[data-gallery-slide]'), { el, create });
+    function register(el, load) {
+        if (el) previews.set(el.closest('[data-gallery-slide]'), { el, load });
     }
     register(overview, async () => {
         const { createOverviewPreview } = await import('../backgrounds/overview-gemini.js');
-        const { draw } = createOverviewPreview(overview);
-        return seconds => {
-            if (!overview.clientWidth || !overview.clientHeight) return false;
-            draw(seconds);
-            return true;
+        return canvas => {
+            const { draw } = createOverviewPreview(canvas);
+            return seconds => {
+                if (!canvas.clientWidth || !canvas.clientHeight) return false;
+                draw(seconds);
+                return true;
+            };
         };
     });
-    register(ldd, async () => (await import('./hero-ldd-preview.js')).createLddPreview(ldd));
-    if (orbit) register(orbit, () => createOrbit(orbit));
-    register(timeline, async () => (await import('./hero-timeline-preview.js')).createTimelinePreview(timeline));
-    register(julia, async () => (await import('./hero-julia-preview.js')).createJuliaPreview(julia));
+    register(ldd, async () => (await import('./hero-ldd-preview.js')).createLddPreview);
+    register(orbit, () => createOrbit);
+    register(timeline, async () => (await import('./hero-timeline-preview.js')).loadTimelinePreview());
+    register(julia, async () => (await import('./hero-julia-preview.js')).createJuliaPreview);
+
+    function isVisible() {
+        return !scrollHidden && onScreen && !document.hidden;
+    }
+
+    function canPlay() {
+        return isVisible() && !paused && !reducedMotion.matches;
+    }
+
+    function failPreview(preview, error) {
+        preview.failed = true;
+        console.warn('HOME figure preview unavailable', error);
+    }
 
     function tick(now) {
+        frame = 0;
+        if (!canPlay()) {
+            syncMotion();
+            return;
+        }
+
         const slide = slides[index];
         const preview = previews.get(slide);
-        const ready = !preview || preview.draw || preview.failed;
+        if (preview?.create && !preview.draw && !preview.failed) {
+            try {
+                preview.draw = preview.create(preview.el);
+                preview.failed = !preview.draw;
+            } catch (error) {
+                failPreview(preview, error);
+            }
+        }
         const duration = Number(slide.dataset.gallerySlide);
-        if (ready && previous !== null && !slide.contains(document.activeElement)) {
+        if (previous !== null && !slide.contains(document.activeElement)) {
             elapsed += Math.min(100, now - previous) / 1000;
         }
         if (elapsed >= duration) {
@@ -90,24 +119,23 @@ export function createHeroGallery(root) {
     function syncMotion() {
         const preview = previews.get(slides[index]);
         if (pause) pause.hidden = reducedMotion.matches;
-        // Stop the frame loop while the gallery is faded out or off screen.
-        if (paused || scrollHidden || !onScreen || document.hidden || reducedMotion.matches) {
+        if (!canPlay()) {
             stopClock();
+            if (!isVisible() || reducedMotion.matches) finishTransition();
             if (reducedMotion.matches) {
-                finishTransition();
                 preview?.el.parentElement.removeAttribute('data-preview-ready');
             }
             return;
         }
-        if (preview && !preview.draw && !preview.failed && !preview.loading) {
-            preview.loading = true;
-            Promise.resolve().then(preview.create).then(draw => {
-                preview.draw = draw;
-                preview.failed = !draw;
-            }).catch(error => {
-                preview.failed = true;
-                console.warn('HOME figure preview unavailable', error);
-            });
+        if (preview && !preview.create && !preview.failed) {
+            if (!preview.loading) {
+                // 読み込みが非表示中に終わっても、描画の初期化は表示後の tick まで待つ。
+                preview.loading = true;
+                Promise.resolve(preview.load()).then(create => {
+                    preview.create = create;
+                }, error => failPreview(preview, error)).then(syncMotion);
+            }
+            return;
         }
         if (!frame) frame = requestAnimationFrame(tick);
     }
@@ -136,7 +164,7 @@ export function createHeroGallery(root) {
         const incoming = slides[index];
         incoming.hidden = false;
         if (status) status.textContent = announce ? incoming.querySelector('.hero-gallery__title').textContent : '';
-        if (reducedMotion.matches) {
+        if (!isVisible() || reducedMotion.matches) {
             hideSlide(outgoing);
         } else {
             // Leave the old slide visible until it has moved out, but disable its links.
@@ -169,10 +197,10 @@ export function createHeroGallery(root) {
     document.addEventListener('visibilitychange', syncMotion);
     if ('IntersectionObserver' in window) {
         const observer = new IntersectionObserver(([entry]) => {
-            onScreen = entry.isIntersecting && entry.intersectionRatio >= 0.12;
+            onScreen = entry.isIntersecting;
             syncMotion();
-        }, { threshold: [0, 0.12] });
-        observer.observe(root);
+        });
+        observer.observe(slideArea);
     }
     controls.hidden = false;
     syncMotion();

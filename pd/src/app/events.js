@@ -1,4 +1,4 @@
-export function bindAppEvents({ i18n, menuController, modalRouter, setGalleryScrollHidden, slideViewer }) {
+export function bindAppEvents({ i18n, menuController, modalRouter, slideViewer }) {
     function handleDocumentClick(event) {
         const target = event.target;
 
@@ -146,14 +146,22 @@ export function bindAppEvents({ i18n, menuController, modalRouter, setGalleryScr
         void modalRouter.handlePopState();
     }
 
+    document.addEventListener('click', handleDocumentClick);
+    document.addEventListener('keydown', handleKeydown);
+    window.addEventListener('popstate', handlePopState);
+
+    return () => {
+        document.removeEventListener('click', handleDocumentClick);
+        document.removeEventListener('keydown', handleKeydown);
+        window.removeEventListener('popstate', handlePopState);
+    };
+}
+
+export function bindHomeScroll(setGalleryScrollHidden) {
     const scrollHint = document.getElementById('scroll-hint');
-    let scrollHintHidden = false;
-
+    if (!scrollHint) return;
+    let scrollHintHidden;
     function handleScroll() {
-        if (!scrollHint) {
-            return;
-        }
-
         const shouldHide = window.scrollY > window.innerHeight * 0.15;
 
         if (shouldHide === scrollHintHidden) {
@@ -168,18 +176,6 @@ export function bindAppEvents({ i18n, menuController, modalRouter, setGalleryScr
     }
 
     handleScroll();
-
-    document.addEventListener('click', handleDocumentClick);
-    document.addEventListener('keydown', handleKeydown);
-    window.addEventListener('popstate', handlePopState);
     window.addEventListener('scroll', handleScroll, { passive: true });
     window.addEventListener('resize', handleScroll, { passive: true });
-
-    return () => {
-        document.removeEventListener('click', handleDocumentClick);
-        document.removeEventListener('keydown', handleKeydown);
-        window.removeEventListener('popstate', handlePopState);
-        window.removeEventListener('scroll', handleScroll);
-        window.removeEventListener('resize', handleScroll);
-    };
 }
