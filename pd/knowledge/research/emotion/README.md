@@ -1,0 +1,41 @@
+# 感情とは
+
+正本は `READER-emotion.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-emotion-template.html`）→ `pd/reader/emotion.html`。工事中（noindex・`creativeWorkStatus: Draft`）。
+
+## 起点
+
+HOME の心の動きの流れ（体と頭脳の信号 → 深層心理 → 認識する感情）の「認識する感情」を受ける、一般の説明のページが無かった。感情が過去にどう言われてきたかの一般の見方を、評価せずに並べるページとして作った（2026-12-05）。pjdhiro の見方は足していない。
+
+## 選んだ見方と理由
+
+教科書で感情の理論として挙がる流れ（体を先に置く説 → その批判 → 興奮と認知 → 基本の感情 → 評価 → 次元 → 構成）に、選ぶことと体のつながり（ダマシオ）と、語の分け方（状態・感じ・概念）を足した。各流れから、提唱者の原典で本文を読めたものだけを載せた。
+
+## 照合の記録（2026-12-05）
+
+| 見方 | 原典 | 読んだ版 | 頁と鍵の所 | 状態 |
+|---|---|---|---|---|
+| ジェームズ | James 1884 *Mind* 9:188–205（DOI 10.1093/mind/os-IX.34.188） | ヨーク大学 Classics in the History of Psychology の写し http://psychclassics.yorku.ca/James/emotion.htm | pp.189–190「the bodily changes follow directly the PERCEPTION of the exciting fact, and that our feeling of the same changes as they occur IS the emotion」、泣く・打つ・震えるの文 | 本文照合済 |
+| ジェームズ | James 1890 *Principles* 第 25 章 | 同じ集成 http://psychclassics.yorku.ca/James/Principles/prin25.htm | p.449 ランゲが 1885 年に、前年の自分の論文と同じ説を出した | 本文照合済 |
+| ランゲ | Lange 1885（Rand 1912 の英訳 pp.672–684） | 同じ集成 http://psychclassics.yorku.ca/Lange/ | p.673 原因と血管運動の変化のあいだに何があるか、p.675 体の症状を取り去ったら恐怖に何が残るか | 本文照合済 |
+| キャノン | Cannon 1927 *Am J Psych* 39:106–124（DOI 10.2307/1415404） | ウェルカム・コレクションの抜き刷り（Public Domain Mark）https://wellcomecollection.org/works/fnu8xjje 。画像だけの PDF を頁ごとに読んだ | 五つの点 pp.108–114（1 切り離し p.108、2 同じ変化 pp.109–110、3 鈍い器官 p.111、4 遅い p.112、5 アドレナリン pp.113–114）、視床の説 pp.119–122（「the peculiar quality of the emotion is added to simple sensation when the thalamic processes are roused」p.120） | 本文照合済 |
+| シャクターとシンガー | Schachter & Singer 1962 *Psych Rev* 69(5):379–399（DOI 10.1037/h0046234） | バーリ大学の教員 Curci の授業の頁にある出版社の版の写し（大学の授業の頁） | p.380 二つの要因と舵取り、pp.381–382 と p.398 三つの命題、pp.382–383 実験の組（Epi Inf・Epi Ign・Epi Mis、euphoria と anger） | 本文照合済 |
+| エクマン | Ekman 1992 *Cognition and Emotion* 6(3–4):169–200（DOI 10.1080/02699939208411068） | ポール・エクマンの団体のサイトの写し（画像だけの PDF を頁ごとに読んだ） | pp.169–171 適応の価値、「basic」の二つの意味、六つと特徴、軽蔑ほかの候補 | 本文照合済 |
+| プルチック | Plutchik 2001 *Evolution and Cognition* 7(2):114–125 | コンラート・ローレンツ研究所の号の PDF | pp.117–119（love-driven-dev の照合を流用） | 本文照合済 |
+| パンクセップ | Panksepp 2011 *PLoS ONE* 6(9):e21236 | 出版社の版（CC BY） | p.1 七つの系、p.8 日常の語は上の段の概念（`as/evidence/evidence-A04-interoception-and-emotion.md` の照合を流用） | 本文照合済 |
+| 評価理論 | Moors, Ellsworth, Scherer & Frijda 2013 *Emotion Review* 5(2):119–124（DOI 10.1177/1754073912468165） | ゲント大学の機関リポジトリの著者の原稿（19 頁）https://biblio.ugent.be/publication/2958617/file/6776022.pdf | 原稿の頁。p.2 アーノルドとラザルスが始めた、p.3 過程と成分、p.4 評価の変数と隣の騒音の例、p.5 多くは自動で進む、p.7 同じ状況への違う反応・文化・評価と感情の安定した結びつき | 本文照合済 |
+| ラッセル | Russell 1980 *JPSP* 39(6):1161–1178（DOI 10.1037/h0077714） | バーモント大学の研究者 Dodds の頁の写し | p.1161 要旨（円の並びの角度、模型の二つの使い方） | 本文照合済 |
+| ラッセル | Russell 2003 *Psych Rev* 110(1):145–172 | 著者のボストン・カレッジの頁の Wayback の記録 | pp.147–148（A04 の照合を流用） | 本文照合済 |
+| バレット | Barrett 2006 *PPS* 1(1):28–58・Barrett 2017 *SCAN* 12(1):1–23 | 著者の研究室のサイトの出版社の版・PMC5390700 | 2006 は pp.28・33・35–36・48–49、2017 は分類が気づきの外で起きる・感情は幻ではない（A04 の照合を流用） | 本文照合済 |
+| ダマシオ | Damasio 1996 *Phil Trans R Soc B* 351:1413–1420・Maia & McClelland 2004 *PNAS* 101(45) | 出版社の版の Wayback の記録 | pp.1413–1418・pp.16075・16079（decision-making の照合を流用） | 本文照合済 |
+| 状態・感じ・概念 | Adolphs 2017 *SCAN* 12(1):24–31・LeDoux 2012 *Neuron* 73(4)・LeDoux & Brown 2017 *PNAS* 114(10) | PMC5390692・PMC3625946・PNAS の Wayback の記録 | A04 の照合を流用（p.E2017 ほか） | 本文照合済 |
+
+## 読めなかったもの・載せなかったもの
+
+- Scherer 2005 "What are emotions? And how can they be measured?" *Social Science Information* 44(4):695–729（DOI 10.1177/0539018405058216）。ジュネーヴ大学の機関リポジトリ（unige:96936）の写しは閲覧が制限されていた。評価理論は Moors ら 2013 で代えた（本文の畳みにも書いた）。
+- Lazarus 1991 *American Psychologist* 46(8):819–834。無料で読める写しが見つからなかった。名前だけを、Moors ら 2013 の記述（始めた人）として出した。
+- 「キャノン＝バード説」の呼び名。バードの論文も、呼び名を書いた原典も読んでいないので、本文には書いていない。
+- ジェームズの体の変化の説への近年の追試（表情のフィードバックの研究など）。今回は並べていない。
+
+## 手元の原典
+
+本体の checkout の `.cache/raw/emotion/` に置いた（git に入れない）。台帳は `.cache/raw/find-ledger.md`。

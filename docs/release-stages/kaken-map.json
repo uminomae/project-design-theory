@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 125,
-  "mapped_pages": 105,
+  "pages": 126,
+  "mapped_pages": 106,
   "sho": 296,
   "touched": 40,
   "chu": 66,
@@ -543,7 +543,8 @@
         "psychological-safety-en",
         "emotional-processing",
         "self-other-boundary",
-        "william-james-self-ja"
+        "william-james-self-ja",
+        "emotion"
        ]
       },
       {
@@ -605,7 +606,8 @@
         "no-road-ahead",
         "thinking",
         "thinking-dispositions",
-        "inseparable-abilities"
+        "inseparable-abilities",
+        "emotion"
        ]
       },
       {
@@ -2523,6 +2525,7 @@
   "inseparable-abilities": "思考・心理・身体知が分けられないところ",
   "einstein-rosen-bridge": "つながっているのに、通れない橋",
   "looking-closer": "細かく見ていくと、何が起きるか",
-  "negative-capability": "ネガティブ・ケイパビリティとは"
+  "negative-capability": "ネガティブ・ケイパビリティとは",
+  "emotion": "感情とは"
  }
 }
