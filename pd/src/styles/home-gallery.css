@@ -134,6 +134,27 @@
     opacity: 1;
 }
 
+.hero-gallery__art--ldd {
+    mask-image: linear-gradient(to bottom, transparent, black 24%, black 71%, transparent);
+}
+
+.hero-gallery__art--ldd > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-gallery__art--ldd .hero-gallery__canvas {
+    inset: 0;
+    height: 100%;
+}
+
+.hero-gallery__art--ldd[data-preview-ready] > img {
+    opacity: 0;
+}
+
 .hero-gallery__age {
     position: absolute;
     z-index: 1;
@@ -181,6 +202,31 @@
 .hero-gallery__action:is(:hover, :focus-visible) > span:first-child {
     text-decoration: underline;
     text-underline-offset: 0.25em;
+}
+
+.hero-gallery__slide--ldd .hero-gallery__caption {
+    width: min(100%, 54rem);
+    min-height: 0;
+    gap: 0.15rem;
+    padding-inline: 0.65rem;
+}
+
+.hero-gallery__slide--ldd .hero-gallery__title {
+    max-width: 20em;
+    font-size: clamp(1.36rem, 3.1vw, 2.75rem);
+    /* 日本語の題は <wbr> の所でだけ折る */
+    word-break: keep-all;
+}
+
+.hero-gallery__slide--ldd .hero-gallery__action {
+    display: inline-flex;
+    gap: 0.5ch;
+    align-items: center;
+    min-height: 44px;
+}
+
+.hero-gallery__slide--ldd .hero-gallery__action:focus-visible {
+    outline-offset: 3px;
 }
 
 .hero-gallery__controls:not([hidden]) {
