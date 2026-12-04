@@ -72,7 +72,7 @@
 
 <p class="reader-lead"><a id="ps-intro"></a><span class="reader-lead__label">一旦の定義</span>プロジェクトデザインとは、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。ここでいう「形」は、見た目ではなく、プロジェクトの成り立ちを指します。</p>
 
-<details class="ps-sub" id="何をデザインするのか" open><summary>何をデザインするのか</summary>
+<details class="ps-sub" id="何をデザインするのか" data-peek open><summary>何をデザインするのか</summary>
 
 プロジェクトデザインがデザインする対象は、二つあります。
 
@@ -311,7 +311,7 @@ AXELOS は、プロジェクトマネジメントの手法 PRINCE2 の資格を�
 
 **届く先**<br>PMI は、プロジェクトの要求を満たすこと、と書いています。APM は、合意した条件の中で、受け入れの基準に沿って、プロジェクトの目的を達成すること、と書いています。AXELOS も、プロジェクトの目的を達成すること、と書いています。
 
-**見ていく面**<br>AXELOS は、管理する面として、時間・費用・範囲・品質・リスク・ベネフィットを挙げています。
+**見ていく面**<br>AXELOS は、管理する面として、時間・費用・範囲・品質・リスク・ベネフィット・持続可能性を挙げています。
 
 **日々のマネジメントとの違い**<br>APM は、プロジェクトマネジメントには、限られた期間と予算の中で仕上げる最後の成果物があり、そこが、続いていく日々のマネジメントとの違いだ、と書いています。
 
@@ -341,7 +341,7 @@ APM の頁は、この定義を知識体系（APM Body of Knowledge）第 8 版�
 
 <p class="ps-def-head"><strong>AXELOS（PRINCE2）</strong>：プロジェクトのあらゆる面を計画し、任せ、見守り、制御し、関わる人の意欲を引き出して、プロジェクトの目的を達成すること。</p>
 
-原文は "Project management involves the planning, delegating, monitoring and controlling of all aspects of the project, and motivating those involved to achieve the project objectives." です。同じ頁は、その前に、新しい取り組みや変化を組織の中で始め、計画し、実行し、管理するための、決まったプロセスと原則を当てる専門の領域だ、とも書いています。管理する面には、時間・費用・範囲・品質・リスク・ベネフィットを挙げています。
+原文は "Project management involves the planning, delegating, monitoring and controlling of all aspects of the project, and motivating those involved to achieve the project objectives." です。同じ頁は、その前に、新しい取り組みや変化を組織の中で始め、計画し、実行し、管理するための、決まったプロセスと原則を当てる専門の領域だ、とも書いています。管理する面には、時間・費用・範囲・品質・リスク・ベネフィット・持続可能性を挙げています。
 
 出典：AXELOS「What is Project Management?」（AXELOS は PRINCE2 を持つ会社で、2021 年に PeopleCert が買収した。今の PRINCE2 の版は PeopleCert が案内している。[Wayback の 2024-02-22 の記録](https://web.archive.org/web/20240222021124/https://www.axelos.com/certifications/prince2/what-is-project-management#:~:text=Project%20management%20involves)で本文を確認）。
 
@@ -353,7 +353,7 @@ P2M は、日本でまとめられたプロジェクトとプログラムのマ�
 
 </details>
 
-<details class="ps-sub" id="進め方はどう選ぶとされているか" open><summary>進め方は、どう選ぶとされているか</summary>
+<details class="ps-sub" id="進め方はどう選ぶとされているか" data-peek open><summary>進め方は、どう選ぶとされているか</summary>
 
 PMI・APM・AXELOS は、どれも、進め方は一つに決まっておらず、プロジェクトに合わせて選ぶものだ、と書いています。
 
@@ -737,7 +737,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 **スターとグリーズマー**<br>立場の違う人どうしが一緒に働くとき、合意は、協働にも仕事をやり遂げることにも、欠かせないものではない、と書いています（1989 年、p.388）。使う側それぞれの事情に合わせて変わるほど柔らかく、それでいて場所をまたいで同じものと分かるほど丈夫なものを、境界物と呼びました（p.393）。
 
-**この章とのつながり**<br>どちらも、言葉や意味がそろわないまま、人がどう一緒に働くかを書いています。利害の境目で人がなぜ聞けなくなるかは、後半で、段階ごとのおそれと重ねて見ます。
+**この章とのつながり**<br>どちらも、言葉や意味がそろわないまま、人がどう一緒に働くかを書いています。
 
 出典：Carlile, P. R. (2004). [The Dynamics of Firm Knowledge and Competitive Advantage: A Framework and Case Example](https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/oklc6/papers/carlile.pdf)（学会の発表原稿。本文で確認。pp.5–7）。Star, S. L., & Griesemer, J. R. (1989). Institutional Ecology, ‘Translations’ and Boundary Objects. *Social Studies of Science*, 19(3), 387–420（本文で確認。pp.388, 393）。
 
@@ -771,7 +771,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 人がどう決めているかの研究も、プロジェクトの進め方に関わります。意思決定の研究は、人が選択肢を全部は知らないまま十分によいところで探すのを止め、慣れた現場では、比べずに状況の型を見分けて決めていることを報告してきました（「[意思決定とは](decision-making.html)」）。
 
-ここまでの研究は、計画の中身の良し悪しより、計画を立て、見積もり、外れを受け止める人の心のくせを見てきました。予測型と適応型のどちらを選ぶかも、その人が先の分からなさをどう感じているかと無関係ではないのかもしれません。期待が外れたときに人や計画のせいにしやすい、という先ほどの見方は、帰属の研究と向きの近いものです。
+ここまでの研究は、計画の中身の良し悪しより、計画を立て、見積もり、外れを受け止める人の心のくせを見てきました。予測型と適応型のどちらを選ぶかも、その人が先の分からなさをどう感じているかと無関係ではないのかもしれません。
 
 <details><summary>出典</summary>
 
@@ -819,7 +819,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 <details><summary>段階の特徴を、このページの語に当てると</summary>
 
-クック＝グロイターが段階ごとに書いたおそれと特徴に、段階ごとの防衛を添えて、このページで定義した六つの語に当てました。括弧の中は、その受け取り方がどの特徴から来たかです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、入れていません。
+クック＝グロイターが段階ごとに書いたおそれと特徴に、段階ごとの防衛を添えて、このページで扱った六つの語に当てました。括弧の中は、その受け取り方がどの特徴から来たかです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、入れていません。
 
 - 自己保護：おそれ：消されること、隷属させられること。支配され、操られ、騙されること（p.27）。特徴：考えと計画の人でなく、行動の人。決まりは、目先の得か、罰を避けるために守る（p.25）。防衛：人のせいにする。空想、行動化、投影
 - 順応：おそれ：集団に属せないこと、大切な人や集団に見捨てられること（p.34）。特徴：決まりに沿って動きたい（p.29）。自分で始める自由より、はっきりした指示を好む（p.34）。不確かさは心に留めにくい（p.31）。防衛：投影と取り入れ。問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける
