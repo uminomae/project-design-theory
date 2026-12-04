@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/emotional-processing.html を直接編集しないでください。
+  正本:   knowledge/research/emotional-processing/READER-emotional-processing.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「感情処理とは」のページです（工事中）。感情処理（pjdhiro の言葉。感情を受け止め、整理し、消化する、くり返しの過程）を、pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる）と、コミュニケーションを情報処理と感情処理に分けた流れ図から、まとめ直したページ。
+  pjdhiro 本人の言葉は「pjdhiro の見方：」「pjdhiro のたとえ：」で引用（誤字と表記だけ直した）。図の日本語の訳と図の読みは Claude。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>感情処理とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="感情処理（pjdhiro の言葉。感情を受け止め、整理し、消化する、くり返しの過程）を、pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる）と、コミュニケーションを情報処理と感情処理に分けた流れ図から、まとめ直したページ。">
+    <meta property="og:title" content="感情処理とは">
+    <meta property="og:description" content="感情処理（pjdhiro の言葉。感情を受け止め、整理し、消化する、くり返しの過程）を、pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる）と、コミュニケーションを情報処理と感情処理に分けた流れ図から、まとめ直したページ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/emotional-processing.html">
+    <meta property="og:site_name" content="Project Design">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="感情処理とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-04">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "感情処理とは",
+          "description": "感情処理（pjdhiro の言葉。感情を受け止め、整理し、消化する、くり返しの過程）を、pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる）と、コミュニケーションを情報処理と感情処理に分けた流れ図から、まとめ直したページ。",
+          "keywords": "感情処理, 情報処理, コミュニケーション, 瞑想, 情動伝染, 感情メタ認知, 心理的境界, 価値, 受容, 投影, 行動化, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-04",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "感情処理"}, {"@type": "Thing", "name": "コミュニケーション"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方の言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「感情処理とは」のページです（工事中）。感情処理（pjdhiro の言葉。感情を受け止め、整理し、消化する、くり返しの過程）を、pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる）と、コミュニケーションを情報処理と感情処理に分けた流れ図から、まとめ直したページ。情報処理（入力・処理・出力をつなぎ作業をつなぐ。ガントチャートや WBS）と並べ、六つの要素を一つずつ置き、pjdhiro の実践（在る・分ける、「光をあて、風で包む」）と、このサイトのつながる読み物（プロジェクトデザイン概論・不安とは・安心とは・心理的安全性とは・共感とは・メタ認知とは・止観とは・心理的防衛機制とは・発達段階とは）を案内する。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5 ほか）が執筆しています。</b>最終更新：<!--UPDATED--><br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/emotional-processing/READER-emotional-processing.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>感情処理とは</h1>
+                <p class="reader-subtitle">情報処理と並んで動く、もう一つの処理系</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの</a> ・
+                <a href="susumekata.html">プロジェクトデザイン概論</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 123,
-  "mapped_pages": 103,
+  "pages": 124,
+  "mapped_pages": 104,
   "sho": 296,
   "touched": 40,
   "chu": 66,
@@ -541,6 +541,7 @@
         "metacognition",
         "psychological-safety",
         "psychological-safety-en",
+        "emotional-processing",
         "william-james-self-ja"
        ]
       },
@@ -584,6 +585,7 @@
         "personality",
         "psychological-safety",
         "psychological-safety-en",
+        "emotional-processing",
         "stages-defense",
         "via-vulnerability"
        ]
@@ -2497,6 +2499,7 @@
   "rankine-mechanical-action-of-heat-ja": "ランキン「熱の力学的作用について」（1850）を、日本語で読む",
   "reasoning": "推論とは",
   "rotation-multiplication": "回転の掛け算",
+  "emotional-processing": "感情処理とは",
   "shikan": "止観とは",
   "soft-skills": "ソフトスキル・非認知能力とは",
   "stages-defense": "発達段階と心理的防衛機制",

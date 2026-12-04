@@ -481,6 +481,12 @@ PAGES = [
         "flow",
     ),
     (
+        ROOT / "knowledge/research/emotional-processing/READER-emotional-processing.md",
+        ROOT / "scripts/reader-emotional-processing-template.html",
+        ROOT / "reader/emotional-processing.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/einstein-rosen-bridge/READER-einstein-rosen-bridge.md",
         ROOT / "scripts/reader-einstein-rosen-bridge-template.html",
         ROOT / "reader/einstein-rosen-bridge.html",

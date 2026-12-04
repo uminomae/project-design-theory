@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/emotional-processing.html を直接編集しないでください。
+  正本:   knowledge/research/emotional-processing/READER-emotional-processing.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「感情処理とは」のページです（工事中）。感情処理（pjdhiro の言葉。感情を受け止め、整理し、消化する、くり返しの過程）を、pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる）と、コミュニケーションを情報処理と感情処理に分けた流れ図から、まとめ直したページ。
+  pjdhiro 本人の言葉は「pjdhiro の見方：」「pjdhiro のたとえ：」で引用（誤字と表記だけ直した）。図の日本語の訳と図の読みは Claude。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>感情処理とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/emotional-processing.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="感情処理（pjdhiro の言葉。感情を受け止め、整理し、消化する、くり返しの過程）を、pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる）と、コミュニケーションを情報処理と感情処理に分けた流れ図から、まとめ直したページ。">
+    <meta property="og:title" content="感情処理とは">
+    <meta property="og:description" content="感情処理（pjdhiro の言葉。感情を受け止め、整理し、消化する、くり返しの過程）を、pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる）と、コミュニケーションを情報処理と感情処理に分けた流れ図から、まとめ直したページ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/emotional-processing.html">
+    <meta property="og:site_name" content="Project Design">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="感情処理とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-04">
+    <meta property="article:modified_time" content="2026-12-04">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "感情処理とは",
+          "description": "感情処理（pjdhiro の言葉。感情を受け止め、整理し、消化する、くり返しの過程）を、pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる）と、コミュニケーションを情報処理と感情処理に分けた流れ図から、まとめ直したページ。",
+          "keywords": "感情処理, 情報処理, コミュニケーション, 瞑想, 情動伝染, 感情メタ認知, 心理的境界, 価値, 受容, 投影, 行動化, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-04",
+          "dateModified": "2026-12-04",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "感情処理"}, {"@type": "Thing", "name": "コミュニケーション"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方の言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「感情処理とは」のページです（工事中）。感情処理（pjdhiro の言葉。感情を受け止め、整理し、消化する、くり返しの過程）を、pjdhiro が 2025 年に書いた流れ（入力＝瞑想・情動伝染、処理＝感情メタ認知・心理的境界・価値・受容、出力＝解釈・慈悲。処理しきれないものは投影や行動化として漏れる）と、コミュニケーションを情報処理と感情処理に分けた流れ図から、まとめ直したページ。情報処理（入力・処理・出力をつなぎ作業をつなぐ。ガントチャートや WBS）と並べ、六つの要素を一つずつ置き、pjdhiro の実践（在る・分ける、「光をあて、風で包む」）と、このサイトのつながる読み物（プロジェクトデザイン概論・不安とは・安心とは・心理的安全性とは・共感とは・メタ認知とは・止観とは・心理的防衛機制とは・発達段階とは）を案内する。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5 ほか）が執筆しています。</b>最終更新：2026-12-04<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/emotional-processing/READER-emotional-processing.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>感情処理とは</h1>
+                <p class="reader-subtitle">情報処理と並んで動く、もう一つの処理系</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ep-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>話しても通じないとき、足りないのは説明でしょうか。人には、言葉や情報を処理するしくみとは別に、感情を処理するしくみがある、と pjdhiro は見ています。</p>
+<p>感情処理は、pjdhiro の言葉です。このページは、pjdhiro が 2025 年に書いた感情処理の流れと六つの要素を、ここにまとめ直し、このサイトのほかのページへつなぎます。</p>
+<p>🚧 工事中です。六つの要素のうち、感情メタ認知・心理的境界・価値・受容の段は、まだ短い説明だけです。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<div class="reader-lead"><span class="reader-lead__label">問い</span>
+感情処理とは、何か。情報処理と、どう並んで動いているのか。
+</div>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+感情処理は、感情を受け止め、整理し、消化する、くり返しの過程です。pjdhiro は、プロジェクトのコミュニケーションを、情報処理と感情処理の二つに分けて見ています。どちらにも、入力・処理・出力があります。感情処理の入力は瞑想と情動伝染、処理は感情メタ認知・心理的境界・価値・受容、出力は解釈と慈悲です。処理しきれないものは、溜まったり、投影や行動化のような形で漏れたりします。
+</div>
+
+<p class="reader-lead"><span class="reader-lead__label">注意</span>このページは、pjdhiro の見方をまとめたページです。「感情処理」は pjdhiro の言葉で、研究の用語として定義されたものではありません。pjdhiro の言葉は、帰属を付けて引きます。図の日本語は Claude の訳で、図の読みは Claude の読みです。</p>
+
+<details class="sec" id="感情処理とは-1" open><summary>感情処理とは</summary><div class="secbody">
+
+
+<p><a id="ep-what"></a>感情処理は、pjdhiro が 2025 年の初めに、自分のブログに書き始めた言葉です。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>感情処理とは、感情を受け止め、整理や消化する、繰り返しのプロセスです。</p>
+</blockquote>
+<p>pjdhiro は、感情の流れや構造を、分子や電子のように、架空の「感情子」として捉えています。心理学の概念や用語を使いながら、禅の価値観を通じて、内と外の調和と成長を目指す取り組みとして、この見方を使っています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro のたとえ：</strong>この流れは、生命活動における食事と排泄のように、感情を取り込み、内的に処理し、不必要なものを排出して新たなエネルギーに変える循環として例えることができます。また、計算機に例えることもできます。私自身を関数とし、環境や対象を引数として取り込むことで、内外の値を相互作用的に更新していくイメージです。</p>
+</blockquote>
+<p>pjdhiro は、この過程を探ることが、自分を深く理解し成長させることになると同時に、共感や心理的安全性、デザイン思考やアジャイルといった、プロジェクトに要る概念の深い理解につながる、と見ています。事業や市場の開発だけでなく、人生というプロジェクトや、家族、組織のような、人が関わるあらゆる場面に当てはめられる、とも見ています。</p>
+</div></details><details class="sec" id="情報処理と並んで動く" open><summary>情報処理と、並んで動く</summary><div class="secbody">
+
+
+<p><a id="ep-two"></a>pjdhiro は、プロジェクトの実務を、物の条件に合わせる環境適応と、物でない条件を扱うコミュニケーションに分け、コミュニケーションを、さらに情報処理と感情処理に分けています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>コミュニケーションには大きく二つの側面があります。耳や目で捉える、言葉や情報の側面と、心の反応を通じて感じ取る、感情の側面です。</p>
+</blockquote>
+<p>情報処理は、入力と処理と出力をつなぎ、作業をプロセス図のようにつないでいくことです。ガントチャートや WBS（作業分解構成図）が描くのは、こちらです。言葉や記号で情報を伝え、理解することは、情報科学を中心に、論理学や社会学でも詳しく扱われてきた、と pjdhiro は見ています。このサイトが中心に扱うのは、もう一つの感情処理です。</p>
+<figure class="glow-card reader-figure" id="ep-flow"><img src="../assets/img/emotional-processing-comflow.png" alt="pjdhiro のコミュニケーションの流れ図。左に情報処理、右に感情処理の列があり、どちらも入力・処理・出力の三段に分かれる。中央の上に瞑想とフィードバック、その下に二重拘束がある。処理の段の中ほどを、多様な価値を認める、の枠が囲み、情報処理の側に解読・解釈・符号化、感情処理の側に感情メタ認知・心理的境界・感情のありのままの分析・価値・ジレンマ・受容が並ぶ。出力は、情報処理がメッセージ、感情処理が情動伝染で、どちらもフィードバックへ戻る。" style="width:100%;height:auto"><figcaption>pjdhiro が作った、コミュニケーションの流れ図（英語）。読み方は下の畳みにあります。</figcaption></figure>
+
+<details class="acc"><summary>図の読み方（Claude の訳と読み）</summary>
+
+<p>図は、左の列が情報処理（Information Processing）、右の列が感情処理（Emotional Processing）です。どちらも、入力（Input）・処理（Processing）・出力（Output）の三段に分かれています。</p>
+<p><strong>入力</strong><br>情報処理の入力は、メッセージ（Message）です。感情処理の入力は、情動伝染（Emotional Contagion）です。中央の上には瞑想（Meditation）があり、その下のフィードバック（Feedback）へつながっています。</p>
+<p><strong>処理</strong><br>メッセージと情動伝染は、中央の二重拘束（Double bind）で出会います。その下を、多様な価値を認める（Acknowledging Diverse Values）の枠が囲みます。情報処理の側には、解読（Decode）・解釈（Interpreter）・符号化（Encode）が縦に並びます。感情処理の側では、感情メタ認知（Emotional Metacognition）と心理的境界（Personal Boundaries）が、感情のありのままの分析（As-Is Analysis of Emotions）へつながります。解釈と価値（Value）のあいだには、バランスを取る（Achieving Balance）の線が引かれ、価値は、ジレンマ（Dilemmas）を通って、受容（Acceptance）へ進みます。</p>
+<p><strong>出力</strong><br>情報処理の出力はメッセージ、感情処理の出力は情動伝染です。どちらも、図の外側の線でフィードバックへ戻ります。</p>
+<p><strong>両脇の札</strong><br>左の情報処理の側には、意味の解釈・分析力・抽象と具体の思考・発散と収束の思考・アジャイル・実現が、右の感情処理の側には、マインドフルネス瞑想・EI（感情の知能）・心理的安全性・共感が、札として添えられています。</p>
+<p>二つの列は、別々に流れるのではなく、二重拘束とバランスの線で交わり、フィードバックで一つの輪に戻る、と読めます。</p>
+</details>
+
+</div></details><details class="sec" id="感情処理の流れと六つの要素" open><summary>感情処理の流れと、六つの要素</summary><div class="secbody">
+
+
+<p><a id="ep-flow-table"></a>pjdhiro は、感情処理の流れを、入力・処理・出力の三つに分けています。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>流れ</th>
+<th>要素</th>
+<th>pjdhiro が添えた言葉</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="流れ">入力</td>
+<td data-label="要素">瞑想・情動伝染</td>
+<td data-label="pjdhiro が添えた言葉">外の環境や人との関わりから、感情の刺激を受け取る。内では、自分の体の反応や違和感を手がかりに、感情や思考を意識のうちで捉える</td>
+</tr>
+<tr>
+<td data-label="流れ">処理</td>
+<td data-label="要素">感情メタ認知・心理的境界・価値・受容</td>
+<td data-label="pjdhiro が添えた言葉">メタ認知を使って、感情を観て、自分の反応を外から見る。心理的境界を意識して、人の感情と自分の感情を分ける</td>
+</tr>
+<tr>
+<td data-label="流れ">出力</td>
+<td data-label="要素">解釈・慈悲</td>
+<td data-label="pjdhiro が添えた言葉">処理した後の感情を出す。処理しきれないものは、溜まったり、漏れたり（投影・行動化など）する</td>
+</tr>
+</tbody>
+</table></div>
+<details class="ps-sub" id="瞑想" open><summary>瞑想：整える、そろえ直す、在る</summary>
+
+<p>瞑想は、感情処理を始めるための準備の段だ、と pjdhiro は見ています。心をそろえ直し、内側を静かに見つめることで、自分の感情に気づく土台を作ります。散らばった意識を整え、ただ在り、次の段に備える働きです。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>静かな水面を想像してください。一滴の水が落ちると、その波紋は驚くほど鮮明に広がり、その形から落ちた滴の大きさや位置を推測することができます。同じように、瞑想によって静けさを取り戻した私は、感情のわずかな変化を、その発生した瞬間とともに捉えることができます。</p>
+</blockquote>
+<p>pjdhiro は、瞑想に、もう一つの働きを見ています。感覚・感情・思考・直感のような、いろいろな心の状態を、内省によって区別すると、あいまいな所がはっきりし、似た心の動きがまた起きたとき、うまく扱えるようになる、という見方です。</p>
+<p>瞑想を、pjdhiro は止観として行っています。C 言語の関数のたとえと、来歴は「<a href="shikan.html">止観とは</a>」にあります。</p>
+</details>
+
+<details class="ps-sub" id="情動伝染" open><summary>情動伝染：つながる、取り入れる、分け合う</summary>
+
+<p>情動伝染は、ある人の感情が、自然に、多くは意識の外で、別の人に移ることです。pjdhiro は、これをコミュニケーションの最初の入り口と見ています。</p>
+<p>pjdhiro は、東日本大震災の復興の現場で、負荷の高い状況にいる人たちに囲まれ、自分の思考とはまったく違う感情が、人から流れ込んでくるように湧く体験をした、と書いています。その体験を振り返る中で、情動伝染の語にたどり着きました。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>重要なのは、「情動伝染」という言葉の厳密な定義そのものではありません。まずは、感情のやり取りが実際に起きていることに気づくことが大切です。</p>
+</blockquote>
+<p>研究の中で情動伝染がどう定義されてきたかは、「共感とは」の「<a href="empathy.html#気持ちがうつる情動伝染">気持ちがうつる、情動伝染</a>」にあります。</p>
+</details>
+
+<details class="ps-sub" id="感情メタ認知" open><summary>感情メタ認知：気づく、知る、心の中を分ける</summary>
+
+<p>感情メタ認知は、自分の感情を、外から観察するように意識することです。いま感じている感情を外から捉え、その意味や背景を知ることで、それに合った応じ方ができるようになる、と pjdhiro は見ています。</p>
+<p>メタ認知という語が研究でどう定義されてきたかは「<a href="metacognition.html">メタ認知とは</a>」に、心の中の動きを一つずつ指さしていく pjdhiro の実践は「<a href="shikan.html">止観とは</a>」にあります。</p>
+</details>
+
+<details class="ps-sub" id="心理的境界" open><summary>心理的境界：自分と人を分ける</summary>
+
+<p>心理的境界は、自分の感情と人の感情を区別する力です。人の感情とのあいだに、ほどよい距離を保つことで、状況を見て分けることができる、と pjdhiro は見ています。</p>
+<p>人の感情を自分のもののように感じながら、それに巻き込まれない、という共感の見方は、「共感とは」の「<a href="empathy.html#かのようにを保つ共感的理解">「かのように」を保つ、共感的理解</a>」にあります。</p>
+</details>
+
+<details class="ps-sub" id="価値" open><summary>価値：生まれる、見出す、分かる</summary>
+
+<p>人は、自分と人の、いろいろな感情や、善悪・好き嫌いのような込み入った心の動きから、「価値」を感じ取る、と pjdhiro は見ています。この価値は、レーダーチャートのように、多くの次元の釣り合いとしてあり、それを定義し、評価することが大事だ、とも見ています。</p>
+</details>
+
+<details class="ps-sub" id="受容" open><summary>受容：許す、在る、分け合う</summary>
+
+<p>受容は、感情を否定せず、その感情があることを受け入れることです。諦めや忍耐に似た面もあるが、感情と共にいることで心が穏やかになり、信頼や自信を築く土台にもなる、と pjdhiro は見ています。</p>
+</details>
+
+<details class="ps-sub" id="処理しきれないもの" open><summary>出力と、処理しきれないもの</summary>
+
+<p>処理した感情は、外へ出ていきます。pjdhiro は、その出力を、解釈と慈悲の二つの語で書いています。処理しきれないものは、溜まったり、投影や行動化のような形で漏れたりします。</p>
+<p>投影や行動化は、心理学で防衛（不安や苦痛から心を守る動き）と呼ばれてきたものの名前です。防衛の種類と、それが周りの人にどう現れるかは「<a href="defense-mechanisms.html">心理的防衛機制とは</a>」に、何が脅威に見えるかが人の育ちの段階で変わることは「<a href="developmental-stages.html#何が脅威に見えどう守るかが段階で変わる">発達段階とは</a>」にあります。</p>
+</details>
+
+</div></details><details class="sec" id="pjdhiro-の実践在る分ける" open><summary>pjdhiro の実践：在る、分ける</summary><div class="secbody">
+
+
+<p><a id="ep-practice"></a>pjdhiro は、感情処理の実践として、二つのことを意識している、と書いています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>シンプルに二つのことを意識しています。たとえるならば、「光をあて、風で包む」ように。「在る」：心や思考に在るものに気づく。そのまま、ただ在る。「分ける」：曖昧なものを分ける（差異を明確にする）。分け合う（共有し、包み込む）。</p>
+</blockquote>
+</div></details><details class="sec" id="このサイトのどこにつながるか" open><summary>このサイトの、どこにつながるか</summary><div class="secbody">
+
+
+<p><a id="ep-links"></a>感情処理の考えは、このサイトのいくつもの読み物に流れ込んでいます。</p>
+<ul>
+<li>プロジェクトの言葉が、定義をそろえてもすれ違うわけ：「<a href="susumekata.html#コミュニケーションという分からない概念">プロジェクトデザイン概論</a>」</li>
+<li>先が見えないときに湧く感情：「<a href="anxiety.html">不安とは</a>」</li>
+<li>安心が、守りをほどくのか、固めるのか：「<a href="anshin.html">安心とは</a>」</li>
+<li>チームで思ったことを言えるかどうか：「<a href="psychological-safety.html">心理的安全性とは</a>」</li>
+<li>人と関わる力と括られてきたもの：「<a href="interpersonal-abilities.html">人と関わる力</a>」</li>
+<li>このサイトの中心の読み物：「<a href="love-driven-dev.html#ldd-what">Love駆動開発と呼びたいもの β</a>」</li>
+<li>感情処理の言葉が、どの頃から出ていたか：「<a href="love-trajectory.html#lt-before">私というアプリを、読めるようにした一年</a>」</li>
+</ul>
+<details class="acc"><summary>出所</summary>
+
+<p>pjdhiro のブログの「感情処理」のページ（2025-01-14）と、その下の瞑想・情動伝染・感情メタ認知・心理的境界・価値・受容のページ、「プロジェクトデザイン」のページの領域とコミュニケーションの段と、コミュニケーションの流れ図。リンクは張らず、中身をここに写しています。pjdhiro の言葉は、趣旨を変えずに、誤字と表記だけを直しています。</p>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの</a> ・
+                <a href="susumekata.html">プロジェクトデザイン概論</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
