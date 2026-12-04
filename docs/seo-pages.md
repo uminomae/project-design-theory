@@ -9,15 +9,15 @@
 
 ## 1. 物差しと、ページごとの状態
 
-| 項目 | HOME の水準（満たす形） | HOME `pd/index.html`（12-03） | Love駆動開発 `pd/reader/love-driven-dev.html`（12-04） | 概論 `pd/reader/susumekata.html`（12-03） | 創造とは `cs/index.html`（12-03） | 五段階の定義 `cs/reader/five-stages.html`・`-en`（12-03） |
+| 項目 | HOME の水準（満たす形） | HOME `pd/index.html`（12-05） | Love駆動開発 `pd/reader/love-driven-dev.html`（12-04） | 概論 `pd/reader/susumekata.html`（12-03） | 創造とは `cs/index.html`（12-03） | 五段階の定義 `cs/reader/five-stages.html`・`-en`（12-03） |
 |---|---|---|---|---|---|---|
 | 題（title） | 単独で何のページか分かる。名 — 副題（問い・見方） \| サイト名 | ○ | ○ | △ 副題なし。区切りが全角の「｜」 | ○ 「創造とは — 物事が生まれるとき、どんな構造と過程をたどるのか \| pjdhiro」（12-03。英語も同じ形） | ○ |
 | description | 一つだけ。日本語。冒頭に問い。見える本文と同じことを言う | ○（英語の二つ目は 11-30 に外した） | ○ | ○ | ○（12-03 に英語の二つ目を外した） | ○ |
 | canonical | 自分の URL | ○ | ○ | ○ | ○ | ○ |
 | og:title・description・type・url・locale | そろっている | ○ | ○ | ○ | ○ | ○ |
-| og:site_name | ある | ○ Project Design | ○ Project Design | ○ Project Design | ○ 創造とは（12-03） | ○ 創造とは／What Is Creation |
-| twitter:card・title・description | そろっている | ○ | △ description なし | ○ | ○（12-03 に description） | ○（12-03 に title・description） |
-| 共有画像（og:image） | ページに横 1200px 以上の画像があれば 1200×630 に切って使う（`writing.md` §6-9）。無ければ置かない | — 画像なし | ○ summary_large_image | — 画像なし | — 背景は WebGL で画像なし | — 画像なし |
+| og:site_name | ある。pd のページは「pjdhiro — Project Design」（12-05） | ○ pjdhiro — Project Design | ○ pjdhiro — Project Design | ○ pjdhiro — Project Design | ○ 創造とは（12-03） | ○ 創造とは／What Is Creation |
+| twitter:card・title・description | そろっている | ○（12-05 に summary_large_image） | △ description なし | ○ | ○（12-03 に description） | ○（12-03 に title・description） |
+| 共有画像（og:image） | ページに横 1200px 以上の画像があれば 1200×630 に切って使う（`writing.md` §6-9）。無ければ置かない（HOME は例外） | ○ `pd/assets/ogp/home.jpg`（スライダーを入れる前の頭を背景の上で撮ったもの。alt は日本語。12-05） | ○ summary_large_image | — 画像なし | — 背景は WebGL で画像なし | — 画像なし |
 | article:modified_time | 記事のページは、画面の最終更新と同じ日 | — サイトの頭 | ○ | ○ | — サイトの頭 | ○（12-03） |
 | JSON-LD | 種類がページの役に合う（サイトの頭は WebSite と用語、記事は Article）。名は題とそろえ、説明は見える本文と食い違わない。記事は creativeWorkStatus を帯と noindex にそろえる | ○ WebSite（名＝サイト名）・DefinedTerm ほか | ○ Article・DefinedTerm・Published | ○ Article・Breadcrumb・Draft | ○ WebSite（名を「創造とは」に）・DefinedTerm・五段の DefinedTermSet（12-03） | ○ Article・Breadcrumb・Published（12-03） |
 | 見える h1 | 一つ。題と同じ名 | ○ | ○ | ○ | ○ | ○ |
@@ -36,8 +36,8 @@
 
 - 題の形：HOME は「名 \| pjdhiro — 副題」（検索の一覧で誰のサイトかが切れずに見えるよう、名前を副題より前に置く。pjdhiro 2026-12-04）、Love駆動開発は「名 \| プロジェクトデザイン論」、概論は「名｜プロジェクトデザイン論」（全角の区切り）。区切りと後ろの名は、まだそろえていない。
 - 機械向けの要約：HOME は置かず、本文そのものが静的な文。Love駆動開発と概論は `#llm-summary`（見えない層）を持つ。#228 で `#llm-summary` は変えないと決めてあるので、読み物はこのまま、サイトの頭は置かない形を水準にした。
-- 共有画像：Love駆動開発だけ。ほかは、ページに大きな画像が無いので置かない（`writing.md` §6-9）。
-- og:site_name：pd のページは「Project Design」、cs のページは「創造とは」。サイトごとの名にそろえている。
+- 共有画像：HOME と Love駆動開発。HOME は大きな画像が無いが、例外として頭を撮った画像を置いた（12-05）。概論と創造とはは、ページに大きな画像が無いので置かない（`writing.md` §6-9）。
+- og:site_name：pd のページは「pjdhiro — Project Design」（12-05 に「Project Design」から直した。誰のサイトかをシェアのカードでも見せるため）、cs のページは「創造とは」。サイトごとの名にそろえている。
 - 見出し：HOME と創造とはは章が h2。Love駆動開発と概論は、本文の章が h2 になっていない（#228・#229 の残り）。
 
 ## 3. 入口から見える、ほかのページ
@@ -56,3 +56,4 @@
 | 日付 | したこと |
 |---|---|
 | 2026-12-03 | 表を作った。創造とはの入口を物差しで照らして直した（上の表の「12-03」）。判断：題に問いを足す（A）・波間の渦は随時更新中にそろえて検索に残す・入口の一息の答えは置かない（今のまま） |
+| 2026-12-05 | HOME に共有画像（`pd/assets/ogp/home.jpg`）を置き、twitter:card を summary_large_image にした。og:site_name を pd のページ全部で「pjdhiro — Project Design」にした（判断のページで pjdhiro が選んだ） |
