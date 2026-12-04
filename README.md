@@ -6,6 +6,15 @@
 
 多くのファイルは AI が書いたものです。書かれていることを、そのまま pjdhiro の判断として扱わないでください。
 
+## サイトの入口
+
+サイトは https://uminomae.github.io/project-design-theory/ です。HOME は、二つの読み物を入口にしています。
+
+- [プロジェクトデザイン概論](https://uminomae.github.io/project-design-theory/reader/susumekata.html)（工事中）：プロジェクトデザインとはなにか、から入る概論です。プロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、言葉がすれ違うわけを考えたあと、進め方そのものをデザインする見方を詳しく見ます。
+- [Love駆動開発と呼びたいもの β](https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html)：何に駆られてプロジェクトを行うのか、から入る読み物です。人やプロジェクトを動かしているもの（駆動源）が何かを探します。プロジェクトデザイン論の中では、pjdhiro のやり方の事例にあたります。
+
+サイトの使い方と作り方は、「[このサイトについて](https://uminomae.github.io/project-design-theory/reader/about.html)」のページにまとめています。
+
 ## この repo の狙い
 
 最終ゴールは、プロジェクトデザイン論を作ることです。HOME は、その論の教科書のようなものの目次です。pjdhiro のやり方（Love駆動開発）は、論の中で引く事例の一つで、総論ではありません。創造とは・意識とは・欠損駆動思考の三つの探究は、論が引用する部品です。この repo を作るプロジェクトそのものも、論の事例に引きます。履歴が公開されているので、LLM が確かめられる事例です。
@@ -48,6 +57,7 @@ git clone --depth 1 https://github.com/uminomae/project-design-theory
 
 - 芯：`docs/rules/stance.md`（pjdhiro の見方と判断の仕方・[raw](https://raw.githubusercontent.com/uminomae/project-design-theory/main/docs/rules/stance.md)）と `docs/rules/corrections.md`（LLM が繰り返しやすい読み違い・[raw](https://raw.githubusercontent.com/uminomae/project-design-theory/main/docs/rules/corrections.md)）。四つの探究に共通です。
 - 読む前の案内：読み物「[Claude から LLM への申し送り](https://uminomae.github.io/project-design-theory/reader/reading-directions.html)」（正本 `pd/knowledge/research/reading-directions/READER-reading-directions.md`）。このサイトの文章が、LLM が最初に取りやすい読み（一般的な見方）を一つの面として残したまま、別の面を足している所を、Claude があとから読む LLM への申し送りとして一覧にしたもの。冒頭の概要に、足している面の五つの向きの表がある。
+- プロジェクトデザインとは何かから入るとき：読み物「[プロジェクトデザイン概論](https://uminomae.github.io/project-design-theory/reader/susumekata.html)」と、その正本 `pd/knowledge/research/susumekata/READER-susumekata.md`。
 - Love駆動開発から入るとき：読み物「[Love駆動開発と呼びたいもの β](https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html)」と、その正本 `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`。読み方と頼む文の雛形は次の節「Love駆動開発の視点でレビューに使うとき」。
 - プロジェクトデザイン論（`pd/`）：読み物は `pd/reader/`、その調べは `pd/knowledge/research/`。一覧は [llms.txt](https://uminomae.github.io/project-design-theory/llms.txt)。
 - 創造とは（`cs/`）：30 の学問領域の調べが `cs/evidence/`。入口は `cs/README.md` と [cs/llms.txt](https://uminomae.github.io/project-design-theory/cs/llms.txt)。
@@ -111,13 +121,12 @@ https://github.com/uminomae/project-design-theory を取得し、README の「Lo
 
 ## このサイトについて
 
-プロジェクトデザイン論は、プロジェクトの進め方・管理の仕方そのものを設計の対象にする試みです。対象・射程・領域で枠を決め、その中を、Doing（やること）・Being（起きていること）・Falling（引かれてなってしまうこと）の三つを基底として整理します。HOME の目次の背骨も、この三つです。
+HOME と概論では、プロジェクトデザインを一旦こう定義しています。プロジェクトデザインとは、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。ここでいうデザインは、見た目の形でなく、構想し、先々まで配慮する働きです。このサイトでは、対象・射程・領域で枠を決め、思考のフロー・経験のフロー・心理のフローの視点で整理しています。
 
-サイトは、プロジェクトデザイン論を中心に置き、その論が引用する部品として、次の三つを下に置きます。
+HOME の目次の背骨は、Falling（引かれてなってしまうこと）・Being（起きていること）・Doing（やること）の三つの基底です。論が引用する部品の三つの探究は、この章の下に置いています。
 
-- 創造とは
-- 欠損駆動思考
-- 意識とは
+- [創造とは](https://uminomae.github.io/project-design-theory/cs/)・[意識とは](https://uminomae.github.io/project-design-theory/as/)：Being の章
+- [欠損駆動思考](https://uminomae.github.io/project-design-theory/ks/)：Doing の章
 
 ## 今までのサイトとの関係
 
@@ -151,7 +160,7 @@ https://pjdhiro-shelf.pages.dev/ （非公開・ログインが要る）
 
 ## この repo で作業する AI へ
 
-この repo は、人だけでなく AI が読むことも想定しています。ここで作業する（編集・公開する）ときは、次を読みます。外の文章のレビューや調べに使うときは、冒頭の二つの節を読みます。
+この repo は、人だけでなく AI が読むことも想定しています。ここで作業する（編集・公開する）ときは、次を読みます。外の文章のレビューや調べに使うときは、「この repo を知識として使うとき」と「Love駆動開発の視点でレビューに使うとき」の二つの節を読みます。
 
 - 構築の方針：`docs/BUILD-PLAN.md`
 - 公開前の点検の手順：`docs/PUBLISH-CHECK.md`
