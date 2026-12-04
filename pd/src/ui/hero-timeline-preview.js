@@ -34,10 +34,8 @@ function createTimelinePreview(canvas, stages, data) {
             if (color) material.color.copy(color);
         }
     });
-    const ageLabel = canvas.parentElement.querySelector('[data-gallery-age]');
     let width = 0;
     let height = 0;
-    let shownAge = -1;
 
     return (seconds) => {
         const w = canvas.clientWidth;
@@ -61,10 +59,6 @@ function createTimelinePreview(canvas, stages, data) {
         const age = timeline.endAge * Math.min(cycle / 15, 1);
         rig.rotation.set(0.22, -0.9 + Math.sin(seconds * 0.37) * 0.42, -0.12, 'YXZ');
         timeline.setAge(age);
-        if (shownAge !== Math.floor(age)) {
-            shownAge = Math.floor(age);
-            ageLabel.textContent = String(shownAge);
-        }
         renderer.render(scene, camera);
         return true;
     };

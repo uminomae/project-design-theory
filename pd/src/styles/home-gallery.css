@@ -235,10 +235,6 @@ body.is-scrolled #hero::before {
     height: 100%;
 }
 
-.hero-gallery__art--overview[data-preview-ready] > img {
-    opacity: 0;
-}
-
 .hero-gallery__art--ldd {
     mask-image: linear-gradient(to bottom, transparent, black 24%, black 71%, transparent);
 }
@@ -258,21 +254,6 @@ body.is-scrolled #hero::before {
 
 .hero-gallery__art--ldd[data-preview-ready] > img {
     opacity: 0;
-}
-
-.hero-gallery__age {
-    position: absolute;
-    z-index: 1;
-    bottom: 0.5rem;
-    right: clamp(1rem, 4vw, 3rem);
-    display: none;
-    color: var(--mid);
-    font-size: 0.7rem;
-    font-variant-numeric: tabular-nums;
-}
-
-.hero-gallery__art[data-preview-ready] .hero-gallery__age {
-    display: block;
 }
 
 .hero-gallery__caption {
