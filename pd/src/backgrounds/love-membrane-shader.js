@@ -177,7 +177,7 @@ void main() {
     if (uGlass > 0.5) {
         float lightness = dot(col, vec3(0.2126, 0.7152, 0.0722));
         float warmth = smoothstep(0.015, 0.24, col.r - col.b);
-        col = mix(vec3(0.72, 0.54, 0.60), vec3(0.64, 0.62, 0.61), warmth);
+        col = mix(vec3(0.42, 0.51, 0.66), vec3(0.64, 0.62, 0.61), warmth);
         alpha *= 0.60 * smoothstep(0.025, 0.48, lightness);
     }
     if (alpha < 0.012) discard;
