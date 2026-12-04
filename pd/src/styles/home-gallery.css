@@ -2,11 +2,14 @@
 #hero {
     --home-hero-inset: clamp(0.9rem, 3.4vw, 3rem);
     position: relative;
-    display: block;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto minmax(18rem, 1fr);
+    gap: clamp(0.9rem, 2.3svh, 1.5rem);
     min-height: max(36rem, 100vh);
     min-height: max(36rem, 100svh);
     margin-inline: calc(50% - 50vw);
-    padding: 0;
+    padding: clamp(1rem, 3.5vw, 1.85rem) var(--home-hero-inset) 4.85rem;
     isolation: isolate;
     color: var(--ink);
     background: transparent;
@@ -24,10 +27,14 @@
 }
 
 .hero-masthead {
-    position: absolute;
-    z-index: 2;
-    top: clamp(1.25rem, 4vw, 2rem);
-    left: var(--home-hero-inset);
+    display: flex;
+    align-items: center;
+    gap: clamp(0.75rem, 2.4vw, 2rem);
+    padding-inline-end: 16.75rem;
+}
+
+.hero-brand {
+    flex: none;
 }
 
 #hero .hero-title-row {
@@ -62,10 +69,82 @@
     letter-spacing: 0.07em;
 }
 
-.hero-gallery,
+.hero-utility {
+    color: var(--mid);
+    font: 400 0.73rem/1.5 var(--sans);
+}
+
+.home-top-bar .lang-toggle {
+    padding: 2px;
+}
+
+.home-top-bar .lang-toggle button {
+    justify-content: center;
+    min-width: 2rem;
+    min-height: 1.9rem;
+    padding: 0 0.25rem;
+    font-size: 0.78rem;
+}
+
+.home-top-bar .ask-claude__trigger {
+    gap: 0.26rem;
+    justify-content: center;
+    min-width: 44px;
+    padding-inline: 0.25rem;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: var(--mid);
+    font-size: 0.73rem;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.home-top-bar .ask-claude__trigger:is(:hover, :focus-visible) {
+    color: var(--ink);
+    background: transparent;
+}
+
+.home-top-bar .ask-claude__trigger:focus-visible {
+    outline: 1px solid currentColor;
+    outline-offset: -5px;
+}
+
+.home-top-bar .ask-claude__trigger svg {
+    width: 1rem;
+    height: 1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.25;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.hero-gallery {
+    position: relative;
+    margin-inline: calc(-1 * var(--home-hero-inset));
+}
+
 .hero-gallery__slides {
     position: absolute;
-    inset: 0;
+    inset: 0 0 3.5rem;
+    overflow: clip;
+}
+
+#hero::before,
+#hero .hero-gallery__slides,
+#hero .hero-gallery__controls {
+    transition: opacity 0.6s ease;
+}
+
+body.is-scrolled #hero :is(.hero-gallery__slides, .hero-gallery__controls),
+body.is-scrolled #hero::before {
+    opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #hero::before,
+    #hero :is(.hero-gallery__slides, .hero-gallery__controls) { transition: none; }
 }
 
 .hero-gallery__slide:not([hidden]) {
@@ -158,7 +237,7 @@
 .hero-gallery__age {
     position: absolute;
     z-index: 1;
-    bottom: 7.7rem;
+    bottom: 0.5rem;
     right: clamp(1rem, 4vw, 3rem);
     display: none;
     color: var(--mid);
@@ -178,8 +257,6 @@
     align-content: center;
     gap: 0.85rem;
     width: min(100% - 2rem, 45rem);
-    min-height: min(15rem, 45svh);
-    transform: translateY(6svh);
     text-shadow: 0 2px 16px var(--white);
 }
 
@@ -197,6 +274,14 @@
     text-decoration: none;
     font-size: clamp(0.72rem, 1.4vw, 0.9rem);
     line-height: 1.5;
+}
+
+.hero-gallery__slide--circle .hero-gallery__title {
+    font-size: clamp(1.25rem, 2.8vw, 2.2rem);
+}
+
+.hero-gallery__slide--circle .hero-gallery__action {
+    font-size: clamp(0.72rem, 1vw, 0.8rem);
 }
 
 .hero-gallery__action:is(:hover, :focus-visible) > span:first-child {
@@ -233,7 +318,7 @@
     position: absolute;
     z-index: 2;
     left: 50%;
-    bottom: 4.1rem;
+    bottom: 0.45rem;
     transform: translateX(-50%);
     display: flex;
     align-items: center;
@@ -302,46 +387,30 @@
     outline-offset: 2px;
 }
 
-#hero .hero-intro {
-    position: absolute;
-    z-index: 2;
-    top: clamp(6rem, 15svh, 8rem);
-    left: var(--home-hero-inset);
-    right: var(--home-hero-inset);
-    max-width: 58rem;
-    pointer-events: none;
-}
-
-#hero .hero-intro :is(a, button) {
-    pointer-events: auto;
-}
-
-#hero .hero-intro .hero-label--ai {
-    display: block;
-    margin: 0 0 0.45rem;
-    color: var(--mid);
-    font: 400 0.71rem/1.5 var(--sans);
-    letter-spacing: 0.04em;
-}
-
 #hero .hero-notice {
-    max-width: 100%;
+    max-width: 62rem;
     margin: 0;
 }
 
-.hero-notice__keep {
-    white-space: nowrap;
-}
-
 #hero .hero-notice p {
+    margin: 0;
     color: var(--ink);
-    font-size: clamp(0.77rem, 1.15vw, 0.9rem);
-    line-height: 1.8;
+    line-height: 1.7;
     text-shadow: 0 1px 10px var(--white);
+    text-wrap: pretty;
 }
 
-#hero .hero-intro .ask-claude {
-    margin: 0.65rem 0 0;
+#hero .hero-notice a {
+    font-weight: 700;
+    text-decoration: none;
+}
+
+#hero .hero-notice a:is(:hover, :focus-visible) {
+    text-decoration: underline;
+}
+
+#hero .hero-notice p + p {
+    margin-block-start: 0.2rem;
 }
 
 #hero + .content-section {
@@ -349,25 +418,47 @@
     padding-top: clamp(2.75rem, 6vw, 4.75rem);
 }
 
+@media (max-width: 740px) {
+    .home-top-bar {
+        gap: 0.25rem;
+    }
+
+    .home-top-bar .ask-claude__label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        clip-path: inset(50%);
+        overflow: hidden;
+    }
+
+    .hero-masthead {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.35rem;
+        padding-inline-end: 0;
+    }
+
+    .hero-brand {
+        max-width: calc(100% - 10.75rem);
+    }
+
+    .hero-utility {
+        font-size: 0.7rem;
+    }
+}
+
 @media (max-width: 600px) {
+    #hero {
+        grid-template-rows: auto auto minmax(15rem, 1fr);
+        padding-block-end: 4.55rem;
+    }
+
     #hero h1 {
-        max-width: calc(100vw - 12.5rem);
+        font-size: clamp(1.2rem, 5.6vw, 1.55rem);
     }
 
     #hero .about-trigger {
         width: 38px;
-    }
-
-    .hero-gallery__controls:not([hidden]) {
-        bottom: 3.35rem;
-    }
-
-    .hero-gallery__age {
-        bottom: 6.4rem;
-    }
-
-    .hero-gallery__caption {
-        transform: translateY(9svh);
     }
 
     #scroll-hint {

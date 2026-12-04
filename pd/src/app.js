@@ -14,7 +14,7 @@ import { createShelfOverflow } from './ui/shelf-overflow.js';
 import { createSlideViewer } from './ui/slide-viewer.js';
 import { bindSiteSearch } from './ui/site-search.js';
 
-createHeroGallery(document.querySelector('[data-hero-gallery]'));
+const setGalleryScrollHidden = createHeroGallery(document.querySelector('[data-hero-gallery]'));
 
 try {
     await loadRandomShader(SHADER_PATHS, import.meta.url);
@@ -100,6 +100,7 @@ bindAppEvents({
     i18n,
     menuController,
     modalRouter,
+    setGalleryScrollHidden,
     slideViewer,
 });
 

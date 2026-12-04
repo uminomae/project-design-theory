@@ -1,4 +1,4 @@
-export function bindAppEvents({ i18n, menuController, modalRouter, slideViewer }) {
+export function bindAppEvents({ i18n, menuController, modalRouter, setGalleryScrollHidden, slideViewer }) {
     function handleDocumentClick(event) {
         const target = event.target;
 
@@ -162,8 +162,9 @@ export function bindAppEvents({ i18n, menuController, modalRouter, slideViewer }
 
         scrollHintHidden = shouldHide;
         scrollHint.classList.toggle('visible', !shouldHide);
-        // 右下の「ページの先頭へ」は、scroll が消えるのと同じときに出す
+        // scroll の印、右の目次、図版、右下の top を同じ境で切り替える。
         document.body.classList.toggle('is-scrolled', shouldHide);
+        setGalleryScrollHidden?.(shouldHide);
     }
 
     handleScroll();
@@ -172,11 +173,13 @@ export function bindAppEvents({ i18n, menuController, modalRouter, slideViewer }
     document.addEventListener('keydown', handleKeydown);
     window.addEventListener('popstate', handlePopState);
     window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener('resize', handleScroll, { passive: true });
 
     return () => {
         document.removeEventListener('click', handleDocumentClick);
         document.removeEventListener('keydown', handleKeydown);
         window.removeEventListener('popstate', handlePopState);
         window.removeEventListener('scroll', handleScroll);
+        window.removeEventListener('resize', handleScroll);
     };
 }

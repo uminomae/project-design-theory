@@ -49,15 +49,15 @@
       組み方は並列の三段（2026-12-04）：思考のフロー・経験のフロー（仮説）・心理のフローを、この順に同じ幅で並べる。思考のフローを Doing だけに入れる入れ子にはしない（Falling にも入る）。心理のフローも Falling・Being・Doing のどれにも当てない（語がどこに重なるかは、発達段階で人によって割れる）。心理のフローの段は、体と頭脳の信号・深層心理・認識する感情の三つ。大きな流れはこれでよいとして、「かもしれない」も点線も付けない（2026-12-04）。経験のフローは「（仮説）」と添える。予測とのずれは認知できない速さの働きで、気づける驚きの語に言い換えない。
 
     頭と、ページに一つの部品
-    ・頭のラベル：AI が書いていることの断りと、作り手の名。
+    ・題のそばの補助欄：AI が書いていることの断りを控えめに置く。作り手の名は題の下に置く。
     ・題と i：サイトの名と、「このサイトについて」の小窓を開く入口。i は題の右。
-    ・頭の文（.hero-notice）：何の場所かを、細部に触れない概要だけで短く。
-    ・頭の図（.hero-gallery）：目次とは別に、読み物の図を一度に一枚だけ紹介する。最初の画面ではガラス面を全幅に敷いて図版を置き、問いを図版に重ね、その下に行き先のページ題で冒頭へのリンクを置く。サイト名・頭の文・質問ボタンは上部に置く。図版は左右の矢印と時間経過で切り替わる。図の動きと自動送りは一時停止できる。
-    ・Claude に質問する（ボタンとモーダル #ask-modal）：頭の文の下には「Claude に質問する」の控えめなボタンを一つだけ置き、入力欄・説明の一文・? はいつもは出さない（最初の画面で背景の模様をひと続きに見せるため。2026-12-04）。ボタンはモーダルを開くだけなので ↗ を付けない。開いたら入力欄へ、× と Esc で閉じたら HOME のボタンへフォーカスを戻し、開いている間は Tab をモーダルの中で回す。JavaScript が動かないときはボタンを出さない。
+    ・頭の文（.hero-notice）：サイトの題のすぐ下に、図とは重ならないよう左揃えで置く。本文と同じ書体と大きさで、何の場所かを短く伝える。スクロールで図が消えても、頭の文は残す。
+    ・頭の図（.hero-gallery）：頭全体に一枚のガラス面を敷く。頭の文の下では、目次とは別に読み物の図を一度に一枚だけ紹介する。問いを図版に重ね、その下に行き先のページ題で冒頭へのリンクを置く。図版は左右の矢印と時間経過で切り替わる。次の図は右から入り、前の図へ戻るときは左から入る。図の動きと自動送りは一時停止できる。下の scroll が消えるときに図版とガラス面がフェードアウトし、上へ戻るとフェードインする。
+    ・Claude に質問する（ボタンとモーダル #ask-modal）：サイトメニューの左に控えめなボタンを置く。狭い画面では吹き出しだけを見せ、ボタンの名前は読み上げられるようにする。入力欄・説明の一文・? はいつもは出さない。ボタンはモーダルを開くだけなので ↗ を付けない。開いたら入力欄へ、× と Esc で閉じたら HOME のボタンへフォーカスを戻し、開いている間は Tab をモーダルの中で回す。JavaScript が動かないときはボタンを出さない。
       モーダルの中の欄と ?：このサイトについての問い（探す・意味を聞く・読む順の相談）を claude.ai に渡す。ボタンの文は「Claude で聞く ↗」で、外の claude.ai が開くことを ↗ で示す。説明は、ボタンのすぐ下の一文だけにする（新しいタブで開くこと・Claude がこのサイトを読んで答えること・アカウントが要ること。2026-12-04）。? は押すと何が起きるかを浮かせて見せる。「仕組み」は claude.ai が開いてから答えが出るまでを順に平易に書き、サイトが問いも答えも受け取らないことで結ぶ。「注意」は、送る前に全文を確かめることと、答えをうのみにしないことなど、読む人がすることを書く（2026-12-04）。問いは改行なし・400 字まで。
     ・「このサイトについて」の小窓（pd/content/about-*.md）：i から開く短い版。細部とリンクの行を置かず、about のページへのリンクを一つだけ。見える題は置かない。HOME の最終レビューの行（ChatGPT のレビュー・日付・版）は、この小窓の終わりに置く（2026-12-04）。
     ・右下の top：ページの先頭へ戻る。下の scroll と同じ控えめな書式で、scroll が消えるときに出る。
-    ・目次：章題から作る。手で項目を足さない。最初は畳んだ状態で、右下に「☰ このページの目次」ボタンを出す（右上のサイトメニューと見分ける）。広い画面ではスクロール後に右の余白に出す。開いた引き出しは、右上の Menu・JA/EN より前に出し、フォーカスを中へ移す。Esc・×・幕で閉じたら「目次」ボタンへ、項目を押したら行き先の章題へフォーカスを戻す（pd/src/ui/home-toc.js・読み物は reader-flow.js。形は styles/toc.css。2026-12-04）。
+    ・目次：章題から作る。手で項目を足さない。最初は畳んだ状態で、右下に「☰ このページの目次」ボタンを出す（右上のサイトメニューと見分ける）。広い画面では下の scroll が消えるときに右の余白へゆっくり出す。狭い画面ではボタンで開く。開いた引き出しは、右上の Menu・JA/EN より前に出し、フォーカスを中へ移す。Esc・×・幕で閉じたら「目次」ボタンへ、項目を押したら行き先の章題へフォーカスを戻す（pd/src/ui/home-toc.js・読み物は reader-flow.js。形は styles/toc.css。2026-12-04）。
 
     機械向けの写し
     meta の description・JSON-LD・#seo-content-summary・noscript は、画面に出ない写し。章題とガイド文を直したら、同じことを言っている所をそろえる。
@@ -84,7 +84,7 @@
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="src/style.css">
     <!-- JavaScript を切った画面では、押しても何も起きないボタン（Menu・言語・i・ほかの探索ログ）を出さない -->
-    <noscript><style>[data-menu-toggle],[data-lang-button],.about-trigger,.log-more,.ask-claude{display:none !important}</style></noscript>
+    <noscript><style>[data-menu-toggle],[data-lang-button],.about-trigger,.log-more,.ask-claude__trigger{display:none !important}</style></noscript>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -309,7 +309,11 @@
 <body>
 
     <!-- Top Bar -->
-    <div class="top-bar" role="group" data-i18n-aria-label-key="controls.topBarAria" aria-label="サイト操作">
+    <div class="top-bar home-top-bar" role="group" data-i18n-aria-label-key="controls.topBarAria" aria-label="サイト操作">
+        <button type="button" class="ask-claude__trigger" data-modal-open="ask" aria-haspopup="dialog">
+            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M16.5 9.3c0 3-2.9 5.4-6.5 5.4-.9 0-1.7-.1-2.4-.4l-3.3 1.2.9-2.6a4.8 4.8 0 0 1-1.7-3.6c0-3 2.9-5.5 6.5-5.5s6.5 2.5 6.5 5.5Z"/></svg>
+            <span class="ask-claude__label" data-i18n-key="search.open">Claude に質問する</span>
+        </button>
         <button
             class="menu-toggle home-menu-toggle"
             type="button"
@@ -344,23 +348,22 @@
             <!-- Hero -->
             <header class="hero page-hero" id="hero">
                 <div class="hero-masthead">
-                    <div class="hero-title-row">
-                        <h1><span class="visually-hidden" data-i18n-key="hero.titleName">プロジェクトデザイン論</span> Project Design</h1>
-                        <button class="about-trigger" type="button" data-modal-open="about" data-i18n-aria-label-key="hero.aboutAria" aria-label="このサイトについて">
-                            <span class="about-trigger__letter">i</span>
-                        </button>
+                    <div class="hero-brand">
+                        <div class="hero-title-row">
+                            <h1><span class="visually-hidden" data-i18n-key="hero.titleName">プロジェクトデザイン論</span> Project Design</h1>
+                            <button class="about-trigger" type="button" data-modal-open="about" data-i18n-aria-label-key="hero.aboutAria" aria-label="このサイトについて">
+                                <span class="about-trigger__letter">i</span>
+                            </button>
+                        </div>
+                        <span class="hero-masthead__byline">Love-Driven Dev — pjdhiro</span>
                     </div>
-                    <span class="hero-masthead__byline">Love-Driven Dev — pjdhiro</span>
+                    <span class="hero-utility" data-i18n-key="hero.aiDisclaimer">AIが執筆しているため間違いがある場合があります。</span>
                 </div>
 
-                <div class="hero-intro">
-                    <span class="hero-label hero-label--ai" data-i18n-key="hero.aiDisclaimer">AIが執筆しているため間違いがある場合があります。</span>
-                    <div class="hero-notice prose-block section-prose">
-                        <p data-i18n-key="hero.notice"><a href="./reader/love-driven-dev.html">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>
-                        ここでいうプロジェクトは、「引かれてなってしまうこと（Falling）」「起きていること（Being）」<span class="hero-notice__keep">「やること（Doing）」を含む出来事です。</span><br>
-                        進め方そのものをどう設計するかは、<a href="./reader/susumekata.html">プロジェクトデザイン概論</a>で考えます。</p>
-                    </div>
-                    <p class="ask-claude"><button type="button" class="ask-claude__trigger glow-heading" data-modal-open="ask" aria-haspopup="dialog" data-i18n-key="search.open">Claude に質問する</button></p>
+                <div class="hero-notice prose-block">
+                    <p data-i18n-key="hero.noticeLead"><a href="./reader/love-driven-dev.html">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。</p>
+                    <p data-i18n-key="hero.noticeScope">ここでいうプロジェクトは、「引かれてなってしまうこと（Falling）」「起きていること（Being）」「やること（Doing）」を含む出来事です。</p>
+                    <p data-i18n-key="hero.noticeGuide">進め方そのものをどう設計するかは、<a href="./reader/susumekata.html">プロジェクトデザイン概論</a>で考えます。</p>
                 </div>
 
                 <div class="hero-gallery" role="group" aria-labelledby="hero-gallery-label" data-hero-gallery>
@@ -376,7 +379,7 @@
                                 <a class="hero-gallery__action" href="./reader/love-driven-dev.html" data-i18n-href-key="repo.loveDrivenDevHref"><span data-i18n-key="heroGallery.lddPage">Love駆動開発と呼びたいもの β</span> <span aria-hidden="true">→</span></a>
                             </div>
                         </div>
-                        <div class="hero-gallery__slide" data-gallery-slide="18" hidden>
+                        <div class="hero-gallery__slide hero-gallery__slide--circle" data-gallery-slide="18" hidden>
                             <div class="hero-gallery__art hero-gallery__art--circle">
                                 <img src="./assets/ogp/self-stage-circle.png" alt="" width="1200" height="630" loading="lazy" decoding="async">
                                 <canvas class="hero-gallery__canvas" data-gallery-timeline aria-hidden="true"></canvas>

@@ -37,8 +37,9 @@ export function createHeroGallery(root) {
     let index = 0;
     let elapsed = 0;
     let paused = false;
+    let scrollHidden = false;
     let onScreen = !('IntersectionObserver' in window);
-    let fade;
+    let transition = null;
     let frame = 0;
     let previous = null;
 
@@ -79,11 +80,11 @@ export function createHeroGallery(root) {
     function syncMotion() {
         const preview = previews.get(slides[index]);
         if (pause) pause.hidden = reducedMotion.matches;
-        // Hidden tabs and the page below the hero never run a frame loop.
-        if (paused || !onScreen || document.hidden || reducedMotion.matches) {
+        // Stop the frame loop while the gallery is faded out or off screen.
+        if (paused || scrollHidden || !onScreen || document.hidden || reducedMotion.matches) {
             stopClock();
             if (reducedMotion.matches) {
-                fade?.cancel();
+                finishTransition();
                 preview?.el.parentElement.removeAttribute('data-preview-ready');
             }
             return;
@@ -101,19 +102,49 @@ export function createHeroGallery(root) {
         if (!frame) frame = requestAnimationFrame(tick);
     }
 
+    function hideSlide(slide) {
+        slide.hidden = true;
+        slide.inert = false;
+        previews.get(slide)?.el.parentElement.removeAttribute('data-preview-ready');
+    }
+
+    function finishTransition() {
+        if (!transition) return;
+        const { outgoing, exit, enter } = transition;
+        transition = null;
+        hideSlide(outgoing);
+        exit.cancel();
+        enter.cancel();
+    }
+
     function show(step, announce = false) {
-        fade?.cancel();
+        finishTransition();
         stopClock();
         const outgoing = slides[index];
-        outgoing.hidden = true;
-        previews.get(outgoing)?.el.parentElement.removeAttribute('data-preview-ready');
         index = (index + step + slides.length) % slides.length;
         elapsed = 0;
         const incoming = slides[index];
         incoming.hidden = false;
         if (status) status.textContent = announce ? incoming.querySelector('.hero-gallery__title').textContent : '';
-        if (!reducedMotion.matches) {
-            fade = incoming.animate([{ opacity: 0.45 }, { opacity: 1 }], { duration: 230 });
+        if (reducedMotion.matches) {
+            hideSlide(outgoing);
+        } else {
+            // Leave the old slide visible until it has moved out, but disable its links.
+            outgoing.inert = true;
+            const offset = 18 * Math.sign(step);
+            const options = { duration: 460, easing: 'cubic-bezier(0.25, 0.65, 0.3, 1)', fill: 'both' };
+            const exit = outgoing.animate([
+                { transform: 'translateX(0)', opacity: 1 },
+                { transform: `translateX(${-offset}%)`, opacity: 0 },
+            ], options);
+            const enter = incoming.animate([
+                { transform: `translateX(${offset}%)`, opacity: 0 },
+                { transform: 'translateX(0)', opacity: 1 },
+            ], options);
+            transition = { outgoing, exit, enter };
+            exit.onfinish = () => {
+                if (transition?.exit === exit) finishTransition();
+            };
         }
         syncMotion();
     }
@@ -135,4 +166,9 @@ export function createHeroGallery(root) {
     }
     controls.hidden = false;
     syncMotion();
+    return (hidden) => {
+        scrollHidden = hidden;
+        root.inert = hidden;
+        syncMotion();
+    };
 }

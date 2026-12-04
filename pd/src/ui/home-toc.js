@@ -33,6 +33,11 @@ export function createHomeToc({ root = document } = {}) {
 
     let btn = null;
     const isDrawer = () => !document.body.matches('.toc-fits.is-scrolled');
+    const syncVisibility = () => {
+        const hidden = isDrawer() && !document.body.classList.contains('toc-open');
+        if (hidden && nav.contains(document.activeElement)) btn?.focus({ preventScroll: true });
+        nav.inert = hidden;
+    };
     /* 閉じる。目次の中にフォーカスがあったときは「目次」ボタンへ戻す（restore）。
        項目へ跳んだときは、行き先の見出しへ移す（下の click） */
     const close = (restore = false) => {
@@ -40,6 +45,7 @@ export function createHomeToc({ root = document } = {}) {
         document.body.classList.remove('toc-open');
         btn?.setAttribute('aria-expanded', 'false');
         if (restore && wasInside && btn) btn.focus({ preventScroll: true });
+        syncVisibility();
     };
     const links = sections.map((sec) => {
         const h2 = sec.querySelector('h2');
@@ -85,6 +91,7 @@ export function createHomeToc({ root = document } = {}) {
     const open = () => {
         document.body.classList.add('toc-open');
         btn.setAttribute('aria-expanded', 'true');
+        syncVisibility();
         requestAnimationFrame(() => {
             const first = nav.querySelector('a.active') || nav.querySelector('a');
             first?.focus({ preventScroll: true });
@@ -126,6 +133,7 @@ export function createHomeToc({ root = document } = {}) {
     function spy() {
         ticking = false;
         if (!isDrawer() && document.body.classList.contains('toc-open')) close();
+        syncVisibility();
         let current = null;
         let best = -Infinity;
         for (const sec of sections) {
@@ -154,6 +162,7 @@ export function createHomeToc({ root = document } = {}) {
         const textRight = content.getBoundingClientRect().right - parseFloat(getComputedStyle(content).paddingRight || 0);
         document.body.classList.toggle('toc-fits', document.documentElement.clientWidth - textRight >= 242);
         if (!isDrawer() && document.body.classList.contains('toc-open')) close();
+        syncVisibility();
     };
     window.addEventListener('resize', fit, { passive: true });
     fit();

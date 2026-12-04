@@ -145,8 +145,12 @@ export const TRANSLATIONS = {
     "controls.topBarAria": "サイト操作",
     "controls.languageAria": "言語切替",
     "hero.titleName": "プロジェクトデザイン論",
-    "hero.notice":
-      "<a href=\"./reader/love-driven-dev.html\">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。<br>ここでいうプロジェクトは、「引かれてなってしまうこと（Falling）」「起きていること（Being）」<span class=\"hero-notice__keep\">「やること（Doing）」を含む出来事です。</span><br>進め方そのものをどう設計するかは、<a href=\"./reader/susumekata.html\">プロジェクトデザイン概論</a>で考えます。",
+    "hero.noticeLead":
+      '<a href="./reader/love-driven-dev.html">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。',
+    "hero.noticeScope":
+      'ここでいうプロジェクトは、「引かれてなってしまうこと（Falling）」「起きていること（Being）」「やること（Doing）」を含む出来事です。',
+    "hero.noticeGuide":
+      '進め方そのものをどう設計するかは、<a href="./reader/susumekata.html">プロジェクトデザイン概論</a>で考えます。',
     "heroGallery.label": "図",
     "heroGallery.lddTitle": "何に駆られて<wbr>プロジェクトを行うのか？",
     "heroGallery.lddPage": "Love駆動開発と呼びたいもの β",
@@ -472,8 +476,12 @@ export const TRANSLATIONS = {
     "controls.topBarAria": "Site controls",
     "controls.languageAria": "Language switcher",
     "hero.titleName": "Project Design Theory",
-    "hero.notice":
-      'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.<br>Here, a project is an event that includes "what we are drawn into (Falling)," "what is happening (Being)," and "what we do (Doing)."<br>The <a href="./reader/susumekata.html">Introduction to Project Design</a> explores how to design the way we proceed.',
+    "hero.noticeLead":
+      'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.',
+    "hero.noticeScope":
+      'Here, a project is an event that includes "what we are drawn into (Falling)," "what is happening (Being)," and "what we do (Doing)."',
+    "hero.noticeGuide":
+      'The <a href="./reader/susumekata.html">Introduction to Project Design</a> explores how to design the way we proceed.',
     "heroGallery.label": "Figures",
     "heroGallery.lddTitle": "What drives us to undertake projects?",
     "heroGallery.lddPage": "What I Want to Call Love-Driven Development β",

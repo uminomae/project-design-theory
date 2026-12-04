@@ -142,12 +142,7 @@
     padding-left: 1.75rem;
 }
 
-/* HOME の「Claude に質問する」：紹介文の下に、モーダル（#ask-modal）を開く控えめなボタンを一つだけ置く。
-   形は題の隣の i（.about-trigger）にそろえる。外へは出ないので ↗ を付けない（2026-12-04） */
-.ask-claude {
-    margin: 0 0 1.5rem;
-}
-
+/* HOME の補助欄で、モーダル（#ask-modal）を開く。外へは出ないので ↗ を付けない。 */
 .ask-claude__trigger {
     display: inline-flex;
     align-items: center;
@@ -333,11 +328,6 @@
     align-items: flex-end;
     gap: 1rem;
     margin-bottom: 4rem;
-}
-
-/* 頭の文と、Claude に質問する欄のあいだを空ける */
-.hero .hero-notice {
-    margin-bottom: 3.5rem;
 }
 
 .hero-title-row h1 {
