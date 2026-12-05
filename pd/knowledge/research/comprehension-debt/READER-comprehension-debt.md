@@ -520,7 +520,50 @@ pjdhiro は、対処の行き着く所は、おそらく現場で対処するこ
 
 ただ、現場の確かめ直しで止まらないこともありそうです。損を顧客や社会が払う形が広がり、作る側も使う側も戻るに戻れなくなったときには、規制や不買のような外からの歯止めで止めなければならないのかもしれない、と pjdhiro は見ています。
 
+## AI は、世界の知識の負債を清算するのか
+
+<!--OPEN-->
+
+<a id="cd-settle"></a>ここまで、理解負債を、コードの話から、経営・心・発達・人生・文化の常識まで広げてきました。pjdhiro は、このページで示したいのは、そうしたさまざまな理解負債の清算が、AI によって行われることだ、と見ています。IT システムの保守の話ではなく、世界の知識の話だ、というのです。
+
+### 清算とは、何をすることか
+
+清算には、貸し借りを差し引いて決まりをつける向きと、続けられなくなったものを畳んで、残りを引き取らせる向きがあります。このページの材料では、二つは次のように並びます。
+
+- 返して終える：書き直して返す（カニンガム）。組織を作り直して返す（ブランク）。理解が要る部分だけを AI に説明させて作り直す（オスマニ。章「[対処の手がかりと、これから起きること](#cd-coping)」）
+- 畳んで引き取らせる：払えなければ、債権者がすぐに会社を引き取る（マートン。章「[負債を負うと、何が手に入るのか](#cd-plus)」）
+
+二つの向きを清算の語でまとめるのは、このページの読みです。
+
+### 何が清算されるのか
+
 pjdhiro は、自分も、プロジェクトデザイン論も、心のセキュリティホール（心の弱いところ。参考：[脆弱性から、全体を知る](via-vulnerability.html)）も、積んできた知識も、みんな負債を抱えている、と見ています。AI の時代は、まず AI によってその負債に気づかされることが問題として語られ、そのあとで、AI を盾にして負債を返す実践が生まれる、という順で進むのではないか、という見通しです。このページの材料にも、近い並びが見えます。カニンガムは、負債のたとえと一緒に、書き直して返すことを書いていました。ブランクも、組織の負債を名指すと同時に、作り直して返すことを書いています。名指されることと、返し方が語られることが、近くに並んで見える、というのはこのページの読みです。
+
+清算されるのは、コードの理解だけではないのかもしれません。章「[負債の形は、ほかの所にもあるのか](#cd-everywhere)」で見た、人と人とのあいだの貸し借りも、社会に合わせるのと引き換えに残った固着も、その文化で常識として取り繕われた誤解も、返されないまま積もった理解負債として、清算の向こうにある、と pjdhiro は見ています。
+
+pjdhiro は、時代ごとに積もった負債の消化も待っているのかもしれない、と見ています。たとえば、次のような時代の負債です。
+
+- 戦後の 80 年
+- 植民地化の 160 年
+- 工業化の 320 年
+
+このページが、章「[社会が変わるたびに、同じ形の差は起きてきたか](#cd-eras)」で、文字から AI までの、情報と知識と理解の歴史を追ったのは、その負債を探るためです。
+
+### 常識が壊れることもあるのか
+
+pjdhiro は、その清算は、神は死んだ、のようなことが起きるかもしれないほど、常識を壊すかもしれない、と見ています。
+
+神と負債をつないだのは、ニーチェ自身です。段階の章で引いた『道徳の系譜』の第二論文で、ニーチェは、神に対して負債がある、という感じ（Schuldgefühl）は、数千年のあいだ、神の観念が育つのと同じ割合で育ってきた、と書きました（§20）。最大の神であるキリスト教の神の到来は、最大の負債の感じをもたらした。その神への信が止めようもなく衰えているなら、負い目の意識も、もう大きく衰えているはずだ。無神論が勝ちきれば、人は、自分の始まりに負債がある、という感じから解かれるかもしれない。無神論と、一種の第二の無垢は、互いに属し合う、というのです。
+
+神は死んだ、の語の出どころの一つ、『悦ばしき知識』の第 5 書で、ニーチェは、神は死んだ、つまりキリスト教の神への信が信じるに値しなくなったことを、近ごろの出来事のうち最も大きなものと呼んでいます（§343）。出来事は大きすぎて、多くの人には知らせさえ届いていない。その信の上に、多くのものが建てられ、寄りかかり、一体になっていたので、たとえばヨーロッパの道徳の全体が、いまから崩れなければならない、とも書いています。
+
+これを理解負債の清算に当ててみると、常識として取り繕われた誤解も、その上に多くのものが建っているなら、清算されたとき、上に建っていたものも一緒に崩れるのかもしれません。ただ、ニーチェが、負債の感じから解かれることを第二の無垢とも呼んだように、清算は、崩れることだけでなく、負い目から解かれることでもあるのかもしれません。この当てはめは、このページの読みです。
+
+<details><summary>出典</summary>
+
+出典：Nietzsche『Zur Genealogie der Moral』第 2 版（1892）の第二論文 §20（書誌は、章「[負債という語は、段階ごとにどう受け取られうるか](#負債という語は段階ごとにどう受け取られうるか)」の出典。Internet Archive の写しの pp.85–86 で本文を確認。「Das Schuldgefühl gegen die Gottheit hat mehrere Jahrtausende nicht aufgehört zu wachsen, und zwar immer fort im gleichen Verhältnisse, wie der Gottesbegriff und das Gottesgefühl auf Erden gewachsen und in die Höhe getragen worden ist」「Die Heraufkunft des christlichen Gottes, als des Maximal-Gottes, der bisher erreicht worden ist, hat deshalb auch das Maximum des Schuldgefühls auf Erden zur Erscheinung gebracht」「dass der vollkommne und endgültige Sieg des Atheismus, die Menschheit von diesem ganzen Gefühl, Schulden gegen ihren Anfang, ihre causa prima zu haben, lösen dürfte. Atheismus und eine Art zweiter Unschuld gehören zu einander」。Samuel の英訳は、同じ所の Jahrtausende を「several centuries」と訳している）／Nietzsche『The Joyful Wisdom』（Thomas Common 訳、Oscar Levy 編の英訳全集第 10 巻、1910。[Project Gutenberg #52881](https://www.gutenberg.org/ebooks/52881)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/8/8/52881/52881-0.txt) の写しで確認）の §343（第 5 書の頭。「The most important of more recent events—that "God is dead," that the belief in the Christian God has become unworthy of belief」「far too great, too remote, too much beyond most people's power of apprehension, for one to suppose that so much as the report of it could have reached them」「what must all collapse now that this belief had been undermined,—because so much was built upon it, so much rested on it, and had become one with it: for example, our entire European morality」）。神は死んだ、の語は §125 の狂人の段にも出る（「God is dead! God remains dead! And we have killed him!」）。『悦ばしき知識』のドイツ語の原文は照合していない。カニンガム・ブランク・マートン・オスマニの書誌は、それぞれの章の出典。日本語は Claude の訳
+
+</details>
 
 ## 負債は、何を見る一つの面なのか
 
