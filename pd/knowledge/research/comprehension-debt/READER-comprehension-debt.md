@@ -343,6 +343,64 @@ pjdhiro は、この科目の一つ一つを、どれもプロジェクトとし
 
 </details>
 
+## 人生の時間の中でも、同じ形の差は起きてきたか
+
+<!--OPEN-->
+
+<a id="cd-life"></a>キーガンの言う大人のカリキュラムには、親になること、パートナーであること、働くこと、多様な社会で生きることが並んでいました。多くの大人は、これを同時に取っています。一つの科目に打ち込み、ほかの科目の求めを後に回したとき、その差は、人生の時間の中でどう表に出るのでしょうか。
+
+このページでは、この差を、人生の負債と呼んでみます。負債の語でこの形を名指した先人は、まだ見つけられていません。ただ、科目ごとに、近い記述が心理学にも発達段階の研究にもあります。そこには、取り立ての面と、梃子の面の両方が見えます。
+
+### 働くこと
+
+働くことについては、発達段階の研究者クック＝グロイターが、成果を上げることを重んじる段階の人を達成者と呼んでいます。達成者は、多くの仕事に優先順位を付け、効き目と効率のつり合いを取り、人に任せることもできる、と書いています。打ち込んだ科目で育つ力です。同じ段階では、目標に届き、独立を保つことに多くの力が向かい、勤めの終わりや引退が近づくと、独立を手放すことが、自分を失うように感じられる、ともあります（参考：[発達段階とは](developmental-stages.html)）。緩和ケアで最期の数週間に付き添ったブロニー・ウェアは、聞いた後悔の二つめに「あんなに働かなければよかった」を挙げ、看た男性の患者の全員から出た、と書いています。子どもの幼い時期と、伴侶と過ごす時間を逃した、というのです。これは一人の介護者の体験の記述で、数えた調査ではありません。
+
+### 親になること
+
+親になることに近いのは、エリク・エリクソンが 1950 年の本で書いた、生殖性と停滞の対です。生殖性は、次の世代を築き、導くことへの関心です。エリクソンは、その対象が、人によっては、それに代わる親のような責任の対象にもなる、と書いています。打ち込んだ仕事や作ったものが、次の世代への関心の受け皿になることもある、と読めます。それが実らないと、停滞と、人とのつながりの貧しさの感じが広がることがある、とも書いています。
+
+### パートナーであること
+
+パートナーであることに近いのは、エリクソンが同じ本で書いた、親密と孤立の対です。自分を失う怖れから、親しい友情のように身をゆだねる体験を避けると、深い孤立と、自分への没入に向かうことがある、というのです。同じ頁で、エリクソンはフロイトの「愛することと働くこと」に触れ、フロイトが言った働くことは、人が愛する力を失うほどには人を占めてしまわないものだ、と言い換えています。クック＝グロイターも、達成者の次の多元の段階で、慣習の考え方を超えて育つことが、とくに親密な関係の中で張りつめを生む、と書いています。配偶者や長い友人のように、いちばん近い味方だった人と、世界を違う目で見るようになると、両方に大きな苦しみが生まれうる、というのです。
+
+<details><summary>寄り道 — 孤独は、数えた調査ではどう出ているか</summary>
+
+孤独は、この科目に出る形の一つです。ただ、人数を数えた調査では、中年は孤独がむしろ低い時期として出ています。ドイツの 1 万 6 千人ほどの調査では、孤独の感じの山は 30 歳ごろと 60 歳ごろにあり、40 歳ごろは谷でした（ルーマンとホークリー 2016）。20 か国以上の 12 万 8 千人ほどを追った九つの調査を合わせた分析でも、孤独は若い大人から中年へ下がり、高齢で上がる U 字の形でした（グラハムほか 2024）。グラハムらは、中年では人とのつながりや役割が安定し、満ち足りてくるのかもしれない、と書いています。これは大人の全体をならした平均で、その役割の外にいる人は映していないのかもしれません。同じ分析では、離婚した人や伴侶を亡くした人は孤独が高く出ていますが、結婚したことのない人は、合わせた推定では差が出ていません。数えた調査からは、一つの科目に打ち込んだことが孤独を生む、とまでは言えません。
+
+</details>
+
+### 多様な社会で生きること
+
+多様な社会で生きることに近いのは、クック＝グロイターの書く、成果を求める考え方の問い直しです。達成者の段階でも、成功とお金を追う暮らしから降りて、家族と穏やかな暮らしを選ぶ人はいます。ただ、それは好みの選び方にとどまり、成果を求める考え方の前提そのものを本気で問い直すのは、次の多元の段階だ、と書いています。その多元の段階の落ち込みの一つに、社会の求めに押されて、達成者の「ラットレース」に引き戻されることへの、現実的な恐れが挙がっています。ラットレースは、ネズミが回し車を走り続けるように、成果と稼ぎを追い続けて降りられない暮らしを指す言い回しです。
+
+### 人生の午前と午後
+
+人生の時間の全体については、カール・ユングが、35 歳から 40 歳ごろに、心の大きな変化の準備が始まる、と書いています。人生の午前の意味は、一人一人が育ち、外の世界に根を張り、子を育てることにあり、それは自然の目的だ、とします。そのうえで、人生の午後を、午前の計画で生きることはできない、と書きました。午前の決まりを午後に持ち込む人は、魂の損傷でそれを支払うことになる、とも書いています。一方でユングは、午後には午後の意味があるはずだと書き、それは文化ではないか、と問うています。昔の部族では、老いた人が、決まりと文化の受け継ぎの守り手だった、ともあります。
+
+### 科目ごとの、梃子の面と取り立ての面
+
+これを負債の形に当ててみると、一つの科目に打ち込むことは、ほかの科目の求めを後に回して進むこと、と読めるかもしれません。マートンの形で言えば、一つの科目への打ち込みは上に開いた賭けです。うまくいけば、打ち込んだ科目で育った力や作ったものが、ほかの科目の受け皿になります。これが梃子の面です。次の表は、ここまでの原典の記述を、科目ごとに二つの面に分けて並べたものです。原典の文で埋まらない所は、工事中のまま空けてあります。
+
+| 科目 | 梃子の面 | 取り立ての面 |
+|---|---|---|
+| 働くこと | 優先順位を付け、効き目と効率のつり合いを取り、人に任せる力が育つ（クック＝グロイター） | 引退が近づくと、独立を手放すことが自分を失うように感じられる（クック＝グロイター）。最期に、働きすぎを悔やむ（ウェア） |
+| 親になること | 打ち込んだ仕事や作ったものが、次の世代への関心の受け皿になる（エリクソン） | 停滞と、人とのつながりの貧しさの感じが広がる（エリクソン） |
+| パートナーであること | 🚧 工事中 | 身をゆだねる体験を避けると、深い孤立と、自分への没入に向かう（エリクソン）。世界を違う目で見るようになると、いちばん近い人とのあいだに苦しみが生まれる（クック＝グロイター） |
+| 多様な社会で生きること | 🚧 工事中 | 成果を求める暮らしを問い直しても、ラットレースに引き戻されることを恐れる（クック＝グロイター） |
+| 人生の午前と午後 | 午前に築いたものが、午後の文化の元手になる（ユング） | 午前の決まりを午後に持ち込むと、魂の損傷で支払う（ユング） |
+
+取り立ての面は、その科目が回っているあいだは見えにくく、ユングの言う正午のころや、勤めの終わりのように圧のかかる場面で表に出るのかもしれません。固着が、圧のかかる場面で表に出る形と、向きが近く見えます。表の振り分けと、この重ね方は、このページの読みです。
+
+pjdhiro は、職業の側からも見ています。人生のカリキュラムに取り組めないほど人生の負債が積もる仕事は、人が集まりにくく、人手が足りなくなりがちで、それが儲かる理由にもなりうる。だから職業は、そういう性質を帯びるのではないか、というのです。仕事のつらさに応じて稼ぎに上乗せが付くことは、アダム・スミスが 1776 年の『国富論』で書いています。そう見ると、一つの科目で競争の優位を保てるのは、人生の負債で梃子を効かせているからでもあります。この面を忘れると、過信や搾取に気づかないことが起きるのだろう、と pjdhiro は見ています。
+
+後半に表に出る差も、消すべき誤りとしてより、午前の計画から午後の計画へ移るところで起きる揺れとして見ることができるのかもしれません。
+
+<details><summary>出典</summary>
+
+出典：Erikson『Childhood and Society』W. W. Norton, 1950 初版（インド政府の事業 Digital Library of India のスキャン [dli.ernet.19961](https://archive.org/details/dli.ernet.19961) で確認。原本は BITS Pilani の図書館のもの。OCR の文字で読んだ）。親密と孤立は p.229（「The avoidance of such experiences because of a fear of ego loss may lead to a deep sense of isolation and consequent self-absorption」）、フロイトの「Lieben und arbeiten」の言い換えも同じ頁（「a general work-productiveness which would not preoccupy the individual to the extent that he loses his right or capacity to be a genital and a loving being」）、生殖性と停滞は p.231（「Generativity is primarily the interest in establishing and guiding the next generation or whatever in a given case may become the absorbing object of a parental kind of responsibility」「a pervading sense (and objective evidence) of individual stagnation and interpersonal impoverishment」）／Jung「The Stages of Life」『The Structure and Dynamics of the Psyche』（Collected Works 8）Princeton University Press（ユング派の教育団体 Jungian Center for the Spiritual Sciences のサイトに置かれた [スキャン](https://jungiancenter.org/wp-content/uploads/2022/01/Jung-on-the-Stages-of-Life-CW-8.pdf) で確認。出版社の写しでもパブリックドメインでもない）。35 歳から 40 歳は p.395（「between thirty-five and forty—an important change in the human psyche is in preparation」）、午後を午前の計画で生きられないは p.399（¶784。「we cannot live the afternoon of life according to the programme of life's morning」）、午前の意味は p.399（「The significance of the morning undoubtedly lies in the development of the individual, our entrenchment in the outer world, the propagation of our kind, and the care of our children. This is the obvious purpose of nature」）、魂の損傷は p.400（「must pay for it with damage to his soul」）、午後の意味と文化は pp.399–400（「The afternoon of human life must also have a significance of its own」「Could by any chance culture be the meaning and purpose of the second half of life?」）、老いた人と文化の受け継ぎは p.400（¶788。「the old people are almost always the guardians of the mysteries and the laws, and it is in these that the cultural heritage of the tribe is expressed」）／Cook-Greuter (2013)「Nine Levels of Increasing Embrace in Ego Development」（著者のサイトに置かれていた PDF の [Wayback の記録](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)〔2014-09-28〕で確認）。達成者の力〔「Achievers are able to prioritize among many tasks and steps in a process」「capable of balancing the need for effectiveness with a desire for efficiency. The latter often allows them to truly delegate tasks to others」〕、達成者の独立と引退、成功を追う暮らしから降りる選び方と、前提の問い直しは次の段階だということは p.48（「The serious questioning of the underlying assumptions of the achievement mentality becomes a focus at the next, the Individualist stage」）、次の段階の落ち込みの面と親密な関係は p.58（「The realistic fear of being reabsorbed, that is sucked back into the "rat race" of the Achiever mindset by the demands of society」「The deep experience of worry and tensions that come from growing beyond the conventional mindset especially when it comes to intimate relationships」）／Smith (1776)『An Inquiry into the Nature and Causes of the Wealth of Nations』第 1 編第 10 章第 1 節（パブリックドメイン。[Project Gutenberg #3300](https://www.gutenberg.org/ebooks/3300) の本文を、ミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/3/3/0/3300/3300-0.txt) の写しで確認。「make up for a small pecuniary gain in some employments, and counterbalance a great one in others」「the wages of labour vary with the ease or hardship, the cleanliness or dirtiness, the honourableness or dishonourableness, of the employment」）／Ware「Regrets of the Dying」（著者のサイトの [Wayback の記録](https://web.archive.org/web/20100310205804/http://www.inspirationandchai.com/Regrets-of-the-Dying.html)〔2010-03-10〕で確認。二つめの後悔「I wish I didn't work so hard」と「This came from every male patient that I nursed. They missed their children's youth and their partner's companionship」）／Graham, Beck, Jackson ほか (2024)「Do We Become More Lonely With Age? A Coordinated Data Analysis of Nine Longitudinal Studies」*Psychological Science* 35(6)（カリフォルニア大学の機関リポジトリ eScholarship の [写し](https://escholarship.org/uc/item/4rp0q40b) で確認。CC BY-ND 4.0。頁はオンライン先行版の頁）。U 字は p.1 の要旨〔「loneliness follows a U-shaped curve, decreasing from young adulthood to midlife and increasing in older adulthood」〕、役割の見立ては p.9 の考察〔「By midlife, social networks and roles may be more stable and satisfying」〕、結婚の状態は p.9 の結果〔「being divorced or widowed (vs. married)」「For individuals who were never married, the meta-analytic estimate indicated no effect on loneliness levels; however, several individual studies found an effect」〕／Luhmann & Hawkley (2016)「Age differences in loneliness from late adolescence to oldest old age」*Developmental Psychology* 52(6), 943–959（PMC の [著者原稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC8015413/) で確認。山と谷は要旨と結果〔「two peaks (around 30 years and around 60 years) and two dips (around 40 years and around 75 years)」〕）。日本語は Claude の訳
+
+</details>
+
 ## 理解しないまま超えると、何が残るのか
 
 <!--OPEN-->
@@ -353,47 +411,13 @@ pjdhiro は、この科目の一つ一つを、どれもプロジェクトとし
 
 これを理解負債に当ててみると、理解しないまま超えたものは、消えずに残り、あとで別の形で表に出る、と読めそうです。ナウアの言う、理論を失ったプログラムが動き続けながら（参考：[理解負債とは](comprehension-debt-term.html#cdt-naur)）、変更の求めに応えられなくなることも、同じ形に見えます。後から正せても代価は大きい、という言い方は、合っていないコードに使う一分一分が利息になり、返さないかぎりそれが重なっていく、というカニンガムのたとえと、向きが近いかもしれません。ここでの病理の語は、悪いものの名としてでなく、超えたものが含まれずに切り離されたまま残る形の名として借りています。
 
-pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退行の像に近いと見ています。そして、このページの負債という語に近いのは、発達の固着ではないか、と見ています。
-
-フロイトの言う固着は、働きの一部が早い段階に止まって残ることで、退行は、先へ進んだ働きが大きな困難の前でそこへ戻ることです（参考：[発達段階とは](developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある)）。
+pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退行の像に近いと見ています。そして、このページの負債という語に近いのは、発達の固着ではないか、と見ています（固着と退行は、章「[技術的負債・組織の負債・固着は、同じ形をしているのか](#cd-three)」で見ました）。
 
 固着を理解負債に当ててみると、理解しないまま先へ進んだ所は、早い段階に止まって残った働きのようなもの、と読めるかもしれません。ふだんは表に出ませんが、変える時や求めが来た時のように圧がかかると、そこへ戻ることになります。負債が積もることを固着に、取り立てが圧のかかった場面で表に出ることを退行に、重ねてみることもできそうです。この重ね方は、このページの読みです。
 
 <details><summary>出典</summary>
 
 出典：Wilber の Kosmos 三部作の第二巻（抜粋のときの仮の題は *Kosmic Karma and Creativity*。本人は、この題が残るかは分からない、と序文に書く）の抜粋 A「An Integral Age at the Leading Edge」（出版社 Shambhala が運営した著者のサイト「Ken Wilber Online」に著者が出した抜粋。2006 年の Wayback の記録で確認。頁番号は無い）。含まないと解離と抑圧になる、は [Part I](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part1.cfm)（「it also must be included, or the present suffers a dissociation and repression of its own yesterday」）。さもなければ病理、は [Part IV の 1 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part4-1.cfm)（「which the succeeding moment must include, on pain of pathology」）。後の波が前の病理を正すが代価が大きい、は [Part II](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part2.cfm)（「subsequent waves can, to some extent, transcend and redress previous pathologies: but at what a cost!」）。Part I・II・IV は、瞬間から瞬間への受け継ぎと、文化の波についての段。[Part III の 2 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part3-2.cfm)は、一人一人が段階を一から上ることに触れ、段階ごとに病理があるので、多くの段階を含む文化ほど病む仕方も多い、と書くが、段階ごとの病理の中身を論じた段ではない。日本語は Claude の訳
-
-</details>
-
-## 人生の時間の中でも、同じ形の差は起きてきたか
-
-<!--OPEN-->
-
-<a id="cd-life"></a>キーガンの言う大人のカリキュラムには、親になること、パートナーであること、働くこと、多様な社会で生きることが並んでいました。多くの大人は、これを同時に取っています。一つの科目に打ち込み、ほかの科目の求めを後に回したとき、その差は、人生の時間の中でどう表に出るのでしょうか。
-
-このページでは、この差を、人生の負債と呼んでみます。負債の語でこの形を名指した先人は、まだ見つけられていません。ただ、科目ごとに、近い記述が心理学にも発達段階の研究にもあります。そこには、取り立ての面と、梃子の面の両方が見えます。
-
-働くことについては、発達段階の研究者クック＝グロイターが、成果を上げることを重んじる段階の人を達成者と呼んでいます。達成者は、多くの仕事に優先順位を付け、効き目と効率のつり合いを取り、人に任せることもできる、と書いています。打ち込んだ科目で育つ力です。同じ段階では、目標に届き、独立を保つことに多くの力が向かい、勤めの終わりや引退が近づくと、独立を手放すことが、自分を失うように感じられる、ともあります（参考：[発達段階とは](developmental-stages.html)）。緩和ケアで最期の数週間に付き添ったブロニー・ウェアは、聞いた後悔の二つめに「あんなに働かなければよかった」を挙げ、看た男性の患者の全員から出た、と書いています。子どもの幼い時期と、伴侶と過ごす時間を逃した、というのです。これは一人の介護者の体験の記述で、数えた調査ではありません。
-
-親になることに近いのは、エリク・エリクソンが 1950 年の本で書いた、生殖性と停滞の対です。生殖性は、次の世代を築き、導くことへの関心です。エリクソンは、その対象が、人によっては、それに代わる親のような責任の対象にもなる、と書いています。打ち込んだ仕事や作ったものが、次の世代への関心の受け皿になることもある、と読めます。それが実らないと、停滞と、人とのつながりの貧しさの感じが広がることがある、とも書いています。
-
-パートナーであることに近いのは、エリクソンが同じ本で書いた、親密と孤立の対です。自分を失う怖れから、親しい友情のように身をゆだねる体験を避けると、深い孤立と、自分への没入に向かうことがある、というのです。同じ頁で、エリクソンはフロイトの「愛することと働くこと」に触れ、フロイトが言った働くことは、人が愛する力を失うほどには人を占めてしまわないものだ、と言い換えています。クック＝グロイターも、達成者の次の多元の段階で、慣習の考え方を超えて育つことが、とくに親密な関係の中で張りつめを生む、と書いています。配偶者や長い友人のように、いちばん近い味方だった人と、世界を違う目で見るようになると、両方に大きな苦しみが生まれうる、というのです。
-
-孤独は、この科目に出る形の一つです。ただ、人数を数えた調査では、中年は孤独がむしろ低い時期として出ています。ドイツの 1 万 6 千人ほどの調査では、孤独の感じの山は 30 歳ごろと 60 歳ごろにあり、40 歳ごろは谷でした（ルーマンとホークリー 2016）。20 か国以上の 12 万 8 千人ほどを追った九つの調査を合わせた分析でも、孤独は若い大人から中年へ下がり、高齢で上がる U 字の形でした（グラハムほか 2024）。グラハムらは、中年では人とのつながりや役割が安定し、満ち足りてくるのかもしれない、と書いています。これは大人の全体をならした平均で、その役割の外にいる人は映していないのかもしれません。同じ分析では、離婚した人や伴侶を亡くした人は孤独が高く出ていますが、結婚したことのない人は、合わせた推定では差が出ていません。数えた調査からは、一つの科目に打ち込んだことが孤独を生む、とまでは言えません。
-
-多様な社会で生きることに近いのは、クック＝グロイターの書く、成果を求める考え方の問い直しです。達成者の段階でも、成功とお金を追う暮らしから降りて、家族と穏やかな暮らしを選ぶ人はいます。ただ、それは好みの選び方にとどまり、成果を求める考え方の前提そのものを本気で問い直すのは、次の多元の段階だ、と書いています。その多元の段階の落ち込みの一つに、社会の求めに押されて、達成者の「ラットレース」に引き戻されることへの、現実的な恐れが挙がっています。ラットレースは、ネズミが回し車を走り続けるように、成果と稼ぎを追い続けて降りられない暮らしを指す言い回しです。
-
-人生の時間の全体については、カール・ユングが、35 歳から 40 歳ごろに、心の大きな変化の準備が始まる、と書いています。人生の午前の意味は、一人一人が育ち、外の世界に根を張り、子を育てることにあり、それは自然の目的だ、とします。そのうえで、人生の午後を、午前の計画で生きることはできない、と書きました。午前の決まりを午後に持ち込む人は、魂の損傷でそれを支払うことになる、とも書いています。一方でユングは、午後には午後の意味があるはずだと書き、それは文化ではないか、と問うています。昔の部族では、老いた人が、決まりと文化の受け継ぎの守り手だった、ともあります。
-
-これを負債の形に当ててみると、一つの科目に打ち込むことは、ほかの科目の求めを後に回して進むこと、と読めるかもしれません。マートンの形で言えば、一つの科目への打ち込みは上に開いた賭けです。うまくいけば、打ち込んだ科目で育った力や作ったものが、ほかの科目の受け皿になります。仕事が次の世代への関心の受け皿になることや、午前に築いたものが午後の文化の元手になることは、負債の梃子の面に見えます。うまくいかないときの差は、その科目が回っているあいだは見えにくく、ユングの言う正午のころや、勤めの終わりのように圧のかかる場面で、孤立や停滞、自分を失う感じ、振り返っての後悔のような形で表に出るのかもしれません。固着が、圧のかかる場面で表に出る形と、向きが近く見えます。この重ね方は、このページの読みです。
-
-pjdhiro は、職業の側からも見ています。人生のカリキュラムに取り組めないほど人生の負債が積もる仕事は、人が集まりにくく、人手が足りなくなりがちで、それが儲かる理由にもなりうる。だから職業は、そういう性質を帯びるのではないか、というのです。仕事のつらさに応じて稼ぎに上乗せが付くことは、アダム・スミスが 1776 年の『国富論』で書いています。そう見ると、一つの科目で競争の優位を保てるのは、人生の負債で梃子を効かせているからでもあります。この面を忘れると、過信や搾取に気づかないことが起きるのだろう、と pjdhiro は見ています。
-
-後半に表に出る差も、消すべき誤りとしてより、午前の計画から午後の計画へ移るところで起きる揺れとして見ることができるのかもしれません。
-
-<details><summary>出典</summary>
-
-出典：Erikson『Childhood and Society』W. W. Norton, 1950 初版（インド政府の事業 Digital Library of India のスキャン [dli.ernet.19961](https://archive.org/details/dli.ernet.19961) で確認。原本は BITS Pilani の図書館のもの。OCR の文字で読んだ）。親密と孤立は p.229（「The avoidance of such experiences because of a fear of ego loss may lead to a deep sense of isolation and consequent self-absorption」）、フロイトの「Lieben und arbeiten」の言い換えも同じ頁（「a general work-productiveness which would not preoccupy the individual to the extent that he loses his right or capacity to be a genital and a loving being」）、生殖性と停滞は p.231（「Generativity is primarily the interest in establishing and guiding the next generation or whatever in a given case may become the absorbing object of a parental kind of responsibility」「a pervading sense (and objective evidence) of individual stagnation and interpersonal impoverishment」）／Jung「The Stages of Life」『The Structure and Dynamics of the Psyche』（Collected Works 8）Princeton University Press（ユング派の教育団体 Jungian Center for the Spiritual Sciences のサイトに置かれた [スキャン](https://jungiancenter.org/wp-content/uploads/2022/01/Jung-on-the-Stages-of-Life-CW-8.pdf) で確認。出版社の写しでもパブリックドメインでもない）。35 歳から 40 歳は p.395（「between thirty-five and forty—an important change in the human psyche is in preparation」）、午後を午前の計画で生きられないは p.399（¶784。「we cannot live the afternoon of life according to the programme of life's morning」）、午前の意味は p.399（「The significance of the morning undoubtedly lies in the development of the individual, our entrenchment in the outer world, the propagation of our kind, and the care of our children. This is the obvious purpose of nature」）、魂の損傷は p.400（「must pay for it with damage to his soul」）、午後の意味と文化は pp.399–400（「The afternoon of human life must also have a significance of its own」「Could by any chance culture be the meaning and purpose of the second half of life?」）、老いた人と文化の受け継ぎは p.400（¶788。「the old people are almost always the guardians of the mysteries and the laws, and it is in these that the cultural heritage of the tribe is expressed」）／Cook-Greuter (2013)「Nine Levels of Increasing Embrace in Ego Development」（著者のサイトに置かれていた PDF の [Wayback の記録](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)〔2014-09-28〕で確認）。達成者の力〔「Achievers are able to prioritize among many tasks and steps in a process」「capable of balancing the need for effectiveness with a desire for efficiency. The latter often allows them to truly delegate tasks to others」〕、達成者の独立と引退、成功を追う暮らしから降りる選び方と、前提の問い直しは次の段階だということは p.48（「The serious questioning of the underlying assumptions of the achievement mentality becomes a focus at the next, the Individualist stage」）、次の段階の落ち込みの面と親密な関係は p.58（「The realistic fear of being reabsorbed, that is sucked back into the "rat race" of the Achiever mindset by the demands of society」「The deep experience of worry and tensions that come from growing beyond the conventional mindset especially when it comes to intimate relationships」）／Smith (1776)『An Inquiry into the Nature and Causes of the Wealth of Nations』第 1 編第 10 章第 1 節（パブリックドメイン。[Project Gutenberg #3300](https://www.gutenberg.org/ebooks/3300) の本文を、ミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/3/3/0/3300/3300-0.txt) の写しで確認。「make up for a small pecuniary gain in some employments, and counterbalance a great one in others」「the wages of labour vary with the ease or hardship, the cleanliness or dirtiness, the honourableness or dishonourableness, of the employment」）／Ware「Regrets of the Dying」（著者のサイトの [Wayback の記録](https://web.archive.org/web/20100310205804/http://www.inspirationandchai.com/Regrets-of-the-Dying.html)〔2010-03-10〕で確認。二つめの後悔「I wish I didn't work so hard」と「This came from every male patient that I nursed. They missed their children's youth and their partner's companionship」）／Graham, Beck, Jackson ほか (2024)「Do We Become More Lonely With Age? A Coordinated Data Analysis of Nine Longitudinal Studies」*Psychological Science* 35(6)（カリフォルニア大学の機関リポジトリ eScholarship の [写し](https://escholarship.org/uc/item/4rp0q40b) で確認。CC BY-ND 4.0。頁はオンライン先行版の頁）。U 字は p.1 の要旨〔「loneliness follows a U-shaped curve, decreasing from young adulthood to midlife and increasing in older adulthood」〕、役割の見立ては p.9 の考察〔「By midlife, social networks and roles may be more stable and satisfying」〕、結婚の状態は p.9 の結果〔「being divorced or widowed (vs. married)」「For individuals who were never married, the meta-analytic estimate indicated no effect on loneliness levels; however, several individual studies found an effect」〕／Luhmann & Hawkley (2016)「Age differences in loneliness from late adolescence to oldest old age」*Developmental Psychology* 52(6), 943–959（PMC の [著者原稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC8015413/) で確認。山と谷は要旨と結果〔「two peaks (around 30 years and around 60 years) and two dips (around 40 years and around 75 years)」〕）。日本語は Claude の訳
 
 </details>
 
