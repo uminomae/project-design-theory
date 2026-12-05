@@ -3,8 +3,8 @@
 印は三つ（2026-12-05・pjdhiro「JSON で集中的に管理したい」）：
 - <!--WORD-TABLE:id-->：言葉ごとの表（words[id]）。「段階 | 根拠にした原典の記述 | 受け取られ方（推測）」の三列で、
   行ごとに根拠と推測を一対にする。表を包む div と、特記事項（notes）の畳みも、ここで組む。
-- <!--STAGE-FEATURES-->：段階の特徴（features。段階ごとに面の箇条で並べる）。本文に置くのは発達段階とはの一か所だけで、ほかからは
-  小窓（developmental-stages.html#stage-features）で呼ぶ。
+- <!--STAGE-FEATURES-->：段階の特徴（features。段階ごとに面の箇条で並べる）。本文に置くのはまとめのページの一か所だけで、ほかからは
+  小窓（mind-state-words.html#stage-features）で呼ぶ。
 - <!--MIND-STATE-SUMMARY-->：まとめのページ。日本語の言葉の表を、言葉ごとに畳んで並べる（表と特記事項）。
 - <!--STAGE-TABLE:名前-->：推測の無い段階の表（tables[名前]）。表を包む div は正本 MD の側に書く。
 
