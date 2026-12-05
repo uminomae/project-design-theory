@@ -150,7 +150,7 @@ export const TRANSLATIONS = {
     "hero.noticeScope":
       'ここでいうプロジェクトは、「引かれてなってしまうこと（Falling）」「起きていること（Being）」「やること（Doing）」を含む出来事です。',
     "hero.noticeGuide":
-      '進め方そのものをどう設計するかは、<a href="./reader/susumekata.html">プロジェクトデザイン概論</a>で考えます。',
+      '進めるうちに、何をつくるかも、どう進めるかも変わっていきます。その進め方そのものを、<a href="./reader/susumekata.html">プロジェクトデザイン概論</a>で考えます。',
     "heroGallery.label": "図",
     "heroGallery.overviewTitleFirst": "プロジェクトデザイン",
     "heroGallery.overviewTitleLast": "とはなにか？",
@@ -485,7 +485,7 @@ export const TRANSLATIONS = {
     "hero.noticeScope":
       'Here, a project is an event that includes "what we are drawn into (Falling)," "what is happening (Being)," and "what we do (Doing)."',
     "hero.noticeGuide":
-      'The <a href="./reader/susumekata.html">Introduction to Project Design</a> explores how to design the way we proceed.',
+      'As a project proceeds, both what we make and how we proceed keep changing. The <a href="./reader/susumekata.html">Introduction to Project Design</a> explores that way of proceeding itself.',
     "heroGallery.label": "Figures",
     "heroGallery.overviewTitleFirst": "What is project",
     "heroGallery.overviewTitleLast": " design?",
