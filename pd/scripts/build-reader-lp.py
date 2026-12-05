@@ -464,6 +464,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 管理手法のデザインの独立モジュール（#245）。手法ごとの枠は method-conditions.json から <!--METHOD-CONDITIONS--> に差し込む。
+        # 枠（#md-<id>）を、ほかのページから小窓（reader-peek.js の data-peek-remote）で開く
+        ROOT / "knowledge/research/method-conditions/READER-method-conditions.md",
+        ROOT / "scripts/reader-method-conditions-template.html",
+        ROOT / "reader/method-conditions.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/ai-society/READER-ai-society.md",
         ROOT / "scripts/reader-ai-society-template.html",
         ROOT / "reader/ai-society.html",
@@ -1459,6 +1467,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # 日付は、そのページの表を組んだ写し（rendered/<名前>.md）から取る。JSON 全体の履歴は使わない
     body_md, stage_files = stage_table_markup.expand(body_md)
     date_paths += [str(p) for p in stage_files]
+    # プロジェクト手法の適用条件（#245）は、一つの JSON から <!--METHOD-CONDITIONS--> に差し込む
+    import method_conditions_markup
+    body_md, mc_files = method_conditions_markup.expand(body_md)
+    date_paths += [str(p) for p in mc_files]
     rmap = RELEASE_MAPS.get(OUT.name)
     if rmap:
         date_paths.append(str(rmap[1]))
