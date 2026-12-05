@@ -143,7 +143,7 @@ FEATURES_URL = "developmental-stages.html#stage-features"
 
 TXT = {
     "ja": {"stage": "段階", "notes": "詳しく — {title}の表について", "page": "「[{t}]({p}.html)」の表です。",
-           "features": '段階ごとの特徴（自分と他人・先の時間・規則や正しさ・不安とおそれ・防衛）は、'
+           "features": '段階ごとの特徴（自分と他人・先の時間・規則や正しさ・統制と不確かさ・不安とおそれ・防衛）は、'
                        '「<a href="{u}" data-peek-remote>段階の特徴</a>」の表にまとめています。'},
     "en": {"stage": "Stage", "notes": "More — about the table of {title}", "page": "The table on [{t}]({p}.html).",
            "features": None},
