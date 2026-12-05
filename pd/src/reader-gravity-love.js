@@ -117,7 +117,7 @@ function projector(cam, W, H) {
 }
 
 // ---- 一枚の図 ----
-function makePanel(host, spec) {
+function makePanel(host, spec, onResize) {
     const canvas = document.createElement('canvas');
     canvas.className = 'mw-canvas gl-canvas';
     canvas.setAttribute('role', 'img');
@@ -139,7 +139,12 @@ function makePanel(host, spec) {
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     }
     resize();
-    if (typeof ResizeObserver !== 'undefined') new ResizeObserver(resize).observe(host);
+    if (typeof ResizeObserver !== 'undefined') {
+        new ResizeObserver(() => {
+            resize();
+            onResize();
+        }).observe(host);
+    }
 
     function polyline(proj, pts, stroke, width) {
         ctx.strokeStyle = stroke;
@@ -269,7 +274,10 @@ function mount(root) {
         accent: h.dataset.accent,
         aria: h.dataset.aria,
         bodies: h.dataset.bodies ? h.dataset.bodies.split(',') : null,
-    }));
+    }, drawVisible));
+    const visible = new Set();
+    let raf = null;
+    let prev = null;
 
     const status = root.querySelector('.mw-status');
     const row = root.querySelector('.mw-controls');
@@ -287,6 +295,7 @@ function mount(root) {
     const bRun = btn(T.stop, () => {
         state.running = !state.running;
         bRun.textContent = state.running ? T.stop : T.run;
+        syncLoop();
     });
 
     function say() {
@@ -306,7 +315,7 @@ function mount(root) {
         bTop.setAttribute('aria-pressed', String(m === 'top'));
         bCenter.setAttribute('aria-pressed', String(m === 'center'));
         say();
-        drawAll();
+        drawVisible();
     }
 
     // ドラッグ：俯瞰ではカメラを回す／中心からでは見る向き（左右・上下）を変える。二枚で共有。
@@ -328,14 +337,26 @@ function mount(root) {
                 state.head -= dx * 0.006;
                 state.tilt = Math.min(TILT_MAX - TILT0, Math.max(TILT_MIN - TILT0, state.tilt + dy * 0.005));
             }
-            drawAll();
+            drawVisible();
         });
         const end = () => { last = null; state.dragging = false; syncPitchPhase(); };
         canvas.addEventListener('pointerup', end);
         canvas.addEventListener('pointercancel', end);
+        canvas.addEventListener('lostpointercapture', end);
     });
 
-    function drawAll() { panels.forEach(p => p.draw()); }
+    function drawVisible() {
+        if (!document.hidden) visible.forEach(p => p.draw());
+    }
+
+    function syncLoop() {
+        if (state.running && visible.size && !document.hidden) {
+            if (raf === null) raf = requestAnimationFrame(tick);
+        } else {
+            if (raf !== null) cancelAnimationFrame(raf);
+            raf = prev = null;
+        }
+    }
 
     // 手で動かした仰角から、自動の首振りを途切れずに続ける
     function syncPitchPhase() {
@@ -348,9 +369,9 @@ function mount(root) {
         bRun.textContent = T.run;
     }
 
-    let prev = null;
     function tick(now) {
-        if (prev != null && state.running) {
+        raf = null;
+        if (prev != null) {
             const dt = Math.min(0.05, (now - prev) / 1000);
             state.t += dt;
             if (state.mode === 'center' && !state.dragging) { state.head += TURN * dt; }
@@ -360,13 +381,34 @@ function mount(root) {
             }
         }
         prev = now;
-        drawAll();
-        requestAnimationFrame(tick);
+        drawVisible();
+        syncLoop();
     }
 
     root.classList.add('mw-ready');
     setMode('top');
-    requestAnimationFrame(tick);
+    // 縦に並ぶ画面では、見えている一枚だけを描く。二枚の視点は共有したまま。
+    if (typeof IntersectionObserver !== 'undefined') {
+        const byCanvas = new Map(panels.map(p => [p.canvas, p]));
+        const observer = new IntersectionObserver(entries => {
+            for (const entry of entries) {
+                const panel = byCanvas.get(entry.target);
+                if (entry.isIntersecting) visible.add(panel);
+                else visible.delete(panel);
+            }
+            drawVisible();
+            syncLoop();
+        });
+        panels.forEach(p => observer.observe(p.canvas));
+    } else {
+        panels.forEach(p => visible.add(p));
+        drawVisible();
+        syncLoop();
+    }
+    document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) drawVisible();
+        syncLoop();
+    });
 }
 
 document.querySelectorAll('[data-gravity-love]').forEach(mount);

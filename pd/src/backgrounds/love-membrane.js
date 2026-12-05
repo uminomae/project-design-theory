@@ -90,10 +90,14 @@ function start() {
     // 最初の画面（.ldd-intro・背景を全画面で見せるぶん）は、読み進めた量に数えない。
     // 読書欄の上端に着いたところを 0 にする（docs/DESIGN-RULES-LDD.md §1）
     const intro = document.querySelector('.ldd-intro');
+    let reading = false;
     const readScroll = () => {
         const off = intro ? intro.offsetHeight : 0;
         const max = document.documentElement.scrollHeight - window.innerHeight - off;
-        scrollTarget = max > 0 ? Math.min(Math.max((window.scrollY - off) / max, 0), 1) : 0;
+        const readY = window.scrollY - off;
+        // 「読み始める」は reader-flow.js で本文の手前 12px に着地する。
+        reading = Boolean(intro) && readY >= -13;
+        scrollTarget = max > 0 ? Math.min(Math.max(readY / max, 0), 1) : 0;
     };
     readScroll();
     scroll = scrollTarget;
@@ -204,9 +208,19 @@ function start() {
         }
     };
 
-    let raf = 0, last = 0;
+    const READING_FRAME_MS = 1000 / 30;
+    let raf = 0, last = 0, nextReadingFrame = null;
     const loop = (now) => {
         raf = requestAnimationFrame(loop);
+        // 本文では描画だけを間引く。時間は前回描いた時点から進める。
+        if (reading) {
+            const due = nextReadingFrame ?? now;
+            // リフレッシュ間隔の微小なぶれで一周期余計に待つのを避ける。
+            if (now + 0.5 < due) return;
+            nextReadingFrame = due + (Math.floor((now + 0.5 - due) / READING_FRAME_MS) + 1) * READING_FRAME_MS;
+        } else {
+            nextReadingFrame = null;
+        }
         const dt = last ? Math.min((now - last) / 1000, 0.1) : 1 / 60;
         if (last) countFps(now, now - last);
         last = now;
@@ -216,6 +230,7 @@ function start() {
     const run = () => {
         if (raf || reduce) return;
         last = 0;
+        nextReadingFrame = null;
         // 最初の一枚はすぐ描く（次のフレームを待たない）
         update(0);
         render();
