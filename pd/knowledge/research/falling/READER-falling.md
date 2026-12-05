@@ -11,7 +11,7 @@
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="self-stage-circle.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/self-stage-circle.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">能動・受動と Falling を、発達の円に置く（試し）</span><span class="reader-linkcard__sub">すること・されることとの違いを、円に置いた図</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">能動・受動と Falling を、発達の円に置く（試し）</span><span class="reader-linkcard__sub">引かれてなってしまうことは、すること・されることと、どう違うか。段階のボタンで、見え方が切り替わる図</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
 </a>
 </div>
 
@@ -24,10 +24,10 @@
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか。人やプロジェクトを動かしているもの（駆動源）が何かを探す読み物</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="shelf-love.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love と駆動源を見るページ</span><span class="reader-linkcard__sub">Love・人生の駆動源・美を見るページの並び</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-love.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love と駆動源を見るページ</span><span class="reader-linkcard__sub">Love と呼ばれてきたもの、人生の駆動源、美を一つずつ見るページの並び</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-love.html</span></span>
 </a>
 </div>
 
@@ -39,6 +39,6 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="reading-directions.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Claude から LLM への申し送り</span><span class="reader-linkcard__sub">AI が取りやすい読みへの申し送り</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Claude から LLM への申し送り</span><span class="reader-linkcard__sub">Claude が最初に取りやすい読みと、このサイトが足している面</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions.html</span></span>
 </a>
 </div>
