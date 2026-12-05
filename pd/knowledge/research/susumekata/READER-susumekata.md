@@ -170,13 +170,7 @@ HOME のプロジェクトデザインとはに、対象として置いている
 
 <a id="ps-stages"></a>同じ「進め方を選び直す」でも、発達の段階によって受け取り方は違うのかもしれません。同じ言葉が段階によって違うものとして受け取られる、という仮説を、このサイトは基本に置いています（「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」）。
 
-表の「不安・おそれ」は原典の要約、「進め方の見え方」はこのページの推測です。段階は優劣を示さず（「[発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）、人を判定するための表でもありません。
-
-<div class="tablefit ks-stack">
-
-<!--STAGE-TABLE:susumekata-->
-
-</div>
+<!--WORD-TABLE:susumekata-->
 
 出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。原典は、不安を段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。
 
@@ -960,7 +954,7 @@ pjdhiro は、自分のことを、未来の像と計画と信念を持つ力強
 
 発達段階や心の状態によって、言葉がどう違って受け取られるかは、次の三か所にあります。どれも、押すと小窓で開きます。
 
-- プロジェクトデザイン・構想・負債・心理的安全性を、心の状態ごとに並べたもの：「<a href="mind-state-words.html#msw-body" data-peek-remote>心の状態で言葉はどう誤解されるのか</a>」
+- プロジェクトデザイン・構想・負債・心理的安全性・共感の段階の表を、言葉ごとに並べたもの：「<a href="mind-state-words.html#msw-body" data-peek-remote>心の状態で言葉はどう誤解されるのか</a>」
 - 真理・フィードバックの、段階ごとの意味：「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる" data-peek-remote data-peek-title="同じ言葉が、段階で違って受け取られる（発達段階とは）">同じ言葉が、段階で違って受け取られる</a>」（発達段階とは）
 - 信頼・安心：「<a href="love-driven-dev.html#段階と性格で信頼と安心の見え方はどう変わるか" data-peek-remote data-peek-title="段階と性格で、信頼と安心の見え方は、どう変わるか（Love駆動開発と呼びたいもの β）">段階と性格で、信頼と安心の見え方は、どう変わるか</a>」（Love駆動開発と呼びたいもの β）
 

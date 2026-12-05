@@ -1,7 +1,12 @@
 """段階の表を、一つの JSON（心の状態で言葉はどう誤解されるのか・#236）から正本 MD に差し込む。
 
-正本 MD の <!--STAGE-TABLE:名前--> を、JSON の tables[名前] から組んだ GFM の表に置き換える。
-表を包む <div class="tablefit ks-stack"> などは正本 MD の側に書く（印の前後）。
+印は三つ（2026-12-05・pjdhiro「JSON で集中的に管理したい」）：
+- <!--WORD-TABLE:id-->：言葉ごとの表（words[id]）。「段階 | 根拠にした原典の記述 | 受け取られ方（推測）」の三列で、
+  行ごとに根拠と推測を一対にする。表を包む div と、特記事項（notes）の畳みも、ここで組む。
+- <!--STAGE-FEATURES-->：段階の特徴の表（features）。本文に置くのは発達段階とはの一か所だけで、ほかからは
+  小窓（developmental-stages.html#stage-features）で呼ぶ。
+- <!--MIND-STATE-SUMMARY-->：まとめのページ。日本語の言葉の表を、言葉ごとに畳んで並べる（表と特記事項）。
+- <!--STAGE-TABLE:名前-->：推測の無い段階の表（tables[名前]）。表を包む div は正本 MD の側に書く。
 
 セルの組み方（items の列）：
 - セルは {"items": [記述の id…], "text": "そのページの文"}。元を一つにするのは、どの記述をどの頁で引いたかの側だけで、
@@ -88,7 +93,6 @@ def _cell_items(cell, data, end, stage_note, where="", check_pages=True):
 def table_md(name, data):
     spec = data["tables"][name]
     stages = {s["id"]: s for s in data["stages"]}
-    readings = {r["id"]: r for r in data["readings"]}
     end = spec.get("end", "")
     lines = ["| " + " | ".join(c["head"] for c in spec["columns"]) + " |",
              "|" + "---|" * len(spec["columns"])]
@@ -111,11 +115,6 @@ def table_md(name, data):
                 note = st.get("note") if col["key"] == "fear" else None
                 cells.append(_cell_items(row.get(col["key"], []), data, end, note, where,
                                          check_pages=(check == "cell")))
-            elif col["type"] == "reading":
-                r = readings[row[col.get("key", "reading")]]
-                if r["page"] != page or r["stage"] != row["stage"]:
-                    raise ValueError(f"reading {r['id']} は {name} の {row['stage']} の行のものではない")
-                cells.append(r["ja"])
             elif col["type"] == "text":
                 # まだ原典の記述に結んでいない列（組織・規則 など）。文だけをページごとに持つ
                 cells.append(row[col["key"]])
@@ -138,42 +137,100 @@ def _page_title(page):
     return first[2:].strip() if first.startswith("# ") else page
 
 
-def summary_md(data):
-    """まとめのページ：心の状態の札ごとに、原典の記述を段階の順に並べる。どれも畳んで出す（pjdhiro 2026-12-02）。
-    段階は記述が原典のどこにあるかの印で、段階 × 札の升は作らない（札に記述の無い段階は行を出さない）。
-    防衛の記述は、まだ札に結んでいないので出さない。"""
-    order = [s["id"] for s in data["stages"]]
+FEATURES = "<!--STAGE-FEATURES-->"
+WORD = re.compile(r"<!--WORD-TABLE:([a-z0-9-]+)-->")
+FEATURES_URL = "developmental-stages.html#stage-features"
+
+TXT = {
+    "ja": {"stage": "段階", "notes": "詳しく — {title}の表について", "page": "「[{t}]({p}.html)」の表です。",
+           "features": '段階ごとの特徴（自分と他人・先の時間・規則や正しさ・不安とおそれ・防衛）は、'
+                       '「<a href="{u}" data-peek-remote>段階の特徴</a>」の表にまとめています。'},
+    "en": {"stage": "Stage", "notes": "More — about the table of {title}", "page": "The table on [{t}]({p}.html).",
+           "features": None},
+}
+
+
+def _row(cells):
+    for c in cells:
+        if "|" in c or "\n" in c:
+            raise ValueError(f"セルに | か改行がある：{c}")
+    return "| " + " | ".join(cells) + " |"
+
+
+def _stage_label(row, st, lang):
+    return row.get("label") or st.get(lang) or st["ja"]
+
+
+def word_table_md(wid, data):
+    """言葉の表（三列）。行ごとに、根拠にした原典の記述と推測を一対にする"""
+    w = {x["id"]: x for x in data["words"]}[wid]
+    lang = w["lang"]
     stages = {s["id"]: s for s in data["stages"]}
+    readings = {r["id"]: r for r in data["readings"]}
+    lines = [_row([TXT[lang]["stage"], w["heads"]["basis"], w["heads"]["reading"]]), "|---|---|---|"]
+    for row in w["rows"]:
+        r = readings[row["reading"]]
+        if r["word"] != wid or r["stage"] != row["stage"]:
+            raise ValueError(f"reading {r['id']} は {wid} の {row['stage']} の行のものではない")
+        where = f"{wid} の {row['stage']} の根拠"
+        lines.append(_row([_stage_label(row, stages[row["stage"]], lang),
+                           _cell_items(r["basis"], data, "", None, where), r["text"]]))
+    return "\n".join(lines)
+
+
+def _notes(w):
+    out = list(w.get("notes", []))
+    f = TXT[w["lang"]]["features"]
+    if f:
+        out.append(f.format(u=FEATURES_URL))
+    return out
+
+
+def word_md(wid, data):
+    """各ページ：表を開いて置き、特記事項はすぐ下の畳みに置く"""
+    w = {x["id"]: x for x in data["words"]}[wid]
+    out = ['<div class="tablefit ks-stack">', "", word_table_md(wid, data), "", "</div>", ""]
+    notes = _notes(w)
+    if notes:
+        out += [f"<details><summary>{TXT[w['lang']]['notes'].format(title=w['title'])}</summary>", ""]
+        for n in notes:
+            out += [n, ""]
+        out += ["</details>"]
+    return "\n".join(out)
+
+
+def features_md(data):
+    """段階の特徴の表。小窓で呼べるよう、id と data-peek-title を持つ囲みに入れる"""
+    spec = data["features"]
+    stages = {s["id"]: s for s in data["stages"]}
+    lines = [_row([c["head"] for c in spec["columns"]]), "|" + "---|" * len(spec["columns"])]
+    for row in spec["rows"]:
+        st = stages[row["stage"]]
+        cells = []
+        for c in spec["columns"]:
+            if c.get("type") == "stage":
+                cells.append(_stage_label(row, st, "ja"))
+            elif row.get(c["key"]):
+                cells.append(_cell_items(row[c["key"]], data, "", None, f"段階の特徴の {row['stage']} の {c['key']}"))
+            else:
+                cells.append(st.get("note", "—") if c["key"] == "fear" else "—")
+        lines.append(_row(cells))
+    return "\n".join([f'<div id="stage-features" data-peek-title="{spec["title"]}">', "",
+                      '<div class="tablefit ks-stack">', "", *lines, "", "</div>", "", "</div>"])
+
+
+def summary_md(data):
+    """まとめのページ：日本語の言葉の表を、言葉ごとに畳んで並べる（表と特記事項。各ページと同じ形）"""
     out = []
-    for st in data["states"]:
-        its = [it for it in data["items"] if it["aspect"] == "fear" and st["id"] in it["states"]]
-        if not its:
-            continue
-        its.sort(key=lambda it: order.index(it["stage"]))
-        rows = []
-        for sid in order:
-            ids = [it["id"] for it in its if it["stage"] == sid]
-            if ids:
-                # 見出しを付けないので、記述どうしが一つの文に読めないよう、一つずつ行を分け、頁もそれぞれに付ける
-                cell = "<br>".join(_cell_items([i], data, "", None) for i in ids)
-                rows.append(f"| {stages[sid]['ja']} | {cell} |")
-        out += [f"<details><summary>{st['ja']}</summary>", "", '<div class="tablefit cols-2">', "",
-                "| 段階 | 原典の記述 |", "|---|---|", *rows, "", "</div>", "", "</details>", ""]
-    terms = []
-    for r in data["readings"]:
-        if r.get("lang", "ja") != "ja":
-            continue  # 英語版の推測は、日本語のまとめに出さない
-        if (r["page"], r["term"]) not in terms:
-            terms.append((r["page"], r["term"]))
-    for page, term in terms:
-        rs = [r for r in data["readings"] if r["page"] == page and r["term"] == term]
-        rows = [f"| {stages[r['stage']]['ja']} | {r['ja']} |" for r in rs]
-        title = _page_title(page)
-        head = rs[0].get("title") or f"「{term}」の受け取られ方（推測）"
-        out += [f"<details><summary>{head}</summary>", "",
-                f"「[{title}]({page}.html)」の段階の表の、推測の列です。推測の文の頭に、元にした原典の記述と頁を置いています。", "",
-                '<div class="tablefit cols-2">', "", "| 段階 | 受け取られ方（推測） |", "|---|---|", *rows, "",
-                "</div>", "", "</details>", ""]
+    for w in data["words"]:
+        if w["lang"] != "ja":
+            continue  # 英語版の表は、日本語のまとめに出さない
+        out += [f"<details><summary>{w['title']}</summary>", "",
+                TXT["ja"]["page"].format(t=_page_title(w["page"]), p=w["page"]), "",
+                '<div class="tablefit ks-stack">', "", word_table_md(w["id"], data), "", "</div>", ""]
+        for n in _notes(w):
+            out += [n, ""]
+        out += ["</details>", ""]
     return "\n".join(out)
 
 
@@ -194,10 +251,13 @@ def _keep(name, text, used):
 
 def expand(md):
     """md の印を表に置き換える。戻り値は (md, 日付を取るファイルの並び)。印が無ければ空の並び。"""
-    if not MARK.search(md) and SUMMARY not in md:
+    if not MARK.search(md) and not WORD.search(md) and SUMMARY not in md and FEATURES not in md:
         return md, []
     data = json.loads(DATA.read_text(encoding="utf-8"))
     used = []
     if SUMMARY in md:
         md = md.replace(SUMMARY, _keep("summary", summary_md(data), used))
+    if FEATURES in md:
+        md = md.replace(FEATURES, _keep("stage-features", features_md(data), used))
+    md = WORD.sub(lambda m: _keep("word-" + m.group(1), word_md(m.group(1), data), used), md)
     return MARK.sub(lambda m: _keep(m.group(1), table_md(m.group(1), data), used), md), used

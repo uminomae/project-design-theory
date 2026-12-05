@@ -9,13 +9,9 @@ note: "English version of READER-psychological-safety.md (translated by Claude, 
 
 <a id="ps-stage-table"></a>The stages in the table below (Self-protective, Conformist, Expert…) are [stages of adult ego development](developmental-stages.html) (in Japanese). The same call to "raise psychological safety" may reach people as a request for different kinds of protection, depending on the stage of development of the person who hears it.
 
-<div class="tablefit">
+<!--WORD-TABLE:psychological-safety-en-->
 
-<!--STAGE-TABLE:psychological-safety-en-top-->
-
-</div>
-
-The main-fear column is what Cook-Greuter wrote for each stage. The right-hand column is not written in the research. Claude arranged it from her descriptions of each stage's defenses and of the organizations people are drawn to, and from the chapter <a href="#common-misunderstandings">Common misunderstandings</a> in Part 4. The table with each stage's defenses and the organizations people are drawn to added is in the Part 1 chapter <a href="#what-looks-threatening-changes-with-the-stage-of-development">What looks threatening changes with the stage of development</a>. Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) (checked in the text. pp.9–10, 27, 34, 39–40, 49–50, 53, 58, 71–72, 84–85)
+Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) (checked in the text. pp.9–10, 27, 34, 39–40, 49–50, 53, 58, 71–72, 84–85)
 
 <details><summary>More — what a stage is</summary>
 
@@ -90,19 +86,11 @@ This chapter also looks at stages of psychological safety: the four stages set o
 
 For the side of the person who receives the term, there are descriptions of stages of ego development. Cook-Greuter described, stage by stage, what looks most threatening (the main fear) and how people protect themselves against it (defense). For some stages she also wrote about the kinds of organization people are drawn to.
 
-As in the opening table, the right-hand column was arranged by Claude from the columns on defenses and organizations and from the chapter on common misunderstandings. Only one point, that at the Conformist stage people seek to be accepted and protected by something larger, is something Cook-Greuter wrote.
+Each stage's anxiety and fear and its defenses are listed in the table <a href="developmental-stages.html#stage-features" data-peek-remote>Stage features</a> (in Japanese). The table that infers, from these and from the descriptions of organizations, how "Let's raise psychological safety" tends to sound is <a href="#ps-stage-table">at the opening</a>.
 
-<div class="tablefit">
+Cook-Greuter also writes that how people relate to concepts such as power, time and love looks different at each stage. The inference column of the opening table applies this to psychological safety. The same call to "raise psychological safety" may reach people as a request for different kinds of protection, depending on who hears it.
 
-<!--STAGE-TABLE:psychological-safety-en-all-->
-
-</div>
-
-Cook-Greuter also writes that how people relate to concepts such as power, time and love looks different at each stage. The right-hand column applies this to psychological safety. The same call to "raise psychological safety" may reach people as a request for different kinds of protection, depending on who hears it.
-
-There are descriptions of the organizations people at each stage are drawn to, but within the range we searched we found no research confirming that organizations function well with those combinations.
-
-Stages and defenses do not line up on a single line. Cook-Greuter writes that the later the stage, the less need there is for defensive moves. She also writes that narcissistic tendencies appear at every stage. The rows of the table are arranged as differences in what looks threatening. The same table read from the side of Love-Driven Development is in the chapter of the same name in [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-stages).
+Stages and defenses do not line up on a single line. Cook-Greuter writes that the later the stage, the less need there is for defensive moves. She also writes that narcissistic tendencies appear at every stage. The rows of the stage-features table are arranged as differences in what looks threatening. The table of each stage's threats and defenses read from the side of Love-Driven Development is in the chapter of the same name in [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-stages).
 
 Sources: Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego Development*](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) (prepublication version; checked in the text) pp.9–10, 27, 34, 39–40, 49–50, 53, 58, 71–72, 84–85
 
@@ -144,13 +132,7 @@ Sources: [LeaderFactor (2021) technical report](https://www.reginfo.gov/public/d
 
 The people who make and push measures and rules are also at some stage. The table below lists, stage by stage, what looks threatening, how people protect themselves, and how they relate to rules and rightness, and from these arranges what shapes measures and rules tend to take.
 
-<div class="tablefit">
-
-<!--STAGE-TABLE:psychological-safety-en-policy-->
-
-</div>
-
-The four left-hand columns are what Cook-Greuter wrote for each stage. The right-hand column is not written in the research. Claude arranged it from the left-hand columns.
+<!--WORD-TABLE:psychological-safety-en-policy-->
 
 At the Conformist stage, rules are something to follow without question, and things are divided into right and wrong. At the Expert stage, one's own way looks like the only right way. Whichever of these stages the people pushing a measure are at, the measure can be read as tending to take the shape of a single "right answer." At the Pluralist stage the direction reverses: because every view is treated as equal, deciding tends to stall, Cook-Greuter writes.
 
