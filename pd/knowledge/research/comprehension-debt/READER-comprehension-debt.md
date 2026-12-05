@@ -218,12 +218,6 @@
 
 負債の語が両方の面を含むのは、同じ一つの約束が、株主の側には上に開いた梃子と下の床として、債権者の側には限られた利益と下に開いた損として現れるからだ、とこの図からは読めます。のちにマートンも加わった論文も、会社の貸借対照表の負債と資本を、資産から導く取り分として描いています。
 
-#### 貸す人と借りる人が同じなら、どうなるのか
-
-<a id="cd-same"></a>ここまでの図は、債権者と株主が別の人である場合です。床があるのは、届かない分を、別の人である債権者が受けるからです。
-
-同じ人が、株と、会社に貸したお金の両方を持っていたら、二本の線は足し合わされて、一本になります。株主の取り分 Max[0, V − B] と、債権者の取り分 min[V, B] を足すと、どの V でも V になるからです。損益で言えば、利息の分を除けば V −（B＋E）で、折れ目の無い斜めの線です。上に開く面も、下の床もありません。増えた分も、減った分も、全部その人のものです。負債の形が梃子と床を生むのは、損を受ける人が別にいるときだけだ、と読めます。この足し算は、図の二本の線からの算数で、このページの読みです。
-
 <details><summary>詳しく — 原典の式との照らし合わせ</summary>
 
 この読みを、マートンの式と照らしておきます。ファイナンスの語では、駄目なら会社を渡して終われる権利は、プットオプション（決まった値段で売る権利）の買いにあたります。マートンは、満期の株主の取り分 Max[0, V − B]（V は満期の会社の価値）が、コールオプション（決まった値段で買う権利）と同じ式になると示しました。同じ取り分は、V − B と Max[0, B − V] を足したものです。V − B は、会社を持ち、B を返す義務を負った形で、Max[0, B − V] は、プットの買いの取り分と同じです。のちにマートンも加わった論文は、負債を、危うさの無い負債からプットを引いたものと書き、貸した側を、このプットを売った側として書いています。借りた側をプットの買いと読むのは、この式からの算数で、このページの読みです。
@@ -239,6 +233,12 @@
 <figure class="glow-card reader-figure"><svg viewBox="0 0 360 262" xmlns="http://www.w3.org/2000/svg" role="img" style="max-width:26rem;margin:0 auto" aria-label="横軸に時間、縦軸に会社の価値 V を取った図。約束の額 B の高さに横の点線がある。今から満期 T までは色の付いた帯で、返すことを後に回し、梃子を効かせて進むあいだ。このあいだ、会社の価値はじわじわ上がり下がりする。満期 T に縦の線があり、決着が一気に来る。二つの道筋が同じ所から出て、一つは満期に B を上回って終わり、返して残りを受け取る。もう一つは B を下回って終わり、会社を全部渡す。"><defs><marker id="cd-time-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><rect x="40" y="30" width="190" height="180" fill="var(--navy)" fill-opacity="0.08"/><g fill="none" stroke="var(--mid)" stroke-width="1"><line x1="40" y1="210" x2="350" y2="210" marker-end="url(#cd-time-arrow)"/><line x1="40" y1="210" x2="40" y2="22" marker-end="url(#cd-time-arrow)"/></g><line x1="40" y1="130" x2="236" y2="130" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><line x1="230" y1="30" x2="230" y2="210" stroke="var(--ink)" stroke-width="2"/><polyline points="40,112 60,104 78,116 96,96 114,104 132,86 150,98 168,80 186,90 204,72 218,78 230,66" fill="none" stroke="var(--coral)" stroke-width="2.4"/><polyline points="40,112 58,122 76,110 94,128 112,120 130,142 148,134 166,156 184,148 202,170 216,164 230,182" fill="none" stroke="var(--navy)" stroke-width="2.4"/><circle cx="230" cy="66" r="4" fill="var(--coral)"/><circle cx="230" cy="182" r="4" fill="var(--navy)"/><g font-size="12" fill="var(--mid)"><text x="44" y="20">会社の価値 V</text><text x="34" y="134" text-anchor="end">B</text><text x="348" y="226" text-anchor="end">時間</text><text x="40" y="226" text-anchor="middle">今</text><text x="230" y="226" text-anchor="middle">満期 T</text></g><g font-size="12" fill="var(--ink)"><text x="135" y="46" text-anchor="middle">返すことを後に回し、</text><text x="135" y="60" text-anchor="middle">梃子を効かせて進むあいだ</text><text x="135" y="200" text-anchor="middle" fill="var(--mid)">会社の価値はじわじわ動く</text><text x="238" y="46">決着が一気に来る</text><text x="240" y="70" fill="var(--coral)">上回れば、返して</text><text x="240" y="84" fill="var(--coral)">残りを受け取る</text><text x="240" y="178" fill="var(--navy)">下回れば、</text><text x="240" y="192" fill="var(--navy)">会社を全部渡す</text></g><g font-size="11.5" fill="var(--mid)"><text x="16" y="250">道筋は、形を見せるための仮のもの</text></g></svg><figcaption>満期までは返さずに進み、払うか渡すかは満期の一点で決まる</figcaption></figure>
 
 </details>
+
+#### 貸す人と借りる人が同じなら、どうなるのか
+
+<a id="cd-same"></a>ここまでの図は、債権者と株主が別の人である場合です。床があるのは、届かない分を、別の人である債権者が受けるからです。
+
+同じ人が、株と、会社に貸したお金の両方を持っていたら、二本の線は足し合わされて、一本になります。株主の取り分 Max[0, V − B] と、債権者の取り分 min[V, B] を足すと、どの V でも V になるからです。損益で言えば、利息の分を除けば V −（B＋E）で、折れ目の無い斜めの線です。上に開く面も、下の床もありません。増えた分も、減った分も、全部その人のものです。負債の形が梃子と床を生むのは、損を受ける人が別にいるときだけだ、と読めます。この足し算は、図の二本の線からの算数で、このページの読みです。
 
 ### 誰から借りているのか
 
