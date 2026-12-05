@@ -94,7 +94,7 @@ i × j = k、j × i = −k
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev.html">
-<img class="reader-linkcard__thumb" src="../assets/thumbs/project-design.jpg" alt="" width="720" height="378" loading="lazy">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">欠損の章で、欠損駆動思考の体感を「虚軸に値があって、しかも、認知上は 0」とたとえています。</span><span class="reader-linkcard__url">project-design-theory/reader/love-driven-dev.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="three-and-seven.html">

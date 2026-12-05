@@ -206,13 +206,19 @@ export function createView(root, svg, radius, stages, data) {
     render();
   }
 
-  playButton.addEventListener('click', () => {
-    if (animation !== null) { stop(); return; }
+  function play() {
     revealTimeAxis();
     if (age >= endAge) setAge(0);
     playButton.textContent = '一時停止';
     animation = requestAnimationFrame(tick);
+  }
+  playButton.addEventListener('click', () => {
+    if (animation !== null) { stop(); return; }
+    play();
   });
+  // 「3Dで見る」を押して開いたときは、時間の再生から始める（動きを減らす設定では始めない。2026-12-06）
+  let playOnOpen = false;
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   range.addEventListener('input', () => {
     stop();
     revealTimeAxis();
@@ -227,6 +233,7 @@ export function createView(root, svg, radius, stages, data) {
 
   function close(error) {
     open = false;
+    playOnOpen = false;
     revision++;
     stop();
     clearLayers();
@@ -269,12 +276,17 @@ export function createView(root, svg, radius, stages, data) {
     toggleButton.setAttribute('aria-pressed', 'true');
     message('ドラッグで裏側まで自由に回転できます。');
     resize();
+    if (playOnOpen) {
+      playOnOpen = false;
+      if (!reduceMotion && animation === null) play();
+    }
   }
 
   function toggle() {
     if (open) { close(false); return; }
     if (renderer.getContext().isContextLost()) { close(true); return; }
     open = true;
+    playOnOpen = true;
     toggleButton.disabled = true;
     message('3D表示を準備しています。');
     // ウェブフォントの寸法が確定してから、現在の段階の図を写す。

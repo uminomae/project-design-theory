@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 756.5217391304349">
+  <!-- 会計の貸借対照表（左に資産 V、右に負債 B と純資産 E）。src/ui/hero-debt-figure.mjs の最初の場面。 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M402.2 605.8 L533.4 604.4 L532 143.5 L397.9 143.2 L402.2 605.8" stroke="#0f172a" stroke-opacity="0.55" stroke-width="0.7"/>
+    <path d="M398.7 617.1 L534.1 615.7 L532.6 140.5 L394.3 140.1 L398.7 617.1" stroke="#0f172a" stroke-opacity="0.55" stroke-width="0.7"/>
+    <path d="M402.2 605.8 L398.7 617.1" stroke="#0f172a" stroke-opacity="0.55" stroke-width="0.7"/>
+    <path d="M533.4 604.4 L534.1 615.7" stroke="#0f172a" stroke-opacity="0.55" stroke-width="0.7"/>
+    <path d="M532 143.5 L532.6 140.5" stroke="#0f172a" stroke-opacity="0.55" stroke-width="0.7"/>
+    <path d="M397.9 143.2 L394.3 140.1" stroke="#0f172a" stroke-opacity="0.55" stroke-width="0.7"/>
+    <path d="M533 474.7 L664.1 473.8 L665.1 143.9 L532 143.5 L533 474.7" stroke="#0f172a" stroke-opacity="0.6" stroke-width="0.7"/>
+    <path d="M533.7 482 L668.8 481.1 L669.9 140.9 L532.6 140.5 L533.7 482" stroke="#0f172a" stroke-opacity="0.6" stroke-width="0.7"/>
+    <path d="M533 474.7 L533.7 482" stroke="#0f172a" stroke-opacity="0.6" stroke-width="0.7"/>
+    <path d="M664.1 473.8 L668.8 481.1" stroke="#0f172a" stroke-opacity="0.6" stroke-width="0.7"/>
+    <path d="M665.1 143.9 L669.9 140.9" stroke="#0f172a" stroke-opacity="0.6" stroke-width="0.7"/>
+    <path d="M532 143.5 L532.6 140.5" stroke="#0f172a" stroke-opacity="0.6" stroke-width="0.7"/>
+    <path d="M533.4 604.4 L663.7 603 L664.1 473.8 L533 474.7 L533.4 604.4" stroke="#0f172a" stroke-opacity="0.6" stroke-width="0.7"/>
+    <path d="M534.1 615.7 L668.4 614.2 L668.8 481.1 L533.7 482 L534.1 615.7" stroke="#0f172a" stroke-opacity="0.6" stroke-width="0.7"/>
+    <path d="M533.4 604.4 L534.1 615.7" stroke="#0f172a" stroke-opacity="0.6" stroke-width="0.7"/>
+    <path d="M663.7 603 L668.4 614.2" stroke="#0f172a" stroke-opacity="0.6" stroke-width="0.7"/>
+    <path d="M664.1 473.8 L668.8 481.1" stroke="#0f172a" stroke-opacity="0.6" stroke-width="0.7"/>
+    <path d="M533 474.7 L533.7 482" stroke="#0f172a" stroke-opacity="0.6" stroke-width="0.7"/>
+  </g>
+</svg>

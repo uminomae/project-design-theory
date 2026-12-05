@@ -1,0 +1,57 @@
+/* 理解負債の読み物の、会計と金融でいう負債の図の「3Dで見る」（src/cd-debt-figure.js・src/cd-debt-3d.js） */
+.cdd-bar { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 8px; margin-bottom: 8px; }
+.cdd-bar .cdd-bar__status { margin: 0; font-size: 13px; color: var(--mid); }
+.cdd-bar button, .cdd button {
+    font: inherit; font-size: 14px; min-height: 44px; padding: 6px 12px; border-radius: 8px;
+    border: 1px solid var(--navy); background: var(--white); color: var(--navy); cursor: pointer;
+}
+.cdd-bar button[aria-pressed="true"], .cdd button[aria-pressed="true"] { background: var(--navy); color: var(--white); }
+.cdd-bar button:disabled { cursor: wait; opacity: .6; }
+.cdd-bar button:focus-visible, .cdd button:focus-visible, .cdd input:focus-visible { outline: 2px solid var(--coral); outline-offset: 2px; }
+
+.cdd {
+    --cdd-ink: var(--ink); --cdd-mid: var(--mid); --cdd-cred: var(--navy); --cdd-debt: var(--coral);
+    --cdd-v: #8a6a00; --cdd-both: #6b3fa0;
+    text-align: start; font-size: 14px; line-height: 1.7;
+}
+.cdd[hidden] { display: none; }
+.cdd__stage { position: relative; height: clamp(340px, 56vh, 540px); border: 1px solid var(--glass-border-faint, rgba(0,0,0,.15)); border-radius: 10px; overflow: hidden; background: var(--white); }
+.cdd__stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y; cursor: grab; }
+.cdd__stage canvas:active { cursor: grabbing; }
+.cdd__lab { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.cdd__lb {
+    position: absolute; left: 0; top: 0; font-size: 12.5px; line-height: 1.3; color: var(--cdd-ink); white-space: nowrap;
+    text-shadow: 0 0 3px var(--white), 0 0 3px var(--white), 0 0 2px var(--white);
+}
+.cdd__lb.m { color: var(--cdd-mid); }
+.cdd__lb.t { font-size: 15px; font-weight: 700; }
+.cdd__lb.n { color: var(--cdd-cred); font-weight: 700; }
+.cdd__lb.c { color: var(--cdd-debt); font-weight: 700; }
+.cdd__lb.v { color: var(--cdd-v); font-weight: 700; }
+.cdd__lb.z { font-weight: 700; }
+.cdd__lb.z.on { color: var(--cdd-debt); }
+.cdd__lb.p, .cdd__lb.n.p, .cdd__lb.c.p { color: var(--cdd-both); font-weight: 700; }
+.cdd .cdd__hint { margin: 4px 0 0; font-size: 12.5px; color: var(--mid); }
+.cdd__steps, .cdd__views, .cdd__row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; }
+.cdd__steps button { flex: 1 1 auto; }
+.cdd__cap { margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: var(--glass-bg-medium, rgba(255,255,255,.75)); }
+.cdd__cap b { display: block; margin-bottom: 4px; }
+.cdd__vbox { transition: opacity .2s; }
+.cdd__vbox.is-dim { opacity: .45; }
+.cdd__row input[type="range"] { flex: 1 1 10rem; accent-color: var(--coral); height: 44px; }
+.cdd__vv { font-weight: 700; color: var(--cdd-v); min-width: 5.5em; }
+.cdd__read { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 8px; font-size: 13px; }
+.cdd__read div { border: 1px solid var(--glass-border-faint, rgba(0,0,0,.15)); border-radius: 8px; padding: 6px 8px; background: var(--white); }
+.cdd__read b { display: block; }
+.cdd__read .n { border-color: var(--cdd-cred); } .cdd__read .n b { color: var(--cdd-cred); }
+.cdd__read .c { border-color: var(--cdd-debt); } .cdd__read .c b { color: var(--cdd-debt); }
+.cdd .cdd__who { margin: 8px 0 0; padding: 8px 10px; border-radius: 8px; font-weight: 700; font-size: 14px; line-height: 1.6; background: var(--white); border: 1px solid var(--glass-border-faint, rgba(0,0,0,.15)); }
+.cdd__who .n { color: var(--cdd-cred); } .cdd__who .c { color: var(--cdd-debt); }
+.cdd .cdd__note { margin: 6px 0 0; font-size: 12.5px; line-height: 1.6; color: var(--mid); }
+.cdd.is-merged .cdd__read div, .cdd.is-merged .cdd__who { border-color: var(--cdd-both); }
+.cdd.is-merged .cdd__read b, .cdd.is-merged .cdd__who { color: var(--cdd-both); }
+@media (max-width: 600px) {
+    .cdd__read { grid-template-columns: 1fr; }
+    .cdd__stage { height: clamp(300px, 96vw, 400px); }
+    .cdd__lb { font-size: 11px; }
+}
