@@ -304,8 +304,8 @@ def summary_md(data):
     """まとめのページ：日本語の言葉の表を、言葉ごとに畳んで並べる（表と特記事項。各ページと同じ形）"""
     out = []
     for w in data["words"]:
-        if w["lang"] != "ja":
-            continue  # 英語版の表は、日本語のまとめに出さない
+        if w["lang"] != "ja" or w.get("summary") is False:
+            continue  # 英語版の表と、言葉でない表（進め方の部品の組み方。summary: false）は、まとめに出さない
         out += [f"<details><summary>{w['title']}</summary>", "",
                 f'<div id="msw-word-{w["id"]}" data-peek-title="{w["title"]}">', "",
                 TXT["ja"]["page"].format(t=_page_title(w["page"]), p=w["page"]), ""]

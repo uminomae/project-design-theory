@@ -457,6 +457,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 管理手法のデザインの一つめのモジュール。部品の表は mind-state-words.json の words（ms-*。summary: false）から差し込む
+        ROOT / "knowledge/research/flow-patterns/READER-method-stages.md",
+        ROOT / "scripts/reader-method-stages-template.html",
+        ROOT / "reader/method-stages.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/ai-society/READER-ai-society.md",
         ROOT / "scripts/reader-ai-society-template.html",
         ROOT / "reader/ai-society.html",

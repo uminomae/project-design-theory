@@ -2585,6 +2585,508 @@
           "un-oth-1"
         ]
       }
+    },
+    {
+      "id": "ms-kugiri-self-protective",
+      "word": "ms-kugiri",
+      "stage": "self-protective",
+      "text": "その日か数日で一区切りにし、一つの区切りに具体的なすることを一つ置く。結果がその場で見える長さにする",
+      "basis": {
+        "items": [
+          "tm-sp",
+          "tm-sp-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-conformist",
+      "word": "ms-kugiri",
+      "stage": "conformist",
+      "text": "日や週の決まった周期を、毎回同じ形でくり返す。区切りの形を変えるときは、前もって知らせる",
+      "basis": {
+        "items": [
+          "tm-conf",
+          "tm-conf-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-expert",
+      "word": "ms-kugiri",
+      "stage": "expert",
+      "text": "作業のまとまりごとに区切り、腕を振るえるだけの長さを取る。前の区切りの実績から、次の区切りを見込む",
+      "basis": {
+        "items": [
+          "tm-ex",
+          "ex-eff"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-achiever",
+      "word": "ms-kugiri",
+      "stage": "achiever",
+      "text": "長い目標と、月から四半期ほどの節目を重ねる。節目ごとに成果を測る",
+      "basis": {
+        "items": [
+          "tm-ach",
+          "tm-ach-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-pluralist",
+      "word": "ms-kugiri",
+      "stage": "pluralist",
+      "text": "一〜四週ほどの短いくり返しにする。区切りの終わりを、成果の確かめと、過程と関係の見直しの両方の場にする",
+      "basis": {
+        "items": [
+          "tm-pl",
+          "pl-process"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-strategist",
+      "word": "ms-kugiri",
+      "stage": "strategist",
+      "text": "部分ごとに区切りを変えてよい。長い目的と短い試しを重ね、どの部分をどの長さで回すかを、状況で選ぶ",
+      "basis": {
+        "items": [
+          "st-history",
+          "tm-st"
+        ]
+      }
+    },
+    {
+      "id": "ms-kugiri-construct-aware",
+      "word": "ms-kugiri",
+      "stage": "construct-aware",
+      "text": "区切りを先に決めない部分を許し、育ち方を見て区切る",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-seeds"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-self-protective",
+      "word": "ms-keikaku",
+      "stage": "self-protective",
+      "text": "先の計画は率いる人が持ち、メンバーには次の一つを渡す。起きるかもしれないことへの備えも率いる人が持ち、メンバーには「こうなったら、こうする」を短く渡す",
+      "basis": {
+        "items": [
+          "tm-sp-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-conformist",
+      "word": "ms-keikaku",
+      "stage": "conformist",
+      "text": "先に型と手順を示し、全員に同じ計画を配る。変わるかもしれない所は、変わったときの手順と一緒に渡す。不確かさをそのまま渡すと、手順の無い不安として受け取られるかもしれない",
+      "basis": {
+        "items": [
+          "conf-instr",
+          "conf-uncert"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-expert",
+      "word": "ms-keikaku",
+      "stage": "expert",
+      "text": "分かる人が調べて計画する。一つのやり方に固まりやすいので、前提を書き出して疑える形にし、代わりの案を一つは並べる決まりを置く",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-eff"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-achiever",
+      "word": "ms-keikaku",
+      "stage": "achiever",
+      "text": "目標と期限から逆算する計画が合う。見通しを高く見積もりやすいので、外れることを前提にした仕組み（危険の一覧・余裕・見直しの日）を計画の中に組み込む",
+      "basis": {
+        "items": [
+          "tm-ach-2",
+          "ach-control",
+          "tm-ach-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-pluralist",
+      "word": "ms-keikaku",
+      "stage": "pluralist",
+      "text": "先は分からないものとして、小さく試す計画にする。試しの結果で向きを変えるかどうかの基準を、試す前に決めておく",
+      "basis": {
+        "items": [
+          "tm-pl",
+          "pl-rules-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-strategist",
+      "word": "ms-keikaku",
+      "stage": "strategist",
+      "text": "部分ごとに型を選んで組み合わせ、計画を組み替える時点を計画の中に置く",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-paradox"
+        ]
+      }
+    },
+    {
+      "id": "ms-keikaku-construct-aware",
+      "word": "ms-keikaku",
+      "stage": "construct-aware",
+      "text": "計画は、要るときに使う仮の筋として持つ。手元にあるものから始め、失ってよい分を先に決める",
+      "basis": {
+        "items": [
+          "ca-uncert",
+          "ca-seeds"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-self-protective",
+      "word": "ms-kimari",
+      "stage": "self-protective",
+      "text": "決まりは少なく、はっきり示す。守ったときに得られることと、破ったときに起きることを、前もって全員に同じに示す。人によって例外を作らない",
+      "basis": {
+        "items": [
+          "sp-rules",
+          "sp-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-conformist",
+      "word": "ms-kimari",
+      "stage": "conformist",
+      "text": "決まりは文書にし、全員に同じに示す。例外の扱いも先に書く。ほかのチームと決まりが違うときは、正しさの違いでなく、置かれた場の違いとして示す",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-rules-2",
+          "conf-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-expert",
+      "word": "ms-kimari",
+      "stage": "expert",
+      "text": "決まりは質の基準として示し、手順は専門の人が磨ける余地を残す。専門の違う人どうしの衝突は、どちらが正しいかでなく、何を満たせばよいか（受け入れの条件）で決める",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-right"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-achiever",
+      "word": "ms-kimari",
+      "stage": "achiever",
+      "text": "決まりは目的と一緒に示し、変えるときの手順（誰が・何を理由に・誰に知らせるか）を決まりの中に書く",
+      "basis": {
+        "items": [
+          "ach-rules"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-pluralist",
+      "word": "ms-kimari",
+      "stage": "pluralist",
+      "text": "決まりは皆で作り、変えられるものとして示す。そのうえで、変えるまでは守る、という一点だけは固くする",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-box"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-strategist",
+      "word": "ms-kimari",
+      "stage": "strategist",
+      "text": "進めながら決まりそのものを仕立て直し、決まりごとに、何の考えから来たかを添える",
+      "basis": {
+        "items": [
+          "st-rules"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimari-construct-aware",
+      "word": "ms-kimari",
+      "stage": "construct-aware",
+      "text": "決まりの良し悪しを決める物差しごと見直す余地を置く。ほかの段階の人が多い集まりでは、この見直しを全員に求めない",
+      "basis": {
+        "items": [
+          "ca-rules"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-self-protective",
+      "word": "ms-kimekata",
+      "stage": "self-protective",
+      "text": "決める人をはっきりさせ、決めた理由と、各人の取り分がどう決まったかを見せる。見えない所で決まる形を作らない",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-conformist",
+      "word": "ms-kimekata",
+      "stage": "conformist",
+      "text": "上から、はっきり決める。合意で決める形は、反対を言わない合意になりやすいので、決める前に、心配と反対を出す時間を決まりとして置く",
+      "basis": {
+        "items": [
+          "conf-org",
+          "conf-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-expert",
+      "word": "ms-kimekata",
+      "stage": "expert",
+      "text": "範囲を切って任せる。範囲の中は本人が決め、範囲をまたぐ決めは、基準を先に合意してから行う",
+      "basis": {
+        "items": [
+          "ex-oth-1",
+          "ex-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-achiever",
+      "word": "ms-kimekata",
+      "stage": "achiever",
+      "text": "目標と成果で任せ、やり方は本人に任せる",
+      "basis": {
+        "items": [
+          "ach-oth-4",
+          "ach-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-pluralist",
+      "word": "ms-kimekata",
+      "stage": "pluralist",
+      "text": "声を集める場を作る。同時に、決め方そのもの（期限・誰が最後に決めるか・合意できないときの手順）を、中身を話す前に決めておく",
+      "basis": {
+        "items": [
+          "pl-text",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-strategist",
+      "word": "ms-kimekata",
+      "stage": "strategist",
+      "text": "状況で決め方を変え、決める所と任せる所を見極める。任せた人が自分の型に沿わないときの苛立ちが、上から決める形に戻していないかを見る",
+      "basis": {
+        "items": [
+          "st-oth-7",
+          "st-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-kimekata-construct-aware",
+      "word": "ms-kimekata",
+      "stage": "construct-aware",
+      "text": "要る所で、要る人が決める。決め方を一つにそろえない",
+      "basis": {
+        "items": [
+          "ca-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-self-protective",
+      "word": "ms-fuan",
+      "stage": "self-protective",
+      "text": "取り分・順番・評価の基準を開いておき、公正さを目に見える形にする。失敗を振り返るときは、誰のせいかでなく、何が起きたかの事実から入る",
+      "basis": {
+        "items": [
+          "sp-main",
+          "sp-preocc",
+          "sp-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-conformist",
+      "word": "ms-fuan",
+      "stage": "conformist",
+      "text": "全員に役割と居場所を示し、外れる人を作らない。評価は一人を晒す形より、集まりの中で認める形にする",
+      "basis": {
+        "items": [
+          "conf-main",
+          "conf-main-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-expert",
+      "word": "ms-fuan",
+      "stage": "expert",
+      "text": "批判は人でなく、成果物と手順に向ける形を決まりにする。腕を認める場を置く",
+      "basis": {
+        "items": [
+          "ex-main",
+          "ex-oth-2",
+          "ex-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-achiever",
+      "word": "ms-fuan",
+      "stage": "achiever",
+      "text": "測れる進みを見せる。前進だけを数えると行き詰まりを隠しうるので、止まる・戻る・やめる判断も成果として数える物差しを置く",
+      "basis": {
+        "items": [
+          "ach-dep",
+          "ach-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-pluralist",
+      "word": "ms-fuan",
+      "stage": "pluralist",
+      "text": "競争の物差しだけで測らず、型に縛りすぎない余地を残す。皮肉が増えたら、寄る辺の無さのしるしとして見て、目的を言い直す",
+      "basis": {
+        "items": [
+          "pl-dep-a",
+          "pl-dep-b",
+          "pl-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-strategist",
+      "word": "ms-fuan",
+      "stage": "strategist",
+      "text": "目的と大事にしている考えを共有し、その人の可能性が生きる役を置く",
+      "basis": {
+        "items": [
+          "st-main",
+          "st-main-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-fuan-construct-aware",
+      "word": "ms-fuan",
+      "stage": "construct-aware",
+      "text": "その複雑さのまま聞く人を置く。説明を短く整えることを求めすぎない",
+      "basis": {
+        "items": [
+          "ca-main",
+          "ca-main-3"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-self-protective",
+      "word": "ms-furikaeri",
+      "stage": "self-protective",
+      "text": "気持ちを問うより、結果を見せて次の一つを決める、短い形にする",
+      "basis": {
+        "items": [
+          "sp-emo-1",
+          "sp-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-conformist",
+      "word": "ms-furikaeri",
+      "stage": "conformist",
+      "text": "「問題はありますか」と聞いても出にくいので、問題を事実（数・起きたこと）で出す型を使う。問題は人でなく手順の問題として扱う",
+      "basis": {
+        "items": [
+          "conf-emo-1",
+          "conf-def"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-expert",
+      "word": "ms-furikaeri",
+      "stage": "expert",
+      "text": "手順と質の見直しとして行う。気持ちを求める形は、理屈で閉じられやすい",
+      "basis": {
+        "items": [
+          "exp-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-achiever",
+      "word": "ms-furikaeri",
+      "stage": "achiever",
+      "text": "節目で測って見直し、次の目標へ向き直る。気持ちと動機も振り返りに入れられる",
+      "basis": {
+        "items": [
+          "ach-emo-1",
+          "tm-ach-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-pluralist",
+      "word": "ms-furikaeri",
+      "stage": "pluralist",
+      "text": "気持ちと考えを出し合う振り返りにする。終わりに、次に何を変えるかを一つ決める出口を置く",
+      "basis": {
+        "items": [
+          "plu-emo-1",
+          "plu-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-strategist",
+      "word": "ms-furikaeri",
+      "stage": "strategist",
+      "text": "進め方そのものを直す振り返りにし、批判する役を決まりとして置く",
+      "basis": {
+        "items": [
+          "str-emo-1",
+          "st-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "ms-furikaeri-construct-aware",
+      "word": "ms-furikaeri",
+      "stage": "construct-aware",
+      "text": "何が育ったかを見て、結論を急がない",
+      "basis": {
+        "items": [
+          "ca-emo-2"
+        ]
+      }
     }
   ],
   "tables": {
@@ -3824,6 +4326,258 @@
         {
           "stage": "unitive",
           "reading": "emotion-unitive"
+        }
+      ]
+    },
+    {
+      "id": "ms-kugiri",
+      "page": "method-stages",
+      "lang": "ja",
+      "summary": false,
+      "title": "区切りの長さの組み方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "組み方（このページの読み）"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "ms-kugiri-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-kugiri-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-kugiri-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-kugiri-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-kugiri-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-kugiri-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-kugiri-construct-aware"
+        }
+      ]
+    },
+    {
+      "id": "ms-keikaku",
+      "page": "method-stages",
+      "lang": "ja",
+      "summary": false,
+      "title": "計画の置き方の組み方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "組み方（このページの読み）"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "ms-keikaku-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-keikaku-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-keikaku-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-keikaku-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-keikaku-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-keikaku-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-keikaku-construct-aware"
+        }
+      ]
+    },
+    {
+      "id": "ms-kimari",
+      "page": "method-stages",
+      "lang": "ja",
+      "summary": false,
+      "title": "決まりの示し方の組み方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "組み方（このページの読み）"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "ms-kimari-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-kimari-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-kimari-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-kimari-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-kimari-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-kimari-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-kimari-construct-aware"
+        }
+      ]
+    },
+    {
+      "id": "ms-kimekata",
+      "page": "method-stages",
+      "lang": "ja",
+      "summary": false,
+      "title": "決め方の組み方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "組み方（このページの読み）"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "ms-kimekata-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-kimekata-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-kimekata-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-kimekata-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-kimekata-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-kimekata-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-kimekata-construct-aware"
+        }
+      ]
+    },
+    {
+      "id": "ms-fuan",
+      "page": "method-stages",
+      "lang": "ja",
+      "summary": false,
+      "title": "不安への手当ての組み方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "組み方（このページの読み）"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "ms-fuan-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-fuan-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-fuan-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-fuan-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-fuan-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-fuan-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-fuan-construct-aware"
+        }
+      ]
+    },
+    {
+      "id": "ms-furikaeri",
+      "page": "method-stages",
+      "lang": "ja",
+      "summary": false,
+      "title": "振り返りの組み方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "組み方（このページの読み）"
+      },
+      "notes": [],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "ms-furikaeri-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ms-furikaeri-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ms-furikaeri-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ms-furikaeri-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ms-furikaeri-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ms-furikaeri-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ms-furikaeri-construct-aware"
         }
       ]
     }
