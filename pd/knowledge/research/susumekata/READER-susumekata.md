@@ -881,11 +881,11 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 **キーガンの「大人のカリキュラム」も対象**<br>pjdhiro は、ここに一つの仮説を置いています。経営学が対象にしてきた世界が人に求めるものと、発達心理学者のキーガンが「大人のカリキュラム」と表現した領域が求めるものとは、違いがあるように見える、という仮説です。キーガンは、現代の西洋の文化を一つの学校に見立て、親になること、パートナーであること、働くこと、多様になる社会で生きることを、そこで大人のほとんどが同時に取っている科目にたとえ、大人の生活の隠れたカリキュラムと呼びました。そのカリキュラムは、周りの価値と期待から少し距離をとることを人に求めていて、それを修めるには、周りの価値と期待に形づくられる心から、自分の信念の体系で選び取る心へ移ることが要る、とキーガンは書いています（ここで言う違いは、上下の優劣ではありません。「[発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。
 
-プロジェクトデザインは、この二つの領域を対象にする、または二つを橋渡しするような領域なのかもしれない、と pjdhiro は見ています。キーガンの見方とプロジェクトの関わりは、「[理解負債は、昔からあったのか](comprehension-debt.html#cd-kegan)」で詳しく見ています。
+プロジェクトデザインは、この二つの領域を対象にする、または二つを橋渡しするような領域なのかもしれない、と pjdhiro は見ています。キーガンの見方とプロジェクトの関わりは、「[昔から積もった理解負債は、AI で清算されるのか](comprehension-debt.html#cd-kegan)」で詳しく見ています。
 
 <details><summary>出典</summary>
 
-出典：Kegan (2000)「What "form" transforms? A constructive-developmental approach to transformative learning」Mezirow and Associates『Learning as Transformation: Critical Perspectives on a Theory in Progress』Jossey-Bass（Illeris 編『Contemporary Theories of Learning: Learning theorists … in their own words』Routledge, 2009 の第 3 章への再録で確認。再録は、編者の言う少し短くした版。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)。隠れたカリキュラムは再録の p.40、書き込まれる心から書き込む心へは p.46、思春期と現代の大人のカリキュラムは p.49。照合は「[理解負債は、昔からあったのか](comprehension-debt.html#cd-kegan)」の出典による）。
+出典：Kegan (2000)「What "form" transforms? A constructive-developmental approach to transformative learning」Mezirow and Associates『Learning as Transformation: Critical Perspectives on a Theory in Progress』Jossey-Bass（Illeris 編『Contemporary Theories of Learning: Learning theorists … in their own words』Routledge, 2009 の第 3 章への再録で確認。再録は、編者の言う少し短くした版。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)。隠れたカリキュラムは再録の p.40、書き込まれる心から書き込む心へは p.46、思春期と現代の大人のカリキュラムは p.49。照合は「[昔から積もった理解負債は、AI で清算されるのか](comprehension-debt.html#cd-kegan)」の出典による）。
 
 </details>
 
