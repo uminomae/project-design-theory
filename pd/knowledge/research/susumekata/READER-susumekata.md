@@ -47,7 +47,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトデザインとは何で、学問のどこに位置づけられるのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-プロジェクトデザインは、プロジェクトを構想し、設計し、実行するだけでなく、その進め方そのものも構想し、設計する営みです。この概論が扱うデザインは、何をつくり、どう進めるかを構想し、先々まで配慮して設計する働きです。色や形などの意匠は、この探究の対象にしていません。プロジェクト・プロジェクトマネジメント・計画・デザインの語は、論者ごとに重心が違うので、このページは、定義に共通する所から、それぞれを一旦定義しています。教科書は、こうした定義と、入力と処理と出力をつないで作業を組む情報処理を、充実して扱ってきた、と pjdhiro は見ています。けれども、言葉は、定義をそろえてもすれ違います。人には、もう一つ、感情の処理系がある、とも pjdhiro は見ています。人は、失いたくないものを守る形で言葉を受け取るのかもしれません。このページは、そう読んで、同じ言葉が発達の段階ごとにどう聞こえうるかを表にし、終わりに、このサイトのどこに何があるかを案内しています。プロジェクトマネジメントには、予測型や適応型のような進め方を場面に合わせて選び、仕立てる段があります。プロジェクトデザインは、この段をデザインの問題として広げ、心理学が示してきた見積もりの甘さや外れたときの振る舞いのくせも視野に入れて、経営学・構想や設計を扱うデザインの研究・心理学の間に立ちます。このサイトは、この営みを Doing（やること）・Being（起きていること）・Falling（引かれてなってしまうこと）の三つの視点で見ています。
+プロジェクトデザインは、プロジェクトを構想し、設計し、実行するだけでなく、その進め方そのものも構想し、設計する営みです。この概論が扱うデザインは、何をつくり、どう進めるかを構想し、先々まで配慮して設計する働きです。色や形などの意匠は、この探究の対象にしていません。プロジェクト・プロジェクトマネジメント・計画・デザインの語は、論者ごとに重心が違うので、このページは、定義に共通する所から、それぞれを一旦定義しています。教科書は、こうした定義と、入力と処理と出力をつないで作業を組む情報処理を、充実して扱ってきた、と pjdhiro は見ています。けれども、言葉は、定義をそろえてもすれ違います。人には、もう一つ、感情の処理系がある、とも pjdhiro は見ています。人は、失いたくないものを守る形で言葉を受け取るのかもしれません。このページは、そう読んで、同じ言葉が発達の段階ごとにどう聞こえうるかを表にし、終わりに、このサイトのどこに何があるかを案内しています。プロジェクトマネジメントも、予測型や適応型のような進め方を場面に合わせて選び、仕立てる、と書いています。進め方を作り直していく点で、プロジェクトデザインの主張はそれと同じです。プロジェクトデザインは、プロジェクトがうまくいくために問題になることを、どれも扱う対象と見ます。心理学が示してきた見積もりの甘さや、外れたときの振る舞いのくせも視野に入れて、経営学・構想や設計を扱うデザインの研究・心理学の間に立ちます。このサイトは、この営みを Doing（やること）・Being（起きていること）・Falling（引かれてなってしまうこと）の三つの視点で見ています。
 </div>
 
 <div class="reader-lead" id="ps-definitions"><span class="reader-lead__label">一旦の定義</span>
@@ -96,7 +96,9 @@
 
 一つめのプロジェクト自体は、プロジェクトマネジメントが扱ってきた所に重なります。二つめの進め方も、プロジェクトマネジメントの中で扱われています。PMI は、どのプロジェクトも、固有の必要に合わせて進め方を仕立てる（tailor）必要がある、と書いています（[PMI「What is Project Management?」](https://web.archive.org/web/20261030212850/https://www.pmi.org/about/what-is-project-management)）。
 
-プロジェクトデザインは、この仕立てを、デザインの問題として広げます。進め方そのものを、構想し、進めながら作り直していく対象として見ます。
+PMI は、適応型の進め方を、変化を過程の自然な一部として受け入れるもの、とも書いています（同じ頁）。進め方を事情に合わせて選び、進めながら作り直していく、という点で、プロジェクトデザインの主張は PMI と同じです。
+
+そのうえで、プロジェクトデザインは、プロジェクトがうまくいくために問題になることを、どれも扱う対象と見ます。教科書が詳しく扱ってきたのは、作業を組む情報処理だ、と pjdhiro は見ています。定義をそろえても話が通じないことも、その対象に入ります。
 
 </details>
 
@@ -124,7 +126,7 @@
 
 <a id="ps-prior"></a>「プロジェクトデザイン」の語や、近い考え方は、学問の区分の外、国際協力・大学の教育・実務の標準でも使われてきました。
 
-使われ方を並べると、どれも、実行の前や途中で、プロジェクトの形を組み立てることに関わっています。PDM は計画をまとめた表、欧州委員会は事業の周期の一つの段、金沢工業大学は教育の科目、ISO は手引きと、指すものの種類は違います。違いは、何を組み立てるかです。PDM と欧州委員会は計画の中身を、金沢工業大学は問題の発見から解決までの過程を、P2M はプロジェクトどうしの組み合わせを組み立てます。ISO と PMBOK ガイド第 7 版は、進め方そのものを場面に合わせて選び、組み立てる側に立っています。このサイトは、その両方を対象にしています。ぶつかりやすいのは、設計を、実行の前に終える一つの段として見るか、進めながら作り直していくものとして見るか、の所です。
+使われ方を並べると、どれも、実行の前や途中で、プロジェクトの形を組み立てることに関わっています。PDM は計画をまとめた表、欧州委員会は事業の周期の一つの段、金沢工業大学は教育の科目、ISO は手引きと、指すものの種類は違います。違いは、何を組み立てるかです。PDM は計画の中身を、欧州委員会は計画の中身と、管理の仕方を、金沢工業大学は問題の発見から解決までの過程を、P2M はプロジェクトどうしの組み合わせを組み立てます。ISO と PMBOK ガイド第 7 版は、進め方そのものを場面に合わせて選び、組み立てる側に立っています。このサイトは、その両方を対象にしています。ぶつかりやすいのは、設計を、実行の前に終える一つの段として見るか、進めながら作り直していくものとして見るか、の所です。
 
 <details><summary>「プロジェクトデザイン」の語の使われ方（原文と出典）</summary>
 
@@ -134,11 +136,11 @@ JICA は、1994 年に PCM（プロジェクト・サイクル・マネジメン
 
 出典：JICA 国際協力総合研修所『事業マネジメントハンドブック』（2007 年 12 月。[JICA の公開 PDF](https://openjicareport.jica.go.jp/pdf/11882206_07.pdf) の参考資料 3「PCM 手法の考え方」で本文を確認。1994 年の導入と PCM の全体の構成は p.146、PDM が「プロジェクト計画の概要表」で日本独自の通称であることは p.151 と脚注 7。奥付に、統一的な公式見解ではないと断りがある）／JICA 評価部『JICA 事業評価ハンドブック（Ver.2.0）』（2021 年 3 月。[JICA の公開 PDF](https://www.jica.go.jp/activities/evaluation/guideline/ku57pq00001pln38-att/handbook_ver.02.pdf) pp.11–12。PDM はログフレームの一種、表 1-4 の構成）。
 
-<p class="ps-def-head"><strong>欧州委員会（2004）</strong>：援助の事業の周期のうち、形成の段の仕事を、詳しいプロジェクトの設計（project design）を用意することとする。</p>
+<p class="ps-def-head"><strong>欧州委員会（2004）</strong>：援助の事業の周期のうち、形成の段の仕事を、詳しいプロジェクトの設計（project design）を用意することとする。設計には、管理と調整の取り決め、モニタリング・評価・監査の取り決めまでを入れる。</p>
 
-欧州委員会の PCM の指針は、事業の周期を、方針の決定・案件の発掘・形成・実施・評価と監査の五つの段に分けています。土台のログフレームの手法は、1960 年代の終わりに、米国国際開発庁の計画と評価をよくするために作られた、と同じ指針は書いています。
+欧州委員会の PCM の指針は、事業の周期を、方針の決定・案件の発掘・形成・実施・評価と監査の五つの段に分けています。形成の段で用意する詳しい設計には、資金の計画・費用と便益の分析・リスクの管理と並んで、管理と調整の取り決めと、モニタリング・評価・監査の取り決めが入ります。形成の段の質の基準も、調整と管理と資金の取り決めがはっきりしていること、モニタリングと評価の仕組みがはっきりしていて実際に使えることを挙げています。土台のログフレームの手法は、1960 年代の終わりに、米国国際開発庁の計画と評価をよくするために作られた、と同じ指針は書いています。
 
-出典：European Commission, EuropeAid (2004) *Project Cycle Management Guidelines*, Aid Delivery Methods Vol.1（[Wayback の記録](https://web.archive.org/web/20090205064041/http://ec.europa.eu:80/europeaid/multimedia/publications/documents/tools/europeaid_adm_pcm_guidelines_2004_en.pdf)で本文を確認。五つの段は p.16、形成の段の "Prepare a detailed project design" は p.33、ログフレームの手法の起こりは p.57）。
+出典：European Commission, EuropeAid (2004) *Project Cycle Management Guidelines*, Aid Delivery Methods Vol.1（[Wayback の記録](https://web.archive.org/web/20090205064041/http://ec.europa.eu:80/europeaid/multimedia/publications/documents/tools/europeaid_adm_pcm_guidelines_2004_en.pdf)で本文を確認。五つの段は p.16、形成の段の "Prepare a detailed project design, including the management and coordination arrangements" は p.33、形成の段の質の基準は p.36、ログフレームの手法の起こりは p.57）。
 
 <p class="ps-def-head"><strong>金沢工業大学</strong>：問題の発見から解決にいたる過程と方法をチームで実践する、全学生の必修の科目を、プロジェクトデザインと呼ぶ。</p>
 
@@ -252,11 +254,13 @@ APM（Association for Project Management）は、英国のプロジェクトの�
 
 出典：APM「What is project management?」（[APM の公式の頁](https://www.apm.org.uk/resources/what-is-project-management/#:~:text=A%20project%20is%20a%20unique)で本文を確認。2026-11-29 に開いた）。
 
-<p class="ps-def-head"><strong>AXELOS（PRINCE2）</strong>：意図したベネフィット（価値）の達成につながる、決まった成果を生み出すために存在する、一時的な事業。</p>
+<p class="ps-def-head"><strong>AXELOS の解説の頁</strong>：意図したベネフィット（価値）の達成につながる、決まった成果を生み出すために存在する、一時的な事業。</p>
 
 AXELOS は、プロジェクトマネジメントの手法 PRINCE2 の資格を扱う会社です。原文は "A project is a temporary venture that exists to produce a defined outcome that leads to the achievement of intended benefits (value)." です。
 
-出典：AXELOS「What is Project Management?」（[Wayback の 2024-02-22 の記録](https://web.archive.org/web/20240222021124/https://www.axelos.com/certifications/prince2/what-is-project-management#:~:text=A%20project%20is%20a%20temporary)で本文を確認）。
+これは、AXELOS が PRINCE2 の資格を案内する解説の頁の定義です。手法の本体の側では、AXELOS の PRINCE2（2017 年版）の用語集が、プロジェクトを、合意した事業の根拠（ビジネスケース）に沿って、一つ以上の事業の成果物を届けるために作られる、一時的な組織と定義しています。原文は "A temporary organization that is created for the purpose of delivering one or more business products according to an agreed business case." です。同じ団体でも、解説の頁は取り組み（事業）の側に、手法の本体は組織の側に置いています。
+
+出典：AXELOS「What is Project Management?」（[Wayback の 2024-02-22 の記録](https://web.archive.org/web/20240222021124/https://www.axelos.com/certifications/prince2/what-is-project-management#:~:text=A%20project%20is%20a%20temporary)で本文を確認）／AXELOS「PRINCE2 2017 Glossary」（[AXELOS のサイトに置かれていた PDF の Wayback の記録](https://web.archive.org/web/20190410083024/https://www.axelos.com/getmedia/cdd7695c-9895-4d15-8f3f-2a014a231303/PRINCE2-2017-Glossary.aspx)で本文を確認。project の項は p.11）。
 
 <p class="ps-def-head"><strong>英国政府の共通用語集</strong>：一つ以上の事業の成果物や成果を届けるためにつくられ、段階に分けて進める、独自で一時的なマネジメントの環境。</p>
 
@@ -339,11 +343,11 @@ APM の頁は、この定義を知識体系（APM Body of Knowledge）第 8 版�
 
 出典：APM「What is project management?」（[APM の公式の頁](https://www.apm.org.uk/resources/what-is-project-management/#:~:text=Project%20management%20is%20the%20application)で本文を確認。2026-11-29 に開いた）。
 
-<p class="ps-def-head"><strong>AXELOS（PRINCE2）</strong>：プロジェクトのあらゆる面を計画し、任せ、見守り、制御し、関わる人の意欲を引き出して、プロジェクトの目的を達成すること。</p>
+<p class="ps-def-head"><strong>AXELOS の解説の頁</strong>：プロジェクトのあらゆる面を計画し、任せ、見守り、制御し、関わる人の意欲を引き出して、プロジェクトの目的を達成すること。</p>
 
-原文は "Project management involves the planning, delegating, monitoring and controlling of all aspects of the project, and motivating those involved to achieve the project objectives." です。同じ頁は、その前に、新しい取り組みや変化を組織の中で始め、計画し、実行し、管理するための、決まったプロセスと原則を当てる専門の領域だ、とも書いています。管理する面には、時間・費用・範囲・品質・リスク・ベネフィット・持続可能性を挙げています。
+原文は "Project management involves the planning, delegating, monitoring and controlling of all aspects of the project, and motivating those involved to achieve the project objectives." です。同じ頁は、その前に、新しい取り組みや変化を組織の中で始め、計画し、実行し、管理するための、決まったプロセスと原則を当てる専門の領域だ、とも書いています。管理する面には、時間・費用・範囲・品質・リスク・ベネフィット・持続可能性を挙げています。PRINCE2（2017 年版）の用語集も、ほぼ同じ言い方で、時間・費用・品質・範囲・ベネフィット・リスクの見込みの中で目的を達成すること、と書いています（原文は "The planning, delegating, monitoring and control of all aspects of the project, and the motivation of those involved, to achieve the project objectives within the expected performance targets for time, cost, quality, scope, benefits and risk."）。
 
-出典：AXELOS「What is Project Management?」（AXELOS は PRINCE2 を持つ会社で、2021 年に PeopleCert が買収した。今の PRINCE2 の版は PeopleCert が案内している。[Wayback の 2024-02-22 の記録](https://web.archive.org/web/20240222021124/https://www.axelos.com/certifications/prince2/what-is-project-management#:~:text=Project%20management%20involves)で本文を確認）。
+出典：AXELOS「What is Project Management?」（AXELOS は PRINCE2 を持つ会社で、2021 年に PeopleCert が買収した。今の PRINCE2 の版は PeopleCert が案内している。[Wayback の 2024-02-22 の記録](https://web.archive.org/web/20240222021124/https://www.axelos.com/certifications/prince2/what-is-project-management#:~:text=Project%20management%20involves)で本文を確認）／AXELOS「PRINCE2 2017 Glossary」（[AXELOS のサイトに置かれていた PDF の Wayback の記録](https://web.archive.org/web/20190410083024/https://www.axelos.com/getmedia/cdd7695c-9895-4d15-8f3f-2a014a231303/PRINCE2-2017-Glossary.aspx)で本文を確認。project management の項は p.12）。
 
 <p class="ps-def-head"><strong>P2M（日本プロジェクトマネジメント協会）</strong>：特定の使命を果たすために期限のあるチームを組み、専門の職能を使って公正な手段で効率よく効果的に進め、確かな成果を得る実践の能力を、プロジェクトに当てること。</p>
 
@@ -644,11 +648,11 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 それでも現場では、よく「教科書どおりにはいかない」と言われます。教科書どおりに進め方を組んでも、話しても通じないことがあります。そこで持ち出されるのが、コミュニケーションの力です。
 
-**pjdhiro の見方**<br>コミュニケーションの力が大事だ、という所で話が終わり、では、どうやって、が書かれないことが多い。スローガンで終わっているように見えます。
+**スローガンで終わる**<br>コミュニケーションの力が大事だ、という所で話が終わり、では、どうやって、が書かれないことが多い、と pjdhiro は見ています。スローガンで終わっているように見える、という見方です。
 
-**もう一つの処理系**<br>人には、もう一つ、感情の処理系がある、と pjdhiro は見ています。感情処理は、pjdhiro の言葉です。pjdhiro は、感情を受け取り（入力）、それに気づき、自分の感情と人の感情を分け、受け入れ（処理）、外へ出す（出力）流れとして見ています。処理しきれないものは、投影や行動化のような形で漏れる、とも見ています。話しても通じない所は、この処理系の中にある、というのが pjdhiro の見方です。感情処理の流れと六つの要素は、「[感情処理とは](emotional-processing.html)」にあります。この概論では、前の章までで情報処理を、この章から感情処理を扱います。
+**もう一つの処理系**<br>人には、もう一つ、感情の処理系がある、と pjdhiro は見ています。感情処理は、情報処理と対にして、感情を扱う働きを指す語です。pjdhiro は、感情を受け取り（入力）、それに気づき、自分の感情と人の感情を分け、受け入れ（処理）、外へ出す（出力）流れとして見ています。処理しきれないものは、投影や行動化のような形で漏れる、とも見ています。話しても通じない所は、この処理系の中にある、というのが pjdhiro の見方です。感情処理の流れと六つの要素は、「[感情処理とは](emotional-processing.html)」にあります。この概論では、前の章までで情報処理を、この章から感情処理を扱います。
 
-感情処理を見るために、この章では、心理学の視点、なかでも発達の研究を手がかりにします。まず、発達の研究者クック＝グロイターが書いていることを並べ、そのあとで、それをもとにした pjdhiro と Claude の推測を並べます。
+感情処理を見るために、この章では、心理学の視点、なかでも発達の研究を手がかりにします。まず、発達の研究者クック＝グロイターが書いていることを並べ、そのあとで、それをもとにした、このページの推測を並べます。
 
 </details>
 
@@ -803,7 +807,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 <details class="ps-sub" id="教科書どおりに進め方から見直そうと言うと" open><summary>教科書どおりに「進め方から見直そう」と言うと</summary>
 
-ここからは、pjdhiro と Claude の推測です。読む人を段階で決めつけるためのものではありません。一人の中にもいくつもの受け取り方があり、同じ人でも場面で変わります。どの受け取り方にも、守りたいものがあります。
+ここからは、このページの推測です。読む人を段階で決めつけるためのものではありません。一人の中にもいくつもの受け取り方があり、同じ人でも場面で変わります。どの受け取り方にも、守りたいものがあります。
 
 手法の本は、進め方は事情に合わせて選ぶものだ、と書いています（[プロジェクトマネジメントとは](#進め方はどう選ぶとされているか)）。その通りに「進め方から見直そう」と言ったとき、段階ごとに、どう聞こえうるかを並べます。おそれの列は原典で、右の三列は推測です。
 
@@ -894,7 +898,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 <details class="ps-sub" id="何が失われないかを先に伝える" open><summary>何が失われないかを先に伝える</summary>
 
-**pjdhiro の見方**<br>教科書どおりにならないのは、言葉が違うからです。言葉が違うのは、定義が違うからだけではありません。同じ語に、それぞれが守りたいものを重ねて聞くからです。話しても通じないときは、言い直す前に、何が失われないかを先に伝えます。
+**言葉が違う**<br>教科書どおりにならないのは、言葉が違うからだ、と pjdhiro は見ています。話しても通じないときは、相手のおそれを取り除くことが要る、とも見ています。言葉が違うのは、定義が違うからだけではなく、同じ語に、それぞれが守りたいものを重ねて聞くからだ、とこのページは読みました。だから、言い直す前に、何が失われないかを先に伝えます。
 
 では、どうやって。そこが、このサイトの扱っている所です。次の章が、その案内です。
 
