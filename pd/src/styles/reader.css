@@ -136,7 +136,14 @@ body:not(.reader-flow) .draft-banner a { color: var(--navy); text-decoration: un
     color: var(--navy);
 }
 .reader-article .reader-listening p { margin: 0 0 0.75rem; }
-.reader-article .reader-listening__audio { display: block; width: 100%; border: 0; border-radius: 6px; }
+.reader-article .reader-listening__audio {
+    display: block;
+    width: 100%;
+    border: 0;
+    border-radius: 12px;
+    /* Spotify プレーヤーの角の外に見える iframe の白地を切り取る。 */
+    clip-path: inset(0 round 12px);
+}
 .reader-article .reader-listening p.reader-listening__link { margin: 0.4rem 0 0; font-size: 0.85rem; }
 
 /* 説明書（help）の形に、ページで足した行を色で見せる（2026-11-26・euler-unfolded） */

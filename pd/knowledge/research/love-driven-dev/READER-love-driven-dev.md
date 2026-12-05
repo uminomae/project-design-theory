@@ -45,9 +45,13 @@ pjdhiro は、この「なろうとする」で、なってしまうという受
 
 構想の手前で、準備が始まっていたかのように点がつながったり、場の揺らぎに動かされたりすることは、振り返れば多くの人が経験しています。Love駆動開発が見ようとしているのは、それが起きる背後で、人にはどうしようもなく働いている法則のようなものです。いまは、そのうちの「なぜ」に、駆動源という切り口から近づいています。
 
+<details><summary>出典</summary>
+
 <!--REF:経営学・起業研究-->
 
 出典：[Shane & Venkataraman (2000)](https://doi.org/10.5465/amr.2000.2791611) "The promise of entrepreneurship as a field of research", *Academy of Management Review* 25(1):217（[リヴァプール大学のサーバーに置かれた誌面の写し](https://indico.ph.liv.ac.uk/event/1424/sessions/1150/attachments/3345/4673/Shane%20and%20Venkataraman-PromiseEntrepreneurshipField-2000.pdf)で本文照合済。分野の定義 p.218）／[Alvarez & Barney (2007)](https://doi.org/10.1002/sej.4) "Discovery and creation: alternative theories of entrepreneurial action", *Strategic Entrepreneurship Journal* 1(1–2):11（[研究団体 effectuation.org のサイトに置かれた誌面の写し](https://effectuation.org/hubfs/Journal%20Articles/2017/05/Alvarez_et_al-2007-Strategic_Entrepreneurship_Journal.pdf)で本文照合済。発見の理論と創造の理論 p.11）。
+
+</details>
 
 </details>
 
@@ -112,9 +116,13 @@ Love駆動開発を説明するとき、pjdhiro は、次の問いに答える�
 
 表の考え方を一つずつ、よく効く場面と、正解として広げたときに起きやすい取り違えで見た表は、[経営学の考え方は、どこまで効くか](management-drivers.html)に書いています。
 
+<details><summary>出典</summary>
+
 <!--REF:経営学・起業研究-->
 
 出典：Mintzberg, Ahlstrand & Lampel (1998) *Strategy Safari*（独訳 *Strategy Safari. Der Wegweiser durch den Dschungel des strategischen Managements*, 訳 J. T. A. Wegberg, FinanzBuch Verlag, 2012 の、[出版社の試し読みの Wayback の記録](https://web.archive.org/web/20191020102857/https://www.m-vg.de/mediafiles/Leseprobe/9783898796750.pdf)（2019 年 10 月 20 日）で本文照合済（訳）。冒頭のサックスの詩 pp.15–17）／Saxe "The Blind Men and the Elephant"（[Wikisource にあるパブリックドメインの](https://en.wikisource.org/wiki/The_Poems_of_John_Godfrey_Saxe/The_Blind_Men_and_the_Elephant) *The Poems of John Godfrey Saxe*（1872 年）の版で本文照合済。スキャンの 279–281 枚目）／Kotler, Kartajaya & Setiawan (2010) *Marketing 3.0*（[出版社 Wiley の試し読みで本文照合済。第 1 章 p.4](https://media.wiley.com/product_data/excerpt/24/04705988/0470598824.pdf)）・(2021) *Marketing 5.0*（[出版社 Wiley の試し読みで本文照合済。第 1 章 pp.3・5](https://catalogimages.wiley.com/images/db/pdf/9781119668510.excerpt.pdf)）／野中・勝見 (2020)『共感経営』（版元の親会社の日経BP が[日経BOOKプラスで 2023 年 1 月 20 日に公開した「はじめに」](https://bookplus.nikkei.com/atcl/column/032900009/011300261/)で本文照合済）。表の分け方と「効果的な状況」の列は、Claude による整理です。／レスター・シティの例：UEFA「[Premier League champions Leicester sack Ranieri](https://www.uefa.com/uefachampionsleague/news/0236-0e96579ac381-9a18124c9a02-1000--premier-league-champions-leicester-sack-ranieri)」（2017 年 2 月 23 日。優勝から九か月後の解任・残り 13 試合で降格圏まで勝ち点 1・クラブの声明）で本文照合済。
+
+</details>
 
 </details>
 
@@ -130,9 +138,13 @@ Love駆動開発を説明するとき、pjdhiro は、次の問いに答える�
 
 イドリース・シャーは、この話を、科学者たちが拡大された皮のような表面の映像を前に議論を続け、カメラが引いていくと、それが象だったと分かる話に書き直しました。シャーの書き直した話を、リチャード・ウィリアムスが 1965 年に短いアニメの映画にしました（台本は、シャーの財団の説明ではシャーによるもの）。話は、1970 年の本『The Dermis Probe』の題の話に収められています。
 
+<details><summary>出典</summary>
+
 <!--REF:経営学・起業研究-->
 
 出典：ラーマクリシュナの話：M（Mahendranath Gupta）の記録を Swami Nikhilananda が英訳した *The Gospel of Sri Ramakrishna*（英訳は 1942 年。マドラスの Sri Ramakrishna Math の版を、[Digital Library of India の写し](https://archive.org/details/in.ernet.dli.2015.462256)で本文照合済。1883 年 3 月 11 日の段 p.191）／Bohm (1951) *Quantum Theory*, Prentice-Hall（Dover の復刻〔1951 年版をそのまま再刊したもの〕を、[Google ブックスの出版社の試し読み](https://books.google.co.jp/books?id=GKVGDwAAQBAJ&pg=PA26)で本文照合済。p.26）／Shah (1970) *The Dermis Probe*（[イドリース・シャー財団が無料で公開している 2016 年の版](https://idriesshahfoundation.org/pdfviewer/the-dermis-probe/)で本文照合済。映画の注 p.xi、題の話 pp.1–3）。
+
+</details>
 
 </details>
 
@@ -182,9 +194,13 @@ Love駆動開発を説明するとき、pjdhiro は、次の問いに答える�
 
 見えないものを書いてきた前例は、物理にあります。重力そのものを見た人はいません。それでも、落ちるりんごと回る月が同じ法則に従うことや、銀河の外側のガスや星の回り方から光では見えない質量があることが、推し量られてきました。重力は、それに動かされているものの動き方で書かれてきました。ブラックホールの画像（2019 年公表）にも、中心そのものは写っていません。写っているのは、暗い影と、それを縁取る光の輪です。中心がどこにあるかは、まわりの光で分かります。
 
+<details><summary>出典</summary>
+
 <!--REF:物理と科学史-->
 
 出典：[Rubin & Ford (1970)](https://doi.org/10.1086/150317) *ApJ* 159:379（NASA ADS が公開している誌面の走査で本文照合済。要旨 p.379、M31 の発光領域の速度と、外の端でほぼ平らになるよう当てはめた回転曲線 p.392 の図 9）／[Rubin, Ford & Thonnard (1980)](https://doi.org/10.1086/158003) *ApJ* 238:471（銀河の回転曲線。NASA ADS が公開している誌面の走査で本文照合済。光学像の外の質量 p.471 の要旨）／[Event Horizon Telescope Collaboration (2019)](https://doi.org/10.3847/2041-8213/ab0ec7) *ApJL* 875:L1（M87 の画像。arXiv 1906.11238 にある誌面の版（CC BY）で本文照合済。光の輪と中心の暗さ p.1 の要旨）／[『楞厳経』巻二](https://21dzk.l.u-tokyo.ac.jp/SAT2018/satdb2018pre.php?mode=detail&ob=1&mode2=2&useid=0945_,19,0111a)（大正蔵 T19 No.945、111 頁上段）・[『大智度論』巻九](https://21dzk.l.u-tokyo.ac.jp/SAT2018/satdb2018pre.php?mode=detail&ob=1&mode2=2&useid=1509_,25,0125b)（大正蔵 T25 No.1509、125 頁中段）（どちらも SAT 大蔵経テキストデータベースで本文照合済）。
+
+</details>
 
 </details>
 
@@ -395,9 +411,13 @@ pjdhiro は、この創造の形を、大海と波の像にいちばん近いと
 
 この論書では、風は迷い（無明）のたとえで、このページの駆動源とは向きが違います。引用は Claude が大正蔵で確かめたもので、pjdhiro は原典を読んでいません。
 
+<details><summary>出典</summary>
+
 <!--REF:東洋の思想-->
 
 出典：[『大乗起信論』真諦訳](https://21dzk.l.u-tokyo.ac.jp/SAT2018/satdb2018pre.php?mode=detail&ob=1&mode2=2&useid=1666_,32,0576c)（大正蔵 32 巻 No.1666、576 頁下段「如大海水因風波動，水相風相不相捨離」）・[実叉難陀訳](https://21dzk.l.u-tokyo.ac.jp/SAT2018/satdb2018pre.php?mode=detail&ob=1&mode2=2&useid=1667_,32,0585b)（大正蔵 32 巻 No.1667、585 頁中段「如海水與波非一非異」）（どちらも SAT 大蔵経テキストデータベースで本文照合済）。
+
+</details>
 
 </details>
 
@@ -417,9 +437,13 @@ pjdhiro は、この創造の形を、大海と波の像にいちばん近いと
 
 </details>
 
+<details><summary>出典</summary>
+
 <!--REF:物理と科学史-->
 
 出典：[Kelvin (1901)](https://doi.org/10.1080/14786440109462664) "Nineteenth Century Clouds over the Dynamical Theory of Heat and Light", *Phil. Mag.* 6th ser. 2:1–40（1900 年 4 月 27 日の王立研究所での講演。[Internet Archive にある Smithsonian Libraries 蔵の誌面の走査](https://archive.org/details/londonedinburgh621901lond)（パブリックドメイン）で本文照合済。二つの雲 pp.1–2、エーテルの実験 p.7、比熱 p.18）／[Passon (2021)](https://doi.org/10.1119/10.0005620) "Kelvin's clouds", *Am. J. Phys.* 89(11):1037–1041（二つの雲がのちに特殊相対論と量子力学で解かれたこと。[arXiv 2106.16033 の版](https://arxiv.org/abs/2106.16033)（CC BY）で本文照合済。p.1 の要旨）／Planck (1900) *Verh. Dtsch. Phys. Ges.* 2:237（[Internet Archive にあるハーバード大学図書館蔵の走査](https://archive.org/details/verhandlungende01goog)（パブリックドメイン）で本文照合済。エネルギーを有限の等しい塊から成るとする箇所 pp.239–240）／[Heisenberg (1927)](https://doi.org/10.1007/BF01397280) *Z. Phys.* 43:172（[NASA の英訳 TM-77379](https://ntrs.nasa.gov/citations/19840008978)（1983 年、NASA の公開 PDF）で本文照合済（訳）。訳 p.2・p.7）／[Lieb (1990)](https://doi.org/10.1090/S0273-0979-1990-15831-8) "The stability of matter: from atoms to stars", *Bull. Amer. Math. Soc.* 22(1):1–49（物質の安定性とパウリの排他原理。Dyson と Lenard 1967 の証明を引く。[出版社 AMS の PDF の Wayback の記録](https://web.archive.org/web/20220811/https://www.ams.org/journals/bull/1990-22-01/S0273-0979-1990-15831-8/S0273-0979-1990-15831-8.pdf)（2022 年 8 月 11 日）で本文照合済。pp.1・7・15）／Pauling (1954) ノーベル講演 "Modern structural chemistry"（[ハイトラーとロンドン 1927 の水素分子の扱い。nobelprize.org の PDF](https://www.nobelprize.org/uploads/2018/06/pauling-lecture.pdf) で本文照合済。p.2）／Bethe (1967) ノーベル講演 "Energy production in stars"（障壁を通り抜ける理論と、[その恒星への適用の歴史。nobelprize.org の PDF](https://www.nobelprize.org/uploads/2018/06/bethe-lecture.pdf) で本文照合済。pp.2・6）／[Bethe (1939)](https://doi.org/10.1103/PhysRev.55.434) *Phys. Rev.* 55:434（[出版社 APS の PDF の Wayback の記録](https://web.archive.org/web/20260908235523/https://journals.aps.org/pr/pdf/10.1103/PhysRev.55.434)（2026 年 9 月 8 日）で本文照合済。p.434 の要旨）。
+
+</details>
 
 </details>
 
@@ -431,9 +455,13 @@ pjdhiro は、この創造の形を、大海と波の像にいちばん近いと
 
 一個の電子を、それだけで独立した小さな玉として思い描くと、この世界ではつまずきます。電子は、一つの粒として数えられるものでもあり、場のある揺れ方に人がつけた名前でもあります。この先に出てくる意識や信頼という名前も、同じように、場から切り離せない揺れ方に当てた名前として読めます。
 
+<details><summary>出典</summary>
+
 <!--REF:物理と科学史-->
 
 出典：[Dirac (1927)](https://doi.org/10.1098/rspa.1927.0039) "The Quantum Theory of the Emission and Absorption of Radiation", *Proc. R. Soc. A* 114:243（[出版社 Royal Society の PDF の Wayback の記録](https://web.archive.org/web/20210921014432/https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1927.0039)（2021 年 9 月 21 日）で本文照合済。pp.243–245）。
+
+</details>
 
 </details>
 
@@ -548,9 +576,13 @@ pjdhiro が考えているのは、脳の神経に伝わる神経伝達物質と
 
 **創造と、場の揺らぎ。** 場の量子論では、粒子は場の揺れ方の一つ（励起）として現れます。これとは別に、流体の話として、超流動のヘリウムでは、渦の回りの流れ（循環）が、決まった単位でしか現れません。流体の中では、渦そのものが、流体から切り離せない形として現れる例があります。どちらも、名前の付いた渦を場から取り出せない、という創造の形と重なります。
 
+<details><summary>出典</summary>
+
 <!--REF:物理と科学史-->
 
 出典：Born (1954) ノーベル講演 "The statistical interpretation of quantum mechanics"（[確率は絶対値の二乗。nobelprize.org の PDF](https://www.nobelprize.org/uploads/2018/06/born-lecture.pdf) で本文照合済。PDF の p.7）／[Ozawa (2003)](https://doi.org/10.1103/PhysRevA.67.042105) *Phys. Rev. A* 67:042105（測るあいだ、対象と装置の中のプローブを合わせて一つの系として書く。著者の arXiv の投稿稿 [quant-ph/0207121v1](https://arxiv.org/abs/quant-ph/0207121v1) で本文照合済。測定の模型と、そのあとプローブの側だけを測ること p.2、位置と運動量のばらつきが有限の状態では、位置を測る誤差と運動量の擾乱が両方ゼロにはならず、その積は素朴な限界より小さくできる箇所 p.3）・Rozema et al. (2012) *Phys. Rev. Lett.* 109:100404（一つの光子の偏光の二つの成分で、測る誤差と擾乱の積が素朴な限界より小さくなることを実験で示した。著者の arXiv の投稿稿 1208.0034v2 で本文照合済。p.1 の要旨・p.2）／[Vinen (1961)](https://doi.org/10.1098/rspa.1961.0029) *Proc. R. Soc. A* 260:218（超流動の渦の量子化。出版社 Royal Society の PDF の Wayback の記録（2019 年 10 月 26 日）で本文照合済。p.218 の要旨）。
+
+</details>
 
 </details>
 
@@ -560,9 +592,13 @@ pjdhiro が考えているのは、脳の神経に伝わる神経伝達物質と
 
 この読み物の言葉で言えば、体は値そのものの大きさを受け取り、心という解釈装置が、それを射影して、愛や不安として読む。同じ見えない先が、どう読まれるかは、湧いている信号で変わります。
 
+<details><summary>出典</summary>
+
 <!--REF:神経と情動-->
 
 出典：[Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1（[PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/) の全文で本文照合済。概念で感覚を分類して情動をつくる箇所は「The computational architecture of the brain is a conceptual system plus pattern generators」の節、同じ感覚にいくつもの原因がありうる箇所は p.7 の脚注 14）。
+
+</details>
 
 </details>
 
@@ -586,9 +622,13 @@ pjdhiro は、同じ法則なのではないかと思うほど似ていること
 
 </details>
 
+<details><summary>出典</summary>
+
 <!--REF:神経と情動-->
 
 出典：[Klinman & Kohen (2013)](https://doi.org/10.1146/annurev-biochem-051710-133623) *Annu. Rev. Biochem.* 82:471（酵素のトンネル効果。[NIH の PMC にある著者稿の頁](https://pmc.ncbi.nlm.nih.gov/articles/PMC4066974/)の Wayback の記録（2025 年 2 月 15 日）で本文照合済。要旨と「Tunneling」の節）／[Hameroff & Penrose (2014)](https://doi.org/10.1016/j.plrev.2013.08.002) *Phys. Life Rev.* 11:39（[著者 Hameroff のサイトにあった誌面の PDF の Wayback の記録](https://web.archive.org/web/20150522052651/http://www.quantumconsciousness.org/sites/default/files/Hameroff%20Penrose%20-%20Consciousness%20in%20the%20Universe-A%20Review%20of%20the%20Orch%20OR%20Theory%20-%202013%20-%20Physics%20of%20Life%20Reviews.pdf)（2015 年 5 月 22 日）で本文照合済。p.39 の要旨）／[Fisher (2015)](https://doi.org/10.1016/j.aop.2015.08.020) *Ann. Phys.* 362:593（著者の arXiv の投稿稿 [1508.05929v2](https://arxiv.org/abs/1508.05929v2) で本文照合済。p.1 の要旨）／[Vaziri & Plenio (2010)](https://doi.org/10.1088/1367-2630/12/8/085001) *New J. Phys.* 12:085001（出版社 IOP の公開版で本文照合済。p.1 の要旨）／[Tegmark (2000)](https://doi.org/10.1103/PhysRevE.61.4194) *Phys. Rev. E* 61:4194（著者の arXiv の投稿稿 [quant-ph/9907009v2](https://arxiv.org/abs/quant-ph/9907009v2) で本文照合済。p.1 の要旨）／[Babcock, Montes-Cabrera, Oberhofer, Chergui, Celardo & Kurian (2024)](https://doi.org/10.1021/acs.jpcb.3c07936) “Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures”, *J. Phys. Chem. B* 128(17):4035–4046（出版社 ACS の CC BY 版を預けた [PMC11075083](https://pmc.ncbi.nlm.nih.gov/articles/PMC11075083/) で本文照合済。要旨・Samples の節・Conclusions）／[Khan ら (2024)](https://doi.org/10.1523/ENEURO.0291-24.2024) “Microtubule-Stabilizer Epothilone B Delays Anesthetic-Induced Unconsciousness in Rats”, *eNeuro* 11(8):ENEURO.0291-24.2024（[出版社 SfN の公開版](https://www.eneuro.org/content/11/8/ENEURO.0291-24.2024)で本文照合済。要旨・Significance Statement・Materials and Methods）／[Ettenberg, Ayala, Krug, Collins, Mayes & Fisher (2020)](https://doi.org/10.1016/j.pbb.2020.172875) “Differential effects of lithium isotopes in a ketamine-induced hyperactivity model of mania”, *Pharmacol. Biochem. Behav.* 190:172875（[共著者 Fisher の UCSB の頁に置かれた誌面の Wayback の記録](https://web.archive.org/web/20240415172032/https://www.kitp.ucsb.edu/sites/default/files/users/mpaf/Ettenberg%20et%20al%202020.pdf)（2024 年 4 月 15 日）で本文照合済。p.1・2.1・4）／[Kerskens & López Pérez (2022)](https://doi.org/10.1088/2399-6528/ac94be) “Experimental indications of non-classical brain functions”, *J. Phys. Commun.* 6(10):105001（[出版社 IOP の公開版](https://iopscience.iop.org/article/10.1088/2399-6528/ac94be)（CC BY）で本文照合済。要旨・Discussion）／[Player & Hore (2018)](https://doi.org/10.1098/rsif.2018.0494) “Posner qubits: spin dynamics of entangled Ca9(PO4)6 molecules and their role in neural processing”, *J. R. Soc. Interface* 15(147):20180494（Royal Society が預けた [PMC6228494](https://pmc.ncbi.nlm.nih.gov/articles/PMC6228494/) で本文照合済。要旨・Discussion・Conclusion）／[Warren (2023)](https://doi.org/10.1088/2399-6528/acc4a8) “Comment on: ‘Experimental indications of non-classical brain function’ 2022 Journal of Physics Communications 6 105001”, *J. Phys. Commun.* 7(3):038001（[出版社 IOP の公開版](https://iopscience.iop.org/article/10.1088/2399-6528/acc4a8)（CC BY）で本文照合済）／[Adams & Petruccione (2020)](https://doi.org/10.1116/1.5135170) “Quantum effects in the brain: A review”, *AVS Quantum Sci.* 2(2):022901（著者の arXiv の投稿稿 [1910.08423v1](https://arxiv.org/abs/1910.08423v1) で本文照合済。III Conclusion）。
+
+</details>
 
 </details>
 
@@ -963,6 +1003,13 @@ pjdhiro は、人の心について、こう見ています。
 
 三人に共通するのは、信頼や愛の感じのいくらかが、目の前の相手からだけでなく、本人が意識していない型から来る、と見ているところです。三人が描く型は、子どもの頃の関係の版（フロイト）、良いものと悪いものに分けられた像（クライン）、人に共通する像（ユング）と、それぞれ違います。どれが正しいかを決めるより、群盲象を評すように、同じものの違う面に触れていると見ることもできます。
 
+<aside id="ldd-source-listening" class="reader-listening glow-card" aria-labelledby="ldd-source-listening-title">
+  <h3 id="ldd-source-listening-title" class="reader-listening__title">あわせて聴く</h3>
+  <p>いつのまにか築かれる「君」</p>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/6Ge4wRpa0FBe8kExyYGa5G" title="Spotifyで聴く Mr.Children「名もなき詩」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+  <p class="reader-listening__link"><a href="https://open.spotify.com/track/6Ge4wRpa0FBe8kExyYGa5G">Spotifyで「名もなき詩」を開く</a></p>
+</aside>
+
 <details><summary>出典</summary>
 
 <!--REF:心理学-->
@@ -1281,9 +1328,13 @@ Brosschot、Verkuil、Thayer（2018 年）は、ストレスの反応を、い�
 
 先が見えないことが、見えないと分かっている状態として持たれているなら、警報は鳴りにくい、という読みの足場もあります。Yu と Dayan（2005 年）は、よく知った状況の中で手がかりが当てにならないと分かっている不確かさ（予期された不確かさ）と、知らせのない状況の切り替わりが起こす不確かさ（予期されない不確かさ）を分け、別々の神経の調整の系に当てる提案をしています。瞑想を一万時間を超えて積んだ人では、痛みの前（予期の段）に島皮質と扁桃体の活動が低く、痛みの最中には島皮質と帯状回の活動がむしろ強く、痛みの強さは初心者と同じに、不快さはより少なく報告されました（Lutz ら 2013 年）。信号が鳴らなくなるのでなく、予期の段では弱く、出来事が来たときには一部でむしろ強く鳴る、という形です。
 
+<details><summary>出典</summary>
+
 <!--REF:神経と情動-->
 
 出典：[Grupe & Nitschke (2013)](https://doi.org/10.1038/nrn3524) "Uncertainty and anticipation in anxiety: an integrated neurobiological and psychological perspective", *Nature Reviews Neuroscience* 14(7):488（[PMC の著者稿で本文照合済。要旨と導入](https://pmc.ncbi.nlm.nih.gov/articles/PMC4276319/)の不確かさと備えの段）／[Brosschot, Verkuil & Thayer (2018)](https://doi.org/10.3390/ijerph15030464) "Generalized Unsafety Theory of Stress: Unsafe Environments and Conditions, and the Default Stress Response", *International Journal of Environmental Research and Public Health* 15(3):464（論文番号。[PMC の公開版](https://pmc.ncbi.nlm.nih.gov/articles/PMC5877009/)で本文照合済。要旨・1.2 節・3 節）／[Yu & Dayan (2005)](https://doi.org/10.1016/j.neuron.2005.04.026) "Uncertainty, neuromodulation, and attention", *Neuron* 46(4):681（[著者のサイトの PDF](https://web.archive.org/web/20051024185924/http://www.gatsby.ucl.ac.uk:80/~dayan/papers/yud2005.pdf) で本文照合済。p.681 の要旨と導入）／[Lutz, McFarlin, Perlman, Salomons & Davidson (2013)](https://doi.org/10.1016/j.neuroimage.2012.09.030) "Altered anterior insula activation during anticipation and experience of painful stimuli in expert meditators", *NeuroImage* 64:538（[PMC の著者稿で本文照合済。要旨と方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC3787201/)）。
+
+</details>
 
 </details>
 
@@ -1685,9 +1736,13 @@ pjdhiro は、そこで感じるものを、頭頂の先にへその緒でつな
 
 ただし、これらの実験で手を握る相手は、その場にいて、実際に手に触れています。相手が見えないときの安定については、次の畳みで見ます（参考：[「意識とは」](https://uminomae.github.io/project-design-theory/as/)）。
 
+<details><summary>出典</summary>
+
 <!--REF:神経と情動-->
 
 出典：[Brosschot, Verkuil & Thayer (2018)](https://doi.org/10.3390/ijerph15030464) "Generalized Unsafety Theory of Stress", *International Journal of Environmental Research and Public Health* 15(3):464（[PMC の公開版](https://pmc.ncbi.nlm.nih.gov/articles/PMC5877009/)で本文照合済。要旨・1.2 節・3 節）／[Coan, Schaefer & Davidson (2006)](https://doi.org/10.1111/j.1467-9280.2006.01832.x) "Lending a hand", *Psychological Science* 17(12):1032（共著者 Davidson のウィスコンシン大学 [Center for Healthy Minds のサイトにある誌面の PDF](https://centerhealthyminds.org/assets/files-publications/CoanLendingPsychSci.pdf) で本文照合済。要旨 p.1032、手がかりの数と手を握る条件 p.1033、ショックの見込みと実際の回数 p.1034 の図 1 と本文）。
+
+</details>
 
 </details>
 
@@ -1707,9 +1762,21 @@ pjdhiro は、そこで感じるものを、頭頂の先にへその緒でつな
 
 Mikulincer、Gillath、Shaver（2002 年）は、意識に上らない速さで脅威を表す語を見せると、愛着の相手の心の中の像（表象）が呼び起こされやすくなることを示しました。この効果は愛着の相手に限って起き、課題と実験を変えても再現しました。Shaver と Mikulincer（2008 年）は、支えてくれる愛着の相手を思い浮かべさせると、気分や思いやり、外の集団への寛容がよくなり、不安定な愛着の人にも起きる、とまとめています。意識の手前で、愛着の相手が居てくれるという像を呼び起こすだけでも、少なくとも一時、安心をもたらしうる、ということです。
 
+<aside id="ldd-fujin-listening" class="reader-listening glow-card" aria-labelledby="ldd-fujin-listening-title">
+  <h3 id="ldd-fujin-listening-title" class="reader-listening__title">あわせて聴く</h3>
+  <p>受容の。信頼のベースの。侘び寂びな。<br>
+  風のように包む力。包摂の。</p>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/3XFnHLbUR90qPavJ0xuvsR" title="Spotifyで聴く BLOID「風神雷神」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+  <p class="reader-listening__link"><a href="https://open.spotify.com/track/3XFnHLbUR90qPavJ0xuvsR">Spotifyで「風神雷神」を開く</a></p>
+</aside>
+
+<details><summary>出典</summary>
+
 <!--REF:心理学-->
 
 出典：[Mikulincer, Gillath & Shaver (2002)](https://doi.org/10.1037/0022-3514.83.4.881) "Activation of the attachment system in adulthood: Threat-related primes increase the accessibility of mental representations of attachment figures", *Journal of Personality and Social Psychology* 83(4):881／Shaver & Mikulincer (2008) "Augmenting the sense of security in romantic, leader–follower, therapeutic, and group relationships: A relational model of psychological change", in J. P. Forgas & J. Fitness (Eds.), *Social Relationships: Cognitive, Affective, and Motivational Processes*, Psychology Press, 第 4 章 pp.55–（[DOI 10.4324/9780203888124-10](https://doi.org/10.4324/9780203888124-10)。頁は著者の PDF の刷りの頁）（どちらも著者のサイトの PDF で本文を照合した：[2002](https://adultattachment.faculty.ucdavis.edu/wp-content/uploads/sites/66/2015/09/Mikulincer_2002_Activation-of-the-attachment-system-in-adulthood.pdf)・[2008](https://adultattachment.faculty.ucdavis.edu/wp-content/uploads/sites/66/2015/09/Shaver_2008_Augmenting-the-sense-of-security.pdf)）。
+
+</details>
 
 </details>
 
@@ -1725,11 +1792,15 @@ Zilcha-Mano、Mikulincer、Shaver（2012 年）は、犬か猫の飼い主に難
 
 瞑想の研究では、自分を中心に置かずに今を経験するよう熟練者に求め、脳の活動と一人称の報告を突き合わせたものがあります（Dor-Ziderman ら 2013 年）。報告には、別々の人の言葉として、「経験はあったが、宛先が無く、中心や主体に結びついていなかった」「経験と存在の中で休んでいる。楽で心地よい」がありました。ただし、求められ、報告されたのは、中心や主体の感じが抜けていく方向で、区別が残ったまま見えない先へつながる、という像の側ではありません。
 
+<details><summary>出典</summary>
+
 <!--REF:心理学-->
 
 出典：[Takano & Nomura (2023)](https://doi.org/10.1038/s41598-023-49681-2) "A closer look at the time course of bodily responses to awe experiences", *Scientific Reports* 13:22506（オープンアクセスの本文を照合。方法と評定の項目 p.3、結果 pp.4–5、考察 p.7）／[Inzlicht & Tullett (2010)](https://doi.org/10.1177/0956797610375451) "Reflecting on God: Religious primes can reduce neurophysiological response to errors", *Psychological Science* 21(8):1184（著者のサイトの PDF で本文を照合。いま開けるのは[そのサイトにあった PDF の Wayback の記録（2014 年 11 月 7 日）](https://web.archive.org/web/20141107121436/http://michaelinzlicht.com:80/research/publications/Inzlicht%20&%20Tullett,%202010.pdf)。要旨 p.1184、実験 2 pp.1186–1187）／[Zilcha-Mano, Mikulincer & Shaver (2012)](https://doi.org/10.1016/j.jrp.2012.06.005) "Pets as safe havens and secure bases: The moderating role of pet attachment orientations", *Journal of Research in Personality* 46(5):571（[著者の大学の研究室のサイトの PDF](https://psychotherapy.haifa.ac.il/wp-content/uploads/2022/01/3.pdf) で本文を照合。条件 p.573、結果 p.577）／[Mikulincer & Shaver (2020)](https://doi.org/10.3390/ijerph17062054) "Enhancing the 'Broaden and Build' cycle of attachment security in adulthood: From the laboratory to relational contexts and societal systems", *International Journal of Environmental Research and Public Health* 17(6):2054（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7143531/)を照合。第 11 節）／[Dor-Ziderman, Berkovich-Ohana, Glicksohn & Goldstein (2013)](https://doi.org/10.3389/fnhum.2013.00582) "Mindfulness-induced selflessness: A MEG neurophenomenological study", *Frontiers in Human Neuroscience* 7:582（オープンアクセスの本文を照合。教示 p.4、参加者の記述 p.6）。
 
 出典（風神についての pjdhiro の言葉）：救いと赦し＝pjdhiro「[対話：「森の木」 Wood Wide Webと陰陽なフラクタルの青山常運歩](https://uminomae.github.io/pjdhiro/20250612WoodWideWeb/)」／知能と叡智＝pjdhiro の投稿の控え「[正規分布の丸さと回転](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/notes/2026-06-26-gaussian-rotation-fujin-raijin.md)」の原文／体の微細な信号＝pjdhiro の投稿の控え「[止揚 — 分離と包摂的統合](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/notes/2026-06-26-aufheben-body-signal.md)」の原文。
+
+</details>
 
 </details>
 
@@ -1947,9 +2018,13 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 
 こうして並べると、「事業開発」は、起きたことをあとから一本の物語に整えた呼び名、という面を持っているのかもしれません。同時に、ナイトの区別で見ると、事業は、確率さえ分からない先を引き受けながら進められてもいます。その物語に入らなかったもの、物語の手前で動いていたものを、このページは問います。同じ形は、一人の中でも、人の集まりでも、社会でも現れます。
 
+<details><summary>出典</summary>
+
 <!--REF:経営学・起業研究-->
 
 出典：Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, *The Executive Mind*, Jossey-Bass, pp.58–83（[著者のサイトにある本のスキャン](https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf)で本文照合済。三つの戦略の定義 p.60）／[Mintzberg (1994)](https://doi.org/10.1016/0024-6301(94)90185-6) "Rethinking Strategic Planning Part I", *Long Range Planning* 27(3):12–21（[著者のサイトにある誌面の PDF](https://mintzberg.org/sites/default/files/article/download/rethinking_strategic_planning_1.pdf) で本文照合済。戦略が創発の性質を帯びる箇所 p.19）／Knight (1921) *Risk, Uncertainty and Profit*（Liberty Fund の [Library of Economics and Liberty にあるパブリックドメインの全文](https://www.econlib.org/library/Knight/knRUP.html)で本文照合済。リスクと不確実性の区別は第 III 部第 8 章の段落 III.VIII.1、利潤と不確実性は第 III 部第 10 章の段落 III.X.33）／[Colville, Waterman & Weick (1999)](https://doi.org/10.1177/135050849961006) "Organizing and the Search for Excellence: Making Sense of the Times in Theory and Practice", *Organization* 6(1):129–148（[ミシガン大学の機関リポジトリにあった誌面の PDF の Wayback の記録](https://web.archive.org/web/20170820222352/https://deepblue.lib.umich.edu/bitstream/handle/2027.42/68948/10.1177_135050849961006.pdf?sequence=2)（2017 年 8 月 20 日）で本文照合済。Weick 1995 の p.55 を引く箇所 p.141、部隊と地図の話は pp.141–142 で Weick 1995 の p.54 を引く、どんな地図でもよいという読みは p.142）／[Basbøll & Graham (2006)](https://ephemerajournal.org/sites/default/files/6-2basboell-graham.pdf) "Substitutes for Strategy Research: Notes on the source of Karl Weick's anecdote of the young lieutenant and the map of the Pyrenees", *ephemera* 6(2):194–204（雑誌が公開している PDF で本文照合済。話の出どころがセント＝ジェルジの語りとホルブの 1977 年の詩であること、史実として確かめられたことがないことは p.196）／[Wegner & Wheatley (1999)](https://doi.org/10.1037/0003-066X.54.7.480) "Apparent mental causation", *American Psychologist* 54(7):480（[著者のハーバード大学の頁にあった誌面の PDF の Wayback の記録](https://web.archive.org/web/20051215153037/http://www.wjh.harvard.edu:80/%7Ewegner/pdfs/Wegner&Wheatley1999.pdf)（2005 年 12 月 15 日）で本文照合済。要旨 p.480）／[Wegner (2003)](https://doi.org/10.1016/S1364-6613(03)00002-0) "The mind's best trick", *Trends in Cognitive Sciences* 7(2):65（[同じ頁にあった誌面の PDF の Wayback の記録](https://web.archive.org/web/20051109055505/http://www.wjh.harvard.edu:80/~wegner/pdfs/Mind%27s_Best_Trick.pdf)（2005 年 11 月 9 日）で本文照合済。p.65）。
+
+</details>
 
 </details>
 
@@ -1961,9 +2036,13 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 
 このページの「開発」は、駆動源を Love と呼びたいものに置き、人をその場の中に置きます。意図して進めることは、辞書の「開発」にも、このページの「開発」にも入っています。違うのは、意図して進める部分を開発の全体と見るか、全体の中から人が取り出せた一部と見るかです。
 
+<details><summary>出典</summary>
+
 <!--REF:言葉と辞書-->
 
 出典：[精選版 日本国語大辞典「開発（かいはつ）」](https://kotobank.jp/word/%E9%96%8B%E7%99%BA)①〜⑥と補注・「開発（かいほつ）」の用例（正法眼蔵）。物事が開き始まる語義は②、明治十年前後からの読みは補注／[デジタル大辞泉「開発」](https://kotobank.jp/word/%E9%96%8B%E7%99%BA)①〜③と補説／[日本大百科全書（ニッポニカ）「開発」](https://kotobank.jp/word/%E9%96%8B%E7%99%BA)の develop の段（どれもコトバンクの本文で照合済・2026-11-10）。
+
+</details>
 
 </details>
 
@@ -2038,9 +2117,13 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 
 二人が追ったのは、会社、新聞社、大学、政府の機関のような組織の戦略です。pjdhiro が開発という言葉で指す範囲は、組織に限らず、一人の中の変化にも、家族にも、社会の動きにも及びます。
 
+<details><summary>出典</summary>
+
 <!--REF:経営学・起業研究-->
 
 出典：Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, *The Executive Mind*, Jossey-Bass, pp.58–83（[著者のサイトにある本のスキャン](https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf)で本文を照合。四つの定義 p.59、三つの戦略の図と定義 p.60、調べた組織 p.61）。
+
+</details>
 
 </details>
 
@@ -2065,9 +2148,13 @@ C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200。進�
 
 このページでは、人は行為の主語であるとともに、出来事の中で巻く一つの渦でもあります。区切りも違います。一般のプロジェクトは、始まりと終わりを区切ります。このページの表では、開発の始まりも終わりも一つには決まりません。「[創造とは](https://uminomae.github.io/project-design-theory/cs/)」の五段階では、束はまた次の場になり、統合に至らずに場へ戻ることもあります。創造とはは、五段階を、人の考えや技術に限らず、物質も現象も心も含めて、存在が生まれてくる過程として書いています。
 
+<details><summary>出典</summary>
+
 <!--REF:言葉と辞書-->
 
 出典：デジタル大辞泉・精選版 日本国語大辞典[「創造」](https://kotobank.jp/word/%E5%89%B5%E9%80%A0)（コトバンクの本文で照合済・2026-11-10）。プロジェクトと計画の定義の原典は、[プロジェクトデザイン概論](susumekata.html#ps-definitions)の各章の畳み。
+
+</details>
 
 </details>
 
@@ -2089,9 +2176,13 @@ Love駆動開発の名前は、何度も遭遇した出来事に、あとから�
 
 どれも、開発は、テスト・振る舞い・ドメインに引っ張られるように進んでいきます。「〇〇駆動」の語は、開発が、開発する人の意図だけで進むのではなく、〇〇に引っ張られて進んでいくさまを言っている、と読めます。Love駆動開発の名前も、この言い方にならえば、Love と呼びたいものに引っ張られるように進んでいくさまを言うことになります。
 
+<details><summary>出典</summary>
+
 <!--REF:言葉と辞書-->
 
 出典：[IT用語辞典 e-Words「テスト駆動開発」](https://e-words.jp/w/%E3%83%86%E3%82%B9%E3%83%88%E9%A7%86%E5%8B%95%E9%96%8B%E7%99%BA.html)（本文で照合済・2026-11-10）／[同「ドメイン駆動設計」](https://e-words.jp/w/%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E9%A7%86%E5%8B%95%E8%A8%AD%E8%A8%88.html)（本文で照合済・2026-12-04）／North (2006) ["Introducing BDD"](https://dannorth.net/blog/introducing-bdd/)（著者のサイトの本文で照合済・2026-12-04。「テスト」を「振る舞い」に置きかえた段と、次にいちばん大事な振る舞いを問う段）。
+
+</details>
 
 </details>
 
@@ -2117,9 +2208,13 @@ Love駆動開発の名前は、何度も遭遇した出来事に、あとから�
 
 ウィルバーは、上へ届くものを Eros、前のものを包んで下へ届くものを Agape と、二つの名で分けて書きました。この読み物は、その二つを分けずに、一つの呼び名のまま置いています。上へ向く向きだけを駆動源に見ると、包む側の動きは駆動の外に置かれます。両方を Love と呼びたいものに入れると、求めて進むことも、受け容れることも、同じ駆動の中の動きとして読めます。
 
+<details><summary>出典</summary>
+
 <!--REF:心理学-->
 
 出典：Wilber, K. (1997) "An Integral Theory of Consciousness", *Journal of Consciousness Studies* 4(1):71–92（雑誌の出版社 Imprint Academic のサイトにあった全文の [Wayback Machine の記録](https://web.archive.org/web/2004/http://www.imprint.co.uk/Wilber.htm)で本文照合済。四つの面と段階は要旨、含んで超える過程は節「The Further Reaches of Human Nature」）／Wilber, K. Kosmos 三部作 第二巻の抜粋 A "An Integral Age at the Leading Edge"・抜粋 B "The Many Ways We Touch"（出版社 Shambhala の著者のサイト「Ken Wilber Online」に著者が出した抜粋の Wayback Machine の記録で本文照合済。前の瞬間が与えられ作り直されるところは[抜粋 A 第四部](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part4-1.cfm)、Eros の傾きは[抜粋 A 第二部](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part2.cfm)、引きは[抜粋 A 第三部](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part3-2.cfm)、Eros と Agape は[抜粋 B 第二部](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptB/part2.cfm)）。
+
+</details>
 
 </details>
 
@@ -2182,9 +2277,13 @@ pjdhiro は、期待外れになるかどうかは、能力と、心理防衛機
 
 期待が動き出すエネルギーだとすると、防衛として働く構想が、人を動かし続けることもある、ということになります。Taylor と Brown（1988 年）は、自分や将来を実際より良く見る傾向が、ふつうの考え方の特徴で、心の健康の他の面を支えているようだ、と研究をまとめて論じました。期待が無ければ始められなかった、という面もあります。pjdhiro が引く、ひきこもりからの脱却の流れ（「[期待と信頼は、どう違うのか](#ldd-expect)」の章）でも、期待と自惚れは、最初の二つに置かれています。見分ける人も、同じ不確かさの中に立っています。だから見分けは一度で済まず、動きながらくり返されます。
 
+<details><summary>出典</summary>
+
 <!--REF:心理学-->
 
 出典：Kahneman & Tversky (1977) *Intuitive Prediction: Biases and Corrective Procedures*, Decision Research Technical Report PTR-1042-77-6（米国防高等研究計画局の委託の技術報告書。[DTIC ADA047747 の PDF の Wayback の記録](https://web.archive.org/web/20150204120725/http://www.dtic.mil/dtic/tr/fulltext/u2/a047747.pdf)（2015 年 2 月 4 日）で本文照合済。p.2-2）／[Taylor & Brown (1988)](https://doi.org/10.1037/0033-2909.103.2.193) *Psychological Bulletin* 103(2):193（[著者 Taylor の UCLA の研究室のサイトにある誌面の PDF](https://taylorlab.psych.ucla.edu/wp-content/uploads/sites/5/2014/10/1988_Illusion-and-well-being_A-social-psychological-perspective-on-mental-health.pdf) で本文照合済。p.193 の要旨）。
+
+</details>
 
 </details>
 
@@ -2262,9 +2361,13 @@ GRIT を読み解くとき、pjdhiro が先に気にかけているのは、そ�
 
 不自由でも不自由と思う念を生じず、足りなくても足りないと思う念を起こさず、整わなくても整わないと思う念を抱かないことを、侘びと心得るように、という意味です。
 
+<details><summary>出典</summary>
+
 <!--REF:東洋の思想-->
 
 出典：『精選版 日本国語大辞典』[「わび【侘・詫】」](https://kotobank.jp/word/%E4%BE%98%E3%81%B3)（小学館。コトバンクの公開版で本文照合済）／『改訂新版 世界大百科事典』[「侘」](https://kotobank.jp/word/%E4%BE%98-152618)（平凡社。堀信夫 執筆の段。コトバンクの公開版で本文照合済。『禅茶録』の一節は、この項の引用による）。
+
+</details>
 
 </details>
 
@@ -2314,9 +2417,13 @@ GRIT を読み解くとき、pjdhiro が先に気にかけているのは、そ�
 
 <strong>pjdhiro の見方：</strong>人は心理防衛機制に沿って感じてしまい、行動化することまである。それは強い意欲で止められない。精神疾患やパーソナリティ障害のように。なので、内発的動機を「都合良い方向に使う」ために、行う施策は、おそらくですが、精神医学や治療に近い
 
+<details><summary>出典</summary>
+
 <!--REF:心理学-->
 
 出典：[Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *American Psychologist* 55(1):68（前向きな潜在力 pp.69–70・取り入れ p.73。本文照合は「[内発的動機とは](intrinsic-motivation.html)」のページ）。pjdhiro の二つの言葉も、そのページに置いています。
+
+</details>
 
 </details>
 
@@ -2379,9 +2486,13 @@ GRIT を読み解くとき、pjdhiro が先に気にかけているのは、そ�
 
 </div>
 
+<details><summary>出典</summary>
+
 <!--REF:心理学-->
 
 出典：[Edmondson (1999)](https://doi.org/10.2307/2666999) *Administrative Science Quarterly* 44(2):350（MIT の授業の読み物として大学のサーバーに置かれた誌面の走査で本文照合済。定義 p.354）／[Schein (1995)](https://hdl.handle.net/1721.1/2576) "Kurt Lewin's Change Theory in the Field and in the Classroom: Notes Toward a Model of Managed Learning", MIT Sloan Working Paper 3821（MIT の機関リポジトリにある PDF の Wayback の記録（2025 年 6 月 22 日）で本文照合済。pp.3–5）／[Duckworth, Peterson, Matthews & Kelly (2007)](https://doi.org/10.1037/0022-3514.92.6.1087) *Journal of Personality and Social Psychology* 92(6):1087（著者のペンシルベニア大学の頁にあった誌面の PDF の Wayback の記録（2014 年 7 月 26 日）で本文照合済。定義 pp.1087–1088）／[Luthar, Cicchetti & Becker (2000)](https://doi.org/10.1111/1467-8624.00164) *Child Development* 71(3):543（米国国立医学図書館の PMC にある著者稿 PMC1885202 で本文照合済。p.543）／[Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *American Psychologist* 55(1):68（著者たちの Center for Self-Determination Theory のサイトにある誌面の PDF で本文照合済。pp.70–72）／[Keats, letter to George and Thomas Keats (1817 年 12 月)](https://www.gutenberg.org/ebooks/35698)（Colvin 編 *Letters of John Keats to His Family and Friends*, Macmillan, 1891 年初版・1925 年の刷の Letter XXIV を、Project Gutenberg の公開版で本文照合済。定義の文とコールリッジ・美の感覚の文は p.48）／[Ujihara, Onashi, Suzuki ほか (2026)](https://doi.org/10.7759/cureus.101208) "Negative Capability-Related Dimensions Among Local Government Public Health Nurses in Japan and Their Associated Factors", *Cureus* 18(1):e101208（出版社の公開版〔CC BY〕で本文照合済。紹介の文 p.2）／[Kilmann & Thomas (1977)](https://doi.org/10.1177/001316447703700204) "Developing a forced-choice measure of conflict-handling behavior: The 'MODE' instrument", *Educational and Psychological Measurement* 37(2):309–325（共著者 Kilmann の会社のサイトにある誌面の PDF で本文照合済。五つの型 p.309 の要旨、Thomas と Kilmann の 1974 年の質問紙 p.313・p.325、二つの軸 p.310）／[Greer, Saygi, Aaldering & de Dreu (2012)](https://doi.org/10.1111/j.1365-2923.2012.04321.x) "Conflict in medical teams: opportunity or danger?", *Medical Education* 46(10):935–942（出版社の無料公開版で本文照合済。節 Introduction・Conflict types・Effective conflict management）／[Festinger & Carlsmith (1959)](https://doi.org/10.1037/h0041593) "Cognitive consequences of forced compliance", *Journal of Abnormal and Social Psychology* 58:203–210（York University の Classics in the History of Psychology の打ち直しで本文照合済。pp.203–204・207–208。照合は「創造とは」の心理学の記録）／[『最新 心理学事典』「葛藤」](https://kotobank.jp/word/%E8%91%9B%E8%97%A4)（佐藤健二・大渕憲一 執筆。コトバンクの公開版で本文照合済）／[『デジタル大辞泉』「認知的不協和」](https://kotobank.jp/word/%E8%AA%8D%E7%9F%A5%E7%9A%84%E4%B8%8D%E5%8D%94%E5%92%8C)（小学館。コトバンクの公開版で本文照合済）／[Alvarez & Barney (2007)](https://doi.org/10.1002/sej.4) "Discovery and creation: alternative theories of entrepreneurial action", *Strategic Entrepreneurship Journal* 1(1–2):11–26（研究の拠点 effectuation.org に置かれた誌面の PDF で本文照合済。機会を見つける見方とつくる見方を二つの理論として並べる要旨 p.11）。葛藤の表を除き、よくある誤解の例は、出典のない見聞です。
+
+</details>
 
 </details>
 
@@ -2498,9 +2609,13 @@ pjdhiro は、[言語や記号や数値は一面の切り取りで、場の渦�
 
 <strong>pjdhiro の見方：</strong>思考も駆動源は謎なんですよね。Loveかもしれない。知への欲望や欠乏、安心感のための。
 
+<details><summary>出典</summary>
+
 <!--REF:哲学-->
 
 出典：Dewey (1910) *[How We Think](https://www.gutenberg.org/ebooks/37423)*, Chapter I（Project Gutenberg にあるパブリックドメインの D. C. Heath 1910 年の版で本文照合済。第 1 章の第 1 節と第 4 節）／Seibt (2022) "[Process Philosophy](https://plato.stanford.edu/entries/process-philosophy/)", *Stanford Encyclopedia of Philosophy*（公開の項で本文照合済。冒頭の節）／Adcock, Wells & Lawson (2026) "[What is Systems Thinking?](https://sebokwiki.org/wiki/What_is_Systems_Thinking%3F)", *SEBoK*（公開の項の 2026-11-13 の版で本文照合済。節 Thoughts on Systems Thinking。センゲの言い方は Senge 2006, pp.68–69 からの、この項の引用）／IDEO "[Design thinking](https://designthinking.ideo.com/)"（IDEO が公開している頁で本文照合済）／Baldwin & Clark (2000) "[More Than the Sum of Its Parts: The Impact of Modularity on the Computer Industry](https://www.library.hbs.edu/working-knowledge/more-than-the-sum-of-its-parts-the-impact-of-modularity-on-the-computer-industry)", *HBS Working Knowledge*, 2000-09-25（二人の本『Design Rules, Vol. 1』を紹介した対談。HBS が公開している頁で本文照合済。本そのものは読めていない）
+
+</details>
 
 </details>
 
@@ -2540,9 +2655,13 @@ pjdhiro は、入力を整えることの効き目を、軽く考えても二種
 
 研究の側では、一人の中でも、最初の答えとは少し違う知識に戻って二つ目の答えを出し、二つを平均すると、誤りが減るという研究があります（ヘルツォークとヘルトヴィヒ、2009 年）。
 
+<details><summary>出典</summary>
+
 <!--REF:意思決定とバイアス-->
 
 出典：Henderson (1970) "[The Product Portfolio](https://www.bcg.com/publications/1970/strategy-the-product-portfolio)", BCG（BCG が公開している頁で本文照合済）／Reeves, Moose & Venema (2014) "[BCG Classics Revisited: The Growth Share Matrix](https://www.bcg.com/en-gb/publications/2014/growth-share-matrix-bcg-classics-revisited)", BCG（BCG が公開している頁で本文照合済）／Herzog & Hertwig (2009) "[The wisdom of many in one mind](https://doi.org/10.1111/j.1467-9280.2009.02271.x)", *Psychological Science* 20(2):231（マックス・プランク人間発達研究所の図書館にあった誌面の PDF の Wayback の記録（2017 年 8 月 9 日）で本文照合済。p.231 の要旨）。
+
+</details>
 
 </details>
 
@@ -2556,9 +2675,13 @@ pjdhiro は、入力を整えることの効き目を、軽く考えても二種
 
 投資の実務でも、同じことが語られてきました。バーバーとオディーンは 2000 年、米国の一つの証券会社の 6 万 6 千あまりの家計の売買（1991〜1996 年）を調べ、いちばんよく売買した家計の、取引の費用を引いた年の成績が 11.4% で、市場の 17.9% を大きく下回ったことを示し、その売買の多さを自信過剰で説明できる、と論じました。投資家のチャーリー・マンガーは 1994 年の講演で、「ハンマーしか持たない人には、どの問題も釘に見える」という言い回しを引き、いくつもの分野の考え方を格子のように組み合わせて持つよう勧めました。視点を増やすことと、偏りを減らすことを、一つの手立てとして語っている例です。
 
+<details><summary>出典</summary>
+
 <!--REF:意思決定とバイアス-->
 
 出典：Whitehead (1925) *[Science and the Modern World](https://www.gutenberg.org/ebooks/68611)*, Chapter III（Project Gutenberg にあるパブリックドメインの Macmillan 1925 年の版で本文照合済。第 III 章、本の索引で p.72）／Morewedge, Yoon, Scopelliti, Symborski, Korris & Kassam (2015) "[Debiasing decisions](https://openaccess.city.ac.uk/id/eprint/12324/)", *Policy Insights from the Behavioral and Brain Sciences* 2(1):129（City, University of London の機関リポジトリにある著者稿で本文照合済。著者稿 pp.2–3）／Barber & Odean (2000) "[Trading is hazardous to your wealth](https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/Individual_Investor_Performance_Final.pdf)", *Journal of Finance* 55(2):773（著者 Odean のカリフォルニア大学バークレー校の頁にある誌面の PDF の Wayback の記録（2026 年 10 月 6 日）で本文照合済。p.773 の要旨）／Munger (1994) "[A Lesson on Elementary, Worldly Wisdom](https://www.stripe.press/poor-charlies-almanack/book)", 南カリフォルニア大学での講演（出版社 Stripe Press が公開している *Poor Charlie's Almanack* のウェブ版の Talk Two で本文照合済）。
+
+</details>
 
 </details>
 
@@ -2586,9 +2709,13 @@ pjdhiro は、入力を整えることの効き目を、軽く考えても二種
 
 🚧 pjdhiro の言う成長と停滞を、この二つの段階の記述にこう当てるのは Claude の読みで、pjdhiro にはまだ確かめていません。主体と客体の考えを、キーガン（1982 年）の原典の本文で確かめることも、工事中です。
 
+<details><summary>出典</summary>
+
 <!--REF:心理学-->
 
 出典：[Overgaard & Sandberg (2012)](https://doi.org/10.1098/rstb.2011.0425) "Kinds of access: different methods for report reveal different kinds of metacognitive access", *Philosophical Transactions of the Royal Society B* 367(1594):1287（出版社の PDF の Wayback の記録（2019 年 10 月 27 日）で本文照合済。p.1287。照合の記録は「[意識とは](https://uminomae.github.io/project-design-theory/as/)」の文献の記録（意識と気づき）にある）／O'Fallon (2020) "[States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf)", *Integral Review* 16(1)（本文照合済。段階を視点として定義する p.18）／Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version（本文照合済。専門家 pp.39–40、多元 pp.53・58–59）。
+
+</details>
 
 </details>
 
@@ -2600,9 +2727,13 @@ pjdhiro は、入力を整えることの効き目を、軽く考えても二種
 
 社会心理学者のキャンベルは、1976 年の論文で、少なくとも米国で見た傾向として、量的な社会指標を社会の意思決定に使えば使うほど、その指標は歪められる圧力を受けやすくなり、見張るはずの社会の動きを歪めやすくなる、と書きました。数に載せた時点で、数に載らないものは見張りの外に出ます。
 
+<details><summary>出典</summary>
+
 <!--REF:意思決定とバイアス-->
 
 出典：Campbell (1976) "[Assessing the Impact of Planned Social Change](https://jmde.journals.publicknowledgeproject.org/index.php/jmde_1/article/view/297)", Dartmouth College Occasional Paper 8（*Evaluation and Program Planning* 2(1):67, 1979 にも所収。リンク先の *Journal of MultiDisciplinary Evaluation* 7(15), 2011 の再掲（オープンアクセス誌の出版社の版）で本文照合済。p.34）。
+
+</details>
 
 </details>
 
@@ -2612,9 +2743,13 @@ pjdhiro は、入力を整えることの効き目を、軽く考えても二種
 
 スティーブ・ジョブズは、2005 年 6 月 12 日、スタンフォード大学の卒業式のスピーチで、大学をやめたあとにもぐり込んだカリグラフィーの授業が、10 年後に最初のマッキントッシュの美しい文字につながった話をしました。そして、点と点は先を見てつなぐことはできず、振り返ってつなぐしかない、だから、点はいつか何らかの形でつながると信じるしかない、と話しました。pjdhiro は、一人の中で準備が始まっていたかのように感じることを、この話に近いと見ています。
 
+<details><summary>出典</summary>
+
 <!--REF:意思決定とバイアス-->
 
 出典：Jobs (2005) "[You've got to find what you love](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)", スタンフォード大学の卒業式のスピーチ（Stanford Report, 2005 年 6 月 14 日に全文。リンク先と元の頁の Wayback の記録（2024 年 5 月 15 日・2005 年 6 月 17 日）で本文照合済）。
+
+</details>
 
 </details>
 
@@ -2648,6 +2783,13 @@ pjdhiro は、価値は顧客の意識で生まれ、顧客の知識や意識で
 善悪で裁かずに、何が価値として認識されているかを、構造として見ることができます。
 
 </details>
+
+<aside id="ldd-go-listening" class="reader-listening glow-card" aria-labelledby="ldd-go-listening-title">
+  <h3 id="ldd-go-listening-title" class="reader-listening__title">あわせて聴く</h3>
+  <p>おっくせんまん。一点へ収束しそうな瞬間に、数字を剥がす。裁かず、固定せず、出来事を模様として見る。</p>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/4JK0mde40oht6yuwDS2qYE" title="Spotifyで聴く 郷ひろみ「2億4千万の瞳 -エキゾチック・ジャパン-」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+  <p class="reader-listening__link"><a href="https://open.spotify.com/intl-ja/track/4JK0mde40oht6yuwDS2qYE">Spotifyで「2億4千万の瞳」を開く</a></p>
+</aside>
 
 ## 後半の答え
 
@@ -2754,9 +2896,13 @@ pjdhiro は、価値は顧客の意識で生まれ、顧客の知識や意識で
 
 心理学や神経科学では、これに近い現れ方を情動伝染と呼んできました。de Vignemont と Singer（2006 年）は、共感を狭く定義しました。相手の感情を見たり想像したりして、自分にも相手と同じ形の感情が生じ、しかも相手がその源だと分かっている状態です。そのうえで、情動伝染を、感情は分かち合われているが、自分と相手の区別がついていない状態として分けています。例に挙げたのは、ほかの乳児が泣くと泣き出す乳児です。pjdhiro の体験は、区別のつかないまま現れた感情に、あとから区別がつく流れとして読めます。この論の照合の記録は、「[意識とは](https://uminomae.github.io/project-design-theory/as/)」の間主観性の記録にあります。共感・情動伝染など、近い言葉の使い分けは、独立ページ「[共感とは](empathy.html#em-usage)」の表にあります。
 
+<details><summary>出典</summary>
+
 <!--REF:神経と情動-->
 
 出典：de Vignemont & Singer (2006) "[The empathic brain: how, when and why?](https://doi.org/10.1016/j.tics.2006.08.008)", *Trends in Cognitive Sciences* 10(10):435–441（機関リポジトリ HAL の著者稿で本文照合済。共感の四つの条件と、情動伝染は自分と相手の区別の条件を満たさないこと p.435）。
+
+</details>
 
 空間と時間についても、pjdhiro は、分けていたものが揺らぐ体験を持っています。
 
@@ -3374,9 +3520,13 @@ c によって、残る形は二つに分かれます。z → z² + c では、0
 
 共感と積極的傾聴（empathy and active listening）は、2025 年に中核と考える雇用主が 50% いて、本文では、今は中核だが 2030 年までに大きく増えるとは見込まれない区画（右下）に入っています。
 
+<details><summary>出典</summary>
+
 <!--REF:仕事とスキルの調査-->
 
 出典：World Economic Forum (2025) [*The Future of Jobs Report 2025*](https://www.weforum.org/publications/the-future-of-jobs-report-2025/)（[報告の PDF](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf) で本文照合済。2025 年の中核スキルの割合 図 3.3・p.35、2030 年の中核スキルの本文 p.40、図 3.6 p.41、スキルの群 表 A2・p.101）
+
+</details>
 
 </details>
 
@@ -3396,9 +3546,13 @@ c によって、残る形は二つに分かれます。z → z² + c では、0
 
 この議論の確かさには、限りがあります。ラルー自身が、ティールの組織が成果の飛躍をもたらすかは統計では示せず、逸話の証拠に頼るしかない、12 の組織の標本では広い結論は出せない、と書いています。そのうえで、伝統的な組織と同じかそれ以上の成果は示せている、とも書いています。ティール組織についての研究を集めた 2019 年の文献レビューも、この主題には総説や科学的な研究、掘り下げた実証研究が乏しい、と書いています。
 
+<details><summary>出典</summary>
+
 <!--REF:組織論-->
 
 出典：Laloux, F. (2014) *Reinventing Organizations*（邦訳『ティール組織』英治出版、2018 年）。著者は、自分のサイトの[配布の頁](https://www.reinventingorganizations.com/pay-what-feels-right.html)で、読んだあとに払う額を決める形で本を配っている（本文照合済。2014 年 1 月 31 日に作られた著者の電子版の Wayback の記録で読んだ。著者が写しを人に回さず配布の頁を紹介するよう求めているので、写しには張らない。頁はその版のもの：後の段階はより良いのでなくより複雑・どの段階にも合う状況 pp.37–38、前の段階を含んで超える p.38、仕組みと慣行の重心 pp.40–41、指導者の段階 p.41、エゴから距離をとる・恐れと欠乏から／信頼と豊かさから pp.43–44、三つの突破 p.56、逸話の証拠と 12 の組織 pp.287・290）／Laloux, F. (2015) "[The future of management is teal](https://www.strategy-business.com/article/00344)", *strategy+business*, 2015 年 7 月 6 日（同誌 2015 年秋号に載った記事の版。記事のページで本文照合済。五つの色と、色はウィルバーから借りたこと）／Wyrzykowska, B. (2019) "Teal Organizations: Literature Review and Future Research Directions", *Central European Management Journal* 27(4), 124–141（[DOI 10.7206/cemj.2658-0845.12](https://doi.org/10.7206/cemj.2658-0845.12)。DOI の行き先は今は開けず、[Wayback の記録（元は出版社の PDF、CC BY）](https://web.archive.org/web/20250724075025/https://journals.kozminski.edu.pl/system/files/Wyrzykowska.pdf)で本文照合済。実証研究が乏しい pp.124・134）
+
+</details>
 
 </details>
 
@@ -3538,9 +3692,13 @@ pjdhiro は、修行を、心のシステムからバグを取ることとして
 
 その取り組みの中で、二つでないもの（非二元）に出会い、善い・悪いという物差しが、だんだん外れていきました。<a id="ldd-shingyo"></a>手がかりになったのが般若心経です。般若心経は、「不生不滅 不垢不浄 不増不減」と、生まれると滅する、汚れると浄らか、増えると減る、という対を一つずつ打ち消していきます。分けた二つのどちらかに立つのをやめる、という形と読めます。
 
+<details><summary>出典</summary>
+
 <!--REF:東洋の思想-->
 
 出典：『般若波羅蜜多心経』玄奘訳（大正蔵 8 巻 No.251、848 頁下段「不生不滅，不垢不淨，不增不減」。[CBETA の電子テキスト](https://cbetaonline.dila.edu.tw/zh/T0251_001)で本文照合済）。
+
+</details>
 
 「[まだ分からないこと](#ldd-open)」の章の仮説「善悪や合理性は、無いのではないか」は、この経緯から出てきました。
 
