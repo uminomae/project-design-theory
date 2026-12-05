@@ -357,11 +357,11 @@ P2M は、日本でまとめられたプロジェクトとプログラムのマ�
 
 PMI・APM・AXELOS は、どれも、進め方は一つに決まっておらず、プロジェクトに合わせて選ぶものだ、と書いています。
 
-**PMI**<br>どのプロジェクトも、その固有の必要に合わせて進め方を仕立てる（tailor）必要がある、と書いています。そのうえで、プロジェクトマネジャーがよく頼る主な三つの型を挙げています。要求が初めからはっきりしていて変わりにくいときに向く予測型（最初の要求にもとづく詳しい計画を重んじ、一つの段階を終えてから次へ進む）、要求が不確かで途中で変わりそうなときに向く適応型（繰り返し少しずつ作り、変化に合わせる）、二つを組み合わせる型です。どの型にも良さがあり、どれを選ぶかはプロジェクトを進める人たちが決めることだ、と書いています。PMBOK ガイドも、2021 年の第 7 版で、12 の原則と八つの実践の領域を示す形に変わり、進め方とプロセスの仕立て（テーラリング）に一つの部を当てています。
+**PMI**<br>どのプロジェクトも、その固有の必要に合わせて進め方を仕立てる（tailor）必要がある、と書いています。そのうえで、プロジェクトマネジャーがよく頼る主な三つの型を挙げています。要求が初めからはっきりしていて変わりにくいときに向く予測型（最初の要求にもとづく詳しい計画を重んじ、一つの段階を終えてから次へ進む、伝統的な形に従う）、要求が不確かで途中で変わりそうなときに向く適応型（繰り返し少しずつ作り、変化に合わせる）、二つを組み合わせる型です。どの型にも良さがあり、どれを選ぶかはプロジェクトを進める人たちが決めることだ、と書いています。PMBOK ガイドも、2021 年の第 7 版で、12 の原則と八つの実践の領域を示す形に変わり、進め方とプロセスの仕立て（テーラリング）に一つの部を当てています。
 
-**APM**<br>プロジェクトの流れ（ライフサイクル）の型として、段階を順に進める直線型（ウォーターフォール）、利用者の声を受けて段階を繰り返す反復型（アジャイル）、二つの要素を合わせる組み合わせ型（ハイブリッド）を挙げています。どれを使うかは、求める成果と、見込まれる不確かさ・新しさ・どこまでリスクを取るかによる、と書いています。どこにでも通じる最善の進め方は無く、実際には、型の特徴を組み合わせることが多い、とも書いています。
+**APM**<br>プロジェクトの流れ（ライフサイクル）の型として、段階を順に進める直線型（ウォーターフォール）、利用者の声を受けて段階を繰り返す反復型（アジャイル）、型の要素を合わせて新しい型をつくる組み合わせ型（ハイブリッド）を挙げ、ほかに、小さな納入を重ねて目指す状態に近づく増分型と、利用者の声を受けて大きな移り変わりを重ねる進化型も挙げています。組み合わせの例は、不確かさのいちばん大きい初めの要求の把握に反復型を使い、そのあとの展開に増分型や順に進める型を使うことです。どれを使うかは、求める成果と、見込まれる不確かさ・新しさ・どこまでリスクを取るかによる、と書いています。どこにでも通じる最善の進め方は無く、実際には、型の特徴を組み合わせることが多い、とも書いています。
 
-**AXELOS**<br>方法論 PRINCE2 の原則の一つに、プロジェクトの環境に合わせて仕立てること（Tailor to suit the project environment）を置いています。仕立てるとは、好きな所だけを選んで使うことではなく、プロジェクトの複雑さに合わせて、計画と管理の度合いを整えることだ、としています。
+**AXELOS**<br>方法論 PRINCE2 の原則の一つに、プロジェクトの環境に合わせて仕立てること（Tailor to suit the project environment）を置いています。2017 年の改訂を説明した AXELOS の記事は、仕立てるとは、好きな所だけを選んで使うことではなく、PRINCE2 をプロジェクトの複雑さに合わせて整えることだ、としています。手引きの本体は、プロジェクトの環境・規模・複雑さ・重要さ・チームの力量・リスクに合わせて、使う方法そのものと、管理の仕方（報告やレビューの頻度と形式など）を整えることを、仕立ての目的に挙げています。
 
 </details>
 
@@ -371,7 +371,7 @@ PMI・APM・AXELOS は、どれも、進め方は一つに決まっておらず�
 
 APM「What is a project management life cycle?」（[APM の公式の頁](https://www.apm.org.uk/resources/what-is-project-management/what-is-a-life-cycle/)で本文を確認。2026-12-04 に開いた。"Linear (waterfall) life cycles"・"Iterative (agile) life cycles"・"Hybrid life cycles" の段と、"depending on the desired outputs, benefits and outcomes and the expected uncertainty, novelty and risk appetite"、"There is no universal best approach"）。
 
-AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publications.axelos.com/PRINCE2Agile2016/content.aspx?showNav=true&expandNav=true&page=PRA_46)。"Tailor to suit the project environment"）／AXELOS「PRINCE2 2017 Update: balancing minimum requirements and tailoring」（[AXELOS の頁](https://www.axelos.com/news/blogs/september-2017/prince2-2017-balancing-min-requirements-tailoring)。仕立ては "pick and mix" ではないこと）。今の版の PRINCE2 7 の原則の書き方は、このページでは確かめていません。P2M は、公開の資料で、進め方の選び方の記述を見つけられていません。
+AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publications.axelos.com/PRINCE2Agile2016/content.aspx?showNav=true&expandNav=true&page=PRA_46)。"Tailor to suit the project environment"）／AXELOS「PRINCE2 2017 Update: balancing minimum requirements and tailoring」（[AXELOS の頁](https://www.axelos.com/news/blogs/september-2017/prince2-2017-balancing-min-requirements-tailoring)。仕立ては "pick and mix" ではなく "tuning PRINCE2 to meet the complexity of your project" であること）／AXELOS (2017) *Managing Successful Projects with PRINCE2*, 2017 Edition, TSO（§3.7「Tailor to suit the project」。"PRINCE2 is tailored to suit the project environment, size, complexity, importance, team capability and risk." と、仕立ての目的の二つ〔使う方法が合っていること、管理が合っていること〕。2026-12-05 に本文で確認）。今の版の PRINCE2 7 の原則の書き方は、このページでは確かめていません。P2M は、公開の資料で、進め方の選び方の記述を見つけられていません。
 
 </details>
 
@@ -463,7 +463,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 <details class="ps-sub" id="プロジェクトで実際に起きていること"><summary>プロジェクトで実際に起きていること（プロジェクトの研究）</summary>
 
-シクミルたちは、プロジェクトを、予測できないこと・統制・多様な人の協力の間に緊張のある、込み入った社会的な場と見ました。そこで人が実際に経験していることや、力関係がどう働いているか、行為を動かす感情や動機を調べる研究を、ほかの研究を補うものとして提案しています（2006 年）。
+シクミルたちは、プロジェクトを、予測できないこと・統制・多様な人の協力の間に緊張のある、込み入った社会的な場と見ました。そこで人が実際に経験していることや、力関係がどう働いているか、込み入った場で行為を動かす感情の経験や、行為する人の道徳的・倫理的な動機を調べる研究を、ほかの研究を補うものとして提案しています（2006 年）。
 
 同じ論文は、構造が込み入り、不確かで、期限の厳しいプロジェクトでは、遅れを取り戻そうとするふつうの手が、かえって遅れを大きくしうる、というウィリアムズたちの事後分析を紹介しています。従来の方法を捨てるのではなく、プロジェクトを性質で分け、従来の方法と新しい方法の釣り合いを決められるようにする、という提案です。ただし、いったん混乱と遅れの動きに入ったプロジェクトには、従来の道具はおそらく合わない、とも書いています。どこへ向かうのか、誰が得て誰が失うのか、それはどんな力の働きによるのか、という問いも挙げています。
 
@@ -473,25 +473,25 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 <p class="ps-def-head"><strong>サッチマン（2007 年の増補版の序論と第 1 章）</strong>：行為を指図する表現は、その場しだいの行為を前提にしている。</p>
 
-対象は、人工知能と、人と機械のやりとりの設計です。1987 年の初版は、計画をもとに人の行為を捉える、当時の人工知能の計画の考え方を、複写機を使う人の録画から問い直しました。原文は "the ways in which prescriptive representations presuppose contingent forms of action that they cannot fully specify"（p.3）です。計画をもとにした設計の説明は p.10、初版の章の組み立ては pp.3–4 にあります。ふだんの仕事の中で機械を使う様子でなく、指図に従って使ってみる場面を細かく見たものだ、と著者は書いています（p.4）。
+対象は、人工知能と、人と機械のやりとりの設計です。1987 年の初版は、計画をもとに人の行為を捉える、当時の人工知能の計画の考え方を、複写機を使う人の録画から問い直しました。原文は "the ways in which prescriptive representations presuppose contingent forms of action that they cannot fully specify"（p.3）です。計画をもとにした設計の説明は p.10 にあります。初版の本文は増補版の第 2〜10 章に収められていて、pp.3–4 は、その組み立てを増補版の章番号で説明しています（増補版の第 4 章「Interactive Artifacts」と第 5 章「Plans」は、初版では第 2 章と第 3 章）。ふだんの仕事の中で機械を使う様子でなく、指図に従って使ってみる場面を細かく見たものだ、と著者は書いています（p.4）。
 
-出典：Suchman (2007) *Human–Machine Reconfigurations: Plans and Situated Actions, 2nd Edition*, Cambridge University Press（[出版社の公開の抜粋](https://assets.cambridge.org/97805218/58915/excerpt/9780521858915_excerpt.pdf)で pp.1–10 の本文を確認）。
+出典：Suchman (2007) *Human–Machine Reconfigurations: Plans and Situated Actions, 2nd Edition*, Cambridge University Press（[出版社の公開の抜粋](https://assets.cambridge.org/97805218/58915/excerpt/9780521858915_excerpt.pdf)で pp.1–10 の本文を確認）／Suchman (1987) *Plans and Situated Actions: The Problem of Human–Machine Communication*, Cambridge University Press（[出版社の公開の前付け](https://assets.cambridge.org/97805213/37397/frontmatter/9780521337397_frontmatter.pdf)で目次を確認）。
 
 <p class="ps-def-head"><strong>ミンツバーグとウォーターズ（1983）・ミンツバーグ（1994）</strong>：前もってはっきりとは意図されていなかったのに、形になる戦略がある。</p>
 
 対象は、会社・新聞社・大学・政府などの組織の戦略です。創発的戦略の原文は "patterns realized although never specifically intended"（1983 年、p.60）です。1994 年の論文は、戦略計画の落とし穴を論じたもので、原文は "Strategies inevitably exhibit some emergent qualities, and even when largely deliberate, they often appear less formally planned than informally visionary." と "We think in order to act, to be sure, but we also act in order to think. We try things, and when something works, our experiments gradually converge into viable patterns that become strategies." です。
 
-出典：Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, *The Executive Mind*, Jossey-Bass, pp.58–83（[著者のサイトにある本のスキャン](https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf)で本文を確認。図と定義は p.60、調べた組織は p.61）／[Mintzberg (1994)](https://doi.org/10.1016/0024-6301(94)90185-6) "Rethinking Strategic Planning Part I: Pitfalls and Fallacies", *Long Range Planning* 27(3):12–21（[著者のサイトに置かれた誌面の写し](https://mintzberg.org/sites/default/files/article/download/rethinking_strategic_planning_1.pdf)で本文を確認。"We think" と "We try things" の文は p.17、"Strategies" の文は p.19）。
+出典：Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, *The Executive Mind*, Jossey-Bass, 1983（初版。副題を付けた *The Executive Mind: New Insights on Managerial Thought and Action* の形でも載る。[CiNii Books の書誌](https://ci.nii.ac.jp/ncid/BA01468770)）, pp.58–83（[著者のサイトにある本のスキャン](https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf)で本文を確認。図と定義は p.60、調べた組織は p.61）／[Mintzberg (1994)](https://doi.org/10.1016/0024-6301(94)90185-6) "Rethinking Strategic Planning Part I: Pitfalls and Fallacies", *Long Range Planning* 27(3):12–21（[著者のサイトに置かれた誌面の写し](https://mintzberg.org/sites/default/files/article/download/rethinking_strategic_planning_1.pdf)で本文を確認。"We think" と "We try things" の文は p.17、"Strategies" の文は p.19）。
 
 <p class="ps-def-head"><strong>ショーン（1992）</strong>：意図は、設計の途中で育つ。</p>
 
-対象は、建築の設計です。設計の授業で、学生が小さすぎると見た六つの教室を L 字の形に並べ直し、思っていなかった良さに気づく場面を分析しています。原文は "A designer sees, moves, and sees again."（p.133）、"An evolving intention is one of the outputs of her designing."（p.135）です。考えに入れる面を一度に全部並べず、動かすたびに気づいた面を一つずつ入れていくことが、複雑さを扱えるようにする、とも書いています（p.136）。
+対象は、建築の設計です。設計の授業で、学生が小さすぎると見た六つの教室を、二学年ずつまとめた三つの L 字の形に並べ直し、その一回の動きから、思っていなかった良さにいくつも気づく場面を分析しています。原文は "A designer sees, moves, and sees again."（p.133）、"An evolving intention is one of the outputs of her designing."（p.135）です。考えに入れる面を初めから全部並べず、一つの面から動き始め、動きの思わぬ結果に気づくにつれて、ほかの面を少しずつ取り込んでいくことが、複雑さを扱えるようにする、とも書いています（p.136）。
 
 出典：[Schön (1992)](https://doi.org/10.1007/BF01580516) "Designing as Reflective Conversation with the Materials of a Design Situation", *Research in Engineering Design* 3(3):131–147（[オスロ大学の授業の頁に置かれた誌面の写し](https://www.uio.no/studier/emner/matnat/ifi/IN1060/v25/pensum/schon_design-conversation.pdf)で本文を確認）。
 
 <p class="ps-def-head"><strong>シクミルほか（2006）・シクミルとホジソン（2006）</strong>：プロジェクトで実際に何が起きているかを見る。</p>
 
-対象は、プロジェクトの研究と実務です。英国の研究のネットワーク Rethinking Project Management の議論をもとにした論文で、ほかの研究の流れと競うものでなく補うものだ、と断っています（"complementary to (and not competing with)"、pp.675–676）。プロジェクトの見方の原文は "complex social settings characterized by tensions between unpredictability, control and collaborative interaction among diverse participants"（p.676）、誰が得て誰が失うかの問いは "Who gains and who loses while going there, and by which mechanisms of power?"（p.681 の表 2）です。遅れを取り戻す手の分析は pp.682–684 にあり、従来の方法を無視して移ればよいのではない、という断りと、釣り合い（"an appropriate balance"）の話が続きます（pp.683–684）。混乱と遅れの動きに入ったあとの、従来の道具についての原文は "probably inappropriate for managing the project" です（p.684）。感情や動機を挙げた所は p.676 にあります（"the experience of emotions and feelings that drive action in complex environments"）。
+対象は、プロジェクトの研究と実務です。英国の研究のネットワーク Rethinking Project Management の議論をもとにした論文で、ほかの研究の流れと競うものでなく補うものだ、と断っています（"complementary to (and not competing with)"、pp.675–676）。プロジェクトの見方の原文は "complex social settings characterized by tensions between unpredictability, control and collaborative interaction among diverse participants"（p.676）、誰が得て誰が失うかの問いは "Who gains and who loses while going there, and by which mechanisms of power?"（p.681 の表 2）です。遅れを取り戻す手の分析は pp.682–684 にあり、従来の方法を無視して移ればよいのではない、という断りと、釣り合い（"an appropriate balance"）の話が続きます（pp.683–684）。混乱と遅れの動きに入ったあとの、従来の道具についての原文は "probably inappropriate for managing the project" です（p.684）。感情と動機は、p.676 の箇条書きに、別の項目として挙がっています（"the experience of emotions and feelings that drive action in complex environments"、"the understanding of the actors’ moral and ethical motives"）。
 
 同じ年のシクミルとホジソンの論文は、今のやり方が保たれることで誰の利害が満たされているのか、と問いました（"Whose interests are being served by the reproduction of the status quo in the field?"、p.112）。あとの節で、プロジェクトマネジメントの側が自分の限界に気づいていないと言うのではない、と断り、ただし、これまでの応じ方は技術に頼る解決や量的な方法を、いっそう強めることだった、と書いています（p.115）。
 
@@ -537,7 +537,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 **問題を解く営み（リッテルとウェバー、ブキャナン）**<br>リッテルとウェバーは、社会の計画の問題は、はっきりと定義できない「厄介な（wicked）」問題だ、と書きました（1973 年）。リッテルは、デザイナーが扱う問題の多くもこの厄介な問題だ、と論じていました。デザインの研究者ブキャナンは、それを受けて、デザインには、デザインする人が思い描くもののほかに固有の主題が無く、デザインする人は、そのつどの状況から主題を見出すか、作り出す、と書いています（1992 年）。デザインの領域として、記号と視覚の伝達、物、活動と組織されたサービス、複雑なシステムや環境の四つを挙げ、どのデザイナーにも開かれた「発明の場」だとしています。活動とサービスのデザインには、意思決定と戦略の計画も入る、と書いています。
 
-**意味をつかむ推論の仕方（ローソン、クロス）**<br>ヨハンソン＝シェルドベリたちがこの流れに挙げるのは、デザインの研究者ローソンとクロスです。クロスは、教育には、科学と人文に並ぶ「第三の領域」が欠けていて、それがデザインである、と書き、デザインに固有の知り方を論じました（1982 年）。推論の形からは、デザインの研究者ドルストが、目指す価値だけが分かっているときに、作るもの（何を）とその働き方（どのように）を同時に作り出すことが、デザイン思考の芯と見られることが多い、と書いています（2010 年）。
+**意味をつかむ推論の仕方（ローソン、クロス）**<br>ヨハンソン＝シェルドベリたちがこの流れに挙げるのは、デザインの研究者ローソンとクロスです。クロスは、教育には科学と人文に並ぶ「第三の領域」が欠けている、という王立美術大学（RCA）の研究の結論と、アーチャーたちがそれをデザインと呼んだことを受けて、デザインに固有の知り方を論じました（1982 年）。推論の形からは、デザインの研究者ドルストが、目指す価値だけが分かっているときに、作るもの（何を）とその働き方（どのように）を同時に作り出すことが、デザイン思考の芯と見られることが多い、と書いています（2010 年）。
 
 **意味を創ること（クリッペンドルフ）**<br>ヨハンソン＝シェルドベリたちは、五つめの流れに、クリッペンドルフ（2006 年）の、デザインを意味を創ることとして見る論を挙げています。
 
@@ -563,7 +563,9 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 出典：Buchanan (1992) "Wicked Problems in Design Thinking", *Design Issues* 8(2):5–21（[DOI 10.2307/1511637](https://doi.org/10.2307/1511637)。[MIT の教員のページに置かれた誌面の写し](https://web.mit.edu/jrankin/www/engin_as_lib_art/Design_thinking.pdf)で本文を確認。四つの領域は pp.9–10、主題の段は p.16）。
 
-<p class="ps-def-head"><strong>クロス（1982）</strong>：教育には、科学と人文に並ぶ「第三の領域」が欠けていて、それがデザインである。</p>
+<p class="ps-def-head"><strong>クロス（1982）</strong>：教育に欠けている、科学と人文に並ぶ「第三の領域」（王立美術大学の研究で、アーチャーたちがデザインと呼んだもの）から、デザインに固有の知り方を論じる。</p>
+
+原文は "A principal outcome of the Royal College of Art's research project on Design in General Education was the re-statement of a belief in a missing 'Third Area' of education (RCA, 1979)." で、続けて、アーチャー（1979）と王立美術大学の同僚たちが、それを "Design with a capital D" と呼んだ、と書いています。
 
 出典：Cross (1982) "Designerly ways of knowing", *Design Studies* 3(4):221–227（[DOI 10.1016/0142-694X(82)90040-0](https://doi.org/10.1016/0142-694X(82)90040-0)。誌面の前の版である、Open University の Design Education Research Note 9〔1982 年 1 月〕の [Wayback の記録](https://web.archive.org/web/20240330215527/https://oro.open.ac.uk/88976/1/DERN09.pdf)で本文を確認。第 1 節）。
 
@@ -628,7 +630,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 | プロジェクト | 行う取り組み（PMI・APM・AXELOS） | 一時的に集まる組織（バッカー）、一時的なマネジメントの環境（英国政府）、先に立てる計画（辞書） | 仕事の単位か、人の集まりや場か、紙の上の案か |
 | プロジェクトの成果 | 作るもの（PMI） | それで起きることと得られるもの（APM）、ベネフィット（価値）の達成につながる成果（AXELOS） | どこまで先を成果と見るか |
 | プロジェクトマネジメント | 知識・技能・道具・技法を当てること（PMI）、プロセス・方法・技能・知識・経験を当てること（APM） | 計画し、任せ、見守り、意欲を引き出す働き（AXELOS）、チームを組み、専門の職能を使って確かな成果を得る実践の能力（P2M） | 体系を当てることか、人を動かす力か |
-| 進め方 | 詳しい計画にもとづき、段階を終えてから次へ（予測型・直線型） | 繰り返し少しずつ作り、変化に合わせる（適応型・反復型） | 途中で変えることが、外れか、ふつうの一手か |
+| 進め方 | 最初の要求にもとづく詳しい計画で進める（予測型・直線型） | 繰り返しや小分けの納入で作り、変化に合わせる（適応型・反復型・増分型） | 途中で変えることが、外れか、ふつうの一手か |
 | 計画 | あらかじめ方法や順序を考えること、またその内容（辞書） | 過程を段階に分けて形式化した手続き（ミンツバーグ） | 考えることか、決まった手続きか |
 | デザイン（構想を含む） | 意匠、目に見える形（辞書） | 計画・設計、まだ無いものの輪郭を先に引くこと（辞書・designare）。問題を解く営み（サイモン）、主題を見出す営み（ブキャナン）。組織の定まらない問題に向き合う経営の力（経営の中のデザイン思考） | 見た目か、構想と設計か。解くのか、見出すのか |
 
@@ -683,14 +685,14 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認。pp.9–11, 13, 25, 27, 29, 31, 34, 37–38, 40–42, 48, 50, 57–59, 61–64, 71–72, 76, 84–85, 88–89。頁は論文の刷りの頁）。段階の名と順は「[発達段階とは](developmental-stages.html)」の最初の章の表と同じです。
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認。pp.9–11, 13, 25, 27, 29, 31, 34, 37–38, 40–42, 48, 50, 57–59, 61–64, 71–72, 76, 84–85, 88–89。頁は論文の刷りの頁）／Hy, L. X., & Loevinger, J. (1996). *Measuring Ego Development*, 2nd ed., Lawrence Erlbaum Associates（[出版社の試し読み](https://api.pageplace.de/preview/DT0400.9781317779247_A23925125/preview-9781317779247_A23925125.pdf)で本文を確認。レヴィンジャーの文は p.4。クック＝グロイターは p.9 で、この頁を示して引いている）。段階の名と順は「[発達段階とは](developmental-stages.html)」の最初の章の表と同じです。
 
 </details>
 
 <details><summary>詳しく — 原文</summary>
 
 - Cook-Greuter (2013) p.25（自己保護）：「They are people of action, not of thought and planning.」「Rules are recognized, but mostly followed for immediate advantage or to avoid punishment.」
-- p.9：「When our current meaning making system is disturbed, we tend to deny or ignore the intrusion in order to remain safely with what we know. The greater the perceived threat, the more we may cement our current way of seeing things」「Defenses are vital for survival and for coping with stressors.」「Other defenses are more psychological such as, for example, denial, projection and rationalization」。レヴィンジャーの文：「the ego maintains its stability, its identity, and its coherence by selectively gating out observations inconsistent with its current state – granting that one person’s coherence is another person’s gibberish」
+- p.9：「When our current meaning making system is disturbed, we tend to deny or ignore the intrusion in order to remain safely with what we know. The greater the perceived threat, the more we may cement our current way of seeing things」「Defenses are vital for survival and for coping with stressors.」「Other defenses are more psychological such as, for example, denial, projection and rationalization」。レヴィンジャーの文：「the ego maintains its stability, its identity, and its coherence by selectively gating out observations inconsistent with its current state – granting that one person’s coherence is another person’s gibberish」（Hy & Loevinger 1996, p.4 の文を引いたもの）
 - p.10：「the relationship to almost any concept can be shown to differ along the developmental path.」
 - p.11：「What a particular concept means depends on the user and his or her relationship or view of a given concept.」「Structure looks at the way a person responds to life, at what is in their awareness and how they frame that awareness. Content refers to the choice of topics and concepts a person mentions.」「These concepts have been adopted in all kinds of contexts at various levels of understanding.」
 - p.13：「knowing about something has little relationship to being able to integrate that understanding into one’s living and being.」
@@ -727,19 +729,19 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 **防衛**<br>心には、不安や苦痛から自分を守る動きがあり、防衛と呼ばれます（「[心理的防衛機制とは](defense-mechanisms.html)」）。クック＝グロイターは、いまの意味づけの仕組みが乱されると、人は、知っていることの中に安全にとどまろうとして、乱すものを否認したり、見ないでいたりしやすい、脅威が大きく感じられるほど、今の見方を固めることがある、と書いています。心理的な防衛の例には、否認・投影・合理化を挙げています。一方で、防衛は、生きのびることとストレスへの対処に欠かせない、とも書いています（p.9）。
 
-**レヴィンジャーの文**<br>クック＝グロイターが引くレヴィンジャーは、自我は、いまの状態と合わない観察を選んで締め出すことで、自分の安定とまとまりを保つ、と書き、ある人にとって筋の通ったことが、別の人には意味をなさない言葉になる、とも認めています（p.9）。
+**レヴィンジャーの文**<br>クック＝グロイターが引くレヴィンジャー（ハイとの共著の本の p.4）は、自我は、いまの状態と合わない観察を選んで締め出すことで、自分の安定とまとまりを保つ、と書き、ある人にとって筋の通ったことが、別の人には意味をなさない言葉になる、とも認めています（クック＝グロイターの p.9）。
 
 </details>
 
 <details><summary>ほかの論者は、すれ違いをどう書いてきたか</summary>
 
-**カーライル**<br>組織の知識の境目を、三つに分けています。言葉が違う境目、意味が違う境目、利害が違う境目です。それぞれに、共通の言葉、共通の意味、共通の利害が要るとし、知識を移す、訳す、作り変える、という当たり方を対応させます。共通の言葉はなお要るが、今の言葉ではもう足りない、と書き、境目にあるのは意味の違いだけでなく利害の違いでもある、とも書いています。利害が違う境目に、知識を移すやり方で当たると、食い違いと硬直が起きる、としています（2004 年、pp.5–7）。
+**カーライル**<br>組織の知識の境目を、込み入り方の違う三つに分けています（統語の境目、意味の境目、実用の境目）。込み入るにつれて、要る共通の知識も、共通の言葉、共通の意味、共通の利害と重くなり、知識を移す、訳す、作り変える、という当たり方を対応させます。条件が安定している境目なら、共通の言葉で、関わる人どうしの違いと依存を扱えます。新しさが出ると、共通の言葉はなお要るが、今の言葉ではもう足りない、と書き、境目にあるのは意味の違いだけでなく利害の違いでもある、とも書いています。利害が違う境目に、知識を移すやり方で当たると、食い違いと硬直が起きる、としています（2004 年、pp.5–7）。
 
-**スターとグリーズマー**<br>立場の違う人どうしが一緒に働くとき、合意は、協働にも仕事をやり遂げることにも、欠かせないものではない、と書いています（1989 年、p.388）。使う側それぞれの事情に合わせて変わるほど柔らかく、それでいて場所をまたいで同じものと分かるほど丈夫なものを、境界物と呼びました（p.393）。
+**スターとグリーズマー**<br>立場の違う人どうしが一緒に働くとき、合意は、協働にも仕事をやり遂げることにも、欠かせないものではない、と書いています（1989 年、p.388）。いくつもの社会的な世界にまたがって住み、それぞれの世界が求める情報を満たすもので、使う側それぞれの事情と制約に合わせて変わるほど柔らかく、それでいて場所をまたいで同じものと分かるほど丈夫なものを、境界物と呼びました（p.393）。
 
-**この章とのつながり**<br>どちらも、言葉や意味がそろわないまま、人がどう一緒に働くかを書いています。
+**この章とのつながり**<br>どちらも、立場の違う人のあいだで、知識や仕事をどう受け渡すかを書いています。カーライルは、境目に応じて共通の言葉・意味・利害を作り直すことを、スターとグリーズマーは、合意が無くても協働を支える境界物を見ています。
 
-出典：Carlile, P. R. (2004). [The Dynamics of Firm Knowledge and Competitive Advantage: A Framework and Case Example](https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/oklc6/papers/carlile.pdf)（学会の発表原稿。本文で確認。pp.5–7）。Star, S. L., & Griesemer, J. R. (1989). Institutional Ecology, ‘Translations’ and Boundary Objects. *Social Studies of Science*, 19(3), 387–420（本文で確認。pp.388, 393）。
+出典：Carlile, P. R. (2004). [The Dynamics of Firm Knowledge and Competitive Advantage: A Framework and Case Example](https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/oklc6/papers/carlile.pdf)（学会の発表原稿。原稿の日付は 2004 年 12 月 16 日で、2005 年 3 月 17〜19 日の第 6 回 OKLC〔[会議の記録](https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/oklc6/)〕で発表。本文で確認。pp.5–7）。Star, S. L., & Griesemer, J. R. (1989). [Institutional Ecology, ‘Translations’ and Boundary Objects: Amateurs and Professionals in Berkeley’s Museum of Vertebrate Zoology, 1907–39](https://doi.org/10.1177/030631289019003001). *Social Studies of Science*, 19(3), 387–420（本文で確認。pp.388, 393）。
 
 原文：「a common language is still required, but the current one is no longer sufficient」「not simply differences in meaning, but differences in interests as well」（Carlile 2004）。「Consensus is not necessary for cooperation nor for the successful conduct of work.」（Star & Griesemer 1989, p.388）
 
@@ -755,27 +757,27 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 心理学者のカーネマンとトヴェルスキーは、1977 年の報告書で、科学者や書き手は、仕事を終えるのにかかる時間を少なく見積もりやすいことで知られている、と書きました。目の前の計画の中身から先を見積もり、似た事例の結果の分布を見ないことから、この見積もりの甘さが生まれる、という見方です。
 
-心理学者のビューラーたちは、1994 年の論文で、この傾向を確かめました。似た計画のほとんどが遅れたと知っていても、自分の計画は予定どおり進むと自信を持って信じる傾向は、計画錯誤（planning fallacy）と呼ばれてきました。卒業論文を書く学生に、書き終える日を見積もってもらった調査では、見積もりの平均は 33.9 日で、実際にかかったのは平均 55.5 日でした。いちばん確かだと答えた見込みまでに書き終えた学生は、3 割に届きませんでした（29.7%）。
+心理学者のビューラーたちは、1994 年の論文で、この傾向を確かめました。似た計画のほとんどが遅れたと知っていても、自分の計画は予定どおり進むと自信を持って信じる傾向は、計画錯誤（planning fallacy）と呼ばれてきました。卒業論文の科目の最後の学期にいる心理学の学生 37 人に、仕上げた論文をいつ出すかを、できるだけ正確に見積もってもらった調査では、調査の日から数えて、見積もりの平均は 33.9 日で、実際に出すまでにかかったのは平均 55.5 日でした（記録を取った間に出した 33 人の平均）。いちばん正確だと答えた見込みまでに出し終えた学生は、3 割に届きませんでした（37 人のうち 29.7%）。
 
 カーネマンとロヴァロは、1993 年の論文で、見積もりの二つの見方を分けました。内からの見方は、その件の細部、いまある計画の中身、起こりそうな障害と、その越え方の考えから先を描きます。外からの見方は、似た件と比べる統計の見方で、先の筋書きを細かく描こうとはしません。楽観しすぎた見積もりは、計画と筋書きに見込みを繋ぎとめる、内からの見方から生まれる、と二人は書いています。
 
-大きな事業の計画を研究してきたフリュヴビヤは、2006 年の論文で、この考えを大きな事業の見積もりに当てました。見積もりの外れには、二つの説明があります。一つは楽観の偏りで、多くの人が、実際の経験が支える以上に先の出来事を明るく見る傾向です。もう一つは戦略的な虚偽で、自分の事業が承認され、資金を得られるように、便益を大きく、費用を小さく見積もることです。前者は意図しない自己欺瞞で、後者は意図した嘘だ、とフリュヴビヤは分けています。そのうえで、外からの見方を実務に移す手順として、参照クラス予測を挙げています。似た過去の事業の集まり（参照クラス）を決め、その結果の分布を立て、当の事業をその分布の中に置く、という三つの手順です。
+大きな事業の計画を研究してきたフリュヴビヤは、2006 年の論文で、この考えを大きな事業の見積もりに当てました。見積もりが一方へ偏って外れ続けることは、データや予測のモデルの不備という技術の説明では説明しきれず、心理と政治の二つの説明のほうがよく合う、と書いています。一つは楽観の偏りで、多くの人が、実際の経験が支える以上に先の出来事を明るく見る傾向です。もう一つは戦略的な虚偽で、自分の事業が承認され、資金を得られるように、便益を大きく、費用を小さく見積もることで、政治と組織の圧力から生まれます。前者は意図しない自己欺瞞で、後者は意図した嘘だ、とフリュヴビヤは分け、二つは直し方も違う、としています。そのうえで、外からの見方を実務に移す手順として、参照クラス予測を挙げています。似た過去の事業の集まり（参照クラス）を決め、その結果の分布を立て、当の事業をその分布の中に置く、という三つの手順です。
 
 <p class="ps-def-head"><strong>計画が外れたとき、人はどう振る舞いやすいか</strong></p>
 
-ビューラーたちは、帰属（出来事の原因をどこに置くか）も調べました。人は、自分の過去の遅れを、外の、一時的で、その時だけの事情で説明しやすく、知り合いの同じ遅れは、それより内の事情で説明しやすい、という結果です。周りからは先延ばしをする人に見えても、本人は自分を事情の犠牲者と見ている、と書いています。そうして過去の遅れが次の見積もりに生かされないことも、計画錯誤が続くわけの一つとされます。
+ビューラーたちは、帰属（出来事の原因をどこに置くか）も調べました。自分が見込みどおりに終えられなかった件を一つと、知り合いの似た件を一つ思い出して、わけを説明してもらうと、自分の遅れの説明は、知り合いの遅れの説明より、外の、一時的で、その件だけの事情によるものと判定されました。調べる前の見方として、周りからは先延ばしをする人に見えても、本人は自分を事情の犠牲者と見る、と書いています。そうして過去の遅れが次の見積もりに生かされないことも、計画錯誤が続くわけの一つとされます。
 
-組織行動の研究者のストーは、1976 年の論文で、経営学部の学生に事業への投資の判断を演じてもらう実験をしました。前に自分が選んだ道で悪い結果が出たとき、その結果に自分が責任を負う人ほど、同じ道に多くの資源を注ぎ込みました。前の判断を正当化したいために、悪い結果を前にして関与を強め、それがさらに悪い結果を招くことがある、という見方です。
+組織行動の研究者のストーは、1976 年の論文で、経営学部の学生 240 人に事業への投資の判断を演じてもらう実験をしました。最初の投資先を自分で選んだ組と、前の担当者が選んだ組に分け、その後の業績の良し悪しを変えて比べると、自分で選んだ道で悪い結果が出た組が、同じ道にいちばん多くの資源を注ぎ込みました。前の判断を正当化したいために、悪い結果を前にして関与を強め、それがさらに悪い結果を招くことがある、という見方を、実験の前に示しています（p.29）。
 
 <p class="ps-def-head"><strong>人は、どう決めているのか</strong></p>
 
-人がどう決めているかの研究も、プロジェクトの進め方に関わります。意思決定の研究は、人が選択肢を全部は知らないまま十分によいところで探すのを止め、慣れた現場では、比べずに状況の型を見分けて決めていることを報告してきました（「[意思決定とは](decision-making.html)」）。
+人がどう決めているかの研究も、プロジェクトの進め方に関わります。意思決定の研究は、人が選択肢を全部は知らないまま十分によいところで探すのを止めることや、経験のある人が、時間に追われ、状況の変わりやすい現場では、いくつもの案を並べて比べるより、状況の型を見分けて浮かんだ一案を頭の中で試して確かめ、決めていることを報告してきました（「[意思決定とは](decision-making.html)」）。
 
-ここまでの研究は、計画の中身の良し悪しより、計画を立て、見積もり、外れを受け止める人の心のくせを見てきました。予測型と適応型のどちらを選ぶかも、その人が先の分からなさをどう感じているかと無関係ではないのかもしれません。
+ここまでの研究は、計画の中身の良し悪しより、計画を立て、見積もり、外れを受け止める人の心のくせ（戦略的な虚偽では、見積もりを曲げる組織の圧力）を見てきました。予測型と適応型のどちらを選ぶかも、その人が先の分からなさをどう感じているかと無関係ではないのかもしれません。
 
 <details><summary>出典</summary>
 
-出典：Kahneman & Tversky (1977) *Intuitive Prediction: Biases and Corrective Procedures*, Decision Research Technical Report PTR-1042-77-6（[DTIC ADA047747 の PDF の Wayback の記録](https://web.archive.org/web/20150204120725/http://www.dtic.mil/dtic/tr/fulltext/u2/a047747.pdf)で本文を確認。p.2-2）／[Buehler, Griffin & Ross (1994)](https://doi.org/10.1037/0022-3514.67.3.366) "Exploring the 'planning fallacy': Why people underestimate their task completion times", *Journal of Personality and Social Psychology* 67(3):366–381（[フロリダ大学の授業の資料に置かれた誌面の写し](https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf)で本文を確認。定義は p.366、卒業論文の調査〔Study 1〕は p.369、事情の犠牲者の段は p.368、帰属の結果のまとめは p.379）／[Kahneman & Lovallo (1993)](https://doi.org/10.1287/mnsc.39.1.17) "Timid choices and bold forecasts: A cognitive perspective on risk taking", *Management Science* 39(1):17–31（[stafforini.com に置かれた誌面の写し](https://pdf.stafforini.com/kahneman-1993-timid-choices-bold.pdf)で本文を確認。要旨は p.17、内からの見方と外からの見方の定義は p.25）／[Flyvbjerg (2006)](https://doi.org/10.1177/875697280603700302) "From Nobel Prize to project management: Getting risks right", *Project Management Journal* 37(3):5–15（[著者の大学の頁に置かれた誌面の写しの Wayback の記録](http://web.archive.org/web/20161010033456/http://flyvbjerg.plan.aau.dk/Publications2006/Nobel-PMJ2006.pdf)で本文を確認。楽観の偏りと戦略的な虚偽は p.6、自己欺瞞と嘘の区別は p.7、参照クラス予測の三つの手順は p.8）／[Staw (1976)](https://doi.org/10.1016/0030-5073(76)90005-2) "Knee-deep in the big muddy: A study of escalating commitment to a chosen course of action", *Organizational Behavior and Human Performance* 16(1):27–44（[gwern.net に置かれた誌面の写し](https://gwern.net/doc/psychology/cognitive-bias/sunk-cost/1976-staw.pdf)で本文を確認。実験の結果は p.27、前の判断を正当化する見方は p.29）。
+出典：Kahneman & Tversky (1977) *Intuitive Prediction: Biases and Corrective Procedures*, Decision Research Technical Report PTR-1042-77-6（[DTIC ADA047747 の PDF の Wayback の記録](https://web.archive.org/web/20150204120725/http://www.dtic.mil/dtic/tr/fulltext/u2/a047747.pdf)で本文を確認。p.2-2）／[Buehler, Griffin & Ross (1994)](https://doi.org/10.1037/0022-3514.67.3.366) "Exploring the 'planning fallacy': Why people underestimate their task completion times", *Journal of Personality and Social Psychology* 67(3):366–381（[フロリダ大学の授業の資料に置かれた誌面の写し](https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf)で本文を確認。定義は p.366、卒業論文の調査〔Study 1〕は p.369、事情の犠牲者の段は p.368、帰属の結果のまとめは p.379）／[Kahneman & Lovallo (1993)](https://doi.org/10.1287/mnsc.39.1.17) "Timid choices and bold forecasts: A cognitive perspective on risk taking", *Management Science* 39(1):17–31（[stafforini.com に置かれた誌面の写し](https://pdf.stafforini.com/kahneman-1993-timid-choices-bold.pdf)で本文を確認。要旨は p.17、内からの見方と外からの見方の定義は p.25）／[Flyvbjerg (2006)](https://doi.org/10.1177/875697280603700302) "From Nobel Prize to project management: Getting risks right", *Project Management Journal* 37(3):5–15（[著者の大学の頁に置かれた誌面の写しの Wayback の記録](http://web.archive.org/web/20161010033456/http://flyvbjerg.plan.aau.dk/Publications2006/Nobel-PMJ2006.pdf)で本文を確認。楽観の偏りと戦略的な虚偽は p.6、自己欺瞞と嘘の区別は p.7、参照クラス予測の三つの手順は p.8）／[Staw (1976)](https://doi.org/10.1016/0030-5073(76)90005-2) "Knee-deep in the big muddy: A study of escalating commitment to a chosen course of action", *Organizational Behavior and Human Performance* 16(1):27–44（[gwern.net に置かれた誌面の写し](https://gwern.net/doc/psychology/cognitive-bias/sunk-cost/1976-staw.pdf)で本文を確認。実験の結果は p.27、二つの組の分け方は pp.30–32、前の判断を正当化する見方は p.29）／Klein (1993) "A Recognition-Primed Decision (RPD) Model of Rapid Decision Making", in G. A. Klein, J. Orasanu, R. Calderwood & C. E. Zsambok (Eds.), *Decision Making in Action: Models and Methods*, Ablex, 第 6 章（[Klein の会社の頁に置かれた本の写し](https://www.shadowboxtraining.com/wp-content/uploads/2024/09/Klein-et-al-1993-Decision-Making-in-Action-Models-and-Methods.pdf)で本文を確認。一案を頭の中で試す段は pp.139–140、見分けて決めやすい条件と、分析して決めやすい条件は p.146）。
 
 </details>
 
@@ -928,13 +930,13 @@ pjdhiro は、自分のことを、未来の像と計画と信念を持つ力強
 
 三つは、同じ営みを別の向きから並べたもので、どれかが正しいのではありません。思考のフローで進めているあいだも、経験のフローと心理のフローは、同じ時間に進んでいます。
 
-**二つの領域をつなぐ、という仮説**<br>pjdhiro は、ここに一つの仮説を置いています。経営学が対象にしてきた世界が人に求めるものと、発達心理学者のキーガンが「大人のカリキュラム」と表現した領域が求めるものとは、違いがあるように見える、という仮説です。キーガンは、親になること、パートナーであること、働くこと、多様になる社会で生きることを、現代の大人のほとんどが同時に取っている科目にたとえ、大人の生活の隠れたカリキュラムと呼びました。そのカリキュラムは、周りの価値と期待から少し距離をとることを人に求めていて、それを修めるには、周りの価値と期待に形づくられる心から、自分の信念の体系で選び取る心へ移ることが要る、とキーガンは書いています（ここで言う違いは、上下の優劣ではありません。「[発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。
+**二つの領域をつなぐ、という仮説**<br>pjdhiro は、ここに一つの仮説を置いています。経営学が対象にしてきた世界が人に求めるものと、発達心理学者のキーガンが「大人のカリキュラム」と表現した領域が求めるものとは、違いがあるように見える、という仮説です。キーガンは、現代の西洋の文化を一つの学校に見立て、親になること、パートナーであること、働くこと、多様になる社会で生きることを、そこで大人のほとんどが同時に取っている科目にたとえ、大人の生活の隠れたカリキュラムと呼びました。そのカリキュラムは、周りの価値と期待から少し距離をとることを人に求めていて、それを修めるには、周りの価値と期待に形づくられる心から、自分の信念の体系で選び取る心へ移ることが要る、とキーガンは書いています（ここで言う違いは、上下の優劣ではありません。「[発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。
 
 プロジェクトデザインは、この二つの領域を対象にする、または二つを橋渡しするような領域なのかもしれない、と pjdhiro は見ています。キーガンの見方とプロジェクトの関わりは、「[理解負債は、昔からあったのか](comprehension-debt.html#cd-kegan)」で詳しく見ています。
 
 <details><summary>出典</summary>
 
-出典：Kegan (2000)「What "form" transforms? A constructive-developmental approach to transformative learning」Mezirow 編『Learning as Transformation』Jossey-Bass（Illeris 編『Contemporary Theories of Learning』Routledge, 2009 の第 3 章への再録で確認。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)。隠れたカリキュラムは再録の p.40、書き込まれる心から書き込む心へは p.46、思春期と現代の大人のカリキュラムは p.49。照合は「[理解負債は、昔からあったのか](comprehension-debt.html#cd-kegan)」の出典による）。
+出典：Kegan (2000)「What "form" transforms? A constructive-developmental approach to transformative learning」Mezirow and Associates『Learning as Transformation: Critical Perspectives on a Theory in Progress』Jossey-Bass（Illeris 編『Contemporary Theories of Learning: Learning theorists … in their own words』Routledge, 2009 の第 3 章への再録で確認。再録は、編者の言う少し短くした版。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)。隠れたカリキュラムは再録の p.40、書き込まれる心から書き込む心へは p.46、思春期と現代の大人のカリキュラムは p.49。照合は「[理解負債は、昔からあったのか](comprehension-debt.html#cd-kegan)」の出典による）。
 
 </details>
 
@@ -948,7 +950,7 @@ pjdhiro は、自分のことを、未来の像と計画と信念を持つ力強
 
 **段階の特徴から、ありがちなおそれを推す**<br>段階ごとの主な不安と防衛は、「発達段階とは」の「[何が脅威に見え、どう守るかが、段階で変わる](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」に並べてあります。自分のものの見方の広さは、「[ものの見方の広さスクリーナー](stages-screener.html)」で確かめられます。
 
-**安心できる関係をつくる**<br>ロジャーズは、人を無条件に受け入れること、外から評価しないこと、共感して理解することを、創造が育つ条件に置きました（「心理的安全性とは」の「[1954 年 ロジャーズの創造の条件](psychological-safety.html#1954-年-ロジャーズの創造の条件)」）。シャインは、新しいことを学んでも、自分が誰であるかや、できるという感覚を失わずにいられると感じられることを、学ぶ不安を下げる第一の条件に置いています（「不安とは」の「[守りに戻るか、向き合い続けるか](anxiety.html#守りに戻るか向き合い続けるか)」）。安心が、向き合う足場にも、向き合わずに済む守りにもなりうることは、「安心とは」の「[安心は、守りをほどくのか、固めるのか](anshin.html#安心は守りをほどくのか固めるのか)」にあります。
+**安心できる関係をつくる**<br>ロジャーズは、人を無条件に受け入れること、外から評価しないこと、共感して理解することを、創造が育つ条件に置きました（「心理的安全性とは」の「[1954 年 ロジャーズの創造の条件](psychological-safety.html#1954-年-ロジャーズの創造の条件)」）。シャインは、1995 年のワーキングペーパーで、学ぶ不安を下げる八つの条件の第一に、新しいことを学んでも、自分が誰であるかや、できるという感覚を失わずにいられると感じられること（心理的な安全）を置いています（「不安とは」の「[守りに戻るか、向き合い続けるか](anxiety.html#守りに戻るか向き合い続けるか)」）。安心が、向き合う足場にも、向き合わずに済む守りにもなりうることは、「安心とは」の「[安心は、守りをほどくのか、固めるのか](anshin.html#安心は守りをほどくのか固めるのか)」にあります。
 
 **自分を鍛える**<br>相手のおそれに向き合うには、自分の心を静めて観ることも手がかりになります。「[止観とは](shikan.html)」にあります。
 
