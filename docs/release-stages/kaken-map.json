@@ -1,11 +1,11 @@
 {
  "counts": {
-  "pages": 127,
-  "mapped_pages": 106,
+  "pages": 128,
+  "mapped_pages": 107,
   "sho": 296,
-  "touched": 40,
+  "touched": 41,
   "chu": 66,
-  "chu_touched": 18,
+  "chu_touched": 19,
   "dai": 13,
   "dai_touched": 8,
   "unmapped_n": 21
@@ -443,7 +443,9 @@
       {
        "id": "08010",
        "name": "社会学",
-       "pages": []
+       "pages": [
+        "society-stages"
+       ]
       },
       {
        "id": "08020",
@@ -568,6 +570,7 @@
         "psychological-safety-en",
         "soft-skills",
         "stages-defense",
+        "society-stages",
         "stages-screener",
         "thinking-dispositions"
        ]
@@ -2508,6 +2511,7 @@
   "shikan": "止観とは",
   "soft-skills": "ソフトスキル・非認知能力とは",
   "stages-defense": "発達段階と心理的防衛機制",
+  "society-stages": "人類や社会に、発達段階はあるのか",
   "stages-screener": "ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる",
   "subtraction-kinds": "いろんな引き算",
   "thinking": "思考とは",

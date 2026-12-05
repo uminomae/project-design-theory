@@ -451,6 +451,12 @@ PAGES = [
         "flow",
     ),
     (
+        ROOT / "knowledge/research/society-stages/READER-society-stages.md",
+        ROOT / "scripts/reader-society-stages-template.html",
+        ROOT / "reader/society-stages.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/ai-society/READER-ai-society.md",
         ROOT / "scripts/reader-ai-society-template.html",
         ROOT / "reader/ai-society.html",
