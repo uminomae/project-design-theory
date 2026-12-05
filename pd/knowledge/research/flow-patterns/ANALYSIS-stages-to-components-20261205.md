@@ -285,9 +285,9 @@
 - 部下の成熟度に合わせて関わり方を変える論（Hersey & Blanchard 1969 は業界誌の記事で論文でない可能性がある）と、その査読での検証（Vecchio 1987・Graeff 1983・1997・Thompson & Vecchio 2009）。メンバーの特徴に合わせて率い方を変える系譜として、この論の最も近い先行になりうる。
 - Simon の満足化の査読論文（1955 QJE・1956 Psychological Review）。前の調べで読んだのは RAND の覚え書き（1953）で、論文でない。
 - Boehm & Turner の五つの要因（人の水準・動きやすさ・重要度・規模・文化）。人の水準を軸に持つので、§2-3 の人の役割を細かくできる。
-- 18〜25 歳の段階の分布の査読論文（有料で読めなかった）：Cohn 1991（Psychological Bulletin 109(2), 252–266。https://doi.org/10.1037/0033-2909.109.2.252 ）・Westenberg & Gjerde 1999（Journal of Research in Personality 33(2), 233–252。https://doi.org/10.1006/jrpe.1999.2248 ）・Syed & Seiffge-Krenke 2013（Journal of Personality and Social Psychology 104(2), 371–384。https://doi.org/10.1037/a0030070 ）。§6 の新卒の目安を、今より新しく大きな標本で照らすため。
+- 18〜25 歳の段階の分布：Cohn 1991・Westenberg & Gjerde 1999・Syed & Seiffge-Krenke 2013 は、同じ置き場の `SURVEY-stage-distribution-20261205.md` で本文照合済になった。§6 の新卒の目安は、まだその記録で照らし直していない。
 - Moe, Dingsøyr & Dybå 2010（Scrum の事例研究。チームの自律がつまずく所）・Kuhrmann ほか 2017（ハイブリッドの実態）。
-- 載せてよい写しが要るもの：Kelley & Walker 1959・Royce 1970・Beck 1999。この記録では本文を読んだが、置いた者の分からない写しで読んだので、公開ページに使う前に、出版社・大学・公的機関の写しを探す。Sarasvathy 2001 の要旨の文（予測の論理と統制の論理）は、読んだ写しに刷られていないので使っていない。
+- 載せてよい写しが要るもの：Kelley & Walker 1959・Royce 1970・Beck 1999・Boehm 1988・Boehm 2002・Cockburn 2000（あとの三本は大学の授業の頁の写しで読んだ。同じ置き場の `SURVEY-situation-analysis-20261205.md` §4 の状態にそろえた）。この記録では本文を読んだが、置いた者の分からない写しで読んだので、公開ページに使う前に、出版社・大学・公的機関の写しを探す。Sarasvathy 2001 の要旨の文（予測の論理と統制の論理）は、読んだ写しに刷られていないので使っていない。
 
 ## 8. 出典と照合の状態
 
@@ -295,14 +295,14 @@
 
 - Kelley, J. E., Jr., & Walker, M. R. (1959). Critical-path planning and scheduling. *Proceedings of the Eastern Joint IRE-AIEE-ACM Computer Conference*, 160–173. https://doi.org/10.1145/1460299.1460318 。読んだ写し：Computer History Museum の所蔵を写したと書かれた PDF（mosaicprojects.com.au）。照合の状態：未照合（上げた人の分からない写しで読んだ。pp.160–163, 169）
 - Royce, W. W. (1970). Managing the development of large software systems. *Proceedings, IEEE WESCON*, 1–9。読んだ写し：praxisframework.org の PDF（OCR の文字。頁 328–338 は写しに刷られた再録の頁で、誌面の 1–9 とは違う）。照合の状態：未照合（上げた人の分からない写しで読んだ。pp.328–335）
-- Boehm, B. W. (1988). A spiral model of software development and enhancement. *Computer*, 21(5), 61–72. https://doi.org/10.1109/2.59 。本文照合済（ワシントン大学の授業用の写しの Wayback。IEEE の版面）
+- Boehm, B. W. (1988). A spiral model of software development and enhancement. *Computer*, 21(5), 61–72. https://doi.org/10.1109/2.59 。未照合（上げた人の分からない写しで読んだ。ワシントン大学の授業の頁に置かれた IEEE の版面の写しの Wayback。pp.61, 65, 69, 71）
 - Larman, C., & Basili, V. R. (2003). Iterative and incremental development: A brief history. *Computer*, 36(6), 47–56. https://doi.org/10.1109/MC.2003.1204375 。読んだ写し：著者のサイトの PDF（刷られた頁は 2–11 で、雑誌の 47–56 と違う。この記録の頁は刷られた頁）。本文照合済
 - Beck, K. (1999). Embracing change with extreme programming. *Computer*, 32(10), 70–77. https://doi.org/10.1109/2.796139 。未照合（上げた人の分からない写しで読んだ。個人のブログの HTML の転載で、頁は無い）
 - Schwaber, K. (1997). SCRUM development process. In *Business Object Design and Implementation* (pp.117–134). Springer. https://doi.org/10.1007/978-1-4471-0947-1_11 。OOPSLA'95 のワークショップの文にもとづく。読んだ写しはチャルマース工科大学に置かれたもので、1996 年の改訂版とみられる（頁はその写しの頁）。査読の有無は確かめていない
 - Dybå, T., & Dingsøyr, T. (2008). Empirical studies of agile software development: A systematic review. *Information and Software Technology*, 50(9–10), 833–859. https://doi.org/10.1016/j.infsof.2008.01.006 。本文照合済（NTNU の wiki に置かれた出版社の版面の写し）
 - Verwijs, C., & Russo, D. (2023). A theory of Scrum team effectiveness. *ACM Transactions on Software Engineering and Methodology*, 32(3), 74. https://doi.org/10.1145/3571849 。本文照合済（オールボー大学の機関リポジトリ）
-- Boehm, B. (2002). Get ready for agile methods, with care. *Computer*, 35(1), 64–69. https://doi.org/10.1109/2.976920 。本文照合済（ミュンヘン工科大学の授業資料の写し。IEEE の版面）
-- Cockburn, A. (2000). Selecting a project's methodology. *IEEE Software*, 17(4), 64–71. https://doi.org/10.1109/52.854070 。本文照合済（Rose-Hulman 工科大学の授業資料の写し）
+- Boehm, B. (2002). Get ready for agile methods, with care. *Computer*, 35(1), 64–69. https://doi.org/10.1109/2.976920 。未照合（上げた人の分からない写しで読んだ。ミュンヘン工科大学の授業資料に置かれた IEEE の版面の写し。pp.64–69）
+- Cockburn, A. (2000). Selecting a project's methodology. *IEEE Software*, 17(4), 64–71. https://doi.org/10.1109/52.854070 。未照合（上げた人の分からない写しで読んだ。Rose-Hulman 工科大学の授業資料に置かれた写し。p.68）
 - Kurtz, C. F., & Snowden, D. J. (2003). The new dynamics of strategy: Sense-making in a complex and complicated world. *IBM Systems Journal*, 42(3), 462–483. https://doi.org/10.1147/sj.423.0462 。本文照合済（vdc.edu.au に置かれた IBM の版面の写し。置いた者の性格は確かめていない。pp.462–463, 468–470）
 - Sarasvathy, S. D. (2001). Causation and effectuation: Toward a theoretical shift from economic inevitability to entrepreneurial contingency. *Academy of Management Review*, 26(2), 243–263. https://doi.org/10.2307/259121 。本文照合済（effectuation.org の公開 PDF。文字の層の無い走査を OCR で読んだ。pp.245, 250–252）
 - Rittel, H. W. J., & Webber, M. M. (1973). Dilemmas in a general theory of planning. *Policy Sciences*, 4(2), 155–169. https://doi.org/10.1007/BF01405730 。本文照合済（米 EPA のアーカイブの PDF。pp.155, 160–169。性質 5 は p.163）
@@ -324,6 +324,7 @@
 
 ## 9. 残っていること
 
+- 要の橋（§2・§3-2 の、合う場に人の条件が入っていることと、方法はおそれから作られること）の根拠の Boehm 2002・Cockburn 2000 は、未照合（大学の授業の頁の写しで読んだ）。公開ページに使う前に、載せてよい写しを探すか、本文照合済の別の出典に替える（#243）。
 - 衝動の段階の記述を `mind-state-words.json` に足すか（中学生の集まりの目安に要る）。足すなら、まず Cook-Greuter 2013 の衝動の節を頁つきで引く。
 - §7 の出典の照合（#243）。読めなかった三本（Kuhnert & Lewis・McCauley ほか・Strang & Kuhnert）が読めたら、§3-3 を照らし直す。
 - 問診票：面ごとの問い（§5）と、§4 の表を答えに使う。環境の問い（#242）とは分けて置き、§5 の食い違いの組み方で合わせる。
