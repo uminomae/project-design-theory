@@ -35,7 +35,7 @@
 
 <!--OPEN-->
 
-<a id="fal-ai"></a>このサイトを AI に読ませるときの申し送りは、Doing・Being・Falling を、分類の名前でなく、見る向きとして使う、と書いています。升に振り分けると、どれにも収まらない現象が痩せるからです。
+<a id="fal-ai"></a>AI には、Falling を、分類の名前でなく、見る向きとして読むよう申し送っています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="reading-directions.html">
