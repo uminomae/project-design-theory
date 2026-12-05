@@ -498,6 +498,10 @@ body.reader-flow .reader-article a[href^="http"]:not([href^="https://uminomae.gi
     -webkit-mask-image: var(--link-mark-out);
     mask-image: var(--link-mark-out);
 }
+/* 図そのものを元の大きさの画像へのリンクにしたもの（.reader-figure--zoom）は、印を付けない。図の下に印だけが一行余る */
+body.reader-flow .reader-article .reader-figure--zoom > a[href]:not(.reader-linkcard)::after {
+    content: none;
+}
 
 /* ===== 小窓と戻るボタン（src/reader-peek.js・2026-11-20・pjdhiro「ページ内は戻ってこれないリンクが多いので読み続けるのがしんどい」） =====
    小窓：跳び先に data-peek が付いた説明を、跳ばずにその場で開く。<dialog> を .reader-article の中に置くので、本文の字・畳み・コードの形がそのまま効く。

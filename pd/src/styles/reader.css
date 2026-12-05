@@ -235,6 +235,8 @@ body:not(.reader-flow) .draft-banner a { color: var(--navy); text-decoration: un
     .reader-figure .fig-wide { display: none; }
     .reader-figure .fig-narrow { display: block; }
     .reader-figure:has(.fig-narrow) { padding: 1rem 0.5rem; }
+    /* 縮めると字が読めない大きな画像の図は、余白を減らし、元の大きさの画像へのリンクで開く（感情処理とは・2026-12-05） */
+    .reader-figure.reader-figure--zoom { padding: 1rem 0.5rem; }
 }
 
 .reader-table {
