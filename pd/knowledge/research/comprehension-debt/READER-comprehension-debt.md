@@ -109,13 +109,19 @@
 
 同じ形と、得と一緒に語られることは、表の文から言えることです。誤解を時代ごとの理解負債と読むのは、このページの読みです。
 
-<details><summary>寄り道 — 株を買う人が借りる場合と、会社が借りる場合</summary>
+### それぞれの時代は、どう対処してきたのか
 
-ビアードは、負債の形にも触れています。手元のお金を担保に、借りたお金も使って株を買うこと（証拠金で買うこと）は、ふつうの賭け事より神経に悪い、とビアードは書きました。理由は二つあります。ふつうの賭け手は持ち金を全部賭けるが、証拠金で買う人は、持ち金よりずっと多くを危うさにさらすこと。そして、ふつうの賭け手が失いうるのはお金だけだが、株を買う人は、商い・社会・宗教の場での立場まで危うさにさらすことです。
+<div class="tablefit ks-stack">
 
-マートンの形と比べると、どちらも借り入れを使いますが、借りる人が違います。ビアードの証拠金では、株を買う本人が借ります。マートンの約束で借りるのは会社で、株主は、株に払ったお金を失うことはあっても、満期に足りない分まで追加で払うわけではありません。マートン自身は、借り入れの無い会社の株と、証拠金での借り入れを組み合わせ、割合を調整し続ければ、借りた会社の株の取り分を写せる、とも書いています。違いは、借り入れの有る無しより、誰が借り、足りない分を誰が負うかにあるようです。この比べは、このページの読みです。マートンは、所有と経営が分かれた形のうえで、経営は株主に選ばれるので株主の利益のために動く、と置いて式を立てています。
+| 時代 | 誰が | 何を書いたか | 向き |
+|---|---|---|---|
+| 文字 | ソクラテス（『パイドロス』275d–276a） | 書かれた言葉は絵に似て、問いかけても同じ一つの答えしか返さず、誰に答えるべきかを知らない。より良いのは、学ぶ人の魂に知識とともに書き込まれ、自分を守れる言葉 | 問いに答えられる言葉のそばで学ぶ |
+| 活版印刷 | エラスムス | 刷る者の罰せられない勝手が、悪の一部をもたらしている。誰でもパン屋になれるわけではないのに、刷る仕事は誰にも禁じられていない | 作る側の量と質を絞る |
+| 情報の豊かさ | サイモン（p.42–43） | 情報を処理する仕組みが注意の求めを減らすのは、作り出すより多く吸い込むとき、つまり話すより多く聞いて考えるときだけ。注意を節約するには、情報を濃くするものでなければならない | 濃くして返す |
 
-</details>
+</div>
+
+これらの対処は、章「[対処の手がかりと、これから起きること](#cd-coping)」で、二つの向きに分けて見直します。
 
 <details><summary>出典</summary>
 
@@ -226,40 +232,17 @@ pjdhiro は、理解しないまま出したソフトウェアのセキュリテ
 
 </details>
 
-<details><summary>出典</summary>
+<details><summary>寄り道 — 株を買う人が借りる場合と、会社が借りる場合</summary>
 
-出典：[Merton (1974)](https://doi.org/10.1111/j.1540-6261.1974.tb03058.x)「On the Pricing of Corporate Debt: The Risk Structure of Interest Rates」*The Journal of Finance* 29(2), pp.449–470（出版社の版の PDF の [Wayback の記録](https://web.archive.org/web/20230818151015/https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.1974.tb03058.x)〔2023-08-18〕で本文を確認。満期の債権者の取り分 min[V, B] と、払うか会社を渡すかの段は pp.452–453（「the firm promises to pay a total of B dollars to the bondholders on the specified calendar date T」「in the event this payment is not met, the bondholders immediately take over the company」）。渡さなければ株主が払い込むことになる、も同じ p.453（「otherwise the equity holders would have to pay in additional money」）。プットへの分け方は、この式からの算数で、論文の語ではない。株主の取り分 Max[0, V − B] がコールオプションの式と同じなのは p.454 の「(10) and (11) are identical to the equations for a European call option on a non-dividend-paying common stock where firm value … corresponds to stock price and B corresponds to the exercise price. This isomorphic price relationship between levered equity of the firm and a call option」。危うさは p.463 の「the equity of a levered firm must always be at least as risky as the firm」。危うさへの上乗せは p.454 の「It seems reasonable to call R(τ) − r a risk premium」（τ は満期までの残りの時間）。これを床の値段と読むのは、このページの読み）／Gray, Merton & Bodie (2006)「A New Framework for Analyzing and Managing Macrofinancial Risks of an Economy」NBER Working Paper 12637（[NBER の PDF](https://www.nber.org/papers/w12637.pdf)。p.12 の「The debt of the corporate sector can be described as default-free debt combined with a short of a put option on corporate assets」と、Figure 4 の「Debt (=Default-free value of debt minus implicit put option)」「Equity (Implicit call option)」）／Cunningham (1992) は、章「[負債の形は、ほかの所にもあるのか](#負債の形はほかの所にもあるのか)」の出典（「A little debt speeds development so long as it is paid back promptly with a rewrite.」）／credit の語源は、Skeat『An Etymological Dictionary of the English Language』第 3 版（Clarendon Press, 1898）の CREED の項（[Internet Archive の写し](https://archive.org/details/etymologicaldict00skea_1)。「Lat. credere, to believe」「credit (from Lat. pp. creditus)」）と、Lewis & Short『A Latin Dictionary』（1879）の crēdo の項（[Perseus の版](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=credo)。「Orig. belonging to the lang. of business, to give as a loan, to loan, lend」「to trust to or confide in a person or thing」「crēdĭtum, i, n., a loan」）。日本語は Claude の訳
+ビアードは、負債の形にも触れています。手元のお金を担保に、借りたお金も使って株を買うこと（証拠金で買うこと）は、ふつうの賭け事より神経に悪い、とビアードは書きました。理由は二つあります。ふつうの賭け手は持ち金を全部賭けるが、証拠金で買う人は、持ち金よりずっと多くを危うさにさらすこと。そして、ふつうの賭け手が失いうるのはお金だけだが、株を買う人は、商い・社会・宗教の場での立場まで危うさにさらすことです。
+
+マートンの形と比べると、どちらも借り入れを使いますが、借りる人が違います。ビアードの証拠金では、株を買う本人が借ります。マートンの約束で借りるのは会社で、株主は、株に払ったお金を失うことはあっても、満期に足りない分まで追加で払うわけではありません。マートン自身は、借り入れの無い会社の株と、証拠金での借り入れを組み合わせ、割合を調整し続ければ、借りた会社の株の取り分を写せる、とも書いています。違いは、借り入れの有る無しより、誰が借り、足りない分を誰が負うかにあるようです。この比べは、このページの読みです。マートンは、所有と経営が分かれた形のうえで、経営は株主に選ばれるので株主の利益のために動く、と置いて式を立てています。
 
 </details>
 
-## 負債という語は、段階ごとにどう受け取られうるか
-
-<!--OPEN-->
-
-<a id="cd-stages"></a>同じ負債の語が、ある人には返す借金に、ある人には進むための梃子に聞こえます。なぜこの語は、これほど響くのでしょうか。pjdhiro は、負債という語は、受け止める側に良くも悪くも響きすぎる、キャッチーで的確すぎるほどで、誰も無視できない力を持つ言葉だ、と見ています。
-
-同じ言葉が、受け取る人の発達の段階によって違って受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（参考：[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)）。ここでは、その仮説を負債の語に当ててみます。次の表は、段階ごとに、推測の根拠にした原典の記述（主な不安・おそれ）と、そこから推した、負債の語のどちらの面が先に見えそうかを、一行に一対で並べたものです。段階の上下は、優劣ではありません（参考：[段階は、上下の優劣ではない](developmental-stages.html#段階は上下の優劣ではない)）。
-
-<!--WORD-TABLE:comprehension-debt-->
-
-表の推測を並べると、負債の語は、どの段階でも、そのとき失いたくないものに触れているように見えます。見捨てられること、確かさを失うこと、統制を失うこと、可能性を果たせないこと。どの段階の人にとっても、負債は、自分のおそれのどこかに届く語なのかもしれません。この語がこれほど響くのは、そのためではないか、と読んでみます。この読みは Claude の推測です。
-
-### 返せないことは、段階ごとに、どんな痛みとして受け取られるのか
-
-<a id="cd-shame"></a>返せないことは、利息や取り立てだけでなく、恥や罪の感じとしても受け取られます。ドイツ語の Schuld は、負債と罪（責め）の両方を言う語です。哲学者のフリードリヒ・ニーチェは、1887 年の『道徳の系譜』の第二論文で、道徳の大事な概念である Schuld（罪）は、Schulden（負債）というごく物質的な概念から出てきた、と書きました（§4）。続けて、古い取り決めの中では、返せない債務者を、債権者が自分より下のものとして見下し、痛めつけてよいとされた、とも書いています（§5）。返せないことは、見下される側に置かれることでもあった、という見方です。
-
-その痛みが恥として来るか、罪として来るかも、段階で違うのかもしれません。クック＝グロイターは、恥と罪についても、段階ごとに書いています。
-
-| 段階 | クック＝グロイターの記述 | 負債に当てると（このページの読み） |
-|---|---|---|
-| 順応 | 決まりを破ったときや、自分の行いが望まない結果を招いたときに、恥がよくある反応になる（p.32）。「〜すべき」を果たせないときの恥と気まずさは、押しつぶすほどにもなりうる（p.34） | 返せないことが、仲間の前の恥として来る |
-| 達成者 | 意図しない、避けられない結果にさえ罪を感じることがある（p.48）。目標や理想を果たせなかったことへの罪の形で、抑うつに陥る（p.50） | 返せないことが、自分の目標に対する罪として来る |
-
-Schuld の一語が負債と罪を一緒に言うことも、その受け取られ方の一つが、語の中に残った形に見えます。この重ね方は、このページの読みです。
-
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)「Nine Levels of Increasing Embrace in Ego Development」（本文で確認。表は pp.27, 34, 40, 50, 58, 72, 85。恥と罪の段は p.32「Shame is a common response to transgressions and for undesired consequences of one's actions」、p.34「The sense of "shoulds" and "oughts" and sense of shame and embarrassment if those shoulds are not fulfilled can be crushing」、p.48「They now may feel guilt for consequences of actions even when these were unintentional or unavoidable」、p.50「Conscientious persons most often suffer depression in the form of guilt for not having fulfilled their goals and ideals」。頁は論文の刷りの頁）。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。原文は、読み物「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」の段階の章の畳み「原文」にあります／Nietzsche『Zur Genealogie der Moral. Eine Streitschrift』第 2 版（Leipzig: C. G. Naumann, 1892。初版は 1887）の第二論文（[Internet Archive の写し](https://archive.org/details/zurgenealogieder00niet)〔ノースカロライナ大学図書館の本〕で本文を確認）。§4 の「jener moralische Hauptbegriff „Schuld" seine Herkunft aus dem sehr materiellen Begriff „Schulden" genommen hat」、§5 の「ein Wesen als ein „Untersich" verachten und misshandeln zu dürfen」。英訳は Samuel 訳『The Genealogy of Morals』（T. N. Foulis, 1913。[Project Gutenberg #52319](https://www.gutenberg.org/ebooks/52319)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/3/1/52319/52319-0.txt) の写しで確認）で、訳者の注に「"schuld" means both debt and guilt」。日本語は Claude の訳
+出典：[Merton (1974)](https://doi.org/10.1111/j.1540-6261.1974.tb03058.x)「On the Pricing of Corporate Debt: The Risk Structure of Interest Rates」*The Journal of Finance* 29(2), pp.449–470（出版社の版の PDF の [Wayback の記録](https://web.archive.org/web/20230818151015/https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.1974.tb03058.x)〔2023-08-18〕で本文を確認。満期の債権者の取り分 min[V, B] と、払うか会社を渡すかの段は pp.452–453（「the firm promises to pay a total of B dollars to the bondholders on the specified calendar date T」「in the event this payment is not met, the bondholders immediately take over the company」）。渡さなければ株主が払い込むことになる、も同じ p.453（「otherwise the equity holders would have to pay in additional money」）。プットへの分け方は、この式からの算数で、論文の語ではない。株主の取り分 Max[0, V − B] がコールオプションの式と同じなのは p.454 の「(10) and (11) are identical to the equations for a European call option on a non-dividend-paying common stock where firm value … corresponds to stock price and B corresponds to the exercise price. This isomorphic price relationship between levered equity of the firm and a call option」。危うさは p.463 の「the equity of a levered firm must always be at least as risky as the firm」。危うさへの上乗せは p.454 の「It seems reasonable to call R(τ) − r a risk premium」（τ は満期までの残りの時間）。これを床の値段と読むのは、このページの読み）／Gray, Merton & Bodie (2006)「A New Framework for Analyzing and Managing Macrofinancial Risks of an Economy」NBER Working Paper 12637（[NBER の PDF](https://www.nber.org/papers/w12637.pdf)。p.12 の「The debt of the corporate sector can be described as default-free debt combined with a short of a put option on corporate assets」と、Figure 4 の「Debt (=Default-free value of debt minus implicit put option)」「Equity (Implicit call option)」）／Cunningham (1992) は、章「[負債の形は、ほかの所にもあるのか](#負債の形はほかの所にもあるのか)」の出典（「A little debt speeds development so long as it is paid back promptly with a rewrite.」）／credit の語源は、Skeat『An Etymological Dictionary of the English Language』第 3 版（Clarendon Press, 1898）の CREED の項（[Internet Archive の写し](https://archive.org/details/etymologicaldict00skea_1)。「Lat. credere, to believe」「credit (from Lat. pp. creditus)」）と、Lewis & Short『A Latin Dictionary』（1879）の crēdo の項（[Perseus の版](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=credo)。「Orig. belonging to the lang. of business, to give as a loan, to loan, lend」「to trust to or confide in a person or thing」「crēdĭtum, i, n., a loan」）。日本語は Claude の訳
 
 </details>
 
@@ -593,15 +576,44 @@ Love駆動開発は、人は何かが足りないと感じると動き、その�
 - 同じ欠けが、先へ進みたい欲としても、失いたくない守りとしても、現れる
 - 理解負債も同じで、理解が足りないまま、AI の出力を先に借りて進んでいる
 
-三つの箇条は、Claude が当ててみた読みです。pjdhiro は、負債を負わせているのが何か、という問いは、プロジェクトを動かしているのは何か、という問いの、一つの面だ、と見ています。次の第五部では、先に借りた AI の出力から、清算を見ていきます。
+三つの箇条は、Claude が当ててみた読みです。pjdhiro は、負債を負わせているのが何か、という問いは、プロジェクトを動かしているのは何か、という問いの、一つの面だ、と見ています。
 
-<!--PART:第五部|理解負債は、どう清算されるのか-->
+## 負債という語は、段階ごとにどう受け取られうるか
+
+<!--OPEN-->
+
+<a id="cd-stages"></a>欲と恐れは、負う人の段階によっても違って現れそうです。同じ負債の語が、ある人には返す借金に、ある人には進むための梃子に聞こえます。なぜこの語は、これほど響くのでしょうか。pjdhiro は、負債という語は、受け止める側に良くも悪くも響きすぎる、キャッチーで的確すぎるほどで、誰も無視できない力を持つ言葉だ、と見ています。
+
+同じ言葉が、受け取る人の発達の段階によって違って受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（参考：[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)）。ここでは、その仮説を負債の語に当ててみます。次の表は、段階ごとに、推測の根拠にした原典の記述（主な不安・おそれ）と、そこから推した、負債の語のどちらの面が先に見えそうかを、一行に一対で並べたものです。段階の上下は、優劣ではありません（参考：[段階は、上下の優劣ではない](developmental-stages.html#段階は上下の優劣ではない)）。
+
+<!--WORD-TABLE:comprehension-debt-->
+
+表の推測を並べると、負債の語は、どの段階でも、そのとき失いたくないものに触れているように見えます。見捨てられること、確かさを失うこと、統制を失うこと、可能性を果たせないこと。どの段階の人にとっても、負債は、自分のおそれのどこかに届く語なのかもしれません。この語がこれほど響くのは、そのためではないか、と読んでみます。この読みは Claude の推測です。
+
+### 返せないことは、段階ごとに、どんな痛みとして受け取られるのか
+
+<a id="cd-shame"></a>返せないことは、利息や取り立てだけでなく、恥や罪の感じとしても受け取られます。ドイツ語の Schuld は、負債と罪（責め）の両方を言う語です。哲学者のフリードリヒ・ニーチェは、1887 年の『道徳の系譜』の第二論文で、道徳の大事な概念である Schuld（罪）は、Schulden（負債）というごく物質的な概念から出てきた、と書きました（§4）。続けて、古い取り決めの中では、返せない債務者を、債権者が自分より下のものとして見下し、痛めつけてよいとされた、とも書いています（§5）。返せないことは、見下される側に置かれることでもあった、という見方です。
+
+その痛みが恥として来るか、罪として来るかも、段階で違うのかもしれません。クック＝グロイターは、恥と罪についても、段階ごとに書いています。
+
+| 段階 | クック＝グロイターの記述 | 負債に当てると（このページの読み） |
+|---|---|---|
+| 順応 | 決まりを破ったときや、自分の行いが望まない結果を招いたときに、恥がよくある反応になる（p.32）。「〜すべき」を果たせないときの恥と気まずさは、押しつぶすほどにもなりうる（p.34） | 返せないことが、仲間の前の恥として来る |
+| 達成者 | 意図しない、避けられない結果にさえ罪を感じることがある（p.48）。目標や理想を果たせなかったことへの罪の形で、抑うつに陥る（p.50） | 返せないことが、自分の目標に対する罪として来る |
+
+Schuld の一語が負債と罪を一緒に言うことも、その受け取られ方の一つが、語の中に残った形に見えます。この重ね方は、このページの読みです。
+
+<details><summary>出典</summary>
+
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)「Nine Levels of Increasing Embrace in Ego Development」（本文で確認。表は pp.27, 34, 40, 50, 58, 72, 85。恥と罪の段は p.32「Shame is a common response to transgressions and for undesired consequences of one's actions」、p.34「The sense of "shoulds" and "oughts" and sense of shame and embarrassment if those shoulds are not fulfilled can be crushing」、p.48「They now may feel guilt for consequences of actions even when these were unintentional or unavoidable」、p.50「Conscientious persons most often suffer depression in the form of guilt for not having fulfilled their goals and ideals」。頁は論文の刷りの頁）。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。原文は、読み物「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」の段階の章の畳み「原文」にあります／Nietzsche『Zur Genealogie der Moral. Eine Streitschrift』第 2 版（Leipzig: C. G. Naumann, 1892。初版は 1887）の第二論文（[Internet Archive の写し](https://archive.org/details/zurgenealogieder00niet)〔ノースカロライナ大学図書館の本〕で本文を確認）。§4 の「jener moralische Hauptbegriff „Schuld" seine Herkunft aus dem sehr materiellen Begriff „Schulden" genommen hat」、§5 の「ein Wesen als ein „Untersich" verachten und misshandeln zu dürfen」。英訳は Samuel 訳『The Genealogy of Morals』（T. N. Foulis, 1913。[Project Gutenberg #52319](https://www.gutenberg.org/ebooks/52319)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/3/1/52319/52319-0.txt) の写しで確認）で、訳者の注に「"schuld" means both debt and guilt」。日本語は Claude の訳
+
+</details>
 
 ## AI の出力を、眺められるか
 
 <!--OPEN-->
 
-<a id="cd-object"></a>この章では、清算を見る前に、AI を使う中で、理解負債がどこに積もるのかを見ます。理解負債が見えにくいのは、AI の出力の一部を、眺められるもの（客体）として扱えないまま、それに動かされて（主体として）使っているからかもしれません。この章は、Claude が当ててみた仮説です。
+<a id="cd-object"></a>前の章の終わりで、理解負債は、理解が足りないまま AI の出力を先に借りて進む形かもしれない、と読みました。では、その借り方は、使う人の中でどう起きているのでしょうか。理解負債が見えにくいのは、AI の出力の一部を、眺められるもの（客体）として扱えないまま、それに動かされて（主体として）使っているからかもしれません。この章は、Claude が当ててみた仮説です。
 
 本文には、主体と客体の借り方、pjdhiro の覚えのある感覚、認知の降伏を測った実験（ショウとネイヴ）、任せ方の帯（オスマニ）を当てた表、出力を自分を眺める鏡として使う見方があります。
 
@@ -675,30 +687,13 @@ pjdhiro は、この感覚に覚えがあるそうです。AI が書く文章は
 
 </details>
 
+<!--PART:第五部|理解負債は、どう清算されるのか-->
+
 ## 対処の手がかりと、これから起きること
 
 <!--OPEN-->
 
-<a id="cd-coping"></a>この章では、社会の変化の表に並べた時代の対処を見て、それを二つの向きに分け、AI の時代の対処と、これから起きることを見ます。
-
-### これまでの時代は、どう対処してきたのか
-
-<div class="tablefit ks-stack">
-
-| 時代 | 誰が | 何を書いたか | 向き |
-|---|---|---|---|
-| 文字 | ソクラテス（『パイドロス』275d–276a） | 書かれた言葉は絵に似て、問いかけても同じ一つの答えしか返さず、誰に答えるべきかを知らない。より良いのは、学ぶ人の魂に知識とともに書き込まれ、自分を守れる言葉 | 問いに答えられる言葉のそばで学ぶ |
-| 活版印刷 | エラスムス | 刷る者の罰せられない勝手が、悪の一部をもたらしている。誰でもパン屋になれるわけではないのに、刷る仕事は誰にも禁じられていない | 作る側の量と質を絞る |
-| 情報の豊かさ | サイモン（p.42–43） | 情報を処理する仕組みが注意の求めを減らすのは、作り出すより多く吸い込むとき、つまり話すより多く聞いて考えるときだけ。注意を節約するには、情報を濃くするものでなければならない | 濃くして返す |
-
-</div>
-
-サイモンの原則を AI に当ててみると、AI が矛になるか盾になるかの分かれ目が、一つ見えるかもしれません。
-
-- 人が読める量より多くのコードや文章を作り出す使い方は、注意の求めを増やし、理解負債を積もらせる向きに働きそう
-- 読んだものを吸い込み、要る所へ濃くして返す使い方は、注意の求めを減らす向きに働きそう
-
-同じ AI が両方に使えるという点で、矛と盾が同じ能力を持つ、という pjdhiro の見方とも重なって見えます。この当てはめは Claude のものです。
+<a id="cd-coping"></a>ここからは、どう清算されるのかを見ます。まず、章「[社会が変わるたびに、同じ形の差は起きてきたか](#cd-eras)」で見た時代ごとの対処と、今の AI の時代の対処を並べ直します。
 
 ### 対処は、どの二つの向きに分かれるのか
 
@@ -715,164 +710,11 @@ pjdhiro は、この感覚に覚えがあるそうです。AI が書く文章は
 
 二つの向きは、どちらか一つを選ぶものでなく、同じ差に両側から近づくものなのかもしれません。
 
-### AI の説明は、理論を持つ人の代わりになるのか
+### 情報を濃くして返す使い方は、盾になるのか
 
-- オスマニ：大きなコードの全体を頭に持ち続けることは、もうできない。理解が要るときに、その部分だけを AI に説明させて作り直せばよく、この種の負債は、多くの技術者が思うより取り戻しやすい
-- ナウア：チームが解けたあとに、文書だけから理論を立て直すことは、厳密には不可能。元のチームの理論を少し知る人が立て直すときでも、よくて高くつき、元と違う理論になりうる
+章「[社会が変わるたびに、同じ形の差は起きてきたか](#cd-eras)」で見た、サイモンの原則（情報を処理する仕組みが注意を節約するのは、作り出すより多く吸い込むときだけ）を、AI に当ててみます。
 
-AI の説明が、理論を持つ人のそばで働くことの代わりになるのかは、まだ分かりません。
+- 人が読める量より多くのコードや文章を作り出す使い方は、注意の求めを増やし、理解負債を積もらせる向きに働きそう
+- 読んだものを吸い込み、要る所へ濃くして返す使い方は、注意の求めを減らす向きに働きそう
 
-### 確かめる力は、人の側のどこに残るのか
-
-Anthropic が自社のエンジニアと研究者を調べた報告は、監督の逆説（paradox of supervision）と呼ぶものを挙げています。
-
-- Claude（Anthropic の AI）をうまく使うには、人が監督することが要る
-- その監督には、コーディングの技能が要る
-- その技能は、AI に頼りすぎると衰えるかもしれない、まさにその技能
-
-解決に AI を使うときも、AI の出力を確かめる力を、人の側のどこに残しておくかが問われるのかもしれません。
-
-### これから、何が起きるのか
-
-AI が差を広げる速さも、差に対処する力も、これまでより大きくなりそうです。どちらが先に育つかは、まだ分かりません。差が開く場面と、差が埋まる場面が、同時に起きるのかもしれません。分からないまま使うなら、どこが自分の理解の外に積もっているかを、要るときに確かめ直せる力を残しておけるかが、問われるのかもしれません。
-
-pjdhiro は、対処の行き着く所について、次のように見ています。
-
-- おそらく現場で対処することになる。それはマネージャーの役割で、株主とのあいだでは経営者の役割にもなりそう
-- 不確実なことへの対処は、現場に行って判断し、適応することをくり返しているだけの、簡単な過程なのかもしれない。先の差を全部見通してから動くのでなく、現場で確かめ直すことをくり返す
-- ただ、損を顧客や社会が払う形が広がり、作る側も使う側も戻るに戻れなくなったときには、規制や不買のような外からの歯止めで止めなければならないのかもしれない
-
-AI が理解負債を生むだけでなく、その解決にも使えるなら、その確かめ直しにも AI を使えることになりそうです。
-
-<details><summary>出典</summary>
-
-出典：『パイドロス』275d–276a は、ジョウエットの英訳（[Project Gutenberg #1636](https://www.gutenberg.org/ebooks/1636)。本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/1/6/3/1636/1636.txt) の写しで確認。「if you want to know anything and put a question to one of them, the speaker always gives one unvarying answer」「they are tumbled about anywhere among those who may or may not understand them, and know not to whom they should reply」「an intelligent word graven in the soul of the learner, which can defend itself」）／エラスムスは、章「[社会が変わるたびに、同じ形の差は起きてきたか](#社会が変わるたびに同じ形の差は起きてきたか)」の出典の版の同じ項（「Non licet cuiuis pistorem esse」「quaestus est nulli mortalium interdictus」「nonnullam mali partem inuehit horum impunita licentia」）／Simon (1971) の書誌と写しは、[AI の時代に、差になるスキルは何か](capacity-after-ai.html#注意は思考の手前にあるのかもしれない)の出典（p.42 の「An information-processing subsystem (a computer or new organization unit) will reduce the net demand on the rest of the organization's attention only if it absorbs more information previously received by others than it produces—that is, if it listens and thinks more than it speaks」、p.43 の「To be an attention conserver for an organization, an information-processing system … must be an information condenser」）／Gorman (2025)「[The AI-Ready Software Developer #10 – Comprehension Debt](https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/)」2025-10-26（本文で確認。「This is the main reason I don't let "AI" coding assistants directly affect my source code without running suggestions by me first.」「Working in small steps, solving one problem at a time, really helps here.」「And, just as with legacy code, the big one is fast automated tests.」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8) の再録 p.235（[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)。「program revival, that is reestablishing the theory of a program merely from the documentation, is strictly impossible」。書誌と写しは[理解負債とは](comprehension-debt-term.html#理解負債は新しい差なのか)の出典）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。要るときに理解を作り直す段）／Huang ほか (2025)「[How AI is transforming work at Anthropic](https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic)」Anthropic、2025-12-02（企業の公式の頁の本文で確認。社員 132 人への調査・53 人へのインタビュー・社内の Claude Code の記録の分析。「supervising Claude requires the very coding skills that may atrophy from AI overuse」）
-
-</details>
-
-## AI は、世界の知識の負債を清算するのか
-
-<!--OPEN-->
-
-<a id="cd-settle"></a>ここまで、理解負債を、コードの話から、経営・心・発達・人生・文化の常識まで広げてきました。pjdhiro は、このページで示したいのは、そうしたさまざまな理解負債の清算が、AI によって行われることだ、と見ています。IT システムの保守の話ではなく、世界の知識の話だ、というのです。この章では、清算とは何をすることか、今はどの段にいるのか、何が清算されるのか、清算で常識が壊れることもあるのかを見ます。
-
-### 清算とは、何をすることか
-
-清算には、貸し借りを差し引いて決まりをつける向きと、続けられなくなったものを畳んで、残りを引き取らせる向きがあります。ただ、pjdhiro は、この二つの向きは、どちらも旧来の社会の土台が成り立ち続けることを前提にしているように感じる、と見ています。新製品の開発でたとえると、電気が普及していく社会の入り口に立って、電気を使って釜戸を効率化しよう、というスローガンを立てているようだ、というのです。AI で理解負債を返す、という言い方も、返す相手と返す仕方が今のまま残ることを前提にしているのかもしれません。そこで、清算の向きを三つに並べます。
-
-<div class="tablefit ks-stack">
-
-| 向き | 何をするか | このページの材料 | 土台 |
-|---|---|---|---|
-| 返して終える | 貸し借りを差し引いて、決まりをつける | 書き直して返す（カニンガム）。組織を作り直して返す（ブランク）。理解が要る部分だけを AI に説明させて作り直す（オスマニ。章「[対処の手がかりと、これから起きること](#cd-coping)」） | 今のまま残る |
-| 畳んで引き取らせる | 続けられなくなったものを畳み、残りを引き取らせる | 払えなければ、債権者がすぐに会社を引き取る（マートン。章「[負債を負うと、何が手に入るのか](#cd-plus)」） | 今のまま残る |
-| 土台ごと替わる | 負債が乗っていた土台そのものが替わり、返す相手も、返す仕方も、今のままでは残らない | 🚧 工事中 | 替わる |
-
-</div>
-
-はじめの二つの向きを清算の語でまとめるのは、このページの読みです。三つめの向きは、pjdhiro の見方から、このページが置いたものです。
-
-### 今は、創造の五段階のどこにいるのか
-
-pjdhiro は、一つの視点として、今を[創造の五段階](../cs/reader/five-stages.html)のように眺めています。五段階は、場・波・縁・渦・束の五つで、状況の言葉で言い換えると、安定・変化・衝突・統合・新たな安定です。pjdhiro は、今は、安定していた場から、AI という揺らぎと波が立ち、既存のものと衝突して縁を作っている最中なのだろう、と見ています。
-
-<div class="tablefit ks-stack">
-
-| 段 | 状況の言葉 | 今に当てると（pjdhiro の見方） |
-|---|---|---|
-| 場 | 安定 | 安定していた場 |
-| 波 | 変化 | AI という揺らぎと波が立つ |
-| 縁 | 衝突 | 既存のものと衝突して、縁を作っている最中（今） |
-| 渦 | 統合 | 🚧 工事中 |
-| 束 | 新たな安定 | 🚧 工事中 |
-
-</div>
-
-### 何が清算されるのか
-
-pjdhiro は、自分も、プロジェクトデザイン論も、心のセキュリティホール（心の弱いところ。参考：[脆弱性から、全体を知る](via-vulnerability.html)）も、積んできた知識も、みんな負債を抱えている、と見ています。清算の向こうにあるのは、コードの理解だけではないのかもしれません。pjdhiro は、次のものも、返されないまま積もった理解負債として、清算の向こうにある、と見ています。
-
-- 人と人とのあいだの貸し借り
-- 社会に合わせるのと引き換えに残った固着
-- その文化で常識として取り繕われた誤解（章「[負債の形は、ほかの所にもあるのか](#cd-everywhere)」）
-- 時代ごとに積もった負債。たとえば、戦後の 80 年、植民地化の 160 年、工業化の 320 年、Google 検索が知識のデータベースであるかのように使われてきた 30 年
-
-このページが、章「[社会が変わるたびに、同じ形の差は起きてきたか](#cd-eras)」で、文字から AI までの、情報と知識と理解の歴史を追ったのは、その負債を探るためです。
-
-清算の進み方について、pjdhiro は、次の順になるのではないか、と見ています。
-
-1. まず、AI によって負債に気づかされることが、問題として語られる
-2. そのあとで、AI を盾にして負債を返す実践が生まれる
-
-このページの材料では、順は見えません。カニンガムは、負債のたとえと一緒に、書き直して返すことを書いていました。ブランクも、組織の負債を名指すと同時に、作り直して返すことを書いています。名指すことと返し方は、同じ文書に並んで出ています。
-
-### 常識が壊れることもあるのか
-
-pjdhiro は、その清算は、神は死んだ、のようなことが起きるかもしれないほど、常識を壊すかもしれない、と見ています。正解とされてきたあらゆるものが、覆されていくかもしれない、というのです。
-
-神と負債をつないだのは、ニーチェ自身です。
-
-<div class="tablefit ks-stack">
-
-| 書 | ニーチェの記述 |
-|---|---|
-| 『道徳の系譜』第二論文 §20（段階の章で引いた本） | 神に対して負債がある、という感じ（Schuldgefühl）は、数千年のあいだ、神の観念が育つのと同じ割合で育ってきた。最大の神であるキリスト教の神の到来は、最大の負債の感じをもたらした。その神への信が衰えているなら、負い目の意識も大きく衰えているはずだ。無神論が勝ちきれば、人は、自分の始まりに負債がある、という感じから解かれるかもしれない。無神論と、一種の第二の無垢は、互いに属し合う |
-| 『道徳の系譜』第二論文 §21（§20 のすぐ後） | §20 は、負債と義務の語が良心の内へ押し戻される道徳化を、わざと脇に置いた粗い素描だった。実際の成り行きは、この見通しとひどく違う。負い目は内へ向き、負債が解けないことから、償いも解けないもの（永遠の罰）になる。救いの見込みは、悲観のうちに閉ざされる |
-| 『悦ばしき知識』第 5 書 §343（神は死んだ、の語の出どころの一つ） | 神は死んだ、つまりキリスト教の神への信が信じるに値しなくなったことは、近ごろの出来事のうち最も大きなもの。出来事は大きすぎて、多くの人には知らせさえ届いていない。その信の上に多くのものが建てられ、寄りかかり、一体になっていたので、たとえばヨーロッパの道徳の全体が、いまから崩れなければならない。一方で、自由な精神は、その知らせに新しい夜明けに照らされるように感じ、海はふたたび開いている |
-
-</div>
-
-これを理解負債の清算に当ててみると、次のように読めるかもしれません。この当てはめは、このページの読みです。
-
-- 常識として取り繕われた誤解も、その上に多くのものが建っているなら、清算されたとき、上に建っていたものも一緒に崩れる
-- 清算は、崩れることだけでなく、負い目から解かれること（§20 の第二の無垢・§343 の開いた海）でもありうる
-- ただ、ニーチェ自身が §21 で書いたように、信じる相手が退いても、負い目は消えずに内へ向き、返せないものになることもありうる。清算が、解くほうへ向くか、内へ閉じるほうへ向くかは、まだ分からない
-
-<details><summary>出典</summary>
-
-出典：Nietzsche『Zur Genealogie der Moral』第 2 版（1892）の第二論文 §20（書誌は、章「[負債という語は、段階ごとにどう受け取られうるか](#負債という語は段階ごとにどう受け取られうるか)」の出典。Internet Archive の写しの pp.85–86 で本文を確認。「Das Schuldgefühl gegen die Gottheit hat mehrere Jahrtausende nicht aufgehört zu wachsen, und zwar immer fort im gleichen Verhältnisse, wie der Gottesbegriff und das Gottesgefühl auf Erden gewachsen und in die Höhe getragen worden ist」「Die Heraufkunft des christlichen Gottes, als des Maximal-Gottes, der bisher erreicht worden ist, hat deshalb auch das Maximum des Schuldgefühls auf Erden zur Erscheinung gebracht」「dass der vollkommne und endgültige Sieg des Atheismus, die Menschheit von diesem ganzen Gefühl, Schulden gegen ihren Anfang, ihre causa prima zu haben, lösen dürfte. Atheismus und eine Art zweiter Unschuld gehören zu einander」。Samuel の英訳は、同じ所の Jahrtausende を「several centuries」と訳している）。§21 は同じ写しの pp.86–87 で本文を確認（「Der Thatbestand weicht davon in einer furchtbaren Weise ab」「bis endlich mit der Unlösbarkeit der Schuld auch die Unlösbarkeit der Busse」。Samuel の英訳〔[Project Gutenberg #52319](https://www.gutenberg.org/ebooks/52319)〕では「The actual facts differ terribly from this theory」「the very hope of an eventual redemption has to put itself once for all into the prison of pessimism」「the thought of its inexpiability」）／Nietzsche『The Joyful Wisdom』（Thomas Common 訳、Oscar Levy 編の英訳全集第 10 巻、1910。[Project Gutenberg #52881](https://www.gutenberg.org/ebooks/52881)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/8/8/52881/52881-0.txt) の写しで確認）の §343（第 5 書の頭。「The most important of more recent events—that "God is dead," that the belief in the Christian God has become unworthy of belief」「far too great, too remote, too much beyond most people's power of apprehension, for one to suppose that so much as the report of it could have reached them」「what must all collapse now that this belief had been undermined,—because so much was built upon it, so much rested on it, and had become one with it: for example, our entire European morality」）。神は死んだ、の語は §125 の狂人の段にも出る（「God is dead! God remains dead! And we have killed him!」）。§343 の後半も同じ写しで確認（「we philosophers and "free spirits" feel ourselves irradiated as by a new dawn」「perhaps never before did such an "open sea" exist」）。『悦ばしき知識』のドイツ語の原文は照合していない。カニンガム・ブランク・マートン・オスマニの書誌は、それぞれの章の出典。日本語は Claude の訳
-
-</details>
-
-## 負債は、何を見る一つの面なのか
-
-<!--OPEN-->
-
-<a id="cd-lens"></a>この章では、ページの結びとして、負債の語から、ほかに何が見えそうかを並べます。負債の形は、プログラムにも、経営にも、心にも、発達の段階にも、人生の時間にも見えました。pjdhiro は、同じ形が心理学にもあることを、本質的なのかもしれない、と見ています。
-
-そう見るなら、負債は、このサイトが追ってきた主題を見る、群盲の一つの面になるのかもしれません。
-
-- 何がプロジェクトを動かすのか（[Love駆動開発と呼びたいもの](love-driven-dev.html)）
-- 心は何を守り、何に固着するのか（[心理的防衛機制とは](defense-mechanisms.html)）
-- 同じ言葉が、段階でどう違って受け取られるのか（[発達段階とは](developmental-stages.html)）
-- 貸す側から見れば、負債は信頼の一つの面も指していた（章「[負債を負うと、何が手に入るのか](#cd-plus)」）
-
-負債という一つの語から、どこまで見えるのかは、まだ問いのままです。
-
-## 保持論点
-
-### 理解負債とは、そもそも負債とは（第一部・第二部）
-
-- 理解負債と呼ばれた差の、ほかの面は、どんな分野のどんな語の中に見つかるのか。
-- 社会の変化の表にまだ無い時代（言葉の誕生・植民地化・戦後・検索）には、どんな理解負債が積もったのか。
-- 理解負債で、頼ってくれる人から信用を借りて、損を相手に移す形は、ただ乗りや悪いハックと、どこで分かれるのか。働く人のモラルや組織の決まりと、どう絡むのか。
-- 理解負債は、返せるものなのか。返すとしたら、誰が、何で返すのか。返さずに抱えたまま、梃子として進むことは、どんなときに起き、どんなときに取り立てに変わるのか。
-- 負債を恥として受け取る面は、どこから来るのか。
-
-### ほかの負債（第三部）
-
-- 技術的負債の名は、経営の負債との構造の類似から付けられたのか。
-- イノベーションのジレンマの差は、どう返されてきたのか。
-- キーガンの言う、生活のカリキュラムが求める心と育った心との差は、どんな対処で埋まってきたのか。先に受け取った社会への適応（ユングのペルソナほか）は、原典でどこまで照らせるのか。
-- キーガンの言う心の移り変わりは、40 歳ごろに起きるとも言われる変化（人生の後半への移り・厄年など）と重なるのか。厄年と重なるのかは、まだ原典で照らせていない。外から与えられた役割と、内側から湧く自分とがぶつかって、新しい自分が生まれる、という見立て（pjdhiro）は、原典でどこまで照らせるのか。
-- 人生のカリキュラムの一つの科目で先へ進み、ほかの科目の求めを後に回した差を、負債の語で名指した先人はいるのか。その差は、いつ、どんな形で返されてきたのか。
-- 理解しないまま超えたものは、いつ、どんな形で表に出るのか。
-
-### なぜ負い、どう清算されるのか（第四部・第五部）
-
-- 負債の欲と恐れの両面は、発達の段階で、どう違って現れるのか。
-- AI の出力のどこが眺められ、どこに動かされているかは、何で変わるのか。
-- 認知の降伏の帯を下へ流れていくことは、どんなときに起き、どんなときに戻るのか。
-- AI の説明は、理論を持つ人のそばで働くことの代わりになるのか。
-- AI が差を広げる力と、差を埋める力は、どちらが速く育つのか。
-- 土台ごと替わる清算は、どんな材料で示せるのか。
+同じ AI が両方に使えるという点で、矛と盾が同じ能力を持つ、という pjdhiro の見方とも重なって見えます。この当てはめは Claude のものです。
