@@ -999,22 +999,101 @@
 </div></details><details class="sec" id="対処の手がかりとこれから起きること" open><summary>対処の手がかりと、これから起きること</summary><div class="secbody">
 
 
-<p><a id="cd-coping"></a>社会の変化の表に並べた時代にも、追いつかない差への対処が書かれていました。</p>
-<p>文字については、『パイドロス』の同じ場面の続きで、ソクラテスが語っています。書かれた言葉は絵に似ていて、問いかけても、いつも同じ一つの答えしか返さない、とソクラテスは言います。書かれたものは、分かる人のあいだにも分からない人のあいだにも転がっていき、誰に答えるべきかを知らない、とも言います。そのうえで、より良い言葉として、学ぶ人の魂に知識とともに書き込まれ、自分を守ることができる言葉を挙げました（275d–276a）。書かれたものを置いておくだけでなく、問いに答えられる言葉のそばで学ぶ、という向きです。</p>
-<p>活版印刷については、エラスムスが、刷る者の罰せられない勝手が、悪の一部をもたらしている、と書きました。誰でもパン屋になれるわけではないのに、刷る仕事は誰にも禁じられていない、とも書いています。作る側の量と質を絞る、という向きです。</p>
-<p>情報の豊かさについては、サイモンが、組織を設計する原則として書いています。情報を処理する仕組み（コンピュータや新しい部署）が、組織のほかの所の注意の求めを減らすのは、それまでほかの人が受け取っていた情報を、作り出すより多く吸い込むときだけだ、というのです。サイモンは、これを、話すより多く聞いて考えるとき、と言い換えています（p.42）。注意を節約するには、その仕組みは情報を濃くするものでなければならない、ともしています（p.43）。</p>
-<p>サイモンの原則を AI に当ててみると、AI が矛になるか盾になるかの分かれ目が、一つ見えるかもしれません。人が読める量より多くのコードや文章を作り出す使い方は、注意の求めを増やし、理解負債を積もらせる向きに働きそうです。読んだものを吸い込み、要る所へ濃くして返す使い方は、反対に、注意の求めを減らす向きに働きそうです。同じ AI が両方に使えるという点で、矛と盾が同じ能力を持つ、という pjdhiro の見方とも重なって見えます。この当てはめは Claude のものです。</p>
-<p>これまでの対処は、二つの向きに分かれて見えます。一つは、理解できる量に合わせて、作る量と速さを絞る向きです。エラスムスが刷る者の勝手を嘆いたのも、この向きに近く見えます。ゴーマンは、AI の提案を自分が理解して同意するまで入れないこと、小さく刻んで理解する量を減らすこと、読みやすいコード、速い自動テストを挙げています。テストについては、古いコードのときと同じく、と書いています。もう一つは、理解の仕方を変える向きです。ソクラテスが、問いに答えられる言葉のそばで学ぶことを上に置いたのは、この向きに近く見えます。ナウアは、理論を受け継ぐには、理論を持つ人のそばで働くことが要る、と書いています（参考：<a href="comprehension-debt-term.html#cdt-naur">理解負債とは</a>）。キーガンは、もっと多く知ることだけでなく、違う仕方で知ることが求められる、としていました。二つの向きは、どちらか一つを選ぶものでなく、同じ差に両側から近づくものなのかもしれません。</p>
-<p>オスマニは、大きなコードの全体を頭に持ち続けることはもうできない、と書いています。そのうえで、理解が要るときに、その部分だけを AI に説明させて作り直すやり方を挙げ、この種の負債は、多くの技術者が思うより取り戻しやすい、としています。ナウアは、チームが解けたあとに文書だけから理論を立て直すことは厳密には不可能だ、と書いています。元のチームの理論を少し知る人が立て直すときでも、よくて高くつき、元と違う理論になりうる、としています。AI の説明が、理論を持つ人のそばで働くことの代わりになるのかは、まだ分かりません。</p>
-<p>一方で、Anthropic が自社のエンジニアと研究者を調べた報告は、監督の逆説（paradox of supervision）と呼ぶものを挙げています。Claude（Anthropic の AI）をうまく使うには、人が監督することが要ります。その監督には、コーディングの技能が要ります。その技能は、AI に頼りすぎると衰えるかもしれない、まさにその技能です。解決に AI を使うときも、AI の出力を確かめる力を、人の側のどこに残しておくかが問われるのかもしれません。</p>
+<p><a id="cd-coping"></a>この章では、社会の変化の表に並べた時代の対処を見て、それを二つの向きに分け、AI の時代の対処と、これから起きることを見ます。</p>
+<h3 id="これまでの時代はどう対処してきたのか">これまでの時代は、どう対処してきたのか</h3>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>時代</th>
+<th>誰が</th>
+<th>何を書いたか</th>
+<th>向き</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="時代">文字</td>
+<td data-label="誰が">ソクラテス（『パイドロス』275d–276a）</td>
+<td data-label="何を書いたか">書かれた言葉は絵に似て、問いかけても同じ一つの答えしか返さず、誰に答えるべきかを知らない。より良いのは、学ぶ人の魂に知識とともに書き込まれ、自分を守れる言葉</td>
+<td data-label="向き">問いに答えられる言葉のそばで学ぶ</td>
+</tr>
+<tr>
+<td data-label="時代">活版印刷</td>
+<td data-label="誰が">エラスムス</td>
+<td data-label="何を書いたか">刷る者の罰せられない勝手が、悪の一部をもたらしている。誰でもパン屋になれるわけではないのに、刷る仕事は誰にも禁じられていない</td>
+<td data-label="向き">作る側の量と質を絞る</td>
+</tr>
+<tr>
+<td data-label="時代">情報の豊かさ</td>
+<td data-label="誰が">サイモン（p.42–43）</td>
+<td data-label="何を書いたか">情報を処理する仕組みが注意の求めを減らすのは、作り出すより多く吸い込むとき、つまり話すより多く聞いて考えるときだけ。注意を節約するには、情報を濃くするものでなければならない</td>
+<td data-label="向き">濃くして返す</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>サイモンの原則を AI に当ててみると、AI が矛になるか盾になるかの分かれ目が、一つ見えるかもしれません。</p>
+<ul>
+<li>人が読める量より多くのコードや文章を作り出す使い方は、注意の求めを増やし、理解負債を積もらせる向きに働きそう</li>
+<li>読んだものを吸い込み、要る所へ濃くして返す使い方は、注意の求めを減らす向きに働きそう</li>
+</ul>
+<p>同じ AI が両方に使えるという点で、矛と盾が同じ能力を持つ、という pjdhiro の見方とも重なって見えます。この当てはめは Claude のものです。</p>
+<h3 id="対処はどの二つの向きに分かれるのか">対処は、どの二つの向きに分かれるのか</h3>
+<p>これまでの対処は、二つの向きに分かれて見えます。振り分けは、このページの読みです。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>向き</th>
+<th>当たる記述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="向き">理解できる量に合わせて、作る量と速さを絞る</td>
+<td data-label="当たる記述">エラスムスが刷る者の勝手を嘆いたこと。ゴーマンが挙げた、AI の提案を自分が理解して同意するまで入れない・小さく刻んで理解する量を減らす・読みやすいコード・速い自動テスト（テストは、古いコードのときと同じく、とゴーマンは書く）</td>
+</tr>
+<tr>
+<td data-label="向き">理解の仕方を変える</td>
+<td data-label="当たる記述">ソクラテスが、問いに答えられる言葉のそばで学ぶことを上に置いたこと。ナウアの、理論を受け継ぐには、理論を持つ人のそばで働くことが要る（参考：<a href="comprehension-debt-term.html#cdt-naur">理解負債とは</a>）。キーガンの、もっと多く知るだけでなく、違う仕方で知る</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>二つの向きは、どちらか一つを選ぶものでなく、同じ差に両側から近づくものなのかもしれません。</p>
+<h3 id="ai-の説明は理論を持つ人の代わりになるのか">AI の説明は、理論を持つ人の代わりになるのか</h3>
+<ul>
+<li>オスマニ：大きなコードの全体を頭に持ち続けることは、もうできない。理解が要るときに、その部分だけを AI に説明させて作り直せばよく、この種の負債は、多くの技術者が思うより取り戻しやすい</li>
+<li>ナウア：チームが解けたあとに、文書だけから理論を立て直すことは、厳密には不可能。元のチームの理論を少し知る人が立て直すときでも、よくて高くつき、元と違う理論になりうる</li>
+</ul>
+<p>AI の説明が、理論を持つ人のそばで働くことの代わりになるのかは、まだ分かりません。</p>
+<h3 id="確かめる力は人の側のどこに残るのか">確かめる力は、人の側のどこに残るのか</h3>
+<p>Anthropic が自社のエンジニアと研究者を調べた報告は、監督の逆説（paradox of supervision）と呼ぶものを挙げています。</p>
+<ul>
+<li>Claude（Anthropic の AI）をうまく使うには、人が監督することが要る</li>
+<li>その監督には、コーディングの技能が要る</li>
+<li>その技能は、AI に頼りすぎると衰えるかもしれない、まさにその技能</li>
+</ul>
+<p>解決に AI を使うときも、AI の出力を確かめる力を、人の側のどこに残しておくかが問われるのかもしれません。</p>
+<h3 id="これから何が起きるのか">これから、何が起きるのか</h3>
+<p>AI が差を広げる速さも、差に対処する力も、これまでより大きくなりそうです。どちらが先に育つかは、まだ分かりません。差が開く場面と、差が埋まる場面が、同時に起きるのかもしれません。分からないまま使うなら、どこが自分の理解の外に積もっているかを、要るときに確かめ直せる力を残しておけるかが、問われるのかもしれません。</p>
+<p>pjdhiro は、対処の行き着く所について、次のように見ています。</p>
+<ul>
+<li>おそらく現場で対処することになる。それはマネージャーの役割で、株主とのあいだでは経営者の役割にもなりそう</li>
+<li>不確実なことへの対処は、現場に行って判断し、適応することをくり返しているだけの、簡単な過程なのかもしれない。先の差を全部見通してから動くのでなく、現場で確かめ直すことをくり返す</li>
+<li>ただ、損を顧客や社会が払う形が広がり、作る側も使う側も戻るに戻れなくなったときには、規制や不買のような外からの歯止めで止めなければならないのかもしれない</li>
+</ul>
+<p>AI が理解負債を生むだけでなく、その解決にも使えるなら、その確かめ直しにも AI を使えることになりそうです。</p>
 <details class="acc"><summary>出典</summary>
 
 <p>出典：『パイドロス』275d–276a は、ジョウエットの英訳（<a href="https://www.gutenberg.org/ebooks/1636">Project Gutenberg #1636</a>。本文はミラーの <a href="https://gutenberg.pglaf.org/1/6/3/1636/1636.txt">gutenberg.pglaf.org</a> の写しで確認。「if you want to know anything and put a question to one of them, the speaker always gives one unvarying answer」「they are tumbled about anywhere among those who may or may not understand them, and know not to whom they should reply」「an intelligent word graven in the soul of the learner, which can defend itself」）／エラスムスは、章「<a href="#社会が変わるたびに同じ形の差は起きてきたか">社会が変わるたびに、同じ形の差は起きてきたか</a>」の出典の版の同じ項（「Non licet cuiuis pistorem esse」「quaestus est nulli mortalium interdictus」「nonnullam mali partem inuehit horum impunita licentia」）／Simon (1971) の書誌と写しは、<a href="capacity-after-ai.html#注意は思考の手前にあるのかもしれない">AI の時代に、差になるスキルは何か</a>の出典（p.42 の「An information-processing subsystem (a computer or new organization unit) will reduce the net demand on the rest of the organization's attention only if it absorbs more information previously received by others than it produces—that is, if it listens and thinks more than it speaks」、p.43 の「To be an attention conserver for an organization, an information-processing system … must be an information condenser」）／Gorman (2025)「<a href="https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/">The AI-Ready Software Developer #10 – Comprehension Debt</a>」2025-10-26（本文で確認。「This is the main reason I don't let "AI" coding assistants directly affect my source code without running suggestions by me first.」「Working in small steps, solving one problem at a time, really helps here.」「And, just as with legacy code, the big one is fast automated tests.」）／<a href="https://doi.org/10.1016/0165-6074(85)90032-8">Naur (1985)</a> の再録 p.235（<a href="https://pages.cs.wisc.edu/~remzi/Naur.pdf">写し</a>。「program revival, that is reestablishing the theory of a program merely from the documentation, is strictly impossible」。書誌と写しは<a href="comprehension-debt-term.html#理解負債は新しい差なのか">理解負債とは</a>の出典）／Osmani (2026)「<a href="https://x.com/addyosmani/status/2117512471930167377">Critical thinking when agents do the work</a>」著者の X の記事、2026-11-03（本文で確認。要るときに理解を作り直す段）／Huang ほか (2025)「<a href="https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic">How AI is transforming work at Anthropic</a>」Anthropic、2025-12-02（企業の公式の頁の本文で確認。社員 132 人への調査・53 人へのインタビュー・社内の Claude Code の記録の分析。「supervising Claude requires the very coding skills that may atrophy from AI overuse」）</p>
 </details>
 
-<p>これから起きることとしては、AI が差を広げる速さも、差に対処する力も、これまでより大きくなりそうです。どちらが先に育つかは、まだ分かりません。差が開く場面と、差が埋まる場面が、同時に起きるのかもしれません。分からないまま使うなら、どこが自分の理解の外に積もっているかを、要るときに確かめ直せる力を残しておけるかが、問われるのかもしれません。</p>
-<p>pjdhiro は、対処の行き着く所は、おそらく現場で対処することになりそうだ、と見ています。それはマネージャーの役割で、株主とのあいだでは経営者の役割にもなりそうだ、という見通しです。pjdhiro は、不確実なことへの対処を、現場に行って判断し、適応することをくり返しているだけの、簡単な過程なのかもしれない、とも見ています。先の差を全部見通してから動くのでなく、現場で確かめ直すことをくり返す、という向きです。AI が理解負債を生むだけでなく、その解決にも使えるなら、その確かめ直しにも AI を使えることになりそうです。</p>
-<p>ただ、現場の確かめ直しで止まらないこともありそうです。損を顧客や社会が払う形が広がり、作る側も使う側も戻るに戻れなくなったときには、規制や不買のような外からの歯止めで止めなければならないのかもしれない、と pjdhiro は見ています。</p>
 </div></details><details class="sec" id="ai-は世界の知識の負債を清算するのか" open><summary>AI は、世界の知識の負債を清算するのか</summary><div class="secbody">
 
 
