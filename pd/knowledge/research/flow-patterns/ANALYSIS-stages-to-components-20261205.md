@@ -11,6 +11,7 @@
 - 材料と照合の状態：
   - 手法の側は、出典を論文（査読誌・会議論文）に限った。団体の手引き（PMBOK ガイドほか）・公式の頁・業界誌・本は出典に引かない（PMBOK は視点としてだけ使う）。手法の論文は、前の調べ（本体の checkout の手元の `.cache/research/flow-patterns/`。git に入らない）で本文を読んだものを、この記録のために原典で引き直した（§8 に照合の状態）。
   - 段階の側は、Cook-Greuter 2013 の段階ごとの記述を、repo の共有データ `pd/knowledge/research/mind-state-words/mind-state-words.json` の項目（id と頁）で引く。各記述の頁と本文の照合は、そのデータの正本の記録による（`sources.md` §4-5）。Cook-Greuter 2013 は著者のサイトに置かれていた刷り前の版（prepublication version）で、査読誌の論文ではない。
+  - 段階と管理のふるまいを測って結んだ査読論文三本（Merron, Fisher & Torbert 1987・Rooke & Torbert 1998・Bushe & Gibbs 1990）を、この記録のために本文で読み、§3-3 と §6 で使う。
   - 年齢や経歴ごとの分布は、repo の「発達段階とは」の正本（`pd/knowledge/research/developmental-stages/READER-developmental-stages.md`）で本文照合済の数だけを使う（§6）。
   - 論に要るのに照合できていない出典は、本文に書かず §7 に並べ、#243 に回した。
 - 公開ページからは指さない（stance 2-7）。照合の状態の語は `docs/rules/sources.md` §3。
@@ -148,6 +149,20 @@
 - 後の系譜ほど良い、とは読まない。Kurtz & Snowden 2003 はどの領域も望ましさで上下しないと書き（p.468）、Boehm 2002 は手法ごとに合う場があると書く（p.64）。段階の側も、Cook-Greuter は序列に読まれないよう「低い・高い」でなく「前の・後の」と呼ぶ（2013, p.7）。順応の記述に重なる手法は、順応の特徴の多い集まりで、型と役割がはっきりしていることが安心と進みを作る所で効く、と読む。
 - 手法を作った人の段階と、手法を使う集まりの段階は別。Cockburn 2000 は方法が作る人のおそれを映すと書き（p.68）、Kurtz & Snowden 2003 は人が自分の好む動き方にもとづいて状況の解釈を争うと書く（pp.469–470）。率いる人が自分の読み方で選んだ手法は、率いる人のおそれに答えていて、集まりのおそれには答えていないことがある。部品を組むときは、どのおそれに答えている部品かを見る（§4-5）。
 
+### 3-3. 管理のふるまいの側からの照らし
+
+§3-1 の重なりは、手法の原典が前提にした人の像と、段階の記述を並べた読みだった。ここでは、段階と管理のふるまいを測って結んだ査読論文三本で、同じ重なりを反対の側から照らす。三本は段階を Torbert や Loevinger の名で呼ぶ。Cook-Greuter の名との対応は、同じ系譜の段階を別の名で呼んでいるのに沿った、この論の読み（Opportunist は自己保護、Diplomat は順応、Technician と analytic と conscientious-conformist は専門家、Achiever と goal-oriented と conscientious は達成者、relativistic と individualistic は多元、Strategist と self-defining と autonomous は戦略家）。
+
+- **管理のふるまいの記述**（Rooke & Torbert 1998, p.13 の Table 2）：Opportunist は見通しが短く、具体のものに目が向き、フィードバックを拒む。Diplomat は衝突を避け、面子を保つ。Technician は効率の完璧主義で、フィードバックはその道の名人からだけ受ける。Achiever は長い目標を持ち、ふるまいへのフィードバックを歓迎し、効き目と成果に目が向く。Strategist は逆説に気づき、過程と目標の両方を見る。
+  - この論の読み：これは §3-1 の重なり（自己保護の「いましていること」、順応の「葛藤を避ける」、専門家の「手順を完璧に」、達成者の「長い目標と見直し」、戦略家の「逆説を抱える」）と、管理の場面でも同じ向きに出る。手法の側と管理の側の二つから、同じ並びが見える。
+- **火消しと系の管理**（Merron, Fisher & Torbert 1987）：模擬の書類箱で管理職 49 人を見ると、問題を捉え直した割合は、analytic 13.8%・goal-oriented 18.3%・relativistic 26.3%・self-defining 31.7% と、後の段階ほど高かった（p.280 の Table 2。F(3,43)=5.07, p<.005）。いちばん大きく増えたのは goal-oriented から relativistic の間（p.280）。前の段階の多い型は火消しで、いま片づかないことは大事でないと見られがちだった（p.281）。後の段階の型は、目の前の件を組織の系の中で見る（p.282）。別の段階の技能は、研修で接ぎ木しにくい（p.283）。
+  - この論の読み：計画の置き方（§4-2）で、専門家と達成者の行に「前提を書き出す」「外れる前提の仕組みを組み込む」を置いたのは、この火消しの型に、計画の側から枠を足す形になる。技能を研修で接ぎ木しにくい、という記述は、§5 の「枠は人に、中身は環境に」の分け方を支える一つの材料になる（人を手法に合わせて変えるより、部品を人に合わせる）。
+- **フィードバックの受け方**：Rooke & Torbert の Table 2 は、フィードバックを拒む（Opportunist）、名人からだけ受ける（Technician）、ふるまいへのフィードバックを歓迎する（Achiever）、と段階ごとに受け方を分ける（p.13）。Bushe & Gibbs 1990 は、conscientious より前の段階では、フィードバックが周りに合わせるために使われる、と先行の調べを引いて書く（p.353）。
+  - この論の読み：振り返り（§4-6）の組み方の根拠に足せる。自己保護の行の「気持ちを問うより結果を見せる」、順応の行の「問題を事実で出す型」、専門家の行の「手順と質の見直しとして行う」は、フィードバックを誰から・何について受け取れるかの違いに沿っている。
+- **率いる人の段階と、組織の変わり方**（Rooke & Torbert 1998）：十の組織で、Strategist の CEO 5 人のもとでは組織の変容が 15 回あり、前の段階の CEO 5 人のもとでは差し引き 0 回だった（p.11）。段階と変容の回数の順位相関は .65（p.19 の Table 5）。ただし前の段階の CEO でも、後の段階の相談役や幹部を側近にした 2 例では組織が変容した（pp.19–20）。
+  - この論の読み：率いる人と集まりの段階がずれる場面（§3-2 の終わり・§5）で、決め方と振り返りの部品を、後の段階の特徴を持つ人に任せる、という組み方の一つの材料になる。
+- **限界**：Merron は標本が 49 人で、後の段階に偏り、模擬の書類箱で測った。Rooke & Torbert は事例が十で、振り返りによる準実験で、相談役と CEO の世界観が似ていれば上手くいく、という対立する仮説も同じくらい説明できると著者自身が書く（pp.21–22）。Bushe & Gibbs は会社員 64 人で、段階を一つの方向へ進むものと見ること自体が誤りかもしれないと書く（p.353）。三本とも、段階と管理のふるまいの結びつきを示す材料で、ある段階の人にある手法が合う、とは言っていない。
+
 ## 4. 部品ごとの組み方
 
 部品は六つ：区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返り。部品ごとに、まず手法の原典が言うことを置き、次に段階ごとの組み方を、根拠にした段階の記述（id・頁）と一対で書く。組み方はどれもこの論の読みで、原典の手順ではない。ユニティブは、集まりの多くを占めることが考えにくいので、§4-7 にまとめる。
@@ -259,17 +274,18 @@
 - **青年**（佐々木 1981, p.151 の TABLE 7・佐々木, pp.186–187 の表 4。年齢ごとに 20 人の分布）：女子は 15 歳で同調的（順応）が最も多く、23 歳で良心的（達成者）が最も多い。男子は 14〜19 歳で同調的が最も多く、22〜23 歳で自己意識的（専門家）が最も多い。
   - この論の読み：新卒の年ごろの集まりは、順応から専門家・達成者へ移る途中の特徴が混ざる、を目安にする。標本が小さく古いので、目安の強さは弱い。
 - **大人と管理職**（Cook-Greuter 2013, p.19 の Table 3）：米国の大人 4,510 人では、専門家 36.5%・達成者 29.7%・順応 11.3%・多元 11.3%。米国の管理職・監督者 497 人では、専門家 47.8%・達成者 34.8%。英国の管理職・コンサルタント 535 人では、達成者 33.5%・多元 23.4%・専門家 21.1%・戦略家 13.5%。標本の選び方で分布が大きく変わる、と原典自身が書く（p.19）。
-  - この論の読み：会社のプロジェクトの多くは、専門家と達成者の特徴が多い集まりを目安にできる。これは計画を先に立てる系譜が前提にした人の像（§3-1）と重なり、その系譜が長く主流だったことの一つの見立てになりうる（見立てで、原典は書いていない）。
+- **管理職のほかの標本**（§3-3 の三本。どれも標本の条件が違う）：Merron, Fisher & Torbert 1987 は、先行の調べの要約として、管理職の 8 割以上が analytic と goal-oriented の段階にいると書く（p.276）。自分たちの 49 人は analytic 26%・goal-oriented 40%・relativistic 20%・self-defining 14% で、後の段階に偏った標本（pp.277–278 の Table 1）。Rooke & Torbert 1998 は、管理職の 9 割が Strategist より前の段階にいて、500 人超のうち Strategist は 10% と書く（p.14）。Bushe & Gibbs 1990 の会社員 64 人は、conformist 3.1%・conscientious-conformist 35.9%・conscientious 43.7%・individualistic 15.6%・autonomous 1.6%（p.347）。
+- この論の読み（大人と管理職）：会社のプロジェクトの多くは、専門家と達成者の特徴が多い集まりを目安にできる。これは計画を先に立てる系譜が前提にした人の像（§3-1）と重なり、その系譜が長く主流だったことの一つの見立てになりうる（見立てで、原典は書いていない）。
 
 ## 7. 照合できていない出典（#243 へ回したもの）
 
 論に要るが、この記録では使っていないもの。照合の状態は前の調べのメモ（手元）のまま。
 
-- 段階と管理のふるまいを結ぶ査読論文：Kuhnert & Lewis 1987（AMR）・Merron, Fisher & Torbert 1987（Group & Organization Studies）・McCauley ほか 2006（The Leadership Quarterly）・Rooke & Torbert 1998（Organization Development Journal）・Strang & Kuhnert 2009（The Leadership Quarterly）。§3 の重なりを、手法の側からでなく、管理のふるまいの側から照らすために要る。
+- 段階と管理のふるまいを結ぶ査読論文のうち、読めなかったもの（有料）：Kuhnert & Lewis 1987（AMR 12(4), 648–657。https://doi.org/10.2307/258070 ）・McCauley ほか 2006（The Leadership Quarterly 17(6), 634–653。https://doi.org/10.1016/j.leaqua.2006.10.006 ）・Strang & Kuhnert 2009（The Leadership Quarterly 20(3), 421–433。https://doi.org/10.1016/j.leaqua.2009.03.009 ）。Merron, Fisher & Torbert 1987・Rooke & Torbert 1998・Bushe & Gibbs 1990 は本文を読み、§3-3 で使った。
 - 部下の成熟度に合わせて関わり方を変える論（Hersey & Blanchard 1969 は業界誌の記事で論文でない可能性がある）と、その査読での検証（Vecchio 1987・Graeff 1983・1997・Thompson & Vecchio 2009）。メンバーの特徴に合わせて率い方を変える系譜として、この論の最も近い先行になりうる。
 - Simon の満足化の査読論文（1955 QJE・1956 Psychological Review）。前の調べで読んだのは RAND の覚え書き（1953）で、論文でない。
 - Boehm & Turner の五つの要因（人の水準・動きやすさ・重要度・規模・文化）。人の水準を軸に持つので、§2-3 の人の役割を細かくできる。
-- 18〜25 歳の段階の分布の査読論文（Cohn 1991・Westenberg & Gjerde 1999・Syed & Seiffge-Krenke 2013）。§6 の新卒の目安を、今より新しく大きな標本で照らすため。
+- 18〜25 歳の段階の分布の査読論文（有料で読めなかった）：Cohn 1991（Psychological Bulletin 109(2), 252–266。https://doi.org/10.1037/0033-2909.109.2.252 ）・Westenberg & Gjerde 1999（Journal of Research in Personality 33(2), 233–252。https://doi.org/10.1006/jrpe.1999.2248 ）・Syed & Seiffge-Krenke 2013（Journal of Personality and Social Psychology 104(2), 371–384。https://doi.org/10.1037/a0030070 ）。§6 の新卒の目安を、今より新しく大きな標本で照らすため。
 - Moe, Dingsøyr & Dybå 2010（Scrum の事例研究。チームの自律がつまずく所）・Kuhrmann ほか 2017（ハイブリッドの実態）。
 - 載せてよい写しが要るもの：Kelley & Walker 1959・Royce 1970・Beck 1999。この記録では本文を読んだが、置いた者の分からない写しで読んだので、公開ページに使う前に、出版社・大学・公的機関の写しを探す。Sarasvathy 2001 の要旨の文（予測の論理と統制の論理）は、読んだ写しに刷られていないので使っていない。
 
@@ -292,6 +308,12 @@
 - Rittel, H. W. J., & Webber, M. M. (1973). Dilemmas in a general theory of planning. *Policy Sciences*, 4(2), 155–169. https://doi.org/10.1007/BF01405730 。本文照合済（米 EPA のアーカイブの PDF。pp.155, 160–169。性質 5 は p.163）
 - Klünder, J., ほか (2019). Catching up with method and process practice: An industry-informed baseline for researchers. *ICSE-SEIP 2019*, 255–264. https://doi.org/10.1109/ICSE-SEIP.2019.00036 。本文照合済（arXiv 2101.12383 の著者版。頁は付けず節で引いた）
 
+段階と管理のふるまいの側（§3-3・§6。この記録のために本文を読んだもの）：
+
+- Merron, K., Fisher, D., & Torbert, W. R. (1987). Meaning making and management action. *Group & Organization Studies*, 12(3), 274–286. https://doi.org/10.1177/105960118701200304 。本文照合済（ボストン・カレッジの機関リポジトリの写しの Wayback。pp.276–283）
+- Rooke, D., & Torbert, W. R. (1998). Organizational transformation as a function of CEOs' developmental stage. *Organization Development Journal*, 16(1), 11–28。DOI は無い。本文照合済（ボストン・カレッジの機関リポジトリの写しの Wayback。写しに誌面の頁が刷られていないので、頁は誌面の始まりの 11 から数えた頁）
+- Bushe, G. R., & Gibbs, B. W. (1990). Predicting organization development consulting competence from the Myers-Briggs Type Indicator and stage of ego development. *Journal of Applied Behavioral Science*, 26(3), 337–357。本文照合済（著者のサイトに置かれた出版社の版面の走査。文字の層が無いので画像で読んだ。pp.337, 347, 349, 351, 353）
+
 段階の側：
 
 - Cook-Greuter, S. R. (2013). *Nine levels of increasing embrace in ego development: A full-spectrum theory of vertical growth and meaning making*（prepublication version）。著者のサイトに置かれていた版の Wayback の写し：https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf 。本文照合済（各記述の頁は `mind-state-words.json` の項目のとおり。pp.5, 7, 19 は「発達段階とは」の正本の照合による）
@@ -303,6 +325,6 @@
 ## 9. 残っていること
 
 - 衝動の段階の記述を `mind-state-words.json` に足すか（中学生の集まりの目安に要る）。足すなら、まず Cook-Greuter 2013 の衝動の節を頁つきで引く。
-- §7 の出典の照合（#243）。段階と管理のふるまいを結ぶ論文が読めたら、§3 の重なりを、管理のふるまいの側からも照らし直す。
+- §7 の出典の照合（#243）。読めなかった三本（Kuhnert & Lewis・McCauley ほか・Strang & Kuhnert）が読めたら、§3-3 を照らし直す。
 - 問診票：面ごとの問い（§5）と、§4 の表を答えに使う。環境の問い（#242）とは分けて置き、§5 の食い違いの組み方で合わせる。
 - 公開ページにするときは、§4 の表の根拠の列を、共有データの記述を小窓で呼ぶ形にする（stance 2-6 の、根拠の文を原典の記述一つから組んで使い回す決まり）。
