@@ -14,6 +14,9 @@ HOME の心の動きの流れ（体と頭脳の信号 → 深層心理 → 認�
 
 | 見方 | 原典 | 読んだ版 | 頁と鍵の所 | 状態 |
 |---|---|---|---|---|
+| デカルト | Descartes 1649 *Les Passions de l'âme*（Paris, Henry Le Gras） | ウィキソースのフランス語版の 1649 年版（第一部・第二部） | 第 27〜29 項 定義（perceptions, sentiments, émotions de l'âme … causées, entretenues & fortifiées par quelque mouvement des esprits）、第 69 項 六つの元の情念 | 本文照合済 |
+| ダーウィン | Darwin 1872 *The Expression of the Emotions in Man and Animals*（John Murray 初版） | Darwin Online の本文 | p.15 生まれつきかを推し量る手立て、p.17「remarkable uniformity」、pp.27–29 三つの原理、p.366 表すと強まる | 本文照合済 |
+| ヴント | Wundt 1897 *Outlines of Psychology*（Judd 訳） | ヨーク大学の集成の §7・§13 | pp.82–83 三つの向き、pp.169–170 情動は感じの流れ・境目は無い・名は類の名 | 本文照合済（訳） |
 | ジェームズ | James 1884 *Mind* 9:188–205（DOI 10.1093/mind/os-IX.34.188） | ヨーク大学 Classics in the History of Psychology の写し http://psychclassics.yorku.ca/James/emotion.htm | pp.189–190「the bodily changes follow directly the PERCEPTION of the exciting fact, and that our feeling of the same changes as they occur IS the emotion」、泣く・打つ・震えるの文 | 本文照合済 |
 | ジェームズ | James 1890 *Principles* 第 25 章 | 同じ集成 http://psychclassics.yorku.ca/James/Principles/prin25.htm | p.449 ランゲが 1885 年に、前年の自分の論文と同じ説を出した | 本文照合済 |
 | ランゲ | Lange 1885 *Om Sindsbevægelser*（デンマーク語。1887 年の独訳から Rand が英訳した抜粋 "The Mechanism of the Emotions"、Rand 1912 pp.672–684） | 同じ集成 http://psychclassics.yorku.ca/Lange/ | p.673 原因と血管運動の変化のあいだに何があるか、p.675 体の症状を取り去ったら恐怖に何が残るか | 本文照合済 |
@@ -42,6 +45,10 @@ HOME の心の動きの流れ（体と頭脳の信号 → 深層心理 → 認�
 - Maia と McClelland：測ったのは、質問への答え（reportable knowledge）。
 - ルドゥー 2012：生き延びる回路に関わる感じに限った見方。
 - 年の順と書いていたのを、年を添えて並べる、に直した。共通点は原典の主張でなく、このページの比べる手がかりとして書き直した。
+
+## 論者を足す（2026-12-05）
+
+外部のレビューが挙げた候補のうち、優先度の高い五つを足そうとした。デカルト・ダーウィン・ヴントは本文を読んで足した。ブリッジズ 1932（*Child Development* 3(4)）とルッツ 1982（*American Ethnologist* 9(1)）は、find-source で OA の写しが見つからず（有料・個人が上げた写しだけ）、足していない。
 
 ## 読めなかったもの・載せなかったもの
 
