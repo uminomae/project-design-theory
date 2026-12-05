@@ -53,10 +53,9 @@ export function createHeroGallery(root) {
         const { createOverviewPreview } = await import('../backgrounds/overview-gemini.js');
         return canvas => {
             const { draw } = createOverviewPreview(canvas);
-            return seconds => {
+            return (seconds, duration) => {
                 if (!canvas.clientWidth || !canvas.clientHeight) return false;
-                draw(seconds);
-                return true;
+                return draw(seconds, duration);
             };
         };
     });
@@ -106,7 +105,7 @@ export function createHeroGallery(root) {
         }
         previous = now;
         if (preview?.draw) {
-            const drew = preview.draw(elapsed);
+            const drew = preview.draw(elapsed, duration);
             preview.el.parentElement.toggleAttribute('data-preview-ready', drew);
         }
         frame = requestAnimationFrame(tick);
