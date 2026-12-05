@@ -171,7 +171,7 @@ def summary_md(data):
         title = _page_title(page)
         head = rs[0].get("title") or f"「{term}」の受け取られ方（推測）"
         out += [f"<details><summary>{head}</summary>", "",
-                f"「[{title}]({page}.html)」の段階の表の、推測の列です。", "",
+                f"「[{title}]({page}.html)」の段階の表の、推測の列です。推測の文の頭に、元にした原典の記述と頁を置いています。", "",
                 '<div class="tablefit cols-2">', "", "| 段階 | 受け取られ方（推測） |", "|---|---|", *rows, "",
                 "</div>", "", "</details>", ""]
     return "\n".join(out)

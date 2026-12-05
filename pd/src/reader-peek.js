@@ -18,6 +18,8 @@
  *    （図・畳み・見出しの手前まで）を小窓で見せる。題は、その段の章の題。小窓の下の「この章へ移る」で跳べる
  *    （2026-11-21・付箋 i202611210239561it「ページ内リンクでスクロールされないようにmodalにしてます。
  *    他のmodalもこのようにすべきではないか？」。本文中のページ内リンクを、どれも、まず小窓で開く形にそろえた）。
+ * 1d. 小窓へのリンク：小窓の題の横の「リンク」ボタンで、その小窓を開いた形のページの URL（?peek=跳び先）を写す。
+ *    その URL を開くと、ページを読み込んだあとに同じ小窓を開く（2026-12-05・構想とはの「心の状態で言葉はどう誤解されるのか」の小窓）。
  * 2. 戻るボタン：それ以外のページ内リンク（目次を除く）で跳んだら、左下に「元の所へ戻る」を出す。
  *    押すと、跳ぶ前のリンクの所へ戻る。跳ぶのは reader-flow.js の jumpTo（閉じた畳みを開いて着地する）。
  *    小窓の中のリンクで跳んだときは、小窓を開いたリンクの所へ戻る。
@@ -28,8 +30,10 @@
 
   var EN = (document.documentElement.lang || '').slice(0, 2) === 'en';
   var T = EN
-    ? { close: 'Close', back: 'Back to where you were', dismiss: 'Hide', go: 'Go to this section' }
-    : { close: '閉じる', back: '元の所へ戻る', dismiss: '隠す', go: 'この章へ移る' };
+    ? { close: 'Close', back: 'Back to where you were', dismiss: 'Hide', go: 'Go to this section',
+        link: 'Link', linkLabel: 'Copy a link that opens this window', copied: 'Copied' }
+    : { close: '閉じる', back: '元の所へ戻る', dismiss: '隠す', go: 'この章へ移る',
+        link: 'リンク', linkLabel: 'この小窓を開くリンクを写す', copied: '写しました' };
 
   var host = document.querySelector('.reader-article') || document.body;
 
@@ -45,6 +49,7 @@
   dlg.setAttribute('aria-labelledby', 'peek-title');
   dlg.innerHTML =
     '<div class="peek__head"><p class="peek__title" id="peek-title"></p>' +
+    '<button type="button" class="peek__link" hidden aria-label="' + T.linkLabel + '" title="' + T.linkLabel + '">' + T.link + '</button>' +
     '<button type="button" class="peek__close" aria-label="' + T.close + '">×</button></div>' +
     '<div class="peek__body"></div>' +
     '<div class="peek__foot" hidden><button type="button" class="peek__go">' + T.go + ' →</button></div>';
@@ -53,6 +58,30 @@
   var bodyEl = dlg.querySelector('.peek__body');
   var footEl = dlg.querySelector('.peek__foot');
   var opener = null, leadTarget = null;
+
+  /* 1d. 小窓へのリンク：今開いている小窓の跳び先（'#id' か 'ページ.html#id'）を覚え、URL にして写す */
+  var linkBtn = dlg.querySelector('.peek__link');
+  var peekKey = null;
+  function setKey(k) { peekKey = k; linkBtn.hidden = !k; linkBtn.textContent = T.link; }
+  function peekUrl(k) {
+    var u = new URL(location.href);
+    u.hash = '';
+    u.searchParams.set('peek', k);
+    return u.href;
+  }
+  linkBtn.addEventListener('click', function () {
+    if (!peekKey) return;
+    var url = peekUrl(peekKey);
+    var done = function () {
+      linkBtn.textContent = T.copied;
+      setTimeout(function () { linkBtn.textContent = T.link; }, 1600);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done, function () { window.prompt(T.linkLabel, url); });
+    } else {
+      window.prompt(T.linkLabel, url);
+    }
+  });
 
   /* 段落の頭の印（中身の無い <a id>）か */
   function isLeadMark(el) {
@@ -112,6 +141,7 @@
 
   function openPeek(el, a) {
     restoreMoved();
+    setKey(el.id ? '#' + el.id : null);
     bodyEl.innerHTML = '';
     leadTarget = isLeadMark(el) ? el : null;
     footEl.hidden = !leadTarget;
@@ -245,6 +275,7 @@
       var el = id && doc.getElementById(id);
       if (!el) { location.href = a.href; return; }
       restoreMoved();
+      setKey(a.getAttribute('href'));
       bodyEl.innerHTML = '';
       leadTarget = null;
       footEl.hidden = true;
@@ -267,6 +298,25 @@
   Array.prototype.forEach.call(document.querySelectorAll('a[data-peek-remote]'), function (a) {
     a.classList.add('peek-link');
   });
+
+  /* 1d. ?peek=跳び先 で開いたら、読み込んだあとに同じ小窓を開く。ほかのサイトのページは読まない */
+  (function () {
+    var k = new URLSearchParams(location.search).get('peek');
+    if (!k) return;
+    if (k.charAt(0) === '#') {
+      var el = document.getElementById(k.slice(1));
+      if (peekable(el)) openPeek(el, null);
+      return;
+    }
+    var u;
+    try { u = new URL(k, location.href); } catch (e) { return; }
+    if (u.origin !== location.origin || !/\.html$/.test(u.pathname) || !u.hash) return;
+    var a = Array.prototype.filter.call(document.querySelectorAll('a[data-peek-remote]'), function (x) {
+      return x.getAttribute('href') === k;
+    })[0];
+    if (!a) { a = document.createElement('a'); a.setAttribute('href', k); }
+    openRemote(a, a.isConnected ? a : null);
+  })();
 
   /* ---------- 2. 戻るボタン ---------- */
   var back = document.createElement('div');
