@@ -214,13 +214,37 @@ Schuld の一語が負債と罪を一緒に言うことも、その受け取ら�
 
 差は、得と一緒に語られています。文字は、記憶と知恵の薬として差し出されました。カーライルも、機械が人の力を大きくし、より良く食べ、着て、住めるようにしたことを先に認めてから、頭と心の話に移っています。負債の二つの面と同じく、進む面と、あとに残る面が、一つの変化の中に並んでいるようです。
 
+<details><summary>寄り道 — ビアードの証拠金と、マートンの株主は、損の向きが逆</summary>
+
 ビアードは、負債の形にも触れています。証拠金で株を買うこと（借りて買うこと）は、ふつうの賭け事より神経に悪い、とビアードは書きました。理由は二つあります。一つは、賭ける人はふつう持っているものを賭けるが、証拠金で買う人は、持っているよりずっと多くを賭けることです。もう一つは、株を買う人はふつう、商い・社会・宗教の上の立場を持っていて、それも危うさの中に入れることです。借りて買う点は、マートンが書いた、借りた会社の株主の形と同じです。ただ、ビアードの言う信用買いでは、持っているより多くを失いえます。マートンが、株と借り入れの割合を組み直し続けて写した株主の取り分は、ゼロより下には下がりません。損の側の向きは、二つで逆です。
+
+</details>
 
 言葉が大量に作られて広まり、分かったという満足は本物のまま、誤解も一緒に広がる流れもあります（参考：[生産装置の変化](production-apparatus.html#pa-flow)）。
 
 <details><summary>出典</summary>
 
 出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、卸の値下げが知られる速さは p.105 の「every cut in prices in wholesale lines in the smallest of any of the Western cities, becomes known in less than an hour all over the Union」、証拠金の二つの理由は pp.117–118 の「the gambler risks usually all that he has; while the stock buyer risks very much more than he has」「Secondly. The stock buyer usually has a certain commercial, social, and religious position, which is thrown into the risk」）／Erasmus『Adagiorum chiliades quatuor cum sesquicenturia』（Oliva Roberti Stephani, 1558。ナポリ国立図書館の本を走査した [Internet Archive の写し](https://archive.org/details/bub_gb_q9o5RQWC6M8C)で本文を確認）の「Festina lente」（ゆっくり急げ。Chil. II, Cent. I, 1）の項。「Iam typographorum innumerabilis turba contundit omnia, praesertim apud Germanos」「Vbi terrarum non volitant nouorum libellorum examina? quorum si singuli adferrent aliquid scitu dignum, tamen ipsa turba studiis vehementer officeret」「horum turba facit vt frugiferis etiam libellis suus pereat fructus」。horum が指すのは、直前に並ぶ「ineptis, indoctis, maledicis, famosis, rabiosis, impiis ac seditiosis」の小冊子。この段が何年の版で足されたかは確かめていない／Keynes『The General Theory of Employment, Interest and Money』（Macmillan, 1936。インドのデジタル図書館の [Internet Archive の写し](https://archive.org/details/in.ernet.dli.2015.50092)で本文を確認）の第 12 章。所有と経営の分かれは p.150 の「With the separation between ownership and management which prevails to-day and with the development of organised investment markets」、知識が減ったことは p.153 の「the element of real knowledge in the valuation of investments by those who own them or contemplate purchasing them has seriously declined」／マートンの前提は p.453 の「management is elected by the equity owners and hence, must act in their best interests」、株と借り入れの割合を組み直し続けて借りた会社の株の取り分を写す段は p.461（書誌は章「[負債を負うと、何が手に入るのか](#負債を負うと何が手に入るのか)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
+
+</details>
+
+## 道具は、薬でもあり毒でもあるのか
+
+<!--OPEN-->
+
+<a id="cd-pharmakon"></a>表の最初の行の文字には、同じ道具が、使う人に益にも害にもなる、という古い話があります。プラトンの『パイドロス』で、文字を発明した神テウトが、王タモスに文字を差し出す話です（参考：[AI の時代に、差になるスキルは何か](capacity-after-ai.html#道具はどの量を引き受けてきたか)）。
+
+王は、文字を薬でないとは言っていません。何に効く薬なのかを言い直しています。テウトは、文字は記憶と知恵の薬（φάρμακον、パルマコン）として見つけられた、と言います（274e）。王はまず、技術を生む者と、その技術が使う人に害になるか益になるかを判じる者は別だ、と前置きします（274e）。そのうえで、テウトは好意から、文字の力の反対を言ったと答えます。文字は、学ぶ人の魂に忘れることをもたらし、知恵そのものでなく、知恵の見かけを与える、というのです。王は、あなたが見つけたのは記憶の薬ではなく、思い出させることの薬だ、と言います（275a）。原文では、同じ薬の語が二度出ます。
+
+<a id="cd-both"></a>パルマコンの語は、もともと、効くものと害になるものの両方を指します。リデルとスコットの古代ギリシア語の辞書は、この語の第一の意味を、癒すものであれ害するものであれ、薬、と書いています。ホメロスの『オデュッセイア』には、良いものも多く、ひどいものも多い薬、という句があり（4.230）、辞書は、病より強すぎる薬、つまり病より悪い治し方、という言い方も挙げています（ソポクレスの断片）。そう読むと、王が言い直したのは、文字が薬か毒かではなく、文字がどちらの向きに効くか、だったと読めそうです。英訳の特効薬や霊薬は、片方の向きだけを訳しています。
+
+王の言葉を、AI の時代に当ててみます。pjdhiro は、構造は何も変わっていない、と見ています。変わったのは、文字の書き手が人から AI になったことだけだ、というのです。AI は、記憶だけでなく、推論や思考の薬のようにも見えます。けれども、技術を生む力と、それが使う人に益か害かを判じる力は別だ、という王の前置きはそのまま残ります。王が言った薬と毒の両面も、変わっていない、と pjdhiro は見ています。
+
+同じ AI が、理解負債を積もらせる向きにも、理解を助ける向きにも効く、と言えそうです。第一章の[矛と盾](#cd-hoko)の形です。どちらに効くかは、道具の側だけでなく、使い方と使う人の側でも決まるのかもしれません。この読みは、このページのものです。
+
+<details><summary>出典</summary>
+
+出典：プラトン『パイドロス』のギリシア語原文（Burnet の校訂。Perseus Digital Library の [274e](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0173:text=Phaedrus:section=274e)「μνήμης τε γὰρ καὶ σοφίας φάρμακον ηὑρέθη」「κρῖναι τίν᾽ ἔχει μοῖραν βλάβης τε καὶ ὠφελίας τοῖς μέλλουσι χρῆσθαι」と [275a](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0173:text=Phaedrus:section=275a)「τοῦτο γὰρ τῶν μαθόντων λήθην μὲν ἐν ψυχαῖς παρέξει」「οὔκουν μνήμης ἀλλὰ ὑπομνήσεως φάρμακον ηὗρες」。英訳では、ジョウエットは二度の薬の語を二度とも「specific」〔特効薬〕、ファウラーは二度とも「elixir」〔霊薬〕と訳している）／ジョウエットの英訳（[Project Gutenberg #1636](https://www.gutenberg.org/ebooks/1636)。本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/1/6/3/1636/1636.txt) の写しで確認。「a specific both for the memory and for the wit」「The specific which you have discovered is an aid not to memory, but to reminiscence」）／ファウラーの英訳（Loeb 第 1 巻、1914 初版。Perseus の頁の表示は Vol. 9・1925。Perseus の [274e](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Phaedrus:section=274e)・[275a](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Phaedrus:section=275a)。「an elixir of memory and wisdom」「the ability to judge of their usefulness or harmfulness to their users belongs to another」「a power the opposite of that which they really possess. For this invention will produce forgetfulness」「an elixir not of memory, but of reminding」）／Liddell & Scott『A Greek-English Lexicon』（Jones と McKenzie の改訂版）の φάρμακον の項（[Perseus の版](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=fa/rmakon)で確認。「drug, whether healing or noxious」、Od.4.230 の「φάρμακα, πολλὰ μὲν ἐσθλὰ .., πολλὰ δὲ λυγρά」、「healing remedy, medicine」、「poison」、「μεῖζον .. τῆς νόσου τὸ φ. the cure too strong for, i. e. worse than, the disease, S. Fr. 589.4」）。日本語は Claude の訳
 
 </details>
 
@@ -352,38 +376,6 @@ pjdhiro は、職業の側からも見ています。人生のカリキュラム
 <details><summary>出典</summary>
 
 出典：Erikson『Childhood and Society』W. W. Norton, 1950 初版（インド政府の事業 Digital Library of India のスキャン [dli.ernet.19961](https://archive.org/details/dli.ernet.19961) で確認。原本は BITS Pilani の図書館のもの。OCR の文字で読んだ）。親密と孤立は p.229（「The avoidance of such experiences because of a fear of ego loss may lead to a deep sense of isolation and consequent self-absorption」）、フロイトの「Lieben und arbeiten」の言い換えも同じ頁（「a general work-productiveness which would not preoccupy the individual to the extent that he loses his right or capacity to be a genital and a loving being」）、生殖性と停滞は p.231（「Generativity is primarily the interest in establishing and guiding the next generation or whatever in a given case may become the absorbing object of a parental kind of responsibility」「a pervading sense (and objective evidence) of individual stagnation and interpersonal impoverishment」）／Jung「The Stages of Life」『The Structure and Dynamics of the Psyche』（Collected Works 8）Princeton University Press（ユング派の教育団体 Jungian Center for the Spiritual Sciences のサイトに置かれた [スキャン](https://jungiancenter.org/wp-content/uploads/2022/01/Jung-on-the-Stages-of-Life-CW-8.pdf) で確認。出版社の写しでもパブリックドメインでもない）。35 歳から 40 歳は p.395（「between thirty-five and forty—an important change in the human psyche is in preparation」）、午後を午前の計画で生きられないは p.399（¶784。「we cannot live the afternoon of life according to the programme of life's morning」）、午前の意味は p.399（「The significance of the morning undoubtedly lies in the development of the individual, our entrenchment in the outer world, the propagation of our kind, and the care of our children. This is the obvious purpose of nature」）、魂の損傷は p.400（「must pay for it with damage to his soul」）、午後の意味と文化は pp.399–400（「The afternoon of human life must also have a significance of its own」「Could by any chance culture be the meaning and purpose of the second half of life?」）、老いた人と文化の受け継ぎは p.400（¶788。「the old people are almost always the guardians of the mysteries and the laws, and it is in these that the cultural heritage of the tribe is expressed」）／Cook-Greuter (2013)「Nine Levels of Increasing Embrace in Ego Development」（著者のサイトに置かれていた PDF の [Wayback の記録](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)〔2014-09-28〕で確認）。達成者の力〔「Achievers are able to prioritize among many tasks and steps in a process」「capable of balancing the need for effectiveness with a desire for efficiency. The latter often allows them to truly delegate tasks to others」〕、達成者の独立と引退、成功を追う暮らしから降りる選び方と、前提の問い直しは次の段階だということは p.48（「The serious questioning of the underlying assumptions of the achievement mentality becomes a focus at the next, the Individualist stage」）、次の段階の落ち込みの面と親密な関係は p.58（「The realistic fear of being reabsorbed, that is sucked back into the "rat race" of the Achiever mindset by the demands of society」「The deep experience of worry and tensions that come from growing beyond the conventional mindset especially when it comes to intimate relationships」）／Smith (1776)『An Inquiry into the Nature and Causes of the Wealth of Nations』第 1 編第 10 章第 1 節（パブリックドメイン。[Project Gutenberg #3300](https://www.gutenberg.org/ebooks/3300) の本文を、ミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/3/3/0/3300/3300-0.txt) の写しで確認。「make up for a small pecuniary gain in some employments, and counterbalance a great one in others」「the wages of labour vary with the ease or hardship, the cleanliness or dirtiness, the honourableness or dishonourableness, of the employment」）／Ware「Regrets of the Dying」（著者のサイトの [Wayback の記録](https://web.archive.org/web/20100310205804/http://www.inspirationandchai.com/Regrets-of-the-Dying.html)〔2010-03-10〕で確認。二つめの後悔「I wish I didn't work so hard」と「This came from every male patient that I nursed. They missed their children's youth and their partner's companionship」）／Graham, Beck, Jackson ほか (2024)「Do We Become More Lonely With Age? A Coordinated Data Analysis of Nine Longitudinal Studies」*Psychological Science* 35(6)（カリフォルニア大学の機関リポジトリ eScholarship の [写し](https://escholarship.org/uc/item/4rp0q40b) で確認。CC BY-ND 4.0。頁はオンライン先行版の頁）。U 字は p.1 の要旨〔「loneliness follows a U-shaped curve, decreasing from young adulthood to midlife and increasing in older adulthood」〕、役割の見立ては p.9 の考察〔「By midlife, social networks and roles may be more stable and satisfying」〕、結婚の状態は p.9 の結果〔「being divorced or widowed (vs. married)」「For individuals who were never married, the meta-analytic estimate indicated no effect on loneliness levels; however, several individual studies found an effect」〕／Luhmann & Hawkley (2016)「Age differences in loneliness from late adolescence to oldest old age」*Developmental Psychology* 52(6), 943–959（PMC の [著者原稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC8015413/) で確認。山と谷は要旨と結果〔「two peaks (around 30 years and around 60 years) and two dips (around 40 years and around 75 years)」〕）。日本語は Claude の訳
-
-</details>
-
-## 道具は、薬でもあり毒でもあるのか
-
-<!--OPEN-->
-
-<a id="cd-pharmakon"></a>同じ道具が、使う人に益にも害にもなる、という形は、文字についての古い話にもあります。プラトンの『パイドロス』で、文字を発明した神テウトが、王タモスに文字を差し出す話です（参考：[AI の時代に、差になるスキルは何か](capacity-after-ai.html#道具はどの量を引き受けてきたか)）。
-
-王は、文字を薬でないとは言っていません。何に効く薬なのかを言い直しています。テウトは、文字は記憶と知恵の薬（φάρμακον、パルマコン）として見つけられた、と言います（274e）。王はまず、技術を生む者と、その技術が使う人に害になるか益になるかを判じる者は別だ、と前置きします（274e）。そのうえで、テウトは好意から、文字の力の反対を言ったと答えます。文字は、学ぶ人の魂に忘れることをもたらし、知恵そのものでなく、知恵の見かけを与える、というのです。王は、あなたが見つけたのは記憶の薬ではなく、思い出させることの薬だ、と言います（275a）。原文では、同じ薬の語が二度出ます。
-
-王の言葉を、AI の時代に当ててみます。pjdhiro は、構造は何も変わっていない、と見ています。変わったのは、文字の書き手が人から AI になったことだけだ、というのです。AI は、記憶だけでなく、推論や思考の薬のようにも見えます。けれども、技術を生む力と、それが使う人に益か害かを判じる力は別だ、という王の前置きはそのまま残り、判断する力は相変わらず別です。王が言った薬と毒の両面も、変わっていない、と pjdhiro は見ています。
-
-そのうえで、理解負債を速める道具と、理解を助ける道具が、同じ AI だとも読めそうです。pjdhiro の言う、矛と盾が同じ能力を持つ形に、文字の話も重なって見えます。
-
-<details><summary>出典</summary>
-
-出典：プラトン『パイドロス』のギリシア語原文（Burnet の校訂。Perseus Digital Library の [274e](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0173:text=Phaedrus:section=274e)「μνήμης τε γὰρ καὶ σοφίας φάρμακον ηὑρέθη」「κρῖναι τίν᾽ ἔχει μοῖραν βλάβης τε καὶ ὠφελίας τοῖς μέλλουσι χρῆσθαι」と [275a](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0173:text=Phaedrus:section=275a)「τοῦτο γὰρ τῶν μαθόντων λήθην μὲν ἐν ψυχαῖς παρέξει」「οὔκουν μνήμης ἀλλὰ ὑπομνήσεως φάρμακον ηὗρες」。英訳では、ジョウエットは二度の薬の語を二度とも「specific」〔特効薬〕、ファウラーは二度とも「elixir」〔霊薬〕と訳している）／ジョウエットの英訳（[Project Gutenberg #1636](https://www.gutenberg.org/ebooks/1636)。本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/1/6/3/1636/1636.txt) の写しで確認。「a specific both for the memory and for the wit」「The specific which you have discovered is an aid not to memory, but to reminiscence」）／ファウラーの英訳（Loeb 第 1 巻、1914 初版。Perseus の頁の表示は Vol. 9・1925。Perseus の [274e](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Phaedrus:section=274e)・[275a](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Phaedrus:section=275a)。「an elixir of memory and wisdom」「the ability to judge of their usefulness or harmfulness to their users belongs to another」「a power the opposite of that which they really possess. For this invention will produce forgetfulness」「an elixir not of memory, but of reminding」）。日本語は Claude の訳です
-
-</details>
-
-### 薬と毒の両方として読むこと
-
-<a id="cd-both"></a>パルマコンの語は、もともと、効くものと害になるものの両方を指します。リデルとスコットの古代ギリシア語の辞書は、この語の第一の意味を、癒すものであれ害するものであれ、薬、と書いています。ホメロスの『オデュッセイア』には、良いものも多く、ひどいものも多い薬、という句があります（4.230）。同じ語は、治す薬の意味にも、毒の意味にも使われました。辞書は、病より強すぎる薬、つまり病より悪い治し方、という言い方も挙げています（ソポクレスの断片）。
-
-テウトと王は、同じ語を使いながら、文字が何に効くのかを言い合っていました。語が薬と毒の両方を指すなら、王が言い直したのは、文字が薬か毒かではなく、文字がどちらの向きに効くか、だったと読めそうです。英訳の特効薬や霊薬は、片方の向きだけを訳しています。原文の一語は、両方の向きを持ったままです。
-
-この読みを AI に当ててみると、同じ AI が、理解負債を積もらせる向きにも、理解を助ける向きにも効く、と言えそうです。どちらに効くかは、道具の側だけでなく、使い方と使う人の側でも決まるのかもしれません。王が、技術を生む者と、その害と益を判じる者は別だ、と前置きしていたことも、ここにつながって見えます。この読みは、このページのものです。
-
-<details><summary>出典</summary>
-
-出典：Liddell & Scott『A Greek-English Lexicon』（Jones と McKenzie の改訂版）の φάρμακον の項（[Perseus の版](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=fa/rmakon)で確認。「drug, whether healing or noxious」、Od.4.230 の「φάρμακα, πολλὰ μὲν ἐσθλὰ .., πολλὰ δὲ λυγρά」、「healing remedy, medicine」、「poison」、「μεῖζον .. τῆς νόσου τὸ φ. the cure too strong for, i. e. worse than, the disease, S. Fr. 589.4」）。『パイドロス』の書誌と引いた文は、すぐ上の出典にあります。日本語は Claude の訳
 
 </details>
 
