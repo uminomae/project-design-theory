@@ -174,7 +174,7 @@ HOME のプロジェクトデザインとはに、対象として置いている
 
 <!--WORD-TABLE:susumekata-->
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。原典は、不安を段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。
 
 </details>
 
@@ -192,7 +192,7 @@ HOME のプロジェクトデザインとはに、対象として置いている
 
 **一時的であること**<br>始まりと終わりがあることです。ただし、短いという意味ではありません。一時的な組織を研究した経営学者のバッカーは、2010 年の総説で、期間が限られていることは短いことと同じではない、と書いています。5 年、長いものでは 12 年続くものを一時的と呼ぶかには議論があり、呼ぶ見方のほうが優勢だ、としています。
 
-**成果に向かうこと**<br>何かを生み出し、届けるために行うことです。何を成果と見るかには、団体によって幅があります。
+**成果に向かうこと**<br>何かを生み出し、届けるために行うことです。何を成果と見るかには、団体の定義の文によって幅があります。
 
 プロジェクトマネジメントの手法 PRINCE2 の資格を扱う AXELOS は、プロジェクトを日々の業務と分ける特徴として、変化をもたらすこと、始まりと終わりが決まっていること、部門をまたぐこと、ほかのプロジェクトと何かが違うことを挙げています。そして、この四つが不確かさを生み、日々の業務よりリスクを高くする、と書いています。プロジェクトは、その成り立ちからして、先の分かりきらないものとして扱われています。
 
@@ -202,7 +202,7 @@ HOME のプロジェクトデザインとはに、対象として置いている
 
 一旦の定義の「独自の成果とその先の価値」は、成果の置き方の幅を指しています。
 
-**作るもの**<br>PMI は、生み出す製品・サービス・成果を書いています。
+**作るもの**<br>PMI は、一般向けの頁の定義の文で、生み出す製品・サービス・成果を書いています。
 
 **それで起きることと、得られるもの**<br>APM は、目的を、アウトプット（作ったもの）だけでなく、アウトカムやベネフィットでも表せる、と書いています。
 
@@ -632,7 +632,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 | 計画 | あらかじめ方法や順序を考えること、またその内容（辞書） | 過程を段階に分けて形式化した手続き（ミンツバーグ） | 考えることか、決まった手続きか |
 | デザイン（構想を含む） | 意匠、目に見える形（辞書） | 計画・設計、まだ無いものの輪郭を先に引くこと（辞書・designare）。問題を解く営み（サイモン）、主題を見出す営み（ブキャナン）。組織の定まらない問題に向き合う経営の力（経営の中のデザイン思考） | 見た目か、構想と設計か。解くのか、見出すのか |
 
-左右の二列は、それぞれの定義の文に出てくる語です。団体の立場そのものは重なることがあり、たとえば APM は、目的をアウトプット・アウトカム・ベネフィットのどれでも表せる、と書いています。「ずれる所」の列は、両側の定義の違いを短く言ったもので、このページの言い方です。
+左右の二列は、それぞれの定義の文に出てくる語です。団体については、一般向けの頁の定義の文で比べたもので、団体の立場の全体ではありません。立場そのものは重なることがあり、たとえば APM は、目的をアウトプット・アウトカム・ベネフィットのどれでも表せる、と書いています。「ずれる所」の列は、両側の定義の違いを短く言ったもので、このページの言い方です。
 
 </details>
 
@@ -644,7 +644,19 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 **スローガンで終わる**<br>コミュニケーションの力が大事だ、という所で話が終わり、では、どうやって、が書かれないことが多い、と pjdhiro は見ています。スローガンで終わっているように見える、という見方です。
 
-**もう一つの処理系**<br>人には、もう一つ、感情の処理系がある、と pjdhiro は見ています。感情処理は、情報処理と対にして、感情を扱う働きを指す語です。pjdhiro は、感情を受け取り（入力）、それに気づき、自分の感情と人の感情を分け、受け入れ（処理）、外へ出す（出力）流れとして見ています。処理しきれないものは、投影や行動化のような形で漏れる、とも見ています。話しても通じない所は、この処理系の中にある、というのが pjdhiro の見方です。感情処理の流れと六つの要素は、「[感情処理とは](emotional-processing.html)」にあります。この概論では、前の章までで情報処理を、この章から感情処理を扱います。
+**もう一つの処理系**<br>人には、もう一つ、感情の処理系がある、と pjdhiro は見ています。
+
+**感情処理は、どう言われてきたか**<br>感情処理の語は、心理学でも使われてきました。ストレスへの対処（コーピング）の研究では、自分が感じていることを理解しようとし、その意義を探すことで対処しようとする働きを、感情処理（emotional processing）と呼んでいます。感じていることを外に出す感情表出は、それとは別のものとして扱っています（内田・山崎 2007、p.101）。不安や恐怖の治療の研究では、フォアとコザックが 1986 年に、ラックマンの 1980 年の定義（感情の反応が鎮まっていく過程）を紹介し、それに対して、恐怖の記憶の構造に新しい情報が取り込まれて変わることとして捉え直しています（フォアとコザック 1986、p.22）。どちらも、感情を受け取ってから外へ出すまでの全体ではなく、その一部を指しています。
+
+**このページで扱う範囲**<br>ここでいう感情処理は、人を情報処理の装置のように見立て、感情を処理する系として見たものです。感情を受け取り（入力）、それに気づき、自分の感情と人の感情を分け、受け入れ（処理）、外へ出す（出力）までを、一つの流れとして扱います。この流れの見方は pjdhiro のものです。処理しきれないものは、投影や行動化のような形で漏れる、とも見ています。話しても通じない所は、この処理系の中にある、というのが pjdhiro の見方です。感情処理の流れと六つの要素は、「[感情処理とは](emotional-processing.html)」にあります。この概論では、前の章までで情報処理を、この章から感情処理を扱います。
+
+<details><summary>出典</summary>
+
+出典：[内田香奈子・山崎勝之（2007）](https://doi.org/10.2132/personality.16.100)「大学生用感情コーピング尺度の作成ならびに信頼性，妥当性の検討」『パーソナリティ研究』16(1):100–109（[J-STAGE の公開 PDF](https://www.jstage.jst.go.jp/article/personality/16/1/16_1_100/_pdf/-char/ja)で本文を確認。感情処理と感情表出の区別は p.101）／[Foa & Kozak (1986)](https://doi.org/10.1037/0033-2909.99.1.20) "Emotional processing of fear: Exposure to corrective information", *Psychological Bulletin* 99(1):20–35（[大学の教員の頁に置かれた誌面の写し](http://www.personal.kent.edu/~dfresco/CBT_Readings/foa_&_kozak_1986.pdf)で本文を確認。ラックマンの定義の紹介と、新しい情報を取り込むという見方は p.22）。ラックマン（1980）の定義は、フォアとコザックの p.22 の紹介によります。
+
+原文：「a process by which emotional responses decrease. In contrast to this definition, our view that emotional processing involves incorporation of new information」（Foa & Kozak 1986, p.22）
+
+</details>
 
 感情処理を見るために、この章では、心理学の視点、なかでも発達の研究を手がかりにします。まず、発達の研究者クック＝グロイターが書いていることを並べ、そのあとで、それをもとにした、このページの推測を並べます。
 
@@ -664,26 +676,9 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 **知っていることと、生きること**<br>あることについて知っていることは、その理解を生き方に組み込めることと、ほとんど関わりがない、とも書いています（p.13）。
 
-<details><summary>詳しく — 段階ごとの、良い進め方と、先の分からなさの扱い（原典）</summary>
-
-表の推測は、不安とおそれに加えて、次の記述をもとにしています。
-
-- 自己保護：考えと計画の人でなく、行動の人とされます（p.25）。決まりは、主に、目先の得のためか、罰を避けるために守られます（p.25）。
-- 順応：決まりに沿って動きたがり（p.29）、自分で始める自由より、はっきりした指示と助言を好みます（p.34）。不確かさや相反する気持ちは、自分のあり方を脅かすので、まだ意識に上らないとされます（p.31）。
-- 専門家：正しいことをするより、物事を正しく、きちんとすることに目が向きます（p.37）。手順を磨き、効率を上げることを得意とし、ほかのやり方でもうまくできるとは、まだ思い描きにくいとされます（p.38）。
-- 達成者：5 年から 10 年の先を思い描き、計画的に動き、優先順位をつけ、見直せます（pp.41–42）。一方で、人が持つ統制の度合いを高く見積もりやすい、とも書かれています（p.48）。
-- 多元：関心は、成果や納品物から、過程と関係と、要素どうしの直線でない影響へ移ります（p.57）。過去は過ぎ去り、未来は本当には知りえない、と見ます（p.61）。
-- 戦略家：歴史の視野と一生の見通しで、長い傾向を見ます（pp.62–63）。統制の限りを知ったうえで（p.64）、逆説と解けない問いを、状況の見積もりの一部として抱えます（p.71）。
-- 構成への気づき：それまで確かだと思えたことを、もう一度すべて問い直します。すべてに行き渡る分からなさが、この段階の特徴の一つとされます（p.76）。芽が出るまで長くかかる、あるいは出ないかもしれない種をまくことも、することの一部になります（p.84）。
-- ユニティブ：地球の過去と未来を、この瞬間の一部として含む時間の枠で動きます（p.89）。目標に届くことに過剰な緊張を作らず、成果に執着しないことが、要るところでの、より直接で力のある行為を許す、とされます（p.88）。ほかの段階の人からは、目標に十分に関わっていないように見えることもあります（p.88）。
-
-段階ごとの主な不安と防衛は「[発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」に、構想の語の受け取られ方と先の時間の見え方は「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」にあります。
-
-</details>
-
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認。pp.9–11, 13, 25, 27, 29, 31, 34, 37–38, 40–42, 48, 50, 57–59, 61–64, 71–72, 76, 84–85, 88–89。頁は論文の刷りの頁）／Hy, L. X., & Loevinger, J. (1996). *Measuring Ego Development*, 2nd ed., Lawrence Erlbaum Associates（[出版社の試し読み](https://api.pageplace.de/preview/DT0400.9781317779247_A23925125/preview-9781317779247_A23925125.pdf)で本文を確認。レヴィンジャーの文は p.4。クック＝グロイターは p.9 で、この頁を示して引いている）。段階の名と順は「[発達段階とは](developmental-stages.html)」の最初の章の表と同じです。
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認。pp.9–11, 13, 25, 27, 29, 31, 34, 37–38, 40, 48, 50, 57–59, 61–64, 71–72, 76, 84–85, 87–89。頁は論文の刷りの頁）／Hy, L. X., & Loevinger, J. (1996). *Measuring Ego Development*, 2nd ed., Lawrence Erlbaum Associates（[出版社の試し読み](https://api.pageplace.de/preview/DT0400.9781317779247_A23925125/preview-9781317779247_A23925125.pdf)で本文を確認。レヴィンジャーの文は p.4。クック＝グロイターは p.9 で、この頁を示して引いている）。段階の名と順は「[発達段階とは](developmental-stages.html)」の最初の章の表と同じです。
 
 </details>
 
@@ -701,7 +696,6 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 - p.37（専門家）：「Experts tend to focus on doing things right or correctly, not yet on doing the right things.」
 - p.38（専門家）：「Creating efficiencies, perfecting processes and steps to run things more smoothly, is part of their many gifts.」「They cannot yet conceive of the possibility that things could be done well in more than one way or that others could also do them adequately.」
 - p.40（専門家）：「they might lose their current certainty and strong sense of self.」
-- pp.41–42（達成者）：「Five to ten years backwards and forwards is now a regularly envisioned timeframe.」「Overall, Achievers are planful about their actions, concerned about priorities and consequence, and capable of revision and iterative assessment」
 - p.48（達成者）：「Achievers tend to overestimate the level of control human beings have.」
 - p.50（達成者）：「Fear of loss of progress, control, and clear boundaries are overcome with action and relentless forward moving.」
 - p.57（多元）：「Their attention turns from outcomes and deliverables to an interest in the processes, the relationships and the complex, non-linear influences among variables.」
@@ -803,7 +797,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 ここからは、このページの推測です。読む人を段階で決めつけるためのものではありません。一人の中にもいくつもの受け取り方があり、同じ人でも場面で変わります。どの受け取り方にも、守りたいものがあります。
 
-手法の本は、進め方は事情に合わせて選ぶものだ、と書いています（[プロジェクトマネジメントとは](#進め方はどう選ぶとされているか)）。その通りに「進め方から見直そう」と言ったとき、段階ごとに、どう聞こえうるかを、推測の根拠にした原典の記述と一対で並べます。
+手法の本は、進め方は事情に合わせて選ぶものだ、と書いています（[プロジェクトマネジメントとは](#進め方はどう選ぶとされているか)）。その通りに「進め方から見直そう」と言ったとき、段階ごとにどう聞こえうるかは、第一章の[段階の表](#段階ごとにこの営みはどう捉えられうるか)に並べました。ここでは、説明し直しても届かないわけと、何が失われないと分かれば聞けるかを、同じ根拠と一対で並べます。
 
 <!--WORD-TABLE:susumekata-minaoshi-->
 
@@ -811,7 +805,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 <details><summary>段階の特徴を、このページの語に当てると</summary>
 
-このページで扱った六つの語が、段階ごとにどう受け取られうるかを、推測の根拠にしたクック＝グロイターの記述（不安とおそれ・先の時間・規則や正しさ・統制と不確かさ・防衛 など）と一対で並べます。段階ごとの特徴の全体は、「<a href="developmental-stages.html#stage-features" data-peek-remote>段階の特徴</a>」の表にあります。
+このページで扱ったほかの五つの語が、段階ごとにどう受け取られうるかを、推測の根拠にしたクック＝グロイターの記述（不安とおそれ・先の時間・規則や正しさ・統制と不確かさ・防衛 など）と一対で並べます。段階ごとの特徴の全体は、「<a href="developmental-stages.html#stage-features" data-peek-remote>段階の特徴</a>」の表にあります。段階ごとの主な不安と防衛は「[発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」に、構想の語の受け取られ方と先の時間の見え方は「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」にあります。
 
 <details class="ps-sub"><summary>プロジェクト</summary>
 
@@ -828,12 +822,6 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 <details class="ps-sub"><summary>プロジェクトマネジメント</summary>
 
 <!--WORD-TABLE:susumekata-pm-->
-
-</details>
-
-<details class="ps-sub"><summary>進め方</summary>
-
-<!--WORD-TABLE:susumekata-process-->
 
 </details>
 
