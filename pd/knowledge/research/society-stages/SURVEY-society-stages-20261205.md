@@ -69,7 +69,7 @@
 | Graves, C. W. (1965)・(1969) の講演の書き起こし | https://www.clarewgraves.com/articles_content/1965/1965_enlarged_conception.html ・ https://www.clarewgraves.com/articles_content/1969/CWG_1969.html （遺稿の管理者のサイトの書き起こし） | 全文 | 本文照合済（書き起こし。誰がいつ起こしたかは写しの頭の注のとおり） |
 | Inglehart, R., & Welzel, C. (2005). *Modernization, Cultural Change, and Democracy*. Cambridge University Press. 序章 | https://assets.cambridge.org/97805216/09715/excerpt/9780521609715_excerpt.pdf （出版社の公開の抜粋） | pp.1–10 | 本文照合済（序章だけ） |
 | Oesterdiekhoff, G. W. (2012). The rise of formal operations and intelligence in history. *Psychological Science and Education* 2012(3). | https://psyjournals.ru/en/journals/psyedu/archive/2012_n3/psyedu_2012_n3_55562_en.pdf （出版社の公開版。頁は PDF の頁） | 全文 | 本文照合済 |
-| Berger, P. L., & Luckmann, T. (1966). *The Social Construction of Reality*.（Penguin 1991 の刷） | https://archive.org/download/BergerSocialConstructionOfReality_201901/Berger%20social-construction-of-reality_djvu.txt （個人が上げた写しの文字起こし。PDF は消されている） | pp.36–37, 78–79, 96–102, 126–127, 149–159 | 未照合（上げた人の分からない写しで読んだ）。頁は写しの目印から割り出したもので ±1 頁の幅がある。創造とはの社会学の記録（`cs/evidence/evidence-D18-sociology.md`）と同じ写し |
+| Berger, P. L., & Luckmann, T. (1966). *The Social Construction of Reality*.（Penguin 1991 の刷） | https://is.muni.cz/el/fss/podzim2018/SWD477/um/Berger_social-construction-of-reality.pdf?kod=IVVp01 （マサリク大学の授業の資料に置かれた、Penguin 1991 の刷の走査。権利は未確認。自動の取得は確かめの画面で止まるので、pjdhiro がブラウザで保存した。手元は本体の `.cache/raw/Berger_Luckmann_1966_social-construction_muni.pdf`） | pp.37, 79, 99–102, 127–128, 149–158 | 本文照合済（2026-12-05。大学の授業の資料に置かれた出版社の版の走査で、頁は誌面の番号で確かめた。はじめは個人が上げた写しの文字起こしで読み、頁を ±1 の幅で割り出していた。創造とはの社会学の記録 `cs/evidence/evidence-D18-sociology.md` は、その個人の写しのまま） |
 | Searle, J. R. (2006). Social ontology: Some basic principles. *Papers* 80, 51–71. | https://papers.uab.cat/article/download/1769/1735 （雑誌の公開版） | 全頁 | 本文照合済 |
 | Diamond, J. (1987). The worst mistake in the history of the human race. *Discover*, May 1987. | https://www.discovermagazine.com/planet-earth/the-worst-mistake-in-the-history-of-the-human-race （雑誌の公開の頁。頁番号は無い） | 全文 | 本文照合済（頁番号なし） |
 | Harari, Y. N. *Sapiens* の参考文献 | https://www.ynharari.com/sapiens-references/ （著者のサイト） | 頁の全体 | 本文照合済（参考文献の一覧として。本そのものは読んでいない） |
@@ -159,7 +159,7 @@
 stance-theories のハラリの行（引くならハラリが拠った大元の論の方がよい）を受けて、大元の候補を照らした。
 
 - **ハラリ本人の参考文献**（著者のサイト）：バーガー・ルックマン・サール・デュルケーム・アンダーソン・「intersubjective」の語は出てこない。ダイアモンドは第 5 章（History's Biggest Fraud）の注に『銃・病原菌・鉄』1997 が一つあるだけで、「The Worst Mistake」は無い。ダンバーは第 2 章に『Grooming, Gossip, and the Evolution of Language』1998。第 3 章にサーリンズ 1972、第 6 章のあとで足した文献にスコット『Against the Grain』2017。だから、ここで照らした論がハラリの大元だとは、本人の注からは言えない。重なりは思想の系譜として言える範囲にとどまる。
-- **バーガーとルックマン 1966**：「Society is a human product. Society is an objective reality. Man is a social product.」（pp.78–79）。日常の現実は「an intersubjective world」（pp.36–37）。社会の三つの契機は「not to be thought of as occurring in a temporal sequence」（p.149）。進化の図式を立てない（pp.126–127）が、直後に、神話は思考の発達の必要な相だった「Very likely」と留保つきで書く。個人の生には時間の順がある（一次の社会化から二次の社会化へ pp.150–151）。個人の中の同定の弁証法は、社会の一般の弁証法の「particularization in individual life」（pp.150–151）。制度の分節が進むと、社会を包む意味の統合（正当化・象徴的な宇宙）が問題になる（pp.100–102）。制度化は不可逆ではない（pp.98–99）。
+- **バーガーとルックマン 1966**：「Society is a human product. Society is an objective reality. Man is a social product.」（p.79）。日常の現実は「an intersubjective world」（p.37）。社会の三つの契機は「not to be thought of as occurring in a temporal sequence」（p.149）。進化の図式を立てない（p.127）が、直後に、神話は思考の発達の必要な相だった「Very likely」と留保つきで書く（p.128）。個人の生には時間の順がある（一次の社会化から二次の社会化へ p.151）。個人の中の同定の弁証法は、社会の一般の弁証法の「particularization in individual life」（p.152）。制度の分節が進むと、社会を包む意味の統合（正当化・象徴的な宇宙）が問題になる（pp.99–102）。制度化は不可逆ではない（p.99）。
 - **サール 2006**：社会の現実の道具は、集合的志向性・機能の割り当て・構成的規則（p.56）。「X counts as Y in context C」は上へ限りなく重なる（p.58）。地位機能は人を他の動物と分ける決め手（p.58）。義務の力が、欲求に依らない行為の理由を作る（p.59）。「intersubjectivity」の語ははっきり退ける：「I have never seen a clear explanation of the concept of intersubjectivity, and I will have no use for the notion」（pp.56–57）。概念の分析で「not an anthropological empirical hypothesis」（p.69）。社会に段階を置かない。
 - **ダイアモンド 1987**：農業は「in many ways a catastrophe from which we have never recovered」。農業とともに、エリートは良くなったが、多くの人は悪くなった。歴史を進歩の物語として読む見方を退け、それは「hard to prove」とし、自分の見方も議論の一方の側だと認める。分離と包摂に当たる記述は無い。
 - 照らしてみると、ハラリの「共同主観」の語は、語としてはバーガーとルックマン（シュッツの系譜）に、虚構を共に受け入れて協力するしくみはサールに近く見えるが、サールは共同主観の語そのものを退けている（Claude の読み）。三つとも社会に段階を置かない。
@@ -168,10 +168,10 @@ stance-theories のハラリの行（引くならハラリが拠った大元の�
 
 - ハーバーマスの主著の二つの章（「道徳の発達と自我の同一性」「史的唯物論と規範構造の発達」）は、図書館の紙か正規の電子版で読む必要がある。無料で読めるなら、相同（homologies）の語の所と、のちの改め（1987）の所を引く。
 - エリアスを英訳か独語原文の頁で照らし直す写しを探す（今の写しはスペイン語訳で、権利が確かめられない）。
-- 2026-12-05 に、読み物で未照合のまま引いた三つ（エリアス・ウィルバー 2000・バーガーとルックマン）の、上げた人の分かる無料の写しを探し直した。どれも見つからず、照合の状態は未照合のまま（読み物の出典の書き方も変えていない）。
+- 2026-12-05 に、読み物で未照合のまま引いた三つ（エリアス・ウィルバー 2000・バーガーとルックマン）の、上げた人の分かる無料の写しを探し直した。エリアスとウィルバーは見つからず、未照合のまま。バーガーとルックマンは下のとおり大学の写しで照らせた。
   - エリアス：Internet Archive の英訳は貸出だけ。英訳の全集（UCD Press、第 3 巻 *On the Process of Civilisation*）は有料で、無料の版は無い。ラ・プラタ国立大学の授業のサイトに置かれていた同じスペイン語訳（FCE）の写し（今は 404。Wayback の 2026-02-13 の記録）は、pp.99–121 の抜粋 23 頁だけで、引いた頁（序論・p.49・pp.344–345・pp.449–457 ほか）を含まない。独語原文（1939）は著者が 1990 年に亡くなっていて、権利が切れていない。
   - ウィルバー 2000：本で、無料の版は見つからない（Internet Archive の個人の写しだけ）。
-  - バーガーとルックマン：マサリク大学の授業の資料（is.muni.cz）に Penguin 版の写しがあるが、自動の取得が確かめの画面で止まる。ブラウザでの保存の一覧（Issue #136）に回した。保存できれば、頁の ±1 の幅を消せ、誰が上げた写しかも分かる。大学の授業の写しとして載せてよいかは、版を見てから決める（`docs/rules/sources.md` §5-8）。
+  - バーガーとルックマン：マサリク大学の授業の資料（is.muni.cz）に Penguin 1991 の刷の走査がある。自動の取得は確かめの画面で止まったので、pjdhiro がブラウザで保存した（Issue #136 の 129 行）。頁を誌面の番号で照らし直し、§1 の表と §9 の頁を直した（p.79・p.37・p.127–128・p.152 ほか。p.149 は合っていた）。大学の授業の資料に置かれた出版社の版の走査なので、本文照合済にして読み物の出典もこの写しに替えた（`docs/rules/sources.md` §5-8・find-source の写しの性格の表）。
 - ゲブサー（文化の意識構造。ウィルバーの左下の段の出所）、レンスキー（右下の段の出所）、キーガン 1994（環境が多くの人がまだ育っていない段階を求める）は、まだ読めていない。
 - 社会の側の分離と包摂を、段階の並びとしてでなく、ある一つの出来事の過程（制度の分化と、それを包む意味の統合など）として書いた論を探すと、仮説のどちらの形（§0-5）に当たるかが見えやすいかもしれない。
 

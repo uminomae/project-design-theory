@@ -48,12 +48,13 @@ pjdhiro は、この重なりを、心の動きの側から見ています。こ
 
 - ベラーは、宗教の象徴の体系に段階を置きました。象徴が、未分化なまとまりから、分化したものへ移る、という基準です。
 - ウィルバーは、個人の内面・個人の行動・文化・社会の四つの象限の全部に段を置きました。文化の側の段は世界観で、社会の側の段は生産の様式です。
+- 段階の語を使わない論もあります。社会学者のピーター・バーガーとトーマス・ルックマンは、社会は人の作ったものであり、客観的な現実であり、人は社会の作ったものである、という三つの契機を置きました（1966 年、p.79）。この三つは、社会については時間の順に起きるものではなく、同時に起きている、とします（p.149）。
 
 段階を置く所が違えば、個人の段階とどう結ぶかも違ってきます。次の二つの章では、仮説の言葉にいちばん近く見えた二人の論を、順に見ます。
 
 <details><summary>出典</summary>
 
-出典：[Bellah (1964)](https://doi.org/10.2307/2091480)「Religious Evolution」*American Sociological Review* 29(3), pp.358–374（[著者の公式サイトに置かれていた写し](https://web.archive.org/web/20130515014909/http://www.robertbellah.com/Religious%20Evolution%20by%20Robert%20N.%20Bellah%20--%20American%20Sociological%20Review%2029,%20no.%203,%20pp.%20358-374..pdf)の本文で確認。p.358）／[Wilber (1997)](https://web.archive.org/web/20041231090930/http://www.imprint.co.uk/Wilber.htm)「An Integral Theory of Consciousness」*Journal of Consciousness Studies* 4(1), pp.71–92（出版社 Imprint Academic の全文の本文で確認。頁は[出版社の版の写し](https://www.newdualism.org/papers/K.Wilber/Wilber-JCS1997.pdf)で付けました。pp.76–77, 90）
+出典：[Bellah (1964)](https://doi.org/10.2307/2091480)「Religious Evolution」*American Sociological Review* 29(3), pp.358–374（[著者の公式サイトに置かれていた写し](https://web.archive.org/web/20130515014909/http://www.robertbellah.com/Religious%20Evolution%20by%20Robert%20N.%20Bellah%20--%20American%20Sociological%20Review%2029,%20no.%203,%20pp.%20358-374..pdf)の本文で確認。p.358）／[Wilber (1997)](https://web.archive.org/web/20041231090930/http://www.imprint.co.uk/Wilber.htm)「An Integral Theory of Consciousness」*Journal of Consciousness Studies* 4(1), pp.71–92（出版社 Imprint Academic の全文の本文で確認。頁は[出版社の版の写し](https://www.newdualism.org/papers/K.Wilber/Wilber-JCS1997.pdf)で付けました。pp.76–77, 90）／[Berger and Luckmann『The Social Construction of Reality』](https://is.muni.cz/el/fss/podzim2018/SWD477/um/Berger_social-construction-of-reality.pdf?kod=IVVp01)（1966。Penguin 1991 の刷の走査。マサリク大学の授業の資料に置かれた写しの本文で確認。権利は確かめていません。p.79, p.149）
 
 </details>
 
