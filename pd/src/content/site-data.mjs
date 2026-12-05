@@ -144,7 +144,7 @@ export const TRANSLATIONS = {
     "menu.toolScreener": "ものの見方の広さスクリーナー",
     "controls.topBarAria": "サイト操作",
     "controls.languageAria": "言語切替",
-    "hero.titleName": "プロジェクトデザイン論",
+    "hero.titleName": "プロジェクトデザイン",
     "hero.noticeLead":
       '<a href="./reader/love-driven-dev.html">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。',
     "hero.noticeScope":
