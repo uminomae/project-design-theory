@@ -42,6 +42,8 @@
 
 もう一つ、古い装置の側が、間違えたからではなく合理的に動いたからこそ崩れる、という形も知られています。経営学者のクレイトン・クリステンセンが、イノベーションのジレンマと呼んだものです。クリステンセンは、新しい製品がはじめは今ある製品ほど良くない一方で、より単純で、便利で、安く、新しい顧客や、それほど多くを求めない顧客に選ばれることを挙げています。既存の企業は、いちばん大事な顧客を満たし、利益のいちばん魅力のある所に投資を続けます。その合理的な動きのために、足元から来る新しいものに後れを取る、という説明です。
 
+生産の様式の移り変わりを、社会の段階の区切りとして並べた論もあります。それが人類や社会の発達段階と呼べるものかは、[人類や社会に、発達段階はあるのか](society-stages.html)で見ています。
+
 <details><summary>出典</summary>
 
 出典：[David (1990)](https://www.gwern.net/doc/economics/automation/1990-david.pdf)「The Dynamo and the Computer」*American Economic Review* 80(2), pp.355–361（写しの本文で確認。pp.356–359）／[Edwards (1994)](https://publishing.cdlib.org/ucpressebooks/public/book/printing-propaganda-and-martin-luther.html)『Printing, Propaganda, and Martin Luther』University of California Press（全文の公開で確認。p.17。数はケーラーの見積もりの引用。ルターの約 2 割をケーラーの計算とするのは pp.1–2）／Christensen「[Disruptive Innovation](https://ixdf.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/disruptive-innovation)」（*The Encyclopedia of Human-Computer Interaction* 第 2 版の第 17 章。著者が 2003 年の本『The Innovator's Solution』（Raynor との共著）をもとにした章。本文で確認。17.2・17.5 節）
