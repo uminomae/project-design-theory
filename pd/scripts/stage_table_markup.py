@@ -235,7 +235,7 @@ def summary_md(data):
     return "\n".join(out)
 
 
-ASPECT_JA = [("other", "自分と他人"), ("time", "先の時間"), ("rules", "規則や正しさ"), ("control", "統制と不確かさ"),
+ASPECT_JA = [("other", "自分と他人"), ("emotion", "感情"), ("time", "先の時間"), ("rules", "規則や正しさ"), ("control", "統制と不確かさ"),
              ("fear", "不安とおそれ"), ("defense", "防衛"), ("org", "組織")]
 OTHER_TABLES = ["anxiety", "intrinsic-motivation", "love-driven-dev"]  # 推測の無い表を持つ日本語のページ
 
