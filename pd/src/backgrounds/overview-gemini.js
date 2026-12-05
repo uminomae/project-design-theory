@@ -7,12 +7,11 @@
 //   渦の目へ収束していく。細く軽い線にしない。厚みと重さのある稲妻と、渦を巻くエネルギーの
 //   雲で見せる（風神雷神と呼べそうな重さ）。
 //
-// 【一巡（CYCLE_DURATION 18 秒）の流れ】
-//   0.3 秒から 0.5 秒おきに発散の稲妻（DIVERGE_STRIKES 本）：枝が多く、外へ広がる。
-//     短く鋭く折れる「やり直し」の枝が光ってすぐ消え、探索の幹だけが残光で残る。
-//   続いて収束の稲妻（CONVERGE_STRIKES 本）：だんだん内へ寄り、太くなる。
-//   FINAL_TIME（12.55 秒）に一番太い一本が渦をたどって目へ落ち、白い芯で強く光る。
-//   FADE_OUT_START（14.4 秒）から全体が溶け、次の巡では別の種で枝の形が変わる。
+// 【スライドの表示時間に合わせた流れ】
+//   序盤は短い稲妻が伸びては引き、根元に残光が残る。
+//   中盤から探索の枝がつながって広がり、続く稲妻が内へ寄って太くなる。
+//   表示時間の 78% で一番太い一本が渦の目へ走り、91% から全体が溶ける。
+//   稲妻が伸びる時間と閃光の長さは秒で保ち、4〜6 秒でも最後の一本を見せる。
 //
 // 【今の作り】
 //   稲妻：節ごとの四角の帯を継ぎ目でそろえ（マイター）、一本の連続した帯にする。
@@ -31,19 +30,22 @@
 //   ・3D の背景は Gemini に作ってもらうのが本来の分担（stance §2-8）。Claude が磨いているのは今の版。
 //
 // 【試し方】http://localhost:3001/ の HOME で次の図へ送る。時刻を止めて見たいときは、
-//   createOverviewPreview(canvas).draw(秒) を呼ぶだけの試しのページを手元に作る（commit しない）。
+//   createOverviewPreview(canvas).draw(経過秒, 表示秒数) を呼ぶ試しのページを手元に作る（commit しない）。
 import * as THREE from '../../ks/vendor/three@0.183.0/build/three.module.js';
 
 // ============================================================================
 // 調整用定数
 // ============================================================================
-const CYCLE_DURATION = 18.0;       // 一巡の長さ（秒）
-const STRIKE_START = 0.3;          // 最初の稲妻が走る時刻（秒）
-const STRIKE_INTERVAL = 0.5;       // 次の稲妻が走るまでの間隔（秒）
+const SCENE_TIME_SCALE = 18;       // 雲・粒・残光が一巡する間の、描画上の時間
+const FIRST_STRIKE = 0.04;
+const ADVANCE_START = 0.46;
+const CONVERGE_START = 0.65;
+const FINAL_START = 0.78;
+const FADE_OUT_START = 0.91;
+const PROBE_STRIKES = 5;           // 序盤に伸びては引く稲妻の本数
+const PROBE_INTERVAL = (ADVANCE_START - FIRST_STRIKE) / PROBE_STRIKES;
 const DIVERGE_STRIKES = 15;        // 発散していく稲妻の本数
 const CONVERGE_STRIKES = 8;        // 収束へ向かう稲妻の本数
-const FINAL_TIME = 12.55;          // 渦の目へ収束する一本が走る時刻（秒）
-const FADE_OUT_START = 14.4;       // 全体がゆっくり溶け始める時刻（秒）
 const FLASH_DURATION = 0.14;       // 閃光の減衰の目安（秒）
 const LEADER_DURATION = 0.13;      // 稲妻が先端まで伸びきる時間（秒）
 
@@ -149,7 +151,9 @@ function buildLightningCycle(seed) {
           dir.addScaledVector(tangent, swirl);
           // 外へ出すぎた枝は、渦の縁で内へ曲がる
           const edge = Math.max(0, rLen - 0.82) * 1.6;
-          dir.addScaledVector(inward, (isRetry ? -0.02 : opts.inward) + edge);
+          // 最後の幹は外周で巻き、途中から目に向かう力を強める。
+          const eyePull = opts.toEye && depth === 0 ? 1.12 * THREE.MathUtils.smoothstep(t, 0.32, 0.88) : 0;
+          dir.addScaledVector(inward, (isRetry ? -0.02 : opts.inward) + edge + eyePull);
           dir.normalize();
           if (opts.toEye && depth === 0 && rLen < 0.07) break;
         }
@@ -271,7 +275,14 @@ function buildLightningCycle(seed) {
       : { steps: 14, width: 0.9, inward: 0.012, branchProb: 0.5, retryProb: 0.42, maxDepth: 3, zPhase: s * 0.45 });
 
     for (const node of strike.nodes) spawn.push(node);
-    strike.birthTime = STRIKE_START + s * STRIKE_INTERVAL;
+    strike.probe = s < PROBE_STRIKES;
+    if (strike.probe) {
+      strike.start = FIRST_STRIKE + s * PROBE_INTERVAL;
+    } else if (converging) {
+      strike.start = THREE.MathUtils.lerp(CONVERGE_START, FINAL_START, (s - DIVERGE_STRIKES) / CONVERGE_STRIKES);
+    } else {
+      strike.start = THREE.MathUtils.lerp(ADVANCE_START, CONVERGE_START, (s - PROBE_STRIKES) / (DIVERGE_STRIKES - PROBE_STRIKES));
+    }
     strike.power = converging ? 0.85 + 0.25 * k : 0.75;
     strikes.push(strike);
   }
@@ -286,7 +297,7 @@ function buildLightningCycle(seed) {
   const finalStrike = growStrike(outerMost.pos.clone(), finalDir, {
     steps: 40, width: 2.2, inward: 0.3, branchProb: 0.22, retryProb: 0.1, maxDepth: 2, zPhase: 1.7, toEye: true,
   });
-  finalStrike.birthTime = FINAL_TIME;
+  finalStrike.start = FINAL_START;
   finalStrike.power = 1.35;
   finalStrike.final = true;
   strikes.push(finalStrike);
@@ -753,34 +764,39 @@ export function createOverviewPreview(canvas) {
   }
 
   let lastFrame = -1;
+  let lastDuration;
 
   const tmpA = new THREE.Vector3();
   const tmpB = new THREE.Vector3();
   const lights = [];
 
-  function draw(elapsedSeconds) {
+  function draw(elapsedSeconds, duration = SCENE_TIME_SCALE) {
+    if (renderer.getContext().isContextLost()) {
+      lastFrame = -1;
+      return false;
+    }
     const resized = syncSize();
 
     let safeTime = Math.max(0, Number.isFinite(elapsedSeconds) ? elapsedSeconds : 0);
     if (isSmallScreen(lastWidth)) {
       const frame = Math.floor(safeTime * MOBILE_FPS);
-      if (!resized && frame === lastFrame) return;
+      if (!resized && frame === lastFrame && duration === lastDuration) return true;
       lastFrame = frame;
+      lastDuration = duration;
       safeTime = frame / MOBILE_FPS;
     }
-    const cycleIndex = Math.floor(safeTime / CYCLE_DURATION);
-    const t = safeTime - cycleIndex * CYCLE_DURATION;
+    const cycleIndex = Math.floor(safeTime / duration);
+    const cycleSeconds = safeTime - cycleIndex * duration;
+    const progress = cycleSeconds / duration;
+    const t = progress * SCENE_TIME_SCALE;
     const strikes = getCycleData(cycleIndex);
 
     vortexGroup.rotation.z = t * 0.045;
     vortexGroup.rotation.x = Math.sin(t * 0.22) * 0.12;
     vortexGroup.rotation.y = Math.cos(t * 0.18) * 0.14;
 
-    let dissolve = 1.0;
-    if (t > FADE_OUT_START) {
-      const k = THREE.MathUtils.clamp((t - FADE_OUT_START) / (CYCLE_DURATION - FADE_OUT_START), 0, 1);
-      dissolve = Math.pow(1.0 - k, 1.85);
-    }
+    const fade = THREE.MathUtils.smoothstep(progress, FADE_OUT_START, 1);
+    const dissolve = 1 - fade;
 
     let segCount = 0;
     let sparkCount = 0;
@@ -791,12 +807,23 @@ export function createOverviewPreview(canvas) {
 
     for (let s = 0; s < strikes.length; s++) {
       const strike = strikes[s];
-      const age = t - strike.birthTime;
-      if (age < 0) continue;
+      const secondsSinceStrike = cycleSeconds - strike.start * duration;
+      if (secondsSinceStrike < 0) continue;
 
+      const age = (progress - strike.start) * SCENE_TIME_SCALE;
       const leaderTime = LEADER_DURATION * (strike.final ? 2.4 : 1);
-      const reveal = 1.0 - Math.pow(1.0 - THREE.MathUtils.clamp(age / leaderTime, 0, 1), 2.2);
-      const flash = flashAt(age - leaderTime * 0.85) * (0.35 + 0.65 * reveal) * Math.min(1.0, strike.power);
+      let reveal = 1.0 - Math.pow(1.0 - THREE.MathUtils.clamp(secondsSinceStrike / leaderTime, 0, 1), 2.2);
+      let visibility = 1;
+      if (strike.probe) {
+        // 伸びた先から引き、次の試みまで根元だけが残る。
+        const attempt = secondsSinceStrike / (PROBE_INTERVAL * duration);
+        const retreat = THREE.MathUtils.smoothstep(attempt, 0.42, 0.94);
+        reveal *= THREE.MathUtils.lerp(0.68, 0.16, retreat);
+        visibility = THREE.MathUtils.lerp(0.8, 0.24, retreat);
+      }
+      const flashAge = secondsSinceStrike - leaderTime * 0.85;
+      const flash = flashAt(strike.final ? flashAge * 0.65 : flashAge)
+        * (0.35 + 0.65 * reveal) * Math.min(1.0, strike.power) * visibility;
       if (flash > maxFlash) maxFlash = flash;
       if (flash > 0.02) {
         lights.push({ pos: strike.light, amp: flash * strike.power * dissolve });
@@ -808,7 +835,7 @@ export function createOverviewPreview(canvas) {
       }
 
       const afterglow = Math.exp(-age * 0.1);
-      const baseAlpha = (flash * 0.45 + afterglow * 0.8) * Math.min(1.0, 0.4 + reveal) * dissolve;
+      const baseAlpha = (flash * 0.45 + afterglow * 0.8 * visibility) * Math.min(1.0, 0.4 + reveal) * dissolve;
       if (baseAlpha < 0.004) continue;
 
       const ageThinning = 1.0 / (1.0 + age * 0.1);
@@ -885,8 +912,9 @@ export function createOverviewPreview(canvas) {
     lights.sort((a, b) => b.amp - a.amp);
     const u = cloudMaterial.uniforms;
     u.uTime.value = t;
-    u.uBuild.value = 0.25 + 0.75 * THREE.MathUtils.smoothstep(t, 0.0, 9.0);
-    u.uConverge.value = THREE.MathUtils.smoothstep(t, FINAL_TIME - 3.0, FINAL_TIME + 0.6);
+    u.uBuild.value = 0.25 + 0.18 * THREE.MathUtils.smoothstep(progress, 0, ADVANCE_START)
+      + 0.57 * THREE.MathUtils.smoothstep(progress, ADVANCE_START, FINAL_START);
+    u.uConverge.value = THREE.MathUtils.smoothstep(progress, CONVERGE_START, FINAL_START + 0.04);
     u.uDissolve.value = dissolve;
     for (let i = 0; i < MAX_FLASH_LIGHTS; i++) {
       const light = lights[i];
@@ -929,6 +957,7 @@ export function createOverviewPreview(canvas) {
     sparkBuf.geometry.attributes.aAlpha.needsUpdate = true;
 
     renderer.render(scene, camera);
+    return true;
   }
 
   return { draw };
