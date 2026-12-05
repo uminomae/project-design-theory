@@ -104,7 +104,7 @@
 
 <details><summary>出典</summary>
 
-出典：Cunningham (1992)・Horowitz (2012) の書誌と引いた文は、章「[技術的負債・組織の負債・固着は、同じ形をしているのか](#技術的負債組織の負債固着は同じ形をしているのか)」の出典にあります。ゴーマンの書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典にあります
+出典：Cunningham (1992)・Horowitz (2012) の書誌と引いた文は、章「[負債の形は、ほかの所にもあるのか](#負債の形はほかの所にもあるのか)」の出典にあります。ゴーマンの書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典にあります
 
 </details>
 
@@ -155,7 +155,7 @@ pjdhiro は、理解しないまま出したソフトウェアのセキュリテ
 
 <details><summary>出典</summary>
 
-出典：[Merton (1974)](https://doi.org/10.1111/j.1540-6261.1974.tb03058.x)「On the Pricing of Corporate Debt: The Risk Structure of Interest Rates」*The Journal of Finance* 29(2), pp.449–470（出版社の版の PDF の [Wayback の記録](https://web.archive.org/web/20230818151015/https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.1974.tb03058.x)〔2023-08-18〕で本文を確認。満期の債権者の取り分 min[V, B] と、払うか会社を渡すかの段は pp.452–453（「the firm promises to pay a total of B dollars to the bondholders on the specified calendar date T」「in the event this payment is not met, the bondholders immediately take over the company」）。渡さなければ株主が払い込むことになる、も同じ p.453（「otherwise the equity holders would have to pay in additional money」）。プットへの分け方は、この式からの算数で、論文の語ではない。株主の取り分 Max[0, V − B] がコールオプションの式と同じなのは p.454 の「(10) and (11) are identical to the equations for a European call option on a non-dividend-paying common stock where firm value … corresponds to stock price and B corresponds to the exercise price. This isomorphic price relationship between levered equity of the firm and a call option」。危うさは p.463 の「the equity of a levered firm must always be at least as risky as the firm」。危うさへの上乗せは p.454 の「It seems reasonable to call R(τ) − r a risk premium」（τ は満期までの残りの時間）。これを床の値段と読むのは、このページの読み）／Gray, Merton & Bodie (2006)「A New Framework for Analyzing and Managing Macrofinancial Risks of an Economy」NBER Working Paper 12637（[NBER の PDF](https://www.nber.org/papers/w12637.pdf)。p.12 の「The debt of the corporate sector can be described as default-free debt combined with a short of a put option on corporate assets」と、Figure 4 の「Debt (=Default-free value of debt minus implicit put option)」「Equity (Implicit call option)」）／Cunningham (1992) は、章「[技術的負債・組織の負債・固着は、同じ形をしているのか](#技術的負債組織の負債固着は同じ形をしているのか)」の出典（「A little debt speeds development so long as it is paid back promptly with a rewrite.」）／credit の語源は、Skeat『An Etymological Dictionary of the English Language』第 3 版（Clarendon Press, 1898）の CREED の項（[Internet Archive の写し](https://archive.org/details/etymologicaldict00skea_1)。「Lat. credere, to believe」「credit (from Lat. pp. creditus)」）と、Lewis & Short『A Latin Dictionary』（1879）の crēdo の項（[Perseus の版](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=credo)。「Orig. belonging to the lang. of business, to give as a loan, to loan, lend」「to trust to or confide in a person or thing」「crēdĭtum, i, n., a loan」）。日本語は Claude の訳
+出典：[Merton (1974)](https://doi.org/10.1111/j.1540-6261.1974.tb03058.x)「On the Pricing of Corporate Debt: The Risk Structure of Interest Rates」*The Journal of Finance* 29(2), pp.449–470（出版社の版の PDF の [Wayback の記録](https://web.archive.org/web/20230818151015/https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.1974.tb03058.x)〔2023-08-18〕で本文を確認。満期の債権者の取り分 min[V, B] と、払うか会社を渡すかの段は pp.452–453（「the firm promises to pay a total of B dollars to the bondholders on the specified calendar date T」「in the event this payment is not met, the bondholders immediately take over the company」）。渡さなければ株主が払い込むことになる、も同じ p.453（「otherwise the equity holders would have to pay in additional money」）。プットへの分け方は、この式からの算数で、論文の語ではない。株主の取り分 Max[0, V − B] がコールオプションの式と同じなのは p.454 の「(10) and (11) are identical to the equations for a European call option on a non-dividend-paying common stock where firm value … corresponds to stock price and B corresponds to the exercise price. This isomorphic price relationship between levered equity of the firm and a call option」。危うさは p.463 の「the equity of a levered firm must always be at least as risky as the firm」。危うさへの上乗せは p.454 の「It seems reasonable to call R(τ) − r a risk premium」（τ は満期までの残りの時間）。これを床の値段と読むのは、このページの読み）／Gray, Merton & Bodie (2006)「A New Framework for Analyzing and Managing Macrofinancial Risks of an Economy」NBER Working Paper 12637（[NBER の PDF](https://www.nber.org/papers/w12637.pdf)。p.12 の「The debt of the corporate sector can be described as default-free debt combined with a short of a put option on corporate assets」と、Figure 4 の「Debt (=Default-free value of debt minus implicit put option)」「Equity (Implicit call option)」）／Cunningham (1992) は、章「[負債の形は、ほかの所にもあるのか](#負債の形はほかの所にもあるのか)」の出典（「A little debt speeds development so long as it is paid back promptly with a rewrite.」）／credit の語源は、Skeat『An Etymological Dictionary of the English Language』第 3 版（Clarendon Press, 1898）の CREED の項（[Internet Archive の写し](https://archive.org/details/etymologicaldict00skea_1)。「Lat. credere, to believe」「credit (from Lat. pp. creditus)」）と、Lewis & Short『A Latin Dictionary』（1879）の crēdo の項（[Perseus の版](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=credo)。「Orig. belonging to the lang. of business, to give as a loan, to loan, lend」「to trust to or confide in a person or thing」「crēdĭtum, i, n., a loan」）。日本語は Claude の訳
 
 </details>
 
@@ -250,11 +250,11 @@ Schuld の一語が負債と罪を一緒に言うことも、その受け取ら�
 
 </details>
 
-## 技術的負債・組織の負債・固着は、同じ形をしているのか
+## 負債の形は、ほかの所にもあるのか
 
 <!--OPEN-->
 
-<a id="cd-three"></a>理解負債と似た「負債」の形は、ほかの所にもありそうです。エンジニアの側には技術的負債が、経営の側にはマネジメントの負債や組織の負債が、心の側には精神分析の固着があります。どれも、先へ進むときに後に回したものが積もり、圧のかかった場面で表に出る、という形に見えます。この章では、それが本当に同じ形と言えるかを、原典の文で確かめます。
+<a id="cd-three"></a>理解負債と似た「負債」の形は、ほかの所にもありそうです。エンジニアの側には技術的負債が、経営の側にはマネジメントの負債や組織の負債が、心の側には精神分析の固着があります。どれも、先へ進むときに後に回したものが積もり、圧のかかった場面で表に出る、という形に見えます。この章では、それが本当に同じ形と言えるかを原典の文で確かめ、ほかの所にも広げてみます。
 
 ### 名が似ているから、同じ形なのか
 
@@ -422,7 +422,7 @@ pjdhiro は、職業の側からも見ています。人生のカリキュラム
 
 これを理解負債に当ててみると、理解しないまま超えたものは、消えずに残り、あとで別の形で表に出る、と読めそうです。ナウアの言う、理論を失ったプログラムが動き続けながら（参考：[理解負債とは](comprehension-debt-term.html#cdt-naur)）、変更の求めに応えられなくなることも、同じ形に見えます。後から正せても代価は大きい、という言い方は、合っていないコードに使う一分一分が利息になり、返さないかぎりそれが重なっていく、というカニンガムのたとえと、向きが近いかもしれません。ここでの病理の語は、悪いものの名としてでなく、超えたものが含まれずに切り離されたまま残る形の名として借りています。
 
-pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退行の像に近いと見ています。そして、このページの負債という語に近いのは、発達の固着ではないか、と見ています（固着と退行は、章「[技術的負債・組織の負債・固着は、同じ形をしているのか](#cd-three)」で見ました）。
+pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退行の像に近いと見ています。そして、このページの負債という語に近いのは、発達の固着ではないか、と見ています（固着と退行は、章「[負債の形は、ほかの所にもあるのか](#cd-three)」で見ました）。
 
 固着を理解負債に当ててみると、理解しないまま先へ進んだ所は、早い段階に止まって残った働きのようなもの、と読めるかもしれません。ふだんは表に出ませんが、変える時や求めが来た時のように圧がかかると、そこへ戻ることになります。負債が積もることを固着に、取り立てが圧のかかった場面で表に出ることを退行に、重ねてみることもできそうです。この重ね方は、このページの読みです。
 
