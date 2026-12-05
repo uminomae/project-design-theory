@@ -659,12 +659,6 @@ pjdhiro は、この感覚に覚えがあるそうです。AI が書く文章は
 
 </details>
 
-<details><summary>出典</summary>
-
-出典：Shaw & Nave (2026)「[Thinking—Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender](https://doi.org/10.31234/osf.io/yk25n_v1)」PsyArXiv（査読前のワーキングペーパー。著者が置いた [OSF の PDF](https://osf.io/yk25n_v1)〔版 v20260111〕で本文を確認。定義は「the behavioral and motivational tendency to defer judgment, effort, and responsibility to System 3's output」。オフロードとの違い、三つの実験を合わせた分析〔N = 1,372〕、誤りに従った 73.2%、自信の上がり方の節を確認）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。「Offloading, deferral and surrender」の節）
-
-</details>
-
 ### 出力は、自分を眺める鏡にもなるのか
 
 同じ出力を、自分を眺める鏡としても使えます。読み物「[Vibe to Code](vibe-to-code.html#vc-mirror)」が引いた論文は、AI を確率の鏡と呼んでいました。AI は共感せず、言葉を字面どおりに受け取り、確率で解釈した結果を返すので、使う人は自分の言葉の曖昧さに向き合わされる、という意味です。
@@ -672,6 +666,12 @@ pjdhiro は、この感覚に覚えがあるそうです。AI が書く文章は
 - 鏡として向き合うと、AI の出力は、自分を眺めるための客体になるのかもしれない
 - 道具として使うことと、鏡として使うことは、一回の使い方の中で重なっているのかもしれない
 - 出力のどこが眺められ、どこに動かされているかは、帯の上下のように動き、使う人の段階や、そのときの守りの強さでも変わりそうだ、と仮に置く
+
+<details><summary>出典</summary>
+
+出典：Shaw & Nave (2026)「[Thinking—Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender](https://doi.org/10.31234/osf.io/yk25n_v1)」PsyArXiv（査読前のワーキングペーパー。著者が置いた [OSF の PDF](https://osf.io/yk25n_v1)〔版 v20260111〕で本文を確認。定義は「the behavioral and motivational tendency to defer judgment, effort, and responsibility to System 3's output」。オフロードとの違い、三つの実験を合わせた分析〔N = 1,372〕、誤りに従った 73.2%、自信の上がり方の節を確認）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。「Offloading, deferral and surrender」の節）
+
+</details>
 
 </details>
 
