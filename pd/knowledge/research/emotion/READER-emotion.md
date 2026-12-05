@@ -50,7 +50,7 @@
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter, S. (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文照合済。何に気づけるかは p.3、自己保護 pp.26–27、順応 pp.33–34、専門家 p.39、達成者 pp.44・49、戦略家 pp.67・69、多元 pp.56–57、構成への気づき pp.80・83、ユニティブ pp.87–88。表の根拠の頁は各行に）／O'Fallon, T. (2020). [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf). *Integral Review* 16(1)（本文照合済。p.18）。訳は Claude。
+出典：[Cook-Greuter, S. (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文照合済。何に気づけるかは p.3、自己保護 pp.26–27、順応 pp.33–34、専門家 pp.37–39、達成者 pp.44・49、戦略家 pp.67・69、多元 pp.56–57、構成への気づき pp.80・83、ユニティブ pp.87–88。表の根拠の頁は各行に）／O'Fallon, T. (2020). [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf). *Integral Review* 16(1)（本文照合済。p.18）。訳は Claude。
 
 </details>
 

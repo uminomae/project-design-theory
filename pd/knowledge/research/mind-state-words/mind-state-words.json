@@ -294,7 +294,8 @@
       "source": "cg2013",
       "page": "59",
       "heading": null,
-      "ja": "全員の声を等しく扱おうとする集団で、公平さと声を重んじることが行き過ぎると、一方的・非協力的・抑圧的と見られることをおそれて、誰も先に立って決めなくなることがある"
+      "ja": "全員の声を等しく扱おうとする集団で、公平さと声を重んじることが行き過ぎると、一方的・非協力的・抑圧的と見られることをおそれて、誰も先に立って決めなくなることがある",
+      "en": "In groups where everyone's voice is given equal opportunity, an over-focus on fairness and voice can lead to decision paralysis, as no one dares to take a lead role or decide for fear of being seen as unilateral, uncooperative, or oppressive"
     },
     {
       "id": "pl-def",
@@ -417,7 +418,7 @@
       "source": "cg2013",
       "page": "25",
       "heading": null,
-      "ja": "考えと計画の人でなく行動の人"
+      "ja": "この段階の二つの現れ方のうち、日和見の型（体の強さや地位の力を使い、人を脅して欲しいものを得ようとしうる側）は、考えと計画の人でなく、行動の人"
     },
     {
       "id": "tm-sp-2",
@@ -907,10 +908,10 @@
       "stage": "pluralist",
       "aspect": "rules",
       "source": "cg2013",
-      "page": "59–60",
+      "page": "59",
       "heading": null,
-      "ja": "序列を抑圧と見やすく、決めることが止まりやすい",
-      "en": "Tends to see hierarchy as oppression; deciding tends to stall"
+      "ja": "急進的な多元主義を唱える人の多くは、あらゆる序列を抑圧と見る。決めることが止まるのも、それ自体が一つの抑圧と縛りだとは、まだ気づけない",
+      "en": "Many proponents of radical pluralism judge all hierarchies as oppressive, and cannot recognize that decision paralysis is its own form of oppression and constraint"
     },
     {
       "id": "st-rules",
@@ -1112,7 +1113,25 @@
       "source": "cg2013",
       "page": "39",
       "heading": "感情の扱い",
-      "ja": "決まりに背いたときの恥や罪悪感は、単純な言葉で言うか、理屈で片づける"
+      "ja": "社会の「〜すべき」「〜ねばならない」をよく身につけている。超自我は強く、自分で見つめ直せるものになっていない。決まりに背いたときの恥や罪悪感は、単純な言葉で言うか、理屈で片づける"
+    },
+    {
+      "id": "exp-emo-2",
+      "stage": "expert",
+      "aspect": "emotion",
+      "source": "cg2013",
+      "page": "37",
+      "heading": null,
+      "ja": "自分の中の、抑えて言い表していない気持ちや考えに気づけるようになることが、この段階の人のセラピーやコーチングの課題になることが多い"
+    },
+    {
+      "id": "exp-emo-3",
+      "stage": "expert",
+      "aspect": "emotion",
+      "source": "cg2013",
+      "page": "38–39",
+      "heading": null,
+      "ja": "内面を見る力はあるが、心の守りは、極端に理屈に寄ることになる"
     },
     {
       "id": "ach-emo-1",
@@ -1204,7 +1223,6 @@
       "text": "先の枠を組むものとしてより、目の前で相手に呑まれないための手立てとして掴まれるのかもしれない",
       "basis": {
         "items": [
-          "tm-sp",
           "tm-sp-2",
           "sp-main"
         ]
@@ -1736,14 +1754,14 @@
       "id": "psychological-safety-policy-pluralist",
       "word": "psychological-safety-policy",
       "stage": "pluralist",
-      "text": "全員の声を等しく聞く場づくり。決めることや評価することが止まりやすい",
+      "text": "全員の声を等しく聞く場づくり。どの見方も等しく見るので、施策の良し悪しを評価する拠り所を置きにくい。等しく扱うことが行き過ぎると、誰も先に立って決めなくなることがある",
       "basis": {
         "items": [
           "pl-parts",
           "pl-box",
           "pl-def",
           "pl-rules",
-          "pl-rules-2"
+          "pl-text"
         ]
       }
     },
@@ -1923,14 +1941,14 @@
       "id": "psychological-safety-en-policy-pluralist",
       "word": "psychological-safety-en-policy",
       "stage": "pluralist",
-      "text": "Spaces that hear everyone's voice equally. Deciding and evaluating tend to stall",
+      "text": "Spaces that hear everyone's voice equally. Since all views are seen as equal, there is little ground from which to evaluate measures. When equal treatment goes too far, no one may step up to decide",
       "basis": {
         "items": [
           "pl-parts",
           "pl-box",
           "pl-def",
           "pl-rules",
-          "pl-rules-2"
+          "pl-text"
         ]
       }
     },
@@ -2331,10 +2349,10 @@
       "id": "susumekata-plan-self-protective",
       "word": "susumekata-plan",
       "stage": "self-protective",
-      "text": "先の段取りより、目の前で動くことのほうが確かに感じられるかもしれない。相手が自分を縛る約束にも、自分が相手を縛る約束にもなるかもしれない",
+      "text": "先の段取りより、いましていること・いましたいことのほうが確かに感じられるかもしれない。相手が自分を縛る約束にも、自分が相手を縛る約束にもなるかもしれない",
       "basis": {
         "items": [
-          "tm-sp",
+          "tm-sp-2",
           "sp-preocc"
         ]
       }
@@ -2526,9 +2544,11 @@
       "id": "emotion-expert",
       "word": "emotion",
       "stage": "expert",
-      "text": "「感情」は、理屈と並べると扱いにくいもの、理屈で片づけるものとして受け取られるのかもしれない。恥や罪悪感のような気持ちも、気持ちとしてより、正しいか間違っているかの話に置き換えられやすいのかもしれない",
+      "text": "「感情」は、理屈と並べると扱いにくいもの、理屈で片づけるものとして受け取られるのかもしれない。決まりに背いたときの恥や罪悪感も、気持ちとしてより、正しいか間違っているかの話に置き換えられやすいのかもしれない",
       "basis": {
         "items": [
+          "exp-emo-2",
+          "exp-emo-3",
           "exp-emo-1"
         ]
       }

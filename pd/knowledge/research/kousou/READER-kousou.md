@@ -103,14 +103,13 @@
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。pp.10, 25, 27, 29, 34, 36–37, 40, 41–42, 50, 58–59, 61, 64, 72–73, 85, 93 の注 8, 94–95 の注 24。頁は論文の刷りの頁）／O'Fallon (2020) [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf), *Integral Review* 16(1)（本文で確認。pp.23, 29–30。頁は雑誌の刷りの頁）
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。pp.10, 27, 29, 34, 36–37, 40, 41–42, 50, 58–59, 61, 64, 72–73, 85, 93 の注 8, 94–95 の注 24。頁は論文の刷りの頁）／O'Fallon (2020) [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf), *Integral Review* 16(1)（本文で確認。pp.23, 29–30。頁は雑誌の刷りの頁）
 
 </details>
 
 <details><summary>詳しく — 原文</summary>
 
 - Cook-Greuter (2013) p.10：「the relationship to almost any concept can be shown to differ along the developmental path. A person's understanding of power, feedback, time, love, integrity and truth, for instance, changes with increasing development.」
-- p.25（自己保護の段階の日和見の型）：「They are people of action, not of thought and planning.」
 - p.27（自己保護）：「Self defined as what one does or wants to do right now rather than in terms of psychological states or plans and longer-term goals.」「Main anxiety: Threat of annihilation or enslavement.」
 - p.29（順応）：「They now have developed enough skills to get around in the world, accomplish the daily tasks of life and, in general, manage ordinary, concrete things and situations. They now actively want to play by the rules.」
 - p.34（順応）：「Conformists are interested in the concrete, visible aspects of experience」「Main anxiety: not to belong and to be cast out. Most threatening to a Conformist is being disapproved by or deserted by significant others, rejected by one’s group.」
