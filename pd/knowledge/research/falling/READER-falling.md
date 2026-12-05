@@ -19,7 +19,7 @@
 
 <!--OPEN-->
 
-<a id="fal-driver"></a>このサイトが Falling にあると見ている、プロジェクトの駆動源を探すページです。Love駆動開発の冒頭の問い「なぜ、過去とは違うものになろうとするのか？」は、なってしまうという受け身と、なろうとしているかのような能動とを、分けずに言おうとしています。
+<a id="fal-driver"></a>このサイトは、プロジェクトの駆動源は Falling にある、と見ています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="love-driven-dev.html">
