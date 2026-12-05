@@ -133,8 +133,9 @@ SUMMARY = "<!--MIND-STATE-SUMMARY-->"
 def _page_title(page):
     """読み物の題は、正本 md の頭の「# 題」から取る（ここに題を写さない）"""
     p = DATA.parents[1] / page / f"READER-{page}.md"
-    first = p.read_text(encoding="utf-8").split("\n", 1)[0]
-    return first[2:].strip() if first.startswith("# ") else page
+    text = p.read_text(encoding="utf-8")
+    m = re.search(r"^# (.+)$", text, re.M) if not text.startswith("---") else re.search(r"^title: (.+?)(?: — 読み物)?$", text, re.M)
+    return m.group(1).strip() if m else page
 
 
 FEATURES = "<!--STAGE-FEATURES-->"

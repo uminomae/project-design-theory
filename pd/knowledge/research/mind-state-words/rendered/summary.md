@@ -361,7 +361,7 @@
 
 <details id="msw-items"><summary>原典の記述の一覧</summary>
 
-このページの表の元に入れた原典の記述を、言葉の表に使っていないものも含めて、段階ごとに全部並べたものです。記述は、原典の本文をこのページが日本語に縮めたもので、面の名は、「<a href="developmental-stages.html#stage-features" data-peek-remote>段階の特徴</a>」の表の列と同じです。推測の無い段階の表は、「[不安とは](anxiety.html)」・「[内発的動機とは](intrinsic-motivation.html)」・「[love-driven-dev](love-driven-dev.html)」にあります。
+このページの表の元に入れた原典の記述を、言葉の表に使っていないものも含めて、段階ごとに全部並べたものです。記述は、原典の本文をこのページが日本語に縮めたもので、面の名は、「<a href="developmental-stages.html#stage-features" data-peek-remote>段階の特徴</a>」の表の列と同じです。推測の無い段階の表は、「[不安とは](anxiety.html)」・「[内発的動機とは](intrinsic-motivation.html)」・「[Love駆動開発と呼びたいもの β](love-driven-dev.html)」にあります。
 
 **自己保護**
 
