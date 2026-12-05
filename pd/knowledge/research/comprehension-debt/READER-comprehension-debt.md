@@ -718,3 +718,165 @@ pjdhiro は、この感覚に覚えがあるそうです。AI が書く文章は
 - 読んだものを吸い込み、要る所へ濃くして返す使い方は、注意の求めを減らす向きに働きそう
 
 同じ AI が両方に使えるという点で、矛と盾が同じ能力を持つ、という pjdhiro の見方とも重なって見えます。この当てはめは Claude のものです。
+
+### AI の説明は、理論を持つ人の代わりになるのか
+
+- オスマニ：大きなコードの全体を頭に持ち続けることは、もうできない。理解が要るときに、その部分だけを AI に説明させて作り直せばよく、この種の負債は、多くの技術者が思うより取り戻しやすい
+- ナウア：チームが解けたあとに、文書だけから理論を立て直すことは、厳密には不可能。元のチームの理論を少し知る人が立て直すときでも、よくて高くつき、元と違う理論になりうる
+
+AI の説明が、理論を持つ人のそばで働くことの代わりになるのかは、まだ分かりません。
+
+### 確かめる力は、人の側のどこに残るのか
+
+Anthropic が自社のエンジニアと研究者を調べた報告は、監督の逆説（paradox of supervision）と呼ぶものを挙げています。
+
+- Claude（Anthropic の AI）をうまく使うには、人が監督することが要る
+- その監督には、コーディングの技能が要る
+- その技能は、AI に頼りすぎると衰えるかもしれない、まさにその技能
+
+解決に AI を使うときも、AI の出力を確かめる力を、人の側のどこに残しておくかが問われるのかもしれません。
+
+### これから、何が起きるのか
+
+AI が差を広げる速さも、差に対処する力も、これまでより大きくなりそうです。どちらが先に育つかは、まだ分かりません。差が開く場面と、差が埋まる場面が、同時に起きるのかもしれません。分からないまま使うなら、どこが自分の理解の外に積もっているかを、要るときに確かめ直せる力を残しておけるかが、問われるのかもしれません。
+
+pjdhiro は、対処の行き着く所について、次のように見ています。
+
+- おそらく現場で対処することになる。それはマネージャーの役割で、株主とのあいだでは経営者の役割にもなりそう
+- 不確実なことへの対処は、現場に行って判断し、適応することをくり返しているだけの、簡単な過程なのかもしれない。先の差を全部見通してから動くのでなく、現場で確かめ直すことをくり返す
+- ただ、損を顧客や社会が払う形が広がり、作る側も使う側も戻るに戻れなくなったときには、規制や不買のような外からの歯止めで止めなければならないのかもしれない
+
+AI が理解負債を生むだけでなく、その解決にも使えるなら、その確かめ直しにも AI を使えることになりそうです。
+
+<details><summary>出典</summary>
+
+出典：『パイドロス』275d–276a は、ジョウエットの英訳（[Project Gutenberg #1636](https://www.gutenberg.org/ebooks/1636)。本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/1/6/3/1636/1636.txt) の写しで確認。「if you want to know anything and put a question to one of them, the speaker always gives one unvarying answer」「they are tumbled about anywhere among those who may or may not understand them, and know not to whom they should reply」「an intelligent word graven in the soul of the learner, which can defend itself」）／エラスムスは、章「[社会が変わるたびに、同じ形の差は起きてきたか](#社会が変わるたびに同じ形の差は起きてきたか)」の出典の版の同じ項（「Non licet cuiuis pistorem esse」「quaestus est nulli mortalium interdictus」「nonnullam mali partem inuehit horum impunita licentia」）／Simon (1971) の書誌と写しは、[AI の時代に、差になるスキルは何か](capacity-after-ai.html#注意は思考の手前にあるのかもしれない)の出典（p.42 の「An information-processing subsystem (a computer or new organization unit) will reduce the net demand on the rest of the organization's attention only if it absorbs more information previously received by others than it produces—that is, if it listens and thinks more than it speaks」、p.43 の「To be an attention conserver for an organization, an information-processing system … must be an information condenser」）／Gorman (2025)「[The AI-Ready Software Developer #10 – Comprehension Debt](https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/)」2025-10-26（本文で確認。「This is the main reason I don't let "AI" coding assistants directly affect my source code without running suggestions by me first.」「Working in small steps, solving one problem at a time, really helps here.」「And, just as with legacy code, the big one is fast automated tests.」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8) の再録 p.235（[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)。「program revival, that is reestablishing the theory of a program merely from the documentation, is strictly impossible」。書誌と写しは[理解負債とは](comprehension-debt-term.html#理解負債は新しい差なのか)の出典）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。要るときに理解を作り直す段）／Huang ほか (2025)「[How AI is transforming work at Anthropic](https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic)」Anthropic、2025-12-02（企業の公式の頁の本文で確認。社員 132 人への調査・53 人へのインタビュー・社内の Claude Code の記録の分析。「supervising Claude requires the very coding skills that may atrophy from AI overuse」）
+
+</details>
+
+## AI は、世界の知識の負債を清算するのか
+
+<!--OPEN-->
+
+<a id="cd-settle"></a>ここまで、理解負債を、コードの話から、経営・心・発達・人生・文化の常識まで広げてきました。pjdhiro は、このページで示したいのは、そうしたさまざまな理解負債の清算が、AI によって行われることだ、と見ています。IT システムの保守の話ではなく、世界の知識の話だ、というのです。この章では、清算とは何をすることか、今はどの段にいるのか、何が清算されるのか、清算で常識が壊れることもあるのかを見ます。
+
+### 清算とは、何をすることか
+
+清算には、貸し借りを差し引いて決まりをつける向きと、続けられなくなったものを畳んで、残りを引き取らせる向きがあります。ただ、pjdhiro は、この二つの向きは、どちらも旧来の社会の土台が成り立ち続けることを前提にしているように感じる、と見ています。新製品の開発でたとえると、電気が普及していく社会の入り口に立って、電気を使って釜戸を効率化しよう、というスローガンを立てているようだ、というのです。AI で理解負債を返す、という言い方も、返す相手と返す仕方が今のまま残ることを前提にしているのかもしれません。そこで、清算の向きを三つに並べます。
+
+<div class="tablefit ks-stack">
+
+| 向き | 何をするか | このページの材料 | 土台 |
+|---|---|---|---|
+| 返して終える | 貸し借りを差し引いて、決まりをつける | 書き直して返す（カニンガム）。組織を作り直して返す（ブランク）。理解が要る部分だけを AI に説明させて作り直す（オスマニ。章「[対処の手がかりと、これから起きること](#cd-coping)」） | 今のまま残る |
+| 畳んで引き取らせる | 続けられなくなったものを畳み、残りを引き取らせる | 払えなければ、債権者がすぐに会社を引き取る（マートン。章「[負債を負うと、何が手に入るのか](#cd-plus)」） | 今のまま残る |
+| 土台ごと替わる | 負債が乗っていた土台そのものが替わり、返す相手も、返す仕方も、今のままでは残らない | 🚧 工事中 | 替わる |
+
+</div>
+
+はじめの二つの向きを清算の語でまとめるのは、このページの読みです。三つめの向きは、pjdhiro の見方から、このページが置いたものです。
+
+### 今は、創造の五段階のどこにいるのか
+
+pjdhiro は、一つの視点として、今を[創造の五段階](../cs/reader/five-stages.html)のように眺めています。五段階は、場・波・縁・渦・束の五つで、状況の言葉で言い換えると、安定・変化・衝突・統合・新たな安定です。pjdhiro は、今は、安定していた場から、AI という揺らぎと波が立ち、既存のものと衝突して縁を作っている最中なのだろう、と見ています。
+
+<div class="tablefit ks-stack">
+
+| 段 | 状況の言葉 | 今に当てると（pjdhiro の見方） |
+|---|---|---|
+| 場 | 安定 | 安定していた場 |
+| 波 | 変化 | AI という揺らぎと波が立つ |
+| 縁 | 衝突 | 既存のものと衝突して、縁を作っている最中（今） |
+| 渦 | 統合 | 🚧 工事中 |
+| 束 | 新たな安定 | 🚧 工事中 |
+
+</div>
+
+### 何が清算されるのか
+
+pjdhiro は、自分も、プロジェクトデザイン論も、心のセキュリティホール（心の弱いところ。参考：[脆弱性から、全体を知る](via-vulnerability.html)）も、積んできた知識も、みんな負債を抱えている、と見ています。清算の向こうにあるのは、コードの理解だけではないのかもしれません。pjdhiro は、次のものも、返されないまま積もった理解負債として、清算の向こうにある、と見ています。
+
+- 人と人とのあいだの貸し借り
+- 社会に合わせるのと引き換えに残った固着
+- その文化で常識として取り繕われた誤解（章「[負債の形は、ほかの所にもあるのか](#cd-everywhere)」）
+- 時代ごとに積もった負債。たとえば、戦後の 80 年、植民地化の 160 年、工業化の 320 年、Google 検索が知識のデータベースであるかのように使われてきた 30 年
+
+このページが、章「[社会が変わるたびに、同じ形の差は起きてきたか](#cd-eras)」で、文字から AI までの、情報と知識と理解の歴史を追ったのは、その負債を探るためです。
+
+清算の進み方について、pjdhiro は、次の順になるのではないか、と見ています。
+
+1. まず、AI によって負債に気づかされることが、問題として語られる
+2. そのあとで、AI を盾にして負債を返す実践が生まれる
+
+このページの材料では、順は見えません。カニンガムは、負債のたとえと一緒に、書き直して返すことを書いていました。ブランクも、組織の負債を名指すと同時に、作り直して返すことを書いています。名指すことと返し方は、同じ文書に並んで出ています。
+
+### 常識が壊れることもあるのか
+
+pjdhiro は、その清算は、神は死んだ、のようなことが起きるかもしれないほど、常識を壊すかもしれない、と見ています。正解とされてきたあらゆるものが、覆されていくかもしれない、というのです。
+
+神と負債をつないだのは、ニーチェ自身です。
+
+<div class="tablefit ks-stack">
+
+| 書 | ニーチェの記述 |
+|---|---|
+| 『道徳の系譜』第二論文 §20（段階の章で引いた本） | 神に対して負債がある、という感じ（Schuldgefühl）は、数千年のあいだ、神の観念が育つのと同じ割合で育ってきた。最大の神であるキリスト教の神の到来は、最大の負債の感じをもたらした。その神への信が衰えているなら、負い目の意識も大きく衰えているはずだ。無神論が勝ちきれば、人は、自分の始まりに負債がある、という感じから解かれるかもしれない。無神論と、一種の第二の無垢は、互いに属し合う |
+| 『道徳の系譜』第二論文 §21（§20 のすぐ後） | §20 は、負債と義務の語が良心の内へ押し戻される道徳化を、わざと脇に置いた粗い素描だった。実際の成り行きは、この見通しとひどく違う。負い目は内へ向き、負債が解けないことから、償いも解けないもの（永遠の罰）になる。救いの見込みは、悲観のうちに閉ざされる |
+| 『悦ばしき知識』第 5 書 §343（神は死んだ、の語の出どころの一つ） | 神は死んだ、つまりキリスト教の神への信が信じるに値しなくなったことは、近ごろの出来事のうち最も大きなもの。出来事は大きすぎて、多くの人には知らせさえ届いていない。その信の上に多くのものが建てられ、寄りかかり、一体になっていたので、たとえばヨーロッパの道徳の全体が、いまから崩れなければならない。一方で、自由な精神は、その知らせに新しい夜明けに照らされるように感じ、海はふたたび開いている |
+
+</div>
+
+これを理解負債の清算に当ててみると、次のように読めるかもしれません。この当てはめは、このページの読みです。
+
+- 常識として取り繕われた誤解も、その上に多くのものが建っているなら、清算されたとき、上に建っていたものも一緒に崩れる
+- 清算は、崩れることだけでなく、負い目から解かれること（§20 の第二の無垢・§343 の開いた海）でもありうる
+- ただ、ニーチェ自身が §21 で書いたように、信じる相手が退いても、負い目は消えずに内へ向き、返せないものになることもありうる。清算が、解くほうへ向くか、内へ閉じるほうへ向くかは、まだ分からない
+
+<details><summary>出典</summary>
+
+出典：Nietzsche『Zur Genealogie der Moral』第 2 版（1892）の第二論文 §20（書誌は、章「[負債という語は、段階ごとにどう受け取られうるか](#負債という語は段階ごとにどう受け取られうるか)」の出典。Internet Archive の写しの pp.85–86 で本文を確認。「Das Schuldgefühl gegen die Gottheit hat mehrere Jahrtausende nicht aufgehört zu wachsen, und zwar immer fort im gleichen Verhältnisse, wie der Gottesbegriff und das Gottesgefühl auf Erden gewachsen und in die Höhe getragen worden ist」「Die Heraufkunft des christlichen Gottes, als des Maximal-Gottes, der bisher erreicht worden ist, hat deshalb auch das Maximum des Schuldgefühls auf Erden zur Erscheinung gebracht」「dass der vollkommne und endgültige Sieg des Atheismus, die Menschheit von diesem ganzen Gefühl, Schulden gegen ihren Anfang, ihre causa prima zu haben, lösen dürfte. Atheismus und eine Art zweiter Unschuld gehören zu einander」。Samuel の英訳は、同じ所の Jahrtausende を「several centuries」と訳している）。§21 は同じ写しの pp.86–87 で本文を確認（「Der Thatbestand weicht davon in einer furchtbaren Weise ab」「bis endlich mit der Unlösbarkeit der Schuld auch die Unlösbarkeit der Busse」。Samuel の英訳〔[Project Gutenberg #52319](https://www.gutenberg.org/ebooks/52319)〕では「The actual facts differ terribly from this theory」「the very hope of an eventual redemption has to put itself once for all into the prison of pessimism」「the thought of its inexpiability」）／Nietzsche『The Joyful Wisdom』（Thomas Common 訳、Oscar Levy 編の英訳全集第 10 巻、1910。[Project Gutenberg #52881](https://www.gutenberg.org/ebooks/52881)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/8/8/52881/52881-0.txt) の写しで確認）の §343（第 5 書の頭。「The most important of more recent events—that "God is dead," that the belief in the Christian God has become unworthy of belief」「far too great, too remote, too much beyond most people's power of apprehension, for one to suppose that so much as the report of it could have reached them」「what must all collapse now that this belief had been undermined,—because so much was built upon it, so much rested on it, and had become one with it: for example, our entire European morality」）。神は死んだ、の語は §125 の狂人の段にも出る（「God is dead! God remains dead! And we have killed him!」）。§343 の後半も同じ写しで確認（「we philosophers and "free spirits" feel ourselves irradiated as by a new dawn」「perhaps never before did such an "open sea" exist」）。『悦ばしき知識』のドイツ語の原文は照合していない。カニンガム・ブランク・マートン・オスマニの書誌は、それぞれの章の出典。日本語は Claude の訳
+
+</details>
+
+## 負債は、何を見る一つの面なのか
+
+<!--OPEN-->
+
+<a id="cd-lens"></a>この章では、ページの結びとして、負債の語から、ほかに何が見えそうかを並べます。負債の形は、プログラムにも、経営にも、心にも、発達の段階にも、人生の時間にも見えました。pjdhiro は、同じ形が心理学にもあることを、本質的なのかもしれない、と見ています。
+
+そう見るなら、負債は、このサイトが追ってきた主題を見る、群盲の一つの面になるのかもしれません。
+
+- 何がプロジェクトを動かすのか（[Love駆動開発と呼びたいもの](love-driven-dev.html)）
+- 心は何を守り、何に固着するのか（[心理的防衛機制とは](defense-mechanisms.html)）
+- 同じ言葉が、段階でどう違って受け取られるのか（[発達段階とは](developmental-stages.html)）
+- 貸す側から見れば、負債は信頼の一つの面も指していた（章「[負債を負うと、何が手に入るのか](#cd-plus)」）
+
+負債という一つの語から、どこまで見えるのかは、まだ問いのままです。
+
+## 保持論点
+
+### 理解負債とは、そもそも負債とは（第一部・第二部）
+
+- 理解負債と呼ばれた差の、ほかの面は、どんな分野のどんな語の中に見つかるのか。
+- 社会の変化の表にまだ無い時代（言葉の誕生・植民地化・戦後・検索）には、どんな理解負債が積もったのか。
+- 理解負債で、頼ってくれる人から信用を借りて、損を相手に移す形は、ただ乗りや悪いハックと、どこで分かれるのか。働く人のモラルや組織の決まりと、どう絡むのか。
+- 理解負債は、返せるものなのか。返すとしたら、誰が、何で返すのか。返さずに抱えたまま、梃子として進むことは、どんなときに起き、どんなときに取り立てに変わるのか。
+- 負債を恥として受け取る面は、どこから来るのか。
+
+### ほかの負債（第三部）
+
+- 技術的負債の名は、経営の負債との構造の類似から付けられたのか。
+- イノベーションのジレンマの差は、どう返されてきたのか。
+- キーガンの言う、生活のカリキュラムが求める心と育った心との差は、どんな対処で埋まってきたのか。先に受け取った社会への適応（ユングのペルソナほか）は、原典でどこまで照らせるのか。
+- キーガンの言う心の移り変わりは、40 歳ごろに起きるとも言われる変化（人生の後半への移り・厄年など）と重なるのか。厄年と重なるのかは、まだ原典で照らせていない。外から与えられた役割と、内側から湧く自分とがぶつかって、新しい自分が生まれる、という見立て（pjdhiro）は、原典でどこまで照らせるのか。
+- 人生のカリキュラムの一つの科目で先へ進み、ほかの科目の求めを後に回した差を、負債の語で名指した先人はいるのか。その差は、いつ、どんな形で返されてきたのか。
+- 理解しないまま超えたものは、いつ、どんな形で表に出るのか。
+
+### なぜ負い、どう清算されるのか（第四部・第五部）
+
+- 負債の欲と恐れの両面は、発達の段階で、どう違って現れるのか。
+- AI の出力のどこが眺められ、どこに動かされているかは、何で変わるのか。
+- 認知の降伏の帯を下へ流れていくことは、どんなときに起き、どんなときに戻るのか。
+- AI の説明は、理論を持つ人のそばで働くことの代わりになるのか。
+- AI が差を広げる力と、差を埋める力は、どちらが速く育つのか。
+- 土台ごと替わる清算は、どんな材料で示せるのか。
