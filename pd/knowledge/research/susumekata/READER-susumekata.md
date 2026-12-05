@@ -811,7 +811,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 <details><summary>段階の特徴を、このページの語に当てると</summary>
 
-このページで扱った六つの語が、段階ごとにどう受け取られうるかを、推測の根拠にしたクック＝グロイターの記述（おそれ・特徴・防衛）と一対で並べます。段階ごとの特徴の全体は、「<a href="developmental-stages.html#stage-features" data-peek-remote>段階の特徴</a>」の表にあります。
+このページで扱った六つの語が、段階ごとにどう受け取られうるかを、推測の根拠にしたクック＝グロイターの記述（不安とおそれ・先の時間・規則や正しさ・統制と不確かさ・防衛 など）と一対で並べます。段階ごとの特徴の全体は、「<a href="developmental-stages.html#stage-features" data-peek-remote>段階の特徴</a>」の表にあります。
 
 <details class="ps-sub"><summary>プロジェクト</summary>
 
