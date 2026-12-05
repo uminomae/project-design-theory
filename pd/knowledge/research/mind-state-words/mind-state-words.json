@@ -75,7 +75,8 @@
       "source": "cg2013",
       "page": "27",
       "heading": "主な不安",
-      "ja": "滅ぼされること、隷属させられること"
+      "ja": "滅ぼされること、隷属させられること",
+      "en": "Threat of annihilation or enslavement"
     },
     {
       "id": "sp-preocc",
@@ -102,7 +103,8 @@
       "source": "cg2013",
       "page": "27",
       "heading": "防衛",
-      "ja": "人のせいにすることと、歪めて受け取る体系。空想、行動化、投影"
+      "ja": "人のせいにすることと、歪めて受け取る体系。空想、行動化、投影",
+      "en": "Blaming and a system of distortions. Fantasy, acting out, projection"
     },
     {
       "id": "conf-main",
@@ -111,7 +113,8 @@
       "source": "cg2013",
       "page": "34",
       "heading": "主な不安",
-      "ja": "属せないこと、追い出されること"
+      "ja": "属せないこと、追い出されること",
+      "en": "Not to belong and to be cast out"
     },
     {
       "id": "conf-main-2",
@@ -120,7 +123,8 @@
       "source": "cg2013",
       "page": "34",
       "heading": "主な不安",
-      "ja": "大事な人に認められないこと、見捨てられること。自分の集団から拒まれること"
+      "ja": "大事な人に認められないこと、見捨てられること。自分の集団から拒まれること",
+      "en": "Being disapproved of or deserted by significant others; being rejected by one's group"
     },
     {
       "id": "conf-main-3",
@@ -138,7 +142,8 @@
       "source": "cg2013",
       "page": "33–34",
       "heading": "主な対処と、問題の解き方",
-      "ja": "投影と取り入れ。問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける"
+      "ja": "投影と取り入れ。問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける",
+      "en": "Projection and introjection. Problems are denied, or relabeled and white-washed, looking only at the bright side. Asking a superior what to do. Avoiding conflict"
     },
     {
       "id": "ex-main",
@@ -147,7 +152,8 @@
       "source": "cg2013",
       "page": "40",
       "heading": "主な不安",
-      "ja": "見つけたばかりの、自分の特別さを失うこと"
+      "ja": "見つけたばかりの、自分の特別さを失うこと",
+      "en": "Losing the newly discovered sense of one's own specialness"
     },
     {
       "id": "ex-main-2",
@@ -183,7 +189,8 @@
       "source": "cg2013",
       "page": "39",
       "heading": "防衛",
-      "ja": "知性化、合理化、言い逃れ。構造や道具や他人の無能のせいにする"
+      "ja": "知性化、合理化、言い逃れ。構造や道具や他人の無能のせいにする",
+      "en": "Intellectualizing, rationalizing and explaining away. Blaming the structure, the tools or the incompetence of others"
     },
     {
       "id": "ach-dep",
@@ -201,7 +208,8 @@
       "source": "cg2013",
       "page": "50",
       "heading": "おそれ",
-      "ja": "順応の段階の依存と服従へ引き戻されること"
+      "ja": "順応の段階の依存と服従へ引き戻されること",
+      "en": "Being pulled back into the Conformist frame of mind with its dependency and submission"
     },
     {
       "id": "ach-fear-2",
@@ -210,7 +218,8 @@
       "source": "cg2013",
       "page": "50",
       "heading": "おそれ",
-      "ja": "前進と統制とはっきりした境目を失うこと。そのおそれを、行動と前へ進み続けることで乗り越えようとする"
+      "ja": "前進と統制とはっきりした境目を失うこと。そのおそれを、行動と前へ進み続けることで乗り越えようとする",
+      "en": "Loss of progress, control and clear boundaries, overcome with action and relentless forward movement"
     },
     {
       "id": "ach-def",
@@ -219,7 +228,8 @@
       "source": "cg2013",
       "page": "49",
       "heading": "防衛",
-      "ja": "知性化、合理化、影の抑え込み"
+      "ja": "知性化、合理化、影の抑え込み",
+      "en": "Intellectualization, rationalization, suppression of the shadow"
     },
     {
       "id": "pl-box",
@@ -228,7 +238,8 @@
       "source": "cg2013",
       "page": "53",
       "heading": "段階の要約",
-      "ja": "慣習の枠へ引き戻され、その求めに縛られること"
+      "ja": "慣習の枠へ引き戻され、その求めに縛られること",
+      "en": "Being sucked back into the conventional mindset and constrained by its demands"
     },
     {
       "id": "pl-parts",
@@ -237,7 +248,8 @@
       "source": "cg2013",
       "page": "58",
       "heading": "段階の記述",
-      "ja": "自分の中の違う部分をまとめることが、この段階に広く見られる不安。古い合理の自分と新しい自分の両方でいられるが、いくつもの人格があるのではとおそれ、混乱し、引き裂かれる"
+      "ja": "自分の中の違う部分をまとめることが、この段階に広く見られる不安。古い合理の自分と新しい自分の両方でいられるが、いくつもの人格があるのではとおそれ、混乱し、引き裂かれる",
+      "en": "Integrating different parts of oneself is the prevalent anxiety. One can be both the old rational self and a new kind of person, yet fears having multiple personalities and feels confused, split, ambivalent"
     },
     {
       "id": "pl-dep-a",
@@ -291,7 +303,8 @@
       "source": "cg2013",
       "page": "58",
       "heading": null,
-      "ja": "「すべては相対的だ」と感じて寄る辺が無くなると、皮肉と虚無が、その感じから守る動きになる"
+      "ja": "「すべては相対的だ」と感じて寄る辺が無くなると、皮肉と虚無が、その感じから守る動きになる",
+      "en": "When the feeling becomes \"everything is relative\" and there is nothing to hold on to, cynicism and nihilism defend against it"
     },
     {
       "id": "st-dep",
@@ -309,7 +322,8 @@
       "source": "cg2013",
       "page": "72",
       "heading": "主な不安",
-      "ja": "自分の可能性を果たせないこと"
+      "ja": "自分の可能性を果たせないこと",
+      "en": "Not to fulfill one's personal potential"
     },
     {
       "id": "st-main-2",
@@ -327,7 +341,8 @@
       "source": "cg2013",
       "page": "72",
       "heading": "主な不安",
-      "ja": "正義や寛容のように、何より大切にしている普遍的な原理に沿って生きられないこと、それをおろそかにすること"
+      "ja": "正義や寛容のように、何より大切にしている普遍的な原理に沿って生きられないこと、それをおろそかにすること",
+      "en": "Not to live up to, or to neglect, the global principles such as justice and tolerance that one holds dear above any others"
     },
     {
       "id": "st-main-4",
@@ -345,7 +360,8 @@
       "source": "cg2013",
       "page": "72",
       "heading": "防衛",
-      "ja": "主に成熟したもの。抑制、肯定的な捉え直し、利他、敵意のないユーモア"
+      "ja": "主に成熟したもの。抑制、肯定的な捉え直し、利他、敵意のないユーモア",
+      "en": "Mostly mature ones: suppression, positive reframing, altruism, non-hostile humor"
     },
     {
       "id": "ca-dep",
@@ -363,7 +379,8 @@
       "source": "cg2013",
       "page": "85",
       "heading": "主な不安",
-      "ja": "その複雑さのまま理解し、経験に寄り添ってくれる人は、ほとんどいないのではないか、ということ"
+      "ja": "その複雑さのまま理解し、経験に寄り添ってくれる人は、ほとんどいないのではないか、ということ",
+      "en": "That almost nobody understands them in their complexity and sympathizes with their experience"
     },
     {
       "id": "ca-main-2",
@@ -390,7 +407,8 @@
       "source": "cg2013",
       "page": "84",
       "heading": "防衛",
-      "ja": "成熟したもの。昇華、敵意のないユーモア、括弧に入れる"
+      "ja": "成熟したもの。昇華、敵意のないユーモア、括弧に入れる",
+      "en": "Mature ones: sublimation, non-hostile humor, bracketing out"
     },
     {
       "id": "tm-sp",
@@ -1189,8 +1207,7 @@
           "tm-sp",
           "tm-sp-2",
           "sp-main"
-        ],
-        "text": "先の時間：考えと計画の人でなく行動の人（p.25）。自分を、いましていること・いましたいことで捉え、心の状態や計画、長い先の目標では捉えない（p.27）。不安とおそれ：主な不安は、滅ぼされること、隷属させられること（p.27）"
+        ]
       }
     },
     {
@@ -1204,8 +1221,7 @@
           "tm-conf-2",
           "conf-main",
           "conf-main-2"
-        ],
-        "text": "先の時間：日々のことをこなし、身近な具体的なものごとを扱え、決まりに沿って動きたがる（p.29）。関心は、具体的で目に見えるものに向く（p.34）。不安とおそれ：主な不安は、属せないこと、追い出されること。大事な人や仲間に認められず、見捨てられること（p.34）"
+        ]
       }
     },
     {
@@ -1219,8 +1235,7 @@
           "ex-main",
           "ex-main-2",
           "ex-main-3"
-        ],
-        "text": "先の時間：自分の人生を直線の時間の中で捉え始め、前にこうふるまったから、またそうふるまうだろうと見込める（pp.36–37）。不安とおそれ：主な不安は、見つけたばかりの自分らしさを失い、人の群れへ引き戻されること。人の見方に開くと、いまの確かさを失うこと（p.40）"
+        ]
       }
     },
     {
@@ -1235,8 +1250,7 @@
           "tm-ach-3",
           "ach-dep",
           "ach-fear"
-        ],
-        "text": "先の時間：5 年から 10 年の先と後が、ふだん思い描く枠になる（p.41）。行動を計画的に進め、見直し、新しい目標へ向き直れる（p.42）。この段階に入ったころ、思い描いた未来の目標を、着けば届く現実と取り違えることがある。着いてみて違うと知り、段階の終わりまでに解ける（オファロン pp.29–30）。不安とおそれ：抑うつは多くの場合、目標や理想を果たせなかったことや、果たせる感じを失ったことへの罪の意識と、統制と自律を失うおそれの形で出る。おそれは、順応の段階の依存と服従へ引き戻されること（p.50）"
+        ]
       }
     },
     {
@@ -1249,8 +1263,7 @@
           "tm-pl",
           "pl-text",
           "pl-dep-a"
-        ],
-        "text": "先の時間：過去は過ぎ去り、未来は本当には知りえない（p.61）。不安とおそれ：抑うつの一つは、世の求めで、達成者の競争へ吸い戻されるおそれ（p.58）。全員の声を等しく扱おうとする集団では、一方的・非協力的・抑圧的と見られることをおそれて、誰も先に立って決めなくなることがある（p.59）"
+        ]
       }
     },
     {
@@ -1264,8 +1277,7 @@
           "st-main",
           "st-main-3",
           "st-main-4"
-        ],
-        "text": "先の時間：何でありうるかの像と、大きな目的に動かされることが多い（p.64）。不安とおそれ：主な不安は、自分の可能性を果たせないこと。正義や寛容のような原理に沿って生きられないこと。勇気を失うこと（p.72）"
+        ]
       }
     },
     {
@@ -1278,8 +1290,7 @@
           "tm-ca",
           "ca-main",
           "ca-main-2"
-        ],
-        "text": "先の時間：目的や直線の時間や自我まで、人が作った構成物だと気づく（p.73）。不安とおそれ：主な不安（構成への気づきの段階）は、ほとんど誰にも理解されないこと。そうおそれること自体が傲慢ではないか、という不安（p.85）"
+        ]
       }
     },
     {
@@ -1291,8 +1302,7 @@
         "items": [
           "sp-main",
           "sp-preocc"
-        ],
-        "text": "不安とおそれ：滅ぼされること、隷属させられること。誰かに支配され、操られ、だまされること（p.27）"
+        ]
       }
     },
     {
@@ -1303,8 +1313,7 @@
       "basis": {
         "items": [
           "conf-main"
-        ],
-        "text": "不安とおそれ：属せないこと、追い出されること（p.34）"
+        ]
       }
     },
     {
@@ -1316,8 +1325,7 @@
         "items": [
           "ex-main",
           "ex-main-3"
-        ],
-        "text": "不安とおそれ：見つけたばかりの、自分の特別さを失うこと。人の見方に開くと、いまの確かさと強い自分の感じを失うこと（p.40）"
+        ]
       }
     },
     {
@@ -1328,8 +1336,7 @@
       "basis": {
         "items": [
           "ach-fear-2"
-        ],
-        "text": "不安とおそれ：前進と統制と、はっきりした境目を失うこと（p.50）"
+        ]
       }
     },
     {
@@ -1341,8 +1348,7 @@
         "items": [
           "pl-dep-a",
           "pl-text"
-        ],
-        "text": "不安とおそれ：達成者の競争へ吸い戻されること（p.58）。全員の声を等しく扱おうとする集団で、一方的・非協力的・抑圧的と見られるのをおそれて、誰も先に立って決めなくなることがある（p.59）"
+        ]
       }
     },
     {
@@ -1355,8 +1361,7 @@
           "st-main",
           "st-main-3",
           "st-main-4"
-        ],
-        "text": "不安とおそれ：自分の可能性を果たせないこと、正義や寛容のような原理に沿って生きられないこと、勇気を失うこと（p.72）"
+        ]
       }
     },
     {
@@ -1369,8 +1374,7 @@
           "tm-ca",
           "ca-main",
           "ca-main-2"
-        ],
-        "text": "先の時間：目的や直線の時間や自我まで、人が作った構成物だと気づく（p.73）。不安とおそれ：その複雑さのまま理解してくれる人は、ほとんどいないのではないかとおそれ、そうおそれること自体を思い上がりではないかと案じること（p.85）"
+        ]
       }
     },
     {
@@ -1381,8 +1385,7 @@
       "basis": {
         "items": [
           "un-oth-1"
-        ],
-        "text": "自分と他人：開いた境を持ち、それまでのどの意味づけも、思いやりと平静をもって見届ける。つながっている感じと、自分が別で独自である感じが、過度に張りつめずに経験される。相手の本質を尊び、相手が違っていることを求めない（p.87）"
+        ]
       }
     },
     {
@@ -1393,8 +1396,7 @@
       "basis": {
         "items": [
           "sp-main"
-        ],
-        "text": "不安とおそれ：滅ぼされること、隷属させられること（p.27）"
+        ]
       }
     },
     {
@@ -1406,8 +1408,7 @@
         "items": [
           "conf-main",
           "conf-main-2"
-        ],
-        "text": "不安とおそれ：属せないこと、追い出されること。大事な人や仲間に見捨てられること（p.34）"
+        ]
       }
     },
     {
@@ -1419,8 +1420,7 @@
         "items": [
           "ex-main",
           "ex-main-3"
-        ],
-        "text": "不安とおそれ：見つけたばかりの自分らしさを失うこと。人の見方に開くと、いまの確かさを失うこと（p.40）"
+        ]
       }
     },
     {
@@ -1431,8 +1431,7 @@
       "basis": {
         "items": [
           "ach-dep"
-        ],
-        "text": "不安とおそれ：目標や理想を果たせないこと。統制と自律を失うおそれ（p.50）"
+        ]
       }
     },
     {
@@ -1443,8 +1442,7 @@
       "basis": {
         "items": [
           "pl-dep-a"
-        ],
-        "text": "不安とおそれ：世の求めで、達成者の競争へ吸い戻されるおそれ（p.58）"
+        ]
       }
     },
     {
@@ -1457,8 +1455,7 @@
           "st-main",
           "st-main-3",
           "st-main-4"
-        ],
-        "text": "不安とおそれ：自分の可能性を果たせないこと。原理に沿って生きられないこと。勇気を失うこと（p.72）"
+        ]
       }
     },
     {
@@ -1470,8 +1467,7 @@
         "items": [
           "tm-ca",
           "ca-main"
-        ],
-        "text": "先の時間：目的や直線の時間や自我まで、人が作った構成物だと気づく（p.73）。不安とおそれ：ほとんど誰にも理解されないこと（p.85）"
+        ]
       }
     },
     {
@@ -1484,8 +1480,7 @@
           "sp-oth-1",
           "sp-oth-2",
           "sp-oth-3"
-        ],
-        "text": "自分と他人：他人を、自分と別の人として気づき始める最初の段階で、他人が何を求めているかが分かれば、思うように動かせる、と考える。自分の望みを知られたら、相手に力を握られると感じる。孤立を感じても、ほかの関わり方を知らない（p.25）。気持ちは外に出され、外へ投影される。自分について知られるほど、つけこまれると感じる（p.26）。人は、味方か敵かのどちらかに見える。気持ちは、気分が悪い・腹が立つ、のような簡単なものしか分けない（p.27）"
+        ]
       }
     },
     {
@@ -1499,8 +1494,7 @@
           "conf-oth-2",
           "conf-oth-3",
           "conf-oth-4"
-        ],
-        "text": "自分と他人：人を、それぞれ大事な人として見て、分け合うことや守り合うことを知る最初の段階。集まりの一員であることの頼り合いを喜ぶ（p.30）。自分と他人の境は、混ざり、溶け合ってぼやけている。人を仲間か敵かで分け、属さない人を厳しく裁くことがある（p.31）。他人も自分と同じように考え、望み、感じていると思い描き、その思い描いた望みに応えようとする（投影）。関係は、深い気持ちや動機より、期待されるふるまい（忠実さ・感じのよさ）で見る（p.33）。人がいまどう思い、どう感じているかをいつも気にかける。自分の値打ちが、人に認められることにかかっているから（p.34）"
+        ]
       }
     },
     {
@@ -1514,8 +1508,7 @@
           "ex-oth-2",
           "ex-oth-3",
           "ex-oth-4"
-        ],
-        "text": "自分と他人：自分と他人を、それぞれ違いを持つ別の人として見る。人が自分の考えと基準に見合うかを見る（p.35）。批判に傷つき、おびやかされる。一方で、自分を認め、尊んでくれる集まりは、まだ要る（p.37）。相手の話を聞いてから自分の意見を足して、上に立とうとすることが多い。人を自分の力と基準で測る（p.38）。人の見方に開くと、いまの確かさと自分らしさを失うのでは、とおそれ、弱みを見せない（p.40）"
+        ]
       }
     },
     {
@@ -1529,8 +1522,7 @@
           "ach-oth-4",
           "ach-oth-2",
           "ach-oth-5"
-        ],
-        "text": "自分と他人：見かけと気持ち、言われたことと言われなかったことを見分け、不正への怒りのような気持ちを、変えるための動きに使う（p.44）。志と理想を同じくする人と集まり、人を、自分の求めとは別に、その人として尊べる（p.46）。人の気持ちや動機に関心を持ち、それを知って目標に生かせないかと問う（p.49）。「どんな感じですか」と聞き、相手の経験を自分の解釈を足さずに言い返せる。一方で、人の枠に知らずに呑み込まれることをおそれる（p.50）"
+        ]
       }
     },
     {
@@ -1545,8 +1537,7 @@
           "pl-oth-3",
           "pl-oth-4",
           "pl-oth-5"
-        ],
-        "text": "自分と他人：自分の気持ちと動機を探り、いまここの気持ちと体の感じを頼りにする（p.56）。気持ちが体に広がることに気づき、人が場面によって違ってふるまうことを見る（p.57）。人を裁くことが少なくなる（p.58）。自分の見方も解釈の一つと知り、人に押しつけたくない。集まりでは、どの声にも場を作る。一方で、近しい人にも自分のようになってほしいと願う（p.59）。自分に触れ、内省する力が大きく高まることで、人に共感する力と、違う考えやふるまいを受け容れる力が増す（p.60）"
+        ]
       }
     },
     {
@@ -1563,8 +1554,7 @@
           "st-oth-5",
           "st-oth-6",
           "st-oth-7"
-        ],
-        "text": "自分と他人：原理を同じくする人も、幅広い人とその生き方も包む（p.62）。自分も相手も、加害者でも被害者でもありうると見る（p.63）。人が育つのを助けたい、が最も強い動機の一つで、相手が変わろうとしないと苛立つ（p.65）。強い気持ちを、良いものも悪いものも、自分の中で認め、人と分かち合える。自分を磨くには、思いやってくれる人と批判してくれる人の両方が要る（p.68）。人を、それぞれの人生の劇の役者として見て、その劇に深く心を動かされる。似た気持ちの細かな違いを見分け、人に自分を重ねて、その弱さを尊べる（p.69）。世の不正に、原理に立った怒りを感じる（p.70）。相手の自律と、争いへの相手なりの解き方を認められる（p.71）"
+        ]
       }
     },
     {
@@ -1579,8 +1569,7 @@
           "ca-oth-3",
           "ca-oth-4",
           "ca-oth-5"
-        ],
-        "text": "自分と他人：すぐに裁く癖を、自分を受け容れ、人を包むことの妨げと感じる（p.81）。自分を分かり、共に感じてくれる人はほとんどいない、とおそれる。人がその人なりに意味をつくることを尊び、その解き方を広く受け容れる（p.82）。どんな気持ちも、感じたそばからその確かさを問う。人の幸せに敏感で、深く共感的に相手と共にいられる（p.83）。人として通じ合う感じを持ちながら、ほかの人の経験を、その独自さのまま全部分かるとは思わない。弱さを見せることが、人とつながることを示す（p.84）。誇りでなく、傷を負った癒し手として差し出す。分かってもらえない深い孤独を感じることがある（p.85）"
+        ]
       }
     },
     {
@@ -1593,8 +1582,7 @@
           "un-oth-1",
           "un-oth-2",
           "un-oth-3"
-        ],
-        "text": "自分と他人：開いた境を持ち、それまでのどの意味づけも、思いやりと平静をもって見届ける。つながっている感じと、自分が別で独自である感じが、過度に張りつめずに経験される。相手の本質を尊び、相手が違っていることを求めない（p.87）。発達や年齢に関わりなく、人と、求めない濃い関係を持つ（p.88）。生きるもの全てが生き延び、意味をつかもうともがいていることで、人とつながっていると感じる。自分を別の存在と知りながら、生きるもの全てと自分を重ねる（p.89）"
+        ]
       }
     },
     {
@@ -1606,8 +1594,7 @@
         "items": [
           "sp-main",
           "sp-def"
-        ],
-        "text": "不安とおそれ：消されること、隷属させられること（p.27）。防衛：人のせいにする。空想、行動化、投影（p.27）"
+        ]
       }
     },
     {
@@ -1621,8 +1608,7 @@
           "conf-main-2",
           "conf-def",
           "conf-org"
-        ],
-        "text": "不安とおそれ：集団に属せないこと、大切な人や集団に見捨てられること（p.34）。防衛：投影と取り入れ。問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける（pp.33–34）。組織：明確な同一性と階層のある組織に引き寄せられる。指示と導きを好み、命令と統制の軍のような組織に惹かれる（p.34）"
+        ]
       }
     },
     {
@@ -1635,8 +1621,7 @@
           "ex-main",
           "ex-def",
           "ex-org"
-        ],
-        "text": "不安とおそれ：手に入れたばかりの特別さを失うこと（p.40）。防衛：知性化、合理化、言い逃れ。構造や道具や他人の無能のせいにする（p.39）。組織：技術者、技術官僚、官僚、各種の専門職が、この段階に落ち着く（p.39）"
+        ]
       }
     },
     {
@@ -1649,8 +1634,7 @@
           "ach-fear",
           "ach-fear-2",
           "ach-def"
-        ],
-        "text": "不安とおそれ：依存や服従の枠へ引き戻されること。前進と統制を失うこと（p.50）。防衛：知性化、合理化、影の抑え込み（p.49）"
+        ]
       }
     },
     {
@@ -1663,8 +1647,7 @@
           "pl-parts",
           "pl-box",
           "pl-def"
-        ],
-        "text": "不安とおそれ：自分の中の違う部分をまとめられないこと。慣習の枠へ引き戻されること（pp.58・53）。防衛：極端な場合、「すべては相対的だ」という感じに対する皮肉と虚無（p.58）"
+        ]
       }
     },
     {
@@ -1677,8 +1660,7 @@
           "st-main",
           "st-main-3",
           "st-def"
-        ],
-        "text": "不安とおそれ：自分の可能性を果たせないこと。普遍的な原理に背くこと（p.72）。防衛：主に、抑制、肯定的な捉え直し、利他、敵意のないユーモア（p.72）"
+        ]
       }
     },
     {
@@ -1690,8 +1672,7 @@
         "items": [
           "ca-main",
           "ca-def"
-        ],
-        "text": "不安とおそれ：ほとんど誰にも理解されないこと（p.85）。防衛：昇華、敵意のないユーモア、括弧に入れる（p.84）"
+        ]
       }
     },
     {
@@ -1704,8 +1685,7 @@
           "sp-main",
           "sp-def",
           "sp-rules"
-        ],
-        "text": "不安とおそれ：消されること、隷属させられること（p.27）。防衛：人のせいにする。空想、行動化、投影（p.27）。規則や正しさ：規則は知っているが、目先の得のためか、罰を避けるために守る（p.25）"
+        ]
       }
     },
     {
@@ -1720,8 +1700,7 @@
           "conf-def",
           "conf-rules",
           "conf-rules-2"
-        ],
-        "text": "不安とおそれ：集団に属せないこと、大切な人や集団に見捨てられること（p.34）。防衛：投影と取り入れ。問題を否認し、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける（pp.33–34）。規則や正しさ：規則を取り込み、問わずに従う。正しいか間違いかの二つに分ける。自分たちのやり方を正しいと見る（pp.32・34）"
+        ]
       }
     },
     {
@@ -1734,8 +1713,7 @@
           "ex-main",
           "ex-def",
           "ex-rules"
-        ],
-        "text": "不安とおそれ：手に入れたばかりの特別さを失うこと（p.40）。防衛：知性化、合理化、言い逃れ。構造や道具や他人の無能のせいにする（p.39）。規則や正しさ：自分のやり方を唯一の正しいやり方と見て、手順を完璧にしようとする（pp.37–38）"
+        ]
       }
     },
     {
@@ -1749,8 +1727,7 @@
           "ach-fear-2",
           "ach-def",
           "ach-rules"
-        ],
-        "text": "不安とおそれ：依存や服従の枠へ引き戻されること。前進と統制を失うこと（p.50）。防衛：知性化、合理化、影の抑え込み（p.49）。規則や正しさ：目標や理想のためなら、理由を添えて規則を曲げ、破る（pp.48–49）"
+        ]
       }
     },
     {
@@ -1765,8 +1742,7 @@
           "pl-def",
           "pl-rules",
           "pl-rules-2"
-        ],
-        "text": "不安とおそれ：自分の中の違う部分をまとめられないこと。慣習の枠へ引き戻されること（pp.58・53）。防衛：極端な場合、「すべては相対的だ」という感じに対する皮肉と虚無（p.58）。規則や正しさ：どの見方も等しく、確かに評価できる場所は無いと見る。序列を抑圧と見やすく、決めることが止まりやすい（pp.53・59–60）"
+        ]
       }
     },
     {
@@ -1780,8 +1756,7 @@
           "st-main-3",
           "st-def",
           "st-rules"
-        ],
-        "text": "不安とおそれ：自分の可能性を果たせないこと。普遍的な原理に背くこと（p.72）。防衛：主に、抑制、肯定的な捉え直し、利他、敵意のないユーモア（p.72）。規則や正しさ：偏った判断と賢い見極めを分け、評価し選ぶことを欠かせないと見る。いくつもの見方を比べてまとめる（p.66）"
+        ]
       }
     },
     {
@@ -1794,8 +1769,7 @@
           "ca-main",
           "ca-def",
           "ca-rules"
-        ],
-        "text": "不安とおそれ：ほとんど誰にも理解されないこと（p.85）。防衛：昇華、敵意のないユーモア、括弧に入れる（p.84）。規則や正しさ：良い・悪いを自動で判断する癖そのものに気づく（pp.80–81）"
+        ]
       }
     },
     {
@@ -1807,8 +1781,7 @@
         "items": [
           "sp-main",
           "sp-def"
-        ],
-        "text": "Anxiety and fear: Being annihilated, being enslaved (p.27). Defenses: Blaming others. Fantasy, acting out, projection (p.27)"
+        ]
       }
     },
     {
@@ -1822,8 +1795,7 @@
           "conf-main-2",
           "conf-def",
           "conf-org"
-        ],
-        "text": "Anxiety and fear: Not belonging to the group; being abandoned by important people or the group (p.34). Defenses: Projection and introjection. Denying problems, rephrasing them, seeing only the good side. Asking those above when in trouble. Avoiding conflict (pp.33–34). Organizations: Drawn to organizations with clear identity and hierarchy. Prefers direction and guidance; command-and-control enterprises such as the military are attractive (p.34)"
+        ]
       }
     },
     {
@@ -1836,8 +1808,7 @@
           "ex-main",
           "ex-def",
           "ex-org"
-        ],
-        "text": "Anxiety and fear: Losing the newly found sense of one's own specialness (p.40). Defenses: Intellectualization, rationalization, evasion. Blaming structures, tools or other people's incompetence (p.39). Organizations: Engineering types, technocrats, bureaucrats and many professionals are at home here (p.39)"
+        ]
       }
     },
     {
@@ -1850,8 +1821,7 @@
           "ach-fear",
           "ach-fear-2",
           "ach-def"
-        ],
-        "text": "Anxiety and fear: Being pulled back into dependence or subordination. Losing progress and control (p.50). Defenses: Intellectualization, rationalization, suppression of the shadow (p.49)"
+        ]
       }
     },
     {
@@ -1864,8 +1834,7 @@
           "pl-parts",
           "pl-box",
           "pl-def"
-        ],
-        "text": "Anxiety and fear: Being unable to integrate the different parts of oneself. Being pulled back into conventional frames (pp.58, 53). Defenses: In the extreme, cynicism and nihilism against the feeling that \"everything is relative\" (p.58)"
+        ]
       }
     },
     {
@@ -1878,8 +1847,7 @@
           "st-main",
           "st-main-3",
           "st-def"
-        ],
-        "text": "Anxiety and fear: Failing to fulfil one's potential. Going against universal principles (p.72). Defenses: Mainly suppression, positive reframing, altruism, non-hostile humor (p.72)"
+        ]
       }
     },
     {
@@ -1891,8 +1859,7 @@
         "items": [
           "ca-main",
           "ca-def"
-        ],
-        "text": "Anxiety and fear: Being understood by hardly anyone (p.85). Defenses: Sublimation, non-hostile humor, bracketing (p.84)"
+        ]
       }
     },
     {
@@ -1905,8 +1872,7 @@
           "sp-main",
           "sp-def",
           "sp-rules"
-        ],
-        "text": "Anxiety and fear: Being annihilated, being enslaved (p.27). Defenses: Blaming others. Fantasy, acting out, projection (p.27). Rules and rightness: Knows the rules, but keeps them for immediate gain or to avoid punishment (p.25)"
+        ]
       }
     },
     {
@@ -1921,8 +1887,7 @@
           "conf-def",
           "conf-rules",
           "conf-rules-2"
-        ],
-        "text": "Anxiety and fear: Not belonging to the group; being abandoned by important people or the group (p.34). Defenses: Projection and introjection. Denying problems, seeing only the good side. Asking those above when in trouble. Avoiding conflict (pp.33–34). Rules and rightness: Takes in the rules and follows them without question. Divides things into right and wrong. Sees one's own group's way as right (pp.32, 34)"
+        ]
       }
     },
     {
@@ -1935,8 +1900,7 @@
           "ex-main",
           "ex-def",
           "ex-rules"
-        ],
-        "text": "Anxiety and fear: Losing the newly found sense of one's own specialness (p.40). Defenses: Intellectualization, rationalization, evasion. Blaming structures, tools or other people's incompetence (p.39). Rules and rightness: Sees one's own way as the only right way and tries to perfect procedures (pp.37–38)"
+        ]
       }
     },
     {
@@ -1950,8 +1914,7 @@
           "ach-fear-2",
           "ach-def",
           "ach-rules"
-        ],
-        "text": "Anxiety and fear: Being pulled back into dependence or subordination. Losing progress and control (p.50). Defenses: Intellectualization, rationalization, suppression of the shadow (p.49). Rules and rightness: Will bend and break rules, giving reasons, for the sake of goals or ideals (pp.48–49)"
+        ]
       }
     },
     {
@@ -1966,8 +1929,7 @@
           "pl-def",
           "pl-rules",
           "pl-rules-2"
-        ],
-        "text": "Anxiety and fear: Being unable to integrate the different parts of oneself. Being pulled back into conventional frames (pp.58, 53). Defenses: In the extreme, cynicism and nihilism against the feeling that \"everything is relative\" (p.58). Rules and rightness: Sees all views as equal, with no place from which one can evaluate with certainty. Tends to see hierarchy as oppression; deciding tends to stall (pp.53, 59–60)"
+        ]
       }
     },
     {
@@ -1981,8 +1943,7 @@
           "st-main-3",
           "st-def",
           "st-rules"
-        ],
-        "text": "Anxiety and fear: Failing to fulfil one's potential. Going against universal principles (p.72). Defenses: Mainly suppression, positive reframing, altruism, non-hostile humor (p.72). Rules and rightness: Distinguishes biased judgment from wise discernment, and sees evaluating and choosing as indispensable. Compares and integrates many views (p.66)"
+        ]
       }
     },
     {
@@ -1995,8 +1956,7 @@
           "ca-main",
           "ca-def",
           "ca-rules"
-        ],
-        "text": "Anxiety and fear: Being understood by hardly anyone (p.85). Defenses: Sublimation, non-hostile humor, bracketing (p.84). Rules and rightness: Becomes aware of the very habit of automatically judging good and bad (pp.80–81)"
+        ]
       }
     },
     {
@@ -2008,8 +1968,7 @@
         "items": [
           "sp-main",
           "sp-preocc"
-        ],
-        "text": "不安とおそれ：滅ぼされること、隷属させられること。誰かに支配され、操られ、だまされること（p.27）"
+        ]
       }
     },
     {
@@ -2020,8 +1979,7 @@
       "basis": {
         "items": [
           "conf-main"
-        ],
-        "text": "不安とおそれ：属せないこと、追い出されること（p.34）"
+        ]
       }
     },
     {
@@ -2033,8 +1991,7 @@
         "items": [
           "ex-main",
           "ex-main-3"
-        ],
-        "text": "不安とおそれ：見つけたばかりの、自分の特別さを失うこと。人の見方に開くと、いまの確かさと強い自分の感じを失うこと（p.40）"
+        ]
       }
     },
     {
@@ -2045,8 +2002,7 @@
       "basis": {
         "items": [
           "ach-fear-2"
-        ],
-        "text": "不安とおそれ：前進と統制と、はっきりした境目を失うこと（p.50）"
+        ]
       }
     },
     {
@@ -2058,8 +2014,7 @@
         "items": [
           "pl-dep-a",
           "pl-text"
-        ],
-        "text": "不安とおそれ：達成者の競争へ吸い戻されること（p.58）。全員の声を等しく扱おうとする集団で、一方的・非協力的・抑圧的と見られるのをおそれて、誰も先に立って決めなくなることがある（p.59）"
+        ]
       }
     },
     {
@@ -2072,8 +2027,7 @@
           "st-main",
           "st-main-3",
           "st-main-4"
-        ],
-        "text": "不安とおそれ：自分の可能性を果たせないこと、正義や寛容のような原理に沿って生きられないこと、勇気を失うこと（p.72）"
+        ]
       }
     },
     {
@@ -2085,8 +2039,7 @@
         "items": [
           "ca-main",
           "ca-main-2"
-        ],
-        "text": "不安とおそれ：その複雑さのまま理解してくれる人は、ほとんどいないのではないかとおそれ、そうおそれること自体を思い上がりではないかと案じること（p.85）"
+        ]
       }
     },
     {
@@ -2098,8 +2051,7 @@
         "items": [
           "un-goal",
           "un-aloof"
-        ],
-        "text": "統制と不確かさ：目標に届くことに過剰な緊張を作らず、執着しない構えが、要るところでの、より直接で力のある行為を許す。自分と他人：ほかの人からは、超然として、目標に十分に関わっていないように見えることがある（p.88）"
+        ]
       }
     },
     {
@@ -2111,8 +2063,7 @@
         "items": [
           "sp-preocc",
           "sp-rules"
-        ],
-        "text": "不安とおそれ：支配され、操られ、だまされること（p.27）。規則や正しさ：決まりは、主に目先の得か、罰を避けるために守る（p.25）"
+        ]
       }
     },
     {
@@ -2123,8 +2074,7 @@
       "basis": {
         "items": [
           "conf-main"
-        ],
-        "text": "不安とおそれ：属せないこと、追い出されること（p.34）"
+        ]
       }
     },
     {
@@ -2135,8 +2085,7 @@
       "basis": {
         "items": [
           "ex-main"
-        ],
-        "text": "不安とおそれ：見つけたばかりの、自分の特別さを失うこと（p.40）"
+        ]
       }
     },
     {
@@ -2147,8 +2096,7 @@
       "basis": {
         "items": [
           "ach-control"
-        ],
-        "text": "統制と不確かさ：人が統制できる度合いを、高く見積もりやすい（p.48）"
+        ]
       }
     },
     {
@@ -2159,8 +2107,7 @@
       "basis": {
         "items": [
           "pl-process"
-        ],
-        "text": "自分と他人：関心は、成果から、過程と関係へ移る（p.57）"
+        ]
       }
     },
     {
@@ -2171,8 +2118,7 @@
       "basis": {
         "items": [
           "st-history"
-        ],
-        "text": "先の時間：歴史の視野と一生の見通し（pp.62–63）"
+        ]
       }
     },
     {
@@ -2183,8 +2129,7 @@
       "basis": {
         "items": [
           "ca-uncert"
-        ],
-        "text": "統制と不確かさ：確かだと思えたことをすべて問い直す、行き渡った分からなさ（p.76）"
+        ]
       }
     },
     {
@@ -2195,8 +2140,7 @@
       "basis": {
         "items": [
           "un-time"
-        ],
-        "text": "先の時間：地球の過去と未来を、この瞬間の一部として含む時間の枠で動く（p.89）"
+        ]
       }
     },
     {
@@ -2208,8 +2152,7 @@
         "items": [
           "sp-rules",
           "sp-def"
-        ],
-        "text": "規則や正しさ：決まりは、主に目先の得か、罰を避けるために守る（p.25）。防衛：人のせいにする。投影（p.27）"
+        ]
       }
     },
     {
@@ -2221,8 +2164,7 @@
         "items": [
           "conf-main-2",
           "conf-def"
-        ],
-        "text": "不安とおそれ：大事な人に認められないこと、見捨てられること（p.34）。防衛：良い面だけを見る（pp.33–34）"
+        ]
       }
     },
     {
@@ -2233,8 +2175,7 @@
       "basis": {
         "items": [
           "ex-right"
-        ],
-        "text": "規則や正しさ：正しいことをするより、物事を正しくすることに目が向く（p.37）"
+        ]
       }
     },
     {
@@ -2246,8 +2187,7 @@
         "items": [
           "ach-fear-2",
           "ach-def"
-        ],
-        "text": "不安とおそれ：前進と統制と、はっきりした境目を失うこと（p.50）。防衛：影の抑え込み（p.49）"
+        ]
       }
     },
     {
@@ -2258,8 +2198,7 @@
       "basis": {
         "items": [
           "pl-dep-a"
-        ],
-        "text": "不安とおそれ：達成者の競争へ吸い戻されること（p.58）"
+        ]
       }
     },
     {
@@ -2271,8 +2210,7 @@
         "items": [
           "st-history",
           "st-def"
-        ],
-        "text": "先の時間：歴史の視野と一生の見通し（pp.62–63）。防衛：肯定的な捉え直し（p.72）"
+        ]
       }
     },
     {
@@ -2283,8 +2221,7 @@
       "basis": {
         "items": [
           "ca-seeds"
-        ],
-        "text": "先の時間：芽が出るか分からない種をまくことも、することの一部（p.84）"
+        ]
       }
     },
     {
@@ -2295,8 +2232,7 @@
       "basis": {
         "items": [
           "un-goal"
-        ],
-        "text": "統制と不確かさ：目標に届くことに過剰な緊張を作らず、執着しない構えが、要るところでの、より直接で力のある行為を許す（p.88）"
+        ]
       }
     },
     {
@@ -2307,8 +2243,7 @@
       "basis": {
         "items": [
           "sp-preocc"
-        ],
-        "text": "不安とおそれ：支配され、操られ、だまされること（p.27）"
+        ]
       }
     },
     {
@@ -2319,8 +2254,7 @@
       "basis": {
         "items": [
           "conf-instr"
-        ],
-        "text": "規則や正しさ：自分で始める自由より、はっきりした指示を好む（p.34）"
+        ]
       }
     },
     {
@@ -2332,8 +2266,7 @@
         "items": [
           "ex-eff",
           "ex-def"
-        ],
-        "text": "規則や正しさ：手順を磨き、効率を上げるのが得意（p.38）。防衛：構造や道具や他人の無能のせいにする（p.39）"
+        ]
       }
     },
     {
@@ -2344,8 +2277,7 @@
       "basis": {
         "items": [
           "ach-fear-2"
-        ],
-        "text": "不安とおそれ：前進と統制と、はっきりした境目を失うこと（p.50）"
+        ]
       }
     },
     {
@@ -2356,8 +2288,7 @@
       "basis": {
         "items": [
           "pl-text"
-        ],
-        "text": "不安とおそれ：全員の声を等しく扱おうとする集団で、一方的・非協力的・抑圧的と見られるのをおそれて、誰も先に立って決めなくなることがある（p.59）"
+        ]
       }
     },
     {
@@ -2368,8 +2299,7 @@
       "basis": {
         "items": [
           "st-limits"
-        ],
-        "text": "統制と不確かさ：自分が統制できることの限りを、ずっとよく知っている（p.64）"
+        ]
       }
     },
     {
@@ -2380,8 +2310,7 @@
       "basis": {
         "items": [
           "ca-def"
-        ],
-        "text": "防衛：括弧に入れる（p.84）"
+        ]
       }
     },
     {
@@ -2393,8 +2322,7 @@
         "items": [
           "un-goal",
           "un-aloof"
-        ],
-        "text": "統制と不確かさ：目標に届くことに過剰な緊張を作らず、執着しない構えが、要るところでの、より直接で力のある行為を許す。自分と他人：ほかの人からは、超然として、目標に十分に関わっていないように見えることがある（p.88）"
+        ]
       }
     },
     {
@@ -2406,8 +2334,7 @@
         "items": [
           "tm-sp",
           "sp-preocc"
-        ],
-        "text": "先の時間：考えと計画の人でなく、行動の人（p.25）。不安とおそれ：支配され、操られ、だまされること（p.27）"
+        ]
       }
     },
     {
@@ -2419,8 +2346,7 @@
         "items": [
           "conf-uncert",
           "conf-def"
-        ],
-        "text": "統制と不確かさ：不確かさや相反する気持ちは、まだ意識に上らない（p.31）。防衛：問題を否認する（pp.33–34）"
+        ]
       }
     },
     {
@@ -2431,8 +2357,7 @@
       "basis": {
         "items": [
           "ex-def"
-        ],
-        "text": "防衛：合理化（p.39）"
+        ]
       }
     },
     {
@@ -2444,8 +2369,7 @@
         "items": [
           "ach-control",
           "ach-fear"
-        ],
-        "text": "統制と不確かさ：人が統制できる度合いを、高く見積もりやすい（p.48）。不安とおそれ：依存と服従へ引き戻されること（p.50）"
+        ]
       }
     },
     {
@@ -2457,8 +2381,7 @@
         "items": [
           "tm-pl",
           "pl-def"
-        ],
-        "text": "先の時間：未来は本当には知りえない（p.61）。防衛：「すべては相対的だ」という感じに対する、皮肉と虚無（p.58）"
+        ]
       }
     },
     {
@@ -2469,8 +2392,7 @@
       "basis": {
         "items": [
           "st-paradox"
-        ],
-        "text": "統制と不確かさ：逆説と解けない問いを、状況の見積もりの一部として抱える（p.71）"
+        ]
       }
     },
     {
@@ -2482,8 +2404,7 @@
         "items": [
           "ca-def",
           "ca-main"
-        ],
-        "text": "防衛：括弧に入れる（p.84）。不安とおそれ：その複雑さのまま理解してくれる人は、ほとんどいないのではないかとおそれること（p.85）"
+        ]
       }
     },
     {
@@ -2494,8 +2415,7 @@
       "basis": {
         "items": [
           "un-goal"
-        ],
-        "text": "統制と不確かさ：目標に届くことに過剰な緊張を作らず、執着しない構えが、要るところでの、より直接で力のある行為を許す（p.88）"
+        ]
       }
     },
     {
@@ -2506,8 +2426,7 @@
       "basis": {
         "items": [
           "sp-preocc"
-        ],
-        "text": "不安とおそれ：支配され、操られ、だまされること（p.27）"
+        ]
       }
     },
     {
@@ -2519,8 +2438,7 @@
         "items": [
           "tm-conf",
           "conf-def"
-        ],
-        "text": "先の時間：決まりに沿って動きたがる（p.29）。防衛：困ったら上の人に尋ねる（pp.33–34）"
+        ]
       }
     },
     {
@@ -2531,8 +2449,7 @@
       "basis": {
         "items": [
           "ex-main"
-        ],
-        "text": "不安とおそれ：見つけたばかりの、自分の特別さを失うこと（p.40）"
+        ]
       }
     },
     {
@@ -2543,8 +2460,7 @@
       "basis": {
         "items": [
           "ach-fear-2"
-        ],
-        "text": "不安とおそれ：前進と統制と、はっきりした境目を失うこと（p.50）"
+        ]
       }
     },
     {
@@ -2555,8 +2471,7 @@
       "basis": {
         "items": [
           "pl-process"
-        ],
-        "text": "自分と他人：関心は、成果から、過程と関係へ移る（p.57）"
+        ]
       }
     },
     {
@@ -2567,8 +2482,7 @@
       "basis": {
         "items": [
           "st-paradox"
-        ],
-        "text": "統制と不確かさ：逆説と解けない問いを、状況の見積もりの一部として抱える（p.71）"
+        ]
       }
     },
     {
@@ -2579,8 +2493,7 @@
       "basis": {
         "items": [
           "ca-uncert"
-        ],
-        "text": "統制と不確かさ：確かだと思えたことをすべて問い直す、行き渡った分からなさ（p.76）"
+        ]
       }
     },
     {
@@ -2592,8 +2505,7 @@
         "items": [
           "sp-emo-1",
           "sp-emo-2"
-        ],
-        "text": "感情：気持ちは外に出され、外へ投影される。洞察が乏しいことと、身を守ることのために、自分の感情を言い表したり振り返ったりすることは少ない（p.26）。体の言葉で体でないものを言い、気分が悪い・動揺している・興奮している・腹が立つ、のような、ごく単純な気持ちだけを分ける（p.27）"
+        ]
       }
     },
     {
@@ -2605,8 +2517,7 @@
         "items": [
           "conf-emo-1",
           "conf-emo-2"
-        ],
-        "text": "感情：否定的な気持ちや失望は、過度に前向きな気持ちと熱意を見せることで打ち消されることが多い。自分の否定的な気持ちは切り離されて外に投げられ、相手の気持ちとして体験される。怒りなどの受け入れにくい気持ちは抑えられ、気づきにまで届くことが少ない（p.33）。内面の気持ちへの言及は型どおりで、文化の期待に沿う。悲しい・嬉しい・緊張している・動揺している、のような「受け入れられる」気持ちを言い、細かくは分けない（p.34）"
+        ]
       }
     },
     {
@@ -2617,8 +2528,7 @@
       "basis": {
         "items": [
           "exp-emo-1"
-        ],
-        "text": "感情：恥や罪悪感は、単純な言葉で言うか、理屈で片づける（p.39）"
+        ]
       }
     },
     {
@@ -2630,8 +2540,7 @@
         "items": [
           "ach-emo-1",
           "ach-emo-2"
-        ],
-        "text": "感情：見かけと気持ちを分ける。今の自分の理解に合わない気持ちを、否認したり人に投げたりするより、探ろうとする（p.44）。気持ち・気分・性格・動機に関心を持ち、より細かく分けた気持ちを言い表す（p.49）"
+        ]
       }
     },
     {
@@ -2643,8 +2552,7 @@
         "items": [
           "plu-emo-1",
           "plu-emo-2"
-        ],
-        "text": "感情：今ここの自分の体験・感覚・考え・気持ちを頼りにする。「すること」から「在ることと感じること」へ重みが移る（p.56）。気持ちが体じゅうに広がっていることに気づき、気持ちと考えと体の感覚が互いに影響し合うことに気づき始める（p.57）"
+        ]
       }
     },
     {
@@ -2656,8 +2564,7 @@
         "items": [
           "str-emo-1",
           "str-emo-2"
-        ],
-        "text": "感情：自分の考えと気持ちと行動を整えることに責任を持つ。両価的な気持ちは自然なものだと分かる（p.67）。似た気持ちの細かな違いを見分ける。強い気持ちは、自分と人の中で見るべき大事なものの手がかりとして、関心の対象になる（p.69）"
+        ]
       }
     },
     {
@@ -2669,8 +2576,7 @@
         "items": [
           "ca-emo-1",
           "ca-emo-2"
-        ],
-        "text": "感情：考えや気持ちが、どれほど移ろいやすく、自分に返ってくるものかに気づき始める（p.80）。どんな感情も感じられるが、感じたり表したりしたそばから、その感情の確かさと適切さを問い直す（p.83）"
+        ]
       }
     },
     {
@@ -2682,8 +2588,7 @@
         "items": [
           "uni-emo-1",
           "uni-emo-2"
-        ],
-        "text": "感情：属している感じと、自分が別でかけがえのない感じとが、無理な張りなしに共に体験される（p.87）。どの物も、言葉も、考えも、気持ちも、感覚も、人の作ったもの（境の無い所に境を作ること）と分かる（p.88）"
+        ]
       }
     },
     {
@@ -2694,8 +2599,7 @@
       "basis": {
         "items": [
           "un-oth-1"
-        ],
-        "text": "自分と他人：相手の本質を尊び、相手が違っていることを求めない（p.87）"
+        ]
       }
     }
   ],
@@ -3211,335 +3115,7 @@
   },
   "features": {
     "title": "段階の特徴",
-    "columns": [
-      {
-        "head": "段階",
-        "type": "stage"
-      },
-      {
-        "head": "自分と他人",
-        "key": "other"
-      },
-      {
-        "head": "先の時間",
-        "key": "time"
-      },
-      {
-        "head": "規則や正しさ",
-        "key": "rules"
-      },
-      {
-        "head": "統制と不確かさ",
-        "key": "control"
-      },
-      {
-        "head": "不安とおそれ",
-        "key": "fear"
-      },
-      {
-        "head": "防衛",
-        "key": "defense"
-      }
-    ],
-    "rows": [
-      {
-        "stage": "self-protective",
-        "other": {
-          "items": [
-            "sp-oth-1",
-            "sp-oth-2",
-            "sp-oth-3"
-          ],
-          "text": "他人を、自分と別の人として気づき始める最初の段階で、他人が何を求めているかが分かれば、思うように動かせる、と考える。自分の望みを知られたら、相手に力を握られると感じる。孤立を感じても、ほかの関わり方を知らない（p.25）。気持ちは外に出され、外へ投影される。自分について知られるほど、つけこまれると感じる（p.26）。人は、味方か敵かのどちらかに見える。気持ちは、気分が悪い・腹が立つ、のような簡単なものしか分けない（p.27）"
-        },
-        "time": {
-          "items": [
-            "tm-sp",
-            "tm-sp-2"
-          ],
-          "text": "考えと計画の人でなく行動の人（p.25）。自分を、いましていること・いましたいことで捉え、心の状態や計画、長い先の目標では捉えない（p.27）"
-        },
-        "rules": {
-          "items": [
-            "sp-rules"
-          ]
-        },
-        "fear": {
-          "items": [
-            "sp-main"
-          ],
-          "text": "消されること、隷属させられること（p.27）"
-        },
-        "defense": {
-          "items": [
-            "sp-def"
-          ],
-          "text": "人のせいにする。空想、行動化、投影（p.27）"
-        }
-      },
-      {
-        "stage": "conformist",
-        "other": {
-          "items": [
-            "conf-oth-1",
-            "conf-oth-2",
-            "conf-oth-3",
-            "conf-oth-4"
-          ],
-          "text": "人を、それぞれ大事な人として見て、分け合うことや守り合うことを知る最初の段階。集まりの一員であることの頼り合いを喜ぶ（p.30）。自分と他人の境は、混ざり、溶け合ってぼやけている。人を仲間か敵かで分け、属さない人を厳しく裁くことがある（p.31）。他人も自分と同じように考え、望み、感じていると思い描き、その思い描いた望みに応えようとする（投影）。関係は、深い気持ちや動機より、期待されるふるまい（忠実さ・感じのよさ）で見る（p.33）。人がいまどう思い、どう感じているかをいつも気にかける。自分の値打ちが、人に認められることにかかっているから（p.34）"
-        },
-        "time": {
-          "items": [
-            "tm-conf",
-            "tm-conf-2"
-          ],
-          "text": "日々のことをこなし、身近な具体的なものごとを扱え、決まりに沿って動きたがる（p.29）。関心は、具体的で目に見えるものに向く（p.34）"
-        },
-        "rules": {
-          "items": [
-            "conf-rules",
-            "conf-rules-2",
-            "conf-instr"
-          ]
-        },
-        "fear": {
-          "items": [
-            "conf-main",
-            "conf-main-2"
-          ],
-          "text": "集団に属せないこと、大切な人や集団に見捨てられること（p.34）"
-        },
-        "defense": {
-          "items": [
-            "conf-def"
-          ],
-          "text": "投影と取り入れ。問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける（pp.33–34）"
-        },
-        "control": {
-          "items": [
-            "conf-uncert"
-          ]
-        }
-      },
-      {
-        "stage": "expert",
-        "other": {
-          "items": [
-            "ex-oth-1",
-            "ex-oth-2",
-            "ex-oth-3",
-            "ex-oth-4"
-          ],
-          "text": "自分と他人を、それぞれ違いを持つ別の人として見る。人が自分の考えと基準に見合うかを見る（p.35）。批判に傷つき、おびやかされる。一方で、自分を認め、尊んでくれる集まりは、まだ要る（p.37）。相手の話を聞いてから自分の意見を足して、上に立とうとすることが多い。人を自分の力と基準で測る（p.38）。人の見方に開くと、いまの確かさと自分らしさを失うのでは、とおそれ、弱みを見せない（p.40）"
-        },
-        "time": {
-          "items": [
-            "tm-ex"
-          ],
-          "text": "自分の人生を直線の時間の中で捉え始め、前にこうふるまったから、またそうふるまうだろうと見込める（pp.36–37）"
-        },
-        "rules": {
-          "items": [
-            "ex-right",
-            "ex-eff"
-          ]
-        },
-        "fear": {
-          "items": [
-            "ex-main"
-          ],
-          "text": "手に入れたばかりの特別さを失うこと（p.40）"
-        },
-        "defense": {
-          "items": [
-            "ex-def"
-          ],
-          "text": "知性化、合理化、言い逃れ。構造や道具や他人の無能のせいにする（p.39）"
-        }
-      },
-      {
-        "stage": "achiever",
-        "other": {
-          "items": [
-            "ach-oth-3",
-            "ach-oth-4",
-            "ach-oth-2",
-            "ach-oth-5"
-          ],
-          "text": "見かけと気持ち、言われたことと言われなかったことを見分け、不正への怒りのような気持ちを、変えるための動きに使う（p.44）。志と理想を同じくする人と集まり、人を、自分の求めとは別に、その人として尊べる（p.46）。人の気持ちや動機に関心を持ち、それを知って目標に生かせないかと問う（p.49）。「どんな感じですか」と聞き、相手の経験を自分の解釈を足さずに言い返せる。一方で、人の枠に知らずに呑み込まれることをおそれる（p.50）"
-        },
-        "time": {
-          "items": [
-            "tm-ach",
-            "tm-ach-2",
-            "tm-ach-3"
-          ],
-          "text": "5 年から 10 年の先と後が、ふだん思い描く枠になる（p.41）。行動を計画的に進め、見直し、新しい目標へ向き直れる（p.42）。この段階に入ったころ、思い描いた未来の目標を、着けば届く現実と取り違えることがある。着いてみて違うと知り、段階の終わりまでに解ける（オファロン pp.29–30）"
-        },
-        "rules": {
-          "items": [
-            "ach-rules"
-          ]
-        },
-        "fear": {
-          "items": [
-            "ach-fear",
-            "ach-fear-2"
-          ],
-          "text": "依存や服従の枠へ引き戻されること。前進と統制を失うこと（p.50）"
-        },
-        "defense": {
-          "items": [
-            "ach-def"
-          ],
-          "text": "知性化、合理化、影の抑え込み（p.49）"
-        },
-        "control": {
-          "items": [
-            "ach-control"
-          ]
-        }
-      },
-      {
-        "stage": "pluralist",
-        "other": {
-          "items": [
-            "pl-oth-1",
-            "pl-process",
-            "pl-oth-2",
-            "pl-oth-3",
-            "pl-oth-4",
-            "pl-oth-5"
-          ],
-          "text": "自分の気持ちと動機を探り、いまここの気持ちと体の感じを頼りにする（p.56）。関心は、成果から、過程と関係へ移る。気持ちが体に広がることに気づき、人が場面によって違ってふるまうことを見る（p.57）。人を裁くことが少なくなる（p.58）。自分の見方も解釈の一つと知り、人に押しつけたくない。集まりでは、どの声にも場を作る。一方で、近しい人にも自分のようになってほしいと願う（p.59）。自分に触れ、内省する力が大きく高まることで、人に共感する力と、違う考えやふるまいを受け容れる力が増す（p.60）"
-        },
-        "time": {
-          "items": [
-            "tm-pl"
-          ],
-          "text": "過去は過ぎ去り、未来は本当には知りえない（p.61）"
-        },
-        "rules": {
-          "items": [
-            "pl-rules",
-            "pl-rules-2"
-          ]
-        },
-        "fear": {
-          "items": [
-            "pl-parts",
-            "pl-box"
-          ],
-          "text": "自分の中の違う部分をまとめられないこと。慣習の枠へ引き戻されること（pp.58・53）"
-        },
-        "defense": {
-          "items": [
-            "pl-def"
-          ],
-          "text": "極端な場合、「すべては相対的だ」という感じに対する皮肉と虚無（p.58）"
-        }
-      },
-      {
-        "stage": "strategist",
-        "other": {
-          "items": [
-            "st-oth-1",
-            "st-oth-2",
-            "st-oth-3",
-            "st-oth-4",
-            "st-oth-5",
-            "st-oth-6",
-            "st-oth-7"
-          ],
-          "text": "原理を同じくする人も、幅広い人とその生き方も包む（p.62）。自分も相手も、加害者でも被害者でもありうると見る（p.63）。人が育つのを助けたい、が最も強い動機の一つで、相手が変わろうとしないと苛立つ（p.65）。強い気持ちを、良いものも悪いものも、自分の中で認め、人と分かち合える。自分を磨くには、思いやってくれる人と批判してくれる人の両方が要る（p.68）。人を、それぞれの人生の劇の役者として見て、その劇に深く心を動かされる。似た気持ちの細かな違いを見分け、人に自分を重ねて、その弱さを尊べる（p.69）。世の不正に、原理に立った怒りを感じる（p.70）。相手の自律と、争いへの相手なりの解き方を認められる（p.71）"
-        },
-        "time": {
-          "items": [
-            "st-history",
-            "tm-st"
-          ],
-          "text": "時間の枠は、歴史の視野と一生の見通し（pp.62–63）。何でありうるかの像と、大きな目的に動かされることが多い（p.64）"
-        },
-        "rules": {
-          "items": [
-            "st-rules"
-          ]
-        },
-        "fear": {
-          "items": [
-            "st-main",
-            "st-main-3"
-          ],
-          "text": "自分の可能性を果たせないこと。普遍的な原理に背くこと（p.72）"
-        },
-        "defense": {
-          "items": [
-            "st-def"
-          ],
-          "text": "主に、抑制、肯定的な捉え直し、利他、敵意のないユーモア（p.72）"
-        },
-        "control": {
-          "items": [
-            "st-limits",
-            "st-paradox"
-          ]
-        }
-      },
-      {
-        "stage": "construct-aware",
-        "label": "構成への気づき以降",
-        "other": {
-          "items": [
-            "ca-oth-1",
-            "ca-oth-2",
-            "ca-oth-3",
-            "ca-oth-4",
-            "ca-oth-5"
-          ],
-          "text": "すぐに裁く癖を、自分を受け容れ、人を包むことの妨げと感じる（p.81）。自分を分かり、共に感じてくれる人はほとんどいない、とおそれる。人がその人なりに意味をつくることを尊び、その解き方を広く受け容れる（p.82）。どんな気持ちも、感じたそばからその確かさを問う。人の幸せに敏感で、深く共感的に相手と共にいられる（p.83）。人として通じ合う感じを持ちながら、ほかの人の経験を、その独自さのまま全部分かるとは思わない。弱さを見せることが、人とつながることを示す（p.84）。誇りでなく、傷を負った癒し手として差し出す。分かってもらえない深い孤独を感じることがある（p.85）"
-        },
-        "time": {
-          "items": [
-            "tm-ca",
-            "ca-seeds"
-          ],
-          "text": "目的や直線の時間や自我まで、人が作った構成物だと気づく（p.73）。芽が出るか分からない種をまくことも、することの一部（p.84）"
-        },
-        "rules": {
-          "items": [
-            "ca-rules"
-          ]
-        },
-        "fear": {
-          "items": [
-            "ca-main"
-          ],
-          "text": "ほとんど誰にも理解されないこと（p.85）"
-        },
-        "defense": {
-          "items": [
-            "ca-def"
-          ],
-          "text": "昇華、敵意のないユーモア、括弧に入れる（p.84）"
-        },
-        "control": {
-          "items": [
-            "ca-uncert"
-          ]
-        }
-      },
-      {
-        "stage": "unitive",
-        "other": {
-          "items": [
-            "un-oth-1",
-            "un-oth-2",
-            "un-oth-3"
-          ],
-          "text": "開いた境を持ち、それまでのどの意味づけも、思いやりと平静をもって見届ける。つながっている感じと、自分が別で独自である感じが、過度に張りつめずに経験される。相手の本質を尊び、相手が違っていることを求めない（p.87）。発達や年齢に関わりなく、人と、求めない濃い関係を持つ（p.88）。生きるもの全てが生き延び、意味をつかもうともがいていることで、人とつながっていると感じる。自分を別の存在と知りながら、生きるもの全てと自分を重ねる（p.89）"
-        }
-      }
-    ]
+    "about": "段階の特徴の表は、items の記述を段階と面ごとに全部並べて組む（セルに文を持たない）。面の並びは stage_table_markup.py の ASPECTS"
   },
   "words": [
     {

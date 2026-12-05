@@ -8,16 +8,12 @@
 - <!--MIND-STATE-SUMMARY-->：まとめのページ。日本語の言葉の表を、言葉ごとに畳んで並べる（表と特記事項）。
 - <!--STAGE-TABLE:名前-->：推測の無い段階の表（tables[名前]）。表を包む div は正本 MD の側に書く。
 
-セルの組み方（items の列）：
-- セルは {"items": [記述の id…], "text": "そのページの文"}。元を一つにするのは、どの記述をどの頁で引いたかの側だけで、
-  文の言い方はページごとに持つ（ページごとの揺れ。pjdhiro 2026-12-02 の判断のページ q2）。
-- text のセルは、文に出る頁（p.27・pp.36–37・オファロン p.30 の数）が、結んだ記述の頁と食い違えば止める。
-- text の無いセル（id の並びだけ）と、まとめのページは、元の短い言い方を並べる。頁が同じ記述が続くときは、
-  頁を終わりに一度だけ書く（「A。B（p.34）」）。原典の見出し（主な不安・抑うつ・おそれ）は、セルに付けない
-  （見出しの違いは、表の前の畳みで一度だけ断る。q3）。
-- 頁は「（p.27）」、範囲は「（pp.36–37）」。既定でない出典は、その短い名を添える（「（オファロン p.30）」）。
-- 記述の無いセルは、段階の note（「原典は、この段階の主な不安を挙げていない」）を書く。
-- 表の end（「。」か空）を、自動で組んだセルの終わりに付ける。
+セルの組み方（2026-12-05・pjdhiro「記述の文に一つにする」）：
+- 段階の特徴の表と、言葉の表の根拠の列は、items の記述の文（ja・en）だけから組む。セルに文を持たない。
+  同じ原典の記述は、どこで見ても同じ文になる。段階の特徴の表は、記述を段階と面ごとに全部並べ、数が合わなければ止める。
+- 面の並びと名は ASPECTS。根拠の列は、結んだ記述を面ごとに分け、面の名を添える。
+- 頁が同じ記述が続くときは、頁を終わりに一度だけ書く（「A。B（p.34）」）。
+- 推測の無い表（tables）は、これまでの組み方（_cell_items）のまま。
 """
 import json
 import re
@@ -140,11 +136,11 @@ def _page_title(page):
 
 FEATURES = "<!--STAGE-FEATURES-->"
 WORD = re.compile(r"<!--WORD-TABLE:([a-z0-9-]+)-->")
-FEATURES_URL = "developmental-stages.html#stage-features"
+FEATURES_URL = "mind-state-words.html#stage-features"
 
 TXT = {
     "ja": {"stage": "段階", "notes": "詳しく — {title}の表について", "page": "「[{t}]({p}.html)」の表です。",
-           "features": '段階ごとの特徴（自分と他人・先の時間・規則や正しさ・統制と不確かさ・不安とおそれ・防衛）は、'
+           "features": '段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安とおそれ・防衛・組織）は、'
                        '「<a href="{u}" data-peek-remote>段階の特徴</a>」の表にまとめています。'},
     "en": {"stage": "Stage", "notes": "More — about the table of {title}", "page": "The table on [{t}]({p}.html).",
            "features": None},
@@ -173,9 +169,8 @@ def word_table_md(wid, data):
         r = readings[row["reading"]]
         if r["word"] != wid or r["stage"] != row["stage"]:
             raise ValueError(f"reading {r['id']} は {wid} の {row['stage']} の行のものではない")
-        where = f"{wid} の {row['stage']} の根拠"
         lines.append(_row([_stage_label(row, stages[row["stage"]], lang),
-                           _cell_items(r["basis"], data, "", None, where), r["text"]]))
+                           basis_cell(r["basis"]["items"], data, lang), r["text"]]))
     return "\n".join(lines)
 
 
@@ -200,23 +195,74 @@ def word_md(wid, data):
     return "\n".join(out)
 
 
+ASPECTS = [("other", "自分と他人", "Self and others"), ("emotion", "感情", "Feelings"),
+           ("time", "先の時間", "Time"), ("rules", "規則や正しさ", "Rules and rightness"),
+           ("control", "統制と不確かさ", "Control and uncertainty"), ("fear", "不安とおそれ", "Anxiety and fear"),
+           ("defense", "防衛", "Defenses"), ("org", "組織", "Organizations")]
+
+
+def _pp(page):
+    return ("pp." if re.search(r"[–・,]", page) else "p.") + page
+
+
+def _compose(ids, data, lang):
+    """記述の文だけから組む。頁が同じ記述が続くときは、頁を終わりに一度だけ書く"""
+    items = {it["id"]: it for it in data["items"]}
+    sep = "。" if lang == "ja" else ". "
+    groups = []
+    for i in ids:
+        it = items[i]
+        text = it.get(lang)
+        if not text:
+            raise ValueError(f"記述 {i} に {lang} の文が無い")
+        key = (it["source"], it["page"])
+        if groups and groups[-1][:2] == key:
+            groups[-1][2].append(text)
+        else:
+            groups.append((*key, [text]))
+    parts = []
+    for source, page, texts in groups:
+        short = data["sources"][source]["short"] if lang == "ja" else data["sources"][source].get("short_en", "")
+        ref = (short + " " if short else "") + _pp(page)
+        parts.append(sep.join(texts) + (f"（{ref}）" if lang == "ja" else f" ({ref})"))
+    return sep.join(parts)
+
+
+def _aspect(i, items):
+    a = items[i]["aspect"]
+    if a not in {k for k, _, _ in ASPECTS}:
+        raise ValueError(f"記述 {i} の面 {a} が ASPECTS に無い")
+    return a
+
+
+def basis_cell(ids, data, lang):
+    """根拠の列：結んだ記述を面ごとに分け、面の名を添えて、記述の文だけで組む（段階の特徴の表と同じ文）"""
+    items = {it["id"]: it for it in data["items"]}
+    out = []
+    for key, ja, en in ASPECTS:
+        g = [i for i in ids if _aspect(i, items) == key]
+        if g:
+            out.append((ja if lang == "ja" else en) + ("：" if lang == "ja" else ": ") + _compose(g, data, lang))
+    return ("。" if lang == "ja" else ". ").join(out)
+
+
 def features_md(data):
-    """段階の特徴の表。小窓で呼べるよう、id と data-peek-title を持つ囲みに入れる"""
-    spec = data["features"]
-    stages = {s["id"]: s for s in data["stages"]}
-    lines = [_row([c["head"] for c in spec["columns"]]), "|" + "---|" * len(spec["columns"])]
-    for row in spec["rows"]:
-        st = stages[row["stage"]]
-        cells = []
-        for c in spec["columns"]:
-            if c.get("type") == "stage":
-                cells.append(_stage_label(row, st, "ja"))
-            elif row.get(c["key"]):
-                cells.append(_cell_items(row[c["key"]], data, "", None, f"段階の特徴の {row['stage']} の {c['key']}"))
-            else:
-                cells.append(st.get("note", "—") if c["key"] == "fear" else "—")
+    """段階の特徴の表。記述（items）を段階と面ごとに全部並べる。小窓で呼べるよう id を持つ囲みに入れる"""
+    items = data["items"]
+    lines = [_row(["段階"] + [ja for _, ja, _ in ASPECTS]), "|" + "---|" * (len(ASPECTS) + 1)]
+    n = 0
+    for st in data["stages"]:
+        cells = [st["ja"]]
+        for key, _, _ in ASPECTS:
+            g = sorted([i for i in items if i["stage"] == st["id"] and i["aspect"] == key],
+                       key=lambda i: int(re.split(r"[–・,]", i["page"])[0]))
+            n += len(g)
+            cells.append(_compose([i["id"] for i in g], data, "ja") if g
+                         else (st.get("note", "—") if key == "fear" else "—"))
         lines.append(_row(cells))
-    return "\n".join([f'<div id="stage-features" data-peek-title="{spec["title"]}">', "",
+    if n != len(items):
+        raise ValueError(f"段階の特徴の表の記述の数 {n} が、JSON の記述の数 {len(items)} と合わない")
+    return "\n".join([f'<div id="stage-features" data-peek-title="{data["features"]["title"]}">', "",
                       '<div class="tablefit ks-stack">', "", *lines, "", "</div>", "", "</div>"])
 
 
@@ -227,49 +273,13 @@ def summary_md(data):
         if w["lang"] != "ja":
             continue  # 英語版の表は、日本語のまとめに出さない
         out += [f"<details><summary>{w['title']}</summary>", "",
+                f'<div id="msw-word-{w["id"]}" data-peek-title="{w["title"]}">', "",
                 TXT["ja"]["page"].format(t=_page_title(w["page"]), p=w["page"]), "",
                 '<div class="tablefit ks-stack">', "", word_table_md(w["id"], data), "", "</div>", ""]
         for n in _notes(w):
             out += [n, ""]
-        out += ["</details>", ""]
-    out += items_md(data)
+        out += ["</div>", "", "</details>", ""]
     return "\n".join(out)
-
-
-ASPECT_JA = [("other", "自分と他人"), ("emotion", "感情"), ("time", "先の時間"), ("rules", "規則や正しさ"), ("control", "統制と不確かさ"),
-             ("fear", "不安とおそれ"), ("defense", "防衛"), ("org", "組織")]
-OTHER_TABLES = ["anxiety", "intrinsic-motivation", "love-driven-dev"]  # 推測の無い表を持つ日本語のページ
-
-
-def items_md(data):
-    """まとめのページの終わり：JSON の原典の記述を全部、段階ごとに面と頁を添えて並べる（2026-12-05）。
-    言葉の表に使っていない記述も、ここには必ず出る"""
-    order = {k: n for n, (k, _) in enumerate(ASPECT_JA)}
-    label = dict(ASPECT_JA)
-    out = ['<details id="msw-items"><summary>原典の記述の一覧</summary>', "",
-           "このページの表の元に入れた原典の記述を、言葉の表に使っていないものも含めて、段階ごとに全部並べたものです。"
-           "記述は、原典の本文をこのページが日本語に縮めたもので、面の名は、"
-           f'「<a href="{FEATURES_URL}" data-peek-remote>段階の特徴</a>」の表の列と同じです。'
-           "推測の無い段階の表は、" + "・".join(
-               f"「[{_page_title(p)}]({p}.html)」" for p in OTHER_TABLES) + "にあります。", ""]
-    n = 0
-    for st in data["stages"]:
-        its = [i for i in data["items"] if i["stage"] == st["id"]]
-        if not its:
-            continue
-        its.sort(key=lambda i: (order[i["aspect"]], int(i["page"].split("–")[0])))
-        out += [f"**{st['ja']}**", "", '<div class="tablefit ks-stack">', "",
-                _row(["面", "記述", "頁"]), "|---|---|---|"]
-        for i in its:
-            short = data["sources"][i["source"]]["short"]
-            pp = ("pp." if "–" in i["page"] else "p.") + i["page"]
-            out.append(_row([label[i["aspect"]], i["ja"], (short + " " if short else "") + pp]))
-            n += 1
-        out += ["", "</div>", ""]
-    if n != len(data["items"]):
-        raise ValueError(f"一覧の記述の数 {n} が、JSON の記述の数 {len(data['items'])} と合わない")
-    out += ["</details>", ""]
-    return out
 
 
 RENDERED = DATA.parent / "rendered"
