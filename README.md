@@ -128,21 +128,6 @@ HOME の目次の背骨は、Falling（引かれてなってしまうこと）�
 - [創造とは](https://uminomae.github.io/project-design-theory/cs/)・[意識とは](https://uminomae.github.io/project-design-theory/as/)：Being の章
 - [欠損駆動思考](https://uminomae.github.io/project-design-theory/ks/)：Doing の章
 
-## 今までのサイトとの関係
-
-今までは四つのサイトに分かれていました。2026-11-07 に、中身をこの repo にまとめました。
-
-| 今までのサイト | 今の場所 |
-|---|---|
-| プロジェクトデザイン論（`uminomae.github.io/project-design/`） | https://uminomae.github.io/project-design-theory/ |
-| 意識とは（`uminomae.github.io/awareness-space/`） | https://uminomae.github.io/project-design-theory/as/ |
-| 欠損駆動思考（`uminomae.github.io/kesson-space/`） | https://uminomae.github.io/project-design-theory/ks/ |
-| 創造とは（`uminomae.github.io/creation-space/`） | https://uminomae.github.io/project-design-theory/cs/ |
-
-今までの URL は、下の階層も含めて、今の場所へ転送します。今までの repo は非公開にし、開いていた Issue はこの repo に移しました。
-
-この repo では、今までのサイトを材料にして、新しいサイトを組み直しています。ページを作るたびに、要る主張を一次ソースで確かめ直してから書きます。
-
 ## 置き場
 
 - `pd/`：プロジェクトデザイン論（サイト・読み物・knowledge・wiki）
