@@ -499,25 +499,49 @@ pjdhiro は、職業の側からも見ています。
 
 <!--OPEN-->
 
-ウィルバーは、前のものを含みそこなうと病理になる、と書きました。理解しないまま超えたものは、消えずに残り、あとで別の形で表に出るのかもしれません。pjdhiro は、このページの負債の語に近いのは、発達の固着だと見ています。
+<a id="cd-wilber"></a>この章では、第三部の終わりに、返さないまま先へ進んだ差が、そのあと何として残るのかを見ます。思想家のケン・ウィルバーは、前のものを含みそこなうと病理になる、と書きました。理解しないまま超えたものは、消えずに残り、あとで別の形で表に出るのかもしれません。pjdhiro は、このページの負債の語に近いのは、発達の固着だと見ています。
 
-本文には、ウィルバーの見方と、ナウア・カニンガム・固着との重ね方があります。
+本文には、ウィルバーの見方を、理解負債と固着と並べた表があります。
 
-<details><summary>詳しく — ウィルバーの見方と、固着との重ね方</summary>
+<details><summary>詳しく — ウィルバーの見方と、理解負債・固着との重ね方</summary>
 
-<a id="cd-wilber"></a>差が開いたまま進むと、何が起きるのでしょうか。思想家のケン・ウィルバーは、前のものを含みそこなうと、病理になる、と書いています。ウィルバーがここで書いているのは、一人の人の発達というより、瞬間から瞬間への受け継ぎと、文化の波のことです。
+### ウィルバーは、何と書いたのか
 
-ウィルバーの見方では、前の瞬間の全体は、ある程度は超えられても、含まれなければなりません。含まないと、今は自分の昨日を解離し、抑圧します。ある時代の波が歪んだ形で現れると、その形は後に受け継がれます。後の波は前の病理をある程度は正せますが、その代価は大きい、とウィルバーは書きます。
+ウィルバーがここで書いているのは、一人の人の発達というより、瞬間から瞬間への受け継ぎと、文化の波のことです。
 
-これを理解負債に当ててみると、理解しないまま超えたものは、消えずに残り、あとで別の形で表に出る、と読めそうです。ナウアの言う、理論を失ったプログラムが動き続けながら（参考：[理解負債とは](comprehension-debt-term.html#cdt-naur)）、変更の求めに応えられなくなることも、同じ形に見えます。後から正せても代価は大きい、という言い方は、合っていないコードに使う一分一分が利息になり、返さないかぎりそれが重なっていく、というカニンガムのたとえと、向きが近いかもしれません。ここでの病理の語は、悪いものの名としてでなく、超えたものが含まれずに切り離されたまま残る形の名として借りています。
+- 前の瞬間の全体は、ある程度は超えられても、含まれなければならない。含まないと、今は自分の昨日を解離し、抑圧する
+- 含みそこなえば、病理になる
+- ある時代の波が歪んだ形で現れると、その形は後に受け継がれる。後の波は前の病理をある程度は正せるが、その代価は大きい
 
-pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退行の像に近いと見ています。そして、このページの負債という語に近いのは、発達の固着ではないか、と見ています（固着と退行は、章「[負債の形は、ほかの所にもあるのか](#cd-three)」で見ました）。
+ここでの病理の語は、悪いものの名としてでなく、超えたものが含まれずに切り離されたまま残る形の名として借ります。
 
-固着を理解負債に当ててみると、理解しないまま先へ進んだ所は、早い段階に止まって残った働きのようなもの、と読めるかもしれません。ふだんは表に出ませんが、変える時や求めが来た時のように圧がかかると、そこへ戻ることになります。負債が積もることを固着に、取り立てが圧のかかった場面で表に出ることを退行に、重ねてみることもできそうです。この重ね方は、このページの読みです。
+### 理解負債と固着に、同じ形はあるのか
+
+表の左はウィルバーの記述、真ん中と右は、ほかの章で見た原典の記述です。三つを一つの行に並べるのは、このページの読みです。
+
+<div class="tablefit ks-stack">
+
+| 項目 | ウィルバー（文化の波） | 理解負債 | 固着（心） |
+|---|---|---|---|
+| 何が残るか | 含まれずに、解離し抑圧された昨日 | 理論を持つ人がいなくなっても、動き続けるプログラム（ナウア。参考：[理解負債とは](comprehension-debt-term.html#cdt-naur)） | 早い段階に止まって残った働き（フロイト） |
+| いつ表に出るか | 🚧 工事中 | 変更の求めに、応えられなくなるとき（ナウア） | 外の大きな困難で、満足に届かないとき。残した所へ戻る（退行。フロイト） |
+| 後から正すと | 正せるが、代価は大きい | 返さないかぎり、合っていないコードに使う一分一分が利息として重なる（カニンガム） | 思い出して扱い直す、骨の折れる仕事になる（徹底操作。フロイト） |
+
+</div>
+
+表から言えること：
+
+- どれも、超えたものは消えずに残り、圧のかかった場面で表に出る、という形に見えます
+- 後から正すことはできても、高くつく、という向きも近く見えます
+- 負債が積もることを固着に、取り立てが圧のかかった場面で表に出ることを退行に、重ねてみることもできそうです。この重ね方は、このページの読みです
+
+### 負債の語に近いのは、固着なのか
+
+pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退行の像に近いと見ています。そして、このページの負債という語に近いのは、発達の固着ではないか、と見ています。固着と退行の原典の文は、章「[負債の形は、ほかの所にもあるのか](#cd-three)」の表にあります。
 
 <details><summary>出典</summary>
 
-出典：Wilber の Kosmos 三部作の第二巻（抜粋のときの仮の題は *Kosmic Karma and Creativity*。本人は、この題が残るかは分からない、と序文に書く）の抜粋 A「An Integral Age at the Leading Edge」（出版社 Shambhala が運営した著者のサイト「Ken Wilber Online」に著者が出した抜粋。2006 年の Wayback の記録で確認。頁番号は無い）。含まないと解離と抑圧になる、は [Part I](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part1.cfm)（「it also must be included, or the present suffers a dissociation and repression of its own yesterday」）。さもなければ病理、は [Part IV の 1 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part4-1.cfm)（「which the succeeding moment must include, on pain of pathology」）。後の波が前の病理を正すが代価が大きい、は [Part II](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part2.cfm)（「subsequent waves can, to some extent, transcend and redress previous pathologies: but at what a cost!」）。Part I・II・IV は、瞬間から瞬間への受け継ぎと、文化の波についての段。[Part III の 2 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part3-2.cfm)は、一人一人が段階を一から上ることに触れ、段階ごとに病理があるので、多くの段階を含む文化ほど病む仕方も多い、と書くが、段階ごとの病理の中身を論じた段ではない。日本語は Claude の訳
+出典：Wilber の Kosmos 三部作の第二巻（抜粋のときの仮の題は *Kosmic Karma and Creativity*。本人は、この題が残るかは分からない、と序文に書く）の抜粋 A「An Integral Age at the Leading Edge」（出版社 Shambhala が運営した著者のサイト「Ken Wilber Online」に著者が出した抜粋。2006 年の Wayback の記録で確認。頁番号は無い）。含まないと解離と抑圧になる、は [Part I](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part1.cfm)（「it also must be included, or the present suffers a dissociation and repression of its own yesterday」）。さもなければ病理、は [Part IV の 1 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part4-1.cfm)（「which the succeeding moment must include, on pain of pathology」）。後の波が前の病理を正すが代価が大きい、は [Part II](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part2.cfm)（「subsequent waves can, to some extent, transcend and redress previous pathologies: but at what a cost!」）。Part I・II・IV は、瞬間から瞬間への受け継ぎと、文化の波についての段。[Part III の 2 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part3-2.cfm)は、一人一人が段階を一から上ることに触れ、段階ごとに病理があるので、多くの段階を含む文化ほど病む仕方も多い、と書くが、段階ごとの病理の中身を論じた段ではない。表のナウア・カニンガム・フロイトの書誌と引いた文は、章「[負債の形は、ほかの所にもあるのか](#cd-three)」と[理解負債とは](comprehension-debt-term.html#cdt-naur)の出典にある。日本語は Claude の訳
 
 </details>
 
