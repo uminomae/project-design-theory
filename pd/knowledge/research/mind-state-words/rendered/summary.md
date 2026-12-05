@@ -259,7 +259,7 @@
 
 <div id="msw-word-comprehension-debt" data-peek-title="「負債」の受け取られ方">
 
-「[理解負債のようなものは、昔からあったのか](comprehension-debt.html)」の表です。
+「[昔から積もった理解負債は、AI で清算されるのか](comprehension-debt.html)」の表です。
 
 <div class="tablefit ks-stack">
 
