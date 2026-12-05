@@ -732,7 +732,9 @@ pjdhiro は、同じ法則なのではないかと思うほど似ていること
 
 前の章で、記号の上に出どころの見えない違和感が湧く、と見ました。その違和感は、どこから来るのでしょうか。
 
-苛立ちや不安が湧くと、人は、それを起こした相手や出来事を探します。夕方に家族のひとことにひどく苛立ち、言い返したあとで何か食べると、苛立ちがすっと引いていることがあります。相手のひとことは、何も変わっていません。苛立ちの出どころは、空腹という体の内側の信号だったようです。体の内側の信号が、誰への何の感じなのかは、その場で読まれ、読み違えられることもあります。
+苛立ちや不安が湧くと、人は、それを起こした相手や出来事を探します。2019 年の論文に、こんな実験があります。大学生の半分は五時間以上食べずに、残りの半分は一時間以内に食事をしてから、研究室に来ました。単調な課題の途中で、画面がパソコンの故障を装って止まります。入ってきた実験者は「何をしたの？　どのキーを押したの？」と尋ね、課題は初めからやり直しだと告げます。実験者の振る舞いは、誰に対しても同じです。それでも、空腹で来た学生は、先に自分の気持ちに目を向ける課題をしていなければ、憎しみのような強い不快をより多く感じ、実験者をより「決めつける人」と評しました（この評し方の結果は、著者たち自身が予備的なものとしています）。先に気持ちに目を向けていた学生では、空腹による差は出ませんでした。
+
+家庭の中でも、同じ向きのことが測られています。107 組の夫婦が三週間、毎晩寝る前に血糖を測り、配偶者に見立てた人形に、その日の腹立ちに応じて針を刺すと、血糖の低い夜ほど、刺す針が多くなりました。違っていたのは相手でなく体の状態で、苛立ちの出どころの一部は、空腹という体の内側の信号だったようです。体の内側の信号が、誰への何の感じなのかは、その場で読まれ、読み違えられることもあります。
 
 その信号が、体と意識のあいだでどう結ばれているのかを、pjdhiro は神経現象学で確かめたいところとして、次の問いを置いています。問いの中の「メタ認知の対象」と「包容」は、前提知識のページ「[発達段階とは](developmental-stages.html#どこまでを包容しているか)」で、段階を分ける軸として使っている語です。何を対象として観られるかと、どこまでを分けずに抱えていられるか、です。
 
@@ -768,7 +770,7 @@ pjdhiro は、同じ法則なのではないかと思うほど似ていること
 
 <!--REF:神経と情動-->
 
-出典：[Seth (2013)](https://doi.org/10.1016/j.tics.2013.09.007) "Interoceptive inference, emotion, and the embodied self", *Trends in Cognitive Sciences* 17:565（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/49586/1/SethInteroceptive.pdf) で本文照合済。内受容感覚の定義（Craig 2002 を引く）と内受容の推論 p.565、予測とのずれで直す箇所 p.566 の Box 1、図 2 p.568）／[Barrett & Simmons (2015)](https://doi.org/10.1038/nrn3950) "Interoceptive predictions in the brain", *Nature Reviews Neuroscience* 16:419（米国国立医学図書館の PMC にある著者稿 [PMC4731102](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/) で本文照合済。誌面の頁番号が無い稿）／[Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1–23（[PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/) の全文で本文照合済。概念で感覚を分類して情動をつくる箇所は「The computational architecture of the brain is a conceptual system plus pattern generators」の節、同じ感覚にいくつもの原因がありうる箇所は脚注 14）／[Khalsa ら (2008)](https://doi.org/10.1111/j.1469-8986.2008.00666.x) "Interoceptive awareness in experienced meditators", *Psychophysiology* 45(4):671（米国国立医学図書館の PMC にある著者稿 [PMC2637372](https://pmc.ncbi.nlm.nih.gov/articles/PMC2637372/) で本文照合済。心拍の検出に群の差が無かったことは要旨と結果の節、成績と難しさの自己評価は結果の節）／[Garfinkel ら (2015)](https://doi.org/10.1016/j.biopsycho.2014.11.004) "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", *Biological Psychology* 104:65（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/52974/1/Garfinkel_-_KnowingYourOwnHeart.pdf)（CC BY-NC-ND 3.0 の公開）で本文照合済。三つの次元の区別 p.65 の要旨）。
+出典：[Seth (2013)](https://doi.org/10.1016/j.tics.2013.09.007) "Interoceptive inference, emotion, and the embodied self", *Trends in Cognitive Sciences* 17:565（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/49586/1/SethInteroceptive.pdf) で本文照合済。内受容感覚の定義（Craig 2002 を引く）と内受容の推論 p.565、予測とのずれで直す箇所 p.566 の Box 1、図 2 p.568）／[MacCormack & Lindquist (2019)](https://doi.org/10.1037/emo0000422) "Feeling hangry? When hunger is conceptualized as emotion", *Emotion* 19(2):301（[著者のサイトに置かれた Online First 版の PDF](https://static1.squarespace.com/static/5b46330c5417fc0e0e8ede63/t/5c9bb953652dea139b99a537/1553709396008/MacCormack%26Lindquist_Emotion_2018.pdf) で本文照合済。Study 3 の方法〔五時間以上の絶食・パソコンの故障を装う場面・実験者の言葉〕と結果〔気持ちに目を向けなかった空腹の組で強い不快が多い。実験者の評し方の結果は予備的とする断り〕。頁は Online First 版のもの）／[Bushman, DeWall, Pond & Hanus (2014)](https://doi.org/10.1073/pnas.1400619111) "Low glucose relates to greater aggression in married couples", *PNAS* 111(17):6254（米国国立医学図書館の PMC にある [PMC4035998](https://pmc.ncbi.nlm.nih.gov/articles/PMC4035998/) で本文照合済。107 組・21 日・夜の血糖と針の数。相関の研究で、著者の結びは低い血糖が一つの要因かもしれない、という控えめなもの）／[Barrett & Simmons (2015)](https://doi.org/10.1038/nrn3950) "Interoceptive predictions in the brain", *Nature Reviews Neuroscience* 16:419（米国国立医学図書館の PMC にある著者稿 [PMC4731102](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/) で本文照合済。誌面の頁番号が無い稿）／[Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1–23（[PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/) の全文で本文照合済。概念で感覚を分類して情動をつくる箇所は「The computational architecture of the brain is a conceptual system plus pattern generators」の節、同じ感覚にいくつもの原因がありうる箇所は脚注 14）／[Khalsa ら (2008)](https://doi.org/10.1111/j.1469-8986.2008.00666.x) "Interoceptive awareness in experienced meditators", *Psychophysiology* 45(4):671（米国国立医学図書館の PMC にある著者稿 [PMC2637372](https://pmc.ncbi.nlm.nih.gov/articles/PMC2637372/) で本文照合済。心拍の検出に群の差が無かったことは要旨と結果の節、成績と難しさの自己評価は結果の節）／[Garfinkel ら (2015)](https://doi.org/10.1016/j.biopsycho.2014.11.004) "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", *Biological Psychology* 104:65（[サセックス大学の機関リポジトリにある誌面の PDF](http://sro.sussex.ac.uk/id/eprint/52974/1/Garfinkel_-_KnowingYourOwnHeart.pdf)（CC BY-NC-ND 3.0 の公開）で本文照合済。三つの次元の区別 p.65 の要旨）。
 
 </details>
 
@@ -1142,6 +1144,10 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 <!--REF:心理学-->
 
+出典：Deborah Layton Blakey (1978) "Affidavit of Deborah Layton Blakey Re the Threat and Possibility of Mass Suicide by Members of the People's Temple"（サンディエゴ州立大学の Jonestown Institute が公開している[書き起こし](https://jonestown.sdsu.edu/?p=18599)で本文照合済。第 1〜3 項と第 8 項）
+
+<!--REF:心理学-->
+
 出典：Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version, revised Dec. 2013（本文照合済。頁は刷りの頁。防衛の総論（逃げる・闘う・固まる反射と心の防衛、意味づけが乱されたときの否認、脅威が大きいほど今の見方を固めること、段階が後になるほど防衛的な動きの必要が減ることは p.9。不適応や病理がどの時期にも起きうることは p.10）、自己保護 p.27、順応 p.34、専門家 pp.39–40、達成者 pp.49–50、多元 pp.53・58–59、戦略家 pp.71–72、構成への気づき pp.84–85、概念との関係が段階で違う p.10、文章完成法 p.10。読んだ写しは、著者のサイト cook-greuter.com が公開していた PDF の、[Wayback Machine による 2021 年 10 月 28 日の保存](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)）／O'Fallon (2020) "[States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf)", *Integral Review* 16(1)（本文照合済。段階を視点として定義する三つの問い p.18、一時的な状態と段階の区別 p.22、各段階の定義 pp.28–29）。
 
 <!--REF:心理学-->
@@ -1158,7 +1164,7 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 ここまでの章で、心には本人に見えない発生源があり、何が脅威に見えるかは発達の段階で変わる、と見ました。このあとは、期待・受容・不安・信仰・理想化・安心と依存・愛着を、論の視点ごとに束ねて、信頼と比べていきます。なぜ比べるのでしょうか。人は、自分の中で、信頼と、信仰や期待のような別の感じを分けられるのでしょうか。
 
-たとえば、自分が誰かを信頼しているかどうかは、自分がいちばんよく分かっていると感じているかもしれません。けれども、うまい儲け話を持ってきた知人を「あの人は信頼できる」と言っていた人が、話が崩れたあとで振り返ると、頼っていたのは相手の人柄でも、儲けそのものでもなかった、と気づくことがあります。退屈や停滞から抜け出し、そこを起点に未来が開けていく、という理想の筋書きのほうでした。本人の中では、それはずっと信頼の感じでした。この筋書きは、このあとの「[理想化と信頼は、どう違うのか](#ldd-idealize)」の章で見る、良い面だけを選んで大きくする動きに近く見えます。
+たとえば、自分が誰かを信頼しているかどうかは、自分がいちばんよく分かっていると感じているかもしれません。米国の宗教団体、人民寺院で財務の担当だったデボラ・レイトン・ブレイキーは、1978 年 6 月、教団を離れた直後に、ガイアナのジョーンズタウンでの集団自殺のおそれを米国政府に訴える宣誓供述書を書きました。その中で、18 歳で入ったのは、人の助けになりたかったから、自分の暮らしに規律と自制を持ち込みたかったからだ、と書いています。指導者のジム・ジョーンズが筋の通らないことを言っても、はじめは、本人は分かったうえで、指導の手段として言っているのだと受け取っていた、とも書いています。けれども、時がたつにつれて、ジョーンズはまったく筋が通らなくなっていったように見えた、と続きます。彼女が頼っていたのは、相手そのものというより、自分が良い方へ読んだ相手の姿だったのかもしれません。この読み方は、このあとの「[理想化と信頼は、どう違うのか](#ldd-idealize)」の章で見る、良い面だけを選んで大きくする動きに近く見えます。
 
 pjdhiro は、信頼という語が混乱する理由を、こう見ています。
 
@@ -1300,7 +1306,9 @@ pjdhiro は、第二部で見たクラインの事例の、愛する面と憎む
 
 <a id="ldd-uncertain"></a>前の章の自己受容の言葉には、「正確には不安は出るが、不安と共にいられる」とありました。不安は、安心の逆なのでしょうか。
 
-何週間も開けずにいた検診の結果の封筒を、いざ開けようと手に取ったとき、不安はいちばん強くなります。開けて中身を読んでしまうと、結果が良くなくても、不安はむしろ引いていることがあります。不安が強まったのは、悪い知らせが来たときではなく、見ないでいたものに向き合い始めたときでした。
+スイスの三つの病院で乳房の生検を受けた 250 人の不安を、四度測った研究があります（2023 年）。針を刺す前、刺したあと、組織の結果を聞く直前、聞いたあとです。250 人の中央値で見ると、不安がいちばん高かったのは、結果を聞く直前で、聞いたあとがいちばん低くなりました。ただし、悪性と告げられた人の不安は、ほとんど下がっていません。
+
+悪い結果が分かったあとを一年追った研究もあります（1992 年）。カナダで、ハンチントン病の発症の前に遺伝子を調べる検査を受けようとした 135 人です。一年後、発症しやすいと告げられた人も、しにくいと告げられた人も、結果を知らないままの人（検査を受けないと決めた人と、結果が出なかった人）より、落ち込みが小さく、幸福感が高くなっていました。著者たちは、結果を知ることは、良くない内容でも分からなさを減らし、先の計画を立てる機会になる、と見ています。不安は、悪い知らせそのものより、まだ分からないものに向き合っているところで強まるように見えます。
 
 先が見えないときの不安をこの読み物のどこで扱うかを考えていたとき、pjdhiro は、こう言っています。
 
@@ -1332,7 +1340,7 @@ Brosschot、Verkuil、Thayer（2018 年）は、ストレスの反応を、い�
 
 <!--REF:神経と情動-->
 
-出典：[Grupe & Nitschke (2013)](https://doi.org/10.1038/nrn3524) "Uncertainty and anticipation in anxiety: an integrated neurobiological and psychological perspective", *Nature Reviews Neuroscience* 14(7):488（[PMC の著者稿で本文照合済。要旨と導入](https://pmc.ncbi.nlm.nih.gov/articles/PMC4276319/)の不確かさと備えの段）／[Brosschot, Verkuil & Thayer (2018)](https://doi.org/10.3390/ijerph15030464) "Generalized Unsafety Theory of Stress: Unsafe Environments and Conditions, and the Default Stress Response", *International Journal of Environmental Research and Public Health* 15(3):464（論文番号。[PMC の公開版](https://pmc.ncbi.nlm.nih.gov/articles/PMC5877009/)で本文照合済。要旨・1.2 節・3 節）／[Yu & Dayan (2005)](https://doi.org/10.1016/j.neuron.2005.04.026) "Uncertainty, neuromodulation, and attention", *Neuron* 46(4):681（[著者のサイトの PDF](https://web.archive.org/web/20051024185924/http://www.gatsby.ucl.ac.uk:80/~dayan/papers/yud2005.pdf) で本文照合済。p.681 の要旨と導入）／[Lutz, McFarlin, Perlman, Salomons & Davidson (2013)](https://doi.org/10.1016/j.neuroimage.2012.09.030) "Altered anterior insula activation during anticipation and experience of painful stimuli in expert meditators", *NeuroImage* 64:538（[PMC の著者稿で本文照合済。要旨と方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC3787201/)）。
+出典：[Grupe & Nitschke (2013)](https://doi.org/10.1038/nrn3524) "Uncertainty and anticipation in anxiety: an integrated neurobiological and psychological perspective", *Nature Reviews Neuroscience* 14(7):488（[PMC の著者稿で本文照合済。要旨と導入](https://pmc.ncbi.nlm.nih.gov/articles/PMC4276319/)の不確かさと備えの段）／[Brosschot, Verkuil & Thayer (2018)](https://doi.org/10.3390/ijerph15030464) "Generalized Unsafety Theory of Stress: Unsafe Environments and Conditions, and the Default Stress Response", *International Journal of Environmental Research and Public Health* 15(3):464（論文番号。[PMC の公開版](https://pmc.ncbi.nlm.nih.gov/articles/PMC5877009/)で本文照合済。要旨・1.2 節・3 節）／[Yu & Dayan (2005)](https://doi.org/10.1016/j.neuron.2005.04.026) "Uncertainty, neuromodulation, and attention", *Neuron* 46(4):681（[著者のサイトの PDF](https://web.archive.org/web/20051024185924/http://www.gatsby.ucl.ac.uk:80/~dayan/papers/yud2005.pdf) で本文照合済。p.681 の要旨と導入）／[Lutz, McFarlin, Perlman, Salomons & Davidson (2013)](https://doi.org/10.1016/j.neuroimage.2012.09.030) "Altered anterior insula activation during anticipation and experience of painful stimuli in expert meditators", *NeuroImage* 64:538（[PMC の著者稿で本文照合済。要旨と方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC3787201/)）。／[Machacek ら (2023)](https://doi.org/10.1007/s00404-023-07058-w) "Impact of a brochure and empathetic physician communication on patients' perception of breast biopsies", *Archives of Gynecology and Obstetrics* 308:1611（[Springer のオープンアクセスの頁](https://link.springer.com/article/10.1007/s00404-023-07058-w)で本文照合済。状態不安〔STAI-S〕を測った四つの時点と、表 3 の中央値〔全体 44.5・38.0・46.5・36.0、悪性の 101 人は結果を聞く直前 54.0・聞いたあと 52.0〕）／[Wiggins ら (1992)](https://doi.org/10.1056/NEJM199211123272001) "The psychological consequences of predictive testing for Huntington's disease", *New England Journal of Medicine* 327(20):1401（[NEJM の頁](https://www.nejm.org/doi/full/10.1056/NEJM199211123272001)で本文照合済。三つの組〔37・58・40 人〕、12 か月の時点の抑うつと幸福感の比べ、考察の節。結果を知らない組は自分で選んだ人たちで、くじで分けた比べではないと著者が断っている）
 
 </details>
 
