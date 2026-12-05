@@ -82,7 +82,9 @@ export function createExampleEvents(sectors, { milestones, revisiting }) {
       const a = anchors[next - 1], b = anchors[next];
       const progress = (mid - a.age) / (b.age - a.age);
       // 35〜38歳に限って以前の区画を巡る描写はそのまま。前後は滑らかにつなぐ。
-      const room = mid < revisiting.from ? smooth((revisiting.from - mid) / 1.25) : smooth((mid - revisiting.to) / 1.25);
+      // 先の見方に触れる点は、言葉を持つ前の幼い時期には少なく、学童期にかけて増やす。
+      const childhood = smooth(mid / 10);
+      const room = childhood * (mid < revisiting.from ? smooth((revisiting.from - mid) / 1.25) : smooth((mid - revisiting.to) / 1.25));
       recurrence = ordinaryViews(weights, anchors, next, progress, mid, room);
       available = b.index + 1;
     }
