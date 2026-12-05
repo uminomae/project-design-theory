@@ -19,8 +19,7 @@ Falling の説明は、次の文から取り、言い換えない。
 
 | 章 | ページ |
 |---|---|
-| 定義を読む | HOME の Falling の節（`../index.html#direction`）・概論の三つの視点の段（`susumekata.html#三つの視点と二つの順番`） |
-| 図で見る | 能動・受動と Falling を、発達の円に置く（試し）（`self-stage-circle.html`）・発達段階とは（`developmental-stages.html`） |
+| 定義 | 定義の一文（言い方は概論の三つの視点の段から取る。概論・HOME へはこのページから張らず、向こうからこのページへ張る）と、それを図で示した「能動・受動と Falling を、発達の円に置く（試し）」（`self-stage-circle.html`）だけを置く（pjdhiro 2026-12-05） |
 | 駆動源として読む | Love駆動開発と呼びたいもの β（`love-driven-dev.html`）・Love と駆動源を見るページ（`shelf-love.html`） |
 | AI に読ませるとき | Claude から LLM への申し送り（`reading-directions.html`） |
 
