@@ -65,7 +65,7 @@ def entry(m, data):
     else:
         out.append(f'<p class="mc-origin">{_e(o["note"])}</p>')
     if m.get("terms"):
-        out.append(f'<p class="mc-terms"><span class="mc-label">{src}の呼び名と分け方</span>{_e(m["terms"])}</p>')
+        out.append(f'<p class="mc-h">{src}の呼び名と分け方</p>\n<p class="mc-terms">{_e(m["terms"])}</p>')
     out.append(_list(f"{src}が書く、合う場と条件", m["conditions"]))
     out.append(_list(f"{src}が書く利点", m["benefits"]))
     out.append(_list(f"{src}が書く限り", m["limits"]))

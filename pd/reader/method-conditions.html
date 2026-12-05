@@ -76,34 +76,6 @@
       ]
     }
     </script>
-    <style>
-    /* プロジェクト手法の適用条件（#245）。一件ずつの枠を積む。表にせず、どの幅でも横に送らない（stance 2-7） */
-    .mc-tools { margin: 1.2em 0 1.6em; display: grid; gap: .55em; }
-    .mc-tools__row { display: flex; flex-wrap: wrap; gap: .4em; align-items: center; }
-    .mc-tools__label { font-size: .82em; color: var(--mute); margin-right: .3em; min-width: 3.2em; }
-    .mc-tools button, .mc-tools select { font: inherit; font-size: .84em; padding: .28em .75em; border-radius: 999px;
-      border: 1px solid var(--glass-border-soft); background: var(--glass-bg-faint); color: var(--ink); cursor: pointer; }
-    .mc-tools select { border-radius: 6px; }
-    .mc-tools button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
-    .mc-tools__count { font-size: .82em; color: var(--mute); margin-left: .4em; }
-    .mc-entry { border: 1px solid var(--glass-border-soft); border-radius: 10px; padding: 1em 1.1em .7em; margin: 0 0 1.2em;
-      background: var(--glass-bg-faint); overflow-wrap: anywhere; }
-    .mc-entry[hidden] { display: none; }
-    .mc-name { margin: 0 0 .35em; font-size: 1.12em; }
-    .mc-en { display: inline-block; font-size: .72em; font-weight: 400; color: var(--mute); }
-    .mc-origin, .mc-terms { margin: .3em 0 .6em; font-size: .93em; }
-    .mc-label { display: inline-block; font-size: .78em; color: var(--mute); margin-right: .5em; }
-    .mc-h { margin: .8em 0 .25em; font-size: .86em; font-weight: 500; color: var(--navy); }
-    .mc-list { margin: 0 0 .3em; padding-left: 1.2em; }
-    .mc-list li { margin: .2em 0; font-size: .93em; }
-    .mc-page { font-size: .86em; color: var(--mute); }
-    .mc-role { display: inline-block; font-size: .78em; padding: 0 .5em; margin-right: .45em; border-radius: 4px;
-      border: 1px solid var(--glass-border-soft); color: var(--mid); }
-    .mc-empty { margin: .1em 0 .4em; font-size: .9em; }
-    .mc-group { margin: .7em 0 .2em; font-size: .78em; color: var(--mute); }
-    .mc-src { font-size: .86em; }
-    .peek .mc-group, .peek .mc-src { display: block; }
-    </style>
 </head>
 <body class="reader-flow">
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
@@ -157,7 +129,8 @@
 <article class="mc-entry" id="md-cpm" data-peek-title="CPM（クリティカルパス法）" data-year="1959" data-group="plan" data-kind="method">
 <h3 class="mc-name">CPM（クリティカルパス法） <span class="mc-en">Critical Path Method</span></h3>
 <p class="mc-origin">原典：ケリーとウォーカー、1959 年（<a href="https://doi.org/10.1145/1460299.1460318">Kelley and Walker (1959)</a>）。デュポンで 1956 年の終わりに始めた調べから生まれた、と書きます（p.160）。</p>
-<p class="mc-terms"><span class="mc-label">原典の呼び名と分け方</span>計画（planning：何をどの順で）と日程（scheduling：いつ・いくらで）を分けます（p.161）。余裕の無い作業の列を critical path と呼びます（p.163）。</p>
+<p class="mc-h">原典の呼び名と分け方</p>
+<p class="mc-terms">計画（planning：何をどの順で）と日程（scheduling：いつ・いくらで）を分けます（p.161）。余裕の無い作業の列を critical path と呼びます（p.163）。</p>
 <p class="mc-h">原典が書く、合う場と条件</p>
 <ul class="mc-list">
 <li>大きな技術のプロジェクトで、多くの部門の活動を一つの目的へ合わせることを、経営の大きな問題として扱います。<span class="mc-page">（p.160）</span></li>
@@ -184,7 +157,8 @@
 <article class="mc-entry" id="md-royce" data-peek-title="大きなソフトウェアの開発の管理（ロイス）" data-year="1970" data-group="plan" data-kind="method">
 <h3 class="mc-name">大きなソフトウェアの開発の管理（ロイス）</h3>
 <p class="mc-origin">原典：ロイス、1970 年（<a href="https://web.archive.org/web/20250531211246/https://dl.acm.org/doi/pdf/10.5555/41765.41801">Royce (1970)</a>）。ウォーターフォールの元と言われる論文ですが、本文にその語はありません。</p>
-<p class="mc-terms"><span class="mc-label">原典の呼び名と分け方</span>要件から運用まで段を並べる図を示し、そのうえで五つの手立てを足します（pp.329–335）。文書の求めを容赦なく守らせることを、管理の第一の決まりとします（p.332）。</p>
+<p class="mc-h">原典の呼び名と分け方</p>
+<p class="mc-terms">要件から運用まで段を並べる図を示し、そのうえで五つの手立てを足します（pp.329–335）。文書の求めを容赦なく守らせることを、管理の第一の決まりとします（p.332）。</p>
 <p class="mc-h">原典が書く、合う場と条件</p>
 <ul class="mc-list">
 <li>分析とコードを書く二つの段だけで足りるのは、仕事が十分に小さく、作った人がそのまま使うときだ、と書きます。大きなシステムには段を足します。<span class="mc-page">（p.328）</span></li>
@@ -337,7 +311,8 @@
 <article class="mc-entry" id="md-kanban" data-peek-title="カンバン（ソフトウェア開発）" data-year="2013" data-group="iterate" data-kind="method">
 <h3 class="mc-name">カンバン（ソフトウェア開発） <span class="mc-en">Kanban</span></h3>
 <p class="mc-origin">提唱の論文は置かず、カンバンを調べた三つの総説で示します。</p>
-<p class="mc-terms"><span class="mc-label">論文の呼び名と分け方</span>総説は、見える化・WIP（作業中の量）の上限・流れを測る、の三つを原則として挙げます（アルバイクとミラー、p.29）。</p>
+<p class="mc-h">論文の呼び名と分け方</p>
+<p class="mc-terms">総説は、見える化・WIP（作業中の量）の上限・流れを測る、の三つを原則として挙げます（アルバイクとミラー、p.29）。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
 <li>今の工程をそのまま見える化してから少しずつ変えるのがよく、カンバンは置き換えでなく変化の道具だ、とします。WIP の上限は、上流・下流の人と経営の合意で決めます。<span class="mc-page">（アルバイクとミラー、pp.24–27）</span></li>
@@ -399,7 +374,8 @@
 <article class="mc-entry" id="md-homeground" data-peek-title="合う場（ホームグラウンド）で選ぶ" data-year="2002" data-group="select" data-kind="frame">
 <h3 class="mc-name">合う場（ホームグラウンド）で選ぶ <span class="mc-en">home ground</span></h3>
 <p class="mc-origin">原典：ベーム、2002 年（<a href="https://doi.org/10.1109/2.976920">Boehm (2002)</a>）。</p>
-<p class="mc-terms"><span class="mc-label">原典の呼び名と分け方</span>どの進め方にも、そのプロジェクトの性質に合う「home ground」（本拠地）がある、と書きます（p.64）。表 1 は、アジャイルの場と計画駆動の場を、開発者・顧客・要求・アーキテクチャ・作り直し・規模・主な目的の七つの行で並べます（p.68）。</p>
+<p class="mc-h">原典の呼び名と分け方</p>
+<p class="mc-terms">どの進め方にも、そのプロジェクトの性質に合う「home ground」（本拠地）がある、と書きます（p.64）。表 1 は、アジャイルの場と計画駆動の場を、開発者・顧客・要求・アーキテクチャ・作り直し・規模・主な目的の七つの行で並べます（p.68）。</p>
 <p class="mc-h">原典が書く、合う場と条件</p>
 <ul class="mc-list">
 <li>開発者の行は、アジャイルが「Agile, knowledgeable, collocated, and collaborative」、計画駆動が「Plan-oriented; adequate skills; access to external knowledge」です。<span class="mc-page">（p.68）</span></li>
@@ -426,7 +402,8 @@
 <article class="mc-entry" id="md-cynefin" data-peek-title="カネヴィン（状況の領域で見立てる）" data-year="2003" data-group="select" data-kind="frame">
 <h3 class="mc-name">カネヴィン（状況の領域で見立てる） <span class="mc-en">Cynefin</span></h3>
 <p class="mc-origin">原典：カーツとスノーデン、2003 年（<a href="https://doi.org/10.1147/sj.423.0462">Kurtz and Snowden (2003)</a>）。</p>
-<p class="mc-terms"><span class="mc-label">原典の呼び名と分け方</span>状況を、因果の分かり方の違う領域と、真ん中の無秩序に分けます。</p>
+<p class="mc-h">原典の呼び名と分け方</p>
+<p class="mc-terms">状況を、因果の分かり方の違う領域と、真ん中の無秩序に分けます。</p>
 <p class="mc-h">原典が書く、合う場と条件</p>
 <ul class="mc-list">
 <li>因果が分かっている領域では、決まった手順が欠かせない、と書きます。<span class="mc-page">（p.468）</span></li>
@@ -473,7 +450,8 @@
 <article class="mc-entry" id="md-hybrid" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）" data-year="2017" data-group="select" data-kind="mix">
 <h3 class="mc-name">ハイブリッド（従来型とアジャイルの組み合わせ） <span class="mc-en">Hybrid development approaches</span></h3>
 <p class="mc-origin">一つの提唱の論文を持たない実態の名として、組み合わせの実態を調べた論文で示します。</p>
-<p class="mc-terms"><span class="mc-label">論文の呼び名と分け方</span>総説は、Water-Scrum-Fall・Waterfall-Agile・ハイブリッド V モデル・Agile-Stage-Gate の四つの組み方を整理します（ライフとシュレーゲル、pp.49–54）。</p>
+<p class="mc-h">論文の呼び名と分け方</p>
+<p class="mc-terms">総説は、Water-Scrum-Fall・Waterfall-Agile・ハイブリッド V モデル・Agile-Stage-Gate の四つの組み方を整理します（ライフとシュレーゲル、pp.49–54）。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
 <li>多くの組み合わせは、伝統的な工程モデルを枠にして、細かいアジャイルの実践を差し込む形でした。83.9% が、組み合わせは経験と過去のプロジェクトからの学びで生まれた、と答えています。<span class="mc-page">（クールマンたち 2017、p.30・p.36）</span></li>
