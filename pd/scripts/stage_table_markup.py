@@ -140,7 +140,7 @@ FEATURES_URL = "mind-state-words.html#stage-features"
 
 TXT = {
     "ja": {"stage": "段階", "notes": "詳しく — {title}の表について", "page": "「[{t}]({p}.html)」の表です。",
-           "features": '段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安とおそれ・防衛・組織）は、'
+           "features": '段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、'
                        '「<a href="{u}" data-peek-remote>段階の特徴</a>」の表にまとめています。'},
     "en": {"stage": "Stage", "notes": "More — about the table of {title}", "page": "The table on [{t}]({p}.html).",
            "features": None},
@@ -159,19 +159,47 @@ def _stage_label(row, st, lang):
 
 
 def word_table_md(wid, data):
-    """言葉の表（三列）。行ごとに、根拠にした原典の記述と推測を一対にする"""
-    w = {x["id"]: x for x in data["words"]}[wid]
+    """言葉の表。行ごとに、根拠にした原典の記述と推測を一対にする（三列）。
+    basis_ref のある表は、根拠を別の言葉の表の同じ行に任せ、二列にする（2026-12-05・pjdhiro・概論の転の表）。"""
+    return word_block(wid, data)[1]
+
+
+def word_block(wid, data):
+    """(表の前の文, 表, 表の後の文) を返す"""
+    words = {x["id"]: x for x in data["words"]}
+    w = words[wid]
     lang = w["lang"]
     stages = {s["id"]: s for s in data["stages"]}
     readings = {r["id"]: r for r in data["readings"]}
-    lines = [_row([TXT[lang]["stage"], w["heads"]["basis"], w["heads"]["reading"]]), "|---|---|---|"]
+    ref = w.get("basis_ref")
+    ref_basis = {}
+    if ref:
+        ref_basis = {row["stage"]: set(readings[row["reading"]]["basis"]["items"]) for row in words[ref]["rows"]}
+        lines = [_row([TXT[lang]["stage"], w["heads"]["reading"]]), "|---|---|"]
+    else:
+        lines = [_row([TXT[lang]["stage"], w["heads"]["basis"], w["heads"]["reading"]]), "|---|---|---|"]
+    extra = []
     for row in w["rows"]:
         r = readings[row["reading"]]
         if r["word"] != wid or r["stage"] != row["stage"]:
             raise ValueError(f"reading {r['id']} は {wid} の {row['stage']} の行のものではない")
-        lines.append(_row([_stage_label(row, stages[row["stage"]], lang),
-                           basis_cell(r["basis"]["items"], data, lang), r["text"]]))
-    return "\n".join(lines)
+        label = _stage_label(row, stages[row["stage"]], lang)
+        ids = r["basis"]["items"]
+        if ref:
+            lines.append(_row([label, r["text"]]))
+            if not set(ids) <= ref_basis.get(row["stage"], set()):
+                # 根拠の表の同じ行に無い記述から推した行は、根拠を表の下に書き出す
+                extra.append(f"- {label}：{basis_cell(ids, data, lang)}")
+        else:
+            lines.append(_row([label, basis_cell(ids, data, lang), r["text"]]))
+    lead = ""
+    if ref:
+        rw = words[ref]
+        lead = (f'根拠は、「<a href="mind-state-words.html#msw-word-{ref}" data-peek-remote>{rw["title"]}</a>」'
+                "の表の、同じ段階の行の記述です。")
+        if extra:
+            extra = ["次の段階の行は、その表の同じ行と違う記述も根拠にしています。", ""] + extra
+    return lead, "\n".join(lines), "\n".join(extra)
 
 
 def _notes(w):
@@ -185,7 +213,10 @@ def _notes(w):
 def word_md(wid, data):
     """各ページ：表を開いて置き、特記事項はすぐ下の畳みに置く"""
     w = {x["id"]: x for x in data["words"]}[wid]
-    out = ['<div class="tablefit ks-stack">', "", word_table_md(wid, data), "", "</div>", ""]
+    lead, table, extra = word_block(wid, data)
+    out = ([lead, ""] if lead else []) + ['<div class="tablefit ks-stack">', "", table, "", "</div>", ""]
+    if extra:
+        out += [extra, ""]
     notes = _notes(w)
     if notes:
         out += [f"<details><summary>{TXT[w['lang']]['notes'].format(title=w['title'])}</summary>", ""]
@@ -197,7 +228,7 @@ def word_md(wid, data):
 
 ASPECTS = [("other", "自分と他人", "Self and others"), ("emotion", "感情", "Feelings"),
            ("time", "先の時間", "Time"), ("rules", "規則や正しさ", "Rules and rightness"),
-           ("control", "統制と不確かさ", "Control and uncertainty"), ("fear", "不安とおそれ", "Anxiety and fear"),
+           ("control", "統制と不確かさ", "Control and uncertainty"), ("fear", "不安・おそれ", "Anxiety and fear"),
            ("defense", "防衛", "Defenses"), ("org", "組織", "Organizations")]
 
 
@@ -274,8 +305,11 @@ def summary_md(data):
             continue  # 英語版の表は、日本語のまとめに出さない
         out += [f"<details><summary>{w['title']}</summary>", "",
                 f'<div id="msw-word-{w["id"]}" data-peek-title="{w["title"]}">', "",
-                TXT["ja"]["page"].format(t=_page_title(w["page"]), p=w["page"]), "",
-                '<div class="tablefit ks-stack">', "", word_table_md(w["id"], data), "", "</div>", ""]
+                TXT["ja"]["page"].format(t=_page_title(w["page"]), p=w["page"]), ""]
+        lead, table, extra = word_block(w["id"], data)
+        out += ([lead, ""] if lead else []) + ['<div class="tablefit ks-stack">', "", table, "", "</div>", ""]
+        if extra:
+            out += [extra, ""]
         for n in _notes(w):
             out += [n, ""]
         out += ["</div>", "", "</details>", ""]

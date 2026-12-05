@@ -23,6 +23,6 @@
 
 段階の上下は、優劣ではありません（「[発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。表は、人を判定するためのものでもありません。
 
-段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安とおそれ・防衛・組織）は、「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。
+段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。
 
 </details>
