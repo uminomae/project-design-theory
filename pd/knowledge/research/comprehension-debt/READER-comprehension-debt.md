@@ -56,6 +56,10 @@
 
 ### 語を使った人たちは、新しい差と見ていたか
 
+どの言い方でも、差そのものは前からあり、AI で変わったのは規模や速さだ、と読めます。
+
+<details><summary>詳しく — 語を使った三人の言い方</summary>
+
 昔からあったのか、という問いには、語を使った人たち自身が手がかりを書いています。
 
 <div class="tablefit ks-stack">
@@ -68,7 +72,7 @@
 
 </div>
 
-どの言い方でも、差そのものは前からあり、AI で変わったのは規模や速さだ、と読めます。
+</details>
 
 ### このページは、どこまで当てるのか
 
@@ -145,11 +149,15 @@
 
 王は、テウトが好意から、文字の力の反対を言った、と答えています。原文では、同じ薬の語が二度出ます。
 
-<a id="cd-both"></a>パルマコンの語は、もともと、効くものと害になるものの両方を指します。リデルとスコットの古代ギリシア語の辞書は、この語の第一の意味を、癒すものであれ害するものであれ、薬、と書いています。ホメロスの『オデュッセイア』には、良いものも多く、ひどいものも多い薬、という句があり（4.230）、辞書は、病より強すぎる薬、つまり病より悪い治し方、という言い方も挙げています（ソポクレスの断片）。そう読むと、王が言い直したのは、文字が薬か毒かではなく、文字がどちらの向きに効くか、だったと読めそうです。英訳の特効薬や霊薬は、片方の向きだけを訳しています。
+<a id="cd-both"></a><details><summary>詳しく — パルマコンの語は、効くものと害になるものの両方を指す</summary>
+
+パルマコンの語は、もともと、効くものと害になるものの両方を指します。リデルとスコットの古代ギリシア語の辞書は、この語の第一の意味を、癒すものであれ害するものであれ、薬、と書いています。ホメロスの『オデュッセイア』には、良いものも多く、ひどいものも多い薬、という句があり（4.230）、辞書は、病より強すぎる薬、つまり病より悪い治し方、という言い方も挙げています（ソポクレスの断片）。そう読むと、王が言い直したのは、文字が薬か毒かではなく、文字がどちらの向きに効くか、だったと読めそうです。英訳の特効薬や霊薬は、片方の向きだけを訳しています。
+
+</details>
 
 王の言葉を、AI の時代に当ててみます。pjdhiro は、構造は何も変わっていない、と見ています。変わったのは、文字の書き手が人から AI になったことだけだ、というのです。AI は、記憶だけでなく、推論や思考の薬のようにも見えます。けれども、技術を生む力と、それが使う人に益か害かを判じる力は別だ、という王の前置きはそのまま残ります。王が言った薬と毒の両面も、変わっていない、と pjdhiro は見ています。
 
-同じ AI が、理解負債を積もらせる向きにも、それを清算する向きにも効く、と言えそうです。第一章の[矛と盾](#cd-hoko)の形です。王が言った知恵の見かけは、常識として取り繕われた誤解にも近く見えます。文字の時代から積もってきた知恵の見かけも、清算の向こうにあるのかもしれません。どちらに効くかは、道具の側だけでなく、使い方と使う人の側でも決まるのかもしれません。この読みは、このページのものです。
+同じ AI が、理解負債を積もらせる向きにも、それを清算する向きにも効く、と言えそうです。章「AI で加速する、という話から」の[矛と盾](#cd-hoko)の形です。王が言った知恵の見かけは、常識として取り繕われた誤解にも近く見えます。文字の時代から積もってきた知恵の見かけも、清算の向こうにあるのかもしれません。どちらに効くかは、道具の側だけでなく、使い方と使う人の側でも決まるのかもしれません。この読みは、このページのものです。
 
 <details><summary>出典</summary>
 
@@ -207,9 +215,13 @@
 
 <figure class="glow-card reader-figure"><svg viewBox="0 0 360 310" xmlns="http://www.w3.org/2000/svg" role="img" style="max-width:26rem;margin:0 auto" aria-label="借りた側の損益の図。横軸は満期の会社の価値 V、縦軸は値段を差し引いた損益で、横軸の高さが損益ゼロ。B に目盛りがある。点線は、床が無いときの V − B で、V が小さいほど、どこまでも下がる。実線は、プットを買って持つ借りた側で、V が B 以下では、払った値段の分だけ下で平らになり、それより下がらない。V が B を超えると、超えた分だけ上がる。左下の斜線の三角は、床のおかげで、足りない分まで追加で払わずに済む分。右上の色の付いた三角は、梃子の面で、上に開いたところ。左の、損益ゼロと平らな線のあいだの幅が、床の値段。"><defs><pattern id="cd-floor-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="var(--mid)" stroke-width="1.2"/></pattern><marker id="cd-lev-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><polygon points="70,160 140,160 70,230" fill="url(#cd-floor-hatch)" fill-opacity="0.8"/><polygon points="180,140 280,40 280,140" fill="var(--coral)" fill-opacity="0.22"/><g fill="none" stroke="var(--mid)" stroke-width="1"><line x1="40" y1="140" x2="320" y2="140" marker-end="url(#cd-lev-arrow)"/><line x1="40" y1="250" x2="40" y2="22" marker-end="url(#cd-lev-arrow)"/></g><line x1="160" y1="136" x2="160" y2="144" stroke="var(--mid)" stroke-width="1"/><line x1="70" y1="230" x2="280" y2="20" stroke="var(--ink)" stroke-width="1.2" stroke-dasharray="4 3"/><polyline points="40,160 160,160 280,40" fill="none" stroke="var(--coral)" stroke-width="3"/><line x1="52" y1="140" x2="52" y2="160" stroke="var(--ink)" stroke-width="1.2" marker-start="url(#cd-lev-arrow)" marker-end="url(#cd-lev-arrow)"/><circle cx="180" cy="140" r="3.5" fill="var(--ink)"/><g font-size="12" fill="var(--mid)"><text x="44" y="20">損益</text><text x="318" y="156" text-anchor="end">V</text><text x="155" y="132" text-anchor="end">B</text><text x="34" y="144" text-anchor="end">0</text></g><g font-size="12" fill="var(--ink)"><text x="58" y="122">床の値段</text><text x="112" y="200">追加で払わずに済む分</text><text x="196" y="56" text-anchor="end" fill="var(--coral)">梃子の面</text><text x="196" y="70" text-anchor="end" fill="var(--coral)">上は開いている</text><text x="196" y="232">返す面：B を下回れば</text><text x="196" y="246">持ち分を全部失う</text></g><g font-size="12" fill="var(--ink)"><line x1="16" y1="270" x2="40" y2="270" stroke="var(--ink)" stroke-width="1.2" stroke-dasharray="4 3"/><text x="48" y="274">床が無いとき（会社を持ち、B を返す義務だけ）</text><line x1="16" y1="292" x2="40" y2="292" stroke="var(--coral)" stroke-width="3"/><text x="48" y="296">借りた側（床のある取り分）</text></g></svg><figcaption>値段を差し引いた、満期の損益。値段の大きさは、形を見せるための仮のもの</figcaption></figure>
 
+<details><summary>詳しく — 時間で見ると</summary>
+
 時間でも見てみます。マートンの約束では、払うか会社を渡すかは、満期の日に一度だけ決まります。満期までは、返すことを後に回して進むあいだで、会社の価値はじわじわ動きます。決着は、満期の一点で一気に来ます。理解負債に、決まった返す日があるわけではありません。ここで借りたいのは、先へ進めることと、負担が見えることのあいだに、時間の差がありうる、というところです。
 
 <figure class="glow-card reader-figure"><svg viewBox="0 0 360 262" xmlns="http://www.w3.org/2000/svg" role="img" style="max-width:26rem;margin:0 auto" aria-label="横軸に時間、縦軸に会社の価値 V を取った図。約束の額 B の高さに横の点線がある。今から満期 T までは色の付いた帯で、返すことを後に回し、梃子を効かせて進むあいだ。このあいだ、会社の価値はじわじわ上がり下がりする。満期 T に縦の線があり、決着が一気に来る。二つの道筋が同じ所から出て、一つは満期に B を上回って終わり、返して残りを受け取る。もう一つは B を下回って終わり、会社を全部渡す。"><defs><marker id="cd-time-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><rect x="40" y="30" width="190" height="180" fill="var(--navy)" fill-opacity="0.08"/><g fill="none" stroke="var(--mid)" stroke-width="1"><line x1="40" y1="210" x2="350" y2="210" marker-end="url(#cd-time-arrow)"/><line x1="40" y1="210" x2="40" y2="22" marker-end="url(#cd-time-arrow)"/></g><line x1="40" y1="130" x2="236" y2="130" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><line x1="230" y1="30" x2="230" y2="210" stroke="var(--ink)" stroke-width="2"/><polyline points="40,112 60,104 78,116 96,96 114,104 132,86 150,98 168,80 186,90 204,72 218,78 230,66" fill="none" stroke="var(--coral)" stroke-width="2.4"/><polyline points="40,112 58,122 76,110 94,128 112,120 130,142 148,134 166,156 184,148 202,170 216,164 230,182" fill="none" stroke="var(--navy)" stroke-width="2.4"/><circle cx="230" cy="66" r="4" fill="var(--coral)"/><circle cx="230" cy="182" r="4" fill="var(--navy)"/><g font-size="12" fill="var(--mid)"><text x="44" y="20">会社の価値 V</text><text x="34" y="134" text-anchor="end">B</text><text x="348" y="226" text-anchor="end">時間</text><text x="40" y="226" text-anchor="middle">今</text><text x="230" y="226" text-anchor="middle">満期 T</text></g><g font-size="12" fill="var(--ink)"><text x="135" y="46" text-anchor="middle">返すことを後に回し、</text><text x="135" y="60" text-anchor="middle">梃子を効かせて進むあいだ</text><text x="135" y="200" text-anchor="middle" fill="var(--mid)">会社の価値はじわじわ動く</text><text x="238" y="46">決着が一気に来る</text><text x="240" y="70" fill="var(--coral)">上回れば、返して</text><text x="240" y="84" fill="var(--coral)">残りを受け取る</text><text x="240" y="178" fill="var(--navy)">下回れば、</text><text x="240" y="192" fill="var(--navy)">会社を全部渡す</text></g><g font-size="11.5" fill="var(--mid)"><text x="16" y="250">道筋は、形を見せるための仮のもの</text></g></svg><figcaption>満期までは返さずに進み、払うか渡すかは満期の一点で決まる</figcaption></figure>
+
+</details>
 
 ### 誰から借りているのか
 
@@ -258,9 +270,9 @@ pjdhiro は、理解しないまま出したソフトウェアのセキュリテ
 
 名が似ていることは、同じ形の証にはなりません。名は、借金のたとえから技術的負債へ、技術的負債から経営の側の二つの名へ、なぞらえて渡ってきたからです。
 
-<figure class="glow-card reader-figure"><svg viewBox="0 0 360 270" xmlns="http://www.w3.org/2000/svg" role="img" style="max-width:24rem;margin:0 auto" aria-label="負債の名の渡り方の図。上に「借金のたとえ」、その下に矢印で「技術的負債」（カニンガム 1992）。技術的負債から、左下の「マネジメントの負債」（ホロウィッツ 2012）と右下の「組織の負債」（ブランク 2015）へ、なぞらえる矢印が出る。下の二つのあいだは点線で、別の人が別に付けた名で、ブランクの本文はホロウィッツに触れていない。"><defs><marker id="cd-name-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><g fill="none" stroke="var(--ink)" stroke-width="1.2"><rect x="110" y="10" width="140" height="36" rx="6"/><rect x="110" y="84" width="140" height="44" rx="6" stroke="var(--coral)" stroke-width="2"/><rect x="10" y="172" width="160" height="44" rx="6" stroke="var(--navy)"/><rect x="190" y="172" width="160" height="44" rx="6" stroke="var(--navy)"/></g><g fill="none" stroke="var(--mid)" stroke-width="1.2"><line x1="180" y1="46" x2="180" y2="80" marker-end="url(#cd-name-arrow)"/><line x1="160" y1="128" x2="100" y2="168" marker-end="url(#cd-name-arrow)"/><line x1="200" y1="128" x2="260" y2="168" marker-end="url(#cd-name-arrow)"/><line x1="170" y1="194" x2="190" y2="194" stroke-dasharray="3 3"/></g><g font-size="13" fill="var(--ink)" text-anchor="middle"><text x="180" y="33">借金のたとえ</text><text x="180" y="104" fill="var(--coral)">技術的負債</text><text x="90" y="192">マネジメントの負債</text><text x="270" y="192">組織の負債</text></g><g font-size="11.5" fill="var(--mid)" text-anchor="middle"><text x="180" y="120">カニンガム 1992</text><text x="90" y="208">ホロウィッツ 2012</text><text x="270" y="208">ブランク 2015</text><text x="188" y="68" text-anchor="start">たとえで語る</text><text x="300" y="150">になぞらえる</text><text x="60" y="150">になぞらえる</text><text x="180" y="244">下の二つは、別の人が別に付けた名。</text><text x="180" y="260">ブランクの本文は、ホロウィッツに触れていない</text></g></svg><figcaption>原典で言える、名の渡り方の向き</figcaption></figure>
-
 <details><summary>詳しく — 名の渡り方と、原典で言える所</summary>
+
+<figure class="glow-card reader-figure"><svg viewBox="0 0 360 270" xmlns="http://www.w3.org/2000/svg" role="img" style="max-width:24rem;margin:0 auto" aria-label="負債の名の渡り方の図。上に「借金のたとえ」、その下に矢印で「技術的負債」（カニンガム 1992）。技術的負債から、左下の「マネジメントの負債」（ホロウィッツ 2012）と右下の「組織の負債」（ブランク 2015）へ、なぞらえる矢印が出る。下の二つのあいだは点線で、別の人が別に付けた名で、ブランクの本文はホロウィッツに触れていない。"><defs><marker id="cd-name-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><g fill="none" stroke="var(--ink)" stroke-width="1.2"><rect x="110" y="10" width="140" height="36" rx="6"/><rect x="110" y="84" width="140" height="44" rx="6" stroke="var(--coral)" stroke-width="2"/><rect x="10" y="172" width="160" height="44" rx="6" stroke="var(--navy)"/><rect x="190" y="172" width="160" height="44" rx="6" stroke="var(--navy)"/></g><g fill="none" stroke="var(--mid)" stroke-width="1.2"><line x1="180" y1="46" x2="180" y2="80" marker-end="url(#cd-name-arrow)"/><line x1="160" y1="128" x2="100" y2="168" marker-end="url(#cd-name-arrow)"/><line x1="200" y1="128" x2="260" y2="168" marker-end="url(#cd-name-arrow)"/><line x1="170" y1="194" x2="190" y2="194" stroke-dasharray="3 3"/></g><g font-size="13" fill="var(--ink)" text-anchor="middle"><text x="180" y="33">借金のたとえ</text><text x="180" y="104" fill="var(--coral)">技術的負債</text><text x="90" y="192">マネジメントの負債</text><text x="270" y="192">組織の負債</text></g><g font-size="11.5" fill="var(--mid)" text-anchor="middle"><text x="180" y="120">カニンガム 1992</text><text x="90" y="208">ホロウィッツ 2012</text><text x="270" y="208">ブランク 2015</text><text x="188" y="68" text-anchor="start">たとえで語る</text><text x="300" y="150">になぞらえる</text><text x="60" y="150">になぞらえる</text><text x="180" y="244">下の二つは、別の人が別に付けた名。</text><text x="180" y="260">ブランクの本文は、ホロウィッツに触れていない</text></g></svg><figcaption>原典で言える、名の渡り方の向き</figcaption></figure>
 
 名の渡り方は、原典で言える所までたどれます。カニンガムは、技術的負債を借金のたとえで語りました。ホロウィッツは「技術的負債と同じように」と書き、ブランクは記事の題で、組織の負債は技術的負債に似ている、と書いています。マネジメントの負債と組織の負債は、別の人が別に付けた名です。どちらも技術的負債になぞらえていますが、ブランクの記事の本文は、ホロウィッツに触れていません。借金のたとえから技術的負債へ、技術的負債から経営の側の二つの名へ、という向きです。pjdhiro は、技術的負債や理解負債というキャッチーな名は、経営の負債との構造の類似から付けられたのではないか、と推測しています。どちらが先かは、原典ではまだ確かめられていません。
 
@@ -336,33 +348,6 @@ pjdhiro は、パーソナリティ障害の治療法やカウンセリングの
 
 <a id="cd-kegan"></a>この章では、大人の心の発達に、負債と同じ形の差があるかを見ます。キーガンは、現代の大人の生活を、誰もが同時に取っている難しい科目（大人の生活の隠れたカリキュラム）にたとえ、生活の求めと人の心との差を問いました。その差は、怠けからだけでなく、求めのほうが変わったところからも生まれ、求めが変わるたびにまた開くのかもしれません。
 
-本文には、キーガンの問い、科目をプロジェクトとして見る pjdhiro の見方、キーガンが例に挙げたピーターの話、負債の形に当てた表があります。
-
-<details><summary>詳しく — キーガンの問いと、ピーターの話</summary>
-
-### キーガンは、何を問うたのか
-
-pjdhiro は、キーガンが成人の発達について書いたことが、この問いに関わりそうだと見ていました。キーガンが 1994 年の本『In Over Our Heads』（頭まで水に浸かって、手に負えない、という意味の言い回し）で立てたのは、現代の大人の生活が、人に何を求めているか、という問いです。
-
-- 今の西洋の文化を一つの学校と見ると、親になること、パートナーであること、働くこと、多様になる社会で生きることは、ほとんどの大人が同時に取っている科目にあたる
-- キーガンはこれを、大人の生活の隠れたカリキュラムと呼んだ
-- 本の問いは、そこで成功するには何が要るのか、だった（2000 年の章での本人のまとめ）
-
-### 科目は、プロジェクトでもあるのか
-
-pjdhiro は、この科目の一つ一つを、どれもプロジェクトとして見ています。親になることも、パートナーであることも、働くことも、多様な社会で生きることも、プロジェクトの対象に入ります。そう見ると、生活の求めと人の心との差は、プロジェクトが求めるものと、それを進める人の心との差としても読めるかもしれません（参考：[Love駆動開発と呼びたいもの](love-driven-dev.html)）。
-
-### 心は、どう移っていくのか
-
-- 多くの大人がたどるのは、周りの価値と期待に書き込まれる心から、それらについて自分の信念の体系で選び、書き込む心への移り変わり
-- 周りに形づくられる心は、それ自体が十分に尊重できる複雑な心。ただ、現代の大人のカリキュラムよりも、思春期の隠れたカリキュラムのほうによく合う
-- 今の課題は、もっと多く知ることだけでなく、違う仕方で知ることを求める（リーダーシップ研究者のロナルド・ハイフェッツの言う適応の課題を借りた言い方）
-- 自分の信念で書き込む心も到達点ではなく、そのあとの課題もある
-
-### ピーターは、なぜ手に負えなくなったのか
-
-キーガンが例に挙げたピーターは、長く勤めた会社で、任されていた製品の線が独立した事業部になり、その長になって難しさに向き合います。キーガンは、それはピーターの学び方が悪かったからでも、足りなかったからでもない、と書いています。向き合う生活のカリキュラムが、質的に難しくなったからだ、というのです。
-
 ### 負債の形に当てると、どこが同じで、どこが違うのか
 
 表の左はキーガンの記述、右はこのページの読みです。
@@ -385,11 +370,36 @@ pjdhiro は、この科目の一つ一つを、どれもプロジェクトとし
 - 差を誰かの怠けとしてだけ見ると、見落とすものがあります
 - 先に受け取ったものは、社会への適応だ、と pjdhiro は見ています。ユングのペルソナもその一つで、ほかにもあるかもしれない、というのです。そう見ると、ここでも、先に受け取ったものに、あとで払う約束が残る、という負債の形がそろいます
 
+### 科目は、プロジェクトでもあるのか
+
+pjdhiro は、この科目の一つ一つを、どれもプロジェクトとして見ています。親になることも、パートナーであることも、働くことも、多様な社会で生きることも、プロジェクトの対象に入ります。そう見ると、生活の求めと人の心との差は、プロジェクトが求めるものと、それを進める人の心との差としても読めるかもしれません（参考：[Love駆動開発と呼びたいもの](love-driven-dev.html)）。
+
+<details><summary>詳しく — キーガンの問いと、心の移り変わり、ピーターの話</summary>
+
+### キーガンは、何を問うたのか
+
+pjdhiro は、キーガンが成人の発達について書いたことが、この問いに関わりそうだと見ていました。キーガンが 1994 年の本『In Over Our Heads』（頭まで水に浸かって、手に負えない、という意味の言い回し）で立てたのは、現代の大人の生活が、人に何を求めているか、という問いです。
+
+- 今の西洋の文化を一つの学校と見ると、親になること、パートナーであること、働くこと、多様になる社会で生きることは、ほとんどの大人が同時に取っている科目にあたる
+- キーガンはこれを、大人の生活の隠れたカリキュラムと呼んだ
+- 本の問いは、そこで成功するには何が要るのか、だった（2000 年の章での本人のまとめ）
+
+### 心は、どう移っていくのか
+
+- 多くの大人がたどるのは、周りの価値と期待に書き込まれる心から、それらについて自分の信念の体系で選び、書き込む心への移り変わり
+- 周りに形づくられる心は、それ自体が十分に尊重できる複雑な心。ただ、現代の大人のカリキュラムよりも、思春期の隠れたカリキュラムのほうによく合う
+- 今の課題は、もっと多く知ることだけでなく、違う仕方で知ることを求める（リーダーシップ研究者のロナルド・ハイフェッツの言う適応の課題を借りた言い方）
+- 自分の信念で書き込む心も到達点ではなく、そのあとの課題もある
+
+### ピーターは、なぜ手に負えなくなったのか
+
+キーガンが例に挙げたピーターは、長く勤めた会社で、任されていた製品の線が独立した事業部になり、その長になって難しさに向き合います。キーガンは、それはピーターの学び方が悪かったからでも、足りなかったからでもない、と書いています。向き合う生活のカリキュラムが、質的に難しくなったからだ、というのです。
+
+</details>
+
 <details><summary>出典</summary>
 
 出典：Kegan (2000)「What "form" transforms? A constructive-developmental approach to transformative learning」Mezirow 編『Learning as Transformation』Jossey-Bass（Illeris 編『Contemporary Theories of Learning』Routledge, 2009 の第 3 章への再録で確認。再録は少し縮めた版。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)〔2025-01-21〕。隠れたカリキュラムと 1994 年の本の問いは再録の p.40、主体と客体は p.45、書き込まれる心から書き込む心へは p.46〔「from being psychologically "written by" the socializing press to "writing upon" it」〕、思春期と現代の大人のカリキュラム・違う仕方で知ること・学び方が悪かったからではないことは p.49〔「not merely knowing more but knowing differently」「it does not mean he did not learn well or did not learn enough」〕、その先の課題は pp.51–52。2000 年の初出の頁は確かめていない）／Debold「Epistemology, Fourth Order Consciousness, and the Subject-Object Relationship, or… How the Self Evolves with Robert Kegan」*What Is Enlightenment?* 第 22 号（発行元のサイトの頁の [Wayback の記録](https://web.archive.org/web/20030702110017/http://wie.org:80/j22/kegan.asp)〔2003-07-02〕の一頁目で確認。「the stance of being shaped by our surround is actually insufficient to handle modern life」）
-
-</details>
 
 </details>
 
@@ -398,10 +408,6 @@ pjdhiro は、この科目の一つ一つを、どれもプロジェクトとし
 <!--OPEN-->
 
 <a id="cd-life"></a>この章では、一人の人生の時間の中に、負債と同じ形の差があるかを見ます。キーガンの言う大人の科目（働くこと・親になること・パートナーであること・多様な社会で生きること）のうち、一つに打ち込み、ほかの求めを後に回した差を、このページは人生の負債と呼んでみます。多くの科目に、[梃子の面と取り立ての面](#cd-plus)が見えます（二つの科目の梃子の面は、まだ原典で埋まっていません）。
-
-本文には、科目ごとに二つの面を並べた表、その元にしたクック＝グロイター・エリクソン・ユングの記述、職業の側から見た pjdhiro の見方があります。
-
-<details><summary>詳しく — 科目ごとの梃子の面と取り立ての面</summary>
 
 ### 科目ごとに、二つの面はどう見えるのか
 
@@ -432,6 +438,18 @@ pjdhiro は、この科目の一つ一つを、どれもプロジェクトとし
 
 はじめの二つは、このページの読みです。
 
+### 職業は、人生の負債で梃子を効かせているのか
+
+pjdhiro は、職業の側からも見ています。
+
+- 人生のカリキュラムに取り組めないほど人生の負債が積もる仕事は、人が集まりにくく、人手が足りなくなりがちで、それが儲かる理由にもなりうる。だから職業は、そういう性質を帯びるのではないか
+- そう見ると、一つの科目で競争の優位を保てるのは、人生の負債で梃子を効かせているからでもある
+- この面を忘れると、過信や搾取に気づかないことが起きるのだろう
+
+仕事のつらさに応じて稼ぎに上乗せが付くことは、アダム・スミスが 1776 年の『国富論』で書いています。ただ、同じ節でスミスは、逆向きの職も挙げています。法のような名誉ある専門職は、稼ぎでは明らかに報われていないのに、志の高い人が押し寄せる。兵の給料は普通の労働者より低いのに、若者は危険を軽んじて志願する。人生を賭ける職でも、人が集まり、稼ぎが下がることがある、と読めます。
+
+<details><summary>詳しく — 表の元にした記述（クック＝グロイター・ウェア・エリクソン・ユング）</summary>
+
 ### 表の元にした記述
 
 #### 働くこと
@@ -460,21 +478,11 @@ pjdhiro は、この科目の一つ一つを、どれもプロジェクトとし
 
 人生の時間の全体については、カール・ユングが、35 歳から 40 歳ごろに、心の大きな変化の準備が始まる、と書いています。人生の午前の意味は、一人一人が育ち、外の世界に根を張り、子を育てることにあり、それは自然の目的だ、とします。そのうえで、人生の午後を、午前の計画で生きることはできない、と書きました。午前の決まりを午後に持ち込む人は、魂の損傷でそれを支払うことになる、とも書いています。一方でユングは、午後には午後の意味があるはずだと書き、それは文化ではないか、と問うています。昔の部族では、老いた人が、決まりと文化の受け継ぎの守り手だった、ともあります。
 
-### 職業は、人生の負債で梃子を効かせているのか
-
-pjdhiro は、職業の側からも見ています。
-
-- 人生のカリキュラムに取り組めないほど人生の負債が積もる仕事は、人が集まりにくく、人手が足りなくなりがちで、それが儲かる理由にもなりうる。だから職業は、そういう性質を帯びるのではないか
-- そう見ると、一つの科目で競争の優位を保てるのは、人生の負債で梃子を効かせているからでもある
-- この面を忘れると、過信や搾取に気づかないことが起きるのだろう
-
-仕事のつらさに応じて稼ぎに上乗せが付くことは、アダム・スミスが 1776 年の『国富論』で書いています。ただ、同じ節でスミスは、逆向きの職も挙げています。法のような名誉ある専門職は、稼ぎでは明らかに報われていないのに、志の高い人が押し寄せる。兵の給料は普通の労働者より低いのに、若者は危険を軽んじて志願する。人生を賭ける職でも、人が集まり、稼ぎが下がることがある、と読めます。
+</details>
 
 <details><summary>出典</summary>
 
 出典：Erikson『Childhood and Society』W. W. Norton, 1950 初版（インド政府の事業 Digital Library of India のスキャン [dli.ernet.19961](https://archive.org/details/dli.ernet.19961) で確認。原本は BITS Pilani の図書館のもの。OCR の文字で読んだ）。親密と孤立は p.229（「The avoidance of such experiences because of a fear of ego loss may lead to a deep sense of isolation and consequent self-absorption」）、フロイトの「Lieben und arbeiten」の言い換えも同じ頁（「a general work-productiveness which would not preoccupy the individual to the extent that he loses his right or capacity to be a genital and a loving being」）、生殖性と停滞は p.231（「Generativity is primarily the interest in establishing and guiding the next generation or whatever in a given case may become the absorbing object of a parental kind of responsibility」「a pervading sense (and objective evidence) of individual stagnation and interpersonal impoverishment」）／Jung「The Stages of Life」『The Structure and Dynamics of the Psyche』（Collected Works 8）Princeton University Press（ユング派の教育団体 Jungian Center for the Spiritual Sciences のサイトに置かれた [スキャン](https://jungiancenter.org/wp-content/uploads/2022/01/Jung-on-the-Stages-of-Life-CW-8.pdf) で確認。出版社の写しでもパブリックドメインでもない）。35 歳から 40 歳は p.395（「between thirty-five and forty—an important change in the human psyche is in preparation」）、午後を午前の計画で生きられないは p.399（¶784。「we cannot live the afternoon of life according to the programme of life's morning」）、午前の意味は p.399（「The significance of the morning undoubtedly lies in the development of the individual, our entrenchment in the outer world, the propagation of our kind, and the care of our children. This is the obvious purpose of nature」）、魂の損傷は p.400（「must pay for it with damage to his soul」）、午後の意味と文化は pp.399–400（「The afternoon of human life must also have a significance of its own」「Could by any chance culture be the meaning and purpose of the second half of life?」）、老いた人と文化の受け継ぎは p.400（¶788。「the old people are almost always the guardians of the mysteries and the laws, and it is in these that the cultural heritage of the tribe is expressed」）／Cook-Greuter (2013)「Nine Levels of Increasing Embrace in Ego Development」（著者のサイトに置かれていた PDF の [Wayback の記録](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)〔2014-09-28〕で確認）。達成者の力〔「Achievers are able to prioritize among many tasks and steps in a process」「capable of balancing the need for effectiveness with a desire for efficiency. The latter often allows them to truly delegate tasks to others」〕、達成者の独立と引退、成功を追う暮らしから降りる選び方と、前提の問い直しは次の段階だということは p.48（「The serious questioning of the underlying assumptions of the achievement mentality becomes a focus at the next, the Individualist stage」）、次の段階の落ち込みの面と親密な関係は p.58（「The realistic fear of being reabsorbed, that is sucked back into the "rat race" of the Achiever mindset by the demands of society」「The deep experience of worry and tensions that come from growing beyond the conventional mindset especially when it comes to intimate relationships」）／Smith (1776)『An Inquiry into the Nature and Causes of the Wealth of Nations』第 1 編第 10 章第 1 節（パブリックドメイン。[Project Gutenberg #3300](https://www.gutenberg.org/ebooks/3300) の本文を、ミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/3/3/0/3300/3300-0.txt) の写しで確認。「make up for a small pecuniary gain in some employments, and counterbalance a great one in others」「the wages of labour vary with the ease or hardship, the cleanliness or dirtiness, the honourableness or dishonourableness, of the employment」。逆向きの段も同じ節〔「in point of pecuniary gain, evidently under-recompensed」「all the most generous and liberal spirits are eager to crowd into them」「The contempt of risk, and the presumptuous hope of success」「Their pay is less than that of common labourers」〕）／Ware「Regrets of the Dying」（著者のサイトの [Wayback の記録](https://web.archive.org/web/20100310205804/http://www.inspirationandchai.com/Regrets-of-the-Dying.html)〔2010-03-10〕で確認。二つめの後悔「I wish I didn't work so hard」と「This came from every male patient that I nursed. They missed their children's youth and their partner's companionship」）／Graham, Beck, Jackson ほか (2024)「Do We Become More Lonely With Age? A Coordinated Data Analysis of Nine Longitudinal Studies」*Psychological Science* 35(6)（カリフォルニア大学の機関リポジトリ eScholarship の [写し](https://escholarship.org/uc/item/4rp0q40b) で確認。CC BY-ND 4.0。頁はオンライン先行版の頁）。U 字は p.1 の要旨〔「loneliness follows a U-shaped curve, decreasing from young adulthood to midlife and increasing in older adulthood」〕、役割の見立ては p.9 の考察〔「By midlife, social networks and roles may be more stable and satisfying」〕、結婚の状態は p.9 の結果〔「being divorced or widowed (vs. married)」「For individuals who were never married, the meta-analytic estimate indicated no effect on loneliness levels; however, several individual studies found an effect」〕／Luhmann & Hawkley (2016)「Age differences in loneliness from late adolescence to oldest old age」*Developmental Psychology* 52(6), 943–959（PMC の [著者原稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC8015413/) で確認。山と谷は要旨と結果〔「two peaks (around 30 years and around 60 years) and two dips (around 40 years and around 75 years)」〕）。日本語は Claude の訳
-
-</details>
 
 </details>
 
@@ -483,20 +491,6 @@ pjdhiro は、職業の側からも見ています。
 <!--OPEN-->
 
 <a id="cd-wilber"></a>この章では、第三部の終わりに、返さないまま先へ進んだ差が、そのあと何として残るのかを見ます。思想家のケン・ウィルバーは、前のものを含みそこなうと病理になる、と書きました。理解しないまま超えたものは、消えずに残り、あとで別の形で表に出るのかもしれません。pjdhiro は、このページの負債の語に近いのは、発達の固着だと見ています。
-
-本文には、ウィルバーの見方を、理解負債と固着と並べた表があります。
-
-<details><summary>詳しく — ウィルバーの見方と、理解負債・固着との重ね方</summary>
-
-### ウィルバーは、何と書いたのか
-
-ウィルバーがここで書いているのは、一人の人の発達というより、瞬間から瞬間への受け継ぎと、文化の波のことです。
-
-- 前の瞬間の全体は、ある程度は超えられても、含まれなければならない。含まないと、今は自分の昨日を解離し、抑圧する
-- 含みそこなえば、病理になる
-- ある時代の波が歪んだ形で現れると、その形は後に受け継がれる。後の波は前の病理をある程度は正せるが、その代価は大きい
-
-ここでの病理の語は、悪いものの名としてでなく、超えたものが含まれずに切り離されたまま残る形の名として借ります。
 
 ### 理解負債と固着に、同じ形はあるのか
 
@@ -522,11 +516,23 @@ pjdhiro は、職業の側からも見ています。
 
 pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退行の像に近いと見ています。そして、このページの負債という語に近いのは、発達の固着ではないか、と見ています。固着と退行の原典の文は、章「[負債の形は、ほかの所にもあるのか](#cd-three)」の表にあります。
 
+<details><summary>詳しく — ウィルバーは、何と書いたのか</summary>
+
+### ウィルバーは、何と書いたのか
+
+ウィルバーがここで書いているのは、一人の人の発達というより、瞬間から瞬間への受け継ぎと、文化の波のことです。
+
+- 前の瞬間の全体は、ある程度は超えられても、含まれなければならない。含まないと、今は自分の昨日を解離し、抑圧する
+- 含みそこなえば、病理になる
+- ある時代の波が歪んだ形で現れると、その形は後に受け継がれる。後の波は前の病理をある程度は正せるが、その代価は大きい
+
+ここでの病理の語は、悪いものの名としてでなく、超えたものが含まれずに切り離されたまま残る形の名として借ります。
+
+</details>
+
 <details><summary>出典</summary>
 
 出典：Wilber の Kosmos 三部作の第二巻（抜粋のときの仮の題は *Kosmic Karma and Creativity*。本人は、この題が残るかは分からない、と序文に書く）の抜粋 A「An Integral Age at the Leading Edge」（出版社 Shambhala が運営した著者のサイト「Ken Wilber Online」に著者が出した抜粋。2006 年の Wayback の記録で確認。頁番号は無い）。含まないと解離と抑圧になる、は [Part I](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part1.cfm)（「it also must be included, or the present suffers a dissociation and repression of its own yesterday」）。さもなければ病理、は [Part IV の 1 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part4-1.cfm)（「which the succeeding moment must include, on pain of pathology」）。後の波が前の病理を正すが代価が大きい、は [Part II](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part2.cfm)（「subsequent waves can, to some extent, transcend and redress previous pathologies: but at what a cost!」）。Part I・II・IV は、瞬間から瞬間への受け継ぎと、文化の波についての段。[Part III の 2 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part3-2.cfm)は、一人一人が段階を一から上ることに触れ、段階ごとに病理があるので、多くの段階を含む文化ほど病む仕方も多い、と書くが、段階ごとの病理の中身を論じた段ではない。表のナウア・カニンガム・フロイトの書誌と引いた文は、章「[負債の形は、ほかの所にもあるのか](#cd-three)」と[理解負債とは](comprehension-debt-term.html#cdt-naur)の出典にある。日本語は Claude の訳
-
-</details>
 
 </details>
 
@@ -615,39 +621,9 @@ Schuld の一語が負債と罪を一緒に言うことも、その受け取ら�
 
 <a id="cd-object"></a>前の章の終わりで、理解負債は、理解が足りないまま AI の出力を先に借りて進む形かもしれない、と読みました。では、その借り方は、使う人の中でどう起きているのでしょうか。理解負債が見えにくいのは、AI の出力の一部を、眺められるもの（客体）として扱えないまま、それに動かされて（主体として）使っているからかもしれません。この章は、Claude が当ててみた仮説です。
 
-本文には、主体と客体の借り方、pjdhiro の覚えのある感覚、認知の降伏を測った実験（ショウとネイヴ）、任せ方の帯（オスマニ）を当てた表、出力を自分を眺める鏡として使う見方があります。
-
-<details><summary>詳しく — 仮説の材料と、任せ方の帯</summary>
-
-### 主体と客体を、出力に借りると
-
-キーガンの主体と客体は、何年もかけて組み替わる心の形についての見方で、一回ごとの出力の受け取り方を書いたものではありません。ここでは、その見方を、短い時間の受け取り方に借ります。すると、AI の出力との関わり方には、二つの面がありそうです。
-
-- 客体として持つ面：出力を眺め、振り返り、扱える
-- 主体として持つ面：出力と一体になって、それに動かされる（キーガンの語。ふつうの日本語の「主体的」とは向きが逆）
-
-キーガンは、一体になっているものには責任を持てない、と書いています。
-
-<details><summary>詳しく — キーガンの主体と客体は、もとは発達の見方</summary>
-
-キーガンは、知ることの形を、主体と客体のつり合いで見ます。客体は、人が眺め、責任を持ち、振り返り、扱えるものです。主体は、人がそれに動かされ、それと一体になっているものです。キーガンは、発達を、主体だったものが少しずつ客体になっていく過程として見ています。この見方は、[メタ認知とは](metacognition.html#mc-self-object)で、自己の対象化として見ています。キーガンの書誌と引いた文は、章「[発達の段階で、同じ形の差は起きてきたか](#発達の段階で同じ形の差は起きてきたか)」の出典にあります（主体と客体は p.45）。
-
-</details>
-
 ### 確かめることは、なぜ後回しになるのか
 
 pjdhiro は、この感覚に覚えがあるそうです。AI が書く文章は退屈で読みづらく、趣旨があいまいになりやすい、と pjdhiro は感じています。そういう文章ほど、確かめることが、ほかの作業より後回しになっていく、とも感じています。眺めて扱うはずの出力が、確かめられないまま積もっていく形と読めそうです。
-
-### 実験では、何が測られたのか
-
-ウォートン校のスティーヴン・ショウとギデオン・ネイヴは、AI の出力に、判断と努力と責任を委ねてしまう傾向を、認知の降伏（cognitive surrender）と名付けました。
-
-- 認知のオフロード：課題の一部を外の道具に任せても、自分の推論は働いたまま
-- 認知の降伏：AI の答えを確かめずに、自分の推論の代わりに受け取る
-- 事前登録した三つの実験（試行を合わせた分析で 1,372 人。実験 1 の補助のオンライン標本 81 人を含む）では、AI が誤った答えを返した試行の 73.2% で、参加者がその誤りに従った
-- AI を使えた参加者は、AI の答えの半ばほどが誤っていても、使えない比較の参加者より自信が高く出た
-
-降伏の語は負けや弱さを思わせますが、二人の定義は、委ねる傾向を指していて、人の良し悪しの判定ではない、と読めます。
 
 ### 任せ方の帯の、どこで積もるのか
 
@@ -671,6 +647,34 @@ pjdhiro は、この感覚に覚えがあるそうです。AI が書く文章は
 
 </details>
 
+<details><summary>詳しく — 主体と客体の借り方、認知の降伏の実験、鏡としての出力</summary>
+
+### 主体と客体を、出力に借りると
+
+キーガンの主体と客体は、何年もかけて組み替わる心の形についての見方で、一回ごとの出力の受け取り方を書いたものではありません。ここでは、その見方を、短い時間の受け取り方に借ります。すると、AI の出力との関わり方には、二つの面がありそうです。
+
+- 客体として持つ面：出力を眺め、振り返り、扱える
+- 主体として持つ面：出力と一体になって、それに動かされる（キーガンの語。ふつうの日本語の「主体的」とは向きが逆）
+
+キーガンは、一体になっているものには責任を持てない、と書いています。
+
+<details><summary>詳しく — キーガンの主体と客体は、もとは発達の見方</summary>
+
+キーガンは、知ることの形を、主体と客体のつり合いで見ます。客体は、人が眺め、責任を持ち、振り返り、扱えるものです。主体は、人がそれに動かされ、それと一体になっているものです。キーガンは、発達を、主体だったものが少しずつ客体になっていく過程として見ています。この見方は、[メタ認知とは](metacognition.html#mc-self-object)で、自己の対象化として見ています。キーガンの書誌と引いた文は、章「[発達の段階で、同じ形の差は起きてきたか](#発達の段階で同じ形の差は起きてきたか)」の出典にあります（主体と客体は p.45）。
+
+</details>
+
+### 実験では、何が測られたのか
+
+ウォートン校のスティーヴン・ショウとギデオン・ネイヴは、AI の出力に、判断と努力と責任を委ねてしまう傾向を、認知の降伏（cognitive surrender）と名付けました。
+
+- 認知のオフロード：課題の一部を外の道具に任せても、自分の推論は働いたまま
+- 認知の降伏：AI の答えを確かめずに、自分の推論の代わりに受け取る
+- 事前登録した三つの実験（試行を合わせた分析で 1,372 人。実験 1 の補助のオンライン標本 81 人を含む）では、AI が誤った答えを返した試行の 73.2% で、参加者がその誤りに従った
+- AI を使えた参加者は、AI の答えの半ばほどが誤っていても、使えない比較の参加者より自信が高く出た
+
+降伏の語は負けや弱さを思わせますが、二人の定義は、委ねる傾向を指していて、人の良し悪しの判定ではない、と読めます。
+
 ### 出力は、自分を眺める鏡にもなるのか
 
 同じ出力を、自分を眺める鏡としても使えます。読み物「[Vibe to Code](vibe-to-code.html#vc-mirror)」が引いた論文は、AI を確率の鏡と呼んでいました。AI は共感せず、言葉を字面どおりに受け取り、確率で解釈した結果を返すので、使う人は自分の言葉の曖昧さに向き合わされる、という意味です。
@@ -679,11 +683,11 @@ pjdhiro は、この感覚に覚えがあるそうです。AI が書く文章は
 - 道具として使うことと、鏡として使うことは、一回の使い方の中で重なっているのかもしれない
 - 出力のどこが眺められ、どこに動かされているかは、帯の上下のように動き、使う人の段階や、そのときの守りの強さでも変わりそうだ、と仮に置く
 
+</details>
+
 <details><summary>出典</summary>
 
 出典：Shaw & Nave (2026)「[Thinking—Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender](https://doi.org/10.31234/osf.io/yk25n_v1)」PsyArXiv（査読前のワーキングペーパー。著者が置いた [OSF の PDF](https://osf.io/yk25n_v1)〔版 v20260111〕で本文を確認。定義は「the behavioral and motivational tendency to defer judgment, effort, and responsibility to System 3's output」。オフロードとの違い、三つの実験を合わせた分析〔N = 1,372〕、誤りに従った 73.2%、自信の上がり方の節を確認）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。「Offloading, deferral and surrender」の節）
-
-</details>
 
 </details>
 
@@ -717,7 +721,9 @@ pjdhiro は、この感覚に覚えがあるそうです。AI が書く文章は
 - 人が読める量より多くのコードや文章を作り出す使い方は、注意の求めを増やし、理解負債を積もらせる向きに働きそう
 - 読んだものを吸い込み、要る所へ濃くして返す使い方は、注意の求めを減らす向きに働きそう
 
-同じ AI が両方に使えるという点で、矛と盾が同じ能力を持つ、という pjdhiro の見方とも重なって見えます。この当てはめは Claude のものです。
+この当てはめは Claude のものです。
+
+<details><summary>詳しく — AI の説明は理論を持つ人の代わりになるのか、確かめる力はどこに残るのか</summary>
 
 ### AI の説明は、理論を持つ人の代わりになるのか
 
@@ -735,6 +741,8 @@ Anthropic が自社のエンジニアと研究者を調べた報告は、監督�
 - その技能は、AI に頼りすぎると衰えるかもしれない、まさにその技能
 
 解決に AI を使うときも、AI の出力を確かめる力を、人の側のどこに残しておくかが問われるのかもしれません。
+
+</details>
 
 ### これから、何が起きるのか
 
@@ -796,9 +804,7 @@ pjdhiro は、一つの視点として、今を[創造の五段階](../cs/reader
 
 pjdhiro は、自分も、プロジェクトデザイン論も、心のセキュリティホール（心の弱いところ。参考：[脆弱性から、全体を知る](via-vulnerability.html)）も、積んできた知識も、みんな負債を抱えている、と見ています。清算の向こうにあるのは、コードの理解だけではないのかもしれません。pjdhiro は、次のものも、返されないまま積もった理解負債として、清算の向こうにある、と見ています。
 
-- 人と人とのあいだの貸し借り
-- 社会に合わせるのと引き換えに残った固着
-- その文化で常識として取り繕われた誤解（章「[負債の形は、ほかの所にもあるのか](#cd-everywhere)」）
+- 章「[負債の形は、ほかの所にもあるのか](#cd-everywhere)」で挙げた、人と人とのあいだの貸し借り・社会に合わせるのと引き換えに残った固着・その文化で常識として取り繕われた誤解
 - 時代ごとに積もった負債。たとえば、戦後の 80 年、植民地化の 160 年、工業化の 320 年、Google 検索が知識のデータベースであるかのように使われてきた 30 年
 
 このページが、章「[社会が変わるたびに、同じ形の差は起きてきたか](#cd-eras)」で、文字から AI までの、情報と知識と理解の歴史を追ったのは、その負債を探るためです。
