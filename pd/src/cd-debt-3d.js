@@ -258,7 +258,7 @@ export function createView(fig) {
     toggle() {
       on = !on;
       root.hidden = !on; if (flat) flat.style.display = on ? 'none' : flatDisplay;
-      if (!on) setPlay(false);
+      setPlay(on && !reduce); // 3Dで見るを押したら、V の再生を始める（2026-12-06）
       last = performance.now(); loop();
       return on;
     },
