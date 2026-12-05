@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>感情は何に駆られて動くのか｜3Dで考えてみる</title>
+<meta name="robots" content="noindex, follow">
+<meta name="description" content="感情の言葉から、心の動きを球の中でたどる。三つの軸で見えたことと、まだ決めていないことを並べた、感情の駆動モデルの試作。">
+<link rel="icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../src/style.css">
+<link rel="stylesheet" href="../../src/styles/reader.css">
+<link rel="stylesheet" href="../../src/styles/reader-flow.css">
+<link rel="stylesheet" href="../../src/styles/emotion-sphere.css">
+</head>
+<body class="reader-flow emotion-sphere">
+<div class="top-bar" role="group" aria-label="サイト操作">
+  <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+</div>
+<nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+<div id="webgl-container" aria-hidden="true"></div>
+<main id="content">
+<div class="reader-wrap">
+<header class="reader-hero">
+  <p class="reader-kicker">感情の力動を考える試作</p>
+  <h1 id="article-title">感情は何に駆られて動くのか</h1>
+  <p class="reader-lead">感情が生じるきっかけと、生じた感情が次にどちらへ動くかは、別の問いです。似た不快から、あるときは防衛が働き、別のときには相手への共感が生まれる。その違いを手がかりに、感情を動かすものを考えます。</p>
+</header>
+<article class="reader-article prose-block" aria-labelledby="article-title">
+<section class="visual-trial" aria-labelledby="visual-trial-title">
+  <h2 id="visual-trial-title">3Dで考えてみる</h2>
+  <p class="visual-trial-lead">論者を選んで、明るい言葉を押すと、その組み合わせの経路を再生します。同じ動きの言い換えは併記し、同じ語でも動く主体が違えば別のボタンにします。</p>
+<div class="layout" id="sphere-demo">
+<section class="control palette glow-card" aria-labelledby="palette-title">
+<h2 id="palette-title">どんな動きを見ますか</h2>
+<div class="buttons theory-picker" id="drive-picker" role="group" aria-label="球で比較する論者"></div>
+<p id="palette-scope" class="hint" hidden></p>
+<div class="atlas-words" id="atlas-words" role="group" aria-label="感情や心の働きの言葉"></div>
+</section>
+<div class="viewer">
+<section class="drive-box" aria-labelledby="drive-heading">
+  <h3 id="drive-heading">駆動の要旨</h3>
+  <p id="drive-summary"></p>
+  <p class="hint" id="drive-scene" hidden></p>
+  <div class="buttons theory-picker" id="drive-branches" role="group" aria-label="場面の分岐" hidden></div>
+  <p class="drive-caption" id="drive-caption" hidden><strong id="drive-kind"></strong><span id="drive-step"></span></p>
+  <p class="hint" id="drive-axes" hidden></p>
+</section>
+<section class="stage" aria-label="感情の三次元座標">
+<div id="scene" tabindex="0" aria-label="球を回す。ドラッグまたは矢印キー"></div>
+<div id="labels" aria-hidden="true"></div><span class="topnote" id="mode">ドラッグで視点を回す</span>
+<div class="stagebar"><button id="view" type="button">視点を戻す</button><button id="spin" type="button" aria-pressed="false">自動回転</button></div>
+</section>
+<div class="player" aria-label="再生コントロール">
+<div><div id="player-title" class="player-title">言葉を選んで再生</div><div class="hint" id="player-step" role="status">球をドラッグすると視点を変えられます。</div></div>
+<button type="button" class="primary" id="loop-play" hidden>環を再生</button>
+</div>
+<p class="player-note" id="player-note" hidden></p>
+</div>
+</div>
+<details class="explore" id="explore" hidden>
+<summary id="explore-title">因子・経路・座標を詳しく見る</summary>
+<section class="control glow-card" aria-label="選んだ言葉の詳細">
+<h2 id="loop-title"></h2>
+<p class="hint" id="loop-intro"></p>
+<div class="buttons" id="related-routes" role="group" aria-label="この言葉に関連する経路" hidden></div>
+<div class="step-list" id="loop-steps" role="group" aria-label="再生中の経路の因子"></div>
+<p class="hint" id="loop-coord"></p>
+<p class="loop-note" id="loop-note"></p>
+<p class="branch" id="loop-branch" hidden></p>
+<details id="route-math" class="hint section" hidden><summary>次の区間の四元数</summary><p id="route-delta"></p></details>
+<p class="hint section"><span id="loop-legend"></span><br><a id="loop-source" target="_blank" rel="noopener"></a></p>
+</section>
+</details>
+</section>
+<section class="article-copy" aria-labelledby="read-heading">
+  <h2 id="read-heading">同じ不快から、別の方向へ</h2>
+  <p>新田信也の記述に沿って「屈辱」と「共感」を置くと、どちらも「弱い対象」から始まります。屈辱の例では、弱さに関わる相手側の不快が、防衛を経て怒りの側へ移ります。共感の例では、相手側の不快から、相手の惨めさに応じる自己側の制御へ移ります。<a href="https://www.seishin-bunseki.jp/category/2122016.html">新田「心の機微を作り出す精神力動」</a></p>
+  <p>新田の経路では、球の点に新田の因子を置きます。「尊敬」を押すと、尊敬そのものではなく、その土台として新田が挙げた「救いの環」が動きます。シェラーやバレットの経路では、因子に言い換えず、場面で起きる出来事や働きを点に置きます。三軸への配置と再生順は、この試作のためのものです。<a href="https://www.seishin-bunseki.jp/category/2114846.html">新田「尊敬の精神分析学」</a></p>
+</section>
+<section class="article-copy" id="theory-comparison" aria-labelledby="theory-heading">
+  <h2 id="theory-heading">同じ場面を、別の理論で見る</h2>
+  <p>信頼している人から、自分の失敗を指摘された。胸が詰まり、言い返したくなる。相手は続けて「一緒に直そう」と言った。</p>
+  <p class="hint">ここでは代表的な主張を読み比べます。球で再生できる論者は<a href="#visual-trial-title">感情パレット</a>に並べています。</p>
+  <div class="buttons theory-picker" id="theory-picker" role="group" aria-label="比較する論者" hidden></div>
+  <div id="theory-summaries" aria-live="polite">
+    <section class="theory-card" id="theory-nitta" data-author="新田信也">
+      <h3>新田信也｜防衛と制御</h3>
+      <p>不快が生じたあと、自己と対象に関わる複数の因子が活性化し、防衛や制御の異なる経路をとると考えます。</p>
+      <p class="theory-case"><strong>この場面では</strong>　言い返して弱さを守る動きと、支えを受け取って自分の失敗を扱う動きを、別の経路として読みます。</p>
+      <p class="hint"><a href="https://www.seishin-bunseki.jp/category/1299253.html">原文「精神分析統合理論の大綱」</a></p>
+    </section>
+    <section class="theory-card" id="theory-russell" data-author="ラッセル">
+      <h3>ジェームズ・A・ラッセル｜気分が何かに結びつく</h3>
+      <p>快・不快と覚醒度で表せる基礎的な感じは、原因のはっきりしない気分でもありえます。その感じを何かのせいだと捉えることが、感情のエピソードの始まりになりえます。</p>
+      <p class="theory-case"><strong>この場面では</strong>　ざわついた不快と、「あの言い方が嫌だった」と原因を捉えることを分けます。</p>
+      <p class="hint"><a href="https://doi.org/10.1037/0033-295X.110.1.145">原論文「Core Affect and the Psychological Construction of Emotion」（2003）</a></p>
+    </section>
+    <section class="theory-card" id="theory-barrett" data-author="バレット">
+      <h3>リサ・フェルドマン・バレット｜感情を作る予測</h3>
+      <p>脳は身体の状態を先回りして調節しながら、過去の経験から今の感覚や次の行動を予測します。感情概念を使って感覚を捉えると、個別の感情経験が成立するという仮説です。</p>
+      <p class="theory-case"><strong>この場面では</strong>　同じ胸の詰まりでも、拒絶されると身構えるときと、やり直しに備えるときでは、身体感覚の意味も次の行動も違ってきます。</p>
+      <p class="hint"><a href="https://doi.org/10.1093/scan/nsw154">原論文「The Theory of Constructed Emotion」（2017）</a></p>
+    </section>
+    <section class="theory-card" id="theory-james" data-author="ジェームズ">
+      <h3>ウィリアム・ジェームズ｜身体の変化を感じる</h3>
+      <p>出来事を知覚して起きる身体の変化を感じることが、情動の経験を成り立たせると考えました。</p>
+      <p class="theory-case"><strong>この場面では</strong>　「何を感じたか」に答える前に、胸の詰まりや身体のこわばりを感じるところに注目します。</p>
+      <p class="hint"><a href="https://psychclassics.yorku.ca/James/emotion.htm">原論文「What Is an Emotion?」（1884）</a></p>
+    </section>
+    <section class="theory-card" id="theory-scherer" data-author="シェラー">
+      <h3>評価理論（シェラーら）｜出来事をどう評価するか</h3>
+      <p>出来事が自分の目標にどう関わるか、対処できるかなどの評価が、行動の準備や身体の反応、感じの変化を同時に引き起こし、情動を形づくると考えます。</p>
+      <p class="theory-case"><strong>この場面では</strong>　指摘が面目を失わせる攻撃なのか、それとも修正できる課題なのか。「一緒に直そう」で対処できるという見通しが変われば、反応も変わりえます。</p>
+      <p class="hint"><a href="https://doi.org/10.1177/1754073912468165">ムーアズ、エルスワース、シェラー、フライダ「Appraisal Theories of Emotion」（2013）</a>（<a href="https://biblio.ugent.be/publication/2958617/file/6776022.pdf">著者の原稿</a>の pp.4・6）</p>
+    </section>
+    <section class="theory-card" id="theory-klein" data-author="クライン">
+      <h3>メラニー・クライン｜不安に対する分裂</h3>
+      <p>耐えがたい不安に対して、生まれて間もない頃から、相手をよい面と悪い面に切り離して経験する「分裂」などの防衛が働くと考えました。</p>
+      <p class="theory-case"><strong>この場面では</strong>　普段は信頼している相手が、指摘を受けた瞬間にはただ自分を責める人に見える。その見え方に注目します。</p>
+      <p class="hint"><a href="https://web.english.upenn.edu/~cavitch/pdf-library/Klein_Notes_on_Some_Schizoid_Mechanisms.pdf">原論文「Notes on Some Schizoid Mechanisms」（1946）</a>（<i>The Writings of Melanie Klein</i> 第 3 巻の版の pp.2・5）</p>
+    </section>
+    <section class="theory-card" id="theory-tangney" data-author="タングニー">
+      <h3>ジューン・タングニーら｜恥と罪悪感</h3>
+      <p>恥では自己全体に、罪悪感では具体的な行為に、否定的な評価が向きやすいと整理しています。行為に目が向く場合は、謝罪や埋め合わせにつながりやすくなります。</p>
+      <p class="theory-case"><strong>この場面では</strong>　「私はだめだ」と隠れたくなる動きと、「あのやり方はまずかった」と謝って直しにいく動きを分けます。</p>
+      <p class="hint"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636/">レビュー「Moral Emotions and Moral Behavior」（2007）</a></p>
+    </section>
+  </div>
+</section>
+<section class="article-copy" aria-labelledby="trial-heading">
+  <h2 id="trial-heading">いま試していること</h2>
+  <dl class="trial-notes">
+    <div><dt>比べられるところ</dt>
+    <dd>「悪と弱」「自と他」「防衛と制御」の三軸に置くと、同じ出発点からの分かれ方や、弱さから怒りへ移る経路を見比べられます。「悪」「弱」は怒りや惨めさに関わる系の呼び名です。「自と他」は因子が自己側か対象側かを指し、行為の向きとは区別します。</dd></div>
+    <div><dt>図のために仮に決めたところ</dt>
+    <dd>新田の記述を出発点に、ほかの理論の着眼点もこの三軸に置けるかを試しています。シェラーとバレットの比較では、同じ分岐を選んだまま論者を替えると、同じ出発点と到着点を別の点を通って結びます。座標・距離・再生速度は試作の値です。</dd></div>
+    <div><dt>まだ描けていないところ</dt>
+    <dd>同じ位置に戻っても、それまでにかかった負荷が消えたとは限りません。球の位置とは別に、負荷の蓄積や回復をどう描くか。身体の信号が、どの経路を選びやすくするか。どちらもこの試作では、まだ表していません。</dd></div>
+  </dl>
+  <p>この試作は、<a href="../../index.html#pd-flow3-label">心理のフロー</a>の「体と頭脳の信号 → 深層心理 → 認識する感情」のうち、深層心理での感情処理に焦点を当てています。<a href="../../reader/emotional-processing.html">感情処理とは</a> ／ <a href="../../reader/anxiety.html">不安とは</a></p>
+</section>
+<section class="article-copy references" aria-labelledby="references-heading">
+  <h2 id="references-heading">理論の土台と参照先</h2>
+  <dl>
+    <div><dt>新田信也の精神分析統合理論</dt>
+    <dd>この球の因子と経路を組み立てる直接の手がかりです。基本となる防衛と制御の区別、許しの環、救いの環をここから採っています。<a href="https://www.seishin-bunseki.jp/category/1299253.html">精神分析統合理論の大綱</a></dd></div>
+    <div><dt>ポール・エクマンの基本情動</dt>
+    <dd>怒り、嫌悪、恐れ、喜び、悲しみ、驚きの六つ。感情の言葉に抜けがないかを見る参照枠で、球の三軸や移動経路の導出元ではありません。新田も六つを紹介していますが、驚きは情動ではなく意識体験と見ています。<a href="https://doi.org/10.1080/02699939208411068">エクマン「An Argument for Basic Emotions」（1992）</a> ／ <a href="https://www.seishin-bunseki.jp/category/2100536.html">新田「様々な情動論」</a></dd></div>
+    <div><dt>ロバート・プルチックの感情の輪</dt>
+    <dd>感情語の組み合わせを見直すための別の参照枠です。輪の上で二つの感情を組み合わせることと、球の中で因子が順に移ることは同じではありません。<a href="https://kli.ac.at/webroot/files/file/Evolution%20%26%20Cognition/2001%207-2.pdf">プルチック「Integration, Differentiation, and Derivatives of Emotion」（2001）</a></dd></div>
+  </dl>
+</section>
+</article>
+<footer class="reader-footer">
+  <a href="../../reader/emotion.html#emo-drive">感情とは</a> ・
+  <a href="../../reader/emotional-processing.html">感情処理とは</a> ・
+  <a href="../../index.html#pd-flow3-label">心理のフロー</a>
+</footer>
+</div>
+</main>
+<script type="module" src="../../src/reader-app.js"></script>
+<script type="module" src="../../src/reader-menu.js"></script>
+<script>
+{
+  const picker=document.getElementById('theory-picker');
+  const cards=[...document.querySelectorAll('#theory-summaries .theory-card')];
+  const buttons=cards.map((card,i)=>{
+    const button=document.createElement('button');
+    button.type='button';
+    button.textContent=card.dataset.author;
+    button.setAttribute('aria-controls',card.id);
+    button.addEventListener('click',()=>selectTheory(i));
+    picker.append(button);
+    return button;
+  });
+  function selectTheory(index){
+    cards.forEach((card,i)=>{
+      card.hidden=i!==index;
+      buttons[i].setAttribute('aria-pressed',String(i===index));
+    });
+  }
+  selectTheory(0);
+  picker.hidden=false;
+}
+</script>
+<script type="module">
+import * as T from '../../ks/vendor/three@0.183.0/build/three.module.js';
+const $=id=>document.getElementById(id);
+const surface=$('scene'), labels=$('labels'), scene=new T.Scene(), camera=new T.OrthographicCamera();
+const theme=getComputedStyle(document.body);
+const readColor=token=>new T.Color(theme.getPropertyValue(token).trim()).getHex();
+const coral=readColor('--coral'), navy=readColor('--navy'), gold=readColor('--gold'), mid=readColor('--mid');
+const R=1.45, palette=[coral,gold,navy], names=[['悪','弱'],['自','他'],['防衛','制御']];
+const xyz=a=>new T.Vector3(...a.map(v=>v*R/100)), unit=(i,n)=>new T.Vector3().setComponent(i,n);
+const labelNodes=[], axisSegments=[], rings=[];
+let yaw=.61, pitch=.33, width=1,height=1, spin=false, drag=null, previous=0;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let renderer, canvas, ctx;
+try {
+  canvas=document.createElement('canvas');
+  if(!canvas.getContext('webgl2',{alpha:true,antialias:true})) throw Error('WebGL unavailable');
+  renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true});
+  renderer.setClearColor(0x000000,0);
+} catch {
+  renderer=null; canvas=document.createElement('canvas'); ctx=canvas.getContext('2d');
+  $('mode').textContent='軽量表示 ／ ドラッグで視点を回す';
+}
+surface.append(canvas);
+function path(arr,color,opacity,order=0,dashed=false){
+  const style={color,transparent:true,opacity,depthWrite:false,depthTest:false};
+  const material=dashed?new T.LineDashedMaterial({...style,dashSize:.043,gapSize:.036}):new T.LineBasicMaterial(style);
+  const item=new T.Line(new T.BufferGeometry().setFromPoints(arr),material);
+  if(dashed)item.computeLineDistances();
+  item.renderOrder=order;scene.add(item);return item;
+}
+function sphere(color,r){
+  const item=new T.Mesh(new T.SphereGeometry(r,24,16),new T.MeshBasicMaterial({color,transparent:true,depthTest:false,depthWrite:false}));
+  item.renderOrder=7;scene.add(item);return item;
+}
+const shell=new T.Mesh(new T.SphereGeometry(R,64,40),new T.ShaderMaterial({
+  transparent:true,depthWrite:false,depthTest:false,
+  vertexShader:'varying vec3 n; void main(){n=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+  uniforms:{tint:{value:new T.Color(navy)}},
+  fragmentShader:`uniform vec3 tint; varying vec3 n;
+    void main(){
+      float e=pow(1.-max(0.,normalize(n).z),2.1);
+      gl_FragColor=vec4(tint,.035+e*.15);
+      #include <colorspace_fragment>
+    }`
+}));
+scene.add(shell);
+for(let i=0;i<3;i++){
+  const j=(i+1)%3,k=(i+2)%3;
+  const arr=Array.from({length:97},(_,n)=>{const a=n*Math.PI/48;return unit(j,R*Math.cos(a)).add(unit(k,R*Math.sin(a)))});
+  rings.push(arr);path(arr,palette[i],.34,1);
+  const a=unit(i,-R*1.09),b=unit(i,R*1.09);
+  axisSegments.push([a,b]);path([a,b],palette[i],.56,2);
+  for(const side of [-1,1]){
+    const node=document.createElement('span');node.className='axis-label';node.style.setProperty('--axis','var(--'+['coral','gold','navy'][i]+')');
+    node.textContent=names[i][side>0?1:0];labels.append(node);labelNodes.push([node,unit(i,side*R*1.22)]);
+  }
+}
+const dot=sphere(gold,.037), halo=new T.Mesh(new T.SphereGeometry(.075,20,14),new T.MeshBasicMaterial({color:gold,transparent:true,opacity:.18,depthTest:false,depthWrite:false}));
+halo.renderOrder=6;scene.add(halo);sphere(mid,.016);
+let activeLoop=null, loopStep=0, loopStarted=null, loopStartIndex=0, selectedWord='';
+const definitions={
+  rescue:{
+    title:'救いの環', pole:'弱', x:58, color:navy, explicitCycle:true,
+    ref:'https://www.seishin-bunseki.jp/category/2114846.html', refTitle:'尊敬の精神分析学',
+    data:[
+      ['弱い自己','自分の惨めさ。不快因子であり、防衛でも制御でもない。'],
+      ['理想的対象','自分の惨めさを相手が共有してくれる。対象側の制御因子。'],
+      ['弱い対象','相手の惨めさ。こちらも不快因子で、防衛／制御の値は割り当てていない。'],
+      ['誇大的自己','取り入れた働きをもとに、今度は自分が相手の惨めさに共感する。ここでの「誇大」は新田の用語。']
+    ]
+  },
+  forgive:{
+    title:'許しの環', pole:'悪', x:-58, color:coral, explicitCycle:false,
+    ref:'https://www.seishin-bunseki.jp/category/1299253.html', refTitle:'精神分析統合理論の大綱・三',
+    branch:'相手の怒りが妥当なら、謝罪的自己が謝って改める。妥当でなければ、反撃的自己が応じる。④は後者で、前者は別の応答としてここに併記しています。',
+    data:[
+      ['悪い自己','自分の怒り。不快因子であり、防衛でも制御でもない。'],
+      ['謝罪的対象','自分の怒りに対し、相手が謝って改める。対象側の制御因子。'],
+      ['悪い対象','相手の怒り。ここからの自分の応答は、相手の怒りが妥当かどうかで分かれる。'],
+      ['反撃的自己','相手の怒りが妥当でない場合に、自分が応じる働き。新田はこれを制御の側に置く。相手への報復と同じ意味ではない。']
+    ]
+  }
+};
+const defenseRef='https://www.seishin-bunseki.jp/category/2122016.html';
+const defenseTitle='心の機微を作り出す精神力動';
+Object.assign(definitions,{
+  fear:{
+    title:'恐怖へ寄る',open:true,color:coral,ref:defenseRef,refTitle:defenseTitle,compare:'forgive',
+    positions:[[-58,48,0],[-58,48,-43]],
+    data:[
+      ['悪い対象','怒りに関わる対象側の不快因子。許しの環の③と同じ場所です。'],
+      ['処罰的対象','同じ不快から、反撃的自己へ向かう経路より、対象側の防衛が強く働く例です。']
+    ]
+  },
+  humiliation:{
+    title:'屈辱から怒りへ移る',open:true,color:coral,ref:defenseRef,refTitle:defenseTitle,compare:'rescue',
+    positions:[[58,48,0],[58,48,-43],[-58,48,0]],
+    data:[
+      ['弱い対象','弱さに関わる対象側の不快因子。救いの環の③と同じ場所です。'],
+      ['誇大的対象','弱の側の対象防衛。救いの環で自己側の制御を担う「誇大的自己」とは別の因子です。'],
+      ['悪い対象','対象側の不快のまま、弱の系から怒りの系へ移ります。']
+    ]
+  },
+  blame:{
+    title:'自責へ向かう',open:true,color:coral,
+    ref:'https://www.seishin-bunseki.jp/category/2012306.html',refTitle:'フロイト修正論',
+    positions:[[-58,48,-43],[58,-48,-43]],
+    data:[
+      ['処罰的対象','悪の系にある、対象側の防衛因子。恐怖の経路の終点と同じ位置です。'],
+      ['理想的自己','弱の系にある、自己側の防衛因子。新田はこの二因子の結びつきを自責回路と呼んでいます。相手側の制御因子「理想的対象」とは別です。']
+    ]
+  }
+});
+// The three coordinates classify factors. Distances and angles are not source measurements.
+const factorRows=[
+  ['悪い自己','自分の怒り・憎しみ',-58,-48,0,'自分に怒りが起きている。自分が悪人という意味ではない。'],
+  ['悪い対象','相手の怒り・憎しみ',-58,48,0,'相手側の怒りとして捉えられる不快。'],
+  ['弱い自己','自分の寂しさ・惨めさ・悲しさ',58,-48,0,'自分の側に起きる、寂しさや惨めさ。'],
+  ['弱い対象','相手の惨めさ・寂しさ',58,48,0,'相手側の惨めさや弱さ。共感の入口にも、防衛の入口にもなる。'],
+  ['処罰的自己','破壊・攻撃',-58,-48,-43,'怒りの系の自己側の防衛。新田は「破壊」と結びつけている。'],
+  ['処罰的対象','恐怖・脅威',-58,48,-43,'怒りの系の対象側の防衛。新田は「恐怖」と結びつけている。'],
+  ['理想的自己','完璧・期待・当て',58,-48,-43,'弱さの系の自己側の防衛。「理想的対象」とは別の因子。'],
+  ['誇大的対象','万能・当てにする',58,48,-43,'弱さの系の対象側の防衛。「誇大的自己」とは別の因子。'],
+  ['反撃的自己','批判・異議を返す',-58,-48,43,'新田が制御に置く働き。単なる報復や攻撃とは区別する。'],
+  ['謝罪的対象','相手の謝罪・改める',-58,48,43,'自分の怒りに対して、相手が謝って改める働き。'],
+  ['理想的対象','尊敬・弱さを分かち合う',58,48,43,'相手がこちらの惨めさを分かち合う働き。新田は信頼や尊敬にも結びつける。'],
+  ['誇大的自己','自信・共感',58,-48,43,'相手の弱さに共感できる自己側の制御。「万能」とは区別する。'],
+  ['謝罪的自己','自分の謝罪・忍耐',-58,-48,27,'妥当な指摘に謝って改める働き。制御補助因子。'],
+  ['反撃的対象','相手からの指摘・反撃',-58,48,27,'相手からの指摘を単なる非難とは別に受け取るときに登場する、対象側の制御補助因子。']
+];
+const factors=Object.fromEntries(factorRows.map(([name,words,x,y,z,note])=>[name,{name,words,coord:[x,y,z],note}]));
+const valuesRef='https://www.seishin-bunseki.jp/category/2122026.html';
+const dependencyRef='https://www.seishin-bunseki.jp/category/2122371.html';
+function atlasRoute(title,ref,refTitle,sequence,open=true,branch=''){
+  return {title,ref,refTitle,open,atlasRoute:true,explicitCycle:!open,color:gold,branch,
+    data:sequence.map(name=>[name,factors[name].note])};
+}
+Object.assign(definitions,{
+  fearCycle:atlasRoute('恐怖 ⇄ 破壊',valuesRef,'価値観を生み出す精神力動',['処罰的対象','処罰的自己'],false),
+  perfectCycle:atlasRoute('完璧 ⇄ 万能',valuesRef,'価値観を生み出す精神力動',['理想的自己','誇大的対象'],false),
+  envy:atlasRoute('羨望',dependencyRef,'依存症を作り出す精神力動',['処罰的自己','理想的自己','弱い自己','理想的対象'],true,'原文が記す羨望の経路の一例です。「理想的対象」に着くことを、その因子が制御として働いたという意味には取りません。'),
+  jealousy:atlasRoute('嫉妬',dependencyRef,'依存症を作り出す精神力動',['処罰的自己','理想的自己','誇大的対象','弱い対象']),
+  patience:atlasRoute('忍耐',defenseRef,defenseTitle,['反撃的自己','謝罪的自己'],true,'新田は双方の連動にも言及しますが、ここでは謝罪的自己に至って刺激がいったん止まる向きを表示します。'),
+  convert:atlasRoute('不快の快変換',defenseRef,defenseTitle,['反撃的自己','誇大的自己'],true,'新田が述べる、怒りの系の制御から弱さの系の制御へつながる一つの区間です。')
+});
+definitions.apologizeSelf={...atlasRoute('指摘を受けて自分が謝る',defenseRef,defenseTitle,
+  ['反撃的対象','謝罪的自己'],true),adapted:true};
+// For a fixed outcome, keep endpoints fixed and vary the waypoint to test each lens on the same axes.
+const comparisonScenes={
+  '屈辱':{scene:'信頼している人から、自分の失敗を指摘された。胸が詰まる。',branches:[
+    {key:'compareHumiliationDefense',label:'身を守る',from:[58,-48,0],to:[-58,-48,0],via:{scherer:[-58,48,0],barrett:[58,-48,-43]},
+      scherer:[['失敗を指摘される','失敗を指摘された。'],['面目への攻撃と評価','面目を傷つける攻撃だと評価する。'],['反論して身を守る','反論して身を守ろうとする。']],
+      barrett:[['胸が詰まる','指摘を受けた場面で胸が詰まる。'],['拒絶を予期して身構える','過去の経験から、拒絶されるかもしれないと身構える。'],['屈辱や怒りを感じる','胸の詰まりを怒りや屈辱として経験し、言い返しに備える。']]},
+    {key:'compareHumiliationRepair',label:'支えを受け取る',from:[58,-48,0],to:[58,-48,43],via:{scherer:[58,48,43],barrett:[-58,-48,27]},
+      scherer:[['失敗を指摘される','失敗を指摘された。'],['対処できると評価','「一緒に直そう」を、自分にも対処できる手がかりと見る。'],['助けを受け入れる','助けを受け入れ、やり直す方へ向かう。']],
+      barrett:[['胸が詰まる','指摘を受けた場面で胸が詰まる。'],['修復できそうだと予期','これまでの関係や相手の応答から、一緒に直せそうだと見込む。'],['やり直す前の緊張を感じる','胸の詰まりを、やり直す前の緊張として経験しうる。']]}
+  ]},
+  '謝罪（自分）':{preferredBranch:1,scene:'指摘を聞いて、自分が相手に負担をかけたと気づく。どう応じるか。',branches:[
+    {key:'compareApologyDefense',label:'自分をかばう',from:[-58,48,27],to:[58,-48,-43],via:{scherer:[-58,48,0],barrett:[-58,48,-43]},
+      scherer:[['相手の指摘を聞く','相手の指摘を聞く。'],['自分の立場への脅威と評価','修復よりも、自分の立場への脅威が大きいと評価する。'],['非難を避けようとする','事情を弁明して非難を避けようとする。']],
+      barrett:[['身体がこわばる','指摘を受け、身体がこわばる。'],['さらに責められると予期','謝ればさらに責められそうだと身構える。'],['弁明に備える','こわばりを脅威と結びつけ、弁明に備える。']]},
+    {key:'compareApologyRepair',label:'謝って直す',from:[-58,48,27],to:[-58,-48,27],via:{scherer:[-58,-48,0],barrett:[58,-48,43]},
+      scherer:[['相手の指摘を聞く','相手の指摘を聞く。'],['行為を改められると評価','自分が直せる具体的な行為だと評価する。'],['謝って行為を改める','謝り、負担を減らす行動へ向かう。']],
+      barrett:[['身体がこわばる','指摘を受け、身体がこわばる。'],['関係の修復を見込む','何を改めれば関係を修復できるか見通す。'],['罪悪感から謝罪へ','こわばりが罪悪感として経験され、謝罪に向かうこともある。']]}
+  ]}
+};
+const driveTheories={
+  nitta:{name:'新田信也',kind:'防衛・制御',summary:'不快が自己側・対象側の働きを呼び起こす。弱さを守ろうとして怒りに移ることもあれば、相手の指摘に応じて自分の行為を改めることもある。'},
+  scherer:{name:'シェラー',kind:'評価',summary:'出来事が自分の目標を妨げるか、対処できるかを見積もる。指摘を面目への攻撃と見れば身を守り、直せる課題と見れば修復に向かう。',ref:'https://doi.org/10.1080/02699930902928969',title:'The Dynamic Architecture of Emotion'},
+  barrett:{name:'バレット',kind:'予測・概念化',summary:'過去の経験から次に何が起こるかを予測し、身体の変化をその状況の中で意味づける。同じ胸の詰まりでも、拒絶を見込むときと修復を見込むときでは、経験も次の行動も変わりうる。',ref:'https://doi.org/10.1093/scan/nsw154',title:'The Theory of Constructed Emotion'}
+};
+for(const {branches} of Object.values(comparisonScenes)){
+  branches.forEach((branch,i)=>{
+    for(const [theory,waypoint] of Object.entries(branch.via)){
+      definitions[branch.key+theory]={
+        title:branch.label,open:true,color:i===0?coral:navy,comparison:true,
+        data:branch[theory],positions:[branch.from,waypoint,branch.to]
+      };
+    }
+  });
+}
+for(const def of Object.values(definitions)){
+  if(!def.comparison)def.positions=def.data.map(([name])=>factors[name].coord);
+}
+function pointOrientation(point){
+  const v=point.clone().divideScalar(R), a=v.length();
+  return a===0?new T.Quaternion():new T.Quaternion().setFromAxisAngle(v.divideScalar(a),a);
+}
+function orientationPoint(q){
+  const v=new T.Vector3(q.x,q.y,q.z), length=v.length();
+  return length===0?v:v.multiplyScalar(R*2*Math.atan2(length,q.w)/length);
+}
+function quaternionCurve(a,b){
+  const start=pointOrientation(a), end=pointOrientation(b);
+  const delta=end.clone().multiply(start.clone().invert()).normalize();
+  const getPoint=t=>orientationPoint(new T.Quaternion().slerp(delta,t).multiply(start));
+  const getTangent=t=>getPoint(Math.min(1,t+.001)).sub(getPoint(Math.max(0,t-.001)));
+  return {delta,getPoint,getTangent,getPoints:n=>Array.from({length:n+1},(_,i)=>getPoint(i/n))};
+}
+function buildLoop(def){
+  // Keep the two coordinate layouts mirror images. Only the nodes carry axis meanings.
+  const points=(def.positions??[[-48,0],[48,43],[48,0],[-48,43]].map(([y,z])=>[def.x,y,z])).map(xyz);
+  const curves=def.open||def.atlasRoute?(def.open?points.slice(0,-1):points).map((p,i)=>quaternionCurve(p,points[(i+1)%points.length])):points.map((p,i)=>{
+    const q=points[(i+1)%4], m=p.clone().lerp(q,.5);
+    if(i===0)m.x+=Math.sign(def.x)*.40;
+    if(i===2)m.x-=Math.sign(def.x)*.72;
+    return new T.QuadraticBezierCurve3(p,m,q);
+  });
+  const edges=curves.map((c,i)=>{
+    const schematic=!def.open&&!def.explicitCycle&&i%2===1, positions=c.getPoints(48);
+    const line=path(positions,def.color,schematic?.48:.88,4,schematic);
+    const tip=c.getPoint(.7),dir=c.getTangent(.7).normalize();
+    const side=new T.Vector3(0,1,0).cross(dir);
+    if(side.lengthSq()<.001)side.set(1,0,0);side.multiplyScalar(.046);
+    const base=tip.clone().addScaledVector(dir,-.094);
+    const arrow=schematic?null:[base.clone().add(side),tip,base.clone().sub(side)];
+    return {positions,line,schematic,arrow,arrowMesh:arrow?path(arrow,def.color,.95,5):null};
+  });
+  const dots=points.map(p=>{const m=sphere(def.color,.027);m.position.copy(p);return m});
+  const nodes=points.map((p,i)=>{
+    const label=document.createElement('span');label.className='pin-label loop-pole';label.textContent=i+1;
+    label.style.color=color(def.color);labels.append(label);return [label,p];
+  });
+  return {...def,points,curves,edges,dots,nodes};
+}
+const loops=Object.fromEntries(Object.entries(definitions).map(([key,def])=>[key,buildLoop(def)]));
+const loopButtons=Array.from({length:4},(_,i)=>{
+  const b=document.createElement('button');b.type='button';b.onclick=()=>{stopLoop();showStep(i)};$('loop-steps').append(b);return b;
+});
+function syncLayers(){
+  for(const v of Object.values(loops)){
+    const visible=v===activeLoop;
+    for(const e of v.edges){e.line.visible=visible;if(e.arrowMesh)e.arrowMesh.visible=visible}
+    for(const m of v.dots)m.visible=visible;
+    for(const [n] of v.nodes)n.hidden=!visible;
+  }
+  dot.visible=!!activeLoop;halo.visible=dot.visible;
+}
+function setDot(p){dot.position.copy(p);halo.position.copy(p)}
+function axisTerms([x,y,z]){
+  return [x<0?'悪の系':'弱の系',y<0?'自己側':'対象側',z<0?'防衛':z===0?'不快':z===27?'制御補助':'制御'];
+}
+function showStep(i,move=true){
+  if(move)setDot(activeLoop.points[i]);
+  loopStep=i;
+  loopButtons.forEach((b,j)=>b.setAttribute('aria-current',i===j?'step':'false'));
+  const [name,note]=activeLoop.data[i], [x,y,z]=activeLoop.positions[i];
+  if(activeLoop.comparison)activeLoop.nodes.forEach(([label],j)=>{
+    label.classList.toggle('is-step',i===j);
+    label.textContent=i===j?(j+1)+' '+name:j+1;
+  });
+  $('loop-note').textContent=note;
+  const terms=axisTerms([x,y,z]);
+  $('loop-coord').textContent=name+' ／ '+terms.join('・')+'　('+[x,y,z].map(v=>(v/100).toFixed(2)).join(', ')+')';
+  $('player-step').textContent=name+'　'+(i+1)+' / '+activeLoop.points.length;
+  $('drive-step').textContent=activeLoop.comparison
+    ?note
+    :name+'。'+note;
+  const before=i>0?axisTerms(activeLoop.positions[i-1]):null;
+  const changes=before?terms.flatMap((term,j)=>term===before[j]?[]:[before[j]+' → '+term]):[];
+  $('drive-axes').textContent=i>0&&changes.length?'この区間で変わった軸　'+changes.join(' ／ '):'球の位置　'+terms.join('・');
+  if(activeLoop.open||activeLoop.atlasRoute){
+    const d=activeLoop.curves[i]?.delta;
+    $('route-delta').textContent=d
+      ?'q = ('+[d.w,d.x,d.y,d.z].map(n=>(Math.abs(n)<.00005?0:n).toFixed(4)).join(', ')+')　｜　順序は (w, x, y, z)。仮座標から q = Q到着 × Q出発⁻¹ を計算。'
+      :'ここで再生は止まります。この先の遷移は表示していません。';
+  }
+}
+function stopLoop(){
+  loopStarted=null;
+  $('loop-play').setAttribute('aria-pressed','false');$('loop-play').textContent=activeLoop?.open?'経路を再生':'環を再生';
+}
+const wordRoutes={
+  '怒り':[['forgive',0]],'寂しさ':[['rescue',0]],'恐怖':[['fear',0],['fearCycle',0]],'屈辱':[['humiliation',0]],
+  '自責':[['blame',0]],'完璧':[['perfectCycle',0]],'万能':[['perfectCycle',1]],
+  '羨望':[['envy',0]],'嫉妬':[['jealousy',0]],'共感':[['rescue',2]],
+  '忍耐':[['patience',0]],'謝罪（自分）':[['apologizeSelf',0]],'謝罪（相手）':[['forgive',0]],'尊敬':[['rescue',1]],
+  '自信':[['convert',0]],'破壊':[['fearCycle',1]]
+};
+const wordAliases={
+  '寂しさ':'さびしさ',
+  '屈辱':'辱められた感じ',
+  '謝罪（自分）':'自分が詫びる',
+  '謝罪（相手）':'相手が詫びる'
+};
+// A word can name an entry point, a factor's role, or something that develops from a route.
+const wordNotes={
+  '怒り':{text:'怒りそのものではなく、自分や相手の怒りにどう応じるかを描きます。'},
+  '寂しさ':{text:'ここでは寂しさを自分の側の弱さとして、助け合いへつながる経路を描きます。'},
+  '恐怖':{text:'新田が「恐怖に耐えにくい」例で示した防衛への経路です。',fearCycle:'恐怖と破壊が互いを強める動きとして、新田が挙げた別の経路です。'},
+  '屈辱':{text:'屈辱をきっかけに、弱さに関わる不快が防衛を経て怒りの側へ移る例です。'},
+  '自責':{text:'ここでの自責は、反省全般ではなく、新田が防衛の側に置く特定の経路です。'},
+  '完璧':{text:'自分の完璧さと、相手を万能と見る働きの結びつきです。自分側から再生します。'},
+  '万能':{text:'相手を万能と見ることと、自分の完璧さの結びつきです。相手側から再生します。'},
+  '共感':{text:'救いの環のうち、自分が相手の惨めさに共感する区間から再生します。'},
+  '忍耐':{text:'新田が忍耐に結びつける「謝罪的自己」へ伝わり、いったん止まる区間です。'},
+  '謝罪（自分）':{text:'相手の指摘を受けて、自分が謝り、行為を改める向きを試作しました。'},
+  '謝罪（相手）':{title:'相手が謝る ― 許しの環',text:'相手が謝って改める働き（謝罪的対象）を描きます。自分が謝る経路とは別です。'},
+  '尊敬':{title:'尊敬が育つ土台 ― 救いの環',text:'新田は、助け合いから育った信頼関係が発展するなかで、尊敬が育つと考えます。図は、その土台となる環を理想的対象から再生します。'},
+  '自信':{text:'自信そのものの動きではなく、新田が自信を結びつける「誇大的自己」に至る一つの経路です。'},
+  '破壊':{text:'破壊と恐怖が互いに関わる防衛の往復です。破壊に関わる処罰的自己から再生します。'}
+};
+let selectedTheory='nitta', selectedBranch=0;
+const wordButtons=Object.keys(wordRoutes).map(word=>{
+  const b=document.createElement('button');
+  b.type='button';b.dataset.word=word;b.textContent=word;b.setAttribute('aria-pressed','false');
+  if(wordAliases[word]){
+    const alias=document.createElement('small');alias.textContent=wordAliases[word];b.append(alias);
+  }
+  b.onclick=()=>selectWord(word);
+  $('atlas-words').append(b);return b;
+});
+const driveButtons=Object.entries(driveTheories).map(([key,theory])=>{
+  const button=document.createElement('button');
+  button.type='button';button.textContent=theory.name;
+  button.onclick=()=>{
+    selectedTheory=key;
+    if(!selectedWord||(key!=='nitta'&&!comparisonScenes[selectedWord])){
+      selectWord(Object.keys(comparisonScenes)[0]);return;
+    }
+    playSelection();
+  };
+  $('drive-picker').append(button);
+  return [key,button];
+});
+const branchButtons=Array.from({length:2},(_,i)=>{
+  const button=document.createElement('button');
+  button.type='button';
+  button.onclick=()=>{selectedBranch=i;playSelection()};
+  $('drive-branches').append(button);
+  return button;
+});
+function selectWord(word){
+  selectedWord=word;selectedBranch=comparisonScenes[word]?.preferredBranch??0;
+  if(!comparisonScenes[word])selectedTheory='nitta';
+  wordButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.word===word)));
+  playSelection();
+}
+function updateDrive(){
+  const scene=comparisonScenes[selectedWord], comparing=scene&&selectedTheory!=='nitta';
+  const limited=selectedTheory!=='nitta', available=Object.keys(comparisonScenes);
+  for(const button of wordButtons){
+    const enabled=!limited||available.includes(button.dataset.word);
+    button.disabled=!enabled;
+    button.classList.toggle('is-available',limited&&enabled);
+  }
+  $('palette-scope').hidden=!limited;
+  $('palette-scope').textContent=limited?driveTheories[selectedTheory].name+'で再生できる言葉　'+available.join('・'):'';
+  for(const [key,button] of driveButtons){
+    button.setAttribute('aria-pressed',String(key===selectedTheory));
+  }
+  const theory=driveTheories[selectedTheory];
+  $('drive-summary').textContent=theory.name+'　'+theory.summary;
+  $('drive-scene').hidden=!scene;
+  $('drive-scene').textContent=scene?.scene??'';
+  $('drive-branches').hidden=!comparing;
+  $('drive-caption').hidden=!selectedWord;
+  $('drive-axes').hidden=!selectedWord;
+  $('drive-kind').textContent=driveTheories[selectedTheory].kind;
+  if(comparing)branchButtons.forEach((button,i)=>{
+    button.textContent=scene.branches[i].label;
+    button.setAttribute('aria-pressed',String(i===selectedBranch));
+  });
+}
+function playSelection(){
+  if(selectedTheory==='nitta'){playRoute(...wordRoutes[selectedWord][0]);return}
+  playRoute(comparisonScenes[selectedWord].branches[selectedBranch].key+selectedTheory,0);
+}
+function updateRelated(){
+  const choices=wordRoutes[selectedWord], group=$('related-routes');
+  if(activeLoop.comparison){group.hidden=true;return}
+  // Reuse buttons while switching routes so focus stays on the pressed button.
+  if(group.dataset.word!==selectedWord){
+    group.dataset.word=selectedWord;group.replaceChildren();
+    if(choices.length>1)for(const [key,step] of choices){
+      const b=document.createElement('button');b.type='button';b.textContent=loops[key].title;b.dataset.key=key;
+      b.onclick=()=>playRoute(key,step);group.append(b);
+    }
+  }
+  group.hidden=choices.length<2;
+  for(const b of group.children)b.setAttribute('aria-pressed',String(loops[b.dataset.key]===activeLoop));
+}
+function playRoute(key,step){
+  activeLoop=loops[key];
+  const route=activeLoop;
+  $('loop-play').hidden=false;
+  const supplement=wordNotes[selectedWord];
+  const note=route.comparison?'分岐を選んだままシェラーとバレットを替えると、途中で通る点が変わります。':supplement?.[key]??supplement?.text;
+  $('player-title').textContent=route.comparison?selectedWord+' ― '+route.title:supplement?.title??route.title;
+  $('player-note').textContent=note??'';
+  $('player-note').hidden=!note;
+  $('explore').hidden=false;
+  const stepLabel=route.comparison?'場面の段階':'因子';
+  $('explore-title').textContent='「'+selectedWord+'」の'+stepLabel+'・経路・座標を詳しく見る';
+  $('loop-title').textContent=route.title;
+  $('loop-intro').textContent=stepLabel+'を選ぶと、その位置と説明を確認できます。';
+  $('loop-steps').setAttribute('aria-label','再生中の経路の'+stepLabel);
+  $('loop-branch').textContent=route.branch??'';$('loop-branch').hidden=!route.branch;
+  $('loop-legend').textContent=route.comparison?'各点はこの場面で起きることを表します。論者の因子名や固定の順序ではなく、三軸で比較するための配置です。':route.adapted?'理論を手がかりに、この場面を三軸に置いてみた経路です。':key==='forgive'
+    ?'実線は原文に明記された活性化。点線は比較用のつなぎです。'
+    :'矢印は原文にあるつながり。座標と移動の見せ方は試作です。';
+  const theory=driveTheories[selectedTheory];
+  $('loop-source').href=route.comparison?theory.ref:route.ref;
+  $('loop-source').textContent=(route.comparison?'参照論文':'原文')+'「'+(route.comparison?theory.title:route.refTitle)+'」';
+  $('route-math').hidden=!!route.comparison||!(route.open||route.atlasRoute);$('route-math').open=false;
+  loopButtons.forEach((b,i)=>{b.hidden=i>=route.data.length;b.textContent=route.data[i]?(i+1)+'　'+route.data[i][0]:''});
+  updateDrive();updateRelated();syncLayers();startLoop(step);
+}
+function startLoop(step=0){
+  showStep(step);loopStartIndex=step;loopStarted=performance.now();
+  $('loop-play').setAttribute('aria-pressed','true');$('loop-play').textContent='停止';
+}
+$('loop-play').onclick=()=>{
+  if(loopStarted!==null){stopLoop();showStep(loopStep);return}
+  startLoop(loopStartIndex);
+};
+updateDrive();syncLayers();
+function resize(){
+  width=surface.clientWidth||1;height=surface.clientHeight||1;
+  const d=Math.min(devicePixelRatio||1,2), size=2.12, ratio=width/height;
+  camera.left=-size*Math.max(1,ratio);camera.right=-camera.left;
+  camera.top=size*Math.max(1,1/ratio);camera.bottom=-camera.top;
+  camera.near=.1;camera.far=50;camera.updateProjectionMatrix();
+  if(renderer){renderer.setPixelRatio(d);renderer.setSize(width,height,false)}
+  else{canvas.width=Math.round(width*d);canvas.height=Math.round(height*d);ctx.setTransform(d,0,0,d,0,0)}
+}
+new ResizeObserver(resize).observe(surface);resize();
+function project(v){const p=v.clone().project(camera);return [(p.x+1)*width/2,(1-p.y)*height/2]}
+function color(n){return '#'+n.toString(16).padStart(6,'0')}
+function paintFallback(){
+  ctx.clearRect(0,0,width,height);
+  const [x,y]=project(new T.Vector3()),r=R*width/(camera.right-camera.left);
+  const g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,color(navy)+'09');g.addColorStop(.9,color(navy)+'12');g.addColorStop(1,color(navy)+'30');
+  function circle(x,y,r,fill){ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);ctx.fillStyle=fill;ctx.fill()}
+  function line(arr,stroke,w){if(arr.length<2)return;ctx.beginPath();arr.forEach((v,i)=>{const [a,b]=project(v);i?ctx.lineTo(a,b):ctx.moveTo(a,b)});ctx.strokeStyle=stroke;ctx.lineWidth=w;ctx.stroke()}
+  circle(x,y,r,g);
+  rings.forEach((a,i)=>line(a,color(palette[i])+'58',1));
+  axisSegments.forEach((a,i)=>line(a,color(palette[i])+'8c',1));
+  if(activeLoop){
+    const tint=color(activeLoop.color);
+    for(const e of activeLoop.edges){
+      ctx.setLineDash(e.schematic?[4,4]:[]);line(e.positions,e.schematic?tint+'79':tint,1.5);ctx.setLineDash([]);
+      if(e.arrow)line(e.arrow,tint,1.5);
+    }
+    activeLoop.points.forEach(p=>circle(...project(p),3.5,tint));
+  }
+  circle(x,y,2,color(mid));
+  if(dot.visible){const d=project(dot.position);circle(...d,12,color(gold)+'30');circle(...d,5,color(gold))}
+}
+$('view').onclick=()=>{yaw=.61;pitch=.33;spin=false;updateSpin()};
+function updateSpin(){$('spin').setAttribute('aria-pressed',String(spin));$('spin').textContent=spin?'回転を止める':'自動回転'}
+$('spin').onclick=()=>{spin=!spin;updateSpin()};
+surface.onpointerdown=e=>{if(!e.isPrimary||e.button!==0)return;surface.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY];spin=false;updateSpin()};
+surface.onpointermove=e=>{if(!drag||!e.isPrimary)return;yaw-=(e.clientX-drag[0])*.009;pitch=T.MathUtils.clamp(pitch+(e.clientY-drag[1])*.009,-1.35,1.35);drag=[e.clientX,e.clientY]};
+surface.onlostpointercapture=()=>{drag=null};
+surface.onkeydown=e=>{const d={ArrowLeft:[.12,0],ArrowRight:[-.12,0],ArrowUp:[0,.12],ArrowDown:[0,-.12]}[e.key];if(!d)return;e.preventDefault();spin=false;updateSpin();yaw+=d[0];pitch=T.MathUtils.clamp(pitch+d[1],-1.35,1.35)};
+function draw(now){
+  const dt=previous?Math.min((now-previous)/1000,.05):0;previous=now;
+  if(spin)yaw+=dt*.26;
+  if(loopStarted!==null){
+    const elapsed=loopStartIndex+Math.max(0,(now-loopStarted)/1800), count=activeLoop.curves.length;
+    if(activeLoop.open&&elapsed>=count){
+      showStep(activeLoop.points.length-1);stopLoop();
+    }else{
+      const t=elapsed%count,i=Math.floor(t);
+      if(i!==loopStep)showStep(i,false);
+      const f=reduced.matches?0:T.MathUtils.smoothstep(t-i,0,.84);
+      setDot(activeLoop.curves[i].getPoint(f));
+    }
+  }
+  camera.position.set(5*Math.cos(pitch)*Math.sin(yaw),5*Math.sin(pitch),5*Math.cos(pitch)*Math.cos(yaw));camera.lookAt(0,0,0);camera.updateMatrixWorld();
+  if(renderer)renderer.render(scene,camera);else paintFallback();
+  for(const [n,v] of [...labelNodes,...(activeLoop?.nodes??[])]){const [a,b]=project(v);n.style.left=a+'px';n.style.top=b+'px'}
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

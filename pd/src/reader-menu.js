@@ -17,8 +17,8 @@ if (menuElement && toggleButton) {
         knowledgeEntries: {},
         translate,
         lang,
-        // 読み物ページは reader/ の下にあるので、サイトの根は一つ上
-        siteRoot: new URL('../', location.href).pathname,
+        // src/ の一つ上。深い階層の試作ページから開いても同じサイトの根を指す。
+        siteRoot: new URL('../', import.meta.url).pathname,
     });
     toggleButton.textContent = translate('menu.toggle');
 

@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 128,
-  "mapped_pages": 107,
+  "pages": 129,
+  "mapped_pages": 108,
   "sho": 296,
   "touched": 41,
   "chu": 66,
@@ -546,7 +546,8 @@
         "emotional-processing",
         "self-other-boundary",
         "william-james-self-ja",
-        "emotion"
+        "emotion",
+        "emotion-history"
        ]
       },
       {
@@ -610,7 +611,8 @@
         "thinking",
         "thinking-dispositions",
         "inseparable-abilities",
-        "emotion"
+        "emotion",
+        "emotion-history"
        ]
       },
       {
@@ -2530,6 +2532,7 @@
   "einstein-rosen-bridge": "つながっているのに、通れない橋",
   "looking-closer": "細かく見ていくと、何が起きるか",
   "negative-capability": "ネガティブ・ケイパビリティとは",
-  "emotion": "感情とは"
+  "emotion": "感情とは",
+  "emotion-history": "感情は、どう言われてきたか"
  }
 }

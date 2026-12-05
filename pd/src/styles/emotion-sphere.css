@@ -1,0 +1,126 @@
+/* The reader styles provide the page shell. These rules lay out the experiment. */
+body.reader-flow.emotion-sphere .reader-wrap {
+    max-width: 1100px;
+    padding-top: 3rem;
+}
+
+.emotion-sphere .article-copy {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--glass-border-faint);
+}
+
+.emotion-sphere .reader-article :is(.visual-trial, .article-copy) > h2 {
+    margin: 0 0 0.6rem;
+    font-size: clamp(1.2rem, 3vw, 1.5rem);
+    color: var(--navy);
+}
+
+.emotion-sphere .visual-trial-lead,
+.emotion-sphere .article-copy :is(p, dl),
+.emotion-sphere .reader-lead { max-width: 72ch; }
+.emotion-sphere .article-copy dl > div { margin-bottom: 0.85rem; }
+.emotion-sphere .article-copy dt { font-weight: 500; }
+.emotion-sphere .article-copy dd { margin-top: 0.2em; color: var(--mid); line-height: 1.75; }
+.emotion-sphere .trial-notes > div { border-left: 2px solid var(--glass-border-faint); padding-left: 0.8rem; }
+
+.emotion-sphere .layout {
+    display: grid;
+    grid-template-columns: minmax(250px, 320px) minmax(0, 1fr);
+    gap: clamp(12px, 2.8vw, 30px);
+    align-items: start;
+}
+
+.emotion-sphere .control { min-width: 0; padding: clamp(12px, 2vw, 20px); }
+.emotion-sphere .control h2 { font-size: 1.05rem; color: var(--navy); margin: 0 0 0.7rem; }
+.emotion-sphere .viewer { min-width: 0; }
+
+.emotion-sphere .stage {
+    position: relative;
+    overflow: hidden;
+    height: clamp(320px, 43vw, 490px);
+    background: radial-gradient(ellipse at 50% 43%, var(--glass-bg-strong), var(--glass-bg-faint));
+    border: 1px solid var(--glass-border-faint);
+    border-radius: 12px;
+}
+
+.emotion-sphere :is(#scene, #labels) { position: absolute; inset: 0; }
+.emotion-sphere #scene { touch-action: none; cursor: grab; }
+.emotion-sphere #scene:active { cursor: grabbing; }
+.emotion-sphere #scene:focus-visible { outline-offset: -3px; }
+.emotion-sphere #scene canvas { display: block; width: 100%; height: 100%; }
+.emotion-sphere #labels { pointer-events: none; overflow: hidden; }
+
+.emotion-sphere :is(.axis-label, .pin-label) {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    background: var(--glass-bg-strong);
+    border: 1px solid var(--glass-border-faint);
+    border-radius: 6px;
+    color: var(--axis, var(--navy));
+    font-size: 0.85rem;
+    white-space: nowrap;
+    padding: 1px 7px;
+}
+
+.emotion-sphere .pin-label { font-size: 0.7rem; transform: translate(10px, -140%); }
+.emotion-sphere .pin-label.is-step { max-width: 9em; white-space: normal; line-height: 1.25; }
+.emotion-sphere .topnote { position: absolute; pointer-events: none; left: 12px; top: 12px; color: var(--mid); font-size: 0.75rem; }
+.emotion-sphere .stagebar { position: absolute; left: 10px; right: 10px; bottom: 10px; }
+
+.emotion-sphere :is(.buttons, .stagebar) { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.emotion-sphere .reader-article button {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 6px 10px;
+    background: var(--glass-bg-strong);
+    color: var(--navy);
+    border: 1px solid var(--glass-border-faint);
+    border-radius: 8px;
+    font: 500 0.84rem/1.35 var(--sans);
+    cursor: pointer;
+}
+
+.emotion-sphere .reader-article button:enabled:hover { border-color: var(--navy); }
+.emotion-sphere .reader-article :is(button, summary, #scene):focus-visible { outline: 2px solid var(--navy); }
+.emotion-sphere .reader-article button:disabled { opacity: 0.42; cursor: default; }
+.emotion-sphere .reader-article button:is([aria-pressed="true"], [aria-current="step"], .primary) {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: var(--white);
+}
+
+.emotion-sphere .atlas-words { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+.emotion-sphere .atlas-words button { width: 100%; min-width: 0; min-height: 52px; padding-inline: 4px; }
+.emotion-sphere .atlas-words button small { display: block; font-size: 0.68rem; line-height: 1.3; }
+.emotion-sphere .atlas-words button.is-available[aria-pressed="false"] { border-color: var(--gold); }
+.emotion-sphere .theory-picker { margin-bottom: 0.75rem; }
+.emotion-sphere .step-list { display: grid; gap: 6px; margin: 0.75rem 0; }
+.emotion-sphere .step-list button { text-align: left; }
+
+.emotion-sphere .reader-article .hint { color: var(--mid); font: 400 0.82rem/1.65 var(--sans); margin: 0.35rem 0; }
+.emotion-sphere .player { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 60px; padding: 8px 0; }
+.emotion-sphere .player-title { font-weight: 500; }
+.emotion-sphere .player button { flex: none; }
+.emotion-sphere .reader-article .player-note { padding-left: 0.6rem; border-left: 2px solid var(--gold); }
+.emotion-sphere .reader-article :is(.player-note, .drive-caption, #drive-summary) { font: 400 0.86rem/1.65 var(--sans); margin-bottom: 0.5rem; }
+.emotion-sphere .drive-caption strong { display: block; color: var(--navy); }
+.emotion-sphere .drive-box,
+.emotion-sphere .theory-card { margin-bottom: 0.65rem; padding: 0.75rem; border: 1px solid var(--glass-border-soft); border-radius: 10px; }
+.emotion-sphere .drive-box h3,
+.emotion-sphere .theory-card h3 { margin: 0 0 0.4rem; }
+.emotion-sphere .branch { padding-left: 0.6rem; border-left: 2px solid var(--coral); }
+.emotion-sphere .explore { margin-top: 0.6rem; }
+.emotion-sphere #related-routes { margin-top: 0.65rem; }
+.emotion-sphere [hidden] { display: none !important; }
+
+@media (max-width: 768px) {
+    .emotion-sphere .layout { grid-template-columns: minmax(0, 1fr); }
+    .emotion-sphere .atlas-words { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .emotion-sphere .stage { height: clamp(264px, 64vw, 405px); }
+}
+
+@media (max-width: 480px) {
+    .emotion-sphere .atlas-words { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .emotion-sphere .atlas-words button { min-height: 44px; }
+}
