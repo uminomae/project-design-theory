@@ -915,6 +915,105 @@
       "heading": null,
       "ja": "技術者、技術官僚、官僚、各種の専門職が、この段階に落ち着く",
       "en": "Engineering types, technocrats, bureaucrats and many professionals are at home here"
+    },
+    {
+      "id": "conf-instr",
+      "stage": "conformist",
+      "aspect": "trait",
+      "source": "cg2013",
+      "page": "34",
+      "heading": null,
+      "ja": "自分で始める自由より、はっきりした指示や助言や導きを好む"
+    },
+    {
+      "id": "conf-uncert",
+      "stage": "conformist",
+      "aspect": "trait",
+      "source": "cg2013",
+      "page": "31",
+      "heading": null,
+      "ja": "不確かさや相反する気持ちは、自分そのものをおびやかすので、まだ意識に上らない"
+    },
+    {
+      "id": "ex-right",
+      "stage": "expert",
+      "aspect": "trait",
+      "source": "cg2013",
+      "page": "37",
+      "heading": null,
+      "ja": "正しいことをするより、物事を正しくすることに目が向く"
+    },
+    {
+      "id": "ex-eff",
+      "stage": "expert",
+      "aspect": "trait",
+      "source": "cg2013",
+      "page": "38",
+      "heading": null,
+      "ja": "手順を磨き、効率を上げるのが得意。ほかのやり方でもうまくできるとは、まだ思い描けない"
+    },
+    {
+      "id": "ach-control",
+      "stage": "achiever",
+      "aspect": "trait",
+      "source": "cg2013",
+      "page": "48",
+      "heading": null,
+      "ja": "人が統制できる度合いを、高く見積もりやすい"
+    },
+    {
+      "id": "pl-process",
+      "stage": "pluralist",
+      "aspect": "trait",
+      "source": "cg2013",
+      "page": "57",
+      "heading": null,
+      "ja": "関心は、成果から、過程と関係へ移る"
+    },
+    {
+      "id": "st-history",
+      "stage": "strategist",
+      "aspect": "trait",
+      "source": "cg2013",
+      "page": "62–63",
+      "heading": null,
+      "ja": "時間の枠は、歴史の視野と一生の見通し"
+    },
+    {
+      "id": "st-limits",
+      "stage": "strategist",
+      "aspect": "trait",
+      "source": "cg2013",
+      "page": "64",
+      "heading": null,
+      "ja": "自分が統制できることの限りを、ずっとよく知っている"
+    },
+    {
+      "id": "st-paradox",
+      "stage": "strategist",
+      "aspect": "trait",
+      "source": "cg2013",
+      "page": "71",
+      "heading": null,
+      "ja": "逆説と解けない問いを、状況の見積もりの一部として抱える"
+    },
+    {
+      "id": "ca-uncert",
+      "stage": "construct-aware",
+      "aspect": "trait",
+      "source": "cg2013",
+      "page": "76",
+      "heading": null,
+      "ja": "確かだと思えたことをすべて問い直す、行き渡った分からなさ"
+    },
+    {
+      "id": "ca-seeds",
+      "stage": "construct-aware",
+      "aspect": "trait",
+      "source": "cg2013",
+      "page": "84",
+      "heading": null,
+      "ja": "芽が出るか分からない種をまくことも、することの一部"
     }
   ],
   "readings": [
@@ -1822,6 +1921,524 @@
           "ca-main-2"
         ],
         "text": "不安とおそれ：ほとんど誰にも理解されないと恐れ、そう恐れる自分を思い上がりではないかと案じること（p.85）"
+      }
+    },
+    {
+      "id": "susumekata-project-self-protective",
+      "word": "susumekata-project",
+      "stage": "self-protective",
+      "text": "誰かが自分を使うための枠に見えるかもしれない。取り分があれば乗り、無ければ距離を置くかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-rules"
+        ],
+        "text": "不安とおそれ：支配され、操られ、だまされること（p.27）。規則や正しさ：決まりは、主に目先の得か、罰を避けるために守る（p.25）"
+      }
+    },
+    {
+      "id": "susumekata-project-conformist",
+      "word": "susumekata-project",
+      "stage": "conformist",
+      "text": "自分の属するチームそのもの、として受け取るかもしれない。終わりは、居場所がなくなることに感じられるかもしれない",
+      "basis": {
+        "items": [
+          "conf-main"
+        ],
+        "text": "不安とおそれ：属せないこと、追い出されること（p.34）"
+      }
+    },
+    {
+      "id": "susumekata-project-expert",
+      "word": "susumekata-project",
+      "stage": "expert",
+      "text": "自分の腕を示す場、として受け取るかもしれない",
+      "basis": {
+        "items": [
+          "ex-main"
+        ],
+        "text": "不安とおそれ：見つけたばかりの、自分の特別さを失うこと（p.40）"
+      }
+    },
+    {
+      "id": "susumekata-project-achiever",
+      "word": "susumekata-project",
+      "stage": "achiever",
+      "text": "目標に向かう取り組み。先は読めて、見通しどおりに運べるもの、と受け取るかもしれない",
+      "basis": {
+        "items": [
+          "ach-control"
+        ],
+        "text": "特徴：人が統制できる度合いを、高く見積もりやすい（p.48）"
+      }
+    },
+    {
+      "id": "susumekata-project-pluralist",
+      "word": "susumekata-project",
+      "stage": "pluralist",
+      "text": "人が関わり合う過程の場、として受け取るかもしれない",
+      "basis": {
+        "items": [
+          "pl-process"
+        ],
+        "text": "特徴：関心は、成果から、過程と関係へ移る（p.57）"
+      }
+    },
+    {
+      "id": "susumekata-project-strategist",
+      "word": "susumekata-project",
+      "stage": "strategist",
+      "text": "大きな流れの中の一つの試み、として受け取るかもしれない",
+      "basis": {
+        "items": [
+          "st-history"
+        ],
+        "text": "特徴：歴史の視野と一生の見通し（pp.62–63）"
+      }
+    },
+    {
+      "id": "susumekata-project-construct-aware",
+      "word": "susumekata-project",
+      "stage": "construct-aware",
+      "text": "区切り方しだいで現れるもの、として受け取るかもしれない",
+      "basis": {
+        "items": [
+          "ca-uncert"
+        ],
+        "text": "特徴：確かだと思えたことをすべて問い直す、行き渡った分からなさ（p.76）"
+      }
+    },
+    {
+      "id": "susumekata-outcome-self-protective",
+      "word": "susumekata-outcome",
+      "stage": "self-protective",
+      "text": "自分に何が返ってくるかで測るかもしれない。出なければ、誰かに奪われた、邪魔されたと感じるかもしれない",
+      "basis": {
+        "items": [
+          "sp-rules",
+          "sp-def"
+        ],
+        "text": "規則や正しさ：決まりは、主に目先の得か、罰を避けるために守る（p.25）。防衛：人のせいにする。投影（p.27）"
+      }
+    },
+    {
+      "id": "susumekata-outcome-conformist",
+      "word": "susumekata-outcome",
+      "stage": "conformist",
+      "text": "上の人やみんなに認められることが成果に感じられるかもしれない。出なかった成果は、良い面だけで語られるかもしれない",
+      "basis": {
+        "items": [
+          "conf-main-2",
+          "conf-def"
+        ],
+        "text": "不安とおそれ：大事な人に認められないこと、見捨てられること（p.34）。防衛：良い面だけを見る（pp.33–34）"
+      }
+    },
+    {
+      "id": "susumekata-outcome-expert",
+      "word": "susumekata-outcome",
+      "stage": "expert",
+      "text": "使われるかどうかより、出来の確かさと品質で測るかもしれない",
+      "basis": {
+        "items": [
+          "ex-right"
+        ],
+        "text": "特徴：正しいことをするより、物事を正しくすることに目が向く（p.37）"
+      }
+    },
+    {
+      "id": "susumekata-outcome-achiever",
+      "word": "susumekata-outcome",
+      "stage": "achiever",
+      "text": "達成した目標と数字で測るかもしれない。届かなかった所は、見ないでおかれるかもしれない",
+      "basis": {
+        "items": [
+          "ach-fear-2",
+          "ach-def"
+        ],
+        "text": "不安とおそれ：前進と統制を失うこと（p.50）。防衛：影の抑え込み（p.49）"
+      }
+    },
+    {
+      "id": "susumekata-outcome-pluralist",
+      "word": "susumekata-outcome",
+      "stage": "pluralist",
+      "text": "結果より、関わった人それぞれにとっての意味で見るかもしれない。数字だけの成果は、競争への引き戻しに見えるかもしれない",
+      "basis": {
+        "items": [
+          "pl-dep-a"
+        ],
+        "text": "不安とおそれ：達成者の競争へ吸い戻されること（p.58）"
+      }
+    },
+    {
+      "id": "susumekata-outcome-strategist",
+      "word": "susumekata-outcome",
+      "stage": "strategist",
+      "text": "長い目で見た変化で見るかもしれない。果たせなかったことを、肯定的に捉え直すかもしれない",
+      "basis": {
+        "items": [
+          "st-history",
+          "st-def"
+        ],
+        "text": "特徴：歴史の視野と一生の見通し（pp.62–63）。防衛：肯定的な捉え直し（p.72）"
+      }
+    },
+    {
+      "id": "susumekata-outcome-construct-aware",
+      "word": "susumekata-outcome",
+      "stage": "construct-aware",
+      "text": "誰が何を成果と呼ぶか、という語りの一つと見るかもしれない。芽が出るか分からないものも成果に含めるかもしれない",
+      "basis": {
+        "items": [
+          "ca-seeds"
+        ],
+        "text": "特徴：芽が出るか分からない種をまくことも、することの一部（p.84）"
+      }
+    },
+    {
+      "id": "susumekata-pm-self-protective",
+      "word": "susumekata-pm",
+      "stage": "self-protective",
+      "text": "見張られ、縛られることに見えるかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc"
+        ],
+        "text": "不安とおそれ：支配され、操られ、だまされること（p.27）"
+      }
+    },
+    {
+      "id": "susumekata-pm-conformist",
+      "word": "susumekata-pm",
+      "stage": "conformist",
+      "text": "はっきり指示してくれる人の役目、と受け取るかもしれない",
+      "basis": {
+        "items": [
+          "conf-instr"
+        ],
+        "text": "特徴：自分で始める自由より、はっきりした指示を好む（p.34）"
+      }
+    },
+    {
+      "id": "susumekata-pm-expert",
+      "word": "susumekata-pm",
+      "stage": "expert",
+      "text": "正しい手順と技法の体系、と受け取るかもしれない。うまくいかないのは、手順を守らない人のせいに見えるかもしれない",
+      "basis": {
+        "items": [
+          "ex-eff",
+          "ex-def"
+        ],
+        "text": "特徴：手順を磨き、効率を上げるのが得意（p.38）。防衛：構造や道具や他人の無能のせいにする（p.39）"
+      }
+    },
+    {
+      "id": "susumekata-pm-achiever",
+      "word": "susumekata-pm",
+      "stage": "achiever",
+      "text": "進行を管理し、目標に届かせる仕組み、と受け取るかもしれない",
+      "basis": {
+        "items": [
+          "ach-fear-2"
+        ],
+        "text": "不安とおそれ：前進と統制を失うこと（p.50）"
+      }
+    },
+    {
+      "id": "susumekata-pm-pluralist",
+      "word": "susumekata-pm",
+      "stage": "pluralist",
+      "text": "統制する役目に居心地の悪さを感じ、決めることを避けるかもしれない",
+      "basis": {
+        "items": [
+          "pl-text"
+        ],
+        "text": "不安とおそれ：一方的と見られるのをおそれて、誰も先に立って決めなくなることがある（p.59）"
+      }
+    },
+    {
+      "id": "susumekata-pm-strategist",
+      "word": "susumekata-pm",
+      "stage": "strategist",
+      "text": "状況に合わせて仕立てる営み、と受け取るかもしれない",
+      "basis": {
+        "items": [
+          "st-limits"
+        ],
+        "text": "特徴：自分が統制できることの限りを、ずっとよく知っている（p.64）"
+      }
+    },
+    {
+      "id": "susumekata-pm-construct-aware",
+      "word": "susumekata-pm",
+      "stage": "construct-aware",
+      "text": "人が作った枠の一つ。括弧に入れて使うかもしれない",
+      "basis": {
+        "items": [
+          "ca-def"
+        ],
+        "text": "防衛：括弧に入れる（p.84）"
+      }
+    },
+    {
+      "id": "susumekata-process-self-protective",
+      "word": "susumekata-process",
+      "stage": "self-protective",
+      "text": "決め方を変える話には、裏があるように聞こえるかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc"
+        ],
+        "text": "不安とおそれ：支配され、操られ、だまされること（p.27）"
+      }
+    },
+    {
+      "id": "susumekata-process-conformist",
+      "word": "susumekata-process",
+      "stage": "conformist",
+      "text": "「ここでのやり方」があるもので、変えることは外れることに見えるかもしれない。変えたいと思っても、口にしないかもしれない",
+      "basis": {
+        "items": [
+          "tm-conf",
+          "conf-def"
+        ],
+        "text": "特徴：決まりに沿って動きたがる（p.29）。防衛：葛藤を避ける（pp.33–34）"
+      }
+    },
+    {
+      "id": "susumekata-process-expert",
+      "word": "susumekata-process",
+      "stage": "expert",
+      "text": "自分のやり方が正しいやり方で、別案は、それを崩すものに見えるかもしれない",
+      "basis": {
+        "items": [
+          "ex-eff"
+        ],
+        "text": "特徴：ほかのやり方でもうまくできるとは、まだ思い描けない（p.38）"
+      }
+    },
+    {
+      "id": "susumekata-process-achiever",
+      "word": "susumekata-process",
+      "stage": "achiever",
+      "text": "目標に届くためなら変えてよい道具、と受け取るかもしれない。ただ、遅れる変更は受け入れにくいかもしれない",
+      "basis": {
+        "items": [
+          "ach-fear-2"
+        ],
+        "text": "不安とおそれ：前進と統制を失うこと（p.50）"
+      }
+    },
+    {
+      "id": "susumekata-process-pluralist",
+      "word": "susumekata-process",
+      "stage": "pluralist",
+      "text": "問い直すことには共感しながら、誰が決めるのかが気になるかもしれない",
+      "basis": {
+        "items": [
+          "pl-text"
+        ],
+        "text": "不安とおそれ：一方的と見られるのをおそれて、誰も先に立って決めなくなることがある（p.59）"
+      }
+    },
+    {
+      "id": "susumekata-process-strategist",
+      "word": "susumekata-process",
+      "stage": "strategist",
+      "text": "場に応じて見直し続ける構え、と受け取るかもしれない。見直しの名で、ほかの人を自分の見立てに合わせてしまうかもしれない",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-main-3"
+        ],
+        "text": "特徴：自分が統制できることの限りを、ずっとよく知っている（p.64）。不安とおそれ：正義や寛容のような原理に沿って生きられないこと（p.72）"
+      }
+    },
+    {
+      "id": "susumekata-process-construct-aware",
+      "word": "susumekata-process",
+      "stage": "construct-aware",
+      "text": "人がつくる物語、と受け取るかもしれない",
+      "basis": {
+        "items": [
+          "ca-uncert"
+        ],
+        "text": "特徴：確かだと思えたことをすべて問い直す、行き渡った分からなさ（p.76）"
+      }
+    },
+    {
+      "id": "susumekata-plan-self-protective",
+      "word": "susumekata-plan",
+      "stage": "self-protective",
+      "text": "先の段取りより、目の前で動くことのほうが確かに感じられるかもしれない。相手が自分を縛る約束にも、自分が相手を縛る約束にもなるかもしれない",
+      "basis": {
+        "items": [
+          "tm-sp",
+          "sp-preocc"
+        ],
+        "text": "特徴：考えと計画の人でなく、行動の人（p.25）。不安とおそれ：支配され、操られ、だまされること（p.27）"
+      }
+    },
+    {
+      "id": "susumekata-plan-conformist",
+      "word": "susumekata-plan",
+      "stage": "conformist",
+      "text": "先は決まっているもの、として持っておきたいかもしれない。計画どおりでない知らせは、無かったことにされるかもしれない",
+      "basis": {
+        "items": [
+          "conf-uncert",
+          "conf-def"
+        ],
+        "text": "特徴：不確かさや相反する気持ちは、まだ意識に上らない（p.31）。防衛：問題を否認する（pp.33–34）"
+      }
+    },
+    {
+      "id": "susumekata-plan-expert",
+      "word": "susumekata-plan",
+      "stage": "expert",
+      "text": "正確に書かれた手続き、と受け取るかもしれない。外れは、書き方の不備か、守らなかった人の問題として説明されるかもしれない",
+      "basis": {
+        "items": [
+          "ex-def"
+        ],
+        "text": "防衛：合理化（p.39）"
+      }
+    },
+    {
+      "id": "susumekata-plan-achiever",
+      "word": "susumekata-plan",
+      "stage": "achiever",
+      "text": "未来は予想できる、という前提に立ちやすいかもしれない。人の作った計画に従うことは、引き戻しに感じられるかもしれない",
+      "basis": {
+        "items": [
+          "ach-control",
+          "ach-fear"
+        ],
+        "text": "特徴：人が統制できる度合いを、高く見積もりやすい（p.48）。不安とおそれ：依存と服従へ引き戻されること（p.50）"
+      }
+    },
+    {
+      "id": "susumekata-plan-pluralist",
+      "word": "susumekata-plan",
+      "stage": "pluralist",
+      "text": "みんなの声を合わせた仮の合意、と受け取るかもしれない。極端には、どうせ計画など、と虚無に向かうかもしれない",
+      "basis": {
+        "items": [
+          "tm-pl",
+          "pl-def"
+        ],
+        "text": "先の時間：未来は本当には知りえない（p.61）。防衛：「すべては相対的だ」という感じに対する、皮肉と虚無（p.58）"
+      }
+    },
+    {
+      "id": "susumekata-plan-strategist",
+      "word": "susumekata-plan",
+      "stage": "strategist",
+      "text": "外れることも込みで立てる仮説、と受け取るかもしれない",
+      "basis": {
+        "items": [
+          "st-paradox"
+        ],
+        "text": "特徴：逆説と解けない問いを、状況の見積もりの一部として抱える（p.71）"
+      }
+    },
+    {
+      "id": "susumekata-plan-construct-aware",
+      "word": "susumekata-plan",
+      "stage": "construct-aware",
+      "text": "要るときに使う物語として、括弧に入れて持つかもしれない。そう見ていることを、周りに伝えにくいかもしれない",
+      "basis": {
+        "items": [
+          "ca-def",
+          "ca-main"
+        ],
+        "text": "防衛：括弧に入れる（p.84）。不安とおそれ：ほとんど誰にも理解されないとおそれること（p.85）"
+      }
+    },
+    {
+      "id": "susumekata-design-self-protective",
+      "word": "susumekata-design",
+      "stage": "self-protective",
+      "text": "何を作るかを決めることが、誰が上に立つかの話に見えるかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc"
+        ],
+        "text": "不安とおそれ：支配され、操られ、だまされること（p.27）"
+      }
+    },
+    {
+      "id": "susumekata-design-conformist",
+      "word": "susumekata-design",
+      "stage": "conformist",
+      "text": "決まった型に沿って形にすること、と受け取るかもしれない。何を作るかは、上が決めることに見えるかもしれない",
+      "basis": {
+        "items": [
+          "tm-conf",
+          "conf-def"
+        ],
+        "text": "特徴：決まりに沿って動きたがる（p.29）。防衛：困ったら上の人に尋ねる（pp.33–34）"
+      }
+    },
+    {
+      "id": "susumekata-design-expert",
+      "word": "susumekata-design",
+      "stage": "expert",
+      "text": "専門の腕で形を整えること、と受け取るかもしれない。専門の外からの「デザインから考えよう」は、口出しに聞こえるかもしれない",
+      "basis": {
+        "items": [
+          "ex-main"
+        ],
+        "text": "不安とおそれ：見つけたばかりの、自分の特別さを失うこと（p.40）"
+      }
+    },
+    {
+      "id": "susumekata-design-achiever",
+      "word": "susumekata-design",
+      "stage": "achiever",
+      "text": "目標に効率よく届く手段の設計、と受け取るかもしれない。目標そのものを問い直すデザインは、遠回りに見えるかもしれない",
+      "basis": {
+        "items": [
+          "ach-fear-2"
+        ],
+        "text": "不安とおそれ：前進と統制を失うこと（p.50）"
+      }
+    },
+    {
+      "id": "susumekata-design-pluralist",
+      "word": "susumekata-design",
+      "stage": "pluralist",
+      "text": "みんなで意味を作る過程、と受け取るかもしれない",
+      "basis": {
+        "items": [
+          "pl-process"
+        ],
+        "text": "特徴：関心は、成果から、過程と関係へ移る（p.57）"
+      }
+    },
+    {
+      "id": "susumekata-design-strategist",
+      "word": "susumekata-design",
+      "stage": "strategist",
+      "text": "何が問題なのかから見出し直すこと、と受け取るかもしれない",
+      "basis": {
+        "items": [
+          "st-paradox"
+        ],
+        "text": "特徴：逆説と解けない問いを、状況の見積もりの一部として抱える（p.71）"
+      }
+    },
+    {
+      "id": "susumekata-design-construct-aware",
+      "word": "susumekata-design",
+      "stage": "construct-aware",
+      "text": "語の枠そのものを問い直すこと、と受け取るかもしれない",
+      "basis": {
+        "items": [
+          "ca-uncert"
+        ],
+        "text": "特徴：確かだと思えたことをすべて問い直す、行き渡った分からなさ（p.76）"
       }
     }
   ],
@@ -2779,6 +3396,276 @@
         {
           "stage": "construct-aware",
           "reading": "susumekata-minaoshi-construct-aware"
+        }
+      ]
+    },
+    {
+      "id": "susumekata-project",
+      "page": "susumekata",
+      "lang": "ja",
+      "term": "プロジェクト",
+      "title": "「プロジェクト」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「プロジェクト」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いたおそれ・特徴・防衛のうち、同じ行の推測の元にしたものです。推測の列は、同じ行の根拠からこのページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、入れていません。",
+        "段階の上下は、優劣ではありません（「[発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "susumekata-project-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "susumekata-project-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "susumekata-project-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "susumekata-project-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "susumekata-project-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "susumekata-project-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "susumekata-project-construct-aware"
+        }
+      ]
+    },
+    {
+      "id": "susumekata-outcome",
+      "page": "susumekata",
+      "lang": "ja",
+      "term": "成果",
+      "title": "「成果」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「成果」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いたおそれ・特徴・防衛のうち、同じ行の推測の元にしたものです。推測の列は、同じ行の根拠からこのページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、入れていません。",
+        "段階の上下は、優劣ではありません（「[発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "susumekata-outcome-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "susumekata-outcome-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "susumekata-outcome-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "susumekata-outcome-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "susumekata-outcome-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "susumekata-outcome-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "susumekata-outcome-construct-aware"
+        }
+      ]
+    },
+    {
+      "id": "susumekata-pm",
+      "page": "susumekata",
+      "lang": "ja",
+      "term": "プロジェクトマネジメント",
+      "title": "「プロジェクトマネジメント」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「プロジェクトマネジメント」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いたおそれ・特徴・防衛のうち、同じ行の推測の元にしたものです。推測の列は、同じ行の根拠からこのページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、入れていません。",
+        "段階の上下は、優劣ではありません（「[発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "susumekata-pm-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "susumekata-pm-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "susumekata-pm-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "susumekata-pm-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "susumekata-pm-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "susumekata-pm-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "susumekata-pm-construct-aware"
+        }
+      ]
+    },
+    {
+      "id": "susumekata-process",
+      "page": "susumekata",
+      "lang": "ja",
+      "term": "進め方",
+      "title": "「進め方」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「進め方」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いたおそれ・特徴・防衛のうち、同じ行の推測の元にしたものです。推測の列は、同じ行の根拠からこのページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、入れていません。",
+        "段階の上下は、優劣ではありません（「[発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "susumekata-process-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "susumekata-process-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "susumekata-process-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "susumekata-process-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "susumekata-process-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "susumekata-process-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "susumekata-process-construct-aware"
+        }
+      ]
+    },
+    {
+      "id": "susumekata-plan",
+      "page": "susumekata",
+      "lang": "ja",
+      "term": "計画",
+      "title": "「計画」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「計画」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いたおそれ・特徴・防衛のうち、同じ行の推測の元にしたものです。推測の列は、同じ行の根拠からこのページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、入れていません。",
+        "段階の上下は、優劣ではありません（「[発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "susumekata-plan-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "susumekata-plan-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "susumekata-plan-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "susumekata-plan-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "susumekata-plan-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "susumekata-plan-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "susumekata-plan-construct-aware"
+        }
+      ]
+    },
+    {
+      "id": "susumekata-design",
+      "page": "susumekata",
+      "lang": "ja",
+      "term": "デザイン",
+      "title": "「デザイン」の受け取られ方（構想を含む）",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「デザイン」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いたおそれ・特徴・防衛のうち、同じ行の推測の元にしたものです。推測の列は、同じ行の根拠からこのページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、入れていません。",
+        "段階の上下は、優劣ではありません（「[発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "susumekata-design-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "susumekata-design-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "susumekata-design-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "susumekata-design-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "susumekata-design-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "susumekata-design-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "susumekata-design-construct-aware"
         }
       ]
     },
