@@ -74,6 +74,15 @@ run "道具：原典を探す find-source（書誌の読み取り・分類・突
 # 読み物の正本の「出典：」の行で、原典へのリンク（DOI か読んだ写し）が無い出典。一件でもあれば止める（pjdhiro 2026-11-11
 # 「原典への参照リンクはマナーとして義務に」・docs/rules/sources.md §10）。
 run "pd：読み物の出典に原典へのリンク" node scripts/check-source-links.mjs --strict all,wiki
+# 読み物に、本文を確かめていない出典（未照合・上げた人の分からない写しだけで読んだもの）を載せていないか。
+# 載せるのは原典の本文で確かめたものだけ（docs/rules/sources.md §3-3・§5-8）。照合の状態は手元の記録に置く。
+# 頼む文が「未照合は状態と理由を添えて」と書いていて、読み物に三冊を載せた（2026-12-05・society-stages）。
+unverified_in_reader() {
+  local hits
+  hits=$(git grep -n -I -E '未照合|上げた人の分からない写し' -- 'pd/knowledge/research/*/READER-*.md' 'pd/reader/*.html')
+  [ -z "$hits" ] || { echo "$hits" | cut -c1-200; echo "   本文を確かめていない出典は読み物に載せない。その論を外すか、正規の写しで読んでから載せる（sources.md §3-3）"; return 1; }
+}
+run "pd：読み物に本文を確かめていない出典が無い" unverified_in_reader
 
 # 公開するページ・データ・読み物の正本に、文字化け（U+FFFD）が無いか。scripts/ の中の検査の文字は除く。
 # 今までの project-design の ci.yml の文字化けの検査の考え方を継いだ（docs/TESTING.md）。
