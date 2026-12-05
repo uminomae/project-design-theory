@@ -1737,6 +1737,92 @@
         ],
         "text": "Anxiety and fear: Being understood by hardly anyone (p.85). Defenses: Sublimation, non-hostile humor, bracketing (p.84). Rules and rightness: Becomes aware of the very habit of automatically judging good and bad (pp.80–81)"
       }
+    },
+    {
+      "id": "susumekata-minaoshi-self-protective",
+      "word": "susumekata-minaoshi",
+      "stage": "self-protective",
+      "text": "どう聞こえうるか：相手が主導権を取りに来た。説明し直しても届かないわけ：説明が丁寧なほど、裏があるように聞こえる。何が失われないと分かれば、聞けるか：自分の取り分と立場",
+      "basis": {
+        "items": [
+          "sp-preocc"
+        ],
+        "text": "不安とおそれ：支配されること（p.27）"
+      }
+    },
+    {
+      "id": "susumekata-minaoshi-conformist",
+      "word": "susumekata-minaoshi",
+      "stage": "conformist",
+      "text": "どう聞こえうるか：みんなで決めたことを破る話。説明し直しても届かないわけ：定義を説明されても、輪を乱すことに変わりはない。何が失われないと分かれば、聞けるか：この集まりの一員でいること",
+      "basis": {
+        "items": [
+          "conf-main"
+        ],
+        "text": "不安とおそれ：属せないこと（p.34）"
+      }
+    },
+    {
+      "id": "susumekata-minaoshi-expert",
+      "word": "susumekata-minaoshi",
+      "stage": "expert",
+      "text": "どう聞こえうるか：自分のやり方が間違っていたという話。説明し直しても届かないわけ：理屈で説明されるほど、腕を否定されたように聞こえる。何が失われないと分かれば、聞けるか：これまでの腕と仕事の確かさ",
+      "basis": {
+        "items": [
+          "ex-main-3"
+        ],
+        "text": "不安とおそれ：人の見方に自分を開くと、今の確かさを失うこと（p.40）"
+      }
+    },
+    {
+      "id": "susumekata-minaoshi-achiever",
+      "word": "susumekata-minaoshi",
+      "stage": "achiever",
+      "text": "どう聞こえうるか：目標から遠ざかる遠回り。説明し直しても届かないわけ：進め方の理論より、早く着くかどうかが知りたい。何が失われないと分かれば、聞けるか：前に進むことと、舵を握っていること",
+      "basis": {
+        "items": [
+          "ach-fear-2"
+        ],
+        "text": "不安とおそれ：前進と統制を失うこと（p.50）"
+      }
+    },
+    {
+      "id": "susumekata-minaoshi-pluralist",
+      "word": "susumekata-minaoshi",
+      "stage": "pluralist",
+      "text": "どう聞こえうるか：問い直すことには賛成だが、誰が決めるのかが気になる話。説明し直しても届かないわけ：決め方が見えないと、賛成も反対もしにくい。何が失われないと分かれば、聞けるか：皆の声が聞かれ、押しつけにならないこと",
+      "basis": {
+        "items": [
+          "pl-parts",
+          "pl-text"
+        ],
+        "text": "不安とおそれ：自分の中の違う部分をまとめられないこと（p.58）。会議では、一方的と見られるのを恐れて決めにくくなることがある（p.59）"
+      }
+    },
+    {
+      "id": "susumekata-minaoshi-strategist",
+      "word": "susumekata-minaoshi",
+      "stage": "strategist",
+      "text": "どう聞こえうるか：当然の一手。説明し直しても届かないわけ：通じやすいが、自分の見立てに皆を合わせてしまうことがある。何が失われないと分かれば、聞けるか：それぞれの見立てが、自分の枠に入れられないこと",
+      "basis": {
+        "items": [
+          "st-main-3"
+        ],
+        "text": "不安とおそれ：自分がとりわけ大切にする、正義や寛容のような原理を生きられないこと（p.72）"
+      }
+    },
+    {
+      "id": "susumekata-minaoshi-construct-aware",
+      "word": "susumekata-minaoshi",
+      "stage": "construct-aware",
+      "text": "どう聞こえうるか：前も後も、人が作った物語。説明し直しても届かないわけ：その見方を言葉にしても、伝わりにくい。何が失われないと分かれば、聞けるか：そう見ていることが、置いていかれないこと",
+      "basis": {
+        "items": [
+          "ca-main",
+          "ca-main-2"
+        ],
+        "text": "不安とおそれ：ほとんど誰にも理解されないと恐れ、そう恐れる自分を思い上がりではないかと案じること（p.85）"
+      }
     }
   ],
   "tables": {
@@ -2648,6 +2734,51 @@
         {
           "stage": "unitive",
           "reading": "susumekata-unitive"
+        }
+      ]
+    },
+    {
+      "id": "susumekata-minaoshi",
+      "page": "susumekata",
+      "lang": "ja",
+      "term": "進め方から見直そう",
+      "title": "「進め方から見直そう」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「進め方から見直そう」の聞こえ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた不安とおそれです。推測の列は、同じ行の根拠からこのページが推したもので、どう聞こえうるか・説明し直しても届かないわけ・何が失われないと分かれば聞けるか、の三つを一つの欄に並べています。ユニティブは、原典が主な不安を挙げていないので、入れていません。",
+        "段階の上下は、優劣ではありません（「[発達段階とは](developmental-stages.html#段階は上下の優劣ではない)」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "susumekata-minaoshi-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "susumekata-minaoshi-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "susumekata-minaoshi-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "susumekata-minaoshi-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "susumekata-minaoshi-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "susumekata-minaoshi-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "susumekata-minaoshi-construct-aware"
         }
       ]
     },
