@@ -987,56 +987,56 @@
       "page": "susumekata",
       "term": "プロジェクトデザイン",
       "stage": "self-protective",
-      "ja": "駆け引き。見直しは、つけこまれる隙。"
+      "ja": "支配されることをおそれる（p.27）なら、進め方は駆け引きに見える。見直しは、つけこまれる隙に見える。"
     },
     {
       "id": "susumekata-conformist",
       "page": "susumekata",
       "term": "プロジェクトデザイン",
       "stage": "conformist",
-      "ja": "「ここでのやり方」から外れること。"
+      "ja": "集まりに属せないことをおそれる（p.34）なら、進め方を見直すことは、「ここでのやり方」から外れることに見える。"
     },
     {
       "id": "susumekata-expert",
       "page": "susumekata",
       "term": "プロジェクトデザイン",
       "stage": "expert",
-      "ja": "手順を磨く技術。別案は、自分のやり方を崩すもの。"
+      "ja": "自分らしさや今の確かさを失うことをおそれる（p.40）なら、進め方は手順を磨く技術に見える。別案は、自分のやり方を崩すものに見える。"
     },
     {
       "id": "susumekata-achiever",
       "page": "susumekata",
       "term": "プロジェクトデザイン",
       "stage": "achiever",
-      "ja": "目標に効率よく届き、進行を管理するための戦略。"
+      "ja": "前進や統制を失うことをおそれる（p.50）なら、進め方は、目標に効率よく届き、進行を管理するための戦略に見える。"
     },
     {
       "id": "susumekata-pluralist",
       "page": "susumekata",
       "term": "プロジェクトデザイン",
       "stage": "pluralist",
-      "ja": "進め方を問い直すことには共感できるが、決めることが押しつけに見える。"
+      "ja": "競争に引き戻されること（p.58）と、一方的と見られること（p.59）をおそれるなら、進め方を問い直すことには共感できるが、決めることが押しつけに見える。"
     },
     {
       "id": "susumekata-strategist",
       "page": "susumekata",
       "term": "プロジェクトデザイン",
       "stage": "strategist",
-      "ja": "場に応じて見直し続ける構え。ただし、他の人を自分の枠に入れることも。"
+      "ja": "可能性を果たせないことや、原理に沿って生きられないことをおそれる（p.72）なら、進め方は、場に応じて見直し続ける構えに見える。ただし、他の人を自分の枠に入れることもある。"
     },
     {
       "id": "susumekata-construct-aware",
       "page": "susumekata",
       "term": "プロジェクトデザイン",
       "stage": "construct-aware",
-      "ja": "人がつくる物語。種をまくように案を置くことも、決めることから距離を置くことも。"
+      "ja": "目的や直線の時間まで、人が作った構成物だと気づく（p.73）なら、進め方は人がつくる物語に見える。種をまくように案を置くことも、決めることから距離を置くこともある。"
     },
     {
       "id": "susumekata-unitive",
       "page": "susumekata",
       "term": "プロジェクトデザイン",
       "stage": "unitive",
-      "ja": "起きていることを見守りながら見直す。急ぐ人には、何もしていないように見える。"
+      "ja": "主な不安は書かれておらず、それまでのどの意味づけも思いやりと平静をもって見届ける（p.87）なら、起きていることを見守りながら見直す形になる。急ぐ人には、何もしていないように見える。"
     },
     {
       "id": "kousou-self-protective",
@@ -1092,56 +1092,56 @@
       "page": "comprehension-debt",
       "term": "負債",
       "stage": "self-protective",
-      "ja": "借りることは、相手に握られることとして感じられるのかもしれない。借りるなら、目の前で得るための手立てとして"
+      "ja": "滅ぼされることや隷属させられることをおそれる（p.27）なら、借りることは、相手に握られることとして感じられるのかもしれない。借りるなら、目の前で得るための手立てとして"
     },
     {
       "id": "comprehension-debt-conformist",
       "page": "comprehension-debt",
       "term": "負債",
       "stage": "conformist",
-      "ja": "返さないことが、仲間から外れることとして、まず負の面で受け取られるのかもしれない"
+      "ja": "仲間から追い出され、見捨てられることをおそれる（p.34）なら、返さないことが、仲間から外れることとして、まず負の面で受け取られるのかもしれない"
     },
     {
       "id": "comprehension-debt-expert",
       "page": "comprehension-debt",
       "term": "負債",
       "stage": "expert",
-      "ja": "負債は、自分の腕の正しさに付いた傷として、直すべき誤りに見えるのかもしれない"
+      "ja": "見つけたばかりの自分らしさと、人の見方に開くと失ういまの確かさをおそれる（p.40）なら、負債は、自分の腕の正しさに付いた傷として、直すべき誤りに見えるのかもしれない"
     },
     {
       "id": "comprehension-debt-achiever",
       "page": "comprehension-debt",
       "term": "負債",
       "stage": "achiever",
-      "ja": "目標に届くための梃子として、正の面が先に見えるのかもしれない。同時に、統制を失うおそれから、返す計画で縛ろうとするのかもしれない"
+      "ja": "目標や理想を果たせないことと、統制と自律を失うことをおそれる（p.50）なら、目標に届くための梃子として、正の面が先に見えるのかもしれない。同時に、統制を失うおそれから、返す計画で縛ろうとするのかもしれない"
     },
     {
       "id": "comprehension-debt-pluralist",
       "page": "comprehension-debt",
       "term": "負債",
       "stage": "pluralist",
-      "ja": "誰が負い、誰が払うのかという関係として、借りる側と貸す側の両方から見えるのかもしれない"
+      "ja": "世の求めで達成者の競争へ吸い戻されることをおそれる（p.58）なら、負債は、勝ち負けの手段としてより、誰が負い、誰が払うのかという関係として、借りる側と貸す側の両方から見えるのかもしれない"
     },
     {
       "id": "comprehension-debt-strategist",
       "page": "comprehension-debt",
       "term": "負債",
       "stage": "strategist",
-      "ja": "返す面と進む面を両方持ったまま、どの負債をどれだけ負うかを選ぶ形として見えるのかもしれない"
+      "ja": "自分の可能性を果たせないことや、原理に沿って生きられないことをおそれる（p.72）なら、返す面と進む面を両方持ったまま、どの負債をどれだけ負うかを選ぶ形として見えるのかもしれない"
     },
     {
       "id": "comprehension-debt-construct-aware",
       "page": "comprehension-debt",
       "term": "負債",
       "stage": "construct-aware",
-      "ja": "負債という語そのものを、借金のたとえから名が渡ってきた、人が作った言葉として見るのかもしれない"
+      "ja": "目的や直線の時間まで、人が作った構成物だと気づく（p.73）なら、負債という語そのものを、借金のたとえから名が渡ってきた、人が作った言葉として見るのかもしれない"
     },
     {
       "id": "psychological-safety-self-protective",
       "page": "psychological-safety",
       "term": "「心理的安全性を高めよう」",
       "stage": "self-protective",
-      "ja": "自分が責められない、罰されないこと。言ったことで自分が不利にならないこと",
+      "ja": "消されることや隷属させられることをおそれる（p.27）なら、自分が責められない、罰されないこと、言ったことで自分が不利にならないこと、と聞こえやすい",
       "title": "「心理的安全性を高めよう」の聞こえ方（推測）"
     },
     {
@@ -1149,7 +1149,7 @@
       "page": "psychological-safety",
       "term": "「心理的安全性を高めよう」",
       "stage": "conformist",
-      "ja": "みんなで仲良くし、仲間外れにしないこと。波風を立てず、角の立つことは言わないこと",
+      "ja": "集団に属せず見捨てられることをおそれ（p.34）、葛藤を避ける（pp.33–34）なら、みんなで仲良くし、仲間外れにしないこと、波風を立てず角の立つことは言わないこと、と聞こえやすい",
       "title": "「心理的安全性を高めよう」の聞こえ方（推測）"
     },
     {
@@ -1157,7 +1157,7 @@
       "page": "psychological-safety",
       "term": "「心理的安全性を高めよう」",
       "stage": "expert",
-      "ja": "自分の専門や判断を否定されないこと。分かっていない人に口を出されないこと",
+      "ja": "手に入れたばかりの特別さを失うことをおそれる（p.40）なら、自分の専門や判断を否定されないこと、分かっていない人に口を出されないこと、と聞こえやすい",
       "title": "「心理的安全性を高めよう」の聞こえ方（推測）"
     },
     {
@@ -1165,7 +1165,7 @@
       "page": "psychological-safety",
       "term": "「心理的安全性を高めよう」",
       "stage": "achiever",
-      "ja": "成果に口を出されないこと。成果を上げるために高める手段",
+      "ja": "依存や服従の枠へ引き戻され、前進と統制を失うことをおそれる（p.50）なら、成果に口を出されないこと、成果を上げるために高める手段、と聞こえやすい",
       "title": "「心理的安全性を高めよう」の聞こえ方（推測）"
     },
     {
@@ -1173,7 +1173,7 @@
       "page": "psychological-safety",
       "term": "「心理的安全性を高めよう」",
       "stage": "pluralist",
-      "ja": "一つの正解を押しつけられないこと。上からの「高めよう」という号令そのものが、押しつけに聞こえることもある",
+      "ja": "慣習の枠へ引き戻されることをおそれる（p.58）なら、一つの正解を押しつけられないこと、と聞こえやすい。上からの「高めよう」という号令そのものが、押しつけに聞こえることもある",
       "title": "「心理的安全性を高めよう」の聞こえ方（推測）"
     },
     {
@@ -1181,7 +1181,7 @@
       "page": "psychological-safety",
       "term": "「心理的安全性を高めよう」",
       "stage": "strategist",
-      "ja": "異論や失敗を、学びと変化の材料として出し合えること",
+      "ja": "自分の可能性を果たせないことや、普遍的な原理に背くことをおそれる（p.72）なら、異論や失敗を、学びと変化の材料として出し合えること、と聞こえやすい",
       "title": "「心理的安全性を高めよう」の聞こえ方（推測）"
     },
     {
@@ -1189,7 +1189,7 @@
       "page": "psychological-safety",
       "term": "「心理的安全性を高めよう」",
       "stage": "construct-aware",
-      "ja": "言葉にしきれないことも、決めつけずに受け止め合えること",
+      "ja": "ほとんど誰にも理解されないことをおそれる（p.85）なら、言葉にしきれないことも、決めつけずに受け止め合えること、と聞こえやすい",
       "title": "「心理的安全性を高めよう」の聞こえ方（推測）"
     },
     {
@@ -1197,7 +1197,7 @@
       "page": "psychological-safety",
       "term": "施策やルール",
       "stage": "self-protective",
-      "ja": "罰と監視で守らせる規則。破った人を探す仕組み",
+      "ja": "規則を、目先の得のためか罰を避けるために守る（p.25）なら、施策は、罰と監視で守らせる規則や、破った人を探す仕組みになりやすい",
       "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
     },
     {
@@ -1205,7 +1205,7 @@
       "page": "psychological-safety",
       "term": "施策やルール",
       "stage": "conformist",
-      "ja": "「みんなで仲良く」「波風を立てない」を正解とするルール。異論を、和を乱すものとして扱う",
+      "ja": "規則を取り込んで問わずに従い、自分たちのやり方を正しいと見る（pp.32, 34）なら、「みんなで仲良く」「波風を立てない」を正解とするルールになりやすい。異論は、和を乱すものとして扱われる",
       "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
     },
     {
@@ -1213,7 +1213,7 @@
       "page": "psychological-safety",
       "term": "施策やルール",
       "stage": "expert",
-      "ja": "一つの正しい手順やチェックリストとしての施策。手順どおりかで評価する",
+      "ja": "自分のやり方を唯一の正しいやり方と見て、手順を完璧にしようとする（pp.37–38）なら、一つの正しい手順やチェックリストとしての施策になりやすい。手順どおりかで評価する",
       "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
     },
     {
@@ -1221,7 +1221,7 @@
       "page": "psychological-safety",
       "term": "施策やルール",
       "stage": "achiever",
-      "ja": "成果を上げるための指標としての施策。数値の目標を置いて高める",
+      "ja": "目標や理想のためなら、理由を添えて規則を曲げる（pp.48–49）なら、成果を上げるための指標としての施策になりやすい。数値の目標を置いて高める",
       "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
     },
     {
@@ -1229,7 +1229,7 @@
       "page": "psychological-safety",
       "term": "施策やルール",
       "stage": "pluralist",
-      "ja": "全員の声を等しく聞く場づくり。決めることや評価することが止まりやすい",
+      "ja": "確かに評価できる場所は無いと見て、序列を抑圧と見やすい（pp.53, 59–60）なら、全員の声を等しく聞く場づくりになりやすい。決めることや評価することが止まりやすい",
       "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
     },
     {
@@ -1237,7 +1237,7 @@
       "page": "psychological-safety",
       "term": "施策やルール",
       "stage": "strategist",
-      "ja": "場面に合わせて形を変える施策。異論を、決めるための材料にする仕組み",
+      "ja": "評価し選ぶことを欠かせないと見て、いくつもの見方を比べてまとめる（p.66）なら、場面に合わせて形を変える施策になりやすい。異論を、決めるための材料にする仕組み",
       "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
     },
     {
@@ -1245,7 +1245,7 @@
       "page": "psychological-safety",
       "term": "施策やルール",
       "stage": "construct-aware",
-      "ja": "正解を置かない施策。言葉にしにくいものを残す余地",
+      "ja": "良い・悪いを自動で判断する癖そのものに気づく（pp.80–81）なら、正解を置かない施策になりやすい。言葉にしにくいものを残す余地",
       "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形（推測）"
     },
     {
@@ -1254,7 +1254,7 @@
       "term": "\"Let's raise psychological safety\"",
       "stage": "self-protective",
       "lang": "en",
-      "ja": "Not being blamed or punished myself. Not being put at a disadvantage for what I say"
+      "ja": "If one fears annihilation or enslavement (p.27), it tends to sound like not being blamed or punished myself, and not being put at a disadvantage for what I say"
     },
     {
       "id": "psychological-safety-en-conformist",
@@ -1262,7 +1262,7 @@
       "term": "\"Let's raise psychological safety\"",
       "stage": "conformist",
       "lang": "en",
-      "ja": "Everyone getting along and nobody being left out. Not rocking the boat, not saying anything abrasive"
+      "ja": "If one fears not belonging and being deserted (p.34), and avoids conflict (pp.33–34), it tends to sound like everyone getting along and nobody being left out, not rocking the boat, not saying anything abrasive"
     },
     {
       "id": "psychological-safety-en-expert",
@@ -1270,7 +1270,7 @@
       "term": "\"Let's raise psychological safety\"",
       "stage": "expert",
       "lang": "en",
-      "ja": "Not having my expertise or judgment denied. Not having people who don't understand interfere"
+      "ja": "If one fears losing a newly found sense of specialness (p.40), it tends to sound like not having my expertise or judgment denied, and not having people who don't understand interfere"
     },
     {
       "id": "psychological-safety-en-achiever",
@@ -1278,7 +1278,7 @@
       "term": "\"Let's raise psychological safety\"",
       "stage": "achiever",
       "lang": "en",
-      "ja": "Nobody interfering with my results. A means to raise in order to get results"
+      "ja": "If one fears being pulled back into dependency and submission, and losing progress and control (p.50), it tends to sound like nobody interfering with my results, a means to raise in order to get results"
     },
     {
       "id": "psychological-safety-en-pluralist",
@@ -1286,7 +1286,7 @@
       "term": "\"Let's raise psychological safety\"",
       "stage": "pluralist",
       "lang": "en",
-      "ja": "Not having a single right answer imposed. The top-down order to \"raise it\" may itself sound like an imposition"
+      "ja": "If one fears being pulled back into the conventional frame (p.58), it tends to sound like not having a single right answer imposed. The top-down order to \"raise it\" may itself sound like an imposition"
     },
     {
       "id": "psychological-safety-en-strategist",
@@ -1294,7 +1294,7 @@
       "term": "\"Let's raise psychological safety\"",
       "stage": "strategist",
       "lang": "en",
-      "ja": "Being able to bring out dissent and failure as material for learning and change"
+      "ja": "If one fears not fulfilling one's potential and violating universal principles (p.72), it tends to sound like being able to bring out dissent and failure as material for learning and change"
     },
     {
       "id": "psychological-safety-en-construct-aware",
@@ -1302,7 +1302,7 @@
       "term": "\"Let's raise psychological safety\"",
       "stage": "construct-aware",
       "lang": "en",
-      "ja": "Being able to receive one another, without labelling, even what cannot be fully put into words"
+      "ja": "If one fears that almost nobody understands them (p.85), it tends to sound like being able to receive one another, without labelling, even what cannot be fully put into words"
     },
     {
       "id": "psychological-safety-en-policy-self-protective",
@@ -1310,7 +1310,7 @@
       "term": "measures and rules",
       "stage": "self-protective",
       "lang": "en",
-      "ja": "Rules enforced by punishment and surveillance. Systems for finding who broke them"
+      "ja": "If rules are kept for immediate gain or to avoid punishment (p.25), measures tend to become rules enforced by punishment and surveillance, and systems for finding who broke them"
     },
     {
       "id": "psychological-safety-en-policy-conformist",
@@ -1318,7 +1318,7 @@
       "term": "measures and rules",
       "stage": "conformist",
       "lang": "en",
-      "ja": "Rules that make \"everyone getting along\" and \"not rocking the boat\" the right answer. Dissent treated as disturbing the harmony"
+      "ja": "If rules are taken in and followed without question, and one's own group's way is seen as right (pp.32, 34), measures tend to become rules that make \"everyone getting along\" and \"not rocking the boat\" the right answer. Dissent is treated as disturbing the harmony"
     },
     {
       "id": "psychological-safety-en-policy-expert",
@@ -1326,7 +1326,7 @@
       "term": "measures and rules",
       "stage": "expert",
       "lang": "en",
-      "ja": "Measures as one right procedure or checklist. Evaluation by whether the procedure was followed"
+      "ja": "If one's own way is seen as the only right way and procedures are to be perfected (pp.37–38), measures tend to become one right procedure or checklist. Evaluation is by whether the procedure was followed"
     },
     {
       "id": "psychological-safety-en-policy-achiever",
@@ -1334,7 +1334,7 @@
       "term": "measures and rules",
       "stage": "achiever",
       "lang": "en",
-      "ja": "Measures as indicators for getting results. Raising it by setting numerical targets"
+      "ja": "If rules are bent, with reasons, for the sake of goals and ideals (pp.48–49), measures tend to become indicators for getting results. Raising it by setting numerical targets"
     },
     {
       "id": "psychological-safety-en-policy-pluralist",
@@ -1342,7 +1342,7 @@
       "term": "measures and rules",
       "stage": "pluralist",
       "lang": "en",
-      "ja": "Spaces that hear everyone's voice equally. Deciding and evaluating tend to stall"
+      "ja": "If no place is seen from which one can truly evaluate, and hierarchy is readily seen as oppression (pp.53, 59–60), measures tend to become spaces that hear everyone's voice equally. Deciding and evaluating tend to stall"
     },
     {
       "id": "psychological-safety-en-policy-strategist",
@@ -1350,7 +1350,7 @@
       "term": "measures and rules",
       "stage": "strategist",
       "lang": "en",
-      "ja": "Measures that change shape to fit the situation. Systems that make dissent material for deciding"
+      "ja": "If evaluating and choosing are seen as indispensable, and many views are compared and integrated (p.66), measures tend to change shape to fit the situation. Systems that make dissent material for deciding"
     },
     {
       "id": "psychological-safety-en-policy-construct-aware",
@@ -1358,63 +1358,63 @@
       "term": "measures and rules",
       "stage": "construct-aware",
       "lang": "en",
-      "ja": "Measures that set no right answer. Room left for what is hard to put into words"
+      "ja": "If one notices the habit of automatically judging good and bad itself (pp.80–81), measures tend to set no right answer. Room left for what is hard to put into words"
     },
     {
       "id": "empathy-self-protective",
       "page": "empathy",
       "term": "共感",
       "stage": "self-protective",
-      "ja": "共感は、相手が何を欲しがっているかを読み取る力として掴まれるのかもしれない。読み取ったものは、自分が得をし、つけこまれないための手立てになる。逆に、自分の気持ちを分かられることは、弱みを握られることに感じられ、共感を向けられるほど身構えるのかもしれない。それでも孤立のさびしさは感じていて、味方と思えた相手には、強く気持ちが動くのかもしれない"
+      "ja": "他人の望みが分かれば思うように動かせると考え、自分の望みや気持ちを知られると力を握られ、つけこまれると感じる（pp.25–26）なら、共感は、相手が何を欲しがっているかを読み取る力として掴まれるのかもしれない。読み取ったものは、自分が得をし、つけこまれないための手立てになる。逆に、自分の気持ちを分かられることは、弱みを握られることに感じられ、共感を向けられるほど身構えるのかもしれない。それでも孤立のさびしさは感じていて、味方と思えた相手には、強く気持ちが動くのかもしれない"
     },
     {
       "id": "empathy-conformist",
       "page": "empathy",
       "term": "共感",
       "stage": "conformist",
-      "ja": "共感は、相手と同じ気持ちになること、仲間と気持ちを合わせることとして受け取られるのかもしれない。仲間の喜びや悲しみに心が動くのは、守り合う一員だからでもあり、認められていたいからでもあるのかもしれない。相手の気持ちだと思っているものが、自分の気持ちを相手に当てたものでも、本人には見分けにくいのかもしれない。共感は仲間の内に向きやすく、外の人には向きにくい。共感しないことは、冷たさや、仲間から外れることに見えるのかもしれない"
+      "ja": "自分と他人の境が溶け合ってぼやけ（p.31）、他人も自分と同じように感じていると思い描き（p.33）、自分の値打ちが人に認められることにかかっている（p.34）なら、共感は、相手と同じ気持ちになること、仲間と気持ちを合わせることとして受け取られるのかもしれない。仲間の喜びや悲しみに心が動くのは、守り合う一員だからでもあり、認められていたいからでもあるのかもしれない。相手の気持ちだと思っているものが、自分の気持ちを相手に当てたものでも、本人には見分けにくいのかもしれない。共感は仲間の内に向きやすく、外の人には向きにくい。共感しないことは、冷たさや、仲間から外れることに見えるのかもしれない"
     },
     {
       "id": "empathy-expert",
       "page": "empathy",
       "term": "共感",
       "stage": "expert",
-      "ja": "共感は、相手の話をいったん受けとめる聞き方の技として掴まれるのかもしれない。同じ専門や基準を分かち合う人、自分の腕を認めてくれる人には、心が動きやすいのかもしれない。一方で、相手の気持ちに寄ることは、自分の考えを曲げることや、正しさより気持ちを先にする甘さに見え、人の群れに引き戻されるおそれから、退けられることもあるのかもしれない"
+      "ja": "相手の話を聞いてから自分の意見を足して上に立とうとし（p.38）、人の見方に開くと確かさと自分らしさを失うとおそれる（p.40）なら、共感は、相手の話をいったん受けとめる聞き方の技として掴まれるのかもしれない。同じ専門や基準を分かち合う人、自分の腕を認めてくれる人には、心が動きやすいのかもしれない。一方で、相手の気持ちに寄ることは、自分の考えを曲げることや、正しさより気持ちを先にする甘さに見え、人の群れに引き戻されるおそれから、退けられることもあるのかもしれない"
     },
     {
       "id": "empathy-achiever",
       "page": "empathy",
       "term": "共感",
       "stage": "achiever",
-      "ja": "共感は、一つの形では受け取られないのかもしれない。同じ志や理想を持つ人に心が動くこと、相手が何を感じ、なぜそう動くのかを聞いて知りたくなること、理不尽な目に遭う人を前に怒りが湧いて動くことが、どれも共感と呼ばれうる。分かった気持ちは、ともに目標に届くための手がかりにもなる。一方で、相手の気持ちに呑まれて同じになることは、自分を失うことに見えて、遠ざけられるのかもしれない"
+      "ja": "不正への怒りを変えるための動きに使い（p.44）、志を同じくする人と集まり（p.46）、人の気持ちや動機に関心を持ちつつ、人の枠に呑み込まれることをおそれる（pp.49–50）なら、共感は、一つの形では受け取られないのかもしれない。同じ志や理想を持つ人に心が動くこと、相手が何を感じ、なぜそう動くのかを聞いて知りたくなること、理不尽な目に遭う人を前に怒りが湧いて動くことが、どれも共感と呼ばれうる。分かった気持ちは、ともに目標に届くための手がかりにもなる。一方で、相手の気持ちに呑まれて同じになることは、自分を失うことに見えて、遠ざけられるのかもしれない"
     },
     {
       "id": "empathy-pluralist",
       "page": "empathy",
       "term": "共感",
       "stage": "pluralist",
-      "ja": "共感は、それぞれの人の見方を、その人の側から感じ取り、違いを裁かずに受け容れることとして受け取られるのかもしれない。体で感じ取ることも、共感に入るのかもしれない。声を上げられなかった人の声が聞かれる場面には、とくに心が動くのかもしれない。評価や上下づけは、共感が欠けているしるしに見えることがあり、見方の違う近しい人には、共感してほしいのにされない、という痛みが生まれるのかもしれない"
+      "ja": "いまここの気持ちと体の感じを頼りにし（p.56）、人を裁くことが少なくなり（p.58）、自分の見方も解釈の一つと知る（p.59）なら、共感は、それぞれの人の見方を、その人の側から感じ取り、違いを裁かずに受け容れることとして受け取られるのかもしれない。体で感じ取ることも、共感に入るのかもしれない。声を上げられなかった人の声が聞かれる場面には、とくに心が動くのかもしれない。評価や上下づけは、共感が欠けているしるしに見えることがあり、見方の違う近しい人には、共感してほしいのにされない、という痛みが生まれるのかもしれない"
     },
     {
       "id": "empathy-strategist",
       "page": "empathy",
       "term": "共感",
       "stage": "strategist",
-      "ja": "共感は、自分と相手の良い面も難しい面も受け容れたうえで、相手の人生の劇に心を動かされることとして掴まれるのかもしれない。相手の育ちを助けたい思い、不正への怒り、同じ原理を持つ人への共鳴が、どれも共感の源になりうる。一方で、相手が自分の見込みどおりに育たないとき、共感は苛立ちに変わることもあるのかもしれない。批判してくれる人がいることも、共感と並んで、互いが育つのに要るものとして見られるのかもしれない"
+      "ja": "人が育つのを助けたいと願い（p.65）、人をそれぞれの人生の劇の役者として見てその劇に心を動かされ（p.69）、世の不正に原理に立った怒りを感じる（p.70）なら、共感は、自分と相手の良い面も難しい面も受け容れたうえで、相手の人生の劇に心を動かされることとして掴まれるのかもしれない。相手の育ちを助けたい思い、不正への怒り、同じ原理を持つ人への共鳴が、どれも共感の源になりうる。一方で、相手が自分の見込みどおりに育たないとき、共感は苛立ちに変わることもあるのかもしれない。批判してくれる人がいることも、共感と並んで、互いが育つのに要るものとして見られるのかもしれない"
     },
     {
       "id": "empathy-construct-aware",
       "page": "empathy",
       "term": "共感",
       "stage": "construct-aware",
-      "ja": "共感は、相手を分かりきることではなく、分かりきれないと知ったまま、相手が意味をつくる過程のそばにいることとして受け取られるのかもしれない。自分の傷や弱さを知っていることが、人の痛みに心が動く源になるのかもしれない。共感されたいのにされない孤独を知っていることも、共感の深さと結びつくのかもしれない。湧いた共感そのものも、感じたそばから確かかと問われ、「共感」の語も人の作った区切りの一つとして見られるのかもしれない"
+      "ja": "どの気持ちも感じたそばから確かさを問い（p.83）、人の経験をその独自さのまま全部分かるとは思わず（p.84）、分かってもらえない孤独を感じる（p.85）なら、共感は、相手を分かりきることではなく、分かりきれないと知ったまま、相手が意味をつくる過程のそばにいることとして受け取られるのかもしれない。自分の傷や弱さを知っていることが、人の痛みに心が動く源になるのかもしれない。共感されたいのにされない孤独を知っていることも、共感の深さと結びつくのかもしれない。湧いた共感そのものも、感じたそばから確かかと問われ、「共感」の語も人の作った区切りの一つとして見られるのかもしれない"
     },
     {
       "id": "empathy-unitive",
       "page": "empathy",
       "term": "共感",
       "stage": "unitive",
-      "ja": "共感は、自分と相手を分けてから近づくことというより、つながりと、別であることが、張りつめずに同時にある所に湧くものとして掴まれるのかもしれない。共に生きてもがくものとしての共感は、人に限らず、生きるもの全てに向くのかもしれない。どの段階の「共感」も、その所から見れば筋が通ったものとして、相手に変わることを求めずに見届けられるのかもしれない"
+      "ja": "つながっている感じと、別で独自である感じが、張りつめずに経験され（p.87）、生きるもの全てと自分を重ねる（p.89）なら、共感は、自分と相手を分けてから近づくことというより、つながりと、別であることが、張りつめずに同時にある所に湧くものとして掴まれるのかもしれない。共に生きてもがくものとしての共感は、人に限らず、生きるもの全てに向くのかもしれない。どの段階の「共感」も、その所から見れば筋が通ったものとして、相手に変わることを求めずに見届けられるのかもしれない"
     }
   ],
   "tables": {

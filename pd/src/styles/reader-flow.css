@@ -532,6 +532,18 @@ body.reader-flow .reader-article .peek__title {
     font-size: 0.95rem;
     color: var(--navy);
 }
+body.reader-flow .reader-article .peek__link {
+    min-height: 36px;
+    padding: 0 14px;
+    border: 1px solid var(--glass-border-faint);
+    background: var(--glass-bg-faint);
+    color: var(--navy);
+    border-radius: 99px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    flex: none;
+}
+body.reader-flow .reader-article .peek__link[hidden] { display: none; }
 body.reader-flow .reader-article .peek__close,
 body.reader-flow .jump-back button {
     min-width: 44px;
