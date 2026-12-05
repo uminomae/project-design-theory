@@ -14,3 +14,14 @@
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">能動・受動と Falling を、発達の円に置く（試し）</span><span class="reader-linkcard__sub">引かれてなってしまうことは、すること・されることと、どう違うか。段階のボタンで、見え方が切り替わる図</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
 </a>
 </div>
+
+## 関連
+
+<!--OPEN-->
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev.html">
+<img class="reader-linkcard__thumb" src="../assets/thumbs/project-design.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか。人やプロジェクトを動かしているもの（駆動源）が何かを探す読み物</span><span class="reader-linkcard__url">project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
+</div>
