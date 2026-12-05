@@ -231,7 +231,44 @@ def summary_md(data):
         for n in _notes(w):
             out += [n, ""]
         out += ["</details>", ""]
+    out += items_md(data)
     return "\n".join(out)
+
+
+ASPECT_JA = [("other", "自分と他人"), ("time", "先の時間"), ("rules", "規則や正しさ"), ("control", "統制と不確かさ"),
+             ("fear", "不安とおそれ"), ("defense", "防衛"), ("org", "組織")]
+OTHER_TABLES = ["anxiety", "intrinsic-motivation", "love-driven-dev"]  # 推測の無い表を持つ日本語のページ
+
+
+def items_md(data):
+    """まとめのページの終わり：JSON の原典の記述を全部、段階ごとに面と頁を添えて並べる（2026-12-05）。
+    言葉の表に使っていない記述も、ここには必ず出る"""
+    order = {k: n for n, (k, _) in enumerate(ASPECT_JA)}
+    label = dict(ASPECT_JA)
+    out = ['<details id="msw-items"><summary>原典の記述の一覧</summary>', "",
+           "このページの表の元に入れた原典の記述を、言葉の表に使っていないものも含めて、段階ごとに全部並べたものです。"
+           "記述は、原典の本文をこのページが日本語に縮めたもので、面の名は、"
+           f'「<a href="{FEATURES_URL}" data-peek-remote>段階の特徴</a>」の表の列と同じです。'
+           "推測の無い段階の表は、" + "・".join(
+               f"「[{_page_title(p)}]({p}.html)」" for p in OTHER_TABLES) + "にあります。", ""]
+    n = 0
+    for st in data["stages"]:
+        its = [i for i in data["items"] if i["stage"] == st["id"]]
+        if not its:
+            continue
+        its.sort(key=lambda i: (order[i["aspect"]], int(i["page"].split("–")[0])))
+        out += [f"**{st['ja']}**", "", '<div class="tablefit ks-stack">', "",
+                _row(["面", "記述", "頁"]), "|---|---|---|"]
+        for i in its:
+            short = data["sources"][i["source"]]["short"]
+            pp = ("pp." if "–" in i["page"] else "p.") + i["page"]
+            out.append(_row([label[i["aspect"]], i["ja"], (short + " " if short else "") + pp]))
+            n += 1
+        out += ["", "</div>", ""]
+    if n != len(data["items"]):
+        raise ValueError(f"一覧の記述の数 {n} が、JSON の記述の数 {len(data['items'])} と合わない")
+    out += ["</details>", ""]
+    return out
 
 
 RENDERED = DATA.parent / "rendered"
