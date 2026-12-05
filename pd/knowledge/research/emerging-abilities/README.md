@@ -10,7 +10,7 @@
 
 - 頭脳の能力は、どう分けられてきたか（M3・`cognitive-abilities.html`）：測られて残った分類（g・Gf/Gc・CHC・実行機能・作業記憶）。このページは中身を写さず、「測られて残った整理は M3」と一文で指す。
 - AI の時代に、差になるスキルは何か（`capacity-after-ai.html`）：pjdhiro の問い（量で差がつく）から、道具が引き受けた量の歴史を見て、差になる量を仮説で答える読み物。このページは、その仮説を立てず、仕事・教育・AI の側の機関や研究者が**何に名前を付けたか**と、**なぜ今と書いたか**を、原典の言葉で並べる。差になるかどうかは、あちらへ一文で送る。
-- 創造的思考とは（`creative-thinking.html`）：世界経済フォーラム 2025 の創造的思考の置き場と、PISA 2022 の創造的思考の定義はあちらにある。このページは、同じ報告の別の所（伸びるスキルの並び・中核のスキルの並び）だけを使い、創造的思考の定義はあちらを指す。
+- 創造的思考とは（`creative-thinking.html`）：世界経済フォーラム 2027（2026-12-05 に 2025 から差し替え）の創造的思考の置き場と、PISA 2022 の創造的思考の定義はあちらにある。このページは、同じ報告の別の所（伸びるスキルの並び・中核のスキルの並び）だけを使い、創造的思考の定義はあちらを指す。
 - 思考を動かす構えと体力（M6・まだページが無い）：やり抜く力・成長の構えのような、構え・気質の名前の中身は M6 に回す。このページでは、社会情動的スキルの名前の並びまでにとどめた。
 
 ## pjdhiro の言葉（出どころ）
@@ -35,6 +35,7 @@
 | World Economic Forum (2016) *The Future of Jobs*（2016-01） | [WEF の PDF](https://www3.weforum.org/docs/WEF_Future_of_Jobs.pdf) | 本文照合済 | p.5 第四次産業革命（人工知能と機械学習・ロボット・3D 印刷 ほか）。p.21 全部の仕事の 36% が「complex problem-solving」を中核のスキルに。p.22「social skills—such as persuasion, emotional intelligence and teaching others—will be in higher demand」。p.23 創造性・数の推論と、能動的な傾聴・批判的思考が伸びる。よく出回る「2020 年に要る上位十のスキル」の順位の図は、報告の本文に見つからなかった（ページには載せない） |
 | World Economic Forum (2020) *The Future of Jobs Report 2020*（2020-10） | [WEF の PDF](https://www3.weforum.org/docs/WEF_Future_of_Jobs_2020.pdf) | 本文照合済 | p.5 2025 年までに人と機械の仕事の分け方の移りで 8500 万の仕事が置き換わり、9700 万の役が生まれうる。p.35 批判的思考と問題解決が毎年上位、今年新しく自己管理（能動的な学び・回復力・ストレス耐性・柔軟性）。p.36 図「Top 15 skills for 2025」の 15 の名前 |
 | World Economic Forum (2025) *Future of Jobs Report 2025*（2025-01） | [WEF の PDF](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf)（このときは直接取れた。創造的思考とはの記録では 2026-11-17 に 504） | 本文照合済 | p.5「human-centred skills such as resilience, flexibility and agility skills, and leadership and social influence」。p.6「AI and big data top the list of fastest-growing skills」、補う側に creative thinking・resilience, flexibility and agility・curiosity and lifelong learning。p.6 中核のスキルの一番は analytical thinking（10 社のうち 7 社）。p.11 AI と情報処理の技術が 2030 年までに事業を変えると 86%。p.32 生成 AI の長い影響は不確か・2030 年までに中核のスキルの 39% が変わる。p.35 図 3.3 の中核のスキルの並び |
+| World Economic Forum (2026) *Future of Jobs Report 2027*（2026-12。ISBN 978-2-940631-52-0・345 頁） | [WEF の PDF](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf)（2026-12-05 に直接取れた。手元は本体の `.local-books/wef-2027/`） | 本文照合済 | p.6 AI が事業を変える最も大きな力。p.7 上位十のうち七つは技術でない・伸びるスキルの上位四つは技術・プログラミングが減る 24%・中核のスキルの変わる割合 40%（2025 は 39%）。p.36「AI skills have moved to the top of the ranking」、AI リテラシー 53%・AI・自動化・データの活用 52%。p.37 図 3.3・プログラミング 17% → 13%。p.41 AI のスキルを中核に挙げた約半数が機敏さ・柔軟性・レジリエンス、分析的思考とシステム思考、創造的思考も挙げる・「stand-alone technical requirements」。p.43 増える 82%。p.44 手作業のスキルの 49〜57% が変わらない。p.107 回答者は CEO・CSO・CPO・CLO ほかの経営層。読んだ範囲の全体は `pd/knowledge/research/wef-2027/README.md` |
 | OECD (2019) *OECD Skills Outlook 2019: Thriving in a Digital World*. DOI [10.1787/df80bc12-en](https://doi.org/10.1787/df80bc12-en) | OECD iLibrary の PDF の [Wayback の記録（2020-05-09）](https://web.archive.org/web/20200509112040id_/https://www.oecd-ilibrary.org/docserver/df80bc12-en.pdf?expires=1589024128&id=id&accname=guest&checksum=0E98D7022A9706B854C706C2F4743B02)（元は出版者 OECD の公開の PDF） | 本文照合済 | p.3「To thrive in a digital workplace, workers need a broad mix of skills – strong cognitive and socio-emotional skills, as well as digital skills.」。p.12 伸びる職は「high-level, non-routine cognitive skills」。p.22 分析の力を補う「problem solving, creative and critical thinking, communication skills and a strong ability to continue learning」 |
 
 ### 教育の側
@@ -107,3 +108,8 @@ WEF 2025 の減るスキル（p.38）：「skills like reading, writing, and mat
 - 一覧の列「名前を付けた所」を「このページで読んだ原典」に替えた。ヘックマンとカウツは名前を並べた側、ロングとマジェルコはすでにある研究を受けて定義した側で、名付けた側ではない。
 - 「どの枠組みでも単独では置かれず」は、ウィングの計算論的思考が一つで出されているので「読んだ枠組みの多くで」に。WEF の並びは 2025 年の中核のスキルの並びと明記。人材力研究会の課題設定力・問題発見能力は「昨今論じられている」名前として独立に並ぶので「ほかの名前の一部」「測られていない」の言い切りを外した。
 - 今の答えの「なぜ今」を、本文と同じ四つにそろえた。
+
+## 2026-12-05 の差し替え（WEF 2027）
+
+- 「雇い主が挙げる、伸びるスキルと減るスキル」を、2027 年の報告を今の基準にして書き直した。2025 年の報告の段（伸びる・減るの並び）は外し、2025 年は「なぜ今なのか」で中核の一番が分析的思考から AI のスキルに変わったことの比べにだけ残した。名前の一覧の 2025 の行は、2026（刊行の年）の行に差し替えた。
+- 調査の回答者は、2027 年の報告の方法論（p.107）に合わせて「経営層」にした（前は「主に人事の責任者」）。

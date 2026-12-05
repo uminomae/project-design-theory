@@ -11,7 +11,8 @@
 | 文献 | 読んだ写し | 照合の状態 | 使った所 |
 |---|---|---|---|
 | OECD (2023) "PISA 2022 Creative Thinking assessment"（NEQMAP のウェビナー資料・2023-03-14） | UNESCO バンコク事務所の NEQMAP のサイトの PDF（https://neqmap.bangkok.unesco.org/wp-content/uploads/2023/03/Thinking-Outside-the-Box-PISA-2022-Creative-Thinking-Assessment.pdf・25 頁） | 本文照合済（PDF の p.8 定義・p.18 広げる思考と絞る思考） | 第一部 |
-| World Economic Forum (2025) *The Future of Jobs Report 2025* | 報告の PDF（reports.weforum.org） | 本文照合済（#150 のときの照合。p.40・表 A2 p.101）。2026-11-17 は、reports.weforum.org と www3.weforum.org が 504、weforum.org の頁が 403 で、読み直せなかった | 第一部 |
+| World Economic Forum (2026) *Future of Jobs Report 2027*（2026-12） | 報告の PDF（reports.weforum.org。2026-12-05 に直接取れた。手元は本体の `.local-books/wef-2027/`） | 本文照合済（Box 3.1 p.34 五つの領域と Human-centric skills の説明。p.36 創造的思考 42%・「cognitive skills」。p.49 雇い入れにくさ。p.53 図 3.13 2032 年の中核。p.64 職を移る道筋を初めて本体に。p.76 隔たりを縮める 29／138・図 4.10 p.78） | 第一部 |
+| World Economic Forum (2025) *The Future of Jobs Report 2025* | 報告の PDF（reports.weforum.org） | 本文照合済（#150 のときの照合。p.40・表 A2 p.101）。2026-11-17 は、reports.weforum.org と www3.weforum.org が 504、weforum.org の頁が 403 で、読み直せなかった | 第一部。2026-12-05 に 2027 年の報告へ差し替えたので、今のページでは使っていない |
 | Poincaré (1908) *Science et méthode*。英訳 (1914) *Science and Method*, F. Maitland 訳 | コーネル大学図書館の本の走査（https://archive.org/details/cu31924012248179）の OCR の文字 | 本文照合済（訳。第一巻第三章 pp.46–63。鍵の文 pp.51・53・55・56・60） | 第一部 |
 | Wallas (1926) *The Art of Thought*. Jonathan Cape | クレアモント神学校の図書館が上げた写し（https://archive.org/details/theartofthought）の OCR の文字 | 本文照合済（第四章 pp.80–81）。「創造とは」の心理学の記録では二次資料のみだった | 第一部 |
 | Knoblich, Ohlsson, Haider & Rhenius (1999) | ケルン大学の公開 PDF | 本文照合済（「創造とは」の心理学の記録 `cs/evidence/evidence-D14-psychology.md` の照合。読み直していない） | 第一部 |
@@ -25,7 +26,7 @@
 
 - Guilford (1950) "Creativity", *American Psychologist* 5(9):444–454（DOI 10.1037/h0063487）：Crossref で書誌を確かめた。OpenAlex は closed、無料の写しなし。未照合（有料）。
 - Runco & Jaeger (2012) "The Standard Definition of Creativity", *Creativity Research Journal* 24(1)（DOI 10.1080/10400419.2012.650092）：未照合（有料）。
-- 世界経済フォーラムの Global Skills Taxonomy の「creative thinking」の定義の文：Adoption Toolkit 2025（reports.weforum.org）と 2021 の白書（www3.weforum.org）とも 504 で読めず。保持論点に問いとして置いた。
+- 世界経済フォーラムの Global Skills Taxonomy の「creative thinking」の定義の文：Adoption Toolkit 2025（reports.weforum.org）と 2021 の白書（www3.weforum.org）とも 504 で読めず。保持論点に問いとして置いた。 2027 年の報告（2026-12）にも、スキルごとの定義の文は無かった（2026-12-05）。
 - 日本語の「仮説思考」（ビジネスの本）の定義：J-STAGE と機関リポジトリで、仮説思考とアブダクションを直に結んだ無料の論文は見つからなかった。
 
 ## 残したこと
