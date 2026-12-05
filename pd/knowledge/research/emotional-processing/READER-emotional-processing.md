@@ -3,7 +3,7 @@
 <div class="reader-lead glow-card" id="ep-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>話しても通じないとき、足りないのは説明でしょうか。人には、言葉や情報を処理するしくみとは別に、感情を処理するしくみがある、と pjdhiro は見ています。</p>
 <p>感情処理の語は、心理学の研究でも使われています。ここで扱うのは、pjdhiro が情報処理と対にして使ってきた感情処理です。このページは、pjdhiro が 2025 年に書いた感情処理の流れと六つの要素を、ここにまとめ直し、このサイトのほかのページへつなぎます。</p>
-<p>🚧 工事中です。六つの要素のうち、感情メタ認知・心理的境界・価値・受容の段は、まだ短い説明だけです。</p>
+<p>🚧 工事中です。六つの要素のうち、価値と受容の段は、まだ短い説明だけです。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -126,6 +126,52 @@ pjdhiro は、東日本大震災の復興の現場で、負荷の高い状況に
 
 メタ認知という語が研究でどう定義されてきたかは「[メタ認知とは](metacognition.html)」に、心の中の動きを一つずつ指さしていく pjdhiro の実践は「[止観とは](shikan.html)」にあります。
 
+<div id="ep-labeling" data-peek-title="感情に名前を付ける、見分けを細かくする（感情処理とは）">
+
+**感情に名前を付けると、何が起きるか**<br>心の中を分けることの一つに、いま感じている感情に、言葉で名前を付けることがあります。心理学では、これを感情のラベリング（affect labeling）と呼んで調べてきました。
+
+リーバーマンたちは 2007 年に、脳の働きを測りながら、怒った顔やおびえた顔の写真を見せる実験をしました。顔の感情に合う言葉（「怒っている」「おびえている」など）を二つから選ぶと、顔に合う人の名前を選ぶときより、扁桃体（脅かしに反応する脳の部位）の働きが弱まりました。感情の言葉を選ぶときには、右の前頭前野の一部が強く働き、その強さは扁桃体の働きと逆に動いていました。
+
+トーレとリーバーマンは 2018 年の総説で、感情のラベリングを、意図しなくても働く感情の調整（implicit emotion regulation）と呼んでいます。二人によれば、人は、感情に名前を付けると、かえってつらくなると思いがちです。実際に名前を付けて、つらさが減ったと答えたあとでも、そう予想した、という結果があります。
+
+ただし、名前を付けることに手間がかからないわけではありません。体の中の感じや目の前のものを、言葉という記号に置き換えるからです。自分で言葉を探して名前を付ける形では、効き目があとから出ることが多く、その場ではつらさが一時強まった例もある、とも二人は書いています。
+
+**どこまで細かく見分けられるか**<br>同じ嫌な気分でも、怒りなのか、不安なのか、恥ずかしさなのか、悔いなのかを分けられる人と、ひとまとめにする人がいます。この見分けの細かさを、心理学では感情の分化（emotion differentiation）、または感情の粒度（emotional granularity）と呼んできました。
+
+カシュダンとバレットとマクナイトは 2015 年の総説で、感情の分化を、感じていることを細かく区別して言葉にする技能と書いています。見分けの細かい人は、場面ごとに違う言葉で感情を書き表します。細かくない人は、いくつもの言葉を、少しの大まかな気分だけに使います。
+
+三人は、強いつらさのさなかでも、見分けの細かい人は、深酒や攻撃や自分を傷つけるような、場当たりのやり方に頼りにくい、とまとめています。感情の言葉を増やし、場面に合わせて使う練習で、見分けは育てられる、とも書いています。この技能は、まわりの人が感情の言葉を使うのを聞いて、育つうちに自然に身につくので、見落とされやすい、とも書いています。
+
+なぜ効くのかは、まだ分かっていない、と三人は書いています。推測として挙げているのは、見分けの細かい人は、湧いてきた感情や体の感じに注意を占められず、そこから少し距離を取れるのではないか、ということです。感情の言葉は、感情を組み立てる概念とつながっている、とも三人は見ています。感情を脳が組み立てる、というバレットの考えは「[感情は、どう言われてきたか](emotion-history.html#emo-constructed)」にあります。
+
+pjdhiro は、瞑想の段で、感覚・感情・思考・直感のような心の状態を区別すると、似た心の動きがまた起きたときに扱えるようになる、と見ていました。名前を付けることと見分けを細かくすることの研究は、同じ向きを、別の言葉で調べているのかもしれません。
+
+</div>
+
+<details><summary>詳しく — 原文の鍵の文</summary>
+
+<div class="tablefit cols-2">
+
+| リーバーマンたち 2007 | 「The results indicated that affect labeling, relative to other forms of encoding, diminished the response of the amygdala and other limbic regions to negative emotional images. Additionally, affect labeling produced increased activity in a single brain region, right ventrolateral prefrontal cortex (RVLPFC).」（p.421）<br>訳：感情のラベリングは、ほかの受け取り方に比べて、否定的な感情の画像への扁桃体とほかの辺縁系の反応を弱めた。また、感情のラベリングでは、右の腹外側前頭前野という一つの部位の働きが強まった |
+|---|---|
+| トーレとリーバーマン 2018 | 「Individuals are largely unaware of the regulatory effects of affect labeling」（p.119）<br>訳：人は、感情のラベリングが感情を調えることに、ほとんど気づいていない |
+| 同 | 「Although it does not require intent to regulate an emotional experience for it to be effective, affect labeling is not effortless as it does require a conscious conversion of either the internal emotional experience or the external evocative stimulus into a linguistic symbol.」（p.119）<br>訳：効くのに感情を調えようという意図は要らないが、感情のラベリングは手間なしではない。内の感情の体験か、外の感情を呼ぶものを、言葉の記号へ意識して置き換えることが要るからだ |
+| カシュダンたち 2015 | 「The skill of labeling experience with a high degree of specificity ... at other times defined as the skill of constructing and representing experience with a high degree of granularity (i.e., fine-grained distinctions).」（p.12・表 1）<br>訳：体験を、高い具体さで名づける技能。別のときには、体験を、高い粒度（細かい区別）で組み立てて表す技能と定義される |
+| 同 | 「upon experiencing intense distress, individuals who experience their emotions with more granularity are less likely to resort to maladaptive self-regulatory strategies such as binge drinking, aggression, and self-injurious behavior」（p.10・要旨）<br>訳：強いつらさを経験したとき、感情をより細かく経験する人は、深酒・攻撃・自傷のような、合わない自己調整のやり方に頼りにくい |
+| 同 | 「the skill naturally evolves during socialization as parents use emotion words in everyday discourse」（p.13）<br>訳：この技能は、親が日々の会話で感情の言葉を使うなかで、社会に入っていく過程で自然に育つ |
+
+</div>
+
+リーバーマンたち 2007 の実験では、30 人が、顔の感情に合う言葉を選ぶ・顔に合う名前を選ぶ・同じ感情の顔を選ぶ・ただ見る、などを順に行いました（pp.422–423）。トーレとリーバーマン 2018 が引く、予想と実際が逆になった結果は、リーバーマンたちの 2011 年の研究です（p.119）。カシュダンたち 2015 が挙げる、練習の例の一つは、蜘蛛を怖がる人が、蜘蛛を前に感情を細かく言葉にする練習をすると、捉え直しや気をそらす練習をした人より、不安が下がり、近づけるようになった、という研究です（p.13）。訳は Claude です。
+
+</details>
+
+<details><summary>出典</summary>
+
+出典：[Lieberman, Eisenberger, Crockett, Tom, Pfeifer & Way (2007)](https://doi.org/10.1111/j.1467-9280.2007.01916.x) "Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli", *Psychological Science* 18(5):421–428（誌面の版。著者の研究室〔カリフォルニア大学ロサンゼルス校〕のサイトにあった写しの [Wayback の記録](https://web.archive.org/web/20130824063625/http://www.scn.ucla.edu/pdf/AL(2007).pdf)〔2013-08-24〕で本文照合済）／[Torre & Lieberman (2018)](https://doi.org/10.1177/1754073917742706) "Putting feelings into words: Affect labeling as implicit emotion regulation", *Emotion Review* 10(2):116–124（出版社の PDF の [Wayback の記録](https://web.archive.org/web/20220728203644/https://journals.sagepub.com/doi/pdf/10.1177/1754073917742706)〔2022-07-28〕で本文照合済）／[Kashdan, Barrett & McKnight (2015)](https://doi.org/10.1177/0963721414550708) "Unpacking emotion differentiation: Transforming unpleasant experience by perceiving distinctions in negativity", *Current Directions in Psychological Science* 24(1):10–16（誌面の版。共著者バレットの研究室のサイトにある[写し](https://www.affective-science.org/pubs/2015/kashdan-et-all-unpacking-emotion-differentiation-2015.pdf)で本文照合済）。
+
+</details>
+
 </details>
 
 <details class="ps-sub" id="心理的境界" open><summary>心理的境界：自分と人を分ける</summary>
@@ -133,6 +179,43 @@ pjdhiro は、東日本大震災の復興の現場で、負荷の高い状況に
 心理的境界は、自分の感情と人の感情を区別する力です。人の感情とのあいだに、ほどよい距離を保つことで、状況を見て分けることができる、と pjdhiro は見ています。
 
 自分と人の感情が分かれていない所から分けていくこと、分けたうえで分け合うことは「[自他境界とは](self-other-boundary.html)」にあります。人の感情を自分のもののように感じながら、それに巻き込まれない、という共感の見方は、「共感とは」の「[「かのように」を保つ、共感的理解](empathy.html#かのようにを保つ共感的理解)」にあります。
+
+<div id="ep-bowen" data-peek-title="つながりながら分かれる、自己の分化（感情処理とは）">
+
+**つながりながら分かれる、自己の分化**<br>自分と人を分けたうえで、つながり続ける形に近いものを、家族の心理学は「自己の分化（differentiation of self）」と呼んできました。精神科医のボーエンが、家族を一つのまとまりとして見る理論の中心に置いた考えです。ボーエン本人の論文と本（1966 年の論文、1978 年の本など）は、本文を読める写しが見つからなかったので、ここでは、ボーエンの考えを定義どおりに引いている三つの論で代えています。
+
+ボーエンの考えを測る尺度を作ったスコウロンとフリードランダーは、1992 年の発表で、自己の分化を次のようにまとめています。自己の分化は、心の内と、人とのあいだの両方の働きで、感情の働きと知性の働き、人との関係での親密さと自律、の二つを、どこまで釣り合わせられるかの度合いだ、という定義です。二人は、それぞれを、ボーエンの「考えることと感じること」の軸と、「一緒にいることと離れていること」の軸に当てています。
+
+2022 年の総説で、カラトラバたちは、自己の分化を、まとまりの中の不安が高いときにも、感情の客観を保ちながら、要の人たちと関わり続ける力、と書いています。自己が育っていない人ほど、ほかの人がその人の働きを左右する、とも書きます。分化の低さの一つの形として挙げられているのが、他者との融合（fusion）です。大事な人に感情で入り込み過ぎ、生まれた家に重なり過ぎることを言います。
+
+ここでの分化は、人から離れることではありません。つながったまま、自分の感じていることと考えていることを見分け、自分と相手を見分けていることです。pjdhiro が感情処理の実践として書いた「分ける」（曖昧なものを分ける・分け合う）と、同じ向きを書いているのかもしれません。
+
+自己の分化は、愛着とも結びつけて調べられています。ロドリゲス＝ゴンサレスたちは 2023 年の論文で、分化の低い人が不安を和らげるのによく使う二つのやり方、感情の断絶（emotional cutoff）と感情の反応（emotional reactivity）が、それぞれ愛着の回避と不安の反応に当たる、と書いています。愛着の研究には、自分と他者を違うと見やすい人と、似ていると見やすい人の二つの向きがある、という結果があり（「自他境界とは」の「[境界の融け具合と、相手の安心](self-other-boundary.html#sb-combination)」）、同じ所を別の語で書いている、と読めます。
+
+</div>
+
+<details><summary>詳しく — 原文の鍵の文</summary>
+
+<div class="tablefit cols-2">
+
+| スコウロンとフリードランダー 1992 | 「Differentiation of self involves intrapsychic as well as interpersonal functioning, and refers to the degree to which one is able to balance (a) emotional and intellectual functioning and (b) intimacy and autonomy in interpersonal relationships」（p.4）<br>訳：自己の分化は、心の内の働きと人とのあいだの働きの両方を含み、(a) 感情の働きと知性の働き、(b) 人との関係での親密さと自律、を釣り合わせられる度合いを言う |
+|---|---|
+| カラトラバたち 2022 | 「Differentiation of self (DoS) involves the capacity to maintain emotional objectivity amidst high levels of anxiety in a system while concurrently relating to key people in the system」（p.2）<br>訳：自己の分化は、まとまりの中の不安が高いときにも、感情の客観を保ちつつ、同時にそのまとまりの要の人たちと関わり続ける力を含む |
+| 同 | 「The less developed a person's self, the more others influence that individual's functioning」（p.2）<br>訳：自己が育っていない人ほど、ほかの人が、その人の働きを左右する |
+| 同 | 「fusion with others, defined as emotional overinvolvement with significant others and overidentification with one's family of origin」（p.2）<br>訳：他者との融合。大事な他者に感情で入り込み過ぎ、生まれた家に同一化し過ぎること、と定義される |
+| ロドリゲス＝ゴンサレスたち 2023 | 「individuals low in DoS often employ two common strategies to regulate anxiety: emotional cutoff and emotional reactivity, which correspond to avoidant and anxious responses, respectively」（序論）<br>訳：分化の低い人は、不安を和らげるのに、二つのやり方をよく使う。感情の断絶と感情の反応で、それぞれ回避と不安の反応に当たる |
+
+</div>
+
+スコウロンとフリードランダーの文は、のちに雑誌に載った 1998 年の論文の前の、学会での発表の原稿です。訳は Claude です。
+
+</details>
+
+<details><summary>出典</summary>
+
+出典：Skowron, E. A. & Friedlander, M. L. (1992) *The Differentiation of Self Inventory: Development and Initial Validation*（米国心理学会の年次大会での発表。米国教育省の ERIC にある [著者の原稿](https://files.eric.ed.gov/fulltext/ED357045.pdf)〔ED357045〕で本文照合済）／[Calatrava, Martins, Schweer-Collins, Duch-Ceballos & Rodríguez-González (2022)](https://doi.org/10.1016/j.cpr.2021.102101) "Differentiation of self: A scoping review of Bowen Family Systems Theory's core construct", *Clinical Psychology Review* 91:102101（誌面の版。ポルト大学の機関リポジトリにあった写しの [Wayback の記録](https://web.archive.org/web/20231114153113/https://repositorio-aberto.up.pt/bitstream/10216/139264/2/526410.pdf)〔2023-11-14〕で本文照合済）／[Rodríguez-González, Bell, Pereyra, Martínez-Díaz, Schweer-Collins & Bean (2023)](https://doi.org/10.1371/journal.pone.0282482) "Differentiation of self and relationship attachment, quality, and stability", *PLOS ONE* 18(3):e0282482（オープンアクセス。[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9980780/) で本文照合済）。
+
+</details>
 
 </details>
 

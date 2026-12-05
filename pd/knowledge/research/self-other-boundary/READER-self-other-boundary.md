@@ -94,6 +94,8 @@ pjdhiro がここで書いているのは、人の感情を感じなくなった
 
 分けることは、離れることではなく、分けたうえで分かち合うことだ、と読めます。
 
+家族の心理学では、分けたうえでつながり続ける形を、「自己の分化」と呼んできました（「感情処理とは」の「<a href="emotional-processing.html#ep-bowen" data-peek-remote>つながりながら分かれる、自己の分化</a>」）。
+
 ## 境界の融け具合と、相手の安心
 
 <!--OPEN-->
@@ -140,43 +142,6 @@ pjdhiro がここで書いているのは、人の感情を感じなくなった
 <details><summary>出典</summary>
 
 出典：Mikulincer, M. & Shaver, P. R. (2003) "The attachment behavioral system in adulthood: Activation, psychodynamics, and interpersonal processes", M. P. Zanna (Ed.), *Advances in Experimental Social Psychology* 35:53–152（共著者シェイヴァーのカリフォルニア大学デイヴィス校の研究室のサイトにある[著者の最終稿](https://adultattachment.faculty.ucdavis.edu/wp-content/uploads/sites/66/2015/09/Mikulincer_2003_The-attachment-behavioral-system-in-adulthood.pdf)で本文照合済。頁は原稿の頁）。図は、pjdhiro のブログの「感情メタ認知」のページのもの。
-
-</details>
-
-## つながりながら分かれる、自己の分化
-
-<!--OPEN-->
-
-<a id="sb-bowen"></a>分けたうえで分け合う、という形に近いものを、家族の心理学は「自己の分化（differentiation of self）」と呼んできました。精神科医のボーエンが、家族を一つのまとまりとして見る理論の中心に置いた考えです。
-
-ボーエンの考えを測る尺度を作ったスコウロンとフリードランダーは、1992 年の発表で、自己の分化を次のようにまとめています。自己の分化は、心の内と、人とのあいだの両方の働きで、感情の働きと知性の働き、人との関係での親密さと自律、の二つを、どこまで釣り合わせられるかの度合いだ、という定義です。二人は、それぞれを、ボーエンの「考えることと感じること」の軸と、「一緒にいることと離れていること」の軸に当てています。
-
-2022 年の総説で、カラトラバたちは、自己の分化を、まとまりの中の不安が高いときにも、感情の客観を保ちながら、要の人たちと関わり続ける力、と書いています。自己が育っていない人ほど、ほかの人がその人の働きを左右する、とも書きます。分化の低さの一つの形として挙げられているのが、他者との融合（fusion）です。大事な人に感情で入り込み過ぎ、生まれた家に重なり過ぎることを言います。
-
-ここでの分化は、人から離れることではありません。つながったまま、自分の感じていることと考えていることを見分け、自分と相手を見分けていることです。pjdhiro の「分けて、分け合う」と、同じ向きを書いているのかもしれません。
-
-自己の分化は、愛着とも結びつけて調べられています。ロドリゲス＝ゴンサレスたちは 2023 年の論文で、分化の低い人が不安を和らげるのによく使う二つのやり方、感情の断絶（emotional cutoff）と感情の反応（emotional reactivity）が、それぞれ愛着の回避と不安の反応に当たる、と書いています。前の章の、自分と他者を違うと見やすい人と、似ていると見やすい人の二つの向きと、同じ所を別の語で書いている、と読めます。
-
-<details><summary>詳しく — 原文の鍵の文</summary>
-
-<div class="tablefit cols-2">
-
-| スコウロンとフリードランダー 1992 | 「Differentiation of self involves intrapsychic as well as interpersonal functioning, and refers to the degree to which one is able to balance (a) emotional and intellectual functioning and (b) intimacy and autonomy in interpersonal relationships」（p.4）<br>訳：自己の分化は、心の内の働きと人とのあいだの働きの両方を含み、(a) 感情の働きと知性の働き、(b) 人との関係での親密さと自律、を釣り合わせられる度合いを言う |
-|---|---|
-| カラトラバたち 2022 | 「Differentiation of self (DoS) involves the capacity to maintain emotional objectivity amidst high levels of anxiety in a system while concurrently relating to key people in the system」（p.2）<br>訳：自己の分化は、まとまりの中の不安が高いときにも、感情の客観を保ちつつ、同時にそのまとまりの要の人たちと関わり続ける力を含む |
-| 同 | 「The less developed a person's self, the more others influence that individual's functioning」（p.2）<br>訳：自己が育っていない人ほど、ほかの人が、その人の働きを左右する |
-| 同 | 「fusion with others, defined as emotional overinvolvement with significant others and overidentification with one's family of origin」（p.2）<br>訳：他者との融合。大事な他者に感情で入り込み過ぎ、生まれた家に同一化し過ぎること、と定義される |
-| ロドリゲス＝ゴンサレスたち 2023 | 「individuals low in DoS often employ two common strategies to regulate anxiety: emotional cutoff and emotional reactivity, which correspond to avoidant and anxious responses, respectively」（序論）<br>訳：分化の低い人は、不安を和らげるのに、二つのやり方をよく使う。感情の断絶と感情の反応で、それぞれ回避と不安の反応に当たる |
-
-</div>
-
-ボーエン本人の本と論文（1966 年の論文、1978 年の本など）は、本文を読める写しが見つからなかったので、ボーエンの考えを定義どおりに引いている、上の三つで代わりにしています。スコウロンとフリードランダーの文は、のちに雑誌に載った 1998 年の論文の前の、学会での発表の原稿です。訳は Claude です。
-
-</details>
-
-<details><summary>出典</summary>
-
-出典：Skowron, E. A. & Friedlander, M. L. (1992) *The Differentiation of Self Inventory: Development and Initial Validation*（米国心理学会の年次大会での発表。米国教育省の ERIC にある [著者の原稿](https://files.eric.ed.gov/fulltext/ED357045.pdf)〔ED357045〕で本文照合済）／[Calatrava, Martins, Schweer-Collins, Duch-Ceballos & Rodríguez-González (2022)](https://doi.org/10.1016/j.cpr.2021.102101) "Differentiation of self: A scoping review of Bowen Family Systems Theory's core construct", *Clinical Psychology Review* 91:102101（誌面の版。ポルト大学の機関リポジトリにあった写しの [Wayback の記録](https://web.archive.org/web/20231114153113/https://repositorio-aberto.up.pt/bitstream/10216/139264/2/526410.pdf)〔2023-11-14〕で本文照合済）／[Rodríguez-González, Bell, Pereyra, Martínez-Díaz, Schweer-Collins & Bean (2023)](https://doi.org/10.1371/journal.pone.0282482) "Differentiation of self and relationship attachment, quality, and stability", *PLOS ONE* 18(3):e0282482（オープンアクセス。[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9980780/) で本文照合済）。
 
 </details>
 
