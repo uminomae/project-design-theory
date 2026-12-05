@@ -1,22 +1,6 @@
 # Falling とは
 
-<div class="reader-lead glow-card" id="fal-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このサイトは、プロジェクトを、Falling（引かれてなってしまうこと）・Being（起きていること）・Doing（やること）の三つの視点で見ています。プロジェクトを動かしているものは、Falling にある、と見ています。</p>
-<p>Falling の話は、HOME・概論・Love駆動開発・発達の円の図などに分かれて置かれています。このページは、それらを一か所から辿れるように案内します。</p>
-<p>🚧 工事中です。並べるページと、一行の説明は、まだ見直しの途中です。</p>
-</div>
-
-<p class="reader-summary__title">概要</p>
-
-<div class="reader-lead"><span class="reader-lead__label">問い</span>
-Falling（引かれてなってしまうこと）とは、何か。このサイトでは、どのページが、それをどう扱っているのか。
-</div>
-
-<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-このサイトは、Falling を、Love と呼びたい何かに引かれて、私という場所で起きてしまうこと、と書いています。恋に落ちる（fall in love）、惚れる、がその例です。プロジェクトを動かしているもの（駆動源）は、ここにある、とこのサイトは見ています。Falling が、すること（能動）・されること（受動）と、どう違うのかは、まだ問いのままです。
-</div>
-
-<p class="reader-lead"><span class="reader-lead__label">注意</span>このページは案内です。Falling の説明は、それぞれのページにあります。</p>
+<p class="reader-lead" id="fal-gist">このページは、Falling（引かれてなってしまうこと）に関わるページを案内します。</p>
 
 ## 定義
 
