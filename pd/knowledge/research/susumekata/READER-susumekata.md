@@ -805,7 +805,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 <details><summary>段階の特徴を、このページの語に当てると</summary>
 
-このページで扱ったほかの五つの語が、段階ごとにどう受け取られうるかを、推測の根拠にしたクック＝グロイターの記述（不安・おそれ・先の時間・規則や正しさ・統制と不確かさ・防衛 など）と一対で並べます。段階ごとの特徴の全体は、「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」の表にあります。段階ごとの主な不安と防衛は「[発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」に、構想の語の受け取られ方と先の時間の見え方は「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」にあります。
+このページで扱ったほかの五つの語が、段階ごとにどう受け取られうるかを、推測の根拠にしたクック＝グロイターの記述（不安・おそれ・先の時間・規則や正しさ・統制と不確かさ・防衛 など）と一対で並べます。段階ごとの特徴の全体は、「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。段階ごとの主な不安と防衛は「[発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」に、構想の語の受け取られ方と先の時間の見え方は「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」にあります。
 
 <details class="ps-sub"><summary>プロジェクト</summary>
 

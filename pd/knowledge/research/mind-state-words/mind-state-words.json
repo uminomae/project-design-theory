@@ -4,7 +4,7 @@
   "about": [
     "段階ごとの原典の記述と、言葉ごとの受け取られ方の推測の元。各ページの表と、まとめのページ（心の状態で言葉はどう誤解されるのか）を、ここから作る（#236・pd/scripts/stage_table_markup.py）。",
     "items は原典の記述。一つの記述を一つの項目にし、原典の見出し（heading）と頁を持つ。aspect は記述の面（other 自分と他人・time 先の時間・rules 規則や正しさ・fear 不安・おそれ・defense 防衛・org 組織・emotion 自分の感情の扱い）。ja は元の短い言い方、en は英語のページで使う言い方。",
-    "features は段階の特徴の表。本文として置くのは発達段階とはの一か所（<!--STAGE-FEATURES-->）で、ほかのページからは小窓で呼ぶ（developmental-stages.html#stage-features）。",
+    "features は段階の特徴。段階ごとに、面ごとの箇条で記述を全部並べる（表にしない）。本文として置くのは心の状態で言葉はどう誤解されるのかの一か所（<!--STAGE-FEATURES-->）で、ほかのページからは小窓で呼ぶ（mind-state-words.html#stage-features）。",
     "words は言葉ごとの表。形は「段階 | 根拠にした原典の記述 | 受け取られ方（推測）」にそろえ、行ごとに根拠と推測を一対にする。各ページは <!--WORD-TABLE:id--> で表を開いて置き、特記事項（notes）はすぐ下の畳みに置く。まとめのページは、言葉ごとに畳み（表と特記事項）で並べる（2026-12-05・pjdhiro）。",
     "readings は推測（Claude）。text は推測だけを書き、根拠は basis に持つ。basis は {items, text}。text は面の名を頭に付けた原典の記述で、文に出る頁が items の頁と食い違えば生成で止める。根拠は言葉ごとに自由に選んでよく、表の列に縛らない。",
     "tables は、推測の無い段階の表（不安とは・内発的動機づけ・Love駆動開発）。セルは {items, text}。",
@@ -3115,7 +3115,7 @@
   },
   "features": {
     "title": "段階の特徴",
-    "about": "段階の特徴の表は、items の記述を段階と面ごとに全部並べて組む（セルに文を持たない）。面の並びは stage_table_markup.py の ASPECTS"
+    "about": "段階の特徴は、items の記述を段階ごとに、面ごとの箇条で全部並べて組む（文を持たない。表にしない・2026-12-05）。面の並びは stage_table_markup.py の ASPECTS"
   },
   "words": [
     {
