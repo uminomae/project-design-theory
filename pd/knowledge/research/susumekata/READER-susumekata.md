@@ -666,12 +666,12 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 <details><summary>詳しく — 原文</summary>
 
-- Cook-Greuter (2013) p.25（自己保護）：「They are people of action, not of thought and planning.」「Rules are recognized, but mostly followed for immediate advantage or to avoid punishment.」
+- Cook-Greuter (2013) p.25（自己保護）：「Rules are recognized, but mostly followed for immediate advantage or to avoid punishment.」
 - p.9：「When our current meaning making system is disturbed, we tend to deny or ignore the intrusion in order to remain safely with what we know. The greater the perceived threat, the more we may cement our current way of seeing things」「Defenses are vital for survival and for coping with stressors.」「Other defenses are more psychological such as, for example, denial, projection and rationalization」。レヴィンジャーの文：「the ego maintains its stability, its identity, and its coherence by selectively gating out observations inconsistent with its current state – granting that one person’s coherence is another person’s gibberish」（Hy & Loevinger 1996, p.4 の文を引いたもの）
 - p.10：「the relationship to almost any concept can be shown to differ along the developmental path.」
 - p.11：「What a particular concept means depends on the user and his or her relationship or view of a given concept.」「Structure looks at the way a person responds to life, at what is in their awareness and how they frame that awareness. Content refers to the choice of topics and concepts a person mentions.」「These concepts have been adopted in all kinds of contexts at various levels of understanding.」
 - p.13：「knowing about something has little relationship to being able to integrate that understanding into one’s living and being.」
-- p.27（自己保護）：「Main anxiety: Threat of annihilation or enslavement.」「Self-protective people are always fearful that someone else is trying to dominate, control or deceive them.」
+- p.27（自己保護）：「Self defined as what one does or wants to do right now rather than in terms of psychological states or plans and longer-term goals.」「Main anxiety: Threat of annihilation or enslavement.」「Self-protective people are always fearful that someone else is trying to dominate, control or deceive them.」
 - p.29（順応）：「They now actively want to play by the rules.」
 - p.31（順応）：「Uncertainty and conflicting feelings cannot yet be registered as they threaten the very being of a Conformist.」
 - p.34（順応）：「Clear instructions, advice and guidance are preferred over freedom to show initiative.」「Main anxiety: not to belong and to be cast out.」

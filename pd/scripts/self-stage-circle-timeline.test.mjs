@@ -22,13 +22,13 @@ test('the same fictional scenes stay inside the named stage sectors', () => {
     const s = byStage.get(event.stage);
     assert.ok(event.angle > s.from && event.angle < s.to);
     assert.equal(event.outline, event.stage === '1');
-    assert.ok(event.age >= 10 && event.age < 50);
+    assert.ok(event.age >= 0 && event.age < 50);
   }
 });
 
 test('the stated milestones are centers rather than stage transition dates', () => {
   for (const { age, stage } of data.timeline.milestones) {
-    assert.equal(peak(counts(Math.max(10, age - .25), Math.min(50, age + .25))), stage);
+    assert.equal(peak(counts(Math.max(0, age - .25), Math.min(50, age + .25))), stage);
   }
   for (const start of [23.5, 24.5, 25.5]) assert.equal(peak(counts(start, start + 1)), '4');
   const at50 = counts(49, 50);
@@ -88,7 +88,7 @@ test('35–38 redistributes points without adding observations', () => {
 });
 
 test('every normal slice keeps a trace of each earlier sector', () => {
-  for (let age = 10; age < 50; age += .25) {
+  for (let age = 0; age < 50; age += .25) {
     const slice = counts(age, age + .25);
     assert.equal(between(age, age + .25).length, 24);
     const anchor = data.timeline.milestones.findLast(m => m.age <= age);
