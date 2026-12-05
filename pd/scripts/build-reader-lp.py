@@ -819,6 +819,13 @@ PAGES = [
         ROOT / "reader/self-stage-circle.html",
         "flow",
     ),
+    (
+        # Falling とは（工事中）。Falling に関わるページの案内。HOME の Falling の節の棚の先頭に置く（2026-12-05）
+        ROOT / "knowledge/research/falling/READER-falling.md",
+        ROOT / "scripts/reader-falling-template.html",
+        ROOT / "reader/falling.html",
+        "flow",
+    ),
 ]
 
 # RELEASE-STAGES の段 1 の地図と表（出力 HTML 名 → 種類と JSON）。正本 MD の <!--N:…--> と <!--RELEASE-MAP…--> を

@@ -129,6 +129,9 @@ pjdhiro は、Falling と Doing の違いを、問いの形で置いています
 <!--OPEN-->
 
 <div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="falling.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Falling とは</span><span class="reader-linkcard__sub">引かれてなってしまうこと（Falling）を扱うページの案内</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/falling.html</span></span>
+</a>
 <a class="reader-linkcard glow-link" href="love-driven-dev.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか。人やプロジェクトを動かしているもの（駆動源）が何かを探す読み物</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
