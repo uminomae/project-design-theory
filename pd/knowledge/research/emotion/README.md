@@ -16,7 +16,7 @@ HOME の心の動きの流れ（体と頭脳の信号 → 深層心理 → 認�
 |---|---|---|---|---|
 | ジェームズ | James 1884 *Mind* 9:188–205（DOI 10.1093/mind/os-IX.34.188） | ヨーク大学 Classics in the History of Psychology の写し http://psychclassics.yorku.ca/James/emotion.htm | pp.189–190「the bodily changes follow directly the PERCEPTION of the exciting fact, and that our feeling of the same changes as they occur IS the emotion」、泣く・打つ・震えるの文 | 本文照合済 |
 | ジェームズ | James 1890 *Principles* 第 25 章 | 同じ集成 http://psychclassics.yorku.ca/James/Principles/prin25.htm | p.449 ランゲが 1885 年に、前年の自分の論文と同じ説を出した | 本文照合済 |
-| ランゲ | Lange 1885（Rand 1912 の英訳 pp.672–684） | 同じ集成 http://psychclassics.yorku.ca/Lange/ | p.673 原因と血管運動の変化のあいだに何があるか、p.675 体の症状を取り去ったら恐怖に何が残るか | 本文照合済 |
+| ランゲ | Lange 1885 *Om Sindsbevægelser*（デンマーク語。1887 年の独訳から Rand が英訳した抜粋 "The Mechanism of the Emotions"、Rand 1912 pp.672–684） | 同じ集成 http://psychclassics.yorku.ca/Lange/ | p.673 原因と血管運動の変化のあいだに何があるか、p.675 体の症状を取り去ったら恐怖に何が残るか | 本文照合済 |
 | キャノン | Cannon 1927 *Am J Psych* 39:106–124（DOI 10.2307/1415404） | ウェルカム・コレクションの抜き刷り（Public Domain Mark）https://wellcomecollection.org/works/fnu8xjje 。画像だけの PDF を頁ごとに読んだ | 五つの点 pp.108–114（1 切り離し p.108、2 同じ変化 pp.109–110、3 鈍い器官 p.111、4 遅い p.112、5 アドレナリン pp.113–114）、視床の説 pp.119–122（「the peculiar quality of the emotion is added to simple sensation when the thalamic processes are roused」p.120） | 本文照合済 |
 | シャクターとシンガー | Schachter & Singer 1962 *Psych Rev* 69(5):379–399（DOI 10.1037/h0046234） | バーリ大学の教員 Curci の授業の頁にある出版社の版の写し（大学の授業の頁） | p.380 二つの要因と舵取り、pp.381–382 と p.398 三つの命題、pp.382–383 実験の組（Epi Inf・Epi Ign・Epi Mis、euphoria と anger） | 本文照合済 |
 | エクマン | Ekman 1992 *Cognition and Emotion* 6(3–4):169–200（DOI 10.1080/02699939208411068） | ポール・エクマンの団体のサイトの写し（画像だけの PDF を頁ごとに読んだ） | pp.169–171 適応の価値、「basic」の二つの意味、六つと特徴、軽蔑ほかの候補 | 本文照合済 |
@@ -28,6 +28,20 @@ HOME の心の動きの流れ（体と頭脳の信号 → 深層心理 → 認�
 | バレット | Barrett 2006 *PPS* 1(1):28–58・Barrett 2017 *SCAN* 12(1):1–23 | 著者の研究室のサイトの出版社の版・PMC5390700 | 2006 は pp.28・33・35–36・48–49、2017 は分類が気づきの外で起きる・感情は幻ではない（A04 の照合を流用） | 本文照合済 |
 | ダマシオ | Damasio 1996 *Phil Trans R Soc B* 351:1413–1420・Maia & McClelland 2004 *PNAS* 101(45) | 出版社の版の Wayback の記録 | pp.1413–1418・pp.16075・16079（decision-making の照合を流用） | 本文照合済 |
 | 状態・感じ・概念 | Adolphs 2017 *SCAN* 12(1):24–31・LeDoux 2012 *Neuron* 73(4)・LeDoux & Brown 2017 *PNAS* 114(10) | PMC5390692・PMC3625946・PNAS の Wayback の記録 | A04 の照合を流用（p.E2017 ほか） | 本文照合済 |
+
+## 見直し（2026-12-05）
+
+外部のレビュー（ChatGPT）の指摘を、手元の原典と PMC の本文で一つずつ照らし、当たったものを直した。
+
+- ランゲの題を原著の題と英訳の題に直した（英訳の編者の注）。
+- キャノンの五つ目：マラニョンの観察では「〜のような」は一部の人で、感情の気分がすでにあるときに本当の感情が出た例もある（Cannon pp.113–114）。
+- シャクターとシンガー：二つ目の命題は unlikely（p.382）。七つの条件、食塩水の組、違って伝える組は浮かれる場だけ（pp.383–386）。
+- エクマン：二つの意味に絞ると書き、三つ目の使い方は脚注 1（p.170）。喜びと驚きには感情ごとの自律神経の型が見つかっていない（p.181）。
+- 評価理論：騒音は原典に無い。心の病は may be characterized（原稿 p.7）。自動は and/or の並び（原稿 p.5）。
+- バレット 2017：予測が概念として働く（Predictions are concepts）。利用条件は CC BY-NC 4.0。
+- Maia と McClelland：測ったのは、質問への答え（reportable knowledge）。
+- ルドゥー 2012：生き延びる回路に関わる感じに限った見方。
+- 年の順と書いていたのを、年を添えて並べる、に直した。共通点は原典の主張でなく、このページの比べる手がかりとして書き直した。
 
 ## 読めなかったもの・載せなかったもの
 
