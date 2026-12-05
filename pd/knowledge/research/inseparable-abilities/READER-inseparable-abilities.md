@@ -38,6 +38,13 @@
 
 ここでは、知ることと、身体と、注意を向けることが、一つの働きとして書かれています。考えることを、身体の外で起きる言葉の操作として切り出していません。
 
+<aside id="ia-listening" class="reader-listening glow-card" aria-labelledby="ia-listening-title">
+  <h3 id="ia-listening-title" class="reader-listening__title">あわせて聴く</h3>
+  <p>名前は知らなくても、よく知っている空がある。</p>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/5WgCHXvD4eJbDuIKDLMLFm" title="Spotifyで聴く BEGIN「島人ぬ宝」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+  <p class="reader-listening__link"><a href="https://open.spotify.com/track/5WgCHXvD4eJbDuIKDLMLFm">Spotifyで「島人ぬ宝」を開く</a></p>
+</aside>
+
 <details><summary>出典</summary>
 
 出典：Polanyi, M. (1964) "The Structure of Tacit-Knowing"（デューク大学での講演の第 2 回・1964 年 2 月 11 日のタイプ原稿。[Polanyi Society が、権利を持つ遺族の許可を得て公開した写し](https://www.polanyisociety.org/Duke/Duke2-searchable.pdf)で本文照合済。頁はタイプ原稿の番号。「we can know more than we can tell」は p.12、近接項と遠隔項は p.14、「we incorporate these things in our body--or extend our body to include them」は p.20、「We must dwell in them」は p.21）。Polanyi, M. ([1965](https://doi.org/10.1093/brain/88.4.799)) The structure of consciousness. *Brain* 88(4), 799–810（[Polanyi Society が、出版社と遺族の許可を得て載せた本文](https://www.polanyisociety.org/mp-structure.htm)で本文照合済。頁の区切りが無いので、頁は論文の全体。「All our conscious transactions with the world involve our subsidiary use of our body」「we know a comprehensive entity by interiorizing its parts or by making ourselves dwell in them」）。顔の例は p.11、杖や探り棒の例は p.17 で、どちらもポランニーが講演で使っているものです。
