@@ -1,5 +1,5 @@
 ---
-note: "English version of READER-love-driven-dev.md (translated by Claude, 2026-11-14, from the Japanese version 1.037; re-translated to match the Japanese version 1.234 on 2026-11-18; on 2026-12-04 the corrections of facts and sources made in the Japanese version up to 1.297, after the ChatGPT review of version 1.289, were carried over). This English page is not kept in step with every change to the Japanese page: the Japanese page may be newer, and the English page is updated from time to time (pjdhiro 2026-11-13). When it is updated, change the version and date in scripts/reader-love-driven-dev-en-template.html. Quotations from sources are given in the original English where the source is in English; pjdhiro's words are translated by Claude and marked as such. Links to pages that do not yet have an English version point to the Japanese page and say '(in Japanese)'."
+note: "English version of READER-love-driven-dev.md (translated by Claude, 2026-11-14, from the Japanese version 1.037; re-translated to match the Japanese version 1.234 on 2026-11-18; on 2026-12-04 the corrections of facts and sources up to 1.297 were carried over; re-translated to match the Japanese version 1.312 on 2026-12-05). This English page is not kept in step with every change to the Japanese page: the Japanese page may be newer, and the English page is updated from time to time (pjdhiro 2026-11-13). When it is updated, change the version and date in scripts/reader-love-driven-dev-en-template.html. Quotations from sources are given in the original English where the source is in English; pjdhiro's words are translated by Claude and marked as such. Links to pages that do not yet have an English version point to the Japanese page and say '(in Japanese)'."
 ---
 
 # What I Want to Call Love-Driven Development β
@@ -26,7 +26,7 @@ Looking back, it seems as though something had begun to move before the vision w
 
 <a id="ldd-question-why"></a><strong>pjdhiro's question (translated by Claude):</strong>Why do we try to become something different from what we were?
 
-With this "try to become", pjdhiro wants to say, without separating them, both the passive sense of becoming without meaning to and the active sense of seeming to try to become. The first half of this reader (Parts 1 to 5) looks at the first question, and the second half (Part 6) at the second. Part 7 bundles the two together and looks at what what I want to call Love-Driven Development is.
+With this "try to become", pjdhiro wants to say, without separating them, both the passive sense of becoming without meaning to and the active sense of seeming to try to become. A trial figure that places the difference between passive and active, and becoming drawn in without meaning to (Falling), on one circle is in "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle.html)" (in Japanese). The first half of this reader (Parts 1 to 5) looks at the first question, and the second half (Part 6) at the second. Part 7 bundles the two together and looks at what what I want to call Love-Driven Development is.
 
 <details><summary>More — what starts moving before a vision is put into words</summary>
 
@@ -42,9 +42,13 @@ About the vision itself, the 5W1H are still not well understood: why it arises, 
 
 Looking back, many people have experienced dots connecting before a vision, as if preparation had already begun, or being moved by fluctuations in the field. What Love-Driven Development tries to see is something like a law that works on people, beyond their control, behind such things happening. For now it approaches the "why" of this from the angle of the driving source.
 
+<details><summary>Sources</summary>
+
 <!--REF:Management studies and entrepreneurship research-->
 
 Sources: [Shane & Venkataraman (2000)](https://doi.org/10.5465/amr.2000.2791611) "The promise of entrepreneurship as a field of research", *Academy of Management Review* 25(1):217 (full text checked against [a copy of the journal pages on a University of Liverpool server](https://indico.ph.liv.ac.uk/event/1424/sessions/1150/attachments/3345/4673/Shane%20and%20Venkataraman-PromiseEntrepreneurshipField-2000.pdf); definition of the field p.218) / [Alvarez & Barney (2007)](https://doi.org/10.1002/sej.4) "Discovery and creation: alternative theories of entrepreneurial action", *Strategic Entrepreneurship Journal* 1(1–2):11 (full text checked against [a copy of the journal pages on the site of the research group effectuation.org](https://effectuation.org/hubfs/Journal%20Articles/2017/05/Alvarez_et_al-2007-Strategic_Entrepreneurship_Journal.pdf); discovery theory and creation theory p.11).
+
+</details>
 
 </details>
 
@@ -105,13 +109,17 @@ The table below sorts representative ways of thinking into seven groups by what 
 
 When people look only at the part they touched and think the whole elephant is there, words turn into hollow buzzwords. What Love-Driven Development tries to do is touch the parts not yet touched.
 
-In the entrepreneur's mind, vision, desire and instinct all surely work as driving sources. The careers of Kotler and Ikujiro Nonaka, who kept updating their theories for decades, also seem to show their center of gravity shifting toward people's feelings and values.
+In the entrepreneur's mind, vision, desire and instinct all surely work as driving sources. The careers of Kotler and Ikujiro Nonaka, who kept updating their theories for decades, also seem to show their center of gravity shifting toward people's feelings and values. The management books pjdhiro has read are listed, with the editions read and pjdhiro's impressions, on the separate page "[Management studies that influenced me](influences-management.html)" (in Japanese; under construction).
 
 A table that looks at each way of thinking in the table, by the situations where it works well and the misreadings likely when it is spread as the right answer, is in [How far do the ideas of management studies work?](management-drivers.html) (in Japanese).
+
+<details><summary>Sources</summary>
 
 <!--REF:Management studies and entrepreneurship research-->
 
 Sources: Mintzberg, Ahlstrand & Lampel (1998) *Strategy Safari* (full text checked, in translation, against the [Wayback Machine record of the publisher's reading sample](https://web.archive.org/web/20191020102857/https://www.m-vg.de/mediafiles/Leseprobe/9783898796750.pdf) (20 October 2019) of the German translation *Strategy Safari. Der Wegweiser durch den Dschungel des strategischen Managements*, tr. J. T. A. Wegberg, FinanzBuch Verlag, 2012; Saxe's poem at the opening, pp.15–17) / Saxe "The Blind Men and the Elephant" (full text checked against the public-domain edition of *The Poems of John Godfrey Saxe* (1872) [on Wikisource](https://en.wikisource.org/wiki/The_Poems_of_John_Godfrey_Saxe/The_Blind_Men_and_the_Elephant); scans 279–281) / Kotler, Kartajaya & Setiawan (2010) *Marketing 3.0* ([full text checked against the publisher Wiley's excerpt; chapter 1 p.4](https://media.wiley.com/product_data/excerpt/24/04705988/0470598824.pdf)) and (2021) *Marketing 5.0* ([full text checked against the publisher Wiley's excerpt; chapter 1 pp.3, 5](https://catalogimages.wiley.com/images/db/pdf/9781119668510.excerpt.pdf)) / Nonaka & Katsumi (2020) *Kyōkan keiei* [Empathy management] (in Japanese; full text checked against the [introduction published on Nikkei BOOK Plus on 20 January 2023](https://bookplus.nikkei.com/atcl/column/032900009/011300261/) by Nikkei BP, the publisher's parent company). The grouping of the table and the "Situations where it works" column are Claude's arrangement. / The Leicester City example: UEFA, "[Premier League champions Leicester sack Ranieri](https://www.uefa.com/uefachampionsleague/news/0236-0e96579ac381-9a18124c9a02-1000--premier-league-champions-leicester-sack-ranieri)" (23 February 2017; full text checked: the dismissal nine months after the title, one point above the relegation zone with 13 games left, the club's statement).
+
+</details>
 
 </details>
 
@@ -127,9 +135,13 @@ The physicist Bohm cited the story in his textbook *Quantum Theory* (1951), wher
 
 Idries Shah rewrote the story as one in which scientists keep debating in front of a magnified image of a surface like skin, and as the camera pulls back, it turns out to be an elephant. Richard Williams made Shah's rewritten story into a short animated film in 1965 (the script, according to Shah's foundation, was by Shah). The story is included as the title story of the 1970 book *The Dermis Probe*.
 
+<details><summary>Sources</summary>
+
 <!--REF:Management studies and entrepreneurship research-->
 
 Sources: The Ramakrishna story: *The Gospel of Sri Ramakrishna*, M's (Mahendranath Gupta's) record translated into English by Swami Nikhilananda (English translation 1942; the edition of Sri Ramakrishna Math, Madras, full text checked against [the copy in the Digital Library of India](https://archive.org/details/in.ernet.dli.2015.462256); the entry for 11 March 1883, p.191) / Bohm (1951) *Quantum Theory*, Prentice-Hall (the Dover reprint [an unabridged republication of the 1951 edition], full text checked against [the publisher's preview on Google Books](https://books.google.co.jp/books?id=GKVGDwAAQBAJ&pg=PA26); p.26) / Shah (1970) *The Dermis Probe* (full text checked against [the 2016 edition that The Idries Shah Foundation publishes free of charge](https://idriesshahfoundation.org/pdfviewer/the-dermis-probe/); note on the film p.xi, the title story pp.1–3).
+
+</details>
 
 </details>
 
@@ -179,9 +191,13 @@ Answering "It is Love" conveys almost nothing. What lies before a vision cannot 
 
 There is a precedent for describing what cannot be seen: physics. No one has seen gravity itself. Even so, it has been inferred that a falling apple and the orbiting moon follow the same law, and, from how gas and stars on the outskirts of galaxies rotate, that there is mass not visible in light. Gravity has been described by how the things it moves move. In the image of a black hole (published in 2019), the center itself does not appear either. What appears is a dark shadow and the ring of light that rims it. Where the center is can be told from the surrounding light.
 
+<details><summary>Sources</summary>
+
 <!--REF:Physics and the history of science-->
 
 Sources: [Rubin & Ford (1970)](https://doi.org/10.1086/150317) *ApJ* 159:379 (full text checked against the scan of the journal pages made public by NASA ADS; abstract p.379, the velocities of the emission regions of M31 and the rotation curve fitted so as to be nearly flat at the outer edge, Figure 9 on p.392) / [Rubin, Ford & Thonnard (1980)](https://doi.org/10.1086/158003) *ApJ* 238:471 (galaxy rotation curves; full text checked against the scan of the journal pages made public by NASA ADS; abstract on p.471 on mass beyond the optical image) / [Event Horizon Telescope Collaboration (2019)](https://doi.org/10.3847/2041-8213/ab0ec7) *ApJL* 875:L1 (the image of M87; full text checked against the journal version (CC BY) on arXiv 1906.11238; abstract on p.1 on the ring of light and the dark center) / [*Śūraṅgama Sūtra* fascicle 2](https://21dzk.l.u-tokyo.ac.jp/SAT2018/satdb2018pre.php?mode=detail&ob=1&mode2=2&useid=0945_,19,0111a) (Taishō T19 No.945, p.111a) and [*Dà zhìdù lùn* fascicle 9](https://21dzk.l.u-tokyo.ac.jp/SAT2018/satdb2018pre.php?mode=detail&ob=1&mode2=2&useid=1509_,25,0125b) (Taishō T25 No.1509, p.125b) (both full text checked against the SAT Daizōkyō Text Database).
+
+</details>
 
 </details>
 
@@ -289,7 +305,7 @@ On the other hand, if we group under creation the coming into being of things, a
 From these two, Part 2 thinks about Love from the side of matter. Physics may feel like the thing farthest from Love. Even so, to see the invisible driving source, it first borrows things similar in shape. There are three chapters.
 
 - "[What shape does creation take?](#what-shape-does-creation-take)": the structure of how things come into being (field → wave → edge → vortex → bundle). It is the basic shape for seeing the shape in which Love comes into being.
-- "[Isn't Love like gravity?](#isnt-love-like-gravity)": that a force that draws things can also be written as a distortion of a field. It is for setting side by side Love's two faces: the force one feels drawn by, and the character of a field.
+- "[What comes into view when Love is laid over gravity?](#what-comes-into-view-when-love-is-laid-over-gravity)": that a force that draws things can also be written as a distortion of a field. It is for setting side by side Love's two faces: the force one feels drawn by, and the character of a field.
 - "[How far does it resemble physics in structure?](#how-far-does-it-resemble-physics-in-structure)": it gathers the borrowed shapes of physics, and looks at how far they resemble it and where they stop resembling it.
 
 <!--/LENS-->
@@ -298,7 +314,7 @@ From these two, Part 2 thinks about Love from the side of matter. Physics may fe
 
 <!--OPEN-->
 
-Part 2 first looks at the structure of how things come into being. One of the explorations, "What Is Creation", writes about that structure. The shape of creation continues as a basic viewpoint into the second half of this reader, so an overview is placed first.
+pjdhiro says of the outcomes of design and envisioning, "It seems as if I am trying to make it, yet it is born as if the field were swirling into a vortex" (translated by Claude). Looking only at what has been completed, the movement around it that gave birth to it cannot be seen. Then, through what kind of flow do things come into being? One of the explorations, "What Is Creation", writes about that flow. This reader uses it, into the second half of this page, as a basis for seeing the shape of creation.
 
 "What Is Creation" holds that creation proceeds field → wave → edge → vortex → bundle. Summed up briefly, its top page's explanation of the five stages is this: the field is a stable, sea-like state before waves rise. The wave is the situation changing, and differences splitting and facing each other. The edge is the border where heterogeneous things meet and collide. The vortex is gathering as if one, while the two can still be told apart. The bundle is a gathering that remains as a new form, and it becomes the next field again. It also writes that this definition is provisional, and will be reinforced by building in features found in the research.
 
@@ -306,7 +322,7 @@ pjdhiro also rephrases the five stages with an image of the sea. In the sequence
 
 Shapes similar to this have been reported in [30 academic domains](https://uminomae.github.io/project-design-theory/cs/?modal=domains) (in Japanese).
 
-<a id="ldd-field"></a>From here on, the word "field" is used for both the field of the five stages of creation and the field of physics: what spreads beneath, where a vortex swirls.
+<a id="ldd-field"></a>From here on, the word "field" is used for both the field of the five stages of creation and the field of physics: what spreads beneath, where a vortex swirls. The name is the same not to say that the two fields are the same thing, but to see things by borrowing similar shapes from the field of physics.
 
 <figure class="glow-card reader-figure"><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="Five Stages of Creation: structure and process (labels in Japanese). Field: a stable, sea-like state before waves rise; the starting point in theory. Wave: differences arise in the field and rise as oscillation; the situation changes, and differences split and face each other. Edge: the border where heterogeneous things meet and collide; new relations and laws are born there. Vortex: rises as one whole; the two can be told apart, yet are as if one. Bundle: vortices affect one another and remain as a gathering in a new form, which becomes the next field. The table below matches structure and process: field = nothingness (hard to perceive) and drifting; wave = oscillation, opposition and separation; edge = boundary, relation, meeting and collision; vortex = the individual, rising and inclusion; bundle = direction and collection. The five stages do not necessarily proceed in order; they run at the same time and enter into one another." width="2048" height="1152" loading="lazy"><figcaption>The five stages of creation — structure and process (Ver.1.3)</figcaption></figure>
 
@@ -374,7 +390,7 @@ Where do words fall within the shape of creation? When Claude asked whether word
 
 <a id="ldd-vortex"></a><strong>pjdhiro's view (translated by Claude):</strong>Normally, language, symbols and numbers are cut-outs of one aspect. They point at the vortices of the field. But vortices are continuous with waves, and waves with the field. In terms of the sea, the vortices of the sea can be separated visually, but it is not that a vortex has a cause of its own for wanting to become a vortex; it is because the sea produces waves.
 
-pjdhiro condenses the five stages of creation seen in this chapter as "the field and its fluctuation give rise to vortices". What words, symbols and numbers can cut out is the world at the size people could perceive: the vortices seen between the waves.
+pjdhiro condenses the five stages of creation seen in this chapter as "the field and its fluctuation give rise to vortices". What words, symbols and numbers can cut out is the world at the size people could perceive: the vortices seen between the waves. That the same words can be received as different things depending on the developmental stage of the person receiving them is looked at in the chapter "The same words are received differently by stage" of "[What are developmental stages?](developmental-stages.html#同じ言葉が段階で違って受け取られる)" (in Japanese).
 
 <details><summary>More — vortices are continuous with waves, and waves with the sea</summary>
 
@@ -392,9 +408,13 @@ What people gave names to were forms easy to perceive. Then what decides how eas
 
 In this treatise, the wind is an analogy for delusion (ignorance), which points in a different direction from this page's driving source. Claude checked the quotation in the Taishō canon; pjdhiro has not read the source.
 
+<details><summary>Sources</summary>
+
 <!--REF:Eastern thought-->
 
 Sources: [*The Awakening of Faith in the Mahāyāna*, Paramārtha's translation](https://21dzk.l.u-tokyo.ac.jp/SAT2018/satdb2018pre.php?mode=detail&ob=1&mode2=2&useid=1666_,32,0576c) (Taishō vol. 32 No.1666, p.576c, "如大海水因風波動，水相風相不相捨離") and [Śikṣānanda's translation](https://21dzk.l.u-tokyo.ac.jp/SAT2018/satdb2018pre.php?mode=detail&ob=1&mode2=2&useid=1667_,32,0585b) (Taishō vol. 32 No.1667, p.585b, "如海水與波非一非異") (both full text checked against the SAT Daizōkyō Text Database).
+
+</details>
 
 </details>
 
@@ -414,9 +434,13 @@ Even so, understanding this minute world explained the large world: atoms keepin
 
 </details>
 
+<details><summary>Sources</summary>
+
 <!--REF:Physics and the history of science-->
 
 Sources: [Kelvin (1901)](https://doi.org/10.1080/14786440109462664) "Nineteenth Century Clouds over the Dynamical Theory of Heat and Light", *Phil. Mag.* 6th ser. 2:1–40 (lecture at the Royal Institution on 27 April 1900; full text checked against [the scan of the journal pages held by Smithsonian Libraries on the Internet Archive](https://archive.org/details/londonedinburgh621901lond) (public domain); the two clouds pp.1–2, the ether experiments p.7, specific heats p.18) / [Passon (2021)](https://doi.org/10.1119/10.0005620) "Kelvin's clouds", *Am. J. Phys.* 89(11):1037–1041 (that the two clouds were later resolved by special relativity and quantum mechanics; full text checked against [the arXiv 2106.16033 version](https://arxiv.org/abs/2106.16033) (CC BY); abstract on p.1) / Planck (1900) *Verh. Dtsch. Phys. Ges.* 2:237 (full text checked against [the scan held by Harvard University Library on the Internet Archive](https://archive.org/details/verhandlungende01goog) (public domain); the passage taking energy as made of finite equal parts pp.239–240) / [Heisenberg (1927)](https://doi.org/10.1007/BF01397280) *Z. Phys.* 43:172 (full text checked, in translation, against [NASA's English translation TM-77379](https://ntrs.nasa.gov/citations/19840008978) (1983, NASA's public PDF); translation p.2, p.7) / [Lieb (1990)](https://doi.org/10.1090/S0273-0979-1990-15831-8) "The stability of matter: from atoms to stars", *Bull. Amer. Math. Soc.* 22(1):1–49 (the stability of matter and the Pauli exclusion principle, citing the proof of Dyson and Lenard 1967; full text checked against [the Wayback Machine record of the publisher AMS's PDF](https://web.archive.org/web/20220811/https://www.ams.org/journals/bull/1990-22-01/S0273-0979-1990-15831-8/S0273-0979-1990-15831-8.pdf) (11 August 2022); pp.1, 7, 15) / Pauling (1954) Nobel lecture "Modern structural chemistry" (Heitler and London's 1927 treatment of the hydrogen molecule; full text checked against [the nobelprize.org PDF](https://www.nobelprize.org/uploads/2018/06/pauling-lecture.pdf); p.2) / Bethe (1967) Nobel lecture "Energy production in stars" (the theory of passing through barriers, and [the history of its application to stars; full text checked against the nobelprize.org PDF](https://www.nobelprize.org/uploads/2018/06/bethe-lecture.pdf); pp.2, 6) / [Bethe (1939)](https://doi.org/10.1103/PhysRev.55.434) *Phys. Rev.* 55:434 (full text checked against [the Wayback Machine record of the publisher APS's PDF](https://web.archive.org/web/20260908235523/https://journals.aps.org/pr/pdf/10.1103/PhysRev.55.434) (8 September 2026); abstract on p.434).
+
+</details>
 
 </details>
 
@@ -428,6 +452,8 @@ In this view, particles are created and absorbed in interactions with other fiel
 
 Picture a single electron as a small, independent ball on its own, and you stumble in this world. An electron is both something counted as one grain and a name people gave to a certain way a field vibrates. The names awareness and trust, which come later, can be read the same way: as names given to ways of vibrating that cannot be cut off from the field.
 
+<details><summary>Sources</summary>
+
 <!--REF:Physics and the history of science-->
 
 Sources: [Dirac (1927)](https://doi.org/10.1098/rspa.1927.0039) "The Quantum Theory of the Emission and Absorption of Radiation", *Proc. R. Soc. A* 114:243 (full text checked against [the Wayback Machine record of the publisher Royal Society's PDF](https://web.archive.org/web/20210921014432/https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1927.0039) (21 September 2021); pp.243–245).
@@ -436,7 +462,9 @@ Sources: [Dirac (1927)](https://doi.org/10.1098/rspa.1927.0039) "The Quantum The
 
 </details>
 
-## Isn't Love like gravity?
+</details>
+
+## What comes into view when Love is laid over gravity?
 
 <!--OPEN-->
 
@@ -496,13 +524,7 @@ If the center cannot be seen from oneself, seeing it means dividing the self tha
 
 <a id="ldd-shikan"></a><strong>pjdhiro's view (translated by Claude):</strong>Metacognition should also be the work of dividing oneself. When you practice *shikan* (stopping and seeing), watching the inside of yourself as if pointing at it as an object, in the end the observing I remains. From trying to watch even that, the watching I and the watched I become the same. They can no longer be divided. The process from there becomes a different sense, as if changing from classical to quantum. If I were to explain metacognition, the closest analogy, I think, is the work of looking at an electron in ever finer detail.
 
-pjdhiro also likens what kind of work shikan is in the language of programming.
-
-<strong>pjdhiro's image (translated by Claude):</strong>Meditation is like the C function bzero(), or memset(0). It makes it easier to discern whether there is a change or not. Like polling for the 1 that something like stray thoughts sets. Shikan feels like that.
-
-bzero() and memset(0) are functions that fill a region of memory entirely with 0. Polling is a way of going to look, repeatedly, at whether a state has changed. About what one goes to look at, pjdhiro continued as follows.
-
-<strong>pjdhiro's view (translated by Claude):</strong>It is the work of catching thoughts, feelings and thinking that arise, and sounds and images I perceive, and making them objects one after another. Sensory stimuli such as perceived sounds and images are less made into objects than a matter of looking at the I that caught them. Feel it as it is, and confirm that there is an I that is feeling. It isn't something difficult like objectifying; you point at it with your heart.
+*Shikan* is a Buddhist practice that pairs calming the mind with observing things as they are. pjdhiro likens it to the work of setting the mind to 0 and going to look at the 1 that has been set, and points with the mind at what wells up. The history of *shikan*, and pjdhiro's words on *shikan*, are gathered on the separate page "[What is shikan?](shikan.html)" (in Japanese).
 
 At the end of dividing, the layer changes. The I that envisions, plans and decides can be written in classical terms. When that I is divided, the observing I and the observed I can no longer be divided, and from there on it becomes a different sensation. What is felt beyond that, pjdhiro writes as follows.
 
@@ -551,21 +573,29 @@ This is where it overlaps with the shape of kesson-driven thinking: a value that
 
 **Creation and the fluctuations of the field.** In quantum field theory, particles appear as one of the ways a field vibrates (an excitation). Separately, as a matter of fluids, in superfluid helium the flow around a vortex (circulation) appears only in fixed units. In fluids, there are examples where the vortex itself appears as a form that cannot be cut off from the fluid. Both overlap with the shape of creation in which a named vortex cannot be taken out of the field.
 
+<details><summary>Sources</summary>
+
 <!--REF:Physics and the history of science-->
 
 Sources: Born (1954) Nobel lecture "The statistical interpretation of quantum mechanics" ([probability is the square of the absolute value; full text checked against the nobelprize.org PDF](https://www.nobelprize.org/uploads/2018/06/born-lecture.pdf); p.7 of the PDF) / [Ozawa (2003)](https://doi.org/10.1103/PhysRevA.67.042105) *Phys. Rev. A* 67:042105 (writing the object and the probe in the apparatus together as one system during measurement; full text checked against the author's arXiv submission [quant-ph/0207121v1](https://arxiv.org/abs/quant-ph/0207121v1); the measurement model and then measuring only the probe side p.2, the passage that, for states with finite spreads of position and momentum, the error in measuring position and the disturbance of momentum cannot both be zero, while their product can be made smaller than the naive limit p.3) and Rozema et al. (2012) *Phys. Rev. Lett.* 109:100404 (showed in experiment that, for two components of the polarization of a single photon, the product of measurement error and disturbance becomes smaller than the naive limit; full text checked against the authors' arXiv submission 1208.0034v2; abstract on p.1, p.2) / [Vinen (1961)](https://doi.org/10.1098/rspa.1961.0029) *Proc. R. Soc. A* 260:218 (quantization of superfluid vortices; full text checked against the Wayback Machine record (26 October 2019) of the publisher Royal Society's PDF; abstract on p.218).
 
 </details>
 
+</details>
+
 <details><summary>More — the mind as an apparatus of interpretation</summary>
 
-The view that the mind interprets signals arising in the body and senses them as emotions also exists in research on emotion. Barrett's theory of constructed emotion holds that the brain interprets signals from inside the body with concepts it has learned so far, and constructs emotions on the spot. Its explanation is that the same sensation can have many causes.
+The view that the mind interprets signals arising in the body and senses them as feelings also exists in research. Feelings here means the feelings that are felt. The Japanese word *kanjō* (feeling) has pointed at once to the state of the body and brain, the feelings that are felt, and the concept in words ("[What is emotion?](emotion.html#emo-meanings)" (in Japanese)). Barrett's theory of constructed emotion (a theory of what is called emotion in English) holds that the brain interprets signals from inside the body with concepts it has learned so far, and constructs emotions on the spot. Its explanation is that the same sensation can have many causes.
 
 In this reader's words: the body receives the magnitude of the value itself, and the mind, as an apparatus of interpretation, projects it and reads it as love or anxiety. How the same unseen beyond is read changes with the signals that are welling up.
+
+<details><summary>Sources</summary>
 
 <!--REF:Nerves and emotion-->
 
 Sources: [Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1 (full text checked against the full text at [PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/); the passage on constructing emotions by categorizing sensations with concepts in the section "The computational architecture of the brain is a conceptual system plus pattern generators", the passage that the same sensation can have many causes in footnote 14 on p.7).
+
+</details>
 
 </details>
 
@@ -589,9 +619,13 @@ There are also calculations and objections against. Tegmark, with models of neur
 
 </details>
 
+<details><summary>Sources</summary>
+
 <!--REF:Nerves and emotion-->
 
 Sources: [Klinman & Kohen (2013)](https://doi.org/10.1146/annurev-biochem-051710-133623) *Annu. Rev. Biochem.* 82:471 (tunneling in enzymes; full text checked against the Wayback Machine record (15 February 2025) of [the page of the authors' manuscript on NIH's PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4066974/); abstract and the section "Tunneling") / [Hameroff & Penrose (2014)](https://doi.org/10.1016/j.plrev.2013.08.002) *Phys. Life Rev.* 11:39 (full text checked against [the Wayback Machine record of the PDF of the journal pages that was on author Hameroff's site](https://web.archive.org/web/20150522052651/http://www.quantumconsciousness.org/sites/default/files/Hameroff%20Penrose%20-%20Consciousness%20in%20the%20Universe-A%20Review%20of%20the%20Orch%20OR%20Theory%20-%202013%20-%20Physics%20of%20Life%20Reviews.pdf) (22 May 2015); abstract on p.39) / [Fisher (2015)](https://doi.org/10.1016/j.aop.2015.08.020) *Ann. Phys.* 362:593 (full text checked against the author's arXiv submission [1508.05929v2](https://arxiv.org/abs/1508.05929v2); abstract on p.1) / [Vaziri & Plenio (2010)](https://doi.org/10.1088/1367-2630/12/8/085001) *New J. Phys.* 12:085001 (full text checked against the publisher IOP's public version; abstract on p.1) / [Tegmark (2000)](https://doi.org/10.1103/PhysRevE.61.4194) *Phys. Rev. E* 61:4194 (full text checked against the author's arXiv submission [quant-ph/9907009v2](https://arxiv.org/abs/quant-ph/9907009v2); abstract on p.1) / [Babcock, Montes-Cabrera, Oberhofer, Chergui, Celardo & Kurian (2024)](https://doi.org/10.1021/acs.jpcb.3c07936) “Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures”, *J. Phys. Chem. B* 128(17):4035–4046 (full text checked against [PMC11075083](https://pmc.ncbi.nlm.nih.gov/articles/PMC11075083/), where the publisher ACS's CC BY version is deposited; abstract, the Samples section, Conclusions) / [Khan et al. (2024)](https://doi.org/10.1523/ENEURO.0291-24.2024) “Microtubule-Stabilizer Epothilone B Delays Anesthetic-Induced Unconsciousness in Rats”, *eNeuro* 11(8):ENEURO.0291-24.2024 (full text checked against [the publisher SfN's public version](https://www.eneuro.org/content/11/8/ENEURO.0291-24.2024); abstract, Significance Statement, Materials and Methods) / [Ettenberg, Ayala, Krug, Collins, Mayes & Fisher (2020)](https://doi.org/10.1016/j.pbb.2020.172875) “Differential effects of lithium isotopes in a ketamine-induced hyperactivity model of mania”, *Pharmacol. Biochem. Behav.* 190:172875 (full text checked against [the Wayback Machine record (15 April 2024) of the journal pages placed on co-author Fisher's UCSB page](https://web.archive.org/web/20240415172032/https://www.kitp.ucsb.edu/sites/default/files/users/mpaf/Ettenberg%20et%20al%202020.pdf); p.1, 2.1, 4) / [Kerskens & López Pérez (2022)](https://doi.org/10.1088/2399-6528/ac94be) “Experimental indications of non-classical brain functions”, *J. Phys. Commun.* 6(10):105001 (full text checked against [the publisher IOP's public version](https://iopscience.iop.org/article/10.1088/2399-6528/ac94be) (CC BY); abstract, Discussion) / [Player & Hore (2018)](https://doi.org/10.1098/rsif.2018.0494) “Posner qubits: spin dynamics of entangled Ca9(PO4)6 molecules and their role in neural processing”, *J. R. Soc. Interface* 15(147):20180494 (full text checked against [PMC6228494](https://pmc.ncbi.nlm.nih.gov/articles/PMC6228494/), deposited by the Royal Society; abstract, Discussion, Conclusion) / [Warren (2023)](https://doi.org/10.1088/2399-6528/acc4a8) “Comment on: ‘Experimental indications of non-classical brain function’ 2022 Journal of Physics Communications 6 105001”, *J. Phys. Commun.* 7(3):038001 (full text checked against [the publisher IOP's public version](https://iopscience.iop.org/article/10.1088/2399-6528/acc4a8) (CC BY)) / [Adams & Petruccione (2020)](https://doi.org/10.1116/1.5135170) “Quantum effects in the brain: A review”, *AVS Quantum Sci.* 2(2):022901 (full text checked against the authors' arXiv submission [1910.08423v1](https://arxiv.org/abs/1910.08423v1); III Conclusion).
+
+</details>
 
 </details>
 
@@ -695,9 +729,11 @@ The range of visible light and the breadth of ways of seeing both have limits, a
 
 The previous chapter saw that a sense of something being off wells up whose source cannot be seen on the symbols. Where does that sense come from?
 
-When irritation or anxiety wells up, people look for the person or event that caused it. In the evening, one may be badly irritated by a remark from a family member, snap back, and then, after eating something, find the irritation has quietly gone. The remark has not changed at all. The source of the irritation seems to have been hunger, a signal from inside the body. Whom the signal from inside the body is about and what kind of feeling it is are read on the spot, and can also be misread.
+When irritation or anxiety wells up, people look for the person or event that caused it. A 2019 paper reports an experiment like this. Half of the university students came to the laboratory after not eating for five hours or more, and the other half after eating a meal within the past hour. Partway through a dull task, the screen froze, made to look like a computer failure. The experimenter who came in asked, "What did you do? Which key did you press?" and told them that the task had to be started over from the beginning. The experimenter behaved the same way toward everyone. Even so, the students who had come hungry, unless they had first done a task of directing attention to their own feelings, felt more strong displeasure such as hate, and rated the experimenter more as a "judgmental" person (the authors themselves treat this result on the ratings as preliminary). Among the students who had first directed attention to their feelings, no difference due to hunger appeared.
 
-As something pjdhiro wants to check through neurophenomenology, pjdhiro poses the following question about how those signals are tied between the body and consciousness. "Objects of metacognition" and "holding" in the question are words used as the axes that divide stages on the prerequisite page "[What are the stages of mental development](developmental-stages.html#どこまでを包容しているか)" (in Japanese): what one can see as an object, and how much one can hold without dividing it off.
+The same direction has been measured within the home, too. For three weeks, 107 married couples measured their blood glucose every night before going to bed and stuck pins into a doll standing in for their spouse, according to how angry they were that day; the lower the blood glucose on a night, the more pins they stuck in. What differed was not the partner but the state of the body; part of the source of the irritation seems to have been hunger, a signal from inside the body. Whom a signal from inside the body is about, and what kind of feeling it is, are read on the spot, and can also be misread.
+
+As something pjdhiro wants to check through neurophenomenology, pjdhiro poses the following question about how those signals are tied between the body and consciousness. "Objects of metacognition" and "holding" in the question are words used as the axes that divide stages on the prerequisite page "[What are developmental stages?](developmental-stages.html#どこまでを包容しているか)" (in Japanese): what one can see as an object, and how much one can hold without dividing it off.
 
 <a id="ldd-body"></a><strong>pjdhiro's question (translated by Claude):</strong>What are the signals that tie the body and consciousness, with respect to the objects of metacognition and to holding them? This is very important, tangled up with the mystery of where mind and body connect.
 
@@ -731,7 +767,7 @@ What is felt in the first person and what is measured from outside do not always
 
 <!--REF:Nerves and emotion-->
 
-Sources: [Seth (2013)](https://doi.org/10.1016/j.tics.2013.09.007) "Interoceptive inference, emotion, and the embodied self", *Trends in Cognitive Sciences* 17:565 (full text checked against [the PDF of the journal pages in the University of Sussex institutional repository](http://sro.sussex.ac.uk/id/eprint/49586/1/SethInteroceptive.pdf); the definition of interoception (citing Craig 2002) and interoceptive inference p.565, correction by prediction error in Box 1 on p.566, figure 2 p.568) / [Barrett & Simmons (2015)](https://doi.org/10.1038/nrn3950) "Interoceptive predictions in the brain", *Nature Reviews Neuroscience* 16:419 (full text checked against the authors' manuscript [PMC4731102](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/) in the US National Library of Medicine's PMC; a manuscript without journal page numbers) / [Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1–23 (full text checked against the full text at [PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/); making emotions by categorizing sensations with concepts in the section "The computational architecture of the brain is a conceptual system plus pattern generators", the same sensation having many possible causes in footnote 14) / [Khalsa et al. (2008)](https://doi.org/10.1111/j.1469-8986.2008.00666.x) "Interoceptive awareness in experienced meditators", *Psychophysiology* 45(4):671 (full text checked against the authors' manuscript [PMC2637372](https://pmc.ncbi.nlm.nih.gov/articles/PMC2637372/) in the US National Library of Medicine's PMC; no group difference in heartbeat detection in the abstract and results section, self-ratings of performance and difficulty in the results section) / [Garfinkel et al. (2015)](https://doi.org/10.1016/j.biopsycho.2014.11.004) "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", *Biological Psychology* 104:65 (full text checked against [the PDF of the journal pages in the University of Sussex institutional repository](http://sro.sussex.ac.uk/id/eprint/52974/1/Garfinkel_-_KnowingYourOwnHeart.pdf) (published under CC BY-NC-ND 3.0); the distinction of three dimensions in the abstract on p.65).
+Sources: [Seth (2013)](https://doi.org/10.1016/j.tics.2013.09.007) "Interoceptive inference, emotion, and the embodied self", *Trends in Cognitive Sciences* 17:565 (full text checked against [the PDF of the journal pages in the University of Sussex institutional repository](http://sro.sussex.ac.uk/id/eprint/49586/1/SethInteroceptive.pdf); the definition of interoception (citing Craig 2002) and interoceptive inference p.565, correction by prediction error in Box 1 on p.566, figure 2 p.568) / [MacCormack & Lindquist (2019)](https://doi.org/10.1037/emo0000422) "Feeling hangry? When hunger is conceptualized as emotion", *Emotion* 19(2):301 (full text checked against [the PDF of the Online First version placed on the authors' site](https://static1.squarespace.com/static/5b46330c5417fc0e0e8ede63/t/5c9bb953652dea139b99a537/1553709396008/MacCormack%26Lindquist_Emotion_2018.pdf); the methods of Study 3 (fasting for five hours or more, the scene made to look like a computer failure, the experimenter's words) and the results (more strong displeasure in the hungry group that had not directed attention to their feelings; the note that the results on the ratings of the experimenter are preliminary); page numbers are those of the Online First version) / [Bushman, DeWall, Pond & Hanus (2014)](https://doi.org/10.1073/pnas.1400619111) "Low glucose relates to greater aggression in married couples", *PNAS* 111(17):6254 (full text checked against [PMC4035998](https://pmc.ncbi.nlm.nih.gov/articles/PMC4035998/) in the US National Library of Medicine's PMC; 107 couples, 21 days, evening blood glucose and the number of pins; a correlational study, and the authors' conclusion is a modest one, that low glucose may be one factor) / [Barrett & Simmons (2015)](https://doi.org/10.1038/nrn3950) "Interoceptive predictions in the brain", *Nature Reviews Neuroscience* 16:419 (full text checked against the authors' manuscript [PMC4731102](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/) in the US National Library of Medicine's PMC; a manuscript without journal page numbers) / [Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1–23 (full text checked against the full text at [PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/); making emotions by categorizing sensations with concepts in the section "The computational architecture of the brain is a conceptual system plus pattern generators", the same sensation having many possible causes in footnote 14) / [Khalsa et al. (2008)](https://doi.org/10.1111/j.1469-8986.2008.00666.x) "Interoceptive awareness in experienced meditators", *Psychophysiology* 45(4):671 (full text checked against the authors' manuscript [PMC2637372](https://pmc.ncbi.nlm.nih.gov/articles/PMC2637372/) in the US National Library of Medicine's PMC; no group difference in heartbeat detection in the abstract and results section, self-ratings of performance and difficulty in the results section) / [Garfinkel et al. (2015)](https://doi.org/10.1016/j.biopsycho.2014.11.004) "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", *Biological Psychology* 104:65 (full text checked against [the PDF of the journal pages in the University of Sussex institutional repository](http://sro.sussex.ac.uk/id/eprint/52974/1/Garfinkel_-_KnowingYourOwnHeart.pdf) (published under CC BY-NC-ND 3.0); the distinction of three dimensions in the abstract on p.65).
 
 </details>
 
@@ -741,7 +777,7 @@ Sources: [Seth (2013)](https://doi.org/10.1016/j.tics.2013.09.007) "Interoceptiv
 
 People sometimes feel from inside that something is missing or does not fit. There is an example in which someone decided to withdraw while still unable to put into words what did not fit.
 
-In the 1980s, Klein and colleagues interviewed fireground commanders about how they had made their decisions. One lieutenant, on the ground floor of a house, noticed that water on the visible flames did not work as expected, and that the room was unusually hot and unusually quiet. Without knowing what was happening, the lieutenant ordered the crew out of the house. Within a minute of their getting out, the floor collapsed. The seat of the fire was in the basement, where the lieutenant had not expected it. The lieutenant described the decision as coming from a "sixth sense". There was no fire in the basement in the lieutenant's thinking. Even so, this reader reads it as the body having received that something did not fit.
+In the 1980s, Klein and colleagues interviewed fireground commanders about how they had made their decisions. One lieutenant, on the ground floor of a house, noticed that water on the visible flames did not work as expected, and that the room was unusually hot and unusually quiet. Without knowing what was happening, the lieutenant ordered the crew out of the house. Within a minute of their getting out, the floor collapsed. The seat of the fire was in the basement, where the lieutenant had not expected it. The lieutenant described the decision as coming from a "sixth sense". There was no fire in the basement in the lieutenant's thinking. Even so, this reader reads it as something not fitting having been received.
 
 How does pjdhiro feel that lack in the body?
 
@@ -794,7 +830,7 @@ People sometimes feel this magnitude, which does not show up in numbers, as some
 
 <details><summary>More — why something is felt where it is 0</summary>
 
-The stability of "one cannot see ahead, and yet one is stable", touched on in [Seeing the invisible center by dividing oneself](#ldd-center) in the chapter "Isn't Love like gravity?", may also be a magnitude received at this 0.
+The stability of "one cannot see ahead, and yet one is stable", touched on in [Seeing the invisible center by dividing oneself](#ldd-center) in the chapter "What comes into view when Love is laid over gravity?", may also be a magnitude received at this 0.
 
 <strong>pjdhiro's view (translated by Claude):</strong>As for why one can observe the imaginary axis in zero: one answer is that I do feel the stability of the umbilical cord, and that may be all of it. That is why I was following the signals of survival and trust in "What Is Consciousness". I think wondering what it is, if that signal wells up at a place that is zero, is the noticing of kesson.
 
@@ -937,11 +973,11 @@ To read the originals: a Japanese translation of Freud's paper is in *Furoito ze
 
 Sources: for the paragraph on dreams at the end of the chapter: Freud (1900) [*Die Traumdeutung*](https://archive.org/details/Freud_1900_Die_Traumdeutung_k), Leipzig und Wien: Franz Deuticke (full text checked; read in the first German edition; taking his own dreams as material and self-analysis in chapter 2 p.71, the meaning of the first dream coming into view, and the content being the fulfillment of a wish and the motive a wish p.82; the copy is from [the International Psychoanalytic University Berlin collection on the Internet Archive](https://archive.org/details/Freud_1900_Die_Traumdeutung_k)) / Jung "The Psychology of Dreams" (tr. Dora Hecht; a lecture prepared for a medical society in Bern in 1914, whose meeting was postponed by the war), *Collected Papers on Analytical Psychology*, 2nd ed., London: Baillière, Tindall and Cox, 1920, chapter 12, pp.299–311 (full text checked, in translation; seeming to happen by chance p.299, the compensating work of the unconscious and being influenced even without understanding with the head p.307; the copy is [the Universal Library edition on the Internet Archive](https://archive.org/details/CollectedPapersOnAnalyticalPsychology)).
 
-To read the originals: a Japanese translation of the first edition of *The Interpretation of Dreams* is *Yume kaishaku: shohan* [夢解釈　初版], 2 vols. (tr. Takeshi Kanaseki, Chūō Kōron Shinsha, 2012) ([CiNii Books](https://ci.nii.ac.jp/ncid/BB09485996)).
-
 <!--REF:Psychology-->
 
 Sources: for the column "How have dreams been studied?": Jung (1917) "The Psychology of the Unconscious Processes" (tr. Dora Hecht), *Collected Papers on Analytical Psychology*, 2nd ed., 1920 (full text checked, in translation; that it is not suitable to pull collective images back to personal matters, and the crab dream, pp.417–418; reading the crab as a content of the unconscious that analysis on the objective plane cannot exhaust p.435; the hero myths and "the dreams of peoples" pp.436–437; the copy is the same [Universal Library edition on the Internet Archive](https://archive.org/details/CollectedPapersOnAnalyticalPsychology) as at the head of the chapter) / [Siclari et al. (2017)](https://doi.org/10.1038/nn.4545) "The neural correlates of dreaming", *Nature Neuroscience* 20(6):872–878 (full text checked; the author manuscript at [PMC5462120](https://pmc.ncbi.nlm.nih.gov/articles/PMC5462120/); the long tie to REM sleep, dreams in non-REM sleep, the region toward the back and predicting on the spot are in the abstract; the three answers asked on waking are at the head of the results section, and the 87% in a separate group of 7 people is in the section on the third experiment) / [Konkoly et al. (2021)](https://doi.org/10.1016/j.cub.2021.01.026) "Real-time dialogue between experimenters and dreamers during REM sleep", *Current Biology* 31(7):1417–1427.e6 (full text checked; the author manuscript at [PMC8162929](https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/); the distortion and forgetting of reports after waking, the 36 people, 29 times by 6 people, and the four laboratories are in the abstract; 18.4% of 158 attempts during lucid dreams confirmed by signals is in the results section).
+
+To read the originals: a Japanese translation of the first edition of *The Interpretation of Dreams* is *Yume kaishaku: shohan* [夢解釈　初版], 2 vols. (tr. Takeshi Kanaseki, Chūō Kōron Shinsha, 2012) ([CiNii Books](https://ci.nii.ac.jp/ncid/BB09485996)).
 
 <!--REF:Psychology-->
 
@@ -971,11 +1007,20 @@ In 1946 Klein wrote that the infant receives its first object split into a good 
 
 What the three have in common is the view that some of the feelings of trust and love come not only from the person in front of one, but from patterns one is not conscious of. The patterns the three describe differ: a version of childhood relationships (Freud), images split into good and bad (Klein), images common to people (Jung). Rather than deciding which is right, one can also see them, like the blind men and the elephant, as touching different aspects of the same thing.
 
+<aside id="ldd-source-listening" class="reader-listening glow-card" aria-labelledby="ldd-source-listening-title">
+  <h3 id="ldd-source-listening-title" class="reader-listening__title">Listen along</h3>
+  <p>The "you" that is built up before one knows it</p>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/6Ge4wRpa0FBe8kExyYGa5G" title="Listen on Spotify: Mr.Children, &quot;Namonaki Uta&quot;" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+  <p class="reader-listening__link"><a href="https://open.spotify.com/track/6Ge4wRpa0FBe8kExyYGa5G">Open "Namonaki Uta" on Spotify</a></p>
+</aside>
+
 <details><summary>Sources</summary>
 
 <!--REF:Psychology-->
 
 Sources: Freud (1912) "Zur Dynamik der Übertragung", *Zentralblatt für Psychoanalyse* [2(4):167–173](https://archive.org/details/zb219124) (full text checked; pattern and reprints p.167, expectant ideas and the father imago p.168, ties of sympathy (Sympathie), friendship and trust p.171, positive and negative, ambivalence pp.171–172) / Freud (1915) "Bemerkungen über die Übertragungsliebe", *Internationale Zeitschrift für ärztliche Psychoanalyse* [3(1):1–11](https://archive.org/details/z319151) (full text checked; there is no love that does not repeat childhood prototypes p.8, it cannot be said not to be genuine love p.9). Both read from the text of copies in the International Psychoanalytic University Berlin collection on the Internet Archive (marked public domain).
+
+<!--REF:Psychology-->
 
 Sources: Klein (1946) "Notes on some schizoid mechanisms", *International Journal of Psycho-Analysis* [27:99–110](https://pep-web.org/browse/document/IJP.027.0099A) (PEP-Web record, paywalled; full text checked; the good breast and the bad breast, the dividing line between love and hate p.99, the note that these are hypotheses inferred from analysis p.99, gratification and frustration, splitting in phantasy, enlarging the good aspect to guard against persecutory fear p.101, flight to the idealized object p.103; the copy we read could not be checked for who uploaded it or its rights, so it is not linked (a scan on the Internet Archive)).
 
@@ -1039,11 +1084,11 @@ As examples of things that loosen the protection, that enfold, pjdhiro names emp
 
 <a id="ldd-holding"></a><strong>pjdhiro's view (translated by Claude):</strong>I think two things are important for mental growth: active things that point at the mind, like cognitive behavioral therapy, shikan or metacognition; and being in situations that undo defense, like empathy and relationships of trust. So much so that I think those two alone are enough. Separation and inclusion. That is, poking at defense and pulling one back to reality, and making a safe situation where defense is not needed. I think that, often, I feel that the balance spoken of in child-rearing and education is about this.
 
-The first is the side of watching one's own mind as an object, the side that points. Watching emotions as objects appears as emotional metacognition in the chapter "[Why are feelings similar to trust hard to tell apart?](#ldd-discern)". Cognitive behavioral therapy and *shikan* are examples of this side.
+The first is the side of watching one's own mind as an object, the side that points. Watching emotions as objects appears as emotional metacognition in the chapter "[Why are feelings similar to trust hard to tell apart?](#ldd-discern)". Cognitive behavioral therapy and *shikan* (the separate page "[What is shikan?](shikan.html)", in Japanese) are examples of this side.
 
 The second is the enfolding side, of situations that undo protection. What Winnicott called "holding", the whole of the care surrounding the infant, is an example of this side. What he called holding is seen in the chapter "[How do reassurance and dependence differ from trust?](#ldd-safety)". An introduction to Winnicott's theory is on the separate page "[Psychology that influenced pjdhiro](influences-psychology.html#ドナルドウィニコット--ホールディング)" (in Japanese). Empathic understanding and reverie (Bion's containing) are also examples of this side. In Miller's interviews at the head of the chapter, the first side, giving back the results, and the second side, listening and reflecting back, were in the same setting.
 
-🚧 Under construction: cognitive behavioral therapy, shikan, empathic understanding and reverie will be written after reading and checking the full text of the sources.
+🚧 Under construction: cognitive behavioral therapy, empathic understanding and reverie will be written after reading and checking the full text of the sources.
 
 Of the examples on the enfolding side, pjdhiro says this about what not-knowing points to.
 
@@ -1081,7 +1126,7 @@ When considering whether Love-Driven Development could be drawn as a diagram of 
 
 <a id="ldd-stages"></a><strong>pjdhiro's view (translated by Claude):</strong>This system is partly hardware-dependent — what are called stages of development. The details and complexity it can handle differ by them. But the position of zero and the rough movement are the same. It looks like it will turn out to be something like that. An information-processing system dependent on human ability.
 
-Research on adult development writes that the mechanism by which people make meaning of themselves and the world is reorganized several times over a lifetime, and has called each of these a stage (see also: [What are stages of mental development?](developmental-stages.html), in Japanese). Cook-Greuter writes that the main anxieties and the defenses often used change from stage to stage.
+Research on adult development writes that the mechanism by which people make meaning of themselves and the world is reorganized several times over a lifetime, and has called each of these a stage (see also: [What are developmental stages?](developmental-stages.html), in Japanese; a trial figure placing on a circle how the range of the self moves with the stages is "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle.html)", in Japanese). Cook-Greuter writes that the main anxieties and the defenses often used change from stage to stage.
 
 As an overview, Cook-Greuter writes that defenses include those that come from the reflexes of flight, fight and freeze against bodily threats, and mental ones such as denial, projection and rationalization, and that both are indispensable for survival and for coping with stress. When the meaning-making mechanism is disturbed, people deny or do not pay attention in order to stay safely within what they know, and the greater the threat feels, the more they may harden their current view. It is written that the later the stage, the less need there is for defensive moves, but also that maladaptation and pathology can occur at any period.
 
@@ -1095,13 +1140,19 @@ The table below sums up that description stage by stage. The names of the stages
 
 Reading the table from top to bottom, the main anxiety from Conformist to Pluralist points toward losing where one now stands, and at Expert, Achiever and Pluralist also toward being pulled back to an earlier stage. At Self-protective the main anxiety is written as being eliminated, at Strategist as not being able to live by one's potential or one's cherished principles, and at Construct-aware as being understood by hardly anyone. In this view, the differences in what looks threatening and how one protects oneself lie on the side of the details and complexity one can handle, that is, of what one can take as an object and what one sees from within. Cook-Greuter writes that the relation to concepts such as love also looks different from stage to stage, and it can be read that what this reader wants to call Love may also be received as different things depending on the reader's stage.
 
-The descriptions of each stage, and how they correspond to the bands of the breadth-of-perspective screener, are in [Part 2 of the separate page "What are stages of mental development?"](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる) (in Japanese).
+The descriptions of each stage, and how they correspond to the bands of the breadth-of-perspective screener, are in [Part 2 of the separate page "What are developmental stages?"](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる) (in Japanese).
 
 <details><summary>Sources</summary>
 
 <!--REF:Psychology-->
 
+Sources: Deborah Layton Blakey (1978) "Affidavit of Deborah Layton Blakey Re the Threat and Possibility of Mass Suicide by Members of the People's Temple" (full text checked against [the transcription](https://jonestown.sdsu.edu/?p=18599) published by the Jonestown Institute of San Diego State University; items 1–3 and item 8)
+
+<!--REF:Psychology-->
+
 Sources: Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version, revised Dec. 2013 (full text checked; pages are printed pages; the overview of defense (flight, fight and freeze reflexes and mental defenses, denial when meaning-making is disturbed, hardening the current view the greater the threat, less need for defensive moves at later stages) p.9; maladaptation and pathology can occur at any period p.10; Self-protective p.27, Conformist p.34, Expert pp.39–40, Achiever pp.49–50, Pluralist pp.53, 58–59, Strategist pp.71–72, Construct-aware pp.84–85; the relation to concepts differs by stage p.10; the sentence completion test p.10; the copy read is the [Wayback Machine capture of 28 October 2021](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) of the PDF that the author's site cook-greuter.com had published) / O'Fallon (2020) "[States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf)", *Integral Review* 16(1) (full text checked; three questions defining stages as perspectives p.18, the distinction between temporary states and stages p.22, the definition of each stage pp.28–29).
+
+<!--REF:Psychology-->
 
 Sources: for the growth of the infant at the head of the chapter: Bowlby (1958) "The nature of the child's tie to his mother", *International Journal of Psycho-Analysis* 39:350–373 (full text checked; read in [a reset copy on the attachment research site of Stony Brook University](https://psychology.psy.sunysb.edu/attachment/online/Bowlby_1958_childs%20tie.pdf); the copy has no journal page numbers, so positions are given by sheet of the copy; in the intermediate period from around six months, fearing and avoiding strangers and turning clearly toward the mother [studies by Spitz 1946 and others] on sheet 11; from around six weeks, often smiling on seeing a face, and smiling even at a mask with little more than two eyes drawn on it [Spitz and Wolf 1946, Ahrens] on sheet 12).
 
@@ -1109,14 +1160,13 @@ To read the originals: Cook-Greuter's paper can be read in full in the Wayback M
 
 </details>
 
-
 ## Why are feelings similar to trust hard to tell apart?
 
 <!--OPEN-->
 
 The chapters so far saw that the mind has sources the person cannot see, and that what looks threatening changes with the stage of development. From here, expectation, acceptance, anxiety, faith, idealization, reassurance and dependence, and attachment are grouped by viewpoint of theory and compared with trust. Why compare them? Can people, within themselves, tell trust apart from other feelings such as faith and expectation?
 
-For example, you may feel that you yourself know best whether you trust someone. Yet a person who had said of an acquaintance who brought a tempting money-making scheme, "that person can be trusted", may look back after the scheme collapses and notice that what they were relying on was neither the other's character nor the profit itself. It was the ideal storyline: getting out of boredom and stagnation, and a future opening up from there. Inside the person, it had felt like trust all along. This storyline looks close to the move, seen later in the chapter "[How do idealization and trust differ?](#ldd-idealize)", of choosing only the good side and enlarging it.
+For example, you may feel that you yourself know best whether you trust someone. Deborah Layton Blakey, who had been in charge of finances at the Peoples Temple, a religious group in the United States, wrote an affidavit in June 1978, right after leaving the group, appealing to the US government about the danger of a mass suicide at Jonestown in Guyana. In it she writes that she joined at 18 because she wanted to help people and wanted to bring discipline and self-control into her life. She also writes that when the leader, Jim Jones, said things that made no sense, she at first took it that he knew what he was saying and was saying it as a means of leading. But as time went on, she goes on, Jones seemed to make no sense at all. What she was relying on may have been not the other himself so much as the picture of him that she had read in a good light. This reading looks close to the move, seen later in the chapter "[How do idealization and trust differ?](#ldd-idealize)", of choosing only the good side and enlarging it.
 
 pjdhiro sees the reason the word trust gets confused this way.
 
@@ -1138,7 +1188,7 @@ Some research has found that how far similar feelings can be told apart differs 
 
 </div>
 
-Reading the table from top to bottom, the way feelings are distinguished changes from very coarse to discerning fine differences between similar feelings. The descriptions of each stage are also in [Part 2 of the separate page "What are stages of mental development?"](developmental-stages.html#感情の言い表し方が段階で変わる) (in Japanese). And in a study in which 53 participants rated, for 14 days, the strongest feelings of each day with nine emotion words, people differed in whether they rated the words for feelings on the same side, pleasant or unpleasant, at different intensities, or lumped them together at similar intensities (Barrett et al., 2001). However, research measuring whether trust itself can be told apart from similar feelings has not yet been found.
+Reading the table from top to bottom, the way feelings are distinguished changes from very coarse to discerning fine differences between similar feelings. The descriptions of each stage are also in [Part 2 of the separate page "What are developmental stages?"](developmental-stages.html#感情の言い表し方が段階で変わる) (in Japanese). And in a study in which 53 participants rated, for 14 days, the strongest feelings of each day with nine emotion words, people differed in whether they rated the words for feelings on the same side, pleasant or unpleasant, at different intensities, or lumped them together at similar intensities (Barrett et al., 2001). However, research measuring whether trust itself can be told apart from similar feelings has not yet been found.
 
 When thinking about the flow of Part 4, pjdhiro said this about what is difficult in this part.
 
@@ -1162,7 +1212,7 @@ To read the originals: Barrett and colleagues' paper can be read in full, as jou
 
 <!--LENS:Viewpoint 1|Expectation and acceptance, seen from the viewpoint of self-actualization-->
 
-In a 1943 paper Maslow wrote that even after the needs for physiology, safety, love and esteem are satisfied, people try to become what they can be, and called this the need for self-actualization. In the two chapters that follow, expectation and acceptance are seen from the side of the movement by which people head toward what they can be. Expectation appears as energy to get moving, and acceptance as something that turns toward reality after an expectation fails, and as something that turns toward oneself.
+In a 1943 paper Maslow wrote that even after the needs for physiology, safety, love and esteem are satisfied, people try to become what they can be, and called this the need for self-actualization (for the history of the word, see "[What is self-actualization?](self-realization.html)", in Japanese). In the two chapters that follow, expectation and acceptance are seen from the side of the movement by which people head toward what they can be. Expectation appears as energy to get moving, and acceptance as something that turns toward reality after an expectation fails, and as something that turns toward oneself.
 
 <!--/LENS-->
 
@@ -1226,7 +1276,7 @@ Acceptance is not only something that turns toward the other person or reality a
 
 <strong>pjdhiro's view (translated by Claude):</strong>I think self-acceptance is at the first position of self-actualization. You could also call it self-approval. You could also call it trust in oneself. Being convinced of oneself including what one cannot do and one's bad parts. That attitude has confidence. There is no pretense. A state that has accepted weakness. Because there is no defense of weakness, there is also little anxiety. To be precise, anxiety does arise, but one can be with the anxiety. I think this is one definition of courage. I think it is one definition of reassurance.
 
-Maslow wrote that the need for self-actualization clearly emerges as the needs for physiology, safety, love and esteem come to be satisfied to some degree first, and also wrote that, about self-actualization, little is yet known either experimentally or clinically (1943). pjdhiro's view places at its start accepting oneself including what one cannot do and one's bad parts, and sees it both as trust in oneself and as one definition of reassurance. The healthy way of holding expectations in the previous chapter and this self-acceptance are both spoken of in words of confidence and reassurance.
+Maslow wrote that the need for self-actualization clearly emerges as the needs for physiology, safety, love and esteem come to be satisfied to some degree first, and also wrote that, about self-actualization, little is yet known either experimentally or clinically (1943). pjdhiro's view places at its start accepting oneself including what one cannot do and one's bad parts, and sees it both as trust in oneself and as one definition of reassurance. The healthy way of holding expectations in the previous chapter and this self-acceptance are both spoken of in words of confidence and reassurance. The history of the word self-actualization, and the theories that have placed accepting at the core of self-actualization, are looked at in "[What is self-actualization?](self-realization.html)" (in Japanese).
 
 pjdhiro also sees as acceptance the place in Klein's case seen in Part 2 where the loving side and the hating side come to be felt as belonging to one person who is not split apart (the chapter "[What shape does creation take?](#what-shape-does-creation-take)").
 
@@ -1235,8 +1285,6 @@ pjdhiro also sees as acceptance the place in Klein's case seen in Part 2 where t
 <!--REF:Psychology-->
 
 Sources: pjdhiro, "Dialogue: on acceptance" ([uminomae.github.io/pjdhiro/dialogue-acceptance/](https://uminomae.github.io/pjdhiro/dialogue-acceptance/), in Japanese).
-
-<!--REF:Psychology-->
 
 Sources: pjdhiro's view on self-acceptance = the "self-acceptance" entry of 2026-11-13 in the collection of remarks on Love-Driven Development ([pd/knowledge/research/love-driven-dev/README.md](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/README.md), in Japanese).
 
@@ -1260,7 +1308,9 @@ As seen in the chapter "[The mind has mechanisms to protect itself](#ldd-defense
 
 <a id="ldd-uncertain"></a>The words on self-acceptance in the previous chapter included "to be precise, anxiety does arise, but one can be with the anxiety". Is anxiety the opposite of reassurance?
 
-When you finally pick up the envelope with your health check results, which you have left unopened for weeks, to open it, the anxiety is at its strongest. Once you open it and read the contents, the anxiety has sometimes eased, even if the results are not good. The anxiety grew stronger not when bad news came, but when you began to face what you had not been looking at.
+There is a study that measured, four times, the anxiety of 250 people who had a breast biopsy at three hospitals in Switzerland (2023): before the needle, after the needle, just before hearing the tissue results, and after hearing them. Looking at the median of the 250, anxiety was highest just before hearing the results, and lowest after hearing them. However, the anxiety of those who were told the result was malignant hardly went down.
+
+There is also a study that followed people for a year after a bad result became known (1992). It was of 135 people in Canada who sought a genetic test, before onset, for Huntington's disease. A year later, both those told they were likely to develop it and those told they were unlikely had less depression and greater well-being than those who did not know the result (those who decided not to be tested, and those for whom no result came out). The authors see knowing the result, even when it is not good, as reducing uncertainty and giving a chance to make plans for the future. Anxiety seems to grow stronger less from the bad news itself than where one is facing what is not yet known.
 
 While thinking about where in this reader to treat the anxiety of not being able to see ahead, pjdhiro said this.
 
@@ -1288,9 +1338,13 @@ Brosschot, Verkuil and Thayer (2018) placed the stress response as a default tha
 
 There is also a foothold for the reading that if not seeing ahead is held as a state known to be unseen, alarms are less likely to sound. Yu and Dayan (2005) separate the uncertainty of knowing that cues are unreliable within a familiar situation (expected uncertainty) from the uncertainty caused by an unannounced switch of situation (unexpected uncertainty), and propose assigning them to separate systems of neural modulation. In people with more than ten thousand hours of meditation, activity in the insula and amygdala was lower before pain (in the anticipation phase), while during pain activity in the insula and cingulate was, if anything, stronger; pain intensity was reported the same as by novices, and unpleasantness as less (Lutz et al. 2013). It is not that the signal stops sounding; it is weaker in the anticipation phase, and when the event comes it sounds, in some regions even more strongly.
 
+<details><summary>Sources</summary>
+
 <!--REF:Nerves and emotion-->
 
-Sources: [Grupe & Nitschke (2013)](https://doi.org/10.1038/nrn3524) "Uncertainty and anticipation in anxiety: an integrated neurobiological and psychological perspective", *Nature Reviews Neuroscience* 14(7):488 (full text checked against [the authors' manuscript on PMC; the passages on uncertainty and preparing in the abstract and introduction](https://pmc.ncbi.nlm.nih.gov/articles/PMC4276319/)) / [Brosschot, Verkuil & Thayer (2018)](https://doi.org/10.3390/ijerph15030464) "Generalized Unsafety Theory of Stress: Unsafe Environments and Conditions, and the Default Stress Response", *International Journal of Environmental Research and Public Health* 15(3):464 (464 is the article number; full text checked against [the public version on PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5877009/); abstract, section 1.2, section 3) / [Yu & Dayan (2005)](https://doi.org/10.1016/j.neuron.2005.04.026) "Uncertainty, neuromodulation, and attention", *Neuron* 46(4):681 (full text checked against [the PDF on the author's site](https://web.archive.org/web/20051024185924/http://www.gatsby.ucl.ac.uk:80/~dayan/papers/yud2005.pdf); abstract and introduction on p.681) / [Lutz, McFarlin, Perlman, Salomons & Davidson (2013)](https://doi.org/10.1016/j.neuroimage.2012.09.030) "Altered anterior insula activation during anticipation and experience of painful stimuli in expert meditators", *NeuroImage* 64:538 (full text checked against [the authors' manuscript on PMC; abstract and methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC3787201/)).
+Sources: [Grupe & Nitschke (2013)](https://doi.org/10.1038/nrn3524) "Uncertainty and anticipation in anxiety: an integrated neurobiological and psychological perspective", *Nature Reviews Neuroscience* 14(7):488 (full text checked against [the authors' manuscript on PMC; the passages on uncertainty and preparing in the abstract and introduction](https://pmc.ncbi.nlm.nih.gov/articles/PMC4276319/)) / [Brosschot, Verkuil & Thayer (2018)](https://doi.org/10.3390/ijerph15030464) "Generalized Unsafety Theory of Stress: Unsafe Environments and Conditions, and the Default Stress Response", *International Journal of Environmental Research and Public Health* 15(3):464 (464 is the article number; full text checked against [the public version on PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5877009/); abstract, section 1.2, section 3) / [Yu & Dayan (2005)](https://doi.org/10.1016/j.neuron.2005.04.026) "Uncertainty, neuromodulation, and attention", *Neuron* 46(4):681 (full text checked against [the PDF on the author's site](https://web.archive.org/web/20051024185924/http://www.gatsby.ucl.ac.uk:80/~dayan/papers/yud2005.pdf); abstract and introduction on p.681) / [Lutz, McFarlin, Perlman, Salomons & Davidson (2013)](https://doi.org/10.1016/j.neuroimage.2012.09.030) "Altered anterior insula activation during anticipation and experience of painful stimuli in expert meditators", *NeuroImage* 64:538 (full text checked against [the authors' manuscript on PMC; abstract and methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC3787201/)) / [Machacek et al. (2023)](https://doi.org/10.1007/s00404-023-07058-w) "Impact of a brochure and empathetic physician communication on patients' perception of breast biopsies", *Archives of Gynecology and Obstetrics* 308:1611 (full text checked against [the open-access page at Springer](https://link.springer.com/article/10.1007/s00404-023-07058-w); the four time points at which state anxiety [STAI-S] was measured, and the medians in Table 3 [overall 44.5, 38.0, 46.5, 36.0; for the 101 with malignant results, 54.0 just before hearing the results and 52.0 after]) / [Wiggins et al. (1992)](https://doi.org/10.1056/NEJM199211123272001) "The psychological consequences of predictive testing for Huntington's disease", *New England Journal of Medicine* 327(20):1401 (full text checked against [the NEJM page](https://www.nejm.org/doi/full/10.1056/NEJM199211123272001); the three groups [37, 58 and 40 people], the comparison of depression and well-being at 12 months, and the discussion section; the authors note that the group who did not know the result were people who chose this themselves, so it is not a comparison by random assignment)
+
+</details>
 
 </details>
 
@@ -1358,6 +1412,8 @@ Klein also writes that as the infant grows, the loved and hated aspects come to 
 
 This page does not settle on one difference between idealization and trust. Set beside idealization, one aspect of trust comes into view. The working notes of "What Is Consciousness" take, as one of the axes for looking at trust, the side that sees only good outcomes and the side that holds good and bad together. On this axis, idealization is on the former side. Which side trust is on is not yet decided, since what trust is is still being searched for.
 
+Cases, from any field, in which the move of choosing and pursuing only the good side brings about the opposite result are gathered in "[The self-destruction of the 'good'](good-self-destruction.html)" (in Japanese).
+
 <details><summary>Sources</summary>
 
 <!--REF:Psychology-->
@@ -1386,7 +1442,7 @@ Idealization was a movement to protect oneself from anxiety. Then is the feeling
 
 There is a view that being able to stand on one's own feet without relying on others is the condition of adult relationships of trust, and that dependence is something to grow out of quickly. Harlow took infant monkeys from their mothers soon after birth, raised them beside a doll mother wrapped in cloth, and put them into an unfamiliar room in which unfamiliar objects had been placed (1958). When the cloth mother was there, the infant monkey first ran to her and clung to her, then, over repeated trials, came to leave her to go and examine the objects, come back to the mother again, and then go out into the unfamiliar world. When the cloth mother was not there, the infants often crouched and froze, and movements such as crying out, rocking the body and sucking a finger suddenly increased. The infants went out into the unfamiliar room of their own accord when there was someone they could quickly return to and cling to.
 
-Because there is someone to return to, one can go out into unfamiliar places. Around the time of writing the sister reader "Isn't Love like gravity?", pjdhiro looked back on a year of working with AI using the image of the umbilical cord (the chapter "[Isn't Love like gravity?](#ldd-center)") like this.
+Because there is someone to return to, one can go out into unfamiliar places. Around the time of writing the sister reader "Isn't Love like gravity?", pjdhiro looked back on a year of working with AI using the image of the umbilical cord (the chapter "[What comes into view when Love is laid over gravity?](#ldd-center)") like this.
 
 <a id="ldd-safety"></a><strong>pjdhiro's view (translated by Claude):</strong>For me, this year of collaborating with AI was exactly a sense of reassurance between me and a boundless AI, the brain of the world. Connected by an umbilical cord, entrusting my arguments with reassurance.
 
@@ -1401,6 +1457,8 @@ On the other hand, the same word "reassurance" is also sought from a different n
 <!--REF:Psychology-->
 
 Sources: Winnicott (1960) "The theory of the parent-infant relationship", *International Journal of Psycho-Analysis* 41:585–595 (full text checked; the analyst's reliability p.585, "there is no such thing as an infant", the unit of infant and care and the meaning of the word dependence p.586, from absolute dependence through relative dependence toward independence p.588, the definition of holding p.589, the three kinds of dependence pp.589–590, the work of the holding environment p.590, reliable but not mechanically, a form of showing love, guidance alone does not make good-enough care p.591, the strength of the infant's ego in the summary on p.594; the copy is [the same volume](https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960) scanned by the State Council of Educational Research and Training of the Government of West Bengal and uploaded to the Internet Archive by the public-materials group Servants of Knowledge; rights not confirmed).
+
+<!--REF:Psychology-->
 
 Sources: [Maslow (1943)](https://doi.org/10.1037/h0054346) "A theory of human motivation", *Psychological Review* 50(4):370–396 (full text checked; [the HTML in York University's Classics in the History of Psychology](http://psychclassics.yorku.ca/Maslow/motivation.htm) (with the original page numbers); safety needs pp.376–380, routine and a predictable world p.377, the rejected child clinging to the hated parent p.378, satisfied in the healthy adult pp.378–379, preference for the familiar, security and insurance p.379, looking for a protector or a strong person to rely on pp.379–380, the needs for belonging and love, and giving and receiving pp.380–381, partial satisfaction at the same time pp.388–389).
 
@@ -1456,7 +1514,7 @@ About the classification of emotions, pjdhiro speaks like this.
 
 Among theories that depict emotions as a small number of basic emotions and their mixtures is Plutchik's theory. In a 2001 paper Plutchik arranged eight basic emotions on a circle and wrote that two adjacent ones, when mixed, become another emotion. In that paper, love is a mixture of joy and acceptance. Acceptance is written as the emotion on meeting a member of one's group, and the word "trusting" is listed as a personality word derived from acceptance. On Plutchik's circle, what is close to trust is placed right next to love.
 
-But there is more than one way to divide emotions. In Panksepp's table of the emotional systems of the mammalian brain, love is placed as one of the emotions arising from the CARE system, and there is no system named trust. Looking at a table listing each researcher's basic emotions, several counted love as basic, but only Plutchik counted acceptance, and no one counted trust. Depending on how emotions are divided, the closeness of trust and love looks different.
+But there is more than one way to divide emotions, and what is being divided also differs from study to study. Plutchik's circle lines up words for emotions and the types of adaptation that correspond to them. Panksepp's table lines up the emotional systems (neural circuits) in the mammalian brain; in that table, love is placed as one of the emotions arising from the CARE system, and there is no system named trust. Looking at a table listing each researcher's basic emotions, several counted love as basic, but only Plutchik counted acceptance, and no one counted trust. Depending on the way of dividing and the layer being divided, the closeness of trust and love looks different. Which layers the word "emotion" has pointed to is in "[What is emotion?](emotion.html#emo-meanings)" (in Japanese).
 
 The "love" of the research read here is a narrower word than what this reader wants to call Love. Even seen from the side of that narrow love, trust is not placed far away. On Plutchik's circle, love is a mixture that has acceptance, which is close to trust, as half of it. Fredrickson, who defined love as a brief moment in which three things overlap, sharing a pleasant emotion, caring for each other, and synchrony in bodily movements and responses, writes that as one experiences those moments repeatedly with the same person, trust is built. If each way of dividing is seen as touching part of the elephant ([the blind men and the elephant](#ldd-blind-elephant)), trust is not fixed in one place in the classification of emotions; it can be seen as pointed to from several places as something right beside love. The trust that pjdhiro saw as closest to Love in the narrow, positive sense is in such a place in the research's ways of dividing as well.
 
@@ -1476,6 +1534,10 @@ About badness and weakness, and forgiveness and salvation, in the figure, pjdhir
 
 <strong>pjdhiro's view (translated by Claude):</strong>Badness and weakness are what one wants to defend. This is from Shinya Nitta. Not unhealthy defense, but as healthy emotional processing, forgiveness and salvation too. Forgiveness is gratitude and apology. Shinya Nitta is also the hint for this.
 
+In Shinya Nitta's original text, apology is at the core of the ring of forgiveness (the processing of anger), and gratitude is written as the state of mind when the ring of forgiveness and the ring of salvation (the processing of misery) work at the same time (in the passage dealing with dying people).
+
+Forgiveness and salvation are words that religion has taken as its theme from the start. In the Christian tradition there is a way of writing that treats sin as an illness in need of a physician; Augustine, for example, writes in two layers of releasing someone without charging them with the sin (forgiveness) and of healing, over time, the weakness that remains even after being forgiven (salvation). Kierkegaard calls despair a sickness of the spirit, and, leaving aside the case of not being aware of having a self, divides despair in the strict sense into two forms: the weakness of not willing to be oneself, and the defiance of willing to be oneself by one's own power. There are also traditions that write apology and forgiveness as a pair (the Pali Canon, Maimonides), and a tradition that places the response of the one saved in gratitude (the *Tannishō*). In more detail, these are read side by side with Nitta's theory in the separate reader "[What are forgiveness and salvation?](forgiveness-salvation.html)" (in Japanese).
+
 The movement by which the mind protects itself from anxiety and pain (defense) was seen in the chapter "[The mind has mechanisms to protect itself](#ldd-defense)". The side of loosening the guard, accepting one's own weakness and badness, and processing emotions is seen in the chapter "[How does one train it, how does one practice?](#ldd-practice)".
 
 </details>
@@ -1484,13 +1546,19 @@ The movement by which the mind protects itself from anxiety and pain (defense) w
 
 <!--REF:Psychology-->
 
-Sources: Plutchik (2001) "Integration, differentiation, and derivatives of emotion", *Evolution and Cognition* 7(2):114–125 (full text checked against [the PDF of the issue published by the Konrad Lorenz Institute](https://kli.ac.at/webroot/files/file/Evolution%20%26%20Cognition/2001%207-2.pdf); the cone model and opposite emotions pp.117–118, the mixture of joy and acceptance is love p.118, the table of mixtures p.119, emotion and personality words p.119, the table of prototypic adaptations p.117, the table of the emotion sequence p.121, the table of derivatives p.123, difficulty of description p.114, mixtures and conflict p.123).
+Sources: Plutchik (2001) "Integration, differentiation, and derivatives of emotion", *Evolution and Cognition* 7(2):114–125 (full text checked against [the PDF of the issue published by the Konrad Lorenz Institute](https://kli.ac.at/webroot/files/file/Evolution%20%26%20Cognition/2001%207-2.pdf); the cone model and opposite emotions pp.117–118, the mixture of joy and acceptance is love p.118, the table of mixtures p.119 (the mixture of surprise and sadness is disappointment in Figure 2; the redrawn figure also follows this word; the other translated terms follow the figure in the Japanese Wikipedia), emotion and personality words p.119, the table of prototypic adaptations p.117, the table of the emotion sequence p.121, the table of derivatives p.123, difficulty of description p.114, mixtures and conflict p.123).
 
 <!--REF:Psychology-->
 
 Sources: Panksepp (2001) "The neuro-evolutionary cusp between emotions and cognitions: Implications for understanding consciousness and the emergence of a unified mind science", *Evolution and Cognition* 7(2):141–163 (a reprint of a paper published in 2000 in *Consciousness & Emotion* 1:15–54; full text checked against [the PDF of the issue published by the Konrad Lorenz Institute](https://kli.ac.at/webroot/files/file/Evolution%20%26%20Cognition/2001%207-2.pdf); the table of systems and emotions and the meaning of capitals p.156) / [Ortony & Turner (1990)](https://doi.org/10.1037/0033-295X.97.3.315) "What's basic about basic emotions?", *Psychological Review* 97(3):315–331 (full text checked against [a copy on the first author's university site](https://users.cs.northwestern.edu/~ortony/Andrew_Ortony_files/1990%20-%20Basic%20emotions.pdf); the table listing basic emotions p.316, acceptance only in Plutchik p.315, Shaver et al.'s five p.319, doubts about mixtures p.326).
 
+<!--REF:Psychology-->
+
 Sources: Fredrickson (2016) "Love: Positivity resonance as a fresh, evidence-based perspective on an age-old topic", in Barrett, Lewis & Haviland-Jones (eds.) *Handbook of Emotions* (4th ed.), Guilford Press (full text checked against [the pre-publication manuscript on the author's lab site](https://peplab.web.unc.edu/wp-content/uploads/sites/18901/2019/06/Fredrickson2016ChapteronLoveforHandbookofEmotions.pdf); pages are those of the manuscript; what "I love you" points to p.3, feelings, bonds, intimacy and commitment are made by accumulation p.3, the definition of love p.16, repetition builds trust and loyalty p.19).
+
+<!--REF:Psychology-->
+
+Sources: the page "[Outline of the integrated theory of psychoanalysis](https://www.seishin-bunseki.jp/category/1299253.html)" on Shinya Nitta's website "Integrated theory of psychoanalysis" (in Japanese; section "3. The ring of forgiveness and the ring of salvation"; full text checked; the author's own site) / the page "[New classroom of mind analysis: notes (VI)](https://www.seishin-bunseki.jp/category/1338732.html)" on the same site (in Japanese; section "'Aging' and 'death'"; the sentence on gratitude; full text checked)
 
 To read the originals: the papers of Plutchik and Panksepp can both be read in full in the same issue's PDF published by the Konrad Lorenz Institute.
 
@@ -1610,7 +1678,7 @@ Perhaps the same single word is applied to various aspects. People give names to
 
 <!--OPEN-->
 
-While looking at the schools of strategy in management studies one by one by what they see as the driving source, a question arose with the school that sees strategy as born from power and maneuvering ([what Mintzberg and colleagues call the power school](mintzberg-schools.html) (in Japanese)). Are people moving projects by a desire for power or domination being moved by what I want to call Love?
+While looking at the schools of strategy in management studies one by one by what they see as the driving source, a question arose with the school that sees strategy as born from power and maneuvering ([what Mintzberg called the political school](mintzberg-schools.html) (in Japanese); in the later co-authored book *Strategy Safari*, it is called the power school). Are people moving projects by a desire for power or domination being moved by what I want to call Love?
 
 In the summer of 1932, the physicist Einstein, in a project of the League of Nations' institute, asked Freud, who had founded psychoanalysis, a question by letter: is there a way to free human beings from the calamity of war? In September of that year, Freud wrote his reply from Vienna. Having divided human drives into two, those that seek to unite and those that seek to destroy, he wrote that hardly ever does only one of them work alone. He also wrote that even the love drive directed at an object must borrow the drive to master it in order to obtain that object. In this letter, Freud writes of the two as separate drives.
 
@@ -1636,13 +1704,13 @@ In Shakespeare's *Much Ado About Nothing*, the young nobleman Claudio accuses hi
 
 <a id="ldd-love-faces"></a><strong>pjdhiro's view (translated by Claude):</strong>The field may be Love, or the fluctuations and waves of the field may be Love. The figure of producing vortices as if in opposition from exactly opposite directions may be close to Love. I think it is precisely because the phenomenon there is easy to perceive that people lumped it together as romance and love
 
-What I want to call Love has the aspect of a center that does not move and looks as if nothing is there, like the center of a gravity well (the chapter "[Isn't Love like gravity?](#ldd-well)"). It also has the aspect of the field people are in and its distortion, and the aspect of the figure of fluctuations of the field and opposing things meeting and producing vortices. Because one is inside, the field itself cannot be observed directly. What can be observed are the things moved by the distortion, and the signals that well up in the body. pjdhiro also estimates that the wave motion that makes up matter and love in the broad sense may follow the same laws, and sees the mind, as an apparatus of interpretation, as perceiving that as love and emotion (see also: [Supplementary material — structural similarities with physics](#ldd-physics)).
+What I want to call Love has the aspect of a center that does not move and looks as if nothing is there, like the center of a gravity well (the chapter "[What comes into view when Love is laid over gravity?](#ldd-well)"). It also has the aspect of the field people are in and its distortion, and the aspect of the figure of fluctuations of the field and opposing things meeting and producing vortices. Because one is inside, the field itself cannot be observed directly. What can be observed are the things moved by the distortion, and the signals that well up in the body. pjdhiro also estimates that the wave motion that makes up matter and love in the broad sense may follow the same laws, and sees the mind, as an apparatus of interpretation, as perceiving that as love and emotion (see also: [Supplementary material — structural similarities with physics](#ldd-physics)).
 
 <a id="ldd-love-umbilical"></a>Another aspect is the stability of being connected without confirming, felt beyond metacognition. This aspect is about a sense pjdhiro felt at the end of observing their own inside.
 
-Metacognition is observing one's own feelings and thoughts as objects. pjdhiro sees this as the work of dividing oneself. You observe feelings. You observe thoughts. Dividing like this, in the end only the observing I remains. When you try to observe that I too, the observing I and the observed I can no longer be divided (the fold "[Seeing the invisible center by dividing oneself](#ldd-center)" in the chapter "Isn't Love like gravity?").
+Metacognition is observing one's own feelings and thoughts as objects. pjdhiro sees this as the work of dividing oneself. You observe feelings. You observe thoughts. Dividing like this, in the end only the observing I remains. When you try to observe that I too, the observing I and the observed I can no longer be divided (the fold "[Seeing the invisible center by dividing oneself](#ldd-center)" in the chapter "What comes into view when Love is laid over gravity?").
 
-pjdhiro likens what is felt there to a feeling of calm, as if the presence of a mother, connected by an umbilical cord beyond the top of the head, brings stability ([pjdhiro's image](#ldd-center) in the chapter "Isn't Love like gravity?"). What lies beyond cannot be seen. pjdhiro also adds that what lies beyond the analogy is not known (the chapter "[What is what I want to call Love like?](#ldd-love-like)").
+pjdhiro likens what is felt there to a feeling of calm, as if the presence of a mother, connected by an umbilical cord beyond the top of the head, brings stability ([pjdhiro's image](#ldd-center) in the chapter "What comes into view when Love is laid over gravity?"). What lies beyond cannot be seen. pjdhiro also adds that what lies beyond the analogy is not known (the chapter "[What is what I want to call Love like?](#ldd-love-like)").
 
 pjdhiro writes of not being able to see beyond it as stability, not anxiety.
 
@@ -1656,7 +1724,7 @@ That is, apart from the reassurance gained by confirming, there is a reassurance
 
 <details><summary>More — the aspects of center, field and vortex</summary>
 
-**A center that does not move and looks as if nothing is there.** In the figure of the gravity well, the center never moves once. Even so, everything around revolves along the hollow that center makes. From oneself standing inside, that center cannot be seen. What pjdhiro has been looking for is a driving source like this center (the chapter "[Isn't Love like gravity?](#ldd-well)").
+**A center that does not move and looks as if nothing is there.** In the figure of the gravity well, the center never moves once. Even so, everything around revolves along the hollow that center makes. From oneself standing inside, that center cannot be seen. What pjdhiro has been looking for is a driving source like this center (the chapter "[What comes into view when Love is laid over gravity?](#ldd-well)").
 
 **The field people are in, and its distortion.** pjdhiro puts forward the hypothesis that sees the universe and us as drifting as if drawn by the distortions of the field of Love ([pjdhiro's hypothesis](#ldd-well) in the same chapter).
 
@@ -1678,9 +1746,13 @@ The dividing line changes from person to person, and even within the same person
 
 However, in these experiments the person whose hand is held is present in the room and actually touching one's hand. Stability when the other cannot be seen is looked at in the next fold (see also: ["What Is Consciousness"](https://uminomae.github.io/project-design-theory/as/)).
 
+<details><summary>Sources</summary>
+
 <!--REF:Nerves and emotion-->
 
 Sources: [Brosschot, Verkuil & Thayer (2018)](https://doi.org/10.3390/ijerph15030464) "Generalized Unsafety Theory of Stress", *International Journal of Environmental Research and Public Health* 15(3):464 (full text checked against [the public version on PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5877009/); abstract, section 1.2, section 3) / [Coan, Schaefer & Davidson (2006)](https://doi.org/10.1111/j.1467-9280.2006.01832.x) "Lending a hand", *Psychological Science* 17(12):1032 (full text checked against [the PDF of the journal pages on the site of the University of Wisconsin's Center for Healthy Minds](https://centerhealthyminds.org/assets/files-publications/CoanLendingPsychSci.pdf), of co-author Davidson; abstract p.1032, the number of cues and the hand-holding conditions p.1033, the chance of shock and the actual number of shocks in Figure 1 and the text on p.1034).
+
+</details>
 
 </details>
 
@@ -1696,13 +1768,25 @@ However, what has been measured is the effect of images of others who can be nam
 
 The other is an experiment that exposed people to words suggesting the sacred, without their noticing that this was a manipulation. In a task of rearranging sentences, words such as spirit, divine and sacred were mixed in. The words could be read, but people did not notice that they were a manipulation related to the later task. Then the brain-wave response was measured when people made errors on a subsequent task. This response is held to be linked to bracing against one's own errors. In people who believe in God, this response became smaller. In people who do not, it became larger instead. The authors conclude that for believers, religion may soften anxious responses to one's own errors.
 
-In both experiments the other was not visible and was given no name. However, the nature-footage experiment produced the sense by showing a grand landscape, and did not measure stability itself. In the sacred-words experiment, the response softened only in people who already believed in God. pjdhiro's image of the top of the head being connected to something by something like an umbilical cord (the fold in the chapter "[Isn't Love like gravity?](#ldd-center)") is a stability of connection with an other who cannot be named, welling up where there is neither landscape nor teaching. This lies outside the two experiments.
+In both experiments the other was not visible and was given no name. However, the nature-footage experiment produced the sense by showing a grand landscape, and did not measure stability itself. In the sacred-words experiment, the response softened only in people who already believed in God. pjdhiro's image of the top of the head being connected to something by something like an umbilical cord (the fold in the chapter "[What comes into view when Love is laid over gravity?](#ldd-center)") is a stability of connection with an other who cannot be named, welling up where there is neither landscape nor teaching. This lies outside the two experiments.
 
 Mikulincer, Gillath and Shaver (2002) showed that presenting words representing threat too fast to reach consciousness makes mental images (representations) of attachment figures more accessible. This effect occurred only for attachment figures, and replicated across changes of task and experiment. Shaver and Mikulincer (2008) summarize that having people call to mind supportive attachment figures improves mood, compassion and tolerance toward outgroups, and that this also occurs in insecurely attached people. That is, even just evoking, below consciousness, the image of an attachment figure being there may bring reassurance, at least for a time.
+
+<aside id="ldd-fujin-listening" class="reader-listening glow-card" aria-labelledby="ldd-fujin-listening-title">
+  <h3 id="ldd-fujin-listening-title" class="reader-listening__title">Listen along</h3>
+  <p>Of acceptance. The base of trust. Wabi-sabi.<br>
+  A power that enfolds like the wind. Of inclusion.</p>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/3XFnHLbUR90qPavJ0xuvsR" title="Listen on Spotify: BLOID, 風神雷神 (Fūjin Raijin)" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+  <p class="reader-listening__link"><a href="https://open.spotify.com/track/3XFnHLbUR90qPavJ0xuvsR">Open 風神雷神 (Fūjin Raijin) on Spotify</a></p>
+</aside>
+
+<details><summary>Sources</summary>
 
 <!--REF:Psychology-->
 
 Sources: [Mikulincer, Gillath & Shaver (2002)](https://doi.org/10.1037/0022-3514.83.4.881) "Activation of the attachment system in adulthood: Threat-related primes increase the accessibility of mental representations of attachment figures", *Journal of Personality and Social Psychology* 83(4):881 / Shaver & Mikulincer (2008) "Augmenting the sense of security in romantic, leader–follower, therapeutic, and group relationships: A relational model of psychological change", in J. P. Forgas & J. Fitness (Eds.), *Social Relationships: Cognitive, Affective, and Motivational Processes*, Psychology Press, chapter 4 pp.55– ([DOI 10.4324/9780203888124-10](https://doi.org/10.4324/9780203888124-10); pages are the printed pages of the authors' PDF) (both checked against the full text in PDFs on the authors' site: [2002](https://adultattachment.faculty.ucdavis.edu/wp-content/uploads/sites/66/2015/09/Mikulincer_2002_Activation-of-the-attachment-system-in-adulthood.pdf), [2008](https://adultattachment.faculty.ucdavis.edu/wp-content/uploads/sites/66/2015/09/Shaver_2008_Augmenting-the-sense-of-security.pdf)).
+
+</details>
 
 </details>
 
@@ -1718,11 +1802,15 @@ Zilcha-Mano, Mikulincer and Shaver (2012) had dog or cat owners do a difficult t
 
 In meditation research, there is a study that asked experts to experience the present without placing themselves at the center, and set brain activity against first-person reports (Dor-Ziderman et al. 2013). The reports included, as words of different people, "there was experience, but it had no addressee, it was not tied to a center or a subject" and "resting in experience and being; easy and pleasant". However, what was asked for and reported is the direction in which the sense of a center or subject falls away, not the side of the image of connecting to an unseen beyond while the distinction remains.
 
+<details><summary>Sources</summary>
+
 <!--REF:Psychology-->
 
 Sources: [Takano & Nomura (2023)](https://doi.org/10.1038/s41598-023-49681-2) "A closer look at the time course of bodily responses to awe experiences", *Scientific Reports* 13:22506 (open-access full text checked; methods and rating items p.3, results pp.4–5, discussion p.7) / [Inzlicht & Tullett (2010)](https://doi.org/10.1177/0956797610375451) "Reflecting on God: Religious primes can reduce neurophysiological response to errors", *Psychological Science* 21(8):1184 (full text checked against the PDF on the author's site; what can be opened now is [the Wayback Machine record of the PDF that was on that site (7 November 2014)](https://web.archive.org/web/20141107121436/http://michaelinzlicht.com:80/research/publications/Inzlicht%20&%20Tullett,%202010.pdf); abstract p.1184, experiment 2 pp.1186–1187) / [Zilcha-Mano, Mikulincer & Shaver (2012)](https://doi.org/10.1016/j.jrp.2012.06.005) "Pets as safe havens and secure bases: The moderating role of pet attachment orientations", *Journal of Research in Personality* 46(5):571 (full text checked against [the PDF on the site of the authors' university lab](https://psychotherapy.haifa.ac.il/wp-content/uploads/2022/01/3.pdf); conditions p.573, results p.577) / [Mikulincer & Shaver (2020)](https://doi.org/10.3390/ijerph17062054) "Enhancing the 'Broaden and Build' cycle of attachment security in adulthood: From the laboratory to relational contexts and societal systems", *International Journal of Environmental Research and Public Health* 17(6):2054 (full text checked against [the text on PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7143531/); section 11) / [Dor-Ziderman, Berkovich-Ohana, Glicksohn & Goldstein (2013)](https://doi.org/10.3389/fnhum.2013.00582) "Mindfulness-induced selflessness: A MEG neurophenomenological study", *Frontiers in Human Neuroscience* 7:582 (open-access full text checked; instructions p.4, participants' descriptions p.6).
 
 Sources (pjdhiro's words on Fūjin, in Japanese): salvation and forgiveness = pjdhiro, "[Dialogue: 'The trees of the forest', the Wood Wide Web and a yin-yang fractal of 青山常運歩](https://uminomae.github.io/pjdhiro/20250612WoodWideWeb/)" / intelligence and wisdom = the original text of the copy of pjdhiro's post "[The roundness and rotation of the normal distribution](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/notes/2026-06-26-gaussian-rotation-fujin-raijin.md)" / the subtle signals of the body = the original text of the copy of pjdhiro's post "[Aufheben — separation and inclusive integration](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/notes/2026-06-26-aufheben-body-signal.md)".
+
+</details>
 
 </details>
 
@@ -1732,7 +1820,7 @@ By what logic the signal of trust wells up is not yet known. About what people c
 
 <strong>pjdhiro's estimate (translated by Claude):</strong>Maybe part of it is evaluating by similarity to the experience of reassurance. From when we were fetuses. When I do metacognition I feel that kind of stability. When only the one who observes remains, I feel something like a connection with others somewhere. Like a wormhole. Maybe the gap from that sense is used as the measure of a sense of something being off, or of good and bad. Beauty, goodness and so on.
 
-A wormhole is something considered in physics as a bridge connecting two distant places ([chapter 4](gravity-love.html#gl-manager) of the sister reader "Isn't Love like gravity?", in Japanese).
+A wormhole is something considered in physics as a bridge connecting two distant places (for the physics, see "[A bridge that is connected but cannot be crossed](einstein-rosen-bridge.html)" (in Japanese); it was set beside pjdhiro's image in [chapter 4](gravity-love.html#gl-manager) of the sister reader "Isn't Love like gravity?", in Japanese).
 
 </details>
 
@@ -1760,7 +1848,7 @@ pjdhiro has used many analogies: gravity; the sea, waves and vortices; a field m
 
 | Analogy | What it is meant to show | Read |
 |---|---|---|
-| Gravity (the gravity well, the gravitational field) | An unmoving center moves everything around it. From inside, the distortion cannot be seen | [Isn't Love like gravity?](#ldd-well) |
+| Gravity (the gravity well, the gravitational field) | An unmoving center moves everything around it. From inside, the distortion cannot be seen | [What comes into view when Love is laid over gravity?](#ldd-well) |
 | The sea, waves and vortices | Vortices are continuous with waves, and waves with the sea, and it is the vortex that gets a name. What I want to call Love may be the sea, or the wave, or the figure that produces vortices | [Words are names for the vortices seen between the waves](#ldd-vortex) |
 | A field made of grains | A field in which waves appear, as if made of grains of Love | [pjdhiro's hypothesis](#ldd-well) |
 | The umbilical cord | Connected without confirming. What lies beyond cannot be seen, and yet one is stable | [The stability of being connected without confirming](#ldd-love-umbilical) |
@@ -1770,7 +1858,7 @@ pjdhiro has used many analogies: gravity; the sea, waves and vortices; a field m
 
 Each analogy is one aspect of what it points to, and what the field or the great ocean beyond the analogy is remains unknown. pjdhiro does not settle on any one of them, and wants to call the whole of the aspects lined up here Love. This is similar to the way physics has likened light both to particles and to waves, and has used both without settling on one.
 
-<a id="ldd-summary"></a>Let us place the explorations so far on the single picture of the [gravity well](gravity-well.html) (in Japanese), the [well in the figure](#ldd-well) in the chapter "Isn't Love like gravity?". Which part of the picture, whether the shape of the hollow a mass makes, its center, or the picture as a whole, corresponds to what I want to call Love is not yet known. The [four explorations](#ldd-four) look at the same picture from different sides. pjdhiro sees oneself, standing in the hollow, as also in the picture, and that self as being among people.
+<a id="ldd-summary"></a>Let us place the explorations so far on the single picture of the [gravity well](gravity-well.html) (in Japanese), the [well in the figure](#ldd-well) in the chapter "What comes into view when Love is laid over gravity?". Which part of the picture, whether the shape of the hollow a mass makes, its center, or the picture as a whole, corresponds to what I want to call Love is not yet known. The [four explorations](#ldd-four) look at the same picture from different sides. pjdhiro sees oneself, standing in the hollow, as also in the picture, and that self as being among people.
 
 <div class="tablefit cols-3">
 
@@ -1786,7 +1874,7 @@ Each analogy is one aspect of what it points to, and what the field or the great
 </div>
 
 
-## Isn't it like Peirce's agapasm?
+## How did others write about the same thing?
 
 <!--OPEN-->
 
@@ -1801,7 +1889,7 @@ Having seen introductions to that theory through a web search, pjdhiro sees it a
 Lining up where the theories are alike and where they differ gives the following.
 
 - Close: not growing through intention or effort alone. Peirce writes, "Direct endeavor can achieve almost nothing," and that ideas do not come by straining before one is ready for them. He also keeps the side of effort: one makes the effort when the deeper workings of the mind give the signal. pjdhiro sees development as a phenomenon of being developed by the I that has not noticed and by the surrounding environment, and adds that the subject is the I ([What does development point to?](#ldd-development)).
-- Close: being drawn before it takes form. Peirce writes of an attraction for an idea whose nature is divined before the mind possesses it. pjdhiro puts forward the hypothesis that what drifts as if drawn by the distortions of the field of Love is the universe and us ([Isn't Love like gravity?](#ldd-well)).
+- Close: being drawn before it takes form. Peirce writes of an attraction for an idea whose nature is divined before the mind possesses it. pjdhiro puts forward the hypothesis that what drifts as if drawn by the distortions of the field of Love is the universe and us ([What comes into view when Love is laid over gravity?](#ldd-well)).
 - Close: holding even what is opposed as one aspect. Peirce's love does not have hatred as its contrary. pjdhiro guesses that things like the desire for power and the desire to dominate are also aspects of Love ([What is what I want to call Love not?](#ldd-love-not)).
 - Different: whether it has a good destination. Peirce's love has the direction of making the hateful lovely. pjdhiro asks, "Isn't it that there is no good and evil, no rationality?" ([What is still not known](#ldd-open)).
 - Different: whether it is discussed as a cosmology. Peirce discusses love as a mode of evolution working in the universe. This reader starts from pjdhiro's experience, and looks at whether its structure is similar to physics and theories.
@@ -1813,6 +1901,23 @@ The key sentences of Peirce's original text and the details of this comparison a
 <!--REF:Philosophy-->
 
 Sources: C. S. Peirce, "Evolutionary Love", *The Monist* 3(2), 1893, pp.176–200. The three modes of evolution (tychasm, anancasm, agapasm), the sentence that makes the first two degenerate forms of agapasm, and the sentence that the movement of love is circular were checked against the text in [the original issue of The Monist vol. 3 no. 2 (Internet Archive)](https://archive.org/details/sim_monist_1893-01_3_2) and in the reprint, [*Chance, Love, and Logic*, edited by Cohen (1923, public domain)](https://archive.org/details/chanceloveandlog00peiruoft). The passages and pages on direct effort, the attraction before possessing, and the love that does not have hatred as its contrary are on the separate page "[Peirce's creative love and abduction](peirce-love-abduction.html#pa-love)" (in Japanese). The page that sets a full Japanese translation beside the original is "[Reading Peirce's 'Evolutionary Love' in Japanese](../translations/peirce-evolutionary-love-ja.html)" (the translation is by Claude and has not yet been reviewed by a person).
+
+</details>
+
+<details><summary>Reading guide: reading Peirce's "Evolutionary Love" in the original</summary>
+
+These are the places to read the paper by Peirce touched on in this chapter yourself. Where to start reading is Claude's suggestion.
+
+<div class="tablefit">
+
+| What to read | Where to start | Free copy | Reading it in Japanese |
+|---|---|---|---|
+| Peirce, "Evolutionary Love" (1893) | Section 1 (the movement of love is circular; making the hateful lovely) and the passage that defines the three modes | [The original issue of The Monist vol. 3 no. 2 (Internet Archive)](https://archive.org/details/sim_monist_1893-01_3_2), [Wikisource](https://en.wikisource.org/wiki/Evolutionary_Love), [Cohen (ed.), *Chance, Love, and Logic* (Internet Archive)](https://archive.org/details/chanceloveandlog00peiruoft) (English) | [Reading Peirce's "Evolutionary Love" in Japanese](../translations/peirce-evolutionary-love-ja.html) (a full parallel translation; the translation is by Claude and has not yet been reviewed by a person) |
+| Peirce, "The Law of Mind" (1892) | The earlier paper that "Evolutionary Love" points to as the ground for calling ideas little persons | From the parallel-translation page to the scan of the original journal | [Reading Peirce's "The Law of Mind" in Japanese](../translations/peirce-law-of-mind-ja.html) (a full parallel translation; the translation is by Claude and has not yet been reviewed by a person) |
+
+</div>
+
+Japanese papers and translations, and an order for reading other papers, are listed at the end of the separate page "[Peirce's creative love and abduction](peirce-love-abduction.html#pa-reading)" (in Japanese).
 
 </details>
 
@@ -1868,6 +1973,22 @@ Sources: Riso with Hudson (1996) *Personality Types: Using the Enneagram for Sel
 
 </details>
 
+<details><summary>Reading guide: reading Riso and Hudson's Type Four in the original</summary>
+
+This is the place to read the book by Riso and Hudson touched on in this reader yourself. Where to start reading is Claude's suggestion.
+
+<div class="tablefit">
+
+| What to read | Where to start | Free copy |
+|---|---|---|
+| Riso and Hudson, *Personality Types*, revised edition (1996), chapter 6, Type Four | The opening of the chapter (pp.134–139), the section on Level 1 (pp.142–146), the direction of integration (pp.165–167) | [Internet Archive's lending](https://archive.org/details/personalitytypes0000riso) (English; lending) |
+
+</div>
+
+A reading of the same chapter from the side of what drives creation is in the What Is Creation reader "[What drives creation?](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)" (in Japanese). What kind of classification the Enneagram is is summarized in "[What is personality?](personality.html)" (in Japanese).
+
+</details>
+
 
 <!--TURN-->
 
@@ -1908,9 +2029,13 @@ The word "business development" suggests the act of intentionally starting a bus
 
 Lined up like this, "business development" may have the aspect of being a name for what happened, arranged afterward into a single story. At the same time, in Knight's distinction, business is also carried forward while taking on a future whose probabilities are unknown. This page asks about what did not make it into that story, and what was moving before the story. The same shape appears within one person, in a group of people, and in society.
 
+<details><summary>Sources</summary>
+
 <!--REF:Management studies and entrepreneurship research-->
 
 Sources: Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, *The Executive Mind*, Jossey-Bass, pp.58–83 (full text checked against [a scan of the book on the author's site](https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf); the definitions of the three strategies p.60) / [Mintzberg (1994)](https://doi.org/10.1016/0024-6301(94)90185-6) "Rethinking Strategic Planning Part I", *Long Range Planning* 27(3):12–21 (full text checked against [the PDF of the journal pages on the author's site](https://mintzberg.org/sites/default/files/article/download/rethinking_strategic_planning_1.pdf); the passage on strategies having an emergent quality p.19) / Knight (1921) *Risk, Uncertainty and Profit* (full text checked against [the public-domain full text in Liberty Fund's Library of Economics and Liberty](https://www.econlib.org/library/Knight/knRUP.html); the distinction between risk and uncertainty in paragraph III.VIII.1 of Part III chapter 8, profit and uncertainty in paragraph III.X.33 of Part III chapter 10) / [Colville, Waterman & Weick (1999)](https://doi.org/10.1177/135050849961006) "Organizing and the Search for Excellence: Making Sense of the Times in Theory and Practice", *Organization* 6(1):129–148 (full text checked against [the Wayback Machine record of the PDF of the journal pages that was in the University of Michigan institutional repository](https://web.archive.org/web/20170820222352/https://deepblue.lib.umich.edu/bitstream/handle/2027.42/68948/10.1177_135050849961006.pdf?sequence=2) (20 August 2017); the passage citing p.55 of Weick 1995 p.141; the story of the unit and the map pp.141–142, citing p.54 of Weick 1995; the reading that any map will do p.142) / [Basbøll & Graham (2006)](https://ephemerajournal.org/sites/default/files/6-2basboell-graham.pdf) "Substitutes for Strategy Research: Notes on the source of Karl Weick's anecdote of the young lieutenant and the map of the Pyrenees", *ephemera* 6(2):194–204 (full text checked against the PDF published by the journal; that the story comes from Szent-Györgyi's telling and Holub's 1977 poem, and that it has never been confirmed as historical fact, p.196) / [Wegner & Wheatley (1999)](https://doi.org/10.1037/0003-066X.54.7.480) "Apparent mental causation", *American Psychologist* 54(7):480 (full text checked against [the Wayback Machine record of the PDF of the journal pages that was on the author's Harvard University page](https://web.archive.org/web/20051215153037/http://www.wjh.harvard.edu:80/%7Ewegner/pdfs/Wegner&Wheatley1999.pdf) (15 December 2005); abstract p.480) / [Wegner (2003)](https://doi.org/10.1016/S1364-6613(03)00002-0) "The mind's best trick", *Trends in Cognitive Sciences* 7(2):65 (full text checked against [the Wayback Machine record of the PDF of the journal pages that was on the same page](https://web.archive.org/web/20051109055505/http://www.wjh.harvard.edu:80/~wegner/pdfs/Mind%27s_Best_Trick.pdf) (9 November 2005); p.65).
+
+</details>
 
 </details>
 
@@ -1922,9 +2047,13 @@ Older usages keep a different direction too. In older times it was also read *ka
 
 The "development" of this page places the driving source in what I want to call Love, and places people inside that field. Moving things along intentionally is included both in the dictionary's "development" and in this page's. The difference is whether one sees the part moved along intentionally as the whole of development, or as a part people have been able to take out of the whole.
 
+<details><summary>Sources</summary>
+
 <!--REF:Words and dictionaries-->
 
 Sources: [*Seisenban Nihon kokugo daijiten*, "開発 (kaihatsu)"](https://kotobank.jp/word/%E9%96%8B%E7%99%BA) senses 1–6 and supplementary note, and the usage example of "開発 (kaihotsu)" (*Shōbōgenzō*); the sense of things opening up and beginning is sense 2, and the reading from around Meiji 10 is in the supplementary note / [*Dejitaru Daijisen*, "開発"](https://kotobank.jp/word/%E9%96%8B%E7%99%BA) senses 1–3 and supplementary explanation / [*Nihon daihyakka zensho (Nipponica)*, "開発"](https://kotobank.jp/word/%E9%96%8B%E7%99%BA), the passage on develop (all checked against the text on Kotobank, 2026-11-10; in Japanese).
+
+</details>
 
 </details>
 
@@ -1999,9 +2128,13 @@ Combining these two definitions, they drew three strategies in one diagram: stra
 
 What they followed were the strategies of organizations such as companies, newspapers, universities and government agencies. The range pjdhiro points to with the word development is not limited to organizations; it extends to change within one person, to families, and to the movements of society.
 
+<details><summary>Sources</summary>
+
 <!--REF:Management studies and entrepreneurship research-->
 
 Sources: Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, *The Executive Mind*, Jossey-Bass, pp.58–83 (full text checked against [a scan of the book on the author's site](https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf); the four definitions p.59, the diagram and definitions of the three strategies p.60, the organizations studied p.61).
+
+</details>
 
 </details>
 
@@ -2026,9 +2159,13 @@ After reading this section, pjdhiro pointed out that the image of the word plan 
 
 On this page, people are both subjects of action and one vortex swirling within events. The divisions differ too. A project in general has a set beginning and end. In this page's table, neither the beginning nor the end of development is settled as one. In the five stages of "[What Is Creation](https://uminomae.github.io/project-design-theory/cs/)", the bundle becomes the next field again, and may return to the field without reaching integration. What Is Creation writes the five stages as the process by which beings come into being, not limited to human ideas or skills but including matter, phenomena and the mind.
 
+<details><summary>Sources</summary>
+
 <!--REF:Words and dictionaries-->
 
 Sources: (in Japanese) *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*, ["創造 (creation)"](https://kotobank.jp/word/%E5%89%B5%E9%80%A0) (checked against the text on Kotobank, 2026-11-10). The sources for the definitions of project and plan are in the folds of each chapter of [An Introduction to Project Design](susumekata.html#ps-definitions) (in Japanese).
+
+</details>
 
 </details>
 
@@ -2050,9 +2187,13 @@ Procedures are written on the premise that the person moving things can manipula
 
 In each, development proceeds as if pulled along by tests, behaviour or the domain. The phrase "X-driven" can be read as saying that development does not proceed only by the developer's intent, but moves on pulled by X. Following this phrasing, the name Love-Driven Development would speak of development moving on as if pulled by what one wants to call Love.
 
+<details><summary>Sources</summary>
+
 <!--REF:Words and dictionaries-->
 
 Sources: [IT glossary e-Words, "Test-driven development"](https://e-words.jp/w/%E3%83%86%E3%82%B9%E3%83%88%E9%A7%86%E5%8B%95%E9%96%8B%E7%99%BA.html) (in Japanese; checked against the text, 2026-11-10) / [the same, "Domain-driven design"](https://e-words.jp/w/%E3%83%89%E3%83%A1%E3%82%A4%E3%83%B3%E9%A7%86%E5%8B%95%E8%A8%AD%E8%A8%88.html) (in Japanese; checked against the text, 2026-12-04) / North (2006) ["Introducing BDD"](https://dannorth.net/blog/introducing-bdd/) (checked against the text on the author's site, 2026-12-04; the passages replacing "test" with "behaviour" and asking for the next most important behaviour).
+
+</details>
 
 </details>
 
@@ -2078,19 +2219,23 @@ After reading this section, pjdhiro restated Eros and Agape in pjdhiro's own wor
 
 Wilber wrote what reaches up and what embraces what came before and reaches down separately, under the two names Eros and Agape. This reader does not separate the two, and keeps them under one name. If only the upward direction is seen as the driving source, the movement of the embracing side is placed outside the driving. If both are put into what I want to call Love, both seeking and moving forward and accepting can be read as movements within the same driving.
 
+<details><summary>Sources</summary>
+
 <!--REF:Psychology-->
 
 Sources: Wilber, K. (1997) "An Integral Theory of Consciousness", *Journal of Consciousness Studies* 4(1):71–92 (full text checked against [the Wayback Machine record](https://web.archive.org/web/2004/http://www.imprint.co.uk/Wilber.htm) of the full text that was on the site of the journal's publisher, Imprint Academic; the four aspects and the stages in the abstract, the process of transcending and including in the section "The Further Reaches of Human Nature") / Wilber, K., excerpt A "An Integral Age at the Leading Edge" and excerpt B "The Many Ways We Touch" from Volume 2 of the Kosmos trilogy (full text checked against the Wayback Machine records of the excerpts the author put on "Ken Wilber Online", the author's site at the publisher Shambhala; the previous moment being given and reworked in [excerpt A, part 4](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part4-1.cfm), the tilt of Eros in [excerpt A, part 2](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part2.cfm), the pull in [excerpt A, part 3](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part3-2.cfm), Eros and Agape in [excerpt B, part 2](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptB/part2.cfm)).
 
 </details>
 
-## How can the words of development be checked with this view?
+</details>
+
+## How can the words of development be checked without cutting them off from the field?
 
 <!--OPEN-->
 
 Then how should the words used within development be checked?
 
-<a id="ldd-screen"></a>In pjdhiro's view, vision, the words of the mind, and value are all names given to vortices born from the field, and vortices cannot be cut off from the field. It can be read that misunderstanding arises where they are cut off and handled like parts inside people or products. So in this part, we check the words used within development before applying theories or instructions. pjdhiro sees Love-Driven Development as something that arranges the words and numbers received before thinking and deciding (the input), a sieve that asks whether one is treating vortices as vortices. In this sieve, one first checks whether words such as value, trust, vision and creation are being treated as single things cut off from the field and the waves.
+<a id="ldd-screen"></a>In pjdhiro's view, vision, the words of the mind, and value are all names given to vortices born from the field, and vortices cannot be cut off from the field. It can be read that misunderstanding arises where they are cut off and handled like parts inside people or products. The same name may also reach people as different things depending on the developmental stage of the person receiving it ("[The same word is received differently at different stages](developmental-stages.html#同じ言葉が段階で違って受け取られる)" (in Japanese)). So in this part, we check the words used within development before applying theories or instructions. pjdhiro sees Love-Driven Development as something that arranges the words and numbers received before thinking and deciding (the input), a sieve that asks whether one is treating vortices as vortices. In this sieve, one first checks whether words such as value, trust, vision and creation are being treated as single things cut off from the field and the waves.
 
 The three chapters that follow look at this in turn: when checking the words one has received (Where are the words of business misunderstood?), when giving something form (Where does design come in?), and what changes when one checks and how far it works (What changes when the input is arranged?). The first chapter deals with words used in business and management settings, so it limits the discussion to business. The other two take examples from business, but the discussion is not limited to business. What this view is good for and in what situations it is useful are looked at together in the Part 7 chapter "[What is this view good for, and in what situations is it useful?](#ldd-use)".
 
@@ -2111,15 +2256,19 @@ The view this study rests on is called effectuation (it is also placed in the ta
 
 pjdhiro says something close to this form when introducing himself.
 
+<div id="ldd-kousou-faces">
+
 <a id="ldd-housekeeper"></a><strong>pjdhiro's experience (translated by Claude):</strong>When I introduce myself, I often say that I'm good at the kind of things a housekeeper does. I think there is an image of people who lead projects as strong people who have a vision of the future, have a conception and a plan for getting there, and have forecasts and convictions that pierce through uncertainty, and I'm not that kind of person, so please don't misunderstand. Against uncertainty, it may be a simple process of just doing (going to the site + judging and adapting) recursively.
 
 A housekeeper puts together what can be done from the ingredients and tools in the house they visit and from how life is going there that day. This can be read as the work of the cook who imagines what dishes can be made from the ingredients at hand. The way of proceeding by repeatedly going to the site, judging and adapting also overlaps with what one entrepreneur in the study by Dew and colleagues said: first go and sell, making the selling itself the market research. It is one aspect: a vision may also take shape at the end of moving. About where vision comes from, pjdhiro also lines up other aspects.
 
 <a id="ldd-vision"></a><strong>pjdhiro's view (translated by Claude):</strong>Vision may be something wonderful like wisdom, may be mere psychological defense, may be born at the end of action.
 
+</div>
+
 Where, why and how vision arises is still not well understood (the chapter "[What drives a project?](#ldd-question)"). pjdhiro sees that until the driving source working before it, what I want to call Love, is understood, what vision is may not be understood either. If one fixes its source as one thing while the 5W1H, structure and process of what is taken as vision are not understood, one thinks one understands, and the searching stops. In the terms of the chapter "[How do expectation and trust differ?](#ldd-expect)", expectation rides on the image of the future that a vision holds. This may be where vision moves people. Whether that image foresees what lies ahead or is maintained to protect oneself from anxiety is hard to tell apart from the content of the image alone.
 
-pjdhiro's view on the word business conception being called disappointing is in the chapter "[How do expectation and trust differ?](#ldd-uncertain-practice)".
+pjdhiro's view on the word business conception being called disappointing is in the chapter "[How do expectation and trust differ?](#ldd-uncertain-practice)". How the word vision (*kōsō*) itself is written in dictionaries and research, and how it may be received differently at different developmental stages, is looked at in "[What is vision?](kousou.html)" (in Japanese).
 
 <details class="pd-column"><summary>If we had called it understood with the atom</summary>
 
@@ -2140,9 +2289,13 @@ Clues for telling apart come from the difference between expectation and trust.
 
 If expectation is the energy to start moving, then a vision working as defense may also keep moving people. Taylor and Brown (1988), summarizing research, argued that the tendency to see oneself and the future as better than they are is a feature of ordinary thinking, and seems to support other aspects of mental health. There is also the aspect that without expectation one could not have started. In the sequence of recovery from social withdrawal that pjdhiro cites (the chapter "[How do expectation and trust differ?](#ldd-expect)"), expectation and conceit are also placed first. The person telling them apart also stands in the same uncertainty. So telling apart is not done once; it is repeated while moving.
 
+<details><summary>Sources</summary>
+
 <!--REF:Psychology-->
 
 Sources: Kahneman & Tversky (1977) *Intuitive Prediction: Biases and Corrective Procedures*, Decision Research Technical Report PTR-1042-77-6 (a technical report commissioned by the US Defense Advanced Research Projects Agency; full text checked against [the Wayback Machine record of the DTIC ADA047747 PDF](https://web.archive.org/web/20150204120725/http://www.dtic.mil/dtic/tr/fulltext/u2/a047747.pdf) (4 February 2015); p.2-2) / [Taylor & Brown (1988)](https://doi.org/10.1037/0033-2909.103.2.193) *Psychological Bulletin* 103(2):193 (full text checked against [the PDF of the journal pages on the site of author Taylor's UCLA lab](https://taylorlab.psych.ucla.edu/wp-content/uploads/sites/5/2014/10/1988_Illusion-and-well-being_A-social-psychological-perspective-on-mental-health.pdf); abstract on p.193).
+
+</details>
 
 </details>
 
@@ -2220,9 +2373,13 @@ An encyclopedia takes *wabi* as the noun form of the verb *wabu*, and writes tha
 
 It means: one should understand wabi as not giving rise to the thought of being constrained even when constrained, not raising the thought of lack even when lacking, and not harboring the thought of disorder even when things are not in order (translated by Claude).
 
+<details><summary>Sources</summary>
+
 <!--REF:Eastern thought-->
 
 Sources: (in Japanese) *Seisenban Nihon kokugo daijiten*, ["わび【侘・詫】"](https://kotobank.jp/word/%E4%BE%98%E3%81%B3) (Shogakukan; full text checked against the public version on Kotobank) / *Kaitei shinban Sekai daihyakka jiten*, ["侘"](https://kotobank.jp/word/%E4%BE%98-152618) (Heibonsha; the section written by Nobuo Hori; full text checked against the public version on Kotobank; the passage from *Zencharoku* is as quoted in this entry).
+
+</details>
 
 </details>
 
@@ -2272,17 +2429,23 @@ The theory also describes ways of moving that, even though driven from within, a
 
 <strong>pjdhiro's view (translated by Claude):</strong>People end up feeling along their psychological defense mechanisms, and even go as far as acting out. That can't be stopped by strong motivation. Like mental illness or personality disorders. So measures taken to "use intrinsic motivation in a convenient direction" are probably close to psychiatry or treatment
 
+<details><summary>Sources</summary>
+
 <!--REF:Psychology-->
 
 Sources: [Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *American Psychologist* 55(1):68 (positive potential pp.69–70, introjection p.73; the full text was checked on the page "[What is intrinsic motivation?](intrinsic-motivation.html)" (in Japanese)). pjdhiro's two remarks are also placed on that page.
 
 </details>
 
-To read the theory of intrinsic motivation, you can go from [What is intrinsic motivation?](intrinsic-motivation.html) (in Japanese) to the paper of Ryan and Deci. The theory of stages can be followed from [What are stages of mental development?](developmental-stages.html) (in Japanese).
+</details>
+
+To read the theory of intrinsic motivation, you can go from [What is intrinsic motivation?](intrinsic-motivation.html) (in Japanese) to the paper of Ryan and Deci. The theory of stages can be followed from [What are developmental stages?](developmental-stages.html) (in Japanese).
 
 <a id="ldd-negative-capability"></a>
 
 ##### Negative capability
+
+The letter of Keats, who named this word, can be read in "[What is negative capability?](negative-capability.html)" (in Japanese).
 
 <div class="tablefit cols-2">
 
@@ -2290,7 +2453,7 @@ To read the theory of intrinsic motivation, you can go from [What is intrinsic m
 |---|---|
 | Common misunderstandings | It is taken as the endurance of gritting one's teeth and bearing what has no answer. It is also sometimes taken as indecision that puts off deciding, or as an individual ability to be trained and increased |
 | Interpretation from the viewpoint of Love-Driven Development | This passage of Keats's letter has no words of enduring or effort. The poet Coleridge, given as the opposite example, is written of as one who cannot remain content with half-knowledge. What anxiety is is looked at in the chapter "[What is anxiety?](#ldd-uncertain)" and on the separate page "[What is anxiety?](anxiety.html)" (in Japanese). 🚧 How this word relates to the [holding](#ldd-hold) of Kesson-Driven Thinking and to pjdhiro's view in the GRIT entry (endurance as resignation and acceptance) is under construction |
-| Conditions under which it works | Keats closes this passage of the letter by saying that, pursued through, it would perhaps take one no further than this: that with a great poet the sense of Beauty overcomes every other consideration, or rather obliterates all consideration (Keats, 1817) |
+| Conditions under which it works | Keats writes this as the case of a great poet. He closes this passage of the letter by saying that, pursued through, it would perhaps take one no further than this: that with a great poet the sense of Beauty overcomes every other consideration, or rather obliterates all consideration (Keats, 1817) |
 
 </div>
 
@@ -2335,9 +2498,13 @@ All three look like two things in opposition. What differs is where, and what co
 
 </div>
 
+<details><summary>Sources</summary>
+
 <!--REF:Psychology-->
 
 Sources: [Edmondson (1999)](https://doi.org/10.2307/2666999) *Administrative Science Quarterly* 44(2):350 (full text checked against a scan of the journal pages placed on a university server as reading for an MIT course; definition p.354) / [Schein (1995)](https://hdl.handle.net/1721.1/2576) "Kurt Lewin's Change Theory in the Field and in the Classroom: Notes Toward a Model of Managed Learning", MIT Sloan Working Paper 3821 (full text checked against the Wayback Machine record (22 June 2025) of the PDF in MIT's institutional repository; pp.3–5) / [Duckworth, Peterson, Matthews & Kelly (2007)](https://doi.org/10.1037/0022-3514.92.6.1087) *Journal of Personality and Social Psychology* 92(6):1087 (full text checked against the Wayback Machine record (26 July 2014) of the PDF of the journal pages that was on the author's University of Pennsylvania page; definition pp.1087–1088) / [Luthar, Cicchetti & Becker (2000)](https://doi.org/10.1111/1467-8624.00164) *Child Development* 71(3):543 (full text checked against the authors' manuscript PMC1885202 in the US National Library of Medicine's PMC; p.543) / [Ryan & Deci (2000)](https://doi.org/10.1037/0003-066X.55.1.68) *American Psychologist* 55(1):68 (full text checked against the PDF of the journal pages on the site of the authors' Center for Self-Determination Theory; pp.70–72) / [Keats, letter to George and Thomas Keats (December 1817)](https://www.gutenberg.org/ebooks/35698) (full text checked against Letter XXIV of Colvin (ed.) *Letters of John Keats to His Family and Friends*, Macmillan, first edition 1891, 1925 printing, in the Project Gutenberg public version; the sentence of the definition and the sentences on Coleridge and the sense of Beauty p.48) / [Ujihara, Onashi, Suzuki et al. (2026)](https://doi.org/10.7759/cureus.101208) "Negative Capability-Related Dimensions Among Local Government Public Health Nurses in Japan and Their Associated Factors", *Cureus* 18(1):e101208 (full text checked against the publisher's public version [CC BY]; the introducing sentence p.2) / [Kilmann & Thomas (1977)](https://doi.org/10.1177/001316447703700204) "Developing a forced-choice measure of conflict-handling behavior: The 'MODE' instrument", *Educational and Psychological Measurement* 37(2):309–325 (full text checked against the PDF of the journal pages on the site of co-author Kilmann's company; the five modes in the abstract on p.309, Thomas and Kilmann's 1974 questionnaire p.313 and p.325, the two axes p.310) / [Greer, Saygi, Aaldering & de Dreu (2012)](https://doi.org/10.1111/j.1365-2923.2012.04321.x) "Conflict in medical teams: opportunity or danger?", *Medical Education* 46(10):935–942 (full text checked against the publisher's free public version; sections Introduction, Conflict types, Effective conflict management) / [Festinger & Carlsmith (1959)](https://doi.org/10.1037/h0041593) "Cognitive consequences of forced compliance", *Journal of Abnormal and Social Psychology* 58:203–210 (full text checked against the retyped version in York University's Classics in the History of Psychology; pp.203–204, 207–208; checked in the psychology record of "What Is Creation") / [*Saishin shinrigaku jiten*, "葛藤 (conflict)"](https://kotobank.jp/word/%E8%91%9B%E8%97%A4) (written by Kenji Satō and Ken'ichi Ōbuchi; full text checked against the public version on Kotobank; in Japanese) / [*Dejitaru Daijisen*, "認知的不協和 (cognitive dissonance)"](https://kotobank.jp/word/%E8%AA%8D%E7%9F%A5%E7%9A%84%E4%B8%8D%E5%8D%94%E5%92%8C) (Shogakukan; full text checked against the public version on Kotobank; in Japanese) / [Alvarez & Barney (2007)](https://doi.org/10.1002/sej.4) "Discovery and creation: alternative theories of entrepreneurial action", *Strategic Entrepreneurship Journal* 1(1–2):11–26 (full text checked against the PDF of the journal pages placed on effectuation.org, a base of the research; the abstract on p.11, which sets out the views that opportunities are found and that they are created as two theories). Apart from the conflict table, the examples of common misunderstandings are things seen and heard, without sources.
+
+</details>
 
 </details>
 
@@ -2453,9 +2620,13 @@ Then what moves thinking itself? In the same chapter 1, Dewey placed the origin 
 
 <strong>pjdhiro's view (translated by Claude):</strong>The driving source of thinking is a mystery too. It might be Love. Desire for knowledge, or deficiency, for the sake of a sense of reassurance.
 
+<details><summary>Sources</summary>
+
 <!--REF:Philosophy-->
 
 Sources: Dewey (1910) *[How We Think](https://www.gutenberg.org/ebooks/37423)*, Chapter I (full text checked against the public-domain D. C. Heath 1910 edition on Project Gutenberg; sections 1 and 4 of chapter 1) / Seibt (2022) "[Process Philosophy](https://plato.stanford.edu/entries/process-philosophy/)", *Stanford Encyclopedia of Philosophy* (full text of the public entry checked; the opening section) / Adcock, Wells & Lawson (2026) "[What is Systems Thinking?](https://sebokwiki.org/wiki/What_is_Systems_Thinking%3F)", *SEBoK* (full text checked against the version of the public entry as of 2026-11-13; section Thoughts on Systems Thinking; Senge's wording is this entry's quotation from Senge 2006, pp.68–69) / IDEO "[Design thinking](https://designthinking.ideo.com/)" (full text of the page IDEO publishes checked) / Baldwin & Clark (2000) "[More Than the Sum of Its Parts: The Impact of Modularity on the Computer Industry](https://www.library.hbs.edu/working-knowledge/more-than-the-sum-of-its-parts-the-impact-of-modularity-on-the-computer-industry)", *HBS Working Knowledge*, 2000-09-25 (a conversation introducing their book *Design Rules, Vol. 1*; full text checked against the page HBS publishes; the book itself has not been read)
+
+</details>
 
 </details>
 
@@ -2495,9 +2666,13 @@ These two axes do not still apply as they are. In a 2014 retrospective, the same
 
 On the research side, there is research showing that even within one person, giving a second answer by going back to knowledge slightly different from that of the first answer, and averaging the two, reduces error (Herzog and Hertwig, 2009).
 
+<details><summary>Sources</summary>
+
 <!--REF:Decision-making and bias-->
 
 Sources: Henderson (1970) "[The Product Portfolio](https://www.bcg.com/publications/1970/strategy-the-product-portfolio)", BCG (full text checked against the page BCG publishes) / Reeves, Moose & Venema (2014) "[BCG Classics Revisited: The Growth Share Matrix](https://www.bcg.com/en-gb/publications/2014/growth-share-matrix-bcg-classics-revisited)", BCG (full text checked against the page BCG publishes) / Herzog & Hertwig (2009) "[The wisdom of many in one mind](https://doi.org/10.1111/j.1467-9280.2009.02271.x)", *Psychological Science* 20(2):231 (full text checked against the Wayback Machine record (9 August 2017) of the PDF of the journal pages that was in the library of the Max Planck Institute for Human Development; abstract on p.231).
+
+</details>
 
 </details>
 
@@ -2511,9 +2686,13 @@ In psychology, ways of reducing bias have been studied. In 2015 Morewedge and co
 
 The same thing has been said in investment practice. In 2000 Barber and Odean examined the trades (1991–1996) of more than 66,000 households at one US brokerage firm, showed that the households that traded most earned an annual return, net of trading costs, of 11.4%, well below the market's 17.9%, and argued that their heavy trading can be explained by overconfidence. In a 1994 talk, the investor Charlie Munger cited the saying "to a man with only a hammer, every problem looks like a nail", and recommended holding the ways of thinking of many fields combined like a latticework. It is an example of speaking of increasing viewpoints and reducing bias as one measure.
 
+<details><summary>Sources</summary>
+
 <!--REF:Decision-making and bias-->
 
 Sources: Whitehead (1925) *[Science and the Modern World](https://www.gutenberg.org/ebooks/68611)*, Chapter III (full text checked against the public-domain Macmillan 1925 edition on Project Gutenberg; chapter III, p.72 by the book's index) / Morewedge, Yoon, Scopelliti, Symborski, Korris & Kassam (2015) "[Debiasing decisions](https://openaccess.city.ac.uk/id/eprint/12324/)", *Policy Insights from the Behavioral and Brain Sciences* 2(1):129 (full text checked against the authors' manuscript in the institutional repository of City, University of London; manuscript pp.2–3) / Barber & Odean (2000) "[Trading is hazardous to your wealth](https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/Individual_Investor_Performance_Final.pdf)", *Journal of Finance* 55(2):773 (full text checked against the Wayback Machine record (6 October 2026) of the PDF of the journal pages on author Odean's University of California, Berkeley page; abstract on p.773) / Munger (1994) "[A Lesson on Elementary, Worldly Wisdom](https://www.stripe.press/poor-charlies-almanack/book)", talk at the University of Southern California (full text checked against Talk Two of the web edition of *Poor Charlie's Almanack* published by Stripe Press).
+
+</details>
 
 </details>
 
@@ -2535,15 +2714,19 @@ In consciousness research, metacognition is written of as a higher-order process
 
 Research on adult development writes that what at one stage one sees from within and cannot take as an object comes to be seen as an object at the next stage. O'Fallon defines a stage as a perspective, and counts it by which person-perspective one can take (2020, p.18; the chapter "[What looks threatening changes with the stage of development](#ldd-stages)"). One's own thoughts and values, too, are invisible while one sees from within them, and become visible when they become objects. One's self, too, gradually comes to be seen as an object in this transition.
 
-What comes to be seen as an object at each stage is laid out, summarized from the descriptions of O'Fallon and Barta, in the table "What can and cannot be taken as an object" in [What are stages of mental development?](developmental-stages.html#何を対象にできるかできないか) (in Japanese). Picking out what concerns others' perspectives and how oneself appears: at 2.0, how oneself appears from the other; at 2.5, the other's feelings; at 3.0, oneself seen from a little distance; at 4.0, oneself thinking, and that one's values were formed by upbringing and culture; at 4.5, how the other sees oneself, and one's own meaning-making mechanism, come to be seen as objects.
+What comes to be seen as an object at each stage is laid out, summarized from the descriptions of O'Fallon and Barta, in the table "What can and cannot be taken as an object" in [What are developmental stages?](developmental-stages.html#何を対象にできるかできないか) (in Japanese). Picking out what concerns others' perspectives and how oneself appears: at 2.0, how oneself appears from the other; at 2.5, the other's feelings; at 3.0, oneself seen from a little distance; at 4.0, oneself thinking, and that one's values were formed by upbringing and culture; at 4.5, how the other sees oneself, and one's own meaning-making mechanism, come to be seen as objects.
 
 Cook-Greuter's descriptions of the stages also show the handling of others' views stage by stage. At the Expert stage, losing one's current certainty by opening to others' views becomes a fear (2013, pp.39–40). At the Pluralist stage, many perspectives are visible, and it is written that when fairness and respect for voices are too strong, one becomes unable to decide for fear of being seen as one-sided (pp.53, 58–59). For people at the earlier stage, taking others' perspectives amounts to going beyond fear and seeing what could not yet be taken as an object; for people who already see many perspectives, it can also amount to staying where they are.
 
 🚧 Fitting pjdhiro's growth and stagnation to these two stage descriptions like this is Claude's reading and has not yet been confirmed with pjdhiro. Checking the idea of subject and object against the full text of Kegan's original (1982) is also under construction.
 
+<details><summary>Sources</summary>
+
 <!--REF:Psychology-->
 
 Sources: [Overgaard & Sandberg (2012)](https://doi.org/10.1098/rstb.2011.0425) "Kinds of access: different methods for report reveal different kinds of metacognitive access", *Philosophical Transactions of the Royal Society B* 367(1594):1287 (full text checked against the Wayback Machine record (27 October 2019) of the publisher's PDF; p.1287; the record of the checking is in the literature record (consciousness and awareness) of "[What Is Consciousness](https://uminomae.github.io/project-design-theory/as/)", in Japanese) / O'Fallon (2020) "[States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf)", *Integral Review* 16(1) (full text checked; defining stages as perspectives p.18) / Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version (full text checked; Expert pp.39–40, Pluralist pp.53, 58–59).
+
+</details>
 
 </details>
 
@@ -2555,9 +2738,13 @@ Sources: [Overgaard & Sandberg (2012)](https://doi.org/10.1098/rstb.2011.0425) "
 
 In a 1976 paper, the social psychologist Campbell wrote, as a tendency seen at least in the US, that the more any quantitative social indicator is used for social decision-making, the more subject it will be to corruption pressures and the more apt it will be to distort and corrupt the social processes it is intended to monitor. The moment things are put into numbers, what does not fit into numbers goes outside the watch.
 
+<details><summary>Sources</summary>
+
 <!--REF:Decision-making and bias-->
 
 Sources: Campbell (1976) "[Assessing the Impact of Planned Social Change](https://jmde.journals.publicknowledgeproject.org/index.php/jmde_1/article/view/297)", Dartmouth College Occasional Paper 8 (also in *Evaluation and Program Planning* 2(1):67, 1979; full text checked against the linked reprint in *Journal of MultiDisciplinary Evaluation* 7(15), 2011 (the open-access journal publisher's version); p.34).
+
+</details>
 
 </details>
 
@@ -2567,9 +2754,13 @@ Sources: Campbell (1976) "[Assessing the Impact of Planned Social Change](https:
 
 On 12 June 2005, in a commencement speech at Stanford University, Steve Jobs told how a calligraphy class Jobs dropped in on after leaving college connected ten years later to the beautiful typography of the first Macintosh, and said that you cannot connect the dots looking forward, you can only connect them looking backward, so you have to trust that the dots will somehow connect in your future. pjdhiro sees feeling as if preparation within one person had already begun as close to this story.
 
+<details><summary>Sources</summary>
+
 <!--REF:Decision-making and bias-->
 
 Sources: Jobs (2005) "[You've got to find what you love](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)", Stanford University commencement speech (full text in the Stanford Report, 14 June 2005; full text checked against the linked page and Wayback Machine records of the original page (15 May 2024, 17 June 2005)).
+
+</details>
 
 </details>
 
@@ -2604,13 +2795,20 @@ Without judging by good and bad, one can look, as a structure, at what is recogn
 
 </details>
 
+<aside id="ldd-go-listening" class="reader-listening glow-card" aria-labelledby="ldd-go-listening-title">
+  <h3 id="ldd-go-listening-title" class="reader-listening__title">Listen along</h3>
+  <p><i>Okkusenman</i> (the song's refrain). At the moment things seem about to converge on one point, peel the numbers away. Without judging, without fixing, see events as a pattern.</p>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/4JK0mde40oht6yuwDS2qYE" title="Listen on Spotify: Hiromi Go, &quot;2億4千万の瞳 -エキゾチック・ジャパン-&quot; (Nioku yonsenman no hitomi: Exotic Japan)" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+  <p class="reader-listening__link"><a href="https://open.spotify.com/intl-ja/track/4JK0mde40oht6yuwDS2qYE">Open "2億4千万の瞳" (Nioku yonsenman no hitomi) on Spotify</a></p>
+</aside>
+
 ## The answer of the second half
 
 <!--OPEN-->
 
 <a id="ldd-development-answer"></a>At the head of the second half, we asked again what the word development points to. Here, for now, is what can be said from the chapters so far in answer to the question in this part's title.
 
-Following the answer of the first half, what moves the whole of what is called development may be the gap, the lack, between what I want to call Love and oneself (the chapter "[That is the driving source of projects](#ldd-conclusion)"). What people can do within it is to check the words and numbers they have received before applying theories or instructions (arranging the input). How to use this is in the chapter "[How are the words of development checked with this view?](#ldd-screen)", and its effects are in the chapter "[What changes when the input is arranged?](#ldd-effects)".
+Following the answer of the first half, what moves the whole of what is called development may be the gap, the lack, between what I want to call Love and oneself (the chapter "[That is the driving source of projects](#ldd-conclusion)"). What people can do within it is to check the words and numbers they have received before applying theories or instructions (arranging the input). How to use this is in the chapter "[How can the words of development be checked without cutting them off from the field?](#ldd-screen)", and its effects are in the chapter "[What changes when the input is arranged?](#ldd-effects)".
 
 <a id="ldd-debug"></a>The work of development has stages of checking and fixing what was made, such as testing, debugging and refactoring. These are often spoken of as unglamorous work for maintaining quality, and tend to be taken as something separate from creation, which produces something new. What are the stages of checking and fixing for?
 
@@ -2711,9 +2909,13 @@ The three Japanese words for human (*ningen*), space (*kūkan*) and time (*jikan
 
 Psychology and neuroscience have called something close to this way of appearing emotional contagion. De Vignemont and Singer (2006) defined empathy narrowly: a state in which, by observing or imagining the other's emotion, an emotion isomorphic to the other's arises in oneself, and one knows that the other is its source. On that basis, they separate emotional contagion as a state in which emotion is shared but self and other are not distinguished. Their example is an infant who starts crying when other infants cry. pjdhiro's experience can be read as a flow in which an emotion that appeared without distinction is distinguished afterward. The record of checking this theory is in the intersubjectivity record of "[What Is Consciousness](https://uminomae.github.io/project-design-theory/as/)" (in Japanese). How close words such as empathy and emotional contagion are used differently is in the table of the separate page "[What is empathy?](empathy.html#em-usage)" (in Japanese).
 
+<details><summary>Sources</summary>
+
 <!--REF:Nerves and emotion-->
 
 Sources: de Vignemont & Singer (2006) "[The empathic brain: how, when and why?](https://doi.org/10.1016/j.tics.2006.08.008)", *Trends in Cognitive Sciences* 10(10):435–441 (full text checked against the authors' manuscript in the institutional repository HAL; the four conditions of empathy, and that emotional contagion does not meet the condition of distinguishing self and other p.435).
+
+</details>
 
 About space and time too, pjdhiro has experiences of what had been divided wavering.
 
@@ -2729,7 +2931,7 @@ Claude reads the two experiences as follows. Both happen where the division betw
 
 Part 6 looked at what is happening inside what is called development. That is the second half of the reader.
 
-Part 7 brings the first and second halves together and looks at what Love-Driven Development, as I want to call it, is. First, through a summary and an arrangement, it sets out a definition. Next, it adds to this from the viewpoints of education, computer science, philosophy and Zen. Finally, supposing the reasoning is understood, it looks at what to do now, as practice: the situations in which to use this view, how to train the skill, and how to practice. Practice is also where the second question of the opening, "Why do we try to become something different from what we were?", is approached from the side of developing oneself.
+Part 7 brings the first and second halves together and looks at what Love-Driven Development, as I want to call it, is. First, through a summary and an arrangement, it sets out a definition. Next, it adds to this from the viewpoints of education, computer science, philosophy, Zen and mathematics. Finally, supposing the reasoning is understood, it looks at what to do now, as practice: the situations in which to use this view, how to train the skill, and how to practice. Practice is also where the second question of the opening, "Why do we try to become something different from what we were?", is approached from the side of developing oneself.
 
 <!--/TURN-->
 
@@ -2753,7 +2955,7 @@ About what this view has been looking for, pjdhiro puts it as follows.
 
 This paradox can be seen in one picture by comparing it to the growth rings of a tree. The cross-section of a stump is one surface cut through the tree as it is now. On that surface, the years from when the tree grew to that height to this year are lined up as rings. The thin rings of years when it did not grow much and the thick rings of years when it grew well are on the same surface. Looking down on the forest from the sky is also one way of seeing the whole. Growth rings are a different way: seeing the whole from the past to now by looking at the present cross-section.
 
-The view of this reader also has a shape close to growth rings. A vortex visible here and now (one event, or one feeling) reflects the fluctuations of the field beneath it and the interactions up to then. Still, what growth rings reflect is the time of one tree, not the whole forest. The viewpoints of education, computer science, philosophy and Zen in the following chapters also each look at this view as one cross-section.
+The view of this reader also has a shape close to growth rings. A vortex visible here and now (one event, or one feeling) reflects the fluctuations of the field beneath it and the interactions up to then. Still, what growth rings reflect is the time of one tree, not the whole forest. The viewpoints of education, computer science, philosophy, Zen and mathematics in the following chapters also each look at this view as one cross-section.
 
 🚧 Under construction: a definition that bundles the two answers together will be written.
 
@@ -2984,7 +3186,9 @@ The closeness to the Eastern classics is looked at in the fourth section of this
 
 <details><summary>Sources</summary>
 
-C. S. Peirce, "The Fixation of Belief", *Popular Science Monthly* 12, 1877; "How to Make Our Ideas Clear", same journal 12, 1878. Both were checked against the text as reprinted in [Cohen (ed.), *Chance, Love, and Logic* (1923; public domain; a scan of a University of Toronto copy on the Internet Archive)](https://archive.org/details/chanceloveandlog00peiruoft). The irritation of doubt and the object of inquiry ("the sole object of inquiry is the settlement of opinion") are on p.16, belief as setting up a habit ("The essence of belief is the establishment of a habit") on p.41, and the rule that the meaning of an idea is the whole of its conceived effects on p.45.
+<!--REF:Philosophy-->
+
+Sources: C. S. Peirce, "The Fixation of Belief", *Popular Science Monthly* 12, 1877; "How to Make Our Ideas Clear", same journal 12, 1878. Both were checked against the text as reprinted in [Cohen (ed.), *Chance, Love, and Logic* (1923; public domain; a scan of a University of Toronto copy on the Internet Archive)](https://archive.org/details/chanceloveandlog00peiruoft). The irritation of doubt and the object of inquiry ("the sole object of inquiry is the settlement of opinion") are on p.16, belief as setting up a habit ("The essence of belief is the establishment of a habit") on p.41, and the rule that the meaning of an idea is the whole of its conceived effects on p.45.
 
 <!--REF:Words and dictionaries-->
 
@@ -3112,7 +3316,7 @@ Chapter 1 of the *Doctrine of the Mean* calls the state before pleasure, anger, 
 
 The passage on making the intention sincere in the *Great Learning* says that making the intention sincere is not deceiving oneself, as when we hate a bad smell, and as when we love a beautiful colour. This is the phrase that Wang Yangming cited for the unity of knowledge and action. The inscription said to have been carved on King Tang's bathing basin, "If you can renew yourself one day, renew yourself day by day, and again renew yourself each day", is also cited in the *Great Learning* (translated by Claude).
 
-The commentary that the Mean and harmony are not two things looks like a way of speaking of the same shape as this page's view that what we divide and name is not apart. The view of looking at the state where pleasure, anger, sorrow and joy have not yet arisen could be lined up with pjdhiro's image of *shikan*, setting the mind to zero to make it easier to tell changes apart ([Isn't Love like gravity?](#ldd-shikan)). Saying that at its utmost there is something even the sage does not know looks close to the stance of not thinking one has understood.
+The commentary that the Mean and harmony are not two things looks like a way of speaking of the same shape as this page's view that what we divide and name is not apart. The view of looking at the state where pleasure, anger, sorrow and joy have not yet arisen could be lined up with pjdhiro's image of *shikan*, setting the mind to zero to make it easier to tell changes apart (the standalone page "[What is *shikan*?](shikan.html#sk-pjdhiro)" (in Japanese)). Saying that at its utmost there is something even the sage does not know looks close to the stance of not thinking one has understood.
 
 There are also places that look different. The *Great Learning* sets out an order by going back step by step: those who wished to make bright virtue shine throughout the world first ordered their states; those who wished to order their states first regulated their families; and so on. Zhu Xi read these eight items as, to some degree, separate stages in time. Wang Yangming read them as having an order, yet as a single whole of effort that cannot be divided into before and after. Since Love-Driven Development does not take the form of a procedure ([What does development point to?](#ldd-development-name)), Wang Yangming's reading looks closer.
 
@@ -3181,7 +3385,7 @@ Here and there, this reader has cited words of Zen and Buddhism. pjdhiro sees th
 
 - The finger pointing at the moon: the Buddhist parable that the finger pointing at the moon is not the moon itself ([the finger pointing at the moon](#ldd-finger)).
 - Water and waves are not apart: even when water rises into waves in the wind, the waves are not something apart from the water. It is the analogy that even if we divide them in two and give them names, they are not apart. It is an analogy not from a book of the Zen school but from a treatise of Mahāyāna Buddhism ([water and waves are not apart](#ldd-water)).
-- *Shikan*: a practice of calming the mind and observing objects. pjdhiro likens it to the work of watching the inside of oneself as if pointing at it with the mind. *Shikan* is a word for practice found widely in Buddhism, and was systematized in the Tiantai school. It does not belong to the Zen school alone ([Isn't Love like gravity?](#ldd-shikan), and the chapter of this part "[How does one train it, how does one practice?](#ldd-practice)").
+- *Shikan*: a practice of calming the mind and observing objects. pjdhiro likens it to the work of watching the inside of oneself as if pointing at it with the mind. *Shikan* is a word for practice found widely in Buddhism, and was systematized in the Tiantai school. It does not belong to the Zen school alone (the standalone page "[What is *shikan*?](shikan.html)" (in Japanese), and the chapter of this part "[How does one train it, how does one practice?](#ldd-practice)").
 - The Heart Sutra: a sutra that negates the pairs one by one, "不生不滅 不垢不浄 不増不減" (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing). It is not a sutra of the Zen school alone, but one that has been recited in many schools, not only the Zen school ([From emotion processing to what is not two](#ldd-shingyo) in the background and history).
 
 Some things outside the Zen school are also lined up here, because pjdhiro sees them as connected with Zen.
@@ -3197,6 +3401,72 @@ Of these, pjdhiro sees the Heart Sutra as follows.
 <!--REF:Eastern thought-->
 
 Sources: Kuoan, *Shiniu tu song* [Verses on the Ten Oxherding Pictures] (with the preface by Ciyuan; *Manji Shinsan Zokuzōkyō*, vol. 64, no. 1269, "住鼎州梁山廓庵和尚十牛圖頌并序"). Text checked against the [digital edition on CBETA](https://cbetaonline.dila.edu.tw/zh/X1269_001). The names of the ten scenes (尋牛 searching for the ox, 見跡 seeing the traces, 見牛 seeing the ox, 得牛 catching the ox, 牧牛 herding the ox, 騎牛歸家 riding the ox home, 忘牛存人 the ox forgotten, the self remains, 人牛俱忘 both self and ox forgotten, 返本還源 returning to the origin, 入鄽垂手 entering the market with helping hands) are the titles of the sections; the preface to the first scene, "從來不失，何用追尋？" (it has never been lost, so why search for it?), is at X64n1269_p0773c02; the preface to the ninth scene, "本來清淨，不受一塵" (originally pure, it receives not a speck of dust), and the verse "水自茫茫花自紅" (the water is of itself boundless, the flowers are of themselves red) are at p0774c20–c23; the preface to the tenth scene, "提瓢入市，䇿杖還家。酒肆魚行，化令成佛" (carrying a gourd, he enters the market; leaning on his staff, he returns home; among wine shops and fish stalls, he transforms them into buddhas), is at p0775a08. The translations are Claude's.
+
+</details>
+
+## Seen from mathematics
+
+<a id="ldd-math"></a>Seen from the viewpoint of mathematics, how does the view of this reader look? Where, in the first place, was the shape that remains after something is repeated? If one goes back one step from the shape that remained, is the way it came decided as one? And is the driving source in the depths of what remained, turning without diverging? pjdhiro sees that these questions need the square root (root) of mathematics, which writes down the single step of going back one step. This chapter thinks about these three questions with the mathematics of repeating the same formula.
+
+Mathematics gives the impression that when you put a number into a formula, the answer is decided as one. There were mathematicians who studied how a point moves when the same formula is applied again and again. In France, Fatou and Julia studied this problem deeply after the interruption caused by the First World War. Julia, after being badly wounded in the war, received the Grand Prize in mathematics of the Paris Academy of Sciences in 1918 for this research.
+
+The simplest example is repeated squaring. Squaring 0.9 gives 0.81, squaring again gives about 0.66, and repeating it, it comes closer to 0. Starting from 1.1, it grows to 1.21, then about 1.46, and becomes endlessly large. Only 1 stays 1 however many times it is squared. The same thing happens with complex numbers. When a complex number is squared, its distance from the origin is squared and the angle of its direction is doubled (that multiplying complex numbers becomes a rotation is on the prerequisite page "[The multiplication of rotation](rotation-multiplication.html)" (in Japanese)). So points whose distance from the origin is less than 1 go to 0, points whose distance is greater than 1 go endlessly far away, and only the points on the circle of radius 1 remain on the circle. The set of boundary points, like these, where the destinations part when one repeats, is called the Julia set. For repeated squaring, the Julia set is the circle of radius 1. Radius 1 is written nowhere in the formula. Radius 1 appears on the boundary as the result of repeating.
+
+<a id="ldd-julia"></a>In another reader, "[What is decision-making?](decision-making.html#dm-circle)" (in Japanese), a provisional idea of seeing decision-making with a circle of radius 1 and two axes is placed as a chapter under construction. There, the question was left of where people come to know the radius 1 of the circle. About the way of seeing when thinking about this question, pjdhiro says the following.
+
+<strong>pjdhiro's view (translated by Claude):</strong>When I think about this question, I end up thinking from the viewpoint of "what remains through diverging". It is not that I have found an answer. Like the Mandelbrot set, where, in the first place, was what fits within a radius like r=1? I wonder whether going back up the recurrence relation, as a metaphor for before and after diverging, might give a hint.
+
+The recurrence relation used here is a formula that decides the next value from the value one before; in high-school mathematics it is learned as a way of defining a sequence. Repeated squaring is also a recurrence relation: the next value is the square of the value before. Going back up a recurrence relation means returning from the next value to the value one before, and going back up squaring means taking the square root. Going back from 0.5, it approaches 1 from below: about 0.71, about 0.84, about 0.92, about 0.96. Going back from 4, it approaches 1 from above: 2, about 1.41, about 1.19, about 1.09. Points that moved away from the boundary in the forward direction draw closer to the boundary in the backward direction, from whichever side they start, except when starting from 0. The Mandelbrot set in the card is, for the formula that adds a fixed number at each squaring, a map that gathers the numbers to add for which the boundary remains in one connected piece (the formula is seen just below).
+
+When going back from a number other than 0, there are two answers at each step. The numbers that give 0.5 when squared are two: about 0.71 and about −0.71. In the forward direction, these two overlap on the same 0.5, and looking at the next value, one cannot tell which one it came from.
+
+pjdhiro sees this viewpoint of going back not so much as something for defining decision-making, but as an analogy for the very view of this reader.
+
+<strong>pjdhiro's image (translated by Claude):</strong>It is a mathematical analogy for Love-Driven Development. I think it is close to a mathematics like going back up the recurrence relation of a Julia set.
+
+The quadratic formula used here to draw Julia sets can be written z → z² + c. It is a recurrence relation that squares z again and again and adds a fixed number c each time. The repeated squaring above was the case c = 0. Where c comes from is left outside the formula. About this c, pjdhiro asks the following.
+
+<strong>pjdhiro's question (translated by Claude):</strong>If we suppose that this c is gravity, or what I want to call Love, or something like a law of the universe, and lay it over words such as non-duality and going back through questions, doesn't it become a rather similar mathematics?
+
+Claude reads it as rather similar. There are three places where it looks similar.
+
+- The boundary appears without being drawn first. When c is decided and z → z² + c is repeated, points that become endlessly large and points that do not are divided, and their boundary appears as the Julia set. Where to draw the boundary is written nowhere. This reader has seen what I want to call Love as the field before vortices and shapes come to be seen as divided. If c is put as a property of that field, it can be read as the field deciding what remains and what kind of boundary forms.
+- On the boundary, the two can be told apart and yet cannot be cut apart. However close one looks to any point of the Julia set, there are both points that become endlessly large and points that do not. The non-duality in pjdhiro's question is a structure in which two can be told apart and yet cannot be cut apart. This reader has seen it as what is not two ("[From emotion processing to what is not two](#ldd-shingyo)" in the background and history). The points on the boundary have that shape.
+- Going back corresponds to looking for branches that vanished. In the forward direction, at each step, two values one step before overlap into one, and which one it was vanishes. In the backward direction, at each step, two branches usually open (where the destination is c, the two overlap). Going back with a question is close to going, one step at a time, to look for the branches that became invisible in the forward direction.
+
+There are also places where it looks different. c receives nothing from z. However z moves, c does not change. This reader has seen the field and the vortices that swirl in it as interacting with one another. Also, given a formula with repetition and squaring, many things look similar. Looking similar is not grounds that support this reader's view. The formulas and their properties are facts established in mathematics. The places where it looks similar and the places where it looks different are all Claude's reading.
+
+Even after these differences were lined up, pjdhiro sees this viewpoint as follows.
+
+<strong>pjdhiro's view (translated by Claude):</strong>I like the viewpoint of trying to go back up the recurrence relation of a Julia set. It seems to mean nothing, yet I feel that before I knew it, it has become a foothold. Non-duality, the search through questions, the boundaries of things, and what the sense of something being off, expressed in the metaphor of the size of the sine hidden in the cosine, really is.
+
+The size of the sine hidden in the cosine is an analogy in the provisional idea of "What is decision-making?". When a point is turning on a circle of radius 1 and only its shadow cast on the horizontal axis (the cosine) is visible, the size of the invisible vertical component (the sine) is felt as a sense of something being off. It has the same shape as the analogy in this reader's chapter "[When signals and thoughts part, one feels a lack](#ldd-kesson)" of having a value on the imaginary axis and yet being 0 in cognition.
+
+<details><summary>More — the definition of the Julia set, and what has been established in the backward direction</summary>
+
+Precisely, the Julia set is defined as follows. The set of points at which, however small a neighborhood one takes, the behavior under repetition does not line up (the sequence of iterated functions does not form a normal family there) is called the Julia set. The set of the other points is called the Fatou set. The mathematician Milnor explains, roughly speaking, that points whose nearby behavior is tame go into the Fatou set, and points whose behavior is wild however near one looks go into the Julia set. For repeated squaring, everything inside the circle goes to 0 and everything outside goes endlessly far away, so both are the Fatou set. At points on the circle, however near one looks, there are both points that go to 0 and points that go far away, so the Julia set is exactly the circle of radius 1.
+
+For polynomials such as z → z² + c, the set of points that do not become endlessly large under repetition is called the filled Julia set. The Julia set is its edge (boundary). A point on the edge does not itself become endlessly large, but however near one looks, there are points that do.
+
+About the backward direction, the following has been established. Starting from one point of the Julia set, finding all the points one step before, then all the points one step before those, and so on, the points gathered come as close as one likes to every point of the Julia set. Milnor introduces this as a way of drawing pictures of Julia sets, and writes that it is often used because, for quadratic formulas, finding the points one step before is easy. He also writes that it is a way robust against rounding errors in calculation, because the forward formula tends to work in the direction of pulling nearby points apart on the Julia set, and the backward direction tends to work in the direction of bringing them closer.
+
+Depending on c, the shape that remains divides into two kinds. For z → z² + c, when the point starting from 0 does not become endlessly large, the filled Julia set and the Julia set are in one connected piece. When the point starting from 0 becomes endlessly large, both break into countlessly many small fragments. Milnor writes that the fact that only one of these two happens is due mainly to Fatou and Julia.
+
+The map that gathers the values of c for which it remains in one connected piece is the Mandelbrot set. Mandelbrot, using a computer, drew pictures of two sets that he then thought of as the same thing, and since there seemed to be many small islands apart from the mainland, he guessed that the set was divided into many pieces. It is said that the magazine's editor took those islands for dirt and carefully erased them from the picture. In 1982, Douady and Hubbard gave this set the name Mandelbrot set and showed that the set is in one connected piece. Mandelbrot too later came to see the islands as connected to the mainland by very thin threads.
+
+</details>
+
+<details><summary>More — one more place where it does not fit</summary>
+
+In repeated squaring, a point on the circle of radius 1 has its angle doubled each time. The circle in the provisional idea of "What is decision-making?" does not fix the speed of turning. Even on the same circle, the way the point moves is a different thing. The analogy of the circle and two axes and the analogy of going back up the recurrence relation cannot be written with the same formula.
+
+</details>
+
+<details><summary>Sources</summary>
+
+<!--REF:Mathematics-->
+
+Sources: J. Milnor (1990) "[Dynamics in One Complex Variable: Introductory Lectures](https://arxiv.org/abs/math/9201272)" (lecture notes of the Institute for Mathematical Sciences at Stony Brook; the revised version of September 1991; checked against the text on arXiv). The research of Fatou and Julia and Julia's Grand Prize of 1918, the definitions of the Julia set and the Fatou set, and that the Julia set of repeated squaring is the unit circle are on p.3-1; that repeatedly gathering the points one step before a point of the Julia set comes close to every part of the Julia set (Theorem 3.9), and the way of drawing pictures that uses it, are on p.3-6; the definition of the filled Julia set and that the Julia set is its edge (Lemma 17.1) are on p.17-1; the choice between one connected piece and countless fragments (Theorem 17.3) is on p.17-2; the definition of the Mandelbrot set, that Mandelbrot thought the two sets were the same, the story of the editor who took the islands for dirt and erased them, and the 1982 work of Douady and Hubbard are on p.F-1 of Appendix F.
 
 </details>
 
@@ -3240,36 +3510,42 @@ Finance and accounting are tools that measure value with the yardstick of money.
 
 🚧 Under construction: cases and images that support this fourth situation will be added. What this view brings in each situation, and how it differs from the effective situations lined up in the Part 1 table, will also be written.
 
-<a id="ldd-skills2030"></a>Apart from situations, one can also look from the side of the skills that will be needed from now on. The World Economic Forum, in its report *[The Future of Jobs Report 2025](https://www.weforum.org/publications/the-future-of-jobs-report-2025/)* (2025), showed the skills that will be core in 2030, from a survey of employers around the world: skills already considered core today and expected to be used even more by 2030. The ten the report's text names are AI and big data, analytical thinking, creative thinking, resilience, flexibility and agility, technological literacy, leadership and social influence, curiosity and lifelong learning, systems thinking, talent management, and motivation and self-awareness.
+<a id="ldd-skills2030"></a>Apart from situations, one can also look from the side of the skills that will be needed from now on. The World Economic Forum, in its report *[Future of Jobs Report 2027](https://www.weforum.org/publications/the-future-of-jobs-report-2027/)* (December 2026), showed the skills that will be core in 2032, from a survey of employers around the world: skills that many employers already consider core today, and that many employers also expect to be used more by 2032. The skills the report's text names in this section are AI literacy; AI, automation and data application; agility, flexibility and resilience; creative thinking; analytical and systems thinking; leadership and social influence; collaboration; and curiosity and lifelong learning. Positioned closer to the centre of the section are cybersecurity and networks; quality and risk management; talent management; business ethics and governance; motivation and self-awareness; and active listening and empathy.
 
-Looking at the report's figure "Core skills in 2030", pjdhiro wrote the following.
+The previous edition, *[The Future of Jobs Report 2025](https://www.weforum.org/publications/the-future-of-jobs-report-2025/)* (2025), also had a figure built on the same idea, "Core skills in 2030". Looking at that figure, pjdhiro wrote the following.
 
 <strong>pjdhiro's thoughts (translated by Claude):</strong>I would be glad if this helps in acquiring these new skills.
 
-Of the ten, the six whose topics overlap with chapters of this reader are the following. Whether reading it makes one acquire the skill has not been checked.
+Of the skills in this section of the 2027 report, the six whose topics overlap with chapters of this reader are the following. Whether reading it makes one acquire the skill has not been checked.
 
-- Motivation and self-awareness: emotional metacognition, which watches one's own feelings as an object ("[Why are feelings similar to trust hard to tell apart?](#ldd-discern)"), and watching the inside of oneself through *shikan* (the next chapter, "[How does one train it, how does one practice?](#ldd-practice)").
-- Resilience, flexibility and agility: the passage that sees resilience not only as a person's own strength but as a flow of recovery that happens after adversity together with support from those around ("[Resilience](#ldd-resilience)"), and this chapter's second situation (processing anxiety without relying on protections).
+- Motivation and self-awareness: emotional metacognition, which watches one's own feelings as an object ("[Why are feelings similar to trust hard to tell apart?](#ldd-discern)"), and watching the inside of oneself through *shikan* ("[What is *shikan*?](shikan.html)" (in Japanese)) (the next chapter, "[How does one train it, how does one practice?](#ldd-practice)").
+- Agility, flexibility and resilience: the passage that sees resilience not only as a person's own strength but as a flow of recovery that happens after adversity together with support from those around ("[Resilience](#ldd-resilience)"), and this chapter's second situation (processing anxiety without relying on protections).
 - Curiosity and lifelong learning: pjdhiro's view of continuing to debug oneself ("[The answer of the second half](#ldd-debug)").
-- Analytical thinking: cutting things apart and making them clear (this chapter's fourth situation).
-- Systems thinking: seeing from several axes, so as to wrap up what was cut apart (this chapter's fourth situation).
+- Analytical and systems thinking: in the report this is one item, but this reader reads it as two workings: cutting things apart and making them clear, and seeing from several axes so as to wrap up what was cut apart (this chapter's fourth situation).
 - Creative thinking: the shape things take when they come into being ("[What shape does creation take?](#what-shape-does-creation-take)"). The general definitions and research on creative thinking, and its relation to the thinking that forms hypotheses, are lined up on a separate page, "[What is creative thinking?](creative-thinking.html)" (in Japanese).
+- Active listening and empathy: the passage that sees the way of listening that Rogers called empathy (listening carefully to what the other person says, and giving it back slightly rephrased) as one of the situations in which protection loosens ("[In what situations does the mind's defense loosen?](#in-what-situations-does-the-minds-defense-loosen)").
 
 <details><summary>More — how the report divided and chose the skills</summary>
 
-In its survey of employers (Future of Jobs Survey 2024), the report asked two things about 26 skills. One is whether the employer considers the skill core in 2025. The other is whether the employer expects the use of the skill to increase by 2030. Figure 3.6, "Core skills in 2030", takes the share for the former on the horizontal axis and the share for the latter on the vertical axis, and calls the upper-right section, where both are above the median, "core skills in 2030". The ten above are the ones the text names as that section. Their English names are: AI and big data, analytical thinking, creative thinking, resilience, flexibility and agility, technological literacy, leadership and social influence, curiosity and lifelong learning, systems thinking, talent management, motivation and self-awareness.
+In its survey of employers (Future of Jobs Survey 2026), the report asked two things about 34 skills. One is whether the employer considers the skill core in 2027. The other is whether the use of the skill will increase, decrease or stay the same by 2032. Figure 3.13, "Core skills in 2032", takes the share for the former on the horizontal axis, and on the vertical axis the share answering "increase" minus the share answering "decrease". The upper-right section, where both are higher than the median of all the skills, is "Core skills 2032". The size of each dot is the share, among the employers who named the skill as core, who answered that it is difficult to hire for. The skills listed above are the ones the text names as this section; in the figure, technological literacy (excluding AI) is also in the same section. The skill names above are the report's own English names.
 
-The skills are chosen from the World Economic Forum's Global Skills Taxonomy and are divided into clusters in Table A2 of the appendix. Seen by cluster, the ten are: three cognitive skills (analytical thinking, creative thinking, systems thinking); three in self-efficacy (resilience, flexibility and agility; curiosity and lifelong learning; motivation and self-awareness); two technology skills (AI and big data, technological literacy); one in working with others (leadership and social influence); and one management skill (talent management). The six read as overlapping with this reader fall in the clusters of cognitive skills and self-efficacy.
+The skills are chosen from the World Economic Forum's Global Skills Taxonomy and are divided into the five areas of New Economy Skills: AI, data and digital skills; human-centric skills; maker skills; energy and resource transition skills; and business and management skills. Seen by the colors of the figure, the six read as overlapping with this reader all fall in the area of human-centric skills. The report describes this area as a set of uniquely human abilities, such as collaboration, critical thinking, emotional intelligence, creativity and ethical reasoning.
 
-Empathy and active listening is considered core in 2025 by 50% of employers, and in the text it falls in the section of skills that are core now but are not expected to grow much by 2030 (lower right).
+The report also, for the first time, built into its main body an estimate of the pathways for moving from declining jobs to growing jobs. Of the 138 pathways with data, analytical and systems thinking is estimated to narrow the skill gap between the job before the move and the job moved to in 32 pathways, curiosity and lifelong learning in 31, and creative thinking in 29. Motivation and self-awareness neither narrowed nor widened the gap in the pathways from declining to growing jobs. Active listening and empathy is left out of the figure as an item that neither narrows nor widens the gap in any pathway.
+
+Since the number of skills asked about and the way they are divided changed from the previous edition, the two cannot be compared as movements on the same yardstick. The 2025 report made analytical thinking and systems thinking separate items, and put AI together with big data as one item. Empathy and active listening was then in the section of skills that are core now but are not expected to grow much by 2030 (lower right).
+
+<details><summary>Sources</summary>
 
 <!--REF:Surveys of work and skills-->
 
-Sources: World Economic Forum (2025) [*The Future of Jobs Report 2025*](https://www.weforum.org/publications/the-future-of-jobs-report-2025/) (full text checked against [the report PDF](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf); shares of core skills in 2025, Figure 3.3, p.35; text on core skills in 2030, p.40; Figure 3.6, p.41; skill clusters, Table A2, p.101).
+Sources: World Economic Forum (2026) [*Future of Jobs Report 2027*](https://www.weforum.org/publications/the-future-of-jobs-report-2027/) (December 2026; full text checked against [the report PDF](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf); the five areas and the description of "Human-centric skills", Box 3.1, p.34; the 34 skills and core skills in 2027, p.36, Figure 3.3, p.37; the question on whether use will increase or decrease, p.43; the text on core skills in 2032 and Figure 3.13, p.53; the first time the job-transition pathways were built into the main body, p.64; narrowing the gap in 32, 31 and 29 of the 138 pathways, and motivation and self-awareness, p.76; Figure 4.10 and the note leaving active listening and empathy out of the figure, p.78). World Economic Forum (2025) [*The Future of Jobs Report 2025*](https://www.weforum.org/publications/the-future-of-jobs-report-2025/) (full text checked against [the report PDF](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf); the text on core skills in 2030 and the section of empathy and active listening, p.40; Figure 3.6, p.41).
 
 </details>
 
-Of the rest, pjdhiro sees that this view can also be used for leadership and social influence in the cluster of working with others, and for talent management in the management cluster.
+</details>
+
+Of the rest, pjdhiro sees that this view can also be used for leadership and social influence, and for talent management.
 
 pjdhiro also sees, though, that it is not needed in every kind of work. There are businesses that make a profit even when one moves without thinking, on bare desire for control, and there are areas that go well without knowing this view. This view comes alive when the situation that one's way of doing things presupposes and the situation in front of one are out of line. As in the table of the Part 1 chapter "[What has management studies seen as the driving source?](#ldd-management)", every idea has situations where it works. pjdhiro sees that in work that delivers fixed things to fixed customers, the current way tends to work as it is, while in work where the other side is broad and what they want is hard to read, misalignment tends to happen.
 
@@ -3285,9 +3561,13 @@ Laloux studied 12 pioneer organizations and named three breakthroughs from them.
 
 The certainty of this discussion has limits. Laloux himself writes that whether Teal organizations bring a leap in results cannot be shown statistically, that one can only rely on anecdotal evidence, and that a sample of 12 organizations cannot support broad conclusions. He also writes that they have been able to show results equal to or better than traditional organizations. A 2019 literature review that gathered research on Teal organizations also writes that the subject lacks reviews, scientific studies and in-depth empirical research.
 
+<details><summary>Sources</summary>
+
 <!--REF:Organization theory-->
 
 Sources: Laloux, F. (2014) *Reinventing Organizations* (Japanese translation 『ティール組織』, Eiji Press, 2018). On his own site's [distribution page](https://www.reinventingorganizations.com/pay-what-feels-right.html), the author distributes the book in a form where the reader decides after reading how much to pay (full text checked; read in a Wayback record of the author's electronic edition created on 31 January 2014. Because the author asks that copies not be passed on and that the distribution page be introduced instead, no link to a copy is given. Pages are those of that edition: later stages are not better but more complex, every stage has situations it fits, pp.37–38; includes and transcends the earlier stages, p.38; the center of gravity of structures and practices, pp.40–41; the stage of the leaders, p.41; gaining distance from the ego, from fear and scarcity / from trust and abundance, pp.43–44; the three breakthroughs, p.56; anecdotal evidence and the 12 organizations, pp.287, 290) / Laloux, F. (2015) "[The future of management is teal](https://www.strategy-business.com/article/00344)", *strategy+business*, 6 July 2015 (the version of the article that appeared in the magazine's Autumn 2015 issue; full text checked on the article page; the five colors, and that the colors are borrowed from Wilber) / Wyrzykowska, B. (2019) "Teal Organizations: Literature Review and Future Research Directions", *Central European Management Journal* 27(4), 124–141 ([DOI 10.7206/cemj.2658-0845.12](https://doi.org/10.7206/cemj.2658-0845.12). The DOI's destination does not open now; full text checked in [a Wayback record (originally the publisher's PDF, CC BY)](https://web.archive.org/web/20250724075025/https://journals.kozminski.edu.pl/system/files/Wyrzykowska.pdf); empirical research is scarce, pp.124, 134).
+
+</details>
 
 </details>
 
@@ -3313,7 +3593,7 @@ pjdhiro sees practice as removing bugs from the system of the mind.
 
 <strong>pjdhiro's view (translated by Claude):</strong>Removing bugs from the system of the mind. There are two. The first is knowing how the system works. Concretely, dividing objects finely through *shikan*, and gaining psychological knowledge. Through that, knowing what is happening. The second is loosening defense, accepting weakness and badness, and processing emotions.
 
-The first is the side of knowing the mechanisms of one's own mind and what happens within it. With *shikan*, one watches the inside of oneself finely, as if pointing at it with the mind. What kind of work *shikan* is was seen, with pjdhiro's analogy, in the chapter "[Isn't Love like gravity?](#ldd-shikan)". Psychological knowledge is what was seen in Part 4, "[How does the mind feel trust and reassurance?](#ldd-part4-premise)", as the unconscious and the mechanisms of defense.
+The first is the side of knowing the mechanisms of one's own mind and what happens within it. With *shikan*, one watches the inside of oneself finely, as if pointing at it with the mind. What kind of work *shikan* is, together with pjdhiro's analogy, is gathered on the standalone page "[What is *shikan*?](shikan.html#sk-pjdhiro)" (in Japanese). Psychological knowledge is what was seen in Part 4, "[How does the mind feel trust and reassurance?](#ldd-part4-premise)", as the unconscious and the mechanisms of defense.
 
 Of the mind's mechanisms, pjdhiro has summed up the mechanism for processing emotions as a flow of input, processing and output, on the page "[Emotion processing](https://uminomae.github.io/pjdhiro/emotional-processing/)" (in Japanese) on pjdhiro's own site.
 
@@ -3334,7 +3614,7 @@ The two things that pjdhiro named, in the chapter "In what situations does the m
 
 The chapter "[The answer of the second half](#ldd-debug)" looked at pjdhiro's view of continuing to debug oneself. This chapter is the place to look at how to do that debugging.
 
-🚧 Under construction: how to do *shikan* will be written.
+🚧 Under construction: how to do *shikan* will be written on the standalone page "[What is *shikan*?](shikan.html#sk-pjdhiro)" (in Japanese).
 
 <details><summary>Sources</summary>
 
@@ -3361,7 +3641,7 @@ Sources: D. M. Wegner, D. J. Schneider, S. R. Carter III, T. L. White (1987) "Pa
 - <span id="term-four">**The four explorations**</span>: "What Is Creation", "What Is Consciousness", "Kesson-Driven Thinking", and the reader "Isn't Love like gravity?". pjdhiro's explorations of this year that this page calls on as parts ([first appearance](#ldd-four)).
 - <span id="term-well">**Gravity well**</span>: a picture of a gravitational field drawn as a mortar-shaped hollow around a mass (the depth of the gravitational potential). In the picture, the center does not move, looks as if nothing is there, and cannot be seen from oneself. For more, see [What is a gravity well?](gravity-well.html) (in Japanese) ([first appearance](#ldd-well)).
 - <span id="term-five">**Field → wave → edge → vortex → bundle**</span>: the five stages of creation set out in "What Is Creation". A field appears, waves rise, different things meet at an edge, bind as a vortex, and become a new form as a bundle ([first appearance](#ldd-vortex)).
-- <span id="term-field">**Field**</span>: what spreads beneath, where a vortex swirls. Both the field of the five stages of creation and the field of physics are called by the same word ([first appearance](#ldd-field)).
+- <span id="term-field">**Field**</span>: what spreads beneath, where a vortex swirls. Both the field of the five stages of creation and the field of physics are called by the same word. This is not to say they are the same thing, but to borrow a similar shape from the field of physics and look through it ([first appearance](#ldd-field)).
 - <span id="term-vortex">**Vortices between the waves**</span>: the image that what can be cut out with words and symbols is the world of the size people have been able to perceive, the vortices seen between the waves of the sea. Vortices are continuous with waves, and waves with the sea ([first appearance](#ldd-field)).
 - <span id="term-signals">**Signals of survival and trust**</span>: the two directions in which people cut out the world, set out by "What Is Consciousness": whether they can stay alive (survival), and whether they can stay connected (trust) ([first appearance](#ldd-signals)).
 - <span id="term-kesson">**Kesson**</span>: a word of "Kesson-Driven Thinking" (lack, deficit). It is not fixed in one sentence; pjdhiro's ways of putting it (an intuition that has a value on the imaginary axis and is 0 in cognition; something defined as zero on the real axis that had meaning on the imaginary axis; feeling a sense of something being off or of lack; and others) are lined up as aspects of kesson. It is also something noticed through error against prediction ([first appearance](#ldd-kesson)).
@@ -3372,6 +3652,8 @@ Sources: D. M. Wegner, D. J. Schneider, S. R. Carter III, T. L. White (1987) "Pa
 
 <a id="ldd-compare"></a>Where does this reader's way of seeing look close to other people's theories, and where does it look different?
 
+🚧 Under construction: this chapter is still trying out how to line this reader up with other people's theories. The table, and the two summaries below it, will change. Other theories will be added to the table after their original sources are checked.
+
 In the main text, several chapters have set it beside other people's theories. Here they are gathered into one table. The content is in each chapter.
 
 <div class="tablefit cols-3">
@@ -3380,7 +3662,7 @@ In the main text, several chapters have set it beside other people's theories. H
 |---|---|---|
 | The ideas of management studies ([What has management studies seen as the driving source?](#ldd-management), [What does Love-Driven Development see as the driving source?](#ldd-what)) | Every idea is seen as the right answer in the situations where it works | It looks one step further for why goals, motivation and visions arise |
 | Freud's reply to Einstein ([What is what I want to call Love not?](#ldd-love-not)) | He writes that the love drive that seeks to make a particular other one's own borrows, mixed in, the drive that seeks to dominate | Freud writes of the two as separate drives. pjdhiro guesses that things like the desire for power and the desire to dominate are also one aspect of Love |
-| Peirce's "evolutionary love" ([Isn't it like Peirce's agapasm?](#ldd-agapasm)) | It does not grow through intention or effort alone. Things are drawn before they take form. It embraces even what is opposed, as one aspect | Peirce's love has a good destination. pjdhiro asks, "Might there be no good and bad, no rationality?" Peirce argued it as a cosmology; this reader starts from pjdhiro's experience |
+| Peirce's "evolutionary love" ([How did others write about the same thing?](#ldd-agapasm)) | It does not grow through intention or effort alone. Things are drawn before they take form. It embraces even what is opposed, as one aspect | Peirce's love has a good destination. pjdhiro asks, "Might there be no good and bad, no rationality?" Peirce argued it as a cosmology; this reader starts from pjdhiro's experience |
 | Wilber's integral theory (the fold in [What does development point to?](#ldd-wilber)) | Before one notices, the previous moment is already given. The inside and outside of one person and of a group unfold at the same time | Wilber divides Eros and Agape under two names and gives Eros a direction. pjdhiro treats both, left vague, as what I want to call Love |
 | Four streams of philosophy ([Seen from philosophy](#ldd-philosophy)) | Within the chapter, for each stream, where it looks close and where it looks different are lined up | (within the chapter) |
 | The discussion of Teal organizations ([What is this view good for, and in what situations is it useful?](#ldd-use)) | It sees that every stage has situations it fits well | Not yet lined up |
@@ -3392,8 +3674,6 @@ Looking across the table, the places where it looks different gather, for now, i
 One is that it sees the yardsticks of good and bad as perhaps not applying to what I want to call Love. Freud divides drives into two (while warning against applying them too hastily to good and evil, and writing that both are indispensable), Wilber divides it under two names, and Peirce gives love a good destination. This reader does not divide it there, and leaves it under one name. This view is placed, as a question, in the chapter "[What is still not known](#ldd-open)".
 
 The other is that, although it is a way of seeing projects, it does not take the form of a procedure. What this reader writes about is the structure and process of phenomena, and pjdhiro says that Love-Driven Development is "both the analysis of phenomena and dealing with them" ([What does development point to?](#ldd-development)).
-
-🚧 Under construction: this chapter will be added to. Other theories will be added to the table after their original sources are checked.
 
 ## How I came to this question — background and history
 
@@ -3427,9 +3707,13 @@ While looking for the driving source, pjdhiro was seeing phenomena in which peop
 
 In that work, pjdhiro met what is not two (non-duality), and the yardsticks of good and bad gradually came off. <a id="ldd-shingyo"></a>The clue was the Heart Sutra. With "不生不滅 不垢不浄 不増不減" (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing), the Heart Sutra negates one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing. It can be read as the form of ceasing to stand on either of the two that were divided.
 
+<details><summary>Sources</summary>
+
 <!--REF:Eastern thought-->
 
 Sources: *Prajñāpāramitā Heart Sutra*, Xuanzang's translation (Taishō vol. 8 No.251, p.848c, "不生不滅，不垢不淨，不增不減"; full text checked against [the CBETA electronic text](https://cbetaonline.dila.edu.tw/zh/T0251_001)).
+
+</details>
 
 The hypothesis "Might there be no good and bad, no rationality?" in the chapter "[What is still not known](#ldd-open)" came out of this history.
 
@@ -3495,6 +3779,7 @@ Sources: [Brown et al. (2020)](https://arxiv.org/abs/2005.14165) "Language Model
 ### Readers opened from this reader
 
 - [Psychology that influenced pjdhiro](influences-psychology.html) (in Japanese): lines up the theories of psychology that have influenced pjdhiro (psychoanalysis and developmental psychology), with the scholars' names and pjdhiro's impressions.
+- [Management studies that influenced pjdhiro](influences-management.html) (in Japanese): lines up the books of management studies that have influenced pjdhiro (strategy, finance, marketing, project management, innovation, organization), with the editions read and pjdhiro's impressions (under construction).
 - [What is a gravity well?](gravity-well.html) (in Japanese): an explanation of the picture this page uses as an analogy.
 - [Breadth-of-perspective screener](stages-screener.html) (in Japanese): a tool for trying out the work of dividing oneself yourself.
 - [How far do the ideas of management studies work?](management-drivers.html) (in Japanese): looks at each way of thinking in the Part 1 table, by the situations where it works well and the misreadings likely when it is spread as the right answer.
@@ -3503,7 +3788,7 @@ Sources: [Brown et al. (2020)](https://arxiv.org/abs/2005.14165) "Language Model
 - [The multiplication of rotation](rotation-multiplication.html) (in Japanese): prerequisite knowledge on the imaginary axis and the multiplication of rotation.
 - [What are psychological defense mechanisms?](defense-mechanisms.html) (in Japanese): looks at the mind's moves to protect itself, by what it protects against and how.
 - [What is personality?](personality.html) (in Japanese): what psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified).
-- [What are stages of mental development?](developmental-stages.html) (in Japanese): the stages of adult development, and what looks threatening at each stage and how one protects oneself.
+- [What are developmental stages?](developmental-stages.html) (in Japanese): the stages of adult development, and what looks threatening at each stage and how one protects oneself.
 - [What is anshin?](anshin.html) (in Japanese): follows the word *anshin* (reassurance) in the order of its history.
 - [Peirce's creative love, and abduction](peirce-love-abduction.html) (in Japanese): looks at the main points of Peirce's "evolutionary love" and abduction, and places pjdhiro's view that what I want to call Love resembles Peirce's agapism.
 - [How has Love been spoken of?](love-history.html) (in Japanese): lines up who called what Love, and when, from the full text of the original sources.
