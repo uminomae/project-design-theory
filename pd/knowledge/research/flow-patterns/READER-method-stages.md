@@ -32,31 +32,9 @@
 
 <!--OPEN-->
 
-プロジェクトの進め方を説明する手法は、たくさんあります。ここでは段階をまだ持ち込まず、手法の論文が、どんな場に向けて何を利点と限りとしたかを、手法ごとに一行で見ます。論文が書いた合う場と条件・利点・限りは、頁を添えて、独立ページ「[プロジェクトの手法は、どんな場に合うと書かれてきたか](method-conditions.html)」に一件ずつ置いています。手法の名をクリックすると、その一件が小窓で開きます。三つの括り（計画を先に立てる・くり返して少しずつ作る・環境に合わせて選ぶ）は、並べるためにこのページが置いた括りで、論文の分け方ではありません。
+プロジェクトの進め方を説明する手法は、たくさんあります。ここでは段階をまだ持ち込まず、手法の論文が、どんな場に向けて何を利点と限りとしたかを、手法ごとに一行で見ます。一行は、独立ページ「[プロジェクトの手法は、どんな場に合うと書かれてきたか](method-conditions.html)」の一件の頭の要約です。論文が書いた合う場と条件・利点・限りと、その頁と出典は、その一件にあります。手法の名と、このあとの章で下線の付いた語をクリックすると、独立ページの一件か一行が小窓で開きます。括りは、独立ページが探しやすくするために置いたもので、論文の分け方ではありません。
 
-### 計画を先に立てる
-
-- **<a href="method-conditions.html#md-cpm" data-peek-remote>CPM（ケリーとウォーカー、1959 年）</a>**：作業をはっきり決まった順で行うものと見て、計画と日程を分け、計画から外れたときだけ経営が動けばよい、とします。
-- **<a href="method-conditions.html#md-royce" data-peek-remote>ロイス（1970 年）</a>**：ウォーターフォールの元と言われる論文ですが、段を順に並べるだけの形は危うく、失敗を招く、と書き、二度作ることを含む五つの手立てを足しました。
-
-### くり返して少しずつ作る
-
-- **<a href="method-conditions.html#md-iid" data-peek-remote>反復と増分の歴史（ラーマンとバシリ、2003 年）</a>**：くり返して少しずつ作るやり方の根を 1930 年代にたどり、ロイスを一回きりで作る手本と読むのは誤りだ、と書きます。
-- **<a href="method-conditions.html#md-agile" data-peek-remote>アジャイルの実証の総説（ディベーとディングソイル、2008 年）</a>**：アジャイルの手法は大きな案件より小さなチームに向く、と書き、証拠の強さはとても低い、と断ります。
-- **<a href="method-conditions.html#md-scrum" data-peek-remote>スクラムのチームの効き目（フェルヴァイスとルッソ、2023 年）</a>**：効き目は、応える速さ・関係者への関心・続く改善・チームの自律・経営の支えの五つで決まる、というモデルを立てました。
-
-### 環境に合わせて選ぶ
-
-- **<a href="method-conditions.html#md-homeground" data-peek-remote>合う場（ベーム、2002 年）</a>**：どの進め方にも、そのプロジェクトの性質に合う「本拠地」があるとし、性質が混じる案件には両方を組み合わせる進め方を勧めます。
-- **<a href="method-conditions.html#md-cynefin" data-peek-remote>カネヴィン（カーツとスノーデン、2003 年）</a>**：状況を因果の分かり方で分け、領域ごとに合う動き方を書きます。どの領域も、ほかより望ましくはない、と書きます。
-- **<a href="method-conditions.html#md-wicked" data-peek-remote>厄介な問題（リッテルとウェバー、1973 年）</a>**：社会や公共の計画の問題には、決定版の定式化も止めどころも無い、と書きます。
-- **<a href="method-conditions.html#md-hybrid" data-peek-remote>組み合わせの実態（クリュンダーたち、2019 年）</a>**：回答の 76.8% が組み合わせたやり方を使っていて、まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、と書きます（効果の大きさは小さい、と断ります）。
-
-<details><summary>出典</summary>
-
-出典：[Kelley and Walker (1959)](https://doi.org/10.1145/1460299.1460318)「Critical-path planning and scheduling」*Proceedings of the Eastern Joint IRE-AIEE-ACM Computer Conference*, pp.160–173（[ACM Digital Library の誌面の写し](https://web.archive.org/web/20240817013427/https://dl.acm.org/doi/pdf/10.1145/1460299.1460318)の本文で確認。pp.160–163）／Royce (1970)「Managing the development of large software systems」*Proceedings, IEEE WESCON*（1987 年の ICSE '87 の再録、pp.328–338 の[ACM Digital Library の誌面の写し](https://web.archive.org/web/20250531211246/https://dl.acm.org/doi/pdf/10.5555/41765.41801)の本文で確認。頁は再録の頁。pp.328–335）／[Larman and Basili (2003)](https://doi.org/10.1109/MC.2003.1204375)「Iterative and incremental development: A brief history」*Computer* 36(6), pp.47–56（[著者のサイトの写し](https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf)の本文で確認。頁は写しに刷られた頁）／[Dybå and Dingsøyr (2008)](https://doi.org/10.1016/j.infsof.2008.01.006)「Empirical studies of agile software development: A systematic review」*Information and Software Technology* 50(9–10), pp.833–859（[NTNU に置かれた写し](https://ntnu.no/wiki/download/attachments/78978214/TorgeirDings%C3%B8yr_EmpiricalStudiesOfAgileSoftwareDevelopment.pdf?api=v2)の本文で確認。pp.850, 853）／[Verwijs and Russo (2023)](https://doi.org/10.1145/3571849)「A theory of Scrum team effectiveness」*ACM Transactions on Software Engineering and Methodology* 32(3), 74（[オールボー大学の機関リポジトリの写し](https://vbn.aau.dk/ws/portalfiles/portal/766875248/3571849.pdf)の本文で確認）／[Boehm (2002)](https://doi.org/10.1109/2.976920)「Get ready for agile methods, with care」*Computer* 35(1), pp.64–69（[著者の所属した研究所の置き場の写し](https://web.archive.org/web/20130418025502/http://sunset.usc.edu:80/events/2002/arr/Get%20Ready%20for%20Agiel%20Methods,%20with%20Care.pdf)の本文で確認。頁は誌面の頁。pp.64, 68–69）／[Kurtz and Snowden (2003)](https://doi.org/10.1147/sj.423.0462)「The new dynamics of strategy: Sense-making in a complex and complicated world」*IBM Systems Journal* 42(3), pp.462–483（[大学のサイトに置かれた誌面の写し](https://vdc.edu.au/wp-content/uploads/2018/02/Sense-making-in-a-complex-and-complicated-world.pdf)の本文で確認。pp.468–469）／[Rittel and Webber (1973)](https://doi.org/10.1007/BF01405730)「Dilemmas in a general theory of planning」*Policy Sciences* 4(2), pp.155–169（[米国環境保護庁のアーカイブの写し](https://archive.epa.gov/reg3esd1/data/web/pdf/rittel%2Bwebber%2Bdilemmas%2Bgeneral_theory_of_planning.pdf)の本文で確認。pp.161–166）／[Klünder ほか (2019)](https://doi.org/10.1109/ICSE-SEIP.2019.00036)「Catching up with method and process practice: An industry-informed baseline for researchers」*ICSE-SEIP 2019*, pp.255–264（[arXiv の著者版](https://arxiv.org/pdf/2101.12383)の本文で確認）
-
-</details>
+<!--METHOD-LINES:cpm,royce,iid,agile,scrum,homeground,cynefin,wicked,hybrid-->
 
 ## 合う場には、人の条件が入っている
 
@@ -64,24 +42,17 @@
 
 並べた論文を、手法が何を前提にしているかで並べ直すと、二つのことが見えてきます。
 
-一つ目は、論文どうしが、進め方を一つの軸の両端に分けることを退けていることです。ベームは、計画の量を一本の帯に置いて、組み合わせを勧めました。カーツとスノーデンは、どの状況の領域も、望ましさで上下しないと書きました。クリュンダーたちは、多くの回答者が組み合わせたやり方を使っていると報告しています。だから、進め方は予測型か適応型かのどちらかを選ぶものでなく、部品ごとに組むもの、と読めます。
+一つ目は、論文どうしが、進め方を一つの軸の両端に分けることを退けていることです。ベームは、計画の量を<a href="method-conditions.html#md-homeground-terms" data-peek-remote>一本の帯</a>に置き、性質が混じる案件には<a href="method-conditions.html#md-homeground-mix" data-peek-remote>組み合わせ</a>を勧めました。カーツとスノーデンは、どの状況の領域にも<a href="method-conditions.html#md-cynefin-none" data-peek-remote>望ましさの上下を置きません</a>。クリュンダーたちは、<a href="method-conditions.html#md-hybrid-klunder" data-peek-remote>組み合わせたやり方を使う回答</a>が多いことを報告しています。だから、進め方は予測型か適応型かのどちらかを選ぶものでなく、部品ごとに組むもの、と読めます。
 
 二つ目は、手法の適用の条件を書いた論文では、外の環境と並んで、人の条件も入っていることです。
 
-- ベームの表の一行目は開発者の行で、アジャイルの合う場は「すばやく動け、よく知っていて、同じ場所にいて、協働する」人、計画駆動の合う場は「計画に向かい、十分な腕があり、外の知識に届く」人です（2002 年、p.68）。ベームは、アジャイルの手法はどれも優れた人がいることを重く見る、というコンスタンティンの評を引き、優れた人がいなければ、委員会で設計したような混乱になりやすい、と書いています（p.65）。続けて、経験のある人と若手を交ぜて成功した案件は、アジャイルにも計画駆動にも多い、とも書いています（p.65）。
-- XP は経験のあるチームで最もよく働く、という主張がありました（ディベーとディングソイル、2008 年、p.850）。
-- アジャイルの効き目は、統制の型との組み方で変わりました。要求の変化が大きいとき、XP を使うことと品質との結びつきが最も弱かったのは、開発者が一人ひとり自分で目標を立てて自分を律する形と組んだときでした。裁量は、チーム全体に与え、チームとして達成する目標と組むときに、最も生きました（マルーピングたち、2009 年、p.393。一つの組織で、XP を使うことと品質の結びつきを測った調べ）。
-- カーツとスノーデンは、どの領域にあるかがはっきりしない状況では、人が自分の好む動き方にもとづいて解釈を争う、と書きます（2003 年、pp.469–470）。同じ環境でも、誰が読むかで、選ばれる手法が変わりうるということです。
+- ベームの合う場の表は、一行目に<a href="method-conditions.html#md-homeground-dev" data-peek-remote>開発者の行</a>を置いています。<a href="method-conditions.html#md-homeground-premium" data-peek-remote>優れた人がいないとき</a>の危うさと、<a href="method-conditions.html#md-homeground-pair" data-peek-remote>経験のある人と若手を交ぜた案件</a>にも触れています。
+- XP では、<a href="method-conditions.html#md-xp-exp" data-peek-remote>経験のあるチーム</a>かどうかと、<a href="method-conditions.html#md-xp-control" data-peek-remote>裁量を誰に与えるか</a>が、効き目の条件に入っています。
+- カネヴィンでは、<a href="method-conditions.html#md-cynefin-disorder" data-peek-remote>どの領域かがはっきりしない場</a>の読み方に、人の好む動き方が入ります。同じ環境でも、誰が読むかで、選ばれる手法が変わりうるということです。
 
-人の条件の書き方は、論文ごとに違います。ベームは、開発者と顧客の条件を表の行に並べました。ディベーとディングソイルは、人と社会の要因を調べた研究を、一つの節にまとめています（2008 年、§4.5）。それでも、人がものごとをどう意味づけるかの違いまでは、細かくは書いていません。ここに、別の分野の記述を当てる余地があります。
+人の条件の書き方は、論文ごとに違います。ベームは、開発者と顧客の条件を<a href="method-conditions.html#md-homeground-terms" data-peek-remote>表の行</a>に並べました。ディベーとディングソイルは、<a href="method-conditions.html#md-agile-hsf" data-peek-remote>人と社会の要因を調べた研究</a>を、一つの節にまとめています。それでも、人がものごとをどう意味づけるかの違いまでは、どの論文も細かくは書いていません。ここに、別の分野の記述を当てる余地があります。
 
-手法の原典は、何を防ぐために作ったかも書いています。CPM は、調整の混乱と抜けを防ぐ七つの利点を挙げました（ケリーとウォーカー、1959 年、p.162）。ロイスは、終わりの試験で初めて時間や容量を確かめ、そこで作り直しになることを防ごうとしました（p.329）。手法を、作った人が防ぎたいものの形として読むと、手法を選ぶことは、どのおそれに備えるかを選ぶことにも見えてきます。この読みは、このページのものです。
-
-<details><summary>出典</summary>
-
-出典：[Maruping, Venkatesh and Agarwal (2009)](https://doi.org/10.1287/isre.1090.0238)「A control theory perspective on agile methodology use and changing user requirements」*Information Systems Research* 20(3), pp.377–399（[第一著者のサイトの誌面の写し](https://lmaruping.com/wp-content/uploads/2017/03/Maruping-Venkatesh-Agarwal-2009.pdf)の本文で確認。p.393）／ほかは前の章の出典と同じ（[Boehm (2002)](https://doi.org/10.1109/2.976920) pp.65, 68・[Dybå and Dingsøyr (2008)](https://doi.org/10.1016/j.infsof.2008.01.006) p.850・§4.5・[Kurtz and Snowden (2003)](https://doi.org/10.1147/sj.423.0462) pp.469–470・[Kelley and Walker (1959)](https://doi.org/10.1145/1460299.1460318) p.162・Royce (1970) の[再録の写し](https://web.archive.org/web/20250531211246/https://dl.acm.org/doi/pdf/10.5555/41765.41801) p.329）
-
-</details>
+手法の原典は、何を防ぐために作ったかも書いています。CPM は<a href="method-conditions.html#md-cpm-seven" data-peek-remote>調整の混乱と抜け</a>を、ロイスは<a href="method-conditions.html#md-royce-test" data-peek-remote>終わりの試験で初めて分かる作り直し</a>を、防ごうとしました。手法を、作った人が防ぎたいものの形として読むと、手法を選ぶことは、どのおそれに備えるかを選ぶことにも見えてきます。この読みは、このページのものです。
 
 ## 手法が前提にした人の像は、発達段階の記述に重なって見える
 
@@ -93,12 +64,12 @@
 
 - **計画を先に立てる手法**が前提にした人の像は、前もって書き出された順番に沿って動き、文書の決まりを守り、外れたときに統制する人です。これは、順応の段階の「規則を取り込み、問わずに従う」「はっきりした指示と導きを好む」（pp.32, 34）、専門家の段階の「手順を完璧にしようとする」（pp.37–38）、達成者の段階の「行動を計画的に進め、見直し、新しい目標へ向き直れる」（p.42）に重なって見えます。
 - **くり返しの手法**が前提にした人の像は、短い周回ごとに変更を点検し、経験から学び、顧客と協働し、チームが自分で決め、周回ごとに振り返る人です。これは、達成者の「見直して向き直れる」（p.42）や、多元の段階の「未来は本当には知りえない」「関心が成果から過程と関係へ移る」（pp.57, 61）に重なって見えます。重なりは、うまく行く所だけでなく、つまずく所にも出ます。多元の記述には、全員の声を等しく扱おうとする集団で、誰も先に立って決めなくなることがある、とあります（p.59）。チームの自律を芯に置く手法が、多元の特徴の多い集まりで止まりうる所が、ここに見えます。
-- **環境に合わせて選ぶ考え方**が前提にした人の像は、どの型にも合う場と合わない場があると見て、統制できることの限りを知り、小さく試す人です。これは、戦略家の段階の「統制できることの限りを、ずっとよく知っている」「逆説と解けない問いを、状況の見積もりの一部として抱える」（pp.64, 71）に重なって見えます。
+- **環境に合わせて選ぶ・組み合わせる考え方**が前提にした人の像は、どの型にも合う場と合わない場があると見て、統制できることの限りを知り、小さく試す人です。これは、戦略家の段階の「統制できることの限りを、ずっとよく知っている」「逆説と解けない問いを、状況の見積もりの一部として抱える」（pp.64, 71）に重なって見えます。
 - **自己保護の段階**の記述（自分を、いましていることや、いましたいことで捉え、計画や長い先の目標では捉えない。p.27）を前提にした手法は、調べた論文には見当たりませんでした。
 
 この重なりは、手法が前提にした人の像と、段階の記述のあいだに見えるもので、「その段階の人にはその手法」という対応ではありません。手法の原典は段階を書いておらず、段階の原典は手法を書いていません。
 
-この重なりは、年代の順とは別のものです。計画を先に立てる工夫と、試して直す工夫は、早くから並行していました。くり返しの根は 1930 年代にあり、反復を勧めた報告は 1968 年にもあります（ラーマンとバシリ、2003 年、刷られた頁 2–3）。ロイスも、要の所を二度作ることと、客の関わりを勧めていました。環境に合わせて選ぶ側にも、1973 年のリッテルとウェバーがあります。後から出た手法ほど良い、とも読みません。カーツとスノーデンはどの領域も望ましさで上下しないと書き、ベームは手法ごとに合う場があると書いています。
+この重なりは、年代の順とは別のものです。計画を先に立てる工夫と、試して直す工夫は、早くから並行していました。くり返しの<a href="method-conditions.html#md-iid-root" data-peek-remote>根は 1930 年代</a>にあり、<a href="method-conditions.html#md-iid-1968" data-peek-remote>反復を勧めた 1968 年の報告</a>もあります。ロイスも、要の所を<a href="method-conditions.html#md-royce-twice" data-peek-remote>二度作ること</a>を勧めていました。環境に合わせて選ぶ側にも、1973 年の<a href="method-conditions.html#md-wicked" data-peek-remote>厄介な問題</a>の論文があります。後から出た手法ほど良い、とも読みません。カーツとスノーデンは<a href="method-conditions.html#md-cynefin-none" data-peek-remote>どの領域も望ましさで上下しない</a>と書き、ベームは<a href="method-conditions.html#md-homeground" data-peek-remote>手法ごとに合う場がある</a>と書いています。
 
 手法を作った人の段階と、手法を使う集まりの段階は別です。率いる人が自分の好む動き方で状況を読んで選んだ手法は、率いる人のおそれに答えていて、集まりのおそれには答えていないことがあります。
 
@@ -119,7 +90,7 @@
 
 <details><summary>出典</summary>
 
-出典：Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making*](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（prepublication version・著者のサイトに置かれていた版の写しで、本文で確認。pp.5, 7, 27, 32, 34, 37–38, 42, 57, 59, 61, 64, 71）／[Kelley and Walker (1959)](https://doi.org/10.1145/1460299.1460318)・[Larman and Basili (2003)](https://doi.org/10.1109/MC.2003.1204375)・[Boehm (2002)](https://doi.org/10.1109/2.976920)・[Kurtz and Snowden (2003)](https://doi.org/10.1147/sj.423.0462)・[Rittel and Webber (1973)](https://doi.org/10.1007/BF01405730)・Royce (1970) の[再録の写し](https://web.archive.org/web/20250531211246/https://dl.acm.org/doi/pdf/10.5555/41765.41801)（最初の章の出典と同じ）
+出典：Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making*](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（prepublication version・著者のサイトに置かれていた版の写しで、本文で確認。pp.5, 7, 27, 32, 34, 37–38, 42, 57, 59, 61, 64, 71）
 
 </details>
 
@@ -145,29 +116,29 @@
 
 <!--OPEN-->
 
-進め方を、六つの部品に分けます。区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りで、このページでは進め方の部品と呼びます。部品ごとに、まず手法の論文が言うことを置き、次に、段階ごとの組み方を表にします。表の根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述で、達成者の行の一部にはテリー・オファロン（2020 年）の記述も入れています。組み方の列は、同じ行の根拠から推した、このページの読みです。どの原典も、段階ごとの進め方を書いてはいません。表では、構成への気づきの段階の二つの現れ方（構成への気づき・自我への気づき）をまとめています。多元の行も、内に向かう現れ方と、多様な声に向かう現れ方をまとめています。
+進め方を、六つの部品に分けます。区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りで、このページでは進め方の部品と呼びます。部品ごとに、まず手法の論文のどこが関わるかを小窓のリンクで示し、次に、段階ごとの組み方を表にします。表の根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述で、達成者の行の一部にはテリー・オファロン（2020 年）の記述も入れています。組み方の列は、同じ行の根拠から推した、このページの読みです。どの原典も、段階ごとの進め方を書いてはいません。表では、構成への気づきの段階の二つの現れ方（構成への気づき・自我への気づき）をまとめています。多元の行も、内に向かう現れ方と、多様な声に向かう現れ方をまとめています。
 
 ### 区切りの長さ
 
-くり返しの手法は、短い時間枠で区切ることが多くあります。たとえばマーキュリー計画は、半日の時間枠で反復しました（ラーマンとバシリ、2003 年、刷られた頁 2）。ただ、反復の長さや、時間枠を使ったかは、手法ごとに違いました（同じ頁）。CPM は、ある作業が終わり、次の作業が始まる点を、作業の前後関係から決めます（ケリーとウォーカー、1959 年、p.161）。これは、日数で区切るのとは別の決め方です。表の根拠の列にある時間の幅は、人が自分の過去と先をどの幅で思い描くかの記述です。作業の区切りの日数を書いた研究ではありません。
+手法の論文は、区切りを違う物差しで決めてきました。くり返しの手法には、<a href="method-conditions.html#md-iid-root" data-peek-remote>半日ほどの時間枠で反復した例</a>があり、<a href="method-conditions.html#md-iid-varied" data-peek-remote>反復の長さや時間枠の使い方</a>は手法ごとに違いました。CPM は、区切りの点を、日数でなく<a href="method-conditions.html#md-cpm-terms" data-peek-remote>作業の前後関係</a>から決めます。表の根拠の列にある時間の幅は、人が自分の過去と先をどの幅で思い描くかの記述です。作業の区切りの日数を書いた研究ではありません。
 
 <!--WORD-TABLE:ms-kugiri-->
 
 ### 計画の置き方
 
-計画の量は、計画が足りずにやり直す危険と、計画に時間をかけて機会を逃す危険を比べて決めます（ベーム、2002 年、pp.67–68）。複雑な領域では、動く前に小さく試します（カーツとスノーデン、2003 年、p.469）。計画の置き方には、起きるかもしれないことへの備えも入ります。
+計画の量を何で決めるかは、ベームの<a href="method-conditions.html#md-homeground-amount" data-peek-remote>二つの危険の比べ方</a>にあります。カネヴィンは、<a href="method-conditions.html#md-cynefin-complex" data-peek-remote>複雑な領域</a>では、動く前に小さく試すとします。計画の置き方には、起きるかもしれないことへの備えも入ります。
 
 <!--WORD-TABLE:ms-keikaku-->
 
 ### 決まりの示し方
 
-因果が分かっている領域では、決まった手順が欠かせません（カーツとスノーデン、2003 年、p.468）。ロイスは、必要な文書をきちんと作らせることを、容赦なく求めるべきだとしました。それを、管理の第一の決まりとしています（1970 年、p.332）。
+決まりを強く示す側の論には、カネヴィンの<a href="method-conditions.html#md-cynefin-known" data-peek-remote>因果が分かっている領域</a>の手順と、ロイスの<a href="method-conditions.html#md-royce-terms" data-peek-remote>文書の決まり</a>があります。
 
 <!--WORD-TABLE:ms-kimari-->
 
 ### 決め方
 
-チームの自律は、スクラムの効き目を説明するモデルの五つの要因の一つです（フェルヴァイスとルッソ、2023 年）。混沌の領域では、まず素早く決めて動きます（カーツとスノーデン、2003 年、p.469）。
+決め方では、スクラムの効き目のモデルが<a href="method-conditions.html#md-scrum-model" data-peek-remote>チームの自律</a>を要因に挙げ、事例研究は、<a href="method-conditions.html#md-scrum-autonomy" data-peek-remote>個人の自律とチームの自律がぶつかる所</a>を書いています。カネヴィンの<a href="method-conditions.html#md-cynefin-complex" data-peek-remote>混沌の領域</a>では、決める速さが先に来ます。
 
 <!--WORD-TABLE:ms-kimekata-->
 
@@ -179,7 +150,7 @@
 
 ### 振り返り
 
-周回ごとに振り返って進みを確かめる例は多く（ラーマンとバシリ、2003 年）、続く改善は、スクラムの効き目を説明するモデルの五つの要因の一つです（フェルヴァイスとルッソ、2023 年）。
+振り返りでは、くり返しの歴史に、<a href="method-conditions.html#md-iid-feedback" data-peek-remote>反復ごとのフィードバックで次の反復を直した例</a>があり、スクラムの効き目のモデルは<a href="method-conditions.html#md-scrum-model" data-peek-remote>続く改善</a>を要因に挙げます。
 
 <!--WORD-TABLE:ms-furikaeri-->
 
@@ -187,7 +158,7 @@
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（表の根拠の列の頁と、p.88）／O'Fallon, T. (2020). [States and STAGES: Waking up developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf). *Integral Review* 16(1)（出版社の公開版の本文で確認。pp.29–30）／手法の論文：[Larman and Basili (2003)](https://doi.org/10.1109/MC.2003.1204375)・[Kelley and Walker (1959)](https://doi.org/10.1145/1460299.1460318)・[Boehm (2002)](https://doi.org/10.1109/2.976920)・[Kurtz and Snowden (2003)](https://doi.org/10.1147/sj.423.0462)・Royce (1970) の[再録の写し](https://web.archive.org/web/20250531211246/https://dl.acm.org/doi/pdf/10.5555/41765.41801)・[Verwijs and Russo (2023)](https://doi.org/10.1145/3571849)（最初の章の出典と同じ）
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（表の根拠の列の頁と、p.88）／O'Fallon, T. (2020). [States and STAGES: Waking up developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf). *Integral Review* 16(1)（出版社の公開版の本文で確認。pp.29–30）
 
 </details>
 
@@ -198,7 +169,7 @@
 表は段階ごとに並べましたが、集まりを一つの段階に決めて、その行を全部使うことはしません。部品は、その部品に効く面の様子で決めます。区切りの長さは先の時間の見え方で、決まりの示し方は決まりとの付き合い方で、不安への手当ては不安の出方で決めます。
 
 - **面ごとに様子が違うとき**：先の時間の見え方は達成者の記述に近いが、不安の出方は順応の記述に近い、という集まりなら、区切りと計画は達成者の行で、不安への手当ては順応の行で組みます。検査でも、一人の答えは少なくとも三つの段階に散らばります（クック＝グロイター、2013 年、p.5）。このページは、集まりについても、計画を立てる場面と、困り事を相談する場面を、別々に観察します。
-- **集まりの中で様子が離れているとき**：全体の区切りと決まりは多くの人に合わせ、手順や判断を任せる所は、その作業を経験した人に置きます。ベームが、ほぼ計画駆動の場でも変わりやすい要求だけを危険に応じて扱うことを勧めたように（2002 年、p.69）、部品の中でも、一部だけ別の組み方にしてよいはずです。
+- **集まりの中で様子が離れているとき**：全体の区切りと決まりは多くの人に合わせ、手順や判断を任せる所は、その作業を経験した人に置きます。ベームが、ほぼ計画駆動の場でも<a href="method-conditions.html#md-homeground-riskspec" data-peek-remote>一部の要求だけを危険に応じて扱う組み方</a>を挙げたように、部品の中でも、一部だけ別の組み方にしてよいはずです。
 - **環境の見立てと人の見立てが食い違うとき**：環境は探りが要る（要求が途中で変わる・因果があとから見える）のに、集まりは型と指示を好む、という場面があります。そのときは、枠（区切り・役割・決まり・決め方）は人に合わせ、中身（何を作るか・何を試すか）は環境に合わせる、という分け方を一つの案として置きます。順応の特徴の多い集まりなら、決まった周期と役割の中で、小さく試すことを手順として渡す形です。逆に、環境は安定しているのに、集まりに多元や戦略家の特徴が多いなら、中身は計画を先に立て、決まりと決め方には変えられる余地を残します。
 - **率いる人のおそれと、集まりのおそれ**：部品を選ぶ前に、その部品がどのおそれに答えているかを見ます。率いる人が自分の読み方で選んだ部品は、率いる人のおそれに答えていて、集まりのおそれには答えていないことがあります。
 
@@ -208,8 +179,8 @@
 
 このページの組み方は、人の見立てから部品を選ぶものです。どの管理手法を採るかを決めるときは、環境の見立てを先にし、その答えと、このページの答えを、前の章の食い違いの組み方で合わせます。環境の見立てで見る面は、論文で照らせた範囲から大まかに並べます。どれも「この面を見る」までで、「この面ならこの手法」という決まりではありません。
 
-- **要求の変化と統制の型**：アジャイルの効き目は、要求の変化の大きさと、統制の型の組み合わせで変わりました（マルーピングたち、2009 年、p.393）。
-- **手法の名前より、個々のやり方**：設計や試験など、どの工程でも同じ傾向（従来型寄り・アジャイル寄り・均衡のどれか）を示した回答は、556 件のうち約 15% でした（クールマンたち、2022 年、p.8）。
+- **要求の変化と統制の型**：XP の効き目は、<a href="method-conditions.html#md-xp-control" data-peek-remote>要求の変化の大きさと、裁量の与え方の組み合わせ</a>で変わりました。
+- **手法の名前より、個々のやり方**：<a href="method-conditions.html#md-hybrid-kuhrmann" data-peek-remote>全部の工程を一つのやり方で通す回答</a>は少数でした。
 - **生産の形と、人数が制約になるか**：生成 AI を入れた顧客対応の調べでは、1 時間に解決する件数が平均 15% 上がり、伸びは経験が浅く技能の低い人に大きく出ました（ブリニョルフソンたち、2025 年、p.889）。コンサルタントの実験では、AI の得意な範囲の課題では速く質も高くなり、範囲の外の課題では正答の割合が下がりました（デラクアたち、2026 年 a）。製品開発の一日の課題では、AI を使う一人が、AI を使わない二人組と同じ水準の質でした（デラクアたち、2026 年 b、p.1217）。一人の会社では、確認と判断が一人に集まることが限界になる、という概念の論文もあります（レトコチェリたち、2026 年）。
 
 生産の形を、製造業・IT のサービス・AI での一人の起業のような一つの札で決めるより、仕事が定型か例外が多いか、AI の得意な範囲の内か、確認と判断を誰が担うかを分けて見るほうが、人の見立てとつなぎやすそうです。顧客対応の調べでは、経験の浅い人に大きな伸びが見られました。コンサルタントの実験では、AI を使うと正答の割合が下がる課題もありました。そこで、どの仕事を誰が確かめるかも、ここでは設計の問いに加えます。
@@ -218,7 +189,7 @@
 
 <details><summary>出典</summary>
 
-出典：[Kuhrmann ほか (2022)](https://doi.org/10.1109/TSE.2021.3099532)「What makes agile software development agile?」*IEEE Transactions on Software Engineering* 48(9), pp.3523–3539（[共著者の大学の業績の頁の写し](https://www-di.inf.puc-rio.br/~kalinowski/publications/KuhrmannEtAl22.pdf)の本文で確認。p.8）／[Brynjolfsson, Li and Raymond (2025)](https://doi.org/10.1093/qje/qjae044)「Generative AI at work」*The Quarterly Journal of Economics* 140(2), pp.889–942（[MIT 経済学部のサイトの写し](https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf)の本文で確認。p.889）／[Dell'Acqua ほか (2026a)](https://doi.org/10.1287/orsc.2025.21838)「Navigating the jagged technological frontier」*Organization Science* 37(2), pp.403–423（[出版社の全文](https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838)の本文で確認。要旨と §4）／[Dell'Acqua ほか (2026b)](https://doi.org/10.1287/orsc.2025.20702)「The cybernetic teammate: A field experiment on generative AI and teamwork」*Organization Science* 37(4), pp.1217–1242（[共著者のサイトの写し](https://www.raffaellasadun.com/papers/dellacqua-et-al-2026-cybernetic-teammate.pdf)の本文で確認。p.1217）／[Retkoceri, Hossan and Wolfs (2026)](https://doi.org/10.3390/admsci16110538)「Reconceptualizing the business model canvas for the AI-augmented solo venture」*Administrative Sciences* 16(11), 538（[出版社の全文](https://www.mdpi.com/2076-3387/16/11/538)の本文で確認）／[Maruping ほか (2009)](https://doi.org/10.1287/isre.1090.0238)（二つ目の章の出典と同じ）
+出典：[Brynjolfsson, Li and Raymond (2025)](https://doi.org/10.1093/qje/qjae044)「Generative AI at work」*The Quarterly Journal of Economics* 140(2), pp.889–942（[MIT 経済学部のサイトの写し](https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf)の本文で確認。p.889）／[Dell'Acqua ほか (2026a)](https://doi.org/10.1287/orsc.2025.21838)「Navigating the jagged technological frontier」*Organization Science* 37(2), pp.403–423（[出版社の全文](https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838)の本文で確認。要旨と §4）／[Dell'Acqua ほか (2026b)](https://doi.org/10.1287/orsc.2025.20702)「The cybernetic teammate: A field experiment on generative AI and teamwork」*Organization Science* 37(4), pp.1217–1242（[共著者のサイトの写し](https://www.raffaellasadun.com/papers/dellacqua-et-al-2026-cybernetic-teammate.pdf)の本文で確認。p.1217）／[Retkoceri, Hossan and Wolfs (2026)](https://doi.org/10.3390/admsci16110538)「Reconceptualizing the business model canvas for the AI-augmented solo venture」*Administrative Sciences* 16(11), 538（[出版社の全文](https://www.mdpi.com/2076-3387/16/11/538)の本文で確認）
 
 </details>
 

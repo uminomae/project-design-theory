@@ -782,6 +782,7 @@ body.reader-flow .rmap-list li { margin: 0.2rem 0; }
 .mc-entry[hidden] { display: none; }
 .mc-name { margin: 0 0 .35em; font-size: 1.12em; }
 .mc-en { display: inline-block; font-size: .72em; font-weight: 400; color: var(--mute); }
+.mc-gist { margin: .2em 0 .5em; }
 .mc-origin, .mc-terms { margin: .3em 0 .6em; font-size: .93em; }
 .mc-label { display: inline-block; font-size: .78em; color: var(--mute); margin-right: .5em; }
 .mc-h { margin: .8em 0 .25em; font-size: .86em; font-weight: 500; color: var(--navy); }
@@ -794,3 +795,5 @@ body.reader-flow .rmap-list li { margin: 0.2rem 0; }
 .mc-group { margin: .7em 0 .2em; font-size: .78em; color: var(--mute); }
 .mc-src { font-size: .86em; }
 .peek .mc-group, .peek .mc-src { display: block; }
+/* 一行だけを小窓で呼んだとき（method-conditions.html#md-<id>-<k>）。写した li は ul の外に出るので印を消す */
+.peek__body > li { list-style: none; margin: .3em 0; }

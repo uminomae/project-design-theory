@@ -128,9 +128,10 @@
 <div class="mc-list-wrap" id="mc-entries">
 <article class="mc-entry" id="md-cpm" data-peek-title="CPM（クリティカルパス法）" data-year="1959" data-group="plan" data-kind="method">
 <h3 class="mc-name">CPM（クリティカルパス法） <span class="mc-en">Critical Path Method</span></h3>
+<p class="mc-gist">ケリーとウォーカー（1959 年）は、作業をはっきり決まった順で行うものと見て、計画と日程を分け、計画から外れたときだけ経営が動けばよい、とします。</p>
 <p class="mc-origin">原典：ケリーとウォーカー、1959 年（<a href="https://doi.org/10.1145/1460299.1460318">Kelley and Walker (1959)</a>）。デュポンで 1956 年の終わりに始めた調べから生まれた、と書きます（p.160）。</p>
 <p class="mc-h">原典の呼び名と分け方</p>
-<p class="mc-terms">計画（planning：何をどの順で）と日程（scheduling：いつ・いくらで）を分けます（p.161）。余裕の無い作業の列を critical path と呼びます（p.163）。</p>
+<p class="mc-terms" id="md-cpm-terms" data-peek-title="CPM（クリティカルパス法）（ケリーとウォーカー、1959 年）">計画（planning：何をどの順で）と日程（scheduling：いつ・いくらで）を分けます（p.161）。余裕の無い作業の列を critical path と呼びます（p.163）。作業を矢印で表し、矢印の集まる点を event と呼びます。ある作業が終わり、次の作業が始まる時点です（p.161）。</p>
 <p class="mc-h">原典が書く、合う場と条件</p>
 <ul class="mc-list">
 <li>大きな技術のプロジェクトで、多くの部門の活動を一つの目的へ合わせることを、経営の大きな問題として扱います。<span class="mc-page">（p.160）</span></li>
@@ -139,7 +140,7 @@
 <p class="mc-h">原典が書く利点</p>
 <ul class="mc-list">
 <li>計画から外れたときだけ経営が動けばよい、とします。<span class="mc-page">（p.160）</span></li>
-<li>調整の混乱と抜けを防ぐ七つの利点を挙げます。<span class="mc-page">（p.162）</span></li>
+<li id="md-cpm-seven" data-peek-title="CPM（クリティカルパス法）（ケリーとウォーカー、1959 年）">調整の混乱と抜けを防ぐ七つの利点を挙げます。<span class="mc-page">（p.162）</span></li>
 <li>作業ごとに普通の所要時間と詰めたときの所要時間・費用を置き、費用と工期の釣り合いを解きます。<span class="mc-page">（pp.164–166）</span></li>
 </ul>
 <p class="mc-h">原典が書く限り</p>
@@ -156,19 +157,20 @@
 
 <article class="mc-entry" id="md-royce" data-peek-title="大きなソフトウェアの開発の管理（ロイス）" data-year="1970" data-group="plan" data-kind="method">
 <h3 class="mc-name">大きなソフトウェアの開発の管理（ロイス）</h3>
+<p class="mc-gist">ロイス（1970 年）は、ウォーターフォールの元と言われる論文で、段を順に並べるだけの形は危うく、失敗を招く、と書き、二度作ることを含む五つの手立てを足しました。</p>
 <p class="mc-origin">原典：ロイス、1970 年（<a href="https://web.archive.org/web/20250531211246/https://dl.acm.org/doi/pdf/10.5555/41765.41801">Royce (1970)</a>）。ウォーターフォールの元と言われる論文ですが、本文にその語はありません。</p>
 <p class="mc-h">原典の呼び名と分け方</p>
-<p class="mc-terms">要件から運用まで段を並べる図を示し、そのうえで五つの手立てを足します（pp.329–335）。文書の求めを容赦なく守らせることを、管理の第一の決まりとします（p.332）。</p>
+<p class="mc-terms" id="md-royce-terms" data-peek-title="大きなソフトウェアの開発の管理（ロイス）（ロイス、1970 年）">要件から運用まで段を並べる図を示し、そのうえで五つの手立てを足します（pp.329–335）。文書の求めを容赦なく守らせることを、管理の第一の決まりとします（p.332）。</p>
 <p class="mc-h">原典が書く、合う場と条件</p>
 <ul class="mc-list">
 <li>分析とコードを書く二つの段だけで足りるのは、仕事が十分に小さく、作った人がそのまま使うときだ、と書きます。大きなシステムには段を足します。<span class="mc-page">（p.328）</span></li>
-<li>時間や記憶容量は、終わりの試験で初めて実際に確かめられ、満たせなければ要求か設計の作り直しになる、という場を前提に手立てを置きます。<span class="mc-page">（p.329）</span></li>
+<li id="md-royce-test" data-peek-title="大きなソフトウェアの開発の管理（ロイス）（ロイス、1970 年）">時間や記憶容量は、終わりの試験で初めて実際に確かめられ、満たせなければ要求か設計の作り直しになる、という場を前提に手立てを置きます。<span class="mc-page">（p.329）</span></li>
 </ul>
 <p class="mc-h">原典が書く利点</p>
 <ul class="mc-list">
 <li>段を隣とだけ行き来させれば、変更の範囲を扱える大きさに保ち、戻れる基準線を持てる、とします。<span class="mc-page">（p.328）</span></li>
 <li>五つの手立て：設計を先にする（p.331）・設計を文書にする（p.332）・二度作る（p.334）・試験を計画し管理する（p.335）・顧客を関わらせる（p.335）。<span class="mc-page">（pp.331–335）</span></li>
-<li>二度作るのは、新しく作るときに、設計や運用で要になる所を、小さな試作で先に確かめるためです。<span class="mc-page">（p.334）</span></li>
+<li id="md-royce-twice" data-peek-title="大きなソフトウェアの開発の管理（ロイス）（ロイス、1970 年）">二度作るのは、新しく作るときに、設計や運用で要になる所を、小さな試作で先に確かめるためです。<span class="mc-page">（p.334）</span></li>
 </ul>
 <p class="mc-h">原典が書く限り</p>
 <ul class="mc-list">
@@ -186,6 +188,7 @@
 
 <article class="mc-entry" id="md-ccpm" data-peek-title="クリティカルチェーン（CCPM）" data-year="2001" data-group="plan" data-kind="method">
 <h3 class="mc-name">クリティカルチェーン（CCPM） <span class="mc-en">Critical Chain Project Management</span></h3>
+<p class="mc-gist">提唱の論文は置かず、前提を点検した論文で示します。ヘロエレンとルース（2001 年）は、バッファで監視する道具としての価値は認めつつ、日程を組み直すほうが工期の見通しは良かった、と書きます。</p>
 <p class="mc-origin">提唱の論文は置かず、その前提を点検した論文で示します。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
@@ -209,19 +212,22 @@
 
 <article class="mc-entry" id="md-iid" data-peek-title="反復と増分の開発" data-year="2003" data-group="iterate" data-kind="method">
 <h3 class="mc-name">反復と増分の開発 <span class="mc-en">Iterative and incremental development</span></h3>
+<p class="mc-gist">ラーマンとバシリ（2003 年）は、くり返して少しずつ作るやり方の根を 1930 年代にたどり、ロイスを一回きりで作る手本と読むのは誤りだ、と書きます。</p>
 <p class="mc-origin">一人の提唱者の論文を持たないやり方として、歴史をたどった論文（ラーマンとバシリ、2003 年）で示します。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
-<li>根は 1930 年代のシューハートの周回にあり、1960 年代初めのマーキュリー計画は、半日ほどの時間枠の短い反復だった、と書きます。<span class="mc-page">（刷られた頁 2）</span></li>
-<li>反復の長さや、時間枠を使ったかは手法ごとに違い、先に仕様をかなり決めてから少しずつ作った例もある、と書きます。<span class="mc-page">（刷られた頁 2）</span></li>
+<li id="md-iid-root" data-peek-title="反復と増分の開発">根は 1930 年代のシューハートの周回にあり、1960 年代初めのマーキュリー計画は、半日ほどの時間枠の短い反復だった、と書きます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 2）</span></li>
+<li id="md-iid-1968" data-peek-title="反復と増分の開発">くり返しの開発をはっきり勧めた最も早い文書として、1968 年のランデルとズルヒャーの報告を挙げます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 3）</span></li>
+<li id="md-iid-varied" data-peek-title="反復と増分の開発">反復の長さや、時間枠を使ったかは手法ごとに違い、先に仕様をかなり決めてから少しずつ作った例もある、と書きます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 2）</span></li>
+<li id="md-iid-feedback" data-peek-title="反復と増分の開発">17 回の反復で基の仕組みを作った案件では、反復ごとに利用者と開発者の両方の目で分析し、そのフィードバックで次の反復の要求と設計を直した、という例を挙げます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 5）</span></li>
 </ul>
 <p class="mc-h">論文が書く利点</p>
 <ul class="mc-list">
-<li>各年代の第一人者に勧められ、多くの大きな案件で使われた、と書きます。<span class="mc-page">（刷られた頁 10）</span></li>
+<li>各年代の第一人者に勧められ、多くの大きな案件で使われた、と書きます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 10）</span></li>
 </ul>
 <p class="mc-h">論文が書く限り</p>
 <ul class="mc-list">
-<li>年代を追った代表例の並びで、比べた分析ではない、と断っています。<span class="mc-page">（刷られた頁 2）</span></li>
+<li>年代を追った代表例の並びで、比べた分析ではない、と断っています。<span class="mc-page">（ラーマンとバシリ、刷られた頁 2）</span></li>
 </ul>
 <p class="mc-h">その後の論文</p>
 <ul class="mc-list mc-studies">
@@ -235,10 +241,11 @@
 
 <article class="mc-entry" id="md-agile" data-peek-title="アジャイルの手法（総称）" data-year="2008" data-group="iterate" data-kind="method">
 <h3 class="mc-name">アジャイルの手法（総称） <span class="mc-en">Agile software development</span></h3>
+<p class="mc-gist">ディベーとディングソイル（2008 年）の総説は、アジャイルの手法は大きな案件より小さなチームに向く、と書き、証拠の強さはとても低い、と断ります。</p>
 <p class="mc-origin">いくつもの手法をまとめて呼ぶ名なので、一つの提唱の論文を置かず、アジャイルの手法を調べた論文で示します。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
-<li>アジャイルの手法は、大きな案件より小さなチームに向く、と先行の知見と合わせて書きます。<span class="mc-page">（ディベーとディングソイル、p.850）</span></li>
+<li id="md-agile-small" data-peek-title="アジャイルの手法（総称）">アジャイルの手法は、大きな案件より小さなチームに向く、と先行の知見と合わせて書きます。<span class="mc-page">（ディベーとディングソイル、p.850）</span></li>
 <li>XP（くり返しの手法の一つ）の入れやすさは、開発が組織のほかの働きとどれだけ絡み合っているかによる、と書きます。<span class="mc-page">（ディベーとディングソイル、p.850）</span></li>
 </ul>
 <p class="mc-h">論文が書く利点</p>
@@ -252,7 +259,7 @@
 </ul>
 <p class="mc-h">その後の論文</p>
 <ul class="mc-list mc-studies">
-<li><span class="mc-role">総説</span><a href="https://doi.org/10.1016/j.infsof.2008.01.006">Dybå and Dingsøyr (2008)</a><br>アジャイルの開発を調べた実証の研究を集めて読んだ総説です。上の条件・利点・限界は、この総説から取りました。</li>
+<li><span class="mc-role">総説</span><a href="https://doi.org/10.1016/j.infsof.2008.01.006">Dybå and Dingsøyr (2008)</a><br>アジャイルの開発を調べた実証の研究を集めて読んだ総説です。上の条件・利点・限界は、この総説から取りました。<br><span id="md-agile-hsf" data-peek-title="アジャイルの手法（総称）">人と社会の要因（組織の文化・協働の仕方・チームの特徴）を調べた研究を、一つの節にまとめています。<span class="mc-page">（ディベーとディングソイル、§4.5、pp.844–846）</span></span></li>
 <li><span class="mc-role">調査</span><a href="https://doi.org/10.1109/TSE.2021.3099532">Kuhrmann ほか (2022)</a><br>感じられるアジャイルさは、使っている手法の名前より、個々の実践の選び方と強く関わる、と書きます。<span class="mc-page">（p.8）</span><br>どの手法・実践も、案件が従来型かアジャイルかを決めない。どれも両方の側で見られる、と書きます。<span class="mc-page">（p.10）</span><br>アジャイルさは見る人しだいの主観的なもので、協働の組み立て方という文化の話として見るべきだ、と書きます。<span class="mc-page">（p.14）</span></li>
 </ul>
 <p class="mc-group">このページの括り：くり返して少しずつ作る・手法</p>
@@ -263,11 +270,12 @@
 
 <article class="mc-entry" id="md-xp" data-peek-title="XP（エクストリーム・プログラミング）" data-year="2009" data-group="iterate" data-kind="method">
 <h3 class="mc-name">XP（エクストリーム・プログラミング） <span class="mc-en">Extreme Programming</span></h3>
+<p class="mc-gist">提唱の論文の本文は確かめられず、XP を調べた論文で示します。経験のあるチームで最もよく働くという主張があり、要求の変化が大きいときは、裁量をチームに与えるか一人ひとりに与えるかで、品質との結びつきが変わりました。</p>
 <p class="mc-origin">提唱者ベックの 1999 年の論文は、載せてよい写しで本文を確かめられなかったので、XP を調べた論文で示します。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
-<li>XP は経験のあるチームで最もよく働く、という主張が報告されています。<span class="mc-page">（ディベーとディングソイル、p.850）</span></li>
-<li>要求の変化が大きいとき、XP を使うことと品質との結びつきが最も弱かったのは、開発者が一人ひとり自分で目標を立てて自分を律する形と組んだときでした。裁量は、チーム全体に与え、チームとして達成する目標と組むときに、最も生きました。<span class="mc-page">（マルーピングたち、p.393）</span></li>
+<li id="md-xp-exp" data-peek-title="XP（エクストリーム・プログラミング）">XP は経験のあるチームで最もよく働く、という主張が報告されています。<span class="mc-page">（ディベーとディングソイル、p.850）</span></li>
+<li id="md-xp-control" data-peek-title="XP（エクストリーム・プログラミング）">要求の変化が大きいとき、XP を使うことと品質との結びつきが最も弱かったのは、開発者が一人ひとり自分で目標を立てて自分を律する形と組んだときでした。裁量は、チーム全体に与え、チームとして達成する目標と組むときに、最も生きました。<span class="mc-page">（マルーピングたち、p.393）</span></li>
 </ul>
 <p class="mc-h">論文が書く限り</p>
 <ul class="mc-list">
@@ -286,11 +294,12 @@
 
 <article class="mc-entry" id="md-scrum" data-peek-title="スクラム" data-year="2010" data-group="iterate" data-kind="method">
 <h3 class="mc-name">スクラム <span class="mc-en">Scrum</span></h3>
+<p class="mc-gist">フェルヴァイスとルッソ（2023 年）は、スクラムのチームの効き目は、応える速さ・関係者への関心・続く改善・チームの自律・経営の支えの五つで決まる、というモデルを立てました。</p>
 <p class="mc-origin">提唱者シュウェイバーの文は、査読のある論文と確かめられなかったので、スクラムのチームを調べた論文で示します。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
-<li>効き目は、応える速さ・関係者への関心・続く改善・チームの自律・経営の支えの五つで決まる、というモデルを立て、約 5,000 人の回答がこのモデルによく合いました。<span class="mc-page">（フェルヴァイスとルッソ、要旨）</span></li>
-<li>自律には個人の水準とチームの水準があり、ぶつかりうる、と書きます。事例では、個人の自律が高いまま自己管理のチームにしようとして、チームの成果が下がりました。<span class="mc-page">（モーたち、p.5・p.26）</span></li>
+<li id="md-scrum-model" data-peek-title="スクラム">効き目は、応える速さ・関係者への関心・続く改善・チームの自律・経営の支えの五つで決まる、というモデルを立て、約 5,000 人の回答がこのモデルによく合いました。<span class="mc-page">（フェルヴァイスとルッソ、要旨）</span></li>
+<li id="md-scrum-autonomy" data-peek-title="スクラム">自律には個人の水準とチームの水準があり、ぶつかりうる、と書きます。事例では、個人の自律が高いまま自己管理のチームにしようとして、チームの成果が下がりました。<span class="mc-page">（モーたち、p.5・p.26）</span></li>
 </ul>
 <p class="mc-h">論文が書く限り</p>
 <ul class="mc-list">
@@ -310,9 +319,10 @@
 
 <article class="mc-entry" id="md-kanban" data-peek-title="カンバン（ソフトウェア開発）" data-year="2013" data-group="iterate" data-kind="method">
 <h3 class="mc-name">カンバン（ソフトウェア開発） <span class="mc-en">Kanban</span></h3>
+<p class="mc-gist">提唱の論文は置かず、三つの総説で示します。今の工程を見える化してから少しずつ変える、置き換えでなく変化の道具として書かれ、手引きの無さと組織の文化を変える難しさが限りに挙がります。</p>
 <p class="mc-origin">提唱の論文は置かず、カンバンを調べた三つの総説で示します。</p>
 <p class="mc-h">論文の呼び名と分け方</p>
-<p class="mc-terms">総説は、見える化・WIP（作業中の量）の上限・流れを測る、の三つを原則として挙げます（アルバイクとミラー、p.29）。</p>
+<p class="mc-terms" id="md-kanban-terms" data-peek-title="カンバン（ソフトウェア開発）">総説は、見える化・WIP（作業中の量）の上限・流れを測る、の三つを原則として挙げます（アルバイクとミラー、p.29）。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
 <li>今の工程をそのまま見える化してから少しずつ変えるのがよく、カンバンは置き換えでなく変化の道具だ、とします。WIP の上限は、上流・下流の人と経営の合意で決めます。<span class="mc-page">（アルバイクとミラー、pp.24–27）</span></li>
@@ -344,6 +354,7 @@
 
 <article class="mc-entry" id="md-lean" data-peek-title="リーンのソフトウェア開発（アジャイルに足す・移る）" data-year="2012" data-group="iterate" data-kind="method">
 <h3 class="mc-name">リーンのソフトウェア開発（アジャイルに足す・移る） <span class="mc-en">Lean software development</span></h3>
+<p class="mc-gist">提唱の論文は置かず、アジャイルの場でリーンを使った報告を調べた論文で示します。いちばん多いのは、リーンの要素で今のアジャイルの工程を直す使い方でした。</p>
 <p class="mc-origin">提唱の論文は置かず、アジャイルの場でリーンを使った報告を調べた論文で示します。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
@@ -373,23 +384,25 @@
 
 <article class="mc-entry" id="md-homeground" data-peek-title="合う場（ホームグラウンド）で選ぶ" data-year="2002" data-group="select" data-kind="frame">
 <h3 class="mc-name">合う場（ホームグラウンド）で選ぶ <span class="mc-en">home ground</span></h3>
+<p class="mc-gist">ベーム（2002 年）は、どの進め方にも、そのプロジェクトの性質に合う「本拠地」があるとし、性質が混じる案件には両方を組み合わせる進め方を勧めます。</p>
 <p class="mc-origin">原典：ベーム、2002 年（<a href="https://doi.org/10.1109/2.976920">Boehm (2002)</a>）。</p>
 <p class="mc-h">原典の呼び名と分け方</p>
-<p class="mc-terms">どの進め方にも、そのプロジェクトの性質に合う「home ground」（本拠地）がある、と書きます（p.64）。表 1 は、アジャイルの場と計画駆動の場を、開発者・顧客・要求・アーキテクチャ・作り直し・規模・主な目的の七つの行で並べます（p.68）。</p>
+<p class="mc-terms" id="md-homeground-terms" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">アジャイルと計画駆動の進め方を、計画をどれだけ重く見るかの一本の帯（the planning spectrum）の上に並べます。計画の無いハックが左の端、細かく刻んだ節目の計画が右の端です（p.64、p.65 の図 1）。どの進め方にも、そのプロジェクトの性質に合う「home ground」（本拠地）がある、と書きます（p.64）。表 1 は、アジャイルの場と計画駆動の場を、開発者・顧客・要求・アーキテクチャ・作り直し・規模・主な目的の七つの行で並べます（p.68）。</p>
 <p class="mc-h">原典が書く、合う場と条件</p>
 <ul class="mc-list">
-<li>開発者の行は、アジャイルが「Agile, knowledgeable, collocated, and collaborative」、計画駆動が「Plan-oriented; adequate skills; access to external knowledge」です。<span class="mc-page">（p.68）</span></li>
+<li id="md-homeground-dev" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">開発者の行は、アジャイルが「Agile, knowledgeable, collocated, and collaborative」、計画駆動が「Plan-oriented; adequate skills; access to external knowledge」です。<span class="mc-page">（p.68）</span></li>
 <li>要求の行は、アジャイルが「Largely emergent; rapid change」（ほとんどが途中で現れ、すばやく変わる）、計画駆動が「Knowable early; largely stable」（早くに分かり、ほとんど安定している）です。<span class="mc-page">（p.68）</span></li>
-<li>計画の量は、計画が足りずにやり直す危険と、計画に時間をかけて市場を逃す危険を比べ、二つの和が最も小さい所に置きます。<span class="mc-page">（pp.67–68）</span></li>
+<li id="md-homeground-amount" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">計画の量は、計画が足りずにやり直す危険と、計画に時間をかけて市場を逃す危険を比べ、二つの和が最も小さい所に置きます。<span class="mc-page">（pp.67–68）</span></li>
 </ul>
 <p class="mc-h">原典が書く利点</p>
 <ul class="mc-list">
-<li>性質が混じる案件には、両方を組み合わせる進め方を勧めます（「Hybrid approaches that combine both methods are feasible and necessary」）。<span class="mc-page">（p.69）</span></li>
-<li>経験のある人と若手を交ぜて成功した案件は、アジャイルにも計画駆動にも多い、と書きます。<span class="mc-page">（p.65）</span></li>
+<li id="md-homeground-mix" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">性質が混じる案件には、両方を組み合わせる進め方を勧めます（「Hybrid approaches that combine both methods are feasible and necessary」）。<span class="mc-page">（p.69）</span></li>
+<li id="md-homeground-pair" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">経験のある人と若手を交ぜて成功した案件は、アジャイルにも計画駆動にも多い、と書きます。<span class="mc-page">（p.65）</span></li>
+<li id="md-homeground-riskspec" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">ほぼ計画駆動の場に合う案件でも、利用者の画面の要求だけが変わりやすいなら、決めないままだと危うい要求だけを危険に応じて文書にし、変わりやすい画面の要求は文書にしない、という組み方を挙げます。<span class="mc-page">（pp.68–69）</span></li>
 </ul>
 <p class="mc-h">原典が書く限り</p>
 <ul class="mc-list">
-<li>アジャイルの手法はどれも優れた人がいることを重く見る、というコンスタンティンの評を引き、優れた人がいなければ、委員会で設計したような混乱になりやすい、と書きます。<span class="mc-page">（p.65）</span></li>
+<li id="md-homeground-premium" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">アジャイルの手法はどれも優れた人がいることを重く見る、というコンスタンティンの評を引き、優れた人がいなければ、委員会で設計したような混乱になりやすい、と書きます。<span class="mc-page">（p.65）</span></li>
 </ul>
 <p class="mc-h">その後の論文</p>
 <p class="mc-empty">🚧 工事中</p>
@@ -401,20 +414,21 @@
 
 <article class="mc-entry" id="md-cynefin" data-peek-title="カネヴィン（状況の領域で見立てる）" data-year="2003" data-group="select" data-kind="frame">
 <h3 class="mc-name">カネヴィン（状況の領域で見立てる） <span class="mc-en">Cynefin</span></h3>
+<p class="mc-gist">カーツとスノーデン（2003 年）は、状況を因果の分かり方で分け、領域ごとに合う動き方を書きます。どの領域も、ほかより望ましくはない、と書きます。</p>
 <p class="mc-origin">原典：カーツとスノーデン、2003 年（<a href="https://doi.org/10.1147/sj.423.0462">Kurtz and Snowden (2003)</a>）。</p>
 <p class="mc-h">原典の呼び名と分け方</p>
-<p class="mc-terms">状況を、因果の分かり方の違う領域と、真ん中の無秩序に分けます。</p>
+<p class="mc-terms" id="md-cynefin-terms" data-peek-title="カネヴィン（状況の領域で見立てる）（カーツとスノーデン、2003 年）">状況を、因果の分かり方の違う領域と、真ん中の無秩序に分けます。</p>
 <p class="mc-h">原典が書く、合う場と条件</p>
 <ul class="mc-list">
-<li>因果が分かっている領域では、決まった手順が欠かせない、と書きます。<span class="mc-page">（p.468）</span></li>
+<li id="md-cynefin-known" data-peek-title="カネヴィン（状況の領域で見立てる）（カーツとスノーデン、2003 年）">因果が分かっている領域では、決まった手順が欠かせない、と書きます。<span class="mc-page">（p.468）</span></li>
 <li>因果はあるが、まだ十分に分かっていないか、限られた人にしか分かっていない領域では、調べや専門の人の分析が役立ちます。ただし、その前提は疑える状態にしておく、と書きます。<span class="mc-page">（p.468）</span></li>
 <li>ここでの「分かる」は、一人ひとりの知識でなく、組織や社会にとって分かっているかを指す、と断っています。<span class="mc-page">（p.469）</span></li>
-<li>複雑な領域では、型はあとからしか見えないので、動く前に小さく試して型を見えるようにします。混沌の領域では、まず素早く動いて乱れを抑えます。<span class="mc-page">（p.469）</span></li>
-<li>どの領域にあるかがはっきりしない真ん中では、人が自分の好む動き方にもとづいて解釈を争う、と書きます。<span class="mc-page">（pp.469–470）</span></li>
+<li id="md-cynefin-complex" data-peek-title="カネヴィン（状況の領域で見立てる）（カーツとスノーデン、2003 年）">複雑な領域では、型はあとからしか見えないので、動く前に小さく試して型を見えるようにします。混沌の領域では、まず素早く動いて乱れを抑えます。<span class="mc-page">（p.469）</span></li>
+<li id="md-cynefin-disorder" data-peek-title="カネヴィン（状況の領域で見立てる）（カーツとスノーデン、2003 年）">どの領域にあるかがはっきりしない真ん中では、人が自分の好む動き方にもとづいて解釈を争う、と書きます。<span class="mc-page">（pp.469–470）</span></li>
 </ul>
 <p class="mc-h">原典が書く利点</p>
 <ul class="mc-list">
-<li>どの領域も、ほかより望ましくはない、と書きます（「none of the domains we will describe here is more desirable than any other」）。<span class="mc-page">（p.468）</span></li>
+<li id="md-cynefin-none" data-peek-title="カネヴィン（状況の領域で見立てる）（カーツとスノーデン、2003 年）">どの領域も、ほかより望ましくはない、と書きます（「none of the domains we will describe here is more desirable than any other」）。<span class="mc-page">（p.468）</span></li>
 </ul>
 <p class="mc-h">原典が書く限り</p>
 <ul class="mc-list">
@@ -430,6 +444,7 @@
 
 <article class="mc-entry" id="md-wicked" data-peek-title="厄介な問題（wicked problems）" data-year="1973" data-group="select" data-kind="frame">
 <h3 class="mc-name">厄介な問題（wicked problems） <span class="mc-en">Wicked problems</span></h3>
+<p class="mc-gist">リッテルとウェバー（1973 年）は、社会や公共の計画の問題には、決定版の定式化も止めどころも無い、と書きます。</p>
 <p class="mc-origin">原典：リッテルとウェバー、1973 年（<a href="https://doi.org/10.1007/BF01405730">Rittel and Webber (1973)</a>）。社会や公共の計画の問題を扱った論文です（p.160）。</p>
 <p class="mc-h">原典が書く、合う場と条件</p>
 <ul class="mc-list">
@@ -449,14 +464,15 @@
 
 <article class="mc-entry" id="md-hybrid" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）" data-year="2017" data-group="select" data-kind="mix">
 <h3 class="mc-name">ハイブリッド（従来型とアジャイルの組み合わせ） <span class="mc-en">Hybrid development approaches</span></h3>
+<p class="mc-gist">クリュンダーたち（2019 年）は、回答の 76.8% が組み合わせたやり方を使っていて、まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、と書きます（効果の大きさは小さい、と断ります）。</p>
 <p class="mc-origin">一つの提唱の論文を持たない実態の名として、組み合わせの実態を調べた論文で示します。</p>
 <p class="mc-h">論文の呼び名と分け方</p>
-<p class="mc-terms">総説は、Water-Scrum-Fall・Waterfall-Agile・ハイブリッド V モデル・Agile-Stage-Gate の四つの組み方を整理します（ライフとシュレーゲル、pp.49–54）。</p>
+<p class="mc-terms" id="md-hybrid-terms" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）">総説は、Water-Scrum-Fall・Waterfall-Agile・ハイブリッド V モデル・Agile-Stage-Gate の四つの組み方を整理します（ライフとシュレーゲル、pp.49–54）。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
 <li>多くの組み合わせは、伝統的な工程モデルを枠にして、細かいアジャイルの実践を差し込む形でした。83.9% が、組み合わせは経験と過去のプロジェクトからの学びで生まれた、と答えています。<span class="mc-page">（クールマンたち 2017、p.30・p.36）</span></li>
 <li>文献では、大きな組織・大きな案件・人数の多い案件、節目のはっきりした組織に向くとされます。一方で、どの案件にも向くという主張もあり、文献の中でぶつかっています。<span class="mc-page">（ライフとシュレーゲル、p.56）</span></li>
-<li>回答 732 件のうち 562 件（76.8%）が、組み合わせたやり方を使っていました。<span class="mc-page">（クリュンダーたち、要旨）</span></li>
+<li id="md-hybrid-klunder" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）">回答 732 件のうち 562 件（76.8%）が、組み合わせたやり方を使っていました。<span class="mc-page">（クリュンダーたち、要旨）</span></li>
 </ul>
 <p class="mc-h">論文が書く利点</p>
 <ul class="mc-list">
@@ -472,7 +488,7 @@
 <li><span class="mc-role">調査</span><a href="https://doi.org/10.1145/3084100.3084104">Kuhrmann ほか (2017)</a></li>
 <li><span class="mc-role">調査</span><a href="https://doi.org/10.1109/ICSE-SEIP.2019.00036">Klünder ほか (2019)</a></li>
 <li><span class="mc-role">総説</span><a href="https://doi.org/10.12821/ijispm100203">Reiff and Schlegel (2022)</a></li>
-<li><span class="mc-role">調査</span><a href="https://doi.org/10.1109/TSE.2021.3099532">Kuhrmann ほか (2022)</a><br>回答者の約 75% は混成のやり方を使い、全部の分野を一つのやり方で通すのは約 15% でした。<span class="mc-page">（p.4・p.8）</span></li>
+<li><span class="mc-role">調査</span><a href="https://doi.org/10.1109/TSE.2021.3099532">Kuhrmann ほか (2022)</a><br><span id="md-hybrid-kuhrmann" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）">国際調査の 556 件の回答を、計画・実装など 11 の分野で見ました。回答者の約 75% は混成のやり方を使い、全部の分野を一つのやり方で通すのは約 15% でした。<span class="mc-page">（クールマンたち 2022、p.1・p.4・p.6・p.8）</span></span></li>
 </ul>
 <p class="mc-group">このページの括り：環境に合わせて選ぶ・組み合わせる・手法の組み合わせ</p>
 <details class="mc-src"><summary>出典</summary>
@@ -482,6 +498,7 @@
 
 <article class="mc-entry" id="md-asg" data-peek-title="アジャイル・ステージゲート（組み合わせ）" data-year="2019" data-group="select" data-kind="mix">
 <h3 class="mc-name">アジャイル・ステージゲート（組み合わせ） <span class="mc-en">Agile-Stage-Gate</span></h3>
+<p class="mc-gist">従来型のステージゲートにアジャイルを組み合わせたやり方を、中小の製造業 3 社で試した論文で示します。発売までが速くなった一方、専任の人を見つけることが一番の壁でした。</p>
 <p class="mc-origin">元のステージゲートの論文は、載せてよい写しで本文を確かめられなかったので、組み合わせを試した論文で示します。共著者のクーパーは、この組み合わせの提唱者です。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
