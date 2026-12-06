@@ -126,7 +126,7 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
   const drafts = new Map();
   let picking = null;
   // しまったもの：開いたときに一度だけ読む（新しい順に 100 件まで）。見るだけで、「戻す」で開いている付箋に戻せる
-  let view = "open", archive = null, archLoading = false;
+  let view = "open", archive = null, archLoading = false, purged = false;
   const archOpen = new Set();
 
   function toast(msg) { const t = $("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => { t.hidden = true; }, 2600); }
@@ -264,6 +264,19 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
     if (ok) { archive = archive.filter(([k]) => k !== id); archOpen.delete(id); render(); }
   }
 
+  // しまって 1 日たったものは消す（pjdhiro 2026-12-07）。ページを開いたときに一度、1 件ずつ消す
+  async function purgeOld() {
+    const cut = new Date(Date.now() - 86400000).toISOString(); let n = 0;
+    try {
+      for (let round = 0; round < 10; round++) {
+        const snap = await db.collection("archive").where("closedAt", "<", cut).limit(50).get();
+        if (snap.empty) break;
+        for (const x of snap.docs) { await db.doc("archive/" + x.id).delete(); n++; }
+      }
+    } catch {}
+    if (n) { toast(`しまって 1 日たったもの ${n} 件を消しました`); if (archive) archive = archive.filter(([, d]) => !(d.closedAt && d.closedAt < cut)); render(); }
+  }
+
   function setView(v) {
     view = v;
     $("tab-open").setAttribute("aria-selected", String(v === "open"));
@@ -280,7 +293,7 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
       if (!db) { list.append(el("div", "empty", "この表示では帳面を読めません。claude.ai で開いてください。")); return; }
       if (archLoading || !archive) { list.append(el("div", "empty", archLoading ? "読み込んでいます…" : "読めませんでした。")); return; }
       if (!archive.length) { list.append(el("div", "empty", "しまったものはありません。")); return; }
-      list.append(el("div", "outcome", `しまったもの 新しい順に ${archive.length} 件（30 日たったものは消えます）`));
+      list.append(el("div", "outcome", `しまったもの 新しい順に ${archive.length} 件（しまって 1 日たつと消えます）`));
       for (const [id, d] of archive) list.append(renderArchived(id, d));
       if (aid) { const again = document.getElementById(aid); if (again) again.focus(); }
       return;
@@ -390,6 +403,7 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
       for (const id of [...open]) if (!items.has(id)) open.delete(id);
       if (!snap.metadata.fromCache) { clearTimeout(timer); setConn(`付箋 ${m.size} 件`); }
       render();
+      if (!purged && !snap.metadata.fromCache) { purged = true; purgeOld(); }
     }, () => { clearTimeout(timer); setConn("帳面を読めなくなりました。開き直してください。", true); });
   })();
 })();
