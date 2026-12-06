@@ -125,6 +125,14 @@
       var items = Array.prototype.slice.call(wrap.querySelectorAll('.mc-entry'));
       var state = { group: 'all', kind: 'all' };
       var count = document.getElementById('mc-count');
+      var reset = document.getElementById('mc-reset');
+      var none = document.getElementById('mc-none');
+      function press(f, v) {
+        state[f] = v;
+        Array.prototype.forEach.call(tools.querySelectorAll('button[data-f="' + f + '"]'), function (x) {
+          x.setAttribute('aria-pressed', x.dataset.v === v ? 'true' : 'false');
+        });
+      }
       function apply() {
         var n = 0;
         items.forEach(function (el) {
@@ -133,15 +141,32 @@
           el.hidden = !ok; if (ok) n++;
         });
         count.textContent = n + ' 件';
+        var on = state.group !== 'all' || state.kind !== 'all';
+        if (reset) reset.hidden = !on || n === 0;
+        if (none) none.hidden = n !== 0;
       }
+      function clear() { press('group', 'all'); press('kind', 'all'); apply(); }
       tools.addEventListener('click', function (e) {
+        if (e.target.closest('.mc-tools__reset')) { clear(); return; }
         var b = e.target.closest('button[data-f]');
         if (!b) return;
-        state[b.dataset.f] = b.dataset.v;
-        Array.prototype.forEach.call(tools.querySelectorAll('button[data-f="' + b.dataset.f + '"]'), function (x) {
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
-        });
+        press(b.dataset.f, b.dataset.v);
         apply();
+      });
+      /* 手法の名の一覧や、ページの中のリンクで飛んだ先が絞り込みで隠れていたら、絞り込みを外してから飛ぶ */
+      function reveal() {
+        var id = decodeURIComponent(location.hash.slice(1));
+        var t = id && document.getElementById(id);
+        var art = t && t.closest('.mc-entry');
+        if (art && art.hidden) { clear(); t.scrollIntoView(); }
+      }
+      window.addEventListener('hashchange', reveal);
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest('a[href^="#md-"]');
+        if (!a) return;
+        var t = document.getElementById(a.getAttribute('href').slice(1));
+        var art = t && t.closest('.mc-entry');
+        if (art && art.hidden) clear();
       });
       document.getElementById('mc-sort').addEventListener('change', function (e) {
         var list = items.slice();

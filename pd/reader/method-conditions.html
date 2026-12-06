@@ -112,17 +112,27 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトの進め方の手法は、論文の上で、どんな場に合うと書かれてきたのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-手法を出した論文や、手法を調べた論文の多くは、その手法が向く場と向かない場の条件を書いています。後から出た調べは、一つの手法で通すより、組み合わせて使う会社が多いことを報告しています。このページは、手法ごとに、合う場と条件・利点・限り・その後の論文を、論文の言葉と頁で並べます。提唱の論文の本文を確かめられた手法は、その原典から書き、確かめられなかった手法は、その手法を調べた論文から書いています。
+手法を出した論文や、手法を調べた論文の多くは、その手法が向く場と向かない場の条件を書いています。後から出た国際調査では、分析した回答の多く（ある調べでは 732 件のうち 562 件）が、いくつかのやり方を組み合わせて使っている、と答えています。このページは、手法ごとに、合う場と条件・利点・限り・その後の論文を、論文の言葉と頁で並べます。提唱の論文の本文を確かめられた手法は、その原典から書き、確かめられなかった手法は、その手法を調べた論文から書いています。
 </div>
 
 <details class="sec" id="手法ごとの合う場と限り" open><summary>手法ごとの、合う場と限り</summary><div class="secbody">
 
 
-<p>手法の名の下に、原典か、その手法を調べた論文が書いた合う場と条件・利点・限りを、頁を添えて並べます。括り（計画を先に立てる・くり返して少しずつ作る・環境に合わせて選ぶ・組み合わせる）と種類（手法・手法の組み合わせ・選び方や見立ての枠組み）は、探しやすくするためにこのページが置いたもので、論文の分け方ではありません。</p>
+<p>手法の名の下に、原典か、その手法を調べた論文が書いた合う場と条件・利点・限り・使われた事例と広がりを、頁を添えて並べます。括り（計画を先に立てる・くり返して少しずつ作る・環境に合わせて選ぶ・組み合わせる）と種類（手法・手法の組み合わせ・選び方や見立ての枠組み）は、探しやすくするためにこのページが置いたもので、論文の分け方ではありません。</p>
+<nav class="mc-index" id="mc-index" aria-label="手法の名で飛ぶ">
+<p class="mc-tools__label">手法の名で飛ぶ</p>
+<ul>
+<li class="mc-index__group"><span class="mc-index__label">計画を先に立てる</span><span class="mc-index__links"><a href="#md-cpm">CPM（クリティカルパス法）</a><a href="#md-royce">大きなソフトウェアの開発の管理（ロイス）</a><a href="#md-ccpm">クリティカルチェーン（CCPM）</a></span></li>
+<li class="mc-index__group"><span class="mc-index__label">くり返して少しずつ作る</span><span class="mc-index__links"><a href="#md-iid">反復と増分の開発</a><a href="#md-agile">アジャイルの手法（総称）</a><a href="#md-xp">XP（エクストリーム・プログラミング）</a><a href="#md-scrum">スクラム</a><a href="#md-kanban">カンバン（ソフトウェア開発）</a><a href="#md-lean">リーンのソフトウェア開発（アジャイルに足す・移る）</a></span></li>
+<li class="mc-index__group"><span class="mc-index__label">環境に合わせて選ぶ・組み合わせる</span><span class="mc-index__links"><a href="#md-homeground">合う場（ホームグラウンド）で選ぶ</a><a href="#md-cynefin">カネヴィン（状況の領域で見立てる）</a><a href="#md-wicked">厄介な問題（wicked problems）</a><a href="#md-hybrid">ハイブリッド（従来型とアジャイルの組み合わせ）</a><a href="#md-asg">アジャイル・ステージゲート（組み合わせ）</a></span></li>
+</ul>
+</nav>
+
 <div class="mc-tools" id="mc-tools" hidden>
 <div class="mc-tools__row" role="group" aria-label="括りで絞り込む"><span class="mc-tools__label">括り</span><button type="button" data-f="group" data-v="all" aria-pressed="true">すべて</button><button type="button" data-f="group" data-v="plan" aria-pressed="false">計画を先に立てる</button><button type="button" data-f="group" data-v="iterate" aria-pressed="false">くり返して少しずつ作る</button><button type="button" data-f="group" data-v="select" aria-pressed="false">環境に合わせて選ぶ・組み合わせる</button></div>
 <div class="mc-tools__row" role="group" aria-label="種類で絞り込む"><span class="mc-tools__label">種類</span><button type="button" data-f="kind" data-v="all" aria-pressed="true">すべて</button><button type="button" data-f="kind" data-v="method" aria-pressed="false">手法</button><button type="button" data-f="kind" data-v="mix" aria-pressed="false">手法の組み合わせ</button><button type="button" data-f="kind" data-v="frame" aria-pressed="false">選び方・見立ての枠組み</button></div>
-<div class="mc-tools__row"><label class="mc-tools__label" for="mc-sort">並べ方</label><select id="mc-sort"><option value="page">括りの順</option><option value="year">論文の年の順</option></select><span class="mc-tools__count" id="mc-count" aria-live="polite"></span></div>
+<div class="mc-tools__row"><label class="mc-tools__label" for="mc-sort">並べ方</label><select id="mc-sort"><option value="page">括りの順</option><option value="year">論文の年の順</option></select><span class="mc-tools__count" id="mc-count" aria-live="polite"></span><button type="button" class="mc-tools__reset" id="mc-reset" hidden>絞り込みを外す</button></div>
+<p class="mc-none" id="mc-none" hidden>この組み合わせに当てはまる手法はありません。<button type="button" class="mc-tools__reset" data-reset>絞り込みを外す</button></p>
 </div>
 
 <div class="mc-list-wrap" id="mc-entries">
@@ -216,18 +226,20 @@
 <p class="mc-origin">一人の提唱者の論文を持たないやり方として、歴史をたどった論文（ラーマンとバシリ、2003 年）で示します。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
-<li id="md-iid-root" data-peek-title="反復と増分の開発">根は 1930 年代のシューハートの周回にあり、1960 年代初めのマーキュリー計画は、半日ほどの時間枠の短い反復だった、と書きます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 2）</span></li>
-<li id="md-iid-1968" data-peek-title="反復と増分の開発">くり返しの開発をはっきり勧めた最も早い文書として、1968 年のランデルとズルヒャーの報告を挙げます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 3）</span></li>
-<li id="md-iid-varied" data-peek-title="反復と増分の開発">反復の長さや、時間枠を使ったかは手法ごとに違い、先に仕様をかなり決めてから少しずつ作った例もある、と書きます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 2）</span></li>
-<li id="md-iid-feedback" data-peek-title="反復と増分の開発">17 回の反復で基の仕組みを作った案件では、反復ごとに利用者と開発者の両方の目で分析し、そのフィードバックで次の反復の要求と設計を直した、という例を挙げます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 5）</span></li>
-</ul>
-<p class="mc-h">論文が書く利点</p>
-<ul class="mc-list">
-<li>各年代の第一人者に勧められ、多くの大きな案件で使われた、と書きます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 10）</span></li>
+<li id="md-iid-novel" data-peek-title="反復と増分の開発">ロイスは、新しい要素や分からないことを含む案件では、試しの版を先に作ることが要るとしていた（30 か月の案件なら 10 か月の試しの版）、と引きます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 3）</span></li>
+<li id="md-iid-large" data-peek-title="反復と増分の開発">1972 年の IBM の大きな案件について、反復のやり方は、大きな開発の複雑さと危険を扱う手立てでもあった、という担当者の見方を引きます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 4）</span></li>
 </ul>
 <p class="mc-h">論文が書く限り</p>
 <ul class="mc-list">
 <li>年代を追った代表例の並びで、比べた分析ではない、と断っています。<span class="mc-page">（ラーマンとバシリ、刷られた頁 2）</span></li>
+</ul>
+<p class="mc-h">論文が書く、使われた事例と広がり</p>
+<ul class="mc-list">
+<li id="md-iid-root" data-peek-title="反復と増分の開発">根は 1930 年代のシューハートの周回にあり、1960 年代初めのマーキュリー計画は、半日ほどの時間枠の短い反復だった、と書きます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 2）</span></li>
+<li id="md-iid-1968" data-peek-title="反復と増分の開発">くり返しの開発をはっきり勧めた最も早い文書として、1968 年のランデルとズルヒャーの報告を挙げます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 3）</span></li>
+<li id="md-iid-varied" data-peek-title="反復と増分の開発">反復の長さや、時間枠を使ったかは手法ごとに違い、先に仕様をかなり決めてから少しずつ作った例もある、と書きます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 2）</span></li>
+<li id="md-iid-feedback" data-peek-title="反復と増分の開発">17 回の反復で基の仕組みを作った案件では、反復ごとに利用者と開発者の両方の目で分析し、そのフィードバックで次の反復の要求と設計を直した、という例を挙げます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 5）</span></li>
+<li>各年代の第一人者に勧められ、多くの大きな案件で使われた、と書きます。<span class="mc-page">（ラーマンとバシリ、刷られた頁 10）</span></li>
 </ul>
 <p class="mc-h">その後の論文</p>
 <ul class="mc-list mc-studies">
@@ -294,11 +306,11 @@
 
 <article class="mc-entry" id="md-scrum" data-peek-title="スクラム" data-year="2010" data-group="iterate" data-kind="method">
 <h3 class="mc-name">スクラム <span class="mc-en">Scrum</span></h3>
-<p class="mc-gist">フェルヴァイスとルッソ（2023 年）は、スクラムのチームの効き目は、応える速さ・関係者への関心・続く改善・チームの自律・経営の支えの五つで決まる、というモデルを立てました。</p>
+<p class="mc-gist">フェルヴァイスとルッソ（2023 年）は、13 の事例から、スクラムのチームの効き目が五つの要因（応える速さ・関係者への関心・続く改善・チームの自律・経営の支え）に左右される、というモデルを組みました。1,978 チーム・4,940 人の回答で確かめると、モデルはデータによく合いました。</p>
 <p class="mc-origin">提唱者シュウェイバーの文は、査読のある論文と確かめられなかったので、スクラムのチームを調べた論文で示します。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
-<li id="md-scrum-model" data-peek-title="スクラム">効き目は、応える速さ・関係者への関心・続く改善・チームの自律・経営の支えの五つで決まる、というモデルを立て、約 5,000 人の回答がこのモデルによく合いました。<span class="mc-page">（フェルヴァイスとルッソ、要旨）</span></li>
+<li id="md-scrum-model" data-peek-title="スクラム">13 の事例の調べから、効き目が五つの要因（応える速さ・関係者への関心・続く改善・チームの自律・経営の支え）に左右される、というモデルを組みました。1,978 チームの 4,940 人の回答をチームごとにまとめて確かめると、モデルはデータによく合いました。効き目は、関係者の満足とチームの士気の二つで見ています。<span class="mc-page">（フェルヴァイスとルッソ、p.74:1・p.74:3・pp.74:20–21・p.74:24）</span></li>
 <li id="md-scrum-autonomy" data-peek-title="スクラム">自律には個人の水準とチームの水準があり、ぶつかりうる、と書きます。事例では、個人の自律が高いまま自己管理のチームにしようとして、チームの成果が下がりました。<span class="mc-page">（モーたち、p.5・p.26）</span></li>
 </ul>
 <p class="mc-h">論文が書く限り</p>
@@ -358,9 +370,7 @@
 <p class="mc-origin">提唱の論文は置かず、アジャイルの場でリーンを使った報告を調べた論文で示します。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
-<li>いちばん多いのは、リーンの要素で今のアジャイルの工程を直す使い方でした（30 件中 13 件）。<span class="mc-page">（ワンたち、p.15・p.22）</span></li>
 <li>アジャイル・リーンの実践に慣れた組織は、時間で区切る工程から流れに沿う工程へ移る傾向がある、と書きます。同じ会社でも、アジャイルの成熟の段ごとに違う使い方をします。<span class="mc-page">（ワンたち、pp.22–23）</span></li>
-<li>リーンは、アジャイルを大きな場へ広げる手立てとして提案されることが多い、と書きます。<span class="mc-page">（キシュとロッシ、p.969）</span></li>
 </ul>
 <p class="mc-h">論文が書く利点</p>
 <ul class="mc-list">
@@ -370,6 +380,11 @@
 <ul class="mc-list">
 <li>課題は、リーンの考え方に合わせること・それを教えて保つこと・本当のムダを見分けること・規模を広げても変えやすさを保つことです。<span class="mc-page">（キシュとロッシ、pp.971–973）</span></li>
 <li>語の意味が報告ごとにばらつき、実践報告という土台は弱い、と書きます。各組織は自分の状況・目的・制約を考えてから始めよ、とします。<span class="mc-page">（ワンたち、p.23）</span></li>
+</ul>
+<p class="mc-h">論文が書く、使われた事例と広がり</p>
+<ul class="mc-list">
+<li>いちばん多いのは、リーンの要素で今のアジャイルの工程を直す使い方でした（30 件中 13 件）。<span class="mc-page">（ワンたち、p.15・p.22）</span></li>
+<li>リーンは、アジャイルを大きな場へ広げる手立てとして提案されることが多い、と書きます。<span class="mc-page">（キシュとロッシ、p.969）</span></li>
 </ul>
 <p class="mc-h">その後の論文</p>
 <ul class="mc-list mc-studies">
@@ -387,12 +402,16 @@
 <p class="mc-gist">ベーム（2002 年）は、どの進め方にも、そのプロジェクトの性質に合う「本拠地」があるとし、性質が混じる案件には両方を組み合わせる進め方を勧めます。</p>
 <p class="mc-origin">原典：ベーム、2002 年（<a href="https://doi.org/10.1109/2.976920">Boehm (2002)</a>）。</p>
 <p class="mc-h">原典の呼び名と分け方</p>
-<p class="mc-terms" id="md-homeground-terms" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">アジャイルと計画駆動の進め方を、計画をどれだけ重く見るかの一本の帯（the planning spectrum）の上に並べます。計画の無いハックが左の端、細かく刻んだ節目の計画が右の端です（p.64、p.65 の図 1）。どの進め方にも、そのプロジェクトの性質に合う「home ground」（本拠地）がある、と書きます（p.64）。表 1 は、アジャイルの場と計画駆動の場を、開発者・顧客・要求・アーキテクチャ・作り直し・規模・主な目的の七つの行で並べます（p.68）。</p>
+<p class="mc-terms" id="md-homeground-terms" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">アジャイルと計画駆動の進め方を、計画をどれだけ重く見るかの一本の帯（the planning spectrum）の上に並べます。計画の無いハックが左の端、細かく刻んだ節目の計画が右の端です（p.64、p.65 の図 1）。どの進め方にも、そのプロジェクトの性質に合う「home ground」（本拠地）がある、と書きます（p.64）。表 1 は、アジャイルの場と計画駆動の場を、開発者・顧客・要求・アーキテクチャ・作り直し・規模・主な目的の七つの行で並べます（p.68）。七つの行は、下の「合う場と条件」に一行ずつ置きます。</p>
 <p class="mc-h">原典が書く、合う場と条件</p>
 <ul class="mc-list">
-<li id="md-homeground-dev" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">開発者の行は、アジャイルが「Agile, knowledgeable, collocated, and collaborative」、計画駆動が「Plan-oriented; adequate skills; access to external knowledge」です。<span class="mc-page">（p.68）</span></li>
+<li id="md-homeground-dev" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">開発者の行は、アジャイルが「Agile, knowledgeable, collocated, and collaborative」（すばやく動け、詳しく、同じ場所にいて、協働する）、計画駆動が「Plan-oriented; adequate skills; access to external knowledge」（計画を重んじ、足りる技能を持ち、外の知識に当たれる）です。<span class="mc-page">（p.68）</span></li>
+<li id="md-homeground-cust" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">顧客の行は、アジャイルが「Dedicated, knowledgeable, collocated, collaborative, representative, and empowered」（専任で、詳しく、同じ場所にいて、協働し、代表でき、任されている）、計画駆動が「Access to knowledgeable, collaborative, representative, and empowered customers」（詳しく、協働し、代表でき、任されている顧客に連絡がつく）です。<span class="mc-page">（p.68）</span></li>
 <li id="md-homeground-req" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">要求の行は、アジャイルが「Largely emergent; rapid change」（ほとんどが途中で現れ、すばやく変わる）、計画駆動が「Knowable early; largely stable」（早くに分かり、ほとんど安定している）です。<span class="mc-page">（p.68）</span></li>
-<li id="md-homeground-size" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">規模の行は、アジャイルが「Smaller teams and products」、計画駆動が「Larger teams and products」です。主な目的の行は、アジャイルが「Rapid value」、計画駆動が「High assurance」です。<span class="mc-page">（p.68）</span></li>
+<li id="md-homeground-arch" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">アーキテクチャの行は、アジャイルが「Designed for current requirements」（今の要求に向けて設計する）、計画駆動が「Designed for current and foreseeable requirements」（今の要求と、見通せる先の要求に向けて設計する）です。<span class="mc-page">（p.68）</span></li>
+<li id="md-homeground-refac" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">作り直し（リファクタリング）の行は、アジャイルが「Inexpensive」（安い）、計画駆動が「Expensive」（高い）です。<span class="mc-page">（p.68）</span></li>
+<li id="md-homeground-size" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">規模の行は、アジャイルが「Smaller teams and products」（小さなチームと製品）、計画駆動が「Larger teams and products」（大きなチームと製品）です。<span class="mc-page">（p.68）</span></li>
+<li id="md-homeground-goal" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">主な目的の行は、アジャイルが「Rapid value」（すばやく価値を出す）、計画駆動が「High assurance」（高い確かさ）です。<span class="mc-page">（p.68）</span></li>
 <li id="md-homeground-assure" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">計画駆動の手法が最も要るのは、高い確かさが要るソフトウェアだ、と書きます（「Plan-driven methods are most needed in high-assurance software」）。<span class="mc-page">（p.67）</span></li>
 <li id="md-homeground-amount" data-peek-title="合う場（ホームグラウンド）で選ぶ（ベーム、2002 年）">計画の量は、計画が足りずにやり直す危険と、計画に時間をかけて市場を逃す危険を比べ、二つの和が最も小さい所に置きます。<span class="mc-page">（pp.67–68）</span></li>
 </ul>
@@ -440,7 +459,7 @@
 <p class="mc-empty">🚧 工事中</p>
 <p class="mc-group">このページの括り：環境に合わせて選ぶ・組み合わせる・選び方・見立ての枠組み</p>
 <details class="mc-src"><summary>出典</summary>
-<p>出典：<a href="https://doi.org/10.1147/sj.423.0462">Kurtz and Snowden (2003)</a>「The new dynamics of strategy: Sense-making in a complex and complicated world」<i>IBM Systems Journal 42(3), pp.462–483</i>（<a href="https://vdc.edu.au/wp-content/uploads/2018/02/Sense-making-in-a-complex-and-complicated-world.pdf">大学のサイトに置かれた誌面の写し</a>の本文で確認）</p>
+<p>出典：<a href="https://doi.org/10.1147/sj.423.0462">Kurtz and Snowden (2003)</a>「The new dynamics of strategy: Sense-making in a complex and complicated world」<i>IBM Systems Journal 42(3), pp.462–483</i>（<a href="https://web.archive.org/web/20040727003236/http://www.research.ibm.com:80/journal/sj/423/kurtz.pdf">Wayback の記録（元は出版社 IBM の IBM Systems Journal のサイトの誌面の PDF、2004-07-27 の写し）</a>の本文で確認）</p>
 </details>
 </article>
 
@@ -466,31 +485,34 @@
 
 <article class="mc-entry" id="md-hybrid" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）" data-year="2017" data-group="select" data-kind="mix">
 <h3 class="mc-name">ハイブリッド（従来型とアジャイルの組み合わせ） <span class="mc-en">Hybrid development approaches</span></h3>
-<p class="mc-gist">クリュンダーたち（2019 年）は、回答の 76.8% が組み合わせたやり方を使っていて、まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、と書きます（効果の大きさは小さい、と断ります）。</p>
+<p class="mc-gist">クリュンダーたち（2019 年）の国際調査では、分析した回答 732 件のうち 562 件（76.8%）が、組み合わせたやり方を使っていると答えました。まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、とも書きます（効果の大きさは小さい、と断ります）。</p>
 <p class="mc-origin">一つの提唱の論文を持たない実態の名として、組み合わせの実態を調べた論文で示します。</p>
 <p class="mc-h">論文の呼び名と分け方</p>
 <p class="mc-terms" id="md-hybrid-terms" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）">総説は、Water-Scrum-Fall・Waterfall-Agile・ハイブリッド V モデル・Agile-Stage-Gate の四つの組み方を整理します（ライフとシュレーゲル、pp.49–54）。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
-<li>多くの組み合わせは、伝統的な工程モデルを枠にして、細かいアジャイルの実践を差し込む形でした。83.9% が、組み合わせは経験と過去のプロジェクトからの学びで生まれた、と答えています。<span class="mc-page">（クールマンたち 2017、p.30・p.36）</span></li>
 <li>文献では、大きな組織・大きな案件・人数の多い案件、節目のはっきりした組織に向くとされます。一方で、どの案件にも向くという主張もあり、文献の中でぶつかっています。<span class="mc-page">（ライフとシュレーゲル、p.56）</span></li>
-<li id="md-hybrid-klunder" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）">回答 732 件のうち 562 件（76.8%）が、組み合わせたやり方を使っていました。<span class="mc-page">（クリュンダーたち、要旨）</span></li>
 </ul>
 <p class="mc-h">論文が書く利点</p>
 <ul class="mc-list">
-<li>まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、と書きます。<span class="mc-page">（クリュンダーたち）</span></li>
+<li>まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、と書きます。<span class="mc-page">（クリュンダーたち、p.8）</span></li>
 </ul>
 <p class="mc-h">論文が書く限り</p>
 <ul class="mc-list">
-<li>上の戦略の効果の大きさは小さく、注意して読むよう断っています。<span class="mc-page">（クリュンダーたち）</span></li>
+<li>上の戦略の効果の大きさは小さく、注意して読むよう断っています。<span class="mc-page">（クリュンダーたち、p.8）</span></li>
 <li>課題は、正しい道具を選んで正しく使うことで、組織は案件ごとに合う方法を決めるべきだ、と書きます。<span class="mc-page">（ライフとシュレーゲル、pp.55–56）</span></li>
+</ul>
+<p class="mc-h">論文が書く、使われた事例と広がり</p>
+<ul class="mc-list">
+<li>多くの組み合わせは、伝統的な工程モデルを枠にして、細かいアジャイルの実践を差し込む形でした。83.9% が、組み合わせは経験と過去のプロジェクトからの学びで生まれた、と答えています。<span class="mc-page">（クールマンたち 2017、p.30・p.36）</span></li>
+<li id="md-hybrid-klunder" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）">国際調査の回答 1,467 件から分析に選んだ 732 件のうち、562 件（76.8%）が、いくつかのやり方を組み合わせて使っている、と答えました。数は、回答者が自分で答えた回答の件数です。<span class="mc-page">（クリュンダーたち、p.3・p.5）</span></li>
 </ul>
 <p class="mc-h">その後の論文</p>
 <ul class="mc-list mc-studies">
 <li><span class="mc-role">調査</span><a href="https://doi.org/10.1145/3084100.3084104">Kuhrmann ほか (2017)</a></li>
 <li><span class="mc-role">調査</span><a href="https://doi.org/10.1109/ICSE-SEIP.2019.00036">Klünder ほか (2019)</a></li>
 <li><span class="mc-role">総説</span><a href="https://doi.org/10.12821/ijispm100203">Reiff and Schlegel (2022)</a></li>
-<li><span class="mc-role">調査</span><a href="https://doi.org/10.1109/TSE.2021.3099532">Kuhrmann ほか (2022)</a><br><span id="md-hybrid-kuhrmann" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）">国際調査の 556 件の回答を、計画・実装など 11 の分野で見ました。回答者の約 75% は混成のやり方を使い、全部の分野を一つのやり方で通すのは約 15% でした。<span class="mc-page">（クールマンたち 2022、p.1・p.4・p.6・p.8）</span></span></li>
+<li><span class="mc-role">調査</span><a href="https://doi.org/10.1109/TSE.2021.3099532">Kuhrmann ほか (2022)</a><br><span id="md-hybrid-kuhrmann" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）">国際調査の 556 件の回答を、計画・実装など 11 の分野ごとに、従来型寄りかアジャイル寄りかで見ました。全部の分野をそろえて、アジャイル寄り・従来型寄り・半々のどれかで進めている、と答えたのは 83 件（14.93%）でした。この 83 件には、全部の分野を半々で進める 14 件も入ります。回答者の約 75% が組み合わせたやり方を使う、という数は、この論文の分析でなく、著者たちの前の調べから引いたものです。<span class="mc-page">（クールマンたち 2022、p.1・p.4・p.8）</span></span></li>
 </ul>
 <p class="mc-group">このページの括り：環境に合わせて選ぶ・組み合わせる・手法の組み合わせ</p>
 <details class="mc-src"><summary>出典</summary>
@@ -505,7 +527,6 @@
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
 <li>先にステージゲートのような従来型を使いこなしていることが前提だ、と書きます。<span class="mc-page">（ライフとシュレーゲル、p.57）</span></li>
-<li>デンマークの中小の製造業 3 社が、研修と指導を受けて、6 か月の試しの案件で使いました。<span class="mc-page">（エドワーズたち、p.3）</span></li>
 </ul>
 <p class="mc-h">論文が書く利点</p>
 <ul class="mc-list">
@@ -517,6 +538,10 @@
 <li>ハードでは機能がからみ合うので、作りながら一覧を出し入れするのが難しい、と書きます。<span class="mc-page">（エドワーズたち、p.21・p.24）</span></li>
 <li>ゲートは投資の決定の場にならず、続けるか止めるかを出しませんでした。<span class="mc-page">（エドワーズたち、p.23）</span></li>
 <li>本人の答えに頼るので偏りがありうること、各社が手を加えたので結果がこの方法によるかは問いが残ること、を断っています。<span class="mc-page">（エドワーズたち、pp.27–28）</span></li>
+</ul>
+<p class="mc-h">論文が書く、使われた事例と広がり</p>
+<ul class="mc-list">
+<li>デンマークの中小の製造業 3 社が、研修と指導を受けて、6 か月の試しの案件で使いました。<span class="mc-page">（エドワーズたち、p.3）</span></li>
 </ul>
 <p class="mc-h">その後の論文</p>
 <ul class="mc-list mc-studies">
@@ -533,7 +558,7 @@
 </div></details><details class="sec" id="このページの作り方" open><summary>このページの作り方</summary><div class="secbody">
 
 
-<p>載せたのは、査読のある論文と会議の論文のうち、Claude が本文を開いて頁を確かめたものだけです。手法の説明は、論文が書いたことの要約で、英語の短い引用は原文のままにしています。</p>
+<p>載せたのは、査読のある論文と会議の論文のうち、Claude が本文を開いて頁を確かめたものだけです。手法の説明は、論文が書いたことの要約で、英語の短い引用は原文のままにしています。「合う場と条件」には、著者が書いた前提と、条件で結果が変わった観測を置きます。使われた事例・広がりの記録・使っている割合の数は、「使われた事例と広がり」に分けました。</p>
 <p>一件の頭の「原典」は、手法を提唱した論文です。提唱の論文の本文を確かめられなかった手法は、その旨を一件の頭に書き、その手法を調べた論文（総説・調査・事例研究など）で示しています。「その後の論文」の欄の役の名（総説・調査・事例研究・実証・検証・批判・歴史）は、論文が何をしたものかを、このページが一語で添えたものです。</p>
 </div></details>
             </article>
@@ -559,6 +584,14 @@
       var items = Array.prototype.slice.call(wrap.querySelectorAll('.mc-entry'));
       var state = { group: 'all', kind: 'all' };
       var count = document.getElementById('mc-count');
+      var reset = document.getElementById('mc-reset');
+      var none = document.getElementById('mc-none');
+      function press(f, v) {
+        state[f] = v;
+        Array.prototype.forEach.call(tools.querySelectorAll('button[data-f="' + f + '"]'), function (x) {
+          x.setAttribute('aria-pressed', x.dataset.v === v ? 'true' : 'false');
+        });
+      }
       function apply() {
         var n = 0;
         items.forEach(function (el) {
@@ -567,15 +600,32 @@
           el.hidden = !ok; if (ok) n++;
         });
         count.textContent = n + ' 件';
+        var on = state.group !== 'all' || state.kind !== 'all';
+        if (reset) reset.hidden = !on || n === 0;
+        if (none) none.hidden = n !== 0;
       }
+      function clear() { press('group', 'all'); press('kind', 'all'); apply(); }
       tools.addEventListener('click', function (e) {
+        if (e.target.closest('.mc-tools__reset')) { clear(); return; }
         var b = e.target.closest('button[data-f]');
         if (!b) return;
-        state[b.dataset.f] = b.dataset.v;
-        Array.prototype.forEach.call(tools.querySelectorAll('button[data-f="' + b.dataset.f + '"]'), function (x) {
-          x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
-        });
+        press(b.dataset.f, b.dataset.v);
         apply();
+      });
+      /* 手法の名の一覧や、ページの中のリンクで飛んだ先が絞り込みで隠れていたら、絞り込みを外してから飛ぶ */
+      function reveal() {
+        var id = decodeURIComponent(location.hash.slice(1));
+        var t = id && document.getElementById(id);
+        var art = t && t.closest('.mc-entry');
+        if (art && art.hidden) { clear(); t.scrollIntoView(); }
+      }
+      window.addEventListener('hashchange', reveal);
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest('a[href^="#md-"]');
+        if (!a) return;
+        var t = document.getElementById(a.getAttribute('href').slice(1));
+        var art = t && t.closest('.mc-entry');
+        if (art && art.hidden) clear();
       });
       document.getElementById('mc-sort').addEventListener('change', function (e) {
         var list = items.slice();

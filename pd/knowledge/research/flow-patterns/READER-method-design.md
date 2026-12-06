@@ -65,7 +65,7 @@
 手法の論文を並べると、進め方を一つの型で選ぶより、組み合わせる見方が多く出てきます。
 
 - ベームは、どの進め方にも合う場があるとし、性質が混じる案件には、<a href="method-conditions.html#md-homeground-mix" data-peek-remote>両方を組み合わせる進め方</a>を勧めました（2002 年）。
-- 組み合わせたやり方の調べでは、<a href="method-conditions.html#md-hybrid-klunder" data-peek-remote>回答の 76.8% が組み合わせたやり方を使っていました</a>。計画や実装などの分野ごとに見た調べでは、<a href="method-conditions.html#md-hybrid-kuhrmann" data-peek-remote>全部の分野を一つのやり方で通す回答は約 15%</a> でした。
+- 組み合わせたやり方の調べでは、<a href="method-conditions.html#md-hybrid-klunder" data-peek-remote>分析した回答 732 件のうち 562 件（76.8%）が、組み合わせたやり方を使っていると答えました</a>。計画や実装などの分野ごとに見た調べでは、<a href="method-conditions.html#md-hybrid-kuhrmann" data-peek-remote>全部の分野をそろえて、アジャイル寄り・従来型寄り・半々のどれかで進める回答は 83 件（約 15%）</a>でした。
 
 それなら、どの状況ならどの組み合わせがよいのでしょうか。829 件の回答から、使われている手法の群と状況の要因の結びつきを調べた論文では、どの群が使われるかに効いた要因は、案件や製品の規模・用途の分野・重要度の一部など、わずかでした（クリュンダーたち、2020 年、p.1）。同じ論文は、案件ごとに進め方を仕立てる作業は、証拠よりも、その場の必要と経験にもとづいて行われているようだ、とも書いています（p.1）。どの状況ならどの組み合わせ、という確かな規則は、まだ論文の上には立っていない、と読めます。
 
@@ -85,7 +85,7 @@
 
 ### 環境の側
 
-- **要求の変わりやすさ・規模・高い確かさが要るか**：ベームの合う場の表は、<a href="method-conditions.html#md-homeground-req" data-peek-remote>要求の行</a>（途中で現れ、すばやく変わるか、早くに分かり、ほとんど安定しているか）と、<a href="method-conditions.html#md-homeground-size" data-peek-remote>規模と主な目的の行</a>を並べます。計画駆動の手法が最も要るのは、<a href="method-conditions.html#md-homeground-assure" data-peek-remote>高い確かさが要るソフトウェア</a>だ、とも書きます。
+- **要求の変わりやすさ・規模・高い確かさが要るか**：ベームの合う場の表は、<a href="method-conditions.html#md-homeground-req" data-peek-remote>要求の行</a>（途中で現れ、すばやく変わるか、早くに分かり、ほとんど安定しているか）と、<a href="method-conditions.html#md-homeground-size" data-peek-remote>規模の行</a>・<a href="method-conditions.html#md-homeground-goal" data-peek-remote>主な目的の行</a>を並べます。計画駆動の手法が最も要るのは、<a href="method-conditions.html#md-homeground-assure" data-peek-remote>高い確かさが要るソフトウェア</a>だ、とも書きます。
 - **安全が要るか**：安全が要るソフトウェアの開発でアジャイルを使った研究をまとめた総説は、くり返して作り直す反復型より、少しずつ足していく増分型のほうが合うようだ、と書きます（ヒーガーとニールセン、2018 年、写しの p.2・pp.19–20）。
 - **因果がどこまで分かっているか**：カネヴィンは、<a href="method-conditions.html#md-cynefin-known" data-peek-remote>因果が分かっている領域</a>では決まった手順が欠かせず、<a href="method-conditions.html#md-cynefin-complex" data-peek-remote>複雑な領域</a>では、動く前に小さく試すとします。問題の定め方そのものが揺れる場には、<a href="method-conditions.html#md-wicked" data-peek-remote>厄介な問題</a>の見方があります。
 - **これから起きるかもしれないこと**：計画の量は、<a href="method-conditions.html#md-homeground-amount" data-peek-remote>計画が足りずにやり直す危険と、計画に時間をかけて市場を逃す危険を比べて決める</a>、という見方があります。見立ては、いま見えていることだけでなく、起きるかもしれないことへの備えも含みます。

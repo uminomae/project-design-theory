@@ -6,6 +6,7 @@
   小窓は組んだ HTML を読みにいくので、枠は JS でなく、ここで静的に組む。
 - 括り（group）と種類（kind）は、このページが置いた括りで、論文の分け方ではない。枠の中でもそう読める形で出す。
 - 項目に k があれば、その行に id="md-<id>-<k>" を付ける（terms は md-<id>-terms）。ほかのページは一行だけを小窓で呼べる。
+- 印 <!--METHOD-INDEX--> は、手法の名で一件へ飛ぶ一覧（括りの順）に置き換える。
 - 印 <!--METHOD-LINES:cpm,royce,…--> は、ほかの読み物（method-stages）に、括りごとの「名前（小窓のリンク）：一行の要約（gist）」の
   並びを差し込む。一行は JSON の gist だけから引き、読み物の側に手法の事実を書かない（stance 2-4・2026-12-06）。
 """
@@ -17,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "knowledge/research/method-conditions/method-conditions.json"
 MARK = "<!--METHOD-CONDITIONS-->"
+INDEX = "<!--METHOD-INDEX-->"  # 手法の名で飛ぶ一覧
 LINES_RE = re.compile(r"<!--METHOD-LINES:([a-z0-9,]+)-->")
 
 
@@ -89,6 +91,8 @@ def entry(m, data):
     out.append(_list(m, f"{src}が書く、合う場と条件", m["conditions"]))
     out.append(_list(m, f"{src}が書く利点", m["benefits"]))
     out.append(_list(m, f"{src}が書く限り", m["limits"]))
+    # 使われた事例・普及の記録・使っている割合は、条件と分けて置く（2026-12-06・外のレビュー）
+    out.append(_list(m, f"{src}が書く、使われた事例と広がり", m.get("uses", [])))
     studies = [s for s in m["studies"] if not (has_origin and s["ref"] == o["ref"])]
     out.append('<p class="mc-h">その後の論文</p>')
     if studies:
@@ -113,6 +117,19 @@ def page_md(data):
     return '<div class="mc-list-wrap" id="mc-entries">\n' + "\n\n".join(entry(m, data) for m in data["methods"]) + "\n</div>"
 
 
+def index_md(data):
+    """手法の名で一件へ直に飛ぶ一覧。JS が無くても飛べる。括りの順に並べる"""
+    out = ['<nav class="mc-index" id="mc-index" aria-label="手法の名で飛ぶ">', '<p class="mc-tools__label">手法の名で飛ぶ</p>', "<ul>"]
+    for g, label in data["page_groups"].items():
+        ms = [m for m in data["methods"] if m["group"] == g]
+        if not ms:
+            continue
+        out.append(f'<li class="mc-index__group"><span class="mc-index__label">{_e(label)}</span><span class="mc-index__links">'
+                   + "".join(f'<a href="#md-{m["id"]}">{_e(m["name"])}</a>' for m in ms) + "</span></li>")
+    out += ["</ul>", "</nav>"]
+    return "\n".join(out)
+
+
 def lines_md(data, ids):
     """ほかの読み物に差し込む、括りごとの「名前（小窓）：一行」の並び（MD）。括りの順は page_groups の順"""
     by = {m["id"]: m for m in data["methods"]}
@@ -133,8 +150,9 @@ def lines_md(data, ids):
 
 def expand(md):
     """印を置き換える。戻り値は (md, 日付を取るファイルの並び)。"""
-    if MARK not in md and not LINES_RE.search(md):
+    if MARK not in md and INDEX not in md and not LINES_RE.search(md):
         return md, []
     data = json.loads(DATA.read_text(encoding="utf-8"))
     md = LINES_RE.sub(lambda mo: lines_md(data, mo.group(1).split(",")), md)
+    md = md.replace(INDEX, index_md(data))
     return md.replace(MARK, page_md(data)), [DATA]
