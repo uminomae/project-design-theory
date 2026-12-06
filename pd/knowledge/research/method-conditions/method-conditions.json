@@ -733,8 +733,19 @@
           "p": "p.68"
         },
         {
+          "k": "req",
           "t": "要求の行は、アジャイルが「Largely emergent; rapid change」（ほとんどが途中で現れ、すばやく変わる）、計画駆動が「Knowable early; largely stable」（早くに分かり、ほとんど安定している）です。",
           "p": "p.68"
+        },
+        {
+          "k": "size",
+          "t": "規模の行は、アジャイルが「Smaller teams and products」、計画駆動が「Larger teams and products」です。主な目的の行は、アジャイルが「Rapid value」、計画駆動が「High assurance」です。",
+          "p": "p.68"
+        },
+        {
+          "k": "assure",
+          "t": "計画駆動の手法が最も要るのは、高い確かさが要るソフトウェアだ、と書きます（「Plan-driven methods are most needed in high-assurance software」）。",
+          "p": "p.67"
         },
         {
           "k": "amount",
