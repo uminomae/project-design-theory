@@ -337,7 +337,7 @@
 段階と管理のふるまいの側（§3-3・§6。この記録のために本文を読んだもの）：
 
 - Merron, K., Fisher, D., & Torbert, W. R. (1987). Meaning making and management action. *Group & Organization Studies*, 12(3), 274–286. https://doi.org/10.1177/105960118701200304 。本文照合済（ボストン・カレッジの機関リポジトリの写しの Wayback。pp.276–283）
-- Rooke, D., & Torbert, W. R. (1998). Organizational transformation as a function of CEOs' developmental stage. *Organization Development Journal*, 16(1), 11–28。DOI は無い。本文照合済（ボストン・カレッジの機関リポジトリの写しの Wayback。写しに誌面の頁が刷られていないので、頁は誌面の始まりの 11 から数えた頁）
+- Rooke, D., & Torbert, W. R. (1998). Organizational transformation as a function of CEOs' developmental stage. *Organization Development Journal*, 16(1), 11–28。DOI は無い。本文照合済（ボストン・カレッジの機関リポジトリの写しの Wayback。写しに誌面の頁 11–28 が刷られている。この記録の頁は誌面の頁）
 - Bushe, G. R., & Gibbs, B. W. (1990). Predicting organization development consulting competence from the Myers-Briggs Type Indicator and stage of ego development. *Journal of Applied Behavioral Science*, 26(3), 337–357。本文照合済（著者のサイトに置かれた出版社の版面の走査。文字の層が無いので画像で読んだ。pp.337, 347, 349, 351, 353）
 
 段階の側：
