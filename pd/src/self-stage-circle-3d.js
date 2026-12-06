@@ -2,8 +2,8 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.183.0/build/three.m
 import { createTimeline, DEPTH } from './self-stage-circle-timeline.js';
 
 /* 元の図は0歳の断面。線・ラベルは同じ z=0 に置く。 */
-// 平面図を正面から離れて見て、点群のある −1・−i の側（左下）へ少し回った向き（2026-12-06）。
-const DEFAULT_PITCH = .32, DEFAULT_YAW = -.48;
+// 平面図を正面から離れて見て、筒が −1・−i の側（左下）へ伸び、その側の点群が開いて見える向き（2026-12-06）。
+const DEFAULT_PITCH = -.32, DEFAULT_YAW = .48;
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const TEXT_STYLE = [
   'font-family', 'font-size', 'font-weight', 'font-style',
