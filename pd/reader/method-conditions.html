@@ -122,9 +122,9 @@
 <nav class="mc-index" id="mc-index" aria-label="手法の名で飛ぶ">
 <p class="mc-tools__label">手法の名で飛ぶ</p>
 <ul>
-<li class="mc-index__group"><span class="mc-index__label">計画を先に立てる</span><span class="mc-index__links"><a href="#md-cpm">CPM（クリティカルパス法）</a><a href="#md-royce">大きなソフトウェアの開発の管理（ロイス）</a><a href="#md-ccpm">クリティカルチェーン（CCPM）</a></span></li>
-<li class="mc-index__group"><span class="mc-index__label">くり返して少しずつ作る</span><span class="mc-index__links"><a href="#md-iid">反復と増分の開発</a><a href="#md-agile">アジャイルの手法（総称）</a><a href="#md-xp">XP（エクストリーム・プログラミング）</a><a href="#md-scrum">スクラム</a><a href="#md-kanban">カンバン（ソフトウェア開発）</a><a href="#md-lean">リーンのソフトウェア開発（アジャイルに足す・移る）</a></span></li>
-<li class="mc-index__group"><span class="mc-index__label">環境に合わせて選び、組み合わせる</span><span class="mc-index__links"><a href="#md-homeground">合う場（ホームグラウンド）で選ぶ</a><a href="#md-cynefin">カネヴィン（状況の領域で見立てる）</a><a href="#md-wicked">厄介な問題（wicked problems）</a><a href="#md-hybrid">ハイブリッド（従来型とアジャイルの組み合わせ）</a><a href="#md-asg">アジャイル・ステージゲート（組み合わせ）</a></span></li>
+<li class="mc-index__group"><span class="mc-index__label">計画を先に立てる</span><span class="mc-index__links"><a href="#md-cpm">CPM（クリティカルパス法）</a><a href="#md-royce">大きなソフトウェアの開発の管理（ロイス）</a><a href="#md-ccpm">クリティカルチェーン（CCPM）</a><a href="#md-dapp">動的適応政策経路（DAPP）</a></span></li>
+<li class="mc-index__group"><span class="mc-index__label">くり返して少しずつ作る</span><span class="mc-index__links"><a href="#md-iid">反復と増分の開発</a><a href="#md-agile">アジャイルの手法（総称）</a><a href="#md-xp">XP（エクストリーム・プログラミング）</a><a href="#md-scrum">スクラム</a><a href="#md-kanban">カンバン（ソフトウェア開発）</a><a href="#md-lean">リーンのソフトウェア開発（アジャイルに足す・移る）</a><a href="#md-lastplanner">ラスト・プランナー</a></span></li>
+<li class="mc-index__group"><span class="mc-index__label">環境に合わせて選び、組み合わせる</span><span class="mc-index__links"><a href="#md-homeground">合う場（ホームグラウンド）で選ぶ</a><a href="#md-cynefin">カネヴィン（状況の領域で見立てる）</a><a href="#md-wicked">厄介な問題（wicked problems）</a><a href="#md-ssm">ソフトシステム方法論（SSM）</a><a href="#md-hybrid">ハイブリッド（従来型とアジャイルの組み合わせ）</a><a href="#md-asg">アジャイル・ステージゲート（組み合わせ）</a></span></li>
 </ul>
 </nav>
 
@@ -219,6 +219,42 @@
 <p class="mc-group">このページの括り：計画を先に立てる・手法</p>
 <details class="mc-src"><summary>出典</summary>
 <p>出典：<a href="https://doi.org/10.1016/S0272-6963(01)00054-7">Herroelen and Leus (2001)</a>「On the merits and pitfalls of critical chain scheduling」<i>Journal of Operations Management 19(5), pp.559–577</i>（<a href="https://web.archive.org/web/20170815130022/https://lirias.kuleuven.be/bitstream/123456789/202152/2/OR_0023.pdf">KU Leuven の機関リポジトリの、雑誌に載る前の研究報告。頁は PDF の頁</a>の本文で確認）</p>
+</details>
+</article>
+
+<article class="mc-entry" id="md-dapp" data-peek-title="動的適応政策経路（DAPP）" data-year="2013" data-group="plan" data-kind="method">
+<h3 class="mc-name">動的適応政策経路（DAPP） <span class="mc-en">Dynamic Adaptive Policy Pathways</span></h3>
+<p class="mc-gist">ハースノートたち（2013 年）は、先が深く不確かな長期の計画で、今すぐ取る策と、その策が目標を満たせなくなる点と、切り替えに向けた見張りを、一緒に組む方法を書きます。</p>
+<p class="mc-origin">原典：ハースノートたち、2013 年（<a href="https://doi.org/10.1016/j.gloenvcha.2012.12.006">Haasnoot, Kwakkel, Walker and ter Maat (2013)</a>）。オランダのライン川デルタの長期の水管理を例に、方法を示した論文です（p.485・p.490）。</p>
+<p class="mc-h">原典の呼び名と分け方</p>
+<p class="mc-terms" id="md-dapp-terms" data-peek-title="動的適応政策経路（DAPP）（ハースノートたち、2013 年）">策が計画の目標を満たせなくなる点を adaptation tipping point（適応の転換点）、前もって決めた策を始める条件を trigger（引き金）と呼びます（p.486）。策の使える期限を sell-by date と呼びます（p.489）。</p>
+<p class="mc-h">原典が書く、合う場と条件</p>
+<ul class="mc-list">
+<li>気候・人口・技術・経済だけでなく、人の好みや関係者の評価も変わりうる、深く不確かな場を扱います。一つの未来に合わせた計画は、その未来が外れれば失敗しやすい、と書きます。<span class="mc-page">（p.485）</span></li>
+<li id="md-dapp-success" data-peek-title="動的適応政策経路（DAPP）（ハースノートたち、2013 年）">初めの段で、成功を指標と目標値で定めます。策と道筋の良し悪しと、策の使える期限は、この定めで測ります。<span class="mc-page">（p.489）</span></li>
+<li>多くの策は、期限が来てすぐには打てないので、準備の時間を見込みます。引き金の考え方が、その時間を見つける助けになる、と書きます。<span class="mc-page">（p.495）</span></li>
+</ul>
+<p class="mc-h">原典が書く利点</p>
+<ul class="mc-list">
+<li id="md-dapp-now" data-peek-title="動的適応政策経路（DAPP）（ハースノートたち、2013 年）">今すぐ取る策、先の策の道を開けておくために今取る策、見張りの仕組みを、一つの計画に書きます。<span class="mc-page">（p.490）</span></li>
+<li>計画を立てる人に、時間をかけた適応を計画に入れさせ、何を今して何を先に延ばせるかを、はっきり考えさせる、と書きます。<span class="mc-page">（p.495）</span></li>
+</ul>
+<p class="mc-h">原典が書く限り</p>
+<ul class="mc-list">
+<li id="md-dapp-vague" data-peek-title="動的適応政策経路（DAPP）（ハースノートたち、2013 年）">策と道筋の成否を決めるには目標が数で要るのに、政策の側は目標をあいまいにしておくことがある、と書きます。<span class="mc-page">（p.496）</span></li>
+<li id="md-dapp-detect" data-peek-title="動的適応政策経路（DAPP）（ハースノートたち、2013 年）">気候の変化、とくに極端な現象の変化は、自然の揺れが大きく、測った期間も短いので、見分けにくい、と書きます。土地の使い方・人口・海面の上昇のように、ゆっくり進む変化は見分けやすい、とします。<span class="mc-page">（p.495）</span></li>
+<li>道筋の図は、目的が一つにまとまるときに最もよく働く、と書きます。<span class="mc-page">（p.496）</span></li>
+<li id="md-dapp-virtual" data-peek-title="動的適応政策経路（DAPP）（ハースノートたち、2013 年）">例は、実在の政策の問題に着想を得た、仮の世界での当てはめです。使える速い模型が無かったので、策の効き目と使える期限は、専門家の判断と前の調べの結果から定性的に見積もった、と断っています。計画の手法の効き目は短い間には証明できない、という先行の文も引いています。<span class="mc-page">（p.486・p.496）</span></li>
+</ul>
+<p class="mc-h">原典が書く、使われた事例と広がり</p>
+<ul class="mc-list">
+<li>この例は、オランダのデルタ計画の、適応の計画の手引きに取り入れられた、と書きます。<span class="mc-page">（p.495）</span></li>
+</ul>
+<p class="mc-h">その後の論文</p>
+<p class="mc-empty">🚧 工事中</p>
+<p class="mc-group">このページの括り：計画を先に立てる・手法</p>
+<details class="mc-src"><summary>出典</summary>
+<p>出典：<a href="https://doi.org/10.1016/j.gloenvcha.2012.12.006">Haasnoot, Kwakkel, Walker and ter Maat (2013)</a>「Dynamic adaptive policy pathways: A method for crafting robust decisions for a deeply uncertain world」<i>Global Environmental Change 23(2), pp.485–498</i>（<a href="https://ris.utwente.nl/ws/files/247793059/Haasnoot2013dynamic.pdf">トゥウェンテ大学の機関リポジトリにある出版社の版</a>の本文で確認）</p>
 </details>
 </article>
 
@@ -401,6 +437,44 @@
 </details>
 </article>
 
+<article class="mc-entry" id="md-lastplanner" data-peek-title="ラスト・プランナー" data-year="2003" data-group="iterate" data-kind="method">
+<h3 class="mc-name">ラスト・プランナー <span class="mc-en">Last Planner</span></h3>
+<p class="mc-gist">バラードとハウエル（2003 年）は、建設の現場で、制約が外れた作業だけを週の計画に入れ、やる人が約束する仕組みを書きます。不確実で込み入っていて、急ぐ案件に最もよく当てはまる、とします。</p>
+<p class="mc-origin">原典：バラードとハウエル、2003 年（<a href="https://www.iglc.net/papers/details/227/pdf">Ballard and Howell (2003)</a>）。1992 年から使われてきた手法を、提唱者が書き直した論文です（PDF p.2）。最初に提唱した文は本文を確かめられなかったので、この論文で示します。</p>
+<p class="mc-h">原典の呼び名と分け方</p>
+<p class="mc-terms" id="md-lastplanner-terms" data-peek-title="ラスト・プランナー（バラードとハウエル、2003 年）">現場の作業員の側に立って次の作業を決める、最前線の監督の人たちを「last planners」と呼びます（PDF p.10）。工程の段（phase）ごとに、専門の作業の組どうしの引き渡しを決めた工程表を phase schedule と呼び、これが週の計画の目標になります（PDF p.6・p.9）。</p>
+<p class="mc-h">原典が書く、合う場と条件</p>
+<ul class="mc-list">
+<li id="md-lastplanner-dynamic" data-peek-title="ラスト・プランナー（バラードとハウエル、2003 年）">不確実で、込み入っていて、急ぐ案件に最もよく当てはまる、と 1996 年から言ってきた、と書きます。<span class="mc-page">（PDF p.2）</span></li>
+<li>専門の会社や作業の組のあいだに引き渡しが何度もあり、同じ場所や揚重の機械を分け合う場を前提にします。作業の流れを見ずに契約を組むと、この依存が抜け落ち、調整が現場の作業員に残される、と書きます。<span class="mc-page">（PDF p.4）</span></li>
+<li id="md-lastplanner-sound" data-peek-title="ラスト・プランナー（バラードとハウエル、2003 年）">週の計画に入れるのは、制約が全部外れていて、約束する人がやれると確信した作業だけ、という決まりを置きます。<span class="mc-page">（PDF p.11）</span></li>
+</ul>
+<p class="mc-h">原典が書く利点</p>
+<ul class="mc-list">
+<li>段の工程表は、関わる会社の代表が集まり、完了の日から逆にたどって組みます。所要時間に余裕を足さずに見積もり、残った余裕をどの作業に配るかを、皆の前で決めます。<span class="mc-page">（PDF pp.7–9）</span></li>
+<li id="md-lastplanner-learn" data-peek-title="ラスト・プランナー（バラードとハウエル、2003 年）">約束が果たせなかった訳を「五つのなぜ」で探し、同じ訳でくり返さないようにすることを勧めます。計画どおりに済んだ割合（PPC）は、その高さより、どれだけ速く良くなるかを見る、とします。<span class="mc-page">（PDF p.10）</span></li>
+</ul>
+<p class="mc-h">原典が書く限り</p>
+<ul class="mc-list">
+<li id="md-lastplanner-rules" data-peek-title="ラスト・プランナー（バラードとハウエル、2003 年）">段ごとに違う約束の決まりを、専門の会社どうしが共有して守ることに、強く依る、と書きます。<span class="mc-page">（PDF p.11）</span></li>
+<li>上の管理者が、週の計画を細かく指図しがちなことを心配しています。<span class="mc-page">（PDF p.11）</span></li>
+<li>失敗の訳から学ぶ部分は、跡が残る形では使われていない、と書きます。<span class="mc-page">（PDF p.10）</span></li>
+<li>作業の所要時間のばらつきが減ったかは、これから測るべき問いとして置いています。<span class="mc-page">（PDF pp.11–12）</span></li>
+</ul>
+<p class="mc-h">原典が書く、使われた事例と広がり</p>
+<ul class="mc-list">
+<li>1992 年からいくつかの国で使われ、1998 年の論文のあとに広がった、と書きます。米国・英国・デンマーク・フィンランド・ペルーなど 11 の国を挙げます。<span class="mc-page">（PDF p.2）</span></li>
+</ul>
+<p class="mc-h">その後の論文</p>
+<ul class="mc-list mc-studies">
+<li><span class="mc-role">理論</span><a href="https://www.iglc.net/papers/details/195/pdf">Koskela and Howell (2002)</a><br>ラスト・プランナーとスクラムを、従来のプロジェクト管理の理論の土台を退けた二つの手法として並べ、その土台に代わる理論で説明した論文です。<span class="mc-page">（p.1・p.4）</span><br><span id="md-lastplanner-talk" data-peek-title="ラスト・プランナー（バラードとハウエル、2003 年）">週の段取りは、始める合図を出すだけでなく、班どうしが約束を交わす二方向の会話だ、と読みます。<span class="mc-page">（pp.5–6）</span></span><br>ほかの文献の報告として、生産性が 10〜40% 上がった数を引きます。この論文の中では、どう比べたかは書かれていません。<span class="mc-page">（p.5）</span></li>
+</ul>
+<p class="mc-group">このページの括り：くり返して少しずつ作る・手法</p>
+<details class="mc-src"><summary>出典</summary>
+<p>出典：<a href="https://www.iglc.net/papers/details/227/pdf">Ballard and Howell (2003)</a>「An update on Last Planner」<i>Proceedings of the 11th Annual Conference of the International Group for Lean Construction（IGLC-11）</i>（<a href="https://www.iglc.net/papers/details/227/pdf">国際リーン建設研究会の公開の論文の PDF。誌面に頁が無いので PDF の頁で示す</a>の本文で確認）／<a href="https://www.iglc.net/papers/details/195/pdf">Koskela and Howell (2002)</a>「The theory of project management: Explanation to novel methods」<i>Proceedings of the 10th Annual Conference of the International Group for Lean Construction（IGLC-10）</i>（<a href="https://www.iglc.net/papers/details/195/pdf">国際リーン建設研究会の公開の論文の PDF。頁は誌面の頁</a>の本文で確認）</p>
+</details>
+</article>
+
 <article class="mc-entry" id="md-homeground" data-peek-title="合う場（ホームグラウンド）で選ぶ" data-year="2002" data-group="select" data-kind="frame">
 <h3 class="mc-name">合う場（ホームグラウンド）で選ぶ <span class="mc-en">home ground</span></h3>
 <p class="mc-gist">ベーム（2002 年）は、どの進め方にも、そのプロジェクトの性質に合う「本拠地」があるとし、性質が混じる案件には両方を組み合わせる進め方を勧めます。</p>
@@ -493,6 +567,41 @@
 </details>
 </article>
 
+<article class="mc-entry" id="md-ssm" data-peek-title="ソフトシステム方法論（SSM）" data-year="1999" data-group="select" data-kind="method">
+<h3 class="mc-name">ソフトシステム方法論（SSM） <span class="mc-en">Soft Systems Methodology</span></h3>
+<p class="mc-gist">チェックランド（1999 年）は、見方のぶつかる込み入った場で、見方ごとの模型を議論の材料にし、見方のあいだの折り合いを探して、改善の行動を取れるようにする、と書きます。</p>
+<p class="mc-origin">原典：チェックランド、1999 年（<a href="https://proceedings.systemdynamics.org/1999/PAPERS/KEYNOTE3.PDF">Checkland (1999)</a>）。30 年の作り直しを振り返った基調講演の論旨を、一頁にまとめた文です。頁の代わりに節の番号で示します。</p>
+<p class="mc-h">原典の呼び名と分け方</p>
+<p class="mc-terms" id="md-ssm-terms" data-peek-title="ソフトシステム方法論（SSM）（チェックランド、1999 年）">工学のやり方（hard）は世界をシステムと見る側、SSM（soft）は世界を問題をはらむものと見て、問う過程の方を学びのシステムとして組む側だ、と分けます（§IV）。リッチ・ピクチャー、社会と政治の分析、模型づくり、模型で議論を組むこと、などの細かな手順を持ちます（§V）。</p>
+<p class="mc-h">原典が書く、合う場と条件</p>
+<ul class="mc-list">
+<li id="md-ssm-messy" data-peek-title="ソフトシステム方法論（SSM）（チェックランド、1999 年）">人が目的をもって動こうとしていて、見方のぶつかる、込み入った管理の問題の場を扱います。目的を与えられたものとして手段を比べる工学のやり方（システム工学）を、そうした場で使おうとして失敗したところから生まれた、と書きます。<span class="mc-page">（§II・§III）</span></li>
+<li>ある人のテロは別の人の自由の戦いだ、と受け入れ、一つの見方をはっきり言ってから、その見方に立つ模型を作ります。<span class="mc-page">（§III）</span></li>
+</ul>
+<p class="mc-h">原典が書く利点</p>
+<ul class="mc-list">
+<li id="md-ssm-accommodation" data-peek-title="ソフトシステム方法論（SSM）（チェックランド、1999 年）">いくつかの模型を、込み入った場を問い直す材料にして、変化についての議論を組みます。議論が探すのは、ぶつかる見方のあいだの折り合い（accommodation）で、それが改善の行動を取れるようにする、と書きます。<span class="mc-page">（§III）</span></li>
+<li>関わる人の中に、理想としては終わりの無い学びの回りを起こして、社会の気がかりな場を良くすることを目指す、というフォン・ビューローの言葉を引きます。<span class="mc-page">（§III）</span></li>
+</ul>
+<p class="mc-h">原典が書く限り</p>
+<ul class="mc-list">
+<li id="md-ssm-undecidable" data-peek-title="ソフトシステム方法論（SSM）（チェックランド、1999 年）">方法論としては決めきれない、と書きます。使うたびに、紙の上の方法・使う人・場の見え方の三つが切り離せずに関わり、結果はその混ざり方で変わる、とします。<span class="mc-page">（§VI）</span></li>
+<li>初めは段を追う手順として教えるが、熟した使い方は、方法でなく場に導かれる、と書きます。<span class="mc-page">（§VII）</span></li>
+</ul>
+<p class="mc-h">原典が書く、使われた事例と広がり</p>
+<ul class="mc-list">
+<li>ランカスター大学で 30 年近く、行動研究のくり返しの中で作り直されてきた、と書きます。<span class="mc-page">（§I）</span></li>
+</ul>
+<p class="mc-h">その後の論文</p>
+<ul class="mc-list mc-studies">
+<li><span class="mc-role">事例研究</span><a href="https://doi.org/10.3390/ijerph19148462">Goto and Miura (2022)</a><br>愛知県の一つの市で、医療と介護をつなぐ調整役の活動の資料と報告をもとに、SSM の七つの段のうち四つめまでを使って課題を整理した事例研究です。<span class="mc-page">（pp.2–3）</span><br><span id="md-ssm-model" data-peek-title="ソフトシステム方法論（SSM）（チェックランド、1999 年）">第 1・2 段は関係者の資料から著者がまとめ、第 3・4 段の概念の模型は著者が組みました。模型を今の場と比べて行動にする段は行わず、調整役に返せば、より現実的な計画を作れる、と見込みを書きます。<span class="mc-page">（p.3・p.7）</span></span><br>一つの市の事例で、病院の無い市もあるほかの市には当てはまらないかもしれない、と断っています。<span class="mc-page">（p.8）</span></li>
+</ul>
+<p class="mc-group">このページの括り：環境に合わせて選び、組み合わせる・手法</p>
+<details class="mc-src"><summary>出典</summary>
+<p>出典：<a href="https://proceedings.systemdynamics.org/1999/PAPERS/KEYNOTE3.PDF">Checkland (1999)</a>「Soft Systems Methodology: a 30-year retrospective」<i>Proceedings of the 1999 International System Dynamics Conference（基調講演の論旨の要約）</i>（<a href="https://proceedings.systemdynamics.org/1999/PAPERS/KEYNOTE3.PDF">国際システム・ダイナミクス学会の公開の PDF。頁が無いので節の番号で示す</a>の本文で確認）／<a href="https://doi.org/10.3390/ijerph19148462">Goto and Miura (2022)</a>「Using the Soft Systems Methodology to link healthcare and long-term care delivery systems: A case study of community policy coordinator activities in Japan」<i>International Journal of Environmental Research and Public Health 19(14), 8462</i>（<a href="https://mdpi-res.com/d_attachment/ijerph/ijerph-19-08462/article_deploy/ijerph-19-08462.pdf">出版社のオープンアクセスの PDF。頁は誌面の頁</a>の本文で確認）</p>
+</details>
+</article>
+
 <article class="mc-entry" id="md-hybrid" data-peek-title="ハイブリッド（従来型とアジャイルの組み合わせ）" data-year="2017" data-group="select" data-kind="mix">
 <h3 class="mc-name">ハイブリッド（従来型とアジャイルの組み合わせ） <span class="mc-en">Hybrid development approaches</span></h3>
 <p class="mc-gist">クリュンダーたち（2019 年）の国際調査では、分析した回答 732 件のうち 562 件（76.8%）が、組み合わせたやり方を使っていると答えました。まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、とも書きます（効果の大きさは小さい、と断ります）。</p>
@@ -569,7 +678,7 @@
 
 
 <p>載せたのは、査読のある論文と会議の論文のうち、Claude が本文を開いて頁を確かめたものだけです。手法の説明は、論文が書いたことの要約で、英語の短い引用は原文のままにしています。「合う場と条件」には、著者が書いた前提と、条件で結果が変わった観測を置きます。使われた事例・広がりの記録・使っている割合の数は、「使われた事例と広がり」に分けました。</p>
-<p>一件の頭の「原典」は、手法を提唱した論文です。提唱の論文の本文を確かめられなかった手法は、その旨を一件の頭に書き、その手法を調べた論文（総説・調査・事例研究など）で示しています。「その後の論文」の欄の役の名（総説・調査・事例研究・実証・検証・批判・歴史）は、論文が何をしたものかを、このページが一語で添えたものです。</p>
+<p>一件の頭の「原典」は、手法を提唱した論文です。提唱の論文の本文を確かめられなかった手法は、その旨を一件の頭に書き、その手法を調べた論文（総説・調査・事例研究など）で示しています。「その後の論文」の欄の役の名（総説・調査・事例研究・実証・検証・批判・歴史・理論）は、論文が何をしたものかを、このページが一語で添えたものです。</p>
 </div></details>
             </article>
             <footer class="reader-footer">
