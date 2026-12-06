@@ -72,6 +72,10 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
 .note.claude b { color: var(--claude); }
 .note small { color: var(--muted); font-size: 0.75rem; }
 .note p { margin: 2px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.tabs { display: flex; gap: 6px; }
+.tab { background: none; border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; font-size: 0.85rem; color: var(--muted); }
+.tab[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); font-weight: 700; }
+.outcome { margin: 0; font-size: 0.82rem; color: var(--muted); overflow-wrap: anywhere; }
 .toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); background: var(--ink); color: var(--bg); padding: 8px 16px; border-radius: 8px; font-size: 0.85rem; max-width: calc(100% - 32px); z-index: 20; }
 </style>
 
@@ -86,6 +90,11 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
     <textarea id="cap-text" placeholder="一行目が題になります" aria-label="付箋に書くこと"></textarea>
     <div class="row"><button type="submit" class="primary" id="cap-send">置く</button></div>
   </form>
+
+  <div class="tabs" role="tablist">
+    <button type="button" class="tab" role="tab" id="tab-open" aria-selected="true">開いている</button>
+    <button type="button" class="tab" role="tab" id="tab-arch" aria-selected="false">しまったもの</button>
+  </div>
 
   <div class="list" id="list"><div class="empty">読み込んでいます…</div></div>
 </div>
@@ -116,6 +125,9 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
   const open = new Set();
   const drafts = new Map();
   let picking = null;
+  // しまったもの：開いたときに一度だけ読む（新しい順に 100 件まで）。見るだけで、「戻す」で開いている付箋に戻せる
+  let view = "open", archive = null, archLoading = false;
+  const archOpen = new Set();
 
   function toast(msg) { const t = $("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => { t.hidden = true; }, 2600); }
   function setConn(msg, bad) { const c = $("conn"); c.textContent = msg; c.classList.toggle("bad", !!bad); }
@@ -199,9 +211,80 @@ textarea { width: 100%; resize: vertical; border: 1px solid var(--line); border-
     return card;
   }
 
+  function renderArchived(id, d) {
+    const card = el("article", "item");
+    const top = el("div", "top");
+    const t = el("button", "title"); t.type = "button"; t.setAttribute("aria-expanded", String(archOpen.has(id)));
+    t.append(d.title || firstLine(d.text || "") || "（題なし）");
+    t.append(el("small", null, "しまった " + fmt(d.closedAt)));
+    t.addEventListener("click", () => { if (archOpen.has(id)) archOpen.delete(id); else archOpen.add(id); render(); });
+    const cur = SLABEL[d.status] ? d.status : "new";
+    top.append(t, el("span", "st " + cur, SLABEL[cur])); card.append(top);
+    if (d.outcome) card.append(el("p", "outcome", d.outcome));
+    const lc = lastClaude(d);
+    if (lc && !archOpen.has(id)) { const p = el("p", "last"); p.title = lc.text || ""; p.append(el("b", null, "Claude")); linkify(p, lc.text || ""); card.append(p); }
+    if (archOpen.has(id)) {
+      const body = el("div", "body");
+      body.append(el("p", "fulltext", d.text || ""));
+      const notes = (d.thread || []).filter(x => x && x.kind !== "status" && x.text);
+      if (notes.length) {
+        const ol = el("ol", "notes");
+        for (const x of notes) {
+          const li = el("li", x.from === "claude" ? "note claude" : "note");
+          li.append(el("b", null, x.from === "claude" ? "Claude" : "書き足し"), el("small", null, fmt(x.at)));
+          const p = el("p"); linkify(p, x.text); li.append(p); ol.append(li);
+        }
+        body.append(ol);
+      }
+      const row = el("div", "row");
+      const back = el("button", "quiet", "戻す"); back.type = "button"; back.addEventListener("click", () => restoreItem(id));
+      row.append(back); body.append(row); card.append(body);
+    }
+    return card;
+  }
+
+  async function loadArchive() {
+    if (!db || archLoading) return;
+    archLoading = true; render();
+    try {
+      const snap = await db.collection("archive").orderBy("closedAt", "desc").limit(100).get();
+      archive = snap.docs.map(x => [x.id, x.data()]);
+    } catch { archive = null; toast("しまったものを読めませんでした。少し置いてもう一度開いてください。"); }
+    archLoading = false; render();
+  }
+
+  async function restoreItem(id) {
+    const hit = (archive || []).find(([k]) => k === id); if (!hit) return;
+    const { closedAt, outcome, linksCleared, ...rest } = hit[1];
+    const now = iso();
+    const ok = await withDb(async () => {
+      await db.doc("items/" + id).set({ ...rest, updatedAt: now });
+      await db.doc("archive/" + id).delete();
+    }, "戻しました");
+    if (ok) { archive = archive.filter(([k]) => k !== id); archOpen.delete(id); render(); }
+  }
+
+  function setView(v) {
+    view = v;
+    $("tab-open").setAttribute("aria-selected", String(v === "open"));
+    $("tab-arch").setAttribute("aria-selected", String(v === "arch"));
+    if (v === "arch") loadArchive(); else render();
+  }
+  $("tab-open").addEventListener("click", () => setView("open"));
+  $("tab-arch").addEventListener("click", () => setView("arch"));
+
   function render() {
     const a = document.activeElement; const aid = a && a.id;
     const list = $("list"); list.textContent = "";
+    if (view === "arch") {
+      if (!db) { list.append(el("div", "empty", "この表示では帳面を読めません。claude.ai で開いてください。")); return; }
+      if (archLoading || !archive) { list.append(el("div", "empty", archLoading ? "読み込んでいます…" : "読めませんでした。")); return; }
+      if (!archive.length) { list.append(el("div", "empty", "しまったものはありません。")); return; }
+      list.append(el("div", "outcome", `しまったもの 新しい順に ${archive.length} 件（30 日たったものは消えます）`));
+      for (const [id, d] of archive) list.append(renderArchived(id, d));
+      if (aid) { const again = document.getElementById(aid); if (again) again.focus(); }
+      return;
+    }
     if (!loaded) { list.append(el("div", "empty", db ? "読み込んでいます…" : "この表示では帳面を読めません。claude.ai で開いてください。")); return; }
     if (!items.size) { list.append(el("div", "empty", "付箋はありません。")); return; }
     const all = [...items.entries()].sort((x, y) => (y[1].createdAt || "").localeCompare(x[1].createdAt || ""));
