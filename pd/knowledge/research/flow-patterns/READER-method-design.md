@@ -3,7 +3,7 @@
 <div class="reader-lead glow-card" id="mg-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>プロジェクトデザイン、つまりプロジェクトを設計することでは、どの管理手法を採るか、という問いに必ず出会います。計画を先に立てるか、くり返して少しずつ作るか。手法の論文を並べると、どの手法にも、合う場と合わない場が書かれていました。</p>
 <p>このページは、その問いの全体を見渡します。状況を見立てる面と、手法の大まかな系譜と、型を組み合わせる見方を並べ、詳しい中身は、視点ごとのページに送ります。</p>
-<p>Claude が論文を調べて組んだページです。🚧 まだ中途半端なページです。視点ごとのページは、まだ二つです。</p>
+<p>Claude が論文を調べて組んだページです。🚧 まだ中途半端なページです。視点ごとのページは三つで、生産の形・合意・測り方の面には、まだありません。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -52,7 +52,7 @@
 
 - **計画を先に立てる**：作業の順と日程を先に決め、計画から外れたときに手を打つ側です。<a href="method-conditions.html#md-cpm" data-peek-remote>CPM</a>（1959 年）や、ウォーターフォールの元と言われる<a href="method-conditions.html#md-royce" data-peek-remote>ロイスの論文</a>（1970 年）、<a href="method-conditions.html#md-ccpm" data-peek-remote>クリティカルチェーン</a>があります。
 - **くり返して少しずつ作る**：短い周回ごとに作り、確かめ、直す側です。<a href="method-conditions.html#md-iid" data-peek-remote>反復と増分の開発</a>、<a href="method-conditions.html#md-agile" data-peek-remote>アジャイルの手法</a>（<a href="method-conditions.html#md-xp" data-peek-remote>XP</a>・<a href="method-conditions.html#md-scrum" data-peek-remote>スクラム</a>）や、<a href="method-conditions.html#md-kanban" data-peek-remote>カンバン</a>・<a href="method-conditions.html#md-lean" data-peek-remote>リーン</a>があります。
-- **環境に合わせて選ぶ・組み合わせる**：どの型にも合う場があると見て、状況から選び、混ぜる側です。<a href="method-conditions.html#md-wicked" data-peek-remote>厄介な問題</a>（1973 年）、<a href="method-conditions.html#md-homeground" data-peek-remote>合う場で選ぶ見方</a>（2002 年）、<a href="method-conditions.html#md-cynefin" data-peek-remote>カネヴィン</a>（2003 年）、<a href="method-conditions.html#md-hybrid" data-peek-remote>ハイブリッド</a>があります。
+- **環境に合わせて選び、組み合わせる**：どの型にも合う場があると見て、状況から選び、混ぜる側です。<a href="method-conditions.html#md-wicked" data-peek-remote>厄介な問題</a>（1973 年）、<a href="method-conditions.html#md-homeground" data-peek-remote>合う場で選ぶ見方</a>（2002 年）、<a href="method-conditions.html#md-cynefin" data-peek-remote>カネヴィン</a>（2003 年）、<a href="method-conditions.html#md-hybrid" data-peek-remote>ハイブリッド</a>があります。
 
 三つの括りは、古い順に入れ替わってきたものではありません。くり返しの工夫の<a href="method-conditions.html#md-iid-root" data-peek-remote>根は 1930 年代</a>にあり、ロイスも、要の所を<a href="method-conditions.html#md-royce-twice" data-peek-remote>二度作ること</a>を勧めていました。カーツとスノーデンは、状況の領域のどれも<a href="method-conditions.html#md-cynefin-none" data-peek-remote>ほかより望ましくはない</a>と書いています。後から出た手法ほど良い、とは読めません。
 
@@ -65,11 +65,12 @@
 手法の論文を並べると、進め方を一つの型で選ぶより、組み合わせる見方が多く出てきます。
 
 - ベームは、どの進め方にも合う場があるとし、性質が混じる案件には、<a href="method-conditions.html#md-homeground-mix" data-peek-remote>両方を組み合わせる進め方</a>を勧めました（2002 年）。
-- 組み合わせたやり方の調べでは、<a href="method-conditions.html#md-hybrid-klunder" data-peek-remote>分析した回答 732 件のうち 562 件（76.8%）が、組み合わせたやり方を使っていると答えました</a>。プロジェクト管理や実装などの分野ごとに見た調べでは、<a href="method-conditions.html#md-hybrid-kuhrmann" data-peek-remote>全部の分野をそろえて、アジャイル寄り・従来型寄り・半々のどれかで進める回答は 83 件（約 15%）</a>でした。
+- クリュンダーたち（2019 年）の国際調査では、<a href="method-conditions.html#md-hybrid-klunder" data-peek-remote>分析した回答 732 件のうち 562 件（76.8%）が、組み合わせたやり方を使っていると答えました</a>。
+- クールマンたち（2022 年）は、別の国際調査の回答 556 件を、プロジェクト管理や実装などの分野ごとに見ました。<a href="method-conditions.html#md-hybrid-kuhrmann" data-peek-remote>全部の分野をそろえて、アジャイル寄り・従来型寄り・半々のどれかで進める回答は 83 件</a>で、556 件の約 15% でした。
 
-それなら、どの状況ならどの組み合わせがよいのでしょうか。829 件の回答から、使われている手法の群と状況の要因の結びつきを調べた論文では、どの群が使われるかに効いた要因は、案件や製品の規模・用途の分野・重要度の一部など、わずかでした（クリュンダーたち、2020 年、p.1）。同じ論文は、案件ごとに進め方を仕立てる作業は、証拠よりも、その場の必要と経験にもとづいて行われているようだ、とも書いています（p.1）。どの状況ならどの組み合わせ、という確かな規則は、まだ論文の上には立っていない、と読めます。
+それなら、どの状況ならどの組み合わせがよいのでしょうか。クリュンダーたちは次の論文で、829 件の回答から、使われている手法の群と状況の要因の結びつきを調べました。どの群が使われるかに効いた要因は、案件や製品の規模・用途の分野・重要度の一部など、わずかでした（クリュンダーたち、2020 年、p.1・p.2）。同じ論文は、先行研究を引いて、案件ごとに進め方を仕立てる作業は、証拠よりも、その場の必要と経験にもとづいて行われているようだ、とも書いています（p.1）。どの状況ならどの組み合わせ、という確かな規則は、まだ論文の上には立っていない、と読めます。
 
-だから、進め方は、部品に分けて組むと考えやすくなります。区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りのような部品ごとに、状況に合うものを選び、進めながら直します。部品の分け方と、部品ごとの組み方は、「<a href="method-stages.html">メンバーの発達段階から、進め方をデザインする</a>」に置いています。
+そこでこのサイトは、進め方を部品に分けて組む案を置きます。区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りのような部品ごとに、状況に合うものを選び、進めながら直します。部品の分け方と、部品ごとの組み方は、「<a href="method-stages.html">メンバーの発達段階から、進め方をデザインする</a>」に置いています。
 
 <details><summary>出典</summary>
 
@@ -81,7 +82,7 @@
 
 <!--OPEN-->
 
-進め方を組む手順の最初の段は、状況を見立てることです。手法の論文が書いた合う場の条件を並べると、見る面は、環境の側と人の側に分けて考えられます。これに、関わる人との合意と、進み具合の測り方の二つの面を足します。どの面も「この面を見る」までで、「この面ならこの手法」という決まりではありません。
+進め方を組む手順の最初の段は、状況を見立てることです。手法の論文が書いた合う場の条件を並べると、見る面は、環境の側と人の側に分けて考えられます。これに、生産の形と人数、関わる人との合意、進み具合の測り方の三つの面を足します。どの面も「この面を見る」までで、「この面ならこの手法」という決まりではありません。
 
 ### 環境の側
 
@@ -92,28 +93,27 @@
 
 ### 生産の形と、人数が制約になるか
 
-同じ要求でも、何をどう作り、何人で作るかで、進め方の前提は変わります。いまは、生成 AI が仕事に入ったことで、人数が制約になるかの見え方も変わりつつあります。
+同じ要求でも、何をどう作り、何人で作るかで、進め方の前提は変わります。生成 AI が仕事に入ったことで、人数が制約になるかを調べた論文が出ています。
 
 - 生成 AI を入れた顧客対応の調べでは、1 時間に解決する件数が平均 15% 上がり、伸びは経験が浅く技能の低い人に大きく出ました（ブリニョルフソンたち、2025 年、p.889）。
-- コンサルタントの実験では、AI の得意な範囲の課題では速く質も高くなり、範囲の外の課題では正答の割合が下がりました（デラクアたち、2026 年 a、要旨）。
-- 製品開発の一日の課題では、AI を使う一人が、AI を使わない二人組と同じ水準の質でした（デラクアたち、2026 年 b、p.1217）。
+- 製品開発の一日の課題では、AI を使う一人が、AI を使わない二人組と同じ水準の質でした（デラクアたち、2026 年、p.1217）。
 - 一人の会社では、確認と判断が一人に集まることが限界になる、という概念の論文もあります（レトコチェリたち、2026 年）。
 
-生産の形を、製造業・IT のサービス・AI での一人の起業のような一つの札で決めるより、仕事が定型か例外が多いか、AI の得意な範囲の内か、確認と判断を誰が担うかを分けて見るほうが、人の見立てとつなぎやすそうです。顧客対応の調べでは、経験の浅い人に大きな伸びが見られました。コンサルタントの実験では、AI を使うと正答の割合が下がる課題もありました。そこで、どの仕事を誰が確かめるかも、ここでは設計の問いに加えます。
+ここでは、生産の形を、仕事が定型か例外が多いか、AI の得意な範囲の内か、確認と判断を誰が担うか、に分けて見る案を置きます。どの仕事を誰が確かめるかも、設計の問いに加えます。
 
 <details><summary>出典</summary>
 
-出典：[Brynjolfsson, Li and Raymond (2025)](https://doi.org/10.1093/qje/qjae044)「Generative AI at work」*The Quarterly Journal of Economics* 140(2), pp.889–942（[MIT 経済学部のサイトの写し](https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf)の本文で確認。p.889）／[Dell'Acqua ほか (2026a)](https://doi.org/10.1287/orsc.2025.21838)「Navigating the jagged technological frontier」*Organization Science* 37(2), pp.403–423（[出版社の要旨](https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838)で確認）／[Dell'Acqua ほか (2026b)](https://doi.org/10.1287/orsc.2025.20702)「The cybernetic teammate: A field experiment on generative AI and teamwork」*Organization Science* 37(4), pp.1217–1242（[共著者のサイトの写し](https://www.raffaellasadun.com/papers/dellacqua-et-al-2026-cybernetic-teammate.pdf)の本文で確認。p.1217）／[Retkoceri, Hossan and Wolfs (2026)](https://doi.org/10.3390/admsci16110538)「Reconceptualizing the business model canvas for the AI-augmented solo venture」*Administrative Sciences* 16(11), 538（[出版社の全文](https://www.mdpi.com/2076-3387/16/11/538)の本文で確認）
+出典：[Brynjolfsson, Li and Raymond (2025)](https://doi.org/10.1093/qje/qjae044)「Generative AI at work」*The Quarterly Journal of Economics* 140(2), pp.889–942（[MIT 経済学部のサイトの写し](https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf)の本文で確認。p.889）／[Dell'Acqua ほか (2026)](https://doi.org/10.1287/orsc.2025.20702)「The cybernetic teammate: A field experiment on generative AI and teamwork」*Organization Science* 37(4), pp.1217–1242（[共著者のサイトの写し](https://www.raffaellasadun.com/papers/dellacqua-et-al-2026-cybernetic-teammate.pdf)の本文で確認。p.1217）／[Retkoceri, Hossan and Wolfs (2026)](https://doi.org/10.3390/admsci16110538)「Reconceptualizing the business model canvas for the AI-augmented solo venture」*Administrative Sciences* 16(11), 538（[出版社の全文](https://www.mdpi.com/2076-3387/16/11/538)の本文で確認）
 
 </details>
 
 ### 人の側
 
 - **知識と技能・協働**：ベームの合う場の表は、一行目に<a href="method-conditions.html#md-homeground-dev" data-peek-remote>開発者の行</a>を置き、知識と技能と、同じ場所での協働を挙げます。<a href="method-conditions.html#md-homeground-premium" data-peek-remote>優れた人がいないとき</a>の危うさにも触れています。
-- **経験**：XP は<a href="method-conditions.html#md-xp-exp" data-peek-remote>経験のあるチームで最もよく働く</a>、という主張が報告されています。一方で、<a href="method-conditions.html#md-homeground-pair" data-peek-remote>経験のある人と若手を交ぜた案件</a>は、どちらの進め方でも成功した、とベームは書きます。
-- **裁量と自律**：要求の変化が大きいとき、<a href="method-conditions.html#md-xp-control" data-peek-remote>裁量を誰に与えるか</a>で、手法の効き目が変わりました。スクラムの事例では、<a href="method-conditions.html#md-scrum-autonomy" data-peek-remote>個人の自律とチームの自律がぶつかる所</a>が書かれています。
+- **経験**：XP は<a href="method-conditions.html#md-xp-exp" data-peek-remote>経験のあるチームで最もよく働く</a>、という主張が報告されています。一方で、<a href="method-conditions.html#md-homeground-pair" data-peek-remote>経験のある人と若手を交ぜて成功した案件</a>は、どちらの進め方にも多い、とベームは書きます。
+- **裁量と自律**：XP の調べでは、要求の変化が大きいとき、<a href="method-conditions.html#md-xp-control" data-peek-remote>裁量を誰に与えるか</a>で、XP を使うことと品質との結びつきが変わりました。スクラムの事例では、<a href="method-conditions.html#md-scrum-autonomy" data-peek-remote>個人の自律とチームの自律がぶつかる所</a>が書かれています。
 
-手法の論文は、人の条件を表の行や報告で挙げていますが、人がものごとをどう意味づけるかの違いまでは、細かく書いていません。そこを見る手がかりに、成人の発達の研究が段階ごとに書いた記述を当てる見方があります。集まりの様子に合わせて進め方の部品を組むなら、その見方が助けになるかもしれません。環境の見立てと人の見立てから違う案が出たとき、どちらをどの部品に生かすかを考えるときにも、その目が要るのかもしれません。
+手法の論文は、人の条件を表の行や報告で挙げています。カネヴィンは、どの領域かがはっきりしない所で、人が<a href="method-conditions.html#md-cynefin-disorder" data-peek-remote>自分の好む動き方にもとづいて解釈を争う</a>と書きます。ただ、人がものごとをどう意味づけるかの違いを、段階として並べた記述は、照らした手法の論文には見当たりませんでした。そこを見る手がかりに、成人の発達の研究が段階ごとに書いた記述を当てる案を、このサイトは置きます。集まりの様子に合わせて進め方の部品を組むなら、その見方が助けになるかもしれません。環境の見立てと人の見立てから違う案が出たとき、どちらをどの部品に生かすかを考えるときにも、その目が要るのかもしれません。
 
 詳しく見るページ：「<a href="method-stages.html">メンバーの発達段階から、進め方をデザインする</a>」（人の側から、進め方の部品を組む案を置いています）
 
@@ -125,12 +125,12 @@
 
 ### 関わる人と、どう合意するか
 
-進め方は、作る側だけでは決まりません。顧客や利用者のような関わる人と、何をどこまで作り、どう確かめながら進めるかに合意します。手法の論文は、この合意を、初めに一度で済ませるものでなく、進めながら作り直すものとして書いています。
+進め方は、作る側だけでは決まりません。顧客や利用者のような関わる人と、何をどこまで作り、どう確かめながら進めるかに合意します。ここで照らした論文には、この合意を、初めに一度で済ませるものでなく、進めながら作り直すものとして書いたものがあります。
 
-- **合意を進め方に組み込む**：ベームたちは、主な関係者をみな勝者にすることを成功の必要十分条件とする見方を、<a href="method-conditions.html#md-iid-winwin" data-peek-remote>くり返しの進め方の周回ごとに組み込みました</a>。大学の授業の案件では、<a href="method-conditions.html#md-iid-proto" data-peek-remote>試作より先に交渉を終えると、試作を見た顧客との合意が崩れ</a>、製品を定める段のいちばん大事な成果は、<a href="method-conditions.html#md-iid-trust" data-peek-remote>信頼と見通しを共にした関係者の集まり</a>だった、と書いています。
+- **合意を進め方に組み込む**：ベームたちは、主な関係者をみな勝者にすることを成功の必要十分条件とする見方を、<a href="method-conditions.html#md-iid-winwin" data-peek-remote>くり返しの進め方の周回ごとに組み込みました</a>。大学院生のチームが大学の図書館を顧客にした案件では、<a href="method-conditions.html#md-iid-proto" data-peek-remote>試作より先に交渉を終えると、試作を見た顧客との合意が崩れ</a>、製品を定める段のいちばん大事な成果は、少なくともこの種の案件では、<a href="method-conditions.html#md-iid-trust" data-peek-remote>信頼と見通しを共にした関係者の集まり</a>だった、と書いています。
 - **合う場の条件にも入っている**：ベームの合う場の表は、<a href="method-conditions.html#md-homeground-cust" data-peek-remote>顧客の行</a>を置きます。スクラムの効き目のモデルも、<a href="method-conditions.html#md-scrum-model" data-peek-remote>関係者への関心</a>を要因に挙げています。
 - **関わりは多いほど良い、とは限らない**：利用者の関与とシステムの成功の関係を調べた 87 本の実証をまとめた系統的レビューでは、正の寄与が 52 本、負が 12 本、はっきりしないが 23 本でした。関与は諸刃の剣で、うまく扱わなければ益より害が大きくなりうる、とまとめています（バノとゾウギ、2015 年、写しの p.2）。関与が招く問題でいちばん目立ったのは、利用者と開発チームのあいだの行き違いと誤解でした（写しの p.17）。どの度合いの関与がよいかは文脈による、とも書いています（写しの p.19）。
-- **アジャイルの案件の調べ**：実務家への調査では、<a href="method-conditions.html#md-agile-cust" data-peek-remote>顧客の関与は成功に効いていましたが、チームの力のほうが影響は大きい</a>という結果でした。
+- **アジャイルの案件の調べ**：ポルトガルのアジャイルの実務家 216 人への調査では、<a href="method-conditions.html#md-agile-cust" data-peek-remote>顧客の関与は成功に効いていましたが、チームの力のほうが影響は大きい</a>という結果でした。
 
 見立てでは、誰が関わる人か、その人がどこまで任されているか、合意をいつ・どんな形（試作を見せる・周回の終わりに確かめる など）で作り直すかを見ます。
 
@@ -144,7 +144,7 @@
 
 進め方を選ぶと、進み具合を何で測るかも変わります。計画を先に立てる型は、<a href="method-conditions.html#md-cpm" data-peek-remote>計画から外れたときに手を打つ</a>ために、計画との差を測ります。くり返して作る型は、周回ごとにできたものを確かめます。測る道具の論文は、測れることと、測っただけでは決まらないことを、どちらも書いています。
 
-- **計画との差を金額で測る**：アーンドバリューは、計画した仕事の価値と、終えた仕事の価値と、かかった費用を並べて、遅れと超過を測るやり方です。その効き目について、先行研究の結果は分かれている、と事例の論文は書きます（ブライドたち、2018 年、著者稿の p.1）。二つの事例を比べると、どちらでも指標は早くから問題を示していましたが、案件が成功したかを分けたのは、指標を受けた発注側の応じ方でした（著者稿の p.19）。正しく設計し運用すれば効くように見える、としつつ、事例が二つなので広くは一般化できない、と著者は断っています（著者稿の p.27）。
+- **計画との差を金額で測る**：アーンドバリューは、計画した仕事の価値と、終えた仕事の価値と、かかった費用を並べて、遅れと超過を測るやり方です。その効き目について、先行研究の結果は分かれている、と事例の論文は書きます（ブライドたち、2018 年、著者稿の p.1）。二つの事例を比べると、失敗した案件でも、指標はごく早い段階から問題を示していました。案件が成功したかを分けたのは、指標を受けた発注側の応じ方でした（著者稿の p.19）。正しく設計し運用すれば、発注側と受注側の利害のずれから起きる問題に効くように見える、としつつ、事例が二つなので広くは一般化できない、と著者は断っています（著者稿の p.27）。
 - **差がばらつきか、異変かは、指標だけでは分からない**：アーンドバリューだけでは、計画とのずれが、案件にもともとある、想定の範囲のばらつきなのか、思わぬ出来事のせいなのかを見分けられない、と指摘する論文があります。その論文は、案件の不確かさをシミュレーションで描き、見分ける手立てを一つの例で示しました（アセベスたち、2015 年、写しの p.2）。
 - **くり返して作る型の指標**：アジャイルで開発する二つの会社で、進め方の指標を根づかせた事例では、基本の要因は、データが手に入ることと、開発の進め方に合っていることでした（ラムたち、2019 年、写しの p.1）。長く使われるには、指標が信頼されることに力を注ぐべきだ、と書きます（写しの p.10）。調べたのは二社だけです（写しの p.9）。
 - **お金だけで測らない**：経営学には、業績を財務・顧客・業務の手順・学習と成長の<a href="method-frameworks.html#mf-bsc" data-peek-remote>四つの視点で測る枠組み</a>もあります。
@@ -161,9 +161,7 @@
 
 <!--OPEN-->
 
-状況を見立てるとき、経営学の分析の枠組み（7S・BCG マトリクスなど）が思い浮かぶかもしれません。このページが照らした範囲では、枠組みの原典は<a href="method-frameworks.html#mf-7s" data-peek-remote>何を見るかを定めたところまで</a>で、使うと成果が上がるかを確かめた論文は少なく、<a href="method-frameworks.html#mf-bcg" data-peek-remote>使った人ほど判断を誤った実験</a>もありました。
-
-枠組みは、状況を見立てる段で、見落としが無いかを点検する道具として使い、結論は、手法の論文が書いた条件と、その現場の様子で確かめる。照らした論文の範囲には、この使い方が合う、とこのページは読みます。
+状況を見立てるとき、経営学の分析の枠組み（7S・BCG マトリクスなど）が思い浮かぶかもしれません。照らした範囲では、枠組みの原典は、状況のどこを見るかを定めていました。使ったときの効き目を実験で確かめたのは一本で、<a href="method-frameworks.html#mf-bcg" data-peek-remote>BCG マトリクスを示された組のほうが、利益の低い案を多く選んだ</a>という結果でした。枠組みを、見落としを点検する道具として使う案は、次のページに置いています。
 
 詳しく見るページ：「<a href="method-frameworks.html">経営学の分析の枠組みを、いつ・どう使うか</a>」（枠組みの原典と、それを確かめた論文を分けて並べ、点検の道具としての使い方を置いています）
 
