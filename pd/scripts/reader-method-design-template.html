@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/method-design.html を直接編集しないでください。
+  正本:   knowledge/research/flow-patterns/READER-method-design.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「進め方をデザインする」のページです（工事中）。プロジェクトデザインの設計の手順で必ず出る「どの管理手法を採るか」を、総論として見渡す入口のページ。進め方をデザインすることを、作業をどの区切りで、どんな計画と決まりで、誰が決めて進めるかを、状況に合わせて選び、組み、進めながら直すこと、と置く（このページの定義）。組織の形を環境に合わせる組織論の流れ（バーンズ 1962）の中に位置づけ、手法の大まかな系譜を三つの括りで眺め、組み合わせる見方（ベーム 2002・組み合わせの調べ・クリュンダーたち 2020）と、状況を見立てる面（環境の側・生産の形と人数の制約・人の側）、経営学の分析の枠組みの使いどころ（ウォーターマンたち 1980・アームストロングとブロディ 1994）を置く。
+  手法の論文の要約と頁と出典は、独立ページ method-conditions.html（正本 method-conditions.json）の一件ずつにあり、このページは小窓で引く。人の側から進め方の部品を組む案と、生成 AI を使う仕事の調べは method-stages.html にあり、このページは一文とリンクで呼ぶ（同じ中身を二つのページに書かない）。括りと位置づけは、このページの読み（Claude によるもの）。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>進め方をデザインする | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/method-design.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="プロジェクトを設計するとき必ず出会う「どの管理手法を採るか」を、総論として見渡す。進め方をデザインすることを、作業の区切り・計画・決まり・決め方の型を、状況に合わせて選び、組み、進めながら直すこと、と置く。手法の大まかな系譜（計画を先に立てる・くり返して少しずつ作る・環境に合わせて選ぶ・組み合わせる）、一つの型で選ばず組み合わせる見方、状況を見立てる面（環境の側＝要求の変わりやすさ・規模・高い確かさ・安全・因果の分かり方、生産の形と人数の制約、人の側＝知識と技能・協働・経験・裁量）、経営学の分析の枠組みの使いどころを、論文で示し、詳しい中身は視点ごとのページ（プロジェクト手法の適用条件・メンバーの発達段階から、進め方をデザインする）へ送る。">
+    <meta property="og:title" content="進め方をデザインする">
+    <meta property="og:description" content="プロジェクトを設計するとき必ず出会う「どの管理手法を採るか」を、総論として見渡す。進め方をデザインすることを、作業の区切り・計画・決まり・決め方の型を、状況に合わせて選び、組み、進めながら直すこと、と置く。手法の大まかな系譜（計画を先に立てる・くり返して少しずつ作る・環境に合わせて選ぶ・組み合わせる）、一つの型で選ばず組み合わせる見方、状況を見立てる面（環境の側＝要求の変わりやすさ・規模・高い確かさ・安全・因果の分かり方、生産の形と人数の制約、人の側＝知識と技能・協働・経験・裁量）、経営学の分析の枠組みの使いどころを、論文で示し、詳しい中身は視点ごとのページ（プロジェクト手法の適用条件・メンバーの発達段階から、進め方をデザインする）へ送る。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/method-design.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="進め方をデザインする">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-06">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "進め方をデザインする",
+          "description": "プロジェクトを設計するとき必ず出会う「どの管理手法を採るか」を、総論として見渡す。進め方をデザインすることを、作業の区切り・計画・決まり・決め方の型を、状況に合わせて選び、組み、進めながら直すこと、と置く。手法の大まかな系譜（計画を先に立てる・くり返して少しずつ作る・環境に合わせて選ぶ・組み合わせる）、一つの型で選ばず組み合わせる見方、状況を見立てる面（環境の側＝要求の変わりやすさ・規模・高い確かさ・安全・因果の分かり方、生産の形と人数の制約、人の側＝知識と技能・協働・経験・裁量）、経営学の分析の枠組みの使いどころを、論文で示し、詳しい中身は視点ごとのページ（プロジェクト手法の適用条件・メンバーの発達段階から、進め方をデザインする）へ送る。",
+          "keywords": "管理手法, プロジェクトの進め方, 管理手法の選び方, 状況分析, アジャイル, ウォーターフォール, ハイブリッド, テーラリング, 状況適合, 経営学の分析の枠組み, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/method-design.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/method-design.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-06",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "プロジェクトマネジメントの手法"}, {"@type": "Thing", "name": "状況に合わせた進め方の選び方"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。ページの向きと決め"},
+          "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「進め方をデザインする」のページです（工事中）。プロジェクトを設計するとき必ず出会う「どの管理手法を採るか」を、総論として見渡す。進め方をデザインすることを、作業の区切り・計画・決まり・決め方の型を、状況に合わせて選び、組み、進めながら直すこと、と置く。手法の大まかな系譜（計画を先に立てる・くり返して少しずつ作る・環境に合わせて選ぶ・組み合わせる）、一つの型で選ばず組み合わせる見方、状況を見立てる面（環境の側＝要求の変わりやすさ・規模・高い確かさ・安全・因果の分かり方、生産の形と人数の制約、人の側＝知識と技能・協働・経験・裁量）、経営学の分析の枠組みの使いどころを、論文で示し、詳しい中身は視点ごとのページ（プロジェクト手法の適用条件・メンバーの発達段階から、進め方をデザインする）へ送る。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が執筆しています。</b>最終更新：<!--UPDATED--><br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/flow-patterns/READER-method-design.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>進め方をデザインする</h1>
+                <p class="reader-subtitle">どの管理手法を採るか</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

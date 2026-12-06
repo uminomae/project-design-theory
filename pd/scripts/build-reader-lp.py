@@ -457,6 +457,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 管理手法のデザインの総論（#242）。どの管理手法を採るかを見渡し、各論（method-stages・method-conditions）へ送る
+        ROOT / "knowledge/research/flow-patterns/READER-method-design.md",
+        ROOT / "scripts/reader-method-design-template.html",
+        ROOT / "reader/method-design.html",
+        "flow",
+    ),
+    (
         # 管理手法のデザインの一つめのモジュール。部品の表は mind-state-words.json の words（ms-*。summary: false）から差し込む
         ROOT / "knowledge/research/flow-patterns/READER-method-stages.md",
         ROOT / "scripts/reader-method-stages-template.html",
