@@ -98,6 +98,11 @@
 :is(body.reader-flow, body.home-toc) #toc li.toc-lens { margin-top: 4px; }
 :is(body.reader-flow, body.home-toc) #toc li.toc-lens a { font-weight: 400; padding-left: 18px; }
 :is(body.reader-flow, body.home-toc) #toc li.toc-part a:hover { background: none; color: var(--navy); }
+/* 章の中の節の行（3-1 のような行・reader-flow.js が正本の .toc-sec の印から作る）。章の番号を数えず、一段下げて細く */
+:is(body.reader-flow, body.home-toc) #toc li.toc-subsec { counter-increment: none; }
+:is(body.reader-flow, body.home-toc) #toc li.toc-subsec a { font-size: 0.78rem; padding: 4px 10px 4px 26px; color: var(--mute); }
+:is(body.reader-flow, body.home-toc) #toc li.toc-subsec a::before { content: none; }
+:is(body.reader-flow, body.home-toc) #toc li.toc-subsec a:hover { color: var(--ink); }
 :is(body.reader-flow, body.home-toc) #toc a {
     display: block;
     padding: 10px;

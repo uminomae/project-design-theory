@@ -132,6 +132,7 @@
     ol.appendChild(oli);
   }
 
+  var chNo = 0;
   secs.forEach(function (sec, i) {
     (partOf.get(sec) || []).forEach(function (pt) {
       var isLens = pt.classList.contains('reader-lens');
@@ -179,6 +180,29 @@
       document.body.classList.remove('toc-open');
       jumpTo(id, true);
       if (history.replaceState) history.replaceState(null, '', '#' + id);
+    });
+    /* 章の中の節（3-1 のような行）：正本で見出しか畳みの summary の頭に <span class="toc-sec"></span> を置いたものだけを、
+       章の行の下に出す。印の無いページは今までどおり章だけ（2026-12-06・付箋。理解負債の読み物の目次が粗すぎた） */
+    chNo += 1;
+    [].slice.call(sec.querySelectorAll('.toc-sec')).forEach(function (mk, k) {
+      var host = mk.closest('summary') ? mk.closest('details') : mk.closest('h2, h3, h4, h5');
+      if (!host) return;
+      var lab = (mk.closest('summary') || host).textContent.replace(/\s+/g, ' ').trim();
+      if (!host.id) host.id = id + '-s' + (k + 1);
+      var sli = document.createElement('li');
+      sli.className = 'toc-subsec';
+      var sa = document.createElement('a');
+      sa.href = '#' + host.id;
+      sa.title = lab;
+      sa.textContent = chNo + '-' + (k + 1) + '\u3000' + lab;
+      sa.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.body.classList.remove('toc-open');
+        jumpTo(host.id, true);
+        if (history.replaceState) history.replaceState(null, '', '#' + host.id);
+      });
+      sli.appendChild(sa);
+      ol.appendChild(sli);
     });
   });
   document.body.appendChild(nav);

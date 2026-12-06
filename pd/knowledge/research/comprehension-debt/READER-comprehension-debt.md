@@ -57,7 +57,7 @@
 
 分からないまま使ってきたものほど、いざ確かめるときに手間がかかります。早く使い始められたぶん、理解する手間があとに残ります。
 
-<details class="acc" id="理解負債とは何と何の差か"><summary>理解負債という言葉の由来</summary>
+<details class="acc" id="理解負債とは何と何の差か"><summary><span class="toc-sec"></span>理解負債という言葉の由来</summary>
 
 理解負債は、使っているコードと、人がそれを理解している度合いとの差の名前です。コードを作る速さに、理解する速さが追いつかないときに積もります。語の出どころ、ほかの人の呼び方、文書に写せない理論を書いたナウア 1985 は、[理解負債とは](comprehension-debt-term.html)で見ています。
 
@@ -93,7 +93,7 @@
 
 </details>
 
-### AI で加速する、という話から
+### <span class="toc-sec"></span>AI で加速する、という話から
 
 理解負債は、AI エージェントによって加速すると言われています。このページは、その話を受けて pjdhiro が立てた問いから始まりました。
 
@@ -109,7 +109,7 @@
 
 <figure class="glow-card reader-figure"><svg viewBox="0 0 420 320" xmlns="http://www.w3.org/2000/svg" role="img" style="max-width:28rem;margin:0 auto" aria-label="横軸に時間、縦軸に量を取った図。実線が二本あり、上の線は使うものの量、下の線は理解している量で、二本のあいだの色の付いた帯が差、つまり理解負債。左の「これまで」の区間でも、二本のあいだには差がある。縦の点線から右の「AI の時代」では、使うものの量の線が急に上がり、差が開く。これが矛の向き。同じ所から、理解の量の点線も急に上がっていて、これは AI で理解を助けたときの盾の向き。"><defs><marker id="cd-hoko-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><polygon points="40,175 240,135 380,35 380,160 240,170 40,195" fill="var(--coral)" fill-opacity="0.14"/><g fill="none" stroke="var(--mid)" stroke-width="1"><line x1="40" y1="230" x2="400" y2="230" marker-end="url(#cd-hoko-arrow)"/><line x1="40" y1="230" x2="40" y2="22" marker-end="url(#cd-hoko-arrow)"/></g><line x1="240" y1="30" x2="240" y2="230" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><polyline points="40,175 240,135 380,35" fill="none" stroke="var(--coral)" stroke-width="2.6"/><polyline points="40,195 240,170 380,160" fill="none" stroke="var(--navy)" stroke-width="2.6"/><polyline points="240,170 380,80" fill="none" stroke="var(--navy)" stroke-width="2.2" stroke-dasharray="6 4"/><g font-size="12" fill="var(--mid)"><text x="46" y="20">量</text><text x="398" y="248" text-anchor="end">時間</text><text x="140" y="248" text-anchor="middle">これまで</text><text x="300" y="248" text-anchor="middle">AI の時代</text></g><g font-size="12" fill="var(--ink)"><text x="140" y="176" text-anchor="middle">差（理解負債）</text><text x="296" y="64" fill="var(--coral)" text-anchor="end">矛</text><text x="356" y="124" fill="var(--navy)">盾</text></g><g font-size="12" fill="var(--ink)"><line x1="16" y1="272" x2="40" y2="272" stroke="var(--coral)" stroke-width="2.6"/><text x="48" y="276">使うものの量。急に上がる所が矛（AI で作る速さが上がる）</text><line x1="16" y1="292" x2="40" y2="292" stroke="var(--navy)" stroke-width="2.6"/><text x="48" y="296">理解している量</text><line x1="16" y1="312" x2="40" y2="312" stroke="var(--navy)" stroke-width="2.2" stroke-dasharray="6 4"/><text x="48" y="316">盾：AI で理解を助けたときの、理解している量</text></g></svg><figcaption>同じ AI が、差を広げる向き（矛）にも、差を埋める向き（盾）にも効く。線の形は、形を見せるための仮のもの</figcaption></figure>
 
-### 社会が変わるたびに、同じ形の差は起きてきたか
+### <span class="toc-sec"></span>社会が変わるたびに、同じ形の差は起きてきたか
 
 <a id="cd-info"></a><a id="cd-eras"></a>使うものが速く、多くなり、人の受け止め方が追いつかない、という話は、社会が大きく変わるたびに書かれてきたようです。その差を、情報と知識と理解の歴史の中で探してみます。時代ごとに積もった理解負債は、どこにあったのでしょうか。次の表は、その一部を、当時の人が書いた文から並べたものです。
 
@@ -168,7 +168,7 @@
 
 借りた人と、あとで負担する人は違うこともあります。前の世代が便利に使ってきた仕組みを、次の世代が調べ直すときも、受け取る人と負担する人がずれています。
 
-### 負債は、いつか返すものなのか
+### <span class="toc-sec"></span>負債は、いつか返すものなのか
 
 <a id="cd-minus"></a>負債と聞くと、まず、いつか返さなければならない借金が思い浮かびます。返すまでのあいだ利息が付き、返せなければ、取り立てや破産が待っています。
 
@@ -194,7 +194,7 @@
 
 </details>
 
-### 負債を負うと、何が手に入るのか
+### <span class="toc-sec"></span>負債を負うと、何が手に入るのか
 
 <a id="cd-plus"></a>同じカニンガムの報告には、もう一つの面も書かれていました。すぐに書き直して返すなら、少しの負債は開発を速める、とカニンガムは書いています。早く返すことを条件に、負債を負うと、先へ進む速さが手に入ります。返す面と進む面は、別々の負債でなく、同じ一つの負債の両面と読めます。
 
@@ -216,7 +216,7 @@
 
 <figure class="glow-card reader-figure" data-cd-debt-3d><div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;align-items:flex-start"><svg viewBox="0 0 250 270" xmlns="http://www.w3.org/2000/svg" role="img" style="flex:1 1 13rem;max-width:17rem" aria-label="会計の貸借対照表。左の列は資産 V で、V＝B＋E。何に投資したか（投資先）を書く。右の列は、上が負債 B（返す約束）、下が純資産 E（株主が出したお金）で、どこから集めたかを書く。右から調達の矢印が入り、左へ投資の矢印が出る。"><defs><marker id="cd-acc-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><g font-size="11" fill="var(--ink)"><text x="125" y="14" text-anchor="middle" font-weight="bold">会計：集めて投資したことの記録</text><text x="60" y="34" text-anchor="middle" fill="var(--mid)">左：投資先</text><text x="140" y="34" text-anchor="middle" fill="var(--mid)">右：集め方</text><rect x="20" y="42" width="80" height="180" fill="none" stroke="var(--ink)" stroke-width="1.2"/><rect x="100" y="42" width="80" height="120" fill="var(--navy)" fill-opacity="0.18" stroke="var(--navy)" stroke-width="1.2"/><rect x="100" y="162" width="80" height="60" fill="var(--coral)" fill-opacity="0.25" stroke="var(--coral)" stroke-width="1.2"/><text x="60" y="80" text-anchor="middle">V＝資産</text><text x="60" y="95" text-anchor="middle">＝B＋E</text><text x="140" y="80" text-anchor="middle">B＝負債</text><text x="140" y="96" text-anchor="middle" fill="var(--mid)">返す約束</text><text x="140" y="110" text-anchor="middle" fill="var(--mid)">（元利）</text><text x="140" y="186" text-anchor="middle">E＝純資産</text><text x="140" y="202" text-anchor="middle" fill="var(--mid)">株主が出した</text><text x="140" y="215" text-anchor="middle" fill="var(--mid)">お金</text><line x1="240" y1="132" x2="186" y2="132" stroke="var(--mid)" stroke-width="1.4" marker-end="url(#cd-acc-arrow)"/><text x="214" y="124" text-anchor="middle" fill="var(--mid)">調達</text><line x1="96" y1="150" x2="30" y2="150" stroke="var(--mid)" stroke-width="1.4" marker-end="url(#cd-acc-arrow)"/><text x="62" y="142" text-anchor="middle" fill="var(--mid)">投資</text><text x="125" y="244" text-anchor="middle">負債は、右に積まれた、</text><text x="125" y="259" text-anchor="middle">いつか返す額に見える</text></g></svg><svg viewBox="0 0 360 420" xmlns="http://www.w3.org/2000/svg" role="img" style="flex:2 1 20rem;max-width:26rem" aria-label="ファイナンスの見方の図。横軸は満期の会社の価値 V＝資産＝B＋E。上に、横軸に沿って、0 から B までが負債 B（元利合計）、B から B＋E までが純資産 E の帯がある。その下の帯は、借りたときの資産 V＝B＋E で、満期の V はそこから減ることも増えることもある。V＝B の所に縦の点線。下に二つの損益の線。上の線は株主で、コールオプションの買いの形：V が B より小さいところでは、出したお金 E を失った高さで平らになり、それより下がらない（有限責任）。V が B を超えると、超えた分だけ上がり、上は開いている。下の線は債権者で、プットオプションの売りの形：V が B より小さいところでは、届かない分だけ損をし、V が 0 なら B を全部失う。V が B を超えると、利息などの限られた利益で平らになる。"><defs><marker id="cd-fin-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker><marker id="cd-fin-arrow-co" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--coral)" stroke-width="1.6"/></marker><marker id="cd-fin-arrow-nv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--navy)" stroke-width="1.6"/></marker></defs><g font-size="11" fill="var(--ink)"><text x="190" y="14" text-anchor="middle" font-weight="bold">ファイナンス：貸借対照表を、満期の V の上に置く</text><rect x="60" y="26" width="110" height="30" fill="var(--navy)" fill-opacity="0.18" stroke="var(--navy)" stroke-width="1.2"/><rect x="170" y="26" width="44" height="30" fill="var(--coral)" fill-opacity="0.25" stroke="var(--coral)" stroke-width="1.2"/><text x="115" y="45" text-anchor="middle">B＝負債（元利合計）</text><text x="192" y="38" text-anchor="middle">E＝</text><text x="192" y="51" text-anchor="middle">純資産</text><rect x="60" y="56" width="154" height="26" fill="none" stroke="var(--ink)" stroke-width="1.2"/><text x="137" y="73" text-anchor="middle">借りたときの資産 V＝B＋E</text><rect x="214" y="56" width="108" height="26" fill="none" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><text x="268" y="73" text-anchor="middle" fill="var(--mid)">増えれば →</text><text x="190" y="98" text-anchor="middle" fill="var(--mid)">満期の V は、減ることも、増えることもある</text><line x1="170" y1="104" x2="170" y2="236" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><line x1="170" y1="272" x2="170" y2="382" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><rect x="170" y="106" width="132" height="96" fill="var(--coral)" fill-opacity="0.12" stroke="var(--coral)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="60" y1="170" x2="312" y2="170" stroke="var(--mid)" stroke-width="0.8" stroke-dasharray="2 3"/><text x="54" y="174" text-anchor="end" fill="var(--mid)">0</text><polyline points="60,202 170,202 302,106" fill="none" stroke="var(--coral)" stroke-width="2.6" marker-end="url(#cd-fin-arrow-co)"/><text x="64" y="120" fill="var(--coral)">株主</text><text x="64" y="134" fill="var(--coral)">＝コールの買い</text><text x="236" y="120" text-anchor="middle">利益：上は開く</text><text x="176" y="218">損失：最大で E（出したお金）</text><text x="176" y="232">有限責任</text><text x="115" y="248" text-anchor="middle">V＜B</text><text x="236" y="248" text-anchor="middle">B＜V</text><text x="170" y="266" text-anchor="middle" fill="var(--mid)">満期には、先に B を払い、残りが E</text><rect x="60" y="292" width="110" height="80" fill="var(--navy)" fill-opacity="0.12" stroke="var(--navy)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="60" y1="292" x2="312" y2="292" stroke="var(--mid)" stroke-width="0.8" stroke-dasharray="2 3"/><text x="54" y="296" text-anchor="end" fill="var(--mid)">0</text><polyline points="60,372 170,292 302,292" fill="none" stroke="var(--navy)" stroke-width="2.6" marker-end="url(#cd-fin-arrow-nv)"/><text x="176" y="284" fill="var(--navy)">債権者＝プットの売り</text><text x="176" y="310">利益：利息などで限られる</text><text x="62" y="388">損失：最大で B（回収できない）</text><line x1="26" y1="372" x2="26" y2="110" stroke="var(--mid)" stroke-width="1.2" marker-end="url(#cd-fin-arrow)"/><text x="14" y="236" text-anchor="middle">損</text><text x="14" y="250" text-anchor="middle">益</text><line x1="60" y1="410" x2="322" y2="410" stroke="var(--mid)" stroke-width="1.2" marker-end="url(#cd-fin-arrow)"/><text x="181" y="404" text-anchor="middle">V＝満期の会社の価値＝資産＝B＋E</text></g></svg></div><figcaption>会計の貸借対照表と、同じ B と E を満期の会社の価値 V の上に置き、株主と債権者の損益を描いたもの。大きさは、形を見せるための仮のもの</figcaption></figure>
 
-pjdhiro によれば、この図は、2000 年代前半に、日本の大学の商学・経済学の授業で教えられていた図です。図を、上から順に読みます。
+図を、上から順に読みます。
 
 いちばん上の帯は、会計の貸借対照表の右側（負債 B と純資産 E）を横に倒して、満期の会社の価値 V の横軸に並べたものです。借りたときの資産は B＋E ですが、満期の V は、事業がうまくいけば増え、うまくいかなければ減ります。
 
@@ -258,7 +258,7 @@ pjdhiro は、この図を、二つの見方の対比として読むと分かり
 
 合成しても、負債が無くなるわけではありません。損を受け持つ別の人がいないので、増えた分も、減った分も、全部その人に戻ります。享受したメリットも、引き受けるリスクも、同じ人が負担する形です。誰が負担するのか、と問えば、答えは自分になる、とこのページは読みます。
 
-### 誰から借りているのか
+### <span class="toc-sec"></span>誰から借りているのか
 
 <a id="cd-put"></a>床のおかげで借りた側が払わずに済む分は、貸した側が受けています。そう見ると、負債で何が手に入るかは、誰から借りているかでも変わります。
 
@@ -335,7 +335,7 @@ pjdhiro は、理解しないまま出したソフトウェアのセキュリテ
 
 理解負債と似た「負債」の形は、ほかの所にもありそうです。エンジニアの側には技術的負債が、経営の側にはマネジメントの負債や組織の負債が、心の側には、自我の発達の中で、過去が消化されないまま残るもの（固着や抑圧など）があります。どれも、先へ進むときに後に回したものが積もり、圧のかかった場面で表に出る、という形に見えます。本当に同じ形と言えるのかを、原典の文で確かめてみます。
 
-#### 名が似ているから、同じ形なのか
+#### <span class="toc-sec"></span>名が似ているから、同じ形なのか
 
 名が似ていることは、同じ形の証にはなりません。名は、借金のたとえから技術的負債へ、技術的負債から経営の側の二つの名へ、なぞらえて渡ってきたからです。
 
@@ -363,7 +363,7 @@ pjdhiro は、理解しないまま出したソフトウェアのセキュリテ
 
 </details>
 
-#### 中身を並べると、どこが同じなのか
+#### <span class="toc-sec"></span>中身を並べると、どこが同じなのか
 
 そこで、名でなく中身を、同じ項目で並べます。項目は、差ができてから返すまでの順にしました。
 
@@ -401,7 +401,7 @@ pjdhiro は、パーソナリティ障害の治療法やカウンセリングの
 
 </details>
 
-#### 負債の形は、どこにでもあるのか
+#### <span class="toc-sec"></span>負債の形は、どこにでもあるのか
 
 <a id="cd-everywhere"></a>pjdhiro は、構造が似ていることから、負債の形は、いつの時代も、どんな対象に対しても起きてきた、と見ています。プログラムや会社の外にも、次のような負債がある、というのです。
 
@@ -423,7 +423,7 @@ pjdhiro は、パーソナリティ障害の治療法やカウンセリングの
 
 </details>
 
-### 人は、なぜ負債を負うのか
+### <span class="toc-sec"></span>人は、なぜ負債を負うのか
 
 <a id="cd-why"></a>ここで、はじめの問いに戻ります。人は、なぜ負債を負ってまで進むのでしょうか。ここまでの材料を、負う側の心から見直します。
 
@@ -494,7 +494,7 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 
 今は、安定していた場から AI という波が立ち、既存のものと衝突して縁を作っている最中だ、と pjdhiro は[創造の五段階](../cs/reader/five-stages.html)になぞらえて見ています。
 
-### 対処の手がかりと、これから起きること
+### <span class="toc-sec"></span>対処の手がかりと、これから起きること
 
 <a id="cd-coping"></a>ここからは、どう清算されるのかを見ます。まず、章「[社会が変わるたびに、同じ形の差は起きてきたか](#cd-eras)」で見た時代ごとの対処と、今の AI の時代の対処を並べ直します。
 
@@ -561,7 +561,7 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 
 </details>
 
-<details class="acc" id="ai-は世界の知識の負債を清算するのか"><summary>知識の負債を清算するとはどういうことか</summary>
+<details class="acc" id="ai-は世界の知識の負債を清算するのか"><summary><span class="toc-sec"></span>知識の負債を清算するとはどういうことか</summary>
 
 ### 清算とは、何をすることか
 
@@ -651,7 +651,7 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 
 </details>
 
-<details class="acc" id="道具は薬でもあり毒でもあるのか"><summary>道具が益にも害にもなる話</summary>
+<details class="acc" id="道具は薬でもあり毒でもあるのか"><summary><span class="toc-sec"></span>道具が益にも害にもなる話</summary>
 
 <a id="cd-pharmakon"></a>章「[社会が変わるたびに、同じ形の差は起きてきたか](#cd-eras)」の表の最初の行の文字には、同じ道具が、使う人に益にも害にもなる、という古い話があります。プラトンの『パイドロス』で、文字を発明した神テウトが、王タモスに文字を差し出す話です（参考：[AI の時代に、差になるスキルは何か](capacity-after-ai.html#道具はどの量を引き受けてきたか)）。
 
@@ -683,7 +683,7 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 
 </details>
 
-<details class="acc" id="ai-の出力を眺められるか"><summary>AI の出力を確かめられるか</summary>
+<details class="acc" id="ai-の出力を眺められるか"><summary><span class="toc-sec"></span>AI の出力を確かめられるか</summary>
 
 <a id="cd-object"></a>節「[人は、なぜ負債を負うのか](#cd-why)」の終わりで、理解負債は、理解が足りないまま AI の出力を先に借りて進む形かもしれない、と読みました。では、その借り方は、使う人の中でどう起きているのでしょうか。理解負債が見えにくいのは、AI の出力の一部を、眺められるもの（客体）として扱えないまま、それに動かされて（主体として）使っているからかもしれません。この章は、Claude が当ててみた仮説です。
 
@@ -771,7 +771,7 @@ pjdhiro は、この感覚に覚えがあるそうです。AI が書く文章は
 
 AI から助言を得られる今も、人との関わり方は日々の暮らしの中で育ちます。これまでに身につけた力を、後回しにしてきたことに使う。そこから、心の負債を少しずつ返せるのでしょうか。
 
-<details class="acc" id="人生の時間の中でも同じ形の差は起きてきたか"><summary>仕事や人との関わりで、育つものとあとに残るもの</summary>
+<details class="acc" id="人生の時間の中でも同じ形の差は起きてきたか"><summary><span class="toc-sec"></span>仕事や人との関わりで、育つものとあとに残るもの</summary>
 
 発達が何年もかけて起きる差なら、一人の人生の時間の中では、どう現れるのでしょうか。キーガンの言う大人の科目（働くこと・親になること・パートナーであること・多様な社会で生きること）のうち、一つに打ち込み、ほかの求めを後に回した差を、このページは人生の負債と呼んでみます。多くの科目に、[梃子の面と取り立ての面](#cd-plus)が見えます。
 
@@ -853,7 +853,7 @@ pjdhiro は、職業の側からも見ています。
 
 </details>
 
-<details class="acc" id="発達の段階で同じ形の差は起きてきたか"><summary>キーガンが考えた大人の暮らしの課題</summary>
+<details class="acc" id="発達の段階で同じ形の差は起きてきたか"><summary><span class="toc-sec"></span>キーガンが考えた大人の暮らしの課題</summary>
 
 <a id="cd-kegan"></a>負債の形は、人の心の発達の中にもあるのでしょうか。キーガンは、現代の大人の生活を、ほとんどの大人が同時に取っている難しい科目（大人の生活の隠れたカリキュラム）にたとえ、生活の求めと人の心との差を問いました。その差は、怠けからだけでなく、求めのほうが変わったところからも生まれ、求めが変わるたびにまた開くのかもしれません。
 
@@ -914,7 +914,7 @@ pjdhiro は、キーガンが成人の発達について書いたことが、こ
 
 </details>
 
-<details class="acc" id="理解しないまま超えると何が残るのか"><summary>以前のやり方が残ること</summary>
+<details class="acc" id="理解しないまま超えると何が残るのか"><summary><span class="toc-sec"></span>以前のやり方が残ること</summary>
 
 <a id="cd-wilber"></a>返さないまま先へ進んだ差は、そのあと何として残るのでしょうか。思想家のケン・ウィルバーは、前のものを含みそこなうと病理になる、と書きました。理解しないまま超えたものは、消えずに残り、あとで別の形で表に出るのかもしれません。pjdhiro は、このページの負債の語に近いのは、発達の固着だと見ています。
 
@@ -991,7 +991,7 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 
 </details>
 
-<details class="acc" id="負債という語は段階ごとにどう受け取られうるか"><summary>返せないことが恥や罪に感じられるとき</summary>
+<details class="acc" id="負債という語は段階ごとにどう受け取られうるか"><summary><span class="toc-sec"></span>返せないことが恥や罪に感じられるとき</summary>
 
 <a id="cd-stages"></a>欲と恐れは、負う人の段階によっても違って現れそうです。同じ負債の語が、ある人には返す借金に、ある人には進むための梃子に聞こえます。なぜこの語は、これほど響くのでしょうか。pjdhiro は、負債という語は、受け止める側に良くも悪くも響きすぎる、キャッチーで的確すぎるほどで、誰も無視できない力を持つ言葉だ、と見ています。
 
@@ -1022,7 +1022,7 @@ Schuld の一語が負債と罪を一緒に言うことも、その受け取ら�
 
 </details>
 
-### 負債は、何を見る一つの面なのか
+### <span class="toc-sec"></span>負債は、何を見る一つの面なのか
 
 <a id="cd-lens"></a>章ごとの振り返りは、冒頭の[地図](#cd-map)の表にまとめました。題の問いへの今の答えと、それぞれが清算にどう効くかを、そこで一覧できます。
 
