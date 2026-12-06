@@ -546,7 +546,11 @@ body.reader-flow .reader-article .peek__link {
     font-size: 0.85rem;
     cursor: pointer;
     flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
 }
+body.reader-flow .reader-article .peek__link-icon { flex: none; }
 body.reader-flow .reader-article .peek__link[hidden] { display: none; }
 body.reader-flow .reader-article .peek__close,
 body.reader-flow .jump-back button {

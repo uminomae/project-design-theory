@@ -31,9 +31,13 @@
   var EN = (document.documentElement.lang || '').slice(0, 2) === 'en';
   var T = EN
     ? { close: 'Close', back: 'Back to where you were', dismiss: 'Hide', go: 'Go to this section',
-        link: 'Link', linkLabel: 'Copy a link that opens this window', copied: 'Copied' }
+        link: 'Copy link', linkLabel: 'Copy a link that opens this window', copied: 'Copied' }
     : { close: '閉じる', back: '元の所へ戻る', dismiss: '隠す', go: 'この章へ移る',
-        link: 'リンク', linkLabel: 'この小窓を開くリンクを写す', copied: '写しました' };
+        link: 'リンクをコピー', linkLabel: 'この小窓を開くリンクをコピーする', copied: 'コピーしました' };
+  /* スマートフォンの共有の画面で「リンクをコピー」に使われる鎖の印と、写した後のチェックの印。印だけでは分かりにくいので文字を添える（2026-12-06） */
+  var ICON_LINK = '<svg class="peek__link-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>';
+  var ICON_DONE = '<svg class="peek__link-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  function linkFace(done) { return (done ? ICON_DONE : ICON_LINK) + '<span>' + (done ? T.copied : T.link) + '</span>'; }
 
   var host = document.querySelector('.reader-article') || document.body;
 
@@ -49,7 +53,7 @@
   dlg.setAttribute('aria-labelledby', 'peek-title');
   dlg.innerHTML =
     '<div class="peek__head"><p class="peek__title" id="peek-title"></p>' +
-    '<button type="button" class="peek__link" hidden aria-label="' + T.linkLabel + '" title="' + T.linkLabel + '">' + T.link + '</button>' +
+    '<button type="button" class="peek__link" hidden aria-label="' + T.linkLabel + '" title="' + T.linkLabel + '">' + linkFace(false) + '</button>' +
     '<button type="button" class="peek__close" aria-label="' + T.close + '">×</button></div>' +
     '<div class="peek__body"></div>' +
     '<div class="peek__foot" hidden><button type="button" class="peek__go">' + T.go + ' →</button></div>';
@@ -62,7 +66,7 @@
   /* 1d. 小窓へのリンク：今開いている小窓の跳び先（'#id' か 'ページ.html#id'）を覚え、URL にして写す */
   var linkBtn = dlg.querySelector('.peek__link');
   var peekKey = null;
-  function setKey(k) { peekKey = k; linkBtn.hidden = !k; linkBtn.textContent = T.link; }
+  function setKey(k) { peekKey = k; linkBtn.hidden = !k; linkBtn.innerHTML = linkFace(false); }
   function peekUrl(k) {
     var u = new URL(location.href);
     u.hash = '';
@@ -73,8 +77,8 @@
     if (!peekKey) return;
     var url = peekUrl(peekKey);
     var done = function () {
-      linkBtn.textContent = T.copied;
-      setTimeout(function () { linkBtn.textContent = T.link; }, 1600);
+      linkBtn.innerHTML = linkFace(true);
+      setTimeout(function () { linkBtn.innerHTML = linkFace(false); }, 1600);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(url).then(done, function () { window.prompt(T.linkLabel, url); });
