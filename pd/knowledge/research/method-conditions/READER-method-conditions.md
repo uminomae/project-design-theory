@@ -11,19 +11,19 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトの進め方の手法は、論文の上で、どんな場に合うと書かれてきたのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-手法を出した論文や、手法を調べた論文の多くは、その手法が向く場と向かない場の条件を書いています。後から出た国際調査では、分析した回答の多く（ある調べでは 732 件のうち 562 件）が、いくつかのやり方を組み合わせて使っている、と答えています。このページは、手法ごとに、合う場と条件・利点・限り・その後の論文を、論文の言葉と頁で並べます。提唱の論文の本文を確かめられた手法は、その原典から書き、確かめられなかった手法は、その手法を調べた論文から書いています。
+手法を出した論文や、手法を調べた論文の多くは、その手法が向く場と向かない場の条件を書いています。2019 年の国際調査では、分析した回答の多く（732 件のうち 562 件）が、いくつかのやり方を組み合わせて使っている、と答えています。このページは、手法ごとに、合う場と条件・利点・限り・その後の論文を、論文の言葉と頁で並べます。提唱の論文の本文を確かめられた手法は、その原典から書き、確かめられなかった手法は、その手法を調べた論文から書いています。
 </div>
 
 ## 手法ごとの、合う場と限り
 
 <!--OPEN-->
 
-手法の名の下に、原典か、その手法を調べた論文が書いた合う場と条件・利点・限り・使われた事例と広がりを、頁を添えて並べます。括り（計画を先に立てる・くり返して少しずつ作る・環境に合わせて選ぶ・組み合わせる）と種類（手法・手法の組み合わせ・選び方や見立ての枠組み）は、探しやすくするためにこのページが置いたもので、論文の分け方ではありません。
+手法の名の下に、原典か、その手法を調べた論文が書いた合う場と条件・利点・限り・使われた事例と広がりを、頁を添えて並べます。括り（計画を先に立てる・くり返して少しずつ作る・環境に合わせて選び、組み合わせる）と種類（手法・手法の組み合わせ・選び方や見立ての枠組み）は、探しやすくするためにこのページが置いたもので、論文の分け方ではありません。
 
 <!--METHOD-INDEX-->
 
 <div class="mc-tools" id="mc-tools" hidden>
-<div class="mc-tools__row" role="group" aria-label="括りで絞り込む"><span class="mc-tools__label">括り</span><button type="button" data-f="group" data-v="all" aria-pressed="true">すべて</button><button type="button" data-f="group" data-v="plan" aria-pressed="false">計画を先に立てる</button><button type="button" data-f="group" data-v="iterate" aria-pressed="false">くり返して少しずつ作る</button><button type="button" data-f="group" data-v="select" aria-pressed="false">環境に合わせて選ぶ・組み合わせる</button></div>
+<div class="mc-tools__row" role="group" aria-label="括りで絞り込む"><span class="mc-tools__label">括り</span><button type="button" data-f="group" data-v="all" aria-pressed="true">すべて</button><button type="button" data-f="group" data-v="plan" aria-pressed="false">計画を先に立てる</button><button type="button" data-f="group" data-v="iterate" aria-pressed="false">くり返して少しずつ作る</button><button type="button" data-f="group" data-v="select" aria-pressed="false">環境に合わせて選び、組み合わせる</button></div>
 <div class="mc-tools__row" role="group" aria-label="種類で絞り込む"><span class="mc-tools__label">種類</span><button type="button" data-f="kind" data-v="all" aria-pressed="true">すべて</button><button type="button" data-f="kind" data-v="method" aria-pressed="false">手法</button><button type="button" data-f="kind" data-v="mix" aria-pressed="false">手法の組み合わせ</button><button type="button" data-f="kind" data-v="frame" aria-pressed="false">選び方・見立ての枠組み</button></div>
 <div class="mc-tools__row"><label class="mc-tools__label" for="mc-sort">並べ方</label><select id="mc-sort"><option value="page">括りの順</option><option value="year">論文の年の順</option></select><span class="mc-tools__count" id="mc-count" aria-live="polite"></span><button type="button" class="mc-tools__reset" id="mc-reset" hidden>絞り込みを外す</button></div>
 <p class="mc-none" id="mc-none" hidden>この組み合わせに当てはまる手法はありません。<button type="button" class="mc-tools__reset" data-reset>絞り込みを外す</button></p>
