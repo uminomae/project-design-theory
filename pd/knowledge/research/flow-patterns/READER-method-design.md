@@ -127,16 +127,16 @@
 
 進め方は、作る側だけでは決まりません。顧客や利用者のような関わる人と、何をどこまで作り、どう確かめながら進めるかに合意します。手法の論文は、この合意を、初めに一度で済ませるものでなく、進めながら作り直すものとして書いています。
 
-- **合意を進め方に組み込む**：ベームたちは、主な関係者をみな勝者にすることを成功の必要十分条件とする見方を、くり返しの進め方に組み込みました。周回ごとに、関係者を見つけ、それぞれの勝ち条件を出し、双方が勝てる形に折り合わせます（1998 年、p.33・p.34）。大学の授業の案件の事例では、試作より先に交渉を終えると、顧客が試作を見たときに合意が崩れたので、翌年は交渉と試作を並べて進めました（p.43）。少なくともこの種のアプリケーションでは、製品を定める段のいちばん大事な成果は、厳密な仕様でなく、予期しない変化に合わせられるだけの信頼と見通しを共にした関係者の集まりだ、と書いています（p.42）。
+- **合意を進め方に組み込む**：ベームたちは、主な関係者をみな勝者にすることを成功の必要十分条件とする見方を、<a href="method-conditions.html#md-iid-winwin" data-peek-remote>くり返しの進め方の周回ごとに組み込みました</a>。大学の授業の案件では、<a href="method-conditions.html#md-iid-proto" data-peek-remote>試作より先に交渉を終えると、試作を見た顧客との合意が崩れ</a>、製品を定める段のいちばん大事な成果は、<a href="method-conditions.html#md-iid-trust" data-peek-remote>信頼と見通しを共にした関係者の集まり</a>だった、と書いています。
 - **合う場の条件にも入っている**：ベームの合う場の表は、<a href="method-conditions.html#md-homeground-cust" data-peek-remote>顧客の行</a>を置きます。スクラムの効き目のモデルも、<a href="method-conditions.html#md-scrum-model" data-peek-remote>関係者への関心</a>を要因に挙げています。
 - **関わりは多いほど良い、とは限らない**：利用者の関与とシステムの成功の関係を調べた 87 本の実証をまとめた系統的レビューでは、正の寄与が 52 本、負が 12 本、はっきりしないが 23 本でした。関与は諸刃の剣で、うまく扱わなければ益より害が大きくなりうる、とまとめています（バノとゾウギ、2015 年、写しの p.2）。関与が招く問題でいちばん目立ったのは、利用者と開発チームのあいだの行き違いと誤解でした（写しの p.17）。どの度合いの関与がよいかは文脈による、とも書いています（写しの p.19）。
-- **アジャイルの案件の調べ**：ポルトガルの実務家 216 人への調査では、顧客の関与は進行中のアジャイルの案件の成功に効いていましたが、チームの力のほうが影響は大きいという結果でした（タムたち、2020 年、写しの p.2・p.19・p.21）。一つの国での調査で、一般化には限りがある、と著者は書いています（写しの p.26）。
+- **アジャイルの案件の調べ**：実務家への調査では、<a href="method-conditions.html#md-agile-cust" data-peek-remote>顧客の関与は成功に効いていましたが、チームの力のほうが影響は大きい</a>という結果でした。
 
 見立てでは、誰が関わる人か、その人がどこまで任されているか、合意をいつ・どんな形（試作を見せる・周回の終わりに確かめる など）で作り直すかを見ます。
 
 <details><summary>出典</summary>
 
-出典：[Boehm ほか (1998)](https://doi.org/10.1109/2.689675)「Using the WinWin spiral model: A case study」*Computer* 31(7), pp.33–44（[共著者エギェドの南カリフォルニア大学の頁にあった誌面の版の、Wayback の記録（2000-09-19）](https://web.archive.org/web/20000919005000/http://sunset.usc.edu:80/~aegyed/publications/Using_the_WinWin_Spiral_Model-A_Case_Study.pdf)の本文で確認。p.33・p.34・p.42・p.43）／[Bano and Zowghi (2015)](https://doi.org/10.1016/j.infsof.2014.06.011)「A systematic review on the relationship between user involvement and system success」*Information and Software Technology* 58, pp.148–169（[著者の大学（シドニー工科大学）のリポジトリにある採録稿](https://opus.lib.uts.edu.au/bitstream/10453/32295/1/Accepted%20IST%20manuscript.pdf)の本文で確認。写しの p.2・p.17・p.19）／[Tam ほか (2020)](https://doi.org/10.1016/j.ijproman.2020.02.001)「The factors influencing the success of on-going agile software development projects」*International Journal of Project Management* 38(3), pp.165–176（[著者の大学（リスボン新大学）のリポジトリにある採録稿の、Wayback の記録（2024-08-18）](https://web.archive.org/web/20240818204738/https://run.unl.pt/bitstream/10362/94473/1/Factors_influencing_success_on_going_agile_software_development_projects.pdf)の本文で確認。写しの p.2・p.19・p.21・p.26）
+出典：[Bano and Zowghi (2015)](https://doi.org/10.1016/j.infsof.2014.06.011)「A systematic review on the relationship between user involvement and system success」*Information and Software Technology* 58, pp.148–169（[著者の大学（シドニー工科大学）のリポジトリにある採録稿](https://opus.lib.uts.edu.au/bitstream/10453/32295/1/Accepted%20IST%20manuscript.pdf)の本文で確認。写しの p.2・p.17・p.19）
 
 </details>
 

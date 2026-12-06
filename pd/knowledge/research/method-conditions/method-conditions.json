@@ -234,6 +234,22 @@
       "doi": "10.54120/jost.2025-000001",
       "copy": "https://jost.science/articles/popularity-without-proof/popularity-without-proof.pdf",
       "copy_label": "掲載誌の公開の誌面"
+    },
+    "boehm1998": {
+      "cite": "Boehm ほか (1998)",
+      "title": "Using the WinWin spiral model: A case study",
+      "venue": "Computer 31(7), pp.33–44",
+      "doi": "10.1109/2.689675",
+      "copy": "https://web.archive.org/web/20000919005000/http://sunset.usc.edu:80/~aegyed/publications/Using_the_WinWin_Spiral_Model-A_Case_Study.pdf",
+      "copy_label": "共著者エギェドの南カリフォルニア大学の頁にあった誌面の版の、Wayback の記録（2000-09-19）"
+    },
+    "tam2020": {
+      "cite": "Tam ほか (2020)",
+      "title": "The factors influencing the success of on-going agile software development projects",
+      "venue": "International Journal of Project Management 38(3), pp.165–176",
+      "doi": "10.1016/j.ijproman.2020.02.001",
+      "copy": "https://web.archive.org/web/20240818204738/https://run.unl.pt/bitstream/10362/94473/1/Factors_influencing_success_on_going_agile_software_development_projects.pdf",
+      "copy_label": "著者の大学（リスボン新大学）のリポジトリにある採録稿の、Wayback の記録（2024-08-18）。頁は採録稿の頁"
     }
   },
   "methods": [
@@ -488,6 +504,27 @@
           "ref": "larman2003",
           "role": "歴史",
           "points": []
+        },
+        {
+          "ref": "boehm1998",
+          "role": "事例研究",
+          "points": [
+            {
+              "k": "winwin",
+              "t": "主な関係者をみな勝者にすることを成功の必要十分条件とする見方を、螺旋のモデル（spiral model）の各周回の頭に組み込んだ進め方を、大学院の学生のチームが大学の図書館を顧客として作った案件で使った事例です。周回ごとに、関係者を見つけ、それぞれの勝ち条件を出し、双方が勝てる形に折り合わせます。",
+              "p": "ベームたち、p.33・p.34"
+            },
+            {
+              "k": "proto",
+              "t": "試作より先に交渉を終えると、顧客が試作を見たときに合意が崩れた、と書きます。翌年の案件では、交渉と試作を並べて進めました。",
+              "p": "ベームたち、p.43"
+            },
+            {
+              "k": "trust",
+              "t": "少なくともこの種のアプリケーションでは、製品を定める段のいちばん大事な成果は、厳密な仕様でなく、予期しない変化に合わせられるだけの信頼と見通しを共にした関係者の集まりだ、と書きます。",
+              "p": "ベームたち、p.42"
+            }
+          ]
         }
       ]
     },
@@ -564,6 +601,21 @@
             {
               "t": "アジャイルさは見る人しだいの主観的なもので、協働の組み立て方という文化の話として見るべきだ、と書きます。",
               "p": "p.14"
+            }
+          ]
+        },
+        {
+          "ref": "tam2020",
+          "role": "調査",
+          "points": [
+            {
+              "k": "cust",
+              "t": "ポルトガルのアジャイルの実務家 216 人への調査で、顧客の関与は進行中のアジャイルの案件の成功に効いていたが、チームの力のほうが影響は大きかった、と書きます。",
+              "p": "タムたち、p.2・p.15・p.19・p.21"
+            },
+            {
+              "t": "一つの国での調査なので、一般化には限りがある、と断っています。",
+              "p": "タムたち、p.26"
             }
           ]
         }
