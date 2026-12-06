@@ -11,7 +11,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトデザインで、プロジェクトの進め方（管理手法）は、どう選び、どう組めばよいのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-このページでは、進め方をデザインすることを、プロジェクトの作業を、どの区切りで、どんな計画と決まりで、誰が決めて進めるかを、そのプロジェクトの状況に合わせて選び、組み、進めながら直していくこと、と置きます。手法を出した論文や、手法を調べた論文の多くは、手法が向く場の条件を書いています。その条件には、要求の変わりやすさ・規模・高い確かさが要るかのような環境の側と、知識と技能・協働のような人の側があります。また、いくつかの論文は、一つの手法で通すより、組み合わせることを勧めています。調べでも、多くの現場が組み合わせて使っていました。ただ、どの状況ならどの組み合わせ、という確かな規則は、論文の上ではまだ立っていません。そこで、状況を環境と人の両方から見立て、手法の系譜から候補を知り、部品ごとに組み合わせ、進めながら直す、という順で考えます。
+このページでは、進め方をデザインすることを、プロジェクトの作業を、どの区切りで、どんな計画と決まりで、誰が決めて進めるかを、そのプロジェクトの状況に合わせて選び、組み、進めながら直していくこと、と置きます。手法を出した論文や、手法を調べた論文の多くは、手法が向く場の条件を書いています。その条件には、要求の変わりやすさ・規模・高い確かさが要るかのような環境の側と、知識と技能・協働のような人の側があります。関わる人とどう合意するか、進み具合を何で測るかも、進め方といっしょに決まります。また、いくつかの論文は、一つの手法で通すより、組み合わせることを勧めています。調べでも、多くの現場が組み合わせて使っていました。ただ、どの状況ならどの組み合わせ、という確かな規則は、論文の上ではまだ立っていません。そこで、状況を環境と人の両方から見立て、手法の系譜から候補を知り、部品ごとに組み合わせ、進めながら直す、という順で考えます。
 </div>
 
 <details><summary>要点 — 語の定義・よくある誤解・このページの視点・効く条件</summary>
@@ -65,7 +65,7 @@
 手法の論文を並べると、進め方を一つの型で選ぶより、組み合わせる見方が多く出てきます。
 
 - ベームは、どの進め方にも合う場があるとし、性質が混じる案件には、<a href="method-conditions.html#md-homeground-mix" data-peek-remote>両方を組み合わせる進め方</a>を勧めました（2002 年）。
-- 組み合わせたやり方の調べでは、<a href="method-conditions.html#md-hybrid-klunder" data-peek-remote>分析した回答 732 件のうち 562 件（76.8%）が、組み合わせたやり方を使っていると答えました</a>。計画や実装などの分野ごとに見た調べでは、<a href="method-conditions.html#md-hybrid-kuhrmann" data-peek-remote>全部の分野をそろえて、アジャイル寄り・従来型寄り・半々のどれかで進める回答は 83 件（約 15%）</a>でした。
+- 組み合わせたやり方の調べでは、<a href="method-conditions.html#md-hybrid-klunder" data-peek-remote>分析した回答 732 件のうち 562 件（76.8%）が、組み合わせたやり方を使っていると答えました</a>。プロジェクト管理や実装などの分野ごとに見た調べでは、<a href="method-conditions.html#md-hybrid-kuhrmann" data-peek-remote>全部の分野をそろえて、アジャイル寄り・従来型寄り・半々のどれかで進める回答は 83 件（約 15%）</a>でした。
 
 それなら、どの状況ならどの組み合わせがよいのでしょうか。829 件の回答から、使われている手法の群と状況の要因の結びつきを調べた論文では、どの群が使われるかに効いた要因は、案件や製品の規模・用途の分野・重要度の一部など、わずかでした（クリュンダーたち、2020 年、p.1）。同じ論文は、案件ごとに進め方を仕立てる作業は、証拠よりも、その場の必要と経験にもとづいて行われているようだ、とも書いています（p.1）。どの状況ならどの組み合わせ、という確かな規則は、まだ論文の上には立っていない、と読めます。
 
@@ -81,7 +81,7 @@
 
 <!--OPEN-->
 
-進め方を組む手順の最初の段は、状況を見立てることです。手法の論文が書いた合う場の条件を並べると、見る面は、環境の側と人の側に分けて考えられます。どの面も「この面を見る」までで、「この面ならこの手法」という決まりではありません。
+進め方を組む手順の最初の段は、状況を見立てることです。手法の論文が書いた合う場の条件を並べると、見る面は、環境の側と人の側に分けて考えられます。これに、関わる人との合意と、進み具合の測り方の二つの面を足します。どの面も「この面を見る」までで、「この面ならこの手法」という決まりではありません。
 
 ### 環境の側
 
@@ -95,7 +95,7 @@
 同じ要求でも、何をどう作り、何人で作るかで、進め方の前提は変わります。いまは、生成 AI が仕事に入ったことで、人数が制約になるかの見え方も変わりつつあります。
 
 - 生成 AI を入れた顧客対応の調べでは、1 時間に解決する件数が平均 15% 上がり、伸びは経験が浅く技能の低い人に大きく出ました（ブリニョルフソンたち、2025 年、p.889）。
-- コンサルタントの実験では、AI の得意な範囲の課題では速く質も高くなり、範囲の外の課題では正答の割合が下がりました（デラクアたち、2026 年 a）。
+- コンサルタントの実験では、AI の得意な範囲の課題では速く質も高くなり、範囲の外の課題では正答の割合が下がりました（デラクアたち、2026 年 a、要旨）。
 - 製品開発の一日の課題では、AI を使う一人が、AI を使わない二人組と同じ水準の質でした（デラクアたち、2026 年 b、p.1217）。
 - 一人の会社では、確認と判断が一人に集まることが限界になる、という概念の論文もあります（レトコチェリたち、2026 年）。
 
@@ -103,7 +103,7 @@
 
 <details><summary>出典</summary>
 
-出典：[Brynjolfsson, Li and Raymond (2025)](https://doi.org/10.1093/qje/qjae044)「Generative AI at work」*The Quarterly Journal of Economics* 140(2), pp.889–942（[MIT 経済学部のサイトの写し](https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf)の本文で確認。p.889）／[Dell'Acqua ほか (2026a)](https://doi.org/10.1287/orsc.2025.21838)「Navigating the jagged technological frontier」*Organization Science* 37(2), pp.403–423（[出版社の全文](https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838)の本文で確認。要旨と §4）／[Dell'Acqua ほか (2026b)](https://doi.org/10.1287/orsc.2025.20702)「The cybernetic teammate: A field experiment on generative AI and teamwork」*Organization Science* 37(4), pp.1217–1242（[共著者のサイトの写し](https://www.raffaellasadun.com/papers/dellacqua-et-al-2026-cybernetic-teammate.pdf)の本文で確認。p.1217）／[Retkoceri, Hossan and Wolfs (2026)](https://doi.org/10.3390/admsci16110538)「Reconceptualizing the business model canvas for the AI-augmented solo venture」*Administrative Sciences* 16(11), 538（[出版社の全文](https://www.mdpi.com/2076-3387/16/11/538)の本文で確認）
+出典：[Brynjolfsson, Li and Raymond (2025)](https://doi.org/10.1093/qje/qjae044)「Generative AI at work」*The Quarterly Journal of Economics* 140(2), pp.889–942（[MIT 経済学部のサイトの写し](https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf)の本文で確認。p.889）／[Dell'Acqua ほか (2026a)](https://doi.org/10.1287/orsc.2025.21838)「Navigating the jagged technological frontier」*Organization Science* 37(2), pp.403–423（[出版社の要旨](https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838)で確認）／[Dell'Acqua ほか (2026b)](https://doi.org/10.1287/orsc.2025.20702)「The cybernetic teammate: A field experiment on generative AI and teamwork」*Organization Science* 37(4), pp.1217–1242（[共著者のサイトの写し](https://www.raffaellasadun.com/papers/dellacqua-et-al-2026-cybernetic-teammate.pdf)の本文で確認。p.1217）／[Retkoceri, Hossan and Wolfs (2026)](https://doi.org/10.3390/admsci16110538)「Reconceptualizing the business model canvas for the AI-augmented solo venture」*Administrative Sciences* 16(11), 538（[出版社の全文](https://www.mdpi.com/2076-3387/16/11/538)の本文で確認）
 
 </details>
 
@@ -123,27 +123,53 @@
 
 </details>
 
+### 関わる人と、どう合意するか
+
+進め方は、作る側だけでは決まりません。顧客や利用者のような関わる人と、何をどこまで作り、どう確かめながら進めるかに合意します。手法の論文は、この合意を、初めに一度で済ませるものでなく、進めながら作り直すものとして書いています。
+
+- **合意を進め方に組み込む**：ベームたちは、主な関係者をみな勝者にすることを成功の必要十分条件とする見方を、くり返しの進め方に組み込みました。周回ごとに、関係者を見つけ、それぞれの勝ち条件を出し、双方が勝てる形に折り合わせます（1998 年、p.33・p.34）。大学の授業の案件の事例では、試作より先に交渉を終えると、顧客が試作を見たときに合意が崩れたので、翌年は交渉と試作を並べて進めました（p.43）。少なくともこの種のアプリケーションでは、製品を定める段のいちばん大事な成果は、厳密な仕様でなく、予期しない変化に合わせられるだけの信頼と見通しを共にした関係者の集まりだ、と書いています（p.42）。
+- **合う場の条件にも入っている**：ベームの合う場の表は、<a href="method-conditions.html#md-homeground-cust" data-peek-remote>顧客の行</a>を置きます。スクラムの効き目のモデルも、<a href="method-conditions.html#md-scrum-model" data-peek-remote>関係者への関心</a>を要因に挙げています。
+- **関わりは多いほど良い、とは限らない**：利用者の関与とシステムの成功の関係を調べた 87 本の実証をまとめた系統的レビューでは、正の寄与が 52 本、負が 12 本、はっきりしないが 23 本でした。関与は諸刃の剣で、うまく扱わなければ益より害が大きくなりうる、とまとめています（バノとゾウギ、2015 年、写しの p.2）。関与が招く問題でいちばん目立ったのは、利用者と開発チームのあいだの行き違いと誤解でした（写しの p.17）。どの度合いの関与がよいかは文脈による、とも書いています（写しの p.19）。
+- **アジャイルの案件の調べ**：ポルトガルの実務家 216 人への調査では、顧客の関与は進行中のアジャイルの案件の成功に効いていましたが、チームの力のほうが影響は大きいという結果でした（タムたち、2020 年、写しの p.2・p.19・p.21）。一つの国での調査で、一般化には限りがある、と著者は書いています（写しの p.26）。
+
+見立てでは、誰が関わる人か、その人がどこまで任されているか、合意をいつ・どんな形（試作を見せる・周回の終わりに確かめる など）で作り直すかを見ます。
+
+<details><summary>出典</summary>
+
+出典：[Boehm ほか (1998)](https://doi.org/10.1109/2.689675)「Using the WinWin spiral model: A case study」*Computer* 31(7), pp.33–44（[共著者エギェドの南カリフォルニア大学の頁にあった誌面の版の、Wayback の記録（2000-09-19）](https://web.archive.org/web/20000919005000/http://sunset.usc.edu:80/~aegyed/publications/Using_the_WinWin_Spiral_Model-A_Case_Study.pdf)の本文で確認。p.33・p.34・p.42・p.43）／[Bano and Zowghi (2015)](https://doi.org/10.1016/j.infsof.2014.06.011)「A systematic review on the relationship between user involvement and system success」*Information and Software Technology* 58, pp.148–169（[著者の大学（シドニー工科大学）のリポジトリにある採録稿](https://opus.lib.uts.edu.au/bitstream/10453/32295/1/Accepted%20IST%20manuscript.pdf)の本文で確認。写しの p.2・p.17・p.19）／[Tam ほか (2020)](https://doi.org/10.1016/j.ijproman.2020.02.001)「The factors influencing the success of on-going agile software development projects」*International Journal of Project Management* 38(3), pp.165–176（[著者の大学（リスボン新大学）のリポジトリにある採録稿の、Wayback の記録（2024-08-18）](https://web.archive.org/web/20240818204738/https://run.unl.pt/bitstream/10362/94473/1/Factors_influencing_success_on_going_agile_software_development_projects.pdf)の本文で確認。写しの p.2・p.19・p.21・p.26）
+
+</details>
+
+### 進み具合を、何で測るか
+
+進め方を選ぶと、進み具合を何で測るかも変わります。計画を先に立てる型は、<a href="method-conditions.html#md-cpm" data-peek-remote>計画から外れたときに手を打つ</a>ために、計画との差を測ります。くり返して作る型は、周回ごとにできたものを確かめます。測る道具の論文は、測れることと、測っただけでは決まらないことを、どちらも書いています。
+
+- **計画との差を金額で測る**：アーンドバリューは、計画した仕事の価値と、終えた仕事の価値と、かかった費用を並べて、遅れと超過を測るやり方です。その効き目について、先行研究の結果は分かれている、と事例の論文は書きます（ブライドたち、2018 年、著者稿の p.1）。二つの事例を比べると、どちらでも指標は早くから問題を示していましたが、案件が成功したかを分けたのは、指標を受けた発注側の応じ方でした（著者稿の p.19）。正しく設計し運用すれば効くように見える、としつつ、事例が二つなので広くは一般化できない、と著者は断っています（著者稿の p.27）。
+- **差がばらつきか、異変かは、指標だけでは分からない**：アーンドバリューだけでは、計画とのずれが、案件にもともとある、想定の範囲のばらつきなのか、思わぬ出来事のせいなのかを見分けられない、と指摘する論文があります。その論文は、案件の不確かさをシミュレーションで描き、見分ける手立てを一つの例で示しました（アセベスたち、2015 年、写しの p.2）。
+- **くり返して作る型の指標**：アジャイルで開発する二つの会社で、進め方の指標を根づかせた事例では、基本の要因は、データが手に入ることと、開発の進め方に合っていることでした（ラムたち、2019 年、写しの p.1）。長く使われるには、指標が信頼されることに力を注ぐべきだ、と書きます（写しの p.10）。調べたのは二社だけです（写しの p.9）。
+- **お金だけで測らない**：経営学には、業績を財務・顧客・業務の手順・学習と成長の<a href="method-frameworks.html#mf-bsc" data-peek-remote>四つの視点で測る枠組み</a>もあります。
+
+見立てでは、何を進み具合と呼ぶか（計画との差・できて確かめたもの・関わる人の満足）、測った結果を誰が受けて、どう応じるかを見ます。
+
+<details><summary>出典</summary>
+
+出典：[Bryde, Unterhitzenberger and Joby (2018)](https://doi.org/10.1016/j.ijproman.2017.12.002)「Conditions of success for earned value analysis in projects」*International Journal of Project Management* 36(3), pp.474–484（[リーズ大学ほかの機関リポジトリ White Rose にある著者稿](https://eprints.whiterose.ac.uk/157463/1/Conditions%20of%20Success%20for%20Earned%20Value%20Analysis%20in%20Projects%20-%20accepted.pdf)の本文で確認。頁は著者稿に刷られた番号で p.1・p.19・p.27）／[Acebes ほか (2015)](https://doi.org/10.1016/j.ijproman.2015.06.012)「Stochastic earned value analysis using Monte Carlo simulation and statistical learning techniques」*International Journal of Project Management* 33(7), pp.1597–1609（[arXiv の著者稿](https://arxiv.org/pdf/2406.02589v1)の本文で確認。写しの p.2）／[Ram ほか (2019)](https://doi.org/10.1109/ICSSP.2019.00013)「Success factors for effective process metrics operationalization in agile software development: A multiple case study」*2019 IEEE/ACM International Conference on Software and System Processes (ICSSP)*, pp.14–23（[著者の大学（カタルーニャ工科大学）のリポジトリにある著者稿](https://upcommons.upc.edu/bitstream/2117/178212/3/ram2019pmoperationalization.pdf)の本文で確認。写しの p.1・p.9・p.10）
+
+</details>
+
 ## 経営学の分析の枠組みを、いつ・どう使うか
 
 <!--OPEN-->
 
-状況を見立てるとき、経営学の分析の枠組み（7S・ファイブフォース・BCG マトリクスなど）が思い浮かぶかもしれません。このページが照らした範囲では、枠組みの原典は何を見るかを定めたところまでで、使うと成果が上がるかを確かめた論文は、ほとんど見当たりませんでした。
-
-- 7S は、組織の変化を、構造・戦略・システム・スタイル・スキル・スタッフ・上位の目標の七つの関係で見る枠組みです。原典は、教えることやワークショップや実地の問題解決で試したところ、役に立つようだ、と書くところまでです（ウォーターマンたち、1980 年、p.17）。
-- 枠組みを使うことが判断を誤らせた実験もあります。6 か国で 1,015 人に、投資の案を選んでもらった実験では、BCG マトリクスを使って分析した人の 87% が、はっきり利益の低い案を選びました（アームストロングとブロディ、1994 年、p.73）。
+状況を見立てるとき、経営学の分析の枠組み（7S・BCG マトリクスなど）が思い浮かぶかもしれません。このページが照らした範囲では、枠組みの原典は<a href="method-frameworks.html#mf-7s" data-peek-remote>何を見るかを定めたところまで</a>で、使うと成果が上がるかを確かめた論文は少なく、<a href="method-frameworks.html#mf-bcg" data-peek-remote>使った人ほど判断を誤った実験</a>もありました。
 
 枠組みは、状況を見立てる段で、見落としが無いかを点検する道具として使い、結論は、手法の論文が書いた条件と、その現場の様子で確かめる。照らした論文の範囲には、この使い方が合う、とこのページは読みます。
 
-詳しく見るページ：🚧 工事中
-
-<details><summary>出典</summary>
-
-出典：[Waterman, Peters and Phillips (1980)](https://doi.org/10.1016/0007-6813(80)90027-0)「Structure is not organization」*Business Horizons* 23(3), pp.14–26（[共著者のピーターズのサイトにある誌面の写し](https://tompeters.com/docs/Structure_Is_Not_Organization.pdf)の本文で確認。p.17）／[Armstrong and Brodie (1994)](https://doi.org/10.1016/0167-8116(94)90035-3)「Effects of portfolio planning methods on decision making: Experimental results」*International Journal of Research in Marketing* 11(1), pp.73–84（[ペンシルベニア大学のリポジトリにある著者の版](https://repository.upenn.edu/marketing_papers/15)の本文で確認。p.73 の要旨）
-
-</details>
+詳しく見るページ：「<a href="method-frameworks.html">経営学の分析の枠組みを、いつ・どう使うか</a>」（枠組みの原典と、それを確かめた論文を分けて並べ、点検の道具としての使い方を置いています）
 
 ## 保持論点
 
 - 規模や安全のような環境の面は、論文の上で手法の選び方に効いていた。人の面は、選び方と成果に、どれだけ効くのか。
 - 経営学の分析の枠組みのうち、進め方の設計で見落としを点検するのに要るのは、どれか。
 - 生成 AI で人数の制約が変わると、進め方の部品のどれが、どう変わるのか。
+- 関わる人の関与や、進み具合の測り方は、どの進め方と組むと、成果につながるのか。

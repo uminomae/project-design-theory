@@ -464,6 +464,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 管理手法のデザインの総論の章「経営学の分析の枠組みを、いつ・どう使うか」の詳しいページ。段ごとの id（mf-*）を総論が小窓で呼ぶ
+        ROOT / "knowledge/research/flow-patterns/READER-method-frameworks.md",
+        ROOT / "scripts/reader-method-frameworks-template.html",
+        ROOT / "reader/method-frameworks.html",
+        "flow",
+    ),
+    (
         # 管理手法のデザインの一つめのモジュール。部品の表は mind-state-words.json の words（ms-*。summary: false）から差し込む
         ROOT / "knowledge/research/flow-patterns/READER-method-stages.md",
         ROOT / "scripts/reader-method-stages-template.html",

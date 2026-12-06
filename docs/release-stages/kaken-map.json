@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 132,
-  "mapped_pages": 111,
+  "pages": 133,
+  "mapped_pages": 112,
   "sho": 296,
   "touched": 41,
   "chu": 66,
@@ -405,6 +405,7 @@
         "psychological-safety",
         "psychological-safety-en",
         "method-design",
+        "method-frameworks",
         "method-stages",
         "method-conditions",
         "three-and-seven",
@@ -2218,6 +2219,7 @@
         "love-driven-dev",
         "love-driven-dev-en",
         "method-design",
+        "method-frameworks",
         "method-stages",
         "method-conditions"
        ]
@@ -2521,6 +2523,7 @@
   "soft-skills": "ソフトスキル・非認知能力とは",
   "stages-defense": "発達段階と心理的防衛機制",
   "method-design": "プロジェクトの進め方をデザインする — どの管理手法を採るか",
+  "method-frameworks": "経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として",
   "method-stages": "メンバーの発達段階から、進め方をデザインする",
   "method-conditions": "プロジェクト手法の適用条件",
   "society-stages": "人類や社会に、発達段階はあるのか",
