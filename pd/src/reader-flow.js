@@ -195,6 +195,8 @@
       sa.href = '#' + host.id;
       sa.title = lab;
       sa.textContent = chNo + '-' + (k + 1) + '\u3000' + lab;
+      sa.dataset.sub = host.id;
+      sa.dataset.sec = id;
       sa.addEventListener('click', function (e) {
         e.preventDefault();
         document.body.classList.remove('toc-open');
@@ -268,6 +270,8 @@
 
   /* ---- スクロール位置に応じて現在地をハイライト ---- */
   var links = [].slice.call(ol.querySelectorAll('a[data-target]'));
+  var subLinks = [].slice.call(ol.querySelectorAll('a[data-sub]'));
+  var lastSub = null;
   var ticking = false, lastCur = null;
   /* 目次の中を、現在地の行が見えるところまで送る（pjdhiro 2026-11-10・違和感帳「目次がスクロールしない」）。
      行が目次の上下の端に近づいたら、真ん中あたりに来るように送る。smooth はシェーダーと干渉するので直接動かす */
@@ -287,6 +291,17 @@
       if (t <= 140 && t > best) { best = t; cur = s.id; }
     });
     links.forEach(function (l) { l.classList.toggle('active', l.dataset.target === cur); });
+    /* 節の行（.toc-subsec）も、今いる節を示す。閉じた畳みの中の節（見えていないもの）は数えない（2026-12-06・付箋「目次が今いる所に合わせて動かない」） */
+    var curSub = null, bestSub = -1e9;
+    subLinks.forEach(function (l) {
+      if (l.dataset.sec !== cur) return;
+      var h = document.getElementById(l.dataset.sub);
+      if (!h || !h.getClientRects().length) return;
+      var t = h.getBoundingClientRect().top;
+      if (t <= 140 && t > bestSub) { bestSub = t; curSub = l; }
+    });
+    subLinks.forEach(function (l) { l.classList.toggle('active', l === curSub); });
+    if (curSub) { var key = 'sub:' + curSub.dataset.sub; if (key !== lastSub) { lastSub = key; revealActive(false); } }
     if (cur !== lastCur) { lastCur = cur; revealActive(false); }
   }
   btn.addEventListener('click', function () {
