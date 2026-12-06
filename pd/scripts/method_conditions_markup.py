@@ -90,7 +90,7 @@ def entry(m, data):
                    f' data-peek-title="{_e(_title(m))}">{_e(m["terms"])}</p>')
     out.append(_list(m, f"{src}が書く、合う場と条件", m["conditions"]))
     out.append(_list(m, f"{src}が書く利点", m["benefits"]))
-    out.append(_list(m, f"{src}が書く限り", m["limits"]))
+    out.append(_list(m, f"{src}が書く限界", m["limits"]))
     # 使われた事例・普及の記録・使っている割合は、条件と分けて置く（2026-12-06・外のレビュー）
     out.append(_list(m, f"{src}が書く、使われた事例と広がり", m.get("uses", [])))
     studies = [s for s in m["studies"] if not (has_origin and s["ref"] == o["ref"])]
