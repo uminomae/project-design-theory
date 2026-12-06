@@ -7,16 +7,17 @@ const DEFAULT_PITCH = -.32, DEFAULT_YAW = .48;
 // 遠近のあるカメラで、奥の輪ほど小さく見せる。正射影では前後の手がかりが無く、奥行きが逆に読めた（2026-12-06）。
 const FOV = 44, TAN = Math.tan(FOV * Math.PI / 360);
 const SVG_NS = 'http://www.w3.org/2000/svg';
+const TEXT_STYLE = [
+  'font-family', 'font-size', 'font-weight', 'font-style',
+  'fill', 'stroke', 'stroke-width', 'paint-order',
+];
 
 async function layerMesh(layer, viewBox, order, scale) {
-  /* 3D の板には文字を写さない。語は2Dの図で読む（2026-12-06）。 */
-  const shapes = Array.from(layer.children).filter(node => node.localName !== 'text');
+  /* 3D の板にも、2D の図と同じ語を写す（2026-12-07・付箋の書き足し）。 */
+  const shapes = Array.from(layer.children);
   if (!shapes.length) return null;
-  /* 実際に使う範囲だけを写す。余白には太い線も入る。 */
-  const box = shapes.map(node => node.getBBox()).reduce((a, b) => {
-    const x = Math.min(a.x, b.x), y = Math.min(a.y, b.y);
-    return { x, y, width: Math.max(a.x + a.width, b.x + b.width) - x, height: Math.max(a.y + a.height, b.y + b.height) - y };
-  });
+  /* 実際に使う範囲だけを写す。余白には太い線と文字の縁取りも入る。 */
+  const box = layer.getBBox();
   const pad = 20;
   const left = Math.max(viewBox.x, Math.floor(box.x - pad));
   const top = Math.max(viewBox.y, Math.floor(box.y - pad));
@@ -26,7 +27,11 @@ async function layerMesh(layer, viewBox, order, scale) {
   if (width <= 0 || height <= 0) return null;
 
   const copy = layer.cloneNode(true);
-  copy.querySelectorAll('text').forEach(text => text.remove());
+  const labels = copy.querySelectorAll('text');
+  layer.querySelectorAll('text').forEach((text, i) => {
+    const css = getComputedStyle(text);
+    TEXT_STYLE.forEach(name => labels[i].style.setProperty(name, css.getPropertyValue(name)));
+  });
   const source = document.createElementNS(SVG_NS, 'svg');
   source.setAttribute('viewBox', [left, top, width, height].join(' '));
   source.setAttribute('width', Math.ceil(width * scale));
@@ -52,7 +57,7 @@ async function layerMesh(layer, viewBox, order, scale) {
     mesh.position.set(left + width / 2 - viewBox.x - viewBox.width / 2,
       viewBox.y + viewBox.height / 2 - top - height / 2, 0);
     mesh.renderOrder = order;
-    // カメラの距離を測るための、線の上の点（板の透明な隅は測らない）。
+    // カメラの距離を測るための、線の上の点と語の四隅（板の透明な隅は測らない）。
     const cx = left + width / 2, cy = top + height / 2;
     mesh.userData.outline = shapes.flatMap(node => {
       if (node.getTotalLength) {
@@ -60,7 +65,7 @@ async function layerMesh(layer, viewBox, order, scale) {
         return Array.from({ length: 25 }, (_, i) => node.getPointAtLength(length * i / 24));
       }
       const b = node.getBBox();
-      return [{ x: b.x, y: b.y }, { x: b.x + b.width, y: b.y + b.height }];
+      return [{ x: b.x, y: b.y }, { x: b.x + b.width, y: b.y }, { x: b.x, y: b.y + b.height }, { x: b.x + b.width, y: b.y + b.height }];
     }).map(({ x, y }) => new THREE.Vector3(x - cx, cy - y, 0));
     return mesh;
   } finally {
