@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 130,
-  "mapped_pages": 109,
+  "pages": 132,
+  "mapped_pages": 111,
   "sho": 296,
   "touched": 41,
   "chu": 66,
@@ -404,7 +404,9 @@
         "nonaka-complement",
         "psychological-safety",
         "psychological-safety-en",
+        "method-design",
         "method-stages",
+        "method-conditions",
         "three-and-seven",
         "julia-potential-hs",
         "nonaka-complement-hs"
@@ -2215,7 +2217,9 @@
         "comprehension-debt",
         "love-driven-dev",
         "love-driven-dev-en",
-        "method-stages"
+        "method-design",
+        "method-stages",
+        "method-conditions"
        ]
       },
       {
@@ -2516,7 +2520,9 @@
   "shikan": "止観とは",
   "soft-skills": "ソフトスキル・非認知能力とは",
   "stages-defense": "発達段階と心理的防衛機制",
+  "method-design": "プロジェクトの進め方をデザインする — どの管理手法を採るか",
   "method-stages": "メンバーの発達段階から、進め方をデザインする",
+  "method-conditions": "プロジェクト手法の適用条件",
   "society-stages": "人類や社会に、発達段階はあるのか",
   "stages-screener": "ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる",
   "subtraction-kinds": "いろんな引き算",

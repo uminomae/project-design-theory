@@ -1,0 +1,1029 @@
+{
+  "_about": "プロジェクト手法の適用条件の正本（#245・2026-12-06）。読み物 method-conditions.html は、ここから pd/scripts/method_conditions_markup.py で組む。ほかのページは method-conditions.html#md-<id> を data-peek-remote の小窓で呼ぶ。載せるのは、本文照合済の論文だけ（sources.md §3-3）。材料は flow-patterns/ の SURVEY-*-20261205.md と ANALYSIS-stages-to-components-20261205.md（照合の記録）。origin・conditions・benefits・limits・studies は原典の記述の要約と頁。page_groups と kind は、このページが置いた括りで、論文の分け方ではない。gist は一件の頭の一行の要約で、method-stages.html の手法の章も <!--METHOD-LINES:…--> で同じ一行を引く。項目の k は小窓で一行ずつ呼ぶ印（id は md-<id>-<k>。terms は md-<id>-terms）で、ほかのページが指すので変えない。",
+  "page_groups": {
+    "plan": "計画を先に立てる",
+    "iterate": "くり返して少しずつ作る",
+    "select": "環境に合わせて選ぶ・組み合わせる"
+  },
+  "kinds": {
+    "method": "手法",
+    "mix": "手法の組み合わせ",
+    "frame": "選び方・見立ての枠組み"
+  },
+  "refs": {
+    "kelley1959": {
+      "cite": "Kelley and Walker (1959)",
+      "title": "Critical-path planning and scheduling",
+      "venue": "Proceedings of the Eastern Joint IRE-AIEE-ACM Computer Conference, pp.160–173",
+      "doi": "10.1145/1460299.1460318",
+      "copy": "https://web.archive.org/web/20240817013427/https://dl.acm.org/doi/pdf/10.1145/1460299.1460318",
+      "copy_label": "ACM Digital Library の誌面の写し"
+    },
+    "royce1970": {
+      "cite": "Royce (1970)",
+      "title": "Managing the development of large software systems",
+      "venue": "Proceedings, IEEE WESCON（1987 年の ICSE '87 の再録、pp.328–338）",
+      "doi": "",
+      "copy": "https://web.archive.org/web/20250531211246/https://dl.acm.org/doi/pdf/10.5555/41765.41801",
+      "copy_label": "ACM Digital Library の再録の誌面の写し。頁は再録の頁"
+    },
+    "larman2003": {
+      "cite": "Larman and Basili (2003)",
+      "title": "Iterative and incremental development: A brief history",
+      "venue": "Computer 36(6), pp.47–56",
+      "doi": "10.1109/MC.2003.1204375",
+      "copy": "https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf",
+      "copy_label": "著者のサイトの写し。頁は写しに刷られた頁"
+    },
+    "dyba2008": {
+      "cite": "Dybå and Dingsøyr (2008)",
+      "title": "Empirical studies of agile software development: A systematic review",
+      "venue": "Information and Software Technology 50(9–10), pp.833–859",
+      "doi": "10.1016/j.infsof.2008.01.006",
+      "copy": "https://ntnu.no/wiki/download/attachments/78978214/TorgeirDings%C3%B8yr_EmpiricalStudiesOfAgileSoftwareDevelopment.pdf?api=v2",
+      "copy_label": "NTNU に置かれた写し"
+    },
+    "kuhrmann2022": {
+      "cite": "Kuhrmann ほか (2022)",
+      "title": "What makes agile software development agile?",
+      "venue": "IEEE Transactions on Software Engineering 48(9), pp.3523–3539",
+      "doi": "10.1109/TSE.2021.3099532",
+      "copy": "https://www-di.inf.puc-rio.br/~kalinowski/publications/KuhrmannEtAl22.pdf",
+      "copy_label": "共著者の大学の頁の著者版。頁は著者版の頁"
+    },
+    "maruping2009": {
+      "cite": "Maruping, Venkatesh and Agarwal (2009)",
+      "title": "A control theory perspective on agile methodology use and changing user requirements",
+      "venue": "Information Systems Research 20(3), pp.377–399",
+      "doi": "10.1287/isre.1090.0238",
+      "copy": "https://lmaruping.com/wp-content/uploads/2017/03/Maruping-Venkatesh-Agarwal-2009.pdf",
+      "copy_label": "第一著者のサイトの誌面の写し"
+    },
+    "verwijs2023": {
+      "cite": "Verwijs and Russo (2023)",
+      "title": "A theory of Scrum team effectiveness",
+      "venue": "ACM Transactions on Software Engineering and Methodology 32(3), 74",
+      "doi": "10.1145/3571849",
+      "copy": "https://vbn.aau.dk/ws/portalfiles/portal/766875248/3571849.pdf",
+      "copy_label": "オールボー大学の機関リポジトリの写し"
+    },
+    "moe2010": {
+      "cite": "Moe, Dingsøyr and Dybå (2010)",
+      "title": "A teamwork model for understanding an agile team: A case study of a Scrum project",
+      "venue": "Information and Software Technology 52(5), pp.480–491",
+      "doi": "10.1016/j.infsof.2009.11.004",
+      "copy": "https://hdl.handle.net/11250/2430479",
+      "copy_label": "SINTEF の機関リポジトリの著者稿。頁は著者稿の頁"
+    },
+    "ahmad2013": {
+      "cite": "Ahmad, Markkula and Oivo (2013)",
+      "title": "Kanban in software development: A systematic literature review",
+      "venue": "39th Euromicro Conference on Software Engineering and Advanced Applications, pp.9–16",
+      "doi": "10.1109/SEAA.2013.28",
+      "copy": "https://www.researchgate.net/publication/260739586_Kanban_in_Software_Development_A_Systematic_Literature_Review",
+      "copy_label": "第一著者が上げた草稿。頁は草稿の頁"
+    },
+    "albaik2015": {
+      "cite": "Al-Baik and Miller (2015)",
+      "title": "The kanban approach, between agility and leanness: A systematic review",
+      "venue": "Empirical Software Engineering 20(6), pp.1861–1897",
+      "doi": "10.1007/s10664-014-9340-x",
+      "copy": "https://www.researchgate.net/publication/273328689_The_kanban_approach_between_agility_and_leanness_a_systematic_review",
+      "copy_label": "第一著者が上げた出版社の版。頁は PDF の頁"
+    },
+    "ahmad2018": {
+      "cite": "Ahmad, Dennehy, Conboy and Oivo (2018)",
+      "title": "Kanban in software engineering: A systematic mapping study",
+      "venue": "Journal of Systems and Software 137, pp.96–113",
+      "doi": "10.1016/j.jss.2017.11.045",
+      "copy": "https://web.archive.org/web/20200505194530id_/http://jultika.oulu.fi/files/nbnfi-fe201902286531.pdf",
+      "copy_label": "オウル大学のリポジトリの受理後の原稿。頁は原稿の頁"
+    },
+    "wang2012": {
+      "cite": "Wang, Conboy and Cawley (2012)",
+      "title": "\"Leagile\" software development: An experience report analysis of the application of lean approaches in agile software development",
+      "venue": "Journal of Systems and Software 85(6), pp.1287–1299",
+      "doi": "10.1016/j.jss.2012.01.061",
+      "copy": "https://web.archive.org/web/20170809232430/https://ulir.ul.ie/bitstream/handle/10344/2677/Wang.pdf?sequence=2",
+      "copy_label": "リムリック大学の機関リポジトリの受理原稿。頁は原稿の頁"
+    },
+    "kiss2018": {
+      "cite": "Kišš and Rossi (2018)",
+      "title": "Agile to lean software development transformation: A systematic literature review",
+      "venue": "Annals of Computer Science and Information Systems 15（FedCSIS 2018）, pp.969–973",
+      "doi": "10.15439/2018F53",
+      "copy": "https://annals-csis.org/proceedings/2018/drp/pdf/53.pdf",
+      "copy_label": "会議の論文集の PDF"
+    },
+    "herroelen2001": {
+      "cite": "Herroelen and Leus (2001)",
+      "title": "On the merits and pitfalls of critical chain scheduling",
+      "venue": "Journal of Operations Management 19(5), pp.559–577",
+      "doi": "10.1016/S0272-6963(01)00054-7",
+      "copy": "https://web.archive.org/web/20170815130022/https://lirias.kuleuven.be/bitstream/123456789/202152/2/OR_0023.pdf",
+      "copy_label": "KU Leuven の機関リポジトリの、雑誌に載る前の研究報告。頁は PDF の頁"
+    },
+    "edwards2019": {
+      "cite": "Edwards, Cooper, Vedsmand and Nardelli (2019)",
+      "title": "Evaluating the Agile-Stage-Gate hybrid model: Experiences from three SME manufacturing firms",
+      "venue": "International Journal of Innovation and Technology Management 16(08), 1950048",
+      "doi": "10.1142/S0219877019500482",
+      "copy": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/195528399/Agile_Stage_Gate_in_3_SMEs_preprint.pdf",
+      "copy_label": "デンマーク工科大学の機関リポジトリの査読後の原稿。頁は原稿の頁"
+    },
+    "reiff2022": {
+      "cite": "Reiff and Schlegel (2022)",
+      "title": "Hybrid project management – A systematic literature review",
+      "venue": "International Journal of Information Systems and Project Management 10(2), pp.45–63",
+      "doi": "10.12821/ijispm100203",
+      "copy": "https://web.archive.org/web/20261013225949/https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1178&context=ijispm",
+      "copy_label": "掲載誌の公開の誌面の写し"
+    },
+    "kuhrmann2017": {
+      "cite": "Kuhrmann ほか (2017)",
+      "title": "Hybrid software and system development in practice: Waterfall, scrum, and beyond",
+      "venue": "Proceedings of the 2017 International Conference on Software and System Process, pp.30–39",
+      "doi": "10.1145/3084100.3084104",
+      "copy": "https://pureadmin.qub.ac.uk/ws/files/178889830/HELENA_ICSSP_paper.pdf",
+      "copy_label": "クイーンズ大学ベルファストの機関リポジトリの著者稿。頁は誌面の頁に読み替えた値"
+    },
+    "klunder2019": {
+      "cite": "Klünder ほか (2019)",
+      "title": "Catching up with method and process practice: An industry-informed baseline for researchers",
+      "venue": "ICSE-SEIP 2019, pp.255–264",
+      "doi": "10.1109/ICSE-SEIP.2019.00036",
+      "copy": "https://arxiv.org/pdf/2101.12383",
+      "copy_label": "arXiv の著者版"
+    },
+    "boehm2002": {
+      "cite": "Boehm (2002)",
+      "title": "Get ready for agile methods, with care",
+      "venue": "Computer 35(1), pp.64–69",
+      "doi": "10.1109/2.976920",
+      "copy": "https://web.archive.org/web/20130418025502/http://sunset.usc.edu:80/events/2002/arr/Get%20Ready%20for%20Agiel%20Methods,%20with%20Care.pdf",
+      "copy_label": "著者の所属した研究所の置き場の写し。頁は誌面の頁"
+    },
+    "kurtz2003": {
+      "cite": "Kurtz and Snowden (2003)",
+      "title": "The new dynamics of strategy: Sense-making in a complex and complicated world",
+      "venue": "IBM Systems Journal 42(3), pp.462–483",
+      "doi": "10.1147/sj.423.0462",
+      "copy": "https://vdc.edu.au/wp-content/uploads/2018/02/Sense-making-in-a-complex-and-complicated-world.pdf",
+      "copy_label": "大学のサイトに置かれた誌面の写し"
+    },
+    "rittel1973": {
+      "cite": "Rittel and Webber (1973)",
+      "title": "Dilemmas in a general theory of planning",
+      "venue": "Policy Sciences 4(2), pp.155–169",
+      "doi": "10.1007/BF01405730",
+      "copy": "https://archive.epa.gov/reg3esd1/data/web/pdf/rittel%2Bwebber%2Bdilemmas%2Bgeneral_theory_of_planning.pdf",
+      "copy_label": "米国環境保護庁のアーカイブの写し"
+    },
+    "peters2017": {
+      "cite": "Peters (2017)",
+      "title": "What is so wicked about wicked problems? A conceptual analysis and a research program",
+      "venue": "Policy and Society 36(3), pp.385–396",
+      "doi": "10.1080/14494035.2017.1361633",
+      "copy": "https://web.archive.org/web/20221107030806/https://www.tandfonline.com/doi/full/10.1080/14494035.2017.1361633",
+      "copy_label": "出版社のオープンアクセスの全文。頁が無いので節の名で示す"
+    },
+    "head2015": {
+      "cite": "Head and Alford (2015)",
+      "title": "Wicked problems: Implications for public policy and management",
+      "venue": "Administration & Society 47(6), pp.711–739",
+      "doi": "10.1177/0095399713481601",
+      "copy": "https://www.researchgate.net/publication/275573005_Wicked_Problems_Implications_for_Public_Policy_and_Management",
+      "copy_label": "共著者が上げた誌面の写し"
+    }
+  },
+  "methods": [
+    {
+      "id": "cpm",
+      "name": "CPM（クリティカルパス法）",
+      "en": "Critical Path Method",
+      "gist": "ケリーとウォーカー（1959 年）は、作業をはっきり決まった順で行うものと見て、計画と日程を分け、計画から外れたときだけ経営が動けばよい、とします。",
+      "year": 1959,
+      "group": "plan",
+      "kind": "method",
+      "origin": {
+        "ref": "kelley1959",
+        "who": "ケリーとウォーカー",
+        "note": "デュポンで 1956 年の終わりに始めた調べから生まれた、と書きます（p.160）。"
+      },
+      "terms": "計画（planning：何をどの順で）と日程（scheduling：いつ・いくらで）を分けます（p.161）。余裕の無い作業の列を critical path と呼びます（p.163）。作業を矢印で表し、矢印の集まる点を event と呼びます。ある作業が終わり、次の作業が始まる時点です（p.161）。",
+      "conditions": [
+        {
+          "t": "大きな技術のプロジェクトで、多くの部門の活動を一つの目的へ合わせることを、経営の大きな問題として扱います。",
+          "p": "p.160"
+        },
+        {
+          "t": "どのプロジェクトも、作業をはっきり決まった順で行わなければならない、という見方に立ちます。作業を矢印でつないだ図でプロジェクトを表します。",
+          "p": "p.161"
+        }
+      ],
+      "benefits": [
+        {
+          "t": "計画から外れたときだけ経営が動けばよい、とします。",
+          "p": "p.160"
+        },
+        {
+          "k": "seven",
+          "t": "調整の混乱と抜けを防ぐ七つの利点を挙げます。",
+          "p": "p.162"
+        },
+        {
+          "t": "作業ごとに普通の所要時間と詰めたときの所要時間・費用を置き、費用と工期の釣り合いを解きます。",
+          "p": "pp.164–166"
+        }
+      ],
+      "limits": [
+        {
+          "t": "所要時間を確率で扱うと、哲学と数学の両方の難しさが残る、と自分で書いています。",
+          "p": "p.163"
+        }
+      ],
+      "studies": []
+    },
+    {
+      "id": "royce",
+      "name": "大きなソフトウェアの開発の管理（ロイス）",
+      "en": "",
+      "gist": "ロイス（1970 年）は、ウォーターフォールの元と言われる論文で、段を順に並べるだけの形は危うく、失敗を招く、と書き、二度作ることを含む五つの手立てを足しました。",
+      "year": 1970,
+      "group": "plan",
+      "kind": "method",
+      "origin": {
+        "ref": "royce1970",
+        "who": "ロイス",
+        "note": "ウォーターフォールの元と言われる論文ですが、本文にその語はありません。"
+      },
+      "terms": "要件から運用まで段を並べる図を示し、そのうえで五つの手立てを足します（pp.329–335）。文書の求めを容赦なく守らせることを、管理の第一の決まりとします（p.332）。",
+      "conditions": [
+        {
+          "t": "分析とコードを書く二つの段だけで足りるのは、仕事が十分に小さく、作った人がそのまま使うときだ、と書きます。大きなシステムには段を足します。",
+          "p": "p.328"
+        },
+        {
+          "k": "test",
+          "t": "時間や記憶容量は、終わりの試験で初めて実際に確かめられ、満たせなければ要求か設計の作り直しになる、という場を前提に手立てを置きます。",
+          "p": "p.329"
+        }
+      ],
+      "benefits": [
+        {
+          "t": "段を隣とだけ行き来させれば、変更の範囲を扱える大きさに保ち、戻れる基準線を持てる、とします。",
+          "p": "p.328"
+        },
+        {
+          "t": "五つの手立て：設計を先にする（p.331）・設計を文書にする（p.332）・二度作る（p.334）・試験を計画し管理する（p.335）・顧客を関わらせる（p.335）。",
+          "p": "pp.331–335"
+        },
+        {
+          "k": "twice",
+          "t": "二度作るのは、新しく作るときに、設計や運用で要になる所を、小さな試作で先に確かめるためです。",
+          "p": "p.334"
+        }
+      ],
+      "limits": [
+        {
+          "t": "段を順に並べるだけの形は「risky and invites failure」（危うく、失敗を招く）と書きます。",
+          "p": "p.329"
+        }
+      ],
+      "studies": [
+        {
+          "ref": "larman2003",
+          "role": "歴史",
+          "points": [
+            {
+              "t": "ロイスの論文を一回きりで作る手本と読むのは誤りで、ロイスは二度作ることを勧めていた、と書きます。",
+              "p": "刷られた頁 3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ccpm",
+      "name": "クリティカルチェーン（CCPM）",
+      "en": "Critical Chain Project Management",
+      "gist": "提唱の論文は置かず、前提を点検した論文で示します。ヘロエレンとルース（2001 年）は、バッファで監視する道具としての価値は認めつつ、日程を組み直すほうが工期の見通しは良かった、と書きます。",
+      "year": 2001,
+      "group": "plan",
+      "kind": "method",
+      "origin": {
+        "ref": "",
+        "who": "",
+        "note": "提唱の論文は置かず、その前提を点検した論文で示します。"
+      },
+      "terms": "",
+      "conditions": [
+        {
+          "t": "不確かさから決まった日程を守るという考えと、バッファで監視して納期を決める単純な道具としての価値は認める、と書きます。",
+          "p": "ヘロエレンとルース、p.26"
+        }
+      ],
+      "benefits": [],
+      "limits": [
+        {
+          "t": "CCPM の考えとは逆に、決め時ごとに日程とクリティカルチェーンを組み直すほうが、工期の見通しが最も良く、工期も最も短かった、と書きます。",
+          "p": "ヘロエレンとルース、p.3・p.26"
+        },
+        {
+          "t": "バッファの大きさを 50% の決まりで決めると、プロジェクトバッファを大きく見積もりすぎることがある、と書きます。",
+          "p": "ヘロエレンとルース、p.26"
+        },
+        {
+          "t": "複数案件で、ドラム資源を見つけて案件をずらすやり方は、資源の取り合いを単純にしすぎている、と書きます。",
+          "p": "ヘロエレンとルース、pp.17–18"
+        }
+      ],
+      "studies": [
+        {
+          "ref": "herroelen2001",
+          "role": "検証",
+          "points": [
+            {
+              "t": "CCPM の前提を文献と市販ソフトで点検し、ベンチマーク問題で要因をすべて組み合わせた実験をした論文です。",
+              "p": "p.3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iid",
+      "name": "反復と増分の開発",
+      "en": "Iterative and incremental development",
+      "gist": "ラーマンとバシリ（2003 年）は、くり返して少しずつ作るやり方の根を 1930 年代にたどり、ロイスを一回きりで作る手本と読むのは誤りだ、と書きます。",
+      "year": 2003,
+      "group": "iterate",
+      "kind": "method",
+      "origin": {
+        "ref": "",
+        "who": "",
+        "note": "一人の提唱者の論文を持たないやり方として、歴史をたどった論文（ラーマンとバシリ、2003 年）で示します。"
+      },
+      "terms": "",
+      "conditions": [
+        {
+          "k": "root",
+          "t": "根は 1930 年代のシューハートの周回にあり、1960 年代初めのマーキュリー計画は、半日ほどの時間枠の短い反復だった、と書きます。",
+          "p": "ラーマンとバシリ、刷られた頁 2"
+        },
+        {
+          "k": "1968",
+          "t": "くり返しの開発をはっきり勧めた最も早い文書として、1968 年のランデルとズルヒャーの報告を挙げます。",
+          "p": "ラーマンとバシリ、刷られた頁 3"
+        },
+        {
+          "k": "varied",
+          "t": "反復の長さや、時間枠を使ったかは手法ごとに違い、先に仕様をかなり決めてから少しずつ作った例もある、と書きます。",
+          "p": "ラーマンとバシリ、刷られた頁 2"
+        },
+        {
+          "k": "feedback",
+          "t": "17 回の反復で基の仕組みを作った案件では、反復ごとに利用者と開発者の両方の目で分析し、そのフィードバックで次の反復の要求と設計を直した、という例を挙げます。",
+          "p": "ラーマンとバシリ、刷られた頁 5"
+        }
+      ],
+      "benefits": [
+        {
+          "t": "各年代の第一人者に勧められ、多くの大きな案件で使われた、と書きます。",
+          "p": "ラーマンとバシリ、刷られた頁 10"
+        }
+      ],
+      "limits": [
+        {
+          "t": "年代を追った代表例の並びで、比べた分析ではない、と断っています。",
+          "p": "ラーマンとバシリ、刷られた頁 2"
+        }
+      ],
+      "studies": [
+        {
+          "ref": "larman2003",
+          "role": "歴史",
+          "points": []
+        }
+      ]
+    },
+    {
+      "id": "agile",
+      "name": "アジャイルの手法（総称）",
+      "en": "Agile software development",
+      "gist": "ディベーとディングソイル（2008 年）の総説は、アジャイルの手法は大きな案件より小さなチームに向く、と書き、証拠の強さはとても低い、と断ります。",
+      "year": 2008,
+      "group": "iterate",
+      "kind": "method",
+      "origin": {
+        "ref": "",
+        "who": "",
+        "note": "いくつもの手法をまとめて呼ぶ名なので、一つの提唱の論文を置かず、アジャイルの手法を調べた論文で示します。"
+      },
+      "terms": "",
+      "conditions": [
+        {
+          "k": "small",
+          "t": "アジャイルの手法は、大きな案件より小さなチームに向く、と先行の知見と合わせて書きます。",
+          "p": "ディベーとディングソイル、p.850"
+        },
+        {
+          "t": "XP（くり返しの手法の一つ）の入れやすさは、開発が組織のほかの働きとどれだけ絡み合っているかによる、と書きます。",
+          "p": "ディベーとディングソイル、p.850"
+        }
+      ],
+      "benefits": [
+        {
+          "t": "報告された利点は、顧客との協働・欠陥の扱い・ペアでの学び・見積りです。",
+          "p": "ディベーとディングソイル、p.850"
+        }
+      ],
+      "limits": [
+        {
+          "t": "報告された限界は、設計への注意の薄さ・常駐する顧客の役が続かないこと・人を入れ替えにくいことです。",
+          "p": "ディベーとディングソイル、p.850"
+        },
+        {
+          "t": "証拠の強さはとても低い、と書いています。",
+          "p": "ディベーとディングソイル、p.853"
+        }
+      ],
+      "studies": [
+        {
+          "ref": "dyba2008",
+          "role": "総説",
+          "points": [
+            {
+              "t": "アジャイルの開発を調べた実証の研究を集めて読んだ総説です。上の条件・利点・限界は、この総説から取りました。",
+              "p": ""
+            },
+            {
+              "k": "hsf",
+              "t": "人と社会の要因（組織の文化・協働の仕方・チームの特徴）を調べた研究を、一つの節にまとめています。",
+              "p": "ディベーとディングソイル、§4.5、pp.844–846"
+            }
+          ]
+        },
+        {
+          "ref": "kuhrmann2022",
+          "role": "調査",
+          "points": [
+            {
+              "t": "感じられるアジャイルさは、使っている手法の名前より、個々の実践の選び方と強く関わる、と書きます。",
+              "p": "p.8"
+            },
+            {
+              "t": "どの手法・実践も、案件が従来型かアジャイルかを決めない。どれも両方の側で見られる、と書きます。",
+              "p": "p.10"
+            },
+            {
+              "t": "アジャイルさは見る人しだいの主観的なもので、協働の組み立て方という文化の話として見るべきだ、と書きます。",
+              "p": "p.14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xp",
+      "name": "XP（エクストリーム・プログラミング）",
+      "en": "Extreme Programming",
+      "gist": "提唱の論文の本文は確かめられず、XP を調べた論文で示します。経験のあるチームで最もよく働くという主張があり、要求の変化が大きいときは、裁量をチームに与えるか一人ひとりに与えるかで、品質との結びつきが変わりました。",
+      "year": 2009,
+      "group": "iterate",
+      "kind": "method",
+      "origin": {
+        "ref": "",
+        "who": "",
+        "note": "提唱者ベックの 1999 年の論文は、載せてよい写しで本文を確かめられなかったので、XP を調べた論文で示します。"
+      },
+      "terms": "",
+      "conditions": [
+        {
+          "k": "exp",
+          "t": "XP は経験のあるチームで最もよく働く、という主張が報告されています。",
+          "p": "ディベーとディングソイル、p.850"
+        },
+        {
+          "k": "control",
+          "t": "要求の変化が大きいとき、XP を使うことと品質との結びつきが最も弱かったのは、開発者が一人ひとり自分で目標を立てて自分を律する形と組んだときでした。裁量は、チーム全体に与え、チームとして達成する目標と組むときに、最も生きました。",
+          "p": "マルーピングたち、p.393"
+        }
+      ],
+      "benefits": [],
+      "limits": [
+        {
+          "t": "マルーピングたちの結果は、一つの組織で、XP を使うことと品質の結びつきを測った調べのものです。",
+          "p": "マルーピングたち"
+        }
+      ],
+      "studies": [
+        {
+          "ref": "maruping2009",
+          "role": "実証",
+          "points": []
+        },
+        {
+          "ref": "dyba2008",
+          "role": "総説",
+          "points": []
+        }
+      ]
+    },
+    {
+      "id": "scrum",
+      "name": "スクラム",
+      "en": "Scrum",
+      "gist": "フェルヴァイスとルッソ（2023 年）は、スクラムのチームの効き目は、応える速さ・関係者への関心・続く改善・チームの自律・経営の支えの五つで決まる、というモデルを立てました。",
+      "year": 2010,
+      "group": "iterate",
+      "kind": "method",
+      "origin": {
+        "ref": "",
+        "who": "",
+        "note": "提唱者シュウェイバーの文は、査読のある論文と確かめられなかったので、スクラムのチームを調べた論文で示します。"
+      },
+      "terms": "",
+      "conditions": [
+        {
+          "k": "model",
+          "t": "効き目は、応える速さ・関係者への関心・続く改善・チームの自律・経営の支えの五つで決まる、というモデルを立て、約 5,000 人の回答がこのモデルによく合いました。",
+          "p": "フェルヴァイスとルッソ、要旨"
+        },
+        {
+          "k": "autonomy",
+          "t": "自律には個人の水準とチームの水準があり、ぶつかりうる、と書きます。事例では、個人の自律が高いまま自己管理のチームにしようとして、チームの成果が下がりました。",
+          "p": "モーたち、p.5・p.26"
+        }
+      ],
+      "benefits": [],
+      "limits": [
+        {
+          "t": "回答は、どれもチームの人が自分で答えたもので、一時点の調べなので因果は言えない、と断っています。ソフトウェア以外の分野やチーム一般には結論を広げられない、とも断っています。",
+          "p": "フェルヴァイスとルッソ、p.74:36–37"
+        },
+        {
+          "t": "専門が分かれすぎると、見合い・フィードバック・助け合いが減った、と書きます。",
+          "p": "モーたち、pp.26–27"
+        }
+      ],
+      "studies": [
+        {
+          "ref": "verwijs2023",
+          "role": "実証",
+          "points": []
+        },
+        {
+          "ref": "moe2010",
+          "role": "事例研究",
+          "points": [
+            {
+              "t": "9 か月の現地調査で、スクラムを入れた一つのチームを、チームワークのモデルで読んだ事例研究です。",
+              "p": "p.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kanban",
+      "name": "カンバン（ソフトウェア開発）",
+      "en": "Kanban",
+      "gist": "提唱の論文は置かず、三つの総説で示します。今の工程を見える化してから少しずつ変える、置き換えでなく変化の道具として書かれ、手引きの無さと組織の文化を変える難しさが限りに挙がります。",
+      "year": 2013,
+      "group": "iterate",
+      "kind": "method",
+      "origin": {
+        "ref": "",
+        "who": "",
+        "note": "提唱の論文は置かず、カンバンを調べた三つの総説で示します。"
+      },
+      "terms": "総説は、見える化・WIP（作業中の量）の上限・流れを測る、の三つを原則として挙げます（アルバイクとミラー、p.29）。",
+      "conditions": [
+        {
+          "t": "今の工程をそのまま見える化してから少しずつ変えるのがよく、カンバンは置き換えでなく変化の道具だ、とします。WIP の上限は、上流・下流の人と経営の合意で決めます。",
+          "p": "アルバイクとミラー、pp.24–27"
+        },
+        {
+          "t": "今の方法に足して使い、置き換えにしないこと、少しずつ入れることを勧めます。",
+          "p": "アフマドたち 2013、p.7"
+        },
+        {
+          "t": "案件の単位ではよく合うが、案件群（ポートフォリオ）の管理での利点は少ない、と書きます。",
+          "p": "アフマドたち 2018、p.32"
+        }
+      ],
+      "benefits": [
+        {
+          "t": "報告された利点は、見える化で決めやすくなる・続けて良くする・部門をまたぐ協働・届ける見通し・リードタイムの短縮などです。",
+          "p": "アルバイクとミラー、p.19"
+        }
+      ],
+      "limits": [
+        {
+          "t": "使う手引きと、要素の入れ方の原則が無いことを、一次研究の 51.4% が挙げています。",
+          "p": "アルバイクとミラー、p.20"
+        },
+        {
+          "t": "課題は、組織の文化を変えること・支える実践が無いこと・研修の不足に最も多く、経営の準備ができていないことが大きな壁だ、と書きます。",
+          "p": "アフマドたち 2018、pp.24–25・p.32"
+        },
+        {
+          "t": "アジャイルの実践と混ぜたやり方は、多くのチームで難しかった、と書きます。",
+          "p": "アフマドたち 2013、p.6"
+        },
+        {
+          "t": "研究の多くは記述的で厳密さに欠け、カンバンの本当の価値を決めにくい、と書きます。それだけでは成功を約束しない、とも書きます。",
+          "p": "アフマドたち 2018、p.1・p.34"
+        }
+      ],
+      "studies": [
+        {
+          "ref": "ahmad2013",
+          "role": "総説",
+          "points": []
+        },
+        {
+          "ref": "albaik2015",
+          "role": "総説",
+          "points": []
+        },
+        {
+          "ref": "ahmad2018",
+          "role": "総説",
+          "points": []
+        }
+      ]
+    },
+    {
+      "id": "lean",
+      "name": "リーンのソフトウェア開発（アジャイルに足す・移る）",
+      "en": "Lean software development",
+      "gist": "提唱の論文は置かず、アジャイルの場でリーンを使った報告を調べた論文で示します。いちばん多いのは、リーンの要素で今のアジャイルの工程を直す使い方でした。",
+      "year": 2012,
+      "group": "iterate",
+      "kind": "method",
+      "origin": {
+        "ref": "",
+        "who": "",
+        "note": "提唱の論文は置かず、アジャイルの場でリーンを使った報告を調べた論文で示します。"
+      },
+      "terms": "",
+      "conditions": [
+        {
+          "t": "いちばん多いのは、リーンの要素で今のアジャイルの工程を直す使い方でした（30 件中 13 件）。",
+          "p": "ワンたち、p.15・p.22"
+        },
+        {
+          "t": "アジャイル・リーンの実践に慣れた組織は、時間で区切る工程から流れに沿う工程へ移る傾向がある、と書きます。同じ会社でも、アジャイルの成熟の段ごとに違う使い方をします。",
+          "p": "ワンたち、pp.22–23"
+        },
+        {
+          "t": "リーンは、アジャイルを大きな場へ広げる手立てとして提案されることが多い、と書きます。",
+          "p": "キシュとロッシ、p.969"
+        }
+      ],
+      "benefits": [
+        {
+          "t": "報告された利点は、リードタイムの短縮・流れの改善・続く改善・欠陥を直す率の改善です。",
+          "p": "キシュとロッシ、p.969・p.973"
+        }
+      ],
+      "limits": [
+        {
+          "t": "課題は、リーンの考え方に合わせること・それを教えて保つこと・本当のムダを見分けること・規模を広げても変えやすさを保つことです。",
+          "p": "キシュとロッシ、pp.971–973"
+        },
+        {
+          "t": "語の意味が報告ごとにばらつき、実践報告という土台は弱い、と書きます。各組織は自分の状況・目的・制約を考えてから始めよ、とします。",
+          "p": "ワンたち、p.23"
+        }
+      ],
+      "studies": [
+        {
+          "ref": "wang2012",
+          "role": "調査",
+          "points": []
+        },
+        {
+          "ref": "kiss2018",
+          "role": "総説",
+          "points": []
+        }
+      ]
+    },
+    {
+      "id": "homeground",
+      "name": "合う場（ホームグラウンド）で選ぶ",
+      "en": "home ground",
+      "gist": "ベーム（2002 年）は、どの進め方にも、そのプロジェクトの性質に合う「本拠地」があるとし、性質が混じる案件には両方を組み合わせる進め方を勧めます。",
+      "year": 2002,
+      "group": "select",
+      "kind": "frame",
+      "origin": {
+        "ref": "boehm2002",
+        "who": "ベーム",
+        "note": ""
+      },
+      "terms": "アジャイルと計画駆動の進め方を、計画をどれだけ重く見るかの一本の帯（the planning spectrum）の上に並べます。計画の無いハックが左の端、細かく刻んだ節目の計画が右の端です（p.64、p.65 の図 1）。どの進め方にも、そのプロジェクトの性質に合う「home ground」（本拠地）がある、と書きます（p.64）。表 1 は、アジャイルの場と計画駆動の場を、開発者・顧客・要求・アーキテクチャ・作り直し・規模・主な目的の七つの行で並べます（p.68）。",
+      "conditions": [
+        {
+          "k": "dev",
+          "t": "開発者の行は、アジャイルが「Agile, knowledgeable, collocated, and collaborative」、計画駆動が「Plan-oriented; adequate skills; access to external knowledge」です。",
+          "p": "p.68"
+        },
+        {
+          "k": "req",
+          "t": "要求の行は、アジャイルが「Largely emergent; rapid change」（ほとんどが途中で現れ、すばやく変わる）、計画駆動が「Knowable early; largely stable」（早くに分かり、ほとんど安定している）です。",
+          "p": "p.68"
+        },
+        {
+          "k": "size",
+          "t": "規模の行は、アジャイルが「Smaller teams and products」、計画駆動が「Larger teams and products」です。主な目的の行は、アジャイルが「Rapid value」、計画駆動が「High assurance」です。",
+          "p": "p.68"
+        },
+        {
+          "k": "assure",
+          "t": "計画駆動の手法が最も要るのは、高い確かさが要るソフトウェアだ、と書きます（「Plan-driven methods are most needed in high-assurance software」）。",
+          "p": "p.67"
+        },
+        {
+          "k": "amount",
+          "t": "計画の量は、計画が足りずにやり直す危険と、計画に時間をかけて市場を逃す危険を比べ、二つの和が最も小さい所に置きます。",
+          "p": "pp.67–68"
+        }
+      ],
+      "benefits": [
+        {
+          "k": "mix",
+          "t": "性質が混じる案件には、両方を組み合わせる進め方を勧めます（「Hybrid approaches that combine both methods are feasible and necessary」）。",
+          "p": "p.69"
+        },
+        {
+          "k": "pair",
+          "t": "経験のある人と若手を交ぜて成功した案件は、アジャイルにも計画駆動にも多い、と書きます。",
+          "p": "p.65"
+        },
+        {
+          "t": "ほぼ計画駆動の場に合う案件でも、利用者の画面の要求だけが変わりやすいなら、決めないままだと危うい要求だけを危険に応じて文書にし、変わりやすい画面の要求は文書にしない、という組み方を挙げます。",
+          "p": "pp.68–69",
+          "k": "riskspec"
+        }
+      ],
+      "limits": [
+        {
+          "k": "premium",
+          "t": "アジャイルの手法はどれも優れた人がいることを重く見る、というコンスタンティンの評を引き、優れた人がいなければ、委員会で設計したような混乱になりやすい、と書きます。",
+          "p": "p.65"
+        }
+      ],
+      "studies": []
+    },
+    {
+      "id": "cynefin",
+      "name": "カネヴィン（状況の領域で見立てる）",
+      "en": "Cynefin",
+      "gist": "カーツとスノーデン（2003 年）は、状況を因果の分かり方で分け、領域ごとに合う動き方を書きます。どの領域も、ほかより望ましくはない、と書きます。",
+      "year": 2003,
+      "group": "select",
+      "kind": "frame",
+      "origin": {
+        "ref": "kurtz2003",
+        "who": "カーツとスノーデン",
+        "note": ""
+      },
+      "terms": "状況を、因果の分かり方の違う領域と、真ん中の無秩序に分けます。",
+      "conditions": [
+        {
+          "k": "known",
+          "t": "因果が分かっている領域では、決まった手順が欠かせない、と書きます。",
+          "p": "p.468"
+        },
+        {
+          "t": "因果はあるが、まだ十分に分かっていないか、限られた人にしか分かっていない領域では、調べや専門の人の分析が役立ちます。ただし、その前提は疑える状態にしておく、と書きます。",
+          "p": "p.468"
+        },
+        {
+          "t": "ここでの「分かる」は、一人ひとりの知識でなく、組織や社会にとって分かっているかを指す、と断っています。",
+          "p": "p.469"
+        },
+        {
+          "k": "complex",
+          "t": "複雑な領域では、型はあとからしか見えないので、動く前に小さく試して型を見えるようにします。混沌の領域では、まず素早く動いて乱れを抑えます。",
+          "p": "p.469"
+        },
+        {
+          "k": "disorder",
+          "t": "どの領域にあるかがはっきりしない真ん中では、人が自分の好む動き方にもとづいて解釈を争う、と書きます。",
+          "p": "pp.469–470"
+        }
+      ],
+      "benefits": [
+        {
+          "k": "none",
+          "t": "どの領域も、ほかより望ましくはない、と書きます（「none of the domains we will describe here is more desirable than any other」）。",
+          "p": "p.468"
+        }
+      ],
+      "limits": [
+        {
+          "t": "枠組みの価値は、論理の議論や実証よりも、使う人の意味づけへの効き目にある、と書きます。",
+          "p": "p.468"
+        }
+      ],
+      "studies": []
+    },
+    {
+      "id": "wicked",
+      "name": "厄介な問題（wicked problems）",
+      "en": "Wicked problems",
+      "gist": "リッテルとウェバー（1973 年）は、社会や公共の計画の問題には、決定版の定式化も止めどころも無い、と書きます。",
+      "year": 1973,
+      "group": "select",
+      "kind": "frame",
+      "origin": {
+        "ref": "rittel1973",
+        "who": "リッテルとウェバー",
+        "note": "社会や公共の計画の問題を扱った論文です（p.160）。"
+      },
+      "terms": "",
+      "conditions": [
+        {
+          "t": "こうした問題には決定版の定式化が無い、と書きます。何を問題とするかは、どんな解を考えるかで変わるからです。",
+          "p": "p.161"
+        },
+        {
+          "t": "止めどころも無く、解の一つ一つが一度きりの営みになる、とも書きます。",
+          "p": "pp.161–166。一度きりの営みは p.163"
+        }
+      ],
+      "benefits": [],
+      "limits": [],
+      "studies": [
+        {
+          "ref": "peters2017",
+          "role": "批判",
+          "points": [
+            {
+              "t": "概念はほとんど見分けがつかないほど引き伸ばされ、ありふれた政策問題にまで使われている、と書きます。多くは複雑さの一種として扱うほうがよく、厄介な問題はその一部と見るのがよい、とします。",
+              "p": "節「Wickedness or merely complexity?」"
+            }
+          ]
+        },
+        {
+          "ref": "head2015",
+          "role": "総説",
+          "points": [
+            {
+              "t": "不確かさと関係者の争いが大きいほど、決まった手順でないやり方（適応的な管理・網の目の統治）が要る、と書きます。",
+              "p": "p.717"
+            },
+            {
+              "t": "協働が効くには、ふだんの意思疎通と、信頼と互いの約束が要る、と書きます。",
+              "p": "pp.725–728"
+            },
+            {
+              "t": "こうした手当ては問題を解き切らず、部分的で仮の対応と、共有の理解を作る、と結びます。",
+              "p": "p.733"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hybrid",
+      "name": "ハイブリッド（従来型とアジャイルの組み合わせ）",
+      "en": "Hybrid development approaches",
+      "gist": "クリュンダーたち（2019 年）は、回答の 76.8% が組み合わせたやり方を使っていて、まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、と書きます（効果の大きさは小さい、と断ります）。",
+      "year": 2017,
+      "group": "select",
+      "kind": "mix",
+      "origin": {
+        "ref": "",
+        "who": "",
+        "note": "一つの提唱の論文を持たない実態の名として、組み合わせの実態を調べた論文で示します。"
+      },
+      "terms": "総説は、Water-Scrum-Fall・Waterfall-Agile・ハイブリッド V モデル・Agile-Stage-Gate の四つの組み方を整理します（ライフとシュレーゲル、pp.49–54）。",
+      "conditions": [
+        {
+          "t": "多くの組み合わせは、伝統的な工程モデルを枠にして、細かいアジャイルの実践を差し込む形でした。83.9% が、組み合わせは経験と過去のプロジェクトからの学びで生まれた、と答えています。",
+          "p": "クールマンたち 2017、p.30・p.36"
+        },
+        {
+          "t": "文献では、大きな組織・大きな案件・人数の多い案件、節目のはっきりした組織に向くとされます。一方で、どの案件にも向くという主張もあり、文献の中でぶつかっています。",
+          "p": "ライフとシュレーゲル、p.56"
+        },
+        {
+          "k": "klunder",
+          "t": "回答 732 件のうち 562 件（76.8%）が、組み合わせたやり方を使っていました。",
+          "p": "クリュンダーたち、要旨"
+        }
+      ],
+      "benefits": [
+        {
+          "t": "まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、と書きます。",
+          "p": "クリュンダーたち"
+        }
+      ],
+      "limits": [
+        {
+          "t": "上の戦略の効果の大きさは小さく、注意して読むよう断っています。",
+          "p": "クリュンダーたち"
+        },
+        {
+          "t": "課題は、正しい道具を選んで正しく使うことで、組織は案件ごとに合う方法を決めるべきだ、と書きます。",
+          "p": "ライフとシュレーゲル、pp.55–56"
+        }
+      ],
+      "studies": [
+        {
+          "ref": "kuhrmann2017",
+          "role": "調査",
+          "points": []
+        },
+        {
+          "ref": "klunder2019",
+          "role": "調査",
+          "points": []
+        },
+        {
+          "ref": "reiff2022",
+          "role": "総説",
+          "points": []
+        },
+        {
+          "ref": "kuhrmann2022",
+          "role": "調査",
+          "points": [
+            {
+              "k": "kuhrmann",
+              "t": "国際調査の 556 件の回答を、計画・実装など 11 の分野で見ました。回答者の約 75% は混成のやり方を使い、全部の分野を一つのやり方で通すのは約 15% でした。",
+              "p": "クールマンたち 2022、p.1・p.4・p.6・p.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asg",
+      "name": "アジャイル・ステージゲート（組み合わせ）",
+      "en": "Agile-Stage-Gate",
+      "gist": "従来型のステージゲートにアジャイルを組み合わせたやり方を、中小の製造業 3 社で試した論文で示します。発売までが速くなった一方、専任の人を見つけることが一番の壁でした。",
+      "year": 2019,
+      "group": "select",
+      "kind": "mix",
+      "origin": {
+        "ref": "",
+        "who": "",
+        "note": "元のステージゲートの論文は、載せてよい写しで本文を確かめられなかったので、組み合わせを試した論文で示します。共著者のクーパーは、この組み合わせの提唱者です。"
+      },
+      "terms": "",
+      "conditions": [
+        {
+          "t": "先にステージゲートのような従来型を使いこなしていることが前提だ、と書きます。",
+          "p": "ライフとシュレーゲル、p.57"
+        },
+        {
+          "t": "デンマークの中小の製造業 3 社が、研修と指導を受けて、6 か月の試しの案件で使いました。",
+          "p": "エドワーズたち、p.3"
+        }
+      ],
+      "benefits": [
+        {
+          "t": "発売までが速くなり、成功の率と新製品の工程全体が良くなった、と報告します。",
+          "p": "エドワーズたち、p.2・p.24・p.28"
+        }
+      ],
+      "limits": [
+        {
+          "t": "一番の壁は、アジャイルが求める専任の人を見つけることでした。一社は、2 週の区切りの後に 1 週休むやり方にしました。",
+          "p": "エドワーズたち、p.20・p.24"
+        },
+        {
+          "t": "ハードでは機能がからみ合うので、作りながら一覧を出し入れするのが難しい、と書きます。",
+          "p": "エドワーズたち、p.21・p.24"
+        },
+        {
+          "t": "ゲートは投資の決定の場にならず、続けるか止めるかを出しませんでした。",
+          "p": "エドワーズたち、p.23"
+        },
+        {
+          "t": "本人の答えに頼るので偏りがありうること、各社が手を加えたので結果がこの方法によるかは問いが残ること、を断っています。",
+          "p": "エドワーズたち、pp.27–28"
+        }
+      ],
+      "studies": [
+        {
+          "ref": "edwards2019",
+          "role": "事例研究",
+          "points": []
+        },
+        {
+          "ref": "reiff2022",
+          "role": "総説",
+          "points": []
+        }
+      ]
+    }
+  ]
+}

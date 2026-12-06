@@ -109,7 +109,9 @@ page	material-checklist	-	reader/material-checklist.html	評価の物差し（�
 page	site-evaluation	-	reader/site-evaluation.html	測った結果の並び
 page	soft-skills	10020	reader/soft-skills.html	非認知のスキルの呼び名と測り方（性格の測定・労働経済学）
 page	stages-defense	10030 10020	reader/stages-defense.html	段階と防衛
+page	method-design	07060 60050	reader/method-design.html	どの管理手法を採るかの総論（組織の形を環境に合わせる組織論の流れ・プロジェクトの手法の系譜・組み合わせる見方・状況の見立て・経営学の分析の枠組みの使いどころ）
 page	method-stages	07060 60050 10020	reader/method-stages.html	プロジェクトの管理手法の論文（CPM・アジャイルの実証・合う場）と、成人の発達段階の記述を並べた部品の組み方
+page	method-conditions	07060 60050	reader/method-conditions.html	プロジェクトの管理手法（CPM・クリティカルチェーン・アジャイル・スクラム・カンバン・リーン・ハイブリッド）とその選び方の枠組み（合う場・カネヴィン・厄介な問題）の適用条件を、論文の記述で並べたもの
 page	society-stages	08010 10020	reader/society-stages.html	人類や社会の発達段階（社会進化・文明化の過程・宗教の象徴の進化と、成人の発達段階との結び方）
 page	stages-screener	10020	reader/stages-screener.html	スクリーナー（測定評価）
 page	subtraction-kinds	11010 12010	reader/subtraction-kinds.html	引き算の種類
