@@ -13,7 +13,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D23-devel
 この記録の文責は Claude にあります。ここで扱う原典を、pjdhiro は読んでいません。
 この記録は AI（Claude Fable 5.1）が執筆し、AI（Claude Opus 5・Claude Opus 5.5）が直しています。
 
-最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-04・版 [9af331eb](https://github.com/uminomae/project-design-theory/blob/9af331eb/cs/evidence/evidence-D23-developmental-psychology.md?plain=1)。そのあとに更新があります。
+最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-04・版 [9af331eb](https://github.com/uminomae/project-design-theory/blob/9af331eb/cs/evidence/evidence-D23-developmental-psychology.md)。そのあとに更新があります。
 
 発達心理学の原典は、二つの働きの兼ね合いを、論の芯として書いているものが多くありました。Thelen ら（2001）と Smith & Thelen（2003）は、A へ手を伸ばした記憶と、新しい場所 B の手がかりの競り合いを書き（式は 2001 年の論文）、場の働きが弱いと古い A が勝つ誤り（A-not-B の誤り）が出ると書いています。Piaget（1964）は、外からの乱れに対して主体が補いを返しながら均衡へ向かう自己調整を均衡化と呼び、外からの強化だけでは論理の構造が身に付かなかった例を書いています。Tronick & Beeghly（2011）は、乳児と養育者の対面のやり取りは合っている状態とずれた状態を行き来し、ずれを二人で直すことが新しい意味の土台になると書き、直せないことが続く形も書いています。Maslow（1943）も、満たされて潜んでいた欲求（原典は生理の欲求で述べる）が、阻まれると再び人を支配しうる形と、葛藤がいつ病を生むかの条件を書いています。
 

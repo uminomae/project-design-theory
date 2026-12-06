@@ -135,17 +135,18 @@ export function createReportsModalController({
         box.innerHTML = html;
         box.querySelectorAll('a[href]').forEach((a) => {
             const href = a.getAttribute('href') || '';
+            // 外の URL（GitHub の版の頁など）は、記録の名前で終わっても分野の窓に書き換えず、新しいタブで開く。
+            if (/^https?:\/\//i.test(href)) {
+                a.setAttribute('target', '_blank');
+                a.setAttribute('rel', 'noopener noreferrer');
+                return;
+            }
             const record = href.match(/(?:^|\/)evidence-(D\d{2})-[^/]*\.md(?:#.*)?$/);
             if (record) {
                 const url = new URL(window.location.href);
                 url.hash = '';
                 url.searchParams.set('domain', record[1]);
                 a.setAttribute('href', url.pathname + url.search);
-                return;
-            }
-            if (/^https?:\/\//i.test(href)) {
-                a.setAttribute('target', '_blank');
-                a.setAttribute('rel', 'noopener noreferrer');
                 return;
             }
             if (href.startsWith('#') || !mdBaseUrl) return;
