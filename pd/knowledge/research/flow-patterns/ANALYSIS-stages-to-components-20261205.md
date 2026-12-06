@@ -64,7 +64,7 @@
   - 利点として報告されたもの：顧客との協働・欠陥の扱い・ペアでの学び・見積り（p.850）。
   - 限界として報告されたもの：設計への注意の薄さ・常駐する顧客の役が続かないこと・人を入れ替えにくいこと・XP は経験のあるチームで最もよく働くという主張（p.850）。証拠の強さはとても低い（p.853）。
 - **Scrum チームの効き目（Verwijs & Russo 2023）**
-  - 効き目は、応える速さ・関係者への関心・続く改善・チームの自律・経営の支えの五つで決まる（要旨）。
+  - 13 の事例から、効き目が応える速さ・関係者への関心・続く改善・チームの自律・経営の支えの五つの要因に左右される、というモデルを組み、1,978 チーム・4,940 人の回答をチームごとにまとめて確かめると、データによく合った（p.74:1・p.74:3・p.74:24）。効き目は関係者の満足とチームの士気で見ている（pp.74:20–21）。2026-12-06 に「五つで決まる」を直した（外のレビュー）。
   - 限界（原典自身）：横断面の自己申告で、ソフトウェア以外の分野やチーム一般には結論を広げられない（p.74:36）。
 
 ### 1-3. 環境に合わせて選ぶ・組み合わせる・探る
@@ -91,7 +91,7 @@
 - **厄介な問題（Rittel & Webber 1973）**
   - 計画の問題の多くは、定式化できず、止めどころが無く、解の一つ一つが一度きりの営みになる（pp.161–166。性質 5 は p.163）。
 - **組み合わせの実態（Klünder ほか 2019）**
-  - 会社の 76.8% がハイブリッドのやり方を使い、会社の大きさと、組み立てて育てる戦略が合い方に効く（要旨）。まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、と書く。ただし効果の大きさは小さく、注意して読むよう書く。
+  - 分析した回答 732 件のうち 562 件（76.8%）がハイブリッドのやり方を使っていると答え（p.5。要旨は「会社の 76.8%」と書く）、会社の大きさと、組み立てて育てる戦略が合い方に効く（要旨）。まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、と書く。ただし効果の大きさは小さく、注意して読むよう書く。
 
 ## 2. 並べて見えた、合う環境（まだ段階は持ち込まない）
 
@@ -322,7 +322,7 @@
 - Verwijs, C., & Russo, D. (2023). A theory of Scrum team effectiveness. *ACM Transactions on Software Engineering and Methodology*, 32(3), 74. https://doi.org/10.1145/3571849 。本文照合済（オールボー大学の機関リポジトリ）
 - Boehm, B. (2002). Get ready for agile methods, with care. *Computer*, 35(1), 64–69. https://doi.org/10.1109/2.976920 。本文照合済（著者の所属した南カリフォルニア大学のソフトウェア工学の研究所の、2002 年の年次の会の置き場に残る写しの Wayback：https://web.archive.org/web/20130418025502/http://sunset.usc.edu:80/events/2002/arr/Get%20Ready%20for%20Agiel%20Methods,%20with%20Care.pdf 。写しに刷られた頁は 2–7 で、誌面の 64–69 と頁ごとに合う。この記録の頁は誌面の頁）
 - Cockburn, A. (2000). Selecting a project's methodology. *IEEE Software*, 17(4), 64–71. https://doi.org/10.1109/52.854070 。未照合（上げた人の分からない写しで読んだ。Rose-Hulman 工科大学の授業資料に置かれた写し。p.68）
-- Kurtz, C. F., & Snowden, D. J. (2003). The new dynamics of strategy: Sense-making in a complex and complicated world. *IBM Systems Journal*, 42(3), 462–483. https://doi.org/10.1147/sj.423.0462 。本文照合済（vdc.edu.au に置かれた IBM の版面の写し。置いた者の性格は確かめていない。pp.462–463, 468–470）
+- Kurtz, C. F., & Snowden, D. J. (2003). The new dynamics of strategy: Sense-making in a complex and complicated world. *IBM Systems Journal*, 42(3), 462–483. https://doi.org/10.1147/sj.423.0462 。本文照合済（vdc.edu.au に置かれた IBM の版面の写しで読み、2026-12-06 に、出版社 IBM のサイトの誌面の PDF の Wayback の記録〔2004-07-27〕と本文が一致することを確かめた。vdc.edu.au はヴィクトリア州政府が設けた職業教育の人材育成の機関のサイト。pp.462–463, 468–470）
 - Sarasvathy, S. D. (2001). Causation and effectuation: Toward a theoretical shift from economic inevitability to entrepreneurial contingency. *Academy of Management Review*, 26(2), 243–263. https://doi.org/10.2307/259121 。未照合（上げた人の分からない写しで読んだ。effectuation.org に置かれた、ProQuest の画像の写し。文字の層の無い走査を OCR で読んだ。pp.245, 250–252。同じ置き場の `SURVEY-241-sources-20261205.md` の判定にそろえた）
 - Rittel, H. W. J., & Webber, M. M. (1973). Dilemmas in a general theory of planning. *Policy Sciences*, 4(2), 155–169. https://doi.org/10.1007/BF01405730 。本文照合済（米 EPA のアーカイブの PDF。pp.155, 160–169。性質 5 は p.163）
 - Klünder, J., ほか (2019). Catching up with method and process practice: An industry-informed baseline for researchers. *ICSE-SEIP 2019*, 255–264. https://doi.org/10.1109/ICSE-SEIP.2019.00036 。本文照合済（arXiv 2101.12383 の著者版。頁は付けず節で引いた）

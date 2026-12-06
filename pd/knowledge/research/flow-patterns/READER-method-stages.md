@@ -46,7 +46,7 @@
 
 二つ目は、手法の適用の条件を書いた論文では、外の環境と並んで、人の条件も入っていることです。
 
-- ベームの合う場の表は、<a href="method-conditions.html#md-homeground-req" data-peek-remote>要求の行</a>・<a href="method-conditions.html#md-homeground-size" data-peek-remote>規模と主な目的の行</a>と並べて、一行目に<a href="method-conditions.html#md-homeground-dev" data-peek-remote>開発者の行</a>を置いています。開発者の行の語は、知識と技能（knowledgeable／adequate skills）と、同じ場所での協働（collocated, and collaborative）です。計画駆動の手法が最も要るのは、<a href="method-conditions.html#md-homeground-assure" data-peek-remote>高い確かさが要るソフトウェア</a>だ、とも書きます。<a href="method-conditions.html#md-homeground-premium" data-peek-remote>優れた人がいないとき</a>の危うさにも触れています。
+- ベームの合う場の表は、<a href="method-conditions.html#md-homeground-req" data-peek-remote>要求の行</a>・<a href="method-conditions.html#md-homeground-size" data-peek-remote>規模の行</a>・<a href="method-conditions.html#md-homeground-goal" data-peek-remote>主な目的の行</a>と並べて、一行目に<a href="method-conditions.html#md-homeground-dev" data-peek-remote>開発者の行</a>を置いています。開発者の行の語は、知識と技能（knowledgeable／adequate skills）と、同じ場所での協働（collocated, and collaborative）です。計画駆動の手法が最も要るのは、<a href="method-conditions.html#md-homeground-assure" data-peek-remote>高い確かさが要るソフトウェア</a>だ、とも書きます。<a href="method-conditions.html#md-homeground-premium" data-peek-remote>優れた人がいないとき</a>の危うさにも触れています。
 - XP では、<a href="method-conditions.html#md-xp-exp" data-peek-remote>経験のあるチームで最もよく働くという主張</a>が報告されています。ただ、ベームは、<a href="method-conditions.html#md-homeground-pair" data-peek-remote>経験のある人と若手を交ぜた案件</a>が、どちらの進め方でも成功したと書いています。XP の効き目の条件には、<a href="method-conditions.html#md-xp-control" data-peek-remote>裁量を誰に与えるか</a>も入っています。
 - カネヴィンでは、<a href="method-conditions.html#md-cynefin-disorder" data-peek-remote>どの領域かがはっきりしない場</a>の読み方に、人の好む動き方が入ります。同じ環境でも、誰が読むかで、選ばれる手法が変わりうるということです。
 
