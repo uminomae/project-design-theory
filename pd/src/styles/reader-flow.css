@@ -777,6 +777,16 @@ body.reader-flow .rmap-list li { margin: 0.2rem 0; }
 .mc-tools select { border-radius: 6px; }
 .mc-tools button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
 .mc-tools__count { font-size: .82em; color: var(--mute); margin-left: .4em; }
+.mc-tools button.mc-tools__reset { border-style: dashed; margin-left: .4em; }
+.mc-tools button[hidden], .mc-none[hidden] { display: none; }
+.mc-none { margin: .2em 0 0; font-size: .9em; }
+/* 手法の名で飛ぶ一覧：括りごとに一行。狭い幅では括りの名の下に並べる */
+.mc-index { margin: 1em 0 .4em; }
+.mc-index ul { list-style: none; margin: .3em 0 0; padding: 0; display: grid; gap: .45em; }
+.mc-index__group { display: grid; grid-template-columns: 11em 1fr; gap: .2em .8em; align-items: baseline; font-size: .9em; }
+.mc-index__label { font-size: .86em; color: var(--mute); }
+.mc-index__links { display: flex; flex-wrap: wrap; gap: .25em 1em; }
+@media (max-width: 600px) { .mc-index__group { grid-template-columns: 1fr; } }
 .mc-entry { border: 1px solid var(--glass-border-soft); border-radius: 10px; padding: 1em 1.1em .7em; margin: 0 0 1.2em;
   background: var(--glass-bg-faint); overflow-wrap: anywhere; }
 .mc-entry[hidden] { display: none; }
