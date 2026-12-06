@@ -78,10 +78,7 @@
       '</div>' + (has3D ? '<p class="ssc__3d-status" role="status" hidden></p>' : '') +
       '<div class="ssc__body">' +
       (has3D ? '<div class="ssc__figure">' + svg + '<canvas class="ssc__3d-canvas" hidden tabindex="0" ' +
-        'aria-label="0歳の面から奥へ年齢が進み、段階ごとの区画に点が増える図。ドラッグまたは矢印キーで回転できます。Homeキーで正面に戻ります。"></canvas>' +
-        '<div class="ssc__time-marks" aria-hidden="true" hidden></div></div>' +
-        '<div class="ssc__time-legend"><span class="ssc__time-key">● その場で現れた見方　○ 段階1の名残（架空の一人）</span>' +
-        '<ul class="ssc__time-sectors" aria-label="点群の段階区画"></ul></div>' : svg) +
+        'aria-label="0歳の面から奥へ年齢が進み、段階ごとの区画に点が増える図。再生すると、その年齢の段階に切り替わります。ドラッグまたは矢印キーで回転できます。Homeキーで正面に戻ります。"></canvas></div>' : svg) +
       '<div class="ssc__stages" role="group" aria-label="段階を選ぶ">' +
       '<p class="ssc__stages-title">段階（Cook-Greuter の名／もう一つの名）</p></div>' +
       '</div>';
@@ -97,7 +94,11 @@
         a.textContent = g.age;
         b.appendChild(a);
       }
-      b.addEventListener('click', function () { cur = g; draw(); });
+      b.addEventListener('click', function () {
+        /* 手で選んだら再生を止める（止めないと、次の年齢で選び直される） */
+        if (view3D) view3D.stop();
+        cur = g; draw();
+      });
       box.appendChild(b);
       return b;
     });
@@ -194,6 +195,13 @@
       if (view3D) view3D.refresh();
     }
 
+    /* 3D の再生・年齢のつまみから、その年齢の段階を選ぶ（2026-12-06） */
+    function selectStage(code) {
+      if (cur.stage === code) return;
+      var g = STAGES.filter(function (x) { return x.stage === code; })[0];
+      if (g) { cur = g; draw(); }
+    }
+
     if (has3D) {
       var toggle3D = root.querySelector('.ssc__3d-toggle');
       var status3D = root.querySelector('.ssc__3d-status');
@@ -203,7 +211,7 @@
         status3D.hidden = false;
         status3D.textContent = '3D表示を準備しています。';
         import(VIEW_3D_URL).then(function (module) {
-          view3D = module.createView(root, s, R, STAGES, TIMELINE);
+          view3D = module.createView(root, s, R, STAGES, TIMELINE, selectStage);
           view3D.toggle();
         }).catch(function () {
           status3D.textContent = '3Dを表示できないため、元の図を表示しています。';

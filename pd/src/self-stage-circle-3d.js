@@ -1,19 +1,22 @@
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.183.0/build/three.module.js';
-import { createTimeline, DEPTH } from './self-stage-circle-timeline.js';
+import { createTimeline, stageAtAge, DEPTH } from './self-stage-circle-timeline.js';
 
-/* 元の図は0歳の断面。線・ラベルは同じ z=0 に置く。 */
-// 平面図を正面から離れて見て、筒が −1・−i の側（左下）へ伸び、その側の点群が開いて見える向き（2026-12-06）。
+/* 元の図は0歳の断面。線は同じ z=0 に置く。 */
+// 平面図を手前に置き、筒が −1・−i の側（左下）の奥へ伸び、その側の点群が開いて見える向き（2026-12-06）。
 const DEFAULT_PITCH = -.32, DEFAULT_YAW = .48;
+// 遠近のあるカメラで、奥の輪ほど小さく見せる。正射影では前後の手がかりが無く、奥行きが逆に読めた（2026-12-06）。
+const FOV = 44, TAN = Math.tan(FOV * Math.PI / 360);
 const SVG_NS = 'http://www.w3.org/2000/svg';
-const TEXT_STYLE = [
-  'font-family', 'font-size', 'font-weight', 'font-style',
-  'fill', 'stroke', 'stroke-width', 'paint-order',
-];
 
 async function layerMesh(layer, viewBox, order, scale) {
-  if (!layer.childElementCount) return null;
-  /* 実際に使う範囲だけを写す。余白には太い線と文字の縁取りも入る。 */
-  const box = layer.getBBox();
+  /* 3D の板には文字を写さない。語は2Dの図で読む（2026-12-06）。 */
+  const shapes = Array.from(layer.children).filter(node => node.localName !== 'text');
+  if (!shapes.length) return null;
+  /* 実際に使う範囲だけを写す。余白には太い線も入る。 */
+  const box = shapes.map(node => node.getBBox()).reduce((a, b) => {
+    const x = Math.min(a.x, b.x), y = Math.min(a.y, b.y);
+    return { x, y, width: Math.max(a.x + a.width, b.x + b.width) - x, height: Math.max(a.y + a.height, b.y + b.height) - y };
+  });
   const pad = 20;
   const left = Math.max(viewBox.x, Math.floor(box.x - pad));
   const top = Math.max(viewBox.y, Math.floor(box.y - pad));
@@ -23,11 +26,7 @@ async function layerMesh(layer, viewBox, order, scale) {
   if (width <= 0 || height <= 0) return null;
 
   const copy = layer.cloneNode(true);
-  const labels = copy.querySelectorAll('text');
-  layer.querySelectorAll('text').forEach((text, i) => {
-    const css = getComputedStyle(text);
-    TEXT_STYLE.forEach(name => labels[i].style.setProperty(name, css.getPropertyValue(name)));
-  });
+  copy.querySelectorAll('text').forEach(text => text.remove());
   const source = document.createElementNS(SVG_NS, 'svg');
   source.setAttribute('viewBox', [left, top, width, height].join(' '));
   source.setAttribute('width', Math.ceil(width * scale));
@@ -53,6 +52,16 @@ async function layerMesh(layer, viewBox, order, scale) {
     mesh.position.set(left + width / 2 - viewBox.x - viewBox.width / 2,
       viewBox.y + viewBox.height / 2 - top - height / 2, 0);
     mesh.renderOrder = order;
+    // カメラの距離を測るための、線の上の点（板の透明な隅は測らない）。
+    const cx = left + width / 2, cy = top + height / 2;
+    mesh.userData.outline = shapes.flatMap(node => {
+      if (node.getTotalLength) {
+        const length = node.getTotalLength();
+        return Array.from({ length: 25 }, (_, i) => node.getPointAtLength(length * i / 24));
+      }
+      const b = node.getBBox();
+      return [{ x: b.x, y: b.y }, { x: b.x + b.width, y: b.y + b.height }];
+    }).map(({ x, y }) => new THREE.Vector3(x - cx, cy - y, 0));
     return mesh;
   } finally {
     URL.revokeObjectURL(url);
@@ -65,7 +74,7 @@ function dispose(mesh) {
   mesh.material.dispose();
 }
 
-export function createView(root, svg, radius, stages, data) {
+export function createView(root, svg, radius, stages, data, selectStage) {
   const canvas = root.querySelector('.ssc__3d-canvas');
   const figure = canvas.parentElement;
   const toggleButton = root.querySelector('.ssc__3d-toggle');
@@ -75,13 +84,9 @@ export function createView(root, svg, radius, stages, data) {
   const playButton = root.querySelector('.ssc__time-play');
   const range = root.querySelector('.ssc__time-range');
   const timeValue = root.querySelector('.ssc__time-value');
-  const markContainer = root.querySelector('.ssc__time-marks');
   const viewBox = svg.viewBox.baseVal;
   const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
-  const camera = new THREE.OrthographicCamera(-viewBox.width / 2, viewBox.width / 2,
-    viewBox.height / 2, -viewBox.height / 2, 1, 5000);
-  camera.position.z = 2200;
-  camera.updateMatrixWorld();
+  const camera = new THREE.PerspectiveCamera(FOV, viewBox.width / viewBox.height, 10, 20000);
   const scene = new THREE.Scene();
   const rig = new THREE.Group();
   const model = new THREE.Group();
@@ -93,20 +98,30 @@ export function createView(root, svg, radius, stages, data) {
   model.add(timeline.group, layers);
   rig.add(model);
   scene.add(rig);
-  const labels = timeline.marks.sort((a, b) => a.priority - b.priority).map(mark => {
-    const node = document.createElement('span');
-    node.textContent = mark.label;
-    if (mark.name) { node.title = mark.name; node.className = 'ssc__time-sector-mark'; }
-    markContainer.append(node);
-    return { ...mark, node };
-  });
-  const legend = root.querySelector('.ssc__time-sectors');
-  for (const { stage, name } of timeline.sectors) {
-    const item = document.createElement('li');
-    item.textContent = stage + ' ' + name;
-    legend.append(item);
+  const bounds = new THREE.Box3(), vertex = new THREE.Vector3();
+  const fitted = { quaternion: new THREE.Quaternion(), aspect: 0, layers: null, x: 0, y: 0, distance: 0 };
+  // 板の四隅と筒の線・点の全部が画面に入る、いちばん近いカメラの距離。
+  function fit() {
+    rig.updateMatrixWorld(true);
+    const points = [];
+    for (const mesh of layers.children) {
+      for (const point of mesh.userData.outline) points.push(point.clone().applyMatrix4(mesh.matrixWorld));
+    }
+    timeline.group.traverse(node => {
+      const position = node.geometry?.attributes.position;
+      if (!position) return;
+      for (let i = 0; i < position.count; i++) points.push(vertex.fromBufferAttribute(position, i).applyMatrix4(node.matrixWorld).clone());
+    });
+    bounds.setFromPoints(points);
+    const x = (bounds.max.x + bounds.min.x) / 2, y = (bounds.max.y + bounds.min.y) / 2;
+    let distance = 0;
+    for (const point of points) {
+      distance = Math.max(distance, point.z + Math.abs(point.y - y) / TAN,
+        point.z + Math.abs(point.x - x) / (TAN * aspect));
+    }
+    Object.assign(fitted, { aspect, layers: layers.children[0], x, y, distance: distance * 1.04 });
+    fitted.quaternion.copy(rig.quaternion);
   }
-  const bounds = new THREE.Box3(), part = new THREE.Box3();
   let aspect = viewBox.width / viewBox.height;
   const frontRotation = new THREE.Quaternion();
   const defaultRotation = new THREE.Quaternion().setFromEuler(new THREE.Euler(DEFAULT_PITCH, DEFAULT_YAW, 0, 'YXZ'));
@@ -123,43 +138,24 @@ export function createView(root, svg, radius, stages, data) {
     if (canvas.hidden) return;
     const oblique = rig.quaternion.angleTo(frontRotation) > .045;
     timeline.group.visible = oblique;
-    markContainer.hidden = !oblique;
-    let half = Math.max(viewBox.height / 2, viewBox.width / (2 * aspect));
-    camera.position.x = camera.position.y = 0;
+    let x = 0, y = 0, distance;
     if (oblique) {
-      // 円筒と元の図の両方を、スクロールせずに見渡せる範囲に収める。
-      rig.updateMatrixWorld(true);
-      bounds.setFromObject(layers).union(part.setFromObject(timeline.group));
-      const { min, max } = bounds;
-      half = Math.max((max.y - min.y) / 2, (max.x - min.x) / (2 * aspect)) * 1.13;
-      camera.position.x = (max.x + min.x) / 2;
-      camera.position.y = (max.y + min.y) / 2;
+      // 円筒と元の図の両方を、スクロールせずに見渡せる距離に引く。向き・幅・板が変わったときだけ測り直す。
+      if (!fitted.quaternion.equals(rig.quaternion) || fitted.aspect !== aspect || fitted.layers !== layers.children[0]) fit();
+      ({ x, y, distance } = fitted);
+    } else {
+      // 正面では、元の図と同じ範囲を同じ大きさで見せる。
+      distance = DEPTH / 2 + Math.max(viewBox.height / 2, viewBox.width / (2 * aspect)) / TAN;
     }
-    camera.left = -half * aspect;
-    camera.right = half * aspect;
-    camera.top = half;
-    camera.bottom = -half;
+    camera.aspect = aspect;
+    camera.position.set(x, y, distance);
+    timeline.setViewDepth(distance);
     camera.updateProjectionMatrix();
     camera.updateMatrixWorld();
     renderer.render(scene, camera);
-    if (oblique) {
-      const width = canvas.clientWidth, height = canvas.clientHeight;
-      const placed = [];
-      // 狭い画面や正面に近い角度では中間目盛りを間引く。
-      for (const { point, node } of labels) {
-        const ndc = point.clone().applyMatrix4(timeline.group.matrixWorld).project(camera);
-        const x = (.5 + ndc.x / 2) * width, y = (.5 - ndc.y / 2) * height;
-        node.hidden = x < 21 || x > width - 21 || y < 10 || y > height - 10 ||
-          placed.some(other => Math.abs(x - other.x) < 31 && Math.abs(y - other.y) < 16);
-        if (node.hidden) continue;
-        node.style.left = x + 'px';
-        node.style.top = y + 'px';
-        placed.push({ x, y });
-      }
-    }
   }
 
-  const chrome = [root.querySelector('.ssc__bar'), status, legend.parentElement, root.querySelector('.ssc__stages')];
+  const chrome = [root.querySelector('.ssc__bar'), status, root.querySelector('.ssc__stages')];
   function resize() {
     if (canvas.hidden) return;
     const limit = root.classList.contains('is-modal') ?
@@ -185,6 +181,8 @@ export function createView(root, svg, radius, stages, data) {
       range.setAttribute('aria-valuetext', shown + '歳');
     }
     timeline.setAge(age);
+    // 段階のボタンと平面図も、その年齢の点群の中心に近い段階にそろえる。
+    if (selectStage) selectStage(stageAtAge(data, age));
     render();
   }
 
@@ -241,7 +239,6 @@ export function createView(root, svg, radius, stages, data) {
     root.classList.remove('ssc--3d');
     canvas.hidden = true;
     front.hidden = true;
-    markContainer.hidden = true;
     timeControls.hidden = true;
     toggleButton.disabled = false;
     toggleButton.textContent = '3Dで見る';
@@ -339,5 +336,5 @@ export function createView(root, svg, radius, stages, data) {
   canvas.addEventListener('webglcontextlost', () => close(true));
   const observer = new ResizeObserver(resize);
   [root, figure, ...chrome].forEach(node => observer.observe(node));
-  return { toggle, refresh };
+  return { toggle, refresh, stop };
 }

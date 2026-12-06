@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 const source = await readFile(new URL('../src/self-stage-circle-timeline.js', import.meta.url), 'utf8');
-const { stageSectors, createExampleEvents } = await import('data:text/javascript,' + encodeURIComponent(source));
+const { stageSectors, createExampleEvents, stageAtAge } = await import('data:text/javascript,' + encodeURIComponent(source));
 const data = JSON.parse(await readFile(new URL('../reader/self-stage-circle.json', import.meta.url), 'utf8'));
 const sectors = stageSectors(data.stages);
 const events = createExampleEvents(sectors, data.timeline);
@@ -95,4 +95,11 @@ test('every normal slice keeps a trace of each earlier sector', () => {
     const through = sectors.findIndex(s => s.stage === anchor.stage);
     for (const { stage } of sectors.slice(0, through + 1)) assert.ok(slice.has(stage));
   }
+});
+
+test('playback selects the stage whose milestone is nearest the cloud center', () => {
+  for (const { age, stage } of data.timeline.milestones) assert.equal(stageAtAge(data.timeline, age), stage);
+  const { from, to } = data.timeline.revisiting;
+  const plural = data.timeline.milestones.find(m => m.age === from).stage;
+  for (let age = from; age < to; age += .25) assert.equal(stageAtAge(data.timeline, age), plural);
 });

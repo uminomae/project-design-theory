@@ -53,14 +53,6 @@
 .ssc__time-field { display: flex; flex-direction: column; min-width: 0; font-size: 13px; color: #43504b; }
 .ssc__time-range { margin: 0; width: 100%; accent-color: #126a82; }
 .ssc__time-value { font-variant-numeric: tabular-nums; }
-.ssc__time-legend { display: none; font-size: 12px; }
-.ssc--3d .ssc__time-legend { display: grid; gap: 4px; }
-.ssc__time-key { color: #126a82; }
-.ssc .ssc__time-sectors { display: flex; flex-wrap: wrap; gap: 2px 12px; margin: 0; padding: 0; list-style: none; color: #43504b; }
-.ssc .ssc__time-sectors li { margin: 0; }
-.ssc__time-marks { position: absolute; inset: 0; pointer-events: none; }
-.ssc__time-marks span { position: absolute; transform: translate(-50%, -50%); font-size: 12px; line-height: 1.1; white-space: nowrap; color: #43504b; background: #fffc; padding: 1px 2px; }
-.ssc__time-marks .ssc__time-sector-mark { color: #126a82; }
 .ssc.is-modal {
   position: fixed; top: 1vh; left: 1vw; right: 1vw; bottom: 1vh; z-index: 100001;
   margin: 0; overflow: auto; padding: 8px 12px 0; box-shadow: 0 8px 40px rgba(0, 0, 0, .5);

@@ -50,6 +50,16 @@ export function stageSectors(stages) {
     }));
 }
 
+// 再生中の年齢に合わせて押す段階。点群の中心が次の節目の側へ移る中ほどで切り替え、35〜38歳は多元のまま（おおよその目安。2026-12-06）
+export function stageAtAge({ milestones, revisiting }, age) {
+  if (age >= revisiting.from && age < revisiting.to) return milestones.find(m => m.age === revisiting.from).stage;
+  let stage = milestones[0].stage;
+  for (let i = 1; i < milestones.length; i++) {
+    if (age >= (milestones[i - 1].age + milestones[i].age) / 2) stage = milestones[i].stage;
+  }
+  return stage;
+}
+
 export function createExampleEvents(sectors, { milestones, revisiting }) {
   const indexOf = code => sectors.findIndex(s => s.stage === code);
   const anchors = milestones.map(m => ({ ...m, index: indexOf(m.stage) }));
@@ -161,12 +171,6 @@ export function createTimeline(THREE, radius, cx, cy, stages, data) {
   line([axisPoint(0), axisPoint(endAge + 2.5)], axis);
   line([axisPoint(endAge + .8, -7), axisPoint(endAge + 2.5), axisPoint(endAge + .8, 7)], axis);
   line([axisPoint(data.revisiting.from, 11), axisPoint(data.revisiting.to, 11)], interval);
-  const marks = [
-    ...ages.map(age => ({ label: age + '歳', point: axisPoint(age, 22, 4),
-      priority: age === 0 || age === endAge ? 0 : age === data.revisiting.from || age === data.revisiting.to ? 1 : 3 })),
-    { label: '年齢', point: axisPoint(endAge + 2.5, 24, -27), priority: 0 },
-    ...sectors.map(s => ({ label: s.stage, name: s.name, point: p((s.from + s.to) / 2, endAge, radius + 25), priority: 2 })),
-  ];
   const cursor = new THREE.LineLoop(
     new THREE.BufferGeometry().setFromPoints(Array.from({ length: 96 }, (_, j) => p(j * 2 * Math.PI / 96, 0))),
     new THREE.LineBasicMaterial({ color: 0x126a82, opacity: .72, transparent: true, depthWrite: false }));
@@ -177,15 +181,19 @@ export function createTimeline(THREE, radius, cx, cy, stages, data) {
   geometry.setAttribute('outline', new THREE.Float32BufferAttribute(events.map(e => e.outline ? 1 : 0), 1));
   const material = new THREE.ShaderMaterial({
     transparent: true, depthWrite: false, depthTest: false,
-    uniforms: { uRatio: { value: 1 }, uInk: { value: new THREE.Color(0x126a82) } },
+    uniforms: { uRatio: { value: 1 }, uDepth: { value: 0 }, uInk: { value: new THREE.Color(0x126a82) } },
     vertexShader: `
       uniform float uRatio;
+      uniform float uDepth;
       attribute float outline;
       varying float vOutline;
       void main() {
         vOutline = outline;
-        gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
-        gl_PointSize = mix(3.6, 5.3, vOutline) * uRatio;
+        vec4 view = modelViewMatrix * vec4(position, 1.0);
+        gl_Position = projectionMatrix * view;
+        // 遠近のあるカメラ（uDepth > 0）では、奥の点ほど小さく描く。uDepth はカメラから筒の中ほどまでの距離。
+        float depth = uDepth > 0.0 ? clamp(uDepth / -view.z, .55, 1.6) : 1.0;
+        gl_PointSize = mix(3.6, 5.3, vOutline) * uRatio * depth;
       }`,
     fragmentShader: `
       uniform vec3 uInk;
@@ -216,5 +224,6 @@ export function createTimeline(THREE, radius, cx, cy, stages, data) {
     cursor.visible = age > 0;
   }
 
-  return { group, marks, sectors, endAge, setAge, setPixelRatio: value => { material.uniforms.uRatio.value = value; } };
+  return { group, sectors, endAge, setAge, setPixelRatio: value => { material.uniforms.uRatio.value = value; },
+    setViewDepth: value => { material.uniforms.uDepth.value = value; } };
 }
