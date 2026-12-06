@@ -5,29 +5,47 @@
 - 枠は <article id="md-<id>">。ほかのページは method-conditions.html#md-<id> を data-peek-remote の小窓で呼ぶ。
   小窓は組んだ HTML を読みにいくので、枠は JS でなく、ここで静的に組む。
 - 括り（group）と種類（kind）は、このページが置いた括りで、論文の分け方ではない。枠の中でもそう読める形で出す。
+- 項目に k があれば、その行に id="md-<id>-<k>" を付ける（terms は md-<id>-terms）。ほかのページは一行だけを小窓で呼べる。
+- 印 <!--METHOD-LINES:cpm,royce,…--> は、ほかの読み物（method-stages）に、括りごとの「名前（小窓のリンク）：一行の要約（gist）」の
+  並びを差し込む。一行は JSON の gist だけから引き、読み物の側に手法の事実を書かない（stance 2-4・2026-12-06）。
 """
 import html
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "knowledge/research/method-conditions/method-conditions.json"
 MARK = "<!--METHOD-CONDITIONS-->"
+LINES_RE = re.compile(r"<!--METHOD-LINES:([a-z0-9,]+)-->")
 
 
 def _e(s):
     return html.escape(s, quote=True)
 
 
-def _pt(x):
+def _idattr(m, x):
+    """k の付いた項目は、小窓で一行だけ呼べるように id と題を付ける"""
+    if not x.get("k"):
+        return ""
+    return f' id="md-{m["id"]}-{x["k"]}" data-peek-title="{_e(_title(m))}"'
+
+
+def _title(m):
+    """一行だけの小窓の題：手法の名と、原典の書き手と年（原典の無い件は、行の頁の括弧に書き手がある）"""
+    o = m["origin"]
+    return f'{m["name"]}（{o["who"]}、{m["year"]} 年）' if o.get("ref") else m["name"]
+
+
+def _pt(m, x):
     p = x.get("p", "")
-    return f'<li>{_e(x["t"])}' + (f'<span class="mc-page">（{_e(p)}）</span>' if p else "") + "</li>"
+    return f'<li{_idattr(m, x)}>{_e(x["t"])}' + (f'<span class="mc-page">（{_e(p)}）</span>' if p else "") + "</li>"
 
 
-def _list(title, items):
+def _list(m, title, items):
     if not items:
         return ""
-    return f'<p class="mc-h">{title}</p>\n<ul class="mc-list">\n' + "\n".join(_pt(x) for x in items) + "\n</ul>"
+    return f'<p class="mc-h">{title}</p>\n<ul class="mc-list">\n' + "\n".join(_pt(m, x) for x in items) + "\n</ul>"
 
 
 def _ref_link(r):
@@ -57,6 +75,7 @@ def entry(m, data):
         f'<article class="mc-entry" id="md-{m["id"]}" data-peek-title="{_e(m["name"])}"'
         f' data-year="{m["year"]}" data-group="{m["group"]}" data-kind="{m["kind"]}">',
         f'<h3 class="mc-name">{_e(m["name"])}' + (f' <span class="mc-en">{_e(m["en"])}</span>' if m.get("en") else "") + '</h3>',
+        f'<p class="mc-gist">{_e(m["gist"])}</p>',
     ]
     if has_origin:
         r = refs[o["ref"]]
@@ -65,16 +84,19 @@ def entry(m, data):
     else:
         out.append(f'<p class="mc-origin">{_e(o["note"])}</p>')
     if m.get("terms"):
-        out.append(f'<p class="mc-h">{src}の呼び名と分け方</p>\n<p class="mc-terms">{_e(m["terms"])}</p>')
-    out.append(_list(f"{src}が書く、合う場と条件", m["conditions"]))
-    out.append(_list(f"{src}が書く利点", m["benefits"]))
-    out.append(_list(f"{src}が書く限り", m["limits"]))
+        out.append(f'<p class="mc-h">{src}の呼び名と分け方</p>\n<p class="mc-terms" id="md-{m["id"]}-terms"'
+                   f' data-peek-title="{_e(_title(m))}">{_e(m["terms"])}</p>')
+    out.append(_list(m, f"{src}が書く、合う場と条件", m["conditions"]))
+    out.append(_list(m, f"{src}が書く利点", m["benefits"]))
+    out.append(_list(m, f"{src}が書く限り", m["limits"]))
     studies = [s for s in m["studies"] if not (has_origin and s["ref"] == o["ref"])]
     out.append('<p class="mc-h">その後の論文</p>')
     if studies:
         out.append('<ul class="mc-list mc-studies">')
         for s in studies:
-            pts = "".join(f'<br>{_e(x["t"])}' + (f'<span class="mc-page">（{_e(x["p"])}）</span>' if x.get("p") else "")
+            pts = "".join((f'<br><span{_idattr(m, x)}>' if x.get("k") else "<br>") + _e(x["t"])
+                          + (f'<span class="mc-page">（{_e(x["p"])}）</span>' if x.get("p") else "")
+                          + ("</span>" if x.get("k") else "")
                           for x in s["points"])
             out.append(f'<li><span class="mc-role">{_e(s["role"])}</span>{_ref_link(refs[s["ref"]])}{pts}</li>')
         out.append("</ul>")
@@ -91,9 +113,28 @@ def page_md(data):
     return '<div class="mc-list-wrap" id="mc-entries">\n' + "\n\n".join(entry(m, data) for m in data["methods"]) + "\n</div>"
 
 
+def lines_md(data, ids):
+    """ほかの読み物に差し込む、括りごとの「名前（小窓）：一行」の並び（MD）。括りの順は page_groups の順"""
+    by = {m["id"]: m for m in data["methods"]}
+    missing = [i for i in ids if i not in by]
+    if missing:
+        raise SystemExit(f"METHOD-LINES：JSON に無い id {missing}")
+    out = []
+    for g, label in data["page_groups"].items():
+        ms = [by[i] for i in ids if by[i]["group"] == g]
+        if not ms:
+            continue
+        out.append(f"### {label}\n")
+        out += [f'- **<a href="method-conditions.html#md-{m["id"]}" data-peek-remote>{_e(m["name"])}</a>**：{_e(m["gist"])}'
+                for m in ms]
+        out.append("")
+    return "\n".join(out).rstrip() + "\n"
+
+
 def expand(md):
-    """印を全件の枠に置き換える。戻り値は (md, 日付を取るファイルの並び)。"""
-    if MARK not in md:
+    """印を置き換える。戻り値は (md, 日付を取るファイルの並び)。"""
+    if MARK not in md and not LINES_RE.search(md):
         return md, []
     data = json.loads(DATA.read_text(encoding="utf-8"))
+    md = LINES_RE.sub(lambda mo: lines_md(data, mo.group(1).split(",")), md)
     return md.replace(MARK, page_md(data)), [DATA]
