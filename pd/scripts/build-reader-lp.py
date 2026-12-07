@@ -879,7 +879,7 @@ PAGES = [
         "flow",
     ),
     (
-        # Falling とは（工事中）。Falling に関わるページの案内。HOME の Falling の節の棚の先頭に置く（2026-12-05）
+        # Falling とは（工事中）。Falling を定義する概念ページ（2026-12-07 に様式に合わせて作り直した・#248）。HOME の Falling の節の棚の先頭に置く（2026-12-05）
         ROOT / "knowledge/research/falling/READER-falling.md",
         ROOT / "scripts/reader-falling-template.html",
         ROOT / "reader/falling.html",

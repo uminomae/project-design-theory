@@ -3455,6 +3455,98 @@
           "ca-uncert"
         ]
       }
+    },
+    {
+      "id": "falling-self-protective",
+      "word": "falling",
+      "stage": "self-protective",
+      "text": "何かに引かれてなってしまう、という言い方は、人に操られること、だまされることに聞こえるかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "falling-conformist",
+      "word": "falling",
+      "stage": "conformist",
+      "text": "なってしまうこととなろうとすることが一つ、という分けきれない言い方は、捉えにくいかもしれない。引かれてなってしまうことを、良いか悪いかのどちらかに分けて受け取るかもしれない",
+      "basis": {
+        "items": [
+          "conf-uncert",
+          "conf-rules"
+        ]
+      }
+    },
+    {
+      "id": "falling-expert",
+      "word": "falling",
+      "stage": "expert",
+      "text": "手順の外で起きることなので、正しいやり方から外れたものに見えるかもしれない。理屈で説明しなおして受け取るかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "exp-emo-3"
+        ]
+      }
+    },
+    {
+      "id": "falling-achiever",
+      "word": "falling",
+      "stage": "achiever",
+      "text": "自分で選んでしたこととして受け取るかもしれない。統制の外で起きる動きとして、前へ進むことを乱すものに見えるかもしれない",
+      "basis": {
+        "items": [
+          "ach-control",
+          "ach-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "falling-pluralist",
+      "word": "falling",
+      "stage": "pluralist",
+      "text": "することより、在ることと感じることの側の言葉として、なじみやすく聞こえるかもしれない",
+      "basis": {
+        "items": [
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "falling-strategist",
+      "word": "falling",
+      "stage": "strategist",
+      "text": "自分が統制しきれない動きとして受け取り、なってしまうこととなろうとすることが一つという逆説を、そのまま抱えるかもしれない",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-paradox"
+        ]
+      }
+    },
+    {
+      "id": "falling-construct-aware",
+      "word": "falling",
+      "stage": "construct-aware",
+      "text": "「私という場所」や「なってしまう」という言い方そのものも、人が作った枠として問い直すかもしれない",
+      "basis": {
+        "items": [
+          "tm-ca"
+        ]
+      }
+    },
+    {
+      "id": "falling-unitive",
+      "word": "falling",
+      "stage": "unitive",
+      "text": "引かれてつながることと、自分が別であることを、張りつめずに一緒に経験するもの、と受け取るかもしれない",
+      "basis": {
+        "items": [
+          "un-oth-1"
+        ]
+      }
     }
   ],
   "tables": {
@@ -5063,6 +5155,55 @@
         {
           "stage": "construct-aware",
           "reading": "ms-furikaeri-construct-aware"
+        }
+      ]
+    },
+    {
+      "id": "falling",
+      "page": "falling",
+      "lang": "ja",
+      "term": "Falling",
+      "title": "「Falling（引かれてなってしまうこと）」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「Falling」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（おそれ・規則や正しさ・統制と不確かさ・感情・先の時間・自分と他人）のうち、同じ行の推測の元にしたものです。推測の列は、同じ行の根拠からこのページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "falling-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "falling-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "falling-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "falling-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "falling-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "falling-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "falling-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "falling-unitive"
         }
       ]
     }

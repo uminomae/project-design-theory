@@ -163,14 +163,9 @@
       "type": "concept",
       "src": "pd/knowledge/research/falling/READER-falling.md",
       "html": "pd/reader/falling.html",
-      "words": [],
+      "words": ["falling"],
       "figure_now": "no",
-      "auto": {"gist": "no", "caution": "no", "question": "no", "answer": "no", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "no", "used-where": "yes", "reading-order": "no", "how-made": "no", "sources": "no", "aside": "no"},
-      "override": {
-        "gist": {"value": "no", "note": "概念ページの様式に合わせて置くと決めた（2026-12-07・stance 1-4 の案内のページの行の例外）。まだ無いので穴"},
-        "definition": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
-      }
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "na", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"}
     },
     {
       "id": "soft-skills",
