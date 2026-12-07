@@ -488,7 +488,7 @@ Love駆動開発は、人は何かが足りないと感じると動き、その�
 
 </details>
 
-<details class="acc" id="負債という語は段階ごとにどう受け取られうるか"><summary><span class="toc-sec"></span>返せないことが恥や罪に感じられるとき</summary>
+<details class="acc" id="負債という語は段階ごとにどう受け取られうるか"><summary><span class="toc-sec"></span>段階ごとの受け取られ方と、返せないことの恥や罪</summary>
 
 <a id="cd-stages"></a>欲と恐れは、負う人の段階によっても違って現れそうです。同じ負債の語が、ある人には返す借金に、ある人には進むための梃子に聞こえます。なぜこの語は、これほど響くのでしょうか。pjdhiro は、負債という語は、受け止める側に良くも悪くも響きすぎる、キャッチーで的確すぎるほどで、誰も無視できない力を持つ言葉だ、と見ています。
 
@@ -497,6 +497,14 @@ Love駆動開発は、人は何かが足りないと感じると動き、その�
 <!--WORD-TABLE:comprehension-debt-->
 
 表の推測を並べると、負債の語は、どの段階でも、そのとき失いたくないものに触れているように見えます。見捨てられること、確かさを失うこと、統制を失うこと、可能性を果たせないこと。どの段階の人にとっても、負債は、自分のおそれのどこかに届く語なのかもしれません。この語がこれほど響くのは、そのためではないか、と読んでみます。この読みは Claude の推測です。
+
+### 理解が追いつかない差は、段階ごとに、どう受け取られうるのか
+
+<a id="cd-gap-stages"></a>上の表は、負債という語の受け取られ方でした。理解負債には、もう一つ、使っているものを理解しきれていない、という差そのものがあります。その差も、受け取る人の段階によって違って受け取られそうです。次の表は、上の表と同じ原典の、人との関わり方・おそれ・対処の記述から、その差がどう受け取られそうかを推したものです。
+
+<!--WORD-TABLE:comprehension-debt-gap-->
+
+隠すもの、預けるもの、言えないもの、後へ回すもの、人とのやりとりで見つけるもの、と受け取られ方が違えば、同じ差でも、表に出る時と、返され方が違ってくるのかもしれません。この読みも Claude の推測です。
 
 ### 返せないことは、段階ごとに、どんな痛みとして受け取られるのか
 
@@ -513,7 +521,7 @@ Schuld の一語が負債と罪を一緒に言うことも、その受け取ら�
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)「Nine Levels of Increasing Embrace in Ego Development」（本文で確認。表は pp.27, 34, 40, 50, 58, 72, 73, 85。恥と罪の段は p.32「Shame is a common response to transgressions and for undesired consequences of one's actions」、p.34「The sense of "shoulds" and "oughts" and sense of shame and embarrassment if those shoulds are not fulfilled can be crushing」、p.48「They now may feel guilt for consequences of actions even when these were unintentional or unavoidable」、p.50「Conscientious persons most often suffer depression in the form of guilt for not having fulfilled their goals and ideals」。頁は論文の刷りの頁）。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。原文は、読み物「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」の段階の章の畳み「原文」にあります／Nietzsche『Zur Genealogie der Moral. Eine Streitschrift』第 2 版（Leipzig: C. G. Naumann, 1892。初版は 1887）の第二論文（[Internet Archive の写し](https://archive.org/details/zurgenealogieder00niet)〔ノースカロライナ大学図書館の本〕で本文を確認）。§4 の「jener moralische Hauptbegriff „Schuld" seine Herkunft aus dem sehr materiellen Begriff „Schulden" genommen hat」、§5 の「ein Wesen als ein „Untersich" verachten und misshandeln zu dürfen」。英訳は Samuel 訳『The Genealogy of Morals』（T. N. Foulis, 1913。[Project Gutenberg #52319](https://www.gutenberg.org/ebooks/52319)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/3/1/52319/52319-0.txt) の写しで確認）で、訳者の注に「"schuld" means both debt and guilt」。日本語は Claude の訳
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)「Nine Levels of Increasing Embrace in Ego Development」（本文で確認。表は pp.27, 34, 40, 50, 58, 72, 73, 85。理解が追いつかない差の表は pp.26, 33–34, 40, 50, 59, 68, 73。恥と罪の段は p.32「Shame is a common response to transgressions and for undesired consequences of one's actions」、p.34「The sense of "shoulds" and "oughts" and sense of shame and embarrassment if those shoulds are not fulfilled can be crushing」、p.48「They now may feel guilt for consequences of actions even when these were unintentional or unavoidable」、p.50「Conscientious persons most often suffer depression in the form of guilt for not having fulfilled their goals and ideals」。頁は論文の刷りの頁）。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。原文は、読み物「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」の段階の章の畳み「原文」にあります／Nietzsche『Zur Genealogie der Moral. Eine Streitschrift』第 2 版（Leipzig: C. G. Naumann, 1892。初版は 1887）の第二論文（[Internet Archive の写し](https://archive.org/details/zurgenealogieder00niet)〔ノースカロライナ大学図書館の本〕で本文を確認）。§4 の「jener moralische Hauptbegriff „Schuld" seine Herkunft aus dem sehr materiellen Begriff „Schulden" genommen hat」、§5 の「ein Wesen als ein „Untersich" verachten und misshandeln zu dürfen」。英訳は Samuel 訳『The Genealogy of Morals』（T. N. Foulis, 1913。[Project Gutenberg #52319](https://www.gutenberg.org/ebooks/52319)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/3/1/52319/52319-0.txt) の写しで確認）で、訳者の注に「"schuld" means both debt and guilt」。日本語は Claude の訳
 
 </details>
 
@@ -639,7 +647,7 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 
 <details><summary>出典</summary>
 
-出典：Nietzsche『Zur Genealogie der Moral』第 2 版（1892）の第二論文 §20（書誌は、畳み「[返せないことが恥や罪に感じられるとき](#負債という語は段階ごとにどう受け取られうるか)」の出典。Internet Archive の写しの pp.85–86 で本文を確認。「Das Schuldgefühl gegen die Gottheit hat mehrere Jahrtausende nicht aufgehört zu wachsen, und zwar immer fort im gleichen Verhältnisse, wie der Gottesbegriff und das Gottesgefühl auf Erden gewachsen und in die Höhe getragen worden ist」「Die Heraufkunft des christlichen Gottes, als des Maximal-Gottes, der bisher erreicht worden ist, hat deshalb auch das Maximum des Schuldgefühls auf Erden zur Erscheinung gebracht」「dass der vollkommne und endgültige Sieg des Atheismus, die Menschheit von diesem ganzen Gefühl, Schulden gegen ihren Anfang, ihre causa prima zu haben, lösen dürfte. Atheismus und eine Art zweiter Unschuld gehören zu einander」。Samuel の英訳は、同じ所の Jahrtausende を「several centuries」と訳している）。§19 は Samuel の英訳で本文を確認（「each living generation recognises a legal obligation towards the earlier generation, and particularly towards the earliest, which founded the family」「it is only thanks to sacrifices and efforts of their ancestors, that the race persists at all--and that this has to be paid back to them by sacrifices and services」「the ancestor becomes at last necessarily transfigured into a god」）。§21 は同じ写しの pp.86–87 で本文を確認（「Der Thatbestand weicht davon in einer furchtbaren Weise ab」「bis endlich mit der Unlösbarkeit der Schuld auch die Unlösbarkeit der Busse」。Samuel の英訳〔[Project Gutenberg #52319](https://www.gutenberg.org/ebooks/52319)〕では「The actual facts differ terribly from this theory」「the very hope of an eventual redemption has to put itself once for all into the prison of pessimism」「the thought of its inexpiability」）／Nietzsche『The Joyful Wisdom』（Thomas Common 訳、Oscar Levy 編の英訳全集第 10 巻、1910。[Project Gutenberg #52881](https://www.gutenberg.org/ebooks/52881)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/8/8/52881/52881-0.txt) の写しで確認）の §343（第 5 書の頭。「The most important of more recent events—that "God is dead," that the belief in the Christian God has become unworthy of belief」「far too great, too remote, too much beyond most people's power of apprehension, for one to suppose that so much as the report of it could have reached them」「what must all collapse now that this belief had been undermined,—because so much was built upon it, so much rested on it, and had become one with it: for example, our entire European morality」）。神は死んだ、の語は §125 の狂人の段にも出る（「God is dead! God remains dead! And we have killed him!」）。§343 の後半も同じ写しで確認（「we philosophers and "free spirits" feel ourselves irradiated as by a new dawn」「perhaps never before did such an "open sea" exist」）。ドイツ語の原文は、第 5 書の入った新版『Die fröhliche Wissenschaft』（Leipzig: E. W. Fritzsch。年は Internet Archive の書誌で 1887。[Internet Archive の写し](https://archive.org/details/bub_gb_LNEuAAAAYAAJ)の OCR で読んだ）で照合した。§343 は pp.259–260（「was Alles, nachdem dieser Glaube untergraben ist, nunmehr einfallen muss, weil es auf ihm gebaut, an ihn gelehnt, in ihn hineingewachsen war: zum Beispiel unsre ganze europäische Moral」「vielleicht gab es noch niemals ein so „offnes Meer"」）、§125 は pp.153–154（「Gott ist todt! Gott bleibt todt! Und wir haben ihn getödtet!」）。英訳の「had become one with it」の原語は hineingewachsen〔中へ育ち込んでいた〕。カニンガム・ブランク・マートン・オスマニの書誌は、それぞれの章の出典。／新渡戸稲造『Bushido, the Soul of Japan』Author's Edition, Revised and Enlarged, 13th Edition, 1908（序は 1899 年。[Project Gutenberg の写し](https://www.gutenberg.org/ebooks/12096)で本文を確認。XVII「The Future of Bushido」の「whose days seem to be already numbered」「With us, the edict formally abolishing Feudalism in 1870 was the signal to toll the knell of Bushido.」「The edict, issued two years later, prohibiting the wearing of swords, rang out the old, … it rang in the new age of “sophisters, economists, and calculators.”」「The profit and loss philosophy of Utilitarians and Materialists finds favor among logic-choppers with half a soul.」）／バークの句は、Burke『Reflections on the Revolution in France』1790 の「That of sophisters, economists, and calculators has succeeded; and the glory of Europe is extinguished forever.」（『The Works of the Right Honourable Edmund Burke』Vol. 3 の [Project Gutenberg の写し](https://www.gutenberg.org/ebooks/15679)で本文を確認）。日本語は Claude の訳
+出典：Nietzsche『Zur Genealogie der Moral』第 2 版（1892）の第二論文 §20（書誌は、畳み「[段階ごとの受け取られ方と、返せないことの恥や罪](#負債という語は段階ごとにどう受け取られうるか)」の出典。Internet Archive の写しの pp.85–86 で本文を確認。「Das Schuldgefühl gegen die Gottheit hat mehrere Jahrtausende nicht aufgehört zu wachsen, und zwar immer fort im gleichen Verhältnisse, wie der Gottesbegriff und das Gottesgefühl auf Erden gewachsen und in die Höhe getragen worden ist」「Die Heraufkunft des christlichen Gottes, als des Maximal-Gottes, der bisher erreicht worden ist, hat deshalb auch das Maximum des Schuldgefühls auf Erden zur Erscheinung gebracht」「dass der vollkommne und endgültige Sieg des Atheismus, die Menschheit von diesem ganzen Gefühl, Schulden gegen ihren Anfang, ihre causa prima zu haben, lösen dürfte. Atheismus und eine Art zweiter Unschuld gehören zu einander」。Samuel の英訳は、同じ所の Jahrtausende を「several centuries」と訳している）。§19 は Samuel の英訳で本文を確認（「each living generation recognises a legal obligation towards the earlier generation, and particularly towards the earliest, which founded the family」「it is only thanks to sacrifices and efforts of their ancestors, that the race persists at all--and that this has to be paid back to them by sacrifices and services」「the ancestor becomes at last necessarily transfigured into a god」）。§21 は同じ写しの pp.86–87 で本文を確認（「Der Thatbestand weicht davon in einer furchtbaren Weise ab」「bis endlich mit der Unlösbarkeit der Schuld auch die Unlösbarkeit der Busse」。Samuel の英訳〔[Project Gutenberg #52319](https://www.gutenberg.org/ebooks/52319)〕では「The actual facts differ terribly from this theory」「the very hope of an eventual redemption has to put itself once for all into the prison of pessimism」「the thought of its inexpiability」）／Nietzsche『The Joyful Wisdom』（Thomas Common 訳、Oscar Levy 編の英訳全集第 10 巻、1910。[Project Gutenberg #52881](https://www.gutenberg.org/ebooks/52881)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/8/8/52881/52881-0.txt) の写しで確認）の §343（第 5 書の頭。「The most important of more recent events—that "God is dead," that the belief in the Christian God has become unworthy of belief」「far too great, too remote, too much beyond most people's power of apprehension, for one to suppose that so much as the report of it could have reached them」「what must all collapse now that this belief had been undermined,—because so much was built upon it, so much rested on it, and had become one with it: for example, our entire European morality」）。神は死んだ、の語は §125 の狂人の段にも出る（「God is dead! God remains dead! And we have killed him!」）。§343 の後半も同じ写しで確認（「we philosophers and "free spirits" feel ourselves irradiated as by a new dawn」「perhaps never before did such an "open sea" exist」）。ドイツ語の原文は、第 5 書の入った新版『Die fröhliche Wissenschaft』（Leipzig: E. W. Fritzsch。年は Internet Archive の書誌で 1887。[Internet Archive の写し](https://archive.org/details/bub_gb_LNEuAAAAYAAJ)の OCR で読んだ）で照合した。§343 は pp.259–260（「was Alles, nachdem dieser Glaube untergraben ist, nunmehr einfallen muss, weil es auf ihm gebaut, an ihn gelehnt, in ihn hineingewachsen war: zum Beispiel unsre ganze europäische Moral」「vielleicht gab es noch niemals ein so „offnes Meer"」）、§125 は pp.153–154（「Gott ist todt! Gott bleibt todt! Und wir haben ihn getödtet!」）。英訳の「had become one with it」の原語は hineingewachsen〔中へ育ち込んでいた〕。カニンガム・ブランク・マートン・オスマニの書誌は、それぞれの章の出典。／新渡戸稲造『Bushido, the Soul of Japan』Author's Edition, Revised and Enlarged, 13th Edition, 1908（序は 1899 年。[Project Gutenberg の写し](https://www.gutenberg.org/ebooks/12096)で本文を確認。XVII「The Future of Bushido」の「whose days seem to be already numbered」「With us, the edict formally abolishing Feudalism in 1870 was the signal to toll the knell of Bushido.」「The edict, issued two years later, prohibiting the wearing of swords, rang out the old, … it rang in the new age of “sophisters, economists, and calculators.”」「The profit and loss philosophy of Utilitarians and Materialists finds favor among logic-choppers with half a soul.」）／バークの句は、Burke『Reflections on the Revolution in France』1790 の「That of sophisters, economists, and calculators has succeeded; and the glory of Europe is extinguished forever.」（『The Works of the Right Honourable Edmund Burke』Vol. 3 の [Project Gutenberg の写し](https://www.gutenberg.org/ebooks/15679)で本文を確認）。日本語は Claude の訳
 
 </details>
 
@@ -841,6 +849,8 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 ## 心の成長には、どんな負債が残るのか
 
 <!--OPEN-->
+
+<a id="cd-part4"></a>第三部までは、世界の知識の負債を、何が負債か、なぜ負うか、どう清算されるか、の三つの問いで見てきました。第四部は、同じ三つの問いを、一人の人生の中で問い直します。知識の負債は、使っているものと、それを理解している量との差でした。ここで見るのは、暮らしが求めるものと、育ってきた心との差です。知識の差が、受け取る人の段階で違って受け取られることは、章「人は、なぜ負債を負うのか」の畳み（[理解が追いつかない差は、段階ごとに、どう受け取られうるのか](#cd-gap-stages)）で見ました。ここでは、心の段階そのものが移るときに、何が残るのかを見ます。
 
 <a id="cd-life"></a>人は、その時々の暮らしに合わせて生き方を覚えます。周りの期待に応えることで、居場所を得たり、仕事を任せてもらえたりします。生活が変わると、そのやり方を続けることに苦しさが生まれることがあります。
 
@@ -1078,6 +1088,17 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 
 </details>
 
+### <span class="toc-sec"></span>第四部の問いに、今どう答えられるのか
+
+<a id="cd-part4-answer"></a>知識の負債と同じ三つの問いに、今の答えを並べます。
+
+- 何が負債か：その時々の暮らしで早く居場所を得たことと引き換えに残る、身につけたやり方を組み直す手間。以前のやり方がそのまま残る形と、一つの科目に打ち込んで、別の科目を後に回した分が残る形がありそう
+- なぜ負うか：暮らしの求めに応えると、居場所や任される仕事が先に手に入るから。本人が選ばなくても、暮らしの求めが変わることで差が開くこともある
+- 誰が負担するか：育った力は本人と仕事の場の人たちが享受し、後回しにした時間は身近な人たちとのちの本人が負担する、とこのページは読む
+- どう清算されるか：原典には、触れ直して組み込み直す、安全を足場に少しずつ進む、締め出した自分を受け入れる、別の計画へ移る、前の段階の強みを選んで使う、と、いくつもの返し方が書かれている。どれが合うかは人それぞれかもしれない。知識の負債で見た、土台ごと替わる清算に当たるものが心の成長にもあるのかは、まだ問いのまま
+
+二つの負債を並べた答えは、次の結びに置きます。
+
 <!--PART:結び-->
 
 ## 負債は、何を見る一つの面なのか
@@ -1085,6 +1106,20 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 <!--OPEN-->
 
 <a id="cd-lens"></a>題の問いへの今の答えは、清算は AI で起きるかもしれず、返して終えるだけでなく、常識の土台ごと替わることもありうる、です。副題の問いには、人は先へ進みたいから負債を負い、負ったから恐れる、と pjdhiro は見ています。章ごとの今の答えと、それぞれが清算にどう効くかは、冒頭の[地図](#cd-map)の表で一覧できます。
+
+本文の問いは、世界の知識の負債（第一部〜第三部）と、心の成長に残る負債（第四部）の両方に向けてきました。同じ三つの問いに、二つを並べて答えます。
+
+<div class="tablefit ks-stack">
+
+| 問い | 世界の知識の負債 | 心の成長に残る負債 |
+|---|---|---|
+| 何が負債か | 使っているものと、それを理解している量との差（[第一部](#cd-part1)） | 暮らしが求めるものと、育ってきた心との差。身につけたやり方を組み直す手間（[第四部](#cd-part4-answer)） |
+| なぜ負うか | 先へ進みたいから負い、負ったから恐れる（pjdhiro。[第五章](#人はなぜ負債を負うのか)） | 暮らしの求めに応えると、居場所や任される仕事が先に手に入るから |
+| どう清算されるか | 返して終える・畳んで引き取らせるに加え、AI で常識の土台ごと替わることもありうる（[第三部](#cd-settle)） | 触れ直して組み込み直す・少しずつ進む・別の計画へ移るなど、いくつもの返し方が原典にある。どれが合うかは人それぞれかもしれない |
+
+</div>
+
+二つを並べると、どちらも、先に受け取ったものと、あとに残る手間の差として見えます。
 
 残った問いは、下の「残っている問い」に置きました。
 
@@ -1118,6 +1153,7 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 - キーガンの言う心の移り変わりは、40 歳ごろに起きるとも言われる変化（人生の後半への移り・厄年など）と重なるのか。厄年と重なるのかは、まだ原典で照らせていない。外から与えられた役割と、内側から湧く自分とがぶつかって、新しい自分が生まれる、という見立て（pjdhiro）は、原典でどこまで照らせるのか。
 - 人生のカリキュラムの一つの科目で先へ進み、ほかの科目の求めを後に回した差を、負債の語で名指した先人はいるのか。その差は、いつ、どんな形で返されてきたのか。
 - 理解しないまま超えたものは、いつ、どんな形で表に出るのか。
+- 知識の負債で見た、土台ごと替わる清算に当たるものは、心の成長にもあるのか。
 
 ### なぜ負い、どう清算されるのか
 

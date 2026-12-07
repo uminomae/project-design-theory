@@ -3299,6 +3299,83 @@
           "im-emo-1"
         ]
       }
+    },
+    {
+      "id": "comprehension-debt-gap-self-protective",
+      "word": "comprehension-debt-gap",
+      "stage": "self-protective",
+      "text": "分からないことを人に知られるのは、つけこまれる弱みを見せることとして感じられるのかもしれない。差は、隠しておくものに",
+      "basis": {
+        "items": [
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-gap-conformist",
+      "word": "comprehension-debt-gap",
+      "stage": "conformist",
+      "text": "分からない差は、上の人や皆のやり方に預けて、見ないでおけるものとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-def"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-gap-expert",
+      "word": "comprehension-debt-gap",
+      "stage": "expert",
+      "text": "分からないと認めること自体が、自分の確かさを失うことに触れ、差があっても言えないものになるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-main-4"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-gap-achiever",
+      "word": "comprehension-debt-gap",
+      "stage": "achiever",
+      "text": "差は、前へ進むために後へ回せる手間に見えるのかもしれない。同時に、統制を失う兆しとして、測って管理するものにも",
+      "basis": {
+        "items": [
+          "ach-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-gap-pluralist",
+      "word": "comprehension-debt-gap",
+      "stage": "pluralist",
+      "text": "自分の分かり方も一つの解釈と見て、差を、人によって分かり方が違うこととして受け取るのかもしれない",
+      "basis": {
+        "items": [
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-gap-strategist",
+      "word": "comprehension-debt-gap",
+      "stage": "strategist",
+      "text": "自分では見落とす差を、思いやってくれる人と批判してくれる人とのやりとりで見つける手がかりとして受け取るのかもしれない",
+      "basis": {
+        "items": [
+          "st-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-gap-construct-aware",
+      "word": "comprehension-debt-gap",
+      "stage": "construct-aware",
+      "text": "「分かった」という感じそのものも人が作ったものと見て、差は無くしきれないまま抱えるものとして受け取るのかもしれない",
+      "basis": {
+        "items": [
+          "tm-ca"
+        ]
+      }
     }
   ],
   "tables": {
@@ -4251,6 +4328,53 @@
         {
           "stage": "construct-aware",
           "reading": "comprehension-debt-construct-aware",
+          "label": "構成への気づき"
+        }
+      ]
+    },
+    {
+      "id": "comprehension-debt-gap",
+      "page": "comprehension-debt",
+      "lang": "ja",
+      "summary": false,
+      "term": "理解負債",
+      "title": "理解が追いつかない差の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "差の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた、人との関わり方・おそれ・対処の記述を短く並べたものです。推測の列は、同じ行の根拠から、使っているものを理解しきれていない差が、どう受け取られそうかを推した Claude の推測です。上の「負債」の表と同じ原典の、別の記述を根拠にしています。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "comprehension-debt-gap-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "comprehension-debt-gap-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "comprehension-debt-gap-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "comprehension-debt-gap-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "comprehension-debt-gap-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "comprehension-debt-gap-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "comprehension-debt-gap-construct-aware",
           "label": "構成への気づき"
         }
       ]
