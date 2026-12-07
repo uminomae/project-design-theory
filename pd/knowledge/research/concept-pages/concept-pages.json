@@ -167,7 +167,7 @@
       "figure_now": "no",
       "auto": {"gist": "no", "caution": "no", "question": "no", "answer": "no", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "no", "used-where": "yes", "reading-order": "no", "how-made": "no", "sources": "no", "aside": "no"},
       "override": {
-        "gist": {"value": "no", "note": "stance 1-4 の案内のページの行（定義までの前置き〔ざっくりいうと・概要〕を置かない・2026-12-05）と、様式の標準が食い違う。穴を埋める前に pjdhiro に確かめる"},
+        "gist": {"value": "no", "note": "概念ページの様式に合わせて置くと決めた（2026-12-07・stance 1-4 の案内のページの行の例外）。まだ無いので穴"},
         "definition": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
       }
