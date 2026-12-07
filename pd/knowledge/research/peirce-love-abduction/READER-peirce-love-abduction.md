@@ -58,7 +58,7 @@ Claude の読みでは、パースの創造的な愛は、力んでも育たな�
 
 <details><summary>出典</summary>
 
-出典：Peirce (1893) "Evolutionary Love", *The Monist* 3(2):176–200（[The Monist の原誌（Internet Archive）](https://archive.org/details/sim_monist_1893-01_3_2)）。頁は、再録の [Cohen 編『Chance, Love, and Logic』（1923・パブリックドメイン。トロント大学の本の走査、Internet Archive）](https://archive.org/details/chanceloveandlog00peiruoft)の頁で、pp.267–300 を本文で照合済。訳は Claude。同じ論文を、[Love とは、どう言われてきたか](love-history.html#lh-peirce)は The Monist の頁で引いています。全文の日本語訳を原文と並べたページは「[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)」です（訳は Claude によるもので、人の校閲はまだです）。
+出典：Peirce (1893) "Evolutionary Love", *The Monist* 3(2):176–200（原誌は [Internet Archive の写し](https://archive.org/details/sim_monist_1893-01_3_2)）。頁は、[Cohen 編『Chance, Love, and Logic』（1923）の再録](https://archive.org/details/chanceloveandlog00peiruoft)の頁で、pp.267–300 を本文で照合済（パブリックドメイン。トロント大学の本の走査）。訳は Claude。同じ論文を、[Love とは、どう言われてきたか](love-history.html#lh-peirce)は The Monist の頁で引いています。全文の日本語訳を原文と並べたページは「[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)」です（訳は Claude によるもので、人の校閲はまだです）。
 
 </details>
 
