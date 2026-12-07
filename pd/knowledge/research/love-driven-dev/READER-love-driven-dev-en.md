@@ -26,7 +26,7 @@ Looking back, it seems as though something had begun to move before the vision w
 
 <a id="ldd-question-why"></a><strong>pjdhiro's question (translated by Claude):</strong>Why do we try to become something different from what we were?
 
-With this "try to become", pjdhiro wants to say, without separating them, both the passive sense of becoming without meaning to and the active sense of seeming to try to become. A trial figure that places the difference between passive and active, and becoming drawn in without meaning to (Falling), on one circle is in "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle.html)" (in Japanese). The first half of this reader (Parts 1 to 5) looks at the first question, and the second half (Part 6) at the second. Part 7 bundles the two together and looks at what what I want to call Love-Driven Development is.
+With this "try to become", pjdhiro wants to say, without separating them, both the passive sense of becoming without meaning to and the active sense of seeming to try to become. A trial figure that places the difference between passive and active, and becoming drawn in without meaning to (Falling), on one circle is in "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle.html)" (in Japanese). The first half of this reader (Parts 1 to 6) looks at the first question, and the second half (Part 7) at the second. Part 8 bundles the two together and looks at what what I want to call Love-Driven Development is.
 
 <details><summary>More — what starts moving before a vision is put into words</summary>
 
@@ -167,7 +167,7 @@ On this page, Love is not limited to romantic love, and for now it is placed in 
 
 Something begins to be born while there is not yet a vision put into words or a shared intention. Within one person, in a group of people, and in the flow of society, such movements happen before a vision is put into words.
 
-In Part 5, the chapter "[What aspects does what I want to call Love have?](#ldd-love-faces)" looks at these two aspects alongside other aspects.
+In Part 6, the chapter "[What aspects does what I want to call Love have?](#ldd-love-faces)" looks at these two aspects alongside other aspects.
 
 </details>
 
@@ -257,7 +257,7 @@ Who called what Love, and when, is gathered in detail, from the full text of the
 
 <details><summary>More — words, ways of writing, objects, good and bad, dictionaries</summary>
 
-What is lined up here is what people other than pjdhiro wrote as Love, and what was looked into as related to Love. What pjdhiro wants to call Love is seen from the Part 5 chapter "[What I want to call Love](#ldd-love)" on.
+What is lined up here is what people other than pjdhiro wrote as Love, and what was looked into as related to Love. What pjdhiro wants to call Love is seen from the Part 6 chapter "[What I want to call Love](#ldd-love)" on.
 
 **It was not one word.** The words that have been translated as Japanese *ai* or English love are different words in the sources. In early Buddhism, craving (taṇhā), held to be the cause of suffering, and loving-kindness (mettā), held to be a mind to be cultivated, are different words. In Greek, eros is used by Plato, friendship (philia) by Aristotle and agape by the New Testament: different sources. The *Mencius* distinguishes three words, *ai*, *ren* and *qin*, by whom they are directed at.
 
@@ -296,19 +296,15 @@ What I want to call Love cannot be seen with the eyes. Part 2 looks at the invis
 
 <!--PART:Part 2|Seeing the invisible driving source through similar shapes-->
 
-<!--LENS:About this part|-->
+<!--PARTLEAD-->
 
 Among what was lined up in the chapter at the end of Part 1, "[What has the word Love pointed to?](#ldd-love-history)", there were writings that put Love not only as a human feeling but as a principle or force that moves the world: the working that gathers the four roots into one (Empedocles), and the love that moves the sun and the other stars (Dante). Love has also been written as if it worked even on the universe and on matter.
 
 On the other hand, if we group under creation the coming into being of things, and their becoming different from what they were, similar structures are reported both in the domains of matter and in the domains of mind and society. The shape of creation may be similar whether or not a thing is material. If so, might the structure and process by which what I want to call Love comes into being have the same shape too? This question lies beneath Part 2.
 
-From these two, Part 2 thinks about Love from the side of matter. Physics may feel like the thing farthest from Love. Even so, to see the invisible driving source, it first borrows things similar in shape. There are three chapters.
+From these two, Part 2 thinks about Love from the side of matter. Physics may feel like the thing farthest from Love. Even so, to see the invisible driving source, it first borrows things similar in shape.
 
-- "[What shape does creation take?](#what-shape-does-creation-take)": the structure of how things come into being (field → wave → edge → vortex → bundle). It is the basic shape for seeing the shape in which Love comes into being.
-- "[What comes into view when Love is laid over gravity?](#what-comes-into-view-when-love-is-laid-over-gravity)": that a force that draws things can also be written as a distortion of a field. It is for setting side by side Love's two faces: the force one feels drawn by, and the character of a field.
-- "[How far does it resemble physics in structure?](#how-far-does-it-resemble-physics-in-structure)": it gathers the borrowed shapes of physics, and looks at how far they resemble it and where they stop resembling it.
-
-<!--/LENS-->
+<!--/PARTLEAD-->
 
 ## What shape does creation take?
 
@@ -316,9 +312,13 @@ From these two, Part 2 thinks about Love from the side of matter. Physics may fe
 
 pjdhiro says of the outcomes of design and envisioning, "It seems as if I am trying to make it, yet it is born as if the field were swirling into a vortex" (translated by Claude). Looking only at what has been completed, the movement around it that gave birth to it cannot be seen. Then, through what kind of flow do things come into being? One of the explorations, "What Is Creation", writes about that flow. This reader uses it, into the second half of this page, as a basis for seeing the shape of creation.
 
+### <span class="toc-sec"></span>Creation proceeds through field, wave, edge, vortex and bundle
+
 "What Is Creation" holds that creation proceeds field → wave → edge → vortex → bundle. Summed up briefly, its top page's explanation of the five stages is this: the field is a stable, sea-like state before waves rise. The wave is the situation changing, and differences splitting and facing each other. The edge is the border where heterogeneous things meet and collide. The vortex is gathering as if one, while the two can still be told apart. The bundle is a gathering that remains as a new form, and it becomes the next field again. It also writes that this definition is provisional, and will be reinforced by building in features found in the research.
 
 pjdhiro also rephrases the five stages with an image of the sea. In the sequence sea → wave → trough between waves → vortex → ocean current, the field is the sea, the wave is the wave, the edge is the trough between waves, the vortex is the vortex, and the bundle is the ocean current (the "sea analogy" column of the [table of the five stages](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html) in "What Is Creation", in Japanese).
+
+### <span class="toc-sec"></span>Similar shapes are reported in many domains
 
 Shapes similar to this have been reported in [30 academic domains](https://uminomae.github.io/project-design-theory/cs/?modal=domains) (in Japanese).
 
@@ -371,6 +371,8 @@ Under art, myth is also included: the story in the first volume of the *Kojiki* 
 </details>
 
 </details>
+
+### <span class="toc-sec"></span>Where is the driving source?
 
 Yet what "What Is Creation" asks about is the structure and process of how things come into being. What produces the waves until something swirls into a vortex — that is, the driving source — is not asked there.
 
@@ -651,18 +653,13 @@ Part 3 looks at the inside of the person: how people receive the world and how t
 
 <!--PART:Part 3|How do people interpret the world?-->
 
-<!--LENS:About this part|-->
+<!--PARTLEAD-->
 
 Part 2 looked at the invisible driving source through similar shapes outside. Yet the driving source is also something felt inside the person. What is more, people sometimes mistake what they are driven by.
 
-So Part 3 looks at the inside of the person: what people receive from the world, where it wells up, and where it spills out of words and numbers. What it borrows are the words of research on the body, the brain and cognition. There are four chapters.
+So Part 3 looks at the inside of the person: what people receive from the world, where it wells up, and where it spills out of words and numbers. What it borrows are the words of research on the body, the brain and cognition.
 
-- "[People cut out the world with signals of survival and trust](#people-cut-out-the-world-with-signals-of-survival-and-trust)": that the signals people pick up from the world as important have two directions, whether they can stay alive (survival) and whether they can stay connected (trust). It is the groundwork for how people receive trust, which Part 4 looks at alongside Love.
-- "[Signals well up from inside the body](#signals-well-up-from-inside-the-body)": that those signals arrive from inside the body before they become words. It is for seeing why the driving source is hard to find on words and numbers.
-- "[When signals and thoughts part, one feels a lack](#when-signals-and-thoughts-part-one-feels-a-lack)": the feeling of lack when thoughts and the body's signals part. It is about how people sense something that is 0 when measured and yet is at work.
-- "[Value is born in the consciousness of the one who receives](#value-is-born-in-the-consciousness-of-the-one-who-receives)": that value is born in the consciousness of the one who receives. It applies the shape of creation from Part 2 to the receiving side, and goes as far as the possibility that value and Love are similar in structure.
-
-<!--/LENS-->
+<!--/PARTLEAD-->
 
 ## People cut out the world with signals of survival and trust
 
@@ -894,20 +891,20 @@ The five stages do not necessarily proceed in order in one pass. They run at the
 
 Part 3 looked at how people interpret the world. So far, we have posed the question, seen the driving source as what I want to call Love, and looked for clues to it in similar shapes and in how people receive the world.
 
-In Part 4, before going on to what I want to call Love, two questions are answered: what is trust, and what is reassurance. pjdhiro sees trust and reassurance as also involved in the definition of Love. The part sets out premises of the mind, looks at the differences from similar things from several viewpoints of psychological theory, lines up outlines, and looks at them again through stages and personality.
+In Parts 4 and 5, before going on to what I want to call Love, two questions are answered: what is trust, and what is reassurance. pjdhiro sees trust and reassurance as also involved in the definition of Love. Part 4 sets out premises of the mind; Part 5 looks at the differences from similar things from several viewpoints of psychological theory, lines up outlines, and looks at them again through stages and personality.
 
 <!--/TURN-->
 
 
-<!--PART:Part 4|How does the mind feel trust and reassurance?-->
+<!--PART:Part 4|The human mind is not made the way one thinks it is-->
 
-<!--LENS:About this part|-->
+<!--PARTLEAD-->
 
 In the chapter at the end of Part 1, "[What has the word Love pointed to?](#ldd-love-history)", what has been called Love was lined up. Looking at it, pjdhiro sees it this way.
 
 <a id="ldd-part4-premise"></a><strong>pjdhiro's view (translated by Claude):</strong>I think the feeling called Love resembles feelings like trust and reassurance.
 
-On the side of research, too, Love has been written about overlapping with what are called trust and reassurance, sometimes mixed into a single word. In the classification of emotions, something close to trust is placed right next to love; in attachment research, the bond that has been called love is written in the word attachment, and attachment to a mate is said to come, in humans, with calm and security. Whether they look overlapping because they are similar, or because they are received mixed together, is not yet known. In this part, the side of trust and reassurance is divided finely and looked at from the viewpoints of psychology.
+On the side of research, too, Love has been written about overlapping with what are called trust and reassurance, sometimes mixed into a single word. In the classification of emotions, something close to trust is placed right next to love; in attachment research, the bond that has been called love is written in the word attachment, and attachment to a mate is said to come, in humans, with calm and security. Whether they look overlapping because they are similar, or because they are received mixed together, is not yet known. In Parts 4 and 5, the side of trust and reassurance is divided finely and looked at from the viewpoints of psychology.
 
 <details><summary>More — research that has written about Love overlapping with trust and reassurance</summary>
 
@@ -917,13 +914,13 @@ Each can be read as an example of what is called trust or reassurance entering i
 
 </details>
 
-If they look overlapping, can a person, inside themselves, tell trust apart from feelings similar to it? Holding this question, this part looks at trust and reassurance through their differences from similar things. The similar things are grouped under four viewpoints of psychological theory (self-actualization, psychological defense mechanisms, theories of the mother–child relationship, and the classification of emotions), so this part can also be read as a guide to theories of psychology. Last, the outlines that appear are lined up and looked at again through stages and personality.
+If they look overlapping, can a person, inside themselves, tell trust apart from feelings similar to it? Holding this question, Parts 4 and 5 look at trust and reassurance through their differences from similar things.
 
 Before comparing, five premises of the mind are set out. Each is used in the comparisons that follow. The first two chapters (the unconscious, and the sources of the feelings of trust and love) show that some of the feeling of trust or love comes from patterns the person is not conscious of. This is one reason it is hard to tell one's own feelings apart oneself. The third chapter (defense) shows that the mind has movements that protect it from anxiety and pain, and that the person cannot see these movements. It is used when acceptance, anxiety, faith and idealization are compared with trust. The fourth chapter (the situations in which defense loosens) looks at the side that eases the guard, such as empathy and being held. It is used when reassurance, dependence and attachment are compared. The fifth chapter (the stages of development) shows that what looks like a threat changes as a person grows. What makes a person feel reassured, and how far similar feelings can be told apart, also look different by stage.
 
 The five chapters of premises set out an overview of the theories, each one entered through an example. Readers who know the theories of psychology can go on to the chapter "[Why are feelings similar to trust hard to tell apart?](#ldd-discern)". Readers who do not can follow the "Sources" at the end of each chapter to the original sources and, where one exists, to a Japanese translation.
 
-<!--/LENS-->
+<!--/PARTLEAD-->
 
 ## What is the unconscious?
 
@@ -1209,6 +1206,22 @@ Sources: [Barrett, Gross, Christensen & Benvenuto (2001)](https://doi.org/10.108
 To read the originals: Barrett and colleagues' paper can be read in full, as journal pages, in the Wayback Machine capture.
 
 </details>
+
+<!--TURN-->
+
+Part 4 looked at how the mind has sources the person cannot see and movements that protect it, and how hard it is to tell feelings similar to trust apart from within.
+
+Part 5 looks at what is hard to tell apart from within by lining up where it can be told apart from outside.
+
+<!--/TURN-->
+
+<!--PART:Part 5|How does the mind feel trust and reassurance?-->
+
+<!--PARTLEAD-->
+
+Holding the question posed in Part 4, this part looks at trust and reassurance through their differences from similar things. The similar things are grouped under four viewpoints of psychological theory (self-actualization, psychological defense mechanisms, theories of the mother–child relationship, and the classification of emotions), so this part can also be read as a guide to theories of psychology. Last, the outlines that appear are lined up and looked at again through stages and personality.
+
+<!--/PARTLEAD-->
 
 <!--LENS:Viewpoint 1|Expectation and acceptance, seen from the viewpoint of self-actualization-->
 
@@ -1650,13 +1663,13 @@ Sources: Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Developm
 
 <!--TURN-->
 
-Part 4 looked at what trust is and what reassurance is through the premises of the mind and differences from similar things, and lined them up as outlines rather than a single definition. It also looked again through the lenses of stages and personality. The four parts so far were preparation for answering the first question.
+Parts 4 and 5 looked at what trust is and what reassurance is through the premises of the mind and differences from similar things, and lined them up as outlines rather than a single definition. They also looked again through the lenses of stages and personality. The five parts so far were preparation for answering the first question.
 
-Part 5 looks at what this reader wants to call Love, and answers the first question, "What drives us to do projects?"
+Part 6 looks at what this reader wants to call Love, and answers the first question, "What drives us to do projects?"
 
 <!--/TURN-->
 
-<!--PART:Part 5|What is Love?-->
+<!--PART:Part 6|What is Love?-->
 
 ## What I want to call Love
 
@@ -1716,7 +1729,7 @@ pjdhiro writes of not being able to see beyond it as stability, not anxiety.
 
 <a id="ldd-love-unseen"></a><strong>pjdhiro's experience (translated by Claude):</strong>Boundlessness cannot be seen beyond. And yet it is not instability but a sense of stability.
 
-When one cannot see ahead, people may feel anxiety. What anxiety is was seen in the chapter "[What is anxiety?](#ldd-uncertain)" in Part 4.
+When one cannot see ahead, people may feel anxiety. What anxiety is was seen in the chapter "[What is anxiety?](#ldd-uncertain)" in Part 5.
 
 That is, apart from the reassurance gained by confirming, there is a reassurance of being connected without confirming. This page calls it "the stability of being connected without confirming". It is one person's report of introspection, and is placed not as evidence but as one aspect of what I want to call Love.
 
@@ -1992,14 +2005,14 @@ A reading of the same chapter from the side of what drives creation is in the Wh
 
 <!--TURN-->
 
-Part 5 looked at the word Love and answered the first question. This is the end of the first half of the reader, whose theme was the driving source.
+Part 6 looked at the word Love and answered the first question. This is the end of the first half of the reader, whose theme was the driving source.
 
 From here is the second half, whose theme is development. Of the title Love-Driven Development, the first half looked at Love and driven. The second half looks at what the word development points to, and heads toward the second question of the opening.
 
 <!--/TURN-->
 
 
-<!--PART:Part 6|What is happening inside what is called development?-->
+<!--PART:Part 7|What is happening inside what is called development?-->
 
 ## What does development point to?
 
@@ -2008,6 +2021,8 @@ From here is the second half, whose theme is development. Of the title Love-Driv
 <a id="ldd-development-why"></a>The second question set out at the opening was "Why do we try to become something different from what we were?" Before turning to this question, we look at what the word development points to. pjdhiro questions the commonplace of moving things along as planned like this.
 
 <a id="ldd-development"></a><strong>pjdhiro's question (translated by Claude):</strong>For example, is the work of business development really something that can be intended, controlled and done consciously?
+
+### <span class="toc-sec"></span>Development includes what grows without being intended
 
 Seen from the side of research, all three of intention, control and consciousness seem less certain than the words suggest. In the title "Love-Driven Development", the driving source is what I want to call Love, and development is what proceeds driven by it. As seen in the first half, people are inside that field and move without being able to fully intend or fully control. So this page includes in development both what is moved along intentionally and what grows and changes without intention.
 
@@ -2056,6 +2071,8 @@ Sources: [*Seisenban Nihon kokugo daijiten*, "開発 (kaihatsu)"](https://kotoba
 </details>
 
 </details>
+
+### <span class="toc-sec"></span>How broad is development as this page uses it?
 
 <a id="ldd-development-scope"></a>The breadth of development as this page uses it is laid out in six: who, what, when, where, why and how.
 
@@ -2138,6 +2155,8 @@ Sources: Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivas
 
 </details>
 
+### <span class="toc-sec"></span>How does development relate to projects and creation?
+
 <a id="ldd-development-relation"></a>Then how does development relate to projects and creation?
 
 On this page, the three can be read as names that touch one event from different sides. In the first question, projects are asked about alongside living, and include not only business but life and family. Creation is the shape in which things come into being, proceeding field → wave → edge → vortex → bundle. Development is that shape proceeding, driven by the driving source. Each name is right, and none is the whole, so this page does not fix the relation among the three as one.
@@ -2168,6 +2187,8 @@ Sources: (in Japanese) *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*
 </details>
 
 </details>
+
+### <span class="toc-sec"></span>Is Love-Driven Development the name of a method?
 
 <a id="ldd-development-name"></a>A name of the form "X-driven development" is usually the name of a development method, such as test-driven development. Then is Love-Driven Development also the name of a way of doing things?
 
@@ -2237,7 +2258,7 @@ Then how should the words used within development be checked?
 
 <a id="ldd-screen"></a>In pjdhiro's view, vision, the words of the mind, and value are all names given to vortices born from the field, and vortices cannot be cut off from the field. It can be read that misunderstanding arises where they are cut off and handled like parts inside people or products. The same name may also reach people as different things depending on the developmental stage of the person receiving it ("[The same word is received differently at different stages](developmental-stages.html#同じ言葉が段階で違って受け取られる)" (in Japanese)). So in this part, we check the words used within development before applying theories or instructions. pjdhiro sees Love-Driven Development as something that arranges the words and numbers received before thinking and deciding (the input), a sieve that asks whether one is treating vortices as vortices. In this sieve, one first checks whether words such as value, trust, vision and creation are being treated as single things cut off from the field and the waves.
 
-The three chapters that follow look at this in turn: when checking the words one has received (Where are the words of business misunderstood?), when giving something form (Where does design come in?), and what changes when one checks and how far it works (What changes when the input is arranged?). The first chapter deals with words used in business and management settings, so it limits the discussion to business. The other two take examples from business, but the discussion is not limited to business. What this view is good for and in what situations it is useful are looked at together in the Part 7 chapter "[What is this view good for, and in what situations is it useful?](#ldd-use)".
+The three chapters that follow look at this in turn: when checking the words one has received (Where are the words of business misunderstood?), when giving something form (Where does design come in?), and what changes when one checks and how far it works (What changes when the input is arranged?). The first chapter deals with words used in business and management settings, so it limits the discussion to business. The other two take examples from business, but the discussion is not limited to business. What this view is good for and in what situations it is useful are looked at together in the Part 8 chapter "[What is this view good for, and in what situations is it useful?](#ldd-use)".
 
 
 ## Where are the words of business misunderstood?
@@ -2246,7 +2267,7 @@ The three chapters that follow look at this in turn: when checking the words one
 
 The use of checking the words one has received is looked at with three words often used in business settings: vision, the words of the mind, and value creation.
 
-### Vision
+### <span class="toc-sec"></span>Vision
 
 Where does vision come from?
 
@@ -2307,7 +2328,7 @@ Sources: The study of the task given to entrepreneurs and MBA students: [Dew, Re
 
 </details>
 
-### The words of the mind
+### <span class="toc-sec"></span>The words of the mind
 
 Then where else, besides vision, can this view be used?
 
@@ -2319,7 +2340,7 @@ Words about the mind, such as psychological safety, GRIT, intrinsic motivation a
 
 <details><summary>More — word by word (definition, common misunderstandings, interpretation from the viewpoint of Love-Driven Development, conditions under which it works)</summary>
 
-##### Psychological safety
+#### Psychological safety
 
 <div class="tablefit cols-2">
 
@@ -2339,7 +2360,7 @@ The reassurance Schein wrote of was a condition for being able to receive discon
 
 To read the theory of psychological safety, you can go from [What Is Psychological Safety](psychological-safety-en.html) to the papers of Edmondson and Schein.
 
-##### GRIT
+#### GRIT
 
 <div class="tablefit cols-2">
 
@@ -2385,7 +2406,7 @@ Sources: (in Japanese) *Seisenban Nihon kokugo daijiten*, ["わび【侘・詫�
 
 <a id="ldd-resilience"></a>
 
-##### Resilience
+#### Resilience
 
 <div class="tablefit cols-2">
 
@@ -2401,7 +2422,7 @@ Sources: (in Japanese) *Seisenban Nihon kokugo daijiten*, ["わび【侘・詫�
 
 <a id="ldd-intrinsic"></a>
 
-##### Intrinsic motivation
+#### Intrinsic motivation
 
 <div class="tablefit cols-2">
 
@@ -2443,7 +2464,7 @@ To read the theory of intrinsic motivation, you can go from [What is intrinsic m
 
 <a id="ldd-negative-capability"></a>
 
-##### Negative capability
+#### Negative capability
 
 The letter of Keats, who named this word, can be read in "[What is negative capability?](negative-capability.html)" (in Japanese).
 
@@ -2458,7 +2479,7 @@ The letter of Keats, who named this word, can be read in "[What is negative capa
 </div>
 
 <a id="ldd-conflict"></a>
-##### Conflict
+#### Conflict
 
 <div class="tablefit cols-2">
 
@@ -2486,7 +2507,7 @@ All three look like two things in opposition. What differs is where, and what co
 
 </details>
 
-##### Entrepreneurship
+#### Entrepreneurship
 
 <div class="tablefit cols-2">
 
@@ -2516,7 +2537,7 @@ Sources: Google's study of teams: Julia Rozovsky "The five keys to a successful 
 
 </details>
 
-### Value creation
+### <span class="toc-sec"></span>Value creation
 
 The saying that business is value creation is everywhere, in management studies and in business practice. Then where is that value born, and who does that "creation"?
 
@@ -2652,6 +2673,8 @@ Arranging the input also has this shape. When one asks of the words and numbers 
 
 pjdhiro sees the effects of arranging the input as, at a light estimate, of two kinds: analysis becoming sharper, and biases decreasing. pjdhiro also names others, such as understanding the conditions of application, being able to give consideration to qualitative matters, and becoming stronger against change. As viewpoints and dimensions increase, what was seen as a single row of numbers comes to be seen as a plane, and the error of treating named vortices as things cut off from the field becomes less likely. One can see how far theories and common sense work, and becomes less likely to miss what does not show up in numbers, what happens outside the plan, and what may happen from now on. However, knowing Love-Driven Development does not promise success. Its advantage may lie in not lowering the probability of success. How it works also changes with the cognitive level and personality of the person using it.
 
+### <span class="toc-sec"></span>Analysis becomes sharper, and biases decrease
+
 <details><summary>More — (1) analysis becomes sharper (looking on two axes, using several ways of seeing)</summary>
 
 <a id="ldd-use-1"></a>As viewpoints and dimensions increase, what was seen as a single row of numbers comes to be seen as a plane. pjdhiro sees understanding and expressive power changing as much as a number line becoming a plane. On this page, [the two signals of survival and trust](#ldd-signals), and [the imaginary axis](#ldd-kesson), one more axis standing at right angles, correspond to those added axes.
@@ -2695,6 +2718,8 @@ Sources: Whitehead (1925) *[Science and the Modern World](https://www.gutenberg.
 </details>
 
 </details>
+
+### <span class="toc-sec"></span>What else changes?
 
 <details><summary>More — others: understanding the conditions of application</summary>
 
@@ -2763,6 +2788,8 @@ Sources: Jobs (2005) "[You've got to find what you love](https://news.stanford.e
 </details>
 
 </details>
+
+### <span class="toc-sec"></span>How it works depends on the user and their position
 
 <details><summary>More — the range in which it works, and fit</summary>
 
@@ -2929,13 +2956,13 @@ Claude reads the two experiences as follows. Both happen where the division betw
 
 <!--TURN-->
 
-Part 6 looked at what is happening inside what is called development. That is the second half of the reader.
+Part 7 looked at what is happening inside what is called development. That is the second half of the reader.
 
-Part 7 brings the first and second halves together and looks at what Love-Driven Development, as I want to call it, is. First, through a summary and an arrangement, it sets out a definition. Next, it adds to this from the viewpoints of education, computer science, philosophy, Zen and mathematics. Finally, supposing the reasoning is understood, it looks at what to do now, as practice: the situations in which to use this view, how to train the skill, and how to practice. Practice is also where the second question of the opening, "Why do we try to become something different from what we were?", is approached from the side of developing oneself.
+Part 8 brings the first and second halves together and looks at what Love-Driven Development, as I want to call it, is. First, through a summary and an arrangement, it sets out a definition. Next, it adds to this from the viewpoints of education, computer science, philosophy, Zen and mathematics. Finally, supposing the reasoning is understood, it looks at what to do now, as practice: the situations in which to use this view, how to train the skill, and how to practice. Practice is also where the second question of the opening, "Why do we try to become something different from what we were?", is approached from the side of developing oneself.
 
 <!--/TURN-->
 
-<!--PART:Part 7|What I want to call Love-Driven Development-->
+<!--PART:Part 8|What I want to call Love-Driven Development-->
 
 ## What I want to call Love-Driven Development
 
@@ -2960,6 +2987,8 @@ The view of this reader also has a shape close to growth rings. A vortex visible
 🚧 Under construction: a definition that bundles the two answers together will be written.
 
 ## Seen from education
+
+<!--OPEN-->
 
 <a id="ldd-education"></a>Seen from the viewpoint of education, how does the view of this reader look?
 
@@ -3162,6 +3191,8 @@ Sources: W. Zuill (2014) "Mob Programming – A Whole Team Approach" (an experie
 
 ## Seen from philosophy
 
+<!--OPEN-->
+
 <a id="ldd-philosophy"></a><a id="ldd-existentialism"></a>How does this reader's way of seeing look when seen from the viewpoint of philosophy?
 
 The Japanese word for philosophy, *tetsugaku*, was made to translate the English word philosophy, which goes back to the Greek *philosophia*, the love of wisdom. Dictionaries explain it as the study that seeks the fundamental principles of the world and of human life.
@@ -3170,7 +3201,7 @@ Hearing that it seeks fundamental principles, one may think of it as a study tha
 
 Philosophy, too, has currents that do not cut knowing off from action, and currents that do not first divide the knowing self from the known thing. This chapter lines up this reader's way of seeing with four currents of philosophy: pragmatism, pure experience, existentialism and the Eastern classics. It lines up, in the words of the original texts, where they look close and where they look different. At the end of the chapter there is a guide for reading further in the original texts.
 
-### Checking happens within practice
+### <span class="toc-sec"></span>Checking happens within practice
 
 <a id="ldd-pragmatism"></a>This reader has cited many theories, from physics, psychology, management studies and elsewhere. What are those references for? pjdhiro says this.
 
@@ -3202,7 +3233,7 @@ Sources: William James, *Pragmatism: A New Name for Some Old Ways of Thinking*, 
 
 </details>
 
-### Subject and object divide afterwards
+### <span class="toc-sec"></span>Subject and object divide afterwards
 
 <a id="ldd-pure-experience"></a>With the analogies of water and waves, and of waves and vortices, this reader has seen that what we divide and name is not apart. In philosophy, there were people who thought about a similar place with the words "pure experience". While thinking about this chapter, pjdhiro posed this question about two of them.
 
@@ -3264,7 +3295,7 @@ Sources: Watsuji Tetsurō, *Fūdo* [Climate and Culture] (Iwanami Shoten, 1935) 
 
 </details>
 
-### Existentialism
+### <span class="toc-sec"></span>Existentialism
 
 On existentialism too, pjdhiro sees that this theory has that viewpoint.
 
@@ -3296,7 +3327,7 @@ Sources: Søren Kierkegaard, *Begrebet Angest* (The Concept of Anxiety), 1844. C
 
 </details>
 
-### In the Eastern classics
+### <span class="toc-sec"></span>In the Eastern classics
 
 <a id="ldd-east-classics"></a>Taking pragmatism as knowing within action, pjdhiro has also turned his eyes to the Eastern classics.
 
@@ -3377,6 +3408,8 @@ Of the original texts checked in this chapter, those with copies that can be rea
 
 ## Seen from Zen
 
+<!--OPEN-->
+
 <a id="ldd-zen"></a>How does this reader's way of seeing look when seen from the viewpoint of Zen?
 
 Zen gives the impression of a practice of sitting quietly and emptying the mind. *The Ten Oxherding Pictures* by Kuoan, a Zen monk of the Song dynasty, depicts practice as ten scenes of searching for an ox and bringing it home. The preface to the first scene, setting out to search for the ox, begins: it has never been lost, so why search for it? The person who set out to search brings the ox home, and before long neither the ox nor the self can be seen. The path does not end there. In the ninth scene, one returns to the origin, and things are seen as they are: the water is of itself boundless, the flowers are of themselves red. In the tenth scene, one enters the town, lined with wine shops and fish stalls, carrying a gourd, and guides the people met there to become buddhas. It is a path that does not end at the point of emptying the mind, but goes on to returning to oneself as one is, and engaging with people in the reality of life in the town. This reader reads it as a path not of attaining an ideal self somewhere far away, but of realizing oneself as one is in life with others.
@@ -3405,6 +3438,8 @@ Sources: Kuoan, *Shiniu tu song* [Verses on the Ten Oxherding Pictures] (with th
 </details>
 
 ## Seen from mathematics
+
+<!--OPEN-->
 
 <a id="ldd-math"></a>Seen from the viewpoint of mathematics, how does the view of this reader look? Where, in the first place, was the shape that remains after something is repeated? If one goes back one step from the shape that remained, is the way it came decided as one? And is the driving source in the depths of what remained, turning without diverging? pjdhiro sees that these questions need the square root (root) of mathematics, which writes down the single step of going back one step. This chapter thinks about these three questions with the mathematics of repeating the same formula.
 
@@ -3480,7 +3515,7 @@ pjdhiro says that readers who have heard this far will probably ask the followin
 
 In work and in society, many ways of doing things come up in conversation: reproducibility, best practices, formulas for success, business plans. Hearing such words, one comes to think that a useful way of thinking is the shape of a way of doing things that worked, and that if one copies that shape, it will work the same way elsewhere. The physicist Feynman, in a talk given at the 1974 commencement of the California Institute of Technology, told of people on islands in the South Seas, called the cargo cult. As Feynman tells it, during the war airplanes landed on the islands and brought a great deal of goods. Wanting the same thing to happen again, the people built something like a runway, lit fires along its sides, made a man sit in a wooden hut, fitted him with wooden headphones and bamboo antennas, and waited for the airplanes. The form was perfect, yet no airplanes landed, Feynman says. Feynman made this an image of science that follows the rules and forms of research but is missing something essential. In ways of working too, the same thing can happen if, before copying a shape that worked, one does not check in what situation that shape worked.
 
-The use of this view is to check what one has received before applying theories or instructions. Part 6 applied this to checking words one has received ("[Where are the words of business misunderstood?](#ldd-vision)") and to giving something form ("[Where does design come in?](#ldd-design-field)"), and looked at what changes when one checks in "[What changes when the input is arranged?](#ldd-effects)". This chapter looks at it from the side of in what situations, and under what conditions, it is useful.
+The use of this view is to check what one has received before applying theories or instructions. Part 7 applied this to checking words one has received ("[Where are the words of business misunderstood?](#ldd-vision)") and to giving something form ("[Where does design come in?](#ldd-design-field)"), and looked at what changes when one checks in "[What changes when the input is arranged?](#ldd-effects)". This chapter looks at it from the side of in what situations, and under what conditions, it is useful.
 
 <a id="ldd-scenes"></a>The ideas of management studies and project management each have situations where they work well. The table in the Part 1 chapter "[What has management studies seen as the driving source?](#ldd-management)" lined up representative ideas together with the situations where they are effective. Lining up in what situations and under what conditions this view is useful makes the difference from them easier to see. pjdhiro sees the situations where it is useful as follows.
 
@@ -3506,7 +3541,7 @@ Then what about what one takes as value when deciding? pjdhiro sees the characte
 
 <strong>pjdhiro's view (translated by Claude):</strong>As my character, I keep an eye on both the for-profit and the non-profit. I have finance and accounting as a foundation. Also, I make project decisions as if pushing multi-axis values, like a radar chart, in the z direction. My sense of values about value may be a little multi-axis.
 
-Finance and accounting are tools that measure value with the yardstick of money. What deciding by the yardstick of money alone can break was seen in Part 6, in "[Profit and the long-term question](#ldd-profit)". In the public post "[A 60/40 portfolio for life](https://uminomae.github.io/pjdhiro/20250429AlternativeInvestment/)" (in Japanese), pjdhiro also writes that "for-profit and non-profit are difficult", and sees hints of the right answer in an uncorrelated direction, like an imaginary axis.
+Finance and accounting are tools that measure value with the yardstick of money. What deciding by the yardstick of money alone can break was seen in Part 7, in "[Profit and the long-term question](#ldd-profit)". In the public post "[A 60/40 portfolio for life](https://uminomae.github.io/pjdhiro/20250429AlternativeInvestment/)" (in Japanese), pjdhiro also writes that "for-profit and non-profit are difficult", and sees hints of the right answer in an uncorrelated direction, like an imaginary axis.
 
 🚧 Under construction: cases and images that support this fourth situation will be added. What this view brings in each situation, and how it differs from the effective situations lined up in the Part 1 table, will also be written.
 
@@ -3635,7 +3670,7 @@ Sources: D. M. Wegner, D. J. Schneider, S. R. Carter III, T. L. White (1987) "Pa
 <a id="ldd-terms"></a>These are words used on this page in a sense a little different from the usual. Each has a link to where it first appears.
 
 - <span id="term-drive">**Driving source**</span>: whatever moves people and projects. This page asks about the driving source that moves people and projects ([first appearance](#ldd-drive)).
-- <span id="term-love">**Love**</span>: a word placed for now, not limited to romantic love, in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field people are in. Each is one aspect, and in Part 5 the chapter "[What aspects does what I want to call Love have?](#ldd-love-faces)" lines them up with other aspects. Love-Driven Development is the name pjdhiro wants to give, all together, to the driving sources, structures and processes overlooked on the back side of projects ([first appearance](#ldd-what)).
+- <span id="term-love">**Love**</span>: a word placed for now, not limited to romantic love, in two aspects: the aspect of a force by which people and things feel drawn, and the aspect of a property of the field people are in. Each is one aspect, and in Part 6 the chapter "[What aspects does what I want to call Love have?](#ldd-love-faces)" lines them up with other aspects. Love-Driven Development is the name pjdhiro wants to give, all together, to the driving sources, structures and processes overlooked on the back side of projects ([first appearance](#ldd-what)).
 - <span id="term-overlap">**Overlap of circles**</span>: a way of writing that shows what cannot be put into words by piling up the phenomena and words around it. If each exploration or word is seen as a circle, the overlap common to all the circles (the AND of a Venn diagram) shows where what I want to call Love is. It is the same shape as the ring of light in the image of a black hole showing where the center is ([first appearance](#ldd-overlap)).
 - <span id="term-finger">**The finger pointing at the moon**</span>: the Buddhist parable that the finger pointing at the moon is not the moon itself. Out of the concern that the more clearly something is expressed the more it is misunderstood one-sidedly, the words and hypotheses on this page are placed not as what I want to call Love itself but as fingers pointing at it ([first appearance](#ldd-finger)).
 - <span id="term-four">**The four explorations**</span>: "What Is Creation", "What Is Consciousness", "Kesson-Driven Thinking", and the reader "Isn't Love like gravity?". pjdhiro's explorations of this year that this page calls on as parts ([first appearance](#ldd-four)).
@@ -3703,7 +3738,7 @@ From this request were born the picture of the [gravity well](gravity-well.html)
 
 <details><summary>From emotion processing to what is not two</summary>
 
-While looking for the driving source, pjdhiro was seeing phenomena in which people's minds seem to act on one another unconsciously, and movements of emotion that proceed neither logically nor rationally. To deal with these, pjdhiro worked on something like a mechanism for processing emotions: the emotion processing of Project Design Theory. Its flow and pjdhiro's practice are looked at in the Part 7 chapter "[How does one train it, how does one practice?](#ldd-practice)".
+While looking for the driving source, pjdhiro was seeing phenomena in which people's minds seem to act on one another unconsciously, and movements of emotion that proceed neither logically nor rationally. To deal with these, pjdhiro worked on something like a mechanism for processing emotions: the emotion processing of Project Design Theory. Its flow and pjdhiro's practice are looked at in the Part 8 chapter "[How does one train it, how does one practice?](#ldd-practice)".
 
 In that work, pjdhiro met what is not two (non-duality), and the yardsticks of good and bad gradually came off. <a id="ldd-shingyo"></a>The clue was the Heart Sutra. With "不生不滅 不垢不浄 不増不減" (neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing), the Heart Sutra negates one by one the pairs of arising and ceasing, defiled and pure, increasing and decreasing. It can be read as the form of ceasing to stand on either of the two that were divided.
 
