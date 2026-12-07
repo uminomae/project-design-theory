@@ -1,4 +1,4 @@
-# AI 社会とは
+# AI 社会への変わり目
 
 <div class="reader-lead glow-card" id="as-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>AI が文章を書き、読み、確かめるようになると、社会の何が変わるのでしょうか。情報社会とは、どこが違うのでしょうか。</p>
