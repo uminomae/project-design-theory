@@ -359,28 +359,18 @@
 /* プロジェクトデザインとは（HOME の #overview・2026-11-30）：定義の文の動きを思考のフローとして、
    経験する順番（Falling → Being → Doing）を経験のフローとして、心の段（体と頭脳の信号 → 深層心理 → 認識する感情）を
    心理のフローとして、並列の三段に並べる（2026-12-04 に心理のフローを足した） */
-/* 流れの図のコンテナ（2026-11-30）：白いカード（論の枠）でもリンクのカードでもない、定義の動きを見せる図。
-   白い地を敷かず（白いカードと見分ける）、細い枠で一つの図として囲む。図と添え書きは figure と figcaption。
-   白いカードの下、透明なカードの上に置く */
+/* 流れの図のコンテナ（2026-11-30）：定義の動きを見せる図。図と添え書きは figure と figcaption。
+   白いカードの下、透明なカードの上に置く。
+   容器の形（白い地・枠・角・内側の余白と、狭い幅での余白）は、すぐ上の白いカードと同じ .card.glow-card を
+   HTML で付けて共有する（2026-12-07）。ここには、図としての並び（三段の間隔）と前後の間だけを書く */
 .pd-flow {
     margin: 2rem 0 3rem;
-    padding: 1.5rem 2rem;
-    border: 1px solid var(--glass-border-soft);
-    border-radius: 6px;
-}
-
-@media (max-width: 480px) {
-    .pd-flow {
-        padding: 1.25rem 1rem;
-    }
-}
-
-.pd-flow {
     display: grid;
     gap: 1.2rem;
 }
 
-.pd-flow__label {
+/* .card p（字の大きさ 1rem）より先に効かせる */
+.pd-flow .pd-flow__label {
     font-size: 0.8rem;
     letter-spacing: 0.08em;
     color: var(--mid);
