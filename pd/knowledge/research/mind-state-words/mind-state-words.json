@@ -8,7 +8,8 @@
     "words は言葉ごとの表。「段階 | 根拠にした原典の記述 | 受け取られ方（推測）」の三列で、行ごとに根拠と推測を一対にする。正本 md の <!--WORD-TABLE:id--> に表を流し込み、特記事項（notes）はすぐ下の畳みに置く。出る先は page のページ（構想とは・概論・理解負債とは・共感とは・心理的安全性とは〔日英〕・感情とは）。日本語の表は、まとめのページ（<!--MIND-STATE-SUMMARY-->）にも言葉ごとの畳みで並ぶ。basis_ref のある表は、根拠を別の表の同じ行に任せて二列にする（2026-12-05・pjdhiro）。",
     "readings は推測（Claude）。text は推測の文だけを書く。basis は結んだ記述の id（items）だけを持ち、根拠の列の文は、その記述の ja・en から組む。根拠に選ぶ面は言葉ごとに自由で、面の名は ASPECTS から付く。",
     "tables は、推測の無い段階の表（不安とは・内発的動機とは・Love駆動開発〔日英〕）。正本 md の <!--STAGE-TABLE:名前--> に流し込む。セルは {items, text} で、これまでの組み方のまま。",
-    "段階 × 面の升を埋めない。原典に記述の無い所は空きのまま。性格の恐れの種類（#235）は、まだ調べていないので入れない。"
+    "段階 × 面の升を埋めない。原典に記述の無い所は空きのまま。性格の恐れの種類（#235）は、まだ調べていないので入れない。",
+    "まとめのページの並べ替え（2026-12-07）：日本語の言葉（summary が false でないもの）は yomi（ひらがなの読み）を持ち、五十音順に使う。言葉ごとの最終更新の日付は JSON に持たず、組んだ写し rendered/word-<id>.md の git の履歴から取る（未コミットの直しがあれば今日）。載っているページは、正本 md の <!--WORD-TABLE:id--> と、小窓で呼ぶ印 <!--WORD-PEEK:id-->・<!--WORD-PEEKS:id,id-->（Love駆動開発ほか）から拾う。概念ページは concept-pages.json の words から引く。"
   ],
   "sources": {
     "cg2013": {
@@ -660,6 +661,15 @@
       "ja": "他人を、自分と別の人として気づき始める最初の段階で、他人が何を求めているかが分かれば、思うように動かせる、と考える。自分の望みを知られたら、相手に力を握られると感じる。孤立を感じても、ほかの関わり方を知らない"
     },
     {
+      "id": "sp-trust",
+      "stage": "self-protective",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "25",
+      "heading": null,
+      "ja": "自分だけが周りと違うと感じ、「いつも私と、その他みんな」になって、信頼の低さと過剰な警戒が自分で続いていく"
+    },
+    {
       "id": "sp-oth-2",
       "stage": "self-protective",
       "aspect": "other",
@@ -1209,6 +1219,15 @@
       "page": "34",
       "heading": "感情の扱い",
       "ja": "内面の気持ちへの言及は型どおりで、文化の期待に沿う。悲しい・嬉しい・緊張している・動揺している、のような「受け入れられる」気持ちを言い、細かくは分けない"
+    },
+    {
+      "id": "ro-trust",
+      "stage": "conformist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "28",
+      "heading": "規則志向",
+      "ja": "（自己保護と順応のあいだの、規則志向の段階）決まりに従えば受け入れられて守られるので、世界をより信頼するようになる。友だちに自分のことを尋ねても世界は崩れない、だから「彼らを信頼できる」"
     },
     {
       "id": "exp-emo-1",
@@ -3641,6 +3660,39 @@
           "uni-emo-2"
         ]
       }
+    },
+    {
+      "id": "trust-self-protective",
+      "word": "trust",
+      "stage": "self-protective",
+      "text": "信頼は、持ちにくいもの、気を許せば付け込まれるかもしれないものとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-trust"
+        ]
+      }
+    },
+    {
+      "id": "trust-conformist",
+      "word": "trust",
+      "stage": "conformist",
+      "text": "信頼は、決まりを守っていれば受け入れられ、守ってもらえる、という約束のように受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ro-trust"
+        ]
+      }
+    },
+    {
+      "id": "trust-pluralist",
+      "word": "trust",
+      "stage": "pluralist",
+      "text": "信頼は、人や決まりに預けるものより、今ここの自分の体験や感じ方に向くものとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "plu-emo-1"
+        ]
+      }
     }
   ],
   "tables": {
@@ -4163,6 +4215,7 @@
       "page": "kousou",
       "lang": "ja",
       "term": "構想",
+      "yomi": "こうそう",
       "title": "「構想」の受け取られ方",
       "heads": {
         "basis": "根拠にした原典の記述",
@@ -4212,6 +4265,7 @@
       "page": "susumekata",
       "lang": "ja",
       "term": "プロジェクトデザイン",
+      "yomi": "ぷろじぇくとでざいん",
       "title": "「プロジェクトデザイン」の受け取られ方",
       "heads": {
         "basis": "根拠にした原典の記述",
@@ -4262,6 +4316,7 @@
       "page": "susumekata",
       "lang": "ja",
       "term": "進め方から見直そう",
+      "yomi": "すすめかたからみなおそう",
       "title": "「進め方から見直そう」の受け取られ方",
       "heads": {
         "reading": "説明し直しても届かないわけと、聞けるようになるもの（推測）"
@@ -4311,6 +4366,7 @@
       "page": "project",
       "lang": "ja",
       "term": "プロジェクト",
+      "yomi": "ぷろじぇくと",
       "title": "「プロジェクト」の受け取られ方",
       "heads": {
         "basis": "根拠にした原典の記述",
@@ -4360,6 +4416,7 @@
       "page": "project",
       "lang": "ja",
       "term": "成果",
+      "yomi": "せいか",
       "title": "「成果」の受け取られ方",
       "heads": {
         "basis": "根拠にした原典の記述",
@@ -4409,6 +4466,7 @@
       "page": "project-management",
       "lang": "ja",
       "term": "プロジェクトマネジメント",
+      "yomi": "ぷろじぇくとまねじめんと",
       "title": "「プロジェクトマネジメント」の受け取られ方",
       "heads": {
         "basis": "根拠にした原典の記述",
@@ -4458,6 +4516,7 @@
       "page": "plan",
       "lang": "ja",
       "term": "計画",
+      "yomi": "けいかく",
       "title": "「計画」の受け取られ方",
       "heads": {
         "basis": "根拠にした原典の記述",
@@ -4507,6 +4566,7 @@
       "page": "design",
       "lang": "ja",
       "term": "デザイン",
+      "yomi": "でざいん",
       "title": "「デザイン」の受け取られ方（構想を含む）",
       "heads": {
         "basis": "根拠にした原典の記述",
@@ -4556,6 +4616,7 @@
       "page": "comprehension-debt",
       "lang": "ja",
       "term": "負債",
+      "yomi": "ふさい",
       "title": "「負債」の受け取られ方",
       "heads": {
         "basis": "根拠にした原典の記述",
@@ -4649,6 +4710,7 @@
       "page": "comprehension-debt-term",
       "lang": "ja",
       "term": "理解負債",
+      "yomi": "りかいふさい",
       "title": "「理解負債」の語の受け取られ方",
       "heads": {
         "basis": "根拠にした原典の記述",
@@ -4695,6 +4757,7 @@
       "page": "empathy",
       "lang": "ja",
       "term": "共感",
+      "yomi": "きょうかん",
       "title": "「共感」の受け取られ方",
       "heads": {
         "basis": "根拠にした原典の記述",
@@ -4746,6 +4809,7 @@
       "page": "psychological-safety",
       "lang": "ja",
       "term": "「心理的安全性を高めよう」",
+      "yomi": "しんりてきあんぜんせいをたかめよう",
       "title": "「心理的安全性を高めよう」の聞こえ方",
       "heads": {
         "basis": "根拠にした原典の記述",
@@ -4793,6 +4857,7 @@
       "page": "psychological-safety",
       "lang": "ja",
       "term": "施策やルール",
+      "yomi": "しさくやるーる",
       "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形",
       "heads": {
         "basis": "根拠にした原典の記述",
@@ -4930,6 +4995,7 @@
       "page": "emotion",
       "lang": "ja",
       "term": "感情",
+      "yomi": "かんじょう",
       "title": "「感情」の受け取られ方",
       "heads": {
         "basis": "根拠にした原典の記述",
@@ -5257,6 +5323,7 @@
       "page": "falling",
       "lang": "ja",
       "term": "Falling",
+      "yomi": "ふぉーりんぐ",
       "title": "「Falling（引かれてなってしまうこと）」の受け取られ方",
       "heads": {
         "basis": "根拠にした原典の記述",
@@ -5348,6 +5415,38 @@
         {
           "stage": "unitive",
           "reading": "protected-holes-unitive"
+        }
+      ]
+    },
+    {
+      "id": "trust",
+      "page": "love-driven-dev",
+      "lang": "ja",
+      "term": "信頼",
+      "yomi": "しんらい",
+      "title": "「信頼」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "信頼の受け取られ方（推測）"
+      },
+      "notes": [
+        "クック＝グロイター（2013 年）は、信頼の語が向く先を、自己保護、自己保護と順応のあいだの規則志向、多元の三つの段階で書いています。この表は、その三つの記述を根拠に、「信頼」という語の受け取られ方を推したものです。原典が信頼に触れた段階だけを並べていて、ほかの段階の行はありません。推測の列は、同じ行の根拠を信頼に当てた Claude の推測です。",
+        "規則志向は、原典が自己保護と順応のあいだに置く段階です。段階の特徴では、その記述を順応の段階に入れています。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "trust-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "trust-conformist",
+          "label": "規則志向（自己保護と順応のあいだ）"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "trust-pluralist"
         }
       ]
     }

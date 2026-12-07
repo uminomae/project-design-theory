@@ -118,5 +118,50 @@
     <script src="../src/reader-peek.js" defer></script>
     <script src="../src/reader-import.js" defer></script>
     <script type="module" src="../src/reader-menu.js"></script>
+    <script>
+    /* 言葉の表の並べ替え（2026-12-07）。並べる値は、畳みの data- の属性（stage_table_markup.py の summary_md が付ける）。
+       JS が無くても、最終更新の新しい順で全部が読める */
+    (function () {
+      var tools = document.getElementById('msw-tools');
+      var body = document.getElementById('msw-body');
+      if (!tools || !body) return;
+      var items = Array.prototype.slice.call(body.querySelectorAll('details.msw-word'));
+      if (!items.length) return;
+      var parent = items[0].parentNode;
+      tools.hidden = false;
+      document.getElementById('msw-count').textContent = items.length + ' の言葉';
+      var yomi = function (a, b) { return a.dataset.yomi.localeCompare(b.dataset.yomi, 'ja'); };
+      var num = function (k) { return function (a, b) { return (+b.dataset[k]) - (+a.dataset[k]) || yomi(a, b); }; };
+      var ways = {
+        'updated': function (a, b) { return a.dataset.updated < b.dataset.updated ? 1 : a.dataset.updated > b.dataset.updated ? -1 : yomi(a, b); },
+        'updated-old': function (a, b) { return a.dataset.updated < b.dataset.updated ? -1 : a.dataset.updated > b.dataset.updated ? 1 : yomi(a, b); },
+        'yomi': yomi,
+        'page': function (a, b) { return (+a.dataset.page) - (+b.dataset.page) || yomi(a, b); },
+        'rows': num('rows'),
+        'basis': num('basis')
+      };
+      var sel = document.getElementById('msw-sort');
+      function apply() {
+        var way = sel.value;
+        Array.prototype.forEach.call(parent.querySelectorAll('.msw-group'), function (g) { g.remove(); });
+        var list = items.slice().sort(ways[way] || ways.updated);
+        var last = null;
+        list.forEach(function (el) {
+          /* 載っているページごとのときだけ、ページの名の見出しを挟む */
+          if (way === 'page' && el.dataset.page !== last) {
+            var g = document.createElement('p');
+            g.className = 'msw-group';
+            g.textContent = el.dataset.pageTitle;
+            parent.appendChild(g);
+            last = el.dataset.page;
+          }
+          parent.appendChild(el);
+        });
+      }
+      sel.addEventListener('change', apply);
+      /* 読み込み直しや戻るで、ブラウザが前に選んだ並べ方を選択に戻すことがあるので、始めに一度そろえる */
+      if (sel.value !== 'updated') apply();
+    })();
+    </script>
 </body>
 </html>

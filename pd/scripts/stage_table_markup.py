@@ -7,6 +7,10 @@
   小窓（mind-state-words.html#stage-features）で呼ぶ。
 - <!--MIND-STATE-SUMMARY-->：まとめのページ。日本語の言葉の表を、言葉ごとに畳んで並べる（表と特記事項）。
 - <!--STAGE-TABLE:名前-->：推測の無い段階の表（tables[名前]）。表を包む div は正本 MD の側に書く。
+- <!--WORD-PEEK:id-->・<!--WORD-PEEKS:id,id-->（2026-12-07・Love駆動開発）：まとめのページの言葉の表を小窓で開くリンク。
+  PEEKS は箇条にして、まとめのページへのリンクを添える。題は JSON の title から取る。
+まとめのページの並べ替え（2026-12-07）：畳みに読み（yomi）・最終更新（rendered/word-<id>.md の git の履歴）・載っているページ
+（WORD-TABLE と WORD-PEEK の印を正本 md から拾う）・概念ページ（concept-pages.json の words）を持たせる。
 
 セルの組み方（2026-12-05・pjdhiro「記述の文に一つにする」）：
 - 段階の特徴と、言葉の表の根拠の列は、items の記述の文（ja・en）だけから組む。セルに文を持たない。
@@ -15,6 +19,7 @@
 - 頁が同じ記述が続くときは、頁を終わりに一度だけ書く（「A。B（p.34）」）。
 - 推測の無い表（tables）は、これまでの組み方（_cell_items）のまま。
 """
+import html
 import json
 import re
 from pathlib import Path
@@ -300,22 +305,151 @@ def features_md(data):
                       *out, "</div>"])
 
 
-def summary_md(data):
-    """まとめのページ：日本語の言葉の表を、言葉ごとに畳んで並べる（表と特記事項。各ページと同じ形）"""
-    out = []
+PEEK = re.compile(r"<!--WORD-PEEK:([a-z0-9-]+)-->")
+PEEKS = re.compile(r"<!--WORD-PEEKS:([a-z0-9,-]+)-->")
+CONCEPTS = DATA.parents[1] / "concept-pages/concept-pages.json"
+
+
+def _readers():
+    """正本 md（research/*/READER-<名前>.md）を、(名前, 中身) で返す。名前は公開の html の名と同じ"""
+    for p in sorted(DATA.parents[1].glob("*/READER-*.md")):
+        yield p.stem[len("READER-"):], p.read_text(encoding="utf-8")
+
+
+def _title_of(text, name):
+    m = re.search(r"^title: (.+?)(?: — 読み物)?$", text, re.M) if text.startswith("---") else re.search(r"^# (.+)$", text, re.M)
+    return m.group(1).strip() if m else name
+
+
+def _where(data):
+    """言葉ごとに、表を載せているページ（WORD-TABLE）と、小窓で呼んでいるページ（WORD-PEEK・WORD-PEEKS）を拾う。
+    並びは名前の順。まとめのページ自身は数えない"""
+    tables, peeks, titles = {}, {}, {}
+    for name, text in _readers():
+        if name == "mind-state-words":
+            continue
+        titles[name] = _title_of(text, name)
+        for wid in WORD.findall(text):
+            tables.setdefault(wid, []).append(name)
+        found = PEEK.findall(text) + [x for m in PEEKS.findall(text) for x in m.split(",") if x]
+        for wid in found:
+            if name not in peeks.setdefault(wid, []):
+                peeks[wid].append(name)
+    return tables, peeks, titles
+
+
+def _concepts():
+    """言葉の id → 概念ページ（名前・題）。concept-pages.json の words から引く"""
+    if not CONCEPTS.exists():
+        return {}
+    out = {}
+    for p in json.loads(CONCEPTS.read_text(encoding="utf-8"))["pages"]:
+        if p.get("type") != "concept" or not p.get("html"):
+            continue
+        for wid in p.get("words", []):
+            out[wid] = (Path(p["html"]).stem, p["title"])
+    return out
+
+
+def _updated(path):
+    """組んだ写しの最終更新の日付。未コミットの直しがあれば今日、無ければ git の最後の commit の日（build-reader-lp.py と同じ取り方）"""
+    import subprocess
+    from datetime import date
+    root = DATA.parents[3]
+    dirty = subprocess.run(["git", "status", "--porcelain", "--", str(path)], cwd=root,
+                           capture_output=True, text=True, check=True).stdout.strip()
+    if dirty:
+        return date.today().isoformat()
+    got = subprocess.run(["git", "log", "-1", "--format=%ad", "--date=format:%Y-%m-%d", "--", str(path)], cwd=root,
+                         capture_output=True, text=True, check=True).stdout.strip()
+    return got or date.today().isoformat()
+
+
+def _link(name, titles):
+    return f"「[{titles.get(name, name)}]({name}.html)」"
+
+
+def summary_md(data, used=None):
+    """まとめのページ：日本語の言葉の表を、言葉ごとに畳んで並べる（表と特記事項。各ページと同じ形）。
+    並べ替え（2026-12-07）のために、畳みごとに読み・最終更新・載っているページ・段階の行の数・根拠の記述の数を
+    data- の属性に持たせる。既定の並び（JS が無いときも）は、最終更新の新しい順。日付は rendered/word-<id>.md の履歴から取る"""
+    used = [] if used is None else used
+    tables, peeks, titles = _where(data)
+    concepts = _concepts()
+    readings = {r["id"]: r for r in data["readings"]}
+    page_order = []
+    entries = []
     for w in data["words"]:
         if w["lang"] != "ja" or w.get("summary") is False:
             continue  # 英語版の表と、言葉でない表（進め方の部品の組み方。summary: false）は、まとめに出さない
-        out += [f"<details><summary>{w['title']}</summary>", "",
-                f'<div id="msw-word-{w["id"]}" data-peek-title="{w["title"]}">', "",
-                TXT["ja"]["page"].format(t=_page_title(w["page"]), p=w["page"]), ""]
-        lead, table, extra = word_block(w["id"], data)
+        if not w.get("yomi"):
+            raise ValueError(f"言葉 {w['id']} に yomi（五十音順に使う読み）が無い")
+        wid = w["id"]
+        # 言葉の表の写し（各ページの WORD-TABLE と同じ中身）を置き、その履歴から最終更新の日付を取る
+        _keep("word-" + wid, word_md(wid, data), used)
+        updated = _updated(RENDERED / f"word-{wid}.md")
+        if w["page"] not in page_order:
+            page_order.append(w["page"])
+        # 表を本文に載せているページ。元のページ（JSON の page）が表を載せず小窓で呼ぶだけなら、小窓の側に数える
+        on = tables.get(wid, [])
+        if w["page"] not in on and w["page"] not in peeks.get(wid, []):
+            on = [w["page"]] + on
+        basis = {i for row in w["rows"] for i in readings[row["reading"]]["basis"]["items"]}
+        entries.append((updated, w, on, len(w["rows"]), len(basis)))
+    # 既定は最終更新の新しい順。同じ日は五十音順
+    entries.sort(key=lambda e: e[1]["yomi"])
+    entries.sort(key=lambda e: e[0], reverse=True)
+    out = []
+    for updated, w, on, nrows, nbasis in entries:
+        wid = w["id"]
+        host = titles.get(w["page"], _page_title(w["page"]))
+        titles.setdefault(w["page"], host)
+        attrs = (f'class="msw-word" data-yomi="{w["yomi"]}" data-updated="{updated}" '
+                 f'data-page="{page_order.index(w["page"])}" data-page-title="{html.escape(host)}" '
+                 f'data-rows="{nrows}" data-basis="{nbasis}"')
+        out += [f'<details {attrs}><summary><span class="msw-head">{w["title"]}'
+                f'<span class="msw-meta">{host}・{nrows} 段階・最終更新 {updated}</span></span></summary>', "",
+                f'<div id="msw-word-{wid}" data-peek-title="{w["title"]}">', ""]
+        meta = []
+        concept = concepts.get(wid)
+        pk = [p for p in peeks.get(wid, []) if p not in on]
+        if on:
+            here = "・".join(_link(p, titles) + ("（概念ページ）" if concept and concept[0] == p else "") for p in on)
+            meta.append(f"載っているページ：{here}。")
+        if concept and concept[0] not in on:
+            meta.append(f"概念ページ：{_link(concept[0], {concept[0]: concept[1]})}。")
+        if pk:
+            meta.append("小窓で開いているページ：" + "・".join(_link(p, titles) for p in pk) + "。")
+        meta.append(f"最終更新：{updated}。")
+        out += ['<p class="msw-where">' + "<br>".join(_md_links(m) for m in meta) + "</p>", ""]
+        lead, table, extra = word_block(wid, data)
         out += ([lead, ""] if lead else []) + ['<div class="tablefit ks-stack">', "", table, "", "</div>", ""]
         if extra:
             out += [extra, ""]
         for n in _notes(w):
             out += [n, ""]
         out += ["</div>", "", "</details>", ""]
+    return "\n".join(out)
+
+
+def _md_links(s):
+    """raw HTML の段落の中では md のリンクが組まれないので、[題](先) を <a> に直す"""
+    return re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', s)
+
+
+def peek_link(wid, data):
+    """ほかのページから、まとめのページの言葉の表を小窓で開くリンク（題は JSON の title）"""
+    w = {x["id"]: x for x in data["words"]}.get(wid)
+    if not w or w["lang"] != "ja" or w.get("summary") is False:
+        raise KeyError(f"小窓で開ける言葉の表が無い：{wid}（まとめのページに出る日本語の言葉だけ）")
+    return f'<a href="mind-state-words.html#msw-word-{wid}" data-peek-remote>{w["title"]}</a>'
+
+
+def peeks_md(ids, data):
+    """WORD-PEEKS：言葉の表を小窓で開くリンクの箇条と、まとめのページへのリンク"""
+    out = [f"- {peek_link(i, data)}" for i in ids.split(",") if i]
+    out += ["", '同じ形の表は、ほかの言葉の分も「<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>」に'
+            "まとめていて、最終更新の日付や五十音の順などで並べ替えて見られます。"]
     return "\n".join(out)
 
 
@@ -336,12 +470,16 @@ def _keep(name, text, used):
 
 def expand(md):
     """md の印を表に置き換える。戻り値は (md, 日付を取るファイルの並び)。印が無ければ空の並び。"""
-    if not MARK.search(md) and not WORD.search(md) and SUMMARY not in md and FEATURES not in md:
+    if (not MARK.search(md) and not WORD.search(md) and SUMMARY not in md and FEATURES not in md
+            and not PEEK.search(md) and not PEEKS.search(md)):
         return md, []
     data = json.loads(DATA.read_text(encoding="utf-8"))
     used = []
     if SUMMARY in md:
-        md = md.replace(SUMMARY, _keep("summary", summary_md(data), used))
+        md = md.replace(SUMMARY, _keep("summary", summary_md(data, used), used))
+    # 小窓で開くリンク（2026-12-07・Love駆動開発）。中身は まとめのページにあるので、日付を取る写しは持たない
+    md = PEEKS.sub(lambda m: peeks_md(m.group(1), data), md)
+    md = PEEK.sub(lambda m: peek_link(m.group(1), data), md)
     if FEATURES in md:
         md = md.replace(FEATURES, _keep("stage-features", features_md(data), used))
     md = WORD.sub(lambda m: _keep("word-" + m.group(1), word_md(m.group(1), data), used), md)

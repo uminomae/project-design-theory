@@ -24,6 +24,10 @@
 
 <!--OPEN-->
 
+<div class="mc-tools" id="msw-tools" hidden>
+<div class="mc-tools__row"><label class="mc-tools__label" for="msw-sort">並べ方</label><select id="msw-sort"><option value="updated">最終更新の新しい順</option><option value="updated-old">最終更新の古い順</option><option value="yomi">五十音順</option><option value="page">載っているページごと</option><option value="rows">段階の行の多い順</option><option value="basis">根拠にした記述の多い順</option></select><span class="mc-tools__count" id="msw-count" aria-live="polite"></span></div>
+</div>
+
 <div id="msw-body" data-peek-title="心の状態で言葉はどう誤解されるのか">
 
 次の畳みは、言葉ごとに、「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」から推測の根拠にした記述と、そこから推した言葉の受け取られ方を、段階ごとに一行に一対で並べたものです。根拠の列の文と頁は、段階の特徴と同じです。受け取られ方は研究に書かれたものではなく、推測です。言葉ごとに根拠に選んだ面が違うので、その断りは畳みの中に書いています。

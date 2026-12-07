@@ -784,6 +784,12 @@ body.reader-flow .rmap-list li { margin: 0.2rem 0; }
 .mc-tools button.mc-tools__reset { border-style: dashed; margin-left: .4em; }
 .mc-tools button[hidden], .mc-none[hidden] { display: none; }
 .mc-none { margin: .2em 0 0; font-size: .9em; }
+/* 心の状態で言葉はどう誤解されるのか（mind-state-words.html）の言葉の畳み：題の下に、載っているページ・段階の数・最終更新を小さく出す（2026-12-07）。
+   並べ替えの道具は .mc-tools を借りる */
+.msw-head { flex: 1 1 auto; min-width: 0; }
+.msw-meta { display: block; font-size: .78em; font-weight: 400; color: var(--mute); margin-top: .15em; }
+.msw-where { font-size: .9em; }
+.msw-group { margin: 1.2em 0 .3em; font-size: .86em; color: var(--mute); border-bottom: 1px solid var(--glass-border-soft); }
 /* 手法の名で飛ぶ一覧：括りごとに一行。狭い幅では括りの名の下に並べる */
 .mc-index { margin: 1em 0 .4em; }
 .mc-index ul { list-style: none; margin: .3em 0 0; padding: 0; display: grid; gap: .45em; }

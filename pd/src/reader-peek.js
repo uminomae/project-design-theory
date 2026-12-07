@@ -29,6 +29,9 @@
   if (typeof document === 'undefined') return;
 
   var EN = (document.documentElement.lang || '').slice(0, 2) === 'en';
+  /* 1e. ほかのページの小窓だけを使うページ（<script … data-peek-mode="remote">。Love駆動開発・2026-12-07）。
+     ページ内リンクの跳び方（章の頭の小窓・戻るボタン・棚）はそのページのままにし、data-peek-remote のリンクだけを小窓で開く */
+  var REMOTE_ONLY = !!(document.currentScript && document.currentScript.getAttribute('data-peek-mode') === 'remote');
   var T = EN
     ? { close: 'Close', back: 'Back to where you were', dismiss: 'Hide', go: 'Go to this section',
         link: 'Copy link', linkLabel: 'Copy a link that opens this window', copied: 'Copied' }
@@ -194,7 +197,7 @@
   dlg.addEventListener('cancel', function (e) { e.preventDefault(); closePeek(false); });
 
   /* 小窓で開くか：data-peek の付いた跳び先か、段落の頭の印 */
-  function peekable(el) { return el && (el.hasAttribute('data-peek') || isLeadMark(el)); }
+  function peekable(el) { return !REMOTE_ONLY && el && (el.hasAttribute('data-peek') || isLeadMark(el)); }
 
   /* 小窓で開くリンクに印（点の下線）を付ける */
   Array.prototype.forEach.call(document.querySelectorAll('a[href^="#"]'), function (a) {
@@ -207,7 +210,7 @@
      「野中とジュリア集合はmodalにして、どこからでも呼び出せるのがいい。スクロール無しに読みたいものだから」）。
      説明の本体は、本文に畳みとして見せず hidden の <details> に置いてよい。 */
   var dockEls = document.querySelectorAll('[data-peek][data-peek-dock]');
-  if (dockEls.length) {
+  if (dockEls.length && !REMOTE_ONLY) {
     var dock = document.createElement('div');
     dock.className = 'peek-dock';
     dock.setAttribute('role', 'group');
@@ -372,6 +375,7 @@
       openRemote(ra, dlg.contains(ra) ? opener : ra);
       return;
     }
+    if (REMOTE_ONLY) return;
     var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
     if (!a || a.closest('#toc')) return;
     var el = targetOf(a);
