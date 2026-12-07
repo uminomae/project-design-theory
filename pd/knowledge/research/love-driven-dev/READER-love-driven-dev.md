@@ -1141,7 +1141,7 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 このサイトは、同じ見方を一つずつの言葉に当て、段階の記述を根拠に、その言葉の受け取られ方を推した表を作っています。この読み物に出てくる言葉では、次の表があります。
 
-<!--WORD-PEEKS:trust,kousou,psychological-safety,empathy,emotion,susumekata-project,susumekata-plan,susumekata-design,susumekata-->
+<!--WORD-PEEKS:trust,kousou,psychological-safety,empathy,emotion,susumekata-project,susumekata-plan,susumekata-design,susumekata,susumekata-pm,falling-->
 
 各段階の記述と、ものの見方の広さスクリーナーの帯との対応は、[独立ページ「発達段階とは」の第二部](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)にあります。
 
