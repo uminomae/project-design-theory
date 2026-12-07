@@ -21,7 +21,7 @@
 | このページの語の定義 | 理解負債は、使っているコードの量や難しさと、人がそれを理解している量との差が積み上がったものです。差を、変える前に理解するのにかかる余分な時間で言う人も、コードの量と理解の量の開きで言う人もいます |
 |---|---|
 | よくある誤解 | 理解負債は AI が生んだ新しい問題だ。技術的負債の言い換えだ。理解が追いつかないのは、その人の怠けだ |
-| このページの視点 | 語を使った人ごとの言い方を並べ、共通するところ（差・規模・速さ）を先に見ます |
+| このページの視点 | 語を使った人ごとの言い方を並べ、共通するところ（差・規模・速さ）を先に見ます。この語が、受け取る人の発達の段階でどう違って受け取られうるかも、推測として並べます |
 | 効く条件 | AI の出力を使うときに、自分の理解の外にどれだけ積もっているかを考える足場になります。ほかのページで理解負債の語が出たときに、何を指す語かを確かめる所にもなります |
 
 </div>
@@ -89,6 +89,22 @@
 出典：Osmani (2026)「[Comprehension Debt - the hidden cost of AI generated code.](https://addyosmani.com/blog/comprehension-debt/)」2026-03-14（著者のブログ。本文で確認）／Storey (2026) の書誌は章「[理解負債は、新しい差なのか](#理解負債は新しい差なのか)」の出典（理解負債と分けるのは pp.2–3 の「Related work describes 'comprehension debt' as … Our use of the term, however, focuses on the team-level and longitudinal dimension」、加速は「generative AI may reduce technical debt while simultaneously accelerating the accumulation of cognitive and intent debt」）
 
 </details>
+
+## 段階によって、どう受け取られうるか
+
+<!--OPEN-->
+
+<a id="cdt-stages"></a>同じ「理解負債」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません（同じ言葉が段階で違って受け取られる、という見方は「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」）。ここでは、理解負債という名の付いた問題を人から聞いたときに、それが何として受け取られそうか（決まりか、欠陥か、指標か、見方か）を見ます。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述のうち、規則や正しさと、統制と不確かさの記述を、行ごとに一対で並べます。段階ごとの特徴の全体は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。
+
+<div id="cdt-stages-table" data-peek-title="「理解負債」の語の受け取られ方">
+
+<!--WORD-TABLE:comprehension-debt-term-->
+
+</div>
+
+読み物「[昔から積もった理解負債は、AI で清算されるのか](comprehension-debt.html)」にも段階の表が二つあり、三つの表は、負債という語の響き（[返す面と進む面のどちらが先に見えるか](comprehension-debt.html#cd-stages)）、自分の中の差の扱い方（[理解が追いつかない差に気づいたとき、どう扱うか](comprehension-debt.html#cd-gap-stages)）、理解負債という名の付いた問題の受け取り方（この表）と、見るものを分けています。
+
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。表は pp.25, 32, 34, 37–38, 48, 53, 64, 71, 76。頁はこの稿の刷りの頁。日本語は Claude の訳。
 
 ## 保持論点
 

@@ -3376,6 +3376,85 @@
           "tm-ca"
         ]
       }
+    },
+    {
+      "id": "comprehension-debt-term-self-protective",
+      "word": "comprehension-debt-term",
+      "stage": "self-protective",
+      "text": "理解負債の語は、罰を避けるために聞いておく注意として受け取られ、自分の得に関わるときだけ気にかけるものになるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-rules"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-term-conformist",
+      "word": "comprehension-debt-term",
+      "stage": "conformist",
+      "text": "「理解しないまま使ってはいけない」という決まりとして、正しいか間違いかで受け取られ、どうすればよいかの指示を待つのかもしれない",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-term-expert",
+      "word": "comprehension-debt-term",
+      "stage": "expert",
+      "text": "手順（読み直し・試験・文書）を完璧にすれば無くせる欠陥として、自分のやり方の正しさで測る語に受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-term-achiever",
+      "word": "comprehension-debt-term",
+      "stage": "achiever",
+      "text": "測って統制できる指標や危険として受け取られ、どこまで管理できるかを高く見積もるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-term-pluralist",
+      "word": "comprehension-debt-term",
+      "stage": "pluralist",
+      "text": "誰の理解を基準にするかで変わる語として受け取られ、何を負債と呼ぶかを決めにくいものになるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-rules"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-term-strategist",
+      "word": "comprehension-debt-term",
+      "stage": "strategist",
+      "text": "統制しきれない限りと、無くしきれない逆説を含んだ見方として受け取られ、どの差を抱え、どの差を返すかを見極める道具になるのかもしれない",
+      "basis": {
+        "items": [
+          "st-limits",
+          "st-paradox"
+        ]
+      }
+    },
+    {
+      "id": "comprehension-debt-term-construct-aware",
+      "word": "comprehension-debt-term",
+      "stage": "construct-aware",
+      "text": "理解の量を測って差を言えるという、語の前提そのものも問い直す対象として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-uncert"
+        ]
+      }
     }
   ],
   "tables": {
@@ -4375,6 +4454,52 @@
         {
           "stage": "construct-aware",
           "reading": "comprehension-debt-gap-construct-aware",
+          "label": "構成への気づき"
+        }
+      ]
+    },
+    {
+      "id": "comprehension-debt-term",
+      "page": "comprehension-debt-term",
+      "lang": "ja",
+      "term": "理解負債",
+      "title": "「理解負債」の語の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「理解負債」の語の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述のうち、規則や正しさと、統制と不確かさの記述から、同じ行の推測の元にしたものです。推測の列は、同じ行の根拠から、理解負債という名の付いた問題を人から聞いたときに、それが何として受け取られそうかを、このページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "comprehension-debt-term-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "comprehension-debt-term-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "comprehension-debt-term-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "comprehension-debt-term-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "comprehension-debt-term-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "comprehension-debt-term-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "comprehension-debt-term-construct-aware",
           "label": "構成への気づき"
         }
       ]
