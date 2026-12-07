@@ -236,7 +236,7 @@ export const TRANSLATIONS = {
       "人は、何で世界を切り取っているのか。生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号から見る探究",
     "section.falling.title": "引かれてなってしまうこと - Falling",
     "section.falling.body":
-      "意図してすること（Doing）でも、ただ起きていること（Being）でもなく、Love と呼びたい何かに引かれて、私という場所で起きてしまうこと。恋に落ちる（fall in love）、惚れる、のように、私は起きていることの外にいるのでなく、その内側にいると感じます。そして、なってしまうことと、なろうとすることが、見分けられるまま、一つの動きになっているように見えます。どちらも、する（能動）とも、される（受動）とも分けきれない動きの面かもしれません。プロジェクトの駆動源は、ここにあるのではないかと思います。",
+      "本人には起きていること（Being）のように感じられ、ほかの人からはしていること（Doing）に見えること。Love と呼びたい何かに引かれて、私という場所で起きてしまうこと。恋に落ちる（fall in love）、惚れる、のように、私は起きていることの外にいるのでなく、その内側にいると感じます。そして、なってしまうことと、なろうとすることが、見分けられるまま、一つの動きになっているように見えます。どちらも、する（能動）とも、される（受動）とも分けきれない動きの面かもしれません。プロジェクトの駆動源は、ここにあるのではないかと思います。",
     "repo.loveDrivenDev": "Love駆動開発と呼びたいもの β",
     "repo.loveDrivenDevHref": "./reader/love-driven-dev.html",
     "repo.loveDrivenDevDesc":
@@ -575,7 +575,7 @@ export const TRANSLATIONS = {
       "What do people cut the world with? An exploration through two signals: whether we can survive, and whether we can stay connected (trust)",
     "section.falling.title": "What We Are Drawn Into - Falling",
     "section.falling.body":
-      "Neither what we intend to do (Doing) nor what is simply happening (Being): being drawn by something I want to call Love, so that it happens, with me as the place where it happens. As in falling in love, I feel I am not outside what is happening but inside it. And what I end up becoming and what I try to become seem to stay distinguishable while moving as one. Both may be faces of a movement that cannot be split cleanly into doing (active) and being done to (passive). I think what drives projects may lie here.",
+      "What feels to me like something simply happening (Being), yet looks to others like something I am doing (Doing): being drawn by something I want to call Love, so that it happens, with me as the place where it happens. As in falling in love, I feel I am not outside what is happening but inside it. And what I end up becoming and what I try to become seem to stay distinguishable while moving as one. Both may be faces of a movement that cannot be split cleanly into doing (active) and being done to (passive). I think what drives projects may lie here.",
     "repo.loveDrivenDev": "What I Want to Call Love-Driven Development (beta)",
     "repo.loveDrivenDevHref": "./reader/love-driven-dev-en.html",
     "repo.loveDrivenDevDesc":
