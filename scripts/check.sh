@@ -55,6 +55,9 @@ run "cs・as：記録が書いた wiki の誤りの残り（知らせるだけ�
 run "公開のページと記録（作業の節と、Issue・探索の記録を読者に指すものと、読み物の印と noindex の食い違いは止める。ほかは知らせるだけ）" node scripts/check-public-notices.mjs --strict sections,workrefs,stage
 # 読み物の「ざっくりいうと」が一段落 140 字・五段落（ふだんは三段落）を超えるページの数。止めずに知らせるだけ（writing.md §5-16・2026-11-27）。0 になったら止めるに上げる。
 run "pd：ざっくりいうとの長さ（知らせるだけ）" python3 -I pd/scripts/gist-length-check.py --count
+# 概念ページの穴（必ず置く部品が無い・部分的）の数と、穴の表の auto が古いページ・食い違いの数。止めずに知らせるだけ
+# （docs/rules/concept-pages.md・#248・2026-12-07。穴は別のセッションで埋めていくので、0 になるまで止めない）。
+run "pd：概念ページの穴（知らせるだけ）" python3 -I pd/scripts/concept-pages-audit.py --count
 run "as：テスト" bash -c 'cd as && node --test tests/*.test.mjs'
 run "ks：config の整合" bash -c 'cd ks && node tests/config-consistency.test.js'
 run "ks：config の export" bash -c 'cd ks && node --experimental-vm-modules tests/config-exports.test.js'

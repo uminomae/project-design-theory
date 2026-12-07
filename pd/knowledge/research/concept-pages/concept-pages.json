@@ -1,0 +1,573 @@
+{
+  "title": "概念ページの穴の表",
+  "version": "2026-12-07",
+  "about": "概念ページごとの部品の有無。auto は pd/scripts/concept-pages-audit.py が正本 md から作る（--write）。override だけを手で直し、auto より先に効く。値は yes（ある）・partial（部分的：要点の一行だけ・別の名の章・本文だけ）・no（無い）・na（「該当無し」と書いてある）。判定は目安：auto は見出し・label・畳みの題・印で拾うだけで、本文は読まない。初めの override は、#248 の下書きの穴の表（2026-12-07。同じく見出しと畳みの題から目で見た目安で、本文は通読していない）から、機械の判定と違う所だけを写した（段階の受け取られ方と図の印は機械の判定に任せた）。穴を埋めるセッションで一ページずつ確かめ直し、直したら override を直すか外す。words は mind-state-words.json の words の id で、段階の受け取られ方の表と結ぶ。type は concept（様式の対象）と entrance（入口のページ。外す）。figure_now は今ある図（svg・img）の有無の目安。#248。",
+  "pages": [
+    {
+      "id": "design",
+      "title": "デザインとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/design/READER-design.md",
+      "html": "pd/reader/design.html",
+      "words": ["susumekata-design"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "no", "research": "yes", "neighbors": "no", "shadow-details": "no", "definition": "yes", "facets": "yes", "five-stages": "no", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "shadow-details": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "why-cut-out": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "kousou",
+      "title": "構想とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/kousou/READER-kousou.md",
+      "html": "pd/reader/kousou.html",
+      "words": ["kousou"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "yes", "facets": "yes", "five-stages": "no", "in-this-site": "no", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "origin": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "why-cut-out": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "emotion",
+      "title": "感情とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/emotion/READER-emotion.md",
+      "html": "pd/reader/emotion.html",
+      "words": ["emotion"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "summary": "no", "outline": "no", "sayings": "yes", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "shadow-details": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "open-questions": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "empathy",
+      "title": "共感とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/empathy/READER-empathy.md",
+      "html": "pd/reader/empathy.html",
+      "words": ["empathy"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "yes", "shadow-details": "no", "definition": "no", "facets": "yes", "five-stages": "no", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "summary": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "five-stages": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "how-made": {"value": "no", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "why-cut-out": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "psychological-safety",
+      "title": "心理的安全性とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/psychological-safety/READER-psychological-safety.md",
+      "html": "pd/reader/psychological-safety.html",
+      "words": ["psychological-safety", "psychological-safety-policy"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "yes", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "how-made": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "why-cut-out": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "project",
+      "title": "プロジェクトとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/project/READER-project.md",
+      "html": "pd/reader/project.html",
+      "words": ["susumekata-project", "susumekata-outcome"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "yes", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "no", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "project-management",
+      "title": "プロジェクトマネジメントとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/project-management/READER-project-management.md",
+      "html": "pd/reader/project-management.html",
+      "words": ["susumekata-pm"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "yes", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "no", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "plan",
+      "title": "計画とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/plan/READER-plan.md",
+      "html": "pd/reader/plan.html",
+      "words": ["susumekata-plan"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "yes", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "no", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "comprehension-debt-term",
+      "title": "理解負債とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/comprehension-debt-term/READER-comprehension-debt-term.md",
+      "html": "pd/reader/comprehension-debt-term.html",
+      "words": ["comprehension-debt-term"],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "why-cut-out": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "ai-society",
+      "title": "AI 社会への変わり目",
+      "type": "entrance",
+      "src": "pd/knowledge/research/ai-society/READER-ai-society.md",
+      "html": "pd/reader/ai-society.html",
+      "words": [],
+      "note": "入口のページなので、この様式から外す。数に入れない（#248・2026-12-07）",
+      "auto": {},
+      "override": {}
+    },
+    {
+      "id": "falling",
+      "title": "Falling とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/falling/READER-falling.md",
+      "html": "pd/reader/falling.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "no", "caution": "no", "question": "no", "answer": "no", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "no", "used-where": "yes", "reading-order": "no", "how-made": "no", "sources": "no", "aside": "no"},
+      "override": {
+        "gist": {"value": "no", "note": "stance 1-4 の案内のページの行（定義までの前置き〔ざっくりいうと・概要〕を置かない・2026-12-05）と、様式の標準が食い違う。穴を埋める前に pjdhiro に確かめる"},
+        "definition": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "soft-skills",
+      "title": "ソフトスキル・非認知能力とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/soft-skills/READER-soft-skills.md",
+      "html": "pd/reader/soft-skills.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "no", "caution": "yes", "question": "yes", "answer": "yes", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "yes", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "no", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "why-cut-out": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "negative-capability",
+      "title": "ネガティブ・ケイパビリティとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/negative-capability/READER-negative-capability.md",
+      "html": "pd/reader/negative-capability.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "no", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "metacognition",
+      "title": "メタ認知とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/metacognition/READER-metacognition.md",
+      "html": "pd/reader/metacognition.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "yes", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "summary": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "nondual",
+      "title": "不二（非二元）とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/nondual/READER-nondual.md",
+      "html": "pd/reader/nondual.html",
+      "words": [],
+      "figure_now": "yes",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "yes", "in-this-site": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "no", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "yes"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "five-stages": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "why-cut-out": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "anxiety",
+      "title": "不安とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/anxiety/READER-anxiety.md",
+      "html": "pd/reader/anxiety.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "yes", "five-stages": "no", "in-this-site": "no", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "five-stages": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "middle-voice",
+      "title": "中動とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/middle-voice/READER-middle-voice.md",
+      "html": "pd/reader/middle-voice.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "summary": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "how-made": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "intrinsic-motivation",
+      "title": "内発的動機とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/intrinsic-motivation/READER-intrinsic-motivation.md",
+      "html": "pd/reader/intrinsic-motivation.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "no", "caution": "no", "question": "yes", "answer": "no", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "no", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "why-cut-out": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "creative-thinking",
+      "title": "創造的思考とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/creative-thinking/READER-creative-thinking.md",
+      "html": "pd/reader/creative-thinking.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "summary": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "five-stages": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "anshin",
+      "title": "安心とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/anshin/READER-anshin.md",
+      "html": "pd/reader/anshin.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "yes", "neighbors": "yes", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "psychological-well-being",
+      "title": "心理的ウェルビーイングとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/psychological-well-being/READER-psychological-well-being.md",
+      "html": "pd/reader/psychological-well-being.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "defense-mechanisms",
+      "title": "心理的防衛機制とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/defense-mechanisms/READER-defense-mechanisms.md",
+      "html": "pd/reader/defense-mechanisms.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "thinking",
+      "title": "思考とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/thinking/READER-thinking.md",
+      "html": "pd/reader/thinking.html",
+      "words": [],
+      "figure_now": "yes",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "no", "outline": "yes", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "yes", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "why-cut-out": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "personality",
+      "title": "性格とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/personality/READER-personality.md",
+      "html": "pd/reader/personality.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "yes", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "yes", "stage-reception": "no", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "decision-making",
+      "title": "意思決定とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/decision-making/READER-decision-making.md",
+      "html": "pd/reader/decision-making.html",
+      "words": [],
+      "figure_now": "yes",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "summary": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "emotional-processing",
+      "title": "感情処理とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/emotional-processing/READER-emotional-processing.md",
+      "html": "pd/reader/emotional-processing.html",
+      "words": [],
+      "figure_now": "yes",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "yes", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "yes", "open-questions": "no", "used-where": "yes", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "reasoning",
+      "title": "推論とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/reasoning/READER-reasoning.md",
+      "html": "pd/reader/reasoning.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "no", "caution": "no", "question": "yes", "answer": "yes", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "no", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "why-cut-out": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "shikan",
+      "title": "止観とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/shikan/READER-shikan.md",
+      "html": "pd/reader/shikan.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "yes", "five-stages": "no", "in-this-site": "yes", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "yes"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "open-questions": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "beauty",
+      "title": "美とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/beauty/READER-beauty.md",
+      "html": "pd/reader/beauty.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "summary": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "self-other-boundary",
+      "title": "自他境界とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/self-other-boundary/READER-self-other-boundary.md",
+      "html": "pd/reader/self-other-boundary.html",
+      "words": [],
+      "figure_now": "yes",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "open-questions": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "self-realization",
+      "title": "自己実現とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/self-realization/READER-self-realization.md",
+      "html": "pd/reader/self-realization.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "yes", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "yes"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "me-unnoticed",
+      "title": "見られる私（me）とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/me-unnoticed/READER-me-unnoticed.md",
+      "html": null,
+      "words": [],
+      "figure_now": "no",
+      "note": "組み立ての対象に入っていない（公開の html が無い）",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "summary": "no", "outline": "yes", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "no", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "forgiveness-salvation",
+      "title": "赦しと救いとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/forgiveness-salvation/READER-forgiveness-salvation.md",
+      "html": "pd/reader/forgiveness-salvation.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "yes", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "yes", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "yes"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "origin": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "gravity-well",
+      "title": "重力の井戸とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/gravity-well/READER-gravity-well.md",
+      "html": "pd/reader/gravity-well.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "no", "caution": "no", "question": "no", "answer": "no", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "no", "misreadings": "yes", "fact-vs-metaphor": "yes", "figure-slot": "no", "figure-reading": "yes", "open-questions": "no", "used-where": "yes", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
+      }
+    },
+    {
+      "id": "developmental-stages",
+      "title": "発達段階とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/developmental-stages/READER-developmental-stages.md",
+      "html": "pd/reader/developmental-stages.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "no", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
+      "override": {
+        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "in-this-site": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
+        "stage-reception": {"value": "yes", "note": "段階の論そのものが主題。WORD-TABLE は無い"}
+      }
+    }
+  ]
+}

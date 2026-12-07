@@ -1,0 +1,207 @@
+{
+  "title": "概念ページの様式",
+  "version": "2026-12-07",
+  "about": "概念ページ（概念・言葉を定義する独立ページ）の部品の正本。部品ごとに、並ぶ順（order）・必ず置くか（required：must は必ず、when は要るときだけ）・何のためか（purpose）・機械で拾う手がかり（detect）を持つ。文の決まり（並べ方・該当無しの書き方・図の印・作る手順と穴を埋める手順）は docs/rules/concept-pages.md。ページごとの部品の有無は concept-pages.json、図の頼む文と状態は concept-figures.json。どの部品も、正本 md の見出しの直後に <!--CP:部品の id--> を置けば、detect より先にその印で拾う（印は組み立てで消え、公開の html に出ない）。detect は印の無い今のページを拾う目安で、label は reader-lead__label の文字、summary は畳みの題の頭、heading は ## と ### の見出し、marker は今ある印。#248・2026-12-07。",
+  "required_meaning": {
+    "must": "必ず置く（標準）。当てはまらないときは、章を外さず、見出しの下に「該当無し」と書く",
+    "when": "要るときだけ置く。条件は when に一行。当てはまらなければ置かない"
+  },
+  "minimum": ["gist", "question", "answer", "definition", "stage-reception", "open-questions", "sources"],
+  "sections": [
+    {"id": "opening", "ja": "冒頭（概要）"},
+    {"id": "body", "ja": "本論（渦の前の段階から渦へ）"},
+    {"id": "figure", "ja": "図（本文の中に散らす）"},
+    {"id": "end", "ja": "巻末"}
+  ],
+  "parts": [
+    {
+      "id": "gist", "order": 1, "section": "opening", "ja": "ざっくりいうと", "required": "must",
+      "purpose": "興味の入口。素朴な問い・最初の驚き・読むと何がうれしいか。工事中の断りと、総論へ戻る一文もここに置く",
+      "rule": ["writing.md §5-15", "writing.md §5-16", "stance.md 1-4（総論と各論のあいだ）"],
+      "detect": {"label": ["ざっくりいうと"]},
+      "example": ["design"]
+    },
+    {
+      "id": "caution", "order": 2, "section": "opening", "ja": "注意", "required": "when",
+      "when": "研究の語と、このページの用法がずれる語。本人の見方のページ。訳が Claude によるとき",
+      "purpose": "このページが何でないかを先に断り、語の範囲を取り違えさせない",
+      "detect": {"label": ["注意"]},
+      "example": ["emotion", "soft-skills", "shikan"]
+    },
+    {
+      "id": "question", "order": 3, "section": "opening", "ja": "問い", "required": "must",
+      "purpose": "ページが答える問いを一行で先に置く",
+      "rule": ["stance.md 2-4（問いは説明の前に）"],
+      "detect": {"label": ["問い"]},
+      "example": ["design"]
+    },
+    {
+      "id": "answer", "order": 4, "section": "opening", "ja": "今の答え", "required": "must",
+      "purpose": "問いへの今の答えを先に置く。長いページは、答えの一つ一つから本文の章へ行ける小さな道を添える",
+      "detect": {"label": ["今の答え"]},
+      "example": ["design", "soft-skills"]
+    },
+    {
+      "id": "summary", "order": 5, "section": "opening", "ja": "要点の畳み", "required": "must",
+      "purpose": "辞書の定義・このページの一旦の定義・よくある誤解・このページの視点・効く条件を一枚に並べ、ほかのページから小窓で呼べるようにする",
+      "rule": ["stance.md 2-4（要点の表は畳みにして概要のすぐ下に）"],
+      "detect": {"summary": ["^要点"]},
+      "example": ["design", "psychological-safety"]
+    },
+    {
+      "id": "outline", "order": 6, "section": "opening", "ja": "構成・年表", "required": "when",
+      "when": "部を持つ長いページ（構成）。来歴が長い語（年表）",
+      "purpose": "長いページの道筋や、語の扱いの移り変わりを、本文の前に一目で見せる",
+      "detect": {"label": ["構成", "年表"]},
+      "example": ["me-unnoticed", "thinking"]
+    },
+    {
+      "id": "sayings", "order": 7, "section": "body", "ja": "これまでどう言われてきたか", "required": "must",
+      "purpose": "群盲象を評すように、言われ方を並べる。原文と出典は畳みに",
+      "rule": ["stance.md 1-1", "stance.md 2-4（概念の定義の本文）"],
+      "detect": {"heading": ["どう言われてきた", "いくつもの受け止め方", "受け止め方"]},
+      "example": ["design", "kousou"]
+    },
+    {
+      "id": "origin", "order": 8, "section": "body", "ja": "語はどこから来たか", "required": "must",
+      "purpose": "語の元の意味と、移り変わり（語の来歴）",
+      "detect": {"heading": ["どこから来た", "語の由来", "来歴", "もとは何を指", "誰が作った"], "summary": ["^語の由来"]},
+      "example": ["design", "psychological-safety", "anshin"]
+    },
+    {
+      "id": "why-cut-out", "order": 9, "section": "body", "ja": "なぜ、この語が切り出されたのか", "required": "must",
+      "purpose": "渦の前の段階の一つめ。何が抜けていたので、この語が要ったのか（切り出された文脈）を書く",
+      "rule": ["stance.md 1-3（独立ページでは渦の前の段階も書く・2026-12-06）"],
+      "detect": {"heading": ["切り出され", "何が抜けていた", "なぜ.*要った", "名づけ"]},
+      "example": ["psychological-well-being", "soft-skills", "negative-capability"]
+    },
+    {
+      "id": "research", "order": 10, "section": "body", "ja": "研究は、その語をどう扱ってきたか", "required": "when",
+      "when": "研究の語であるとき",
+      "purpose": "研究の定義・測り方・論争",
+      "detect": {"heading": ["研究は", "研究で", "心理学は", "何で測", "測る"]},
+      "example": ["design", "soft-skills"]
+    },
+    {
+      "id": "neighbors", "order": 11, "section": "body", "ja": "隣の語と、どこが違うか", "required": "when",
+      "when": "混ざりやすい語があるとき",
+      "purpose": "混ざりやすい語と、どこが同じでどこが違うか。誤解の源の多くは隣の語との混ざり",
+      "detect": {"heading": ["との違い", "と、どこが違", "どの言葉が", "ほかの人は.*呼ぶ", "取り違え", "と、信頼", "と信頼"]},
+      "example": ["empathy", "anshin", "metacognition"]
+    },
+    {
+      "id": "shadow-details", "order": 12, "section": "body", "ja": "陰に隠れる細かな事柄", "required": "must",
+      "purpose": "渦の前の段階の二つめ。人が掴みやすい大きさの語の下にある、細かな区別や事例を、分けて見る・群に分ける",
+      "rule": ["stance.md 1-3（独立ページでは渦の前の段階も書く・2026-12-06）"],
+      "detect": {"heading": ["陰に隠れ", "分けて見る", "群に分け", "つの要素", "つの面", "種類と水準"]},
+      "example": ["empathy", "thinking", "psychological-well-being"]
+    },
+    {
+      "id": "definition", "order": 13, "section": "body", "ja": "一旦どう定義するか", "required": "must",
+      "purpose": "このページが置く仮の定義（最終の結論でなく、足場として）",
+      "rule": ["stance.md 2-4（一旦の定義 → まとめ → 出典の畳み）"],
+      "detect": {"label": ["一旦の定義"], "heading": ["一旦どう定義"]},
+      "example": ["design", "kousou", "plan"]
+    },
+    {
+      "id": "facets", "order": 14, "section": "body", "ja": "照らし合わせると、何に見えるか", "required": "when",
+      "when": "面が二つ以上あるとき",
+      "purpose": "定義を、いくつもの面から見て骨にする（一面ずつ・並べると）",
+      "detect": {"heading": ["照らし合わせ", "並べて見る", "並べると", "並べて見え"]},
+      "example": ["design", "anxiety"]
+    },
+    {
+      "id": "five-stages", "order": 15, "section": "body", "ja": "五段階で見る", "required": "must",
+      "purpose": "語が指す現象を、場・波・縁・渦・束の一つの過程として見る。渦の前の段階まで書く。当てられないときは「保留」と書いて残す",
+      "rule": ["stance.md 1-3（2026-12-06）", "stance.md 2-2（当てはめを保留と書いて残す）", "corrections.md 型 B（五段階を格子に使わない）"],
+      "detect": {"heading": ["五段階", "場・波・縁", "波間の渦", "縁と渦"]},
+      "example": ["empathy"]
+    },
+    {
+      "id": "in-this-site", "order": 16, "section": "body", "ja": "プロジェクトデザインの中で、何を指すか", "required": "must",
+      "purpose": "サイトの論との結び目。独立ページはサイトの論の部品で、結び目が無いと浮く",
+      "detect": {"heading": ["プロジェクトデザインの", "Love駆動開発との", "Love駆動開発で", "pjdhiro の", "pjdhiro が"]},
+      "example": ["design"]
+    },
+    {
+      "id": "stage-reception", "order": 17, "section": "body", "ja": "段階によって、どう受け取られうるか", "required": "must",
+      "purpose": "発達段階ごとの受け取られ方。原典の段階の記述と推測を一対にした表（mind-state-words.json の一語）",
+      "rule": ["stance.md 1-3（2026-12-07・#247）"],
+      "detect": {"marker": ["<!--(WORD|STAGE)-TABLE:"], "heading": ["段階によって", "段階ごと"]},
+      "data": "mind-state-words.json#words",
+      "example": ["design", "kousou"]
+    },
+    {
+      "id": "misreadings", "order": 18, "section": "body", "ja": "よくある誤解・では、どうすればよいのか", "required": "when",
+      "when": "誤解が要点の一行に収まらないとき",
+      "purpose": "誤解を、なぜそう受け取られるかと一緒に一つずつ見て、そのあとの扱い方を書く",
+      "detect": {"heading": ["誤解", "取り違え", "受け取り方", "どうすれば"], "summary": ["誤解"]},
+      "example": ["psychological-safety", "intrinsic-motivation"]
+    },
+    {
+      "id": "fact-vs-metaphor", "order": 19, "section": "body", "ja": "どこまでが事実で、どこからがたとえか", "required": "when",
+      "when": "たとえの語（重力の井戸・負債 など）のとき",
+      "purpose": "たとえや仮説の効く範囲を区切る",
+      "detect": {"heading": ["事実", "たとえか", "境目"]},
+      "example": ["gravity-well"]
+    },
+    {
+      "id": "figure-slot", "order": 20, "section": "figure", "ja": "図を入れる所と、頼む文", "required": "must",
+      "purpose": "図を入れるべき所に印を置き、図を作る頼む文を concept-figures.json に置く。ほかの LLM が図だけを作り、作り直せるようにする。図そのものは後でもよい",
+      "rule": ["stance.md 1-3（2026-12-06）"],
+      "detect": {"marker": ["<!--FIGURE:"]},
+      "data": "concept-figures.json#figures",
+      "example": []
+    },
+    {
+      "id": "figure-reading", "order": 21, "section": "figure", "ja": "図の読み方の畳み", "required": "when",
+      "when": "図があるとき",
+      "purpose": "図の読み方・訳・決めたところを、閉じた畳みで添える",
+      "rule": ["writing.md §5-17"],
+      "detect": {"summary": ["図の読み方", "絵を見るとき"]},
+      "example": ["emotional-processing", "gravity-well"]
+    },
+    {
+      "id": "open-questions", "order": 22, "section": "end", "ja": "保持論点", "required": "must",
+      "purpose": "分からないことを、問いの形で残す",
+      "rule": ["stance.md 2-2（不快と混乱は保持論点として残す）", "stance.md 2-3（問いのまま置くものだけを残す）"],
+      "detect": {"heading": ["保持論点", "まだ分からないこと"]},
+      "example": ["design"]
+    },
+    {
+      "id": "used-where", "order": 23, "section": "end", "ja": "このサイトの、どこで使っているか", "required": "when",
+      "when": "ほかのページから部品として呼ばれる語",
+      "purpose": "語がサイトのどのページに出てくるか。呼ぶ側との往復を見せる",
+      "detect": {"heading": ["出てくる場所", "どこで使", "関連", "つながるか"]},
+      "example": ["gravity-well", "negative-capability"]
+    },
+    {
+      "id": "reading-order", "order": 24, "section": "end", "ja": "原典と、読む順", "required": "when",
+      "when": "原典が三つ以上あるとき",
+      "purpose": "読者が原典へ進む道",
+      "detect": {"heading": ["読む順"]},
+      "example": ["metacognition", "thinking"]
+    },
+    {
+      "id": "how-made", "order": 25, "section": "end", "ja": "このページの作り方・出典の確かめ方", "required": "must",
+      "purpose": "どう集め、どう照らしたかを短く書く。推測と原典の区別を読者が確かめられるようにする",
+      "rule": ["stance.md 2-6（方法の説明はコンテンツとして残す）", "corrections.md 型 F（方法の説明は巻末に、淡々と）"],
+      "detect": {"heading": ["作り方", "集め方", "確かめ方"], "summary": ["作り方", "集め方", "確かめ方"]},
+      "example": ["soft-skills", "self-realization"]
+    },
+    {
+      "id": "sources", "order": 26, "section": "end", "ja": "出典", "required": "must",
+      "purpose": "章ごとに原典を示す。原典へのリンクは義務（sources.md §10）",
+      "rule": ["stance.md 2-6（載せた出典は読む人が確かめられるように）"],
+      "detect": {"summary": ["^出典", "^詳しく"], "marker": ["<!--REF:"], "line": ["^出典："]},
+      "example": ["design"]
+    },
+    {
+      "id": "aside", "order": 27, "section": "end", "ja": "寄り道・調査中の論", "required": "when",
+      "when": "本筋から外れるが面白い話があるとき。まだ照らしていない論を名前だけ出すとき",
+      "purpose": "本筋から外れる話と、照らす前の論を、本筋の外に置く",
+      "detect": {"summary": ["寄り道"], "heading": ["寄り道", "調査中"]},
+      "example": ["nondual", "self-realization"]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "概念ページの図の頼む文と状態",
+  "version": "2026-12-07",
+  "about": "概念ページに図（インフォグラフィック）を入れる所と、図を作る頼む文の正本。正本 md には <!--FIGURE:id--> の印だけを置き、頼む文・状態・画像はここに置く。組み立て（pd/scripts/concept_pages_markup.py）は status が live の図だけを印の所に差し込み、none・draft・stale の印は消す（古い図を隠すのも、ここで status を stale にするだけ）。prompt は、ほかの LLM にそのまま渡して図だけを作り直せる文にする。決まりは docs/rules/concept-pages.md の「図の印と頼む文」。#248・2026-12-07。",
+  "status_meaning": {
+    "none": "所と頼む文だけ。図はまだ無い",
+    "draft": "図の下書きがあるが、公開しない",
+    "live": "公開する。印の所に差し込む",
+    "stale": "図が依る正本の章が変わり、図が古い。作り直すまで隠す"
+  },
+  "template": {
+    "id": "（ページの id）-（図の短い名）",
+    "page": "concept-pages.json のページの id",
+    "anchor": "印を置く所（どの章の、どの段の後か）",
+    "purpose": "この図が見せる一点を一文で",
+    "prompt": "ほかの LLM にそのまま渡せる頼む文。見せる一点・縦横比・色の決まり（pd/src/styles/tokens.css）・入れる語・入れてはならない語・依る正本の章を書く",
+    "inputs": ["READER-（ページ）.md の依る章の題"],
+    "status": "none",
+    "image": null,
+    "alt": null,
+    "caption": null,
+    "reading": null,
+    "made_with": null,
+    "updated": null,
+    "stale_when": "図が依る章を直したとき"
+  },
+  "figures": []
+}

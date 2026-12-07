@@ -154,6 +154,7 @@
 
 1. 正本の READER (MD) を編集する
 2. 再生成: `python3 scripts/build-reader-lp.py`
+   - 概念ページ（#248）の印：部品の印 `<!--CP:部品の id-->` は組み立てで消え、図の印 `<!--FIGURE:id-->` は `knowledge/research/concept-pages/concept-figures.json` で status が live の図だけが差し込まれる（ほかは消える）。決まりは `docs/rules/concept-pages.md`、穴の表の作り直しは `python3 -I scripts/concept-pages-audit.py --write`
    - 直書き HTML（gravity-love 等）も含め、commit 前に `node scripts/reader-self-defense-lint.mjs` で「ルールへの言い訳」の地の文がないことを確認（執筆ルール 24）
 3. develop に commit → main へマージで公開（GitHub Pages。反映まで数分〜10分）
 

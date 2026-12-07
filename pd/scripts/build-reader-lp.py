@@ -1503,6 +1503,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import method_conditions_markup
     body_md, mc_files = method_conditions_markup.expand(body_md)
     date_paths += [str(p) for p in mc_files]
+    # 概念ページ（#248）：部品の印 <!--CP:…--> は消し、図の印 <!--FIGURE:id--> は concept-figures.json の live の図だけを差し込む
+    import concept_pages_markup
+    body_md, cp_files = concept_pages_markup.expand(body_md)
+    date_paths += [str(p) for p in cp_files]
     rmap = RELEASE_MAPS.get(OUT.name)
     if rmap:
         date_paths.append(str(rmap[1]))
