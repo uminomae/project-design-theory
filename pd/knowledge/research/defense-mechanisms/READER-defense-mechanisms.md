@@ -194,7 +194,7 @@ ICD-11 は、パーソナリティ障害を型で分ける分類をやめ、人�
 
 冒頭の表で、同じ自己愛性が三つの水準に挙がっていたことと並べると、型と重さは、別々に動くものとして見られていると読めます（このページの読み）。
 
-型と重さを掛けて、いまの心の状態を見直す見方は、「[守りたい穴とは](protected-holes.html)」で試しています。
+型と重さを掛けて、いまの心の状態を見直す見方は、「[恐れの種類とは](protected-holes.html)」で試しています。
 
 出典：[Bach & First (2018)](https://doi.org/10.1186/s12888-018-1908-3) *BMC Psychiatry* 18:351（[PMC6206910](https://pmc.ncbi.nlm.nih.gov/articles/PMC6206910/) の本文で確認。要旨・節「Background」「Application of severity and traits in clinical treatment」）
 

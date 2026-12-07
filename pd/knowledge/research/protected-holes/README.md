@@ -1,10 +1,10 @@
-# 守りたい穴とは
+# 恐れの種類とは
 
 正本は `READER-protected-holes.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-protected-holes-template.html`）→ `pd/reader/protected-holes.html`。工事中（noindex・`creativeWorkStatus: Draft`）。見方の軸を試すための叩き台で、HOME・棚・サイトマップ・llms には載せない。
 
 ## 起点
 
-`docs/rules/stance.md` 1-4 の止観の行の下（2026-12-07）：本人は、段階でなく、性格・気質・恐れの種類で分けた細かな見取り（リソの型 × レベルの 81 通りのようなもの）で心を見ている。段階で分けるのは数ある視点の一つ。この見方を置く概念ページとして作った。判断のページで選ばれた形は `docs/rules/decisions.md` の「守りたい穴とは」の行。
+`docs/rules/stance.md` 1-4 の止観の行の下（2026-12-07）：本人は、段階でなく、性格・気質・恐れの種類で分けた細かな見取り（リソの型 × レベルの 81 通りのようなもの）で心を見ている。段階で分けるのは数ある視点の一つ。この見方を置く概念ページとして作った。判断のページで選ばれた形は `docs/rules/decisions.md` の「恐れの種類とは」の行。
 
 ## 言い方の出所
 

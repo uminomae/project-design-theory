@@ -566,7 +566,7 @@
     },
     {
       "id": "protected-holes",
-      "title": "守りたい穴とは",
+      "title": "恐れの種類とは",
       "type": "concept",
       "src": "pd/knowledge/research/protected-holes/READER-protected-holes.md",
       "html": "pd/reader/protected-holes.html",

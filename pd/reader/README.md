@@ -87,7 +87,7 @@
 | `emotion.html` | `knowledge/research/emotion/READER-emotion.md`（感情とは・工事中・noindex。感情の語の受け止め方、各説への一覧表、見方の共通点、力動の試作への案内） | flow |
 | `emotion-history.html` | `knowledge/research/emotion/READER-emotion-history.md`（感情は、どう言われてきたか・工事中・noindex。デカルトから近年の心理学・神経科学まで、一覧表の15項目の詳説と出典） | flow |
 | `falling.html` | `knowledge/research/falling/READER-falling.md`（Falling とは・副題「引かれてなってしまうことの定義と図」・2026-12-05・工事中・noindex。定義と図の部品：定義の一文と、それを図で示した「能動・受動と Falling を、発達の円に置く（試し）」だけを置く。論は足していない。HOME の Falling の節の棚の先頭と、Love と駆動源を見るページの一項に置く） |
-| `protected-holes.html` | `knowledge/research/protected-holes/READER-protected-holes.md`（守りたい穴とは・副題「型と重さで、いまの心の状態を見直す」・2026-12-07・工事中・noindex・叩き台。三つの切り分け〔九・十・五〕と発達のレベル〔リソ〕を並べ、型 × レベルを状態の見取りとして読む。型 × レベルの見取りの中身は工事中。HOME・棚・サイトマップに載せず、性格とは・心理的防衛機制とは・発達段階と心理的防衛機制から一文で指す） | flow |
+| `protected-holes.html` | `knowledge/research/protected-holes/READER-protected-holes.md`（恐れの種類とは・副題「型と重さで、いまの心の状態を見直す」・2026-12-07・工事中・noindex・叩き台。三つの切り分け〔九・十・五〕と発達のレベル〔リソ〕を並べ、型 × レベルを状態の見取りとして読む。型 × レベルの見取りの中身は工事中。HOME・棚・サイトマップに載せず、性格とは・心理的防衛機制とは・発達段階と心理的防衛機制から一文で指す） | flow |
 | `shikan.html` | `knowledge/research/shikan/READER-shikan.md`（止観とは・副題「止と観の来歴と、pjdhiro の止観」〔仮〕・2026-11-25・工事中・noindex。経の二つ一組・天台の智顗・禅・pjdhiro の止観・原典と並べた読み。止観に触れる読み物のリンクを集める置き場） |
 | `einstein-rosen-bridge.html` | `knowledge/research/einstein-rosen-bridge/READER-einstein-rosen-bridge.md`（つながっているのに、通れない橋・2026-11-28・工事中・noindex。「愛は、重力に似ていないか」の 4 章の畳み「橋の先」と、Love駆動開発のワームホールの段から切り出した物理の解説のモジュール） | flow |
 | `looking-closer.html` | `knowledge/research/looking-closer/READER-looking-closer.md`（細かく見ていくと、何が起きるか・2026-11-28・工事中・noindex。「愛は、重力に似ていないか」の 4 章の「電子を細かく見ていくと起きること」と、2 章の寄り道の素粒子の段から切り出したモジュール。ブラックホールの段は重力の井戸とはへ移した） | flow |
