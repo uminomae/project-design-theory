@@ -3,7 +3,7 @@
 <div class="reader-lead glow-card" id="cd-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>理解負債は、AI が書いたものを理解しないまま先へ進む危うさを指して生まれた語です。けれども、使うものに理解が追いつかない差は、文字の時代からずっとありました。何世代も積もったその負債は、AI で清算されるのでしょうか。</p>
 <p>pjdhiro の問いに、Claude が調べて答えています。今の答えは、清算は AI で起きるかもしれない、です。返して終えるだけでなく、常識の土台ごと替わることもありえます。一人の人生の中にも、同じ形の負債が残るように見えます。</p>
-<p>🚧 まだ中途半端なページです。時代の表と、清算の章の五段階の表の一部は工事中です。</p>
+<p>🚧 まだ中途半端なページです。時代の表と、清算の章の五段階の表の一部は工事中です。いま開いている差を、これからどう扱えるのか、という対処も、まだ書けていません。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -30,7 +30,7 @@
 | ほかの負債も、同じ形なのか | 名が似ていることとは別に、技術・組織・心・理解負債の中身を並べると、似た形が見える | 清算の向こうにあるものの広がり | [第四章](#ほかの負債も同じ形なのか) |
 | 人は、なぜ負債を負うのか | 先へ進みたいから負い、負ったから恐れる。欲と恐れは、同じ負債の両面（pjdhiro） | 清算しにくさの源 | [第五章](#人はなぜ負債を負うのか) |
 | AI は、知識の負債を清算するのか | 返す・畳むに加え、土台ごと替わる向きがありうる。今は AI の波が既存のものと衝突している最中（pjdhiro）。神への信が退くと、負い目は解けることも、内へ向かうこともある（ニーチェ） | 清算は、負い目を解くことにも、内へ閉じることにもなりうる | [第六章](#ai-は何世代も積もった知識の負債を清算するのか) |
-| いま開いている差を、どう扱えるのか | 昔の議論からは、作る量と速さを絞る・理解の仕方を変える、の二つの向きが読める。同じ AI が、差を広げる向きにも埋める向きにも効く | 清算を待つあいだの、差の扱い方 | [第七章](#いま開いている差をどう扱えるのか) |
+| いま開いている差を、どう扱えるのか | 🚧 工事中。これからの対処は、まだ書けていない。昔の議論に書かれた対処の手がかりと、同じ AI が差を広げる向きにも埋める向きにも効く、という読みまでを置いている | 清算を待つあいだの、差の扱い方 | [第七章](#いま開いている差をどう扱えるのか) |
 | 心の成長にも、負債は残るのか | 一つの科目に打ち込んだ年月に、育ったものと、あとに残ったものがある。超えたものは消えずに残り、返し方は人それぞれにありうる | 一人の人生の中にも、清算されうる負債が残る | [第八章](#心の成長にはどんな負債が残るのか) |
 
 </div>
@@ -633,6 +633,8 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 
 <a id="cd-coping"></a>ここからは、清算の行き先とは別に、いま開いている差をどう扱えるのかを見ます。まず、昔の議論に書かれた、対処の手がかりを並べます。
 
+🚧 工事中です。いま開いている差を、これからどう扱えるのか、という対処は、まだ書けていません。
+
 ### <span class="toc-sec"></span>昔の議論には、どんな対処の手がかりがあるのか
 
 向きの列は、それぞれの記述から、このページが読み取ったものです。
@@ -646,21 +648,6 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 | 情報の豊かさ | サイモン（p.42–43） | 情報を処理する仕組みが注意の求めを減らすのは、作り出すより多く吸い込むとき、つまり話すより多く聞いて考えるときだけ。注意を節約するには、情報を濃くするものでなければならない | 濃くして返す |
 
 </div>
-
-### <span class="toc-sec"></span>対処は、どの二つの向きに分かれるのか
-
-これまでの対処は、二つの向きに分かれて見えます。振り分けは、このページの読みです。
-
-<div class="tablefit ks-stack">
-
-| 向き | 当たる記述 |
-|---|---|
-| 理解できる量に合わせて、作る量と速さを絞る | エラスムスが刷る者の勝手を嘆いたこと。ゴーマンが挙げた、AI の提案を自分が理解して同意するまで入れない・小さく刻んで理解する量を減らす・読みやすいコード・速い自動テスト（テストは、古いコードのときと同じく、とゴーマンは書く） |
-| 理解の仕方を変える | ソクラテスが、書かれた言葉より、学ぶ人の魂に書かれ、自らを守れる言葉を上に置いたこと。ナウアの、理論を受け継ぐには、理論を持つ人のそばで働くことが要る（参考：[理解負債とは](comprehension-debt-term.html#cdt-naur)）。キーガンの、もっと多く知るだけでなく、違う仕方で知る |
-
-</div>
-
-二つの向きは、どちらか一つを選ぶものでなく、同じ差に両側から近づくものなのかもしれません。
 
 #### 情報を濃くして返す使い方は、盾になるのか
 
@@ -814,7 +801,7 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 
 <details><summary>出典</summary>
 
-出典：『パイドロス』275d–276a は、ジョウエットの英訳（[Project Gutenberg #1636](https://www.gutenberg.org/ebooks/1636)。本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/1/6/3/1636/1636.txt) の写しで確認。「if you want to know anything and put a question to one of them, the speaker always gives one unvarying answer」「they are tumbled about anywhere among those who may or may not understand them, and know not to whom they should reply」「an intelligent word graven in the soul of the learner, which can defend itself」）／エラスムスは、節「[社会が変わるたびに、同じ形の差は起きてきたか](#社会が変わるたびに同じ形の差は起きてきたか)」の出典の版の同じ項（「Non licet cuiuis pistorem esse」「quaestus est nulli mortalium interdictus」「nonnullam mali partem inuehit horum impunita licentia」）／Simon (1971) の書誌と写しは、[AI の時代に、差になるスキルは何か](capacity-after-ai.html#注意は思考の手前にあるのかもしれない)の出典（p.42 の「An information-processing subsystem (a computer or new organization unit) will reduce the net demand on the rest of the organization's attention only if it absorbs more information previously received by others than it produces—that is, if it listens and thinks more than it speaks」、p.43 の「To be an attention conserver for an organization, an information-processing system … must be an information condenser」）／Gorman (2025)「[The AI-Ready Software Developer #10 – Comprehension Debt](https://codemanship.wordpress.com/2025/10/26/the-ai-ready-software-developer-10-comprehension-debt/)」2025-10-26（本文で確認。「This is the main reason I don't let "AI" coding assistants directly affect my source code without running suggestions by me first.」「Working in small steps, solving one problem at a time, really helps here.」「And, just as with legacy code, the big one is fast automated tests.」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8) の再録 p.235（[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)。「program revival, that is reestablishing the theory of a program merely from the documentation, is strictly impossible」。書誌と写しは[理解負債とは](comprehension-debt-term.html#理解負債は新しい差なのか)の出典）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。要るときに理解を作り直す段）／Huang ほか (2025)「[How AI is transforming work at Anthropic](https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic)」Anthropic、2025-12-02（企業の公式の頁の本文で確認。社員 132 人への調査・53 人へのインタビュー・社内の Claude Code の記録の分析。「supervising Claude requires the very coding skills that may atrophy from AI overuse」）
+出典：『パイドロス』275d–276a は、ジョウエットの英訳（[Project Gutenberg #1636](https://www.gutenberg.org/ebooks/1636)。本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/1/6/3/1636/1636.txt) の写しで確認。「if you want to know anything and put a question to one of them, the speaker always gives one unvarying answer」「they are tumbled about anywhere among those who may or may not understand them, and know not to whom they should reply」「an intelligent word graven in the soul of the learner, which can defend itself」）／エラスムスは、節「[社会が変わるたびに、同じ形の差は起きてきたか](#社会が変わるたびに同じ形の差は起きてきたか)」の出典の版の同じ項（「Non licet cuiuis pistorem esse」「quaestus est nulli mortalium interdictus」「nonnullam mali partem inuehit horum impunita licentia」）／Simon (1971) の書誌と写しは、[AI の時代に、差になるスキルは何か](capacity-after-ai.html#注意は思考の手前にあるのかもしれない)の出典（p.42 の「An information-processing subsystem (a computer or new organization unit) will reduce the net demand on the rest of the organization's attention only if it absorbs more information previously received by others than it produces—that is, if it listens and thinks more than it speaks」、p.43 の「To be an attention conserver for an organization, an information-processing system … must be an information condenser」）／[Naur (1985)](https://doi.org/10.1016/0165-6074(85)90032-8) の再録 p.235（[写し](https://pages.cs.wisc.edu/~remzi/Naur.pdf)。「program revival, that is reestablishing the theory of a program merely from the documentation, is strictly impossible」。書誌と写しは[理解負債とは](comprehension-debt-term.html#理解負債は新しい差なのか)の出典）／Osmani (2026)「[Critical thinking when agents do the work](https://x.com/addyosmani/status/2117512471930167377)」著者の X の記事、2026-11-03（本文で確認。要るときに理解を作り直す段）／Huang ほか (2025)「[How AI is transforming work at Anthropic](https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic)」Anthropic、2025-12-02（企業の公式の頁の本文で確認。社員 132 人への調査・53 人へのインタビュー・社内の Claude Code の記録の分析。「supervising Claude requires the very coding skills that may atrophy from AI overuse」）
 
 </details>
 
