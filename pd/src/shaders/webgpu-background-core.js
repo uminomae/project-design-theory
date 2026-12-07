@@ -159,8 +159,13 @@ function updateScrollTarget(scrollState) {
   scrollState.target = maxScroll > 0 ? Math.max(0, Math.min(1, window.scrollY / maxScroll)) : 0;
 }
 
+// WebGL 版（main.js ほか）と同じく、一フレームに進める量に上限を付ける。
+// 上限が無いと、背景がスクロールの操作にそのまま付いてきて速く見える。
+const MAX_SCROLL_STEP = () => window.__shaderScrollStep || 0.002;
+
 function tickScroll(scrollState) {
-  scrollState.current += (scrollState.target - scrollState.current) * 0.02;
+  const delta = (scrollState.target - scrollState.current) * 0.02;
+  scrollState.current += Math.sign(delta) * Math.min(Math.abs(delta), MAX_SCROLL_STEP());
 }
 
 function getResolution() {
