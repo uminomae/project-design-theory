@@ -1,5 +1,8 @@
 // HOME の図「理解負債とは」を canvas に描く。形は hero-debt-figure.mjs（静止画と同じ）。
-import { frameLines, camera, project } from './hero-debt-figure.mjs';
+import { frameLines, camera, project, ENDS } from './hero-debt-figure.mjs';
+
+// 切り替えの前に、終わりの絵を見せておく秒数。表示時間が短いと、この分を残して早回しする。
+const HOLD = 1.2;
 
 export function createDebtPreview(canvas) {
     const ctx = canvas.getContext('2d');
@@ -10,7 +13,9 @@ export function createDebtPreview(canvas) {
     let width = 0;
     let height = 0;
 
-    return (seconds) => {
+    return (elapsed, duration) => {
+        const room = duration > 0 ? duration - HOLD : ENDS;
+        const seconds = elapsed * Math.max(1, ENDS / Math.max(room, 1));
         const w = canvas.clientWidth;
         const h = canvas.clientHeight;
         if (!w || !h) return false;

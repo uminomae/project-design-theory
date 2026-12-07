@@ -3,8 +3,13 @@
 // three.js を使わず、線を 2D に投影する。DOM に触れないので、静止画（SVG）を作るスクリプトからも使う。
 // 段：貸借対照表 → 右の列を V の軸へ倒す → 債務者（手前）と債権者（奥）の損益の面を立てる
 //     → 満期の V を動かす → 同じ人なら、二枚を重ねて一本の線 V −（B＋E）にする。
+// 時間（秒）：HOME のスライドの表示（8 秒）のうちに、一本の線に重ねたところまで見せる。
+//   0〜0.7 貸借対照表のまま → 0.7〜1.9 倒す → 2.0〜3.0 面を立てる → 3.0〜5.6 満期の V
+//   → 5.6〜6.5 一本に重ねる → 終わりの絵のまま。ENDS（6.5 秒）を過ぎたら、あとは終わりの絵を見せる間。
+// 表示時間がもっと短いときは、hero-debt-preview.js が時間を早回しして、ENDS が切り替えの前に来るようにする。
 
-export const CYCLE = 16;
+export const CYCLE = 9;
+export const ENDS = 6.5;
 const B = 100, E = 40, VMAX = 200, ZS = 30, W = 40, D = 16, TH = 0.12;
 const sh = v => Math.max(0, v - B) - E;
 const cr = v => Math.min(v, B) - B;
@@ -22,10 +27,10 @@ function boxEdges(cx, cy, cz, w, h, d, map) {
 
 export function frameLines(seconds) {
   const t = ((seconds % CYCLE) + CYCLE) % CYCLE;
-  const fall = ease(clamp((t - 2.2) / 2));
-  const rise = ease(clamp((t - 4.6) / 1.8));
-  const merge = ease(clamp((t - 12.4) / 1.8));
-  const out = ease(clamp((t - 15.2) / 0.8)); // 終わりに薄くして、初めの絵へ戻す
+  const fall = ease(clamp((t - 0.7) / 1.2));
+  const rise = ease(clamp((t - 2.0) / 1.0));
+  const merge = ease(clamp((t - 5.6) / 0.9));
+  const out = ease(clamp((t - 8.3) / 0.7)); // 終わりに薄くして、初めの絵へ戻す
   const keep = 1 - out;
   const L = [];
   const add = (pts, a, o = {}) => { if (a * keep > 0.004) L.push({ pts, a: a * keep, w: o.w || 0.7, gold: !!o.gold, dash: !!o.dash }); };
@@ -67,7 +72,7 @@ export function frameLines(seconds) {
 
   // 満期の V：金の線と、その V での損益の柱
   if (rise > 0.5) {
-    const s = clamp((t - 6.4) / 6);
+    const s = clamp((t - 3.0) / 2.6);
     const v = Math.round(VMAX / 2 - (VMAX / 2) * Math.cos(Math.PI * 2 * s * 1.25 + 0.4) * 0.98);
     const ga = clamp((rise - 0.5) * 2);
     add([[v, -110, -ZS], [v, -110, ZS], [v, 70, ZS], [v, 70, -ZS], [v, -110, -ZS]], 0.45 * ga, { gold: true, dash: true });
@@ -84,7 +89,7 @@ export function frameLines(seconds) {
 // 見る向き：初めは貸借対照表を正面から、倒すと斜め上から。少しだけ揺らす
 export function camera(seconds) {
   const t = ((seconds % CYCLE) + CYCLE) % CYCLE;
-  const k = ease(clamp((t - 2.2) / 3));
+  const k = ease(clamp((t - 0.7) / 1.8));
   const sway = Math.sin(seconds * 0.35) * 0.06;
   return {
     yaw: lerp(0.05, -0.4, k) + sway,
