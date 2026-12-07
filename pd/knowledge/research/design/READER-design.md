@@ -94,7 +94,7 @@
 
 ブキャナンは、この四つは、物の種類の区分であるだけでなく、どのデザイナーにも開かれた「発明の場」だ、と書いています。四つは互いにつながっていて、どれが先ということもありません。見た目の形は、一つめと二つめの領域の出発点にあたりますが、どちらの領域もそこから広がってきた、という書き方です。
 
-デザインがまだ無いものに向かう働きであることは、ブキャナンの論の芯にもあります。デザインの問題が定まらないのは、デザインには、デザインする人が構想するもののほかに、決まった対象が無いからだ、と彼は書いています。この論点は、デザインの研究者のリッテルと、都市計画の研究者のウェバーが、社会の計画（政策）の問題を「厄介な（wicked）」問題と呼んだことを受けています（「[プロジェクトデザイン概論](susumekata.html#ps-plan)」の章「計画とは」）。デザインする人は、まだ存在しない一つのものを構想し、計画することに関わる、と同じ論文の注は書いています。職業のデザイナーは、物を計画する力だけでなく、構想する力でも認められるべきだ、というのが、同じ頁の別の注の主張です。
+デザインがまだ無いものに向かう働きであることは、ブキャナンの論の芯にもあります。デザインの問題が定まらないのは、デザインには、デザインする人が構想するもののほかに、決まった対象が無いからだ、と彼は書いています。この論点は、デザインの研究者のリッテルと、都市計画の研究者のウェバーが、社会の計画（政策）の問題を「厄介な（wicked）」問題と呼んだことを受けています（「[計画とは](plan.html#計画はなぜ外れるとされているか)」）。デザインする人は、まだ存在しない一つのものを構想し、計画することに関わる、と同じ論文の注は書いています。職業のデザイナーは、物を計画する力だけでなく、構想する力でも認められるべきだ、というのが、同じ頁の別の注の主張です。
 
 ブキャナンは、意思決定の研究者のサイモンが『システムの科学』で書いた、人間の固有の研究はデザインの科学だ、技術の教育の一部としてだけでなく、教養ある人すべての芯の学として、という一文も引いています。サイモン自身のデザインの定義は、次の章で見ます。
 
@@ -102,7 +102,7 @@
 
 <details><summary>出典</summary>
 
-出典：Buchanan (1992) "Wicked Problems in Design Thinking", *Design Issues* 8(2):5–21（[DOI 10.2307/1511637](https://doi.org/10.2307/1511637)。[MIT の教員のページに置かれた誌面の写し](https://web.mit.edu/jrankin/www/engin_as_lib_art/Design_thinking.pdf)で本文を確認。p.5〔一つの定義では覆いきれないこと・職人の仕事から新しい教養へ〕、p.8〔「the plan, project, or working hypothesis which constitutes the "intention" in intentional operations」〕、pp.9–10〔四つの領域・「places of invention」〕、p.16〔「design has no special subject matter of its own apart from what a designer conceives it to be」〕、p.17 の注 42〔「conceiving and planning a particular that does not yet exist」〕と注 44〔「conceive products as well as plan them」〕、p.9 と注 11〔Simon の注の表記は 1968, p.83。初版の刊行は 1969 年〕）。リッテルとウェバーの出典は「[プロジェクトデザイン概論](susumekata.html#ps-plan)」の章「計画とは」の出典による。
+出典：Buchanan (1992) "Wicked Problems in Design Thinking", *Design Issues* 8(2):5–21（[DOI 10.2307/1511637](https://doi.org/10.2307/1511637)。[MIT の教員のページに置かれた誌面の写し](https://web.mit.edu/jrankin/www/engin_as_lib_art/Design_thinking.pdf)で本文を確認。p.5〔一つの定義では覆いきれないこと・職人の仕事から新しい教養へ〕、p.8〔「the plan, project, or working hypothesis which constitutes the "intention" in intentional operations」〕、pp.9–10〔四つの領域・「places of invention」〕、p.16〔「design has no special subject matter of its own apart from what a designer conceives it to be」〕、p.17 の注 42〔「conceiving and planning a particular that does not yet exist」〕と注 44〔「conceive products as well as plan them」〕、p.9 と注 11〔Simon の注の表記は 1968, p.83。初版の刊行は 1969 年〕）。リッテルとウェバーの出典は「[計画とは](plan.html)」の出典による。
 
 </details>
 
@@ -114,25 +114,59 @@
 
 経営とデザインの研究者のヨハンソン＝シェルドベリ、ウディラ、チェティンカヤは、2013 年の論文で、デザイン思考をめぐる 168 の文献を土台に調べ、デザイン思考の語りを二つに分けて論じました。一つは「デザイナーらしい考え方（designerly thinking）」です。職業のデザイナーの実践を学問として組み立て、デザイナーの言葉にならない力をどう解釈するかを論じる、デザインの学問に根を持つ語りです。もう一つは、経営の語りの中の「デザイン思考」です。デザインの実践と力が、デザインの外で、デザインを学問として学んでいない人たちのために、またその人たちとともに、とくに経営の中で使われる語りで、著者たちは、デザイナーらしい考え方を簡単にした版、と書いています。
 
-デザイナーらしい考え方の側には、根の違う五つの流れがある、と著者たちは整理しています。
+デザイナーらしい考え方の側には、根の違う五つの流れがある、と著者たちは整理しています（論ごとに文献を足し引きして）。この整理に沿って並べます。
 
-- 人工物を創ること（サイモン 1969）
-- 省みながら進める実践（ショーン 1983）
-- 問題を解く営み（ブキャナン 1992。リッテルとウェバー 1973 を受けて）
-- ものごとの意味をつかむ推論の仕方（ローソン・クロス）
-- 意味を創ること（クリッペンドルフ 2006）
+**人工物を創ること（サイモン）**<br>意思決定と問題解決を研究したサイモンは、職業のデザイナーは技術者だけではない、今ある状況を、より好ましいものへ変えることを目指して、行為の道筋を考え出す人は、みなデザインしている、と書いています（1996 年の版）。建築家が手持ちの決まった設計を使わずに家を設計するような仕事は、はじめは案を試す決まった基準も、問題の広がりも定まらない、構造の定まらない問題の側にある、とも書いています（1973 年）。サイモンが座長を務めた全米科学アカデミーの報告は、課題を決めること、目標を置くこと、行為をデザインすることを、ふつう問題解決と呼ぶ、と書いています（1986 年）。
+
+**省みながら進める実践（ショーン）**<br>専門家が実践の中でどう考えるかを研究したショーンは、思わぬことに出会うと、デザインする人は、している最中に、していることを考え、それをその先のすることに生かすことで応じることがある、と書いています（行為の中の省察）。例に、互いと自分の音を聴きながら演奏を変えていく、即興のジャズの奏者たちを挙げています（1996 年）。設計する人は、見て、手を動かし、もう一度見る、という繰り返しの中で、意図そのものを育てていく、とも描きました（1992 年）。
+
+**問題を解く営み（リッテルとウェバー、ブキャナン）**<br>リッテルとウェバーは、社会の計画の問題は、はっきりと定義できない「厄介な（wicked）」問題だ、と書きました（1973 年）。リッテルは、デザイナーが扱う問題の多くもこの厄介な問題だ、と論じていました。ブキャナンの「デザイン思考における厄介な問題」（1992 年）も、この流れに置かれています。
+
+**意味をつかむ推論の仕方（ローソン、クロス）**<br>著者たちがこの流れに挙げるのは、デザインの研究者ローソンとクロスです。クロスは、教育には科学と人文に並ぶ「第三の領域」が欠けている、という王立美術大学（RCA）の研究の結論と、アーチャーたちがそれをデザインと呼んだことを受けて、デザインに固有の知り方を論じました（1982 年）。推論の形からは、デザインの研究者ドルストが、目指す価値だけが分かっているときに、作るもの（何を）とその働き方（どのように）を同時に作り出すことが、デザイン思考の芯と見られることが多い、と書いています（2010 年）。
+
+**意味を創ること（クリッペンドルフ）**<br>著者たちは、五つめの流れに、クリッペンドルフ（2006 年）の、デザインを意味を創ることとして見る論を挙げています。
 
 著者たちは、この五つは競い合うものでなく、並んで育ちうる、と書いています。経営の側の語りには、三つの出どころを挙げています。デザイン会社 IDEO の仕事のやり方、組織の定まらない問題に向き合うやり方と経営者に要る力（ダンとマーティン 2006・マーティン 2009）、経営の理論の一部（ボーランドとコロピー 2004）の三つです。経営の側の語りは、デザイナーらしい考え方より表面的で、学問の根が浅く、デザイナーらしい考え方をほとんど引かない、とも著者たちは見ています。
 
 五つの流れは、どれも、デザインを、創る・省みる・問題を解く・意味をつかむ・意味を創る、という働きの側から書いています。見た目の形は、どの流れでも、芯の語に置かれていません。一方で、経営の側の語りのうち、IDEO の仕事のやり方から出た語りは、デザインを、段取りとして持ち運べるやり方の側に寄せて語ってきました。著者たちは、ボーランドとコロピーの語りを、段取りより考え方の構えの側に寄るものとして分けています。デザインを見た目の形だけに狭める読みと、段取りのパッケージだけに狭める読みは、向きは違っても、手前の働きの広さを落とす所が似ているのかもしれません。
 
-著者たちは、サイモンのデザインの定義として、今ある状態を、より好ましい状態へ変えること、という言い方を挙げています（著者たちは、サイモンの 1996 年の版の 4 ページからの引用としていますが、その頁にこの文はありません）。サイモン自身は、その版の 111 ページで、職業のデザイナーは技術者だけではない、今ある状況を、より好ましいものへ変えることを目指して、行為の道筋を考え出す人は、みなデザインしている、と書いています。
+著者たちは、サイモンのデザインの定義として、今ある状態を、より好ましい状態へ変えること、という言い方を挙げています（著者たちは、サイモンの 1996 年の版の 4 ページからの引用としていますが、その頁にこの文はありません）。サイモン自身の近い文は、同じ版の 111 ページの、みなデザインしている、という文です。
 
 <details><summary>出典</summary>
 
 出典：[Johansson-Sköldberg, Woodilla & Çetinkaya (2013)](https://doi.org/10.1111/caim.12023) "Design Thinking: Past, Present and Possible Futures", *Creativity and Innovation Management* 22(2):121–146（[教員のサイトに置かれた誌面の写し](https://www.punyamishra.com/wp-content/uploads/2018/08/Johansson-Sk%C3%B6ldberg_2013_DT_past_present_future.pdf)で本文を確認。p.121〔要旨：五つの流れは競い合わず並んで育ちうること・経営の語りは表面的で学問の根が浅く、デザイナーらしい考え方をほとんど引かないこと〕、p.122〔168 の文献〕、p.123〔二つの語りの定義。「a simplified version of 'designerly thinking'」〕、p.124〔五つの流れ・サイモンの定義の引用「the transformation of existing conditions into preferred ones」(Simon, 1996: 4)〕、p.128〔経営の側の三つの出どころ〕）。日本語の訳は Claude によります。
 
 出典：Simon (1996) *The Sciences of the Artificial*, 3rd ed., MIT Press（[コーネル大学の研究室（Architectural Robotics Lab）のサイトに置かれた写し](https://arl.human.cornell.edu/linked%20docs/Simon_Sciences_of_the_Artificial.pdf)で本文を確認。p.111〔「Everyone designs who devises courses of action aimed at changing existing situations into preferred ones.」〕、p.113〔初版の刊行は 1969 年〕、p.138〔人間の固有の研究はデザインの科学だ、の文。この版では「in large part」が付く〕）。日本語の訳は Claude によります。
+
+<p class="ps-def-head"><strong>クロス（1982）</strong>：教育に欠けている、科学と人文に並ぶ「第三の領域」（王立美術大学の研究で、アーチャーたちがデザインと呼んだもの）から、デザインに固有の知り方を論じる。</p>
+
+原文は "A principal outcome of the Royal College of Art's research project on Design in General Education was the re-statement of a belief in a missing 'Third Area' of education (RCA, 1979)." で、続けて、アーチャー（1979）と王立美術大学の同僚たちが、それを "Design with a capital D" と呼んだ、と書いています。
+
+出典：Cross (1982) "Designerly ways of knowing", *Design Studies* 3(4):221–227（[DOI 10.1016/0142-694X(82)90040-0](https://doi.org/10.1016/0142-694X(82)90040-0)。誌面の前の版である、Open University の Design Education Research Note 9〔1982 年 1 月〕の [Wayback の記録](https://web.archive.org/web/20240330215527/https://oro.open.ac.uk/88976/1/DERN09.pdf)で本文を確認。第 1 節）。
+
+<p class="ps-def-head"><strong>サイモン（1973）</strong>：建築家が手持ちの決まった設計を使わずに家を設計するような仕事は、はじめは案を試す決まった基準も、問題の広がりも定まらない、構造の定まらない問題の側にある。</p>
+
+家の設計の節（p.187）は、建築家が棚から決まった設計を出して始める場合を除く、と断ったうえで、こう書いています。原文は "There is initially no definite criterion to test a proposed solution, much less a mechanizeable process to apply the criterion. The problem space is not defined in any meaningful way" です。
+
+出典：Simon (1973) "The Structure of Ill Structured Problems", *Artificial Intelligence* 4(3–4):181–201（[DOI 10.1016/0004-3702(73)90011-8](https://doi.org/10.1016/0004-3702(73)90011-8)。[カーネギーメロン大学図書館のサイモン文書にある刷りの写し](https://iiif.library.cmu.edu/file/Simon_box00085_fld06830_bdl0008_doc0001/Simon_box00085_fld06830_bdl0008_doc0001.pdf#page=7)で本文を確認）。
+
+<p class="ps-def-head"><strong>全米科学アカデミーの報告（1986）</strong>：課題を決めること、目標を置くこと、行為をデザインすることを、ふつう問題解決と呼ぶ。</p>
+
+出典：National Academy of Sciences ほか (1986)「Report of the Research Briefing Panel on Decision Making and Problem Solving」, *Research Briefings 1986*（[DOI 10.17226/911](https://doi.org/10.17226/911)。全米アカデミーズ出版の本文の頁の [Wayback の記録](https://web.archive.org/web/20220321063405/https://www.nap.edu/read/911/chapter/3)の文字起こしで確認。座長の記載は p.18 の委員の一覧、問題解決の段は p.19）。
+
+<p class="ps-def-head"><strong>ショーン（1996 年の対談）</strong>：思わぬことに出会うと、デザインする人は、している最中に、していることを考え、それをその先のすることに生かすことで応じることがある（行為の中の省察）。</p>
+
+原文は "When performance leads to surprise-pleasant or unpleasant-the designer may respond by reflection in action: by thinking about what she is doing while doing it, in such a way as to influence further doing." です。
+
+出典：Schön & Bennett (1996) "Reflective Conversation with Materials", in Winograd (ed.) *Bringing Design to Software*, Addison-Wesley, ch.9（[スタンフォード大学の HCI のグループが公開している本文](https://hci.stanford.edu/publications/bds/9-schon.html#:~:text=When%20performance%20leads)で確認。頁の記載なし）。
+
+<p class="ps-def-head"><strong>ドルスト（2010）</strong>：目指す価値だけが分かっているときに、作るもの（何を）とその働き方（どのように）を同時に作り出すことが、デザイン思考の芯と見られることが多い。</p>
+
+分かっているのが目指す価値だけの形を、二つめのアブダクション（仮説を立てる推論）と呼んでいます。原文は "In the second form of Abduction-2, we ONLY know the end value we want to achieve."（p.132）と、"Performing this complex creative feat of the creation of a thing (object, service, system) and its way of working in parallel is often seen as the core of design thinking."（p.133）です。
+
+出典：Dorst (2010) "The Nature of Design Thinking", in Dorst, Stewart, Staudinger, Paton & Dong (eds.) *DTRS8 Interpreting Design Thinking: Design Thinking Research Symposium Proceedings*, DAB Documents, pp.131–139（[シドニー工科大学の機関リポジトリ OPUS の公開 PDF](https://opus.lib.uts.edu.au/handle/10453/16590)で本文を確認。[p.132](https://opus.lib.uts.edu.au/bitstream/10453/16590/1/2010000367OK.pdf#page=2)・[p.133](https://opus.lib.uts.edu.au/bitstream/10453/16590/1/2010000367OK.pdf#page=3)）。
+
+ショーン（1992）は、[Schön (1992)](https://doi.org/10.1007/BF01580516) "Designing as Reflective Conversation with the Materials of a Design Situation", *Research in Engineering Design* 3(3):131–147 で、本文を確かめた写しと頁は「[計画とは](plan.html#計画どおりに進まないことはどう書かれてきたか)」の出典にあります。
 
 </details>
 
@@ -189,6 +223,20 @@ designare の用例と、ブキャナンの論の面です。まだ建ってい�
 <strong>pjdhiro の見方：</strong>プロジェクトの　構想・設計・やり方　について、価値の認識や創造はデザイン作業です
 
 この見方では、デザインが関わる先は、できあがる物や見た目に限られず、プロジェクトの進め方そのものにまで及びます（「[Love駆動開発と呼びたいもの](love-driven-dev.html#ldd-design-field)」）。プロジェクトデザインが、学問のどの分野の上に立つかは、「[プロジェクトデザイン概論](susumekata.html)」にあります。
+
+## 段階によって、どう受け取られうるか
+
+<!--OPEN-->
+
+同じ「デザイン」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここでは、構想の語を含めて見ます。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに一対で並べます。段階ごとの特徴の全体は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」に、構想の語の受け取られ方は「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」に、同じ言葉が段階で違って受け取られる、という見方がプロジェクトの話にどう関わるかは「[プロジェクトデザイン概論](susumekata.html#ps-words)」の章「プロジェクトの言葉は、なぜすれ違うのか」にあります。
+
+<div id="ds-stages" data-peek-title="「デザイン」の受け取られ方（構想を含む）">
+
+<!--WORD-TABLE:susumekata-design-->
+
+</div>
+
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。
 
 ## 保持論点
 

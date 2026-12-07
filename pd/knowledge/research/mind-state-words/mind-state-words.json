@@ -3966,7 +3966,7 @@
     },
     {
       "id": "susumekata-project",
-      "page": "susumekata",
+      "page": "project",
       "lang": "ja",
       "term": "プロジェクト",
       "title": "「プロジェクト」の受け取られ方",
@@ -4015,7 +4015,7 @@
     },
     {
       "id": "susumekata-outcome",
-      "page": "susumekata",
+      "page": "project",
       "lang": "ja",
       "term": "成果",
       "title": "「成果」の受け取られ方",
@@ -4064,7 +4064,7 @@
     },
     {
       "id": "susumekata-pm",
-      "page": "susumekata",
+      "page": "project-management",
       "lang": "ja",
       "term": "プロジェクトマネジメント",
       "title": "「プロジェクトマネジメント」の受け取られ方",
@@ -4113,7 +4113,7 @@
     },
     {
       "id": "susumekata-plan",
-      "page": "susumekata",
+      "page": "plan",
       "lang": "ja",
       "term": "計画",
       "title": "「計画」の受け取られ方",
@@ -4162,7 +4162,7 @@
     },
     {
       "id": "susumekata-design",
-      "page": "susumekata",
+      "page": "design",
       "lang": "ja",
       "term": "デザイン",
       "title": "「デザイン」の受け取られ方（構想を含む）",

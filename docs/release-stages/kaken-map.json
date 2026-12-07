@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 134,
-  "mapped_pages": 113,
+  "pages": 136,
+  "mapped_pages": 115,
   "sho": 296,
   "touched": 41,
   "chu": 66,
@@ -409,6 +409,8 @@
         "method-stages",
         "method-conditions",
         "project",
+        "project-management",
+        "plan",
         "three-and-seven",
         "julia-potential-hs",
         "nonaka-complement-hs"
@@ -2528,6 +2530,8 @@
   "method-stages": "メンバーの発達段階から、進め方をデザインする",
   "method-conditions": "プロジェクト手法の適用条件",
   "project": "プロジェクトとは",
+  "project-management": "プロジェクトマネジメントとは",
+  "plan": "計画とは",
   "society-stages": "人類や社会に、発達段階はあるのか",
   "stages-screener": "ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる",
   "subtraction-kinds": "いろんな引き算",

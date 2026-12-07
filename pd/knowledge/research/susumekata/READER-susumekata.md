@@ -33,7 +33,7 @@
 
 | 起承転結 | このページで | もっと知るなら |
 |---|---|---|
-| 起：これまで、こう言われてきた | [プロジェクトデザインとは](#ps-intro)・[プロジェクトとは](#ps-project)・[プロジェクトマネジメントとは](#ps-pm)・[計画とは](#ps-plan)・[デザインとは](#ps-design) | [プロジェクトとは](project.html)・[構想とは](kousou.html)・[デザインとは](design.html) |
+| 起：これまで、こう言われてきた | [プロジェクトデザインとは](#ps-intro)・[プロジェクトとは](#ps-project)・[プロジェクトマネジメントとは](#ps-pm)・[計画とは](#ps-plan)・[デザインとは](#ps-design) | [プロジェクトとは](project.html)・[プロジェクトマネジメントとは](project-management.html)・[計画とは](plan.html)・[デザインとは](design.html)・[構想とは](kousou.html) |
 | 承：教科書は、充実している | [教科書は、充実している](#教科書は充実している) | [意思決定とは](decision-making.html)・[思考とは](thinking.html)・[経営と組織を見るページ](shelf-org.html) |
 | 転：一方で、コミュニケーションという、よく分からない概念がある | [一方で、コミュニケーションという、よく分からない概念がある](#コミュニケーションという分からない概念)・[教科書どおりに「進め方から見直そう」と言うと](#教科書どおりに進め方から見直そうと言うと) | [発達段階とは](developmental-stages.html)・[心理的防衛機制とは](defense-mechanisms.html)・[不安とは](anxiety.html) |
 | 結：このサイトでは、それも扱っている | [このサイトの、どこに何があるか](#ps-matome) | [感情処理とは](emotional-processing.html)・[心理的安全性とは](psychological-safety.html)・[安心とは](anshin.html)・[共感とは](empathy.html)・[止観とは](shikan.html)・[人と関わる力](interpersonal-abilities.html)・[Love駆動開発と呼びたいもの β](love-driven-dev.html) |
@@ -192,220 +192,21 @@ HOME のプロジェクトデザインとはに、対象として置いている
 
 <!--OPEN-->
 
-<p class="reader-lead"><a id="ps-pm"></a><span class="reader-lead__label">一旦の定義</span>プロジェクトマネジメントとは、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みです。</p>
+<p class="reader-lead"><a id="ps-pm"></a><span class="reader-lead__label">一旦の定義</span>プロジェクトマネジメントとは、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みです（「<a href="project-management.html#pm-definition">プロジェクトマネジメントとは</a>」の一旦の定義）。</p>
 
-プロジェクトマネジメントには、実務の知識を体系にまとめ、資格を出している専門の団体や、方法論の持ち主があります。ここでは、その四つが出している定義を参照し、どう書かれているかを並べます。
+実務の知識を体系にまとめた団体（PMI・APM・AXELOS・P2M）の定義は、要求や目的を満たして成果を得ることに向かう点で共通しています。分かれるのは、何を当てるかです。PMI と APM は知識や技法を当てることを、AXELOS と P2M は、人を組み、任せ、意欲を引き出す働きを前に出しています。
 
-<details><summary>参照した四つ</summary>
-
-- **PMI**（Project Management Institute）：アメリカに本部を置く専門家の団体。知識体系の手引き「PMBOK ガイド」を出している。
-- **APM**（Association for Project Management）：イギリスの専門家の団体。知識体系「APM Body of Knowledge」を出している。
-- **AXELOS**：イギリスの方法論「PRINCE2」を持つ会社。2021 年に PeopleCert が買収した。
-- **P2M**：日本で 2001 年にまとめられた知識体系。経済産業省の委託を受けたエンジニアリング振興協会の委員会が開発し、2005 年に発足した日本プロジェクトマネジメント協会（PMAJ）が、そのあと広め、改訂しています。
-
-</details>
-
-<details class="ps-sub" id="何に届くことを目指すのか" open><summary>何に届くことを目指すのか</summary>
-
-**届く先**<br>PMI は、プロジェクトの要求を満たすこと、と書いています。APM は、合意した条件の中で、受け入れの基準に沿って、プロジェクトの目的を達成すること、と書いています。AXELOS も、プロジェクトの目的を達成すること、と書いています。
-
-**見ていく面**<br>AXELOS は、管理する面として、時間・費用・範囲・品質・リスク・ベネフィット・持続可能性を挙げています。
-
-**日々のマネジメントとの違い**<br>APM は、プロジェクトマネジメントには、限られた期間と予算に縛られた最後の成果物がある、と書き、最後の成果物と限られた期間があることが、続いていく日々のマネジメントとの違いだ、と書いています。
-
-</details>
-
-<details class="ps-sub" id="何を当てるのか" open><summary>何を当てるのか</summary>
-
-**知識と技法**<br>PMI は、知識・技能・道具・技法を当てる、と書いています。APM は、知識体系の第 8 版の定義で、プロセス・方法・技能・知識・経験を当てる、と書いています。
-
-**人を組み、動かす働き**<br>AXELOS は、プロジェクトのあらゆる面を計画し、任せ、見守り、制御することに加えて、関わる人の意欲を引き出すことを挙げています。P2M は、期限のあるチームを組み、専門の職能を使って確かな成果を得る実践の能力を、プロジェクトに当てること、と書いています。
-
-</details>
-
-<details><summary>団体は、プロジェクトマネジメントをどう定義しているか（原文と出典）</summary>
-
-<p class="ps-def-head"><strong>PMI</strong>：知識・技能・道具・技法をプロジェクトの活動に当てて、プロジェクトの要求を満たすこと。</p>
-
-原文は "Project management is the application of knowledge, skills, tools, and techniques to project activities to meet project requirements." です。
-
-出典：PMI「What is Project Management?」（[Wayback の 2026-10-30 の記録](https://web.archive.org/web/20261030212850/https://www.pmi.org/about/what-is-project-management)で本文を確認）。
-
-<p class="ps-def-head"><strong>APM</strong>：プロセス・方法・技能・知識・経験を当てて、合意した条件の中で、受け入れの基準に沿ってプロジェクトの目的を達成すること。</p>
-
-APM の頁は、この定義を知識体系（APM Body of Knowledge）第 8 版から引いています。原文は "Project management is the application of processes, methods, skills, knowledge and experience to achieve specific project objectives according to the project acceptance criteria within agreed parameters." です。続けて、プロジェクトマネジメントには、限られた期間と予算に縛られた最後の成果物がある、と書き、最後の成果物と限られた期間があることが、続いていく日々のマネジメントとの違いだ、と書いています（"A key factor that distinguishes project management from just 'management' is that it has this final deliverable and a finite timespan"）。
-
-出典：APM「What is project management?」（[APM の公式の頁](https://www.apm.org.uk/resources/what-is-project-management/#:~:text=Project%20management%20is%20the%20application)で本文を確認。2026-11-29 に開いた）。
-
-<p class="ps-def-head"><strong>AXELOS の解説の頁</strong>：プロジェクトのあらゆる面を計画し、任せ、見守り、制御し、関わる人の意欲を引き出して、プロジェクトの目的を達成すること。</p>
-
-原文は "Project management involves the planning, delegating, monitoring and controlling of all aspects of the project, and motivating those involved to achieve the project objectives." です。同じ頁は、その前に、新しい取り組みや変化を組織の中で始め、計画し、実行し、管理するための、決まったプロセスと原則を当てる専門の領域だ、とも書いています。管理する面には、時間・費用・範囲・品質・リスク・ベネフィット・持続可能性を挙げています。PRINCE2（2017 年版）の用語集も、ほぼ同じ言い方で、時間・費用・品質・範囲・ベネフィット・リスクの見込みの中で目的を達成すること、と書いています（原文は "The planning, delegating, monitoring and control of all aspects of the project, and the motivation of those involved, to achieve the project objectives within the expected performance targets for time, cost, quality, scope, benefits and risk."）。
-
-出典：AXELOS「What is Project Management?」（AXELOS は PRINCE2 を持つ会社で、2021 年に PeopleCert が買収した。今の PRINCE2 の版は PeopleCert が案内している。[Wayback の 2024-02-22 の記録](https://web.archive.org/web/20240222021124/https://www.axelos.com/certifications/prince2/what-is-project-management#:~:text=Project%20management%20involves)で本文を確認）／AXELOS「PRINCE2 2017 Glossary」（[AXELOS のサイトに置かれていた PDF の Wayback の記録](https://web.archive.org/web/20190410083024/https://www.axelos.com/getmedia/cdd7695c-9895-4d15-8f3f-2a014a231303/PRINCE2-2017-Glossary.aspx)で本文を確認。project management の項は p.12）。
-
-<p class="ps-def-head"><strong>P2M（日本プロジェクトマネジメント協会）</strong>：特定の使命を果たすために期限のあるチームを組み、専門の職能を使って公正な手段で効率よく効果的に進め、確かな成果を得る実践の能力を、プロジェクトに当てること。</p>
-
-P2M は、日本でまとめられたプロジェクトとプログラムのマネジメントの体系です。原文は「プロジェクトマネジメント（Project Management）とは、特定ミッションを達成するために有期的なチームを編成して、プロジェクトマネジメントの専門職能を駆使して、プロジェクトを公正な手段で効率的・効果的に遂行して、確実な成果（Deliverables）を獲得する実践的能力（Capability）をプロジェクトに適用することである。」です。
-
-出典：日本プロジェクトマネジメント協会「ミニ動画講座パンフレット」（[協会の公開 PDF](https://pmaj.or.jp/p2m/pdf/pamphlet_06.pdf) の「プロジェクトマネジメントの定義」の段で本文を確認。講座のテキストは P2M の体系の要約とされている。P2M のガイドブックの本文は確かめていない）。
-
-</details>
-
-<details class="ps-sub" id="進め方はどう選ぶとされているか" data-peek open><summary>進め方は、どう選ぶとされているか</summary>
-
-PMI・APM・AXELOS は、どれも、進め方は一つに決まっておらず、プロジェクトに合わせて選ぶものだ、と書いています。
-
-**PMI**<br>どのプロジェクトも、その固有の必要に合わせて進め方を仕立てる（tailor）必要がある、と書いています。そのうえで、プロジェクトマネジャーがよく頼る主な三つの型を挙げています。要求が初めからはっきりしていて変わりにくいときに向く予測型（最初の要求にもとづく詳しい計画を重んじ、一つの段階を終えてから次へ進む、伝統的な形に従う）、要求が不確かで途中で変わりそうなときに向く適応型（繰り返し少しずつ作り、変化に合わせる）、二つを組み合わせる型です。どの型にも良さがあり、どれを選ぶかはプロジェクトを進める人たちが決めることだ、と書いています。PMBOK ガイドも、2021 年の第 7 版で、12 の原則と八つの実践の領域を示す形に変わり、進め方とプロセスの仕立て（テーラリング）に一つの部を当てています。
-
-**APM**<br>プロジェクトの流れ（ライフサイクル）の型として、段階を順に進める直線型（ウォーターフォール）、利用者の声を受けて段階を繰り返す反復型（アジャイル）、型の要素を合わせて新しい型をつくる組み合わせ型（ハイブリッド）を挙げ、ほかに、小さな納入を重ねて目指す状態に近づく増分型と、利用者の声を受けて大きな移り変わりを重ねる進化型も挙げています。組み合わせの例は、不確かさのいちばん大きい初めの要求の把握に反復型を使い、そのあとの展開に増分型や順に進める型を使うことです。どれを使うかは、求める成果と、見込まれる不確かさ・新しさ・どこまでリスクを取るかによる、と書いています。どこにでも通じる最善の進め方は無く、実際には、型の特徴を組み合わせることが多い、とも書いています。
-
-**AXELOS**<br>方法論 PRINCE2 の原則の一つに、プロジェクトの環境に合わせて仕立てること（Tailor to suit the project environment）を置いています。2017 年の改訂を説明した AXELOS の記事は、仕立てるとは、好きな所だけを選んで使うことではなく、PRINCE2 をプロジェクトの複雑さに合わせて整えることだ、としています。手引きの本体は、プロジェクトの環境・規模・複雑さ・重要さ・チームの力量・リスクに合わせて、使う方法そのものと、管理の仕方（報告やレビューの頻度と形式など）を整えることを、仕立ての目的に挙げています。
-
-</details>
-
-<details><summary>出典（進め方の選び方）</summary>
-
-出典：PMI「What is Project Management?」（[Wayback の 2026-10-30 の記録](https://web.archive.org/web/20261030212850/https://www.pmi.org/about/what-is-project-management)で本文を確認。進め方の節の "each one needs to be tailored according to its unique needs" と "one of three primary approaches"、予測型・適応型・組み合わせの型の段）／PMI「PMBOK Guide」の紹介の頁（[Wayback の 2021-10-01 の記録](https://web.archive.org/web/20211001193133/https://www.pmi.org/pmbok-guide-standards/foundational/pmbok)。"12 principles of project management and eight project performance domains"、"an entire section devoted to tailoring the development approach and processes"）。PMBOK ガイドの本文は有料で、このページでは確かめていません。
-
-APM「What is a project management life cycle?」（[APM の公式の頁](https://www.apm.org.uk/resources/what-is-project-management/what-is-a-life-cycle/)で本文を確認。2026-12-04 に開いた。"Linear (waterfall) life cycles"・"Iterative (agile) life cycles"・"Hybrid life cycles" の段と、"depending on the desired outputs, benefits and outcomes and the expected uncertainty, novelty and risk appetite"、"There is no universal best approach"）。
-
-AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publications.axelos.com/PRINCE2Agile2016/content.aspx?showNav=true&expandNav=true&page=PRA_46)。"Tailor to suit the project environment"）／AXELOS「PRINCE2 2017 Update: balancing minimum requirements and tailoring」（[AXELOS の頁](https://www.axelos.com/news/blogs/september-2017/prince2-2017-balancing-min-requirements-tailoring)。仕立ては "pick and mix" ではなく "tuning PRINCE2 to meet the complexity of your project" であること）／AXELOS (2017) *Managing Successful Projects with PRINCE2*, 2017 Edition, TSO（§3.7「Tailor to suit the project」。"PRINCE2 is tailored to suit the project environment, size, complexity, importance, team capability and risk." と、仕立ての目的の二つ〔使う方法が合っていること、管理が合っていること〕。2026-12-05 に本文で確認）。今の版の PRINCE2 7 の原則の書き方は、このページでは確かめていません。P2M は、公開の資料で、進め方の選び方の記述を見つけられていません。
-
-</details>
+進め方についても、PMI・APM・AXELOS は、どれも一つに決めず、プロジェクトに合わせて選び、仕立てるものだ、と書いています。最初の詳しい計画で進める予測型と、繰り返し作って変化に合わせる適応型と、その組み合わせです。団体の定義の原文と出典、進め方の選び方は「[プロジェクトマネジメントとは](project-management.html)」にあります。
 
 ## 計画とは
 
 <!--OPEN-->
 
-<p class="reader-lead"><a id="ps-plan"></a><span class="reader-lead__label">一旦の定義</span>計画とは、行う前に、目指すものと、そこへ向かう手段や順序を考えておくこと、またその考えの中身です。段階に分けて形式化した手続きは、計画の一つの形と見ます。</p>
+<p class="reader-lead"><a id="ps-plan"></a><span class="reader-lead__label">一旦の定義</span>計画とは、行う前に、目指すものと、そこへ向かう手段や順序を考えておくこと、またその考えの中身です。段階に分けて形式化した手続きは、計画の一つの形と見ます（「<a href="plan.html#pl-definition">計画とは</a>」の一旦の定義）。</p>
 
-計画という語を、辞書と事典、研究者がどう書いているかを並べます。
+辞書は、計画を、あらかじめ方法や順序を考えること、またその考えの内容と書いています。経営の戦略を研究してきたミンツバーグは、計画を、過程をはっきりした段階に分けて形式化した手続きと、狭く定義しています。同じ「計画」の語で、ある人は前もって考えることを、ある人は決まった手続きを思い浮かべます。
 
-<details class="ps-sub" id="何を計画と呼ぶか" open><summary>何を計画と呼ぶか</summary>
-
-**辞書**<br>デジタル大辞泉は、ある事を行うために、あらかじめ方法や順序などを考えること、また、その考えの内容、と書いています。精選版 日本国語大辞典も、ことを行うため、前もってその方法などを考えること、と書いています。
-
-**事典**<br>ブリタニカ国際大百科事典は、将来実現しようとする目標と、その目標に到達するための主要な手段または段階とを組み合わせたもの、と書いています。目標の時点や中身がはっきりしていることと、目標を最も能率よく達成する手段が選ばれていることを、計画の重要な特性に挙げています。
-
-**狭い定義**<br>経営の戦略と組織を研究してきたミンツバーグは、計画を、統合された決定の体系の形で、言葉にされた結果を生み出すための、形式化された手続き、と定義し、言い換えれば、過程をはっきりした段階に分けることだ、と書いています（1994 年）。議論のために要る狭い定義だと断り、計画の語を広くとりすぎてマネジメントと同じになるなら、なぜ別の語が要るのか、と問うています。
-
-</details>
-
-<details class="ps-sub" id="計画はなぜ外れるとされているか" open><summary>計画は、なぜ外れるとされているか</summary>
-
-**実施されない三つの理由**<br>ブリタニカは、計画が実施されない、または目標を完全には達成できない理由に、対象を操作する能力の開発が遅れていること、環境の変動を予測できないこと、目標や手段について関係者の合意ができていないこと、の三つを挙げています。二つめへの対策として、起こりうる環境を想定していくつかの計画を用意しておくことを、状況即応計画と呼んでいます。
-
-**定まらない問題**<br>デザインの研究者リッテルと、都市計画の研究者ウェバーは、社会の計画の問題は、本質的に「厄介な（wicked）」問題だ、と書いています（1973 年）。科学者や技術者がふつう取り組んできた問題の多くは定義でき、解が見つかりうるのに対して、社会の計画の問題は、はっきりと定義できない、という対比です。
-
-</details>
-
-<details><summary>辞書と研究者は、計画をどう書いているか（原文と出典）</summary>
-
-<p class="ps-def-head"><strong>デジタル大辞泉</strong>：ある事を行うために、あらかじめ方法や順序などを考えること。また、その考えの内容。</p>
-
-用例には「計画を立てる」「計画を練る」が挙がっています。類語には、もくろみ・企画・構想・設計・プラン・プロジェクトなどが並びます。
-
-出典：『デジタル大辞泉』「計画」（[コトバンクの「計画」の頁](https://kotobank.jp/word/%E8%A8%88%E7%94%BB-58597)で本文を確認）。
-
-<p class="ps-def-head"><strong>精選版 日本国語大辞典</strong>：ことを行うため、前もってその方法などを考えること。もくろみ、くわだて、はからい、企画。</p>
-
-初出の例には、頼山陽の『日本外史』（1827 年）が挙がっています。
-
-出典：『精選版 日本国語大辞典』「計画」（[コトバンクの「計画」の頁](https://kotobank.jp/word/%E8%A8%88%E7%94%BB-58597)で本文を確認）。
-
-<p class="ps-def-head"><strong>ブリタニカ国際大百科事典</strong>：将来実現しようとする目標と、その目標に到達するための主要な手段または段階とを組み合わせたもの。</p>
-
-出典：『ブリタニカ国際大百科事典 小項目事典』「計画」（[コトバンクの「計画」の頁](https://kotobank.jp/word/%E8%A8%88%E7%94%BB-58597)で本文を確認）。
-
-<p class="ps-def-head"><strong>ミンツバーグ（1994）</strong>：計画とは、統合された決定の体系の形で、言葉にされた結果を生み出すための、形式化された手続き。つまり、過程をはっきりした段階に分けること。</p>
-
-ミンツバーグは、経営の戦略と組織を研究してきた経営学者です。戦略計画の落とし穴を論じた論文で、この定義を、議論のために要る狭い定義だと断って置いています。原文は "I define planning as formalized procedure to produce articulated result, in the form of an integrated system of decisions. In other words, planning is about formalization, which means the decomposition of a process into clearly articulated steps." です。
-
-出典：Mintzberg (1994) "Rethinking Strategic Planning Part I: Pitfalls and Fallacies", *Long Range Planning* 27(3):12–21（[DOI 10.1016/0024-6301(94)90185-6](https://doi.org/10.1016/0024-6301(94)90185-6)。[著者のサイトに置かれた誌面の写し](https://mintzberg.org/sites/default/files/article/download/rethinking_strategic_planning_1.pdf#page=2)で本文を確認。定義は p.13）。
-
-<p class="ps-def-head"><strong>リッテルとウェバー（1973）</strong>：社会の計画（政策）の問題は、本質的に「厄介な（wicked）」問題である。</p>
-
-原文は "Planning problems are inherently wicked." です。この考え方は、次の章のデザインの研究に受け継がれました。
-
-出典：Rittel & Webber (1973) "Dilemmas in a General Theory of Planning", *Policy Sciences* 4(2):155–169（[DOI 10.1007/BF01405730](https://doi.org/10.1007/BF01405730)。誌面の前の版である、カリフォルニア大学バークレー校 IURD Working Paper 194〔1972〕の [Wayback の記録](https://web.archive.org/web/20260815003023/https://escholarship.org/content/qt01v4t1c9/qt01v4t1c9.pdf)で本文を確認。p.10）。
-
-</details>
-
-<details id="ps-plan-views"><summary>計画どおりに進まないことは、どう書かれてきたか</summary>
-
-計画と、実際に起きることの間を扱った研究と実践を、分野ごとに並べます。
-
-<details class="ps-sub" id="指図とその場の行為"><summary>指図と、その場の行為（人と機械のやりとり）</summary>
-
-人類学から人と機械のやりとりを研究したサッチマンは、複写機を使おうとする人のやりとりを調べました。手順書や計画のように、何をするかを前もって書いたものは、実際に行う人が、その場の事情に合わせて足りない所を埋めることを、あてにしている。そして、その埋め方までは書き尽くせない、と 2007 年に自分の 1987 年の本の論点をまとめています。
-
-</details>
-
-<details class="ps-sub" id="意図した戦略と形になった戦略"><summary>意図した戦略と、形になった戦略（組織の戦略）</summary>
-
-ミンツバーグとウォーターズは、組織の戦略を長い期間にわたって追い、意図して実現した戦略、意図したが実現しなかった戦略、前もってはっきりとは意図されていなかったのに、行いの型として形になった戦略（創発的戦略）を分けました（1983 年）。ミンツバーグは、戦略は創発の性質をいくらか帯びずにはいない、と書いています（1994 年）。人は行うために考えるだけでなく、考えるためにも行い、試したことのうち働いたものが、だんだんと形になって戦略になる、とも書いています。
-
-</details>
-
-<details class="ps-sub" id="設計の中で育つ意図"><summary>設計の中で育つ意図（建築の設計）</summary>
-
-ショーンは、設計する人が、見て、手を動かし、もう一度見る、という繰り返しの中で、意図しなかった結果に気づき、意図そのものを育てていく様子を描きました（1992 年）。
-
-</details>
-
-<details class="ps-sub" id="計画に従うことより変化への対応"><summary>計画に従うことより、変化への対応（ソフトウェアの開発）</summary>
-
-アジャイルソフトウェア開発宣言（2001 年）は、計画に従うことに価値を認めながら、変化への対応により価値を置きました。原則には、開発の後の段階でも要求の変更を受け入れることと、チームが定期的に、どうすればもっとうまく働けるかを振り返り、自分たちのやり方を調整することが入っています。
-
-</details>
-
-<details class="ps-sub" id="プロジェクトで実際に起きていること"><summary>プロジェクトで実際に起きていること（プロジェクトの研究）</summary>
-
-シクミルたちは、プロジェクトを、予測できないこと・統制・多様な人の協力の間に緊張のある、込み入った社会的な場と見ました。そこで人が実際に経験していることや、力関係がどう働いているか、込み入った場で行為を動かす感情の経験や、行為する人の道徳的・倫理的な動機を調べる研究を、ほかの研究を補うものとして提案しています（2006 年）。
-
-同じ論文は、構造が込み入り、不確かで、期限の厳しいプロジェクトでは、遅れを取り戻そうとするふつうの手が、かえって遅れを大きくしうる、というウィリアムズたちの事後分析を紹介しています。従来の方法を捨てるのではなく、プロジェクトを性質で分け、従来の方法と新しい方法の釣り合いを決められるようにする、という提案です。ただし、いったん混乱と遅れの動きに入ったプロジェクトには、従来の道具はおそらく合わない、とも書いています。どこへ向かうのか、誰が得て誰が失うのか、それはどんな力の働きによるのか、という問いも挙げています。
-
-</details>
-
-<details><summary>出典と詳しく — 計画どおりに進まないことの記述（原文）</summary>
-
-<p class="ps-def-head"><strong>サッチマン（2007 年の増補版の序論と第 1 章）</strong>：行為を指図する表現は、その場しだいの行為を前提にしている。</p>
-
-対象は、人工知能と、人と機械のやりとりの設計です。1987 年の初版は、計画をもとに人の行為を捉える、当時の人工知能の計画の考え方を、複写機を使う人の録画から問い直しました。原文は "the ways in which prescriptive representations presuppose contingent forms of action that they cannot fully specify"（p.3）です。計画をもとにした設計の説明は p.10 にあります。初版の本文は増補版の第 2〜10 章に収められていて、pp.3–4 は、その組み立てを増補版の章番号で説明しています（増補版の第 4 章「Interactive Artifacts」と第 5 章「Plans」は、初版では第 2 章と第 3 章）。ふだんの仕事の中で機械を使う様子でなく、指図に従って使ってみる場面を細かく見たものだ、と著者は書いています（p.4）。
-
-出典：Suchman (2007) *Human–Machine Reconfigurations: Plans and Situated Actions, 2nd Edition*, Cambridge University Press（[出版社の公開の抜粋](https://assets.cambridge.org/97805218/58915/excerpt/9780521858915_excerpt.pdf)で pp.1–10 の本文を確認）／Suchman (1987) *Plans and Situated Actions: The Problem of Human–Machine Communication*, Cambridge University Press（[出版社の公開の前付け](https://assets.cambridge.org/97805213/37397/frontmatter/9780521337397_frontmatter.pdf)で目次を確認）。
-
-<p class="ps-def-head"><strong>ミンツバーグとウォーターズ（1983）・ミンツバーグ（1994）</strong>：前もってはっきりとは意図されていなかったのに、形になる戦略がある。</p>
-
-対象は、会社・新聞社・大学・政府などの組織の戦略です。創発的戦略の原文は "patterns realized although never specifically intended"（1983 年、p.60）です。1994 年の論文は、戦略計画の落とし穴を論じたもので、原文は "Strategies inevitably exhibit some emergent qualities, and even when largely deliberate, they often appear less formally planned than informally visionary." と "We think in order to act, to be sure, but we also act in order to think. We try things, and when something works, our experiments gradually converge into viable patterns that become strategies." です。
-
-出典：Mintzberg & Waters (1983) "The Mind of the Strategist(s)", in S. Srivastva and Associates, *The Executive Mind*, Jossey-Bass, 1983（初版。副題を付けた *The Executive Mind: New Insights on Managerial Thought and Action* の形でも載る。[CiNii Books の書誌](https://ci.nii.ac.jp/ncid/BA01468770)）, pp.58–83（[著者のサイトにある本のスキャン](https://mintzberg.org/sites/default/files/article/download/hm_the_mind_of_the_strategist.pdf)で本文を確認。図と定義は p.60、調べた組織は p.61）／[Mintzberg (1994)](https://doi.org/10.1016/0024-6301(94)90185-6) "Rethinking Strategic Planning Part I: Pitfalls and Fallacies", *Long Range Planning* 27(3):12–21（[著者のサイトに置かれた誌面の写し](https://mintzberg.org/sites/default/files/article/download/rethinking_strategic_planning_1.pdf)で本文を確認。"We think" と "We try things" の文は p.17、"Strategies" の文は p.19）。
-
-<p class="ps-def-head"><strong>ショーン（1992）</strong>：意図は、設計の途中で育つ。</p>
-
-対象は、建築の設計です。設計の授業で、学生が小さすぎると見た六つの教室を、二学年ずつまとめた三つの L 字の形に並べ直し、その一回の動きから、思っていなかった良さにいくつも気づく場面を分析しています。原文は "A designer sees, moves, and sees again."（p.133）、"An evolving intention is one of the outputs of her designing."（p.135）です。考えに入れる面を初めから全部並べず、一つの面から動き始め、動きの思わぬ結果に気づくにつれて、ほかの面を少しずつ取り込んでいくことが、複雑さを扱えるようにする、とも書いています（p.136）。
-
-出典：[Schön (1992)](https://doi.org/10.1007/BF01580516) "Designing as Reflective Conversation with the Materials of a Design Situation", *Research in Engineering Design* 3(3):131–147（[オスロ大学の授業の頁に置かれた誌面の写し](https://www.uio.no/studier/emner/matnat/ifi/IN1060/v25/pensum/schon_design-conversation.pdf)で本文を確認）。
-
-<p class="ps-def-head"><strong>シクミルほか（2006）・シクミルとホジソン（2006）</strong>：プロジェクトで実際に何が起きているかを見る。</p>
-
-対象は、プロジェクトの研究と実務です。英国の研究のネットワーク Rethinking Project Management の議論をもとにした論文で、ほかの研究の流れと競うものでなく補うものだ、と断っています（"complementary to (and not competing with)"、pp.675–676）。プロジェクトの見方の原文は "complex social settings characterized by tensions between unpredictability, control and collaborative interaction among diverse participants"（p.676）、誰が得て誰が失うかの問いは "Who gains and who loses while going there, and by which mechanisms of power?"（p.681 の表 2）です。遅れを取り戻す手の分析は pp.682–684 にあり、従来の方法を無視して移ればよいのではない、という断りと、釣り合い（"an appropriate balance"）の話が続きます（pp.683–684）。混乱と遅れの動きに入ったあとの、従来の道具についての原文は "probably inappropriate for managing the project" です（p.684）。感情と動機は、p.676 の箇条書きに、別の項目として挙がっています（"the experience of emotions and feelings that drive action in complex environments"、"the understanding of the actors’ moral and ethical motives"）。
-
-同じ年のシクミルとホジソンの論文は、今のやり方が保たれることで誰の利害が満たされているのか、と問いました（"Whose interests are being served by the reproduction of the status quo in the field?"、p.112）。あとの節で、プロジェクトマネジメントの側が自分の限界に気づいていないと言うのではない、と断り、ただし、これまでの応じ方は技術に頼る解決や量的な方法を、いっそう強めることだった、と書いています（p.115）。
-
-出典：[Cicmil, Williams, Thomas & Hodgson (2006)](https://doi.org/10.1016/j.ijproman.2006.08.006) "Rethinking Project Management: Researching the actuality of projects", *International Journal of Project Management* 24(8):675–686（[マンチェスター大学の機関リポジトリにある誌面](https://pure.manchester.ac.uk/ws/files/28767190/POST-PEER-REVIEW-PUBLISHERS-DOCUMENT.PDF)で本文を確認）／[Cicmil & Hodgson (2006)](https://doi.org/10.1177/875697280603700311) "New Possibilities for Project Management Theory: A Critical Engagement", *Project Management Journal* 37(3):111–122（[同じリポジトリにある誌面](https://pure.manchester.ac.uk/ws/files/28830984/POST-PEER-REVIEW-PUBLISHERS-DOCUMENT.PDF)で本文を確認）。
-
-<p class="ps-def-head"><strong>アジャイルソフトウェア開発宣言（2001）</strong>：計画に従うことよりも、変化への対応を。</p>
-
-対象は、ソフトウェアの開発です。原文は "Responding to change over following a plan" で、すぐあとに "while there is value in the items on the right, we value the items on the left more." と続きます。原則には "Welcome changing requirements, even late in development." と "At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly." があります。起草に加わったハイスミスは、成り立ちの文で "We plan, but recognize the limits of planning in a turbulent environment." と書いています。
-
-出典：Beck ほか (2001) "Manifesto for Agile Software Development"（[公式の頁](https://agilemanifesto.org/)と[公式の日本語訳](https://agilemanifesto.org/iso/ja/manifesto.html)で本文を確認）／[原則の頁](https://agilemanifesto.org/principles.html)／Highsmith (2001) "History: The Agile Manifesto"（[公式の頁](https://agilemanifesto.org/history.html)で本文を確認）。
-
-宣言のほかの日本語の筋は、原文から Claude が訳したものです。
-
-</details>
-
-</details>
+計画が外れるわけと、計画どおりに進まないことが、人と機械のやりとり・組織の戦略・建築の設計・ソフトウェアの開発・プロジェクトの研究でどう書かれてきたかは「[計画とは](plan.html)」にあります。
 
 ## デザインとは
 
@@ -413,97 +214,9 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 <p class="reader-lead"><a id="ps-design"></a><span class="reader-lead__label">一旦の定義</span>デザインとは、まだ無いものを発想し、その姿と道筋を構想し、先々に起きうることまで多くの面から配慮して決めていく働き、またその案です（「<a href="design.html#デザインを一旦どう定義するか">デザインとは</a>」の一旦の定義）。</p>
 
-この概論がデザインの研究から参照するのは、何を設計するのかを見定め、まだ無いものや、その働き方を組み立てる過程についての議論です。その議論を、語の来歴と、デザインの研究の流れに沿って並べます。詳しい話は「[デザインとは](design.html)」にあります。
+辞書は、デザインの意味に、意匠と、目的をもって立案・設計することの両方を挙げています。この概論が取り上げるのは、計画や設計に関わる側です。デザインの研究の中でも、サイモンのように、デザインを問題を解く営みとして見る論と、ブキャナンのように、問題そのものを見出す営みとして見る論があります。
 
-<details class="ps-sub" id="デザインの語は何を指してきたか" open><summary>語は、何を指してきたか</summary>
-
-**意匠と計画**<br>デジタル大辞泉は、デザインの意味として、造形作品を意匠することと、目的をもって立案・設計することを挙げ、日本国語大辞典は、造形作品の計画や意匠と書いています。世界大百科事典の「デザイン」の項（執筆は多木浩二）は、英語のデザインの語には、もともと意匠と計画の二つの意味があった、と書き、デザインを、計画と意匠の二重の操作の結合と書いています。この概論は、このうち計画や設計に関わる側を取り上げます。
-
-**まだ無いものの輪郭を引く**<br>同じ事典は、デザインの語を、「指示・表示する」を意味するラテン語の動詞 designare から来た語と書いています。ルイスとショートのラテン語の辞書（1879 年）は、その意味を、印を付けて区切る、輪郭を引く、と書き、用例に『アエネーイス』の一行「アエネアスは、鋤で都の輪郭を引く」を挙げています。まだ建っていない都の区切りを、先に地面に描く場面です。
-
-**心に抱いた考えの表れ**<br>ルネサンスのイタリアでは、デザインにあたる disegno（素描・下絵）の語が、建築・彫刻・絵画の三つの芸術の大元に置かれました。画家で伝記作家のヴァザーリは、1568 年に、disegno は、心に抱いている考えの、目に見える表れであり、言い表しにほかならない、と書いています。
-
-</details>
-
-<details class="ps-sub" id="デザインの研究はデザインをどう扱ってきたか" open><summary>デザインの研究は、デザインをどう扱ってきたか</summary>
-
-経営とデザインの研究者のヨハンソン＝シェルドベリたちは、デザイン思考をめぐる 168 の文献を土台に（論ごとに文献を足し引きして）、デザインの学問に根を持つ語り（デザイナーらしい考え方）に、根の違う五つの流れがある、と整理しました（2013 年）。五つは競い合うものでなく、並んで育ちうる、と書いています。この整理に沿って並べます。
-
-**人工物を創ること（サイモン）**<br>意思決定と問題解決を研究したサイモンは、職業のデザイナーは技術者だけではない、今ある状況を、より好ましいものへ変えることを目指して、行為の道筋を考え出す人は、みなデザインしている、と書いています（1996 年の版）。建築家が手持ちの決まった設計を使わずに家を設計するような仕事は、はじめは案を試す決まった基準も、問題の広がりも定まらない、構造の定まらない問題の側にある、とも書いています（1973 年）。サイモンが座長を務めた全米科学アカデミーの報告は、課題を決めること、目標を置くこと、行為をデザインすることを、ふつう問題解決と呼ぶ、と書いています（1986 年）。
-
-**省みながら進める実践（ショーン）**<br>専門家が実践の中でどう考えるかを研究したショーンは、思わぬことに出会うと、デザインする人は、している最中に、していることを考え、それをその先のすることに生かすことで応じることがある、と書いています（行為の中の省察）。例に、互いと自分の音を聴きながら演奏を変えていく、即興のジャズの奏者たちを挙げています（1996 年）。設計する人は、見て、手を動かし、もう一度見る、という繰り返しの中で、意図そのものを育てていく、とも描きました（1992 年）。
-
-**問題を解く営み（リッテルとウェバー、ブキャナン）**<br>リッテルとウェバーは、社会の計画の問題は、はっきりと定義できない「厄介な（wicked）」問題だ、と書きました（1973 年）。リッテルは、デザイナーが扱う問題の多くもこの厄介な問題だ、と論じていました。デザインの研究者ブキャナンは、それを受けて、デザインには、デザインする人が思い描くもののほかに固有の主題が無く、デザインする人は、そのつどの状況から主題を見出すか、作り出す、と書いています（1992 年）。デザインの領域として、記号と視覚の伝達、物、活動と組織されたサービス、複雑なシステムや環境の四つを挙げ、どのデザイナーにも開かれた「発明の場」だとしています。活動とサービスのデザインには、意思決定と戦略の計画も入る、と書いています。
-
-**意味をつかむ推論の仕方（ローソン、クロス）**<br>ヨハンソン＝シェルドベリたちがこの流れに挙げるのは、デザインの研究者ローソンとクロスです。クロスは、教育には科学と人文に並ぶ「第三の領域」が欠けている、という王立美術大学（RCA）の研究の結論と、アーチャーたちがそれをデザインと呼んだことを受けて、デザインに固有の知り方を論じました（1982 年）。推論の形からは、デザインの研究者ドルストが、目指す価値だけが分かっているときに、作るもの（何を）とその働き方（どのように）を同時に作り出すことが、デザイン思考の芯と見られることが多い、と書いています（2010 年）。
-
-**意味を創ること（クリッペンドルフ）**<br>ヨハンソン＝シェルドベリたちは、五つめの流れに、クリッペンドルフ（2006 年）の、デザインを意味を創ることとして見る論を挙げています。
-
-</details>
-
-<details class="ps-sub" id="経営の中で語られるデザイン思考" open><summary>経営の中で語られる「デザイン思考」</summary>
-
-ヨハンソン＝シェルドベリたちは、もう一つの語りとして、デザインの実践と力が、デザインの外で、デザインを学問として学んでいない人たちのために、またその人たちとともに、とくに経営の中で使われる「デザイン思考」を分けています。出どころには、デザイン会社 IDEO の仕事のやり方、組織の定まらない問題に向き合うやり方と経営者に要る力（ダンとマーティン 2006・マーティン 2009）、経営の理論の一部（ボーランドとコロピー 2004）の三つを挙げています。そのうえで、経営の側の語りは、デザイナーらしい考え方より表面的で、学問の根が浅く、デザイナーらしい考え方をほとんど引かない、と見ています。
-
-</details>
-
-<details><summary>辞書と研究者は、デザインをどう書いているか（原文と出典）</summary>
-
-<p class="ps-def-head"><strong>辞書と百科事典</strong>：意匠することと、目的をもって立案・設計することの両方を指す。世界大百科事典は、デザインを計画と意匠の二重の操作の結合と書く。</p>
-
-詳しくは「[デザインとは](design.html#デザインはこれまでどう言われてきたか)」の章「デザインは、これまでどう言われてきたか」にあります。
-
-出典：『デジタル大辞泉』『精選版 日本国語大辞典』『改訂新版 世界大百科事典』「デザイン」（[コトバンクの「デザイン」の頁](https://kotobank.jp/word/%E3%81%A7%E3%81%96%E3%81%84%E3%82%93-3160320)で本文を確認）。
-
-<p class="ps-def-head"><strong>ブキャナン（1992）</strong>：デザインには、デザインする人が思い描くもののほかに固有の主題が無く、デザインする人は、そのつどの状況から主題を見出すか、作り出す。</p>
-
-原文は "design has no special subject matter of its own apart from what a designer conceives it to be" で、主題を見出すか作り出す、は "discover or invent" です。四つの領域は、「[デザインとは](design.html#デザインの研究はデザインをどう扱ってきたか)」の章「デザインの研究は、デザインをどう扱ってきたか」にあります。
-
-出典：Buchanan (1992) "Wicked Problems in Design Thinking", *Design Issues* 8(2):5–21（[DOI 10.2307/1511637](https://doi.org/10.2307/1511637)。[MIT の教員のページに置かれた誌面の写し](https://web.mit.edu/jrankin/www/engin_as_lib_art/Design_thinking.pdf)で本文を確認。四つの領域は pp.9–10、主題の段は p.16）。
-
-<p class="ps-def-head"><strong>クロス（1982）</strong>：教育に欠けている、科学と人文に並ぶ「第三の領域」（王立美術大学の研究で、アーチャーたちがデザインと呼んだもの）から、デザインに固有の知り方を論じる。</p>
-
-原文は "A principal outcome of the Royal College of Art's research project on Design in General Education was the re-statement of a belief in a missing 'Third Area' of education (RCA, 1979)." で、続けて、アーチャー（1979）と王立美術大学の同僚たちが、それを "Design with a capital D" と呼んだ、と書いています。
-
-出典：Cross (1982) "Designerly ways of knowing", *Design Studies* 3(4):221–227（[DOI 10.1016/0142-694X(82)90040-0](https://doi.org/10.1016/0142-694X(82)90040-0)。誌面の前の版である、Open University の Design Education Research Note 9〔1982 年 1 月〕の [Wayback の記録](https://web.archive.org/web/20240330215527/https://oro.open.ac.uk/88976/1/DERN09.pdf)で本文を確認。第 1 節）。
-
-<p class="ps-def-head"><strong>サイモン（1973）</strong>：建築家が手持ちの決まった設計を使わずに家を設計するような仕事は、はじめは案を試す決まった基準も、問題の広がりも定まらない、構造の定まらない問題の側にある。</p>
-
-家の設計の節（p.187）は、建築家が棚から決まった設計を出して始める場合を除く、と断ったうえで、こう書いています。原文は "There is initially no definite criterion to test a proposed solution, much less a mechanizeable process to apply the criterion. The problem space is not defined in any meaningful way" です。
-
-出典：Simon (1973) "The Structure of Ill Structured Problems", *Artificial Intelligence* 4(3–4):181–201（[DOI 10.1016/0004-3702(73)90011-8](https://doi.org/10.1016/0004-3702(73)90011-8)。[カーネギーメロン大学図書館のサイモン文書にある刷りの写し](https://iiif.library.cmu.edu/file/Simon_box00085_fld06830_bdl0008_doc0001/Simon_box00085_fld06830_bdl0008_doc0001.pdf#page=7)で本文を確認）。
-
-<p class="ps-def-head"><strong>全米科学アカデミーの報告（1986）</strong>：課題を決めること、目標を置くこと、行為をデザインすることを、ふつう問題解決と呼ぶ。</p>
-
-出典：National Academy of Sciences ほか (1986)「Report of the Research Briefing Panel on Decision Making and Problem Solving」, *Research Briefings 1986*（[DOI 10.17226/911](https://doi.org/10.17226/911)。全米アカデミーズ出版の本文の頁の [Wayback の記録](https://web.archive.org/web/20220321063405/https://www.nap.edu/read/911/chapter/3)の文字起こしで確認。座長の記載は p.18 の委員の一覧、問題解決の段は p.19）。
-
-<p class="ps-def-head"><strong>ショーン（1996 年の対談）</strong>：思わぬことに出会うと、デザインする人は、している最中に、していることを考え、それをその先のすることに生かすことで応じることがある（行為の中の省察）。</p>
-
-原文は "When performance leads to surprise-pleasant or unpleasant-the designer may respond by reflection in action: by thinking about what she is doing while doing it, in such a way as to influence further doing." です。
-
-出典：Schön & Bennett (1996) "Reflective Conversation with Materials", in Winograd (ed.) *Bringing Design to Software*, Addison-Wesley, ch.9（[スタンフォード大学の HCI のグループが公開している本文](https://hci.stanford.edu/publications/bds/9-schon.html#:~:text=When%20performance%20leads)で確認。頁の記載なし）。
-
-<p class="ps-def-head"><strong>ドルスト（2010）</strong>：目指す価値だけが分かっているときに、作るもの（何を）とその働き方（どのように）を同時に作り出すことが、デザイン思考の芯と見られることが多い。</p>
-
-分かっているのが目指す価値だけの形を、二つめのアブダクション（仮説を立てる推論）と呼んでいます。原文は "In the second form of Abduction-2, we ONLY know the end value we want to achieve."（p.132）と、"Performing this complex creative feat of the creation of a thing (object, service, system) and its way of working in parallel is often seen as the core of design thinking."（p.133）です。
-
-出典：Dorst (2010) "The Nature of Design Thinking", in Dorst, Stewart, Staudinger, Paton & Dong (eds.) *DTRS8 Interpreting Design Thinking: Design Thinking Research Symposium Proceedings*, DAB Documents, pp.131–139（[シドニー工科大学の機関リポジトリ OPUS の公開 PDF](https://opus.lib.uts.edu.au/handle/10453/16590)で本文を確認。[p.132](https://opus.lib.uts.edu.au/bitstream/10453/16590/1/2010000367OK.pdf#page=2)・[p.133](https://opus.lib.uts.edu.au/bitstream/10453/16590/1/2010000367OK.pdf#page=3)）。
-
-<p class="ps-def-head"><strong>語の来歴</strong>：designare（印を付けて区切る、輪郭を引く）と、ヴァザーリの disegno。</p>
-
-出典：『改訂新版 世界大百科事典』「デザイン」（多木浩二）（[コトバンクの「デザイン」の頁](https://kotobank.jp/word/%E3%81%A7%E3%81%96%E3%81%84%E3%82%93-3160320)で本文を確認）／Lewis & Short『A Latin Dictionary』（1879）の dē-signo の項（[Perseus の版](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=designo)で確認。「to mark out, trace out」、用例「Aeneas urbem designat aratro」Verg. A. 5, 755）／Vasari『Le vite de' più eccellenti pittori, scultori e architettori』（1568 年の版）の序の「絵画について」第 15 章（[イタリア語版ウィキソースの本文](https://it.wikisource.org/wiki/Le_vite_de%27_pi%C3%B9_eccellenti_pittori,_scultori_e_architettori_(1568)/Capitolo_15)で確認。「si può conchiudere che esso disegno altro non sia che una apparente espressione e dichiarazione del concetto che si ha nell'animo」）。
-
-<p class="ps-def-head"><strong>ヨハンソン＝シェルドベリ、ウディラ、チェティンカヤ（2013）</strong>：デザイン思考の語りを、デザイナーらしい考え方と、経営の中のデザイン思考に分け、前者に五つの流れを置く。</p>
-
-出典：[Johansson-Sköldberg, Woodilla & Çetinkaya (2013)](https://doi.org/10.1111/caim.12023) "Design Thinking: Past, Present and Possible Futures", *Creativity and Innovation Management* 22(2):121–146（[教員のサイトに置かれた誌面の写し](https://www.punyamishra.com/wp-content/uploads/2018/08/Johansson-Sk%C3%B6ldberg_2013_DT_past_present_future.pdf)で本文を確認。p.121〔五つの流れは競い合わず並んで育ちうること・経営の語りは表面的で学問の根が浅く、デザイナーらしい考え方をほとんど引かないこと〕、p.122〔168 の文献〕、p.123〔二つの語り〕、p.124〔五つの流れ〕、p.128〔経営の側の三つの出どころ〕）。クリッペンドルフ（2006）の原典は、このページでは確かめていません。
-
-<p class="ps-def-head"><strong>サイモン（1996）</strong>：今ある状況を、より好ましいものへ変えることを目指して、行為の道筋を考え出す人は、みなデザインしている。</p>
-
-原文は "Everyone designs who devises courses of action aimed at changing existing situations into preferred ones." です。
-
-出典：Simon (1996) *The Sciences of the Artificial*, 3rd ed., MIT Press（[コーネル大学の研究室（Architectural Robotics Lab）のサイトに置かれた写し](https://arl.human.cornell.edu/linked%20docs/Simon_Sciences_of_the_Artificial.pdf)で本文を確認。p.111。初版の刊行は 1969 年〔p.113〕）。ショーン（1992）の出典は、「計画とは」の畳み「出典と詳しく — 計画どおりに進まないことの記述（原文）」にあります。
-
-</details>
+経営の中で語られる「デザイン思考」は、組織の定まらない問題に向き合う力として語られてきました。語の来歴、デザインの研究の五つの流れとその原典、経営の側の語りは「[デザインとは](design.html)」にあります。
 
 ## プロジェクトの言葉は、なぜすれ違うのか
 
@@ -513,7 +226,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 <details class="ps-sub" id="教科書は充実している" open><summary>教科書は、充実している</summary>
 
-ここまでに並べたのは、PMBOK ガイドのような手法の本や、辞書と事典、研究者が書いてきた定義です。言わば、教科書の知識です。手法の本は、進め方の選び方まで書いています（[プロジェクトマネジメントとは](#進め方はどう選ぶとされているか)）。
+ここまでに並べたのは、PMBOK ガイドのような手法の本や、辞書と事典、研究者が書いてきた定義です。言わば、教科書の知識です。手法の本は、進め方の選び方まで書いています（[プロジェクトマネジメントとは](project-management.html#進め方はどう選ぶとされているか)）。
 
 **情報処理**<br>pjdhiro は、プロジェクトのコミュニケーションを、情報処理と感情処理に分けて見ています。情報処理は、入力と出力と処理をつなぎ、作業をプロセス図のようにつないでいくことです。ガントチャートや WBS（作業分解構成図）が描くのは、こちらです。教科書が詳しく扱ってきたのも、こちらだ、と pjdhiro は見ています。
 
@@ -521,16 +234,16 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 <details><summary>定義の違いは、語ごとにどこにあるか</summary>
 
-前の章で並べた定義は、同じ語でも、重心の置き所が違っていました。どの受け取り方も、どれかの定義や論に根があります。
+前の章で並べた定義（詳しくは語ごとのページ）は、同じ語でも、重心の置き所が違っていました。どの受け取り方も、どれかの定義や論に根があります。
 
 | 語 | こう受け取ることもあれば | こう受け取ることもある | ずれる所 |
 |---|---|---|---|
 | プロジェクト | 行う取り組み（PMI・APM・AXELOS） | 一時的に集まる組織（バッカー）、一時的なマネジメントの環境（英国政府）、先に立てる計画（辞書）。出典は「[プロジェクトとは](project.html#プロジェクトを何として見るか)」 | 仕事の単位か、人の集まりや場か、紙の上の案か |
 | プロジェクトの成果 | 作るもの（PMI） | それで起きることと得られるもの（APM）、ベネフィット（価値）の達成につながる成果（AXELOS） | どこまで先を成果と見るか |
-| プロジェクトマネジメント | 知識・技能・道具・技法を当てること（PMI）、プロセス・方法・技能・知識・経験を当てること（APM） | 計画し、任せ、見守り、意欲を引き出す働き（AXELOS）、チームを組み、専門の職能を使って確かな成果を得る実践の能力（P2M） | 体系を当てることか、人を動かす力か |
-| 進め方 | 最初の要求にもとづく詳しい計画で進める（予測型・直線型） | 繰り返しや小分けの納入で作り、変化に合わせる（適応型・反復型・増分型） | 途中で変えることが、外れか、ふつうの一手か |
-| 計画 | あらかじめ方法や順序を考えること、またその内容（辞書） | 過程を段階に分けて形式化した手続き（ミンツバーグ） | 考えることか、決まった手続きか |
-| デザイン（構想を含む） | 意匠、目に見える形（辞書） | 計画・設計、まだ無いものの輪郭を先に引くこと（辞書・designare）。問題を解く営み（サイモン）、主題を見出す営み（ブキャナン）。組織の定まらない問題に向き合う経営の力（経営の中のデザイン思考） | 見た目か、構想と設計か。解くのか、見出すのか |
+| プロジェクトマネジメント | 知識・技能・道具・技法を当てること（PMI）、プロセス・方法・技能・知識・経験を当てること（APM） | 計画し、任せ、見守り、意欲を引き出す働き（AXELOS）、チームを組み、専門の職能を使って確かな成果を得る実践の能力（P2M）。出典は「[プロジェクトマネジメントとは](project-management.html#何を当てるのか)」 | 体系を当てることか、人を動かす力か |
+| 進め方 | 最初の要求にもとづく詳しい計画で進める（予測型・直線型） | 繰り返しや小分けの納入で作り、変化に合わせる（適応型・反復型・増分型）。出典は「[プロジェクトマネジメントとは](project-management.html#進め方はどう選ぶとされているか)」 | 途中で変えることが、外れか、ふつうの一手か |
+| 計画 | あらかじめ方法や順序を考えること、またその内容（辞書） | 過程を段階に分けて形式化した手続き（ミンツバーグ）。出典は「[計画とは](plan.html#何を計画と呼ぶか)」 | 考えることか、決まった手続きか |
+| デザイン（構想を含む） | 意匠、目に見える形（辞書） | 計画・設計、まだ無いものの輪郭を先に引くこと（辞書・designare）。問題を解く営み（サイモン）、主題を見出す営み（ブキャナン）。組織の定まらない問題に向き合う経営の力（経営の中のデザイン思考）。出典は「[デザインとは](design.html#デザイン思考はデザインのどこを指してきたか)」 | 見た目か、構想と設計か。解くのか、見出すのか |
 
 左右の二列は、それぞれの定義の文に出てくる語です。団体については、一般向けの頁の定義の文で比べたもので、団体の立場の全体ではありません。立場そのものは重なることがあり、たとえば APM は、目的をアウトプット・アウトカム・ベネフィットのどれでも表せる、と書いています。「ずれる所」の列は、両側の定義の違いを短く言ったもので、このページの言い方です。
 
@@ -689,45 +402,23 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 ここからは、このページの推測です。読む人を段階で決めつけるためのものではありません。一人の中にもいくつもの受け取り方があり、同じ人でも場面で変わります。どの受け取り方にも、守りたいものがあります。
 
-手法の本は、進め方は事情に合わせて選ぶものだ、と書いています（[プロジェクトマネジメントとは](#進め方はどう選ぶとされているか)）。その通りに「進め方から見直そう」と言ったとき、段階ごとにどう聞こえうるかは、第一章の[段階の表](#段階ごとにこの営みはどう捉えられうるか)に並べました。ここでは、説明し直しても届かないわけと、何が失われないと分かれば聞けるかを、同じ根拠と一対で並べます。
+手法の本は、進め方は事情に合わせて選ぶものだ、と書いています（[プロジェクトマネジメントとは](project-management.html#進め方はどう選ぶとされているか)）。その通りに「進め方から見直そう」と言ったとき、段階ごとにどう聞こえうるかは、第一章の[段階の表](#段階ごとにこの営みはどう捉えられうるか)に並べました。ここでは、説明し直しても届かないわけと、何が失われないと分かれば聞けるかを、同じ根拠と一対で並べます。
 
 <!--WORD-TABLE:susumekata-minaoshi-->
 
 同じ言葉が、ある人には当然の一手に、ある人には自分を否定する話に聞こえます。言葉を足して説明し直すほど、相手のおそれに触れることもあります。
 
-<details><summary>段階の特徴を、このページの語に当てると</summary>
+<details><summary>段階の特徴を、ほかの語に当てると</summary>
 
-このページで扱ったほかの五つの語が、段階ごとにどう受け取られうるかを、推測の根拠にしたクック＝グロイターの記述（不安・おそれ・先の時間・規則や正しさ・統制と不確かさ・防衛 など）と一対で並べます。段階ごとの特徴の全体は、「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。段階ごとの主な不安と防衛は「[発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」に、構想の語の受け取られ方と先の時間の見え方は「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」にあります。
+この概論で扱ったほかの五つの語が、段階ごとにどう受け取られうるかは、推測の根拠にしたクック＝グロイターの記述（不安・おそれ・先の時間・規則や正しさ・統制と不確かさ・防衛 など）と一対で、それぞれの語のページに置いています。語を押すと、ここで小さく開きます。
 
-<details class="ps-sub"><summary>プロジェクト</summary>
+- <a href="project.html#pj-stages-project" data-peek-remote>プロジェクト</a>（「[プロジェクトとは](project.html#段階によってどう受け取られうるか)」）
+- <a href="project.html#pj-stages-outcome" data-peek-remote>成果</a>（同じ章）
+- <a href="project-management.html#pm-stages" data-peek-remote>プロジェクトマネジメント</a>（「[プロジェクトマネジメントとは](project-management.html#段階によってどう受け取られうるか)」）
+- <a href="plan.html#pl-stages" data-peek-remote>計画</a>（「[計画とは](plan.html#段階によってどう受け取られうるか)」）
+- <a href="design.html#ds-stages" data-peek-remote>デザイン（構想を含む）</a>（「[デザインとは](design.html#段階によってどう受け取られうるか)」）
 
-<!--WORD-TABLE:susumekata-project-->
-
-</details>
-
-<details class="ps-sub"><summary>成果</summary>
-
-<!--WORD-TABLE:susumekata-outcome-->
-
-</details>
-
-<details class="ps-sub"><summary>プロジェクトマネジメント</summary>
-
-<!--WORD-TABLE:susumekata-pm-->
-
-</details>
-
-<details class="ps-sub"><summary>計画</summary>
-
-<!--WORD-TABLE:susumekata-plan-->
-
-</details>
-
-<details class="ps-sub"><summary>デザイン（構想を含む）</summary>
-
-<!--WORD-TABLE:susumekata-design-->
-
-</details>
+段階ごとの特徴の全体は、「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。段階ごとの主な不安と防衛は「[発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」に、構想の語の受け取られ方と先の時間の見え方は「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」にあります。
 
 </details>
 
@@ -801,7 +492,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 発達段階や心の状態によって、言葉がどう違って受け取られるかは、次の三か所にあります。どれも、押すと小窓で開きます。
 
-- このページの語・構想・負債・心理的安全性・共感の段階の表を、言葉ごとに並べたもの：「<a href="mind-state-words.html#msw-body" data-peek-remote>心の状態で言葉はどう誤解されるのか</a>」
+- この概論の語（プロジェクト・成果・プロジェクトマネジメント・計画・デザイン）・構想・負債・心理的安全性・共感の段階の表を、言葉ごとに並べたもの：「<a href="mind-state-words.html#msw-body" data-peek-remote>心の状態で言葉はどう誤解されるのか</a>」
 - 真理・フィードバックの、段階ごとの意味：「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる" data-peek-remote data-peek-title="同じ言葉が、段階で違って受け取られる（発達段階とは）">同じ言葉が、段階で違って受け取られる</a>」（発達段階とは）
 - 信頼・安心：「<a href="love-driven-dev.html#段階と性格で信頼と安心の見え方はどう変わるか" data-peek-remote data-peek-title="段階と性格で、信頼と安心の見え方は、どう変わるか（Love駆動開発と呼びたいもの β）">段階と性格で、信頼と安心の見え方は、どう変わるか</a>」（Love駆動開発と呼びたいもの β）
 
@@ -811,7 +502,7 @@ AXELOS『PRINCE2 Agile』の原則の表（[AXELOS の公開の頁](https://publ
 
 <details class="ps-sub" id="情報処理の側何をどう進めるか" open><summary>情報処理の側：何を、どう進めるか</summary>
 
-**構想とデザイン**<br>構想という語が何を指してきたかは「[構想とは](kousou.html)」に、デザインの語が何を指してきたかは「[デザインとは](design.html)」にあります。
+**語の詳しい話**<br>この概論で一旦定義した語は、それぞれのページで、原典と、段階による受け取られ方まで詳しく見ています。「[プロジェクトとは](project.html)」「[プロジェクトマネジメントとは](project-management.html)」「[計画とは](plan.html)」「[デザインとは](design.html)」です。構想という語が何を指してきたかは「[構想とは](kousou.html)」にあります。
 
 **決める・考える**<br>人がどう決めているかは「[意思決定とは](decision-making.html)」に、考えることの定義は「[思考とは](thinking.html)」「[推論とは](reasoning.html)」にあります。
 

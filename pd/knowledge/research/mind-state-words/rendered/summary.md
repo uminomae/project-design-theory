@@ -104,7 +104,7 @@
 
 <div id="msw-word-susumekata-project" data-peek-title="「プロジェクト」の受け取られ方">
 
-「[プロジェクトデザイン概論](susumekata.html)」の表です。
+「[プロジェクトとは](project.html)」の表です。
 
 <div class="tablefit ks-stack">
 
@@ -135,7 +135,7 @@
 
 <div id="msw-word-susumekata-outcome" data-peek-title="「成果」の受け取られ方">
 
-「[プロジェクトデザイン概論](susumekata.html)」の表です。
+「[プロジェクトとは](project.html)」の表です。
 
 <div class="tablefit ks-stack">
 
@@ -166,7 +166,7 @@
 
 <div id="msw-word-susumekata-pm" data-peek-title="「プロジェクトマネジメント」の受け取られ方">
 
-「[プロジェクトデザイン概論](susumekata.html)」の表です。
+「[プロジェクトマネジメントとは](project-management.html)」の表です。
 
 <div class="tablefit ks-stack">
 
@@ -197,7 +197,7 @@
 
 <div id="msw-word-susumekata-plan" data-peek-title="「計画」の受け取られ方">
 
-「[プロジェクトデザイン概論](susumekata.html)」の表です。
+「[計画とは](plan.html)」の表です。
 
 <div class="tablefit ks-stack">
 
@@ -228,7 +228,7 @@
 
 <div id="msw-word-susumekata-design" data-peek-title="「デザイン」の受け取られ方（構想を含む）">
 
-「[プロジェクトデザイン概論](susumekata.html)」の表です。
+「[デザインとは](design.html)」の表です。
 
 <div class="tablefit ks-stack">
 
