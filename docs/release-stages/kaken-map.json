@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 133,
-  "mapped_pages": 112,
+  "pages": 134,
+  "mapped_pages": 113,
   "sho": 296,
   "touched": 41,
   "chu": 66,
@@ -408,6 +408,7 @@
         "method-frameworks",
         "method-stages",
         "method-conditions",
+        "project",
         "three-and-seven",
         "julia-potential-hs",
         "nonaka-complement-hs"
@@ -2526,6 +2527,7 @@
   "method-frameworks": "経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として",
   "method-stages": "メンバーの発達段階から、進め方をデザインする",
   "method-conditions": "プロジェクト手法の適用条件",
+  "project": "プロジェクトとは",
   "society-stages": "人類や社会に、発達段階はあるのか",
   "stages-screener": "ものの見方の広さスクリーナー — 視座・メタ認知・インクルーシブを16問で確かめる",
   "subtraction-kinds": "いろんな引き算",

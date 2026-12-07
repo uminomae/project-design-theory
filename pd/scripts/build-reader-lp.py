@@ -445,6 +445,12 @@ PAGES = [
         "flow",
     ),
     (
+        ROOT / "knowledge/research/project/READER-project.md",
+        ROOT / "scripts/reader-project-template.html",
+        ROOT / "reader/project.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/production-apparatus/READER-production-apparatus.md",
         ROOT / "scripts/reader-production-apparatus-template.html",
         ROOT / "reader/production-apparatus.html",

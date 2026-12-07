@@ -1,0 +1,123 @@
+# プロジェクトとは
+
+<div class="reader-lead glow-card" id="pj-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>「プロジェクト」と言うとき、思い浮かべるものは人によって違うかもしれません。行う作業を思う人も、集まった人の組織を思う人も、先に立てた計画を思う人もいます。同じ語で話しているのに、話がすれ違うのはなぜでしょうか。</p>
+<p>この問いに、Claude が団体と辞書の定義を原典で調べて答えています。どこが共通し、どこで分かれるかが分かると、話がすれ違ったときに、どこで分かれているかを確かめる足場になります。</p>
+<p>プロジェクトデザインの全体の中での、この語の置き場は、<a href="susumekata.html#ps-project">プロジェクトデザイン概論</a>にあります。</p>
+</div>
+
+<p class="reader-summary__title">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトとは、何でしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+プロジェクトマネジメントの団体の定義を並べると、独自であること・一時的であること・成果に向かうことの三つが共通しています。分かれるのは、成果をどこまで先に置くか（作るもの・それで起きることと得られるもの・価値）と、プロジェクトを何として見るか（行う取り組み・一時的に集まる組織・先に立てる計画）です。同じ語で違うものを思い浮かべていると、話はすれ違いやすくなります。このページは、それを受けて、プロジェクトを次のように一旦定義します。
+</div>
+
+<p class="reader-lead" id="pj-definition"><span class="reader-lead__label">一旦の定義</span>プロジェクトとは、独自の成果とその先の価値に向けて、始まりと終わりを区切って行う取り組みです。そのために人が一時的に集まる組み方として見ることも、先に立てる計画として見ることもあります。</p>
+
+## どの定義にも共通すること
+
+<!--OPEN-->
+
+<div class="ps-sub">
+
+プロジェクトマネジメントの団体の定義を並べると、三つのことが共通しています。
+
+**独自であること**<br>取り組みや、生み出すものが、ほかとどこか違うことです。PMI は「独自の製品・サービス・成果」を生み出すため、APM は「独自の」取り組み、と書いています。同じことを繰り返す日々の業務とは、ここが違います。
+
+**一時的であること**<br>始まりと終わりがあることです。ただし、短いという意味ではありません。一時的な組織を研究した経営学者のバッカーは、2010 年の総説で、期間が限られていることは短いことと同じではない、と書いています。5 年、長いものでは 12 年続くものを一時的と呼ぶかには議論があり、呼ぶ見方のほうが優勢だ、としています。
+
+**成果に向かうこと**<br>何かを生み出し、届けるために行うことです。何を成果と見るかには、団体の定義の文によって幅があります。
+
+プロジェクトマネジメントの手法 PRINCE2 の資格を扱う AXELOS は、プロジェクトを日々の業務と分ける特徴として、変化をもたらすこと、始まりと終わりが決まっていること、部門をまたぐこと、ほかのプロジェクトと何かが違うことを挙げています。そして、この四つが不確かさを生み、日々の業務よりリスクを高くする、と書いています。プロジェクトは、その成り立ちからして、先の分かりきらないものとして扱われています。
+
+</div>
+
+<details><summary>団体と辞書は、プロジェクトをどう定義しているか（原文と出典）</summary>
+
+<p class="ps-def-head"><strong>PMI</strong>：独自の製品・サービス・成果を生み出すために行われる、一時的な取り組み。</p>
+
+PMI（Project Management Institute）は、米国に本部を置く、プロジェクトマネジメントの国際的な団体です。原文は "A project is a temporary endeavor undertaken to create a unique product, service, or result." です。同じ頁は、プロジェクトを、望む成果を得るために注意深く実行される、構造化された作業・活動・成果物の連なりだ、とも説明しています。
+
+出典：PMI「What is a Project?」（[Wayback の 2026-11-04 の記録](https://web.archive.org/web/20261104042049/https://www.pmi.org/about/what-is-a-project#:~:text=temporary%20endeavor)で本文を確認）。
+
+<p class="ps-def-head"><strong>APM</strong>：計画した目的を達成するために行う、独自の、一時的な取り組み。目的は、アウトプット・アウトカム・ベネフィットで表せる。</p>
+
+APM（Association for Project Management）は、英国のプロジェクトの専門家の団体です。原文は "A project is a unique, transient endeavour, undertaken to achieve planned objectives, which could be defined in terms of outputs, outcomes or benefits." です。続けて、受け入れの基準に沿って目的を達し、合意した期間と予算に収まれば、ふつう成功とみなされる、と書いています。
+
+出典：APM「What is project management?」（[APM の公式の頁](https://www.apm.org.uk/resources/what-is-project-management/#:~:text=A%20project%20is%20a%20unique)で本文を確認。2026-11-29 に開いた）。
+
+<p class="ps-def-head"><strong>AXELOS の解説の頁</strong>：意図したベネフィット（価値）の達成につながる、決まった成果を生み出すために存在する、一時的な事業。</p>
+
+AXELOS は、プロジェクトマネジメントの手法 PRINCE2 の資格を扱う会社です。原文は "A project is a temporary venture that exists to produce a defined outcome that leads to the achievement of intended benefits (value)." です。
+
+これは、AXELOS が PRINCE2 の資格を案内する解説の頁の定義です。手法の本体の側では、AXELOS の PRINCE2（2017 年版）の用語集が、プロジェクトを、合意した事業の根拠（ビジネスケース）に沿って、一つ以上の事業の成果物を届けるために作られる、一時的な組織と定義しています。原文は "A temporary organization that is created for the purpose of delivering one or more business products according to an agreed business case." です。同じ団体でも、解説の頁は取り組み（事業）の側に、手法の本体は組織の側に置いています。
+
+出典：AXELOS「What is Project Management?」（[Wayback の 2024-02-22 の記録](https://web.archive.org/web/20240222021124/https://www.axelos.com/certifications/prince2/what-is-project-management#:~:text=A%20project%20is%20a%20temporary)で本文を確認）／AXELOS「PRINCE2 2017 Glossary」（[AXELOS のサイトに置かれていた PDF の Wayback の記録](https://web.archive.org/web/20190410083024/https://www.axelos.com/getmedia/cdd7695c-9895-4d15-8f3f-2a014a231303/PRINCE2-2017-Glossary.aspx)で本文を確認。project の項は p.11）。
+
+<p class="ps-def-head"><strong>英国政府の共通用語集</strong>：一つ以上の事業の成果物や成果を届けるためにつくられ、段階に分けて進める、独自で一時的なマネジメントの環境。</p>
+
+英国の内閣府（Cabinet Office）が出す、政府の職能の標準（Functional Standards）の共通用語集の項です。原文は "A project is a unique temporary management environment, undertaken in stages, created for the purpose of delivering one or more business products or outcomes." です。
+
+出典：Cabinet Office「Functional Standards Common Glossary」（2024 年 9 月 26 日の更新。[英国政府の公式の頁](https://www.gov.uk/government/publications/functional-standards-common-glossary/functional-standards-common-glossary#:~:text=A%20project%20is%20a%20unique%20temporary)で本文を確認。Open Government Licence v3.0）。
+
+<p class="ps-def-head"><strong>日本語の辞書</strong>：企画・計画事業・研究開発計画（デジタル大辞泉）、研究や事業などの開発計画（精選版 日本国語大辞典）。</p>
+
+精選版 日本国語大辞典は、この意味の初出の例に、1914 年の『外来語辞典』を挙げています。もう一つの意味に、「プロジェクト‐メソッド」の略も挙げています。
+
+出典：『デジタル大辞泉』「プロジェクト」、『精選版 日本国語大辞典』「プロジェクト」（[コトバンクの「プロジェクト」の頁](https://kotobank.jp/word/%E3%81%B7%E3%82%8D%E3%81%98%E3%81%88%E3%81%8F%E3%81%A8-3218152)で本文を確認）。
+
+</details>
+
+## 成果は、どこまで先を見るか
+
+<!--OPEN-->
+
+<div class="ps-sub">
+
+一旦の定義の「独自の成果とその先の価値」は、成果の置き方の幅を指しています。
+
+**作るもの**<br>PMI は、一般向けの頁の定義の文で、生み出す製品・サービス・成果を書いています。
+
+**それで起きることと、得られるもの**<br>APM は、目的を、アウトプット（作ったもの）だけでなく、アウトカムやベネフィットでも表せる、と書いています。
+
+**価値**<br>AXELOS は、プロジェクトの成果は、意図したベネフィット（価値）の達成につながるためにある、と書いています。
+
+どこまで先を見るかによって、同じプロジェクトでも、うまくいったかどうかの見方が変わりえます。
+
+</div>
+
+## プロジェクトを、何として見るか
+
+<!--OPEN-->
+
+<div class="ps-sub">
+
+違いが大きいのは、プロジェクトを何として見るかです。一旦の定義の第二文は、この幅を指しています。
+
+**行う取り組み**<br>PMI と APM は、プロジェクトを人が行う取り組み（endeavour）として、AXELOS は事業（venture）として書いています。
+
+**一時的に集まる組織**<br>プロジェクトを、会社のような長く続く組織とは別の「一時的な組織」として見る研究が、経営学の中にあります。バッカーは、研究開発のプロジェクト・演劇や映画の制作・緊急対応のチームなどを、前もって区切られた期間に、複雑な課題へ一緒に取り組む人の集まりとしてまとめました。英国政府の共通用語集は、人の集まりではなく、成果物を届けるためにつくられる、一時的なマネジメントの環境としてプロジェクトを書いています。一旦の定義の「人が一時的に集まる組み方」は、バッカーたちの見方です。
+
+**先に立てる計画**<br>日本語の辞書は、プロジェクトを、企画・計画事業・研究開発計画（デジタル大辞泉）、研究や事業などの開発計画（精選版 日本国語大辞典）と、計画の側の語で書いています。
+
+同じ「プロジェクト」の語で、ある人は行う作業を、ある人は集まった人の組織を、ある人は先に立てた計画を思い浮かべていることがあります。話がすれ違いやすいのは、この所です。
+
+</div>
+
+<details><summary>出典と詳しく — 一時的な組織として見る</summary>
+
+バッカーは、グッドマンとグッドマン（1976）などを参照して、一時的な組織の形を、"a set of organizational actors working together on a complex task over a limited period of time" と定義しています。1964 年から 2008 年までの 95 の研究を、時間・チーム・課題・文脈の四つに分けて読んだ総説です。時間・チーム・課題に加えて、その集まりを取り巻く、長く続く組織や社会とのつながり（文脈）も見ています。
+
+出典：[Bakker (2010)](https://doi.org/10.1111/j.1468-2370.2010.00281.x) "Taking Stock of Temporary Organizational Forms: A Systematic Review and Research Agenda", *International Journal of Management Reviews* 12(4):466–486（[クイーンズランド工科大学の機関リポジトリにある著者稿](https://eprints.qut.edu.au/47593/1/47593.pdf)で本文を確認。頁は誌面と違うので節で示す。定義は "Defining temporary organizational forms"、四つの分け方は "Research approach"、期間の話は "Theme 1: Time" の節）。日本語の筋は、原文から Claude が訳したものです。
+
+</details>
+
+## どこまでをプロジェクトと呼ぶか
+
+<!--OPEN-->
+
+PMI は、プロジェクトの例に、ゲームの開発、建物の建設、自然災害の救援、音楽家の宣伝のキャンペーンを挙げています。事業の中の仕事に限らず、幅の広い取り組みがプロジェクトと呼ばれています。
+
+このサイトは、さらに研究や人生のような営みにも、似た形を手がかりに広げて考えています。
