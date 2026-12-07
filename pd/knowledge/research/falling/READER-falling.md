@@ -1,7 +1,7 @@
 # Falling とは
 
 <div class="reader-lead glow-card" id="fal-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>Falling（引かれてなってしまうこと）は、このサイトが付けた語です。創造の五つの段（場・波・縁・渦・束）のうち、場から渦までを指します。</p>
+<p>Falling（引かれてなってしまうこと）は、このサイトが付けた語です。創造の五つの段（場・波・縁・渦・束）のうち、場から渦までを指します。引き寄せられて、何かになっていくこと（becoming）でもあります。</p>
 <p>🚧 図は工事中です。</p>
 </div>
 
@@ -63,7 +63,7 @@ Doing（やること）と Being（起きていること）に並べた、三つ
 <!--CP:definition-->
 <!--OPEN-->
 
-<p class="reader-lead" id="fal-definition"><span class="reader-lead__label">一旦の定義</span>Falling（引かれてなってしまうこと）は、創造の段でいう場から渦までのことです。場も波も縁も、私とは関わりなく進むかのように、まるでそれに引き寄せられるように渦を巻くことです。</p>
+<p class="reader-lead" id="fal-definition"><span class="reader-lead__label">一旦の定義</span>Falling（引かれてなってしまうこと）は、創造の段でいう場から渦までのことです。場も波も縁も、私とは関わりなく進むかのように、まるでそれに引き寄せられるように渦を巻き、何かになっていくことです。</p>
 
 HOME と概論では、短く「Love と呼びたい何かに引かれて、私という場所で起きてしまうこと」と言っています。能動・受動との違いを円に置いた試しの図が、次のページです。
 
