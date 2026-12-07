@@ -885,6 +885,13 @@ PAGES = [
         ROOT / "reader/falling.html",
         "flow",
     ),
+    (
+        # 守りたい穴とは（工事中・叩き台）。リソの型 × 発達のレベルを状態の見取りとして読む概念ページ（2026-12-07）。HOME・棚・サイトマップには載せない
+        ROOT / "knowledge/research/protected-holes/READER-protected-holes.md",
+        ROOT / "scripts/reader-protected-holes-template.html",
+        ROOT / "reader/protected-holes.html",
+        "flow",
+    ),
 ]
 
 # RELEASE-STAGES の段 1 の地図と表（出力 HTML 名 → 種類と JSON）。正本 MD の <!--N:…--> と <!--RELEASE-MAP…--> を

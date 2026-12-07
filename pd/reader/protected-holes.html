@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/protected-holes.html を直接編集しないでください。
+  正本:   knowledge/research/protected-holes/READER-protected-holes.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「守りたい穴とは」のページです（工事中・叩き台）。心が無意識に守ろうとする弱いところ（守りたい穴）を定義する概念ページ。穴の切り分け方として、リソのエニアグラムの九つの型・パーソナリティ障害の十の型・十から束ねた五つの穴を並べ、守りの重さをリソとハドソンの発達のレベルで見る。型とレベルを掛けた見取りを、人の種類の分類でなく、いまの心の状態を見直すための見立てとして読む。診断や判定の道具ではない。
+  型とレベルと障害の名を結んだ対応（リソとハドソン 1996 の型の章の記述）は、本で確かめてから入れるため、まだ載せていない。五段階への当てはめは保留。段階の表の推測は Claude が Cook-Greuter (2013) の記述から推したもの。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>守りたい穴とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/protected-holes.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="心が無意識に守ろうとする弱いところ（守りたい穴）を定義する概念ページ。穴の切り分け方として、リソのエニアグラムの九つの型・パーソナリティ障害の十の型・十から束ねた五つの穴を並べ、守りの重さをリソとハドソンの発達のレベルで見る。型とレベルを掛けた見取りを、人の種類の分類でなく、いまの心の状態を見直すための見立てとして読む。診断や判定の道具ではない。">
+    <meta property="og:title" content="守りたい穴とは">
+    <meta property="og:description" content="心が無意識に守ろうとする弱いところ（守りたい穴）を定義する概念ページ。穴の切り分け方として、リソのエニアグラムの九つの型・パーソナリティ障害の十の型・十から束ねた五つの穴を並べ、守りの重さをリソとハドソンの発達のレベルで見る。型とレベルを掛けた見取りを、人の種類の分類でなく、いまの心の状態を見直すための見立てとして読む。診断や判定の道具ではない。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/protected-holes.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="守りたい穴とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-07">
+    <meta property="article:modified_time" content="2026-12-07">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "守りたい穴とは",
+          "description": "心が無意識に守ろうとする弱いところ（守りたい穴）を定義する概念ページ。穴の切り分け方として、リソのエニアグラムの九つの型・パーソナリティ障害の十の型・十から束ねた五つの穴を並べ、守りの重さをリソとハドソンの発達のレベルで見る。型とレベルを掛けた見取りを、人の種類の分類でなく、いまの心の状態を見直すための見立てとして読む。診断や判定の道具ではない。",
+          "keywords": "守りたい穴, 脆弱性, エニアグラム, リソ, 発達のレベル, パーソナリティ障害, 心理的防衛機制, 性格, 発達段階, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/protected-holes.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-07",
+          "dateModified": "2026-12-07",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "守りたい穴（脆弱性）"}, {"@type": "Thing", "name": "リソとハドソンの発達のレベル"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「守りたい穴とは」のページです（工事中・叩き台）。心が無意識に守ろうとする弱いところ（守りたい穴）を定義する概念ページ。穴の切り分け方として、リソのエニアグラムの九つの型・パーソナリティ障害の十の型・十から束ねた五つの穴を並べ、守りの重さをリソとハドソンの発達のレベルで見る。型とレベルを掛けた見取りを、人の種類の分類でなく、いまの心の状態を見直すための見立てとして読む。診断や判定の道具ではない。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が執筆しています。</b>最終更新：2026-12-07<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                注記：見方の軸を試すための叩き台です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/protected-holes/READER-protected-holes.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>守りたい穴とは</h1>
+                <p class="reader-subtitle">型と重さで、いまの心の状態を見直す</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ph-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>心の状態を見るとき、発達の段階のほかに、どんな見方があるのでしょうか。このページは、心が守ろうとする弱いところ（守りたい穴）の種類と、その守りの重さを掛けて、いまの状態を見直す見方を置きます。</p>
+<p>このページは、pjdhiro の見方に、Claude が原典を調べて答えています。性格の見方の全体は、「<a href="personality.html">性格とは</a>」にあります。</p>
+<p>🚧 まだ叩き台のページです。型と重さを掛けた見取りの中身は、本で確かめてから入れるので、工事中です。</p>
+</div>
+
+<p class="reader-lead"><span class="reader-lead__label">注意</span>このページの見取りは、診断でも、人を判定するためのものでもありません。自分のいまの状態を見直すための、見立ての道具です。発達の段階で見る見方と同じく、数ある視点の一つです。手順をなぞれば心が分かる、というものでもありません。使うには、自分の心の動きを対象として見る力（メタ認知）や、相手に向けて自分に湧く感情（逆転移）を見立ての手がかりにするような技能が要ります。</p>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>心が守ろうとする穴の種類と、その守りの重さを掛けると、いまの心の何が見えるのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+守りたい穴は、心が無意識に守ろうとする弱いところ（脆弱性）で、そこに触れそうになると防衛機制が働きます。穴の分け方には、リソのエニアグラムの九つの型、パーソナリティ障害の十の型、その十から束ねた五つの穴があります。このページは、三つを同じ海の違う切り分け方として並べます。守りの重さは、リソとハドソンが「発達のレベル」と呼ぶ九つの段で見ます。リソとハドソンは、人は日ごと刻々と自分の型のレベルを上下する、と書いています。だから、型とレベルを掛けた九かける九の見取りを、人の種類の分類としてでなく、いまの状態の見取りとして読みます。
+</div>
+
+<details class="acc"><summary>要点 — 定義・三つの切り分け・発達のレベル・よくある誤解・このページの視点</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>定義</th>
+<th>心が無意識に守ろうとする弱いところ（脆弱性）。触れそうになると防衛機制が働く所（下の「一旦の定義」）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="定義">三つの切り分け</td>
+<td data-label="心が無意識に守ろうとする弱いところ（脆弱性）。触れそうになると防衛機制が働く所（下の「一旦の定義」）">リソのエニアグラムの九つの型・パーソナリティ障害の十の型・十から束ねた五つの穴。どれかを正しいとせず並べる</td>
+</tr>
+<tr>
+<td data-label="定義">発達のレベル</td>
+<td data-label="心が無意識に守ろうとする弱いところ（脆弱性）。触れそうになると防衛機制が働く所（下の「一旦の定義」）">リソとハドソンが一つの型の中に置いた九つの段（健全・通常・不健全が三つずつ）。日ごと刻々と動く</td>
+</tr>
+<tr>
+<td data-label="定義">発達段階との違い</td>
+<td data-label="心が無意識に守ろうとする弱いところ（脆弱性）。触れそうになると防衛機制が働く所（下の「一旦の定義」）">このサイトで使う発達段階（クック＝グロイターほか）は、意味づけの複雑さの並び。発達のレベルとは別の並びで、二つの関係は決めずに置く</td>
+</tr>
+<tr>
+<td data-label="定義">よくある誤解</td>
+<td data-label="心が無意識に守ろうとする弱いところ（脆弱性）。触れそうになると防衛機制が働く所（下の「一旦の定義」）">型を人の種類と読むこと。レベルを人の格付けと読むこと。障害の名を診断と読むこと。健全の側を、防衛の無い姿と読むこと</td>
+</tr>
+<tr>
+<td data-label="定義">このページの視点</td>
+<td data-label="心が無意識に守ろうとする弱いところ（脆弱性）。触れそうになると防衛機制が働く所（下の「一旦の定義」）">型 × レベルを、状態の見取りとして読む。段階で見る見方と並ぶ、数ある視点の一つ</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<details class="sec" id="守りたい穴はこれまでどう言われてきたか" open><summary>守りたい穴は、これまでどう言われてきたか</summary><div class="secbody">
+
+
+<p>心が守ろうとする所は、論によって違う名で呼ばれてきました。</p>
+<p>エニアグラムの解説では、九つの型のそれぞれに「根の恐れ」と「根の願い」がある、と紹介されています（アレクサンダーとシュニプケ）。エニアグラムの研究を集めたレビューは、型ごとの「囚われ（passion）」を、感情の痛みから自分を守るために築かれた防衛の仕組み、とする説明を引いています。型ごとの恐れと願いの表と、二つの論の詳しい中身は、「<a href="personality.html#エニアグラムは心の守り方の型として書かれてきた">性格とは</a>」にあります。</p>
+<p>防衛の研究の側では、防衛の水準を、何から心を守るかで書き分けてきました。その並べ方は、「<a href="defense-mechanisms.html#守りたい心の弱点には体系がある">心理的防衛機制とは</a>」の「守りたい心の弱点には、体系がある」の章にあります。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：<a href="https://doi.org/10.1176/appi.ajp-rj.2020.150301">Alexander &amp; Schnipke (2020)</a> <em>The American Journal of Psychiatry Residents' Journal</em> 15(3):2–5（<a href="https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301">Wayback に残る出版社の PDF の写し</a>で確認。根の恐れと根の願い Table 1 p.3）／<a href="https://doi.org/10.1002/jclp.23097">Hook, Hall, Davis, Van Tongeren &amp; Conner (2021)</a> <em>Journal of Clinical Psychology</em> 77(4):865–883（出版社の版の PDF の写しで確認。上げた人は未確認。強みと囚われ p.3）</p>
+</details>
+
+</div></details><details class="sec" id="守りたい穴という語はどこから来たか" open><summary>守りたい穴という語は、どこから来たか</summary><div class="secbody">
+
+
+<p>守りたい穴は、pjdhiro が、性格と防衛を心を海にたとえて見た像から来ています。その像は、「<a href="stages-defense.html#心を海にたとえると穴と岩と渦が見える">発達段階と心理的防衛機制</a>」の頭に置かれています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>イメージとしては、心や魂や精神と呼ばれる場があって、そこに穴や脆弱性と呼ばれる守りたい場所がある。その場所を守るために、岩のような、波を防衛する壁があって、揺らぎや渦や流れが生まれる。波間の渦や、そこから生まれる流れの束が、性格と呼ばれるもの、という因果に思えます。その心理的防衛機制という岩の壁が取り除かれると、揺らぎも渦も生まれず、性格と呼ばれる束のような特徴も薄れていく。その平穏な海面を、無や静寂や落ち着きや平和や精神統一などと呼ぶのだと思います。</p>
+</blockquote>
+<p>この像では、穴は海の底にあり、目には見えません。見えるのは、岩に当たって出る渦です。このページは、その見えない穴に付けた名として「守りたい穴」を使います。</p>
+<p>重さの段のほうの語は、リソから来ています。エニアグラム研究所の解説によると、型の中のレベルの見方は、リソが 1977 年に見つけ、1990 年代にハドソンと練り上げたものです。解説は、この九つの段を Levels of Development と呼んでいます。このページは、それを「発達のレベル（リソ）」と書きます。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：The Enneagram Institute「<a href="https://www.enneagraminstitute.com/how-the-enneagram-system-works">How the Enneagram System Works</a>」の「The Levels of Development」の節（リソとハドソンが開いた研究所の公開の解説。本文で確認。1977 年と 1990 年代）</p>
+</details>
+
+</div></details><details class="sec" id="なぜ守りたい穴という語が切り出されたのか" open><summary>なぜ、守りたい穴という語が切り出されたのか</summary><div class="secbody">
+
+
+<p>このサイトは、心の状態を、主に発達の段階で分けて書いてきました。段階で分ける見方は、まだあまり知られておらず、使い勝手がよいからです。けれども、段階は、心を見る数ある視点の一つです。段階で分けて書くと、段階さえ分かれば心の分析が手続きのように進む、と受け取られるおそれがあります。</p>
+<p>段階の見方だけでは、見えにくいことがあります。同じ段階にいても、何を守ろうとして、どう守るかは、人によっても、場面によっても違います。pjdhiro は、リソのエニアグラムを、実践でこう使ってきた、と書いています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>リソのエニアグラムは、タイプごとの健全な状態と不健全な状態を 9 段階に分けて現象を記述しています。そこの不健全な状態はパーソナリティ障害の類型と似ています。なので、どのくらいの不健全さか？　そこから健全な状態になっていく過程でどのような変化が見られるか、経過とゴールを判断するのに役立ちました。</p>
+</blockquote>
+<p>段階の見方に、何を守っているか（穴）と、どれほど重く守っているか（レベル）を足すために、このページは守りたい穴という語を切り出しました。</p>
+</div></details><details class="sec" id="隣の語とどこが違うか" open><summary>隣の語と、どこが違うか</summary><div class="secbody">
+
+
+<p>いちばん混ざりやすいのは、「発達のレベル（リソ）」と、このサイトが使う「発達段階（クック＝グロイターほか）」です。</p>
+<div class="tablefit">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>見るところ</th>
+<th>発達のレベル（リソ）</th>
+<th>発達段階（クック＝グロイターほか）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="見るところ">何の並びか</td>
+<td data-label="発達のレベル（リソ）">一つの型の中の健全さ。健全・通常・不健全が三つずつ</td>
+<td data-label="発達段階（クック＝グロイターほか）">意味づけの複雑さ。何を対象として見られるか</td>
+</tr>
+<tr>
+<td data-label="見るところ">動く速さ</td>
+<td data-label="発達のレベル（リソ）">日ごと刻々と上下する</td>
+<td data-label="発達段階（クック＝グロイターほか）">意味づけの重心として書かれる</td>
+</tr>
+<tr>
+<td data-label="見るところ">このサイトでの使い方</td>
+<td data-label="発達のレベル（リソ）">このページで、発達の軸の一つとして読む</td>
+<td data-label="発達段階（クック＝グロイターほか）">サイトの多くのページで、心を見る視点として使う</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>このページは、リソのレベルを、一つの発達の軸として読みます。上へ上がることを、同じ穴の現れの中での発達と見る読み方です。</p>
+<p>二つの並びの関係は、決めずに置きます。クック＝グロイターは、成熟した防衛を使う人は段階とともに増えるが、不適応や病理はどの段階でも起こりうる、と書いています。そう読むと、段階は器の大きさ、レベルは器の中の健全さ、のように、二つが掛け合わさって見えるのかもしれません。pjdhiro は、段階と穴について、次の仮説を置いています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の仮説：</strong>各段階に、五種類のパーソナリティ障害が存在する。</p>
+</blockquote>
+<p>ほかの隣の語は、それぞれのページにあります。性格は「<a href="personality.html">性格とは</a>」、防衛は「<a href="defense-mechanisms.html">心理的防衛機制とは</a>」、発達段階は「<a href="developmental-stages.html">発達段階とは</a>」です。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：<a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013)</a> "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認。成熟した防衛と、どの段階でも起こりうる病理 p.10）／Riso, D. R., &amp; Hudson, R. (1996)（本文で確認。無料では <a href="https://archive.org/details/personalitytypes0000riso">Internet Archive の貸し出し</a> で読める。第 13 章 pp.419–420）</p>
+</details>
+
+</div></details><details class="sec" id="守りたい穴の陰に隠れる細かな事柄" open><summary>守りたい穴の陰に隠れる細かな事柄</summary><div class="secbody">
+
+
+<p>守りたい穴という一語の下には、穴をどう分けて見るかの、いくつもの切り分け方が入っています。このページは、次の三つを並べます。どれか一つを正しいとはしません。</p>
+<div class="tablefit">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>切り分け</th>
+<th>数</th>
+<th>何で分けているか</th>
+<th>詳しく</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="切り分け">リソのエニアグラムの型</td>
+<td data-label="数">九つ</td>
+<td data-label="何で分けているか">型ごとの根の恐れと根の願い。型の名は、完璧を求める・助ける・達成する・個性的・調べる・忠実・熱中する・挑む・平和をもたらす（このサイトの訳）</td>
+<td data-label="詳しく"><a href="personality.html#エニアグラムは心の守り方の型として書かれてきた">性格とは</a></td>
+</tr>
+<tr>
+<td data-label="切り分け">パーソナリティ障害の型（DSM-5）</td>
+<td data-label="数">十</td>
+<td data-label="何で分けているか">診断の手引きが並べる型。妄想性・スキゾイド・統合失調型・反社会性・境界性・演技性・自己愛性・回避性・依存性・強迫性</td>
+<td data-label="詳しく"><a href="personality.html#パーソナリティ障害の分け方も型から重さと特性へ">性格とは</a></td>
+</tr>
+<tr>
+<td data-label="切り分け">十の型から束ねた穴</td>
+<td data-label="数">五つ</td>
+<td data-label="何で分けているか">十の型の解説が何から守っているかとして書いた言葉を、同じ恐れを言うもので束ねたもの。害される／見捨てられる／値打ち／間違える／親密さ</td>
+<td data-label="詳しく"><a href="stages-defense.html#守りたい穴は五つに束ねられる">発達段階と心理的防衛機制</a></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>三つの切り分けは、一対一には対応しません。エニアグラムの型とパーソナリティ障害の型を数で比べた研究では、一つの型が、いくつもの障害と相関しました（「<a href="personality.html#検討する研究">性格とは</a>」）。リソとハドソンも、型とパーソナリティ障害を並べた表を載せていますが、ごく大まかな近似として受け取るよう断っています。</p>
+<p>障害の名を、このページは診断として使いません。その穴のまわりで、いちばん目立つ渦に付いた呼び名として置きます。pjdhiro は、一人に障害の名がいくつも付くこと（併発）を、同じ海の像で話しています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>海面に、脆弱性の数だけ防衛の岩があって、その数だけ複雑な波と渦が現れる。いちばん大きな目立つ渦に、パーソナリティ障害の名前で呼びたいものが現れるだろうが、そのほかにもたくさんの渦があるだろう。パーソナリティ障害が併発するというのは、そういうことだと思います。</p>
+</blockquote>
+<p>目立つ渦の名は、海の上の足場です。その下には、名の付かない渦も、たくさんあるはずです。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：Riso, D. R., &amp; Hudson, R. (1996). <em>Personality Types: Using the Enneagram for Self-Discovery</em> (Revised ed.). Houghton Mifflin（本文で確認。型と障害の対応の表と、ごく大まかな近似という断り：第 14 章 Table 14.3・pp.444–445。無料では <a href="https://archive.org/details/personalitytypes0000riso">Internet Archive の貸し出し</a> で読める）／DSM-5 の十の型＝<a href="https://doi.org/10.1176/appi.ajp-rj.2020.150301">Alexander &amp; Schnipke (2020)</a>（<a href="https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301">Wayback に残る出版社の PDF の写し</a>で確認。p.4）</p>
+</details>
+
+</div></details><details class="sec" id="型とレベルを掛けた見取り" open><summary>型とレベルを掛けた見取り</summary><div class="secbody">
+
+
+<p>🚧 工事中です。本で確かめてから入れます。</p>
+<p>リソとハドソンは、九つの型のそれぞれに、九つのレベルを置いています。型とレベルを掛けると、九かける九の見取りになります。このページは、その一つ一つの升を、ある穴のまわりで、いま心がどう動いているかの、状態の現れとして読みます。</p>
+<p>升に入れる予定のものは、次の二つです。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>升に入れるもの</th>
+<th>今の状態</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="升に入れるもの">型ごと・レベルごとの現れの要約（リソとハドソン 1996 の型の章）</td>
+<td data-label="今の状態">🚧 本で確かめてから入れる</td>
+</tr>
+<tr>
+<td data-label="升に入れるもの">その升のまわりで目立つ渦の呼び名（パーソナリティ障害の名）</td>
+<td data-label="今の状態">🚧 本で確かめてから入れる</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>升の文は、どれも「〇〇の現れ」として書き、人の種類としては書きません。上下の段に、善し悪しを付けません。</p>
+</div></details><details class="sec" id="守りたい穴を一旦どう定義するか" open><summary>守りたい穴を、一旦どう定義するか</summary><div class="secbody">
+
+
+<div class="reader-lead" id="ph-definition"><span class="reader-lead__label">一旦の定義</span>
+<p>守りたい穴は、心が無意識に守ろうとする弱いところ（脆弱性）です。そこに触れそうになると、本人の気づかないうちに防衛機制が働きます。型は、その穴をどう分けて見るかの切り分け方です。発達のレベル（リソ）は、その穴を、いまどれだけ重く守っているかの度合いです。型とレベルを掛けた見取りは、一人の人の種類を決めるものでなく、いまの心の状態を見直すためのものとして置きます。</p>
+</div>
+
+<p>リソとハドソンは、人は一つの基本の型から別の型へは移らない、と書いています。一方で、人は日ごと刻々と、自分の型のレベルを上下する、とも書いています。このページは、レベルが動く、という書き方のほうを借ります。型を人に付ける書き方は借りません。「<a href="defense-mechanisms.html#型は変わりにくく重さは変わりうる">心理的防衛機制とは</a>」の「型は変わりにくく、重さは変わりうる」の章も、ICD-11 の側から、同じ向きのことを見ています。</p>
+<p>レベルを下がるほど、性格は防衛的で、反応的で、自動的になる、とエニアグラム研究所の解説は書いています。健全の方へ上がることは、いまここにある度合いが増すことと同時に起き、防衛の構造への囚われがゆるむ、とも書いています。ゆるむのであって、守りが無くなるのではありません。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：Riso, D. R., &amp; Hudson, R. (1996)（本文で確認。無料では <a href="https://archive.org/details/personalitytypes0000riso">Internet Archive の貸し出し</a> で読める。基本の型は変わらない：第 3 章 pp.30–31／レベルを日ごと刻々と上下する：第 13 章 pp.419–420）／The Enneagram Institute「<a href="https://www.enneagraminstitute.com/how-the-enneagram-system-works">How the Enneagram System Works</a>」の「The Levels of Development」の節（本文で確認。下がると防衛的・反応的・自動的になり、上がるといまここにある度合いが増し、囚われがゆるむ）</p>
+</details>
+
+</div></details><details class="sec" id="五段階で見る" open><summary>五段階で見る</summary><div class="secbody">
+
+
+<p>当てはめは、保留にしています。</p>
+<p>pjdhiro の海の像（「守りたい穴という語は、どこから来たか」のカード）では、穴を守る岩に当たって、揺らぎや渦や流れの束が生まれ、その束が性格と呼ばれます。創造の五つの段（場・波・縁・渦・束）の語と、同じ語が使われています。けれども、穴と岩と渦の一続きを、場から束までの一つの過程として当てられるかは、まだ判断がついていません。</p>
+</div></details><details class="sec" id="プロジェクトデザインの中で守りたい穴は何を指すか" open><summary>プロジェクトデザインの中で、守りたい穴は何を指すか</summary><div class="secbody">
+
+
+<p>このサイトの心理の視点の要は、発達の段階と心理的防衛機制です。守りたい穴は、そこに、性格の視点（何を守ろうとしているか）を一つ加えるものです。段階を退けるものでも、人の違いの全部を説明するものでもありません。</p>
+<p>段階は大まかに当たっても、同じ段階の人が同じ守り方をするとは限りません。プロジェクトで心が動くとき、段階の見方に、どの穴を、いまどれほど重く守っているかの見方を重ねると、自分の動きを見直す手がかりが一つ増えるかもしれません。発達の段階との掛け合わせは、「<a href="stages-defense.html#どの段階にも五つの穴がある">発達段階と心理的防衛機制</a>」で試しています。</p>
+<p>pjdhiro は、リソのエニアグラムを、自分の使う道具としてこう見ています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>私個人としては、リソのエニアグラムで十分です。私用に使ってみて、しっくりくるからです。ただ、読者は違うかもしれないし、ほかの論も探索したほうが、群盲象を評すように明確になるかもしれないと思って、探索しています。</p>
+</blockquote>
+<p>このページが三つの切り分けを並べるのも、同じ向きです。</p>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary>発達の段階によって、どう受け取られうるか</summary><div class="secbody">
+
+
+<p>守りたい穴という言い方も、受け取る人の発達の段階によって、違うものに聞こえるかもしれません。表の推測の列は、このページの推測です。根拠にしたクック＝グロイターの記述と、行ごとに一対で並べます。</p>
+<div id="ph-stages" data-peek-title="「守りたい穴」の受け取られ方">
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述</th>
+<th>「守りたい穴」の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述">自分と他人：自分について知られるほど、つけこまれると感じる（p.26）。不安・おそれ：滅ぼされること、隷属させられること（p.27）</td>
+<td data-label="「守りたい穴」の受け取られ方（推測）">自分の弱いところを名指すこと自体が、人に知られて付け込まれる手がかりに聞こえるかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述">感情：否定的な気持ちや失望は、過度に前向きな気持ちと熱意を見せることで打ち消されることが多い。自分の否定的な気持ちは切り離されて外に投げられ、相手の気持ちとして体験される。怒りなどの受け入れにくい気持ちは抑えられ、気づきにまで届くことが少ない（p.33）。防衛：投影と取り入れ。問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける（pp.33–34）</td>
+<td data-label="「守りたい穴」の受け取られ方（推測）">穴は、隠しておくもの、良くないものとして受け取られ、良い面だけを見る見方に寄るかもしれない。型の名を、属する集まりの札のように受け取るかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述">自分と他人：自分と他人を、それぞれ違いを持つ別の人として見る。人が自分の考えと基準に見合うかを見る（p.35）。相手の話を聞いてから自分の意見を足して、上に立とうとすることが多い。人を自分の力と基準で測る（p.38）</td>
+<td data-label="「守りたい穴」の受け取られ方（推測）">型とレベルを、人を正しく分けて測る知識として掴み、自分の基準で人を測る物差しに使うかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述">感情：気持ち・気分・性格・動機に関心を持ち、より細かく分けた気持ちを言い表す（p.49）。不安・おそれ：（おそれ）前進と統制とはっきりした境目を失うこと。そのおそれを、行動と前へ進み続けることで乗り越えようとする（p.50）</td>
+<td data-label="「守りたい穴」の受け取られ方（推測）">レベルを、上げていく目標として掴むかもしれない。気持ちを細かく分けて見る道具として役立てる一方、統制を失うおそれから、穴を見ること自体を避けるかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述">自分と他人：人が場面によって違ってふるまうことを見る（p.57）。人を裁くことが少なくなる（p.58）</td>
+<td data-label="「守りたい穴」の受け取られ方（推測）">型で分けることを、人に札を貼ることとして避けたく感じるかもしれない。場面で違う自分の現れを見る足場としては、なじみやすいかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述">自分と他人：自分も相手も、加害者でも被害者でもありうると見る（p.63）。感情：似た気持ちの細かな違いを見分ける。強い気持ちは、自分と人の中で見るべき大事なものの手がかりとして、関心の対象になる（p.69）</td>
+<td data-label="「守りたい穴」の受け取られ方（推測）">自分も相手も、どの穴の現れも持ちうると見て、両価な気持ちを見分ける手がかりとして使うかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき</td>
+<td data-label="根拠にした原典の記述">感情：どんな感情も感じられるが、感じたり表したりしたそばから、その感情の確かさと適切さを問い直す（p.83）</td>
+<td data-label="「守りたい穴」の受け取られ方（推測）">型もレベルも、人が作った枠として見て、使うそばから、その確かさを問い直すかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述">感情：どの物も、言葉も、考えも、気持ちも、感覚も、人の作ったもの（境の無い所に境を作ること）と分かる（p.88）</td>
+<td data-label="「守りたい穴」の受け取られ方（推測）">穴も岩も、境の無い所に引いた境として見て、見取りを使うことと手放すことを、張りつめずに並べるかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「守りたい穴」の受け取られ方の表について</summary>
+
+<p>根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（おそれ・防衛・感情・自分と他人）のうち、同じ行の推測の元にしたものです。推測の列は、同じ行の根拠からこのページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+</div>
+
+</div></details><details class="sec" id="よくある誤解" open><summary>よくある誤解</summary><div class="secbody">
+
+
+<p>型とレベルの見取りは、読み違えやすい所がいくつかあります。</p>
+<ul>
+<li><strong>型を、人の種類と読む。</strong> このページは、九つを、一人の中にある、状況で出方の変わる現れとして読みます。「〇〇な人」でなく「〇〇の現れ」と書きます。</li>
+<li><strong>レベルを、人の格付けと読む。</strong> レベルは、日ごと刻々と動く状態です。上下に、人の値打ちの上下を重ねません。</li>
+<li><strong>障害の名を、診断と読む。</strong> 障害の名は、いちばん目立つ渦に付いた呼び名で、海の上の足場です。一つの型と一つの障害は、一対一に対応しません。</li>
+<li><strong>健全の側を、防衛の無い姿と読む。</strong> 解説が書くのは、防衛の構造への囚われがゆるむことです。守りが無くなることとしては書かれていません。</li>
+<li><strong>手順をなぞれば、心が分かると読む。</strong> 見取りを使うには、次の章で見る技能が要ります。</li>
+</ul>
+</div></details><details class="sec" id="この見取りをどう使うか" open><summary>この見取りを、どう使うか</summary><div class="secbody">
+
+
+<p>この見取りを向ける先は、自分のいまの状態です。自分を観察し続けるための手引きにもなる、とエニアグラム研究所の解説は書いています。</p>
+<p>ただし、自分の状態を見分けるのは、たやすくありません。防衛は、使っている本人には見えにくいからです。見分けるには、自分の心の動きを対象として見る力（「<a href="metacognition.html">メタ認知とは</a>」）が要ります。心を静めて、湧いたものを一つずつ見ていく止観（「<a href="shikan.html">止観とは</a>」）も、この力に関わる道の一つとして、このサイトで扱っています。</p>
+<p>もう一つの手がかりは、相手と向き合ったときに自分に湧く感情です。精神分析では、ハイマンが 1950 年に、分析家が患者に向けて感じるもの（逆転移）を、患者の無意識を調べる道具だと書きました。湧いた感情を、行動で流さずに持ちこたえ、自分のものと分けられたときに、手がかりになるという書き方です。見分け方は、「<a href="empathy.html#共感は近くの現象とどう見分けるのか">共感とは</a>」にあります。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：The Enneagram Institute「<a href="https://www.enneagraminstitute.com/how-the-enneagram-system-works">How the Enneagram System Works</a>」の「The Levels of Development」の節（本文で確認。自分を観察し続けるための手引き）／Heimann, P. (1950) "On counter-transference", <em>International Journal of Psycho-Analysis</em> 31:81–84（<a href="https://archive.org/details/international-journal-of-psychoanalysis_1950_31_part-1-2">Internet Archive の誌面の走査</a>。図書館の誌面を走査した巻。本文照合済。p.81）</p>
+</details>
+
+</div></details><details class="sec" id="保持論点" open><summary>保持論点</summary><div class="secbody">
+
+
+<ul>
+<li>発達のレベル（リソ）と、発達段階（クック＝グロイターほか）は、どう掛け合わさるのか。器の大きさと、器の中の健全さ、という見方は当たるのか。</li>
+<li>九つ・五つ・十の切り分けは、同じ海のどこを触っているのか。</li>
+<li>健全のレベルで、守りがゆるんだ姿は、成熟した防衛と、どう重なるのか。</li>
+<li>穴と岩と渦の一続きは、創造の五つの段の過程として見られるのか。</li>
+</ul>
+</div></details><details class="sec" id="関連" open><summary>関連</summary><div class="secbody">
+
+
+<ul>
+<li><a href="personality.html">性格とは</a>：性格の見方の全体と、リソのレベルの名前</li>
+<li><a href="defense-mechanisms.html">心理的防衛機制とは</a>：防衛の水準と、型と重さの分け方</li>
+<li><a href="stages-defense.html">発達段階と心理的防衛機制</a>：海の像と、五つの穴の表</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary>このページの作り方</summary><div class="secbody">
+<p>守りたい穴という語と海の像、型とレベルの見取りを状態として読むこと、リソのレベルを発達の軸として読むことは、pjdhiro の見方です。三つの切り分けを並べる形、段階の表の推測、使い方の章の組み立ては、Claude の案です。原典は、本文を読めたものだけを使いました。リソとハドソン 1996 の型とレベルの記述は、本で確かめてから入れるため、まだ載せていません。</p>
+</div></details><details class="sec" id="出典"><summary>出典</summary><div class="secbody">
+<p>段階の表の根拠：<a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013)</a>（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。ほかの出典は、各章の「出典」の畳みにあります。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="personality.html">性格とは</a> ・
+                <a href="defense-mechanisms.html">心理的防衛機制とは</a> ・
+                <a href="stages-defense.html">発達段階と心理的防衛機制</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

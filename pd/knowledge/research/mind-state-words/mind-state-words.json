@@ -3547,6 +3547,100 @@
           "un-oth-1"
         ]
       }
+    },
+    {
+      "id": "protected-holes-self-protective",
+      "word": "protected-holes",
+      "stage": "self-protective",
+      "text": "自分の弱いところを名指すこと自体が、人に知られて付け込まれる手がかりに聞こえるかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-2",
+          "sp-main"
+        ]
+      }
+    },
+    {
+      "id": "protected-holes-conformist",
+      "word": "protected-holes",
+      "stage": "conformist",
+      "text": "穴は、隠しておくもの、良くないものとして受け取られ、良い面だけを見る見方に寄るかもしれない。型の名を、属する集まりの札のように受け取るかもしれない",
+      "basis": {
+        "items": [
+          "conf-def",
+          "conf-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "protected-holes-expert",
+      "word": "protected-holes",
+      "stage": "expert",
+      "text": "型とレベルを、人を正しく分けて測る知識として掴み、自分の基準で人を測る物差しに使うかもしれない",
+      "basis": {
+        "items": [
+          "ex-oth-1",
+          "ex-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "protected-holes-achiever",
+      "word": "protected-holes",
+      "stage": "achiever",
+      "text": "レベルを、上げていく目標として掴むかもしれない。気持ちを細かく分けて見る道具として役立てる一方、統制を失うおそれから、穴を見ること自体を避けるかもしれない",
+      "basis": {
+        "items": [
+          "ach-emo-2",
+          "ach-fear-2"
+        ]
+      }
+    },
+    {
+      "id": "protected-holes-pluralist",
+      "word": "protected-holes",
+      "stage": "pluralist",
+      "text": "型で分けることを、人に札を貼ることとして避けたく感じるかもしれない。場面で違う自分の現れを見る足場としては、なじみやすいかもしれない",
+      "basis": {
+        "items": [
+          "pl-oth-2",
+          "pl-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "protected-holes-strategist",
+      "word": "protected-holes",
+      "stage": "strategist",
+      "text": "自分も相手も、どの穴の現れも持ちうると見て、両価な気持ちを見分ける手がかりとして使うかもしれない",
+      "basis": {
+        "items": [
+          "st-oth-2",
+          "str-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "protected-holes-construct-aware",
+      "word": "protected-holes",
+      "stage": "construct-aware",
+      "text": "型もレベルも、人が作った枠として見て、使うそばから、その確かさを問い直すかもしれない",
+      "basis": {
+        "items": [
+          "ca-emo-2"
+        ]
+      }
+    },
+    {
+      "id": "protected-holes-unitive",
+      "word": "protected-holes",
+      "stage": "unitive",
+      "text": "穴も岩も、境の無い所に引いた境として見て、見取りを使うことと手放すことを、張りつめずに並べるかもしれない",
+      "basis": {
+        "items": [
+          "uni-emo-2"
+        ]
+      }
     }
   ],
   "tables": {
@@ -5204,6 +5298,56 @@
         {
           "stage": "unitive",
           "reading": "falling-unitive"
+        }
+      ]
+    },
+    {
+      "id": "protected-holes",
+      "page": "protected-holes",
+      "lang": "ja",
+      "term": "守りたい穴",
+      "title": "「守りたい穴」の受け取られ方",
+      "summary": false,
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「守りたい穴」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（おそれ・防衛・感情・自分と他人）のうち、同じ行の推測の元にしたものです。推測の列は、同じ行の根拠からこのページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "protected-holes-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "protected-holes-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "protected-holes-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "protected-holes-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "protected-holes-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "protected-holes-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "protected-holes-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "protected-holes-unitive"
         }
       ]
     }
