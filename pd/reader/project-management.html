@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/project-management.html を直接編集しないでください。
+  正本:   knowledge/research/project-management/READER-project-management.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「プロジェクトマネジメントとは」のページです（工事中）。プロジェクトマネジメントとは何かを、専門の団体と方法論の持ち主（PMI・APM・AXELOS・P2M）の定義でたどる。届く先（プロジェクトの要求や目的を、合意した条件の中で満たすこと）と、分かれる所（知識・技能・道具・技法を当てるのか、計画し任せ見守り意欲を引き出す人の働きか）を並べ、進め方を予測型・適応型・組み合わせの型からプロジェクトに合わせて選び仕立てる、という団体の記述も並べる。プロジェクトマネジメントを、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みと一旦定義する。発達の段階ごとの語の受け取られ方の推測も、原典の記述と一対で置く。
+  団体の定義と進め方の記述は Claude が原典の本文から書いた要約で、畳みの「出典：」行に、本文を確かめた頁を添えている。一旦の定義は、それらから Claude がまとめたもの。段階ごとの受け取られ方の表は、クック＝グロイター（2013）の記述をもとにしたこのページの推測。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>プロジェクトマネジメントとは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/project-management.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="プロジェクトマネジメントとは何かを、専門の団体と方法論の持ち主（PMI・APM・AXELOS・P2M）の定義でたどる。届く先（プロジェクトの要求や目的を、合意した条件の中で満たすこと）と、分かれる所（知識・技能・道具・技法を当てるのか、計画し任せ見守り意欲を引き出す人の働きか）を並べ、進め方を予測型・適応型・組み合わせの型からプロジェクトに合わせて選び仕立てる、という団体の記述も並べる。プロジェクトマネジメントを、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みと一旦定義する。発達の段階ごとの語の受け取られ方の推測も、原典の記述と一対で置く。">
+    <meta property="og:title" content="プロジェクトマネジメントとは">
+    <meta property="og:description" content="プロジェクトマネジメントとは何かを、専門の団体と方法論の持ち主（PMI・APM・AXELOS・P2M）の定義でたどる。届く先（プロジェクトの要求や目的を、合意した条件の中で満たすこと）と、分かれる所（知識・技能・道具・技法を当てるのか、計画し任せ見守り意欲を引き出す人の働きか）を並べ、進め方を予測型・適応型・組み合わせの型からプロジェクトに合わせて選び仕立てる、という団体の記述も並べる。プロジェクトマネジメントを、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みと一旦定義する。発達の段階ごとの語の受け取られ方の推測も、原典の記述と一対で置く。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/project-management.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="プロジェクトマネジメントとは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-07">
+    <meta property="article:modified_time" content="2026-12-07">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "プロジェクトマネジメントとは",
+          "description": "プロジェクトマネジメントとは何かを、専門の団体と方法論の持ち主（PMI・APM・AXELOS・P2M）の定義でたどる。届く先（プロジェクトの要求や目的を、合意した条件の中で満たすこと）と、分かれる所（知識・技能・道具・技法を当てるのか、計画し任せ見守り意欲を引き出す人の働きか）を並べ、進め方を予測型・適応型・組み合わせの型からプロジェクトに合わせて選び仕立てる、という団体の記述も並べる。プロジェクトマネジメントを、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みと一旦定義する。発達の段階ごとの語の受け取られ方の推測も、原典の記述と一対で置く。",
+          "keywords": "プロジェクトマネジメント, プロジェクトマネジメントとは, project management, PMI, PMBOK, APM, AXELOS, PRINCE2, P2M, 予測型, 適応型, テーラリング, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/project-management.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/project-management.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-07",
+          "dateModified": "2026-12-07",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "プロジェクトマネジメント"}, {"@type": "Thing", "name": "プロジェクト"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。ページの向きと決め"},
+          "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「プロジェクトマネジメントとは」のページです（工事中）。プロジェクトマネジメントとは何かを、専門の団体と方法論の持ち主（PMI・APM・AXELOS・P2M）の定義でたどる。届く先（プロジェクトの要求や目的を、合意した条件の中で満たすこと）と、分かれる所（知識・技能・道具・技法を当てるのか、計画し任せ見守り意欲を引き出す人の働きか）を並べ、進め方を予測型・適応型・組み合わせの型からプロジェクトに合わせて選び仕立てる、という団体の記述も並べる。プロジェクトマネジメントを、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みと一旦定義する。発達の段階ごとの語の受け取られ方の推測も、原典の記述と一対で置く。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5 ほか）が執筆しています。</b>最終更新：2026-12-07<br>
+                最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-04・版 <a href="https://github.com/uminomae/project-design-theory/blob/092dba5663e2f3a6845b13092e69621f5fbb57e5/pd/knowledge/research/susumekata/READER-susumekata.md">092dba56</a>（プロジェクトデザイン概論の章として）。そのあとに更新があります。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/project-management/READER-project-management.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>プロジェクトマネジメントとは</h1>
+                <p class="reader-subtitle">体系を当てることか、人を動かす力か</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="pm-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>「プロジェクトマネジメント」と言うとき、知識や技法の体系を思う人も、人をまとめて動かす力を思う人もいるかもしれません。専門の団体は、この語をどう定義しているのでしょうか。</p>
+<p>この問いに、Claude が団体の定義を原典で調べて答えています。どこがそろい、どこで分かれるか、進め方はどう選ぶとされているかが分かると、話がすれ違ったときに確かめる足場になります。</p>
+<p>プロジェクトデザインの全体の中での、この語の置き場は、<a href="susumekata.html#ps-pm">プロジェクトデザイン概論</a>にあります。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトマネジメントとは、何でしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+専門の団体と方法論の持ち主（PMI・APM・AXELOS・P2M）の定義を並べると、届く先は、プロジェクトの要求や目的を、合意した条件の中で満たすことと書かれています。分かれるのは、何を当てるかです。知識・技能・道具・技法やプロセス・方法を当てると書く定義と、計画し、任せ、見守り、関わる人の意欲を引き出す働きや、チームを組んで成果を得る実践の能力を書く定義があります。進め方は一つに決まっておらず、プロジェクトに合わせて選び、仕立てるものだ、と PMI・APM・AXELOS は書いています。このページは、それを受けて、プロジェクトマネジメントを次のように一旦定義します。
+</div>
+
+<p class="reader-lead" id="pm-definition"><span class="reader-lead__label">一旦の定義</span>プロジェクトマネジメントとは、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みです。</p>
+
+<details class="sec" id="何に届くことを目指すのか" open><summary>何に届くことを目指すのか</summary><div class="secbody">
+
+
+<p>プロジェクトマネジメントには、実務の知識を体系にまとめ、資格を出している専門の団体や、方法論の持ち主があります。ここでは、その四つが出している定義を参照し、どう書かれているかを並べます。</p>
+<details class="acc"><summary>参照した四つ</summary>
+
+<ul>
+<li><strong>PMI</strong>（Project Management Institute）：アメリカに本部を置く専門家の団体。知識体系の手引き「PMBOK ガイド」を出している。</li>
+<li><strong>APM</strong>（Association for Project Management）：イギリスの専門家の団体。知識体系「APM Body of Knowledge」を出している。</li>
+<li><strong>AXELOS</strong>：イギリスの方法論「PRINCE2」を持つ会社。2021 年に PeopleCert が買収した。</li>
+<li><strong>P2M</strong>：日本で 2001 年にまとめられた知識体系。経済産業省の委託を受けたエンジニアリング振興協会の委員会が開発し、2005 年に発足した日本プロジェクトマネジメント協会（PMAJ）が、そのあと広め、改訂しています。</li>
+</ul>
+</details>
+
+<div class="ps-sub">
+
+<p><strong>届く先</strong><br>PMI は、プロジェクトの要求を満たすこと、と書いています。APM は、合意した条件の中で、受け入れの基準に沿って、プロジェクトの目的を達成すること、と書いています。AXELOS も、プロジェクトの目的を達成すること、と書いています。</p>
+<p><strong>見ていく面</strong><br>AXELOS は、管理する面として、時間・費用・範囲・品質・リスク・ベネフィット・持続可能性を挙げています。</p>
+<p><strong>日々のマネジメントとの違い</strong><br>APM は、プロジェクトマネジメントには、限られた期間と予算に縛られた最後の成果物がある、と書き、最後の成果物と限られた期間があることが、続いていく日々のマネジメントとの違いだ、と書いています。</p>
+</div>
+
+</div></details><details class="sec" id="何を当てるのか" open><summary>何を当てるのか</summary><div class="secbody">
+
+
+<div class="ps-sub">
+
+<p><strong>知識と技法</strong><br>PMI は、知識・技能・道具・技法を当てる、と書いています。APM は、知識体系の第 8 版の定義で、プロセス・方法・技能・知識・経験を当てる、と書いています。</p>
+<p><strong>人を組み、動かす働き</strong><br>AXELOS は、プロジェクトのあらゆる面を計画し、任せ、見守り、制御することに加えて、関わる人の意欲を引き出すことを挙げています。P2M は、期限のあるチームを組み、専門の職能を使って確かな成果を得る実践の能力を、プロジェクトに当てること、と書いています。</p>
+</div>
+
+<details class="acc"><summary>団体は、プロジェクトマネジメントをどう定義しているか（原文と出典）</summary>
+
+<p class="ps-def-head"><strong>PMI</strong>：知識・技能・道具・技法をプロジェクトの活動に当てて、プロジェクトの要求を満たすこと。</p>
+
+<p>原文は "Project management is the application of knowledge, skills, tools, and techniques to project activities to meet project requirements." です。</p>
+<p>出典：PMI「What is Project Management?」（<a href="https://web.archive.org/web/20261030212850/https://www.pmi.org/about/what-is-project-management">Wayback の 2026-10-30 の記録</a>で本文を確認）。</p>
+<p class="ps-def-head"><strong>APM</strong>：プロセス・方法・技能・知識・経験を当てて、合意した条件の中で、受け入れの基準に沿ってプロジェクトの目的を達成すること。</p>
+
+<p>APM の頁は、この定義を知識体系（APM Body of Knowledge）第 8 版から引いています。原文は "Project management is the application of processes, methods, skills, knowledge and experience to achieve specific project objectives according to the project acceptance criteria within agreed parameters." です。続けて、プロジェクトマネジメントには、限られた期間と予算に縛られた最後の成果物がある、と書き、最後の成果物と限られた期間があることが、続いていく日々のマネジメントとの違いだ、と書いています（"A key factor that distinguishes project management from just 'management' is that it has this final deliverable and a finite timespan"）。</p>
+<p>出典：APM「What is project management?」（<a href="https://www.apm.org.uk/resources/what-is-project-management/#:~:text=Project%20management%20is%20the%20application">APM の公式の頁</a>で本文を確認。2026-11-29 に開いた）。</p>
+<p class="ps-def-head"><strong>AXELOS の解説の頁</strong>：プロジェクトのあらゆる面を計画し、任せ、見守り、制御し、関わる人の意欲を引き出して、プロジェクトの目的を達成すること。</p>
+
+<p>原文は "Project management involves the planning, delegating, monitoring and controlling of all aspects of the project, and motivating those involved to achieve the project objectives." です。同じ頁は、その前に、新しい取り組みや変化を組織の中で始め、計画し、実行し、管理するための、決まったプロセスと原則を当てる専門の領域だ、とも書いています。管理する面には、時間・費用・範囲・品質・リスク・ベネフィット・持続可能性を挙げています。PRINCE2（2017 年版）の用語集も、ほぼ同じ言い方で、時間・費用・品質・範囲・ベネフィット・リスクの見込みの中で目的を達成すること、と書いています（原文は "The planning, delegating, monitoring and control of all aspects of the project, and the motivation of those involved, to achieve the project objectives within the expected performance targets for time, cost, quality, scope, benefits and risk."）。</p>
+<p>出典：AXELOS「What is Project Management?」（AXELOS は PRINCE2 を持つ会社で、2021 年に PeopleCert が買収した。今の PRINCE2 の版は PeopleCert が案内している。<a href="https://web.archive.org/web/20240222021124/https://www.axelos.com/certifications/prince2/what-is-project-management#:~:text=Project%20management%20involves">Wayback の 2024-02-22 の記録</a>で本文を確認）／AXELOS「PRINCE2 2017 Glossary」（<a href="https://web.archive.org/web/20190410083024/https://www.axelos.com/getmedia/cdd7695c-9895-4d15-8f3f-2a014a231303/PRINCE2-2017-Glossary.aspx">AXELOS のサイトに置かれていた PDF の Wayback の記録</a>で本文を確認。project management の項は p.12）。</p>
+<p class="ps-def-head"><strong>P2M（日本プロジェクトマネジメント協会）</strong>：特定の使命を果たすために期限のあるチームを組み、専門の職能を使って公正な手段で効率よく効果的に進め、確かな成果を得る実践の能力を、プロジェクトに当てること。</p>
+
+<p>P2M は、日本でまとめられたプロジェクトとプログラムのマネジメントの体系です。原文は「プロジェクトマネジメント（Project Management）とは、特定ミッションを達成するために有期的なチームを編成して、プロジェクトマネジメントの専門職能を駆使して、プロジェクトを公正な手段で効率的・効果的に遂行して、確実な成果（Deliverables）を獲得する実践的能力（Capability）をプロジェクトに適用することである。」です。</p>
+<p>出典：日本プロジェクトマネジメント協会「ミニ動画講座パンフレット」（<a href="https://pmaj.or.jp/p2m/pdf/pamphlet_06.pdf">協会の公開 PDF</a> の「プロジェクトマネジメントの定義」の段で本文を確認。講座のテキストは P2M の体系の要約とされている。P2M のガイドブックの本文は確かめていない）。</p>
+</details>
+
+</div></details><details class="sec" id="進め方はどう選ぶとされているか" open><summary>進め方は、どう選ぶとされているか</summary><div class="secbody">
+
+
+<div class="ps-sub">
+
+<p>PMI・APM・AXELOS は、どれも、進め方は一つに決まっておらず、プロジェクトに合わせて選ぶものだ、と書いています。</p>
+<p><strong>PMI</strong><br>どのプロジェクトも、その固有の必要に合わせて進め方を仕立てる（tailor）必要がある、と書いています。そのうえで、プロジェクトマネジャーがよく頼る主な三つの型を挙げています。要求が初めからはっきりしていて変わりにくいときに向く予測型（最初の要求にもとづく詳しい計画を重んじ、一つの段階を終えてから次へ進む、伝統的な形に従う）、要求が不確かで途中で変わりそうなときに向く適応型（繰り返し少しずつ作り、変化に合わせる）、二つを組み合わせる型です。どの型にも良さがあり、どれを選ぶかはプロジェクトを進める人たちが決めることだ、と書いています。PMBOK ガイドも、2021 年の第 7 版で、12 の原則と八つの実践の領域を示す形に変わり、進め方とプロセスの仕立て（テーラリング）に一つの部を当てています。</p>
+<p><strong>APM</strong><br>プロジェクトの流れ（ライフサイクル）の型として、段階を順に進める直線型（ウォーターフォール）、利用者の声を受けて段階を繰り返す反復型（アジャイル）、型の要素を合わせて新しい型をつくる組み合わせ型（ハイブリッド）を挙げ、ほかに、小さな納入を重ねて目指す状態に近づく増分型と、利用者の声を受けて大きな移り変わりを重ねる進化型も挙げています。組み合わせの例は、不確かさのいちばん大きい初めの要求の把握に反復型を使い、そのあとの展開に増分型や順に進める型を使うことです。どれを使うかは、求める成果と、見込まれる不確かさ・新しさ・どこまでリスクを取るかによる、と書いています。どこにでも通じる最善の進め方は無く、実際には、型の特徴を組み合わせることが多い、とも書いています。</p>
+<p><strong>AXELOS</strong><br>方法論 PRINCE2 の原則の一つに、プロジェクトの環境に合わせて仕立てること（Tailor to suit the project environment）を置いています。2017 年の改訂を説明した AXELOS の記事は、仕立てるとは、好きな所だけを選んで使うことではなく、PRINCE2 をプロジェクトの複雑さに合わせて整えることだ、としています。手引きの本体は、プロジェクトの環境・規模・複雑さ・重要さ・チームの力量・リスクに合わせて、使う方法そのものと、管理の仕方（報告やレビューの頻度と形式など）を整えることを、仕立ての目的に挙げています。</p>
+</div>
+
+<details class="acc"><summary>出典（進め方の選び方）</summary>
+
+<p>出典：PMI「What is Project Management?」（<a href="https://web.archive.org/web/20261030212850/https://www.pmi.org/about/what-is-project-management">Wayback の 2026-10-30 の記録</a>で本文を確認。進め方の節の "each one needs to be tailored according to its unique needs" と "one of three primary approaches"、予測型・適応型・組み合わせの型の段）／PMI「PMBOK Guide」の紹介の頁（<a href="https://web.archive.org/web/20211001193133/https://www.pmi.org/pmbok-guide-standards/foundational/pmbok">Wayback の 2021-10-01 の記録</a>。"12 principles of project management and eight project performance domains"、"an entire section devoted to tailoring the development approach and processes"）。PMBOK ガイドの本文は有料で、このページでは確かめていません。</p>
+<p>APM「What is a project management life cycle?」（<a href="https://www.apm.org.uk/resources/what-is-project-management/what-is-a-life-cycle/">APM の公式の頁</a>で本文を確認。2026-12-04 に開いた。"Linear (waterfall) life cycles"・"Iterative (agile) life cycles"・"Hybrid life cycles" の段と、"depending on the desired outputs, benefits and outcomes and the expected uncertainty, novelty and risk appetite"、"There is no universal best approach"）。</p>
+<p>AXELOS『PRINCE2 Agile』の原則の表（<a href="https://publications.axelos.com/PRINCE2Agile2016/content.aspx?showNav=true&amp;expandNav=true&amp;page=PRA_46">AXELOS の公開の頁</a>。"Tailor to suit the project environment"）／AXELOS「PRINCE2 2017 Update: balancing minimum requirements and tailoring」（<a href="https://www.axelos.com/news/blogs/september-2017/prince2-2017-balancing-min-requirements-tailoring">AXELOS の頁</a>。仕立ては "pick and mix" ではなく "tuning PRINCE2 to meet the complexity of your project" であること）／AXELOS (2017) <em>Managing Successful Projects with PRINCE2</em>, 2017 Edition, TSO（§3.7「Tailor to suit the project」。"PRINCE2 is tailored to suit the project environment, size, complexity, importance, team capability and risk." と、仕立ての目的の二つ〔使う方法が合っていること、管理が合っていること〕。2026-12-05 に本文で確認）。今の版の PRINCE2 7 の原則の書き方は、このページでは確かめていません。P2M は、公開の資料で、進め方の選び方の記述を見つけられていません。</p>
+</details>
+
+</div></details><details class="sec" id="段階によってどう受け取られうるか" open><summary>段階によって、どう受け取られうるか</summary><div class="secbody">
+
+
+<p>同じ「プロジェクトマネジメント」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに一対で並べます。段階ごとの特徴の全体は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」に、同じ言葉が段階で違って受け取られる、という見方がプロジェクトの話にどう関わるかは「<a href="susumekata.html#ps-words">プロジェクトデザイン概論</a>」の章「プロジェクトの言葉は、なぜすれ違うのか」にあります。</p>
+<div id="pm-stages" data-peek-title="「プロジェクトマネジメント」の受け取られ方">
+
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>根拠にした原典の記述</th>
+<th>「プロジェクトマネジメント」の受け取られ方（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">自己保護</td>
+<td data-label="根拠にした原典の記述">不安・おそれ：誰かに支配され、操られ、だまされるのではないかと、いつもおそれている（p.27）</td>
+<td data-label="「プロジェクトマネジメント」の受け取られ方（推測）">見張られ、縛られることに見えるかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">順応</td>
+<td data-label="根拠にした原典の記述">規則や正しさ：自分で始める自由より、はっきりした指示や助言や導きを好む（p.34）</td>
+<td data-label="「プロジェクトマネジメント」の受け取られ方（推測）">はっきり指示してくれる人の役目、と受け取るかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">専門家</td>
+<td data-label="根拠にした原典の記述">規則や正しさ：手順を磨き、効率を上げるのが得意。ほかのやり方でもうまくできるとは、まだ思い描けない（p.38）。防衛：知性化、合理化、言い逃れ。構造や道具や他人の無能のせいにする（p.39）</td>
+<td data-label="「プロジェクトマネジメント」の受け取られ方（推測）">正しい手順と技法の体系、と受け取るかもしれない。うまくいかないのは、手順を守らない人のせいに見えるかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">達成者</td>
+<td data-label="根拠にした原典の記述">不安・おそれ：（おそれ）前進と統制とはっきりした境目を失うこと。そのおそれを、行動と前へ進み続けることで乗り越えようとする（p.50）</td>
+<td data-label="「プロジェクトマネジメント」の受け取られ方（推測）">進行を管理し、目標に届かせる仕組み、と受け取るかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">多元</td>
+<td data-label="根拠にした原典の記述">不安・おそれ：全員の声を等しく扱おうとする集団で、公平さと声を重んじることが行き過ぎると、一方的・非協力的・抑圧的と見られることをおそれて、誰も先に立って決めなくなることがある（p.59）</td>
+<td data-label="「プロジェクトマネジメント」の受け取られ方（推測）">統制する役目に居心地の悪さを感じ、決めることを避けるかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">戦略家</td>
+<td data-label="根拠にした原典の記述">統制と不確かさ：自分が統制できることの限界を、ずっとよく知っている（p.64）</td>
+<td data-label="「プロジェクトマネジメント」の受け取られ方（推測）">状況に合わせて仕立てる営み、と受け取るかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき</td>
+<td data-label="根拠にした原典の記述">防衛：成熟したもの。昇華、敵意のないユーモア、括弧に入れる（p.84）</td>
+<td data-label="「プロジェクトマネジメント」の受け取られ方（推測）">人が作った枠の一つ。括弧に入れて使うかもしれない</td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ</td>
+<td data-label="根拠にした原典の記述">自分と他人：ほかの人からは、超然として、目標に十分に関わっていないように見えることがある（p.88）。統制と不確かさ：目標に届くことに過剰な緊張を作らない。執着しない構えが、要るところでの、より直接で力のある行為を許す（p.88）</td>
+<td data-label="「プロジェクトマネジメント」の受け取られ方（推測）">急がずに見守り、要るところで手を入れる営み、と受け取るかもしれない。周りからは、目標に十分に関わっていないように見えるかもしれない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>詳しく — 「プロジェクトマネジメント」の受け取られ方の表について</summary>
+
+<p>根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（不安・おそれ・先の時間・規則や正しさ・統制と不確かさ・自分と他人・防衛）のうち、同じ行の推測の元にしたものです。推測の列は、同じ行の根拠からこのページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています。</p>
+<p>段階の上下は、優劣ではありません（「<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。</p>
+<p>段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。</p>
+</details>
+
+</div>
+
+<p>出典：<a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf">Cook-Greuter (2013)</a> "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="susumekata.html">プロジェクトデザイン概論</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="project.html">プロジェクトとは</a> ・
+                <a href="plan.html">計画とは</a> ・
+                <a href="design.html">デザインとは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-import.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

@@ -121,3 +121,31 @@ AXELOS は、プロジェクトマネジメントの手法 PRINCE2 の資格を�
 PMI は、プロジェクトの例に、ゲームの開発、建物の建設、自然災害の救援、音楽家の宣伝のキャンペーンを挙げています。事業の中の仕事に限らず、幅の広い取り組みがプロジェクトと呼ばれています。
 
 このサイトは、さらに研究や人生のような営みにも、似た形を手がかりに広げて考えています。
+
+## 段階によって、どう受け取られうるか
+
+<!--OPEN-->
+
+同じ「プロジェクト」や「成果」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに一対で並べます。段階ごとの特徴の全体は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」に、同じ言葉が段階で違って受け取られる、という見方がプロジェクトの話にどう関わるかは「[プロジェクトデザイン概論](susumekata.html#ps-words)」の章「プロジェクトの言葉は、なぜすれ違うのか」にあります。
+
+<details class="ps-sub" open><summary>プロジェクト</summary>
+
+<div id="pj-stages-project" data-peek-title="「プロジェクト」の受け取られ方">
+
+<!--WORD-TABLE:susumekata-project-->
+
+</div>
+
+</details>
+
+<details class="ps-sub" open><summary>成果</summary>
+
+<div id="pj-stages-outcome" data-peek-title="「成果」の受け取られ方">
+
+<!--WORD-TABLE:susumekata-outcome-->
+
+</div>
+
+</details>
+
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。頁はこの稿の刷りの頁。
