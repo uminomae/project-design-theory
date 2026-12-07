@@ -892,6 +892,14 @@ PAGES = [
         ROOT / "reader/protected-holes.html",
         "flow",
     ),
+    (
+        # 人間関係のスキル（工事中・道案内）。人と関わる力を、このサイトのどのページで読むかのハブ。概念ページではない。
+        # PMBOK ガイド第 7 版の 2.2.4.4 は入口の一つ（2026-12-08）。HOME・棚・サイトマップには載せない
+        ROOT / "knowledge/research/interpersonal-skills/READER-interpersonal-skills.md",
+        ROOT / "scripts/reader-interpersonal-skills-template.html",
+        ROOT / "reader/interpersonal-skills.html",
+        "flow",
+    ),
 ]
 
 # RELEASE-STAGES の段 1 の地図と表（出力 HTML 名 → 種類と JSON）。正本 MD の <!--N:…--> と <!--RELEASE-MAP…--> を
