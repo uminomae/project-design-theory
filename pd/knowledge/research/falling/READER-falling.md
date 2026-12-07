@@ -68,16 +68,7 @@ Doing（やること）と Being（起きていること）に並べた、三つ
 <p><strong>次に、創造の段で言うと。</strong>このサイトは、物事が生まれるときの過程を、場・波・縁・渦・束の五つの段で書いています（「<a href="../cs/">創造とは</a>」。暫定の定義）。Falling は、そのうち場から渦までのことです。場も波も縁も、私とは関わりなく進むかのように、まるでそれに引き寄せられるように渦を巻きます。</p>
 </div>
 
-発達の段階で言うと、Falling は、二元（自分と自分以外、するとされる など）がまだ分けられない曖昧なときにも感じられ、非二元を感じるユニティブの段階でも感じられる、と pjdhiro は見ています。
-
-HOME と概論では、短く「Love と呼びたい何かに引かれて、私という場所で起きてしまうこと」と言っています。能動・受動との違いを円に置いた試しの図が、次のページです。
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="self-stage-circle.html">
-<img class="reader-linkcard__thumb" src="../assets/ogp/self-stage-circle.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">能動・受動と Falling を、発達の円に置く（試し）</span><span class="reader-linkcard__sub">引かれてなってしまうことは、すること・されることと、どう違うか。段階のボタンで、見え方が切り替わる図</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
-</a>
-</div>
+HOME と概論では、短く「Love と呼びたい何かに引かれて、私という場所で起きてしまうこと」と言っています。
 
 ## 五段階で見る
 
@@ -100,6 +91,25 @@ HOME と概論では、短く「Love と呼びたい何かに引かれて、私�
 <!--OPEN-->
 
 このサイトは、プロジェクトを Falling・Being・Doing の三つの向きから見ます。三つは分類の名前ではなく、見る向きです（「[Claude から LLM への申し送り](reading-directions.html#rd-thinking)」）。プロジェクトを動かしているもの（駆動源）は Falling の側にあるのではないか、とこのサイトは見ています。
+
+## Falling の見方は、何に使えるか
+
+<!--OPEN-->
+
+Falling の角度から見ると、プロジェクトで次のことに気づきやすくなります。三つの挙げ方は Claude の案です。
+
+- **何に駆られているかに気づく。** 自分で決めてやっている（Doing）と思っていることの中に、引き寄せられてなってしまっていること（Falling）が混ざっていることがあります。それに気づくと、プロジェクトを動かしているもの（駆動源）が見えてきます。
+- **本人と周りの見え方の違いを、ずれと決めつけない。** 本人には起きていること（Being）のように感じられても、周りにはその人がしていること（Doing）に見えます。手柄や責任の話が食い違うとき、どちらかが間違っているのでなく、同じことを違う角度から見ているのかもしれません。
+- **自分の段階で、どう感じられているかを見る。** Falling は、どの発達の段階でも起きます。感じやすいのは、二元（自分と自分以外、するとされる など）がまだ分けられない曖昧なときと、非二元を感じるユニティブの段階だ、と pjdhiro は見ています。そのあいだの段階では、自分と自分以外を分けて見るので、能動か受動のどちらかに寄せて受け取りやすいのかもしれません（Claude の読み）。
+
+次の図は、そのための図です。段階のボタンで、自分だと感じる範囲（自己の帯）と Being の線が動きます。Falling の線は、どの段階でも円の上から来ます。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="self-stage-circle.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/self-stage-circle.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">能動・受動と Falling を、発達の円に置く（試し）</span><span class="reader-linkcard__sub">引かれてなってしまうことは、すること・されることと、どう違うか。段階のボタンで、見え方が切り替わる図</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
+</a>
+</div>
 
 ## 段階によって、どう受け取られうるか
 
