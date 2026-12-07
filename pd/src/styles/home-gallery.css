@@ -198,7 +198,8 @@ body.is-scrolled #hero::before {
 /* 円とジュリアの静止画は、描画の最初の場面を写したもの。描画の枠と同じ所に置き、切り替えで絵が変わらないようにする。 */
 .hero-gallery__art--circle > img,
 .hero-gallery__art--julia > img,
-.hero-gallery__art--debt > img {
+.hero-gallery__art--debt > img,
+.hero-gallery__art--stage-words > img {
     position: absolute;
     inset: 12% 0 0;
     width: 100%;

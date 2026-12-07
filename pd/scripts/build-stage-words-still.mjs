@@ -1,4 +1,5 @@
-// 段階を主題にした図の静止画の案（段階ごとの言葉をまとめたページ用。まだどこからもリンクしない）。
+// 段階を主題にした図の静止画（HOME のスライダーの一枚。行き先は段階ごとの言葉をまとめたページ）。
+// 地は塗らない（HOME の頭のガラス面の上に置くため。理解負債の静止画と同じ）。PNG は白い地で写る。
 // 使い方：node pd/scripts/build-stage-words-still.mjs
 //   → pd/assets/img/stage-words-still.svg（と、Google Chrome があれば同じ絵の PNG）
 //
@@ -92,7 +93,6 @@ const labels = stages.map((s, i) => {
 const front = to([-R * 1.32, 0, zOf(0)]), frontR = to([R * 1.32, 0, zOf(0)]);
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}">
   <!-- 段階を主題にした図の静止画の案。pd/scripts/build-stage-words-still.mjs が作る。手で直さない。 -->
-  <rect width="100%" height="100%" fill="#fff"/>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
 ${paths.join('\n')}
   </g>
