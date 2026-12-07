@@ -165,7 +165,7 @@
       "html": "pd/reader/falling.html",
       "words": ["falling"],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "na", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"}
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "na", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"}
     },
     {
       "id": "soft-skills",
