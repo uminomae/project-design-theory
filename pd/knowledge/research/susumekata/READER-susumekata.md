@@ -438,6 +438,8 @@ HOME のプロジェクトデザインとはに、対象として置いている
 
 <a id="ps-matome"></a><a id="ps-how"></a>教科書が詳しく扱ってきたのは情報処理だ、と pjdhiro は見ています。このサイトは、それに加えて、感情処理も扱います。この章は、このサイトのどこに、どんな知識があるかの案内です。
 
+<a id="ps-pmbok-interpersonal"></a>**PMBOK ガイドの人間関係のスキルと、このサイトのページ**<br>PMBOK ガイド第 7 版は、2.2.4.4 人間関係のスキル（Interpersonal Skills）として、感情的知性・意思決定・対立の管理を挙げています。このサイトは、そのうち感情的知性に当たるものと意思決定を、それぞれ独立した読み物で扱っています。感情的知性に当たるものは心理学の原典に、意思決定は心理学や経営学の原典に当たっています。自分の感情に気づくことは「[メタ認知とは](metacognition.html)」と、「感情とは」の「[自分の感情を、どこまで対象として見られるか](emotion.html#自分の感情をどこまで対象として見られるか--発達の段階)」に、感情を処理することは「[感情処理とは](emotional-processing.html)」「[心理的防衛機制とは](defense-mechanisms.html)」「[不安とは](anxiety.html)」「[安心とは](anshin.html)」にあります。相手の心を感じ取ることは「[共感とは](empathy.html)」「[自他境界とは](self-other-boundary.html)」と、「人と関わる力」の「[相手の心を推し量る働き](interpersonal-abilities.html#相手の心を推し量る働き)」に、関係を育てることは「[心理的安全性とは](psychological-safety.html)」と、「人と関わる力」の「[一人の力から、集まりの性質へ](interpersonal-abilities.html#一人の力から集まりの性質へ)」、「[ソフトスキル・非認知能力とは](soft-skills.html)」にあります。感情的知性という考え方そのものは、「人と関わる力」の「[感情を読んで使う知能として：情動知能](interpersonal-abilities.html#感情を読んで使う知能として情動知能)」に、意思決定は「[意思決定とは](decision-making.html)」にあります。対立の管理は、「Love駆動開発と呼びたいもの β」の用語の「[葛藤](love-driven-dev.html#葛藤)」の一節で触れるにとどまります。
+
 <details class="ps-sub" id="進め方そのものをデザインする" open><summary>このサイトの見方：進め方そのものを、デザインする</summary>
 
 冒頭の章で置いた一旦の定義のうち、進め方そのものを構想し、設計する所を、このサイトがどう見ているかです。
