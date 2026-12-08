@@ -1,10 +1,10 @@
 # 知への信頼とは
 
-正本は `READER-knowledge-trust.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-knowledge-trust-template.html`）→ `pd/reader/knowledge-trust.html`。工事中（noindex・`creativeWorkStatus: Draft`）。題は仮。HOME・棚・サイトマップ・llms には載せない。知の地図のようなもの（`pd/reader/knowledge-map.html`）の間にある概念の例「知への信頼」から呼ぶ。
+正本は `READER-knowledge-trust.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-knowledge-trust-template.html`）→ `pd/reader/knowledge-trust.html`。工事中（noindex・`creativeWorkStatus: Draft`）。題は仮。HOME・棚・サイトマップ・llms には載せない。間にある概念（`pd/reader/knowledge-map.html`）の間にある概念の例「知への信頼」から呼ぶ。
 
 ## 起点
 
-`docs/rules/stance.md` 1-3 の理解負債の行の下（2026-12-08）：理解負債を追うわけは、知への信頼と金融でいう負債の見方が交わる所にある。知への信頼は、repo を流れる信頼の主題につながり、プロジェクトデザインを統合するときの頭脳と心をつなぐもの（知の地図では間にある概念と呼ぶ）の一つ。それを情報処理と感情処理を区別を残したままつなぐ所と言い直したのは Claude の読みで、本人は一つの面として認めた。知の地図のようなものの間にある概念の例から、独立ページにして呼ぶことにした（`docs/rules/decisions.md` の「知への信頼とは」の行）。
+`docs/rules/stance.md` 1-3 の理解負債の行の下（2026-12-08）：理解負債を追うわけは、知への信頼と金融でいう負債の見方が交わる所にある。知への信頼は、repo を流れる信頼の主題につながり、プロジェクトデザインを統合するときの頭脳と心をつなぐもの（このサイトでは間にある概念と呼ぶ）の一つ。それを情報処理と感情処理を区別を残したままつなぐ所と言い直したのは Claude の読みで、本人は一つの面として認めた。間にある概念のページの例から、独立ページにして呼ぶことにした（`docs/rules/decisions.md` の「知への信頼とは」の行）。
 
 ## 材料と、理解負債の読み物との分け方
 

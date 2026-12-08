@@ -901,7 +901,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 知の地図のようなもの（工事中）。重要な概念を集め、ハブや橋のような結び目を分類しながら考えるページ。概念ページではない（2026-12-08）。HOME・棚・サイトマップには載せない
+        # 間にある概念（工事中）。重要な概念を集め、ハブや橋のような結び目を分類しながら考えるページ。概念ページではない（2026-12-08）。HOME・棚・サイトマップには載せない
         ROOT / "knowledge/research/knowledge-map/READER-knowledge-map.md",
         ROOT / "scripts/reader-knowledge-map-template.html",
         ROOT / "reader/knowledge-map.html",
@@ -909,7 +909,7 @@ PAGES = [
     ),
     (
         # 負債とは（工事中・叩き台・題は仮）。負債を貸し手と借り手の間の約束として見る概念ページ（2026-12-08。株式と負債とはに替えた）。
-        # 会計と金融の図は理解負債の読み物の側に一か所だけ置き、ここからはリンクで呼ぶ。知の地図の節「貸し手と借り手」と理解負債とはから指す。HOME・棚・サイトマップには載せない
+        # 会計と金融の図は理解負債の読み物の側に一か所だけ置き、ここからはリンクで呼ぶ。間にある概念のページの節「貸し手と借り手」と理解負債とはから指す。HOME・棚・サイトマップには載せない
         ROOT / "knowledge/research/debt/READER-debt.md",
         ROOT / "scripts/reader-debt-template.html",
         ROOT / "reader/debt.html",
@@ -917,7 +917,7 @@ PAGES = [
     ),
     (
         # 知への信頼とは（工事中・題は仮）。分かっているはずの人を信じて理解を借りる信じ方を定義する概念ページ。
-        # 知の地図のようなものの節「知への信頼」から指す（2026-12-08）。HOME・棚・サイトマップには載せない
+        # 間にある概念の節「知への信頼」から指す（2026-12-08）。HOME・棚・サイトマップには載せない
         ROOT / "knowledge/research/knowledge-trust/READER-knowledge-trust.md",
         ROOT / "scripts/reader-knowledge-trust-template.html",
         ROOT / "reader/knowledge-trust.html",

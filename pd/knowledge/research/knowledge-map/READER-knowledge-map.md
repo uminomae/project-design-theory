@@ -1,4 +1,4 @@
-# 知の地図のようなもの
+# 間にある概念
 
 <p class="reader-summary__title">概要</p>
 
