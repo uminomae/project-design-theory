@@ -573,6 +573,19 @@
       "words": ["protected-holes"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"}
+    },
+    {
+      "id": "equity-debt",
+      "title": "株式と負債とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/equity-debt/READER-equity-debt.md",
+      "html": "pd/reader/equity-debt.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "yes", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "origin": {"value": "partial", "note": "株式・負債・資本の語の来歴は工事中。credit の来歴だけを理解負債の読み物の寄り道で確かめている（2026-12-08）"}
+      }
     }
   ]
 }

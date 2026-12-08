@@ -907,6 +907,14 @@ PAGES = [
         ROOT / "reader/knowledge-map.html",
         "flow",
     ),
+    (
+        # 株式と負債とは（工事中・叩き台・題は仮）。株式と負債を一つの事業の価値を分け合う二つの取り分の約束として一組で見る概念ページ（2026-12-08）。
+        # 会計と金融の図は理解負債の読み物の側に一か所だけ置き、ここからはリンクで呼ぶ。知の地図の節「株式と負債」から指す。HOME・棚・サイトマップには載せない
+        ROOT / "knowledge/research/equity-debt/READER-equity-debt.md",
+        ROOT / "scripts/reader-equity-debt-template.html",
+        ROOT / "reader/equity-debt.html",
+        "flow",
+    ),
 ]
 
 # RELEASE-STAGES の段 1 の地図と表（出力 HTML 名 → 種類と JSON）。正本 MD の <!--N:…--> と <!--RELEASE-MAP…--> を
