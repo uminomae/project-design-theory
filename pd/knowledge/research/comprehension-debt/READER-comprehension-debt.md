@@ -132,11 +132,23 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 <!--PART:第二部|なぜ、負債を負ってまで進むのか-->
 
+<!--PARTLEAD-->
+
+<p class="reader-lead" id="cd-debt"><span class="reader-lead__label">定義</span>負債は、貸し手と借り手の間で、借り手が先に受け取り、決まった額をあとで渡すと約束したものです（参考：<a href="debt.html#db-definition">負債とは</a>）。</p>
+
+<div class="reader-lead" id="cd-essence"><span class="reader-lead__label">負債の本質</span>
+<ul>
+<li>返す面と進む面：いつか返す負担にも、先へ進むための梃子にも見える</li>
+<li>誰が得て、誰が損を受けるか：誰から借りたかで、駄目なときの損を受ける人が変わる</li>
+<li>恐れと欲：先へ進みたいから負い、負ったから恐れる（pjdhiro）</li>
+</ul>
+</div>
+
+<!--/PARTLEAD-->
+
 ## 負債は、いつか返すものなのか
 
 <!--OPEN-->
-
-<a id="cd-debt"></a>負債は、貸し手と借り手の間で、借り手が先に受け取り、決まった額をあとで渡すと約束したものです。
 
 ### いつか返す面
 
