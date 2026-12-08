@@ -24,7 +24,7 @@
 
 #### 負債
 
-負債は、会計・金融・技術・心のあいだに立つ、間にある概念の一つとして置きます。中身は、概念ページ「[株式と負債とは](equity-debt.html)」にあります。
+負債は、貸し手と借り手の間に立つ、間にある概念の一つとして、暫定で置きます。中身は、概念ページ「[負債とは](debt.html)」にあります。
 
 #### Falling
 
@@ -73,9 +73,9 @@
 - [恐れの種類とは](protected-holes.html)：4 ページから
 - [心理的ウェルビーイングとは](psychological-well-being.html)：3 ページから
 - [中動とは](middle-voice.html)：2 ページから
+- [負債とは](debt.html)：2 ページから（このページを含む）
+- [知への信頼とは](knowledge-trust.html)：2 ページから（このページを含む）
 - [AI 社会への変わり目](ai-society.html)：1 ページから
-- [株式と負債とは](equity-debt.html)：1 ページから（このページ）
-- [知への信頼とは](knowledge-trust.html)：1 ページから（このページ）
 
 </details>
 

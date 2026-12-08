@@ -84,6 +84,8 @@
 
 同じ形の差を、ソフトウェアの外（経営・心・発達の段階・社会の変化）に探し、人はなぜ負債を負ってまで進むのかを問う読み物は、[昔から積もった理解負債は、AI で清算されるのか](comprehension-debt.html)です。
 
+理解負債の語が借りている「負債」そのものを、貸し手と借り手の間の約束として見る概念ページは、[負債とは](debt.html)です。
+
 <details><summary>出典</summary>
 
 出典：Osmani (2026)「[Comprehension Debt - the hidden cost of AI generated code.](https://addyosmani.com/blog/comprehension-debt/)」2026-03-14（著者のブログ。本文で確認）／Storey (2026) の書誌は章「[理解負債は、新しい差なのか](#理解負債は新しい差なのか)」の出典（理解負債と分けるのは pp.2–3 の「Related work describes 'comprehension debt' as … Our use of the term, however, focuses on the team-level and longitudinal dimension」、加速は「generative AI may reduce technical debt while simultaneously accelerating the accumulation of cognitive and intent debt」）

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/debt.html を直接編集しないでください。
+  正本:   knowledge/research/debt/READER-debt.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「負債とは」のページです（工事中・叩き台・題は仮）。負債を、貸し手と借り手の間で、借り手が先に受け取り、決まった額をあとで渡すと約束したものとして定義する概念ページ。先の価値が不確かなとき、負債はその幅のどこで切って誰に何を渡すかの線になる、と読む。会計の目（貸借対照表の右に置かれる、いつか返す分）と金融の目（Merton 1974・Gray, Merton & Bodie 2006：先の価値を貸し手と株主で分け合う約束、借り手はプットを持つ）を並べ、先の価値 50〜150・借り 100 の数の例を置く。
+  「照らし合わせると」の章で、確かさと不確かさ・恐れと欲・今と先・自分が負うものと他者が負うもの・二つでない二つ（借り手の負債は貸し手の資産）・知への信頼（knowledge-trust.html）との間を並べる。どれも Claude の読みや連想の混ざった仮説で、愛着の論の安全基地との似かたなどは原典で照らしておらず、保持論点に置いている。
+  会計と金融の図とマートンの約束の詳しい読み方は、読み物「昔から積もった理解負債は、AI で清算されるのか」（comprehension-debt.html#cd-finance）に一か所だけ置き、このページはリンクと小窓で呼ぶ。理解負債の語の定義は「理解負債とは」（comprehension-debt-term.html）にあり、このページとは分けている。語の来歴と五段階での見方は工事中。
+  負債を理解負債とは別に独立させること、貸し手と借り手の間に置くこと、梃子と返す負担の両面で見ること、恐れの原因であり欲の現れでもあると見ることは pjdhiro のもの。一旦の定義・数の例・面ごとの読みは Claude の案。文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>負債とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/debt.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="負債を、貸し手と借り手の間の約束として見る概念ページ。会計の目では返すと約束した分、金融の目（マートン）では先の不確かな価値を貸し手と株主で分け合う約束。不確かな幅に引いた一本の線として、確かさと不確かさ・恐れと欲・今と先・自分と他者の間を、仮説として並べる。">
+    <meta property="og:title" content="負債とは">
+    <meta property="og:description" content="負債を、貸し手と借り手の間の約束として見る概念ページ。会計の目では返すと約束した分、金融の目（マートン）では先の不確かな価値を貸し手と株主で分け合う約束。不確かな幅に引いた一本の線として、確かさと不確かさ・恐れと欲・今と先・自分と他者の間を、仮説として並べる。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/debt.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="負債とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-08">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "負債とは",
+          "description": "負債を、貸し手と借り手の間の約束として見る概念ページ。会計の目では返すと約束した分、金融の目（マートン）では先の不確かな価値を貸し手と株主で分け合う約束。不確かな幅に引いた一本の線として、確かさと不確かさ・恐れと欲・今と先・自分と他者の間を、仮説として並べる。",
+          "keywords": "負債, 貸し手, 借り手, 梃子, レバレッジ, 貸借対照表, 複式簿記, マートン, プットオプション, 不確実性, 技術的負債, 理解負債, 知への信頼, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/debt.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/debt.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-08",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "負債"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「負債とは」のページです（工事中・叩き台・題は仮）。負債を、貸し手と借り手の間の約束として見る概念ページ。会計の目では返すと約束した分、金融の目（マートン）では先の不確かな価値を貸し手と株主で分け合う約束。不確かな幅に引いた一本の線として、確かさと不確かさ・恐れと欲・今と先・自分と他者の間を、仮説として並べる。会計と金融の図は、読み物「昔から積もった理解負債は、AI で清算されるのか」の章に置き、このページからはリンクで呼ぶ。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が執筆しています。</b>最終更新：<!--UPDATED--><br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                注記：題は仮のものです。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/debt/READER-debt.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>負債とは</h1>
+                <p class="reader-subtitle">貸し手と借り手の間に引かれた、一本の線</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a> ・
+                <a href="comprehension-debt-term.html">理解負債とは</a> ・
+                <a href="knowledge-trust.html">知への信頼とは</a> ・
+                <a href="knowledge-map.html">知の地図のようなもの</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

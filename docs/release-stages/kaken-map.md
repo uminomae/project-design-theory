@@ -15,7 +15,7 @@
 | 大区分 | 触れている 8 / 13（触れていない：E・G・H・J・M） |
 | 読み物のページ | 141（区分に当てた 116・当てない 25） |
 
-区分に当てないページ：about・abilities・ai-society・cognitive-abilities・susumekata・competency-frameworks・complex-plane・influences-management・kaken-map・love-trajectory・reading-directions・shelf-love・shelf-mind・shelf-number・shelf-org・shelf-self・shelf-translations・material-checklist・site-evaluation・thinking-definitions・falling・protected-holes・interpersonal-skills・knowledge-map・equity-debt。並び・目次・道案内・転送のページ（中身は呼ぶ先のページの側）と、このサイトを測った結果のページと、pjdhiro の一年の記録（love-trajectory）。
+区分に当てないページ：about・abilities・ai-society・cognitive-abilities・susumekata・competency-frameworks・complex-plane・influences-management・kaken-map・love-trajectory・reading-directions・shelf-love・shelf-mind・shelf-number・shelf-org・shelf-self・shelf-translations・material-checklist・site-evaluation・thinking-definitions・falling・protected-holes・interpersonal-skills・knowledge-map・debt。並び・目次・道案内・転送のページ（中身は呼ぶ先のページの側）と、このサイトを測った結果のページと、pjdhiro の一年の記録（love-trajectory）。
 
 区分の中に場所が無いもの：Love駆動開発そのもの（経営学・臨床心理学・仏教学に触れるが、どれかの区分の研究ではない）。
 

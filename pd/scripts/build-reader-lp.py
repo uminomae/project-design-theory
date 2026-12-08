@@ -908,11 +908,11 @@ PAGES = [
         "flow",
     ),
     (
-        # 株式と負債とは（工事中・叩き台・題は仮）。株式と負債を一つの事業の価値を分け合う二つの取り分の約束として一組で見る概念ページ（2026-12-08）。
-        # 会計と金融の図は理解負債の読み物の側に一か所だけ置き、ここからはリンクで呼ぶ。知の地図の節「株式と負債」から指す。HOME・棚・サイトマップには載せない
-        ROOT / "knowledge/research/equity-debt/READER-equity-debt.md",
-        ROOT / "scripts/reader-equity-debt-template.html",
-        ROOT / "reader/equity-debt.html",
+        # 負債とは（工事中・叩き台・題は仮）。負債を貸し手と借り手の間の約束として見る概念ページ（2026-12-08。株式と負債とはに替えた）。
+        # 会計と金融の図は理解負債の読み物の側に一か所だけ置き、ここからはリンクで呼ぶ。知の地図の節「負債」と理解負債とはから指す。HOME・棚・サイトマップには載せない
+        ROOT / "knowledge/research/debt/READER-debt.md",
+        ROOT / "scripts/reader-debt-template.html",
+        ROOT / "reader/debt.html",
         "flow",
     ),
     (
