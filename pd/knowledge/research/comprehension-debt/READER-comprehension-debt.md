@@ -144,7 +144,7 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 <a id="cd-debt"></a><a id="cd-merit"></a><a id="cd-demerit"></a><a id="cd-essence"></a>金融の目で、借りた側から見ると、負債は、まだ無い先の価値を、今のお金に替えて使うことです。借りたお金を元手に重ねて、元手より大きく動くことを、梃子（レバレッジ）と言います。その代わりに、決まった日に決まった額を返す約束が残ります。先へ進めることと、負担が見えることの間には、時間の差があります。
 
-参考：負債とはの[一旦の定義](debt.html#db-definition)・[会計の目と、金融の目の間](debt.html#db-two-eyes)・[今と、先の間](debt.html#db-now-later)
+参考：「[負債とは](debt.html)」の「[負債を、一旦どう定義するか](debt.html#db-definition)」「[会計の目と、金融の目の間](debt.html#db-two-eyes)」「[今と、先の間](debt.html#db-now-later)」
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="debt.html">
@@ -161,7 +161,7 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 <a id="cd-why"></a>pjdhiro は、先へ進みたいから負う、と見ています。負債を負ってしまう駆動源は、おそれなのか、Love なのか、とも問うています。ラットレースのような状況なのかもしれない、とも見ています。負債を負わせているのが何か、という問いは、プロジェクトを動かしているのは何か、という問いの一つの面だ、というのも pjdhiro の見方です。
 
-参考：[負債とはの保持論点の「pjdhiro の見方」](debt.html#db-views)・[Love駆動開発の「それが、プロジェクトの駆動源である」](love-driven-dev.html#ldd-conclusion)
+参考：「[負債とは](debt.html)」の「[保持論点](debt.html#db-views)」にある pjdhiro の見方・「[Love駆動開発と呼びたいもの](love-driven-dev.html)」の「[それが、プロジェクトの駆動源である](love-driven-dev.html#ldd-conclusion)」
 
 <p class="reader-lead"><span class="reader-lead__label">この章の答え</span>人は、メリットがあるから負債を背負います。</p>
 
@@ -169,13 +169,11 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 <!--OPEN-->
 
-<a id="cd-return"></a><a id="cd-minus"></a><a id="cd-plus"></a>負債は、ふつう、借りた人が返します。お金を借りた人が、あとで返す、という形です。
+<a id="cd-return"></a><a id="cd-minus"></a><a id="cd-plus"></a><a id="cd-other"></a><a id="cd-finance"></a><a id="cd-put"></a>お金の負債は、借りた本人が返します。理解負債では、そうとは限りません。pjdhiro は、理解しないまま作ったものがうまくいかなかったとき、その損を負うのは、作った本人やチームのこともあれば、それを使う顧客や社会のこともある、と見ています。
 
-<a id="cd-other"></a><a id="cd-finance"></a><a id="cd-put"></a>pjdhiro は、理解負債では、何を誰から借りるかで、損を負う人が変わると見ています。理解する時間を、未来の自分やチームから借りると、うまくいかなかったときの損は、自分たちに戻ります。分かっているはずだという信用を、頼ってくれる人から借りると、損は、頼ってくれた人たちに移ります。
+参考：「[負債とは](debt.html)」の「[自分が負うものと、他者が負うものの間](debt.html#db-self-other)」
 
-参考：負債とはの[株主と貸し手が、同じ人なら](debt.html#db-same)
-
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>負債は、借りた人が返すはずのものです。けれども、負担する人が、借りた人と別になることがあります。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>お金の負債は、借りた本人が返します。理解負債では、損を負うのが、理解しないまま作った本人とは限りません。それを使う顧客や社会が負うこともあります。</p>
 
 ## 負担する人が別になると、何が起きるのか
 
@@ -185,7 +183,7 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 たとえば、理解しないまま出したソフトウェアにセキュリティホールがあると、その損は、顧客や社会が払います。pjdhiro は、損を顧客や社会にこっそり担わせることで、利益を生み出すことができる、とも見ています。
 
-参考：[脆弱性から、全体を知る](via-vulnerability.html)
+参考：「[脆弱性から、全体を知る](via-vulnerability.html)」
 
 <p class="reader-lead"><span class="reader-lead__label">この章の答え</span>負担する人が別になると、責任が、帰属すべき人に行きません。先に取った人が得をする、やったもん勝ちになる、と pjdhiro は見ています。</p>
 
@@ -212,7 +210,7 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 <a id="cd-repeat"></a>こうした形は、分かっていても繰り返されてきました。たとえば水俣病では、原因が工場の排水である可能性が高いと、1959 年ごろには認識できました。それでも、製造が止まったのは、公式確認から 12 年後の 1968 年でした。あとからの対策は、先に防ぐ費用と比べて、経済的ではありませんでした（環境省）。国の借金の危機も、八百年にわたって繰り返されてきました。間が空くので、毎回「今回は違う」と思われてきました（ラインハートとロゴフ 2008）。
 
-参考：章「[社会が変わるたびに、同じ形の差は起きてきたか](#cd-eras)」
+参考：第一部の章「[社会が変わるたびに、同じ形の差は起きてきたか](#cd-eras)」
 
 <details><summary>出典</summary>
 
@@ -243,7 +241,7 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 </div>
 
-参考：[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)・章「[ほかの負債も、同じ形なのか](#cd-three)」
+参考：「[理解負債とは](comprehension-debt-term.html)」の「[理解負債の語は、何を指すのか](comprehension-debt-term.html#理解負債の語は何を指すのか)」・章「[ほかの負債も、同じ形なのか](#cd-three)」
 
 <p class="reader-lead"><span class="reader-lead__label">この章の答え</span>理解負債の負担は、未来の自分・後任・承認した人・確かめる人・利用者・委託先・社会などに行きうる、とこのページは読みます。</p>
 
