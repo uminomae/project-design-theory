@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 140,
-  "mapped_pages": 115,
+  "pages": 141,
+  "mapped_pages": 116,
   "sho": 296,
   "touched": 41,
   "chu": 66,
@@ -44,7 +44,8 @@
         "thinking",
         "to-james",
         "william-james-self-ja",
-        "inseparable-abilities"
+        "inseparable-abilities",
+        "knowledge-trust"
        ]
       },
       {
@@ -554,7 +555,8 @@
         "self-other-boundary",
         "william-james-self-ja",
         "emotion",
-        "emotion-history"
+        "emotion-history",
+        "knowledge-trust"
        ]
       },
       {
@@ -602,7 +604,8 @@
         "emotional-processing",
         "self-other-boundary",
         "stages-defense",
-        "via-vulnerability"
+        "via-vulnerability",
+        "knowledge-trust"
        ]
       },
       {
@@ -2552,6 +2555,7 @@
   "looking-closer": "細かく見ていくと、何が起きるか",
   "negative-capability": "ネガティブ・ケイパビリティとは",
   "emotion": "感情とは",
-  "emotion-history": "感情は、どう言われてきたか"
+  "emotion-history": "感情は、どう言われてきたか",
+  "knowledge-trust": "知への信頼とは"
  }
 }

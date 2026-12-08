@@ -3977,6 +3977,91 @@
           "un-oth-3"
         ]
       }
+    },
+    {
+      "id": "knowledge-trust-self-protective",
+      "word": "knowledge-trust",
+      "stage": "self-protective",
+      "text": "分かっているはずの人の言うことは、まず、だまされるかもしれないものとして受け取られ、理解を借りること自体が危ういことに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-conformist",
+      "word": "knowledge-trust",
+      "stage": "conformist",
+      "text": "上の人や皆のやり方が分かっているはずだと、問わずに理解を借りることとして受け取られるのかもしれない。借りていることは、借りているとは感じられず、当たり前のこととして見えるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-def",
+          "conf-rules",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-expert",
+      "word": "knowledge-trust",
+      "stage": "expert",
+      "text": "自分の専門の外では借りても、自分の専門の内で人から理解を借りることは、自分の確かさを損なうことに見えるのかもしれない。誰から借りるかは、相手の腕前が自分の基準に見合うかで決まるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-oth-1",
+          "ex-main-4"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-achiever",
+      "word": "knowledge-trust",
+      "stage": "achiever",
+      "text": "よい結果を見込んで、人に任せることとして受け取られるのかもしれない。任せたうえで、結果を自分で統制できる度合いは、高く見積もられやすいのかもしれない",
+      "basis": {
+        "items": [
+          "ach-oth-6",
+          "ach-control"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-pluralist",
+      "word": "knowledge-trust",
+      "stage": "pluralist",
+      "text": "権威や世の常識から理解を借りることは、疑わしいものに見えるのかもしれない。代わりに、今ここの自分の体験が頼りにされるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-distrust",
+          "plu-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-strategist",
+      "word": "knowledge-trust",
+      "stage": "strategist",
+      "text": "誰から、どこまで理解を借りるかを、いくつもの見方を比べて見極めることとして受け取られるのかもしれない。自分が統制できることの限りを知ったうえで借りるのかもしれない",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-limits"
+        ]
+      }
+    },
+    {
+      "id": "knowledge-trust-construct-aware",
+      "word": "knowledge-trust",
+      "stage": "construct-aware",
+      "text": "知ることも人の作った構成物で、借りずに確かめきれる足場は無い、という所から受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-uncert",
+          "tm-ca"
+        ]
+      }
     }
   ],
   "tables": {
@@ -5815,6 +5900,53 @@
         {
           "stage": "unitive",
           "reading": "love-unitive"
+        }
+      ]
+    },
+    {
+      "id": "knowledge-trust",
+      "page": "knowledge-trust",
+      "lang": "ja",
+      "term": "知への信頼",
+      "yomi": "ちへのしんらい",
+      "title": "「知への信頼」の受け取られ方",
+      "summary": false,
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「知への信頼」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（おそれ・防衛・規則・自分と他人・統制と不確かさ・時間）のうち、同じ行の推測の元にしたものです。クック＝グロイターは、知への信頼を段階ごとに書いてはいません。推測の列は、同じ行の根拠から、分かっているはずの人を信じて理解を借りることが、何として受け取られそうかを、このページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "knowledge-trust-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "knowledge-trust-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "knowledge-trust-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "knowledge-trust-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "knowledge-trust-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "knowledge-trust-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "knowledge-trust-construct-aware"
         }
       ]
     }

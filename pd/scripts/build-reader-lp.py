@@ -915,6 +915,14 @@ PAGES = [
         ROOT / "reader/equity-debt.html",
         "flow",
     ),
+    (
+        # 知への信頼とは（工事中・題は仮）。分かっているはずの人を信じて理解を借りる信じ方を定義する概念ページ。
+        # 知の地図のようなものの節「知への信頼」から指す（2026-12-08）。HOME・棚・サイトマップには載せない
+        ROOT / "knowledge/research/knowledge-trust/READER-knowledge-trust.md",
+        ROOT / "scripts/reader-knowledge-trust-template.html",
+        ROOT / "reader/knowledge-trust.html",
+        "flow",
+    ),
 ]
 
 # RELEASE-STAGES の段 1 の地図と表（出力 HTML 名 → 種類と JSON）。正本 MD の <!--N:…--> と <!--RELEASE-MAP…--> を
