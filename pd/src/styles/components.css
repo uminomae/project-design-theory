@@ -92,6 +92,31 @@
     line-height: 1.9;
 }
 
+/* HOME のリンクのカードに、行き先の印を付ける（押せることが、ただの囲みと見分けにくいため。スマートフォンではホバーが無い）。
+   印の決まりは読み物の本文のリンクと同じ（DESIGN-RULES §13・reader-flow.css）：同じサイトの別ページは紙の印、サイトの外は箱から出る矢印。
+   文字（↗ など）でなく線画のマスクで描き、色は字の色に従って薄く置く。印は改行しない空白に載せ、印だけが次の行の頭に送られないようにする。
+   .repo-card は HOME（pd/index.html）にしかないので、ほかのページには効かない。押せない囲み（白いカード・流れの図・棚）には付けない。
+   付ける所は、行き先のページの題：ふつうのカードは題（.repo-card__title）、探索ログのカードは下のページの題（.log-card__page。題の行は問い）。 */
+a.repo-card {
+    --link-mark-page: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='black' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8'/%3E%3C/svg%3E");
+    --link-mark-out: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='black' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 2.5H2.5v7h7V7M7.2 2.5h2.3v2.3M9.5 2.5 5.6 6.4'/%3E%3C/svg%3E");
+}
+a.repo-card:not(.log-card) .repo-card__title::after,
+a.repo-card.log-card .log-card__page::after {
+    content: "\00a0";
+    padding-left: 0.75em;
+    background-color: currentColor;
+    opacity: 0.55;
+    -webkit-mask: var(--link-mark-page) right 55% / 0.75em 0.75em no-repeat;
+    mask: var(--link-mark-page) right 55% / 0.75em 0.75em no-repeat;
+}
+/* サイトの外（http で始まり、このサイトの URL でないもの） */
+a.repo-card[href^="http"]:not([href^="https://uminomae.github.io/project-design-theory/"]) .repo-card__title::after,
+a.repo-card.log-card[href^="http"]:not([href^="https://uminomae.github.io/project-design-theory/"]) .log-card__page::after {
+    -webkit-mask-image: var(--link-mark-out);
+    mask-image: var(--link-mark-out);
+}
+
 /* === About Trigger === */
 .about-trigger {
     display: inline-flex;
