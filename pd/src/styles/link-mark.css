@@ -1,0 +1,43 @@
+/* link-mark.css — リンクの行き先の印。サイト全体で共用する（DESIGN-RULES §13）。
+   HOME と読み物・訳は style.css から、cs・as・ks は各ページの <link> から読む（page-top.css と同じ置き方）。
+   印の決まり：ページの中へ飛ぶもの（#…）は印なし、同じサイトの別ページは紙の印、サイトの外（http で始まり、このサイトの URL でないもの）は箱から出る矢印。
+   印は文字（↗ など）でなく線画のマスクで描く：iPhone で絵文字に化けず、色は字の色（currentColor）に従う。
+   印は改行しない空白に載せ、印だけが次の行の頭に送られないようにする。
+
+   仕組み：リンク（a[href]）ごとに --link-mark に行き先の印を入れる。中の要素も同じ値を受け継ぐので、
+   印を付ける所（題など）は var(--link-mark) を描くだけでよい。
+   本文の中の文字のリンクは reader-flow.css が同じ --link-mark で付ける（読み物の本文だけ）。
+   ここで付けるのは、カード型のリンク（ボタンや囲みの形をした <a>）と、HOME の棚の行。押せない囲みには付けない（下の一覧は <a> の中の要素か <a> 自身だけを指す）。 */
+:root {
+    --link-mark-page: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='black' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8'/%3E%3C/svg%3E");
+    --link-mark-out: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='black' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 2.5H2.5v7h7V7M7.2 2.5h2.3v2.3M9.5 2.5 5.6 6.4'/%3E%3C/svg%3E");
+}
+a[href] {
+    --link-mark: var(--link-mark-page);
+}
+a[href^="http"]:not([href^="https://uminomae.github.io/project-design-theory/"]) {
+    --link-mark: var(--link-mark-out);
+}
+
+/* カード型のリンクに付ける所。カードを足したら、ここに一行足す。
+   題のあるカードは、行き先のページの題の後ろに付ける。題の無いボタンは、<a> 自身の後ろに付ける。 */
+a.repo-card:not(.log-card) .repo-card__title::after,          /* pd：HOME のリンクのカード */
+a.repo-card.log-card .log-card__page::after,                 /* pd：HOME の探索ログのカード（題の行は問いなので、下のページの題に付ける） */
+a.reader-linkcard .reader-linkcard__title::after,            /* pd：読み物・概念ページのリンクカード */
+a.knowledge-modal__pdf[href]:not([href^="#"])::after,        /* pd：HOME の調べの窓の PDF のボタン（今は隠してある） */
+.shelf-group__title > a[href]::after,                        /* pd：HOME の棚の見出し */
+.card-sub__title > a[href]::after,                           /* pd：HOME の棚の見出し（Doing の欄） */
+.shelf-group__list a[href]::after,                           /* pd：HOME の棚の行（「その他」の窓に写した行も） */
+a.btn[href]:not([href^="#"])::after,                         /* cs・as・ks：ボタンの形のリンク（Bootstrap の .btn） */
+a.md-pdf-link[href]::after,                                  /* cs：記事の窓の下のボタン */
+a.viewer-header-link[href]::after,                           /* ks：記事の窓の右上のボタン */
+a.research-card--link .card-title::after,                    /* ks：関連概念のカード */
+a.kesson-card-link .card-title::after,                       /* ks：開発の記録のカード */
+a.back-link[href]::after {                                   /* ks：開発の記録の「一覧に戻る」 */
+    content: "\00a0";
+    padding-left: 0.75em;
+    background-color: currentColor;
+    opacity: 0.55;
+    -webkit-mask: var(--link-mark) right 55% / 0.75em 0.75em no-repeat;
+    mask: var(--link-mark) right 55% / 0.75em 0.75em no-repeat;
+}
