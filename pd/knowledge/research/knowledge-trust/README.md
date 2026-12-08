@@ -1,20 +1,25 @@
 # 知への信頼とは
 
-正本は `READER-knowledge-trust.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-knowledge-trust-template.html`）→ `pd/reader/knowledge-trust.html`。工事中（noindex・`creativeWorkStatus: Draft`）。題は仮。HOME・棚・サイトマップ・llms には載せない。間にある概念（`pd/reader/knowledge-map.html`）の間にある概念の例「知への信頼」から呼ぶ。
+正本は `READER-knowledge-trust.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-knowledge-trust-template.html`）→ `pd/reader/knowledge-trust.html`。工事中（noindex・`creativeWorkStatus: Draft`）。題は仮。副題は「知識は、人への信頼に乗って流れる」。HOME・棚・サイトマップ・llms には載せない。間にある概念（`pd/reader/knowledge-map.html`）の例「知への信頼」から呼ぶ。
 
 ## 起点
 
-`docs/rules/stance.md` 1-3 の理解負債の行の下（2026-12-08）：理解負債を追うわけは、知への信頼と金融でいう負債の見方が交わる所にある。知への信頼は、repo を流れる信頼の主題につながり、プロジェクトデザインを統合するときの頭脳と心をつなぐもの（このサイトでは間にある概念と呼ぶ）の一つ。それを情報処理と感情処理を区別を残したままつなぐ所と言い直したのは Claude の読みで、本人は一つの面として認めた。間にある概念のページの例から、独立ページにして呼ぶことにした（`docs/rules/decisions.md` の「知への信頼とは」の行）。
+`docs/rules/stance.md` 1-3：知への信頼は、repo を流れる信頼の主題につながり、プロジェクトデザインを統合するときの頭脳と心をつなぐもの（このサイトでは間にある概念と呼ぶ）の一つ。それを情報処理と感情処理を区別を残したままつなぐ所と言い直したのは Claude の読みで、本人は一つの面として認めた。
 
-## 材料と、理解負債の読み物との分け方
+2026-12-08 に、負債（理解負債を含む）の話と、知識が信頼に乗って流れる話を切り離した（`stance.md` 1-3 の理解負債の行の下）。このページは、負債の語（貸し手・借り手・梃子・信用を貸す・理解を借りる）を使わずに、知識が人への信頼に乗って流れることを、それ自体の話題として扱う。二つの話題をどうつなぐかは、両方ができてから決めるので、つなぎの文もリンクも置かない。
+
+## 定義
+
+知識が人から人へ伝わるときに、受け取る人が伝える人を信じ、伝える人がその信頼に値する、という関係（Hardwig 1991 p.700 の、A は B を信頼し、B は信頼に値しなければならない）。向きは「伝える人 → 受け取る人」へ知識が流れ、信頼は受け取る人から伝える人へ寄せる、の二語でそろえる。定義を、受け取る側の信じ方でなく二つの側の関係として置いたのは、pjdhiro が判断のページで選んだ形（2026-12-08）。
+
+## 材料
 
 - 原典は `SOURCES-knowledge-trust.md` で本文照合済のものだけを使った。未照合の三つ（Sloman & Fernbach 2017・Sloman & Rabb 2016・Rabb ら 2019）は使っていない。孫引き（Wilson & Keil 1998・Rabb ら 2019 の pointer）は、引いた原典の名を添えた。
-- このページは、知への信頼という信じ方そのもの（言われ方・切り出されたわけ・陰の細かな事柄・定義・段階の受け取られ方）を受け持つ。理解負債の読み物（`pd/knowledge/research/comprehension-debt/READER-comprehension-debt.md`）は、知への信頼と負債の見方が交わる所（第一章）、誰から借りるか（`#cd-put`）、貸し手が退いたあと（第十一章の節）を受け持ち、このページからはリンクで呼ぶ。
-- 理解負債の読み物の本文は、この作業では書き換えていない。
+- 2026-12-08 に負債とは・理解負債の読み物から移した段（頼る人から見た知への信頼・二つの見方の重なり・「誰かが分かっているはず」が退くと）は、pjdhiro の判断で外した。三つ目は、AI で知識の流れ方がどう変わるかの問いだけを保持論点に残した。crēdere・梃子の段は、構造の類似はあるはずだが、Claude が語に引きずられて本質を取り違えやすいので残さない。
 
 ## 置いているもの
 
 - 概念ページの部品の順に章を並べ、部品の見出しの直後に `<!--CP:…-->` を置いた。五段階で見る章は、当てはめを保留にした。
 - 陰に隠れる細かな事柄の四つの組の分け方は Claude の案。
-- 段階の受け取られ方の表は `mind-state-words.json` の `knowledge-trust`（`<!--WORD-TABLE:knowledge-trust-->`）。まとめのページには出さない（`summary: false`）。根拠は既にある items（Cook-Greuter 2013）だけで、新しい items は足していない。
-- 図を入れる所は `<!--FIGURE:knowledge-trust-borrowing-->` と `<!--FIGURE:knowledge-trust-knot-->`（頼む文は `concept-figures.json`。status は none）。
+- 段階の受け取られ方の表は `mind-state-words.json` の `knowledge-trust`（`<!--WORD-TABLE:knowledge-trust-->`）。受け取る人の側だけを推し、伝える人の側はまだ推していない。まとめのページには出さない（`summary: false`）。根拠は既にある items（Cook-Greuter 2013）だけ。
+- 図を入れる所は `<!--FIGURE:knowledge-trust-flow-->` と `<!--FIGURE:knowledge-trust-knot-->`（頼む文は `concept-figures.json`。status は none）。
