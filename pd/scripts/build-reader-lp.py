@@ -1685,6 +1685,13 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     page = TPL.read_text(encoding="utf-8")
     page = page.replace("<!--BODY-->", html).replace("<!--UPDATED-->", UPDATED_MARK)
     page = mark_overview(page, STYLE)
+    # 概念ページの創造の5段階の章（concept_pages_markup の図）は、reader-peek.js の図の小窓で開く。
+    # 雛形がまだ読み込んでいなければ、reader-flow.js の後に足す（2026-12-09）
+    if f'id="{concept_pages_markup.FIVE_FIG_ID}"' in page and "reader-peek.js" not in page:
+        flow = '<script src="../src/reader-flow.js" defer></script>'
+        if flow not in page:
+            sys.exit(f"ERROR: 創造の5段階の図を開く reader-peek.js を足す所（reader-flow.js）が雛形に無い（{TPL.name}）")
+        page = page.replace(flow, flow + '\n    <script src="../src/reader-peek.js" defer></script>', 1)
     # 状態は日付とバージョンで示す（pjdhiro 2026-10-24）。バージョンはスクリーナーの正本 JSON から取る
     if "<!--VERSION-->" in page:
         if OUT.name not in SCREENER_DATA:

@@ -578,6 +578,11 @@ body.reader-flow .reader-article .peek__body pre { max-width: 100%; overflow-x: 
 body.reader-flow .reader-article a.peek__go { display: inline-flex; align-items: center; text-decoration: none; }
 body.reader-flow .reader-article a.man-import { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--glass-border-faint); background: var(--glass-bg-faint); color: var(--navy); border-radius: 99px; text-decoration: none; font-weight: 500; }
 body.reader-flow .reader-article a.man-import::before { content: "man "; font-family: ui-monospace, Menlo, monospace; margin-right: .4em; opacity: .7; }
+/* 概念ページの創造の5段階の章の見出しのすぐ下：図を小窓で開くボタンと、創造とはへのリンク（concept_pages_markup.py・2026-12-09）。形は man-import と同じ */
+body.reader-flow .reader-article .cp-stage-tools { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
+body.reader-flow .reader-article a.cp-stage-tools__btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--glass-border-faint); background: var(--glass-bg-faint); color: var(--navy); border-radius: 99px; text-decoration: none; font-weight: 500; }
+body.reader-flow .reader-article a.cp-stage-tools__btn:hover { color: var(--gold); }
+body.reader-flow .reader-article a.cp-stage-tools__btn:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
 body.reader-flow .jump-back {
     position: fixed;
     left: 16px;

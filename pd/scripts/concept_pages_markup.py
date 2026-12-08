@@ -5,6 +5,9 @@
 - <!--FIGURE:id-->：図を入れる所の印。図の頼む文と状態は concept-figures.json が正本（md には印だけ）。
   status が live の図だけを、ここで figure に組んで差し込み、none・draft・stale の印は消す（古い図を隠すのは JSON の
   status を stale にするだけ）。JSON に無い id は止める。
+- <!--CP:five-stages-->：創造の5段階の章の印。消す代わりに、見出しのすぐ下に、創造の五段階の図を小窓で開くボタンと
+  創造とは（cs）へのリンクを置き、図そのものは hidden の figure（data-peek）として章に置く。小窓は reader-peek.js の
+  図の小窓（新しく作らない）。図は Love駆動開発と同じ Ver.1.3。どの概念ページも、印さえあれば同じ形になる（2026-12-09）。
 - 組んだ図は rendered/fig-<id>.md に置き、ページの最終更新の日付はその写しの履歴から取る（stage_table_markup と同じ。
   隠した図も空の写しを置くので、出す・隠すの切り替えでも日付が進む。stance 2-6）。
 決まりの文は docs/rules/concept-pages.md。
@@ -20,6 +23,24 @@ RENDERED = DIR / "rendered"
 CP = re.compile(r"^[ \t]*<!--CP:[a-z0-9-]+-->[ \t]*\n?|<!--CP:[a-z0-9-]+-->", re.M)
 FIGURE = re.compile(r"<!--FIGURE:([a-z0-9-]+)-->")
 STATUSES = {"none", "draft", "live", "stale"}
+# 創造の5段階の章（<!--CP:five-stages-->）。<!--OPEN--> が続くときは、章を開く印の後に置く（OPEN の判定を崩さない）
+FIVE = re.compile(r"^[ \t]*<!--CP:five-stages-->[ \t]*\n(?:[ \t]*\n)*([ \t]*<!--OPEN-->[ \t]*\n)?", re.M)
+FIVE_FIG_ID = "cp-five-stages-fig"
+FIVE_TOOLS = (
+    '<div class="cp-stage-tools">\n'
+    f'<a class="cp-stage-tools__btn" href="#{FIVE_FIG_ID}">図で見る</a>\n'
+    '<a class="cp-stage-tools__btn" href="../cs/">創造とは</a>\n'
+    '</div>\n\n'
+    f'<figure class="glow-card reader-figure" id="{FIVE_FIG_ID}" data-peek data-peek-title="創造の5段階" hidden>'
+    '<img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。'
+    '場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。'
+    '状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、'
+    '渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、'
+    '束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。'
+    '下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、'
+    '渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" '
+    'width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）</figcaption></figure>\n\n'
+)
 
 
 def figure_md(f):
@@ -56,6 +77,7 @@ def expand(md):
     """印を組む。戻り値は (md, 日付を取るファイルの並び)。印が無ければ何もしない。"""
     if "<!--CP:" not in md and "<!--FIGURE:" not in md:
         return md, []
+    md = FIVE.sub(lambda m: "\n" + (m.group(1) or "") + "\n" + FIVE_TOOLS, md, count=1)
     md = CP.sub("", md)
     used = []
     if FIGURE.search(md):
