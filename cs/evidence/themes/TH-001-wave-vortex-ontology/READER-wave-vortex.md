@@ -27,10 +27,11 @@ page:
   h1: 波間の渦 — 宇宙は「モノ」でできているか、「流れ」でできているか
   subtitle: 「創造とは波間の渦のよう」という直観を、台所から時空まで6章で登って確かめる読み物
   issue: 72
+  noindex: true
   banner: |-
     <b>この記事は AI（Claude Opus 5.5 ほか）が執筆しています。</b>最終更新：<!--UPDATED--><br>
     最終レビュー：まだ受けていません。<br>
-    状態：<b>随時更新中（ベータ版）</b>です。<br>
+    状態：🚧 <b>工事中</b>です。<br>
     正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/themes/TH-001-wave-vortex-ontology/READER-wave-vortex.md">GitHub の原稿</a><br>
     注記：原典の調べを進めるたびに書き換えます。
   footer: この読み物は、調べを進めるたびに書き足します。<br>

@@ -64,11 +64,6 @@ It is both an analysis of the phenomenon and a way of coping with it (対処). W
 
 Public explainer pages, written to be uniquely readable by LLMs without external context. Each states its verification status honestly, including retracted readings.
 
-### なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説
-- URL: https://uminomae.github.io/project-design-theory/reader/three-and-seven.html
-- One-line: From the felt experience "teams work best at 3, cap at 7" and a two-axis view of consciousness, the page asks whether "multiplicative management" could literally be rotation multiplication — and walks the ladder of division algebras (ℝ→ℂ→ℍ→𝕆, Hurwitz's theorem) against team-size research, keeping theorem / strong reading / weak reading strictly separated. pjdhiro asked the questions; Claude researched and wrote the answers.
-- Status: updated over time (beta). Exploratory hypothesis with explicit falsification conditions; failed strong readings are published, not hidden.
-
 ### Love駆動開発と呼びたいもの β
 - URL: https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html
 - One-line: Love-Driven Development is what pjdhiro wants to call, as a whole, the driving sources, structures and processes overlooked behind the phenomenon called a project. Management studies have written about the acts of development (envisioning, planning, moving — Doing). The page writes about the unseen driving source, the way gravity has been described by how things move around it: through gravity, vortices, survival and trust signals, kesson (felt lack) and value creation, calling on four related inquiries.
@@ -91,11 +86,6 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 - URL: https://uminomae.github.io/project-design-theory/reader/metacognition.html
 - One-line: Is seeing oneself the same work as seeing through another's eyes? Metacognition (Flavell 1979) is set as self-objectification — what one was embedded in becomes an object (Kegan's subject–object) — and distinguished from perspective taking (Davis 1980). Mead (1934) shows why the two blur: one becomes an object to oneself by taking others' attitudes. pjdhiro's view: perspective taking is growth for one developmental stage and stagnation for those who have reached it. Ends with a common pattern of confusing the two.
 - Status: updated over time (beta) (new confusions are added as they are found). Written by Claude; pjdhiro's views are quoted and marked.
-
-### 愛は、重力に似ていないか — 動かず、何もなく、自分からは見えないのに、すべてを回す中心
-- URL: https://uminomae.github.io/project-design-theory/reader/gravity-love.html
-- One-line: Is love like gravity? The interest is the driving force that moves things around: we usually think what moves is what drives, but perhaps it is the unmoving center. A management / project-design reader; in the second half it gives a hypothetical answer to "what is a leader's role?". pjdhiro's reading: a leader's role is decision-making, yet the role of their being is unexplored. It looks for that by (1) splitting "decision-making" the way metacognition splits the self — pjdhiro likens this to probing an electron ever more finely until the classical picture gives way to the quantum one — so that a Being layer (an unmoving center) appears beneath the movement of deciding; (2) using the center of a gravity well (does not move, seems to hold nothing, cannot see itself) and (3) love as auxiliary lines; (4) asking whether love and the leader are alike; (5) leaving a root question open: humans exist between persons, and the self exists where one divides oneself.
-- Status: updated over time (beta); first edition 2026-11-01. Physics, logic of viewpoint, metaphor and speculation are separated. Precedents: Aristotle (Metaphysics Λ7), Dante (Paradiso 33.145), Wittgenstein (Tractatus 5.633), Laozi ch.11/17, Watsuji Tetsurō (ningen as "between persons"), the Yogācāra four-part theory of cognition (Hossō school), Nishida Kitarō (to know is to mirror the self within the self).
 
 ### パース「進化的な愛」を、日本語で読む
 - URL: https://uminomae.github.io/project-design-theory/translations/peirce-evolutionary-love-ja.html

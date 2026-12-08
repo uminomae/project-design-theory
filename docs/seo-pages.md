@@ -44,11 +44,11 @@
 
 入口の列には入れないが、入口から辿る所。直したら、ここも見る。
 
-| ページ | 状態（12-03） |
+| ページ | 状態（12-03・波間の渦は 12-09） |
 |---|---|
 | 調査の経緯 `cs/reader/research-history.html` | 随時更新中で検索に出す。Article の JSON-LD・twitter・article:modified_time を足し（12-03）、帯を「随時更新中（ベータ版）」の形にした |
 | 創造の駆動源は何？ `cs/reader/creative-drivers.html` | 工事中で noindex。JSON-LD は Draft。帯を「🚧 工事中です。」の形にした（12-03） |
-| 波間の渦 `cs/reader/wave-vortex.html` | 随時更新中で検索に出す。題・説明・JSON-LD・llms から「調査中の草稿」を外し、帯を「随時更新中（ベータ版）です。」の形にした（12-03） |
+| 波間の渦 `cs/reader/wave-vortex.html` | 工事中で noindex（12-09）。HOME の探索ログの一枚で、探索ログは検索に出さないため。帯を「🚧 工事中です。」、JSON-LD を Draft にし、`cs/sitemap.xml`・`cs/llms.txt`・`cs/llms-full.txt` から外した。12-03 には随時更新中で検索に出していた |
 | 原典の台帳 `cs/sources.html` | noindex。入口から素のリンクがある。canonical・description は無い |
 
 ## 4. 記録
@@ -57,3 +57,4 @@
 |---|---|
 | 2026-12-03 | 表を作った。創造とはの入口を物差しで照らして直した（上の表の「12-03」）。判断：題に問いを足す（A）・波間の渦は随時更新中にそろえて検索に残す・入口の一息の答えは置かない（今のまま） |
 | 2026-12-05 | HOME に共有画像（`pd/assets/ogp/home.jpg`）を置き、twitter:card を summary_large_image にした。og:site_name を pd のページ全部で「pjdhiro — Project Design」にした（判断のページで pjdhiro が選んだ）。同じ日に、検索の一覧のサイト名が「GitHub Pages documentation」と出ていたため、サイト名を「Project Design - pjdhiro」に改め、HOME の WebSite の名・ドメインの根（uminomae.github.io）の WebSite の名・og:site_name もそろえた。HOME の題を「プロジェクトデザイン — … \| pjdhiro」にし、見えない h1 の名を「プロジェクトデザイン」にした |
+| 2026-12-09 | HOME の探索ログのカードが指す読み物 8 枚を、検索に出さないことにした（AI の答えの記録で、確かめきれていないため。`docs/rules/decisions.md` の探索ログの検索の行）。5 枚はもとから工事中・noindex だった。残りの 3 枚（愛は、重力に似ていないか・なぜ 3 と 7 だけが特別なのか・波間の渦）を工事中・noindex・JSON-LD の Draft に戻し、`pd/sitemap.xml`・`pd/llms.txt`・`pd/llms-full.txt`・`cs/sitemap.xml`・`cs/llms.txt`・`cs/llms-full.txt`・HOME の JSON-LD と `#seo-content-summary` から外した |
