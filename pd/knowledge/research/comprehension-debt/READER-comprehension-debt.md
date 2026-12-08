@@ -27,7 +27,7 @@
 | 理解負債は、AI が生んだ新しい差か | 語は、AI が書いたものを理解しないまま進む危うさを指して生まれた。けれども似た差を嘆いた文は、文字の時代から書かれてきた。AI で変わったのは規模と速さ | 清算されうる負債が、時代ごとに積もっている在りか | [第一部](#part-1) |
 | 負債とは | 先に受け取り、あとで渡すと約束したもの。メリットは、まだ無い先の価値を今使い、元手より大きく動けること。デメリットは、あとで返す約束が残り、その負担が進んだあとで一気に見えること | 🚧 工事中 | [第三章](#cd-debt) |
 | 人は、なぜ負債を負うのか | メリットがあるから背負う。先へ進みたいから負う（pjdhiro） | 清算しにくさの源 | [第四章](#人はなぜ負債を負うのか) |
-| 負債は、どう返すのか | 借りた人が、いつか返すもの。負担が進んだあとで一気に見えるので、嫌に感じられる。負担する人が、借りた人と別になることがあり、そのとき、ただ乗りのようなことが起き、モラルの問題になる（pjdhiro） | 返して終える・畳んで引き取らせる、の向きの元 | [第五章](#cd-return) |
+| 負債は、どう返すのか | 借りた人が、いつか返すもの。負担する人が、借りた人と別になると、責任が帰属すべき人に行かず、やったもん勝ちになる（pjdhiro）。分かっていても繰り返されてきた。理解負債では、未来の自分・後任・利用者・社会などに行きうる | 返して終える・畳んで引き取らせる、の向きの元 | [第五章](#cd-return) |
 | 義務は、なぜ恐れになるのか | 負ったから恐れる。欲と恐れは、同じ負債の両面（pjdhiro） | 清算しにくさの源 | [第六章](#cd-fear) |
 | ほかの負債も、同じ形なのか | 名が似ていることとは別に、技術・組織・心・理解負債の中身を並べると、似た形が見える | 清算の向こうにあるものの広がり | [第七章](#ほかの負債も同じ形なのか) |
 | AI は、知識の負債を清算するのか | 返す・畳むに加え、土台ごと替わる向きがありうる。今は AI の波が既存のものと衝突している最中（pjdhiro）。神への信が退くと、負い目は解けることも、内へ向かうこともある（ニーチェ） | 清算は、負い目を解くことにも、内へ閉じることにもなりうる | [第八章](#ai-は何世代も積もった知識の負債を清算するのか) |
@@ -168,21 +168,55 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 <a id="cd-other"></a><a id="cd-finance"></a><a id="cd-put"></a>ただし、負担する人が、借りた人と別になることがあります。pjdhiro は、理解負債の借り方に、二つの形があると見ています。理解する時間を、未来の自分やチームから借りれば、駄目なときの損は自分たちに戻ります。分かっているはずだという信用を、頼ってくれる人から借りれば、損は頼ってくれた人たちに移ります。
 
-pjdhiro の見方では、負担する人が別になると、次のことが起きます。
+<a id="cd-shift"></a>負担する人が別になると、責任が、帰属すべき人に行きません。適切な責任の分け方がされず、先に取った人が得をする、やったもん勝ちになる、と pjdhiro は見ています。理解しないまま出したソフトウェアのセキュリティホールの損を、顧客や社会が払うのは、その例です。pjdhiro は、損を顧客や社会にこっそり担わせることで、利益を生み出すことができる、とも見ています。
 
-- ただ乗り：借りた人が先へ進み、損は、頼ってくれた人が受ける。理解しないまま出したソフトウェアのセキュリティホールの損を、顧客や社会が払うのは、その例
-- 損を隠したまま利益にできる：損を顧客や社会にこっそり担わせることで、利益を生み出すことができる
-- モラルの問題になる：損を受ける人が選んでいないまま、負担が移る
+負担が帰属すべき人に行かない形は、金融・公害・保険・法・心理の文献に、いくつも書かれてきました。どうやって負担が移るかで分けると、八つほどの形に並びます。分け方は、このページの読みです。
+
+<details><summary>負担が、帰属すべき人に行かない形</summary>
+
+<div class="tablefit ks-stack">
+
+| 形 | 負担が移る仕組み | 原典にある例 |
+|---|---|---|
+| 先に去る | 得を先に取り、損が出る前にいなくなる | 大きな手数料を先に取り、もっと大きな損を先に回す取引に、「I'll be gone, you'll be gone」という呼び名が生まれた（米国の金融危機調査委員会 2011）。一つの世代に、次の世代を負債で縛る権利があるのか、という問い（ジェファーソン 1789） |
+| 守りの制度に寄りかかる | 保証・保険・有限責任があると、損を抑える動機が消え、損が守る側に残る | 政府が借金を保証していると、会社のオーナーが価値を抜き、倒産させて、損を政府と納税者に残すことができる。オーナーは、先の損を他人の問題のように振る舞い、そのとおりになった（アカロフとローマー 1993）。保険があると、患者と医師が、安い値を探す動機がなくなる（アロー 1963） |
+| 得ていない人に付ける | 払う責任を、前もって、何も受け取っていない人に付けておく | 保証人は、借りた人が払わないときに、払う責任を負う（民法 446 条） |
+| 薄く広げる | 損が多くの人に少しずつ散るので、一人ひとりには小さく見える | 共有の牧草地で、牛を増やした得は一人に入り、荒れた損は皆に割られる。汚れを流す費用も同じ形になる（ハーディン 1968）。工場の煙の害を、補償されないまま地域社会が負う（ピグー 1932）。事業の費用の一部を、第三者と社会に移す（カップ 1963） |
+| 分けて溶かす | 関わる人が多いと、誰の責任かが決まらない | ほかにも聞いている人がいると知ると、一人ひとりの責任の感じが薄れ、助けを呼ぶのが遅れる（ダーリーとラタネ 1968）。関わる人が多いと、誰がしたのかが見えなくなる（トンプソン 2017） |
+| 見えなくする | 負う側が、中身を知らない | 品質を知る売り手と、知らない買い手。悪い品を売る損は、騙された買い手だけでなく、正直な商売が追い出されることにも及ぶ（アカロフ 1970）。資産の約半分を帳簿の外へ移し、財務を良く見せた会社が倒れ、従業員は仕事と退職の蓄えの大きな部分を失った（エンロン、米国上院の報告 2002） |
+| 力の差で押す | 負う側が、断れない | 委託する側が、受ける側に、通常より著しく低い代金を押し付けることや、受ける側に責めの無いやり直しをさせることを、法が禁じている（取適法 5 条）。費用を移される人に、抵抗する力が無いことがある（カップ 1963） |
+| 未来の自分へ回す | 今の自分が報酬を取り、費用を後の自分に回す | 人は、報酬を早く受け、費用を後に回したがる。費用が今すぐ来る仕事は、先に送られる（オドノヒューとラビン 1997） |
+
+</div>
+
+</details>
+
+<a id="cd-repeat"></a>分かっていても、人は繰り返してきました。水俣病では、原因の工場の排水である可能性が高いと 1959 年ごろには認識できたのに、製造が止まったのは、公式確認から 12 年後の 1968 年でした。あとからの対策は、先に防ぐ費用と比べて、経済的な選択ではありませんでした（環境省）。国の借金の危機は八百年にわたって繰り返され、間が空くので、毎回「今回は違う」と思われてきました（ラインハートとロゴフ 2008）。アカロフとローマーは、同じ形が場を変えて繰り返されていると書き、経験から学べば、歴史は繰り返さなくてよい、と結んでいます。使うものが増えて理解が追いつかない差も、社会が変わるたびに書かれてきました（章「[社会が変わるたびに、同じ形の差は起きてきたか](#cd-eras)」）。
+
+<a id="cd-shift-cd"></a>この形を理解負債に当てると、負担は、次の人たちに行きうる、とこのページは読みます。表は、このページの推測です。
+
+<div class="tablefit ks-stack">
+
+| 負う人 | どんな負担か | 当たる形 |
+|---|---|---|
+| 未来の自分・チーム | 変えるときに、理解し直す時間 | 未来の自分へ回す |
+| 後任・引き継ぐ人 | 書いた人が去ったあとに残る、誰も読めないもの | 先に去る |
+| 一緒に作る人・確かめる人 | 理解しないまま出されたものを確かめる手間。誰が分かっているのかが決まらない | 分けて溶かす |
+| 委託先・受ける側 | 中身の分からないものを直す手間を、費用なしで負う | 力の差で押す |
+| 利用者・顧客 | 不具合やセキュリティホールの損。中身を知らないまま使う | 見えなくする |
+| 社会 | 暮らしの仕組みの事故。一人ひとりには小さく、合計は大きい | 薄く広げる |
+
+</div>
 
 参考：章「[ほかの負債も、同じ形なのか](#cd-three)」・[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)・負債とはの[株主と貸し手が、同じ人なら](debt.html#db-same)・[脆弱性から、全体を知る](via-vulnerability.html)
 
 <details><summary>出典</summary>
 
-出典：Cunningham (1992) の書誌と引いた文は、章「[ほかの負債も、同じ形なのか](#cd-three)」の出典にあります
+出典：Cunningham (1992) の書誌と引いた文は、章「[ほかの負債も、同じ形なのか](#cd-three)」の出典にあります／Financial Crisis Inquiry Commission『The Financial Crisis Inquiry Report』U.S. Government Printing Office, 2011（[govinfo の PDF](https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf) で本文を確認。p.8 の「a new term was coined: IBGYBG, 'I'll be gone, you'll be gone.' It referred to deals that brought in big fees up front while risking much larger losses in the future」。この呼び名は、委員会が特定の人の言葉としてでなく、生まれた言い方として書いている）／Jefferson から Madison への手紙, 1789 年 9 月 6 日（『The Papers of Thomas Jefferson』vol. 15, pp.392–398。[Founders Online](https://founders.archives.gov/documents/Jefferson/01-15-02-0375-0003) で本文を確認。頁の区切りは出ない。「The question Whether one generation of men has a right to bind another」。Madison は 1790 年 2 月 4 日の返事で、負債は後の世代のために負うこともある、と返している）／Akerlof & Romer「Looting: The Economic Underworld of Bankruptcy for Profit」*Brookings Papers on Economic Activity* 1993(2), pp.1–73（[Brookings の PDF](https://www.brookings.edu/wp-content/uploads/1993/06/1993b_bpea_akerlof_romer_hall_mankiw.pdf) で本文を確認。p.2 の「Bankruptcy for profit occurs most commonly when a government guarantees a firm's debt obligations」、p.4 の「the owners acted as if future losses were somebody else's problem. They were right」、p.57 の「the guarantor of the assets, typically the government and its taxpayers, left holding the bag」、p.58 の「the major features of the S&L scandal are repeated in a new context」、p.60 の「If we learn from experience, history need not repeat itself」。民間どうしの貸し借りでは、貸し手が見越すので繰り返されにくい、とも書いている〔p.5〕）／Arrow「Uncertainty and the Welfare Economics of Medical Care」*American Economic Review* 53(5), 1963, pp.941–973（[Stanford CASBS の写し](https://casbs.stanford.edu/sites/default/files/media/file/kenneth-arrow-medical-care.pdf)で本文を確認。p.962 の「Insurance removes the incentive on the part of individuals, patients, and physicians to shop around for better prices」）／民法 第 446 条第 1 項「保証人は、主たる債務者がその債務を履行しないときに、その履行をする責任を負う。」（[e-Gov 法令検索](https://laws.e-gov.go.jp/law/129AC0000000089)）／Hardin「The Tragedy of the Commons」*Science* 162(3859), 1968, pp.1243–1248（[シカゴ大学の講義の頁の写し](https://math.uchicago.edu/~shmuel/Modeling/Hardin,%20Tragedy%20of%20the%20Commons.pdf)で本文を確認。p.1244 の「the effects of overgrazing are shared by all the herdsmen, the negative utility for any particular decisionmaking herdsman is only a fraction of -1」、p.1245 の「his share of the cost of the wastes he discharges into the commons is less than the cost of purifying his wastes」）／Pigou『The Economics of Welfare』4th ed., Macmillan, 1932, Part II, Ch. IX（[Library of Economics and Liberty の本文](https://www.econlib.org/library/NPDBooks/Pigou/pgEW.html?chapter_num=22)で確認。§10, p.184 の「this smoke in large towns inflicts a heavy uncharged loss on the community」、p.185 の「owing to the technical difficulty of enforcing compensation for incidental disservices」）／Kapp『Social Costs of Business Enterprise』2nd ed., Asia Publishing House, 1963（1950 年の『The Social Costs of Private Enterprise』を大きく書き直した版。[Internet Archive の写し](https://archive.org/details/dli.ernet.524458)で本文を確認。p.15 の「By shifting part of the costs of production to third persons or to the community at large producers are able to appropriate a larger share of the national product」、p.268 の「those individuals upon whose shoulders such costs are shifted may not have the necessary economic power」）／Darley & Latané「Bystander Intervention in Emergencies: Diffusion of Responsibility」*Journal of Personality and Social Psychology* 8(4), 1968, pp.377–383（[Notre Dame 大学の講義資料にある再録](https://academicweb.nd.edu/~rwilliam/ndonly/readings/Methods/01-Experimentation/Darley-Bystander%20Intervention%20in%20Emergencies.pdf)で本文を確認。要旨の「the presence of other bystanders reduced the individual's feelings of personal responsibility and lowered his speed of reporting」。負債でなく、緊急時に助けを呼ぶかの実験）／Thompson「Designing Responsibility: The Problem of Many Hands in Complex Organizations」2017（van den Hoven, Miller & Pogge 編の本の章。[Harvard DASH の写し](https://dash.harvard.edu/server/api/core/bitstreams/7312037e-b8fa-6bd4-e053-0100007fdf3b/content)で本文を確認。頁は本と対応しない。「The profusion of agents obscures the location of agency」）／Akerlof「The Market for 'Lemons': Quality Uncertainty and the Market Mechanism」*Quarterly Journal of Economics* 84(3), 1970, pp.488–500（[SFU の講義の頁の写し](https://www.sfu.ca/~allen/Ackerlof.pdf)で本文を確認。p.495 の「The cost of dishonesty, therefore, lies not only in the amount by which the purchaser is cheated; the cost also must include the loss incurred from driving legitimate business out of existence」）／U.S. Senate Permanent Subcommittee on Investigations『The Role of the Board of Directors in Enron's Collapse』S. Prt. 107-70, 2002（[govinfo の PDF](https://www.govinfo.gov/content/pkg/CPRT-107SPRT80393/pdf/CPRT-107SPRT80393.pdf) で本文を確認。p.36 の「the Board knowingly allowed Enron to move at least $27 billion or almost 50 percent of its assets off-balance-sheet」）／製造委託等に係る中小受託事業者に対する代金の支払の遅延等の防止に関する法律（取適法。2026 年 1 月 1 日に下請法から改められた）第 5 条第 1 項第 5 号・第 2 項第 3 号（[e-Gov 法令検索](https://laws.e-gov.go.jp/law/331AC0000000120)）／O'Donoghue & Rabin「Doing It Now or Later」UC Berkeley Department of Economics Working Paper No. 97-253, 1997（雑誌の版は *American Economic Review* 89(1), 1999。[eScholarship の写し](https://escholarship.org/content/qt7t44m5b0/qt7t44m5b0.pdf)の working paper 版で本文を確認。p.1 の「People are impatient – they like to experience rewards soon and to delay costs until later」）／環境省『水俣病の教訓と日本の水銀対策』2013（[環境省の PDF](https://www.env.go.jp/content/900415002.pdf) で本文を確認。p.5 の、1959 年 11 月ごろにはチッソが原因物質を出していた可能性が高いことを認識できる状態にあった、製造の中止は公式確認から 12 年を経た 1968 年 5 月、と、コラム①の、未然に防いだ場合の費用と比べて経済的な選択ではなかった）／Reinhart & Rogoff「This Time is Different: A Panoramic View of Eight Centuries of Financial Crises」NBER Working Paper No. 13882, 2008（[Wayback に残る NBER の PDF](https://web.archive.org/web/2019id_/https://www.nber.org/papers/w13882.pdf) で本文を確認。要旨の「Major default episodes are typically spaced some years (or decades) apart, creating an illusion that 'this time is different' among policymakers and investors」）。日本語は Claude の訳
 
 </details>
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>負債は、借りた人が、いつか返すものです。その負担は進んだあとで一気に見えるので、負債は嫌に感じられます。ただし、負担する人が、借りた人と別になることがあります。そのとき、ただ乗りのようなことが起き、モラルの問題になる、と pjdhiro は見ています。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>負債は、借りた人が、いつか返すものです。その負担は進んだあとで一気に見えるので、負債は嫌に感じられます。ただし、負担する人が、借りた人と別になることがあります。そのとき、責任が帰属すべき人に行かず、やったもん勝ちになる、と pjdhiro は見ています。この形は、分かっていても繰り返されてきました。理解負債では、負担が、未来の自分・後任・利用者・社会などに行きうる、とこのページは読みます。</p>
 
 ## 義務は、なぜ恐れになるのか
 
