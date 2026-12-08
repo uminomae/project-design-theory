@@ -1141,7 +1141,7 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 このサイトは、同じ見方を一つずつの言葉に当て、段階の記述を根拠に、その言葉の受け取られ方を推した表を作っています。この読み物に出てくる言葉では、次の表があります。
 
-<!--WORD-PEEKS:trust,kousou,psychological-safety,empathy,emotion,susumekata-project,susumekata-plan,susumekata-design,susumekata,susumekata-pm,falling-->
+<!--WORD-PEEKS:love,trust,kousou,psychological-safety,empathy,emotion,susumekata-project,susumekata-plan,susumekata-design,susumekata,susumekata-pm,falling-->
 
 各段階の記述と、ものの見方の広さスクリーナーの帯との対応は、[独立ページ「発達段階とは」の第二部](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)にあります。
 
@@ -1680,6 +1680,8 @@ pjdhiro は、創造の五段階を図にしたページで、この動きを、
 <a id="ldd-love"></a><strong>pjdhiro の見方：</strong>Loveとは何か？で、Loveと呼ばれるものを列挙していったら広くなるよね。そこを出発点にしていくといいよね。それの駆動源を。場なのか渦なのか。ヒントは受容と信頼という感情。もしくは価値とは？で当てたいろんな側面に同じ言葉を当ててる可能性。Loveという場でLoveの揺らぎと衝突、そこでLoveが生まれて、Loveの束になる。そんな感じの。
 
 同じ一つの言葉が、いろいろな面に当てられているのかもしれません。人は、認知しやすい大きさの渦に名前を当てます（「[言葉は、波間に見えた渦の名前](#ldd-vortex)」の畳み）。Love のいちばん狭い切り取り方は、恋や好意のような感情です。pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているものです。pjdhiro には、これを Love と言い切るほどの自信はなく、この読み物が「Love と呼びたいもの」と書くのは、そのためです。
+
+Love という言葉そのものも、読む人の心の状態によって、違うものとして受け取られうるのかもしれません。段階の記述を根拠にして推した受け取られ方は、<!--WORD-PEEK:love-->の表で見られます。
 
 🚧 第一部の終わりの章に並べたものの一つ一つについて、その駆動源を問うところは、工事中です。
 

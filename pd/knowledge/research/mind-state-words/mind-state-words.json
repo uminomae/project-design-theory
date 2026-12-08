@@ -868,6 +868,33 @@
       "ja": "退く年が近づいた戦略家では、次の世代が同じようにうまく、自覚を持って率い、過ちから学んでいくと、どう力を抜いて信頼するか、が問いになる。一つの向き合い方は、若い指導者や組織の指南役になること"
     },
     {
+      "id": "pl-love",
+      "stage": "pluralist",
+      "aspect": "rules",
+      "source": "cg2013",
+      "page": "95",
+      "heading": null,
+      "ja": "（原典の注）とくに多元の段階（個人主義の形と多元主義の形）の人にとっては、力のある立場に就くと考えることさえ、平等と、すべてを癒やすものとしての愛という、最も深い価値に反する"
+    },
+    {
+      "id": "st-love",
+      "stage": "strategist",
+      "aspect": "other",
+      "source": "cg2013",
+      "page": "69",
+      "heading": null,
+      "ja": "経験を重ねた戦略家の多くは、人を、独自の一人として、意識を育てていく大人として、人の苦しみを分かち合う仲間として深く尊ぶので、寛容と、相手を自分のものにしない愛（在ることとしての愛）を、いっそう表せるようになる。この段階から、人への善意と自分への思いやりが、続く構えになりうる"
+    },
+    {
+      "id": "st-loved",
+      "stage": "strategist",
+      "aspect": "fear",
+      "source": "cg2013",
+      "page": "71",
+      "heading": "抑うつ",
+      "ja": "（抑うつ）退く年が近づいた戦略家では、もう必要とされないと感じる移りをうまく越えられないと、人との関わりが減った感じや、思っていたほど愛され、敬われていない感じが、悲しみや苦さにつながることがある。望ましいのは、自分への思いやりと、人生の流れの全体を分かることで、その失望を和らげること"
+    },
+    {
       "id": "ca-oth-1",
       "stage": "construct-aware",
       "aspect": "other",
@@ -3807,6 +3834,120 @@
           "un-oth-3"
         ]
       }
+    },
+    {
+      "id": "love-self-protective",
+      "word": "love",
+      "stage": "self-protective",
+      "text": "Love は、相手に自分の望みを握られ、つけこまれる入口のように受け取られるのかもしれない。愛を向けられても、操ろうとしているのではないか、と警戒されるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2",
+          "sp-preocc"
+        ]
+      }
+    },
+    {
+      "id": "love-rule-oriented",
+      "word": "love",
+      "stage": "conformist",
+      "text": "Love は、決まりを守っていれば受け入れられ、守ってもらえることとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ro-trust"
+        ]
+      }
+    },
+    {
+      "id": "love-conformist",
+      "word": "love",
+      "stage": "conformist",
+      "text": "Love は、仲間の中で分け合い、守り合い、頼り合うこととして受け取られるのかもしれない。大事な人に認められないこと、見捨てられることへのおそれと裏表になり、相手の期待に応えるふるまいで示すものと見られるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-oth-1",
+          "conf-oth-3",
+          "conf-main-2"
+        ]
+      }
+    },
+    {
+      "id": "love-expert",
+      "word": "love",
+      "stage": "expert",
+      "text": "Love は、自分の考えや腕前を認め、尊んでくれることとして受け取られるのかもしれない。弱みを見せて相手に開くことは、自分らしさを失うことに見え、近づきにくいのかもしれない",
+      "basis": {
+        "items": [
+          "ex-oth-1",
+          "ex-oth-2",
+          "ex-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "love-achiever",
+      "word": "love",
+      "stage": "achiever",
+      "text": "Love は、相手を、自分の求めとは別の一人として尊び、気持ちと考えを表し合うこととして受け取られるのかもしれない。同じ志や理想を分け合うことと結びつけて見られるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-oth-4",
+          "ach-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "love-pluralist",
+      "word": "love",
+      "stage": "pluralist",
+      "text": "Love は、平等と並ぶ最も深い価値で、すべてを癒やすものとして受け取られるのかもしれない。その分、力のある立場に就くことは、Love に背くことのように見えるのかもしれない。一方で、親しい関係では、近しい人にも自分のようになってほしいと願い、張りつめが生まれることがあるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-love",
+          "pl-dep-d",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "love-strategist",
+      "word": "love",
+      "stage": "strategist",
+      "text": "Love は、相手を自分のものにせず、違う一人として尊ぶこととして受け取られるのかもしれない。思いやってくれる人だけでなく、批判してくれる人との関わりも、自分を磨く関わりとして大切にされるのかもしれない。退く年が近づくと、思っていたほど愛され、敬われているか、が問いになることもあるのかもしれない",
+      "basis": {
+        "items": [
+          "st-love",
+          "st-oth-4",
+          "st-loved"
+        ]
+      }
+    },
+    {
+      "id": "love-construct-aware",
+      "word": "love",
+      "stage": "construct-aware",
+      "text": "Love も、感じたそばから、その確かさが問い直されるのかもしれない。相手を全部分かれるとは思わないまま、弱さを見せてつながることや、誇りでなく傷を負った癒し手として差し出すことが、Love に近いものとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-emo-2",
+          "ca-oth-4",
+          "ca-oth-5"
+        ]
+      }
+    },
+    {
+      "id": "love-unitive",
+      "word": "love",
+      "stage": "unitive",
+      "text": "Love は、相手を変えようとせず、違いのまま尊び、相手に求めない濃い関わりとして受け取られるのかもしれない。人に限らず、生き延びようともがく生きるもの全てに向くものとして感じられるのかもしれない",
+      "basis": {
+        "items": [
+          "un-oth-1",
+          "un-oth-2",
+          "un-oth-3"
+        ]
+      }
     }
   ],
   "tables": {
@@ -5587,6 +5728,64 @@
         {
           "stage": "unitive",
           "reading": "trust-unitive"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "page": "love-driven-dev",
+      "lang": "ja",
+      "term": "Love",
+      "yomi": "らぶ",
+      "title": "「Love」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "Love の受け取られ方（推測）"
+      },
+      "notes": [
+        "クック＝グロイター（2013 年）は、力・フィードバック・時間・愛・誠実さ・真理のような、ほとんどどの概念との関わり方も、発達につれて変わると書いています（p.10）。この表は、その見方を Love（愛）の語に当て、段階の記述を根拠に、受け取られ方を推したものです。",
+        "段階の説明の中で愛（love）の語が出てくるのは、多元（すべてを癒やすものとしての愛。注の p.95）と戦略家（相手を自分のものにしない愛・思っていたほど愛され、敬われていない感じ）です。多元の段階の、親しい関係（intimate relationships）と近しい人（loved ones）の記述も根拠にしました。順応の段階にも、例に挙げた人物が愛する人の世話を喜ぶ、という一文がありますが、原典はその人物がこの段階に典型でない面も持つと添えているので、根拠にしていません。ほかの段階の行は、その段階の、自分と他人の関わり方や感情の扱いの記述を根拠にしました。根拠の列の頭にある面の名（自分と他人・不安・おそれ など）が、どの特徴を根拠にしたかを示します。",
+        "推測の列は、同じ行の根拠を Love の語に当てた Claude の推測です。原典にこの形の表はありません。表が見るのは、Love の語が読む人にどう受け取られうるかで、Love駆動開発が「Love と呼びたいもの」と書くものの定義ではありません。",
+        "規則志向は、原典が自己保護と順応のあいだに置く段階です。段階の特徴では、その記述を順応の段階に入れています。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "love-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "love-rule-oriented",
+          "label": "規則志向（自己保護と順応のあいだ）"
+        },
+        {
+          "stage": "conformist",
+          "reading": "love-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "love-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "love-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "love-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "love-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "love-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "love-unitive"
         }
       ]
     }
