@@ -900,6 +900,13 @@ PAGES = [
         ROOT / "reader/interpersonal-skills.html",
         "flow",
     ),
+    (
+        # 知の地図のようなもの（工事中）。重要な概念を集め、ハブや橋のような結び目を分類しながら考えるページ。概念ページではない（2026-12-08）。HOME・棚・サイトマップには載せない
+        ROOT / "knowledge/research/knowledge-map/READER-knowledge-map.md",
+        ROOT / "scripts/reader-knowledge-map-template.html",
+        ROOT / "reader/knowledge-map.html",
+        "flow",
+    ),
 ]
 
 # RELEASE-STAGES の段 1 の地図と表（出力 HTML 名 → 種類と JSON）。正本 MD の <!--N:…--> と <!--RELEASE-MAP…--> を

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/knowledge-map.html を直接編集しないでください。
+  正本:   knowledge/research/knowledge-map/READER-knowledge-map.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「知の地図のようなもの」のページです（工事中）。このサイトの重要な概念だけを集め、分類しながら考えていく場所。結び目の例として、知への信頼（頭脳と心、情報処理と感情処理を区別を残したままつなぐ）と、株式と負債（会計と金融。技術的負債・理解負債・心の負債と同じ形が見える。橋という分類に収まるかは分からない）を置く。概念ページを、ほかの読み物から呼ばれている数（2026-12-08 に本文のリンクで数えた）で並べる。数は重要さではなく、どれだけ多くの話題から呼ばれているかの目安。ハブ・橋などの形は、まだ分けていない。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>知の地図のようなもの | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/knowledge-map.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="このサイトの探索の結果どうしは、どこで結びついているのか。重要な概念を集め、多くのページから呼ばれるハブのようなものと、ふだんつながらない領域のあいだに立つものを、分類しながら考えていく工事中のページ。">
+    <meta property="og:title" content="知の地図のようなもの">
+    <meta property="og:description" content="このサイトの探索の結果どうしは、どこで結びついているのか。重要な概念を集め、多くのページから呼ばれるハブのようなものと、ふだんつながらない領域のあいだに立つものを、分類しながら考えていく工事中のページ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/knowledge-map.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="知の地図のようなもの">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-08">
+    <meta property="article:modified_time" content="2026-12-08">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "知の地図のようなもの",
+          "description": "このサイトの探索の結果どうしは、どこで結びついているのか。重要な概念を集め、多くのページから呼ばれるハブのようなものと、ふだんつながらない領域のあいだに立つものを、分類しながら考えていく工事中のページ。",
+          "keywords": "知の地図, 結び目, 概念, ハブ, 知への信頼, 負債, 理解負債, 発達段階, 心理的防衛機制, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-08",
+          "dateModified": "2026-12-08",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "知の地図のようなもの"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「知の地図のようなもの」のページです（工事中）。このサイトの重要な概念だけを集め、分類しながら考えていく場所です。結び目の例として、知への信頼と、株式と負債を置きます。概念ページを、ほかの読み物から呼ばれている数で並べます。数は重要さではなく、どれだけ多くの話題から呼ばれているかの目安です。ハブ・橋などの形は、まだ分けていません。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が執筆しています。</b>最終更新：2026-12-08<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/knowledge-map/READER-knowledge-map.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>知の地図のようなもの</h1>
+                <p class="reader-subtitle">このサイトの重要な概念を集め、分類しながら考える</p>
+            </header>
+            <article class="reader-article prose-block">
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトの探索は、興味を深掘りするたびに枝分かれして育ってきました。探索の結果どうしは、どこで結びついているのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+結び目には、多くのページから呼ばれるハブのようなものと、ふだんつながらない領域のあいだに立つものがあるように見えます。ただ、どちらにも収まらないものもあります。分類の名は、まだ決めていません。
+</div>
+
+<p><a id="km-concept"></a>このページは、このサイトの重要な概念だけを集めて、分類しながら考えていく場所です。分けられたものから形を書き、分けられないものは空けたまま置きます。</p>
+<p>🚧 工事中です。並べた概念の形は、まだ分けていません。</p>
+
+<details class="sec" id="結び目はどんな形をしているのか" open><summary>結び目は、どんな形をしているのか</summary><div class="secbody">
+
+
+<p><a id="km-knots"></a>結び目の例を、二つ挙げます。どちらも、読み物の中の一節にあり、まだ独立したページにはなっていません。</p>
+<h4 id="知への信頼">知への信頼</h4>
+<p>人は、すべてを自分で確かめて暮らしているわけではありません。分かっているはずの人を信じて、その理解を借りて使っています。理解負債の読み物は、この信じ方を、知識の貸し手への信頼と呼んでいます。このページでは、この信頼を、頭脳と心（情報処理と感情処理）を区別を残したままつなぐ結び目の一つとして置きます。</p>
+<ul>
+<li>「<a href="comprehension-debt.html#誰かが分かっているはずが退くとどうなるのか">昔から積もった理解負債は、AI で清算されるのか</a>」：知識の貸し手への信頼と、それが退くときに起きること</li>
+</ul>
+<h4 id="株式と負債">株式と負債</h4>
+<p>負債は、いつか返す負担であると同時に、先へ進むための梃子でもあります。会計は、貸した側が損をしないかの側から負債を見ます。金融は、会社の価値を生むためにリスクを分け合うしくみとして見ます。同じ形は、技術的負債や理解負債、心に残る負債にも見えます。株式と負債は、これらの領域のあいだに立っているように見えます。ただ、橋という分類に収まるかは、まだ分かりません。</p>
+<ul>
+<li>「<a href="comprehension-debt.html#cd-finance">昔から積もった理解負債は、AI で清算されるのか</a>」：会計と金融では、負債はどう見えるのか</li>
+<li>「<a href="comprehension-debt-term.html">理解負債とは</a>」</li>
+</ul>
+</div></details><details class="sec" id="多くのページから呼ばれている概念は何か" open><summary>多くのページから呼ばれている概念は、何か</summary><div class="secbody">
+
+
+<p><a id="km-hubs"></a>概念ページのうち、ほかの読み物から多く呼ばれているものを並べます（6 ページ以上）。数は、どれだけ重要かではなく、どれだけ多くの話題から呼ばれているかの目安です。形は、まだ分けていません。</p>
+<ul>
+<li><a href="developmental-stages.html">発達段階とは</a>：41 ページから</li>
+<li><a href="defense-mechanisms.html">心理的防衛機制とは</a>：19 ページから</li>
+<li><a href="anxiety.html">不安とは</a>：18 ページから</li>
+<li><a href="shikan.html">止観とは</a>：18 ページから</li>
+<li><a href="empathy.html">共感とは</a>：16 ページから</li>
+<li><a href="psychological-safety.html">心理的安全性とは</a>：16 ページから</li>
+<li><a href="metacognition.html">メタ認知とは</a>：15 ページから</li>
+<li><a href="creative-thinking.html">創造的思考とは</a>：12 ページから</li>
+<li><a href="decision-making.html">意思決定とは</a>：11 ページから</li>
+<li><a href="kousou.html">構想とは</a>：10 ページから</li>
+<li><a href="anshin.html">安心とは</a>：9 ページから</li>
+<li><a href="thinking.html">思考とは</a>：9 ページから</li>
+<li><a href="personality.html">性格とは</a>：9 ページから</li>
+<li><a href="reasoning.html">推論とは</a>：9 ページから</li>
+<li><a href="intrinsic-motivation.html">内発的動機とは</a>：8 ページから</li>
+<li><a href="self-realization.html">自己実現とは</a>：8 ページから</li>
+<li><a href="emotion.html">感情とは</a>：7 ページから</li>
+<li><a href="soft-skills.html">ソフトスキル・非認知能力とは</a>：7 ページから</li>
+<li><a href="nondual.html">不二（非二元）とは</a>：7 ページから</li>
+<li><a href="beauty.html">美とは</a>：7 ページから</li>
+<li><a href="design.html">デザインとは</a>：6 ページから</li>
+<li><a href="negative-capability.html">ネガティブ・ケイパビリティとは</a>：6 ページから</li>
+<li><a href="emotional-processing.html">感情処理とは</a>：6 ページから</li>
+<li><a href="forgiveness-salvation.html">赦しと救いとは</a>：6 ページから</li>
+</ul>
+<details class="acc"><summary>呼ばれている数が 5 ページ以下の概念ページ</summary>
+
+<ul>
+<li><a href="plan.html">計画とは</a>：5 ページから</li>
+<li><a href="self-other-boundary.html">自他境界とは</a>：5 ページから</li>
+<li><a href="gravity-well.html">重力の井戸とは</a>：5 ページから</li>
+<li><a href="project.html">プロジェクトとは</a>：4 ページから</li>
+<li><a href="project-management.html">プロジェクトマネジメントとは</a>：4 ページから</li>
+<li><a href="comprehension-debt-term.html">理解負債とは</a>：4 ページから</li>
+<li><a href="falling.html">Falling とは</a>：4 ページから</li>
+<li><a href="protected-holes.html">恐れの種類とは</a>：4 ページから</li>
+<li><a href="psychological-well-being.html">心理的ウェルビーイングとは</a>：3 ページから</li>
+<li><a href="middle-voice.html">中動とは</a>：2 ページから</li>
+<li><a href="ai-society.html">AI 社会への変わり目</a>：1 ページから</li>
+</ul>
+</details>
+
+<details class="acc"><summary>数え方</summary>
+
+<p>2026-12-08 に、このサイトの読み物（113 ページ）の本文から、ほかの読み物へのリンクを拾い、概念ページごとに、それを指すページの数を数えました。上のメニューと足元のリンクは数えていません。同じページからのリンクは、いくつあっても一つと数えます。HOME と、サイトの範囲を測ったページ（科研費の審査区分・公的な能力の枠組み）からのリンクも入っています。読み物の中の一節（知への信頼など）は、ページではないので数に入りません。</p>
+</details>
+
+</div></details><details class="sec" id="まだページになっていない結び目はどこにあるか"><summary>まだページになっていない結び目は、どこにあるか</summary><div class="secbody">
+<p><a id="km-open"></a>🚧 工事中：知への信頼や株式と負債のように、読み物の中の一節にある結び目を、ここに足していきます。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
