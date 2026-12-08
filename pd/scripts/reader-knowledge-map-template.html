@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/knowledge-map.html を直接編集しないでください。
+  正本:   knowledge/research/knowledge-map/READER-knowledge-map.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「知の地図のようなもの」のページです（工事中）。このサイトの重要な概念だけを集め、分類しながら考えていく場所。結び目の例として、知への信頼（頭脳と心、情報処理と感情処理を区別を残したままつなぐ）と、株式と負債（会計と金融。技術的負債・理解負債・心の負債と同じ形が見える。橋という分類に収まるかは分からない）を置く。概念ページを、ほかの読み物から呼ばれている数（2026-12-08 に本文のリンクで数えた）で並べる。数は重要さではなく、どれだけ多くの話題から呼ばれているかの目安。ハブ・橋などの形は、まだ分けていない。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>知の地図のようなもの | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/knowledge-map.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="このサイトの探索の結果どうしは、どこで結びついているのか。重要な概念を集め、多くのページから呼ばれるハブのようなものと、ふだんつながらない領域のあいだに立つものを、分類しながら考えていく工事中のページ。">
+    <meta property="og:title" content="知の地図のようなもの">
+    <meta property="og:description" content="このサイトの探索の結果どうしは、どこで結びついているのか。重要な概念を集め、多くのページから呼ばれるハブのようなものと、ふだんつながらない領域のあいだに立つものを、分類しながら考えていく工事中のページ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/knowledge-map.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="知の地図のようなもの">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-08">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "知の地図のようなもの",
+          "description": "このサイトの探索の結果どうしは、どこで結びついているのか。重要な概念を集め、多くのページから呼ばれるハブのようなものと、ふだんつながらない領域のあいだに立つものを、分類しながら考えていく工事中のページ。",
+          "keywords": "知の地図, 結び目, 概念, ハブ, 知への信頼, 負債, 理解負債, 発達段階, 心理的防衛機制, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-08",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "知の地図のようなもの"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「知の地図のようなもの」のページです（工事中）。このサイトの重要な概念だけを集め、分類しながら考えていく場所です。結び目の例として、知への信頼と、株式と負債を置きます。概念ページを、ほかの読み物から呼ばれている数で並べます。数は重要さではなく、どれだけ多くの話題から呼ばれているかの目安です。ハブ・橋などの形は、まだ分けていません。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が執筆しています。</b>最終更新：<!--UPDATED--><br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/knowledge-map/READER-knowledge-map.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>知の地図のようなもの</h1>
+                <p class="reader-subtitle">このサイトの重要な概念を集め、分類しながら考える</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
