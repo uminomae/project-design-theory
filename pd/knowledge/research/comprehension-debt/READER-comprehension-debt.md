@@ -24,7 +24,7 @@
 
 | 問い | 今の答え | 清算にどう効くか | 読む所 |
 |---|---|---|---|
-| 理解負債は、AI が生んだ新しい差か | 語は、AI が書いたものを理解しないまま進む危うさを指して生まれた。けれども似た差を嘆いた文は、文字の時代から書かれてきた。AI で変わったのは規模と速さで、AI は差を広げる矛にも、埋める盾にもなる | 清算されうる負債が、時代ごとに積もっている在りか | [第一部](#part-1) |
+| 理解負債は、AI が生んだ新しい差か | 語は、AI が書いたものを理解しないまま進む危うさを指して生まれた。けれども似た差を嘆いた文は、文字の時代から書かれてきた。AI で変わったのは規模と速さで、AI は差を広げる矛にも、埋める盾にもなる（pjdhiro） | 清算されうる負債が、時代ごとに積もっている在りか | [第一部](#part-1) |
 | 負債は、いつか返すものなのか | 返す面だけでなく、先へ進むための面もある。技術的負債の語を使ったカニンガム自身が、両方を書いている | 返して終える、の向きの元 | [第四章](#負債はいつか返すものなのか) |
 | 理解負債は、誰から借りているのか | 負債は、うまくいけば得が伸び、駄目なら損に下限がある約束として見える（会計と金融の見方）。理解する時間を未来の自分たちから借りれば、損は自分たちに戻る。頼ってくれる人から信用を借りれば、損は頼ってくれた人たちに移る（pjdhiro） | 畳んで引き取らせる、の向きの元 | [第五章](#理解負債は誰から借りているのか) |
 | ほかの負債も、同じ形なのか | 名が似ていることとは別に、技術・組織・心・理解負債の中身を並べると、似た形が見える | 清算の向こうにあるものの広がり | [第六章](#ほかの負債も同じ形なのか) |
@@ -75,11 +75,11 @@
 
 <a id="cd-hoko"></a>昔と同じか違うかは、何を比べるかで答えが分かれます。pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろうと見ています。同時に、差に対処する道具としての AI も、これまでと別の次元だと見ています。AI は問題を生むだけでなく、その問題の解決にも使えます。この形を、pjdhiro は、矛と盾が同じ能力を持つ、と言います。同じ能力が矛にも盾にもなることは、過去と同じかもしれない、とも見ています。
 
-<figure class="glow-card reader-figure"><svg viewBox="0 0 420 320" xmlns="http://www.w3.org/2000/svg" role="img" style="max-width:28rem;margin:0 auto" aria-label="横軸に時間、縦軸に量を取った図。実線が二本あり、上の線は使うものの量、下の線は理解している量で、二本のあいだの色の付いた帯が差、つまり理解負債。左の「これまで」の区間でも、二本のあいだには差がある。縦の点線から右の「AI の時代」では、使うものの量の線が急に上がり、差が開く。これが矛の向き。同じ所から、理解の量の点線も急に上がっていて、これは AI で理解を助けたときの盾の向き。"><defs><marker id="cd-hoko-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><polygon points="40,175 240,135 380,35 380,160 240,170 40,195" fill="var(--coral)" fill-opacity="0.14"/><g fill="none" stroke="var(--mid)" stroke-width="1"><line x1="40" y1="230" x2="400" y2="230" marker-end="url(#cd-hoko-arrow)"/><line x1="40" y1="230" x2="40" y2="22" marker-end="url(#cd-hoko-arrow)"/></g><line x1="240" y1="30" x2="240" y2="230" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><polyline points="40,175 240,135 380,35" fill="none" stroke="var(--coral)" stroke-width="2.6"/><polyline points="40,195 240,170 380,160" fill="none" stroke="var(--navy)" stroke-width="2.6"/><polyline points="240,170 380,80" fill="none" stroke="var(--navy)" stroke-width="2.2" stroke-dasharray="6 4"/><g font-size="12" fill="var(--mid)"><text x="46" y="20">量</text><text x="398" y="248" text-anchor="end">時間</text><text x="140" y="248" text-anchor="middle">これまで</text><text x="300" y="248" text-anchor="middle">AI の時代</text></g><g font-size="12" fill="var(--ink)"><text x="140" y="176" text-anchor="middle">差（理解負債）</text><text x="296" y="64" fill="var(--coral)" text-anchor="end">矛</text><text x="356" y="124" fill="var(--navy)">盾</text></g><g font-size="12" fill="var(--ink)"><line x1="16" y1="272" x2="40" y2="272" stroke="var(--coral)" stroke-width="2.6"/><text x="48" y="276">使うものの量。急に上がる所が矛（AI で作る速さが上がる）</text><line x1="16" y1="292" x2="40" y2="292" stroke="var(--navy)" stroke-width="2.6"/><text x="48" y="296">理解している量</text><line x1="16" y1="312" x2="40" y2="312" stroke="var(--navy)" stroke-width="2.2" stroke-dasharray="6 4"/><text x="48" y="316">盾：AI で理解を助けたときの、理解している量</text></g></svg><figcaption>同じ AI が、差を広げる向き（矛）にも、差を埋める向き（盾）にも効く。線の形は、形を見せるための仮のもの</figcaption></figure>
+<figure class="glow-card reader-figure"><svg viewBox="0 0 420 320" xmlns="http://www.w3.org/2000/svg" role="img" style="max-width:28rem;margin:0 auto" aria-label="横軸に時間、縦軸に量を取った図。実線が二本あり、上の線は使うものの量、下の線は理解している量で、二本のあいだの色の付いた帯が差、つまり理解負債。左の「これまで」の区間でも、二本のあいだには差がある。縦の点線から右の「AI の時代」では、使うものの量の線が急に上がり、差が開く。これが矛の向き。同じ所から、理解の量の点線も急に上がっていて、これは AI で理解を助けたときの盾の向き。"><defs><marker id="cd-hoko-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><polygon points="40,175 240,135 380,35 380,160 240,170 40,195" fill="var(--coral)" fill-opacity="0.14"/><g fill="none" stroke="var(--mid)" stroke-width="1"><line x1="40" y1="230" x2="400" y2="230" marker-end="url(#cd-hoko-arrow)"/><line x1="40" y1="230" x2="40" y2="22" marker-end="url(#cd-hoko-arrow)"/></g><line x1="240" y1="30" x2="240" y2="230" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><polyline points="40,175 240,135 380,35" fill="none" stroke="var(--coral)" stroke-width="2.6"/><polyline points="40,195 240,170 380,160" fill="none" stroke="var(--navy)" stroke-width="2.6"/><polyline points="240,170 380,80" fill="none" stroke="var(--navy)" stroke-width="2.2" stroke-dasharray="6 4"/><g font-size="12" fill="var(--mid)"><text x="46" y="20">量</text><text x="398" y="248" text-anchor="end">時間</text><text x="140" y="248" text-anchor="middle">これまで</text><text x="300" y="248" text-anchor="middle">AI の時代</text></g><g font-size="12" fill="var(--ink)"><text x="140" y="176" text-anchor="middle">差（理解負債）</text><text x="296" y="64" fill="var(--coral)" text-anchor="end">矛</text><text x="356" y="124" fill="var(--navy)">盾</text></g><g font-size="12" fill="var(--ink)"><line x1="16" y1="272" x2="40" y2="272" stroke="var(--coral)" stroke-width="2.6"/><text x="48" y="276">使うものの量。急に上がる所が矛（AI で作る速さが上がる）</text><line x1="16" y1="292" x2="40" y2="292" stroke="var(--navy)" stroke-width="2.6"/><text x="48" y="296">理解している量</text><line x1="16" y1="312" x2="40" y2="312" stroke="var(--navy)" stroke-width="2.2" stroke-dasharray="6 4"/><text x="48" y="316">盾：AI で理解を助けたときの、理解している量</text></g></svg><figcaption>同じ AI が、差を広げる向き（矛）にも、差を埋める向き（盾）にも効く、という pjdhiro の見立て。線の形は、形を見せるための仮のもの</figcaption></figure>
 
 このページでは、同じ形の差を、コードの外にも当ててみます。道具・言葉・暮らしの仕組みのように、使っているものの量や難しさと、人がそれを理解している量との差です。そう広げると、AI の前の時代にも、人の一生の中にも、同じ形の差が見つかるかもしれません。
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>理解負債と呼ばれる差は、AI の前からありました。AI で変わったのは、規模と速さです。AI は、差を広げる矛にも、差を埋める盾にもなります。同じ能力が矛にも盾にもなる形は、過去と同じかもしれません（pjdhiro）。このページは、この差をコードの外にも当てます。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>理解負債と呼ばれる差は、AI の前からありました。AI で変わったのは、規模と速さです。pjdhiro は、AI が差を広げる矛にも、差を埋める盾にもなると見ています。同じ能力が矛にも盾にもなる形は、過去と同じかもしれない、とも見ています。このページは、この差をコードの外にも当てます。</p>
 
 ## 社会が変わるたびに、同じ形の差は起きてきたか
 
@@ -511,7 +511,7 @@ AI は、古い記録を探し、今の説明と照らし合わせる手間を�
 
 そのとき人が受け取るのは、損だけではなさそうです。分かっていなかったことを知られるおそれがあります。知られたときの恥もあります。頼ってきた常識が崩れる心細さもあります。章の頭で、古い常識が揺らいで初めて、どれほど深く頼っていたかが見えてくるのかもしれない、と書きました。見えてくるときには、こうした心の動きも一緒に来るのかもしれません。
 
-一方で、同じ AI は、取り繕いを増やす側にも働きます。概念ページ「[認知の降伏とは](cognitive-surrender.html)」で見る実験では、AI が誤った答えを返した試行の多くで、参加者がその誤りに従い、自信も高く出ていました（認知の降伏）。AI は、延びていた満期を呼び寄せる力にも、確かめないままの新しい借りを積ませる力にもなります。第一部で見た、矛と盾の形です。
+一方で、同じ AI は、取り繕いを増やす側にも働きます。概念ページ「[認知の降伏とは](cognitive-surrender.html)」で見る実験では、AI が誤った答えを返した試行の多くで、参加者がその誤りに従い、自信も高く出ていました（認知の降伏）。AI は、延びていた満期を呼び寄せる力にも、確かめないままの新しい借りを積ませる力にもなります。第一部で見た、pjdhiro の矛と盾の見立てに重なります。
 
 <p class="reader-lead"><span class="reader-lead__label">この章の答え</span>清算には、返す・畳む・土台ごと替わる、の三つの形がありえます。このページの材料で言えるのは、AI が古い記録と今の説明を照らし合わせる助けになる所までです。常識の土台ごと替わるかもしれない、というのは pjdhiro の見方です。</p>
 
@@ -602,7 +602,7 @@ Anthropic が自社のエンジニアと研究者を調べた報告は、監督�
 
 王の言葉を、AI の時代に当ててみます。pjdhiro は、構造は何も変わっていない、と見ています。変わったのは、文字の書き手が人から AI になったことだけだ、というのです。AI は、記憶だけでなく、推論や思考の薬のようにも見えます。けれども、技術を生む力と、それが使う人に益か害かを判じる力は別だ、という王の前置きはそのまま残ります。王が言った薬と毒の両面も、変わっていない、と pjdhiro は見ています。
 
-同じ AI が、理解負債を積もらせる向きにも、それを清算する向きにも効く、と言えそうです。章「理解負債は、AI が生んだ新しい差なのか」の[矛と盾](#cd-hoko)の形です。王が言った知恵の見かけは、常識として取り繕われた誤解にも近く見えます。文字の時代から積もってきた知恵の見かけも、清算の向こうにあるのかもしれません。どちらに効くかは、道具の側だけでなく、使い方と使う人の側でも決まるのかもしれません。この読みは、このページのものです。
+同じ AI が、理解負債を積もらせる向きにも、それを清算する向きにも効く、と言えそうです。章「理解負債は、AI が生んだ新しい差なのか」で見た、pjdhiro の[矛と盾](#cd-hoko)の見立てに重なります。王が言った知恵の見かけは、常識として取り繕われた誤解にも近く見えます。文字の時代から積もってきた知恵の見かけも、清算の向こうにあるのかもしれません。どちらに効くかは、道具の側だけでなく、使い方と使う人の側でも決まるのかもしれません。この読みは、このページのものです。
 
 <details><summary>出典</summary>
 
