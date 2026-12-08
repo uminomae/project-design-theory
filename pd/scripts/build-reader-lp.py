@@ -923,6 +923,14 @@ PAGES = [
         ROOT / "reader/knowledge-trust.html",
         "flow",
     ),
+    (
+        # 認知の降伏とは（工事中）。AI の出力を確かめないまま受け取る傾向を定義する概念ページ。
+        # 理解負債の読み物の第十一章の畳み「AI の出力を確かめられるか」を分けた（2026-12-08）
+        ROOT / "knowledge/research/cognitive-surrender/READER-cognitive-surrender.md",
+        ROOT / "scripts/reader-cognitive-surrender-template.html",
+        ROOT / "reader/cognitive-surrender.html",
+        "flow",
+    ),
 ]
 
 # RELEASE-STAGES の段 1 の地図と表（出力 HTML 名 → 種類と JSON）。正本 MD の <!--N:…--> と <!--RELEASE-MAP…--> を
