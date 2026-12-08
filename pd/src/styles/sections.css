@@ -410,6 +410,22 @@
     color: var(--mid);
 }
 
+/* 情報処理と感情処理のフローの一組（2026-12-09）：三段の下に、細い線で区切って置く。
+   二本の段のあいだに、依存の印を一つだけ置く（段どうしの対応は描かない） */
+.pd-flow__pair {
+    border-top: 1px solid var(--glass-border-soft);
+    padding-top: 1.2rem;
+    display: grid;
+    gap: 0.4rem;
+}
+
+.pd-flow .pd-flow__link {
+    font-size: 0.8rem;
+    color: var(--mid);
+    margin: 0;
+    padding-left: 0.6rem;
+}
+
 .pd-flow__cap {
     font-size: 0.85rem;
     color: var(--mid);
