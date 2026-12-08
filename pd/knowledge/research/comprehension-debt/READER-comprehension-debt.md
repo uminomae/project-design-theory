@@ -26,12 +26,12 @@
 |---|---|---|---|
 | なぜ、理解負債を追うのか | 金融でいう負債の見方で見られるから。負債は、梃子・誰が負担するか・価値の源泉を見せる（pjdhiro） | 清算を、誰が損を受けるかから見る足場 | [第一章](#なぜ理解負債を追うのか) |
 | 理解負債は、AI が生んだ新しい差か | 語は、AI が書いたものを理解しないまま進む危うさを指して生まれた。けれども似た差を嘆いた文は、文字の時代から書かれてきた。AI で変わったのは規模と速さで、AI は差を広げる矛にも、埋める盾にもなる | 清算されうる負債が、時代ごとに積もっている在りか | [第一部](#part-1) |
-| 負債は、いつか返すものなのか | 返す面だけでなく、先へ進むための面もある。技術的負債の語を使ったカニンガム自身が、両方を書いている。理解が追いつかない差そのものも、受け取る人の段階で違って扱われそう（推測） | 返して終える、の向きの元 | [第七章](#負債はいつか返すものなのか) |
-| 会計と金融では、負債はどう見えるのか | うまくいけば得が伸び、駄目なら損に下限がある約束として見える。享受したメリットとリスクを誰が負担するかで、形が変わる。貸す人と借りる人が同じなら、どちらも同じ人に戻る | 畳んで引き取らせる、の向きの元 | [第八章](#会計と金融では負債はどう見えるのか) |
-| ほかの負債も、同じ形なのか | 名が似ていることとは別に、技術・組織・心・理解負債の中身を並べると、似た形が見える | 清算の向こうにあるものの広がり | [第九章](#ほかの負債も同じ形なのか) |
-| 人は、なぜ負債を負うのか | 先へ進みたいから負い、負ったから恐れる。欲と恐れは、同じ負債の両面（pjdhiro） | 清算しにくさの源 | [第十章](#人はなぜ負債を負うのか) |
-| AI は、知識の負債を清算するのか | 返す・畳むに加え、土台ごと替わる向きがありうる。今は AI の波が既存のものと衝突している最中（pjdhiro）。神への信が退くと、負い目は解けることも、内へ向かうこともある（ニーチェ） | 清算は、負い目を解くことにも、内へ閉じることにもなりうる | [第十一章](#ai-は何世代も積もった知識の負債を清算するのか) |
-| いま開いている差を、どう扱えるのか | 🚧 工事中。これからの対処は、まだ書けていない。ページに出た対処を、どの負債のどの範囲に効くかで並べ、昔の議論の手がかりと、同じ AI が差を広げる向きにも埋める向きにも効く、という読みまでを置いている | 清算を待つあいだの、差の扱い方 | [第十二章](#いま開いている差をどう扱えるのか) |
+| 負債は、いつか返すものなのか | 返す面だけでなく、先へ進むための面もある。技術的負債の語を使ったカニンガム自身が、両方を書いている | 返して終える、の向きの元 | [第六章](#負債はいつか返すものなのか) |
+| 理解負債は、誰から借りているのか | 負債は、うまくいけば得が伸び、駄目なら損に下限がある約束として見える（会計と金融の見方）。理解する時間を未来の自分たちから借りれば、損は自分たちに戻る。頼ってくれる人から信用を借りれば、損は頼ってくれた人たちに移る（pjdhiro） | 畳んで引き取らせる、の向きの元 | [第七章](#理解負債は誰から借りているのか) |
+| ほかの負債も、同じ形なのか | 名が似ていることとは別に、技術・組織・心・理解負債の中身を並べると、似た形が見える | 清算の向こうにあるものの広がり | [第八章](#ほかの負債も同じ形なのか) |
+| 人は、なぜ負債を負うのか | 先へ進みたいから負い、負ったから恐れる。欲と恐れは、同じ負債の両面（pjdhiro） | 清算しにくさの源 | [第九章](#人はなぜ負債を負うのか) |
+| AI は、知識の負債を清算するのか | 返す・畳むに加え、土台ごと替わる向きがありうる。今は AI の波が既存のものと衝突している最中（pjdhiro）。神への信が退くと、負い目は解けることも、内へ向かうこともある（ニーチェ） | 清算は、負い目を解くことにも、内へ閉じることにもなりうる | [第十章](#ai-は何世代も積もった知識の負債を清算するのか) |
+| いま開いている差を、どう扱えるのか | 🚧 工事中。これからの対処は、まだ書けていない。ページに出た対処を、どの負債のどの範囲に効くかで並べ、昔の議論の手がかりと、同じ AI が差を広げる向きにも埋める向きにも効く、という読みまでを置いている | 清算を待つあいだの、差の扱い方 | [第十一章](#いま開いている差をどう扱えるのか) |
 | 心の成長にも、負債は残るのか | 一つの科目に打ち込んだ年月に、育ったものと、あとに残ったものがある。超えたものは消えずに残り、返し方は人それぞれにありうる | 一人の人生の中にも、清算されうる負債が残る | [第四部](#part-4) |
 
 </div>
@@ -62,6 +62,8 @@
 - 誰が負担するか：負債の話は、享受したメリットとリスクを誰が負担するのか、という話になります。理解する時間を未来の自分たちから借りれば、損は自分たちに戻ります。頼ってくれる人から信用を借りれば、損は頼ってくれた人たちに移ります
 - 価値の源泉：負債という語が出る所は、儲かる所でもあります。返す面にだけ名が付いているので、悪い面が先に浮かびます
 - 群盲の一つの面：負債は、このサイトが追ってきた主題（駆動源・心の守り・発達の段階・信頼）を見る、一つの面になりそうです
+
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>理解負債は、金融でいう負債の見方（梃子・誰が負担するか・価値の源泉・群盲の一つの面）で見られます。だからこのページは、理解負債を負債として追います。</p>
 
 <!--PART:第一部|理解負債は、昔からあったのか-->
 
@@ -111,19 +113,15 @@
 
 </details>
 
-## AI で加速する、という話から
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>理解負債と呼ばれる差は、AI の前からありました。AI で変わったのは、規模と速さです。このページは、この差をコードの外にも当てます。</p>
+
+## 社会が変わるたびに、同じ形の差は起きてきたか
 
 <!--OPEN-->
 
 理解負債は、AI エージェントによって加速すると言われています。このページは、その話を受けて pjdhiro が立てた問いから始まりました。
 
 <a id="cd-question"></a><strong>pjdhiro の問い：</strong>私がここに着目するのは、AI エージェントによって促進されると喧伝されていることです。一方で、これまでもずっとあったのかもしれない。歴史的に、発達段階として、また情報社会の問題として。
-
-まず、昔の記述に、似た差が書かれているかを見ます。
-
-## 社会が変わるたびに、同じ形の差は起きてきたか
-
-<!--OPEN-->
 
 <a id="cd-info"></a><a id="cd-eras"></a>使うものが速く、多くなり、人の受け止め方が追いつかない、という話は、社会が大きく変わるたびに書かれてきたようです。その差を、情報と知識と理解の歴史の中で探してみます。時代ごとに積もった理解負債は、どこにあったのでしょうか。次の表は、その一部を、当時の人が書いた文から並べたものです。
 
@@ -160,9 +158,11 @@
 
 <details><summary>出典</summary>
 
-出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、卸の値下げが知られる速さは p.105 の「every cut in prices in wholesale lines in the smallest of any of the Western cities, becomes known in less than an hour all over the Union」、求めと耐える力の差は p.138 の「The capacity of the nervous system for sustained work and worry has not increased in proportion to the demands for work and worry that are made upon it」「under the press and stimulus of the telegraph and railway, the methods and incitements of brain-work have multiplied far in excess of average cerebral development」）／Erasmus『Adagiorum chiliades quatuor cum sesquicenturia』（Oliva Roberti Stephani, 1558。ナポリ国立図書館の本を走査した [Internet Archive の写し](https://archive.org/details/bub_gb_q9o5RQWC6M8C)で本文を確認）の「Festina lente」（ゆっくり急げ。Chil. II, Cent. I, 1）の項。「Iam typographorum innumerabilis turba contundit omnia, praesertim apud Germanos」「Vbi terrarum non volitant nouorum libellorum examina? quorum si singuli adferrent aliquid scitu dignum, tamen ipsa turba studiis vehementer officeret」「horum turba facit vt frugiferis etiam libellis suus pereat fructus」。horum が指すのは、直前に並ぶ「ineptis, indoctis, maledicis, famosis, rabiosis, impiis ac seditiosis」の小冊子。この段が何年の版で足されたかは確かめていない／Keynes『The General Theory of Employment, Interest and Money』（Macmillan, 1936。インドのデジタル図書館の [Internet Archive の写し](https://archive.org/details/in.ernet.dli.2015.50092)で本文を確認）の第 12 章。所有と経営の分かれは p.150 の「With the separation between ownership and management which prevails to-day and with the development of organised investment markets」、知識が減ったことは p.153 の「the element of real knowledge in the valuation of investments by those who own them or contemplate purchasing them has seriously declined」／Bush「As We May Think」*The Atlantic Monthly*, 1945 年 7 月号（The Atlantic の許しを得て載せた、と頭に書かれた写しを、W3C が [自分のサイト](https://www.w3.org/History/1945/vbush/vbush.txt) に置いたもので本文を確認。頁は無い）の第 1 節。「There is a growing mountain of research」「The investigator is staggered by the findings and conclusions of thousands of other workers - conclusions which he cannot find time to grasp」「publication has been extended far beyond our present ability to make real use of the record. The summation of human experience is being expanded at a prodigious rate」「the same as was used in the days of square-rigged ships」／Carr「Is Google Making Us Stupid? What the Internet is doing to our brains」*The Atlantic*, 2008 年 7・8 月号（出版社のページは今は購読の案内が出て途中から読めないので、[Wayback に残る出版社のページ（2012-08-17 の記録）](https://web.archive.org/web/20120817064752/http://www.theatlantic.com:80/magazine/archive/2008/07/is-google-making-us-stupid/306868/)で本文を確認。頁は無い）の、冒頭の HAL の段のあとの三段。「searching and surfing and sometimes adding to the great databases of the Internet」「The Web has been a godsend to me as a writer」「Research that once required days in the stacks or periodical rooms of libraries can now be done in minutes」「Now my concentration often starts to drift after two or three pages」「But that boon comes at a price」「what the Net seems to be doing is chipping away my capacity for concentration and contemplation」／Gandhi『Indian Home Rule』Fifth Edition, Ganesh & Co., Madras, 1922（1909 年にグジャラート語で書かれた『ヒンド・スワラージ』の英訳。[Project Gutenberg の写し](https://www.gutenberg.org/ebooks/40461)で本文を確認。鉄道は Chapter IX「The Condition of India (Continued): Railways」の「It must be manifest to you that, but for the railways, the English could not have such a hold on India as they have.」、体の限りと途方に暮れることは Chapter X「The Condition of India (Continued): The Hindus and the Mahomedans」の「man is so made by nature as to require him to restrict his movements as far as his hands and feet will take him」「God set a limit to a man's locomotive ambition in the construction of his body.」「In thus attempting the impossible, man comes in contact with different natures, different religions and is utterly confounded.」）／マートンで、株主が足りない分まで払わないのは、有限責任を置く p.453 と、満期の取り分 Max[0, V − B] の p.454（書誌は章「[会計と金融では、負債はどう見えるのか](#cd-finance)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
+出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、卸の値下げが知られる速さは p.105 の「every cut in prices in wholesale lines in the smallest of any of the Western cities, becomes known in less than an hour all over the Union」、求めと耐える力の差は p.138 の「The capacity of the nervous system for sustained work and worry has not increased in proportion to the demands for work and worry that are made upon it」「under the press and stimulus of the telegraph and railway, the methods and incitements of brain-work have multiplied far in excess of average cerebral development」）／Erasmus『Adagiorum chiliades quatuor cum sesquicenturia』（Oliva Roberti Stephani, 1558。ナポリ国立図書館の本を走査した [Internet Archive の写し](https://archive.org/details/bub_gb_q9o5RQWC6M8C)で本文を確認）の「Festina lente」（ゆっくり急げ。Chil. II, Cent. I, 1）の項。「Iam typographorum innumerabilis turba contundit omnia, praesertim apud Germanos」「Vbi terrarum non volitant nouorum libellorum examina? quorum si singuli adferrent aliquid scitu dignum, tamen ipsa turba studiis vehementer officeret」「horum turba facit vt frugiferis etiam libellis suus pereat fructus」。horum が指すのは、直前に並ぶ「ineptis, indoctis, maledicis, famosis, rabiosis, impiis ac seditiosis」の小冊子。この段が何年の版で足されたかは確かめていない／Keynes『The General Theory of Employment, Interest and Money』（Macmillan, 1936。インドのデジタル図書館の [Internet Archive の写し](https://archive.org/details/in.ernet.dli.2015.50092)で本文を確認）の第 12 章。所有と経営の分かれは p.150 の「With the separation between ownership and management which prevails to-day and with the development of organised investment markets」、知識が減ったことは p.153 の「the element of real knowledge in the valuation of investments by those who own them or contemplate purchasing them has seriously declined」／Bush「As We May Think」*The Atlantic Monthly*, 1945 年 7 月号（The Atlantic の許しを得て載せた、と頭に書かれた写しを、W3C が [自分のサイト](https://www.w3.org/History/1945/vbush/vbush.txt) に置いたもので本文を確認。頁は無い）の第 1 節。「There is a growing mountain of research」「The investigator is staggered by the findings and conclusions of thousands of other workers - conclusions which he cannot find time to grasp」「publication has been extended far beyond our present ability to make real use of the record. The summation of human experience is being expanded at a prodigious rate」「the same as was used in the days of square-rigged ships」／Carr「Is Google Making Us Stupid? What the Internet is doing to our brains」*The Atlantic*, 2008 年 7・8 月号（出版社のページは今は購読の案内が出て途中から読めないので、[Wayback に残る出版社のページ（2012-08-17 の記録）](https://web.archive.org/web/20120817064752/http://www.theatlantic.com:80/magazine/archive/2008/07/is-google-making-us-stupid/306868/)で本文を確認。頁は無い）の、冒頭の HAL の段のあとの三段。「searching and surfing and sometimes adding to the great databases of the Internet」「The Web has been a godsend to me as a writer」「Research that once required days in the stacks or periodical rooms of libraries can now be done in minutes」「Now my concentration often starts to drift after two or three pages」「But that boon comes at a price」「what the Net seems to be doing is chipping away my capacity for concentration and contemplation」／Gandhi『Indian Home Rule』Fifth Edition, Ganesh & Co., Madras, 1922（1909 年にグジャラート語で書かれた『ヒンド・スワラージ』の英訳。[Project Gutenberg の写し](https://www.gutenberg.org/ebooks/40461)で本文を確認。鉄道は Chapter IX「The Condition of India (Continued): Railways」の「It must be manifest to you that, but for the railways, the English could not have such a hold on India as they have.」、体の限りと途方に暮れることは Chapter X「The Condition of India (Continued): The Hindus and the Mahomedans」の「man is so made by nature as to require him to restrict his movements as far as his hands and feet will take him」「God set a limit to a man's locomotive ambition in the construction of his body.」「In thus attempting the impossible, man comes in contact with different natures, different religions and is utterly confounded.」）／マートンで、株主が足りない分まで払わないのは、有限責任を置く p.453 と、満期の取り分 Max[0, V − B] の p.454（書誌は章「[理解負債は、誰から借りているのか](#cd-finance)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
 
 </details>
+
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>使うものが速く、多くなり、受け止める力が追いつかない差は、社会が変わるたびに書かれてきました。どれも、得と一緒に語られています。昔からあったのなら、今の対処の手がかりと、これからの見通しになります。</p>
 
 ## AI の時代は、何が違うのか
 
@@ -171,6 +171,8 @@
 <a id="cd-hoko"></a>昔と同じか違うかは、何を比べるかで答えが分かれます。pjdhiro は、AI が差を広げる速さは、これまでと別の次元だろうと見ています。同時に、差に対処する道具としての AI も、これまでと別の次元だと見ています。AI は問題を生むだけでなく、その問題の解決にも使えます。この形を、pjdhiro は、矛と盾が同じ能力を持つ、と言います。同じ能力が矛にも盾にもなることは、過去と同じかもしれない、とも見ています。
 
 <figure class="glow-card reader-figure"><svg viewBox="0 0 420 320" xmlns="http://www.w3.org/2000/svg" role="img" style="max-width:28rem;margin:0 auto" aria-label="横軸に時間、縦軸に量を取った図。実線が二本あり、上の線は使うものの量、下の線は理解している量で、二本のあいだの色の付いた帯が差、つまり理解負債。左の「これまで」の区間でも、二本のあいだには差がある。縦の点線から右の「AI の時代」では、使うものの量の線が急に上がり、差が開く。これが矛の向き。同じ所から、理解の量の点線も急に上がっていて、これは AI で理解を助けたときの盾の向き。"><defs><marker id="cd-hoko-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><polygon points="40,175 240,135 380,35 380,160 240,170 40,195" fill="var(--coral)" fill-opacity="0.14"/><g fill="none" stroke="var(--mid)" stroke-width="1"><line x1="40" y1="230" x2="400" y2="230" marker-end="url(#cd-hoko-arrow)"/><line x1="40" y1="230" x2="40" y2="22" marker-end="url(#cd-hoko-arrow)"/></g><line x1="240" y1="30" x2="240" y2="230" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><polyline points="40,175 240,135 380,35" fill="none" stroke="var(--coral)" stroke-width="2.6"/><polyline points="40,195 240,170 380,160" fill="none" stroke="var(--navy)" stroke-width="2.6"/><polyline points="240,170 380,80" fill="none" stroke="var(--navy)" stroke-width="2.2" stroke-dasharray="6 4"/><g font-size="12" fill="var(--mid)"><text x="46" y="20">量</text><text x="398" y="248" text-anchor="end">時間</text><text x="140" y="248" text-anchor="middle">これまで</text><text x="300" y="248" text-anchor="middle">AI の時代</text></g><g font-size="12" fill="var(--ink)"><text x="140" y="176" text-anchor="middle">差（理解負債）</text><text x="296" y="64" fill="var(--coral)" text-anchor="end">矛</text><text x="356" y="124" fill="var(--navy)">盾</text></g><g font-size="12" fill="var(--ink)"><line x1="16" y1="272" x2="40" y2="272" stroke="var(--coral)" stroke-width="2.6"/><text x="48" y="276">使うものの量。急に上がる所が矛（AI で作る速さが上がる）</text><line x1="16" y1="292" x2="40" y2="292" stroke="var(--navy)" stroke-width="2.6"/><text x="48" y="296">理解している量</text><line x1="16" y1="312" x2="40" y2="312" stroke="var(--navy)" stroke-width="2.2" stroke-dasharray="6 4"/><text x="48" y="316">盾：AI で理解を助けたときの、理解している量</text></g></svg><figcaption>同じ AI が、差を広げる向き（矛）にも、差を埋める向き（盾）にも効く。線の形は、形を見せるための仮のもの</figcaption></figure>
+
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>AI は、差を広げる矛にも、差を埋める盾にもなります。速さはこれまでと別の次元でも、同じ能力が矛にも盾にもなる形は、過去と同じかもしれません（pjdhiro）。</p>
 
 ## 第一部の問いに、今どう答えられるのか
 
@@ -197,24 +199,6 @@
 負債と呼ばれるものには、先に受け取るものと、あとで引き受けるものがあります。理解負債なら、先に受け取るのは、十分に分からなくても使えるものです。あとで払うのは、その仕組みや根拠を確かめる時間です。
 
 借りた人と、あとで負担する人は違うこともあります。前の世代が便利に使ってきた仕組みを、次の世代が調べ直すときも、受け取る人と負担する人がずれています。
-
-<details class="acc" id="理解が追いつかない差は段階ごとにどう受け取られうるか"><summary>理解が追いつかない差は、段階ごとにどう受け取られうるか</summary>
-
-<a id="cd-gap-stages"></a>負債の語を、借金のたとえからいったん離して見直す前に、もう一つ確かめておきます。理解負債の芯は、使っているものを理解しきれていない、という差そのものです。その差は、受け取る人の段階によって、違って受け取られそうです（参考：[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)）。次の表は、クック＝グロイターが段階ごとに書いた、人との関わり方・おそれ・対処の記述から、その差に気づいたときにどう扱いそうかを推したものです。
-
-<!--WORD-TABLE:comprehension-debt-gap-->
-
-第十章の「負債」の表（[負債という語は、段階ごとに、どう受け取られうるのか（返せないことの恥と罪も）](#cd-stages)）が、負債という語を聞いたときにどちらの面が先に見えるかを推すのに対し、この表は、差そのものを隠すか、預けるか、打ち消すか、追い越そうとするか、という扱い方の違いを推します。
-
-扱い方が違えば、同じ差でも、表に出る時と、返され方が違ってくるのかもしれません。この読みも Claude の推測です。
-
-<details><summary>出典</summary>
-
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)「Nine Levels of Increasing Embrace in Ego Development」（本文で確認。表は pp.26, 33–34, 40, 50, 59, 68, 73。頁は論文の刷りの頁）。日本語は Claude の訳
-
-</details>
-
-</details>
 
 ### いつか返す面は、どう語られてきたのか
 
@@ -246,13 +230,13 @@
 
 <a id="cd-plus"></a>同じカニンガムの報告には、もう一つの面も書かれていました。すぐに書き直して返すなら、少しの負債は開発を速める、とカニンガムは書いています。早く返すことを条件に、負債を負うと、先へ進む速さが手に入ります。返す面と進む面は、別々の負債でなく、同じ一つの負債の両面と読めます。
 
-## 会計と金融では、負債はどう見えるのか
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>負債には、いつか返す面と、先へ進むための面があります。二つは、同じ一つの負債の両面です。</p>
+
+## 理解負債は、誰から借りているのか
 
 <!--OPEN-->
 
 <a id="cd-finance"></a>では、負債を負った側は、正確には何を手にしているのでしょうか。会計と金融（ファイナンス）の見方を並べると、負債は、うまくいけば得が上へ伸び、駄目なら損に下限（床）がある約束として見えます。その図と読み方、貸す人と借りる人が同じ場合は、概念ページ「[負債とは](debt.html#db-two-eyes)」にあります。ここでは、その形を理解負債に当てて、享受したメリットとリスクを誰が負担するのかを見ます。
-
-### 誰から借りているのか
 
 <a id="cd-put"></a>床のおかげで借りた側が払わずに済む分は、貸した側が受けています。そう見ると、負債で何が手に入るかは、誰から借りているかでも変わります。
 
@@ -276,6 +260,8 @@ pjdhiro は、理解しないまま出したソフトウェアのセキュリテ
 出典：[Merton (1974)](https://doi.org/10.1111/j.1540-6261.1974.tb03058.x)「On the Pricing of Corporate Debt: The Risk Structure of Interest Rates」*The Journal of Finance* 29(2), pp.449–470（出版社の版の PDF の [Wayback の記録](https://web.archive.org/web/20230818151015/https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.1974.tb03058.x)〔2023-08-18〕で本文を確認。払うか会社を渡すかの段は pp.452–453（「the firm promises to pay a total of B dollars to the bondholders on the specified calendar date T」「in the event this payment is not met, the bondholders immediately take over the company」））。図と、ほかの引いた所は、[負債とは](debt.html#db-two-eyes)の出典にあります。日本語は Claude の訳
 
 </details>
+
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>理解負債で、駄目なときの損を受ける人は、誰から借りたかで変わります。理解する時間を借りれば自分たち、信用を借りれば頼ってくれた人たちです。</p>
 
 ## ほかの負債も、同じ形なのか
 
@@ -367,9 +353,11 @@ pjdhiro は、パーソナリティ障害の治療法やカウンセリングの
 
 <details><summary>出典</summary>
 
-出典：Cunningham (1992)「[The WyCash Portfolio Management System](http://c2.com/doc/oopsla92.html)」OOPSLA '92 Experience Report（著者のサイトの全文で確認。「Shipping first time code is like going into debt. A little debt speeds development so long as it is paid back promptly with a rewrite.」「Every minute spent on not-quite-right code counts as interest on that debt.」「Entire engineering organizations can be brought to a stand-still under the debt load of an unconsolidated implementation」「Although immature code may work fine and be completely acceptable to the customer, excess quantities will make a program unmasterable, leading to extreme specialization of programmers」。DOI は [10.1145/157709.157715](https://doi.org/10.1145/157709.157715)）／Horowitz (2012)「[Management Debt](https://a16z.com/management-debt/)」a16z、2012-01-19（著者の会社のサイトの本文で確認。「Like technical debt, management debt is incurred when you make an expedient, short-term management decision with an expensive, long-term consequence.」。破産は「you will eventually go management bankrupt」、見えない税は、評価と意見を返す仕組みを作らない例の「the larger payment will be a silent tax」、時とともに悪くなることとまとめての支払いは、一つの職に二人を置く例の「they tend to get worse over time」「make a lump sum payment by making the hard decision and putting one in the box」。語を作ったのは Joanne Bradford と末尾に書く）／Blank (2015)「[Organizational Debt is like Technical debt – but worse](https://steveblank.com/2015/05/19/organizational-debt-is-like-technical-debt-but-worse/)」著者のブログ、2015-05-19（本文で確認。「Organizational debt is all the people/culture compromises made to "just get it done" in the early stages of a startup.」。伸びている会社を混乱に変えうるは「organizational debt can turn a growing company into a chaotic nightmare」、思うより早く来るは「organizational debt was going to hit faster than they could imagine」、作り直すは「refactor」）／Freud『A General Introduction to Psychoanalysis』（Boni and Liveright, 1920。G. Stanley Hall の序を付けた英訳。米国でパブリックドメイン。Internet Archive の [1920 年版の写し](https://archive.org/details/generalintroduct00freuiala)で確認）。第 22 講「Theories of Development and Regression—Etiology」pp.294–296。二つの危うさは p.294 の「this development involves two dangers, inhibition and regression」。早い段階に止まって残ることは、移っていく民のたとえの「small groups or associations of these wandering peoples would stop on the way, and, while the majority passes on, they would settle down at these way-stations」、困難の前で戻ることと、途中に残したものが多いほど効くことは「The stronger the fixations in the process of development prove to be, the more readily will the function evade external difficulties by a regression back to those fixations」「The more they have left on the way, however, the greater is their chance of defeat」／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典／[Storey (2026)](https://doi.org/10.48550/arXiv.2603.22106) の本文と、著者のブログの記事「[How Generative and Agentic AI Shift Concern from Technical Debt to Cognitive Debt](https://margaretstorey.com/blog/2026/02/09/cognitive-debt/)」（2026-02-09）の図「Technical debt lives in the code; cognitive debt lives in developers' minds」／Henderson (1970)「[The Product Portfolio](https://www.bcg.com/publications/1970/strategy-the-product-portfolio)」BCG Perspectives（BCG のサイトの本文を、Wayback の記録〔2026-12-02〕で確認。「To be successful, a company should have a portfolio of products with different growth rates and different market shares」「High growth products require cash inputs to grow. Low growth products should generate excess cash. Both kinds are needed simultaneously.」）／Ahmad (2026)「[Comprehension Debt in GenAI-Assisted Software Engineering Projects](https://arxiv.org/abs/2604.13277)」arXiv:2604.13277（著者が置いた版の本文で確認。§2 の「CD differs from TD in three key ways: (1) TD resides in artifacts; CD resides in cognition; (2) TD can be inspected; CD remains invisible until cognitive demand exceeds understanding; (3) TD accrues through design shortcuts; CD accrues when understanding lags behind code growth.」）／[Osmani (2026)](https://addyosmani.com/blog/comprehension-debt/) の本文（技術的負債は摩擦として表に出る、理解負債は偽りの安心を生む、という段）／クリステンセンの説明は、生産装置の変化の章が出典に挙げた Christensen「[Disruptive Innovation](https://ixdf.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/disruptive-innovation)」（*The Encyclopedia of Human-Computer Interaction* 第 2 版の第 17 章。改善の速さが使いこなせる速さを追い越すのは 17.2 の「this pace of technological progress almost always outstrips the ability of customers … to use it」、資源配分の仕組みと非対称な動機は 17.2、下の市場を手放して喜ぶのは 17.2.1 の「the integrated mills were happy to be rid of」、いちばん大事な顧客は 17.5 の「satisfying their most important customers and investing where profits are most attractive」。表に出る時は 17.2 の「the previously not-good-enough technology eventually improves enough to intersect with the needs of more demanding customers. When that happens, the disruptors are on a path that will ultimately crush the incumbents」、倒されるは 17.5 の「Historically, these forces almost always have toppled the industry leaders when an attacker has harnessed them」、自立した事業は 17.2.4 の「established firms that hope to capture the growth created by disruption need to do so from within an autonomous business」）／Merton (1974) の書誌と引いた文は、章「[会計と金融では、負債はどう見えるのか](#cd-finance)」の出典にあります（払えなければ債権者がすぐに会社を引き取る、は p.453）／Wilber (1984) の第一部・第二部の書誌は、畳み「[以前のやり方が残ること](#理解しないまま超えると何が残るのか)」の出典にあります（第一部は本文で確認。p.84 の、前の段の自己は固着が無ければ手放され、前の段の構造は梯子の段として残り組み込まれなければならない、p.85 の「Morbid preservation, in other words, is nothing but fixation」「Morbid negation … is simply repression」、p.94 の「If at any fulcrum there is morbid preservation (fixation) or morbid negation (splitting, dissociation, repression), a characteristic pathology emerges」。第二部は本文で確認。p.139 の、覆いを取る手法は気づきの外に置かれた面を気づきへ戻し、中心の自己に組み込み直す、p.153 の、止まっていた部分を解き放って発達の歩みへ戻す）／[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。p.2 の「Each later stage includes and transcends the previous ones. That is, the earlier perspectives remain part of our current experience and knowledge」、p.5 の「a place people employ or fall back to under stress」、p.7 の「temporary or permanent regression due to life circumstances, environment, stress and disease」。頁は論文の刷りの頁）／Maslow (1956) "Defense and growth", *Merrill-Palmer Quarterly* 3(1):36–47（本文で確認。パブリックドメイン。[Internet Archive が走査した誌面](https://archive.org/details/sim_merrill-palmer-quarterly_fall-1956_3_1)。p.37 の「the fixative and regressive power of ungratified deficiency-needs」と、安全にしがみつく力と前へ進ませる力の二組、p.40 の「Safety needs are prepotent over growth needs」、p.44 の「the person who is "stuck" in fixation, in rigid defenses, in safety measures which cut off the possibilities of growth. Neurosis is self-perpetuating」、p.45 の「Only if frustration, failure, disapproval, ridicule come at the next step does he fixate or regress」）／Rogers, C. R. (1946)「Significant Aspects of Client-Centered Therapy」*American Psychologist* 1, pp.415–422（ヨーク大学の [Classics in the History of Psychology](https://psychclassics.yorku.ca/Rogers/therapy.htm) の写しで確認。「The Predictable Process of Client-Centered Therapy」の節の「will come to be aware of aspects of his attitudes which he has previously denied」「the acceptance of hitherto denied elements of the self, and a reformulating of the self-concept」）
+出典：Cunningham (1992)「[The WyCash Portfolio Management System](http://c2.com/doc/oopsla92.html)」OOPSLA '92 Experience Report（著者のサイトの全文で確認。「Shipping first time code is like going into debt. A little debt speeds development so long as it is paid back promptly with a rewrite.」「Every minute spent on not-quite-right code counts as interest on that debt.」「Entire engineering organizations can be brought to a stand-still under the debt load of an unconsolidated implementation」「Although immature code may work fine and be completely acceptable to the customer, excess quantities will make a program unmasterable, leading to extreme specialization of programmers」。DOI は [10.1145/157709.157715](https://doi.org/10.1145/157709.157715)）／Horowitz (2012)「[Management Debt](https://a16z.com/management-debt/)」a16z、2012-01-19（著者の会社のサイトの本文で確認。「Like technical debt, management debt is incurred when you make an expedient, short-term management decision with an expensive, long-term consequence.」。破産は「you will eventually go management bankrupt」、見えない税は、評価と意見を返す仕組みを作らない例の「the larger payment will be a silent tax」、時とともに悪くなることとまとめての支払いは、一つの職に二人を置く例の「they tend to get worse over time」「make a lump sum payment by making the hard decision and putting one in the box」。語を作ったのは Joanne Bradford と末尾に書く）／Blank (2015)「[Organizational Debt is like Technical debt – but worse](https://steveblank.com/2015/05/19/organizational-debt-is-like-technical-debt-but-worse/)」著者のブログ、2015-05-19（本文で確認。「Organizational debt is all the people/culture compromises made to "just get it done" in the early stages of a startup.」。伸びている会社を混乱に変えうるは「organizational debt can turn a growing company into a chaotic nightmare」、思うより早く来るは「organizational debt was going to hit faster than they could imagine」、作り直すは「refactor」）／Freud『A General Introduction to Psychoanalysis』（Boni and Liveright, 1920。G. Stanley Hall の序を付けた英訳。米国でパブリックドメイン。Internet Archive の [1920 年版の写し](https://archive.org/details/generalintroduct00freuiala)で確認）。第 22 講「Theories of Development and Regression—Etiology」pp.294–296。二つの危うさは p.294 の「this development involves two dangers, inhibition and regression」。早い段階に止まって残ることは、移っていく民のたとえの「small groups or associations of these wandering peoples would stop on the way, and, while the majority passes on, they would settle down at these way-stations」、困難の前で戻ることと、途中に残したものが多いほど効くことは「The stronger the fixations in the process of development prove to be, the more readily will the function evade external difficulties by a regression back to those fixations」「The more they have left on the way, however, the greater is their chance of defeat」／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典／[Storey (2026)](https://doi.org/10.48550/arXiv.2603.22106) の本文と、著者のブログの記事「[How Generative and Agentic AI Shift Concern from Technical Debt to Cognitive Debt](https://margaretstorey.com/blog/2026/02/09/cognitive-debt/)」（2026-02-09）の図「Technical debt lives in the code; cognitive debt lives in developers' minds」／Henderson (1970)「[The Product Portfolio](https://www.bcg.com/publications/1970/strategy-the-product-portfolio)」BCG Perspectives（BCG のサイトの本文を、Wayback の記録〔2026-12-02〕で確認。「To be successful, a company should have a portfolio of products with different growth rates and different market shares」「High growth products require cash inputs to grow. Low growth products should generate excess cash. Both kinds are needed simultaneously.」）／Ahmad (2026)「[Comprehension Debt in GenAI-Assisted Software Engineering Projects](https://arxiv.org/abs/2604.13277)」arXiv:2604.13277（著者が置いた版の本文で確認。§2 の「CD differs from TD in three key ways: (1) TD resides in artifacts; CD resides in cognition; (2) TD can be inspected; CD remains invisible until cognitive demand exceeds understanding; (3) TD accrues through design shortcuts; CD accrues when understanding lags behind code growth.」）／[Osmani (2026)](https://addyosmani.com/blog/comprehension-debt/) の本文（技術的負債は摩擦として表に出る、理解負債は偽りの安心を生む、という段）／クリステンセンの説明は、生産装置の変化の章が出典に挙げた Christensen「[Disruptive Innovation](https://ixdf.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/disruptive-innovation)」（*The Encyclopedia of Human-Computer Interaction* 第 2 版の第 17 章。改善の速さが使いこなせる速さを追い越すのは 17.2 の「this pace of technological progress almost always outstrips the ability of customers … to use it」、資源配分の仕組みと非対称な動機は 17.2、下の市場を手放して喜ぶのは 17.2.1 の「the integrated mills were happy to be rid of」、いちばん大事な顧客は 17.5 の「satisfying their most important customers and investing where profits are most attractive」。表に出る時は 17.2 の「the previously not-good-enough technology eventually improves enough to intersect with the needs of more demanding customers. When that happens, the disruptors are on a path that will ultimately crush the incumbents」、倒されるは 17.5 の「Historically, these forces almost always have toppled the industry leaders when an attacker has harnessed them」、自立した事業は 17.2.4 の「established firms that hope to capture the growth created by disruption need to do so from within an autonomous business」）／Merton (1974) の書誌と引いた文は、章「[理解負債は、誰から借りているのか](#cd-finance)」の出典にあります（払えなければ債権者がすぐに会社を引き取る、は p.453）／Wilber (1984) の第一部・第二部の書誌は、畳み「[以前のやり方が残ること](#理解しないまま超えると何が残るのか)」の出典にあります（第一部は本文で確認。p.84 の、前の段の自己は固着が無ければ手放され、前の段の構造は梯子の段として残り組み込まれなければならない、p.85 の「Morbid preservation, in other words, is nothing but fixation」「Morbid negation … is simply repression」、p.94 の「If at any fulcrum there is morbid preservation (fixation) or morbid negation (splitting, dissociation, repression), a characteristic pathology emerges」。第二部は本文で確認。p.139 の、覆いを取る手法は気づきの外に置かれた面を気づきへ戻し、中心の自己に組み込み直す、p.153 の、止まっていた部分を解き放って発達の歩みへ戻す）／[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。p.2 の「Each later stage includes and transcends the previous ones. That is, the earlier perspectives remain part of our current experience and knowledge」、p.5 の「a place people employ or fall back to under stress」、p.7 の「temporary or permanent regression due to life circumstances, environment, stress and disease」。頁は論文の刷りの頁）／Maslow (1956) "Defense and growth", *Merrill-Palmer Quarterly* 3(1):36–47（本文で確認。パブリックドメイン。[Internet Archive が走査した誌面](https://archive.org/details/sim_merrill-palmer-quarterly_fall-1956_3_1)。p.37 の「the fixative and regressive power of ungratified deficiency-needs」と、安全にしがみつく力と前へ進ませる力の二組、p.40 の「Safety needs are prepotent over growth needs」、p.44 の「the person who is "stuck" in fixation, in rigid defenses, in safety measures which cut off the possibilities of growth. Neurosis is self-perpetuating」、p.45 の「Only if frustration, failure, disapproval, ridicule come at the next step does he fixate or regress」）／Rogers, C. R. (1946)「Significant Aspects of Client-Centered Therapy」*American Psychologist* 1, pp.415–422（ヨーク大学の [Classics in the History of Psychology](https://psychclassics.yorku.ca/Rogers/therapy.htm) の写しで確認。「The Predictable Process of Client-Centered Therapy」の節の「will come to be aware of aspects of his attitudes which he has previously denied」「the acceptance of hitherto denied elements of the self, and a reformulating of the self-concept」）
 
 </details>
+
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>技術・経営・心・理解負債には、先へ進むときに後に回した差が積もり、圧のかかる場面で表に出る、という同じ形が見えます。どこで借り、どこで返すかを全体で見る視点は欠けている、と pjdhiro は見ています。</p>
 
 ## 人は、なぜ負債を負うのか
 
@@ -422,38 +410,9 @@ Love駆動開発は、人は何かが足りないと感じると動き、その�
 
 </details>
 
-<details class="acc" id="負債という語は段階ごとにどう受け取られうるか"><summary>負債という語は、段階ごとに、どう受け取られうるのか（返せないことの恥と罪も）</summary>
+<a id="cd-stages"></a><a id="cd-shame"></a>欲と恐れは、負う人の段階によっても違って現れそうです。同じ負債の語が、ある人には返す借金に、ある人には進むための梃子に聞こえます。負債という語が段階ごとにどう受け取られうるか、返せないことが恥や罪の感じとして来ることもあるか、は概念ページ「[負債とは](debt.html#db-stages)」に置いています。表は小窓でも開けます（<!--WORD-PEEK:comprehension-debt-->）。
 
-<a id="cd-stages"></a>欲と恐れは、負う人の段階によっても違って現れそうです。同じ負債の語が、ある人には返す借金に、ある人には進むための梃子に聞こえます。なぜこの語は、これほど響くのでしょうか。pjdhiro は、負債という語は、受け止める側に良くも悪くも響きすぎる、キャッチーで的確すぎるほどで、誰も無視できない力を持つ言葉だ、と見ています。
-
-同じ言葉が、受け取る人の発達の段階によって違って受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（参考：[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)）。ここでは、その仮説を負債の語に当ててみます。次の表は、段階ごとに、推測の根拠にした原典の記述（主な不安・おそれ）と、そこから推した、負債の語のどちらの面が先に見えそうかを、一行に一対で並べたものです。段階の上下は、優劣ではありません（参考：<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>段階は、上下の優劣ではない</a>）。
-
-<!--WORD-TABLE:comprehension-debt-->
-
-表の推測を並べると、負債の語は、どの段階でも、そのとき失いたくないものに触れているように見えます。見捨てられること、確かさを失うこと、統制を失うこと、可能性を果たせないこと。どの段階の人にとっても、負債は、自分のおそれのどこかに届く語なのかもしれません。この語がこれほど響くのは、そのためではないか、と読んでみます。この読みは Claude の推測です。
-
-この表は、負債という語を聞いたときに、どちらの面が先に見えるかの推測です。使っているものを理解しきれていない差そのものに気づいたとき、それをどう扱いそうかは、第二部の頭の畳み「[理解が追いつかない差は、段階ごとにどう受け取られうるか](#cd-gap-stages)」の表に分けて置いています。
-
-#### 返せないことは、段階ごとに、どんな痛みとして受け取られるのか
-
-<a id="cd-shame"></a>返せないことは、利息や取り立てだけでなく、恥や罪の感じとしても受け取られることがあります。その結びつきは、語の中にも残っています。ドイツ語の Schuld は、負債と罪（責め）の両方を言う語です。章「[AI は、何世代も積もった知識の負債を清算するのか](#cd-settle)」で引いたニーチェは、1887 年の『道徳の系譜』の第二論文で、道徳の大事な概念である Schuld（罪）は、Schulden（負債）というごく物質的な概念から出てきた、と書きました（§4）。続けて、古い取り決めの中では、返せない債務者を、債権者が自分より下のものとして見下し、痛めつけてよいとされた、とも書いています（§5）。返せないことは、見下される側に置かれることでもあった、という見方です。
-
-その痛みが恥として来るか、罪として来るかも、段階で違うのかもしれません。クック＝グロイターは、恥と罪についても、段階ごとに書いています。
-
-| 段階 | クック＝グロイターの記述 | 負債に当てると（このページの読み） |
-|---|---|---|
-| 順応 | 決まりを破ったときや、自分の行いが望まない結果を招いたときに、恥がよくある反応になる（p.32）。「〜すべき」を果たせないときの恥と気まずさは、押しつぶすほどにもなりうる（p.34） | 返せないことが、仲間の前の恥として来る |
-| 達成者 | 意図しない、避けられない結果にさえ罪を感じることがある（p.48）。目標や理想を果たせなかったことへの罪の形で、抑うつに陥る（p.50） | 返せないことが、自分の目標に対する罪として来る |
-
-Schuld の一語が負債と罪を一緒に言うことも、その受け取られ方の一つが、語の中に残った形に見えます。この重ね方は、このページの読みです。
-
-<details><summary>出典</summary>
-
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)「Nine Levels of Increasing Embrace in Ego Development」（本文で確認。表は pp.27, 34, 40, 50, 58, 72, 73, 85。恥と罪の段は p.32「Shame is a common response to transgressions and for undesired consequences of one's actions」、p.34「The sense of "shoulds" and "oughts" and sense of shame and embarrassment if those shoulds are not fulfilled can be crushing」、p.48「They now may feel guilt for consequences of actions even when these were unintentional or unavoidable」、p.50「Conscientious persons most often suffer depression in the form of guilt for not having fulfilled their goals and ideals」。頁は論文の刷りの頁）。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。原文は、読み物「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」の段階の章の畳み「原文」にあります／Nietzsche『Zur Genealogie der Moral. Eine Streitschrift』第 2 版（Leipzig: C. G. Naumann, 1892。初版は 1887）の第二論文（[Internet Archive の写し](https://archive.org/details/zurgenealogieder00niet)〔ノースカロライナ大学図書館の本〕で本文を確認）。§4 の「jener moralische Hauptbegriff „Schuld" seine Herkunft aus dem sehr materiellen Begriff „Schulden" genommen hat」、§5 の「ein Wesen als ein „Untersich" verachten und misshandeln zu dürfen」。英訳は Samuel 訳『The Genealogy of Morals』（T. N. Foulis, 1913。[Project Gutenberg #52319](https://www.gutenberg.org/ebooks/52319)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/3/1/52319/52319-0.txt) の写しで確認）で、訳者の注に「"schuld" means both debt and guilt」。日本語は Claude の訳
-
-</details>
-
-</details>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>人は、先へ進みたいから負債を負い、負ったから恐れます。欲と恐れは、同じ負債の両面です（pjdhiro）。</p>
 
 <!--PART:第三部|AI で清算されるのか-->
 
@@ -496,7 +455,7 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 | 向き | 何をするか | このページの材料 | 土台 |
 |---|---|---|---|
 | 返して終える | 貸し借りを差し引いて、決まりをつける | 書き直して返す（カニンガム）。組織を作り直して返す（ブランク）。理解が要る部分だけを AI に説明させて作り直す（オスマニが紹介した Claude Code のチームのやり方。章「[いま開いている差を、どう扱えるのか](#cd-coping)」） | 今のまま残る |
-| 畳んで引き取らせる | 続けられなくなったものを畳み、残りを引き取らせる | 払えなければ、債権者がすぐに会社を引き取る（マートン。章「[会計と金融では、負債はどう見えるのか](#cd-finance)」） | 今のまま残る |
+| 畳んで引き取らせる | 続けられなくなったものを畳み、残りを引き取らせる | 払えなければ、債権者がすぐに会社を引き取る（マートン。章「[理解負債は、誰から借りているのか](#cd-finance)」） | 今のまま残る |
 | 土台ごと替わる | 負債が乗っていた土台そのものが替わり、返す相手も、返す仕方も、今のままでは残らない | 神への信が退くと、その信の上に建っていた道徳も崩れる。負い目から解かれることも、負い目が内へ閉じて返せなくなることもある（ニーチェ。下の節「[常識が壊れることもあるのか](#常識が壊れることもあるのか)」） | 替わる |
 
 </div>
@@ -579,7 +538,7 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 
 <details><summary>出典</summary>
 
-出典：Nietzsche『Zur Genealogie der Moral』第 2 版（1892）の第二論文 §20（書誌は、畳み「[負債という語は、段階ごとに、どう受け取られうるのか（返せないことの恥と罪も）](#負債という語は段階ごとにどう受け取られうるか)」の出典。Internet Archive の写しの pp.85–86 で本文を確認。「Das Schuldgefühl gegen die Gottheit hat mehrere Jahrtausende nicht aufgehört zu wachsen, und zwar immer fort im gleichen Verhältnisse, wie der Gottesbegriff und das Gottesgefühl auf Erden gewachsen und in die Höhe getragen worden ist」「Die Heraufkunft des christlichen Gottes, als des Maximal-Gottes, der bisher erreicht worden ist, hat deshalb auch das Maximum des Schuldgefühls auf Erden zur Erscheinung gebracht」「dass der vollkommne und endgültige Sieg des Atheismus, die Menschheit von diesem ganzen Gefühl, Schulden gegen ihren Anfang, ihre causa prima zu haben, lösen dürfte. Atheismus und eine Art zweiter Unschuld gehören zu einander」。Samuel の英訳は、同じ所の Jahrtausende を「several centuries」と訳している）。§19 は Samuel の英訳で本文を確認（「each living generation recognises a legal obligation towards the earlier generation, and particularly towards the earliest, which founded the family」「it is only thanks to sacrifices and efforts of their ancestors, that the race persists at all--and that this has to be paid back to them by sacrifices and services」「the ancestor becomes at last necessarily transfigured into a god」）。§21 は同じ写しの pp.86–87 で本文を確認（「Der Thatbestand weicht davon in einer furchtbaren Weise ab」「bis endlich mit der Unlösbarkeit der Schuld auch die Unlösbarkeit der Busse」。Samuel の英訳〔[Project Gutenberg #52319](https://www.gutenberg.org/ebooks/52319)〕では「The actual facts differ terribly from this theory」「the very hope of an eventual redemption has to put itself once for all into the prison of pessimism」「the thought of its inexpiability」）／Nietzsche『The Joyful Wisdom』（Thomas Common 訳、Oscar Levy 編の英訳全集第 10 巻、1910。[Project Gutenberg #52881](https://www.gutenberg.org/ebooks/52881)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/8/8/52881/52881-0.txt) の写しで確認）の §343（第 5 書の頭。「The most important of more recent events—that "God is dead," that the belief in the Christian God has become unworthy of belief」「far too great, too remote, too much beyond most people's power of apprehension, for one to suppose that so much as the report of it could have reached them」「what must all collapse now that this belief had been undermined,—because so much was built upon it, so much rested on it, and had become one with it: for example, our entire European morality」）。神は死んだ、の語は §125 の狂人の段にも出る（「God is dead! God remains dead! And we have killed him!」）。§343 の後半も同じ写しで確認（「we philosophers and "free spirits" feel ourselves irradiated as by a new dawn」「perhaps never before did such an "open sea" exist」）。ドイツ語の原文は、第 5 書の入った新版『Die fröhliche Wissenschaft』（Leipzig: E. W. Fritzsch。年は Internet Archive の書誌で 1887。[Internet Archive の写し](https://archive.org/details/bub_gb_LNEuAAAAYAAJ)の OCR で読んだ）で照合した。§343 は pp.259–260（「was Alles, nachdem dieser Glaube untergraben ist, nunmehr einfallen muss, weil es auf ihm gebaut, an ihn gelehnt, in ihn hineingewachsen war: zum Beispiel unsre ganze europäische Moral」「vielleicht gab es noch niemals ein so „offnes Meer"」）、§125 は pp.153–154（「Gott ist todt! Gott bleibt todt! Und wir haben ihn getödtet!」）。英訳の「had become one with it」の原語は hineingewachsen〔中へ育ち込んでいた〕。カニンガム・ブランク・マートン・オスマニの書誌は、それぞれの章の出典。／新渡戸稲造『Bushido, the Soul of Japan』Author's Edition, Revised and Enlarged, 13th Edition, 1908（序は 1899 年。[Project Gutenberg の写し](https://www.gutenberg.org/ebooks/12096)で本文を確認。XVII「The Future of Bushido」の「whose days seem to be already numbered」「With us, the edict formally abolishing Feudalism in 1870 was the signal to toll the knell of Bushido.」「The edict, issued two years later, prohibiting the wearing of swords, rang out the old, … it rang in the new age of “sophisters, economists, and calculators.”」「The profit and loss philosophy of Utilitarians and Materialists finds favor among logic-choppers with half a soul.」）／バークの句は、Burke『Reflections on the Revolution in France』1790 の「That of sophisters, economists, and calculators has succeeded; and the glory of Europe is extinguished forever.」（『The Works of the Right Honourable Edmund Burke』Vol. 3 の [Project Gutenberg の写し](https://www.gutenberg.org/ebooks/15679)で本文を確認）。日本語は Claude の訳
+出典：Nietzsche『Zur Genealogie der Moral』第 2 版（1892）の第二論文 §20（Nietzsche『Zur Genealogie der Moral. Eine Streitschrift』第 2 版（Leipzig: C. G. Naumann, 1892。初版は 1887）の第二論文（[Internet Archive の写し](https://archive.org/details/zurgenealogieder00niet)〔ノースカロライナ大学図書館の本〕で本文を確認）。§4 の「jener moralische Hauptbegriff „Schuld" seine Herkunft aus dem sehr materiellen Begriff „Schulden" genommen hat」、§5 の「ein Wesen als ein „Untersich" verachten und misshandeln zu dürfen」。英訳は Samuel 訳『The Genealogy of Morals』（T. N. Foulis, 1913。[Project Gutenberg #52319](https://www.gutenberg.org/ebooks/52319)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/3/1/52319/52319-0.txt) の写しで確認）で、訳者の注に「"schuld" means both debt and guilt」。Internet Archive の写しの pp.85–86 で本文を確認。「Das Schuldgefühl gegen die Gottheit hat mehrere Jahrtausende nicht aufgehört zu wachsen, und zwar immer fort im gleichen Verhältnisse, wie der Gottesbegriff und das Gottesgefühl auf Erden gewachsen und in die Höhe getragen worden ist」「Die Heraufkunft des christlichen Gottes, als des Maximal-Gottes, der bisher erreicht worden ist, hat deshalb auch das Maximum des Schuldgefühls auf Erden zur Erscheinung gebracht」「dass der vollkommne und endgültige Sieg des Atheismus, die Menschheit von diesem ganzen Gefühl, Schulden gegen ihren Anfang, ihre causa prima zu haben, lösen dürfte. Atheismus und eine Art zweiter Unschuld gehören zu einander」。Samuel の英訳は、同じ所の Jahrtausende を「several centuries」と訳している）。§19 は Samuel の英訳で本文を確認（「each living generation recognises a legal obligation towards the earlier generation, and particularly towards the earliest, which founded the family」「it is only thanks to sacrifices and efforts of their ancestors, that the race persists at all--and that this has to be paid back to them by sacrifices and services」「the ancestor becomes at last necessarily transfigured into a god」）。§21 は同じ写しの pp.86–87 で本文を確認（「Der Thatbestand weicht davon in einer furchtbaren Weise ab」「bis endlich mit der Unlösbarkeit der Schuld auch die Unlösbarkeit der Busse」。Samuel の英訳〔[Project Gutenberg #52319](https://www.gutenberg.org/ebooks/52319)〕では「The actual facts differ terribly from this theory」「the very hope of an eventual redemption has to put itself once for all into the prison of pessimism」「the thought of its inexpiability」）／Nietzsche『The Joyful Wisdom』（Thomas Common 訳、Oscar Levy 編の英訳全集第 10 巻、1910。[Project Gutenberg #52881](https://www.gutenberg.org/ebooks/52881)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/8/8/52881/52881-0.txt) の写しで確認）の §343（第 5 書の頭。「The most important of more recent events—that "God is dead," that the belief in the Christian God has become unworthy of belief」「far too great, too remote, too much beyond most people's power of apprehension, for one to suppose that so much as the report of it could have reached them」「what must all collapse now that this belief had been undermined,—because so much was built upon it, so much rested on it, and had become one with it: for example, our entire European morality」）。神は死んだ、の語は §125 の狂人の段にも出る（「God is dead! God remains dead! And we have killed him!」）。§343 の後半も同じ写しで確認（「we philosophers and "free spirits" feel ourselves irradiated as by a new dawn」「perhaps never before did such an "open sea" exist」）。ドイツ語の原文は、第 5 書の入った新版『Die fröhliche Wissenschaft』（Leipzig: E. W. Fritzsch。年は Internet Archive の書誌で 1887。[Internet Archive の写し](https://archive.org/details/bub_gb_LNEuAAAAYAAJ)の OCR で読んだ）で照合した。§343 は pp.259–260（「was Alles, nachdem dieser Glaube untergraben ist, nunmehr einfallen muss, weil es auf ihm gebaut, an ihn gelehnt, in ihn hineingewachsen war: zum Beispiel unsre ganze europäische Moral」「vielleicht gab es noch niemals ein so „offnes Meer"」）、§125 は pp.153–154（「Gott ist todt! Gott bleibt todt! Und wir haben ihn getödtet!」）。英訳の「had become one with it」の原語は hineingewachsen〔中へ育ち込んでいた〕。カニンガム・ブランク・マートン・オスマニの書誌は、それぞれの章の出典。／新渡戸稲造『Bushido, the Soul of Japan』Author's Edition, Revised and Enlarged, 13th Edition, 1908（序は 1899 年。[Project Gutenberg の写し](https://www.gutenberg.org/ebooks/12096)で本文を確認。XVII「The Future of Bushido」の「whose days seem to be already numbered」「With us, the edict formally abolishing Feudalism in 1870 was the signal to toll the knell of Bushido.」「The edict, issued two years later, prohibiting the wearing of swords, rang out the old, … it rang in the new age of “sophisters, economists, and calculators.”」「The profit and loss philosophy of Utilitarians and Materialists finds favor among logic-choppers with half a soul.」）／バークの句は、Burke『Reflections on the Revolution in France』1790 の「That of sophisters, economists, and calculators has succeeded; and the glory of Europe is extinguished forever.」（『The Works of the Right Honourable Edmund Burke』Vol. 3 の [Project Gutenberg の写し](https://www.gutenberg.org/ebooks/15679)で本文を確認）。日本語は Claude の訳
 
 </details>
 
@@ -603,6 +562,7 @@ AI は、古い記録を探し、今の説明と照らし合わせる手間を�
 
 一方で、同じ AI は、取り繕いを増やす側にも働きます。畳み「[AI の出力を確かめられるか](#ai-の出力を眺められるか)」で見た実験では、AI が誤った答えを返した試行の多くで、参加者がその誤りに従い、自信も高く出ていました（認知の降伏）。AI は、延びていた満期を呼び寄せる力にも、確かめないままの新しい借りを積ませる力にもなります。第一部で見た、矛と盾の形です。
 
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>清算には、返す・畳む・土台ごと替わる、の三つの形がありえます。このページの材料で言えるのは、AI が古い記録と今の説明を照らし合わせる助けになる所までです。常識の土台ごと替わるかもしれない、というのは pjdhiro の見方です。</p>
 
 ## いま開いている差を、どう扱えるのか
 
@@ -618,7 +578,7 @@ AI は、古い記録を探し、今の説明と照らし合わせる手間を�
 
 - 技術的負債：すぐに書き直して返すことを条件に、少し負うと、開発が速まる。返さないと、ずれたコードに使う時間が利息になる。場面は、最初のコードを出荷するとき（カニンガム 1992。章「[負債は、いつか返すものなのか](#cd-plus)」）
 - マネジメントの負債・組織の負債：一つの職に二人を置く例では、一人に決める難しい決定で、まとめて払う（ホロウィッツ 2012）。組織を作り直して返す（ブランク 2015）。どちらも、新しい会社が大きくなる場面の話（章「[ほかの負債も、同じ形なのか](#cd-three)」）
-- 会社の負債：決まった日に返せなければ、貸した側が会社を引き取って終わる。場面は、有限責任の会社が満期のある約束で借りるとき（マートン 1974。章「[会計と金融では、負債はどう見えるのか](#cd-finance)」）
+- 会社の負債：決まった日に返せなければ、貸した側が会社を引き取って終わる。場面は、有限責任の会社が満期のある約束で借りるとき（マートン 1974。章「[理解負債は、誰から借りているのか](#cd-finance)」）
 - 理解負債：手を入れる前に、理解する時間を払う（ゴーマン 2025）。理解が要る部分だけを AI に説明させて作り直す（オスマニ 2026 が紹介した、一つのチームのやり方）。場面は、どちらもコードを変えるとき。一方でナウア 1985 は、文書だけから理論を立て直すことは、厳密には不可能だと書いている（下の畳み「AI の説明は、理論を持つ人の代わりになるのか」）
 - 心の発達に残る負債：切り離した面に触れ直して組み込み直す（ウィルバー 1984）、締め出した自分を受け入れる（ロジャーズ 1946）、安全を足場に少しずつ進む（マズロー 1956）、人生の午後を、午前の計画で生きることはできない、と書く（ユング）。場面は、一人の人の心と人生（章「[心の成長には、どんな負債が残るのか](#cd-life)」）
 - 情報と知識の差：昔の議論に書かれた手がかりは、すぐ下の表に並べた（ソクラテス・エラスムス・サイモン）
@@ -795,11 +755,13 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 
 </details>
 
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>ページに出た対処は、どれも特定の負債と場面に向けて書かれたものです。いま開いている差の全体に効くかは、まだ分かりません。同じ AI が、差を広げる向きにも、埋める向きにも効きそうです。</p>
+
 <!--PART:第四部|一人の人生にも、同じ形の負債は残るのか-->
 
 <!--PARTLEAD-->
 
-<a id="cd-part4"></a>第三部までは、世界の知識の負債を、何が負債か、なぜ負うか、どう清算されるか、の三つの問いで見てきました。第四部は、同じ三つの問いを、一人の人生の中で問い直します。知識の負債は、使っているものと、それを理解している量との差でした。ここで見るのは、暮らしが求めるものと、育ってきた心との差です。知識の差が、受け取る人の段階で違って受け取られることは、章「負債は、いつか返すものなのか」の畳み（[理解が追いつかない差は、段階ごとにどう受け取られうるか](#cd-gap-stages)）で見ました。ここでは、心の段階そのものが移るときに、何が残るのかを見ます。
+<a id="cd-part4"></a>第三部までは、世界の知識の負債を、何が負債か、なぜ負うか、どう清算されるか、の三つの問いで見てきました。第四部は、同じ三つの問いを、一人の人生の中で問い直します。知識の負債は、使っているものと、それを理解している量との差でした。ここで見るのは、暮らしが求めるものと、育ってきた心との差です。知識の差が、受け取る人の段階で違って扱われうることは、概念ページ「[理解負債とは](comprehension-debt-term.html#cdt-gap-stages)」に表を置いています。ここでは、心の段階そのものが移るときに、何が残るのかを見ます。
 
 二つがどうつながるのかは、まだ確かめていない問いです。手がかりになりそうなのは、キーガンの分け方です。キーガンは、知識を足せば応えられる課題と、違う仕方で知ることを求める課題とを分けました。AI による清算がどちらに当たるのかは、まだ言えません（次の畳み）。
 
@@ -817,7 +779,7 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 
 人は、周りに合わせたやり方で暮らしを回しています。そのやり方を続けるために、周りの速さに合わせて分かったことにしたり、遅れを見せないために確かめずに使ったりすることがあります。そうして理解を後回しにするなら、理解負債は、心の負債の取り立てを先へ延ばすための利払いとして負われるのかもしれません。
 
-本当に利払いのような形なのかを、第七章から第九章で理解負債を負債として見た見方で、二つの負債に当ててみます。行に並べたのは、その章で使った見方です。欄に何を当てるかは、このページの読みです。利払いの行は、原典に当たったものではなく、このページの仮説です。
+本当に利払いのような形なのかを、第六章から第八章で理解負債を負債として見た見方で、二つの負債に当ててみます。行に並べたのは、その章で使った見方です。欄に何を当てるかは、このページの読みです。利払いの行は、原典に当たったものではなく、このページの仮説です。
 
 <div class="tablefit ks-stack">
 
@@ -826,11 +788,11 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 | 先に受け取るもの | 十分に分からなくても使えるもの。理解するより速く作ったコード（ゴーマン） | 周りに合わせたやり方で、早く居場所を得ること。社会への適応（pjdhiro の見方。キーガンは、多くの大人は周りの期待に書き込まれる心から始まる、と書く） |
 | あとで払うもの（元本） | 仕組みや根拠を確かめる時間。壊さずに変えるために、まず理解する余分な時間（ゴーマン） | 暮らしの求めが変わったときに、身につけたやり方を組み直す手間。もっと多く知るだけでなく、違う仕方で知ること（キーガン） |
 | 借りているあいだに積もるもの（利息） | 理解が、コードの伸びに遅れていく。生成の速さで加速する（アフマド・ゴーマン） | 満たされない欲求が引き留め、固い守りが自分で続いていく（マズロー） |
-| 取り立てを先へ延ばすために払うもの（利払い） | 心の負債の列の払い方は、理解を後回しにすることなので、ここで理解負債が新しく積もる。止まると不利になるので、次も止まれない（第十章） | 前のやり方を続けるために、周りの速さに合わせて分かったことにする。遅れを見せないために、確かめずに使う |
+| 取り立てを先へ延ばすために払うもの（利払い） | 心の負債の列の払い方は、理解を後回しにすることなので、ここで理解負債が新しく積もる。止まると不利になるので、次も止まれない（第九章） | 前のやり方を続けるために、周りの速さに合わせて分かったことにする。遅れを見せないために、確かめずに使う |
 | 誰が負担するか | 時間を借りれば自分たち、信用を借りれば頼ってくれた人たち（pjdhiro） | 身近な人たちと、のちの本人 |
-| いつ表に出るか（満期） | コードを変える時（ゴーマン）。AI で確かめる手間が下がると、多くの人に一度に来るのかもしれない（第十一章） | ストレスの下で、前の段階を使うか、そこへ戻るとき（クック＝グロイター） |
+| いつ表に出るか（満期） | コードを変える時（ゴーマン）。AI で確かめる手間が下がると、多くの人に一度に来るのかもしれない（第十章） | ストレスの下で、前の段階を使うか、そこへ戻るとき（クック＝グロイター） |
 | 返せないと、どうなるか（取り立て） | 理論を持つチームが解けると、プログラムも死ぬ（ナウア） | その段に特有の病理が現れる（ウィルバー） |
-| どう返すか（清算） | 手を入れる前に、理解する時間を払う（ゴーマン）。土台ごと替わる清算もありうる（第十一章） | 触れ直して組み込み直す、別の計画へ移るなど、いくつもの道がある（ウィルバー・ユングほか） |
+| どう返すか（清算） | 手を入れる前に、理解する時間を払う（ゴーマン）。土台ごと替わる清算もありうる（第十章） | 触れ直して組み込み直す、別の計画へ移るなど、いくつもの道がある（ウィルバー・ユングほか） |
 
 </div>
 
@@ -846,9 +808,9 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 
 #### まだ確かめていないこと
 
-- AI による清算は、キーガンの言う適応の課題に当たるのか。キーガンが書いたのは大人の暮らしの課題で、AI による清算ではない。土台ごと替わる清算（第十一章の畳み「知識の負債を清算するとはどういうことか」）なら当たりそうにも見えるが、確かめていない
+- AI による清算は、キーガンの言う適応の課題に当たるのか。キーガンが書いたのは大人の暮らしの課題で、AI による清算ではない。土台ごと替わる清算（第十章の畳み「知識の負債を清算するとはどういうことか」）なら当たりそうにも見えるが、確かめていない
 - 心の段階が移るあいだに、理解負債は増えるのか
-- 段階ごとの差の扱い方（上の人に預ける・認めずに打ち消す・追い越そうとする。[理解が追いつかない差は、段階ごとにどう受け取られうるか](#cd-gap-stages)）は、どれも差を確かめずに先へ送る形にもなりうる。それが理解負債を増やすのか
+- 段階ごとの差の扱い方（上の人に預ける・認めずに打ち消す・追い越そうとする。[理解が追いつかない差は、段階ごとにどう扱われうるか](comprehension-debt-term.html#cdt-gap-stages)）は、どれも差を確かめずに先へ送る形にもなりうる。それが理解負債を増やすのか
 
 </details>
 
@@ -1049,7 +1011,7 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 
 #### 誰が享受し、誰が負担するのか
 
-仕事に打ち込んで、人に任せる力が育った年月を、会計と金融の図（[負債とは](debt.html#db-two-eyes)）に当ててみます。育った力を享受するのは、本人と、仕事の場の人たちです。後回しにした時間を負担するのは、身近な人たちと、のちの本人です。第八章の「[誰から借りているのか](#cd-put)」の言い方で言えば、今の自分が先へ進む面を受け、未来の自分が返す面を受ける形に、身近な人へ移した分が重なります。この当て方は、このページの読みです。
+仕事に打ち込んで、人に任せる力が育った年月を、会計と金融の図（[負債とは](debt.html#db-two-eyes)）に当ててみます。育った力を享受するのは、本人と、仕事の場の人たちです。後回しにした時間を負担するのは、身近な人たちと、のちの本人です。第七章「[理解負債は、誰から借りているのか](#cd-put)」の言い方で言えば、今の自分が先へ進む面を受け、未来の自分が返す面を受ける形に、身近な人へ移した分が重なります。この当て方は、このページの読みです。
 
 #### 返すとは、何をすることか
 
@@ -1090,6 +1052,8 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 
 </details>
 
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>暮らしに合わせて早く居場所を得た分、身につけたやり方を組み直す手間が、あとに残ります。返し方は一つではなく、人それぞれにありえます。</p>
+
 ## 第四部の問いに、今どう答えられるのか
 
 <!--OPEN-->
@@ -1118,7 +1082,7 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 | 問い | 世界の知識の負債 | 心の成長に残る負債 |
 |---|---|---|
 | 何が負債か | 使っているものと、それを理解している量との差（[第一部](#cd-part1)） | 暮らしが求めるものと、育ってきた心との差。身につけたやり方を組み直す手間（[第四部](#cd-part4-answer)） |
-| なぜ負うか | 先へ進みたいから負い、負ったから恐れる（pjdhiro。[第十章](#人はなぜ負債を負うのか)） | 暮らしの求めに応えると、居場所や任される仕事が先に手に入るから |
+| なぜ負うか | 先へ進みたいから負い、負ったから恐れる（pjdhiro。[第九章](#人はなぜ負債を負うのか)） | 暮らしの求めに応えると、居場所や任される仕事が先に手に入るから |
 | どう清算されるか | 返して終える・畳んで引き取らせるに加え、AI で常識の土台ごと替わることもありうる（[第三部](#cd-settle)） | 触れ直して組み込み直す・少しずつ進む・別の計画へ移るなど、いくつもの返し方が原典にある。どれが合うかは人それぞれかもしれない |
 | 二つは、どこで交わるか（🚧 まだ問い） | 心の段階とどうつながるかは、まだ確かめていない。キーガンは、知識を足せば応えられる課題と、違う仕方で知ることを求める課題を分けたが、AI による清算がどちらに当たるのかは、まだ言えない（[心の段階と理解負債は、どうつながるのか](#cd-bridge)）。延びていた満期が一度に来ると、取り繕いの露見や恥として心に届くのかもしれない（[清算は、心に何を起こすのか](#cd-mind)） | 人は、居場所や前進を守るために、理解を後回しにして借りることがある。理解負債は、心の負債の利払いとして負われるのかもしれない。ただ、払うたびに理解負債が積もる所は、ふつうの利払いと違う（このページの仮説。[心の段階と理解負債は、どうつながるのか](#cd-bridge)） |
 
@@ -1135,7 +1099,6 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 - 何がプロジェクトを動かすのか（[Love駆動開発と呼びたいもの](love-driven-dev.html)）
 - 心は何を守り、何に固着するのか（[心理的防衛機制とは](defense-mechanisms.html)）
 - 同じ言葉が、段階でどう違って受け取られるのか（[発達段階とは](developmental-stages.html)）
-- 貸す側から見れば、負債は信頼の一つの面も指していた（[負債とは](debt.html#db-trust)）
 
 負債という一つの語から、どこまで見えるのかは、まだ問いのままです。
 
