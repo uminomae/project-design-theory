@@ -190,7 +190,7 @@ pjdhiro は、知への信頼を、プロジェクトデザインを統合する
 
 <details><summary>出典</summary>
 
-出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、卸の値下げが知られる速さは p.105 の「every cut in prices in wholesale lines in the smallest of any of the Western cities, becomes known in less than an hour all over the Union」、求めと耐える力の差は p.138 の「The capacity of the nervous system for sustained work and worry has not increased in proportion to the demands for work and worry that are made upon it」「under the press and stimulus of the telegraph and railway, the methods and incitements of brain-work have multiplied far in excess of average cerebral development」、証拠金の二つの理由は p.117 の「the gambler risks usually all that he has; while the stock buyer risks very much more than he has」「Secondly. The stock buyer usually has a certain commercial, social, and religious position, which is thrown into the risk」）／Erasmus『Adagiorum chiliades quatuor cum sesquicenturia』（Oliva Roberti Stephani, 1558。ナポリ国立図書館の本を走査した [Internet Archive の写し](https://archive.org/details/bub_gb_q9o5RQWC6M8C)で本文を確認）の「Festina lente」（ゆっくり急げ。Chil. II, Cent. I, 1）の項。「Iam typographorum innumerabilis turba contundit omnia, praesertim apud Germanos」「Vbi terrarum non volitant nouorum libellorum examina? quorum si singuli adferrent aliquid scitu dignum, tamen ipsa turba studiis vehementer officeret」「horum turba facit vt frugiferis etiam libellis suus pereat fructus」。horum が指すのは、直前に並ぶ「ineptis, indoctis, maledicis, famosis, rabiosis, impiis ac seditiosis」の小冊子。この段が何年の版で足されたかは確かめていない／Keynes『The General Theory of Employment, Interest and Money』（Macmillan, 1936。インドのデジタル図書館の [Internet Archive の写し](https://archive.org/details/in.ernet.dli.2015.50092)で本文を確認）の第 12 章。所有と経営の分かれは p.150 の「With the separation between ownership and management which prevails to-day and with the development of organised investment markets」、知識が減ったことは p.153 の「the element of real knowledge in the valuation of investments by those who own them or contemplate purchasing them has seriously declined」／Bush「As We May Think」*The Atlantic Monthly*, 1945 年 7 月号（The Atlantic の許しを得て載せた、と頭に書かれた写しを、W3C が [自分のサイト](https://www.w3.org/History/1945/vbush/vbush.txt) に置いたもので本文を確認。頁は無い）の第 1 節。「There is a growing mountain of research」「The investigator is staggered by the findings and conclusions of thousands of other workers - conclusions which he cannot find time to grasp」「publication has been extended far beyond our present ability to make real use of the record. The summation of human experience is being expanded at a prodigious rate」「the same as was used in the days of square-rigged ships」／Carr「Is Google Making Us Stupid? What the Internet is doing to our brains」*The Atlantic*, 2008 年 7・8 月号（出版社のページは今は購読の案内が出て途中から読めないので、[Wayback に残る出版社のページ（2012-08-17 の記録）](https://web.archive.org/web/20120817064752/http://www.theatlantic.com:80/magazine/archive/2008/07/is-google-making-us-stupid/306868/)で本文を確認。頁は無い）の、冒頭の HAL の段のあとの三段。「searching and surfing and sometimes adding to the great databases of the Internet」「The Web has been a godsend to me as a writer」「Research that once required days in the stacks or periodical rooms of libraries can now be done in minutes」「Now my concentration often starts to drift after two or three pages」「But that boon comes at a price」「what the Net seems to be doing is chipping away my capacity for concentration and contemplation」／Gandhi『Indian Home Rule』Fifth Edition, Ganesh & Co., Madras, 1922（1909 年にグジャラート語で書かれた『ヒンド・スワラージ』の英訳。[Project Gutenberg の写し](https://www.gutenberg.org/ebooks/40461)で本文を確認。鉄道は Chapter IX「The Condition of India (Continued): Railways」の「It must be manifest to you that, but for the railways, the English could not have such a hold on India as they have.」、体の限りと途方に暮れることは Chapter X「The Condition of India (Continued): The Hindus and the Mahomedans」の「man is so made by nature as to require him to restrict his movements as far as his hands and feet will take him」「God set a limit to a man's locomotive ambition in the construction of his body.」「In thus attempting the impossible, man comes in contact with different natures, different religions and is utterly confounded.」）／マートンで、株主が足りない分まで払わないのは、有限責任を置く p.453 と、満期の取り分 Max[0, V − B] の p.454（書誌は章「[会計と金融では、負債はどう見えるのか](#cd-finance)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
+出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、卸の値下げが知られる速さは p.105 の「every cut in prices in wholesale lines in the smallest of any of the Western cities, becomes known in less than an hour all over the Union」、求めと耐える力の差は p.138 の「The capacity of the nervous system for sustained work and worry has not increased in proportion to the demands for work and worry that are made upon it」「under the press and stimulus of the telegraph and railway, the methods and incitements of brain-work have multiplied far in excess of average cerebral development」）／Erasmus『Adagiorum chiliades quatuor cum sesquicenturia』（Oliva Roberti Stephani, 1558。ナポリ国立図書館の本を走査した [Internet Archive の写し](https://archive.org/details/bub_gb_q9o5RQWC6M8C)で本文を確認）の「Festina lente」（ゆっくり急げ。Chil. II, Cent. I, 1）の項。「Iam typographorum innumerabilis turba contundit omnia, praesertim apud Germanos」「Vbi terrarum non volitant nouorum libellorum examina? quorum si singuli adferrent aliquid scitu dignum, tamen ipsa turba studiis vehementer officeret」「horum turba facit vt frugiferis etiam libellis suus pereat fructus」。horum が指すのは、直前に並ぶ「ineptis, indoctis, maledicis, famosis, rabiosis, impiis ac seditiosis」の小冊子。この段が何年の版で足されたかは確かめていない／Keynes『The General Theory of Employment, Interest and Money』（Macmillan, 1936。インドのデジタル図書館の [Internet Archive の写し](https://archive.org/details/in.ernet.dli.2015.50092)で本文を確認）の第 12 章。所有と経営の分かれは p.150 の「With the separation between ownership and management which prevails to-day and with the development of organised investment markets」、知識が減ったことは p.153 の「the element of real knowledge in the valuation of investments by those who own them or contemplate purchasing them has seriously declined」／Bush「As We May Think」*The Atlantic Monthly*, 1945 年 7 月号（The Atlantic の許しを得て載せた、と頭に書かれた写しを、W3C が [自分のサイト](https://www.w3.org/History/1945/vbush/vbush.txt) に置いたもので本文を確認。頁は無い）の第 1 節。「There is a growing mountain of research」「The investigator is staggered by the findings and conclusions of thousands of other workers - conclusions which he cannot find time to grasp」「publication has been extended far beyond our present ability to make real use of the record. The summation of human experience is being expanded at a prodigious rate」「the same as was used in the days of square-rigged ships」／Carr「Is Google Making Us Stupid? What the Internet is doing to our brains」*The Atlantic*, 2008 年 7・8 月号（出版社のページは今は購読の案内が出て途中から読めないので、[Wayback に残る出版社のページ（2012-08-17 の記録）](https://web.archive.org/web/20120817064752/http://www.theatlantic.com:80/magazine/archive/2008/07/is-google-making-us-stupid/306868/)で本文を確認。頁は無い）の、冒頭の HAL の段のあとの三段。「searching and surfing and sometimes adding to the great databases of the Internet」「The Web has been a godsend to me as a writer」「Research that once required days in the stacks or periodical rooms of libraries can now be done in minutes」「Now my concentration often starts to drift after two or three pages」「But that boon comes at a price」「what the Net seems to be doing is chipping away my capacity for concentration and contemplation」／Gandhi『Indian Home Rule』Fifth Edition, Ganesh & Co., Madras, 1922（1909 年にグジャラート語で書かれた『ヒンド・スワラージ』の英訳。[Project Gutenberg の写し](https://www.gutenberg.org/ebooks/40461)で本文を確認。鉄道は Chapter IX「The Condition of India (Continued): Railways」の「It must be manifest to you that, but for the railways, the English could not have such a hold on India as they have.」、体の限りと途方に暮れることは Chapter X「The Condition of India (Continued): The Hindus and the Mahomedans」の「man is so made by nature as to require him to restrict his movements as far as his hands and feet will take him」「God set a limit to a man's locomotive ambition in the construction of his body.」「In thus attempting the impossible, man comes in contact with different natures, different religions and is utterly confounded.」）／マートンで、株主が足りない分まで払わないのは、有限責任を置く p.453 と、満期の取り分 Max[0, V − B] の p.454（書誌は章「[会計と金融では、負債はどう見えるのか](#cd-finance)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
 
 </details>
 
@@ -280,75 +280,9 @@ pjdhiro は、知への信頼を、プロジェクトデザインを統合する
 
 <!--OPEN-->
 
-<a id="cd-finance"></a>では、負債を負った側は、正確には何を手にしているのでしょうか。会計と金融（ファイナンス）でいう負債を、一つの図に並べて見ます。
+<a id="cd-finance"></a>では、負債を負った側は、正確には何を手にしているのでしょうか。会計と金融（ファイナンス）の見方を並べると、負債は、うまくいけば得が上へ伸び、駄目なら損に下限（床）がある約束として見えます。その図と読み方、貸す人と借りる人が同じ場合は、概念ページ「[負債とは](debt.html#db-two-eyes)」にあります。ここでは、その形を理解負債に当てて、享受したメリットとリスクを誰が負担するのかを見ます。
 
-<figure class="glow-card reader-figure" data-cd-debt-3d><div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;align-items:flex-start"><svg viewBox="0 0 250 270" xmlns="http://www.w3.org/2000/svg" role="img" style="flex:1 1 13rem;max-width:17rem" aria-label="会計の貸借対照表。左の列は資産 V で、V＝B＋E。何に投資したか（投資先）を書く。右の列は、上が負債 B（返す約束）、下が純資産 E（株主が出したお金）で、どこから集めたかを書く。右から調達の矢印が入り、左へ投資の矢印が出る。"><defs><marker id="cd-acc-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><g font-size="11" fill="var(--ink)"><text x="125" y="14" text-anchor="middle" font-weight="bold">会計：集めて投資したことの記録</text><text x="60" y="34" text-anchor="middle" fill="var(--mid)">左：投資先</text><text x="140" y="34" text-anchor="middle" fill="var(--mid)">右：集め方</text><rect x="20" y="42" width="80" height="180" fill="none" stroke="var(--ink)" stroke-width="1.2"/><rect x="100" y="42" width="80" height="120" fill="var(--navy)" fill-opacity="0.18" stroke="var(--navy)" stroke-width="1.2"/><rect x="100" y="162" width="80" height="60" fill="var(--coral)" fill-opacity="0.25" stroke="var(--coral)" stroke-width="1.2"/><text x="60" y="80" text-anchor="middle">V＝資産</text><text x="60" y="95" text-anchor="middle">＝B＋E</text><text x="140" y="80" text-anchor="middle">B＝負債</text><text x="140" y="96" text-anchor="middle" fill="var(--mid)">返す約束</text><text x="140" y="110" text-anchor="middle" fill="var(--mid)">（元利）</text><text x="140" y="186" text-anchor="middle">E＝純資産</text><text x="140" y="202" text-anchor="middle" fill="var(--mid)">株主が出した</text><text x="140" y="215" text-anchor="middle" fill="var(--mid)">お金</text><line x1="240" y1="132" x2="186" y2="132" stroke="var(--mid)" stroke-width="1.4" marker-end="url(#cd-acc-arrow)"/><text x="214" y="124" text-anchor="middle" fill="var(--mid)">調達</text><line x1="96" y1="150" x2="30" y2="150" stroke="var(--mid)" stroke-width="1.4" marker-end="url(#cd-acc-arrow)"/><text x="62" y="142" text-anchor="middle" fill="var(--mid)">投資</text><text x="125" y="244" text-anchor="middle">負債は、右に積まれた、</text><text x="125" y="259" text-anchor="middle">いつか返す額に見える</text></g></svg><svg viewBox="0 0 360 420" xmlns="http://www.w3.org/2000/svg" role="img" style="flex:2 1 20rem;max-width:26rem" aria-label="ファイナンスの見方の図。横軸は満期の会社の価値 V＝資産＝B＋E。上に、横軸に沿って、0 から B までが負債 B（元利合計）、B から B＋E までが純資産 E の帯がある。その下の帯は、借りたときの資産 V＝B＋E で、満期の V はそこから減ることも増えることもある。V＝B の所に縦の点線。下に二つの損益の線。上の線は株主で、コールオプションの買いの形：V が B より小さいところでは、出したお金 E を失った高さで平らになり、それより下がらない（有限責任）。V が B を超えると、超えた分だけ上がり、上は開いている。下の線は債権者で、プットオプションの売りの形：V が B より小さいところでは、届かない分だけ損をし、V が 0 なら B を全部失う。V が B を超えると、利息などの限られた利益で平らになる。"><defs><marker id="cd-fin-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker><marker id="cd-fin-arrow-co" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--coral)" stroke-width="1.6"/></marker><marker id="cd-fin-arrow-nv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--navy)" stroke-width="1.6"/></marker></defs><g font-size="11" fill="var(--ink)"><text x="190" y="14" text-anchor="middle" font-weight="bold">ファイナンス：貸借対照表を、満期の V の上に置く</text><rect x="60" y="26" width="110" height="30" fill="var(--navy)" fill-opacity="0.18" stroke="var(--navy)" stroke-width="1.2"/><rect x="170" y="26" width="44" height="30" fill="var(--coral)" fill-opacity="0.25" stroke="var(--coral)" stroke-width="1.2"/><text x="115" y="45" text-anchor="middle">B＝負債（元利合計）</text><text x="192" y="38" text-anchor="middle">E＝</text><text x="192" y="51" text-anchor="middle">純資産</text><rect x="60" y="56" width="154" height="26" fill="none" stroke="var(--ink)" stroke-width="1.2"/><text x="137" y="73" text-anchor="middle">借りたときの資産 V＝B＋E</text><rect x="214" y="56" width="108" height="26" fill="none" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><text x="268" y="73" text-anchor="middle" fill="var(--mid)">増えれば →</text><text x="190" y="98" text-anchor="middle" fill="var(--mid)">満期の V は、減ることも、増えることもある</text><line x1="170" y1="104" x2="170" y2="236" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><line x1="170" y1="272" x2="170" y2="382" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><rect x="170" y="106" width="132" height="96" fill="var(--coral)" fill-opacity="0.12" stroke="var(--coral)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="60" y1="170" x2="312" y2="170" stroke="var(--mid)" stroke-width="0.8" stroke-dasharray="2 3"/><text x="54" y="174" text-anchor="end" fill="var(--mid)">0</text><polyline points="60,202 170,202 302,106" fill="none" stroke="var(--coral)" stroke-width="2.6" marker-end="url(#cd-fin-arrow-co)"/><text x="64" y="120" fill="var(--coral)">株主</text><text x="64" y="134" fill="var(--coral)">＝コールの買い</text><text x="236" y="120" text-anchor="middle">利益：上は開く</text><text x="176" y="218">損失：最大で E（出したお金）</text><text x="176" y="232">有限責任</text><text x="115" y="248" text-anchor="middle">V＜B</text><text x="236" y="248" text-anchor="middle">B＜V</text><text x="170" y="266" text-anchor="middle" fill="var(--mid)">満期には、先に B を払い、残りが E</text><rect x="60" y="292" width="110" height="80" fill="var(--navy)" fill-opacity="0.12" stroke="var(--navy)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="60" y1="292" x2="312" y2="292" stroke="var(--mid)" stroke-width="0.8" stroke-dasharray="2 3"/><text x="54" y="296" text-anchor="end" fill="var(--mid)">0</text><polyline points="60,372 170,292 302,292" fill="none" stroke="var(--navy)" stroke-width="2.6" marker-end="url(#cd-fin-arrow-nv)"/><text x="176" y="284" fill="var(--navy)">債権者＝プットの売り</text><text x="176" y="310">利益：利息などで限られる</text><text x="62" y="388">損失：最大で B（回収できない）</text><line x1="26" y1="372" x2="26" y2="110" stroke="var(--mid)" stroke-width="1.2" marker-end="url(#cd-fin-arrow)"/><text x="14" y="236" text-anchor="middle">損</text><text x="14" y="250" text-anchor="middle">益</text><line x1="60" y1="410" x2="322" y2="410" stroke="var(--mid)" stroke-width="1.2" marker-end="url(#cd-fin-arrow)"/><text x="181" y="404" text-anchor="middle">V＝満期の会社の価値＝資産＝B＋E</text></g></svg></div><figcaption>会計の貸借対照表と、同じ B と E を満期の会社の価値 V の上に置き、株主と債権者の損益を描いたもの。大きさは、形を見せるための仮のもの</figcaption></figure>
-
-### <span class="toc-sec"></span>図で、何を見るのか
-
-図を置くのは、負債という語のイメージを、いったんリセットするためです。負債の語からは返す面が先に浮かびますが、図で、良い面と悪い面を一度に見ておきます。見たいのは負債の形で、ファイナンスの仕組みそのものではありません。
-
-見るのは、うまくいったときに誰が得て、足りなかったときに誰が損を受けるかです。ファイナンスの図の上の線は株主の損益で、上に開いた所が先へ進む梃子の面、損が出したお金 E で止まる所が床です。下の線は債権者の損益で、利益は利息までに限られ、足りない分の損を受けます。享受したメリットと、引き受けるリスクを、誰が負担するのか。この見方が、このあとの章につながります。
-
-<details class="acc" id="図を置くわけと読み方"><summary>詳しく — 図を置くわけ、マートンが見た約束、図を上から順に読む</summary>
-
-理解負債の語は、同じ形を、理解レバレッジとも、理解のリスク分担とも名付けずに、負債と名付けています。返す面に名が付いているので、語からは悪い面が先に浮かびます。逆に言えば、負債という語が出る所は儲かる所で、価値の源泉でもある、と pjdhiro は見ています。図は、話をリスクとリターンの話題に収めるためにも置きます。
-
-##### マートンは、負債をどんな約束として見たのか
-
-経済学者のロバート・マートンは、1974 年の論文で、会社の負債を、決まった日（満期）に決まった額 B を返し、返せなければ貸した側が会社を引き取る、という約束として扱いました。この形で負債を見ると、負った側が持っているのは、返す義務だけではありません。駄目なら会社を渡して終われる、という出口も、一緒に持っています。返す義務が悪い面を、渡して終われる出口が、思い切って先へ進める良い面を支えている、とこのページは読みます。負債の語が両方の面を含むのは、負債が、この二つを一つに束ねた約束だからだと見えます。
-
-##### 貸借対照表と、満期の損益の図
-
-会計の貸借対照表は、左に会社が何に投資したか（投資先。資産 V）を、右にどこからお金を集めたか（負債 B と純資産 E）を書く表で、V＝B＋E が成り立ちます。会計では、負債は右に積まれた、いつか返す額に見えます。
-
-ファイナンスの見方では、同じ B と E を、満期の資産 V の横軸の上に置きます。満期には、先に債権者へ B を払い、残りが株主の取り分になります。そこで、株主と債権者の損益を、同じ横軸の上に描けます。
-
-図を、上から順に読みます。
-
-いちばん上の帯は、会計の貸借対照表の右側（負債 B と純資産 E）を横に倒して、満期の会社の価値 V の横軸に並べたものです。借りたときの資産は B＋E ですが、満期の V は、事業がうまくいけば増え、うまくいかなければ減ります。
-
-縦の点線は、V が B と等しい所です。満期には、先に債権者へ B を払い、残りが株主のものになります。払う順番が決まっているので、V が点線のどちら側にあるかで、二人の損益の形が変わります。
-
-上の線は、株主の損益です。株主の取り分から、はじめに出したお金 E を引いた額を描いています。V が B を下回れば、取り分はゼロで、損は E で止まり、それより下がりません（有限責任）。V が B を超えれば、超えた分だけ上がり、V が B＋E を超えた所から利益になります。上は開いています。上に開いた所が梃子の面で、下の止まりが床です。ファイナンスでは、この形をコールオプションの買いと呼びます。
-
-下の線は、債権者の損益です。V が B を超えても、受け取るのは B（元本と利息）までで、利益は利息の分に限られます。V が B を下回れば、届かない分を失い、V がゼロなら、B を全く回収できません。下に開いているのは、こちらの線です。この形は、プットオプションの売りと呼ばれます。
-
-たとえば、B を 100、E を 40 とします。満期の資産が 160 なら、債権者に 100、株主に 60 で、株主は 40 出して 60 戻るので、20 の利益です。130 なら、債権者に 100、株主に 30 で、株主は 10 の損です。80 なら、債権者に 80、株主に 0 で、20 が足りません。足りない 20 は債権者の損になり、株主は追加で払いません。
-
-</details>
-
-### <span class="toc-sec"></span>図から、何が読めるのか
-
-負債の語が両方の面を含むのは、同じ一つの約束が、株主の側には上に開いた梃子と下の床として、債権者の側には限られた利益と下に開いた損として現れるからだ、とこの図からは読めます。のちにマートンも加わった論文も、会社の貸借対照表の負債と資本を、資産から導く取り分として描いています。
-
-pjdhiro は、この図を、二つの見方の対比として読むと分かりやすい、と見ています。一つは、債権者の貸し倒れの側から、不確実性に対処する保守的な見方です。もう一つは、損を受け持つ人を分けることで、会社の価値を引き出す、社会の創造的な仕組みとしてのリスク分担の見方です。図では、前の見方は下の債権者の線に、後の見方は二本の線を組み合わせた全体に重なる、とこのページは読みます。
-
-<details><summary>詳しく — 原典の式との照らし合わせ</summary>
-
-この読みを、マートンの式と照らしておきます。ファイナンスの語では、駄目なら会社を渡して終われる権利は、プットオプション（決まった値段で売る権利）の買いにあたります。マートンは、満期の株主の取り分 Max[0, V − B]（V は満期の会社の価値）が、コールオプション（決まった値段で買う権利）と同じ式になると示しました。同じ取り分は、V − B と Max[0, B − V] を足したものです。V − B は、会社を持ち、B を返す義務を負った形で、Max[0, B − V] は、プットの買いの取り分と同じです。のちにマートンも加わった論文は、負債を、危うさの無い負債からプットを引いたものと書き、貸した側を、このプットを売った側として書いています。借りた側をプットの買いと読むのは、この式からの算数で、このページの読みです。
-
-渡して終われる出口も、ただではありません。マートンは、借りた会社の株主の取り分は会社全体と少なくとも同じだけ危うい、と書き、貸した側が取る上乗せの利息を、危うさへの上乗せと呼んでいます。このページは、この上乗せを、床の値段、つまり出口の値段と読みます。
-
-</details>
-
-<details><summary>詳しく — 時間で見ると</summary>
-
-負債を、時間でも見てみます。この見方では、払うか会社を渡すかは、満期の日に一度だけ決まります。満期までは、返すことを後に回して進むあいだで、会社の価値はじわじわ動きます。決着は、満期の一点で一気に来ます。理解負債に、決まった返す日があるわけではありません。ここで借りたいのは、先へ進めることと、負担が見えることのあいだに、時間の差がありうる、というところです。
-
-<figure class="glow-card reader-figure"><svg viewBox="0 0 360 262" xmlns="http://www.w3.org/2000/svg" role="img" style="max-width:26rem;margin:0 auto" aria-label="横軸に時間、縦軸に会社の価値 V を取った図。約束の額 B の高さに横の点線がある。今から満期 T までは色の付いた帯で、返すことを後に回し、梃子を効かせて進むあいだ。このあいだ、会社の価値はじわじわ上がり下がりする。満期 T に縦の線があり、決着が一気に来る。二つの道筋が同じ所から出て、一つは満期に B を上回って終わり、返して残りを受け取る。もう一つは B を下回って終わり、会社を全部渡す。"><defs><marker id="cd-time-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><rect x="40" y="30" width="190" height="180" fill="var(--navy)" fill-opacity="0.08"/><g fill="none" stroke="var(--mid)" stroke-width="1"><line x1="40" y1="210" x2="350" y2="210" marker-end="url(#cd-time-arrow)"/><line x1="40" y1="210" x2="40" y2="22" marker-end="url(#cd-time-arrow)"/></g><line x1="40" y1="130" x2="236" y2="130" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><line x1="230" y1="30" x2="230" y2="210" stroke="var(--ink)" stroke-width="2"/><polyline points="40,112 60,104 78,116 96,96 114,104 132,86 150,98 168,80 186,90 204,72 218,78 230,66" fill="none" stroke="var(--coral)" stroke-width="2.4"/><polyline points="40,112 58,122 76,110 94,128 112,120 130,142 148,134 166,156 184,148 202,170 216,164 230,182" fill="none" stroke="var(--navy)" stroke-width="2.4"/><circle cx="230" cy="66" r="4" fill="var(--coral)"/><circle cx="230" cy="182" r="4" fill="var(--navy)"/><g font-size="12" fill="var(--mid)"><text x="44" y="20">会社の価値 V</text><text x="34" y="134" text-anchor="end">B</text><text x="348" y="226" text-anchor="end">時間</text><text x="40" y="226" text-anchor="middle">今</text><text x="230" y="226" text-anchor="middle">満期 T</text></g><g font-size="12" fill="var(--ink)"><text x="135" y="46" text-anchor="middle">返すことを後に回し、</text><text x="135" y="60" text-anchor="middle">梃子を効かせて進むあいだ</text><text x="135" y="200" text-anchor="middle" fill="var(--mid)">会社の価値はじわじわ動く</text><text x="238" y="46">決着が一気に来る</text><text x="240" y="70" fill="var(--coral)">上回れば、返して</text><text x="240" y="84" fill="var(--coral)">残りを受け取る</text><text x="240" y="178" fill="var(--navy)">下回れば、</text><text x="240" y="192" fill="var(--navy)">会社を全部渡す</text></g><g font-size="11.5" fill="var(--mid)"><text x="16" y="250">道筋は、形を見せるための仮のもの</text></g></svg><figcaption>満期までは返さずに進み、払うか渡すかは満期の一点で決まる</figcaption></figure>
-
-</details>
-
-### <span class="toc-sec"></span>貸す人と借りる人が同じなら、どうなるのか
-
-<a id="cd-same"></a>ここまでの図は、株主と債権者が別の人である場合です。株主の損が E で止まるのは、届かない分を、別の人である債権者が受けるからです。
-
-同じ人が、株と、会社に貸したお金の両方を持っていたら、二本の線は合成されて、一本になります。株主の取り分 Max[0, V − B] と、債権者の取り分 min[V, B] を足すと、どの V でも V になるからです。損益で言えば、利息の分を除けば V −（B＋E）で、折れ目の無い斜めの線です。この足し算は、図の二本の線からの算数です。
-
-合成しても、負債が無くなるわけではありません。損を受け持つ別の人がいないので、増えた分も、減った分も、全部その人に戻ります。享受したメリットも、引き受けるリスクも、同じ人が負担する形です。誰が負担するのか、と問えば、答えは自分になる、とこのページは読みます。
-
-### <span class="toc-sec"></span>誰から借りているのか
+### 誰から借りているのか
 
 <a id="cd-put"></a>床のおかげで借りた側が払わずに済む分は、貸した側が受けています。そう見ると、負債で何が手に入るかは、誰から借りているかでも変わります。
 
@@ -361,48 +295,17 @@ pjdhiro は、理解負債の借り方に、二つの形があると見ていま
 
 pjdhiro は、理解しないまま出したソフトウェアのセキュリティホールの損を、顧客や社会が払うことを、後の形の例に挙げています。同じことは心にもあり、心のセキュリティホール（参考：[脆弱性から、全体を知る](via-vulnerability.html)）の損を、周りや社会に払わせることもある、とも見ています。後の形は、ただ乗りや悪いハックにもなりえて、働く人のモラルや組織の決まりとも絡みそうだ、というのも pjdhiro の見方です。
 
-図を理解負債に重ねて見るのは、先に得る人と、あとで損を受ける人の関係です。顧客や社会が、契約の上の貸し手だという意味ではありません。
+負債の図を理解負債に重ねて見るのは、先に得る人と、あとで損を受ける人の関係です。顧客や社会が、契約の上の貸し手だという意味ではありません。
 
 信用を借りる形を頼る側から見ると、頼る人は、分かっているはずの人から理解を借りています。この頼り方は、認識論でも論じられてきました。ハードウィグは 1985 年の論文で、ほかの人がある事柄を信じる良い理由を持っている、と信じる良い理由があれば、自分で証拠を持たなくても、その事柄を信じる良い理由になる、と書きました。素人が専門家に頼ることを、合理的な信じ方の一つの形として書いています。それを借りや負債と見るのは、このページの読みです。
 
-時間を借りる場合、先に得るのは今の自分たちで、あとで負担するのは未来の自分たちです。上の図に当てると、貸す人と借りる人が同じ人に近く、二本の線が合成された形です（[貸す人と借りる人が同じなら](#cd-same)）。損を別の人に移せないので、駄目なときの損は自分たちに戻ります。
+時間を借りる場合、先に得るのは今の自分たちで、あとで負担するのは未来の自分たちです。貸す人と借りる人が同じ人に近く、損益の二本の線が一本に合わさった形です（参考：[負債とは](debt.html#db-same)）。損を別の人に移せないので、駄目なときの損は自分たちに戻ります。
 
-信用を借りる場合、先に得るのは借りた側で、あとで負担するのは頼ってくれた人たちです。この形は、貸す人が別にいるので、図の二本の線のままです。損の一部が借りた側から相手に移り、床が生まれます。pjdhiro は、この損を顧客や社会にこっそり担わせることで、利益を生み出すことができる、と見ています。図で言えば、下に開いた債権者の線を、貸しているとは知らない人が受け持ち、借りた側は上に開いた面だけを手にする形だ、とこのページは読みます。この形の善し悪しは、ここでは判断しません。負債で手に入る良い面が、損を引き受ける誰かの上に成り立っていることもある、と読めます。ただ、このたとえは、どこまでも合うわけではありません。
-
-同じ形は、良い響きの言葉でも、悪い響きの言葉でも呼ばれます。いくつか並べておきます。
-
-<div class="tablefit ks-stack">
-
-| 呼び方 | 響き | 損の一部を受け持つ人 |
-|---|---|---|
-| 有限責任 | 良い | 会社に貸した人。株主の損は、出したお金で止まる |
-| ビジネスモデル | 良い | 仕組みによる。顧客・取引先・社会が受け持つこともある |
-| 外部性（経済学の語） | どちらでもない | 取引の外にいる人 |
-| フリーライド（ただ乗り） | 悪い | 費用を払っている周りの人 |
-| 公害 | 悪い | 近くに暮らす人や社会 |
-| 個人情報の漏洩 | 悪い | 情報を預けた顧客 |
-
-</div>
-
-名前が違っても、損の一部を別の人に受け持たせ、借りた側が上に開いた面を手にする、という図の形は同じだ、とこのページは読みます。どの名で呼ぶかに、善し悪しの見方が入りやすいことも、この並びから見えます。
-
-<details><summary>寄り道 — 信じて任せてくれる人も、貸し手なのか</summary>
-
-<a id="cd-credit"></a>貸し手というと、銀行や社債を買った人のように、お金を貸す人が思い浮かびます。けれども、英語の credit（信用・貸し）のもとのラテン語 crēdere は、1879 年のラテン語の辞書では、もとは貸すことを言う商いの語で、そこから、任せること、頼ること、信じることへ広がった、とあります。貸すことと信じることが、一つの動詞に並んでいます。そこから、信じて任せてくれる人も、貸し手に見立てられるのかもしれません。この見立ては、このページの読みです（参考：[信頼と似た感じは、なぜ見分けにくいのか](love-driven-dev.html#ldd-discern)）。
-
-</details>
-
-<details><summary>寄り道 — 株を買う人が借りる場合と、会社が借りる場合</summary>
-
-ビアードは、負債の形にも触れています。手元のお金を担保に、借りたお金も使って株を買うこと（証拠金で買うこと）は、ふつうの賭け事より神経に悪い、とビアードは書きました。理由は二つあります。ふつうの賭け手が賭けるのは、たいてい持ち金の全部だが、証拠金で買う人は、持ち金よりずっと多くを危うさにさらすこと。そして、ふつうの賭け手が失いうるのはお金だけだが、株を買う人は、商い・社会・宗教の場での立場まで危うさにさらすことです。
-
-上の図の会社の負債と比べると、どちらも借り入れを使いますが、借りる人が違います。ビアードの証拠金では、株を買う本人が借ります。マートンの約束で借りるのは会社で、株主は、株に払ったお金を失うことはあっても、満期に足りない分まで追加で払うわけではありません。負債の重さは、借り入れの有る無しより、誰が借り、足りない分を誰が負うかで変わるようです。この比べは、このページの読みです。
-
-</details>
+信用を借りる場合、先に得るのは借りた側で、あとで負担するのは頼ってくれた人たちです。この形は、貸す人が別にいるので、二本の線のままです。損の一部が借りた側から相手に移り、床が生まれます。pjdhiro は、この損を顧客や社会にこっそり担わせることで、利益を生み出すことができる、と見ています。図で言えば、下に開いた債権者の線を、貸しているとは知らない人が受け持ち、借りた側は上に開いた面だけを手にする形だ、とこのページは読みます。この形の善し悪しは、ここでは判断しません。負債で手に入る良い面が、損を引き受ける誰かの上に成り立っていることもある、と読めます。ただ、このたとえは、どこまでも合うわけではありません。同じ形の呼び方（有限責任・公害など）は、[負債とは](debt.html#db-names)に並べています。
 
 <details><summary>出典</summary>
 
-出典：ビアードの書誌と、証拠金の段（p.117）の引いた文は、章「[社会が変わるたびに、同じ形の差は起きてきたか](#社会が変わるたびに同じ形の差は起きてきたか)」の出典にあります。出典：[Merton (1974)](https://doi.org/10.1111/j.1540-6261.1974.tb03058.x)「On the Pricing of Corporate Debt: The Risk Structure of Interest Rates」*The Journal of Finance* 29(2), pp.449–470（出版社の版の PDF の [Wayback の記録](https://web.archive.org/web/20230818151015/https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.1974.tb03058.x)〔2023-08-18〕で本文を確認。満期の債権者の取り分 min[V, B] と、払うか会社を渡すかの段は pp.452–453（「the firm promises to pay a total of B dollars to the bondholders on the specified calendar date T」「in the event this payment is not met, the bondholders immediately take over the company」）。渡さなければ株主が払い込むことになる、も同じ p.453（「otherwise the equity holders would have to pay in additional money」）。プットへの分け方は、この式からの算数で、論文の語ではない。株主の取り分 Max[0, V − B] がコールオプションの式と同じなのは p.454 の「(10) and (11) are identical to the equations for a European call option on a non-dividend-paying common stock where firm value … corresponds to stock price and B corresponds to the exercise price. This isomorphic price relationship between levered equity of the firm and a call option」。危うさは p.463 の「the equity of a levered firm must always be at least as risky as the firm」。危うさへの上乗せは p.454 の「It seems reasonable to call R(τ) − r a risk premium」（τ は満期までの残りの時間）。これを床の値段と読むのは、このページの読み）／Gray, Merton & Bodie (2006)「A New Framework for Analyzing and Managing Macrofinancial Risks of an Economy」NBER Working Paper 12637（[NBER の PDF](https://www.nber.org/papers/w12637.pdf)。負債と株の取り分を資産から導く見方は p.3 の「the values of liabilities are derived from assets」「Default happens when assets cannot service debt payments」、会社の貸借対照表は p.5 の Figure 1「Interlinked CCA Balance Sheets for the Economy」の「Corporate Assets」「Debt (default-free value minus put option)」「Equity (call option on corporate assets)」。p.12 の「The debt of the corporate sector can be described as default-free debt combined with a short of a put option on corporate assets」と、Figure 4 の「Debt (=Default-free value of debt minus implicit put option)」「Equity (Implicit call option)」）／Cunningham (1992) は、章「[ほかの負債も、同じ形なのか](#cd-three)」の出典（「A little debt speeds development so long as it is paid back promptly with a rewrite.」）／[Hardwig (1985)](https://doi.org/10.2307/2026523)「Epistemic Dependence」*The Journal of Philosophy* 82(7), pp.335–349（著者が勤めたテネシー大学のサイトに置かれていた JSTOR の誌面の [Wayback の記録](https://web.archive.org/web/20150616073629/http://web.utk.edu/~jhardwig/EpDep.pdf)〔2015-06-16〕で本文を確認。定式は p.336 の「one can have good reasons for believing a proposition if one has good reasons to believe that others have good reasons to believe it」、素人が専門家に頼ることの合理性は同じ p.336 の「because the layman is the epistemic inferior of the expert (in matters in which the expert is expert), rationality sometimes consists in refusing to think for one-self」）／credit の語源は、Skeat『An Etymological Dictionary of the English Language』第 3 版（Clarendon Press, 1898）の CREED の項（[Internet Archive の写し](https://archive.org/details/etymologicaldict00skea_1)。「Lat. credere, to believe」「credit (from Lat. pp. creditus)」）と、Lewis & Short『A Latin Dictionary』（1879）の crēdo の項（[Perseus の版](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=credo)。「Orig. belonging to the lang. of business, to give as a loan, to loan, lend」「to trust to or confide in a person or thing」「crēdĭtum, i, n., a loan」）。日本語は Claude の訳
+出典：[Merton (1974)](https://doi.org/10.1111/j.1540-6261.1974.tb03058.x)「On the Pricing of Corporate Debt: The Risk Structure of Interest Rates」*The Journal of Finance* 29(2), pp.449–470（出版社の版の PDF の [Wayback の記録](https://web.archive.org/web/20230818151015/https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.1974.tb03058.x)〔2023-08-18〕で本文を確認。払うか会社を渡すかの段は pp.452–453（「the firm promises to pay a total of B dollars to the bondholders on the specified calendar date T」「in the event this payment is not met, the bondholders immediately take over the company」））。図と、ほかの引いた所は、[負債とは](debt.html#db-two-eyes)の出典にあります／[Hardwig (1985)](https://doi.org/10.2307/2026523)「Epistemic Dependence」*The Journal of Philosophy* 82(7), pp.335–349（著者が勤めたテネシー大学のサイトに置かれていた JSTOR の誌面の [Wayback の記録](https://web.archive.org/web/20150616073629/http://web.utk.edu/~jhardwig/EpDep.pdf)〔2015-06-16〕で本文を確認。定式は p.336 の「one can have good reasons for believing a proposition if one has good reasons to believe that others have good reasons to believe it」、素人が専門家に頼ることの合理性は同じ p.336 の「because the layman is the epistemic inferior of the expert (in matters in which the expert is expert), rationality sometimes consists in refusing to think for one-self」）。日本語は Claude の訳
 
 </details>
 
@@ -510,7 +413,7 @@ pjdhiro は、パーソナリティ障害の治療法やカウンセリングの
 
 pjdhiro は、負債は危うさを高めるので恐れの原因であり、同時に欲の現れでもある、と見ています。先へ進みたいから負い、負ったから恐れる、というのです。
 
-- 欲の面：負債の図で言えば、借りた側（有限責任の株主）の取り分のように、上へは開いていて、下は閉じている形を手に入れたい
+- 欲の面：負債の図（[負債とは](debt.html#db-two-eyes)）で言えば、借りた側（有限責任の株主）の取り分のように、上へは開いていて、下は閉じている形を手に入れたい
 - 負ったあとの恐れ：借りたぶん、危うさが大きくなる
 - 負う前の恐れ：遅れたら居場所を失いそうだ、という恐れが、理解を後に回させることもあるのかもしれない
 
@@ -722,7 +625,7 @@ pjdhiro は、その清算は、神は死んだ、のようなことが起きる
 
 #### 先へ延びていた満期は、一度に来るのか
 
-章「会計と金融では、負債はどう見えるのか」の畳み「時間で見ると」で、負債の決着は満期の一点で一気に来る、と見ました。頼ってくれる人から信用を借りて使ってきた理解にも、満期に近いものがあるのかもしれません。
+会社の負債の決着は、満期の一点で一気に来ます（参考：[負債とは](debt.html#db-now-later)）。頼ってくれる人から信用を借りて使ってきた理解にも、満期に近いものがあるのかもしれません。
 
 確かめるには手間がかかります。その手間が大きいあいだは、分かっているはずだという信用が、確かめられないまま通ってきました。確かめにかかる手間のおかげで、満期が先へ延びていた、と読めます。
 
@@ -736,7 +639,7 @@ AI は、古い記録を探し、今の説明と照らし合わせる手間を�
 
 人は、すべてを自分で確かめて暮らしているわけではありません。専門家や上の人が分かっているはずだと信じて、その理解を借りて使っています。第七章の頭の畳みの表では、順応の段階の人は、分からない差を、上の人や皆のやり方に預けて、見ないでおけるものとして受け取るのかもしれない、と推しました（[理解が追いつかない差は、段階ごとにどう受け取られうるか](#cd-gap-stages)）。このページは、この信じ方を、知識の貸し手への信頼と呼んでみます。
 
-知識の貸し手への信頼は、誤りではありません。すべてを確かめられない人が、知識の中で暮らすための一つの形です。第八章の寄り道で見たように、ラテン語の crēdere は、貸すことと信じることを一つの動詞で言います。分かっているはずの人を信じる人は、その人に信用を貸し、その人から理解を借りている、とも読めます。
+知識の貸し手への信頼は、誤りではありません。すべてを確かめられない人が、知識の中で暮らすための一つの形です。ラテン語の crēdere は、貸すことと信じることを一つの動詞で言います（参考：[負債とは](debt.html#db-origin)）。分かっているはずの人を信じる人は、その人に信用を貸し、その人から理解を借りている、とも読めます。
 
 この借り方には、二つの面がありそうです。一つは、頼るからこそ、一人で確かめられる以上の知識の中で暮らせる面です。第八章の節「[誰から借りているのか](#cd-put)」で見たハードウィグは、複雑な文化では、一人で知りうる以上のことが知られている、と書いています。すべてを自分で確かめることを求める合理性の型を、現実に合わない理想とも呼んでいます。もう一つは、借りていることが見えにくい面です。認知の研究で、スローマンらは、人が自分の知識を多く見積もるのは、他者の知識を自分の知識と取り違えるからだ、と説明しています。人は、誰に頼っているのかも、頼っていることさえも、知らないことが多い、とも書いています。
 
@@ -1202,7 +1105,7 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 
 #### 誰が享受し、誰が負担するのか
 
-仕事に打ち込んで、人に任せる力が育った年月を、[会計と金融の図](#cd-finance)に当ててみます。育った力を享受するのは、本人と、仕事の場の人たちです。後回しにした時間を負担するのは、身近な人たちと、のちの本人です。その章の言い方で言えば、今の自分が先へ進む面を受け、未来の自分が返す面を受ける形に、身近な人へ移した分が重なります。この当て方は、このページの読みです。
+仕事に打ち込んで、人に任せる力が育った年月を、会計と金融の図（[負債とは](debt.html#db-two-eyes)）に当ててみます。育った力を享受するのは、本人と、仕事の場の人たちです。後回しにした時間を負担するのは、身近な人たちと、のちの本人です。第八章の「[誰から借りているのか](#cd-put)」の言い方で言えば、今の自分が先へ進む面を受け、未来の自分が返す面を受ける形に、身近な人へ移した分が重なります。この当て方は、このページの読みです。
 
 #### 返すとは、何をすることか
 
@@ -1288,7 +1191,7 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 - 何がプロジェクトを動かすのか（[Love駆動開発と呼びたいもの](love-driven-dev.html)）
 - 心は何を守り、何に固着するのか（[心理的防衛機制とは](defense-mechanisms.html)）
 - 同じ言葉が、段階でどう違って受け取られるのか（[発達段階とは](developmental-stages.html)）
-- 貸す側から見れば、負債は信頼の一つの面も指していた（章「[会計と金融では、負債はどう見えるのか](#cd-finance)」）
+- 貸す側から見れば、負債は信頼の一つの面も指していた（[負債とは](debt.html#db-trust)）
 
 負債という一つの語から、どこまで見えるのかは、まだ問いのままです。
 

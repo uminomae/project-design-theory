@@ -1,4 +1,4 @@
-/* 理解負債の読み物の、会計と金融でいう負債の図の「3Dで見る」（src/cd-debt-figure.js・src/cd-debt-3d.js） */
+/* 概念ページ「負債とは」（reader/debt.html）の、会計と金融でいう負債の図の「3Dで見る」（src/cd-debt-figure.js・src/cd-debt-3d.js） */
 .cdd-bar { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 8px; margin-bottom: 8px; }
 .cdd-bar .cdd-bar__status { margin: 0; font-size: 13px; color: var(--mid); }
 .cdd-bar button, .cdd button {

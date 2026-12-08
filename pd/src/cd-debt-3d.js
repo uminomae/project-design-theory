@@ -1,6 +1,6 @@
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.183.0/build/three.module.js';
 
-/* 理解負債の読み物の、会計と金融でいう負債の図を立体で見る（cd-debt-figure.js が読み込む）。
+/* 概念ページ「負債とは」（reader/debt.html）の、会計と金融でいう負債の図を立体で見る（cd-debt-figure.js が読み込む）。
    数は本文と同じ B＝100、E＝40。段は三つ：
    ① 会計の視点：貸借対照表（左に投資先＝資産 V、右に集め方＝負債 B と純資産 E）
    ② 金融オプションの視点：右の列を満期の V の軸へ倒し、債務者（手前）と債権者（奥）の損益の面を立てる

@@ -1,4 +1,4 @@
-/* 理解負債の読み物の、会計と金融でいう負債の図（<figure data-cd-debt-3d>）に「3Dで見る」を付ける。
+/* 概念ページ「負債とは」（reader/debt.html）の、会計と金融でいう負債の図（<figure data-cd-debt-3d>）に「3Dで見る」を付ける。
    平らな図（SVG）はそのまま残し、押したときだけ cd-debt-3d.js（three.js）を読み込む。
    読み込めない・WebGL が使えないときは、平らな図のまま断りを出す。 */
 (function () {
