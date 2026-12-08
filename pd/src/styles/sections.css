@@ -369,6 +369,11 @@
     gap: 1.2rem;
 }
 
+/* 図の題（2026-12-08）：白いカードの題と同じ .card h3 の形。下の間は grid の gap に任せる */
+.pd-flow > .pd-flow__title {
+    margin: 0;
+}
+
 /* .card p（字の大きさ 1rem）より先に効かせる */
 .pd-flow .pd-flow__label {
     font-size: 0.8rem;
