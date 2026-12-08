@@ -2,8 +2,8 @@
 
 <div class="reader-lead glow-card" id="db-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>負債と聞くと、いつか返す借金が先に浮かびます。けれども金融の目で見ると、同じ負債が、まだ無い先の価値を引き出して進むための梃子（レバレッジ）にも見えます。一つの語に、なぜ二つの顔があるのでしょうか。</p>
-<p>負債を、貸し手と借り手の間の約束として見てみます。数の例と図で、その約束が、不確かな先の価値のどこに線を引くのかを確かめます。pjdhiro の見方に、Claude が原典を調べて答えています。</p>
-<p>🚧 まだ叩き台のページです。題は仮のものです。語の来歴の多くと、五段階での見方は工事中です。照らし合わせの章に並べた面の多くは、まだ仮説です。</p>
+<p>負債を、貸し手と借り手の間の約束として見てみます。数の例と図で、その約束が、不確かな先の価値のどこに線を引くのかを確かめます。Claude が原典を調べて書いています。</p>
+<p>🚧 まだ叩き台のページです。題は仮のものです。語の来歴の多くと、五段階での見方は工事中です。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -12,7 +12,7 @@
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>負債は、貸し手と借り手の間の約束です。借り手が先に受け取り、決まった額をあとで渡します。会計の目では、借り手がいつか返す額に見えます。金融の目では、不確かな先の価値を、貸し手と株主とで分け合う約束に見えます。貸し手は上限のある確かな側を、株主は床のある不確かな側を取ります。</p>
-<p>同じ約束でも、どちらの側から見るかで、返す負担にも梃子にも見えるのではないか、とこのページは読みます。貸し手がお金を渡すのは、返ってくると信じるからです。借り手が梃子にしているのは、その信頼なのかもしれません。貸し手と借り手が同じ人なら、今の自分は、未来の自分への信頼を梃子にしていることになります。</p>
+<p>同じ約束でも、どちらの側から見るかで、返す負担にも梃子にも見えるのではないか、とこのページは読みます。</p>
 </div>
 
 <details><summary>要点 — 語の定義・よくある誤解・このページの視点・効く条件</summary>
@@ -22,7 +22,7 @@
 | このページの語の定義 | 負債は、貸し手と借り手の間で、借り手が先に受け取り、決まった額をあとで渡すと約束したものです。先の価値が不確かなとき、負債は、その幅のどこで切って、誰に何を渡すかの線になります |
 |---|---|
 | よくある誤解 | 負債は、ないほうがよい悪いものだ。負債は、借りた人の側だけにある。技術的負債や理解負債は、会計の負債と同じ契約だ |
-| このページの視点 | 負債を、借り手の側からだけでなく、貸し手と借り手の間の一つの関係として見ます。その関係を、いくつもの向きから見た面を並べます |
+| このページの視点 | 負債を、借り手の側からだけでなく、貸し手と借り手の間の一つの関係として、会計の目と金融の目から見ます |
 | 効く条件 | 「負債」の語が出たときに、返す面だけでなく、梃子の面と、誰が何を負っているかを確かめる足場になります |
 
 </div>
@@ -70,47 +70,14 @@
 <!--CP:why-cut-out-->
 <!--OPEN-->
 
-<a id="db-why"></a>このサイトが負債の語に出会ったのは、返す面が先に浮かぶ理解負債の語からでした。
-
-けれども pjdhiro は、負債は、会計ではいつか返す借金という負の像で見られがちだが、金融では梃子でもある、と見ています。**負債という語が出る所は、価値の源泉でもあるのかもしれません。**
-
-人はなぜ、負債を負ってまで進むのでしょうか。この問いを追うには、理解負債の手前にある負債そのものを、一つの概念として置いておく必要がありました。
+<a id="db-why"></a>🚧 工事中です。負債の語が、何が抜けていたときに要ったのかは、まだ原典で調べていません。
 
 ## 負債の陰に隠れる細かな事柄
 
 <!--CP:shadow-details-->
 <!--OPEN-->
 
-<a id="db-shadow"></a>負債という一つの語の下には、細かな分かれ目がいくつもあります。**どの分かれ目も、誰が先に得て、誰があとで損を受けるのかを変えます。**
-
-<div class="tablefit cols-2">
-
-| 分かれ目 | 何が変わるか |
-|---|---|
-| 誰が借りるか | 会社が借りれば、株主の損は出したお金で止まる。株を買う本人が借りれば（証拠金）、持ち金より多くを危うさにさらす |
-| 誰から借りるか | 未来の自分やチームから時間を借りれば、損は自分たちに戻る。頼ってくれる人から信用を借りれば、損は頼ってくれた人たちに移る（理解負債での形は、読み物の「[誰から借りているのか](comprehension-debt.html#cd-put)」） |
-| 貸す人と借りる人が同じか | 同じ人なら、得も損も同じ人に戻る |
-| 損の一部を誰に受け持たせるか | 同じ形が、良い響きの名でも、悪い響きの名でも呼ばれる（下の表） |
-| いつ決着が来るか | 満期までは返すことを後に回して進み、払うか渡すかは満期の一点で決まる |
-
-</div>
-
-<a id="db-names"></a>損の一部を別の人に受け持たせる形は、いくつもの名で呼ばれます。
-
-<div class="tablefit ks-stack">
-
-| 呼び方 | 響き | 損の一部を受け持つ人 |
-|---|---|---|
-| 有限責任 | 良い | 会社に貸した人。株主の損は、出したお金で止まる |
-| ビジネスモデル | 良い | 仕組みによる。顧客・取引先・社会が受け持つこともある |
-| 外部性（経済学の語） | どちらでもない | 取引の外にいる人 |
-| フリーライド（ただ乗り） | 悪い | 費用を払っている周りの人 |
-| 公害 | 悪い | 近くに暮らす人や社会 |
-| 個人情報の漏洩 | 悪い | 情報を預けた顧客 |
-
-</div>
-
-名前が違っても、損の一部を別の人に受け持たせ、うまくいったときの得を借りた側が手にする、という形は同じです。**どの名で呼ぶかに、善し悪しの見方が入りやすいのかもしれません。** pjdhiro は、損を顧客や社会にこっそり担わせることで、利益を生み出すことができる、と見ています。この形に、善し悪しの判断はしません。
+<a id="db-shadow"></a>負債という一つの語の下には、細かな分かれ目がいくつもあります。
 
 <details><summary>寄り道 — 株を買う人が借りる場合と、会社が借りる場合</summary>
 
@@ -174,15 +141,11 @@
 <!--CP:facets-->
 <!--OPEN-->
 
-<a id="db-facets"></a>この一本の線は、いくつもの「間」に引かれているように見えます。**はじめの会計の目と金融の目は、原典で確かめられる見方です。二つめから先は、形の似かたから読んだ仮説で、原典で照らしていない読みも含みます。**
+<a id="db-facets"></a>この一本の線は、いくつもの「間」に引かれているように見えます。
 
 ### <span class="toc-sec"></span>会計の目と、金融の目の間
 
-<a id="db-two-eyes"></a>pjdhiro は、会計と金融の負債を、二つの見方の対比として読むと分かりやすい、と見ています。
-
-会計の目は、貸し倒れの側から不確かさに備える、保守的な見方です。金融の目は、損を受け持つ人を分けて会社の価値を引き出す、社会の創造的なしくみとしての見方です。**二つの目は、どちらかが正しいのではなく、同じ約束の別の面を見ている、と読めます。**
-
-<figure class="glow-card reader-figure" data-cd-debt-3d><div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;align-items:flex-start"><svg viewBox="0 0 250 270" xmlns="http://www.w3.org/2000/svg" role="img" style="flex:1 1 13rem;max-width:17rem" aria-label="会計の貸借対照表。左の列は資産 V で、V＝B＋E。何に投資したか（投資先）を書く。右の列は、上が負債 B（返す約束）、下が純資産 E（株主が出したお金）で、どこから集めたかを書く。右から調達の矢印が入り、左へ投資の矢印が出る。"><defs><marker id="cd-acc-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><g font-size="11" fill="var(--ink)"><text x="125" y="14" text-anchor="middle" font-weight="bold">会計：集めて投資したことの記録</text><text x="60" y="34" text-anchor="middle" fill="var(--mid)">左：投資先</text><text x="140" y="34" text-anchor="middle" fill="var(--mid)">右：集め方</text><rect x="20" y="42" width="80" height="180" fill="none" stroke="var(--ink)" stroke-width="1.2"/><rect x="100" y="42" width="80" height="120" fill="var(--navy)" fill-opacity="0.18" stroke="var(--navy)" stroke-width="1.2"/><rect x="100" y="162" width="80" height="60" fill="var(--coral)" fill-opacity="0.25" stroke="var(--coral)" stroke-width="1.2"/><text x="60" y="80" text-anchor="middle">V＝資産</text><text x="60" y="95" text-anchor="middle">＝B＋E</text><text x="140" y="80" text-anchor="middle">B＝負債</text><text x="140" y="96" text-anchor="middle" fill="var(--mid)">返す約束</text><text x="140" y="110" text-anchor="middle" fill="var(--mid)">（元利）</text><text x="140" y="186" text-anchor="middle">E＝純資産</text><text x="140" y="202" text-anchor="middle" fill="var(--mid)">株主が出した</text><text x="140" y="215" text-anchor="middle" fill="var(--mid)">お金</text><line x1="240" y1="132" x2="186" y2="132" stroke="var(--mid)" stroke-width="1.4" marker-end="url(#cd-acc-arrow)"/><text x="214" y="124" text-anchor="middle" fill="var(--mid)">調達</text><line x1="96" y1="150" x2="30" y2="150" stroke="var(--mid)" stroke-width="1.4" marker-end="url(#cd-acc-arrow)"/><text x="62" y="142" text-anchor="middle" fill="var(--mid)">投資</text><text x="125" y="244" text-anchor="middle">負債は、右に積まれた、</text><text x="125" y="259" text-anchor="middle">いつか返す額に見える</text></g></svg><svg viewBox="0 0 360 420" xmlns="http://www.w3.org/2000/svg" role="img" style="flex:2 1 20rem;max-width:26rem" aria-label="ファイナンスの見方の図。横軸は満期の会社の価値 V＝資産＝B＋E。上に、横軸に沿って、0 から B までが負債 B（元利合計）、B から B＋E までが純資産 E の帯がある。その下の帯は、借りたときの資産 V＝B＋E で、満期の V はそこから減ることも増えることもある。V＝B の所に縦の点線。下に二つの損益の線。上の線は株主で、コールオプションの買いの形：V が B より小さいところでは、出したお金 E を失った高さで平らになり、それより下がらない（有限責任）。V が B を超えると、超えた分だけ上がり、上は開いている。下の線は債権者で、プットオプションの売りの形：V が B より小さいところでは、届かない分だけ損をし、V が 0 なら B を全部失う。V が B を超えると、利息などの限られた利益で平らになる。"><defs><marker id="cd-fin-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker><marker id="cd-fin-arrow-co" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--coral)" stroke-width="1.6"/></marker><marker id="cd-fin-arrow-nv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--navy)" stroke-width="1.6"/></marker></defs><g font-size="11" fill="var(--ink)"><text x="190" y="14" text-anchor="middle" font-weight="bold">ファイナンス：貸借対照表を、満期の V の上に置く</text><rect x="60" y="26" width="110" height="30" fill="var(--navy)" fill-opacity="0.18" stroke="var(--navy)" stroke-width="1.2"/><rect x="170" y="26" width="44" height="30" fill="var(--coral)" fill-opacity="0.25" stroke="var(--coral)" stroke-width="1.2"/><text x="115" y="45" text-anchor="middle">B＝負債（元利合計）</text><text x="192" y="38" text-anchor="middle">E＝</text><text x="192" y="51" text-anchor="middle">純資産</text><rect x="60" y="56" width="154" height="26" fill="none" stroke="var(--ink)" stroke-width="1.2"/><text x="137" y="73" text-anchor="middle">借りたときの資産 V＝B＋E</text><rect x="214" y="56" width="108" height="26" fill="none" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><text x="268" y="73" text-anchor="middle" fill="var(--mid)">増えれば →</text><text x="190" y="98" text-anchor="middle" fill="var(--mid)">満期の V は、減ることも、増えることもある</text><line x1="170" y1="104" x2="170" y2="236" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><line x1="170" y1="272" x2="170" y2="382" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><rect x="170" y="106" width="132" height="96" fill="var(--coral)" fill-opacity="0.12" stroke="var(--coral)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="60" y1="170" x2="312" y2="170" stroke="var(--mid)" stroke-width="0.8" stroke-dasharray="2 3"/><text x="54" y="174" text-anchor="end" fill="var(--mid)">0</text><polyline points="60,202 170,202 302,106" fill="none" stroke="var(--coral)" stroke-width="2.6" marker-end="url(#cd-fin-arrow-co)"/><text x="64" y="120" fill="var(--coral)">株主</text><text x="64" y="134" fill="var(--coral)">＝コールの買い</text><text x="236" y="120" text-anchor="middle">利益：上は開く</text><text x="176" y="218">損失：最大で E（出したお金）</text><text x="176" y="232">有限責任</text><text x="115" y="248" text-anchor="middle">V＜B</text><text x="236" y="248" text-anchor="middle">B＜V</text><text x="170" y="266" text-anchor="middle" fill="var(--mid)">満期には、先に B を払い、残りが E</text><rect x="60" y="292" width="110" height="80" fill="var(--navy)" fill-opacity="0.12" stroke="var(--navy)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="60" y1="292" x2="312" y2="292" stroke="var(--mid)" stroke-width="0.8" stroke-dasharray="2 3"/><text x="54" y="296" text-anchor="end" fill="var(--mid)">0</text><polyline points="60,372 170,292 302,292" fill="none" stroke="var(--navy)" stroke-width="2.6" marker-end="url(#cd-fin-arrow-nv)"/><text x="176" y="284" fill="var(--navy)">債権者＝プットの売り</text><text x="176" y="310">利益：利息などで限られる</text><text x="62" y="388">損失：最大で B（回収できない）</text><line x1="26" y1="372" x2="26" y2="110" stroke="var(--mid)" stroke-width="1.2" marker-end="url(#cd-fin-arrow)"/><text x="14" y="236" text-anchor="middle">損</text><text x="14" y="250" text-anchor="middle">益</text><line x1="60" y1="410" x2="322" y2="410" stroke="var(--mid)" stroke-width="1.2" marker-end="url(#cd-fin-arrow)"/><text x="181" y="404" text-anchor="middle">V＝満期の会社の価値＝資産＝B＋E</text></g></svg></div><figcaption>会計の貸借対照表と、同じ B と E を満期の会社の価値 V の上に置き、株主と債権者の損益を描いたもの。大きさは、形を見せるための仮のもの</figcaption></figure>
+<a id="db-two-eyes"></a><figure class="glow-card reader-figure" data-cd-debt-3d><div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;align-items:flex-start"><svg viewBox="0 0 250 270" xmlns="http://www.w3.org/2000/svg" role="img" style="flex:1 1 13rem;max-width:17rem" aria-label="会計の貸借対照表。左の列は資産 V で、V＝B＋E。何に投資したか（投資先）を書く。右の列は、上が負債 B（返す約束）、下が純資産 E（株主が出したお金）で、どこから集めたかを書く。右から調達の矢印が入り、左へ投資の矢印が出る。"><defs><marker id="cd-acc-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker></defs><g font-size="11" fill="var(--ink)"><text x="125" y="14" text-anchor="middle" font-weight="bold">会計：集めて投資したことの記録</text><text x="60" y="34" text-anchor="middle" fill="var(--mid)">左：投資先</text><text x="140" y="34" text-anchor="middle" fill="var(--mid)">右：集め方</text><rect x="20" y="42" width="80" height="180" fill="none" stroke="var(--ink)" stroke-width="1.2"/><rect x="100" y="42" width="80" height="120" fill="var(--navy)" fill-opacity="0.18" stroke="var(--navy)" stroke-width="1.2"/><rect x="100" y="162" width="80" height="60" fill="var(--coral)" fill-opacity="0.25" stroke="var(--coral)" stroke-width="1.2"/><text x="60" y="80" text-anchor="middle">V＝資産</text><text x="60" y="95" text-anchor="middle">＝B＋E</text><text x="140" y="80" text-anchor="middle">B＝負債</text><text x="140" y="96" text-anchor="middle" fill="var(--mid)">返す約束</text><text x="140" y="110" text-anchor="middle" fill="var(--mid)">（元利）</text><text x="140" y="186" text-anchor="middle">E＝純資産</text><text x="140" y="202" text-anchor="middle" fill="var(--mid)">株主が出した</text><text x="140" y="215" text-anchor="middle" fill="var(--mid)">お金</text><line x1="240" y1="132" x2="186" y2="132" stroke="var(--mid)" stroke-width="1.4" marker-end="url(#cd-acc-arrow)"/><text x="214" y="124" text-anchor="middle" fill="var(--mid)">調達</text><line x1="96" y1="150" x2="30" y2="150" stroke="var(--mid)" stroke-width="1.4" marker-end="url(#cd-acc-arrow)"/><text x="62" y="142" text-anchor="middle" fill="var(--mid)">投資</text><text x="125" y="244" text-anchor="middle">負債は、右に積まれた、</text><text x="125" y="259" text-anchor="middle">いつか返す額に見える</text></g></svg><svg viewBox="0 0 360 420" xmlns="http://www.w3.org/2000/svg" role="img" style="flex:2 1 20rem;max-width:26rem" aria-label="ファイナンスの見方の図。横軸は満期の会社の価値 V＝資産＝B＋E。上に、横軸に沿って、0 から B までが負債 B（元利合計）、B から B＋E までが純資産 E の帯がある。その下の帯は、借りたときの資産 V＝B＋E で、満期の V はそこから減ることも増えることもある。V＝B の所に縦の点線。下に二つの損益の線。上の線は株主で、コールオプションの買いの形：V が B より小さいところでは、出したお金 E を失った高さで平らになり、それより下がらない（有限責任）。V が B を超えると、超えた分だけ上がり、上は開いている。下の線は債権者で、プットオプションの売りの形：V が B より小さいところでは、届かない分だけ損をし、V が 0 なら B を全部失う。V が B を超えると、利息などの限られた利益で平らになる。"><defs><marker id="cd-fin-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--mid)" stroke-width="1.6"/></marker><marker id="cd-fin-arrow-co" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--coral)" stroke-width="1.6"/></marker><marker id="cd-fin-arrow-nv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--navy)" stroke-width="1.6"/></marker></defs><g font-size="11" fill="var(--ink)"><text x="190" y="14" text-anchor="middle" font-weight="bold">ファイナンス：貸借対照表を、満期の V の上に置く</text><rect x="60" y="26" width="110" height="30" fill="var(--navy)" fill-opacity="0.18" stroke="var(--navy)" stroke-width="1.2"/><rect x="170" y="26" width="44" height="30" fill="var(--coral)" fill-opacity="0.25" stroke="var(--coral)" stroke-width="1.2"/><text x="115" y="45" text-anchor="middle">B＝負債（元利合計）</text><text x="192" y="38" text-anchor="middle">E＝</text><text x="192" y="51" text-anchor="middle">純資産</text><rect x="60" y="56" width="154" height="26" fill="none" stroke="var(--ink)" stroke-width="1.2"/><text x="137" y="73" text-anchor="middle">借りたときの資産 V＝B＋E</text><rect x="214" y="56" width="108" height="26" fill="none" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><text x="268" y="73" text-anchor="middle" fill="var(--mid)">増えれば →</text><text x="190" y="98" text-anchor="middle" fill="var(--mid)">満期の V は、減ることも、増えることもある</text><line x1="170" y1="104" x2="170" y2="236" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><line x1="170" y1="272" x2="170" y2="382" stroke="var(--mid)" stroke-width="1" stroke-dasharray="4 3"/><rect x="170" y="106" width="132" height="96" fill="var(--coral)" fill-opacity="0.12" stroke="var(--coral)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="60" y1="170" x2="312" y2="170" stroke="var(--mid)" stroke-width="0.8" stroke-dasharray="2 3"/><text x="54" y="174" text-anchor="end" fill="var(--mid)">0</text><polyline points="60,202 170,202 302,106" fill="none" stroke="var(--coral)" stroke-width="2.6" marker-end="url(#cd-fin-arrow-co)"/><text x="64" y="120" fill="var(--coral)">株主</text><text x="64" y="134" fill="var(--coral)">＝コールの買い</text><text x="236" y="120" text-anchor="middle">利益：上は開く</text><text x="176" y="218">損失：最大で E（出したお金）</text><text x="176" y="232">有限責任</text><text x="115" y="248" text-anchor="middle">V＜B</text><text x="236" y="248" text-anchor="middle">B＜V</text><text x="170" y="266" text-anchor="middle" fill="var(--mid)">満期には、先に B を払い、残りが E</text><rect x="60" y="292" width="110" height="80" fill="var(--navy)" fill-opacity="0.12" stroke="var(--navy)" stroke-width="0.8" stroke-dasharray="4 3"/><line x1="60" y1="292" x2="312" y2="292" stroke="var(--mid)" stroke-width="0.8" stroke-dasharray="2 3"/><text x="54" y="296" text-anchor="end" fill="var(--mid)">0</text><polyline points="60,372 170,292 302,292" fill="none" stroke="var(--navy)" stroke-width="2.6" marker-end="url(#cd-fin-arrow-nv)"/><text x="176" y="284" fill="var(--navy)">債権者＝プットの売り</text><text x="176" y="310">利益：利息などで限られる</text><text x="62" y="388">損失：最大で B（回収できない）</text><line x1="26" y1="372" x2="26" y2="110" stroke="var(--mid)" stroke-width="1.2" marker-end="url(#cd-fin-arrow)"/><text x="14" y="236" text-anchor="middle">損</text><text x="14" y="250" text-anchor="middle">益</text><line x1="60" y1="410" x2="322" y2="410" stroke="var(--mid)" stroke-width="1.2" marker-end="url(#cd-fin-arrow)"/><text x="181" y="404" text-anchor="middle">V＝満期の会社の価値＝資産＝B＋E</text></g></svg></div><figcaption>会計の貸借対照表と、同じ B と E を満期の会社の価値 V の上に置き、株主と債権者の損益を描いたもの。大きさは、形を見せるための仮のもの</figcaption></figure>
 
 図は、返す面が先に浮かぶ負債のイメージを、いったんリセットするために置きます。良い面と悪い面、つまり、うまくいったときに誰が得て、足りなかったときに誰が損を受けるかを、一度に見られます。
 
@@ -216,14 +179,6 @@
 
 <a id="db-certainty"></a>数の例では、貸し手は、上限のある確かな側を取り、株主は、上限のない不確かな側を取っています。**負債は、不確かさをどこで切って、誰に渡すかの線と見られます。** ただし、貸し手の確かさも完全ではありません。先の価値が 100 を割れば、貸し手も 80 しか受け取れません。
 
-### <span class="toc-sec"></span>恐れと、欲の間
-
-<a id="db-fear-greed"></a>pjdhiro は、負債は危うさを高めるので、恐れの原因であり、欲の現れでもある、と見ています。
-
-そう見ると、**負債は、恐れと欲を、貸し手と株主に分けて持たせるしくみ**と読めます。株主が上を取りにいけるのは、下に 0 の床があるからです。
-
-一人の人の中にも、貸し手のような部分（確かさを求める）と、株主のような部分（上を取りにいく）が、一緒にいるのかもしれません。心の中に、貸借対照表のようなものがある、という読みです。
-
 ### <span class="toc-sec"></span>今と、先の間
 
 <a id="db-now-later"></a>負債は、まだ無い先の価値を、今のお金に替えて使うことです。**先へ進めることと、負担が見えることの間には、時間の差があります。**
@@ -236,35 +191,13 @@
 
 <a id="db-self-other"></a>数の例で、先の価値が 80 のとき、足りない 20 は貸し手が負います。株主は、出したお金を失うことはあっても、足りない分まで払いません。**負債の線は、どこまでを自分が負い、どこからを他者が負うかの線でもあります。**
 
-この線は、心理学でいう自他の境界（参考：[自他境界とは](self-other-boundary.html)）と、形が似ているのかもしれません。
-
-### <span class="toc-sec"></span>二つでない、二つ
-
-<a id="db-nondual"></a>一つの貸し借りは、借りた人の帳簿では負債として、貸した人の帳簿では資産（債権）として、同時に書かれます。複式簿記は、一つの取引を借方と貸方の両方に書いて釣り合わせる、と説明されます。**「貸借」という語は、分かれていない一つの関係の、二つの名前なのかもしれません**（参考：[不二（非二元）とは](nondual.html)）。
-
-そう見ると、ここまでの「間」は、一つの関係を違う向きから見た面として並べられます。確かさと不確かさ、恐れと欲、今と先、自分と他者は、どれも、貸し手の側と借り手の側に分かれて現れる、一つの約束の二つの面と読めます。
-
-### <span class="toc-sec"></span>貸し手の信頼と、借り手の梃子の間
-
-<a id="db-trust"></a>レバレッジ（梃子）は、借りたお金を自己資金に重ねて、元手より大きく動くことです。貸し手がお金を渡すのは、返ってくると信じるからです。**そう見ると、借り手が梃子にしているのは、お金の形をとった貸し手の信頼です。** 貸し手の信頼と借り手の梃子は、同じ一つのものを両側から見た姿で、二つでない二つと合う読みです。
-
-お金でなくても、同じ形が見えます。信じて任せてくれる人も、貸し手に見立てられます（参考：[信頼と似た感じは、なぜ見分けにくいのか](love-driven-dev.html#ldd-discern)）。
-
-梃子は、両方向に効きます。借り手に床があれば、崩れた分は貸し手の信頼が受け止めます。ただ乗りや、損を他者に担わせる形は、この梃子を使い過ぎた姿と読めます。
-
-### <span class="toc-sec"></span>今の自分と、未来の自分の間
+### <span class="toc-sec"></span>株主と貸し手が、同じ人なら
 
 <a id="db-future-self"></a>ここまでは、株主と債権者が別の人である場合でした。株主の損が E で止まるのは、届かない分を別の人である債権者が受けるからです。
 
 <a id="db-same"></a>同じ人が、株と、会社に貸したお金の両方を持っていたら、二本の線は合わさって、一本になります。株主の取り分 Max[0, V − B] と、債権者の取り分 min[V, B] を足すと、どの V でも V になるからです。損益で言えば、利息の分を除けば V −（B＋E）で、折れ目の無い斜めの線です。この足し算は、図の二本の線からの算数です。
 
 合わさっても、負債が無くなるわけではありません。**損を受け持つ別の人がいないので、増えた分も、減った分も、全部その人に戻ります。** 誰が負担するのか、と問えば、答えは自分になります。
-
-技術的負債や理解負債のように、未来の自分から時間を借りるときも、返すのは未来の自分です。貸し手と借り手が同じ人になります。**そう見ると、今の自分は、未来の自分への信頼を梃子にして動いています。**
-
-その信頼は、「私」の続き方への信頼でもあるのかもしれません。pjdhiro は、昨日の私とは、記憶や自我の同一性のようなもので間を埋めている、と見ています。自我の同一性も、昨日の自分が今日の自分と同じだと信じるのでなく、さも同じであるかのように感じる側で書く、という見方です。そう見ると、今の私と未来の私は、区別できるのに切り離せない二つです。貸し手と借り手の二つでない二つが、一人の中に入った形と読めます。
-
-未来の自分を信じ過ぎれば、返しが積もっていきます。先送りや過信は、この梃子が効き過ぎた姿と読めます。pjdhiro は、将来は予想できるという前提を置かない、と見ています。未来の自分への信頼も、その前提の上には立てられないのかもしれません。
 
 <details><summary>出典</summary>
 
@@ -293,7 +226,7 @@
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-<a id="db-stages"></a>負債という語も、受け取る人の発達の段階によって、返す借金に聞こえたり、進むための梃子に聞こえたりするのかもしれません。なぜこの語は、これほど響くのでしょうか。pjdhiro は、負債という語は、受け取る側に良くも悪くも響きすぎる、キャッチーで的確すぎるほどで、誰も無視できない力を持つ言葉だ、と見ています。
+<a id="db-stages"></a>負債という語も、受け取る人の発達の段階によって、返す借金に聞こえたり、進むための梃子に聞こえたりするのかもしれません。
 
 同じ言葉が、受け取る人の発達の段階によって違って受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（参考：[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)）。ここでは、その仮説を負債の語に当ててみます。次の表は、段階ごとに、推測の根拠にした原典の記述（主な不安・おそれ）と、そこから推した、負債の語のどちらの面が先に見えそうかを、一行に一対で並べたものです。段階の上下は、優劣ではありません（参考：<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>段階は、上下の優劣ではない</a>）。
 
@@ -303,7 +236,7 @@
 
 </div>
 
-表の推測を並べると、負債の語は、どの段階でも、そのとき失いたくないものに触れているように見えます。見捨てられること、確かさを失うこと、統制を失うこと、可能性を果たせないこと。どの段階の人にとっても、負債は、自分のおそれのどこかに届く語なのかもしれません。この語がこれほど響くのは、そのためではないか、と読んでみます。この読みは Claude の推測です。
+表の推測を並べると、負債の語は、どの段階でも、そのとき失いたくないものに触れているように見えます。見捨てられること、確かさを失うこと、統制を失うこと、可能性を果たせないこと。どの段階の人にとっても、負債は、自分のおそれのどこかに届く語なのかもしれません。この読みは Claude の推測です。
 
 使っているものを理解しきれていない差そのものに気づいたとき、それをどう扱いそうかは、「[理解負債とは](comprehension-debt-term.html#cdt-gap-stages)」の表に分けて置いています。
 
@@ -340,12 +273,18 @@ Schuld の一語が負債と罪を一緒に言うことも、その受け取ら�
 <!--CP:open-questions-->
 <!--OPEN-->
 
-- 恐れと欲を分けて持たせるしくみという読みは、愛着の論でいう安全基地（下に床があるから外へ出ていける）と、構造が似ているのか。
-- 一人の中に、貸し手のような部分と株主のような部分が一緒にいる、という見方は、心理学のどの論と照らせるのか。
 - 技術的負債や理解負債のたとえで、株主の側（線の上を取り、梃子の面を手にする人）にあたるのは誰なのか。
-- 未来の自分への信頼を梃子にする、という読みは、心理学で先送りや自己の連続性を扱う論と、どう照らせるのか。
 - 負債は、貸し手と借り手の間のほかに、どのもののあいだに立っている概念なのか。
 - 複式簿記で、一つの取引を借方と貸方に書く決まりは、原典（パチョーリの 1494 年の本など）では、どう書かれているのか。
+
+<a id="db-views"></a>次は、pjdhiro の見方です。まだ原典で照らしていないので、本文には入れず、ここに置いています。
+
+- 負債は、会計ではいつか返す借金という負の像で見られがちだが、金融では梃子でもある。負債という語が出る所は、価値の源泉でもあるのかもしれない。
+- 会計と金融の負債は、貸し倒れの側から不確かさに備える保守的な見方と、損を受け持つ人を分けて会社の価値を引き出す、社会の創造的なしくみとしての見方の、対比として読むと分かりやすい。
+- 負債は危うさを高めるので、恐れの原因であり、欲の現れでもある。
+- 損を顧客や社会にこっそり担わせることで、利益を生み出すことができる。この形に、善し悪しの判断はしない。
+- 負債は、そもそも心の話ではないか。契約・お金・知識は、その現れとして見る。
+- 負債を負ってまで進みたい駆動源は、Falling（参考：[Falling とは](falling.html)）のように止められないものかもしれない（推測として）。
 
 ## 関連
 
@@ -360,7 +299,7 @@ Schuld の一語が負債と罪を一緒に言うことも、その受け取ら�
 
 <!--CP:how-made-->
 
-負債を理解負債とは別の概念として独立したページにすること、負債を貸し手と借り手の間に置くこと、負債は返す負担であると同時に梃子でもあるという見方、負債は恐れの原因であり欲の現れでもあるという見方、会計と金融の図を二つの見方の対比として読むことは、pjdhiro の見方です。借り手は貸し手の信頼を梃子にする、貸し手と借り手が同じなら未来の自分を信頼している、という二つの読みは Claude の読みで、ページに入れることは pjdhiro が決めました。題は仮のものです。一旦の定義、数の例、「照らし合わせると」の面の多くの読みは、Claude の案と連想で、仮説として書いています。会計と金融の図・同じ人ならの段・呼び方の表・証拠金の寄り道・credit の来歴は、読み物「昔から積もった理解負債は、AI で清算されるのか」から移しました。原典は、本文を読めたものだけを使いました。
+負債を理解負債とは別の概念として独立したページにすること、負債を貸し手と借り手の間に置くこと、本文には原典で確かめられることだけを置き、pjdhiro の見方は保持論点に置くことは、pjdhiro が決めました。題は仮のものです。一旦の定義と数の例は、マートンの約束から Claude が組んだものです。会計と金融の図・同じ人ならの段・証拠金の寄り道・credit の来歴は、読み物「昔から積もった理解負債は、AI で清算されるのか」から移しました。原典は、本文を読めたものだけを使いました。
 
 ## 出典
 
