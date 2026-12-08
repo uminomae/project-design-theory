@@ -55,10 +55,20 @@ pjdhiro は、コミュニケーションを、情報処理と感情処理に分
 
 知識を受け取った人は、全部を自分で確かめて使っているわけではありません。専門家や上の人が分かっているはずだと信じて、その理解を借りて使っています。この信じ方は、知識の貸し手への信頼と呼べるかもしれません。
 
+哲学者のハードウィグ（1991）は、多くの分野で、信頼しない者は知ることができず、信頼に代わるものは多くの場合、無知だ、と書きました。心理療法の研究者のフォナギーとアリソン（2014）は、人から伝えられた知識を、信頼でき、ほかにも当てはまり、自分に関わるものとして受け取ろうとする構えを、認識の信頼と呼んでいます。
+
 詳しく読めるページ：
 
 - 「昔から積もった理解負債は、AI で清算されるのか」の節「[誰から借りているのか](comprehension-debt.html#cd-put)」：理解負債の、二つの借り方
 - 同じ読み物の節「[「誰かが分かっているはず」が退くと、どうなるのか](comprehension-debt.html#誰かが分かっているはずが退くとどうなるのか)」：知識の貸し手への信頼が退いたあと
+
+<details><summary>出典</summary>
+
+出典：[Hardwig (1991)](https://doi.org/10.2307/2027007) "The Role of Trust in Knowledge", *The Journal of Philosophy* 88(12):693–708（著者が勤めたテネシー大学の個人のサイトに置かれていた誌面の写しの [Wayback の記録](https://web.archive.org/web/20150616073635/http://web.utk.edu/~jhardwig/RoleTrust.pdf)〔2015-06-16〕で本文照合済。信頼しない者は知ることができない、は p.693、信頼に代わるものは多くの場合、無知、は p.707）／[Fonagy & Allison (2014)](https://doi.org/10.1037/a0036505) "The role of mentalizing and epistemic trust in the therapeutic relationship", *Psychotherapy* 51(3):372–380（ユニバーシティ・カレッジ・ロンドンの機関リポジトリにある[著者稿](https://discovery.ucl.ac.uk/1428567/1/Fonagy_and_Allison_Mentalizing_in_the_therapeutic_relationship_FINAL_180214_template_Applied.pdf)で本文照合済。認識の信頼の定義は著者稿 p.4）。
+
+原文：「In most disciplines, those who do not trust cannot know」（Hardwig 1991, p.693）／「For the alternative to trust is, often, ignorance.」（Hardwig 1991, p.707）／「an individual's willingness to consider new knowledge from another person as trustworthy, generalizable, and relevant to the self」（Fonagy & Allison 2014, 著者稿 p.4）
+
+</details>
 
 #### 同じ言葉が、受け取る人によって違って届く
 
