@@ -135,7 +135,7 @@
       "type": "concept",
       "src": "pd/knowledge/research/comprehension-debt-term/READER-comprehension-debt-term.md",
       "html": "pd/reader/comprehension-debt-term.html",
-      "words": ["comprehension-debt-term"],
+      "words": ["comprehension-debt-term", "comprehension-debt-gap"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "no", "shadow-details": "no", "definition": "no", "facets": "no", "five-stages": "no", "in-this-site": "no", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "no", "sources": "yes", "aside": "no"},
       "override": {
@@ -580,7 +580,7 @@
       "type": "concept",
       "src": "pd/knowledge/research/debt/READER-debt.md",
       "html": "pd/reader/debt.html",
-      "words": [],
+      "words": ["comprehension-debt"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "yes", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "yes"},
       "override": {

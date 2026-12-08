@@ -275,9 +275,38 @@
 <!--CP:stage-reception-->
 <!--OPEN-->
 
-<a id="db-stages"></a>負債という語も、受け取る人の発達の段階によって、返す借金に聞こえたり、進むための梃子に聞こえたりするのかもしれません。この推測の表は、読み物の側に一つだけ置いています。小窓で開けます。
+<a id="db-stages"></a>負債という語も、受け取る人の発達の段階によって、返す借金に聞こえたり、進むための梃子に聞こえたりするのかもしれません。なぜこの語は、これほど響くのでしょうか。pjdhiro は、負債という語は、受け取る側に良くも悪くも響きすぎる、キャッチーで的確すぎるほどで、誰も無視できない力を持つ言葉だ、と見ています。
 
-<!--WORD-PEEK:comprehension-debt-->
+同じ言葉が、受け取る人の発達の段階によって違って受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（参考：[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)）。ここでは、その仮説を負債の語に当ててみます。次の表は、段階ごとに、推測の根拠にした原典の記述（主な不安・おそれ）と、そこから推した、負債の語のどちらの面が先に見えそうかを、一行に一対で並べたものです。段階の上下は、優劣ではありません（参考：<a href="developmental-stages.html#段階は上下の優劣ではない" data-peek-remote>段階は、上下の優劣ではない</a>）。
+
+<div id="db-stages-table" data-peek-title="「負債」の受け取られ方">
+
+<!--WORD-TABLE:comprehension-debt-->
+
+</div>
+
+表の推測を並べると、負債の語は、どの段階でも、そのとき失いたくないものに触れているように見えます。見捨てられること、確かさを失うこと、統制を失うこと、可能性を果たせないこと。どの段階の人にとっても、負債は、自分のおそれのどこかに届く語なのかもしれません。この語がこれほど響くのは、そのためではないか、と読んでみます。この読みは Claude の推測です。
+
+使っているものを理解しきれていない差そのものに気づいたとき、それをどう扱いそうかは、「[理解負債とは](comprehension-debt-term.html#cdt-gap-stages)」の表に分けて置いています。
+
+### 返せないことは、段階ごとに、どんな痛みとして受け取られるのか
+
+<a id="db-shame"></a>返せないことは、利息や取り立てだけでなく、恥や罪の感じとしても受け取られることがあります。その結びつきは、語の中にも残っています。ドイツ語の Schuld は、負債と罪（責め）の両方を言う語です。哲学者のフリードリヒ・ニーチェは、1887 年の『道徳の系譜』の第二論文で、道徳の大事な概念である Schuld（罪）は、Schulden（負債）というごく物質的な概念から出てきた、と書きました（§4）。続けて、古い取り決めの中では、返せない債務者を、債権者が自分より下のものとして見下し、痛めつけてよいとされた、とも書いています（§5）。返せないことは、見下される側に置かれることでもあった、という見方です。
+
+その痛みが恥として来るか、罪として来るかも、段階で違うのかもしれません。クック＝グロイターは、恥と罪についても、段階ごとに書いています。
+
+| 段階 | クック＝グロイターの記述 | 負債に当てると（このページの読み） |
+|---|---|---|
+| 順応 | 決まりを破ったときや、自分の行いが望まない結果を招いたときに、恥がよくある反応になる（p.32）。「〜すべき」を果たせないときの恥と気まずさは、押しつぶすほどにもなりうる（p.34） | 返せないことが、仲間の前の恥として来る |
+| 達成者 | 意図しない、避けられない結果にさえ罪を感じることがある（p.48）。目標や理想を果たせなかったことへの罪の形で、抑うつに陥る（p.50） | 返せないことが、自分の目標に対する罪として来る |
+
+Schuld の一語が負債と罪を一緒に言うことも、その受け取られ方の一つが、語の中に残った形に見えます。この重ね方は、このページの読みです。
+
+<details><summary>出典</summary>
+
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)「Nine Levels of Increasing Embrace in Ego Development」（本文で確認。表は pp.27, 34, 40, 50, 58, 72, 73, 85。恥と罪の段は p.32「Shame is a common response to transgressions and for undesired consequences of one's actions」、p.34「The sense of "shoulds" and "oughts" and sense of shame and embarrassment if those shoulds are not fulfilled can be crushing」、p.48「They now may feel guilt for consequences of actions even when these were unintentional or unavoidable」、p.50「Conscientious persons most often suffer depression in the form of guilt for not having fulfilled their goals and ideals」。頁は論文の刷りの頁）／Nietzsche『Zur Genealogie der Moral. Eine Streitschrift』第 2 版（Leipzig: C. G. Naumann, 1892。初版は 1887）の第二論文（[Internet Archive の写し](https://archive.org/details/zurgenealogieder00niet)〔ノースカロライナ大学図書館の本〕で本文を確認）。§4 の「jener moralische Hauptbegriff „Schuld" seine Herkunft aus dem sehr materiellen Begriff „Schulden" genommen hat」、§5 の「ein Wesen als ein „Untersich" verachten und misshandeln zu dürfen」。英訳は Samuel 訳『The Genealogy of Morals』（T. N. Foulis, 1913。[Project Gutenberg #52319](https://www.gutenberg.org/ebooks/52319)、本文はミラーの [gutenberg.pglaf.org](https://gutenberg.pglaf.org/5/2/3/1/52319/52319-0.txt) の写しで確認）で、訳者の注に「"schuld" means both debt and guilt」。日本語は Claude の訳
+
+</details>
 
 ## どこまでが事実で、どこからがたとえか
 

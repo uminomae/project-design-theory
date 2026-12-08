@@ -104,9 +104,27 @@
 
 </div>
 
-読み物「[昔から積もった理解負債は、AI で清算されるのか](comprehension-debt.html)」にも段階の表が二つあり、三つの表は、負債という語の響き（[返す面と進む面のどちらが先に見えるか](comprehension-debt.html#cd-stages)）、自分の中の差の扱い方（[理解が追いつかない差に気づいたとき、どう扱うか](comprehension-debt.html#cd-gap-stages)）、理解負債という名の付いた問題の受け取り方（この表）と、見るものを分けています。
-
 出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認）。表は pp.25, 32, 34, 37–38, 48, 53, 64, 71, 76。頁はこの稿の刷りの頁。日本語は Claude の訳。
+
+### 理解が追いつかない差そのものは、段階ごとにどう扱われうるか
+
+<a id="cdt-gap-stages"></a>理解負債の芯は、使っているものを理解しきれていない、という差そのものです。その差は、受け取る人の段階によって、違って受け取られそうです（参考：[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)）。次の表は、クック＝グロイターが段階ごとに書いた、人との関わり方・おそれ・対処の記述から、その差に気づいたときにどう扱いそうかを推したものです。
+
+<div id="cdt-gap-stages-table" data-peek-title="理解が追いつかない差の扱われ方">
+
+<!--WORD-TABLE:comprehension-debt-gap-->
+
+</div>
+
+扱い方が違えば、同じ差でも、表に出る時と、返され方が違ってくるのかもしれません。この読みも Claude の推測です。
+
+<details><summary>出典</summary>
+
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)「Nine Levels of Increasing Embrace in Ego Development」（本文で確認。表は pp.26, 33–34, 40, 50, 59, 68, 73。頁は論文の刷りの頁）。日本語は Claude の訳
+
+</details>
+
+段階の表は、このページの二つと「負債とは」の一つで、見るものを分けています。負債という語の響き（[返す面と進む面のどちらが先に見えるか](debt.html#db-stages)）、自分の中の差の扱い方（[すぐ上の表](#cdt-gap-stages)）、理解負債という名の付いた問題の受け取り方（[一つめの表](#cdt-stages)）です。
 
 ## 保持論点
 
