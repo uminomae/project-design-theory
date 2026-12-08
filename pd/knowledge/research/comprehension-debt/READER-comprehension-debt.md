@@ -27,12 +27,11 @@
 | 理解負債は、AI が生んだ新しい差か | 語は、AI が書いたものを理解しないまま進む危うさを指して生まれた。けれども似た差を嘆いた文は、文字の時代から書かれてきた。AI で変わったのは規模と速さ | 清算されうる負債が、時代ごとに積もっている在りか | [第一部](#part-1) |
 | 負債とは | 先に受け取り、あとで渡すと約束したもの。メリットは、まだ無い先の価値を今使い、元手より大きく動けること。デメリットは、あとで返す約束が残り、その負担が進んだあとで一気に見えること | 🚧 工事中 | [第三章](#cd-debt) |
 | 人は、なぜ負債を負うのか | メリットがあるから背負う。先へ進みたいから負う（pjdhiro） | 清算しにくさの源 | [第四章](#人はなぜ負債を負うのか) |
-| 負債は、いつか返すものなのか | いつか返すもの。返す約束が残り、負担が進んだあとで一気に見えるので、嫌に感じられる | 返して終える、の向きの元 | [第五章](#負債はいつか返すものなのか) |
-| 理解負債は、誰から借りているのか | 返す人が、借りた人と別になることがある。そのとき、ただ乗りのようなことが起き、モラルの問題になる（pjdhiro） | 畳んで引き取らせる、の向きの元 | [第六章](#理解負債は誰から借りているのか) |
-| 義務は、なぜ恐れになるのか | 負ったから恐れる。欲と恐れは、同じ負債の両面（pjdhiro） | 清算しにくさの源 | [第七章](#cd-fear) |
-| ほかの負債も、同じ形なのか | 名が似ていることとは別に、技術・組織・心・理解負債の中身を並べると、似た形が見える | 清算の向こうにあるものの広がり | [第八章](#ほかの負債も同じ形なのか) |
-| AI は、知識の負債を清算するのか | 返す・畳むに加え、土台ごと替わる向きがありうる。今は AI の波が既存のものと衝突している最中（pjdhiro）。神への信が退くと、負い目は解けることも、内へ向かうこともある（ニーチェ） | 清算は、負い目を解くことにも、内へ閉じることにもなりうる | [第九章](#ai-は何世代も積もった知識の負債を清算するのか) |
-| いま開いている差を、どう扱えるのか | 🚧 工事中。これからの対処は、まだ書けていない。ページに出た対処を、どの負債のどの範囲に効くかで並べ、昔の議論の手がかりと、同じ AI が差を広げる向きにも埋める向きにも効く、という読みまでを置いている | 清算を待つあいだの、差の扱い方 | [第十章](#いま開いている差をどう扱えるのか) |
+| 負債は、どう返すのか | 借りた人が、いつか返すもの。負担が進んだあとで一気に見えるので、嫌に感じられる。負担する人が、借りた人と別になることがあり、そのとき、ただ乗りのようなことが起き、モラルの問題になる（pjdhiro） | 返して終える・畳んで引き取らせる、の向きの元 | [第五章](#cd-return) |
+| 義務は、なぜ恐れになるのか | 負ったから恐れる。欲と恐れは、同じ負債の両面（pjdhiro） | 清算しにくさの源 | [第六章](#cd-fear) |
+| ほかの負債も、同じ形なのか | 名が似ていることとは別に、技術・組織・心・理解負債の中身を並べると、似た形が見える | 清算の向こうにあるものの広がり | [第七章](#ほかの負債も同じ形なのか) |
+| AI は、知識の負債を清算するのか | 返す・畳むに加え、土台ごと替わる向きがありうる。今は AI の波が既存のものと衝突している最中（pjdhiro）。神への信が退くと、負い目は解けることも、内へ向かうこともある（ニーチェ） | 清算は、負い目を解くことにも、内へ閉じることにもなりうる | [第八章](#ai-は何世代も積もった知識の負債を清算するのか) |
+| いま開いている差を、どう扱えるのか | 🚧 工事中。これからの対処は、まだ書けていない。ページに出た対処を、どの負債のどの範囲に効くかで並べ、昔の議論の手がかりと、同じ AI が差を広げる向きにも埋める向きにも効く、という読みまでを置いている | 清算を待つあいだの、差の扱い方 | [第九章](#いま開いている差をどう扱えるのか) |
 | 心の成長にも、負債は残るのか | 一つの科目に打ち込んだ年月に、育ったものと、あとに残ったものがある。超えたものは消えずに残り、返し方は人それぞれにありうる | 一人の人生の中にも、清算されうる負債が残る | [第四部](#part-4) |
 
 </div>
@@ -118,7 +117,7 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 <details><summary>出典</summary>
 
-出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、卸の値下げが知られる速さは p.105 の「every cut in prices in wholesale lines in the smallest of any of the Western cities, becomes known in less than an hour all over the Union」、求めと耐える力の差は p.138 の「The capacity of the nervous system for sustained work and worry has not increased in proportion to the demands for work and worry that are made upon it」「under the press and stimulus of the telegraph and railway, the methods and incitements of brain-work have multiplied far in excess of average cerebral development」）／Erasmus『Adagiorum chiliades quatuor cum sesquicenturia』（Oliva Roberti Stephani, 1558。ナポリ国立図書館の本を走査した [Internet Archive の写し](https://archive.org/details/bub_gb_q9o5RQWC6M8C)で本文を確認）の「Festina lente」（ゆっくり急げ。Chil. II, Cent. I, 1）の項。「Iam typographorum innumerabilis turba contundit omnia, praesertim apud Germanos」「Vbi terrarum non volitant nouorum libellorum examina? quorum si singuli adferrent aliquid scitu dignum, tamen ipsa turba studiis vehementer officeret」「horum turba facit vt frugiferis etiam libellis suus pereat fructus」。horum が指すのは、直前に並ぶ「ineptis, indoctis, maledicis, famosis, rabiosis, impiis ac seditiosis」の小冊子。この段が何年の版で足されたかは確かめていない／Keynes『The General Theory of Employment, Interest and Money』（Macmillan, 1936。インドのデジタル図書館の [Internet Archive の写し](https://archive.org/details/in.ernet.dli.2015.50092)で本文を確認）の第 12 章。所有と経営の分かれは p.150 の「With the separation between ownership and management which prevails to-day and with the development of organised investment markets」、知識が減ったことは p.153 の「the element of real knowledge in the valuation of investments by those who own them or contemplate purchasing them has seriously declined」／Bush「As We May Think」*The Atlantic Monthly*, 1945 年 7 月号（The Atlantic の許しを得て載せた、と頭に書かれた写しを、W3C が [自分のサイト](https://www.w3.org/History/1945/vbush/vbush.txt) に置いたもので本文を確認。頁は無い）の第 1 節。「There is a growing mountain of research」「The investigator is staggered by the findings and conclusions of thousands of other workers - conclusions which he cannot find time to grasp」「publication has been extended far beyond our present ability to make real use of the record. The summation of human experience is being expanded at a prodigious rate」「the same as was used in the days of square-rigged ships」／Carr「Is Google Making Us Stupid? What the Internet is doing to our brains」*The Atlantic*, 2008 年 7・8 月号（出版社のページは今は購読の案内が出て途中から読めないので、[Wayback に残る出版社のページ（2012-08-17 の記録）](https://web.archive.org/web/20120817064752/http://www.theatlantic.com:80/magazine/archive/2008/07/is-google-making-us-stupid/306868/)で本文を確認。頁は無い）の、冒頭の HAL の段のあとの三段。「searching and surfing and sometimes adding to the great databases of the Internet」「The Web has been a godsend to me as a writer」「Research that once required days in the stacks or periodical rooms of libraries can now be done in minutes」「Now my concentration often starts to drift after two or three pages」「But that boon comes at a price」「what the Net seems to be doing is chipping away my capacity for concentration and contemplation」／Gandhi『Indian Home Rule』Fifth Edition, Ganesh & Co., Madras, 1922（1909 年にグジャラート語で書かれた『ヒンド・スワラージ』の英訳。[Project Gutenberg の写し](https://www.gutenberg.org/ebooks/40461)で本文を確認。鉄道は Chapter IX「The Condition of India (Continued): Railways」の「It must be manifest to you that, but for the railways, the English could not have such a hold on India as they have.」、体の限りと途方に暮れることは Chapter X「The Condition of India (Continued): The Hindus and the Mahomedans」の「man is so made by nature as to require him to restrict his movements as far as his hands and feet will take him」「God set a limit to a man's locomotive ambition in the construction of his body.」「In thus attempting the impossible, man comes in contact with different natures, different religions and is utterly confounded.」）／マートンで、株主が足りない分まで払わないのは、有限責任を置く p.453 と、満期の取り分 Max[0, V − B] の p.454（書誌は章「[理解負債は、誰から借りているのか](#cd-finance)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
+出典：Carlyle「Signs of the Times」*Edinburgh Review*, 1829（『Critical and Miscellaneous Essays』Vol. I〔Chapman & Hall の Shilling Edition〕の [Internet Archive の写し](https://archive.org/details/criticalmiscella0001carl)で本文を確認。機械の時代と暮らしが良くなったことは pp.100–101 の「It is the Age of Machinery, in every outward and inward sense of that word」「the living artisan is driven from his workshop, to make room for a speedier, inanimate one」、内の働きも機械では同じ頁の「Not the external and physical alone is now managed by machinery, but the internal and spiritual also」、頭と心は p.103 の「Men are grown mechanical in head and in heart, as well as in hand」）／Beard『American Nervousness: Its Causes and Consequences』Putnam, 1881（[Internet Archive の写し](https://archive.org/details/cu31924031269248)〔コーネル大学図書館〕で本文を確認。五つの特徴は序文 p.vi の「The chief and primary cause of this development and very rapid increase of nervousness is modern civilization, which is distinguished from the ancient by these five characteristics: steam-power, the periodical press, the telegraph, the sciences, and the mental activity of women」、卸の値下げが知られる速さは p.105 の「every cut in prices in wholesale lines in the smallest of any of the Western cities, becomes known in less than an hour all over the Union」、求めと耐える力の差は p.138 の「The capacity of the nervous system for sustained work and worry has not increased in proportion to the demands for work and worry that are made upon it」「under the press and stimulus of the telegraph and railway, the methods and incitements of brain-work have multiplied far in excess of average cerebral development」）／Erasmus『Adagiorum chiliades quatuor cum sesquicenturia』（Oliva Roberti Stephani, 1558。ナポリ国立図書館の本を走査した [Internet Archive の写し](https://archive.org/details/bub_gb_q9o5RQWC6M8C)で本文を確認）の「Festina lente」（ゆっくり急げ。Chil. II, Cent. I, 1）の項。「Iam typographorum innumerabilis turba contundit omnia, praesertim apud Germanos」「Vbi terrarum non volitant nouorum libellorum examina? quorum si singuli adferrent aliquid scitu dignum, tamen ipsa turba studiis vehementer officeret」「horum turba facit vt frugiferis etiam libellis suus pereat fructus」。horum が指すのは、直前に並ぶ「ineptis, indoctis, maledicis, famosis, rabiosis, impiis ac seditiosis」の小冊子。この段が何年の版で足されたかは確かめていない／Keynes『The General Theory of Employment, Interest and Money』（Macmillan, 1936。インドのデジタル図書館の [Internet Archive の写し](https://archive.org/details/in.ernet.dli.2015.50092)で本文を確認）の第 12 章。所有と経営の分かれは p.150 の「With the separation between ownership and management which prevails to-day and with the development of organised investment markets」、知識が減ったことは p.153 の「the element of real knowledge in the valuation of investments by those who own them or contemplate purchasing them has seriously declined」／Bush「As We May Think」*The Atlantic Monthly*, 1945 年 7 月号（The Atlantic の許しを得て載せた、と頭に書かれた写しを、W3C が [自分のサイト](https://www.w3.org/History/1945/vbush/vbush.txt) に置いたもので本文を確認。頁は無い）の第 1 節。「There is a growing mountain of research」「The investigator is staggered by the findings and conclusions of thousands of other workers - conclusions which he cannot find time to grasp」「publication has been extended far beyond our present ability to make real use of the record. The summation of human experience is being expanded at a prodigious rate」「the same as was used in the days of square-rigged ships」／Carr「Is Google Making Us Stupid? What the Internet is doing to our brains」*The Atlantic*, 2008 年 7・8 月号（出版社のページは今は購読の案内が出て途中から読めないので、[Wayback に残る出版社のページ（2012-08-17 の記録）](https://web.archive.org/web/20120817064752/http://www.theatlantic.com:80/magazine/archive/2008/07/is-google-making-us-stupid/306868/)で本文を確認。頁は無い）の、冒頭の HAL の段のあとの三段。「searching and surfing and sometimes adding to the great databases of the Internet」「The Web has been a godsend to me as a writer」「Research that once required days in the stacks or periodical rooms of libraries can now be done in minutes」「Now my concentration often starts to drift after two or three pages」「But that boon comes at a price」「what the Net seems to be doing is chipping away my capacity for concentration and contemplation」／Gandhi『Indian Home Rule』Fifth Edition, Ganesh & Co., Madras, 1922（1909 年にグジャラート語で書かれた『ヒンド・スワラージ』の英訳。[Project Gutenberg の写し](https://www.gutenberg.org/ebooks/40461)で本文を確認。鉄道は Chapter IX「The Condition of India (Continued): Railways」の「It must be manifest to you that, but for the railways, the English could not have such a hold on India as they have.」、体の限りと途方に暮れることは Chapter X「The Condition of India (Continued): The Hindus and the Mahomedans」の「man is so made by nature as to require him to restrict his movements as far as his hands and feet will take him」「God set a limit to a man's locomotive ambition in the construction of his body.」「In thus attempting the impossible, man comes in contact with different natures, different religions and is utterly confounded.」）／マートンで、株主が足りない分まで払わないのは、有限責任を置く p.453 と、満期の取り分 Max[0, V − B] の p.454（書誌は章「[負債は、どう返すのか](#cd-finance)」の出典）／ゴーマン 2025 の書誌と引いた文は、[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)の出典。日本語は Claude の訳
 
 </details>
 
@@ -138,9 +137,7 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 
 <!--OPEN-->
 
-<a id="cd-debt"></a><a id="cd-merit"></a><a id="cd-demerit"></a><a id="cd-essence"></a><p class="reader-lead"><span class="reader-lead__label">この章の答え</span>負債は、先に受け取り、あとで渡すと約束したものです。メリットは、まだ無い先の価値を今使い、元手より大きく動けることです。デメリットは、あとで返す約束が残り、その負担が、進んだあとで一気に見えることです。</p>
-
-金融の目で、借りた側から見ると、負債は、まだ無い先の価値を、今のお金に替えて使うことです。借りたお金を元手に重ねて、元手より大きく動くことを、梃子（レバレッジ）と言います。その代わりに、決まった日に決まった額を返す約束が残ります。先へ進めることと、負担が見えることの間には、時間の差があります。
+<a id="cd-debt"></a><a id="cd-merit"></a><a id="cd-demerit"></a><a id="cd-essence"></a>金融の目で、借りた側から見ると、負債は、まだ無い先の価値を、今のお金に替えて使うことです。借りたお金を元手に重ねて、元手より大きく動くことを、梃子（レバレッジ）と言います。その代わりに、決まった日に決まった額を返す約束が残ります。先へ進めることと、負担が見えることの間には、時間の差があります。
 
 参考：負債とはの[一旦の定義](debt.html#db-definition)・[会計の目と、金融の目の間](debt.html#db-two-eyes)・[今と、先の間](debt.html#db-now-later)
 
@@ -151,25 +148,33 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 </a>
 </div>
 
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>負債は、先に受け取り、あとで渡すと約束したものです。メリットは、まだ無い先の価値を今使い、元手より大きく動けることです。デメリットは、あとで返す約束が残り、その負担が、進んだあとで一気に見えることです。</p>
+
 ## 人は、なぜ負債を負うのか
 
 <!--OPEN-->
 
-<a id="cd-why"></a><p class="reader-lead"><span class="reader-lead__label">この章の答え</span>人は、メリットがあるから負債を背負います。</p>
-
-pjdhiro は、先へ進みたいから負う、と見ています。負債を負ってしまう駆動源は、おそれなのか、Love なのか、とも問うています。ラットレースのような状況なのかもしれない、とも見ています。負債を負わせているのが何か、という問いは、プロジェクトを動かしているのは何か、という問いの一つの面だ、というのも pjdhiro の見方です。
+<a id="cd-why"></a>pjdhiro は、先へ進みたいから負う、と見ています。負債を負ってしまう駆動源は、おそれなのか、Love なのか、とも問うています。ラットレースのような状況なのかもしれない、とも見ています。負債を負わせているのが何か、という問いは、プロジェクトを動かしているのは何か、という問いの一つの面だ、というのも pjdhiro の見方です。
 
 参考：[負債とはの保持論点の「pjdhiro の見方」](debt.html#db-views)・[Love駆動開発の「それが、プロジェクトの駆動源である」](love-driven-dev.html#ldd-conclusion)
 
-## 負債は、いつか返すものなのか
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>人は、メリットがあるから負債を背負います。</p>
+
+## 負債は、どう返すのか
 
 <!--OPEN-->
 
-<a id="cd-return"></a><a id="cd-minus"></a><a id="cd-plus"></a><p class="reader-lead"><span class="reader-lead__label">この章の答え</span>負債は、いつか返すものです。返す約束が残り、その負担が進んだあとで一気に見えるので、負債は嫌に感じられます。</p>
+<a id="cd-return"></a><a id="cd-minus"></a><a id="cd-plus"></a>負債と聞くと、まず、いつか返さなければならない借金が思い浮かびます。返す約束が残り、その負担は、進んだあとで一気に見えます。技術的負債の語のもとになった報告で、プログラマのウォード・カニンガムは、まだ少しずれたコードに使う一分一分が、その負債の利息になる、と書きました。同じ報告で、すぐに書き直して返すなら、少しの負債は開発を速める、とも書いています。返す面と進む面は、同じ一つの負債の両面です。
 
-負債と聞くと、まず、いつか返さなければならない借金が思い浮かびます。技術的負債の語のもとになった報告で、プログラマのウォード・カニンガムは、まだ少しずれたコードに使う一分一分が、その負債の利息になる、と書きました。同じ報告で、すぐに書き直して返すなら、少しの負債は開発を速める、とも書いています。返す面と進む面は、同じ一つの負債の両面です。
+<a id="cd-other"></a><a id="cd-finance"></a><a id="cd-put"></a>ただし、負担する人が、借りた人と別になることがあります。pjdhiro は、理解負債の借り方に、二つの形があると見ています。理解する時間を、未来の自分やチームから借りれば、駄目なときの損は自分たちに戻ります。分かっているはずだという信用を、頼ってくれる人から借りれば、損は頼ってくれた人たちに移ります。
 
-参考：章「[ほかの負債も、同じ形なのか](#cd-three)」・[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)
+pjdhiro の見方では、負担する人が別になると、次のことが起きます。
+
+- ただ乗り：借りた人が先へ進み、損は、頼ってくれた人が受ける。理解しないまま出したソフトウェアのセキュリティホールの損を、顧客や社会が払うのは、その例
+- 損を隠したまま利益にできる：損を顧客や社会にこっそり担わせることで、利益を生み出すことができる
+- モラルの問題になる：損を受ける人が選んでいないまま、負担が移る
+
+参考：章「[ほかの負債も、同じ形なのか](#cd-three)」・[理解負債とは](comprehension-debt-term.html#理解負債の語は何を指すのか)・負債とはの[株主と貸し手が、同じ人なら](debt.html#db-same)・[脆弱性から、全体を知る](via-vulnerability.html)
 
 <details><summary>出典</summary>
 
@@ -177,15 +182,7 @@ pjdhiro は、先へ進みたいから負う、と見ています。負債を負
 
 </details>
 
-## 理解負債は、誰から借りているのか
-
-<!--OPEN-->
-
-<a id="cd-other"></a><a id="cd-finance"></a><a id="cd-put"></a><p class="reader-lead"><span class="reader-lead__label">この章の答え</span>負債では、返す人が、借りた人と別になることがあります。そのとき、ただ乗りのようなことが起き、モラルの問題になる、と pjdhiro は見ています。</p>
-
-pjdhiro は、理解負債の借り方に、二つの形があると見ています。理解する時間を、未来の自分やチームから借りれば、駄目なときの損は自分たちに戻ります。分かっているはずだという信用を、頼ってくれる人から借りれば、損は頼ってくれた人たちに移ります。理解しないまま出したソフトウェアのセキュリティホールの損を、顧客や社会が払うのは、後の形の例です。pjdhiro は、損を顧客や社会にこっそり担わせることで、利益を生み出すことができる、とも見ています。
-
-参考：負債とはの[株主と貸し手が、同じ人なら](debt.html#db-same)・[脆弱性から、全体を知る](via-vulnerability.html)
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>負債は、借りた人が、いつか返すものです。その負担は進んだあとで一気に見えるので、負債は嫌に感じられます。ただし、負担する人が、借りた人と別になることがあります。そのとき、ただ乗りのようなことが起き、モラルの問題になる、と pjdhiro は見ています。</p>
 
 ## 義務は、なぜ恐れになるのか
 
@@ -622,9 +619,9 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 | 借りているあいだに積もるもの（利息） | 理解が、コードの伸びに遅れていく。生成の速さで加速する（アフマド・ゴーマン） | 満たされない欲求が引き留め、固い守りが自分で続いていく（マズロー） |
 | 取り立てを先へ延ばすために払うもの（利払い） | 心の負債の列の払い方は、理解を後回しにすることなので、ここで理解負債が新しく積もる。止まると不利になるので、次も止まれない（第四章） | 前のやり方を続けるために、周りの速さに合わせて分かったことにする。遅れを見せないために、確かめずに使う |
 | 誰が負担するか | 時間を借りれば自分たち、信用を借りれば頼ってくれた人たち（pjdhiro） | 身近な人たちと、のちの本人 |
-| いつ表に出るか（満期） | コードを変える時（ゴーマン）。AI で確かめる手間が下がると、多くの人に一度に来るのかもしれない（第九章） | ストレスの下で、前の段階を使うか、そこへ戻るとき（クック＝グロイター） |
+| いつ表に出るか（満期） | コードを変える時（ゴーマン）。AI で確かめる手間が下がると、多くの人に一度に来るのかもしれない（第八章） | ストレスの下で、前の段階を使うか、そこへ戻るとき（クック＝グロイター） |
 | 返せないと、どうなるか（取り立て） | 理論を持つチームが解けると、プログラムも死ぬ（ナウア） | その段に特有の病理が現れる（ウィルバー） |
-| どう返すか（清算） | 手を入れる前に、理解する時間を払う（ゴーマン）。土台ごと替わる清算もありうる（第九章） | 触れ直して組み込み直す、別の計画へ移るなど、いくつもの道がある（ウィルバー・ユングほか） |
+| どう返すか（清算） | 手を入れる前に、理解する時間を払う（ゴーマン）。土台ごと替わる清算もありうる（第八章） | 触れ直して組み込み直す、別の計画へ移るなど、いくつもの道がある（ウィルバー・ユングほか） |
 
 </div>
 
@@ -640,7 +637,7 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 
 #### まだ確かめていないこと
 
-- AI による清算は、キーガンの言う適応の課題に当たるのか。キーガンが書いたのは大人の暮らしの課題で、AI による清算ではない。土台ごと替わる清算（第九章の畳み「知識の負債を清算するとはどういうことか」）なら当たりそうにも見えるが、確かめていない
+- AI による清算は、キーガンの言う適応の課題に当たるのか。キーガンが書いたのは大人の暮らしの課題で、AI による清算ではない。土台ごと替わる清算（第八章の畳み「知識の負債を清算するとはどういうことか」）なら当たりそうにも見えるが、確かめていない
 - 心の段階が移るあいだに、理解負債は増えるのか
 - 段階ごとの差の扱い方（上の人に預ける・認めずに打ち消す・追い越そうとする。[理解が追いつかない差は、段階ごとにどう扱われうるか](comprehension-debt-term.html#cdt-gap-stages)）は、どれも差を確かめずに先へ送る形にもなりうる。それが理解負債を増やすのか
 
@@ -843,7 +840,7 @@ pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退
 
 #### 誰が享受し、誰が負担するのか
 
-仕事に打ち込んで、人に任せる力が育った年月を、会計と金融の図（[負債とは](debt.html#db-two-eyes)）に当ててみます。育った力を享受するのは、本人と、仕事の場の人たちです。後回しにした時間を負担するのは、身近な人たちと、のちの本人です。第六章「[理解負債は、誰から借りているのか](#cd-put)」の言い方で言えば、今の自分が先へ進む面を受け、未来の自分が返す面を受ける形に、身近な人へ移した分が重なります。この当て方は、このページの読みです。
+仕事に打ち込んで、人に任せる力が育った年月を、会計と金融の図（[負債とは](debt.html#db-two-eyes)）に当ててみます。育った力を享受するのは、本人と、仕事の場の人たちです。後回しにした時間を負担するのは、身近な人たちと、のちの本人です。第五章「[負債は、どう返すのか](#cd-put)」の言い方で言えば、今の自分が先へ進む面を受け、未来の自分が返す面を受ける形に、身近な人へ移した分が重なります。この当て方は、このページの読みです。
 
 #### 返すとは、何をすることか
 
