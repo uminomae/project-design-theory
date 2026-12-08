@@ -608,6 +608,22 @@ Anthropic が自社のエンジニアと研究者を調べた報告は、監督�
 
 </details>
 
+#### 差を生んだ道具は、その差への対処にも使われてきたのか
+
+<a id="cd-hoko"></a>差を嘆いた人が、同じ文書の中で、道具が益にも働くことや、道具による対処を書いている例が、過去にもあります。
+
+- 文字：テウトは文字を記憶と知恵の薬として差し出し、王は、思い出させることの薬で、知恵の見かけを与える、と言い直した。同じ薬の語が、効くものと害になるものの両方を指す（上の畳み「道具が益にも害にもなる話」）
+- 研究の記録：ブッシュは、出版が記録を本当に使う力をはるかに越えて広がった、と書いた同じ節で、新しい強力な道具（光電管・写真・真空管・継電器など）が使われ始め、科学の記録の扱い方を変える兆しがある、と書いている
+- 情報の豊かさ：サイモンは、情報を処理する仕組みが注意の求めを減らすのは、作り出すより多く吸い込むときだけだ、と書いている（上の表）
+
+過去にもこうした例があるなら、AI も、差を広げる矛にも、差を埋める盾にも使えるかもしれない、と pjdhiro は見ています。この形を、pjdhiro は、矛と盾が同じ能力を持つ、と言います。同じ能力が矛にも盾にもなることは、過去と同じかもしれない、とも見ています。
+
+<details><summary>出典</summary>
+
+出典：Bush「As We May Think」の第 1 節（書誌は章「[社会が変わるたびに、同じ形の差は起きてきたか](#cd-eras)」の出典）。「publication has been extended far beyond our present ability to make real use of the record」「But there are signs of a change as new and powerful instrumentalities come into use」「there are plenty of mechanical aids with which to effect a transformation in scientific records」。日本語は Claude の訳
+
+</details>
+
 <a id="cd-object"></a>認知の降伏は、AI の出力に、判断と努力と責任を委ね、確かめないまま自分の推論の代わりに受け取ってしまう傾向です。理解負債が見えにくいのは、AI の出力の一部を、眺められるもの（客体）として扱えないまま、それに動かされて使っているからかもしれません（参考：[認知の降伏とは](cognitive-surrender.html#cs-debt)）。
 
 ### <span class="toc-sec"></span>これから、何が起きるのか
