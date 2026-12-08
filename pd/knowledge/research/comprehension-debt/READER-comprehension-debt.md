@@ -146,6 +146,13 @@ pjdhiro は、高い段階で生まれた言葉が、唯一の正解として消
 </ul>
 </div>
 
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="debt.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/debt.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">負債とは</span><span class="reader-linkcard__sub">負債は、誰と誰の間の、どんな約束なのでしょうか。なぜ、返す負担にも、先へ進む梃子にも見えるのでしょうか。</span><span class="reader-linkcard__url">project-design-theory/reader/debt.html</span></span>
+</a>
+</div>
+
 <!--/PARTLEAD-->
 
 ## 人は、なぜ負債を負うのか
