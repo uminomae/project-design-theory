@@ -92,6 +92,7 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | 処理 | Processing |  | 200 | 332 |  | 13 | 11 | 600 | end | 0.7 |  |  |  |
 | 出力 | Output |  | 200 | 452 |  | 13 |  | 600 | end | 0.7 |  |  |  |
 | ハズレも、後の意思決定に反映される↗ | Misses, too, shape later decisions↗ | reader/love-driven-dev.html#ldd-grow-age | 200 | 468 |  | 10 |  |  | end |  |  | 見方 | 深さ優先探索アルゴリズムのようなイメージです。ハズレを前提に全探索していくようなことがあると思います。完璧ではありません。しかし、後の意思決定に反映されます。言語でくくるなら「経験」や「失敗」と呼ばれたりします。開発に必要な資源という意味です。 |
+| 起業家自身を回転させる↗ | Rotating the entrepreneur themself↗ | reader/julia-potential.html#jp-square | 200 | 481 |  | 10 |  |  | end |  |  | 見方 | 起業家自身を回転させる、とは、周囲から見ると、「人に会って決める」を繰り返す、のようなシンプルな繰り返しに見える。でもそれは、認知できるものとしてそうで、実際は認知し得ないものも含まれるし、その存在は言語化できずに、認知されるものだけが切り取られる。 |
 | 認知 | Cognition |  | 420 | 179 |  | 11 |  |  | middle |  |  |  |  |
 | 身体や神経の信号 | Body and nerve signals |  | 420 | 202 |  | 10 |  |  | middle | 0.85 |  |  |  |
 | 瞑想は bzero()↗ | Meditation is bzero()↗ | reader/shikan.html#sk-pjdhiro | 340 | 228 |  | 10 |  |  |  |  |  | たとえ | 瞑想は C 言語の bzero() 関数、memset(0) のようなものです。変化があるかないかを識別しやすくする。雑念のようなものが立てる 1 をポーリングするような。止観はそんな感じです。 |
@@ -138,6 +139,7 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | 日本語 | 英語 | 行き先 | x | y | xEn | 字 | 英字 | 太さ | 寄せ | 淡さ | 役 | 見出し | 言葉 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 創造とは、波間の渦のよう↗ | Creation is like a vortex between waves↗ | cs/reader/wave-vortex.html | 872 | 630 |  | 11 |  |  | end |  |  | 直観 | 「宇宙が海の渦のような現象でできている」「創造とは波間の渦のよう」 |
+| 禅は、単位円のようなものを表す↗ | Zen expresses something like the unit circle↗ | reader/euler-unfolded.html#eo-zen | 872 | 648 |  | 10 |  |  | end |  |  | 見方 | 禅は単位円のようなものを表してると、勝手に思ってた。 |
 
 ### 凡例
 
