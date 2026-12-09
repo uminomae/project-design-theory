@@ -25,9 +25,9 @@
 | JS なしで読める本文 | 芯の定義・問い・主な行き先が、静的な HTML の見える文にある | ○ | ○ | ○ | ○ 五段の一文の定義と定義のページへのリンクを静的に置き、JS がタイムラインに置き換える（12-03） | ○ |
 | 隠した要約 | 置かない。置くなら、見える本文と同じことだけ | ○ 置いていない | △ `#llm-summary`（決めで変えない・#228） | △ `#llm-summary` | ○ `#seo-content-summary` を外した（12-03） | ○ |
 | noscript | JS の要る部品があるページは、代わりの行き先を置く。行き先は JS の要らないもの | ○ | — 本文が静的 | — 本文が静的 | ○ 30 分野は md へ（`generate-static-nav.mjs`） | — 本文が静的 |
-| robots・noindex | 工事中＝noindex、随時更新中＝検索に出す（`writing.md` §6-7）。帯・JSON-LD・sitemap・llms とそろう | ○ 出す | ○ 出す | ○ noindex（工事中。外すかは #229 の判断） | ○ 出す | ○ 出す |
+| robots・noindex | 工事中＝noindex、随時更新中＝検索に出す（`writing.md` §6-7）。帯・JSON-LD・sitemap・llms の節とそろう。noindex は検索エンジンに出さないためだけのもの（2026-12-09） | ○ 出す | ○ 出す | ○ noindex（工事中。外すかは #229 の判断） | ○ 出す | ○ 出す |
 | sitemap | 検索に出すページは、その場所の sitemap に入る。lastmod は中身が変わったときだけ | ○ `pd/sitemap.xml` | ○ 日英 | — noindex | ○ `cs/sitemap.xml` | ○ 日英 |
-| llms.txt・llms-full.txt | 検索に出すページは入り、説明は meta と食い違わない。noindex のページは入れない | ○ | ○ | — noindex | ○ `cs/llms.txt`・`pd/llms.txt` の Related | ○ |
+| llms.txt・llms-full.txt | 検索に出すページは入り、説明は meta と食い違わない。noindex（工事中）のページも、LLM が読めるように「工事中（下書き・検索には出さない）」の別の節に入れる（`scripts/llms-drafts.mjs`・2026-12-09）。検索に出す節の一覧には置かない | ○ | ○ | ○ 工事中の節 | ○ `cs/llms.txt`・`pd/llms.txt` の Related | ○ |
 | hreflang | 英語版が別の URL にあるときだけ、ja・en・x-default | — 英語は同じ URL（`?lang=en`）で canonical が HOME | ○ ja・en・x-default | — 英語版なし | — HOME と同じ | ○ ja・en・x-default（12-03 に x-default） |
 | 入口どうしのリンク | 四つの入口から、ほかの入口と定義の着地へ、静的な `<a href>` で行ける | ○ | ○ | ○ | ○ 定義のページへの素のリンク（12-03）・Love駆動開発・HOME | ○ |
 | 書き手の断り | AI が書いていることが見える所にある（読み物は文責の行にモデル。`writing.md` §6-8） | ○ 頭のラベル（人と AI の両方が読むサイトであることも、同じ一行に書く。12-05） | ○ 文責の行（モデル）と最終レビュー（まだ受けていない）（12-04・頭の注意書きの四行の決まり） | ○ 文責の行と最終レビュー | ○ 頭の一行（HOME と同じ形） | ○ |
@@ -47,8 +47,8 @@
 | ページ | 状態（12-03・波間の渦は 12-09） |
 |---|---|
 | 調査の経緯 `cs/reader/research-history.html` | 随時更新中で検索に出す。Article の JSON-LD・twitter・article:modified_time を足し（12-03）、帯を「随時更新中（ベータ版）」の形にした |
-| 創造の駆動源は何？ `cs/reader/creative-drivers.html` | 工事中で noindex。JSON-LD は Draft。帯を「🚧 工事中です。」の形にした（12-03） |
-| 波間の渦 `cs/reader/wave-vortex.html` | 工事中で noindex（12-09）。HOME の探索ログの一枚で、探索ログは検索に出さないため。帯を「🚧 工事中です。」、JSON-LD を Draft にし、`cs/sitemap.xml`・`cs/llms.txt`・`cs/llms-full.txt` から外した。12-03 には随時更新中で検索に出していた |
+| 創造の駆動源は何？ `cs/reader/creative-drivers.html` | 工事中で noindex。JSON-LD は Draft。帯を「🚧 工事中です。」の形にした（12-03）。`cs/llms.txt`・`cs/llms-full.txt` の工事中の節に入れた（12-09） |
+| 波間の渦 `cs/reader/wave-vortex.html` | 工事中で noindex（12-09）。HOME の探索ログの一枚で、探索ログは検索に出さないため。帯を「🚧 工事中です。」、JSON-LD を Draft にし、`cs/sitemap.xml` と、`cs/llms.txt`・`cs/llms-full.txt` の検索に出す節から外した（llms は同じ日に工事中の節へ入れ直した）。12-03 には随時更新中で検索に出していた |
 | 原典の台帳 `cs/sources.html` | noindex。入口から素のリンクがある。canonical・description は無い |
 
 ## 4. 記録
@@ -58,3 +58,4 @@
 | 2026-12-03 | 表を作った。創造とはの入口を物差しで照らして直した（上の表の「12-03」）。判断：題に問いを足す（A）・波間の渦は随時更新中にそろえて検索に残す・入口の一息の答えは置かない（今のまま） |
 | 2026-12-05 | HOME に共有画像（`pd/assets/ogp/home.jpg`）を置き、twitter:card を summary_large_image にした。og:site_name を pd のページ全部で「pjdhiro — Project Design」にした（判断のページで pjdhiro が選んだ）。同じ日に、検索の一覧のサイト名が「GitHub Pages documentation」と出ていたため、サイト名を「Project Design - pjdhiro」に改め、HOME の WebSite の名・ドメインの根（uminomae.github.io）の WebSite の名・og:site_name もそろえた。HOME の題を「プロジェクトデザイン — … \| pjdhiro」にし、見えない h1 の名を「プロジェクトデザイン」にした |
 | 2026-12-09 | HOME の探索ログのカードが指す読み物 8 枚を、検索に出さないことにした（AI の答えの記録で、確かめきれていないため。`docs/rules/decisions.md` の探索ログの検索の行）。5 枚はもとから工事中・noindex だった。残りの 3 枚（愛は、重力に似ていないか・なぜ 3 と 7 だけが特別なのか・波間の渦）を工事中・noindex・JSON-LD の Draft に戻し、`pd/sitemap.xml`・`pd/llms.txt`・`pd/llms-full.txt`・`cs/sitemap.xml`・`cs/llms.txt`・`cs/llms-full.txt`・HOME の JSON-LD と `#seo-content-summary` から外した |
+| 2026-12-09 | noindex は検索エンジンに出さないためだけのものとし、LLM には読ませることにした。工事中・noindex の公開ページ（pd 105 枚・cs 2 枚）を、`pd/llms.txt`・`pd/llms-full.txt`・`cs/llms.txt`・`cs/llms-full.txt` の終わりの「工事中（下書き・検索には出さない）」の節に入れた。節は `scripts/llms-drafts.mjs` が題と meta description から作り、check.sh が古さと、検索に出す節の一覧に置いたものを止める。sitemap・HOME の JSON-LD・`#seo-content-summary` には今までどおり入れない。上の行の探索ログ 8 枚も、この節で読める |

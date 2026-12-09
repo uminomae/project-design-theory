@@ -187,7 +187,8 @@ function renderMarkdownNav(groups, localPages) {
       lines.push(`- ${parts.join(' · ')}`);
     }
   }
-  // llms.txt には sitemap と同じく、索引対象（noindex でない）の cs 静的ページだけを載せる
+  // static-nav の一覧には、sitemap と同じく、検索に出す（noindex でない）cs の静的ページだけを載せる。
+  // noindex（工事中）のページは、scripts/llms-drafts.mjs が同じ llms.txt の「工事中」の節に置く（2026-12-09）
   const indexable = localPages.filter((page) => !page.noindex);
   if (indexable.length) {
     lines.push('');
@@ -312,7 +313,7 @@ async function main() {
 
   const linkCount = groups.reduce((sum, group) => sum + group.items.reduce((n, item) => n + Number(Boolean(item.ja)) + Number(Boolean(item.en)), 0), 0);
   console.log(`Report links: ${linkCount} (${groups.map((group) => `${group.headingEn}: ${group.items.length}`).join(', ')})`);
-  console.log(`Local pages: ${localPages.map((page) => `${page.relPath}${page.noindex ? ' [noindex: not in sitemap/llms.txt]' : ''}`).join(', ') || 'none'}`);
+  console.log(`Local pages: ${localPages.map((page) => `${page.relPath}${page.noindex ? ' [noindex: not in sitemap; llms.txt の工事中の節は scripts/llms-drafts.mjs]' : ''}`).join(', ') || 'none'}`);
   for (const warning of warnings) console.warn(`WARN: ${warning}`);
 
   const stale = outputs.filter((output) => output.before !== output.after);

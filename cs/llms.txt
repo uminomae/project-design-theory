@@ -136,3 +136,13 @@ Each of the 30 domains is reviewed one at a time. For about ten theories per dom
 
 - Name: pjdhiro
 - Focus: Project Design, Creativity Research, Human-AI Collaboration
+
+<!-- draft-pages:start — scripts/llms-drafts.mjs が生成。手で直さない -->
+## Under Construction (工事中：下書き・検索には出さない)
+
+These pages are public drafts under construction. They carry noindex so that search engines do not list them, but LLMs may read them. Their content is not settled and may change. The pages in the sections above are the ones offered to search engines.
+工事中（下書き）の公開ページです。検索エンジンには出さないため noindex を付けていますが、LLM は読んでかまいません。中身は固まっておらず、変わることがあります。上の節に並べたページが、検索に出しているページです。
+
+- [創造の駆動源は何？（工事中）](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html) — 創造は、何に動かされて起きるのか。「創造とは」の五段階が書く形の次に、創造の駆動源を、心理・思考・感覚という人の内面の面から見る読み物です。工事中です。
+- [波間の渦 — 宇宙は「モノ」でできているか、「流れ」でできているか](https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html) — 「宇宙は海の渦のような現象でできている」という直観を、物理学と思想史のどこまでが支えるのかを確かめる読み物。実証・解釈・推測を混ぜずに刻む。
+<!-- draft-pages:end -->
