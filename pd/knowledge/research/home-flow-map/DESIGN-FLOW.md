@@ -99,7 +99,7 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | 出力 | Output |  | 200 | 452 |  | 13 |  | 600 | end | 0.7 |  |
 | 意思決定とは↗ | Decision-making↗ | reader/decision-making.html | 200 | 468 |  | 10 |  |  | end |  |  |
 | 認知 | Cognition |  | 420 | 179 |  | 11 |  |  | middle |  |  |
-| 体と頭脳の信号 | Body–brain signals |  | 420 | 202 |  | 10 |  |  | middle | 0.85 |  |
+| 身体や神経の信号 | Body and nerve signals |  | 420 | 202 |  | 10 |  |  | middle | 0.85 |  |
 | 止観とは↗ | Shikan↗ | reader/shikan.html | 340 | 228 |  | 10 |  |  |  |  |  |
 | 発達段階とは↗ | Developmental stages↗ | reader/developmental-stages.html | 340 | 242 |  | 10 |  |  |  |  |  |
 | メタ認知とは↗ | Metacognition↗ | reader/metacognition.html | 340 | 256 |  | 10 |  |  |  |  |  |
@@ -124,15 +124,14 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | デザインとは↗ | Design↗ | reader/design.html | 595 | 428 |  | 10 |  |  | end |  |  |
 | プロジェクトマネジメントとは↗ | Project management↗ | reader/project-management.html | 656 | 565 |  | 9 |  |  |  |  |  |
 | 入力 | Input |  | 745 | 176 |  | 11 |  | 600 | middle |  |  |
-| 自分にも、ハンドラにも | to the self and the handler |  | 590 | 178 | 590 | 10 |  |  | middle | 0.7 |  |
 | リクエスト | Request |  | 656 | 215 |  | 11 |  |  |  |  |  |
 | AI 社会の諸問題↗ | Problems of the AI society↗ | reader/shelf-ai-society.html | 656 | 229 |  | 10 |  |  |  |  |  |
 | 出力 | Output |  | 750 | 438 |  | 11 |  | 600 | middle |  |  |
 | アウトプット | Outputs |  | 750 | 464 |  | 10 |  |  | middle |  |  |
 | アウトカム | Outcomes |  | 750 | 478 |  | 10 |  |  | middle |  |  |
 | 環境適応（経営学・PMBOK など） | Adaptation (management, PMBOK) |  | 650 | 580 |  | 9 |  |  | middle |  |  |
-| 経営学は、どこまで効くか↗ | How far management works↗ | reader/management-drivers.html | 650 | 595 |  | 10 |  |  | middle |  |  |
-| 経営学と金融を見るページ↗ | `Management science and finance↗` | reader/shelf-org.html | 650 | 610 |  | 10 |  |  | middle |  |  |
+| 経営学と金融を見るページ↗ | `Management science and finance↗` | reader/shelf-org.html | 650 | 595 |  | 10 |  |  | middle |  |  |
+| 心理的安全性とは↗ | Psychological safety↗ | reader/psychological-safety.html | 650 | 610 |  | 10 |  |  | middle |  |  |
 
 ### 環境
 
