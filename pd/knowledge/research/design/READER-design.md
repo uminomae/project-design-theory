@@ -14,6 +14,8 @@
 見た目の形は、デザインの一面です。辞書は、デザインには意匠と計画の二つの意味があると書いています。語の来歴をたどると、ラテン語の designare（印を付けて区切る・指し示す）と、心に抱いた考えが目に見える形に表れたものとしてのイタリア語の disegno に行き着きます。デザインの研究も、デザインを、まだ無いものを構想し、計画する働きとして論じてきました。このページは、デザインを、形や設計の大元にある働き、つまり、まだ無いものを発想し、その姿と道筋を構想し、先々に起きうることまで多くの面から配慮して決めていく働き、と一旦置きます。プロジェクトデザインの「デザイン」も、この意味で使っています。
 </div>
 
+<!--FIGURE:design-definition-->
+
 <details><summary>要点 — 定義・視点・よくある誤解・効く条件</summary>
 
 <div class="tablefit cols-2">
@@ -130,13 +132,13 @@
 
 五つの流れは、どれも、デザインを、創る・省みる・問題を解く・意味をつかむ・意味を創る、という働きの側から書いています。見た目の形は、どの流れでも、芯の語に置かれていません。一方で、経営の側の語りのうち、IDEO の仕事のやり方から出た語りは、デザインを、段取りとして持ち運べるやり方の側に寄せて語ってきました。著者たちは、ボーランドとコロピーの語りを、段取りより考え方の構えの側に寄るものとして分けています。デザインを見た目の形だけに狭める読みと、段取りのパッケージだけに狭める読みは、向きは違っても、手前の働きの広さを落とす所が似ているのかもしれません。
 
-著者たちは、サイモンのデザインの定義として、今ある状態を、より好ましい状態へ変えること、という言い方を挙げています（著者たちは、サイモンの 1996 年の版の 4 ページからの引用としていますが、その頁にこの文はありません）。サイモン自身の近い文は、同じ版の 111 ページの、みなデザインしている、という文です。
-
 <details><summary>出典</summary>
 
 出典：[Johansson-Sköldberg, Woodilla & Çetinkaya (2013)](https://doi.org/10.1111/caim.12023) "Design Thinking: Past, Present and Possible Futures", *Creativity and Innovation Management* 22(2):121–146（[教員のサイトに置かれた誌面の写し](https://www.punyamishra.com/wp-content/uploads/2018/08/Johansson-Sk%C3%B6ldberg_2013_DT_past_present_future.pdf)で本文を確認。p.121〔要旨：五つの流れは競い合わず並んで育ちうること・経営の語りは表面的で学問の根が浅く、デザイナーらしい考え方をほとんど引かないこと〕、p.122〔168 の文献〕、p.123〔二つの語りの定義。「a simplified version of 'designerly thinking'」〕、p.124〔五つの流れ・サイモンの定義の引用「the transformation of existing conditions into preferred ones」(Simon, 1996: 4)〕、p.128〔経営の側の三つの出どころ〕）。日本語の訳は Claude によります。
 
 出典：Simon (1996) *The Sciences of the Artificial*, 3rd ed., MIT Press（[コーネル大学の研究室（Architectural Robotics Lab）のサイトに置かれた写し](https://arl.human.cornell.edu/linked%20docs/Simon_Sciences_of_the_Artificial.pdf)で本文を確認。p.111〔「Everyone designs who devises courses of action aimed at changing existing situations into preferred ones.」〕、p.113〔初版の刊行は 1969 年〕、p.138〔人間の固有の研究はデザインの科学だ、の文。この版では「in large part」が付く〕）。日本語の訳は Claude によります。
+
+ヨハンソン＝シェルドベリほか（2013）は、サイモンのデザインの定義として、今ある状態を、より好ましい状態へ変えること、という言い方を、この版の 4 頁からの引用として挙げています（p.124）。その頁にこの文は無く、サイモン自身の近い文は、上の p.111 の、みなデザインしている、という文です。
 
 <p class="ps-def-head"><strong>クロス（1982）</strong>：教育に欠けている、科学と人文に並ぶ「第三の領域」（王立美術大学の研究で、アーチャーたちがデザインと呼んだもの）から、デザインに固有の知り方を論じる。</p>
 
@@ -228,9 +230,9 @@ designare の用例と、ブキャナンの論の面です。まだ建ってい�
 
 <!--OPEN-->
 
-同じ「デザイン」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここでは、構想の語を含めて見ます。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに一対で並べます。段階ごとの特徴の全体は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」に、構想の語の受け取られ方は「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」に、同じ言葉が段階で違って受け取られる、という見方がプロジェクトの話にどう関わるかは「[プロジェクトデザイン概論](susumekata.html#ps-words)」の章「プロジェクトの言葉は、なぜすれ違うのか」にあります。
+同じ「デザイン」の語も、受け取る人の発達の段階によって、違うものに聞こえるのかもしれません。ここからは、このページの推測です。推測の根拠にした、発達の研究者クック＝グロイターの記述と、行ごとに一対で並べます。段階ごとの特徴の全体は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」に、構想の語の受け取られ方は「[構想とは](kousou.html#発達段階ごとに構想はどう受け取られうるか)」に、同じ言葉が段階で違って受け取られる、という見方がプロジェクトの話にどう関わるかは「[プロジェクトデザイン概論](susumekata.html#ps-words)」の章「プロジェクトの言葉は、なぜすれ違うのか」にあります。
 
-<div id="ds-stages" data-peek-title="「デザイン」の受け取られ方（構想を含む）">
+<div id="ds-stages" data-peek-title="「デザイン」の受け取られ方">
 
 <!--WORD-TABLE:susumekata-design-->
 
