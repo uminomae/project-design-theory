@@ -9,7 +9,7 @@
 
 ## 1. 物差しと、ページごとの状態
 
-| 項目 | HOME の水準（満たす形） | HOME `pd/index.html`（12-09） | Love駆動開発 `pd/reader/love-driven-dev.html`（12-07） | 概論 `pd/reader/susumekata.html`（12-09） | 創造とは `cs/index.html`（12-03） | 五段階の定義 `cs/reader/five-stages.html`・`-en`（12-03） |
+| 項目 | HOME の水準（満たす形） | HOME `pd/index.html`（12-09） | Love駆動開発 `pd/reader/love-driven-dev.html`（12-07） | 概論 `pd/reader/susumekata.html`（12-09。2026-12-10 に検索の対象から外すと決めた：noindex のまま・sitemap に入れない） | 創造とは `cs/index.html`（12-03） | 五段階の定義 `cs/reader/five-stages.html`・`-en`（12-03） |
 |---|---|---|---|---|---|---|
 | 題（title） | 単独で何のページか分かる。名 — 副題（問い・見方） \| サイト名 | ○ | ○ | △ 副題なし。区切りが全角の「｜」 | ○ 「創造とは — 物事が生まれるとき、どんな構造と過程をたどるのか \| pjdhiro」（12-03。英語も同じ形） | ○ |
 | description | 一つだけ。日本語。冒頭に問い。見える本文と同じことを言う | ○（英語の二つ目は 11-30 に外した） | ○ | ○ | ○（12-03 に英語の二つ目を外した） | ○ |
