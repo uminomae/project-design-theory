@@ -16,7 +16,7 @@
 //  1. cs/evidence/reviewed.json の各行：id の形、file が実在、reviewed が日付。en（英語の記録）があれば en/<file> で実在。
 //  2. frontmatter：file_id（EV-Dxx）・domain_id（id と同じ）・title・last_updated・status・source_archive（実在）。
 //  3. 冒頭に文責が Claude であること。「## 一面の表」があること。
-//  4. 一面の表：見出しに 論・対立・衝突・統合・照合の状態 があり、各行の照合の状態が
+//  4. 一面の表（節の中の表すべて。典型例と Claude の判断の二つに分けることがある）：見出しに 論・対立・衝突・統合・照合の状態 があり、各行の照合の状態が
 //     sources.md §3 の四つ（本文照合済・要旨照合済・二次資料のみ・未照合）のどれかを含む。
 //     「精読ノートのみ」は「二次資料のみ（精読ノート）」と書く。
 //  5. 「判定」の列を持つ表：各行の判定が README の語（一致・言い過ぎ・取り違え・帰属違い・付け足し・抜け・未判定）で始まる。
@@ -165,9 +165,11 @@ function checkRecord(file, domainId) {
   }
 
   // 4. 一面の表
+  // 一面の表は、典型例（pjdhiro）と Claude の判断の二つに分けて置くことがある（2026-12-09）。節の中の表を全部見る。
   const faceIdx = lines.findIndex((l) => l.startsWith('## 一面の表'));
-  const faceTable = tables.find((t) => t.lineNo > faceIdx + 1 + offset);
-  if (faceIdx >= 0 && faceTable) {
+  const faceEnd = faceIdx < 0 ? -1 : lines.findIndex((l, i) => i > faceIdx && l.startsWith('## '));
+  const faceTables = faceIdx < 0 ? [] : tables.filter((t) => t.lineNo > faceIdx + 1 + offset && (faceEnd < 0 || t.lineNo < faceEnd + 1 + offset));
+  for (const faceTable of faceTables) {
     const h = faceTable.header.join(' ');
     for (const need of ['論', '対立', '衝突', '統合', '照合の状態']) {
       if (!h.includes(need)) err(file, `一面の表の見出しに「${need}」が無い（${faceTable.lineNo} 行）`);
@@ -193,7 +195,8 @@ function checkRecord(file, domainId) {
         }
       }
     }
-  } else if (faceIdx >= 0) {
+  }
+  if (faceIdx >= 0 && !faceTables.length) {
     err(file, '一面の表の下に表が無い');
   }
 
