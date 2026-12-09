@@ -10,13 +10,13 @@
 
 <!--OPEN-->
 
-次は、成人の発達の研究者クック＝グロイターの 2013 年の論文が書いた記述を、段階ごとに、面（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）ごとの箇条で全部並べたものです。記述は、原典の本文をこのページが日本語に縮めたもので、頁を添えています。面の分け方は、このページが記述を読んで付けたもので、原典の分け方ではありません。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いていますが、ここでは見出しを省いています。
+次は、成人の発達の研究者クック＝グロイターの 2013 年の論文が書いた記述を、段階ごとに、面（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）ごとの箇条で全部並べたものです。記述は、原典の本文をこのページが日本語に縮めたもので、頁を添えています。面の分け方は、このページが記述を読んで付けたもので、原典の分け方ではありません。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。ここでは共通の面の名を「不安・おそれ」とし、一部は原典の見出しを括弧で残しています。最後の二つの段階（構成への気づき・ユニティブ）の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的なものだ、と著者は断っています（p.74）。
 
 <!--STAGE-FEATURES-->
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。頁は各記述に添えた頁。頁は論文の刷りの頁）／[O'Fallon (2020)](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf)（本文で確認。達成者の先の時間の一つの記述）。段階の名は「[発達段階とは](developmental-stages.html)」の最初の章の割合の表と同じで、順も同じです。自己保護の段階から並べていて、衝動の段階は入れていません。
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。頁は各記述に添えた頁。頁は論文の刷りの頁）／[O'Fallon (2020)](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf)（本文で確認。達成者の先の時間の一つの記述）。段階は「[発達段階とは](developmental-stages.html)」の最初の章の割合の表と同じで、順も同じです（一部は、その表に並べて書かれた呼び名を使っています）。段階の特徴は衝動の段階から、言葉ごとの表は自己保護の段階から並べています。
 
 </details>
 
@@ -26,7 +26,7 @@
 
 <div id="msw-body" data-peek-title="心の状態で言葉はどう誤解されるのか">
 
-次の畳みは、言葉ごとに、「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」から推測の根拠にした記述と、そこから推した言葉の受け取られ方を、段階ごとに一行に一対で並べたものです。根拠の列の文と頁は、段階の特徴と同じです。受け取られ方は研究に書かれたものではなく、推測です。言葉ごとに根拠に選んだ面が違うので、その断りは畳みの中に書いています。
+次の畳みは、言葉ごとに、「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」から推測の根拠にした記述と、そこから推した言葉の受け取られ方を、段階ごとに、原則として一行に一対で並べたものです。根拠の列の文と頁は、段階の特徴と同じです。受け取られ方は研究に書かれたものではなく、推測です。言葉ごとに根拠に選んだ面が違うので、その断りは畳みの中に書いています。
 
 <div class="mc-tools msw-tools" id="msw-tools" hidden>
 <div class="mc-tools__row"><label class="mc-tools__label" for="msw-sort">並べ方</label><select id="msw-sort"><option value="updated">最終更新の新しい順</option><option value="updated-old">最終更新の古い順</option><option value="yomi">五十音順</option><option value="page">載っているページごと</option><option value="rows">段階の行の多い順</option><option value="basis">根拠にした記述の多い順</option></select><span class="mc-tools__count" id="msw-count" aria-live="polite"></span></div>
