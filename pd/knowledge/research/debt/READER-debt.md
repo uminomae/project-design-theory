@@ -15,6 +15,8 @@
 <p>同じ約束でも、どちらの側から見るかで、返す負担にも梃子にも見えるのではないか、とこのページは読みます。</p>
 </div>
 
+<!--FIGURE:debt-definition-->
+
 <details><summary>要点 — 語の定義・よくある誤解・このページの視点・効く条件</summary>
 
 <div class="tablefit cols-2">
