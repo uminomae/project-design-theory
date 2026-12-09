@@ -46,7 +46,7 @@
     <meta name="twitter:title" content="プロジェクト手法の適用条件">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-06">
-    <meta property="article:modified_time" content="2026-12-06">
+    <meta property="article:modified_time" content="2026-12-10">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -66,7 +66,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-06",
-          "dateModified": "2026-12-06",
+          "dateModified": "2026-12-10",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "プロジェクトマネジメントの手法"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -91,8 +91,8 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-06<br>
-                最終レビュー：まだ受けていません。<br>
+                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-10<br>
+                最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-10・版 <a href="https://github.com/uminomae/project-design-theory/blob/88aeca2a8c71ae944f18a1226d2d08724aa1ab99/pd/knowledge/research/method-conditions/READER-method-conditions.md">88aeca2a</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/method-conditions/READER-method-conditions.md">GitHub の原稿</a>
             </div>
@@ -112,7 +112,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトの進め方の手法は、論文の上で、どんな場に合うと書かれてきたのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-手法を出した論文や、手法を調べた論文の多くは、その手法が向く場と向かない場の条件を書いています。その条件には、要求の変わりやすさや規模のような環境の側と、開発者の知識と技能や経験のような人の側が入っています。2019 年の国際調査では、分析した回答の多く（732 件のうち 562 件）が、いくつかのやり方を組み合わせて使っている、と答えています。
+手法を出した論文や、手法を調べた論文の多くは、その手法が向く場と向かない場の条件を書いています。その条件には、要求の変わりやすさや規模のような環境の側と、開発者の知識と技能や経験のような人の側が入っています。ソフトウェア開発の実務家に 2017 年に聞いた国際調査（2019 年の論文）では、分析した回答の多く（732 件のうち 562 件）が、いくつかのやり方を組み合わせて使っている、と答えています。
 </div>
 
 <details class="sec" id="手法ごとの合う場と限界" open><summary>手法ごとの、合う場と限界</summary><div class="secbody">
@@ -141,7 +141,7 @@
 <p class="mc-gist">ケリーとウォーカー（1959 年）は、作業をはっきり決まった順で行うものと見て、計画と日程を分け、計画から外れたときだけ経営が動けばよい、とします。</p>
 <p class="mc-origin">原典：ケリーとウォーカー、1959 年（<a href="https://doi.org/10.1145/1460299.1460318">Kelley and Walker (1959)</a>）。デュポンで 1956 年の終わりに始めた調査から生まれた、と書きます（p.160）。</p>
 <p class="mc-h">原典の呼び名と分け方</p>
-<p class="mc-terms" id="md-cpm-terms" data-peek-title="CPM（クリティカルパス法）（ケリーとウォーカー、1959 年）">計画（planning：何をどの順で）と日程（scheduling：いつ・いくらで）を分けます（p.161）。余裕の無い作業の列を critical path と呼びます（p.163）。作業を矢印で表し、矢印の集まる点を event と呼びます。ある作業が終わり、次の作業が始まる時点です（p.161）。</p>
+<p class="mc-terms" id="md-cpm-terms" data-peek-title="CPM（クリティカルパス法）（ケリーとウォーカー、1959 年）">計画（planning：何をどの順で）と日程（scheduling：いつ・いくらで）を分けます（p.161）。始まりから終わりまで続く、余裕の無い作業の列を critical path と呼びます（p.163）。作業を矢印で表し、矢印の集まる点を event と呼びます。ある作業が終わり、次の作業が始まる時点です（p.161）。</p>
 <p class="mc-h">原典が書く、合う場と条件</p>
 <ul class="mc-list">
 <li>大きな技術のプロジェクトで、多くの部門の活動を一つの目的へ合わせることを、経営の大きな問題として扱います。<span class="mc-page">（p.160）</span></li>
@@ -159,7 +159,7 @@
 </ul>
 <p class="mc-h">その後の論文</p>
 <ul class="mc-list mc-studies">
-<li><span class="mc-role">批判</span><a href="https://www.iglc.net/papers/details/1018/pdf">Koskela, Howell, Pikas and Dave (2014)</a><br>文献を読んで、なぜ CPM が予定どおりの結果を出せないのに長く使われてきたのかを探った論文です。<span class="mc-page">（p.27）</span><br><span id="md-cpm-contract" data-peek-title="CPM（クリティカルパス法）（ケリーとウォーカー、1959 年）">建設では、CPM は作業を進める道具として受け入れられたが、早くから発注者が契約を管理する道具としても使い、そちらへ移っていった、と書きます。発注者が勧めたことが、主流になった大きな理由だ、と見ます。<span class="mc-page">（p.28・p.35）</span></span><br><span id="md-cpm-half" data-peek-title="CPM（クリティカルパス法）（ケリーとウォーカー、1959 年）">CPM の土台は、作業が決まった所要時間で進み、互いに依存し、いちばん短い順を見つければ最良の計画になる、という仮説だ、と読みます。CPM にもとづく週の計画のうち予定どおりに済む作業はおよそ半分だった、というバラードの観察を引き、最良の計画という前提が現場では成り立たない、と書きます。<span class="mc-page">（p.34）</span></span><br>前の作業が終わること以外に作業に要るものを、計算できる形にするために外したことが、作業が予定どおりに始まらない大きな原因だ、と書きます。<span class="mc-page">（p.34）</span><br><span id="md-cpm-untested" data-peek-title="CPM（クリティカルパス法）（ケリーとウォーカー、1959 年）">建設で CPM を系統立てて評価した研究は見つけにくい、と書きます。CPM は、実際に役立つかを確かめられないまま 40 年ほど使われてきた、と結びます。<span class="mc-page">（p.30・p.35）</span></span></li>
+<li><span class="mc-role">批判</span><a href="https://www.iglc.net/papers/details/1018/pdf">Koskela, Howell, Pikas and Dave (2014)</a><br>文献を読んで、なぜ CPM が予定どおりの結果を出せないのに長く使われてきたのかを探った論文です。<span class="mc-page">（p.27）</span><br><span id="md-cpm-contract" data-peek-title="CPM（クリティカルパス法）（ケリーとウォーカー、1959 年）">建設では、CPM は作業を進める道具として受け入れられたが、早くから発注者が契約を管理する道具としても使い、そちらへ移っていった、と書きます。発注者が勧めたことが、主流になった大きな理由だ、と見ます。<span class="mc-page">（p.28・p.35）</span></span><br><span id="md-cpm-half" data-peek-title="CPM（クリティカルパス法）（ケリーとウォーカー、1959 年）">CPM の土台は、作業が決まった所要時間で進み、互いに依存し、いちばん短い順を見つければ最良の計画になる、という仮説だ、と読みます。CPM にもとづく週の計画のうち予定どおりに済む作業はおよそ半分だった、というバラードの観察を引き、最良の計画という前提が現場では成り立たない、と書きます。<span class="mc-page">（p.34）</span></span><br>前の作業が終わること以外に作業に要るものを、計算できる形にするために外したことが、作業が予定どおりに始まらない大きな原因だ、と書きます。<span class="mc-page">（p.34）</span><br><span id="md-cpm-untested" data-peek-title="CPM（クリティカルパス法）（ケリーとウォーカー、1959 年）">建設で CPM を系統立てて評価した研究は見つけにくい、と書きます。CPM の模型と、それが出す最良の計画が現場で成り立つかは、経験で確かめられないまま 40 年近く過ぎた、と結びます。<span class="mc-page">（p.30・pp.34–35）</span></span></li>
 </ul>
 <p class="mc-group">このページの括り：計画を先に立てる・手法</p>
 <details class="mc-src"><summary>出典</summary>
@@ -227,7 +227,7 @@
 <p class="mc-gist">ハースノートたち（2013 年）は、先が深く不確かな長期の計画で、今すぐ取る策と、その策が目標を満たせなくなる点と、切り替えに向けた見張りを、一緒に組む方法を書きます。</p>
 <p class="mc-origin">原典：ハースノートたち、2013 年（<a href="https://doi.org/10.1016/j.gloenvcha.2012.12.006">Haasnoot, Kwakkel, Walker and ter Maat (2013)</a>）。オランダのライン川デルタの長期の水管理を例に、方法を示した論文です（p.485・p.490）。</p>
 <p class="mc-h">原典の呼び名と分け方</p>
-<p class="mc-terms" id="md-dapp-terms" data-peek-title="動的適応政策経路（DAPP）（ハースノートたち、2013 年）">策が計画の目標を満たせなくなる点を adaptation tipping point（適応の転換点）、前もって決めた策を始める条件を trigger（引き金）と呼びます（p.486）。策の使える期限を sell-by date と呼びます（p.489）。</p>
+<p class="mc-terms" id="md-dapp-terms" data-peek-title="動的適応政策経路（DAPP）（ハースノートたち、2013 年）">策が計画の目標を満たせなくなる点を adaptation tipping point（適応の転換点）、前もって決めた策を始める条件を trigger（引き金）と呼びます（p.486）。その転換点に策が達する時期、つまり策の使える期限を sell-by date と呼び、いつ達するかは将来のシナリオで変わる、と書きます（p.487・p.489）。</p>
 <p class="mc-h">原典が書く、合う場と条件</p>
 <ul class="mc-list">
 <li>気候・人口・技術・経済だけでなく、人の好みや関係者の評価も変わりうる、深く不確かな場を扱います。一つの未来に合わせた計画は、その未来が外れれば失敗しやすい、と書きます。<span class="mc-page">（p.485）</span></li>
@@ -570,7 +570,7 @@
 <article class="mc-entry" id="md-ssm" data-peek-title="ソフトシステム方法論（SSM）" data-year="1999" data-group="select" data-kind="method">
 <h3 class="mc-name">ソフトシステム方法論（SSM） <span class="mc-en">Soft Systems Methodology</span></h3>
 <p class="mc-gist">チェックランド（1999 年）は、見方のぶつかる込み入った場で、見方ごとの模型を議論の材料にし、見方のあいだの折り合いを探して、改善の行動を取れるようにする、と書きます。</p>
-<p class="mc-origin">原典：チェックランド、1999 年（<a href="https://proceedings.systemdynamics.org/1999/PAPERS/KEYNOTE3.PDF">Checkland (1999)</a>）。30 年の作り直しを振り返った基調講演の論旨を、一頁にまとめた文です。頁の代わりに節の番号で示します。</p>
+<p class="mc-origin">原典：チェックランド、1999 年（<a href="https://proceedings.systemdynamics.org/1999/PAPERS/KEYNOTE3.PDF">Checkland (1999)</a>）。30 年の作り直しを振り返った基調講演の論旨を、二頁にまとめた文です。頁の代わりに節の番号で示します。</p>
 <p class="mc-h">原典の呼び名と分け方</p>
 <p class="mc-terms" id="md-ssm-terms" data-peek-title="ソフトシステム方法論（SSM）（チェックランド、1999 年）">工学のやり方（hard）は世界をシステムと見る側、SSM（soft）は世界を問題をはらむものと見て、問う過程の方を学びのシステムとして組む側だ、と分けます（§IV）。リッチ・ピクチャー、社会と政治の分析、模型づくり、模型で議論を組むこと、などの細かな手順を持ちます（§V）。</p>
 <p class="mc-h">原典が書く、合う場と条件</p>
@@ -679,7 +679,7 @@
 
 
 <p>載せたのは、査読のある論文と会議の論文のうち、Claude が本文を開いて頁を確かめたものだけです。手法の説明は、論文が書いたことの要約で、英語の短い引用は原文のままにしています。「合う場と条件」には、著者が書いた前提と、条件で結果が変わった観測を置きます。使われた事例・広がりの記録・使っている割合の数は、「使われた事例と広がり」に分けました。</p>
-<p>一件の頭の「原典」は、手法を提唱した論文です。提唱の論文を置かなかった手法は、一件の頭に「提唱の論文は置かず」と書き、その手法を調べた論文（総説・調査・事例研究など）で示しています。「その後の論文」の欄の役の名（総説・調査・事例研究・実証・検証・批判・歴史・理論）は、論文が何をしたものかを、このページが一語で添えたものです。</p>
+<p>一件の頭の「原典」は、手法を提唱した人が書いた文です。提唱した最初の論文のほか、提唱者があとで手法を書き直した論文や、振り返った講演の要約もあり、どれかは一件の頭に書いています。提唱の論文を置かなかった手法は、一件の頭に「提唱の論文は置かず」と書き、その手法を調べた論文（総説・調査・事例研究など）で示しています。「その後の論文」は、手法が出たあとの論文で、一件の頭に置いた文より前に出たものもあります。その欄の役の名（総説・調査・事例研究・実証・検証・批判・歴史・理論）は、論文が何をしたものかを、このページが一語で添えたものです。</p>
 </div></details>
             </article>
             <footer class="reader-footer">
