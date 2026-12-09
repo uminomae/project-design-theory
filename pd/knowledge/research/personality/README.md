@@ -2,6 +2,7 @@
 
 - 読み物の正本：`READER-personality.md`（生成：`python3 pd/scripts/build-reader-lp.py` → `pd/reader/personality.html`）
 - 始まり：違和感帳 i20261113111756o5a（2026-11-13）「性格とは　というコンテンツを入れたい。独立したページがいい。既存の心理学で言われてることをまず示し、私が注目する使い方を出したい」
+- 文献の調べ：`SURVEY-enneagram-literature-20261209.md`（Alexander & Schnipke 2020 の参考文献と、エニアグラム×パーソナリティ障害・Big Five の文献。2026-12-09）
 
 ## 発言集
 

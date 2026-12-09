@@ -158,7 +158,7 @@
       endLayer();
       startLayer('legend');
       [['紫の帯：自己（境目 φ から境目 ψ まで）', '#8e2fc9'], ['　破線：混ざる・流れる／切れ目：二面・複数', '#8e2fc9'],
-        ['黄の線：Being（対象化できる範囲）', '#a87b00'], ['赤の線：Falling。i から自己へ向かう', '#e00020'],
+        ['黄の線：Being（対象化できる範囲）', '#a87b00'], ['赤の線：Falling。円の上から自己へ向かう', '#e00020'],
         ['青緑の線：同一化・境目の例（破線：混ざる・開く）', '#00848b'], ['茶の線：持つことの例（破線：所有しない愛）', '#7a4a1e'],
         ['淡い紫の線：前の段階を含む', '#a77bd0']].forEach(function (z, i) {
         o += tx([80, 300 + i * 22], z[0], 'start', z[1]);
@@ -278,5 +278,7 @@
       els.forEach(function (el) { el.textContent = '図のデータ（self-stage-circle.json）を読めませんでした。'; });
     });
   }
+  /* デザインフローの図の小窓が、あとから置いた図を描かせるときに呼ぶ（pd/src/ui/design-flow.js の FIGURE_PAGES） */
+  window.pdSelfStageCircleInit = init;
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

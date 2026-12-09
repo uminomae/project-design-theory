@@ -115,8 +115,8 @@ HOME の「デザインのフロー」に置く図の正本です。概論と Lo
 | 構想する | Envision |  | 600 | 241 |  | 12 | 11 | 700 | middle |  |  |
 | 設計する | Design |  | 600 | 295 |  | 12 | 11 | 700 | middle |  |  |
 | 実行する | Execute |  | 600 | 349 |  | 12 | 11 | 700 | middle |  |  |
-| 構想とは↗ | Envisioning↗ | reader/kousou.html | 656 | 241 |  | 10 |  |  |  |  |  |
-| デザインとは↗ | Design↗ | reader/design.html | 656 | 295 |  | 10 |  |  |  |  |  |
+| 構想とは↗ | Envisioning↗ | reader/kousou.html | 656 | 268 |  | 10 |  |  |  |  |  |
+| デザインとは↗ | Design↗ | reader/design.html | 712 | 268 | 732 | 10 |  |  |  |  |  |
 | 入力 | Input |  | 728 | 136 |  | 11 |  | 600 | middle |  |  |
 | 自分にも、ハンドラにも | to the self and the handler |  | 580 | 140 | 604 | 10 |  |  | middle | 0.7 |  |
 | リクエスト | Request |  | 606 | 170 |  | 11 |  |  |  |  |  |
