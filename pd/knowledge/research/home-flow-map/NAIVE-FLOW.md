@@ -93,7 +93,7 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | 出力 | Output |  | 200 | 452 |  | 13 |  | 600 | end | 0.7 |  |  |  |
 | ハズレも、後の意思決定に反映される↗ | Misses, too, shape later decisions↗ | reader/love-driven-dev.html#ldd-grow-age | 200 | 468 |  | 10 |  |  | end |  |  | 見方 | 深さ優先探索アルゴリズムのようなイメージです。ハズレを前提に全探索していくようなことがあると思います。完璧ではありません。しかし、後の意思決定に反映されます。言語でくくるなら「経験」や「失敗」と呼ばれたりします。開発に必要な資源という意味です。 |
 | 認知 | Cognition |  | 420 | 179 |  | 11 |  |  | middle |  |  |  |  |
-| 体と頭脳の信号 | Body–brain signals |  | 420 | 202 |  | 10 |  |  | middle | 0.85 |  |  |  |
+| 身体や神経の信号 | Body and nerve signals |  | 420 | 202 |  | 10 |  |  | middle | 0.85 |  |  |  |
 | 瞑想は bzero()↗ | Meditation is bzero()↗ | reader/shikan.html#sk-pjdhiro | 340 | 228 |  | 10 |  |  |  |  |  | たとえ | 瞑想は C 言語の bzero() 関数、memset(0) のようなものです。変化があるかないかを識別しやすくする。雑念のようなものが立てる 1 をポーリングするような。止観はそんな感じです。 |
 | 観る私と観られる私が同じになる↗ | The watching I and the watched I become one↗ | reader/metacognition.html#mc-self-object | 340 | 242 |  | 10 |  |  |  |  |  | 見方 | メタ認知とは、自分を分けていく作業でもあるはずです。止観して、自分の中を対象として指さすように観ていくと、最後に観察する私が残る。それすらも観ようとするところから、観る私と観られる私が同じになる。分けられなくなる。 |
 | 生存とは別の、信頼の信号↗ | A trust signal, apart from survival↗ | reader/love-driven-dev.html#人は生存と信頼の信号で世界を切り取る | 340 | 256 |  | 10 |  |  |  |  |  | 見方 | 多分、人間には信頼の信号を処理するような系があって重視されてる。物質的な生存とは別の。自殺もできるくらい。 |
@@ -121,7 +121,6 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | 計画も、おそれで違う意味に↗ | Plans, too, mean different things by fear↗ | reader/no-road-ahead.html#nr-plan-words | 675 | 428 |  | 10 |  |  | end |  |  | 見方 | 計画という言葉も、おそれによって違う意味になりそうですね。発達段階によって違う。 |
 | DFS に DFS が入れ子↗ | DFS nested in DFS↗ | reader/julia-potential.html#jp-rec-out | 675 | 506 |  | 10 |  |  | end |  |  | 見方 | DFS（深さ優先探索）の先で見つけたら、そこから、条件やパラメータを変えて、次の探索が違うツリーに対して始まるんじゃないかな。DFS に DFS が入れ子になっている、ということです。DFS を一回やって人生が終わり、ではないよね。 |
 | 入力 | Input |  | 825 | 176 |  | 11 |  | 600 | middle |  |  |  |  |
-| 自分にも、ハンドラにも | to the self and the handler |  | 670 | 178 |  | 10 |  |  | middle | 0.7 |  |  |  |
 | リクエスト | Request |  | 736 | 215 |  | 11 |  |  |  |  |  |  |  |
 | 思考や心理にも、脆弱性↗ | Thought and mind have vulnerabilities too↗ | reader/capacity-after-ai.html#ca-site | 736 | 229 |  | 10 |  |  |  |  |  | 見方 | 思考や心理にも脆弱性があります。不安を煽って買わせる消費や、期待を煽るバズワード。そうしたものに、他者の侵入を許してきた。人類に共通するものなのかもしれません。いずれにせよ、取り繕いはいずれバレてくる。IT だけの話ではなさそうです。「Love駆動開発」は、そうした脆弱性を見つけるウイルス検知プログラムのように役立てばと願って作っていました。まずは私自身をデバッグしつつ。 |
 | 出力 | Output |  | 830 | 438 |  | 11 |  | 600 | middle |  |  |  |  |
