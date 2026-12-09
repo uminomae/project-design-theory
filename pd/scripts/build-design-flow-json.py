@@ -6,6 +6,8 @@
 
 図は二枚（2026-12-09）：プロジェクトデザインのフロー（DESIGN-FLOW.md → design-flow.json）と、
 同じ骨格に pjdhiro の見方を置いた素朴体験の図（NAIVE-FLOW.md → design-flow-naive.json）。
+素朴体験の図は、骨格（形・矢印・リンクでない文字・viewBox）を DESIGN-FLOW.md から取り、リンクだけを自分の md に書く
+（図の設定の「骨格」。2026-12-10。二枚で違うのはリンクだけ）。
 
 正本：pd/knowledge/research/home-flow-map/DESIGN-FLOW.md（2026-12-09。pjdhiro の判断で、git に入る md を正本にした）。
 流れ：md → この script → design-flow.json → pd/scripts/build-design-flow-static.mjs（HOME・概論・独立ページの静的な写し）
@@ -93,19 +95,31 @@ def build(md):
         m = re.match(r"^- (\S+)：(.*)$", line)
         if m:
             meta[m.group(1)] = m.group(2).strip()
+    base = None
+    if "骨格" in meta:
+        # 骨格（形・矢印・リンクでない文字・viewBox）は別の md から取る。リンクだけをこの md に書く（2026-12-10）
+        base, base_groups = build(md.parent / meta["骨格"])
+        drop = {v.strip() for v in meta.get("骨格から外す文字", "").split("・") if v.strip()}
     data = {
         "_about": ABOUT.format(md=md.name, attr='="naive"' if "NAIVE" in md.name else ""),
-        "viewBox": [num(v) for v in meta["viewBox"].split()],
-        "minWidth": num(meta["minWidth"]),
+        "viewBox": base["viewBox"] if base else [num(v) for v in meta["viewBox"].split()],
+        "minWidth": base["minWidth"] if base else num(meta["minWidth"]),
         "title": {"ja": meta["題（日本語）"], "en": meta["題（英語）"]},
         "desc": {"ja": meta["説明（日本語）"], "en": meta["説明（英語）"]},
         "shapes": [], "arrows": [], "texts": [],
     }
-    for _, _, rows in tables(section(text, "形").splitlines()):
-        data["shapes"] += [conv(r, SHAPE_COLS, SHAPE_ORDER, True) for r in rows]
-    for _, _, rows in tables(section(text, "矢印").splitlines()):
-        data["arrows"] += [conv(r, ARROW_COLS, ARROW_ORDER, True) for r in rows]
     groups = []
+    if base:
+        data["shapes"], data["arrows"] = base["shapes"], base["arrows"]
+        for g in base_groups:
+            g = [o for o in g if "href" not in o and o["ja"] not in drop]
+            if g:
+                groups.append(g)
+    else:
+        for _, _, rows in tables(section(text, "形").splitlines()):
+            data["shapes"] += [conv(r, SHAPE_COLS, SHAPE_ORDER, True) for r in rows]
+        for _, _, rows in tables(section(text, "矢印").splitlines()):
+            data["arrows"] += [conv(r, ARROW_COLS, ARROW_ORDER, True) for r in rows]
     for _, _, rows in tables(section(text, "文字とリンク").splitlines()):
         groups.append([conv(r, TEXT_COLS, TEXT_ORDER, True) for r in rows])
     return data, groups

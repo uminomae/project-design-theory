@@ -90,7 +90,11 @@ function textSvg(item, lang) {
         item.o != null && !item.href ? `opacity="${item.o}"` : '',
         item.href || item.role === 'sample' ? `fill="${LN}"` : 'fill="currentColor"',
     ].filter(Boolean).join(' ');
-    const text = `<text ${attrs}>${esc(pick(item, lang))}</text>`;
+    // 欄の <br> で行を分ける（長いラベルを骨格を変えずに収める。2026-12-10）
+    const lines = pick(item, lang).split('<br>');
+    const body = lines.length < 2 ? esc(lines[0])
+        : lines.map((line, i) => `<tspan x="${x}"${i ? ` dy="${size * 1.25}"` : ''}>${esc(line)}</tspan>`).join('');
+    const text = `<text ${attrs}>${body}</text>`;
     if (!item.href) return text;
     const href = new URL(item.href, SITE_ROOT).href;
     const quote = item.q ? ` data-df-q="${esc(item.q)}" data-df-ql="${esc(item.ql || '')}"` : '';

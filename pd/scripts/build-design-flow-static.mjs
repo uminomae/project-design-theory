@@ -54,7 +54,7 @@ function drawStatic(prefix, set = data, tag = 'dfs-') {
 
 function linkList(prefix) {
     const items = data.texts.filter((t) => t.href).map((t) =>
-        `<li><a href="${esc(prefix + t.href)}">${esc(t.ja.replace(/↗$/, ''))}</a></li>`);
+        `<li><a href="${esc(prefix + t.href)}">${esc(t.ja.replace(/<br>/g, '').replace(/↗$/, ''))}</a></li>`);
     return `<ul class="df-links">${items.join('')}</ul>`;
 }
 
