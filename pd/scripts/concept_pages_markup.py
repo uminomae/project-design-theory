@@ -5,9 +5,11 @@
 - <!--FIGURE:id-->：図を入れる所の印。図の頼む文と状態は concept-figures.json が正本（md には印だけ）。
   status が live の図だけを、ここで figure に組んで差し込み、none・draft・stale の印は消す（古い図を隠すのは JSON の
   status を stale にするだけ）。JSON に無い id は止める。
-- <!--CP:five-stages-->：創造の5段階の章の印。消す代わりに、見出しのすぐ下に、創造の五段階の図を小窓で開くボタンと
-  創造とは（cs）へのリンクを置き、図そのものは hidden の figure（data-peek）として章に置く。小窓は reader-peek.js の
-  図の小窓（新しく作らない）。図は Love駆動開発と同じ Ver.1.3。どの概念ページも、印さえあれば同じ形になる（2026-12-09）。
+- <!--CP:five-stages-->：創造の5段階の章（題は「創造の5段階にあてはめると」）の印。消す代わりに、見出しのすぐ下に、
+  創造の五段階の図を小窓で開くボタン「創造の5段階の図」を置き、図そのものは hidden の figure（data-peek）として章に置く。
+  創造とは（cs）へのリンクは、ボタンでなく、小窓の中の図のキャプションに置く。小窓は reader-peek.js の図の小窓
+  （新しく作らない）。図は Love駆動開発と同じ Ver.1.3。どの概念ページも、印さえあれば同じ形になる（2026-12-09）。
+  章の id は、題を変える前の「創造の5段階」を保つ（keep_ids。ほかから張ったリンクを切らない）。
 - 組んだ図は rendered/fig-<id>.md に置き、ページの最終更新の日付はその写しの履歴から取る（stage_table_markup と同じ。
   隠した図も空の写しを置くので、出す・隠すの切り替えでも日付が進む。stance 2-6）。
 決まりの文は docs/rules/concept-pages.md。
@@ -28,8 +30,7 @@ FIVE = re.compile(r"^[ \t]*<!--CP:five-stages-->[ \t]*\n(?:[ \t]*\n)*([ \t]*<!--
 FIVE_FIG_ID = "cp-five-stages-fig"
 FIVE_TOOLS = (
     '<div class="cp-stage-tools">\n'
-    f'<a class="cp-stage-tools__btn" href="#{FIVE_FIG_ID}">図で見る</a>\n'
-    '<a class="cp-stage-tools__btn" href="../cs/">創造とは</a>\n'
+    f'<a class="cp-stage-tools__btn" href="#{FIVE_FIG_ID}">創造の5段階の図</a>\n'
     '</div>\n\n'
     f'<figure class="glow-card reader-figure" id="{FIVE_FIG_ID}" data-peek data-peek-title="創造の5段階" hidden>'
     '<img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。'
@@ -39,8 +40,17 @@ FIVE_TOOLS = (
     '束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。'
     '下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、'
     '渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" '
-    'width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）</figcaption></figure>\n\n'
+    'width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）'
+    '<br><a href="../cs/">創造とは</a></figcaption></figure>\n\n'
 )
+# 章の題は「創造の5段階にあてはめると」（2026-12-09）。id は前の題のまま保つ
+FIVE_SEC_ID = "創造の5段階"
+FIVE_SEC_TITLE = "創造の5段階にあてはめると"
+
+
+def keep_ids(html_text):
+    """pandoc が新しい題から作る章の id を、前の題の id に戻す（#創造の5段階 へのリンクを切らない）"""
+    return html_text.replace(f'<h2 id="{FIVE_SEC_TITLE}">', f'<h2 id="{FIVE_SEC_ID}">')
 
 
 def figure_md(f):

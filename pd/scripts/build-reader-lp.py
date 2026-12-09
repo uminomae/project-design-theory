@@ -1580,6 +1580,8 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
 
     # 先頭 H1 はテンプレートの hero と重複するため除去
     html = re.sub(r"<h1[^>]*>.*?</h1>\s*", "", html, count=1)
+    # 概念ページの創造の5段階の章は、題を変えても id を前のまま保つ（2026-12-09）
+    html = concept_pages_markup.keep_ids(html)
 
     if rmap:
         import release_map_markup
