@@ -36,52 +36,51 @@
 
 <a id="km-hubs"></a>概念ページのうち、ほかの読み物から多く呼ばれているものを並べます（6 ページ以上）。数は、どれだけ重要かではなく、どれだけ多くの話題から呼ばれているかの目安です。形は、まだ分けていません。
 
-- [発達段階とは](developmental-stages.html)：41 ページから
-- [心理的防衛機制とは](defense-mechanisms.html)：19 ページから
-- [不安とは](anxiety.html)：18 ページから
-- [止観とは](shikan.html)：18 ページから
-- [共感とは](empathy.html)：16 ページから
-- [心理的安全性とは](psychological-safety.html)：16 ページから
-- [メタ認知とは](metacognition.html)：15 ページから
-- [創造的思考とは](creative-thinking.html)：12 ページから
-- [意思決定とは](decision-making.html)：11 ページから
-- [構想とは](kousou.html)：10 ページから
-- [安心とは](anshin.html)：9 ページから
-- [思考とは](thinking.html)：9 ページから
-- [性格とは](personality.html)：9 ページから
-- [推論とは](reasoning.html)：9 ページから
-- [内発的動機とは](intrinsic-motivation.html)：8 ページから
-- [自己実現とは](self-realization.html)：8 ページから
-- [感情とは](emotion.html)：7 ページから
-- [ソフトスキル・非認知能力とは](soft-skills.html)：7 ページから
-- [不二（非二元）とは](nondual.html)：7 ページから
-- [美とは](beauty.html)：7 ページから
-- [デザインとは](design.html)：6 ページから
-- [ネガティブ・ケイパビリティとは](negative-capability.html)：6 ページから
-- [感情処理とは](emotional-processing.html)：6 ページから
-- [赦しと救いとは](forgiveness-salvation.html)：6 ページから
+- [発達段階とは](developmental-stages.html)：46 ページから
+- [心理的防衛機制とは](defense-mechanisms.html)：25 ページから
+- [不安とは](anxiety.html)：21 ページから
+- [止観とは](shikan.html)：20 ページから
+- [メタ認知とは](metacognition.html)：19 ページから
+- [共感とは](empathy.html)：18 ページから
+- [心理的安全性とは](psychological-safety.html)：17 ページから
+- [創造的思考とは](creative-thinking.html)：13 ページから
+- [意思決定とは](decision-making.html)：13 ページから
+- [性格とは](personality.html)：13 ページから
+- [感情処理とは](emotional-processing.html)：12 ページから
+- [構想とは](kousou.html)：11 ページから
+- [思考とは](thinking.html)：11 ページから
+- [安心とは](anshin.html)：10 ページから
+- [推論とは](reasoning.html)：10 ページから
+- [自己実現とは](self-realization.html)：10 ページから
+- [内発的動機とは](intrinsic-motivation.html)：9 ページから
+- [Falling とは](falling.html)：9 ページから（このページを含む）
+- [感情とは](emotion.html)：8 ページから
+- [ソフトスキル・非認知能力とは](soft-skills.html)：8 ページから
+- [不二（非二元）とは](nondual.html)：8 ページから
+- [美とは](beauty.html)：8 ページから
+- [デザインとは](design.html)：8 ページから
+- [理解負債とは](comprehension-debt-term.html)：8 ページから
+- [ネガティブ・ケイパビリティとは](negative-capability.html)：7 ページから
+- [赦しと救いとは](forgiveness-salvation.html)：7 ページから
+- [自他境界とは](self-other-boundary.html)：6 ページから
+- [重力の井戸とは](gravity-well.html)：6 ページから
+- [プロジェクトマネジメントとは](project-management.html)：6 ページから
+- [恐れの種類とは](protected-holes.html)：6 ページから
 
 <details><summary>呼ばれている数が 5 ページ以下の概念ページ</summary>
 
 - [計画とは](plan.html)：5 ページから
-- [自他境界とは](self-other-boundary.html)：5 ページから
-- [重力の井戸とは](gravity-well.html)：5 ページから
+- [負債とは](debt.html)：5 ページから（このページを含む）
 - [プロジェクトとは](project.html)：4 ページから
-- [プロジェクトマネジメントとは](project-management.html)：4 ページから
-- [理解負債とは](comprehension-debt-term.html)：4 ページから
-- [Falling とは](falling.html)：4 ページから
-- [恐れの種類とは](protected-holes.html)：4 ページから
-- [心理的ウェルビーイングとは](psychological-well-being.html)：3 ページから
+- [知への信頼とは](knowledge-trust.html)：4 ページから（このページを含む）
+- [心理的ウェルビーイングとは](psychological-well-being.html)：4 ページから
 - [中動とは](middle-voice.html)：2 ページから
-- [負債とは](debt.html)：2 ページから（このページを含む）
-- [知への信頼とは](knowledge-trust.html)：2 ページから（このページを含む）
-- [AI 社会への変わり目](ai-society.html)（概念を扱う入口のページ）：3 ページから（2026-12-10 に数え直した）
 
 </details>
 
 <details><summary>数え方</summary>
 
-2026-12-08 に、このサイトの読み物（113 ページ）の本文から、ほかの読み物へのリンクを拾い、概念ページごとに、それを指すページの数を数えました。上のメニューと足元のリンクは数えていません。同じページからのリンクは、いくつあっても一つと数えます。HOME と、サイトの範囲を測ったページ（科研費の審査区分・公的な能力の枠組み）からのリンクも入っています。このページの一覧からのリンクは数えず、上の三つの例からのリンクは数えています。読み物の中の一節にしかない概念は、数に入りません。
+2026-12-10 に、このサイトの読み物（116 ページ）の本文から、ほかの読み物へのリンクを拾い、概念ページごとに、それを指すページの数を数えました。上のメニューと足元のリンクは数えていません。同じページからのリンクは、いくつあっても一つと数えます。HOME と、サイトの範囲を測ったページ（科研費の審査区分・公的な能力の枠組み）からのリンクも入っています。このページの一覧からのリンクは数えず、上の三つの例からのリンクは数えています。読み物の中の一節にしかない概念は、数に入りません。
 
 </details>
 
