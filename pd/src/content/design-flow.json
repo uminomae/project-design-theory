@@ -91,8 +91,7 @@
     { "x": 728, "y": 352, "s": 10, "a": "middle", "ja": "アウトプット", "en": "Outputs" },
     { "x": 728, "y": 366, "s": 10, "a": "middle", "ja": "アウトカム", "en": "Outcomes" },
     { "x": 600, "y": 408, "s": 9, "a": "middle", "ja": "環境適応（経営学・PMBOK など）", "en": "Adaptation (management, PMBOK)" },
-    { "x": 600, "y": 423, "s": 10, "a": "middle", "href": "reader/design.html", "ja": "デザインとは↗", "en": "Design↗" },
-    { "x": 600, "y": 438, "s": 10, "a": "middle", "href": "reader/shelf-org.html", "ja": "経営と組織を見るページ↗", "en": "Management and organization↗" },
+    { "x": 600, "y": 423, "s": 10, "a": "middle", "href": "reader/shelf-org.html", "ja": "経営と組織を見るページ↗", "en": "Management and organization↗" },
 
     { "x": 828, "y": 64, "s": 15, "w": 700, "a": "middle", "ja": "環境", "en": "Environment", "sEn": 9 },
 

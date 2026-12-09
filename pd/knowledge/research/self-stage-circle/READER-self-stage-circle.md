@@ -56,6 +56,17 @@ pjdhiro は、Falling と Doing の違いを、問いの形で置いています
 
 ## 図の読み方
 
+この図は、発達の段階と Falling を一つの円に置いています。二つの言葉は、それぞれ次のページで定めています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="developmental-stages.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">発達段階とは</span><span class="reader-linkcard__sub">成人の発達の段階が、何を対象にでき、何の中から見ているかで決まり、上下の優劣ではないことを見る読み物</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="falling.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Falling とは</span><span class="reader-linkcard__sub">引かれてなってしまうこと（Falling）を定義するページ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/falling.html</span></span>
+</a>
+</div>
+
 段階の記述は、クック＝グロイター（2013 年）から取っています（出典は「図のデータ」の章の終わり）。
 
 - 横の軸は、左が自分、右が自分以外です。縦の軸は、上を「内側？」「小さい？」、下を「外側？」「大きい？」と、問いのまま置いています（どの読みかは、まだ決めていません）。
@@ -107,14 +118,8 @@ pjdhiro は、Falling と Doing の違いを、問いの形で置いています
 <!--OPEN-->
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="falling.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Falling とは</span><span class="reader-linkcard__sub">引かれてなってしまうこと（Falling）を定義するページ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/falling.html</span></span>
-</a>
 <a class="reader-linkcard glow-link" href="love-driven-dev.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか。人やプロジェクトを動かしているもの（駆動源）が何かを探す読み物</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
-</a>
-<a class="reader-linkcard glow-link" href="developmental-stages.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">発達段階とは</span><span class="reader-linkcard__sub">成人の発達の段階が、何を対象にでき、何の中から見ているかで決まり、上下の優劣ではないことを見る読み物</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html</span></span>
 </a>
 </div>

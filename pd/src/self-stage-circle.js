@@ -14,7 +14,7 @@
   var SCRIPT = document.currentScript;
   var DATA_URL = new URL('../reader/self-stage-circle.json', SCRIPT ? SCRIPT.src : location.href).href;
   var VIEW_3D_URL = new URL('./self-stage-circle-3d.js', SCRIPT ? SCRIPT.src : location.href).href;
-  var STAGES, RINGS, AROUND, AXES, DEFAULT, TIMELINE;
+  var STAGES, RINGS, AROUND, AXES, DEFAULT, TIMELINE, LINKS;
 
   function load(d) {
     STAGES = d.stages;
@@ -22,6 +22,9 @@
     RINGS = d.rings.map(function (g) { return [g.name, g.words]; });
     AROUND = d.around.map(function (z) { return [z.angle, z.word]; });
     AXES = d.axes;
+    /* 図の中のリンク（JSON の links）。行き先は JSON の置き場から引き、図を埋めたページ自身は外す（2026-12-09） */
+    LINKS = (d.links || []).map(function (k) { return { label: k.label, href: new URL(k.href, DATA_URL).href }; })
+      .filter(function (k) { return new URL(k.href).pathname !== location.pathname; });
     DEFAULT = STAGES.filter(function (g) { return g.stage === d.default_stage; })[0] || STAGES[0];
   }
 
@@ -159,6 +162,9 @@
         ['青緑の線：同一化・境目の例（破線：混ざる・開く）', '#00848b'], ['茶の線：持つことの例（破線：所有しない愛）', '#7a4a1e'],
         ['淡い紫の線：前の段階を含む', '#a77bd0']].forEach(function (z, i) {
         o += tx([80, 300 + i * 22], z[0], 'start', z[1]);
+      });
+      LINKS.forEach(function (k, i) {
+        o += '<a class="ssc__link" href="' + k.href + '">' + tx([80, 466 + i * 26], k.label, 'start', '#1f7a4d', 0, ' text-decoration="underline" font-weight="700" font-size="19"') + '</a>';
       });
       endLayer();
       var sp = y - f;

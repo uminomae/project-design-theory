@@ -5,6 +5,8 @@
   "license": "MIT（https://github.com/uminomae/project-design-theory/blob/main/LICENSE）",
   "authorship": "段階の名の日本語訳・四つの輪の語（原典の記述を Claude が縮めて訳したもの）と輪の名・φ・ψ・Being の値・6 の帯を 6.5〜7 の枠まで広げる描き方（6 の先に 6.5・7 の段があるというのは pjdhiro の仮説で、図では 6 にまとめて描く。6 の帯を 6.5〜7 の枠まで広げる範囲は pjdhiro の解釈。原典も、6 はいくつかの高い段階を一つにまとめている見込みが高いとする〈p.86〉）・前の段階を含む線をどの段階から見せるか・名を置く角度、自己の帯の形と、同一化する相手・持つことの線の範囲（図 1−13 の値）は、pjdhiro の指示で Claude が仮に決めた。円の周りの語（around）は pjdhiro の指示で置いた語で、角度は Claude が決めた。軸の語（axes）は Claude の案を pjdhiro が選んだもので、縦の軸の語（上の「内側？」「小さい？」、下の「大きい？」「外側？」）は pjdhiro の指示で問いのまま置いた語。pjdhiro の言葉の引用は含まない。",
   "source": "Cook-Greuter, S. R. (2013). Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making (prepublication version, revised Dec. 2013). https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf 。段階の名は p.6 の表 1 とその下の文と、節の見出し（1 は p.22、2/3 は p.24、4/5 は p.52、5/6 は p.75、6 は p.86）。4/5 の二つの現れ方は pp.56・59、5/6 の二つの現れ方と、2013 年の改訂で段階全体を Ego-aware と呼びたいとすることは p.77。5/6 と 6 が Loevinger の Integrated に代わる段階であることは p.52。輪の語の頁は page の出典の段にある。",
+  "links_note": "links は図の中（凡例の下）に置くリンク。href は、この JSON の置き場（reader/）から見た行き先。図を埋めたページ自身を指す行は描かない。",
+  "links": [{"label": "発達段階とは ↗", "href": "developmental-stages.html"}, {"label": "Falling とは ↗", "href": "falling.html"}],
   "angle": "角度は度。円の下の −i を 0、左の −1 を 90、上の i を 180 とし、右の 1 の側は負の数で表す。弧は、角度の小さい端から大きい端へ、角度が増える向きに描く（例：6 の being は −175 から 170 までの 345 度の弧で、短い側の 15 度ではない）。",
   "axes": {"horizontal": {"left": "自分", "right": "自分以外"}, "vertical": {"top": ["内側？", "小さい？"], "bottom": ["大きい？", "外側？"]}},
   "around": [
