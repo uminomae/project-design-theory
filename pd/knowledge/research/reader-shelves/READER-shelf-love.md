@@ -8,7 +8,7 @@
 
 問いを立てて仮説を探す読み物（愛は、重力に似ていないか・起業家の漸化式と、ジュリア集合・パースの創造的な愛と、アブダクション・時間の向き - 僕の前に道はない）は、HOME の[探索ログ](../index.html#questions)に並べています。愛は、重力に似ていないかが使う物理のページ（重力の井戸とは ほか）は、[数と回転を見るページ](shelf-number.html)に並べています。
 
-ほかの並びは、[心の動きを見るページ](shelf-mind.html)・[私を見るページ](shelf-self.html)・[能力とは](abilities.html)・[数と回転を見るページ](shelf-number.html)・[経営と組織を見るページ](shelf-org.html)・[AI 社会の諸問題](shelf-ai-society.html)・[原典を日本語で読む](shelf-translations.html)です。
+ほかの並びは、[心の動きを見るページ](shelf-mind.html)・[自我を見るページ](shelf-self.html)・[能力とは](abilities.html)・[数と回転を見るページ](shelf-number.html)・[経営と組織を見るページ](shelf-org.html)・[AI 社会の諸問題](shelf-ai-society.html)・[原典を日本語で読む](shelf-translations.html)です。
 
 ## Love と呼ばれてきたもの
 

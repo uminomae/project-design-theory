@@ -6,7 +6,7 @@
 
 このページは、AI 社会で起きている問題と、これから起きるかもしれない問題を扱うページの並びです。一つずつ、単独で読めます。
 
-ほかの並びは、[心の動きを見るページ](shelf-mind.html)・[私を見るページ](shelf-self.html)・[能力とは](abilities.html)・[Love と駆動源を見るページ](shelf-love.html)・[数と回転を見るページ](shelf-number.html)・[経営と組織を見るページ](shelf-org.html)・[原典を日本語で読む](shelf-translations.html)です。
+ほかの並びは、[心の動きを見るページ](shelf-mind.html)・[自我を見るページ](shelf-self.html)・[能力とは](abilities.html)・[Love と駆動源を見るページ](shelf-love.html)・[数と回転を見るページ](shelf-number.html)・[経営と組織を見るページ](shelf-org.html)・[原典を日本語で読む](shelf-translations.html)です。
 
 ## AI 社会の諸問題
 
