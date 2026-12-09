@@ -190,7 +190,6 @@ export const TRANSLATIONS = {
     "overview.flow.title": "プロジェクトデザインのフロー",
     "overview.flow.cap": "自分（頭・心・身体）から、ハンドラ・ジョブ・作業（構想する・設計する・実行する）を通って、環境へ出る流れです。上に駆動源があります。円と箱は Being（状態）、矢印は Doing（入出力・処理）です。緑のラベルはサイトのページで、押すと開きます。",
     "overview.naive.title": "pjdhiro の素朴体験",
-    "overview.naive.cap": "プロジェクトデザインのフローと同じ骨格の図に、作者 pjdhiro の見方を置きました。フローの図はプロジェクトデザイン論として、この図は素朴体験論として、ページへつなぎます。緑のラベルは、読み物のカードにある pjdhiro の言葉で、押すと言葉とページの概要を小窓で見せます。",
     "repo.gairon": "プロジェクトデザイン概論",
     "repo.gaironDesc":
       "プロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、言葉がすれ違うわけを考えたあと、進め方そのものをデザインする見方を詳しく見る概論",
@@ -521,7 +520,6 @@ export const TRANSLATIONS = {
     "overview.flow.title": "The flow of project design",
     "overview.flow.cap": "The flow runs from the self (head, heart, and body) through the handler / job / work (envision, design, execute) out to the environment. The driving source sits above. Circles and boxes are Being (state); arrows are Doing (input/output, processing). Green labels are pages on this site; click to open them.",
     "overview.naive.title": "pjdhiro's naive experience",
-    "overview.naive.cap": "The same frame as the flow of project design, with the author pjdhiro's own views placed on it. That figure links pages as the theory of project design; this one links them as a naive-experience account. The green labels are pjdhiro's words from cards in the readings; click one to see the words and a summary of the page.",
     "repo.gairon": "Introduction to Project Design",
     "repo.gaironDesc":
       "Gives working definitions of the terms project, project management, plan and design, considers why these words are taken differently, then looks closely at designing the way of proceeding itself (in Japanese)",
