@@ -247,7 +247,7 @@
       "source": "cg2013",
       "page": "33–34",
       "heading": "主な対処と、問題の解き方",
-      "ja": "投影と取り入れ。問題を否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける",
+      "ja": "主な対処は、投影と取り入れ。問題には、否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける",
       "en": "Projection and introjection. Problems are denied, or relabeled and white-washed, looking only at the bright side. Asking a superior what to do. Avoiding conflict"
     },
     {
@@ -294,8 +294,8 @@
       "source": "cg2013",
       "page": "39",
       "heading": "防衛",
-      "ja": "知性化、合理化、言い逃れ。構造や道具や他人の無能のせいにする",
-      "en": "Intellectualizing, rationalizing and explaining away. Blaming the structure, the tools or the incompetence of others"
+      "ja": "知性化、合理化、言い逃れ。期待どおりに働かないとき、構造や道具や他人の無能のせいにすることが多い",
+      "en": "Intellectualizing, rationalizing and explaining away. Often blaming the structure, the tools or the incompetence of others for what is not working as it should"
     },
     {
       "id": "ach-dep",
@@ -409,8 +409,8 @@
       "source": "cg2013",
       "page": "58",
       "heading": null,
-      "ja": "「すべては相対的だ」と感じて寄る辺が無くなると、皮肉と虚無が、その感じから守る動きになる",
-      "en": "When the feeling becomes \"everything is relative\" and there is nothing to hold on to, cynicism and nihilism defend against it"
+      "ja": "極端な場合、「すべては相対的だ」と感じて寄る辺が無くなると、皮肉と虚無が、その感じから守る動きになりうる",
+      "en": "In the extreme, when the feeling becomes \"everything is relative\" and there is nothing to hold on to, cynicism and nihilism can become a way to defend against it"
     },
     {
       "id": "st-dep",
@@ -5325,7 +5325,7 @@
         "reading": "「計画」の受け取られ方（推測）"
       },
       "notes": [
-        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（不安・おそれ・先の時間・規則や正しさ・統制と不確かさ・自分と他人・防衛）のうち、同じ行の推測の元にしたものです。推測の列は、同じ行の根拠からこのページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています。",
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（不安・おそれ・先の時間・規則や正しさ・統制と不確かさ・自分と他人・防衛）のうち、同じ行の推測の元にしたものです。推測の列は、同じ行の根拠からこのページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています。ユニティブについては、著者自身が、資料が少なく、いくつかの高い水準を一つの段階にまとめている可能性が高い、と断っています（p.86）。",
         "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
       ],
       "rows": [
