@@ -95,9 +95,9 @@
 
     { "x": 828, "y": 64, "s": 15, "w": 700, "a": "middle", "ja": "環境", "en": "Environment", "sEn": 9 },
 
-    { "x": 657, "y": 540, "s": 11, "a": "middle", "href": "cs/", "ja": "創造とは（cs）↗", "en": "Creation (cs)↗" },
-    { "x": 657, "y": 558, "s": 10, "a": "middle", "href": "reader/falling.html", "ja": "Falling とは↗", "en": "Falling↗" },
-    { "x": 657, "y": 576, "s": 10, "a": "middle", "href": "reader/shelf-number.html", "ja": "数と回転を見るページ↗", "en": "Numbers and rotation↗" },
+    { "x": 792, "y": 540, "s": 11, "a": "end", "href": "cs/", "ja": "創造とは（cs）↗", "en": "Creation (cs)↗" },
+    { "x": 682, "y": 98, "s": 10, "href": "reader/falling.html", "ja": "Falling とは↗", "en": "Falling↗" },
+    { "x": 792, "y": 558, "s": 10, "a": "end", "href": "reader/shelf-number.html", "ja": "数と回転を見るページ↗", "en": "Numbers and rotation↗" },
 
     { "x": 54, "y": 610, "s": 12, "ja": "箱・円＝Being（状態）", "en": "Boxes and circles = Being (state)" },
     { "x": 374, "y": 610, "s": 12, "ja": "矢印＝Doing（入出力・処理）", "en": "Arrows = Doing (input/output, processing)" },
