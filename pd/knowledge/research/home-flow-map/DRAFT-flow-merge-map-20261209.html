@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>流れの図を一つにする試し</title>
-<meta name="claude:search" content="HOME の流れの図（思考・経験・心理・情報処理・感情処理）を一つの図にまとめる案を並べた判断のページ。作業のフローをオブジェクトとし、各段に情報処理・感情処理が毎回入ってフィードバックが戻る案 E を先頭に、前の案を畳みに置く。各案は線で描いた図と、言っていること・言っていないことの短い説明で示す。下の問いはボタンで答え、答えは保存される。図の案の比較、選択のページ。">
+<meta name="claude:search" content="HOME の流れの図を一枚にまとめる試しの地図の版。自分（頭・心・身体の三つの円が巴に重なる入力・処理・出力の段）、ハンドラ・ジョブ（構想・設計・実行）、環境、駆動源を置き、repo の概念をラベルとして当てていく。ラベルを三つ（場所・全体にかかる・全体の名）に分けた表の案を添える。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: 静かな作業の紙。判断に要ることだけ。
-   IDEA: 楽譜の段。流れを段（レーン）として並べ、案ごとに段の重ね方を変える。
-   PICTURE: 三つの案の線の図が主役。
+   IDEA: 地図。枠の上に概念のラベルを貼っていく。
+   PICTURE: 地図の版の線の図が主役。
    COLOUR and TYPE: 白地に墨、問いの印だけ朱。Noto Sans JP。
    LAYOUT: 一段組み、最大 860px。図は狭い幅では横に送る。 */
 :root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#16151a);--ink:light-dark(#1d1b17,#ecebe6);--sub:light-dark(#6b675f,#a8a49b);--line:light-dark(#d8d4cb,#3a3842);--card:light-dark(#ffffff,#1f1e24);--acc:light-dark(#c8402a,#ff8a6e);--pill:light-dark(#f1efe9,#2a2930);--be:light-dark(#2563b8,#7fb2ff);--do:light-dark(#c8402a,#ff8a6e)}
@@ -49,30 +49,10 @@ summary{cursor:pointer;color:var(--sub)}
 <body>
 <main>
 <h1>流れの図を、一つにできるか（試し）</h1>
-<p class="sub">2026-12-09 の試しの記録（判断のページの写し。図は試行錯誤の途中で、HOME には入れていない）。HOME の「デザインのフロー」にある五本の流れ（思考・経験・心理・情報処理・感情処理）を、一枚の図にまとめる案です。まだ HOME には入れません。</p>
-
-<h2>見方の整理（12-09 時点）</h2>
-<ul>
-<li>経験（Falling・Being・Doing）は、流れではないかもしれない。→ 段にせず、見る向きとして置く。</li>
-<li>思考と情報処理、心理と感情処理は似ている。思考そのものは情報処理に入る（stance 2-4・11-26）。</li>
-<li>心理のフローは、感情処理の具体例になっている。→ 別の段にせず、感情処理に具体例として小さく添える。</li>
-<li>知への信頼を入れるとしたら。→ 処理の箱と環境の箱のあいだに、知識と信頼の二本の双方向の矢印を置く。⇅ の帯には書かない。</li>
-<li>PMBOK のプロセス思考の図解に、心理・感情を加えたい。→ 案 F（いちばん上）。</li>
-<li>情報処理の入力は、認知・メッセージ。</li>
-<li>信頼は、入出力の記号に合わせて運ばれるメタ情報のようなもの。→ 下の試しの図で、記号の包みに付く頭の札として描く。</li>
-<li>右は他者でなく、環境（自分以外）。→ 右に環境を置く。いちど図の全体を「環境適応」で括ったが、その括りは外した（pjdhiro のサイトの領域では、コミュニケーションと環境適応は並ぶ二つ）。</li>
-<li>作業のフローは別枠に、処理の箱は独立させる。</li>
-<li>作業には環境への物理処理の面がある。→ 作業の枠も、環境と「物理処理」の双方向の矢印でやり取りする。</li>
-<li>環境とのやり取りは、物理・記号情報・心理の三つ。→ 三本の矢印の名にし、知識・信頼は括弧で残す。三本をまとめて「環境とのやり取り」と呼ぶ。</li>
-<li>環境との線は、出力でつなぐのでなく、箱どうしのやり取り。→ 処理の箱と環境の箱を、双方向の矢印（知識・信頼の二本）でつなぐ。</li>
-<li>感情処理の処理の項目の「価値」は「価値算定」。出力は、解釈（分離）と慈悲（包摂）。</li>
-<li>自他で分けたい。→ 枠の中を、左の自分と右の自分以外に、縦の境目で分ける（公開の円の図の横の軸と同じ向き）。</li>
-<li>情報処理と感情処理には中身がある。→ 入力・処理・出力の下に、小さな具体的な項目を添える（項目は感情処理とはの流れ図と表から）。</li>
-<li>構想 → 設計 → 実行は作業のフローで、オブジェクト。その一つ一つに、処理のフローが毎回入る。フィードバックも入る。</li>
-</ul>
+<p class="sub">HOME の「デザインのフロー」の流れを、一枚の地図にまとめる試しです。まだ HOME には入れません。</p>
 <section class="plan" id="plan-map">
 <h3>地図の版：repo の中身を、デザイン処理フローの枠に当てる</h3>
-<p class="sub">試し I の枠はそのまま。repo の読み物・概念を、枠のどこに当たるかで小さく書き込んだ（当てはめは Claude の読みで、確かめながら直す）。不足のものは、見つけたら足していく。ハンドラの上に、環境と自分のあいだの駆動源を足し、入力に入れた。駆動源が Love のとき、このシステム全体が Love駆動開発になる（Love駆動開発は、駆動源が Love の場合の全体の名）。ハンドラ・ジョブが環境適応。環境は Being（存在）で、自分も存在。Being と Doing は、クラスの変数（状態）と関数（入出力・処理）のようなもので、枠ではなく軸。凡例の色で表す：箱＝Being、矢印＝Doing。</p>
+<p class="sub">repo の読み物・概念を、枠のどこに当たるかで小さく書き込んだ（当てはめは Claude の読みで、確かめながら直す）。不足のものは、見つけたら足していく。ハンドラの上に、環境と自分のあいだの駆動源を足し、入力に入れた。駆動源が Love のとき、このシステム全体が Love駆動開発になる（Love駆動開発は、駆動源が Love の場合の全体の名）。ハンドラ・ジョブが環境適応。環境は Being（存在）で、自分も存在。Being と Doing は、クラスの変数（状態）と関数（入出力・処理）のようなもので、枠ではなく軸。凡例の色で表す：箱＝Being、矢印＝Doing。</p>
 <div class="fig"><svg viewBox="0 0 840 590" role="img" aria-label="地図の版。自分の枠では、入力・処理・出力の段ごとに、頭・心・身体の三つの円が巴のように重なり、段から次の段へ三本の矢印が進む。デザイン処理フローの枠に、repo の中身を当てた図。右の環境からリクエストが来て、自分（Web アプリ）の作業（構想する・設計する・実行する）が受け、頭・心・身体の三列（薄い骨格、各列は入力・処理・出力）を呼び、結果は作業へ返り、レスポンスとして環境へ出る。" style="min-width:520px">
 <defs><marker id="ahm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--do)"/></marker><marker id="ahm2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--do)"/></marker><marker id="ahm3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="var(--do)"/></marker></defs>
 <g fill="currentColor"><rect x="14" y="4" width="500" height="548" rx="12" fill="var(--be)" fill-opacity=".05" stroke="var(--be)" stroke-opacity=".85" stroke-width="1.5"/><text x="26" y="24" font-size="14" font-weight="700">自分</text><text x="64" y="24" font-size="11" opacity=".85">意識とは（as）</text><rect x="30" y="100" width="476" height="372" rx="10" stroke-dasharray="4 4" fill="none" stroke="var(--be)" stroke-opacity=".85" stroke-width="1.5"/><text x="270" y="115" text-anchor="middle" font-size="12" font-weight="700" opacity=".7">頭・心・身体クラス（三つが重なって動く）</text><g fill="var(--be)" fill-opacity=".1" stroke="var(--be)" stroke-opacity=".85" stroke-width="1.5"><circle cx="246" cy="155" r="34"/><circle cx="294" cy="155" r="34"/><circle cx="270" cy="189" r="34"/><circle cx="246" cy="275" r="34"/><circle cx="294" cy="275" r="34"/><circle cx="270" cy="309" r="34"/><circle cx="246" cy="395" r="34"/><circle cx="294" cy="395" r="34"/><circle cx="270" cy="429" r="34"/></g><g font-size="11" text-anchor="middle" opacity=".75"><text x="234" y="150">頭</text><text x="306" y="150">心</text><text x="270" y="208">身体</text><text x="234" y="270">頭</text><text x="306" y="270">心</text><text x="270" y="328">身体</text><text x="234" y="390">頭</text><text x="306" y="390">心</text><text x="270" y="448">身体</text></g><g font-size="13" font-weight="600" text-anchor="end" opacity=".7"><text x="200" y="176">入力</text><text x="200" y="296">処理</text><text x="200" y="416">出力</text></g><g stroke="var(--do)" stroke-width="1.5"><line x1="246" y1="189" x2="246" y2="237" marker-end="url(#ahm)"/><line x1="294" y1="189" x2="294" y2="237" marker-end="url(#ahm)"/><line x1="270" y1="223" x2="270" y2="271" marker-end="url(#ahm)"/><line x1="246" y1="309" x2="246" y2="357" marker-end="url(#ahm)"/><line x1="294" y1="309" x2="294" y2="357" marker-end="url(#ahm)"/><line x1="270" y1="343" x2="270" y2="391" marker-end="url(#ahm)"/></g><text x="420" y="143" text-anchor="middle" font-size="11">認知</text><line x1="508" y1="250" x2="546" y2="250" stroke-width="2" marker-end="url(#ahm2)" stroke="var(--do)"/><rect x="550" y="170" width="100" height="170" rx="8" fill="var(--be)" fill-opacity=".08" stroke="var(--be)" stroke-opacity=".85" stroke-width="1.5"/><text x="600" y="162" text-anchor="middle" font-size="12" font-weight="700">ハンドラ・ジョブ</text><rect x="560" y="184" width="80" height="32" rx="6" fill="var(--be)" fill-opacity=".08" stroke="var(--be)" stroke-opacity=".85" stroke-width="1.5"/><text x="600" y="205" text-anchor="middle" font-size="12" font-weight="700">構想する</text><line x1="600" y1="218" x2="600" y2="235" marker-end="url(#ahm)" stroke="var(--do)"/><rect x="560" y="238" width="80" height="32" rx="6" fill="var(--be)" fill-opacity=".08" stroke="var(--be)" stroke-opacity=".85" stroke-width="1.5"/><text x="600" y="259" text-anchor="middle" font-size="12" font-weight="700">設計する</text><line x1="600" y1="272" x2="600" y2="289" marker-end="url(#ahm)" stroke="var(--do)"/><rect x="560" y="292" width="80" height="32" rx="6" fill="var(--be)" fill-opacity=".08" stroke="var(--be)" stroke-opacity=".85" stroke-width="1.5"/><text x="600" y="313" text-anchor="middle" font-size="12" font-weight="700">実行する</text><path d="M756 110 H520 V150 H332" fill="none" stroke-width="2" marker-end="url(#ahm3)" stroke="var(--do)"/><line x1="600" y1="110" x2="600" y2="146" stroke-width="2" marker-end="url(#ahm3)" stroke="var(--do)"/><text x="728" y="100" text-anchor="middle" font-size="11" font-weight="600">入力</text><text x="560" y="102" text-anchor="middle" font-size="10" opacity=".7">自分にも、ハンドラにも</text><text x="606" y="134" font-size="11">リクエスト</text><text x="606" y="148" font-size="9" opacity=".6">候補：AI 社会・生産装置の変化</text><line x1="654" y1="300" x2="756" y2="300" stroke-width="2" marker-end="url(#ahm3)" stroke="var(--do)"/><text x="728" y="290" text-anchor="middle" font-size="11" font-weight="600">出力</text><text x="728" y="316" text-anchor="middle" font-size="10">アウトプット</text><text x="728" y="330" text-anchor="middle" font-size="10">アウトカム</text><rect x="760" y="44" width="56" height="430" rx="8" stroke-dasharray="5 4" fill="var(--be)" fill-opacity=".08" stroke="var(--be)" stroke-opacity=".85" stroke-width="1.5"/><text x="788" y="34" text-anchor="middle" font-size="15" font-weight="700">環境</text><rect x="548" y="30" width="104" height="54" rx="8" fill="var(--be)" fill-opacity=".08" stroke="var(--be)" stroke-opacity=".85" stroke-width="1.5"/><text x="600" y="52" text-anchor="middle" font-size="13" font-weight="700">駆動源</text><text x="600" y="22" text-anchor="middle" font-size="11">Love の場合＝Love駆動開発</text><text x="600" y="72" text-anchor="middle" font-size="11" opacity=".85">動機</text><line x1="640" y1="86" x2="640" y2="106" stroke-width="2" marker-end="url(#ahm2)" stroke="var(--do)"/>
@@ -105,202 +85,6 @@ summary{cursor:pointer;color:var(--sub)}
 </tbody>
 </table>
 </section>
-
-<section class="plan" id="plan-i">
-<h3>試し I：デザイン処理フロー</h3>
-<p class="sub">試し H と同じ置き方のまま、情報処理系の語で書くと割り切った形。環境と自分のあいだの処理系がハンドラ（構想する・設計する・実行する）。自分（頭・心・身体）からハンドラへ矢印。環境からの入力は、自分にもハンドラにも入る。ハンドラへはリクエストとして、自分へは Being（起きていること）として入る。ハンドラ・ジョブ（構想する・設計する・実行する）が Doing（人の作業）で、その出力がアウトプットとアウトカム。</p>
-<div class="fig"><svg viewBox="0 0 840 466" role="img" aria-label="試しI デザイン処理フロー。右の環境からリクエストが来て、自分（Web アプリ）の作業（構想する・設計する・実行する）が受け、頭・心・身体の三列（薄い骨格、各列は入力・処理・出力）を呼び、結果は作業へ返り、レスポンスとして環境へ出る。" style="min-width:520px">
-<defs><marker id="ahi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker><marker id="ahi2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--acc)"/></marker><marker id="ahi3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
-<g fill="currentColor"><text x="105.0" y="128" text-anchor="middle" font-size="15" font-weight="700" opacity=".55">頭クラス</text><rect x="40" y="140" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="105.0" y="168" text-anchor="middle" font-size="13" opacity=".55">入力</text><line x1="105.0" y1="186" x2="105.0" y2="236" stroke="currentColor" stroke-opacity=".3" marker-end="url(#ahi)"/><rect x="40" y="240" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="105.0" y="268" text-anchor="middle" font-size="13" opacity=".55">処理</text><line x1="105.0" y1="286" x2="105.0" y2="336" stroke="currentColor" stroke-opacity=".3" marker-end="url(#ahi)"/><rect x="40" y="340" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="105.0" y="368" text-anchor="middle" font-size="13" opacity=".55">出力</text><text x="265.0" y="128" text-anchor="middle" font-size="15" font-weight="700" opacity=".55">心クラス</text><rect x="200" y="140" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="265.0" y="168" text-anchor="middle" font-size="13" opacity=".55">入力</text><line x1="265.0" y1="186" x2="265.0" y2="236" stroke="currentColor" stroke-opacity=".3" marker-end="url(#ahi)"/><rect x="200" y="240" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="265.0" y="268" text-anchor="middle" font-size="13" opacity=".55">処理</text><line x1="265.0" y1="286" x2="265.0" y2="336" stroke="currentColor" stroke-opacity=".3" marker-end="url(#ahi)"/><rect x="200" y="340" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="265.0" y="368" text-anchor="middle" font-size="13" opacity=".55">出力</text><text x="425.0" y="128" text-anchor="middle" font-size="15" font-weight="700" opacity=".55">身体クラス</text><rect x="360" y="140" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="425.0" y="168" text-anchor="middle" font-size="13" opacity=".55">入力</text><line x1="425.0" y1="186" x2="425.0" y2="236" stroke="currentColor" stroke-opacity=".3" marker-end="url(#ahi)"/><rect x="360" y="240" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="425.0" y="268" text-anchor="middle" font-size="13" opacity=".55">処理</text><line x1="425.0" y1="286" x2="425.0" y2="336" stroke="currentColor" stroke-opacity=".3" marker-end="url(#ahi)"/><rect x="360" y="340" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="425.0" y="368" text-anchor="middle" font-size="13" opacity=".55">出力</text><rect x="14" y="4" width="500" height="458" rx="12" fill="none" stroke="currentColor" stroke-opacity=".35"/><text x="26" y="24" font-size="14" font-weight="700">自分</text><text x="433" y="210" font-size="11" fill="var(--acc)">認知</text><rect x="30" y="100" width="476" height="296" rx="10" fill="none" stroke="var(--acc)" stroke-opacity=".6" stroke-dasharray="4 4"/><line x1="508" y1="250" x2="546" y2="250" stroke="var(--acc)" stroke-width="2" marker-end="url(#ahi2)"/><rect x="550" y="170" width="100" height="170" rx="8" fill="var(--acc)" fill-opacity=".07" stroke="var(--acc)"/><text x="600" y="162" text-anchor="middle" font-size="12" font-weight="700" fill="var(--acc)">ハンドラ・ジョブ</text><text x="600" y="358" text-anchor="middle" font-size="11" fill="var(--acc)">Doing（人の作業）</text><rect x="560" y="184" width="80" height="32" rx="6" fill="var(--card)" stroke="currentColor" stroke-opacity=".7"/><text x="600" y="205" text-anchor="middle" font-size="12" font-weight="700">構想する</text><line x1="600" y1="218" x2="600" y2="235" stroke="currentColor" stroke-opacity=".6" marker-end="url(#ahi)"/><rect x="560" y="238" width="80" height="32" rx="6" fill="var(--card)" stroke="currentColor" stroke-opacity=".7"/><text x="600" y="259" text-anchor="middle" font-size="12" font-weight="700">設計する</text><line x1="600" y1="272" x2="600" y2="289" stroke="currentColor" stroke-opacity=".6" marker-end="url(#ahi)"/><rect x="560" y="292" width="80" height="32" rx="6" fill="var(--card)" stroke="currentColor" stroke-opacity=".7"/><text x="600" y="313" text-anchor="middle" font-size="12" font-weight="700">実行する</text><line x1="700" y1="10" x2="700" y2="440" stroke="currentColor" stroke-opacity=".45" stroke-dasharray="7 5"/><path d="M756 110 H520 V162 H495" fill="none" stroke="currentColor" stroke-width="2" marker-end="url(#ahi3)"/><line x1="600" y1="110" x2="600" y2="146" stroke="currentColor" stroke-width="2" marker-end="url(#ahi3)"/><text x="728" y="100" text-anchor="middle" font-size="11" font-weight="600">入力</text><text x="560" y="102" text-anchor="middle" font-size="10" opacity=".7">自分にも、ハンドラにも</text><text x="606" y="134" font-size="11" fill="var(--acc)">リクエスト</text><text x="526" y="140" font-size="11" fill="var(--acc)">Being</text><line x1="654" y1="300" x2="756" y2="300" stroke="currentColor" stroke-width="2" marker-end="url(#ahi3)"/><text x="728" y="290" text-anchor="middle" font-size="11" font-weight="600">出力</text><text x="728" y="316" text-anchor="middle" font-size="10" fill="var(--acc)">アウトプット</text><text x="728" y="330" text-anchor="middle" font-size="10" fill="var(--acc)">アウトカム</text><rect x="760" y="44" width="56" height="350" rx="8" fill="var(--card)" stroke="currentColor" stroke-opacity=".5" stroke-dasharray="5 4"/><text x="788" y="34" text-anchor="middle" font-size="15" font-weight="700">環境</text></g></svg></div>
-</section>
-
-<section class="plan" id="plan-h">
-<h3>試し H：Web アプリのシステムとして見る</h3>
-<p class="sub">たとえ話として、図の書き方の考え方にだけ使う（そのまま公開には使わない）。環境からのリクエストを作業が受け、頭・心・身体の三つの処理系を呼び、結果が作業へ返り、レスポンスとして環境へ出る。入力は認知なので身体の列に置く。心にも入力は入るが、頭脳の近くの神経系なので、厳密に分けて書くのは難しい。骨格（試し G）は薄く残した。</p>
-<div class="fig"><svg viewBox="0 0 840 466" role="img" aria-label="試しH。Web アプリのシステムのように、右の環境からリクエストが来て、自分（Web アプリ）の作業（構想する・設計する・実行する）が受け、頭・心・身体の三列（薄い骨格、各列は入力・処理・出力）を呼び、結果は作業へ返り、レスポンスとして環境へ出る。" style="min-width:520px">
-<defs><marker id="ahh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker><marker id="ahh2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--acc)"/></marker><marker id="ahh3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
-<g fill="currentColor"><text x="105.0" y="128" text-anchor="middle" font-size="15" font-weight="700" opacity=".55">頭</text><rect x="40" y="140" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="105.0" y="168" text-anchor="middle" font-size="13" opacity=".55">入力</text><line x1="105.0" y1="186" x2="105.0" y2="236" stroke="currentColor" stroke-opacity=".3" marker-end="url(#ahh)"/><rect x="40" y="240" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="105.0" y="268" text-anchor="middle" font-size="13" opacity=".55">処理</text><line x1="105.0" y1="286" x2="105.0" y2="336" stroke="currentColor" stroke-opacity=".3" marker-end="url(#ahh)"/><rect x="40" y="340" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="105.0" y="368" text-anchor="middle" font-size="13" opacity=".55">出力</text><line x1="105.0" y1="82" x2="105.0" y2="108" stroke="var(--acc)" stroke-dasharray="3 3" marker-end="url(#ahh2)"/><line x1="105.0" y1="386" x2="105.0" y2="420" stroke="currentColor" stroke-opacity=".5"/><text x="265.0" y="128" text-anchor="middle" font-size="15" font-weight="700" opacity=".55">心</text><rect x="200" y="140" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="265.0" y="168" text-anchor="middle" font-size="13" opacity=".55">入力</text><line x1="265.0" y1="186" x2="265.0" y2="236" stroke="currentColor" stroke-opacity=".3" marker-end="url(#ahh)"/><rect x="200" y="240" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="265.0" y="268" text-anchor="middle" font-size="13" opacity=".55">処理</text><line x1="265.0" y1="286" x2="265.0" y2="336" stroke="currentColor" stroke-opacity=".3" marker-end="url(#ahh)"/><rect x="200" y="340" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="265.0" y="368" text-anchor="middle" font-size="13" opacity=".55">出力</text><line x1="265.0" y1="82" x2="265.0" y2="108" stroke="var(--acc)" stroke-dasharray="3 3" marker-end="url(#ahh2)"/><line x1="265.0" y1="386" x2="265.0" y2="420" stroke="currentColor" stroke-opacity=".5"/><text x="425.0" y="128" text-anchor="middle" font-size="15" font-weight="700" opacity=".55">身体</text><rect x="360" y="140" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="425.0" y="168" text-anchor="middle" font-size="13" opacity=".55">入力</text><line x1="425.0" y1="186" x2="425.0" y2="236" stroke="currentColor" stroke-opacity=".3" marker-end="url(#ahh)"/><rect x="360" y="240" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="425.0" y="268" text-anchor="middle" font-size="13" opacity=".55">処理</text><line x1="425.0" y1="286" x2="425.0" y2="336" stroke="currentColor" stroke-opacity=".3" marker-end="url(#ahh)"/><rect x="360" y="340" width="130" height="44" rx="6" fill="var(--pill)" fill-opacity=".6" stroke="currentColor" stroke-opacity=".3"/><text x="425.0" y="368" text-anchor="middle" font-size="13" opacity=".55">出力</text><line x1="425.0" y1="82" x2="425.0" y2="108" stroke="var(--acc)" stroke-dasharray="3 3" marker-end="url(#ahh2)"/><line x1="425.0" y1="386" x2="425.0" y2="420" stroke="currentColor" stroke-opacity=".5"/><rect x="14" y="4" width="674" height="458" rx="12" fill="none" stroke="currentColor" stroke-opacity=".35"/><text x="26" y="24" font-size="14" font-weight="700">自分（Web アプリ）</text><text x="26" y="452" font-size="11" opacity=".6">薄い所：骨格（試し G）。頭・心・身体は、作業から呼ばれる処理系</text><text x="433" y="210" font-size="11" fill="var(--acc)">認知</text><path d="M536 82 H105" fill="none" stroke="var(--acc)" stroke-dasharray="3 3"/><text x="300" y="74" text-anchor="middle" font-size="12" fill="var(--acc)">呼ぶ</text><path d="M105 420 H600 V398" fill="none" stroke="currentColor" stroke-opacity=".5" marker-end="url(#ahh)"/><text x="330" y="438" text-anchor="middle" font-size="12" opacity=".75">結果を返す</text><rect x="540" y="44" width="120" height="350" rx="8" fill="var(--acc)" fill-opacity=".07" stroke="var(--acc)"/><text x="600" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="var(--acc)">作業（受付）</text><rect x="556" y="80" width="88" height="40" rx="6" fill="var(--card)" stroke="currentColor" stroke-opacity=".7"/><text x="600" y="105" text-anchor="middle" font-size="13" font-weight="700">構想する</text><line x1="600" y1="122" x2="600" y2="186" stroke="currentColor" stroke-opacity=".6" marker-end="url(#ahh)"/><rect x="556" y="190" width="88" height="40" rx="6" fill="var(--card)" stroke="currentColor" stroke-opacity=".7"/><text x="600" y="215" text-anchor="middle" font-size="13" font-weight="700">設計する</text><line x1="600" y1="232" x2="600" y2="296" stroke="currentColor" stroke-opacity=".6" marker-end="url(#ahh)"/><rect x="556" y="300" width="88" height="40" rx="6" fill="var(--card)" stroke="currentColor" stroke-opacity=".7"/><text x="600" y="325" text-anchor="middle" font-size="13" font-weight="700">実行する</text><line x1="700" y1="10" x2="700" y2="440" stroke="currentColor" stroke-opacity=".45" stroke-dasharray="7 5"/><line x1="756" y1="170" x2="664" y2="170" stroke="currentColor" stroke-width="2" marker-end="url(#ahh3)"/><line x1="664" y1="270" x2="756" y2="270" stroke="currentColor" stroke-width="2" marker-end="url(#ahh3)"/><rect x="760" y="44" width="56" height="350" rx="8" fill="var(--card)" stroke="currentColor" stroke-opacity=".5" stroke-dasharray="5 4"/><text x="788" y="34" text-anchor="middle" font-size="15" font-weight="700">環境</text></g></svg></div>
-</section>
-
-<section class="plan" id="plan-g">
-<h3>試し G：視点だけ（身体・心・頭の三列）</h3>
-<p class="sub">環境を右に置き、流れは縦（入力 → 処理 → 出力）。右から身体・心・頭の三列が、それぞれ環境とやり取りする。中身の記述はまだ入れていない。</p>
-<div class="fig"><svg viewBox="0 0 780 430" role="img" aria-label="試しG。右に環境。左から頭・心・身体の三列が、それぞれ縦に入力・処理・出力と流れ、上で環境から入り、下で環境へ出る。" style="min-width:480px">
-<defs><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker><marker id="ahg2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--acc)"/></marker></defs>
-<g fill="currentColor"><text x="135.0" y="30" text-anchor="middle" font-size="16" font-weight="700">頭</text><rect x="60" y="90" width="150" height="50" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="135.0" y="121" text-anchor="middle" font-size="14">入力</text><line x1="135.0" y1="142" x2="135.0" y2="196" stroke="currentColor" stroke-opacity=".7" marker-end="url(#ahg)"/><rect x="60" y="200" width="150" height="50" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="135.0" y="231" text-anchor="middle" font-size="14">処理</text><line x1="135.0" y1="252" x2="135.0" y2="306" stroke="currentColor" stroke-opacity=".7" marker-end="url(#ahg)"/><rect x="60" y="310" width="150" height="50" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="135.0" y="341" text-anchor="middle" font-size="14">出力</text><line x1="135.0" y1="56" x2="135.0" y2="86" stroke="var(--acc)" marker-end="url(#ahg2)"/><line x1="135.0" y1="362" x2="135.0" y2="392" stroke="var(--acc)"/><text x="325.0" y="30" text-anchor="middle" font-size="16" font-weight="700">心</text><rect x="250" y="90" width="150" height="50" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="325.0" y="121" text-anchor="middle" font-size="14">入力</text><line x1="325.0" y1="142" x2="325.0" y2="196" stroke="currentColor" stroke-opacity=".7" marker-end="url(#ahg)"/><rect x="250" y="200" width="150" height="50" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="325.0" y="231" text-anchor="middle" font-size="14">処理</text><line x1="325.0" y1="252" x2="325.0" y2="306" stroke="currentColor" stroke-opacity=".7" marker-end="url(#ahg)"/><rect x="250" y="310" width="150" height="50" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="325.0" y="341" text-anchor="middle" font-size="14">出力</text><line x1="325.0" y1="56" x2="325.0" y2="86" stroke="var(--acc)" marker-end="url(#ahg2)"/><line x1="325.0" y1="362" x2="325.0" y2="392" stroke="var(--acc)"/><text x="515.0" y="30" text-anchor="middle" font-size="16" font-weight="700">身体</text><rect x="440" y="90" width="150" height="50" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="515.0" y="121" text-anchor="middle" font-size="14">入力</text><line x1="515.0" y1="142" x2="515.0" y2="196" stroke="currentColor" stroke-opacity=".7" marker-end="url(#ahg)"/><rect x="440" y="200" width="150" height="50" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="515.0" y="231" text-anchor="middle" font-size="14">処理</text><line x1="515.0" y1="252" x2="515.0" y2="306" stroke="currentColor" stroke-opacity=".7" marker-end="url(#ahg)"/><rect x="440" y="310" width="150" height="50" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="515.0" y="341" text-anchor="middle" font-size="14">出力</text><line x1="515.0" y1="56" x2="515.0" y2="86" stroke="var(--acc)" marker-end="url(#ahg2)"/><line x1="515.0" y1="362" x2="515.0" y2="392" stroke="var(--acc)"/><path d="M700 56 H135" fill="none" stroke="var(--acc)"/><path d="M135 392 H696" fill="none" stroke="var(--acc)" marker-end="url(#ahg2)"/><text x="420" y="50" text-anchor="middle" font-size="12" fill="var(--acc)">環境から入る</text><text x="420" y="410" text-anchor="middle" font-size="12" fill="var(--acc)">環境へ出る</text><line x1="640" y1="10" x2="640" y2="420" stroke="currentColor" stroke-opacity=".45" stroke-dasharray="7 5"/><rect x="700" y="40" width="60" height="370" rx="8" fill="var(--card)" stroke="currentColor" stroke-opacity=".5" stroke-dasharray="5 4"/><text x="730" y="30" text-anchor="middle" font-size="16" font-weight="700">環境</text></g></svg></div>
-</section>
-
-<section class="plan" id="plan-f">
-<h3>案 F：PMBOK のプロセスの図に、心理・感情を足す</h3>
-<p class="sub">従来のプロセスの見方（プロセス群と、一つのプロセスのインプット → ツールと技法 → アウトプット）をそのまま置き、その下に、心理・感情の段を並べて足した形です。足した所は色と点線で分けています。</p>
-<div class="fig"><svg viewBox="0 0 860 452" role="img" aria-label="案F。上に、立ち上げ・計画・実行・終結のプロセス群と、すべてにかかる監視・コントロール。下に一つのプロセスを広げ、従来のインプット・ツールと技法・アウトプットの段と、足した心理・感情の入力・処理・出力の段が並行して進む。" style="min-width:560px">
-<defs><marker id="ahf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
-<g fill="currentColor"><text x="20" y="22" font-size="13" font-weight="700">プロセス群</text><text x="100" y="22" font-size="12" opacity=".7">（従来の PMBOK のプロセスの見方）</text><rect x="40" y="34" width="160" height="40" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="120.0" y="59.0" text-anchor="middle" font-size="14" font-weight="700">立ち上げ</text><line x1="202" y1="54" x2="236" y2="54" stroke="currentColor" stroke-opacity=".7" marker-end="url(#ahf)"/><rect x="240" y="34" width="160" height="40" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="320.0" y="59.0" text-anchor="middle" font-size="14" font-weight="700">計画</text><line x1="402" y1="54" x2="436" y2="54" stroke="currentColor" stroke-opacity=".7" marker-end="url(#ahf)"/><rect x="440" y="34" width="160" height="40" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="520.0" y="59.0" text-anchor="middle" font-size="14" font-weight="700">実行</text><line x1="602" y1="54" x2="636" y2="54" stroke="currentColor" stroke-opacity=".7" marker-end="url(#ahf)"/><rect x="640" y="34" width="160" height="40" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="720.0" y="59.0" text-anchor="middle" font-size="14" font-weight="700">終結</text><rect x="40" y="84" width="760" height="26" rx="6" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-dasharray="3 3"/><text x="420" y="102" text-anchor="middle" font-size="12">監視・コントロール（すべての群にかかる）</text><line x1="520" y1="112" x2="520" y2="140" stroke="currentColor" stroke-opacity=".4" stroke-dasharray="3 3"/><rect x="12" y="140" width="836" height="300" rx="10" fill="none" stroke="currentColor" stroke-opacity=".3"/><text x="28" y="162" font-size="13" font-weight="700">一つのプロセスを広げる</text><text x="190" y="162" font-size="12" opacity=".7">どの群のどのプロセスも、この形をとる</text><text x="28" y="204" font-size="13" font-weight="700">従来</text><text x="28" y="222" font-size="11" opacity=".75">情報・成果物</text><rect x="190" y="186" width="180" height="36" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="280.0" y="209.0" text-anchor="middle" font-size="14" font-weight="700">インプット</text><line x1="372" y1="204" x2="416" y2="204" stroke="currentColor" stroke-opacity=".7" marker-end="url(#ahf)"/><rect x="420" y="186" width="180" height="36" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="510.0" y="209.0" text-anchor="middle" font-size="14" font-weight="700">ツールと技法</text><line x1="602" y1="204" x2="646" y2="204" stroke="currentColor" stroke-opacity=".7" marker-end="url(#ahf)"/><rect x="650" y="186" width="180" height="36" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="740.0" y="209.0" text-anchor="middle" font-size="14" font-weight="700">アウトプット</text><text x="280" y="240" text-anchor="middle" font-size="11" opacity=".85">文書・データ</text><text x="510" y="240" text-anchor="middle" font-size="11" opacity=".85">分析・会議・専門家の判断</text><text x="740" y="240" text-anchor="middle" font-size="11" opacity=".85">計画書・成果物</text><text x="510" y="272" text-anchor="middle" fill="var(--acc)" font-size="12">⇅ 並行して進み、たがいに依存する</text><text x="510" y="288" text-anchor="middle" font-size="11" opacity=".75">交わる所：二重拘束・バランスを取る</text><text x="28" y="320" font-size="13" font-weight="700" fill="var(--acc)">足す</text><text x="28" y="338" font-size="11" fill="var(--acc)">心理・感情</text><rect x="190" y="302" width="180" height="36" rx="6" fill="var(--acc)" fill-opacity=".08" stroke="var(--acc)" stroke-dasharray="5 4"/><text x="280.0" y="325.0" text-anchor="middle" font-size="14" font-weight="700">入力</text><line x1="372" y1="320" x2="416" y2="320" stroke="var(--acc)" stroke-opacity=".7" marker-end="url(#ahf)"/><rect x="420" y="302" width="180" height="36" rx="6" fill="var(--acc)" fill-opacity=".08" stroke="var(--acc)" stroke-dasharray="5 4"/><text x="510.0" y="325.0" text-anchor="middle" font-size="14" font-weight="700">処理</text><line x1="602" y1="320" x2="646" y2="320" stroke="var(--acc)" stroke-opacity=".7" marker-end="url(#ahf)"/><rect x="650" y="302" width="180" height="36" rx="6" fill="var(--acc)" fill-opacity=".08" stroke="var(--acc)" stroke-dasharray="5 4"/><text x="740.0" y="325.0" text-anchor="middle" font-size="14" font-weight="700">出力</text><text x="280" y="356" text-anchor="middle" font-size="11" opacity=".85" fill="var(--acc)">瞑想・情動伝染</text><text x="510" y="356" text-anchor="middle" font-size="11" opacity=".85" fill="var(--acc)">感情メタ認知・心理的境界</text><text x="510" y="371" text-anchor="middle" font-size="11" opacity=".85" fill="var(--acc)">価値算定・受容</text><text x="740" y="356" text-anchor="middle" font-size="11" opacity=".85" fill="var(--acc)">解釈（分離）</text><text x="740" y="371" text-anchor="middle" font-size="11" opacity=".85" fill="var(--acc)">慈悲（包摂）</text><text x="190" y="408" font-size="12" opacity=".85">具体例（入力の内側）：体と頭脳の信号 → 深層心理 → 認識する感情</text><text x="190" y="426" font-size="11" opacity=".6">上の段の語は、一般に知られた PMBOK の見方を Claude が書いたもの（原典で未照合）。下の段の語は、案 E と同じ</text></g></svg></div>
-<div class="says"><p><b>言っていること</b>従来のプロセスは、情報と成果物の段だけを描く。どのプロセスにも、心理・感情の段が並行して走り、たがいに依存する。足す段の語は、感情処理とはの表の語。</p><p><b>言っていないこと</b>どの PMBOK の版の図か（版によって群の名や数が違う）。心理・感情の段が、プロセス群ごとに中身を変えるか。</p></div>
-</section>
-
-<section class="plan" id="plan-e">
-<h3>案 E　作業のフローに、処理が毎回入る</h3>
-<div class="fig"><svg viewBox="0 0 856 550" role="img" aria-label="案E。作業のフローを別の枠に置き、処理の箱を独立させる。環境とのやり取りは、物理・記号情報・心理の三つ。作業の枠は物理を、情報処理は記号情報（知識）を、感情処理は心理（信頼）を、環境と双方向にやり取りする。右に環境を細長い点線の枠で置き、処理の箱と環境の箱が、知識と信頼の二本の双方向の矢印でやり取りする。上に作業のフロー（構想する・設計する・実行する）をオブジェクトとして並べ、各段の下に処理が毎回入る輪を付ける。下に一回分の処理を広げ、情報処理と感情処理が並行して依存し、感情処理に心理のフローを具体例として添える。処理の出力から作業の段へフィードバックが戻る。Falling・Being・Doing は全体を見る向き。">
-<defs><marker id="ah5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker><marker id="ah6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
-<g font-size="13" fill="currentColor" id="pe"></g></svg></div>
-<div class="says"><p><b>言っていること</b>作業のフロー（構想・設計・実行）は、処理を受ける側として別の枠に置く。処理は独立した箱で、情報処理と感情処理が並行して進み、たがいに依存する。処理の箱は、環境と知識・信頼を双方向にやり取りする。Falling・Being・Doing は、どちらにもかかる見る向き。</p><p><b>言っていないこと</b>作業の段と処理の段の対応。フィードバックの線（作業の枠に一言だけ添え、線は描いていない）。</p></div>
-<p class="sub">構想の仕方も構想し、設計し、実行して返す、という入れ子（stance 2-4・11-29）と、感情処理とはの流れ図の外の線（フィードバック）が、この形の出所に近いと読みました（Claude の読み）。</p>
-</section>
-
-<section class="plan" id="plan-e-meta">
-<h3>試し：信頼を、記号に付いて運ばれるメタ情報として描く</h3>
-<p class="sub">案 E の知識・信頼の二本の矢印を、一本の双方向の矢印にまとめ、運ばれる記号の包みに、信頼を頭の札（メタ情報）として付けた形です。通信の包み（中身と、それに付く頭の情報）のたとえは Claude の案です。</p>
-<div class="fig"><svg viewBox="0 0 640 200" role="img" aria-label="処理の箱と環境の箱のあいだを、双方向の矢印一本でつなぐ。矢印の上を、包みが運ばれる。包みの中身は知識（記号）で、頭に信頼の札が付いている。" style="min-width:420px">
-<defs><marker id="ah7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
-<g font-size="13" fill="currentColor">
-<rect x="20" y="30" width="170" height="140" rx="8" fill="var(--pill)" fill-opacity=".45" stroke="currentColor" stroke-opacity=".35"/>
-<text x="105" y="92" text-anchor="middle" font-weight="700">処理</text><text x="105" y="112" text-anchor="middle" font-size="11" opacity=".75">情報処理 ⇅ 感情処理</text>
-<line x1="320" y1="18" x2="320" y2="186" stroke="currentColor" stroke-opacity=".45" stroke-dasharray="7 5"/>
-<text x="105" y="20" text-anchor="middle" font-size="12" font-weight="700" opacity=".8">自分</text><text x="535" y="20" text-anchor="middle" font-size="12" font-weight="700" opacity=".8">自分以外</text>
-<rect x="450" y="30" width="170" height="140" rx="8" fill="var(--card)" stroke="currentColor" stroke-opacity=".5" stroke-dasharray="5 4"/>
-<text x="535" y="96" text-anchor="middle" font-weight="700">環境</text><text x="535" y="116" text-anchor="middle" font-size="12" opacity=".8">（自分以外）</text>
-<line x1="194" y1="100" x2="446" y2="100" stroke="currentColor" stroke-width="2" marker-start="url(#ah7)" marker-end="url(#ah7)"/>
-<rect x="262" y="66" width="116" height="20" rx="3" fill="var(--acc)" fill-opacity=".14" stroke="var(--acc)"/>
-<text x="320" y="81" text-anchor="middle" font-size="12" fill="var(--acc)" font-weight="600">信頼（メタ情報）</text>
-<rect x="262" y="86" width="116" height="30" rx="3" fill="var(--card)" stroke="currentColor" stroke-opacity=".7"/>
-<text x="320" y="106" text-anchor="middle" font-size="12">知識（記号）</text>
-<text x="320" y="140" text-anchor="middle" font-size="11" opacity=".75">入力にも出力にも、記号に付いて運ばれる</text>
-</g></svg></div>
-<div class="says"><p><b>言っていること</b>信頼は、記号と別の線を走るのでなく、記号に付いて一緒に運ばれる。入ってくる記号にも、出ていく記号にも付く。</p><p><b>言っていないこと</b>信頼の札の中身（誰を、どれだけ信じているか）。包みの中で、感情処理と情報処理のどちらが札を読み書きするか。</p></div>
-</section>
-
-<details><summary>前に出した案 D（似ている二組と、三つの見る向き）</summary>
-<section class="plan" id="plan-d">
-<h3>案 D　似ている二組と、三つの見る向き</h3>
-<div class="fig"><svg viewBox="0 0 640 370" role="img" aria-label="案D。上から、思考のフローと情報処理のフローが似ている一組、あいだに並行して依存する印、感情処理のフローと心理のフローが似ている一組。右から、Falling・Being・Doing の三つの見る向きが、四本の全体にかかる。">
-<defs><marker id="ah4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
-<g font-size="13" fill="currentColor" id="pd"></g></svg></div>
-<div class="says"><p><b>言っていること</b>四本の流れは同じ時間に進む。思考と情報処理、心理と感情処理は似た一組。二組は並行して進み、たがいに依存する。Falling・Being・Doing は、どの流れにもかかる見る向きで、流れの段ではない。</p><p><b>言っていないこと</b>似ている二本の、段どうしの対応（構想が入力に当たる、など）。どの向きから見ると、どの流れのどこが見えるか。</p></div>
-</section>
-</details>
-
-<h2>流れどうしの関係で、repo にすでにあること</h2>
-<table>
-<thead><tr><th>決まっていること</th><th>出所</th></tr></thead>
-<tbody>
-<tr><td>思考・経験・心理の三つは、同じ営みを別の向きから並べたもの。同じ時間に進む。</td><td class="src">HOME の添え書き（12-04）</td></tr>
-<tr><td>思考のフローを Doing だけに入れない（Falling にも入る）。</td><td class="src">stance 2-4（12-04）</td></tr>
-<tr><td>Falling・Being・Doing は、思考の各段（構想・設計・実行）のデザインを切る三つの軸として当てる。九つの升の表にせず、入れ子として描く。</td><td class="src">stance 2-4（11-29）・decisions の概論の行</td></tr>
-<tr><td>構想の仕方も構想し、設計し、実行して返す。設計の仕方も同じ。入れ子の、メタな形。</td><td class="src">stance 2-4（11-29）</td></tr>
-<tr><td>心理のフローは、心理のうち Being に当たる所を指す。どこまでが Being かは発達段階で割れるので、Falling・Being・Doing のどれにも固定しない。</td><td class="src">stance 2-4（11-30）・HOME の決まり</td></tr>
-<tr><td>情報処理と感情処理は、並行して進み、たがいに依存する。段どうしの対応は作らず、フィードバックは描かない。二つを合わせてコミュニケーション。</td><td class="src">stance 2-4（12-09）・HOME の領域のカード</td></tr>
-<tr><td>感情処理とはの流れ図では、二本は処理の段で二重拘束とバランスの線で交わり、外の線でフィードバックへ戻る（図の読みは Claude）。</td><td class="src">感情処理とは</td></tr>
-<tr><td>Falling は、本人には Being のように、ほかの人からは Doing に見える。どの段階でも起きる。</td><td class="src">stance-unit-circle（12-07）</td></tr>
-<tr><td>思考と情報処理、心理と感情処理は似ている。経験は流れではないかもしれない。</td><td class="src">このセッション（12-09）</td></tr>
-<tr class="gap"><td>空き：似ている二本の、段どうしの対応。</td><td class="src">記録なし（案 D では描かない）</td></tr>
-</tbody>
-</table>
-<details><summary>手元の対話にだけあること（repo には書いていない）</summary>
-<p>11-30 の対話で、心理の流れ（当時は予測 → 誤差 → 抱持）は意図の前の働きで、意図のあと（構想・設計・計画、修正・適応）は別枠、という分け方が出ていました。いまの心理のフロー（体と頭脳の信号 → 深層心理 → 認識する感情）にも当てるかは、確かめていません。案 C だけがこれを借りています。</p>
-</details>
-
-<details><summary>前に出した三つの案（A 並走・B 入れ子・C 層）</summary>
-<p class="sub">案 D は、案 C の並び（思考・情報処理・感情処理・心理）から、上下の軸と点線の ？ を外し、経験を見る向きに移したものです。</p>
-
-<section class="plan" id="plan-a">
-<h3>案 A　並走：一本の時間の上に、五本の段</h3>
-<div class="fig"><svg viewBox="0 0 640 330" role="img" aria-label="案A。一本の時間の矢印の下に、思考・経験・心理の三本と、情報処理・感情処理の二本が並ぶ。段どうしは線で結ばない。">
-<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
-<g font-size="13" fill="currentColor">
-<line x1="180" y1="22" x2="610" y2="22" stroke="currentColor" marker-end="url(#ah)"/><text x="180" y="14" fill="currentColor" opacity=".7">時間（どの段も、同じ時間に進む）</text>
-<g id="pa" font-size="13"></g>
-<path d="M12 48 v120" stroke="currentColor" fill="none" opacity=".4"/><text x="20" y="190" opacity=".7" font-size="12">同じ営みの三つの向き</text>
-<path d="M12 218 v92" stroke="currentColor" fill="none" opacity=".4"/><text x="20" y="326" opacity=".7" font-size="12">コミュニケーション</text>
-<text x="390" y="264" text-anchor="middle" fill="var(--acc)">⇅ 並行して進み、たがいに依存する</text>
-</g></svg></div>
-<div class="says"><p><b>言っていること</b>五本はみな同じ時間に流れている。二本は依存し合う。</p><p><b>言っていないこと</b>段どうしの対応。どれがどれの中に入るか。今の HOME にいちばん近い。</p></div>
-</section>
-
-<section class="plan" id="plan-b">
-<h3>案 B　入れ子：思考の各段を、三つの向きで切る</h3>
-<div class="fig"><svg viewBox="0 0 640 410" role="img" aria-label="案B。構想・設計・実行の三つの大きな枠の中に、それぞれ Falling・Being・Doing の三つの向きの帯がある。各枠の下に、その段の仕方も構想・設計・実行する小さな回る印。三つの枠の下を、心理のフローと、情報処理・感情処理が同じ時間に流れる。">
-<g font-size="13" fill="currentColor" id="pb"></g></svg></div>
-<div class="says"><p><b>言っていること</b>経験の三つは、思考の各段に当てる見る向き（升でなく帯）。どの段も、その段の仕方ごと構想し直す。心理と二本の処理は、その下で同じ時間に流れる。</p><p><b>言っていないこと</b>心理・二本の処理が、思考のどの段に当たるか。12-04 に外した入れ子（思考を Doing の中に入れる形）とは向きが逆で、経験の三つを思考の各段の中に置く。</p></div>
-</section>
-
-<section class="plan" id="plan-c">
-<h3>案 C　層：意図の前から、意図のあとへ</h3>
-<div class="fig"><svg viewBox="0 0 640 380" role="img" aria-label="案C。下から上へ、心理のフロー、感情処理、情報処理、思考のフローの層。思考と情報処理、感情処理と心理のあいだは、点線と疑問符で結ぶ。右に、経験の三つの向きがどの層にもかかる縦の帯。">
-<defs><marker id="ah3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>
-<g font-size="13" fill="currentColor" id="pc"></g></svg></div>
-<div class="says"><p><b>言っていること</b>体の側（意図の前）から、意図して進める側へ、層が重なる。二本の処理は、そのあいだで人と人をつなぐ。経験の三つは、どの層にもかかる。</p><p><b>言っていないこと（点線の ？）</b>情報処理を思考の側に、感情処理を心理の側に寄せてよいか。上下の分け方は手元の対話から借りたもので、いまの心理のフローに当たるかは未確認。</p></div>
-</section>
-</details>
-
 </main>
-
-<script>
-{
-const NS='http://www.w3.org/2000/svg';
-const pill=(x,y,w,t,dash)=>`<rect x="${x}" y="${y-15}" width="${w}" height="30" rx="15" fill="var(--pill)" stroke="currentColor" stroke-opacity=".55"${dash?' stroke-dasharray="4 3"':''}/><text x="${x+w/2}" y="${y+5}" text-anchor="middle">${t}</text>`;
-const arr=(x1,y,x2,m)=>`<line x1="${x1}" y1="${y}" x2="${x2}" y2="${y}" stroke="currentColor" stroke-opacity=".6" marker-end="url(#${m})"/>`;
-const lane=(y,label,steps,m,x0=180,w=120,g=30)=>`<text x="${x0-12}" y="${y+5}" text-anchor="end" font-weight="600">${label}</text>`+steps.map((s,i)=>pill(x0+i*(w+g),y,w,s)+(i<steps.length-1?arr(x0+i*(w+g)+w+2,y,x0+(i+1)*(w+g)-3,m):'')).join('');
-const IO=['入力','処理','出力'];
-// 案 A
-document.getElementById('pa').innerHTML=
- lane(60,'思考のフロー',['構想する','設計する','実行する'],'ah')+
- lane(108,'経験のフロー（仮説）',['Falling','Being','Doing'],'ah')+
- lane(156,'心理のフロー',['体と頭脳の信号','深層心理','認識する感情'],'ah')+
- lane(232,'情報処理のフロー',IO,'ah')+
- lane(296,'感情処理のフロー',IO,'ah');
-// 案 B
-let b='<defs><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker></defs>';
-['構想する','設計する','実行する'].forEach((s,i)=>{const x=20+i*210;
- b+=`<rect x="${x}" y="14" width="180" height="186" rx="10" fill="none" stroke="currentColor" stroke-opacity=".6"/><text x="${x+90}" y="40" text-anchor="middle" font-weight="700" font-size="15">${s}</text>`;
- ['Falling','Being','Doing'].forEach((d,j)=>{const y=62+j*30;b+=`<rect x="${x+14}" y="${y}" width="152" height="22" rx="4" fill="var(--pill)"/><text x="${x+24}" y="${y+16}" font-size="12">${d} の向きから見る</text>`});
- b+=`<path d="M${x+40} 178 a12 9 0 1 1 0.1 0" fill="none" stroke="var(--acc)" marker-end="url(#ah2)"/><text x="${x+60}" y="183" font-size="11" fill="var(--acc)">仕方も 構想→設計→実行</text>`;
- if(i<2)b+=arr(x+182,107,x+207,'ah2');});
-b+=`<rect x="10" y="222" width="620" height="180" rx="8" fill="var(--pill)" fill-opacity=".45" stroke="currentColor" stroke-opacity=".25"/><text x="22" y="244" font-size="12" opacity=".75">同じ時間に、下で流れているもの</text>`;
-b+=lane(276,'心理のフロー',['体と頭脳の信号','深層心理','認識する感情'],'ah2',190);
-b+=lane(326,'情報処理',IO,'ah2',190)+lane(386,'感情処理',IO,'ah2',190);
-b+=`<text x="415" y="360" text-anchor="middle" fill="var(--acc)" font-size="12">⇅ 並行・依存</text>`;
-document.getElementById('pb').innerHTML=b;
-// 案 C
-let c='';
-const L=[[50,'思考のフロー',['構想する','設計する','実行する']],[140,'情報処理のフロー',IO],[210,'感情処理のフロー',IO],[300,'心理のフロー',['体と頭脳の信号','深層心理','認識する感情']]];
-L.forEach(([y,l,s])=>c+=lane(y,l,s,'ah3',170,115,26));
-c+=`<text x="361" y="180" text-anchor="middle" fill="var(--acc)" font-size="12">⇅ 並行・依存（コミュニケーション）</text>`;
-c+=`<line x1="290" y1="68" x2="290" y2="122" stroke="var(--acc)" stroke-dasharray="4 4"/><text x="298" y="100" fill="var(--acc)">？</text>`;
-c+=`<line x1="290" y1="228" x2="290" y2="282" stroke="var(--acc)" stroke-dasharray="4 4"/><text x="298" y="260" fill="var(--acc)">？</text>`;
-c+=`<line x1="14" y1="330" x2="14" y2="26" stroke="currentColor" stroke-opacity=".5" marker-end="url(#ah3)"/><text x="22" y="22" font-size="11" opacity=".75">意図して進める</text><text x="22" y="350" font-size="11" opacity=".75">意図の前に働く</text>`;
-c+=`<rect x="602" y="30" width="30" height="290" rx="15" fill="var(--pill)" stroke="currentColor" stroke-opacity=".4"/><text x="617" y="175" text-anchor="middle" font-size="12" writing-mode="vertical-rl">経験の三つの向き（仮説）</text>`;
-document.getElementById('pc').innerHTML=c;
-// 案 E
-let e='';
-e+=`<rect x="20" y="152" width="600" height="318" rx="8" fill="var(--pill)" fill-opacity=".45" stroke="currentColor" stroke-opacity=".45"/><text x="32" y="174" font-size="14" font-weight="700">処理</text><text x="72" y="174" font-size="12" opacity=".75">作業の各段で、毎回入る（一回分）</text>`;
-const items=(y,cols)=>cols.map((ls,i)=>ls.map((t,j)=>`<text x="${190+i*141+57}" y="${y+j*15}" text-anchor="middle" font-size="11" opacity=".85">${t}</text>`).join('')).join('');
-e+=lane(210,'情報処理',IO,'ah5',190,115,26)+items(240,[['認知・メッセージ'],['解読・解釈・符号化'],['メッセージ']]);
-e+=`<text x="380" y="272" text-anchor="middle" fill="var(--acc)" font-size="12">⇅ 並行して進み、たがいに依存する</text><text x="380" y="288" text-anchor="middle" font-size="11" opacity=".75">交わる所（流れ図では処理の段）：二重拘束・バランスを取る</text>`;
-e+=lane(326,'感情処理',IO,'ah5',190,115,26)+items(356,[['瞑想・情動伝染'],['感情メタ認知・心理的境界','価値算定・受容'],['解釈（分離）','慈悲（包摂）']]);
-e+=`<text x="190" y="410" font-size="12" opacity=".85">具体例（入力の内側）：体と頭脳の信号 → 深層心理 → 認識する感情</text><text x="190" y="428" font-size="11" opacity=".65">いまの心理のフロー。入力の内側と読んだのは Claude</text>`;
-e+=`<text x="32" y="458" font-size="11" opacity=".65">項目は、感情処理とはにある pjdhiro の流れ図と表から取った（情報処理は図の読み、感情処理は表の言葉）</text>`;
-e+=`<rect x="760" y="0" width="36" height="390" rx="8" fill="var(--card)" stroke="currentColor" stroke-opacity=".5" stroke-dasharray="5 4"/>`;
-e+=`<line x1="624" y1="214" x2="756" y2="214" stroke="currentColor" stroke-width="2" marker-start="url(#ah6)" marker-end="url(#ah6)"/><text x="700" y="204" text-anchor="middle" font-size="12" font-weight="600">記号情報</text><text x="700" y="232" text-anchor="middle" font-size="11" opacity=".75">（知識）</text><line x1="624" y1="322" x2="756" y2="322" stroke="currentColor" stroke-width="2" marker-start="url(#ah6)" marker-end="url(#ah6)"/><text x="700" y="312" text-anchor="middle" font-size="12" font-weight="600">心理</text><text x="700" y="340" text-anchor="middle" font-size="11" opacity=".75">（信頼）</text>`;
-let w=`<rect x="22" y="8" width="600" height="112" rx="10" fill="var(--card)" stroke="currentColor" stroke-opacity=".6"/><text x="38" y="30" font-size="14" font-weight="700">作業のフロー</text><text x="134" y="30" font-size="12" opacity=".75">オブジェクト（処理を受ける側）</text>`;
-['構想する','設計する','実行する'].forEach((t,i)=>{const x=60+i*190;
- w+=`<rect x="${x}" y="44" width="150" height="44" rx="6" fill="var(--pill)" stroke="currentColor" stroke-opacity=".7"/><text x="${x+75}" y="71" text-anchor="middle" font-weight="700" font-size="15">${t}</text>`;
- if(i<2)w+=`<line x1="${x+152}" y1="66" x2="${x+187}" y2="66" stroke="currentColor" stroke-opacity=".6" marker-end="url(#ah5)"/>`;});
-w+=`<text x="604" y="110" text-anchor="end" font-size="11" fill="var(--acc)">どの段にも、下の処理が毎回入る（フィードバックも）</text>`;
-e=w+`<line x1="626" y1="64" x2="774" y2="64" stroke="currentColor" stroke-width="2" marker-start="url(#ah6)" marker-end="url(#ah6)"/><text x="700" y="54" text-anchor="middle" font-size="12" font-weight="600">物理</text><text x="700" y="96" font-size="12" fill="var(--acc)" font-weight="600" writing-mode="vertical-rl">環境とのやり取り</text><line x1="668" y1="-14" x2="668" y2="490" stroke="currentColor" stroke-opacity=".45" stroke-dasharray="7 5"/><text x="348" y="-6" text-anchor="middle" font-size="13" font-weight="700" opacity=".8">自分</text><text x="796" y="-6" text-anchor="middle" font-size="13" font-weight="700" opacity=".8">環境</text><g transform="translate(18,8)">`+e+`</g><text x="410" y="512" text-anchor="middle" font-size="13"><tspan font-weight="600">見る向き：</tspan>Falling・Being・Doing（流れの段ではなく、どちらにもかかる）</text>`;
-document.getElementById('pe').innerHTML='<g transform="translate(0,26)">'+e+'</g>';
-// 案 D
-let d='';
-const brace=(y1,y2)=>`<path d="M26 ${y1} h-8 v${y2-y1} h8" fill="none" stroke="currentColor" stroke-opacity=".5"/><text x="12" y="${(y1+y2)/2+4}" font-size="12" text-anchor="middle" writing-mode="vertical-rl" opacity=".8">似ている</text>`;
-d+=lane(40,'作業のフロー',['構想する','設計する','実行する'],'ah4',170,115,26)+lane(92,'情報処理のフロー',IO,'ah4',170,115,26)+brace(24,108);
-d+=`<text x="340" y="150" text-anchor="middle" fill="var(--acc)">⇅ 並行して進み、たがいに依存する</text>`;
-d+=lane(208,'感情処理のフロー',IO,'ah4',170,115,26)+lane(260,'心理のフロー',['体と頭脳の信号','深層心理','認識する感情'],'ah4',170,115,26)+brace(192,276);
-d+=`<rect x="160" y="300" width="420" height="58" rx="8" fill="var(--pill)" fill-opacity=".5" stroke="currentColor" stroke-opacity=".25"/><text x="370" y="320" text-anchor="middle" font-size="12" opacity=".8">見る向き（流れの段ではない）</text>`;
-['Falling','Being','Doing'].forEach((w,i)=>{const x=220+i*120;d+=`<text x="${x}" y="345" text-anchor="middle" font-weight="600">${w}</text><line x1="${x}" y1="330" x2="${x}" y2="282" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="2 4" marker-end="url(#ah4)"/>`});
-d+=`<text x="600" y="345" font-size="11" opacity=".7" text-anchor="end">どの流れにもかかる</text>`;
-document.getElementById('pd').innerHTML=d;
-
-}
-</script>
 </body>
 </html>
