@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""ページの概要を JSON に取り出す（pd/src/content/page-summaries.json）。
+
+決まり（2026-12-09）：どのページも、ほかのページのモーダルから呼ばれたときに出すのは、そのページの「概要」。
+- 概要は、読み物の `<p class="reader-summary__title" id="overview">概要</p>` から、次の畳み（details）か章（h2）の手前まで。
+  その中の段（問い・今の答え・短い段落）を、札（問い など）と本文の字に分けて取る。リンクの一覧の段（ほかの並びは〜）は取らない。
+- 概要の無いページ（兄弟の探究の頭など）は、meta description を一段だけ出す。
+- 字だけを取り、HTML は持ち込まない。長すぎる段は切って「…」を付ける。
+使うところ：pd/src/ui/design-flow.js の図のリンク（モーダル）。ほかのページのモーダルも、この JSON を引けばよい。
+再生成：python3 -I pd/scripts/build-page-summaries.py（読み物を作り直したあとに回す）
+"""
+from __future__ import annotations
+
+import html
+import json
+import re
+from pathlib import Path
+
+PD = Path(__file__).resolve().parent.parent
+REPO = PD.parent
+OUT = PD / "src/content/page-summaries.json"
+MAX_BLOCK = 320
+MAX_BLOCKS = 3
+
+# 兄弟の探究の頭（サイトの根からの道 → ファイル）
+SIBLINGS = {"as/": REPO / "as/index.html", "cs/": REPO / "cs/index.html", "ks/": REPO / "ks/index.html"}
+
+
+def text_of(fragment: str) -> str:
+    fragment = re.sub(r"<(script|style)\b.*?</\1>", "", fragment, flags=re.S)
+    fragment = re.sub(r"<br\s*/?>", " ", fragment)
+    fragment = re.sub(r"<[^>]+>", "", fragment)
+    return re.sub(r"\s+", " ", html.unescape(fragment)).strip()
+
+
+def clip(text: str) -> str:
+    return text if len(text) <= MAX_BLOCK else text[: MAX_BLOCK - 1].rstrip() + "…"
+
+
+def title_of(src: str) -> str:
+    m = re.search(r"<h1[^>]*>(.*?)</h1>", src, re.S) or re.search(r"<title>(.*?)</title>", src, re.S)
+    if not m:
+        return ""
+    return re.split(r"\s*[|｜]\s*", text_of(m.group(1)))[0]
+
+
+def description_of(src: str) -> str:
+    m = re.search(r'<meta name="description" content="([^"]*)"', src)
+    return html.unescape(m.group(1)).strip() if m else ""
+
+
+def overview_blocks(src: str) -> list[dict]:
+    m = re.search(r'<p class="reader-summary__title"[^>]*>\s*概要\s*</p>', src)
+    if not m:
+        return []
+    rest = src[m.end():]
+    stop = re.search(r"<details\b|<h2\b|<hr\b|<section\b|</section>", rest)
+    body = rest[: stop.start()] if stop else rest[:6000]
+    blocks: list[dict] = []
+    for bm in re.finditer(r"<(p|div)\b([^>]*)>(.*?)</\1>", body, re.S):
+        inner = bm.group(3)
+        label = ""
+        lm = re.search(r'<span class="reader-lead__label">(.*?)</span>', inner, re.S)
+        if lm:
+            label = text_of(lm.group(1))
+            inner = inner[: lm.start()] + inner[lm.end():]
+        if not label and len(re.findall(r"<a\b", inner)) >= 2:
+            continue  # リンクの一覧の段は取らない
+        text = text_of(inner)
+        if not text:
+            continue
+        blocks.append({"label": label, "text": clip(text)} if label else {"text": clip(text)})
+        if len(blocks) >= MAX_BLOCKS:
+            break
+    return blocks
+
+
+def entry(path: Path) -> dict:
+    src = path.read_text(encoding="utf-8")
+    blocks = overview_blocks(src)
+    item = {"title": title_of(src)}
+    if blocks:
+        item["overview"] = blocks
+    else:
+        item["overview"] = [{"text": clip(description_of(src))}]
+        item["from"] = "description"
+    return item
+
+
+def main() -> None:
+    pages: dict[str, dict] = {}
+    for path in sorted((PD / "reader").glob("*.html")):
+        if path.name.endswith("-en.html"):
+            continue
+        pages[f"reader/{path.name}"] = entry(path)
+    for key, path in SIBLINGS.items():
+        if path.exists():
+            pages[key] = entry(path)
+    data = {
+        "_about": "ページの概要（モーダルで出す所）。生成物で、手で直さない。正本は各ページ、作るのは pd/scripts/build-page-summaries.py。",
+        "pages": pages,
+    }
+    new = json.dumps(data, ensure_ascii=False, indent=1) + "\n"
+    old = OUT.read_text(encoding="utf-8") if OUT.exists() else ""
+    if new != old:
+        OUT.write_text(new, encoding="utf-8")
+        print(f"WROTE: {OUT.relative_to(REPO)}（{len(pages)} ページ）")
+    else:
+        print(f"SAME: {OUT.relative_to(REPO)}（{len(pages)} ページ）")
+
+
+if __name__ == "__main__":
+    main()

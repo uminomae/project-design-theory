@@ -815,6 +815,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 社会の諸問題のガイドページ（デザインフローの図のリクエストから指す・2026-12-09）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-ai-society.md",
+        ROOT / "scripts/reader-shelf-ai-society-template.html",
+        ROOT / "reader/shelf-ai-society.html",
+        "flow",
+    ),
+    (
         # 独立ページを束ねる並び（付箋帳 i20261119004012n6t・2026-11-19）
         ROOT / "knowledge/research/reader-shelves/READER-shelf-translations.md",
         ROOT / "scripts/reader-shelf-translations-template.html",

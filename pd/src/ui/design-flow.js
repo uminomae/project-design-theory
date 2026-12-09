@@ -1,0 +1,225 @@
+// デザインフローの図を、JSON（../content/design-flow.json）から SVG に描く。
+// どのページからも同じ書き方で呼ぶ：
+//   <div class="design-flow" data-design-flow></div>
+//   <script type="module" src="(サイトの根からの道)/src/ui/design-flow.js"></script>
+// リンク先（JSON の href）はサイトの根からの道で、このファイルの置き場から根を求めて解く。
+// 言語は <html lang> に従い、lang が変わったら描き直す。en の無い所は ja を使う。
+// 色は CSS 変数で上書きできる：--df-be（Being・箱と円）・--df-do（Doing・矢印）・--df-ln（リンク）。
+// 図のリンクは、押すとまずモーダルで受け、行き先のページの概要（../content/page-summaries.json）を見せてから開く。
+// どのページも、モーダルから呼ばれたときに出すのは概要（作り方と決まりは pd/scripts/build-page-summaries.py）。
+// 修飾キー付きのクリック（新しいタブなど）は、そのままページへ行く。
+
+const DATA_URL = new URL('../content/design-flow.json', import.meta.url);
+const SUMMARY_URL = new URL('../content/page-summaries.json', import.meta.url);
+const SITE_ROOT = new URL('../../', import.meta.url);
+const BE = 'var(--df-be, #2563b8)';
+const DO = 'var(--df-do, #c8402a)';
+const LN = 'var(--df-ln, #1f7a4d)';
+
+let dataPromise = null;
+let summaryPromise = null;
+let instance = 0;
+
+export function loadDesignFlow() {
+    if (!dataPromise) {
+        dataPromise = fetch(DATA_URL).then((response) => {
+            if (!response.ok) throw new Error(`design-flow.json: ${response.status}`);
+            return response.json();
+        });
+    }
+    return dataPromise;
+}
+
+function esc(value) {
+    return String(value)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+}
+
+function pick(item, lang) {
+    return (lang === 'en' && item.en) || item.ja || '';
+}
+
+const SHAPE_STYLE = {
+    frame: `fill="${BE}" fill-opacity=".05" stroke="${BE}" stroke-opacity=".85" stroke-width="1.5"`,
+    box: `fill="${BE}" fill-opacity=".08" stroke="${BE}" stroke-opacity=".85" stroke-width="1.5"`,
+    class: `fill="none" stroke="${BE}" stroke-opacity=".85" stroke-width="1.5"`,
+    circle: `fill="${BE}" fill-opacity=".1" stroke="${BE}" stroke-opacity=".85" stroke-width="1.5"`,
+    legend: `fill="${BE}" fill-opacity=".15" stroke="${BE}" stroke-width="1.5"`,
+};
+
+function shapeSvg(shape) {
+    const dash = shape.dash ? ` stroke-dasharray="${esc(shape.dash)}"` : '';
+    if (shape.t === 'circle') {
+        return `<circle cx="${shape.cx}" cy="${shape.cy}" r="${shape.r}" ${SHAPE_STYLE.circle}${dash}/>`;
+    }
+    const style = SHAPE_STYLE[shape.role] || SHAPE_STYLE.box;
+    return `<rect x="${shape.x}" y="${shape.y}" width="${shape.w}" height="${shape.h}" rx="${shape.rx || 0}" ${style}${dash}/>`;
+}
+
+function textSvg(item, lang) {
+    const en = lang === 'en';
+    const size = (en && item.sEn) || item.s || 11;
+    const x = (en && item.xEn != null) ? item.xEn : item.x;
+    const attrs = [
+        `x="${x}"`,
+        `y="${item.y}"`,
+        `font-size="${size}"`,
+        item.w ? `font-weight="${item.w}"` : '',
+        item.a ? `text-anchor="${item.a}"` : '',
+        item.o != null && !item.href ? `opacity="${item.o}"` : '',
+        item.href || item.role === 'sample' ? `fill="${LN}"` : 'fill="currentColor"',
+    ].filter(Boolean).join(' ');
+    const text = `<text ${attrs}>${esc(pick(item, lang))}</text>`;
+    if (!item.href) return text;
+    const href = new URL(item.href, SITE_ROOT).href;
+    return `<a class="df-link" href="${esc(href)}" data-df-key="${esc(item.href)}">${text}</a>`;
+}
+
+export function renderDesignFlow(container, data, lang = document.documentElement.lang || 'ja') {
+    const id = `df${++instance}`;
+    const [vx, vy, vw, vh] = data.viewBox;
+    const title = pick(data.title, lang);
+    const desc = pick(data.desc, lang);
+    const arrows = data.arrows.map((arrow) =>
+        `<path d="${esc(arrow.d)}" fill="none" stroke="${DO}" stroke-width="${arrow.w || 1.5}" marker-end="url(#${id}-ah)"/>`
+    ).join('');
+    const svg = `<svg class="df-svg" viewBox="${vx} ${vy} ${vw} ${vh}" role="img" aria-labelledby="${id}-t ${id}-d" style="display:block;width:100%;min-width:${data.minWidth || 600}px;height:auto">`
+        + `<title id="${id}-t">${esc(title)}</title><desc id="${id}-d">${esc(desc)}</desc>`
+        + `<style>.df-link:hover text,.df-link:focus text{text-decoration:underline}.df-link:focus{outline:none}.df-link:focus-visible text{text-decoration:underline;text-decoration-thickness:2px}</style>`
+        + `<defs><marker id="${id}-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="${DO}"/></marker></defs>`
+        + data.shapes.map(shapeSvg).join('')
+        + arrows
+        + data.texts.map((item) => textSvg(item, lang)).join('')
+        + '</svg>';
+    container.innerHTML = `<div class="df-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch">${svg}</div>`;
+    container.dataset.designFlowRendered = lang;
+}
+
+export function loadPageSummaries() {
+    if (!summaryPromise) {
+        summaryPromise = fetch(SUMMARY_URL).then((response) => {
+            if (!response.ok) throw new Error(`page-summaries.json: ${response.status}`);
+            return response.json();
+        });
+    }
+    return summaryPromise;
+}
+
+const UI = {
+    ja: { open: 'ページを開く', close: '閉じる', none: '概要はまだありません。', note: '' },
+    en: { open: 'Open the page', close: 'Close', none: 'No summary yet.', note: 'The summary is in Japanese.' },
+};
+
+const MODAL_CSS = `
+.df-modal{position:fixed;inset:0;margin:auto;height:fit-content;max-height:86vh;overflow:auto;max-width:min(36rem,92vw);border:1px solid #cbd5e1;border-radius:12px;padding:1.4rem 1.5rem 1.2rem;color:#0f172a;background:#fff;font:inherit;line-height:1.8}
+.df-modal::backdrop{background:rgba(15,23,42,.45)}
+.df-modal__title{font-size:1.15rem;font-weight:700;margin:0 2.2rem .6rem 0;line-height:1.5}
+.df-modal__block{margin:0 0 .7rem;font-size:.95rem}
+.df-modal__label{display:block;font-size:.75rem;font-weight:700;color:#475569;letter-spacing:.06em}
+.df-modal__note{font-size:.8rem;color:#475569;margin:0 0 .6rem}
+.df-modal__actions{display:flex;justify-content:flex-end;margin-top:.8rem}
+.df-modal__go{display:inline-block;padding:.5rem 1rem;border-radius:999px;background:#1f7a4d;color:#fff;text-decoration:none;font-weight:600}
+.df-modal__go:focus-visible{outline:3px solid #2563b8;outline-offset:2px}
+.df-modal__x{position:absolute;top:.6rem;right:.6rem;width:2.4rem;height:2.4rem;border:0;border-radius:50%;background:transparent;font-size:1.4rem;line-height:1;cursor:pointer;color:#334155}
+.df-modal__x:hover,.df-modal__x:focus-visible{background:#f1f5f9}
+`;
+
+let modal = null;
+
+function ensureModal() {
+    if (modal) return modal;
+    const style = document.createElement('style');
+    style.textContent = MODAL_CSS;
+    document.head.append(style);
+    modal = document.createElement('dialog');
+    modal.className = 'df-modal';
+    modal.setAttribute('aria-labelledby', 'df-modal-title');
+    modal.innerHTML = '<button type="button" class="df-modal__x" data-df-close>×</button>'
+        + '<h2 class="df-modal__title" id="df-modal-title"></h2><div class="df-modal__body"></div>'
+        + '<div class="df-modal__actions"><a class="df-modal__go"></a></div>';
+    modal.addEventListener('click', (event) => {
+        if (event.target === modal || event.target.closest('[data-df-close]')) modal.close();
+    });
+    document.body.append(modal);
+    return modal;
+}
+
+async function openSummary(link) {
+    const lang = currentLang();
+    const ui = UI[lang];
+    const dialog = ensureModal();
+    const key = link.dataset.dfKey;
+    let page = null;
+    try {
+        page = (await loadPageSummaries()).pages[key] || null;
+    } catch (error) {
+        console.error(error);
+    }
+    const title = page?.title || link.textContent.replace(/↗$/, '');
+    dialog.querySelector('.df-modal__title').textContent = title;
+    const body = dialog.querySelector('.df-modal__body');
+    body.replaceChildren();
+    if (lang === 'en' && ui.note) {
+        const note = document.createElement('p');
+        note.className = 'df-modal__note';
+        note.textContent = ui.note;
+        body.append(note);
+    }
+    const blocks = page?.overview?.length ? page.overview : [{ text: ui.none }];
+    for (const block of blocks) {
+        const p = document.createElement('p');
+        p.className = 'df-modal__block';
+        if (block.label) {
+            const label = document.createElement('span');
+            label.className = 'df-modal__label';
+            label.textContent = block.label;
+            p.append(label);
+        }
+        p.append(document.createTextNode(block.text));
+        body.append(p);
+    }
+    const go = dialog.querySelector('.df-modal__go');
+    go.href = link.getAttribute('href');
+    go.textContent = `${ui.open} →`;
+    const close = dialog.querySelector('.df-modal__x');
+    close.setAttribute('aria-label', ui.close);
+    dialog.addEventListener('close', () => link.focus(), { once: true });
+    dialog.showModal();
+    go.focus();
+}
+
+function onFlowClick(event) {
+    const link = event.target.closest('a.df-link');
+    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (typeof HTMLDialogElement === 'undefined') return;
+    event.preventDefault();
+    openSummary(link);
+}
+
+function currentLang() {
+    return document.documentElement.lang === 'en' ? 'en' : 'ja';
+}
+
+export async function mountDesignFlows(root = document) {
+    const containers = [...root.querySelectorAll('[data-design-flow]')];
+    if (!containers.length) return;
+    for (const container of containers) container.addEventListener('click', onFlowClick);
+    const data = await loadDesignFlow();
+    const draw = () => {
+        const lang = currentLang();
+        for (const container of containers) {
+            if (container.dataset.designFlowRendered !== lang) renderDesignFlow(container, data, lang);
+        }
+    };
+    draw();
+    new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => { mountDesignFlows().catch((error) => console.error(error)); });
+} else {
+    mountDesignFlows().catch((error) => console.error(error));
+}
