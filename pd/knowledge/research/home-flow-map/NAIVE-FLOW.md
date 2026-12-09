@@ -7,6 +7,7 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 - 書き方は `DESIGN-FLOW.md` の「書き方」と同じ。直したら `python3 -I pd/scripts/build-design-flow-json.py` で `pd/src/content/design-flow-naive.json` も作り直し、続けて `node pd/scripts/build-design-flow-static.mjs` で静的な写しを作り直す。
 - 文字とリンクの表は、二つの列を足している。見出しは、小窓でカードの言葉の上に出す札（「見方」「体験」など。頭に「pjdhiro の」を付けて出す）。言葉は、行き先のカードの本文（公開ページのカードから写す。カードを直したら、ここも直す）。
 - 置くのは、pjdhiro が公開すると決めた言葉（公開ページのカード）だけ。手元の対話は使わない。ラベルはカードの言葉を縮めたもので、本人の語を使い、作らない。
+- 一つの段に限らない見方の入口（情報処理の「おそれから逆算する」）は、pjdhiro が決めた語をラベルにし、言葉の列は空ける（小窓は行き先の問い・今の答えの一文だけ。2026-12-10）。
 - 骨格を `DESIGN-FLOW.md` と同じに保つ。ハンドラ・駆動源・環境は、長いラベルが入るように右へ 80 ずらしてある（viewBox の幅も 80 広い）。
 
 ## 図の設定
@@ -96,7 +97,8 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | 瞑想は bzero()↗ | Meditation is bzero()↗ | reader/shikan.html#sk-pjdhiro | 340 | 228 |  | 10 |  |  |  |  |  | たとえ | 瞑想は C 言語の bzero() 関数、memset(0) のようなものです。変化があるかないかを識別しやすくする。雑念のようなものが立てる 1 をポーリングするような。止観はそんな感じです。 |
 | 観る私と観られる私が同じになる↗ | The watching I and the watched I become one↗ | reader/metacognition.html#mc-self-object | 340 | 242 |  | 10 |  |  |  |  |  | 見方 | メタ認知とは、自分を分けていく作業でもあるはずです。止観して、自分の中を対象として指さすように観ていくと、最後に観察する私が残る。それすらも観ようとするところから、観る私と観られる私が同じになる。分けられなくなる。 |
 | 生存とは別の、信頼の信号↗ | A trust signal, apart from survival↗ | reader/love-driven-dev.html#人は生存と信頼の信号で世界を切り取る | 340 | 256 |  | 10 |  |  |  |  |  | 見方 | 多分、人間には信頼の信号を処理するような系があって重視されてる。物質的な生存とは別の。自殺もできるくらい。 |
-| 情報処理 | Information processing |  | 208 | 265 |  | 10 |  |  | end | 0.85 |  |  |  |
+| 情報処理 | Information processing |  | 208 | 252 |  | 10 |  |  | end | 0.85 |  |  |  |
+| おそれから逆算する↗ | Working back from fear↗ | reader/fear-stages-personality.html | 208 | 265 |  | 10 |  |  | end |  |  |  |  |
 | 私を関数に、環境を引数に↗ | Me as the function, the environment as the argument↗ | reader/love-trajectory.html#lt-before | 208 | 278 |  | 10 |  |  | end |  |  | たとえ | 私自身を関数とし、環境や対象を引数として取り込むことで、内外の値を相互作用的に更新していくイメージです。 |
 | 高い段階で生まれた言葉 ＞ 誤解の蔓延↗ | Words born at a high stage → spreading misreadings↗ | reader/production-apparatus.html#情報の生産で起きること | 208 | 291 |  | 9 |  |  | end |  |  | 見方 | 高い段階で生まれた言葉 ＞ 知りたい欲求と、唯一の正解として消化したい欲求を満たす解説サービス ＞ 顧客満足 ＞ 誤解の蔓延 ＞ 世界の進化にとって必要な停滞、ということではないかな。 |
 | 群盲象を評す：どこをどうスライスしたか↗ | Blind men and an elephant: where each one sliced↗ | reader/mintzberg-schools.html#overview | 208 | 304 |  | 9 |  |  | end |  |  | 見方 | 群盲象を評す それはどこをどうスライスしてるかなんですよね。 |
