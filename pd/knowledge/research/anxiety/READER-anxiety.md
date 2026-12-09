@@ -244,7 +244,7 @@ pjdhiro の見方の一つめ、不安は大事な感情だ、という見方に
 
 向きは逆に見えますが、どちらも不安を守りの境目に置いている、とも読めます（Claude の読み）。新田の「防衛⇔解離」は行き来するので、解離のあとに守りへ戻る向きも、新田の論の中に入っています。
 
-守りそのものを、悪いものとしてだけ見ない論もあります。ヴァイラントは、守りの動きを、熱と同じで、病気の印ではなく対処の反応だ、と書いています。どの動きが出るかは選べず、使っている本人には見えません。共感で不安と孤独が和らぐと、「未熟な」水準の守りはほどけうる、とも書いています。守りの水準の全体は、[心理的防衛機制とは](defense-mechanisms.html)にあります。
+守りそのものを、悪いものとしてだけ見ない論もあります。ヴァイラントは、守りの動きを、熱と同じで、病気の印ではなく対処の反応だ、と書いています。守りの性質と水準、ほどける道は、[心理的防衛機制とは](defense-mechanisms.html#防衛は心が自分を守る不随意の動き)で見ています。
 
 <details><summary>詳しく — 同じ「解離」の語で、違うものを指している</summary>
 
@@ -254,7 +254,7 @@ pjdhiro の見方の一つめ、不安は大事な感情だ、という見方に
 
 <details><summary>出典</summary>
 
-出典：A. Freud (1936) *Das Ich und die Abwehrmechanismen*、英訳 Baines (1937) [*The Ego and the Mechanisms of Defence*](https://archive.org/details/a-freud-1937-ego)（本文照合済（訳）。三つの不安と自我を守る目的は pp.73–74。写しは、Internet Archive にある国際精神分析大学ベルリンのコレクション）／新田信也のウェブサイト「精神分析統合理論」の頁「[解離理論](https://www.seishin-bunseki.jp/category/2010409.html)」（節「解離に関する従来の考え」「解離と解離性障害に関する私の理論構成」。本文照合済）／[Vaillant (2011)](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant) "Involuntary coping mechanisms: a psychodynamic perspective", *Dialogues in Clinical Neuroscience* 13(3):366（本文照合済。[PMC3182012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3182012/) の全文。熱のたとえと選べないことは冒頭の節、四つの水準と共感でほどけることは「Classification of defenses」の節。pp.366–370）
+出典：A. Freud (1936) *Das Ich und die Abwehrmechanismen*、英訳 Baines (1937) [*The Ego and the Mechanisms of Defence*](https://archive.org/details/a-freud-1937-ego)（本文照合済（訳）。三つの不安と自我を守る目的は pp.73–74。写しは、Internet Archive にある国際精神分析大学ベルリンのコレクション）／新田信也のウェブサイト「精神分析統合理論」の頁「[解離理論](https://www.seishin-bunseki.jp/category/2010409.html)」（節「解離に関する従来の考え」「解離と解離性障害に関する私の理論構成」。本文照合済）／[Vaillant (2011)](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant) "Involuntary coping mechanisms: a psychodynamic perspective", *Dialogues in Clinical Neuroscience* 13(3):366（本文照合済。[PMC3182012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3182012/) の全文。熱のたとえは冒頭の節、四つの水準は「Classification of defenses」の節。pp.366–370）
 
 </details>
 
@@ -340,7 +340,7 @@ pjdhiro の見方の一つめ、不安は大事な感情だ、という見方に
 
 </div>
 
-クック＝グロイターは、意味づけの仕組みが乱されると、人は知っていることの中に安全にとどまるために、否認したり注意を向けなかったりしやすく、感じる脅威が大きいほど今の見方を固めることがある、とも書いています。一般に、段階が後になるほど、守りの動きの必要は減る、とも書いています。
+クック＝グロイターは、意味づけの仕組みが乱されると、人は否認したり注意を向けなかったりしやすい、とも書いています。脅威が大きいほど今の見方を固めることや、段階が後になるほど守りの動きの必要が減ることは、[発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)の章で見ています。
 
 新田の定義に当てると、同じ「守りがはがれる」でも、はがれたときに迫ってくるものが、段階によって違うことになります（Claude の読み）。属せないことが迫る人もいれば、特別さを失うことが迫る人もいます。段階ごとの守りの動きまで並べた表は、[Love駆動開発と呼びたいもの](love-driven-dev.html#ldd-stages)の章にあります。
 
