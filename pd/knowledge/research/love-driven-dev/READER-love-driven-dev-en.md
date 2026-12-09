@@ -1181,7 +1181,7 @@ Some research has found that how far similar feelings can be told apart differs 
 | Achiever | Comes to distinguish the many aspects of being human much more finely. Separates appearance from feeling, what was said from what was not. Tries to explore feelings that do not fit one's current understanding rather than denying them or throwing them onto others. Keeps using those defenses, but the range of experience one can look at widens. Can express the feelings one distinguishes and own contradictory qualities ("I am an optimistic pessimist") |
 | Pluralist | Notices that feelings spread throughout the body, and begins to notice that feelings, thoughts and bodily sensations affect one another |
 | Strategist | Understands that ambivalent feelings are natural. Discerns fine differences between similar feelings, distinguishing sadness, grief, regret, disappointment and so on |
-| Construct-aware | Begins to pay attention to the patterns of processing of one's own feelings and reasoning. Can feel any feeling, but questions the certainty and appropriateness of a feeling even as one feels or expresses it |
+| Construct-aware / Ego-aware | Begins to pay attention to the patterns of processing of one's own feelings and reasoning. Can feel any feeling, but questions the certainty and appropriateness of a feeling even as one feels or expresses it |
 
 </div>
 

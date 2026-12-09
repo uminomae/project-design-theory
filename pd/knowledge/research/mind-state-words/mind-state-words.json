@@ -63,8 +63,8 @@
     },
     {
       "id": "construct-aware",
-      "ja": "構成への気づき",
-      "en": "Construct-aware"
+      "ja": "構成への気づき（Construct-aware／Ego-aware）",
+      "en": "Construct-aware / Ego-aware"
     },
     {
       "id": "unitive",
@@ -4581,7 +4581,7 @@
         },
         {
           "stage": "construct-aware",
-          "label": "構成への気づき（pp.84–85）",
+          "label": "構成への気づき（Construct-aware／Ego-aware。pp.84–85）",
           "fear": {
             "items": [
               "ca-main"
@@ -4707,7 +4707,7 @@
         },
         {
           "stage": "construct-aware",
-          "label": "構成への気づき",
+          "label": "構成への気づき（Construct-aware／Ego-aware）",
           "fear": {
             "items": [
               "ca-main"
@@ -4989,7 +4989,7 @@
         },
         {
           "stage": "construct-aware",
-          "label": "Construct-aware",
+          "label": "Construct-aware / Ego-aware",
           "fear": {
             "items": [
               "ca-main",
@@ -5456,7 +5456,7 @@
         {
           "stage": "construct-aware",
           "reading": "comprehension-debt-construct-aware",
-          "label": "構成への気づき"
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ]
     },
@@ -5503,7 +5503,7 @@
         {
           "stage": "construct-aware",
           "reading": "comprehension-debt-gap-construct-aware",
-          "label": "構成への気づき"
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ]
     },
@@ -5550,7 +5550,7 @@
         {
           "stage": "construct-aware",
           "reading": "comprehension-debt-term-construct-aware",
-          "label": "構成への気づき"
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ]
     },
@@ -5650,7 +5650,7 @@
         {
           "stage": "construct-aware",
           "reading": "psychological-safety-construct-aware",
-          "label": "構成への気づき"
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ]
     },
@@ -5697,7 +5697,7 @@
         {
           "stage": "construct-aware",
           "reading": "psychological-safety-policy-construct-aware",
-          "label": "構成への気づき"
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ]
     },
