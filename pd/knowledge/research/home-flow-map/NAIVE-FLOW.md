@@ -90,14 +90,17 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | 入力 | Input |  | 200 | 212 |  | 13 |  | 600 | end | 0.7 |  |  |  |
 | 処理 | Processing |  | 200 | 332 |  | 13 | 11 | 600 | end | 0.7 |  |  |  |
 | 出力 | Output |  | 200 | 452 |  | 13 |  | 600 | end | 0.7 |  |  |  |
-| 決める軸と直交する、存在の虚軸↗ | An imaginary axis of being, orthogonal to deciding↗ | reader/gravity-love.html#gl-hypothesis | 200 | 468 |  | 10 |  |  | end |  |  | 見方 | 「考えて決める」だけの行動の軸と直交するように、存在の虚軸があるかもしれない。コサイン 90 度のような、ゼロの点。 |
+| ハズレも、後の意思決定に反映される↗ | Misses, too, shape later decisions↗ | reader/love-driven-dev.html#ldd-grow-age | 200 | 468 |  | 10 |  |  | end |  |  | 見方 | 深さ優先探索アルゴリズムのようなイメージです。ハズレを前提に全探索していくようなことがあると思います。完璧ではありません。しかし、後の意思決定に反映されます。言語でくくるなら「経験」や「失敗」と呼ばれたりします。開発に必要な資源という意味です。 |
 | 認知 | Cognition |  | 420 | 179 |  | 11 |  |  | middle |  |  |  |  |
 | 体と頭脳の信号 | Body–brain signals |  | 420 | 202 |  | 10 |  |  | middle | 0.85 |  |  |  |
 | 瞑想は bzero()↗ | Meditation is bzero()↗ | reader/shikan.html#sk-pjdhiro | 340 | 228 |  | 10 |  |  |  |  |  | たとえ | 瞑想は C 言語の bzero() 関数、memset(0) のようなものです。変化があるかないかを識別しやすくする。雑念のようなものが立てる 1 をポーリングするような。止観はそんな感じです。 |
 | 観る私と観られる私が同じになる↗ | The watching I and the watched I become one↗ | reader/metacognition.html#mc-self-object | 340 | 242 |  | 10 |  |  |  |  |  | 見方 | メタ認知とは、自分を分けていく作業でもあるはずです。止観して、自分の中を対象として指さすように観ていくと、最後に観察する私が残る。それすらも観ようとするところから、観る私と観られる私が同じになる。分けられなくなる。 |
 | 生存とは別の、信頼の信号↗ | A trust signal, apart from survival↗ | reader/love-driven-dev.html#人は生存と信頼の信号で世界を切り取る | 340 | 256 |  | 10 |  |  |  |  |  | 見方 | 多分、人間には信頼の信号を処理するような系があって重視されてる。物質的な生存とは別の。自殺もできるくらい。 |
-| 情報処理 | Information processing |  | 208 | 278 |  | 10 |  |  | end | 0.85 |  |  |  |
-| 認知上は 0 の直観↗ | An intuition that is 0 to cognition↗ | reader/love-driven-dev.html#信号と考えがずれると欠けを感じる | 208 | 291 |  | 10 |  |  | end |  |  | たとえ | 欠損駆動思考と呼んでいる私の体感をたとえるなら、虚軸に値があって、しかも、認知上は 0 の直観です。 |
+| 情報処理 | Information processing |  | 208 | 265 |  | 10 |  |  | end | 0.85 |  |  |  |
+| 私を関数に、環境を引数に↗ | Me as the function, the environment as the argument↗ | reader/love-trajectory.html#lt-before | 208 | 278 |  | 10 |  |  | end |  |  | たとえ | 私自身を関数とし、環境や対象を引数として取り込むことで、内外の値を相互作用的に更新していくイメージです。 |
+| 高い段階で生まれた言葉 ＞ 誤解の蔓延↗ | Words born at a high stage → spreading misreadings↗ | reader/production-apparatus.html#情報の生産で起きること | 208 | 291 |  | 9 |  |  | end |  |  | 見方 | 高い段階で生まれた言葉 ＞ 知りたい欲求と、唯一の正解として消化したい欲求を満たす解説サービス ＞ 顧客満足 ＞ 誤解の蔓延 ＞ 世界の進化にとって必要な停滞、ということではないかな。 |
+| 群盲象を評す：どこをどうスライスしたか↗ | Blind men and an elephant: where each one sliced↗ | reader/mintzberg-schools.html#overview | 208 | 304 |  | 9 |  |  | end |  |  | 見方 | 群盲象を評す それはどこをどうスライスしてるかなんですよね。 |
+| 分離したものを、非二元に包摂する↗ | Embrace what was split, non-dually↗ | reader/love-driven-dev.html#ldd-scenes | 208 | 317 |  | 10 |  |  | end |  |  | 見方 | ある概念を道具として利用するだけなら、理解のために“分解して明確にする”ことだけで足りるかもしれない。しかし、その概念が解決の道具としてふさわしいかは、分離したものを包摂するように抽象的、包摂的、非二元的に扱える方が多軸の視点で立体的に捉えることができる。 |
 | 感情処理 | Emotional processing |  | 334 | 278 |  | 10 |  |  |  | 0.85 |  |  |  |
 | 不安は、安心の逆でもない↗ | Anxiety is not the opposite of ease↗ | reader/anxiety.html#ほかの論は不安をどう定義してきたか | 334 | 291 |  | 10 |  |  |  |  |  | 見方 | 不安という感情はとても大事。安心の逆でもない。 |
 | 心理的安全性が高い＝成熟した防衛状態↗ | High psychological safety = a mature state of defense↗ | reader/defense-mechanisms.html#心理的安全性と防衛 | 334 | 304 |  | 9 |  |  |  |  |  | 見方 | 成熟した防衛状態を、心理的安全性が高いと呼ぶのだと思います。 |
@@ -113,7 +116,7 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | 設計する | Design |  | 730 | 452 |  | 12 | 11 | 700 | middle |  |  |  |  |
 | 実行する | Execute |  | 730 | 506 |  | 12 | 11 | 700 | middle |  |  |  |  |
 | 構想は、ただの心理防衛かもしれない↗ | Envisioning may be mere defense↗ | reader/love-driven-dev.html#ldd-housekeeper | 675 | 414 |  | 10 |  |  | end |  |  | 見方 | 構想は叡智のような素晴らしいものかもしれない、ただの心理防衛かもしれない、行動の先に生まれるかもしれない。 |
-| 計画という用語には、心理的なもの↗ | The word plan carries something psychological↗ | reader/love-driven-dev.html#ldd-development-relation | 675 | 428 |  | 10 |  |  | end |  |  | 見方 | 「始まりと終わりと目標のある計画」というのが、初めて取り組む時の理想を指すのか、何年もやってきたルーチンなのか、計画という用語は心理的なものがあると思う。環境を支配したい、どこかに責任を置きたい、合意したいとか。誰しもがうっすら気づいていたことを、PMBOK7は、予測型と適応型として、現実に即した。都合の悪い人たちもいただろうに。例えるなら、人生というプロジェクトで、計画を立てることの意義を、それぞれがどう思っているんだろうか。当てにならないと思う自分もいれば、そうあってほしいと願うことでエネルギーになる人もいるだろう。 |
+| 計画も、おそれで違う意味に↗ | Plans, too, mean different things by fear↗ | reader/no-road-ahead.html#nr-plan-words | 675 | 428 |  | 10 |  |  | end |  |  | 見方 | 計画という言葉も、おそれによって違う意味になりそうですね。発達段階によって違う。 |
 | DFS に DFS が入れ子↗ | DFS nested in DFS↗ | reader/julia-potential.html#jp-rec-out | 675 | 506 |  | 10 |  |  | end |  |  | 見方 | DFS（深さ優先探索）の先で見つけたら、そこから、条件やパラメータを変えて、次の探索が違うツリーに対して始まるんじゃないかな。DFS に DFS が入れ子になっている、ということです。DFS を一回やって人生が終わり、ではないよね。 |
 | 入力 | Input |  | 825 | 176 |  | 11 |  | 600 | middle |  |  |  |  |
 | 自分にも、ハンドラにも | to the self and the handler |  | 670 | 178 |  | 10 |  |  | middle | 0.7 |  |  |  |
@@ -122,7 +125,6 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | 出力 | Output |  | 830 | 438 |  | 11 |  | 600 | middle |  |  |  |  |
 | アウトプット | Outputs |  | 830 | 464 |  | 10 |  |  | middle |  |  |  |  |
 | アウトカム | Outcomes |  | 830 | 478 |  | 10 |  |  | middle |  |  |  |  |
-| 必要な停滞↗ | A necessary stagnation↗ | reader/production-apparatus.html#情報の生産で起きること | 830 | 494 |  | 10 |  |  | middle |  |  | 見方 | 高い段階で生まれた言葉 ＞ 知りたい欲求と、唯一の正解として消化したい欲求を満たす解説サービス ＞ 顧客満足 ＞ 誤解の蔓延 ＞ 世界の進化にとって必要な停滞、ということではないかな。 |
 | 環境適応（経営学・PMBOK など） | Adaptation (management, PMBOK) |  | 730 | 580 |  | 9 |  |  | middle |  |  |  |  |
 | 致命的に差がつくのは、発達段階と防衛機制↗ | The fatal gap: stages and defenses↗ | reader/nonaka-complement.html#nk-mind | 730 | 595 |  | 10 |  |  | middle |  |  | 見方 | 私が心理のところでたくさん細かく書いたのは、その誤解が大きく効くからだと思います。人生を生きるのに、量子論や相対性理論は浅い解説記事でも十分で、判断を間違わないし、経営学の知見はコンサルティングなどのサービスに溢れている。一方で、致命的に差がつくのは、発達段階と防衛機制で、受け止め方も解釈も真逆になる。むしろ、野中が説明しないので、私が探索せざるを得なかったのが、精神分析論と発達理論という感じです。 |
 

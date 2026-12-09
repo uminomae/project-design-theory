@@ -157,8 +157,8 @@ function loadFigureAssets(fig) {
 }
 
 const UI = {
-    ja: { open: 'ページを開く', close: '閉じる', none: '概要はまだありません。', note: '', zoom: '拡大する', who: 'pjdhiro の', about: 'このページの概要' },
-    en: { open: 'Open the page', close: 'Close', none: 'No summary yet.', note: 'The words and the summary are in Japanese.', zoom: 'Enlarge', who: "pjdhiro's ", about: 'About the page' },
+    ja: { open: 'ページを開く', close: '閉じる', none: '概要はまだありません。', note: '', zoom: '拡大する', who: 'pjdhiro の' },
+    en: { open: 'Open the page', close: 'Close', none: 'No summary yet.', note: 'The words and the summary are in Japanese.', zoom: 'Enlarge', who: "pjdhiro's " },
 };
 
 const MODAL_CSS = `
@@ -240,7 +240,13 @@ async function openSummary(link) {
     }
     const figure = FIGURE_PAGES[key];
     dialog.classList.toggle('df-modal--figure', Boolean(figure));
-    const blocks = figure ? [] : page?.overview?.length ? page.overview : [{ text: ui.none }];
+    let blocks = figure ? [] : page?.overview?.length ? page.overview : [{ text: ui.none }];
+    if (link.closest('[data-design-flow="naive"]')) {
+        // 素朴体験の図：言葉と、問い・今の答えの最初の一文だけにして、小窓を短く保つ（2026-12-10）
+        blocks = blocks
+            .filter((block) => ['問い', '今の答え'].includes(block.label))
+            .map((block) => ({ ...block, text: firstSentence(block.text) }));
+    }
     if (link.dataset.dfQ) {
         const quote = document.createElement('blockquote');
         quote.className = 'df-modal__quote';
@@ -249,12 +255,6 @@ async function openSummary(link) {
         label.textContent = ui.who + (link.dataset.dfQl || '');
         quote.append(label, document.createTextNode(link.dataset.dfQ));
         body.append(quote);
-        if (blocks.length) {
-            const head = document.createElement('p');
-            head.className = 'df-modal__label';
-            head.textContent = ui.about;
-            body.append(head);
-        }
     }
     if (figure) {
         const holder = document.createElement('div');
@@ -300,6 +300,11 @@ function ensureZoomModal() {
     });
     document.body.append(zoomModal);
     return zoomModal;
+}
+
+function firstSentence(text) {
+    const end = text.indexOf('。');
+    return end < 0 ? text : text.slice(0, end + 1);
 }
 
 async function openZoom(button) {
