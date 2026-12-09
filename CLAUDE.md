@@ -35,13 +35,15 @@
 
 ## 対話・執筆の前に読む
 
-毎回読むのは最初の行の二つの正本（`stance.md`・`corrections.md`）の全文。芯だけで始めない。残りは、その作業をするときに読む（2026-11-19。芯だけで始めると、それまでの議論が読めていない返事になったため）。
+始めに読む範囲は、作業の種類で決める（2026-12-10。調べ・対話・執筆で要る文脈は違い、対話でいちばん要るのは判断基準）。対話と公開文の執筆では、二つの正本（`stance.md`・`corrections.md`）の全文を読む。芯だけで始めない（2026-11-19。芯だけで始めると、それまでの議論が読めていない返事になったため）。途中で作業の種類が変わったら、そこで変わった先の行を読む。残りは、その作業をするときに読む。
 
 **読みに行くのをためらわない。** 分けて置いたもの（`stance-unit-circle.md`・`stance-euler.md`・`stance-julia.md`・`stance-theories.md`・`corrections-examples.md`・`corrections-rg.md`・`corrections-k.md` ほか）も、少しでも関わりそうなら開く。判断を仰ぐ前・案を出す前・公開文を書く前・pjdhiro の言葉の読みに迷ったときは、関わる節を必ず開く。トークンの節約を、判断の精度より先にしない（2026-11-19。読みに行く手間より、判断の精度を保つことを先にする）。
 
 | いつ | 読むもの |
 |---|---|
-| 毎回 | `docs/rules/stance.md` の全文：pjdhiro の見方と判断の仕方（各項目と、その下の段の補い。決めた見方を一般にした行で、発言の原文と場面は書かない）。迷ったら、pjdhiro ならどう判断するかをここで確かめる。`docs/rules/corrections.md` の全文：Claude が繰り返す誤りの型。自分の案がどの型に当たるかを見て、「書く前の確認」を読む。どちらも一度の Read に入りきらないので、`offset`・`limit` で分けて終わりまで読む。芯（`stance-core.md`・`corrections-core.md`）は `scripts/rules-core.py` が正本から作る目次で、手で直さない。芯だけで済ませない |
+| 対話（判断を仰ぐ・案を出す・pjdhiro の言葉を読む）と、公開文を書く・直す | `docs/rules/stance.md` の全文：pjdhiro の見方と判断の仕方（各項目と、その下の段の補い。決めた見方を一般にした行で、発言の原文と場面は書かない）。迷ったら、pjdhiro ならどう判断するかをここで確かめる。`docs/rules/corrections.md` の全文：Claude が繰り返す誤りの型。自分の案がどの型に当たるかを見て、「書く前の確認」を読む。どちらも一度の Read に入りきらないので、`offset`・`limit` で分けて終わりまで読む。芯（`stance-core.md`・`corrections-core.md`）は `scripts/rules-core.py` が正本から作る目次で、手で直さない。芯だけで済ませない |
+| 調べる・照合する（調べの記録を書くのも） | `docs/rules/stance.md` の §2（判断の仕方）から終わりまでと、`docs/rules/corrections.md` の全文。§1（世界の見方）は、調べる題材に少しでも関わるなら全部読む。あわせて `docs/rules/sources.md`（下の「調べる・引用する」の行） |
+| 手を動かす作業だけ（git、生成・検査、画面、本文の意味を変えない機械的な直し） | 芯（`docs/rules/stance-core.md`・`docs/rules/corrections-core.md`）と、下の行の `corrections-k.md` の K0 とその作業の節。判断を仰ぐ・案を出す・本文を書く話になったら、そこで一つ目の行の全文を読む |
 | 公開文を書く・直す | `docs/rules/writing.md`：公開文の書き方。`docs/rules/corrections-examples.md`：当たりそうな型の行だけ。`docs/rules/corrections-rg.md`：型 R・G の確認のうち、当たる節だけ（pjdhiro に手作業を頼むときは R5）。main に出す前に念入りに見るときは `docs/rules/review.md`：レビューの手順 |
 | 公開ページを作る・直す（commit の前と main に送る前。必ず） | `.claude/skills/public-page-review/SKILL.md`：これまで公開ページで起きた誤りから溜めた点検の表。§1・§2 は毎回、残りは触ったものの節。直しや指摘があったら、同じ作業で表に足す。通したら `bash scripts/public-page-review.sh --done`（無いと pre-commit が止める）（pjdhiro 2026-11-10） |
 | 手を動かす作業（git の取り込み・push、生成・検査、画面、調べと記録）を始める | `docs/rules/corrections-k.md`：型 K の確認のうち、K0 と、その作業の節だけ。worktree で始めるときは、取り込みを回す前に K1 を読む |
