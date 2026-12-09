@@ -53,6 +53,8 @@
     { "x": 26, "y": 60, "s": 14, "w": 700, "ja": "自分", "en": "Self" },
     { "x": 64, "y": 60, "s": 11, "href": "as/", "ja": "意識とは（as）↗", "en": "Consciousness (as)↗" },
     { "x": 190, "y": 60, "s": 11, "href": "reader/shelf-self.html", "ja": "自我を見るページ↗", "en": "The ego↗" },
+    { "x": 306, "y": 60, "xEn": 258, "s": 11, "href": "reader/developmental-stages.html", "ja": "発達段階とは↗", "en": "Developmental stages↗" },
+    { "x": 398, "y": 60, "s": 11, "href": "reader/falling.html", "ja": "Falling とは↗", "en": "Falling↗" },
     { "x": 270, "y": 151, "s": 12, "w": 700, "a": "middle", "o": 0.7, "ja": "頭・心・身体クラス（三つが重なって動く）", "en": "Head, heart, and body class (the three move overlapping)" },
     { "x": 234, "y": 186, "s": 11, "a": "middle", "o": 0.75, "ja": "頭", "en": "Head" },
     { "x": 306, "y": 186, "s": 11, "a": "middle", "o": 0.75, "ja": "心", "en": "Heart" },
@@ -68,8 +70,7 @@
     { "x": 200, "y": 452, "s": 13, "w": 600, "a": "end", "o": 0.7, "ja": "出力", "en": "Output" },
     { "x": 420, "y": 179, "s": 11, "a": "middle", "ja": "認知", "en": "Cognition" },
     { "x": 420, "y": 202, "s": 10, "a": "middle", "o": 0.85, "ja": "体と頭脳の信号", "en": "Body–brain signals" },
-    { "x": 340, "y": 228, "s": 10, "href": "reader/shikan.html", "ja": "止観とは↗", "en": "Shikan↗" },
-    { "x": 340, "y": 242, "s": 10, "href": "reader/developmental-stages.html", "ja": "発達段階とは↗", "en": "Developmental stages↗" },
+    { "x": 340, "y": 230, "s": 10, "href": "reader/shikan.html", "ja": "止観とは↗", "en": "Shikan↗" },
     { "x": 208, "y": 278, "s": 10, "a": "end", "o": 0.85, "ja": "情報処理", "en": "Information processing" },
     { "x": 208, "y": 291, "s": 10, "a": "end", "href": "reader/thinking.html", "ja": "思考とは↗", "en": "Thinking↗" },
     { "x": 208, "y": 304, "s": 10, "a": "end", "href": "ks/", "ja": "欠損駆動思考（ks）↗", "en": "Lack-driven thinking (ks)↗" },
@@ -96,7 +97,6 @@
     { "x": 828, "y": 64, "s": 15, "w": 700, "a": "middle", "ja": "環境", "en": "Environment", "sEn": 9 },
 
     { "x": 792, "y": 540, "s": 11, "a": "end", "href": "cs/", "ja": "創造とは（cs）↗", "en": "Creation (cs)↗" },
-    { "x": 682, "y": 98, "s": 10, "href": "reader/falling.html", "ja": "Falling とは↗", "en": "Falling↗" },
     { "x": 792, "y": 558, "s": 10, "a": "end", "href": "reader/shelf-number.html", "ja": "数と回転を見るページ↗", "en": "Numbers and rotation↗" },
 
     { "x": 54, "y": 610, "s": 12, "ja": "箱・円＝Being（状態）", "en": "Boxes and circles = Being (state)" },
