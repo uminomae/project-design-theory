@@ -15,5 +15,8 @@ pjdhiro の言葉は趣旨のまま置く。何への答えかを添える。
 | 出典 | 状態 | 確かめたところ |
 |---|---|---|
 | The Enneagram Institute, How the Enneagram System Works（https://www.enneagraminstitute.com/how-the-enneagram-system-works） | 本文照合済（リソとハドソンの研究所の公開の頁。2026-11-14） | The Levels of Development の節：九つのレベルの名前と三つの範囲・同じ型の人の違いと変化・下がると defensive, reactive, automatic・上がると more present・1977 年と 1990 年代・レベル 5 と 6 の例 |
+| Daniels, Saracino, Fraley, Christian & Pardo (2018). *Journal of Adult Development* 25(4):229–241（https://doi.org/10.1007/s10804-018-9289-x・出版社の公開の版 https://link.springer.com/article/10.1007/s10804-018-9289-x・CC BY） | 本文照合済（全文。2026-12-09） | 自我の発達の理論とエニアグラムの重なり pp.229–230・どの型にも共通の道（awareness・empathy・less identification with ego）p.232・講座と参加者 pp.232–235・盲検の採点 p.235・結果 pp.235–236 の Table 4（全体 6.3→6.5 で有意でない・アシュヴィル 2005 だけ有意・講座の長短の交互作用 p=.25）・著者の読みと後慣習 p.237・限界 p.238。講座はナラティブ・トラディションで、リソの流れではない。性格とはの第二部「エニアグラムは、心の守り方の型として書かれてきた」と第三部に引いた |
+| Akça, Ilgın, Şahin Çam & Yanartaş (2024). *Psychiatry and Behavioral Sciences* 14(4):132–139（https://doi.org/10.5455/pbs.20240923031422・出版社の公開の PDF） | 本文照合済（全文。2026-12-09） | 要旨 p.132・連続した物差しのモデル（continuum model）と対象の条件 p.133・PBQ-SF と ETASI p.134・四つの関数 pp.134–135・考察 pp.136–137・限界（自己記入・本人の申告での除外）と今後 p.138。測ったのは信念で、診断ではない。性格とはの第二部の二章と第三部に引いた |
+| Sutton (2012). *Enneagram Journal* 5:5–20（マンチェスター・メトロポリタン大学の機関リポジトリの著者稿 https://repository.mmu.ac.uk/articles/journal_contribution/But_Is_It_Real_A_Review_of_Research_on_Enneagram/32436168。手元の写しと一字も違わないことを確かめた） | 本文照合済（著者稿の pp.4・7–8・10。頁は著者稿のもの） | ナランホの DSM-IV との重ね合わせは not yet tested p.4・中心・翼・下位型・personality development の研究はまだ無い p.10。性格とはの第二部「検討する研究」に引いた |
 
 - 解説が指す本の頁（Personality Types, 45–51 ほか・Understanding the Enneagram, 136–66 ほか）は読んでいない（未照合（書籍））。型ごとに、どのレベルでどの障害に似るかは、本でしか確かめられず、ページに載せていない。
