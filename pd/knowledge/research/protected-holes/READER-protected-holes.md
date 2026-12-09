@@ -167,6 +167,8 @@
 
 「」の中は原典の記述です。どの行に置くかはこのページが言葉の重なりで当て、同じことを言う語が無いのに近いと見た欄には「推測」と書きました。自己保護から達成者までの主な不安はどれかの穴に重なって見えますが、多元より後の段階の不安と、型 4・5・7 の恐れは、まだどの穴にも当てていません。
 
+この表を足場の一つにして、仮定と仮説を番号つきで先に置き、守りの重さ・パーソナリティ障害の名・圧のもとでの戻り方までつないでみたノートは、「[恐れから、発達段階と性格をつないでみる](fear-stages-personality.html)」にあります。
+
 <details><summary>出典</summary>
 
 出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者が公開した刊行前の稿。本文で確認。成熟した防衛と、どの段階でも起こりうる病理 p.10。段階ごとの主な不安は表の頁。訳は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」と同じ）／[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301)（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。根の恐れ Table 1 p.3。訳は「[性格とは](personality.html#エニアグラムは心の守り方の型として書かれてきた)」と同じ）／五つの穴の束ね方は「[発達段階と心理的防衛機制](stages-defense.html#守りたい穴は五つに束ねられる)」

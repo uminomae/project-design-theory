@@ -339,6 +339,8 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 pjdhiro は、状態は、発達の段階によらず前後する、と見ています。段階は大まかには当たっても、人による違いがある、とも見ています。その違いの一つに、気質とも関わる固着による、恐れの種類の違いを見ています。同じ段階なら、同じように守り、同じように戻る、という枠では見ていません。
 
+この見方を、戻り方の違いに恐れの種類が効く、という仮説として置き、性格の型や守りの重さと並べたノートは、「[恐れから、発達段階と性格をつないでみる](fear-stages-personality.html)」にあります。
+
 <!--REF:発達-->
 
 出典：Freud, S. (1920). *A General Introduction to Psychoanalysis*. Boni and Liveright（英訳。G. Stanley Hall の序。[Internet Archive の写し](https://archive.org/details/generalintroduct00freuiala)で本文を確認。第 22 講 pp.294–297, 300–301, 305）／Wilber, K. (1984). [The developmental spectrum and psychopathology: Part I, Stages and types of pathology](https://www.atpweb.org/jtparchive/trps-16-84-01-075.pdf). *Journal of Transpersonal Psychology*, 16(1), 75–118（本文で確認。pp.82–85, 94）／[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。pp.5, 7, 20–21, 71。頁は論文の刷りの頁）／[O'Fallon (2020)](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf)（本文で確認。p.22）。日本語は Claude の訳
