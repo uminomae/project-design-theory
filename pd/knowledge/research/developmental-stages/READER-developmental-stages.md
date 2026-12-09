@@ -1,8 +1,8 @@
 # 発達段階とは
 
 <div class="reader-lead glow-card" id="ds-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>「心理的安全性を高めよう」という呼びかけは、ある人には仲間外れにしないことに、別の人には自分の成果に口を出されないことに聞こえるかもしれません（<a href="psychological-safety.html#ps-stage-table">心理的安全性とは</a>の冒頭の表）。「内発的動機」や「信頼」でも、同じことが起きます。</p>
-<p>このページは、pjdhiro の見方を手がかりに、Claude が成人の発達の研究を調べて答えています。同じ言葉が、なぜ人によって違って届くのかを見る足場になります。</p>
+<p>「心理的安全性を高めよう」という呼びかけは、ある人には仲間外れにしないことに、別の人には自分の成果に口を出されないことに聞こえるかもしれません（<a href="psychological-safety.html#ps-stage-table">心理的安全性とは</a>の冒頭の表）。「内発的動機」や「信頼」でも、同じことが起きるかもしれません。</p>
+<p>このページは、pjdhiro の見方を手がかりに、Claude が成人の発達の研究を調べて答えています。読むと、言葉がすれ違ったときに、定義を正すだけでは埋まらない違いがどこから来るのかを考える手がかりが得られます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -10,10 +10,23 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>同じ言葉が、人によってまるで違う意味で受け取られるのは、なぜでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-答えの一つは、受け取る人の発達の段階にあります。成人の発達の研究は、人が自分と世界に意味をつける仕組みが、大人になってからも組み替わっていくと書き、その一つ一つを段階と呼んできました。段階は、上下の優劣ではありません。後の段階が、より幸せでも、より適応的でもないことは、クック＝グロイターも書いています（ラヴィンジャーが前に指摘したこととして）。段階は、四つの視点から見られます。自我の発達の視点では、感情をどこまで分けて言い表せるかが違います。意味づけの構造の視点では、何を対象として見られ、何の中から見ているかが違います。防衛の視点では、何がいちばん脅威に見え、どう心を守るかが違います。固着と退行の視点では、段階が進んだ人も、強い圧のもとで前のところへ戻ることがあります。四つを重ねると、力・フィードバック・時間・愛・誠実さ・真理のような概念との関わり方が段階ごとに違って見えること（クック＝グロイター）と、理論や常識の効く範囲が段階で変わることが見えてきます。pjdhiro は、段階を、扱える細部と複雑さが人によって違う情報処理系のようなものと見ています。ゼロの位置や大まかな動きは同じです。
+成人の発達の研究は、段階を、何を対象として見られ、何の中から見ているかの違いとして書いてきました（オファロン・クック＝グロイター）。自分をどこまで対象として見られるかという点で、段階は<a href="metacognition.html">メタ認知とは</a>で見ている、自分の考えや感情を対象として見る働きと同じ所を指している、と見られます。同じ言葉が人によって違って届くわけの一つは、受け取る人のこの段階の違いにありそうです。pjdhiro は、段階を、扱える細部と複雑さが人によって違う情報処理系のようなもので、ゼロの位置や大まかな動きは同じものになりそう、と見ています。
 </div>
 
-ここで扱う段階は、大人になってからの段階です。子どもの発達の段階（思考の操作の形など）は扱いません。ただし、固着と退行の章では、子どものころの段階が大人の中に残る形に触れます。人類や社会のような集まりにも段階と呼べるものがあるのかは、[人類や社会に、発達段階はあるのか](society-stages.html)で見ています。自分の見方を確かめてみる道具は、[ものの見方の広さスクリーナー](stages-screener.html)にあります。
+<details><summary>要点 — 定義・四つの視点・よくある誤解</summary>
+
+<div class="tablefit cols-2">
+
+| 定義 | 成人の発達の研究は、人が自分と世界に意味をつける仕組みが、大人になってからも組み替わっていくと書き、その一つ一つを段階と呼んできた |
+|---|---|
+| 四つの視点 | 自我の発達の視点では、感情をどこまで分けて言い表せるかが違う。<br>意味づけの構造の視点では、何を対象として見られ、何の中から見ているかが違う。<br>防衛の視点では、何がいちばん脅威に見え、どう心を守るかが違う。<br>固着と退行の視点では、段階が進んだ人も、強い圧のもとで前のところへ戻ることがある。<br>四つを重ねると、力・フィードバック・時間・愛・誠実さ・真理のような概念との関わり方が段階ごとに違って見えること（クック＝グロイター）と、理論や常識の効く範囲が段階で変わることが見えてくる |
+| よくある誤解 | 段階は、上下の優劣である。後の段階が、より幸せでも、より適応的でもないことは、クック＝グロイターも書いている（ラヴィンジャーが前に指摘したこととして） |
+
+</div>
+
+</details>
+
+段階は、心を見る数ある視点の一つです。段階の表に当てはめれば、心が手続きのように分かるわけではありません。ここで扱う段階は、大人になってからの段階です。子どもの発達の段階（思考の操作の形など）は扱いません。ただし、固着と退行の章では、子どものころの段階が大人の中に残る形に触れます。人類や社会のような集まりにも段階と呼べるものがあるのかは、[人類や社会に、発達段階はあるのか](society-stages.html)で見ています。自分の見方を確かめてみる道具は、[ものの見方の広さスクリーナー](stages-screener.html)にあります。
 
 <!--PART:第一部|発達の段階とは（どの視点にも共通の土台）-->
 
@@ -250,7 +263,7 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 <!--REF:発達-->
 
-出典：O'Fallon, T. (2020). [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf). *Integral Review* 16(1)（本文で確認。pp.18, 22, 26, 28–29）／Barta, K. (2020). [Seven Perspectives on the STAGES Developmental Model](https://integral-review.org/issues/vol_16_no_1_barta_seven_perspectives_on_the_stages_developmental_model.pdf). *Integral Review* 16(1)（pp.73, 78, 79, 101。ものの見方の広さスクリーナーの表と同じ）／Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego Development*](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（prepublication version・著者のサイトに置かれていた版の写しで、本文で確認。pp.3, 4, 7, 53。頁は論文の刷りの頁）
+出典：O'Fallon, T. (2020). [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf). *Integral Review* 16(1)（本文で確認。pp.18, 22, 26, 28–29）／Barta, K. (2020). [Seven Perspectives on the STAGES Developmental Model](https://integral-review.org/issues/vol_16_no_1_barta_seven_perspectives_on_the_stages_developmental_model.pdf). *Integral Review* 16(1)（本文で確認。pp.73, 78, 79, 101。ものの見方の広さスクリーナーの表と同じ）／Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego Development*](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（prepublication version・著者のサイトに置かれていた版の写しで、本文で確認。pp.3, 4, 7, 53。頁は論文の刷りの頁）
 
 ## 何が脅威に見え、どう守るかが、段階で変わる
 
@@ -393,7 +406,7 @@ pjdhiro は、こうした広まり方を、誰かの誤りとしてだけは見
 
 ### 言葉が届く手前にあるもの
 
-では、段階の違う人どうしで、言葉はどうすれば分け合えるのでしょうか。pjdhiro は、言葉が伝わることの手前に、それを感じられるかどうかがある、と見ています。2024 年の末に、自分のサイトの「[対話: 概念を共有するには？](https://uminomae.github.io/pjdhiro/dialogue-sharing-concepts/)」に書いた言葉です。
+では、段階の違う人どうしで、言葉はどうすれば分け合えるのでしょうか。pjdhiro は、言葉が伝わることの手前に、それを感じられるかどうかがある、と見ています。自分のサイトの「[対話: 概念を共有するには？](https://uminomae.github.io/pjdhiro/dialogue-sharing-concepts/)」に書いた言葉です。
 
 <a id="ds-sharing"></a><strong>pjdhiro の見方：</strong>有形・無形問わず、「感じること（認知）」ができないものは、伝達は無理だと思います。
 
@@ -427,7 +440,7 @@ pjdhiro にとって、成人の発達の理論は、そのすれ違いを人と
 
 <!--REF:発達-->
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。pp.7, 10–13, 16, 26–27, 31–32, 34, 37–38, 41, 43, 53, 59–60, 62, 68, 76, 83, 86–87。頁は論文の刷りの頁）／[Cook-Greuter (2004)](https://doi.org/10.1108/00197850410563902)（本文で確認。p.279、Table II）／[Stein & Heikkinen (2009)](https://integral-review.org/issues/vol_5_no_1_stein_and_heikkinen_models_metrics_and_measurement_in_developmental_psychology.pdf)（雑誌 *Integral Review* の公開 PDF。本文で確認。pp.7, 12–13, 19）／[「社会人」](https://kotobank.jp/word/%E7%A4%BE%E4%BC%9A%E4%BA%BA-73189)（精選版 日本国語大辞典・コトバンク）／経済産業省「[社会人基礎力](https://www.meti.go.jp/policy/kisoryoku/)」／『[孟子](https://ctext.org/mengzi/teng-wen-gong-i/zh)』滕文公上（中國哲學書電子化計劃）／pjdhiro「[対話: 概念を共有するには？](https://uminomae.github.io/pjdhiro/dialogue-sharing-concepts/)」（2024 年 12 月 31 日）
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。pp.7, 10–13, 16, 26–27, 31–32, 34, 37–38, 41, 43, 53, 59–60, 62, 68, 76, 83, 86–87。頁は論文の刷りの頁）／[Cook-Greuter (2004)](https://doi.org/10.1108/00197850410563902)（本文で確認。p.279、Table II）／[Stein & Heikkinen (2009)](https://integral-review.org/issues/vol_5_no_1_stein_and_heikkinen_models_metrics_and_measurement_in_developmental_psychology.pdf)（雑誌 *Integral Review* の公開 PDF。本文で確認。pp.7, 12–13, 19）／[「社会人」](https://kotobank.jp/word/%E7%A4%BE%E4%BC%9A%E4%BA%BA-73189)（精選版 日本国語大辞典・コトバンク）／経済産業省「[社会人基礎力](https://www.meti.go.jp/policy/kisoryoku/)」／『[孟子](https://ctext.org/mengzi/teng-wen-gong-i/zh)』滕文公上（中國哲學書電子化計劃）／pjdhiro「[対話: 概念を共有するには？](https://uminomae.github.io/pjdhiro/dialogue-sharing-concepts/)」
 
 ## 理論や常識の効く範囲も、段階で変わる
 
