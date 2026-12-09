@@ -6,7 +6,7 @@
 
 このページは、原典の全文や一部を、段ごとに日本語に訳したページの並びです。中心は、パースの論文「進化的な愛」（1893）です。訳を主に置き、もとの文は段ごとの畳みに置いています（鍵の文だけを並べたページは、もとの文を訳の上に出しています）。訳は、どれも人の校閲の前です。
 
-ほかの並びは、[心の動きを見るページ](shelf-mind.html)・[自我を見るページ](shelf-self.html)・[能力とは](abilities.html)・[Love と駆動源を見るページ](shelf-love.html)・[数と回転を見るページ](shelf-number.html)・[経営と組織を見るページ](shelf-org.html)・[AI 社会の諸問題](shelf-ai-society.html)です。
+ほかの並びは、[心の動きを見るページ](shelf-mind.html)・[自我を見るページ](shelf-self.html)・[能力とは](abilities.html)・[Love と駆動源を見るページ](shelf-love.html)・[数と回転を見るページ](shelf-number.html)・[経営学と金融を見るページ](shelf-org.html)・[AI 社会の諸問題](shelf-ai-society.html)です。
 
 ## パースの論文
 

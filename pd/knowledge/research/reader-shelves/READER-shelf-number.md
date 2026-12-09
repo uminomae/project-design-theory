@@ -8,7 +8,7 @@
 
 数から問いを立てて仮説を探す読み物（なぜ 3 と 7 だけが特別なのか・オイラーの等式が、たたんだもの・代数学の基本定理から、構造の類似を考える）は、HOME の[探索ログ](../index.html#questions)に並べています。
 
-ほかの並びは、[心の動きを見るページ](shelf-mind.html)・[自我を見るページ](shelf-self.html)・[能力とは](abilities.html)・[Love と駆動源を見るページ](shelf-love.html)・[経営と組織を見るページ](shelf-org.html)・[AI 社会の諸問題](shelf-ai-society.html)・[原典を日本語で読む](shelf-translations.html)です。
+ほかの並びは、[心の動きを見るページ](shelf-mind.html)・[自我を見るページ](shelf-self.html)・[能力とは](abilities.html)・[Love と駆動源を見るページ](shelf-love.html)・[経営学と金融を見るページ](shelf-org.html)・[AI 社会の諸問題](shelf-ai-society.html)・[原典を日本語で読む](shelf-translations.html)です。
 
 ## 複素平面と回転
 

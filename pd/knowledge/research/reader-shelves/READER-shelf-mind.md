@@ -6,7 +6,7 @@
 
 このページは、心の働きを一つずつ見るモジュールの並びです。多くは、[Love駆動開発と呼びたいもの](love-driven-dev.html)の章から呼んでいます。一つずつ、単独で読めます。
 
-ほかの並びは、[自我を見るページ](shelf-self.html)・[能力とは](abilities.html)・[Love と駆動源を見るページ](shelf-love.html)・[数と回転を見るページ](shelf-number.html)・[経営と組織を見るページ](shelf-org.html)・[AI 社会の諸問題](shelf-ai-society.html)・[原典を日本語で読む](shelf-translations.html)です。
+ほかの並びは、[自我を見るページ](shelf-self.html)・[能力とは](abilities.html)・[Love と駆動源を見るページ](shelf-love.html)・[数と回転を見るページ](shelf-number.html)・[経営学と金融を見るページ](shelf-org.html)・[AI 社会の諸問題](shelf-ai-society.html)・[原典を日本語で読む](shelf-translations.html)です。
 
 ## 不安と安心、心の守り
 

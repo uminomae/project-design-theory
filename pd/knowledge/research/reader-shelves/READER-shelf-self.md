@@ -6,7 +6,7 @@
 
 このページは、自我に関わるモジュールの並びです。自我がどう育つか、見る私と見られる私、自分と自分でないものの分かれ目、それを観る見方の順に並べます。一つずつ、単独で読めます。
 
-ほかの並びは、[心の動きを見るページ](shelf-mind.html)・[能力とは](abilities.html)・[Love と駆動源を見るページ](shelf-love.html)・[数と回転を見るページ](shelf-number.html)・[経営と組織を見るページ](shelf-org.html)・[AI 社会の諸問題](shelf-ai-society.html)・[原典を日本語で読む](shelf-translations.html)です。
+ほかの並びは、[心の動きを見るページ](shelf-mind.html)・[能力とは](abilities.html)・[Love と駆動源を見るページ](shelf-love.html)・[数と回転を見るページ](shelf-number.html)・[経営学と金融を見るページ](shelf-org.html)・[AI 社会の諸問題](shelf-ai-society.html)・[原典を日本語で読む](shelf-translations.html)です。
 
 ## 自我が育つ道すじ
 

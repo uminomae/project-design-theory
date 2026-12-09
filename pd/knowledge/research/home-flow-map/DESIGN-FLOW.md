@@ -125,7 +125,7 @@ HOME の「デザインのフロー」に置く図の正本です。概論と Lo
 | アウトプット | Outputs |  | 728 | 352 |  | 10 |  |  | middle |  |  |
 | アウトカム | Outcomes |  | 728 | 366 |  | 10 |  |  | middle |  |  |
 | 環境適応（経営学・PMBOK など） | Adaptation (management, PMBOK) |  | 600 | 408 |  | 9 |  |  | middle |  |  |
-| 経営と組織を見るページ↗ | `Management and organization↗` | reader/shelf-org.html | 600 | 423 |  | 10 |  |  | middle |  |  |
+| 経営学と金融を見るページ↗ | `Management science and finance↗` | reader/shelf-org.html | 600 | 423 |  | 10 |  |  | middle |  |  |
 
 ### 環境
 
