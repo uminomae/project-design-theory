@@ -71,12 +71,20 @@ pjdhiro は、コミュニケーションを、情報処理と感情処理に分
 
 #### 同じ言葉が、受け取る人によって違って届く
 
-同じ言葉が、人によってまるで違う意味で受け取られることがあります。理由の一つは、受け取る人の発達の段階にあると考えられます。何をおそれ、何を失いたくないと感じているかによっても、言葉の届き方は変わるのかもしれません。
+同じ言葉が、人によってまるで違う意味で受け取られることがあります。理由の一つは、受け取る人の発達の段階にあると、このページは考えます。成人の発達を研究したクック＝グロイターは、ほとんどどんな概念との関わり方も、発達の道のりに沿って違って見え、ある概念が何を意味するかは、それを使う人と、その人とその概念との関わり方による、と書いています（2013 年、pp.10–11）。何をおそれ、何を失いたくないと感じているかによっても、言葉の届き方は変わるのかもしれません。
 
 詳しく読めるページ：
 
-- 「[発達段階とは](developmental-stages.html)」：発達の段階と、言葉の受け取られ方
+- 「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」：発達の段階と、言葉の受け取られ方
 - 「[心の状態で言葉はどう誤解されるのか](mind-state-words.html)」：言葉ごとの受け取られ方を、段階ごとに推した表
+
+<details><summary>出典</summary>
+
+出典：Cook-Greuter, S. R. (2013) "Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making"（著者のサイトに置かれていた PDF の [Wayback の記録](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)で本文照合済。概念との関わり方が発達の道のりに沿って違うことは p.10、概念の意味が使う人とその関わり方によることは p.11。どちらも、自我発達の理論が置く見方として書かれています。「同じ言葉が違って届く」という人間関係の場面に当てたのは、このページの読みです）。
+
+原文：「the relationship to almost any concept can be shown to differ along the developmental path」（p.10）／「What a particular concept means depends on the user and his or her relationship or view of a given concept.」（p.11）
+
+</details>
 
 #### 関係の足場になる信頼と安心は、一つのものではない
 
@@ -155,7 +163,7 @@ pjdhiro は、コミュニケーションを、情報処理と感情処理に分
 
 #### 伝える：言葉と知識を、相手に届け、受け取る
 
-- [発達段階とは](developmental-stages.html)：受け取る人の発達の段階で、同じ言葉の意味が変わること。
+- [発達段階とは](developmental-stages.html)：同じ言葉が違って届くわけを、受け取る人の発達の段階から考える。
 - [心の状態で言葉はどう誤解されるのか](mind-state-words.html)：言葉ごとに、段階ごとの受け取られ方を推した表。
 - [恐れの種類とは](protected-holes.html)：受け取る人が、何を恐れて守りに入るか。
 - [性格とは](personality.html)：受け取る人の性格の違い。
