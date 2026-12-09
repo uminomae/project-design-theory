@@ -73,6 +73,7 @@ HOME の「デザインのフロー」に置く図の正本です。概論と Lo
 | 駆動源 | Driving source |  | 600 | 82 |  | 13 |  | 700 | middle |  |  |
 | 動機 | `Motive` |  | 600 | 99 |  | 11 |  |  | middle | 0.85 |  |
 | Love と駆動源を見るページ↗ | Love and driving sources↗ | reader/shelf-love.html | 600 | 117 |  | 9 |  |  | middle |  |  |
+| 人生の駆動源↗ | Life drivers↗ | reader/life-drivers.html | 682 | 82 |  | 10 |  |  |  |  |  |
 
 ### 自分
 
@@ -83,6 +84,7 @@ HOME の「デザインのフロー」に置く図の正本です。概論と Lo
 | 自我を見るページ↗ | The ego↗ | reader/shelf-self.html | 190 | 60 |  | 11 |  |  |  |  |  |
 | 発達段階と Falling の図↗ | Stages and Falling↗ | reader/self-stage-circle.html | 306 | 60 | 258 | 11 |  |  |  |  |  |
 | 頭・心・身体クラス（三つが重なって動く） | Head, heart, and body class (the three move overlapping) |  | 270 | 151 |  | 12 |  | 700 | middle | 0.7 |  |
+| 能力とは↗ | Abilities↗ | reader/abilities.html | 270 | 132 |  | 10 |  |  | middle |  |  |
 | 頭 | Head |  | 234 | 186 |  | 11 |  |  | middle | 0.75 |  |
 | 心 | Heart |  | 306 | 186 |  | 11 |  |  | middle | 0.75 |  |
 | 身体 | Body |  | 270 | 244 |  | 11 |  |  | middle | 0.75 |  |
@@ -95,10 +97,12 @@ HOME の「デザインのフロー」に置く図の正本です。概論と Lo
 | 入力 | Input |  | 200 | 212 |  | 13 |  | 600 | end | 0.7 |  |
 | 処理 | Processing |  | 200 | 332 |  | 13 | 11 | 600 | end | 0.7 |  |
 | 出力 | Output |  | 200 | 452 |  | 13 |  | 600 | end | 0.7 |  |
+| 意思決定とは↗ | Decision-making↗ | reader/decision-making.html | 200 | 468 |  | 10 |  |  | end |  |  |
 | 認知 | Cognition |  | 420 | 179 |  | 11 |  |  | middle |  |  |
 | 体と頭脳の信号 | Body–brain signals |  | 420 | 202 |  | 10 |  |  | middle | 0.85 |  |
 | 止観とは↗ | Shikan↗ | reader/shikan.html | 340 | 228 |  | 10 |  |  |  |  |  |
 | 発達段階とは↗ | Developmental stages↗ | reader/developmental-stages.html | 340 | 242 |  | 10 |  |  |  |  |  |
+| メタ認知とは↗ | Metacognition↗ | reader/metacognition.html | 340 | 256 |  | 10 |  |  |  |  |  |
 | 情報処理 | Information processing |  | 208 | 278 |  | 10 |  |  | end | 0.85 |  |
 | 思考とは↗ | Thinking↗ | reader/thinking.html | 208 | 291 |  | 10 |  |  | end |  |  |
 | 欠損駆動思考（ks）↗ | Lack-driven thinking (ks)↗ | ks/ | 208 | 304 |  | 10 |  |  | end |  |  |
@@ -112,11 +116,13 @@ HOME の「デザインのフロー」に置く図の正本です。概論と Lo
 | 日本語 | 英語 | 行き先 | x | y | xEn | 字 | 英字 | 太さ | 寄せ | 淡さ | 役 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | ハンドラ・ジョブ・作業 | Handler / job / work |  | 600 | 392 |  | 12 | 11 | 700 | middle |  |  |
+| プロジェクトとは↗ | Project↗ | reader/project.html | 600 | 408 |  | 10 |  |  | middle |  |  |
 | 構想する | Envision |  | 600 | 241 |  | 12 | 11 | 700 | middle |  |  |
 | 設計する | Design |  | 600 | 295 |  | 12 | 11 | 700 | middle |  |  |
 | 実行する | Execute |  | 600 | 349 |  | 12 | 11 | 700 | middle |  |  |
 | 構想とは↗ | Envisioning↗ | reader/kousou.html | 656 | 268 |  | 10 |  |  |  |  |  |
 | デザインとは↗ | Design↗ | reader/design.html | 712 | 268 | 732 | 10 |  |  |  |  |  |
+| プロジェクトマネジメントとは↗ | Project management↗ | reader/project-management.html | 656 | 284 |  | 9 |  |  |  |  |  |
 | 入力 | Input |  | 728 | 136 |  | 11 |  | 600 | middle |  |  |
 | 自分にも、ハンドラにも | to the self and the handler |  | 580 | 140 | 604 | 10 |  |  | middle | 0.7 |  |
 | リクエスト | Request |  | 606 | 170 |  | 11 |  |  |  |  |  |
@@ -124,8 +130,9 @@ HOME の「デザインのフロー」に置く図の正本です。概論と Lo
 | 出力 | Output |  | 728 | 326 |  | 11 |  | 600 | middle |  |  |
 | アウトプット | Outputs |  | 728 | 352 |  | 10 |  |  | middle |  |  |
 | アウトカム | Outcomes |  | 728 | 366 |  | 10 |  |  | middle |  |  |
-| 環境適応（経営学・PMBOK など） | Adaptation (management, PMBOK) |  | 600 | 408 |  | 9 |  |  | middle |  |  |
-| 経営学と金融を見るページ↗ | `Management science and finance↗` | reader/shelf-org.html | 600 | 423 |  | 10 |  |  | middle |  |  |
+| 環境適応（経営学・PMBOK など） | Adaptation (management, PMBOK) |  | 600 | 423 |  | 9 |  |  | middle |  |  |
+| 経営学は、どこまで効くか↗ | How far management works↗ | reader/management-drivers.html | 600 | 438 |  | 10 |  |  | middle |  |  |
+| 経営学と金融を見るページ↗ | `Management science and finance↗` | reader/shelf-org.html | 600 | 453 |  | 10 |  |  | middle |  |  |
 
 ### 環境
 
