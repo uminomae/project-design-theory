@@ -90,7 +90,6 @@
     { "x": 650, "y": 506, "s": 12, "sEn": 11, "w": 700, "a": "middle", "ja": "実行する", "en": "Execute" },
     { "x": 595, "y": 414, "s": 10, "a": "end", "href": "reader/kousou.html", "ja": "構想とは↗", "en": "Envisioning↗" },
     { "x": 595, "y": 428, "s": 10, "a": "end", "href": "reader/design.html", "ja": "デザインとは↗", "en": "Design↗" },
-    { "x": 656, "y": 565, "s": 9, "href": "reader/project-management.html", "ja": "プロジェクトマネジメントとは↗", "en": "Project management↗" },
     { "x": 745, "y": 176, "s": 11, "w": 600, "a": "middle", "ja": "入力", "en": "Input" },
     { "x": 656, "y": 215, "s": 11, "ja": "リクエスト", "en": "Request" },
     { "x": 656, "y": 229, "s": 10, "href": "reader/shelf-ai-society.html", "ja": "AI 社会の諸問題↗", "en": "Problems of the AI society↗" },
@@ -99,6 +98,7 @@
     { "x": 750, "y": 478, "s": 10, "a": "middle", "ja": "アウトカム", "en": "Outcomes" },
     { "x": 650, "y": 580, "s": 9, "a": "middle", "ja": "環境適応（経営学・PMBOK など）", "en": "Adaptation (management, PMBOK)" },
     { "x": 650, "y": 595, "s": 10, "a": "middle", "href": "reader/shelf-org.html", "ja": "経営学と金融を見るページ↗", "en": "Management science and finance↗" },
+    { "x": 650, "y": 610, "s": 10, "a": "middle", "href": "reader/project-management.html", "ja": "プロジェクトマネジメントとは↗", "en": "Project management↗" },
 
     { "x": 828, "y": 64, "s": 15, "sEn": 9, "w": 700, "a": "middle", "ja": "環境", "en": "Environment" },
 

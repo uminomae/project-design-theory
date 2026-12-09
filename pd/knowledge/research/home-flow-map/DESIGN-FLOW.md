@@ -122,7 +122,6 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | 実行する | Execute |  | 650 | 506 |  | 12 | 11 | 700 | middle |  |  |
 | 構想とは↗ | Envisioning↗ | reader/kousou.html | 595 | 414 |  | 10 |  |  | end |  |  |
 | デザインとは↗ | Design↗ | reader/design.html | 595 | 428 |  | 10 |  |  | end |  |  |
-| プロジェクトマネジメントとは↗ | Project management↗ | reader/project-management.html | 656 | 565 |  | 9 |  |  |  |  |  |
 | 入力 | Input |  | 745 | 176 |  | 11 |  | 600 | middle |  |  |
 | リクエスト | Request |  | 656 | 215 |  | 11 |  |  |  |  |  |
 | AI 社会の諸問題↗ | Problems of the AI society↗ | reader/shelf-ai-society.html | 656 | 229 |  | 10 |  |  |  |  |  |
@@ -131,6 +130,7 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | アウトカム | Outcomes |  | 750 | 478 |  | 10 |  |  | middle |  |  |
 | 環境適応（経営学・PMBOK など） | Adaptation (management, PMBOK) |  | 650 | 580 |  | 9 |  |  | middle |  |  |
 | 経営学と金融を見るページ↗ | `Management science and finance↗` | reader/shelf-org.html | 650 | 595 |  | 10 |  |  | middle |  |  |
+| プロジェクトマネジメントとは↗ | Project management↗ | reader/project-management.html | 650 | 610 |  | 10 |  |  | middle |  |  |
 
 ### 環境
 
