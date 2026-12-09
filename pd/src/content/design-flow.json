@@ -1,5 +1,5 @@
 {
-  "_about": "デザインフローの図。正本は pd/knowledge/research/home-flow-map/DESIGN-FLOW.md で、この JSON は pd/scripts/build-design-flow-json.py が作る（手で直さない）。描くのは pd/src/ui/design-flow.js。呼び方：<div data-design-flow></div> と <script type=\"module\" src=\"(site root)/src/ui/design-flow.js\"></script>。href はサイトの根（pd/）から見た行き先。",
+  "_about": "デザインフローの図。正本は pd/knowledge/research/home-flow-map/DESIGN-FLOW.md で、この JSON は pd/scripts/build-design-flow-json.py が作る（手で直さない）。描くのは pd/src/ui/design-flow.js。呼び方：<div data-design-flow></div> と <script type=\"module\" src=\"(site root)/src/ui/design-flow.js\"></script>。href はサイトの根（pd/）から見た行き先。q は小窓に出す pjdhiro の言葉、ql はその札。",
   "viewBox": [0, 0, 880, 710],
   "minWidth": 600,
   "title": { "ja": "プロジェクトデザインのフロー", "en": "The flow of project design" },

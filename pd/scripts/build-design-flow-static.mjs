@@ -8,6 +8,7 @@
 // 検索エンジンと AI が読めない。そこで、同じ関数（renderDesignFlow）で日本語の図を描き、置き場の中の印
 // <!--design-flow:static-->…<!--/design-flow:static--> のあいだに先に入れておく。JS は、言語が変わったときと、
 // 小窓に写されて id が外れたときだけ描き直す（容器の data-design-flow-rendered="ja" で見分ける）。
+// 素朴体験の図（design-flow-naive.json・正本 NAIVE-FLOW.md）は、印 <!--design-flow:naive-->…<!--/design-flow:naive--> に同じく入れる（id は dfn-。2026-12-09）。
 // 独立ページ（reader/design-flow.html）のリンクの一覧も、印 design-flow:links で同じく作る。desc の印も使えるが、独立ページの「図の読み方」は正本の md に「です・ます」で書く（2026-12-09）。
 // リンク先は、置き場のページからの相対の道にする（HOME は reader/…、読み物は ../reader/…）。
 // 読み物の md を直したら、続けて python3 pd/scripts/build-reader-lp.py で HTML を作り直す（この --check は両方を見る）。
@@ -37,17 +38,18 @@ globalThis.document = {
 };
 const mod = await import(pathToFileURL(path.join(pd, 'src/ui/design-flow.js')).href);
 const data = JSON.parse(readFileSync(path.join(pd, 'src/content/design-flow.json'), 'utf8'));
+const naive = JSON.parse(readFileSync(path.join(pd, 'src/content/design-flow-naive.json'), 'utf8'));
 const siteRoot = pathToFileURL(pd + '/').href;
 
 function esc(value) {
     return String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
-function drawStatic(prefix) {
+function drawStatic(prefix, set = data, tag = 'dfs-') {
     const box = { innerHTML: '', dataset: {} };
-    mod.renderDesignFlow(box, data, 'ja');
-    // 描くたびに id の番号が進むので、静的な写しは dfs- にそろえる（JS が描く df1- などと重ならない）
-    return box.innerHTML.split(siteRoot).join(prefix).replace(/\bdf\d+-/g, 'dfs-');
+    mod.renderDesignFlow(box, set, 'ja');
+    // 描くたびに id の番号が進むので、静的な写しは dfs-（素朴体験の図は dfn-）にそろえる（JS が描く df1- などと重ならない）
+    return box.innerHTML.split(siteRoot).join(prefix).replace(/\bdf\d+-/g, tag);
 }
 
 function linkList(prefix) {
@@ -60,6 +62,7 @@ const BLOCKS = {
     static: (prefix) => drawStatic(prefix),
     desc: () => `<p>${esc(data.desc.ja)}</p>`,
     links: (prefix) => linkList(prefix),
+    naive: (prefix) => drawStatic(prefix, naive, 'dfn-'),
 };
 
 function fill(text, prefix) {

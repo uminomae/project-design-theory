@@ -11,29 +11,41 @@
 // 静的な写し：検索エンジンと AI が読めるように、置き場には日本語の図を先に入れておく（容器に data-design-flow-rendered="ja"）。
 // 作るのは pd/scripts/build-design-flow-static.mjs で、JSON を直したら回す（食い違うと check.sh が止める）。
 // この JS は、言語が違うときと、小窓に写されて id が外れたとき（矢印の印が引けない）だけ描き直す。
+// 図は二枚（2026-12-09）：data-design-flow（値なし）はプロジェクトデザインのフロー（design-flow.json）、
+// data-design-flow="naive" は同じ骨格に pjdhiro の見方を置いた素朴体験の図（design-flow-naive.json）。
+// JSON の文字に q（pjdhiro の言葉）があれば、小窓では概要の前にその言葉を札（ql）付きで出す。行き先の # より前で概要を引く。
 // 「拡大する」ボタン：容器のすぐ前に一つだけ JS で置く（容器の中は描き直しで消えるため。JS の無い画面には出さない）。
 // 押すとウィンドウいっぱいのモーダルで図を開き、その中でも図のリンク（概要のモーダル）が効く（2026-12-09）。
 
-const DATA_URL = new URL('../content/design-flow.json', import.meta.url);
+const DATA_URLS = {
+    '': new URL('../content/design-flow.json', import.meta.url),
+    naive: new URL('../content/design-flow-naive.json', import.meta.url),
+};
 const SUMMARY_URL = new URL('../content/page-summaries.json', import.meta.url);
 const SITE_ROOT = new URL('../../', import.meta.url);
 const BE = 'var(--df-be, #2563b8)';
 const DO = 'var(--df-do, #c8402a)';
 const LN = 'var(--df-ln, #1f7a4d)';
 
-let dataPromise = null;
+const dataPromises = {};
 let summaryPromise = null;
 let instance = 0;
 const bound = new WeakSet();
 
-export function loadDesignFlow() {
-    if (!dataPromise) {
-        dataPromise = fetch(DATA_URL).then((response) => {
-            if (!response.ok) throw new Error(`design-flow.json: ${response.status}`);
+export function loadDesignFlow(name = '') {
+    const url = DATA_URLS[name] || DATA_URLS[''];
+    if (!dataPromises[name]) {
+        dataPromises[name] = fetch(url).then((response) => {
+            if (!response.ok) throw new Error(`${url.pathname}: ${response.status}`);
             return response.json();
         });
     }
-    return dataPromise;
+    return dataPromises[name];
+}
+
+function flowName(container) {
+    const name = container.dataset.designFlow || '';
+    return DATA_URLS[name] ? name : '';
 }
 
 function esc(value) {
@@ -81,7 +93,8 @@ function textSvg(item, lang) {
     const text = `<text ${attrs}>${esc(pick(item, lang))}</text>`;
     if (!item.href) return text;
     const href = new URL(item.href, SITE_ROOT).href;
-    return `<a class="df-link" href="${esc(href)}" data-df-key="${esc(item.href)}">${text}</a>`;
+    const quote = item.q ? ` data-df-q="${esc(item.q)}" data-df-ql="${esc(item.ql || '')}"` : '';
+    return `<a class="df-link" href="${esc(href)}" data-df-key="${esc(item.href.split('#')[0])}"${quote}>${text}</a>`;
 }
 
 export function renderDesignFlow(container, data, lang = document.documentElement.lang || 'ja') {
@@ -144,8 +157,8 @@ function loadFigureAssets(fig) {
 }
 
 const UI = {
-    ja: { open: 'ページを開く', close: '閉じる', none: '概要はまだありません。', note: '', zoom: '拡大する' },
-    en: { open: 'Open the page', close: 'Close', none: 'No summary yet.', note: 'The summary is in Japanese.', zoom: 'Enlarge' },
+    ja: { open: 'ページを開く', close: '閉じる', none: '概要はまだありません。', note: '', zoom: '拡大する', who: 'pjdhiro の', about: 'このページの概要' },
+    en: { open: 'Open the page', close: 'Close', none: 'No summary yet.', note: 'The words and the summary are in Japanese.', zoom: 'Enlarge', who: "pjdhiro's ", about: 'About the page' },
 };
 
 const MODAL_CSS = `
@@ -155,6 +168,7 @@ const MODAL_CSS = `
 .df-modal__title{font-size:1.15rem;font-weight:700;margin:0 2.2rem .6rem 0;line-height:1.5;color:#0f172a;text-shadow:none}
 .df-modal__block{margin:0 0 .7rem;font-size:.95rem}
 .df-modal__label{display:block;font-size:.75rem;font-weight:700;color:#475569;letter-spacing:.06em}
+.df-modal__quote{margin:0 0 1rem;padding:.7rem .9rem;border-left:4px solid #1f7a4d;background:#f1f7f3;font-size:.95rem}
 .df-modal__note{font-size:.8rem;color:#475569;margin:0 0 .6rem}
 .df-modal__actions{display:flex;justify-content:flex-end;margin-top:.8rem}
 .df-modal__go{display:inline-block;padding:.5rem 1rem;border-radius:999px;background:#1f7a4d;color:#fff;text-decoration:none;font-weight:600}
@@ -227,6 +241,21 @@ async function openSummary(link) {
     const figure = FIGURE_PAGES[key];
     dialog.classList.toggle('df-modal--figure', Boolean(figure));
     const blocks = figure ? [] : page?.overview?.length ? page.overview : [{ text: ui.none }];
+    if (link.dataset.dfQ) {
+        const quote = document.createElement('blockquote');
+        quote.className = 'df-modal__quote';
+        const label = document.createElement('span');
+        label.className = 'df-modal__label';
+        label.textContent = ui.who + (link.dataset.dfQl || '');
+        quote.append(label, document.createTextNode(link.dataset.dfQ));
+        body.append(quote);
+        if (blocks.length) {
+            const head = document.createElement('p');
+            head.className = 'df-modal__label';
+            head.textContent = ui.about;
+            body.append(head);
+        }
+    }
     if (figure) {
         const holder = document.createElement('div');
         holder.innerHTML = figure.html;
@@ -274,7 +303,8 @@ function ensureZoomModal() {
 }
 
 async function openZoom(button) {
-    const data = await loadDesignFlow();
+    const name = button.dataset.dfName || '';
+    const data = await loadDesignFlow(name);
     const lang = currentLang();
     const dialog = ensureZoomModal();
     dialog.querySelector('.df-zoom-modal__title').textContent = pick(data.title, lang);
@@ -282,9 +312,11 @@ async function openZoom(button) {
     const body = dialog.querySelector('.df-zoom-modal__body');
     const [, , vw, vh] = data.viewBox;
     body.style.setProperty('--df-ar', String(vw / vh));
+    const old = body.querySelector('[data-design-flow]');
+    if (old && (old.dataset.designFlow || '') !== name) old.remove();
     if (!body.querySelector('[data-design-flow]')) {
         const holder = document.createElement('div');
-        holder.setAttribute('data-design-flow', '');
+        holder.setAttribute('data-design-flow', name);
         holder.setAttribute('data-df-zoomed', '');
         body.append(holder);
     }
@@ -312,6 +344,7 @@ function ensureZoomButton(container) {
         button.className = 'df-zoom';
         container.before(button);
     }
+    button.dataset.dfName = flowName(container);
     button.textContent = UI[currentLang()].zoom;
 }
 
@@ -343,7 +376,8 @@ export async function mountDesignFlows(root = document) {
         watchLater(root);
         return;
     }
-    const data = await loadDesignFlow();
+    const sets = {};
+    for (const name of Object.keys(DATA_URLS)) sets[name] = await loadDesignFlow(name);
     /* 図の置き場は、あとから足されたもの（ほかのページの図を写した小窓など）も拾う（2026-12-09） */
     const draw = () => {
         const lang = currentLang();
@@ -354,7 +388,7 @@ export async function mountDesignFlows(root = document) {
                 container.addEventListener('click', onFlowClick);
             }
             ensureZoomButton(container);
-            if (container.dataset.designFlowRendered !== lang || !container.querySelector('marker[id]')) renderDesignFlow(container, data, lang);
+            if (container.dataset.designFlowRendered !== lang || !container.querySelector('marker[id]')) renderDesignFlow(container, sets[flowName(container)], lang);
         }
     };
     draw();

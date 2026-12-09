@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """デザインフローの図の JSON（pd/src/content/design-flow.json）を、正本の md から作る。
 
-  python3 -I pd/scripts/build-design-flow-json.py          # md から JSON を書き直す
+  python3 -I pd/scripts/build-design-flow-json.py          # md から JSON を書き直す（下の FLOWS の全部）
   python3 -I pd/scripts/build-design-flow-json.py --check  # JSON が md と食い違えば 1 で終わる（scripts/check.sh）
+
+図は二枚（2026-12-09）：プロジェクトデザインのフロー（DESIGN-FLOW.md → design-flow.json）と、
+同じ骨格に pjdhiro の見方を置いた素朴体験の図（NAIVE-FLOW.md → design-flow-naive.json）。
 
 正本：pd/knowledge/research/home-flow-map/DESIGN-FLOW.md（2026-12-09。pjdhiro の判断で、git に入る md を正本にした）。
 流れ：md → この script → design-flow.json → pd/scripts/build-design-flow-static.mjs（HOME・概論・独立ページの静的な写し）
@@ -15,20 +18,22 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MD = ROOT / "knowledge/research/home-flow-map/DESIGN-FLOW.md"
-OUT = ROOT / "src/content/design-flow.json"
+FLOWS = [
+    (ROOT / "knowledge/research/home-flow-map/DESIGN-FLOW.md", ROOT / "src/content/design-flow.json"),
+    (ROOT / "knowledge/research/home-flow-map/NAIVE-FLOW.md", ROOT / "src/content/design-flow-naive.json"),
+]
 
-ABOUT = ("デザインフローの図。正本は pd/knowledge/research/home-flow-map/DESIGN-FLOW.md で、この JSON は "
+ABOUT = ("デザインフローの図。正本は pd/knowledge/research/home-flow-map/{md} で、この JSON は "
          "pd/scripts/build-design-flow-json.py が作る（手で直さない）。描くのは pd/src/ui/design-flow.js。"
-         "呼び方：<div data-design-flow></div> と <script type=\"module\" src=\"(site root)/src/ui/design-flow.js\"></script>。"
-         "href はサイトの根（pd/）から見た行き先。")
+         "呼び方：<div data-design-flow{attr}></div> と <script type=\"module\" src=\"(site root)/src/ui/design-flow.js\"></script>。"
+         "href はサイトの根（pd/）から見た行き先。q は小窓に出す pjdhiro の言葉、ql はその札。")
 
 # 表の列の名 → JSON の鍵。数の列は int にする。
 SHAPE_COLS = {"形": "t", "役": "role", "x": "x", "y": "y", "w": "w", "h": "h", "rx": "rx", "cx": "cx", "cy": "cy", "r": "r"}
 ARROW_COLS = {"道筋": "d", "太さ": "w", "注": "_"}
 TEXT_COLS = {"x": "x", "xEn": "xEn", "y": "y", "字": "s", "英字": "sEn", "太さ": "w", "寄せ": "a", "淡さ": "o",
-             "役": "role", "行き先": "href", "日本語": "ja", "英語": "en"}
-TEXT_ORDER = ["x", "xEn", "y", "s", "sEn", "w", "a", "o", "role", "href", "ja", "en"]
+             "役": "role", "行き先": "href", "日本語": "ja", "英語": "en", "見出し": "ql", "言葉": "q"}
+TEXT_ORDER = ["x", "xEn", "y", "s", "sEn", "w", "a", "o", "role", "href", "ja", "en", "ql", "q"]
 SHAPE_ORDER = ["t", "role", "x", "y", "w", "h", "rx", "cx", "cy", "r"]
 ARROW_ORDER = ["d", "w", "_"]
 NUM = {"x", "y", "w", "h", "rx", "cx", "cy", "r", "xEn", "s", "sEn"}
@@ -81,15 +86,15 @@ def conv(row, cols, order, numeric_w):
     return {k: item[k] for k in order if k in item}
 
 
-def build():
-    text = MD.read_text(encoding="utf-8")
+def build(md):
+    text = md.read_text(encoding="utf-8")
     meta = {}
     for line in section(text, "図の設定").splitlines():
         m = re.match(r"^- (\S+)：(.*)$", line)
         if m:
             meta[m.group(1)] = m.group(2).strip()
     data = {
-        "_about": ABOUT,
+        "_about": ABOUT.format(md=md.name, attr='="naive"' if "NAIVE" in md.name else ""),
         "viewBox": [num(v) for v in meta["viewBox"].split()],
         "minWidth": num(meta["minWidth"]),
         "title": {"ja": meta["題（日本語）"], "en": meta["題（英語）"]},
@@ -137,18 +142,23 @@ def dump(data, groups):
 
 
 def main():
-    data, groups = build()
-    data["texts"] = [o for g in groups for o in g]
-    out = dump(data, groups)
-    json.loads(out)
-    if "--check" in sys.argv:
-        if OUT.read_text(encoding="utf-8") != out:
-            print("design-flow.json が正本の DESIGN-FLOW.md と食い違う：python3 -I pd/scripts/build-design-flow-json.py で作り直す")
-            sys.exit(1)
-        print("OK: design-flow.json は DESIGN-FLOW.md と合う")
-        return
-    OUT.write_text(out, encoding="utf-8")
-    print(f"WROTE: {OUT.relative_to(ROOT.parent)}（形 {len(data['shapes'])}・矢印 {len(data['arrows'])}・文字 {len(data['texts'])}）")
+    bad = False
+    for md, out_path in FLOWS:
+        data, groups = build(md)
+        data["texts"] = [o for g in groups for o in g]
+        out = dump(data, groups)
+        json.loads(out)
+        if "--check" in sys.argv:
+            if not out_path.exists() or out_path.read_text(encoding="utf-8") != out:
+                print(f"{out_path.name} が正本の {md.name} と食い違う：python3 -I pd/scripts/build-design-flow-json.py で作り直す")
+                bad = True
+            else:
+                print(f"OK: {out_path.name} は {md.name} と合う")
+            continue
+        out_path.write_text(out, encoding="utf-8")
+        print(f"WROTE: {out_path.relative_to(ROOT.parent)}（形 {len(data['shapes'])}・矢印 {len(data['arrows'])}・文字 {len(data['texts'])}）")
+    if bad:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
