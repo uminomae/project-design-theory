@@ -1121,7 +1121,7 @@ If fear lay on the side of the other, what is frightening should be frightening 
 
 When considering whether Love-Driven Development could be drawn as a diagram of a mechanism with inputs and outputs, pjdhiro also touched on how that mechanism differs from person to person.
 
-<a id="ldd-stages"></a><strong>pjdhiro's view (translated by Claude):</strong>This system is partly hardware-dependent — what are called stages of development. The details and complexity it can handle differ by them. But the position of zero and the rough movement are the same. It looks like it will turn out to be something like that. An information-processing system dependent on human ability.
+<a id="ldd-stages"></a><strong>pjdhiro's view (translated by Claude):</strong>The details and complexity this system can handle differ by stage of development. But the position of zero and the rough movement are the same. It looks like it will turn out to be something like that.
 
 Research on adult development writes that the mechanism by which people make meaning of themselves and the world is reorganized several times over a lifetime, and has called each of these a stage (see also: [What are developmental stages?](developmental-stages.html), in Japanese; a trial figure placing on a circle how the range of the self moves with the stages is "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle.html)", in Japanese). Cook-Greuter writes that the main anxieties and the defenses often used change from stage to stage.
 
