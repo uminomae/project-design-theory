@@ -12,7 +12,7 @@
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
   この文書は「プロジェクトの進め方をデザインする」のページです（工事中）。プロジェクトデザインの設計の手順で必ず出る「どの管理手法を採るか」を、総論として見渡す入口のページ。進め方をデザインすることを、作業をどの区切りで、どんな計画と決まりで、誰が決めて進めるかを、状況に合わせて選び、組み、進めながら直すこと、と置く（このページの定義）。組織の形を環境に合わせる組織論の流れ（バーンズ 1962）の中に位置づけ、手法の大まかな系譜を三つの括りで眺め、組み合わせる見方（ベーム 2002・組み合わせの調査・クリュンダーたち 2020）と、状況を見立てる面（環境の側・生産の形と人数の制約・人の側・関わる人との合意・進み具合の測り方）、経営学の分析の枠組みの使いどころ（短い要約と、詳しいページ method-frameworks.html への小窓とリンク）を置く。
-  手法の論文の要約と頁と出典は、独立ページ method-conditions.html（正本 method-conditions.json）の一件ずつにあり、このページは小窓で引く。人の側から進め方の部品を組む案は method-stages.html にあり、このページは一文とリンクで呼ぶ。生成 AI を使う仕事の調査（ブリニョルフソンたち 2025・デラクアたち 2026 a・b・レトコチェリたち 2026）は、2026-12-06 に method-stages から移し、このページの「生産の形と、人数が制約になるか」に置く。進め方をデザインすることは、プロジェクトデザインの一部として扱う（同じ中身を二つのページに書かない）。括りと位置づけは、このページの読み（Claude によるもの）。
+  手法の論文の要約と頁と出典は、独立ページ method-conditions.html（正本 method-conditions.json）の一件ずつにあり、このページは小窓で引く。人の側から進め方の部品を組む案は method-stages.html にあり、このページは一文とリンクで呼ぶ。生成 AI を使う仕事の調査（ブリニョルフソンたち 2025・デラクアたち 2026・レトコチェリたち 2026）は、2026-12-06 に method-stages から移し、このページの「生産の形と、人数が制約になるか」に置く。進め方をデザインすることは、プロジェクトデザインの一部として扱う（同じ中身を二つのページに書かない）。括りと位置づけは、このページの読み（Claude によるもの）。
   文責は Claude。
   ============================================================================
 -->
@@ -46,7 +46,7 @@
     <meta name="twitter:title" content="プロジェクトの進め方をデザインする — どの管理手法を採るか">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-06">
-    <meta property="article:modified_time" content="2026-12-06">
+    <meta property="article:modified_time" content="2026-12-10">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -66,7 +66,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/method-design.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-06",
-          "dateModified": "2026-12-06",
+          "dateModified": "2026-12-10",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "プロジェクトマネジメントの手法"}, {"@type": "Thing", "name": "状況に合わせた進め方の選び方"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -91,8 +91,8 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-06<br>
-                最終レビュー：まだ受けていません。<br>
+                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-10<br>
+                最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-10・版 <a href="https://github.com/uminomae/project-design-theory/blob/88aeca2a8c71ae944f18a1226d2d08724aa1ab99/pd/knowledge/research/flow-patterns/READER-method-design.md">88aeca2a</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/flow-patterns/READER-method-design.md">GitHub の原稿</a>
             </div>
@@ -102,7 +102,7 @@
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="mg-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>プロジェクトデザイン、つまりプロジェクトを設計することでは、どの管理手法を採るか、という問いに必ず出会います。計画を先に立てるか、くり返して少しずつ作るか。手法の論文を並べると、どの手法にも、合う場と合わない場が書かれていました。</p>
+<p>プロジェクトデザイン、つまりプロジェクトを設計することでは、どの管理手法を採るか、という問いに必ず出会います。計画を先に立てるか、くり返して少しずつ作るか。手法の論文を並べると、多くの手法に、合う場と合わない場が書かれていました。</p>
 <p>このページは、その問いの全体を見渡します。手法の大まかな系譜と、型を組み合わせる見方と、状況を見立てる面を並べ、詳しい中身は、視点ごとのページに送ります。</p>
 <p>Claude が論文を調べて組んだページです。🚧 まだ中途半端なページです。視点ごとのページは三つで、生産の形・合意・測り方の面には、まだありません。</p>
 </div>
@@ -112,7 +112,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトデザインで、プロジェクトの進め方（管理手法）は、どう選び、どう組めばよいのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-このページでは、進め方をデザインすることを、プロジェクトの作業を、どの区切りで、どんな計画と決まりで、誰が決めて進めるかを、そのプロジェクトの状況に合わせて選び、組み、進めながら直していくこと、と置きます。手法の系譜を見ると、計画を先に立てる工夫と、くり返して少しずつ作る工夫は早くから並んでいて、後から出た手法ほど良い、とは読めません。いくつかの論文は、一つの手法で通すより、組み合わせることを勧めています。調査でも、多くの現場が組み合わせて使っていました。ただ、どの状況ならどの組み合わせ、という確かな規則は、論文の上ではまだ立っていません。手法を出した論文や、手法を調べた論文の多くは、手法が向く場の条件を書いています。その条件には、要求の変わりやすさ・規模・高い確かさが要るかのような環境の側と、知識と技能・協働のような人の側があります。関わる人とどう合意するか、進み具合を何で測るかも、進め方といっしょに決まります。そこで、手法の系譜から候補を知ったうえで、状況を環境と人の両方から見立て、部品ごとに組み合わせ、進めながら直す、と考えます。
+このページでは、進め方をデザインすることを、プロジェクトの作業を、どの区切りで、どんな計画と決まりで、誰が決めて進めるかを、そのプロジェクトの状況に合わせて選び、組み、進めながら直していくこと、と置きます。手法の系譜を見ると、計画を先に立てる工夫と、くり返して少しずつ作る工夫は早くから並んでいて、後から出た手法ほど良い、とは読めません。いくつかの論文は、一つの手法で通すより、組み合わせることを勧めています。調査でも、多くの現場が組み合わせて使っていました。ただ、どの状況ならどの組み合わせ、という確かな規則は、このページで読んだ論文の上では、まだ立っていません。手法を出した論文や、手法を調べた論文の多くは、手法が向く場の条件を書いています。その条件には、要求の変わりやすさ・規模・高い確かさが要るかのような環境の側と、知識と技能・協働のような人の側があります。関わる人とどう合意するか、進み具合を何で測るかも、進め方といっしょに決まります。そこで、手法の系譜から候補を知ったうえで、状況を環境と人の両方から見立て、部品ごとに組み合わせ、進めながら直す、と考えます。
 </div>
 
 <details class="acc"><summary>要点 — 語の定義・よくある誤解・このページの視点・効く条件</summary>
@@ -149,11 +149,11 @@
 
 
 <p>プロジェクトを設計するとき、何を作るかと並んで、どう進めるかを決めます。作業をどの長さで区切るか、計画をどこまで先に立てるか、決まりをどう示すか、誰が決めるか、といったことです。この型を、管理手法、または進め方と呼びます。このページは、進め方をデザインすることを、プロジェクトデザインの一部として扱います。</p>
-<p>組織の形を、それを取り巻く環境に合わせて考える流れは、経営学の組織論に古くからあります。たとえば、トム・バーンズは、変化の速い電子産業の会社を調べ、比較的安定した状況に合う「機械的」な組織と、不安定な状況に合う「有機的」な組織の、二つの理念型を立てました（1962 年、訳 p.169）。どの管理手法を採るかの問いは、同じことを、プロジェクトの進め方の単位で問うものだ、とこのページは位置づけます。</p>
+<p>組織の形を、それを取り巻く環境に合わせて考える流れは、経営学の組織論に古くからあります。たとえば、トム・バーンズは、G・M・ストーカーとの前の研究（1961 年の共著）で変化の速い電子産業の会社を調べたときに立てた、比較的安定した状況に合う「機械的」な組織と、不安定な状況に合う「有機的」な組織の、二つの理念型を、1962 年の論文で説明しています（訳 pp.168–169・注 1）。どの管理手法を採るかの問いは、同じことを、プロジェクトの進め方の単位で問うものだ、とこのページは位置づけます。</p>
 <p>進め方は、プロジェクトの初めに一度選んで終わるものではありません。組み合わせたやり方の調査は、まず組み合わせを計画し、経験にもとづいて育てるのが最善の戦略らしい、と書いています（<a href="method-conditions.html#md-hybrid" data-peek-remote>ハイブリッドの一件</a>。効果の大きさは小さい、とも断っています）。このページでは、進め方を選ぶことと、進めながら直すことを、どちらもデザインに含めます。</p>
 <details class="acc"><summary>出典</summary>
 
-<p>出典：<a href="https://doi.org/10.3406/sotra.1962.1102">Burns (1962)</a>「Des fins et des moyens dans la direction des entreprises. Politique intérieure et pathologie de l'organisation」<em>Sociologie du travail</em> 4(3), pp.209–229（<a href="https://periodicos.fgv.br/rae/article/download/40799/39559/84262">FGV の雑誌 <em>Revista de Administração de Empresas</em> が著者の許しを得て載せたポルトガル語訳</a>の本文で確認。頁は訳の頁で p.169）</p>
+<p>出典：<a href="https://doi.org/10.3406/sotra.1962.1102">Burns (1962)</a>「Des fins et des moyens dans la direction des entreprises. Politique intérieure et pathologie de l'organisation」<em>Sociologie du travail</em> 4(3), pp.209–229（<a href="https://periodicos.fgv.br/rae/article/download/40799/39559/84262">FGV の雑誌 <em>Revista de Administração de Empresas</em> が著者の許しを得て載せたポルトガル語訳</a>の本文で確認。頁は訳の頁で pp.168–169）</p>
 </details>
 
 </div></details><details class="sec" id="手法はどんな流れで出てきたか" open><summary>手法は、どんな流れで出てきたか</summary><div class="secbody">
@@ -162,7 +162,7 @@
 <p>プロジェクトの手法の論文は、大まかに三つの括りで眺めると見通しやすくなります。括りは、このページと「<a href="method-conditions.html">プロジェクト手法の適用条件</a>」のページが探しやすくするために置いたもので、論文の分け方ではありません。手法の名をクリックすると、その手法の一件が小窓で開きます。</p>
 <ul>
 <li><strong>計画を先に立てる</strong>：作業の順と日程を先に決め、計画から外れたときに手を打つ側です。<a href="method-conditions.html#md-cpm" data-peek-remote>CPM</a>（1959 年）や、ウォーターフォールの元と言われる<a href="method-conditions.html#md-royce" data-peek-remote>ロイスの論文</a>（1970 年）、<a href="method-conditions.html#md-ccpm" data-peek-remote>クリティカルチェーン</a>があります。</li>
-<li><strong>くり返して少しずつ作る</strong>：短い反復ごとに作り、確かめ、直す側です。<a href="method-conditions.html#md-iid" data-peek-remote>反復と増分の開発</a>、<a href="method-conditions.html#md-agile" data-peek-remote>アジャイルの手法</a>（<a href="method-conditions.html#md-xp" data-peek-remote>XP</a>・<a href="method-conditions.html#md-scrum" data-peek-remote>スクラム</a>）や、<a href="method-conditions.html#md-kanban" data-peek-remote>カンバン</a>・<a href="method-conditions.html#md-lean" data-peek-remote>リーン</a>があります。</li>
+<li><strong>くり返して少しずつ作る</strong>：短い反復ごとに、または作業を少しずつ流しながら、作り、確かめ、直す側です。<a href="method-conditions.html#md-iid" data-peek-remote>反復と増分の開発</a>、<a href="method-conditions.html#md-agile" data-peek-remote>アジャイルの手法</a>（<a href="method-conditions.html#md-xp" data-peek-remote>XP</a>・<a href="method-conditions.html#md-scrum" data-peek-remote>スクラム</a>）や、<a href="method-conditions.html#md-kanban" data-peek-remote>カンバン</a>・<a href="method-conditions.html#md-lean" data-peek-remote>リーン</a>があります。</li>
 <li><strong>環境に合わせて選び、組み合わせる</strong>：どの型にも合う場があると見て、状況から選び、混ぜる側です。<a href="method-conditions.html#md-wicked" data-peek-remote>厄介な問題</a>（1973 年）、<a href="method-conditions.html#md-homeground" data-peek-remote>合う場で選ぶ見方</a>（2002 年）、<a href="method-conditions.html#md-cynefin" data-peek-remote>カネヴィン</a>（2003 年）、<a href="method-conditions.html#md-hybrid" data-peek-remote>ハイブリッド</a>があります。</li>
 </ul>
 <p>三つの括りは、古い順に入れ替わってきたものではありません。くり返しの工夫の<a href="method-conditions.html#md-iid-root" data-peek-remote>根は 1930 年代</a>にあり、ロイスも、要の所を<a href="method-conditions.html#md-royce-twice" data-peek-remote>二度作ること</a>を勧めていました。カーツとスノーデンは、状況の領域のどれも<a href="method-conditions.html#md-cynefin-none" data-peek-remote>ほかより望ましくはない</a>と書いています。後から出た手法ほど良い、とは読めません。</p>
@@ -174,9 +174,9 @@
 <ul>
 <li>ベームは、どの進め方にも合う場があるとし、性質が混じる案件には、<a href="method-conditions.html#md-homeground-mix" data-peek-remote>両方を組み合わせる進め方</a>を勧めました（2002 年）。</li>
 <li>クリュンダーたち（2019 年）の国際調査では、<a href="method-conditions.html#md-hybrid-klunder" data-peek-remote>分析した回答 732 件のうち 562 件（76.8%）が、組み合わせたやり方を使っていると答えました</a>。</li>
-<li>クールマンたち（2022 年）は、別の国際調査の回答 556 件を、プロジェクト管理や実装などの分野ごとに見ました。<a href="method-conditions.html#md-hybrid-kuhrmann" data-peek-remote>全部の分野をそろえて、アジャイル寄り・従来型寄り・半々のどれかで進める回答は 83 件</a>で、556 件の約 15% でした。</li>
+<li>クールマンたち（2022 年）は、同じ国際調査から別の基準で選んだ回答 556 件を、プロジェクト管理や実装などの分野ごとに見ました。<a href="method-conditions.html#md-hybrid-kuhrmann" data-peek-remote>全部の分野をそろえて、アジャイル寄り・従来型寄り・半々のどれかで進める回答は 83 件</a>で、556 件の約 15% でした。</li>
 </ul>
-<p>それなら、どの状況ならどの組み合わせがよいのでしょうか。クリュンダーたちは次の論文（2020 年）で、829 件の回答から、使われている手法の群と状況の要因の結びつきを調べました。<a href="method-conditions.html#md-hybrid-klunder2020" data-peek-remote>どの群が使われるかに効いた要因は、案件や製品の規模・用途の分野・重要度の一部など、わずかでした</a>。同じ論文は、先行研究を引いて、<a href="method-conditions.html#md-hybrid-tailor" data-peek-remote>案件ごとに進め方を仕立てる作業は、証拠よりも、その場の必要と経験にもとづいて行われているようだ</a>、とも書いています。どの状況ならどの組み合わせ、という確かな規則は、まだ論文の上には立っていない、と読めます。</p>
+<p>それなら、どの状況ならどの組み合わせがよいのでしょうか。クリュンダーたちは次の論文（2020 年）で、829 件の回答から、使われている手法の群と状況の要因の結びつきを調べました。<a href="method-conditions.html#md-hybrid-klunder2020" data-peek-remote>どの群が使われるかに効いた要因は、一つの大陸の中での分散開発・用途の分野・小さな規模など、わずかでした</a>。同じ論文は、先行研究を引いて、<a href="method-conditions.html#md-hybrid-tailor" data-peek-remote>案件ごとに進め方を仕立てる作業は、証拠よりも、その場の必要と経験にもとづいて行われているようだ</a>、とも書いています。どの状況ならどの組み合わせ、という確かな規則は、ここで読んだ論文の上には、まだ立っていない、と読めます。</p>
 <p>そこでこのサイトは、進め方を部品に分けて組む案を置きます。区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りのような部品ごとに、状況に合うものを選び、進めながら直します。部品の分け方と、部品ごとの組み方は、「<a href="method-stages.html">メンバーの発達段階から、進め方をデザインする</a>」に置いています。</p>
 </div></details><details class="sec" id="状況を見立てる" open><summary>状況を見立てる</summary><div class="secbody">
 
@@ -193,13 +193,13 @@
 <p>同じ要求でも、何をどう作り、何人で作るかで、進め方の前提は変わります。生成 AI が仕事に入ったことで、人数が制約になるかを調べた論文が出ています。</p>
 <ul>
 <li>生成 AI を入れた顧客対応の調査では、1 時間に解決する件数が平均 15% 上がり、伸びは経験が浅く技能の低い人に大きく出ました（ブリニョルフソンたち、2025 年、p.889）。</li>
-<li>製品開発の一日の課題では、AI を使う一人が、AI を使わない二人組と同じ水準の質でした（デラクアたち、2026 年、p.1217）。</li>
+<li>製品開発の一日の課題では、AI を使う一人が、AI を使わない二人組と同じ水準の質でした（デラクアたち、2026 年、p.1217・p.1223）。</li>
 <li>一人の会社では、確認と判断が一人に集まることが限界になる、という概念の論文もあります（レトコチェリたち、2026 年）。</li>
 </ul>
 <p>ここでは、生産の形を、仕事が定型か例外が多いか、AI の得意な範囲の内か、確認と判断を誰が担うか、に分けて見る案を置きます。どの仕事を誰が確かめるかも、設計の問いに加えます。</p>
 <details class="acc"><summary>出典</summary>
 
-<p>出典：<a href="https://doi.org/10.1093/qje/qjae044">Brynjolfsson, Li and Raymond (2025)</a>「Generative AI at work」<em>The Quarterly Journal of Economics</em> 140(2), pp.889–942（<a href="https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf">MIT 経済学部のサイトの写し</a>の本文で確認。p.889）／<a href="https://doi.org/10.1287/orsc.2025.20702">Dell'Acqua ほか (2026)</a>「The cybernetic teammate: A field experiment on generative AI and teamwork」<em>Organization Science</em> 37(4), pp.1217–1242（<a href="https://www.raffaellasadun.com/papers/dellacqua-et-al-2026-cybernetic-teammate.pdf">共著者のサイトの写し</a>の本文で確認。p.1217）／<a href="https://doi.org/10.3390/admsci16110538">Retkoceri, Hossan and Wolfs (2026)</a>「Reconceptualizing the business model canvas for the AI-augmented solo venture」<em>Administrative Sciences</em> 16(11), 538（<a href="https://www.mdpi.com/2076-3387/16/11/538">出版社の全文</a>の本文で確認）</p>
+<p>出典：<a href="https://doi.org/10.1093/qje/qjae044">Brynjolfsson, Li and Raymond (2025)</a>「Generative AI at work」<em>The Quarterly Journal of Economics</em> 140(2), pp.889–942（<a href="https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf">MIT 経済学部のサイトの写し</a>の本文で確認。p.889）／<a href="https://doi.org/10.1287/orsc.2025.20702">Dell'Acqua ほか (2026)</a>「The cybernetic teammate: A field experiment on generative AI and teamwork」<em>Organization Science</em> 37(4), pp.1217–1242（<a href="https://www.raffaellasadun.com/papers/dellacqua-et-al-2026-cybernetic-teammate.pdf">共著者のサイトの写し</a>の本文で確認。p.1217）／<a href="https://doi.org/10.3390/admsci16110538">Retkoceri, Hossan and Wolfs (2026)</a>「Reconceptualizing the business model canvas for the AI-augmented solo venture: A theoretical integration framework」<em>Administrative Sciences</em> 16(11), 538（<a href="https://www.mdpi.com/2076-3387/16/11/538">出版社の全文</a>の本文で確認）</p>
 </details>
 
 <h3 id="人の側">人の側</h3>
@@ -216,7 +216,7 @@
 <li><strong>合意を進め方に組み込む</strong>：ベームたちは、主な関係者をみな勝者にすることを成功の必要十分条件とする見方を、<a href="method-conditions.html#md-iid-winwin" data-peek-remote>くり返しの進め方の周回ごとに組み込みました</a>。大学院生のチームが大学の図書館を顧客にした案件では、<a href="method-conditions.html#md-iid-proto" data-peek-remote>試作より先に交渉を終えると、試作を見た顧客との合意が崩れ</a>、製品を定める段のいちばん大事な成果は、少なくともこの種の案件では、<a href="method-conditions.html#md-iid-trust" data-peek-remote>信頼と見通しを共にした関係者の集まり</a>だった、と書いています。</li>
 <li><strong>合う場の条件にも入っている</strong>：ベームの合う場の表は、<a href="method-conditions.html#md-homeground-cust" data-peek-remote>顧客の行</a>を置きます。スクラムの効き目のモデルも、<a href="method-conditions.html#md-scrum-model" data-peek-remote>関係者への関心</a>を要因に挙げています。</li>
 <li><strong>関わりは多いほど良い、とは限らない</strong>：利用者の関与とシステムの成功の関係を調べた 87 本の実証をまとめた系統的レビューでは、正の寄与が 52 本、負が 12 本、はっきりしないが 23 本でした。関与は諸刃の剣で、うまく扱わなければ益より害が大きくなりうる、とまとめています（バノとゾウギ、2015 年、写しの p.2）。関与が招く問題でいちばん目立ったのは、利用者と開発チームのあいだの行き違いと誤解でした（写しの p.17）。どの度合いの関与がよいかは文脈による、とも書いています（写しの p.19）。</li>
-<li><strong>アジャイルの案件の調査</strong>：ポルトガルのアジャイルの実務家 216 人への調査では、<a href="method-conditions.html#md-agile-cust" data-peek-remote>顧客の関与は成功に効いていましたが、チームの力のほうが影響は大きい</a>という結果でした。</li>
+<li><strong>アジャイルの案件の調査</strong>：ポルトガルのアジャイルの実務家 216 人への調査では、<a href="method-conditions.html#md-agile-cust" data-peek-remote>顧客の関与は、進行中の案件の成功に効いていましたが、チームの力のほうが影響は大きい</a>という結果でした。</li>
 </ul>
 <p>見立てでは、誰が関わる人か、その人がどこまで任されているか、合意をいつ・どんな形（試作を見せる・反復の終わりに確かめる など）で作り直すかを見ます。</p>
 <details class="acc"><summary>出典</summary>
@@ -227,9 +227,9 @@
 <h3 id="進み具合を何で測るか">進み具合を、何で測るか</h3>
 <p>進め方を選ぶと、進み具合を何で測るかも変わります。計画を先に立てる型は、<a href="method-conditions.html#md-cpm" data-peek-remote>計画から外れたときに手を打つ</a>ために、計画との差を測ります。くり返して作る型は、反復ごとにできたものを確かめます。測る道具の論文は、測れることと、測っただけでは決まらないことを、どちらも書いています。</p>
 <ul>
-<li><strong>計画との差を金額で測る</strong>：アーンドバリューは、計画した仕事の価値と、終えた仕事の価値と、かかった費用を並べて、遅れと超過を測るやり方です。その効き目について、先行研究の結果は分かれている、と事例の論文は書きます（ブライドたち、2018 年、著者稿の p.1）。二つの事例を比べると、失敗した案件でも、指標はごく早い段階から問題を示していました。案件が成功したかを分けたのは、指標を受けた発注側の応じ方でした（著者稿の p.19）。正しく設計し運用すれば、発注側と受注側の利害のずれから起きる問題に効くように見える、としつつ、事例が二つなので広くは一般化できない、と著者は断っています（著者稿の p.27）。</li>
+<li><strong>計画との差を金額で測る</strong>：アーンドバリューは、計画した仕事の価値と、終えた仕事の価値と、かかった費用を並べて、遅れと超過を測るやり方です。その効き目について、先行研究の結果は分かれている、と事例の論文は書きます（ブライドたち、2018 年、著者稿の p.1）。二つの事例を比べると、失敗した案件でも、指標はごく早い段階から問題を示していました。二つの案件の成否の違いの大きな部分は、指標を受けた発注側の応じ方によるものでした（著者稿の p.19）。正しく設計し運用すれば、発注側と受注側の利害のずれから起きる問題に効くように見える、としつつ、事例が二つなので広くは一般化できない、と著者は断っています（著者稿の p.27）。</li>
 <li><strong>差がばらつきか、異変かは、指標だけでは分からない</strong>：アーンドバリューだけでは、計画とのずれが、案件にもともとある、想定の範囲のばらつきなのか、思わぬ出来事のせいなのかを見分けられない、と指摘する論文があります。その論文は、案件の不確かさをシミュレーションで描き、見分ける手立てを一つの例で示しました（アセベスたち、2015 年、写しの p.2）。</li>
-<li><strong>くり返して作る型の指標</strong>：アジャイルで開発する二つの会社で、進め方の指標を根づかせた事例では、基本の要因は、データが手に入ることと、開発の進め方に合っていることでした（ラムたち、2019 年、写しの p.1）。長く使われるには、指標が信頼されることに力を注ぐべきだ、と書きます（写しの p.10）。調べたのは二社だけです（写しの p.9）。</li>
+<li><strong>くり返して作る型の指標</strong>：アジャイルで開発する二つの会社で、進め方の指標を導入して運用した事例では、基本の要因は、データが手に入ることと、開発の進め方に合っていることでした（ラムたち、2019 年、写しの p.1）。長く使われるには、指標が信頼されることに力を注ぐべきだ、と書きます（写しの p.10）。調べたのは二社だけです（写しの p.9）。</li>
 <li><strong>お金だけで測らない</strong>：経営学には、業績を財務・顧客・業務の手順・学習と成長の<a href="method-frameworks.html#mf-bsc" data-peek-remote>四つの視点で測る枠組み</a>もあります。</li>
 </ul>
 <p>見立てでは、何を進み具合と呼ぶか（計画との差・できて確かめたもの・関わる人の満足）、測った結果を誰が受けて、どう応じるかを見ます。</p>
@@ -245,7 +245,7 @@
 <p>詳しく見るページ：「<a href="method-frameworks.html">経営学の分析の枠組みを、いつ・どう使うか</a>」（枠組みの原典と、それを確かめた論文を分けて並べ、点検の道具としての使い方を置いています）</p>
 </div></details><details class="sec" id="保持論点"><summary>保持論点</summary><div class="secbody">
 <ul>
-<li>規模や安全のような環境の面は、論文の上で手法の選び方に効いていた。人の面は、選び方と成果に、どれだけ効くのか。</li>
+<li>規模は手法の使われ方との結びつきが、安全は手法を当てはめるときの条件が、論文の上で報告されていた。人の面は、選び方と成果に、どれだけ効くのか。</li>
 <li>経営学の分析の枠組みのうち、進め方の設計で見落としを点検するのに要るのは、どれか。</li>
 <li>生成 AI で人数の制約が変わると、進め方の部品のどれが、どう変わるのか。</li>
 <li>関わる人の関与や、進み具合の測り方は、どの進め方と組むと、成果につながるのか。</li>
