@@ -49,7 +49,7 @@
 | 調査の経緯 `cs/reader/research-history.html` | 随時更新中で検索に出す。Article の JSON-LD・twitter・article:modified_time を足し（12-03）、帯を「随時更新中（ベータ版）」の形にした |
 | 創造の駆動源は何？ `cs/reader/creative-drivers.html` | 工事中で noindex。JSON-LD は Draft。帯を「🚧 工事中です。」の形にした（12-03）。`cs/llms.txt`・`cs/llms-full.txt` の工事中の節に入れた（12-09） |
 | 波間の渦 `cs/reader/wave-vortex.html` | 工事中で noindex（12-09）。HOME の探索ログの一枚で、探索ログは検索に出さないため。帯を「🚧 工事中です。」、JSON-LD を Draft にし、`cs/sitemap.xml` と、`cs/llms.txt`・`cs/llms-full.txt` の検索に出す節から外した（llms は同じ日に工事中の節へ入れ直した）。12-03 には随時更新中で検索に出していた |
-| デザインフロー `pd/reader/design-flow.html` | 工事中で noindex（12-09 に作った。検索に出すかは pjdhiro が決める）。HOME のデザインフローの図を一枚だけ置き、図の説明とリンクの一覧を静的に並べる。題・description・Article と Breadcrumb の JSON-LD（Draft）・共有画像 `pd/assets/ogp/design-flow.png`（1200×630。図を描いたもの）。llms の工事中の節に入る。sitemap には入れていない |
+| プロジェクトデザインのフロー `pd/reader/design-flow.html` | 工事中で noindex（12-09 に作った。検索に出すかは pjdhiro が決める）。HOME のデザインフローの図を一枚だけ置き、図の説明とリンクの一覧を静的に並べる。題・description・Article と Breadcrumb の JSON-LD（Draft）・共有画像 `pd/assets/ogp/design-flow.png`（1200×630。図を描いたもの）。llms の工事中の節に入る。sitemap には入れていない |
 | 原典の台帳 `cs/sources.html` | noindex。入口から素のリンクがある。canonical・description は無い |
 
 ## 4. 記録
@@ -62,3 +62,4 @@
 | 2026-12-09 | noindex は検索エンジンに出さないためだけのものとし、LLM には読ませることにした。工事中・noindex の公開ページ（pd 105 枚・cs 2 枚）を、`pd/llms.txt`・`pd/llms-full.txt`・`cs/llms.txt`・`cs/llms-full.txt` の終わりの「工事中（下書き・検索には出さない）」の節に入れた。節は `scripts/llms-drafts.mjs` が題と meta description から作り、check.sh が古さと、検索に出す節の一覧に置いたものを止める。sitemap・HOME の JSON-LD・`#seo-content-summary` には今までどおり入れない。上の行の探索ログ 8 枚も、この節で読める |
 | 2026-12-09 | HOME のデザインフローの図（JS で描く）を、検索エンジンと AI が読めるようにした。`pd/scripts/build-design-flow-static.mjs` が正本の `pd/src/content/design-flow.json` から日本語の図を静的な SVG（リンクの a・title・desc 付き）で描き、HOME・概論の小窓（#ps-flow）・図の独立ページ（`pd/reader/design-flow.html`・工事中）の印のあいだに入れる。JSON か描く JS を入れる commit では pre-commit が作り直し、食い違えば check.sh が止める。JS は英語のときと、小窓に写されて id が外れたときだけ描き直す。物差しの「JS なしで読める本文」に、JS で描く図は静的な写しを先に置く、を足した。独立ページには共有画像（図を描いたもの）を置き、Facebook などで図がカードに出るようにした |
 | 2026-12-09 | デザインフローの図を、Google の画像検索に出せるようにした。図は SVG を直に描いていて、画像検索は画像のファイルとして拾わないため、図の画像（`pd/assets/ogp/design-flow.png`）を `pd/sitemap.xml` の HOME の行に画像として載せ（画像の sitemap）、HOME の JSON-LD に ImageObject（名と説明）を足した。HOME の og:image は home.jpg のまま。出るかどうかと、出るまでの日数は Google が決める |
+| 2026-12-09 | 図の題を「デザインのフロー」「デザインフロー」から「プロジェクトデザインのフロー」に改めた。HOME の見出し・JSON-LD の ImageObject・図の title と desc・図の独立ページの題と meta と JSON-LD・llms の行・概論と Love駆動開発の小窓の題をそろえた |

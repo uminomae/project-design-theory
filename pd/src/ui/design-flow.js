@@ -11,6 +11,8 @@
 // 静的な写し：検索エンジンと AI が読めるように、置き場には日本語の図を先に入れておく（容器に data-design-flow-rendered="ja"）。
 // 作るのは pd/scripts/build-design-flow-static.mjs で、JSON を直したら回す（食い違うと check.sh が止める）。
 // この JS は、言語が違うときと、小窓に写されて id が外れたとき（矢印の印が引けない）だけ描き直す。
+// 「拡大する」ボタン：容器のすぐ前に一つだけ JS で置く（容器の中は描き直しで消えるため。JS の無い画面には出さない）。
+// 押すとウィンドウいっぱいのモーダルで図を開き、その中でも図のリンク（概要のモーダル）が効く（2026-12-09）。
 
 const DATA_URL = new URL('../content/design-flow.json', import.meta.url);
 const SUMMARY_URL = new URL('../content/page-summaries.json', import.meta.url);
@@ -142,15 +144,15 @@ function loadFigureAssets(fig) {
 }
 
 const UI = {
-    ja: { open: 'ページを開く', close: '閉じる', none: '概要はまだありません。', note: '' },
-    en: { open: 'Open the page', close: 'Close', none: 'No summary yet.', note: 'The summary is in Japanese.' },
+    ja: { open: 'ページを開く', close: '閉じる', none: '概要はまだありません。', note: '', zoom: '拡大する' },
+    en: { open: 'Open the page', close: 'Close', none: 'No summary yet.', note: 'The summary is in Japanese.', zoom: 'Enlarge' },
 };
 
 const MODAL_CSS = `
 .df-modal{position:fixed;inset:0;margin:auto;height:fit-content;max-height:86vh;overflow:auto;max-width:min(36rem,92vw);border:1px solid #cbd5e1;border-radius:12px;padding:1.4rem 1.5rem 1.2rem;color:#0f172a;background:#fff;font:inherit;line-height:1.8}
 .df-modal--figure{max-width:min(60rem,96vw)}
 .df-modal::backdrop{background:rgba(15,23,42,.45)}
-.df-modal__title{font-size:1.15rem;font-weight:700;margin:0 2.2rem .6rem 0;line-height:1.5}
+.df-modal__title{font-size:1.15rem;font-weight:700;margin:0 2.2rem .6rem 0;line-height:1.5;color:#0f172a;text-shadow:none}
 .df-modal__block{margin:0 0 .7rem;font-size:.95rem}
 .df-modal__label{display:block;font-size:.75rem;font-weight:700;color:#475569;letter-spacing:.06em}
 .df-modal__note{font-size:.8rem;color:#475569;margin:0 0 .6rem}
@@ -159,15 +161,35 @@ const MODAL_CSS = `
 .df-modal__go:focus-visible{outline:3px solid #2563b8;outline-offset:2px}
 .df-modal__x{position:absolute;top:.6rem;right:.6rem;width:2.4rem;height:2.4rem;border:0;border-radius:50%;background:transparent;font-size:1.4rem;line-height:1;cursor:pointer;color:#334155}
 .df-modal__x:hover,.df-modal__x:focus-visible{background:#f1f5f9}
+.df-zoom{display:block;margin:0 0 .5rem auto;min-height:44px;padding:0 1.1rem;border:1px solid #cbd5e1;border-radius:999px;background:#fff;color:#1e293b;font:inherit;font-size:.9rem;cursor:pointer}
+.df-zoom:hover{background:#f1f5f9}
+.df-zoom:focus-visible{outline:3px solid #2563b8;outline-offset:2px}
+.df-zoom-modal{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;border:0;padding:0;color:#0f172a;background:#fff;font:inherit;overflow:hidden}
+.df-zoom-modal[open]{display:flex;flex-direction:column}
+.df-zoom-modal::backdrop{background:rgba(15,23,42,.45)}
+.df-zoom-modal__head{display:flex;align-items:center;gap:.5rem;padding:.4rem .6rem .4rem 1rem;border-bottom:1px solid #e2e8f0;flex:none}
+.df-zoom-modal__title{flex:1;min-width:0;margin:0;font-size:1rem;font-weight:700;line-height:1.5;color:#0f172a;text-shadow:none}
+.df-zoom-modal .df-modal__x{position:static;flex:none}
+.df-zoom-modal__body{flex:1;min-height:0;overflow:auto;padding:.6rem}
+.df-zoom-modal__body .df-svg{width:min(100%,calc((100dvh - 5rem) * var(--df-ar, 1.24)))!important;margin:0 auto}
+@media (max-width:700px){.df-zoom-modal__body .df-svg{width:max(600px,calc((100dvh - 5rem) * var(--df-ar, 1.24)))!important}}
 `;
 
 let modal = null;
 
-function ensureModal() {
-    if (modal) return modal;
+let styled = false;
+
+function ensureStyle() {
+    if (styled) return;
+    styled = true;
     const style = document.createElement('style');
     style.textContent = MODAL_CSS;
     document.head.append(style);
+}
+
+function ensureModal() {
+    if (modal) return modal;
+    ensureStyle();
     modal = document.createElement('dialog');
     modal.className = 'df-modal';
     modal.setAttribute('aria-labelledby', 'df-modal-title');
@@ -233,6 +255,70 @@ async function openSummary(link) {
     go.focus();
 }
 
+let zoomModal = null;
+
+function ensureZoomModal() {
+    if (zoomModal) return zoomModal;
+    ensureModal();
+    zoomModal = document.createElement('dialog');
+    zoomModal.className = 'df-zoom-modal';
+    zoomModal.setAttribute('aria-labelledby', 'df-zoom-title');
+    zoomModal.innerHTML = '<div class="df-zoom-modal__head"><h2 class="df-zoom-modal__title" id="df-zoom-title"></h2>'
+        + '<button type="button" class="df-modal__x" data-df-close>×</button></div>'
+        + '<div class="df-zoom-modal__body"></div>';
+    zoomModal.addEventListener('click', (event) => {
+        if (event.target.closest('[data-df-close]')) zoomModal.close();
+    });
+    document.body.append(zoomModal);
+    return zoomModal;
+}
+
+async function openZoom(button) {
+    const data = await loadDesignFlow();
+    const lang = currentLang();
+    const dialog = ensureZoomModal();
+    dialog.querySelector('.df-zoom-modal__title').textContent = pick(data.title, lang);
+    dialog.querySelector('.df-modal__x').setAttribute('aria-label', UI[lang].close);
+    const body = dialog.querySelector('.df-zoom-modal__body');
+    const [, , vw, vh] = data.viewBox;
+    body.style.setProperty('--df-ar', String(vw / vh));
+    if (!body.querySelector('[data-design-flow]')) {
+        const holder = document.createElement('div');
+        holder.setAttribute('data-design-flow', '');
+        holder.setAttribute('data-df-zoomed', '');
+        body.append(holder);
+    }
+    const holder = body.querySelector('[data-design-flow]');
+    if (!bound.has(holder)) {
+        bound.add(holder);
+        holder.addEventListener('click', onFlowClick);
+    }
+    if (holder.dataset.designFlowRendered !== lang) renderDesignFlow(holder, data, lang);
+    dialog.addEventListener('close', () => button.focus(), { once: true });
+    dialog.showModal();
+    body.scrollTop = 0;
+    dialog.querySelector('.df-modal__x').focus();
+}
+
+/* 「拡大する」ボタンは、容器のすぐ前に一つだけ置く。小窓に写されたときはボタンも一緒に写るので、置き直さない */
+function ensureZoomButton(container) {
+    if (container.hasAttribute('data-df-zoomed') || typeof HTMLDialogElement === 'undefined') return;
+    ensureStyle();
+    let button = container.previousElementSibling;
+    if (!button || !button.classList.contains('df-zoom')) {
+        button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'df-zoom';
+        container.before(button);
+    }
+    button.textContent = UI[currentLang()].zoom;
+}
+
+document.addEventListener('click', (event) => {
+    const button = event.target.closest('button.df-zoom');
+    if (button) openZoom(button).catch((error) => console.error(error));
+});
+
 function onFlowClick(event) {
     const link = event.target.closest('a.df-link');
     if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -260,6 +346,7 @@ export async function mountDesignFlows(root = document) {
                 bound.add(container);
                 container.addEventListener('click', onFlowClick);
             }
+            ensureZoomButton(container);
             if (container.dataset.designFlowRendered !== lang || !container.querySelector('marker[id]')) renderDesignFlow(container, data, lang);
         }
     };
