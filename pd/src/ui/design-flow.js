@@ -304,6 +304,7 @@ async function openZoom(button) {
 function ensureZoomButton(container) {
     if (container.hasAttribute('data-df-zoomed') || typeof HTMLDialogElement === 'undefined') return;
     ensureStyle();
+    bindZoomClicks();
     let button = container.previousElementSibling;
     if (!button || !button.classList.contains('df-zoom')) {
         button = document.createElement('button');
@@ -314,10 +315,16 @@ function ensureZoomButton(container) {
     button.textContent = UI[currentLang()].zoom;
 }
 
-document.addEventListener('click', (event) => {
-    const button = event.target.closest('button.df-zoom');
-    if (button) openZoom(button).catch((error) => console.error(error));
-});
+let zoomBound = false;
+
+function bindZoomClicks() {
+    if (zoomBound) return;
+    zoomBound = true;
+    document.addEventListener('click', (event) => {
+        const button = event.target.closest('button.df-zoom');
+        if (button) openZoom(button).catch((error) => console.error(error));
+    });
+}
 
 function onFlowClick(event) {
     const link = event.target.closest('a.df-link');
