@@ -46,7 +46,7 @@
     { "x": 480, "y": 24, "s": 13, "w": 700, "a": "middle", "href": "reader/love-driven-dev.html", "ja": "Love駆動開発と呼びたいもの（素朴体験論）↗", "en": "Love-Driven Dev (naive-experience theory)↗" },
     { "x": 730, "y": 82, "s": 13, "w": 700, "a": "middle", "ja": "駆動源", "en": "Driving source" },
     { "x": 730, "y": 99, "s": 11, "a": "middle", "o": 0.85, "ja": "動機", "en": "Motive" },
-    { "x": 730, "y": 117, "s": 9, "a": "middle", "href": "reader/intrinsic-motivation.html#誤解-1-成長に向かう良い動きだけが内発的動機", "ja": "保身の嘘も、内発的動機↗", "en": "Even self-protective lies are intrinsic motivation↗", "ql": "見方", "q": "私が内発的動機の問題点は、理想イメージだけしか受け付けない誤解にあります。保身の嘘を楽しむ動きも内発的動機に入り、そのせいで失敗し、学び、成長することも、あり得るし、発達としてはあり得る。誤解の理由は、善悪判断が入ることだと思っています。" },
+    { "x": 730, "y": 117, "s": 9, "a": "middle", "href": "reader/falling.html#なぜfalling-という語が切り出されたのか", "ja": "場が渦を巻くように生まれる↗", "en": "Born as the field swirls into a vortex↗", "ql": "体験", "q": "…私が作ろうとしているようで、場が渦を巻くように生まれてくる。私なのか環境なのかがわからないほど駆動源を複数感じる。因果なのか。相関なのか。" },
 
     { "x": 26, "y": 60, "s": 14, "w": 700, "ja": "自分", "en": "Self" },
     { "x": 64, "y": 60, "s": 11, "href": "reader/to-james.html#tj-composite", "ja": "me は、I から見て乾いていた↗", "en": "Seen from I, the me was dry↗", "ql": "見方", "q": "今のところ、me の側は、I から見て乾いていました。I 単独で暖かさを生んでいると思う論拠です。" },

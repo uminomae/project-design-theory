@@ -69,7 +69,7 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | Love駆動開発と呼びたいもの（素朴体験論）↗ | Love-Driven Dev (naive-experience theory)↗ | reader/love-driven-dev.html | 480 | 24 |  | 13 |  | 700 | middle |  |  |  |  |
 | 駆動源 | Driving source |  | 730 | 82 |  | 13 |  | 700 | middle |  |  |  |  |
 | 動機 | `Motive` |  | 730 | 99 |  | 11 |  |  | middle | 0.85 |  |  |  |
-| 保身の嘘も、内発的動機↗ | Even self-protective lies are intrinsic motivation↗ | reader/intrinsic-motivation.html#誤解-1-成長に向かう良い動きだけが内発的動機 | 730 | 117 |  | 9 |  |  | middle |  |  | 見方 | 私が内発的動機の問題点は、理想イメージだけしか受け付けない誤解にあります。保身の嘘を楽しむ動きも内発的動機に入り、そのせいで失敗し、学び、成長することも、あり得るし、発達としてはあり得る。誤解の理由は、善悪判断が入ることだと思っています。 |
+| 場が渦を巻くように生まれる↗ | Born as the field swirls into a vortex↗ | reader/falling.html#なぜfalling-という語が切り出されたのか | 730 | 117 |  | 9 |  |  | middle |  |  | 体験 | …私が作ろうとしているようで、場が渦を巻くように生まれてくる。私なのか環境なのかがわからないほど駆動源を複数感じる。因果なのか。相関なのか。 |
 
 ### 自分
 
