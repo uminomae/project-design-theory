@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""デザインフローの図の JSON（pd/src/content/design-flow.json）を、正本の md から作る。
+
+  python3 -I pd/scripts/build-design-flow-json.py          # md から JSON を書き直す
+  python3 -I pd/scripts/build-design-flow-json.py --check  # JSON が md と食い違えば 1 で終わる（scripts/check.sh）
+
+正本：pd/knowledge/research/home-flow-map/DESIGN-FLOW.md（2026-12-09。pjdhiro の判断で、git に入る md を正本にした）。
+流れ：md → この script → design-flow.json → pd/scripts/build-design-flow-static.mjs（HOME・概論・独立ページの静的な写し）
+      → pd/src/ui/design-flow.js（画面で描く）。手元の作業ページ dialogues/2026-12-09-flow-merge-map.html も JSON から作り直す。
+md の書き方は、md の頭の「書き方」の節。表の列の名は下の COLS と同じにする。
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+MD = ROOT / "knowledge/research/home-flow-map/DESIGN-FLOW.md"
+OUT = ROOT / "src/content/design-flow.json"
+
+ABOUT = ("デザインフローの図。正本は pd/knowledge/research/home-flow-map/DESIGN-FLOW.md で、この JSON は "
+         "pd/scripts/build-design-flow-json.py が作る（手で直さない）。描くのは pd/src/ui/design-flow.js。"
+         "呼び方：<div data-design-flow></div> と <script type=\"module\" src=\"(site root)/src/ui/design-flow.js\"></script>。"
+         "href はサイトの根（pd/）から見た行き先。")
+
+# 表の列の名 → JSON の鍵。数の列は int にする。
+SHAPE_COLS = {"形": "t", "役": "role", "x": "x", "y": "y", "w": "w", "h": "h", "rx": "rx", "cx": "cx", "cy": "cy", "r": "r"}
+ARROW_COLS = {"道筋": "d", "太さ": "w", "注": "_"}
+TEXT_COLS = {"x": "x", "xEn": "xEn", "y": "y", "字": "s", "英字": "sEn", "太さ": "w", "寄せ": "a", "淡さ": "o",
+             "役": "role", "行き先": "href", "日本語": "ja", "英語": "en"}
+TEXT_ORDER = ["x", "xEn", "y", "s", "sEn", "w", "a", "o", "role", "href", "ja", "en"]
+SHAPE_ORDER = ["t", "role", "x", "y", "w", "h", "rx", "cx", "cy", "r"]
+ARROW_ORDER = ["d", "w", "_"]
+NUM = {"x", "y", "w", "h", "rx", "cx", "cy", "r", "xEn", "s", "sEn"}
+
+
+def num(v):
+    f = float(v)
+    return int(f) if f.is_integer() else f
+
+
+def tables(lines):
+    """md の行から、表を一つずつ（見出し・行の辞書の並び）返す"""
+    out, i = [], 0
+    while i < len(lines):
+        if lines[i].startswith("|") and i + 1 < len(lines) and re.match(r"^\|[\s:|-]+\|$", lines[i + 1].strip()):
+            head = [c.strip() for c in lines[i].strip().strip("|").split("|")]
+            rows, j = [], i + 2
+            while j < len(lines) and lines[j].startswith("|"):
+                cells = [c.strip() for c in lines[j].strip().strip("|").split("|")]
+                rows.append(dict(zip(head, cells)))
+                j += 1
+            out.append((i, head, rows))
+            i = j
+        else:
+            i += 1
+    return out
+
+
+def section(text, name):
+    m = re.search(r"^## " + re.escape(name) + r"\n(.*?)(?=^## |\Z)", text, re.S | re.M)
+    if not m:
+        sys.exit(f"build-design-flow-json: md に「## {name}」が無い")
+    return m.group(1)
+
+
+def conv(row, cols, order, numeric_w):
+    item = {}
+    for col, key in cols.items():
+        v = row.get(col, "")
+        v = v.replace("`", "")
+        if v == "":
+            continue
+        if key in NUM and not (key == "w" and not numeric_w):
+            v = num(v)
+        elif key == "w":
+            v = num(v)
+        elif key == "o":
+            v = float(v)
+        item[key] = v
+    return {k: item[k] for k in order if k in item}
+
+
+def build():
+    text = MD.read_text(encoding="utf-8")
+    meta = {}
+    for line in section(text, "図の設定").splitlines():
+        m = re.match(r"^- (\S+)：(.*)$", line)
+        if m:
+            meta[m.group(1)] = m.group(2).strip()
+    data = {
+        "_about": ABOUT,
+        "viewBox": [num(v) for v in meta["viewBox"].split()],
+        "minWidth": num(meta["minWidth"]),
+        "title": {"ja": meta["題（日本語）"], "en": meta["題（英語）"]},
+        "desc": {"ja": meta["説明（日本語）"], "en": meta["説明（英語）"]},
+        "shapes": [], "arrows": [], "texts": [],
+    }
+    for _, _, rows in tables(section(text, "形").splitlines()):
+        data["shapes"] += [conv(r, SHAPE_COLS, SHAPE_ORDER, True) for r in rows]
+    for _, _, rows in tables(section(text, "矢印").splitlines()):
+        data["arrows"] += [conv(r, ARROW_COLS, ARROW_ORDER, True) for r in rows]
+    groups = []
+    for _, _, rows in tables(section(text, "文字とリンク").splitlines()):
+        groups.append([conv(r, TEXT_COLS, TEXT_ORDER, True) for r in rows])
+    return data, groups
+
+
+def dump(data, groups):
+    """今までの JSON と同じ形（一つの部品を一行、文字の組のあいだに空き行）で書く"""
+    one = lambda o: json.dumps(o, ensure_ascii=False, separators=(", ", ": ")).replace("{", "{ ", 1)[:-1] + " }"
+    L = ["{"]
+    L.append('  "_about": ' + json.dumps(data["_about"], ensure_ascii=False) + ",")
+    L.append('  "viewBox": ' + json.dumps(data["viewBox"], separators=(", ", ": ")) + ",")
+    L.append('  "minWidth": ' + json.dumps(data["minWidth"]) + ",")
+    L.append('  "title": ' + one(data["title"]) + ",")
+    L.append('  "desc": {')
+    L.append('    "ja": ' + json.dumps(data["desc"]["ja"], ensure_ascii=False) + ",")
+    L.append('    "en": ' + json.dumps(data["desc"]["en"], ensure_ascii=False))
+    L.append("  },")
+    for key in ("shapes", "arrows"):
+        L.append(f'  "{key}": [')
+        L += ["    " + one(o) + ("," if i < len(data[key]) - 1 else "") for i, o in enumerate(data[key])]
+        L.append("  ],")
+    L.append('  "texts": [')
+    flat = [o for g in groups for o in g]
+    n = 0
+    for gi, g in enumerate(groups):
+        if gi:
+            L.append("")
+        for o in g:
+            n += 1
+            L.append("    " + one(o) + ("," if n < len(flat) else ""))
+    L.append("  ]")
+    L.append("}")
+    return "\n".join(L) + "\n"
+
+
+def main():
+    data, groups = build()
+    data["texts"] = [o for g in groups for o in g]
+    out = dump(data, groups)
+    json.loads(out)
+    if "--check" in sys.argv:
+        if OUT.read_text(encoding="utf-8") != out:
+            print("design-flow.json が正本の DESIGN-FLOW.md と食い違う：python3 -I pd/scripts/build-design-flow-json.py で作り直す")
+            sys.exit(1)
+        print("OK: design-flow.json は DESIGN-FLOW.md と合う")
+        return
+    OUT.write_text(out, encoding="utf-8")
+    print(f"WROTE: {OUT.relative_to(ROOT.parent)}（形 {len(data['shapes'])}・矢印 {len(data['arrows'])}・文字 {len(data['texts'])}）")
+
+
+if __name__ == "__main__":
+    main()

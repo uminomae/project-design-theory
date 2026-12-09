@@ -4,3 +4,4 @@ HOME の「デザインのフロー」にある流れの図を一枚にまとめ
 
 - `DRAFT-flow-merge-map-20261209.html`：「地図の版」だけを置く（自分＝頭・心・身体の三つの円が巴に重なる入力・処理・出力の段｜ハンドラ・ジョブ＝構想・設計・実行｜環境、上に駆動源）。前の試しと案、問いとボタンは外した（前の形は git の履歴にある）。
 - 2026-12-09 に、この図を JSON（`pd/src/content/design-flow.json`）に分けて HOME の「デザインのフロー」に入れた。描くのは `pd/src/ui/design-flow.js`。ここの写しは、入れる前の試しの記録として残す。
+- 同じ日に、図の正本を `DESIGN-FLOW.md`（この置き場の md の表）にした。直すのは md だけで、`pd/scripts/build-design-flow-json.py` が JSON を作る。本体の checkout の手元の作業ページ（`dialogues/`）は JSON から作る写し。

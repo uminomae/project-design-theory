@@ -38,7 +38,8 @@ run "blog：一覧のカードが記事の頭の meta と合う" python3 -I scri
 run "pd：引用カードの前の文脈" node scripts/check-quote-context.mjs
 # サイトの JavaScript（pd/src）の構文。文の中の一重引用符（gorilla's など）が、一重引用符の文字列を閉じて
 # モジュールごと読めなくなり、HOME の言語の切り替えが止まった（2026-11-29・site-data.mjs）。
-# デザインフローの図の静的な写し（HOME・概論・図の独立ページ）が、正本の pd/src/content/design-flow.json と合うか（2026-12-09）
+# デザインフローの図：JSON が正本の md（pd/knowledge/research/home-flow-map/DESIGN-FLOW.md）と合うか、静的な写し（HOME・概論・図の独立ページ）が JSON と合うか（2026-12-09）
+run "pd：デザインフローの図の JSON が正本の md と合う" python3 -I pd/scripts/build-design-flow-json.py --check
 run "pd：デザインフローの図の静的な写し" node pd/scripts/build-design-flow-static.mjs --check
 run "pd：src の JavaScript の構文" bash -c 'git ls-files -z "pd/src/*.js" "pd/src/*.mjs" | xargs -0 -n1 node --check'
 run "pd：wiki の孤立ページ・不在の出典・旧用語" bash -c 'cd pd && node scripts/wiki-lint.mjs --check --quiet'

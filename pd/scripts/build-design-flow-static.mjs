@@ -1,4 +1,4 @@
-// デザインフローの図の静的な写しを、正本の JSON（pd/src/content/design-flow.json）から作る。
+// デザインフローの図の静的な写しを、JSON（pd/src/content/design-flow.json）から作る。JSON の正本は pd/knowledge/research/home-flow-map/DESIGN-FLOW.md（pd/scripts/build-design-flow-json.py が JSON を作る）。
 //
 //   node pd/scripts/build-design-flow-static.mjs          # 写しを書き直す（下の FILES の全部）
 //   node pd/scripts/build-design-flow-static.mjs --check  # 写しが JSON と食い違えば 1 で終わる（scripts/check.sh）
