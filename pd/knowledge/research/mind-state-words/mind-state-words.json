@@ -5058,7 +5058,7 @@
         {
           "stage": "construct-aware",
           "reading": "kousou-construct-aware",
-          "label": "構成への気づき以降"
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ]
     },
