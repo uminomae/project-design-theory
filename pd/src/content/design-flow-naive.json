@@ -77,7 +77,7 @@
     { "x": 208, "y": 317, "s": 10, "a": "end", "href": "reader/love-driven-dev.html#ldd-scenes", "ja": "分離したものを、非二元に包摂する↗", "en": "Embrace what was split, non-dually↗", "ql": "見方", "q": "ある概念を道具として利用するだけなら、理解のために“分解して明確にする”ことだけで足りるかもしれない。しかし、その概念が解決の道具としてふさわしいかは、分離したものを包摂するように抽象的、包摂的、非二元的に扱える方が多軸の視点で立体的に捉えることができる。" },
     { "x": 334, "y": 278, "s": 10, "o": 0.85, "ja": "感情処理", "en": "Emotional processing" },
     { "x": 334, "y": 291, "s": 10, "href": "reader/anxiety.html#ほかの論は不安をどう定義してきたか", "ja": "不安は、安心の逆でもない↗", "en": "Anxiety is not the opposite of ease↗", "ql": "見方", "q": "不安という感情はとても大事。安心の逆でもない。" },
-    { "x": 334, "y": 304, "s": 9, "href": "reader/defense-mechanisms.html#心理的安全性と防衛", "ja": "心理的安全性が高い＝成熟した防衛状態↗", "en": "High psychological safety = a mature state of defense↗", "ql": "見方", "q": "成熟した防衛状態を、心理的安全性が高いと呼ぶのだと思います。" },
+    { "x": 334, "y": 304, "s": 10, "href": "reader/stages-defense.html#守りたい穴は五つに束ねられる", "ja": "脆弱性の数だけ、防衛の岩と渦↗", "en": "As many rocks of defense and vortices as vulnerabilities↗", "ql": "見方", "q": "海面に、脆弱性の数だけ防衛の岩があって、その数だけ複雑な波と渦が現れる。いちばん大きな目立つ渦に、パーソナリティ障害の名前で呼びたいものが現れるだろうが、そのほかにもたくさんの渦があるだろう。パーソナリティ障害が併発するというのは、そういうことだと思います。" },
     { "x": 334, "y": 317, "s": 10, "href": "reader/personality.html#overview", "ja": "性格は、心理防衛の傾向とも↗", "en": "Personality may be a tendency of defense↗", "ql": "見方", "q": "性格は、心理防衛の強弱・傾向とも言えます。人には、ある瞬間の心理パターン（感情処理ライブラリのメソッド・関数のような）があって、それを不断に用いている。同じような状況で同じパターンの処理がされているように見えるので性格と呼ばれる偏りになる。家や職場、年齢が上か下か、などで、性格の印象は異なるはずです。" },
 
     { "x": 730, "y": 549, "s": 12, "sEn": 11, "w": 700, "a": "middle", "ja": "ハンドラ・ジョブ・作業", "en": "Handler / job / work" },
@@ -100,7 +100,7 @@
 
     { "x": 908, "y": 64, "s": 15, "sEn": 9, "w": 700, "a": "middle", "ja": "環境", "en": "Environment" },
 
-    { "x": 872, "y": 630, "s": 11, "a": "end", "href": "reader/love-driven-dev.html#ldd-debug", "ja": "創造は、地味な行程で生まれるかも↗", "en": "Creation may be born in plain work↗", "ql": "見方", "q": "創造的なことをする、とは、創造的な雰囲気でAIに何か作らせることだけじゃないかも。キラキラしてないかも。テストして品質管理してデバッグする地味な行程で生まれるかも。逆元でクルクル回る歯車のように。" },
+    { "x": 872, "y": 630, "s": 11, "a": "end", "href": "cs/reader/wave-vortex.html", "ja": "創造とは、波間の渦のよう↗", "en": "Creation is like a vortex between waves↗", "ql": "直観", "q": "「宇宙が海の渦のような現象でできている」「創造とは波間の渦のよう」" },
 
     { "x": 54, "y": 678, "s": 12, "ja": "箱・円＝Being（状態）", "en": "Boxes and circles = Being (state)" },
     { "x": 374, "y": 678, "s": 12, "ja": "矢印＝Doing（入出力・処理）", "en": "Arrows = Doing (input/output, processing)" },
