@@ -1,0 +1,118 @@
+// デザインフローの図の静的な写しを、正本の JSON（pd/src/content/design-flow.json）から作る。
+//
+//   node pd/scripts/build-design-flow-static.mjs          # 写しを書き直す（下の FILES の全部）
+//   node pd/scripts/build-design-flow-static.mjs --check  # 写しが JSON と食い違えば 1 で終わる（scripts/check.sh）
+//   node pd/scripts/build-design-flow-static.mjs --ogp    # 共有画像 pd/assets/ogp/design-flow.png も作り直す（rsvg-convert が要る）
+//
+// 何のためか：図は pd/src/ui/design-flow.js が JS で描くので、そのままでは静的な HTML に図もリンクも無く、
+// 検索エンジンと AI が読めない。そこで、同じ関数（renderDesignFlow）で日本語の図を描き、置き場の中の印
+// <!--design-flow:static-->…<!--/design-flow:static--> のあいだに先に入れておく。JS は、言語が変わったときと、
+// 小窓に写されて id が外れたときだけ描き直す（容器の data-design-flow-rendered="ja" で見分ける）。
+// 独立ページ（reader/design-flow.html）の図の説明（desc）とリンクの一覧も、印 design-flow:desc・design-flow:links で同じく作る。
+// リンク先は、置き場のページからの相対の道にする（HOME は reader/…、読み物は ../reader/…）。
+// 読み物の md を直したら、続けて python3 pd/scripts/build-reader-lp.py で HTML を作り直す（この --check は両方を見る）。
+import { readFileSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import path from 'node:path';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const pd = path.resolve(here, '..');
+const repo = path.resolve(pd, '..');
+
+// 置き場。prefix は、そのページからサイトの根（pd/）への道
+const FILES = [
+    { file: 'pd/index.html', prefix: '' },
+    { file: 'pd/knowledge/research/susumekata/READER-susumekata.md', prefix: '../' },
+    { file: 'pd/reader/susumekata.html', prefix: '../' },
+    { file: 'pd/knowledge/research/design-flow/READER-design-flow.md', prefix: '../' },
+    { file: 'pd/reader/design-flow.html', prefix: '../' },
+];
+
+// design-flow.js は読み込むと図を据えに行くので、据える先の無い document を置いてから読む
+globalThis.document = {
+    readyState: 'loading',
+    addEventListener() {},
+    documentElement: { lang: 'ja' },
+};
+const mod = await import(pathToFileURL(path.join(pd, 'src/ui/design-flow.js')).href);
+const data = JSON.parse(readFileSync(path.join(pd, 'src/content/design-flow.json'), 'utf8'));
+const siteRoot = pathToFileURL(pd + '/').href;
+
+function esc(value) {
+    return String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function drawStatic(prefix) {
+    const box = { innerHTML: '', dataset: {} };
+    mod.renderDesignFlow(box, data, 'ja');
+    // 描くたびに id の番号が進むので、静的な写しは dfs- にそろえる（JS が描く df1- などと重ならない）
+    return box.innerHTML.split(siteRoot).join(prefix).replace(/\bdf\d+-/g, 'dfs-');
+}
+
+function linkList(prefix) {
+    const items = data.texts.filter((t) => t.href).map((t) =>
+        `<li><a href="${esc(prefix + t.href)}">${esc(t.ja.replace(/↗$/, ''))}</a></li>`);
+    return `<ul class="df-links">${items.join('')}</ul>`;
+}
+
+const BLOCKS = {
+    static: (prefix) => drawStatic(prefix),
+    desc: () => `<p>${esc(data.desc.ja)}</p>`,
+    links: (prefix) => linkList(prefix),
+};
+
+function fill(text, prefix) {
+    let count = 0;
+    const out = text.replace(/<!--design-flow:(\w+)-->[\s\S]*?<!--\/design-flow:\1-->/g, (whole, name) => {
+        if (!BLOCKS[name]) return whole;
+        count += 1;
+        return `<!--design-flow:${name}-->${BLOCKS[name](prefix)}<!--/design-flow:${name}-->`;
+    });
+    return { out, count };
+}
+
+const check = process.argv.includes('--check');
+const stale = [];
+for (const { file, prefix } of FILES) {
+    const full = path.join(repo, file);
+    const text = readFileSync(full, 'utf8');
+    const { out, count } = fill(text, prefix);
+    if (!count) {
+        stale.push(`${file}：印 <!--design-flow:static--> が見つからない`);
+        continue;
+    }
+    if (out === text) continue;
+    if (check) stale.push(`${file}：図の写しが design-flow.json と食い違う`);
+    else {
+        writeFileSync(full, out);
+        console.log(`書いた：${file}`);
+    }
+}
+
+if (process.argv.includes('--ogp')) {
+    // 共有画像（1200×630）。白い地の真ん中に図を置く。CSS 変数は rsvg-convert が読めないので既定の色に直す
+    const svg = drawStatic('').match(/<svg[\s\S]*<\/svg>/)[0]
+        .replace(/var\(--df-\w+, (#[0-9a-f]+)\)/g, '$1')
+        .replace(/ style="[^"]*"/, '')
+        .replace(/fill="currentColor"/g, 'fill="#1d1b17"')
+        .replace(/<style>[\s\S]*?<\/style>/, '');
+    const [, , vw, vh] = data.viewBox;
+    const h = 600;
+    const w = Math.round((vw / vh) * h);
+    const page = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, sans-serif">`
+        + `<rect width="1200" height="630" fill="#fbfaf7"/>`
+        + svg.replace('<svg ', `<svg x="${(1200 - w) / 2}" y="15" width="${w}" height="${h}" `)
+        + '</svg>';
+    const tmp = path.join(process.env.TMPDIR || '/tmp', 'design-flow-ogp.svg');
+    writeFileSync(tmp, page);
+    const out = path.join(pd, 'assets/ogp/design-flow.png');
+    execFileSync('rsvg-convert', ['-w', '1200', '-h', '630', '-o', out, tmp]);
+    console.log('書いた：pd/assets/ogp/design-flow.png');
+}
+
+if (stale.length) {
+    console.error(stale.join('\n'));
+    console.error('直し方：node pd/scripts/build-design-flow-static.mjs のあと python3 pd/scripts/build-reader-lp.py');
+    process.exit(1);
+}

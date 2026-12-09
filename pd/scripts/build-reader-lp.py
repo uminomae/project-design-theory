@@ -886,6 +886,14 @@ PAGES = [
         "flow",
     ),
     (
+        # デザインフロー（工事中）。HOME の図を一枚だけ置き、検索と共有（og:image）に出すページ（2026-12-09）。
+        # 図・説明・リンクの一覧は、md の印のあいだに pd/scripts/build-design-flow-static.mjs が JSON から入れる
+        ROOT / "knowledge/research/design-flow/READER-design-flow.md",
+        ROOT / "scripts/reader-design-flow-template.html",
+        ROOT / "reader/design-flow.html",
+        "flow",
+    ),
+    (
         # Falling とは（工事中）。Falling を定義する概念ページ（2026-12-07 に様式に合わせて作り直した・#248）。HOME の Falling の節の棚の先頭に置く（2026-12-05）
         ROOT / "knowledge/research/falling/READER-falling.md",
         ROOT / "scripts/reader-falling-template.html",

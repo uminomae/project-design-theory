@@ -8,6 +8,9 @@
 // 図のリンクは、押すとまずモーダルで受け、行き先のページの概要（../content/page-summaries.json）を見せてから開く。
 // どのページも、モーダルから呼ばれたときに出すのは概要（作り方と決まりは pd/scripts/build-page-summaries.py）。
 // 修飾キー付きのクリック（新しいタブなど）は、そのままページへ行く。
+// 静的な写し：検索エンジンと AI が読めるように、置き場には日本語の図を先に入れておく（容器に data-design-flow-rendered="ja"）。
+// 作るのは pd/scripts/build-design-flow-static.mjs で、JSON を直したら回す（食い違うと check.sh が止める）。
+// この JS は、言語が違うときと、小窓に写されて id が外れたとき（矢印の印が引けない）だけ描き直す。
 
 const DATA_URL = new URL('../content/design-flow.json', import.meta.url);
 const SUMMARY_URL = new URL('../content/page-summaries.json', import.meta.url);
@@ -19,6 +22,7 @@ const LN = 'var(--df-ln, #1f7a4d)';
 let dataPromise = null;
 let summaryPromise = null;
 let instance = 0;
+const bound = new WeakSet();
 
 export function loadDesignFlow() {
     if (!dataPromise) {
@@ -213,11 +217,12 @@ export async function mountDesignFlows(root = document) {
     const draw = () => {
         const lang = currentLang();
         for (const container of root.querySelectorAll('[data-design-flow]')) {
-            if (!container.dataset.designFlowClick) {
-                container.dataset.designFlowClick = '1';
+            /* 印を属性に置くと、小窓に写したときに一緒に写り、写しで押しても受けられない。だから WeakSet で覚える */
+            if (!bound.has(container)) {
+                bound.add(container);
                 container.addEventListener('click', onFlowClick);
             }
-            if (container.dataset.designFlowRendered !== lang) renderDesignFlow(container, data, lang);
+            if (container.dataset.designFlowRendered !== lang || !container.querySelector('marker[id]')) renderDesignFlow(container, data, lang);
         }
     };
     draw();

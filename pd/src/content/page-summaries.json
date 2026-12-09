@@ -283,6 +283,15 @@
     }
    ]
   },
+  "reader/design-flow.html": {
+   "title": "デザインフロー",
+   "overview": [
+    {
+     "label": "このページ",
+     "text": "このサイトの全体を、一枚の流れの図にまとめたページです。自分（頭・心・身体）から、ハンドラ・ジョブ・作業（構想する・設計する・実行する）を通って、環境へ出る流れです。上に駆動源があります。緑のラベルはサイトのページで、押すと開きます。"
+    }
+   ]
+  },
   "reader/design.html": {
    "title": "デザインとは",
    "overview": [
@@ -734,7 +743,7 @@
    ]
   },
   "reader/love-driven-dev.html": {
-   "title": "Love駆動開発と呼びたいもの β ver. 1.317",
+   "title": "Love駆動開発と呼びたいもの β ver. 1.318",
    "overview": [
     {
      "label": "問い",

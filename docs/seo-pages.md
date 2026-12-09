@@ -9,7 +9,7 @@
 
 ## 1. 物差しと、ページごとの状態
 
-| 項目 | HOME の水準（満たす形） | HOME `pd/index.html`（12-05） | Love駆動開発 `pd/reader/love-driven-dev.html`（12-07） | 概論 `pd/reader/susumekata.html`（12-03） | 創造とは `cs/index.html`（12-03） | 五段階の定義 `cs/reader/five-stages.html`・`-en`（12-03） |
+| 項目 | HOME の水準（満たす形） | HOME `pd/index.html`（12-09） | Love駆動開発 `pd/reader/love-driven-dev.html`（12-07） | 概論 `pd/reader/susumekata.html`（12-09） | 創造とは `cs/index.html`（12-03） | 五段階の定義 `cs/reader/five-stages.html`・`-en`（12-03） |
 |---|---|---|---|---|---|---|
 | 題（title） | 単独で何のページか分かる。名 — 副題（問い・見方） \| サイト名 | ○ | ○ | △ 副題なし。区切りが全角の「｜」 | ○ 「創造とは — 物事が生まれるとき、どんな構造と過程をたどるのか \| pjdhiro」（12-03。英語も同じ形） | ○ |
 | description | 一つだけ。日本語。冒頭に問い。見える本文と同じことを言う | ○（英語の二つ目は 11-30 に外した） | ○ | ○ | ○（12-03 に英語の二つ目を外した） | ○ |
@@ -22,9 +22,9 @@
 | JSON-LD | 種類がページの役に合う（サイトの頭は WebSite と用語、記事は Article）。名は題とそろえ、説明は見える本文と食い違わない。記事は creativeWorkStatus を帯と noindex にそろえる | ○ WebSite（名＝サイト名）・DefinedTerm ほか | ○ Article・DefinedTerm・Published | ○ Article・Breadcrumb・Draft | ○ WebSite（名を「創造とは」に）・DefinedTerm・五段の DefinedTermSet（12-03） | ○ Article・Breadcrumb・Published（12-03） |
 | 見える h1 | 一つ。題と同じ名 | ○ | ○ | ○ | ○ | ○ |
 | 見える h2（章） | 章題が h2 で、目次になる。空の見出し・作業の札（英字のラベル）を置かない | ○ | × 部と章が h2 でない（#228 の残り） | × 章が h3（#229 の残り） | ○ 「創造の5段階モデル」「30 分野の記録」。空の h3 を外した（12-03） | ○ |
-| JS なしで読める本文 | 芯の定義・問い・主な行き先が、静的な HTML の見える文にある | ○ | ○ | ○ | ○ 五段の一文の定義と定義のページへのリンクを静的に置き、JS がタイムラインに置き換える（12-03） | ○ |
+| JS なしで読める本文 | 芯の定義・問い・主な行き先が、静的な HTML の見える文にある。JS で描く図は、同じ図の静的な写し（SVG の a・title・desc）を先に置く（12-09） | ○ デザインフローの図を静的な SVG の写しで置いた（12-09） | ○ | ○ 小窓の図（#ps-flow）も静的な写し（12-09） | ○ 五段の一文の定義と定義のページへのリンクを静的に置き、JS がタイムラインに置き換える（12-03） | ○ |
 | 隠した要約 | 置かない。置くなら、見える本文と同じことだけ | ○ 置いていない | △ `#llm-summary`（決めで変えない・#228） | △ `#llm-summary` | ○ `#seo-content-summary` を外した（12-03） | ○ |
-| noscript | JS の要る部品があるページは、代わりの行き先を置く。行き先は JS の要らないもの | ○ | — 本文が静的 | — 本文が静的 | ○ 30 分野は md へ（`generate-static-nav.mjs`） | — 本文が静的 |
+| noscript | JS の要る部品があるページは、代わりの行き先を置く。行き先は JS の要らないもの。静的な写しを置いた部品には要らない | ○ デザインフローの図の noscript（「図は JavaScript で描いています。」）は、写しを置いて外した（12-09） | — 本文が静的 | — 本文が静的 | ○ 30 分野は md へ（`generate-static-nav.mjs`） | — 本文が静的 |
 | robots・noindex | 工事中＝noindex、随時更新中＝検索に出す（`writing.md` §6-7）。帯・JSON-LD・sitemap・llms の節とそろう。noindex は検索エンジンに出さないためだけのもの（2026-12-09） | ○ 出す | ○ 出す | ○ noindex（工事中。外すかは #229 の判断） | ○ 出す | ○ 出す |
 | sitemap | 検索に出すページは、その場所の sitemap に入る。lastmod は中身が変わったときだけ | ○ `pd/sitemap.xml` | ○ 日英 | — noindex | ○ `cs/sitemap.xml` | ○ 日英 |
 | llms.txt・llms-full.txt | 検索に出すページは入り、説明は meta と食い違わない。noindex（工事中）のページも、LLM が読めるように「工事中（下書き・検索には出さない）」の別の節に入れる（`scripts/llms-drafts.mjs`・2026-12-09）。検索に出す節の一覧には置かない | ○ | ○ | ○ 工事中の節 | ○ `cs/llms.txt`・`pd/llms.txt` の Related | ○ |
@@ -49,6 +49,7 @@
 | 調査の経緯 `cs/reader/research-history.html` | 随時更新中で検索に出す。Article の JSON-LD・twitter・article:modified_time を足し（12-03）、帯を「随時更新中（ベータ版）」の形にした |
 | 創造の駆動源は何？ `cs/reader/creative-drivers.html` | 工事中で noindex。JSON-LD は Draft。帯を「🚧 工事中です。」の形にした（12-03）。`cs/llms.txt`・`cs/llms-full.txt` の工事中の節に入れた（12-09） |
 | 波間の渦 `cs/reader/wave-vortex.html` | 工事中で noindex（12-09）。HOME の探索ログの一枚で、探索ログは検索に出さないため。帯を「🚧 工事中です。」、JSON-LD を Draft にし、`cs/sitemap.xml` と、`cs/llms.txt`・`cs/llms-full.txt` の検索に出す節から外した（llms は同じ日に工事中の節へ入れ直した）。12-03 には随時更新中で検索に出していた |
+| デザインフロー `pd/reader/design-flow.html` | 工事中で noindex（12-09 に作った。検索に出すかは pjdhiro が決める）。HOME のデザインフローの図を一枚だけ置き、図の説明とリンクの一覧を静的に並べる。題・description・Article と Breadcrumb の JSON-LD（Draft）・共有画像 `pd/assets/ogp/design-flow.png`（1200×630。図を描いたもの）。llms の工事中の節に入る。sitemap には入れていない |
 | 原典の台帳 `cs/sources.html` | noindex。入口から素のリンクがある。canonical・description は無い |
 
 ## 4. 記録
@@ -59,3 +60,4 @@
 | 2026-12-05 | HOME に共有画像（`pd/assets/ogp/home.jpg`）を置き、twitter:card を summary_large_image にした。og:site_name を pd のページ全部で「pjdhiro — Project Design」にした（判断のページで pjdhiro が選んだ）。同じ日に、検索の一覧のサイト名が「GitHub Pages documentation」と出ていたため、サイト名を「Project Design - pjdhiro」に改め、HOME の WebSite の名・ドメインの根（uminomae.github.io）の WebSite の名・og:site_name もそろえた。HOME の題を「プロジェクトデザイン — … \| pjdhiro」にし、見えない h1 の名を「プロジェクトデザイン」にした |
 | 2026-12-09 | HOME の探索ログのカードが指す読み物 8 枚を、検索に出さないことにした（AI の答えの記録で、確かめきれていないため。`docs/rules/decisions.md` の探索ログの検索の行）。5 枚はもとから工事中・noindex だった。残りの 3 枚（愛は、重力に似ていないか・なぜ 3 と 7 だけが特別なのか・波間の渦）を工事中・noindex・JSON-LD の Draft に戻し、`pd/sitemap.xml`・`pd/llms.txt`・`pd/llms-full.txt`・`cs/sitemap.xml`・`cs/llms.txt`・`cs/llms-full.txt`・HOME の JSON-LD と `#seo-content-summary` から外した |
 | 2026-12-09 | noindex は検索エンジンに出さないためだけのものとし、LLM には読ませることにした。工事中・noindex の公開ページ（pd 105 枚・cs 2 枚）を、`pd/llms.txt`・`pd/llms-full.txt`・`cs/llms.txt`・`cs/llms-full.txt` の終わりの「工事中（下書き・検索には出さない）」の節に入れた。節は `scripts/llms-drafts.mjs` が題と meta description から作り、check.sh が古さと、検索に出す節の一覧に置いたものを止める。sitemap・HOME の JSON-LD・`#seo-content-summary` には今までどおり入れない。上の行の探索ログ 8 枚も、この節で読める |
+| 2026-12-09 | HOME のデザインフローの図（JS で描く）を、検索エンジンと AI が読めるようにした。`pd/scripts/build-design-flow-static.mjs` が正本の `pd/src/content/design-flow.json` から日本語の図を静的な SVG（リンクの a・title・desc 付き）で描き、HOME・概論の小窓（#ps-flow）・図の独立ページ（`pd/reader/design-flow.html`・工事中）の印のあいだに入れる。JSON か描く JS を入れる commit では pre-commit が作り直し、食い違えば check.sh が止める。JS は英語のときと、小窓に写されて id が外れたときだけ描き直す。物差しの「JS なしで読める本文」に、JS で描く図は静的な写しを先に置く、を足した。独立ページには共有画像（図を描いたもの）を置き、Facebook などで図がカードに出るようにした |
