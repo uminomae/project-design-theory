@@ -204,18 +204,37 @@ function currentLang() {
 }
 
 export async function mountDesignFlows(root = document) {
-    const containers = [...root.querySelectorAll('[data-design-flow]')];
-    if (!containers.length) return;
-    for (const container of containers) container.addEventListener('click', onFlowClick);
+    if (!root.querySelector('[data-design-flow]')) {
+        watchLater(root);
+        return;
+    }
     const data = await loadDesignFlow();
+    /* 図の置き場は、あとから足されたもの（ほかのページの図を写した小窓など）も拾う（2026-12-09） */
     const draw = () => {
         const lang = currentLang();
-        for (const container of containers) {
+        for (const container of root.querySelectorAll('[data-design-flow]')) {
+            if (!container.dataset.designFlowClick) {
+                container.dataset.designFlowClick = '1';
+                container.addEventListener('click', onFlowClick);
+            }
             if (container.dataset.designFlowRendered !== lang) renderDesignFlow(container, data, lang);
         }
     };
     draw();
     new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    new MutationObserver((records) => {
+        if (records.some((r) => [...r.addedNodes].some((n) => n.nodeType === 1 && (n.matches('[data-design-flow]') || n.querySelector('[data-design-flow]'))))) draw();
+    }).observe(document.body, { childList: true, subtree: true });
+}
+
+/* 読み込んだときに図の置き場が無いページ（小窓でだけ図を写すページ）は、置き場が足されたときに初めて据える */
+function watchLater(root) {
+    const mo = new MutationObserver(() => {
+        if (!root.querySelector('[data-design-flow]')) return;
+        mo.disconnect();
+        mountDesignFlows(root).catch((error) => console.error(error));
+    });
+    mo.observe(document.body, { childList: true, subtree: true });
 }
 
 if (document.readyState === 'loading') {

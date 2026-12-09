@@ -289,6 +289,8 @@
       titleEl.textContent = a.getAttribute('data-peek-title') || el.getAttribute('data-peek-title') || '';
       var k = document.importNode(el, true);
       k.removeAttribute('id');
+      /* 本文に置かず小窓からだけ開く図（hidden の <figure>）は、写した小窓の中では見せる（2026-12-09・LDD からデザインのフロー） */
+      k.hidden = false;
       Array.prototype.forEach.call(k.querySelectorAll('[id]'), function (x) { x.removeAttribute('id'); });
       /* 写した先のページの中のリンク（#…）は、そのページへのリンクに直す */
       Array.prototype.forEach.call(k.querySelectorAll('a[href^="#"]'), function (x) {

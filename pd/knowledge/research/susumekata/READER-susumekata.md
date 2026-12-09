@@ -438,6 +438,10 @@ HOME のプロジェクトデザインとはに、対象として置いている
 
 <a id="ps-matome"></a><a id="ps-how"></a>教科書が詳しく扱ってきたのは情報処理だ、と pjdhiro は見ています。このサイトは、それに加えて、感情処理も扱います。この章は、このサイトのどこに、どんな知識があるかの案内です。
 
+サイトの全体は、自分からハンドラ・ジョブ・作業を通って環境へ出る、一枚の流れの図にもまとめています（「<a href="#ps-flow">デザインのフロー</a>」。押すと小窓で開きます。右下の棚の「フロー」からも、どこを読んでいても開けます）。
+
+<figure id="ps-flow" class="ps-flow" data-peek data-peek-dock="フロー" data-peek-title="デザインのフロー" hidden><div data-design-flow></div></figure>
+
 <a id="ps-pmbok-interpersonal"></a>**人と関わる力（人間関係のスキル）は、どこで読めるか**<br>人と関わる力を扱うページは、「[人間関係のスキル](interpersonal-skills.html)」に、このサイトの見方で並べてあります。PMBOK ガイド第 7 版の 2.2.4.4 人間関係のスキル（Interpersonal Skills）の項に当たる所も、そこから辿れます。
 
 <details class="ps-sub" id="進め方そのものをデザインする" open><summary>このサイトの見方：進め方そのものを、デザインする</summary>
