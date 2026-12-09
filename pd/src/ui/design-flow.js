@@ -5,7 +5,7 @@
 // リンク先（JSON の href）はサイトの根からの道で、このファイルの置き場から根を求めて解く。
 // 言語は <html lang> に従い、lang が変わったら描き直す。en の無い所は ja を使う。
 // 色は CSS 変数で上書きできる：--df-be（Being・箱と円）・--df-do（Doing・矢印）・--df-ln（リンク）。
-// 図のリンクは、押すとまずモーダルで受け、行き先のページの概要（../content/page-summaries.json）を見せてから開く。
+// 図のリンクは、押すとまずモーダルで受け、行き先のページの概要（../content/page-summaries.json）を見せてから開く。 図そのものを見せるページ（FIGURE_PAGES）は、概要の代わりに図を出す。
 // どのページも、モーダルから呼ばれたときに出すのは概要（作り方と決まりは pd/scripts/build-page-summaries.py）。
 // 修飾キー付きのクリック（新しいタブなど）は、そのままページへ行く。
 // 静的な写し：検索エンジンと AI が読めるように、置き場には日本語の図を先に入れておく（容器に data-design-flow-rendered="ja"）。
@@ -112,6 +112,35 @@ export function loadPageSummaries() {
     return summaryPromise;
 }
 
+// 小窓に概要でなく図そのものを出すページ（pjdhiro 2026-12-09）。図のスクリプトと CSS をその場で読み込み、下の「ページを開く」から本体へ行く。
+const FIGURE_PAGES = {
+    'reader/self-stage-circle.html': {
+        script: 'src/self-stage-circle.js',
+        css: 'src/styles/self-stage-circle.css',
+        html: '<div class="ssc" data-self-stage-circle></div>',
+        init: 'pdSelfStageCircleInit',
+    },
+};
+
+function loadFigureAssets(fig) {
+    const cssHref = new URL(fig.css, SITE_ROOT).href;
+    if (![...document.querySelectorAll('link[rel="stylesheet"]')].some((l) => l.href === cssHref)) {
+        const link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.href = cssHref;
+        document.head.append(link);
+    }
+    if (typeof window[fig.init] === 'function') {
+        window[fig.init]();
+        return;
+    }
+    const src = new URL(fig.script, SITE_ROOT).href;
+    if ([...document.scripts].some((s) => s.src === src)) return;
+    const script = document.createElement('script');
+    script.src = src;
+    document.head.append(script);
+}
+
 const UI = {
     ja: { open: 'ページを開く', close: '閉じる', none: '概要はまだありません。', note: '' },
     en: { open: 'Open the page', close: 'Close', none: 'No summary yet.', note: 'The summary is in Japanese.' },
@@ -119,6 +148,7 @@ const UI = {
 
 const MODAL_CSS = `
 .df-modal{position:fixed;inset:0;margin:auto;height:fit-content;max-height:86vh;overflow:auto;max-width:min(36rem,92vw);border:1px solid #cbd5e1;border-radius:12px;padding:1.4rem 1.5rem 1.2rem;color:#0f172a;background:#fff;font:inherit;line-height:1.8}
+.df-modal--figure{max-width:min(60rem,96vw)}
 .df-modal::backdrop{background:rgba(15,23,42,.45)}
 .df-modal__title{font-size:1.15rem;font-weight:700;margin:0 2.2rem .6rem 0;line-height:1.5}
 .df-modal__block{margin:0 0 .7rem;font-size:.95rem}
@@ -172,7 +202,14 @@ async function openSummary(link) {
         note.textContent = ui.note;
         body.append(note);
     }
-    const blocks = page?.overview?.length ? page.overview : [{ text: ui.none }];
+    const figure = FIGURE_PAGES[key];
+    dialog.classList.toggle('df-modal--figure', Boolean(figure));
+    const blocks = figure ? [] : page?.overview?.length ? page.overview : [{ text: ui.none }];
+    if (figure) {
+        const holder = document.createElement('div');
+        holder.innerHTML = figure.html;
+        body.append(holder);
+    }
     for (const block of blocks) {
         const p = document.createElement('p');
         p.className = 'df-modal__block';
@@ -192,6 +229,7 @@ async function openSummary(link) {
     close.setAttribute('aria-label', ui.close);
     dialog.addEventListener('close', () => link.focus(), { once: true });
     dialog.showModal();
+    if (figure) loadFigureAssets(figure);
     go.focus();
 }
 

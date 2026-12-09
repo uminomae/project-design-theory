@@ -8,7 +8,7 @@
 // 検索エンジンと AI が読めない。そこで、同じ関数（renderDesignFlow）で日本語の図を描き、置き場の中の印
 // <!--design-flow:static-->…<!--/design-flow:static--> のあいだに先に入れておく。JS は、言語が変わったときと、
 // 小窓に写されて id が外れたときだけ描き直す（容器の data-design-flow-rendered="ja" で見分ける）。
-// 独立ページ（reader/design-flow.html）の図の説明（desc）とリンクの一覧も、印 design-flow:desc・design-flow:links で同じく作る。
+// 独立ページ（reader/design-flow.html）のリンクの一覧も、印 design-flow:links で同じく作る。desc の印も使えるが、独立ページの「図の読み方」は正本の md に「です・ます」で書く（2026-12-09）。
 // リンク先は、置き場のページからの相対の道にする（HOME は reader/…、読み物は ../reader/…）。
 // 読み物の md を直したら、続けて python3 pd/scripts/build-reader-lp.py で HTML を作り直す（この --check は両方を見る）。
 import { readFileSync, writeFileSync } from 'node:fs';

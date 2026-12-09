@@ -66,6 +66,8 @@ def overview_blocks(src: str) -> list[dict]:
             inner = inner[: lm.start()] + inner[lm.end():]
         if not label and len(re.findall(r"<a\b", inner)) >= 2:
             continue  # リンクの一覧の段は取らない
+        if not label and re.fullmatch(r"\s*<a\b[^>]*>.*?</a>\s*", inner, re.S):
+            continue  # リンク一つだけの段（高校生向けの解説への案内など）は取らない
         text = text_of(inner)
         if not text:
             continue

@@ -93,6 +93,15 @@ unverified_in_reader() {
 }
 run "pd：読み物に本文を確かめていない出典が無い" unverified_in_reader
 
+# 円の上の点 i を、Falling の来る所・Falling の極として書いていないか。Falling の線は「円の上から」来る線として言う。
+# 点の意味は軸の定め方で変わる（stance-unit-circle.md の円の上の点の行）。2026-12-03 に −1、2026-12-09 に i を外した。
+i_as_falling() {
+  local hits
+  hits=$(git grep -n -I -P '(?<![A-Za-z0-9−\-])i(?![A-Za-z0-9])[^。\n]{0,20}Falling|Falling[^。\n]{0,30}(?<![A-Za-z0-9−\-])i(?![A-Za-z0-9])(?! *[A-Za-z])' -- 'pd/*.md' 'pd/*.html' 'pd/*.js' 'pd/*.json' 'docs/rules/*.md' ':!docs/rules/corrections-repeats.md' ':!pd/src/content/page-summaries.json')
+  [ -z "$hits" ] || { echo "$hits" | cut -c1-200; echo "   i を Falling の来る所として書かない。「円の上から」と言う（stance-unit-circle.md）"; return 1; }
+}
+run "pd：円の上の i を Falling に当てていない" i_as_falling
+
 # 公開するページ・データ・読み物の正本に、文字化け（U+FFFD）が無いか。scripts/ の中の検査の文字は除く。
 # 今までの project-design の ci.yml の文字化けの検査の考え方を継いだ（docs/TESTING.md）。
 mojibake() {
