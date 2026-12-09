@@ -908,6 +908,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 恐れから、発達段階と性格をつないでみる（工事中・探索中のノート）。仮定と仮説を番号つきで先に置き、その上で暫定の見取りを組む（2026-12-09）。
+        # HOME・棚・サイトマップに載せず、ほかのページからもまだ指さない
+        ROOT / "knowledge/research/fear-stages-personality/READER-fear-stages-personality.md",
+        ROOT / "scripts/reader-fear-stages-personality-template.html",
+        ROOT / "reader/fear-stages-personality.html",
+        "flow",
+    ),
+    (
         # 人間関係のスキル（工事中・道案内）。人と関わる力を、このサイトのどのページで読むかのハブ。概念ページではない。
         # PMBOK ガイド第 7 版の 2.2.4.4 は入口の一つ（2026-12-08）。HOME・棚・サイトマップには載せない
         ROOT / "knowledge/research/interpersonal-skills/READER-interpersonal-skills.md",
