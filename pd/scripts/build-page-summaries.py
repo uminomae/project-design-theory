@@ -4,6 +4,7 @@
 決まり（2026-12-09）：どのページも、ほかのページのモーダルから呼ばれたときに出すのは、そのページの「概要」。
 - 概要は、読み物の `<p class="reader-summary__title" id="overview">概要</p>` から、次の畳み（details）か章（h2）の手前まで。
   その中の段（問い・今の答え・短い段落）を、札（問い など）と本文の字に分けて取る。リンクの一覧の段（ほかの並びは〜）は取らない。
+  部の見出し（reader-part）で止め、表と図は取らない（平らな字に崩れて、今の答えを押し出すため）。
 - 概要の無いページ（兄弟の探究の頭など）は、meta description を一段だけ出す。
 - 字だけを取り、HTML は持ち込まない。長すぎる段は切って「…」を付ける。
 使うところ：pd/src/ui/design-flow.js の図のリンク（モーダル）。ほかのページのモーダルも、この JSON を引けばよい。
@@ -54,8 +55,10 @@ def overview_blocks(src: str) -> list[dict]:
     if not m:
         return []
     rest = src[m.end():]
-    stop = re.search(r"<details\b|<h2\b|<hr\b|<section\b|</section>", rest)
+    # 部の見出し（reader-part）も概要の終わり。表と図は平らな字に崩れるので取らない（2026-12-09）
+    stop = re.search(r'<details\b|<h2\b|<hr\b|<section\b|</section>|<div class="reader-part', rest)
     body = rest[: stop.start()] if stop else rest[:6000]
+    body = re.sub(r"<(table|figure)\b.*?</\1>", "", body, flags=re.S)
     blocks: list[dict] = []
     for bm in re.finditer(r"<(p|div)\b([^>]*)>(.*?)</\1>", body, re.S):
         inner = bm.group(3)
@@ -92,6 +95,8 @@ def main() -> None:
     for path in sorted((PD / "reader").glob("*.html")):
         if path.name.endswith("-en.html"):
             continue
+        if 'http-equiv="refresh"' in path.read_text(encoding="utf-8")[:4000]:
+            continue  # 転送だけのページは概要を持たない
         pages[f"reader/{path.name}"] = entry(path)
     for key, path in SIBLINGS.items():
         if path.exists():
