@@ -97,10 +97,8 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | 瞑想は bzero()↗ | Meditation is bzero()↗ | reader/shikan.html#sk-pjdhiro | 340 | 228 |  | 10 |  |  |  |  |  | たとえ | 瞑想は C 言語の bzero() 関数、memset(0) のようなものです。変化があるかないかを識別しやすくする。雑念のようなものが立てる 1 をポーリングするような。止観はそんな感じです。 |
 | 観る私と観られる私が同じになる↗ | The watching I and the watched I become one↗ | reader/metacognition.html#mc-self-object | 340 | 242 |  | 10 |  |  |  |  |  | 見方 | メタ認知とは、自分を分けていく作業でもあるはずです。止観して、自分の中を対象として指さすように観ていくと、最後に観察する私が残る。それすらも観ようとするところから、観る私と観られる私が同じになる。分けられなくなる。 |
 | 生存とは別の、信頼の信号↗ | A trust signal, apart from survival↗ | reader/love-driven-dev.html#人は生存と信頼の信号で世界を切り取る | 340 | 256 |  | 10 |  |  |  |  |  | 見方 | 多分、人間には信頼の信号を処理するような系があって重視されてる。物質的な生存とは別の。自殺もできるくらい。 |
-| 情報処理 | Information processing |  | 208 | 252 |  | 10 |  |  | end | 0.85 |  |  |  |
-| おそれから逆算する↗ | Working back from fear↗ | reader/fear-stages-personality.html | 208 | 265 |  | 10 |  |  | end |  |  |  |  |
-| 私を関数に、環境を引数に↗ | Me as the function, the environment as the argument↗ | reader/love-trajectory.html#lt-before | 208 | 278 |  | 10 |  |  | end |  |  | たとえ | 私自身を関数とし、環境や対象を引数として取り込むことで、内外の値を相互作用的に更新していくイメージです。 |
-| 高い段階で生まれた言葉 ＞ 誤解の蔓延↗ | Words born at a high stage → spreading misreadings↗ | reader/production-apparatus.html#情報の生産で起きること | 208 | 291 |  | 9 |  |  | end |  |  | 見方 | 高い段階で生まれた言葉 ＞ 知りたい欲求と、唯一の正解として消化したい欲求を満たす解説サービス ＞ 顧客満足 ＞ 誤解の蔓延 ＞ 世界の進化にとって必要な停滞、ということではないかな。 |
+| 情報処理 | Information processing |  | 208 | 278 |  | 10 |  |  | end | 0.85 |  |  |  |
+| おそれから逆算する↗ | Working back from fear↗ | reader/fear-stages-personality.html | 208 | 291 |  | 10 |  |  | end |  |  |  |  |
 | 群盲象を評す：どこをどうスライスしたか↗ | Blind men and an elephant: where each one sliced↗ | reader/mintzberg-schools.html#overview | 208 | 304 |  | 9 |  |  | end |  |  | 見方 | 群盲象を評す それはどこをどうスライスしてるかなんですよね。 |
 | 分離したものを、非二元に包摂する↗ | Embrace what was split, non-dually↗ | reader/love-driven-dev.html#ldd-scenes | 208 | 317 |  | 10 |  |  | end |  |  | 見方 | ある概念を道具として利用するだけなら、理解のために“分解して明確にする”ことだけで足りるかもしれない。しかし、その概念が解決の道具としてふさわしいかは、分離したものを包摂するように抽象的、包摂的、非二元的に扱える方が多軸の視点で立体的に捉えることができる。 |
 | 感情処理 | Emotional processing |  | 334 | 278 |  | 10 |  |  |  | 0.85 |  |  |  |
