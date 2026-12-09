@@ -110,13 +110,13 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | 不安とは↗ | Anxiety↗ | reader/anxiety.html | 334 | 291 |  | 10 |  |  |  |  |  |
 | 心理的防衛機制とは↗ | Defense mechanisms↗ | reader/defense-mechanisms.html | 334 | 304 |  | 10 |  |  |  |  |  |
 | 心の動きを見るページ↗ | `Movements of the mind↗` | reader/shelf-mind.html | 334 | 317 |  | 10 |  |  |  |  |  |
+| 心理的安全性とは↗ | Psychological safety↗ | reader/psychological-safety.html | 334 | 330 |  | 10 |  |  |  |  |  |
 
 ### ハンドラと、入力・出力
 
 | 日本語 | 英語 | 行き先 | x | y | xEn | 字 | 英字 | 太さ | 寄せ | 淡さ | 役 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | ハンドラ・ジョブ・作業 | Handler / job / work |  | 650 | 549 |  | 12 | 11 | 700 | middle |  |  |
-| プロジェクトとは↗ | Project↗ | reader/project.html | 644 | 565 |  | 10 |  |  | end |  |  |
 | 構想する | Envision |  | 650 | 398 |  | 12 | 11 | 700 | middle |  |  |
 | 設計する | Design |  | 650 | 452 |  | 12 | 11 | 700 | middle |  |  |
 | 実行する | Execute |  | 650 | 506 |  | 12 | 11 | 700 | middle |  |  |
@@ -131,7 +131,6 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | アウトカム | Outcomes |  | 750 | 478 |  | 10 |  |  | middle |  |  |
 | 環境適応（経営学・PMBOK など） | Adaptation (management, PMBOK) |  | 650 | 580 |  | 9 |  |  | middle |  |  |
 | 経営学と金融を見るページ↗ | `Management science and finance↗` | reader/shelf-org.html | 650 | 595 |  | 10 |  |  | middle |  |  |
-| 心理的安全性とは↗ | Psychological safety↗ | reader/psychological-safety.html | 650 | 610 |  | 10 |  |  | middle |  |  |
 
 ### 環境
 
