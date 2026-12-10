@@ -113,7 +113,7 @@
 
 #### H5　不健全なレベルの現れは、パーソナリティ障害の類型と似る
 
-- **出どころ**：pjdhiro の見方（「[性格とは](personality.html#pjdhiro-が注目する使い方)」のカード）。似ていると見る論は、精神科医のナランホのころからあります。
+- **出どころ**：pjdhiro の見方（「[エニアグラムとは](enneagram.html#pjdhiro-が注目する使い方)」のカード）。似ていると見る論は、精神科医のナランホのころからあります。
 - **外れたと見るとき**：不健全なレベルの現れと障害の類型の似かたを測り、型ごとのまとまりが出ないと分かったときです。今ある研究は、一つの型がいくつもの障害と相関する、という結果で、一対一の形は出ていません。
 
 #### H6　前のところへ戻るときの戻り方の違いに、恐れの種類が効く
@@ -175,7 +175,7 @@
 
 - **発達の段階 × 防衛**：「[発達段階と心理的防衛機制](stages-defense.html)」。心を海にたとえた像と、一歩目はパーソナリティ障害の分類で入るという見方（A2・A4）。守りたい穴の種類は、このページの第二部の結びで、四つの見方の恐れから数え直しています（A6）。どの段階にも同じ穴があるか、という問い（H2）も、このページで確かめます。
 - **性格の型 × 守りの重さ**：「[恐れの種類とは](protected-holes.html)」。恐れの種類の定義、発達段階とリソの発達のレベルの違い、型とレベルを掛けた見取り（A3・H7）。
-- **性格の型 × パーソナリティ障害**：「[性格とは](personality.html#エニアグラムは心の守り方の型として書かれてきた)」の第二部と第三部。型ごとの根の恐れ、型と障害が似ているかを調べた研究、リソの発達のレベル（H4・H5）。
+- **性格の型 × パーソナリティ障害**：「エニアグラムとは」の全体。型ごとの根の恐れ、型と障害が似ているかを調べた研究、リソの発達のレベル（H4・H5）。
 
 ## 発達の段階では、恐れはどう見えるか
 
@@ -203,9 +203,9 @@
 
 段階が脅威の見え方を変えるなら、型は何を決めているのでしょうか。二つめの見方は、性格の型、なかでもリソとハドソンのエニアグラムです。
 
-- **何を恐れるか**：アレクサンダーとシュニプケは、精神科の研修医に向けた解説で、九つの型のそれぞれに、根の恐れがある、と紹介しています。たとえば、型 3 は「値打ちがないこと、取るに足りないこと」、型 6 は「安心と支えがないこと」、型 8 は「人に傷つけられること、支配されること」です。九つの型の表は、「[性格とは](personality.html#エニアグラムは心の守り方の型として書かれてきた)」の章「エニアグラムは、心の守り方の型として書かれてきた」にあります。このページは、型を人の種類としてでなく、どの穴をいちばん強く守るかの違いとして読みます（A4）。
+- **何を恐れるか**：アレクサンダーとシュニプケは、精神科の研修医に向けた解説で、九つの型のそれぞれに、根の恐れがある、と紹介しています。たとえば、型 3 は「値打ちがないこと、取るに足りないこと」、型 6 は「安心と支えがないこと」、型 8 は「人に傷つけられること、支配されること」です。九つの型の表は、「エニアグラムとは」の章「エニアグラムは、心の守り方の型として書かれてきた」にあります。このページは、型を人の種類としてでなく、どの穴をいちばん強く守るかの違いとして読みます（A4）。
 - **どう守るか**：pjdhiro は、性格を、心理防衛の強弱と傾向とも言えるもの、と見ています（H1。言葉は「[性格とは](personality.html#pe-defense-view)」の冒頭のカード）。この見方に立つと、型は、同じような場面でくり返される守り方の癖が、性格として見えたもの、と読めます。防衛の型を人格の一部と見る研究は、「[心理的防衛機制とは](defense-mechanisms.html#性格は防衛の傾向とも言える)」の章「性格は、防衛の傾向とも言える」にあります。
-- **守りが重いと、何が見えるか**：リソとハドソンが開いたエニアグラム研究所の解説は、一つの型の中の健全さを、九つのレベルで書いています。レベルを下がるほど、人は防衛的で、反応的で、自動的になる、という書き方です。思うやり方で満たされずに不安が増すと、一つ下のレベルへ下がることがある、という例も挙げています。レベルの見方の全体は、「[性格とは](personality.html#pjdhiro-が注目する使い方)」の章「pjdhiro が注目する使い方」にあります。このページは、守りが重くなるほど、その型の根の恐れが、振る舞いの前に出てくるのかもしれない、と仮に置いています（H4）。
+- **守りが重いと、何が見えるか**：リソとハドソンが開いたエニアグラム研究所の解説は、一つの型の中の健全さを、九つのレベルで書いています。レベルを下がるほど、人は防衛的で、反応的で、自動的になる、という書き方です。思うやり方で満たされずに不安が増すと、一つ下のレベルへ下がることがある、という例も挙げています。レベルの見方の全体は、「エニアグラムとは」の章「型の中の、健全さの九つのレベル」にあります。このページは、守りが重くなるほど、その型の根の恐れが、振る舞いの前に出てくるのかもしれない、と仮に置いています（H4）。
 
 型の見方では、三つめの問いの答え（どこまで重いか）が、レベルとして型の中に書き込まれています。そのうえで、重さは変わったり揺れたりしやすく、特性の型は比べて安定している、と書く研究もあります（バッハとファースト。「[心理的防衛機制とは](defense-mechanisms.html#型は変わりにくく重さは変わりうる)」の章「型は変わりにくく、重さは変わりうる」）。海の像で言えば、どの穴を守るか（型）は残り、岩の積み方（重さ）が日々動く、と読めます（A5）。そう読むと、H1 は、性格の全部でなく、性格の目立ち方の言い方なのかもしれません。
 
@@ -229,7 +229,7 @@
 - **どう守るか**：同じ各章は、型ごとに、よくある防衛も書いています。たとえば、依存性の章は回避・取り入れ・退行を、境界性の章は分裂・投影・行動化を挙げています。
 - **守りが重いと、何が見えるか**：同じ各章は、相手に向く困りごとと、自分に向く困りごとも書いています。依存性と境界性の章なら、人に頼り切る、人を全部良いか全部悪いかで見る、自分を傷つける、といった振る舞いです。重さの側から見ると、カーンバーグたちのモデルは、重くなるほど、自分と他人との働きが崩れ、強い葛藤のときに現実検討が揺らぐ、と書いています（「[心理的防衛機制とは](defense-mechanisms.html#重さの水準とその上に並ぶ型)」の章「重さの水準と、その上に並ぶ型」）。pjdhiro は、海面にいくつもの渦があり、いちばん目立つ渦に障害の名で呼びたいものが現れる、と見ています（A4。言葉は「[発達段階と心理的防衛機制](stages-defense.html#一歩目はパーソナリティ障害の分類で入る)」のカード）。
 
-pjdhiro は、リソのエニアグラムの不健全な状態が、パーソナリティ障害の類型と似ている、とも見ています（H5。言葉は「[性格とは](personality.html#pjdhiro-が注目する使い方)」のカード）。ただ、型と障害の対応を確かめた研究はほとんど無く、数で調べた研究では、一つの型がいくつもの障害と相関しました（「[性格とは](personality.html#似ていると見る研究)」の章「似ていると見る研究」と「検討する研究」）。そこで、このページは、H5 の「似る」を、型と名が一対一に重なることとしては読みません。守りが重いとき、その人の海でいちばん目立つ渦が、名で呼ばれる渦に似てくる、という意味として読みます。この読みは Claude の組み立てです。型ごとに、どのレベルでどの障害に似るかは、リソとハドソンの本でしか確かめられず、このページには載せていません。
+pjdhiro は、リソのエニアグラムの不健全な状態が、パーソナリティ障害の類型と似ている、とも見ています（H5。言葉は「エニアグラムとは」の章「pjdhiro が注目する使い方」のカード）。ただ、型と障害の対応を確かめた研究はほとんど無く、数で調べた研究では、一つの型がいくつもの障害と相関しました（「エニアグラムとは」の「似ていると見る研究」と「検討する研究」）。そこで、このページは、H5 の「似る」を、型と名が一対一に重なることとしては読みません。守りが重いとき、その人の海でいちばん目立つ渦が、名で呼ばれる渦に似てくる、という意味として読みます。この読みは Claude の組み立てです。型ごとに、どのレベルでどの障害に似るかは、リソとハドソンの本でしか確かめられず、このページには載せていません。
 
 <p class="reader-lead"><span class="reader-lead__label">この章の答え</span>パーソナリティ障害の名では、恐れは、十の型がそれぞれ何から守るかとして見えます。その言葉は、第二部の結びで数え直した恐れの種類のいくつかに分かれて入り（A6）、名は、守りが重いときにいちばん目立つ渦の呼び名として読めます。</p>
 
@@ -314,7 +314,7 @@ pjdhiro は、状態は発達の段階によらず前後し、その戻り方の
 
 </div>
 
-出どころの括弧の中は、原典の記述を縮めた言い方です。段階は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」の主な不安・おそれ・抑うつの行、型は「[性格とは](personality.html#エニアグラムは心の守り方の型として書かれてきた)」の根の恐れの表、障害の名は StatPearls の各章（出典は章「パーソナリティ障害の名では、恐れはどう見えるか」の畳み）、防衛は「[心理的防衛機制とは](defense-mechanisms.html#防衛は心のどんな弱点を守っているのか)」の章「防衛は、心のどんな弱点を守っているのか」と「[防衛の種類と水準](defense-mechanisms.html#防衛の種類と水準)」の表から取りました。同じ言葉でも、章の文脈で失うものが違うと読んだものは、別の種類に置いています。たとえば「拒絶」は、依存性の章では見捨てられるほうに、回避性の章では値打ちのほうに入れました。
+出どころの括弧の中は、原典の記述を縮めた言い方です。段階は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」の主な不安・おそれ・抑うつの行、型は「エニアグラムとは」の根の恐れの表、障害の名は StatPearls の各章（出典は章「パーソナリティ障害の名では、恐れはどう見えるか」の畳み）、防衛は「[心理的防衛機制とは](defense-mechanisms.html#防衛は心のどんな弱点を守っているのか)」の章「防衛は、心のどんな弱点を守っているのか」と「[防衛の種類と水準](defense-mechanisms.html#防衛の種類と水準)」の表から取りました。同じ言葉でも、章の文脈で失うものが違うと読んだものは、別の種類に置いています。たとえば「拒絶」は、依存性の章では見捨てられるほうに、回避性の章では値打ちのほうに入れました。
 
 種類として立てなかったものもあります。衝動の段階の、まだ分かれない脅かされている感じと、防衛の水準のうち、受け入れがたい現実を認めない水準と、耐えられない外のストレスから守る水準は、どの恐れにもかかる受け取り方で、何を恐れるかを言っていません。反社会性の章には、何から守るかの文がありません。ユニティブの段階は、原典に主な不安の記述がありません。
 
@@ -350,7 +350,7 @@ pjdhiro は、状態は発達の段階によらず前後し、その戻り方の
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（著者が公開した刊行前の稿。本文で確認。主な不安・おそれ・抑うつの記述 衝動 p.23・自己保護 p.27・順応 p.34・専門家 p.40・達成者 p.50・多元 pp.53, 58–59・戦略家 pp.71–72・構成への気づき p.85。訳は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」と同じ）／[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301)（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。根の恐れ Table 1 p.3。訳は「[性格とは](personality.html#エニアグラムは心の守り方の型として書かれてきた)」と同じ）／StatPearls（StatPearls Publishing・NCBI Bookshelf）の各障害の章（[妄想性](https://www.ncbi.nlm.nih.gov/books/NBK606107/)・[スキゾイド](https://www.ncbi.nlm.nih.gov/books/NBK559234/)・[統合失調型](https://www.ncbi.nlm.nih.gov/books/NBK603720/)・[反社会性](https://www.ncbi.nlm.nih.gov/books/NBK546673/)・[境界性](https://www.ncbi.nlm.nih.gov/books/NBK430883/)・[演技性](https://www.ncbi.nlm.nih.gov/books/NBK542325/)・[自己愛性](https://www.ncbi.nlm.nih.gov/books/NBK556001/)・[回避性](https://www.ncbi.nlm.nih.gov/books/NBK559325/)・[依存性](https://www.ncbi.nlm.nih.gov/books/NBK606086/)・[強迫性](https://www.ncbi.nlm.nih.gov/books/NBK597372/)。本文で確認。訳は「発達段階と心理的防衛機制」の「詳しく — 穴の束ね方」と同じ）／[Di Giuseppe & Perry (2021)](https://doi.org/10.3389/fpsyg.2021.718440) *Frontiers in Psychology* 12:718440（本文で確認。七つの水準の機能 p.4 の Table 1。恥と罪悪感の研究は「[心理的防衛機制とは](defense-mechanisms.html#防衛は心のどんな弱点を守っているのか)」の同じ章の出典）
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（著者が公開した刊行前の稿。本文で確認。主な不安・おそれ・抑うつの記述 衝動 p.23・自己保護 p.27・順応 p.34・専門家 p.40・達成者 p.50・多元 pp.53, 58–59・戦略家 pp.71–72・構成への気づき p.85。訳は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」と同じ）／[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301)（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。根の恐れ Table 1 p.3。訳は「エニアグラムとは」と同じ）／StatPearls（StatPearls Publishing・NCBI Bookshelf）の各障害の章（[妄想性](https://www.ncbi.nlm.nih.gov/books/NBK606107/)・[スキゾイド](https://www.ncbi.nlm.nih.gov/books/NBK559234/)・[統合失調型](https://www.ncbi.nlm.nih.gov/books/NBK603720/)・[反社会性](https://www.ncbi.nlm.nih.gov/books/NBK546673/)・[境界性](https://www.ncbi.nlm.nih.gov/books/NBK430883/)・[演技性](https://www.ncbi.nlm.nih.gov/books/NBK542325/)・[自己愛性](https://www.ncbi.nlm.nih.gov/books/NBK556001/)・[回避性](https://www.ncbi.nlm.nih.gov/books/NBK559325/)・[依存性](https://www.ncbi.nlm.nih.gov/books/NBK606086/)・[強迫性](https://www.ncbi.nlm.nih.gov/books/NBK597372/)。本文で確認。訳は「発達段階と心理的防衛機制」の「詳しく — 穴の束ね方」と同じ）／[Di Giuseppe & Perry (2021)](https://doi.org/10.3389/fpsyg.2021.718440) *Frontiers in Psychology* 12:718440（本文で確認。七つの水準の機能 p.4 の Table 1。恥と罪悪感の研究は「[心理的防衛機制とは](defense-mechanisms.html#防衛は心のどんな弱点を守っているのか)」の同じ章の出典）
 
 </details>
 
@@ -427,7 +427,7 @@ pjdhiro がリソのエニアグラムで見てきたのは、どのくらい不
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（著者が公開した刊行前の稿。本文で確認。主な不安・おそれ・抑うつの記述 衝動 p.23・自己保護 p.27・順応 p.34・専門家 p.40・達成者 p.50・多元 pp.53, 58–59・戦略家 pp.71–72・構成への気づき p.85。訳は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」と同じ）／[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301)（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。根の恐れ Table 1 p.3。訳は「[性格とは](personality.html#エニアグラムは心の守り方の型として書かれてきた)」と同じ）／StatPearls（StatPearls Publishing・NCBI Bookshelf）の各障害の章（[妄想性](https://www.ncbi.nlm.nih.gov/books/NBK606107/)・[スキゾイド](https://www.ncbi.nlm.nih.gov/books/NBK559234/)・[統合失調型](https://www.ncbi.nlm.nih.gov/books/NBK603720/)・[反社会性](https://www.ncbi.nlm.nih.gov/books/NBK546673/)・[境界性](https://www.ncbi.nlm.nih.gov/books/NBK430883/)・[演技性](https://www.ncbi.nlm.nih.gov/books/NBK542325/)・[自己愛性](https://www.ncbi.nlm.nih.gov/books/NBK556001/)・[回避性](https://www.ncbi.nlm.nih.gov/books/NBK559325/)・[依存性](https://www.ncbi.nlm.nih.gov/books/NBK606086/)・[強迫性](https://www.ncbi.nlm.nih.gov/books/NBK597372/)。本文で確認。訳は「発達段階と心理的防衛機制」の「詳しく — 穴の束ね方」と同じ）／[Di Giuseppe & Perry (2021)](https://doi.org/10.3389/fpsyg.2021.718440) *Frontiers in Psychology* 12:718440（本文で確認。七つの水準の機能 p.4 の Table 1。恥と罪悪感の研究は「[心理的防衛機制とは](defense-mechanisms.html#防衛は心のどんな弱点を守っているのか)」の同じ章の出典）
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（著者が公開した刊行前の稿。本文で確認。主な不安・おそれ・抑うつの記述 衝動 p.23・自己保護 p.27・順応 p.34・専門家 p.40・達成者 p.50・多元 pp.53, 58–59・戦略家 pp.71–72・構成への気づき p.85。訳は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」と同じ）／[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301)（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。根の恐れ Table 1 p.3。訳は「エニアグラムとは」と同じ）／StatPearls（StatPearls Publishing・NCBI Bookshelf）の各障害の章（[妄想性](https://www.ncbi.nlm.nih.gov/books/NBK606107/)・[スキゾイド](https://www.ncbi.nlm.nih.gov/books/NBK559234/)・[統合失調型](https://www.ncbi.nlm.nih.gov/books/NBK603720/)・[反社会性](https://www.ncbi.nlm.nih.gov/books/NBK546673/)・[境界性](https://www.ncbi.nlm.nih.gov/books/NBK430883/)・[演技性](https://www.ncbi.nlm.nih.gov/books/NBK542325/)・[自己愛性](https://www.ncbi.nlm.nih.gov/books/NBK556001/)・[回避性](https://www.ncbi.nlm.nih.gov/books/NBK559325/)・[依存性](https://www.ncbi.nlm.nih.gov/books/NBK606086/)・[強迫性](https://www.ncbi.nlm.nih.gov/books/NBK597372/)。本文で確認。訳は「発達段階と心理的防衛機制」の「詳しく — 穴の束ね方」と同じ）／[Di Giuseppe & Perry (2021)](https://doi.org/10.3389/fpsyg.2021.718440) *Frontiers in Psychology* 12:718440（本文で確認。七つの水準の機能 p.4 の Table 1。恥と罪悪感の研究は「[心理的防衛機制とは](defense-mechanisms.html#防衛は心のどんな弱点を守っているのか)」の同じ章の出典）
 
 </details>
 

@@ -2,6 +2,7 @@
 
 - 読み物の正本：`READER-personality.md`（生成：`python3 pd/scripts/build-reader-lp.py` → `pd/reader/personality.html`）
 - 始まり：違和感帳 i20261113111756o5a（2026-11-13）「性格とは　というコンテンツを入れたい。独立したページがいい。既存の心理学で言われてることをまず示し、私が注目する使い方を出したい」
+- 分けたもの：第二部・第三部（エニアグラムの型・研究・パーソナリティ障害との似かた・健全さのレベル・pjdhiro が注目する使い方）は、2026-12-10 に概念ページ「エニアグラムとは」（`../enneagram/READER-enneagram.md`）へ移した。性格とはには要約の一文とリンクのカードだけを残した。下の表の「第二部」「第三部」は、移す前の章の名
 - 文献の調べ：`SURVEY-enneagram-literature-20261209.md`（Alexander & Schnipke 2020 の参考文献と、エニアグラム×パーソナリティ障害・Big Five の文献。2026-12-09）
 
 ## 発言集
