@@ -485,6 +485,7 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-load） | 耐性を、いくつもの事柄が重なったものと見る（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | 悪と弱は、守りたい穴です。（三つの軸をひと続きに読む解釈） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | プログラムコードで言うなら、悪さをするバグや脆弱性に対して（三つの軸のたとえ） | 発言 2026-12-10 | 2026-12-10 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | 穴と恐れと防衛が、心のプログラムコードのように整理されていると（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/home-flow-map/NAIVE-FLOW.md`（素朴体験の図の心の列の頭。張る先は `pd/reader/emotional-processing.html#ep-site`） | 感情は食事と排泄のよう（カードを縮めた図の文字） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/home-flow-map/NAIVE-FLOW.md`（素朴体験の図の入力の段の左。張る先は `pd/reader/love-driven-dev.html#ldd-expect`） | 期待は裏切られてからキックオフ（カードを縮めた図の文字） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-response） | 分析のあとの関わりに、感情処理の流れでの自分の側の作業と、記号の情報処理としての受け止め方の確かめ・誤解を解く言葉、進め方や受け容れやすい概念の解釈の選び方がある（本文の帰属。カードにしない） | 付箋 i202612100222109ob | 2026-12-10 |
