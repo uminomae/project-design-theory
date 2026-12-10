@@ -12,6 +12,8 @@
 
 <p class="reader-summary__title">概要</p>
 
+<!--FIGURE:psyche-asis-flow-->
+
 <p class="reader-lead"><span class="reader-lead__label">問い</span>人の心の、いまの状態を、pjdhiro はどう見ているのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>

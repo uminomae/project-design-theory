@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+<title id="t">心理環境の現状分析の流れ</title>
+<desc id="d">四つの見方を左から重ねる。止観で前提をそろえ、エニアグラムの型とレベルに照らし、穴・圧・耐性から推測し、力動の三つの軸で分ける。ここまでが現状分析で、対処は関連リンクのページへ出る。</desc>
+<rect width="1200" height="630" fill="#ffffff"/>
+<style>text{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif}</style>
+<text x="45" y="72" font-size="40" font-weight="700" fill="#0f172a">心理環境の現状分析</text>
+<text x="45" y="112" font-size="22" fill="#475569">pjdhiro の実践の一事例 — 四つの見方を重ねる</text>
+<rect x="45" y="160" width="240" height="280" rx="14" fill="#2e3a6e" fill-opacity="0.06" stroke="#2e3a6e" stroke-width="2"/>
+<circle cx="85" cy="204" r="22" fill="#2e3a6e"/>
+<text x="85" y="213" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="119" y="214" font-size="30" font-weight="700" fill="#2e3a6e">そろえる</text>
+<line x1="65" y1="248" x2="265" y2="248" stroke="#2e3a6e" stroke-opacity="0.3" stroke-width="1.5"/>
+<text x="165.0" y="296" font-size="24" font-weight="600" fill="#0f172a" text-anchor="middle">止観</text>
+<text x="165.0" y="350" font-size="19" fill="#334155" text-anchor="middle">見る側の心を</text>
+<text x="165.0" y="380" font-size="19" fill="#334155" text-anchor="middle">0 にそろえる</text>
+<path d="M291 300.0 H321" stroke="#2e3a6e" stroke-width="3"/><path d="M329 300.0 l-12 -8 v16 z" fill="#2e3a6e"/>
+<rect x="335" y="160" width="240" height="280" rx="14" fill="#2e3a6e" fill-opacity="0.11" stroke="#2e3a6e" stroke-width="2"/>
+<circle cx="375" cy="204" r="22" fill="#2e3a6e"/>
+<text x="375" y="213" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="409" y="214" font-size="30" font-weight="700" fill="#2e3a6e">照らす</text>
+<line x1="355" y1="248" x2="555" y2="248" stroke="#2e3a6e" stroke-opacity="0.3" stroke-width="1.5"/>
+<text x="455.0" y="296" font-size="24" font-weight="600" fill="#0f172a" text-anchor="middle">エニアグラム</text>
+<text x="455.0" y="350" font-size="19" fill="#334155" text-anchor="middle">九つの型 × 九つの</text>
+<text x="455.0" y="380" font-size="19" fill="#334155" text-anchor="middle">レベル＝81 の状況</text>
+<path d="M581 300.0 H611" stroke="#2e3a6e" stroke-width="3"/><path d="M619 300.0 l-12 -8 v16 z" fill="#2e3a6e"/>
+<rect x="625" y="160" width="240" height="280" rx="14" fill="#2e3a6e" fill-opacity="0.16" stroke="#2e3a6e" stroke-width="2"/>
+<circle cx="665" cy="204" r="22" fill="#2e3a6e"/>
+<text x="665" y="213" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="699" y="214" font-size="30" font-weight="700" fill="#2e3a6e">推測する</text>
+<line x1="645" y1="248" x2="845" y2="248" stroke="#2e3a6e" stroke-opacity="0.3" stroke-width="1.5"/>
+<text x="745.0" y="296" font-size="24" font-weight="600" fill="#0f172a" text-anchor="middle">穴・圧・耐性</text>
+<text x="745.0" y="350" font-size="19" fill="#334155" text-anchor="middle">心の処理の</text>
+<text x="745.0" y="380" font-size="19" fill="#334155" text-anchor="middle">状況を推測する</text>
+<path d="M871 300.0 H901" stroke="#2e3a6e" stroke-width="3"/><path d="M909 300.0 l-12 -8 v16 z" fill="#2e3a6e"/>
+<rect x="915" y="160" width="240" height="280" rx="14" fill="#2e3a6e" fill-opacity="0.21" stroke="#2e3a6e" stroke-width="2"/>
+<circle cx="955" cy="204" r="22" fill="#2e3a6e"/>
+<text x="955" y="213" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="989" y="214" font-size="30" font-weight="700" fill="#2e3a6e">分ける</text>
+<line x1="935" y1="248" x2="1135" y2="248" stroke="#2e3a6e" stroke-opacity="0.3" stroke-width="1.5"/>
+<text x="1035.0" y="296" font-size="24" font-weight="600" fill="#0f172a" text-anchor="middle">力動の三つの軸</text>
+<text x="1035.0" y="350" font-size="19" fill="#334155" text-anchor="middle">悪と弱・防衛と</text>
+<text x="1035.0" y="380" font-size="19" fill="#334155" text-anchor="middle">制御・自と他</text>
+<path d="M45 462 V476 H1155 V462" fill="none" stroke="#2e3a6e" stroke-width="2"/>
+<text x="600.0" y="508" font-size="22" font-weight="600" fill="#2e3a6e" text-anchor="middle">ここまでが現状分析（手順ではなく、見方を重ねる）</text>
+<rect x="45" y="532" width="1110" height="58" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="600.0" y="570" font-size="20" fill="#475569" text-anchor="middle">対処（受容する・不安とともにあることを支える など）は、関連リンクのページへ →</text>
+</svg>
