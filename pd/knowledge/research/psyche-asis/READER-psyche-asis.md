@@ -305,19 +305,11 @@ pjdhiro は、対処の方法として、次のようなことを挙げていま
 <a class="reader-linkcard glow-link" href="susumekata.html#何が失われないかを先に伝える">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン概論：何が失われないかを先に伝える</span><span class="reader-linkcard__sub">変える話の前に、変わらないものを伝える</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="mind-state-words.html#stage-features">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか：段階の特徴</span><span class="reader-linkcard__sub">発達の段階ごとに、言葉がどう受け取られやすいか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
-</a>
 </div>
 
 #### 相手が信頼し受け容れやすい概念の解釈を選ぶ
 
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-words">
-<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：心の言葉</span><span class="reader-linkcard__sub">信頼・安心のような心の言葉の、受け取られ方の違い</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
-</a>
-</div>
+案内できるページは、まだありません。
 
 <!--PART:巻末-->
 
