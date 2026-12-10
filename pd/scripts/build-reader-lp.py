@@ -1733,21 +1733,36 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
             sys.exit(f"ERROR: <!--VERSION--> needs a data source ({OUT.name})")
         version = json.loads(SCREENER_DATA[OUT.name].read_text(encoding="utf-8"))["version"]
         page = page.replace("<!--VERSION-->", version)
-    # 読み物の版番号（1.xxx）。正本かテンプレートに触れた commit の数から出す（scripts/reader_version.py・pjdhiro 2026-11-13）
-    if "<!--READER-VERSION-->" in page:
-        import reader_version
+    # 読み物の版番号（1.xxx）。正本かテンプレートに触れた commit の数から出す（scripts/reader_version.py・pjdhiro 2026-11-13）。
+    # 2026-12-10 から pd の読み物の全部（英語版を除く）に付ける。印の無いテンプレートは、題（最初の h1）の終わりに足す
+    import reader_version
+    if OUT.name in reader_version.pages():
+        if "<!--READER-VERSION-->" not in page:
+            tag = ('<span class="reader-version" data-reader-version="<!--READER-VERSION-->" '
+                   'title="版。直すたびに 0.001 上がります">ver. <!--READER-VERSION--></span>')
+            if "</h1>" not in page:
+                sys.exit(f"ERROR: 版を足す題（h1）が無い（{TPL.name}）")
+            page = page.replace("</h1>", " " + tag + "</h1>", 1)
         page = page.replace("<!--READER-VERSION-->", reader_version.version(OUT.name))
         msg = reader_version.notice(OUT.name)
         if msg:
             print(msg)
+    # 頭の注意書きの最終レビューの行は、レビューの台帳（content/reviews.json）から作る（scripts/review_log.py・2026-12-10）
+    if "<!--LAST-REVIEW-->" in page:
+        import review_log
+        page = page.replace("<!--LAST-REVIEW-->", review_log.render_ja(OUT.name))
 
     # 中身が今の HTML と同じなら、今の HTML の日付を保ち、書き換えない。
     # git の最終コミット日は、移動やリンクの一括置換でも進むので、それだけでは日付を変えない
     # （repo の引っ越しで全ページが 2026-11-07 になりかけた。pjdhiro 2026-11-08）
+    # 版と最終レビューの行だけが変わったときも、中身は変わっていないので日付を保ち、その二つだけを書き換える（2026-12-10）
     kept = kept_date(OUT, page)
     if kept:
-        print(f"SAME: {OUT.relative_to(ROOT)} (updated {kept} のまま)")
-        return
+        page = page.replace(UPDATED_MARK, kept)
+        if OUT.read_text(encoding="utf-8") == page:
+            print(f"SAME: {OUT.relative_to(ROOT)} (updated {kept} のまま)")
+            return
+        updated = kept
     page = page.replace(UPDATED_MARK, updated)
 
     OUT.parent.mkdir(exist_ok=True)
@@ -1783,17 +1798,28 @@ def mark_overview(page: str, style: str) -> str:
     sys.exit("ERROR: 冒頭の概要（.reader-summary__title か .reader-hero）が見つからない")
 
 
+# 日付を保つかを見るとき、版の数と最終レビューの行は中身に数えない（2026-12-10）
+_VERSION_RE = re.compile(r'(data-reader-version=")[^"]*(")|(>ver\. )[0-9.]+(</span>)')
+_REVIEW_RE = re.compile(r"(最終レビュー：).*?(<br>)")
+
+
+def _mask_meta(s: str) -> str:
+    s = re.sub(r' <span class="reader-version" [^>]*>[^<]*</span>', "", s)
+    s = _VERSION_RE.sub(lambda m: (m.group(1) or m.group(3)) + "\x01" + (m.group(2) or m.group(4)), s)
+    return _REVIEW_RE.sub(lambda m: m.group(1) + "\x01" + m.group(2), s)
+
+
 def kept_date(out: Path, page: str) -> "str | None":
-    """日付の所を除いて out と page が同じなら、out の日付を返す。違えば None。"""
+    """日付の所（と版・最終レビューの行）を除いて out と page が同じなら、out の日付を返す。違えば None。"""
     if not out.exists():
         return None
-    parts = page.split(UPDATED_MARK)
+    parts = _mask_meta(page).split(UPDATED_MARK)
     pattern = (
         re.escape(parts[0])
         + r"(?P<d>\d{4}-\d{2}-\d{2}|unknown)"
         + r"(?P=d)".join(re.escape(p) for p in parts[1:])
     )
-    m = re.fullmatch(pattern, out.read_text(encoding="utf-8"), re.S)
+    m = re.fullmatch(pattern, _mask_meta(out.read_text(encoding="utf-8")), re.S)
     return m.group("d") if m else None
 
 

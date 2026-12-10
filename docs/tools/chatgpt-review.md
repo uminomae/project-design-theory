@@ -20,6 +20,8 @@ Claude のセッションから ChatGPT（サブスク）にレビューを頼�
 
 `.cache/chatgpt-review/box/<話題>/`（本体の checkout。git に入らない。場所は `bash scripts/ask-chatgpt.sh --box`）。`01-request.md`・`01-reply.md`、続きは `02-` から。`meta` は頼んだ版・モデル・深さ（答えたモデルの証明ではない）、`thread` は会話の番号、`01-log.jsonl` は作業の記録。
 
+レビューの直しをページに入れたら、台帳に足す：`python3 -I pd/scripts/review_log.py add <ページ>.html --ai "ChatGPT（<meta のモデル>）" --commit <meta の commit>`。頭の注意書きの最終レビューの行は、次の生成で台帳から埋まる（`writing.md` §6-8 の 2）。
+
 ChatGPT.app の画面で頼むときも同じ置き場を使う。アプリに「`<置き場>/<話題>/01-request.md` を読み、`01-reply.md` に回答を書いて」と頼めば、Claude はそれを読む。このときは `thread` ができないので、続きも画面で行う。
 
 ## 読ませるもの

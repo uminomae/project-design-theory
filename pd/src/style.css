@@ -1,1 +1,4 @@
 @import url('./styles/style.css');
+
+/* 読み物の版番号（題の隣の ver. 1.xxx。pd/scripts/reader_version.py・2026-12-10。Love駆動開発の .ldd-version と同じ見た目） */
+.reader-version{font-size:.42em;font-weight:400;letter-spacing:.04em;opacity:.7;white-space:nowrap;vertical-align:.35em;margin-left:.3em}

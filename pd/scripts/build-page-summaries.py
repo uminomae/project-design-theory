@@ -42,7 +42,9 @@ def title_of(src: str) -> str:
     m = re.search(r"<h1[^>]*>(.*?)</h1>", src, re.S) or re.search(r"<title>(.*?)</title>", src, re.S)
     if not m:
         return ""
-    return re.split(r"\s*[|｜]\s*", text_of(m.group(1)))[0]
+    # 題の隣の版番号（ver. 1.xxx）は題に入れない（2026-12-10）
+    inner = re.sub(r'<span class="(?:reader|ldd)-version"[^>]*>.*?</span>', "", m.group(1), flags=re.S)
+    return re.split(r"\s*[|｜]\s*", text_of(inner))[0].strip()
 
 
 def description_of(src: str) -> str:

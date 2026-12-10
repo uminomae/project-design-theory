@@ -1,48 +1,65 @@
-"""読み物の版番号（1.xxx）を git の commit の数から出す。
+"""読み物の版番号（ver. 1.xxx）を git の commit の数から出す。
 
-Love駆動開発と呼びたいもの β は、正本かテンプレートに触れた commit のたびに 0.001 上げる
-（pjdhiro 2026-11-13「バージョン1.xを4桁で入れたい。コミットのたびに０.００１を上げる。
-1.5を過ぎた（５００コミットで）2.𝕏を検討するようルールを設定したい」）。
-心理的安全性とはも同じ決まりで数える（pjdhiro 2026-11-14「心理的安全性とはのページにもバージョン表記して。
-Love駆動開発と同じルールで」）。
+pd の読み物は全部（build-reader-lp.py の PAGES。原典の訳のページも）、正本かテンプレートに触れた
+commit のたびに 0.001 上がる版を、題の隣に出す（Love駆動開発は 2026-11-13、心理的安全性とはは 11-14 から。
+ほかのページは 2026-12-10 から。付箋 i20261210041149jmj）。
 
-- 数えるのは、正本とテンプレートに触れた commit（`git rev-list --count HEAD -- <正本> <テンプレート>`）。
+- 数えるのは、正本とテンプレートに触れた commit（`git rev-list --count <commit> -- <正本> <テンプレート>`）。
   生成物（reader/*.html）は数えない。生成物を数えると、生成し直すたびに数が動き、落ち着かない。
 - 正本かテンプレートに commit 前の変更（index でも作業ツリーでも）があれば、次の commit の分として 1 を足す。
   生成 → check → commit の順で回すと、commit したあとの数と同じ版が出る（最終更新日と同じ考え方）。
-- BASE は、版を入れた commit を数えたときの数。その commit が 1.000。
+- 基点（BASES）：Love駆動開発と心理的安全性とはは、版を入れた commit を 1.000 にした（それまでの数を引く）。
+  2026-12-10 に足したページは、最初の commit から全部数える（基点 0。57 本目なら 1.057）。
+- 英語版（*-en.html）は数えない。英訳した日本語版の版を手で書く（docs/rules/decisions.md）。
 - 500 を超えたら（1.500 を過ぎたら）、2.x にするかを pjdhiro に諮る（docs/rules/decisions.md）。ページごとに数える。
   生成と check.sh が知らせる。
 
 使い方：
-  python3 pd/scripts/reader_version.py --check   生成物の版が今の数と合うかを見る（合わなければ 1）
+  python3 pd/scripts/reader_version.py           ページごとの今の版を出す
+  python3 pd/scripts/reader_version.py --check   生成物の版と最終レビューの行が今の数と台帳に合うかを見る（合わなければ 1）
 """
 from __future__ import annotations
 
+import importlib.util
 import re
 import subprocess
 import sys
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent  # pd/
 
-# 生成物の名前 → (正本, テンプレート, 基点の数)
-VERSIONED = {
-    "love-driven-dev.html": (
-        ROOT / "knowledge/research/love-driven-dev/READER-love-driven-dev.md",
-        ROOT / "scripts/reader-love-driven-dev-template.html",
-        220,
-    ),
-    # 版を入れた commit が 57 本目（それまでの 56 commit を数えれば 1.057 だった）。
-    # 英語版（psychological-safety-en.html）は、英訳した日本語版の版を手で書く（数えない）
-    "psychological-safety.html": (
-        ROOT / "knowledge/research/psychological-safety/READER-psychological-safety.md",
-        ROOT / "scripts/reader-psychological-safety-template.html",
-        57,
-    ),
+# 版を入れた commit を 1.000 にしたページの基点（それまでの commit の数）
+BASES = {
+    "love-driven-dev.html": 220,
+    # 版を入れた commit が 57 本目（それまでの 56 commit を数えれば 1.057 だった）
+    "psychological-safety.html": 57,
 }
 
 ASK_AT = 500  # 1.500 を過ぎたら 2.x にするかを諮る
+
+
+@lru_cache(maxsize=None)
+def _all() -> dict[str, tuple[Path, Path, Path]]:
+    """build-reader-lp.py の PAGES：生成物の名前 → (正本, テンプレート, 生成物)。英語版は除く。"""
+    spec = importlib.util.spec_from_file_location("build_reader_lp", ROOT / "scripts/build-reader-lp.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return {
+        html.name: (src, tpl, html)
+        for src, tpl, html, _style in mod.PAGES
+        if not html.name.endswith("-en.html")
+    }
+
+
+def pages() -> dict[str, tuple[Path, Path]]:
+    """版を付けるページ：生成物の名前 → (正本, テンプレート)。"""
+    return {k: (v[0], v[1]) for k, v in _all().items()}
+
+
+def output_path(name: str) -> Path:
+    """生成物の置き場（reader/ か translations/）。"""
+    return _all()[name][2]
 
 
 def _git(*args: str) -> str:
@@ -51,20 +68,28 @@ def _git(*args: str) -> str:
     ).stdout.strip()
 
 
-def steps(name: str) -> int:
-    """基点からの commit の数（commit 前の変更があれば、その分を足す）。"""
-    src, tpl, base = VERSIONED[name]
-    count = int(_git("rev-list", "--count", "HEAD", "--", str(src), str(tpl)))
-    if _git("status", "--porcelain", "--", str(src), str(tpl)):
+def _paths(name: str) -> list[str]:
+    src, tpl = pages()[name]
+    return [str(src), str(tpl)]
+
+
+def steps(name: str, commit: str | None = None) -> int:
+    """基点からの commit の数。commit を省くと今の数（commit 前の変更があれば、その分を足す）。"""
+    count = int(_git("rev-list", "--count", commit or "HEAD", "--", *_paths(name)))
+    if commit is None and _git("status", "--porcelain", "--", *_paths(name)):
         count += 1
-    return count - base
+    return count - BASES.get(name, 0)
 
 
-def version(name: str) -> str:
-    n = steps(name)
+def fmt(n: int) -> str:
+    return f"{1 + n // 1000}.{n % 1000:03d}"
+
+
+def version(name: str, commit: str | None = None) -> str:
+    n = steps(name, commit)
     if n < 0:
         sys.exit(f"ERROR: {name} の commit の数が基点より少ない（{n}）。浅い clone か、古い枝")
-    return f"{1 + n // 1000}.{n % 1000:03d}"
+    return fmt(n)
 
 
 def notice(name: str) -> str | None:
@@ -78,14 +103,21 @@ def notice(name: str) -> str | None:
 
 
 def check() -> int:
-    bad = 0
-    for name in VERSIONED:
-        out = ROOT / "reader" / name
-        m = re.search(r'data-reader-version="([^"]*)"', out.read_text(encoding="utf-8"))
+    import review_log
+
+    bad = review_log.check_ledger()
+    for name in pages():
+        out = output_path(name)
+        text = out.read_text(encoding="utf-8")
+        m = re.search(r'data-reader-version="([^"]*)"', text)
         want = version(name)
         have = m.group(1) if m else None
         if have != want:
             print(f"   {name}：版が {have}、今の数では {want}。cd pd && python3 scripts/build-reader-lp.py で生成し直す")
+            bad = 1
+        line = review_log.render_ja(name)
+        if line not in text:
+            print(f"   {name}：最終レビューの行が台帳（pd/content/reviews.json）と合わない。生成し直す")
             bad = 1
         msg = notice(name)
         if msg:
@@ -94,7 +126,8 @@ def check() -> int:
 
 
 if __name__ == "__main__":
+    sys.path.insert(0, str(ROOT / "scripts"))
     if sys.argv[1:] == ["--check"]:
         sys.exit(check())
-    for name in VERSIONED:
+    for name in pages():
         print(name, version(name))

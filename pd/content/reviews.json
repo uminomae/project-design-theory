@@ -1,0 +1,828 @@
+{
+  "about": "読み物のレビューの台帳。どのページの、どの版を、誰がレビューしたか。頭の注意書きの最終レビューの行はここから生成する（pd/scripts/review_log.py・付箋 i20261210041149jmj・2026-12-10）",
+  "pages": {
+    "ai-society.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.006"
+      }
+    ],
+    "analogy.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.004"
+      }
+    ],
+    "angle-rotation.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.007"
+      }
+    ],
+    "anshin.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.007"
+      }
+    ],
+    "anxiety.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "version": "1.012"
+      }
+    ],
+    "beauty.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.006"
+      }
+    ],
+    "breath-filter.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.011"
+      }
+    ],
+    "business-design-syllabus.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "version": "1.027"
+      }
+    ],
+    "capacity-after-ai.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.009"
+      }
+    ],
+    "cognitive-abilities.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
+        "version": "1.013"
+      }
+    ],
+    "competency-frameworks.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
+        "version": "1.013"
+      }
+    ],
+    "complex-plane.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-01",
+        "commit": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
+        "version": "1.026"
+      }
+    ],
+    "comprehension-debt-term.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.004"
+      }
+    ],
+    "comprehension-debt.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
+        "version": "1.014"
+      }
+    ],
+    "creative-thinking.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.019"
+      }
+    ],
+    "decision-making.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.009"
+      }
+    ],
+    "defense-mechanisms.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.010"
+      }
+    ],
+    "design.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "version": "1.005"
+      }
+    ],
+    "developmental-stages.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "version": "1.033"
+      }
+    ],
+    "einstein-rosen-bridge.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.002"
+      }
+    ],
+    "emerging-abilities.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
+        "version": "1.015"
+      }
+    ],
+    "emotion.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-10",
+        "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "version": "1.012"
+      }
+    ],
+    "empathy.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-10",
+        "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "version": "1.024"
+      }
+    ],
+    "euler-formula.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.012"
+      }
+    ],
+    "euler-unfolded.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "version": "1.044"
+      }
+    ],
+    "executive-functions.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.002"
+      }
+    ],
+    "forgiveness-salvation.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.004"
+      }
+    ],
+    "fundamental-theorem-of-algebra-analogy.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.006"
+      }
+    ],
+    "fundamental-theorem-of-algebra.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.005"
+      }
+    ],
+    "good-self-destruction.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.004"
+      }
+    ],
+    "gravity-well.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "version": "1.016"
+      }
+    ],
+    "influences-management.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.006"
+      }
+    ],
+    "influences-psychology.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.011"
+      }
+    ],
+    "inseparable-abilities.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.005"
+      }
+    ],
+    "intelligence-structure.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.002"
+      }
+    ],
+    "interpersonal-abilities.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.004"
+      }
+    ],
+    "interpersonal-skills.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-10",
+        "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "version": "1.012"
+      }
+    ],
+    "intrinsic-motivation.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "2a673df73de6ff511de1b8416db57d1fa7ef7c65",
+        "version": "1.016"
+      }
+    ],
+    "julia-potential-hs.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.004"
+      }
+    ],
+    "julia-potential.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-01",
+        "commit": "954242bab90a8123231ae29beeea2f7a6d5b3d33",
+        "version": "1.160"
+      }
+    ],
+    "kaken-map.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
+        "version": "1.005"
+      }
+    ],
+    "knowledge-map.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-10",
+        "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "version": "1.011"
+      }
+    ],
+    "kousou.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
+        "version": "1.015"
+      }
+    ],
+    "life-drivers.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.045"
+      }
+    ],
+    "looking-closer.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.003"
+      }
+    ],
+    "love-driven-dev.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "8c9dcbaed7f15312d9c657a4e838fcd80a0e7125",
+        "version": "1.289"
+      }
+    ],
+    "love-history.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.021"
+      }
+    ],
+    "love-trajectory.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.006"
+      }
+    ],
+    "man.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "version": "1.009"
+      }
+    ],
+    "management-drivers.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "version": "1.012"
+      }
+    ],
+    "material-checklist.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "version": "1.003"
+      }
+    ],
+    "metacognition.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.010"
+      }
+    ],
+    "method-conditions.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-10",
+        "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "version": "1.014"
+      }
+    ],
+    "method-design.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-10",
+        "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "version": "1.008"
+      }
+    ],
+    "method-frameworks.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-10",
+        "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "version": "1.003"
+      }
+    ],
+    "mind-state-words.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-10",
+        "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "version": "1.016"
+      }
+    ],
+    "mintzberg-schools.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.011"
+      }
+    ],
+    "negative-capability.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.002"
+      }
+    ],
+    "no-road-ahead.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "version": "1.021"
+      }
+    ],
+    "nonaka-complement-hs.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.005"
+      }
+    ],
+    "nonaka-complement.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.023"
+      }
+    ],
+    "nondual.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.022"
+      }
+    ],
+    "orthogonal-axis-tools.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-01",
+        "commit": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
+        "version": "1.005"
+      }
+    ],
+    "peirce-love-abduction.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.023"
+      }
+    ],
+    "personality.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.009"
+      }
+    ],
+    "plan.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-10",
+        "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "version": "1.001"
+      }
+    ],
+    "production-apparatus.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "version": "1.008"
+      }
+    ],
+    "project-management.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "092dba5663e2f3a6845b13092e69621f5fbb57e5",
+        "version": "1.076",
+        "note": "プロジェクトデザイン概論の章として",
+        "reviewed_page": "susumekata.html"
+      }
+    ],
+    "project.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "092dba5663e2f3a6845b13092e69621f5fbb57e5",
+        "version": "1.076",
+        "note": "プロジェクトデザイン概論の章として",
+        "reviewed_page": "susumekata.html"
+      }
+    ],
+    "psychological-safety.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "2a673df73de6ff511de1b8416db57d1fa7ef7c65",
+        "version": "1.011"
+      }
+    ],
+    "psychological-well-being.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.004"
+      }
+    ],
+    "reading-directions.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
+        "version": "1.028"
+      }
+    ],
+    "reasoning.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
+        "version": "1.020"
+      }
+    ],
+    "rotation-multiplication.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-01",
+        "commit": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
+        "version": "1.007"
+      }
+    ],
+    "self-realization.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
+        "version": "1.012"
+      }
+    ],
+    "self-stage-circle.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "abb85d93759ab938cb27c1b4a42117d59d023264",
+        "version": "1.023"
+      }
+    ],
+    "shikan.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.003"
+      }
+    ],
+    "society-stages.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-05",
+        "commit": "7f9065e2180e2b443d2602744ab7aee618c681f5",
+        "version": "1.006"
+      }
+    ],
+    "soft-skills.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.003"
+      }
+    ],
+    "stages-defense.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.010"
+      }
+    ],
+    "stages-screener.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "version": "1.011"
+      }
+    ],
+    "subtraction-kinds.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "version": "1.008"
+      }
+    ],
+    "susumekata.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "092dba5663e2f3a6845b13092e69621f5fbb57e5",
+        "version": "1.076"
+      }
+    ],
+    "thinking-dispositions.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.004"
+      }
+    ],
+    "thinking.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
+        "version": "1.029"
+      }
+    ],
+    "three-and-seven.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-01",
+        "commit": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
+        "version": "1.019"
+      }
+    ],
+    "to-james.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.015"
+      }
+    ],
+    "unsupported-ability-models.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-02",
+        "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "version": "1.002"
+      }
+    ],
+    "via-vulnerability.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-03",
+        "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "version": "1.004"
+      }
+    ],
+    "vibe-to-code.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-04",
+        "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "version": "1.003"
+      }
+    ],
+    "zen-circle-hs.html": [
+      {
+        "kind": "ai",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "date": "2026-12-01",
+        "commit": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
+        "version": "1.020"
+      }
+    ]
+  }
+}
