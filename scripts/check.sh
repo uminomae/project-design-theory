@@ -38,6 +38,8 @@ run "blog：一覧のカードが記事の頭の meta と合う" python3 -I scri
 run "pd：引用カードの前の文脈" node scripts/check-quote-context.mjs
 # pjdhiro の言葉の出どころの印（<!--出どころ:…-->）の書き方が決まりどおりか。印の無い新しいカードを止めるのは pre-commit（差分で見る・型 H・2026-12-10）。
 run "pd：pjdhiro の言葉の出どころの印の書き方" python3 -I scripts/check-voice-source.py --all
+# ページごとの決まりのファイル（writing-rules.json）が読めて、正本の頭の印と、指している文書があるか（docs/rules/structure.md・2026-12-11）。
+run "読み物：ページごとの決まりのファイル（writing-rules.json）" python3 -I scripts/check-writing-rules.py
 # サイトの JavaScript（pd/src）の構文。文の中の一重引用符（gorilla's など）が、一重引用符の文字列を閉じて
 # モジュールごと読めなくなり、HOME の言語の切り替えが止まった（2026-11-29・site-data.mjs）。
 # デザインフローの図：JSON が正本の md（pd/knowledge/research/home-flow-map/DESIGN-FLOW.md）と合うか、静的な写し（HOME・概論・図の独立ページ）が JSON と合うか（2026-12-09）
