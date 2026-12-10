@@ -476,7 +476,7 @@ def _keep(name, text, used):
 # 段階の受け取られ方の章から、まとめのページ（一覧）へ飛ぶ一文（2026-12-10・pjdhiro「一覧を見たいときにすぐ飛べるように」）。
 # 章ごとに一度だけ、章の最後の言葉の表のすぐ後に置く。表の無い章（工事中）は、<!--CP:stage-reception--> を手がかりに章の終わりに置く。
 # 一覧に出る言葉なら、その言葉の畳み（#msw-word-<id>）へ張る。写し（rendered/word-<id>.md）には入れない（日付を進めない）。
-LIST_LINK = "段階ごとの一覧は、[心の状態で言葉はどう誤解されるのか](mind-state-words.html{anchor})にあります。"
+LIST_LINK = "他の単語は、[心の状態で言葉はどう誤解されるのか](mind-state-words.html{anchor})で見られます。"
 LIST_MARK = re.compile(r"<!--MSW-LIST-LINK:([a-z0-9-]*)-->")
 STAGE_CP = "<!--CP:stage-reception-->"
 STAGE_HEADS = ("受け取られ", "段階によって", "段階ごと")
