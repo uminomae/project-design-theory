@@ -63,7 +63,7 @@ pjdhiro は、このやり方を、正解ではなく、現場で身につけた
 - 自分をデバッグする、リファクタリングする
 - 子育てや教育を行う
 
-## 見る側の心を初期化する — 止観
+## pjdhiro は、見る側の心を初期化する — 止観
 
 <!--OPEN-->
 
@@ -118,7 +118,9 @@ pjdhiro は、止観を二つのものにたとえています。
 </a>
 </div>
 
-## 相手に溶け込む — 自他の境を薄くする
+見る前に心を 0 にしておくと、そこから立った 1 に気づけます。次の章からは、その初期化した心で見ていきます。
+
+## pjdhiro は、相手に溶け込む — 自他の境を薄くする
 
 <!--OPEN-->
 
@@ -162,11 +164,13 @@ pjdhiro は、止観を二つのものにたとえています。
 </a>
 </div>
 
-## 81 の状況と照らし合わせる — エニアグラム
+溶け込んで相手の側で感じたものは、戻ってから、自分の感じと分けて見られます。相手の心を見るときは、そうして分けたものを、次の章の表と照らし合わせます。
+
+## pjdhiro は、出来事を 81 の状況と照らし合わせる — エニアグラム
 
 <!--OPEN-->
 
-<a id="pa-81"></a>三つめは、発言や行動などの出来事を、81 の状況と照らし合わせることです。近い状況は、一つに限りません。<!--出どころ:発言 2026-12-10-->pjdhiro は、リソとハドソンのエニアグラムを使います。心の概念を人と分け合うのに、実践でいちばん役に立った見方です。
+<a id="pa-81"></a>三つめは、発言や行動などの出来事を、81 の状況と照らし合わせることです。近い状況は、一つに限りません。<!--出どころ:発言 2026-12-10-->pjdhiro は、リソとハドソンのエニアグラムを使います。心の概念を人と分け合うのに、実践でいちばん役に立った見方だ、と pjdhiro は見ています。
 
 #### 九つの型 × 九つのレベル ＝ 81 の状況
 
@@ -238,7 +242,9 @@ pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分
 
 </details>
 
-## 現象を、内部要因と外部要因に分ける — 穴・圧・耐性
+照らし合わせると、出来事を、どの恐れが、どのくらいの囚われの強さで出ているか、として読めます。次の章は、その読みを内と外の要因に分けます。
+
+## pjdhiro は、現象を内部要因と外部要因に分ける — 穴・圧・耐性
 
 <!--OPEN-->
 
@@ -279,13 +285,11 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 <a class="reader-linkcard glow-link" href="mind-state-words.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか</span><span class="reader-linkcard__sub">同じ言葉が、発達の段階ごとに、どう受け止められるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="emotional-processing.html">
-<img class="reader-linkcard__thumb" src="../assets/ogp/emotional-processing.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは</span><span class="reader-linkcard__sub">湧いた感情が、どう受け止められ、整理され、消化されるかの見方</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
-</a>
 </div>
 
-## 三つの軸でモデル化する — 力動
+現象を、内の穴と耐性と、外の圧に分けると、同じ言葉が、どちらへ寄って受け取られそうかを推測できます。次の章は、分けた要因を三つの軸のモデルにします。
+
+## pjdhiro は、三つの軸でモデル化する — 力動
 
 <!--OPEN-->
 
