@@ -275,6 +275,19 @@ pjdhiro は、四つで分析を止めています。第二部では、分析の
 
 <a id="pa-response"></a>🚧 工事中です。対処は、まだ探索の途中です。今は、関わりそうなページを、手がかりごとに案内するだけです。どの順で使うかは、決めていません。<!--出どころ:付箋 i202612100222109ob-->
 
+#### 受容し、不安とともにあることを支える
+
+pjdhiro は、対処の方法として、次のようなことを挙げています。<!--出どころ:発言 2026-12-10-->
+
+- 受容する
+- 不安とともにあることを、支える
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="anxiety.html#守りに戻るか向き合い続けるか">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">不安とは：守りに戻るか、向き合い続けるか</span><span class="reader-linkcard__sub">不安が湧いたあと、守りに戻らずに向き合い続けるための支え（新田の制御、シャインの心理的な安全）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/anxiety.html</span></span>
+</a>
+</div>
+
 #### 自分の反応を観て、人の感情と自分の感情を分ける
 
 <div class="reader-linkcards">
