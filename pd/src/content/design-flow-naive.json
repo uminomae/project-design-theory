@@ -91,6 +91,7 @@
     { "x": 100, "y": 700, "s": 12, "ja": "＝サイトのページ（押すと開く）", "en": "= a page on this site (click to open)" },
 
     { "x": 440, "y": 24, "s": 13, "w": 700, "a": "middle", "href": "reader/love-driven-dev.html", "ja": "Love駆動開発と呼びたいもの（素朴体験論）↗", "en": "Love-Driven Dev (naive-experience theory)↗" },
+    { "x": 650, "y": 42, "s": 10, "a": "middle", "href": "reader/life-drivers.html#overview", "ja": "人生という<br>プロジェクトの駆動源は？↗", "en": "What drives<br>the project called life?↗", "ql": "問い", "q": "人生というプロジェクトの駆動源は？" },
     { "x": 650, "y": 112, "s": 9, "a": "middle", "href": "reader/falling.html#なぜfalling-という語が切り出されたのか", "ja": "場が渦を巻くように<br>生まれてくる↗", "en": "Born as the field swirls<br>into a vortex↗", "ql": "体験", "q": "…私が作ろうとしているようで、場が渦を巻くように生まれてくる。私なのか環境なのかがわからないほど駆動源を複数感じる。因果なのか。相関なのか。" },
     { "x": 723, "y": 50, "s": 9, "sEn": 8, "href": "reader/love-driven-dev.html#ldd-grow-age", "ja": "そもそも、<br>私たちは成長を<br>意図的に<br>できてきたの<br>でしょうか？↗", "en": "Have we ever<br>grown on<br>purpose?↗", "ql": "見方", "q": "そもそも、私たちは成長を意図的にできてきたのでしょうか？生まれた時からずっと。成人しても、子育てに学び、顧客のクレームに学び、ずっと、意図せず成長し、そして望まないのに老化していく。" },
     { "x": 723, "y": 112, "s": 9, "sEn": 8, "href": "reader/love-driven-dev.html#開発には意図しないまま育つものも入る", "ja": "私が気づいて<br>いない私と<br>私の周りの環境<br>によって開発<br>されていく…↗", "en": "Developed by<br>a me I don't<br>notice, and my<br>surroundings…↗", "ql": "見方", "q": "私が気づいていない私と私の周りの環境によって開発されていく　という現象なんです。主体は私ですが。" },
@@ -113,6 +114,7 @@
     { "x": 334, "y": 291, "s": 10, "href": "reader/anxiety.html#ほかの論は不安をどう定義してきたか", "ja": "不安は、安心の逆でもない↗", "en": "Anxiety is not the opposite of ease↗", "ql": "見方", "q": "不安という感情はとても大事。安心の逆でもない。" },
     { "x": 334, "y": 304, "s": 10, "href": "reader/stages-defense.html#一歩目はパーソナリティ障害の分類で入る", "ja": "脆弱性の数だけ、防衛の岩と渦↗", "en": "Rocks and vortices of defense↗", "ql": "見方", "q": "海面に、脆弱性の数だけ防衛の岩があって、その数だけ複雑な波と渦が現れる。いちばん大きな目立つ渦に、パーソナリティ障害の名前で呼びたいものが現れるだろうが、そのほかにもたくさんの渦があるだろう。パーソナリティ障害が併発するというのは、そういうことだと思います。" },
     { "x": 334, "y": 317, "s": 10, "href": "reader/personality.html#overview", "ja": "性格は、心理防衛の傾向とも↗", "en": "Personality as defense tendency↗", "ql": "見方", "q": "性格は、心理防衛の強弱・傾向とも言えます。人には、ある瞬間の心理パターン（感情処理ライブラリのメソッド・関数のような）があって、それを不断に用いている。同じような状況で同じパターンの処理がされているように見えるので性格と呼ばれる偏りになる。家や職場、年齢が上か下か、などで、性格の印象は異なるはずです。" },
+    { "x": 334, "y": 330, "s": 10, "href": "reader/nondual.html#nd-morita", "ja": "安心は不安と共にあることだと思う↗", "en": "I think ease coexists with anxiety↗", "ql": "見方", "q": "安心は不安と共にあることだと思う。" },
 
     { "x": 650, "y": 610, "s": 10, "a": "middle", "href": "reader/no-road-ahead.html#nr-plan", "ja": "バックミラーだけ見ながら車を運転するなら、恐怖…↗", "en": "Driving with only the rear-view mirror: fear…↗", "ql": "見方", "q": "バックミラーだけ見ながら車を運転するなら、恐怖ですからね。計画の必要性をマクルーハンで解くと、そういうことかなと。怖いからなんとかしたい、という支配欲や防衛。" },
     { "x": 650, "y": 565, "s": 10, "a": "middle", "href": "reader/stages-defense.html#overview", "ja": "現場に一冊だけ持っていくなら↗", "en": "If I could take only one book to the site↗", "ql": "見方", "q": "もしもプロジェクトの現場に一冊だけ本を持っていくとしたら、リソのエニアグラムのタイプごとに9段階の健全度での特徴的な現象が記載されている本を選びます。" },

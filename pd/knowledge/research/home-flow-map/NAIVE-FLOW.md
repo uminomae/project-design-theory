@@ -26,6 +26,7 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | 日本語 | 英語 | 行き先 | x | y | xEn | 字 | 英字 | 太さ | 寄せ | 淡さ | 役 | 見出し | 言葉 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Love駆動開発と呼びたいもの（素朴体験論）↗ | Love-Driven Dev (naive-experience theory)↗ | reader/love-driven-dev.html | 440 | 24 |  | 13 |  | 700 | middle |  |  |  |  |
+| 人生という<br>プロジェクトの駆動源は？↗ | What drives<br>the project called life?↗ | reader/life-drivers.html#overview | 650 | 42 |  | 10 |  |  | middle |  |  | 問い | 人生というプロジェクトの駆動源は？ |
 | 場が渦を巻くように<br>生まれてくる↗ | Born as the field swirls<br>into a vortex↗ | reader/falling.html#なぜfalling-という語が切り出されたのか | 650 | 112 |  | 9 |  |  | middle |  |  | 体験 | …私が作ろうとしているようで、場が渦を巻くように生まれてくる。私なのか環境なのかがわからないほど駆動源を複数感じる。因果なのか。相関なのか。 |
 | そもそも、<br>私たちは成長を<br>意図的に<br>できてきたの<br>でしょうか？↗ | Have we ever<br>grown on<br>purpose?↗ | reader/love-driven-dev.html#ldd-grow-age | 723 | 50 |  | 9 | 8 |  |  |  |  | 見方 | そもそも、私たちは成長を意図的にできてきたのでしょうか？生まれた時からずっと。成人しても、子育てに学び、顧客のクレームに学び、ずっと、意図せず成長し、そして望まないのに老化していく。 |
 | 私が気づいて<br>いない私と<br>私の周りの環境<br>によって開発<br>されていく…↗ | Developed by<br>a me I don't<br>notice, and my<br>surroundings…↗ | reader/love-driven-dev.html#開発には意図しないまま育つものも入る | 723 | 112 |  | 9 | 8 |  |  |  |  | 見方 | 私が気づいていない私と私の周りの環境によって開発されていく　という現象なんです。主体は私ですが。 |
@@ -52,6 +53,7 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | 不安は、安心の逆でもない↗ | Anxiety is not the opposite of ease↗ | reader/anxiety.html#ほかの論は不安をどう定義してきたか | 334 | 291 |  | 10 |  |  |  |  |  | 見方 | 不安という感情はとても大事。安心の逆でもない。 |
 | 脆弱性の数だけ、防衛の岩と渦↗ | Rocks and vortices of defense↗ | reader/stages-defense.html#一歩目はパーソナリティ障害の分類で入る | 334 | 304 |  | 10 |  |  |  |  |  | 見方 | 海面に、脆弱性の数だけ防衛の岩があって、その数だけ複雑な波と渦が現れる。いちばん大きな目立つ渦に、パーソナリティ障害の名前で呼びたいものが現れるだろうが、そのほかにもたくさんの渦があるだろう。パーソナリティ障害が併発するというのは、そういうことだと思います。 |
 | 性格は、心理防衛の傾向とも↗ | Personality as defense tendency↗ | reader/personality.html#overview | 334 | 317 |  | 10 |  |  |  |  |  | 見方 | 性格は、心理防衛の強弱・傾向とも言えます。人には、ある瞬間の心理パターン（感情処理ライブラリのメソッド・関数のような）があって、それを不断に用いている。同じような状況で同じパターンの処理がされているように見えるので性格と呼ばれる偏りになる。家や職場、年齢が上か下か、などで、性格の印象は異なるはずです。 |
+| 安心は不安と共にあることだと思う↗ | I think ease coexists with anxiety↗ | reader/nondual.html#nd-morita | 334 | 330 |  | 10 |  |  |  |  |  | 見方 | 安心は不安と共にあることだと思う。 |
 
 ### 作業と、入力・出力
 
