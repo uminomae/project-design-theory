@@ -1,6 +1,6 @@
 # 創造とは：30 分野の記録を ChatGPT にレビューさせる手順
 
-Issue #233 の段 1。`cs/evidence/evidence-Dxx-*.md` を ChatGPT（Astra）に読ませ、指摘を Claude が原典で確かめて直す。物理学（D02）と農学（D12）の試しから決めた（2026-12-01）。送る道具は `docs/tools/chatgpt-review.md`、原典の調べ方は `docs/rules/sources.md`。
+Issue #233 の段 1。`cs/evidence/evidence-Dxx-*.md` を ChatGPT（Astra）に読ませ、指摘を Claude が原典で確かめて直す。物理学（D02）と農学（D12）の試しから決めた（2026-12-01）。送る道具は `docs/tools/chatgpt-review.md`、原典の調べ方は `docs/rules/sources.md`。原典の照合なので Astra を使う（モデルの選び方は `docs/tools/chatgpt-review.md` の「モデルの選び方」。2026-12-10）。
 
 ## 決まり
 
