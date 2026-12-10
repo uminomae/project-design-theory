@@ -179,7 +179,7 @@ pjdhiro は、止観を二つのものにたとえています。
 
 pjdhiro は、リソとハドソンのエニアグラムを使います。心の概念を人と分け合うのに、実践でいちばん役に立った見方だ、と pjdhiro は見ています。<!--出どころ:発言 2026-12-10-->
 
-リソとハドソンの本は、『[Personality Types: Using the Enneagram for Self-Discovery](https://archive.org/details/personalitytypes0000riso)』改訂版（Houghton Mifflin、1996。Internet Archive の貸し出しで読めます）です。日本語では、『[新版 エニアグラム【基礎編】 自分を知る9つのタイプ](https://www.amazon.co.jp/dp/4041073170)』（KADOKAWA）で読めます。
+pjdhiro が使うのは、この一冊です：ドン・リチャード・リソ、ラス・ハドソン『[新版 エニアグラム【基礎編】 自分を知る9つのタイプ](https://www.amazon.co.jp/dp/4041073170)』（KADOKAWA）。ほかのリソの本ではありません。<!--出どころ:発言 2026-12-11-->
 
 #### 九つの型 × 九つのレベル ＝ 81 の状況
 
