@@ -44,8 +44,9 @@ run "pd：pjdhiro の言葉の出どころの印の書き方" python3 -I scripts
 run "pd：デザインフローの図の JSON が正本の md と合う" python3 -I pd/scripts/build-design-flow-json.py --check
 run "pd：デザインフローの図の静的な写し" node pd/scripts/build-design-flow-static.mjs --check
 # HOME の木（章のカード・棚・探索ログの窓）が pd/reader/ の独立ページを全部指しているか（工事中も含む。pjdhiro 2026-12-10）
-# サイト内検索の索引（pd/src/content/search-index.json）が今の読み物と合うか。作るのは build-reader-lp.py の終わり（2026-12-10）
-run "pd：サイト内検索の索引が今のページと合う" python3 -I pd/scripts/build-search-index.py --check
+# サイト内検索の索引（pd/src/content/search-index.json と本文の索引 pd/src/content/search-body/*.json）が今の読み物と合うか。
+# 無くなったページの本文の索引が残っていても止める。作るのは build-reader-lp.py の終わり（2026-12-10）
+run "pd：サイト内検索の索引（題・見出し・本文）が今のページと合う" python3 -I pd/scripts/build-search-index.py --check
 run "pd：HOME の木が独立ページを網羅" python3 -I pd/scripts/home-coverage-check.py
 run "pd：src の JavaScript の構文" bash -c 'git ls-files -z "pd/src/*.js" "pd/src/*.mjs" | xargs -0 -n1 node --check'
 run "pd：wiki の孤立ページ・不在の出典・旧用語" bash -c 'cd pd && node scripts/wiki-lint.mjs --check --quiet'

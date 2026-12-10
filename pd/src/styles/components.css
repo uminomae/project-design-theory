@@ -399,6 +399,39 @@
     color: var(--mid);
 }
 
+/* 結果の組の名（題・見出し／本文）と「さらに見る」 */
+.site-find__group {
+    padding: 0.9rem 0.5rem 0.3rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    color: var(--mid);
+    border-bottom: 1px solid var(--glass-border-faint);
+}
+
+.site-find__more-item {
+    border-bottom: 1px solid var(--glass-border-faint);
+}
+
+.site-find__more {
+    display: block;
+    width: 100%;
+    padding: 0.6rem 0.5rem;
+    border: 0;
+    background: none;
+    color: var(--navy);
+    font: inherit;
+    font-size: 0.8rem;
+    text-align: left;
+    cursor: pointer;
+}
+
+.site-find__more:hover,
+.site-find__more:focus-visible {
+    background: var(--glass-bg-medium);
+    outline: none;
+    box-shadow: inset 2px 0 0 var(--navy);
+}
+
 .site-find__link mark {
     background: rgba(255, 214, 102, 0.45);
     color: inherit;
