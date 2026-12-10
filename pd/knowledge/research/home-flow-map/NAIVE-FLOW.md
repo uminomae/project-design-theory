@@ -61,7 +61,7 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | バックミラーだけ見ながら車を運転するなら、恐怖…↗ | Driving with only the rear-view mirror: fear…↗ | reader/no-road-ahead.html#nr-plan | 650 | 610 |  | 10 |  |  | middle |  |  | 見方 | バックミラーだけ見ながら車を運転するなら、恐怖ですからね。計画の必要性をマクルーハンで解くと、そういうことかなと。怖いからなんとかしたい、という支配欲や防衛。 |
 | 現場に一冊だけ持っていくなら↗ | If I could take only one book to the site↗ | reader/stages-defense.html#overview | 650 | 565 |  | 10 |  |  | middle |  |  | 見方 | もしもプロジェクトの現場に一冊だけ本を持っていくとしたら、リソのエニアグラムのタイプごとに9段階の健全度での特徴的な現象が記載されている本を選びます。 |
-| 心理の現状を、<br>どう分析するか↗ | How to analyze<br>the psyche<br>as it is↗ | reader/psyche-asis.html | 590 | 336 |  | 9 | 8 |  | end |  |  |  |  |
+| 心理環境の<br>現状分析↗ | Analyzing the<br>psychological<br>environment↗ | reader/psyche-asis.html | 590 | 336 |  | 9 | 8 |  | end |  |  |  |  |
 | 構想は、<br>叡智かも、<br>心理防衛かも↗ | Envisioning:<br>wisdom, or<br>defense↗ | reader/love-driven-dev.html#ldd-housekeeper | 590 | 408 |  | 9 |  |  | end |  |  | 見方 | 構想は叡智のような素晴らしいものかもしれない、ただの心理防衛かもしれない、行動の先に生まれるかもしれない。 |
 | DFS が、条件を<br>変えて連続する↗ | DFS after DFS,<br>new conditions↗ | reader/julia-potential.html#jp-rec-out | 590 | 496 |  | 9 | 8 |  | end |  |  | 見方 | DFS（深さ優先探索）の先で見つけたら、そこから、条件やパラメータを変えて、次の探索が違うツリーに対して始まるんじゃないかな。DFS に DFS が入れ子になっている、ということです。DFS を一回やって人生が終わり、ではないよね。 |
 | 思考や心理にも、脆弱性↗ | Minds are vulnerable too↗ | reader/capacity-after-ai.html#ca-site | 656 | 229 |  | 10 |  |  |  |  |  | 見方 | 思考や心理にも脆弱性があります。不安を煽って買わせる消費や、期待を煽るバズワード。そうしたものに、他者の侵入を許してきた。人類に共通するものなのかもしれません。いずれにせよ、取り繕いはいずれバレてくる。IT だけの話ではなさそうです。「Love駆動開発」は、そうした脆弱性を見つけるウイルス検知プログラムのように役立てばと願って作っていました。まずは私自身をデバッグしつつ。 |

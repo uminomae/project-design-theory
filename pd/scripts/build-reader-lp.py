@@ -916,7 +916,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 心理の現状を、どう分析するか（工事中・素朴体験論）。pjdhiro の心の現状分析のやり方（止観・81 の状況・穴と圧・力動の三軸）を並べる（2026-12-10）。
+        # 心理環境の現状分析 — pjdhiro の実践の一事例（工事中・素朴体験論）。pjdhiro の心の現状分析のやり方（止観・81 の状況・穴と圧・力動の三軸）を並べる（2026-12-10）。
         # HOME・棚・サイトマップに載せない。Love駆動開発の章「段階と性格で、信頼と安心の見え方は、どう変わるか」からリンクする
         ROOT / "knowledge/research/psyche-asis/READER-psyche-asis.md",
         ROOT / "scripts/reader-psyche-asis-template.html",

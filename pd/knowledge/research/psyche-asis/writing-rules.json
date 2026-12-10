@@ -1,5 +1,5 @@
 {
-  "title": "心理の現状を、どう分析するか の入れ物ごとの文章の決まり",
+  "title": "心理環境の現状分析 — pjdhiro の実践の一事例 の入れ物ごとの文章の決まり",
   "version": "2026-12-10",
   "about": "概念ページの様式（pd/knowledge/research/concept-pages/concept-page-format.json）の、入れ物（コンテナ）版。様式が部品の並びと必ず置くかを持つのに対し、ここは入れ物（id・クラス・印）ごとに、文体と組み立ての決まりを持つ。スタイルシートのように、セレクタ（selector）に決まりを付ける。正本は pd/knowledge/research/psyche-asis/READER-psyche-asis.md。ページ全体を包む決まりは、今までどおり docs/rules/stance.md・writing.md が正本で、ここには写さず rule で指す。入れ物を直す・足す前に、その入れ物の行と、包む行（page と、要素のクラス・印の行）を読む。新しい決まりが出たら、同じ作業でここに足す。決まりは一般にした一行で書き、発言の原文と場面は書かない（2026-12-10）。",
   "cascade": "page → 要素のクラス・印 → 章の id の順に重ねる。食い違えば、狭いほう（章の id）を先にする。",
