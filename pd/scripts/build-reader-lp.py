@@ -916,6 +916,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 心理の現状を、どう分析するか（工事中・素朴体験論）。pjdhiro の心の現状分析のやり方（止観・81 の状況・穴と圧・力動の三軸）を並べる（2026-12-10）。
+        # HOME・棚・サイトマップに載せない。Love駆動開発の章「段階と性格で、信頼と安心の見え方は、どう変わるか」からリンクする
+        ROOT / "knowledge/research/psyche-asis/READER-psyche-asis.md",
+        ROOT / "scripts/reader-psyche-asis-template.html",
+        ROOT / "reader/psyche-asis.html",
+        "flow",
+    ),
+    (
         # 人間関係のスキル（工事中・道案内）。人と関わる力を、このサイトのどのページで読むかのハブ。概念ページではない。
         # PMBOK ガイド第 7 版の 2.2.4.4 は入口の一つ（2026-12-08）。HOME・棚・サイトマップには載せない
         ROOT / "knowledge/research/interpersonal-skills/READER-interpersonal-skills.md",
