@@ -184,14 +184,6 @@ pjdhiro は、止観を二つのものにたとえています。
 
 </div>
 
-<strong>pjdhiro の見方：</strong>三つを使っているときのやり方のイメージは、次のページです。<!--出どころ:発言 2026-12-10-->
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="fear-stages-personality.html#守りたい穴ごとに同じ言葉はどう聞こえるか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">守りたい穴ごとに、同じ言葉はどう聞こえるか</span><span class="reader-linkcard__sub">同じ言葉が、穴ごとにどう届くかを試しに組んだ表。強い圧のもとで前の反応に戻るときの仮説も、同じページにあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html</span></span>
-</a>
-</div>
-
 pjdhiro は、リソとハドソンのエニアグラムを使います。心の概念を人と分け合うのに、実践でいちばん役に立った見方だ、と pjdhiro は見ています。<!--出どころ:発言 2026-12-10-->
 
 #### 九つの型 × 九つのレベル ＝ 81 の状況
@@ -312,6 +304,14 @@ ICD-11 の分類を紹介した論文は、重さと特性を分けた理由を�
 出典：[Bach & First (2018)](https://doi.org/10.1186/s12888-018-1908-3) *BMC Psychiatry* 18:351（[PMC6206910](https://pmc.ncbi.nlm.nih.gov/articles/PMC6206910/) の本文で確認。要旨・節「Background」「Application of severity and traits in clinical treatment」）／[Lingiardi & McWilliams (2015)](https://doi.org/10.1002/wps.20233) *World Psychiatry* 14(2):237–239（[PMC4471982](https://pmc.ncbi.nlm.nih.gov/articles/PMC4471982/) の本文で確認。pp.237–239）
 
 </details>
+
+三つを重ねて使うときのイメージに近いものとして、次のページもあります。<!--出どころ:発言 2026-12-10-->
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="fear-stages-personality.html#守りたい穴ごとに同じ言葉はどう聞こえるか">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">守りたい穴ごとに、同じ言葉はどう聞こえるか</span><span class="reader-linkcard__sub">同じ言葉が、穴ごとにどう届くかを試しに組んだ表。強い圧のもとで前の反応に戻るときの仮説も、同じページにあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html</span></span>
+</a>
+</div>
 
 <details><summary>出典</summary>
 
