@@ -113,9 +113,6 @@ pjdhiro は、止観を二つのものにたとえています。
 <a class="reader-linkcard glow-link" href="personality.html#エニアグラムは心の守り方の型として書かれてきた">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">性格とは</span><span class="reader-linkcard__sub">九つの型と根の恐れの表と、第三部に九つの健全さのレベルの名前があります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/personality.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="protected-holes.html#型とレベルを掛けた見取り">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れの種類とは</span><span class="reader-linkcard__sub">型は一人の中で出方が変わり、レベルは日ごと上下する、という読み方。81 の升を埋める章は工事中です</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/protected-holes.html</span></span>
-</a>
 </div>
 
 #### 簡易には、発達の段階で
@@ -130,7 +127,7 @@ pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分
 
 <details><summary>出典</summary>
 
-原典は、ほかの読み物で本文を確かめたものを引いています。型を守りの型とする説明＝アレクサンダーとシュニプケの解説・Hook et al. (2021)／下がると防衛的になり、上がると囚われがゆるむ＝The Enneagram Institute「How the Enneagram System Works」の「The Levels of Development」の節（この二つは、上のカードの「性格とは」に訳と出典）／レベルは日ごと刻々と上下する＝Riso & Hudson (1996) 第 13 章 pp.419–420（上のカードの「恐れの種類とは」に出典）
+原典は、ほかの読み物で本文を確かめたものを引いています。型を守りの型とする説明＝アレクサンダーとシュニプケの解説・Hook et al. (2021)／下がると防衛的になり、上がると囚われがゆるむ＝The Enneagram Institute「How the Enneagram System Works」の「The Levels of Development」の節（この二つは、上のカードの「性格とは」に訳と出典）／レベルは日ごと刻々と上下する＝Riso & Hudson (1996) 第 13 章 pp.419–420（「恐れの種類とは」に出典）
 
 </details>
 
