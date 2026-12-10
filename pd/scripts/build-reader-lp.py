@@ -1576,6 +1576,8 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import concept_pages_markup
     body_md, cp_files = concept_pages_markup.expand(body_md)
     date_paths += [str(p) for p in cp_files]
+    # pjdhiro の言葉の出どころの印 <!--出どころ:…--> は、公開の HTML に出さない（scripts/check-voice-source.py・2026-12-10）
+    body_md = re.sub(r"<!--出どころ:.*?-->", "", body_md)
     rmap = RELEASE_MAPS.get(OUT.name)
     if rmap:
         date_paths.append(str(rmap[1]))

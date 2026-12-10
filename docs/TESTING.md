@@ -28,6 +28,7 @@
 | 規約：毎回読む芯が正本と一致 | `docs/rules/stance-core.md`・`corrections-core.md` が、正本の `stance.md`・`corrections.md` から作り直したものと同じか。正本だけを直して芯を作り直し忘れると落ちる | 新しく書いた（`scripts/rules-core.py --check`・2026-11-19・付箋帳 i20261118130216b6l） |
 | pd：読み物の版番号 | Love駆動開発と心理的安全性とはの題の隣の版（1.xxx）が、正本とテンプレートに触れた commit の数と合うか（`pd/scripts/reader_version.py`）。1.500 に届いたら、2.x にするかを pjdhiro に諮る知らせを出す（2026-11-13） | 新しく足した |
 | pd：引用カードの前の文脈 | 対話の形の読み物（いまは Love駆動開発の正本 md）で、pjdhiro の発言の引用カードの直前（空行を除く）が、見出し・畳みの題・組む道具の印（`<!--OPEN-->` など）になっていない。発言の前に、なぜその発言が出たのかが分かる文を置く（`docs/rules/writing.md` §5 の 10）。直前に文があっても唐突なことはあるので、通して読む確かめは残る | 新しく書いた（`scripts/check-quote-context.mjs`・型 R の繰り返し・2026-11-10・#96） |
+| pd：pjdhiro の言葉の出どころの印の書き方 | md の `<!--出どころ:…-->` が、決まった三つの形（付箋の id・発言の日付・decisions の決めた日）のどれか。新しく足したカードと「pjdhiro は〜と見ています」に印が無いのを止めるのは `.githooks/pre-commit`（差分で見る。前からあるものは止めない）。印は読み物の組み立てで消え、公開の HTML に出ない | 新しく書いた（`scripts/check-voice-source.py`・型 H・2026-12-10） |
 | pd：wiki の孤立ページ・不在の出典・旧用語 | 公開する wiki の孤立ページ・出典のパス・使わなくなった用語。`--check` で報告を書き換えずに見る | project-design の `wiki-lint` |
 | pd：wiki が読めない原典を出典にしていない | 取れない原典を、wiki の出典ページが読んだことにしていない | project-design の `wiki-access-lint`（pd#114・cs#252） |
 | pd：wiki の古いページ（知らせるだけ） | 出典が `compiled` 日より後に変わった wiki のページの数。止めない。一覧は `pd/wiki/health/freshness-report.md` | project-design の `wiki-lint` の WL-3 を、git の日付で比べるように作り直した（2026-11-10） |

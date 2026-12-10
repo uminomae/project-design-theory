@@ -3,6 +3,12 @@
 top="$(git rev-parse --show-toplevel)"
 "$top/scripts/publish-check.sh" || exit 1
 
+# 新しく足す pjdhiro の言葉のカードと「pjdhiro は〜と見ています」に、出どころの印があるか（型 H・2026-12-10）。
+# 前からあるものは止めない。新しいかどうかは差分で見る（中身は scripts/check-voice-source.py）。
+if [ -f "$top/scripts/check-voice-source.py" ]; then
+  (cd "$top" && python3 -I scripts/check-voice-source.py) || exit 1
+fi
+
 # 毎回読む芯（docs/rules/stance-core.md・corrections-core.md）を、正本を入れる commit で作り直して一緒に入れる。
 # 正本だけを直して芯を作り直し忘れ、develop の check.sh が落ちたため（2026-11-19・0b1cc772 のあと）。
 if [ -f "$top/scripts/rules-core.py" ] && git diff --cached --name-only | grep -qE '^docs/rules/(stance|corrections)\.md$'; then
