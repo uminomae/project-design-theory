@@ -1,5 +1,7 @@
 # 心理の現状を、どう分析するか
 
+<!--文章の決まり：入れ物（id・クラス・印）ごとの文体と組み立ては writing-rules.json。直す前に、触る入れ物の行を読む-->
+
 <div class="reader-lead glow-card" id="pa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>目の前の人や自分の心は、いま、どんな状態にあるのか。pjdhiro が現場でそれを見るときのやり方を、本人の言葉を起点に並べたページです。あくまで一つの事例で、pjdhiro のやり方です。</p>
 <p>流れは四つです。止観で前提を 0 にそろえ、エニアグラムの型と健全さのレベルに照らし、穴と圧から心の処理の状況を推測し、力動の三つの軸で因子に分けます。ここまでが分析です。</p>
@@ -299,9 +301,6 @@ pjdhiro は、四つで分析を止めています。第二部では、分析の
 <a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-words">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：心の言葉</span><span class="reader-linkcard__sub">信頼・安心のような心の言葉の、受け取られ方の違い</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
-</a>
-<a class="reader-linkcard glow-link" href="susumekata.html#教科書どおりに進め方から見直そうと言うと">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン概論：教科書どおりに「進め方から見直そう」と言うと</span><span class="reader-linkcard__sub">正しい言い方が、受け容れられないときの例</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html</span></span>
 </a>
 </div>
 

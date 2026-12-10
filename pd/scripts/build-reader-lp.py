@@ -1594,6 +1594,8 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     date_paths += [str(p) for p in cp_files]
     # pjdhiro の言葉の出どころの印 <!--出どころ:…--> は、公開の HTML に出さない（scripts/check-voice-source.py・2026-12-10）
     body_md = re.sub(r"<!--出どころ:.*?-->", "", body_md)
+    # 入れ物ごとの文章の決まり（writing-rules.json）を指す印 <!--文章の決まり：…--> も、公開の HTML に出さない（2026-12-10）
+    body_md = re.sub(r"<!--文章の決まり：.*?-->\n?", "", body_md)
     rmap = RELEASE_MAPS.get(OUT.name)
     if rmap:
         date_paths.append(str(rmap[1]))
