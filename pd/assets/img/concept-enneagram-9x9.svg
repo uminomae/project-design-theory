@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1052" width="1600" height="1052" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1072" width="1600" height="1072" role="img" aria-labelledby="t d">
 <title id="t">九つの型 × 九つのレベル（模式図）</title>
-<desc id="d">横に九つの型、縦に健全さの九つのレベル。升に文は入れず、下のレベルほど色を濃くして、囚われが強いことを見せる。</desc>
-<rect width="1600" height="1052" fill="#ffffff"/>
+<desc id="d">横に九つの型、縦に健全さの九つのレベル。升には、リソとハドソンが型ごとに各レベルの節に付けた題を、例として三つだけ短い日本語にして入れた。ほかの升は空けてある。下のレベルほど色を濃くして、囚われが強いことを見せる。</desc>
+<rect width="1600" height="1072" fill="#ffffff"/>
 <style>text{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif}</style>
 <text x="40" y="58" font-size="34" fill="#0f172a" font-weight="500">九つの型 × 九つのレベル（模式図）</text>
 <text x="340" y="118" font-size="18" font-weight="600" fill="#2e3a6e">1　完璧を求</text>
@@ -211,6 +211,13 @@
 <line x1="1418" y1="892" x2="1418" y2="956" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
 <line x1="330" y1="892" x2="1554" y2="892" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
 <text x="316" y="930.0" font-size="17" fill="#0f172a" text-anchor="end">9　病的な破壊</text>
+<g font-size="13" text-anchor="middle">
+<text x="398" y="856" fill="#ffffff">取り憑かれた</text>
+<text x="398" y="873" fill="#ffffff">偽善者</text>
+<text x="534" y="481" fill="#0f172a">思いやる人</text>
+<text x="1078" y="664" fill="#0f172a">揺れる</text>
+<text x="1078" y="681" fill="#0f172a">悲観家</text>
+</g>
 <path d="M116 386 H104 V566 H116" fill="none" stroke="#2e3a6e" stroke-width="2"/>
 <text x="92" y="483.0" font-size="19" font-weight="600" fill="#2e3a6e" text-anchor="end">健全</text>
 <path d="M116 578 H104 V758 H116" fill="none" stroke="#2e3a6e" stroke-width="2"/>
@@ -220,6 +227,7 @@
 <text x="92" y="867.0" font-size="19" font-weight="600" fill="#2e3a6e" text-anchor="end">不健全</text>
 <line x1="324" y1="764" x2="1560" y2="764" stroke="#0f172a" stroke-width="3"/>
 <rect x="330" y="380" width="1224" height="576" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
-<text x="330" y="996" font-size="17" fill="#334155">↓ 下のレベルほど色が濃い：自我と防衛の構造への囚われが強い（升の中は空けてある）</text>
+<text x="330" y="996" font-size="17" fill="#334155">↓ 下のレベルほど色が濃い：自我と防衛の構造への囚われが強い（升の題は例を三つだけ。全部は本で）</text>
 <text x="330" y="1026" font-size="13" fill="#94a3b8">レベルの名前：エニアグラム研究所の解説「How the Enneagram System Works」（リソとハドソン）を訳したもの</text>
+<text x="330" y="1048" font-size="13" fill="#94a3b8">升の題（例）：Riso &amp; Hudson (1996) の型の章の、各レベルの節の題を訳したもの</text>
 </svg>
