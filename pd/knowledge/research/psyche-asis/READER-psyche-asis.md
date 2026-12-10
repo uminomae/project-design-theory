@@ -5,7 +5,7 @@
 <div class="reader-lead glow-card" id="pa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>目の前の人や自分の心は、いま、どんな状態にあるのか。pjdhiro が現場でそれを見るときのやり方を、本人の言葉を起点に並べたページです。あくまで一つの事例で、pjdhiro のやり方です。</p>
 <p>流れは四つです。止観で前提を 0 にそろえ、エニアグラムの型と健全さのレベルに照らし、穴と圧から心の処理の状況を推測し、力動の三つの軸で因子に分けます。ここまでが分析です。</p>
-<p>このページは pjdhiro の素朴体験論です。🚧 工事中で、分析のあとの対処の章は、関わりそうなページの案内だけです。</p>
+<p>このページは pjdhiro の素朴体験論です。🚧 工事中です。このページは現状分析までで、対処に役立つページは、関連リンクで紹介するだけです。</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>このページは、診断の手引きでも、人を判定する手順書でもありません。分かったつもりになるのが、いちばん危うい使い方です。分からないまま曖昧さに耐えるほうが、健全です。</p>
@@ -25,7 +25,7 @@ pjdhiro のやり方は、四つの見方を重ねるものです。
 ここまでが分析です。どの見方にも、このサイトに詳しい独立ページがあります。
 </div>
 
-<details><summary>要点 — 前提・照らす・推測する・分ける・対処・読み違えやすいところ</summary>
+<details><summary>要点 — 前提・照らす・推測する・分ける・対処に役立つページ・読み違えやすいところ</summary>
 
 <div class="tablefit cols-2">
 
@@ -34,14 +34,12 @@ pjdhiro のやり方は、四つの見方を重ねるものです。
 | 照らす | エニアグラムの九つの型（根の恐れと囚われ）と、型の中の九つの健全さのレベルを掛けた、81 の状況に照らす |
 | 推測する | 守りたい穴・脆弱性と耐性・ストレスなどの圧から、情報処理と感情処理のいまの状況を推測する。推測したものは推測と明記する |
 | 分ける | 「悪と弱」「自と他」「防衛と制御」の三つの軸で、因子に分ける |
-| 対処 | 🚧 工事中。自分の側は感情処理の流れで、言葉の側は受け止め方を確かめて誤解を解き、進め方では受け容れやすい概念の解釈を選ぶ。並べ方と材料の当て方は推測 |
+| 対処に役立つページ | このページは現状分析まで。対処（受容する、不安とともにあることを支える、など）に役立つページは、関連リンクで紹介するだけ |
 | 読み違えやすいところ | 四つを手順と読むこと。型を人の種類と、レベルを人の格付けと読むこと。推測した状況を、事実と読むこと |
 
 </div>
 
 </details>
-
-<!--PART:第一部|心の現状を分析する-->
 
 ## pjdhiro のやり方は、四つの見方を重ねる
 
@@ -175,6 +173,7 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 - 守りたい穴に近い言葉は、同じ言葉でも、別のものとして届くかもしれない
 - 圧が耐性を超えていれば、言葉の受け取り方も、感情の扱い方も、防衛の側へ寄るかもしれない
+- 発達の段階によっても、何が脅威に見え、どう守るかが変わる（段階ごとの不安と防衛は、前の章の小窓に）
 
 推測したものは、事実ではありません。
 
@@ -261,55 +260,32 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 
 <!--TURN-->
 
-<a id="pa-analysis-end"></a>第一部では、四つの見方を重ねて、心の現状を分析しました。得られるのは、その人の、その時の状態の見立てです。次に見たときには、変わっているかもしれません。分かるのは状態の変化で、その人が何者かではありません。
+<a id="pa-analysis-end"></a>ここまでで、四つの見方を重ねて、心の現状を分析しました。得られるのは、その人の、その時の状態の見立てです。次に見たときには、変わっているかもしれません。分かるのは状態の変化で、その人が何者かではありません。
 
-pjdhiro は、四つで分析を止めています。第二部では、分析のあと、どう関わるかを見ます。
+pjdhiro は、四つで分析を止めています。対処に役立つページは、次の関連リンクで紹介します。
 
 <!--/TURN-->
 
-<!--PART:第二部|分析のあと、どう関わるか-->
-
-## 手がかりごとに、関わりそうなページ
+## 関連リンク：対処に役立つページ
 
 <!--OPEN-->
 
-<a id="pa-response"></a>🚧 工事中です。対処は、まだ探索の途中です。今は、関わりそうなページを、手がかりごとに案内するだけです。どの順で使うかは、決めていません。<!--出どころ:付箋 i202612100222109ob-->
-
-#### 受容し、不安とともにあることを支える
-
-pjdhiro は、対処の方法として、次のようなことを挙げています。<!--出どころ:発言 2026-12-10-->
-
-- 受容する
-- 不安とともにあることを、支える
+<a id="pa-response"></a>このページは、現状分析までです。分析のあとの対処には、たとえば、受容すること、不安とともにあることを支えることがあります。<!--出どころ:発言 2026-12-10--> 対処に役立つページを、関連リンクとして紹介します。
 
 <strong>pjdhiro の場合：</strong>コピーするかのように、自他境界を超えて融合的な状態で感じるものを、自らのもののように消化する、という対処をしています。消化は、受容などの、なるべく健全な制御で行います。それが良いのかは分かりませんが、読者の参考になれば。<!--出どころ:発言 2026-12-10-->
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="anxiety.html#守りに戻るか向き合い続けるか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">不安とは：守りに戻るか、向き合い続けるか</span><span class="reader-linkcard__sub">不安が湧いたあと、守りに戻らずに向き合い続けるための支え（新田の制御、シャインの心理的な安全）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/anxiety.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">不安とは：守りに戻るか、向き合い続けるか</span><span class="reader-linkcard__sub">不安とともにあることを支えるときに。不安が湧いたあと、守りに戻らずに向き合い続けるための支え</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/anxiety.html</span></span>
 </a>
-</div>
-
-#### 自分の反応を観て、人の感情と自分の感情を分ける
-
-<div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="emotional-processing.html#ep-flow-table">
 <img class="reader-linkcard__thumb" src="../assets/ogp/emotional-processing.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは</span><span class="reader-linkcard__sub">感情処理の流れと六つの要素、pjdhiro の実践「在る、分ける」</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは</span><span class="reader-linkcard__sub">自分の反応を観て、人の感情と自分の感情を分けるときに。感情処理の流れと、pjdhiro の実践「在る、分ける」</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="interpersonal-skills.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">人間関係のスキル</span><span class="reader-linkcard__sub">言葉の受け止め方を確かめ、誤解を解くときに。人と関わるときに要る力</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/interpersonal-skills.html</span></span>
 </a>
 </div>
-
-#### 言葉の受け止め方を確かめ、誤解を解く
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="susumekata.html#何が失われないかを先に伝える">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン概論：何が失われないかを先に伝える</span><span class="reader-linkcard__sub">変える話の前に、変わらないものを伝える</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html</span></span>
-</a>
-</div>
-
-#### 相手が信頼し受け容れやすい概念の解釈を選ぶ
-
-案内できるページは、まだありません。
 
 <!--PART:巻末-->
 
@@ -318,7 +294,6 @@ pjdhiro は、対処の方法として、次のようなことを挙げていま
 - 耐性を、一つの概念として独立したページにするか。止観・自他の境・固着・体力や体調・回復の機会のような事柄が、どう重なるのか。
 - 81 の升の中身。本で確かめてから入れる（「[恐れの種類とは](protected-holes.html#型とレベルを掛けた見取り)」）。
 - 三つの軸に、新田のほかの理論の着眼点も置けるのか（試作で試している途中）。
-- 発達の段階（クック＝グロイターほか）は、この四つの流れのどこに入るのか。
 
 ## このページの作り方
 
