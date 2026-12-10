@@ -446,9 +446,15 @@ pjdhiro は、メタ認知を、次のように見ています。<!--出どこ�
 - 自分と人を、考え・信じ・願う者として思い描く力は、年齢で自然に備わるものではない。早い時期の人との関係の質に根ざして育つ
 - 境界性パーソナリティ障害では、ストレスの下で、この力が消えたように見えやすい
 
+心の中を指さして見る、という所では、ほかの臨床の手立ても近くにあります。
+
+- **認知行動療法**：考えや感じに気づき、それと自分を同じものと見なさなくなる力を、脱中心化と呼ぶ（一つめの章の畳み「臨床では — 脱中心化」）
+- **感情のラベリング**：いま感じている感情に言葉で名前を付けると、扁桃体の働きが弱まった、という実験がある（リーバーマンたち 2007）。意図しなくても働く感情の調整と呼ばれる（トーレとリーバーマン 2018。「感情の処理とは」）
+- **森田療法**：精神科医の森田正馬は、ある感覚に注意を集めるほどその感覚が鋭くなり、感覚と注意が互いに強め合うことを、精神交互作用と呼んだ。苦しみを大きくするのは、不安そのものより、不安を取り除こうとすることだ、と見た（「不安とは」）
+
 このページでは、自己の対象化の力が育ちで違う所と、強い苦しさの中で働きにくくなる所を重ねて見ています。同じものではありません。この出典は、境界性パーソナリティ障害の治療（メンタライゼーションに基づく治療）を説明する論文で、このページのメタ認知と同じものとは書いていません。
 
-出典：[Bateman & Fonagy (2010)](https://doi.org/10.1002/j.2051-5545.2010.tb00255.x) "Mentalization based treatment for borderline personality disorder", *World Psychiatry* 9(1):11–15（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2816926/)で確認。p.11、節「What is mentalization?」）
+出典：[Bateman & Fonagy (2010)](https://doi.org/10.1002/j.2051-5545.2010.tb00255.x) "Mentalization based treatment for borderline personality disorder", *World Psychiatry* 9(1):11–15（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2816926/)で確認。p.11、節「What is mentalization?」）／[Lieberman, Eisenberger, Crockett, Tom, Pfeifer & Way (2007)](https://doi.org/10.1111/j.1467-9280.2007.01916.x) *Psychological Science* 18(5):421–428（「感情の処理とは」で本文を確認。[Wayback の記録](https://web.archive.org/web/20130824063625/http://www.scn.ucla.edu/pdf/AL(2007).pdf)）／[Torre & Lieberman (2018)](https://doi.org/10.1177/1754073917742706) *Emotion Review* 10(2):116–124（「感情の処理とは」で本文を確認。[Wayback の記録](https://web.archive.org/web/20220728203644/https://journals.sagepub.com/doi/pdf/10.1177/1754073917742706)）／森田正馬 (1928)『神經質ノ本態及療法』吐鳳堂書店（「不安とは」で本文を確認。[国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/1049833)）
 
 </details>
 
