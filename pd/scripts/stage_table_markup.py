@@ -9,6 +9,8 @@
 - <!--STAGE-TABLE:名前-->：推測の無い段階の表（tables[名前]）。表を包む div は正本 MD の側に書く。
 - <!--WORD-PEEK:id-->・<!--WORD-PEEKS:id,id-->（2026-12-07・Love駆動開発）：まとめのページの言葉の表を小窓で開くリンク。
   PEEKS は箇条にして、まとめのページへのリンクを添える。題は JSON の title から取る。
+- 段階の受け取られ方の章（日本語の言葉の表、または <!--CP:stage-reception-->）には、章ごとに一度、一覧（まとめのページ）へ
+  飛ぶ一文を組む（LIST_LINK・2026-12-10）。正本 md に手で書かない。
 まとめのページの並べ替え（2026-12-07）：畳みに読み（yomi）・最終更新（rendered/word-<id>.md の git の履歴）・載っているページ
 （WORD-TABLE と WORD-PEEK の印を正本 md から拾う）・概念ページ（concept-pages.json の words）を持たせる。
 
@@ -471,13 +473,63 @@ def _keep(name, text, used):
     return text
 
 
+# 段階の受け取られ方の章から、まとめのページ（一覧）へ飛ぶ一文（2026-12-10・pjdhiro「一覧を見たいときにすぐ飛べるように」）。
+# 章ごとに一度だけ、章の最後の言葉の表のすぐ後に置く。表の無い章（工事中）は、<!--CP:stage-reception--> を手がかりに章の終わりに置く。
+# 一覧に出る言葉なら、その言葉の畳み（#msw-word-<id>）へ張る。写し（rendered/word-<id>.md）には入れない（日付を進めない）。
+LIST_LINK = "段階ごとの一覧は、[心の状態で言葉はどう誤解されるのか](mind-state-words.html{anchor})にあります。"
+LIST_MARK = re.compile(r"<!--MSW-LIST-LINK:([a-z0-9-]*)-->")
+STAGE_CP = "<!--CP:stage-reception-->"
+STAGE_HEADS = ("受け取られ", "段階によって", "段階ごと")
+HEADING = re.compile(r"^(#{1,6}) +(.+)$", re.M)
+SECTION = re.compile(r"^#{1,2} +", re.M)
+TAIL = re.compile(r"(?:\s*<!--PART:[^>]*-->)*\s*\Z")
+
+
+def _listed(w):
+    return w["lang"] == "ja" and w.get("summary") is not False
+
+
+def _place_list_links(md, data):
+    """章（# と ## の見出しで切る）ごとに、一覧へ飛ぶ一文の印を置く。英語の表と、受け取られ方でない表
+    （まとめに出さず、見出しにも受け取られ方の語が無いもの。進め方の部品の組み方など）には置かない"""
+    words = {x["id"]: x for x in data["words"]}
+    starts = [m.start() for m in SECTION.finditer(md)]
+    bounds = list(zip([0] + starts, starts + [len(md)]))
+    out = []
+    for a, b in bounds:
+        sec = md[a:b]
+        hits = []
+        for m in WORD.finditer(sec):
+            w = words.get(m.group(1))
+            if not w or w["lang"] != "ja":
+                continue
+            heads = [h.group(2) for h in HEADING.finditer(sec, 0, m.start())]
+            if _listed(w) or (heads and any(k in heads[-1] or k in heads[0] for k in STAGE_HEADS)):
+                hits.append(m)
+        if hits:
+            first = next((m.group(1) for m in hits if _listed(words[m.group(1)])), "")
+            end = hits[-1].end()
+            sec = sec[:end] + f"\n\n<!--MSW-LIST-LINK:{first}-->" + sec[end:]
+        elif STAGE_CP in sec:
+            t = TAIL.search(sec)
+            sec = sec[:t.start()] + "\n\n<!--MSW-LIST-LINK:-->" + sec[t.start():]
+        out.append(sec)
+    return "".join(out)
+
+
+def list_link(wid):
+    return LIST_LINK.format(anchor=f"#msw-word-{wid}" if wid else "")
+
+
 def expand(md):
     """md の印を表に置き換える。戻り値は (md, 日付を取るファイルの並び)。印が無ければ空の並び。"""
     if (not MARK.search(md) and not WORD.search(md) and SUMMARY not in md and FEATURES not in md
-            and not PEEK.search(md) and not PEEKS.search(md)):
+            and not PEEK.search(md) and not PEEKS.search(md) and STAGE_CP not in md):
         return md, []
     data = json.loads(DATA.read_text(encoding="utf-8"))
     used = []
+    md = _place_list_links(md, data)
+    md = LIST_MARK.sub(lambda m: list_link(m.group(1)), md)
     if SUMMARY in md:
         md = md.replace(SUMMARY, _keep("summary", summary_md(data, used), used))
     # 小窓で開くリンク（2026-12-07・Love駆動開発）。中身は まとめのページにあるので、日付を取る写しは持たない
