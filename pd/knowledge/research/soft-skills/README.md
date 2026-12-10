@@ -32,7 +32,7 @@ A1（新しく注目されている能力）は、名前を付けた側の原典
 | Messick, S. (1978) Potential Uses of Noncognitive Measurement in Education. ETS RB-78-09（雑誌の版は *J Educational Psychology* 1979, 71(3), 281–292） | 「非認知」を残りの側として定めた教育測定の早い例 | Wiley の PDF は 403。ETS の目録の要旨だけ |
 | Duckworth, A. L., & Yeager, D. S. (2015) Measurement matters. *Educational Researcher* 44(4), 237–251. DOI 10.3102/0013189X15584327（PMC4849415） | 質問紙・教員の評定・課題の三つの測り方と、それぞれの限り | PMC はブラウザの確かめの画面、Europe PMC は 403 |
 | Duckworth, A. L., ほか (2011) Role of test motivation in intelligence testing. *PNAS* 108(19), 7716–7720（PMC3093513） | ご褒美で知能検査の点が上がることのメタ分析・やる気が知能検査と人生の結果のつながりを混ぜること | PMC は確かめの画面、PNAS は 403。ページでは Kautz ら（2014）p.13 の紹介の範囲だけを書いた |
-| 国立教育政策研究所（2017）「非認知的（社会情緒的）能力の発達と科学的検討手法についての研究に関する報告書」 | 日本での「非認知」の呼び名の扱い・「社会情緒的」を並べる理由 | NIER の URL は国立国会図書館の WARP へ転送され、推した名前の PDF は WARP でも 404 |
+| 国立教育政策研究所（2017）「非認知的（社会情緒的）能力の発達と科学的検討手法についての研究に関する報告書」 | 日本での「非認知」の呼び名の扱い・「社会情緒的」を並べる理由 | NIER の URL は国立国会図書館の WARP へ転送され、推測した名前の PDF は WARP でも 404 |
 
 読める経路が見つかったら、Duckworth & Yeager 2015（測り方の三つ）と国研 2017（日本の呼び名）は、章を足す候補。
 

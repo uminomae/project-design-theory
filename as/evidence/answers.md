@@ -408,7 +408,7 @@ Seth（2013）と Barrett & Simmons（2015）は、体の内側の感じを、�
 - Russell（2003。本文照合済）：中核感情を、快不快（pleasure–displeasure）と覚醒（sleepy–activated）の値の溶け合った、意識に上りうる単純な感じと定義します（p.147、表 1）。人はその原因に直接には触れられず、あとから原因に帰せられることがある、と書きます（p.145）。
 - Panksepp（2011、*PLoS ONE*。本文照合済）：七つの一次の情動の系を「SEEKING, RAGE, FEAR, LUST, CARE, PANIC/GRIEF and PLAY」と書きます（p.1）。証拠の中心は動物の脳の電気刺激です。同じ年の別の総説（*Neuroscience & Biobehavioral Reviews*）は、一次の感情が生き延びられているかを動物に告げると書きますが、要旨までしか読めていません。
 - Adolphs（2017。本文照合済）：感情の神経科学が、機能の状態と、その意識された経験、情動の概念を混同していることがいちばんの課題だ、と書きます（「How to get confused about emotions」の節）。
-- LeDoux（2012。本文照合済・PMC の著者稿）：生存の回路は「at a minimum, circuits involved in defense, maintenance of energy and nutritional supplies, fluid balance, thermoregulation, and reproduction」を含む、と書きます（「Survival Circuits」の節）。「Survival circuit functions are not causally related to emotional feelings, but obviously contribute to these, at least indirectly」（要旨）。行動の似かたから動物の主観の感じを推すことは科学では正当化しにくい、と Panksepp の試みを批判します（「Survival Circuits and Human Feelings」の節）。
+- LeDoux（2012。本文照合済・PMC の著者稿）：生存の回路は「at a minimum, circuits involved in defense, maintenance of energy and nutritional supplies, fluid balance, thermoregulation, and reproduction」を含む、と書きます（「Survival Circuits」の節）。「Survival circuit functions are not causally related to emotional feelings, but obviously contribute to these, at least indirectly」（要旨）。行動の似かたから動物の主観の感じを推し量ることは科学では正当化しにくい、と Panksepp の試みを批判します（「Survival Circuits and Human Feelings」の節）。
 - Mobbs ら（2019。本文照合済）：恐れを、意識された経験と別の機能の状態と定義する立場（Adolphs）、外の脅威から身を守る神経と行動の系と定義する立場（Fanselow）が、LeDoux と並んで述べられ、定義は一つにまとまっていません。
 
 </details>
@@ -1246,7 +1246,7 @@ Seth（2013）と Barrett & Simmons（2015）は、体の内側の感じを、�
 体の調整が他者とのやり取りから始まる、と書く論（理論の提案の段）：
 
 - Fotopoulou & Tsakiris（2017）：体を持つ主体であることの感じが、乳児期とそれ以降の他者との体のやり取りで形づくられる、という主張を、著者自身が「radical claim」と呼びます（著者稿 p.2）。心拍などの内受容の気づき（interoceptive awareness）は「later, cognitive acquisitions」だと書きます（pp.2–3）。扱うのは乳児期の数か月から数年です。
-- Ciaunica ら（2021）：胎内の時期を、二つの体が共同で調整する時期（co-homeostasis）として書き、胎児がどれだけ先を見込む調整（allostatic control）を持つかは「unknown」で、恒常性の仕組みが主で、先を見込む調整の負荷の多くは母の体にかかると推します（「From Co-Embodiment to Co-Homeostasis」の節）。扱うのは胎内の 9 か月です。
+- Ciaunica ら（2021）：胎内の時期を、二つの体が共同で調整する時期（co-homeostasis）として書き、胎児がどれだけ先を見込む調整（allostatic control）を持つかは「unknown」で、恒常性の仕組みが主で、先を見込む調整の負荷の多くは母の体にかかると推測します（「From Co-Embodiment to Co-Homeostasis」の節）。扱うのは胎内の 9 か月です。
 - 最小限の自己は生まれつき区別されている、という反論（Zahavi & Rochat 2017）は、目標の論文の著者の応答の紹介でしか読めていません（根拠に数えない）。
 
 時間の尺度：同期の研究のミリ秒から分のやり取りと、体の調整の論の胎内・乳児期の発達は、別の尺度です。同期を本人の感じと突き合わせた研究は、短い評定（映像を見ながらの刻々の評定と、やり取りのあとの評定）を使っていて、面接で細かく聞いた研究ではありません。
@@ -1301,7 +1301,7 @@ Seth（2013）と Barrett & Simmons（2015）は、体の内側の感じを、�
 - Seth & Friston（2016）：内受容の推論を直接示す証拠は「still to be uncovered」と書きます（序）。欠損駆動思考の調べの記録。
 - Camara ら（2025）：心拍に伴う脳の電位の研究は、測り方がそろわず、はっきりした結論を「limits」と書きます（本文）。同じ記録。
 - Maia & McClelland（2004）：体の印の仮説の実験を、気づきを細かく測り直して見ると、本人は、行動と少なくとも同じくらい早く、言葉で分かっていた、と報告します（p.16079）。欠損駆動思考の調べの記録「判断の手前で、感じてしまうものは何か」。
-- Poldrack（2006）：脳の部位の活動から心の過程を推す逆推論は、部位の選択性が弱いときは慎重に使うべきだ、と書きます（p.59）。予測と気づきの記録。
+- Poldrack（2006）：脳の部位の活動から心の過程を推測する逆推論は、部位の選択性が弱いときは慎重に使うべきだ、と書きます（p.59）。予測と気づきの記録。
 - Seeley ら（2007、14 人・21 人）：顕著性のネットワークが内受容と自律神経の領域に重なる、と書く一方で、測った不安が状態か特性かを分けられない、と書きます（p.2354）。予測と気づきの記録。
 
 探した語と場所：大人の、人のつながりにかかわる体の信号は、内受容と情動の記録が Europe PMC で、題に interoceptive awareness、interoception と insula か consciousness、meditation と interoception か heartbeat を含む総説を引いた範囲で、当たりませんでした。関係と信頼の記録で読んだのは、上の畳みの乳児の研究です。間主観性の信号の記録は、Europe PMC で、題に hyperscanning と review か meta-analysis（39 件）、interbrain synchrony などの語（148 件）、physiological synchrony と review か meta-analysis（2 件）ほかを引き、上の畳みの同期の研究を選びました。二人の生理の同期の総説のうち、Palumbo ら（2017）は本文を読めていません。島皮質の見方の側からの再反論は、同じ記録が Seth（2013）の引用と総説の検索で探しましたが、当たりませんでした。
@@ -1374,7 +1374,7 @@ interoception は、Chen ら（2021）では感じる・解釈する・まとめ
 - Fleming（2020）：気づいているという報告を、知覚の生成の模型についての「metacognitive decisions (inference)」として書きます（要旨）。欠損駆動思考の調べの記録「何をセンシングしているのか」。
 - Depraz・Varela・Vermersch（2000）：前反省的なものがはっきり意識に上る「気づきになる」行為を、宙づり・注意の向け直し・受け入れの三つの動きで記述します（著者稿 p.2）。著者ら自身が「a first attempt at a thematic characterization」と書きます（p.3）。神経現象学の方法の記録。
 - Koriat（2000）：知っている感じは、暗黙の自動の過程と、明示の制御された過程の間を媒介する、と書きます（p.149）。経験に基づく判断は「a transition from the lower to the higher level of experience」を含む、とします（p.154）。予測と気づきの記録。
-- Smallwood & Schooler（2015）：meta-awareness を「the mental state that arises when attention is directed toward explicitly noting the current contents of consciousness」と定めます（p.495 の用語集）。心がさまよっていても、さまよっていると気づかないことがよくある、と書きます（p.495）。問いかけで取る方法と、自分で気づいて報告する方法を比べてメタ気づきの役割を推し（p.498）、内観が状態を変えうる、とも書きます（p.494）。意識とメタ意識の区別の記録。
+- Smallwood & Schooler（2015）：meta-awareness を「the mental state that arises when attention is directed toward explicitly noting the current contents of consciousness」と定めます（p.495 の用語集）。心がさまよっていても、さまよっていると気づかないことがよくある、と書きます（p.495）。問いかけで取る方法と、自分で気づいて報告する方法を比べてメタ気づきの役割を推測し（p.498）、内観が状態を変えうる、とも書きます（p.494）。意識とメタ意識の区別の記録。
 - Schooler（2002）は、要旨で、意識されないもの・意識されたもの（experienced）・メタ意識されたもの（re-represented）の三つを分けます。本文は読めていません（根拠に数えない）。経験とメタ気づきの二つの区別は、上の Smallwood & Schooler（2015, p.495）の本文で確かめられます。意識されないものを含む三つの区別は、要旨までです。
 
 意識される状態の条件に、ふつう意識されない高次の気づきを入れる側（どれも本文照合済・意識とメタ意識の区別の記録）：

@@ -21,5 +21,5 @@
 
 - 概念ページの部品の順に章を並べ、部品の見出しの直後に `<!--CP:…-->` を置いた。五段階で見る章は、当てはめを保留にした。
 - 陰に隠れる細かな事柄の四つの組の分け方は Claude の案。
-- 段階の受け取られ方の表は `mind-state-words.json` の `knowledge-trust`（`<!--WORD-TABLE:knowledge-trust-->`）。受け取る人の側だけを推し、伝える人の側はまだ推していない。まとめのページには出さない（`summary: false`）。根拠は既にある items（Cook-Greuter 2013）だけ。
+- 段階の受け取られ方の表は `mind-state-words.json` の `knowledge-trust`（`<!--WORD-TABLE:knowledge-trust-->`）。受け取る人の側だけを推測し、伝える人の側はまだ推測していない。まとめのページには出さない（`summary: false`）。根拠は既にある items（Cook-Greuter 2013）だけ。
 - 図を入れる所は `<!--FIGURE:knowledge-trust-flow-->` と `<!--FIGURE:knowledge-trust-knot-->`（頼む文は `concept-figures.json`。status は none）。

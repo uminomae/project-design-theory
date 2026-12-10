@@ -202,8 +202,8 @@ A04 の論 14・15 を流用（本文照合済）。鍵の文：生存の回路�
 | 同上 | 同上 | 節 "Subjective nature of social experience"：恒常性は純粋に自動の調整を指してきたが、"motivational drive states (guided by "homeostatic feelings") play a significant role"、恒常性の感じは "informative regulatory interfaces" として働く |
 | 同上 | 同上 | 節 "Homeostatic response to social deficit…"："While we cannot directly measure emotional state in rodents, we can assay motivated behav[ior]" |
 
-- **どう置いているか**：つながりを、恒常性で保たれる変数の一つとして置く。孤立（つながりの欠け）を、設定点からのずれとして検出し、つながりを取り戻すように動かす系がある、という仮説。孤独は、その系が長く動き続けている状態かもしれない、と推す（要旨）。
-- **時間の尺度**：急な孤立への応答は時間〜日（ラットとマウスの急な隔離）。孤独が病を長引かせるのは年の単位（推す形で書く）。
+- **どう置いているか**：つながりを、恒常性で保たれる変数の一つとして置く。孤立（つながりの欠け）を、設定点からのずれとして検出し、つながりを取り戻すように動かす系がある、という仮説。孤独は、その系が長く動き続けている状態かもしれない、と推測する（要旨）。
+- **時間の尺度**：急な孤立への応答は時間〜日（ラットとマウスの急な隔離）。孤独が病を長引かせるのは年の単位（推測する形で書く）。
 - **近い**：問いの「生存のための生化学」の枠の中に、つながりそのものを入れる。生化学として切り分けた恒常性の中に、すでにつながりの変数がある、という見方。恒常性の感じ（Damasio の語）を、つながりを取り戻す動機の窓として引く。#98 の「欠けは、何からのずれか」に、つながりの設定点からのずれ、という形で答える一つ。
 - **違う**：主に齧歯類の急な隔離の研究で、感じは直接測れないと著者が書く。設定点は、名指せる仲間との接触の量と質。確かめずにつながっている安定（先が見えない・名を当てない）とは、先の置き方が違う。
 - **結ぶ向き**：つながり（マクロ）が恒常性（ミクロ）の変数そのもの、という向き。
@@ -238,7 +238,7 @@ A04 の論 14・15 を流用（本文照合済）。鍵の文：生存の回路�
 | Burleson, M. H., & Quigley, K. S. (2019). Social interoception and social allostasis through touch: Legacy of the Somatovisceral Afference Model of Emotion. *Social Neuroscience* 16(1), 92–102（2021 の巻号。オンラインの先行公開 2019-12）. DOI 10.1080/17470919.2019.1702095（Crossref で確かめた） | 本文照合済（出版社〔Taylor & Francis〕の先行公開の誌面の PDF が、Barrett の研究室のサイトに置かれていたものの Wayback の記録 2026-02-19。https://web.archive.org/web/20260219000146/https://affective-science.org/wp-content/uploads/2024/03/Burleson_Quigley_2019_Social-interoception-and-social-allostasis-through-touch_Legacy-of-the-SAME.pdf 。第二著者 Quigley が属する研究室の版）。頁は先行公開の頁（1〜11）で、巻の頁（92〜102）ではない | p.3："Allostasis can be enacted, at least in part, via social means."。人が関わると "one person's behavior can impact the other's internal environment" |
 | 同上 | 同上 | p.4："We refer to any direct social contribution to another individual's somatovisceral afference as social interoception"。触れる感覚を運ぶ C 触覚線維（CT）は、内臓の求心性の線維と似ていて、内受容の皮質へ快の情報を運ぶ |
 | 同上 | 同上 | p.6：乳児期の触れ合いは "support, satiation, and safety, which are allostatic goals" を知らせる |
-| 同上 | 同上 | p.1（要旨）：すべての触れ合いが "can directly influence allostasis" と推す（"speculate"） |
+| 同上 | 同上 | p.1（要旨）：すべての触れ合いが "can directly influence allostasis" と推測する（"speculate"） |
 | Uvnäs-Moberg ら 2015・Hofer 2006 | #105 の論 3・6 の流用（Uvnäs-Moberg ら は本文照合済。Hofer は授業の写しで読み、権利未確認） | 安らぎとつながりの系（#105 の段 1）。母子のやり取りに隠れた体の調整（#105 の段 1） |
 
 - **どう置いているか**：触れること（外から来る社会の刺激）が、内受容の道筋で体の内側の情報として届き、相手の体の調整（アロスタシス）を直接動かす。それを「社会的な内受容」と呼ぶ。

@@ -195,7 +195,7 @@ def word_block(wid, data):
         if ref:
             lines.append(_row([label, r["text"]]))
             if not set(ids) <= ref_basis.get(row["stage"], set()):
-                # 根拠の表の同じ行に無い記述から推した行は、根拠を表の下に書き出す
+                # 根拠の表の同じ行に無い記述から推測した行は、根拠を表の下に書き出す
                 extra.append(f"- {label}：{basis_cell(ids, data, lang)}")
         else:
             lines.append(_row([label, basis_cell(ids, data, lang), r["text"]]))

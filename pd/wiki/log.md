@@ -958,7 +958,7 @@ compile 実行の履歴。append-only。
 - sources: `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`（章「この見方は、何の役に立ち、どんな場面で役立つか」の終わりに、世界経済フォーラム『仕事の未来レポート2025』の 2030 年の中核スキル十と、話題が重なる章六つを Claude の読みとして足した・#150）
 - pages: Love 駆動開発の使い方の節に、十のスキルと pjdhiro の言葉と、重なる六つを一段で足し、checked を今の時刻にした。プロジェクトデザインは、足した段がサイトの説明に関わらないので本文を変えず compiled を今日にした。
 
-## [2026-11-16] check | Love 駆動開発・プロジェクトデザイン（第一部の推しやすさの直し）
+## [2026-11-16] check | Love 駆動開発・プロジェクトデザイン（第一部の受け入れやすさの直し）
 - scope: 2 ページ確かめ（`concepts/Love 駆動開発`・`プロジェクトデザイン`）
 - sources: `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`（第一部の四章に、身近な例と今の像の一文を足し、「場が渦を巻く」の体験とジョブズの点と点を本文に上げ、答えの段落の重力と時空のたとえの文を重力の章へ移した・#155）
 - pages: どちらも、足したのは例と並びで、wiki が引く定義・見方・引用は変わらないので本文を変えず、checked を今の時刻にした。
@@ -968,7 +968,7 @@ compile 実行の履歴。append-only。
 - sources: `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`（#ldd-skills2030 に pjdhiro の見方のカード・#150）
 - pages: 同じ段に、カードの言葉をそのまま一文で足し、checked を今の時刻にした。
 
-## [2026-11-16] check | Love 駆動開発・プロジェクトデザイン（第二部の推しやすさの直し）
+## [2026-11-16] check | Love 駆動開発・プロジェクトデザイン（第二部の受け入れやすさの直し）
 - scope: 2 ページ確かめ（`concepts/Love 駆動開発`・`プロジェクトデザイン`）
 - sources: `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`（第二部の三章の頭に、身近な例と今の像の一文を足し、創造の章の例の並びを恋愛から始め、渦は自分で回っていないの一段を本文に上げ、重力の章に片思いの体験と、井戸の底から中心が見えないことと、たとえが当てはまらないところを本文に置き、熱いという感じの畳みを物理の章の頭へ移した・#155）
 - pages: どちらも、足したのは例と並びで、wiki が引く定義・見方・引用は変わらないので本文を変えず、checked を今の時刻にした。
@@ -1059,7 +1059,7 @@ compile 実行の履歴。append-only。
 - sources: `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`（第三部の体の章と欠けの章の例を替え、今の像の書き出しを直した・#155）
 - pages: どちらも、替えたのは例と書き出しで、wiki が引く定義・見方・引用は変わらないので本文を変えず、checked を今の時刻にした。
 
-## [2026-11-16] check | Love 駆動開発・プロジェクトデザイン（第四部の推しやすさの直し）
+## [2026-11-16] check | Love 駆動開発・プロジェクトデザイン（第四部の受け入れやすさの直し）
 - scope: 2 ページ確かめ（`concepts/Love 駆動開発`・`プロジェクトデザイン`）
 - sources: `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`（第四部の章の頭に、今の像と例を足した・#155）
 - pages: どちらも、足したのは章の頭の今の像と例で、wiki が引く定義・見方・引用は変わらないので本文を変えず、checked を今の時刻にした。
@@ -1284,7 +1284,7 @@ compile 実行の履歴。append-only。
 - sources: `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`（ボームの出典の写しの説明を「同じ頁組み」から「1951 年版をそのまま再刊したもの」に直した）
 - pages: どちらも、本文を変えず checked を今の時刻にした。
 
-## [2026-11-17] check | Love 駆動開発・プロジェクトデザイン（第四部の推しやすさの直し・#155）
+## [2026-11-17] check | Love 駆動開発・プロジェクトデザイン（第四部の受け入れやすさの直し・#155）
 - scope: 2 ページ確かめ（`concepts/Love 駆動開発`・`プロジェクトデザイン`）
 - sources: `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`（第四部の章の頭の例と結びを直した。部の頭の案内の「概説とリンクだけ」を外した）
 - pages: `concepts/Love 駆動開発` は前提の五つの章の「概説とリンクの形で」を「論の概説の形で」に直した。どちらも checked を今の時刻にした。
@@ -1299,7 +1299,7 @@ compile 実行の履歴。append-only。
 - sources: `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`（防衛がゆるむ章の頭に北風と太陽を一句で戻し、ミラーの研究の例を縮めた）
 - pages: どちらも、本文を変えず checked を今の時刻にした。
 
-## [2026-11-17] check | Love 駆動開発・プロジェクトデザイン（第五部の推しやすさの直し・#155）
+## [2026-11-17] check | Love 駆動開発・プロジェクトデザイン（第五部の受け入れやすさの直し・#155）
 - scope: 2 ページ確かめ（`concepts/Love 駆動開発`・`プロジェクトデザイン`）
 - sources: `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`（第五部の章の頭の例を直した：何でないかをアインシュタインとフロイトの手紙に、どういう面の例の山を確かめていなかった所に、たとえの光を章の後ろへ一文に、パースの章のニーチェを三つの事実に、駆動源の段を欠乏・ニーズの側から）
 - pages: どちらも、第五部の要約・カード・結論の見立てに変わりは無く、checked を今の時刻にした。
@@ -1319,7 +1319,7 @@ compile 実行の履歴。append-only。
 - sources: `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`（パースの章に「パースを鏡として使えないだろうか？」の問いのカードを足し、工事中の一行をその問いに向けた。どういう面の章の頭の例を『から騒ぎ』の修道士の台詞に替えた。何でないかの章の「正反対」の一文を外した）
 - pages: `concepts/Love 駆動開発` のパースの段に同じ問いと工事中の一文を足した。`プロジェクトデザイン` は変わらない。
 
-## [2026-11-17] update | Love 駆動開発（第六部の推しやすさの直し・#155）
+## [2026-11-17] update | Love 駆動開発（第六部の受け入れやすさの直し・#155）
 - scope: 1 ページ直し（`concepts/Love 駆動開発`）、1 ページ確かめ（`プロジェクトデザイン`）
 - sources: `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`（第六部：開発とはの章の頭の問いのカードを一つにし、ピレネーの地図の話を意図・コントロール・意識の畳みのワイクの行へ出どころの断りつきで移した。価値創造・入力を整える・後半の答え・構想・心の言葉・デザイン・まだ分からないことの段をつないだ）
 - pages: `concepts/Love 駆動開発` の後半の答えの段に、前半の答えと入力を整える二つの章を指す一文を足した。`プロジェクトデザイン` は変わらない。
@@ -1329,7 +1329,7 @@ compile 実行の履歴。append-only。
 - sources: `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`（章「〇〇駆動開発」の名前の段の答えの一語を、本人の言い直しで「分析」に）
 - pages: どちらもこの言い方を引いていないので、本文はそのまま。
 
-## [2026-11-17] check | Love 駆動開発（第七部の推しやすさの直し・#155）
+## [2026-11-17] check | Love 駆動開発（第七部の受け入れやすさの直し・#155）
 - scope: 2 ページ確かめ（`concepts/Love 駆動開発`・`プロジェクトデザイン`）
 - sources: `pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md`（第七部：哲学の章の頭の例をアインシュタインの列車と石から徐愛と王陽明の問答に替え、計算機科学の思考実験の守りの項を守りの向きが変わる形に、禅の十牛図の段を一番目の序から入る形に絞り、役に立つかの章のカーゴ・カルトをファインマンの語りの形にして例から芯へ渡す一文を足し、六つの箇条を六つにし、鍛え方の章に例から芯へ渡す一文を足し、止観へのリンク名を一つにそろえ、郭象を西晋の人〔312 年没〕にした）
 - pages: どちらも本文を変えない。wiki の哲学の段は列車と石の例を引いておらず、ほかの直しも wiki の要約の言葉に触れない。checked を今の時刻にした

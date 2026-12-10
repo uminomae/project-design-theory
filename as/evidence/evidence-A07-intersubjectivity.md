@@ -408,7 +408,7 @@ status: reviewed
 
 **批判と追試**：Oostenbroek ら（2016）が、新生児の模倣という足場への追試の失敗です。乳児期の間主観性の観察そのもの（原初の会話や、やり取りのずれと直し）は、関係と信頼の領域で扱います。
 
-**一人称と三人称**：三人称の観察（乳児と養育者のやり取りの映像、模倣の採点）が中心です。乳児の一人称の記述はありません。「self-and-other awareness」や「consciousness」の語は、観察から推した語です。
+**一人称と三人称**：三人称の観察（乳児と養育者のやり取りの映像、模倣の採点）が中心です。乳児の一人称の記述はありません。「self-and-other awareness」や「consciousness」の語は、観察から推測した語です。
 
 **並べる相手とのかかわり（Claude の読み）**：体験 2 は「安心の経験との類似度で評価してる面もあるかも。胎児の頃の。」と書きます。Trevarthen & Aitken（2001、要旨）は、生まれる前に脳の芯に育つ動機の仕組みが、生まれたあとの人とのやり取りを前もって待ち受けている、と書きます。並べます。要旨は動機の仕組みを書き、安心や安定の感じは書いていません。似ているかは、この記述からは分かりません。
 
@@ -628,7 +628,7 @@ status: reviewed
 
 - 現象学と身体の次元の論は、前反省的に他者を経験することを、意識される経験の側に置き、推論・想像・視点取得をその上に置いていました（Merleau-Ponty、Zahavi、Gallagher、Fuchs）。
 - 心の理論の側の批判は、意識される水準の記述と、意識されない下位人格の過程を分け、前反省的な経験の記述が、その下の過程について何も決めないと書きます（Herschbach、Lavelle）。予測と気づきの領域の記録の、意識し得ないレベルと意識される経験の区別と、同じ向きの分け方に見えます。同じ層を指しているかは確かめていません。
-- 同じ awareness の語が、論によって違う層を指していました。Schilbach ら（2013）の「awareness of other minds」は、やり取りの中の情動の関与を指し、de Vignemont & Singer（2006）の「one knows that the other person is the source」は、相手が源だと分かっていることを指します。Trevarthen & Aitken（2001）の「self-and-other awareness」は、乳児の観察から推した語です。
+- 同じ awareness の語が、論によって違う層を指していました。Schilbach ら（2013）の「awareness of other minds」は、やり取りの中の情動の関与を指し、de Vignemont & Singer（2006）の「one knows that the other person is the source」は、相手が源だと分かっていることを指します。Trevarthen & Aitken（2001）の「self-and-other awareness」は、乳児の観察から推測した語です。
 - 意識の語も、論によって違う水準に使われていました。Delafield-Butt & Trevarthen（2015, p.3）は、脳幹の水準に「primary affective consciousness」を置きます。
 
 ## 分からなかったこと・取れなかった原典
