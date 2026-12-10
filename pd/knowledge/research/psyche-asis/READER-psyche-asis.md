@@ -394,9 +394,15 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 総説は、苦痛耐性が、さまざまな心の不調に関わる見方として期待されている一方、概念と測り方には、まだ答えの出ていない問いが多い、と書いています。苦痛耐性の低さが、どの場面でも不適応とは限らない、とも書いています。
 
+耐性を、耐える力としてだけ見なくてもよい、という手がかりも、このサイトの読み物にあります。
+
+- **抱えること**：精神分析家のウィニコットは、乳児を取り巻く世話の全体を、抱えること（ホールディング）と呼んだ。頼って抱えられることが、あてにできる感じの足場になる（「Love駆動開発」の章「安心・依存と信頼は、どう違うのか」）
+- **ネガティブ・ケイパビリティ**：詩人のキーツが名づけた、不確かさや疑いの中に「いられる」力。名づけの文には、堪える・努力する、という語が無い（「ネガティブ・ケイパビリティとは」）
+- **GRIT**：失敗や逆境や停滞があっても、何年も努力と関心を保つこと、と定義される。その芯の忍耐が、どんな忍耐なのかは、定義からは分からない（「Love駆動開発」の GRIT の項）
+
 このページでは、圧に心が持ちこたえる力という所を重ねて見ています。このページの耐性は、止観・自他の境・固着・体力・回復の機会のような、いくつもの事柄が重なったものとして置いていて、一つの尺度で測るものとは違います（表の耐性の行）。
 
-出典：[Zvolensky, Vujanovic, Bernstein & Leyro (2010)](https://doi.org/10.1177/0963721410388642) *Current Directions in Psychological Science* 19(6):406–410（[PMC7978414](https://pmc.ncbi.nlm.nih.gov/articles/PMC7978414/) の著者稿で本文を確認。要旨・節「Theoretical Framework」「Flexibility and context」）
+出典：[Zvolensky, Vujanovic, Bernstein & Leyro (2010)](https://doi.org/10.1177/0963721410388642) *Current Directions in Psychological Science* 19(6):406–410（[PMC7978414](https://pmc.ncbi.nlm.nih.gov/articles/PMC7978414/) の著者稿で本文を確認。要旨・節「Theoretical Framework」「Flexibility and context」）／Winnicott (1960) "The theory of the parent-infant relationship", *International Journal of Psycho-Analysis* 41:585–595（「Love駆動開発」で本文を確認。[Internet Archive の写し](https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960)。抱えることの定義 p.589）／Keats の 1817 年 12 月 22 日の手紙（*Letters of John Keats to His Family and Friends*, Macmillan, 1891 の Letter XXIV。[Internet Archive の写し](https://archive.org/details/lettersofjohnkea00keatuoft/page/48/mode/2up)で本文を確認。p.48）／[Duckworth, Peterson, Matthews & Kelly (2007)](https://doi.org/10.1037/0022-3514.92.6.1087) *Journal of Personality and Social Psychology* 92(6):1087（「Love駆動開発」で本文を確認。定義 pp.1087–1088）
 
 </details>
 
@@ -462,18 +468,24 @@ pjdhiro は、三つの軸を、次のひと続きの流れとして読んでい
 
 </div>
 
-<details><summary>臨床では — 防衛の水準</summary>
+<details><summary>臨床では — 精神力動と、防衛の水準</summary>
 
-精神医学に、防衛と制御の軸と重なる所を扱った研究があります。防衛を、成熟の度合いで並べる見方です。
+この章の力動は、精神分析と精神力動の流れの研究と重なります。この流れは、心を、不安と、それを防ぐ守りの動きのせめぎ合いとして書いてきました。
+
+- アンナ・フロイトは、守りの動きを、本能の不安・外界の不安・良心の不安の三つの不安に動かされるものとして書いた。どの動きも、自我が痛みを経験しないようにするためのもの、と置く
+- 新田信也は精神科医で、フロイトの「不安−防衛論」の流れを踏まえて、それも包む新しい精神分析学が要ると書き、自分の論を精神分析統合理論と呼ぶ。新田の定義では、守りがはがれたところに不安が湧く
+- ヴァイラントの総説は、題に「精神力動の視点」を掲げている
+
+守りの動きを、成熟の度合いで並べる研究もあります。
 
 - ペリーの評定尺度は、30 の防衛を七つの水準に並べ、未熟・神経症的・成熟の三つの区分にまとめる。成熟の区分には、予期・ユーモア・自己観察・抑制などが入る
 - 成熟した防衛は、葛藤に伴う感情や考えを、ある程度意識したまま経験させる
 - 精神科医のヴァイラントは、防衛を、無意識で不随意のものと書く。適応的で創造的でもありうるし、病的でもありうる。使っている本人には見えない
 - 精神医学の診断の手引き DSM-IV は、研究のための仮の軸として、防衛の水準の尺度を載せていた（DSM-5 で外れた）
 
-このページでは、守りの手立てを、未熟なものから健全なものへの並びで見る所を重ねて見ています。新田の三つの軸と同じものとは書かれていません（訳と出典は「心理的防衛機制とは」に）。
+このページでは、三つの軸の流れ（守りたい穴・それを守れない恐れ・守る手立て）を、この不安と守りのせめぎ合いの上で見て、守りの手立てを、未熟なものから健全なものへの並びでも見ています。新田の三つの軸と、ペリーやヴァイラントの水準が、同じものとは書かれていません（訳と出典は「不安とは」の章「不安が先か、守りが先か」と「心理的防衛機制とは」に）。
 
-出典：[Di Giuseppe & Perry (2021)](https://doi.org/10.3389/fpsyg.2021.718440) *Frontiers in Psychology* 12:718440（本文で確認。三つの区分 p.2・七つの水準 p.4・DSM の軸 pp.2, 21）／[Vaillant (2011)](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant) *Dialogues in Clinical Neuroscience* 13(3):366–370（[PMC3182012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3182012/) の本文で確認。p.366、節「Classification of defenses」）
+出典：A. Freud (1936) *Das Ich und die Abwehrmechanismen*、英訳 Baines (1937) [*The Ego and the Mechanisms of Defence*](https://archive.org/details/a-freud-1937-ego)（「不安とは」で本文を確認（訳）。pp.73–74）／新田信也のウェブサイト「精神分析統合理論」の頁「[解離理論](https://www.seishin-bunseki.jp/category/2010409.html)」（「不安とは」で本文を確認。節「解離に関する従来の考え」「解離と解離性障害に関する私の理論構成」）／[Di Giuseppe & Perry (2021)](https://doi.org/10.3389/fpsyg.2021.718440) *Frontiers in Psychology* 12:718440（本文で確認。三つの区分 p.2・七つの水準 p.4・DSM の軸 pp.2, 21）／[Vaillant (2011)](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant) "Involuntary coping mechanisms: a psychodynamic perspective", *Dialogues in Clinical Neuroscience* 13(3):366–370（[PMC3182012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3182012/) の本文で確認。題・p.366、節「Classification of defenses」）
 
 </details>
 
