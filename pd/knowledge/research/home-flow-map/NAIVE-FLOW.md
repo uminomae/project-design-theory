@@ -27,11 +27,19 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Love駆動開発と呼びたいもの（素朴体験論）↗ | Love-Driven Dev (naive-experience theory)↗ | reader/love-driven-dev.html | 440 | 24 |  | 13 |  | 700 | middle |  |  |  |  |
 | 場が渦を巻くように<br>生まれてくる↗ | Born as the field swirls<br>into a vortex↗ | reader/falling.html#なぜfalling-という語が切り出されたのか | 650 | 112 |  | 9 |  |  | middle |  |  | 体験 | …私が作ろうとしているようで、場が渦を巻くように生まれてくる。私なのか環境なのかがわからないほど駆動源を複数感じる。因果なのか。相関なのか。 |
+| そもそも、<br>私たちは成長を<br>意図的に<br>できてきたの<br>でしょうか？↗ | Have we ever<br>grown on<br>purpose?↗ | reader/love-driven-dev.html#ldd-grow-age | 723 | 50 |  | 9 | 8 |  |  |  |  | 見方 | そもそも、私たちは成長を意図的にできてきたのでしょうか？生まれた時からずっと。成人しても、子育てに学び、顧客のクレームに学び、ずっと、意図せず成長し、そして望まないのに老化していく。 |
+| 私が気づいて<br>いない私と<br>私の周りの環境<br>によって開発<br>されていく…↗ | Developed by<br>a me I don't<br>notice, and my<br>surroundings…↗ | reader/love-driven-dev.html#開発には意図しないまま育つものも入る | 723 | 112 |  | 9 | 8 |  |  |  |  | 見方 | 私が気づいていない私と私の周りの環境によって開発されていく　という現象なんです。主体は私ですが。 |
 
 ### 自分
 
 | 日本語 | 英語 | 行き先 | x | y | xEn | 字 | 英字 | 太さ | 寄せ | 淡さ | 役 | 見出し | 言葉 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| メタ認知は自己の対象化であり…↗ | Metacognition is objectifying the self…↗ | reader/developmental-stages.html#ds-growth | 306 | 60 | 258 | 11 | 10 |  |  |  |  | 見方 | 例えば　メタ認知は自己の対象化であり他者視点取得はとある発達段階にとって成長を意味するが、その段階に到達している人は停滞を意味する。などの既存理論の効く範囲を特定していけますね。 |
+| 感覚と心理と思考はセットで…↗ | Sensation, psyche, and thought come as a set…↗ | reader/inseparable-abilities.html#overview | 270 | 132 |  | 10 |  |  | middle |  |  | 見方 | 感覚と心理と思考はセットで☯️（陰陽）だと思うから、分けづらい。 |
+| 期待は裏切られてからキックオフ↗ | Kickoff comes after<br>expectations are betrayed↗ | reader/love-driven-dev.html#ldd-expect | 200 | 176 |  | 10 |  |  | end |  |  | 見方 | 新田信也は、「期待は悪か」という問いを立てて、答えています。私も経験から同意していて、期待は裏切られてからがキックオフだと思う。そのあとに人は、絶望したり、他責したり、受容したりします。 |
+| 感情は食事と排泄のよう↗ | Emotions: like eating and excreting↗ | reader/emotional-processing.html#ep-site | 334 | 278 |  | 10 | 9 |  |  |  |  | たとえ | この流れは、生命活動における食事と排泄のように、感情を取り込み、内的に処理し、不必要なものを排出して新たなエネルギーに変える循環として例えることができます。また、計算機に例えることもできます。私自身を関数とし、環境や対象を引数として取り込むことで、内外の値を相互作用的に更新していくイメージです。 |
+| …ずっとデバッグしてる。自分を。↗ | …I keep debugging. Myself.↗ | reader/love-driven-dev.html#ldd-debug | 270 | 530 |  | 10 |  |  | middle |  |  | 見方 | 野心的で創造的なことをするために、ずっとデバッグしてる。自分を。リファクタリングのような、「”私”というアプリ」の挙動一致を目指すコードのような。テスト駆動開発とも。それは、セキュリティを高めてるとも言える。侵入してこないように。ハックされないよう。リアルが。 |
+| 「考えて決める」だけの行動の軸と<br>直交するように、存在の虚軸があるかもしれない。↗ | Orthogonal to the axis of only “thinking and deciding,”<br>there may be an imaginary axis of being.↗ | reader/gravity-love.html#gl-hypothesis | 270 | 550 |  | 10 |  |  | middle |  |  | 見方 | 「考えて決める」だけの行動の軸と直交するように、存在の虚軸があるかもしれない。コサイン 90 度のような、ゼロの点。 |
 | me は、I から見て乾いていた↗ | Seen from I, the me was dry↗ | reader/to-james.html#tj-composite | 64 | 60 |  | 11 |  |  |  |  |  | 見方 | 今のところ、me の側は、I から見て乾いていました。I 単独で暖かさを生んでいると思う論拠です。 |
 | 多軸の価値を z 方向に押す↗ | Pushing many-axis values along z↗ | reader/love-driven-dev.html#ldd-scenes | 200 | 468 |  | 10 |  |  | end |  |  | 見方 | 私の個性として、営利と非営利の両方を睨んでる。ファイナンスと会計は基礎として持っています。また、レーダーチャートのような多軸の価値をz方向に押すようにプロジェクトの意思決定をする。価値に対する価値観が少し多軸かもしれません。 |
 | 起業家自身を回転させる↗ | Rotating the entrepreneur themself↗ | reader/julia-potential.html#jp-square | 200 | 481 |  | 10 |  |  | end |  |  | 見方 | 起業家自身を回転させる、とは、周囲から見ると、「人に会って決める」を繰り返す、のようなシンプルな繰り返しに見える。でもそれは、認知できるものとしてそうで、実際は認知し得ないものも含まれるし、その存在は言語化できずに、認知されるものだけが切り取られる。 |
@@ -49,6 +57,7 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 
 | 日本語 | 英語 | 行き先 | x | y | xEn | 字 | 英字 | 太さ | 寄せ | 淡さ | 役 | 見出し | 言葉 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| バックミラーだけ見ながら車を運転するなら、恐怖…↗ | Driving with only the rear-view mirror: fear…↗ | reader/no-road-ahead.html#nr-plan | 650 | 610 |  | 10 |  |  | middle |  |  | 見方 | バックミラーだけ見ながら車を運転するなら、恐怖ですからね。計画の必要性をマクルーハンで解くと、そういうことかなと。怖いからなんとかしたい、という支配欲や防衛。 |
 | 現場に一冊だけ持っていくなら↗ | If I could take only one book to the site↗ | reader/stages-defense.html#overview | 650 | 565 |  | 10 |  |  | middle |  |  | 見方 | もしもプロジェクトの現場に一冊だけ本を持っていくとしたら、リソのエニアグラムのタイプごとに9段階の健全度での特徴的な現象が記載されている本を選びます。 |
 | 構想は、<br>叡智かも、<br>心理防衛かも↗ | Envisioning:<br>wisdom, or<br>defense↗ | reader/love-driven-dev.html#ldd-housekeeper | 595 | 408 |  | 9 |  |  | end |  |  | 見方 | 構想は叡智のような素晴らしいものかもしれない、ただの心理防衛かもしれない、行動の先に生まれるかもしれない。 |
 | DFS が、条件を<br>変えて連続する↗ | DFS after DFS,<br>new conditions↗ | reader/julia-potential.html#jp-rec-out | 595 | 496 |  | 9 |  |  | end |  |  | 見方 | DFS（深さ優先探索）の先で見つけたら、そこから、条件やパラメータを変えて、次の探索が違うツリーに対して始まるんじゃないかな。DFS に DFS が入れ子になっている、ということです。DFS を一回やって人生が終わり、ではないよね。 |
