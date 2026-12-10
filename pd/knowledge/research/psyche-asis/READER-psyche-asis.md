@@ -104,12 +104,6 @@ pjdhiro は、止観を二つのものにたとえています。
 
 このページでは、見る自分と、見られる考えや感じを分ける所を重ねて見ています。同じものではありません。
 
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="shikan.html#sk-near">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">止観とは：原典と並べると、どこが近いか</span><span class="reader-linkcard__sub">止観と、近い見方を並べた章</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shikan.html</span></span>
-</a>
-</div>
-
 
 出典：[Bernstein, Hadash, Lichtash, Tanay, Shepherd & Fresco (2015)](https://doi.org/10.1177/1745691615594577) *Perspectives on Psychological Science* 10(5):599–617（[PMC の著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC5103165/)で本文を確認。要旨、表 1・表 2、脱中心化と認知的距離化の節）
 
@@ -148,12 +142,6 @@ pjdhiro は、止観を二つのものにたとえています。
 心理療法家のロジャーズは、共感を、相手の内側の世界を自分のもののように感じながら、「かのように」を決して失わないこと、と書きました（1957 年）。神経科学のデセティとジャクソンも、相手と重なって感じながら、重なっていることに気づいている働きを、共感の成分に挙げています（2004 年）。
 
 このページでは、相手に近づいても、自分の側に戻る足場を失わない所を重ねて見ています。同じものではありません。
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="empathy.html#em-as-if">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">共感とは：「かのように」を保つ共感的理解</span><span class="reader-linkcard__sub">ロジャーズの共感と、ほかの六つの言葉を並べた章</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/empathy.html</span></span>
-</a>
-</div>
 
 
 出典：[Rogers (1957)](https://doi.org/10.1037/h0045357) "The necessary and sufficient conditions of therapeutic personality change", *Journal of Consulting Psychology* 21(2):95–103（2007 年の再録を打ち直した、授業の頁に置かれていた写しで読んだ。[Wayback の記録](https://web.archive.org/web/20160129172525/http://www.shoreline.edu/dchris/psych236/Documents/Rogers.pdf)、元は Shoreline Community College の授業の頁。写しの p.4）／[Decety & Jackson (2004)](https://doi.org/10.1177/1534582304267187) "The functional architecture of human empathy", *Behavioral and Cognitive Neuroscience Reviews* 3(2):71–100（デセティのシカゴ大学の頁にあった誌面の版の [Wayback の記録](https://web.archive.org/web/20060517100302/http://home.uchicago.edu:80/~decety/publications/Decety_BCNR_2004.pdf)で本文を確認。p.74）
@@ -249,12 +237,6 @@ pjdhiro は、リソとハドソンのエニアグラムを使います。心の
 エニアグラムの型とパーソナリティ障害の関わりを、数で調べた研究があります。外来の 117 人では、九つの型のどれもが、少なくとも一つの障害と有意に相関しました（ユルマズたち 2016 年。論文はエニアグラムの名を出していないが、特徴の並びがよく似た九つの型の模型）。健康な人でも、型と、障害ごとに特有とされる信念が、同じ向きに動きました（アクチャたち 2024 年）。
 
 対応を確かめる研究はまだ少なく、型の信頼性と妥当性の評価も、まだらです。このページでは、エニアグラムを、診断のためでなく、心の概念を人と分け合う枠として使っています。
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="enneagram.html#パーソナリティ障害の型と似ているか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">エニアグラムとは：パーソナリティ障害の型と、似ているか</span><span class="reader-linkcard__sub">似ていると見る研究と、検討する研究</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/enneagram.html</span></span>
-</a>
-</div>
 
 
 出典：[Yilmaz, Gencer, Unal, Palanci, Kandemir, Selcuk & Aydemir (2016)](https://doi.org/10.5350/DAJPN2016290102) *Düşünen Adam The Journal of Psychiatry and Neurological Sciences* 29(1):15–28（[雑誌の公開の PDF](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf) で確認。Table 1 p.18・結論 p.25）／[Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455/pbs.20240923031422) *Psychiatry and Behavioral Sciences* 14(4):132–139（出版社の公開の PDF で確認。pp.132–135）
