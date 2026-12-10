@@ -120,8 +120,8 @@ pjdhiro は、止観を二つのものにたとえています。
 pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分ける見方も役に立つと見ています。<!--出どころ:発言 2026-12-10-->
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="fear-stages-personality.html#発達の段階では恐れはどう見えるか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、発達段階と性格をつないでみる</span><span class="reader-linkcard__sub">成人の発達の段階ごとに、何がいちばん脅威に見え、どう守るか（クック＝グロイター）を並べた章</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html</span></span>
+<a class="reader-linkcard glow-link" href="developmental-stages.html#ds-threat" data-peek-remote>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">段階ごとの、不安と防衛</span><span class="reader-linkcard__sub">発達の段階ごとに、何が脅威に見え、どう守るかを一枚の表で。小窓で開き、詳しい章へのリンクも付いています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html</span></span>
 </a>
 </div>
 
