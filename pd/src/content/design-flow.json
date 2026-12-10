@@ -4,8 +4,8 @@
   "minWidth": 600,
   "title": { "ja": "プロジェクトデザインのフロー", "en": "The flow of project design" },
   "desc": {
-    "ja": "プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へフィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（メタ。再帰・入れ子）。上に駆動源があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造とはなどの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。",
-    "en": "The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (envision, design, execute), which sends a response to the environment. Inside the work, a feedback / improvement arrow returns from execute to design. The same flow nests inside the work (meta: recursion, nesting). Above sits the driving source; when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site."
+    "ja": "プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へフィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（メタ。再帰・入れ子）。上に駆動源があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造とはなどの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。",
+    "en": "The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (analyze, envision, design, execute), which sends a response to the environment. Inside the work, a feedback / improvement arrow returns from execute to design. The same flow nests inside the work (meta: recursion, nesting). Above sits the driving source; when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site."
   },
   "shapes": [
     { "t": "rect", "role": "frame", "x": 14, "y": 40, "w": 500, "h": 616, "rx": 12 },
@@ -18,10 +18,11 @@
     { "t": "circle", "cx": 246, "cy": 431, "r": 34 },
     { "t": "circle", "cx": 294, "cy": 431, "r": 34 },
     { "t": "circle", "cx": 270, "cy": 465, "r": 34 },
-    { "t": "rect", "role": "box", "x": 600, "y": 363, "w": 100, "h": 170, "rx": 8 },
-    { "t": "rect", "role": "box", "x": 610, "y": 377, "w": 80, "h": 32, "rx": 6 },
-    { "t": "rect", "role": "box", "x": 610, "y": 431, "w": 80, "h": 32, "rx": 6 },
-    { "t": "rect", "role": "box", "x": 610, "y": 485, "w": 80, "h": 32, "rx": 6 },
+    { "t": "rect", "role": "box", "x": 595, "y": 309, "w": 110, "h": 224, "rx": 8 },
+    { "t": "rect", "role": "box", "x": 602, "y": 323, "w": 96, "h": 32, "rx": 6 },
+    { "t": "rect", "role": "box", "x": 602, "y": 377, "w": 96, "h": 32, "rx": 6 },
+    { "t": "rect", "role": "box", "x": 602, "y": 431, "w": 96, "h": 32, "rx": 6 },
+    { "t": "rect", "role": "box", "x": 602, "y": 485, "w": 96, "h": 32, "rx": 6 },
     { "t": "rect", "role": "frame", "x": 800, "y": 40, "w": 56, "h": 616, "rx": 12 },
     { "t": "rect", "role": "box", "x": 582, "y": 62, "w": 136, "h": 64, "rx": 8 },
     { "t": "rect", "role": "legend", "x": 26, "y": 666, "w": 22, "h": 14, "rx": 3 }
@@ -33,14 +34,15 @@
     { "d": "M246 345 V393" },
     { "d": "M294 345 V393" },
     { "d": "M270 379 V427" },
+    { "d": "M650 357 V374" },
     { "d": "M650 411 V428" },
     { "d": "M650 465 V482" },
     { "d": "M626 483 V466", "_": "フィードバック・改善（作業の中で、実行から設計へ）" },
     { "d": "M796 186 H332", "w": 2, "_": "環境からの入力（自分へ）" },
-    { "d": "M650 186 V359", "w": 2, "_": "環境からの入力（作業へ・要求）" },
+    { "d": "M650 186 V305", "w": 2, "_": "環境からの入力（作業へ・要求）" },
     { "d": "M690 128 V183", "w": 2, "_": "駆動源から入力へ" },
-    { "d": "M330 448 H596", "w": 2, "_": "自分の出力から作業へ" },
-    { "d": "M704 448 H796", "w": 2, "_": "作業から環境への出力（応答）" },
+    { "d": "M330 448 H591", "w": 2, "_": "自分の出力から作業へ" },
+    { "d": "M709 448 H796", "w": 2, "_": "作業から環境への出力（応答）" },
     { "d": "M330 673 H366", "w": 2, "_": "凡例" }
   ],
   "texts": [
@@ -89,13 +91,14 @@
     { "x": 334, "y": 330, "s": 10, "href": "reader/psychological-safety.html", "ja": "心理的安全性とは↗", "en": "Psychological safety↗" },
 
     { "x": 650, "y": 549, "s": 12, "sEn": 11, "w": 700, "a": "middle", "ja": "作業", "en": "Work" },
+    { "x": 650, "y": 344, "s": 12, "sEn": 11, "w": 700, "a": "middle", "ja": "現状を分析する", "en": "Analyze" },
     { "x": 650, "y": 398, "s": 12, "sEn": 11, "w": 700, "a": "middle", "ja": "構想する", "en": "Envision" },
     { "x": 650, "y": 452, "s": 12, "sEn": 11, "w": 700, "a": "middle", "ja": "設計する", "en": "Design" },
     { "x": 650, "y": 506, "s": 12, "sEn": 11, "w": 700, "a": "middle", "ja": "実行する", "en": "Execute" },
     { "x": 706, "y": 549, "s": 9, "o": 0.85, "ja": "メタ（再帰・入れ子）", "en": "Meta (nesting)" },
-    { "x": 596, "y": 474, "s": 9, "a": "end", "ja": "フィードバック・<br>改善", "en": "Feedback /<br>improvement" },
-    { "x": 595, "y": 414, "s": 10, "a": "end", "href": "reader/kousou.html", "ja": "構想とは↗", "en": "Envisioning↗" },
-    { "x": 595, "y": 428, "s": 10, "a": "end", "href": "reader/design.html", "ja": "デザインとは↗", "en": "Design↗" },
+    { "x": 591, "y": 474, "s": 9, "a": "end", "ja": "フィードバック・<br>改善", "en": "Feedback /<br>improvement" },
+    { "x": 590, "y": 414, "s": 10, "a": "end", "href": "reader/kousou.html", "ja": "構想とは↗", "en": "Envisioning↗" },
+    { "x": 590, "y": 428, "s": 10, "a": "end", "href": "reader/design.html", "ja": "デザインとは↗", "en": "Design↗" },
     { "x": 745, "y": 176, "s": 11, "w": 600, "a": "middle", "ja": "入力", "en": "Input" },
     { "x": 656, "y": 215, "s": 11, "ja": "要求", "en": "Request" },
     { "x": 656, "y": 229, "s": 10, "href": "reader/shelf-ai-society.html", "ja": "AI 社会の諸問題↗", "en": "Problems of the AI society↗" },

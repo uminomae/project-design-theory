@@ -4,8 +4,8 @@
   "minWidth": 600,
   "title": { "ja": "pjdhiro の素朴体験", "en": "pjdhiro's naive experience" },
   "desc": {
-    "ja": "プロジェクトデザインのフローと同じ骨格の図に、pjdhiro の見方を置いたもの。自分の枠では、入力・処理・出力の段ごとに頭・心・身体の三つの円が重なり、自分の出力は作業（構想する・設計する・実行する）へ進み、そこから環境へ出る。上に駆動源がある。段のそばの緑のラベルは、公開ページのカードにある pjdhiro の言葉への入口で、押すとカードの言葉とページの概要を小窓で見せる。",
-    "en": "The same frame as the flow of project design, with pjdhiro's own views placed on it. Inside the self, head, heart, and body overlap at each stage of input, processing, and output; the self's output goes to the work (envision, design, execute), and from there to the environment. Above sits the driving source. The green labels by each stage lead to cards of pjdhiro's words on this site; clicking one shows the card and a summary of the page."
+    "ja": "プロジェクトデザインのフローと同じ骨格の図に、pjdhiro の見方を置いたもの。自分の枠では、入力・処理・出力の段ごとに頭・心・身体の三つの円が重なり、自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから環境へ出る。上に駆動源がある。段のそばの緑のラベルは、公開ページのカードにある pjdhiro の言葉への入口で、押すとカードの言葉とページの概要を小窓で見せる。",
+    "en": "The same frame as the flow of project design, with pjdhiro's own views placed on it. Inside the self, head, heart, and body overlap at each stage of input, processing, and output; the self's output goes to the work (analyze, envision, design, execute), and from there to the environment. Above sits the driving source. The green labels by each stage lead to cards of pjdhiro's words on this site; clicking one shows the card and a summary of the page."
   },
   "shapes": [
     { "t": "rect", "role": "frame", "x": 14, "y": 40, "w": 500, "h": 616, "rx": 12 },
@@ -18,10 +18,11 @@
     { "t": "circle", "cx": 246, "cy": 431, "r": 34 },
     { "t": "circle", "cx": 294, "cy": 431, "r": 34 },
     { "t": "circle", "cx": 270, "cy": 465, "r": 34 },
-    { "t": "rect", "role": "box", "x": 600, "y": 363, "w": 100, "h": 170, "rx": 8 },
-    { "t": "rect", "role": "box", "x": 610, "y": 377, "w": 80, "h": 32, "rx": 6 },
-    { "t": "rect", "role": "box", "x": 610, "y": 431, "w": 80, "h": 32, "rx": 6 },
-    { "t": "rect", "role": "box", "x": 610, "y": 485, "w": 80, "h": 32, "rx": 6 },
+    { "t": "rect", "role": "box", "x": 595, "y": 309, "w": 110, "h": 224, "rx": 8 },
+    { "t": "rect", "role": "box", "x": 602, "y": 323, "w": 96, "h": 32, "rx": 6 },
+    { "t": "rect", "role": "box", "x": 602, "y": 377, "w": 96, "h": 32, "rx": 6 },
+    { "t": "rect", "role": "box", "x": 602, "y": 431, "w": 96, "h": 32, "rx": 6 },
+    { "t": "rect", "role": "box", "x": 602, "y": 485, "w": 96, "h": 32, "rx": 6 },
     { "t": "rect", "role": "frame", "x": 800, "y": 40, "w": 56, "h": 616, "rx": 12 },
     { "t": "rect", "role": "box", "x": 582, "y": 62, "w": 136, "h": 64, "rx": 8 },
     { "t": "rect", "role": "legend", "x": 26, "y": 666, "w": 22, "h": 14, "rx": 3 }
@@ -33,14 +34,15 @@
     { "d": "M246 345 V393" },
     { "d": "M294 345 V393" },
     { "d": "M270 379 V427" },
+    { "d": "M650 357 V374" },
     { "d": "M650 411 V428" },
     { "d": "M650 465 V482" },
     { "d": "M626 483 V466", "_": "フィードバック・改善（作業の中で、実行から設計へ）" },
     { "d": "M796 186 H332", "w": 2, "_": "環境からの入力（自分へ）" },
-    { "d": "M650 186 V359", "w": 2, "_": "環境からの入力（作業へ・要求）" },
+    { "d": "M650 186 V305", "w": 2, "_": "環境からの入力（作業へ・要求）" },
     { "d": "M690 128 V183", "w": 2, "_": "駆動源から入力へ" },
-    { "d": "M330 448 H596", "w": 2, "_": "自分の出力から作業へ" },
-    { "d": "M704 448 H796", "w": 2, "_": "作業から環境への出力（応答）" },
+    { "d": "M330 448 H591", "w": 2, "_": "自分の出力から作業へ" },
+    { "d": "M709 448 H796", "w": 2, "_": "作業から環境への出力（応答）" },
     { "d": "M330 673 H366", "w": 2, "_": "凡例" }
   ],
   "texts": [
@@ -68,11 +70,12 @@
     { "x": 208, "y": 278, "s": 10, "a": "end", "o": 0.85, "ja": "情報処理", "en": "Information processing" },
 
     { "x": 650, "y": 549, "s": 12, "sEn": 11, "w": 700, "a": "middle", "ja": "作業", "en": "Work" },
+    { "x": 650, "y": 344, "s": 12, "sEn": 11, "w": 700, "a": "middle", "ja": "現状を分析する", "en": "Analyze" },
     { "x": 650, "y": 398, "s": 12, "sEn": 11, "w": 700, "a": "middle", "ja": "構想する", "en": "Envision" },
     { "x": 650, "y": 452, "s": 12, "sEn": 11, "w": 700, "a": "middle", "ja": "設計する", "en": "Design" },
     { "x": 650, "y": 506, "s": 12, "sEn": 11, "w": 700, "a": "middle", "ja": "実行する", "en": "Execute" },
     { "x": 706, "y": 549, "s": 9, "o": 0.85, "ja": "メタ（再帰・入れ子）", "en": "Meta (nesting)" },
-    { "x": 596, "y": 474, "s": 9, "a": "end", "ja": "フィードバック・<br>改善", "en": "Feedback /<br>improvement" },
+    { "x": 591, "y": 474, "s": 9, "a": "end", "ja": "フィードバック・<br>改善", "en": "Feedback /<br>improvement" },
     { "x": 745, "y": 176, "s": 11, "w": 600, "a": "middle", "ja": "入力", "en": "Input" },
     { "x": 656, "y": 215, "s": 11, "ja": "要求", "en": "Request" },
     { "x": 750, "y": 438, "s": 11, "w": 600, "a": "middle", "ja": "出力", "en": "Output" },
@@ -118,8 +121,9 @@
 
     { "x": 650, "y": 610, "s": 10, "a": "middle", "href": "reader/no-road-ahead.html#nr-plan", "ja": "バックミラーだけ見ながら車を運転するなら、恐怖…↗", "en": "Driving with only the rear-view mirror: fear…↗", "ql": "見方", "q": "バックミラーだけ見ながら車を運転するなら、恐怖ですからね。計画の必要性をマクルーハンで解くと、そういうことかなと。怖いからなんとかしたい、という支配欲や防衛。" },
     { "x": 650, "y": 565, "s": 10, "a": "middle", "href": "reader/stages-defense.html#overview", "ja": "現場に一冊だけ持っていくなら↗", "en": "If I could take only one book to the site↗", "ql": "見方", "q": "もしもプロジェクトの現場に一冊だけ本を持っていくとしたら、リソのエニアグラムのタイプごとに9段階の健全度での特徴的な現象が記載されている本を選びます。" },
-    { "x": 595, "y": 408, "s": 9, "a": "end", "href": "reader/love-driven-dev.html#ldd-housekeeper", "ja": "構想は、<br>叡智かも、<br>心理防衛かも↗", "en": "Envisioning:<br>wisdom, or<br>defense↗", "ql": "見方", "q": "構想は叡智のような素晴らしいものかもしれない、ただの心理防衛かもしれない、行動の先に生まれるかもしれない。" },
-    { "x": 595, "y": 496, "s": 9, "a": "end", "href": "reader/julia-potential.html#jp-rec-out", "ja": "DFS が、条件を<br>変えて連続する↗", "en": "DFS after DFS,<br>new conditions↗", "ql": "見方", "q": "DFS（深さ優先探索）の先で見つけたら、そこから、条件やパラメータを変えて、次の探索が違うツリーに対して始まるんじゃないかな。DFS に DFS が入れ子になっている、ということです。DFS を一回やって人生が終わり、ではないよね。" },
+    { "x": 590, "y": 336, "s": 9, "sEn": 8, "a": "end", "href": "reader/psyche-asis.html", "ja": "心理の現状を、<br>どう分析するか↗", "en": "How to analyze<br>the psyche<br>as it is↗" },
+    { "x": 590, "y": 408, "s": 9, "a": "end", "href": "reader/love-driven-dev.html#ldd-housekeeper", "ja": "構想は、<br>叡智かも、<br>心理防衛かも↗", "en": "Envisioning:<br>wisdom, or<br>defense↗", "ql": "見方", "q": "構想は叡智のような素晴らしいものかもしれない、ただの心理防衛かもしれない、行動の先に生まれるかもしれない。" },
+    { "x": 590, "y": 496, "s": 9, "sEn": 8, "a": "end", "href": "reader/julia-potential.html#jp-rec-out", "ja": "DFS が、条件を<br>変えて連続する↗", "en": "DFS after DFS,<br>new conditions↗", "ql": "見方", "q": "DFS（深さ優先探索）の先で見つけたら、そこから、条件やパラメータを変えて、次の探索が違うツリーに対して始まるんじゃないかな。DFS に DFS が入れ子になっている、ということです。DFS を一回やって人生が終わり、ではないよね。" },
     { "x": 656, "y": 229, "s": 10, "href": "reader/capacity-after-ai.html#ca-site", "ja": "思考や心理にも、脆弱性↗", "en": "Minds are vulnerable too↗", "ql": "見方", "q": "思考や心理にも脆弱性があります。不安を煽って買わせる消費や、期待を煽るバズワード。そうしたものに、他者の侵入を許してきた。人類に共通するものなのかもしれません。いずれにせよ、取り繕いはいずれバレてくる。IT だけの話ではなさそうです。「Love駆動開発」は、そうした脆弱性を見つけるウイルス検知プログラムのように役立てばと願って作っていました。まずは私自身をデバッグしつつ。" },
     { "x": 650, "y": 595, "s": 10, "a": "middle", "href": "reader/nonaka-complement.html#nk-mind", "ja": "致命的に差がつくのは、発達段階と防衛機制↗", "en": "The fatal gap: stages and defenses↗", "ql": "見方", "q": "私が心理のところでたくさん細かく書いたのは、その誤解が大きく効くからだと思います。人生を生きるのに、量子論や相対性理論は浅い解説記事でも十分で、判断を間違わないし、経営学の知見はコンサルティングなどのサービスに溢れている。一方で、致命的に差がつくのは、発達段階と防衛機制で、受け止め方も解釈も真逆になる。むしろ、野中が説明しないので、私が探索せざるを得なかったのが、精神分析論と発達理論という感じです。" },
 

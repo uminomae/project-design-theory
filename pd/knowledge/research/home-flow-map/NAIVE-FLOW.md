@@ -16,8 +16,8 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 - 骨格から外す文字：Love の場合＝
 - 題（日本語）：pjdhiro の素朴体験
 - 題（英語）：pjdhiro's naive experience
-- 説明（日本語）：プロジェクトデザインのフローと同じ骨格の図に、pjdhiro の見方を置いたもの。自分の枠では、入力・処理・出力の段ごとに頭・心・身体の三つの円が重なり、自分の出力は作業（構想する・設計する・実行する）へ進み、そこから環境へ出る。上に駆動源がある。段のそばの緑のラベルは、公開ページのカードにある pjdhiro の言葉への入口で、押すとカードの言葉とページの概要を小窓で見せる。
-- 説明（英語）：The same frame as the flow of project design, with pjdhiro's own views placed on it. Inside the self, head, heart, and body overlap at each stage of input, processing, and output; the self's output goes to the work (envision, design, execute), and from there to the environment. Above sits the driving source. The green labels by each stage lead to cards of pjdhiro's words on this site; clicking one shows the card and a summary of the page.
+- 説明（日本語）：プロジェクトデザインのフローと同じ骨格の図に、pjdhiro の見方を置いたもの。自分の枠では、入力・処理・出力の段ごとに頭・心・身体の三つの円が重なり、自分の出力は作業（現状を分析する・構想する・設計する・実行する）へ進み、そこから環境へ出る。上に駆動源がある。段のそばの緑のラベルは、公開ページのカードにある pjdhiro の言葉への入口で、押すとカードの言葉とページの概要を小窓で見せる。
+- 説明（英語）：The same frame as the flow of project design, with pjdhiro's own views placed on it. Inside the self, head, heart, and body overlap at each stage of input, processing, and output; the self's output goes to the work (analyze, envision, design, execute), and from there to the environment. Above sits the driving source. The green labels by each stage lead to cards of pjdhiro's words on this site; clicking one shows the card and a summary of the page.
 
 ## 文字とリンク
 
@@ -61,8 +61,9 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | バックミラーだけ見ながら車を運転するなら、恐怖…↗ | Driving with only the rear-view mirror: fear…↗ | reader/no-road-ahead.html#nr-plan | 650 | 610 |  | 10 |  |  | middle |  |  | 見方 | バックミラーだけ見ながら車を運転するなら、恐怖ですからね。計画の必要性をマクルーハンで解くと、そういうことかなと。怖いからなんとかしたい、という支配欲や防衛。 |
 | 現場に一冊だけ持っていくなら↗ | If I could take only one book to the site↗ | reader/stages-defense.html#overview | 650 | 565 |  | 10 |  |  | middle |  |  | 見方 | もしもプロジェクトの現場に一冊だけ本を持っていくとしたら、リソのエニアグラムのタイプごとに9段階の健全度での特徴的な現象が記載されている本を選びます。 |
-| 構想は、<br>叡智かも、<br>心理防衛かも↗ | Envisioning:<br>wisdom, or<br>defense↗ | reader/love-driven-dev.html#ldd-housekeeper | 595 | 408 |  | 9 |  |  | end |  |  | 見方 | 構想は叡智のような素晴らしいものかもしれない、ただの心理防衛かもしれない、行動の先に生まれるかもしれない。 |
-| DFS が、条件を<br>変えて連続する↗ | DFS after DFS,<br>new conditions↗ | reader/julia-potential.html#jp-rec-out | 595 | 496 |  | 9 |  |  | end |  |  | 見方 | DFS（深さ優先探索）の先で見つけたら、そこから、条件やパラメータを変えて、次の探索が違うツリーに対して始まるんじゃないかな。DFS に DFS が入れ子になっている、ということです。DFS を一回やって人生が終わり、ではないよね。 |
+| 心理の現状を、<br>どう分析するか↗ | How to analyze<br>the psyche<br>as it is↗ | reader/psyche-asis.html | 590 | 336 |  | 9 | 8 |  | end |  |  |  |  |
+| 構想は、<br>叡智かも、<br>心理防衛かも↗ | Envisioning:<br>wisdom, or<br>defense↗ | reader/love-driven-dev.html#ldd-housekeeper | 590 | 408 |  | 9 |  |  | end |  |  | 見方 | 構想は叡智のような素晴らしいものかもしれない、ただの心理防衛かもしれない、行動の先に生まれるかもしれない。 |
+| DFS が、条件を<br>変えて連続する↗ | DFS after DFS,<br>new conditions↗ | reader/julia-potential.html#jp-rec-out | 590 | 496 |  | 9 | 8 |  | end |  |  | 見方 | DFS（深さ優先探索）の先で見つけたら、そこから、条件やパラメータを変えて、次の探索が違うツリーに対して始まるんじゃないかな。DFS に DFS が入れ子になっている、ということです。DFS を一回やって人生が終わり、ではないよね。 |
 | 思考や心理にも、脆弱性↗ | Minds are vulnerable too↗ | reader/capacity-after-ai.html#ca-site | 656 | 229 |  | 10 |  |  |  |  |  | 見方 | 思考や心理にも脆弱性があります。不安を煽って買わせる消費や、期待を煽るバズワード。そうしたものに、他者の侵入を許してきた。人類に共通するものなのかもしれません。いずれにせよ、取り繕いはいずれバレてくる。IT だけの話ではなさそうです。「Love駆動開発」は、そうした脆弱性を見つけるウイルス検知プログラムのように役立てばと願って作っていました。まずは私自身をデバッグしつつ。 |
 | 致命的に差がつくのは、発達段階と防衛機制↗ | The fatal gap: stages and defenses↗ | reader/nonaka-complement.html#nk-mind | 650 | 595 |  | 10 |  |  | middle |  |  | 見方 | 私が心理のところでたくさん細かく書いたのは、その誤解が大きく効くからだと思います。人生を生きるのに、量子論や相対性理論は浅い解説記事でも十分で、判断を間違わないし、経営学の知見はコンサルティングなどのサービスに溢れている。一方で、致命的に差がつくのは、発達段階と防衛機制で、受け止め方も解釈も真逆になる。むしろ、野中が説明しないので、私が探索せざるを得なかったのが、精神分析論と発達理論という感じです。 |
 
