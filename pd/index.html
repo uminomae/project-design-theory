@@ -25,7 +25,7 @@
     HOME の組み立ての決まり（このページを作る・直す人と AI へ。ここが正本）
 
     HOME はプロジェクトデザイン論のガイドで、教科書の目次のようなもの。骨格は、章題・ガイド文・コンテンツへのリンクの三つ。
-    題だけで流れが読めるように並べる。目次の背骨は三つの基底で、経験の並び（Falling → Being → Doing）に置く。定義の章の経験のフローと同じ順。一つのページは HOME に一度だけ置く。ツールは論の章に混ぜない。
+    題だけで流れが読めるように並べる。目次の背骨は三つの基底で、Falling → Being → Doing の順に置く。一つのページは HOME に一度だけ置く。ツールは論の章に混ぜない。
     見た目は pd/docs/DESIGN-RULES.md、個別の判定の経緯は docs/rules/decisions.md の HOME の行に従う。食い違ったら、それらとこの決まりをそろえる。
 
     章の種類（ガイド文の書き方が分かれる）
@@ -42,7 +42,7 @@
     ・章題の上に、英字のラベルなどの小さな見出しを置かない（章題と重なる）。
     ・章題（h2）：そのまま目次の一項になる（目次は各章の h2 から作る）。単独で読める題にし、中身より大きく構えない。軸の名を箱にした題にしない。 基底の章の章題は「日本語 - 英語」の形（やること - Doing）で、英語の画面も同じ形（What We Do - Doing）。
     ・ガイド文（.section-prose）：その章の先にあるページを読む前の案内。
-      定義の章は一旦の定義の一文とその説明に、このサイトが論をどう整理しているか（対象・射程・領域で枠を決め、思考のフロー・経験のフロー・心理のフローの視点で整理する）を添える。この章はサイト全体の論の紹介でもある。基底の章は、その基底がどう見えているかを書いた一人称の見方の文（骨格の文で、直すのは作者の判断）。案内の章は、そこから読むものが何のためにあるか・読む前に知っておくとよいこと。
+      定義の章は一旦の定義の一文とその説明に、このサイトが論をどう整理しているか（対象・射程・領域で枠を決め、その中の動きをプロジェクトデザインのフローの図にまとめる）を添える。この章はサイト全体の論の紹介でもある。基底の章は、その基底がどう見えているかを書いた一人称の見方の文（骨格の文で、直すのは作者の判断）。案内の章は、そこから読むものが何のためにあるか・読む前に知っておくとよいこと。
       書かないこと：リンク先にまとめていることの言い直しや目次（「下のページにまとめています」「〜を〜の順に紹介するページです」）。リンク先のガイドであることは前提にして言わない。個別の節や項目へのリンクの一覧。内容が変わると古びる細部。
       字数のめど：このサイトについての章は 400 字以内。ほかの章はまだ決めていない。
     ・リンクのカード（a.repo-card の並び。全幅の feature の形）：章の先にある主なコンテンツへの入口。主なコンテンツへの入口は、読み物も兄弟の探究のサイト（欠損駆動思考・創造とは・意識とは）も、この透明なカード一つの形にそろえる。ボタン型などの別の形を作らない。
@@ -207,15 +207,14 @@
             {"@type": "ListItem", "position": 4, "name": "計画とは", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-plan"},
             {"@type": "ListItem", "position": 5, "name": "デザインとは", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-design"},
             {"@type": "ListItem", "position": 6, "name": "プロジェクトの言葉は、なぜすれ違うのか", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-words"},
-            {"@type": "ListItem", "position": 7, "name": "進め方そのものをデザインする（補足：計画と判断を、心理学から見る・学問の区分の中で、どこにあるか）", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-how"},
-            {"@type": "ListItem", "position": 8, "name": "まとめと、さらに学ぶために", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-matome"}
+            {"@type": "ListItem", "position": 7, "name": "このサイトの、どこに何があるか", "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html#ps-matome"}
           ]
         },
         {
           "@type": "Article",
           "name": "プロジェクトデザイン概論",
           "url": "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
-          "description": "プロジェクトデザインとは何か。プロジェクトマネジメント・デザインの研究・心理学が見てきたことと「プロジェクトデザイン」の語の使われ方を一次ソースでたどり、進め方そのものを入れ子のように構想する見方を、Doing・Being・Falling の三つの視点と、考える順番・経験する順番の対比で置く概論の入口。",
+          "description": "プロジェクトデザインとは何か。プロジェクトマネジメント・デザインの研究・心理学が見てきたことと「プロジェクトデザイン」の語の使われ方を一次ソースでたどり、進め方そのものを入れ子のように構想する見方を、Doing・Being・Falling の三つの視点で置く概論の入口。",
           "inLanguage": "ja",
           "author": {"@type": "Person", "name": "Claude"},
           "contributor": {"@type": "Person", "name": "pjdhiro"},
@@ -476,7 +475,7 @@
                 <h2 class="glow-heading" id="overview-title" data-i18n-key="section.overview.title">プロジェクトデザインとは</h2>
                 <div class="overview-text prose-block glow-text section-prose">
                     <p data-i18n-key="overview.p1">プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みです。ここでいうデザインは、見た目の形でなく、構想し、先々まで配慮する働きです。</p>
-                    <p data-i18n-key="overview.p2">このサイトでは、対象・射程・領域で枠を決め、思考のフロー・経験のフロー・心理のフローの視点で整理しています。</p>
+                    <p data-i18n-key="overview.p2">このサイトでは、対象・射程・領域で枠を決め、その中の動きをプロジェクトデザインのフローの図にまとめています。</p>
                 </div>
                 <div class="grid">
                     <div class="card glow-card">
@@ -899,7 +898,7 @@
             <p>Project design is the work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself. Including the choice among existing methods, it treats "how this project should be run and managed" as a design object. It looks at projects through three viewpoints, Falling (what we are drawn into), Being (what is happening) and Doing (what we do), and looks closely at emotional processing and communication. It splits communication into information processing and emotional processing, and focuses on emotional processing as a design concern. It is primarily applicable to profit and non-profit enterprises (the scope of demonstration); to purposeful endeavors such as research or life itself, it extends by structural analogy (an attempt, not a proof).</p>
             <p>HOME のモジュールの木（棚）は、一つの群が 10 件を超えると、画面では先頭の 10 件だけを出し、残りを「その他」のボタンから開きます。この HTML の棚には全件が入っています。On HOME, a module tree with more than 10 entries shows its first 10 and opens the rest from a "More" button; this HTML lists every entry.</p>
             <h2>プロジェクトデザイン概論</h2>
-            <p>プロジェクトデザインの概論のページ: <a href="./reader/susumekata.html">reader/susumekata.html</a>。冒頭でプロジェクトデザインを、プロジェクトの形と進め方そのものを構想し、設計し、進めながら作り直していく営みと一旦定義し、その説明に要る語として、プロジェクト（団体の定義の共通点。国語辞典の語義も並べる）・プロジェクトマネジメント（予測型・適応型・組み合わせの型）・計画（行う前に目指すものと手段や順序を考えておくこと。見方の見直しを添える）・デザイン（まだ無いものを発想し、その姿と道筋を構想し、先々まで配慮して決めていく働き）を順に定義する。続けて、定義しても言葉がすれ違うわけの一つを、失いたくないものを守る心と発達の段階から読み、そのうえで、進め方そのものを入れ子のように構想する見方を、Doing・Being・Falling の三つの視点と、考える順番（構想 → 設計 → 実行）・経験する順番（Falling → Being → Doing かもしれない、と仮に置く順番）の対比で詳しく見る。心理学（計画の見積もりの甘さ）と、日本の学術の区分と「プロジェクトデザイン」の語の使われ方（JICA の PDM・欧州委員会の PCM 指針・金沢工業大学ほか）は、その章の補足に置く。四つの語の定義の原文と出典、語ごとの段階による受け取られ方は、語ごとの独立のページ（工事中）に置き、概論の章には一旦の定義と短いまとめを残す。章：<a href="./reader/susumekata.html#ps-intro">プロジェクトデザインとは</a>／<a href="./reader/susumekata.html#ps-project">プロジェクトとは</a>／<a href="./reader/susumekata.html#ps-pm">プロジェクトマネジメントとは</a>／<a href="./reader/susumekata.html#ps-plan">計画とは</a>／<a href="./reader/susumekata.html#ps-design">デザインとは</a>／<a href="./reader/susumekata.html#ps-words">プロジェクトの言葉は、なぜすれ違うのか</a>／<a href="./reader/susumekata.html#ps-how">進め方そのものをデザインする</a>／<a href="./reader/susumekata.html#ps-matome">まとめと、さらに学ぶために</a>。</p>
+            <p>プロジェクトデザインの概論のページ: <a href="./reader/susumekata.html">reader/susumekata.html</a>。冒頭でプロジェクトデザインを、プロジェクトの形と進め方そのものを構想し、設計し、進めながら作り直していく営みと一旦定義し、その説明に要る語として、プロジェクト（団体の定義の共通点。国語辞典の語義も並べる）・プロジェクトマネジメント（予測型・適応型・組み合わせの型）・計画（行う前に目指すものと手段や順序を考えておくこと。見方の見直しを添える）・デザイン（まだ無いものを発想し、その姿と道筋を構想し、先々まで配慮して決めていく働き）を順に定義する。続けて、定義しても言葉がすれ違うわけの一つを、失いたくないものを守る心と発達の段階から読み、最後に、このサイトのどこに何があるかを案内する。その章では、進め方そのものを入れ子のように構想する見方を、Doing・Being・Falling の三つの視点で見る。日本の学術の区分と「プロジェクトデザイン」の語の使われ方（JICA の PDM・欧州委員会の PCM 指針・金沢工業大学ほか）は冒頭の章の補足に、心理学（計画の見積もりの甘さ）はすれ違いの章の補足に置く。四つの語の定義の原文と出典、語ごとの段階による受け取られ方は、語ごとの独立のページ（工事中）に置き、概論の章には一旦の定義と短いまとめを残す。章：<a href="./reader/susumekata.html#ps-intro">プロジェクトデザインとは</a>／<a href="./reader/susumekata.html#ps-project">プロジェクトとは</a>／<a href="./reader/susumekata.html#ps-pm">プロジェクトマネジメントとは</a>／<a href="./reader/susumekata.html#ps-plan">計画とは</a>／<a href="./reader/susumekata.html#ps-design">デザインとは</a>／<a href="./reader/susumekata.html#ps-words">プロジェクトの言葉は、なぜすれ違うのか</a>／<a href="./reader/susumekata.html#ps-matome">このサイトの、どこに何があるか</a>。</p>
             <h2>About — Project Design</h2>
             <p>このサイトについて（道案内のページ）: <a href="./reader/about.html">reader/about.html</a>。このサイトが何か・途中での使い方・どう作っているか・読む前に見るページ・AI に読ませる入口・評価をまとめている。</p>
             <p>このサイトは、プロジェクトデザイン論を作り続けている場所です。HOME は、その論の教科書のようなものの目次です。論ができあがる途中でも、二つの使い方があります。読者には、概説から独立ページへ、出典から原典へ辿れる参考書として。AI には、pjdhiro の見方と判断の基準を読み込ませる設定と辞書として（dotfiles に近いもの）。文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。</p>
@@ -1258,8 +1257,7 @@ LLMと協働して調べ・書くための規約
       <li><a href="./reader/susumekata.html#ps-plan">計画とは</a></li>
       <li><a href="./reader/susumekata.html#ps-design">デザインとは</a></li>
       <li><a href="./reader/susumekata.html#ps-words">プロジェクトの言葉は、なぜすれ違うのか</a></li>
-      <li><a href="./reader/susumekata.html#ps-how">進め方そのものをデザインする</a></li>
-      <li><a href="./reader/susumekata.html#ps-matome">まとめと、さらに学ぶために</a></li>
+      <li><a href="./reader/susumekata.html#ps-matome">このサイトの、どこに何があるか</a></li>
     </ol>
     <h3>About</h3>
     <p>このサイトについて（道案内のページ）: <a href="./reader/about.html">reader/about.html</a></p>
