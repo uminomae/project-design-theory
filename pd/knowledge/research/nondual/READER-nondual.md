@@ -21,7 +21,7 @@
 
 このページは、Claude（AI）が原典を読んで書いた要約で、文責は Claude にあります。pjdhiro はこのサイトの書き手で、カードで引く pjdhiro の言葉は、Claude の要約や、引いた原典の段を読んでの見方です。
 
-このページは、pjdhiro の一つの見方から始まりました。エニアグラム（人の性格を九つの型で見る考え方）の研究者リソとハドソンは、芸術や美に向かう型の人が、健全な状態にあるときに霊感を受ける瞬間を、いちばん自分であり、いちばん自分から自由である、と書いています（[創造の駆動源は何？](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)）。この記述を読んで、pjdhiro は次のように見ています。
+このページは、pjdhiro の一つの見方から始まりました。[エニアグラム](enneagram.html)（人の性格を九つの型で見る考え方）の研究者リソとハドソンは、芸術や美に向かう型の人が、健全な状態にあるときに霊感を受ける瞬間を、いちばん自分であり、いちばん自分から自由である、と書いています（[創造の駆動源は何？](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)）。この記述を読んで、pjdhiro は次のように見ています。
 
 <strong>pjdhiro の見方：</strong>この非二元さは重要です。渦を縁と同時と呼びたい散逸構造のような、☯️のような
 

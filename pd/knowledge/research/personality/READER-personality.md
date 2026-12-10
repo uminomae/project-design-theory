@@ -94,6 +94,7 @@ pjdhiro は、性格を次のように見ています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="enneagram.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/enneagram.png" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">エニアグラムとは</span><span class="reader-linkcard__sub">九つの型と根の恐れの表、研究の評価、パーソナリティ障害との似かた、健全さの九つのレベルを見ます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/enneagram.html</span></span>
 </a>
 </div>

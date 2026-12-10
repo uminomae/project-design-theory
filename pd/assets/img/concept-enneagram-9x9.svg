@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1052" width="1600" height="1052" role="img" aria-labelledby="t d">
+<title id="t">九つの型 × 九つのレベル（模式図）</title>
+<desc id="d">横に九つの型、縦に健全さの九つのレベル。升に文は入れず、下のレベルほど色を濃くして、囚われが強いことを見せる。</desc>
+<rect width="1600" height="1052" fill="#ffffff"/>
+<style>text{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif}</style>
+<text x="40" y="58" font-size="34" fill="#0f172a" font-weight="500">九つの型 × 九つのレベル（模式図）</text>
+<text x="340" y="118" font-size="18" font-weight="600" fill="#2e3a6e">1　完璧を求</text>
+<text x="340" y="140" font-size="18" font-weight="600" fill="#2e3a6e">める人</text>
+<text x="340" y="166" font-size="13" fill="#94a3b8">恐れ</text>
+<text x="340" y="184" font-size="15" fill="#334155">悪いこと、堕落</text>
+<text x="340" y="204" font-size="15" fill="#334155">していること</text>
+<text x="340" y="224" font-size="13" fill="#94a3b8">願い</text>
+<text x="340" y="242" font-size="15" fill="#334155">善くあること、</text>
+<text x="340" y="262" font-size="15" fill="#334155">誠実であること</text>
+<text x="340" y="282" font-size="13" fill="#94a3b8">特徴</text>
+<text x="340" y="300" font-size="15" fill="#334155">生真面目、完璧</text>
+<text x="340" y="320" font-size="15" fill="#334155">主義</text>
+<text x="476" y="118" font-size="18" font-weight="600" fill="#2e3a6e">2　助ける人</text>
+<text x="476" y="144" font-size="13" fill="#94a3b8">恐れ</text>
+<text x="476" y="162" font-size="15" fill="#334155">愛される値打ち</text>
+<text x="476" y="182" font-size="15" fill="#334155">がないこと</text>
+<text x="476" y="202" font-size="13" fill="#94a3b8">願い</text>
+<text x="476" y="220" font-size="15" fill="#334155">愛されること</text>
+<text x="476" y="240" font-size="13" fill="#94a3b8">特徴</text>
+<text x="476" y="258" font-size="15" fill="#334155">温かい、関係を</text>
+<text x="476" y="278" font-size="15" fill="#334155">大切にする</text>
+<line x1="466" y1="96" x2="466" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="612" y="118" font-size="18" font-weight="600" fill="#2e3a6e">3　達成する人</text>
+<text x="612" y="144" font-size="13" fill="#94a3b8">恐れ</text>
+<text x="612" y="162" font-size="15" fill="#334155">値打ちがないこ</text>
+<text x="612" y="182" font-size="15" fill="#334155">と、取るに足り</text>
+<text x="612" y="202" font-size="15" fill="#334155">ないこと</text>
+<text x="612" y="222" font-size="13" fill="#94a3b8">願い</text>
+<text x="612" y="240" font-size="15" fill="#334155">価値があり、受</text>
+<text x="612" y="260" font-size="15" fill="#334155">け容れられること</text>
+<text x="612" y="280" font-size="13" fill="#94a3b8">特徴</text>
+<text x="612" y="298" font-size="15" fill="#334155">野心的、競う</text>
+<line x1="602" y1="96" x2="602" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="748" y="118" font-size="18" font-weight="600" fill="#2e3a6e">4　個性的な人</text>
+<text x="748" y="144" font-size="13" fill="#94a3b8">恐れ</text>
+<text x="748" y="162" font-size="15" fill="#334155">自分らしさや、</text>
+<text x="748" y="182" font-size="15" fill="#334155">自分だけの意味</text>
+<text x="748" y="202" font-size="15" fill="#334155">がないこと</text>
+<text x="748" y="222" font-size="13" fill="#94a3b8">願い</text>
+<text x="748" y="240" font-size="15" fill="#334155">内側の経験にも</text>
+<text x="748" y="260" font-size="15" fill="#334155">とづく意味があ</text>
+<text x="748" y="280" font-size="15" fill="#334155">ること</text>
+<text x="748" y="300" font-size="13" fill="#94a3b8">特徴</text>
+<text x="748" y="318" font-size="15" fill="#334155">個性的、傷つき</text>
+<text x="748" y="338" font-size="15" fill="#334155">やすい</text>
+<line x1="738" y1="96" x2="738" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="884" y="118" font-size="18" font-weight="600" fill="#2e3a6e">5　調べる人</text>
+<text x="884" y="144" font-size="13" fill="#94a3b8">恐れ</text>
+<text x="884" y="162" font-size="15" fill="#334155">役に立たないこ</text>
+<text x="884" y="182" font-size="15" fill="#334155">と、無力なこと</text>
+<text x="884" y="202" font-size="13" fill="#94a3b8">願い</text>
+<text x="884" y="220" font-size="15" fill="#334155">有能で、力があ</text>
+<text x="884" y="240" font-size="15" fill="#334155">ること</text>
+<text x="884" y="260" font-size="13" fill="#94a3b8">特徴</text>
+<text x="884" y="278" font-size="15" fill="#334155">内向的、分析する</text>
+<line x1="874" y1="96" x2="874" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1020" y="118" font-size="18" font-weight="600" fill="#2e3a6e">6　忠実な人</text>
+<text x="1020" y="144" font-size="13" fill="#94a3b8">恐れ</text>
+<text x="1020" y="162" font-size="15" fill="#334155">安心と支えがな</text>
+<text x="1020" y="182" font-size="15" fill="#334155">いこと</text>
+<text x="1020" y="202" font-size="13" fill="#94a3b8">願い</text>
+<text x="1020" y="220" font-size="15" fill="#334155">安心と支えがあ</text>
+<text x="1020" y="240" font-size="15" fill="#334155">ること</text>
+<text x="1020" y="260" font-size="13" fill="#94a3b8">特徴</text>
+<text x="1020" y="278" font-size="15" fill="#334155">心配性、疑い深い</text>
+<line x1="1010" y1="96" x2="1010" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1156" y="118" font-size="18" font-weight="600" fill="#2e3a6e">7　熱中する人</text>
+<text x="1156" y="144" font-size="13" fill="#94a3b8">恐れ</text>
+<text x="1156" y="162" font-size="15" fill="#334155">縛られること、</text>
+<text x="1156" y="182" font-size="15" fill="#334155">痛みの中にいる</text>
+<text x="1156" y="202" font-size="15" fill="#334155">こと</text>
+<text x="1156" y="222" font-size="13" fill="#94a3b8">願い</text>
+<text x="1156" y="240" font-size="15" fill="#334155">幸せで、満たさ</text>
+<text x="1156" y="260" font-size="15" fill="#334155">れていること</text>
+<text x="1156" y="280" font-size="13" fill="#94a3b8">特徴</text>
+<text x="1156" y="298" font-size="15" fill="#334155">楽しさを求める、</text>
+<text x="1156" y="318" font-size="15" fill="#334155">衝動的</text>
+<line x1="1146" y1="96" x2="1146" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1292" y="118" font-size="18" font-weight="600" fill="#2e3a6e">8　挑む人</text>
+<text x="1292" y="144" font-size="13" fill="#94a3b8">恐れ</text>
+<text x="1292" y="162" font-size="15" fill="#334155">人に傷つけられ</text>
+<text x="1292" y="182" font-size="15" fill="#334155">ること、支配さ</text>
+<text x="1292" y="202" font-size="15" fill="#334155">れること</text>
+<text x="1292" y="222" font-size="13" fill="#94a3b8">願い</text>
+<text x="1292" y="240" font-size="15" fill="#334155">主導権を持ち、</text>
+<text x="1292" y="260" font-size="15" fill="#334155">自分と人を守る</text>
+<text x="1292" y="280" font-size="15" fill="#334155">こと</text>
+<text x="1292" y="300" font-size="13" fill="#94a3b8">特徴</text>
+<text x="1292" y="318" font-size="15" fill="#334155">支配的、すぐ動く</text>
+<line x1="1282" y1="96" x2="1282" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1428" y="118" font-size="18" font-weight="600" fill="#2e3a6e">9　平和をも</text>
+<text x="1428" y="140" font-size="18" font-weight="600" fill="#2e3a6e">たらす人</text>
+<text x="1428" y="166" font-size="13" fill="#94a3b8">恐れ</text>
+<text x="1428" y="184" font-size="15" fill="#334155">つながりが切れ</text>
+<text x="1428" y="204" font-size="15" fill="#334155">ること、離れる</text>
+<text x="1428" y="224" font-size="15" fill="#334155">こと</text>
+<text x="1428" y="244" font-size="13" fill="#94a3b8">願い</text>
+<text x="1428" y="262" font-size="15" fill="#334155">内と外の世界に、</text>
+<text x="1428" y="282" font-size="15" fill="#334155">平和と安定があ</text>
+<text x="1428" y="302" font-size="15" fill="#334155">ること</text>
+<text x="1428" y="322" font-size="13" fill="#94a3b8">特徴</text>
+<text x="1428" y="340" font-size="15" fill="#334155">穏やか、争いを</text>
+<text x="1428" y="360" font-size="15" fill="#334155">避ける</text>
+<line x1="1418" y1="96" x2="1418" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+<text x="40" y="118" font-size="15" fill="#334155">横：九つの型</text>
+<text x="40" y="142" font-size="13" fill="#94a3b8">恐れ・願い：アレクサンダーと</text>
+<text x="40" y="160" font-size="13" fill="#94a3b8">シュニプケ（2020）の抜粋</text>
+<text x="40" y="184" font-size="13" fill="#94a3b8">特徴：ユルマズたち（2016）</text>
+<text x="40" y="202" font-size="13" fill="#94a3b8">の抜粋</text>
+<text x="40" y="366" font-size="15" fill="#334155">縦：九つのレベル</text>
+<rect x="330" y="380" width="1224" height="64" fill="#2e3a6e" fill-opacity="0.050"/>
+<line x1="466" y1="380" x2="466" y2="444" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="602" y1="380" x2="602" y2="444" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="738" y1="380" x2="738" y2="444" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="874" y1="380" x2="874" y2="444" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1010" y1="380" x2="1010" y2="444" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1146" y1="380" x2="1146" y2="444" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1282" y1="380" x2="1282" y2="444" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1418" y1="380" x2="1418" y2="444" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<text x="316" y="418.0" font-size="17" fill="#0f172a" text-anchor="end">1　解放</text>
+<rect x="330" y="444" width="1224" height="64" fill="#2e3a6e" fill-opacity="0.125"/>
+<line x1="466" y1="444" x2="466" y2="508" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="602" y1="444" x2="602" y2="508" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="738" y1="444" x2="738" y2="508" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="874" y1="444" x2="874" y2="508" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1010" y1="444" x2="1010" y2="508" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1146" y1="444" x2="1146" y2="508" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1282" y1="444" x2="1282" y2="508" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1418" y1="444" x2="1418" y2="508" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="330" y1="444" x2="1554" y2="444" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<text x="316" y="482.0" font-size="17" fill="#0f172a" text-anchor="end">2　心の力</text>
+<rect x="330" y="508" width="1224" height="64" fill="#2e3a6e" fill-opacity="0.200"/>
+<line x1="466" y1="508" x2="466" y2="572" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="602" y1="508" x2="602" y2="572" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="738" y1="508" x2="738" y2="572" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="874" y1="508" x2="874" y2="572" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1010" y1="508" x2="1010" y2="572" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1146" y1="508" x2="1146" y2="572" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1282" y1="508" x2="1282" y2="572" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1418" y1="508" x2="1418" y2="572" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="330" y1="508" x2="1554" y2="508" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<text x="316" y="546.0" font-size="17" fill="#0f172a" text-anchor="end">3　社会での値打ち</text>
+<rect x="330" y="572" width="1224" height="64" fill="#2e3a6e" fill-opacity="0.275"/>
+<line x1="466" y1="572" x2="466" y2="636" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="602" y1="572" x2="602" y2="636" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="738" y1="572" x2="738" y2="636" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="874" y1="572" x2="874" y2="636" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1010" y1="572" x2="1010" y2="636" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1146" y1="572" x2="1146" y2="636" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1282" y1="572" x2="1282" y2="636" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1418" y1="572" x2="1418" y2="636" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="330" y1="572" x2="1554" y2="572" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<text x="316" y="610.0" font-size="17" fill="#0f172a" text-anchor="end">4　偏り・社会での役割</text>
+<rect x="330" y="636" width="1224" height="64" fill="#2e3a6e" fill-opacity="0.350"/>
+<line x1="466" y1="636" x2="466" y2="700" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="602" y1="636" x2="602" y2="700" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="738" y1="636" x2="738" y2="700" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="874" y1="636" x2="874" y2="700" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1010" y1="636" x2="1010" y2="700" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1146" y1="636" x2="1146" y2="700" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1282" y1="636" x2="1282" y2="700" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1418" y1="636" x2="1418" y2="700" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="330" y1="636" x2="1554" y2="636" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<text x="316" y="674.0" font-size="17" fill="#0f172a" text-anchor="end">5　人を動かそうとする</text>
+<rect x="330" y="700" width="1224" height="64" fill="#2e3a6e" fill-opacity="0.425"/>
+<line x1="466" y1="700" x2="466" y2="764" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="602" y1="700" x2="602" y2="764" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="738" y1="700" x2="738" y2="764" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="874" y1="700" x2="874" y2="764" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1010" y1="700" x2="1010" y2="764" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1146" y1="700" x2="1146" y2="764" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1282" y1="700" x2="1282" y2="764" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1418" y1="700" x2="1418" y2="764" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="330" y1="700" x2="1554" y2="700" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<text x="316" y="738.0" font-size="17" fill="#0f172a" text-anchor="end">6　過剰な埋め合わせ</text>
+<rect x="330" y="764" width="1224" height="64" fill="#2e3a6e" fill-opacity="0.500"/>
+<line x1="466" y1="764" x2="466" y2="828" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="602" y1="764" x2="602" y2="828" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="738" y1="764" x2="738" y2="828" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="874" y1="764" x2="874" y2="828" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1010" y1="764" x2="1010" y2="828" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1146" y1="764" x2="1146" y2="828" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1282" y1="764" x2="1282" y2="828" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1418" y1="764" x2="1418" y2="828" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="330" y1="764" x2="1554" y2="764" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<text x="316" y="802.0" font-size="17" fill="#0f172a" text-anchor="end">7　踏みにじり</text>
+<rect x="330" y="828" width="1224" height="64" fill="#2e3a6e" fill-opacity="0.575"/>
+<line x1="466" y1="828" x2="466" y2="892" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="602" y1="828" x2="602" y2="892" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="738" y1="828" x2="738" y2="892" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="874" y1="828" x2="874" y2="892" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1010" y1="828" x2="1010" y2="892" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1146" y1="828" x2="1146" y2="892" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1282" y1="828" x2="1282" y2="892" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1418" y1="828" x2="1418" y2="892" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="330" y1="828" x2="1554" y2="828" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<text x="316" y="866.0" font-size="17" fill="#0f172a" text-anchor="end">8　囚われと強迫</text>
+<rect x="330" y="892" width="1224" height="64" fill="#2e3a6e" fill-opacity="0.650"/>
+<line x1="466" y1="892" x2="466" y2="956" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="602" y1="892" x2="602" y2="956" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="738" y1="892" x2="738" y2="956" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="874" y1="892" x2="874" y2="956" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1010" y1="892" x2="1010" y2="956" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1146" y1="892" x2="1146" y2="956" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1282" y1="892" x2="1282" y2="956" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="1418" y1="892" x2="1418" y2="956" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<line x1="330" y1="892" x2="1554" y2="892" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
+<text x="316" y="930.0" font-size="17" fill="#0f172a" text-anchor="end">9　病的な破壊</text>
+<path d="M116 386 H104 V566 H116" fill="none" stroke="#2e3a6e" stroke-width="2"/>
+<text x="92" y="483.0" font-size="19" font-weight="600" fill="#2e3a6e" text-anchor="end">健全</text>
+<path d="M116 578 H104 V758 H116" fill="none" stroke="#2e3a6e" stroke-width="2"/>
+<text x="92" y="675.0" font-size="19" font-weight="600" fill="#2e3a6e" text-anchor="end">通常</text>
+<line x1="324" y1="572" x2="1560" y2="572" stroke="#0f172a" stroke-width="3"/>
+<path d="M116 770 H104 V950 H116" fill="none" stroke="#2e3a6e" stroke-width="2"/>
+<text x="92" y="867.0" font-size="19" font-weight="600" fill="#2e3a6e" text-anchor="end">不健全</text>
+<line x1="324" y1="764" x2="1560" y2="764" stroke="#0f172a" stroke-width="3"/>
+<rect x="330" y="380" width="1224" height="576" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="330" y="996" font-size="17" fill="#334155">↓ 下のレベルほど色が濃い：自我と防衛の構造への囚われが強い（升の中は空けてある）</text>
+<text x="330" y="1026" font-size="13" fill="#94a3b8">レベルの名前：エニアグラム研究所の解説「How the Enneagram System Works」（リソとハドソン）を訳したもの</text>
+</svg>
