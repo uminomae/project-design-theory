@@ -10,6 +10,7 @@ The survey reads theories from 30 fields in the original and sets them side by s
 
 - **Primary Language**: Japanese (日本語), with English summaries
 - **Site URL**: https://uminomae.github.io/project-design-theory/cs/
+- **Sitemap**: https://uminomae.github.io/project-design-theory/cs/sitemap.xml (every public page, including those not shown in search engines)
 - **Topics**: Creativity, Five-Stage Model, Structural Patterns, Cross-Domain Analysis, Negative Capability
 
 ## Core Concepts

@@ -13,6 +13,7 @@ This is the hub site of pjdhiro presenting **Project Design Theory (プロジェ
 
 - **Primary Language**: Japanese (日本語), with English summaries
 - **Site URL**: https://uminomae.github.io/project-design-theory/
+- **Sitemap**: https://uminomae.github.io/project-design-theory/sitemap.xml (every public page, including those not shown in search engines)
 - **Topics**: Designing project-management methods, Project Design Theory, Love-Driven Development, 事業構想 (Business Planning), Project Management, Emotional Processing, Creativity Structure, Intersubjectivity, Negative Capability
 
 ## Who This Is For

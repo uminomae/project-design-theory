@@ -5,7 +5,7 @@
 //   node scripts/llms-drafts.mjs --check   節が古いか、noindex のページが工事中の節の外（検索に出す節）にあれば 1 で終わる
 //
 // noindex は検索エンジンに出さないためだけのもの。LLM には、工事中と分かる別の節で読めるようにする
-// （docs/rules/writing.md §6-7・docs/seo-pages.md・2026-12-09）。sitemap・HOME の JSON-LD・#seo-content-summary には入れない。
+// （docs/rules/writing.md §6-7・docs/seo-pages.md・2026-12-09）。HOME の JSON-LD・#seo-content-summary には入れない。sitemap は全ページを持つ（scripts/build-sitemaps.mjs・2026-12-10）。
 // 題は <title>、説明は <meta name="description"> から取る（説明を食い違わせない）。節はマーカーの間で、手で直さない。
 // マーカーが無いファイルで工事中のページがあれば、ファイルの終わりに節を足す。
 

@@ -8,6 +8,7 @@ This page is one of the explorations behind the reading "Love駆動開発と呼�
 
 - **Primary Language**: Japanese (日本語)
 - **Site URL**: https://uminomae.github.io/project-design-theory/ks/
+- **Sitemap**: https://uminomae.github.io/project-design-theory/ks/sitemap.xml (every public page, including those not shown in search engines)
 - **Topics**: Kesson (lack), Holding, imaginary axis, beginnings of vision and design
 
 ## Core Concepts

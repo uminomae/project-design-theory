@@ -154,8 +154,9 @@ def read_post(path, problems):
     if canonical not in text:
         bad(f"canonical が無いか、ファイル名と違う。<head> に {canonical} を置く")
     loc = f"<loc>{BLOG_URL}posts/{path.name}</loc>"
-    if "noindex" not in p.meta.get("robots", "") and loc not in SITEMAP.read_text(encoding="utf-8"):
-        bad(f"pd/sitemap.xml に無い。{loc} の一件を足す（載せないなら記事を noindex にする）")
+    # sitemap は noindex の記事も持つ（公開する全ページ・2026-12-10）。手で足さず、生成で入れる
+    if loc not in SITEMAP.read_text(encoding="utf-8"):
+        bad(f"pd/sitemap.xml に無い。node scripts/build-sitemaps.mjs で作り直す")
     if not title:
         bad("og:title が無い")
     if not desc:

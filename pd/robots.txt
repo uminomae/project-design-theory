@@ -33,3 +33,6 @@ Allow: /
 
 Sitemap: https://uminomae.github.io/project-design-theory/sitemap.xml
 Sitemap: https://uminomae.github.io/project-design-theory/wiki/sitemap.xml
+Sitemap: https://uminomae.github.io/project-design-theory/cs/sitemap.xml
+Sitemap: https://uminomae.github.io/project-design-theory/ks/sitemap.xml
+Sitemap: https://uminomae.github.io/project-design-theory/as/sitemap.xml

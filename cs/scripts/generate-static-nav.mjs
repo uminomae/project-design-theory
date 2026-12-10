@@ -9,7 +9,8 @@
  *
  *   1. index.html  — <noscript> 内の static-nav マーカー間（JS 有効時の見た目は変わらない）
  *   2. llms.txt    — static-nav マーカー間（Markdown のリンク一覧）
- *   3. sitemap.xml — 全体を再生成（noindex のページは載せない）
+ *   3. sitemap.xml — 書いたあとに scripts/build-sitemaps.mjs（repo の根）を回して作り直す。sitemap は公開する全ページを
+ *      持ち、noindex のページも入れる（2026-12-10）。前はここで作り、noindex を外していた
  *
  * 前は pjdhiro の repo の目録（manifests/domains.json）を読んでいた。pjdhiro の repo は使わないので、
  * 分野の並びと名前は reviewed.json だけから取る（#134・2026-11-12）。
@@ -28,8 +29,6 @@ const SITE_URL = 'https://uminomae.github.io/project-design-theory/cs/';
 
 // cs 側の静的ページを置くディレクトリ。新しい静的ページ（例: #263 対応表）を足したらここへ追加する
 const LOCAL_PAGE_DIRS = ['reader'];
-// sitemap に載せるテキスト資源（HTML 以外）
-const SITEMAP_TEXT_FILES = ['llms.txt', 'llms-full.txt'];
 
 const MARKER_START = 'static-nav:start';
 const MARKER_END = 'static-nav:end';
@@ -187,7 +186,7 @@ function renderMarkdownNav(groups, localPages) {
       lines.push(`- ${parts.join(' · ')}`);
     }
   }
-  // static-nav の一覧には、sitemap と同じく、検索に出す（noindex でない）cs の静的ページだけを載せる。
+  // static-nav の一覧には、検索に出す（noindex でない）cs の静的ページだけを載せる。
   // noindex（工事中）のページは、scripts/llms-drafts.mjs が同じ llms.txt の「工事中」の節に置く（2026-12-09）
   const indexable = localPages.filter((page) => !page.noindex);
   if (indexable.length) {
@@ -213,67 +212,6 @@ function markerIndent(text, fileLabel) {
   return match[1];
 }
 
-function git(args) {
-  return execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
-}
-
-/**
- * 最終更新日 = 未コミットの変更があれば今日。前に sitemap.xml を書いたコミットからファイルが変わっていなければ、
- * 前の sitemap.xml の日付を保つ。変わっていれば最後のコミット日。
- * コミット日だけで決めると、repo の引っ越し（2026-11-07）のような中身の変わらないコミットで日付が進んでしまう。
- */
-function lastModified(relPath, pendingChanges, previous) {
-  const today = new Date().toISOString().slice(0, 10);
-  if (pendingChanges.has(relPath)) return today;
-  try {
-    if (git(['status', '--porcelain', '--', relPath])) return today;
-    const prev = previous.get(relPath);
-    const since = prev && git(['log', '-1', '--format=%H', '--', 'sitemap.xml']);
-    if (since && unchangedSince(since, relPath)) return prev;
-    return git(['log', '-1', '--format=%cs', '--', relPath]) || today;
-  } catch {
-    return today;
-  }
-}
-
-function unchangedSince(commit, relPath) {
-  try {
-    execFileSync('git', ['diff', '--quiet', commit, '--', relPath], { cwd: ROOT, stdio: 'ignore' });
-    return true;
-  } catch {
-    return false;
-  }
-}
-
-/** 前の sitemap.xml の loc → lastmod */
-function previousLastmods(sitemapText) {
-  const map = new Map();
-  for (const m of sitemapText.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)) map.set(m[1], m[2]);
-  return map;
-}
-
-function renderSitemap(localPages, pendingChanges, sitemapText = '') {
-  const byLoc = previousLastmods(sitemapText);
-  const entries = [{ loc: SITE_URL, file: 'index.html', priority: '1.0' }];
-  for (const page of localPages) {
-    if (!page.noindex) entries.push({ loc: `${SITE_URL}${page.relPath}`, file: page.relPath, priority: '0.8' });
-  }
-  for (const file of SITEMAP_TEXT_FILES) {
-    if (existsSync(join(ROOT, file))) entries.push({ loc: `${SITE_URL}${file}`, file, priority: '0.5' });
-  }
-  const lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'];
-  for (const entry of entries) {
-    lines.push('  <url>');
-    lines.push(`    <loc>${escapeHtml(entry.loc)}</loc>`);
-    const previous = new Map(byLoc.has(entry.loc) ? [[entry.file, byLoc.get(entry.loc)]] : []);
-    lines.push(`    <lastmod>${lastModified(entry.file, pendingChanges, previous)}</lastmod>`);
-    lines.push(`    <priority>${entry.priority}</priority>`);
-    lines.push('  </url>');
-  }
-  lines.push('</urlset>');
-  return `${lines.join('\n')}\n`;
-}
-
 async function main() {
   const { help, options } = parseArgs(process.argv.slice(2));
   if (help) {
@@ -286,11 +224,9 @@ async function main() {
 
   const indexPath = join(ROOT, 'index.html');
   const llmsPath = join(ROOT, 'llms.txt');
-  const sitemapPath = join(ROOT, 'sitemap.xml');
-  const [indexText, llmsText, sitemapText] = await Promise.all([
+  const [indexText, llmsText] = await Promise.all([
     readFile(indexPath, 'utf8'),
     readFile(llmsPath, 'utf8'),
-    readFile(sitemapPath, 'utf8'),
   ]);
 
   const nextIndex = replaceBetweenMarkers(
@@ -299,21 +235,15 @@ async function main() {
     'index.html',
   );
   const nextLlms = replaceBetweenMarkers(llmsText, renderMarkdownNav(groups, localPages), 'llms.txt');
-  // index.html / llms.txt をこの実行で書き換える場合、sitemap の lastmod は今日にする
-  const pendingChanges = new Set();
-  if (nextIndex !== indexText) pendingChanges.add('index.html');
-  if (nextLlms !== llmsText) pendingChanges.add('llms.txt');
-  const nextSitemap = renderSitemap(localPages, pendingChanges, sitemapText);
 
   const outputs = [
     { label: 'index.html', path: indexPath, before: indexText, after: nextIndex },
     { label: 'llms.txt', path: llmsPath, before: llmsText, after: nextLlms },
-    { label: 'sitemap.xml', path: sitemapPath, before: sitemapText, after: nextSitemap },
   ];
 
   const linkCount = groups.reduce((sum, group) => sum + group.items.reduce((n, item) => n + Number(Boolean(item.ja)) + Number(Boolean(item.en)), 0), 0);
   console.log(`Report links: ${linkCount} (${groups.map((group) => `${group.headingEn}: ${group.items.length}`).join(', ')})`);
-  console.log(`Local pages: ${localPages.map((page) => `${page.relPath}${page.noindex ? ' [noindex: not in sitemap; llms.txt の工事中の節は scripts/llms-drafts.mjs]' : ''}`).join(', ') || 'none'}`);
+  console.log(`Local pages: ${localPages.map((page) => `${page.relPath}${page.noindex ? ' [noindex: llms.txt の工事中の節は scripts/llms-drafts.mjs]' : ''}`).join(', ') || 'none'}`);
   for (const warning of warnings) console.warn(`WARN: ${warning}`);
 
   const stale = outputs.filter((output) => output.before !== output.after);
@@ -322,12 +252,14 @@ async function main() {
       console.log(`Out of date: ${stale.map((output) => output.label).join(', ')}`);
       process.exitCode = 1;
     } else {
-      console.log('Up to date: index.html, llms.txt, sitemap.xml');
+      console.log('Up to date: index.html, llms.txt（sitemap.xml は scripts/build-sitemaps.mjs --check）');
     }
     return;
   }
   for (const output of stale) await writeFile(output.path, output.after);
   console.log(stale.length ? `Updated: ${stale.map((output) => output.label).join(', ')}` : 'No changes');
+  // sitemap は repo の根の生成が四つの場所をまとめて作る（書いた index.html・llms.txt の lastmod も、そこで今日になる）
+  execFileSync('node', [join(ROOT, '..', 'scripts', 'build-sitemaps.mjs')], { cwd: join(ROOT, '..'), stdio: 'inherit' });
 }
 
 main().catch((error) => {

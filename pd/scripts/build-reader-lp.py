@@ -1758,8 +1758,6 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
         sys.exit(f"ERROR: U+FFFD found in output ({OUT.name})")
     print(f"OK: {OUT.relative_to(ROOT)} ({len(page):,} bytes, updated {updated})")
 
-    update_sitemap_lastmod(OUT, updated)
-
 
 UPDATED_MARK = "\x00UPDATED\x00"
 
@@ -1799,20 +1797,12 @@ def kept_date(out: Path, page: str) -> "str | None":
     return m.group("d") if m else None
 
 
-def update_sitemap_lastmod(out: Path, updated: str) -> None:
-    """sitemap.xml の該当 <url> の <lastmod> をビルド日付に追随させる（pd#122）。"""
-    if updated == "unknown":
-        return
-    sm = ROOT / "sitemap.xml"
-    xml = sm.read_text(encoding="utf-8")
-    loc = f"https://uminomae.github.io/project-design-theory/{out.parent.name}/{out.name}"
-    pattern = re.compile(
-        r"(<loc>" + re.escape(loc) + r"</loc>\s*<lastmod>)[^<]+(</lastmod>)"
-    )
-    new_xml, n = pattern.subn(lambda m: m.group(1) + updated + m.group(2), xml)
-    if n and new_xml != xml:
-        sm.write_text(new_xml, encoding="utf-8")
-        print(f"OK: sitemap.xml lastmod -> {updated} ({out.name})")
+def update_sitemaps() -> None:
+    """sitemap を公開する全ページから作り直す（新しいページも入る。lastmod は各ページの最終更新）。
+    前は sitemap にある行の lastmod だけを追わせていた（pd#122）。2026-12-10 から scripts/build-sitemaps.mjs に一つにした。"""
+    r = subprocess.run(["node", str(ROOT.parent / "scripts/build-sitemaps.mjs")], cwd=ROOT.parent)
+    if r.returncode:
+        sys.exit("ERROR: scripts/build-sitemaps.mjs が止まった（上の知らせを見る）")
 
 
 def main() -> None:
@@ -1821,6 +1811,7 @@ def main() -> None:
     # 読み物を作り直したら、ページの概要（モーダル）とサイト内検索の索引も作り直す。新しいページはここで自動で入る（2026-12-10）
     for script in ("build-page-summaries.py", "build-search-index.py"):
         subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / script)], check=True)
+    update_sitemaps()
 
 
 if __name__ == "__main__":

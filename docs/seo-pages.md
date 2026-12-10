@@ -9,7 +9,7 @@
 
 ## 1. 物差しと、ページごとの状態
 
-| 項目 | HOME の水準（満たす形） | HOME `pd/index.html`（12-09） | Love駆動開発 `pd/reader/love-driven-dev.html`（12-07） | 概論 `pd/reader/susumekata.html`（12-09。2026-12-10 に検索の対象から外すと決めた：noindex のまま・sitemap に入れない） | 創造とは `cs/index.html`（12-03） | 五段階の定義 `cs/reader/five-stages.html`・`-en`（12-03） |
+| 項目 | HOME の水準（満たす形） | HOME `pd/index.html`（12-09） | Love駆動開発 `pd/reader/love-driven-dev.html`（12-07） | 概論 `pd/reader/susumekata.html`（12-09。2026-12-10 に検索の対象から外すと決めた：noindex のまま。sitemap には前準備として入る） | 創造とは `cs/index.html`（12-03） | 五段階の定義 `cs/reader/five-stages.html`・`-en`（12-03） |
 |---|---|---|---|---|---|---|
 | 題（title） | 単独で何のページか分かる。名 — 副題（問い・見方） \| サイト名 | ○ | ○ | △ 副題なし。区切りが全角の「｜」 | ○ 「創造とは — 物事が生まれるとき、どんな構造と過程をたどるのか \| pjdhiro」（12-03。英語も同じ形） | ○ |
 | description | 一つだけ。日本語。冒頭に問い。見える本文と同じことを言う | ○（英語の二つ目は 11-30 に外した） | ○ | ○ | ○（12-03 に英語の二つ目を外した） | ○ |
@@ -25,9 +25,9 @@
 | JS なしで読める本文 | 芯の定義・問い・主な行き先が、静的な HTML の見える文にある。JS で描く図は、同じ図の静的な写し（SVG の a・title・desc）を先に置く（12-09） | ○ デザインフローの図を静的な SVG の写しで置いた（12-09） | ○ | ○ 小窓の図（#ps-flow）も静的な写し（12-09） | ○ 五段の一文の定義と定義のページへのリンクを静的に置き、JS がタイムラインに置き換える（12-03） | ○ |
 | 隠した要約 | 置かない。置くなら、見える本文と同じことだけ | ○ 置いていない | △ `#llm-summary`（決めで変えない・#228） | △ `#llm-summary` | ○ `#seo-content-summary` を外した（12-03） | ○ |
 | noscript | JS の要る部品があるページは、代わりの行き先を置く。行き先は JS の要らないもの。静的な写しを置いた部品には要らない | ○ デザインフローの図の noscript（「図は JavaScript で描いています。」）は、写しを置いて外した（12-09） | — 本文が静的 | — 本文が静的 | ○ 30 分野は md へ（`generate-static-nav.mjs`） | — 本文が静的 |
-| robots・noindex | 工事中＝noindex、随時更新中＝検索に出す（`writing.md` §6-7）。帯・JSON-LD・sitemap・llms の節とそろう。noindex は検索エンジンに出さないためだけのもの（2026-12-09） | ○ 出す | ○ 出す | ○ noindex（工事中。外すかは #229 の判断） | ○ 出す | ○ 出す |
-| 検索の対象 | 検索に出すのは HOME・Love駆動開発・cs・ks・as だけ。pd のほかのページは noindex（`data-scope="search-out"`）で sitemap から外す（`decisions.md`・2026-12-10） | ○ 出す（知の窓 `?knowledge=` は JS で noindex） | ○ 出す | — 外す（工事中） | ○ 出す | ○ 出す |
-| sitemap | 検索に出すページは、その場所の sitemap に入る。lastmod は中身が変わったときだけ | ○ `pd/sitemap.xml` | ○ 日英 | — noindex | ○ `cs/sitemap.xml` | ○ 日英 |
+| robots・noindex | 工事中＝noindex、随時更新中＝検索に出す（`writing.md` §6-7）。帯・JSON-LD・llms の節とそろう。noindex は検索エンジンに出さないためだけのもの（2026-12-09）。sitemap は noindex でも入るので、そろえる相手ではない（2026-12-10） | ○ 出す | ○ 出す | ○ noindex（工事中。外すかは #229 の判断） | ○ 出す | ○ 出す |
+| 検索の対象 | 検索に出すのは HOME・Love駆動開発・cs・ks・as だけ。pd のほかのページは noindex（`data-scope="search-out"`。`decisions.md`・2026-12-10）。検索に出すかは noindex だけで決め、sitemap では決めない | ○ 出す（知の窓 `?knowledge=` は JS で noindex） | ○ 出す | — 外す（工事中） | ○ 出す | ○ 出す |
+| sitemap | 公開する全ページが、その場所の sitemap に入る。noindex（工事中・検索の対象の外）のページも入れる。noindex を外した途端に検索で働くようにする前準備で、LLM も sitemap から全ページを辿れる（pjdhiro 2026-12-10）。生成は `scripts/build-sitemaps.mjs`（手で足さない。漏れは check.sh が止める）。lastmod は各ページの最終更新（article:modified_time）、持たないページは中身が変わったときだけ | ○ `pd/sitemap.xml` | ○ 日英 | ○ noindex のまま入る | ○ `cs/sitemap.xml` | ○ 日英 |
 | llms.txt・llms-full.txt | 検索に出すページは入り、説明は meta と食い違わない。noindex（工事中）のページも、LLM が読めるように「工事中（下書き・検索には出さない）」の別の節に入れる（`scripts/llms-drafts.mjs`・2026-12-09）。検索に出す節の一覧には置かない | ○ | ○ | ○ 工事中の節 | ○ `cs/llms.txt`・`pd/llms.txt` の Related | ○ |
 | hreflang | 英語版が別の URL にあるときだけ、ja・en・x-default | — 英語は同じ URL（`?lang=en`）で canonical が HOME | ○ ja・en・x-default | — 英語版なし | — HOME と同じ | ○ ja・en・x-default（12-03 に x-default） |
 | 入口どうしのリンク | 四つの入口から、ほかの入口と定義の着地へ、静的な `<a href>` で行ける | ○ | ○ | ○ | ○ 定義のページへの素のリンク（12-03）・Love駆動開発・HOME | ○ |
@@ -65,3 +65,4 @@
 | 2026-12-09 | デザインフローの図を、Google の画像検索に出せるようにした。図は SVG を直に描いていて、画像検索は画像のファイルとして拾わないため、図の画像（`pd/assets/ogp/design-flow.png`）を `pd/sitemap.xml` の HOME の行に画像として載せ（画像の sitemap）、HOME の JSON-LD に ImageObject（名と説明）を足した。HOME の og:image は home.jpg のまま。出るかどうかと、出るまでの日数は Google が決める |
 | 2026-12-09 | 図の題を「デザインのフロー」「デザインフロー」から「プロジェクトデザインのフロー」に改めた。HOME の見出し・JSON-LD の ImageObject・図の title と desc・図の独立ページの題と meta と JSON-LD・llms の行・概論と Love駆動開発の小窓の題をそろえた |
 | 2026-12-10 | 検索の対象を HOME・Love駆動開発・cs・ks・as に絞った。pd のほかの 45 の URL（知の窓 6・心理的安全性とは 日英・自己実現とは・メタ認知とは・恐れから…・to-james・breath-filter・原典の訳 28・blog 4）を `pd/sitemap.xml` から外し、noindex（`data-scope="search-out"`。工事中とは分け、llms の節は今のまま）を付けた |
+| 2026-12-10 | sitemap は公開する全ページを持つことにした（pjdhiro）。noindex のページが sitemap にあるのは、noindex を外した途端に検索で働くようにする前準備として意図したもので、検索の範囲は noindex が決める。四つの sitemap を `scripts/build-sitemaps.mjs` が公開する全ページから作るようにし（読み物・訳・blog・HOME の知の窓・cs・ks・as のページ。転送・しまったもの・道具・雛形は外す）、check.sh で漏れと日付のずれを止める。URL は 19 から 176 になった。`pd/robots.txt` に cs・ks・as の sitemap を、四つの llms.txt に sitemap の行を足した |
