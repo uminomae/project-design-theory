@@ -85,7 +85,7 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | 意識とは（as）↗ | Consciousness (as)↗ | as/ | 64 | 60 |  | 11 |  |  |  |  |  |
 | 自我を見るページ↗ | The ego↗ | reader/shelf-self.html | 190 | 60 |  | 11 |  |  |  |  |  |
 | 発達段階と Falling の図↗ | Stages and Falling↗ | reader/self-stage-circle.html | 306 | 60 | 258 | 11 |  |  |  |  |  |
-| 頭・心・身体クラス（三つが重なって動く） | Head, heart, and body class (the three move overlapping) |  | 270 | 151 |  | 12 |  | 700 | middle | 0.7 |  |
+| 頭・心・身体（三つが重なって動く） | Head, heart, and body (the three move overlapping) |  | 270 | 151 |  | 12 |  | 700 | middle | 0.7 |  |
 | 能力とは↗ | Abilities↗ | reader/abilities.html | 270 | 132 |  | 10 |  |  | middle |  |  |
 | 頭 | Head |  | 234 | 186 |  | 11 |  |  | middle | 0.75 |  |
 | 心 | Heart |  | 306 | 186 |  | 11 |  |  | middle | 0.75 |  |

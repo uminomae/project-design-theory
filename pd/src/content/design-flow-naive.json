@@ -48,7 +48,7 @@
     { "x": 650, "y": 99, "s": 11, "a": "middle", "o": 0.85, "ja": "動機", "en": "Motive" },
 
     { "x": 26, "y": 60, "s": 14, "w": 700, "ja": "自分", "en": "Self" },
-    { "x": 270, "y": 151, "s": 12, "w": 700, "a": "middle", "o": 0.7, "ja": "頭・心・身体クラス（三つが重なって動く）", "en": "Head, heart, and body class (the three move overlapping)" },
+    { "x": 270, "y": 151, "s": 12, "w": 700, "a": "middle", "o": 0.7, "ja": "頭・心・身体（三つが重なって動く）", "en": "Head, heart, and body (the three move overlapping)" },
     { "x": 234, "y": 186, "s": 11, "a": "middle", "o": 0.75, "ja": "頭", "en": "Head" },
     { "x": 306, "y": 186, "s": 11, "a": "middle", "o": 0.75, "ja": "心", "en": "Heart" },
     { "x": 270, "y": 244, "s": 11, "a": "middle", "o": 0.75, "ja": "身体", "en": "Body" },
