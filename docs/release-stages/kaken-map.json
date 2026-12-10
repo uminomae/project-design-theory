@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 147,
-  "mapped_pages": 116,
+  "pages": 148,
+  "mapped_pages": 117,
   "sho": 296,
   "touched": 41,
   "chu": 66,
@@ -407,6 +407,7 @@
         "psychological-safety-en",
         "method-design",
         "method-frameworks",
+        "situation-analysis",
         "method-stages",
         "method-conditions",
         "project",
@@ -2530,6 +2531,7 @@
   "stages-defense": "発達段階と心理的防衛機制",
   "method-design": "プロジェクトの進め方をデザインする — どの管理手法を採るか",
   "method-frameworks": "経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として",
+  "situation-analysis": "プロジェクトの現状を、どう分析するか — 現状分析の手法の案内",
   "method-stages": "メンバーの発達段階から、進め方をデザインする",
   "method-conditions": "プロジェクト手法の適用条件",
   "project": "プロジェクトとは",

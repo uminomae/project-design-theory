@@ -489,6 +489,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 現状分析の手法の案内（各論）。手法を HOME の流れの図の語（入力・自分・出力・心理）で分けて並べる。
+        # PESTEL・7S・BCG の実験は method-frameworks の段（mf-*）を data-peek-remote で呼ぶ
+        ROOT / "knowledge/research/flow-patterns/READER-situation-analysis.md",
+        ROOT / "scripts/reader-situation-analysis-template.html",
+        ROOT / "reader/situation-analysis.html",
+        "flow",
+    ),
+    (
         # 管理手法のデザインの一つめのモジュール。部品の表は mind-state-words.json の words（ms-*。summary: false）から差し込む
         ROOT / "knowledge/research/flow-patterns/READER-method-stages.md",
         ROOT / "scripts/reader-method-stages-template.html",

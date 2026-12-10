@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/situation-analysis.html を直接編集しないでください。
+  正本:   knowledge/research/flow-patterns/READER-situation-analysis.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「プロジェクトの現状を、どう分析するか」のページです（工事中）。管理手法のデザインの総論 method-design.html の各論で、状況の見立てのうち現状分析の手法の案内。プロジェクトの現状を分析するとき、どの手法を、どこを見るために使えばよいのか。PESTEL・ファイブフォース・7S・SWOT・BCG のプロダクト・ポートフォリオと、pjdhiro の実践の一事例である心理環境の現状分析を、HOME の流れの図の語で、入力を見る・自分を見る・出力を見る・心理を見る、の四つに分けて並べる。SWOT のもとの SOFT と参加型の使い方は、成り立ちを史料から組み直した論文で確かめた。手法はどれも現状の一部を見るので、今の分析が見ていない所を確かめるために使う、という案を置く。手法の段は id（sa-*）を持つ。PESTEL・7S・BCG の実験は method-frameworks.html の段を data-peek-remote の小窓で呼び、同じ中身を二か所に書かない。ファイブフォースは原典を照らせるまで工事中。載せるのは本文を照合した原典と論文だけ。団体の手引きは出典に使わない。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>プロジェクトの現状を、どう分析するか — 現状分析の手法の案内 | プロジェクトデザイン論</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/situation-analysis.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="プロジェクトの現状を分析するとき、どの手法を、どこを見るために使えばよいのか。PESTEL・ファイブフォース・7S・SWOT・BCG のプロダクト・ポートフォリオと、pjdhiro の実践の一事例である心理環境の現状分析を、HOME の流れの図の語で、入力を見る・自分を見る・出力を見る・心理を見る、の四つに分けて並べる。SWOT のもとの SOFT と参加型の使い方は、成り立ちを史料から組み直した論文で確かめた。手法はどれも現状の一部を見るので、今の分析が見ていない所を確かめるために使う、という案を置く。">
+    <meta property="og:title" content="プロジェクトの現状を、どう分析するか — 現状分析の手法の案内">
+    <meta property="og:description" content="プロジェクトの現状を分析するとき、どの手法を、どこを見るために使えばよいのか。PESTEL・ファイブフォース・7S・SWOT・BCG のプロダクト・ポートフォリオと、pjdhiro の実践の一事例である心理環境の現状分析を、HOME の流れの図の語で、入力を見る・自分を見る・出力を見る・心理を見る、の四つに分けて並べる。SWOT のもとの SOFT と参加型の使い方は、成り立ちを史料から組み直した論文で確かめた。手法はどれも現状の一部を見るので、今の分析が見ていない所を確かめるために使う、という案を置く。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/situation-analysis.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="プロジェクトの現状を、どう分析するか — 現状分析の手法の案内">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-10">
+    <meta property="article:modified_time" content="2026-12-10">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "プロジェクトの現状を、どう分析するか",
+          "description": "プロジェクトの現状を分析するとき、どの手法を、どこを見るために使えばよいのか。PESTEL・ファイブフォース・7S・SWOT・BCG のプロダクト・ポートフォリオと、pjdhiro の実践の一事例である心理環境の現状分析を、HOME の流れの図の語で、入力を見る・自分を見る・出力を見る・心理を見る、の四つに分けて並べる。SWOT のもとの SOFT と参加型の使い方は、成り立ちを史料から組み直した論文で確かめた。手法はどれも現状の一部を見るので、今の分析が見ていない所を確かめるために使う、という案を置く。",
+          "keywords": "現状分析, 状況分析, SWOT, SOFT, PESTEL, ファイブフォース, 7S, プロダクト・ポートフォリオ, BCG マトリクス, 心理環境の現状分析, プロジェクトデザイン, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-10",
+          "dateModified": "2026-12-10",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "現状分析"}, {"@type": "Thing", "name": "SWOT 分析"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。ページの向きと決め"},
+          "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「プロジェクトの現状を、どう分析するか」のページです（工事中）。プロジェクトの現状を分析するとき、どの手法を、どこを見るために使えばよいのか。PESTEL・ファイブフォース・7S・SWOT・BCG のプロダクト・ポートフォリオと、pjdhiro の実践の一事例である心理環境の現状分析を、HOME の流れの図の語で、入力を見る・自分を見る・出力を見る・心理を見る、の四つに分けて並べる。SWOT のもとの SOFT と参加型の使い方は、成り立ちを史料から組み直した論文で確かめた。手法はどれも現状の一部を見るので、今の分析が見ていない所を確かめるために使う、という案を置く。総論「プロジェクトの進め方をデザインする」（method-design.html）から呼ばれる各論。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-10<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/flow-patterns/READER-situation-analysis.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>プロジェクトの現状を、どう分析するか <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">現状分析の手法の案内</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="sa-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>プロジェクトの現状を分析するとき、SWOT や PESTEL のような手法が思い浮かびます。どれか一つを使えば、現状の全体が見えるのでしょうか。</p>
+<p>手法の原典を開くと、どれも見る所を絞っていました。このページは、手法を、環境から入るものを見る・自分を見る・出したものを見る・心理を見る、の四つに分けて並べます。分け方の語は、HOME の流れの図から取りました。</p>
+<p>Claude が原典を調べて組んだページです。🚧 工事中です。どの管理手法を採るかの全体は、総論の「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」で見渡しています。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトの現状を分析するとき、どの手法を、どこを見るために使えばよいのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+照らした手法は、どれも、現状の一部を見るためのものでした。PESTEL とファイブフォースは環境から入ってくるもの、7S は組織の中、SWOT は自分を環境と突き合わせたもの、BCG のプロダクト・ポートフォリオは出した製品が市場でどうなっているかを見ます。人の心の状態は、どれも見ません。そこで、手法を見る所で分けて並べ、今の分析がどこを見ていないかを確かめる案を、このページは置きます。この使い方そのものを確かめた論文は、まだ見つけていません。
+</div>
+
+<details class="acc"><summary>要点 — 語の定義・よくある誤解・このページの視点・このページが想定する使いどき</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>このページの語の定義</th>
+<th>現状分析は、プロジェクトを構想する前に、いま何が起きているかを見ることを指します。HOME の流れの図では、作業の一つめの「現状を分析する」にあたります</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="このページの語の定義">よくある誤解</td>
+<td data-label="現状分析は、プロジェクトを構想する前に、いま何が起きているかを見ることを指します。HOME の流れの図では、作業の一つめの「現状を分析する」にあたります">よく知られた手法を一つ使えば、現状の全体が見える</td>
+</tr>
+<tr>
+<td data-label="このページの語の定義">このページの視点</td>
+<td data-label="現状分析は、プロジェクトを構想する前に、いま何が起きているかを見ることを指します。HOME の流れの図では、作業の一つめの「現状を分析する」にあたります">手法ごとに、何を見るものかを原典で確かめ、流れの図の語で分けて並べます</td>
+</tr>
+<tr>
+<td data-label="このページの語の定義">このページが想定する使いどき</td>
+<td data-label="現状分析は、プロジェクトを構想する前に、いま何が起きているかを見ることを指します。HOME の流れの図では、作業の一つめの「現状を分析する」にあたります">構想する前に、現状を分析するとき。分析を終えたつもりのときに、見ていない所が無いかを確かめるとき</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<details class="sec" id="手法を何を見るかで分ける" open><summary>手法を、何を見るかで分ける</summary><div class="secbody">
+
+
+<p>手法を並べる前に、なぜ分けるのかを書いておきます。手法はどれも、見る所を絞ることで、見えにくいものを見えるようにします。絞った分だけ、見ない所が出ます。どの手法がどこを見るかが分かれば、今の分析が見ていない所も分かります。</p>
+<p>分け方の語は、HOME の「<a href="design-flow.html">プロジェクトデザインのフロー</a>」の図から取りました。図では、外部・環境から変化・イベントや要求が入り、自分の中で処理され、作業から応答（アウトプット・アウトカム）が環境へ出ます。現状を分析する作業も、この流れのどこを見るかで分けられます。</p>
+<ul>
+<li><strong>入力を見る</strong>：環境から入ってくる変化・イベント・要求を見る手法。</li>
+<li><strong>自分を見る</strong>：組織や自分の中を見る手法。</li>
+<li><strong>出力を見る</strong>：出したもの（製品・応答）が、環境の中でどうなっているかを見る手法。</li>
+<li><strong>心理を見る</strong>：現場の人の心の状態を見る手法。図では自分の中の「心」にあたりますが、ほかの手法がどれも見ない所なので、一つの分類として立てます。</li>
+</ul>
+<p>どの手法をどこに置くかは、このページが原典の書く中身から置いたものです。手法の提唱者が、この分け方をしているわけではありません。</p>
+</div></details><details class="sec" id="入力を見る環境から入ってくるもの" open><summary>入力を見る：環境から入ってくるもの</summary><div class="secbody">
+
+
+<p>環境から入ってくる変化を見落とすと、構想は、もう無い前提の上に立ちます。この分類の手法は、外の何を見るかを項目に分けて思い出させます。</p>
+<div id="sa-pestel" data-peek-title="PESTEL">
+<p><b>PESTEL</b>：外の環境を、政治・経済・社会・技術などに分けて見る枠組みです。広く調べるほど情報が多すぎて、どれを優先するかが決まらず、変化を並べただけの点検表になる、という批判があります（<a href="method-frameworks.html#mf-pestel" data-peek-remote>PESTEL への批判</a>）。</p>
+</div>
+
+<div id="sa-five-forces" data-peek-title="ファイブフォース（🚧 工事中）">
+<p><b>ファイブフォース</b>（ポーター）：🚧 工事中です。</p>
+</div>
+
+</div></details><details class="sec" id="自分を見る組織の中と環境との突き合わせ" open><summary>自分を見る：組織の中と、環境との突き合わせ</summary><div class="secbody">
+
+
+<p>外を見ても、それを受ける自分の側の様子が分からなければ、何ができるかは決まりません。この分類の手法は、組織の中を見るか、自分の強み・弱みを外の様子と突き合わせます。</p>
+<div id="sa-7s" data-peek-title="7S">
+<p><b>7S</b>：組織の変化は、構造・戦略・システム・スタイル・スキル・スタッフ・上位の目標の七つの関係にかかっている、と見る枠組みです（<a href="method-frameworks.html#mf-7s" data-peek-remote>7S の原典</a>）。</p>
+</div>
+
+<div id="sa-swot" data-peek-title="SWOT（もとは SOFT、1965 年）">
+<p><b>SWOT</b>：今は、自分の強み・弱みと、外の機会・脅威を、2×2 の表に並べる手法として知られています。自分と入力の両方を見ますが、表の半分が自分の側なので、ここに置きます。</p>
+<p>成り立ちを史料から組み直した論文によると、もとは SOFT と呼ばれ、1965 年に、スタンフォード研究所のスチュワートたちのグループが作った手法でした。今よいもの（Satisfactory）、先の機会（Opportunity）、今の欠点（Fault）、先の脅威（Threat）に分けます（パイトたち、2023 年、p.1・p.7）。</p>
+<p>もとの使い方は、表を一枚埋めることではありませんでした。会社の全部の管理者が、自分の部署の計画の問題を書き出して四つに分け、それを問題の束にまとめ、小さな集団の対話で解決の案を出し、経営陣の計画の委員会に渡す、という参加型の手順の一部でした（同、pp.7–10・p.12）。今の 2×2 の十字の形が初めて出てくるのは、1974 年のアージェンティの本で、もとの SOFT と理論のつながりは無い、と同じ著者たちの別の論文は書いています（パイトたち、2025 年、先行公開版の PDF の 12 枚目・21 枚目）。</p>
+<p>著者たちは、今の SWOT は、多くの場合、汎用の下書きの枠やブレインストーミングの図として使われ、作った人たちの意図どおりには使われていない、と書いています（パイトたち、2023 年、p.15）。</p>
+</div>
+
+<details class="acc"><summary>出典</summary>
+
+<p>出典：<a href="https://doi.org/10.1016/j.lrp.2023.102304">Puyt, Lie and Wilderom (2023)</a>「The origins of SWOT analysis」<em>Long Range Planning</em> 56(3), 102304（<a href="https://ris.utwente.nl/ws/files/307255422/1_s2.0_S0024630123000110_main.pdf">トゥウェンテ大学のリポジトリにある出版社の版</a>の本文で確認。CC BY 4.0。p.1・p.7・pp.7–10・p.12・p.15）／<a href="https://doi.org/10.1108/JMH-05-2023-0047">Puyt, Lie and Madsen (2025)</a>「From SOFT approach to SWOT analysis, a historical reconstruction」<em>Journal of Management History</em> 31(2), pp.333–373（<a href="https://hdl.handle.net/11250/3150357">ノルウェーの国の機関リポジトリにある先行公開版</a>の本文で確認。CC BY 4.0。巻号の頁が入る前の版なので、PDF の何枚目かで示す。12 枚目・21 枚目）</p>
+</details>
+
+</div></details><details class="sec" id="出力を見る出したものが市場でどうなっているか" open><summary>出力を見る：出したものが、市場でどうなっているか</summary><div class="secbody">
+
+
+<p>出したものが環境の中でどうなっているかは、次に何に力を割くかを決めます。この分類の手法は、自分の側の製品や事業が、市場の中でどの位置にあるかを見ます。</p>
+<div id="sa-ppm" data-peek-title="プロダクト・ポートフォリオ（ヘンダーソン、1970 年）">
+<p><b>プロダクト・ポートフォリオ</b>：ボストン・コンサルティング・グループのヘンダーソンは、会社の製品を、市場の占有率の高い低いと、市場の成長の速い遅いで分けて見ました（1970 年）。占有率が高く成長の遅い製品を金のなる木（cash cows）、占有率が高く成長の速い製品を花形（stars）、占有率が低く成長の速い製品を問題児（question marks）、占有率が低く成長の遅い製品をペット（pets）と呼んでいます。</p>
+<p>見る理由として、利幅と生まれる現金は占有率で決まり、成長には資産を足すための現金が要る、と書いています。釣り合いの取れた組み合わせは、先を担う花形、その成長に資金を出す金のなる木、その資金で花形に変える問題児を持つもの、としています。</p>
+<p>この分け方を使って判断した人のほうが、利益の低い案を多く選んだ、という実験があります（<a href="method-frameworks.html#mf-bcg" data-peek-remote>BCG マトリクスを使った実験</a>）。</p>
+</div>
+
+<details class="acc"><summary>出典</summary>
+
+<p>出典：Henderson (1970)「<a href="https://www.bcg.com/publications/1970/strategy-the-product-portfolio">The product portfolio</a>」<em>BCG Perspectives</em>（ボストン・コンサルティング・グループのサイトにある本文で確認。頁は無い）</p>
+</details>
+
+</div></details><details class="sec" id="心理を見る現場の人の心" open><summary>心理を見る：現場の人の心</summary><div class="secbody">
+
+
+<p>プロジェクトを動かすのは人で、人の心の状態は、同じ計画を違うものに見せます。ここまでの手法は、業界・組織・製品を見るもので、現場の人の心の状態は見ません。この分類には、手法の教科書ではなく、pjdhiro が現場で心理を見るときのやり方を、一つの事例として置きます。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心理環境の現状分析</span><span class="reader-linkcard__sub">pjdhiro の実践の一事例。止観で前提をそろえ、エニアグラム・穴と圧・力動の三つの軸で心の状況を見る</span><span class="reader-linkcard__url">project-design-theory/reader/psyche-asis.html</span></span>
+</a>
+</div>
+
+<p>あくまで pjdhiro のやり方で、診断の手引きでも、人を判定する手順でもありません。分かったつもりになるのが、いちばん危うい使い方だ、とそのページは書いています。</p>
+</div></details><details class="sec" id="使うときに気をつけること" open><summary>使うときに気をつけること</summary><div class="secbody">
+
+
+<p>ここまでの原典から、このページは、使うときに気をつけることを、次の三つに置きます。</p>
+<ul>
+<li><strong>一つで全部を見ない</strong>：手法はどれも現状の一部を見ます。四つの分類のうち、今の分析がどれを見ていないかを確かめます。</li>
+<li><strong>表を埋めて終わらない</strong>：SWOT のもとの使い方は、書き出した問題をもとに、人が集まって対話し、解決の案を出す手順でした。PESTEL にも、要因を並べるだけの点検表になる、という批判があります。</li>
+<li><strong>手法の答えをそのまま結論にしない</strong>：プロダクト・ポートフォリオの実験のように、手法の分け方が判断を誤らせた例があります。手法が見せた面は、その現場の様子で確かめます。</li>
+</ul>
+</div></details><details class="sec" id="保持論点"><summary>保持論点</summary><div class="secbody">
+<ul>
+<li>出力を見る手法に、製品の位置のほかに、応答の効き目（アウトカム）を見るものを足せるか。</li>
+<li>現状分析の手法を組み合わせると見落としが減るのかを、プロジェクトの単位で確かめた論文はあるのか。</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
