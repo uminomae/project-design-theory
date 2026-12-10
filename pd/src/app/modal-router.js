@@ -6,6 +6,8 @@ export function createModalRouter({
     aboutModal,
     askModal,
     contentLoader,
+    findModal,
+    siteFind,
     getCurrentLang,
     exploreModal,
     howtoModal,
@@ -18,6 +20,7 @@ export function createModalRouter({
     let activeKnowledgeKey = null;
     let shelfMoreOpener = null;
     let askOpener = null;
+    let findOpener = null;
 
     // HOME の「Claude に質問する」のモーダル。URL には載せない。開いたら入力欄へ、閉じたら開いたボタンへフォーカスを移す
     function openAsk() {
@@ -45,6 +48,35 @@ export function createModalRouter({
         askModal.close();
         const opener = askOpener;
         askOpener = null;
+        if (opener && document.contains(opener)) opener.focus();
+    }
+
+    // HOME の「サイト内を探す」のモーダル。URL には載せない。開いたら欄へ、閉じたら開いたボタンへフォーカスを移す
+    function openFind() {
+        if (!findModal || findModal.isOpen()) return;
+        const active = document.activeElement;
+        findOpener = active instanceof HTMLElement && active !== document.body
+            ? active
+            : document.querySelector('[data-modal-open="find"]');
+        findModal.open();
+        siteFind?.refresh();
+        const input = siteFind?.input;
+        if (input) {
+            const deadline = Date.now() + 2000;
+            const focusInput = () => {
+                if (!findModal.isOpen() || document.activeElement === input) return;
+                input.focus();
+                if (document.activeElement !== input && Date.now() < deadline) setTimeout(focusInput, 50);
+            };
+            focusInput();
+        }
+    }
+
+    function closeFind() {
+        if (!findModal || !findModal.isOpen()) return;
+        findModal.close();
+        const opener = findOpener;
+        findOpener = null;
         if (opener && document.contains(opener)) opener.focus();
     }
 
@@ -135,6 +167,8 @@ export function createModalRouter({
     }
 
     async function handleLanguageChange(lang) {
+        if (findModal?.isOpen()) siteFind?.refresh();
+
         if (slidesModal.isOpen()) {
             await loadSlidesForLang(lang);
         }
@@ -334,6 +368,7 @@ export function createModalRouter({
         // ? の説明（popover）が開いているときの Esc は、説明だけを閉じる（ブラウザが閉じる）
         if (askModal?.element?.querySelector(':popover-open')) return;
         closeAsk();
+        closeFind();
         closeShelfMore();
         closeExplore();
         closeSlides();
@@ -441,6 +476,7 @@ export function createModalRouter({
     return {
         closeAbout,
         closeAsk,
+        closeFind,
         closeExplore,
         closeHowto,
         closeKnowledge,
@@ -451,10 +487,12 @@ export function createModalRouter({
         handlePopState,
         hydrateFromLocation,
         isAskOpen: () => Boolean(askModal?.isOpen()),
+        isFindOpen: () => Boolean(findModal?.isOpen()),
         isShelfMoreOpen: () => Boolean(shelfMoreModal?.isOpen()),
         isSlidesOpen: () => slidesModal.isOpen(),
         openAbout,
         openAsk,
+        openFind,
         openExplore,
         openHowto,
         openKnowledge,

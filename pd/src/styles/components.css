@@ -352,6 +352,58 @@
     font-size: 0.8rem;
 }
 
+/* 「サイト内を探す」のモーダルの結果（src/ui/site-find.js）。欄と下の一文は「Claude に質問する」と同じ形を使う */
+.site-find__status {
+    margin: 0.9rem 0 0.4rem;
+    font-size: 0.8rem;
+    color: var(--mid);
+}
+
+.site-find__status:empty {
+    display: none;
+}
+
+.site-find__results {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--glass-border-faint);
+}
+
+.site-find__link {
+    display: block;
+    padding: 0.7rem 0.5rem;
+    border-bottom: 1px solid var(--glass-border-faint);
+    color: var(--ink);
+    text-decoration: none;
+}
+
+.site-find__link:hover,
+.site-find__link:focus-visible {
+    background: var(--glass-bg-medium);
+    outline: none;
+    box-shadow: inset 2px 0 0 var(--navy);
+}
+
+.site-find__title {
+    display: block;
+    font-family: var(--serif-jp);
+    font-size: 1rem;
+}
+
+.site-find__section,
+.site-find__desc {
+    display: block;
+    margin-top: 0.2rem;
+    font-size: 0.8rem;
+    color: var(--mid);
+}
+
+.site-find__link mark {
+    background: rgba(255, 214, 102, 0.45);
+    color: inherit;
+}
+
 /* 誤解FAQ アコーディオン（DESIGN-RULES §9 / pd#110） */
 .misconception {
     margin-top: 1.25rem;

@@ -23,6 +23,7 @@ export function getAppDom() {
         aboutBody: getRequiredElementById('about-body'),
         aboutModalElement: getRequiredElementById('about-modal'),
         askModalElement: document.getElementById('ask-modal'),
+        findModalElement: document.getElementById('find-modal'),
         exploreModalElement: document.getElementById('explore-modal'),
         shelfMoreModalElement: document.getElementById('shelf-more-modal'),
         knowledgeBody: getRequiredElementById('knowledge-body'),

@@ -13,6 +13,7 @@ import { createModalController } from './ui/modal.js';
 import { createShelfOverflow } from './ui/shelf-overflow.js';
 import { createSlideViewer } from './ui/slide-viewer.js';
 import { bindSiteSearch } from './ui/site-search.js';
+import { createSiteFind } from './ui/site-find.js';
 
 // 背景の読み込み中にも、スクロールに合わせてスライダーを止める。
 bindHomeScroll(createHeroGallery(document.querySelector('[data-hero-gallery]')));
@@ -32,6 +33,8 @@ const menuController = createMenuController({
 
 const aboutModal = createModalController(dom.aboutModalElement);
 const askModal = dom.askModalElement ? createModalController(dom.askModalElement) : null;
+const findModal = dom.findModalElement ? createModalController(dom.findModalElement) : null;
+const siteFind = dom.findModalElement ? createSiteFind({ root: dom.findModalElement }) : null;
 const howtoModal = createModalController(dom.howtoModalElement);
 const exploreModal = dom.exploreModalElement ? createModalController(dom.exploreModalElement) : null;
 const knowledgeModal = createModalController(dom.knowledgeModalElement);
@@ -85,6 +88,8 @@ modalRouter = createModalRouter({
     aboutModal,
     askModal,
     contentLoader,
+    findModal,
+    siteFind,
     getCurrentLang: () => i18n.getCurrentLang(),
     exploreModal,
     howtoModal,
