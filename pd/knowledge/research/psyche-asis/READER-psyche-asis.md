@@ -282,6 +282,8 @@ pjdhiro は、対処の方法として、次のようなことを挙げていま
 - 受容する
 - 不安とともにあることを、支える
 
+<strong>pjdhiro の場合：</strong>コピーするかのように、自他境界を超えて融合的な状態で感じるものを、自らのもののように消化する、という対処をしています。消化は、なるべく健全な制御で行います。受容などのです。それが良いのかは分かりませんが、読者の参考になれば。<!--出どころ:発言 2026-12-10-->
+
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="anxiety.html#守りに戻るか向き合い続けるか">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">不安とは：守りに戻るか、向き合い続けるか</span><span class="reader-linkcard__sub">不安が湧いたあと、守りに戻らずに向き合い続けるための支え（新田の制御、シャインの心理的な安全）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/anxiety.html</span></span>
