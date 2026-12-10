@@ -54,23 +54,42 @@ pjdhiro は、このやり方を、正解ではなく、現場で身につけた
 
 pjdhiro は、止観を、C 言語の bzero() 関数（メモリーの領域をすべて 0 で埋める関数）にたとえています。心をいったん 0 にそろえておくと、どこかに 1 が立ったとき、それが変化として見分けやすくなる、という見方です。分かるのは、相手と自分の状態の変化だけです。
 
-この 0 が心を無にした状態ではないことや、海の像での言い換えは、「[止観とは](shikan.html#sk-pjdhiro)」の pjdhiro の節で読めます。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="shikan.html#sk-pjdhiro">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">止観とは</span><span class="reader-linkcard__sub">瞑想を bzero() にたとえる pjdhiro の節。0 は心を無にした状態ではないこと、静かな海面の白波の像での言い換えが読めます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shikan.html</span></span>
+</a>
+</div>
 
 ## 型と健全さのレベルに照らす — 81 の状況
 
 <!--OPEN-->
 
-<a id="pa-81"></a>二つめは、見たものを照らす見取りです。pjdhiro は、リソとハドソンのエニアグラムを使います。心の概念を人と分け合うのに、実践でいちばん役に立った見方です（「[性格とは](personality.html#エニアグラムは心の守り方の型として書かれてきた)」）。
+<a id="pa-81"></a>二つめは、見たものを照らす見取りです。pjdhiro は、リソとハドソンのエニアグラムを使います。心の概念を人と分け合うのに、実践でいちばん役に立った見方です。
 
 見取りは、九つの型と、一つの型の中の九つの健全さのレベルを掛けたものです。型は、心が無意識に守ろうとする弱いところ（守りたい穴）がどれか、の違いとして読めます。レベルを下がるほど、人は防衛的で、反応的で、自動的になり、上がるほど、その囚われがゆるみます。九かける九で、81 の状況になります。
 
 照らすときは、いまどの恐れが強く出ていて、その囚われがどのくらい強いか（どのレベルにいるか）を見ます。人を 81 の種類に分けるのではありません。照らした結果は、その人の、その時の状況です。
 
-九つの型と根の恐れの表、九つのレベルの名前は「[性格とは](personality.html#pjdhiro-が注目する使い方)」で、型は一人の中で出方が変わり、レベルは日ごと上下する、という読み方と、升を埋める工事中の章は「[恐れの種類とは](protected-holes.html#型とレベルを掛けた見取り)」で読めます。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="personality.html#エニアグラムは心の守り方の型として書かれてきた">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">性格とは</span><span class="reader-linkcard__sub">九つの型と根の恐れの表と、第三部に九つの健全さのレベルの名前があります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/personality.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="protected-holes.html#型とレベルを掛けた見取り">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れの種類とは</span><span class="reader-linkcard__sub">型は一人の中で出方が変わり、レベルは日ごと上下する、という読み方。81 の升を埋める章は工事中です</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/protected-holes.html</span></span>
+</a>
+</div>
+
+pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分ける見方も役に立つと見ています。<!--出どころ:発言 2026-12-10-->
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="fear-stages-personality.html#発達の段階では恐れはどう見えるか">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、発達段階と性格をつないでみる</span><span class="reader-linkcard__sub">成人の発達の段階ごとに、何がいちばん脅威に見え、どう守るか（クック＝グロイター）を並べた章</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html</span></span>
+</a>
+</div>
 
 <details><summary>出典</summary>
 
-原典は、ほかの読み物で本文を確かめたものを引いています。型を守りの型とする説明＝アレクサンダーとシュニプケの解説・Hook et al. (2021)（「[性格とは](personality.html#エニアグラムは心の守り方の型として書かれてきた)」の訳と出典）／下がると防衛的になり、上がると囚われがゆるむ＝The Enneagram Institute「How the Enneagram System Works」の「The Levels of Development」の節（「[性格とは](personality.html#pjdhiro-が注目する使い方)」の第三部の訳と出典）／レベルは日ごと刻々と上下する＝Riso & Hudson (1996) 第 13 章 pp.419–420（「[恐れの種類とは](protected-holes.html#恐れの種類を一旦どう定義するか)」の出典）
+原典は、ほかの読み物で本文を確かめたものを引いています。型を守りの型とする説明＝アレクサンダーとシュニプケの解説・Hook et al. (2021)／下がると防衛的になり、上がると囚われがゆるむ＝The Enneagram Institute「How the Enneagram System Works」の「The Levels of Development」の節（この二つは、上のカードの「性格とは」に訳と出典）／レベルは日ごと刻々と上下する＝Riso & Hudson (1996) 第 13 章 pp.419–420（上のカードの「恐れの種類とは」に出典）
 
 </details>
 
@@ -84,7 +103,18 @@ pjdhiro は、止観を、C 言語の bzero() 関数（メモリーの領域を�
 
 この三つから、情報や感情が、いまどう処理されているかを推測します。守りたい穴に近い言葉は、同じ言葉でも、別のものとして届くかもしれません。圧が耐性を超えていれば、言葉の受け取り方も、湧いた感情の扱い方も、防衛の側へ寄るかもしれません。推測したものは、事実ではありません。
 
-穴の一旦の定義は「[恐れの種類とは](protected-holes.html#ph-definition)」で、強い圧のもとで前の反応に戻るときの仮説と、守りたい穴ごとに同じ言葉がどう聞こえるかの試しの表は「[恐れから、発達段階と性格をつないでみる](fear-stages-personality.html#守りたい穴ごとに同じ言葉はどう聞こえるか)」で読めます。推測を原典の記述と一対に並べる形は「[心の状態で言葉はどう誤解されるのか](mind-state-words.html)」に、感情の処理の見方は「[感情処理とは](emotional-processing.html)」にあります。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="fear-stages-personality.html#守りたい穴ごとに同じ言葉はどう聞こえるか">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">守りたい穴ごとに、同じ言葉はどう聞こえるか</span><span class="reader-linkcard__sub">同じ言葉が、穴ごとにどう届くかを試しに組んだ表。強い圧のもとで前の反応に戻るときの仮説も、同じページにあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="mind-state-words.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか</span><span class="reader-linkcard__sub">推測を、原典の記述と一対に並べる形の見本</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="emotional-processing.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/emotional-processing.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは</span><span class="reader-linkcard__sub">湧いた感情が、どう受け止められ、整理され、消化されるかの見方</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
+</a>
+</div>
 
 ## 力動の三つの軸で、因子に分ける
 
@@ -98,7 +128,15 @@ pjdhiro は、止観を、C 言語の bzero() 関数（メモリーの領域を�
 
 三つの軸に分けると、同じ不快から出発しても、どこで経路が分かれたのかを見比べられます。言い返して弱さを守る動きなのか、支えを受け取って自分の失敗を扱う動きなのか、という違いです（試作の例）。
 
-球の上の因子と経路、新田の見方の説明は、試作「[感情は何に駆られて動くのか — 3Dで考えてみる](../content/experiments/emotion-sphere.html#visual-trial-title)」で動かせます。悪と弱を防衛したいものと見る pjdhiro の言葉は、Love駆動開発の畳み「[闘争と逃避、信頼と嫌悪のスイッチ](love-driven-dev.html#ldd-emotion)」にあります。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../content/experiments/emotion-sphere.html#visual-trial-title">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情は何に駆られて動くのか — 3Dで考えてみる</span><span class="reader-linkcard__sub">球の上の因子と経路を動かせる試作。新田の見方の説明もここにあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/content/experiments/emotion-sphere.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-emotion">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：信頼は、感情の中で、どこにあるのか</span><span class="reader-linkcard__sub">悪と弱を防衛したいものと見る pjdhiro の言葉は、畳み「闘争と逃避、信頼と嫌悪のスイッチ」に</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
+</div>
 
 <!--TURN-->
 
@@ -116,14 +154,36 @@ pjdhiro は、四つで分析を止めています。第二部では、分析の
 
 <a id="pa-response"></a>🚧 工事中です。分析のあとの対処は、まだ探索の途中です。今は、このサイトの中で対処に関わりそうなページを、手がかりごとに案内するだけにしています。どれを、どの順で使うかは決めていません。<!--出どころ:付箋 i202612100222109ob-->
 
-<div class="tablefit cols-2">
+**自分の反応を観て、人の感情と自分の感情を分ける**
 
-| 手がかり | このサイトのページ |
-|---|---|
-| 自分の反応を観て、人の感情と自分の感情を分ける | 「[感情処理の流れと、六つの要素](emotional-processing.html#ep-flow-table)」・「[pjdhiro の実践：在る、分ける](emotional-processing.html#ep-practice)」 |
-| 言葉の受け止め方を確かめ、誤解を解く | 「[何が失われないかを先に伝える](susumekata.html#何が失われないかを先に伝える)」・「[段階の特徴](mind-state-words.html#stage-features)」 |
-| 相手が信頼し受け容れやすい概念の解釈を選ぶ | Love駆動開発の「[心の言葉](love-driven-dev.html#ldd-words)」・「[教科書どおりに「進め方から見直そう」と言うと](susumekata.html#教科書どおりに進め方から見直そうと言うと)」 |
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="emotional-processing.html#ep-flow-table">
+<img class="reader-linkcard__thumb" src="../assets/ogp/emotional-processing.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは</span><span class="reader-linkcard__sub">感情処理の流れと六つの要素、pjdhiro の実践「在る、分ける」</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
+</a>
+</div>
 
+**言葉の受け止め方を確かめ、誤解を解く**
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="susumekata.html#何が失われないかを先に伝える">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン概論：何が失われないかを先に伝える</span><span class="reader-linkcard__sub">変える話の前に、変わらないものを伝える</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="mind-state-words.html#stage-features">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか：段階の特徴</span><span class="reader-linkcard__sub">発達の段階ごとに、言葉がどう受け取られやすいか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
+</a>
+</div>
+
+**相手が信頼し受け容れやすい概念の解釈を選ぶ**
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-words">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：心の言葉</span><span class="reader-linkcard__sub">信頼・安心のような心の言葉の、受け取られ方の違い</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="susumekata.html#教科書どおりに進め方から見直そうと言うと">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン概論：教科書どおりに「進め方から見直そう」と言うと</span><span class="reader-linkcard__sub">正しい言い方が、受け容れられないときの例</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html</span></span>
+</a>
 </div>
 
 <!--PART:巻末-->
