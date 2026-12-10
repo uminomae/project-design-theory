@@ -148,7 +148,7 @@ export const TRANSLATIONS = {
     "hero.noticeLead":
       '<a href="./reader/love-driven-dev.html">Love駆動開発と呼びたい現象</a>を、これまで何度も経験してきました。',
     "hero.noticeScope":
-      'ここでいうプロジェクトは、「引かれてなってしまうこと（Falling）」「起きていること（Being）」「やること（Doing）」を含む出来事です。',
+      'プロジェクトは、「<a href="#direction">引かれてなってしまうこと（Falling）</a>」も含む出来事です。',
     "hero.noticeGuide":
       '進めるうちに、何をつくるかも、どう進めるかも変わっていきます。その進め方そのものを、<a href="./reader/susumekata.html">プロジェクトデザイン概論</a>で考えます。',
     "heroGallery.label": "図",
@@ -518,7 +518,7 @@ export const TRANSLATIONS = {
     "hero.noticeLead":
       'Many times, I have experienced <a href="./reader/love-driven-dev.html">what I want to call Love-Driven Development</a>.',
     "hero.noticeScope":
-      'Here, a project is an event that includes "what we are drawn into (Falling)," "what is happening (Being)," and "what we do (Doing)."',
+      'A project is an event that also includes "<a href="#direction">what we are drawn into (Falling)</a>."',
     "hero.noticeGuide":
       'As a project proceeds, both what we make and how we proceed keep changing. The <a href="./reader/susumekata.html">Introduction to Project Design</a> explores that way of proceeding itself.',
     "heroGallery.label": "Figures",
