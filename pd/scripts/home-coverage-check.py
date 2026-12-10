@@ -9,6 +9,7 @@
 - 転送だけのページ（meta refresh）
 - 英語版（*-en.html）：日本語版が木にあり、英語の HOME の文（pd/src/content/site-data.mjs）が
   英語版を指していればよい
+- pjdhiro が HOME から外すと決めたページ（HOME_EXCLUDED。docs/rules/decisions.md にその行を書く）
 
 足りないページがあれば名を挙げて 1 で終わる。足すときは、HOME の決まり（pd/index.html の
 <head> のコメント）の棚の節に従い、今の群に入れる。どの群にも合わないものは「その他のページ」へ。
@@ -17,6 +18,9 @@
 import pathlib
 import re
 import sys
+
+# pjdhiro が HOME から外すと決めたページ（2026-12-10・付箋 i202612100226086bk）
+HOME_EXCLUDED = {"vibe-to-code.html"}
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PD = ROOT / "pd"
@@ -45,7 +49,7 @@ def main() -> int:
         text = path.read_text(encoding="utf-8")
         if re.search(r'http-equiv="refresh"', text, flags=re.I):
             continue
-        if name in tree:
+        if name in tree or name in HOME_EXCLUDED:
             continue
         if name.endswith("-en.html"):
             base = name[: -len("-en.html")] + ".html"
