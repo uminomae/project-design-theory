@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1072" width="1600" height="1072" role="img" aria-labelledby="t d">
 <title id="t">九つの型 × 九つのレベル（模式図）</title>
-<desc id="d">横に九つの型、縦に健全さの九つのレベル。升には、リソとハドソンが型ごとに各レベルの節に付けた題を、例として三つだけ短い日本語にして入れた。ほかの升は空けてある。下のレベルほど色を濃くして、囚われが強いことを見せる。</desc>
+<desc id="d">横に九つの型、縦に健全さの九つのレベル。升には、リソとハドソンが型ごとに各レベルの節に付けた題を、短い日本語にして入れた。1 の型のレベル 7 から 7 の型のレベル 1 へ斜めの線を引き、線より左上の 28 の升に題を書き、右下は省いた。下のレベルほど色を濃くして、囚われが強いことを見せる。</desc>
 <rect width="1600" height="1072" fill="#ffffff"/>
+<defs><pattern id="omit" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#94a3b8" fill-opacity="0.55"/><line x1="0" y1="0" x2="0" y2="10" stroke="#ffffff" stroke-opacity="0.55" stroke-width="4"/></pattern></defs>
 <style>text{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif}</style>
 <text x="40" y="58" font-size="34" fill="#0f172a" font-weight="500">九つの型 × 九つのレベル（模式図）</text>
 <text x="340" y="118" font-size="18" font-weight="600" fill="#2e3a6e">1　完璧を求</text>
@@ -211,13 +212,117 @@
 <line x1="1418" y1="892" x2="1418" y2="956" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
 <line x1="330" y1="892" x2="1554" y2="892" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2"/>
 <text x="316" y="930.0" font-size="17" fill="#0f172a" text-anchor="end">9　病的な破壊</text>
+<rect x="331" y="829" width="134" height="62" fill="url(#omit)"/>
+<rect x="331" y="893" width="134" height="62" fill="url(#omit)"/>
+<rect x="467" y="765" width="134" height="62" fill="url(#omit)"/>
+<rect x="467" y="829" width="134" height="62" fill="url(#omit)"/>
+<rect x="467" y="893" width="134" height="62" fill="url(#omit)"/>
+<rect x="603" y="701" width="134" height="62" fill="url(#omit)"/>
+<rect x="603" y="765" width="134" height="62" fill="url(#omit)"/>
+<rect x="603" y="829" width="134" height="62" fill="url(#omit)"/>
+<rect x="603" y="893" width="134" height="62" fill="url(#omit)"/>
+<rect x="739" y="637" width="134" height="62" fill="url(#omit)"/>
+<rect x="739" y="701" width="134" height="62" fill="url(#omit)"/>
+<rect x="739" y="765" width="134" height="62" fill="url(#omit)"/>
+<rect x="739" y="829" width="134" height="62" fill="url(#omit)"/>
+<rect x="739" y="893" width="134" height="62" fill="url(#omit)"/>
+<rect x="875" y="573" width="134" height="62" fill="url(#omit)"/>
+<rect x="875" y="637" width="134" height="62" fill="url(#omit)"/>
+<rect x="875" y="701" width="134" height="62" fill="url(#omit)"/>
+<rect x="875" y="765" width="134" height="62" fill="url(#omit)"/>
+<rect x="875" y="829" width="134" height="62" fill="url(#omit)"/>
+<rect x="875" y="893" width="134" height="62" fill="url(#omit)"/>
+<rect x="1011" y="509" width="134" height="62" fill="url(#omit)"/>
+<rect x="1011" y="573" width="134" height="62" fill="url(#omit)"/>
+<rect x="1011" y="637" width="134" height="62" fill="url(#omit)"/>
+<rect x="1011" y="701" width="134" height="62" fill="url(#omit)"/>
+<rect x="1011" y="765" width="134" height="62" fill="url(#omit)"/>
+<rect x="1011" y="829" width="134" height="62" fill="url(#omit)"/>
+<rect x="1011" y="893" width="134" height="62" fill="url(#omit)"/>
+<rect x="1147" y="445" width="134" height="62" fill="url(#omit)"/>
+<rect x="1147" y="509" width="134" height="62" fill="url(#omit)"/>
+<rect x="1147" y="573" width="134" height="62" fill="url(#omit)"/>
+<rect x="1147" y="637" width="134" height="62" fill="url(#omit)"/>
+<rect x="1147" y="701" width="134" height="62" fill="url(#omit)"/>
+<rect x="1147" y="765" width="134" height="62" fill="url(#omit)"/>
+<rect x="1147" y="829" width="134" height="62" fill="url(#omit)"/>
+<rect x="1147" y="893" width="134" height="62" fill="url(#omit)"/>
+<rect x="1283" y="381" width="134" height="62" fill="url(#omit)"/>
+<rect x="1283" y="445" width="134" height="62" fill="url(#omit)"/>
+<rect x="1283" y="509" width="134" height="62" fill="url(#omit)"/>
+<rect x="1283" y="573" width="134" height="62" fill="url(#omit)"/>
+<rect x="1283" y="637" width="134" height="62" fill="url(#omit)"/>
+<rect x="1283" y="701" width="134" height="62" fill="url(#omit)"/>
+<rect x="1283" y="765" width="134" height="62" fill="url(#omit)"/>
+<rect x="1283" y="829" width="134" height="62" fill="url(#omit)"/>
+<rect x="1283" y="893" width="134" height="62" fill="url(#omit)"/>
+<rect x="1419" y="381" width="134" height="62" fill="url(#omit)"/>
+<rect x="1419" y="445" width="134" height="62" fill="url(#omit)"/>
+<rect x="1419" y="509" width="134" height="62" fill="url(#omit)"/>
+<rect x="1419" y="573" width="134" height="62" fill="url(#omit)"/>
+<rect x="1419" y="637" width="134" height="62" fill="url(#omit)"/>
+<rect x="1419" y="701" width="134" height="62" fill="url(#omit)"/>
+<rect x="1419" y="765" width="134" height="62" fill="url(#omit)"/>
+<rect x="1419" y="829" width="134" height="62" fill="url(#omit)"/>
+<rect x="1419" y="893" width="134" height="62" fill="url(#omit)"/>
 <g font-size="13" text-anchor="middle">
-<text x="398" y="856" fill="#ffffff">取り憑かれた</text>
-<text x="398" y="873" fill="#ffffff">偽善者</text>
+<text x="398" y="408" fill="#0f172a">賢明な</text>
+<text x="398" y="425" fill="#0f172a">現実家</text>
+<text x="398" y="481" fill="#0f172a">分別ある人</text>
+<text x="398" y="536" fill="#0f172a">原則を</text>
+<text x="398" y="553" fill="#0f172a">説く教師</text>
+<text x="398" y="600" fill="#0f172a">理想の</text>
+<text x="398" y="617" fill="#0f172a">改革者</text>
+<text x="398" y="673" fill="#0f172a">秩序の人</text>
+<text x="398" y="728" fill="#0f172a">裁く</text>
+<text x="398" y="745" fill="#0f172a">完璧主義者</text>
+<text x="398" y="792" fill="#ffffff">許さない</text>
+<text x="398" y="809" fill="#ffffff">人間嫌い</text>
+<text x="534" y="408" fill="#0f172a">私心のない</text>
+<text x="534" y="425" fill="#0f172a">愛他家</text>
 <text x="534" y="481" fill="#0f172a">思いやる人</text>
-<text x="1078" y="664" fill="#0f172a">揺れる</text>
-<text x="1078" y="681" fill="#0f172a">悲観家</text>
+<text x="534" y="536" fill="#0f172a">育む</text>
+<text x="534" y="553" fill="#0f172a">助け手</text>
+<text x="534" y="600" fill="#0f172a">あふれる</text>
+<text x="534" y="617" fill="#0f172a">友</text>
+<text x="534" y="664" fill="#0f172a">独占する</text>
+<text x="534" y="681" fill="#0f172a">「親密」</text>
+<text x="534" y="728" fill="#0f172a">尊大な</text>
+<text x="534" y="745" fill="#0f172a">「聖人」</text>
+<text x="670" y="417" fill="#0f172a">本物の人</text>
+<text x="670" y="481" fill="#0f172a">自信ある人</text>
+<text x="670" y="536" fill="#0f172a">抜きん出た</text>
+<text x="670" y="553" fill="#0f172a">模範</text>
+<text x="670" y="600" fill="#0f172a">張り合う</text>
+<text x="670" y="617" fill="#0f172a">地位追い</text>
+<text x="670" y="664" fill="#0f172a">体面を気に</text>
+<text x="670" y="681" fill="#0f172a">する実務家</text>
+<text x="806" y="408" fill="#0f172a">霊感の</text>
+<text x="806" y="425" fill="#0f172a">創り手</text>
+<text x="806" y="472" fill="#0f172a">自分を知る</text>
+<text x="806" y="489" fill="#0f172a">直観家</text>
+<text x="806" y="536" fill="#0f172a">自分を</text>
+<text x="806" y="553" fill="#0f172a">明かす個人</text>
+<text x="806" y="600" fill="#0f172a">想像の</text>
+<text x="806" y="617" fill="#0f172a">耽美家</text>
+<text x="942" y="408" fill="#0f172a">先駆の</text>
+<text x="942" y="425" fill="#0f172a">見者</text>
+<text x="942" y="472" fill="#0f172a">見抜く</text>
+<text x="942" y="489" fill="#0f172a">観察者</text>
+<text x="942" y="536" fill="#0f172a">集中する</text>
+<text x="942" y="553" fill="#0f172a">革新者</text>
+<text x="1078" y="408" fill="#0f172a">勇敢な</text>
+<text x="1078" y="425" fill="#0f172a">英雄</text>
+<text x="1078" y="472" fill="#0f172a">引きつける</text>
+<text x="1078" y="489" fill="#0f172a">友</text>
+<text x="1214" y="408" fill="#0f172a">恍惚の</text>
+<text x="1214" y="425" fill="#0f172a">味わい手</text>
 </g>
+<path d="M330 892 L330 828 L466 828 L466 764 L602 764 L602 700 L738 700 L738 636 L874 636 L874 572 L1010 572 L1010 508 L1146 508 L1146 444 L1282 444 L1282 380" fill="none" stroke="#c2410c" stroke-width="3"/>
+<line x1="330" y1="892" x2="1418" y2="380" stroke="#c2410c" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="1300" y="872" width="236" height="62" rx="6" fill="#ffffff" stroke="#c2410c" stroke-width="1.5"/>
+<text x="1418" y="898" font-size="15" fill="#c2410c" text-anchor="middle">斜線の升は省略</text>
+<text x="1418" y="920" font-size="14" fill="#334155" text-anchor="middle">題の全部は本で</text>
 <path d="M116 386 H104 V566 H116" fill="none" stroke="#2e3a6e" stroke-width="2"/>
 <text x="92" y="483.0" font-size="19" font-weight="600" fill="#2e3a6e" text-anchor="end">健全</text>
 <path d="M116 578 H104 V758 H116" fill="none" stroke="#2e3a6e" stroke-width="2"/>
@@ -227,7 +332,9 @@
 <text x="92" y="867.0" font-size="19" font-weight="600" fill="#2e3a6e" text-anchor="end">不健全</text>
 <line x1="324" y1="764" x2="1560" y2="764" stroke="#0f172a" stroke-width="3"/>
 <rect x="330" y="380" width="1224" height="576" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
-<text x="330" y="996" font-size="17" fill="#334155">↓ 下のレベルほど色が濃い：自我と防衛の構造への囚われが強い（升の題は例を三つだけ。全部は本で）</text>
+<rect x="1290" y="982" width="28" height="18" fill="url(#omit)"/>
+<text x="1326" y="997" font-size="15" fill="#334155">＝省略（著作権に配慮）</text>
+<text x="330" y="996" font-size="17" fill="#334155">↓ 下のレベルほど色が濃い：自我と防衛の構造への囚われが強い（升の題は斜めの線より左上だけ。全部は本で）</text>
 <text x="330" y="1026" font-size="13" fill="#94a3b8">レベルの名前：エニアグラム研究所の解説「How the Enneagram System Works」（リソとハドソン）を訳したもの</text>
-<text x="330" y="1048" font-size="13" fill="#94a3b8">升の題（例）：Riso &amp; Hudson (1996) の型の章の、各レベルの節の題を訳したもの</text>
+<text x="330" y="1048" font-size="13" fill="#94a3b8">升の題（線より左上）：Riso &amp; Hudson (1996) の型の章の、各レベルの節の題を訳したもの</text>
 </svg>
