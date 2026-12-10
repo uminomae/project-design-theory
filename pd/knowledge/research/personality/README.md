@@ -19,5 +19,17 @@ pjdhiro の言葉は趣旨のまま置く。何への答えかを添える。
 | Daniels, Saracino, Fraley, Christian & Pardo (2018). *Journal of Adult Development* 25(4):229–241（https://doi.org/10.1007/s10804-018-9289-x・出版社の公開の版 https://link.springer.com/article/10.1007/s10804-018-9289-x・CC BY） | 本文照合済（全文。2026-12-09） | 自我の発達の理論とエニアグラムの重なり pp.229–230・どの型にも共通の道（awareness・empathy・less identification with ego）p.232・講座と参加者 pp.232–235・盲検の採点 p.235・結果 pp.235–236 の Table 4（全体 6.3→6.5 で有意でない・アシュヴィル 2005 だけ有意・講座の長短の交互作用 p=.25）・著者の読みと後慣習 p.237・限界 p.238。講座はナラティブ・トラディションで、リソの流れではない。性格とはの第二部「エニアグラムは、心の守り方の型として書かれてきた」と第三部に引いた |
 | Akça, Ilgın, Şahin Çam & Yanartaş (2024). *Psychiatry and Behavioral Sciences* 14(4):132–139（https://doi.org/10.5455/pbs.20240923031422・出版社の公開の PDF） | 本文照合済（全文。2026-12-09） | 要旨 p.132・連続した物差しのモデル（continuum model）と対象の条件 p.133・PBQ-SF と ETASI p.134・四つの関数 pp.134–135・考察 pp.136–137・限界（自己記入・本人の申告での除外）と今後 p.138。測ったのは信念で、診断ではない。性格とはの第二部の二章と第三部に引いた |
 | Sutton (2012). *Enneagram Journal* 5:5–20（マンチェスター・メトロポリタン大学の機関リポジトリの著者稿 https://repository.mmu.ac.uk/articles/journal_contribution/But_Is_It_Real_A_Review_of_Research_on_Enneagram/32436168。手元の写しと一字も違わないことを確かめた） | 本文照合済（著者稿の pp.4・7–8・10。頁は著者稿のもの） | ナランホの DSM-IV との重ね合わせは not yet tested p.4・中心・翼・下位型・personality development の研究はまだ無い p.10。性格とはの第二部「検討する研究」に引いた |
+| Coolidge, Segal, Estey, Spinath, Hahn & Gottschling (2015). *Psychology* 6:2013–2024（https://doi.org/10.4236/psych.2015.615199・出版社の公開の PDF https://content.scirp.org/pdf/psych_2015122515302200.pdf・CC BY） | 本文照合済（序論。2026-12-11） | 節「1. Introduction」pp.2013–2015：ホーナイの基本的不安、三つの神経症的傾向（従う・攻める・離れる）、型ごとの描き方、傾向の成り立ち。ホーナイの本（1945・1950）の代わりに読んだ |
+| Dadomo, Grecucci, Giardini, Ugolini, Carmelita & Panzeri (2016). *Frontiers in Psychology* 7:1987（https://doi.org/10.3389/fpsyg.2016.01987・出版社の本文 https://www.frontiersin.org/articles/10.3389/fpsyg.2016.01987/full・CC BY） | 本文照合済（要旨・二つの節。2026-12-11） | 要旨・節「Background and Theory」「Schema Therapy Model of Emotion Dysregulation and Emotion Regulation」：早期不適応スキーマ、対処の三つの型（回避・過剰補償・服従）、防衛機制になぞらえる一文、パーソナリティ障害とスキーマの組 |
+| Lingiardi, McWilliams & Muzi (2017). *Research in Psychotherapy: Psychopathology, Process and Outcome* 20:12–18（https://doi.org/10.4081/ripppo.2017.242・出版社の公開の PDF・CC BY-NC） | 本文照合済（pp.12–15。2026-12-11） | PDM-2 の三つの軸、ブラットの二つの極、アナクリティックとイントロジェクティブ、人格の軸での型ごとの偏り pp.13–15 |
 
 - 解説が指す本の頁（Personality Types, 45–51 ほか・Understanding the Enneagram, 136–66 ほか）は読んでいない（未照合（書籍））。型ごとに、どのレベルでどの障害に似るかは、本でしか確かめられず、ページに載せていない。
+
+## 恐れと備えから性格を分ける見方（2026-12-11）
+
+性格とはに、章「恐れと、それへの備えから、性格を分ける見方」を足した。ホーナイ・スキーマ療法・ベックの認知療法・PDM の四つを、原典の本文を読めたものだけで書いた。
+
+- ホーナイの本（*Our Inner Conflicts* 1945・*Neurosis and Human Growth* 1950）は読めていない（未照合（書籍））。ホーナイの論を双子の調査で確かめたクーリッジたち 2015 の説明で代わりにし、本文にもそう書いた。
+- スキーマ療法の Bach, Lockwood & Young (2018) *Cognitive Behaviour Therapy* 47(4):328–349（10.1080/16506073.2017.1410566）は有料で、無料の版が無かった（未照合（有料））。Brockman ほか (2023) *Cambridge Guide to Schema Therapy* の第 1 章（10.1017/9781108918145.003）も、出版社の頁が要旨だけだった（未照合（書籍））。
+- ベックの PBQ の構造を調べた Fournier, DeRubeis & Beck (2012) *Psychological Medicine*（PMC3773932）は、PMC の頁が確認画面を返した（未照合（確認画面））。ベックたちの本と PBQ の元の論文も読んでいない。ベックの見方は、本文照合済のアクチャたち 2024 の序論と尺度の節で書いた。
+- マックウィリアムズの *Psychoanalytic Diagnosis* と PDM-2 の本は読めていない（未照合（書籍））。型ごとの中心の不安・情動・病因的な信念・防衛の並びは、本でしか確かめられないので書いていない。Lingiardi & McWilliams (2015) は PMC の頁が確認画面を返し、今回は読み直していない（ほかの章では本文照合済）。
