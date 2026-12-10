@@ -203,19 +203,19 @@ export const TRANSLATIONS = {
     "overview.definition.item2": "実行・管理方法の構想・設計",
     "overview.scope.title": "射程",
     "overview.scope.body":
-      "営利・非営利の事業を主たる適用対象とする（論証の射程）。研究、人生など、主体が目的を持って行為する営み一般へは、構造の類似を手がかりに広げて考える（論証ではなく試み）。",
+      "営利・非営利の事業を主たる適用対象とします（論証の射程）。研究、人生など、主体が目的を持って行為する営み一般へは、構造の類似を手がかりに広げて考えます（論証ではなく試み）。",
     "overview.domain.title": "領域",
     "overview.domain.body":
       "コミュニケーション（情報処理＋感情処理）と環境適応（経営学など）",
     "section.doing.title": "やること - Doing",
-    "section.doing.body": "私には、やることが、こう見えています。経営学は、解くべき問題が見えたあとの進め方に、多くの知見を積んできました。私が足せるのは、その手前かもしれません。生き延びられるか（生存）と、つながっていられるか（信頼）の見込みと経験がずれたときに湧く欠けや違和感を、すぐに解かずに問いのまま持っておくと（欠損駆動思考）、そこから構想や計画が始まります。進め方そのものも、そうして進めながら構想し直せるのではないか、と思います。",
+    "section.doing.body": "私には、やることが、こう見えています。経営学は、解くべき問題が見えたあとの進め方に、多くの知見を積んできました。私が足せるのは、その手前かもしれません。生存と信頼の見込み（意識とはで見る二つの信号）と経験がずれたときに湧く欠けや違和感を、すぐに解かずに問いのまま持っておくと（欠損駆動思考）、そこから構想や計画が始まります。進め方そのものも、そうして進めながら構想し直せるのではないか、と思います。",
     "doing.principles.title": "行動原理",
     "doing.principles.item1": "多様な価値観を受容れる",
     "doing.principles.item2": "バランスを達成する",
     "doing.principles.item3": "状況に常に適応する",
     "doing.environment.title": "環境適応",
     "doing.environment.body":
-      "「PMBOK第7版」等に基づく物質的条件の整理。本サイトでは、非物質的条件へ焦点を当てます。",
+      "「PMBOK第7版」などに基づいて、物質的条件を整理します。このサイトでは、非物質的条件へ焦点を当てます。",
     "doing.communication.title": "コミュニケーション",
     "doing.communication.body":
       "情報処理と感情処理。心の反応を通じて感じ取る感情の側面を中心に扱います。",
@@ -227,7 +227,7 @@ export const TRANSLATIONS = {
       "私には、プロジェクトで起きていることが、こう見えています。波が立つ前の安定した海のような場に、差が生まれて波が立ち、異質なものが縁で出会ってぶつかり、渦としてひとつのまとまりが立ち上がり、束として新しい形が残ります。そう見えるのは、私が、生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号で世界を切り取っているからではないか、と思います。意識も、そうして切り取られた渦の一つかもしれません。",
     "repo.creationModel": "創造とは",
     "repo.creationModelDesc":
-      "物事が生まれるとき、どんな構造と過程をたどるのか。30 の分野の論を並べ、五つの段（場 → 波 → 縁 → 渦 → 束）で書く探究",
+      "物事が生まれるとき、どんな構造と過程をたどるのか。いくつもの分野の論を並べ、段に分けて書く探究",
     "repo.awarenessModel": "意識とは",
     "repo.awarenessModelDesc":
       "人は、何で世界を切り取っているのか。生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号から見る探究",
@@ -254,7 +254,7 @@ export const TRANSLATIONS = {
     "log.ftaAnalogy.a": "答えが無いのでなく、探す軸が一本足りないのではないか。自己もいくつかが同じ資格で並んでいて、いま認知できるのはその一つではないか、と仮に置く。",
     "log.ftaAnalogy.t": "代数学の基本定理から、構造の類似を考える",
     "log.noRoadAhead.q": "時間は、未来へ向かうのか、未来がやってくるのか。",
-    "log.noRoadAhead.a": "時間を見る基準は二つあり、どちらも正しいと私は見ています。どちらで見ているかが曖昧なまま話したり決めたりすることが、取り違えを生みやすいのではないか。",
+    "log.noRoadAhead.a": "時間を見る基準は二つあり、どちらも正しいと見る。どちらで見ているかが曖昧なまま話したり決めたりすることが、取り違えを生みやすいのではないか。",
     "log.noRoadAhead.t": "時間の向き - 僕の前に道はない",
     "log.juliaPotential.q": "起業家を駆るものは、ジュリア集合のような、神・愛・美のポテンシャルか。",
     "log.juliaPotential.a": "起業家の一歩の中で、自己と自己の掛け算のようなものが起きている、と見る。自己が一つでないなら、掛け合わさる自己達そのものが、まだ形になっていない可能性なのかもしれない。",
@@ -421,7 +421,7 @@ export const TRANSLATIONS = {
       "戦略・ファイナンス・マーケティング・プロジェクトマネジメント・イノベーション・組織。読んだ版と、pjdhiro の印象の順に紹介する（印象は一部が工事中）",
     "repo.screener": "ものの見方の広さスクリーナー",
     "repo.screenerDesc":
-      "視座・メタ認知・インクルーシブ（包摂）の三つから、どこまでを含めて観ているかを 16 問×5 択で確かめる。6.0・6.5 の帯では、区別を残したまま切り離さずに見ているかも見る",
+      "視座・メタ認知・インクルーシブ（包摂）の三つから、どこまでを含めて観ているかを、問いに答えて確かめる。上の端の帯では、区別を残したまま切り離さずに見ているかも見る",
     "knowledge.designThinking.title": "デザイン思考とは",
     "knowledge.trust.title": "信頼とは",
     "knowledge.value.title": "価値とは",
@@ -482,7 +482,7 @@ export const TRANSLATIONS = {
       "Falling（引かれてなってしまうこと）・Being（起きていること）・Doing（やること）を包含するプロジェクトの構想・設計・実行の理論",
     "howto.map.cs.title": "創造とは",
     "howto.map.cs":
-      "物事が生まれるとき、どんな構造と過程をたどるのか。30 の分野の論を並べ、五つの段（場 → 波 → 縁 → 渦 → 束）で書く探究",
+      "物事が生まれるとき、どんな構造と過程をたどるのか。いくつもの分野の論を並べ、段に分けて書く探究",
     "howto.map.as.title": "意識とは",
     "howto.map.as":
       "人は、何で世界を切り取っているのか。生き延びられるか（生存）と、つながっていられるか（信頼）の二つの信号から見る探究",
@@ -507,7 +507,7 @@ export const TRANSLATIONS = {
     "menu.creation": "CREATION",
     "menu.awareness": "CONSCIOUSNESS",
     "menu.readings": "Readings",
-    "menu.loveDrivenDev": "What I Want to Call Love-Driven Development (beta)",
+    "menu.loveDrivenDev": "What I Want to Call Love-Driven Development β",
     "menu.about": "ABOUT THIS SITE (JA)",
     "menu.tools": "Tools",
     "menu.toolScreener": "Breadth-of-View Screener",
@@ -574,19 +574,19 @@ export const TRANSLATIONS = {
       "Envisioning and designing execution and management methods",
     "overview.scope.title": "Scope",
     "overview.scope.body":
-      "Primarily applicable to profit and non-profit enterprises (the scope of demonstration). To any purposeful endeavor — such as research or life itself — it extends by structural analogy (an attempt, not a proof).",
+      "It applies primarily to profit and non-profit enterprises (the scope of demonstration). To purposeful endeavors in general, such as research or life itself, it extends by structural analogy (an attempt, not a proof).",
     "overview.domain.title": "Domain",
     "overview.domain.body":
       "Communication (information processing + emotional processing) and environmental adaptation (management studies, etc.)",
     "section.doing.title": "What We Do - Doing",
-    "section.doing.body": "To me, doing looks like this. Management studies have built up much knowledge on how to proceed once the problem to solve is in view. What I can add may lie before that. When the outlook for whether I can survive and whether I can stay connected (trust) drifts from what I actually experience, a sense of lack or unease arises. If I hold it as a question instead of resolving it at once (Kesson-Driven Thinking), envisioning and planning begin from there. I think the way of proceeding itself can also be re-envisioned in this way, while proceeding.",
+    "section.doing.body": "To me, doing looks like this. Management studies have built up much knowledge on how to proceed once the problem to solve is in view. What I can add may lie before that. When the outlook for survival and trust (the two signals explored in What Is Consciousness) drifts from what I actually experience, a sense of lack or unease arises. If I hold it as a question instead of resolving it at once (Kesson-Driven Thinking), envisioning and planning begin from there. I think the way of proceeding itself can also be re-envisioned in this way, while proceeding.",
     "doing.principles.title": "Principles of Action",
     "doing.principles.item1": "Embrace diverse values",
     "doing.principles.item2": "Achieve balance",
     "doing.principles.item3": "Continuously adapt to the situation",
     "doing.environment.title": "Environmental Adaptation",
     "doing.environment.body":
-      "Organization of material conditions based on PMBOK 7th Edition, etc. This site focuses on non-material conditions.",
+      "We organize material conditions based on PMBOK 7th Edition and others. This site focuses on non-material conditions.",
     "doing.communication.title": "Communication",
     "doing.communication.body":
       "Information processing and emotional processing. We focus on the emotional aspects perceived through our inner responses.",
@@ -595,17 +595,17 @@ export const TRANSLATIONS = {
       "What do people sense where symbols read zero? An exploration of a stance of mind driven by a sense of lack or unease",
     "section.being.title": "What Is Happening - Being",
     "section.being.body":
-      "To me, what happens in a project looks like this. In a field, a stable state like the sea before waves rise, differences arise as waves, unlike things meet and collide at the edge, a whole stands up as a vortex, and a new form remains as a bundle. I think it may look this way because I cut the world with two signals: whether I can survive, and whether I can stay connected (trust). Consciousness, too, may be one of the vortices cut out in this way.",
+      "To me, what happens in a project looks like this. In a field, a stable state like the sea before waves rise, differences arise as waves, unlike things meet and collide at the edge, a whole stands up as a vortex, and a new form remains as a bundle. I think it may look this way because I cut the world with two signals: whether I can survive (survival), and whether I can stay connected (trust). Consciousness, too, may be one of the vortices cut out in this way.",
     "repo.creationModel": "What Is Creation",
     "repo.creationModelDesc":
-      "What structure and process does something follow when it comes into being? An exploration that sets theories from 30 fields side by side and writes them in five stages (Field → Wave → Edge → Vortex → Bundle)",
+      "What structure and process does something follow when it comes into being? An exploration that sets theories from many fields side by side and writes them in stages",
     "repo.awarenessModel": "What Is Consciousness",
     "repo.awarenessModelDesc":
-      "What do people cut the world with? An exploration through two signals: whether we can survive, and whether we can stay connected (trust)",
+      "What do people cut the world with? An exploration through two signals: whether we can survive (survival), and whether we can stay connected (trust)",
     "section.falling.title": "What We Are Drawn Into - Falling",
     "section.falling.body":
       "What feels to me like something simply happening (Being), yet looks to others like something I am doing (Doing): being drawn by something I want to call Love, so that it happens, with me as the place where it happens. As in falling in love, I feel I am not outside what is happening but inside it. And what I end up becoming and what I try to become seem to stay distinguishable while moving as one. Both may be faces of a movement that cannot be split cleanly into doing (active) and being done to (passive). I think what drives projects may lie here.",
-    "repo.loveDrivenDev": "What I Want to Call Love-Driven Development (beta)",
+    "repo.loveDrivenDev": "What I Want to Call Love-Driven Development β",
     "repo.loveDrivenDevHref": "./reader/love-driven-dev-en.html",
     "repo.loveDrivenDevDesc":
       "What am I driven by when I carry out a project? A reader that looks for what moves people and projects (the driving source)",
@@ -625,7 +625,7 @@ export const TRANSLATIONS = {
     "log.ftaAnalogy.a": "Perhaps it is not that there is no answer, but that one axis to search along is missing. The self, too, may be several selves standing on equal terms, of which we can perceive only one right now. I set this down provisionally.",
     "log.ftaAnalogy.t": "Structural analogies from the fundamental theorem of algebra",
     "log.noRoadAhead.q": "Do we move toward the future, or does the future come to us?",
-    "log.noRoadAhead.a": "I see two frames for seeing time, and I think both are right. Talking and deciding without knowing which one we are using may be what breeds misunderstanding.",
+    "log.noRoadAhead.a": "There are two frames for seeing time, and both can be seen as right. Talking and deciding without knowing which one we are using may be what breeds misunderstanding.",
     "log.noRoadAhead.t": "The direction of time - There is no road ahead of me",
     "log.juliaPotential.q": "Is what drives an entrepreneur a potential like a Julia set, felt as God, love or beauty?",
     "log.juliaPotential.a": "Within each step of an entrepreneur, something like the self multiplying with the self seems to happen. If the self is not one, the selves being multiplied may themselves be possibilities not yet given form.",
@@ -792,7 +792,7 @@ export const TRANSLATIONS = {
       "Strategy, finance, marketing, project management, innovation, and organizations: the edition pjdhiro read, and pjdhiro's impression; some impressions are still under construction (Japanese)",
     "repo.screener": "Breadth-of-View Screener",
     "repo.screenerDesc":
-      "Perspective, metacognition, and inclusiveness — 16 questions with 5 options each to see how much you take in. The 6.0 and 6.5 bands also look at whether things are seen as distinct yet not separate. (Japanese only)",
+      "Perspective, metacognition, and inclusiveness: answer the questions to see how much you take in. The top bands also look at whether things are seen as distinct yet not separate. (Japanese only)",
     "knowledge.designThinking.title": "What is Design Thinking?",
     "knowledge.trust.title": "What is Trust?",
     "knowledge.value.title": "What is Value?",
@@ -854,10 +854,10 @@ export const TRANSLATIONS = {
       "Theory of project envisioning, design, and execution encompassing Falling, Being, and Doing",
     "howto.map.cs.title": "What Is Creation",
     "howto.map.cs":
-      "What structure and process does something follow when it comes into being? An exploration that sets theories from 30 fields side by side and writes them in five stages (Field → Wave → Edge → Vortex → Bundle)",
+      "What structure and process does something follow when it comes into being? An exploration that sets theories from many fields side by side and writes them in stages",
     "howto.map.as.title": "What Is Consciousness",
     "howto.map.as":
-      "What do people cut the world with? An exploration through two signals: whether we can survive, and whether we can stay connected (trust)",
+      "What do people cut the world with? An exploration through two signals: whether we can survive (survival), and whether we can stay connected (trust)",
     "howto.map.ks.title": "What Is Kesson-Driven Thinking",
     "howto.map.ks":
       "What do people sense where symbols read zero? An exploration of a stance of mind driven by a sense of lack or unease",

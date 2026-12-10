@@ -88,7 +88,7 @@ Design thinking is not a single methodology but three distinct layers:
 2. **Stanford-IDEO educational practice** — the popularized 5-step process
 3. **Business consulting package** — marketed methodology
 
-The core lies in abduction, framing, and problem-definition interplay. The five-stage process is an introductory recipe, not the essence. Design thinking complements rather than opposes logical thinking.
+The core lies in abduction, framing, and problem-definition interplay. The staged process is an introductory recipe, not the essence. Design thinking complements rather than opposes logical thinking.
 
 #### Trust (信頼とは)
 URL: `?knowledge=trust`
@@ -98,7 +98,7 @@ Trust is a composite concept treated across disciplines as emotion, attitude, ex
 #### Value (価値とは)
 URL: `?knowledge=value`
 
-Value is a polysemous term bundling at least five problem domains: price, utility, norms, meaning, and symbolism. It emerges as a multi-layered concept arising from relationships among objects, subjects, institutions, and contexts.
+Value is a polysemous term bundling problem domains such as price, utility, norms, meaning, and symbolism. It emerges as a multi-layered concept arising from relationships among objects, subjects, institutions, and contexts.
 
 ### Long-form Readers (読み物)
 
@@ -275,7 +275,7 @@ To review a paper or text using the view of "Love駆動開発と呼びたいも�
 
 | Project | URL | Focus |
 |---------|-----|-------|
-| 創造とは / What Is Creation | https://uminomae.github.io/project-design-theory/cs/ | What structure and process does something follow when it comes into being? An exploration that sets theories from 30 fields side by side and writes them in five stages (Field → Wave → Edge → Vortex → Bundle) |
+| 創造とは / What Is Creation | https://uminomae.github.io/project-design-theory/cs/ | What structure and process does something follow when it comes into being? An exploration that sets theories from many fields side by side and writes them in stages |
 | 意識とは / What Is Consciousness | https://uminomae.github.io/project-design-theory/as/ | What do people cut the world with? An exploration through two signals: whether we can survive, and whether we can stay connected (trust) |
 | 欠損駆動思考 / Kesson-Driven Thinking | https://uminomae.github.io/project-design-theory/ks/ | What do people sense where symbols read zero? An exploration of a stance of mind driven by a sense of lack or unease |
 | Blog | https://uminomae.github.io/project-design-theory/blog/ | Posts by pjdhiro (Japanese). Each post keeps the original wording; explanations are placed in a separate window under "この記事の解説", not mixed into the body |
