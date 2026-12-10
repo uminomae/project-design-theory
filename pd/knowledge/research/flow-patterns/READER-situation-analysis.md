@@ -11,7 +11,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトの現状を分析するとき、どの手法を、どこを見るために使えばよいのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-照らした手法は、どれも、現状の一部を見るためのものでした。PESTEL とファイブフォースは環境から入ってくるもの、7S は組織の中、SWOT は自分を環境と突き合わせたもの、BCG のプロダクト・ポートフォリオは出した製品が市場でどうなっているかを見ます。人の心の状態は、どれも見ません。そこで、手法を見る所で分けて並べ、今の分析がどこを見ていないかを確かめる案を、このページは置きます。この使い方そのものを確かめた論文は、まだ見つけていません。
+照らした手法は、どれも、現状の一部を見るためのものでした。PESTEL とファイブフォースは環境から入ってくるもの、7S は組織の中、SWOT は自分を環境と突き合わせたもの、BCG のプロダクト・ポートフォリオは出した製品が市場でどうなっているかを見ます。人の心の状態は、どれも見ません。そこで、手法を見る所で分けて並べ、今の分析がどこを見ていないかを確かめる案を、このページは置きます。見た今の姿は、As-Is/To-Be のように、ありたい姿と並べて差を見ると、構想へ渡せます。この使い方そのものを確かめた論文は、まだ見つけていません。
 </div>
 
 <details><summary>要点 — 語の定義・よくある誤解・このページの視点・このページが想定する使いどき</summary>
@@ -112,6 +112,25 @@
 </div>
 
 あくまで pjdhiro のやり方で、診断の手引きでも、人を判定する手順でもありません。分かったつもりになるのが、いちばん危うい使い方だ、とそのページは書いています。
+
+## 今の姿と、ありたい姿を並べる
+
+<!--OPEN-->
+
+四つの分類で見たものは、どれも今の姿です。今の姿が分かっても、どこへ向かうかが無ければ、何を変えるかは決まりません。この章の手法は、今の姿と、ありたい姿を並べて、その差を見ます。流れの図では、「現状を分析する」から「構想する」へ渡す所にあたる、とこのページは置きます。
+
+<div id="sa-asis-tobe" data-peek-title="As-Is/To-Be（今の姿と、ありたい姿）">
+<p><b>As-Is/To-Be</b>：今の姿（as-is）と、ありたい姿（to-be）を描いて並べ、その差（ギャップ）から打ち手を出す手法です。業務の流れのモデルを扱う総説は、人が手で描く記述のモデルは、今の状況か、ありたい状況を描くために作られる、と書いています（ファン・デル・アールスト、2013 年、4.1.1 節）。</p>
+<p>差を見る考え方は、戦略の計画の側にもありました。SWOT の四つの語の組が初めて一緒に載った 1967 年の報告では、その技法はギャップ分析と呼ばれていました（パイトたち、2025 年、PDF の 17 枚目）。同じ論文は、1969 年のカミのギャップ分析を、今どこにいるか・どこへ向かっているか・本当はどこへ向かっているか・どこへ行きたいか・差はどれほどか、の五つの問いとして紹介しています（同、PDF の 16 枚目）。</p>
+<p>業務の流れを作り直す手順を示したダベンポートとショートは、五つの段のうち、三つめを今の流れを理解し測る段、五つめを新しい流れの試作を作る段に置きました。今を測るのは、同じ問題を繰り返さないためと、改善の基準線にするためです。同時に、この段は重く見すぎやすいと注意し、測るのは作り直しの目標に要るものだけでよい、としています（1990 年、節「Redesigning Business Processes with IT: Five Steps」）。</p>
+<p>限界として、業務の流れを扱う製品は、専門家が描く理想の to-be に頼り、今の as-is を関係者が分かる助けになっていない、という指摘があります（ファン・デル・アールスト、2013 年、5.4 節）。to-be を実際に作る段は、多くの手法で手順が示されず、使う人の創造に任されている、とも書かれています（グロスたち、2021 年、2.2 節）。</p>
+</div>
+
+<details><summary>出典</summary>
+
+出典：[van der Aalst (2013)](https://doi.org/10.1155/2013/507984)「Business process management: A comprehensive survey」*ISRN Software Engineering* 2013, pp.1–37（[出版社の全文](https://onlinelibrary.wiley.com/doi/full/10.1155/2013/507984)で確認。CC BY 3.0。頁は確かめていないので節で示す。4.1.1 節・5.4 節）／Davenport and Short (1990)「[The new industrial engineering: Information technology and business process redesign](https://sloanreview.mit.edu/article/the-new-industrial-engineering-information-technology-and-business-process-redesign/)」*Sloan Management Review* 1990 年夏号（MIT Sloan Management Review のサイトにある本文で確認。頁は無いので節で示す）／[Gross ほか (2021)](https://doi.org/10.1108/BPMJ-03-2020-0116)「The business process design space for exploring process redesign alternatives」*Business Process Management Journal* 27(8), pp.25–56（[ウィーン経済大学のリポジトリにある出版社の版](https://research.wu.ac.at/ws/files/16972305/10-1108_BPMJ-03-2020-0116.pdf)で確認。CC BY 4.0。2.2 節）／[Puyt, Lie and Madsen (2025)](https://doi.org/10.1108/JMH-05-2023-0047)（上の SWOT の出典と同じ。PDF の 16 枚目・17 枚目）
+
+</details>
 
 ## 使うときに気をつけること
 
