@@ -482,6 +482,7 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-flow） | まず止観で bzero() しておく。 | 付箋 i202612100222109ob | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-flow） | 正解ではなく、現場で身につけた知恵のようなもの（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-flow） | このやり方を鍛えるには、実際にコーディングするのがいい（鍛え方） | 発言 2026-12-10 | 2026-12-10 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-81） | 発達の段階ごとに、認知の特徴がある（箇条。本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-load） | 耐性を、いくつもの事柄が重なったものと見る（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | この分析の土台を、メタ認知に置いています（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | 発達の段階で違う、自己の対象化のスキルが、すなわちメタ認知（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
