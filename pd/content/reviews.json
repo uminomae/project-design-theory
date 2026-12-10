@@ -626,6 +626,15 @@
         "reviewed_page": "susumekata.html"
       }
     ],
+    "psyche-asis.html": [
+      {
+        "kind": "shikkuri",
+        "date": "2026-12-10",
+        "commit": "d6a483d9e99f83075dd154cdc9163eaad0859380",
+        "version": "1.044",
+        "who": "pjdhiro"
+      }
+    ],
     "psychological-safety.html": [
       {
         "kind": "ai",
