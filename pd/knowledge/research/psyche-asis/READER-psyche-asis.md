@@ -61,19 +61,27 @@ pjdhiro は、このやり方を、正解ではなく、現場で身につけた
 
 <a id="pa-zero"></a>一つめは、見る前の、見る側の準備です。
 
-#### bzero() のたとえ
+#### 止観とは
 
-pjdhiro は、止観を、C 言語の bzero() 関数にたとえています。メモリーの領域を、すべて 0 で埋める関数です。
+止は心の動きを静めること、観はものごとをありのままに観ることです。
 
-#### 0 にそろえると、変化が見える
+#### たとえると
+
+pjdhiro は、止観を二つのものにたとえています。
+
+- **C 言語の bzero() 関数**：メモリーの領域を、すべて 0 で埋める
+- **静かな海面**：一か所だけ立った白波にも、すぐ気づける
+
+#### なぜ要るのか
 
 - 心を、いったん 0 にそろえる
 - どこかに 1 が立つと、変化として見分けやすい
+- 荒れた海では、白波と渦だらけで、どれがどれだか分からない
 - 分かるのは、相手と自分の状態の変化だけ
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shikan.html#sk-pjdhiro">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">止観とは</span><span class="reader-linkcard__sub">瞑想を bzero() にたとえる pjdhiro の節。0 は心を無にした状態ではないこと、静かな海面の白波の像での言い換えが読めます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shikan.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">止観とは</span><span class="reader-linkcard__sub">止観の定義と来歴、瞑想を bzero() と海にたとえる pjdhiro の節。0 は心を無にした状態ではないことも読めます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shikan.html</span></span>
 </a>
 </div>
 
