@@ -7,6 +7,10 @@
   部の見出し（reader-part）で止め、表と図は取らない（平らな字に崩れて、今の答えを押し出すため）。
 - 概要の無いページ（兄弟の探究の頭など）は、meta description を一段だけ出す。
 - 字だけを取り、HTML は持ち込まない。長すぎる段は切って「…」を付ける。
+- 画像（2026-12-10）：小窓を目で見て分かるように、行き先のページの画像を一枚だけ image（サイトの根からの道）と alt（分かれば縦横の画素 w・h）で持つ。
+  1. そのページが自分の og:image を持っていれば、それ（サイト共通の既定の og 画像 home.jpg は使わない）。alt は og:image:alt、無ければ題。
+  2. 持っていなければ、頭（本文の始めから最初の章の手前まで）にある主な解説の図（hidden でない figure の中の静止画の img）。alt はその img の alt。
+  3. どちらも無ければ持たない（小窓は文だけのまま）。図を見せるページ（design-flow.js の FIGURE_PAGES）も、小窓の側で画像を出さない。
 使うところ：pd/src/ui/design-flow.js の図のリンク（モーダル）。ほかのページのモーダルも、この JSON を引けばよい。
 再生成：python3 -I pd/scripts/build-page-summaries.py（読み物を作り直したあとに回す）
 """
@@ -14,6 +18,7 @@ from __future__ import annotations
 
 import html
 import json
+import posixpath
 import re
 from pathlib import Path
 
@@ -22,6 +27,9 @@ REPO = PD.parent
 OUT = PD / "src/content/page-summaries.json"
 MAX_BLOCK = 320
 MAX_BLOCKS = 3
+SITE_URL = "https://uminomae.github.io/project-design-theory/"
+DEFAULT_OG = {"assets/ogp/home.jpg"}  # サイト共通の既定の og 画像（HOME のもの）は、ほかのページの小窓に出さない
+STILL = re.compile(r"\.(?:png|jpe?g|webp|avif|svg)$", re.I)
 
 # 兄弟の探究の頭（サイトの根からの道 → ファイル）
 SIBLINGS = {"as/": REPO / "as/index.html", "cs/": REPO / "cs/index.html", "ks/": REPO / "ks/index.html"}
@@ -82,10 +90,70 @@ def overview_blocks(src: str) -> list[dict]:
     return blocks
 
 
+def site_path(path: Path) -> str:
+    """ファイルの、サイトの根からの道（pd/ は根、cs/・as/・ks/ はそのまま）。"""
+    rel = path.resolve().relative_to(REPO).as_posix()
+    return rel[len("pd/"):] if rel.startswith("pd/") else rel
+
+
+def site_file(rel: str) -> Path:
+    return REPO / rel if rel.split("/")[0] in ("cs", "as", "ks") else PD / rel
+
+
+def meta_property(src: str, name: str) -> str:
+    m = re.search(rf'<meta property="{re.escape(name)}" content="([^"]*)"', src)
+    return html.unescape(m.group(1)).strip() if m else ""
+
+
+def attr(tag: str, name: str) -> str:
+    m = re.search(rf'\b{name}="([^"]*)"', tag)
+    return html.unescape(m.group(1)).strip() if m else ""
+
+
+def sized(item: dict, width: str, height: str) -> dict:
+    """縦横の画素（読み込む前に小窓の高さを取っておくため）。分かるときだけ足す。"""
+    if width.isdigit() and height.isdigit():
+        item["w"], item["h"] = int(width), int(height)
+    return item
+
+
+def image_of(path: Path, src: str, title: str) -> dict:
+    """小窓に出す画像（決まりは頭のコメントの「画像」）。無ければ空。"""
+    og = meta_property(src, "og:image")
+    if og.startswith(SITE_URL):
+        rel = og[len(SITE_URL):]
+        if rel not in DEFAULT_OG and STILL.search(rel) and site_file(rel).exists():
+            return sized({"image": rel, "alt": meta_property(src, "og:image:alt") or title},
+                         meta_property(src, "og:image:width"), meta_property(src, "og:image:height"))
+    start = src.find("<article")
+    if start < 0:
+        start = src.find("<body")
+    head = src[start:]
+    chapter = re.search(r'<details\b[^>]*class="[^"]*\bsec\b|<h2\b', head)
+    if chapter:
+        head = head[: chapter.start()]
+    base = posixpath.dirname(site_path(path))
+    for fm in re.finditer(r"<figure\b([^>]*)>(.*?)</figure>", head, re.S):
+        if re.search(r"\bhidden\b", fm.group(1)):
+            continue
+        im = re.search(r"<img\b[^>]*>", fm.group(2))
+        if not im:
+            continue
+        img_src = attr(im.group(0), "src")
+        if not img_src or re.match(r"[a-z]+:", img_src) or not STILL.search(img_src):
+            continue
+        rel = posixpath.normpath(posixpath.join(base, img_src))
+        if site_file(rel).exists():
+            return sized({"image": rel, "alt": attr(im.group(0), "alt") or title},
+                         attr(im.group(0), "width"), attr(im.group(0), "height"))
+    return {}
+
+
 def entry(path: Path) -> dict:
     src = path.read_text(encoding="utf-8")
     blocks = overview_blocks(src)
     item = {"title": title_of(src)}
+    item.update(image_of(path, src, item["title"]))
     if blocks:
         item["overview"] = blocks
     else:

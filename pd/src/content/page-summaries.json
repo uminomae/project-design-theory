@@ -244,6 +244,10 @@
   },
   "reader/debt.html": {
    "title": "負債とは",
+   "image": "assets/ogp/debt.png",
+   "alt": "会計の貸借対照表と、同じ負債 B と純資産 E を満期の会社の価値 V の上に置き、株主と債権者の損益を描いた図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -286,6 +290,10 @@
   },
   "reader/design-flow.html": {
    "title": "プロジェクトデザインのフロー",
+   "image": "assets/ogp/design-flow.png",
+   "alt": "プロジェクトデザインのフローの図。左の自分の枠に頭・心・身体の三つの円が入力・処理・出力の三段で重なり、右の作業（現状を分析する・構想する・設計する・実行する）を通って、右端の環境へ出る。上に駆動源がある",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "このページ",
@@ -375,6 +383,10 @@
   },
   "reader/emotional-processing.html": {
    "title": "感情処理とは",
+   "image": "assets/ogp/emotional-processing.png",
+   "alt": "pjdhiro のコミュニケーションの流れ図の上の部分。左に情報処理、右に感情処理の列があり、入力の段の瞑想・フィードバック・メッセージ・情動伝染が、処理の段の二重拘束へつながる",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "注意",
@@ -407,6 +419,10 @@
   },
   "reader/enneagram.html": {
    "title": "エニアグラムとは",
+   "image": "assets/ogp/enneagram.png",
+   "alt": "九つの型を横に、健全さの九つのレベルを縦に並べた模式図。下のレベルほど升の色が濃い",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -547,6 +563,10 @@
   },
   "reader/gravity-love.html": {
    "title": "愛は、重力に似ていないか",
+   "image": "assets/ogp/gravity-love.png",
+   "alt": "愛は、重力に似ていないか",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "重力の井戸の中心は、動かず、何もないかのように見え、自分からは見えないのに、周りのすべてを回している。愛はそれに似ていないか。周りを動かす駆動源としての力を、二つの現象の構造の類似から探す読み物。後半で、その類似を踏まえて「経営者の役割とは？」に仮説的に答える。"
@@ -556,6 +576,10 @@
   },
   "reader/gravity-well.html": {
    "title": "重力の井戸とは",
+   "image": "assets/ogp/gravity-love.png",
+   "alt": "重力の井戸とは",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "重力の井戸は、重力のはたらきを、すり鉢のようなくぼみとして描いた絵。重力場を重力ポテンシャルの深さとして描いた模式図で、中心は動かず、何もないかのように見え、自分からは見えない。Love駆動開発の読み物は、この絵を、見えない駆動源を考えるたとえとして使う。どこまでが物理の事実で、どこからがたとえかを分けて書く。"
@@ -696,6 +720,10 @@
   },
   "reader/julia-potential.html": {
    "title": "起業家の漸化式と、ジュリア集合",
+   "image": "assets/img/julia-post-order.jpg",
+   "alt": "起業家の漸化式と、ジュリア集合 — 紺色の宇宙に、金色に光るフラクタルの枝と中心へ寄る点の渦、曲がった格子、後置再帰の疑似コードを重ねた、生成 AI（Gemini）で作った絵",
+   "w": 1024,
+   "h": 572,
    "overview": [
     {
      "text": "起業家の歩みをジュリア集合の式に当てはめる、と聞くと、こじつけに見えるかもしれません。このページを読む効果について、pjdhiro はこう見ています。"
@@ -794,6 +822,10 @@
   },
   "reader/love-driven-dev.html": {
    "title": "Love駆動開発と呼びたいもの β",
+   "image": "assets/ogp/love-driven-dev-dark.jpg",
+   "alt": "Love駆動開発と呼びたいもの β — 濃紺の地に、藤色の重力の井戸と渦と、桃色の光の粒",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1038,6 +1070,10 @@
   },
   "reader/peirce-love-abduction.html": {
    "title": "パースの創造的な愛と、アブダクション",
+   "image": "assets/ogp/peirce-love-abduction.png",
+   "alt": "パースの創造的な愛と、アブダクション — 中心から三つの点を独立へ押し出し、円い運動で調和へ引き寄せる図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1143,6 +1179,10 @@
   },
   "reader/psyche-asis.html": {
    "title": "心の現状分析手法",
+   "image": "assets/ogp/psyche-asis.png",
+   "alt": "心の現状分析手法の流れの図。初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する の五つの見方を重ね、対処は関連リンクのページへ",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -1245,6 +1285,10 @@
   },
   "reader/self-stage-circle.html": {
    "title": "能動・受動と Falling を、発達の円に置く（試し）",
+   "image": "assets/ogp/self-stage-circle.png",
+   "alt": "能動・受動と Falling を、発達の円に置いた図。円の上から自己へ向かう太い赤の Falling の線と、能動・受動の矢印、Being の黄の線、四つの輪",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "このページ",
@@ -1489,6 +1533,10 @@
   },
   "reader/three-and-seven.html": {
    "title": "なぜ 3 と 7 だけが特別なのか",
+   "image": "assets/ogp/three-and-seven.png",
+   "alt": "なぜ 3 と 7 だけが特別なのか",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "text": "「チームは3がベスト・7が上限」という体感と、生存と信頼の二軸という意識の仮説から、「足し算ではなく掛け算の経営」を本気で問う——その掛け算が回転の掛け算だとしたら？ pjdhiro の問いに、Claude が数の梯子（ℝ→ℂ→ℍ→𝕆）をたどって答えた読み物。検証の現在地を、うまくいかなかった部分も含めて随時更新する。"

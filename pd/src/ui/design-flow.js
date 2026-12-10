@@ -7,6 +7,7 @@
 // 色は CSS 変数で上書きできる：--df-be（Being・箱と円）・--df-do（Doing・矢印）・--df-ln（リンク）。
 // 図のリンクは、押すとまずモーダルで受け、行き先のページの概要（../content/page-summaries.json）を見せてから開く。 図そのものを見せるページ（FIGURE_PAGES）は、概要の代わりに図を出す。
 // どのページも、モーダルから呼ばれたときに出すのは概要（作り方と決まりは pd/scripts/build-page-summaries.py）。
+// 概要に画像（image・alt）があれば、題のすぐ下に小窓の幅で出す（行き先の og:image か頭の図。2026-12-10）。図を見せるページには出さない。
 // 修飾キー付きのクリック（新しいタブなど）は、そのままページへ行く。
 // 静的な写し：検索エンジンと AI が読めるように、置き場には日本語の図を先に入れておく（容器に data-design-flow-rendered="ja"）。
 // 作るのは pd/scripts/build-design-flow-static.mjs で、JSON を直したら回す（食い違うと check.sh が止める）。
@@ -171,6 +172,7 @@ const MODAL_CSS = `
 .df-modal::backdrop{background:rgba(15,23,42,.45)}
 .df-modal__title{font-size:1.15rem;font-weight:700;margin:0 2.2rem .6rem 0;line-height:1.5;color:#0f172a;text-shadow:none}
 .df-modal__block{margin:0 0 .7rem;font-size:.95rem}
+.df-modal__img{display:block;width:100%;height:auto;max-height:40vh;object-fit:contain;margin:0 0 .9rem;border:1px solid #e2e8f0;border-radius:8px;background:#f8fafc}
 .df-modal__label{display:block;font-size:.75rem;font-weight:700;color:#475569;letter-spacing:.06em}
 .df-modal__quote{margin:0 0 1rem;padding:.7rem .9rem;border-left:4px solid #1f7a4d;background:#f1f7f3;font-size:.95rem}
 .df-modal__note{font-size:.8rem;color:#475569;margin:0 0 .6rem}
@@ -245,6 +247,19 @@ async function openSummary(link) {
     const figure = FIGURE_PAGES[key];
     dialog.classList.toggle('df-modal--figure', Boolean(figure));
     let blocks = figure ? [] : page?.overview?.length ? page.overview : [{ text: ui.none }];
+    if (!figure && page?.image) {
+        const img = document.createElement('img');
+        img.className = 'df-modal__img';
+        img.src = new URL(page.image, SITE_ROOT).href;
+        img.alt = page.alt || title;
+        if (page.w && page.h) {
+            img.width = page.w;
+            img.height = page.h;
+        }
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        body.prepend(img);
+    }
     if (link.closest('[data-design-flow="naive"]')) {
         // 素朴体験の図：言葉と、問い・今の答えの最初の一文だけにして、小窓を短く保つ（2026-12-10）
         blocks = blocks
@@ -285,7 +300,9 @@ async function openSummary(link) {
     dialog.addEventListener('close', () => link.focus(), { once: true });
     dialog.showModal();
     if (figure) loadFigureAssets(figure);
-    go.focus();
+    /* 「ページを開く」へフォーカスを移しても、小窓は頭（題と画像）から見せる（2026-12-10） */
+    go.focus({ preventScroll: true });
+    dialog.scrollTop = 0;
 }
 
 let zoomModal = null;
