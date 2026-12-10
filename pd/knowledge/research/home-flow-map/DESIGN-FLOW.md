@@ -106,6 +106,7 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | 情報処理 | Information processing |  | 208 | 278 |  | 10 |  |  | end | 0.85 |  |
 | 思考とは↗ | Thinking↗ | reader/thinking.html | 208 | 291 |  | 10 |  |  | end |  |  |
 | 欠損駆動思考（ks）↗ | Lack-driven thinking (ks)↗ | ks/ | 208 | 304 |  | 10 |  |  | end |  |  |
+| 心の状態で言葉はどう誤解されるのか↗ | How words are misread by state of mind↗ | reader/mind-state-words.html | 208 | 317 |  | 10 |  |  | end |  |  |
 | 感情処理とは↗ | Emotional processing↗ | reader/emotional-processing.html | 334 | 278 |  | 10 |  |  |  |  |  |
 | 不安とは↗ | Anxiety↗ | reader/anxiety.html | 334 | 291 |  | 10 |  |  |  |  |  |
 | 心理的防衛機制とは↗ | Defense mechanisms↗ | reader/defense-mechanisms.html | 334 | 304 |  | 10 |  |  |  |  |  |

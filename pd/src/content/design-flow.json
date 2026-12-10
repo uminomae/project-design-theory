@@ -78,6 +78,7 @@
     { "x": 208, "y": 278, "s": 10, "a": "end", "o": 0.85, "ja": "情報処理", "en": "Information processing" },
     { "x": 208, "y": 291, "s": 10, "a": "end", "href": "reader/thinking.html", "ja": "思考とは↗", "en": "Thinking↗" },
     { "x": 208, "y": 304, "s": 10, "a": "end", "href": "ks/", "ja": "欠損駆動思考（ks）↗", "en": "Lack-driven thinking (ks)↗" },
+    { "x": 208, "y": 317, "s": 10, "a": "end", "href": "reader/mind-state-words.html", "ja": "心の状態で言葉はどう誤解されるのか↗", "en": "How words are misread by state of mind↗" },
     { "x": 334, "y": 278, "s": 10, "href": "reader/emotional-processing.html", "ja": "感情処理とは↗", "en": "Emotional processing↗" },
     { "x": 334, "y": 291, "s": 10, "href": "reader/anxiety.html", "ja": "不安とは↗", "en": "Anxiety↗" },
     { "x": 334, "y": 304, "s": 10, "href": "reader/defense-mechanisms.html", "ja": "心理的防衛機制とは↗", "en": "Defense mechanisms↗" },
