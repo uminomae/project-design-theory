@@ -617,6 +617,30 @@
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
         "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"}
       }
+    },
+    {
+      "id": "information-processing",
+      "title": "情報処理とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/information-processing/READER-information-processing.md",
+      "html": "pd/reader/information-processing.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "answer": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
+        "summary": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
+        "misreadings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
+        "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
+        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"},
+        "sources": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-10）"}
+      }
     }
   ]
 }

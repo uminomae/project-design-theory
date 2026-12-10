@@ -924,7 +924,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 心理環境の現状分析 — pjdhiro の実践の一事例（工事中・素朴体験論）。pjdhiro の心の現状分析のやり方（止観・81 の状況・穴と圧・力動の三軸）を並べる（2026-12-10）。
+        # 心の現状分析手法 — pjdhiro の実践の一事例（工事中・素朴体験論）。pjdhiro の心の現状分析のやり方（止観・81 の状況・穴と圧・力動の三軸）を並べる（2026-12-10）。
         # HOME・棚・サイトマップに載せない。Love駆動開発の章「段階と性格で、信頼と安心の見え方は、どう変わるか」からリンクする
         ROOT / "knowledge/research/psyche-asis/READER-psyche-asis.md",
         ROOT / "scripts/reader-psyche-asis-template.html",
@@ -968,6 +968,22 @@ PAGES = [
         ROOT / "knowledge/research/cognitive-surrender/READER-cognitive-surrender.md",
         ROOT / "scripts/reader-cognitive-surrender-template.html",
         ROOT / "reader/cognitive-surrender.html",
+        "flow",
+    ),
+    (
+        # 情報処理とは（工事中・骨組みだけ）。感情処理とはと対になる、情報処理を定義する概念ページ（2026-12-10）。
+        # 型の解説は情報処理のデザインパターンが受け持つ。HOME は能力とはの棚の思考とはの隣に置く（能力とはの並びにも）
+        ROOT / "knowledge/research/information-processing/READER-information-processing.md",
+        ROOT / "scripts/reader-information-processing-template.html",
+        ROOT / "reader/information-processing.html",
+        "flow",
+    ),
+    (
+        # 情報処理のデザインパターン（工事中・骨組みだけ）。情報処理の型を、記号の面から三つの読み方を同じ重さで並べて解説する読み物（2026-12-10）。
+        # 章は型ごと（仮）。HOME は能力とはの棚の思考とはの隣に置く（能力とはの並びにも）
+        ROOT / "knowledge/research/information-processing-patterns/READER-information-processing-patterns.md",
+        ROOT / "scripts/reader-information-processing-patterns-template.html",
+        ROOT / "reader/information-processing-patterns.html",
         "flow",
     ),
     (
