@@ -4495,6 +4495,91 @@
           "tm-ca"
         ]
       }
+    },
+    {
+      "id": "thinking-self-protective",
+      "word": "thinking",
+      "stage": "self-protective",
+      "text": "考えることは、相手が何を求めているかを読んで、思うように動かすための手立てとして受け取られるのかもしれない。自分の考えを知られることは、つけこまれることに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "thinking-conformist",
+      "word": "thinking",
+      "stage": "conformist",
+      "text": "考えることは、決まりや上の人の指示の中から、正しい答えを見つけることとして受け取られるのかもしれない。正しいか間違いかの二つに分けることが、判断することに近く見えるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "thinking-expert",
+      "word": "thinking",
+      "stage": "expert",
+      "text": "考えることは、自分のやり方の筋を通し、手順を正しく磨くこととして受け取られるのかもしれない。自分の考えが、数ある見方の一つだとは、まだ見えにくいのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-eff",
+          "ex-solo"
+        ]
+      }
+    },
+    {
+      "id": "thinking-achiever",
+      "word": "thinking",
+      "stage": "achiever",
+      "text": "考えることは、知識と測定と予測を使って、目標への結果を見込むこととして受け取られるのかもしれない。問題の立て方そのものを問うことにも、気づき始めるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-frame"
+        ]
+      }
+    },
+    {
+      "id": "thinking-pluralist",
+      "word": "thinking",
+      "stage": "pluralist",
+      "text": "考えることは、答えを出すより先に、何をその問題とするかを見定めることとして受け取られるのかもしれない。自分の考えも、解釈の一つに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-problem",
+          "pl-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "thinking-strategist",
+      "word": "thinking",
+      "stage": "strategist",
+      "text": "考えることは、いくつもの見方を比べてまとめ、解けない問いを抱えたまま見極めることとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "st-rules",
+          "st-paradox"
+        ]
+      }
+    },
+    {
+      "id": "thinking-construct-aware",
+      "word": "thinking",
+      "stage": "construct-aware",
+      "text": "考えること自体も、人の作った構成物として受け取られるのかもしれない。良い・悪いを自動で判断する癖にも気づき、確かだと思えたことを問い直すこととして見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-rules",
+          "ca-uncert"
+        ]
+      }
     }
   ],
   "tables": {
@@ -6380,6 +6465,53 @@
         {
           "stage": "construct-aware",
           "reading": "knowledge-trust-construct-aware"
+        }
+      ]
+    },
+    {
+      "id": "thinking",
+      "page": "thinking",
+      "lang": "ja",
+      "term": "思考",
+      "yomi": "しこう",
+      "title": "「思考」の受け取られ方",
+      "summary": false,
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「思考」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（自分と他人・規則・統制と不確かさ）のうち、同じ行の推測の元にしたものです。クック＝グロイターは、思考を段階ごとに書いてはいません。推測の列は、同じ行の根拠から、「考える」ことが何として受け取られそうかを、このページが推したものです。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "thinking-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "thinking-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "thinking-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "thinking-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "thinking-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "thinking-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "thinking-construct-aware"
         }
       ]
     }
