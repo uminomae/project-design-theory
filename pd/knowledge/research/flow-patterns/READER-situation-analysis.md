@@ -2,7 +2,7 @@
 
 <div class="reader-lead glow-card" id="sa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>プロジェクトの現状を分析するとき、SWOT や PESTEL のような手法が思い浮かびます。どれか一つを使えば、現状の全体が見えるのでしょうか。</p>
-<p>手法の原典を開くと、どれも見る所を絞っていました。このページは、手法を、環境から入るものを見る・自分を見る・出したものを見る・心理を見る、の四つに分けて並べます。分け方の語は、HOME の流れの図から取りました。</p>
+<p>手法の原典を開くと、どれも見る所を絞っていました。このページは、手法を、環境・入力・組織・自分・作業・出力を見るもの、自分の側と環境を突き合わせるもの、の七つに分けて並べます。分け方の語は、HOME の流れの図から取りました。</p>
 <p>Claude が原典を調べて組んだページです。🚧 工事中です。どの管理手法を採るかの全体は、総論の「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」で見渡しています。</p>
 </div>
 
@@ -11,7 +11,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトの現状を分析するとき、どの手法を、どこを見るために使えばよいのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-照らした手法は、どれも、現状の一部を見るためのものでした。PESTEL とファイブフォースは環境から入ってくるもの、7S は組織の中、SWOT は自分を環境と突き合わせたもの、BCG のプロダクト・ポートフォリオは出した製品が市場でどうなっているかを見ます。人の心の状態は、どれも見ません。そこで、手法を見る所で分けて並べ、今の分析がどこを見ていないかを確かめる案を、このページは置きます。見た今の姿は、As-Is/To-Be のように、ありたい姿と並べて差を見ると、構想へ渡せます。この使い方そのものを確かめた論文は、まだ見つけていません。
+照らした手法は、どれも、現状の一部を見るためのものでした。PESTEL とファイブフォースは環境の形、7S は組織の中、業務の流れの As-Is 分析は今の作業の流れ、BCG のプロダクト・ポートフォリオは出した製品が市場でどうなっているか、SWOT は自分の側と環境を突き合わせたものを見ます。人の心の状態は、どれも見ません。そこで、手法を見る所で分けて並べ、今の分析がどこを見ていないかを確かめる案を、このページは置きます。見た今の姿は、As-Is/To-Be のように、ありたい姿と並べて差を見ると、構想へ渡せます。この使い方そのものを確かめた論文は、まだ見つけていません。
 </div>
 
 <details><summary>要点 — 語の定義・よくある誤解・このページの視点・このページが想定する使いどき</summary>
@@ -34,20 +34,23 @@
 
 手法を並べる前に、なぜ分けるのかを書いておきます。手法はどれも、見る所を絞ることで、見えにくいものを見えるようにします。絞った分だけ、見ない所が出ます。どの手法がどこを見るかが分かれば、今の分析が見ていない所も分かります。
 
-分け方の語は、HOME の「[プロジェクトデザインのフロー](design-flow.html)」の図から取りました。図では、外部・環境から変化・イベントや要求が入り、自分の中で処理され、作業から応答（アウトプット・アウトカム）が環境へ出ます。現状を分析する作業も、この流れのどこを見るかで分けられます。
+分け方の語は、HOME の「[プロジェクトデザインのフロー](design-flow.html)」の図から取りました。図では、外部・環境から変化・イベントや要求が入り、自分の中で処理され、作業から応答（アウトプット・アウトカム）が環境へ出ます。現状を分析する作業も、この図のどこを見るかで分けられます。
 
+- **環境を見る**：外の環境そのものの形（業界・社会・技術の様子）を見る手法。
 - **入力を見る**：環境から入ってくる変化・イベント・要求を見る手法。
-- **自分を見る**：組織や自分の中を見る手法。
+- **組織を見る**：組織の中の仕組みと、そのつながりを見る手法。
+- **自分を見る**：自分の心の状態を見る手法。
+- **作業を見る**：今の作業の流れを見る手法。
 - **出力を見る**：出したもの（製品・応答）が、環境の中でどうなっているかを見る手法。
-- **心理を見る**：現場の人の心の状態を見る手法。図では自分の中の「心」にあたりますが、ほかの手法がどれも見ない所なので、一つの分類として立てます。
+- **突き合わせる**：自分の側と環境を並べて見る手法。
 
 どの手法をどこに置くかは、このページが原典の書く中身から置いたものです。手法の提唱者が、この分け方をしているわけではありません。
 
-## 入力を見る：環境から入ってくるもの
+## 環境を見る：外の環境の形
 
 <!--OPEN-->
 
-環境から入ってくる変化を見落とすと、構想は、もう無い前提の上に立ちます。この分類の手法は、外の何を見るかを項目に分けて思い出させます。
+外の環境の形を見落とすと、構想は、もう無い前提の上に立ちます。この分類の手法は、外の何を見るかを項目に分けて思い出させます。
 
 <div id="sa-pestel" data-peek-title="PESTEL">
 <p><b>PESTEL</b>：外の環境を、政治・経済・社会・技術などに分けて見る枠組みです。広く調べるほど情報が多すぎて、どれを優先するかが決まらず、変化を並べただけの点検表になる、という批判があります（<a href="method-frameworks.html#mf-pestel" data-peek-remote>PESTEL への批判</a>）。</p>
@@ -57,26 +60,56 @@
 <p><b>ファイブフォース</b>（ポーター）：🚧 工事中です。</p>
 </div>
 
-## 自分を見る：組織の中と、環境との突き合わせ
+## 入力を見る：環境から入ってくる変化と要求
 
 <!--OPEN-->
 
-外を見ても、それを受ける自分の側の様子が分からなければ、何ができるかは決まりません。この分類の手法は、組織の中を見るか、自分の強み・弱みを外の様子と突き合わせます。
+環境の形が分かっても、そこから自分に何が求められているかは、別に見る必要があります。この分類には、入ってくる要求や変化を見る手法を置きます。
+
+<div id="sa-stakeholder" data-peek-title="ステークホルダー分析（🚧 工事中）">
+<p><b>ステークホルダー分析</b>：🚧 工事中です。</p>
+</div>
+
+## 組織を見る：組織の中の仕組み
+
+<!--OPEN-->
+
+外を見ても、それを受ける組織の側の様子が分からなければ、何ができるかは決まりません。この分類の手法は、組織の中の仕組みと、そのつながりを見ます。
 
 <div id="sa-7s" data-peek-title="7S">
 <p><b>7S</b>：組織の変化は、構造・戦略・システム・スタイル・スキル・スタッフ・上位の目標の七つの関係にかかっている、と見る枠組みです（<a href="method-frameworks.html#mf-7s" data-peek-remote>7S の原典</a>）。</p>
 </div>
 
-<div id="sa-swot" data-peek-title="SWOT（もとは SOFT、1965 年）">
-<p><b>SWOT</b>：今は、自分の強み・弱みと、外の機会・脅威を、2×2 の表に並べる手法として知られています。自分と入力の両方を見ますが、表の半分が自分の側なので、ここに置きます。</p>
-<p>成り立ちを史料から組み直した論文によると、もとは SOFT と呼ばれ、1965 年に、スタンフォード研究所のスチュワートたちのグループが作った手法でした。今よいもの（Satisfactory）、先の機会（Opportunity）、今の欠点（Fault）、先の脅威（Threat）に分けます（パイトたち、2023 年、p.1・p.7）。</p>
-<p>もとの使い方は、表を一枚埋めることではありませんでした。会社の全部の管理者が、自分の部署の計画の問題を書き出して四つに分け、それを問題の束にまとめ、小さな集団の対話で解決の案を出し、経営陣の計画の委員会に渡す、という参加型の手順の一部でした（同、pp.7–10・p.12）。今の 2×2 の十字の形が初めて出てくるのは、1974 年のアージェンティの本で、もとの SOFT と理論のつながりは無い、と同じ著者たちの別の論文は書いています（パイトたち、2025 年、先行公開版の PDF の 12 枚目・21 枚目）。</p>
-<p>著者たちは、今の SWOT は、多くの場合、汎用の下書きの枠やブレインストーミングの図として使われ、作った人たちの意図どおりには使われていない、と書いています（パイトたち、2023 年、p.15）。</p>
+## 自分を見る：心の状態
+
+<!--OPEN-->
+
+プロジェクトを動かすのは人で、人の心の状態は、同じ計画を違うものに見せます。ここまでの手法は、業界・組織・製品を見るもので、人の心の状態は見ません。この分類には、手法の教科書ではなく、pjdhiro が現場で心を見るときのやり方を、一つの事例として置きます。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法</span><span class="reader-linkcard__sub">pjdhiro の実践の一事例。止観で前提をそろえ、エニアグラム・穴と圧・力動の三つの軸で心の状況を見る</span><span class="reader-linkcard__url">project-design-theory/reader/psyche-asis.html</span></span>
+</a>
+</div>
+
+あくまで pjdhiro のやり方で、診断の手引きでも、人を判定する手順でもありません。分かったつもりになるのが、いちばん危うい使い方だ、とそのページは書いています。
+
+## 作業を見る：今の作業の流れ
+
+<!--OPEN-->
+
+同じ組織でも、仕事が実際にどう流れているかは、組織の図からは分かりません。この分類の手法は、今の作業の流れを描いて測ります。
+
+<div id="sa-process-asis" data-peek-title="業務の流れの As-Is 分析">
+<p><b>業務の流れの As-Is 分析</b>：今の業務の流れ（as-is）を描き、測る手法です。業務の流れのモデルを扱う総説は、人が手で描く記述のモデルは、今の状況か、ありたい状況を描くために作られる、と書いています（ファン・デル・アールスト、2013 年、4.1.1 節）。</p>
+<p>業務の流れを作り直す手順を示したダベンポートとショートは、五つの段の三つめに、今の流れを理解し測る段を置きました。今を測るのは、同じ問題を繰り返さないためと、改善の基準線にするためです。同時に、この段は重く見すぎやすいと注意し、測るのは作り直しの目標に要るものだけでよい、としています（1990 年、節「Redesigning Business Processes with IT: Five Steps」）。</p>
+<p>限界として、業務の流れを扱う製品は、専門家が描く理想の流れに頼り、今の流れを関係者が分かる助けになっていない、という指摘があります（ファン・デル・アールスト、2013 年、5.4 節）。</p>
 </div>
 
 <details><summary>出典</summary>
 
-出典：[Puyt, Lie and Wilderom (2023)](https://doi.org/10.1016/j.lrp.2023.102304)「The origins of SWOT analysis」*Long Range Planning* 56(3), 102304（[トゥウェンテ大学のリポジトリにある出版社の版](https://ris.utwente.nl/ws/files/307255422/1_s2.0_S0024630123000110_main.pdf)の本文で確認。CC BY 4.0。p.1・p.7・pp.7–10・p.12・p.15）／[Puyt, Lie and Madsen (2025)](https://doi.org/10.1108/JMH-05-2023-0047)「From SOFT approach to SWOT analysis, a historical reconstruction」*Journal of Management History* 31(2), pp.333–373（[ノルウェーの国の機関リポジトリにある先行公開版](https://hdl.handle.net/11250/3150357)の本文で確認。CC BY 4.0。巻号の頁が入る前の版なので、PDF の何枚目かで示す。12 枚目・21 枚目）
+出典：[van der Aalst (2013)](https://doi.org/10.1155/2013/507984)「Business process management: A comprehensive survey」*ISRN Software Engineering* 2013, pp.1–37（[出版社の全文](https://onlinelibrary.wiley.com/doi/full/10.1155/2013/507984)で確認。CC BY 3.0。頁は確かめていないので節で示す。4.1.1 節・5.4 節）／Davenport and Short (1990)「[The new industrial engineering: Information technology and business process redesign](https://sloanreview.mit.edu/article/the-new-industrial-engineering-information-technology-and-business-process-redesign/)」*Sloan Management Review* 1990 年夏号（MIT Sloan Management Review のサイトにある本文で確認。頁は無いので節で示す）
 
 </details>
 
@@ -98,37 +131,40 @@
 
 </details>
 
-## 心理を見る：現場の人の心
+## 突き合わせる：自分の側と環境を並べる
 
 <!--OPEN-->
 
-プロジェクトを動かすのは人で、人の心の状態は、同じ計画を違うものに見せます。ここまでの手法は、業界・組織・製品を見るもので、現場の人の心の状態は見ません。この分類には、手法の教科書ではなく、pjdhiro が現場で心理を見るときのやり方を、一つの事例として置きます。
+一つの所だけを見ても、それが強みになるか弱みになるかは、外の様子と並べるまで分かりません。この分類の手法は、自分の側と環境を並べて見ます。
 
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="psyche-asis.html">
-<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法</span><span class="reader-linkcard__sub">pjdhiro の実践の一事例。止観で前提をそろえ、エニアグラム・穴と圧・力動の三つの軸で心の状況を見る</span><span class="reader-linkcard__url">project-design-theory/reader/psyche-asis.html</span></span>
-</a>
+<div id="sa-swot" data-peek-title="SWOT（もとは SOFT、1965 年）">
+<p><b>SWOT</b>：今は、自分の強み・弱みと、外の機会・脅威を、2×2 の表に並べる手法として知られています。</p>
+<p>成り立ちを史料から組み直した論文によると、もとは SOFT と呼ばれ、1965 年に、スタンフォード研究所のスチュワートたちのグループが作った手法でした。今よいもの（Satisfactory）、先の機会（Opportunity）、今の欠点（Fault）、先の脅威（Threat）に分けます（パイトたち、2023 年、p.1・p.7）。</p>
+<p>もとの使い方は、表を一枚埋めることではありませんでした。会社の全部の管理者が、自分の部署の計画の問題を書き出して四つに分け、それを問題の束にまとめ、小さな集団の対話で解決の案を出し、経営陣の計画の委員会に渡す、という参加型の手順の一部でした（同、pp.7–10・p.12）。今の 2×2 の十字の形が初めて出てくるのは、1974 年のアージェンティの本で、もとの SOFT と理論のつながりは無い、と同じ著者たちの別の論文は書いています（パイトたち、2025 年、先行公開版の PDF の 12 枚目・21 枚目）。</p>
+<p>著者たちは、今の SWOT は、多くの場合、汎用の下書きの枠やブレインストーミングの図として使われ、作った人たちの意図どおりには使われていない、と書いています（パイトたち、2023 年、p.15）。</p>
 </div>
 
-あくまで pjdhiro のやり方で、診断の手引きでも、人を判定する手順でもありません。分かったつもりになるのが、いちばん危うい使い方だ、とそのページは書いています。
+<details><summary>出典</summary>
+
+出典：[Puyt, Lie and Wilderom (2023)](https://doi.org/10.1016/j.lrp.2023.102304)「The origins of SWOT analysis」*Long Range Planning* 56(3), 102304（[トゥウェンテ大学のリポジトリにある出版社の版](https://ris.utwente.nl/ws/files/307255422/1_s2.0_S0024630123000110_main.pdf)の本文で確認。CC BY 4.0。p.1・p.7・pp.7–10・p.12・p.15）／[Puyt, Lie and Madsen (2025)](https://doi.org/10.1108/JMH-05-2023-0047)「From SOFT approach to SWOT analysis, a historical reconstruction」*Journal of Management History* 31(2), pp.333–373（[ノルウェーの国の機関リポジトリにある先行公開版](https://hdl.handle.net/11250/3150357)の本文で確認。CC BY 4.0。巻号の頁が入る前の版なので、PDF の何枚目かで示す。12 枚目・21 枚目）
+
+</details>
 
 ## 今の姿と、ありたい姿を並べる
 
 <!--OPEN-->
 
-四つの分類で見たものは、どれも今の姿です。今の姿が分かっても、どこへ向かうかが無ければ、何を変えるかは決まりません。この章の手法は、今の姿と、ありたい姿を並べて、その差を見ます。流れの図では、「現状を分析する」から「構想する」へ渡す所にあたる、とこのページは置きます。
+ここまでの分類で見たものは、どれも今の姿です。今の姿が分かっても、どこへ向かうかが無ければ、何を変えるかは決まりません。この章は、見る所でなく時間の軸で、今の姿と、ありたい姿を並べて、その差を見ます。流れの図では、「現状を分析する」から「構想する」へ渡す所にあたる、とこのページは置きます。
 
 <div id="sa-asis-tobe" data-peek-title="As-Is/To-Be（今の姿と、ありたい姿）">
-<p><b>As-Is/To-Be</b>：今の姿（as-is）と、ありたい姿（to-be）を描いて並べ、その差（ギャップ）から打ち手を出す手法です。業務の流れのモデルを扱う総説は、人が手で描く記述のモデルは、今の状況か、ありたい状況を描くために作られる、と書いています（ファン・デル・アールスト、2013 年、4.1.1 節）。</p>
+<p><b>As-Is/To-Be</b>：今の姿（as-is）と、ありたい姿（to-be）を描いて並べ、その差（ギャップ）から打ち手を出す手法です。業務の流れでは、上の「作業を見る」の As-Is 分析と組になり、ダベンポートとショートの手順は、五つめの段で新しい流れの試作を作ります（1990 年）。</p>
 <p>差を見る考え方は、戦略の計画の側にもありました。SWOT の四つの語の組が初めて一緒に載った 1967 年の報告では、その技法はギャップ分析と呼ばれていました（パイトたち、2025 年、PDF の 17 枚目）。同じ論文は、1969 年のカミのギャップ分析を、今どこにいるか・どこへ向かっているか・本当はどこへ向かっているか・どこへ行きたいか・差はどれほどか、の五つの問いとして紹介しています（同、PDF の 16 枚目）。</p>
-<p>業務の流れを作り直す手順を示したダベンポートとショートは、五つの段のうち、三つめを今の流れを理解し測る段、五つめを新しい流れの試作を作る段に置きました。今を測るのは、同じ問題を繰り返さないためと、改善の基準線にするためです。同時に、この段は重く見すぎやすいと注意し、測るのは作り直しの目標に要るものだけでよい、としています（1990 年、節「Redesigning Business Processes with IT: Five Steps」）。</p>
-<p>限界として、業務の流れを扱う製品は、専門家が描く理想の to-be に頼り、今の as-is を関係者が分かる助けになっていない、という指摘があります（ファン・デル・アールスト、2013 年、5.4 節）。to-be を実際に作る段は、多くの手法で手順が示されず、使う人の創造に任されている、とも書かれています（グロスたち、2021 年、2.2 節）。</p>
+<p>限界として、to-be を実際に作る段は、多くの手法で手順が示されず、使う人の創造に任されている、と書かれています（グロスたち、2021 年、2.2 節）。</p>
 </div>
 
 <details><summary>出典</summary>
 
-出典：[van der Aalst (2013)](https://doi.org/10.1155/2013/507984)「Business process management: A comprehensive survey」*ISRN Software Engineering* 2013, pp.1–37（[出版社の全文](https://onlinelibrary.wiley.com/doi/full/10.1155/2013/507984)で確認。CC BY 3.0。頁は確かめていないので節で示す。4.1.1 節・5.4 節）／Davenport and Short (1990)「[The new industrial engineering: Information technology and business process redesign](https://sloanreview.mit.edu/article/the-new-industrial-engineering-information-technology-and-business-process-redesign/)」*Sloan Management Review* 1990 年夏号（MIT Sloan Management Review のサイトにある本文で確認。頁は無いので節で示す）／[Gross ほか (2021)](https://doi.org/10.1108/BPMJ-03-2020-0116)「The business process design space for exploring process redesign alternatives」*Business Process Management Journal* 27(8), pp.25–56（[ウィーン経済大学のリポジトリにある出版社の版](https://research.wu.ac.at/ws/files/16972305/10-1108_BPMJ-03-2020-0116.pdf)で確認。CC BY 4.0。2.2 節）／[Puyt, Lie and Madsen (2025)](https://doi.org/10.1108/JMH-05-2023-0047)（上の SWOT の出典と同じ。PDF の 16 枚目・17 枚目）
+出典：[Gross ほか (2021)](https://doi.org/10.1108/BPMJ-03-2020-0116)「The business process design space for exploring process redesign alternatives」*Business Process Management Journal* 27(8), pp.25–56（[ウィーン経済大学のリポジトリにある出版社の版](https://research.wu.ac.at/ws/files/16972305/10-1108_BPMJ-03-2020-0116.pdf)で確認。CC BY 4.0。2.2 節）／[Puyt, Lie and Madsen (2025)](https://doi.org/10.1108/JMH-05-2023-0047)（上の SWOT の出典と同じ。PDF の 16 枚目・17 枚目）／Davenport and Short (1990)「[The new industrial engineering](https://sloanreview.mit.edu/article/the-new-industrial-engineering-information-technology-and-business-process-redesign/)」（上の「作業を見る」の出典と同じ）
 
 </details>
 
@@ -138,7 +174,7 @@
 
 ここまでの原典から、このページは、使うときに気をつけることを、次の三つに置きます。
 
-- **一つで全部を見ない**：手法はどれも現状の一部を見ます。四つの分類のうち、今の分析がどれを見ていないかを確かめます。
+- **一つで全部を見ない**：手法はどれも現状の一部を見ます。七つの分類のうち、今の分析がどれを見ていないかを確かめます。
 - **表を埋めて終わらない**：SWOT のもとの使い方は、書き出した問題をもとに、人が集まって対話し、解決の案を出す手順でした。PESTEL にも、要因を並べるだけの点検表になる、という批判があります。
 - **手法の答えをそのまま結論にしない**：プロダクト・ポートフォリオの実験のように、手法の分け方が判断を誤らせた例があります。手法が見せた面は、その現場の様子で確かめます。
 
