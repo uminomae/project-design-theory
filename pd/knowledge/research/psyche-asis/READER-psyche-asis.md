@@ -100,13 +100,16 @@ pjdhiro は、止観を二つのものにたとえています。
 
 <details><summary>臨床では — 脱中心化</summary>
 
-認知行動療法とマインドフルネスの研究に、止観と重なる所を扱ったものがあります。自分の考えや感じに入り込んだまま見るのでなく、少し外から見る位置へ移る力です。研究では、これを脱中心化と呼びます。総説は、この力を三つの過程に分けています。
+認知行動療法とマインドフルネスの研究は、自分の考えや感じを少し外から見る位置へ移る力を、脱中心化と呼びます。気づく・自分と同じものと見なさなくなる・振り回されにくくなる、の三つの過程に分けられています。
 
-- 考えや感じに、気づく
-- 考えや感じと、自分を同じものと見なさなくなる
-- 考えの中身に、振り回されにくくなる
+このページでは、見る自分と、見られる考えや感じを分ける所を重ねて見ています。同じものではありません。
 
-このページでは、見る自分と、見られる考えや感じを分ける所を重ねて見ています。同じものではありません。総説は、脱中心化を、考えを一つの解釈として見られるようになることとして書いています。止観は、智顗の書き方では、心を静めて、ものごとの成り立ちを観ることです（訳と出典は「不安とは」に）。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="shikan.html#sk-near">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">止観とは：原典と並べると、どこが近いか</span><span class="reader-linkcard__sub">止観と、近い見方を並べた章</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shikan.html</span></span>
+</a>
+</div>
+
 
 出典：[Bernstein, Hadash, Lichtash, Tanay, Shepherd & Fresco (2015)](https://doi.org/10.1177/1745691615594577) *Perspectives on Psychological Science* 10(5):599–617（[PMC の著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC5103165/)で本文を確認。要旨、表 1・表 2、脱中心化と認知的距離化の節）
 
@@ -142,12 +145,16 @@ pjdhiro は、止観を二つのものにたとえています。
 
 <details><summary>臨床では — 共感の「かのように」</summary>
 
-臨床心理学と神経科学にも、溶け込んでから戻る往き来と重なる所を書いた研究があります。
+心理療法家のロジャーズは、共感を、相手の内側の世界を自分のもののように感じながら、「かのように」を決して失わないこと、と書きました（1957 年）。神経科学のデセティとジャクソンも、相手と重なって感じながら、重なっていることに気づいている働きを、共感の成分に挙げています（2004 年）。
 
-- 心理療法家のロジャーズは、共感を、相手の内側の世界を自分のもののように感じながら、「かのように」を決して失わないこと、と書いた（1957 年）
-- デセティとジャクソンは、相手と重なって感じながらも、自分と相手が重なっていることに気づいている、という働きを、共感の成分の一つに挙げた（2004 年）
+このページでは、相手に近づいても、自分の側に戻る足場を失わない所を重ねて見ています。同じものではありません。
 
-このページでは、相手に近づいても、自分の側に戻る足場を失わない所を重ねて見ています。ロジャーズの共感は、心理療法の場で、療法家の側に求める条件として書かれたものです。このページの溶け込むと同じものとは書かれていません（原文の鍵の文は「共感とは」に）。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="empathy.html#em-as-if">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">共感とは：「かのように」を保つ共感的理解</span><span class="reader-linkcard__sub">ロジャーズの共感と、ほかの六つの言葉を並べた章</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/empathy.html</span></span>
+</a>
+</div>
+
 
 出典：[Rogers (1957)](https://doi.org/10.1037/h0045357) "The necessary and sufficient conditions of therapeutic personality change", *Journal of Consulting Psychology* 21(2):95–103（2007 年の再録を打ち直した、授業の頁に置かれていた写しで読んだ。[Wayback の記録](https://web.archive.org/web/20160129172525/http://www.shoreline.edu/dchris/psych236/Documents/Rogers.pdf)、元は Shoreline Community College の授業の頁。写しの p.4）／[Decety & Jackson (2004)](https://doi.org/10.1177/1534582304267187) "The functional architecture of human empathy", *Behavioral and Cognitive Neuroscience Reviews* 3(2):71–100（デセティのシカゴ大学の頁にあった誌面の版の [Wayback の記録](https://web.archive.org/web/20060517100302/http://home.uchicago.edu:80/~decety/publications/Decety_BCNR_2004.pdf)で本文を確認。p.74）
 
@@ -239,17 +246,18 @@ pjdhiro は、リソとハドソンのエニアグラムを使います。心の
 
 <details><summary>臨床では — エニアグラムとパーソナリティ障害</summary>
 
-精神医学にも、エニアグラムの型とパーソナリティ障害の関わりを、数で調べた研究があります。
+エニアグラムの型とパーソナリティ障害の関わりを、数で調べた研究があります。外来の 117 人では、九つの型のどれもが、少なくとも一つの障害と有意に相関しました（ユルマズたち 2016 年。論文はエニアグラムの名を出していないが、特徴の並びがよく似た九つの型の模型）。健康な人でも、型と、障害ごとに特有とされる信念が、同じ向きに動きました（アクチャたち 2024 年）。
 
-- パーソナリティ障害と診断された外来の 117 人では、九つの気質の型のどれもが、少なくとも一つの障害と有意に相関した。型 4 と境界性（r=0.53）、型 5 とスキゾイド（r=0.50）などである。著者たちは、型を知ることが、障害の診断と、障害への傾きを見る助けになる、と結んでいる（ユルマズたち 2016 年。この九つの型は、特徴の並びがエニアグラムの型とよく似た模型で、論文はエニアグラムの名を出していない。エニアグラムの研究のレビューは、この研究をエニアグラムと人格の研究の一つに数えている）
-- 健康な 203 人でも、型と、障害ごとに特有とされる考え方の癖（信念）が、同じ向きに動いた（アクチャたち 2024 年）
-- 臨床の解説の中には、エニアグラムを臨床に使える体系として紹介するものがある。DSM-5 の代わりの案のモデルが、特性の健全な水準と不健全な水準を書き分ける点で、エニアグラムに似ている、とも書く（アレクサンダーとシュニプケ 2020 年）
+対応を確かめる研究はまだ少なく、型の信頼性と妥当性の評価も、まだらです。このページでは、エニアグラムを、診断のためでなく、心の概念を人と分け合う枠として使っています。
 
-比べる側のパーソナリティ障害の分け方も、型から重さと特性へ動いています（下の畳み「補助に — パーソナリティ障害の分け方で、性格を見る」）。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="enneagram.html#パーソナリティ障害の型と似ているか">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">エニアグラムとは：パーソナリティ障害の型と、似ているか</span><span class="reader-linkcard__sub">似ていると見る研究と、検討する研究</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/enneagram.html</span></span>
+</a>
+</div>
 
-一方で、型と障害の対応を確かめる研究はまだ少なく、型そのものの信頼性と妥当性の証拠も、まだらと評価されています（訳と出典は、上のカードの「エニアグラムとは」の章「パーソナリティ障害の型と、似ているか」と「エニアグラムの研究は、何を確かめてきたか」に）。このページでは、エニアグラムを、人を診断するためでなく、心の概念を人と分け合う枠として使っています（この章の頭の、pjdhiro の見方）。
 
-出典：[Yilmaz, Gencer, Unal, Palanci, Kandemir, Selcuk & Aydemir (2016)](https://doi.org/10.5350/DAJPN2016290102) *Düşünen Adam The Journal of Psychiatry and Neurological Sciences* 29(1):15–28（[雑誌の公開の PDF](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf) で確認。Table 1 p.18・結論 p.25）／[Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455/pbs.20240923031422) *Psychiatry and Behavioral Sciences* 14(4):132–139（出版社の公開の PDF で確認。pp.132–135）／[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301) *The American Journal of Psychiatry Residents' Journal* 15(3):2–5（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。p.4）
+出典：[Yilmaz, Gencer, Unal, Palanci, Kandemir, Selcuk & Aydemir (2016)](https://doi.org/10.5350/DAJPN2016290102) *Düşünen Adam The Journal of Psychiatry and Neurological Sciences* 29(1):15–28（[雑誌の公開の PDF](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf) で確認。Table 1 p.18・結論 p.25）／[Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455/pbs.20240923031422) *Psychiatry and Behavioral Sciences* 14(4):132–139（出版社の公開の PDF で確認。pp.132–135）
 
 </details>
 
@@ -268,13 +276,9 @@ pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分
 
 <strong>臨床では — 防衛は、育ちとともに成熟する</strong>
 
-精神医学に、発達の段階と恐れの見方と重なる所を扱った研究があります。精神科医のヴァイラントは、防衛を、精神病理の重さの連続の上にだけでなく、人格の成熟の連続の上にも並ぶもの、と書いています。
+精神科医のヴァイラントは、防衛を、病の重さの並びだけでなく、人格の成熟の並びの上にも置いています。未熟な防衛は思春期に多く、何十年かをかけて、成熟したものへ移りえます。
 
-- 未熟な防衛は、思春期の人や、パーソナリティ障害の人に多い
-- 何十年かをかけて、思春期の行動化が、反動形成へ、さらに利他へと移りうる。前頭葉と辺縁系のつながりが育つことと重ねて書いている
-- ハーバードの 70 年にわたる追跡の研究では、防衛の成熟の度合いが、25 年後の老いへの適応を予測した
-
-このページでは、段階ごとに何が脅威に見え、どう守るかが違う、という所を重ねて見ています。ヴァイラントの成熟の並びは、上のカードの発達の段階の表と同じものとは書かれていません。
+このページでは、段階ごとに何が脅威に見え、どう守るかが違う所を重ねて見ています。同じものではありません。
 
 出典：[Vaillant (2011)](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant) *Dialogues in Clinical Neuroscience* 13(3):366–370（[PMC3182012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3182012/) の本文で確認。要旨・節「Classification of defenses」）
 
@@ -299,17 +303,11 @@ pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分
 
 <strong>臨床では — 型は変わりにくく、重さは変わりうる</strong>
 
-ICD-11 の分類を紹介した論文は、重さと特性を分けた理由を、次のように書いています。
+ICD-11 の分類を紹介した論文は、重さは揺れやすく、特性の型は比べて安定している、と書いています。人はおおむねその人のままで、うまくいった治療は、その人のままで周りに合わせやすくするのを助ける、とも書いています。
 
-- 重さは変わったり揺れたりしやすく、特性の型は比べて安定している、という研究と合う
-- 人はおおむね、その人のままでいる。うまくいった治療は、その人のままで、周りに合わせやすくするのを助ける
-- 重さの分類は、精神分析の伝統の、人格の組織化の水準と揃う
+このページでは、エニアグラムの型と健全さのレベルを分けて見る所を重ねて見ています。同じものではありません。
 
-精神分析の側の診断の手引き（PDM）は、自らを「病気の分類」でなく「人の分類」と呼び、その人が何を持っているかでなく、何であるかを記述しようとした、と書いています。
-
-このページでは、エニアグラムの型と健全さのレベルを分けて見る所を、この型と重さの分け方に重ねて見ています。同じものとは書かれていません。
-
-出典：[Bach & First (2018)](https://doi.org/10.1186/s12888-018-1908-3) *BMC Psychiatry* 18:351（[PMC6206910](https://pmc.ncbi.nlm.nih.gov/articles/PMC6206910/) の本文で確認。要旨・節「Background」「Application of severity and traits in clinical treatment」）／[Lingiardi & McWilliams (2015)](https://doi.org/10.1002/wps.20233) *World Psychiatry* 14(2):237–239（[PMC4471982](https://pmc.ncbi.nlm.nih.gov/articles/PMC4471982/) の本文で確認。pp.237–239）
+出典：[Bach & First (2018)](https://doi.org/10.1186/s12888-018-1908-3) *BMC Psychiatry* 18:351（[PMC6206910](https://pmc.ncbi.nlm.nih.gov/articles/PMC6206910/) の本文で確認。要旨・節「Background」「Application of severity and traits in clinical treatment」）
 
 </details>
 
@@ -355,15 +353,10 @@ ICD-11 の分類を紹介した論文は、重さと特性を分けた理由を�
 
 <details><summary>臨床では — ストレス脆弱性モデル</summary>
 
-精神医学に、内と外を分けて掛け合わせる見方があります。ストレス脆弱性モデルです。モデルを読み直した社会学の論文によると、次のようなものです。
+ストレス脆弱性モデルは、心の不調を、その人の素地と、そのときのストレスの掛け合わせとして見ます（ズービンとスプリング、1977 年）。心理教育では、バケツにたとえられます。不調の理由を、人の欠けの側だけに置いてしまう、という批判もあります。
 
-- 心理学者のズービンとスプリングが、1977 年に出した。心の不調を、その人の素地（特性）と、そのときの状態の掛け合わせとして見る
-- 統合失調症から、ほかの診断にも広げられた。環境の要因と、素地の要因を一つにした見方として評価されてきた
-- 心理教育では、よくバケツにたとえられる。ストレスに耐える力をバケツの容量に見立て、入る水が容量を超えるとあふれる
+このページでは、内部要因と外部要因を掛け合わせる所を重ねて見ています。同じものではありません。ズービンとスプリングの原典は読んでいません。モデルの説明は、モデルを読み直した論文によります。
 
-論文は、このモデルが、社会の要因を取り込んだように見せながら、欠けた個人という見方を残した、とも批判しています。素地を人の欠けとして読むと、不調の理由を、人の側だけに置いてしまう、という批判です。
-
-このページでは、内部要因と外部要因を分けて掛け合わせる所を重ねて見ています。同じものではありません。ズービンとスプリングの原典は、本文を読める写しが見つからず、このページでは読んでいません。
 
 出典：[Demke (2022)](https://doi.org/10.3389/fsoc.2022.833987) *Frontiers in Sociology* 7:833987（[PMC9168073](https://pmc.ncbi.nlm.nih.gov/articles/PMC9168073/) の本文で確認。要旨・節「Introduction」「Psychoeducation」「Discussion」）
 
@@ -381,13 +374,16 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 <details><summary>臨床では — 固着と退行</summary>
 
-精神分析の始まりにも、内の素地と外のきっかけを分ける見方があります。フロイトは、精神分析の入門の講義で、次のように述べています。
+フロイトは、欲動の一部が前の段階に留まることを固着、外で大きな困難に出会って前の段階へ戻ることを退行と呼びました。神経症の原因に、内の固着と外の欠乏の二つを挙げ、片方が強ければ、もう片方は弱くても足りる、と述べています。
 
-- 欲動の一部が前の段階に留まり、先へ進まないことを、固着と呼ぶ。先へ進んだ部分が、外で大きな困難に出会ったとき、前の段階へ戻ることを、退行と呼ぶ
-- 固着が強いほど、外の困難を前にして、その固着のところへ退行しやすい
-- 神経症が起きる原因に、内の素地としての固着と、外から来る、満たされないこと（欠乏）の二つを挙げる。片方が強ければ、もう片方は弱くても足りる
+このページでは、内の素地と外の圧の掛け合わせを重ねて見ています。フロイトの段階はリビドーの発達の段階で、物差しが違います。
 
-このページでは、耐性に重なる固着と、外の圧の掛け合わせを重ねて見ています。フロイトの段階は、リビドーの発達の段階で、このページの発達の段階とは物差しが違います（訳と出典は「発達段階とは」の章「固着と退行」に）。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">発達段階とは：固着と退行</span><span class="reader-linkcard__sub">段階が進んでも、前のところへ戻ることがある</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html</span></span>
+</a>
+</div>
+
 
 出典：Freud, S. (1920). *A General Introduction to Psychoanalysis*. Boni and Liveright（英訳。[Internet Archive の写し](https://archive.org/details/generalintroduct00freuiala)で本文を確認。第 22 講 pp.294–297, 300–301）
 
@@ -395,20 +391,22 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 <details><summary>臨床では — ストレス耐性（苦痛耐性）</summary>
 
-臨床心理学には、耐性と重なる所を扱った研究があります。苦痛耐性（ディストレス・トレランス）です。総説は、二つの形を分けています。
+臨床心理学の苦痛耐性（ディストレス・トレランス）の研究は、嫌な状態に耐えられると感じる力と、実際に耐える振る舞いを分けています。概念と測り方には、まだ答えの出ていない問いが多い、とされます。
 
-- 嫌な感情や、体の不快のような嫌な状態に、耐えられると感じている力
-- ストレスで生じた、苦しい内側の状態に、実際に耐える振る舞い
+耐性を、耐える力としてだけ見ない見方もあります。
 
-総説は、苦痛耐性が、さまざまな心の不調に関わる見方として期待されている一方、概念と測り方には、まだ答えの出ていない問いが多い、と書いています。苦痛耐性の低さが、どの場面でも不適応とは限らない、とも書いています。
+- **抱えること**（ウィニコット）：頼って抱えられることが、あてにできる感じの足場になる
+- **ネガティブ・ケイパビリティ**（キーツ）：不確かさの中に「いられる」力。名づけの文に、堪える語は無い
+- **GRIT**（ダックワースたち）：何年も努力と関心を保つこと。どんな忍耐かは、定義からは分からない
 
-耐性を、耐える力としてだけ見なくてもよい、という手がかりも、このサイトの読み物にあります。
+このページの耐性は、いくつもの事柄が重なったもので、一つの尺度では測りません。
 
-- **抱えること**：精神分析家のウィニコットは、乳児を取り巻く世話の全体を、抱えること（ホールディング）と呼んだ。頼って抱えられることが、あてにできる感じの足場になる（「Love駆動開発」の章「安心・依存と信頼は、どう違うのか」）
-- **ネガティブ・ケイパビリティ**：詩人のキーツが名づけた、不確かさや疑いの中に「いられる」力。名づけの文には、堪える・努力する、という語が無い（「ネガティブ・ケイパビリティとは」）
-- **GRIT**：失敗や逆境や停滞があっても、何年も努力と関心を保つこと、と定義される。その芯の忍耐が、どんな忍耐なのかは、定義からは分からない（「Love駆動開発」の GRIT の項）
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="negative-capability.html#nc-reading">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">ネガティブ・ケイパビリティとは：名づけの文には、耐える語が無い</span><span class="reader-linkcard__sub">キーツの手紙を原典で読んだページ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/negative-capability.html</span></span>
+</a>
+</div>
 
-このページでは、圧に心が持ちこたえる力という所を重ねて見ています。このページの耐性は、止観・自他の境・固着・体力・回復の機会のような、いくつもの事柄が重なったものとして置いていて、一つの尺度で測るものとは違います（表の耐性の行）。
 
 出典：[Zvolensky, Vujanovic, Bernstein & Leyro (2010)](https://doi.org/10.1177/0963721410388642) *Current Directions in Psychological Science* 19(6):406–410（[PMC7978414](https://pmc.ncbi.nlm.nih.gov/articles/PMC7978414/) の著者稿で本文を確認。要旨・節「Theoretical Framework」「Flexibility and context」）／Winnicott (1960) "The theory of the parent-infant relationship", *International Journal of Psycho-Analysis* 41:585–595（「Love駆動開発」で本文を確認。[Internet Archive の写し](https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960)。抱えることの定義 p.589）／Keats の 1817 年 12 月 22 日の手紙（*Letters of John Keats to His Family and Friends*, Macmillan, 1891 の Letter XXIV。[Internet Archive の写し](https://archive.org/details/lettersofjohnkea00keatuoft/page/48/mode/2up)で本文を確認。p.48）／[Duckworth, Peterson, Matthews & Kelly (2007)](https://doi.org/10.1037/0022-3514.92.6.1087) *Journal of Personality and Social Psychology* 92(6):1087（「Love駆動開発」で本文を確認。定義 pp.1087–1088）
 
@@ -449,18 +447,22 @@ pjdhiro は、メタ認知を、次のように見ています。<!--出どこ�
 
 <details><summary>臨床では — メンタライジング</summary>
 
-精神分析と愛着の研究に、メタ認知と重なる所を扱った見方があります。ベイトマンとフォナギーは、メンタライジングを、自分と人を、気持ちや考えのような心の状態と心の過程から理解していく営みと書いています。
+ベイトマンとフォナギーは、メンタライジングを、自分と人を、心の状態から理解していく営みと書いています。この力は、早い時期の人との関係の質に根ざして育ち、強いストレスの下では消えたように見えやすい、とされます。
 
-- 自分と人を、考え・信じ・願う者として思い描く力は、年齢で自然に備わるものではない。早い時期の人との関係の質に根ざして育つ
-- 境界性パーソナリティ障害では、ストレスの下で、この力が消えたように見えやすい
+心の中を指さして見る手立ては、ほかにもあります。
 
-心の中を指さして見る、という所では、ほかの臨床の手立ても近くにあります。
+- **認知行動療法**：考えと自分を同じものと見なさなくなる、脱中心化（一つめの章の畳み）
+- **感情のラベリング**：感情に名前を付けると、扁桃体の働きが弱まった（リーバーマンたち 2007 年、トーレとリーバーマン 2018 年）
+- **森田療法**：注意を向けるほど感覚が鋭くなることを、森田正馬は精神交互作用と呼んだ。不安を取り除こうとすることが、苦しみを大きくする
 
-- **認知行動療法**：考えや感じに気づき、それと自分を同じものと見なさなくなる力を、脱中心化と呼ぶ（一つめの章の畳み「臨床では — 脱中心化」）
-- **感情のラベリング**：いま感じている感情に言葉で名前を付けると、扁桃体の働きが弱まった、という実験がある（リーバーマンたち 2007）。意図しなくても働く感情の調整と呼ばれる（トーレとリーバーマン 2018。「感情の処理とは」）
-- **森田療法**：精神科医の森田正馬は、ある感覚に注意を集めるほどその感覚が鋭くなり、感覚と注意が互いに強め合うことを、精神交互作用と呼んだ。苦しみを大きくするのは、不安そのものより、不安を取り除こうとすることだ、と見た（「不安とは」）
+このページでは、自己の対象化の力が育ちで違い、強い苦しさの中で働きにくくなる所を重ねて見ています。同じものではありません。
 
-このページでは、自己の対象化の力が育ちで違う所と、強い苦しさの中で働きにくくなる所を重ねて見ています。同じものではありません。この出典は、境界性パーソナリティ障害の治療（メンタライゼーションに基づく治療）を説明する論文で、このページのメタ認知と同じものとは書いていません。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="emotional-processing.html#ep-labeling">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは：感情メタ認知</span><span class="reader-linkcard__sub">感情に名前を付けると何が起きるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
+</a>
+</div>
+
 
 出典：[Bateman & Fonagy (2010)](https://doi.org/10.1002/j.2051-5545.2010.tb00255.x) "Mentalization based treatment for borderline personality disorder", *World Psychiatry* 9(1):11–15（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2816926/)で確認。p.11、節「What is mentalization?」）／[Lieberman, Eisenberger, Crockett, Tom, Pfeifer & Way (2007)](https://doi.org/10.1111/j.1467-9280.2007.01916.x) *Psychological Science* 18(5):421–428（「感情の処理とは」で本文を確認。[Wayback の記録](https://web.archive.org/web/20130824063625/http://www.scn.ucla.edu/pdf/AL(2007).pdf)）／[Torre & Lieberman (2018)](https://doi.org/10.1177/1754073917742706) *Emotion Review* 10(2):116–124（「感情の処理とは」で本文を確認。[Wayback の記録](https://web.archive.org/web/20220728203644/https://journals.sagepub.com/doi/pdf/10.1177/1754073917742706)）／森田正馬 (1928)『神經質ノ本態及療法』吐鳳堂書店（「不安とは」で本文を確認。[国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/1049833)）
 
@@ -484,20 +486,26 @@ pjdhiro は、三つの軸を、次のひと続きの流れとして読んでい
 
 <details><summary>臨床では — 精神力動と、防衛の水準</summary>
 
-この章の力動は、精神分析と精神力動の流れの研究と重なります。この流れは、心を、不安と、それを防ぐ守りの動きのせめぎ合いとして書いてきました。
+この章の力動は、精神分析と精神力動の流れと重なります。この流れは、心を、不安と、それを防ぐ守りのせめぎ合いとして書いてきました。
 
-- アンナ・フロイトは、守りの動きを、本能の不安・外界の不安・良心の不安の三つの不安に動かされるものとして書いた。どの動きも、自我が痛みを経験しないようにするためのもの、と置く
-- 新田信也は精神科医で、フロイトの「不安−防衛論」の流れを踏まえて、それも包む新しい精神分析学が要ると書き、自分の論を精神分析統合理論と呼ぶ。新田の定義では、守りがはがれたところに不安が湧く
-- ヴァイラントの総説は、題に「精神力動の視点」を掲げている
+- **アンナ・フロイト**：守りは三つの不安に動かされ、自我を痛みから守る
+- **新田信也**（精神科医）：フロイトの不安−防衛論を踏まえ、精神分析統合理論を立てた。守りがはがれたところに不安が湧く
+- **防衛の水準**：守りを、未熟なものから成熟したものへ並べて見る（ペリー、ヴァイラント）
 
-守りの動きを、成熟の度合いで並べる研究もあります。
+このページの三つの軸は、このせめぎ合いの上で見ています。新田の三つの軸と、ペリーやヴァイラントの水準が、同じものとは書かれていません。
 
-- ペリーの評定尺度は、30 の防衛を七つの水準に並べ、未熟・神経症的・成熟の三つの区分にまとめる。成熟の区分には、予期・ユーモア・自己観察・抑制などが入る
-- 成熟した防衛は、葛藤に伴う感情や考えを、ある程度意識したまま経験させる
-- 精神科医のヴァイラントは、防衛を、無意識で不随意のものと書く。適応的で創造的でもありうるし、病的でもありうる。使っている本人には見えない
-- 精神医学の診断の手引き DSM-IV は、研究のための仮の軸として、防衛の水準の尺度を載せていた（DSM-5 で外れた）
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="anxiety.html#不安が先か守りが先か">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">不安とは：不安が先か、守りが先か</span><span class="reader-linkcard__sub">アンナ・フロイト・新田・ヴァイラントを並べた章</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/anxiety.html</span></span>
+</a>
+</div>
 
-このページでは、三つの軸の流れ（守りたい穴・それを守れない恐れ・守る手立て）を、この不安と守りのせめぎ合いの上で見て、守りの手立てを、未熟なものから健全なものへの並びでも見ています。新田の三つの軸と、ペリーやヴァイラントの水準が、同じものとは書かれていません（訳と出典は「不安とは」の章「不安が先か、守りが先か」と「心理的防衛機制とは」に）。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="defense-mechanisms.html#防衛の種類と水準">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心理的防衛機制とは：防衛の種類と水準</span><span class="reader-linkcard__sub">ペリーの七つの水準と、ヴァイラントの四つの水準</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/defense-mechanisms.html</span></span>
+</a>
+</div>
+
 
 出典：A. Freud (1936) *Das Ich und die Abwehrmechanismen*、英訳 Baines (1937) [*The Ego and the Mechanisms of Defence*](https://archive.org/details/a-freud-1937-ego)（「不安とは」で本文を確認（訳）。pp.73–74）／新田信也のウェブサイト「精神分析統合理論」の頁「[解離理論](https://www.seishin-bunseki.jp/category/2010409.html)」（「不安とは」で本文を確認。節「解離に関する従来の考え」「解離と解離性障害に関する私の理論構成」）／[Di Giuseppe & Perry (2021)](https://doi.org/10.3389/fpsyg.2021.718440) *Frontiers in Psychology* 12:718440（本文で確認。三つの区分 p.2・七つの水準 p.4・DSM の軸 pp.2, 21）／[Vaillant (2011)](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant) "Involuntary coping mechanisms: a psychodynamic perspective", *Dialogues in Clinical Neuroscience* 13(3):366–370（[PMC3182012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3182012/) の本文で確認。題・p.366、節「Classification of defenses」）
 
