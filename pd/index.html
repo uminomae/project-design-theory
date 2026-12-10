@@ -51,6 +51,7 @@
     ・探索ログのカード（a.log-card）：問いの読み物を一問一答（問い・今の答え・ページの題）で並べる。役が違うので、カードの形は同じまま問いと答えの印を付ける。HOME には最初の数枚、残りは「ほかの探索ログを開く」の窓。新しく置いたものから。
     ・棚（.shelf-group・.card-sub と、その下の木）：モジュール（一つの主題を一ページにまとめたページ）の置き場。主な入口ではなく一覧なので、カードにせず題を一行ずつ並べる。親の下の子は一段下げる。見出しは並びのページか親のページへのリンク。見出しと行のリンクには、リンクのカードと同じ行き先の印を薄く付ける（link-mark.css。2026-12-09）。「目次」「ポータル」の札や説明の文を付けない。
     ・棚の残り（button.shelf-more とモーダル #shelf-more-modal。src/ui/shelf-overflow.js）：一つの棚が 10 件を超えたら、先頭の 10 件だけを出し、残りを「その他（N 件）」から開く。件は木の行を上から数え、子も一件。並びの順は変えない。隠すのは JavaScript が付けるクラスだけにし、棚の HTML には全件を置いたまま（noscript と機械向けの読み取りで全件が読めるように）。
+    ・木の網羅：章のカード・棚・探索ログの窓をあわせた木に、pd/reader/ の独立ページを工事中も含めて全部置く（転送だけのページと、日本語版が木にある英語版は除く）。新しいページは今の群に入れ、どの群にも合わないものは、新しい群を作らず「このサイトについて」の章の棚「その他のページ」に置く。抜けは check.sh（pd/scripts/home-coverage-check.py）が止める（2026-12-10）。
     ・白いカード（.card.glow-card）：対象・射程・領域と、行動原理・環境適応・コミュニケーション。論の枠そのもので、リンクではない。白い地を敷いて、透明なカードと見分ける。直しは論の組み立ての判断。
     ・流れの図のコンテナ（figure.pd-flow）：定義の章の、題（「プロジェクトデザインのフロー」）と、デザインフローの図と、その添え書き（figcaption）。題は、白いカードと同じ形の h3 で、図の頭に置く（2026-12-08）。ほかの部品と役が違う：論の枠（白いカード）でも、入口（透明なカード）でも、案内の文でもなく、定義の動きを一枚の図として見せる。
       置き場は白いカードのすぐ下。容器の見た目は、すぐ上の白いカードと同じ形と白い地にし、クラス（.card.glow-card）を共有する。図は畳まずに出す。添え書きは小さめの字で、図の読み方（流れの向き・駆動源と下の端の見方・色と矢印の凡例・緑のラベル）だけを書く。語の定義の積み上げを流れとして並べない。
@@ -528,6 +529,7 @@
                             <li><a href="./reader/good-self-destruction.html" data-i18n-key="shelfItem.goodSelfDestruction">良いの自滅</a></li>
                             <li><a href="./reader/beauty.html" data-i18n-key="shelfItem.beauty">美とは</a></li>
                             <li><a href="./reader/self-stage-circle.html" data-i18n-key="shelfItem.selfStageCircle">能動・受動と Falling を、発達の円に置く（試し）</a></li>
+                            <li><a href="./reader/love-trajectory.html" data-i18n-key="shelfItem.loveTrajectory">私というアプリを、読めるようにした一年</a></li>
                         </ul>
                     </div>
                 </div>
@@ -560,8 +562,10 @@
                                     <li><a href="./reader/angle-rotation.html" data-i18n-key="shelfItem.angleRotation">三角関数から複素平面まで、回転を扱うための角度の話だった</a></li>
                                     <li><a href="./reader/euler-formula.html" data-i18n-key="shelfItem.eulerFormula">オイラーの式</a></li>
                                     <li><a href="./reader/fundamental-theorem-of-algebra.html" data-i18n-key="shelfItem.fundamentalTheoremOfAlgebra">代数学の基本定理</a></li>
+                                    <li><a href="./reader/man.html" data-i18n-key="shelfItem.man">人類の man</a></li>
                                 </ul>
                             </li>
+                            <li><a href="./reader/orthogonal-axis-tools.html" data-i18n-key="shelfItem.orthogonalAxisTools">直交する軸を扱っている道具たち</a></li>
                             <li><a href="./reader/subtraction-kinds.html" data-i18n-key="shelfItem.subtractionKinds">いろんな引き算</a></li>
                             <li class="shelf-group__parent"><a href="./reader/gravity-well.html" data-i18n-key="shelfItem.gravityWell">重力の井戸とは</a>
                                 <ul class="shelf-group__children">
@@ -569,6 +573,8 @@
                                     <li><a href="./reader/looking-closer.html" data-i18n-key="shelfItem.lookingCloser">細かく見ていくと、何が起きるか</a></li>
                                 </ul>
                             </li>
+                            <li><a href="./reader/zen-circle-hs.html" data-i18n-key="shelfItem.zenCircleHs">禅の円を、高校の数学で読む</a></li>
+                            <li><a href="./reader/julia-potential-hs.html" data-i18n-key="shelfItem.juliaPotentialHs">起業家の進み方と、ジュリア集合の式</a></li>
                         </ul>
                     </div>
                 </div>
@@ -615,10 +621,25 @@
                                     <li><a href="./reader/mintzberg-schools.html" data-i18n-key="shelfItem.mintzbergSchools">ミンツバーグの学派を、駆動源と創造の流れで見る</a></li>
                                 </ul>
                             </li>
-                            <li><a href="./reader/nonaka-complement.html" data-i18n-key="shelfItem.nonakaComplement">野中郁次郎の理想を目指すとき、どこに気をつけるか</a></li>
+                            <li class="shelf-group__parent"><a href="./reader/nonaka-complement.html" data-i18n-key="shelfItem.nonakaComplement">野中郁次郎の理想を目指すとき、どこに気をつけるか</a>
+                                <ul class="shelf-group__children">
+                                    <li><a href="./reader/nonaka-complement-hs.html" data-i18n-key="shelfItem.nonakaComplementHs">やさしく読む 野中の知識創造</a></li>
+                                </ul>
+                            </li>
                             <li><a href="./reader/business-design-syllabus.html" data-i18n-key="shelfItem.businessDesignSyllabus">Love駆動開発は、事業構想の授業になるか</a></li>
+                            <li><a href="./reader/project.html" data-i18n-key="shelfItem.project">プロジェクトとは</a></li>
+                            <li><a href="./reader/project-management.html" data-i18n-key="shelfItem.projectManagement">プロジェクトマネジメントとは</a></li>
+                            <li><a href="./reader/plan.html" data-i18n-key="shelfItem.plan">計画とは</a></li>
                             <li><a href="./reader/kousou.html" data-i18n-key="shelfItem.kousou">構想とは</a></li>
                             <li><a href="./reader/design.html" data-i18n-key="shelfItem.design">デザインとは</a></li>
+                            <li class="shelf-group__parent"><a href="./reader/method-design.html" data-i18n-key="shelfItem.methodDesign">プロジェクトの進め方をデザインする</a>
+                                <ul class="shelf-group__children">
+                                    <li><a href="./reader/method-stages.html" data-i18n-key="shelfItem.methodStages">メンバーの発達段階から、進め方をデザインする</a></li>
+                                    <li><a href="./reader/method-conditions.html" data-i18n-key="shelfItem.methodConditions">プロジェクト手法の適用条件</a></li>
+                                    <li><a href="./reader/method-frameworks.html" data-i18n-key="shelfItem.methodFrameworks">経営学の分析の枠組みを、いつ・どう使うか</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="./reader/debt.html" data-i18n-key="shelfItem.debt">負債とは</a></li>
                         </ul>
                         </div>
                         <div class="card-sub">
@@ -628,6 +649,7 @@
                                 <li><a href="./reader/comprehension-debt-term.html" data-i18n-key="shelfItem.comprehensionDebtTerm">理解負債とは</a></li>
                                 <li><a href="./reader/cognitive-surrender.html" data-i18n-key="shelfItem.cognitiveSurrender">認知の降伏とは</a></li>
                                 <li><a href="./reader/comprehension-debt.html" data-i18n-key="shelfItem.comprehensionDebt">昔から積もった理解負債は、AI で清算されるのか</a></li>
+                                <li><a href="./reader/shelf-ai-society.html" data-i18n-key="shelfItem.shelfAiSociety">AI 社会の諸問題</a></li>
                             </ul>
                         </div>
                     </div>
@@ -644,6 +666,7 @@
                                                         <li><a href="./reader/analogy.html" data-i18n-key="shelfItem.analogy">類推と、構造の類似を見抜く力</a></li>
                                                     </ul>
                                                 </li>
+                                                <li><a href="./reader/knowledge-trust.html" data-i18n-key="shelfItem.knowledgeTrust">知への信頼とは</a></li>
                                             </ul>
                                         </li>
                                         <li><a href="./reader/intelligence-structure.html" data-i18n-key="shelfItem.intelligenceStructure">知能は、どう分けられてきたか</a></li>
@@ -655,7 +678,11 @@
                                 <li><a href="./reader/decision-making.html" data-i18n-key="shelfItem.decisionMaking">意思決定とは</a></li>
                                 <li data-i18n-key="shelfItem.conjugateVector">共役のベクトルを当てる力（🚧 工事中）</li>
                                 <li><a href="./reader/soft-skills.html" data-i18n-key="shelfItem.softSkills">ソフトスキル・非認知能力とは</a></li>
-                                <li><a href="./reader/interpersonal-abilities.html" data-i18n-key="shelfItem.interpersonalAbilities">人と関わる力</a></li>
+                                <li class="shelf-group__parent"><a href="./reader/interpersonal-abilities.html" data-i18n-key="shelfItem.interpersonalAbilities">人と関わる力</a>
+                                    <ul class="shelf-group__children">
+                                        <li><a href="./reader/interpersonal-skills.html" data-i18n-key="shelfItem.interpersonalSkills">人間関係のスキル</a></li>
+                                    </ul>
+                                </li>
                                 <li><a href="./reader/thinking-dispositions.html" data-i18n-key="shelfItem.thinkingDispositions">思考を動かす構えと体力</a></li>
                                 <li><a href="./reader/inseparable-abilities.html" data-i18n-key="shelfItem.inseparableAbilities">思考・心理・身体知が分けられないところ</a></li>
                                 <li><a href="./reader/emerging-abilities.html" data-i18n-key="shelfItem.emergingAbilities">新しく注目されている能力</a></li>
@@ -672,10 +699,17 @@
                         <div class="card-sub">
                             <h4 class="card-sub__title"><a href="./reader/shelf-mind.html" data-i18n-key="doing.sub.emotional">心の動き</a></h4>
                             <ul class="shelf-group__list">
-                            <li><a href="./reader/emotion.html" data-i18n-key="shelfItem.emotion">感情とは</a></li>
+                            <li class="shelf-group__parent"><a href="./reader/emotion.html" data-i18n-key="shelfItem.emotion">感情とは</a>
+                                <ul class="shelf-group__children">
+                                    <li><a href="./reader/emotion-history.html" data-i18n-key="shelfItem.emotionHistory">感情は、どう言われてきたか</a></li>
+                                </ul>
+                            </li>
                             <li><a href="./reader/emotional-processing.html" data-i18n-key="shelfItem.emotionalProcessing">感情処理とは</a></li>
+                            <li><a href="./reader/self-other-boundary.html" data-i18n-key="shelfItem.selfOtherBoundary">自他境界とは</a></li>
+                            <li><a href="./reader/shelf-self.html" data-i18n-key="shelfItem.shelfSelf">自我を見るページ</a></li>
                             <li class="shelf-group__parent"><a href="./reader/developmental-stages.html" data-i18n-key="shelfItem.developmentalStages">発達段階とは</a>
                                 <ul class="shelf-group__children">
+                                    <li><a href="./reader/mind-state-words.html" data-i18n-key="shelfItem.mindStateWords">心の状態で言葉はどう誤解されるのか</a></li>
                                     <li><a href="./reader/stages-defense.html" data-i18n-key="shelfItem.stagesDefense">発達段階と心理的防衛機制</a></li>
                                     <li><a href="./reader/society-stages.html" data-i18n-key="shelfItem.societyStages">人類や社会に、発達段階はあるのか</a></li>
                                     <li data-i18n-key="shelfItem.psychologicalSafety"><a href="./reader/psychological-safety.html">心理的安全性とは</a></li>
@@ -684,6 +718,11 @@
                             </li>
                             <li class="shelf-group__parent"><a href="./reader/defense-mechanisms.html" data-i18n-key="shelfItem.defenseMechanisms">心理的防衛機制とは</a>
                                 <ul class="shelf-group__children">
+                                    <li class="shelf-group__parent"><a href="./reader/protected-holes.html" data-i18n-key="shelfItem.protectedHoles">恐れの種類とは</a>
+                                        <ul class="shelf-group__children">
+                                            <li><a href="./reader/fear-stages-personality.html" data-i18n-key="shelfItem.fearStagesPersonality">恐れから、発達段階と性格をつないでみる</a></li>
+                                        </ul>
+                                    </li>
                                     <li><a href="./reader/anxiety.html" data-i18n-key="shelfItem.anxiety">不安とは</a></li>
                                     <li class="shelf-group__parent"><a href="./reader/self-realization.html" data-i18n-key="shelfItem.selfRealization">自己実現とは</a>
                                         <ul class="shelf-group__children">
@@ -704,7 +743,9 @@
                                 </ul>
                             </li>
                             <li><a href="./reader/nondual.html" data-i18n-key="shelfItem.nondual">不二（非二元）とは</a></li>
+                            <li><a href="./reader/middle-voice.html" data-i18n-key="shelfItem.middleVoice">中動とは</a></li>
                             <li><a href="./reader/via-vulnerability.html" data-i18n-key="shelfItem.viaVulnerability">脆弱性から、全体を知る</a></li>
+                            <li><a href="./reader/psyche-asis.html" data-i18n-key="shelfItem.psycheAsis">心理の現状を、どう分析するか</a></li>
                         </ul>
                         </div>
                     </div>
@@ -820,6 +861,25 @@
                     <a href="./reader/about.html" class="repo-card repo-card--feature glow-link">
                         <span class="repo-card__title" data-i18n-key="section.aboutSite.link">このサイトについて</span>
                     </a>
+                </div>
+                <!-- その他のページ：上のどの棚の群にも合わない独立ページの置き場。新しい群を作らず、ここにまとめる（2026-12-10。網羅は pd/scripts/home-coverage-check.py が見る） -->
+                <div class="shelf-grid glow-text">
+                    <div class="shelf-group">
+                        <h3 class="shelf-group__title glow-heading"><span data-i18n-key="shelf.others">その他のページ</span></h3>
+                        <ul class="shelf-group__list">
+                            <li class="shelf-group__parent"><a href="./reader/site-evaluation.html" data-i18n-key="shelfItem.siteEvaluation">このサイトの評価</a>
+                                <ul class="shelf-group__children">
+                                    <li><a href="./reader/competency-frameworks.html" data-i18n-key="shelfItem.competencyFrameworks">公的な能力の枠組みで測った、このサイトの範囲</a></li>
+                                    <li><a href="./reader/kaken-map.html" data-i18n-key="shelfItem.kakenMap">科研費の審査区分で測った、このサイトの範囲</a></li>
+                                    <li><a href="./reader/material-checklist.html" data-i18n-key="shelfItem.materialChecklist">教材としての評価チェックシート</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="./reader/design-flow.html" data-i18n-key="shelfItem.designFlow">プロジェクトデザインのフロー</a></li>
+                            <li><a href="./reader/knowledge-map.html" data-i18n-key="shelfItem.knowledgeMap">間にある概念</a></li>
+                            <li><a href="./reader/reading-directions.html" data-i18n-key="shelfItem.readingDirections">Claude から LLM への申し送り</a></li>
+                            <li><a href="./reader/vibe-to-code.html" data-i18n-key="shelfItem.vibeToCode">Vibe to Code と並べて見る、pjdhiro のやり方</a></li>
+                        </ul>
+                    </div>
                 </div>
             </section>
 

@@ -43,6 +43,8 @@ run "pd：pjdhiro の言葉の出どころの印の書き方" python3 -I scripts
 # デザインフローの図：JSON が正本の md（pd/knowledge/research/home-flow-map/DESIGN-FLOW.md）と合うか、静的な写し（HOME・概論・図の独立ページ）が JSON と合うか（2026-12-09）
 run "pd：デザインフローの図の JSON が正本の md と合う" python3 -I pd/scripts/build-design-flow-json.py --check
 run "pd：デザインフローの図の静的な写し" node pd/scripts/build-design-flow-static.mjs --check
+# HOME の木（章のカード・棚・探索ログの窓）が pd/reader/ の独立ページを全部指しているか（工事中も含む。pjdhiro 2026-12-10）
+run "pd：HOME の木が独立ページを網羅" python3 -I pd/scripts/home-coverage-check.py
 run "pd：src の JavaScript の構文" bash -c 'git ls-files -z "pd/src/*.js" "pd/src/*.mjs" | xargs -0 -n1 node --check'
 run "pd：wiki の孤立ページ・不在の出典・旧用語" bash -c 'cd pd && node scripts/wiki-lint.mjs --check --quiet'
 run "pd：wiki が読めない原典を出典にしていない" bash -c 'cd pd && node scripts/wiki-access-lint.mjs'
