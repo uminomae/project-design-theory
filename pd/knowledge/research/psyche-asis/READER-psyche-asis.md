@@ -5,7 +5,7 @@
 <div class="reader-lead glow-card" id="pa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>目の前の人や自分の心は、いま、どんな状態にあるのか。pjdhiro が現場でそれを見るときのやり方を、本人の言葉を起点に並べたページです。あくまで一つの事例で、pjdhiro のやり方です。</p>
 <p>流れは五つです。止観で見る側の心を初期化し、相手に溶け込み、出来事をエニアグラムの型と健全さのレベルに照らし合わせ、現象を内部要因と外部要因に分け、力動の三つの軸でモデル化します。ここまでが分析です。</p>
-<p>このページは pjdhiro の素朴体験論です。🚧 工事中です。このページは現状分析までで、対処に役立つページは、関連リンクで紹介するだけです。</p>
+<p>このページは pjdhiro の素朴体験論です。🚧 工事中です。</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>このページは、診断の手引きでも、人を判定する手順書でもありません。分かったつもりになるのが、いちばん危うい使い方です。分からないまま曖昧さに耐えるほうが、健全です。</p>
@@ -25,20 +25,19 @@ pjdhiro のやり方は、五つの見方を重ねるものです。
 <li>要因に分ける：現象を、恐れの種類や耐性などの内部要因と、環境などの外部要因に分ける</li>
 <li>モデル化する：力動の三つの軸に単純化して、扱いやすくする</li>
 </ol>
-ここまでが分析です。どの見方にも、このサイトに詳しい独立ページがあります。
+ここまでが分析です。
 </div>
 
-<details><summary>要点 — 初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する・対処に役立つページ・読み違えやすいところ</summary>
+<details><summary>要点 — 初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する・読み違えやすいところ</summary>
 
 <div class="tablefit cols-2">
 
-| 初期化する | 止観で、見る側の心を 0 にする。そこからの差分（1 が立ったところ）を見る。忍術の正心と、本質は同じ（pjdhiro の見方） |
+| 初期化する | 止観で、見る側の心を 0 にする。そこからの差分（1 が立ったところ）を見る |
 |---|---|
 | 溶け込む | 自分と相手の境を薄くして、相手に溶け込む。ラポールの形成のようなもの。いったん溶け込み、あとで戻って分けて見る |
 | 照らし合わせる | 発言や行動などの出来事を、エニアグラムの九つの型（根の恐れと囚われ）と、型の中の九つの健全さのレベルを掛けた、81 の状況と照らし合わせる。近い状況は一つに限らない。心の隙と呼べそうな欲と恐れを、防衛も含めて見抜く |
 | 要因に分ける | 分析の芯。現象を、恐れの種類（守りたい穴）や耐性などの内部要因と、環境などの外部要因に分け、情報処理と感情処理のいまの状況を推測する。推測したものは推測と明記する |
 | モデル化する | 「悪と弱」「防衛と制御」「自と他」の三つの軸のモデルに単純化・抽象化して、扱いやすくする |
-| 対処に役立つページ | このページは現状分析まで。対処（受容する、不安とともにあることを支える、など）に役立つページは、関連リンクで紹介するだけ |
 | 読み違えやすいところ | 五つを手順と読むこと。溶け込むことを、戻らない融合と読むこと。型を人の種類と、レベルを人の格付けと読むこと。推測した状況を、事実と読むこと |
 
 </div>
@@ -52,8 +51,6 @@ pjdhiro のやり方は、五つの見方を重ねるものです。
 <a id="pa-flow"></a>目の前の一人の心が、いまどんな状態にあるのか。pjdhiro は、自分のやり方を、こう書いています。
 
 <strong>pjdhiro のやり方：</strong>まず止観で bzero() しておく。ラポールのように溶け込む。<!--出どころ:発言 2026-12-10-->エニアグラムで 81 種の状況に照らし合わせる。心の穴・脆弱性と耐性・ストレスなどの圧力負荷から、情報処理や感情処理の状況を推測。それを力動の 3 軸で因子に分解。ここまで分析。<!--出どころ:付箋 i202612100222109ob-->
-
-次の五つの章で、一つずつ見ます。
 
 #### 正解ではなく、現場の知恵
 
@@ -82,13 +79,6 @@ pjdhiro は、止観を二つのものにたとえています。
 
 - **C 言語の bzero() 関数**：メモリーの領域を、すべて 0 で埋める
 - **静かな海面**：一か所だけ立った白波にも、すぐ気づける
-
-#### なぜ要るのか
-
-- 心を、いったん 0 に初期化する
-- どこかに 1 が立つと、変化として見分けやすい
-- 荒れた海では、白波と渦だらけで、どれがどれだか分からない
-- 分かるのは、相手と自分の状態の変化だけ
 
 #### 忍術では、正心
 
@@ -126,21 +116,17 @@ pjdhiro は、止観を二つのものにたとえています。
 - あとで戻り、自分の感じと相手の感じを分けて見る
 - 溶け込んでも戻れることが、耐性の一つ（[耐性に重なるもの](#pa-load)の「自分と他人の境を、どこまで分けられているか」）
 
-溶け込むだけでは、相手の感情に巻き込まれているのか、共感しているのかが、曖昧なままです。分けて見ることで、溶け込んで感じたものが、次の章からの分析の材料になります。
-
 <details><summary>忍術では</summary>
 
 忍術にも、相手の好むところから入って近しくなる教えがあります。『萬川集海』の身虫の術（次の章で紹介）には、相手の好むことを察し、その好む道を通して交わりを厚くし、少しずつ心の底を聞いていく、という条があります（<a href="https://www.digital.archives.go.jp/item/4351711">写本の画像</a>）。
 
 </details>
 
-#### 境の融け具合と、相手の安心
-
-境が融けていても、相手が安心できるかどうかで、起きることは変わります。pjdhiro は、境の融け具合と相手の安心の組み合わせを、自分の感情のメタ認知の図に描いています。
+#### 自他の境と、共感
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="self-other-boundary.html#sb-combination">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">自他境界とは：境界の融け具合と、相手の安心</span><span class="reader-linkcard__sub">境が融けているか硬いかと、相手が安心できるかの、四つの組み合わせ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-other-boundary.html</span></span>
+<a class="reader-linkcard glow-link" href="self-other-boundary.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">自他境界とは</span><span class="reader-linkcard__sub">溶け込んだあと、自分の感情と人の感情を分けるときに</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-other-boundary.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="empathy.html#em-misunderstanding">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">共感とは：誤解は、どこで生まれるのか</span><span class="reader-linkcard__sub">同じ出来事を、共感と呼ぶ人と、巻き込まれと呼ぶ人がいる。その食い違い</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/empathy.html</span></span>
@@ -166,14 +152,10 @@ pjdhiro は、止観を二つのものにたとえています。
 
 <!--FIGURE:enneagram-9x9-->
 
-升の題は、斜めの線より左上にだけ入れ、右下は省いています。全部は、出典の畳みにある日本語の本で読めます。
-
 #### 照らし合わせるときに見ること
 
 - いま、どの恐れが強く出ているか
 - その囚われが、どのくらい強いか（どのレベルか）
-
-照らし合わせた結果は、その人の、その時の状況です。人を 81 の種類に分けるのではありません。
 
 #### 忍術では、身虫の術
 
@@ -188,8 +170,6 @@ pjdhiro は、止観を二つのものにたとえています。
 - 八か条はおおよそのもので、その人の心の底を考えて、謹んで定めよ、と結ぶ
 
 （<a href="https://www.digital.archives.go.jp/item/4351711">陽忍の巻の写本の画像</a>）
-
-ここで重ねるのは、見定める所だけです。
 
 </details>
 
@@ -255,14 +235,12 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 - 圧が耐性を超えていれば、言葉の受け取り方も、感情の扱い方も、防衛の側へ寄るかもしれない
 - 発達の段階によっても、何が脅威に見え、どう守るかが変わる（段階ごとの不安と防衛は、前の章の小窓に）
 
-推測したものは、事実ではありません。
-
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="fear-stages-personality.html#守りたい穴ごとに同じ言葉はどう聞こえるか">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">守りたい穴ごとに、同じ言葉はどう聞こえるか</span><span class="reader-linkcard__sub">同じ言葉が、穴ごとにどう届くかを試しに組んだ表。強い圧のもとで前の反応に戻るときの仮説も、同じページにあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="mind-state-words.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか</span><span class="reader-linkcard__sub">推測を、原典の記述と一対に並べる形の見本</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか</span><span class="reader-linkcard__sub">同じ言葉が、発達の段階ごとに、どう受け止められるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="emotional-processing.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/emotional-processing.png" alt="" width="1200" height="630" loading="lazy">
@@ -289,10 +267,6 @@ pjdhiro は、メタ認知を、次のように見ています。<!--出どこ�
 - 感情を指さすには、ある程度の対象化のスキルが要る
 - [止観](#pa-zero)で鍛えられ、止観で認知する
 
-#### いま何を見ているかを、意識する
-
-見る先は、他者のことも、環境のことも、自己のこともあります。いまどれを見ているかを、意識しておきます。
-
 #### 三つの軸を、ひと続きに読む
 
 pjdhiro は、三つの軸を、次のひと続きの流れとして読んでいます。
@@ -317,13 +291,6 @@ pjdhiro は、三つの軸を、次のひと続きの流れとして読んでい
 
 pjdhiro は、穴と恐れと防衛が、心のプログラムコードのように整理されていると、知識・情報として記号的に分離するのが楽になる、と見ています。それは、感情メタ認知という技術でもあります。<!--出どころ:発言 2026-12-10-->
 
-#### モデルにすると、経路の分かれ目が見える
-
-同じ不快から出発しても、どこで分かれたかを見比べられます（試作の例）。
-
-- 言い返して、弱さを守る
-- 支えを受け取って、自分の失敗を扱う
-
 #### ただし、記号で分けるだけでは足りない
 
 pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-10-->
@@ -331,8 +298,6 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 - 防衛は、恋のような感情でもあります。恋にも、防衛のような面があります
 - だから、記号で情報処理するだけでは、足りません
 - 体験なしに、文章だけで知識・情報を得た人の分析は、知性化という自分の防衛に使われてしまう場合があります
-
-たとえるなら、恋愛を知識だけで学んでも意味がない、ということです。知っているだけでは役に立たないことに、注意が必要です。鍛え方は、第一章の「[鍛え方](#pa-train)」にあります。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../content/experiments/emotion-sphere.html#visual-trial-title">
@@ -346,9 +311,7 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 
 <!--TURN-->
 
-<a id="pa-analysis-end"></a>ここまでで、五つの見方を重ねて、心の現状を分析しました。得られるのは、その人の、その時の状態の見立てです。次に見たときには、変わっているかもしれません。分かるのは状態の変化で、その人が何者かではありません。
-
-pjdhiro は、五つで分析を止めています。対処に役立つページは、次の関連リンクで紹介します。
+<a id="pa-analysis-end"></a>ここまでで、五つの見方を重ねて、心の現状を分析しました。
 
 <!--/TURN-->
 
@@ -356,7 +319,7 @@ pjdhiro は、五つで分析を止めています。対処に役立つページ
 
 <!--OPEN-->
 
-<a id="pa-response"></a>このページは、現状分析までです。分析のあとの対処には、たとえば、受容すること、不安とともにあることを支えることがあります。<!--出どころ:発言 2026-12-10--> 対処に役立つページを、関連リンクとして紹介します。
+<a id="pa-response"></a>分析のあとの対処には、たとえば、受容すること、不安とともにあることを支えることがあります。<!--出どころ:発言 2026-12-10--> 対処に役立つページを、関連リンクとして紹介します。
 
 <strong>pjdhiro の場合：</strong>コピーするかのように、自他境界を超えて融合的な状態で感じるものを、自らのもののように消化する、という対処をしています。消化は、受容などの、なるべく健全な制御で行います。それが良いのかは分かりませんが、読者の参考になれば。<!--出どころ:発言 2026-12-10-->
 
@@ -382,4 +345,4 @@ pjdhiro は、五つで分析を止めています。対処に役立つページ
 
 ## このページの作り方
 
-このページは、pjdhiro が自分のやり方を書いた言葉（最初の章のカード）を起点に、Claude が、すでにある読み物の材料を集めて書いています。止観の次の「溶け込む」の段と、忍術の正心・身虫の術との重なりは、pjdhiro があとから足した見方です。原典は、ほかの読み物で本文を確かめたものと、このページで写本の画像を照らしたもの（『萬川集海』の正心第一と身虫之術）だけを引いています。第四章の図の升の題（斜めの線より左上の 28）は、Riso & Hudson (1996) の型の章の、各レベルの節の見出しと照らして入れました（2026-12-10）。
+このページは、pjdhiro が自分のやり方を書いた言葉（最初の章のカード）を起点に、Claude が、すでにある読み物の材料を集めて書いています。原典は、ほかの読み物で本文を確かめたものと、このページで写本の画像を照らしたもの（『萬川集海』の正心第一と身虫之術）だけを引いています。第四章の図の升の題（斜めの線より左上の 28）は、Riso & Hudson (1996) の型の章の、各レベルの節の見出しと照らして入れました（2026-12-10）。
