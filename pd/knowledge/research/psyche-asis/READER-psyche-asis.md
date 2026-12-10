@@ -305,6 +305,8 @@ ICD-11 の分類を紹介した論文は、重さと特性を分けた理由を�
 
 </details>
 
+<details><summary>補足 — 三つを重ねて使うときのイメージ</summary>
+
 三つを重ねて使うときのイメージに近いものとして、次のページもあります。<!--出どころ:発言 2026-12-10-->
 
 <div class="reader-linkcards">
@@ -312,6 +314,8 @@ ICD-11 の分類を紹介した論文は、重さと特性を分けた理由を�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">守りたい穴ごとに、同じ言葉はどう聞こえるか</span><span class="reader-linkcard__sub">同じ言葉が、穴ごとにどう届くかを試しに組んだ表。強い圧のもとで前の反応に戻るときの仮説も、同じページにあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html</span></span>
 </a>
 </div>
+
+</details>
 
 <details><summary>出典</summary>
 
