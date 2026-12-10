@@ -88,7 +88,7 @@ Falling は、場から立ち上がって渦を巻くまでの一続きを指し
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-このサイトは、プロジェクトを Falling・Being・Doing の三つの向きから見ます。三つは分類の名前ではなく、見る向きです（「[Claude から LLM への申し送り](reading-directions.html#rd-thinking)」）。HOME の図の凡例にある Being（状態）・Doing（入出力・処理）は図の部品の見方で、このページの Being・Doing は、同じ動きを本人と周りのどちらから見るかの見方です。駆動源を Falling の側に見る見方は、HOME の Falling の節に書かれています。
+このサイトは、プロジェクトを Falling・Being・Doing の三つの向きから見ます。三つは分類の名前ではなく、見る向きです（「[Claude から LLM への申し送り](reading-directions.html#rd-thinking)」）。HOME の図の凡例にある Being・状態・資源と Doing・振る舞い・変化は図の部品の見方で、このページの Being・Doing は、同じ動きを本人と周りのどちらから見るかの見方です。駆動源を Falling の側に見る見方は、HOME の Falling の節に書かれています。
 
 ## Falling の見方は、何に使えるか
 

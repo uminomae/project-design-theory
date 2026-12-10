@@ -16,8 +16,8 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 - 骨格から外す文字：Love の場合＝
 - 題（日本語）：pjdhiro の素朴体験
 - 題（英語）：pjdhiro's naive experience
-- 説明（日本語）：プロジェクトデザインのフローと同じ骨格の図に、pjdhiro の見方を置いたもの。自分の枠では、入力・処理・出力の段ごとに頭・心・身体の三つの円が重なり、自分の出力はハンドラ・ジョブ・作業（構想する・設計する・実行する）へ進み、そこから環境へ出る。上に駆動源（動機）がある。段のそばの緑のラベルは、公開ページのカードにある pjdhiro の言葉への入口で、押すとカードの言葉とページの概要を小窓で見せる。
-- 説明（英語）：The same frame as the flow of project design, with pjdhiro's own views placed on it. Inside the self, head, heart, and body overlap at each stage of input, processing, and output; the self's output goes to the handler / job / work (envision, design, execute), and from there to the environment. Above sits the driving source (motive). The green labels by each stage lead to cards of pjdhiro's words on this site; clicking one shows the card and a summary of the page.
+- 説明（日本語）：プロジェクトデザインのフローと同じ骨格の図に、pjdhiro の見方を置いたもの。自分の枠では、入力・処理・出力の段ごとに頭・心・身体の三つの円が重なり、自分の出力は作業（構想する・設計する・実行する）へ進み、そこから環境へ出る。上に駆動源（動機）がある。段のそばの緑のラベルは、公開ページのカードにある pjdhiro の言葉への入口で、押すとカードの言葉とページの概要を小窓で見せる。
+- 説明（英語）：The same frame as the flow of project design, with pjdhiro's own views placed on it. Inside the self, head, heart, and body overlap at each stage of input, processing, and output; the self's output goes to the work (envision, design, execute), and from there to the environment. Above sits the driving source (motive). The green labels by each stage lead to cards of pjdhiro's words on this site; clicking one shows the card and a summary of the page.
 
 ## 文字とリンク
 
@@ -41,8 +41,8 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | …ずっとデバッグしてる。自分を。↗ | …I keep debugging. Myself.↗ | reader/love-driven-dev.html#ldd-debug | 270 | 530 |  | 10 |  |  | middle |  |  | 見方 | 野心的で創造的なことをするために、ずっとデバッグしてる。自分を。リファクタリングのような、「”私”というアプリ」の挙動一致を目指すコードのような。テスト駆動開発とも。それは、セキュリティを高めてるとも言える。侵入してこないように。ハックされないよう。リアルが。 |
 | 「考えて決める」だけの行動の軸と<br>直交するように、存在の虚軸があるかもしれない。↗ | Orthogonal to the axis of only “thinking and deciding,”<br>there may be an imaginary axis of being.↗ | reader/gravity-love.html#gl-hypothesis | 270 | 550 |  | 10 |  |  | middle |  |  | 見方 | 「考えて決める」だけの行動の軸と直交するように、存在の虚軸があるかもしれない。コサイン 90 度のような、ゼロの点。 |
 | me は、I から見て乾いていた↗ | Seen from I, the me was dry↗ | reader/to-james.html#tj-composite | 64 | 60 |  | 11 |  |  |  |  |  | 見方 | 今のところ、me の側は、I から見て乾いていました。I 単独で暖かさを生んでいると思う論拠です。 |
-| 多軸の価値を z 方向に押す↗ | Pushing many-axis values along z↗ | reader/love-driven-dev.html#ldd-scenes | 200 | 468 |  | 10 |  |  | end |  |  | 見方 | 私の個性として、営利と非営利の両方を睨んでる。ファイナンスと会計は基礎として持っています。また、レーダーチャートのような多軸の価値をz方向に押すようにプロジェクトの意思決定をする。価値に対する価値観が少し多軸かもしれません。 |
-| 起業家自身を回転させる↗ | Rotating the entrepreneur themself↗ | reader/julia-potential.html#jp-square | 200 | 481 |  | 10 |  |  | end |  |  | 見方 | 起業家自身を回転させる、とは、周囲から見ると、「人に会って決める」を繰り返す、のようなシンプルな繰り返しに見える。でもそれは、認知できるものとしてそうで、実際は認知し得ないものも含まれるし、その存在は言語化できずに、認知されるものだけが切り取られる。 |
+| 多軸の価値を z 方向に押す↗ | Pushing many-axis values along z↗ | reader/love-driven-dev.html#ldd-scenes | 200 | 481 |  | 10 |  |  | end |  |  | 見方 | 私の個性として、営利と非営利の両方を睨んでる。ファイナンスと会計は基礎として持っています。また、レーダーチャートのような多軸の価値をz方向に押すようにプロジェクトの意思決定をする。価値に対する価値観が少し多軸かもしれません。 |
+| 起業家自身を回転させる↗ | Rotating the entrepreneur themself↗ | reader/julia-potential.html#jp-square | 200 | 494 |  | 10 |  |  | end |  |  | 見方 | 起業家自身を回転させる、とは、周囲から見ると、「人に会って決める」を繰り返す、のようなシンプルな繰り返しに見える。でもそれは、認知できるものとしてそうで、実際は認知し得ないものも含まれるし、その存在は言語化できずに、認知されるものだけが切り取られる。 |
 | 瞑想は bzero()↗ | Meditation is bzero()↗ | reader/shikan.html#sk-pjdhiro | 340 | 228 |  | 10 |  |  |  |  |  | たとえ | 瞑想は C 言語の bzero() 関数、memset(0) のようなものです。変化があるかないかを識別しやすくする。雑念のようなものが立てる 1 をポーリングするような。止観はそんな感じです。 |
 | 観る私と観られる私が同じになる↗ | Watcher and watched become one↗ | reader/metacognition.html#mc-self-object | 340 | 242 |  | 10 |  |  |  |  |  | 見方 | メタ認知とは、自分を分けていく作業でもあるはずです。止観して、自分の中を対象として指さすように観ていくと、最後に観察する私が残る。それすらも観ようとするところから、観る私と観られる私が同じになる。分けられなくなる。 |
 | 生存とは別の、信頼の信号↗ | A trust signal, apart from survival↗ | reader/love-driven-dev.html#人は生存と信頼の信号で世界を切り取る | 340 | 256 |  | 10 |  |  |  |  |  | 見方 | 多分、人間には信頼の信号を処理するような系があって重視されてる。物質的な生存とは別の。自殺もできるくらい。 |
@@ -53,7 +53,7 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 | 脆弱性の数だけ、防衛の岩と渦↗ | Rocks and vortices of defense↗ | reader/stages-defense.html#守りたい穴を仮に五つに束ねてみる | 334 | 304 |  | 10 |  |  |  |  |  | 見方 | 海面に、脆弱性の数だけ防衛の岩があって、その数だけ複雑な波と渦が現れる。いちばん大きな目立つ渦に、パーソナリティ障害の名前で呼びたいものが現れるだろうが、そのほかにもたくさんの渦があるだろう。パーソナリティ障害が併発するというのは、そういうことだと思います。 |
 | 性格は、心理防衛の傾向とも↗ | Personality as defense tendency↗ | reader/personality.html#overview | 334 | 317 |  | 10 |  |  |  |  |  | 見方 | 性格は、心理防衛の強弱・傾向とも言えます。人には、ある瞬間の心理パターン（感情処理ライブラリのメソッド・関数のような）があって、それを不断に用いている。同じような状況で同じパターンの処理がされているように見えるので性格と呼ばれる偏りになる。家や職場、年齢が上か下か、などで、性格の印象は異なるはずです。 |
 
-### ハンドラと、入力・出力
+### 作業と、入力・出力
 
 | 日本語 | 英語 | 行き先 | x | y | xEn | 字 | 英字 | 太さ | 寄せ | 淡さ | 役 | 見出し | 言葉 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -68,5 +68,5 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 
 | 日本語 | 英語 | 行き先 | x | y | xEn | 字 | 英字 | 太さ | 寄せ | 淡さ | 役 | 見出し | 言葉 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 創造とは、波間の渦のよう↗ | Creation is like a vortex between waves↗ | cs/reader/wave-vortex.html | 792 | 630 |  | 11 |  |  | end |  |  | 直観 | 「宇宙が海の渦のような現象でできている」「創造とは波間の渦のよう」 |
-| 禅は、単位円のようなものを表す↗ | Zen expresses something like the unit circle↗ | reader/euler-unfolded.html#eo-zen | 792 | 648 |  | 10 |  |  | end |  |  | 見方 | 禅は単位円のようなものを表してると、勝手に思ってた。 |
+| 創造とは、波間の渦のよう↗ | Creation is like a vortex between waves↗ | cs/reader/wave-vortex.html | 792 | 639 |  | 11 |  |  | end |  |  | 直観 | 「宇宙が海の渦のような現象でできている」「創造とは波間の渦のよう」 |
+| 禅は、単位円のようなものを表す↗ | Zen expresses something like the unit circle↗ | reader/euler-unfolded.html#eo-zen | 792 | 653 |  | 10 |  |  | end |  |  | 見方 | 禅は単位円のようなものを表してると、勝手に思ってた。 |

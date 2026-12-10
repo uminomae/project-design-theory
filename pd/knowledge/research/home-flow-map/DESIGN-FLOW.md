@@ -9,6 +9,7 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 - 文字の前後の空白を残したい欄は、`` ` `` で囲む（囲みは JSON に入らない）。
 - 座標は図の中の点（左上が 0。幅 880・高さ 710）。空の欄は、描く JS の既定の値になる。
 - 文字とリンクの表の列：x・y は文字の位置、xEn は英語の画面だけの x。字は文字の大きさ、英字は英語の画面だけの大きさ。太さは文字の太さ（700 が太字）。寄せは start（既定）・middle・end。淡さは 0〜1。役の sample は凡例の見本。行き先（サイトの根から見たページ）を書いた行は緑のリンクになり、押すとまずモーダルで行き先の概要を見せる。
+- 図の語（2026-12-10・pjdhiro）：凡例は Being・状態・資源／Doing・振る舞い・変化、自分の段は入力・処理・出力（投入・活動・産出）、環境から自分へは変化・イベント、枠は作業（中にフィードバック・改善の矢印とメタ〔再帰・入れ子〕の注記）、作業へは要求・環境へは応答、外部・環境、全体（システム）。英語は対応する短い語。
 - 置き方の決まり（どのページを図に置くか、どこに置くか）は、`pd/index.html` の `<head>` のコメント「HOME の組み立ての決まり」の流れの図の段にある。
 
 ## 図の設定
@@ -17,8 +18,8 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 - minWidth：600
 - 題（日本語）：プロジェクトデザインのフロー
 - 題（英語）：The flow of project design
-- 説明（日本語）：プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。自分の出力はハンドラ・ジョブ・作業（構想する・設計する・実行する）へ進み、そこから出力として環境へ出る。環境からの入力は、自分にもハンドラにも入る。上に駆動源（動機）があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造とはなどの全体にかかる見方を置く。円と箱は Being（状態）、矢印は Doing（入出力・処理）。緑のラベルはサイトのページへのリンク。
-- 説明（英語）：The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output, and three arrows lead from one stage to the next. The self's output goes to the handler / job / work (envision, design, execute), which sends output to the environment. Input from the environment reaches both the self and the handler. Above sits the driving source (motive); when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cover the whole, such as creation. Circles and boxes are Being (state); arrows are Doing (input/output, processing). Green labels link to pages on this site.
+- 説明（日本語）：プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へフィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（メタ。再帰・入れ子）。上に駆動源（動機）があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造とはなどの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。
+- 説明（英語）：The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (envision, design, execute), which sends a response to the environment. Inside the work, a feedback / improvement arrow returns from execute to design. The same flow nests inside the work (meta: recursion, nesting). Above sits the driving source (motive); when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site.
 
 ## 形
 
@@ -54,11 +55,12 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | `M270 379 V427` |  |  |
 | `M650 411 V428` |  |  |
 | `M650 465 V482` |  |  |
+| `M626 483 V466` |  | フィードバック・改善（作業の中で、実行から設計へ） |
 | `M796 186 H332` | 2 | 環境からの入力（自分へ） |
-| `M650 186 V359` | 2 | 環境からの入力（ハンドラへ） |
+| `M650 186 V359` | 2 | 環境からの入力（作業へ・要求） |
 | `M690 128 V183` | 2 | 駆動源から入力へ |
-| `M330 448 H596` | 2 | 自分の出力からハンドラへ |
-| `M704 448 H796` | 2 | ハンドラから環境への出力 |
+| `M330 448 H596` | 2 | 自分の出力から作業へ |
+| `M704 448 H796` | 2 | 作業から環境への出力（応答） |
 | `M330 673 H366` | 2 | 凡例 |
 
 ## 文字とリンク
@@ -95,10 +97,13 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | 心 | Heart |  | 306 | 426 |  | 11 |  |  | middle | 0.75 |  |
 | 身体 | Body |  | 270 | 484 |  | 11 |  |  | middle | 0.75 |  |
 | 入力 | Input |  | 200 | 212 |  | 13 |  | 600 | end | 0.7 |  |
+| （投入） | (inputs) |  | 200 | 226 |  | 10 |  |  | end | 0.7 |  |
 | 処理 | Processing |  | 200 | 332 |  | 13 | 11 | 600 | end | 0.7 |  |
+| （活動） | (activities) |  | 200 | 346 |  | 10 |  |  | end | 0.7 |  |
 | 出力 | Output |  | 200 | 452 |  | 13 |  | 600 | end | 0.7 |  |
-| 意思決定とは↗ | Decision-making↗ | reader/decision-making.html | 200 | 468 |  | 10 |  |  | end |  |  |
-| 認知 | Cognition |  | 420 | 179 |  | 11 |  |  | middle |  |  |
+| （産出） | (outputs) |  | 200 | 466 |  | 10 |  |  | end | 0.7 |  |
+| 意思決定とは↗ | Decision-making↗ | reader/decision-making.html | 200 | 481 |  | 10 |  |  | end |  |  |
+| 変化・イベント | Change / event |  | 420 | 179 |  | 11 |  |  | middle |  |  |
 | 身体や神経の信号 | Body and nerve signals |  | 420 | 202 |  | 10 |  |  | middle | 0.85 |  |
 | 止観とは↗ | Shikan↗ | reader/shikan.html | 340 | 228 |  | 10 |  |  |  |  |  |
 | 発達段階とは↗ | Developmental stages↗ | reader/developmental-stages.html | 340 | 242 |  | 10 |  |  |  |  |  |
@@ -113,22 +118,25 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | 心の動きを見るページ↗ | `Movements of the mind↗` | reader/shelf-mind.html | 334 | 317 |  | 10 |  |  |  |  |  |
 | 心理的安全性とは↗ | Psychological safety↗ | reader/psychological-safety.html | 334 | 330 |  | 10 |  |  |  |  |  |
 
-### ハンドラと、入力・出力
+### 作業と、入力・出力
 
 | 日本語 | 英語 | 行き先 | x | y | xEn | 字 | 英字 | 太さ | 寄せ | 淡さ | 役 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| ハンドラ・ジョブ・作業 | Handler / job / work |  | 650 | 549 |  | 12 | 11 | 700 | middle |  |  |
+| 作業 | Work |  | 650 | 549 |  | 12 | 11 | 700 | middle |  |  |
 | 構想する | Envision |  | 650 | 398 |  | 12 | 11 | 700 | middle |  |  |
 | 設計する | Design |  | 650 | 452 |  | 12 | 11 | 700 | middle |  |  |
 | 実行する | Execute |  | 650 | 506 |  | 12 | 11 | 700 | middle |  |  |
+| メタ（再帰・入れ子） | Meta (nesting) |  | 706 | 549 |  | 9 |  |  |  | 0.85 |  |
+| フィードバック・<br>改善 | Feedback /<br>improvement |  | 596 | 474 |  | 9 |  |  | end |  |  |
 | 構想とは↗ | Envisioning↗ | reader/kousou.html | 595 | 414 |  | 10 |  |  | end |  |  |
 | デザインとは↗ | Design↗ | reader/design.html | 595 | 428 |  | 10 |  |  | end |  |  |
 | 入力 | Input |  | 745 | 176 |  | 11 |  | 600 | middle |  |  |
-| リクエスト | Request |  | 656 | 215 |  | 11 |  |  |  |  |  |
+| 要求 | Request |  | 656 | 215 |  | 11 |  |  |  |  |  |
 | AI 社会の諸問題↗ | Problems of the AI society↗ | reader/shelf-ai-society.html | 656 | 229 |  | 10 |  |  |  |  |  |
 | 出力 | Output |  | 750 | 438 |  | 11 |  | 600 | middle |  |  |
-| アウトプット | Outputs |  | 750 | 464 |  | 10 |  |  | middle |  |  |
-| アウトカム | Outcomes |  | 750 | 478 |  | 10 |  |  | middle |  |  |
+| 応答 | Response |  | 750 | 464 |  | 11 |  |  | middle |  |  |
+| アウトプット | Outputs |  | 750 | 478 |  | 9 |  |  | middle | 0.85 |  |
+| アウトカム | Outcomes |  | 750 | 490 |  | 9 |  |  | middle | 0.85 |  |
 | 環境適応（経営学・PMBOK など） | Adaptation (management, PMBOK) |  | 650 | 580 |  | 9 |  |  | middle |  |  |
 | 経営学と金融を見るページ↗ | `Management science and finance↗` | reader/shelf-org.html | 650 | 595 |  | 10 |  |  | middle |  |  |
 | プロジェクトマネジメントとは↗ | Project management↗ | reader/project-management.html | 650 | 610 |  | 10 |  |  | middle |  |  |
@@ -137,21 +145,22 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 
 | 日本語 | 英語 | 行き先 | x | y | xEn | 字 | 英字 | 太さ | 寄せ | 淡さ | 役 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 環境 | Environment |  | 828 | 64 |  | 15 | 9 | 700 | middle |  |  |
+| 外部・<br>環境 | External /<br>environment |  | 828 | 64 |  | 13 | 9 | 700 | middle |  |  |
 
 ### 環境の側の見方（駆動源のそば・環境の枠のそば）
 
 | 日本語 | 英語 | 行き先 | x | y | xEn | 字 | 英字 | 太さ | 寄せ | 淡さ | 役 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Falling とは↗ | Falling↗ | reader/falling.html | 723 | 98 |  | 10 |  |  |  |  |  |
-| 創造とは（cs）↗ | Creation (cs)↗ | cs/ | 792 | 630 |  | 11 |  |  | end |  |  |
-| 数と回転を見るページ↗ | Numbers and rotation↗ | reader/shelf-number.html | 792 | 648 |  | 10 |  |  | end |  |  |
+| 全体（システム） | The whole (system) |  | 792 | 624 |  | 10 |  |  | end | 0.85 |  |
+| 創造とは（cs）↗ | Creation (cs)↗ | cs/ | 792 | 639 |  | 11 |  |  | end |  |  |
+| 数と回転を見るページ↗ | Numbers and rotation↗ | reader/shelf-number.html | 792 | 653 |  | 10 |  |  | end |  |  |
 
 ### 凡例
 
 | 日本語 | 英語 | 行き先 | x | y | xEn | 字 | 英字 | 太さ | 寄せ | 淡さ | 役 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 箱・円＝Being（状態） | Boxes and circles = Being (state) |  | 54 | 678 |  | 12 |  |  |  |  |  |
-| 矢印＝Doing（入出力・処理） | Arrows = Doing (input/output, processing) |  | 374 | 678 |  | 12 |  |  |  |  |  |
+| 円・箱＝Being・状態・資源 | Circles and boxes = Being / state / resource |  | 54 | 678 |  | 12 |  |  |  |  |  |
+| 矢印＝Doing・振る舞い・変化 | Arrows = Doing / behavior / change |  | 374 | 678 |  | 12 |  |  |  |  |  |
 | ページ名↗ | Page name↗ |  | 26 | 700 |  | 12 |  |  |  |  | sample |
 | ＝サイトのページ（押すと開く） | = a page on this site (click to open) |  | 100 | 700 |  | 12 |  |  |  |  |  |

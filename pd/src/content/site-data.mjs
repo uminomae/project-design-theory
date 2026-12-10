@@ -188,7 +188,7 @@ export const TRANSLATIONS = {
     "overview.p2":
       "このサイトでは、対象・射程・領域で枠を決め、思考のフロー・経験のフロー・心理のフローの視点で整理しています。",
     "overview.flow.title": "プロジェクトデザインのフロー",
-    "overview.flow.cap": "自分（頭・心・身体）から、ハンドラ・ジョブ・作業（構想する・設計する・実行する）を通って、環境へ出る流れです。上に駆動源があります。円と箱は Being（状態）、矢印は Doing（入出力・処理）です。緑のラベルはサイトのページで、押すと開きます。",
+    "overview.flow.cap": "自分（頭・心・身体）から、作業（構想する・設計する・実行する）を通って、外部・環境へ出る流れです。上に駆動源があります。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化です。緑のラベルはサイトのページで、押すと開きます。",
     "overview.naive.title": "pjdhiro の素朴体験",
     "repo.gairon": "プロジェクトデザイン概論",
     "repo.gaironDesc":
@@ -552,7 +552,7 @@ export const TRANSLATIONS = {
     "overview.p2":
       "On this site, we set the frame with the objects, scope, and domain, and organize what lies within it from the viewpoints of the flow of thought, the flow of experience, and the flow of the psyche.",
     "overview.flow.title": "The flow of project design",
-    "overview.flow.cap": "The flow runs from the self (head, heart, and body) through the handler / job / work (envision, design, execute) out to the environment. The driving source sits above. Circles and boxes are Being (state); arrows are Doing (input/output, processing). Green labels are pages on this site; click to open them.",
+    "overview.flow.cap": "The flow runs from the self (head, heart, and body) through the work (envision, design, execute) out to the external environment. The driving source sits above. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels are pages on this site; click to open them.",
     "overview.naive.title": "pjdhiro's naive experience",
     "repo.gairon": "Introduction to Project Design",
     "repo.gaironDesc":
