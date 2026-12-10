@@ -962,6 +962,14 @@ PAGES = [
         ROOT / "reader/cognitive-surrender.html",
         "flow",
     ),
+    (
+        # エニアグラムとは（工事中）。九つの型・研究の評価・パーソナリティ障害との似かた・健全さのレベルの概念ページ。
+        # 性格とはの第二部・第三部を分けた（2026-12-10）
+        ROOT / "knowledge/research/enneagram/READER-enneagram.md",
+        ROOT / "scripts/reader-enneagram-template.html",
+        ROOT / "reader/enneagram.html",
+        "flow",
+    ),
 ]
 
 # RELEASE-STAGES の段 1 の地図と表（出力 HTML 名 → 種類と JSON）。正本 MD の <!--N:…--> と <!--RELEASE-MAP…--> を

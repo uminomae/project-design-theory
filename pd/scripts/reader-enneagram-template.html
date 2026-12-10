@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/enneagram.html を直接編集しないでください。
+  正本:   knowledge/research/enneagram/READER-enneagram.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「エニアグラムとは」のページです。エニアグラムを、心理学の研究がどう言ってきたかで見る。九つの型と、型ごとの根の恐れと根の願い、強みと囚われ（防衛の仕組み）。イチャーソ・ナランホ・リソへの来歴。104 の標本を見たレビューの評価（信頼性と妥当性の証拠はまだら）と、講座を受けた大人の自我の発達の段階を測った研究（ダニエルズたち）。パーソナリティ障害の型と似ていると見る研究（ナランホの理論・型の尺度と障害の相関・健康な人での障害ごとの信念との関わり）と、検討する研究（対応は一対一でない）。リソとハドソンの、型ごとの健全さの九つのレベル。pjdhiro の見方（リソのエニアグラムは、型ごとの健全・不健全の九つの段階で、どのくらい不健全か、健全へ向かう経過とゴールを見るのに役立った）を引く。「pjdhiro が注目する使い方」の章は工事中。不健全な段階がパーソナリティ障害の類型と似ている、は pjdhiro の見方。性格の見方の全体（型と特性・パーソナリティ障害の分け方）は「性格とは」にある。
+  研究の説明は Claude が原典から書いた要約。載せた出典（Hook ら 2021・Alexander & Schnipke 2020・Yilmaz ら 2016・Akça ら 2024・Sutton 2012・Daniels ら 2018・Bach ら 2022・Naranjo 1994・The Enneagram Institute）は本文で照合し、各章の「出典」の畳みに頁や節を添えている。Hook ら 2021 は上げた人の分からない出版社の版の PDF の写しで読んだ。表の訳は Claude の訳。「と読めます」「このページの読み」の文は Claude の読み。
+  pjdhiro 本人の言葉は「pjdhiro の印象：」「pjdhiro の見方：」で引用。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>エニアグラムとは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/enneagram.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="エニアグラムを、心理学の研究がどう言ってきたかで見る。九つの型と、型ごとの根の恐れと根の願い、強みと囚われ（防衛の仕組み）。イチャーソ・ナランホ・リソへの来歴。104 の標本を見たレビューの評価（信頼性と妥当性の証拠はまだら）と、講座を受けた大人の自我の発達の段階を測った研究（ダニエルズたち）。パーソナリティ障害の型と似ていると見る研究（ナランホの理論・型の尺度と障害の相関・健康な人での障害ごとの信念との関わり）と、検討する研究（対応は一対一でない）。リソとハドソンの、型ごとの健全さの九つのレベル。">
+    <meta property="og:title" content="エニアグラムとは">
+    <meta property="og:description" content="エニアグラムを、心理学の研究がどう言ってきたかで見る。九つの型と、型ごとの根の恐れと根の願い、強みと囚われ（防衛の仕組み）。イチャーソ・ナランホ・リソへの来歴。104 の標本を見たレビューの評価（信頼性と妥当性の証拠はまだら）と、講座を受けた大人の自我の発達の段階を測った研究（ダニエルズたち）。パーソナリティ障害の型と似ていると見る研究（ナランホの理論・型の尺度と障害の相関・健康な人での障害ごとの信念との関わり）と、検討する研究（対応は一対一でない）。リソとハドソンの、型ごとの健全さの九つのレベル。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/enneagram.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="エニアグラムとは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-10">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "エニアグラムとは",
+          "description": "エニアグラムを、心理学の研究がどう言ってきたかで見る。九つの型と、型ごとの根の恐れと根の願い、強みと囚われ（防衛の仕組み）。イチャーソ・ナランホ・リソへの来歴。104 の標本を見たレビューの評価（信頼性と妥当性の証拠はまだら）と、講座を受けた大人の自我の発達の段階を測った研究（ダニエルズたち）。パーソナリティ障害の型と似ていると見る研究（ナランホの理論・型の尺度と障害の相関・健康な人での障害ごとの信念との関わり）と、検討する研究（対応は一対一でない）。リソとハドソンの、型ごとの健全さの九つのレベル。",
+          "keywords": "エニアグラム, 九つの型, 根の恐れ, 囚われ, 発達のレベル, リソ, ハドソン, ナランホ, イチャーソ, パーソナリティ障害, 自我の発達, 防衛機制, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-10",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "エニアグラム"}, {"@type": "Thing", "name": "パーソナリティ障害"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「エニアグラムとは」のページです（工事中）。エニアグラムを、心理学の研究がどう言ってきたかで見る。九つの型と、型ごとの根の恐れと根の願い、強みと囚われ（防衛の仕組み）。イチャーソ・ナランホ・リソへの来歴。104 の標本を見たレビューの評価（信頼性と妥当性の証拠はまだら）と、講座を受けた大人の自我の発達の段階を測った研究（ダニエルズたち）。パーソナリティ障害の型と似ていると見る研究（ナランホの理論・型の尺度と障害の相関・健康な人での障害ごとの信念との関わり）と、検討する研究（対応は一対一でない）。リソとハドソンの、型ごとの健全さの九つのレベル。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/enneagram/READER-enneagram.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>エニアグラムとは</h1>
+                <p class="reader-subtitle">九つの型と根の恐れ、研究の評価、健全さのレベル</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="psychological-safety.html">心理的安全性とは</a> ・
+                <a href="anxiety.html">不安とは</a> ・
+                <a href="developmental-stages.html">発達段階とは</a> ・
+                <a href="defense-mechanisms.html">心理的防衛機制とは</a> ・
+                <a href="personality.html">性格とは</a> ・
+                <a href="influences-psychology.html">影響を受けた心理学</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

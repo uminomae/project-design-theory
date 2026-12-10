@@ -110,8 +110,8 @@ pjdhiro は、止観を二つのものにたとえています。
 照らした結果は、その人の、その時の状況です。人を 81 の種類に分けるのではありません。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="personality.html#エニアグラムは心の守り方の型として書かれてきた">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">性格とは</span><span class="reader-linkcard__sub">九つの型と根の恐れの表と、第三部に九つの健全さのレベルの名前があります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/personality.html</span></span>
+<a class="reader-linkcard glow-link" href="enneagram.html#エニアグラムは心の守り方の型として書かれてきた">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">性格とは</span><span class="reader-linkcard__sub">九つの型と根の恐れの表と、九つの健全さのレベルの名前があります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/enneagram.html</span></span>
 </a>
 </div>
 

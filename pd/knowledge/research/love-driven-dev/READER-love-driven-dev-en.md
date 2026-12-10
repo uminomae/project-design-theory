@@ -1047,7 +1047,7 @@ pjdhiro wrote about the relation between how such movements come out and persona
 
 Psychoanalysis has called the mind's moves to protect itself from anxiety and pain defense mechanisms (each defense mechanism is gathered on the separate page "[What are psychological defense mechanisms?](defense-mechanisms.html)", in Japanese; under construction). Vaillant renamed these moves involuntary coping mechanisms and wrote that, like fever, they are not a sign of illness but a coping response. Which move comes out cannot be chosen, and is not visible to the person using it. Vaillant arranged defenses into levels and also placed that arrangement on a continuum of the maturity of personality. The difference between despairing, blaming others and accepting after an expectation is betrayed can also be read as a difference in how defense comes out. The fox that called the grapes sour can also be read not as having chosen an excuse, but as having been protected by such a move from the disappointment of not reaching them.
 
-What psychology has said about personality (the view that sorts into types and the view that measures traits, and how the classifications of personality disorders and the Enneagram resemble each other) is gathered on the separate page "[What is personality?](personality.html)" (in Japanese; under construction).
+What psychology has said about personality (the view that sorts into types and the view that measures traits, and how personality disorders are classified) is gathered on the separate page "[What is personality?](personality.html)", and how the Enneagram types and personality disorders resemble each other on "[What is the Enneagram?](enneagram.html)" (both in Japanese; under construction).
 
 <details><summary>Sources</summary>
 
@@ -1974,7 +1974,7 @@ At the average levels, this sense of lack begins to turn from creating toward ot
 
 In the healthy direction, the book writes, the type realizes itself by turning toward something objective beyond feeling and imagination, and what it makes becomes objective (pp.165–167). It also writes that inspired creativity can be sustained only within the act of creating (pp.144–145).
 
-It can be read that the same lack may drive creating, and may also turn aside into imagination or leaning on others. The dividing line seems to lie in whether the lack is turned toward outward action or filled inside. This reading is Claude's analogy; Riso and Hudson do not write of the lack as a driving source. What kind of classification the Enneagram is is summarized in "[What is personality?](personality.html)" (in Japanese).
+It can be read that the same lack may drive creating, and may also turn aside into imagination or leaning on others. The dividing line seems to lie in whether the lack is turned toward outward action or filled inside. This reading is Claude's analogy; Riso and Hudson do not write of the lack as a driving source. What kind of classification the Enneagram is is summarized in "[What is the Enneagram?](enneagram.html)" (in Japanese).
 
 </details>
 
@@ -1998,7 +1998,7 @@ This is the place to read the book by Riso and Hudson touched on in this reader 
 
 </div>
 
-A reading of the same chapter from the side of what drives creation is in the What Is Creation reader "[What drives creation?](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)" (in Japanese). What kind of classification the Enneagram is is summarized in "[What is personality?](personality.html)" (in Japanese).
+A reading of the same chapter from the side of what drives creation is in the What Is Creation reader "[What drives creation?](https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search)" (in Japanese). What kind of classification the Enneagram is is summarized in "What is the Enneagram?" (in Japanese).
 
 </details>
 
