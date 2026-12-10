@@ -4,8 +4,8 @@
   "minWidth": 600,
   "title": { "ja": "pjdhiro の素朴体験", "en": "pjdhiro's naive experience" },
   "desc": {
-    "ja": "プロジェクトデザインのフローと同じ骨格の図に、pjdhiro の見方を置いたもの。自分の枠では、入力・処理・出力の段ごとに頭・心・身体の三つの円が重なり、自分の出力は作業（構想する・設計する・実行する）へ進み、そこから環境へ出る。上に駆動源（動機）がある。段のそばの緑のラベルは、公開ページのカードにある pjdhiro の言葉への入口で、押すとカードの言葉とページの概要を小窓で見せる。",
-    "en": "The same frame as the flow of project design, with pjdhiro's own views placed on it. Inside the self, head, heart, and body overlap at each stage of input, processing, and output; the self's output goes to the work (envision, design, execute), and from there to the environment. Above sits the driving source (motive). The green labels by each stage lead to cards of pjdhiro's words on this site; clicking one shows the card and a summary of the page."
+    "ja": "プロジェクトデザインのフローと同じ骨格の図に、pjdhiro の見方を置いたもの。自分の枠では、入力・処理・出力の段ごとに頭・心・身体の三つの円が重なり、自分の出力は作業（構想する・設計する・実行する）へ進み、そこから環境へ出る。上に駆動源がある。段のそばの緑のラベルは、公開ページのカードにある pjdhiro の言葉への入口で、押すとカードの言葉とページの概要を小窓で見せる。",
+    "en": "The same frame as the flow of project design, with pjdhiro's own views placed on it. Inside the self, head, heart, and body overlap at each stage of input, processing, and output; the self's output goes to the work (envision, design, execute), and from there to the environment. Above sits the driving source. The green labels by each stage lead to cards of pjdhiro's words on this site; clicking one shows the card and a summary of the page."
   },
   "shapes": [
     { "t": "rect", "role": "frame", "x": 14, "y": 40, "w": 500, "h": 616, "rx": 12 },
@@ -45,7 +45,6 @@
   ],
   "texts": [
     { "x": 650, "y": 82, "s": 13, "w": 700, "a": "middle", "ja": "駆動源", "en": "Driving source" },
-    { "x": 650, "y": 99, "s": 11, "a": "middle", "o": 0.85, "ja": "動機", "en": "Motive" },
 
     { "x": 26, "y": 60, "s": 14, "w": 700, "ja": "自分", "en": "Self" },
     { "x": 270, "y": 151, "s": 12, "w": 700, "a": "middle", "o": 0.7, "ja": "頭・心・身体（三つが重なって動く）", "en": "Head, heart, and body (the three move overlapping)" },

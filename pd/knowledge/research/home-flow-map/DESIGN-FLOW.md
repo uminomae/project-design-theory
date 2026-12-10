@@ -18,8 +18,8 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 - minWidth：600
 - 題（日本語）：プロジェクトデザインのフロー
 - 題（英語）：The flow of project design
-- 説明（日本語）：プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へフィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（メタ。再帰・入れ子）。上に駆動源（動機）があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造とはなどの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。
-- 説明（英語）：The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (envision, design, execute), which sends a response to the environment. Inside the work, a feedback / improvement arrow returns from execute to design. The same flow nests inside the work (meta: recursion, nesting). Above sits the driving source (motive); when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site.
+- 説明（日本語）：プロジェクトデザインのフローの図。自分の枠では、入力・処理・出力（投入・活動・産出）の段ごとに頭・心・身体の三つの円が重なり、段から次の段へ三本の矢印が進む。外部・環境からの変化・イベントは、自分にも作業にも入る（作業へは要求として）。自分の出力は作業（構想する・設計する・実行する）へ進み、そこから応答として環境へ出る。作業の中では、実行から設計へフィードバック・改善の矢印が戻る。作業の中には、同じ流れが入れ子に入る（メタ。再帰・入れ子）。上に駆動源があり、駆動源が Love の場合が Love駆動開発。環境と自分は同じ高さの枠で、あいだの下の端に、創造とはなどの全体（システム）を横断する見方を置く。円と箱は Being・状態・資源、矢印は Doing・振る舞い・変化。緑のラベルはサイトのページへのリンク。
+- 説明（英語）：The flow of project design. Inside the self, the three circles of head, heart, and body overlap at each stage of input, processing, and output (inputs, activities, outputs), and three arrows lead from one stage to the next. Changes and events from the external environment reach both the self and the work (the work receives them as requests). The self's output goes to the work (envision, design, execute), which sends a response to the environment. Inside the work, a feedback / improvement arrow returns from execute to design. The same flow nests inside the work (meta: recursion, nesting). Above sits the driving source; when it is Love, the whole is Love-Driven Dev. The self and the environment are frames of the same height, and at the bottom edge between them sit views that cross the whole (system), such as creation. Circles and boxes are Being / state / resource; arrows are Doing / behavior / change. Green labels link to pages on this site.
 
 ## 形
 
@@ -73,7 +73,6 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | Love の場合＝ | `When it is Love: ` |  | 636 | 52 |  | 11 |  |  | end |  |  |
 | Love駆動開発↗ | Love-Driven Dev↗ | reader/love-driven-dev.html | 638 | 52 |  | 11 |  |  |  |  |  |
 | 駆動源 | Driving source |  | 650 | 82 |  | 13 |  | 700 | middle |  |  |
-| 動機 | `Motive` |  | 650 | 99 |  | 11 |  |  | middle | 0.85 |  |
 | Love と駆動源を見るページ↗ | Love and driving sources↗ | reader/shelf-love.html | 650 | 117 |  | 9 |  |  | middle |  |  |
 | 人生の駆動源↗ | Life drivers↗ | reader/life-drivers.html | 723 | 82 |  | 10 |  |  |  |  |  |
 

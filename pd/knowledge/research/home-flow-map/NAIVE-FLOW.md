@@ -16,8 +16,8 @@ HOME の「pjdhiro の素朴体験」に置く図の正本です。骨格は、�
 - 骨格から外す文字：Love の場合＝
 - 題（日本語）：pjdhiro の素朴体験
 - 題（英語）：pjdhiro's naive experience
-- 説明（日本語）：プロジェクトデザインのフローと同じ骨格の図に、pjdhiro の見方を置いたもの。自分の枠では、入力・処理・出力の段ごとに頭・心・身体の三つの円が重なり、自分の出力は作業（構想する・設計する・実行する）へ進み、そこから環境へ出る。上に駆動源（動機）がある。段のそばの緑のラベルは、公開ページのカードにある pjdhiro の言葉への入口で、押すとカードの言葉とページの概要を小窓で見せる。
-- 説明（英語）：The same frame as the flow of project design, with pjdhiro's own views placed on it. Inside the self, head, heart, and body overlap at each stage of input, processing, and output; the self's output goes to the work (envision, design, execute), and from there to the environment. Above sits the driving source (motive). The green labels by each stage lead to cards of pjdhiro's words on this site; clicking one shows the card and a summary of the page.
+- 説明（日本語）：プロジェクトデザインのフローと同じ骨格の図に、pjdhiro の見方を置いたもの。自分の枠では、入力・処理・出力の段ごとに頭・心・身体の三つの円が重なり、自分の出力は作業（構想する・設計する・実行する）へ進み、そこから環境へ出る。上に駆動源がある。段のそばの緑のラベルは、公開ページのカードにある pjdhiro の言葉への入口で、押すとカードの言葉とページの概要を小窓で見せる。
+- 説明（英語）：The same frame as the flow of project design, with pjdhiro's own views placed on it. Inside the self, head, heart, and body overlap at each stage of input, processing, and output; the self's output goes to the work (envision, design, execute), and from there to the environment. Above sits the driving source. The green labels by each stage lead to cards of pjdhiro's words on this site; clicking one shows the card and a summary of the page.
 
 ## 文字とリンク
 
