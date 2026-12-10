@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/information-processing.html を直接編集しないでください。
+  正本:   knowledge/research/information-processing/READER-information-processing.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「情報処理とは」のページです（工事中・骨組みだけ）。このサイトは、pjdhiro の見方で、コミュニケーションを情報処理と感情処理に分ける（感情処理とは emotional-processing.html の章「情報処理と、並んで動く」）。このページは、その情報処理を定義する概念ページで、部品の見出しだけを置き、中身は工事中。情報処理の型（デザインパターン）は information-processing-patterns.html が受け持つ。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>情報処理とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/information-processing.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="このサイトが、コミュニケーションを情報処理と感情処理に分けて見るときの、情報処理を定義する概念ページ（工事中・骨組みだけ）。情報処理の型は、読み物「情報処理のデザインパターン」が受け持つ。">
+    <meta property="og:title" content="情報処理とは">
+    <meta property="og:description" content="このサイトが、コミュニケーションを情報処理と感情処理に分けて見るときの、情報処理を定義する概念ページ（工事中・骨組みだけ）。情報処理の型は、読み物「情報処理のデザインパターン」が受け持つ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/information-processing.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="情報処理とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-10">
+    <meta property="article:modified_time" content="2026-12-10">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "情報処理とは",
+          "description": "このサイトが、コミュニケーションを情報処理と感情処理に分けて見るときの、情報処理を定義する概念ページ（工事中・骨組みだけ）。情報処理の型は、読み物「情報処理のデザインパターン」が受け持つ。",
+          "keywords": "情報処理, 記号, 感情処理, コミュニケーション, 解読, 解釈, 符号化, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-10",
+          "dateModified": "2026-12-10",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "情報処理"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「情報処理とは」のページです（工事中）。このサイトが、コミュニケーションを情報処理と感情処理に分けて見るときの、情報処理を定義する概念ページ（工事中・骨組みだけ）。情報処理の型は、読み物「情報処理のデザインパターン」が受け持つ。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-10<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/information-processing/READER-information-processing.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>情報処理とは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">感情処理と並んで動く、記号の処理系</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ip-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>概念ページ「<a href="emotional-processing.html">感情処理とは</a>」は、コミュニケーションを、情報処理と感情処理の二つに分けて見ています。対になる情報処理には、まだページがありませんでした。このページは、その情報処理を定義する概念ページです。</p>
+<p>情報処理の型（デザインパターン）は、読み物「<a href="information-processing-patterns.html">情報処理のデザインパターン</a>」が受け持ちます。このページは、語の定義を受け持ちます。</p>
+<p>🚧 まだ骨組みだけのページです。中身は工事中です。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトでいう情報処理とは、何を受けて、何をして、何を渡すことでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>🚧 工事中</p>
+</div>
+
+<details class="acc"><summary>要点 — 定義・よくある誤解・このページの視点・効く条件</summary>
+
+<p>🚧 工事中</p>
+</details>
+
+<details class="sec" id="情報処理はこれまでどう言われてきたか" open><summary>情報処理は、これまでどう言われてきたか</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="情報処理という語はどこから来たか" open><summary>情報処理という語は、どこから来たか</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="なぜ情報処理という語が切り出されたのか" open><summary>なぜ、情報処理という語が切り出されたのか</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="情報処理の陰に隠れる細かな事柄" open><summary>情報処理の陰に隠れる細かな事柄</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="情報処理を一旦どう定義するか" open><summary>情報処理を、一旦どう定義するか</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="創造の5段階" open><summary>創造の5段階にあてはめると</summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="このサイトの中で情報処理は何を指すか" open><summary>このサイトの中で、情報処理は何を指すか</summary><div class="secbody">
+
+
+<p><a id="ip-site"></a>概念ページ「<a href="emotional-processing.html#ep-two">感情処理とは</a>」の章「情報処理と、並んで動く」は、コミュニケーションを情報処理と感情処理に分けています。そこに引いた流れ図では、情報処理の側の処理の段に、解読・解釈・符号化が並んでいます。</p>
+<p>情報処理の型は、読み物「<a href="information-processing-patterns.html">情報処理のデザインパターン</a>」で並べます。</p>
+<p>🚧 ほかは工事中</p>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary>発達の段階によって、どう受け取られうるか</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div></details><details class="sec" id="保持論点" open><summary>保持論点</summary><div class="secbody">
+
+
+<ul>
+<li>思考とはを、情報処理とはの大きな括りに入れられるのか。</li>
+<li>情報処理と感情処理は、どこで分けられ、どこで分けられないのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary>このページの作り方</summary><div class="secbody">
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="出典"><summary>出典</summary><div class="secbody">
+<p>🚧 工事中</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="emotional-processing.html">感情処理とは</a> ・
+                <a href="information-processing-patterns.html">情報処理のデザインパターン</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

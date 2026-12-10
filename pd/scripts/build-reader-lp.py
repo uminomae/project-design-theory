@@ -963,6 +963,22 @@ PAGES = [
         "flow",
     ),
     (
+        # 情報処理とは（工事中・骨組みだけ）。感情処理とはと対になる、情報処理を定義する概念ページ（2026-12-10）。
+        # 型の解説は情報処理のデザインパターンが受け持つ。HOME は棚「その他のページ」に仮に置く
+        ROOT / "knowledge/research/information-processing/READER-information-processing.md",
+        ROOT / "scripts/reader-information-processing-template.html",
+        ROOT / "reader/information-processing.html",
+        "flow",
+    ),
+    (
+        # 情報処理のデザインパターン（工事中・骨組みだけ）。情報処理の型を、記号の面から三つの読み方を同じ重さで並べて解説する読み物（2026-12-10）。
+        # 章は型ごと（仮）。HOME は棚「その他のページ」に仮に置く
+        ROOT / "knowledge/research/information-processing-patterns/READER-information-processing-patterns.md",
+        ROOT / "scripts/reader-information-processing-patterns-template.html",
+        ROOT / "reader/information-processing-patterns.html",
+        "flow",
+    ),
+    (
         # エニアグラムとは（工事中）。九つの型・研究の評価・パーソナリティ障害との似かた・健全さのレベルの概念ページ。
         # 性格とはの第二部・第三部を分けた（2026-12-10）
         ROOT / "knowledge/research/enneagram/READER-enneagram.md",

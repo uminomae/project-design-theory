@@ -581,6 +581,32 @@
    ],
    "from": "description"
   },
+  "reader/information-processing-patterns.html": {
+   "title": "情報処理のデザインパターン",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "情報処理には、どんな型があり、記号の面から見ると、それぞれは何をしているのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "🚧 工事中"
+    }
+   ]
+  },
+  "reader/information-processing.html": {
+   "title": "情報処理とは",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "このサイトでいう情報処理とは、何を受けて、何をして、何を渡すことでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "🚧 工事中"
+    }
+   ]
+  },
   "reader/inseparable-abilities.html": {
    "title": "思考・心理・身体知が分けられないところ",
    "overview": [

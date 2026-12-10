@@ -324,6 +324,25 @@
       "made_with": "頼む文に従って SVG を Python で組み、rsvg-convert で og の画像（pd/assets/ogp/psyche-asis.png）を書き出した",
       "updated": "2026-12-10",
       "stale_when": "今の答えの四つの見方か、関連リンクの章の形を直したとき"
+    },
+    {
+      "id": "information-processing-definition",
+      "page": "information-processing",
+      "anchor": "READER-information-processing.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "このサイトでいう情報処理が、何を受けて、何をして、何を渡すことかを、一枚で見せる（今の答えと一旦の定義が書けてから、見せる一点をそこに合わせて直す）",
+      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「情報処理とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページの「今の答え」と「一旦の定義」が言う、情報処理が何を受けて、何をして、何を渡すか、の一点（このページはまだ骨組みだけで、二つの文は工事中。文が書けるまで、この頼む文は使わない。書けたら、入れる語と形をその文に合わせて書き直す）。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと一旦の定義の言葉だけ。入れてはならない語：感情処理の側の語（対の図は感情処理とはの側が受け持つ）、デザインパターンの型の名（型は読み物「情報処理のデザインパターン」が受け持つ）、出典の無い新しい説明。依る正本：pd/knowledge/research/information-processing/READER-information-processing.md の冒頭の「今の答え」と、章「情報処理を、一旦どう定義するか」。",
+      "inputs": [
+        "READER-information-processing.md の冒頭の「今の答え」",
+        "READER-information-processing.md の章「情報処理を、一旦どう定義するか」"
+      ],
+      "status": "none",
+      "image": null,
+      "alt": null,
+      "caption": null,
+      "reading": null,
+      "made_with": null,
+      "updated": null,
+      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
     }
   ]
 }

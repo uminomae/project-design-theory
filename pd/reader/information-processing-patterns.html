@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/information-processing-patterns.html を直接編集しないでください。
+  正本:   knowledge/research/information-processing-patterns/READER-information-processing-patterns.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「情報処理のデザインパターン」のページです（工事中・骨組みだけ）。情報処理に何度も現れる型を、記号の面から解説する読み物。読み方は、このサイトの情報処理（解読・解釈・符号化。emotional-processing.html の流れ図）、ソフトウェアのデザインパターン、認知科学の記号処理の三つを同じ重さで並べる。章は型ごとに立てるが、章立ては仮で、中身は工事中。語の定義は information-processing.html が受け持つ。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>情報処理のデザインパターン | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/information-processing-patterns.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="情報を受けて、変えて、渡すやり方に何度も現れる型を探し、記号の面から解説する読み物（工事中・骨組みだけ）。読み方は、このサイトの情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理の三つを同じ重さで並べる。語の定義は概念ページ「情報処理とは」が受け持つ。">
+    <meta property="og:title" content="情報処理のデザインパターン">
+    <meta property="og:description" content="情報を受けて、変えて、渡すやり方に何度も現れる型を探し、記号の面から解説する読み物（工事中・骨組みだけ）。読み方は、このサイトの情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理の三つを同じ重さで並べる。語の定義は概念ページ「情報処理とは」が受け持つ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/information-processing-patterns.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="情報処理のデザインパターン">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-10">
+    <meta property="article:modified_time" content="2026-12-10">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "情報処理のデザインパターン",
+          "description": "情報を受けて、変えて、渡すやり方に何度も現れる型を探し、記号の面から解説する読み物（工事中・骨組みだけ）。読み方は、このサイトの情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理の三つを同じ重さで並べる。語の定義は概念ページ「情報処理とは」が受け持つ。",
+          "keywords": "情報処理, デザインパターン, 記号, 記号処理, 解読, 解釈, 符号化, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-10",
+          "dateModified": "2026-12-10",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "情報処理のデザインパターン"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「情報処理のデザインパターン」のページです（工事中）。情報を受けて、変えて、渡すやり方に何度も現れる型を探し、記号の面から解説する読み物（工事中・骨組みだけ）。読み方は、このサイトの情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理の三つを同じ重さで並べる。語の定義は概念ページ「情報処理とは」が受け持つ。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-10<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/information-processing-patterns/READER-information-processing-patterns.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>情報処理のデザインパターン <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">記号の面から、処理の型を並べる</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ipp-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>情報を受けて、変えて、渡すやり方に、何度も現れる型を探し、記号の面から解説するページです。</p>
+<p>記号の面からの読み方は、三つを同じ重さで並べます。このサイトの情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理です。語の定義は、概念ページ「<a href="information-processing.html">情報処理とは</a>」が受け持ちます。</p>
+<p>🚧 まだ骨組みだけのページです。章立ては仮で、中身は工事中です。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>情報処理には、どんな型があり、記号の面から見ると、それぞれは何をしているのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>🚧 工事中</p>
+</div>
+
+<details class="sec" id="型とは何か" open><summary>型とは何か</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="記号の面から見るとは" open><summary>記号の面から見るとは</summary><div class="secbody">
+
+
+<p><a id="ipp-three"></a>このページは、記号の面からの読み方を、三つ同じ重さで並べます。</p>
+<ul>
+<li>このサイトの情報処理：解読・解釈・符号化（概念ページ「<a href="emotional-processing.html#ep-two">感情処理とは</a>」に引いた流れ図）</li>
+<li>ソフトウェアのデザインパターン</li>
+<li>認知科学の記号処理</li>
+</ul>
+<p>🚧 ほかは工事中</p>
+</div></details><details class="sec" id="受けて解く" open><summary>受けて解く</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="変える" open><summary>変える</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="選ぶ" open><summary>選ぶ</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="まとめる" open><summary>まとめる</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="照らす" open><summary>照らす</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="分けてつなぐ" open><summary>分けてつなぐ</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="くり返す戻す" open><summary>くり返す・戻す</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="型を組むプロジェクトの情報処理" open><summary>型を組む：プロジェクトの情報処理</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="型で扱えないもの" open><summary>型で扱えないもの</summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="保持論点" open><summary>保持論点</summary><div class="secbody">
+
+
+<ul>
+<li>三つの読み方は、同じ型を指しているのか、別の型を指しているのか。</li>
+<li>型の数と分け方は、どこで決まるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary>このページの作り方</summary><div class="secbody">
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="出典"><summary>出典</summary><div class="secbody">
+<p>🚧 工事中</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="information-processing.html">情報処理とは</a> ・
+                <a href="emotional-processing.html">感情処理とは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
