@@ -104,7 +104,6 @@ pjdhiro は、止観を二つのものにたとえています。
 
 このページでは、見る自分と、見られる考えや感じを分ける所を重ねて見ています。同じものではありません。
 
-
 出典：[Bernstein, Hadash, Lichtash, Tanay, Shepherd & Fresco (2015)](https://doi.org/10.1177/1745691615594577) *Perspectives on Psychological Science* 10(5):599–617（[PMC の著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC5103165/)で本文を確認。要旨、表 1・表 2、脱中心化と認知的距離化の節）
 
 </details>
@@ -142,7 +141,6 @@ pjdhiro は、止観を二つのものにたとえています。
 心理療法家のロジャーズは、共感を、相手の内側の世界を自分のもののように感じながら、「かのように」を決して失わないこと、と書きました（1957 年）。神経科学のデセティとジャクソンも、相手と重なって感じながら、重なっていることに気づいている働きを、共感の成分に挙げています（2004 年）。
 
 このページでは、相手に近づいても、自分の側に戻る足場を失わない所を重ねて見ています。同じものではありません。
-
 
 出典：[Rogers (1957)](https://doi.org/10.1037/h0045357) "The necessary and sufficient conditions of therapeutic personality change", *Journal of Consulting Psychology* 21(2):95–103（2007 年の再録を打ち直した、授業の頁に置かれていた写しで読んだ。[Wayback の記録](https://web.archive.org/web/20160129172525/http://www.shoreline.edu/dchris/psych236/Documents/Rogers.pdf)、元は Shoreline Community College の授業の頁。写しの p.4）／[Decety & Jackson (2004)](https://doi.org/10.1177/1534582304267187) "The functional architecture of human empathy", *Behavioral and Cognitive Neuroscience Reviews* 3(2):71–100（デセティのシカゴ大学の頁にあった誌面の版の [Wayback の記録](https://web.archive.org/web/20060517100302/http://home.uchicago.edu:80/~decety/publications/Decety_BCNR_2004.pdf)で本文を確認。p.74）
 
@@ -237,7 +235,6 @@ pjdhiro は、リソとハドソンのエニアグラムを使います。心の
 エニアグラムの型とパーソナリティ障害の関わりを、数で調べた研究があります。外来の 117 人では、九つの型のどれもが、少なくとも一つの障害と有意に相関しました（ユルマズたち 2016 年。論文はエニアグラムの名を出していないが、特徴の並びがよく似た九つの型の模型）。健康な人でも、型と、障害ごとに特有とされる信念が、同じ向きに動きました（アクチャたち 2024 年）。
 
 対応を確かめる研究はまだ少なく、型の信頼性と妥当性の評価も、まだらです。このページでは、エニアグラムを、診断のためでなく、心の概念を人と分け合う枠として使っています。
-
 
 出典：[Yilmaz, Gencer, Unal, Palanci, Kandemir, Selcuk & Aydemir (2016)](https://doi.org/10.5350/DAJPN2016290102) *Düşünen Adam The Journal of Psychiatry and Neurological Sciences* 29(1):15–28（[雑誌の公開の PDF](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf) で確認。Table 1 p.18・結論 p.25）／[Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455/pbs.20240923031422) *Psychiatry and Behavioral Sciences* 14(4):132–139（出版社の公開の PDF で確認。pp.132–135）
 
@@ -339,7 +336,6 @@ ICD-11 の分類を紹介した論文は、重さは揺れやすく、特性の�
 
 このページでは、内部要因と外部要因を掛け合わせる所を重ねて見ています。同じものではありません。ズービンとスプリングの原典は読んでいません。モデルの説明は、モデルを読み直した論文によります。
 
-
 出典：[Demke (2022)](https://doi.org/10.3389/fsoc.2022.833987) *Frontiers in Sociology* 7:833987（[PMC9168073](https://pmc.ncbi.nlm.nih.gov/articles/PMC9168073/) の本文で確認。要旨・節「Introduction」「Psychoeducation」「Discussion」）
 
 </details>
@@ -366,7 +362,6 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 </a>
 </div>
 
-
 出典：Freud, S. (1920). *A General Introduction to Psychoanalysis*. Boni and Liveright（英訳。[Internet Archive の写し](https://archive.org/details/generalintroduct00freuiala)で本文を確認。第 22 講 pp.294–297, 300–301）
 
 </details>
@@ -389,7 +384,6 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 </a>
 </div>
 
-
 出典：[Zvolensky, Vujanovic, Bernstein & Leyro (2010)](https://doi.org/10.1177/0963721410388642) *Current Directions in Psychological Science* 19(6):406–410（[PMC7978414](https://pmc.ncbi.nlm.nih.gov/articles/PMC7978414/) の著者稿で本文を確認。要旨・節「Theoretical Framework」「Flexibility and context」）／Winnicott (1960) "The theory of the parent-infant relationship", *International Journal of Psycho-Analysis* 41:585–595（「Love駆動開発」で本文を確認。[Internet Archive の写し](https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960)。抱えることの定義 p.589）／Keats の 1817 年 12 月 22 日の手紙（*Letters of John Keats to His Family and Friends*, Macmillan, 1891 の Letter XXIV。[Internet Archive の写し](https://archive.org/details/lettersofjohnkea00keatuoft/page/48/mode/2up)で本文を確認。p.48）／[Duckworth, Peterson, Matthews & Kelly (2007)](https://doi.org/10.1037/0022-3514.92.6.1087) *Journal of Personality and Social Psychology* 92(6):1087（「Love駆動開発」で本文を確認。定義 pp.1087–1088）
 
 </details>
@@ -398,7 +392,7 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 - 守りたい穴に近い言葉は、同じ言葉でも、別のものとして届くかもしれない
 - 圧が耐性を超えていれば、言葉の受け取り方も、感情の扱い方も、防衛の側へ寄るかもしれない
-- 発達の段階によっても、何が脅威に見え、どう守るかが変わる（段階ごとの不安と防衛は、前の章の小窓に）
+- 発達の段階によっても、何が脅威に見え、どう守るかが変わる（段階ごとの不安と防衛は、前の章の畳み「補助に — 成人の発達理論で、発達の段階を見る」の小窓に）
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="mind-state-words.html">
@@ -445,7 +439,6 @@ pjdhiro は、メタ認知を、次のように見ています。<!--出どこ�
 </a>
 </div>
 
-
 出典：[Bateman & Fonagy (2010)](https://doi.org/10.1002/j.2051-5545.2010.tb00255.x) "Mentalization based treatment for borderline personality disorder", *World Psychiatry* 9(1):11–15（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2816926/)で確認。p.11、節「What is mentalization?」）／[Lieberman, Eisenberger, Crockett, Tom, Pfeifer & Way (2007)](https://doi.org/10.1111/j.1467-9280.2007.01916.x) *Psychological Science* 18(5):421–428（「感情の処理とは」で本文を確認。[Wayback の記録](https://web.archive.org/web/20130824063625/http://www.scn.ucla.edu/pdf/AL(2007).pdf)）／[Torre & Lieberman (2018)](https://doi.org/10.1177/1754073917742706) *Emotion Review* 10(2):116–124（「感情の処理とは」で本文を確認。[Wayback の記録](https://web.archive.org/web/20220728203644/https://journals.sagepub.com/doi/pdf/10.1177/1754073917742706)）／森田正馬 (1928)『神經質ノ本態及療法』吐鳳堂書店（「不安とは」で本文を確認。[国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/1049833)）
 
 </details>
@@ -480,14 +473,10 @@ pjdhiro は、三つの軸を、次のひと続きの流れとして読んでい
 <a class="reader-linkcard glow-link" href="anxiety.html#不安が先か守りが先か">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">不安とは：不安が先か、守りが先か</span><span class="reader-linkcard__sub">アンナ・フロイト・新田・ヴァイラントを並べた章</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/anxiety.html</span></span>
 </a>
-</div>
-
-<div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="defense-mechanisms.html#防衛の種類と水準">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心理的防衛機制とは：防衛の種類と水準</span><span class="reader-linkcard__sub">ペリーの七つの水準と、ヴァイラントの四つの水準</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/defense-mechanisms.html</span></span>
 </a>
 </div>
-
 
 出典：A. Freud (1936) *Das Ich und die Abwehrmechanismen*、英訳 Baines (1937) [*The Ego and the Mechanisms of Defence*](https://archive.org/details/a-freud-1937-ego)（「不安とは」で本文を確認（訳）。pp.73–74）／新田信也のウェブサイト「精神分析統合理論」の頁「[解離理論](https://www.seishin-bunseki.jp/category/2010409.html)」（「不安とは」で本文を確認。節「解離に関する従来の考え」「解離と解離性障害に関する私の理論構成」）／[Di Giuseppe & Perry (2021)](https://doi.org/10.3389/fpsyg.2021.718440) *Frontiers in Psychology* 12:718440（本文で確認。三つの区分 p.2・七つの水準 p.4・DSM の軸 pp.2, 21）／[Vaillant (2011)](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant) "Involuntary coping mechanisms: a psychodynamic perspective", *Dialogues in Clinical Neuroscience* 13(3):366–370（[PMC3182012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3182012/) の本文で確認。題・p.366、節「Classification of defenses」）
 
@@ -549,4 +538,4 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 
 ## このページの作り方
 
-このページは、pjdhiro が自分のやり方を書いた言葉（最初の章のカード）を起点に、Claude が、すでにある読み物の材料を集めて書いています。原典は、ほかの読み物で本文を確かめたものと、このページで写本の画像を照らしたもの（『萬川集海』の正心第一と身虫之術）と、このページで PMC の本文を照らしたもの（畳み「臨床では」の Bateman & Fonagy (2010)・Demke (2022)・Zvolensky et al. (2010)）だけを引いています。畳み「臨床では」は、各段と重なる所がある研究を引くだけで、同じものだとは書いていません。ストレス脆弱性モデルは、ズービンとスプリングの原典の本文を読める写しが見つからなかったので、モデルを読み直した論文（Demke 2022）の本文から書いています。第四章の図の升の題（斜めの線より左上の 28）は、Riso & Hudson (1996) の型の章の、各レベルの節の見出しと照らして入れました（2026-12-10）。
+このページは、pjdhiro が自分のやり方を書いた言葉（最初の章のカード）を起点に、Claude が、すでにある読み物の材料を集めて書いています。原典は、ほかの読み物で本文を確かめたものと、このページで写本の画像を照らしたもの（『萬川集海』の正心第一と身虫之術）と、このページで論文の本文を照らしたもの（畳み「臨床では」の Bateman & Fonagy (2010)・Demke (2022)・Zvolensky et al. (2010)・Bach & First (2018)・Di Giuseppe & Perry (2021) ほか）だけを引いています。どれをどこで確かめたかは、各出典の行に書いています。畳み「臨床では」は、各段と重なる所がある研究を引くだけで、同じものだとは書いていません。ストレス脆弱性モデルは、ズービンとスプリングの原典の本文を読める写しが見つからなかったので、モデルを読み直した論文（Demke 2022）の本文から書いています。第四章の図の升の題（斜めの線より左上の 28）は、Riso & Hudson (1996) の型の章の、各レベルの節の見出しと照らして入れました（2026-12-10）。
