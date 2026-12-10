@@ -42,6 +42,8 @@ function collect(site) {
       const html = readFileSync(join(abs, name), 'utf8');
       if (!/<meta\s+name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(html)) continue;
       if (/http-equiv=["']refresh["']/i.test(html)) continue; // 転送だけのページは読ませない
+      // 検索の対象の外に置いただけのページ（工事中ではない。data-scope="search-out"）は、今までどおり上の節に置く（2026-12-10）
+      if (/<meta\s+name=["']robots["'][^>]*data-scope=["']search-out["']/i.test(html)) continue;
       const rel = sub === '.' ? name : `${sub}/${name}`;
       const rawTitle = decode((html.match(/<title>([^<]*)<\/title>/) || [])[1] || rel).trim();
       const title = rawTitle.replace(/\s*[|｜]\s*(Project Design|プロジェクトデザイン論|創造とは|What Is Creation|意識とは|欠損駆動思考|pjdhiro)[^|｜]*$/, '').trim();

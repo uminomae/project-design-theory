@@ -53,7 +53,9 @@ const results = {};
       ...html.matchAll(/<span class="reader-status-badge">[\s\S]*?<\/span>/g),
       ...html.matchAll(/(?:状態|Status):[^<\n]*/g),
     ].map((m) => m[0].replace(/<[^>]+>/g, '')).join(' ');
-    if (noindex && /随時更新中|[Uu]pdated over time/.test(marks)) hits.push(`${f}: noindex なのに「随時更新中」`);
+    // 検索の対象の外に置いたページ（data-scope="search-out"・2026-12-10）は、随時更新中のまま noindex にしてよい
+    const searchOut = /<meta\s+name="robots"[^>]*data-scope="search-out"/.test(html);
+    if (noindex && !searchOut && /随時更新中|[Uu]pdated over time/.test(marks)) hits.push(`${f}: noindex なのに「随時更新中」`);
     if (!noindex && /工事中|[Uu]nder construction/.test(marks)) hits.push(`${f}: 検索に出るのに「工事中」`);
     // JSON-LD：随時更新中は Published、工事中は Published にしない
     const raw = [...read(f).matchAll(/"creativeWorkStatus":\s*"(\w+)"/g)].map((m) => m[1]);

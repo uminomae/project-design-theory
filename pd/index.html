@@ -15,6 +15,12 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+    // 知の窓（?knowledge=…）は HOME とは別のページで、検索の対象の外（2026-12-10・docs/rules/decisions.md）。HOME 自身は検索に出す
+    if (new URLSearchParams(location.search).has('knowledge')) {
+      var r = document.createElement('meta'); r.name = 'robots'; r.content = 'noindex'; document.head.appendChild(r);
+    }
+    </script>
     <!--
     HOME の組み立ての決まり（このページを作る・直す人と AI へ。ここが正本）
 

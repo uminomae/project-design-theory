@@ -26,6 +26,7 @@
 | 隠した要約 | 置かない。置くなら、見える本文と同じことだけ | ○ 置いていない | △ `#llm-summary`（決めで変えない・#228） | △ `#llm-summary` | ○ `#seo-content-summary` を外した（12-03） | ○ |
 | noscript | JS の要る部品があるページは、代わりの行き先を置く。行き先は JS の要らないもの。静的な写しを置いた部品には要らない | ○ デザインフローの図の noscript（「図は JavaScript で描いています。」）は、写しを置いて外した（12-09） | — 本文が静的 | — 本文が静的 | ○ 30 分野は md へ（`generate-static-nav.mjs`） | — 本文が静的 |
 | robots・noindex | 工事中＝noindex、随時更新中＝検索に出す（`writing.md` §6-7）。帯・JSON-LD・sitemap・llms の節とそろう。noindex は検索エンジンに出さないためだけのもの（2026-12-09） | ○ 出す | ○ 出す | ○ noindex（工事中。外すかは #229 の判断） | ○ 出す | ○ 出す |
+| 検索の対象 | 検索に出すのは HOME・Love駆動開発・cs・ks・as だけ。pd のほかのページは noindex（`data-scope="search-out"`）で sitemap から外す（`decisions.md`・2026-12-10） | ○ 出す（知の窓 `?knowledge=` は JS で noindex） | ○ 出す | — 外す（工事中） | ○ 出す | ○ 出す |
 | sitemap | 検索に出すページは、その場所の sitemap に入る。lastmod は中身が変わったときだけ | ○ `pd/sitemap.xml` | ○ 日英 | — noindex | ○ `cs/sitemap.xml` | ○ 日英 |
 | llms.txt・llms-full.txt | 検索に出すページは入り、説明は meta と食い違わない。noindex（工事中）のページも、LLM が読めるように「工事中（下書き・検索には出さない）」の別の節に入れる（`scripts/llms-drafts.mjs`・2026-12-09）。検索に出す節の一覧には置かない | ○ | ○ | ○ 工事中の節 | ○ `cs/llms.txt`・`pd/llms.txt` の Related | ○ |
 | hreflang | 英語版が別の URL にあるときだけ、ja・en・x-default | — 英語は同じ URL（`?lang=en`）で canonical が HOME | ○ ja・en・x-default | — 英語版なし | — HOME と同じ | ○ ja・en・x-default（12-03 に x-default） |
@@ -63,3 +64,4 @@
 | 2026-12-09 | HOME のデザインフローの図（JS で描く）を、検索エンジンと AI が読めるようにした。`pd/scripts/build-design-flow-static.mjs` が正本の `pd/src/content/design-flow.json` から日本語の図を静的な SVG（リンクの a・title・desc 付き）で描き、HOME・概論の小窓（#ps-flow）・図の独立ページ（`pd/reader/design-flow.html`・工事中）の印のあいだに入れる。JSON か描く JS を入れる commit では pre-commit が作り直し、食い違えば check.sh が止める。JS は英語のときと、小窓に写されて id が外れたときだけ描き直す。物差しの「JS なしで読める本文」に、JS で描く図は静的な写しを先に置く、を足した。独立ページには共有画像（図を描いたもの）を置き、Facebook などで図がカードに出るようにした |
 | 2026-12-09 | デザインフローの図を、Google の画像検索に出せるようにした。図は SVG を直に描いていて、画像検索は画像のファイルとして拾わないため、図の画像（`pd/assets/ogp/design-flow.png`）を `pd/sitemap.xml` の HOME の行に画像として載せ（画像の sitemap）、HOME の JSON-LD に ImageObject（名と説明）を足した。HOME の og:image は home.jpg のまま。出るかどうかと、出るまでの日数は Google が決める |
 | 2026-12-09 | 図の題を「デザインのフロー」「デザインフロー」から「プロジェクトデザインのフロー」に改めた。HOME の見出し・JSON-LD の ImageObject・図の title と desc・図の独立ページの題と meta と JSON-LD・llms の行・概論と Love駆動開発の小窓の題をそろえた |
+| 2026-12-10 | 検索の対象を HOME・Love駆動開発・cs・ks・as に絞った。pd のほかの 45 の URL（知の窓 6・心理的安全性とは 日英・自己実現とは・メタ認知とは・恐れから…・to-james・breath-filter・原典の訳 28・blog 4）を `pd/sitemap.xml` から外し、noindex（`data-scope="search-out"`。工事中とは分け、llms の節は今のまま）を付けた |
