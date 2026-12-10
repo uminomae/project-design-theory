@@ -107,7 +107,7 @@
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心理環境の現状分析</span><span class="reader-linkcard__sub">pjdhiro の実践の一事例。止観で前提をそろえ、エニアグラム・穴と圧・力動の三つの軸で心の状況を見る</span><span class="reader-linkcard__url">project-design-theory/reader/psyche-asis.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法</span><span class="reader-linkcard__sub">pjdhiro の実践の一事例。止観で前提をそろえ、エニアグラム・穴と圧・力動の三つの軸で心の状況を見る</span><span class="reader-linkcard__url">project-design-theory/reader/psyche-asis.html</span></span>
 </a>
 </div>
 
