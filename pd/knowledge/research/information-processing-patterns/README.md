@@ -1,6 +1,6 @@
 # 情報処理のデザインパターン
 
-正本は `READER-information-processing-patterns.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-information-processing-patterns-template.html`）→ `pd/reader/information-processing-patterns.html`。工事中（noindex・`creativeWorkStatus: Draft`）で、骨組みだけ。副題は「記号の面から、処理の型を並べる」。HOME は棚「その他のページ」に仮に置く。
+正本は `READER-information-processing-patterns.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-information-processing-patterns-template.html`）→ `pd/reader/information-processing-patterns.html`。工事中（noindex・`creativeWorkStatus: Draft`）で、骨組みだけ。副題は「記号の面から、処理の型を並べる」。HOME は能力とはの棚の思考とはの隣に置く（能力とはの並びにも）。
 
 ## 起点
 
