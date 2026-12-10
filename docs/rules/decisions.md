@@ -484,6 +484,7 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-flow） | このやり方を鍛えるには、実際にコーディングするのがいい（鍛え方） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-load） | 耐性を、いくつもの事柄が重なったものと見る（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | この分析の土台を、メタ認知に置いています（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | 発達の段階で違う、自己の対象化のスキルが、すなわちメタ認知（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | 悪と弱は、守りたい穴です。（三つの軸をひと続きに読む解釈） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | 弱さが知られることの恐れは、恥不安として（悪と弱の例） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | プログラムコードで言うなら、悪さをするバグや脆弱性に対して（三つの軸のたとえ） | 発言 2026-12-10 | 2026-12-10 |
