@@ -932,6 +932,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 英語の短い版（全訳ではない・2026-12-11 pjdhiro の承認）。日本語版に毎回は追いつかない。英訳した日本語版の版はテンプレートに書く
+        ROOT / "knowledge/research/psyche-asis/READER-psyche-asis-en.md",
+        ROOT / "scripts/reader-psyche-asis-en-template.html",
+        ROOT / "reader/psyche-asis-en.html",
+        "flow",
+    ),
+    (
         # 人間関係のスキル（工事中・道案内）。人と関わる力を、このサイトのどのページで読むかのハブ。概念ページではない。
         # PMBOK ガイド第 7 版の 2.2.4.4 は入口の一つ（2026-12-08）。HOME・棚・サイトマップには載せない
         ROOT / "knowledge/research/interpersonal-skills/READER-interpersonal-skills.md",
