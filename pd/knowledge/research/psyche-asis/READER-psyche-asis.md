@@ -125,7 +125,7 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="emotional-processing.html#ep-labeling">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは：感情メタ認知</span><span class="reader-linkcard__sub">感情に名前を付けると何が起きるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは：感情メタ認知</span><span class="reader-linkcard__sub">感情に名前を付けると何が起きるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html#ep-labeling</span></span>
 </a>
 </div>
 
@@ -135,7 +135,7 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shikan.html#sk-pjdhiro">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">止観とは</span><span class="reader-linkcard__sub">止観の定義と来歴、瞑想を bzero() と海にたとえる pjdhiro の節。0 は心を無にした状態ではないことも読めます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shikan.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">止観とは：pjdhiro の止観は、0 にそろえて 1 を見に行く</span><span class="reader-linkcard__sub">止観の定義と来歴、瞑想を bzero() と海にたとえる pjdhiro の節。0 は心を無にした状態ではないことも読めます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shikan.html#sk-pjdhiro</span></span>
 </a>
 </div>
 
@@ -198,7 +198,7 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">自他境界とは</span><span class="reader-linkcard__sub">溶け込んだあと、自分の感情と人の感情を分けるときに</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-other-boundary.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="empathy.html#em-misunderstanding">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">共感とは：誤解は、どこで生まれるのか</span><span class="reader-linkcard__sub">同じ出来事を、共感と呼ぶ人と、巻き込まれと呼ぶ人がいる。その食い違い</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/empathy.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">共感とは：誤解は、どこで生まれるのか</span><span class="reader-linkcard__sub">同じ出来事を、共感と呼ぶ人と、巻き込まれと呼ぶ人がいる。その食い違い</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/empathy.html#em-misunderstanding</span></span>
 </a>
 </div>
 
@@ -324,10 +324,10 @@ pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="personality.html#パーソナリティ障害の分け方も型から重さと特性へ">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">性格とは：パーソナリティ障害の分け方も、型から重さと特性へ</span><span class="reader-linkcard__sub">DSM-5 の十の型、代わりの案のモデル、ICD-11 の重さと特性の分類</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/personality.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">性格とは：パーソナリティ障害の分け方も、型から重さと特性へ</span><span class="reader-linkcard__sub">DSM-5 の十の型、代わりの案のモデル、ICD-11 の重さと特性の分類</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/personality.html#パーソナリティ障害の分け方も型から重さと特性へ</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="defense-mechanisms.html#重さの水準とその上に並ぶ型">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心理的防衛機制とは：重さの水準と、その上に並ぶ型</span><span class="reader-linkcard__sub">人格の組織化の水準の上に、パーソナリティ障害の型を並べる見方</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/defense-mechanisms.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心理的防衛機制とは：重さの水準と、その上に並ぶ型</span><span class="reader-linkcard__sub">人格の組織化の水準の上に、パーソナリティ障害の型を並べる見方</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/defense-mechanisms.html#重さの水準とその上に並ぶ型</span></span>
 </a>
 </div>
 
@@ -353,7 +353,7 @@ ICD-11 のパーソナリティ障害の分類を紹介した論文は、次の�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="fear-stages-personality.html#守りたい穴ごとに同じ言葉はどう聞こえるか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">守りたい穴ごとに、同じ言葉はどう聞こえるか</span><span class="reader-linkcard__sub">同じ言葉が、穴ごとにどう届くかを試しに組んだ表。強い圧のもとで前の反応に戻るときの仮説も、同じページにあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、発達段階と性格をつないでみる：守りたい穴ごとに、同じ言葉はどう聞こえるか</span><span class="reader-linkcard__sub">同じ言葉が、穴ごとにどう届くかを試しに組んだ表。強い圧のもとで前の反応に戻るときの仮説も、同じページにあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html#守りたい穴ごとに同じ言葉はどう聞こえるか</span></span>
 </a>
 </div>
 
@@ -451,7 +451,7 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">発達段階とは：固着と退行</span><span class="reader-linkcard__sub">段階が進んでも、前のところへ戻ることがある</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">発達段階とは：固着と退行</span><span class="reader-linkcard__sub">段階が進んでも、前のところへ戻ることがある</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある</span></span>
 </a>
 </div>
 
@@ -528,10 +528,10 @@ pjdhiro は、三つの軸を、次のひと続きの流れとして読んでい
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="anxiety.html#不安が先か守りが先か">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">不安とは：不安が先か、守りが先か</span><span class="reader-linkcard__sub">アンナ・フロイト・新田・ヴァイラントを並べた章</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/anxiety.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">不安とは：不安が先か、守りが先か</span><span class="reader-linkcard__sub">アンナ・フロイト・新田・ヴァイラントを並べた章</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/anxiety.html#不安が先か守りが先か</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="defense-mechanisms.html#防衛の種類と水準">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心理的防衛機制とは：防衛の種類と水準</span><span class="reader-linkcard__sub">ペリーの七つの水準と、ヴァイラントの四つの水準</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/defense-mechanisms.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心理的防衛機制とは：防衛の種類と水準</span><span class="reader-linkcard__sub">ペリーの七つの水準と、ヴァイラントの四つの水準</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/defense-mechanisms.html#防衛の種類と水準</span></span>
 </a>
 </div>
 
@@ -543,7 +543,7 @@ pjdhiro は、三つの軸を、次のひと続きの流れとして読んでい
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="trust.html#ldd-emotion">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">信頼とは：信頼は、感情の中で、どこにあるのか</span><span class="reader-linkcard__sub">悪と弱を、防衛したいものと見る pjdhiro の言葉</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/trust.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">信頼とは：信頼は、感情の中で、どこにあるのか</span><span class="reader-linkcard__sub">悪と弱を、防衛したいものと見る pjdhiro の言葉</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/trust.html#ldd-emotion</span></span>
 </a>
 </div>
 
@@ -623,11 +623,11 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="anxiety.html#守りに戻るか向き合い続けるか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">不安とは：守りに戻るか、向き合い続けるか</span><span class="reader-linkcard__sub">不安とともにあることを支えるときに。不安が湧いたあと、守りに戻らずに向き合い続けるための支え</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/anxiety.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">不安とは：守りに戻るか、向き合い続けるか</span><span class="reader-linkcard__sub">不安とともにあることを支えるときに。不安が湧いたあと、守りに戻らずに向き合い続けるための支え</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/anxiety.html#守りに戻るか向き合い続けるか</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="emotional-processing.html#ep-flow-table">
 <img class="reader-linkcard__thumb" src="../assets/ogp/emotional-processing.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは</span><span class="reader-linkcard__sub">自分の反応を観て、人の感情と自分の感情を分けるときに。感情処理の流れと、pjdhiro の実践「在る、分ける」</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは：感情処理の流れと、六つの要素</span><span class="reader-linkcard__sub">自分の反応を観て、人の感情と自分の感情を分けるときに。感情処理の流れと、pjdhiro の実践「在る、分ける」</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html#ep-flow-table</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="interpersonal-skills.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">人間関係のスキル</span><span class="reader-linkcard__sub">言葉の受け止め方を確かめ、誤解を解くときに。人と関わるときに要る力</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/interpersonal-skills.html</span></span>
