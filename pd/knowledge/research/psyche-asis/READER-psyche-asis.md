@@ -560,6 +560,9 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 <a class="reader-linkcard glow-link" href="interpersonal-skills.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">人間関係のスキル</span><span class="reader-linkcard__sub">言葉の受け止め方を確かめ、誤解を解くときに。人と関わるときに要る力</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/interpersonal-skills.html</span></span>
 </a>
+<a class="reader-linkcard glow-link" href="knowledge-trust.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">知への信頼とは</span><span class="reader-linkcard__sub">分かったことが、誰を信じて成り立っているかを見直すときに。知識は、人への信頼に乗って流れる</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/knowledge-trust.html</span></span>
+</a>
 </div>
 
 <!--PART:巻末-->
