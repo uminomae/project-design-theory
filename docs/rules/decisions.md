@@ -490,7 +490,7 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | 弱さが知られることの恐れは、恥不安として（悪と弱の例） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | プログラムコードで言うなら、悪と弱は、外せない仕様のうち（三つの軸のたとえ） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | 心をこのように仕様と処理に分けると、一つの塊に見えていたものを（本文の帰属） | 発言 2026-12-11 | 2026-12-11 |
-| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | 防衛は、恋のような感情でもあります（記号で分けるだけでは足りない、の箇条。本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | たとえば、防衛には、転移という恋のような感情のエネルギーも入ります（記号で分けるだけでは足りない、の箇条。本文の帰属） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/home-flow-map/NAIVE-FLOW.md`（素朴体験の図の心の列の頭。張る先は `pd/reader/emotional-processing.html#ep-site`） | 感情は食事と排泄のよう（カードを縮めた図の文字） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/home-flow-map/NAIVE-FLOW.md`（素朴体験の図の入力の段の左。張る先は `pd/reader/love-driven-dev.html#ldd-expect`） | 期待は裏切られてからキックオフ（カードを縮めた図の文字） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-zero） | 止観と忍術の正心は、似ていると解釈しています。私欲も指させると（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
