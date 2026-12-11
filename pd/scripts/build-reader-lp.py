@@ -986,6 +986,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 忍術の伝書に書かれた、心の持ち方（工事中）。萬川集海・正忍記・忍秘伝の心の持ち方の条を、写本の画像で読んで
+        # 書ごとに並べる。翻字は崩し字を Claude が読んだもの。画像は載せず所蔵者のビューアへリンク（2026-12-11）
+        ROOT / "knowledge/research/ninja-mind/READER-ninja-mind.md",
+        ROOT / "scripts/reader-ninja-mind-template.html",
+        ROOT / "reader/ninja-mind.html",
+        "flow",
+    ),
+    (
         # 情報処理とは（工事中・骨組みだけ）。感情処理とはと対になる、情報処理を定義する概念ページ（2026-12-10）。
         # 型の解説は情報処理のデザインパターンが受け持つ。HOME は能力とはの棚の思考とはの隣に置く（能力とはの並びにも）
         ROOT / "knowledge/research/information-processing/READER-information-processing.md",
