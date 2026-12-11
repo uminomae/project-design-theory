@@ -525,6 +525,7 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-zero・止観と、メタ認知） | メタ認知は、自分の心の動きを（pjdhiro の三つの箇条を、文脈が分かる段落に推敲した Claude の案を、本人が選んだ） | 発言 2026-12-10 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-zero・止観と、メタ認知） | 止観とメタ認知は、かなり近い概念だと | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-gist・二段め） | このページは、pjdhiro の素朴体験論です。扱うのは（pjdhiro の説明を Claude が文にし、補いを選んでもらったもの） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-gist・二段め） | 三つの方向は括弧を外し「東洋の忍術の書、西洋の精神医学や臨床心理学の研究、幼児の育ちを願うアニメの歌」と一続きに言い、長さを詰める（Claude の案 A を選んだもの） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-load・耐性に重なるもの） | 回復の機会は、本人がまわりを活かす力でもあり（pjdhiro の見方を Claude が文にし、選んでもらったもの） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-load・章の結び） | 圧や耐性は、心を動かすエネルギーのようなものです（同上） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-merge・溶け込み、戻って、分けて見る） | 実際には、感じながら分けることと（pjdhiro の見方を Claude が文にし、選んでもらったもの） | 発言 2026-12-11 | 2026-12-11 |
