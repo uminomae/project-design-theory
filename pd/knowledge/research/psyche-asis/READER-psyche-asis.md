@@ -117,12 +117,6 @@ pjdhiro は、メタ認知を、次のように見ています。<!--出どこ�
 
 ベイトマンとフォナギーは、メンタライジングを、自分と人を、心の状態から理解していく営みと書いています。この力は、早い時期の人との関係の質に根ざして育ち、強いストレスの下では消えたように見えやすい、とされます。
 
-心の中を指さして見る手立ては、ほかにもあります。
-
-- **認知行動療法**：考えと自分を同じものと見なさなくなる、脱中心化（上の畳み）
-- **感情のラベリング**：感情に名前を付けると、扁桃体の働きが弱まった（リーバーマンたち 2007 年、トーレとリーバーマン 2018 年）
-- **森田療法**：注意を向けるほど感覚が鋭くなることを、森田正馬は精神交互作用と呼んだ。不安を取り除こうとすることが、苦しみを大きくする
-
 このページでは、自己の対象化の力が育ちで違い、強い苦しさの中で働きにくくなる所を重ねて見ています。同じものではありません。
 
 <div class="reader-linkcards">
@@ -131,7 +125,7 @@ pjdhiro は、メタ認知を、次のように見ています。<!--出どこ�
 </a>
 </div>
 
-出典：[Bateman & Fonagy (2010)](https://doi.org/10.1002/j.2051-5545.2010.tb00255.x) "Mentalization based treatment for borderline personality disorder", *World Psychiatry* 9(1):11–15（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2816926/)で確認。p.11、節「What is mentalization?」）／[Lieberman, Eisenberger, Crockett, Tom, Pfeifer & Way (2007)](https://doi.org/10.1111/j.1467-9280.2007.01916.x) *Psychological Science* 18(5):421–428（「感情の処理とは」で本文を確認。[Wayback の記録](https://web.archive.org/web/20130824063625/http://www.scn.ucla.edu/pdf/AL(2007).pdf)）／[Torre & Lieberman (2018)](https://doi.org/10.1177/1754073917742706) *Emotion Review* 10(2):116–124（「感情の処理とは」で本文を確認。[Wayback の記録](https://web.archive.org/web/20220728203644/https://journals.sagepub.com/doi/pdf/10.1177/1754073917742706)）／森田正馬 (1928)『神經質ノ本態及療法』吐鳳堂書店（「不安とは」で本文を確認。[国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/1049833)）
+出典：[Bateman & Fonagy (2010)](https://doi.org/10.1002/j.2051-5545.2010.tb00255.x) "Mentalization based treatment for borderline personality disorder", *World Psychiatry* 9(1):11–15（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2816926/)で確認。p.11、節「What is mentalization?」）
 
 </details>
 
@@ -252,11 +246,6 @@ pjdhiro は、出来事を、リソのエニアグラムの 81 の状況と照�
 - 段階も性格も、ゼロかイチかでくっきり分かれるものではなく、スペクトラムで、強弱もあります。照らし合わせて分かるのは、手がかり程度です。その可能性の範囲をカバーするように対処します<!--出どころ:発言 2026-12-10-->
 
 <!--FIGURE:enneagram-9x9-->
-
-### <span class="toc-sec"></span>照らし合わせるときに見ること
-
-- いま、どの恐れが強く出ているか
-- その囚われが、どのくらい強いか（どのレベルか）
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="enneagram.html">
@@ -428,12 +417,6 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 臨床心理学の苦痛耐性（ディストレス・トレランス）の研究は、嫌な状態に耐えられると感じる力と、実際に耐える振る舞いを分けています。概念と測り方には、まだ答えの出ていない問いが多い、とされます。
 
-耐性を、耐える力としてだけ見ない見方もあります。
-
-- **抱えること**（ウィニコット）：頼って抱えられることが、あてにできる感じの足場になる
-- **ネガティブ・ケイパビリティ**（キーツ）：不確かさの中に「いられる」力。名づけの文に、堪える語は無い
-- **GRIT**（ダックワースたち）：何年も努力と関心を保つこと。どんな忍耐かは、定義からは分からない
-
 このページの耐性は、いくつもの事柄が重なったもので、一つの尺度では測りません。
 
 <div class="reader-linkcards">
@@ -442,7 +425,7 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 </a>
 </div>
 
-出典：[Zvolensky, Vujanovic, Bernstein & Leyro (2010)](https://doi.org/10.1177/0963721410388642) *Current Directions in Psychological Science* 19(6):406–410（[PMC7978414](https://pmc.ncbi.nlm.nih.gov/articles/PMC7978414/) の著者稿で本文を確認。要旨・節「Theoretical Framework」「Flexibility and context」）／Winnicott (1960) "The theory of the parent-infant relationship", *International Journal of Psycho-Analysis* 41:585–595（「Love駆動開発」で本文を確認。[Internet Archive の写し](https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960)。抱えることの定義 p.589）／Keats の 1817 年 12 月 22 日の手紙（*Letters of John Keats to His Family and Friends*, Macmillan, 1891 の Letter XXIV。[Internet Archive の写し](https://archive.org/details/lettersofjohnkea00keatuoft/page/48/mode/2up)で本文を確認。p.48）／[Duckworth, Peterson, Matthews & Kelly (2007)](https://doi.org/10.1037/0022-3514.92.6.1087) *Journal of Personality and Social Psychology* 92(6):1087（「Love駆動開発」で本文を確認。定義 pp.1087–1088）
+出典：[Zvolensky, Vujanovic, Bernstein & Leyro (2010)](https://doi.org/10.1177/0963721410388642) *Current Directions in Psychological Science* 19(6):406–410（[PMC7978414](https://pmc.ncbi.nlm.nih.gov/articles/PMC7978414/) の著者稿で本文を確認。要旨・節「Theoretical Framework」「Flexibility and context」）
 
 </details>
 
@@ -556,14 +539,14 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 
 <strong>pjdhiro の見方：</strong>お殿様のような権力、武士のような名誉、商人のような財力、そういうものから離れて、静かに耐え忍び、問題を解決する。そういう用途だと思います。<!--出どころ:発言 2026-12-11-->
 
-<strong>pjdhiro の見方：</strong>意識せずに自然体でやっていた、なってしまっていた事を、意識的に行うようにしてから 15 年経ち、数年単位で現れる成果を振り返りながら記述しています。因果は論証が難しく、全て帰納的な推論です。<!--出どころ:発言 2026-12-11-->
-
 <strong>pjdhiro の見方：</strong>我が子が赤ちゃんの時、大便を排泄することを、宝物のように喜んだ。この分析手法は、そういう作業に近いと思います。<!--出どころ:発言 2026-12-11-->
 
 <a id="pa-train"></a><strong>pjdhiro の見方：</strong>このやり方を鍛えるには、実際に実装してみるのがいいです。つまり、次のようなことです。<!--出どころ:発言 2026-12-10-->
 
 - 自分をデバッグする、リファクタリングする
 - 子育てや教育を行う
+
+<strong>pjdhiro の見方：</strong>意識せずに自然体でやっていた、なってしまっていた事を、意識的に行うようにしてから 15 年経ち、数年単位で現れる成果を振り返りながら記述しています。因果は論証が難しく、全て帰納的な推論です。<!--出どころ:発言 2026-12-11-->
 
 対処に役立つページは、次の関連リンクに並べます。
 
