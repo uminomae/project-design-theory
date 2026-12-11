@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/ninja-mind.html を直接編集しないでください。
+  正本:   knowledge/research/ninja-mind/READER-ninja-mind.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「忍術の伝書に書かれた、心の持ち方」のページです（工事中）。萬川集海（国立公文書館 内閣文庫本）・正忍記（国立国会図書館本）・忍秘伝（東北大学附属図書館所蔵 狩野文庫本）から、心の持ち方を書いた条を、書ごとに翻字・大意・写本のコマへのリンク・読みの確かさの印（◎○）で並べる。
+  翻字は写本の画像を Claude が読んだもの（崩し字の読み違いがありうる）。推読が大半の所（△）は引かない。
+  「刃の下に心」の言い方は見た写本に無い（萬川集海は「刄ノ心」、正忍記は「刃に心を置たる形」）。「耐」の字も無い。茶道・禅との影響関係は扱わない。
+  画像は載せず、所蔵者のビューアへリンクする。読み物「心の現状分析手法」の「忍術では」の畳みから指される。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>忍術の伝書に書かれた、心の持ち方 | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ninja-mind.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="忍術の伝書三つ（萬川集海・正忍記・忍秘伝）から、心の持ち方を書いた条を、写本の画像で読んで書ごとに並べたページ。刃の心と書く忍の字、堪忍、本心を奪う敵、臆病は心の錆、危うい場で心を動かさないこと、温和と丁寧の心。翻字は崩し字を AI が読んだもので、各条から所蔵者の写本のコマへリンクする。">
+    <meta property="og:title" content="忍術の伝書に書かれた、心の持ち方">
+    <meta property="og:description" content="忍術の伝書三つ（萬川集海・正忍記・忍秘伝）から、心の持ち方を書いた条を、写本の画像で読んで書ごとに並べたページ。刃の心と書く忍の字、堪忍、本心を奪う敵、臆病は心の錆、危うい場で心を動かさないこと、温和と丁寧の心。翻字は崩し字を AI が読んだもので、各条から所蔵者の写本のコマへリンクする。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ninja-mind.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="忍術の伝書に書かれた、心の持ち方">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-11">
+    <meta property="article:modified_time" content="2026-12-11">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "忍術の伝書に書かれた、心の持ち方",
+          "description": "忍術の伝書三つ（萬川集海・正忍記・忍秘伝）から、心の持ち方を書いた条を、写本の画像で読んで書ごとに並べたページ。刃の心と書く忍の字、堪忍、本心を奪う敵、臆病は心の錆、危うい場で心を動かさないこと、温和と丁寧の心。翻字は崩し字を AI が読んだもので、各条から所蔵者の写本のコマへリンクする。",
+          "keywords": "忍術, 忍者, 萬川集海, 正忍記, 忍秘伝, 正心, 刄ノ心, 堪忍, 本心, 心の錆, 写本, 翻字, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/ninja-mind.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ninja-mind.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-11",
+          "dateModified": "2026-12-11",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "忍術の伝書（萬川集海・正忍記・忍秘伝）"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「忍術の伝書に書かれた、心の持ち方」のページです（工事中）。萬川集海・正忍記・忍秘伝から、心の持ち方を書いた条を、書ごとに翻字・大意・写本のコマへのリンク・読みの確かさの印で並べる。翻字は崩し字を Claude が読んだもので、推読が大半の所は引かない。「刃の下に心」の言い方と「耐」の字は、見た写本に無い。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-11<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ninja-mind/READER-ninja-mind.md">GitHub の原稿</a><br>
+                注記：翻字は、写本の崩し字を Claude が読んだものです。読み違いがありえます。引用や論拠には、リンク先の写本の画像を見てください。
+            </div>
+            <header class="reader-hero">
+                <h1>忍術の伝書に書かれた、心の持ち方 <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">萬川集海・正忍記・忍秘伝を、写本で読む</p>
+            </header>
+            <article class="reader-article prose-block">
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">これは何か</span>忍術の伝書三つ（『萬川集海』『正忍記』『忍秘伝』）から、心の持ち方を書いた条を選び、写本の画像で読んで、書ごとに並べたページです。条ごとに、翻字（写本の字を今の字に写したもの）、大意、写本のそのコマへのリンク、読みの確かさの印を置きます。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">写本と読み</span>
+<p><b>翻字は、写本の画像を Claude（AI）が読んだものです。崩し字・異体字の読み違いがありえます。人の校閲はまだです。</b>引用や論拠には、リンク先の写本の画像を見てください。有料の訳註や、ウェブの現代語訳は見ていません。</p>
+<ul class="reader-lead__list">
+<li>『萬川集海』：国立公文書館の内閣文庫本（全 11 冊のうち、序から巻五までの冊 1〜3 を見た）</li>
+<li>『正忍記』：国立国会図書館の本（寛保三年〔1743〕の写し）</li>
+<li>『忍秘伝』：東北大学附属図書館所蔵の狩野文庫本（享保十八年〔1733〕の写し）。国書データベースで見られる</li>
+</ul>
+<p>画像はこのページに載せず、条ごとに、所蔵者のビューアへリンクします。</p>
+</div>
+
+<div class="reader-lead"><span class="reader-lead__label">読み方</span>
+<ul class="reader-lead__list">
+<li>条の終わりの行の印：◎ は二度読んでほぼ確か、○ は骨組みは読めたが一部の字が不確か。推読が大半の所は、このページでは引きません。</li>
+<li>翻字の中の ［？］ は直前の字が不確か、〓 は読めない字、… は略した所です。</li>
+<li>「メ」は「シテ」を一字にした略字、「丁」「ヿ」は「事（こと）」の略字を写したものです。</li>
+<li>「コマ 22 右頁」は、写本の画像の通し番号（コマ）と、見開きの右か左かです。</li>
+<li>大意は Claude の要約です。</li>
+</ul>
+</div>
+
+<details class="acc"><summary>見た写本に無かったもの — 「刃の下に心」と「耐」の字</summary>
+
+<ul>
+<li>「忍」の字は刃の下に心と書く、という言い方は、見た写本の範囲にはありません。『萬川集海』は「刄ノ心ト書」、『正忍記』は「刃に心を置たる形」と書きます。上下の言い方は、『当流奪口忍之巻註』（伊賀流忍者博物館蔵）を研究者が紹介した記事（山田雄司「<a href="https://www.igaportal.co.jp/ninja/1804">「忍」のもつ意味</a>」伊賀ポータル）でだけ見ています。その原本は見ていません。</li>
+<li>「耐」の字は、見た範囲にはありません。耐えることは、「堪忍」「忍」「こらへ」と書かれています。</li>
+<li>『忍秘伝』には、「忍」の字を刃と心で説く所も、堪忍を説く所もありません（全コマを見た）。</li>
+</ul>
+</details>
+
+<p class="reader-lead"><span class="reader-lead__label">このサイトでは</span>読み物「<a href="psyche-asis.html">心の現状分析手法</a>」の四つの「忍術では」の畳みが、このページの条を指しています。</p>
+
+<details class="sec" id="萬川集海は忍術の本を心に置く" open><summary>『萬川集海』は、忍術の本を心に置く</summary><div class="secbody">
+
+
+<p><a id="nm-bansen"></a>『萬川集海』は、忍術をまとめた伝書です。所蔵する国立公文書館の解説では、藤林保武が延宝四年（1676）に集大成したものです。心を正しくする正心の巻を、術の巻より前に置いています。</p>
+<p>写本：国立公文書館 内閣文庫本の<a href="https://www.digital.archives.go.jp/item/4465133">冊 1</a>（巻一）・<a href="https://www.digital.archives.go.jp/item/4465135">冊 2</a>（巻二・巻三 正心）・<a href="https://www.digital.archives.go.jp/item/4351709">冊 3</a>（巻五 将知）。国立公文書館のビューアは冊ごとに開きます。コマは開いた先で送ってください。</p>
+<h3 id="忍の名は刃の心と書く字から付けた--巻一-忍術問答"><span class="toc-sec"></span>「忍」の名は、刃の心と書く字から付けた — 巻一 忍術問答</h3>
+<blockquote class="reader-callout">
+<p>吾邦ニテ忍ト号タルハ即チ刄ノ心ト書タル義ニヨツテ此術ノ号トス是偏ク術ノ本ヲ以テ名クル也…其根本ハ皆一心堅貞ニメ喩ハ刄ノ堅ク鋭キガコトク也</p>
+</blockquote>
+<p>問答の形の条です。中国で、この術を間諜・遊偵などと呼んだのは、術の末から付けた名だ。日本で「忍」と呼ぶのは、刃の心と書く字の義からで、術の本から付けた名だ、と答えます。その根本は、心を一つにして堅く正しく保つことで、刃が堅く鋭いようなものだ、と書きます。</p>
+<p>所在：冊 1 コマ 22 右頁 ◎</p>
+<blockquote class="reader-callout">
+<p>一心刄ノコトク鋭ク堅キニ非スメ鈍ク柔ナラハ…敵ヱ近ツク時ハ心臆シテ謀計行ハレズ若シ近寄ルト云トモ其心安静ナラス言葉煩躁ニメ其謀畧外面ニ顕ハレ</p>
+</blockquote>
+<p>心が刃のように鋭く堅くなく、鈍く柔らかいと、敵に近づくときに臆して、謀が行えません。近づけたとしても、心が落ち着かず、言葉が騒がしくなり、謀が外に表れて、ついには敵に捕らえられる、と書きます。</p>
+<p>所在：冊 1 コマ 22 左頁 ○</p>
+<h3 id="堪忍は主君に命を預けた者の心得として出てくる--巻二-正心第一"><span class="toc-sec"></span>堪忍は、主君に命を預けた者の心得として出てくる — 巻二 正心第一</h3>
+<blockquote class="reader-callout">
+<p>若小節ニカヽハリ小恥ヲ不忍メ私ノ爲ニ身ヲ亡サバ是ヲ禄賊ドモ匹夫ノ勇ドモ云ツヘシ</p>
+</blockquote>
+<blockquote class="reader-callout">
+<p>禄ヲ君ニ受ル者ハ常ニ人ト語ル毎ニ云ヘシ我命我恣ニ或ハ生キ或ハシスル道ニ非ス主君ニウリテ置タル故也、是故譬ヒ我ヲフミ打者有之トモ堪忍スベシ、然ハ比丘尼同前ノ我也</p>
+</blockquote>
+<p>この道を業とする者は、戦のときに主君のために大忠節を尽くすことを志せ、という条の中です。小さな節にこだわり、小さな恥を忍べずに、私事で身を滅ぼすのは、禄盗人とも、匹夫の勇とも言うべきだ、と書きます。禄を受ける者は、ふだんから人に言っておけ、とも書きます。わが命は主君に売り置いたもので、自分の思うままに生き死にするものではない。だから、踏み打つ者がいても堪忍する。私は比丘尼（尼）と同じだ、と。</p>
+<p>堪忍は、ここでは忠節の文脈で出てきます。自分の命を自分のものとしない、という置き方が、堪忍の理由になっています。</p>
+<p>所在：冊 2 コマ 8 右頁 ○・コマ 8 左頁 ◎</p>
+<blockquote class="reader-callout">
+<p>孔子曰小不忍則乱大謀</p>
+</blockquote>
+<blockquote class="reader-callout">
+<p>杜牧カ詩ニ包羞忍恥是男子</p>
+</blockquote>
+<p>続けて、小さなことを忍ばなければ大きな謀を乱す、という孔子の語を引き、韓信の股くぐりの話を挙げます。恥を包み忍ぶのが男子だ、という杜牧の詩も引きます。</p>
+<p>所在：冊 2 コマ 9 右頁・コマ 9 左頁 ○</p>
+<h3 id="酒色欲は本心を奪う敵とされる--巻二-正心第一"><span class="toc-sec"></span>酒・色・欲は、本心を奪う敵とされる — 巻二 正心第一</h3>
+<blockquote class="reader-callout">
+<p>常ニ酒色欲ノ三ツヲ堅禁制シフケリ樂ムヘカラズ酒色欲ノ三ハ元我本心ヲ奪フ敵ナリ</p>
+</blockquote>
+<p>酒・色・欲の三つを堅く禁じ、ふけり楽しんではならない。この三つは、もとより自分の本心を奪う敵だ、と書きます。</p>
+<p>所在：冊 2 コマ 9 左頁〜コマ 10 右頁 ○</p>
+<h3 id="心が忍の字になると外の物に犯されない--巻二-正心第一刄心"><span class="toc-sec"></span>心が忍の字になると、外の物に犯されない — 巻二 正心第一「刄心」</h3>
+<blockquote class="reader-callout">
+<p>夫忍ノ一字刄ノ心ト書リ如此ノ字ヲ以此術ノ名トスルヿハ何ソや全体武勇ヲ宗トスル故也</p>
+</blockquote>
+<p>忍の一字を刃の心と書き、この字を術の名にしたのは、この術が武勇を宗とするからだ、と書きます。ただし武勇は、一時の怒りによる血気の勇でなく、義理の勇でなければならない、と続けます。</p>
+<p>所在：冊 2 コマ 10 左頁 ○</p>
+<blockquote class="reader-callout">
+<p>暴虎馮河而死而無悔者吾不与也必也臨事而懼好謀而成者也</p>
+</blockquote>
+<p>血気の勇を戒めるところで、孔子が子路を戒めた語を引きます。素手で虎に挑み、歩いて河を渡って、死んでも悔いない者とは共にしない。事に臨んで懼れ、謀を好んで成し遂げる者と共にする、という語です。</p>
+<p>所在：冊 2 コマ 11 左頁 ○</p>
+<blockquote class="reader-callout">
+<p>人欲ノ心衰テ次第ニ私欲ウスク成行テ彼露レ難キ道心浮雲ノ晴タル月ノコトク明ニ露ハルヽ故ニ自仁義忠信ノ道ニ通達スルトキハ我心忍ノ一字トナル也心忍ノ字トナル時ハ更ニ外物ノ爲ニ犯サルヽヿナキニ因テ万端ニツキ聊モ倒顛スルヿナクメ義理ノ勇ニナル也</p>
+</blockquote>
+<p><a id="nm-jinshin"></a>胸の中には、私欲の心（人心）と、道の心（道心）が交じっている、という段の結びです。道心を主人にして、人心を従わせるよう、ふだんから務める。すると私欲が次第に薄れ、表れにくい道心が、雲の晴れた月のように明らかに表れる。仁義忠信の道に通じると、わが心は忍の一字になる。心が忍の字になれば、外の物に犯されることがなく、何事にも少しも倒れず、義理の勇になる、と書きます。</p>
+<p>所在：冊 2 コマ 18 右頁〜左頁 ○</p>
+<h3 id="死を恐れる心は身への執着から来る--巻三-正心第二二字之事"><span class="toc-sec"></span>死を恐れる心は、身への執着から来る — 巻三 正心第二「二字之事」</h3>
+<blockquote class="reader-callout">
+<p>全實ニ生スルニ非ス不生ノ生也死スルニ似タリト云トモ全實ニ滅スルニ非ス不死ノ死也</p>
+</blockquote>
+<p>人は五行（木火土金水）が仮に和合して生まれ、死ねば元に帰る、という段です。生まれるようで本当に生まれるのではなく、滅びるようで本当に滅びるのではない、と書きます。</p>
+<p>所在：冊 2 コマ 28 右頁 ○</p>
+<blockquote class="reader-callout">
+<p>一身ハ皆五行ナルヲ我物ト思ヒテ執着シ我フカシ</p>
+</blockquote>
+<p>迷う人は、五行でできた身を自分の物と思って執着する。だから死を嫌い、敵に向かうときは、ふだんと違って臆病になる、と続けます。</p>
+<p>所在：冊 2 コマ 28 左頁〜コマ 29 右頁 ○</p>
+<blockquote class="reader-callout">
+<p>事ノ急ナルニ臨ンテハ思切必死ント思ヒ定ルニ無ㇾ如思切必ス死ント思定レハ反テ其難ヲ遁レテ生ルモノ也</p>
+</blockquote>
+<blockquote class="reader-callout">
+<p>此身ニ執着セス三忘ノ鐵心ヲ以テ思切リ死セント思ヘハ更ニ意識分別ノ調義ノ心モナク餘念モナク成リテ其心了々分明ニメ定リ不動</p>
+</blockquote>
+<p>急のときは、思い切って必ず死ぬと定めるのがいちばんで、そう定めれば、かえって難を逃れて生きる、と書き、呉子の語を引きます。身に執着せず、鉄の心で思い切ると、分別の心も余念もなくなり、心ははっきりと定まって動かない、と続けます。</p>
+<p>所在：冊 2 コマ 31 右頁・コマ 31 左頁 ○</p>
+<h3 id="臆病は心の錆なので日々磨く--巻三-正心第二の終わり"><span class="toc-sec"></span>臆病は心の錆なので、日々磨く — 巻三 正心第二の終わり</h3>
+<blockquote class="reader-callout">
+<p>人ト戦ハント思フ時必脇指ノ目クキヲ抜ヘシ目釘ヲ抜ハ必勝利アルヘシ…能々考ヲツケ案シ見ヘシ忍ノ一字ノ心是ニテ合点ユクベシ</p>
+</blockquote>
+<p>ある剛の者の言葉として、人と戦おうと思うときは、脇差の目釘を抜け、抜けば必ず勝つ、と引きます。その意をよく考えよ、忍の一字の心はこれで合点がゆく、と書きます。すぐ前には、王鎮悪が舟を流して退く道を断ち、兵が身を捨てて勝った話を置いています。</p>
+<p>所在：冊 2 コマ 38 右頁 ○</p>
+<blockquote class="reader-callout">
+<p>然レトモ其旨ヲ能心得ナカラ時トメ臆病起ル事アリ是ヲヤメン事如何スヘキヤ答是皆心ノサビナリ日々ニ琢磨スヘシ</p>
+</blockquote>
+<blockquote class="reader-callout">
+<p>夫寝ハ人ノ小陰也死ハ人ノ大陰也…死スルヲカマハズ何ヲカ恐レン哉</p>
+</blockquote>
+<p>巻の終わりの問答です。死を恐れるべきでないと分かっていても、時に臆病が起きる。これをやめるにはどうすればよいか。答えは、それはみな心の錆なので、日々磨け、です。続けて、年に春と冬があり、日に昼と夜があり、人に覚めることと寝ることがある、という陰陽の理を説きます。寝ることは人の小さな陰、死は大きな陰で、寝ることを嫌わないのに、死を何を恐れることがあろう、と結びます。</p>
+<p>所在：冊 2 コマ 38 左頁・コマ 39 右頁 ○</p>
+<h3 id="召し抱える忍者にはふだんの柔らかさと芯を求める--巻五-将知忍者可召仕次第ノ事"><span class="toc-sec"></span>召し抱える忍者には、ふだんの柔らかさと芯を求める — 巻五 将知「忍者可召仕次第ノ事」</h3>
+<blockquote class="reader-callout">
+<p>平素柔和ニ義理甚ク欲少ク</p>
+</blockquote>
+<blockquote class="reader-callout">
+<p>天命ヲ知テ儒佛ノ理ヲ兼備シ死生有命丁ヲ常々心ニカケ人欲ノ私ニ離シ丁ヲ平生嗜ミ</p>
+</blockquote>
+<blockquote class="reader-callout">
+<p>諍論スルコトヲ不好柔和ニメ然モ威有テ義深ク</p>
+</blockquote>
+<p>召し抱える忍者の、十の条件を挙げる条です。ふだんは柔和で、義理が深く、欲が少ないこと。天命を知り、儒と仏の理をそなえ、死生に命があることを常に心にかけ、人欲の私から離れることを、ふだんから心がけること。人と争うことを好まず、柔和で、しかも威があり、義が深いこと。十をそなえた者を上忍という、と書きます。</p>
+<p>所在：冊 3 コマ 29 左頁〜コマ 30 右頁 ○</p>
+<p>『萬川集海』は、忍の名を、刃の心と書く字に求め、心を一つにして堅く正しく保つことを、術の本に置きます。堪忍は、主君に命を預けた者の心得として出てきます。臆病は、身への執着から来るもの、また日々磨くべき心の錆として書かれています。</p>
+</div></details><details class="sec" id="正忍記は危うい場で心を動かさないことを求める" open><summary>『正忍記』は、危うい場で心を動かさないことを求める</summary><div class="secbody">
+
+
+<p><a id="nm-shoninki"></a>『正忍記』は、上（天）・中（地）・下（人）の三巻の伝書です。序は延宝九年（1681）で、勝田何求斎養真の署名があります。国立国会図書館の写本は、寛保三年（1743）の写しです。字は行書・草書の崩しで、推読の多い所が残ります。推読が大半の所は引いていません。</p>
+<p>写本：国立国会図書館デジタルコレクションの<a href="https://dl.ndl.go.jp/pid/12865777">天</a>・<a href="https://dl.ndl.go.jp/pid/12865778">地</a>・<a href="https://dl.ndl.go.jp/pid/12865779">人</a>。条ごとのリンクは、そのコマを開きます。</p>
+<h3 id="危うい場で心を動かさない者でなければ謀は遂げられない--天-序"><span class="toc-sec"></span>危うい場で心を動かさない者でなければ、謀は遂げられない — 天 序</h3>
+<blockquote class="reader-callout">
+<p>臨撃柝誰何之際苟不動其心而非辨捷多智之精卒則得而不能遂其謀也</p>
+</blockquote>
+<p>忍兵の術は、謀の要で、進退と利害がかかる、という序の中です。夜回りの拍子木が鳴り、誰何される場に臨んで、心を動かさず、機敏で智の多い者でなければ、謀を遂げられない、と書きます。</p>
+<p>所在：<a href="https://dl.ndl.go.jp/pid/12865777/1/4">天 コマ 3 左頁〜コマ 4 右頁</a> ○</p>
+<h3 id="忍の字は刃に心を置いた形--天-正忍記一流之次第"><span class="toc-sec"></span>忍の字は、刃に心を置いた形 — 天 正忍記一流之次第</h3>
+<blockquote class="reader-callout">
+<p>［忍？］文字さへや刃に心を置たる形なり</p>
+</blockquote>
+<p>忍の文字は、刃に心を置いた形だ、と書きます。行の頭の小さな字は、「忍」の崩しか「ぞ」か、決めきれません。前後の行は推読が大半なので、引きません。</p>
+<p>所在：<a href="https://dl.ndl.go.jp/pid/12865777/1/13">天 コマ 13 右頁</a> ○</p>
+<h3 id="自分は心静かに相手の心の油断から入る--天-初巻-忍出立の習"><span class="toc-sec"></span>自分は心静かに、相手の心の油断から入る — 天 初巻 忍出立の習</h3>
+<p>変装の形を説く章です。形を崩さず、「心静かに」思え、と書きます（<a href="https://dl.ndl.go.jp/pid/12865777/1/22">天 コマ 22 左頁</a> ○。前の行は推読）。章の終わりには、古法の十の忍を挙げます。</p>
+<blockquote class="reader-callout">
+<p>如焔忍　人ノ心ニユダンアレハ入ル</p>
+</blockquote>
+<p><a id="nm-nyoen"></a>十の忍の一つ、如焔忍の注です。相手の心に油断があれば入る、と書きます。十の忍は、この書の初めから終わりまでの全部の心なので、初めの習いに記す、深く察せよ、と結びます。</p>
+<p>所在：<a href="https://dl.ndl.go.jp/pid/12865777/1/23">天 コマ 23 左頁</a>・コマ 24 右頁 ○</p>
+<h3 id="慎んで本心を失わない--地-敵防キと云習"><span class="toc-sec"></span>慎んで、本心を失わない — 地 敵防キと云習</h3>
+<blockquote class="reader-callout">
+<p>忍ハ命を全してこそ事を遂ルと知</p>
+</blockquote>
+<blockquote class="reader-callout">
+<p>慎て本心をうしなふべからず</p>
+</blockquote>
+<p>忍びは、命を全うしてこそ事を遂げる、と章を始めます。敵は、刃よりも、酒や遊興を勧めて人を取り込む謀を使う（この所は推読が多い）。だから、この道では、慎んで本心を失ってはならない、と結びます。</p>
+<p>所在：<a href="https://dl.ndl.go.jp/pid/12865778/1/12">地 コマ 12 右頁・左頁</a> ○</p>
+<h3 id="こらえがたい所を堪忍する--人-心之納当理事"><span class="toc-sec"></span>こらえがたい所を、堪忍する — 人 心之納当理事</h3>
+<blockquote class="reader-callout">
+<p>人の不知所を能察し不及所を能はかる［？］こらへ難キ所を堪忍し</p>
+</blockquote>
+<p>心を納めるとは、情に引かれず、理に当たることだ、という章です。人の知らない所をよく察し、及ばない所をよく量り、こらえがたい所を堪忍して進め、と書きます。この巻で「堪忍」の語を見たのは、ここだけです。章の残りは推読が大半なので、引きません。</p>
+<p>所在：<a href="https://dl.ndl.go.jp/pid/12865779/1/14">人 コマ 14 右頁</a> ○（「こらへ難キ所を堪忍」の行は ◎）</p>
+<p>『正忍記』は、危うい場で心を動かさないこと、本心を失わないこと、こらえがたい所を堪忍することを、別々の章で書いています。忍の字は、刃に心を置いた形だと書きます。</p>
+</div></details><details class="sec" id="忍秘伝は心の持ち方を術の条に短く添える" open><summary>『忍秘伝』は、心の持ち方を、術の条に短く添える</summary><div class="secbody">
+
+
+<p><a id="nm-ninpiden"></a>『忍秘伝』は、奥書に永禄三年（1560）の服部半蔵ほかの名がある伝書です。東北大学附属図書館所蔵の狩野文庫本は、享保十八年（1733）に加藤作左衛門が写したものです。道具や、忍び入る手立ての条が多く、心の持ち方は、条の中や奥書に短く添えられています。</p>
+<p>写本：『忍秘伝』東北大学附属図書館所蔵（狩野文庫）。<a href="https://kokusho.nijl.ac.jp/biblio/100331067/1">国書データベース</a>（DOI 10.20730/100331067）。条ごとのリンクは、そのコマを開きます。</p>
+<h3 id="小児のように正直に--竊盗"><span class="toc-sec"></span>小児のように、正直に — 竊盗</h3>
+<blockquote class="reader-callout">
+<p>口イ　小児ノ如ク正直ニトセ</p>
+</blockquote>
+<p>一人の謀で大軍を破る、忍びの働きの大きさを述べた条の終わりに、口伝として添えられた一句です。「口イ」は口伝の略と読みました。末の「トセ」は自信がありません。</p>
+<p>所在：<a href="https://kokusho.nijl.ac.jp/biblio/100331067/19">コマ 19 右頁</a> ○</p>
+<h3 id="常に心に掛け続けて工夫し鍛錬する--巻之三の奥書"><span class="toc-sec"></span>常に心に掛け、続けて工夫し鍛錬する — 巻之三の奥書</h3>
+<blockquote class="reader-callout">
+<p>右此條々常可被掛心</p>
+</blockquote>
+<blockquote class="reader-callout">
+<p>一心佛法神力不掛心輩</p>
+</blockquote>
+<blockquote class="reader-callout">
+<p>連々工夫鍛錬</p>
+</blockquote>
+<p>これらの条々を常に心に掛けよ、と書きます。一心・仏法・神力を心に掛けない者には伝えない、常々工夫し鍛錬せよ、と続けます。前後のつながりには、読み取れていない所があります。</p>
+<p>所在：<a href="https://kokusho.nijl.ac.jp/biblio/100331067/24">コマ 24 右頁</a> ○</p>
+<h3 id="商工の人に交わるときは心を温和に持つ--巻之四-忍出立之秘傳"><span class="toc-sec"></span>商工の人に交わるときは、心を温和に持つ — 巻之四 忍出立之秘傳</h3>
+<blockquote class="reader-callout">
+<p>商工ノ輩ニ交ルニ礼儀ヲ薄クシ立振舞ヲ軽クシテ心ヲ温和ニ持</p>
+</blockquote>
+<p><a id="nm-onwa"></a>忍びに出るときは、その国の言葉や風俗をまねて、武士・出家・商人などに化ける、という条の中です。商工の人に交わるときは、礼儀を薄くし、振る舞いを軽くし、心を温和に持って、物を知らない体で、職の話をさせる、と書きます。</p>
+<p>所在：<a href="https://kokusho.nijl.ac.jp/biblio/100331067/26">コマ 26 右頁</a> ○</p>
+<h3 id="表でなく裏に回って考える--巻之四-見所聞所心得"><span class="toc-sec"></span>表でなく、裏に回って考える — 巻之四 見所聞所心得</h3>
+<blockquote class="reader-callout">
+<p>聞所モ表ノ聞所ヲ聞是ハ何ノ故ニト裏ニマハリテ思慮シ聞タル所ヲ猶心ヲ付テ工夫スルハ丁寧ノ心也</p>
+</blockquote>
+<p>他国の様子を見聞きする心得です。表を見るのは、ふだんの見方。聞いたことを、何のゆえにと裏に回って思案し、さらに心を付けて工夫するのが、丁寧の心だ、と書きます。</p>
+<p>所在：<a href="https://kokusho.nijl.ac.jp/biblio/100331067/28">コマ 28 左頁</a> ○</p>
+<h3 id="獣に遭っても慌てず静かに歩む--巻之四-行路難之心得"><span class="toc-sec"></span>獣に遭っても、慌てず静かに歩む — 巻之四 行路難之心得</h3>
+<blockquote class="reader-callout">
+<p>周章テ逃去ル事ナカレタトヘ逃タリト云フ氏逃得サルモノ也如何ニモ静カニ歩ミ</p>
+</blockquote>
+<p>夜に他国を通るときの心得です。狼や山犬に遭ったら、慌てて逃げるな、逃げても逃げきれない。いかにも静かに歩み、火縄に火を付けて持てば、鉄砲かと懼れて寄らない、と書きます。懼れるのは獣の側で、忍びの側の恐れを説く所ではありません。</p>
+<p>所在：<a href="https://kokusho.nijl.ac.jp/biblio/100331067/31">コマ 31 左頁</a> ○</p>
+<h3 id="内忍外忍は名だけが残る--忍間大陽之巻"><span class="toc-sec"></span>「内忍外忍」は、名だけが残る — 忍間大陽之巻</h3>
+<p>巻之四のあとに、条目の名だけを並べた一覧があります。その中に、「内忍外忍」「去私知大勇」「忍仁義信勇之使」といった、心の持ち方に関わりそうな名があります。この写本には、各条の説明の文がありません。名から意味を推して埋めることはしません。</p>
+<p>所在：<a href="https://kokusho.nijl.ac.jp/biblio/100331067/34">コマ 34 左頁</a> ○</p>
+<p>『忍秘伝』は、心の持ち方を、術の条の中に短く添えます。正直、温和、静かに歩むこと、裏に回って考える丁寧の心、常に心に掛けて鍛錬すること、です。「忍」の字の成り立ちや堪忍は、説いていません。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="psyche-asis.html">心の現状分析手法</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
