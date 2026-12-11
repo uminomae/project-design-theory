@@ -20,6 +20,14 @@
 
 <!--STAGE-FEATURES-->
 
+同じ段階の記述から、私の中心・眺められるもの・他者の見え方・主な関心の四つを取り、段階のボタンで動かして見る試しの図もあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="self-stage-circle.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">能動・受動と Falling を、発達の円に置く（試し）</span><span class="reader-linkcard__sub">段階を移すと、何を眺められ、何の中から見ているかが円の上で動く。語の縮めと角度は Claude の仮</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
+</a>
+</div>
+
 <details><summary>出典と読み方</summary>
 
 - 記述は、原典の本文をこのページが日本語に縮めたもので、頁を添えています。番号は段階ごとの通し番号、見出しは記述の語から取ってこのページが付けたもので、原典のものではありません。
