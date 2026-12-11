@@ -116,7 +116,7 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 
 <details><summary>臨床では — メンタライジング</summary>
 
-ベイトマンとフォナギーは、メンタライジングを、自分と人を、心の状態から理解していく営みと書いています。この力は、早い時期の人との関係の質に根ざして育ち、強いストレスの下では消えたように見えやすい、とされます。
+ベイトマンとフォナギーは、メンタライジングを、自分と人を、心の状態から理解していく営みと書いています。この力は、早い時期の人との関係の質に根ざして育ちます。境界性パーソナリティ障害では、強い苦しさの中で、とくに人との関わりの場面で、この力が消えたように見えやすい、とされます。
 
 このページでは、自己の対象化の力が育ちで違い、強い苦しさの中で働きにくくなる所を重ねて見ています。同じものではありません。
 
@@ -126,7 +126,7 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 </a>
 </div>
 
-出典：[Bateman & Fonagy (2010)](https://doi.org/10.1002/j.2051-5545.2010.tb00255.x) "Mentalization based treatment for borderline personality disorder", *World Psychiatry* 9(1):11–15（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2816926/)で確認。p.11、節「What is mentalization?」）
+出典：[Bateman & Fonagy (2010)](https://doi.org/10.1002/j.2051-5545.2010.tb00255.x) "Mentalization based treatment for borderline personality disorder", *World Psychiatry* 9(1):11–15（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2816926/)で確認。p.11、節「What is mentalization?」と「Mentalization based treatment」）
 
 </details>
 
@@ -273,11 +273,11 @@ pjdhiro は、出来事を、リソのエニアグラムの 81 の状況と照�
 
 <details><summary>臨床では — エニアグラムとパーソナリティ障害</summary>
 
-エニアグラムに近い九つの型の模型と、パーソナリティ障害の関わりを、数で調べた研究があります。外来の 117 人では、九つの型のどれもが、少なくとも一つの障害と有意に相関しました（ユルマズたち 2016 年。論文はエニアグラムの名を出していない）。健康な人でも、型と、障害ごとに特有とされる信念が、同じ向きに動きました（アクチャたち 2024 年）。
+エニアグラムに近い九つの型の模型と、パーソナリティ障害の関わりを、数で調べた研究があります。外来の 117 人では、九つの気質の型のどれもが、少なくとも一つの障害と有意に相関しました（ユルマズたち 2016 年。型の模型は、著者たちがエニアグラムから組み直したもの）。健康な 203 人では、型と、障害ごとに特有とされる信念との関わりが、組み合わせによって違う向きに出ました。たとえば型 3・8・5 は、境界性と依存性の信念とは逆の向きに、シゾイドの信念とは同じ向きに関わりました（アクチャたち 2024 年）。
 
 対応を確かめる研究は、まだ少ないです。型の測り方についても、104 の独立した標本を見たレビューは、信頼性と妥当性の証拠をまだらと評価しています（フックたち 2021 年）。このページでは、エニアグラムを、診断のためでなく、心の概念を人と分け合う枠として使っています。
 
-出典：[Yilmaz, Gencer, Unal, Palanci, Kandemir, Selcuk & Aydemir (2016)](https://doi.org/10.5350/DAJPN2016290102) *Düşünen Adam The Journal of Psychiatry and Neurological Sciences* 29(1):15–28（[雑誌の公開の PDF](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf) で確認。Table 1 p.18・結論 p.25）／[Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455/pbs.20240923031422) *Psychiatry and Behavioral Sciences* 14(4):132–139（出版社の公開の PDF で確認。pp.132–135）／[Hook, Hall, Davis, Van Tongeren & Conner (2021)](https://doi.org/10.1002/jclp.23097) *Journal of Clinical Psychology* 77(4):865–883（エニアグラムの読み物で、出版社の版の PDF の写しで確認。要旨 p.1）
+出典：[Yilmaz, Gencer, Unal, Palanci, Kandemir, Selcuk & Aydemir (2016)](https://doi.org/10.5350/DAJPN2016290102) *Düşünen Adam The Journal of Psychiatry and Neurological Sciences* 29(1):15–28（[雑誌の公開の PDF](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf) で確認。Table 1 p.18・結論 p.25・エニアグラムから組み直したことは文献 11 p.26）／[Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455/pbs.20240923031422) *Psychiatry and Behavioral Sciences* 14(4):132–139（出版社の公開の PDF で確認。要旨 p.132 と、正準相関の第一関数 pp.135–136）／[Hook, Hall, Davis, Van Tongeren & Conner (2021)](https://doi.org/10.1002/jclp.23097) *Journal of Clinical Psychology* 77(4):865–883（エニアグラムの読み物で、出版社の版の PDF の写しで確認。要旨 p.1）
 
 </details>
 
@@ -422,7 +422,7 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 <details><summary>臨床では — 固着と退行</summary>
 
-フロイトは、欲動の一部が前の段階に留まることを固着、外で大きな困難に出会って前の段階へ戻ることを退行と呼びました。神経症がどう起きるかは、どちらか一つで決まるのではなく、二つの重なりで説明しています。
+フロイトは、欲動の一部が前の段階に留まることを固着、外で大きな困難に出会って前の段階へ戻ることを退行と呼びました。神経症がどう起きるかを、フロイトは一つの条件では説明していません。ここで借りるのは、補い合って働く、次の二つの条件です（同じ講では、葛藤に向かう傾きを、三つめの条件として足しています）。
 
 - **内**：前の段階への固着（欲動の素地）
 - **外**：いまの暮らしで、欲求が満たされないこと（欲求不満）
