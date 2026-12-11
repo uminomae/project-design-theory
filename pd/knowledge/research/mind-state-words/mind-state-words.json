@@ -81,7 +81,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": "主な不安",
-      "ja": "（主な不安）まだ一つに分かれて出てこない。脅かされている、確かでない、というおぼろげな感じが、いつもある"
+      "ja": "（主な不安）まだ一つに分かれて出てこない。脅かされている、確かでない、というおぼろげな感じが、いつもある",
+      "label": "おぼろげな脅かされる感じ"
     },
     {
       "id": "im-fear-2",
@@ -90,7 +91,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": null,
-      "ja": "大人の暮らしと世界の複雑さを捉えきれず、混乱し、不安になり、圧倒されているように見えやすい"
+      "ja": "大人の暮らしと世界の複雑さを捉えきれず、混乱し、不安になり、圧倒されているように見えやすい",
+      "label": "混乱し、圧倒される"
     },
     {
       "id": "im-oth-1",
@@ -99,7 +101,8 @@
       "source": "cg2013",
       "page": "22",
       "heading": null,
-      "ja": "人には、求めたらすぐ満たしてほしい。得ようとして動くが、どうすれば得られるかは、ほとんど分かっていない"
+      "ja": "人には、求めたらすぐ満たしてほしい。得ようとして動くが、どうすれば得られるかは、ほとんど分かっていない",
+      "label": "すぐ満たしてほしい"
     },
     {
       "id": "im-oth-2",
@@ -108,7 +111,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": null,
-      "ja": "一つの向きからしか見られない（一人称の視点）"
+      "ja": "一つの向きからしか見られない（一人称の視点）",
+      "label": "一つの向きからしか見られない"
     },
     {
       "id": "im-oth-3",
@@ -117,7 +121,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": null,
-      "ja": "ほかの人は、自分の求めを満たしてくれる相手として見られ、その人なりの求めを持つ人としては見られない。良い人はくれる人、意地悪な人はくれない人"
+      "ja": "ほかの人は、自分の求めを満たしてくれる相手として見られ、その人なりの求めを持つ人としては見られない。良い人はくれる人、意地悪な人はくれない人",
+      "label": "求めを満たしてくれる相手"
     },
     {
       "id": "im-emo-1",
@@ -126,7 +131,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": null,
-      "ja": "求めが満たされないと、泣く、叫ぶ、自分の中に引きこもる、のほかに手立てがほとんどない。すぐ圧倒され、見捨てられたと感じる。全体の調子は、深い無力感"
+      "ja": "求めが満たされないと、泣く、叫ぶ、自分の中に引きこもる、のほかに手立てがほとんどない。すぐ圧倒され、見捨てられたと感じる。全体の調子は、深い無力感",
+      "label": "泣く・叫ぶ・引きこもる"
     },
     {
       "id": "im-emo-2",
@@ -135,7 +141,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": null,
-      "ja": "気持ちは、気持ちとしてより体の言葉で言い表される（腹が立つと、目の前が赤くなる）。感情の乏しさと、無力な調子もよく見られる"
+      "ja": "気持ちは、気持ちとしてより体の言葉で言い表される（腹が立つと、目の前が赤くなる）。感情の乏しさと、無力な調子もよく見られる",
+      "label": "気持ちを体の言葉で言う"
     },
     {
       "id": "im-control-1",
@@ -144,7 +151,8 @@
       "source": "cg2013",
       "page": "21",
       "heading": null,
-      "ja": "衝動を、まだほとんど抑えられない。思いどおりにならないと、かんしゃくを起こすか、隠れる"
+      "ja": "衝動を、まだほとんど抑えられない。思いどおりにならないと、かんしゃくを起こすか、隠れる",
+      "label": "衝動をまだ抑えられない"
     },
     {
       "id": "im-control-2",
@@ -153,7 +161,8 @@
       "source": "cg2013",
       "page": "22",
       "heading": null,
-      "ja": "うまくいかないことに対処する手立てが、まだ少ない"
+      "ja": "うまくいかないことに対処する手立てが、まだ少ない",
+      "label": "対処の手立てが少ない"
     },
     {
       "id": "im-control-3",
@@ -162,7 +171,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": null,
-      "ja": "この段階の大人の多くは、自分で決めることができず、保護と後見が要る"
+      "ja": "この段階の大人の多くは、自分で決めることができず、保護と後見が要る",
+      "label": "保護と後見が要る"
     },
     {
       "id": "im-rules",
@@ -171,7 +181,8 @@
       "source": "cg2013",
       "page": "23",
       "heading": null,
-      "ja": "魔術的な考えが強い。罰は、自分のふるまいとつながったものとしてでなく、でたらめなもの、仕返しとして受け取られる"
+      "ja": "魔術的な考えが強い。罰は、自分のふるまいとつながったものとしてでなく、でたらめなもの、仕返しとして受け取られる",
+      "label": "罰はでたらめ、仕返し"
     },
     {
       "id": "sp-main",
@@ -181,7 +192,8 @@
       "page": "27",
       "heading": "主な不安",
       "ja": "滅ぼされること、隷属させられること",
-      "en": "Threat of annihilation or enslavement"
+      "en": "Threat of annihilation or enslavement",
+      "label": "滅ぼされる・隷属させられる"
     },
     {
       "id": "sp-preocc",
@@ -190,7 +202,8 @@
       "source": "cg2013",
       "page": "27",
       "heading": "関心事",
-      "ja": "誰かに支配され、操られ、だまされるのではないかと、いつもおそれている"
+      "ja": "誰かに支配され、操られ、だまされるのではないかと、いつもおそれている",
+      "label": "支配され、操られ、だまされる"
     },
     {
       "id": "sp-dep",
@@ -199,7 +212,8 @@
       "source": "cg2013",
       "page": "27",
       "heading": "抑うつ",
-      "ja": "抑うつは、欲しいものが手に入らないのは何かがおかしいからだ、支配され縛られていると感じるのは嫌だ、という形で出る。悲しみは、自分や他人への攻撃として表れることがある"
+      "ja": "抑うつは、欲しいものが手に入らないのは何かがおかしいからだ、支配され縛られていると感じるのは嫌だ、という形で出る。悲しみは、自分や他人への攻撃として表れることがある",
+      "label": "欲しいものが手に入らない"
     },
     {
       "id": "sp-def",
@@ -209,7 +223,8 @@
       "page": "27",
       "heading": "防衛",
       "ja": "人のせいにすることと、歪めて受け取る体系。空想、行動化、投影",
-      "en": "Blaming and a system of distortions. Fantasy, acting out, projection"
+      "en": "Blaming and a system of distortions. Fantasy, acting out, projection",
+      "label": "人のせいにする・投影"
     },
     {
       "id": "conf-main",
@@ -219,7 +234,8 @@
       "page": "34",
       "heading": "主な不安",
       "ja": "属せないこと、追い出されること",
-      "en": "Not to belong and to be cast out"
+      "en": "Not to belong and to be cast out",
+      "label": "属せない・追い出される"
     },
     {
       "id": "conf-main-2",
@@ -229,7 +245,8 @@
       "page": "34",
       "heading": "主な不安",
       "ja": "大事な人に認められないこと、見捨てられること。自分の集団から拒まれること",
-      "en": "Being disapproved of or deserted by significant others; being rejected by one's group"
+      "en": "Being disapproved of or deserted by significant others; being rejected by one's group",
+      "label": "大事な人に認められない"
     },
     {
       "id": "conf-main-3",
@@ -238,7 +255,8 @@
       "source": "cg2013",
       "page": "34",
       "heading": "主な不安",
-      "ja": "「他者に受け入れられている私」を失い、自分が無くなるかのように感じること"
+      "ja": "「他者に受け入れられている私」を失い、自分が無くなるかのように感じること",
+      "label": "受け入れられている私を失う"
     },
     {
       "id": "conf-def",
@@ -248,7 +266,8 @@
       "page": "33–34",
       "heading": "主な対処と、問題の解き方",
       "ja": "主な対処は、投影と取り入れ。問題には、否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける",
-      "en": "Projection and introjection. Problems are denied, or relabeled and white-washed, looking only at the bright side. Asking a superior what to do. Avoiding conflict"
+      "en": "Projection and introjection. Problems are denied, or relabeled and white-washed, looking only at the bright side. Asking a superior what to do. Avoiding conflict",
+      "label": "投影と取り入れ・否認"
     },
     {
       "id": "ex-main",
@@ -258,7 +277,8 @@
       "page": "40",
       "heading": "主な不安",
       "ja": "見つけたばかりの、自分の特別さを失うこと",
-      "en": "Losing the newly discovered sense of one's own specialness"
+      "en": "Losing the newly discovered sense of one's own specialness",
+      "label": "自分の特別さを失う"
     },
     {
       "id": "ex-main-2",
@@ -267,7 +287,8 @@
       "source": "cg2013",
       "page": "40",
       "heading": "主な不安",
-      "ja": "人の群れの中へ引き戻され、ふたたび呑み込まれること"
+      "ja": "人の群れの中へ引き戻され、ふたたび呑み込まれること",
+      "label": "群れへ引き戻される"
     },
     {
       "id": "ex-main-3",
@@ -276,7 +297,8 @@
       "source": "cg2013",
       "page": "40",
       "heading": "主な不安",
-      "ja": "人の見方に開くと、いまの確かさと強い自分の感じを失うこと"
+      "ja": "人の見方に開くと、いまの確かさと強い自分の感じを失うこと",
+      "label": "確かさを失う"
     },
     {
       "id": "ex-main-4",
@@ -285,7 +307,8 @@
       "source": "cg2013",
       "page": "40",
       "heading": "主な不安",
-      "ja": "このおそれを、強い構えを見せ、知らないことや弱さを認めないことで打ち消す"
+      "ja": "このおそれを、強い構えを見せ、知らないことや弱さを認めないことで打ち消す",
+      "label": "強い構えで打ち消す"
     },
     {
       "id": "ex-def",
@@ -295,7 +318,8 @@
       "page": "39",
       "heading": "防衛",
       "ja": "知性化、合理化、言い逃れ。期待どおりに働かないとき、構造や道具や他人の無能のせいにすることが多い",
-      "en": "Intellectualizing, rationalizing and explaining away. Often blaming the structure, the tools or the incompetence of others for what is not working as it should"
+      "en": "Intellectualizing, rationalizing and explaining away. Often blaming the structure, the tools or the incompetence of others for what is not working as it should",
+      "label": "知性化・合理化・言い逃れ"
     },
     {
       "id": "ach-dep",
@@ -304,7 +328,8 @@
       "source": "cg2013",
       "page": "50",
       "heading": "抑うつ",
-      "ja": "（抑うつ）目標や理想を果たせなかったこと、果たせる感じを失ったことへの罪悪感。統制と自律を失うことへの、深く続くおそれ"
+      "ja": "（抑うつ）目標や理想を果たせなかったこと、果たせる感じを失ったことへの罪悪感。統制と自律を失うことへの、深く続くおそれ",
+      "label": "理想を果たせなかった罪悪感"
     },
     {
       "id": "ach-fear",
@@ -314,7 +339,8 @@
       "page": "50",
       "heading": "おそれ",
       "ja": "順応の段階の依存と服従へ引き戻されること",
-      "en": "Being pulled back into the Conformist frame of mind with its dependency and submission"
+      "en": "Being pulled back into the Conformist frame of mind with its dependency and submission",
+      "label": "依存と服従へ引き戻される"
     },
     {
       "id": "ach-fear-2",
@@ -324,7 +350,8 @@
       "page": "50",
       "heading": "おそれ",
       "ja": "（おそれ）前進と統制とはっきりした境目を失うこと。そのおそれを、行動と前へ進み続けることで乗り越えようとする",
-      "en": "(Fear) Loss of progress, control and clear boundaries, overcome with action and relentless forward movement"
+      "en": "(Fear) Loss of progress, control and clear boundaries, overcome with action and relentless forward movement",
+      "label": "前進と統制を失う"
     },
     {
       "id": "ach-def",
@@ -334,7 +361,8 @@
       "page": "49",
       "heading": "防衛",
       "ja": "知性化、合理化、影の抑え込み",
-      "en": "Intellectualization, rationalization, suppression of the shadow"
+      "en": "Intellectualization, rationalization, suppression of the shadow",
+      "label": "知性化・合理化・影の抑え込み"
     },
     {
       "id": "pl-box",
@@ -344,7 +372,8 @@
       "page": "53",
       "heading": "段階の要約",
       "ja": "慣習の枠へ引き戻され、その求めに縛られること",
-      "en": "Being sucked back into the conventional mindset and constrained by its demands"
+      "en": "Being sucked back into the conventional mindset and constrained by its demands",
+      "label": "慣習の枠へ引き戻される"
     },
     {
       "id": "pl-parts",
@@ -354,7 +383,8 @@
       "page": "58",
       "heading": "段階の記述",
       "ja": "自分の中の違う部分をまとめることが、この段階に広く見られる不安。古い合理の自分と新しい自分の両方でいられるが、いくつもの人格があるのではとおそれ、混乱し、引き裂かれる",
-      "en": "Integrating different parts of oneself is the prevalent anxiety. One can be both the old rational self and a new kind of person, yet fears having multiple personalities and feels confused, split, ambivalent"
+      "en": "Integrating different parts of oneself is the prevalent anxiety. One can be both the old rational self and a new kind of person, yet fears having multiple personalities and feels confused, split, ambivalent",
+      "label": "自分の中の違う部分"
     },
     {
       "id": "pl-dep-a",
@@ -363,7 +393,8 @@
       "source": "cg2013",
       "page": "58",
       "heading": "抑うつ",
-      "ja": "（抑うつ）世の求めで、達成者の競争へ吸い戻されるおそれ"
+      "ja": "（抑うつ）世の求めで、達成者の競争へ吸い戻されるおそれ",
+      "label": "達成者の競争へ吸い戻される"
     },
     {
       "id": "pl-dep-b",
@@ -372,7 +403,8 @@
       "source": "cg2013",
       "page": "58",
       "heading": "抑うつ",
-      "ja": "（抑うつ）自分を表し、創ることをほとんど許さない、決まりきった仕事の暮らしへの恐れ"
+      "ja": "（抑うつ）自分を表し、創ることをほとんど許さない、決まりきった仕事の暮らしへの恐れ",
+      "label": "決まりきった仕事の暮らし"
     },
     {
       "id": "pl-dep-c",
@@ -381,7 +413,8 @@
       "source": "cg2013",
       "page": "58",
       "heading": "抑うつ",
-      "ja": "一貫した自分の感じのもとになる、はっきりした自分の定義を見つけられないのではないか、という気がかり"
+      "ja": "一貫した自分の感じのもとになる、はっきりした自分の定義を見つけられないのではないか、という気がかり",
+      "label": "自分の定義を見つけられない"
     },
     {
       "id": "pl-dep-d",
@@ -390,7 +423,8 @@
       "source": "cg2013",
       "page": "58",
       "heading": "抑うつ",
-      "ja": "慣習のものの見方を越えて育つことから来る、深い悩みと張りつめ。親しい関係では特に"
+      "ja": "慣習のものの見方を越えて育つことから来る、深い悩みと張りつめ。親しい関係では特に",
+      "label": "慣習を越えて育つ悩み"
     },
     {
       "id": "pl-text",
@@ -400,7 +434,8 @@
       "page": "59",
       "heading": null,
       "ja": "全員の声を等しく扱おうとする集団で、公平さと声を重んじることが行き過ぎると、一方的・非協力的・抑圧的と見られることをおそれて、誰も先に立って決めなくなることがある",
-      "en": "In groups where everyone's voice is given equal opportunity, an over-focus on fairness and voice can lead to decision paralysis, as no one dares to take a lead role or decide for fear of being seen as unilateral, uncooperative, or oppressive"
+      "en": "In groups where everyone's voice is given equal opportunity, an over-focus on fairness and voice can lead to decision paralysis, as no one dares to take a lead role or decide for fear of being seen as unilateral, uncooperative, or oppressive",
+      "label": "誰も先に立って決めなくなる"
     },
     {
       "id": "pl-def",
@@ -410,7 +445,8 @@
       "page": "58",
       "heading": null,
       "ja": "極端な場合、「すべては相対的だ」と感じて寄る辺が無くなると、皮肉と虚無が、その感じから守る動きになりうる",
-      "en": "In the extreme, when the feeling becomes \"everything is relative\" and there is nothing to hold on to, cynicism and nihilism can become a way to defend against it"
+      "en": "In the extreme, when the feeling becomes \"everything is relative\" and there is nothing to hold on to, cynicism and nihilism can become a way to defend against it",
+      "label": "皮肉と虚無"
     },
     {
       "id": "st-dep",
@@ -419,7 +455,8 @@
       "source": "cg2013",
       "page": "71",
       "heading": "抑うつ",
-      "ja": "自分のかけがえのない可能性を果たせていない、自分に期待する大きさに届いていないと感じると、暮らしに満たされなくなる。勇気と、自分で動かせる感じと力を失うことが、大きな重荷になりうる"
+      "ja": "自分のかけがえのない可能性を果たせていない、自分に期待する大きさに届いていないと感じると、暮らしに満たされなくなる。勇気と、自分で動かせる感じと力を失うことが、大きな重荷になりうる",
+      "label": "可能性を果たせていない"
     },
     {
       "id": "st-main",
@@ -429,7 +466,8 @@
       "page": "72",
       "heading": "主な不安",
       "ja": "自分の可能性を果たせないこと",
-      "en": "Not to fulfill one's personal potential"
+      "en": "Not to fulfill one's personal potential",
+      "label": "可能性を果たせない"
     },
     {
       "id": "st-main-2",
@@ -438,7 +476,8 @@
       "source": "cg2013",
       "page": "72",
       "heading": "主な不安",
-      "ja": "自分を実現できないこと"
+      "ja": "自分を実現できないこと",
+      "label": "自分を実現できない"
     },
     {
       "id": "st-main-3",
@@ -448,7 +487,8 @@
       "page": "72",
       "heading": "主な不安",
       "ja": "正義や寛容のように、何より大切にしている普遍的な原理に沿って生きられないこと、それをおろそかにすること",
-      "en": "Not to live up to, or to neglect, the global principles such as justice and tolerance that one holds dear above any others"
+      "en": "Not to live up to, or to neglect, the global principles such as justice and tolerance that one holds dear above any others",
+      "label": "普遍的な原理に沿って生きられない"
     },
     {
       "id": "st-main-4",
@@ -457,7 +497,8 @@
       "source": "cg2013",
       "page": "72",
       "heading": "主な不安",
-      "ja": "勇気を失うこと"
+      "ja": "勇気を失うこと",
+      "label": "勇気を失う"
     },
     {
       "id": "st-def",
@@ -467,7 +508,8 @@
       "page": "72",
       "heading": "防衛",
       "ja": "主に成熟したもの。抑制、肯定的な捉え直し、利他、敵意のないユーモア",
-      "en": "Mostly mature ones: suppression, positive reframing, altruism, non-hostile humor"
+      "en": "Mostly mature ones: suppression, positive reframing, altruism, non-hostile humor",
+      "label": "抑制・利他・ユーモア"
     },
     {
       "id": "ca-dep",
@@ -476,7 +518,8 @@
       "source": "cg2013",
       "page": "85",
       "heading": "抑うつ",
-      "ja": "人が本質的に独りであること、理性の営みでは長く続く意味を作れないことへの絶望"
+      "ja": "人が本質的に独りであること、理性の営みでは長く続く意味を作れないことへの絶望",
+      "label": "独りであることへの絶望"
     },
     {
       "id": "ca-main",
@@ -486,7 +529,8 @@
       "page": "85",
       "heading": "主な不安",
       "ja": "その複雑さのまま理解し、経験に寄り添ってくれる人は、ほとんどいないのではないか、ということ。そして、そうおそれる自分は思い上がっているのではないか、ということ",
-      "en": "That almost nobody understands them in their complexity and sympathizes with their experience, and that by fearing this, they are culpable of hubris"
+      "en": "That almost nobody understands them in their complexity and sympathizes with their experience, and that by fearing this, they are culpable of hubris",
+      "label": "理解してくれる人はいない"
     },
     {
       "id": "ca-main-2",
@@ -495,7 +539,8 @@
       "source": "cg2013",
       "page": "85",
       "heading": "主な不安",
-      "ja": "そうおそれること自体が、傲慢ではないかという不安"
+      "ja": "そうおそれること自体が、傲慢ではないかという不安",
+      "label": "そのおそれ自体が傲慢か"
     },
     {
       "id": "ca-main-3",
@@ -504,7 +549,8 @@
       "source": "cg2013",
       "page": "85",
       "heading": "主な不安",
-      "ja": "認められない、理解されないという感じに伴うことのある、深い孤独"
+      "ja": "認められない、理解されないという感じに伴うことのある、深い孤独",
+      "label": "深い孤独"
     },
     {
       "id": "ca-def",
@@ -514,7 +560,8 @@
       "page": "84",
       "heading": "防衛",
       "ja": "成熟したもの。昇華、敵意のないユーモア、括弧に入れる",
-      "en": "Mature ones: sublimation, non-hostile humor, bracketing out"
+      "en": "Mature ones: sublimation, non-hostile humor, bracketing out",
+      "label": "昇華・ユーモア・括弧に入れる"
     },
     {
       "id": "tm-sp",
@@ -523,7 +570,8 @@
       "source": "cg2013",
       "page": "25",
       "heading": null,
-      "ja": "この段階の二つの現れ方のうち、日和見の型（体の強さや地位の力を使い、人を脅して欲しいものを得ようとしうる側）は、考えと計画の人でなく、行動の人"
+      "ja": "この段階の二つの現れ方のうち、日和見の型（体の強さや地位の力を使い、人を脅して欲しいものを得ようとしうる側）は、考えと計画の人でなく、行動の人",
+      "label": "行動の人"
     },
     {
       "id": "tm-sp-2",
@@ -532,7 +580,8 @@
       "source": "cg2013",
       "page": "27",
       "heading": null,
-      "ja": "自分を、いましていること・いましたいことで捉え、心の状態や計画、長い先の目標では捉えない"
+      "ja": "自分を、いましていること・いましたいことで捉え、心の状態や計画、長い先の目標では捉えない",
+      "label": "いましていることで自分を捉える"
     },
     {
       "id": "tm-conf",
@@ -541,7 +590,8 @@
       "source": "cg2013",
       "page": "29",
       "heading": null,
-      "ja": "日々のことをこなし、身近な具体的なものごとを扱え、決まりに沿って動きたがる"
+      "ja": "日々のことをこなし、身近な具体的なものごとを扱え、決まりに沿って動きたがる",
+      "label": "日々のことをこなす"
     },
     {
       "id": "tm-conf-2",
@@ -550,7 +600,8 @@
       "source": "cg2013",
       "page": "34",
       "heading": null,
-      "ja": "関心は、具体的で目に見えるものに向く"
+      "ja": "関心は、具体的で目に見えるものに向く",
+      "label": "具体的で目に見えるもの"
     },
     {
       "id": "tm-ex",
@@ -559,7 +610,8 @@
       "source": "cg2013",
       "page": "36–37",
       "heading": null,
-      "ja": "自分の人生を直線の時間の中で捉え始め、前にこうふるまったから、またそうふるまうだろうと見込める"
+      "ja": "自分の人生を直線の時間の中で捉え始め、前にこうふるまったから、またそうふるまうだろうと見込める",
+      "label": "直線の時間で捉え始める"
     },
     {
       "id": "tm-ach",
@@ -568,7 +620,8 @@
       "source": "cg2013",
       "page": "41",
       "heading": null,
-      "ja": "自分の過去と先を、5 年から 10 年ほどの幅で、ふだん思い描くようになる"
+      "ja": "自分の過去と先を、5 年から 10 年ほどの幅で、ふだん思い描くようになる",
+      "label": "5〜10 年の幅で思い描く"
     },
     {
       "id": "tm-ach-2",
@@ -577,7 +630,8 @@
       "source": "cg2013",
       "page": "42",
       "heading": null,
-      "ja": "行動を計画的に進め、見直し、新しい目標へ向き直れる"
+      "ja": "行動を計画的に進め、見直し、新しい目標へ向き直れる",
+      "label": "計画的に進め、見直す"
     },
     {
       "id": "tm-ach-3",
@@ -586,7 +640,8 @@
       "source": "ofallon2020",
       "page": "29–30",
       "heading": null,
-      "ja": "この段階に入ったころ、思い描いた先の目標が、着いたときの現実をそのまま表すと思うことがある。着いてみて違うと知り、この段階の終わりまでに解ける"
+      "ja": "この段階に入ったころ、思い描いた先の目標が、着いたときの現実をそのまま表すと思うことがある。着いてみて違うと知り、この段階の終わりまでに解ける",
+      "label": "思い描いた目標と着いた現実"
     },
     {
       "id": "tm-pl",
@@ -595,7 +650,8 @@
       "source": "cg2013",
       "page": "61",
       "heading": null,
-      "ja": "過去は過ぎ去り、未来は本当には知りえない"
+      "ja": "過去は過ぎ去り、未来は本当には知りえない",
+      "label": "未来は本当には知りえない"
     },
     {
       "id": "tm-st",
@@ -604,7 +660,8 @@
       "source": "cg2013",
       "page": "64",
       "heading": null,
-      "ja": "何でありうるかの像と、大きな目的に動かされる"
+      "ja": "何でありうるかの像と、大きな目的に動かされる",
+      "label": "大きな目的に動かされる"
     },
     {
       "id": "tm-ca",
@@ -613,7 +670,8 @@
       "source": "cg2013",
       "page": "73",
       "heading": null,
-      "ja": "目的や直線の時間や自我まで、人が作った構成物だと気づく"
+      "ja": "目的や直線の時間や自我まで、人が作った構成物だと気づく",
+      "label": "時間も自我も構成物"
     },
     {
       "id": "ach-oth-3",
@@ -622,7 +680,8 @@
       "source": "cg2013",
       "page": "44",
       "heading": null,
-      "ja": "言われたことと言われなかったことを見分けられる。不正への怒りのような気持ちを、変えるための動きに使う"
+      "ja": "言われたことと言われなかったことを見分けられる。不正への怒りのような気持ちを、変えるための動きに使う",
+      "label": "怒りを変えるための動きに"
     },
     {
       "id": "ach-oth-4",
@@ -631,7 +690,8 @@
       "source": "cg2013",
       "page": "46",
       "heading": null,
-      "ja": "志と理想を同じくする人と集まり、加わる。忠誠は、人よりも、選んだ信念や理想に向く。人を、自分の求めとは別に、その人として尊べる"
+      "ja": "志と理想を同じくする人と集まり、加わる。忠誠は、人よりも、選んだ信念や理想に向く。人を、自分の求めとは別に、その人として尊べる",
+      "label": "忠誠は信念や理想に向く"
     },
     {
       "id": "ach-oth-2",
@@ -640,7 +700,8 @@
       "source": "cg2013",
       "page": "49",
       "heading": null,
-      "ja": "分かれた気持ちと考えを互いに表し合うことを大切にする。人の気持ちや動機に関心を持ち、それを知って目標に生かせないかと問う"
+      "ja": "分かれた気持ちと考えを互いに表し合うことを大切にする。人の気持ちや動機に関心を持ち、それを知って目標に生かせないかと問う",
+      "label": "気持ちや動機を目標に生かす"
     },
     {
       "id": "ach-oth-5",
@@ -649,7 +710,8 @@
       "source": "cg2013",
       "page": "50",
       "heading": null,
-      "ja": "「どんな感じですか」と聞き、相手の経験を、自分の解釈を足さずに言い返せる。人の枠に知らずに呑み込まれることをおそれる"
+      "ja": "「どんな感じですか」と聞き、相手の経験を、自分の解釈を足さずに言い返せる。人の枠に知らずに呑み込まれることをおそれる",
+      "label": "「どんな感じですか」"
     },
     {
       "id": "sp-oth-1",
@@ -658,7 +720,8 @@
       "source": "cg2013",
       "page": "25",
       "heading": null,
-      "ja": "他人を、自分と別の人として気づき始める最初の段階で、他人が何を求めているかが分かれば、思うように動かせる、と考える。自分の望みを知られたら、相手に力を握られると感じる。孤立を感じても、ほかの関わり方を知らない"
+      "ja": "他人を、自分と別の人として気づき始める最初の段階で、他人が何を求めているかが分かれば、思うように動かせる、と考える。自分の望みを知られたら、相手に力を握られると感じる。孤立を感じても、ほかの関わり方を知らない",
+      "label": "分かれば思うように動かせる"
     },
     {
       "id": "sp-trust",
@@ -667,7 +730,8 @@
       "source": "cg2013",
       "page": "25",
       "heading": null,
-      "ja": "自分だけが周りと違うと感じ、「いつも私と、その他みんな」になって、信頼の低さと過剰な警戒が自分で続いていく"
+      "ja": "自分だけが周りと違うと感じ、「いつも私と、その他みんな」になって、信頼の低さと過剰な警戒が自分で続いていく",
+      "label": "「いつも私と、その他みんな」"
     },
     {
       "id": "sp-oth-2",
@@ -676,7 +740,8 @@
       "source": "cg2013",
       "page": "26",
       "heading": null,
-      "ja": "自分について知られるほど、つけこまれると感じる"
+      "ja": "自分について知られるほど、つけこまれると感じる",
+      "label": "知られるほどつけこまれる"
     },
     {
       "id": "sp-oth-3",
@@ -685,7 +750,8 @@
       "source": "cg2013",
       "page": "27",
       "heading": null,
-      "ja": "人は、味方か敵かのどちらかに見える"
+      "ja": "人は、味方か敵かのどちらかに見える",
+      "label": "味方か敵か"
     },
     {
       "id": "conf-oth-1",
@@ -694,7 +760,8 @@
       "source": "cg2013",
       "page": "30",
       "heading": null,
-      "ja": "人を、それぞれ大事な人として見て、分け合うことや守り合うことを知る最初の段階。集団の一員であることの頼り合いを喜ぶ"
+      "ja": "人を、それぞれ大事な人として見て、分け合うことや守り合うことを知る最初の段階。集団の一員であることの頼り合いを喜ぶ",
+      "label": "集団の一員の頼り合い"
     },
     {
       "id": "conf-oth-2",
@@ -703,7 +770,8 @@
       "source": "cg2013",
       "page": "31",
       "heading": null,
-      "ja": "自分と他人の境は、混ざり、溶け合ってぼやけている。人を仲間か敵かで分け、属さない人を厳しく裁くことがある"
+      "ja": "自分と他人の境は、混ざり、溶け合ってぼやけている。人を仲間か敵かで分け、属さない人を厳しく裁くことがある",
+      "label": "仲間か敵か"
     },
     {
       "id": "conf-oth-3",
@@ -712,7 +780,8 @@
       "source": "cg2013",
       "page": "33",
       "heading": null,
-      "ja": "他人も自分と同じように考え、望み、感じていると思い描き、その思い描いた望みに応えようとする（投影）。関係は、深い気持ちや動機より、期待されるふるまい（忠実さ・感じのよさ）で見る"
+      "ja": "他人も自分と同じように考え、望み、感じていると思い描き、その思い描いた望みに応えようとする（投影）。関係は、深い気持ちや動機より、期待されるふるまい（忠実さ・感じのよさ）で見る",
+      "label": "期待されるふるまいで見る"
     },
     {
       "id": "conf-oth-4",
@@ -721,7 +790,8 @@
       "source": "cg2013",
       "page": "34",
       "heading": null,
-      "ja": "人がいまどう思い、どう感じているかをいつも気にかける。自分の値打ちが、人に認められることにかかっているから"
+      "ja": "人がいまどう思い、どう感じているかをいつも気にかける。自分の値打ちが、人に認められることにかかっているから",
+      "label": "人に認められることにかかる値打ち"
     },
     {
       "id": "ex-oth-1",
@@ -730,7 +800,8 @@
       "source": "cg2013",
       "page": "35",
       "heading": null,
-      "ja": "自分と他人を、それぞれ違いを持つ別の人として見る。人が自分の考えと基準に見合うかを見る"
+      "ja": "自分と他人を、それぞれ違いを持つ別の人として見る。人が自分の考えと基準に見合うかを見る",
+      "label": "自分の考えと基準に見合うか"
     },
     {
       "id": "ex-oth-2",
@@ -739,7 +810,8 @@
       "source": "cg2013",
       "page": "37",
       "heading": null,
-      "ja": "批判に傷つき、おびやかされる。一方で、自分を認め、尊んでくれる集団は、まだ要る"
+      "ja": "批判に傷つき、おびやかされる。一方で、自分を認め、尊んでくれる集団は、まだ要る",
+      "label": "批判に傷つく"
     },
     {
       "id": "ex-oth-3",
@@ -748,7 +820,8 @@
       "source": "cg2013",
       "page": "38",
       "heading": null,
-      "ja": "相手の話を聞いてから自分の意見を足して、上に立とうとすることが多い。人を自分の力と基準で測る"
+      "ja": "相手の話を聞いてから自分の意見を足して、上に立とうとすることが多い。人を自分の力と基準で測る",
+      "label": "意見を足して上に立つ"
     },
     {
       "id": "ex-oth-4",
@@ -757,7 +830,8 @@
       "source": "cg2013",
       "page": "40",
       "heading": null,
-      "ja": "人の見方に開くと、いまの確かさと自分らしさを失うのでは、とおそれ、弱みを見せない"
+      "ja": "人の見方に開くと、いまの確かさと自分らしさを失うのでは、とおそれ、弱みを見せない",
+      "label": "弱みを見せない"
     },
     {
       "id": "ex-oth-5",
@@ -766,7 +840,8 @@
       "source": "cg2013",
       "page": "36",
       "heading": null,
-      "ja": "受け入れられるために抑えてきた自分の望みを、人と比べて言い表し始める。前の、周りと溶け合った自分の感じは、縛りや、偽りの自分のように感じられる"
+      "ja": "受け入れられるために抑えてきた自分の望みを、人と比べて言い表し始める。前の、周りと溶け合った自分の感じは、縛りや、偽りの自分のように感じられる",
+      "label": "自分の望みを言い表し始める"
     },
     {
       "id": "ex-oth-6",
@@ -775,7 +850,8 @@
       "source": "cg2013",
       "page": "37",
       "heading": null,
-      "ja": "今度は、人と違い、特別であるから受け入れられたい。集団は要るが、その端に立ち、去るそぶりを見せながら、去りきらない"
+      "ja": "今度は、人と違い、特別であるから受け入れられたい。集団は要るが、その端に立ち、去るそぶりを見せながら、去りきらない",
+      "label": "特別であるから受け入れられたい"
     },
     {
       "id": "pl-oth-2",
@@ -784,7 +860,8 @@
       "source": "cg2013",
       "page": "57",
       "heading": null,
-      "ja": "人が場面によって違ってふるまうことを見る"
+      "ja": "人が場面によって違ってふるまうことを見る",
+      "label": "場面によって違うふるまい"
     },
     {
       "id": "pl-oth-3",
@@ -793,7 +870,8 @@
       "source": "cg2013",
       "page": "58",
       "heading": null,
-      "ja": "人を裁くことが少なくなる"
+      "ja": "人を裁くことが少なくなる",
+      "label": "裁くことが少なくなる"
     },
     {
       "id": "pl-oth-4",
@@ -802,7 +880,8 @@
       "source": "cg2013",
       "page": "59",
       "heading": null,
-      "ja": "自分の見方も解釈の一つと知り、人に押しつけたくない。多元が多い集団では、どの声にも場を作ることが多い。一方で、近しい人にも自分のようになってほしいと願う"
+      "ja": "自分の見方も解釈の一つと知り、人に押しつけたくない。多元が多い集団では、どの声にも場を作ることが多い。一方で、近しい人にも自分のようになってほしいと願う",
+      "label": "自分の見方も解釈の一つ"
     },
     {
       "id": "pl-oth-5",
@@ -811,7 +890,8 @@
       "source": "cg2013",
       "page": "60",
       "heading": null,
-      "ja": "自分に触れ、内省する力が大きく高まることで、人に共感する力と、違う考えやふるまいを受け容れる力が増す"
+      "ja": "自分に触れ、内省する力が大きく高まることで、人に共感する力と、違う考えやふるまいを受け容れる力が増す",
+      "label": "共感し、受け容れる力が増す"
     },
     {
       "id": "st-oth-1",
@@ -820,7 +900,8 @@
       "source": "cg2013",
       "page": "62",
       "heading": null,
-      "ja": "原理を同じくする人も、幅広い人とその生き方も包む"
+      "ja": "原理を同じくする人も、幅広い人とその生き方も包む",
+      "label": "幅広い人を包む"
     },
     {
       "id": "st-oth-2",
@@ -829,7 +910,8 @@
       "source": "cg2013",
       "page": "63",
       "heading": null,
-      "ja": "自分も相手も、加害者でも被害者でもありうると見る"
+      "ja": "自分も相手も、加害者でも被害者でもありうると見る",
+      "label": "加害者でも被害者でもありうる"
     },
     {
       "id": "st-oth-3",
@@ -838,7 +920,8 @@
       "source": "cg2013",
       "page": "65",
       "heading": null,
-      "ja": "人が育つのを助けたい、が最も強い動機の一つで、相手が変わろうとしないと苛立つ"
+      "ja": "人が育つのを助けたい、が最も強い動機の一つで、相手が変わろうとしないと苛立つ",
+      "label": "人が育つのを助けたい"
     },
     {
       "id": "st-oth-4",
@@ -847,7 +930,8 @@
       "source": "cg2013",
       "page": "68",
       "heading": null,
-      "ja": "強い気持ちを、良いものも悪いものも、自分の中で認め、人と分かち合える。自分を磨くには、思いやってくれる人と批判してくれる人の両方が要る"
+      "ja": "強い気持ちを、良いものも悪いものも、自分の中で認め、人と分かち合える。自分を磨くには、思いやってくれる人と批判してくれる人の両方が要る",
+      "label": "強い気持ちを分かち合う"
     },
     {
       "id": "st-oth-5",
@@ -856,7 +940,8 @@
       "source": "cg2013",
       "page": "69",
       "heading": null,
-      "ja": "人を、それぞれの人生の劇の役者として見て、その劇に深く心を動かされる。人に自分を重ねて、その弱さを尊べる"
+      "ja": "人を、それぞれの人生の劇の役者として見て、その劇に深く心を動かされる。人に自分を重ねて、その弱さを尊べる",
+      "label": "それぞれの人生の劇の役者"
     },
     {
       "id": "st-oth-6",
@@ -865,7 +950,8 @@
       "source": "cg2013",
       "page": "70",
       "heading": null,
-      "ja": "世の不正に、原理に立った怒りを感じる"
+      "ja": "世の不正に、原理に立った怒りを感じる",
+      "label": "原理に立った怒り"
     },
     {
       "id": "st-oth-7",
@@ -874,7 +960,8 @@
       "source": "cg2013",
       "page": "71",
       "heading": null,
-      "ja": "相手の自律と、争いへの相手なりの解き方を認められる"
+      "ja": "相手の自律と、争いへの相手なりの解き方を認められる",
+      "label": "相手の自律を認める"
     },
     {
       "id": "st-trust-next",
@@ -883,7 +970,8 @@
       "source": "cg2013",
       "page": "71",
       "heading": null,
-      "ja": "退く年が近づいた戦略家では、次の世代が同じようにうまく、自覚を持って率い、過ちから学んでいくと、どう力を抜いて信頼するか、が問いになる。一つの向き合い方は、若い指導者や組織の指南役になること"
+      "ja": "退く年が近づいた戦略家では、次の世代が同じようにうまく、自覚を持って率い、過ちから学んでいくと、どう力を抜いて信頼するか、が問いになる。一つの向き合い方は、若い指導者や組織の指南役になること",
+      "label": "次の世代をどう信頼するか"
     },
     {
       "id": "pl-love",
@@ -892,7 +980,8 @@
       "source": "cg2013",
       "page": "95",
       "heading": null,
-      "ja": "（原典の注）とくに多元の段階（個人主義の形と多元主義の形）の人にとっては、力のある立場に就くと考えることさえ、平等と、すべてを癒やすものとしての愛という、最も深い価値に反する"
+      "ja": "（原典の注）とくに多元の段階（個人主義の形と多元主義の形）の人にとっては、力のある立場に就くと考えることさえ、平等と、すべてを癒やすものとしての愛という、最も深い価値に反する",
+      "label": "力のある立場と愛"
     },
     {
       "id": "st-love",
@@ -901,7 +990,8 @@
       "source": "cg2013",
       "page": "69",
       "heading": null,
-      "ja": "経験を重ねた戦略家の多くは、人を、独自の一人として、意識を育てていく大人として、人の苦しみを分かち合う仲間として深く尊ぶので、寛容と、相手を自分のものにしない愛（在ることとしての愛）を、いっそう表せるようになる。この段階から、人への善意と自分への思いやりが、続く構えになりうる"
+      "ja": "経験を重ねた戦略家の多くは、人を、独自の一人として、意識を育てていく大人として、人の苦しみを分かち合う仲間として深く尊ぶので、寛容と、相手を自分のものにしない愛（在ることとしての愛）を、いっそう表せるようになる。この段階から、人への善意と自分への思いやりが、続く構えになりうる",
+      "label": "在ることとしての愛"
     },
     {
       "id": "st-loved",
@@ -910,7 +1000,8 @@
       "source": "cg2013",
       "page": "71",
       "heading": "抑うつ",
-      "ja": "（抑うつ）退く年が近づいた戦略家では、もう必要とされないと感じる移りをうまく越えられないと、人との関わりが減った感じや、思っていたほど愛され、敬われていない感じが、悲しみや苦さにつながることがある。望ましいのは、自分への思いやりと、人生の流れの全体を分かることで、その失望を和らげること"
+      "ja": "（抑うつ）退く年が近づいた戦略家では、もう必要とされないと感じる移りをうまく越えられないと、人との関わりが減った感じや、思っていたほど愛され、敬われていない感じが、悲しみや苦さにつながることがある。望ましいのは、自分への思いやりと、人生の流れの全体を分かることで、その失望を和らげること",
+      "label": "もう必要とされない"
     },
     {
       "id": "ca-oth-1",
@@ -919,7 +1010,8 @@
       "source": "cg2013",
       "page": "81",
       "heading": null,
-      "ja": "すぐに裁く癖を、自分を受け容れ、人を包むことの妨げと感じる"
+      "ja": "すぐに裁く癖を、自分を受け容れ、人を包むことの妨げと感じる",
+      "label": "すぐ裁く癖を妨げと感じる"
     },
     {
       "id": "ca-oth-2",
@@ -928,7 +1020,8 @@
       "source": "cg2013",
       "page": "82",
       "heading": null,
-      "ja": "自分を分かり、共に感じてくれる人はほとんどいない、とおそれる。人がその人なりに意味をつくることを尊び、その解き方を、限界にも目をつぶらずに、広く受け容れる"
+      "ja": "自分を分かり、共に感じてくれる人はほとんどいない、とおそれる。人がその人なりに意味をつくることを尊び、その解き方を、限界にも目をつぶらずに、広く受け容れる",
+      "label": "分かってくれる人はほとんどいない"
     },
     {
       "id": "ca-oth-3",
@@ -937,7 +1030,8 @@
       "source": "cg2013",
       "page": "83",
       "heading": null,
-      "ja": "人の幸せに敏感で、深く共感的に相手と共にいられる"
+      "ja": "人の幸せに敏感で、深く共感的に相手と共にいられる",
+      "label": "深く共感的に共にいる"
     },
     {
       "id": "ca-oth-4",
@@ -946,7 +1040,8 @@
       "source": "cg2013",
       "page": "84",
       "heading": null,
-      "ja": "人として通じ合う感じを持ちながら、ほかの人の経験を、その独自さのまま全部分かるとは思わない。弱さを見せることが、人とつながることを示す"
+      "ja": "人として通じ合う感じを持ちながら、ほかの人の経験を、その独自さのまま全部分かるとは思わない。弱さを見せることが、人とつながることを示す",
+      "label": "弱さを見せてつながる"
     },
     {
       "id": "ca-oth-5",
@@ -955,7 +1050,8 @@
       "source": "cg2013",
       "page": "85",
       "heading": null,
-      "ja": "誇りでなく、傷を負った癒し手として差し出す。分かってもらえない深い孤独を感じることがある"
+      "ja": "誇りでなく、傷を負った癒し手として差し出す。分かってもらえない深い孤独を感じることがある",
+      "label": "傷を負った癒し手"
     },
     {
       "id": "un-oth-1",
@@ -964,7 +1060,8 @@
       "source": "cg2013",
       "page": "87",
       "heading": null,
-      "ja": "開いた境を持ち、それまでのどの意味づけも、思いやりと平静をもって見届ける。つながっている感じと、自分が別で独自である感じが、過度に張りつめずに経験される。相手の本質を尊び、相手が違っていることを求めない"
+      "ja": "開いた境を持ち、それまでのどの意味づけも、思いやりと平静をもって見届ける。つながっている感じと、自分が別で独自である感じが、過度に張りつめずに経験される。相手の本質を尊び、相手が違っていることを求めない",
+      "label": "開いた境"
     },
     {
       "id": "un-oth-2",
@@ -973,7 +1070,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": null,
-      "ja": "発達や年齢に関わりなく、人と、求めない濃い関係を持つ"
+      "ja": "発達や年齢に関わりなく、人と、求めない濃い関係を持つ",
+      "label": "求めない濃い関係"
     },
     {
       "id": "un-oth-3",
@@ -982,7 +1080,8 @@
       "source": "cg2013",
       "page": "89",
       "heading": null,
-      "ja": "生きるもの全てが生き延び、意味をつかもうともがいていることで、人とつながっていると感じる。自分を別の存在と知りながら、生きるもの全てと自分を重ねる"
+      "ja": "生きるもの全てが生き延び、意味をつかもうともがいていることで、人とつながっていると感じる。自分を別の存在と知りながら、生きるもの全てと自分を重ねる",
+      "label": "生きるもの全てとつながる"
     },
     {
       "id": "un-goal",
@@ -991,7 +1090,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": null,
-      "ja": "目標に届くことに過剰な緊張を作らない。執着しない構えが、要るところでの、より直接で力のある行為を許す"
+      "ja": "目標に届くことに過剰な緊張を作らない。執着しない構えが、要るところでの、より直接で力のある行為を許す",
+      "label": "目標に執着しない"
     },
     {
       "id": "un-aloof",
@@ -1000,7 +1100,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": null,
-      "ja": "ほかの人からは、超然として、目標に十分に関わっていないように見えることがある"
+      "ja": "ほかの人からは、超然として、目標に十分に関わっていないように見えることがある",
+      "label": "超然として見える"
     },
     {
       "id": "un-time",
@@ -1009,7 +1110,8 @@
       "source": "cg2013",
       "page": "89",
       "heading": null,
-      "ja": "地球の過去と未来を、この瞬間の一部として含む時間の枠で動く"
+      "ja": "地球の過去と未来を、この瞬間の一部として含む時間の枠で動く",
+      "label": "過去と未来を含む瞬間"
     },
     {
       "id": "sp-rules",
@@ -1019,7 +1121,8 @@
       "page": "25",
       "heading": null,
       "ja": "規則は知っているが、目先の得のためか、罰を避けるために守る",
-      "en": "Knows the rules, but keeps them for immediate gain or to avoid punishment"
+      "en": "Knows the rules, but keeps them for immediate gain or to avoid punishment",
+      "label": "目先の得か罰を避けるために守る"
     },
     {
       "id": "conf-rules",
@@ -1029,7 +1132,8 @@
       "page": "32",
       "heading": null,
       "ja": "規則を取り込み、問わずに従う。正しいか間違いかの二つに分ける",
-      "en": "Takes in the rules and follows them without question. Divides things into right and wrong"
+      "en": "Takes in the rules and follows them without question. Divides things into right and wrong",
+      "label": "規則を問わずに従う"
     },
     {
       "id": "conf-rules-2",
@@ -1039,7 +1143,8 @@
       "page": "34",
       "heading": null,
       "ja": "自分たちのやり方を正しいと見る",
-      "en": "Sees one's own group's way as right"
+      "en": "Sees one's own group's way as right",
+      "label": "自分たちのやり方が正しい"
     },
     {
       "id": "ex-rules",
@@ -1049,7 +1154,8 @@
       "page": "37–38",
       "heading": null,
       "ja": "自分のやり方を唯一の正しいやり方と見て、手順を完璧にしようとする",
-      "en": "Sees one's own way as the only right way and tries to perfect procedures"
+      "en": "Sees one's own way as the only right way and tries to perfect procedures",
+      "label": "唯一の正しいやり方"
     },
     {
       "id": "ach-rules",
@@ -1059,7 +1165,8 @@
       "page": "48–49",
       "heading": null,
       "ja": "社会の仕組みを変えるため、公共の利益や自由のためなら、規則を曲げ、破ることがある。そのとき、筋の通った理由を添えることが多い",
-      "en": "Will bend or break rules in order to change social structures and to serve the greater good or their need for freedom, often offering valid justifications for doing so"
+      "en": "Will bend or break rules in order to change social structures and to serve the greater good or their need for freedom, often offering valid justifications for doing so",
+      "label": "理由を添えて規則を曲げる"
     },
     {
       "id": "pl-rules",
@@ -1069,7 +1176,8 @@
       "page": "53",
       "heading": null,
       "ja": "どの見方も等しく、確かに評価できる場所は無いと見る",
-      "en": "Sees all views as equal, with no place from which one can evaluate with certainty"
+      "en": "Sees all views as equal, with no place from which one can evaluate with certainty",
+      "label": "どの見方も等しい"
     },
     {
       "id": "pl-distrust",
@@ -1078,7 +1186,8 @@
       "source": "cg2013",
       "page": "55",
       "heading": null,
-      "ja": "世の常識と、達成者の段階の、理屈に寄りすぎた考え方を、信頼しにくい"
+      "ja": "世の常識と、達成者の段階の、理屈に寄りすぎた考え方を、信頼しにくい",
+      "label": "常識と理屈を信頼しにくい"
     },
     {
       "id": "pl-rules-2",
@@ -1088,7 +1197,8 @@
       "page": "59",
       "heading": null,
       "ja": "急進的な多元主義を唱える人の多くは、あらゆる序列を抑圧と見る。決めることが止まるのも、それ自体が一つの抑圧と縛りだとは、まだ気づけない",
-      "en": "Many proponents of radical pluralism judge all hierarchies as oppressive, and cannot recognize that decision paralysis is its own form of oppression and constraint"
+      "en": "Many proponents of radical pluralism judge all hierarchies as oppressive, and cannot recognize that decision paralysis is its own form of oppression and constraint",
+      "label": "序列を抑圧と見る"
     },
     {
       "id": "st-rules",
@@ -1098,7 +1208,8 @@
       "page": "66",
       "heading": null,
       "ja": "偏った判断と賢い見極めを分け、評価し選ぶことを欠かせないと見る。いくつもの見方を比べてまとめる",
-      "en": "Distinguishes biased judgment from wise discernment, and sees evaluating and choosing as indispensable. Compares and integrates many views"
+      "en": "Distinguishes biased judgment from wise discernment, and sees evaluating and choosing as indispensable. Compares and integrates many views",
+      "label": "いくつもの見方を比べてまとめる"
     },
     {
       "id": "ca-rules",
@@ -1108,7 +1219,8 @@
       "page": "80–81",
       "heading": null,
       "ja": "良い・悪いを自動で判断する癖そのものに気づく",
-      "en": "Becomes aware of the very habit of automatically judging good and bad"
+      "en": "Becomes aware of the very habit of automatically judging good and bad",
+      "label": "良い・悪いを判断する癖"
     },
     {
       "id": "conf-org",
@@ -1118,7 +1230,8 @@
       "page": "34",
       "heading": null,
       "ja": "明確な同一性と階層のある組織に引き寄せられる。指示と導きを好み、命令と統制の軍のような組織に惹かれる",
-      "en": "Drawn to organizations with clear identity and hierarchy. Prefers direction and guidance; command-and-control enterprises such as the military are attractive"
+      "en": "Drawn to organizations with clear identity and hierarchy. Prefers direction and guidance; command-and-control enterprises such as the military are attractive",
+      "label": "明確な階層のある組織"
     },
     {
       "id": "ex-org",
@@ -1128,7 +1241,8 @@
       "page": "39",
       "heading": null,
       "ja": "技術者、技術官僚、官僚、各種の専門職が、この段階に落ち着く",
-      "en": "Engineering types, technocrats, bureaucrats and many professionals are at home here"
+      "en": "Engineering types, technocrats, bureaucrats and many professionals are at home here",
+      "label": "専門職が落ち着く段階"
     },
     {
       "id": "conf-instr",
@@ -1137,7 +1251,8 @@
       "source": "cg2013",
       "page": "34",
       "heading": null,
-      "ja": "自分で始める自由より、はっきりした指示や助言や導きを好む"
+      "ja": "自分で始める自由より、はっきりした指示や助言や導きを好む",
+      "label": "はっきりした指示を好む"
     },
     {
       "id": "conf-uncert",
@@ -1146,7 +1261,8 @@
       "source": "cg2013",
       "page": "31",
       "heading": null,
-      "ja": "不確かさや相反する気持ちは、自分そのものをおびやかすので、まだ意識に上らない"
+      "ja": "不確かさや相反する気持ちは、自分そのものをおびやかすので、まだ意識に上らない",
+      "label": "不確かさは意識に上らない"
     },
     {
       "id": "ex-right",
@@ -1155,7 +1271,8 @@
       "source": "cg2013",
       "page": "37",
       "heading": null,
-      "ja": "正しいことをするより、物事を正しくすることに目が向く"
+      "ja": "正しいことをするより、物事を正しくすることに目が向く",
+      "label": "物事を正しくする"
     },
     {
       "id": "ex-eff",
@@ -1164,7 +1281,8 @@
       "source": "cg2013",
       "page": "38",
       "heading": null,
-      "ja": "手順を磨き、効率を上げるのが得意。ほかのやり方でもうまくできるとは、まだ思い描けない"
+      "ja": "手順を磨き、効率を上げるのが得意。ほかのやり方でもうまくできるとは、まだ思い描けない",
+      "label": "手順を磨き、効率を上げる"
     },
     {
       "id": "ach-control",
@@ -1173,7 +1291,8 @@
       "source": "cg2013",
       "page": "48",
       "heading": null,
-      "ja": "人が統制できる度合いを、高く見積もりやすい"
+      "ja": "人が統制できる度合いを、高く見積もりやすい",
+      "label": "統制できる度合いを高く見る"
     },
     {
       "id": "ach-oth-6",
@@ -1182,7 +1301,8 @@
       "source": "cg2013",
       "page": "48",
       "heading": null,
-      "ja": "仕事を、本当に人に任せられる。任せた相手が自分と違うやり方で進めても、よい仕事ができると信じられる"
+      "ja": "仕事を、本当に人に任せられる。任せた相手が自分と違うやり方で進めても、よい仕事ができると信じられる",
+      "label": "本当に人に任せられる"
     },
     {
       "id": "ach-trust",
@@ -1191,7 +1311,8 @@
       "source": "cg2013",
       "page": "43",
       "heading": null,
-      "ja": "努力と学びとフィードバックで、自分を良くしていけると信頼する。フィードバックを、同意するとは限らないまま、自分の全体が損なわれたと感じずに聞ける"
+      "ja": "努力と学びとフィードバックで、自分を良くしていけると信頼する。フィードバックを、同意するとは限らないまま、自分の全体が損なわれたと感じずに聞ける",
+      "label": "フィードバックを聞ける"
     },
     {
       "id": "ach-control-2",
@@ -1200,7 +1321,8 @@
       "source": "cg2013",
       "page": "48–49",
       "heading": null,
-      "ja": "皆のために決めることを自分の役と見る。責任を持つ立場では、皆のためと見て一方的に決めてよいと感じる。ほかの人には、一方的で押しつけがましい統制の求めと映ることがある"
+      "ja": "皆のために決めることを自分の役と見る。責任を持つ立場では、皆のためと見て一方的に決めてよいと感じる。ほかの人には、一方的で押しつけがましい統制の求めと映ることがある",
+      "label": "皆のために一方的に決める"
     },
     {
       "id": "pl-process",
@@ -1209,7 +1331,8 @@
       "source": "cg2013",
       "page": "57",
       "heading": null,
-      "ja": "関心は、成果から、過程と関係へ移る"
+      "ja": "関心は、成果から、過程と関係へ移る",
+      "label": "成果から過程と関係へ"
     },
     {
       "id": "st-history",
@@ -1218,7 +1341,8 @@
       "source": "cg2013",
       "page": "62–63",
       "heading": null,
-      "ja": "時間の枠は、歴史の視野と一生の見通し"
+      "ja": "時間の枠は、歴史の視野と一生の見通し",
+      "label": "歴史の視野と一生の見通し"
     },
     {
       "id": "st-limits",
@@ -1227,7 +1351,8 @@
       "source": "cg2013",
       "page": "64",
       "heading": null,
-      "ja": "自分が統制できることの限界を、ずっとよく知っている"
+      "ja": "自分が統制できることの限界を、ずっとよく知っている",
+      "label": "統制できることの限界"
     },
     {
       "id": "st-paradox",
@@ -1236,7 +1361,8 @@
       "source": "cg2013",
       "page": "71",
       "heading": null,
-      "ja": "逆説と解けない問いを、状況の見積もりの一部として抱える"
+      "ja": "逆説と解けない問いを、状況の見積もりの一部として抱える",
+      "label": "逆説と解けない問いを抱える"
     },
     {
       "id": "ca-uncert",
@@ -1245,7 +1371,8 @@
       "source": "cg2013",
       "page": "76",
       "heading": null,
-      "ja": "確かだと思えたことをすべて問い直す、行き渡った分からなさ"
+      "ja": "確かだと思えたことをすべて問い直す、行き渡った分からなさ",
+      "label": "行き渡った分からなさ"
     },
     {
       "id": "ca-seeds",
@@ -1254,7 +1381,8 @@
       "source": "cg2013",
       "page": "84",
       "heading": null,
-      "ja": "芽が出るか分からない種をまくことも、することの一部"
+      "ja": "芽が出るか分からない種をまくことも、することの一部",
+      "label": "分からない種をまく"
     },
     {
       "id": "sp-emo-1",
@@ -1263,7 +1391,8 @@
       "source": "cg2013",
       "page": "26",
       "heading": "感情の扱い",
-      "ja": "気持ちは外に出され、外へ投影される。洞察が乏しいことと、身を守ることのために、自分の感情を言い表したり振り返ったりすることは少ない"
+      "ja": "気持ちは外に出され、外へ投影される。洞察が乏しいことと、身を守ることのために、自分の感情を言い表したり振り返ったりすることは少ない",
+      "label": "気持ちを外へ投影する"
     },
     {
       "id": "sp-emo-2",
@@ -1272,7 +1401,8 @@
       "source": "cg2013",
       "page": "27",
       "heading": "感情の扱い",
-      "ja": "体の言葉で体でないものを言い、気分が悪い・動揺している・興奮している・腹が立つ、のような、ごく単純な気持ちだけを分ける"
+      "ja": "体の言葉で体でないものを言い、気分が悪い・動揺している・興奮している・腹が立つ、のような、ごく単純な気持ちだけを分ける",
+      "label": "ごく単純な気持ちだけを分ける"
     },
     {
       "id": "conf-emo-1",
@@ -1281,7 +1411,8 @@
       "source": "cg2013",
       "page": "33",
       "heading": "感情の扱い",
-      "ja": "否定的な気持ちや失望は、過度に前向きな気持ちと熱意を見せることで打ち消されることが多い。自分の否定的な気持ちは切り離されて外に投げられ、相手の気持ちとして体験される。怒りなどの受け入れにくい気持ちは抑えられ、気づきにまで届くことが少ない"
+      "ja": "否定的な気持ちや失望は、過度に前向きな気持ちと熱意を見せることで打ち消されることが多い。自分の否定的な気持ちは切り離されて外に投げられ、相手の気持ちとして体験される。怒りなどの受け入れにくい気持ちは抑えられ、気づきにまで届くことが少ない",
+      "label": "否定的な気持ちを打ち消す"
     },
     {
       "id": "conf-emo-2",
@@ -1290,7 +1421,8 @@
       "source": "cg2013",
       "page": "34",
       "heading": "感情の扱い",
-      "ja": "内面の気持ちへの言及は型どおりで、文化の期待に沿う。文の完成の回答では、悲しい・嬉しい・緊張している・動揺している、のような「受け入れられる」気持ちを言い、細かくは分けない"
+      "ja": "内面の気持ちへの言及は型どおりで、文化の期待に沿う。文の完成の回答では、悲しい・嬉しい・緊張している・動揺している、のような「受け入れられる」気持ちを言い、細かくは分けない",
+      "label": "「受け入れられる」気持ちを言う"
     },
     {
       "id": "ro-trust",
@@ -1299,7 +1431,8 @@
       "source": "cg2013",
       "page": "28",
       "heading": "規則志向",
-      "ja": "（自己保護と順応のあいだの、規則志向の段階）決まりに従えば受け入れられて守られるので、世界をより信頼するようになる。友だちに自分のことを尋ねても世界は崩れない、だから「彼らを信頼できる」"
+      "ja": "（自己保護と順応のあいだの、規則志向の段階）決まりに従えば受け入れられて守られるので、世界をより信頼するようになる。友だちに自分のことを尋ねても世界は崩れない、だから「彼らを信頼できる」",
+      "label": "決まりに従えば守られる"
     },
     {
       "id": "conf-love-ex",
@@ -1308,7 +1441,8 @@
       "source": "cg2013",
       "page": "35",
       "heading": null,
-      "ja": "（例に挙げた人物）周りから多くを我慢させられても相手のもとにとどまり、いつも人や物事の良い面を見ようとし、愛する人（loved ones）の世話をすることに喜びを見いだす。ただし原典は、その人物には、この段階に典型でない開かれた心もある、と添えている"
+      "ja": "（例に挙げた人物）周りから多くを我慢させられても相手のもとにとどまり、いつも人や物事の良い面を見ようとし、愛する人（loved ones）の世話をすることに喜びを見いだす。ただし原典は、その人物には、この段階に典型でない開かれた心もある、と添えている",
+      "label": "愛する人の世話に喜ぶ"
     },
     {
       "id": "exp-emo-1",
@@ -1317,7 +1451,8 @@
       "source": "cg2013",
       "page": "39",
       "heading": "感情の扱い",
-      "ja": "社会の「〜すべき」「〜ねばならない」をよく身につけている。超自我は強く、自分で見つめ直せるものになっていない。決まりに背いたときの恥や罪悪感は、単純な言葉で言うか、理屈で片づける"
+      "ja": "社会の「〜すべき」「〜ねばならない」をよく身につけている。超自我は強く、自分で見つめ直せるものになっていない。決まりに背いたときの恥や罪悪感は、単純な言葉で言うか、理屈で片づける",
+      "label": "「〜すべき」と恥や罪悪感"
     },
     {
       "id": "exp-emo-2",
@@ -1326,7 +1461,8 @@
       "source": "cg2013",
       "page": "37",
       "heading": null,
-      "ja": "自分の中の、抑えて言い表していない気持ちや考えに気づけるようになることが、この段階の人のセラピーやコーチングの課題になることが多い"
+      "ja": "自分の中の、抑えて言い表していない気持ちや考えに気づけるようになることが、この段階の人のセラピーやコーチングの課題になることが多い",
+      "label": "抑えた気持ちに気づく課題"
     },
     {
       "id": "exp-emo-3",
@@ -1335,7 +1471,8 @@
       "source": "cg2013",
       "page": "38–39",
       "heading": null,
-      "ja": "内面を見る力はあるが、心の守りは、極端に理屈に寄ることになる"
+      "ja": "内面を見る力はあるが、心の守りは、極端に理屈に寄ることになる",
+      "label": "極端に理屈に寄る"
     },
     {
       "id": "ach-emo-1",
@@ -1344,7 +1481,8 @@
       "source": "cg2013",
       "page": "44",
       "heading": "感情の扱い",
-      "ja": "見かけと気持ちを分ける。今の自分の理解に合わない気持ちを、否認したり人に投げたりするより、探ろうとする"
+      "ja": "見かけと気持ちを分ける。今の自分の理解に合わない気持ちを、否認したり人に投げたりするより、探ろうとする",
+      "label": "合わない気持ちを探る"
     },
     {
       "id": "ach-emo-2",
@@ -1353,7 +1491,8 @@
       "source": "cg2013",
       "page": "49",
       "heading": "感情の扱い",
-      "ja": "気持ち・気分・性格・動機に関心を持ち、より細かく分けた気持ちを言い表す"
+      "ja": "気持ち・気分・性格・動機に関心を持ち、より細かく分けた気持ちを言い表す",
+      "label": "細かく分けた気持ち"
     },
     {
       "id": "plu-emo-1",
@@ -1362,7 +1501,8 @@
       "source": "cg2013",
       "page": "56",
       "heading": "感情の扱い",
-      "ja": "（個人主義の形）今ここの自分の体験・感覚・考え・気持ちを頼りにする。「すること」から「在ることと感じること」へ重みが移る"
+      "ja": "（個人主義の形）今ここの自分の体験・感覚・考え・気持ちを頼りにする。「すること」から「在ることと感じること」へ重みが移る",
+      "label": "今ここの体験・感覚を頼る"
     },
     {
       "id": "plu-emo-2",
@@ -1371,7 +1511,8 @@
       "source": "cg2013",
       "page": "57",
       "heading": "感情の扱い",
-      "ja": "（個人主義の形）気持ちが体じゅうに広がっていることに気づき、気持ちと考えと体の感覚が互いに影響し合うことに気づき始める"
+      "ja": "（個人主義の形）気持ちが体じゅうに広がっていることに気づき、気持ちと考えと体の感覚が互いに影響し合うことに気づき始める",
+      "label": "気持ちと考えと体の感覚"
     },
     {
       "id": "str-emo-1",
@@ -1380,7 +1521,8 @@
       "source": "cg2013",
       "page": "67",
       "heading": "感情の扱い",
-      "ja": "自分の考えと気持ちと行動を整えることに責任を持つ。両価的な気持ちは自然なものだと分かる"
+      "ja": "自分の考えと気持ちと行動を整えることに責任を持つ。両価的な気持ちは自然なものだと分かる",
+      "label": "両価的な気持ちは自然"
     },
     {
       "id": "str-emo-2",
@@ -1389,7 +1531,8 @@
       "source": "cg2013",
       "page": "69",
       "heading": "感情の扱い",
-      "ja": "似た気持ちの細かな違いを見分ける。強い気持ちは、自分と人の中で見るべき大事なものの手がかりとして、関心の対象になる"
+      "ja": "似た気持ちの細かな違いを見分ける。強い気持ちは、自分と人の中で見るべき大事なものの手がかりとして、関心の対象になる",
+      "label": "強い気持ちは手がかり"
     },
     {
       "id": "str-trust-emo",
@@ -1398,7 +1541,8 @@
       "source": "cg2013",
       "page": "69",
       "heading": "感情の扱い",
-      "ja": "感情の調子は多元の段階と違い、皮肉や不信が少なく、明るいことが多い。自分と、自分が知っていることに、ふたたび確かさを持つ"
+      "ja": "感情の調子は多元の段階と違い、皮肉や不信が少なく、明るいことが多い。自分と、自分が知っていることに、ふたたび確かさを持つ",
+      "label": "ふたたび確かさを持つ"
     },
     {
       "id": "ca-emo-1",
@@ -1407,7 +1551,8 @@
       "source": "cg2013",
       "page": "80",
       "heading": "感情の扱い",
-      "ja": "（自我への気づきの形）考えや気持ちが、どれほど移ろいやすく、同じ型をくり返すものかに気づき始める"
+      "ja": "（自我への気づきの形）考えや気持ちが、どれほど移ろいやすく、同じ型をくり返すものかに気づき始める",
+      "label": "考えや気持ちの移ろい"
     },
     {
       "id": "ca-emo-2",
@@ -1416,7 +1561,8 @@
       "source": "cg2013",
       "page": "83",
       "heading": "感情の扱い",
-      "ja": "（自我への気づきの形）どんな感情も感じうるが、感じたり表したりしたそばから、その感情の確かさと適切さを問い直すことがある"
+      "ja": "（自我への気づきの形）どんな感情も感じうるが、感じたり表したりしたそばから、その感情の確かさと適切さを問い直すことがある",
+      "label": "感情の確かさを問い直す"
     },
     {
       "id": "uni-emo-2",
@@ -1425,7 +1571,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": "感情の扱い",
-      "ja": "どの物も、言葉も、考えも、気持ちも、感覚も、人の作ったもの（境の無い所に境を作ること）と分かる"
+      "ja": "どの物も、言葉も、考えも、気持ちも、感覚も、人の作ったもの（境の無い所に境を作ること）と分かる",
+      "label": "境の無い所に境を作る"
     },
     {
       "id": "sp-uncert",
@@ -1434,7 +1581,8 @@
       "source": "cg2013",
       "page": "25",
       "heading": null,
-      "ja": "日和見の型について、攻撃の多くは、深い不確かさと、傷つきやすさの感じと、決まりがよく分からない世界に向き合っていることから来るのかもしれない、と書く"
+      "ja": "日和見の型について、攻撃の多くは、深い不確かさと、傷つきやすさの感じと、決まりがよく分からない世界に向き合っていることから来るのかもしれない、と書く",
+      "label": "攻撃は深い不確かさから"
     },
     {
       "id": "sp-things",
@@ -1443,7 +1591,8 @@
       "source": "cg2013",
       "page": "25",
       "heading": null,
-      "ja": "人の中では、自分が持つ目に見える「物」に気持ちを注ぐことが多い。物は、入れ墨から服、凝った遊び道具まで、自分の力の位置を示すためのもの"
+      "ja": "人の中では、自分が持つ目に見える「物」に気持ちを注ぐことが多い。物は、入れ墨から服、凝った遊び道具まで、自分の力の位置を示すためのもの",
+      "label": "力の位置を示す「物」"
     },
     {
       "id": "sp-causal",
@@ -1452,7 +1601,8 @@
       "source": "cg2013",
       "page": "26",
       "heading": null,
-      "ja": "行動と結果のつながり（直線の因果）がまだ分からないので、自分が起こした失敗や面倒に責任を感じない"
+      "ja": "行動と結果のつながり（直線の因果）がまだ分からないので、自分が起こした失敗や面倒に責任を感じない",
+      "label": "失敗に責任を感じない"
     },
     {
       "id": "conf-feedback",
@@ -1461,7 +1611,8 @@
       "source": "cg2013",
       "page": "31",
       "heading": null,
-      "ja": "一人だけ取り上げられて意見をもらうことを好まない。意見は、批判として、何か間違ったこと・人を不快にさせたことをしたしるしとして受け取られる"
+      "ja": "一人だけ取り上げられて意見をもらうことを好まない。意見は、批判として、何か間違ったこと・人を不快にさせたことをしたしるしとして受け取られる",
+      "label": "意見は批判として受け取る"
     },
     {
       "id": "conf-boat",
@@ -1470,7 +1621,8 @@
       "source": "cg2013",
       "page": "31",
       "heading": null,
-      "ja": "この段階の人は、ふつう、しきたりを守り、波風を立てないようにする"
+      "ja": "この段階の人は、ふつう、しきたりを守り、波風を立てないようにする",
+      "label": "波風を立てない"
     },
     {
       "id": "conf-model",
@@ -1479,7 +1631,8 @@
       "source": "cg2013",
       "page": "31",
       "heading": null,
-      "ja": "有名な雑誌の「すてきな家」で見たのと同じ食卓を整えたり、上司と同じ車を持ったりすることが、心からうれしいことがある"
+      "ja": "有名な雑誌の「すてきな家」で見たのと同じ食卓を整えたり、上司と同じ車を持ったりすることが、心からうれしいことがある",
+      "label": "上司と同じ車"
     },
     {
       "id": "conf-appear",
@@ -1488,7 +1641,8 @@
       "source": "cg2013",
       "page": "32",
       "heading": null,
-      "ja": "人は、服装や話し方や作法で判断される。身なりの整い、外見、家や職場の清潔さに、大きな気を配る"
+      "ja": "人は、服装や話し方や作法で判断される。身なりの整い、外見、家や職場の清潔さに、大きな気を配る",
+      "label": "服装や話し方で判断する"
     },
     {
       "id": "conf-diverse",
@@ -1497,7 +1651,8 @@
       "source": "cg2013",
       "page": "32",
       "heading": null,
-      "ja": "好みや特性や信念や期待の同じ人と自分を重ね、その人たちに結ばれている。違う求めや見方、多様さや複雑さには、戸惑い、おびやかされる"
+      "ja": "好みや特性や信念や期待の同じ人と自分を重ね、その人たちに結ばれている。違う求めや見方、多様さや複雑さには、戸惑い、おびやかされる",
+      "label": "違いや多様さに戸惑う"
     },
     {
       "id": "ex-crit",
@@ -1506,7 +1661,8 @@
       "source": "cg2013",
       "page": "37",
       "heading": null,
-      "ja": "自分のいちばん得意なことと信じることに自分を重ねているので、批判は、人の全体への叱責として受け取られる。「まあまあ」では足りない、と感じる専門家が多い"
+      "ja": "自分のいちばん得意なことと信じることに自分を重ねているので、批判は、人の全体への叱責として受け取られる。「まあまあ」では足りない、と感じる専門家が多い",
+      "label": "批判は人の全体への叱責"
     },
     {
       "id": "ex-detail",
@@ -1515,7 +1671,8 @@
       "source": "cg2013",
       "page": "37",
       "heading": null,
-      "ja": "自分の専門の分野で、いちばん新しい製品や手順を知っていることに自分を重ねる。細部に目が向くことが、管理職に上がった専門家がうまくいかないことの多い理由の一つで、部署や組織の全体と狙いが見えず、それに沿って優先順位を付けられない"
+      "ja": "自分の専門の分野で、いちばん新しい製品や手順を知っていることに自分を重ねる。細部に目が向くことが、管理職に上がった専門家がうまくいかないことの多い理由の一つで、部署や組織の全体と狙いが見えず、それに沿って優先順位を付けられない",
+      "label": "細部に目が向く"
     },
     {
       "id": "ex-auth",
@@ -1524,7 +1681,8 @@
       "source": "cg2013",
       "page": "37",
       "heading": null,
-      "ja": "専門の知識は、自分を際立たせる手段。その分野の学位や権威や参考書も、自分のやり方を守るための支えになる"
+      "ja": "専門の知識は、自分を際立たせる手段。その分野の学位や権威や参考書も、自分のやり方を守るための支えになる",
+      "label": "専門の知識で際立つ"
     },
     {
       "id": "ex-solo",
@@ -1533,7 +1691,8 @@
       "source": "cg2013",
       "page": "38",
       "heading": null,
-      "ja": "一人で成果を出す人でいたく、たやすくは協働しない。自分の見方が数ある見方の一つにすぎないとはまだ気づかないので、意見を控えない"
+      "ja": "一人で成果を出す人でいたく、たやすくは協働しない。自分の見方が数ある見方の一つにすぎないとはまだ気づかないので、意見を控えない",
+      "label": "一人で成果を出したい"
     },
     {
       "id": "ex-noq",
@@ -1542,7 +1701,8 @@
       "source": "cg2013",
       "page": "39",
       "heading": null,
-      "ja": "根本の問いや複雑さに煩わされないので、明快で実利的な率い方をする。「私のするとおりにすれば大丈夫」"
+      "ja": "根本の問いや複雑さに煩わされないので、明快で実利的な率い方をする。「私のするとおりにすれば大丈夫」",
+      "label": "「私のするとおりにすれば大丈夫」"
     },
     {
       "id": "ach-frame",
@@ -1551,7 +1711,8 @@
       "source": "cg2013",
       "page": "42",
       "heading": null,
-      "ja": "問題の立て方そのものが問題だ、と見ることがある。追うに値する目標はどれも同じではない、と考え、二重ループの探索ができることに気づき始めることがある"
+      "ja": "問題の立て方そのものが問題だ、と見ることがある。追うに値する目標はどれも同じではない、と考え、二重ループの探索ができることに気づき始めることがある",
+      "label": "問題の立て方そのもの"
     },
     {
       "id": "ach-ideal",
@@ -1560,7 +1721,8 @@
       "source": "cg2013",
       "page": "42",
       "heading": null,
-      "ja": "自分の考える理想の未来に沿って、人類をより良くするために働くことに身を投じる。自分のやり方が皆にとって最善だと確信している"
+      "ja": "自分の考える理想の未来に沿って、人類をより良くするために働くことに身を投じる。自分のやり方が皆にとって最善だと確信している",
+      "label": "自分のやり方が皆に最善"
     },
     {
       "id": "ach-result",
@@ -1569,7 +1731,8 @@
       "source": "cg2013",
       "page": "45",
       "heading": null,
-      "ja": "良い結果を見て、それで報われることが、自分を確かめる大事な道になる。芽が出るか分からない種をまいた、という長い目の見方では、まだ足りない"
+      "ja": "良い結果を見て、それで報われることが、自分を確かめる大事な道になる。芽が出るか分からない種をまいた、という長い目の見方では、まだ足りない",
+      "label": "良い結果で報われる"
     },
     {
       "id": "ach-urgent",
@@ -1578,7 +1741,8 @@
       "source": "cg2013",
       "page": "47",
       "heading": null,
-      "ja": "時間が過ぎていく、という切迫を感じることが多い。遺すもの、長く残る貢献が、自分の像にとって大事"
+      "ja": "時間が過ぎていく、という切迫を感じることが多い。遺すもの、長く残る貢献が、自分の像にとって大事",
+      "label": "時間が過ぎていく切迫"
     },
     {
       "id": "ach-society",
@@ -1587,7 +1751,8 @@
       "source": "cg2013",
       "page": "47",
       "heading": null,
-      "ja": "社会は統制でき、良くできる、と確信している。分からないままでいること、答えを探り当てようとしないことは、選択肢にない"
+      "ja": "社会は統制でき、良くできる、と確信している。分からないままでいること、答えを探り当てようとしないことは、選択肢にない",
+      "label": "社会は統制でき、良くできる"
     },
     {
       "id": "ach-measure",
@@ -1596,7 +1761,8 @@
       "source": "cg2013",
       "page": "50",
       "heading": null,
-      "ja": "とくにこの段階では、知識と測定と予測が、自然と自分と社会を統制する手段として当然と受け取られる"
+      "ja": "とくにこの段階では、知識と測定と予測が、自然と自分と社会を統制する手段として当然と受け取られる",
+      "label": "知識と測定と予測で統制する"
     },
     {
       "id": "pl-problem",
@@ -1605,7 +1771,8 @@
       "source": "cg2013",
       "page": "56",
       "heading": null,
-      "ja": "解くべき問題を解くより先に、何を「その」問題とするかを見定めなければならない（二重ループの動き）。この段階の前向きで解き放たれた形では、遊び心のある探索と想像が解き放たれる"
+      "ja": "解くべき問題を解くより先に、何を「その」問題とするかを見定めなければならない（二重ループの動き）。この段階の前向きで解き放たれた形では、遊び心のある探索と想像が解き放たれる",
+      "label": "何を問題とするかを見定める"
     },
     {
       "id": "pl-idealist",
@@ -1614,7 +1781,8 @@
       "source": "cg2013",
       "page": "57",
       "heading": null,
-      "ja": "理想に燃え、自分の発見に夢中になるあまり、起こりうる困難や不利な面を見落とすことがある"
+      "ja": "理想に燃え、自分の発見に夢中になるあまり、起こりうる困難や不利な面を見落とすことがある",
+      "label": "困難を見落とす"
     },
     {
       "id": "pl-room",
@@ -1623,7 +1791,8 @@
       "source": "cg2013",
       "page": "57",
       "heading": null,
-      "ja": "自分でいられる余地と、自由に試す時間が与えられれば、職場に価値のあるものを持ち込める。問題を見る新しい見方を見つける"
+      "ja": "自分でいられる余地と、自由に試す時間が与えられれば、職場に価値のあるものを持ち込める。問題を見る新しい見方を見つける",
+      "label": "余地と時間があれば価値を持ち込む"
     },
     {
       "id": "pl-diff",
@@ -1632,7 +1801,8 @@
       "source": "cg2013",
       "page": "59",
       "heading": null,
-      "ja": "違いそのものが関心の中心になり、合意した目標に届くために違いを「まとめる」ことで脇へ置く、ということをしなくなる"
+      "ja": "違いそのものが関心の中心になり、合意した目標に届くために違いを「まとめる」ことで脇へ置く、ということをしなくなる",
+      "label": "違いそのものが関心の中心"
     },
     {
       "id": "pl-dreamer",
@@ -1641,7 +1811,8 @@
       "source": "cg2013",
       "page": "61",
       "heading": null,
-      "ja": "とくに達成を急ぐ達成者の場では、先の読めない人としておそれられたり、夢を見るだけで実行しない人として退けられたりすることがある。仕事で人を率いる立場では、一方的か、風変わりすぎて、つかみどころがない、と周りに見られることがある"
+      "ja": "とくに達成を急ぐ達成者の場では、先の読めない人としておそれられたり、夢を見るだけで実行しない人として退けられたりすることがある。仕事で人を率いる立場では、一方的か、風変わりすぎて、つかみどころがない、と周りに見られることがある",
+      "label": "夢を見るだけの人と見られる"
     },
     {
       "id": "st-design",
@@ -1650,7 +1821,8 @@
       "source": "cg2013",
       "page": "66–67",
       "heading": null,
-      "ja": "対立しながら頼り合う二つの価値に気を配ることが、複雑で長く続く解き方に要ることが多い。いちばん効き目があり健やかなデザインは、両方の極の知恵の面を育て、悪い面を小さくする"
+      "ja": "対立しながら頼り合う二つの価値に気を配ることが、複雑で長く続く解き方に要ることが多い。いちばん効き目があり健やかなデザインは、両方の極の知恵の面を育て、悪い面を小さくする",
+      "label": "頼り合う二つの価値"
     },
     {
       "id": "st-creative",
@@ -1659,7 +1831,8 @@
       "source": "cg2013",
       "page": "69",
       "heading": null,
-      "ja": "大きな規模の、長い先の問題に、創造的でまとまった解き方を探す。枠の外で考えられる。想像は慣習のやり方に縛られないが、そのやり方を、前の段階のように退けたり逆らったりせず、考えに入れる"
+      "ja": "大きな規模の、長い先の問題に、創造的でまとまった解き方を探す。枠の外で考えられる。想像は慣習のやり方に縛られないが、そのやり方を、前の段階のように退けたり逆らったりせず、考えに入れる",
+      "label": "枠の外で考える"
     },
     {
       "id": "st-wise",
@@ -1668,7 +1841,8 @@
       "source": "cg2013",
       "page": "70",
       "heading": null,
-      "ja": "自分の時代と地域を越えて役立つ賢い決定をすることを、挑戦であり、義務であるとも感じる"
+      "ja": "自分の時代と地域を越えて役立つ賢い決定をすることを、挑戦であり、義務であるとも感じる",
+      "label": "時代と地域を越えて賢く決める"
     },
     {
       "id": "st-stake",
@@ -1677,7 +1851,8 @@
       "source": "cg2013",
       "page": "66",
       "heading": null,
-      "ja": "人の意見の要る問題で決めなければならないとき、要になる関係者のうち誰を関わらせるかを、自分で選ぶ"
+      "ja": "人の意見の要る問題で決めなければならないとき、要になる関係者のうち誰を関わらせるかを、自分で選ぶ",
+      "label": "誰を関わらせるかを選ぶ"
     },
     {
       "id": "st-intangible",
@@ -1686,7 +1861,8 @@
       "source": "cg2013",
       "page": "65",
       "heading": null,
-      "ja": "人を大事な資本と見る戦略家の経営者や指導者は、組織の成功を測るのに複数の物差しを使う。望ましい職場では、目に見える成果も見えない成果も考えに入れ、働く人の心身の健康、美しい職場の環境、仕事と暮らしの釣り合い、広い地域への奉仕に気を配る"
+      "ja": "人を大事な資本と見る戦略家の経営者や指導者は、組織の成功を測るのに複数の物差しを使う。望ましい職場では、目に見える成果も見えない成果も考えに入れ、働く人の心身の健康、美しい職場の環境、仕事と暮らしの釣り合い、広い地域への奉仕に気を配る",
+      "label": "複数の物差しで測る"
     },
     {
       "id": "st-recipient",
@@ -1695,7 +1871,8 @@
       "source": "cg2013",
       "page": "69",
       "heading": null,
-      "ja": "人を育てようとする善意の変革者の多くは、その努力の中で、受け手の求めと力を軽んじうることに気づいていない"
+      "ja": "人を育てようとする善意の変革者の多くは、その努力の中で、受け手の求めと力を軽んじうることに気づいていない",
+      "label": "受け手の求めを軽んじうる"
     },
     {
       "id": "ca-maps",
@@ -1704,7 +1881,8 @@
       "source": "cg2013",
       "page": "77–78",
       "heading": null,
-      "ja": "この段階の二つの現れ方のうち、構成に気づく形の人は、意味が作られたものだと知りながら、創意と献身をもって、全体を包む理論や、いくつもの次元を持つ地図を作ろうとする"
+      "ja": "この段階の二つの現れ方のうち、構成に気づく形の人は、意味が作られたものだと知りながら、創意と献身をもって、全体を包む理論や、いくつもの次元を持つ地図を作ろうとする",
+      "label": "全体を包む地図を作る"
     },
     {
       "id": "ca-sowhat",
@@ -1713,7 +1891,8 @@
       "source": "cg2013",
       "page": "78",
       "heading": null,
-      "ja": "意味の探求に関心のある人には、ますます頭で組み立てたものを前に、「それで？」という素朴な問いが湧く。ますます複雑な考えが、日々の暮らしと人の在りようの理解に、どう役立つのか"
+      "ja": "意味の探求に関心のある人には、ますます頭で組み立てたものを前に、「それで？」という素朴な問いが湧く。ますます複雑な考えが、日々の暮らしと人の在りようの理解に、どう役立つのか",
+      "label": "「それで？」"
     },
     {
       "id": "ca-futile",
@@ -1722,7 +1901,8 @@
       "source": "cg2013",
       "page": "78",
       "heading": null,
-      "ja": "ますます複雑な地図と近似で現実を描くことの虚しさに気づくと、限りを経験しながら、それを越える手立てを、そこへ連れてきた理性の手段の中に持たないので、ひどく苦しむことがある"
+      "ja": "ますます複雑な地図と近似で現実を描くことの虚しさに気づくと、限りを経験しながら、それを越える手立てを、そこへ連れてきた理性の手段の中に持たないので、ひどく苦しむことがある",
+      "label": "地図で描くことの虚しさ"
     },
     {
       "id": "ca-dismantle",
@@ -1731,7 +1911,8 @@
       "source": "cg2013",
       "page": "83",
       "heading": null,
-      "ja": "自我に気づく形の人は、すべての経験を移ろいとして見る最初の段階で、理論では、知の建物を建てたそばから崩す"
+      "ja": "自我に気づく形の人は、すべての経験を移ろいとして見る最初の段階で、理論では、知の建物を建てたそばから崩す",
+      "label": "建てたそばから崩す"
     },
     {
       "id": "ca-dispensable",
@@ -1740,7 +1921,8 @@
       "source": "cg2013",
       "page": "83",
       "heading": null,
-      "ja": "組織で触媒や変革の役を担う人は、自分が要らなくなったとき、つまり組織そのものが自分で変わり、自分で組み立てるようになったときに、うまくいったと感じる"
+      "ja": "組織で触媒や変革の役を担う人は、自分が要らなくなったとき、つまり組織そのものが自分で変わり、自分で組み立てるようになったときに、うまくいったと感じる",
+      "label": "自分が要らなくなるとき"
     },
     {
       "id": "ca-shadow",
@@ -1749,7 +1931,8 @@
       "source": "cg2013",
       "page": "84",
       "heading": null,
-      "ja": "自我に気づく形の人の中には、自分を人の理解の頂きと見る誘惑と、人に今と違っていてほしいという望みを、前の段階の変革者の根の影と見る人がいる"
+      "ja": "自我に気づく形の人の中には、自分を人の理解の頂きと見る誘惑と、人に今と違っていてほしいという望みを、前の段階の変革者の根の影と見る人がいる",
+      "label": "変革者の根の影"
     },
     {
       "id": "un-grain",
@@ -1758,7 +1941,8 @@
       "source": "cg2013",
       "page": "87",
       "heading": null,
-      "ja": "一粒の砂に世界を見る。物の具体で限りのある、時の中の面を、その永遠で象徴的な意味と同時に見る"
+      "ja": "一粒の砂に世界を見る。物の具体で限りのある、時の中の面を、その永遠で象徴的な意味と同時に見る",
+      "label": "一粒の砂に世界を見る"
     },
     {
       "id": "un-drop",
@@ -1767,7 +1951,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": null,
-      "ja": "成し遂げたことがどれほど大きくても、それが続いていく人の営みの池の一滴にすぎないと知っている"
+      "ja": "成し遂げたことがどれほど大きくても、それが続いていく人の営みの池の一滴にすぎないと知っている",
+      "label": "営みの池の一滴"
     },
     {
       "id": "un-catalyst",
@@ -1776,7 +1961,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": null,
-      "ja": "批判する人には見えにくいが、ユニティブの大人は、人の生を形づくる触媒として働くことが多い"
+      "ja": "批判する人には見えにくいが、ユニティブの大人は、人の生を形づくる触媒として働くことが多い",
+      "label": "人の生の触媒"
     },
     {
       "id": "un-conflict",
@@ -1785,7 +1971,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": null,
-      "ja": "内のぶつかり合いと、外からのぶつかり合う求めは、在ることの一部で、解いたり打ち消したりしなくてよく、見届けるだけでよい"
+      "ja": "内のぶつかり合いと、外からのぶつかり合う求めは、在ることの一部で、解いたり打ち消したりしなくてよく、見届けるだけでよい",
+      "label": "ぶつかり合いを見届ける"
     },
     {
       "id": "un-names",
@@ -1794,7 +1981,8 @@
       "source": "cg2013",
       "page": "88",
       "heading": null,
-      "ja": "経験に名を与え、区別をつけることは、人が育ち、学び、関わり、通じ合うのに要る。けれども、源には区別するものは何もない"
+      "ja": "経験に名を与え、区別をつけることは、人が育ち、学び、関わり、通じ合うのに要る。けれども、源には区別するものは何もない",
+      "label": "源に区別は無い"
     },
     {
       "id": "un-lifework",
@@ -1803,7 +1991,8 @@
       "source": "cg2013",
       "page": "89",
       "heading": null,
-      "ja": "かけがえのない一生の仕事を、自分の独自さの表れであり、同時に人類と分かち合う営みの一部として、大事にする。意味をつくる責任は負うが、自分を、自分の魂のただ一人の主とは見ない"
+      "ja": "かけがえのない一生の仕事を、自分の独自さの表れであり、同時に人類と分かち合う営みの一部として、大事にする。意味をつくる責任は負うが、自分を、自分の魂のただ一人の主とは見ない",
+      "label": "かけがえのない一生の仕事"
     }
   ],
   "readings": [

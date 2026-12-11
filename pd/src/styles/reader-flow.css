@@ -800,6 +800,9 @@ body.reader-flow .rmap-list li { margin: 0.2rem 0; }
 .msw-notes > summary { cursor: pointer; color: var(--mute); }
 ul.cell-list { margin: 0; padding-left: 1.1em; }
 ul.cell-list li { margin: 0 0 .2em; }
+/* 段階の特徴の記述の番号と、根拠の列の面の名（2026-12-11・番号と見出しで指す） */
+.sf-no { display: inline-block; min-width: 1.6em; margin-right: .35em; padding: 0 .3em; font-size: .78em; text-align: center; border: 1px solid var(--glass-border-soft); border-radius: 4px; color: var(--mute); }
+.cell-list__k { display: block; font-size: .8em; color: var(--mute); }
 .msw-group { margin: 1.2em 0 .3em; font-size: .86em; color: var(--mute); border-bottom: 1px solid var(--glass-border-soft); }
 /* 並べ替えの道具はガイド文のすぐ下に置き、上下に間を取って目立たせる（2026-12-08）。
    hidden の間は出さない（.mc-tools の grid が hidden の既定を上書きするため。小窓の写しは hidden のまま写る） */

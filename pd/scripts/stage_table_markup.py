@@ -197,7 +197,7 @@ def word_block(wid, data, short=False):
         ref_basis = {row["stage"]: set(readings[row["reading"]]["basis"]["items"]) for row in words[ref]["rows"]}
         lines = [_row([TXT[lang]["stage"], w["heads"]["reading"]]), "|---|---|"]
     else:
-        bh = w["heads"]["basis"] + ("（面と頁）" if short else "")
+        bh = w["heads"]["basis"] + ("（番号と見出し）" if short else "")
         lines = [_row([TXT[lang]["stage"], bh, w["heads"]["reading"]]), "|---|---|---|"]
     extra = []
     for row in w["rows"]:
@@ -304,24 +304,38 @@ def basis_cell(ids, data, lang):
     return ("。" if lang == "ja" else ". ").join(out)
 
 
-def basis_ref_cell(ids, stage, data, lang):
-    """まとめのページの根拠の列：面の名と頁だけにし、段階の特徴のその段階の畳みを小窓で開くリンクにする"""
-    items = {it["id"]: it for it in data["items"]}
+def _stage_items(data, stage):
+    """段階の特徴に並べる順（面の順、面の中は頁の順）の記述"""
     out = []
+    for key, _, _ in ASPECTS:
+        out += sorted([i for i in data["items"] if i["stage"] == stage and i["aspect"] == key],
+                      key=lambda i: int(re.split(r"[–・,]", i["page"])[0]))
+    return out
+
+
+def item_numbers(data):
+    """記述の番号：段階ごとに、段階の特徴に並べる順で 1 から振る（2026-12-11・pjdhiro）"""
+    nums = {}
+    for st in data["stages"]:
+        for n, it in enumerate(_stage_items(data, st["id"]), 1):
+            nums[it["id"]] = n
+    return nums
+
+
+def basis_ref_cell(ids, stage, data, lang):
+    """まとめのページの根拠の列：記述を番号と見出しで指し、押すとその記述だけを小窓で開く。面ごとに一行
+    （頁では小窓の中で探しにくいため・2026-12-11・pjdhiro）"""
+    items = {it["id"]: it for it in data["items"]}
+    nums = item_numbers(data)
+    lis = []
     for key, ja, en in ASPECTS:
-        g = [i for i in ids if _aspect(i, items) == key]
+        g = sorted([i for i in ids if _aspect(i, items) == key], key=lambda i: nums[i])
         if not g:
             continue
-        refs = []
-        for i in g:
-            it = items[i]
-            short = data["sources"][it["source"]]["short"]
-            r = (short + " " if short else "") + _pp(it["page"])
-            if r not in refs:
-                refs.append(r)
-        out.append((ja if lang == "ja" else en) + "（" + "・".join(refs) + "）")
-    return (f'<a href="mind-state-words.html#stage-features-{stage}" data-peek-remote>'
-            + "／".join(out) + "</a>")
+        links = "・".join(f'<a href="mind-state-words.html#sf-{i}" data-peek-remote>{nums[i]} {items[i]["label"]}</a>'
+                          for i in g)
+        lis.append(f'<li><span class="cell-list__k">{ja if lang == "ja" else en}</span>{links}</li>')
+    return '<ul class="cell-list cell-list--basis">' + "".join(lis) + "</ul>"
 
 
 def features_md(data):
@@ -332,6 +346,7 @@ def features_md(data):
     items = data["items"]
     out = []
     n = 0
+    nums = item_numbers(data)
     for st in data["stages"]:
         prov = st["id"] in data["features"].get("provisional", {}).get("stages", [])
         tag = ' <span class="msw-tag">暫定</span>' if prov else ""
@@ -339,14 +354,17 @@ def features_md(data):
                 f'<summary>{st["ja"]}{tag}</summary>', ""]
         if prov:
             out += [data["features"]["provisional"]["note"], ""]
-        # 面を太字の頭にし、記述を頁ごとの小箇条に分ける（2026-12-11・pjdhiro）
+        # 面を太字の頭にし、記述を一つずつ、番号と見出しを付けた小箇条にする。
+        # 言葉の表の根拠の列が、番号と見出しでこの記述だけを小窓で開く（#sf-<記述の id>）（2026-12-11・pjdhiro）
         for key, ja, _ in ASPECTS:
-            g = sorted([i for i in items if i["stage"] == st["id"] and i["aspect"] == key],
-                       key=lambda i: int(re.split(r"[–・,]", i["page"])[0]))
+            g = [i for i in _stage_items(data, st["id"]) if i["aspect"] == key]
             n += len(g)
             if g:
                 out.append(f"- **{ja}**")
-                out += [f"    - {x}" for x in _compose_parts([i['id'] for i in g], data, 'ja')]
+                for i in g:
+                    no = nums[i["id"]]
+                    out.append(f'    - <span class="sf-item" id="sf-{i["id"]}" data-peek-title="{st["ja"]}　{no} {i["label"]}">'
+                               f'<span class="sf-no">{no}</span><b>{i["label"]}</b>　{_compose([i["id"]], data, "ja")}</span>')
             elif key == "fear" and st.get("note"):
                 out += [f"- **{ja}**", f"    - {st['note']}"]
         out += ["", "</details>", ""]
