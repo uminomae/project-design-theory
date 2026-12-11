@@ -648,22 +648,12 @@
       "type": "concept",
       "src": "pd/knowledge/research/trust/READER-trust.md",
       "html": "pd/reader/trust.html",
-      "words": [],
+      "words": ["trust"],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
-        "answer": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"},
-        "summary": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"},
-        "misreadings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"},
-        "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"},
         "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"},
-        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"},
-        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"},
-        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"},
-        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"},
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"},
-        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"},
-        "sources": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-11）"}
+        "five-stages": {"value": "no", "note": "章はあるが、当てはめは保留（2026-12-11）"}
       }
     }
   ]

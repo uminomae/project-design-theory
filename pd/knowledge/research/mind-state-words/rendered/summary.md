@@ -161,11 +161,11 @@
 
 </details>
 
-<details class="msw-word" data-yomi="しんらい" data-updated="2026-12-11" data-page="12" data-page-title="Love駆動開発と呼びたいもの β" data-rows="9" data-basis="21"><summary><span class="msw-head">「信頼」の受け取られ方<span class="msw-meta">Love駆動開発と呼びたいもの β・9 段階・最終更新 2026-12-11</span></span></summary>
+<details class="msw-word" data-yomi="しんらい" data-updated="2026-12-11" data-page="12" data-page-title="信頼とは" data-rows="9" data-basis="21"><summary><span class="msw-head">「信頼」の受け取られ方<span class="msw-meta">信頼とは・9 段階・最終更新 2026-12-11</span></span></summary>
 
 <div id="msw-word-trust" data-peek-title="「信頼」の受け取られ方">
 
-<p class="msw-where"><span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="trust.html">信頼とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
 
 <div class="tablefit ks-stack">
 
@@ -486,7 +486,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="らぶ" data-updated="2026-12-11" data-page="12" data-page-title="Love駆動開発と呼びたいもの β" data-rows="9" data-basis="26"><summary><span class="msw-head">「Love」の受け取られ方<span class="msw-meta">Love駆動開発と呼びたいもの β・9 段階・最終更新 2026-12-11</span></span></summary>
+<details class="msw-word" data-yomi="らぶ" data-updated="2026-12-11" data-page="13" data-page-title="Love駆動開発と呼びたいもの β" data-rows="9" data-basis="26"><summary><span class="msw-head">「Love」の受け取られ方<span class="msw-meta">Love駆動開発と呼びたいもの β・9 段階・最終更新 2026-12-11</span></span></summary>
 
 <div id="msw-word-love" data-peek-title="「Love」の受け取られ方">
 
