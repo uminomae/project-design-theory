@@ -90,9 +90,15 @@
 
 ルソーらの 1998 年の論文は、経済学者は信頼を、計算に基づくものか、制度に基づくものとして見ることが多い、とまとめています。
 
-### 知への信頼では、伝えられた知識を受け取る構えとされた
+### 知識の研究では、信頼しない者は知ることができないとされた
 
-人が知識を人に頼って持つことは、哲学・心理療法・認知の研究で論じられてきました。受け取る人が伝える人を信じ、伝える人がその信頼に値する、という関係です。このサイトでは、概念ページ「[知への信頼とは](knowledge-trust.html)」で、この面を見ています。
+哲学者のジョン・ハードウィグは 1985 年の論文で、人が信じていることの多くは、自分では証拠を持たないまま信じている、と書きました。人の知性は小さく、人生は短すぎるからです。そのうえで、素人が専門家に頼ることは、合理的な信じ方の欠けではなく、その一つの形だと論じました。
+
+1991 年の続きの論文で、ハードウィグは、多くの分野で、信頼しない者は知ることができない、と書いています。受け取る人の信念の確かさは、伝える人の正直さや腕前の確かさに頼ります。だから、受け取る人は信頼し、伝える人は信頼に値しなければならない、とハードウィグは書きました。信頼に代わるものは、多くの場合、無知だ、とも書いています。
+
+心理療法の研究者のフォナギーとアリソンは 2014 年の論文で、人から伝えられた知識を、信頼でき、ほかにも当てはまり、自分に関わるものとして受け取ろうとする構えを、認識の信頼と呼んでいます。この構えは、自分の気持ちを分かってもらう経験で開く、と二人は書いています。
+
+知識が人から人へ伝わるときの信頼は、概念ページ「[知への信頼とは](knowledge-trust.html)」で詳しく見ています。
 
 ### 脳と体の研究では、信頼に効く物質が探された
 
@@ -115,6 +121,8 @@
 出典：組織論＝[Rousseau, D. M., Sitkin, S. B., Burt, R. S., & Camerer, C. (1998)](https://doi.org/10.5465/amr.1998.926617)「Not so different after all」*Academy of Management Review* 23(3), pp.393–404（テラモ大学の授業の頁に置かれた[誌面の写しの Wayback の記録](https://web.archive.org/web/20261008145911/https://elearning.unite.it/pluginfile.php/356439/mod_resource/content/0/7.%20Camerer%20-%20Trust.pdf)で本文照合済。pp.393・395）／[McAllister, D. J. (1995)](https://doi.org/10.2307/256727)「Affect- and cognition-based trust as foundations for interpersonal cooperation in organizations」*Academy of Management Journal* 38(1), pp.24–59（シンガポール国立大学の頁の[誌面の写しの Wayback の記録](https://web.archive.org/web/20260524033121/https://web2-bschool.nus.edu.sg/wp-content/uploads/media_rp/publications/55f7k1423033645.pdf)で本文照合済。pp.25–26）
 
 出典：経済学＝[Glaeser, E. L., Laibson, D. I., Scheinkman, J. A., & Soutter, C. L. (2000)](https://doi.org/10.1162/003355300554926)「Measuring trust」*Quarterly Journal of Economics* 115(3), pp.811–846（ハーバード大学の機関リポジトリの [Wayback の記録](https://web.archive.org/web/20201112033454/https://dash.harvard.edu/bitstream/handle/1/4481497/Laibson_MeasuringTrust.pdf)で本文照合済。pp.811–813）
+
+出典：知識の研究＝[Hardwig, J. (1985)](https://doi.org/10.2307/2026523)「Epistemic Dependence」*The Journal of Philosophy* 82(7), pp.335–349（著者が勤めたテネシー大学の個人のサイトに置かれていた誌面の [Wayback の記録](https://web.archive.org/web/20150616073629/http://web.utk.edu/~jhardwig/EpDep.pdf)で本文照合済。pp.335–336）／[Hardwig, J. (1991)](https://doi.org/10.2307/2027007)「The Role of Trust in Knowledge」*The Journal of Philosophy* 88(12), pp.693–708（同じサイトの誌面の [Wayback の記録](https://web.archive.org/web/20150616073635/http://web.utk.edu/~jhardwig/RoleTrust.pdf)で本文照合済。pp.693・700・707）／[Fonagy, P., & Allison, E. (2014)](https://doi.org/10.1037/a0036505)「The role of mentalizing and epistemic trust in the therapeutic relationship」*Psychotherapy* 51(3), pp.372–380（ユニバーシティ・カレッジ・ロンドンの機関リポジトリの[著者稿](https://discovery.ucl.ac.uk/1428567/1/Fonagy_and_Allison_Mentalizing_in_the_therapeutic_relationship_FINAL_180214_template_Applied.pdf)で本文照合済。著者稿の pp.2・4）
 
 出典：脳と体＝[Kosfeld, M., Heinrichs, M., Zak, P. J., Fischbacher, U., & Fehr, E. (2005)](https://doi.org/10.1038/nature03701)「Oxytocin increases trust in humans」*Nature* 435, pp.673–676（チューリッヒ大学の機関リポジトリの[著者稿の Wayback の記録](https://web.archive.org/web/20240328183621/https://www.zora.uzh.ch/id/eprint/2250/9/2005_KosfeldM_Nature_Oxytocin-incr.pdf)で本文照合済）／[Walum, H., Waldman, I. D., & Young, L. J. (2016)](https://doi.org/10.1016/j.biopsych.2015.06.016)「Statistical and methodological considerations for the interpretation of intranasal oxytocin studies」*Biological Psychiatry* 79(3), pp.251–257（[PMC の著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC4690817/)で本文照合済）
 
