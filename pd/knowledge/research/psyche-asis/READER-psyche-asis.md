@@ -218,24 +218,42 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 
 <strong>pjdhiro の見方：</strong>有効と思うものは、いくつかあります。たとえば、発達の段階を見る成人の発達理論、性格を見るパーソナリティ障害の分け方です。一つだけと言われたら、統合的なリソのエニアグラムを選びます。<!--出どころ:発言 2026-12-11-->
 
-<div class="tablefit cols-2">
-
-| 見方 | 何を見るか |
-|---|---|
-| エニアグラム（軸） | 性格と発達。九つの型と、型の中の九つの健全さのレベル |
-| 成人の発達理論（補助） | 発達の段階 |
-| パーソナリティ障害の分け方（補助） | 性格 |
-
-</div>
-
 pjdhiro が使う本と、使い分けです。
 
 - 使うのは、リソとハドソンの『新版 エニアグラム【基礎編】』（高岡よし子・ティム・マクリーン訳、KADOKAWA。<a href="https://www.amazon.co.jp/dp/4041073170">書誌</a>）の一冊
 - エニアグラムは、解説書によって使い勝手が違う
 - 日本語で読める本の中では、この本の、性格・気質（九つの型）と段階・状態（九つのレベル）を掛けた表が、最も使い勝手がよかった。プロジェクトの現場に一冊だけ持ち込めるなら、この本を選ぶ<!--出どころ:発言 2026-12-11-->
-- 心を理解し分析する見方としては、クック＝グロイターの成人発達理論や、型で分けるパーソナリティ障害の 10 分類のほうが、身近に感じられて分かりやすい（どちらも下の補助の畳み）<!--出どころ:発言 2026-12-11-->
 
-<details><summary>補助に — 成人の発達理論で、発達の段階を見る</summary>
+
+
+
+
+
+### <span class="toc-sec"></span>九つの型 × 九つのレベル ＝ 81 の状況
+
+pjdhiro は、出来事を、リソのエニアグラムの 81 の状況と照らし合わせます。近い状況は、一つに限りません。<!--出どころ:発言 2026-12-11-->
+
+<div class="tablefit cols-2">
+
+| 並び | 何の違いか |
+|---|---|
+| 九つの型 | 心が無意識に守ろうとする弱いところ（守りたい穴）が、どれか |
+| 九つのレベル | 守りへの囚われの強さ。下がるほど防衛的・反応的・自動的になり、上がるほどゆるむ |
+
+</div>
+
+<!--FIGURE:enneagram-9x9-->
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="enneagram.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/enneagram.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">エニアグラムとは</span><span class="reader-linkcard__sub">九つの型の根の恐れと根の願い、九つのレベルの名前、研究と出どころ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/enneagram.html</span></span>
+</a>
+</div>
+
+### <span class="toc-sec"></span>簡易版として — 発達の段階を見る
+
+リソのエニアグラムは、本を手にしないと試せません。そこで、このページでは、クック＝グロイターの成人の発達段階を紹介します。<!--出どころ:発言 2026-12-11-->
 
 pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分ける見方も役に立つと見ています。<!--出どころ:発言 2026-12-10-->
 
@@ -247,6 +265,39 @@ pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">段階ごとの、不安と防衛</span><span class="reader-linkcard__sub">発達の段階ごとに、何が脅威に見え、どう守るかを一枚の表で。小窓で開き、詳しい章へのリンクも付いています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html</span></span>
 </a>
 </div>
+
+### <span class="toc-sec"></span>照らし合わせは、手がかりまでにとどめる
+
+<strong>pjdhiro の見方：</strong>分析の精度は詰めません。医師ではないので、目的が違います。<!--出どころ:発言 2026-12-11-->
+
+- 分析を細かくしても、問題解決には寄与するとは限りません。分析・解釈よりも、受容・包摂・共感のほうが、効くことが多いようです。プロジェクトでは、医師のように診断することが目的となる場合よりも、長期的な相手の変容や、短期的な対処が目的となることが多いためです<!--出どころ:発言 2026-12-11-->
+- 段階も性格も、ゼロかイチかでくっきり分かれるものではなく、スペクトラムで、強弱もあります。照らし合わせて分かるのは、手がかり程度です。その可能性の範囲をカバーするように対処します<!--出どころ:発言 2026-12-10-->
+
+<details><summary>さらに — 忍術・臨床・ほかの見方</summary>
+
+ここから先は、補いです。忍術の書との重なり、臨床の研究、パーソナリティ障害の分け方、三つを重ねて使うときのイメージ、出典を、畳みに分けて置いています。
+
+<details><summary>忍術では</summary>
+
+<strong>pjdhiro の見方：</strong>81 の表で、心の隙と呼べそうな欲と恐れを見抜きます。それに対する防衛も含めて、対処や問題解決に役立てます。忍術の身虫の術のように隙を見ますが、使い方はホワイトハッカーのように、守るためです。<!--出どころ:発言 2026-12-11-->
+
+身虫の術は、『萬川集海』の陽忍の巻（前の章の「忍術では」）にある術です。
+
+- 身虫の術は、敵に仕えている人を、味方の忍びにする術。腹の中の虫が、その身を食うのにたとえた名
+- その前に、誰ならそうできるかを見定める八か条を置く。主君を恨む人、欲の深い人などが並ぶ
+- 八か条はおおよそのもので、その人の心の底を考えて、謹んで定めよ、と結ぶ
+
+（<a href="https://www.digital.archives.go.jp/item/4351711">陽忍の巻の写本の画像</a>）
+
+</details>
+
+<details><summary>臨床では — エニアグラムとパーソナリティ障害</summary>
+
+エニアグラムに近い九つの型の模型と、パーソナリティ障害の関わりを、数で調べた研究があります。外来の 117 人では、九つの気質の型のどれもが、少なくとも一つの障害と有意に相関しました（ユルマズたち 2016 年。型の模型は、著者たちがエニアグラムから組み直したもの）。健康な 203 人では、型と、障害ごとに特有とされる信念との関わりが、組み合わせによって違う向きに出ました。たとえば型 3・8・5 は、境界性と依存性の信念とは逆の向きに、シゾイドの信念とは同じ向きに関わりました（アクチャたち 2024 年）。
+
+対応を確かめる研究は、まだ少ないです。型の測り方についても、104 の独立した標本を見たレビューは、信頼性と妥当性の証拠をまだらと評価しています（フックたち 2021 年）。このページでは、エニアグラムを、診断のためでなく、心の概念を人と分け合う枠として使っています。
+
+出典：[Yilmaz, Gencer, Unal, Palanci, Kandemir, Selcuk & Aydemir (2016)](https://doi.org/10.5350/DAJPN2016290102) *Düşünen Adam The Journal of Psychiatry and Neurological Sciences* 29(1):15–28（[雑誌の公開の PDF](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf) で確認。Table 1 p.18・結論 p.25・エニアグラムから組み直したことは文献 11 p.26）／[Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455/pbs.20240923031422) *Psychiatry and Behavioral Sciences* 14(4):132–139（出版社の公開の PDF で確認。要旨 p.132 と、正準相関の第一関数 pp.135–136）／[Hook, Hall, Davis, Van Tongeren & Conner (2021)](https://doi.org/10.1002/jclp.23097) *Journal of Clinical Psychology* 77(4):865–883（104 の標本と、証拠がまだらという評価は [PubMed の要旨](https://pubmed.ncbi.nlm.nih.gov/33332604/)で確認。エニアグラムの読み物で、出版社の版の PDF の写しも見ている。要旨 p.1）
 
 </details>
 
@@ -260,7 +311,7 @@ pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分
 
 </details>
 
-<details><summary>補助に — パーソナリティ障害の分け方で、性格を見る</summary>
+<details><summary>ほかの見方 — パーソナリティ障害の分け方で、性格を見る</summary>
 
 精神医学のパーソナリティ障害の分け方も、補助に使います。<!--出どころ:発言 2026-12-10-->分け方には、型で分ける見方と、重さで分ける見方があります。
 
@@ -305,64 +356,13 @@ ICD-11 のパーソナリティ障害の分類を紹介した論文は、次の�
 
 </details>
 
-### <span class="toc-sec"></span>九つの型 × 九つのレベル ＝ 81 の状況
-
-pjdhiro は、出来事を、リソのエニアグラムの 81 の状況と照らし合わせます。近い状況は、一つに限りません。<!--出どころ:発言 2026-12-11-->
-
-<div class="tablefit cols-2">
-
-| 並び | 何の違いか |
-|---|---|
-| 九つの型 | 心が無意識に守ろうとする弱いところ（守りたい穴）が、どれか |
-| 九つのレベル | 守りへの囚われの強さ。下がるほど防衛的・反応的・自動的になり、上がるほどゆるむ |
-
-</div>
-
-### <span class="toc-sec"></span>照らし合わせは、手がかりまでにとどめる
-
-<strong>pjdhiro の見方：</strong>分析の精度は詰めません。医師ではないので、目的が違います。<!--出どころ:発言 2026-12-11-->
-
-- 分析を細かくしても、問題解決には寄与するとは限りません。分析・解釈よりも、受容・包摂・共感のほうが、効くことが多いようです。プロジェクトでは、医師のように診断することが目的となる場合よりも、長期的な相手の変容や、短期的な対処が目的となることが多いためです<!--出どころ:発言 2026-12-11-->
-- 段階も性格も、ゼロかイチかでくっきり分かれるものではなく、スペクトラムで、強弱もあります。照らし合わせて分かるのは、手がかり程度です。その可能性の範囲をカバーするように対処します<!--出どころ:発言 2026-12-10-->
-
-<!--FIGURE:enneagram-9x9-->
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="enneagram.html">
-<img class="reader-linkcard__thumb" src="../assets/ogp/enneagram.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">エニアグラムとは</span><span class="reader-linkcard__sub">九つの型の根の恐れと根の願い、九つのレベルの名前、研究と出どころ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/enneagram.html</span></span>
-</a>
-</div>
-
-<details><summary>忍術では</summary>
-
-<strong>pjdhiro の見方：</strong>81 の表で、心の隙と呼べそうな欲と恐れを見抜きます。それに対する防衛も含めて、対処や問題解決に役立てます。忍術の身虫の術のように隙を見ますが、使い方はホワイトハッカーのように、守るためです。<!--出どころ:発言 2026-12-11-->
-
-身虫の術は、『萬川集海』の陽忍の巻（前の章の「忍術では」）にある術です。
-
-- 身虫の術は、敵に仕えている人を、味方の忍びにする術。腹の中の虫が、その身を食うのにたとえた名
-- その前に、誰ならそうできるかを見定める八か条を置く。主君を恨む人、欲の深い人などが並ぶ
-- 八か条はおおよそのもので、その人の心の底を考えて、謹んで定めよ、と結ぶ
-
-（<a href="https://www.digital.archives.go.jp/item/4351711">陽忍の巻の写本の画像</a>）
-
-</details>
-
-<details><summary>臨床では — エニアグラムとパーソナリティ障害</summary>
-
-エニアグラムに近い九つの型の模型と、パーソナリティ障害の関わりを、数で調べた研究があります。外来の 117 人では、九つの気質の型のどれもが、少なくとも一つの障害と有意に相関しました（ユルマズたち 2016 年。型の模型は、著者たちがエニアグラムから組み直したもの）。健康な 203 人では、型と、障害ごとに特有とされる信念との関わりが、組み合わせによって違う向きに出ました。たとえば型 3・8・5 は、境界性と依存性の信念とは逆の向きに、シゾイドの信念とは同じ向きに関わりました（アクチャたち 2024 年）。
-
-対応を確かめる研究は、まだ少ないです。型の測り方についても、104 の独立した標本を見たレビューは、信頼性と妥当性の証拠をまだらと評価しています（フックたち 2021 年）。このページでは、エニアグラムを、診断のためでなく、心の概念を人と分け合う枠として使っています。
-
-出典：[Yilmaz, Gencer, Unal, Palanci, Kandemir, Selcuk & Aydemir (2016)](https://doi.org/10.5350/DAJPN2016290102) *Düşünen Adam The Journal of Psychiatry and Neurological Sciences* 29(1):15–28（[雑誌の公開の PDF](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf) で確認。Table 1 p.18・結論 p.25・エニアグラムから組み直したことは文献 11 p.26）／[Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455/pbs.20240923031422) *Psychiatry and Behavioral Sciences* 14(4):132–139（出版社の公開の PDF で確認。要旨 p.132 と、正準相関の第一関数 pp.135–136）／[Hook, Hall, Davis, Van Tongeren & Conner (2021)](https://doi.org/10.1002/jclp.23097) *Journal of Clinical Psychology* 77(4):865–883（104 の標本と、証拠がまだらという評価は [PubMed の要旨](https://pubmed.ncbi.nlm.nih.gov/33332604/)で確認。エニアグラムの読み物で、出版社の版の PDF の写しも見ている。要旨 p.1）
-
-</details>
-
 <details><summary>出典</summary>
 
 原典は、ほかの読み物で本文を確かめたものを引いています。型を守りの型とする説明＝アレクサンダーとシュニプケの解説・Hook et al. (2021)／下がると防衛的になり、上がると囚われがゆるむ＝The Enneagram Institute「How the Enneagram System Works」の「The Levels of Development」の節（この二つは、上のカードの「エニアグラムとは」に訳と出典）／レベルは日ごと刻々と上下する＝Riso & Hudson (1996) 第 13 章 pp.419–420（「恐れの種類とは」に出典）
 
 日本語で読むなら：ドン・リチャード・リソ、ラス・ハドソン『[新版 エニアグラム【基礎編】 自分を知る9つのタイプ](https://www.amazon.co.jp/dp/4041073170)』（KADOKAWA）。このページが引く英語の原典は、上のとおりです。
+
+</details>
 
 </details>
 
