@@ -139,7 +139,7 @@ pjdhiro は、メタ認知を、次のように見ています。<!--出どこ�
 
 <div class="reader-lead pa-listen"><span class="reader-lead__label">あわせて聴きたい</span>
 <p>心の中をのぞく魔法</p>
-<p>「Alright!ハートキャッチプリキュア!」池田彩（『ハートキャッチプリキュア！』）　<a href="https://www.uta-net.com/song/92129/">歌詞（歌ネット）</a></p>
+<p>「Alright!ハートキャッチプリキュア!」池田彩（『ハートキャッチプリキュア！』）　<a href="https://open.spotify.com/track/2rH4mBejCYWx3cIVgFLWO8">Spotify で聴く</a></p>
 </div>
 
 ## pjdhiro は、相手に溶け込む — 自他の境を薄くする
@@ -197,7 +197,7 @@ pjdhiro は、メタ認知を、次のように見ています。<!--出どこ�
 
 <div class="reader-lead pa-listen"><span class="reader-lead__label">あわせて聴きたい</span>
 <p>心にふれる魔法</p>
-<p>「Touch!!」北川理恵（『ヒーリングっど♡プリキュア』）　<a href="https://www.uta-net.com/song/284276/">歌詞（歌ネット）</a></p>
+<p>「Touch!!」北川理恵（『ヒーリングっど♡プリキュア』）　<a href="https://open.spotify.com/track/5hdV3SdDnisJEd7rEhUZyD">Spotify で聴く</a></p>
 </div>
 
 ## pjdhiro は、出来事を、性格と発達に照らし合わせる — エニアグラムを軸に
@@ -354,6 +354,11 @@ ICD-11 のパーソナリティ障害の分類を紹介した論文は、次の�
 
 照らし合わせると、出来事を、どの恐れが、どのくらいの囚われの強さで出ているか、として読めます。次の章は、その読みを内と外の要因に分けます。
 
+<div class="reader-lead pa-listen"><span class="reader-lead__label">あわせて聴きたい</span>
+<p>抱えたまま見つめる魔法</p>
+<p>「We can!! HUGっと!プリキュア」宮本佳那子（『HUGっと！プリキュア』）　<a href="https://open.spotify.com/track/7FtQ4yjPW12zDW76W2uCRR">Spotify で聴く</a></p>
+</div>
+
 ## pjdhiro は、現象を内部要因と外部要因に分ける — 穴・圧・耐性
 
 <!--OPEN-->
@@ -445,7 +450,7 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 <div class="reader-lead pa-listen"><span class="reader-lead__label">あわせて聴きたい</span>
 <p>手がかりを見つける魔法</p>
-<p>「ハートにヒント！」石井あみ（『名探偵プリキュア！』）　<a href="https://www.uta-net.com/song/390847/">歌詞（歌ネット）</a></p>
+<p>「ハートにヒント！」石井あみ（『名探偵プリキュア！』）　<a href="https://open.spotify.com/track/7AY6vQnIFQ2S9GwcNLbwjP">Spotify で聴く</a></p>
 </div>
 
 ## pjdhiro は、三つの軸でモデル化する — 力動
@@ -550,7 +555,7 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 
 <div class="reader-lead pa-listen"><span class="reader-lead__label">あわせて聴きたい</span>
 <p>弱さのまま踏み出す魔法</p>
-<p>「Miracle Go!プリンセスプリキュア」礒部花凜（『Go!プリンセスプリキュア』）　<a href="https://www.uta-net.com/song/181454/">歌詞（歌ネット）</a></p>
+<p>「Miracle Go!プリンセスプリキュア」礒部花凜（『Go!プリンセスプリキュア』）　<a href="https://open.spotify.com/track/2cuLBUDscIMHV6yn6f745T">Spotify で聴く</a></p>
 </div>
 
 ## 関連リンク：対処に役立つページ
