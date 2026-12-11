@@ -36,8 +36,9 @@ pjdhiro のやり方は、五つの見方を重ねるものです。
 
 <div class="tablefit cols-2">
 
-| 初期化する | 止観で、見る側の心を 0 にする。そこからの差分（1 が立ったところ）を見る |
+| 見方 | 着眼点 |
 |---|---|
+| 初期化する | 止観で、見る側の心を 0 にする。そこからの差分（1 が立ったところ）を見る |
 | 溶け込む | 相手を見るときだけ。自分と相手の境を薄くして、相手に溶け込む。ラポールの形成のようなもの。いったん溶け込み、あとで戻って分けて見る |
 | 照らし合わせる | 発言や行動などの出来事を、性格と発達の見方に照らし合わせる。軸は、エニアグラムの九つの型（根の恐れと囚われ）と、型の中の九つの健全さのレベルを掛けた、81 の状況。補助に、成人の発達理論とパーソナリティ障害の分け方を使う。近い状況は一つに限らない。心の隙と呼べそうな欲と恐れを、防衛も含めて見抜く |
 | 要因に分ける | 分析の芯。現象を、恐れの種類（守りたい穴）や耐性などの内部要因と、環境などの外部要因に分け、いまの状況を推測する。推測したものは推測と明記する |
@@ -277,7 +278,7 @@ pjdhiro は、出来事を、リソのエニアグラムの 81 の状況と照�
 
 対応を確かめる研究は、まだ少ないです。型の測り方についても、104 の独立した標本を見たレビューは、信頼性と妥当性の証拠をまだらと評価しています（フックたち 2021 年）。このページでは、エニアグラムを、診断のためでなく、心の概念を人と分け合う枠として使っています。
 
-出典：[Yilmaz, Gencer, Unal, Palanci, Kandemir, Selcuk & Aydemir (2016)](https://doi.org/10.5350/DAJPN2016290102) *Düşünen Adam The Journal of Psychiatry and Neurological Sciences* 29(1):15–28（[雑誌の公開の PDF](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf) で確認。Table 1 p.18・結論 p.25・エニアグラムから組み直したことは文献 11 p.26）／[Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455/pbs.20240923031422) *Psychiatry and Behavioral Sciences* 14(4):132–139（出版社の公開の PDF で確認。要旨 p.132 と、正準相関の第一関数 pp.135–136）／[Hook, Hall, Davis, Van Tongeren & Conner (2021)](https://doi.org/10.1002/jclp.23097) *Journal of Clinical Psychology* 77(4):865–883（エニアグラムの読み物で、出版社の版の PDF の写しで確認。要旨 p.1）
+出典：[Yilmaz, Gencer, Unal, Palanci, Kandemir, Selcuk & Aydemir (2016)](https://doi.org/10.5350/DAJPN2016290102) *Düşünen Adam The Journal of Psychiatry and Neurological Sciences* 29(1):15–28（[雑誌の公開の PDF](https://dusunenadamdergisi.org/storage/upload/pdfs/1585659367-en.pdf) で確認。Table 1 p.18・結論 p.25・エニアグラムから組み直したことは文献 11 p.26）／[Akça, Ilgın, Şahin Çam & Yanartaş (2024)](https://doi.org/10.5455/pbs.20240923031422) *Psychiatry and Behavioral Sciences* 14(4):132–139（出版社の公開の PDF で確認。要旨 p.132 と、正準相関の第一関数 pp.135–136）／[Hook, Hall, Davis, Van Tongeren & Conner (2021)](https://doi.org/10.1002/jclp.23097) *Journal of Clinical Psychology* 77(4):865–883（104 の標本と、証拠がまだらという評価は [PubMed の要旨](https://pubmed.ncbi.nlm.nih.gov/33332604/)で確認。エニアグラムの読み物で、出版社の版の PDF の写しも見ている。要旨 p.1）
 
 </details>
 
@@ -383,7 +384,7 @@ ICD-11 のパーソナリティ障害の分類を紹介した論文は、次の�
 
 <details><summary>臨床では — ストレス脆弱性モデル</summary>
 
-ストレス脆弱性モデルは、統合失調症の見方として出されたものです（ズービンとスプリング、1977 年）。人には、それぞれ崩れやすさ（脆弱性）があります。生まれつきの分と、育ちや出来事で身についた分があります。出来事のストレスがその人の閾（しきい）を超えると、不調の時期が来ます。ストレスが閾の下に戻ると、その時期は終わります。心理教育では、バケツにたとえられます。不調の理由を、人の欠けの側だけに置いてしまう、という批判もあります。
+ストレス脆弱性モデルは、統合失調症の見方として出されたものです（ズービンとスプリング、1977 年）。統合失調症の不調の時期がいつ来るかを、その人の崩れやすさ（脆弱性）と、そのときにかかる負荷の組み合わせで説明します。脆弱性には、生まれつきの分と、育ちや出来事で身についた分があります。出来事のストレスがその人の閾（しきい）を超えると、不調の時期が来やすくなります。ストレスが閾の下に戻ると、その時期は終わります。心理教育では、バケツにたとえられます。不調の理由を、人の欠けの側だけに置いてしまう、という批判もあります。
 
 このページでは、内部要因と外部要因を掛け合わせる所を重ねて見ています。同じものではありません。
 
@@ -452,7 +453,7 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 このページでは、耐性に重なる事柄（自他の境・体力や体調・回復の機会など）を、これらと重ねて見ています。同じものではありません。
 
-出典：[Zvolensky, Vujanovic, Bernstein & Leyro (2010)](https://doi.org/10.1177/0963721410388642) *Current Directions in Psychological Science* 19(6):406–410（[PMC7978414](https://pmc.ncbi.nlm.nih.gov/articles/PMC7978414/) の著者稿で本文を確認。節「Theoretical Framework」と「Developmental origins and processes」）／[Masten (2001)](https://doi.org/10.1037/0003-066X.56.3.227) *American Psychologist* 56(3):227–238（第三者が上げた誌面の写しで本文を確認。p.234）／[Mikulincer & Shaver (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3266769/) *World Psychiatry* 11(1):11–15（PMC の本文で確認。節「The healing effects of attachment security」）／[Geurts & Sonnentag (2006)](https://www.sjweh.fi/article/1053) *Scandinavian Journal of Work, Environment & Health* 32(6):482–492（誌の公開版で本文を確認。要旨と p.483）
+出典：[Zvolensky, Vujanovic, Bernstein & Leyro (2010)](https://doi.org/10.1177/0963721410388642) *Current Directions in Psychological Science* 19(6):406–410（[PMC7978414](https://pmc.ncbi.nlm.nih.gov/articles/PMC7978414/) の著者稿で本文を確認。節「Theoretical Framework」と「Developmental origins and processes」）／[Masten (2001)](https://doi.org/10.1037/0003-066X.56.3.227) *American Psychologist* 56(3):227–238（回復が人に普通にある適応の働きから生まれることは [PubMed の要旨](https://pubmed.ncbi.nlm.nih.gov/11315249/)で確認。支えの例は、第三者が上げた誌面の写しの p.234 で確認）／[Mikulincer & Shaver (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3266769/) *World Psychiatry* 11(1):11–15（PMC の本文で確認。節「The healing effects of attachment security」）／[Geurts & Sonnentag (2006)](https://www.sjweh.fi/article/1053) *Scandinavian Journal of Work, Environment & Health* 32(6):482–492（誌の公開版で本文を確認。要旨と p.483）
 
 </details>
 
@@ -506,7 +507,7 @@ pjdhiro は、三つの軸を、次のひと続きの流れとして読んでい
 - **新田信也**（精神科医）：フロイトの不安−防衛論を踏まえ、精神分析統合理論を立てた。守りがはがれたところに不安が湧く
 - **防衛の水準**：守りを、未熟なものから成熟したものへ並べて見る（ペリー、ヴァイラント）
 
-このページの三つの軸は、このせめぎ合いの上で見ています。新田の三つの軸と、ペリーやヴァイラントの水準が、同じものとは書かれていません。
+このページの三つの軸は、このせめぎ合いの上で見ています。新田の理論をもとに試作で組んだ三つの軸と、ペリーやヴァイラントの水準が、同じものとは書かれていません。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="anxiety.html#不安が先か守りが先か">
