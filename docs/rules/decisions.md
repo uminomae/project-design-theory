@@ -519,6 +519,7 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-caution） | 意識せずに自然体でやっていた（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-caution） | 我が子が赤ちゃんの時（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-aim） | 心の分析のようで、認知や知識（pjdhiro の言葉を元にした一文めと、Claude の案から pjdhiro が選んだ二文め） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-zero・土台は、メタ認知） | メタ認知は、自分の心の動きを（pjdhiro の三つの箇条を、文脈が分かる段落に推敲した Claude の案を、本人が選んだ） | 発言 2026-12-10 | 2026-12-11 |
 | `pd/knowledge/research/emotional-processing/READER-emotional-processing.md`（#ep-layers） | 身体の微細な信号の処理（カード） | 発言 2026-06-26 | 2026-12-11 |
 | `pd/knowledge/research/emotional-processing/READER-emotional-processing.md`（#ep-layers） | 心の働きを、縦に積み上がった層としても見ています | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/emotional-processing/READER-emotional-processing.md`（#ep-layers） | 言葉の層を整えるだけでは、その乱れは収まらない | 発言 2026-12-11 | 2026-12-11 |
