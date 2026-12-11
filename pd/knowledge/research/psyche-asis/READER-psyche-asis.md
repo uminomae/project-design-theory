@@ -4,7 +4,7 @@
 
 <div class="reader-lead glow-card" id="pa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>目の前の人や自分の心が、いまどんな状態にあるのか。それを見るときの pjdhiro のやり方を、一つの事例として書いたページです。</p>
-<p>近いことを扱っている忍術の書と精神医学・臨床心理学の研究を、いくつかの章に、畳み「忍術では」「臨床では」として置きました。pjdhiro の素朴体験論です。</p>
+<p>このページは、pjdhiro の素朴体験論です。近いことを扱っている忍術の書や、精神医学・臨床心理学の研究は、関わる章ごとに「忍術では」「臨床では」の畳みに入れてあります。</p>
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">注意</span>
