@@ -34,7 +34,21 @@
 <!--CP:sayings-->
 <!--OPEN-->
 
-<a id="tr-sayings"></a>信頼は、多くの分野で、それぞれの問いに合わせて定義されてきました。共通しているのは、相手の振る舞いを確かめきれないまま、相手に何かを預けている、という見方です。分野ごとに、見ている面が違います。
+<a id="tr-sayings"></a>信頼は、古くから論じられ、近代以降は多くの分野で、それぞれの問いに合わせて定義されてきました。共通しているのは、相手の振る舞いを確かめきれないまま、相手に何かを預けている、という見方です。分野ごとに、見ている面が違います。
+
+### 古くは、言葉を守ることと、政治を任せることとして論じられた
+
+信頼は、哲学の古い主題です。古い書き手たちは、信頼を、約束や言葉を守ることと、人に政治を任せることの二つの面から論じました。
+
+『論語』では、弟子の子貢が政治について問い、孔子は、食を足らせ、兵を足らせ、民がこれを信じること、と答えます。どうしても一つ捨てるならと問われて兵を捨て、さらに一つと問われて食を捨て、「自古皆有死，民無信不立」（昔から誰にでも死はあるが、民に信が無ければ立ち行かない）と言います（顔淵篇）。『論語』の「信」は、言ったことにたがわない徳を指す語で、今の「信頼」と同じ語ではありません。
+
+アリストテレスは『ニコマコス倫理学』で、互いに相手から愛すべき者と見え、信頼されるまでは、友になることはできない、と書きました（第 8 巻第 3 章）。キケロは『義務について』で、正義の土台は信義（fides）、すなわち言ったことと取り決めたことを守り、偽らないことだと書きました（第 1 巻 23 節）。
+
+近代に入ると、信頼は、国家と社会の成り立ちの問いになりました。ホッブズは『リヴァイアサン』（1651 年）で、どちらもすぐには果たさず、互いに信頼して後で果たす信約は、自然状態では、もっともな疑いがあれば無効になる、と書きました。先に果たす者には、相手が後で果たすという保証が無いからです。双方の上に、果たすことを強いる共通の力があれば、無効にはなりません（第 14 章）。
+
+ロックは『統治二論』の後篇（1689 年）で、立法の権力を、ある目的のために託された権力（fiduciary power）と呼びました。立法者が託された信頼に反して動くなら、信頼は失われ、権力はそれを与えた人々の手に戻る、とロックは書いています（第 149 節）。
+
+ヒュームは『人間本性論』（1739–40 年）で、二人の農夫のたとえを挙げました。あなたの麦は今日実り、私の麦は明日実る。互いに手を貸せば二人とも得をするが、好意も無く、相手の恩返しも当てにできないので、どちらも一人で働き、二人とも収穫を失う。ヒュームは、この欠けを、互いの信頼と保証の欠けと書いています。約束という言葉の形は、それを補うために生まれた、とヒュームは見ます。約束する人は、果たさなければ二度と信頼されない、という罰に自分を服させます（第 3 巻第 2 部第 5 節）。
 
 ### 哲学では、ただ頼ることに何が足されると信頼になるかが問われた
 
@@ -112,6 +126,8 @@
 
 <details><summary>出典</summary>
 
+出典：古い書き手＝『論語』顔淵篇（Chinese Text Project の[原文](https://ctext.org/analects/yan-yuan/zh)で本文照合済。12.7）／Aristotle『Nicomachean Ethics』（Perseus Digital Library のギリシア語の本文〔Bywater 版〕の[公開データ](https://github.com/PerseusDL/canonical-greekLit)で本文照合済。VIII.3, 1156b25–29）／Cicero『De officiis』（The Latin Library の[原文](https://www.thelatinlibrary.com/cicero/off1.shtml)で本文照合済。I.23）／Hobbes, T. (1651)『Leviathan』（Project Gutenberg の[写し](https://www.gutenberg.org/ebooks/3207)で本文照合済。第 14 章の節「Covenants Of Mutuall Trust, When Invalid」）／Locke, J. (1689)『Two Treatises of Government』後篇（Project Gutenberg の[写し](https://www.gutenberg.org/ebooks/7370)で本文照合済。§149）／Hume, D. (1739–40)『A Treatise of Human Nature』（Hume Texts Online の[本文](https://davidhume.org/texts/t/3/2/5)で本文照合済。T 3.2.5.8–10、SBN 519–522。麦のたとえは 3.2.5.8、二度と信頼されない罰は 3.2.5.10）
+
 出典：哲学＝McLeod, C. (2020 改訂)「[Trust](https://plato.stanford.edu/entries/trust/)」*Stanford Encyclopedia of Philosophy*（本文照合済。ただの依存でないことと、目覚まし時計の例は §1）／Baier, A. (1991)「[Trust](https://tannerlectures.org/documents/baier92-1/)」The Tanner Lectures on Human Values（Tanner Lectures の公式サイトの全文で本文照合済。第 1 講演の注 4 の前後）／[Jones, K. (1996)](https://doi.org/10.1086/233694)「Trust as an Affective Attitude」*Ethics* 107(1), pp.4–25（ケベック大学モントリオール校の研究センターに置かれた[誌面の写し](https://www.cridaq.uqam.ca/IMG/pdf/Jones_K._1996._Trust_as_an_Affective_Attitude_Daniel_Weinstock.pdf)で本文照合済。pp.4–7）／[Holton, R. (1994)](https://doi.org/10.1080/00048409412345881)「Deciding to trust, coming to believe」*Australasian Journal of Philosophy* 72(1), pp.63–76（著者のサイトの[著者稿](https://web.mit.edu/holton/www/pubs/Trust.pdf)で本文照合済。節「Trust and Reliance」）／Hardin, R. (2002)『Trust and Trustworthiness』Russell Sage Foundation（出版社が置く[第 1 章](https://www.russellsage.org/sites/default/files/hardin_Trust_chapter1_pdf.pdf)で本文照合済。pp.1–10）／[Fricker, M. (2007)](https://doi.org/10.1093/acprof:oso/9780198237907.003.0002)『Epistemic Injustice』第 1 章「Testimonial Injustice」pp.9–29（ミドルベリー大学の授業のサイトに置かれた[出版社の版](https://sites.middlebury.edu/enam0419/files/2019/12/testimonial-injustice-fricker.pdf)で本文照合済。p.28）
 
 出典：社会学＝Simmel, G. (1908)『Soziologie』第 5 章（トロント大学の図書館の[写し](https://archive.org/details/soziologieunters00simmuoft)で本文照合済。pp.346–347）／Simmel, G. (1900)『Philosophie des Geldes』（図書館の本の[写し](https://archive.org/details/philosophiedesg03simmgoog)で本文照合済。初版 p.160）／Luhmann, N. (1988)「Familiarity, Confidence, Trust」Gambetta (Ed.)『Trust』pp.94–107（Oxford 大学社会学科の電子版の [Wayback の記録](https://web.archive.org/web/20050307212130/http://www.sociology.ox.ac.uk:80/papers/luhmann94-107.pdf)で本文照合済。pp.97–98）／Gambetta, D. (1988)「Can We Trust Trust?」同じ本 pp.213–237（同じ電子版の [Wayback の記録](https://web.archive.org/web/20060925043123/http://www.sociology.ox.ac.uk/papers/gambetta213-237.pdf)で本文照合済。pp.217–219）／[Möllering, G. (2001)](https://doi.org/10.1017/s0038038501000190)「The nature of trust」*Sociology* 35(2), pp.403–420（著者の当時の所属機関のサイトの[誌面の版の Wayback の記録](https://web.archive.org/web/20071218224432/http://www.mpifg.de/people/gm/downloads/Mollering_sociology_trust.pdf)で本文照合済。pp.403・414–415）／[Levi, M., & Stoker, L. (2000)](https://doi.org/10.1146/annurev.polisci.3.1.475)「Political trust and trustworthiness」*Annual Review of Political Science* 3, pp.475–507（出版社の PDF の [Wayback の記録](https://web.archive.org/web/20220610094451/https://www.annualreviews.org/doi/pdf/10.1146/annurev.polisci.3.1.475)で本文照合済。p.476）／[Yamagishi, T., & Yamagishi, M. (1994)](https://doi.org/10.1007/bf02249397)「Trust and commitment in the United States and Japan」*Motivation and Emotion* 18(2), pp.129–166（著者の研究室のサイトの[誌面のスキャンの Wayback の記録](https://web.archive.org/web/20030418071625/http://lynx.let.hokudai.ac.jp:80/members/yamagishi/scan/94me129.pdf)で本文照合済。pp.129・131–132）
@@ -128,7 +144,7 @@
 
 出典：人と機械＝[Lee, J. D., & See, K. A. (2004)](https://doi.org/10.1518/hfes.46.1.50.30392)「Trust in automation: Designing for appropriate reliance」*Human Factors* 46(1), pp.50–80（オハイオ州立大学の研究室のサイトの[著者稿の Wayback の記録](https://web.archive.org/web/20170829141251/http://csel.eng.ohio-state.edu/productions/intel/research/trust/Lee%20&%20See%20Trust%20Review.pdf)で本文照合済。頁は原稿の pp.2・5–6）
 
-原文：「Trust is accepted vulnerability to another's power to harm one」（Baier 1991, 第 1 講演）／「ein mittlerer Zustand zwischen Wissen und Nichtwissen」（Simmel 1908, p.346）／「trust is a solution for specific problems of risk」（Luhmann 1988, p.95）／「Trust is not a behavior (e.g., cooperation), or a choice (e.g., taking a risk)」（Rousseau ら 1998, p.395）。日本語は Claude の訳です。
+原文：「Fundamentum autem est iustitiae fides, id est dictorum conventorumque constantia et veritas.」（Cicero, De officiis I.23）／「the legislative being only a fiduciary power to act for certain ends」（Locke, §149）／「both of us lose our harvests for want of mutual confidence and security」（Hume, T 3.2.5.8）／「Trust is accepted vulnerability to another's power to harm one」（Baier 1991, 第 1 講演）／「ein mittlerer Zustand zwischen Wissen und Nichtwissen」（Simmel 1908, p.346）／「trust is a solution for specific problems of risk」（Luhmann 1988, p.95）／「Trust is not a behavior (e.g., cooperation), or a choice (e.g., taking a risk)」（Rousseau ら 1998, p.395）。日本語は Claude の訳です。
 
 </details>
 
