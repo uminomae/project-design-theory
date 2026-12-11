@@ -1793,6 +1793,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     if "<!--LAST-REVIEW-->" in page:
         import review_log
         page = page.replace("<!--LAST-REVIEW-->", review_log.render_ja(OUT.name))
+    # リンクのカードの絵は、行き先の og:image に揃える（scripts/linkcard_thumbs.py・2026-12-11）
+    import linkcard_thumbs
+    page = linkcard_thumbs.fill(page, OUT)
 
     # 中身が今の HTML と同じなら、今の HTML の日付を保ち、書き換えない。
     # git の最終コミット日は、移動やリンクの一括置換でも進むので、それだけでは日付を変えない
