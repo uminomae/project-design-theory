@@ -529,6 +529,7 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-load・章の結び） | 圧や耐性は、心を動かすエネルギーのようなものです（同上） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-merge・溶け込み、戻って、分けて見る） | 実際には、感じながら分けることと（pjdhiro の見方を Claude が文にし、選んでもらったもの） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-merge・臨床では — 共感） | ロジャーズは、感じている最中にも（同上） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/concept-pages/concept-figures.json`（enneagram-9x9。心の現状分析手法とエニアグラムとはの図） | 81 の升は見本のイメージ。升の題の出典は書かず、読む本は『新版 エニアグラム【基礎編】』を指す。英語のページでは英語版の本を紹介する | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/emotional-processing/READER-emotional-processing.md`（#ep-layers） | 身体の微細な信号の処理（カード） | 発言 2026-06-26 | 2026-12-11 |
 | `pd/knowledge/research/emotional-processing/READER-emotional-processing.md`（#ep-layers） | 心の働きを、縦に積み上がった層としても見ています | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/emotional-processing/READER-emotional-processing.md`（#ep-layers） | 言葉の層を整えるだけでは、その乱れは収まらない | 発言 2026-12-11 | 2026-12-11 |
