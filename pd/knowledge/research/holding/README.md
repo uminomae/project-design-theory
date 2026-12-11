@@ -16,6 +16,6 @@
 
 ## 置いているもの
 
-- 定義は欠損駆動思考の正本（`ks/knowledge/schema/core-definitions.md`）のまま。新しい外の出典は引いていない。
+- 定義の正本は `ks/knowledge/schema/core-definitions.md` の節「抱持（Containment）」の「定義（仮説的定義）」（2026-11-03 に正本にした仮説的定義）。このページの章「抱持を、一旦どう定義するか」と冒頭の「今の答え」・要点の表は、そこを写している。正本を直したら、ここもそろえる。用語集（`ks/knowledge/schema/glossary.md`）と `ks/docs/CONCEPT.md` も同じ定義の写し。新しい外の出典は引いていない。
 - 部品の見出しの直後に `<!--CP:…-->` を置いた。語の来歴・語が切り出された文脈・陰に隠れる細かな事柄・段階の受け取られ方は工事中。五段階で見る章は、当てはめを保留にした。ネガティブ・ケイパビリティとの関わりも工事中。
 - 図を入れる所は `<!--FIGURE:holding-two-->`（頼む文は `concept-figures.json`。status は none）。
