@@ -480,9 +480,7 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 
 | ページ | 言葉の頭の数語 | 出どころの印 | 決めた日 |
 |---|---|---|---|
-| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-flow） | まず止観で bzero() しておく。 | 付箋 i202612100222109ob | 2026-12-10 |
-| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-flow） | 正解ではなく、現場で身につけた知恵のようなもの（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
-| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-flow） | このやり方を鍛えるには、実際にコーディングするのがいい（鍛え方） | 発言 2026-12-10 | 2026-12-10 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-train） | このやり方を鍛えるには、実際に実装してみるのがいい（鍛え方） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-81） | 発達の段階ごとに、認知の特徴がある（箇条。本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-load） | 耐性を、いくつもの事柄が重なったものと見る（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | この分析の土台を、メタ認知に置いています（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
@@ -494,7 +492,6 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | 防衛は、恋のような感情でもあります（記号で分けるだけでは足りない、の箇条。本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/home-flow-map/NAIVE-FLOW.md`（素朴体験の図の心の列の頭。張る先は `pd/reader/emotional-processing.html#ep-site`） | 感情は食事と排泄のよう（カードを縮めた図の文字） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/home-flow-map/NAIVE-FLOW.md`（素朴体験の図の入力の段の左。張る先は `pd/reader/love-driven-dev.html#ldd-expect`） | 期待は裏切られてからキックオフ（カードを縮めた図の文字） | 発言 2026-12-10 | 2026-12-10 |
-| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-flow） | ラポールのように溶け込む。（カードに足した一文） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-zero） | 止観と忍術の正心は、似ていると解釈しています。私欲も指させると（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-merge） | 自分と相手の境を薄くして、相手と融合するように感じます（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-81） | 81 の表で、心の隙と呼べそうな欲と恐れを見抜きます（pjdhiro の見方） | 発言 2026-12-10 | 2026-12-10 |
