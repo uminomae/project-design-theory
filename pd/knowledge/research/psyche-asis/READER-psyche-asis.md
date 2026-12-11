@@ -532,6 +532,12 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 - 思考も、身体や心の信号が先に処理された、その上で動いています。通信の <a href="emotional-processing.html#ep-layers">OSI 参照モデル</a>にたとえるなら、思考はアプリケーション層で、物理層に近い信号の処理の影響を受けます<!--出どころ:発言 2026-12-11-->
 - 文字や知識だけでどうにかしようとしても、下の層は変わらない場合があります。知性化という防衛は、その一つの例です<!--出どころ:発言 2026-12-11-->
 
+<aside id="pa-listen-6" class="reader-listening glow-card" aria-labelledby="pa-listen-6-title">
+  <h3 id="pa-listen-6-title" class="reader-listening__title">あわせて聴きたい</h3>
+  <p>力の向きを見つける魔法</p>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/3Dlm0JI0xRLsX3YQPINr9L" title="Spotifyで聴く 黒沢ともよ「Happy Go Lucky！ドキドキ！プリキュア」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+</aside>
+
 ## pjdhiro の狙いと、使うときの注意
 
 <!--OPEN-->
