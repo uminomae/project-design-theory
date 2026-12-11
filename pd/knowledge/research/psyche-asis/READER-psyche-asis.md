@@ -2,6 +2,8 @@
 
 <!--文章の決まり：入れ物（id・クラス・印）ごとの文体と組み立ては writing-rules.json。直す前に、触る入れ物の行を読む-->
 
+<!--SEC-H2-->
+
 <div class="reader-lead glow-card" id="pa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>目の前の人や自分の心が、いまどんな状態にあるのか。それを見るときの pjdhiro のやり方を、一つの事例として書いたページです。</p>
 <p>このページは、pjdhiro の素朴体験論です。扱うのは、高尚な能力ではなく、日々の暮らしで使う、人類に普遍の能力です。言葉では記述しきれないので、群盲象を評すように、東洋の忍術の書、西洋の精神医学や臨床心理学の研究、幼児の育ちを願うアニメの歌の三つから照らすと、同じものが重なって見えます。<!--出どころ:decisions 2026-12-11--></p>
@@ -9,6 +11,7 @@
 
 <div class="reader-lead" id="pa-aim"><span class="reader-lead__label">広がり</span>
 <p>心の分析のようで、認知や知識、流れる記号や情報の処理にも関わる話です。頭で扱っているつもりの記号や情報も、じつは、信頼という感情に乗って流れているのかもしれません（<a href="knowledge-trust.html">知への信頼とは</a>）。<!--出どころ:decisions 2026-12-11--></p>
+<p>プロジェクトデザインでは、人と関わる場面の現状分析に使うやり方です。プロジェクトマネジメントでいう人間関係のスキル（PMBOK ガイド第 7 版の 2.2.4.4）にも当たります（<a href="interpersonal-skills.html">人間関係のスキル</a>）。<!--出どころ:decisions 2026-12-12--></p>
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">注意</span>

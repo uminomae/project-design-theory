@@ -51,6 +51,7 @@
 | 創造の駆動源は何？ `cs/reader/creative-drivers.html` | 工事中で noindex。JSON-LD は Draft。帯を「🚧 工事中です。」の形にした（12-03）。`cs/llms.txt`・`cs/llms-full.txt` の工事中の節に入れた（12-09） |
 | 波間の渦 `cs/reader/wave-vortex.html` | 工事中で noindex（12-09）。HOME の探索ログの一枚で、探索ログは検索に出さないため。帯を「🚧 工事中です。」、JSON-LD を Draft にし、`cs/sitemap.xml` と、`cs/llms.txt`・`cs/llms-full.txt` の検索に出す節から外した（llms は同じ日に工事中の節へ入れ直した）。12-03 には随時更新中で検索に出していた |
 | プロジェクトデザインのフロー `pd/reader/design-flow.html` | 工事中で noindex（12-09 に作った。検索に出すかは pjdhiro が決める）。HOME のデザインフローの図を一枚だけ置き、図の説明とリンクの一覧を静的に並べる。題・description・Article と Breadcrumb の JSON-LD（Draft）・共有画像 `pd/assets/ogp/design-flow.png`（1200×630。図を描いたもの）。llms の工事中の節に入る。sitemap には入れていない |
+| 心の現状分析手法 `pd/reader/psyche-asis.html` | 検索に出す（日本語版だけ。英語版は noindex で、hreflang は置かない）。12-12 に物差しで照らした：説明文を冒頭に問いの短い形にし、プロジェクトデザインの現状分析・人間関係のスキル（PMBOK 第 7 版 2.2.4.4）の位置づけを本文の広がりと説明文にそろえた。twitter:description・JSON-LD の image と keywords を足した。章題を summary の中の h2 にした（`<!--SEC-H2-->`）。隠した要約 `#llm-summary` は読み物の決めのまま（#228） |
 | 原典の台帳 `cs/sources.html` | noindex。入口から素のリンクがある。canonical・description は無い |
 
 ## 4. 記録
@@ -68,3 +69,4 @@
 | 2026-12-10 | sitemap は公開する全ページを持つことにした（pjdhiro）。noindex のページが sitemap にあるのは、noindex を外した途端に検索で働くようにする前準備として意図したもので、検索の範囲は noindex が決める。四つの sitemap を `scripts/build-sitemaps.mjs` が公開する全ページから作るようにし（読み物・訳・blog・HOME の知の窓・cs・ks・as のページ。転送・しまったもの・道具・雛形は外す）、check.sh で漏れと日付のずれを止める。URL は 19 から 176 になった。`pd/robots.txt` に cs・ks・as の sitemap を、四つの llms.txt に sitemap の行を足した |
 | 2026-12-10 | HOME の定義の章のガイド文（`overview.p2`・日英）と head の決まりから、三つのフロー（思考・経験・心理）の語を外し、枠の中の動きをプロジェクトデザインのフローの図にまとめている、の一文にした。JSON-LD の概論の説明は概論の meta と同じ文に、概論の章の一覧（JSON-LD・`#seo-content-summary`・noscript）は今の章（「このサイトの、どこに何があるか」を最後の一章）にそろえた。表の印は変えていない |
 | 2026-12-10 | HOME の機械向けの写し（`#seo-content-summary`・JSON-LD・noscript・llms）を、今の画面の文にそろえた。「このサイトについて」の段を今のガイド文に、参考文献の段の題を今のカードの書き方にした。ダッシュを括弧に直し、持ち主のページの数（分野・問・層・問題系）を写すのをやめた。表の「隠した要約」の HOME の欄が「置いていない」になっていたのを、今の形に直した |
+| 2026-12-12 | 心の現状分析手法を物差しで照らして直した（§3 の行）。読み物の章題を h2 で残す印 `<!--SEC-H2-->` を `build-reader-lp.py` に足した（付けたページだけ。summary の中に h2 を置き、見た目は変えない）。Love駆動開発ほかの読み物の章の h2（#228 の残り）は、印を付ければ同じ形で直せる |
