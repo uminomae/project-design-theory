@@ -125,7 +125,7 @@ body:not(.reader-flow) .draft-banner a { color: var(--navy); text-decoration: un
 .reader-article .reader-video__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .reader-article .reader-video figcaption { font-size: 0.85rem; color: var(--mid); margin-top: 0.4rem; text-align: center; }
 
-/* あわせて聴く（DESIGN-RULES §16）。パネルの地は glow-card を使う。 */
+/* あわせて聴きたい（DESIGN-RULES §16）。パネルの地は glow-card を使う。 */
 .reader-article .reader-listening { margin: 0 0 1.5rem; }
 .reader-article .reader-listening__title {
     margin: 0 0 0.4rem;
@@ -144,7 +144,6 @@ body:not(.reader-flow) .draft-banner a { color: var(--navy); text-decoration: un
     /* Spotify プレーヤーの角の外に見える iframe の白地を切り取る。 */
     clip-path: inset(0 round 12px);
 }
-.reader-article .reader-listening p.reader-listening__link { margin: 0.4rem 0 0; font-size: 0.85rem; }
 
 /* 説明書（help）の形に、ページで足した行を色で見せる（2026-11-26・euler-unfolded） */
 .reader-article pre.help-doc {

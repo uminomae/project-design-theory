@@ -39,10 +39,9 @@
 ここでは、知ることと、身体と、注意を向けることが、一つの働きとして書かれています。考えることを、身体の外で起きる言葉の操作として切り出していません。
 
 <aside id="ia-listening" class="reader-listening glow-card" aria-labelledby="ia-listening-title">
-  <h3 id="ia-listening-title" class="reader-listening__title">あわせて聴く</h3>
+  <h3 id="ia-listening-title" class="reader-listening__title">あわせて聴きたい</h3>
   <p>名前は知らなくても、よく知っている空がある。</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/5WgCHXvD4eJbDuIKDLMLFm" title="Spotifyで聴く BEGIN「島人ぬ宝」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-  <p class="reader-listening__link"><a href="https://open.spotify.com/track/5WgCHXvD4eJbDuIKDLMLFm">Spotifyで「島人ぬ宝」を開く</a></p>
 </aside>
 
 <details><summary>出典</summary>

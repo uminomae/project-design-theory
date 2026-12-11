@@ -1009,10 +1009,9 @@ pjdhiro は、人の心について、こう見ています。
 三人に共通するのは、信頼や愛の感じのいくらかが、目の前の相手からだけでなく、本人が意識していない型から来る、と見ているところです。三人が描く型は、子どもの頃の関係の版（フロイト）、良いものと悪いものに分けられた像（クライン）、人に共通する像（ユング）と、それぞれ違います。どれが正しいかを決めるより、群盲象を評すように、同じものの違う面に触れていると見ることもできます。
 
 <aside id="ldd-source-listening" class="reader-listening glow-card" aria-labelledby="ldd-source-listening-title">
-  <h3 id="ldd-source-listening-title" class="reader-listening__title">あわせて聴く</h3>
+  <h3 id="ldd-source-listening-title" class="reader-listening__title">あわせて聴きたい</h3>
   <p>いつのまにか築かれる「君」</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/6Ge4wRpa0FBe8kExyYGa5G" title="Spotifyで聴く Mr.Children「名もなき詩」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-  <p class="reader-listening__link"><a href="https://open.spotify.com/track/6Ge4wRpa0FBe8kExyYGa5G">Spotifyで「名もなき詩」を開く</a></p>
 </aside>
 
 <details><summary>出典</summary>
@@ -1788,11 +1787,10 @@ pjdhiro は、そこで感じるものを、頭頂の先にへその緒でつな
 Mikulincer、Gillath、Shaver（2002 年）は、意識に上らない速さで脅威を表す語を見せると、愛着の相手の心の中の像（表象）が呼び起こされやすくなることを示しました。この効果は愛着の相手に限って起き、課題と実験を変えても再現しました。Shaver と Mikulincer（2008 年）は、支えてくれる愛着の相手を思い浮かべさせると、気分や思いやり、外の集団への寛容がよくなり、不安定な愛着の人にも起きる、とまとめています。意識の手前で、愛着の相手が居てくれるという像を呼び起こすだけでも、少なくとも一時、安心をもたらしうる、ということです。
 
 <aside id="ldd-fujin-listening" class="reader-listening glow-card" aria-labelledby="ldd-fujin-listening-title">
-  <h3 id="ldd-fujin-listening-title" class="reader-listening__title">あわせて聴く</h3>
+  <h3 id="ldd-fujin-listening-title" class="reader-listening__title">あわせて聴きたい</h3>
   <p>受容の。信頼のベースの。侘び寂びな。<br>
   風のように包む力。包摂の。</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/3XFnHLbUR90qPavJ0xuvsR" title="Spotifyで聴く BLOID「風神雷神」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-  <p class="reader-listening__link"><a href="https://open.spotify.com/track/3XFnHLbUR90qPavJ0xuvsR">Spotifyで「風神雷神」を開く</a></p>
 </aside>
 
 <details><summary>出典</summary>
@@ -2822,10 +2820,9 @@ pjdhiro は、価値は顧客の意識で生まれ、顧客の知識や意識で
 </details>
 
 <aside id="ldd-go-listening" class="reader-listening glow-card" aria-labelledby="ldd-go-listening-title">
-  <h3 id="ldd-go-listening-title" class="reader-listening__title">あわせて聴く</h3>
+  <h3 id="ldd-go-listening-title" class="reader-listening__title">あわせて聴きたい</h3>
   <p>おっくせんまん。一点へ収束しそうな瞬間に、数字を剥がす。裁かず、固定せず、出来事を模様として見る。</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/4JK0mde40oht6yuwDS2qYE" title="Spotifyで聴く 郷ひろみ「2億4千万の瞳 -エキゾチック・ジャパン-」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-  <p class="reader-listening__link"><a href="https://open.spotify.com/intl-ja/track/4JK0mde40oht6yuwDS2qYE">Spotifyで「2億4千万の瞳」を開く</a></p>
 </aside>
 
 ## 後半の答え

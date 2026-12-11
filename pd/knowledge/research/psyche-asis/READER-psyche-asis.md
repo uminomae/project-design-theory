@@ -141,7 +141,6 @@ pjdhiro は、メタ認知を、次のように見ています。<!--出どこ�
   <h3 id="pa-listen-1-title" class="reader-listening__title">あわせて聴きたい</h3>
   <p>心の中をのぞく魔法</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/2rH4mBejCYWx3cIVgFLWO8" title="Spotifyで聴く 池田彩「Alright!ハートキャッチプリキュア!」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-  <p class="reader-listening__link"><a href="https://open.spotify.com/track/2rH4mBejCYWx3cIVgFLWO8">Spotifyで「Alright!ハートキャッチプリキュア!」を開く</a>（池田彩・『ハートキャッチプリキュア！』）</p>
 </aside>
 
 ## pjdhiro は、相手に溶け込む — 自他の境を薄くする
@@ -201,7 +200,6 @@ pjdhiro は、メタ認知を、次のように見ています。<!--出どこ�
   <h3 id="pa-listen-2-title" class="reader-listening__title">あわせて聴きたい</h3>
   <p>心にふれる魔法</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/5hdV3SdDnisJEd7rEhUZyD" title="Spotifyで聴く 北川理恵「Touch!!」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-  <p class="reader-listening__link"><a href="https://open.spotify.com/track/5hdV3SdDnisJEd7rEhUZyD">Spotifyで「Touch!!」を開く</a>（北川理恵・『ヒーリングっど♡プリキュア』）</p>
 </aside>
 
 ## pjdhiro は、出来事を、性格と発達に照らし合わせる — エニアグラムを軸に
@@ -362,7 +360,6 @@ ICD-11 のパーソナリティ障害の分類を紹介した論文は、次の�
   <h3 id="pa-listen-3-title" class="reader-listening__title">あわせて聴きたい</h3>
   <p>抱えたまま見つめる魔法</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/7FtQ4yjPW12zDW76W2uCRR" title="Spotifyで聴く 宮本佳那子「We can!! HUGっと!プリキュア」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-  <p class="reader-listening__link"><a href="https://open.spotify.com/track/7FtQ4yjPW12zDW76W2uCRR">Spotifyで「We can!! HUGっと!プリキュア」を開く</a>（宮本佳那子・『HUGっと！プリキュア』）</p>
 </aside>
 
 ## pjdhiro は、現象を内部要因と外部要因に分ける — 穴・圧・耐性
@@ -458,7 +455,6 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
   <h3 id="pa-listen-4-title" class="reader-listening__title">あわせて聴きたい</h3>
   <p>手がかりを見つける魔法</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/2OEcwcdbntdN2Mv4hB4yJB" title="Spotifyで聴く 石井あみ「ハートにヒント！」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-  <p class="reader-listening__link"><a href="https://open.spotify.com/track/2OEcwcdbntdN2Mv4hB4yJB">Spotifyで「ハートにヒント！」を開く</a>（石井あみ・『名探偵プリキュア！』）</p>
 </aside>
 
 ## pjdhiro は、三つの軸でモデル化する — 力動
@@ -573,7 +569,6 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
   <h3 id="pa-listen-5-title" class="reader-listening__title">あわせて聴きたい</h3>
   <p>弱さのまま踏み出す魔法</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/2cuLBUDscIMHV6yn6f745T" title="Spotifyで聴く 礒部花凜「Miracle Go!プリンセスプリキュア」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-  <p class="reader-listening__link"><a href="https://open.spotify.com/track/2cuLBUDscIMHV6yn6f745T">Spotifyで「Miracle Go!プリンセスプリキュア」を開く</a>（礒部花凜・『Go!プリンセスプリキュア』）</p>
 </aside>
 
 ## 関連リンク：対処に役立つページ

@@ -1008,7 +1008,6 @@ What the three have in common is the view that some of the feelings of trust and
   <h3 id="ldd-source-listening-title" class="reader-listening__title">Listen along</h3>
   <p>The "you" that is built up before one knows it</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/6Ge4wRpa0FBe8kExyYGa5G" title="Listen on Spotify: Mr.Children, &quot;Namonaki Uta&quot;" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-  <p class="reader-listening__link"><a href="https://open.spotify.com/track/6Ge4wRpa0FBe8kExyYGa5G">Open "Namonaki Uta" on Spotify</a></p>
 </aside>
 
 <details><summary>Sources</summary>
@@ -1790,7 +1789,6 @@ Mikulincer, Gillath and Shaver (2002) showed that presenting words representing 
   <p>Of acceptance. The base of trust. Wabi-sabi.<br>
   A power that enfolds like the wind. Of inclusion.</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/3XFnHLbUR90qPavJ0xuvsR" title="Listen on Spotify: BLOID, 風神雷神 (Fūjin Raijin)" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-  <p class="reader-listening__link"><a href="https://open.spotify.com/track/3XFnHLbUR90qPavJ0xuvsR">Open 風神雷神 (Fūjin Raijin) on Spotify</a></p>
 </aside>
 
 <details><summary>Sources</summary>
@@ -2826,7 +2824,6 @@ Without judging by good and bad, one can look, as a structure, at what is recogn
   <h3 id="ldd-go-listening-title" class="reader-listening__title">Listen along</h3>
   <p><i>Okkusenman</i> (the song's refrain). At the moment things seem about to converge on one point, peel the numbers away. Without judging, without fixing, see events as a pattern.</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/4JK0mde40oht6yuwDS2qYE" title="Listen on Spotify: Hiromi Go, &quot;2億4千万の瞳 -エキゾチック・ジャパン-&quot; (Nioku yonsenman no hitomi: Exotic Japan)" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-  <p class="reader-listening__link"><a href="https://open.spotify.com/intl-ja/track/4JK0mde40oht6yuwDS2qYE">Open "2億4千万の瞳" (Nioku yonsenman no hitomi) on Spotify</a></p>
 </aside>
 
 ## The answer of the second half
