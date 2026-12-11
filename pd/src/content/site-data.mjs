@@ -397,7 +397,7 @@ export const TRANSLATIONS = {
     "shelfItem.protectedHoles": "恐れの種類とは",
     "shelfItem.fearStagesPersonality": "恐れから、発達段階と性格をつないでみる",
     "shelfItem.middleVoice": "中動とは",
-    "shelfItem.psycheAsis": "心の現状分析手法 — pjdhiro の実践の一事例",
+    "shelfItem.psycheAsis": "心の現状分析手法（私の場合） — pjdhiro の実践の一事例",
     "shelfItem.siteEvaluation": "このサイトの評価",
     "shelfItem.competencyFrameworks": "公的な能力の枠組みで測った、このサイトの範囲",
     "shelfItem.kakenMap": "科研費の審査区分で測った、このサイトの範囲",
