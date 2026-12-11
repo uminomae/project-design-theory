@@ -8,7 +8,7 @@
 </div>
 
 <div class="reader-lead" id="pa-aim"><span class="reader-lead__label">広がり</span>
-<p>心の分析のようで、認知や知識、流れる記号や情報の処理にも関わる話です。何を信じて分かったことにしているか、という問い（<a href="knowledge-trust.html">知への信頼とは</a>）にもつながります。<!--出どころ:decisions 2026-12-11--></p>
+<p>心の分析のようで、認知や知識、流れる記号や情報の処理にも関わる話です。頭で扱っているつもりの記号や情報も、じつは、信頼という感情に乗って流れているのかもしれません（<a href="knowledge-trust.html">知への信頼とは</a>）。<!--出どころ:decisions 2026-12-11--></p>
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">注意</span>

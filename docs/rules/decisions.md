@@ -528,6 +528,7 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-gist・二段め） | 三つの方向は括弧を外し「東洋の忍術の書、西洋の精神医学や臨床心理学の研究、幼児の育ちを願うアニメの歌」と一続きに言い、長さを詰める（Claude の案 A を選んだもの） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-81） | 補助の見方（成人の発達理論・パーソナリティ障害の分け方）の畳みと、それぞれの臨床の畳み、三つを重ねる補足は、章の頭の表と使う本のすぐ下に置く。表の並び（軸・補助・補助）と畳みの並びを合わせ、81 の節の後ろに畳みを溜めない | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-aim） | 冒頭の枠のラベルを「狙い」から「広がり」に変え、巻末の章の「狙い」と名を分ける。中身は変えない（Claude の案から選んだもの） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-aim・二文め） | 問いの形（何を信じて分かったことにしているか）をやめ、頭で扱う記号や情報も信頼という感情に乗って流れているのかもしれない、という気づきを誘う文にする（Claude の案から選んだもの） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | 章の頭は、前の章の終わり（圧や耐性は心を動かす力）とつなぎ、「前の章で見た穴に力がかかったとき、心がどう動くか」を三つの軸に単純化・抽象化すると言う。軸に入るのは穴だけなので、要因全部を軸にするとは書かない（Claude の案から選んだもの） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-load・耐性に重なるもの） | 回復の機会は、本人がまわりを活かす力でもあり（pjdhiro の見方を Claude が文にし、選んでもらったもの） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-load・章の結び） | 圧や耐性は、心を動かすエネルギーのようなものです（同上） | 発言 2026-12-11 | 2026-12-11 |

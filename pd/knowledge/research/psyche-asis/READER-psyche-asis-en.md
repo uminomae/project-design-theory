@@ -14,8 +14,8 @@ note: "Short English edition of READER-psyche-asis.md (condensed and translated 
 <p>This page is neither a guide to diagnosis nor a procedure for judging people. Without understanding why, we are already feeling something and have already become some way. Please use the page as hints for noticing the details of such states, and for separating them out and making them clear.<!--出どころ:発言 2026-12-11--></p>
 </div>
 
-<div class="reader-lead" id="pa-aim"><span class="reader-lead__label">Aim</span>
-<p>It looks like an analysis of the mind, but it also concerns cognition and knowledge, and the processing of the symbols and information that flow. It also connects to the question of what we trust when we count something as understood (<a href="knowledge-trust.html">What Is Trust in Knowledge</a>, in Japanese).<!--出どころ:decisions 2026-12-11--></p>
+<div class="reader-lead" id="pa-aim"><span class="reader-lead__label">Scope</span>
+<p>It looks like an analysis of the mind, but it also concerns cognition and knowledge, and the processing of the symbols and information that flow. Even the symbols and information we think we handle with our heads may, in fact, be flowing on an emotion called trust (<a href="knowledge-trust.html">What Is Trust in Knowledge</a>, in Japanese).<!--出どころ:decisions 2026-12-11--></p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
