@@ -809,9 +809,7 @@ Kesson-driven thinking is a stance of thinking and mind that takes the feeling o
 
 Kesson-driven thinking can also be called an attitude of picking up error as a question, or a feeling that there is something in a direction other than the aspect being seen. This may be one of the ways of thinking that Love-Driven Development needs. There may also be other means of touching what people cannot perceive.
 
-<a id="ldd-hold"></a>"Kesson-Driven Thinking" calls the function of holding an error as a question, rather than processing it reflexively, *hōji* (holding), and values holding on to it as a question without answering right away when one notices a kesson. Holding a sense of something being off without resolving it right away may make judgment bound to a single aspect less likely.
-
-pjdhiro also sees that holding needs a supporting environment and relationships, and becomes difficult in states of strong anxiety or at earlier stages (on stages, see the chapter "[What looks threatening changes with the stage of development](#ldd-stages)").
+<a id="ldd-hold"></a>"Kesson-Driven Thinking" calls holding on to it as a question without answering right away when one notices a kesson *hōji* (holding). Its definition and what supports it are gathered on the separate page "[What Is Holding](holding.html)" (Japanese).
 
 </details>
 
@@ -1486,7 +1484,7 @@ To read the originals: a Japanese translation of Winnicott's paper is in *Jōcho
 
 <!--OPEN-->
 
-It was also said that holding a sense of something being off without resolving it right away ([holding](#ldd-hold)) is hard to sustain alone, and is supported by stable relationships. Then why can one keep holding it even when there is no one nearby?
+It was also said that holding a sense of something being off without resolving it right away ([holding](holding.html)) is hard to sustain alone, and is supported by stable relationships. Then why can one keep holding it even when there is no one nearby?
 
 When one feels helpless, someone who is beside one and holds one's hand is a support. Then what about when the other person is not there? Eisenberger and colleagues gave heat pain to women who were in long-term relationships, while showing them photographs of their partner, of a stranger and of an object (2011). The relationships had lasted three and a half years on average, from nine months to thirteen years, and three of the women were married. While they were looking at their partner's photograph, the unpleasantness of the pain was reported as weaker than with the other photographs, and in trials with strong pain, activity in the brain regions involved in pain was also smaller. With the partner's photograph, compared with a stranger's, a region that works when receiving a signal that one is not in danger was more strongly active, and the longer the relationship had lasted, the more strongly it was active. The partner was not in the room. The authors read the partner's image as working as a safety signal. It can be read that what eased the pain was not the body in front of them but the partner who had come to live, over the years, inside the person who looked.
 
@@ -2471,7 +2469,7 @@ The letter of Keats, who named this word, can be read in "[What is negative capa
 | Definition | Being capable of being in uncertainties, mysteries and doubts without any irritable reaching after fact and reason. The poet Keats named it, in a letter to the poet's brothers in December 1817, as the quality that goes to form a man of achievement, especially in literature, and which Shakespeare possessed so enormously (Keats, 1817). In later research, for example, a paper studying public health nurses in Japanese local governments introduces it as the ability to stay in uncertainty and ambiguity without rushing to conclusions (Ujihara et al., 2026). 🚧 How the word has been used in psychoanalysis and clinical practice is under construction |
 |---|---|
 | Common misunderstandings | It is taken as the endurance of gritting one's teeth and bearing what has no answer. It is also sometimes taken as indecision that puts off deciding, or as an individual ability to be trained and increased |
-| Interpretation from the viewpoint of Love-Driven Development | This passage of Keats's letter has no words of enduring or effort. The poet Coleridge, given as the opposite example, is written of as one who cannot remain content with half-knowledge. What anxiety is is looked at in the chapter "[What is anxiety?](#ldd-uncertain)" and on the separate page "[What is anxiety?](anxiety.html)" (in Japanese). 🚧 How this word relates to the [holding](#ldd-hold) of Kesson-Driven Thinking and to pjdhiro's view in the GRIT entry (endurance as resignation and acceptance) is under construction |
+| Interpretation from the viewpoint of Love-Driven Development | This passage of Keats's letter has no words of enduring or effort. The poet Coleridge, given as the opposite example, is written of as one who cannot remain content with half-knowledge. What anxiety is is looked at in the chapter "[What is anxiety?](#ldd-uncertain)" and on the separate page "[What is anxiety?](anxiety.html)" (in Japanese). 🚧 How this word relates to the [holding](holding.html) of Kesson-Driven Thinking and to pjdhiro's view in the GRIT entry (endurance as resignation and acceptance) is under construction |
 | Conditions under which it works | Keats writes this as the case of a great poet. He closes this passage of the letter by saying that, pursued through, it would perhaps take one no further than this: that with a great poet the sense of Beauty overcomes every other consideration, or rather obliterates all consideration (Keats, 1817) |
 
 </div>
@@ -3678,7 +3676,7 @@ Sources: D. M. Wegner, D. J. Schneider, S. R. Carter III, T. L. White (1987) "Pa
 - <span id="term-signals">**Signals of survival and trust**</span>: the two directions in which people cut out the world, set out by "What Is Consciousness": whether they can stay alive (survival), and whether they can stay connected (trust) ([first appearance](#ldd-signals)).
 - <span id="term-kesson">**Kesson**</span>: a word of "Kesson-Driven Thinking" (lack, deficit). It is not fixed in one sentence; pjdhiro's ways of putting it (an intuition that has a value on the imaginary axis and is 0 in cognition; something defined as zero on the real axis that had meaning on the imaginary axis; feeling a sense of something being off or of lack; and others) are lined up as aspects of kesson. It is also something noticed through error against prediction ([first appearance](#ldd-kesson)).
 - <span id="term-imaginary">**Imaginary axis**</span>: an axis easy to understand through the multiplication of rotation. An axis standing at right angles to the original number line; values on it come out as 0 when measured on the original axis. pjdhiro likens the bodily sense of kesson to "an intuition that has a value on the imaginary axis and yet is 0 in cognition" ([first appearance](#ldd-kesson)).
-- <span id="term-hold">**Holding (*hōji*)**</span>: a word of "Kesson-Driven Thinking": when noticing a kesson, holding on to it as a question without answering right away ([first appearance](#ldd-kesson)).
+- <span id="term-hold">**Holding (*hōji*)**</span>: a word of "Kesson-Driven Thinking": when noticing a kesson, holding on to it as a question without answering right away ([What Is Holding](holding.html), Japanese).
 
 ## Where does it look different from other people's theories?
 

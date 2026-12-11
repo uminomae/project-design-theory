@@ -971,6 +971,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 抱持とは（工事中）。違和感を問いとして抱え保つこと（欠損駆動思考の言葉）を定義する概念ページ。
+        # 欠損駆動思考の入口・信号の層と Love駆動開発に散っていた説明を一つにまとめた（2026-12-11）
+        ROOT / "knowledge/research/holding/READER-holding.md",
+        ROOT / "scripts/reader-holding-template.html",
+        ROOT / "reader/holding.html",
+        "flow",
+    ),
+    (
         # 情報処理とは（工事中・骨組みだけ）。感情処理とはと対になる、情報処理を定義する概念ページ（2026-12-10）。
         # 型の解説は情報処理のデザインパターンが受け持つ。HOME は能力とはの棚の思考とはの隣に置く（能力とはの並びにも）
         ROOT / "knowledge/research/information-processing/READER-information-processing.md",

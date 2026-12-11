@@ -438,6 +438,18 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 </details>
 
+<details><summary>このrepoでは — 抱持</summary>
+
+このrepoでは、違和感や問いを、すぐに解かずに持ち続けることを「[抱持](holding.html)」と呼んできました。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="holding.html#ho-support">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">抱持とは：抱えておくことを支えるもの</span><span class="reader-linkcard__sub">違和感を、問いのまま持ち続けること</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/holding.html</span></span>
+</a>
+</div>
+
+</details>
+
 ### 推測する
 
 - 守りたい穴に近い言葉は、同じ言葉でも、別のものとして届くかもしれない

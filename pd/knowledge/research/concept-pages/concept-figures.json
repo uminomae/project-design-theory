@@ -362,6 +362,24 @@
       "made_with": null,
       "updated": null,
       "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+    },
+    {
+      "id": "holding-two",
+      "page": "holding",
+      "anchor": "READER-holding.md の章「抱持の、二つの場合」の、pjdhiro の見方の二枚のカードのあと",
+      "purpose": "抱持には、二つの軸を同時に見る場合と、まだ分けられないものを分けられないまま包む場合の二つがあり、どちらでも区別は消えない、という一点を見せる",
+      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「抱持とは」に入れる図を、一枚だけ作ってください。見せる一点：抱持には二つの場合がある、ということ。左：二本の軸（二つの見方）を、どちらかに寄せずに同時に見ている形。右：まだ分けられない、ぼんやりした一つのまとまりを、分けないまま両手で包むような形。どちらにも、区別そのものは消えていないことが分かるように、細い線を残す。縦横比は 16:9（横 1600px 以上）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。人の顔を入れない。入れる語：題「抱持の、二つの場合」と、左「二軸のまま同時に見る」、右「識別できないまま包容する」、下に小さく「区別は消えない」。入れてはならない語：我慢・耐える・先送り、出典の無い数字、仏教や東洋思想の語。依る正本：pd/knowledge/research/holding/READER-holding.md の章「抱持の、二つの場合」。",
+      "inputs": [
+        "READER-holding.md の章「抱持の、二つの場合」"
+      ],
+      "status": "none",
+      "image": null,
+      "alt": null,
+      "caption": null,
+      "reading": null,
+      "made_with": null,
+      "updated": null,
+      "stale_when": "図が依る章を直したとき"
     }
   ]
 }
