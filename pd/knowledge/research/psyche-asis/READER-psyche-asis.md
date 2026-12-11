@@ -495,11 +495,24 @@ pjdhiro は、三つの軸を、次のひと続きの流れとして読んでい
 
 <strong>pjdhiro の例：</strong>弱さが知られることの恐れは、恥不安として予期・警戒され、実際に恥を感じた時には、死を選ぶほどの強い感情になるかもしれません。<!--出どころ:発言 2026-12-10-->
 
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-emotion">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：信頼は、感情の中で、どこにあるのか</span><span class="reader-linkcard__sub">悪と弱を防衛したいものと見る pjdhiro の言葉は、畳み「闘争と逃避、信頼と嫌悪のスイッチ」に</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
+</div>
+
 ### <span class="toc-sec"></span>たとえると
 
 <strong>pjdhiro のたとえ：</strong>プログラムコードで言うなら、悪と弱は、外せない仕様のうち、悪いと感じられる所と、弱いと感じられる所です。悪いばかりではないけれど、バグや脆弱性を生みやすい所です。たとえば、Web サーバーは、閉じたシステムより弱い。防衛は、その場をしのぐけれど、あとで溜まったり、別の工程に迷惑をかけたりする処理です。健全な制御は、その場で処理を閉じて、溜めず、ほかに押しつけない処理です。防衛が過剰になって、システムが機能しなくなると、病理になります。<!--出どころ:発言 2026-12-11-->
 
 pjdhiro は、心をこのように仕様と処理に分けると、一つの塊に見えていたものを、いくつかの因子に切り分けられる、と見ています。知識・情報として記号的に扱えるので、誰かのせいではなく、仕組みの中の力のせめぎ合いとして見られるようになります。<!--出どころ:発言 2026-12-11-->
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../content/experiments/emotion-sphere.html#visual-trial-title">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情は何に駆られて動くのか — 3Dで考えてみる</span><span class="reader-linkcard__sub">球の上の因子と経路を動かせる試作。新田の見方の説明もここにあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/content/experiments/emotion-sphere.html</span></span>
+</a>
+</div>
 
 ### <span class="toc-sec"></span>ただし、記号で分けるだけでは足りない
 
@@ -508,16 +521,6 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 - たとえば、防衛には、転移という恋のような感情のエネルギーも入ります。恋と同じく、知識で知っているだけでは分からず、感じてみて分かるものです<!--出どころ:発言 2026-12-11-->
 - だから、記号で情報処理するだけでは、足りません
 - 体験なしに、文章だけで知識・情報を得た人の分析は、知性化という自分の防衛に使われてしまう場合があります
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../content/experiments/emotion-sphere.html#visual-trial-title">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情は何に駆られて動くのか — 3Dで考えてみる</span><span class="reader-linkcard__sub">球の上の因子と経路を動かせる試作。新田の見方の説明もここにあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/content/experiments/emotion-sphere.html</span></span>
-</a>
-<a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-emotion">
-<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：信頼は、感情の中で、どこにあるのか</span><span class="reader-linkcard__sub">悪と弱を防衛したいものと見る pjdhiro の言葉は、畳み「闘争と逃避、信頼と嫌悪のスイッチ」に</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
-</a>
-</div>
 
 ## pjdhiro の狙いと、使うときの注意
 
