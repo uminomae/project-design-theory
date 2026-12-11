@@ -514,6 +514,7 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | だから、記号で情報処理するだけでは（記号で分けるだけでは足りないの箇条） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | 思考も、身体や心の信号が先に処理された（同じ箇条） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-caution） | このページの狙いは（注意の章の頭） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-caution） | 段階によって、言葉の受け止め方が違います、から、忍術の書が言うように、までの五つの箇条（pjdhiro の言葉を元にした言い直しとして、本人が出すと決めた） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-caution） | お殿様のような権力（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-caution） | 意識せずに自然体でやっていた（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-caution） | 我が子が赤ちゃんの時（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
