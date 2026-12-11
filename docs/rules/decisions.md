@@ -494,11 +494,29 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/home-flow-map/NAIVE-FLOW.md`（素朴体験の図の心の列の頭。張る先は `pd/reader/emotional-processing.html#ep-site`） | 感情は食事と排泄のよう（カードを縮めた図の文字） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/home-flow-map/NAIVE-FLOW.md`（素朴体験の図の入力の段の左。張る先は `pd/reader/love-driven-dev.html#ldd-expect`） | 期待は裏切られてからキックオフ（カードを縮めた図の文字） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-zero） | 止観と忍術の正心は、似ていると解釈しています。私欲も指させると（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
-| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-merge） | 自分と相手の境を薄くして、相手と融合するように感じます（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-merge） | 初期化した心で、自分と相手の境を薄くして（pjdhiro の見方。ラポールの形成まで） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-81） | 81 の表で、心の隙と呼べそうな欲と恐れを見抜きます（pjdhiro の見方） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-response） | 対処の方法として、受容する、不安とともにあることを支える（本文の帰属） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-response） | コピーするかのように、自他境界を超えて（pjdhiro の場合のカード） | 発言 2026-12-10 | 2026-12-10 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-response） | 分析のあとの関わりに、感情処理の流れでの自分の側の作業と、記号の情報処理としての受け止め方の確かめ・誤解を解く言葉、進め方や受け容れやすい概念の解釈の選び方がある（本文の帰属。カードにしない） | 付箋 i202612100222109ob | 2026-12-10 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（ページの頭の注意） | このページは、診断の手引きでも | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（ページの頭の注意） | pjdhiro に起きていることを言葉にした | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-zero） | pjdhiro は、止観を三つのものにたとえています（本文の帰属） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-zero） | 仁は思いやり、義は道徳・規範（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-zero） | 心を静かにしておくと（第一章の結び） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-merge） | 溶け込むは、まさにこれだと思います（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-81） | 有効と思うものは、いくつかあります（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-81） | 日本語で読める本の中では（本と使い分けの箇条） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-81） | 心を理解し分析する見方と（本と使い分けの箇条） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-81） | pjdhiro は、出来事を、リソのエニアグラムの 81 の状況と（本文の帰属） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-81） | 分析の精度は詰めません（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-81） | 分析を細かくしても、問題解決には（同じカードの箇条） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | だから、記号で情報処理するだけでは（記号で分けるだけでは足りないの箇条） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-axes） | 思考も、身体や心の信号が先に処理された（同じ箇条） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-caution） | このページの狙いは（注意の章の頭） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-caution） | お殿様のような権力（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-caution） | 意識せずに自然体でやっていた（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
+| `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-caution） | 我が子が赤ちゃんの時（pjdhiro の見方） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/emotional-processing/READER-emotional-processing.md`（#ep-layers） | 身体の微細な信号の処理（カード） | 発言 2026-06-26 | 2026-12-11 |
 | `pd/knowledge/research/emotional-processing/READER-emotional-processing.md`（#ep-layers） | 心の働きを、縦に積み上がった層としても見ています | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/emotional-processing/READER-emotional-processing.md`（#ep-layers） | 言葉の層を整えるだけでは、その乱れは収まらない | 発言 2026-12-11 | 2026-12-11 |
