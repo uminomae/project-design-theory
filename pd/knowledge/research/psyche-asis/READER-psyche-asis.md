@@ -7,7 +7,7 @@
 <p>このページは、pjdhiro の素朴体験論です。扱うのは、高尚な能力ではなく、日々の暮らしで使う、人類に普遍の能力です。言葉では記述しきれないので、群盲象を評すように、東洋の忍術の書、西洋の精神医学や臨床心理学の研究、幼児の育ちを願うアニメの歌の三つから照らすと、同じものが重なって見えます。<!--出どころ:decisions 2026-12-11--></p>
 </div>
 
-<div class="reader-lead" id="pa-aim"><span class="reader-lead__label">狙い</span>
+<div class="reader-lead" id="pa-aim"><span class="reader-lead__label">広がり</span>
 <p>心の分析のようで、認知や知識、流れる記号や情報の処理にも関わる話です。何を信じて分かったことにしているか、という問い（<a href="knowledge-trust.html">知への信頼とは</a>）にもつながります。<!--出どころ:decisions 2026-12-11--></p>
 </div>
 
