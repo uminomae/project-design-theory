@@ -63,6 +63,19 @@ pjdhiro は、止観を三つのものにたとえています。<!--黒板の�
 - **黒板**：背景が一定なので、白い線が目立つ
 - **静かな海面**：一か所だけ立った白波にも、すぐ気づける
 
+### 土台は、メタ認知
+
+pjdhiro は、この分析の土台を、メタ認知に置いています。<!--出どころ:発言 2026-12-10-->
+
+- まず、自分の現状を分析するように、意識して観る（メタ認知）
+- その上で、起きていることを、知的に、記号・情報・知識として扱う
+
+pjdhiro は、メタ認知を、次のように見ています。<!--出どころ:発言 2026-12-10-->
+
+- 発達の段階で違う、自己の対象化のスキルが、すなわちメタ認知
+- 感情を指さすには、ある程度の対象化のスキルが要る
+- 止観で鍛えられ、止観で認知する
+
 <details><summary>忍術では</summary>
 
 <strong>pjdhiro の見方：</strong>止観と忍術の正心は、似ていると解釈しています。私欲も指させると、心の曇りが分かります。その欲という曇りを取り除けると、可能になる問題解決の方法があります。<!--出どころ:発言 2026-12-11-->
@@ -97,6 +110,28 @@ pjdhiro は、止観を三つのものにたとえています。<!--黒板の�
 このページでは、見る自分と、見られる考えや感じを分ける所を重ねて見ています。同じものではありません。
 
 出典：[Bernstein, Hadash, Lichtash, Tanay, Shepherd & Fresco (2015)](https://doi.org/10.1177/1745691615594577) *Perspectives on Psychological Science* 10(5):599–617（[PMC の著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC5103165/)で本文を確認。要旨、表 1・表 2、脱中心化と認知的距離化の節）
+
+</details>
+
+<details><summary>臨床では — メンタライジング</summary>
+
+ベイトマンとフォナギーは、メンタライジングを、自分と人を、心の状態から理解していく営みと書いています。この力は、早い時期の人との関係の質に根ざして育ち、強いストレスの下では消えたように見えやすい、とされます。
+
+心の中を指さして見る手立ては、ほかにもあります。
+
+- **認知行動療法**：考えと自分を同じものと見なさなくなる、脱中心化（上の畳み）
+- **感情のラベリング**：感情に名前を付けると、扁桃体の働きが弱まった（リーバーマンたち 2007 年、トーレとリーバーマン 2018 年）
+- **森田療法**：注意を向けるほど感覚が鋭くなることを、森田正馬は精神交互作用と呼んだ。不安を取り除こうとすることが、苦しみを大きくする
+
+このページでは、自己の対象化の力が育ちで違い、強い苦しさの中で働きにくくなる所を重ねて見ています。同じものではありません。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="emotional-processing.html#ep-labeling">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは：感情メタ認知</span><span class="reader-linkcard__sub">感情に名前を付けると何が起きるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
+</a>
+</div>
+
+出典：[Bateman & Fonagy (2010)](https://doi.org/10.1002/j.2051-5545.2010.tb00255.x) "Mentalization based treatment for borderline personality disorder", *World Psychiatry* 9(1):11–15（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2816926/)で確認。p.11、節「What is mentalization?」）／[Lieberman, Eisenberger, Crockett, Tom, Pfeifer & Way (2007)](https://doi.org/10.1111/j.1467-9280.2007.01916.x) *Psychological Science* 18(5):421–428（「感情の処理とは」で本文を確認。[Wayback の記録](https://web.archive.org/web/20130824063625/http://www.scn.ucla.edu/pdf/AL(2007).pdf)）／[Torre & Lieberman (2018)](https://doi.org/10.1177/1754073917742706) *Emotion Review* 10(2):116–124（「感情の処理とは」で本文を確認。[Wayback の記録](https://web.archive.org/web/20220728203644/https://journals.sagepub.com/doi/pdf/10.1177/1754073917742706)）／森田正馬 (1928)『神經質ノ本態及療法』吐鳳堂書店（「不安とは」で本文を確認。[国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/1049833)）
 
 </details>
 
@@ -418,41 +453,6 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 <!--OPEN-->
 
 <a id="pa-axes"></a>五つめは、前の章で分けた要因を、三つの軸のモデルに単純化・抽象化して、扱いやすくすることです。<!--出どころ:発言 2026-12-10-->使うのは、感情の動きを 3D の球でたどる試作の、三つの軸です。出発点は、精神科医の新田信也の精神分析統合理論です。
-
-### <span class="toc-sec"></span>土台は、メタ認知
-
-pjdhiro は、この分析の土台を、メタ認知に置いています。<!--出どころ:発言 2026-12-10-->
-
-- まず、自分の現状を分析するように、意識して観る（メタ認知）
-- その上で、起きていることを、知的に、記号・情報・知識として扱う
-
-pjdhiro は、メタ認知を、次のように見ています。<!--出どころ:発言 2026-12-10-->
-
-- 発達の段階で違う、自己の対象化のスキルが、すなわちメタ認知
-- 感情を指さすには、ある程度の対象化のスキルが要る
-- [止観](#pa-zero)で鍛えられ、止観で認知する
-
-<details><summary>臨床では — メンタライジング</summary>
-
-ベイトマンとフォナギーは、メンタライジングを、自分と人を、心の状態から理解していく営みと書いています。この力は、早い時期の人との関係の質に根ざして育ち、強いストレスの下では消えたように見えやすい、とされます。
-
-心の中を指さして見る手立ては、ほかにもあります。
-
-- **認知行動療法**：考えと自分を同じものと見なさなくなる、脱中心化（一つめの章の畳み）
-- **感情のラベリング**：感情に名前を付けると、扁桃体の働きが弱まった（リーバーマンたち 2007 年、トーレとリーバーマン 2018 年）
-- **森田療法**：注意を向けるほど感覚が鋭くなることを、森田正馬は精神交互作用と呼んだ。不安を取り除こうとすることが、苦しみを大きくする
-
-このページでは、自己の対象化の力が育ちで違い、強い苦しさの中で働きにくくなる所を重ねて見ています。同じものではありません。
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="emotional-processing.html#ep-labeling">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは：感情メタ認知</span><span class="reader-linkcard__sub">感情に名前を付けると何が起きるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
-</a>
-</div>
-
-出典：[Bateman & Fonagy (2010)](https://doi.org/10.1002/j.2051-5545.2010.tb00255.x) "Mentalization based treatment for borderline personality disorder", *World Psychiatry* 9(1):11–15（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2816926/)で確認。p.11、節「What is mentalization?」）／[Lieberman, Eisenberger, Crockett, Tom, Pfeifer & Way (2007)](https://doi.org/10.1111/j.1467-9280.2007.01916.x) *Psychological Science* 18(5):421–428（「感情の処理とは」で本文を確認。[Wayback の記録](https://web.archive.org/web/20130824063625/http://www.scn.ucla.edu/pdf/AL(2007).pdf)）／[Torre & Lieberman (2018)](https://doi.org/10.1177/1754073917742706) *Emotion Review* 10(2):116–124（「感情の処理とは」で本文を確認。[Wayback の記録](https://web.archive.org/web/20220728203644/https://journals.sagepub.com/doi/pdf/10.1177/1754073917742706)）／森田正馬 (1928)『神經質ノ本態及療法』吐鳳堂書店（「不安とは」で本文を確認。[国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/1049833)）
-
-</details>
 
 ### <span class="toc-sec"></span>三つの軸を、ひと続きに読む
 
