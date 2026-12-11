@@ -86,37 +86,37 @@ pjdhiro は、この過程を探ることが、自分を深く理解し成長さ
 
 <details class="ps-sub" id="ep-layers" open data-peek-title="縦に積んで見る：心の層と、通信の七つの層（感情処理とは）"><summary>縦に積んで見る：心の層と、通信の七つの層</summary>
 
-ここまでは、情報処理と感情処理を、横に並べて見てきました。pjdhiro は、心の働きを、縦に積み上がった層としても見ています。いちばん下に、身体や心の信号の層があります。その上で、感情や認知の処理の層が動きます。いちばん上で、思考や言葉や知識の層が動きます。上の層は、下の層が処理した結果の上で動きます。層は、順に起きる段階ではありません。同時に動いています。<!--出どころ:発言 2026-12-11-->
+ここまでは、情報処理と感情処理を、横に並べて見てきました。pjdhiro は、心の働きを、縦に積み上がった層としても見ています。いちばん下に、身体や心の信号の層があります。その上で、感情や認知の処理の層が動きます。いちばん上で、思考や言葉や知識の層が動きます。上の層は、下の層が処理した結果の上で動きます。<!--出どころ:発言 2026-12-11-->
 
 <strong>pjdhiro の見方：</strong>身体の微細な信号の処理。物理層の、低レイヤーの。<!--出どころ:発言 2026-06-26-->
 
-横に並べた二つの処理を、上下の優劣で分けるのではありません。言葉の層は、感情の層が処理した結果も受け取って動く、という積み方です。
+ここでいう上と下は、時間の前後ではありません。どの層も、同時に動いています。横に並べた情報処理と感情処理は、どちらか一方が上の層に当たるのではありません。二つとも、この三つの層の全部を使って動いているのではないでしょうか。
 
 通信の世界には、この積み方とよく似た決まりがあります。ISO と、国連の専門機関 ITU の電気通信標準化部門（ITU-T）が同じ文で定めた OSI 参照モデルは、通信の働きを七つの層に分けています。いちばん下の物理層（第 1 層）は、ビットを送るための物理的なつながりを、機械的・電気的な手段で張り、保ち、解きます。いちばん上のアプリケーション層（第 7 層）は、アプリケーションが通信を使うための、ただ一つの入口です。あいだの層は、すぐ下の層のサービスを使い、すぐ上の層にサービスを渡します。層の中の働きを変えても、ほかの層に響かないように境を引く、というのが、層を分けるときの原則の一つです。
 
-| 心の層（pjdhiro の見方） | このページと研究で近いもの | OSI 参照モデルの層 |
+| 心の層（pjdhiro の見方） | 研究で近いもの | OSI 参照モデルの層 |
 |---|---|---|
-| 思考・言葉・知識 | 情報処理（図の左の列） | アプリケーション層（第 7 層） |
-| 感情や認知の処理 | 感情処理（図の右の列）。研究では、身体の変化の原因を脳が推し量り、感情として読む働き（セスの仮説） | あいだの層（第 2〜6 層） |
+| 思考・言葉・知識 | ― | アプリケーション層（第 7 層） |
+| 感情や認知の処理 | 身体の変化の原因を脳が推し量り、感情として読む働き（セスの仮説） | あいだの層（第 2〜6 層） |
 | 身体や心の信号 | 内受容（身体の内側の変化を感じること） | 物理層（第 1 層） |
 
 似ている所は、二つあります。
 
 一つ目は、上の層からは、下の層の処理が見えないことです。OSI のトランスポート層は、データを確かに届けるための細かなやり方を、上の層から引き受けています。上の層は、届いた結果を受け取って動きます。心理学者のジェームズ・ラッセルは、人は中核感情（快か不快かと、高ぶりの度合いが溶け合った、単純な感じ）の原因に、直接は触れられない、と書きました。だからその感じは、漂う気分として経験されることもあれば、何かのせいにされて経験されることもある、とラッセルは書いています。言葉で考える層には、下の層の処理は見えず、結果だけが届く。この形が似ているのではないでしょうか。
 
-二つ目は、上の層の補いは効いても、下の層の不具合は、その層でしか直らないことです。OSI では、データリンク層が、物理層で起きる誤りを見つけ、場合によっては直します。トランスポート層も、端から端までの誤りを見つけ、回復します。それでも、ケーブルが切れていれば、上の層をどれだけ整えても、データは届きません。心でも、届いた結果を、言葉や知識で読み直すことはできます。けれども、信号の層そのものが乱れているとき、言葉の層を整えるだけでは、その乱れは収まらない、と pjdhiro は見ています。<!--出どころ:発言 2026-12-11-->文字や知識だけでどうにかできる、と思ってしまうのは、この形に当たるのではないでしょうか。感情を言葉と抽象に退いて扱おうとする防衛（知性化）も、この形として読める場合があります。
+二つ目は、上の層の補いは効いても、乱れの元は下の層に残ることです。OSI では、データリンク層が、物理層で起きる誤りを見つけ、場合によっては直します。直せない誤りは、上の層に知らせます。トランスポート層も、端から端までの誤りを見つけ、回復します。けれども、どの層の補いも、物理層の線にのる乱れそのものを静めるわけではありません。心でも、届いた結果を、言葉や知識で読み直すことはできます。けれども、信号の層そのものが乱れているとき、言葉の層を整えるだけでは、その乱れは収まらない、と pjdhiro は見ています。<!--出どころ:発言 2026-12-11-->文字や知識だけでどうにかできる、と思ってしまうのは、この形に当たるのではないでしょうか。感情を言葉と抽象に退いて扱おうとする防衛（知性化）も、この形として読める場合があります。
 
-身体の信号が、感情や認知に効くことは、内受容の研究が扱っています。心理学者のサラ・ガーフィンケルらは、内受容は身体の内側の変化を感じることで、認知や感情と相互に作用する、と書きました。神経科学者のアニル・セスは、感情の中身は、身体の状態の変化が何によって起きたかを、脳が推し量ることで決まる、という仮説を出しています。この推し量りは、本人が意識してする予想ではありません。意識にのぼらない、脳の細かな時間の働きです。内受容の研究は、「[思考・心理・身体知が分けられないところ](inseparable-abilities.html#ia-feeling)」にもあります。
+身体の信号が、感情や認知に効くことは、内受容の研究が扱っています。内受容の研究は、「思考・心理・身体知が分けられないところ」の章「[感情と、身体の内側の感覚](inseparable-abilities.html#ia-feeling)」にまとめてあります。そこで紹介している神経科学者のアニル・セスは、感情の中身は、身体の状態の変化が何によって起きたかを、脳が推し量ることで決まる、という仮説を出しています。この推し量りは、本人が意識してする予想ではありません。意識にのぼらない、脳の細かな時間の働きです。
 
 <details><summary>注 — たとえの限り</summary>
 
-たとえには、限りがあります。OSI の層は、人が設計して境を引いたものです。心の層には、そうした設計図はなく、境もはっきりしません。神経科学者のリサ・フェルドマン・バレットらは、内受容の感じの多くは、脳が身体の状態を先に見込んだもので、上がってくる身体の感覚はそれを抑える役だ、と書いています。心の層では、上の層の見込みが、下の層の信号の読み方に効きます。上から下へは何も戻らない、という積み方ではありません。セス自身も、自分の仮説を支える証拠は、まだ間接だと書いています。ここでの対応は、構造の似た所を示すものです。脳が七つの層で動いている、という主張ではありません。
+たとえには、限りがあります。OSI の層は、人が設計して境を引いたものです。心の層には、そうした設計図はなく、境もはっきりしません。神経科学者のリサ・フェルドマン・バレットらは、内受容の感じの多くは、脳が身体の状態を先に見込んだもので、上がってくる身体の感覚は、その見込みに枠をはめる役だ、と書いています。OSI では、上の層が、下の層の信号の読み方を変えることはありません。心の層は、そこが違います。上の層の見込みが、下の層の信号の読み方に効きます。セス自身も、自分の仮説を支える証拠は、まだ間接だと書いています。ここでの対応は、構造の似た所を示すものです。脳が七つの層で動いている、という主張ではありません。
 
 </details>
 
 <details><summary>出典</summary>
 
-出典：ITU-T Recommendation X.200 (07/1994) | ISO/IEC 7498-1:1994. *Information technology – Open Systems Interconnection – Basic Reference Model: The basic model*（[ITU-T の公開の頁](https://www.itu.int/rec/T-REC-X.200-199407-I/en)から取った PDF で本文照合済。七つの層は 6.1.2〔p.28〕、下の層がサービスを渡すことは 6.1.4・6.1.5〔p.28〕、層の中の変更がほかの層に響かないようにする原則は 6.2.1 の j）〔p.30〕、アプリケーション層がただ一つの入口であることは 7.1.2.1〔p.32〕、トランスポート層が届け方の細部を引き受けることは 7.4.2.1〔p.37〕、端から端までの誤りの検出と回復は 7.4.4.1.1 の e)・f)〔p.39〕、データリンク層が物理層の誤りを見つけ、場合によっては直すことは 7.6.2.2〔p.46〕、物理層の目的は 7.7.2〔p.49〕）。Russell, J. A. ([2003](https://doi.org/10.1037/0033-295x.110.1.145)) Core affect and the psychological construction of emotion. *Psychological Review* 110(1), 145–172（[著者の大学の頁にあった版の Wayback の記録](https://web.archive.org/web/20060908060247/http://www2.bc.edu/~russeljm/publications/psyc-rev2003.pdf)で本文照合済。原因への「direct access」を持たないことは p.145、中核感情の定義は p.147）。Garfinkel, S. N., Seth, A. K., Barrett, A. B., Suzuki, K., & Critchley, H. D. ([2015](https://doi.org/10.1016/j.biopsycho.2014.11.004)) Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness. *Biological Psychology* 104, 65–74（出版社の公開版〔CC BY-NC-ND〕で本文照合済。「Interoception refers to the sensing of internal bodily changes. Interoception interacts with cognition and emotion」は p.65）。Seth, A. K. ([2013](https://doi.org/10.1016/j.tics.2013.09.007)) Interoceptive inference, emotion, and the embodied self. *Trends in Cognitive Sciences* 17(11), 565–573（[サセックス大学の機関リポジトリの版](https://sussex.figshare.com/articles/journal_contribution/23407619)〔CC BY 4.0〕で本文照合済。感情の中身が身体の変化の原因の推論で決まる、は p.567、支える証拠が間接であることは p.569）。Barrett, L. F., & Simmons, W. K. ([2015](https://doi.org/10.1038/nrn3950)) Interoceptive predictions in the brain. *Nature Reviews Neuroscience* 16(7), 419–429（[PMC の著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/)で本文照合済。「interoceptive experience may largely reflect limbic predictions about the expected state of the body that are constrained by ascending visceral sensations」は要旨）。Diehl, M., Chui, H., Hay, E. L., Lumley, M. A., Grühn, D., & Labouvie-Vief, G. ([2014](https://doi.org/10.1037/a0033619)) Change in coping and defense mechanisms across adulthood. *Developmental Psychology* 50(2), 634–648（[PMC の著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC3936469/)で本文照合済。知性化の増加を、感情を言葉と抽象へ退いて扱おうとする、より成熟した防衛の増加と読む所は「Discussion」）。防衛の種類と水準は「[防衛機制とは](defense-mechanisms.html)」にあります。
+出典：ITU-T Recommendation X.200 (07/1994) | ISO/IEC 7498-1:1994. *Information technology – Open Systems Interconnection – Basic Reference Model: The basic model*（[ITU-T の公開の頁](https://www.itu.int/rec/T-REC-X.200-199407-I/en)から取った PDF で本文照合済。七つの層は 6.1.2〔p.28〕、下の層がサービスを渡すことは 6.1.4・6.1.5〔p.28〕、層の中の変更がほかの層に響かないようにする原則は 6.2.1 の j）〔p.30〕、アプリケーション層がただ一つの入口であることは 7.1.2.1〔p.32〕、トランスポート層が届け方の細部を引き受けることは 7.4.2.1〔p.37〕、端から端までの誤りの検出と回復は 7.4.4.1.1 の e)・f)〔p.39〕、データリンク層が物理層の誤りを見つけ、場合によっては直すことは 7.6.2.2〔p.46〕、直せない誤りを上の層に知らせることは 7.6.3.7〔p.47〕、物理層の目的は 7.7.2〔p.49〕）。Russell, J. A. ([2003](https://doi.org/10.1037/0033-295x.110.1.145)) Core affect and the psychological construction of emotion. *Psychological Review* 110(1), 145–172（[著者の大学の頁にあった版の Wayback の記録](https://web.archive.org/web/20060908060247/http://www2.bc.edu/~russeljm/publications/psyc-rev2003.pdf)で本文照合済。原因への「direct access」を持たないことは p.145、中核感情の定義は p.147）。Seth, A. K. ([2013](https://doi.org/10.1016/j.tics.2013.09.007)) Interoceptive inference, emotion, and the embodied self. *Trends in Cognitive Sciences* 17(11), 565–573（[サセックス大学の機関リポジトリの版](https://sussex.figshare.com/articles/journal_contribution/23407619)〔CC BY 4.0〕で本文照合済。感情の中身が身体の変化の原因の推論で決まる、は p.567、支える証拠が間接であることは p.569）。Barrett, L. F., & Simmons, W. K. ([2015](https://doi.org/10.1038/nrn3950)) Interoceptive predictions in the brain. *Nature Reviews Neuroscience* 16(7), 419–429（[PMC の著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC4731102/)で本文照合済。「interoceptive experience may largely reflect limbic predictions about the expected state of the body that are constrained by ascending visceral sensations」は要旨）。Diehl, M., Chui, H., Hay, E. L., Lumley, M. A., Grühn, D., & Labouvie-Vief, G. ([2014](https://doi.org/10.1037/a0033619)) Change in coping and defense mechanisms across adulthood. *Developmental Psychology* 50(2), 634–648（[PMC の著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC3936469/)で本文照合済。知性化の増加を、感情を言葉と抽象へ退いて扱おうとする、より成熟した防衛の増加と読む所は「Discussion」）。防衛の種類と水準は「[防衛機制とは](defense-mechanisms.html)」にあります。
 
 </details>
 
