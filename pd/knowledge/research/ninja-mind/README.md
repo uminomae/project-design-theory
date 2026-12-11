@@ -1,6 +1,6 @@
 # 忍術の伝書に書かれた、心の持ち方
 
-正本は `READER-ninja-mind.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-ninja-mind-template.html`）→ `pd/reader/ninja-mind.html`。工事中（noindex・`creativeWorkStatus: Draft`）。HOME の棚では、心の現状分析手法の子に置いている（置き場の決めは pjdhiro）。
+正本は `READER-ninja-mind.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-ninja-mind-template.html`）→ `pd/reader/ninja-mind.html`。工事中（noindex・`creativeWorkStatus: Draft`）。HOME の棚では、心の現状分析手法の子と、「原典を日本語で読む」の「ほかの原典」の両方に置いている（題は今のまま。置き場の決めは pjdhiro・2026-12-12）。
 
 ## 起点
 
