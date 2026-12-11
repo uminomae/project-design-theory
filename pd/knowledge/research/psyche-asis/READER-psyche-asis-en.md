@@ -113,7 +113,7 @@ This step is only for looking at another person's mind. When looking at one's ow
 
 The book pjdhiro uses:
 
-- The one book used is Riso and Hudson's Japanese edition, *Shinpan Enneagram: Kiso-hen* (tr. Takaoka Yoshiko and Tim McLean, KADOKAWA; <a href="https://www.amazon.co.jp/dp/4041073170">bibliographic record</a>, in Japanese)
+- The one book used is Riso and Hudson's *The Wisdom of the Enneagram* (Bantam, 1999; <a href="https://www.amazon.com/dp/0553378201">bibliographic record</a>). pjdhiro reads its Japanese edition
 
 ### Nine types × nine levels = 81 situations
 
