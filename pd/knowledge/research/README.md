@@ -15,7 +15,7 @@
 
 | ディレクトリ | 内容 |
 |---|---|
-| `trust/` | trust 系の調査・深掘り・インデックス（17ファイル） |
+| `trust/` | 「信頼とは」（副題「分野ごとの言われ方を、並べて見る」・2026-12-11・工事中・noindex・骨組みだけ）。正本は `READER-trust.md`（`pd/reader/trust.html`）。分野ごとの言われ方の地図と照合の状態は `SURVEY-trust-map-20261211.md`、論ごとの照合の記録は `verify-20261211/`。ほかは 2026-03 の LLM の調査・深掘り（二次文献のレビューで、一次の照合を経ていない） |
 | `design-thinking/` | design thinking 系の調査・深掘り・インデックス |
 | `value/` | value 系の調査 |
 | `origin-survey/` | 起源・語源調査 |

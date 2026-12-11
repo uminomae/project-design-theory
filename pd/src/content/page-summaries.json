@@ -1559,6 +1559,19 @@
     }
    ]
   },
+  "reader/trust.html": {
+   "title": "信頼とは",
+   "overview": [
+    {
+     "label": "問い",
+     "text": "信頼とは、何でしょうか。分野ごとに、どう言われてきたのでしょうか。"
+    },
+    {
+     "label": "今の答え",
+     "text": "🚧 工事中"
+    }
+   ]
+  },
   "reader/unsupported-ability-models.html": {
    "title": "広く知られたが、測定で残らなかった分け方",
    "overview": [

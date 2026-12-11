@@ -95,6 +95,7 @@
 | `cognitive-surrender.html` | `knowledge/research/cognitive-surrender/READER-cognitive-surrender.md`（認知の降伏とは・副題「AI の出力を、確かめないまま受け取ること」・2026-12-08・工事中・noindex。AI の出力を確かめないまま受け取る傾向を定義する概念ページ。理解負債の読み物の第十一章から一文とリンクで呼ぶ。HOME の棚「AI 社会への変わり目」に置く） | flow |
 | `information-processing.html` | `knowledge/research/information-processing/READER-information-processing.md`（情報処理とは・副題「感情処理と並んで動く、記号の処理系」・2026-12-10・工事中・noindex・骨組みだけ。感情処理とはと対になる、情報処理を定義する概念ページ。HOME は能力とはの棚の思考とはの隣に置く（能力とはの並びにも）） | flow |
 | `information-processing-patterns.html` | `knowledge/research/information-processing-patterns/READER-information-processing-patterns.md`（情報処理のデザインパターン・副題「記号の面から、処理の型を並べる」・2026-12-10・工事中・noindex・骨組みだけ。情報処理の型を、三つの読み方を同じ重さで並べて解説する読み物。HOME は能力とはの棚の思考とはの隣に置く（能力とはの並びにも）） | flow |
+| `trust.html` | `knowledge/research/trust/READER-trust.md`（信頼とは・副題「分野ごとの言われ方を、並べて見る」・2026-12-11・工事中・noindex・骨組みだけ。信頼が分野ごとにどう定義されてきたかを原典で並べ、輪郭を見る概念ページ。HOME に置くかは決めていない） | flow |
 | `shikan.html` | `knowledge/research/shikan/READER-shikan.md`（止観とは・副題「止と観の来歴と、pjdhiro の止観」〔仮〕・2026-11-25・工事中・noindex。経の二つ一組・天台の智顗・禅・pjdhiro の止観・原典と並べた読み。止観に触れる読み物のリンクを集める置き場） |
 | `einstein-rosen-bridge.html` | `knowledge/research/einstein-rosen-bridge/READER-einstein-rosen-bridge.md`（つながっているのに、通れない橋・2026-11-28・工事中・noindex。「愛は、重力に似ていないか」の 4 章の畳み「橋の先」と、Love駆動開発のワームホールの段から切り出した物理の解説のモジュール） | flow |
 | `looking-closer.html` | `knowledge/research/looking-closer/READER-looking-closer.md`（細かく見ていくと、何が起きるか・2026-11-28・工事中・noindex。「愛は、重力に似ていないか」の 4 章の「電子を細かく見ていくと起きること」と、2 章の寄り道の素粒子の段から切り出したモジュール。ブラックホールの段は重力の井戸とはへ移した） | flow |

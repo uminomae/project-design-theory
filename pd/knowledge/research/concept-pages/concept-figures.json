@@ -343,6 +343,25 @@
       "made_with": null,
       "updated": null,
       "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+    },
+    {
+      "id": "trust-definition",
+      "page": "trust",
+      "anchor": "READER-trust.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "信頼の輪郭を、一枚で見せる（今の答えと一旦の定義が書けてから、見せる一点をそこに合わせて直す）",
+      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「信頼とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページの「今の答え」と「一旦の定義」が言う、信頼の輪郭の一点（このページはまだ骨組みだけで、二つの文は工事中。文が書けるまで、この頼む文は使わない。書けたら、入れる語と形をその文に合わせて書き直す）。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと一旦の定義の言葉だけ。入れてはならない語：信頼を一つの定義に言い切る語、論どうしの優劣を感じさせる語、出典の無い新しい説明。依る正本：pd/knowledge/research/trust/READER-trust.md の冒頭の「今の答え」と、章「信頼を、一旦どう定義するか」。",
+      "inputs": [
+        "READER-trust.md の冒頭の「今の答え」",
+        "READER-trust.md の章「信頼を、一旦どう定義するか」"
+      ],
+      "status": "none",
+      "image": null,
+      "alt": null,
+      "caption": null,
+      "reading": null,
+      "made_with": null,
+      "updated": null,
+      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
     }
   ]
 }

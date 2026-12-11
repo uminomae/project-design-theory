@@ -994,6 +994,14 @@ PAGES = [
         ROOT / "reader/enneagram.html",
         "flow",
     ),
+    (
+        # 信頼とは（工事中・骨組みだけ）。信頼が分野ごとにどう定義されてきたかを原典で並べ、輪郭を見る概念ページ（2026-12-11）。
+        # 地図と照合の記録は knowledge/research/trust/SURVEY-trust-map-20261211.md。HOME に置くかは決めていない
+        ROOT / "knowledge/research/trust/READER-trust.md",
+        ROOT / "scripts/reader-trust-template.html",
+        ROOT / "reader/trust.html",
+        "flow",
+    ),
 ]
 
 # RELEASE-STAGES の段 1 の地図と表（出力 HTML 名 → 種類と JSON）。正本 MD の <!--N:…--> と <!--RELEASE-MAP…--> を
