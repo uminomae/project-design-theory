@@ -450,7 +450,7 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 <div class="reader-lead pa-listen"><span class="reader-lead__label">あわせて聴きたい</span>
 <p>手がかりを見つける魔法</p>
-<p>「ハートにヒント！」石井あみ（『名探偵プリキュア！』）　<a href="https://open.spotify.com/track/7AY6vQnIFQ2S9GwcNLbwjP">Spotify で聴く</a></p>
+<p>「ハートにヒント！」石井あみ（『名探偵プリキュア！』）　<a href="https://open.spotify.com/track/2OEcwcdbntdN2Mv4hB4yJB">Spotify で聴く</a></p>
 </div>
 
 ## pjdhiro は、三つの軸でモデル化する — 力動
