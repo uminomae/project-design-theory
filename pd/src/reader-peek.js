@@ -288,6 +288,11 @@
       footEl.hidden = true;
       titleEl.textContent = a.getAttribute('data-peek-title') || el.getAttribute('data-peek-title') || '';
       var k = document.importNode(el, true);
+      /* data-peek-mark="<id>"：写した中の、その id の所に印を付け、開いたらそこまで送る。
+         周りも読めるよう、指した所を含む一段上を開き、読む人が番号で探せるようにする（2026-12-11・段階の特徴の記述） */
+      var markId = a.getAttribute('data-peek-mark');
+      var mk = markId ? k.querySelector('[id="' + markId.replace(/"/g, '') + '"]') : null;
+      if (mk) mk.classList.add('peek-mark');
       k.removeAttribute('id');
       /* 本文に置かず小窓からだけ開く図（hidden の <figure>）は、写した小窓の中では見せる（2026-12-09・LDD からデザインのフロー） */
       k.hidden = false;
@@ -304,6 +309,7 @@
       document.documentElement.classList.add('peek-open');
       bodyEl.scrollTop = 0;
       dlg.querySelector('.peek__close').focus();
+      if (mk) mk.scrollIntoView({ block: 'center' });
     }).catch(function () { delete remoteCache[key]; location.href = a.href; });
   }
   Array.prototype.forEach.call(document.querySelectorAll('a[data-peek-remote]'), function (a) {

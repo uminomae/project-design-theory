@@ -332,8 +332,10 @@ def basis_ref_cell(ids, stage, data, lang):
         g = sorted([i for i in ids if _aspect(i, items) == key], key=lambda i: nums[i])
         if not g:
             continue
-        links = "・".join(f'<a href="mind-state-words.html#sf-{i}" data-peek-remote>{nums[i]} {items[i]["label"]}</a>'
-                          for i in g)
+        # 小窓には、指した記述の一段上（その段階のその面の記述の全部）を出し、指した記述に印を付ける（data-peek-mark）。
+        # 読む人が、前後を見ながら番号で探して読めるように（2026-12-11・pjdhiro）
+        links = "・".join(f'<a href="mind-state-words.html#sf-{stage}-{key}" data-peek-remote data-peek-mark="sf-{i}">'
+                          f'{nums[i]} {items[i]["label"]}</a>' for i in g)
         lis.append(f'<li><span class="cell-list__k">{ja if lang == "ja" else en}</span>{links}</li>')
     return '<ul class="cell-list cell-list--basis">' + "".join(lis) + "</ul>"
 
@@ -355,18 +357,20 @@ def features_md(data):
         if prov:
             out += [data["features"]["provisional"]["note"], ""]
         # 面を太字の頭にし、記述を一つずつ、番号と見出しを付けた小箇条にする。
-        # 言葉の表の根拠の列が、番号と見出しでこの記述だけを小窓で開く（#sf-<記述の id>）（2026-12-11・pjdhiro）
+        # 面ごとに id を持つ囲み（#sf-<段階>-<面>）に入れ、言葉の表の根拠の列は、その面の全部を小窓で開く（2026-12-11・pjdhiro）
         for key, ja, _ in ASPECTS:
             g = [i for i in _stage_items(data, st["id"]) if i["aspect"] == key]
             n += len(g)
-            if g:
-                out.append(f"- **{ja}**")
+            if g or (key == "fear" and st.get("note")):
+                out += [f'<div class="sf-aspect" id="sf-{st["id"]}-{key}" data-peek-title="{st["ja"]} › {ja}">', "",
+                        f"- **{ja}**"]
                 for i in g:
                     no = nums[i["id"]]
-                    out.append(f'    - <span class="sf-item" id="sf-{i["id"]}" data-peek-title="{st["ja"]}　{no} {i["label"]}">'
+                    out.append(f'    - <span class="sf-item" id="sf-{i["id"]}">'
                                f'<span class="sf-no">{no}</span><b>{i["label"]}</b>　{_compose([i["id"]], data, "ja")}</span>')
-            elif key == "fear" and st.get("note"):
-                out += [f"- **{ja}**", f"    - {st['note']}"]
+                if not g:
+                    out.append(f"    - {st['note']}")
+                out += ["", "</div>", ""]
         out += ["", "</details>", ""]
     if n != len(items):
         raise ValueError(f"段階の特徴の記述の数 {n} が、JSON の記述の数 {len(items)} と合わない")
