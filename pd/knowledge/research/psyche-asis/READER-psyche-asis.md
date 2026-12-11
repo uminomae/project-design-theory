@@ -506,9 +506,8 @@ pjdhiro は、三つの軸を、次のひと続きの流れとして読んでい
 <strong>pjdhiro の例：</strong>弱さが知られることの恐れは、恥不安として予期・警戒され、実際に恥を感じた時には、死を選ぶほどの強い感情になるかもしれません。<!--出どころ:発言 2026-12-10-->
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-emotion">
-<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発：信頼は、感情の中で、どこにあるのか</span><span class="reader-linkcard__sub">悪と弱を、防衛したいものと見る pjdhiro の言葉</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+<a class="reader-linkcard glow-link" href="trust.html#ldd-emotion">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">信頼とは：信頼は、感情の中で、どこにあるのか</span><span class="reader-linkcard__sub">悪と弱を、防衛したいものと見る pjdhiro の言葉</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/trust.html</span></span>
 </a>
 </div>
 
@@ -599,6 +598,9 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 </a>
 <a class="reader-linkcard glow-link" href="knowledge-trust.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">知への信頼とは</span><span class="reader-linkcard__sub">分かったことが、誰を信じて成り立っているかを見直すときに。知識は、人への信頼に乗って流れる</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/knowledge-trust.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="mind-state-words.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか</span><span class="reader-linkcard__sub">同じ言葉が、相手には違う意味で届いていると気づいたときに。同じ言葉が、発達の段階ごとに、どう受け止められるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
 </a>
 </div>
 

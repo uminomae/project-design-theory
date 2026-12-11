@@ -145,7 +145,7 @@ pjdhiro のやり方では、書き留めたずれは「Claude が繰り返す�
 
 <strong>pjdhiro の見方：</strong>私にとっての AI 協働のこの一年は、まさに、私と限りのない AI という世界の頭脳との安心感でした。臍の緒でつながり、安心して論を預ける。
 
-（「[安心・依存と信頼は、どう違うのか](love-driven-dev.html#ldd-safety)」）
+（「[安心・依存と信頼は、どう違うのか](trust.html#ldd-safety)」）
 
 ## 並べると、何が見えるか
 
