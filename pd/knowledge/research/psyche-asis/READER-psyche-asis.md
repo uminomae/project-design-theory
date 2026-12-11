@@ -262,7 +262,10 @@ pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="developmental-stages.html#ds-threat" data-peek-remote>
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">段階ごとの、不安と防衛</span><span class="reader-linkcard__sub">発達の段階ごとに、何が脅威に見え、どう守るかを一枚の表で。小窓で開き、詳しい章へのリンクも付いています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">発達段階とは：段階ごとの、不安と防衛</span><span class="reader-linkcard__sub">発達の段階ごとに、何が脅威に見え、どう守るかを一枚の表で。小窓で開き、詳しい章へのリンクも付いています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html#ds-threat</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="mind-state-words.html#段階の特徴">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか：段階の特徴</span><span class="reader-linkcard__sub">同じ言葉が、発達の段階ごとに、どう受け止められるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html#段階の特徴</span></span>
 </a>
 </div>
 
