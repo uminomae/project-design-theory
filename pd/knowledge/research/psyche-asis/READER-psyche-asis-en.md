@@ -1,0 +1,267 @@
+---
+note: "Short English edition of READER-psyche-asis.md (condensed and translated by Claude on 2026-12-11 from the Japanese version 1.138). It is not a full translation: it keeps the gist, the aim, the notice, the question and current answer, the key points, the five steps with pjdhiro's comparisons, and the essentials of the closing chapter, and leaves out the listening asides, most link cards, most of the folds on ninja books and clinical research, the open questions and the notes on how the page was made (pjdhiro 2026-12-11). This English page is not kept in step with every change to the Japanese page. When it is updated, change the version and date in scripts/reader-psyche-asis-en-template.html. pjdhiro's words are only those already published on the Japanese page; each keeps the same source mark (出どころ) and is translated by Claude. Sources and links are the same as on the Japanese page. Links to pages that do not have an English version point to the Japanese page and say '(in Japanese)'."
+---
+# A Method for Analyzing the Current State of the Mind (in My Case)
+
+<!--文章の決まり：入れ物（id・クラス・印）ごとの文体と組み立ては writing-rules.json（日本語版の決まり。この英語の短い版も、訳す入れ物の行に従う）-->
+
+<div class="reader-lead glow-card" id="pa-gist"><span class="reader-lead__label">In short</span>
+<p>What state is the mind of the person in front of you, or your own mind, in right now? This page describes, as one case, how pjdhiro looks at that.</p>
+<p>This page is pjdhiro's theory from naive personal experience. It deals not with a lofty ability, but with a plain ability that all people share and use in everyday life. Because it cannot be fully described in words, the page lights it from three directions, like the blind men describing an elephant. The same thing appears in Eastern history (books of the ninja arts), when seen with the scientific attitude of the West (research in psychiatry and clinical psychology), and in wishes for the development of young children (anime songs).<!--出どころ:decisions 2026-12-11--></p>
+</div>
+
+<div class="reader-lead"><span class="reader-lead__label">Please note</span>
+<p>This page is neither a guide to diagnosis nor a procedure for judging people. Without understanding why, we are already feeling something and have already become some way. Please use the page as hints for noticing the details of such states, and for separating them out and making them clear.<!--出どころ:発言 2026-12-11--></p>
+</div>
+
+<div class="reader-lead" id="pa-aim"><span class="reader-lead__label">Aim</span>
+<p>It looks like an analysis of the mind, but it also concerns cognition and knowledge, and the processing of the symbols and information that flow. It also connects to the question of what we trust when we count something as understood (<a href="knowledge-trust.html">What Is Trust in Knowledge</a>, in Japanese).<!--出どころ:decisions 2026-12-11--></p>
+</div>
+
+<p class="reader-summary__title">Overview</p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-flow">
+<img src="../assets/img/concept-psyche-asis-flow.svg" alt="Flow chart of the method, with labels in Japanese. Five boxes joined by arrows from left to right: 1 initialize (shikan), 2 merge (self–other boundary; only when looking at another person), 3 match (Enneagram, 81 situations), 4 split into factors (holes, pressure, tolerance), 5 model (evil and weakness, defense and control, self and other). Below, a bracket marks these five as the analysis of the current state, and a dashed box leaves responses to the pages in the related links." loading="lazy">
+</figure>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>How does pjdhiro look at the current state of a person's mind?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+pjdhiro's way lays five ways of looking over one another.
+<ol>
+<li>Initialize: with shikan, set the observer's mind to 0</li>
+<li>Merge: thin the boundary between oneself and the other, and merge into the other. Later, return and look at the two separately</li>
+<li>Match: match events, such as words and actions, against views of personality and development. The axis is the 81 situations made by crossing the Enneagram types and levels. Adult development theory and the classification of personality disorders are used as aids</li>
+<li>Split into factors: split the phenomenon into internal factors, such as the kinds of fear and tolerance, and external factors, such as the environment</li>
+<li>Model: simplify it into the three axes of psychodynamics, to make it easier to handle</li>
+</ol>
+</div>
+
+<details><summary>Key points — initialize, merge, match, split into factors, model, easy to misread</summary>
+
+<div class="tablefit cols-2">
+
+| Way of looking | What to look at |
+|---|---|
+| Initialize | With shikan, set the observer's mind to 0. Look at the difference from there (the places where a 1 has appeared) |
+| Merge | Only when looking at another person. Thin the boundary between oneself and the other, and merge into the other. Something like forming rapport. Merge once, then return later and look at the two separately |
+| Match | Match events, such as words and actions, against views of personality and development. The axis is the 81 situations made by crossing the nine Enneagram types (root fears and fixations) with the nine levels of health within each type. Adult development theory and the classification of personality disorders are used as aids. The close situations are not limited to one. See through the desires and fears that could be called gaps in the mind, including the defenses against them |
+| Split into factors | The core of the analysis. Split the phenomenon into internal factors, such as the kinds of fear (holes one wants to protect) and tolerance, and external factors, such as the environment, and guess the current situation. What is guessed is stated as a guess |
+| Model | Simplify and abstract it into a model of three axes, "evil and weakness", "defense and control" and "self and other", to make it easier to handle |
+| Easy to misread | Reading the five as a procedure. Reading the merging step as needed when looking at oneself too. Reading merging as a fusion with no return. Reading types as kinds of people, and levels as rankings of people. Reading a guessed situation as a fact |
+
+</div>
+
+</details>
+
+## pjdhiro initializes the observer's mind — shikan
+
+<!--OPEN-->
+
+<a id="pa-zero"></a>The first is the observer's preparation, before looking.
+
+In shikan (止観), shi is calming the movements of the mind, and kan is seeing things as they are.
+
+pjdhiro compares shikan to three things.<!--出どころ:発言 2026-12-11-->
+
+- **The C function bzero()**: it fills a region of memory with 0
+- **A blackboard**: the background is uniform, so a white line stands out
+- **A calm sea surface**: even a single whitecap rising in one place is noticed at once
+
+<details><summary>In the ninja arts</summary>
+
+<strong>pjdhiro's view (translated by Claude):</strong>I interpret shikan and seishin (正心, the right mind) in the ninja arts as similar. If you can point even at selfish desire, you can see what is clouding the mind. If that cloud of desire can be removed, some ways of solving problems become possible.<!--出どころ:発言 2026-12-11-->
+
+*Bansenshūkai* (萬川集海), a book that collects the ninja arts, compiled in 1676 according to the National Archives of Japan, places seishin at the root of the arts. Seishin means not using the arts for selfish desire, and as selfish desire fades, the mind becomes clear, like the moon when the clouds have cleared (<a href="https://www.digital.archives.go.jp/item/4465133">description and images of the manuscript</a>, in Japanese; <a href="https://www.digital.archives.go.jp/item/4465135">the seishin volume</a>).
+
+</details>
+
+### Shikan and metacognition
+
+pjdhiro sees shikan and metacognition as fairly close concepts.<!--出どころ:発言 2026-12-11-->
+
+pjdhiro places the foundation of this analysis on metacognition.<!--出どころ:発言 2026-12-10-->
+
+- First, observe one's own state consciously, as if analyzing it
+- Then handle what is happening intellectually, as symbols, information and knowledge
+
+Metacognition is the ability to grasp the movements of one's own mind as an object, as if looking at them from outside. How far one can grasp them differs with the stage of development, pjdhiro sees. Even pointing at one's own feelings needs this ability to some degree. Shikan trains this ability, and within a mind calmed by shikan, one becomes able to notice the movements of one's own mind.<!--出どころ:decisions 2026-12-11-->
+
+When the mind is kept calm, the changes that arise in it become easier to see. When a change can be seen, it gives a clue for guessing what is happening. From the next step on, the page looks with that calmed mind.<!--出どころ:発言 2026-12-11-->
+
+More: [What Is Shikan](shikan.html#sk-pjdhiro) (in Japanese).
+
+## pjdhiro merges into the other — thinning the self–other boundary
+
+<!--OPEN-->
+
+<a id="pa-merge"></a>The second is merging into the other.
+
+<strong>pjdhiro's view (translated by Claude):</strong>With the initialized mind, I thin the boundary between myself and the other, and feel as if fusing with them. I think it is what is called emotional contagion, mother–infant non-separation, transference, or the forming of rapport.<!--出どころ:発言 2026-12-11-->
+
+This step is only for looking at another person's mind. When looking at one's own mind (self-analysis), skip this step and go on to the next.
+
+- First merge, and feel from the other's side
+- Later return, and look at one's own feelings and the other's feelings separately
+- Being able to return after merging is one part of tolerance ("how far one can separate oneself from others", in [what makes up tolerance](#pa-load))
+
+## pjdhiro matches events against personality and development — with the Enneagram as the axis
+
+<!--OPEN-->
+
+<a id="pa-81"></a>The third is matching events, such as words and actions, against views of personality and development.
+
+The book pjdhiro uses:
+
+- The one book used is Riso and Hudson's Japanese edition, *Shinpan Enneagram: Kiso-hen* (tr. Takaoka Yoshiko and Tim McLean, KADOKAWA; <a href="https://www.amazon.co.jp/dp/4041073170">bibliographic record</a>, in Japanese)
+
+### Nine types × nine levels = 81 situations
+
+pjdhiro matches events against the 81 situations of Riso's Enneagram. The close situations are not limited to one.<!--出どころ:発言 2026-12-11-->
+
+<div class="tablefit cols-2">
+
+| Series | What differs |
+|---|---|
+| Nine types | Which weak spot the mind unconsciously tries to protect (the hole one wants to protect) |
+| Nine levels | How strongly one is caught by that protection. The lower the level, the more defensive, reactive and automatic; the higher, the looser. Riso and Hudson call them the Levels of Development |
+
+</div>
+
+### Matching stops at clues
+
+<strong>pjdhiro's view (translated by Claude):</strong>I don't push the precision of the analysis. I am not a doctor, so the purpose is different.<!--出どころ:発言 2026-12-11-->
+
+- Making the analysis finer does not always help to solve problems. Acceptance, inclusion and empathy often seem to work better than analysis and interpretation. This is because in projects, the purpose is more often the other person's long-term change or a short-term response than a diagnosis made the way a doctor would<!--出どころ:発言 2026-12-11-->
+- Neither stage nor personality divides sharply into zero or one. They are spectrums, with degrees of strength. What matching shows is no more than a clue. The response is made so as to cover that range of possibilities<!--出どころ:発言 2026-12-10-->
+
+<details><summary>In the ninja arts</summary>
+
+<strong>pjdhiro's view (translated by Claude):</strong>With the table of 81, I see through the desires and fears that could be called gaps in the mind. Including the defenses against them, I use this for responding and for solving problems. Like the ninja art of mimushi, I look at gaps, but the use is to protect, like a white-hat hacker.<!--出どころ:発言 2026-12-11-->
+
+Mimushi no jutsu (身虫の術), in the Yōnin volume of *Bansenshūkai*, is the art of turning a person who serves the enemy into one's own agent. The book adds that its list of who could be turned is rough, and that one should consider the bottom of the person's heart and decide with care (<a href="https://www.digital.archives.go.jp/item/4351711">images of the manuscript</a>).
+
+</details>
+
+<details><summary>In clinical research — the Enneagram and personality disorders</summary>
+
+Studies that check how the types correspond to personality disorders are still few. A review that looked at 104 independent samples rated the evidence for the reliability and validity of the ways of measuring the types as mixed (Hook and others, 2021). This page uses the Enneagram not for diagnosis, but as a frame for sharing concepts of the mind with others.
+
+Sources: [Hook, Hall, Davis, Van Tongeren & Conner (2021)](https://doi.org/10.1002/jclp.23097) *Journal of Clinical Psychology* 77(4):865–883 (checked in the [abstract on PubMed](https://pubmed.ncbi.nlm.nih.gov/33332604/))
+
+</details>
+
+More: [What Is the Enneagram](enneagram.html) (in Japanese).
+
+## pjdhiro splits the phenomenon into internal and external factors — holes, pressure, tolerance
+
+<!--OPEN-->
+
+<a id="pa-load"></a>The fourth is splitting the phenomenon into internal and external factors. This is the core of the analysis. pjdhiro sees the kinds of fear and tolerance as internal factors, and the environment and the like as external factors. It is similar to the way SWOT analysis looks at the inside and the outside of an organization separately.<!--出どころ:発言 2026-12-10--> After splitting them, one guesses what is happening in the mind now. There are three clues.
+
+<div class="tablefit cols-3">
+
+| Clue | Inside or outside | What it is |
+|---|---|---|
+| Hole | Internal factor | The weak spot the mind unconsciously tries to protect. A kind of fear. The types in the previous step differ in which hole they guard most strongly |
+| Tolerance | Internal factor | Not one single power, but many things layered together (pjdhiro's view) |
+| Pressure | External factor | A load that falls on the mind from the environment, like stress |
+
+</div>
+
+### What makes up tolerance
+
+pjdhiro lists things such as these.<!--出どころ:発言 2026-12-10-->
+
+- How far one can do shikan
+- How far one can separate oneself from others ([whether one can return after merging](#pa-merge))
+- How strong one's fixations are
+- Physical strength and health
+- Chances to recover, such as family life and hobbies
+
+### Guessing
+
+- Words close to a hole one wants to protect may arrive as something different, even when they are the same words
+- If pressure exceeds tolerance, both the way words are received and the way feelings are handled may lean toward defense
+
+## pjdhiro models with three axes — psychodynamics
+
+<!--OPEN-->
+
+<a id="pa-axes"></a>The fifth is simplifying and abstracting the factors split in the previous step into a model of three axes, to make them easier to handle.<!--出どころ:発言 2026-12-10--> The three axes come from [a prototype that traces the movement of feelings on a 3D sphere](../content/experiments/emotion-sphere.html#visual-trial-title) (in Japanese). Its starting point is the psychoanalytic integration theory of the psychiatrist Shinya Nitta ([his website](https://www.seishin-bunseki.jp/category/2010409.html), in Japanese).
+
+### Reading the three axes as one flow
+
+<strong>pjdhiro's interpretation (translated by Claude):</strong>Evil and weakness are the holes one wants to protect. Not being able to protect them is seen as fear. To protect them, one uses psychological defense mechanisms or healthy control. These are directed toward oneself or toward others.<!--出どころ:発言 2026-12-10-->
+
+<div class="tablefit cols-2">
+
+| Axis | Role in the flow |
+|---|---|
+| Evil and weakness | The holes one wants to protect. They correspond to the holes in the previous step. Not being able to protect them is fear |
+| Defense and control | The means of protecting the holes. Psychological defense mechanisms, or healthy control |
+| Self and other | Where the defense or control is directed. This is different from the direction of an action, and from where one is looking |
+
+</div>
+
+### A comparison with program code
+
+<strong>pjdhiro's comparison (translated by Claude):</strong>In terms of program code, evil and weakness are the parts of the specifications that cannot be removed which are felt to be bad, and the parts felt to be weak. They are not only bad, but they are parts that tend to produce bugs and vulnerabilities. For example, a web server is weaker than a closed system. Defense is processing that gets through the moment, but later builds up or causes trouble for other processes. Healthy control is processing that closes the process on the spot, without letting it build up and without pushing it onto others. When defense becomes excessive and the system stops functioning, it becomes pathology.<!--出どころ:発言 2026-12-11-->
+
+Dividing the mind into specifications and processing in this way lets what looked like one lump be cut into several factors, pjdhiro sees. Because they can be handled symbolically, as knowledge and information, one can come to see them not as someone's fault, but as a struggle of forces inside a mechanism.<!--出どころ:発言 2026-12-11-->
+
+### Dividing by symbols alone is not enough
+
+pjdhiro sees it as follows.<!--出どころ:発言 2026-12-10-->
+
+- For example, defense can also take in the energy of a love-like feeling, called transference. As with love, it cannot be understood just by knowing about it; it is understood by feeling it<!--出どころ:発言 2026-12-11-->
+- So processing information with symbols alone is not enough<!--出どころ:発言 2026-12-11-->
+- Thinking, too, runs on top of signals from the body and mind that have been processed first. In terms of the <a href="emotional-processing.html#ep-layers">OSI reference model</a> (in Japanese) of networking, thinking is the application layer, and it is affected by the processing of signals close to the physical layer<!--出どころ:発言 2026-12-11-->
+- Even when one tries to deal with things through words and knowledge alone, the lower layers may stay unchanged. The defense called intellectualization is one example<!--出どころ:発言 2026-12-11-->
+
+## pjdhiro's aim, and cautions for use
+
+<!--OPEN-->
+
+### What it is for
+
+<a id="pa-caution"></a>The aim of this page is to let readers look, finely separated through pjdhiro's case, at things they do naturally but have not put into words. Noticing even part of it helps development, pjdhiro sees.<!--出どころ:発言 2026-12-11-->
+
+<strong>pjdhiro's view (translated by Claude):</strong>Staying away from power like a feudal lord's, honor like a samurai's and wealth like a merchant's, quietly enduring, and solving problems. I think that is what it is for.<!--出どころ:発言 2026-12-11-->
+
+- When one tries to make it a tool for quickly gaining status or honor, it does not seem to work well. Perhaps because the process of enduring suffering is passed through somewhere along the way<!--出どころ:decisions 2026-12-11-->
+- It seems to fit better in times such as putting the brakes on going too far<!--出どころ:decisions 2026-12-11-->
+- This page can be either medicine or poison<!--出どころ:decisions 2026-12-11-->
+
+### How to face it
+
+<strong>pjdhiro's view (translated by Claude):</strong>When my child was a baby, I was delighted by each bowel movement as if it were a treasure. I think this method of analysis is close to that kind of work.<!--出どころ:発言 2026-12-11-->
+
+- As the ninja book says, for the clouds over the mind to clear, one ends up letting go of selfish desire. That also means accepting what one most wants to avoid, and it requires enduring<!--出どころ:decisions 2026-12-11-->
+
+### How to train
+
+<a id="pa-train"></a><strong>pjdhiro's view (translated by Claude):</strong>To train this way of looking, it is good to actually implement it. That is, things such as:<!--出どころ:発言 2026-12-10-->
+
+- Debugging and refactoring oneself
+- Raising children, and educating
+
+### How to receive this description
+
+<strong>pjdhiro's view (translated by Claude):</strong>It has been 15 years since I began doing consciously what I used to do naturally without being aware of it, what I had simply become. I am writing this while looking back on results that appear over spans of several years. Cause and effect are hard to prove, and I offer this as a hypothesis inferred from the results I looked back on.<!--出どころ:発言 2026-12-11-->
+
+- Words are received differently depending on the stage. So it seems one can only speak through images and comparisons<!--出どころ:decisions 2026-12-11-->
+
+## Related links: pages useful for responding
+
+<!--OPEN-->
+
+<a id="pa-response"></a>For responding after the analysis, there are, for example, accepting, and supporting being with anxiety.<!--出どころ:発言 2026-12-10--> These pages are in Japanese.
+
+- [What Is Anxiety: returning to protection, or continuing to face it](anxiety.html#守りに戻るか向き合い続けるか) (in Japanese)
+- [What Is Emotional Processing](emotional-processing.html#ep-flow-table) (in Japanese)
+- [Interpersonal skills](interpersonal-skills.html) (in Japanese)
+- [What Is Trust in Knowledge](knowledge-trust.html) (in Japanese)
+- [How words are misunderstood depending on the state of the mind](mind-state-words.html) (in Japanese)
+
+The full version of this page, with more on the ninja books and clinical research, is [in Japanese](psyche-asis.html).
