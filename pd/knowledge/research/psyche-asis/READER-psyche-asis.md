@@ -422,19 +422,18 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 </details>
 
-<details><summary>臨床では — ストレス耐性（苦痛耐性）</summary>
+<details><summary>臨床では — 苦痛耐性と、それを支えるもの</summary>
 
-臨床心理学の苦痛耐性（ディストレス・トレランス）の研究は、嫌な状態に耐えられると感じる力と、実際に耐える振る舞いを分けています。概念と測り方には、まだ答えの出ていない問いが多い、とされます。
+何があると耐えられるかを、いくつかの研究が扱っています。
 
-このページの耐性は、いくつもの事柄が重なったもので、一つの尺度では測りません。
+- **苦痛耐性**：嫌な状態に耐えられると感じる力と、実際に耐える振る舞いの二つで捉えます。耐性は、学んできたこと、体のなりたち、環境のストレスに左右されうる、と見込んでいます。ただし、これはこれから確かめる問いとして出されています（Zvolensky ら 2010）
+- **レジリエンス**：逆境から立ち直る力を、特別なものではなく、人に普通にある適応の働きから生まれる、と書きます。支えになるものに、気にかけてくれる大人とのつながりや、自分を調えるスキルを挙げます（Masten 2001。子どもの発達の研究）
+- **愛着**：安心してつながっている人は、ストレスのときにも比較的乱れにくく、苦しさから早く立ち直る、と書きます（Mikulincer と Shaver 2012）
+- **回復**：負荷のあとの回復が不完全なまま続くことが、慢性の不調への大事な道筋になる、と書きます（Geurts と Sonnentag 2006。産業保健の研究）
 
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="negative-capability.html#nc-reading">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">ネガティブ・ケイパビリティとは：名づけの文には、耐える語が無い</span><span class="reader-linkcard__sub">キーツの手紙を原典で読んだページ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/negative-capability.html</span></span>
-</a>
-</div>
+このページでは、耐性に重なる事柄（自他の境・体力や体調・回復の機会など）を、これらと重ねて見ています。同じものではありません。
 
-出典：[Zvolensky, Vujanovic, Bernstein & Leyro (2010)](https://doi.org/10.1177/0963721410388642) *Current Directions in Psychological Science* 19(6):406–410（[PMC7978414](https://pmc.ncbi.nlm.nih.gov/articles/PMC7978414/) の著者稿で本文を確認。要旨・節「Theoretical Framework」「Flexibility and context」）
+出典：[Zvolensky, Vujanovic, Bernstein & Leyro (2010)](https://doi.org/10.1177/0963721410388642) *Current Directions in Psychological Science* 19(6):406–410（[PMC7978414](https://pmc.ncbi.nlm.nih.gov/articles/PMC7978414/) の著者稿で本文を確認。節「Theoretical Framework」と「Developmental origins and processes」）／[Masten (2001)](https://doi.org/10.1037/0003-066X.56.3.227) *American Psychologist* 56(3):227–238（第三者が上げた誌面の写しで本文を確認。p.234）／[Mikulincer & Shaver (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3266769/) *World Psychiatry* 11(1):11–15（PMC の本文で確認。節「The healing effects of attachment security」）／[Geurts & Sonnentag (2006)](https://www.sjweh.fi/article/1053) *Scandinavian Journal of Work, Environment & Health* 32(6):482–492（誌の公開版で本文を確認。要旨と p.483）
 
 </details>
 
