@@ -213,7 +213,6 @@ pjdhiro が使うのは、リソとハドソンの『新版 エニアグラム�
 <strong>pjdhiro の見方：</strong>分析の精度は詰めません。医師ではないので、目的が違います。<!--出どころ:発言 2026-12-11-->
 
 - 分析を細かくしても、問題解決には寄与しません。分析・解釈よりも、受容・包摂・共感のほうが効きます。プロジェクトでは、医師のように診断することが目的ではなく、相手の変容が目的だからです<!--出どころ:発言 2026-12-11-->
-- ある程度のところで、発達の段階や性格の大きな特徴が見えます。それに合わせて、発言し、行動するだけです<!--出どころ:発言 2026-12-10-->
 - 段階も性格も、ゼロかイチかでくっきり分かれるものではなく、スペクトラムで、強弱もあります。照らし合わせて分かるのは、手がかり程度です。その可能性の範囲をカバーするように対処します<!--出どころ:発言 2026-12-10-->
 
 <!--FIGURE:enneagram-9x9-->
@@ -222,6 +221,13 @@ pjdhiro が使うのは、リソとハドソンの『新版 エニアグラム�
 
 - いま、どの恐れが強く出ているか
 - その囚われが、どのくらい強いか（どのレベルか）
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="enneagram.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/enneagram.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">エニアグラムとは</span><span class="reader-linkcard__sub">九つの型の根の恐れと根の願い、九つのレベルの名前、研究と出どころ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/enneagram.html</span></span>
+</a>
+</div>
 
 <details><summary>忍術では</summary>
 
@@ -236,13 +242,6 @@ pjdhiro が使うのは、リソとハドソンの『新版 エニアグラム�
 （<a href="https://www.digital.archives.go.jp/item/4351711">陽忍の巻の写本の画像</a>）
 
 </details>
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="enneagram.html">
-<img class="reader-linkcard__thumb" src="../assets/ogp/enneagram.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">エニアグラムとは</span><span class="reader-linkcard__sub">九つの型の根の恐れと根の願い、九つのレベルの名前、研究と出どころ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/enneagram.html</span></span>
-</a>
-</div>
 
 <details><summary>臨床では — エニアグラムとパーソナリティ障害</summary>
 
