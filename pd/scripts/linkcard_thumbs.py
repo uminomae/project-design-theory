@@ -10,9 +10,15 @@
   カードの絵をそれに替える（絵が無ければ足す）。行き先に og:image が無ければ触らない。
 - python3 -I pd/scripts/linkcard_thumbs.py --check：pd/ の公開ページの全カードを見て、
   行き先の og:image と絵が違うカードを挙げ、一つでもあれば 1 で終わる（check.sh が呼ぶ）。
+- python3 -I pd/scripts/linkcard_thumbs.py --check-titles：ページの中の章・節（href の #アンカー）を指す
+  カードは、題を「ページ名：章名」（英語のページは「Page: Section」）にし、URL の行も #アンカー まで書く
+  （2026-12-11）。ページの頭を指すカード（アンカー無し、または見出しがページの題に含まれるアンカー）は
+  ページ名だけのまま。決まりに合わないカードを挙げ、一つでもあれば 1 で終わる（check.sh が呼ぶ）。
+  章名の文は見ない（見出しの本題だけを取ってよい）。
 """
 from __future__ import annotations
 
+import html
 import os
 import re
 import sys
@@ -95,7 +101,107 @@ def check() -> int:
     return 1 if bad else 0
 
 
+ROOT = PD.parent
+TITLE = re.compile(r'reader-linkcard__title">(.*?)</span>', re.S)
+URL = re.compile(r'reader-linkcard__url">(.*?)</span>', re.S)
+
+
+def _target_any(page: Path, href: str) -> Path | None:
+    """_target に加え、pd/ の外に出す cs・as・ks（公開では /cs/ など）も引く。"""
+    t = _target(page, href)
+    if t:
+        return t
+    if re.match(r"^[a-z]+:", href) or href.startswith("//"):
+        return None
+    path = href.split("#", 1)[0]
+    if not path:
+        return page
+    t = (page.parent / path).resolve()
+    try:
+        rel = t.relative_to(PD)
+    except ValueError:
+        return None
+    if rel.parts and rel.parts[0] in ("cs", "as", "ks"):
+        t = ROOT / rel
+        if t.is_dir():
+            t = t / "index.html"
+        return t if t.exists() else None
+    return None
+
+
+def _page_name(text: str) -> str:
+    m = re.search(r"<title>(.*?)</title>", text, re.S)
+    s = html.unescape(m.group(1)).strip() if m else ""
+    return re.split(r"\s*[|｜]\s*Project Design|\s+—\s+pjdhiro", s)[0].strip()
+
+
+def _plain(s: str) -> str:
+    return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
+
+
+def _anchor_heading(text: str, aid: str) -> str | None:
+    """アンカーの見出しの文。h・summary・data-peek-title・中の最初の見出し。取れなければ None。"""
+    i = text.find(f'id="{aid}"')
+    if i < 0:
+        return None
+    s = text.rfind("<", 0, i)
+    end = text.find(">", i)
+    tag = re.match(r"<(\w+)", text[s:]).group(1)
+    peek = re.search(r'data-peek-title="([^"]*)"', text[s:end + 1])
+    if re.fullmatch(r"h[1-6]|summary", tag):
+        return _plain(text[end + 1:text.find(f"</{tag}>", end)])
+    if peek:
+        return html.unescape(peek.group(1))
+    if tag == "a" and text[end + 1:end + 5] == "</a>":
+        # 文の中に打ったアンカーは、それを含む節の見出し（直前の h・summary）
+        heads = list(re.finditer(r"<(h[2-6]|summary)[^>]*>(.*?)</\1>", text[:s], re.S))
+        heads = [h for h in heads if _plain(h.group(2)) not in ("出典", "詳しく")]
+        return _plain(heads[-1].group(2)) if heads else ""
+    m = re.search(r"<(h[2-6]|summary)[^>]*>(.*?)</\1>", text[end + 1:end + 1500], re.S)
+    return _plain(m.group(2)) if m else ""
+
+
+def check_titles() -> int:
+    pages = sorted(PD.glob("reader/*.html")) + [PD / "index.html"] + sorted(PD.glob("content/**/*.html"))
+    pages += sorted(p for d in ("cs", "as", "ks") for p in (ROOT / d).glob("**/*.html"))
+    bad = []
+    for p in pages:
+        text = p.read_text(encoding="utf-8")
+        for m in CARD.finditer(text):
+            href = m.group(2)
+            if "#" not in href:
+                continue
+            aid = html.unescape(href.split("#", 1)[1])
+            target = _target_any(p.resolve(), href)
+            where = f"{p.relative_to(ROOT)} → {href}"
+            if not target:
+                bad.append(f"{where}：行き先が無い")
+                continue
+            ttext = target.read_text(encoding="utf-8")
+            head = _anchor_heading(ttext, aid)
+            if head is None:
+                bad.append(f"{where}：行き先にアンカーが無い")
+                continue
+            name = _page_name(ttext)
+            if head and (head in name or re.match(r"<h1\b", ttext[ttext.rfind("<", 0, ttext.find(f'id="{aid}"')):])):
+                continue  # ページの題を指すアンカーは、ページの頭と同じに扱う
+            title = _plain(TITLE.search(m.group(4)).group(1))
+            url = _plain(URL.search(m.group(4)).group(1))
+            sep = ": " if p.name.endswith("-en.html") else "："
+            if not (title.startswith(name + sep) and len(title) > len(name + sep)):
+                bad.append(f"{where}：題「{title}」→「{name}{sep}{head or '章名'}」の形に")
+            if not url.endswith("#" + href.split("#", 1)[1]) and not url.endswith("#" + aid):
+                bad.append(f"{where}：URL の行「{url}」→ #{aid} まで書く")
+    for b in bad:
+        print("   " + b)
+    if bad:
+        print("   章を指すカードは、題を「ページ名：章名」に、URL の行を #アンカー まで書く。読み物は正本の READER-*.md を直す")
+    return 1 if bad else 0
+
+
 if __name__ == "__main__":
     if sys.argv[1:] == ["--check"]:
         sys.exit(check())
-    sys.exit("使い方: python3 -I pd/scripts/linkcard_thumbs.py --check")
+    if sys.argv[1:] == ["--check-titles"]:
+        sys.exit(check_titles())
+    sys.exit("使い方: python3 -I pd/scripts/linkcard_thumbs.py --check | --check-titles")

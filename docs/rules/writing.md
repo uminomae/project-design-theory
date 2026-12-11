@@ -136,6 +136,7 @@
    誰の言葉かの断り（「「pjdhiro の見方」が本人の言葉です」など）と、作り方の説明は置かない。誰の言葉かはカードの見出しで分かり、作り方は巻末か「このページについて」に任せる。ページ特有の事情は、四行に混ぜず 5 の注記に置く。英語のページは同じ形を英語で書く（This article is written by an AI (…). Last updated: … ／ Last review: … ／ Status: … ／ Source: … ／ Note: …）。原典の訳のページは文責を「この訳は AI（…）によるものです。」にし、正本は対訳の正本を指す。新しいページは作るときにこの形で置く
 9. OG 画像（og:image・twitter:image）：ページの中に横幅 1200px 以上の画像（図を描いたものを含む）があれば、それを 1200×630 に切り取って `pd/assets/ogp/` に置き、使う。無ければ今までどおり（pjdhiro 2026-12-02）。例外は HOME で、ページに大きな画像は無いが、スライダーを入れる前の頭（Love-Driven Dev — pjdhiro の下に、二段の Project Design）を頭の背景の上で撮った `pd/assets/ogp/home.jpg` を置く（pjdhiro 2026-12-05）。og:site_name は pd のページ全部で「Project Design - pjdhiro」（HOME の頭の見える順）にし、誰のサイトかがシェアのカードと検索の一覧でも見えるようにする。サイト名はドメインの根（uminomae.github.io）の WebSite の名から取られるので、根も同じ名にそろえる（pjdhiro 2026-12-05）
 10. 公開ページから Spotify と YouTube へ張るときは、文字のリンクでなく埋め込み（公式の埋め込みのプレイヤー）にする。ページを離れずに聴ける・見られるようにするため（2026-12-11）。
+11. リンクのカード（`reader-linkcard`）で、ページの中の章・節（`href` の `#アンカー`）を指すものは、題を「ページ名：章名」（英語のページは「Page: Section」）にし、URL の行も `…/xxx.html#アンカー` まで書く。カードから、ページの中の章を指していることが分かるようにするため。ページ名は行き先の `<title>` のサイト名の前、章名は行き先の見出し（h・summary・`data-peek-title`）の本題。ページの頭を指すカード（アンカー無し、またはページの題を指すアンカー）はページ名だけのまま。ガイド文は変えない。`python3 -I pd/scripts/linkcard_thumbs.py --check-titles`（check.sh が呼ぶ）が見る（2026-12-11）。
 
 ## 7. 既存の理論を扱うとき
 

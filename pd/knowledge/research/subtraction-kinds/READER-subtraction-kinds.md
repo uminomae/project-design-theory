@@ -120,7 +120,7 @@ sin(x + π) = −sin x なので、二つを足すと、どの x でも sin x + 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../ks/#ks-subtraction">
 <img class="reader-linkcard__thumb" src="../assets/thumbs/project-design.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">欠損駆動思考</span><span class="reader-linkcard__sub">章「「私は引き算をしていた。数直線の外で。」」で、欠損を、一本の数直線の上の引き算でなく、いろんな引き算で見ています。</span><span class="reader-linkcard__url">project-design-theory/ks/</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">欠損駆動思考：「私は引き算をしていた。数直線の外で。」</span><span class="reader-linkcard__sub">章「「私は引き算をしていた。数直線の外で。」」で、欠損を、一本の数直線の上の引き算でなく、いろんな引き算で見ています。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ks/#ks-subtraction</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="rotation-multiplication.html">
 <img class="reader-linkcard__thumb" src="../assets/thumbs/project-design.jpg" alt="" width="720" height="378" loading="lazy">

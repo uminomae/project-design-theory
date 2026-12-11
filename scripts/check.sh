@@ -26,6 +26,8 @@ run "pd：repo をまたぐ URL" bash -c 'cd pd && bash scripts/check-cross-repo
 run "pd：読み物の内部アンカー" bash -c 'cd pd && node scripts/reader-anchor-check.mjs'
 # リンクのカードの絵が、行き先の og:image と同じか（pd/scripts/linkcard_thumbs.py・2026-12-11）
 run "pd：リンクのカードの絵が行き先の og と同じ" python3 -I pd/scripts/linkcard_thumbs.py --check
+# 章を指すリンクのカードは、題を「ページ名：章名」に、URL の行を #アンカー まで書く（2026-12-11）
+run "pd：章を指すカードの題と URL の行" python3 -I pd/scripts/linkcard_thumbs.py --check-titles
 # 「進化的な愛」の対訳の冒頭の一覧「引いている文献の訳」が、訳の本文のリンク・訳のページからの戻りのリンクと、
 # 同じページを同じ順で指しているか（#175。一覧は手で書くので、足し忘れて 15 本ずれた・2026-11-25・付箋 i20261125055644z8c）。
 run "pd：進化的な愛の引いている文献の訳の一覧" python3 -I pd/scripts/cited-translations-check.py

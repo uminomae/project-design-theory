@@ -151,7 +151,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="personality.html#パーソナリティ障害の分け方も型から重さと特性へ">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">性格とは</span><span class="reader-linkcard__sub">型で分ける見方と特性で測る見方、パーソナリティ障害の分け方（DSM-5 の十の型と ICD-11 の重さと特性）を見ます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/personality.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">性格とは：パーソナリティ障害の分け方も、型から重さと特性へ</span><span class="reader-linkcard__sub">型で分ける見方と特性で測る見方、パーソナリティ障害の分け方（DSM-5 の十の型と ICD-11 の重さと特性）を見ます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/personality.html#パーソナリティ障害の分け方も型から重さと特性へ</span></span>
 </a>
 </div>
 
@@ -292,10 +292,10 @@ pjdhiro は、リソのエニアグラムを実践でどう使ってきたので
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="protected-holes.html#発達段階と発達のレベルリソはどこが違うか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れの種類とは</span><span class="reader-linkcard__sub">型とレベルを掛けて、いまの心の状態を見直します。「発達段階」と「発達のレベル（リソ）」の違いの表もあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/protected-holes.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れの種類とは：「発達段階」と「発達のレベル（リソ）」は、どこが違うか</span><span class="reader-linkcard__sub">型とレベルを掛けて、いまの心の状態を見直します。「発達段階」と「発達のレベル（リソ）」の違いの表もあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/protected-holes.html#発達段階と発達のレベルリソはどこが違うか</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="fear-stages-personality.html#掛け合わせて見る三つのページ">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、発達段階と性格をつないでみる</span><span class="reader-linkcard__sub">型と障害の似かたと、レベルの見方を、恐れでつなぐ足場にしています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、発達段階と性格をつないでみる：掛け合わせて見る三つのページ</span><span class="reader-linkcard__sub">型と障害の似かたと、レベルの見方を、恐れでつなぐ足場にしています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html#掛け合わせて見る三つのページ</span></span>
 </a>
 </div>
 
