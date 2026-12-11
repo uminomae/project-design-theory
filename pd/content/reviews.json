@@ -523,6 +523,15 @@
         "version": "1.002"
       }
     ],
+    "ninja-mind.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-11",
+        "commit": "a5651af5fc08a3ea7507b19391fd190e179c5e44",
+        "version": "1.002",
+        "model": "ChatGPT（gpt-6.2-sol）"
+      }
+    ],
     "no-road-ahead.html": [
       {
         "kind": "ai",
