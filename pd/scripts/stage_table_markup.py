@@ -144,6 +144,7 @@ def _page_title(page):
 FEATURES = "<!--STAGE-FEATURES-->"
 WORD = re.compile(r"<!--WORD-TABLE:([a-z0-9-]+)-->")
 FEATURES_URL = "mind-state-words.html#stage-features"
+COMMON_NOTE = "段階の上下は、優劣ではありません"
 
 TXT = {
     "ja": {"stage": "段階", "notes": "詳しく — {title}の表について", "page": "「[{t}]({p}.html)」の表です。",
@@ -152,6 +153,16 @@ TXT = {
     "en": {"stage": "Stage", "notes": "More — about the table of {title}", "page": "The table on [{t}]({p}.html).",
            "features": None},
 }
+
+
+def reading_cell(text, lang):
+    """推測の列：一行に二つ以上の文があれば、文を消さずにセルの中の箇条に割る（2026-12-11・pjdhiro・まとめのページの組み直し）"""
+    if lang != "ja":
+        return text
+    parts = [x.strip() for x in re.split(r"。", text) if x.strip()]
+    if len(parts) < 2:
+        return text
+    return '<ul class="cell-list">' + "".join(f"<li>{html.escape(x, quote=False)}</li>" for x in parts) + "</ul>"
 
 
 def _row(cells):
@@ -171,8 +182,10 @@ def word_table_md(wid, data):
     return word_block(wid, data)[1]
 
 
-def word_block(wid, data):
-    """(表の前の文, 表, 表の後の文) を返す"""
+def word_block(wid, data, short=False):
+    """(表の前の文, 表, 表の後の文) を返す。
+    short（まとめのページ）：根拠の列を面の名と頁に縮め、押すと段階の特徴のその段階を小窓で開く。
+    同じページの上に段階の特徴が全文あるので、同じ記述を二度全文で出さない（2026-12-11・pjdhiro）"""
     words = {x["id"]: x for x in data["words"]}
     w = words[wid]
     lang = w["lang"]
@@ -184,7 +197,8 @@ def word_block(wid, data):
         ref_basis = {row["stage"]: set(readings[row["reading"]]["basis"]["items"]) for row in words[ref]["rows"]}
         lines = [_row([TXT[lang]["stage"], w["heads"]["reading"]]), "|---|---|"]
     else:
-        lines = [_row([TXT[lang]["stage"], w["heads"]["basis"], w["heads"]["reading"]]), "|---|---|---|"]
+        bh = w["heads"]["basis"] + ("（面と頁）" if short else "")
+        lines = [_row([TXT[lang]["stage"], bh, w["heads"]["reading"]]), "|---|---|---|"]
     extra = []
     for row in w["rows"]:
         r = readings[row["reading"]]
@@ -193,12 +207,13 @@ def word_block(wid, data):
         label = _stage_label(row, stages[row["stage"]], lang)
         ids = r["basis"]["items"]
         if ref:
-            lines.append(_row([label, r["text"]]))
+            lines.append(_row([label, reading_cell(r["text"], lang)]))
             if not set(ids) <= ref_basis.get(row["stage"], set()):
                 # 根拠の表の同じ行に無い記述から推測した行は、根拠を表の下に書き出す
                 extra.append(f"- {label}：{basis_cell(ids, data, lang)}")
         else:
-            lines.append(_row([label, basis_cell(ids, data, lang), r["text"]]))
+            basis = basis_ref_cell(ids, row["stage"], data, lang) if short else basis_cell(ids, data, lang)
+            lines.append(_row([label, basis, reading_cell(r["text"], lang)]))
     lead = ""
     if ref:
         rw = words[ref]
@@ -245,6 +260,11 @@ def _pp(page):
 
 def _compose(ids, data, lang):
     """記述の文だけから組む。頁が同じ記述が続くときは、頁を終わりに一度だけ書く"""
+    return ("。" if lang == "ja" else ". ").join(_compose_parts(ids, data, lang))
+
+
+def _compose_parts(ids, data, lang):
+    """_compose の部品：頁ごとに、記述の文と頁を一つの句にして並べる（段階の特徴の小箇条に使う・2026-12-11）"""
     items = {it["id"]: it for it in data["items"]}
     sep = "。" if lang == "ja" else ". "
     groups = []
@@ -263,7 +283,7 @@ def _compose(ids, data, lang):
         short = data["sources"][source]["short"] if lang == "ja" else data["sources"][source].get("short_en", "")
         ref = (short + " " if short else "") + _pp(page)
         parts.append(sep.join(texts) + (f"（{ref}）" if lang == "ja" else f" ({ref})"))
-    return sep.join(parts)
+    return parts
 
 
 def _aspect(i, items):
@@ -284,6 +304,26 @@ def basis_cell(ids, data, lang):
     return ("。" if lang == "ja" else ". ").join(out)
 
 
+def basis_ref_cell(ids, stage, data, lang):
+    """まとめのページの根拠の列：面の名と頁だけにし、段階の特徴のその段階の畳みを小窓で開くリンクにする"""
+    items = {it["id"]: it for it in data["items"]}
+    out = []
+    for key, ja, en in ASPECTS:
+        g = [i for i in ids if _aspect(i, items) == key]
+        if not g:
+            continue
+        refs = []
+        for i in g:
+            it = items[i]
+            short = data["sources"][it["source"]]["short"]
+            r = (short + " " if short else "") + _pp(it["page"])
+            if r not in refs:
+                refs.append(r)
+        out.append((ja if lang == "ja" else en) + "（" + "・".join(refs) + "）")
+    return (f'<a href="mind-state-words.html#stage-features-{stage}" data-peek-remote>'
+            + "／".join(out) + "</a>")
+
+
 def features_md(data):
     """段階の特徴。記述（items）を段階ごとに、面ごとの箇条で全部並べる。表にしない（面が八つあり、
     表では列が細くて読みにくい。2026-12-05・pjdhiro）。小窓で呼べるよう id を持つ囲みに入れる。
@@ -293,16 +333,22 @@ def features_md(data):
     out = []
     n = 0
     for st in data["stages"]:
-        out += [f'<details class="acc stage-features__fold" id="stage-features-{st["id"]}">'
-                f'<summary>{st["ja"]}</summary>', ""]
+        prov = st["id"] in data["features"].get("provisional", {}).get("stages", [])
+        tag = ' <span class="msw-tag">暫定</span>' if prov else ""
+        out += [f'<details class="acc stage-features__fold" id="stage-features-{st["id"]}" data-peek-title="{st["ja"]}">'
+                f'<summary>{st["ja"]}{tag}</summary>', ""]
+        if prov:
+            out += [data["features"]["provisional"]["note"], ""]
+        # 面を太字の頭にし、記述を頁ごとの小箇条に分ける（2026-12-11・pjdhiro）
         for key, ja, _ in ASPECTS:
             g = sorted([i for i in items if i["stage"] == st["id"] and i["aspect"] == key],
                        key=lambda i: int(re.split(r"[–・,]", i["page"])[0]))
             n += len(g)
             if g:
-                out.append(f"- {ja}：{_compose([i['id'] for i in g], data, 'ja')}")
+                out.append(f"- **{ja}**")
+                out += [f"    - {x}" for x in _compose_parts([i['id'] for i in g], data, 'ja')]
             elif key == "fear" and st.get("note"):
-                out.append(f"- {ja}：{st['note']}")
+                out += [f"- **{ja}**", f"    - {st['note']}"]
         out += ["", "</details>", ""]
     if n != len(items):
         raise ValueError(f"段階の特徴の記述の数 {n} が、JSON の記述の数 {len(items)} と合わない")
@@ -415,24 +461,30 @@ def summary_md(data, used=None):
         out += [f'<details {attrs}><summary><span class="msw-head">{w["title"]}'
                 f'<span class="msw-meta">{host}・{nrows} 段階・最終更新 {updated}</span></span></summary>', "",
                 f'<div id="msw-word-{wid}" data-peek-title="{w["title"]}">', ""]
+        # 載っているページ・小窓で開いているページを、ラベル付きの一行に（最終更新は見出しにあるので置かない・2026-12-11）
         meta = []
         concept = concepts.get(wid)
         pk = [p for p in peeks.get(wid, []) if p not in on]
         if on:
             here = "・".join(_link(p, titles) + ("（概念ページ）" if concept and concept[0] == p else "") for p in on)
-            meta.append(f"載っているページ：{here}。")
+            meta.append(f'<span class="msw-where__k">載っている</span>{here}')
         if concept and concept[0] not in on:
-            meta.append(f"概念ページ：{_link(concept[0], {concept[0]: concept[1]})}。")
+            meta.append(f'<span class="msw-where__k">概念ページ</span>{_link(concept[0], {concept[0]: concept[1]})}')
         if pk:
-            meta.append("小窓で開いているページ：" + "・".join(_link(p, titles) for p in pk) + "。")
-        meta.append(f"最終更新：{updated}。")
-        out += ['<p class="msw-where">' + "<br>".join(_md_links(m) for m in meta) + "</p>", ""]
-        lead, table, extra = word_block(wid, data)
+            meta.append('<span class="msw-where__k">小窓</span>' + "・".join(_link(p, titles) for p in pk))
+        if meta:
+            out += ['<p class="msw-where">' + "｜".join(_md_links(m) for m in meta) + "</p>", ""]
+        lead, table, extra = word_block(wid, data, short=True)
         out += ([lead, ""] if lead else []) + ['<div class="tablefit ks-stack">', "", table, "", "</div>", ""]
         if extra:
             out += [extra, ""]
-        for n in _notes(w):
-            out += [n, ""]
+        # 特記事項は閉じた畳みに。どの言葉にも出る断り（優劣でない・段階の特徴への案内）は、ページの頭に一度だけ置くので外す（2026-12-11）
+        notes = [n for n in w.get("notes", []) if not n.startswith(COMMON_NOTE)]
+        if notes:
+            out += ['<details class="msw-notes"><summary>この表について</summary>', ""]
+            for n in notes:
+                out += [n, ""]
+            out += ["</details>", ""]
         out += ["</div>", "", "</details>", ""]
     return "\n".join(out)
 

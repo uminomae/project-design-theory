@@ -5094,7 +5094,14 @@
   },
   "features": {
     "title": "段階の特徴",
-    "about": "段階の特徴は、items の記述を段階ごとに、面ごとの箇条で全部並べて組む（文を持たない。表にしない・2026-12-05）。面の名と並びは stage_table_markup.py の ASPECTS。"
+    "about": "段階の特徴は、items の記述を段階ごとに、面ごとの箇条で全部並べて組む（文を持たない。表にしない・2026-12-05）。面の名と並びは stage_table_markup.py の ASPECTS。",
+    "provisional": {
+      "stages": [
+        "construct-aware",
+        "unitive"
+      ],
+      "note": "この段階の記述は、当たる人が少なく、文章完成の検査に拠るため、戦略家までより暫定的なものだ、と著者は断っています（p.74）。"
+    }
   },
   "words": [
     {
