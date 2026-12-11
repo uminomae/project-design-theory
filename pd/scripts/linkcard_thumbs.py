@@ -21,6 +21,7 @@ from __future__ import annotations
 import html
 import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -163,7 +164,10 @@ def _anchor_heading(text: str, aid: str) -> str | None:
 
 def check_titles() -> int:
     pages = sorted(PD.glob("reader/*.html")) + [PD / "index.html"] + sorted(PD.glob("content/**/*.html"))
-    pages += sorted(p for d in ("cs", "as", "ks") for p in (ROOT / d).glob("**/*.html"))
+    # cs・as・ks は git に入っているものだけ（手元だけの素材の HTML は見ない）
+    listed = subprocess.run(["git", "-C", str(ROOT), "ls-files", "--", "cs/*.html", "as/*.html", "ks/*.html"],
+                            capture_output=True, text=True).stdout.split()
+    pages += [ROOT / f for f in sorted(listed)]
     bad = []
     for p in pages:
         text = p.read_text(encoding="utf-8")
