@@ -440,7 +440,7 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 <details><summary>このrepoでは — 抱持</summary>
 
-このrepoでは、違和感や問いを、すぐに解かずに持ち続けることを「[抱持](holding.html)」と呼んできました。
+圧がかかっていても、違和感や問いを、すぐに答えを出して片づけずに持ち続けられること。このrepoでは、それを「[抱持](holding.html)」と呼んできました。圧が耐性を超えると、抱えておけずに、早く白黒をつけたくなる、と読めます。<!--出どころ:decisions 2026-12-11-->
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="holding.html#ho-support">
