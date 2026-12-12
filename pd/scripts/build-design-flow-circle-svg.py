@@ -6,6 +6,11 @@
 正本：pd/src/content/design-flow.json（フローの語）・pd/src/content/design-flow-server.json（サーバーの呼び名と色）・
 pd/reader/self-stage-circle.json（発達の円の軸・周りの語・色・段階の φ ψ）。正本を直せば、この図も変わる。
 --check は、今の SVG が正本から作ったものと同じかだけを見る（scripts/check.sh が回す）。
+
+骨組みの使い回し：組み立ての表を引数に渡すと（python3 -I pd/scripts/build-design-flow-circle-svg.py <表> [--check]）、
+その表の base が指す表の骨組み（軸・層の帯・i と −i・止観する私・入力と出力の矢印）を土台に、drop で外す物を外し、
+表の items を上に重ねる。out・reader・img で書き出す先と alt を置き換える本文を決める。sources に {"p": "pd からの道"} と書けば、
+{p:道} でその JSON を引ける（リストは空白でつなぐ）。例：pd/src/content/psyche-asis-circle.json（2026-12-12）。
 """
 import json, math, re, sys
 from pathlib import Path
@@ -22,11 +27,11 @@ OUT = PD / 'assets/img/design-flow-merged-circle.svg'
 READER = PD / 'knowledge/research/design-flow/READER-design-flow.md'
 
 
-def with_alt(md, img, alt):
+def with_alt(md, img, alt, reader=READER):
     """読み物の本文の img の alt を、正本から作った説明に置き換えた文を返す（本文に説明を写して持たない）。"""
     pat = re.compile(r'(<img src="\.\./assets/img/' + re.escape(img) + r'" alt=")[^"]*(")')
     if len(pat.findall(md)) != 1:
-        raise SystemExit(f'{READER.name} に {img} の img がちょうど一つ無い')
+        raise SystemExit(f'{reader.name} に {img} の img がちょうど一つ無い')
     return pat.sub(lambda m: m.group(1) + escape(alt, {'"': '&quot;'}) + m.group(2), md)
 
 
@@ -47,8 +52,44 @@ def circle_path(d, path):
     return v
 
 
+def json_path(d, path):
+    v = d
+    for part in path.split('.'):
+        v = v[int(part)] if isinstance(v, list) else v[part]
+    return ' '.join(v) if isinstance(v, list) else v
+
+
+def dropped(e, rules, fill):
+    """骨組みの物を外すか。{"color": 鍵} はその色の文字と label の行を、{"a": {...}} は属性が合う物を外す。"""
+    for r in rules:
+        if 'a' in r and all(e.get('a', {}).get(k) == v for k, v in r['a'].items()):
+            return None
+        if 'color' in r:
+            if e['el'] == 'label':
+                lines = [l for l in e['lines'] if l[0] != r['color']]
+                if not lines:
+                    return None
+                e = dict(e, lines=lines)
+            elif e.get('a', {}).get('fill') == r['color'] and 't' in e:
+                return None
+    return e
+
+
 def main():
-    lay, srv, cir = load(LAYOUT), load(SERVER), load(CIRCLE)
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    layout = Path(args[0]).resolve() if args else LAYOUT
+    lay, srv, cir = load(layout), load(SERVER), load(CIRCLE)
+    out, reader, img = OUT, READER, OUT.name
+    if 'base' in lay:
+        base = load(layout.parent / lay['base'])
+        rules = lay.get('drop', [])
+        items = [e2 for e2 in (dropped(e, rules, None) for e in base['items']) if e2 is not None]
+        lay = dict(base, **{k: v for k, v in lay.items() if k not in ('items', 'colors')},
+                   colors=dict(base['colors'], **lay.get('colors', {})), items=items + lay['items'])
+    if 'out' in lay:
+        out, reader = PD / lay['out'], PD / lay['reader']
+        img = out.name
+    extra = {k: load(PD / v) for k, v in lay.get('sources', {}).items()}
     flow = {t['key']: re.sub(r'<br\s*/?>', '', t['ja']) for t in load(FLOW)['texts'] if t.get('key')}
     tables = {'f': flow.get, 'w': srv['words'].get, 't': srv.get('terms', {}).get, 'v': srv['colors'].get,
               'k': cir['colors'].get, 'c': lay['colors'].get}
@@ -57,13 +98,18 @@ def main():
         def one(m):
             kind, key = m.group(1), m.group(2)
             try:
-                v = circle_path(cir, key) if kind == 's' else tables[kind](key)
+                if kind == 's':
+                    v = circle_path(cir, key)
+                elif kind in extra:
+                    v = json_path(extra[kind], key)
+                else:
+                    v = tables[kind](key)
             except (KeyError, IndexError, ValueError):
                 v = None
             if v is None:
-                raise SystemExit(f'{LAYOUT.name}: 引けない鍵 {{{kind}:{key}}}')
+                raise SystemExit(f'{layout.name}: 引けない鍵 {{{kind}:{key}}}')
             return v
-        return re.sub(r'\{([fwtvskc]):([a-z_0-9.:-]+)\}', one, str(s))
+        return re.sub(r'\{([fwtvskcp]):([a-z_0-9.:-]+)\}', one, str(s))
 
     cx, cy = lay['cx'], lay['cy']
 
@@ -98,19 +144,20 @@ def main():
 
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" style="color:{fill("{c:ink}")}" viewBox="{lay["viewBox"]}" role="img" '
            f'aria-label={quoteattr(fill(lay["alt"]))}>\n' + '\n'.join(el(e) for e in lay['items']) + '\n</svg>\n')
-    md = READER.read_text(encoding='utf-8')
-    md2 = with_alt(md, 'design-flow-merged-circle.svg', fill(lay["alt"]))
+    md = reader.read_text(encoding='utf-8')
+    md2 = with_alt(md, img, fill(lay["alt"]), reader)
     if '--check' in sys.argv:
-        if not OUT.exists() or OUT.read_text(encoding='utf-8') != svg or md != md2:
-            print(f'{OUT.relative_to(PD.parent)} か本文の alt が、正本と食い違う。python3 -I pd/scripts/build-design-flow-circle-svg.py で作り直す')
+        if not out.exists() or out.read_text(encoding='utf-8') != svg or md != md2:
+            again = ' ' + str(layout.relative_to(PD.parent)) if args else ''
+            print(f'{out.relative_to(PD.parent)} か本文の alt が、正本と食い違う。python3 -I pd/scripts/build-design-flow-circle-svg.py{again} で作り直す')
             return 1
-        print('OK design-flow-merged-circle.svg')
+        print('OK', img)
         return 0
-    OUT.write_text(svg, encoding='utf-8')
+    out.write_text(svg, encoding='utf-8')
     if md != md2:
-        READER.write_text(md2, encoding='utf-8')
-        print('WROTE', READER.relative_to(PD.parent), '(alt)')
-    print('WROTE', OUT.relative_to(PD.parent))
+        reader.write_text(md2, encoding='utf-8')
+        print('WROTE', reader.relative_to(PD.parent), '(alt)')
+    print('WROTE', out.relative_to(PD.parent))
     return 0
 
 
