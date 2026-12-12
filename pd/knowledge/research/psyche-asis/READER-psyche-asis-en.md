@@ -95,7 +95,7 @@ Metacognition is the ability to grasp the movements of one's own mind as an obje
 
 When the mind is kept calm, the changes that arise in it become easier to see. When a change can be seen, it gives a clue for guessing what is happening. From the next step on, the page looks with that calmed mind.<!--出どころ:発言 2026-12-11-->
 
-More: [What Is Shikan](shikan.html#sk-pjdhiro) (in Japanese).
+More: [What Is Shikan](shikan.html#sk-pjdhiro) (in Japanese). [What Is the Heart Sutra](heart-sutra.html#hs-read) (in Japanese; under construction).
 
 ## pjdhiro merges into the other — thinning the self–other boundary
 

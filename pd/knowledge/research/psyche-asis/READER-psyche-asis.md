@@ -141,6 +141,9 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 <a class="reader-linkcard glow-link" href="shikan.html#sk-pjdhiro">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">止観とは：pjdhiro の止観は、0 にそろえて 1 を見に行く</span><span class="reader-linkcard__sub">止観の定義と来歴、瞑想を bzero() と海にたとえる pjdhiro の節。0 は心を無にした状態ではないことも読めます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shikan.html#sk-pjdhiro</span></span>
 </a>
+<a class="reader-linkcard glow-link" href="heart-sutra.html#hs-read">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">般若心経とは：経を、段ごとに読む</span><span class="reader-linkcard__sub">観自在菩薩が五蘊を照らし見る所から始まる般若心経の本文と、学派ごとの読み</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/heart-sutra.html#hs-read</span></span>
+</a>
 </div>
 
 心を静かにしておくと、そこに起きる変化が分かりやすくなります。変化が分かれば、何が起きているかを推測する手がかりが得られます。次の章からは、その静めた心で見ていきます。<!--出どころ:発言 2026-12-11-->
