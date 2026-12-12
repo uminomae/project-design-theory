@@ -3,7 +3,8 @@
 - 正本：knowledge/research/<page>/<page>-summary.json（ここだけを直す）
 - 印 <!--SUMMARY:<page>:page--> ：まとめのページの本文。一枚ずつのカード（section.sm-slide）を縦に並べ、
   src/summary-slides.js が「スライドで見る」で一枚ずつ画面いっぱいに出す。中ほどは story の図を
-  全体（プロジェクトデザインのフロー）→ かかる所 → 関係 の順につなぎ、終わりに解説へのカードのリンク（more）を置く。
+  フローの上の位置 → 見方どうしの関係 の順につなぎ、終わりに解説へのリンクカード（more）を置く。
+  部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・図の拡大の fig-zoom と fig-zoom-modal）を使う。
 - 印 <!--SUMMARY:<page>:embed--> ：解説のページの冒頭。図（説明と章へのリンクは図の中）・問い・今の答え・要点の畳み（着眼点・読み違えやすいところ・注意・対処）を、
   同じ JSON から組む。解説のページに同じ中身を手で書かない。
 - 図は concept-figures.json の一件を <!--FIGURE:id--> で指し、concept_pages_markup が差し込む（この関数はその前に呼ぶ）。
@@ -23,19 +24,6 @@ def _data(page):
 
 def _links(d):
     return "・".join(f'<a href="{href}">{name}</a>' for href, name in d["response"]["links"])
-
-
-DF_SOURCE = ROOT / "knowledge/research/design-flow/READER-design-flow.md"
-DF_RE = re.compile(r"<!--design-flow:static-->([\s\S]*?)<!--/design-flow:static-->")
-
-
-def _design_flow(files):
-    """プロジェクトデザインのフローの静的な写しを、独立ページの正本から借りる（同じ reader/ の高さ。食い違いは check.sh が止める）"""
-    files.append(DF_SOURCE)
-    m = DF_RE.search(DF_SOURCE.read_text(encoding="utf-8"))
-    if not m:
-        raise ValueError(f"{DF_SOURCE} に <!--design-flow:static--> の写しが無い")
-    return f'<div class="df-page" data-design-flow data-design-flow-rendered="ja">{m.group(1)}</div>'
 
 
 def _embed(d):
@@ -69,37 +57,45 @@ def _embed(d):
 
 </details>
 
-<p class="sm-to-summary">このページの要点を、図をつないでまとめた<a href="{d["summary"]}">まとめのページ</a>もあります（スライドとしても見られます）。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="{d["summary"]}">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（まとめ）</span><span class="reader-linkcard__sub">このページの要点を、図をつないで一枚ずつにまとめたページ。スライドとしても見られます</span></span>
+</a>
+</div>
 '''
 
 
-def _page(d, files):
+def _lead(label, text, head=None):
+    """リード（.reader-lead）。head は大きな一行（.reader-lead__question）。箇条は .reader-lead__list"""
+    h = f'<span class="reader-lead__question">{head}</span>' if head else ""
+    tag = "div" if "<ul" in text else "p"
+    return f'<{tag} class="reader-lead"><span class="reader-lead__label">{label}</span>{h}{text}</{tag}>'
+
+
+def _page(d):
+    """部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・fig-zoom）を使い、見せ方だけを summary-slides が足す"""
     ex = d["explain"]
-    out = ['<div class="sm-bar"><button type="button" class="sm-start" data-sm-start>スライドで見る</button>'
-           f'<a class="sm-explain" href="{ex}">解説のページへ</a></div>', "",
+    out = ['<div class="sm-bar"><button type="button" class="fig-zoom" data-sm-start>スライドで見る</button></div>', "",
            '<div class="sm-deck" data-sm-deck>', ""]
     out += [f'<section class="sm-slide glow-card" aria-label="問いと今の答え">'
-            f'<p class="sm-label">問い</p><p class="sm-q">{d["question"]}</p>'
-            f'<p class="sm-label">今の答え</p><p class="sm-a">{d["answer"]}</p></section>', ""]
-    # 三つの図を、全体 → かかる所 → 関係の順に、プレゼンのようにつなぐ
+            + _lead("問い", "", d["question"]) + _lead("今の答え", d["answer"]) + "</section>", ""]
+    # 図を、全体の中の位置 → 見方どうしの関係 の順に、プレゼンのようにつなぐ
     for i, st in enumerate(d["story"], 1):
-        body = _design_flow(files) if st["kind"] == "design-flow" else f'<!--FIGURE:{st["figure"]}-->'
         out += [f'<section class="sm-slide sm-slide--fig glow-card" aria-label="{st["title"]}">'
-                f'<p class="sm-step">図 {i} / {len(d["story"])}</p><p class="sm-head">{st["title"]}</p>'
-                f'<p class="sm-lead">{st["lead"]}</p>', "", body, "", "</section>", ""]
+                + _lead(f'図 {i} / {len(d["story"])}', st["lead"], st["title"]),
+                "", f'<!--FIGURE:{st["figure"]}-->', "", "</section>", ""]
     care = "".join(f"<li>{c}</li>" for c in d["care"]["items"])
     out += [f'<section class="sm-slide glow-card" aria-label="{d["care"]["title"]}">'
-            f'<p class="sm-head">{d["care"]["title"]}</p><ul class="sm-list">{care}</ul>'
-            f'<p class="sm-label">読み違えやすいところ</p><p class="sm-line">{d["care"]["misread"]}</p></section>', ""]
+            + _lead("注意", f'<ul class="reader-lead__list">{care}</ul>', d["care"]["title"]) + _lead("読み違えやすいところ", d["care"]["misread"]) + "</section>", ""]
     r = d["response"]
     links = "".join(f'<li><a href="{h}">{n}</a></li>' for h, n in r["links"])
     out += [f'<section class="sm-slide glow-card" aria-label="{r["title"]}">'
-            f'<p class="sm-head">{r["title"]}</p><p class="sm-line">{r["lead"]}</p><ul class="sm-list">{links}</ul></section>', ""]
+            + _lead("対処", f'{r["lead"]}<ul class="reader-lead__list">{links}</ul>', r["title"]) + "</section>", ""]
     m = d["more"]
-    out += [f'<section class="sm-slide sm-slide--more glow-card" aria-label="{m["title"]}">'
-            f'<p class="sm-head">{m["title"]}</p><p class="sm-line">{m["lead"]}</p>'
-            f'<a class="sm-card-link" href="{ex}"><span class="sm-card-link__label">{m["label"]}</span>'
-            f'<span class="sm-card-link__go">解説のページを開く →</span></a></section>', ""]
+    out += [f'<section class="sm-slide glow-card" aria-label="{m["title"]}">' + _lead("解説", m["lead"], m["title"])
+            + f'<div class="reader-linkcards"><a class="reader-linkcard glow-link" href="{ex}">'
+            f'<span class="reader-linkcard__body"><span class="reader-linkcard__title">{m["label"]}</span>'
+            f'<span class="reader-linkcard__url">{m["url"]}</span></span></a></div></section>', ""]
     out += ["</div>", ""]
     return "\n".join(out)
 
@@ -110,6 +106,6 @@ def expand(md):
     def rep(m):
         p, d = _data(m.group(1))
         files.append(p)
-        return _page(d, files) if m.group(2) == "page" else _embed(d)
+        return _page(d) if m.group(2) == "page" else _embed(d)
 
     return MARK_RE.sub(rep, md), files

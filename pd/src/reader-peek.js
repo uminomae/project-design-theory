@@ -406,7 +406,7 @@
 })();
 
 /* ---------- 3. 図の拡大（2026-12-12・心の現状分析手法の見方の図） ----------
- * data-zoom の付いた画像の図（<figure data-zoom><img …>）に「拡大する」ボタンを置き、押すとウィンドウいっぱいの
+ * data-zoom の付いた図（<figure data-zoom><img …> か、リンクを持つ図をページに直に置いた <svg>）に「拡大する」ボタンを置き、押すとウィンドウいっぱいの
  * モーダルで画像を開く。見た目は HOME のデザインフローの図の「拡大する」（src/ui/design-flow.js の df-zoom）にそろえる。
  * 題は data-zoom-title。JS の無い画面にはボタンを出さない。小窓に写された図には置き直さない。
  */
@@ -434,9 +434,26 @@
   }
   function open(fig, btn) {
     var src = fig.querySelector('img');
-    if (!src) return;
+    var svg = src ? null : fig.querySelector(':scope > svg');
+    if (!src && !svg) return;
     var d = ensure();
     var img = d.querySelector('.fig-zoom-modal__body img');
+    var old = d.querySelector('.fig-zoom-modal__body > svg');
+    if (old) old.remove();
+    img.hidden = !src;
+    if (svg) {
+      /* 直に置いた SVG は写して開く（中のリンクも押せる）。縦横の比は viewBox から取る */
+      var copy = svg.cloneNode(true);
+      copy.removeAttribute('id');
+      d.querySelector('.fig-zoom-modal__body').appendChild(copy);
+      var vb = svg.viewBox && svg.viewBox.baseVal;
+      if (vb && vb.width && vb.height) d.querySelector('.fig-zoom-modal__body').style.setProperty('--fz-ar', String(vb.width / vb.height));
+      d.querySelector('.fig-zoom-modal__title').textContent = fig.getAttribute('data-zoom-title') || '';
+      opener = btn;
+      d.showModal();
+      d.querySelector('.fig-zoom-modal__x').focus();
+      return;
+    }
     img.src = src.currentSrc || src.src;
     img.alt = src.alt || '';
     /* 縦横の比で、画面の高さに収まる幅を決める（CSS の --fz-ar） */
