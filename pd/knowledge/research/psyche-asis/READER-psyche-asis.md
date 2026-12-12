@@ -2,7 +2,6 @@
 
 <!--文章の決まり：入れ物（id・クラス・印）ごとの文体と組み立ては writing-rules.json。直す前に、触る入れ物の行を読む-->
 
-<!--SEC-H2-->
 
 <div class="reader-lead glow-card" id="pa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>目の前の人や自分の心が、いまどんな状態にあるのか。それを見るときの pjdhiro のやり方を、一つの事例として書いたページです。</p>

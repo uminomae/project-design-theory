@@ -1,5 +1,5 @@
 ---
-note: "Short English edition of READER-psyche-asis.md (condensed and translated by Claude on 2026-12-11 from the Japanese version 1.138). It is not a full translation: it keeps the gist, the aim, the notice, the question and current answer, the key points, the five steps with pjdhiro's comparisons, and the essentials of the closing chapter, and leaves out the listening asides, most link cards, most of the folds on ninja books and clinical research, the open questions and the notes on how the page was made (pjdhiro 2026-12-11). This English page is not kept in step with every change to the Japanese page. When it is updated, change the version and date in scripts/reader-psyche-asis-en-template.html. pjdhiro's words are only those already published on the Japanese page; each keeps the same source mark (出どころ) and is translated by Claude. Sources and links are the same as on the Japanese page. Links to pages that do not have an English version point to the Japanese page and say '(in Japanese)'."
+note: "Short English edition of READER-psyche-asis.md (condensed and translated by Claude on 2026-12-12 from the Japanese version 1.161). It is not a full translation: it keeps the gist, the aim, the notice, the question and current answer, the key points, the five steps with pjdhiro's comparisons, and the essentials of the closing chapter, and leaves out the listening asides, most link cards, most of the folds on ninja books and clinical research, the open questions and the notes on how the page was made (pjdhiro 2026-12-11). This English page is not kept in step with every change to the Japanese page. When it is updated, change the version and date in scripts/reader-psyche-asis-en-template.html. pjdhiro's words are only those already published on the Japanese page; each keeps the same source mark (出どころ) and is translated by Claude. Sources and links are the same as on the Japanese page. Links to pages that do not have an English version point to the Japanese page and say '(in Japanese)'."
 ---
 # A Method for Analyzing the Current State of the Mind (in My Case)
 
@@ -16,6 +16,7 @@ note: "Short English edition of READER-psyche-asis.md (condensed and translated 
 
 <div class="reader-lead" id="pa-aim"><span class="reader-lead__label">Scope</span>
 <p>It looks like an analysis of the mind, but it also concerns cognition and knowledge, and the processing of the symbols and information that flow. Even the symbols and information we think we handle with our heads may, in fact, be flowing on an emotion called trust (<a href="knowledge-trust.html">What Is Trust in Knowledge</a>, in Japanese).<!--出どころ:decisions 2026-12-11--></p>
+<p>In project design, this is a way of analyzing the current state where people are involved. It also corresponds to what project management calls interpersonal skills (PMBOK Guide, 7th edition, 2.2.4.4) (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese).<!--出どころ:decisions 2026-12-12--></p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -31,7 +32,7 @@ pjdhiro's way lays five ways of looking over one another.
 <ol>
 <li>Initialize: with shikan, set the observer's mind to 0</li>
 <li>Merge: thin the boundary between oneself and the other, and merge into the other. Later, return and look at the two separately</li>
-<li>Match: match events, such as words and actions, against views of personality and development. The axis is the 81 situations made by crossing the Enneagram types and levels. Adult development theory and the classification of personality disorders are used as aids</li>
+<li>Match: match events, such as words and actions, against views of personality and development. The axis is the 81 situations made by crossing the Enneagram types and levels. As a simpler version, Cook-Greuter's stages of adult development are also used</li>
 <li>Split into factors: split the phenomenon into internal factors, such as the kinds of fear and tolerance, and external factors, such as the environment</li>
 <li>Model: simplify it into the three axes of psychodynamics, to make it easier to handle</li>
 </ol>
@@ -45,7 +46,7 @@ pjdhiro's way lays five ways of looking over one another.
 |---|---|
 | Initialize | With shikan, set the observer's mind to 0. Look at the difference from there (the places where a 1 has appeared) |
 | Merge | Only when looking at another person. Thin the boundary between oneself and the other, and merge into the other. Something like forming rapport. Merge once, then return later and look at the two separately |
-| Match | Match events, such as words and actions, against views of personality and development. The axis is the 81 situations made by crossing the nine Enneagram types (root fears and fixations) with the nine levels of health within each type. Adult development theory and the classification of personality disorders are used as aids. The close situations are not limited to one. See through the desires and fears that could be called gaps in the mind, including the defenses against them |
+| Match | Match events, such as words and actions, against views of personality and development. The axis is the 81 situations made by crossing the nine Enneagram types (root fears and fixations) with the nine levels of health within each type. As a simpler version that can be tried without the book, Cook-Greuter's stages of adult development are used. The classification of personality disorders is added as another view. The close situations are not limited to one. See through the desires and fears that could be called gaps in the mind, including the defenses against them |
 | Split into factors | The core of the analysis. Split the phenomenon into internal factors, such as the kinds of fear (holes one wants to protect) and tolerance, and external factors, such as the environment, and guess the current situation. What is guessed is stated as a guess |
 | Model | Simplify and abstract it into a model of three axes, "evil and weakness", "defense and control" and "self and other", to make it easier to handle |
 | Easy to misread | Reading the five as a procedure. Reading the merging step as needed when looking at oneself too. Reading merging as a fusion with no return. Reading types as kinds of people, and levels as rankings of people. Reading a guessed situation as a fact |
@@ -128,12 +129,27 @@ pjdhiro matches events against the 81 situations of Riso's Enneagram. The close 
 
 </div>
 
+### As a simpler version — looking at stages of development
+
+Riso's Enneagram cannot be tried without the book. So this page introduces Cook-Greuter's stages of adult development.<!--出どころ:発言 2026-12-11-->
+
+pjdhiro sees, as a simpler tool, that a view which sorts fears by stage of development is also useful.<!--出どころ:発言 2026-12-10-->
+
+- Each stage of development has its own features of cognition
+- These can look like personality, as ways in which fear appears<!--出どころ:発言 2026-12-10-->
+
+More: [What Are Developmental Stages: anxiety and defense at each stage](developmental-stages.html#ds-threat) and [How Are Words Misunderstood Depending on the State of Mind: features of each stage](mind-state-words.html#段階の特徴) (both in Japanese).
+
 ### Matching stops at clues
 
 <strong>pjdhiro's view (translated by Claude):</strong>I don't push the precision of the analysis. I am not a doctor, so the purpose is different.<!--出どころ:発言 2026-12-11-->
 
 - Making the analysis finer does not always help to solve problems. Acceptance, inclusion and empathy often seem to work better than analysis and interpretation. This is because in projects, the purpose is more often the other person's long-term change or a short-term response than a diagnosis made the way a doctor would<!--出どころ:発言 2026-12-11-->
 - Neither stage nor personality divides sharply into zero or one. They are spectrums, with degrees of strength. What matching shows is no more than a clue. The response is made so as to cover that range of possibilities<!--出どころ:発言 2026-12-10-->
+
+<details><summary>More — the ninja arts, clinical research</summary>
+
+What follows is supplementary. The overlap with the books of the ninja arts and the clinical research are placed in folds.
 
 <details><summary>In the ninja arts</summary>
 
@@ -148,6 +164,8 @@ Mimushi no jutsu (身虫の術), in the Yōnin volume of *Bansenshūkai*, is the
 Studies that check how the types correspond to personality disorders are still few. A review that looked at 104 independent samples rated the evidence for the reliability and validity of the ways of measuring the types as mixed (Hook and others, 2021). This page uses the Enneagram not for diagnosis, but as a frame for sharing concepts of the mind with others.
 
 Sources: [Hook, Hall, Davis, Van Tongeren & Conner (2021)](https://doi.org/10.1002/jclp.23097) *Journal of Clinical Psychology* 77(4):865–883 (checked in the [abstract on PubMed](https://pubmed.ncbi.nlm.nih.gov/33332604/))
+
+</details>
 
 </details>
 

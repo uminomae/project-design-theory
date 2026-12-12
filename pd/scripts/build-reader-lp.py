@@ -1429,11 +1429,11 @@ def expand_ja_text(md: str, src: Path) -> tuple[str, list[Path]]:
     return re.sub(r"<!--JA-TEXT:(.*?)-->", rep, md), used
 
 
-def fold_sections(html: str, sec_h2: bool = False) -> str:
+def fold_sections(html: str) -> str:
     """h2 章を garage 型の <details class="sec"> に畳む（flow style 用）。
 
-    sec_h2 のとき（正本 MD に <!--SEC-H2--> を置いたページ）は、summary の中に章題を h2 で残す。
-    見た目は変えず、検索エンジンと支援技術に章の構造を見せる（2026-12-12・心の現状分析手法から）。
+    summary の中に章題を h2 で残す。見た目は変えず、検索エンジン・LLM・支援技術に章の構造を見せる
+    （2026-12-12。#228 の残り。心の現状分析手法で試し、全部の読み物に広げた）。
 
     h2 の id を details 側へ移す（既存アンカー #2-... は details に着地し、
     reader-flow.js が開いてスクロールする）。h2 より前のリード部はそのまま残す。
@@ -1509,7 +1509,7 @@ def fold_sections(html: str, sec_h2: bool = False) -> str:
                     f'<div class="reader-lens__guide">{m.group(2).strip()}</div></div>')
             body = body[:m.start()] + body[m.end():]
         close_part = "</details>" if part_folded and next_part else ""
-        sum_label = f'<h2 class="sec-h2">{label}</h2>' if sec_h2 else label
+        sum_label = f'<h2 class="sec-h2">{label}</h2>'
         out.append(
             f'<details class="sec" id="{hid}"{" open" if opened else ""}><summary>'
             f'{sum_label}</summary>'
@@ -1765,9 +1765,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
         html = html.replace("<details>", '<details class="acc">')
         # 章の出典を巻末の参照の一覧に集めてから、h2 章を garage 型の details.sec に畳む（目次は src/reader-flow.js が生成）
         html = collect_refs(html)
-        sec_h2 = "<!--SEC-H2-->" in html
-        html = re.sub(r"(?:<p>)?<!--SEC-H2-->(?:</p>)?\n?", "", html)
-        html = fold_sections(html, sec_h2)
+        html = fold_sections(html)
         if "<!--TOC-->" in html:
             sys.exit(f"ERROR: flow style page must not contain <!--TOC--> marker ({SRC.name})")
     else:

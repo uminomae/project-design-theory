@@ -139,7 +139,7 @@ body.reader-flow details.sec > summary {
     border-bottom: 2px solid var(--glass-border-faint);
 }
 body.reader-flow details.sec > summary::-webkit-details-marker { display: none; }
-/* 章題を h2 で残すページ（正本に <!--SEC-H2-->）：見た目は summary のまま */
+/* 章題は summary の中の h2（build-reader-lp.py の fold_sections）：見た目は summary のまま */
 body.reader-flow details.sec > summary > h2.sec-h2 { display: inline; margin: 0; padding: 0; border: 0; font: inherit; color: inherit; letter-spacing: inherit; }
 body.reader-flow details.sec > summary::after {
     content: "＋";
