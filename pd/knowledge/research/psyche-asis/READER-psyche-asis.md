@@ -24,6 +24,8 @@
 
 <!--FIGURE:psyche-asis-views-->
 
+<!--SUMMARY:psyche-asis:card-->
+
 ## pjdhiro は、見る側の心を初期化する — 止観
 
 <!--OPEN-->
