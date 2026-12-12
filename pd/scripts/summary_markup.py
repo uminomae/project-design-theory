@@ -3,7 +3,7 @@
 - 正本：knowledge/research/<page>/<page>.json（解説のページの側に置く。まとめはそれを借りる）
 - 印 <!--SUMMARY:<page>:page--> ：まとめのページの本文。一枚ずつのカード（section.sm-slide）を縦に並べる
   （スライドで一枚ずつ見せる切り替えは、ページを送るのと変わらないので置かない）。中ほどは story の図を
-  見方どうしの関係 → フローの上の位置 の順につなぎ、終わりに解説へのリンクカード（more）を置く。
+  見方どうしの関係 → フローの上の位置 の順につなぐ。冒頭の一枚に、解説のページの抜粋であることと解説へのリンクカード（more）を置く。
   部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・図の拡大の fig-zoom と fig-zoom-modal）を使う。
 - 印 <!--SUMMARY:<page>:embed--> ：解説のページの冒頭。図（説明と章へのリンクは図の中）・要点の畳み（着眼点・注意・対処）を、
   同じ JSON から組む。解説のページに同じ中身を手で書かない。対処は、解説の章の一文目の抜粋と章へのリンクだけ（リンクと抜粋は章が正本）。まとめには置かない。
@@ -73,8 +73,13 @@ def _lead(label, text, head=None):
 def _page(d):
     """部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・fig-zoom）を使い、並べ方だけを summary-slides.css が足す"""
     ex = d["explain"]
-    # 冒頭の一文も正本の JSON に置く（summary_lead。md には印だけ・2026-12-13）
-    out = [f'<p class="reader-lead">{d["summary_lead"]}</p>', "", '<div class="sm-deck">', ""]
+    out = ['<div class="sm-deck">', ""]
+    # 冒頭の一枚：解説のページの抜粋であることを示し、解説へのリンクカードを置く（more。2026-12-13）
+    m = d["more"]
+    out += [f'<section class="sm-slide glow-card" aria-label="{m["title"]}">' + _lead("解説", m["lead"], m["title"])
+            + f'<div class="reader-linkcards"><a class="reader-linkcard glow-link" href="{ex}">'
+            f'<span class="reader-linkcard__body"><span class="reader-linkcard__title">{m["label"]}</span>'
+            f'<span class="reader-linkcard__url">{m["url"]}</span></span></a></div></section>', ""]
     # 問い・今の答えの一枚は置かない（解説のページの概要と同じく、図から入る・2026-12-13）
     # 図を、見方どうしの関係 → フローの上の位置 の順に、プレゼンのようにつなぐ（story の順）
     for i, st in enumerate(d["story"], 1):
@@ -84,11 +89,6 @@ def _page(d):
     care = "".join(f"<li>{c}</li>" for c in d["care"]["items"])
     out += [f'<section class="sm-slide glow-card" aria-label="{d["care"]["title"]}">'
             + _lead("注意", f'<ul class="reader-lead__list">{care}</ul>', d["care"]["title"]) + "</section>", ""]
-    m = d["more"]
-    out += [f'<section class="sm-slide glow-card" aria-label="{m["title"]}">' + _lead("解説", m["lead"], m["title"])
-            + f'<div class="reader-linkcards"><a class="reader-linkcard glow-link" href="{ex}">'
-            f'<span class="reader-linkcard__body"><span class="reader-linkcard__title">{m["label"]}</span>'
-            f'<span class="reader-linkcard__url">{m["url"]}</span></span></a></div></section>', ""]
     out += ["</div>", ""]
     return "\n".join(out)
 
