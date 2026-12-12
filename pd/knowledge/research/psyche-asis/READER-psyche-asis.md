@@ -639,7 +639,11 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 
 <strong>pjdhiro の場合：</strong>コピーするかのように、自他境界を超えて融合的な状態で感じるものを、自らのもののように消化する、という対処をしています。消化は、受容などの、なるべく健全な制御で行います。それが良いのかは分かりませんが、読者の参考になれば。<!--出どころ:発言 2026-12-10-->
 
-<p>「新田の言う制御と、シャインの言う心理的な安全は、どちらも、不安が湧いたあとに守りに戻らずに済む支えに当たるのかもしれません（Claude の読み）。」詳しくは、下のカードの先へ。</p>
+<p>「新田の言う制御と、シャインの言う心理的な安全は、どちらも、不安が湧いたあとに守りに戻らずに済む支えに当たるのかもしれません（Claude の読み）。」</p>
+
+<strong>pjdhiro の見方：</strong>私は新田信也の心理防衛状態から現実直視に戻る時に起こる解離のようなもの、という定義は気に入ってます<!--出どころ:付箋 i20261212082239xpt-->
+
+<p>詳しくは、下のカードの先へ。</p>
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="anxiety.html#守りに戻るか向き合い続けるか">
@@ -656,15 +660,7 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 </a>
 </div>
 
-<p>「人間関係のスキルは、この通り道で働く力と言えるかもしれません。感情を受け止め、相手と自分を分け、言葉の届き方を知り、信頼と安心を育てる力です。」詳しくは、下のカードの先へ。</p>
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="interpersonal-skills.html#is-why">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">人間関係のスキル：人間関係は、なぜ重要なのか</span><span class="reader-linkcard__sub">話が通じないと感じたときに。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/interpersonal-skills.html#is-why</span></span>
-</a>
-</div>
-
-<p>「自分が誰の知識に、どれだけ頼って暮らしているかを見直す足場になります。」詳しくは、下のカードの先へ。</p>
+<p>「知識は、記号を扱う情報処理の側にあります。けれども、人から人へは、信頼という心の側に乗って運ばれます。」信頼の受け取られ方が人によってどう違いうるかは、同じページの章「<a href="knowledge-trust.html#発達の段階によってどう受け取られうるか">発達の段階によって、どう受け取られうるか</a>」で、発達の段階ごとに推測しています。詳しくは、下のカードの先へ。</p>
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="knowledge-trust.html">
@@ -677,6 +673,14 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="mind-state-words.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか</span><span class="reader-linkcard__sub">同じ言葉が、相手には違う意味で届いていると気づいたときに。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
+</a>
+</div>
+
+<p>上記のほかにも、対処に役立つページがあります。ガイド「人間関係のスキル」から、たどれます。</p>
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="interpersonal-skills.html#is-why">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">人間関係のスキル：人間関係は、なぜ重要なのか</span><span class="reader-linkcard__sub">話が通じないと感じたときに。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/interpersonal-skills.html#is-why</span></span>
 </a>
 </div>
 
