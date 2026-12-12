@@ -19,40 +19,40 @@
 <text x="1125" y="300" font-size="13" font-weight="700" fill="#c9692c" text-anchor="middle">外部</text>
 <text x="1125" y="320" font-size="13" font-weight="700" fill="#c9692c" text-anchor="middle">状況・</text>
 <text x="1125" y="340" font-size="13" font-weight="700" fill="#c9692c" text-anchor="middle">出来事</text>
+<rect x="200" y="250" width="150" height="290" rx="12" fill="#2e3a6e" fill-opacity=".10" stroke="#2e3a6e" stroke-width="1.6"/>
+<circle cx="218" cy="274" r="11" fill="#2e3a6e"/>
+<text x="218" y="279" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="236" y="280" font-size="16" font-weight="700" fill="#2e3a6e" text-anchor="start">初期化する</text>
+<text x="212" y="304" font-size="14" font-weight="700" fill="#2e3a6e" text-anchor="start">（止観）</text>
+<text x="212" y="340" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">見る側の心を</text>
+<text x="212" y="361" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">基準に整える</text>
+<text x="212" y="382" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">まず観る ― 土台</text>
 <rect x="200" y="128" width="150" height="118" rx="10" fill="#2e3a6e" fill-opacity=".07" stroke="#2e3a6e" stroke-width="1.6"/>
 <circle cx="218" cy="148" r="11" fill="#2e3a6e"/>
-<text x="218" y="153" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-<text x="236" y="154" font-size="16" font-weight="700" fill="#2e3a6e" text-anchor="start">照らし合わせる</text>
-<text x="212" y="176" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">エニアグラム</text>
-<text x="212" y="195" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">型＝守りたい穴</text>
-<text x="212" y="214" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">レベル＝囚われ</text>
+<text x="218" y="153" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="236" y="154" font-size="16" font-weight="700" fill="#2e3a6e" text-anchor="start">モデル化する</text>
+<text x="212" y="176" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">力動の三つの軸</text>
+<text x="212" y="195" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">悪と弱</text>
+<text x="212" y="214" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">防衛と制御・自と他</text>
 <rect x="372" y="128" width="140" height="118" rx="10" fill="#2e3a6e" fill-opacity=".07" stroke="#2e3a6e" stroke-width="1.6"/>
 <circle cx="390" cy="148" r="11" fill="#2e3a6e"/>
 <text x="390" y="153" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
 <text x="408" y="154" font-size="16" font-weight="700" fill="#2e3a6e" text-anchor="start">要因に分ける</text>
 <text x="384" y="176" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">穴・耐性（内）</text>
 <text x="384" y="195" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">圧（外）</text>
-<rect x="534" y="128" width="140" height="118" rx="10" fill="#2e3a6e" fill-opacity=".07" stroke="#2e3a6e" stroke-width="1.6"/>
+<rect x="534" y="128" width="150" height="118" rx="10" fill="#2e3a6e" fill-opacity=".07" stroke="#2e3a6e" stroke-width="1.6"/>
 <circle cx="552" cy="148" r="11" fill="#2e3a6e"/>
-<text x="552" y="153" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
-<text x="570" y="154" font-size="16" font-weight="700" fill="#2e3a6e" text-anchor="start">モデル化する</text>
-<text x="546" y="176" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">力動の三つの軸</text>
-<text x="546" y="195" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">悪と弱</text>
-<text x="546" y="214" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">防衛と制御・自と他</text>
-<path d="M350 214 L372 214" fill="none" stroke="#2e3a6e" stroke-width="1.4" marker-end="url(#a-2e3a6e)"/>
-<path d="M512 196 L534 196" fill="none" stroke="#2e3a6e" stroke-width="1.4"/>
-<text x="523" y="188" font-size="14" font-weight="700" fill="#2e3a6e" text-anchor="middle">＝</text>
-<text x="604" y="264" font-size="13" font-weight="700" fill="#2e3a6e" text-anchor="middle">記号として扱う</text>
-<rect x="200" y="440" width="250" height="96" rx="10" fill="#2e3a6e" fill-opacity=".07" stroke="#2e3a6e" stroke-width="1.6"/>
-<circle cx="218" cy="460" r="11" fill="#2e3a6e"/>
-<text x="218" y="465" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-<text x="236" y="466" font-size="16" font-weight="700" fill="#2e3a6e" text-anchor="start">初期化する（止観）</text>
-<text x="212" y="488" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">見る側の心を基準に整える</text>
-<text x="212" y="507" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">まず観る ― ここが土台</text>
-<path d="M300 440 L300 300 L300 252" fill="none" stroke="#2e3a6e" stroke-width="1.8" marker-end="url(#a-2e3a6e)"/>
-<text x="308" y="350" font-size="13" font-weight="700" fill="#2e3a6e" text-anchor="start">その上で</text>
-<path d="M430 440 Q470 340 448 252" fill="none" stroke="#2e3a6e" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a-2e3a6e)"/>
-<text x="470" y="352" font-size="13" font-weight="700" fill="#2e3a6e" text-anchor="start">耐性に重なる</text>
+<text x="552" y="153" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="570" y="154" font-size="16" font-weight="700" fill="#2e3a6e" text-anchor="start">照らし合わせる</text>
+<text x="546" y="176" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">エニアグラム</text>
+<text x="546" y="195" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">型＝守りたい穴</text>
+<text x="546" y="214" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">レベル＝囚われ</text>
+<path d="M534 214 L512 214" fill="none" stroke="#2e3a6e" stroke-width="1.4" marker-end="url(#a-2e3a6e)"/>
+<path d="M350 196 L372 196" fill="none" stroke="#2e3a6e" stroke-width="1.4"/>
+<text x="361" y="188" font-size="14" font-weight="700" fill="#2e3a6e" text-anchor="middle">＝</text>
+<text x="609" y="264" font-size="13" font-weight="700" fill="#2e3a6e" text-anchor="middle">記号として扱う</text>
+<path d="M350 420 Q420 390 420 252" fill="none" stroke="#2e3a6e" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a-2e3a6e)"/>
+<text x="358" y="446" font-size="13" font-weight="700" fill="#2e3a6e" text-anchor="start">耐性に重なる</text>
 <rect x="470" y="452" width="190" height="84" rx="10" fill="#b0367a" fill-opacity=".07" stroke="#b0367a" stroke-width="1.6" stroke-dasharray="6 4"/>
 <circle cx="488" cy="472" r="11" fill="#b0367a"/>
 <text x="488" y="477" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
@@ -63,16 +63,19 @@
 <text x="725" y="448" font-size="13" font-weight="700" fill="#b0367a" text-anchor="middle">溶け込む</text>
 <path d="M790 506 Q720 532 660 506" fill="none" stroke="#b0367a" stroke-width="1.8" marker-end="url(#a-b0367a)"/>
 <text x="725" y="548" font-size="13" font-weight="700" fill="#b0367a" text-anchor="middle">戻れること → 耐性</text>
+<rect x="760" y="140" width="290" height="96" rx="10" fill="#1f2937" fill-opacity=".04" stroke="#1f2937" stroke-opacity=".6" stroke-width="1.4"/>
+<text x="905" y="186" font-size="16" font-weight="700" fill="#1f2937" text-anchor="middle">相手の言葉や行動</text>
+<text x="905" y="210" font-size="13.5" font-weight="400" fill="#6b7280" text-anchor="middle">（見えるもの）</text>
 <rect x="760" y="300" width="290" height="96" rx="10" fill="#1f2937" fill-opacity=".07" stroke="#1f2937" stroke-width="1.6"/>
 <text x="772" y="326" font-size="16" font-weight="700" fill="#1f2937" text-anchor="start">相手の心で起きていること</text>
 <text x="772" y="348" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">穴 → 防衛と制御 → 自と他</text>
 <text x="772" y="367" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">（思考は下の層の信号の上で動く）</text>
 <rect x="760" y="440" width="290" height="96" rx="10" fill="none" stroke="#1f2937" stroke-opacity=".35" stroke-dasharray="3 4"/>
 <text x="905" y="494" font-size="14" font-weight="700" fill="#6b7280" text-anchor="middle">相手の信号</text>
-<rect x="760" y="140" width="290" height="96" rx="10" fill="none" stroke="#1f2937" stroke-opacity=".35" stroke-dasharray="3 4"/>
-<text x="905" y="194" font-size="14" font-weight="700" fill="#6b7280" text-anchor="middle">相手の言葉（見かけ）</text>
-<path d="M674 214 Q720 260 760 330" fill="none" stroke="#2e3a6e" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#a-2e3a6e)"/>
-<text x="738" y="262" font-size="13" font-weight="700" fill="#2e3a6e" text-anchor="start">分けて見る</text>
+<path d="M684 188 L758 188" fill="none" stroke="#2e3a6e" stroke-width="1.6" marker-end="url(#a-2e3a6e)"/>
+<text x="721" y="178" font-size="13" font-weight="700" fill="#2e3a6e" text-anchor="middle">3 で見る</text>
+<path d="M462 246 L462 290 Q462 348 520 348 L758 348" fill="none" stroke="#2e3a6e" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a-2e3a6e)"/>
+<text x="600" y="340" font-size="13" font-weight="700" fill="#2e3a6e" text-anchor="middle">4 で見る</text>
 <path d="M1080 348 L1052 348" fill="none" stroke="#c9692c" stroke-width="2.4" marker-end="url(#a-c9692c)"/>
 <text x="1066" y="334" font-size="13" font-weight="700" fill="#c9692c" text-anchor="middle">圧</text>
 <path d="M1080 488 L1052 488" fill="none" stroke="#c9692c" stroke-width="1.6" marker-end="url(#a-c9692c)"/>

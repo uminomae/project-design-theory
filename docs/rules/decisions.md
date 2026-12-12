@@ -556,7 +556,7 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-merge・溶け込み、戻って、分けて見る） | 実際には、感じながら分けることと（pjdhiro の見方を Claude が文にし、選んでもらったもの） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-merge・臨床では — 共感） | ロジャーズは、感じている最中にも（同上） | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/concept-pages/concept-figures.json`（enneagram-9x9。心の現状分析手法とエニアグラムとはの図） | 81 の升は見本のイメージ。升の題の出典は書かず、読む本は『新版 エニアグラム【基礎編】』を指す。英語のページでは英語版の本を紹介する | 発言 2026-12-11 | 2026-12-11 |
-| `pd/knowledge/research/concept-pages/concept-figures.json`（psyche-asis-flow） | 縦を心の層（HOME の静止画と同じ三つ）、横を自分と相手にした平面に、五つの見方を置き、本文にある関係だけを矢印で描く。五つを順につなぐ矢印は描かず、手順と読ませない。見方をどの層に置くかは本文に無く、試作として推敲を重ねる（作るのは `pd/scripts/build-psyche-asis-flow-svg.py`） | 判断のページ 2026-12-12 | 2026-12-12 |
+| `pd/knowledge/research/concept-pages/concept-figures.json`（psyche-asis-flow） | 縦を心の層（HOME の静止画と同じ三つ）、横を自分と相手にした平面に、五つの見方を置き、本文にある関係だけを矢印で描く。五つを順につなぐ矢印は描かず、手順と読ませない。1 止観は自分の束の縦の帯（信号と感情や認知の処理が主で、思考や言葉へ少しはみ出す）。思考や言葉の層は相手に近い側から 3・4・5 にし、相手の思考や言葉の層は言葉や行動として 3 で、相手の心で起きていることは 4 で見る。試作として推敲を重ねる（作るのは `pd/scripts/build-psyche-asis-flow-svg.py`） | 判断のページ 2026-12-12 | 2026-12-12 |
 | `pd/knowledge/research/psyche-asis/READER-psyche-asis.md`（#pa-81・補助の畳み） | 補助の畳みの中の臨床の話は、同じ階層の畳み「臨床では — …」に出す | 発言 2026-12-11 | 2026-12-11 |
 | `pd/knowledge/research/emotional-processing/READER-emotional-processing.md`（#ep-layers） | 身体の微細な信号の処理（カード） | 発言 2026-06-26 | 2026-12-11 |
 | `pd/knowledge/research/emotional-processing/READER-emotional-processing.md`（#ep-layers） | 心の働きを、縦に積み上がった層としても見ています | 発言 2026-12-11 | 2026-12-11 |
