@@ -83,6 +83,9 @@ T = {
 }
 
 
+BG_OP = 0.35  # 骨格（デザインフロー）の濃さ
+
+
 def esc(s):
     return html.escape(str(s), quote=True)
 
@@ -121,6 +124,8 @@ def build(lang):
          '</defs>']
     # 図の題：この図が何を示すか（図だけで分かるように、図の中に置く。pjdhiro 2026-12-12）
     o += text(18, 26, 14, t["heading"], weight=700, fill=INK)
+    # 骨格は背景として薄く敷き、五つの見方を前に出す（pjdhiro 2026-12-12）
+    o.append(f'<g opacity="{BG_OP}">')
     # 骨格の形
     for s in d["shapes"]:
         st = f'fill="{BE}" fill-opacity="0.07" stroke="{BE}" stroke-opacity="0.85" stroke-width="1.5"'
@@ -128,6 +133,7 @@ def build(lang):
             o.append(f'<circle cx="{s["cx"]}" cy="{s["cy"]}" r="{s["r"]}" {st}/>')
         else:
             o.append(f'<rect x="{s["x"]}" y="{s["y"]}" width="{s["w"]}" height="{s["h"]}" rx="{s.get("rx", 0)}" {st}/>')
+    o.append("</g>")
     # 見方の帯（骨格の矢印より下に敷く）
     for n, x, a, b in BANDS:
         y0, y1 = TOP[a], BOTTOM[b]
@@ -138,7 +144,8 @@ def build(lang):
     o += badge(514, 158, "2")
     # 対処がかかる作業の段（構想する〜実行する）
     o.append(f'<rect x="598" y="371" width="104" height="150" rx="8" fill="none" stroke="{VW}" stroke-width="1.6" stroke-dasharray="5 3"/>')
-    # 骨格の矢印
+    # 骨格の矢印と文字（背景として薄く）
+    o.append(f'<g opacity="{BG_OP}">')
     for a in d["arrows"]:
         o.append(f'<path d="{esc(a["d"])}" fill="none" stroke="{DO}" stroke-width="{a.get("w", 1.5)}" marker-end="url(#ah)"/>')
     # 骨格の文字（リンク・見本・Love の札は外す）
@@ -149,6 +156,7 @@ def build(lang):
         o += text(x.get("xEn", x["x"]) if en else x["x"], x["y"],
                   x.get("sEn", x.get("s", 11)) if en else x.get("s", 11),
                   x["en"] if en else x["ja"], x.get("a", "start"), x.get("w"), op=x.get("o"))
+    o.append("</g>")
     # 自分の枠の読み方と、相手
     o += text(26, 78, 10, t["self_note"], fill=AC, weight=600)
     o += text(828, 214, 12 if lang == "ja" else 10, t["other"], "middle", 700, fill=VW)

@@ -5,7 +5,7 @@
   （スライドで一枚ずつ見せる切り替えは、ページを送るのと変わらないので置かない）。中ほどは story の図を
   フローの上の位置 → 見方どうしの関係 の順につなぎ、終わりに解説へのリンクカード（more）を置く。
   部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・図の拡大の fig-zoom と fig-zoom-modal）を使う。
-- 印 <!--SUMMARY:<page>:embed--> ：解説のページの冒頭。図（説明と章へのリンクは図の中）・問い・今の答え・要点の畳み（着眼点・読み違えやすいところ・注意・対処）を、
+- 印 <!--SUMMARY:<page>:embed--> ：解説のページの冒頭。図（説明と章へのリンクは図の中）・冒頭の一段落（embed_lead）・要点の畳み（着眼点・読み違えやすいところ・注意・対処）を、
   同じ JSON から組む。解説のページに同じ中身を手で書かない。対処は、解説の章の一文目の抜粋と章へのリンクだけ（リンクと抜粋は章が正本）。まとめには置かない。
 - 印 <!--SUMMARY:<page>:card--> ：解説のページの概要の一番下に置く、まとめへのリンクカード。
 - 図は concept-figures.json の一件を <!--FIGURE:id--> で指し、concept_pages_markup が差し込む（この関数はその前に呼ぶ）。
@@ -33,14 +33,13 @@ def _card(d):
 
 
 def _embed(d):
+    # 解説のページの冒頭は、問い・今の答えの札を置かず、図に続く一段落（embed_lead）で言う（2026-12-12）。まとめのページは問い・今の答えのまま
     rows = "\n".join(f'<tr><td>{v["name"]}</td><td>{v["point"]}</td></tr>' for v in d["views"])
     care = "\n".join(f"<li>{c}</li>" for c in d["care"]["items"])
     r = d["response"]
     return f'''<!--FIGURE:{d["figure"]}-->
 
-<p class="reader-lead"><span class="reader-lead__label">問い</span>{d["question"]}</p>
-
-<p class="reader-lead"><span class="reader-lead__label">今の答え</span>{d["answer"]}図の番号の箱から、それぞれの見方の章に移れます。</p>
+<p>{d["embed_lead"]}</p>
 
 <details><summary>要点 — {"・".join(v["name"] for v in d["views"])}・読み違えやすいところ・注意・対処</summary>
 

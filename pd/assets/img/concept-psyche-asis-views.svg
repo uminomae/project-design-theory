@@ -5,6 +5,7 @@
 <rect width="880" height="710" fill="#ffffff"/>
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c9692c"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b0367a"/></marker></defs>
 <text x="18" y="26" font-size="14" fill="#1f2937" font-weight="700">この図は、プロジェクトデザインのフローの上で、このページがどこに当たるかを示します</text>
+<g opacity="0.35">
 <rect x="14" y="40" width="500" height="616" rx="12" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
 <circle cx="246" cy="191" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
 <circle cx="294" cy="191" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
@@ -23,6 +24,7 @@
 <rect x="800" y="40" width="56" height="616" rx="12" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
 <rect x="582" y="62" width="136" height="64" rx="8" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
 <rect x="26" y="666" width="22" height="14" rx="3" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+</g>
 <rect x="345" y="172" width="14" height="206" rx="7" fill="#1f8a5b" fill-opacity="0.16" stroke="#1f8a5b" stroke-width="1.2"/>
 <circle cx="352" cy="170" r="9" fill="#1f8a5b"/>
 <text x="352" y="174" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
@@ -39,6 +41,7 @@
 <circle cx="514" cy="158" r="9" fill="#1f8a5b"/>
 <text x="514" y="162" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
 <rect x="598" y="371" width="104" height="150" rx="8" fill="none" stroke="#1f8a5b" stroke-width="1.6" stroke-dasharray="5 3"/>
+<g opacity="0.35">
 <path d="M246 225 V273" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
 <path d="M294 225 V273" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
 <path d="M270 259 V307" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
@@ -96,6 +99,7 @@
 <text x="792" y="624" font-size="10" fill="#1f2937" text-anchor="end" opacity="0.85">全体（システム）</text>
 <text x="54" y="678" font-size="12" fill="#1f2937">円・箱＝Being・状態・資源</text>
 <text x="374" y="678" font-size="12" fill="#1f2937">矢印＝Doing・振る舞い・変化</text>
+</g>
 <text x="26" y="78" font-size="10" fill="#b0367a" font-weight="600">処理はすべて自分の中。相手との関わりは環境の側</text>
 <text x="828" y="214" font-size="12" fill="#1f8a5b" text-anchor="middle" font-weight="700">相手</text>
 <rect x="599" y="320" width="102" height="38" rx="8" fill="none" stroke="#b0367a" stroke-width="2.5"/>
