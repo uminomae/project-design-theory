@@ -8,7 +8,6 @@ note: "Short English edition of READER-psyche-asis.md (condensed and translated 
 <div class="reader-lead glow-card" id="pa-gist"><span class="reader-lead__label">In short</span>
 <p>What state is the mind of the person in front of you, or your own mind, in right now? This page describes, as one case, how pjdhiro looks at that.</p>
 <p>This page is pjdhiro's theory from naive personal experience. It deals not with a lofty ability, but with a plain ability that all people share and use in everyday life. Because it cannot be fully described in words, the page lights it from three directions, like the blind men describing an elephant. The same thing appears in Eastern history (books of the ninja arts), when seen with the scientific attitude of the West (research in psychiatry and clinical psychology), and in wishes for the development of young children (anime songs).<!--出どころ:decisions 2026-12-11--></p>
-<p>Why anime songs? Pretty Cure is a children's anime that has run in Japan since 2004 and now airs on Sunday mornings. It is entertainment, but pjdhiro sees its theme as fighting weakness and the evil in the heart with love. Through battles and friendships, it seems to raise in young children the skills of handling the mind and processing emotions, much as culture or early-childhood education does. Having watched a child grow up with the series, pjdhiro guesses that its influence is large.<!--出どころ:付箋 i20261212022931qn9--></p>
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Please note</span>
