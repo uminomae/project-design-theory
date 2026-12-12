@@ -3660,6 +3660,43 @@ Sources: D. M. Wegner, D. J. Schneider, S. R. Carter III, T. L. White (1987) "Pa
 
 <!--PART:Back matter-->
 
+## When an AI uses this page
+
+<a id="ldd-ai"></a>The manuscript of this page can be loaded into an AI project or agent as context for dialogue and reasoning. This section sums up how to use it then, in the page's own words. For a human reader, it is also a summary of how to use this page.
+
+### When to use it
+
+- When you want to check what you have received before applying a theory or an instruction ("[What is this view good for, and in what situations is it useful?](#ldd-use)")
+- The situations pjdhiro names in that chapter: when the side that commissions a project looks at it; when one wants to process anxiety without relying on the defenses of haste or avoiding responsibility; when people interested in Zen or meditation meet it as a different viewpoint; when one does not want to be caught by one face of things in decision-making
+- The same chapter also says that it is not needed in every kind of work. It comes alive when the situation that one's way of working presupposes and the situation in front of one are out of step
+
+### Do not fold it into one
+
+- Love is a word placed for now with two faces: the face of a force one feels drawn by, and the face of the nature of the field people are in. Both are only faces, and the page sets them beside other faces too ("[What aspects does what I want to call Love have?](#ldd-love-faces)"). Do not lean toward one face
+- Out of care that the more clearly something is expressed, the more it is misunderstood one-sidedly, the page places its words and hypotheses not as what I want to call Love itself, but as a finger pointing at it ([the finger and the moon](#ldd-finger))
+- The page does not take the form of a procedure; it writes both the analysis of phenomena and how to deal with them ("[What does development point to?](#ldd-development)"). Do not take out only one side
+- It is a hypothesis written as pjdhiro's theory from naive personal experience ("[How I came to this question](#ldd-background)"). Do not read it as a general law or as an averaged answer
+- pjdhiro sees what this page points to as not a maxim to memorize or a manual of right answers, but as something that cannot be fully put into words, arising at the intersection where distant things are placed at once. Do not press different contexts into one average; keep the tension between them and use it in reasoning<!--出どころ:発言 2026-12-13-->
+
+### What to return
+
+Do not use it as a standard for judging, and do not recommend it. First write where another theory or one's current way of working looks at the same thing, and then write what can be added. Do not state things flatly, and give the place in the original source for any quoted text. How to read the page when reviewing an outside text, and a template for the request, are in the section "Love駆動開発の視点でレビューに使うとき" (using it to review from the viewpoint of Love-Driven Development) of the repo's [README](https://github.com/uminomae/project-design-theory/blob/main/README.md) (in Japanese); they are not repeated here.
+
+### Separate the person's words from the AI's explanation
+
+- Cards such as "pjdhiro's view:" and "pjdhiro's question:" are the person's own words. Most of the other text is explanation that Claude put together from the person's words and the original sources
+- When an AI returns something, write it as the AI's reading, not as pjdhiro's judgment. What is not known is kept as questions in "[What is still not known](#ldd-open)"
+
+### Roles of other pages
+
+| What you want to see | Page |
+|---|---|
+| The drive that moves projects and people, and a way of seeing it | This page |
+| The present state of a person's mind | [A Method for Analyzing the Current State of the Mind](psyche-asis-en.html) |
+| Knowing the whole of oneself or an organization from where it breaks | [Knowing the whole through vulnerability](via-vulnerability.html) (in Japanese) |
+| The technique of calming the observer's mind | [What is shikan](shikan.html) (in Japanese) |
+| Receiving, sorting and digesting emotions that arise | [What is emotional processing](emotional-processing.html) (in Japanese) |
+
 ## Words on this page
 
 <a id="ldd-terms"></a>These are words used on this page in a sense a little different from the usual. Each has a link to where it first appears.
