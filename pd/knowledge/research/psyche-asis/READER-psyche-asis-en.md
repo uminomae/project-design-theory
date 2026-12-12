@@ -201,6 +201,7 @@ pjdhiro lists things such as these.<!--出どころ:発言 2026-12-10-->
 - How strong one's fixations are
 - Physical strength and health
 - Chances to recover, such as family life and hobbies
+- The ability to release strain outward<!--出どころ:発言 2026-12-12-->
 
 ### Guessing
 
