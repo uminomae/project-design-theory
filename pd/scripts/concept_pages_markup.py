@@ -79,6 +79,9 @@ def figure_md(f):
         out.append(f"<figcaption>{f['caption']}</figcaption>")
     out.append("</figure>")
     text = "\n".join(out)
+    if f.get("explain"):
+        # explain：図の下の畳み「図の解説」。図の読み方を短く箇条で（2026-12-12・心の現状分析手法）
+        text += f"\n\n<details><summary>図の解説</summary>\n\n{f['explain']}\n\n</details>"
     if f.get("reading"):
         text += f"\n\n<details><summary>図の読み方</summary>\n\n{f['reading']}\n\n</details>"
     return text

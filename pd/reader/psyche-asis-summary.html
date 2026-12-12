@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
   ⚠️ このファイルは生成物のテンプレートです。生成物 reader/psyche-asis-summary.html を直接編集しないでください。
-  正本:   knowledge/research/psyche-asis/READER-psyche-asis-summary.md（中身は psyche-asis-summary.json。解説のページの冒頭も同じ JSON から組む）
+  正本:   knowledge/research/psyche-asis/READER-psyche-asis-summary.md（中身は psyche-asis.json。解説のページの冒頭も同じ JSON から組む）
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  この文書は「心の現状分析手法（まとめ）」のページです。解説のページ（psyche-asis.html）の要点を一枚ずつのカードにまとめた入口で、中身は psyche-asis-summary.json から組む。
+  この文書は「心の現状分析手法（まとめ）」のページです。解説のページ（psyche-asis.html）の要点を一枚ずつのカードにまとめた入口で、中身は psyche-asis.json から組む。
     pjdhiro 本人の言葉は「pjdhiro のやり方：」「pjdhiro の見方：」などで引用。
   文責は Claude。
   ============================================================================
@@ -101,18 +101,16 @@
                 <b>この記事は AI（Claude Opus 5.5）が調査し、執筆しています。</b>最終更新：2026-12-12<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
-                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/psyche-asis/psyche-asis-summary.json">GitHub の原稿</a>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/psyche-asis/psyche-asis.json">GitHub の原稿</a>
             </div>
             <header class="reader-hero" id="overview">
-                <h1>心の現状分析手法（まとめ） <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
+                <h1>心の現状分析手法（まとめ） <span class="reader-version" data-reader-version="1.004" title="版。直すたびに 0.001 上がります">ver. 1.004</span></h1>
                 <p class="reader-subtitle">pjdhiro の実践の一事例 — 解説のページの要点を一枚ずつに</p>
             </header>
             <article class="reader-article prose-block">
 <p class="reader-lead">人の心の、いまの状態を、pjdhiro がどう見ているかを、一枚ずつのカードにまとめました。詳しい本文・出典・注意は<a href="psyche-asis.html">解説のページ</a>にあります。</p>
 
-<div class="sm-bar"><button type="button" class="fig-zoom" data-sm-start>スライドで見る</button></div>
-
-<div class="sm-deck" data-sm-deck>
+<div class="sm-deck">
 
 <section class="sm-slide glow-card" aria-label="問いと今の答え"><p class="reader-lead"><span class="reader-lead__label">問い</span><span class="reader-lead__question">人の心の、いまの状態を、pjdhiro はどう見ているのでしょうか。</span></p><p class="reader-lead"><span class="reader-lead__label">今の答え</span>pjdhiro のやり方は、五つの見方を重ねるものです。</p></section>
 
@@ -120,8 +118,13 @@
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-views" data-zoom data-zoom-title="心の現状分析手法の五つの見方を、デザインフローの骨格に置いた図">
 <img src="../assets/img/concept-psyche-asis-views.svg" alt="五つの見方を、デザインフローの骨格に置いた図。自分の枠の中に、入力・処理・出力の頭・心・身体の円が縦に並び、その右に見方ごとの縦の帯がある。1 初期化する（止観）は入力から処理まで、4 要因に分ける（穴・耐性・圧）は処理、3 照らし合わせる（エニアグラム・発達段階）と 5 モデル化する（力動の三つの軸）は処理から出力までにかかる。2 溶け込む（自他の境）は、自分と外部・環境の境の入力の矢印の上にあり、相手は環境の側にいる。帯から、作業の箱の「現状を分析する」へ太い矢印が向かい、「このページ」と添える。下の凡例では、2・3・4 を括って「抱持が要る　わからなさに耐える」と添える。構想する〜実行するが点線で囲まれ、その右に対処（関連リンク）と添えてある。" loading="lazy">
-<figcaption><ul><li>この図は、<a href="design-flow.html">プロジェクトデザインのフロー</a>の上で、このページがどこに当たるかを示します。</li><li>このページが扱うのは、作業の始めの「現状を分析する」のうち、人の心のいまの状態を見るところです。</li><li>見る処理はすべて自分の中で起き、相手との関わりは環境の側にあります。</li><li>縦の帯は、それぞれの見方がかかる所です。</li><li>2 から 4 では、わからなさに耐える<a href="holding.html">抱持</a>が要ります。細部を分けて明らかにできないうちは、不快さを早く解消したい欲求と向き合います。</li><li>対処は、そのあとの構想する〜実行するにかかります。</li></ul></figcaption>
 </figure>
+
+<details class="acc"><summary>図の解説</summary>
+
+<ul><li>この図は、<a href="design-flow.html">プロジェクトデザインのフロー</a>の上で、このページがどこに当たるかを示します。</li><li>このページが扱うのは、作業の始めの「現状を分析する」のうち、人の心のいまの状態を見るところです。</li><li>見る処理はすべて自分の中で起き、相手との関わりは環境の側にあります。</li><li>縦の帯は、それぞれの見方がかかる所です。</li><li>2 から 4 では、わからなさに耐える<a href="holding.html">抱持</a>が要ります。細部を分けて明らかにできないうちは、不快さを早く解消したい欲求と向き合います。</li><li>対処は、そのあとの構想する〜実行するにかかります。</li></ul>
+
+</details>
 
 </section>
 
@@ -232,11 +235,15 @@
 <figcaption>縦は心の層、横は自分と相手です。番号の箱を押すと、その見方の解説の章に移ります。</figcaption>
 </figure>
 
+<details class="acc"><summary>図の解説</summary>
+
+<ul><li>縦は心の層で、下から身体や心の信号・感情や認知の処理・思考や言葉です。横は、左が自分（見る側）、右が相手（見る先）です。</li><li><a href="psyche-asis.html#pa-zero">1 初期化する</a>（止観）は、自分の側の縦の帯です。見る側の心を落ち着いた基準に整え、そのずれとして変化を見ます。ほかの四つの土台です。</li><li><a href="psyche-asis.html#pa-merge">2 溶け込む</a>は、相手を見るときだけ使います。境を薄くして相手に溶け込み、戻って分けて見ます。戻れることが、耐性です。</li><li><a href="psyche-asis.html#pa-81">3 照らし合わせる</a>は、相手の言葉や行動（見えるもの）を、エニアグラムの型とレベルに照らします。型は、守りたい穴です。</li><li><a href="psyche-asis.html#pa-load">4 要因に分ける</a>は、見えない相手の心で起きていること（穴 → 防衛と制御 → 自と他）を、内（穴・耐性）と外（圧）に分けて推測します。</li><li><a href="psyche-asis.html#pa-axes">5 モデル化する</a>は、推測したものを、力動の三つの軸（悪と弱・防衛と制御・自と他）に単純化します。</li><li>五つは手順ではなく、重ねて使います。自分の心を見るときは、2 を外した四つで見ます（見る先も自分）。</li></ul>
+
+</details>
+
 </section>
 
 <section class="sm-slide glow-card" aria-label="使うときの注意"><div class="reader-lead"><span class="reader-lead__label">注意</span><span class="reader-lead__question">使うときの注意</span><ul class="reader-lead__list"><li>溶け込む・照らし合わせる・要因に分けるの三つでは、<a href="holding.html">抱持</a>が要ります。曖昧さや、わからなさに耐えることです。</li></ul></div><p class="reader-lead"><span class="reader-lead__label">読み違えやすいところ</span>五つを手順と読むこと。自分を見るときも溶け込む段が要ると読むこと。溶け込むことを、戻らない融合と読むこと。型を人の種類と、レベルを人の格付けと読むこと。推測した状況を、事実と読むこと</p></section>
-
-<section class="sm-slide glow-card" aria-label="対処は、関連リンクのページへ"><div class="reader-lead"><span class="reader-lead__label">対処</span><span class="reader-lead__question">対処は、関連リンクのページへ</span>分析のあとの対処には、たとえば、受容すること、不安とともにあることを支えることがあります。<ul class="reader-lead__list"><li><a href="anxiety.html#守りに戻るか向き合い続けるか">不安とは</a><br>湧いた不安が、そのまま向き合い続けることにつながるとは限りません。守りに戻ることは、無くすべきことだけではありません。</li><li><a href="emotional-processing.html#ep-flow-table">感情処理とは</a><br>pjdhiro は、感情処理を、感情を受け止め、整理し、消化する、くり返しの過程と見ています。</li><li><a href="interpersonal-skills.html">人間関係のスキル</a><br>情報も、知識も、言葉も、人の感情と信頼と心の状態を通って運ばれるからではないか、と読みます。</li><li><a href="knowledge-trust.html">知への信頼とは</a><br>人は、使う知識の全部を自分で確かめているわけではありません。伝えてくれる人を信じて受け取り、使って暮らしています。</li><li><a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a><br>何をおそれ、何を失いたくないと感じているかで、同じ言葉の届き方が変わるのかもしれません。</li></ul></div></section>
 
 <section class="sm-slide glow-card" aria-label="詳細はこちら"><p class="reader-lead"><span class="reader-lead__label">解説</span><span class="reader-lead__question">詳細はこちら</span>五つの見方の詳しい中身・出典・自分を見るときの使い方は、解説のページにあります。</p><div class="reader-linkcards"><a class="reader-linkcard glow-link" href="psyche-asis.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
@@ -262,6 +269,5 @@
     <script src="../src/reader-flow.js" defer></script>
     <script src="../src/reader-peek.js" data-peek-mode="remote" defer></script>
     <script type="module" src="../src/reader-menu.js"></script>
-    <script src="../src/summary-slides.js" defer></script>
 </body>
 </html>

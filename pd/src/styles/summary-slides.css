@@ -1,29 +1,10 @@
 /* まとめのページ（reader/psyche-asis-summary.html ほか・2026-12-12）。
    部品は読み物の共通のもの（.glow-card・.reader-lead・.reader-linkcard・図の .fig-zoom と .fig-zoom-modal）を使い、
-   ここには並べ方と、スライドで一枚ずつ見せる所だけを置く（DESIGN-RULES §0a・§16）。新しい色・字・枠は足さない。 */
+   ここには一枚ずつのカードを縦に並べる所だけを置く（DESIGN-RULES §0a・§16）。新しい色・字・枠は足さない。
+   スライドで一枚ずつ見せる切り替えは、ページを送るのと変わらないので外した（2026-12-12）。 */
 
-.sm-bar { margin: 1.2em 0; }
-.sm-bar .fig-zoom { margin: 0; }
 .sm-deck { display: grid; gap: 18px; }
 .sm-slide { padding: 22px 24px; border-radius: 14px; }
 .sm-slide > .reader-lead:last-child, .sm-slide .reader-linkcards { margin-bottom: 0; }
 .sm-slide--fig figure { margin: .6em 0 0; }
-
-/* スライド：図の拡大と同じモーダルの中で、一枚ずつ */
-.sm-modal__body.reader-article { max-width: none; padding: 1rem 4vw; display: grid; place-items: center; }
-.sm-modal .sm-deck { width: min(100%, 1100px); }
-.sm-modal .sm-slide { display: none; box-shadow: none; }
-.sm-modal .sm-slide.is-current { display: block; font-size: clamp(1rem, 1.6vw, 1.35rem); }
-.sm-modal .sm-slide--fig figure { box-shadow: none; padding: .8rem; }
-/* スライドでは、図の上のリードが説明を受け持つので、図の下の説明は畳む */
-.sm-modal .sm-slide--fig figcaption { display: none; }
-.sm-modal .sm-slide--fig img, .sm-modal .sm-slide--fig figure > svg {
-  display: block; width: auto; max-width: 100%; max-height: calc(100dvh - 22rem); height: auto; margin: 0 auto;
-}
-.sm-modal__foot {
-  flex: none; display: flex; gap: .6rem; align-items: center; justify-content: center;
-  padding: .5rem; border-top: 1px solid var(--glass-border-soft);
-}
-.sm-modal__foot .fig-zoom { margin: 0; }
-.sm-modal__foot .fig-zoom:disabled { opacity: .4; cursor: default; }
-.sm-count { font-family: var(--sans); font-size: .9rem; color: var(--mid); min-width: 4em; text-align: center; }
+.sm-slide--fig details { margin: .6em 0 0; }

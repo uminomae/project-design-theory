@@ -611,26 +611,26 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 
 <!--OPEN-->
 
-<a id="pa-response"></a>分析のあとの対処には、たとえば、受容すること、不安とともにあることを支えることがあります。<!--出どころ:発言 2026-12-10--> 対処に役立つページを、関連リンクとして紹介します。
+<a id="pa-response"></a>分析のあとの対処には、たとえば、受容すること、不安とともにあることを支えることがあります。<!--出どころ:発言 2026-12-10--> 対処に役立つページを紹介します。カードの鉤括弧の中は、そのページの本文からの抜粋です。
 
 <strong>pjdhiro の場合：</strong>コピーするかのように、自他境界を超えて融合的な状態で感じるものを、自らのもののように消化する、という対処をしています。消化は、受容などの、なるべく健全な制御で行います。それが良いのかは分かりませんが、読者の参考になれば。<!--出どころ:発言 2026-12-10-->
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="anxiety.html#守りに戻るか向き合い続けるか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">不安とは：守りに戻るか、向き合い続けるか</span><span class="reader-linkcard__sub">不安とともにあることを支えるときに。不安が湧いたあと、守りに戻らずに向き合い続けるための支え</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/anxiety.html#守りに戻るか向き合い続けるか</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">不安とは：守りに戻るか、向き合い続けるか</span><span class="reader-linkcard__sub">不安とともにあることを支えるときに。「守りに戻ることは、無くすべきことだけではありません。」</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/anxiety.html#守りに戻るか向き合い続けるか</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="emotional-processing.html#ep-flow-table">
 <img class="reader-linkcard__thumb" src="../assets/ogp/emotional-processing.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは：感情処理の流れと、六つの要素</span><span class="reader-linkcard__sub">自分の反応を観て、人の感情と自分の感情を分けるときに。感情処理の流れと、pjdhiro の実践「在る、分ける」</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html#ep-flow-table</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは：感情処理の流れと、六つの要素</span><span class="reader-linkcard__sub">湧いた感情を受け止め、整理するときに。「メタ認知を使って、感情を観て、自分の反応を外から見る。心理的境界を意識して、人の感情と自分の感情を分ける。」</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html#ep-flow-table</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="interpersonal-skills.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">人間関係のスキル</span><span class="reader-linkcard__sub">言葉の受け止め方を確かめ、誤解を解くときに。人と関わるときに要る力</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/interpersonal-skills.html</span></span>
+<a class="reader-linkcard glow-link" href="interpersonal-skills.html#is-why">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">人間関係のスキル：人間関係は、なぜ重要なのか</span><span class="reader-linkcard__sub">話が通じないと感じたときに。「話しても通じないとき、足りないのは説明だけとは限らない。」</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/interpersonal-skills.html#is-why</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="knowledge-trust.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">知への信頼とは</span><span class="reader-linkcard__sub">分かったことが、誰を信じて成り立っているかを見直すときに。知識は、人への信頼に乗って流れる</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/knowledge-trust.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">知への信頼とは</span><span class="reader-linkcard__sub">分かったことが、誰を信じて成り立っているかを見直すときに。「人は、使う知識の全部を自分で確かめているわけではありません。」</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/knowledge-trust.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="mind-state-words.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか</span><span class="reader-linkcard__sub">同じ言葉が、相手には違う意味で届いていると気づいたときに。同じ言葉が、発達の段階ごとに、どう受け止められるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか</span><span class="reader-linkcard__sub">同じ言葉が、相手には違う意味で届いていると気づいたときに。「何をおそれ、何を失いたくないと感じているかで、同じ言葉の届き方が変わるのかもしれません。」</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
 </a>
 </div>
 
