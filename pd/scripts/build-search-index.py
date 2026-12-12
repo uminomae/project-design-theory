@@ -75,7 +75,7 @@ VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "met
 SKIP_TAGS = {"script", "style", "noscript", "template", "svg", "button", "select", "textarea", "nav", "header", "footer", "aside"}
 SKIP_SUMMARY = re.compile(r"^(出典|Sources?\b|References\b|原典と、読む順|リンク集|Links\b)")
 SKIP_PARA = re.compile(r"^(出典|Sources?|References)\s*[：:]")
-SKIP_CLASS = {"reader-refs", "refs", "mc-src"}
+SKIP_CLASS = {"reader-refs", "refs", "mc-src", "reader-overview-end"}  # 概要と本文の区切りの札は本文でない（2026-12-12）
 OPEN_TAG = re.compile(r"<([a-zA-Z][\w-]*)\b([^>]*)>")
 ARTICLE_TAG = re.compile(r"<article\b[^>]*>")
 

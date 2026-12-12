@@ -65,8 +65,8 @@ def overview_blocks(src: str) -> list[dict]:
     if not m:
         return []
     rest = src[m.end():]
-    # 部の見出し（reader-part）も概要の終わり。表と図は平らな字に崩れるので取らない（2026-12-09）
-    stop = re.search(r'<details\b|<h2\b|<hr\b|<section\b|</section>|<div class="reader-part', rest)
+    # 部の見出し（reader-part）と、概要と本文の区切り（reader-overview-end・2026-12-12）も概要の終わり。表と図は平らな字に崩れるので取らない（2026-12-09）
+    stop = re.search(r'<details\b|<h2\b|<hr\b|<section\b|</section>|<div class="reader-(?:part|overview-end)', rest)
     body = rest[: stop.start()] if stop else rest[:6000]
     body = re.sub(r"<(table|figure)\b.*?</\1>", "", body, flags=re.S)
     blocks: list[dict] = []

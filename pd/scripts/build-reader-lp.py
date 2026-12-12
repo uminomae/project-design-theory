@@ -1810,6 +1810,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     page = TPL.read_text(encoding="utf-8")
     page = page.replace("<!--BODY-->", html).replace("<!--UPDATED-->", UPDATED_MARK)
     page = mark_overview(page, STYLE)
+    page = mark_overview_end(page)
     # 概念ページの創造の5段階の章（concept_pages_markup の図）は、reader-peek.js の図の小窓で開く。
     # 雛形がまだ読み込んでいなければ、reader-flow.js の後に足す（2026-12-09）
     if f'id="{concept_pages_markup.FIVE_FIG_ID}"' in page and "reader-peek.js" not in page:
@@ -1889,6 +1890,30 @@ def mark_overview(page: str, style: str) -> str:
         if n:
             return page
     sys.exit("ERROR: 冒頭の概要（.reader-summary__title か .reader-hero）が見つからない")
+
+
+# 概要の終わりの区切り（DESIGN-RULES §16 の「概要と本文の区切り」・2026-12-12）。
+# 冒頭の概要のあと、最初の部（.reader-part）か章（details.sec）の前に一つだけ置く。
+# 見た目は reader-flow.css の .reader-overview-end が持ち、ページごとに手で足さない
+OVERVIEW_END_CLASS = "reader-overview-end"
+OVERVIEW_END_LABEL = {"ja": "本文", "en": "Main text"}
+
+
+def mark_overview_end(page: str) -> str:
+    """概要のあと、最初の部か章の前に区切りを一つ置く。部も章も無いページ（glow 型ほか）は何もしない。"""
+    if f'class="{OVERVIEW_END_CLASS}"' in page:
+        return page
+    start = page.find(f'id="{OVERVIEW_ID}"')
+    if start < 0:
+        return page
+    hits = [i for i in (page.find('<div class="reader-part', start), page.find('<details class="sec', start)) if i >= 0]
+    if not hits:
+        return page
+    at = min(hits)
+    lang = "en" if re.search(r'<html[^>]*\blang="en', page) else "ja"
+    sep = (f'<div class="{OVERVIEW_END_CLASS}" role="separator" aria-label="{OVERVIEW_END_LABEL[lang]}">'
+           f'<span>{OVERVIEW_END_LABEL[lang]}</span></div>\n')
+    return page[:at] + sep + page[at:]
 
 
 # 日付を保つかを見るとき、版の数と最終レビューの行は中身に数えない（2026-12-10）

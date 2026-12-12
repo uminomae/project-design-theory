@@ -2,6 +2,6 @@
 
 <!--文章の決まり：入れ物ごとの文体は、解説のページと同じ writing-rules.json。中身は psyche-asis.json に書き、ここには印だけを置く-->
 
-<p class="reader-lead">人の心の、いまの状態を、pjdhiro がどう見ているかを、一枚ずつのカードにまとめました。詳しい本文・出典・注意は<a href="psyche-asis.html">解説のページ</a>にあります。</p>
+<p class="reader-lead"><a href="psyche-asis.html">解説のページ</a>の内容を、コンパクトにまとめたものです。問いと今の答え、二枚の図、使うときの注意の順に並べています。詳しい本文と出典は、解説のページにあります。</p>
 
 <!--SUMMARY:psyche-asis:page-->

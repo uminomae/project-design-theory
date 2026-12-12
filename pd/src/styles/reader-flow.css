@@ -155,6 +155,31 @@ body.reader-flow details.sec > summary:hover { color: var(--gold); }
 body.reader-flow details.sec .secbody { padding: 2px 0 10px; }
 body.reader-flow details.sec .secbody > *:first-child { margin-top: 14px; }
 
+/* ===== 概要と本文の区切り（DESIGN-RULES §16・2026-12-12） =====
+   冒頭の概要のあと、最初の部か章の前に、余白と、中央の短い金の線に挟んだ小さな「本文」（英語版は Main text）を置く。
+   要素は build-reader-lp.py の mark_overview_end が作る。正本 MD とページに手で足さない */
+body.reader-flow .reader-article .reader-overview-end {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    max-width: 18em;
+    margin: 56px auto 44px;
+    color: var(--gold);
+    font-size: 0.75rem;
+    letter-spacing: 0.3em;
+    line-height: 1;
+}
+body.reader-flow .reader-article .reader-overview-end::before,
+body.reader-flow .reader-article .reader-overview-end::after {
+    content: "";
+    flex: 1;
+    border-top: 1px solid var(--gold);
+}
+body.reader-flow .reader-article .reader-overview-end span { padding-left: 0.3em; } /* 字間の後ろの空きと釣り合わせる */
+body.reader-flow .reader-article .reader-overview-end:first-child { margin-top: 0; }
+body.reader-flow .reader-article .reader-overview-end + .reader-part,
+body.reader-flow .reader-article .reader-overview-end + details.sec { margin-top: 0; }
+
 /* ===== 部の区切り（章をまとめる。正本 MD の <!--PART:第一部|題-->・#20） ===== */
 body.reader-flow .reader-article .reader-part {
     margin: 56px 0 4px;

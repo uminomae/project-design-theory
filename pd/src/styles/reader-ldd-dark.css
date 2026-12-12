@@ -374,3 +374,5 @@ html.ldd-dark body.reader-flow .reader-wrap::before {
    pjdhiro 2026-11-18「この箇所にスペースを入れたい。第一部が本文として開始することをはっきりと示したい。他の部の間のように」
    「文章もあるから、結構空いてるよね。空けて欲しい。文字があってもなくてもいいので」） */
 html.ldd-dark body.reader-flow .reader-article .reader-part:first-child { margin-top: 380px; }
+/* 2026-12-12 から、第一部の前に共通の概要と本文の区切り（.reader-overview-end）が入る。空きはその上に移す */
+html.ldd-dark body.reader-flow .reader-article .reader-overview-end:first-child { margin-top: 340px; }
