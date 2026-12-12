@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/heart-sutra.html を直接編集しないでください。
+  正本:   knowledge/research/heart-sutra/READER-heart-sutra.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「般若心経とは」のページです（工事中）。般若心経を、玄奘訳の本文を原典の行で段ごとに読み、中観・唯識・華厳・禅・真言の読みと、経の成り立ちの論争（Nattier の説と反論）を、割れたまま並べる概念ページ。経の名の来歴と、字数・咒の字・自性の有無などの細かな違いも見る。不二（非二元）とはと Love駆動開発に散っていた心経の説明を一つにまとめた（2026-12-12）。
+  経と注釈は CBETA・SAT の大正蔵の本文で照合した。Claude の読みには「Claude の見立て」と書く。pjdhiro の見方のカードは、pjdhiro が出すと決めたもの（Love駆動開発の禅の視点の章と同じ）。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>般若心経とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/heart-sutra.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="般若心経を、玄奘訳の本文を原典の行で段ごとに読み、中観・唯識・華厳・禅・真言の読みと、経の成り立ちの論争（Nattier の説と反論）を、割れたまま並べる概念ページ。経の名の来歴と、字数・咒の字・自性の有無などの細かな違いも見る。">
+    <meta property="og:title" content="般若心経とは">
+    <meta property="og:description" content="般若心経を、玄奘訳の本文を原典の行で段ごとに読み、中観・唯識・華厳・禅・真言の読みと、経の成り立ちの論争（Nattier の説と反論）を、割れたまま並べる概念ページ。経の名の来歴と、字数・咒の字・自性の有無などの細かな違いも見る。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/heart-sutra.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="般若心経とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-12">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "般若心経とは",
+          "description": "般若心経を、玄奘訳の本文を原典の行で段ごとに読み、中観・唯識・華厳・禅・真言の読みと、経の成り立ちの論争（Nattier の説と反論）を、割れたまま並べる概念ページ。経の名の来歴と、字数・咒の字・自性の有無などの細かな違いも見る。",
+          "keywords": "般若心経, Heart Sutra, Prajñāpāramitāhṛdaya, 色即是空, 空, 五蘊, 玄奘, 空海, 般若心経秘鍵, 中観, 唯識, 華厳, 禅, Nattier, 不二, 非二元, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-12",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "般若心経（Heart Sutra）"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「般若心経とは」のページです（工事中）。般若心経を、玄奘訳の本文を原典の行で段ごとに読み、中観・唯識・華厳・禅・真言の読みと、経の成り立ちの論争（Nattier の説と反論）を、割れたまま並べる概念ページ。経の名の来歴と、字数・咒の字・自性の有無などの細かな違いも見る。このサイトで心経に触れる所（不二（非二元）とは・Love駆動開発・止観とは・心の現状分析手法）を並べる。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/heart-sutra/READER-heart-sutra.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>般若心経とは</h1>
+                <p class="reader-subtitle">短い経は、どう読まれてきたか</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="nondual.html">不二（非二元）とは</a> ・
+                <a href="shikan.html">止観とは</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

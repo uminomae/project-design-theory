@@ -986,6 +986,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 般若心経とは（工事中）。玄奘訳を段ごとに読み、学派ごとの読みと成り立ちの論争を割れたまま並べる概念ページ。
+        # 不二（非二元）とはと Love駆動開発に散っていた心経の説明を一つにまとめた（2026-12-12）
+        ROOT / "knowledge/research/heart-sutra/READER-heart-sutra.md",
+        ROOT / "scripts/reader-heart-sutra-template.html",
+        ROOT / "reader/heart-sutra.html",
+        "flow",
+    ),
+    (
         # 忍術の伝書に書かれた、心の持ち方（工事中）。萬川集海・正忍記・忍秘伝の心の持ち方の条を、写本の画像で読んで
         # 書ごとに並べる。翻字は崩し字を Claude が読んだもの。画像は載せず所蔵者のビューアへリンク（2026-12-11）
         ROOT / "knowledge/research/ninja-mind/READER-ninja-mind.md",
