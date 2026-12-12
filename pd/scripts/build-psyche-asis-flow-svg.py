@@ -11,7 +11,11 @@ HOME のスライダーの静止画（build-psyche-asis-still.mjs）と同じ層
 矢印は本文にある関係と判断のページの答えだけ：溶け込んで、戻って分けて見る／型は守りたい穴がどれか／
 4 の穴は 5 の悪と弱にあたる／圧は外から心を動かす力／止観と「戻れること」は耐性に重なる。五つを順につなぐ矢印は描かない。
 見方の置き方は判断のページで pjdhiro が直した。試作で、推敲を重ねる。
+箱の短い説明（fig）と、押すと開く解説の章（anchor）・下の括り（care.figure_note）は、まとめの正本
+knowledge/research/psyche-asis/psyche-asis-summary.json から取る（2026-12-12。図に説明とリンクを持たせ、まとめと冒頭の重複を省く）。
+図はページに直に置く（concept-figures.json の inline）。リンクは reader/ から見た相対の psyche-asis.html#…。
 """
+import json
 import html
 import subprocess
 from pathlib import Path
@@ -19,6 +23,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "assets/img/concept-psyche-asis-flow.svg"
 OGP = ROOT / "assets/ogp/psyche-asis.png"
+SUMMARY = json.loads((ROOT / "knowledge/research/psyche-asis/psyche-asis-summary.json").read_text(encoding="utf-8"))
+VIEWS = {v["n"]: v for v in SUMMARY["views"]}
+EXPLAIN = SUMMARY["explain"]
 
 W, H = 1200, 630
 FONT = '"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif'
@@ -39,6 +46,17 @@ def text(x, y, s, size=15, fill=INK, anchor="start", weight="400", op=1):
     o = f' fill-opacity="{op}"' if op != 1 else ""
     return (f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" fill="{fill}"{o} '
             f'text-anchor="{anchor}">{esc(s)}</text>')
+
+
+def link(n, parts):
+    """番号の見方の部品を、解説の章へのリンクで包む"""
+    v = VIEWS[n]
+    return ([f'<a class="paf-link" href="{EXPLAIN}#{v["anchor"]}"><title>{esc(v["name"])}：解説の章へ</title>']
+            + parts + ["</a>"])
+
+
+def view_box(x, y, w, h, n, color=NAVY, dash=False):
+    return link(n, box(x, y, w, h, n, VIEWS[n]["name"], VIEWS[n]["fig"], color, dash))
 
 
 def box(x, y, w, h, n, head, lines, color=NAVY, dash=False):
@@ -79,7 +97,7 @@ def build():
     e = []
     e.append(f'<rect width="{W}" height="{H}" fill="#ffffff"/>')
     e.append(text(40, 46, "心の現状分析手法", 26, INK, "start", "700"))
-    e.append(text(40, 76, "五つの見方を、心の層と、自分と相手の平面に置く（pjdhiro の実践の一事例）", 15, MUTE))
+    e.append(text(40, 76, "五つの見方を、心の層と、自分と相手の平面に置く（pjdhiro の実践の一事例）。番号の箱を押すと、解説の章へ", 15, MUTE))
 
     # 層の帯と名前
     for name, y0, y1 in LAYERS:
@@ -99,19 +117,19 @@ def build():
         e.append(text(1125, 300 + i * 20, s, 13, PRESS, "middle", "700"))
 
     # 1 初期化する（止観）：自分の束にかかる縦の帯。身体や心の信号と感情や認知の処理が主で、思考や言葉へ少しはみ出す
-    e.append(f'<rect x="200" y="250" width="150" height="290" rx="12" fill="{NAVY}" fill-opacity=".10" '
-             f'stroke="{NAVY}" stroke-width="1.6"/>')
-    e.append(f'<circle cx="218" cy="274" r="11" fill="{NAVY}"/>')
-    e.append(text(218, 279, "1", 13, "#ffffff", "middle", "700"))
-    e.append(text(236, 280, "初期化する", 16, NAVY, "start", "700"))
-    e.append(text(212, 304, "（止観）", 14, NAVY, "start", "700"))
-    for i, s in enumerate(["見る側の心を", "基準に整える", "まず観る ― 土台"]):
-        e.append(text(212, 340 + i * 21, s, 13.5, INK, "start", "400", .85))
+    band = [f'<rect x="200" y="250" width="150" height="290" rx="12" fill="{NAVY}" fill-opacity=".10" '
+            f'stroke="{NAVY}" stroke-width="1.6"/>',
+            f'<circle cx="218" cy="274" r="11" fill="{NAVY}"/>',
+            text(218, 279, "1", 13, "#ffffff", "middle", "700"),
+            text(236, 280, VIEWS["1"]["name"], 16, NAVY, "start", "700"),
+            text(212, 304, "（止観）", 14, NAVY, "start", "700")]
+    band += [text(212, 334 + i * 20, s, 13.5, INK, "start", "400", .85) for i, s in enumerate(VIEWS["1"]["fig"])]
+    e += link("1", band)
 
     # 思考や言葉の層：5・4・3（記号として扱う）。相手に近い側が 3
-    e += box(200, 128, 150, 118, "5", "モデル化する", ["力動の三つの軸", "悪と弱", "防衛と制御・自と他"])
-    e += box(372, 128, 140, 118, "4", "要因に分ける", ["穴・耐性（内）", "圧（外）"])
-    e += box(534, 128, 150, 118, "3", "照らし合わせる", ["エニアグラム", "型＝守りたい穴", "レベル＝囚われ"])
+    e += view_box(200, 128, 150, 118, "5")
+    e += view_box(372, 128, 140, 118, "4")
+    e += view_box(534, 128, 150, 118, "3")
     e += arrow("M534 214 L512 214", NAVY, 1.4)           # 型 → 穴
     e += arrow("M350 196 L372 196", NAVY, 1.4, end=False)
     e.append(text(361, 188, "＝", 14, NAVY, "middle", "700"))  # 4 の穴 ＝ 5 の悪と弱
@@ -120,7 +138,7 @@ def build():
     e += arrow("M350 420 Q420 390 420 252", NAVY, 1.3, "4 3", label=(358, 446, "耐性に重なる", "start"))
 
     # 2 溶け込む：信号の層で境をまたぎ、戻る
-    e += box(470, 452, 190, 84, "2", "溶け込む", ["相手を見るときだけ", "戻って、分けて見る"], MELT, dash=True)
+    e += view_box(470, 446, 190, 98, "2", MELT, dash=True)
     e += arrow("M660 476 Q720 450 790 476", MELT, 1.8, label=(725, 448, "溶け込む", "middle"))
     e += arrow("M790 506 Q720 532 660 506", MELT, 1.8, label=(725, 548, "戻れること → 耐性", "middle"))
 
@@ -141,14 +159,18 @@ def build():
     e += arrow("M1080 488 L1052 488", PRESS, 1.6)
 
     # 下の括り
-    e.append(text(40, 604, "五つの見方は手順ではなく、重ねて使う。自分の心を見るときは、2 を外した四つ（見る先も自分）。", 14, INK))
-    e.append(text(40, 624, "対処（受容する・不安とともにあることを支える など）は、関連リンクのページへ。", 13, MUTE))
+    note = SUMMARY["care"]["figure_note"]
+    e.append(text(40, 604, note[0], 14, INK))
+    e += [f'<a class="paf-link" href="{EXPLAIN}#{SUMMARY["response"]["anchor"]}"><title>関連リンクの章へ</title>',
+          text(40, 624, note[1] + " ↗", 13, NAVY), "</a>"]
 
     defs = "".join(marker(c) for c in (INK, NAVY, MELT, PRESS))
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
             f'font-family=\'{FONT}\' role="img">\n'
             f'<!-- pd/scripts/build-psyche-asis-flow-svg.py が作る。手で直さない。 -->\n'
-            f'<defs>{defs}</defs>\n' + "\n".join(e) + "\n</svg>\n")
+            f'<defs>{defs}</defs>\n'
+            '<style>.paf-link{cursor:pointer}.paf-link:hover rect,.paf-link:focus rect{fill-opacity:.2}'
+            '.paf-link:hover text,.paf-link:focus text{text-decoration:underline}</style>\n' + "\n".join(e) + "\n</svg>\n")
 
 
 if __name__ == "__main__":

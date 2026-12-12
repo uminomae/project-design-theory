@@ -19,7 +19,8 @@ import json
 import re
 from pathlib import Path
 
-DIR = Path(__file__).resolve().parents[1] / "knowledge/research/concept-pages"
+ROOT = Path(__file__).resolve().parents[1]
+DIR = ROOT / "knowledge/research/concept-pages"
 FIGURES = DIR / "concept-figures.json"
 RENDERED = DIR / "rendered"
 CP = re.compile(r"^[ \t]*<!--CP:[a-z0-9-]+-->[ \t]*\n?|<!--CP:[a-z0-9-]+-->", re.M)
@@ -65,8 +66,16 @@ def figure_md(f):
             raise ValueError(f"図 {f['id']} は live なのに {k} が無い")
     # zoom_title があれば、図に「拡大する」ボタンを置く（reader-peek.js の 3。2026-12-12）
     zoom = f' data-zoom data-zoom-title="{html.escape(f["zoom_title"], quote=True)}"' if f.get("zoom_title") else ""
-    out = [f'<figure class="glow-card reader-figure concept-figure" id="fig-{f["id"]}"{zoom}>',
-           f'<img src="{html.escape(f["image"], quote=True)}" alt="{html.escape(f["alt"], quote=True)}" loading="lazy">']
+    if f.get("inline"):
+        # inline：図の中のリンクが押せるよう、SVG をページに直に置く（心の現状分析手法の関係の図・2026-12-12）。拡大はしない
+        svg = (ROOT / f["image"].removeprefix("../")).read_text(encoding="utf-8")
+        svg = re.sub(r"<!--.*?-->\n?", "", svg).strip()
+        svg = svg.replace(' role="img">', f' role="group" aria-label="{html.escape(f["alt"], quote=True)}" '
+                          'style="display:block;width:100%;height:auto">', 1)
+        out = [f'<figure class="glow-card reader-figure concept-figure" id="fig-{f["id"]}">', svg]
+    else:
+        out = [f'<figure class="glow-card reader-figure concept-figure" id="fig-{f["id"]}"{zoom}>',
+               f'<img src="{html.escape(f["image"], quote=True)}" alt="{html.escape(f["alt"], quote=True)}" loading="lazy">']
     if f.get("caption"):
         out.append(f"<figcaption>{f['caption']}</figcaption>")
     out.append("</figure>")
