@@ -571,6 +571,11 @@ body:not(.reader-flow) .draft-banner a { color: var(--navy); text-decoration: un
 .reader-hero blockquote.reader-request p {
     color: var(--mid);
 }
+
+/* 原典の本文（経・古典の全文）の引用。地の引用（--mute）より濃くし、旧字が淡くて崩れて見えないようにする（2026-12-13） */
+.reader-article blockquote.reader-source p {
+    color: var(--mid);
+}
 .reader-article .reader-sources {
     font-family: var(--sans);
     font-size: 0.82rem;
