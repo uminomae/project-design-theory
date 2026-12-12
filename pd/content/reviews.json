@@ -695,6 +695,13 @@
         "commit": "1f38f2a57a964f6da4de2627f4d79f3ede7c71f6",
         "version": "1.006",
         "who": "pjdhiro"
+      },
+      {
+        "kind": "shikkuri",
+        "date": "2026-12-13",
+        "commit": "9dc60abb117a73299dee0fad48ea65bca096efba",
+        "version": "1.009",
+        "who": "pjdhiro"
       }
     ],
     "psyche-asis.html": [
@@ -711,6 +718,13 @@
         "commit": "e3cd19f50f41539aae04fffa0b752c655be9163c",
         "version": "1.136",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      },
+      {
+        "kind": "shikkuri",
+        "date": "2026-12-13",
+        "commit": "9dc60abb117a73299dee0fad48ea65bca096efba",
+        "version": "1.214",
+        "who": "pjdhiro"
       }
     ],
     "psychological-safety.html": [
