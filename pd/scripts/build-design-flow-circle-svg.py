@@ -29,6 +29,12 @@ READER = PD / 'knowledge/research/design-flow/READER-design-flow.md'
 
 def with_alt(md, img, alt, reader=READER):
     """読み物の本文の img の alt を、正本から作った説明に置き換えた文を返す（本文に説明を写して持たない）。"""
+    if reader.suffix == '.json':
+        # 図の台帳（concept-figures.json）：image がこの図の一件の alt を置き換える（2026-12-13・まとめのページにも同じ図を出すため）
+        pat = re.compile(r'("image": "\.\./assets/img/' + re.escape(img) + r'",\s*"alt": )"(?:[^"\\]|\\.)*"')
+        if len(pat.findall(md)) != 1:
+            raise SystemExit(f'{reader.name} に {img} の図がちょうど一つ無い')
+        return pat.sub(lambda m: m.group(1) + json.dumps(alt, ensure_ascii=False), md)
     pat = re.compile(r'(<img src="\.\./assets/img/' + re.escape(img) + r'" alt=")[^"]*(")')
     if len(pat.findall(md)) != 1:
         raise SystemExit(f'{reader.name} に {img} の img がちょうど一つ無い')
@@ -60,8 +66,10 @@ def json_path(d, path):
 
 
 def dropped(e, rules, fill):
-    """骨組みの物を外すか。{"color": 鍵} はその色の文字と label の行を、{"a": {...}} は属性が合う物を外す。"""
+    """骨組みの物を外すか。{"color": 鍵} はその色の文字と label の行を、{"a": {...}} は属性が合う物を、{"k": {...}} は物の鍵（label の x・y など）が合う物を外す。"""
     for r in rules:
+        if 'k' in r and all(e.get(k) == v for k, v in r['k'].items()):
+            return None
         if 'a' in r and all(e.get('a', {}).get(k) == v for k, v in r['a'].items()):
             return None
         if 'color' in r:
