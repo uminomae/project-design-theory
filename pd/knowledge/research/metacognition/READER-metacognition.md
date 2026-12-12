@@ -61,6 +61,53 @@ pjdhiro は、止観で自分の中を観ていく作業を、こう説明して
 
 </details>
 
+<details class="ps-sub" id="mc-labeling" open data-peek-title="感情に名前を付ける、どこまで細かく見分ける（メタ認知とは）"><summary>感情に名前を付ける、どこまで細かく見分ける</summary>
+
+「[感情処理とは](emotional-processing.html#感情メタ認知)」は、感情を外から観る段を、感情メタ認知と呼んでいます。ここでは、その段を研究がどう調べてきたかを見ます。
+
+**感情に名前を付けると、何が起きるか**<br>自分の中にあるものを対象として見ることの一つに、いま感じている感情に、言葉で名前を付けることがあります。心理学では、これを感情のラベリング（affect labeling）と呼んで調べてきました。
+
+リーバーマンたちは 2007 年に、脳の働きを測りながら、怒った顔やおびえた顔の写真を見せる実験をしました。顔の感情に合う言葉（「怒っている」「おびえている」など）を二つから選ぶと、顔に合う人の名前を選ぶときより、扁桃体（脅かしに反応する脳の部位）の働きが弱まりました。感情の言葉を選ぶときには、右の前頭前野の一部が強く働き、その強さは扁桃体の働きと逆に動いていました。
+
+トーレとリーバーマンは 2018 年の総説で、感情のラベリングを、意図しなくても働く感情の調整（implicit emotion regulation）と呼んでいます。二人によれば、人は、感情に名前を付けると、かえってつらくなると思いがちです。実際に名前を付けて、つらさが減ったと答えたあとでも、そう予想した、という結果があります。
+
+ただし、名前を付けることに手間がかからないわけではありません。体の中の感じや目の前のものを、言葉という記号に置き換えるからです。自分で言葉を探して名前を付ける形では、効き目があとから出ることが多く、その場ではつらさが一時強まった例もある、とも二人は書いています。
+
+**どこまで細かく見分けられるか**<br>同じ嫌な気分でも、怒りなのか、不安なのか、恥ずかしさなのか、悔いなのかを分けられる人と、ひとまとめにする人がいます。この見分けの細かさを、心理学では感情の分化（emotion differentiation）、または感情の粒度（emotional granularity）と呼んできました。
+
+カシュダンとバレットとマクナイトは 2015 年の総説で、感情の分化を、感じていることを細かく区別して言葉にする技能と書いています。見分けの細かい人は、場面ごとに違う言葉で感情を書き表します。細かくない人は、いくつもの言葉を、少しの大まかな気分だけに使います。
+
+三人は、強いつらさのさなかでも、見分けの細かい人は、深酒や攻撃や自分を傷つけるような、場当たりのやり方に頼りにくい、とまとめています。感情の言葉を増やし、場面に合わせて使う練習で、見分けは育てられる、とも書いています。この技能は、まわりの人が感情の言葉を使うのを聞いて、育つうちに自然に身につくので、見落とされやすい、とも書いています。
+
+なぜ効くのかは、まだ分かっていない、と三人は書いています。推測として挙げているのは、見分けの細かい人は、湧いてきた感情や体の感じに注意を占められず、そこから少し距離を取れるのではないか、ということです。感情の言葉は、感情を組み立てる概念とつながっている、とも三人は見ています。感情を脳が組み立てる、というバレットの考えは「[感情は、どう言われてきたか](emotion-history.html#emo-constructed)」にあります。
+
+
+<details><summary>詳しく — 原文の鍵の文</summary>
+
+<div class="tablefit cols-2">
+
+| リーバーマンたち 2007 | 「The results indicated that affect labeling, relative to other forms of encoding, diminished the response of the amygdala and other limbic regions to negative emotional images. Additionally, affect labeling produced increased activity in a single brain region, right ventrolateral prefrontal cortex (RVLPFC).」（p.421）<br>訳：感情のラベリングは、ほかの受け取り方に比べて、否定的な感情の画像への扁桃体とほかの辺縁系の反応を弱めた。また、感情のラベリングでは、右の腹外側前頭前野という一つの部位の働きが強まった |
+|---|---|
+| トーレとリーバーマン 2018 | 「Individuals are largely unaware of the regulatory effects of affect labeling」（p.119）<br>訳：人は、感情のラベリングが感情を調えることに、ほとんど気づいていない |
+| 同 | 「Although it does not require intent to regulate an emotional experience for it to be effective, affect labeling is not effortless as it does require a conscious conversion of either the internal emotional experience or the external evocative stimulus into a linguistic symbol.」（p.119）<br>訳：効くのに感情を調えようという意図は要らないが、感情のラベリングは手間なしではない。内の感情の体験か、外の感情を呼ぶものを、言葉の記号へ意識して置き換えることが要るからだ |
+| カシュダンたち 2015 | 「The skill of labeling experience with a high degree of specificity ... at other times defined as the skill of constructing and representing experience with a high degree of granularity (i.e., fine-grained distinctions).」（p.12・表 1）<br>訳：体験を、高い具体さで名づける技能。別のときには、体験を、高い粒度（細かい区別）で組み立てて表す技能と定義される |
+| 同 | 「upon experiencing intense distress, individuals who experience their emotions with more granularity are less likely to resort to maladaptive self-regulatory strategies such as binge drinking, aggression, and self-injurious behavior」（p.10・要旨）<br>訳：強いつらさを経験したとき、感情をより細かく経験する人は、深酒・攻撃・自傷のような、合わない自己調整のやり方に頼りにくい |
+| 同 | 「the skill naturally evolves during socialization as parents use emotion words in everyday discourse」（p.13）<br>訳：この技能は、親が日々の会話で感情の言葉を使うなかで、社会に入っていく過程で自然に育つ |
+
+</div>
+
+リーバーマンたち 2007 の実験では、30 人が、顔の感情に合う言葉を選ぶ・顔に合う名前を選ぶ・同じ感情の顔を選ぶ・ただ見る、などを順に行いました（pp.422–423）。トーレとリーバーマン 2018 が引く、予想と実際が逆になった結果は、リーバーマンたちの 2011 年の研究です（p.119）。カシュダンたち 2015 が挙げる、練習の例の一つは、蜘蛛を怖がる人が、蜘蛛を前に感情を細かく言葉にする練習をすると、捉え直しや気をそらす練習をした人より、不安が下がり、近づけるようになった、という研究です（p.13）。訳は Claude です。
+
+</details>
+
+<details><summary>出典</summary>
+
+出典：[Lieberman, Eisenberger, Crockett, Tom, Pfeifer & Way (2007)](https://doi.org/10.1111/j.1467-9280.2007.01916.x) "Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli", *Psychological Science* 18(5):421–428（誌面の版。著者の研究室〔カリフォルニア大学ロサンゼルス校〕のサイトにあった写しの [Wayback の記録](https://web.archive.org/web/20130824063625/http://www.scn.ucla.edu/pdf/AL(2007).pdf)〔2013-08-24〕で本文照合済）／[Torre & Lieberman (2018)](https://doi.org/10.1177/1754073917742706) "Putting feelings into words: Affect labeling as implicit emotion regulation", *Emotion Review* 10(2):116–124（出版社の PDF の [Wayback の記録](https://web.archive.org/web/20220728203644/https://journals.sagepub.com/doi/pdf/10.1177/1754073917742706)〔2022-07-28〕で本文照合済）／[Kashdan, Barrett & McKnight (2015)](https://doi.org/10.1177/0963721414550708) "Unpacking emotion differentiation: Transforming unpleasant experience by perceiving distinctions in negativity", *Current Directions in Psychological Science* 24(1):10–16（誌面の版。共著者バレットの研究室のサイトにある[写し](https://www.affective-science.org/pubs/2015/kashdan-et-all-unpacking-emotion-differentiation-2015.pdf)で本文照合済）。
+
+</details>
+
+</details>
+
 ## 自己の対象化と他者視点取得は、向きの違う働き
 
 <!--OPEN-->

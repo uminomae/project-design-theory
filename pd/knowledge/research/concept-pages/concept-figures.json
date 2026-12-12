@@ -369,6 +369,25 @@
       "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
     },
     {
+      "id": "emotional-processing-definition",
+      "page": "emotional-processing",
+      "anchor": "READER-emotional-processing.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "このサイトでいう感情処理が、何を受けて、何をして、何を渡すかを、一枚で見せる（対の「情報処理とは」の定義の図と、同じ形にそろえる）",
+      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「感情処理とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：感情処理が、入力（情動伝染）を受け、処理（感情メタ認知・心理的境界・価値・受容）をして、出力（解釈・慈悲）を渡す、の一点。入力の前に、準備として瞑想を置く。処理しきれないものが溜まる・漏れる（投影・行動化など）ことを、出力の脇に小さく添える。対の概念ページ「情報処理とは」の定義の図と、並べて見比べられる同じ形にする。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと、章「感情処理を、一旦どう定義するか：入力から出力まで」の表の語だけ。入れてはならない語：情報処理の側の語（解読・解釈・符号化）、心の層と OSI の語（別の章が受け持つ）、出典の無い新しい説明、pjdhiro が出すと決めていない言葉。依る正本：pd/knowledge/research/emotional-processing/READER-emotional-processing.md の冒頭の「今の答え」と、章「感情処理を、一旦どう定義するか：入力から出力まで」。",
+      "inputs": [
+        "READER-emotional-processing.md の冒頭の「今の答え」",
+        "READER-emotional-processing.md の章「感情処理を、一旦どう定義するか：入力から出力まで」"
+      ],
+      "status": "none",
+      "image": null,
+      "alt": null,
+      "caption": null,
+      "reading": null,
+      "made_with": null,
+      "updated": null,
+      "stale_when": "冒頭の今の答えか、一旦の定義の章の表を直したとき"
+    },
+    {
       "id": "trust-definition",
       "page": "trust",
       "anchor": "READER-trust.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
