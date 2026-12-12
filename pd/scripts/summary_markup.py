@@ -7,6 +7,7 @@
   部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・図の拡大の fig-zoom と fig-zoom-modal）を使う。
 - 印 <!--SUMMARY:<page>:embed--> ：解説のページの冒頭。図（説明と章へのリンクは図の中）・問い・今の答え・要点の畳み（着眼点・読み違えやすいところ・注意・対処）を、
   同じ JSON から組む。解説のページに同じ中身を手で書かない。対処は、解説の章の一文目の抜粋と章へのリンクだけ（リンクと抜粋は章が正本）。まとめには置かない。
+- 印 <!--SUMMARY:<page>:card--> ：解説のページの概要の一番下に置く、まとめへのリンクカード。
 - 図は concept-figures.json の一件を <!--FIGURE:id--> で指し、concept_pages_markup が差し込む（この関数はその前に呼ぶ）。
 """
 import json
@@ -14,12 +15,21 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MARK_RE = re.compile(r"<!--SUMMARY:([a-z0-9-]+):(page|embed)-->")
+MARK_RE = re.compile(r"<!--SUMMARY:([a-z0-9-]+):(page|embed|card)-->")
 
 
 def _data(page):
     p = ROOT / f"knowledge/research/{page}/{page}.json"
     return p, json.loads(p.read_text(encoding="utf-8"))
+
+
+def _card(d):
+    """解説のページの概要の一番下に置く、まとめへのリンクカード（2026-12-12）"""
+    return f'''<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="{d["summary"]}">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（まとめ）</span><span class="reader-linkcard__sub">このページの内容をコンパクトにまとめたもの</span></span>
+</a>
+</div>'''
 
 
 def _embed(d):
@@ -54,11 +64,6 @@ def _embed(d):
 
 </details>
 
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="{d["summary"]}">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（まとめ）</span><span class="reader-linkcard__sub">このページの要点を、図をつないで一枚ずつにまとめたページ</span></span>
-</a>
-</div>
 '''
 
 
@@ -98,6 +103,6 @@ def expand(md):
     def rep(m):
         p, d = _data(m.group(1))
         files.append(p)
-        return _page(d) if m.group(2) == "page" else _embed(d)
+        return {"page": _page, "embed": _embed, "card": _card}[m.group(2)](d)
 
     return MARK_RE.sub(rep, md), files
