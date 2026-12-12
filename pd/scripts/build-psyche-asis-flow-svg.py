@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""心の現状分析手法の冒頭の図（concept-psyche-asis-flow.svg）と、og の画像（psyche-asis.png）を作る。
+
+  python3 -I pd/scripts/build-psyche-asis-flow-svg.py
+
+図の件は concept-figures.json の psyche-asis-flow（2026-12-12 に作り直した。試作）。
+軸：縦は心の層（下から、身体や心の信号・感情や認知の処理・思考や言葉）、横は自分と相手（二つの束、境は縦の点線）。
+HOME のスライダーの静止画（build-psyche-asis-still.mjs）と同じ層・同じ向き。情報処理と感情処理を層の一つずつに当てない。
+矢印は本文にある関係だけ：止観が土台で、その上で記号として扱う／溶け込んで、戻って分けて見る／型は守りたい穴がどれか／
+4 の穴は 5 の悪と弱にあたる／圧は外から心を動かす力／止観と「戻れること」は耐性に重なる。五つを順につなぐ矢印は描かない。
+見方をどの層に置くかは本文に無い。ここでの置き方は試作で、pjdhiro の推敲を待つ。
+"""
+import html
+import subprocess
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "assets/img/concept-psyche-asis-flow.svg"
+OGP = ROOT / "assets/ogp/psyche-asis.png"
+
+W, H = 1200, 630
+FONT = '"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif'
+INK, NAVY, MELT, PRESS, MUTE = "#1f2937", "#2e3a6e", "#b0367a", "#c9692c", "#6b7280"
+
+# 層（上から）：名前・上端・下端
+LAYERS = [("思考や言葉", 118, 268), ("感情や認知の処理", 278, 418), ("身体や心の信号", 428, 548)]
+SELF = (190, 650)    # 自分の束の左右
+OTHER = (730, 1060)  # 相手の束の左右
+BORDER = 690
+
+
+def esc(s):
+    return html.escape(s, quote=False)
+
+
+def text(x, y, s, size=15, fill=INK, anchor="start", weight="400", op=1):
+    o = f' fill-opacity="{op}"' if op != 1 else ""
+    return (f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" fill="{fill}"{o} '
+            f'text-anchor="{anchor}">{esc(s)}</text>')
+
+
+def box(x, y, w, h, n, head, lines, color=NAVY, dash=False):
+    d = ' stroke-dasharray="6 4"' if dash else ""
+    out = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="{color}" fill-opacity=".07" '
+           f'stroke="{color}" stroke-width="1.6"{d}/>']
+    if n:
+        out.append(f'<circle cx="{x + 18}" cy="{y + 20}" r="11" fill="{color}"/>')
+        out.append(text(x + 18, y + 25, n, 13, "#ffffff", "middle", "700"))
+        out.append(text(x + 36, y + 26, head, 16, color, "start", "700"))
+    else:
+        out.append(text(x + 12, y + 26, head, 16, color, "start", "700"))
+    for i, ln in enumerate(lines):
+        out.append(text(x + 12, y + 48 + i * 19, ln, 13.5, INK, "start", "400", .85))
+    return out
+
+
+def arrow(d, color=INK, w=1.6, dash="", label=None, end=True, start=False):
+    da = f' stroke-dasharray="{dash}"' if dash else ""
+    me = f' marker-end="url(#a-{color[1:]})"' if end else ""
+    ms = f' marker-start="url(#s-{color[1:]})"' if start else ""
+    out = [f'<path d="{d}" fill="none" stroke="{color}" stroke-width="{w}"{da}{me}{ms}/>']
+    if label:
+        x, y, s, anchor = label
+        out.append(text(x, y, s, 13, color, anchor, "700"))
+    return out
+
+
+def marker(color):
+    c = color[1:]
+    return (f'<marker id="a-{c}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">'
+            f'<path d="M0 0 L10 5 L0 10 z" fill="{color}"/></marker>'
+            f'<marker id="s-{c}" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto">'
+            f'<path d="M10 0 L0 5 L10 10 z" fill="{color}"/></marker>')
+
+
+def build():
+    e = []
+    e.append(f'<rect width="{W}" height="{H}" fill="#ffffff"/>')
+    e.append(text(40, 46, "心の現状分析手法", 26, INK, "start", "700"))
+    e.append(text(40, 76, "五つの見方を、心の層と、自分と相手の平面に置く（pjdhiro の実践の一事例）", 15, MUTE))
+
+    # 層の帯と名前
+    for name, y0, y1 in LAYERS:
+        e.append(f'<rect x="30" y="{y0}" width="1140" height="{y1 - y0}" rx="6" fill="{NAVY}" fill-opacity=".025"/>')
+        e.append(text(44, (y0 + y1) // 2 + 5, name, 14, MUTE, "start", "700"))
+    e.append(text(44, 108, "心の層 ↑", 12, MUTE))
+    # 自分と相手
+    e.append(text((SELF[0] + SELF[1]) // 2, 108, "自分（見る側）", 15, INK, "middle", "700"))
+    e.append(text((OTHER[0] + OTHER[1]) // 2, 108, "相手（見る先）", 15, INK, "middle", "700"))
+    e.append(f'<line x1="{BORDER}" y1="96" x2="{BORDER}" y2="556" stroke="{INK}" stroke-opacity=".45" '
+             f'stroke-width="1.2" stroke-dasharray="5 5"/>')
+    e.append(text(BORDER, 572, "自分と相手の境", 12, MUTE, "middle"))
+    # 環境の側（圧が来る所）
+    e.append(f'<rect x="1080" y="118" width="90" height="430" rx="8" fill="{PRESS}" fill-opacity=".06" '
+             f'stroke="{PRESS}" stroke-opacity=".5" stroke-dasharray="4 4"/>')
+    for i, s in enumerate(["外部", "状況・", "出来事"]):
+        e.append(text(1125, 300 + i * 20, s, 13, PRESS, "middle", "700"))
+
+    # 思考や言葉の層：3・4・5（記号として扱う）
+    e += box(200, 128, 150, 118, "3", "照らし合わせる", ["エニアグラム", "型＝守りたい穴", "レベル＝囚われ"])
+    e += box(372, 128, 140, 118, "4", "要因に分ける", ["穴・耐性（内）", "圧（外）"])
+    e += box(534, 128, 140, 118, "5", "モデル化する", ["力動の三つの軸", "悪と弱", "防衛と制御・自と他"])
+    e += arrow("M350 214 L372 214", NAVY, 1.4)           # 型 → 穴
+    e += arrow("M512 196 L534 196", NAVY, 1.4, end=False, start=False)
+    e.append(text(523, 188, "＝", 14, NAVY, "middle", "700"))  # 4 の穴 ＝ 5 の悪と弱
+    e.append(text(604, 264, "記号として扱う", 13, NAVY, "middle", "700"))
+
+    # 身体や心の信号の層：1 止観（土台）
+    e += box(200, 440, 250, 96, "1", "初期化する（止観）", ["見る側の心を基準に整える", "まず観る ― ここが土台"])
+    # 1 → 3・4・5：その上で記号として扱う
+    e += arrow("M300 440 L300 300 L300 252", NAVY, 1.8, label=(308, 350, "その上で", "start"))
+    # 1 → 4 の耐性：止観がどこまでできるか（耐性に重なる）
+    e += arrow("M430 440 Q470 340 448 252", NAVY, 1.3, "4 3", label=(470, 352, "耐性に重なる", "start"))
+
+    # 2 溶け込む：信号の層で境をまたぎ、戻る
+    e += box(470, 452, 190, 84, "2", "溶け込む", ["相手を見るときだけ", "戻って、分けて見る"], MELT, dash=True)
+    e += arrow("M660 476 Q720 450 790 476", MELT, 1.8, label=(725, 448, "溶け込む", "middle"))
+    e += arrow("M790 506 Q720 532 660 506", MELT, 1.8, label=(725, 548, "戻れること → 耐性", "middle"))
+
+    # 相手の心：感情や認知の処理の層に、穴と防衛と制御
+    e += box(760, 300, 290, 96, "", "相手の心で起きていること",
+             ["穴 → 防衛と制御 → 自と他", "（思考は下の層の信号の上で動く）"], INK)
+    e.append(f'<rect x="760" y="440" width="290" height="96" rx="10" fill="none" stroke="{INK}" '
+             f'stroke-opacity=".35" stroke-dasharray="3 4"/>')
+    e.append(text(905, 494, "相手の信号", 14, MUTE, "middle", "700"))
+    e.append(f'<rect x="760" y="140" width="290" height="96" rx="10" fill="none" stroke="{INK}" '
+             f'stroke-opacity=".35" stroke-dasharray="3 4"/>')
+    e.append(text(905, 194, "相手の言葉（見かけ）", 14, MUTE, "middle", "700"))
+    # 自分の記号 → 相手の処理：分けて見る
+    e += arrow("M674 214 Q720 260 760 330", NAVY, 1.4, "5 4", label=(738, 262, "分けて見る", "start"))
+    # 圧：外から心を動かす力
+    e += arrow("M1080 348 L1052 348", PRESS, 2.4, label=(1066, 334, "圧", "middle"))
+    e += arrow("M1080 488 L1052 488", PRESS, 1.6)
+
+    # 下の括り
+    e.append(text(40, 604, "五つの見方は手順ではなく、重ねて使う。自分の心を見るときは、2 を外した四つ（見る先も自分）。", 14, INK))
+    e.append(text(40, 624, "対処（受容する・不安とともにあることを支える など）は、関連リンクのページへ。", 13, MUTE))
+
+    defs = "".join(marker(c) for c in (INK, NAVY, MELT, PRESS))
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
+            f'font-family=\'{FONT}\' role="img">\n'
+            f'<!-- pd/scripts/build-psyche-asis-flow-svg.py が作る。手で直さない。 -->\n'
+            f'<defs>{defs}</defs>\n' + "\n".join(e) + "\n</svg>\n")
+
+
+if __name__ == "__main__":
+    OUT.write_text(build(), encoding="utf-8")
+    subprocess.run(["rsvg-convert", "-w", str(W), "-h", str(H), "-o", str(OGP), str(OUT)], check=True)
+    print("wrote", OUT.relative_to(ROOT.parent), "and", OGP.relative_to(ROOT.parent))
