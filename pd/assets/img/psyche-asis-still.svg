@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 757">
+  <!-- 心の現状分析手法の静止画。pd/scripts/build-psyche-asis-still.mjs が作る。手で直さない。 -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M314.5 439.1 L514.8 452.1 L474.4 543.4 L263.7 529 L314.5 439.1" stroke="#0f172a" stroke-opacity="0.85" stroke-width="1.1"/>
+    <path d="M308.9 310.8 L512.4 323 L471.1 408.8 L257 395.3 L308.9 310.8" stroke="#0f172a" stroke-opacity="0.85" stroke-width="0.9"/>
+    <path d="M303.1 178.3 L509.9 189.7 L467.8 269.6 L250 256.9 L303.1 178.3" stroke="#0f172a" stroke-opacity="0.85" stroke-width="0.9"/>
+    <path d="M314.5 439.1 L303.1 178.3" stroke="#0f172a" stroke-opacity="0.14" stroke-width="0.7"/>
+    <path d="M514.8 452.1 L509.9 189.7" stroke="#0f172a" stroke-opacity="0.14" stroke-width="0.7"/>
+    <path d="M474.4 543.4 L467.8 269.6" stroke="#0f172a" stroke-opacity="0.14" stroke-width="0.7"/>
+    <path d="M263.7 529 L250 256.9" stroke="#0f172a" stroke-opacity="0.14" stroke-width="0.7"/>
+    <path d="M848.3 473.7 L1057 487.3 L1045.5 582.6 L825.5 567.5 L848.3 473.7" stroke="#0f172a" stroke-opacity="0.85" stroke-width="1.1"/>
+    <path d="M851.3 343.3 L1063.4 356 L1052 445.6 L828.3 431.5 L851.3 343.3" stroke="#0f172a" stroke-opacity="0.85" stroke-width="0.9"/>
+    <path d="M854.3 208.6 L1070 220.4 L1058.8 303.9 L831.1 290.7 L854.3 208.6" stroke="#0f172a" stroke-opacity="0.85" stroke-width="0.9"/>
+    <path d="M848.3 473.7 L854.3 208.6" stroke="#0f172a" stroke-opacity="0.14" stroke-width="0.7"/>
+    <path d="M1057 487.3 L1070 220.4" stroke="#0f172a" stroke-opacity="0.14" stroke-width="0.7"/>
+    <path d="M1045.5 582.6 L1058.8 303.9" stroke="#0f172a" stroke-opacity="0.14" stroke-width="0.7"/>
+    <path d="M825.5 567.5 L831.1 290.7" stroke="#0f172a" stroke-opacity="0.14" stroke-width="0.7"/>
+    <path d="M685.1 492.8 L686 140 L642.6 243.7 L643.6 617 L685.1 492.8" stroke="#0f172a" stroke-opacity="0.4" stroke-width="0.7" stroke-dasharray="5 4"/>
+    <path d="M948.5 392.9 L387.5 358.3" stroke="#0f172a" stroke-opacity="0.32" stroke-width="0.7" stroke-dasharray="3 4"/>
+    <path d="M953.4 254.7 L382.9 222.5" stroke="#0f172a" stroke-opacity="0.32" stroke-width="0.7" stroke-dasharray="3 4"/>
+    <path d="M953.4 254.7 L943.9 526.5 L392 489.7 L382 194.8" stroke="#8a7040" stroke-opacity="0.95" stroke-width="1.5"/>
+  </g>
+    <circle cx="953.4" cy="254.7" r="3.6" fill="#8a7040" fill-opacity="0.95"/>
+    <path d="M388 204.1 L382 194.8 L376.6 204.5" fill="none" stroke="#8a7040" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="'Noto Sans JP', 'Hiragino Sans', sans-serif" font-size="14" fill="#0f172a" fill-opacity="0.75">
+    <text x="295.7" y="441.9" text-anchor="end">身体や心の信号</text>
+    <text x="289.8" y="313.6" text-anchor="end">感情や認知の処理</text>
+    <text x="283.7" y="181.3" text-anchor="end">思考や言葉</text>
+    <text x="371.2" y="606.6" text-anchor="middle" fill-opacity="0.55">自分</text>
+    <text x="932.6" y="646.6" text-anchor="middle" fill-opacity="0.55">相手</text>
+    <text x="686" y="122.1" text-anchor="middle" fill-opacity="0.45">境</text>
+  </g>
+</svg>
