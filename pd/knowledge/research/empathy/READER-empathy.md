@@ -100,7 +100,7 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 
 ティチェナーは、1909 年の講義で、自分の考えの意味が、目に浮かぶ像だけでなく、筋肉の感じの像にも運ばれる、と述べる段で empathy の語を出しました。重々しさや慎みや誇りを、見るだけでなく、心の筋肉で感じたり、演じたりする。それを empathy の単純な場合だとし、この語を Einfühlung の訳として作ってよいなら、と断っています。
 
-日本語の「共感」が、いつ、何の訳として使われ始めたかは、まだ原典で照らしていません。🚧 工事中です。
+日本語では、訳語は初めから一つではありませんでした。1881 年に東京大学から出た『哲学字彙』（井上哲次郎ほか）は、Sympathy に「同情」を当てています。1912 年の『英独仏和 哲学字彙』（井上哲次郎・元良勇次郎・中島力造）では、Sympathy は「同情、交感」、ドイツ語の Mitfühlen（共に感じる）は「同感、共感」、Einfühlung は「移感、感入、感情移入」です。照らせた範囲では、「共感」の語は、まずドイツ語の「共に感じる」の訳の一つとして字典に載り、sympathy と Einfühlung には別の訳語が当てられていました。のちに「共感」が empathy の訳として広く使われるようになった時期とわけは、まだ原典で照らしていません。🚧 工事中です。
 
 人の気持ちや心が、他人や物の形へ移り、また他人から自分へ移ってくることを、利己の計算や、観念の連合や、類推の推論に分けずに、一つのはたらきとして言う語が要った、と読めます。
 
@@ -114,6 +114,8 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 | フィッシャー 1873 | 「Es ist also ein unbewusstes Versetzen der eigenen Leibform und hiemit auch der Seele in die Objektsform. Hieraus ergab sich mir der Begriff, den ich Einfühlung nenne」（p.VII）<br>訳：それは、自分の体の形を、それとともに心をも、知らないうちに対象の形の中へ移し入れることである。ここから、私が Einfühlung と呼ぶ概念が出てきた |
 | リップス 1903（本） | 「Im ästhetischen Objekt ist das Sinnliche jederzeit „Symbol" eines seelischen Inhaltes; es ist belebt oder beseelt」（p.96）<br>訳：美の対象では、感覚されるものはいつも心の中身の「象徴」であり、生かされ、魂を与えられている |
 | リップス 1907 | 「Auch hier ist es nichts mit dem angeblichen Schluß, jenem Schluß der „Analogie" von uns auf andere」（p.697）<br>訳：ここでも、言われているような推論、自分から他人への「類推」の推論は、成り立たない |
+| 『哲学字彙』1881 | 「Sympathy　同情」（コマ 47） |
+| 『英独仏和 哲学字彙』1912 | 「Sympathy (Ger. Mitleid, Fr. sympathie.) 同情、交感、」（コマ 83）／「Mitfühlen. 同感、共感、」（コマ 102）／「Einfühlung. 移感、感入、感情移入、」（コマ 99） |
 
 </div>
 
@@ -123,7 +125,7 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 
 <details><summary>出典</summary>
 
-出典：Hume, D. (1739–40) *A Treatise of Human Nature*。読んだのは Selby-Bigge 編の 1888 年の版（[Internet Archive の走査](https://archive.org/details/atreatiseofhuman00humeuoft)。本文照合済。pp.316–317）／Smith, A. (1759) *The Theory of Moral Sentiments*（[初版の走査](https://archive.org/details/bim_eighteenth-century_the-theory-of-moral-sent_smith-adam_1759)。本文照合済。p.1）／Vischer, R. (1873) *Ueber das optische Formgefühl: Ein Beitrag zur Aesthetik*. Leipzig: Credner（[Internet Archive の走査](https://archive.org/details/ueberdasoptisch00viscgoog)。ハーバード大学の所蔵。本文照合済。序 pp.V–VII）／Lipps, T. (1903) *Ästhetik*. 第 1 部（[Internet Archive の走査](https://archive.org/details/sthetikgrundleg00lippgoog)。本文照合済。p.96）／Lipps, T. (1907) "Das Wissen von fremden Ichen", *Psychologische Untersuchungen* 1. Leipzig: Engelmann（[Internet Archive の走査](https://archive.org/details/psychologischeu01lippgoog)。プリンストン大学の所蔵。本文照合済。pp.694・697–698・713）／Titchener, E. B. (1909) *Lectures on the Experimental Psychology of the Thought-Processes*（[Internet Archive の走査](https://archive.org/details/cu31924024573176)。本文照合済。p.21）。どれも OCR の文字で読みました。
+出典：Hume, D. (1739–40) *A Treatise of Human Nature*。読んだのは Selby-Bigge 編の 1888 年の版（[Internet Archive の走査](https://archive.org/details/atreatiseofhuman00humeuoft)。本文照合済。pp.316–317）／Smith, A. (1759) *The Theory of Moral Sentiments*（[初版の走査](https://archive.org/details/bim_eighteenth-century_the-theory-of-moral-sent_smith-adam_1759)。本文照合済。p.1）／Vischer, R. (1873) *Ueber das optische Formgefühl: Ein Beitrag zur Aesthetik*. Leipzig: Credner（[Internet Archive の走査](https://archive.org/details/ueberdasoptisch00viscgoog)。ハーバード大学の所蔵。本文照合済。序 pp.V–VII）／Lipps, T. (1903) *Ästhetik*. 第 1 部（[Internet Archive の走査](https://archive.org/details/sthetikgrundleg00lippgoog)。本文照合済。p.96）／Lipps, T. (1907) "Das Wissen von fremden Ichen", *Psychologische Untersuchungen* 1. Leipzig: Engelmann（[Internet Archive の走査](https://archive.org/details/psychologischeu01lippgoog)。プリンストン大学の所蔵。本文照合済。pp.694・697–698・713）／Titchener, E. B. (1909) *Lectures on the Experimental Psychology of the Thought-Processes*（[Internet Archive の走査](https://archive.org/details/cu31924024573176)。本文照合済。p.21）／井上哲次郎ほか（1881）『哲学字彙』東京大学三学部（[国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/752942/1/47)。コマ 47 の画像で確認）／井上哲次郎・元良勇次郎・中島力造（1912）『英独仏和 哲学字彙』丸善（[国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/752943/1/83)。コマ 83・99・102 の画像で確認）。洋書は OCR の文字で、字典は画像で読みました。
 
 </details>
 
