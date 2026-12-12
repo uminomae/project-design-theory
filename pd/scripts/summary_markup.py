@@ -23,7 +23,8 @@ def _data(page):
 
 
 def _links(d):
-    return "・".join(f'<a href="{href}">{name}</a>' for href, name in d["response"]["links"])
+    """対処のリンク。リンク先の本文から切り出した抜粋（excerpt）を、リンクの後に添える"""
+    return "".join(f'<li><a href="{l["href"]}">{l["name"]}</a><br>{l["excerpt"]}</li>' for l in d["response"]["links"])
 
 
 def _embed(d):
@@ -53,7 +54,10 @@ def _embed(d):
 {care}
 </ul>
 
-<p>{r["title"]}（<a href="#{r["anchor"]}">関連リンクの章</a>）：{_links(d)}</p>
+<p>{r["title"]}（<a href="#{r["anchor"]}">関連リンクの章</a>）。{r["lead"]}</p>
+<ul>
+{_links(d)}
+</ul>
 
 </details>
 
@@ -88,9 +92,8 @@ def _page(d):
     out += [f'<section class="sm-slide glow-card" aria-label="{d["care"]["title"]}">'
             + _lead("注意", f'<ul class="reader-lead__list">{care}</ul>', d["care"]["title"]) + _lead("読み違えやすいところ", d["care"]["misread"]) + "</section>", ""]
     r = d["response"]
-    links = "".join(f'<li><a href="{h}">{n}</a></li>' for h, n in r["links"])
     out += [f'<section class="sm-slide glow-card" aria-label="{r["title"]}">'
-            + _lead("対処", f'{r["lead"]}<ul class="reader-lead__list">{links}</ul>', r["title"]) + "</section>", ""]
+            + _lead("対処", f'{r["lead"]}<ul class="reader-lead__list">{_links(d)}</ul>', r["title"]) + "</section>", ""]
     m = d["more"]
     out += [f'<section class="sm-slide glow-card" aria-label="{m["title"]}">' + _lead("解説", m["lead"], m["title"])
             + f'<div class="reader-linkcards"><a class="reader-linkcard glow-link" href="{ex}">'
