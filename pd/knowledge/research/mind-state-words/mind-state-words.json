@@ -4769,6 +4769,103 @@
           "ca-uncert"
         ]
       }
+    },
+    {
+      "id": "ku-self-protective",
+      "word": "ku",
+      "stage": "self-protective",
+      "text": "空は、欲しい物を手放させるための言い分として受け取られるのかもしれない。持つ物で自分の力の位置を示す見方からは、何も持たないことは、力を失うことに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-preocc",
+          "sp-things"
+        ]
+      }
+    },
+    {
+      "id": "ku-conformist",
+      "word": "ku",
+      "stage": "conformist",
+      "text": "空は、ありがたい教えとして、問わずに受け取られるのかもしれない。正しいか間違いかの二つに分ける見方からは、対の両方を立てない形は、つかみにくいのかもしれない",
+      "basis": {
+        "items": [
+          "conf-rules",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "ku-expert",
+      "word": "ku",
+      "stage": "expert",
+      "text": "空は、正しく理解すべき教理の知識として受け取られるのかもしれない。どの学派の読みが正しいかを決めることが、分かることに見えるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-rules",
+          "ex-auth"
+        ]
+      }
+    },
+    {
+      "id": "ku-achiever",
+      "word": "ku",
+      "stage": "achiever",
+      "text": "空は、目標に向かうために心を整える手立てとして受け取られるのかもしれない。分からないままでいることが選択肢にないので、空の意味を一つの答えに定めたくなるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-measure",
+          "ach-society"
+        ]
+      }
+    },
+    {
+      "id": "ku-pluralist",
+      "word": "ku",
+      "stage": "pluralist",
+      "text": "空は、どの見方も相対的だ、という見方と重ねて受け取られるのかもしれない。寄る辺が無いと感じるときは、何にも意味が無いという虚無に寄るのかもしれない",
+      "basis": {
+        "items": [
+          "pl-rules",
+          "pl-def"
+        ]
+      }
+    },
+    {
+      "id": "ku-strategist",
+      "word": "ku",
+      "stage": "strategist",
+      "text": "空は、対立しながら頼り合う二つを、片方に決めずに抱える見方として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "st-paradox",
+          "st-design"
+        ]
+      }
+    },
+    {
+      "id": "ku-construct-aware",
+      "word": "ku",
+      "stage": "construct-aware",
+      "text": "空は、目的や自我まで人が作った構成物だ、という気づきと重ねて受け取られるのかもしれない。理屈の地図で空を説明しきれないことに、苦しむのかもしれない",
+      "basis": {
+        "items": [
+          "tm-ca",
+          "ca-dismantle",
+          "ca-futile"
+        ]
+      }
+    },
+    {
+      "id": "ku-unitive",
+      "word": "ku",
+      "stage": "unitive",
+      "text": "空は、名を与えて区別することを使いながら、源には区別が無いと見ることとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "un-names",
+          "uni-emo-2"
+        ]
+      }
     }
   ],
   "tables": {
@@ -6708,6 +6805,57 @@
         {
           "stage": "construct-aware",
           "reading": "thinking-construct-aware"
+        }
+      ]
+    },
+    {
+      "id": "ku",
+      "page": "heart-sutra",
+      "lang": "ja",
+      "term": "空",
+      "yomi": "くう",
+      "title": "「空」の受け取られ方",
+      "summary": false,
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "「空」の受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（自分と他人・おそれ・規則や正しさ・統制と不確かさ・防衛・先の時間・感情）のうち、同じ行の推測の元にしたものです。クック＝グロイターは、空を段階ごとに書いてはいません。推測の列は、同じ行の根拠から、「空」が何として受け取られそうかを、このページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "ku-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "ku-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "ku-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "ku-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "ku-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "ku-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "ku-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "ku-unitive"
         }
       ]
     }

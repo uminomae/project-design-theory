@@ -626,13 +626,10 @@
       "type": "concept",
       "src": "pd/knowledge/research/heart-sutra/READER-heart-sutra.md",
       "html": "pd/reader/heart-sutra.html",
-      "words": [],
+      "words": ["ku"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
-      "override": {
-        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ。当てはめ方は pjdhiro の答え待ち（2026-12-12）"},
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ。表を作るかは pjdhiro の答え待ち（2026-12-12）"}
-      }
+      "override": {}
     },
     {
       "id": "enneagram",
