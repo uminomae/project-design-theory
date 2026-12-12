@@ -932,6 +932,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 心の現状分析手法（まとめ）。解説のページの前段の入口・再訪の簡易参照・スライド（2026-12-12・判断のページ）。
+        # 中身は psyche-asis-summary.json。解説のページの冒頭も同じ JSON から組む。英語は日本語が固まってから
+        ROOT / "knowledge/research/psyche-asis/READER-psyche-asis-summary.md",
+        ROOT / "scripts/reader-psyche-asis-summary-template.html",
+        ROOT / "reader/psyche-asis-summary.html",
+        "flow",
+    ),
+    (
         # 英語の短い版（全訳ではない・2026-12-11 pjdhiro の承認）。日本語版に毎回は追いつかない。英訳した日本語版の版はテンプレートに書く
         ROOT / "knowledge/research/psyche-asis/READER-psyche-asis-en.md",
         ROOT / "scripts/reader-psyche-asis-en-template.html",
@@ -1656,6 +1664,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     import method_conditions_markup
     body_md, mc_files = method_conditions_markup.expand(body_md)
     date_paths += [str(p) for p in mc_files]
+    # まとめ（2026-12-12）：<!--SUMMARY:page:page|embed--> を、正本の <page>-summary.json から組む。図の印を出すので、概念ページの前に呼ぶ
+    import summary_markup
+    body_md, sm_files = summary_markup.expand(body_md)
+    date_paths += [str(p) for p in sm_files]
     # 概念ページ（#248）：部品の印 <!--CP:…--> は消し、図の印 <!--FIGURE:id--> は concept-figures.json の live の図だけを差し込む
     import concept_pages_markup
     body_md, cp_files = concept_pages_markup.expand(body_md)
