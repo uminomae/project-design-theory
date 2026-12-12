@@ -406,6 +406,8 @@ HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の
 | 本人の言葉のカード | `blockquote.reader-callout.reader-request` | `reader.css`・`reader-flow.css` | §13。正本 MD は段落のまま書き、build が包む。`parts.css` へ移す候補（63 ページに効くので、移すときは読み物を数ページ並べて見る） |
 | 行を積む表（段階の表ほか） | `div.tablefit.ks-stack`（`td[data-label]`） | `reader-flow.css` | 狭い幅で一行を一枚に積み、列の名を `attr(data-label)` で出す。列の名を CSS に書かない |
 | 転回点 | `.reader-turn` | `reader-flow.css` | §13。部と部のあいだに一つずつ |
+| 図の拡大 | `figure[data-zoom]` ＞ `.fig-zoom`・`dialog.fig-zoom-modal` | `reader-flow.css`・`reader-peek.js` の 3 | 画像の図も、リンクを持つ図をページに直に置いた SVG も同じボタンとモーダルで開く（2026-12-12） |
+| まとめのスライド | `.sm-deck` ＞ `section.sm-slide.glow-card`・`dialog.fig-zoom-modal.sm-modal` | `summary-slides.css`・`summary-slides.js` | まとめのページ（`summary_markup.py`）。カードの中は `reader-lead`・`reader-lead__question`・`reader-lead__list`・`reader-linkcard` を使い、スライドは図の拡大と同じモーダルで出す。並べ方だけを持ち、色・字・枠を足さない（2026-12-12） |
 
 ページの埋め込みに残っているもの（2026-12-04 に見た）：
 

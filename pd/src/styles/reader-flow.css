@@ -852,8 +852,9 @@ ul.cell-list li { margin: 0 0 .2em; }
 .fig-zoom-modal__x { flex: none; width: 2.4rem; height: 2.4rem; border: 0; border-radius: 50%; background: transparent; font-size: 1.4rem; line-height: 1; cursor: pointer; color: #334155; }
 .fig-zoom-modal__x:hover, .fig-zoom-modal__x:focus-visible { background: #f1f5f9; }
 .fig-zoom-modal__body { flex: 1; min-height: 0; overflow: auto; padding: .6rem; }
-.fig-zoom-modal__body img { display: block; width: min(100%, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); height: auto; margin: 0 auto; }
-@media (max-width: 700px) { .fig-zoom-modal__body img { width: max(600px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
+.fig-zoom-modal__body > img, .fig-zoom-modal__body > svg { display: block; width: min(100%, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); height: auto; margin: 0 auto; }
+.fig-zoom-modal__body > img[hidden] { display: none; }
+@media (max-width: 700px) { .fig-zoom-modal__body > img, .fig-zoom-modal__body > svg { width: max(600px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
 
 /* 箇条書きにした図の添え書きは左にそろえる（真ん中寄せの箇条は読みにくい・2026-12-12） */
 .reader-figure figcaption:has(ul) { text-align: left; }
