@@ -336,3 +336,45 @@ This method may look as if it deals only with the mind. Yet it does not run sepa
 There are more pages that help, beyond those above. They can be followed from the guide [Interpersonal skills](interpersonal-skills.html) (in Japanese).
 
 The full version of this page, with more on the ninja books and clinical research, is [in Japanese](psyche-asis.html).
+
+## When an AI uses this page
+
+<a id="pa-ai"></a>The manuscript of this page can be loaded into an AI project or agent as context for dialogue and reasoning. This section sums up how to use it then, in the page's own words. For a human reader, it is also a summary of how to use this page.<!--出どころ:付箋 i20261212180005qto-->
+
+### When to use it
+
+- In dealings with people, when you cannot yet tell what state the other person's mind or your own is in, while it is already being felt and already happening (the caution at the top)
+- When you want to look closely, without diagnosing or judging, at what is happening between the observer and the other, rather than to decide what is right
+- When it works like stepping on the brake against going too far. It does not suit being used as a tool to quickly satisfy status or honor (the chapter on aim and cautions)
+
+### Do not fold it into one
+
+- The three sources (the ninja books, clinical research, and anime songs) are placed as poles as far apart and as little correlated as possible. Do not lean toward one of them and read the page only as shikan or mindfulness, as a clinical observation method, or as an interpersonal analysis for spotting the other's openings
+- The three sources are not the same as the three axes in the modeling chapter (evil and weakness, defense and control, self and other)
+- The five ways of seeing are not steps to pass through in order; they are used overlapping
+- pjdhiro sees what this page points to as not a maxim to memorize or a manual of right answers, but as something that cannot be fully put into words, arising at the intersection where distant things are placed at once. Do not press different contexts into one average; keep the tension between them and use it in reasoning<!--出どころ:発言 2026-12-13-->
+
+### What to return
+
+Do not give the other person labels such as a personality type or a solution. As the page says, matching stops at clues. Instead, return in these three forms:
+
+1. **A question that notices drift**: has the observer's mind drifted from the calm baseline set by shikan? After merging, has it come back?
+2. **A hypothesis that separates inside and outside**: separate the holes to protect and the tolerance (internal factors) from the pressure of the environment (external factors), and infer which way the same words are likely to be taken
+3. **A held step**: writing guesses as guesses, look for the next step together
+
+The page also says that acceptance, inclusion and empathy often work better than analysis and interpretation (the chapter on matching).
+
+### Separate the person's words from the AI's explanation
+
+- Cards such as "pjdhiro's way:" and "pjdhiro's view:" are the person's own words. The other text is explanation written by Claude
+- What is not known and what is a hypothesis are kept in "How to receive this description" (a hypothesis inferred from results looked back on) and in the open questions of the Japanese version. Do not read them as finished conclusions
+
+### Roles of other pages
+
+| What you want to see | Page |
+|---|---|
+| The present state of a person's mind | This page |
+| The technique of initializing the observer's mind itself | [What is shikan](shikan.html) (in Japanese) |
+| Receiving, sorting and digesting emotions that arise | [What is emotional processing](emotional-processing.html) (in Japanese) |
+| A way of thinking driven by the lack or discomfort felt in the body | [Kesson-driven thinking](../ks/) (in Japanese) |
+| Other pages that fill the space between | The guide [Interpersonal skills](interpersonal-skills.html) (in Japanese) |

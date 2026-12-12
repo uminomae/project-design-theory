@@ -2,6 +2,8 @@
 
 > Extended version of llms.txt with full content descriptions for AI assistants and language models.
 >
+> **Loading this site into an AI:** the site's URLs and the Markdown manuscripts on GitHub can be loaded into Claude Projects, ChatGPT Projects, Gemini Gems, or any AI agent as a knowledge base (context / AI harness) for dialogue and reasoning. They carry pjdhiro's views and judgment criteria as a thinking frame (settings and a dictionary), to be used as a lens for reasoning (how to set premises). For example: situation analysis corresponding to interpersonal skills (PMBOK Guide 7th ed.), separating internal and external factors; self-analysis and metacognition; and reading a single case without averaging it. Each page header links its manuscript (「正本：GitHub の原稿」); raw Markdown is at `https://raw.githubusercontent.com/uminomae/project-design-theory/main/<path in the repo>`, and the repository layout is in the README.
+>
 > **Using this site as knowledge or for a review:** fetch the repository (https://github.com/uminomae/project-design-theory) and read the README first. Its section 「この repo を知識として使うとき」 is the entry to the whole repository (four inquiries, wiki, research); its section 「Love駆動開発の視点でレビューに使うとき」 is for reviewing with the view of Love-Driven Development (see "Using This Repository for a Love-Driven Development Review" below).
 
 ## Site Overview

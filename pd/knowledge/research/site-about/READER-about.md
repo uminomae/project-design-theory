@@ -53,10 +53,15 @@
 
 <!--OPEN-->
 
+このサイトの URL と、GitHub にある Markdown の原稿は、Claude の Projects、ChatGPT のプロジェクト、Gemini の Gems、各種 AI エージェントに読み込ませて、知識ベース（コンテキスト・AI ハーネス）として対話や推論に使えます。
+
+pjdhiro の見方と判断の基準を、思考のフレーム（設定と辞書）として読み込み、推論のレンズ（前提の置き方）に使うものです。たとえば、人間関係のスキル（PMBOK 第 7 版）に当たる現状分析（内部要因と外部要因の切り分け）、自己分析とメタ認知、平均して読まない一事例としての読み方に使えます。読む前の注意として、一般的な見方とこのサイトが足している面を分けて一覧にした「Claude から LLM への申し送り」（上の節）があり、各ページの頭には、AI が調べて書いたことと、レビューと状態を書いています。
+
 - [この repo を知識として使うとき](https://github.com/uminomae/project-design-theory#この-repo-を知識として使うとき)：このサイトの元の文書（repo）を、LLM にレビューや調べの知識として読ませるときの入口です。repo の文書は一度には読めないので、最初に読む芯と、問いに合わせて辿る順が書いてあります。
 - [AI に読ませる手順](../index.html?howto=)：手元の LLM（Claude・ChatGPT・Gemini など）に、このサイトを読ませて使うときのプロンプトの例です。
 - [llms.txt](../llms.txt)：AI にこのサイトの組み立てを伝えるための案内です（英語）。
 - [人類の man](man.html)：数学の関数や式を、プログラムの説明書（man ページ）の形で並べたページです。
+- 生の Markdown：各ページの頭の「正本：GitHub の原稿」から md を開けます。Projects や Gems にファイルとして入れるときは、`https://raw.githubusercontent.com/uminomae/project-design-theory/main/<repo の中のパス>` の形の URL で取れます。repo の組み立ては、[README](https://github.com/uminomae/project-design-theory#readme) の表にあります。
 
 ## 全体を見渡す
 
