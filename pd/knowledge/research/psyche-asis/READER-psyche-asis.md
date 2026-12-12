@@ -51,6 +51,8 @@ pjdhiro のやり方は、五つの見方を重ねるものです。
 
 </details>
 
+<!--FIGURE:psyche-asis-views-->
+
 ## pjdhiro は、見る側の心を初期化する — 止観
 
 <!--OPEN-->

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 710" width="880" height="710" role="img" aria-labelledby="t d">
+<title id="t">The five views of the method, placed on the skeleton of the design flow</title>
+<desc id="d">Inside the Self frame, vertical bands stand to the right of the head-heart-body circles for input, processing and output. 1 initialize covers input to processing, 4 split into factors covers processing, and 3 match and 5 model cover processing to output. 2 merge sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box. The aim sits in the driving source, the response under the output, and a dashed line around Envision to Execute marks the later steps where they act.</desc>
+<style>text{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif}</style>
+<rect width="880" height="710" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c9692c"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b0367a"/></marker></defs>
+<rect x="14" y="40" width="500" height="616" rx="12" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<circle cx="246" cy="191" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<circle cx="294" cy="191" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<circle cx="270" cy="225" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<circle cx="246" cy="311" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<circle cx="294" cy="311" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<circle cx="270" cy="345" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<circle cx="246" cy="431" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<circle cx="294" cy="431" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<circle cx="270" cy="465" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<rect x="595" y="309" width="110" height="224" rx="8" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<rect x="602" y="323" width="96" height="32" rx="6" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<rect x="602" y="377" width="96" height="32" rx="6" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<rect x="602" y="431" width="96" height="32" rx="6" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<rect x="602" y="485" width="96" height="32" rx="6" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<rect x="800" y="40" width="56" height="616" rx="12" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<rect x="582" y="62" width="136" height="64" rx="8" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<rect x="26" y="666" width="22" height="14" rx="3" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
+<rect x="345" y="172" width="14" height="206" rx="7" fill="#1f8a5b" fill-opacity="0.16" stroke="#1f8a5b" stroke-width="1.2"/>
+<circle cx="352" cy="170" r="9" fill="#1f8a5b"/>
+<text x="352" y="174" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="369" y="282" width="14" height="96" rx="7" fill="#1f8a5b" fill-opacity="0.16" stroke="#1f8a5b" stroke-width="1.2"/>
+<circle cx="376" cy="280" r="9" fill="#1f8a5b"/>
+<text x="376" y="284" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="393" y="282" width="14" height="216" rx="7" fill="#1f8a5b" fill-opacity="0.16" stroke="#1f8a5b" stroke-width="1.2"/>
+<circle cx="400" cy="280" r="9" fill="#1f8a5b"/>
+<text x="400" y="284" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="417" y="282" width="14" height="216" rx="7" fill="#1f8a5b" fill-opacity="0.16" stroke="#1f8a5b" stroke-width="1.2"/>
+<circle cx="424" cy="280" r="9" fill="#1f8a5b"/>
+<text x="424" y="284" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="507" y="160" width="14" height="52" rx="7" fill="#1f8a5b" fill-opacity="0.16" stroke="#1f8a5b" stroke-width="1.2"/>
+<circle cx="514" cy="158" r="9" fill="#1f8a5b"/>
+<text x="514" y="162" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="598" y="371" width="104" height="150" rx="8" fill="none" stroke="#1f8a5b" stroke-width="1.6" stroke-dasharray="5 3"/>
+<path d="M246 225 V273" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M294 225 V273" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M270 259 V307" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M246 345 V393" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M294 345 V393" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M270 379 V427" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M650 357 V374" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M650 411 V428" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M650 465 V482" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M626 483 V466" fill="none" stroke="#c9692c" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M796 186 H332" fill="none" stroke="#c9692c" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M650 186 V305" fill="none" stroke="#c9692c" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M690 128 V183" fill="none" stroke="#c9692c" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M330 448 H591" fill="none" stroke="#c9692c" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M709 448 H796" fill="none" stroke="#c9692c" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M330 673 H366" fill="none" stroke="#c9692c" stroke-width="2" marker-end="url(#ah)"/>
+<text x="650" y="82" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="700">Driving source</text>
+<text x="26" y="60" font-size="14" fill="#1f2937" font-weight="700">Self</text>
+<text x="270" y="151" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="700" opacity="0.7">Head, heart, and body (the three move overlapping)</text>
+<text x="234" y="186" font-size="11" fill="#1f2937" text-anchor="middle" opacity="0.75">Head</text>
+<text x="306" y="186" font-size="11" fill="#1f2937" text-anchor="middle" opacity="0.75">Heart</text>
+<text x="270" y="244" font-size="11" fill="#1f2937" text-anchor="middle" opacity="0.75">Body</text>
+<text x="234" y="306" font-size="11" fill="#1f2937" text-anchor="middle" opacity="0.75">Head</text>
+<text x="306" y="306" font-size="11" fill="#1f2937" text-anchor="middle" opacity="0.75">Heart</text>
+<text x="270" y="364" font-size="11" fill="#1f2937" text-anchor="middle" opacity="0.75">Body</text>
+<text x="234" y="426" font-size="11" fill="#1f2937" text-anchor="middle" opacity="0.75">Head</text>
+<text x="306" y="426" font-size="11" fill="#1f2937" text-anchor="middle" opacity="0.75">Heart</text>
+<text x="270" y="484" font-size="11" fill="#1f2937" text-anchor="middle" opacity="0.75">Body</text>
+<text x="200" y="212" font-size="13" fill="#1f2937" text-anchor="end" font-weight="600" opacity="0.7">Input</text>
+<text x="200" y="226" font-size="10" fill="#1f2937" text-anchor="end" opacity="0.7">(inputs)</text>
+<text x="200" y="332" font-size="11" fill="#1f2937" text-anchor="end" font-weight="600" opacity="0.7">Processing</text>
+<text x="200" y="346" font-size="10" fill="#1f2937" text-anchor="end" opacity="0.7">(activities)</text>
+<text x="200" y="452" font-size="13" fill="#1f2937" text-anchor="end" font-weight="600" opacity="0.7">Output</text>
+<text x="200" y="466" font-size="10" fill="#1f2937" text-anchor="end" opacity="0.7">(outputs)</text>
+<text x="420" y="179" font-size="11" fill="#1f2937" text-anchor="middle">Change / event</text>
+<text x="420" y="202" font-size="10" fill="#1f2937" text-anchor="middle" opacity="0.85">Body and nerve signals</text>
+<text x="208" y="278" font-size="10" fill="#1f2937" text-anchor="end" opacity="0.85">Information processing</text>
+<text x="650" y="549" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="700">Work</text>
+<text x="650" y="344" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="700">Analyze</text>
+<text x="650" y="398" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="700">Envision</text>
+<text x="650" y="452" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="700">Design</text>
+<text x="650" y="506" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="700">Execute</text>
+<text x="706" y="549" font-size="9" fill="#1f2937" opacity="0.85">Meta (nesting)</text>
+<text x="591" y="474" font-size="9" fill="#1f2937" text-anchor="end">Feedback /</text>
+<text x="591" y="485" font-size="9" fill="#1f2937" text-anchor="end">improvement</text>
+<text x="745" y="176" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="600">Input</text>
+<text x="656" y="215" font-size="11" fill="#1f2937">Request</text>
+<text x="750" y="438" font-size="11" fill="#1f2937" text-anchor="middle" font-weight="600">Output</text>
+<text x="750" y="464" font-size="11" fill="#1f2937" text-anchor="middle">Response</text>
+<text x="750" y="478" font-size="9" fill="#1f2937" text-anchor="middle" opacity="0.85">Outputs</text>
+<text x="750" y="490" font-size="9" fill="#1f2937" text-anchor="middle" opacity="0.85">Outcomes</text>
+<text x="650" y="580" font-size="9" fill="#1f2937" text-anchor="middle">Adaptation (management, PMBOK)</text>
+<text x="828" y="64" font-size="9" fill="#1f2937" text-anchor="middle" font-weight="700">External /</text>
+<text x="828" y="75" font-size="9" fill="#1f2937" text-anchor="middle" font-weight="700">environment</text>
+<text x="792" y="624" font-size="10" fill="#1f2937" text-anchor="end" opacity="0.85">The whole (system)</text>
+<text x="54" y="678" font-size="12" fill="#1f2937">Circles and boxes = Being / state / resource</text>
+<text x="374" y="678" font-size="12" fill="#1f2937">Arrows = Doing / behavior / change</text>
+<text x="26" y="78" font-size="10" fill="#b0367a" font-weight="600">All processing happens inside the Self; dealings with others belong to the environment</text>
+<text x="828" y="214" font-size="10" fill="#1f8a5b" text-anchor="middle" font-weight="700">Other</text>
+<rect x="599" y="320" width="102" height="38" rx="8" fill="none" stroke="#b0367a" stroke-width="2.5"/>
+<path d="M444 339 H590" fill="none" stroke="#b0367a" stroke-width="5" marker-end="url(#ahp)"/>
+<text x="517" y="330" font-size="11" fill="#b0367a" text-anchor="middle" font-weight="700">This page</text>
+<text x="650" y="112" font-size="10" fill="#1f8a5b" text-anchor="middle" font-weight="700">Aim (what for)</text>
+<text x="750" y="510" font-size="10" fill="#1f8a5b" text-anchor="middle" font-weight="700">Responses</text>
+<text x="750" y="522" font-size="10" fill="#1f8a5b" text-anchor="middle" font-weight="700">(related links)</text>
+<text x="650" y="598" font-size="9" fill="#1f8a5b" text-anchor="middle" font-weight="600">Dashed: steps after analysis, where aim and responses act</text>
+<circle cx="36" cy="524" r="8" fill="#1f8a5b"/>
+<text x="36" y="528" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="50" y="528" font-size="10" fill="#1f2937">Initialize — shikan; settle the observer&#x27;s mind to a baseline</text>
+<circle cx="36" cy="541" r="8" fill="#1f8a5b"/>
+<text x="36" y="545" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="50" y="545" font-size="10" fill="#1f2937">Merge — thin the self–other border (only for another person)</text>
+<circle cx="36" cy="558" r="8" fill="#1f8a5b"/>
+<text x="36" y="562" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="50" y="562" font-size="10" fill="#1f2937">Match — Enneagram, developmental stages</text>
+<circle cx="36" cy="575" r="8" fill="#1f8a5b"/>
+<text x="36" y="579" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="50" y="579" font-size="10" fill="#1f2937">Split into factors — holes, tolerance (inner) / pressure (outer)</text>
+<circle cx="36" cy="592" r="8" fill="#1f8a5b"/>
+<text x="36" y="596" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="50" y="596" font-size="10" fill="#1f2937">Model — the three axes of dynamics</text>
+<text x="26" y="615" font-size="10" fill="#b0367a" font-weight="600">Bands: where each view applies. Not a procedure; used in layers.</text>
+<text x="26" y="629" font-size="10" fill="#b0367a" font-weight="600">To look at your own mind, use the four without 2.</text>
+</svg>

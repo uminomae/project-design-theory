@@ -49,6 +49,8 @@ run "読み物：ページごとの決まりのファイル（writing-rules.json
 # デザインフローの図：JSON が正本の md（pd/knowledge/research/home-flow-map/DESIGN-FLOW.md）と合うか、静的な写し（HOME・概論・図の独立ページ）が JSON と合うか（2026-12-09）
 run "pd：デザインフローの図の JSON が正本の md と合う" python3 -I pd/scripts/build-design-flow-json.py --check
 run "pd：デザインフローの図の静的な写し" node pd/scripts/build-design-flow-static.mjs --check
+# 心の現状分析手法の、見方を骨格に重ねた図（SVG）が design-flow.json と合うか（2026-12-12）
+run "pd：心の現状分析手法の見方の図が骨格と合う" python3 -I pd/scripts/build-psyche-asis-views-svg.py --check
 # HOME の木（章のカード・棚・探索ログの窓）が pd/reader/ の独立ページを全部指しているか（工事中も含む。pjdhiro 2026-12-10）
 # サイト内検索の索引（pd/src/content/search-index.json と本文の索引 pd/src/content/search-body/*.json）が今の読み物と合うか。
 # 無くなったページの本文の索引が残っていても止める。作るのは build-reader-lp.py の終わり（2026-12-10）
