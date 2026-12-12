@@ -12,7 +12,7 @@ HOME のスライダーの静止画（build-psyche-asis-still.mjs）と同じ層
 4 の穴は 5 の悪と弱にあたる／圧は外から心を動かす力／「戻れること」は耐性。止観から耐性への矢印と「記号として扱う」の文字は外した（2026-12-12）。五つを順につなぐ矢印は描かない。
 見方の置き方は判断のページで pjdhiro が直した。試作で、推敲を重ねる。
 箱の短い説明（fig）と、押すと開く解説の章（anchor）・下の括り（care.figure_note）は、まとめの正本
-knowledge/research/psyche-asis/psyche-asis-summary.json から取る（2026-12-12。図に説明とリンクを持たせ、まとめと冒頭の重複を省く）。
+knowledge/research/psyche-asis/psyche-asis.json から取る（2026-12-12。図に説明とリンクを持たせ、まとめと冒頭の重複を省く）。
 図はページに直に置く（concept-figures.json の inline）。リンクは reader/ から見た相対の psyche-asis.html#…。
 """
 import json
@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "assets/img/concept-psyche-asis-flow.svg"
 OGP = ROOT / "assets/ogp/psyche-asis.png"
-SUMMARY = json.loads((ROOT / "knowledge/research/psyche-asis/psyche-asis-summary.json").read_text(encoding="utf-8"))
+SUMMARY = json.loads((ROOT / "knowledge/research/psyche-asis/psyche-asis.json").read_text(encoding="utf-8"))
 VIEWS = {v["n"]: v for v in SUMMARY["views"]}
 EXPLAIN = SUMMARY["explain"]
 

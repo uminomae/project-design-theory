@@ -933,7 +933,7 @@ PAGES = [
     ),
     (
         # 心の現状分析手法（まとめ）。解説のページの前段の入口・再訪の簡易参照・スライド（2026-12-12・判断のページ）。
-        # 中身は psyche-asis-summary.json。解説のページの冒頭も同じ JSON から組む。英語は日本語が固まってから
+        # 中身は解説のページの側の psyche-asis.json。解説のページの冒頭も同じ JSON から組む。英語は日本語が固まってから
         ROOT / "knowledge/research/psyche-asis/READER-psyche-asis-summary.md",
         ROOT / "scripts/reader-psyche-asis-summary-template.html",
         ROOT / "reader/psyche-asis-summary.html",

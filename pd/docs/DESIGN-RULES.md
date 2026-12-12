@@ -407,7 +407,7 @@ HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の
 | 行を積む表（段階の表ほか） | `div.tablefit.ks-stack`（`td[data-label]`） | `reader-flow.css` | 狭い幅で一行を一枚に積み、列の名を `attr(data-label)` で出す。列の名を CSS に書かない |
 | 転回点 | `.reader-turn` | `reader-flow.css` | §13。部と部のあいだに一つずつ |
 | 図の拡大 | `figure[data-zoom]` ＞ `.fig-zoom`・`dialog.fig-zoom-modal` | `reader-flow.css`・`reader-peek.js` の 3 | 画像の図も、リンクを持つ図をページに直に置いた SVG も同じボタンとモーダルで開く（2026-12-12） |
-| まとめのスライド | `.sm-deck` ＞ `section.sm-slide.glow-card`・`dialog.fig-zoom-modal.sm-modal` | `summary-slides.css`・`summary-slides.js` | まとめのページ（`summary_markup.py`）。カードの中は `reader-lead`・`reader-lead__question`・`reader-lead__list`・`reader-linkcard` を使い、スライドは図の拡大と同じモーダルで出す。並べ方だけを持ち、色・字・枠を足さない（2026-12-12） |
+| まとめのカード | `.sm-deck` ＞ `section.sm-slide.glow-card` | `summary-slides.css` | まとめのページ（`summary_markup.py`）。カードの中は `reader-lead`・`reader-lead__question`・`reader-lead__list`・`reader-linkcard` を使い、縦に並べる。スライドで一枚ずつ見せる切り替えは置かない（ページを送るのと変わらない）。図の説明は図の下の畳み「図の解説」に置く。並べ方だけを持ち、色・字・枠を足さない（2026-12-12） |
 
 ページの埋め込みに残っているもの（2026-12-04 に見た）：
 

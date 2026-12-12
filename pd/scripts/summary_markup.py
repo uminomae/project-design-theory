@@ -1,12 +1,12 @@
 """読み物のまとめを、正本の JSON から組む（2026-12-12・心の現状分析手法から）。
 
-- 正本：knowledge/research/<page>/<page>-summary.json（ここだけを直す）
-- 印 <!--SUMMARY:<page>:page--> ：まとめのページの本文。一枚ずつのカード（section.sm-slide）を縦に並べ、
-  src/summary-slides.js が「スライドで見る」で一枚ずつ画面いっぱいに出す。中ほどは story の図を
+- 正本：knowledge/research/<page>/<page>.json（解説のページの側に置く。まとめはそれを借りる）
+- 印 <!--SUMMARY:<page>:page--> ：まとめのページの本文。一枚ずつのカード（section.sm-slide）を縦に並べる
+  （スライドで一枚ずつ見せる切り替えは、ページを送るのと変わらないので置かない）。中ほどは story の図を
   フローの上の位置 → 見方どうしの関係 の順につなぎ、終わりに解説へのリンクカード（more）を置く。
   部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・図の拡大の fig-zoom と fig-zoom-modal）を使う。
 - 印 <!--SUMMARY:<page>:embed--> ：解説のページの冒頭。図（説明と章へのリンクは図の中）・問い・今の答え・要点の畳み（着眼点・読み違えやすいところ・注意・対処）を、
-  同じ JSON から組む。解説のページに同じ中身を手で書かない。
+  同じ JSON から組む。解説のページに同じ中身を手で書かない。対処は、解説の章の一文目の抜粋と章へのリンクだけ（リンクと抜粋は章が正本）。まとめには置かない。
 - 図は concept-figures.json の一件を <!--FIGURE:id--> で指し、concept_pages_markup が差し込む（この関数はその前に呼ぶ）。
 """
 import json
@@ -18,13 +18,8 @@ MARK_RE = re.compile(r"<!--SUMMARY:([a-z0-9-]+):(page|embed)-->")
 
 
 def _data(page):
-    p = ROOT / f"knowledge/research/{page}/{page}-summary.json"
+    p = ROOT / f"knowledge/research/{page}/{page}.json"
     return p, json.loads(p.read_text(encoding="utf-8"))
-
-
-def _links(d):
-    """対処のリンク。リンク先の本文から切り出した抜粋（excerpt）を、リンクの後に添える"""
-    return "".join(f'<li><a href="{l["href"]}">{l["name"]}</a><br>{l["excerpt"]}</li>' for l in d["response"]["links"])
 
 
 def _embed(d):
@@ -54,10 +49,8 @@ def _embed(d):
 {care}
 </ul>
 
-<p>{r["title"]}（<a href="#{r["anchor"]}">関連リンクの章</a>）。{r["lead"]}</p>
-<ul>
-{_links(d)}
-</ul>
+<p><strong>{r["title"]}</strong></p>
+<p>{r["lead"]}<a href="#{r["anchor"]}">対処の章</a>で、役に立つページを紹介します。</p>
 
 </details>
 
@@ -77,10 +70,9 @@ def _lead(label, text, head=None):
 
 
 def _page(d):
-    """部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・fig-zoom）を使い、見せ方だけを summary-slides が足す"""
+    """部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・fig-zoom）を使い、並べ方だけを summary-slides.css が足す"""
     ex = d["explain"]
-    out = ['<div class="sm-bar"><button type="button" class="fig-zoom" data-sm-start>スライドで見る</button></div>', "",
-           '<div class="sm-deck" data-sm-deck>', ""]
+    out = ['<div class="sm-deck">', ""]
     out += [f'<section class="sm-slide glow-card" aria-label="問いと今の答え">'
             + _lead("問い", "", d["question"]) + _lead("今の答え", d["answer"]) + "</section>", ""]
     # 図を、全体の中の位置 → 見方どうしの関係 の順に、プレゼンのようにつなぐ
@@ -91,9 +83,6 @@ def _page(d):
     care = "".join(f"<li>{c}</li>" for c in d["care"]["items"])
     out += [f'<section class="sm-slide glow-card" aria-label="{d["care"]["title"]}">'
             + _lead("注意", f'<ul class="reader-lead__list">{care}</ul>', d["care"]["title"]) + _lead("読み違えやすいところ", d["care"]["misread"]) + "</section>", ""]
-    r = d["response"]
-    out += [f'<section class="sm-slide glow-card" aria-label="{r["title"]}">'
-            + _lead("対処", f'{r["lead"]}<ul class="reader-lead__list">{_links(d)}</ul>', r["title"]) + "</section>", ""]
     m = d["more"]
     out += [f'<section class="sm-slide glow-card" aria-label="{m["title"]}">' + _lead("解説", m["lead"], m["title"])
             + f'<div class="reader-linkcards"><a class="reader-linkcard glow-link" href="{ex}">'
