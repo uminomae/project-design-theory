@@ -57,7 +57,7 @@ pjdhiro's way lays five ways of looking over one another.
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-views">
 <img src="../assets/img/concept-psyche-asis-views-en.svg" alt="The five views placed on the skeleton of the design flow. Inside the Self frame, the head-heart-body circles for input, processing and output stand in a column, with a vertical band for each view to their right. 1 initialize (shikan) covers input to processing, 4 split into factors (holes, tolerance, pressure) covers processing, and 3 match (Enneagram, developmental stages) and 5 model (three axes of dynamics) cover processing to output. 2 merge (self–other border) sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box, marked This page. A dashed line around Envision to Execute is marked Responses (related links)." loading="lazy">
-<figcaption>All processing happens inside the self; dealings with others belong to the environment. Each vertical band shows where a view applies. This page deals with Analyze in the work; responses apply to the steps after it, Envision to Execute.</figcaption>
+<figcaption>This figure shows where this page sits on <a href="design-flow.html">the flow of project design</a>. This page deals with the first step of the work, Analyze, where it looks at the current state of a person's mind. All of the looking happens inside the self; dealings with others belong to the environment. Each vertical band shows where a view applies. Responses apply to the later steps, Envision to Execute.</figcaption>
 </figure>
 
 ## pjdhiro initializes the observer's mind — shikan
