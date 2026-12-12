@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family='"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif' role="img">
 <!-- pd/scripts/build-psyche-asis-flow-svg.py が作る。手で直さない。 -->
 <defs><marker id="a-1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="s-1f2937" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#1f2937"/></marker><marker id="a-2e3a6e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2e3a6e"/></marker><marker id="s-2e3a6e" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#2e3a6e"/></marker><marker id="a-b0367a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b0367a"/></marker><marker id="s-b0367a" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#b0367a"/></marker><marker id="a-c9692c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c9692c"/></marker><marker id="s-c9692c" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 z" fill="#c9692c"/></marker></defs>
+<style>.paf-link{cursor:pointer}.paf-link:hover rect,.paf-link:focus rect{fill-opacity:.2}.paf-link:hover text,.paf-link:focus text{text-decoration:underline}</style>
 <rect width="1200" height="630" fill="#ffffff"/>
 <text x="40" y="46" font-size="26" font-weight="700" fill="#1f2937" text-anchor="start">心の現状分析手法</text>
-<text x="40" y="76" font-size="15" font-weight="400" fill="#6b7280" text-anchor="start">五つの見方を、心の層と、自分と相手の平面に置く（pjdhiro の実践の一事例）</text>
+<text x="40" y="76" font-size="15" font-weight="400" fill="#6b7280" text-anchor="start">五つの見方を、心の層と、自分と相手の平面に置く（pjdhiro の実践の一事例）。番号の箱を押すと、解説の章へ</text>
 <rect x="30" y="118" width="1140" height="150" rx="6" fill="#2e3a6e" fill-opacity=".025"/>
 <text x="44" y="198" font-size="14" font-weight="700" fill="#6b7280" text-anchor="start">思考や言葉</text>
 <rect x="30" y="278" width="1140" height="140" rx="6" fill="#2e3a6e" fill-opacity=".025"/>
@@ -19,46 +20,64 @@
 <text x="1125" y="300" font-size="13" font-weight="700" fill="#c9692c" text-anchor="middle">外部</text>
 <text x="1125" y="320" font-size="13" font-weight="700" fill="#c9692c" text-anchor="middle">状況・</text>
 <text x="1125" y="340" font-size="13" font-weight="700" fill="#c9692c" text-anchor="middle">出来事</text>
+<a class="paf-link" href="psyche-asis.html#pa-zero"><title>初期化する：解説の章へ</title>
 <rect x="200" y="250" width="150" height="290" rx="12" fill="#2e3a6e" fill-opacity=".10" stroke="#2e3a6e" stroke-width="1.6"/>
 <circle cx="218" cy="274" r="11" fill="#2e3a6e"/>
 <text x="218" y="279" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
 <text x="236" y="280" font-size="16" font-weight="700" fill="#2e3a6e" text-anchor="start">初期化する</text>
 <text x="212" y="304" font-size="14" font-weight="700" fill="#2e3a6e" text-anchor="start">（止観）</text>
-<text x="212" y="340" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">見る側の心を</text>
-<text x="212" y="361" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">基準に整える</text>
-<text x="212" y="382" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">まず観る ― 土台</text>
+<text x="212" y="334" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">見る側の心を</text>
+<text x="212" y="354" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">落ち着いた基準に</text>
+<text x="212" y="374" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">整える。</text>
+<text x="212" y="394" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">そのずれとして</text>
+<text x="212" y="414" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">変化を見る</text>
+<text x="212" y="434" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">まず観る ― 土台</text>
+</a>
+<a class="paf-link" href="psyche-asis.html#pa-axes"><title>モデル化する：解説の章へ</title>
 <rect x="200" y="128" width="150" height="118" rx="10" fill="#2e3a6e" fill-opacity=".07" stroke="#2e3a6e" stroke-width="1.6"/>
 <circle cx="218" cy="148" r="11" fill="#2e3a6e"/>
 <text x="218" y="153" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
 <text x="236" y="154" font-size="16" font-weight="700" fill="#2e3a6e" text-anchor="start">モデル化する</text>
-<text x="212" y="176" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">力動の三つの軸</text>
-<text x="212" y="195" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">悪と弱</text>
-<text x="212" y="214" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">防衛と制御・自と他</text>
+<text x="212" y="176" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">力動の三つの軸に</text>
+<text x="212" y="195" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">単純化する</text>
+<text x="212" y="214" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">悪と弱・防衛と</text>
+<text x="212" y="233" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">制御・自と他</text>
+</a>
+<a class="paf-link" href="psyche-asis.html#pa-load"><title>要因に分ける：解説の章へ</title>
 <rect x="372" y="128" width="140" height="118" rx="10" fill="#2e3a6e" fill-opacity=".07" stroke="#2e3a6e" stroke-width="1.6"/>
 <circle cx="390" cy="148" r="11" fill="#2e3a6e"/>
 <text x="390" y="153" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
 <text x="408" y="154" font-size="16" font-weight="700" fill="#2e3a6e" text-anchor="start">要因に分ける</text>
-<text x="384" y="176" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">穴・耐性（内）</text>
-<text x="384" y="195" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">圧（外）</text>
+<text x="384" y="176" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">現象を内と外に</text>
+<text x="384" y="195" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">分けて推測する</text>
+<text x="384" y="214" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">内：穴・耐性</text>
+<text x="384" y="233" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">外：圧（環境）</text>
+</a>
+<a class="paf-link" href="psyche-asis.html#pa-81"><title>照らし合わせる：解説の章へ</title>
 <rect x="534" y="128" width="150" height="118" rx="10" fill="#2e3a6e" fill-opacity=".07" stroke="#2e3a6e" stroke-width="1.6"/>
 <circle cx="552" cy="148" r="11" fill="#2e3a6e"/>
 <text x="552" y="153" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
 <text x="570" y="154" font-size="16" font-weight="700" fill="#2e3a6e" text-anchor="start">照らし合わせる</text>
-<text x="546" y="176" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">エニアグラム</text>
-<text x="546" y="195" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">型＝守りたい穴</text>
-<text x="546" y="214" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">レベル＝囚われ</text>
+<text x="546" y="176" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">言葉や行動を、</text>
+<text x="546" y="195" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">型とレベルに照らす</text>
+<text x="546" y="214" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">（エニアグラム）</text>
+<text x="546" y="233" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">型＝守りたい穴</text>
+</a>
 <path d="M534 214 L512 214" fill="none" stroke="#2e3a6e" stroke-width="1.4" marker-end="url(#a-2e3a6e)"/>
 <path d="M350 196 L372 196" fill="none" stroke="#2e3a6e" stroke-width="1.4"/>
 <text x="361" y="188" font-size="14" font-weight="700" fill="#2e3a6e" text-anchor="middle">＝</text>
 <text x="609" y="264" font-size="13" font-weight="700" fill="#2e3a6e" text-anchor="middle">記号として扱う</text>
 <path d="M350 420 Q420 390 420 252" fill="none" stroke="#2e3a6e" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a-2e3a6e)"/>
 <text x="358" y="446" font-size="13" font-weight="700" fill="#2e3a6e" text-anchor="start">耐性に重なる</text>
-<rect x="470" y="452" width="190" height="84" rx="10" fill="#b0367a" fill-opacity=".07" stroke="#b0367a" stroke-width="1.6" stroke-dasharray="6 4"/>
-<circle cx="488" cy="472" r="11" fill="#b0367a"/>
-<text x="488" y="477" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-<text x="506" y="478" font-size="16" font-weight="700" fill="#b0367a" text-anchor="start">溶け込む</text>
-<text x="482" y="500" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">相手を見るときだけ</text>
-<text x="482" y="519" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">戻って、分けて見る</text>
+<a class="paf-link" href="psyche-asis.html#pa-merge"><title>溶け込む：解説の章へ</title>
+<rect x="470" y="446" width="190" height="98" rx="10" fill="#b0367a" fill-opacity=".07" stroke="#b0367a" stroke-width="1.6" stroke-dasharray="6 4"/>
+<circle cx="488" cy="466" r="11" fill="#b0367a"/>
+<text x="488" y="471" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="506" y="472" font-size="16" font-weight="700" fill="#b0367a" text-anchor="start">溶け込む</text>
+<text x="482" y="494" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">相手を見るときだけ</text>
+<text x="482" y="513" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">境を薄くして溶け込み</text>
+<text x="482" y="532" font-size="13.5" font-weight="400" fill="#1f2937" fill-opacity="0.85" text-anchor="start">戻って、分けて見る</text>
+</a>
 <path d="M660 476 Q720 450 790 476" fill="none" stroke="#b0367a" stroke-width="1.8" marker-end="url(#a-b0367a)"/>
 <text x="725" y="448" font-size="13" font-weight="700" fill="#b0367a" text-anchor="middle">溶け込む</text>
 <path d="M790 506 Q720 532 660 506" fill="none" stroke="#b0367a" stroke-width="1.8" marker-end="url(#a-b0367a)"/>
@@ -80,5 +99,7 @@
 <text x="1066" y="334" font-size="13" font-weight="700" fill="#c9692c" text-anchor="middle">圧</text>
 <path d="M1080 488 L1052 488" fill="none" stroke="#c9692c" stroke-width="1.6" marker-end="url(#a-c9692c)"/>
 <text x="40" y="604" font-size="14" font-weight="400" fill="#1f2937" text-anchor="start">五つの見方は手順ではなく、重ねて使う。自分の心を見るときは、2 を外した四つ（見る先も自分）。</text>
-<text x="40" y="624" font-size="13" font-weight="400" fill="#6b7280" text-anchor="start">対処（受容する・不安とともにあることを支える など）は、関連リンクのページへ。</text>
+<a class="paf-link" href="psyche-asis.html#pa-response"><title>関連リンクの章へ</title>
+<text x="40" y="624" font-size="13" font-weight="400" fill="#2e3a6e" text-anchor="start">対処（受容する・不安とともにあることを支える など）は、関連リンクのページへ。 ↗</text>
+</a>
 </svg>
