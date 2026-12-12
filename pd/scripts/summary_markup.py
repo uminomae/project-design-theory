@@ -3,7 +3,7 @@
 - 正本：knowledge/research/<page>/<page>.json（解説のページの側に置く。まとめはそれを借りる）
 - 印 <!--SUMMARY:<page>:page--> ：まとめのページの本文。一枚ずつのカード（section.sm-slide）を縦に並べる
   （スライドで一枚ずつ見せる切り替えは、ページを送るのと変わらないので置かない）。中ほどは story の図を
-  見方どうしの関係 → フローの上の位置 の順につなぐ。冒頭の一枚に、詳しくは解説のページにあることの一文と解説へのリンクカード（more）を置く。
+  見方どうしの関係 → フローの上の位置 の順につなぐ。冒頭の一枚に、何のページかと詳しくは解説のページにあることの短い文と解説へのリンクカード（more）を置く。
   部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・図の拡大の fig-zoom と fig-zoom-modal）を使う。
 - 印 <!--SUMMARY:<page>:embed--> ：解説のページの冒頭。図（説明と章へのリンクは図の中）・要点の畳み（着眼点・注意・対処）を、
   同じ JSON から組む。解説のページに同じ中身を手で書かない。対処は、解説の章の一文目の抜粋と章へのリンクだけ（リンクと抜粋は章が正本）。まとめには置かない。
@@ -65,18 +65,19 @@ def _embed(d):
 
 def _lead(label, text, head=None):
     """リード（.reader-lead）。head は大きな一行（.reader-lead__question）。箇条は .reader-lead__list"""
+    lb = f'<span class="reader-lead__label">{label}</span>' if label else ""
     h = f'<span class="reader-lead__question">{head}</span>' if head else ""
     tag = "div" if "<ul" in text else "p"
-    return f'<{tag} class="reader-lead"><span class="reader-lead__label">{label}</span>{h}{text}</{tag}>'
+    return f'<{tag} class="reader-lead">{lb}{h}{text}</{tag}>'
 
 
 def _page(d):
     """部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・fig-zoom）を使い、並べ方だけを summary-slides.css が足す"""
     ex = d["explain"]
     out = ['<div class="sm-deck">', ""]
-    # 冒頭の一枚：詳しくは解説のページにあることを一文で示し、解説へのリンクカードを置く（more。2026-12-13）
+    # 冒頭の一枚：札と見出しは置かず、何のページかと詳しくは解説のページにあることを短く示し、解説へのリンクカードを置く（more。2026-12-13）
     m = d["more"]
-    out += [f'<section class="sm-slide glow-card" aria-label="{m["title"]}">' + _lead("解説", m["lead"], m["title"])
+    out += [f'<section class="sm-slide glow-card" aria-label="{m["aria"]}">' + _lead(None, m["lead"])
             + f'<div class="reader-linkcards"><a class="reader-linkcard glow-link" href="{ex}">'
             f'<span class="reader-linkcard__body"><span class="reader-linkcard__title">{m["label"]}</span>'
             f'<span class="reader-linkcard__url">{m["url"]}</span></span></a></div></section>', ""]
