@@ -151,7 +151,7 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 
 <aside id="pa-listen-1" class="reader-listening glow-card" aria-labelledby="pa-listen-1-title">
   <h3 id="pa-listen-1-title" class="reader-listening__title">あわせて聴きたい</h3>
-  <p>心の芽生えに気づく魔法</p>
+  <p>心の波をとらえる魔法</p>
   <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/2rH4mBejCYWx3cIVgFLWO8" title="Spotifyで聴く 池田彩「Alright!ハートキャッチプリキュア!」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
 </aside>
 
