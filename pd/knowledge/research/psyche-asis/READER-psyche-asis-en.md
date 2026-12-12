@@ -284,6 +284,8 @@ This method may look as if it deals only with the mind. Yet it does not run sepa
 
 <strong>pjdhiro's view (translated by Claude):</strong>It has been 15 years since I began doing consciously what I used to do naturally without being aware of it, what I had simply become. I am writing this while looking back on results that appear over spans of several years. Cause and effect are hard to prove, and I offer this as a hypothesis inferred from the results I looked back on.<!--出どころ:発言 2026-12-11-->
 
+<strong>pjdhiro's track record (translated by Claude):</strong>In my experience, it took about five years before practicing this page actually helped me make decisions.<!--出どころ:付箋 i20261212031927i3v-->
+
 - Words are received differently depending on the stage. So it seems one can only speak through images and comparisons<!--出どころ:decisions 2026-12-11-->
 
 ## Related links: pages useful for responding
