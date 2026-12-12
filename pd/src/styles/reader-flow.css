@@ -839,3 +839,23 @@ ul.cell-list li { margin: 0 0 .2em; }
 .peek .mc-group, .peek .mc-src { display: block; }
 /* 一行だけを小窓で呼んだとき（method-conditions.html#md-<id>-<k>）。写した li は ul の外に出るので印を消す */
 .peek__body > li { list-style: none; margin: .3em 0; }
+
+/* 図の拡大（reader-peek.js の 3。data-zoom の付いた画像の図。HOME のデザインフローの「拡大する」と同じ見た目・2026-12-12） */
+.fig-zoom { display: block; margin: 0 0 .5rem auto; min-height: 44px; padding: 0 1.1rem; border: 1px solid #cbd5e1; border-radius: 999px; background: #fff; color: #1e293b; font: inherit; font-family: var(--sans); font-size: .9rem; cursor: pointer; }
+.fig-zoom:hover { background: #f1f5f9; }
+.fig-zoom:focus-visible { outline: 3px solid #2563b8; outline-offset: 2px; }
+.fig-zoom-modal { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; border: 0; padding: 0; color: #0f172a; background: #fff; font: inherit; overflow: hidden; }
+.fig-zoom-modal[open] { display: flex; flex-direction: column; }
+.fig-zoom-modal::backdrop { background: rgba(15, 23, 42, .45); }
+.fig-zoom-modal__head { display: flex; align-items: center; gap: .5rem; padding: .4rem .6rem .4rem 1rem; border-bottom: 1px solid #e2e8f0; flex: none; }
+.fig-zoom-modal__title { flex: 1; min-width: 0; margin: 0; font-family: var(--sans); font-size: 1rem; font-weight: 700; line-height: 1.5; color: #0f172a; text-shadow: none; }
+.fig-zoom-modal__x { flex: none; width: 2.4rem; height: 2.4rem; border: 0; border-radius: 50%; background: transparent; font-size: 1.4rem; line-height: 1; cursor: pointer; color: #334155; }
+.fig-zoom-modal__x:hover, .fig-zoom-modal__x:focus-visible { background: #f1f5f9; }
+.fig-zoom-modal__body { flex: 1; min-height: 0; overflow: auto; padding: .6rem; }
+.fig-zoom-modal__body img { display: block; width: min(100%, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); height: auto; margin: 0 auto; }
+@media (max-width: 700px) { .fig-zoom-modal__body img { width: max(600px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
+
+/* 箇条書きにした図の添え書きは左にそろえる（真ん中寄せの箇条は読みにくい・2026-12-12） */
+.reader-figure figcaption:has(ul) { text-align: left; }
+.reader-figure figcaption ul { margin: 0; padding-left: 1.2em; }
+.reader-figure figcaption li + li { margin-top: .2rem; }
