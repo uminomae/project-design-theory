@@ -3231,6 +3231,7 @@ pjdhiro は、修行を、心のシステムからバグを取ることとして
 | 壊れやすい所から、自己や組織の全体を知る | [脆弱性から、全体を知る](via-vulnerability.html) |
 | 見る側の心を整える技 | [止観とは](shikan.html) |
 | 湧いた感情を受け止め、整理し、消化すること | [感情処理とは](emotional-processing.html) |
+| 各章に置いた出典（論文と本）を、分野ごとに一覧で | [出典と参照](love-driven-dev-refs.html) |
 
 ## このページの言葉
 
@@ -3363,9 +3364,16 @@ pjdhiro は、この長い読み物を作りながら、pjdhiro の判断と Cla
 
 ## 出典と参照
 
-<a id="ldd-refs"></a>各章に置いた出典を、分野ごとに集めました。関連するページは、次の「[リンク集](#ldd-links)」にあります。
+<a id="ldd-refs"></a>各章に置いた出典を、分野ごとに集めた一覧は、別のページに分けました。一覧の各行の頭の章の名から、このページのその章へ戻れます。関連するページは、次の「[リンク集](#ldd-links)」にあります。
 
-<!--REFS-->
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev-refs.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの：出典と参照</span><span class="reader-linkcard__sub">各章に置いた出典を、分野ごとに集めた一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html</span></span>
+</a>
+</div>
+
+<!--REFS-PAGE:love-driven-dev.html-->
 
 ## リンク集 — pjdhiro のページ
 

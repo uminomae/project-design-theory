@@ -13,9 +13,9 @@
 | 小区分 | 触れている 41 / 296（触れていない 255） |
 | 中区分 | 触れている 19 / 66 |
 | 大区分 | 触れている 8 / 13（触れていない：E・G・H・J・M） |
-| 読み物のページ | 156（区分に当てた 117・当てない 39） |
+| 読み物のページ | 158（区分に当てた 117・当てない 41） |
 
-区分に当てないページ：about・abilities・ai-society・cognitive-abilities・susumekata・competency-frameworks・complex-plane・influences-management・kaken-map・love-trajectory・reading-directions・shelf-ai-society・design-flow・shelf-love・shelf-mind・shelf-number・shelf-org・shelf-self・shelf-translations・material-checklist・site-evaluation・thinking-definitions・holding・heart-sutra・ninja-mind・falling・protected-holes・interpersonal-skills・knowledge-map・debt・enneagram・cognitive-surrender・fear-stages-personality・psyche-asis・psyche-asis-en・psyche-asis-summary・information-processing・information-processing-patterns・trust。並び・目次・道案内・転送のページ（中身は呼ぶ先のページの側）と、このサイトを測った結果のページと、pjdhiro の一年の記録（love-trajectory）。
+区分に当てないページ：about・abilities・ai-society・cognitive-abilities・susumekata・competency-frameworks・complex-plane・influences-management・kaken-map・love-driven-dev-refs・love-driven-dev-refs-en・love-trajectory・reading-directions・shelf-ai-society・design-flow・shelf-love・shelf-mind・shelf-number・shelf-org・shelf-self・shelf-translations・material-checklist・site-evaluation・thinking-definitions・holding・heart-sutra・ninja-mind・falling・protected-holes・interpersonal-skills・knowledge-map・debt・enneagram・cognitive-surrender・fear-stages-personality・psyche-asis・psyche-asis-en・psyche-asis-summary・information-processing・information-processing-patterns・trust。並び・目次・道案内・転送のページ（中身は呼ぶ先のページの側）と、このサイトを測った結果のページと、pjdhiro の一年の記録（love-trajectory）。
 
 区分の中に場所が無いもの：Love駆動開発そのもの（経営学・臨床心理学・仏教学に触れるが、どれかの区分の研究ではない）。
 

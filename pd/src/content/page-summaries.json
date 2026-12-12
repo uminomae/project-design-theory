@@ -853,6 +853,17 @@
     }
    ]
   },
+  "reader/love-driven-dev-refs.html": {
+   "title": "Love駆動開発と呼びたいもの：出典と参照",
+   "image": "assets/ogp/love-driven-dev-dark.jpg",
+   "alt": "Love駆動開発と呼びたいもの：出典と参照",
+   "overview": [
+    {
+     "text": "「Love駆動開発と呼びたいもの β」の各章に置いた出典（論文と本）を、分野ごとに集めた一覧。各行から、その出典を置いた章へ戻れる。"
+    }
+   ],
+   "from": "description"
+  },
   "reader/love-driven-dev.html": {
    "title": "Love駆動開発と呼びたいもの β",
    "image": "assets/ogp/love-driven-dev-dark.jpg",

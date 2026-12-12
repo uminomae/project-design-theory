@@ -53,6 +53,8 @@ Love-Driven Development is the name pjdhiro wants to give, as a whole, to the dr
 
 It is both an analysis of the phenomenon and a way of coping with it (対処). Within Project Design Theory, it is a case: pjdhiro's own way. Its grounds are one person's naive first-hand experience, and the research it cites is material for conveying that experience.
 
+Page: https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html (English: love-driven-dev-en.html). The papers and books cited in its chapters are gathered by field on a separate page, https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html (English: love-driven-dev-refs-en.html), moved out on 2026-12-13 because the page had grown too long to load.
+
 ### Kesson-Driven Thinking (欠損駆動思考)
 
 A thinking framework that starts from noticing what is missing — absence, meaninglessness, discomfort, and deficiency — and asks "What is missing that nobody has noticed?"

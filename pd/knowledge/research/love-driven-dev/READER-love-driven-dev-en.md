@@ -3696,6 +3696,7 @@ Do not use it as a standard for judging, and do not recommend it. First write wh
 | Knowing the whole of oneself or an organization from where it breaks | [Knowing the whole through vulnerability](via-vulnerability.html) (in Japanese) |
 | The technique of calming the observer's mind | [What is shikan](shikan.html) (in Japanese) |
 | Receiving, sorting and digesting emotions that arise | [What is emotional processing](emotional-processing.html) (in Japanese) |
+| The sources (papers and books) placed in each chapter, listed by field | [Sources and references](love-driven-dev-refs-en.html) |
 
 ## Words on this page
 
@@ -3828,9 +3829,16 @@ Sources: [Brown et al. (2020)](https://arxiv.org/abs/2005.14165) "Language Model
 
 ## Sources and references
 
-<a id="ldd-refs"></a>The sources placed in each chapter are gathered here by field. Related pages are in the "[Links](#ldd-links)" that follow.
+<a id="ldd-refs"></a>The list that gathers the sources placed in each chapter by field has been moved to a separate page. The chapter name at the head of each line leads back to that chapter on this page. Related pages are in the "[Links](#ldd-links)" that follow.
 
-<!--REFS-->
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev-refs-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What I Want to Call Love-Driven Development: Sources and references</span><span class="reader-linkcard__sub">The sources placed in each chapter, gathered by field.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html</span></span>
+</a>
+</div>
+
+<!--REFS-PAGE:love-driven-dev-en.html-->
 
 ## Links — pjdhiro's pages
 

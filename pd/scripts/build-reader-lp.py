@@ -47,6 +47,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 巻末の出典と参照を別ページに分けた（2026-12-13）。元のページの後に作る（collect_refs の REFS_STASH）
+        ROOT / "knowledge/research/love-driven-dev/READER-love-driven-dev-refs.md",
+        ROOT / "scripts/reader-love-driven-dev-refs-template.html",
+        ROOT / "reader/love-driven-dev-refs.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/gravity-well/READER-gravity-well.md",
         ROOT / "scripts/reader-gravity-well-template.html",
         ROOT / "reader/gravity-well.html",
@@ -100,6 +107,13 @@ PAGES = [
         ROOT / "knowledge/research/love-driven-dev/READER-love-driven-dev-en.md",
         ROOT / "scripts/reader-love-driven-dev-en-template.html",
         ROOT / "reader/love-driven-dev-en.html",
+        "flow",
+    ),
+    (
+        # 巻末の出典と参照を別ページに分けた（2026-12-13）。元のページの後に作る（collect_refs の REFS_STASH）
+        ROOT / "knowledge/research/love-driven-dev/READER-love-driven-dev-refs-en.md",
+        ROOT / "scripts/reader-love-driven-dev-refs-en-template.html",
+        ROOT / "reader/love-driven-dev-refs-en.html",
         "flow",
     ),
     (
@@ -1538,6 +1552,10 @@ def fold_sections(html: str) -> str:
     return "".join(out)
 
 
+REFS_STASH: dict[str, str] = {}  # 元のページの名（love-driven-dev.html）→ 集めた出典の一覧
+CURRENT_OUT: list[str] = [""]     # いま作っているページの名
+
+
 def collect_refs(html: str) -> str:
     """正本 MD で「出典：」段落の前に <!--REF:分野--> を置くと、巻末の <!--REFS--> に分野ごとに集める。
     「出典」の畳みの中の「ベックの路線図：…」のような、題を付けた段落も、印を置けば集める（2026-12-04）。
@@ -1545,9 +1563,22 @@ def collect_refs(html: str) -> str:
     各行には出典が置かれた章（h2）へのリンクを付ける。章の中の出典はそのまま残す
     （#20「論文的な参照を見やすくしたい」）。<!--REFS--> が無いページは何もしない。
     """
-    marker = re.search(r"(?:<p>)?<!--REFS-->(?:</p>)?", html)
+    # 一覧を別ページに出すとき（2026-12-13・Love駆動開発が長すぎて読み込めないため）：
+    # 元のページの <!--REFS-PAGE:元.html--> は一覧を作って REFS_STASH に預け、本文からは消す。
+    # 先のページの <!--REFS-FROM:元.html--> に、預けた一覧を差し込む。章へのリンクは元のページを指す
+    frm = re.search(r"(?:<p>)?<!--REFS-FROM:([^>]+?)-->(?:</p>)?", html)
+    if frm:
+        key = frm.group(1).strip()
+        if key not in REFS_STASH:
+            sys.exit(f"ERROR: <!--REFS-FROM:{key}--> の一覧が無い（PAGES で元のページを先に作る）")
+        return html.replace(frm.group(0), REFS_STASH[key], 1)
+    page_m = re.search(r"(?:<p>)?<!--REFS-PAGE:([^>]+?)-->(?:</p>)?", html)
+    marker = page_m or re.search(r"(?:<p>)?<!--REFS-->(?:</p>)?", html)
     if not marker:
         return html
+    base = ""
+    if page_m:
+        base = page_m.group(1).strip()
     heads = [(m.start(), m.group(1), re.sub(r"<[^>]+>", "", m.group(2)).strip())
              for m in re.finditer(r'<h2 id="([^"]+)">(.*?)</h2>', html, flags=re.S)]
     groups: dict[str, list[str]] = {}
@@ -1558,11 +1589,15 @@ def collect_refs(html: str) -> str:
         if before:
             _, hid, label = before[-1]
             short = re.split(r"\s*[—―]\s*", label)[0]
-            where = f'<a class="reader-refs__where" href="#{hid}">{short}</a>'
+            where = f'<a class="reader-refs__where" href="{base}#{hid}">{short}</a>'
         groups.setdefault(m.group(1).strip(), []).append(f"<li>{where}{m.group(2).strip()}</li>")
     out = "".join(f'<h4>{field}</h4><ul class="reader-refs">{"".join(items)}</ul>'
                   for field, items in groups.items())
     html = re.sub(r"<!--REF:.*?-->", "", html)
+    if page_m:
+        # 出典の段落の中のページ内リンク（#ldd-emotion など）も、元のページを指すようにする
+        REFS_STASH[CURRENT_OUT[0]] = out.replace('href="#', f'href="{base}#')
+        return html.replace(page_m.group(0), "", 1)
     return re.sub(r"(?:<p>)?<!--REFS-->(?:</p>)?", lambda _: out, html, count=1)
 
 
@@ -1655,6 +1690,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     body_md = md[m.end():] if m else md
     body_md, ja_paths = expand_ja_text(body_md, SRC)
     date_paths = [str(SRC)] + [str(p) for p in ja_paths]
+    CURRENT_OUT[0] = OUT.name
+    # 出典の一覧を別ページに出したとき（collect_refs）、先のページの日付は元のページの正本からも取る
+    for name in re.findall(r"<!--REFS-FROM:([^>]+?)-->", body_md):
+        date_paths += [str(src) for src, _, out, _ in PAGES if out.name == name.strip()]
     # 段階の表は、一つの JSON（#236）から <!--STAGE-TABLE:名前--> に差し込む
     import stage_table_markup
     # 日付は、そのページの表を組んだ写し（rendered/<名前>.md）から取る。JSON 全体の履歴は使わない
