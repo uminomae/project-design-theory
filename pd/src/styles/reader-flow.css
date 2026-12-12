@@ -801,6 +801,7 @@ body.reader-flow .rmap-list li { margin: 0.2rem 0; }
 .msw-notes { margin: .6em 0 1em; font-size: .92em; }
 .msw-notes > summary { cursor: pointer; color: var(--mute); }
 ul.cell-list { margin: 0; padding-left: 1.1em; }
+.reader-article td ul.cell-list { font-size: inherit; } /* 表のセルの箇条書きを、セルの文字と同じ大きさにそろえる（2026-12-12） */
 ul.cell-list li { margin: 0 0 .2em; }
 /* 段階の特徴の記述の番号と、根拠の列の面の名（2026-12-11・番号と見出しで指す） */
 .sf-no { display: inline-block; min-width: 1.6em; margin-right: .35em; padding: 0 .3em; font-size: .78em; text-align: center; border: 1px solid var(--glass-border-soft); border-radius: 4px; color: var(--mute); }
