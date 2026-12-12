@@ -7,7 +7,7 @@
 骨格（形・矢印・リンクでない文字）は pd/src/content/design-flow.json（正本は DESIGN-FLOW.md）から取る。
 骨格が変わったら、この script を回し直す。重ねる物（見方の帯・番号・現状分析への太い矢印・狙いと対処）は下の表に書く。
 図の件は concept-figures.json の psyche-asis-views（2026-12-12）。
-読み方：処理はすべて自分の中で起きる。相手との関わりは環境の側に置く。見方は手順でなく、縦の帯がその見方のかかる所。対処は作業（構想する〜実行する）にかかる。
+読み方：処理はすべて自分の中で起きる。2・3・4 には抱持（わからなさに耐える）が要る。相手との関わりは環境の側に置く。見方は手順でなく、縦の帯がその見方のかかる所。対処は作業（構想する〜実行する）にかかる。
 """
 import html
 import json
@@ -53,6 +53,7 @@ T = {
             ("5", "モデル化する — 力動の三つの軸"),
         ],
         "legend_note": ["自分の心を見るとき（自己分析）は、2 を外した四つ。"],
+        "hold": ["抱持が要る", "わからなさに耐える"],
         "size": 11,
     },
     "en": {
@@ -74,6 +75,7 @@ T = {
             ("5", "Model — the three axes of dynamics"),
         ],
         "legend_note": ["To look at your own mind, use the four without 2."],
+        "hold": ["Holding:", "bear not knowing"],
         "size": 10,
     },
 }
@@ -159,6 +161,10 @@ def build(lang):
         o += badge(36, y - 4, n, 8)
         o += text(50, y, t["size"], body)
         y += 17
+    # 2・3・4 を括る：抱持（わからなさに耐える）が要る見方（2026-12-12）
+    ys, ye = 528 + 17 - 13, 528 + 17 * 3 + 4
+    o.append(f'<path d="M398 {ys} H404 V{ye} H398" fill="none" stroke="{AC}" stroke-width="1.6"/>')
+    o += text(410, (ys + ye) // 2 - 3, 10, "<br>".join(t["hold"]), weight=700, fill=AC)
     for line in t["legend_note"]:
         o += text(26, y + 2, 10, line, fill=AC, weight=600)
         y += 14
