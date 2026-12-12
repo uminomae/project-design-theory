@@ -4,6 +4,7 @@
 <style>text{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif}</style>
 <rect width="880" height="710" fill="#ffffff"/>
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c9692c"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b0367a"/></marker></defs>
+<text x="18" y="26" font-size="14" fill="#1f2937" font-weight="700">この図は、プロジェクトデザインのフローの上で、このページがどこに当たるかを示します</text>
 <rect x="14" y="40" width="500" height="616" rx="12" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
 <circle cx="246" cy="191" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>
 <circle cx="294" cy="191" r="34" fill="#4a7bd0" fill-opacity="0.07" stroke="#4a7bd0" stroke-opacity="0.85" stroke-width="1.5"/>

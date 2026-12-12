@@ -41,6 +41,7 @@ T = {
                  "4 要因に分けるは処理、3 照らし合わせると 5 モデル化するは処理から出力までにかかる。2 溶け込むは、自分と外部・環境の境の、"
                  "入力の矢印の上にあり、相手は環境の側にいる。見方の帯から作業の箱の「現状を分析する」へ太い矢印が向かう。"
                  "構想する〜実行するを点線で囲み、その右に対処（対処の章）を添える。対処は出力の手前の、作業にかかる。"),
+        "heading": "この図は、プロジェクトデザインのフローの上で、このページがどこに当たるかを示します",
         "self_note": "処理はすべて自分の中。相手との関わりは環境の側",
         "other": "相手",
         "page": "このページ",
@@ -63,6 +64,7 @@ T = {
                  "2 merge sits on the input arrow at the border between the Self and the environment, where the other person is. "
                  "A thick arrow runs from the bands to Analyze in the work box. A dashed line around Envision to Execute is marked Responses "
                  "(related links): responses apply to the work, before the output."),
+        "heading": "This figure shows where this page sits on the project design flow",
         "self_note": "All processing happens inside the Self; dealings with others belong to the environment",
         "other": "Other",
         "page": "This page",
@@ -117,6 +119,8 @@ def build(lang):
          f'<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="{DO}"/></marker>'
          f'<marker id="ahp" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0,0L10,5L0,10z" fill="{AC}"/></marker>'
          '</defs>']
+    # 図の題：この図が何を示すか（図だけで分かるように、図の中に置く。pjdhiro 2026-12-12）
+    o += text(18, 26, 14, t["heading"], weight=700, fill=INK)
     # 骨格の形
     for s in d["shapes"]:
         st = f'fill="{BE}" fill-opacity="0.07" stroke="{BE}" stroke-opacity="0.85" stroke-width="1.5"'
