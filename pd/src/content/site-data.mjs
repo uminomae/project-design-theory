@@ -713,7 +713,7 @@ export const TRANSLATIONS = {
     "shelfItem.breathFilter": "The sound of breathing that went unheard",
     "shelfItem.nondual": "What Is Funi (Nonduality)",
     "shelfItem.heartSutra": "What Is the Heart Sutra",
-    "shelfItem.selfStageCircle": "Active, Passive, and Falling on the Developmental Circle (Trial)",
+    "shelfItem.selfStageCircle": "Active, Passive, and Falling on the Circle of Self–Other and Cognition (Trial)",
     "shelfItem.falling": "What Is Falling",
     "shelfItem.viaVulnerability": "Knowing the whole from its vulnerabilities",
     "shelfItem.complexPlane": "Thinking on the complex plane",

@@ -52,8 +52,8 @@ run "pd：デザインフローの図の静的な写し" node pd/scripts/build-d
 # 心の現状分析手法の、見方を骨格に重ねた図（SVG）が design-flow.json と合うか（2026-12-12）
 run "pd：心の現状分析手法の見方の図が骨格と合う" python3 -I pd/scripts/build-psyche-asis-views-svg.py --check
 run "pd：サーバーのたとえの図が正本と合う" python3 -I pd/scripts/build-design-flow-server-svg.py --check
-run "pd：発達の円に重ねた図が三つの正本と合う" python3 -I pd/scripts/build-design-flow-circle-svg.py --check
-run "pd：心の現状分析手法を発達の円に重ねた図が正本と合う" python3 -I pd/scripts/build-design-flow-circle-svg.py pd/src/content/psyche-asis-circle.json --check
+run "pd：自他と認知の円に重ねた図が三つの正本と合う" python3 -I pd/scripts/build-design-flow-circle-svg.py --check
+run "pd：心の現状分析手法を自他と認知の円に重ねた図が正本と合う" python3 -I pd/scripts/build-design-flow-circle-svg.py pd/src/content/psyche-asis-circle.json --check
 # HOME の木（章のカード・棚・探索ログの窓）が pd/reader/ の独立ページを全部指しているか（工事中も含む。pjdhiro 2026-12-10）
 # サイト内検索の索引（pd/src/content/search-index.json と本文の索引 pd/src/content/search-body/*.json）が今の読み物と合うか。
 # 無くなったページの本文の索引が残っていても止める。作るのは build-reader-lp.py の終わり（2026-12-10）
