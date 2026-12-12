@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 710" width="880" height="710" role="img" aria-labelledby="t d">
 <title id="t">心の現状分析手法の五つの見方を、デザインフローの骨格に置いた図</title>
-<desc id="d">自分の枠の中で、入力・処理・出力の頭・心・身体の円の右に、見方ごとの縦の帯が並ぶ。1 初期化するは入力から処理まで、4 要因に分けるは処理、3 照らし合わせると 5 モデル化するは処理から出力までにかかる。2 溶け込むは、自分と外部・環境の境の、入力の矢印の上にあり、相手は環境の側にいる。見方の帯から作業の箱の「現状を分析する」へ太い矢印が向かう。構想する〜実行するを点線で囲み、その右に対処（関連リンク）を添える。対処は出力の手前の、作業にかかる。</desc>
+<desc id="d">自分の枠の中で、入力・処理・出力の頭・心・身体の円の右に、見方ごとの縦の帯が並ぶ。1 初期化するは入力から処理まで、4 要因に分けるは処理、3 照らし合わせると 5 モデル化するは処理から出力までにかかる。2 溶け込むは、自分と外部・環境の境の、入力の矢印の上にあり、相手は環境の側にいる。見方の帯から作業の箱の「現状を分析する」へ太い矢印が向かう。構想する〜実行するを点線で囲み、その右に対処（対処の章）を添える。対処は出力の手前の、作業にかかる。</desc>
 <style>text{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif}</style>
 <rect width="880" height="710" fill="#ffffff"/>
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c9692c"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b0367a"/></marker></defs>
@@ -102,7 +102,7 @@
 <text x="517" y="330" font-size="11" fill="#b0367a" text-anchor="middle" font-weight="700">このページ</text>
 <path d="M703 396 H716" stroke="#1f8a5b" stroke-width="1.6" stroke-dasharray="3 2"/>
 <text x="720" y="394" font-size="10" fill="#1f8a5b" font-weight="700">対処</text>
-<text x="720" y="406" font-size="10" fill="#1f8a5b" font-weight="700">（関連リンク）</text>
+<text x="720" y="406" font-size="10" fill="#1f8a5b" font-weight="700">（対処の章）</text>
 <circle cx="36" cy="524" r="8" fill="#1f8a5b"/>
 <text x="36" y="528" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
 <text x="50" y="528" font-size="11" fill="#1f2937">初期化する — 止観。見る側の心を基準の状態に整える</text>

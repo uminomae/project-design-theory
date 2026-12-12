@@ -56,7 +56,7 @@ def _embed(d):
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="{d["summary"]}">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（まとめ）</span><span class="reader-linkcard__sub">このページの要点を、図をつないで一枚ずつにまとめたページ。スライドとしても見られます</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（まとめ）</span><span class="reader-linkcard__sub">このページの要点を、図をつないで一枚ずつにまとめたページ</span></span>
 </a>
 </div>
 '''

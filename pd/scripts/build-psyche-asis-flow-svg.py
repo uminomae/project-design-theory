@@ -158,7 +158,7 @@ def build():
     # 下の括り
     note = SUMMARY["care"]["figure_note"]
     e.append(text(40, 604, note[0], 14, INK))
-    e += [f'<a class="paf-link" href="{EXPLAIN}#{SUMMARY["response"]["anchor"]}"><title>関連リンクの章へ</title>',
+    e += [f'<a class="paf-link" href="{EXPLAIN}#{SUMMARY["response"]["anchor"]}"><title>対処の章へ</title>',
           text(40, 624, note[1] + " ↗", 13, NAVY), "</a>"]
 
     defs = "".join(marker(c) for c in (INK, NAVY, MELT, PRESS))
