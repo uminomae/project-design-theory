@@ -85,27 +85,33 @@
     "lead": "分析のあとの対処には、たとえば、受容すること、不安とともにあることを支えることがあります。",
     "anchor": "pa-response",
     "links": [
-      [
-        "anxiety.html#守りに戻るか向き合い続けるか",
-        "不安とは"
-      ],
-      [
-        "emotional-processing.html#ep-flow-table",
-        "感情処理とは"
-      ],
-      [
-        "interpersonal-skills.html",
-        "人間関係のスキル"
-      ],
-      [
-        "knowledge-trust.html",
-        "知への信頼とは"
-      ],
-      [
-        "mind-state-words.html",
-        "心の状態で言葉はどう誤解されるのか"
-      ]
-    ]
+      {
+        "href": "anxiety.html#守りに戻るか向き合い続けるか",
+        "name": "不安とは",
+        "excerpt": "湧いた不安が、そのまま向き合い続けることにつながるとは限りません。守りに戻ることは、無くすべきことだけではありません。"
+      },
+      {
+        "href": "emotional-processing.html#ep-flow-table",
+        "name": "感情処理とは",
+        "excerpt": "pjdhiro は、感情処理を、感情を受け止め、整理し、消化する、くり返しの過程と見ています。"
+      },
+      {
+        "href": "interpersonal-skills.html",
+        "name": "人間関係のスキル",
+        "excerpt": "情報も、知識も、言葉も、人の感情と信頼と心の状態を通って運ばれるからではないか、と読みます。"
+      },
+      {
+        "href": "knowledge-trust.html",
+        "name": "知への信頼とは",
+        "excerpt": "人は、使う知識の全部を自分で確かめているわけではありません。伝えてくれる人を信じて受け取り、使って暮らしています。"
+      },
+      {
+        "href": "mind-state-words.html",
+        "name": "心の状態で言葉はどう誤解されるのか",
+        "excerpt": "何をおそれ、何を失いたくないと感じているかで、同じ言葉の届き方が変わるのかもしれません。"
+      }
+    ],
+    "about_excerpt": "excerpt はリンク先の公開ページの本文の文をそのまま切り出す。言い換えて中身を足さない（2026-12-12）。リンク先の本文が変わったら合わせる"
   },
   "story": [
     {
