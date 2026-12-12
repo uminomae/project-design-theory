@@ -63,7 +63,9 @@ def figure_md(f):
     for k in ("image", "alt"):
         if not f.get(k):
             raise ValueError(f"図 {f['id']} は live なのに {k} が無い")
-    out = [f'<figure class="glow-card reader-figure concept-figure" id="fig-{f["id"]}">',
+    # zoom_title があれば、図に「拡大する」ボタンを置く（reader-peek.js の 3。2026-12-12）
+    zoom = f' data-zoom data-zoom-title="{html.escape(f["zoom_title"], quote=True)}"' if f.get("zoom_title") else ""
+    out = [f'<figure class="glow-card reader-figure concept-figure" id="fig-{f["id"]}"{zoom}>',
            f'<img src="{html.escape(f["image"], quote=True)}" alt="{html.escape(f["alt"], quote=True)}" loading="lazy">']
     if f.get("caption"):
         out.append(f"<figcaption>{f['caption']}</figcaption>")

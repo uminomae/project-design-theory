@@ -404,3 +404,58 @@
     back.hidden = false;
   }, true);
 })();
+
+/* ---------- 3. 図の拡大（2026-12-12・心の現状分析手法の見方の図） ----------
+ * data-zoom の付いた画像の図（<figure data-zoom><img …>）に「拡大する」ボタンを置き、押すとウィンドウいっぱいの
+ * モーダルで画像を開く。見た目は HOME のデザインフローの図の「拡大する」（src/ui/design-flow.js の df-zoom）にそろえる。
+ * 題は data-zoom-title。JS の無い画面にはボタンを出さない。小窓に写された図には置き直さない。
+ */
+(function () {
+  'use strict';
+  if (typeof document === 'undefined' || typeof HTMLDialogElement === 'undefined') return;
+  var EN = (document.documentElement.lang || '').slice(0, 2) === 'en';
+  var T = EN ? { zoom: 'Enlarge', close: 'Close' } : { zoom: '拡大する', close: '閉じる' };
+  var figs = document.querySelectorAll('figure[data-zoom]');
+  if (!figs.length) return;
+  var dlg = null;
+  var opener = null;
+  function ensure() {
+    if (dlg) return dlg;
+    dlg = document.createElement('dialog');
+    dlg.className = 'fig-zoom-modal';
+    dlg.setAttribute('aria-labelledby', 'fig-zoom-title');
+    dlg.innerHTML = '<div class="fig-zoom-modal__head"><h2 class="fig-zoom-modal__title" id="fig-zoom-title"></h2>' +
+      '<button type="button" class="fig-zoom-modal__x" aria-label="' + T.close + '">×</button></div>' +
+      '<div class="fig-zoom-modal__body"><img alt=""></div>';
+    dlg.querySelector('.fig-zoom-modal__x').addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('close', function () { if (opener) opener.focus(); });
+    document.body.appendChild(dlg);
+    return dlg;
+  }
+  function open(fig, btn) {
+    var src = fig.querySelector('img');
+    if (!src) return;
+    var d = ensure();
+    var img = d.querySelector('.fig-zoom-modal__body img');
+    img.src = src.currentSrc || src.src;
+    img.alt = src.alt || '';
+    /* 縦横の比で、画面の高さに収まる幅を決める（CSS の --fz-ar） */
+    if (src.naturalWidth && src.naturalHeight) d.querySelector('.fig-zoom-modal__body').style.setProperty('--fz-ar', String(src.naturalWidth / src.naturalHeight));
+    d.querySelector('.fig-zoom-modal__title').textContent = fig.getAttribute('data-zoom-title') || '';
+    opener = btn;
+    d.showModal();
+    d.querySelector('.fig-zoom-modal__body').scrollTop = 0;
+    d.querySelector('.fig-zoom-modal__x').focus();
+  }
+  Array.prototype.forEach.call(figs, function (fig) {
+    if (fig.closest('dialog')) return;
+    var first = fig.firstElementChild;
+    if (first && first.classList.contains('fig-zoom')) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'fig-zoom';
+    btn.textContent = T.zoom;
+    btn.addEventListener('click', function () { open(fig, btn); });
+    fig.insertBefore(btn, first);
+  });
+})();
