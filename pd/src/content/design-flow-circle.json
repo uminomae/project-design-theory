@@ -1,12 +1,12 @@
 {
-"_about": "デザインフローを発達の円にじかに重ねた図（デザインフローのページの畳み「発達段階の円に、じかに重ねると」）の組み立ての表。図の中身の正本は三つで、ここには写さない：フローの語は pd/src/content/design-flow.json（key）、サーバーのたとえの語と色は pd/src/content/design-flow-server.json、発達の円の軸・周りの語・色・段階の φ ψ は pd/reader/self-stage-circle.json。ここに置くのは、置き場（座標）と、この図にだけある語・色。pd/scripts/build-design-flow-circle-svg.py が pd/assets/img/design-flow-merged-circle.svg を作る（SVG は手で直さない）。文字と属性の {f:鍵}＝フローの語、{w:鍵}＝サーバーの呼び名、{t:鍵}＝サーバーの図の terms、{v:名}＝サーバーの図の色、{s:道}＝発達の円の JSON（axes.horizontal.left・around:角度 など）、{k:名}＝発達の円の色、{c:名}＝この表の colors。el が label の行は、白い縁取りの付いた一行目が太字の札（lines は [色, 文字] の並び）。stage-band は、発達の円の stages の stage の φ から ψ までの円弧（中心 cx・cy、半径 r）。角度の取り方は発達の円と同じ（−i を 0、−1 を 90、i を 180）。",
+"_about": "デザインフローを自他と認知の円にじかに重ねた図（デザインフローのページの畳み「自他と認知の円に、じかに重ねると」）の組み立ての表。図の中身の正本は三つで、ここには写さない：フローの語は pd/src/content/design-flow.json（key）、サーバーのたとえの語と色は pd/src/content/design-flow-server.json、自他と認知の円の軸・周りの語・色・段階の φ ψ は pd/reader/self-stage-circle.json。ここに置くのは、置き場（座標）と、この図にだけある語・色。pd/scripts/build-design-flow-circle-svg.py が pd/assets/img/design-flow-merged-circle.svg を作る（SVG は手で直さない）。文字と属性の {f:鍵}＝フローの語、{w:鍵}＝サーバーの呼び名、{t:鍵}＝サーバーの図の terms、{v:名}＝サーバーの図の色、{s:道}＝自他と認知の円の JSON（axes.horizontal.left・around:角度 など）、{k:名}＝自他と認知の円の色、{c:名}＝この表の colors。el が label の行は、白い縁取りの付いた一行目が太字の札（lines は [色, 文字] の並び）。stage-band は、自他と認知の円の stages の stage の φ から ψ までの円弧（中心 cx・cy、半径 r）。角度の取り方は自他と認知の円と同じ（−i を 0、−1 を 90、i を 180）。",
 "viewBox": "0 0 880 660",
 "cx": 440,
 "cy": 330,
 "colors_note": "この図にだけある色：added＝平面図に無く、この図で足した語（灰）、flow＝デザインフローの語（黒）、process＝処理の流れ（赤紫）、ink＝軸と円、marker＝軸の矢じり。",
 "colors": {"added": "#6f7774", "flow": "#1d2b28", "process": "#b8336a", "ink": "#1b1e21", "marker": "#555"},
 "words_note": "灰の札（細胞・内臓・神経系・体躯（骨・筋肉）・記号・無意識も含む）は平面図に無く、この図で足した語。細胞・内臓・神経系・体躯（骨・筋肉）・記号・無意識も含む・自己・環境の変化は、この図にだけある語（pjdhiro 2026-12-12 の置き方）。",
-"alt": "発達の円の軸に、デザインフロー（黒）・Web サーバーのたとえ（橙）・発達（紫）の三つを重ねた図。横の軸は左が{s:axes.horizontal.left}（{w:self}）、右が{s:axes.horizontal.right}（{w:env}）。縦の軸は元の円のまま問いで、上が「{s:axes.vertical.top.0} {s:axes.vertical.top.1}」、下が「{s:axes.vertical.bottom.0} {s:axes.vertical.bottom.1}」。左に縦のグラデーションの帯があり、上が{w:physical}（{w:signal}）、下が記号（{w:hll}）。帯から横に引いた点線で、自分の側の層を分ける：上から細胞・内臓（{w:nic}）、神経系、{f:heart}（無意識も含む。{w:near_signal}）、{f:head}（{w:near_symbol}）。層の右を、処理の赤紫の矢印が上から下へ進み、その下に{f:work}の箱（{f:analyze}〜{f:execute}。{w:handler}）がある。{t:witness}（{s:around:135}）は左の円弧の上にいて、点線の括りで、細胞・内臓から{f:head}までの層を見る。紫の帯（自己）は段階 5 の位置の円弧にあり、{t:witness}の点を含む。円の下の −i の近くに体躯（骨・筋肉。{w:case}）がある。右下の円弧の上の点から、{f:in}（{f:event}・{f:request}。{w:request}）が青の矢印で −i を通って層の上まで入る。{f:work}から緑の矢印が −i を通って{f:out}（{f:response}）として出て、右下の円弧の上の{f:outcome}（環境の変化。{w:env}側の変化）へ進む。上の i に点がある。",
+"alt": "自他と認知の円の軸に、デザインフロー（黒）・Web サーバーのたとえ（橙）・発達（紫）の三つを重ねた図。横の軸は左が{s:axes.horizontal.left}（{w:self}）、右が{s:axes.horizontal.right}（{w:env}）。縦の軸は、上が「{s:axes.vertical.top.0}、{s:axes.vertical.top.1}、{s:axes.vertical.top.2}」、下が「{s:axes.vertical.bottom.0}、{s:axes.vertical.bottom.1}、{s:axes.vertical.bottom.2}」。左に縦のグラデーションの帯があり、上が{w:physical}（{w:signal}）、下が記号（{w:hll}）。帯から横に引いた点線で、自分の側の層を分ける：上から細胞・内臓（{w:nic}）、神経系、{f:heart}（無意識も含む。{w:near_signal}）、{f:head}（{w:near_symbol}）。層の右を、処理の赤紫の矢印が上から下へ進み、その下に{f:work}の箱（{f:analyze}〜{f:execute}。{w:handler}）がある。{t:witness}（{s:around:135}）は左の円弧の上にいて、点線の括りで、細胞・内臓から{f:head}までの層を見る。紫の帯（自己）は段階 5 の位置の円弧にあり、{t:witness}の点を含む。円の下の −i の近くに体躯（骨・筋肉。{w:case}）がある。右下の円弧の上の点から、{f:in}（{f:event}・{f:request}。{w:request}）が青の矢印で −i を通って層の上まで入る。{f:work}から緑の矢印が −i を通って{f:out}（{f:response}）として出て、右下の円弧の上の{f:outcome}（環境の変化。{w:env}側の変化）へ進む。上の i に点がある。",
 "items": [
   {"el": "defs", "c": [
     {"el": "marker", "a": {"id": "a7", "viewBox": "0 0 10 10", "refX": "9", "refY": "5", "markerWidth": "7", "markerHeight": "7", "orient": "auto-start-reverse"}, "c": [
@@ -29,8 +29,8 @@
   {"el": "path", "a": {"d": "M440 540 V110", "stroke": "{c:ink}", "opacity": ".4", "marker-end": "url(#a7)"}},
   {"el": "label", "x": 212, "y": 326, "anchor": "end", "fs": 13, "lines": [["{c:ink}", "{s:axes.horizontal.left}"], ["{v:orange}", "{w:self}"]]},
   {"el": "label", "x": 678, "y": 326, "anchor": "start", "fs": 13, "lines": [["{c:ink}", "{s:axes.horizontal.right}"], ["{v:orange}", "{w:env}"]]},
-  {"el": "label", "x": 440, "y": 88, "anchor": "middle", "fs": 11, "lines": [["{c:ink}", "{s:axes.vertical.top.0} {s:axes.vertical.top.1}"]]},
-  {"el": "label", "x": 440, "y": 574, "anchor": "middle", "fs": 11, "lines": [["{c:ink}", "{s:axes.vertical.bottom.0} {s:axes.vertical.bottom.1}"]]},
+  {"el": "label", "x": 440, "y": 88, "anchor": "middle", "fs": 11, "lines": [["{c:ink}", "{s:axes.vertical.top.0}、{s:axes.vertical.top.1}、{s:axes.vertical.top.2}"]]},
+  {"el": "label", "x": 440, "y": 574, "anchor": "middle", "fs": 11, "lines": [["{c:ink}", "{s:axes.vertical.bottom.0}、{s:axes.vertical.bottom.1}、{s:axes.vertical.bottom.2}"]]},
   {"el": "circle", "a": {"cx": "440", "cy": "140", "r": "5", "fill": "{c:flow}"}},
   {"el": "label", "x": 452, "y": 134, "anchor": "start", "fs": 11, "lines": [["{c:flow}", "i"]]},
   {"el": "rect", "a": {"x": "70", "y": "150", "width": "12", "height": "280", "rx": "6", "fill": "url(#lg)"}},

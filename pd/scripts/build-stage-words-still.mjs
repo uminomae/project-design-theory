@@ -5,9 +5,9 @@
 //
 // 何を描くか：
 //   ・段階は、言葉の受け取られ方の表（pd/knowledge/research/mind-state-words/mind-state-words.json の stages）の九つ。
-//   ・一つの段階を、発達の円（reader/self-stage-circle.json）の一枚の輪として描き、九枚を手前から奥へ順に重ねる。
-//     円の読み方は発達の円と同じ：左が自分、右が自分以外、下の −i が出発点で、段階が進むと左回りに上の i へ向かう。
-//     角度・自己の帯の両端（φ・ψ）は、発達の円のデータの同じ段階の値をそのまま使う（出発点の 1 は、表に無いので描かない）。
+//   ・一つの段階を、自他と認知の円（reader/self-stage-circle.json）の一枚の輪として描き、九枚を手前から奥へ順に重ねる。
+//     円の読み方は自他と認知の円と同じ：左が自分、右が自分以外、下の −i が出発点で、段階が進むと左回りに上の i へ向かう。
+//     角度・自己の帯の両端（φ・ψ）は、自他と認知の円のデータの同じ段階の値をそのまま使う（出発点の 1 は、表に無いので描かない）。
 //   ・太い線：その段階の自己の帯（φ〜ψ）。細い線：前の段階を含む所（0〜φ）。淡い線：円の残り。
 //   ・輪の中心を貫く点線は、同じ一つの言葉。言葉は同じでも、段階ごとに、輪の中心から自己の帯へ向かう向き（金の細い線）が違う。
 //     段階ごとに、同じ言葉のどこを見ているかが違う、を一枚で見せるための線で、値に意味を当てない。
@@ -23,12 +23,12 @@ const root = new URL('..', import.meta.url);
 const words = JSON.parse(readFileSync(new URL('knowledge/research/mind-state-words/mind-state-words.json', root)));
 const circle = JSON.parse(readFileSync(new URL('reader/self-stage-circle.json', root)));
 
-// 発達の円の stages は 1（出発点）から 6 の十。表の九つは 2 から 6 に、順に当たる。
+// 自他と認知の円の stages は 1（出発点）から 6 の十。表の九つは 2 から 6 に、順に当たる。
 const stages = words.stages.map((s, i) => ({ ...s, ...pick(circle.stages[i + 1]) }));
 function pick(c) { return { phi: c.phi, psi: c.psi }; }
 if (stages.length !== 9 || circle.stages.length !== 10) throw new Error('段階の数が九・十でない');
 
-// 角度（度）：−i を 0、左の −1 を 90、上の i を 180、右は負（発達の円の angle の決まり）。
+// 角度（度）：−i を 0、左の −1 を 90、上の i を 180、右は負（自他と認知の円の angle の決まり）。
 const R = 100, GAP = 34;
 const onCircle = (deg, z) => { const a = deg * Math.PI / 180; return [-R * Math.sin(a), -R * Math.cos(a), z]; };
 const arc = (from, to, z, step = 3) => {
@@ -71,7 +71,7 @@ stages.forEach((s, i) => {
 // 帯の外の端を、手前から奥へ結ぶ（左回りに上へ向かう流れ）
 add(stages.map((s, i) => onCircle(s.psi, zOf(i))), 0.35, { w: 0.6 });
 
-// 軸の語：発達の円と同じ（左＝自分、右＝自分以外）
+// 軸の語：自他と認知の円と同じ（左＝自分、右＝自分以外）
 const W = 1200, H = Math.round(W * 1.45 / 2.3);
 // 線と字が枠に収まるよう、写した点の外接の箱から、縮尺と位置を合わせる
 const raw = project(W, H);

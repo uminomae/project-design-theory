@@ -1,5 +1,5 @@
 {
-"_about": "Web サーバーのたとえの図（デザインフローのページの畳み「Web サーバーにたとえると」）の正本。pd/scripts/build-design-flow-server-svg.py が pd/assets/img/design-flow-server.svg を作る（SVG は手で直さない）。words（橙の札の呼び名）と terms は、発達の円に重ねた図（pd/src/content/design-flow-circle.json）も引く。文字の {f:鍵} はデザインフローの図（pd/src/content/design-flow.json の key）の語、{w:鍵} は words、{t:鍵} は terms、属性の {c:名} は colors で置き換える。items は SVG の要素を上から順に並べたもの（el＝要素の名、a＝属性、t＝文字、c＝子）。",
+"_about": "Web サーバーのたとえの図（デザインフローのページの畳み「Web サーバーにたとえると」）の正本。pd/scripts/build-design-flow-server-svg.py が pd/assets/img/design-flow-server.svg を作る（SVG は手で直さない）。words（橙の札の呼び名）と terms は、自他と認知の円に重ねた図（pd/src/content/design-flow-circle.json）も引く。文字の {f:鍵} はデザインフローの図（pd/src/content/design-flow.json の key）の語、{w:鍵} は words、{t:鍵} は terms、属性の {c:名} は colors で置き換える。items は SVG の要素を上から順に並べたもの（el＝要素の名、a＝属性、t＝文字、c＝子）。",
 "viewBox": "0 0 880 700",
 "colors": {"ink": "#1b1e21", "orange": "#d0701a", "witness": "#2a9d74"},
 "words_note": "words は、フローの語を Web サーバーで言うときの呼び名（図では橙の札）。pjdhiro のたとえを、Claude が部品の名に当てたもの（2026-12-12）。止観する私には札を付けない（2026-12-12）。",

@@ -1,5 +1,5 @@
 {
- "about": "心の現状分析手法の五つの見方を、発達の円にじかに重ねた図（pd/assets/img/psyche-asis-circle.svg）の組み立ての表。骨組みは design-flow-circle.json を使い回し、サーバーのたとえの橙の語と、元の凡例を外す。五つの見方の名と注意は psyche-asis.json（p）から引く。置き方は判断のページで pjdhiro が決めた（2026-12-12）：見方ごとに、使う所（止観する私・心・頭）に番号を置き（番号ごとに色を分ける）、見る先（対象：自分の頭・心と、相手を含む環境）へ矢印を引く。層にかかる帯は使わない。2 には同一化の破線を足す。python3 -I pd/scripts/build-design-flow-circle-svg.py pd/src/content/psyche-asis-circle.json で作る",
+ "about": "心の現状分析手法の五つの見方を、自他と認知の円にじかに重ねた図（pd/assets/img/psyche-asis-circle.svg）の組み立ての表。骨組みは design-flow-circle.json を使い回し、サーバーのたとえの橙の語と、元の凡例を外す。五つの見方の名と注意は psyche-asis.json（p）から引く。置き方は判断のページで pjdhiro が決めた（2026-12-12）：見方ごとに、使う所（止観する私・心・頭）に番号を置き（番号ごとに色を分ける）、見る先（対象：自分の頭・心と、相手を含む環境）へ矢印を引く。層にかかる帯は使わない。2 には同一化の破線を足す。python3 -I pd/scripts/build-design-flow-circle-svg.py pd/src/content/psyche-asis-circle.json で作る",
  "base": "design-flow-circle.json",
  "drop": [
   {
@@ -16,20 +16,6 @@
     "x": "40",
     "y": "644"
    }
-  },
-  {
-   "k": {
-    "el": "label",
-    "x": 440,
-    "y": 88
-   }
-  },
-  {
-   "k": {
-    "el": "label",
-    "x": 440,
-    "y": 574
-   }
   }
  ],
  "out": "assets/img/psyche-asis-circle.svg",
@@ -45,7 +31,7 @@
   "view4": "#8b4513",
   "view5": "#5b5bb0"
  },
- "alt": "発達の円の軸に、デザインフローの骨組み（黒）・発達（紫）を置き、心の現状分析手法の五つの見方（番号ごとに色を分ける）を、使う所と見る先に分けて重ねた図。横の軸は左が{s:axes.horizontal.left}、右が{s:axes.horizontal.right}。縦の軸は、上が「認知しづらい、内側、小さい」、下が「認知しやすい、外側、大きい」。左に縦のグラデーションの帯があり、上が信号、下が記号。帯から横に引いた点線で、自分の側の層を分ける：上から細胞・内臓、神経系、{f:heart}（無意識も含む）、{f:head}。層の右を、処理の赤紫の矢印が上から下へ進み、その下に{f:work}の箱（{f:analyze}〜{f:execute}）がある。このページは{f:analyze}で、枠で囲む。{t:witness}（{s:around:135}）は左の円弧の上にいて、点線の括りで各層を見る。番号は、その見方を使う所、矢印は、見る先（対象）。番号と矢印は、見方ごとに色を分ける。1 {p:views.0.name}は{t:witness}が使い、{f:heart}と{f:head}を見る。2 {p:views.1.name}は{f:heart}が使い、相手（環境）と、自分の{f:heart}・{f:head}を見る。3 {p:views.2.name}・4 {p:views.3.name}・5 {p:views.4.name}は{f:head}が使い、{f:heart}と相手（環境）を見る。右下の円弧の上の点（相手。{s:around:-45}）から、{f:in}が青の矢印で −i を通って層の上まで入る。−i から相手までの円弧の外に、同一化の青緑の破線（境目が開く）を引く。{f:work}から緑の矢印が −i を通って{f:out}として出て、右下の{f:outcome}へ進む。紫の帯（自己）は段階 5 の位置の円弧にある。",
+ "alt": "自他と認知の円の軸に、デザインフローの骨組み（黒）・発達（紫）を置き、心の現状分析手法の五つの見方（番号ごとに色を分ける）を、使う所と見る先に分けて重ねた図。横の軸は左が{s:axes.horizontal.left}、右が{s:axes.horizontal.right}。縦の軸は、上が「{s:axes.vertical.top.0}、{s:axes.vertical.top.1}、{s:axes.vertical.top.2}」、下が「{s:axes.vertical.bottom.0}、{s:axes.vertical.bottom.1}、{s:axes.vertical.bottom.2}」。左に縦のグラデーションの帯があり、上が信号、下が記号。帯から横に引いた点線で、自分の側の層を分ける：上から細胞・内臓、神経系、{f:heart}（無意識も含む）、{f:head}。層の右を、処理の赤紫の矢印が上から下へ進み、その下に{f:work}の箱（{f:analyze}〜{f:execute}）がある。このページは{f:analyze}で、枠で囲む。{t:witness}（{s:around:135}）は左の円弧の上にいて、点線の括りで各層を見る。番号は、その見方を使う所、矢印は、見る先（対象）。番号と矢印は、見方ごとに色を分ける。1 {p:views.0.name}は{t:witness}が使い、{f:heart}と{f:head}を見る。2 {p:views.1.name}は{f:heart}が使い、相手（環境）と、自分の{f:heart}・{f:head}を見る。3 {p:views.2.name}・4 {p:views.3.name}・5 {p:views.4.name}は{f:head}が使い、{f:heart}と相手（環境）を見る。右下の円弧の上の点（相手。{s:around:-45}）から、{f:in}が青の矢印で −i を通って層の上まで入る。−i から相手までの円弧の外に、同一化の青緑の破線（境目が開く）を引く。{f:work}から緑の矢印が −i を通って{f:out}として出て、右下の{f:outcome}へ進む。紫の帯（自己）は段階 5 の位置の円弧にある。",
  "items": [
   {
    "el": "defs",
@@ -663,32 +649,6 @@
      },
      "t": "灰＝平面図に無く、この図で足した語"
     }
-   ]
-  },
-  {
-   "el": "label",
-   "x": 440,
-   "y": 88,
-   "anchor": "middle",
-   "fs": 11,
-   "lines": [
-    [
-     "{c:ink}",
-     "認知しづらい、内側、小さい"
-    ]
-   ]
-  },
-  {
-   "el": "label",
-   "x": 440,
-   "y": 574,
-   "anchor": "middle",
-   "fs": 11,
-   "lines": [
-    [
-     "{c:ink}",
-     "認知しやすい、外側、大きい"
-    ]
    ]
   }
  ]

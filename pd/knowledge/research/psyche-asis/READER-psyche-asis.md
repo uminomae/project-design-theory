@@ -20,9 +20,9 @@
 
 <!--FIGURE:psyche-asis-views-->
 
-<details><summary>詳しく — 発達段階の円に、じかに重ねると</summary>
+<details><summary>詳しく — 自他と認知の円に、じかに重ねると</summary>
 
-上の図の五つの見方を、[能動・受動と Falling を、発達の円に置く](self-stage-circle.html)の円に重ねると、次のようになります。骨組み（軸・層・止観する私・入力と出力の矢印）は、[デザインフロー](design-flow.html)の円の図と同じです。
+上の図の五つの見方を、[能動・受動と Falling を、自他と認知の円に置く](self-stage-circle.html)の円に重ねると、次のようになります。骨組み（軸・層・止観する私・入力と出力の矢印）は、[デザインフロー](design-flow.html)の円の図と同じです。
 
 <!--FIGURE:psyche-asis-circle-->
 

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""デザインフローを発達の円にじかに重ねた図（pd/assets/img/design-flow-merged-circle.svg）を、三つの正本から合成する。
+"""デザインフローを自他と認知の円にじかに重ねた図（pd/assets/img/design-flow-merged-circle.svg）を、三つの正本から合成する。
 
 組み立ての表：pd/src/content/design-flow-circle.json（置き場と、この図にだけある語・色）。
 正本：pd/src/content/design-flow.json（フローの語）・pd/src/content/design-flow-server.json（サーバーの呼び名と色）・
-pd/reader/self-stage-circle.json（発達の円の軸・周りの語・色・段階の φ ψ）。正本を直せば、この図も変わる。
+pd/reader/self-stage-circle.json（自他と認知の円の軸・周りの語・色・段階の φ ψ）。正本を直せば、この図も変わる。
 --check は、今の SVG が正本から作ったものと同じかだけを見る（scripts/check.sh が回す）。
 
 骨組みの使い回し：組み立ての表を引数に渡すと（python3 -I pd/scripts/build-design-flow-circle-svg.py <表> [--check]）、
@@ -46,7 +46,7 @@ def load(p):
 
 
 def circle_path(d, path):
-    """発達の円の JSON を道で引く：axes.horizontal.left・axes.vertical.top.0・around:135（角度の語）。"""
+    """自他と認知の円の JSON を道で引く：axes.horizontal.left・axes.vertical.top.0・around:135（角度の語）。"""
     if path.startswith('around:'):
         hit = [z['word'] for z in d['around'] if z['angle'] == int(path[7:])]
         if not hit:
@@ -66,10 +66,8 @@ def json_path(d, path):
 
 
 def dropped(e, rules, fill):
-    """骨組みの物を外すか。{"color": 鍵} はその色の文字と label の行を、{"a": {...}} は属性が合う物を、{"k": {...}} は物の鍵（label の x・y など）が合う物を外す。"""
+    """骨組みの物を外すか。{"color": 鍵} はその色の文字と label の行を、{"a": {...}} は属性が合う物をを外す。"""
     for r in rules:
-        if 'k' in r and all(e.get(k) == v for k, v in r['k'].items()):
-            return None
         if 'a' in r and all(e.get('a', {}).get(k) == v for k, v in r['a'].items()):
             return None
         if 'color' in r:
@@ -141,7 +139,7 @@ def main():
         if kind == 'stage-band':
             g = [s for s in cir['stages'] if s['stage'] == e['stage']]
             if not g:
-                raise SystemExit(f'{LAYOUT.name}: 発達の円に段階 {e["stage"]} が無い')
+                raise SystemExit(f'{LAYOUT.name}: 自他と認知の円に段階 {e["stage"]} が無い')
             r = e['r']
             (x1, y1), (x2, y2) = P(g[0]['phi'], r), P(g[0]['psi'], r)
             large = 1 if g[0]['psi'] - g[0]['phi'] > 180 else 0

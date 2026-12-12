@@ -1,4 +1,4 @@
-/* 能動・受動と Falling を、発達の円に置く（試し）
+/* 能動・受動と Falling を、自他と認知の円に置く（試し）
    独立ページ reader/self-stage-circle.html と、発達段階とは（reader/developmental-stages.html）の両方で、
    <div class="ssc" data-self-stage-circle></div> の中に図を描く。
    元は pjdhiro と組んだ作業用の図（図 1−17・2026-12-02）。公開にあたって、軸の語（自分／自分以外・内側／外側）を足し、
@@ -71,7 +71,7 @@
   function build(root) {
     var cur = DEFAULT;
     var has3D = root.hasAttribute('data-ssc-3d'), view3D = null;
-    var svg = '<svg class="ssc__svg" viewBox="-560 -540 1010 1050" role="img" aria-label="能動・受動と Falling を発達の円に置いた図"></svg>';
+    var svg = '<svg class="ssc__svg" viewBox="-560 -540 1010 1050" role="img" aria-label="能動・受動と Falling を自他と認知の円に置いた図"></svg>';
     root.innerHTML =
       '<div class="ssc__bar"><div class="ssc__bar-actions">' + (has3D ?
         '<button type="button" class="ssc__3d-toggle" aria-pressed="false">3Dで見る</button>' +
@@ -150,11 +150,13 @@
       startLayer('labels');
       o += tx([240, 20], 'ℝ', 'start', 0, 1) + tx([10, -228], 'i', 'start', 0, 1);
       o += tx([68, -178], 'i', 'start') + tx([8, 198], '−i', 'start') + tx([178, -8], '1', 'start') + tx([-178, -8], '−1', 'end');
-      /* 軸の語（pjdhiro 2026-12-02：横は自分と自分以外、縦は内側と外側を併記する） */
+      /* 軸の語（pjdhiro 2026-12-02：横は自分と自分以外、縦は内側と外側を併記する。2026-12-13 に認知の語を足し、問いの印を外した） */
       var B = ' font-weight="bold"';
       o += tx([-240, 6], AXES.horizontal.left, 'end', 0, 0, B) + tx([262, 6], AXES.horizontal.right, 'start', 0, 0, B);
-      o += tx([-8, -250], AXES.vertical.top[0], 'end', 0, 0, B) + tx([-8, -228], AXES.vertical.top[1], 'end', 0, 0, B);
-      o += tx([-8, 222], AXES.vertical.bottom[0], 'end', 0, 0, B) + tx([-8, 244], AXES.vertical.bottom[1], 'end', 0, 0, B);
+      /* 縦の軸の語は行を積む：上は外から中心へ（最後の行が y −228）、下は中心から外へ（最初の行が y 222）（2026-12-13） */
+      var vt = AXES.vertical.top, vb = AXES.vertical.bottom;
+      vt.forEach(function (w, k) { o += tx([-8, -228 - 22 * (vt.length - 1 - k)], w, 'end', 0, 0, B); });
+      vb.forEach(function (w, k) { o += tx([-8, 222 + 22 * k], w, 'end', 0, 0, B); });
       var q = P(f), l = P(f, R + 18);
       o += '<circle cx="' + f1(q[0]) + '" cy="' + f1(q[1]) + '" r="7" fill="' + C.line + '"/>' + tx([l[0], l[1] + 5], '境目 φ', l[0] < 0 ? 'end' : 'start');
       var q2 = P(y), l2 = P(y, R + 18);

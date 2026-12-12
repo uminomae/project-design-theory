@@ -24,7 +24,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="self-stage-circle.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">能動・受動と Falling を、発達の円に置く（試し）</span><span class="reader-linkcard__sub">段階を移すと、何を眺められ、何の中から見ているかが円の上で動く。語の縮めと角度は Claude の仮</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">能動・受動と Falling を、自他と認知の円に置く（試し）</span><span class="reader-linkcard__sub">段階を移すと、何を眺められ、何の中から見ているかが円の上で動く。語の縮めと角度は Claude の仮</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
 </a>
 </div>
 

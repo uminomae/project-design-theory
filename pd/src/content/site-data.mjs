@@ -330,7 +330,7 @@ export const TRANSLATIONS = {
     "shelfItem.breathFilter": "聞こえていなかった呼吸の音",
     "shelfItem.nondual": "不二（非二元）とは",
     "shelfItem.heartSutra": "般若心経とは",
-    "shelfItem.selfStageCircle": "能動・受動と Falling を、発達の円に置く（試し）",
+    "shelfItem.selfStageCircle": "能動・受動と Falling を、自他と認知の円に置く（試し）",
     "shelfItem.falling": "Falling とは",
     "shelfItem.viaVulnerability": "脆弱性から、全体を知る",
     "shelfItem.complexPlane": "複素平面で考える",
