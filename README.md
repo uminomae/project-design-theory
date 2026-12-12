@@ -51,7 +51,7 @@ pjdhiro の言葉のニュアンスと判断の理由は、仕様書でなく `d
 
 このサイトの URL と、GitHub にある Markdown の原稿は、Claude の Projects、ChatGPT のプロジェクト、Gemini の Gems、各種 AI エージェントに読み込ませて、知識ベース（コンテキスト・AI ハーネス）として対話や推論に使えます。pjdhiro の見方と判断の基準を、思考のフレーム（設定と辞書）として読み込み、推論のレンズ（前提の置き方）に使うものです。たとえば、人間関係のスキル（PMBOK 第 7 版）に当たる現状分析（内部要因と外部要因の切り分け）、自己分析とメタ認知、平均して読まない一事例としての読み方に使えます。
 
-Projects や Gems にファイルとして入れるときは、各ページの頭の「正本：GitHub の原稿」から md を開きます。生の Markdown は、`https://raw.githubusercontent.com/uminomae/project-design-theory/main/<repo の中のパス>` の形の URL で取れます。repo の組み立ては、この README の上の表にあります。
+Projects や Gems にファイルとして入れるときは、各ページの頭の「正本：GitHub の原稿」から md を開きます。生の Markdown は、`main/` のあとに repo の中のパスを続けた URL（例：`https://raw.githubusercontent.com/uminomae/project-design-theory/main/pd/knowledge/research/psyche-asis/READER-psyche-asis.md`）で取れます。repo の組み立ては、この README の上の表にあります。
 
 ```bash
 git clone --depth 1 https://github.com/uminomae/project-design-theory

@@ -61,7 +61,7 @@ pjdhiro の見方と判断の基準を、思考のフレーム（設定と辞書
 - [AI に読ませる手順](../index.html?howto=)：手元の LLM（Claude・ChatGPT・Gemini など）に、このサイトを読ませて使うときのプロンプトの例です。
 - [llms.txt](../llms.txt)：AI にこのサイトの組み立てを伝えるための案内です（英語）。
 - [人類の man](man.html)：数学の関数や式を、プログラムの説明書（man ページ）の形で並べたページです。
-- 生の Markdown：各ページの頭の「正本：GitHub の原稿」から md を開けます。Projects や Gems にファイルとして入れるときは、`https://raw.githubusercontent.com/uminomae/project-design-theory/main/<repo の中のパス>` の形の URL で取れます。repo の組み立ては、[README](https://github.com/uminomae/project-design-theory#readme) の表にあります。
+- 生の Markdown：各ページの頭の「正本：GitHub の原稿」から md を開けます。Projects や Gems にファイルとして入れるときは、`main/` のあとに repo の中のパスを続けた URL（例：`https://raw.githubusercontent.com/uminomae/project-design-theory/main/pd/knowledge/research/psyche-asis/READER-psyche-asis.md` ）で取れます。repo の組み立ては、[README](https://github.com/uminomae/project-design-theory#readme) の表にあります。
 
 ## 全体を見渡す
 
