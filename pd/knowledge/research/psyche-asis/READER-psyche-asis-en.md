@@ -259,7 +259,12 @@ pjdhiro sees it as follows.<!--出どころ:発言 2026-12-10-->
 
 <strong>pjdhiro's view (translated by Claude):</strong>For me, this method is the core of communication. It includes care such as guessing how the other person feels and making things reach others, and it includes care for psychology and feelings, not only thinking, symbols, knowledge and information.<!--出どころ:発言 2026-12-12-->
 
-This method may look as if it deals only with the mind. Yet it does not run separately from thinking with the head and solving problems with symbols. Thinking runs on top of the results of processing signals from the body and mind (<a href="emotional-processing.html#ep-layers" data-peek-remote>the layers of the mind</a>, in Japanese). Knowledge, too, is carried from person to person on trust (trust in knowledge, touched on in the scope at the top). Both are metaphors: the first looks at what is stacked within one person, the second at what flows between people, so they face different directions. What they share is that the supporting side is hard for the person to see. And this method itself is work with symbols: splitting into factors, telling specification from processing on the three axes, and training it like debugging.<!--出どころ:decisions 2026-12-12-->
+This method may look as if it deals only with the mind. Yet it does not run separately from thinking with the head and solving problems with symbols.<!--出どころ:decisions 2026-12-12-->
+
+- **Within one person**: thinking runs on top of the results of processing signals from the body and mind (<a href="emotional-processing.html#ep-layers" data-peek-remote>the layers of the mind</a>, in Japanese)
+- **Between people**: knowledge is carried from person to person on trust (trust in knowledge, touched on in the scope at the top)
+- **Two metaphors**: both are metaphors. They face different directions, but in both the supporting side is hard for the person to see
+- **This method itself**: it is work with symbols: splitting into factors, telling specification from processing on the three axes, and training it like debugging
 
 ### How to face it
 
