@@ -1,5 +1,5 @@
 ---
-note: "Short English edition of READER-psyche-asis.md (condensed and translated by Claude on 2026-12-12 from the Japanese version 1.161). It is not a full translation: it keeps the gist, the aim, the notice, the question and current answer, the key points, the five steps with pjdhiro's comparisons, and the essentials of the closing chapter, and leaves out the listening asides, most link cards, most of the folds on ninja books and clinical research, the open questions and the notes on how the page was made (pjdhiro 2026-12-11). This English page is not kept in step with every change to the Japanese page. When it is updated, change the version and date in scripts/reader-psyche-asis-en-template.html. pjdhiro's words are only those already published on the Japanese page; each keeps the same source mark (出どころ) and is translated by Claude. Sources and links are the same as on the Japanese page. Links to pages that do not have an English version point to the Japanese page and say '(in Japanese)'."
+note: "Short English edition of READER-psyche-asis.md (condensed and translated by Claude on 2026-12-12 from the Japanese version 1.161; brought in line with the Japanese version 1.208 on 2026-12-13). It is not a full translation: it keeps the gist, the overview with its figures, the aim, the notice, the key points, the five steps with pjdhiro's comparisons, and the essentials of the closing chapter, and leaves out the listening asides, most link cards, most of the folds on ninja books and clinical research, the open questions and the notes on how the page was made (pjdhiro 2026-12-11). This English page is not kept in step with every change to the Japanese page. When it is updated, change the version and date in scripts/reader-psyche-asis-en-template.html. pjdhiro's words are only those already published on the Japanese page; each keeps the same source mark (出どころ) and is translated by Claude. Sources and links are the same as on the Japanese page. Links to pages that do not have an English version point to the Japanese page and say '(in Japanese)'."
 ---
 # A Method for Analyzing the Current State of the Mind (in My Case)
 
@@ -7,39 +7,25 @@ note: "Short English edition of READER-psyche-asis.md (condensed and translated 
 
 <div class="reader-lead glow-card" id="pa-gist"><span class="reader-lead__label">In short</span>
 <p>What state is the mind of the person in front of you, or your own mind, in right now? This page is pjdhiro's theory from naive personal experience, describing as one case how pjdhiro looks at that. It deals not with a lofty ability, but with a plain ability that all people share and use in everyday life.</p>
-<p>Because it cannot be fully described in words, the page lights it from three directions, like the blind men describing an elephant. The same thing appears in Eastern history (books of the ninja arts), when seen with the scientific attitude of the West (research in psychiatry and clinical psychology), and in wishes for the development of young children (anime songs).<!--出どころ:decisions 2026-12-11--></p>
+<p>Because it cannot be fully described in words, the page lights it from three viewpoints, like the blind men describing an elephant: Eastern books of the ninja arts, Western research in psychiatry and clinical psychology, and an anime song that wishes for the growth of young children.<!--出どころ:decisions 2026-12-11--></p>
 <p>pjdhiro chose three sources that are as uncorrelated and far apart as possible. The space between them is left to the reader's analogy; views that fill it can be found through the guide (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese).<!--出どころ:付箋 i20261212033931rgz--></p>
 </div>
 
-<div class="reader-lead"><span class="reader-lead__label">Please note</span>
-<p>This page is neither a guide to diagnosis nor a procedure for judging people. Without understanding why, we are already feeling something and have already become some way. Please use the page as hints for noticing the details of such states, and for separating them out and making them clear.<!--出どころ:発言 2026-12-11--></p>
-</div>
-
-<div class="reader-lead" id="pa-aim"><span class="reader-lead__label">Scope</span>
-<p><strong>In other fields:</strong> this is a way of analyzing the current state where people are involved. It corresponds to what project management calls interpersonal skills (PMBOK Guide, 7th edition, 2.2.4.4) (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese),<!--出どころ:decisions 2026-12-12--> and it is pjdhiro's way of empathizing, in the sense of empathy in design thinking (<a href="empathy.html">What Is Empathy</a>, in Japanese).<!--出どころ:decisions 2026-12-12--></p>
-<p><strong>In this site's theory:</strong> pjdhiro sees this method as Love-driven communication. pjdhiro also sees it as development in the sense of self-renewal, as organizational development with others, and as the Edge stage of creation (<a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development</a>; <a href="../cs/">What Is Creation</a>, in Japanese).<!--出どころ:付箋 i20261212040447hpy--> Even the symbols and information we think we handle with our heads may be flowing on an emotion called trust (<a href="knowledge-trust.html">What Is Trust in Knowledge</a>, in Japanese).<!--出どころ:decisions 2026-12-11--></p>
-</div>
-
 <p class="reader-summary__title">Overview</p>
+
+This page goes through pjdhiro's five views, one chapter each. It starts with initializing (shikan), and goes on to merging, matching, splitting into factors and modeling. After that come pjdhiro's aim and the cautions for use. At the end, it lists pages that help with responding after the analysis.
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-flow">
 <img src="../assets/img/concept-psyche-asis-flow.svg" alt="Figure of the method, with labels in Japanese. The vertical axis is the layers of the mind: from the bottom, signals of body and mind, processing of feeling and cognition, and thought and words. The horizontal axis puts the self (the one who looks) on the left and the other person (the one looked at) on the right, with a dotted line for the boundary between them. On the self's side, 1 initialize (shikan: settle the looking mind to its baseline; looking first is the base) is a vertical band that covers mainly the signal and processing layers and reaches a little into the layer of thought and words. In the thought-and-words layer, from the left, sit 5 model (the three axes of dynamics: evil and weakness, defense and control, self and other), 4 split into factors (holes and tolerance inside, pressure outside) and 3 match (Enneagram: type = the hole one wants to protect, level = how strongly one is caught), handled as symbols. An arrow goes from the type in 3 to the holes in 4, an equals sign joins 4 and 5, and a dotted arrow from the band of 1 to 4 says it overlaps with tolerance. An arrow marked “look with 3” goes from 3 to the other person's words and actions (what can be seen) in the thought layer, and a dotted arrow marked “look with 4” goes from 4 to what is happening in the other person's mind (holes → defense and control → self and other) in the processing layer. 2 merge sits in the self's signal layer; an arc crosses the boundary into the other person's signals and returns, labelled “being able to come back → tolerance” (only when looking at another person). Pressure arrives from the outside (situations and events) on the right. At the bottom: the five views are not steps but are laid over one another; when looking at one's own mind, use the four without 2; ways of dealing with it are on the related pages." loading="lazy">
 </figure>
 
-<p class="reader-lead"><span class="reader-lead__label">Question</span>How does pjdhiro look at the current state of a person's mind?</p>
+<details open><summary>Figure notes</summary>
 
-<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-pjdhiro's way lays five ways of looking over one another.
-<ol>
-<li>Initialize: with shikan, settle the observer's mind into a calm baseline state</li>
-<li>Merge: thin the boundary between oneself and the other, and merge into the other. Later, return and look at the two separately</li>
-<li>Match: match events, such as words and actions, against views of personality and development. The axis is the 81 situations made by crossing the Enneagram types and levels. As a simpler version, Cook-Greuter's stages of adult development are also used</li>
-<li>Split into factors: split the phenomenon into internal factors, such as the kinds of fear and tolerance, and external factors, such as the environment</li>
-<li>Model: simplify it into the three axes of psychodynamics, to make it easier to handle</li>
-</ol>
-</div>
+<ul><li>The vertical axis is the layers of the mind. From the bottom: signals of body and mind, processing of feeling and cognition, and thought and words. The horizontal axis puts the self (the one who looks) on the left and the other person (the one looked at) on the right.</li><li><a href="#pa-zero">1 Initialize</a> (shikan) is the vertical band on the self's side. It settles the observer's mind into a calm baseline, and sees changes as departures from it. It is the base for the other four.</li><li><a href="#pa-merge">2 Merge</a> is used only when looking at another person. Thin the boundary and merge into the other, then come back and look at the two separately. Being able to come back is tolerance.</li><li><a href="#pa-81">3 Match</a> holds what can be seen, such as the other person's words and actions, up against developmental stages and against the holes one wants to protect in personality.</li><li><a href="#pa-load">4 Split into factors</a> guesses what cannot be seen, happening in the other person's mind (holes → defense and control → self and other). The guess is split into the inside (holes, tolerance) and the outside (pressure).</li><li><a href="#pa-axes">5 Model</a> simplifies what was guessed into the three axes of dynamics (evil and weakness, defense and control, self and other).</li><li>The five are not steps but are laid over one another. When looking at one's own mind, use the four without 2. Then what is looked at is also oneself.</li></ul>
 
-<details><summary>Key points — initialize, merge, match, split into factors, model</summary>
+</details>
+
+<details><summary>Key points — initialize, merge, match, split into factors, model, cautions, responses</summary>
 
 <div class="tablefit cols-2">
 
@@ -53,12 +39,53 @@ pjdhiro's way lays five ways of looking over one another.
 
 </div>
 
+<p><strong>Cautions for use</strong></p>
+<ul>
+<li>Merging, matching and splitting into factors need <a href="holding.html">holding</a> (in Japanese): bearing ambiguity and not knowing.</li>
+</ul>
+
+<p><strong>Responses</strong></p>
+<p>Responses after the analysis include, for example, accepting, and supporting being with anxiety. The <a href="#pa-response">chapter on responses</a> introduces pages that help.</p>
+
 </details>
+
+Placing the five views on the flow of project design gives the following.
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-views" data-zoom data-zoom-title="The five views of analyzing the mind's current state, placed on the skeleton of the design flow">
 <img src="../assets/img/concept-psyche-asis-views-en.svg" alt="The five views placed on the skeleton of the design flow. Inside the Self frame, the head-heart-body circles for input, processing and output stand in a column, with a vertical band for each view to their right. 1 initialize (shikan) covers input to processing, 4 split into factors (holes, tolerance, pressure) covers processing, and 3 match (Enneagram, developmental stages) and 5 model (three axes of dynamics) cover processing to output. 2 merge (self–other border) sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box, marked This page. In the legend below, a bracket groups 2, 3 and 4 with the note Holding: bear not knowing. A dashed line around Envision to Execute is marked Responses (related links)." loading="lazy">
-<figcaption><ul><li>This figure shows where this page sits on <a href="design-flow.html">the flow of project design</a>.</li><li>This page deals with the first step of the work, Analyze, where it looks at the current state of a person's mind.</li><li>All of the looking happens inside the self; dealings with others belong to the environment.</li><li>Each vertical band shows where a view applies.</li><li>Views 2 to 4 need <a href="holding.html">holding</a>: bearing not knowing, and facing the urge to ease the discomfort while the details cannot yet be separated and made clear.</li><li>Responses apply to the later steps, Envision to Execute.</li></ul></figcaption>
 </figure>
+
+<details><summary>Figure notes</summary>
+
+<ul><li>The whole flow can be seen on the page <a href="design-flow.html">the flow of project design</a> (in Japanese).</li><li>This page deals with the first step of the work, Analyze, where it looks at the current state of a person's mind.</li><li>All of the looking happens inside the self; dealings with the other person belong to the environment.</li><li>Each vertical band shows where a view applies.</li><li>Views 2 to 4 need <a href="holding.html">holding</a> (in Japanese), which bears not knowing. While the details cannot yet be separated and made clear, one faces the urge to ease the discomfort quickly.</li><li>Responses apply to the later steps, Envision to Execute.</li></ul>
+
+</details>
+
+<details><summary>More — laid directly on the circle of self–other and cognition</summary>
+
+Laying the five views from the figure above on the circle of <a href="self-stage-circle.html">Active, Passive, and Falling on the Circle of Self–Other and Cognition</a> (in Japanese) gives the following. The skeleton (axes, layers, the observing self, the input and output arrows) is the same as in the circle figure of <a href="design-flow.html">the design flow</a> (in Japanese).
+
+<figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-circle" data-zoom data-zoom-title="The five views of analyzing the mind's current state, laid on the circle of self–other and cognition">
+<img src="../assets/img/psyche-asis-circle.svg" alt="Figure with labels in Japanese. The five views laid on the circle of self–other and cognition. The horizontal axis is the self on the left and what is not the self on the right; the vertical axis is hard to notice, inside and small at the top, and easy to notice, outside and large at the bottom. The skeleton of the design flow (the layers of the self, the observing self, the work box, and the input and output arrows) is drawn as in the design-flow circle figure. Numbered badges 1 to 5, each in its own color, mark where each view is used, and arrows in the same color point to what it looks at." loading="lazy">
+<figcaption>The five views of analyzing the mind's current state, laid on the circle of self–other and cognition</figcaption>
+</figure>
+
+- The numbers show where each view is **used**. The arrows show **what it looks at** (the object). Each view has its own color for its number and arrows. The head and heart that are looked at are one's own; the other person's head and heart belong to the environment side.
+- **1 Initialize** is used by the observing self, and looks at the heart and the head.
+- **2 Merge** is used by the heart, and looks at the other person and at one's own heart and head. Outside the arc from −i to the other person runs the teal dashed line of identification from the original circle (the boundary opens). It is used only when looking at another person.
+- **3 Match, 4 Split into factors and 5 Model** are used by the head, and look at the heart and at the other person (the environment).
+- When looking at one's own mind, use the four without 2.
+
+</details>
+
+<div class="reader-lead" id="pa-aim"><span class="reader-lead__label">Scope</span>
+<p><strong>In other fields:</strong> this is a way of analyzing the current state where people are involved. It corresponds to what project management calls interpersonal skills (PMBOK Guide, 7th edition, 2.2.4.4) (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese),<!--出どころ:decisions 2026-12-12--> and it is pjdhiro's way of empathizing, in the sense of empathy in design thinking (<a href="empathy.html">What Is Empathy</a>, in Japanese).<!--出どころ:decisions 2026-12-12--></p>
+<p><strong>In this site's theory:</strong> pjdhiro sees this method as Love-driven communication. pjdhiro also sees it as development in the sense of self-renewal, as organizational development with others, and as the Edge stage of creation (<a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development</a>; <a href="../cs/">What Is Creation</a>, in Japanese).<!--出どころ:付箋 i20261212040447hpy--> Even the symbols and information we think we handle with our heads may be flowing on an emotion called trust (<a href="knowledge-trust.html">What Is Trust in Knowledge</a>, in Japanese).<!--出どころ:decisions 2026-12-11--></p>
+</div>
+
+<div class="reader-lead"><span class="reader-lead__label">Please note</span>
+<p>This page is neither a guide to diagnosis nor a procedure for judging people. Without understanding why, we are already feeling something and have already become some way. Please use the page as hints for noticing the details of such states, and for separating them out and making them clear.<!--出どころ:発言 2026-12-11--></p>
+</div>
 
 ## pjdhiro initializes the observer's mind — shikan
 
