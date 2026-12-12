@@ -405,6 +405,7 @@ HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の
 | あわせて聴きたい | `aside.reader-listening.glow-card`・`.reader-listening__title`・`.reader-listening__audio` | `reader.css` | 本文と響き合う曲を紹介する。中身は、見出し「あわせて聴きたい」（英語版は「Listen along」）・一言・公式の埋め込みの三つだけ。配信元へのリンクの行、曲名・歌い手・作品名の添え書き、ジャケット画像は置かない。Spotify と YouTube は公式の埋め込みを使う（2026-12-11。読み物どうしで統一するため） |
 | 本人の言葉のカード | `blockquote.reader-callout.reader-request` | `reader.css`・`reader-flow.css` | §13。正本 MD は段落のまま書き、build が包む。`parts.css` へ移す候補（63 ページに効くので、移すときは読み物を数ページ並べて見る） |
 | 行を積む表（段階の表ほか） | `div.tablefit.ks-stack`（`td[data-label]`） | `reader-flow.css` | 狭い幅で一行を一枚に積み、列の名を `attr(data-label)` で出す。列の名を CSS に書かない |
+| 概要と本文の区切り | `.reader-overview-end` | `reader-flow.css` | 冒頭の概要が終わってすぐ本文が始まると、どこまでが概要か分からないので、概要と第1章（部があれば第一部）のあいだを、余白と、中央の短い金の線に挟んだ小さな「本文」（英語版は Main text）で区切る。build（`build-reader-lp.py` の `mark_overview_end`）が最初の部か章の前に一つだけ置き、正本 MD とページに手で足さない。手で作ったページ（gravity-love）だけは同じ要素を手で置く。検索の索引と概要のモーダルには入れない（2026-12-12・判断のページで余白だけ・余白と細い線・短い線と札の三案から選んだ） |
 | 転回点 | `.reader-turn` | `reader-flow.css` | §13。部と部のあいだに一つずつ |
 | 図の拡大 | `figure[data-zoom]` ＞ `.fig-zoom`・`dialog.fig-zoom-modal` | `reader-flow.css`・`reader-peek.js` の 3 | 画像の図も、リンクを持つ図をページに直に置いた SVG も同じボタンとモーダルで開く（2026-12-12） |
 | まとめのカード | `.sm-deck` ＞ `section.sm-slide.glow-card` | `summary-slides.css` | まとめのページ（`summary_markup.py`）。カードの中は `reader-lead`・`reader-lead__question`・`reader-lead__list`・`reader-linkcard` を使い、縦に並べる。スライドで一枚ずつ見せる切り替えは置かない（ページを送るのと変わらない）。図の説明は図の下の畳み「図の解説」に置く。並べ方だけを持ち、色・字・枠を足さない（2026-12-12） |
