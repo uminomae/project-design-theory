@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="color:#1b1e21" viewBox="0 0 880 660" role="img" aria-label="発達の円の軸に、デザインフロー（黒）・Web サーバーのたとえ（橙）・発達（紫）の三つを重ねた図。横の軸は左が自分（サーバー）、右が環境（クライアント）。縦の軸は上が認知しにくい・小さい（物理層の信号）、下が認知しやすい・大きい（記号・高級言語）。円の上の i が駆動源（電源・起動の main()）。自分の側に、上から細胞・内臓と神経系（入力。物理層・NIC）、心（処理。信号に近い処理）、頭（処理。記号に近い処理）、作業（分析する〜実行する。ハンドラ）が並ぶ。円の内側の左上に無意識（イベントループの poll()）があり、作業を呼ぶ。円弧の左に止観する私（BMC。見るだけ・観る私）があり、心を見る。その下の円弧に紫の帯があり、自己のいまの段階（5 自律的・戦略家）を表す。右下の円弧から、入力（変化・イベント・要求。リクエスト）が太い青の矢印で円の下の −i へ入り、青の点線で上の段へ上がる。作業からの出力は太い緑の矢印で −i（応答。API・他者から見える所）へ出て、成果（環境の変化。クライアント側の変化）へ進む。左下に体躯（骨・筋肉・皮膚。筐体）。">
+<defs><marker id="a7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#555"/></marker><marker id="mD" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1a8f3c"/></marker><marker id="mP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1f5fd0"/></marker></defs>
+<path d="M440 140 A190 190 0 0 0 440 520 Z" fill="#1d2b28" fill-opacity=".05"/>
+<circle cx="440" cy="330" r="190" fill="none" stroke="#1b1e21" opacity=".5"/>
+<path d="M220 330 H670" stroke="#1b1e21" opacity=".4" marker-end="url(#a7)"/>
+<path d="M440 540 V110" stroke="#1b1e21" opacity=".4" marker-end="url(#a7)"/>
+<text x="212" y="326" text-anchor="end" font-size="13" fill="#1b1e21" font-weight="700">自分</text>
+<text x="212" y="339" text-anchor="end" font-size="12" fill="#c8630f">サーバー</text>
+<text x="678" y="326" text-anchor="start" font-size="13" fill="#1b1e21" font-weight="700">環境</text>
+<text x="678" y="339" text-anchor="start" font-size="12" fill="#c8630f">クライアント</text>
+<text x="440" y="76" text-anchor="middle" font-size="11" fill="#1b1e21" font-weight="700">認知しにくい・小さい</text>
+<text x="440" y="89" text-anchor="middle" font-size="10" fill="#c8630f">物理層（信号）</text>
+<text x="590" y="590" text-anchor="middle" font-size="11" fill="#1b1e21" font-weight="700">認知しやすい・大きい</text>
+<text x="590" y="603" text-anchor="middle" font-size="10" fill="#c8630f">記号（高級言語）</text>
+<circle cx="440" cy="140" r="6" fill="#1d2b28"/>
+<text x="454" y="136" text-anchor="start" font-size="10.5" fill="#1d2b28" font-weight="700">i：駆動源</text>
+<text x="454" y="149" text-anchor="start" font-size="9.5" fill="#c8630f">電源・起動（main()）</text>
+<path d="M434 144 C420 150 410 152 400 156" stroke="#1d2b28" stroke-dasharray="5 4" fill="none" marker-end="url(#a7)"/>
+<rect x="352" y="158" width="64" height="30" rx="6" fill="#1d2b28" fill-opacity=".1" stroke="#1d2b28"/>
+<text x="384" y="177" text-anchor="middle" font-size="11" font-weight="700" fill="#1d2b28">細胞・内臓</text>
+<rect x="352" y="196" width="64" height="30" rx="6" fill="#1d2b28" fill-opacity=".1" stroke="#1d2b28"/>
+<text x="384" y="215" text-anchor="middle" font-size="11" font-weight="700" fill="#1d2b28">神経系</text>
+<rect x="352" y="240" width="64" height="84" rx="6" fill="#1d2b28" fill-opacity=".1" stroke="#1d2b28"/>
+<text x="384" y="286" text-anchor="middle" font-size="11" font-weight="700" fill="#1d2b28">心</text>
+<rect x="352" y="334" width="64" height="78" rx="6" fill="#1d2b28" fill-opacity=".1" stroke="#1d2b28"/>
+<text x="384" y="377" text-anchor="middle" font-size="11" font-weight="700" fill="#1d2b28">頭</text>
+<path d="M343 172 V430" stroke="#2a6fd0" stroke-width="2" fill="none" marker-end="url(#a7)"/>
+<path d="M448 160 h5 V224 h-5" stroke="#1d2b28" fill="none"/>
+<text x="460" y="184" text-anchor="start" font-size="10.5" fill="#1d2b28" font-weight="700">入力</text>
+<text x="460" y="197" text-anchor="start" font-size="9.5" fill="#c8630f">物理層・NIC</text>
+<path d="M448 242 h5 V410 h-5" stroke="#1d2b28" fill="none"/>
+<text x="460" y="280" text-anchor="start" font-size="10.5" fill="#1d2b28" font-weight="700">処理：心</text>
+<text x="460" y="293" text-anchor="start" font-size="9.5" fill="#c8630f">信号に近い処理</text>
+<text x="460" y="366" text-anchor="start" font-size="10.5" fill="#1d2b28" font-weight="700">処理：頭</text>
+<text x="460" y="379" text-anchor="start" font-size="9.5" fill="#c8630f">記号に近い処理</text>
+<rect x="330" y="434" width="108" height="46" rx="8" fill="#1d2b28" fill-opacity=".18" stroke="#1d2b28" stroke-width="2"/>
+<text x="384" y="453" text-anchor="middle" font-size="11" font-weight="700" fill="#1d2b28">作業</text><text x="384" y="467" text-anchor="middle" font-size="9" fill="#1d2b28">分析する〜実行する</text>
+<text x="322" y="446" text-anchor="end" font-size="10" fill="#1d2b28" font-weight="700">出力 → 作業</text>
+<text x="322" y="459" text-anchor="end" font-size="9" fill="#c8630f">ハンドラ</text>
+<path d="M350 432 C334 410 334 320 350 300" stroke="#1d2b28" stroke-dasharray="4 3" fill="none" marker-end="url(#a7)"/>
+<text x="336" y="372" text-anchor="end" font-size="9" fill="#1d2b28">書き込み</text>
+<circle cx="263" cy="262" r="8" fill="#1d2b28"/>
+<path d="M273 262 H338" stroke="#1d2b28" stroke-dasharray="3 3" fill="none" marker-end="url(#a7)"/>
+<text x="250" y="252" text-anchor="end" font-size="10.5" fill="#1d2b28" font-weight="700">止観する私</text>
+<text x="250" y="265" text-anchor="end" font-size="9.5" fill="#c8630f">BMC（見るだけ）</text>
+<text x="250" y="278" text-anchor="end" font-size="9.5" fill="#7b4bb5">観る私</text>
+<circle cx="326" cy="206" r="14" fill="none" stroke="#1d2b28" stroke-width="2"/>
+<path d="M320 220 C304 300 300 410 328 444" stroke="#1d2b28" stroke-dasharray="3 3" fill="none" marker-end="url(#a7)"/>
+<text x="288" y="182" text-anchor="end" font-size="10.5" fill="#1d2b28" font-weight="700">無意識</text>
+<text x="288" y="195" text-anchor="end" font-size="9.5" fill="#c8630f">イベントループ（poll()）</text>
+<path d="M251.8 356.4 A190 190 0 0 1 270.7 243.7" stroke="#7b4bb5" stroke-width="9" fill="none" opacity=".7" stroke-linecap="round"/>
+<text x="240" y="404" text-anchor="end" font-size="10.5" fill="#7b4bb5" font-weight="700">自己（いまの段階の帯）</text>
+<text x="240" y="417" text-anchor="end" font-size="9.5" fill="#7b4bb5">5 自律的（戦略家）</text>
+<circle cx="263" cy="262" r="8" fill="#1d2b28" stroke="white" stroke-width="1.5"/>
+<path d="M242 398 C248 386 251 374 252 362" stroke="#7b4bb5" stroke-dasharray="2 3" fill="none"/>
+<circle cx="360" cy="502" r="3.5" fill="#1d2b28"/>
+<text x="350" y="516" text-anchor="end" font-size="10.5" fill="#1d2b28" font-weight="700">体躯（骨・筋肉・皮膚）</text>
+<text x="350" y="529" text-anchor="end" font-size="9.5" fill="#c8630f">筐体</text>
+<circle cx="440" cy="520" r="6" fill="#1d2b28"/>
+<text x="428" y="552" text-anchor="end" font-size="10.5" fill="#1d2b28" font-weight="700">−i：出力（応答）</text>
+<text x="428" y="565" text-anchor="end" font-size="9.5" fill="#c8630f">API（インターフェース）</text>
+<text x="428" y="578" text-anchor="end" font-size="9.5" fill="#1d2b28">他者から見える所</text>
+<path d="M410 482 C418 498 428 510 434 515" stroke="#1a8f3c" stroke-width="3" fill="none" marker-end="url(#mD)"/>
+<circle cx="586" cy="452" r="6" fill="#1f5fd0"/>
+<path d="M580 458 C540 476 490 494 449 516" stroke="#1f5fd0" stroke-width="3" fill="none" marker-end="url(#mP)"/>
+<path d="M431 512 C431 470 429 300 425 174" stroke="#2a6fd0" stroke-width="1.6" stroke-dasharray="5 3" fill="none" marker-end="url(#a7)"/>
+<text x="600" y="448" text-anchor="start" font-size="10.5" fill="#1d2b28" font-weight="700">入力：変化・イベント・要求</text>
+<text x="600" y="461" text-anchor="start" font-size="9.5" fill="#c8630f">リクエスト（パケット）</text>
+<path d="M448 524 C470 522 492 514 512 506" stroke="#1a8f3c" stroke-width="3" fill="none" marker-end="url(#mD)"/>
+<circle cx="520" cy="502" r="6" fill="#1a8f3c"/>
+<text x="534" y="528" text-anchor="start" font-size="10.5" fill="#1d2b28" font-weight="700">成果：環境の変化</text>
+<text x="534" y="541" text-anchor="start" font-size="9.5" fill="#c8630f">クライアント側の変化</text>
+<text x="40" y="640" font-size="11"><tspan fill="#1d2b28" font-weight="700">黒＝デザインフロー</tspan>　<tspan fill="#c8630f" font-weight="700">橙＝サーバー</tspan>　<tspan fill="#7b4bb5" font-weight="700">紫＝発達</tspan>　<tspan fill="#2a6fd0">青の点線＝入力の信号</tspan>　<tspan fill="#1a8f3c" font-weight="700">太い緑の矢印＝能動（出力・成果）</tspan>　<tspan fill="#1f5fd0" font-weight="700">太い青の矢印＝受動（入力）</tspan></text>
+</svg>
