@@ -276,7 +276,7 @@ pjdhiro sees it as follows.<!--出どころ:発言 2026-12-10-->
 
 ### What it is for
 
-<a id="pa-caution"></a>The aim of this page is to let readers look, finely separated through pjdhiro's case, at things they do naturally but have not put into words. Noticing even part of it helps development, pjdhiro sees.<!--出どころ:発言 2026-12-11-->
+<a id="pa-caution"></a>The aim of this page is to let readers look, finely separated through pjdhiro's case, at things they do naturally but have not put into words. Noticing even part of it is useful for metacognitive skills, pjdhiro sees.<!--出どころ:発言 2026-12-11-->
 
 <strong>pjdhiro's view (translated by Claude):</strong>Staying away from power like a feudal lord's, honor like a samurai's and wealth like a merchant's, quietly enduring, and solving problems. I think that is what it is for.<!--出どころ:発言 2026-12-11-->
 
