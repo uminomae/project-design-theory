@@ -256,6 +256,8 @@ pjdhiro sees it as follows.<!--出どころ:発言 2026-12-10-->
 - It seems to fit better in times such as putting the brakes on going too far<!--出どころ:decisions 2026-12-11-->
 - This page can be either medicine or poison<!--出どころ:decisions 2026-12-11-->
 
+This method may look as if it deals only with the mind. Yet it does not run separately from thinking with the head and solving problems with symbols. Thinking runs on top of the results of processing signals from the body and mind (<a href="emotional-processing.html#ep-layers" data-peek-remote>the layers of the mind</a>, in Japanese). Knowledge, too, is carried from person to person on trust (trust in knowledge, touched on in the scope at the top). Both are metaphors: the first looks at what is stacked within one person, the second at what flows between people, so they face different directions. What they share is that the supporting side is hard for the person to see. And this method itself is work with symbols: splitting into factors, telling specification from processing on the three axes, and training it like debugging.<!--出どころ:decisions 2026-12-12-->
+
 ### How to face it
 
 <strong>pjdhiro's view (translated by Claude):</strong>When my child was a baby, I was delighted by each bowel movement as if it were a treasure. I think this method of analysis is close to that kind of work.<!--出どころ:発言 2026-12-11-->
