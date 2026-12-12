@@ -16,7 +16,7 @@ note: "Short English edition of READER-psyche-asis.md (condensed and translated 
 
 <div class="reader-lead" id="pa-aim"><span class="reader-lead__label">Scope</span>
 <p>It looks like an analysis of the mind, but it also concerns cognition and knowledge, and the processing of the symbols and information that flow. Even the symbols and information we think we handle with our heads may, in fact, be flowing on an emotion called trust (<a href="knowledge-trust.html">What Is Trust in Knowledge</a>, in Japanese).<!--出どころ:decisions 2026-12-11--></p>
-<p>In project design, this is a way of analyzing the current state where people are involved. It also corresponds to what project management calls interpersonal skills (PMBOK Guide, 7th edition, 2.2.4.4) (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese).<!--出どころ:decisions 2026-12-12--></p>
+<p>In project design, this is a way of analyzing the current state where people are involved. It also corresponds to what project management calls interpersonal skills (PMBOK Guide, 7th edition, 2.2.4.4) (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese).<!--出どころ:decisions 2026-12-12--> It is also pjdhiro's way of empathizing, in the sense of empathy in design thinking (<a href="empathy.html">What Is Empathy</a>, in Japanese).<!--出どころ:decisions 2026-12-12--></p>
 </div>
 
 <p class="reader-summary__title">Overview</p>

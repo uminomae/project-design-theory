@@ -10,7 +10,7 @@
 
 <div class="reader-lead" id="pa-aim"><span class="reader-lead__label">広がり</span>
 <p>心の分析のようで、認知や知識、流れる記号や情報の処理にも関わる話です。頭で扱っているつもりの記号や情報も、じつは、信頼という感情に乗って流れているのかもしれません（<a href="knowledge-trust.html">知への信頼とは</a>）。<!--出どころ:decisions 2026-12-11--></p>
-<p>プロジェクトデザインでは、人と関わる場面の現状分析に使うやり方です。プロジェクトマネジメントでいう人間関係のスキル（PMBOK ガイド第 7 版の 2.2.4.4）にも当たります（<a href="interpersonal-skills.html">人間関係のスキル</a>）。<!--出どころ:decisions 2026-12-12--></p>
+<p>プロジェクトデザインでは、人と関わる場面の現状分析に使うやり方です。プロジェクトマネジメントでいう人間関係のスキル（PMBOK ガイド第 7 版の 2.2.4.4）にも当たります（<a href="interpersonal-skills.html">人間関係のスキル</a>）。<!--出どころ:decisions 2026-12-12-->デザイン思考でいう共感の、pjdhiro のやり方でもあります（<a href="empathy.html">共感とは</a>）。<!--出どころ:decisions 2026-12-12--></p>
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">注意</span>
