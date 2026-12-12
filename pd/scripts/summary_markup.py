@@ -3,11 +3,11 @@
 - 正本：knowledge/research/<page>/<page>.json（解説のページの側に置く。まとめはそれを借りる）
 - 印 <!--SUMMARY:<page>:page--> ：まとめのページの本文。一枚ずつのカード（section.sm-slide）を縦に並べる
   （スライドで一枚ずつ見せる切り替えは、ページを送るのと変わらないので置かない）。中ほどは story の図を
-  フローの上の位置 → 見方どうしの関係 の順につなぎ、終わりに解説へのリンクカード（more）を置く。
+  見方どうしの関係 → フローの上の位置 の順につなぎ、終わりに解説へのリンクカード（more）を置く。
   部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・図の拡大の fig-zoom と fig-zoom-modal）を使う。
-- 印 <!--SUMMARY:<page>:embed--> ：解説のページの冒頭。図（説明と章へのリンクは図の中）・要点の畳み（着眼点・読み違えやすいところ・注意・対処）を、
+- 印 <!--SUMMARY:<page>:embed--> ：解説のページの冒頭。図（説明と章へのリンクは図の中）・要点の畳み（着眼点・注意・対処）を、
   同じ JSON から組む。解説のページに同じ中身を手で書かない。対処は、解説の章の一文目の抜粋と章へのリンクだけ（リンクと抜粋は章が正本）。まとめには置かない。
-- 印 <!--SUMMARY:<page>:card--> ：解説のページの概要の一番下に置く、まとめへのリンクカード。
+- 印 <!--SUMMARY:<page>:card--> ：解説のページの巻末の関連リンクに置く、まとめへのリンクカード。
 - 図は concept-figures.json の一件を <!--FIGURE:id--> で指し、concept_pages_markup が差し込む（この関数はその前に呼ぶ）。
 """
 import json
@@ -39,14 +39,13 @@ def _embed(d):
     r = d["response"]
     return f'''<!--FIGURE:{d["figure"]}-->
 
-<details><summary>要点 — {"・".join(v["name"] for v in d["views"])}・読み違えやすいところ・注意・対処</summary>
+<details><summary>要点 — {"・".join(v["name"] for v in d["views"])}・注意・対処</summary>
 
 <div class="tablefit cols-2">
 <table>
 <thead><tr><th>見方</th><th>着眼点</th></tr></thead>
 <tbody>
 {rows}
-<tr><td>読み違えやすいところ</td><td>{d["care"]["misread"]}</td></tr>
 </tbody>
 </table>
 </div>
@@ -74,17 +73,17 @@ def _lead(label, text, head=None):
 def _page(d):
     """部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・fig-zoom）を使い、並べ方だけを summary-slides.css が足す"""
     ex = d["explain"]
-    out = ['<div class="sm-deck">', ""]
-    out += [f'<section class="sm-slide glow-card" aria-label="問いと今の答え">'
-            + _lead("問い", "", d["question"]) + _lead("今の答え", d["answer"]) + "</section>", ""]
-    # 図を、全体の中の位置 → 見方どうしの関係 の順に、プレゼンのようにつなぐ
+    # 冒頭の一文も正本の JSON に置く（summary_lead。md には印だけ・2026-12-13）
+    out = [f'<p class="reader-lead">{d["summary_lead"]}</p>', "", '<div class="sm-deck">', ""]
+    # 問い・今の答えの一枚は置かない（解説のページの概要と同じく、図から入る・2026-12-13）
+    # 図を、見方どうしの関係 → フローの上の位置 の順に、プレゼンのようにつなぐ（story の順）
     for i, st in enumerate(d["story"], 1):
         out += [f'<section class="sm-slide sm-slide--fig glow-card" aria-label="{st["title"]}">'
                 + _lead(f'図 {i} / {len(d["story"])}', st["lead"], st["title"]),
                 "", f'<!--FIGURE:{st["figure"]}-->', "", "</section>", ""]
     care = "".join(f"<li>{c}</li>" for c in d["care"]["items"])
     out += [f'<section class="sm-slide glow-card" aria-label="{d["care"]["title"]}">'
-            + _lead("注意", f'<ul class="reader-lead__list">{care}</ul>', d["care"]["title"]) + _lead("読み違えやすいところ", d["care"]["misread"]) + "</section>", ""]
+            + _lead("注意", f'<ul class="reader-lead__list">{care}</ul>', d["care"]["title"]) + "</section>", ""]
     m = d["more"]
     out += [f'<section class="sm-slide glow-card" aria-label="{m["title"]}">' + _lead("解説", m["lead"], m["title"])
             + f'<div class="reader-linkcards"><a class="reader-linkcard glow-link" href="{ex}">'

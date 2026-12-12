@@ -39,7 +39,7 @@ pjdhiro's way lays five ways of looking over one another.
 </ol>
 </div>
 
-<details><summary>Key points — initialize, merge, match, split into factors, model, easy to misread</summary>
+<details><summary>Key points — initialize, merge, match, split into factors, model</summary>
 
 <div class="tablefit cols-2">
 
@@ -50,7 +50,6 @@ pjdhiro's way lays five ways of looking over one another.
 | Match | Match events, such as words and actions, against views of personality and development. The axis is the 81 situations made by crossing the nine Enneagram types (root fears and fixations) with the nine levels of health within each type. As a simpler version that can be tried without the book, Cook-Greuter's stages of adult development are used. The classification of personality disorders is added as another view. The close situations are not limited to one. See through the desires and fears that could be called gaps in the mind, including the defenses against them |
 | Split into factors | The core of the analysis. Split the phenomenon into internal factors, such as the kinds of fear (holes one wants to protect) and tolerance, and external factors, such as the environment, and guess the current situation. What is guessed is stated as a guess |
 | Model | Simplify and abstract it into a model of three axes, "evil and weakness", "defense and control" and "self and other", to make it easier to handle |
-| Easy to misread | Reading the five as a procedure. Reading the merging step as needed when looking at oneself too. Reading merging as a fusion with no return. Reading types as kinds of people, and levels as rankings of people. Reading a guessed situation as a fact |
 
 </div>
 

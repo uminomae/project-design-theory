@@ -1,6 +1,7 @@
 # 心の現状分析手法（私の場合） — pjdhiro の実践の一事例
 
 <!--文章の決まり：入れ物（id・クラス・印）ごとの文体と組み立ては writing-rules.json。直す前に、触る入れ物の行を読む-->
+<!--このページを直したら、同じ作業でまとめのページ（psyche-asis-summary.html）も開いて合わせる。決まりは scripts/reader-psyche-asis-summary-template.html の冒頭のコメント（2026-12-13）-->
 
 
 <div class="reader-lead glow-card" id="pa-gist"><span class="reader-lead__label">ざっくりいうと</span>
