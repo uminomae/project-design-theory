@@ -30,7 +30,7 @@ note: "Short English edition of READER-psyche-asis.md (condensed and translated 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 pjdhiro's way lays five ways of looking over one another.
 <ol>
-<li>Initialize: with shikan, set the observer's mind to 0</li>
+<li>Initialize: with shikan, settle the observer's mind into a calm baseline state</li>
 <li>Merge: thin the boundary between oneself and the other, and merge into the other. Later, return and look at the two separately</li>
 <li>Match: match events, such as words and actions, against views of personality and development. The axis is the 81 situations made by crossing the Enneagram types and levels. As a simpler version, Cook-Greuter's stages of adult development are also used</li>
 <li>Split into factors: split the phenomenon into internal factors, such as the kinds of fear and tolerance, and external factors, such as the environment</li>
@@ -44,7 +44,7 @@ pjdhiro's way lays five ways of looking over one another.
 
 | Way of looking | What to look at |
 |---|---|
-| Initialize | With shikan, set the observer's mind to 0. Look at the difference from there (the places where a 1 has appeared) |
+| Initialize | With shikan, settle the observer's mind into a calm baseline state. Look at the changes that occur as departures from that baseline |
 | Merge | Only when looking at another person. Thin the boundary between oneself and the other, and merge into the other. Something like forming rapport. Merge once, then return later and look at the two separately |
 | Match | Match events, such as words and actions, against views of personality and development. The axis is the 81 situations made by crossing the nine Enneagram types (root fears and fixations) with the nine levels of health within each type. As a simpler version that can be tried without the book, Cook-Greuter's stages of adult development are used. The classification of personality disorders is added as another view. The close situations are not limited to one. See through the desires and fears that could be called gaps in the mind, including the defenses against them |
 | Split into factors | The core of the analysis. Split the phenomenon into internal factors, such as the kinds of fear (holes one wants to protect) and tolerance, and external factors, such as the environment, and guess the current situation. What is guessed is stated as a guess |
