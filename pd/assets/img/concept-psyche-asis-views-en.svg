@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 710" width="880" height="710" role="img" aria-labelledby="t d">
 <title id="t">The five views of the method, placed on the skeleton of the design flow</title>
-<desc id="d">Inside the Self frame, vertical bands stand to the right of the head-heart-body circles for input, processing and output. 1 initialize covers input to processing, 4 split into factors covers processing, and 3 match and 5 model cover processing to output. 2 merge sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box. The aim sits in the driving source, the response under the output, and a dashed line around Envision to Execute marks the later steps where they act.</desc>
+<desc id="d">Inside the Self frame, vertical bands stand to the right of the head-heart-body circles for input, processing and output. 1 initialize covers input to processing, 4 split into factors covers processing, and 3 match and 5 model cover processing to output. 2 merge sits on the input arrow at the border between the Self and the environment, where the other person is. A thick arrow runs from the bands to Analyze in the work box. A dashed line around Envision to Execute is marked Responses (related links): responses apply to the work, before the output.</desc>
 <style>text{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif}</style>
 <rect width="880" height="710" fill="#ffffff"/>
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c9692c"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#b0367a"/></marker></defs>
@@ -100,10 +100,9 @@
 <rect x="599" y="320" width="102" height="38" rx="8" fill="none" stroke="#b0367a" stroke-width="2.5"/>
 <path d="M444 339 H590" fill="none" stroke="#b0367a" stroke-width="5" marker-end="url(#ahp)"/>
 <text x="517" y="330" font-size="11" fill="#b0367a" text-anchor="middle" font-weight="700">This page</text>
-<text x="650" y="112" font-size="10" fill="#1f8a5b" text-anchor="middle" font-weight="700">Aim (what for)</text>
-<text x="750" y="510" font-size="10" fill="#1f8a5b" text-anchor="middle" font-weight="700">Responses</text>
-<text x="750" y="522" font-size="10" fill="#1f8a5b" text-anchor="middle" font-weight="700">(related links)</text>
-<text x="650" y="598" font-size="9" fill="#1f8a5b" text-anchor="middle" font-weight="600">Dashed: steps after analysis, where aim and responses act</text>
+<path d="M703 396 H716" stroke="#1f8a5b" stroke-width="1.6" stroke-dasharray="3 2"/>
+<text x="720" y="394" font-size="10" fill="#1f8a5b" font-weight="700">Responses</text>
+<text x="720" y="406" font-size="10" fill="#1f8a5b" font-weight="700">(related links)</text>
 <circle cx="36" cy="524" r="8" fill="#1f8a5b"/>
 <text x="36" y="528" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
 <text x="50" y="528" font-size="10" fill="#1f2937">Initialize — shikan; settle the observer&#x27;s mind to a baseline</text>
@@ -119,6 +118,5 @@
 <circle cx="36" cy="592" r="8" fill="#1f8a5b"/>
 <text x="36" y="596" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
 <text x="50" y="596" font-size="10" fill="#1f2937">Model — the three axes of dynamics</text>
-<text x="26" y="615" font-size="10" fill="#b0367a" font-weight="600">Bands: where each view applies. Not a procedure; used in layers.</text>
-<text x="26" y="629" font-size="10" fill="#b0367a" font-weight="600">To look at your own mind, use the four without 2.</text>
+<text x="26" y="615" font-size="10" fill="#b0367a" font-weight="600">To look at your own mind, use the four without 2.</text>
 </svg>

@@ -7,7 +7,7 @@
 骨格（形・矢印・リンクでない文字）は pd/src/content/design-flow.json（正本は DESIGN-FLOW.md）から取る。
 骨格が変わったら、この script を回し直す。重ねる物（見方の帯・番号・現状分析への太い矢印・狙いと対処）は下の表に書く。
 図の件は concept-figures.json の psyche-asis-views（2026-12-12）。
-読み方：処理はすべて自分の中で起きる。相手との関わりは環境の側に置く。見方は手順でなく、縦の帯がその見方のかかる所。
+読み方：処理はすべて自分の中で起きる。相手との関わりは環境の側に置く。見方は手順でなく、縦の帯がその見方のかかる所。対処は作業（構想する〜実行する）にかかる。
 """
 import html
 import json
@@ -40,13 +40,11 @@ T = {
         "desc": ("自分の枠の中で、入力・処理・出力の頭・心・身体の円の右に、見方ごとの縦の帯が並ぶ。1 初期化するは入力から処理まで、"
                  "4 要因に分けるは処理、3 照らし合わせると 5 モデル化するは処理から出力までにかかる。2 溶け込むは、自分と外部・環境の境の、"
                  "入力の矢印の上にあり、相手は環境の側にいる。見方の帯から作業の箱の「現状を分析する」へ太い矢印が向かう。"
-                 "狙いは駆動源に、対処は出力の応答の下に置き、構想する〜実行するを点線で囲んで、狙いと対処が効く後の段とする。"),
+                 "構想する〜実行するを点線で囲み、その右に対処（関連リンク）を添える。対処は出力の手前の、作業にかかる。"),
         "self_note": "処理はすべて自分の中。相手との関わりは環境の側",
         "other": "相手",
         "page": "このページ",
-        "aim": "狙い（何に使うか）",
         "resp": ["対処", "（関連リンク）"],
-        "after": "点線＝狙いと対処が効く、現状分析の後の段",
         "legend": [
             ("1", "初期化する — 止観。見る側の心を基準の状態に整える"),
             ("2", "溶け込む — 自他の境を薄くする（相手を見るときだけ）"),
@@ -54,7 +52,7 @@ T = {
             ("4", "要因に分ける — 穴・耐性（内）／圧（外）"),
             ("5", "モデル化する — 力動の三つの軸"),
         ],
-        "legend_note": ["縦の帯＝その見方がかかる所。手順でなく、重ねて使う。", "自分の心を見るとき（自己分析）は、2 を外した四つ。"],
+        "legend_note": ["自分の心を見るとき（自己分析）は、2 を外した四つ。"],
         "size": 11,
     },
     "en": {
@@ -62,14 +60,12 @@ T = {
         "desc": ("Inside the Self frame, vertical bands stand to the right of the head-heart-body circles for input, processing and output. "
                  "1 initialize covers input to processing, 4 split into factors covers processing, and 3 match and 5 model cover processing to output. "
                  "2 merge sits on the input arrow at the border between the Self and the environment, where the other person is. "
-                 "A thick arrow runs from the bands to Analyze in the work box. The aim sits in the driving source, the response under the output, "
-                 "and a dashed line around Envision to Execute marks the later steps where they act."),
+                 "A thick arrow runs from the bands to Analyze in the work box. A dashed line around Envision to Execute is marked Responses "
+                 "(related links): responses apply to the work, before the output."),
         "self_note": "All processing happens inside the Self; dealings with others belong to the environment",
         "other": "Other",
         "page": "This page",
-        "aim": "Aim (what for)",
         "resp": ["Responses", "(related links)"],
-        "after": "Dashed: steps after analysis, where aim and responses act",
         "legend": [
             ("1", "Initialize — shikan; settle the observer's mind to a baseline"),
             ("2", "Merge — thin the self–other border (only for another person)"),
@@ -77,8 +73,7 @@ T = {
             ("4", "Split into factors — holes, tolerance (inner) / pressure (outer)"),
             ("5", "Model — the three axes of dynamics"),
         ],
-        "legend_note": ["Bands: where each view applies. Not a procedure; used in layers.",
-                        "To look at your own mind, use the four without 2."],
+        "legend_note": ["To look at your own mind, use the four without 2."],
         "size": 10,
     },
 }
@@ -135,7 +130,7 @@ def build(lang):
     # 2 溶け込む：自分と環境の境の、入力の矢印の上
     o.append(f'<rect x="507" y="160" width="14" height="52" rx="7" fill="{VW}" fill-opacity="0.16" stroke="{VW}" stroke-width="1.2"/>')
     o += badge(514, 158, "2")
-    # 狙いと対処が効く後の段（構想する〜実行する）
+    # 対処がかかる作業の段（構想する〜実行する）
     o.append(f'<rect x="598" y="371" width="104" height="150" rx="8" fill="none" stroke="{VW}" stroke-width="1.6" stroke-dasharray="5 3"/>')
     # 骨格の矢印
     for a in d["arrows"]:
@@ -155,10 +150,9 @@ def build(lang):
     o.append(f'<rect x="599" y="320" width="102" height="38" rx="8" fill="none" stroke="{AC}" stroke-width="2.5"/>')
     o.append(f'<path d="M444 339 H590" fill="none" stroke="{AC}" stroke-width="5" marker-end="url(#ahp)"/>')
     o += text(517, 330, 11, t["page"], "middle", 700, fill=AC)
-    # 狙い・対処・後の段
-    o += text(650, 112, 10, t["aim"], "middle", 700, fill=VW)
-    o += text(750, 510, 10, "<br>".join(t["resp"]), "middle", 700, fill=VW)
-    o += text(650, 598, 9, t["after"], "middle", 600, fill=VW)
+    # 対処：作業の段（点線の囲み）の右の、出力の手前に添える
+    o.append(f'<path d="M703 396 H716" stroke="{VW}" stroke-width="1.6" stroke-dasharray="3 2"/>')
+    o += text(720, 394, 10, "<br>".join(t["resp"]), weight=700, fill=VW)
     # 見方の凡例（自分の枠の下の空き）
     y = 528
     for n, body in t["legend"]:
