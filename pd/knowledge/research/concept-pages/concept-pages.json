@@ -51,15 +51,11 @@
       "html": "pd/reader/empathy.html",
       "words": ["empathy"],
       "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "no", "summary": "yes", "outline": "no", "sayings": "no", "origin": "no", "why-cut-out": "no", "research": "no", "neighbors": "yes", "shadow-details": "no", "definition": "no", "facets": "yes", "five-stages": "no", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "no", "research": "no", "neighbors": "yes", "shadow-details": "no", "definition": "no", "facets": "yes", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "yes", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "summary": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "sayings": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "origin": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "shadow-details": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "definition": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "five-stages": {"value": "yes", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
-        "how-made": {"value": "no", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"},
         "why-cut-out": {"value": "partial", "note": "下書きの穴の表（2026-12-07。見出し・label・畳みの題から目で見た目安）"}
       }
     },
