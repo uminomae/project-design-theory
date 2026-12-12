@@ -258,7 +258,7 @@ pjdhiro sees it as follows.<!--出どころ:発言 2026-12-10-->
 
 ### How to face it
 
-<strong>pjdhiro's view (translated by Claude):</strong>When my child was a baby, I was delighted by each bowel movement as if it were a treasure. I think this method of analysis is close to that kind of work.<!--出どころ:発言 2026-12-11-->
+<strong>pjdhiro's view (translated by Claude):</strong>When my child was a baby, I was delighted by the poop they passed, as if it were a treasure. I think this method of analysis is close to that kind of work.<!--出どころ:発言 2026-12-12-->
 
 - As the ninja book says, for the clouds over the mind to clear, one ends up letting go of selfish desire. That also means accepting what one most wants to avoid, and it requires enduring<!--出どころ:decisions 2026-12-11-->
 - Merging, matching and splitting into factors need <a href="holding.html">holding</a>: bearing ambiguity and not knowing. While the details of the object cannot yet be separated and made clear, one faces the urge to ease the discomfort quickly<!--出どころ:decisions 2026-12-12-->
