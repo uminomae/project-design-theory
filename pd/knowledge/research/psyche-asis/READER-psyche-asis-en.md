@@ -16,8 +16,8 @@ note: "Short English edition of READER-psyche-asis.md (condensed and translated 
 </div>
 
 <div class="reader-lead" id="pa-aim"><span class="reader-lead__label">Scope</span>
-<p>It looks like an analysis of the mind, but it also concerns cognition and knowledge, and the processing of the symbols and information that flow. Even the symbols and information we think we handle with our heads may, in fact, be flowing on an emotion called trust (<a href="knowledge-trust.html">What Is Trust in Knowledge</a>, in Japanese).<!--出どころ:decisions 2026-12-11--></p>
-<p>In project design, this is a way of analyzing the current state where people are involved. It also corresponds to what project management calls interpersonal skills (PMBOK Guide, 7th edition, 2.2.4.4) (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese).<!--出どころ:decisions 2026-12-12--> It is also pjdhiro's way of empathizing, in the sense of empathy in design thinking (<a href="empathy.html">What Is Empathy</a>, in Japanese).<!--出どころ:decisions 2026-12-12--></p>
+<p><strong>In other fields:</strong> this is a way of analyzing the current state where people are involved. It corresponds to what project management calls interpersonal skills (PMBOK Guide, 7th edition, 2.2.4.4) (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese),<!--出どころ:decisions 2026-12-12--> and it is pjdhiro's way of empathizing, in the sense of empathy in design thinking (<a href="empathy.html">What Is Empathy</a>, in Japanese).<!--出どころ:decisions 2026-12-12--></p>
+<p><strong>In this site's theory:</strong> pjdhiro sees this method as Love-driven communication. pjdhiro also sees it as development in the sense of self-renewal, as organizational development with others, and as the Edge stage of creation (<a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development</a>; <a href="../cs/">What Is Creation</a>, in Japanese).<!--出どころ:付箋 i20261212040447hpy--> Even the symbols and information we think we handle with our heads may be flowing on an emotion called trust (<a href="knowledge-trust.html">What Is Trust in Knowledge</a>, in Japanese).<!--出どころ:decisions 2026-12-11--></p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -266,6 +266,13 @@ This method may look as if it deals only with the mind. Yet it does not run sepa
 - **Between people**: knowledge is carried from person to person on trust (trust in knowledge, touched on in the scope at the top)
 - **Two metaphors**: both are metaphors. They face different directions, but in both the supporting side is hard for the person to see
 - **This method itself**: it is work with symbols: splitting into factors, telling specification from processing on the three axes, and training it like debugging
+
+<a id="pa-faces"></a>Here is a little more on the four faces named in the scope at the top. All of them are pjdhiro's views.<!--出どころ:付箋 i20261212040447hpy-->
+
+- **Love-driven communication**: as in the card above, it is used as the core of communication, including care for the other person's psychology and feelings, not only symbols and information (<a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development</a>)
+- **Development as self-renewal**: in Love-Driven Development, pjdhiro sees the steps of checking and fixing, such as testing and debugging, as aimed not only at what was made but also at the self-renewal of the person who makes it. Training this method is one of those steps (<a href="love-driven-dev-en.html#ldd-debug">What I Want to Call Love-Driven Development: The answer of the second half</a>)<!--出どころ:decisions 2026-12-12-->
+- **Organizational development with others**: pjdhiro sees self-renewal as not ending inside oneself, but happening at the same time in the other person involved<!--出どころ:decisions 2026-12-12-->
+- **The Edge stage of creation**: when a relationship between two people carries closeness, pjdhiro sees it becoming the Edge stage of the five stages of creation (Field, Wave, Edge, Vortex, Bundle; the definitions are provisional), where the phenomenon we want to call empathy wells up as a vortex (<a href="../cs/">What Is Creation</a>, in Japanese)<!--出どころ:decisions 2026-12-12-->
 
 ### How to face it
 
