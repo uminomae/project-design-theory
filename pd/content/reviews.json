@@ -688,6 +688,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "psyche-asis-summary.html": [
+      {
+        "kind": "shikkuri",
+        "date": "2026-12-12",
+        "commit": "1f38f2a57a964f6da4de2627f4d79f3ede7c71f6",
+        "version": "1.006",
+        "who": "pjdhiro"
+      }
+    ],
     "psyche-asis.html": [
       {
         "kind": "shikkuri",
