@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/psyche-asis-summary.html を直接編集しないでください。
+  正本:   knowledge/research/psyche-asis/READER-psyche-asis-summary.md（中身は psyche-asis-summary.json。解説のページの冒頭も同じ JSON から組む）
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - まとめのページ（2026-12-12）。解説のページ reader/psyche-asis.html の前段の入口で、再訪したときの簡易参照・スライドとしても使う。
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「心の現状分析手法（まとめ）」のページです。解説のページ（psyche-asis.html）の要点を一枚ずつのカードにまとめた入口で、中身は psyche-asis-summary.json から組む。
+    pjdhiro 本人の言葉は「pjdhiro のやり方：」「pjdhiro の見方：」などで引用。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心の現状分析手法（まとめ） | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="心の現状分析手法の、入口かつまとめのページ。人の心の、いまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する）を重ねて見る pjdhiro のやり方を、一枚ずつのカードにまとめた。スライドとしても見られる。詳しくは解説のページへ。">
+    <meta property="og:title" content="心の現状分析手法（まとめ）">
+    <meta property="og:description" content="心の現状分析手法の、入口かつまとめのページ。人の心の、いまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する）を重ねて見る pjdhiro のやり方を、一枚ずつのカードにまとめた。スライドとしても見られる。詳しくは解説のページへ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/psyche-asis.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="心の現状分析手法の図。縦は心の層、横は自分と相手。五つの見方をその平面に置き、見方どうしの関係を矢印で示す">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="心の現状分析手法（まとめ）">
+    <meta name="twitter:description" content="心の現状分析手法の、入口かつまとめのページ。人の心の、いまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する）を重ねて見る pjdhiro のやり方を、一枚ずつのカードにまとめた。スライドとしても見られる。詳しくは解説のページへ。">
+    <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/psyche-asis.png">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-12">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <link rel="stylesheet" href="../src/styles/summary-slides.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "心の現状分析手法（まとめ）",
+          "description": "心の現状分析手法の、入口かつまとめのページ。人の心の、いまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する）を重ねて見る pjdhiro のやり方を、一枚ずつのカードにまとめた。スライドとしても見られる。詳しくは解説のページへ。",
+          "keywords": "心理の現状分析, プロジェクトデザイン, 現状分析, 人間関係のスキル, 対人スキル, PMBOK 第 7 版, 止観, エニアグラム, リソ, 健全さのレベル, 成人の発達段階, クック＝グロイター, 守りたい穴, 脆弱性, 耐性, ストレス, 感情処理, 力動, 新田信也, 素朴体験論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-12",
+          "dateModified": "<!--UPDATED-->",
+          "image": "https://uminomae.github.io/project-design-theory/assets/ogp/psyche-asis.png",
+          "creativeWorkStatus": "Published",
+          "about": [{"@type": "Thing", "name": "心理の現状分析"}, {"@type": "Thing", "name": "止観"}, {"@type": "Thing", "name": "エニアグラム"}, {"@type": "Thing", "name": "人間関係のスキル"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "このページのやり方の持ち主。引用したやり方と見方の言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「心の現状分析手法（まとめ）」のページです。人の心の、いまの状態を、pjdhiro がどう見ているかを、五つの見方（1 初期化する：止観で見る側の心を基準に整える／2 溶け込む：相手を見るときだけ、境を薄くして溶け込み、戻って分けて見る／3 照らし合わせる：エニアグラムの型とレベルの 81 の状況、簡易版として成人の発達段階／4 要因に分ける：穴・耐性の内部要因と圧の外部要因／5 モデル化する：力動の三つの軸）として、一枚ずつのカードにまとめています。五つは手順ではなく重ねて使い、自分の心を見るときは 2 を外した四つです。詳しい本文・出典・注意は解説のページ（psyche-asis.html）にあります。カードはスライドとしても見られます。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が調査し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/psyche-asis/psyche-asis-summary.json">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>心の現状分析手法（まとめ）</h1>
+                <p class="reader-subtitle">pjdhiro の実践の一事例 — 解説のページの要点を一枚ずつに</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="psyche-asis.html">心の現状分析手法（解説）</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="shikan.html">止観とは</a> ・
+                <a href="personality.html">性格とは</a> ・
+                <a href="protected-holes.html">恐れの種類とは</a> ・
+                <a href="via-vulnerability.html">脆弱性から、全体を知る</a> ・
+                <a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" data-peek-mode="remote" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+    <script src="../src/summary-slides.js" defer></script>
+</body>
+</html>

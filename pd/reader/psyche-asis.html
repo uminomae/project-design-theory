@@ -47,7 +47,7 @@
     <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/psyche-asis.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="心の現状分析手法の流れの図。初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する の五つの見方を重ね、対処は関連リンクのページへ">
+    <meta property="og:image:alt" content="心の現状分析手法の図。縦は心の層、横は自分と相手。五つの見方をその平面に置き、見方どうしの関係を矢印で示す">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="心の現状分析手法（私の場合） — pjdhiro の実践の一事例">
     <meta name="twitter:description" content="人の心の、いまの状態を、どう見るか。プロジェクトデザインの現状分析のうち、人間関係のスキル（PMBOK 第 7 版 2.2.4.4）に当たる所を、pjdhiro のやり方の一事例として書いた素朴体験論のページ。止観で見る側の心を初期化し、相手に溶け込み、出来事をエニアグラムと発達の段階に照らし、内部要因と外部要因に分け、三つの軸でモデル化する。診断の手引きではない。">
@@ -110,7 +110,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/psyche-asis/READER-psyche-asis.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>心の現状分析手法（私の場合） <span class="reader-version" data-reader-version="1.190" title="版。直すたびに 0.001 上がります">ver. 1.190</span></h1>
+                <h1>心の現状分析手法（私の場合） <span class="reader-version" data-reader-version="1.191" title="版。直すたびに 0.001 上がります">ver. 1.191</span></h1>
                 <p class="reader-subtitle">pjdhiro の実践の一事例</p>
             </header>
             <article class="reader-article prose-block">
@@ -141,55 +141,42 @@
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 pjdhiro のやり方は、五つの見方を重ねるものです。
 <ol>
-<li>初期化する：止観で、見る側の心を落ち着いた基準の状態に整える</li>
-<li>溶け込む：自分と相手の境を薄くして、相手に溶け込む。あとで戻って、分けて見る</li>
-<li>照らし合わせる：発言や行動などの出来事を、性格と発達の見方に照らし合わせる。軸はエニアグラムの型とレベルを掛けた 81 の状況。簡易版として、クック＝グロイターの成人の発達段階でも見る</li>
-<li>要因に分ける：現象を、恐れの種類や耐性などの内部要因と、環境などの外部要因に分ける</li>
-<li>モデル化する：力動の三つの軸に単純化して、扱いやすくする</li>
+<li>初期化する：止観で、見る側の心を落ち着いた基準の状態に整える（<a href="#pa-zero">章へ</a>）</li>
+<li>溶け込む：自分と相手の境を薄くして、相手に溶け込む。あとで戻って、分けて見る（<a href="#pa-merge">章へ</a>）</li>
+<li>照らし合わせる：発言や行動などの出来事を、性格と発達の見方に照らし合わせる。軸はエニアグラムの型とレベルを掛けた 81 の状況。簡易版として、クック＝グロイターの成人の発達段階でも見る（<a href="#pa-81">章へ</a>）</li>
+<li>要因に分ける：現象を、恐れの種類や耐性などの内部要因と、環境などの外部要因に分ける（<a href="#pa-load">章へ</a>）</li>
+<li>モデル化する：力動の三つの軸に単純化して、扱いやすくする（<a href="#pa-axes">章へ</a>）</li>
 </ol>
 </div>
 
-<details class="acc"><summary>要点 — 初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する・読み違えやすいところ</summary>
+<details class="acc"><summary>要点 — 初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する・読み違えやすいところ・注意・対処</summary>
 
 <div class="tablefit cols-2">
-
 <div class="tablewrap"><table>
-<thead>
-<tr>
-<th>見方</th>
-<th>着眼点</th>
-</tr>
-</thead>
+<thead><tr><th>見方</th><th>着眼点</th></tr></thead>
 <tbody>
-<tr>
-<td data-label="見方">初期化する</td>
-<td data-label="着眼点">止観で、見る側の心を落ち着いた基準の状態に整える。その基準からのずれとして、起きた変化を見る</td>
-</tr>
-<tr>
-<td data-label="見方">溶け込む</td>
-<td data-label="着眼点">相手を見るときだけ。自分と相手の境を薄くして、相手に溶け込む。ラポールの形成のようなもの。いったん溶け込み、あとで戻って分けて見る</td>
-</tr>
-<tr>
-<td data-label="見方">照らし合わせる</td>
-<td data-label="着眼点">発言や行動などの出来事を、性格と発達の見方に照らし合わせる。軸は、エニアグラムの九つの型（根の恐れと囚われ）と、型の中の九つの健全さのレベルを掛けた、81 の状況。本を手にしなくても試せる簡易版として、クック＝グロイターの成人の発達段階を使う。パーソナリティ障害の分け方は、ほかの見方として添える。近い状況は一つに限らない。心の隙と呼べそうな欲と恐れを、防衛も含めて見抜く</td>
-</tr>
-<tr>
-<td data-label="見方">要因に分ける</td>
-<td data-label="着眼点">分析の芯。現象を、恐れの種類（守りたい穴）や耐性などの内部要因と、環境などの外部要因に分け、いまの状況を推測する。推測したものは推測と明記する</td>
-</tr>
-<tr>
-<td data-label="見方">モデル化する</td>
-<td data-label="着眼点">「悪と弱」「防衛と制御」「自と他」の三つの軸のモデルに単純化・抽象化して、扱いやすくする</td>
-</tr>
-<tr>
-<td data-label="見方">読み違えやすいところ</td>
-<td data-label="着眼点">五つを手順と読むこと。自分を見るときも溶け込む段が要ると読むこと。溶け込むことを、戻らない融合と読むこと。型を人の種類と、レベルを人の格付けと読むこと。推測した状況を、事実と読むこと</td>
-</tr>
+<tr><td data-label="見方">初期化する</td><td data-label="着眼点">止観で、見る側の心を落ち着いた基準の状態に整える。その基準からのずれとして、起きた変化を見る</td></tr>
+<tr><td data-label="見方">溶け込む</td><td data-label="着眼点">相手を見るときだけ。自分と相手の境を薄くして、相手に溶け込む。ラポールの形成のようなもの。いったん溶け込み、あとで戻って分けて見る</td></tr>
+<tr><td data-label="見方">照らし合わせる</td><td data-label="着眼点">発言や行動などの出来事を、性格と発達の見方に照らし合わせる。軸は、エニアグラムの九つの型（根の恐れと囚われ）と、型の中の九つの健全さのレベルを掛けた、81 の状況。本を手にしなくても試せる簡易版として、クック＝グロイターの成人の発達段階を使う。パーソナリティ障害の分け方は、ほかの見方として添える。近い状況は一つに限らない。心の隙と呼べそうな欲と恐れを、防衛も含めて見抜く</td></tr>
+<tr><td data-label="見方">要因に分ける</td><td data-label="着眼点">分析の芯。現象を、恐れの種類（守りたい穴）や耐性などの内部要因と、環境などの外部要因に分け、いまの状況を推測する。推測したものは推測と明記する</td></tr>
+<tr><td data-label="見方">モデル化する</td><td data-label="着眼点">「悪と弱」「防衛と制御」「自と他」の三つの軸のモデルに単純化・抽象化して、扱いやすくする</td></tr>
+<tr><td data-label="見方">読み違えやすいところ</td><td data-label="着眼点">五つを手順と読むこと。自分を見るときも溶け込む段が要ると読むこと。溶け込むことを、戻らない融合と読むこと。型を人の種類と、レベルを人の格付けと読むこと。推測した状況を、事実と読むこと</td></tr>
 </tbody>
 </table></div>
 </div>
 
+<p><strong>使うときの注意</strong></p>
+<ul>
+<li>五つの見方は手順ではなく、重ねて使います。</li>
+<li>自分の心を見るとき（自己分析）は、2 の溶け込むを外した四つです。</li>
+<li>溶け込む・照らし合わせる・要因に分けるの三つでは、<a href="holding.html">抱持</a>が要ります。曖昧さや、わからなさに耐えることです。</li>
+</ul>
+
+<p>対処は、関連リンクのページへ（<a href="#pa-response">関連リンクの章</a>）：<a href="anxiety.html#守りに戻るか向き合い続けるか">不安とは</a>・<a href="emotional-processing.html#ep-flow-table">感情処理とは</a>・<a href="interpersonal-skills.html">人間関係のスキル</a>・<a href="knowledge-trust.html">知への信頼とは</a>・<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a></p>
+
 </details>
+
+<p class="sm-to-summary">このページの要点を一枚ずつにまとめた<a href="psyche-asis-summary.html">まとめのページ</a>もあります（スライドとしても見られます）。</p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-asis-views" data-zoom data-zoom-title="心の現状分析手法の五つの見方を、デザインフローの骨格に置いた図">
 <img src="../assets/img/concept-psyche-asis-views.svg" alt="五つの見方を、デザインフローの骨格に置いた図。自分の枠の中に、入力・処理・出力の頭・心・身体の円が縦に並び、その右に見方ごとの縦の帯がある。1 初期化する（止観）は入力から処理まで、4 要因に分ける（穴・耐性・圧）は処理、3 照らし合わせる（エニアグラム・発達段階）と 5 モデル化する（力動の三つの軸）は処理から出力までにかかる。2 溶け込む（自他の境）は、自分と外部・環境の境の入力の矢印の上にあり、相手は環境の側にいる。帯から、作業の箱の「現状を分析する」へ太い矢印が向かい、「このページ」と添える。下の凡例では、2・3・4 を括って「抱持が要る　わからなさに耐える」と添える。構想する〜実行するが点線で囲まれ、その右に対処（関連リンク）と添えてある。" loading="lazy">
