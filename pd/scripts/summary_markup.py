@@ -24,7 +24,7 @@ def _data(page):
 
 
 def _card(d):
-    """解説のページの概要の一番下に置く、まとめへのリンクカード（2026-12-12）"""
+    """まとめへのリンクカード。解説のページの巻末の関連リンクに置く（2026-12-13）"""
     return f'''<div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="{d["summary"]}">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（まとめ）</span><span class="reader-linkcard__sub">このページの内容をコンパクトにまとめたもの</span></span>

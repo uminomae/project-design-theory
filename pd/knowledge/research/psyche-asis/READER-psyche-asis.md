@@ -5,7 +5,7 @@
 
 <div class="reader-lead glow-card" id="pa-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>目の前の人や自分の心が、いまどんな状態にあるのか。それを見るときの pjdhiro のやり方を、一つの事例として書いた素朴体験論です。扱うのは、高尚な能力ではなく、日々の暮らしで使う、人類に普遍の能力です。</p>
-<p>言葉では記述しきれないので、群盲象を評すように、東洋の忍術の書、西洋の精神医学や臨床心理学の研究、幼児の育ちを願うアニメの歌の三つから照らすと、同じものが重なって見えます。<!--出どころ:decisions 2026-12-11--></p>
+<p>言葉では記述しきれないので、群盲象を評すように、東洋の忍術の書、西洋の精神医学や臨床心理学の研究、幼児の育ちを願うアニメの歌の三つの視点で照らします。<!--出どころ:decisions 2026-12-11--></p>
 <p>三つは、pjdhiro が、なるべく相関の少ない、遠く離れたものを選びました。あいだは読む人の類推に任せ、そこを埋める見方は、ガイド「<a href="interpersonal-skills.html">人間関係のスキル</a>」からたどれます。<!--出どころ:付箋 i20261212033931rgz--></p>
 </div>
 
@@ -20,13 +20,15 @@
 
 <p class="reader-summary__title">概要</p>
 
+このページは、pjdhiro の五つの見方を、一章に一つずつ見ていきます。初期化する（止観）から始め、溶け込む、照らし合わせる、要因に分ける、モデル化する、と続けます。そのあと、pjdhiro の狙いと、使うときの注意を置きます。終わりに、分析のあとの対処に役立つページを並べます。
+
 <!--SUMMARY:psyche-asis:embed-->
 
 五つの見方を、プロジェクトデザインのフローに置くと、次のようになります。
 
 <!--FIGURE:psyche-asis-views-->
 
-<details><summary>詳しく — 発達段階の単位円に、じかに重ねると</summary>
+<details><summary>詳しく — 発達段階の円に、じかに重ねると</summary>
 
 上の図の五つの見方を、[能動・受動と Falling を、発達の円に置く](self-stage-circle.html)の円に重ねると、次のようになります。骨組み（軸・層・止観する私・入力と出力の矢印）は、[デザインフロー](design-flow.html)の円の図と同じです。i・−i の読み方と、段階ごとの位置は、元の円のページにあります。
 
@@ -39,8 +41,6 @@
 - 自分の心を見るときは、2 を外した四つです。
 
 </details>
-
-<!--SUMMARY:psyche-asis:card-->
 
 ## pjdhiro は、見る側の心を初期化する — 止観
 
@@ -701,6 +701,10 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">人間関係のスキル：人間関係は、なぜ重要なのか</span><span class="reader-linkcard__sub">話が通じないと感じたときに。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/interpersonal-skills.html#is-why</span></span>
 </a>
 </div>
+
+<p>このページの内容は、まとめのページでも読めます。</p>
+
+<!--SUMMARY:psyche-asis:card-->
 
 <!--PART:巻末-->
 
