@@ -118,8 +118,8 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 このページでは、自己の対象化の力が育ちで違い、強い苦しさの中で働きにくくなる所を重ねて見ています。同じものではありません。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="emotional-processing.html#ep-labeling">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは：感情メタ認知</span><span class="reader-linkcard__sub">感情に名前を付けると何が起きるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html#ep-labeling</span></span>
+<a class="reader-linkcard glow-link" href="metacognition.html#mc-labeling">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">メタ認知とは：感情に名前を付ける、どこまで細かく見分ける</span><span class="reader-linkcard__sub">感情に名前を付けると何が起きるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/metacognition.html#mc-labeling</span></span>
 </a>
 </div>
 
@@ -657,7 +657,7 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 
 <p>「新田の言う制御と、シャインの言う心理的な安全は、どちらも、不安が湧いたあとに守りに戻らずに済む支えに当たるのかもしれません（Claude の読み）。」</p>
 
-<strong>pjdhiro の見方：</strong>私は新田信也の心理防衛状態から現実直視に戻る時に起こる解離のようなもの、という定義は気に入ってます<!--出どころ:付箋 i20261212082239xpt-->
+<strong>pjdhiro の見方：</strong>不安という感情はとても大事。安心の逆でもない。<!--出どころ:付箋 i20261212082239xpt-->
 
 <p>詳しくは、下のカードの先へ。</p>
 
