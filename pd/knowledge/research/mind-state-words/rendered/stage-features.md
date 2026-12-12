@@ -15,7 +15,7 @@
 
 - **感情**
     - <span class="sf-item" id="sf-im-emo-1"><span class="sf-no">4</span><b>泣く・叫ぶ・引きこもる</b>　求めが満たされないと、泣く、叫ぶ、自分の中に引きこもる、のほかに手立てがほとんどない。すぐ圧倒され、見捨てられたと感じる。全体の調子は、深い無力感（p.23）</span>
-    - <span class="sf-item" id="sf-im-emo-2"><span class="sf-no">5</span><b>気持ちを体の言葉で言う</b>　気持ちは、気持ちとしてより体の言葉で言い表される（腹が立つと、目の前が赤くなる）。感情の乏しさと、無力な調子もよく見られる（p.23）</span>
+    - <span class="sf-item" id="sf-im-emo-2"><span class="sf-no">5</span><b>気持ちを体の言葉で言う</b>　検査の答えでは、気持ちは、気持ちとしてより体の言葉で言い表される（腹が立つと、目の前が赤くなる）。感情の表れの乏しさと、無力な調子もよく見られる（p.23）</span>
 
 </div>
 
@@ -29,7 +29,7 @@
 <div class="sf-aspect" id="sf-impulsive-control" data-peek-title="衝動 › 統制と不確かさ">
 
 - **統制と不確かさ**
-    - <span class="sf-item" id="sf-im-control-1"><span class="sf-no">7</span><b>衝動をまだ抑えられない</b>　衝動を、まだほとんど抑えられない。思いどおりにならないと、かんしゃくを起こすか、隠れる（p.21）</span>
+    - <span class="sf-item" id="sf-im-control-1"><span class="sf-no">7</span><b>衝動をまだ抑えられない</b>　衝動を、まだほとんど抑えられない。思いどおりにならないと、かんしゃくを起こしたり、隠れたりすることが多い（p.21）</span>
     - <span class="sf-item" id="sf-im-control-2"><span class="sf-no">8</span><b>対処の手立てが少ない</b>　うまくいかないことに対処する手立てが、まだ少ない（p.22）</span>
     - <span class="sf-item" id="sf-im-control-3"><span class="sf-no">9</span><b>保護と後見が要る</b>　この段階の大人の多くは、自分で決めることができず、保護と後見が要る（p.23）</span>
 
@@ -63,7 +63,7 @@
 
 - **感情**
     - <span class="sf-item" id="sf-sp-emo-1"><span class="sf-no">6</span><b>気持ちを外へ投影する</b>　気持ちは外に出され、外へ投影される。洞察が乏しいことと、身を守ることのために、自分の感情を言い表したり振り返ったりすることは少ない（p.26）</span>
-    - <span class="sf-item" id="sf-sp-emo-2"><span class="sf-no">7</span><b>ごく単純な気持ちだけを分ける</b>　体の言葉で体でないものを言い、気分が悪い・動揺している・興奮している・腹が立つ、のような、ごく単純な気持ちだけを分ける（p.27）</span>
+    - <span class="sf-item" id="sf-sp-emo-2"><span class="sf-no">7</span><b>ごく単純な気持ちだけを分ける</b>　このうち機会主義の現れ方では、検査の答えで、体の言葉で体でないものを言い、気分が悪い・動揺している・興奮している・腹が立つ、のような、ごく単純な気持ちだけを分けることがある（p.27）</span>
 
 </div>
 
@@ -294,7 +294,7 @@
 <div class="sf-aspect" id="sf-achiever-rules" data-peek-title="達成者 › 規則や正しさ">
 
 - **規則や正しさ**
-    - <span class="sf-item" id="sf-ach-rules"><span class="sf-no">15</span><b>理由を添えて規則を曲げる</b>　社会の仕組みを変えるため、公共の利益や自由のためなら、規則を曲げ、破ることがある。そのとき、筋の通った理由を添えることが多い（pp.48–49）</span>
+    - <span class="sf-item" id="sf-ach-rules"><span class="sf-no">15</span><b>理由を添えて規則を曲げる</b>　社会の仕組みを変えるため、公共の利益のため、あるいは自分の自由のためなら、規則を曲げ、破ることがある。そのとき、筋の通った理由を添えることが多い（pp.48–49）</span>
 
 </div>
 
@@ -413,8 +413,8 @@
 - **自分と他人**
     - <span class="sf-item" id="sf-st-oth-1"><span class="sf-no">1</span><b>幅広い人を包む</b>　原理を同じくする人も、幅広い人とその生き方も包む（p.62）</span>
     - <span class="sf-item" id="sf-st-oth-2"><span class="sf-no">2</span><b>加害者でも被害者でもありうる</b>　自分も相手も、加害者でも被害者でもありうると見る（p.63）</span>
-    - <span class="sf-item" id="sf-st-oth-3"><span class="sf-no">3</span><b>人が育つのを助けたい</b>　人が育つのを助けたい、が最も強い動機の一つで、相手が変わろうとしないと苛立つ（p.65）</span>
-    - <span class="sf-item" id="sf-st-oth-4"><span class="sf-no">4</span><b>強い気持ちを分かち合う</b>　強い気持ちを、良いものも悪いものも、自分の中で認め、人と分かち合える。自分を磨くには、思いやってくれる人と批判してくれる人の両方が要る（p.68）</span>
+    - <span class="sf-item" id="sf-st-oth-3"><span class="sf-no">3</span><b>人が育つのを助けたい</b>　人が育つのを助けたい、が最も強い動機の一つで、相手の育つ速さが遅い、あるいは本人にその気がないと感じて、苛立つことがある（p.65）</span>
+    - <span class="sf-item" id="sf-st-oth-4"><span class="sf-no">4</span><b>強い気持ちを分かち合う</b>　強い気持ちを、良いものも悪いものも、自分の中で認め、人と分かち合える。変化を促す力として自分を磨くには、他者からの思いやりと批判の両方が要る（p.68）</span>
     - <span class="sf-item" id="sf-st-oth-5"><span class="sf-no">5</span><b>それぞれの人生の劇の役者</b>　人を、それぞれの人生の劇の役者として見て、その劇に深く心を動かされる。人に自分を重ねて、その弱さを尊べる（p.69）</span>
     - <span class="sf-item" id="sf-st-love"><span class="sf-no">6</span><b>在ることとしての愛</b>　経験を重ねた戦略家の多くは、人を、独自の一人として、意識を育てていく大人として、人の苦しみを分かち合う仲間として深く尊ぶので、寛容と、相手を自分のものにしない愛（在ることとしての愛）を、いっそう表せるようになる。この段階から、人への善意と自分への思いやりが、続く構えになりうる（p.69）</span>
     - <span class="sf-item" id="sf-st-recipient"><span class="sf-no">7</span><b>受け手の求めを軽んじうる</b>　人を育てようとする善意の変革者の多くは、その努力の中で、受け手の求めと力を軽んじうることに気づいていない（p.69）</span>

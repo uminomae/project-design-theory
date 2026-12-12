@@ -161,6 +161,44 @@
 
 </details>
 
+<details class="msw-word" data-yomi="しんらい" data-updated="2026-12-12" data-page="12" data-page-title="信頼とは" data-rows="9" data-basis="21"><summary><span class="msw-head">「信頼」の受け取られ方<span class="msw-meta">信頼とは・9 段階・最終更新 2026-12-12</span></span></summary>
+
+<div id="msw-word-trust" data-peek-title="「信頼」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="trust.html">信頼とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 信頼の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-trust">2 「いつも私と、その他みんな」</a>・<a href="mind-state-words.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a></li></ul> | 信頼は、持ちにくいもの、気を許せば付け込まれるかもしれないものとして受け取られるのかもしれない |
+| 規則志向（自己保護と順応のあいだ） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-ro-trust">1 決まりに従えば守られる</a></li></ul> | 信頼は、決まりを守っていれば受け入れられ、守ってもらえる、という約束のように受け取られるのかもしれない |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-1">2 集団の一員の頼り合い</a>・<a href="mind-state-words.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-2">3 仲間か敵か</a>・<a href="mind-state-words.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-3">6 期待されるふるまいで見る</a></li></ul> | <ul class="cell-list"><li>信頼は、仲間どうしで頼り合い、守り合うこととして受け取られるのかもしれない</li><li>誰を信頼できるかは、深い気持ちや動機より、忠実さや感じのよさのような、期待されるふるまいで見られるのかもしれない</li><li>仲間の外の人には向きにくいのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-1">1 自分の考えと基準に見合うか</a>・<a href="mind-state-words.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-2">3 批判に傷つく</a>・<a href="mind-state-words.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-4">8 弱みを見せない</a></li></ul> | <ul class="cell-list"><li>信頼は、相手の知識や腕前が、自分の考えと基準に見合うかで決まるものとして受け取られるのかもしれない</li><li>自分を認めてくれる仲間は頼りにしても、弱みを見せて相手に預けることは、自分の確かさを失うことに見えるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-trust">1 フィードバックを聞ける</a>・<a href="mind-state-words.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-6">4 本当に人に任せられる</a></li></ul> | <ul class="cell-list"><li>信頼は、先の結果についての見込みとして受け取られるのかもしれない</li><li>人には、やり方が自分と違ってもよい仕事をすると見込んで任せること、自分には、努力や学びで良くしていけると見込むことが、信頼と呼ばれるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="mind-state-words.html#sf-pluralist-emotion" data-peek-remote data-peek-mark="sf-plu-emo-1">8 今ここの体験・感覚を頼る</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="mind-state-words.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-distrust">13 常識と理屈を信頼しにくい</a></li></ul> | <ul class="cell-list"><li>信頼は、人や決まりに預けるものより、今ここの自分の体験や感じ方に向くものとして受け取られるのかもしれない</li><li>世の常識や、理屈で組んだ正しさは、信頼しにくいものに見えるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-4">4 強い気持ちを分かち合う</a>・<a href="mind-state-words.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-trust-next">10 次の世代をどう信頼するか</a></li><li><span class="cell-list__k">感情</span><a href="mind-state-words.html#sf-strategist-emotion" data-peek-remote data-peek-mark="sf-str-trust-emo">13 ふたたび確かさを持つ</a></li></ul> | <ul class="cell-list"><li>信頼は、皮肉や疑いが強まった時期のあとで、もう一度、人と自分に向けられるものとして受け取られるのかもしれない</li><li>思いやってくれる人だけでなく、批判してくれる人も、信頼して自分を開く相手に入るのかもしれない</li><li>退く時期が近づくと、次の世代に任せて力を抜けるか、という形で、信頼が問いになるのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-2">2 分かってくれる人はほとんどいない</a>・<a href="mind-state-words.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-4">4 弱さを見せてつながる</a></li><li><span class="cell-list__k">統制と不確かさ</span><a href="mind-state-words.html#sf-construct-aware-control" data-peek-remote data-peek-mark="sf-ca-uncert">13 行き渡った分からなさ</a></li></ul> | <ul class="cell-list"><li>信頼も、確かだと思えたことの一つとして問い直されるのかもしれない</li><li>相手を全部分かれるとは思わないまま、弱さを見せてつながることが、信頼に近いものとして受け取られるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-1">1 開いた境</a>・<a href="mind-state-words.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-3">5 生きるもの全てとつながる</a></li></ul> | <ul class="cell-list"><li>信頼は、相手を変えようとせず、違いのまま尊ぶことに近いものとして受け取られるのかもしれない</li><li>確かめてから預けるものというより、別の存在でありながらつながっている、という感じの中に置かれるのかもしれない</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+クック＝グロイター（2013 年）は、信頼（trust）の語とその打ち消し（distrust）を、自己保護、自己保護と順応のあいだの規則志向、達成者、多元、戦略家の段階の説明で使っています。この表は、その記述を根拠に、「信頼」という語の受け取られ方を推測したものです。
+
+順応、専門家、構成への気づき、ユニティブの段階の説明には、信頼の語は出てきません。この四つの行は、その段階の、自分と他人の関わり方や、確かさの持ち方の記述を根拠にしました。根拠の列の頭にある面の名（自分と他人・統制と不確かさ など）が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を信頼に当てた Claude の推測です。原典にこの形の表はありません。
+
+規則志向は、原典が自己保護と順応のあいだに置く段階です。段階の特徴では、その記述を順応の段階に入れています。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="しんりてきあんぜんせいをたかめよう" data-updated="2026-12-12" data-page="9" data-page-title="心理的安全性とは" data-rows="7" data-basis="20"><summary><span class="msw-head">「心理的安全性を高めよう」の聞こえ方<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-12</span></span></summary>
 
 <div id="msw-word-psychological-safety" data-peek-title="「心理的安全性を高めよう」の聞こえ方">
@@ -448,75 +486,7 @@
 
 </details>
 
-<details class="msw-word" data-yomi="りかいふさい" data-updated="2026-12-12" data-page="7" data-page-title="理解負債とは" data-rows="7" data-basis="9"><summary><span class="msw-head">「理解負債」の語の受け取られ方<span class="msw-meta">理解負債とは・7 段階・最終更新 2026-12-12</span></span></summary>
-
-<div id="msw-word-comprehension-debt-term" data-peek-title="「理解負債」の語の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="comprehension-debt-term.html">理解負債とは</a>」（概念ページ）</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 「理解負債」の語の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="mind-state-words.html#sf-self-protective-rules" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a></li></ul> | 理解負債の語は、罰を避けるために聞いておく注意として受け取られ、自分の得に関わるときだけ気にかけるものになるのかもしれない |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="mind-state-words.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules">14 規則を問わずに従う</a>・<a href="mind-state-words.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-instr">17 はっきりした指示を好む</a></li></ul> | 「理解しないまま使ってはいけない」という決まりとして、正しいか間違いかで受け取られ、どうすればよいかの指示を待つのかもしれない |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="mind-state-words.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-rules">13 唯一の正しいやり方</a></li></ul> | 手順（読み直し・試験・文書）を完璧にすれば無くせる欠陥として、自分のやり方の正しさで測る語に受け取られるのかもしれない |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="mind-state-words.html#sf-achiever-control" data-peek-remote data-peek-mark="sf-ach-control">18 統制できる度合いを高く見る</a></li></ul> | 測って統制できる指標や危険として受け取られ、どこまで管理できるかを高く見積もるのかもしれない |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="mind-state-words.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-rules">12 どの見方も等しい</a></li></ul> | 誰の理解を基準にするかで変わる語として受け取られ、何を負債と呼ぶかを決めにくいものになるのかもしれない |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="mind-state-words.html#sf-strategist-control" data-peek-remote data-peek-mark="sf-st-limits">19 統制できることの限界</a>・<a href="mind-state-words.html#sf-strategist-control" data-peek-remote data-peek-mark="sf-st-paradox">21 逆説と解けない問いを抱える</a></li></ul> | 統制しきれない限りと、無くしきれない逆説を含んだ見方として受け取られ、どの差を抱え、どの差を返すかを見極める道具になるのかもしれない |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="mind-state-words.html#sf-construct-aware-control" data-peek-remote data-peek-mark="sf-ca-uncert">13 行き渡った分からなさ</a></li></ul> | 理解の量を測って差を言えるという、語の前提そのものも問い直す対象として受け取られるのかもしれない |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述のうち、規則や正しさと、統制と不確かさの記述から、同じ行の推測の元にしたものです。括弧の中の面の分け方は、このサイトが付けました。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少ないため、戦略家までより暫定的だと書いています（p.74）。推測の列は、同じ行の根拠から、理解負債という名の付いた問題を人から聞いたときに、それが何として受け取られそうかを、このページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="しんらい" data-updated="2026-12-11" data-page="12" data-page-title="信頼とは" data-rows="9" data-basis="21"><summary><span class="msw-head">「信頼」の受け取られ方<span class="msw-meta">信頼とは・9 段階・最終更新 2026-12-11</span></span></summary>
-
-<div id="msw-word-trust" data-peek-title="「信頼」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="trust.html">信頼とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 信頼の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-trust">2 「いつも私と、その他みんな」</a>・<a href="mind-state-words.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a></li></ul> | 信頼は、持ちにくいもの、気を許せば付け込まれるかもしれないものとして受け取られるのかもしれない |
-| 規則志向（自己保護と順応のあいだ） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-ro-trust">1 決まりに従えば守られる</a></li></ul> | 信頼は、決まりを守っていれば受け入れられ、守ってもらえる、という約束のように受け取られるのかもしれない |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-1">2 集団の一員の頼り合い</a>・<a href="mind-state-words.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-2">3 仲間か敵か</a>・<a href="mind-state-words.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-3">6 期待されるふるまいで見る</a></li></ul> | <ul class="cell-list"><li>信頼は、仲間どうしで頼り合い、守り合うこととして受け取られるのかもしれない</li><li>誰を信頼できるかは、深い気持ちや動機より、忠実さや感じのよさのような、期待されるふるまいで見られるのかもしれない</li><li>仲間の外の人には向きにくいのかもしれない</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-1">1 自分の考えと基準に見合うか</a>・<a href="mind-state-words.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-2">3 批判に傷つく</a>・<a href="mind-state-words.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-4">8 弱みを見せない</a></li></ul> | <ul class="cell-list"><li>信頼は、相手の知識や腕前が、自分の考えと基準に見合うかで決まるものとして受け取られるのかもしれない</li><li>自分を認めてくれる仲間は頼りにしても、弱みを見せて相手に預けることは、自分の確かさを失うことに見えるのかもしれない</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-trust">1 フィードバックを聞ける</a>・<a href="mind-state-words.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-6">4 本当に人に任せられる</a></li></ul> | <ul class="cell-list"><li>信頼は、先の結果についての見込みとして受け取られるのかもしれない</li><li>人には、やり方が自分と違ってもよい仕事をすると見込んで任せること、自分には、努力や学びで良くしていけると見込むことが、信頼と呼ばれるのかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">感情</span><a href="mind-state-words.html#sf-pluralist-emotion" data-peek-remote data-peek-mark="sf-plu-emo-1">8 今ここの体験・感覚を頼る</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="mind-state-words.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-distrust">13 常識と理屈を信頼しにくい</a></li></ul> | <ul class="cell-list"><li>信頼は、人や決まりに預けるものより、今ここの自分の体験や感じ方に向くものとして受け取られるのかもしれない</li><li>世の常識や、理屈で組んだ正しさは、信頼しにくいものに見えるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-4">4 強い気持ちを分かち合う</a>・<a href="mind-state-words.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-trust-next">10 次の世代をどう信頼するか</a></li><li><span class="cell-list__k">感情</span><a href="mind-state-words.html#sf-strategist-emotion" data-peek-remote data-peek-mark="sf-str-trust-emo">13 ふたたび確かさを持つ</a></li></ul> | <ul class="cell-list"><li>信頼は、皮肉や疑いが強まった時期のあとで、もう一度、人と自分に向けられるものとして受け取られるのかもしれない</li><li>思いやってくれる人だけでなく、批判してくれる人も、信頼して自分を開く相手に入るのかもしれない</li><li>退く時期が近づくと、次の世代に任せて力を抜けるか、という形で、信頼が問いになるのかもしれない</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-2">2 分かってくれる人はほとんどいない</a>・<a href="mind-state-words.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-4">4 弱さを見せてつながる</a></li><li><span class="cell-list__k">統制と不確かさ</span><a href="mind-state-words.html#sf-construct-aware-control" data-peek-remote data-peek-mark="sf-ca-uncert">13 行き渡った分からなさ</a></li></ul> | <ul class="cell-list"><li>信頼も、確かだと思えたことの一つとして問い直されるのかもしれない</li><li>相手を全部分かれるとは思わないまま、弱さを見せてつながることが、信頼に近いものとして受け取られるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="mind-state-words.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-1">1 開いた境</a>・<a href="mind-state-words.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-3">5 生きるもの全てとつながる</a></li></ul> | <ul class="cell-list"><li>信頼は、相手を変えようとせず、違いのまま尊ぶことに近いものとして受け取られるのかもしれない</li><li>確かめてから預けるものというより、別の存在でありながらつながっている、という感じの中に置かれるのかもしれない</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-クック＝グロイター（2013 年）は、信頼（trust）の語とその打ち消し（distrust）を、自己保護、自己保護と順応のあいだの規則志向、達成者、多元、戦略家の段階の説明で使っています。この表は、その記述を根拠に、「信頼」という語の受け取られ方を推測したものです。
-
-順応、専門家、構成への気づき、ユニティブの段階の説明には、信頼の語は出てきません。この四つの行は、その段階の、自分と他人の関わり方や、確かさの持ち方の記述を根拠にしました。根拠の列の頭にある面の名（自分と他人・統制と不確かさ など）が、どの特徴を根拠にしたかを示します。
-
-推測の列は、同じ行の根拠を信頼に当てた Claude の推測です。原典にこの形の表はありません。
-
-規則志向は、原典が自己保護と順応のあいだに置く段階です。段階の特徴では、その記述を順応の段階に入れています。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="らぶ" data-updated="2026-12-11" data-page="13" data-page-title="Love駆動開発と呼びたいもの β" data-rows="9" data-basis="26"><summary><span class="msw-head">「Love」の受け取られ方<span class="msw-meta">Love駆動開発と呼びたいもの β・9 段階・最終更新 2026-12-11</span></span></summary>
+<details class="msw-word" data-yomi="らぶ" data-updated="2026-12-12" data-page="13" data-page-title="Love駆動開発と呼びたいもの β" data-rows="9" data-basis="26"><summary><span class="msw-head">「Love」の受け取られ方<span class="msw-meta">Love駆動開発と呼びたいもの β・9 段階・最終更新 2026-12-12</span></span></summary>
 
 <div id="msw-word-love" data-peek-title="「Love」の受け取られ方">
 
@@ -547,6 +517,36 @@
 推測の列は、同じ行の根拠を Love の語に当てた Claude の推測です。原典にこの形の表はありません。表が見るのは、Love の語が読む人にどう受け取られうるかで、Love駆動開発が「Love と呼びたいもの」と書くものの定義ではありません。
 
 規則志向は、原典が自己保護と順応のあいだに置く段階です。段階の特徴では、その記述を順応の段階に入れています。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="りかいふさい" data-updated="2026-12-12" data-page="7" data-page-title="理解負債とは" data-rows="7" data-basis="9"><summary><span class="msw-head">「理解負債」の語の受け取られ方<span class="msw-meta">理解負債とは・7 段階・最終更新 2026-12-12</span></span></summary>
+
+<div id="msw-word-comprehension-debt-term" data-peek-title="「理解負債」の語の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="comprehension-debt-term.html">理解負債とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「理解負債」の語の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="mind-state-words.html#sf-self-protective-rules" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a></li></ul> | 理解負債の語は、罰を避けるために聞いておく注意として受け取られ、自分の得に関わるときだけ気にかけるものになるのかもしれない |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="mind-state-words.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules">14 規則を問わずに従う</a>・<a href="mind-state-words.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-instr">17 はっきりした指示を好む</a></li></ul> | 「理解しないまま使ってはいけない」という決まりとして、正しいか間違いかで受け取られ、どうすればよいかの指示を待つのかもしれない |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="mind-state-words.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-rules">13 唯一の正しいやり方</a></li></ul> | 手順（読み直し・試験・文書）を完璧にすれば無くせる欠陥として、自分のやり方の正しさで測る語に受け取られるのかもしれない |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="mind-state-words.html#sf-achiever-control" data-peek-remote data-peek-mark="sf-ach-control">18 統制できる度合いを高く見る</a></li></ul> | 測って統制できる指標や危険として受け取られ、どこまで管理できるかを高く見積もるのかもしれない |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="mind-state-words.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-rules">12 どの見方も等しい</a></li></ul> | 誰の理解を基準にするかで変わる語として受け取られ、何を負債と呼ぶかを決めにくいものになるのかもしれない |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="mind-state-words.html#sf-strategist-control" data-peek-remote data-peek-mark="sf-st-limits">19 統制できることの限界</a>・<a href="mind-state-words.html#sf-strategist-control" data-peek-remote data-peek-mark="sf-st-paradox">21 逆説と解けない問いを抱える</a></li></ul> | 統制しきれない限りと、無くしきれない逆説を含んだ見方として受け取られ、どの差を抱え、どの差を返すかを見極める道具になるのかもしれない |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">統制と不確かさ</span><a href="mind-state-words.html#sf-construct-aware-control" data-peek-remote data-peek-mark="sf-ca-uncert">13 行き渡った分からなさ</a></li></ul> | 理解の量を測って差を言えるという、語の前提そのものも問い直す対象として受け取られるのかもしれない |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述のうち、規則や正しさと、統制と不確かさの記述から、同じ行の推測の元にしたものです。括弧の中の面の分け方は、このサイトが付けました。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少ないため、戦略家までより暫定的だと書いています（p.74）。推測の列は、同じ行の根拠から、理解負債という名の付いた問題を人から聞いたときに、それが何として受け取られそうかを、このページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。
 
 </details>
 

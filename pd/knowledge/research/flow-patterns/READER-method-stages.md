@@ -161,7 +161,7 @@
 
 ### 決め方
 
-決め方では、スクラムの効き目のモデルが<a href="method-conditions.html#md-scrum-model" data-peek-remote>チームの自律</a>を要因に挙げ、事例研究は、<a href="method-conditions.html#md-scrum-autonomy" data-peek-remote>個人の自律とチームの自律がぶつかる所</a>を書いています。カネヴィンの<a href="method-conditions.html#md-cynefin-complex" data-peek-remote>混沌の領域</a>では、決める速さが先に来ます。関わる人とのあいだで、誰と・いつ・どんな形で合意を作り直すかは、総論の「<a href="method-design.html#関わる人とどう合意するか">関わる人と、どう合意するか</a>」で見ています。
+決め方では、スクラムの効き目のモデルが<a href="method-conditions.html#md-scrum-model" data-peek-remote>チームの自律</a>を要因に挙げ、事例研究は、<a href="method-conditions.html#md-scrum-autonomy" data-peek-remote>個人の自律とチームの自律がぶつかる所</a>を書いています。カネヴィンの<a href="method-conditions.html#md-cynefin-complex" data-peek-remote>混沌の領域</a>では、まず素早く動いて乱れを抑えます。関わる人とのあいだで、誰と・いつ・どんな形で合意を作り直すかは、総論の「<a href="method-design.html#関わる人とどう合意するか">関わる人と、どう合意するか</a>」で見ています。
 
 <!--WORD-TABLE:ms-kimekata-->
 
@@ -177,7 +177,7 @@
 
 <!--WORD-TABLE:ms-furikaeri-->
 
-ユニティブ（統合）の段階は、メンバーの多くを占めることが考えにくいので、表に入れていません。クック＝グロイターは、この段階の人が、目標に届くことに過剰な緊張を作らず、それが要る所での直接で力のある行為を許す一方、ほかの人からは、超然として目標に十分に関わっていないように見えることがある、と書きます（2013 年、p.88）。この記述から、このページは次のように読みます。メンバーの関わりを、目標への執着の量や会議での発言の量だけで測らないほうがよいかもしれません。
+ユニティブ（統合）の段階は、メンバーの多くを占めることが考えにくいので、表に入れていません。クック＝グロイターは、この段階の人が、目標に届くことに過剰な緊張を作らず、それが要る所での直接で力のある行為を許す一方、とくに専門家・達成者の段階の人からは、超然として、人々が重んじる目標や営みに十分に関わっていないように見えることがある、と書きます（2013 年、p.88）。この記述から、このページは次のように読みます。メンバーの関わりを、目標への執着の量や会議での発言の量だけで測らないほうがよいかもしれません。
 
 <details><summary>出典</summary>
 
