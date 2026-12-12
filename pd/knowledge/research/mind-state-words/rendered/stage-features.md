@@ -249,7 +249,7 @@
 
 - **組織**
     - <span class="sf-item" id="sf-ex-detail"><span class="sf-no">22</span><b>細部に目が向く</b>　自分の専門の分野で、いちばん新しい製品や手順を知っていることに自分を重ねる。細部に目が向くことが、管理職に上がった専門家がうまくいかないことの多い理由の一つで、部署や組織の全体と狙いが見えず、それに沿って優先順位を付けられない（p.37）</span>
-    - <span class="sf-item" id="sf-ex-org"><span class="sf-no">23</span><b>専門職が落ち着く段階</b>　技術者、技術官僚、官僚、各種の専門職が、この段階に落ち着く（p.39）</span>
+    - <span class="sf-item" id="sf-ex-org"><span class="sf-no">23</span><b>専門職の一部がなじむ段階</b>　技術者、技術官僚、官僚と、さまざまな専門職の一部が、この段階になじむ（p.39）</span>
     - <span class="sf-item" id="sf-ex-noq"><span class="sf-no">24</span><b>「私のするとおりにすれば大丈夫」</b>　根本の問いや複雑さに煩わされないので、明快で実利的な率い方をする。「私のするとおりにすれば大丈夫」（p.39）</span>
 
 </div>
@@ -334,7 +334,7 @@
 
 - **自分と他人**
     - <span class="sf-item" id="sf-pl-oth-2"><span class="sf-no">1</span><b>場面によって違うふるまい</b>　人が場面によって違ってふるまうことを見る（p.57）</span>
-    - <span class="sf-item" id="sf-pl-process"><span class="sf-no">2</span><b>成果から過程と関係へ</b>　関心は、成果から、過程と関係へ移る（p.57）</span>
+    - <span class="sf-item" id="sf-pl-process"><span class="sf-no">2</span><b>成果から過程と関係へ</b>　この段階の個人主義の現れ方では、関心は、成果から、過程と関係へ移る（p.57）</span>
     - <span class="sf-item" id="sf-pl-oth-3"><span class="sf-no">3</span><b>裁くことが少なくなる</b>　人を裁くことが少なくなる（p.58）</span>
     - <span class="sf-item" id="sf-pl-oth-4"><span class="sf-no">4</span><b>自分の見方も解釈の一つ</b>　自分の見方も解釈の一つと知り、人に押しつけたくない。多元が多い集団では、どの声にも場を作ることが多い。一方で、近しい人にも自分のようになってほしいと願う（p.59）</span>
     - <span class="sf-item" id="sf-pl-diff"><span class="sf-no">5</span><b>違いそのものが関心の中心</b>　違いそのものが関心の中心になり、合意した目標に届くために違いを「まとめる」ことで脇へ置く、ということをしなくなる（p.59）</span>
@@ -392,7 +392,7 @@
 <div class="sf-aspect" id="sf-pluralist-defense" data-peek-title="多元 › 防衛">
 
 - **防衛**
-    - <span class="sf-item" id="sf-pl-def"><span class="sf-no">24</span><b>皮肉と虚無</b>　極端な場合、「すべては相対的だ」と感じて寄る辺が無くなると、皮肉と虚無が、その感じから守る動きになりうる（p.58）</span>
+    - <span class="sf-item" id="sf-pl-def"><span class="sf-no">24</span><b>皮肉と虚無</b>　個人主義の現れ方の極端な場合、「すべては相対的だ」と感じて寄る辺が無くなると、皮肉と虚無が、その感じから守る動きになりうる（p.58）</span>
 
 </div>
 
@@ -453,7 +453,7 @@
 <div class="sf-aspect" id="sf-strategist-control" data-peek-title="戦略家 › 統制と不確かさ">
 
 - **統制と不確かさ**
-    - <span class="sf-item" id="sf-st-limits"><span class="sf-no">19</span><b>統制できることの限界</b>　自分が統制できることの限界を、ずっとよく知っている（p.64）</span>
+    - <span class="sf-item" id="sf-st-limits"><span class="sf-no">19</span><b>統制できることの限界</b>　達成者に比べ、自分が統制できることの限界を、ずっとよく知っている（p.64）</span>
     - <span class="sf-item" id="sf-st-design"><span class="sf-no">20</span><b>頼り合う二つの価値</b>　対立しながら頼り合う二つの価値に気を配ることが、複雑で長く続く解き方に要ることが多い。いちばん効き目があり健やかなデザインは、両方の極の知恵の面を育て、悪い面を小さくする（pp.66–67）</span>
     - <span class="sf-item" id="sf-st-paradox"><span class="sf-no">21</span><b>逆説と解けない問いを抱える</b>　逆説と解けない問いを、状況の見積もりの一部として抱える（p.71）</span>
 
@@ -518,7 +518,7 @@
 
 - **先の時間**
     - <span class="sf-item" id="sf-tm-ca"><span class="sf-no">10</span><b>時間も自我も構成物</b>　目的や直線の時間や自我まで、人が作った構成物だと気づく（p.73）</span>
-    - <span class="sf-item" id="sf-ca-seeds"><span class="sf-no">11</span><b>分からない種をまく</b>　芽が出るか分からない種をまくことも、することの一部（p.84）</span>
+    - <span class="sf-item" id="sf-ca-seeds"><span class="sf-no">11</span><b>分からない種をまく</b>　他者を支える場面では、成功や報いへの関心が薄く、芽が出るか分からない種をまくことも、することの一部（p.84）</span>
 
 </div>
 
@@ -552,7 +552,7 @@
 <div class="sf-aspect" id="sf-construct-aware-defense" data-peek-title="構成への気づき（Construct-aware／Ego-aware） › 防衛">
 
 - **防衛**
-    - <span class="sf-item" id="sf-ca-def"><span class="sf-no">21</span><b>昇華・ユーモア・括弧に入れる</b>　成熟したもの。昇華、敵意のないユーモア、括弧に入れる（p.84）</span>
+    - <span class="sf-item" id="sf-ca-def"><span class="sf-no">21</span><b>昇華・ユーモア・括弧に入れる</b>　Ego-aware の現れ方の人は、ふつう成熟したものを使う。昇華、敵意のないユーモア、括弧に入れる（p.84）</span>
 
 </div>
 
@@ -575,7 +575,7 @@
 - **自分と他人**
     - <span class="sf-item" id="sf-un-oth-1"><span class="sf-no">1</span><b>開いた境</b>　開いた境を持ち、それまでのどの意味づけも、思いやりと平静をもって見届ける。つながっている感じと、自分が別で独自である感じが、過度に張りつめずに経験される。相手の本質を尊び、相手が違っていることを求めない（p.87）</span>
     - <span class="sf-item" id="sf-un-oth-2"><span class="sf-no">2</span><b>求めない濃い関係</b>　発達や年齢に関わりなく、人と、求めない濃い関係を持つ（p.88）</span>
-    - <span class="sf-item" id="sf-un-aloof"><span class="sf-no">3</span><b>超然として見える</b>　ほかの人からは、超然として、目標に十分に関わっていないように見えることがある（p.88）</span>
+    - <span class="sf-item" id="sf-un-aloof"><span class="sf-no">3</span><b>超然として見える</b>　とくに専門家・達成者の段階の人からは、人々に共通する目標や関心に十分に関わらず、超然としているように見えることがある（p.88）</span>
     - <span class="sf-item" id="sf-un-catalyst"><span class="sf-no">4</span><b>人の生の触媒</b>　批判する人には見えにくいが、ユニティブの大人は、人の生を形づくる触媒として働くことが多い（p.88）</span>
     - <span class="sf-item" id="sf-un-oth-3"><span class="sf-no">5</span><b>生きるもの全てとつながる</b>　生きるもの全てが生き延び、意味をつかもうともがいていることで、人とつながっていると感じる。自分を別の存在と知りながら、生きるもの全てと自分を重ねる（p.89）</span>
     - <span class="sf-item" id="sf-un-lifework"><span class="sf-no">6</span><b>かけがえのない一生の仕事</b>　かけがえのない一生の仕事を、自分の独自さの表れであり、同時に人類と分かち合う営みの一部として、大事にする。意味をつくる責任は負うが、自分を、自分の魂のただ一人の主とは見ない（p.89）</span>

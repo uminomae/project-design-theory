@@ -134,6 +134,13 @@
         "date": "2026-12-02",
         "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "version": "1.019"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-12",
+        "commit": "936554b472d40c4bcc60824be58daac657e47f19",
+        "version": "1.028",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "decision-making.html": [
@@ -188,6 +195,22 @@
         "date": "2026-12-02",
         "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
         "version": "1.015"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-12",
+        "commit": "936554b472d40c4bcc60824be58daac657e47f19",
+        "version": "1.024",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "emotion-history.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-12",
+        "commit": "6c9921eb4d3fa69d9661d3c37d2d56c796ad909e",
+        "version": "1.003",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "emotion.html": [
@@ -305,6 +328,13 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.005"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-12",
+        "commit": "d70f6a265f0af5960e2cbde08ae214b62cce5dcc",
+        "version": "1.014",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "intelligence-structure.html": [
@@ -496,6 +526,15 @@
         "version": "1.003"
       }
     ],
+    "method-stages.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-12",
+        "commit": "43ad83d8ea0eb3c371c361b7c9a29fb2802d677a",
+        "version": "1.023",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "mind-state-words.html": [
       {
         "kind": "ai",
@@ -622,6 +661,13 @@
         "version": "1.076",
         "note": "プロジェクトデザイン概論の章として",
         "reviewed_page": "susumekata.html"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-12",
+        "commit": "43ad83d8ea0eb3c371c361b7c9a29fb2802d677a",
+        "version": "1.003",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "project.html": [
@@ -633,6 +679,13 @@
         "version": "1.076",
         "note": "プロジェクトデザイン概論の章として",
         "reviewed_page": "susumekata.html"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-12",
+        "commit": "43ad83d8ea0eb3c371c361b7c9a29fb2802d677a",
+        "version": "1.005",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "psyche-asis.html": [
@@ -658,6 +711,13 @@
         "date": "2026-12-04",
         "commit": "2a673df73de6ff511de1b8416db57d1fa7ef7c65",
         "version": "1.011"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-12",
+        "commit": "43ad83d8ea0eb3c371c361b7c9a29fb2802d677a",
+        "version": "1.028",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "psychological-well-being.html": [
@@ -694,6 +754,15 @@
         "date": "2026-12-01",
         "commit": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
         "version": "1.007"
+      }
+    ],
+    "self-other-boundary.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-12",
+        "commit": "43ad83d8ea0eb3c371c361b7c9a29fb2802d677a",
+        "version": "1.006",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "self-realization.html": [

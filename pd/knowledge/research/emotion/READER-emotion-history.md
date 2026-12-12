@@ -8,7 +8,7 @@
 
 ## 魂の動きとしての情念 — デカルト
 
-<a id="emo-descartes"></a>体と感じのつながりは、心理学より前から問われてきました。哲学者ルネ・デカルトは、1649 年の『情念論』で、情念（passions）を定めました。情念は、魂の知覚、感じ、あるいは魂の動き（émotions）で、とくに魂そのものに関わるものです。精気（体の中を動くとされた、とても細かな流れ）のある動きによって、引き起こされ、保たれ、強められます。
+<a id="emo-descartes"></a>体と感じのつながりは、心理学より前から問われてきました。哲学者ルネ・デカルトは、1649 年の『情念論』で、情念（passions）を定めました。情念は、魂の知覚、感じ、あるいは魂の動き（émotions）で、とくに魂そのものに関わるものです。精気（血のいちばん細かな部分からなり、体の中をとても速く動くとされた、とても小さな物体）のある動きによって、引き起こされ、保たれ、強められます。
 
 デカルトは、情念を、外のもの（匂い・音・色）に関わる感じや、自分の体（飢え・渇き・痛み）に関わる感じと分けました。魂が自分で起こす意志とも分けています。また、単純で元になる情念は六つだけで、驚き（admiration）・愛・憎しみ・欲望・喜び・悲しみだと書きました。ほかの情念は、この六つが組み合わさったものか、その種類だ、という見方です。
 
@@ -22,8 +22,8 @@
 
 <a id="emo-darwin"></a>博物学者チャールズ・ダーウィンは、1872 年の『人及び動物の表情について』で、人と動物が感情を表すときの顔や体の動きを調べました。思わずしてしまう表情や身振りの多くは、三つの原理で説明できる、と書いています。
 
-1. 役に立つ習慣が結びつくこと。ある心の状態で役に立った動きは、くり返されて習慣になり、同じ心の状態になると、もう役に立たなくても、その動きが出る。
-2. 反対のこと。ある心の状態に決まった動きがあると、それと正反対の心の状態では、役に立たなくても、正反対の動きが思わず出る。
+1. 役に立つ習慣が結びつくこと。ある心の状態で役に立った動きは、くり返されて習慣になり、同じ心の状態になると、もう役に立たなくても、その動きが出やすい。
+2. 反対のこと。ある心の状態に決まった動きがあると、それと正反対の心の状態では、役に立たなくても、正反対の動きが思わず出る傾向がある。
 3. 神経の仕組みによる、じかの働き。強く興奮すると、意志によらず、ある程度は習慣にもよらずに、体に表れる（震え・汗など）。
 
 ダーウィンは、世界の各地にいる人に質問の紙を送り、同じ心の状態は、世界中でとてもよく似た形で表される、と書きました。同じ表情が、遠く離れた人々で同じ感情を表すなら、それは生まれつきのものだろう、と推し量っています。表情を外に出すと感情は強まり、抑えると和らぐ、とも書きました。
@@ -54,7 +54,7 @@
 
 <details><summary>出典</summary>
 
-出典：[James, W. (1884)](https://doi.org/10.1093/mind/os-IX.34.188) "What is an emotion?", *Mind* 9(34):188–205（[ヨーク大学のクリストファー・グリーンの古典の集成 Classics in the History of Psychology の写し](http://psychclassics.yorku.ca/James/emotion.htm)で本文照合済。pp.189–190）／James, W. (1890) *The Principles of Psychology*, Vol. 2, Ch. 25 "The Emotions"（[同じ集成の写し](http://psychclassics.yorku.ca/James/Principles/prin25.htm)で本文照合済。p.449）／Lange, C. G. (1885) *Om Sindsbevægelser*（デンマーク語の原著。参照したのは、1887 年のドイツ語訳から Rand が英訳した抜粋 "The Mechanism of the Emotions"、Rand, B. (Ed.) (1912) *The Classical Psychologists*, pp.672–684。[同じ集成の写し](http://psychclassics.yorku.ca/Lange/)で本文照合済。pp.673・675）。訳は Claude。
+出典：[James, W. (1884)](https://doi.org/10.1093/mind/os-IX.34.188) "What is an emotion?", *Mind* 9(34):188–205（[ヨーク大学のクリストファー・グリーンの古典の集成 Classics in the History of Psychology の写し](http://psychclassics.yorku.ca/James/emotion.htm)で本文照合済。pp.189–190・193）／James, W. (1890) *The Principles of Psychology*, Vol. 2, Ch. 25 "The Emotions"（[同じ集成の写し](http://psychclassics.yorku.ca/James/Principles/prin25.htm)で本文照合済。p.449）／Lange, C. G. (1885) *Om Sindsbevægelser*（デンマーク語の原著。参照したのは、1887 年のドイツ語訳から Rand が英訳した抜粋 "The Mechanism of the Emotions"、Rand, B. (Ed.) (1912) *The Classical Psychologists*, pp.672–684。[同じ集成の写し](http://psychclassics.yorku.ca/Lange/)で本文照合済。pp.673・675）。訳は Claude。
 
 </details>
 
@@ -62,7 +62,7 @@
 
 <a id="emo-wundt"></a>心理学者ヴィルヘルム・ヴントは、1897 年に英訳の出た『心理学概論』で、単純な感じには三つの主な向きがある、と書きました。快と不快、興奮と鎮静、緊張と弛緩です。一つの具体的な感じは、三つの向きの全部に属することも、二つや一つだけに属することもある、とします。
 
-ヴントは、感じが時間の中で続いて一つのまとまった過程になり、一つの感じよりも強く人を動かすとき、それを情動（emotion）と呼びました。感じと情動のあいだに、はっきりした境目は無い、とも書いています。喜び・不安・怒りといった名は、一つ一つの過程の名でなく、共通の特徴でまとめた類の名だ、という見方です。
+ヴントは、感じが時間の中で続いて一つのまとまった過程になったものを情動（emotion）と呼び、それはふつう一つの感じより強く人を動かす、と書きました。感じと情動のあいだに、はっきりした境目は無い、とも書いています。喜び・不安・怒りといった名は、一つ一つの過程の名でなく、共通の特徴でまとめた類の名だ、という見方です。
 
 快と不快、興奮と鎮静の向きは、のちのラッセルの円環の二つの軸にも出てきます。
 
@@ -72,7 +72,7 @@
 
 </details>
 
-## 体の変化だけでは、感情は分けられない — キャノン
+## 内臓の変化だけでは、感情は分けられない — キャノン
 
 <a id="emo-cannon"></a>生理学者ウォルター・キャノンは、1927 年に、ジェームズ＝ランゲ説を生理学の事実から見直す論文を書きました。体の内側の臓器（内臓）の変化を、感情のもとと見ることに、五つの点から疑問を出しています。
 
@@ -108,13 +108,13 @@
 
 <details><summary>詳しく — 確かめた実験の組み立て</summary>
 
-確かめるために、二人は実験をしました。視力の薬と告げてアドレナリンを打ち、体に起きる変化を正しく伝える組、伝えない組、違って伝える組に分けました。比べるために、食塩水を打つ組も置きました。同じ部屋にいる人（実験の協力者）が浮かれてみせる場と、怒ってみせる場があり、違って伝える組は浮かれる場にだけ置かれました。組と場を合わせて、七つの条件です。
+確かめるために、二人は実験をしました。視力の薬と告げてアドレナリンを打ち、体に起きる変化を正しく伝える組、伝えずに副作用は無いと告げる組、違って伝える組に分けました。比べるために、食塩水を打つ組も置きました。同じ部屋にいる人（実験の協力者）が浮かれてみせる場と、怒ってみせる場があり、違って伝える組は浮かれる場にだけ置かれました。組と場を合わせて、七つの条件です。
 
 </details>
 
 <details><summary>出典</summary>
 
-出典：[Schachter, S. & Singer, J. E. (1962)](https://doi.org/10.1037/h0046234) "Cognitive, social, and physiological determinants of emotional state", *Psychological Review* 69(5):379–399（イタリアのバーリ大学の教員の授業の頁にある[写し](https://www.uniba.it/it/docenti/curci-antonietta/attivita-didattica/metodologia-della-ricerca-psicologia/articolo-metodologia-della-ricerca-schachter-singer-1962/@@download/file/Schachter%20&%20Singer.pdf)〔出版社の版の写し〕で本文照合済。二つの要因は p.380、三つの命題は pp.381–382 と p.398、実験の組み立ては pp.382–383）。訳は Claude。
+出典：[Schachter, S. & Singer, J. E. (1962)](https://doi.org/10.1037/h0046234) "Cognitive, social, and physiological determinants of emotional state", *Psychological Review* 69(5):379–399（イタリアのバーリ大学の教員の授業の頁にある[写し](https://www.uniba.it/it/docenti/curci-antonietta/attivita-didattica/metodologia-della-ricerca-psicologia/articolo-metodologia-della-ricerca-schachter-singer-1962/@@download/file/Schachter%20&%20Singer.pdf)〔出版社の版の写し〕で本文照合済。二つの要因は p.380、三つの命題は pp.381–382 と p.398、実験の組み立ては pp.382–386。七つの条件は pp.385–386）。訳は Claude。
 
 </details>
 
@@ -171,13 +171,13 @@
 
 <a id="emo-culture"></a>心理学者の北山忍、バチャ・メスキータ、唐澤真弓は、2006 年に、文化が、どの感情を経験しやすいかを形づくる、という見方を確かめました。日本の文化は、人と結びつく感情（親しみ・負い目など）を、北アメリカの文化は、人から離れて自分を立てる感情（誇り・怒りなど）を促す、という仮説です。
 
-日本とアメリカの大学生に答えてもらうと、日本の人は、人と結びつく感情を、離れる感情より強く感じたと答え、アメリカの人は、その逆でした。
+日本とアメリカの大学生に答えてもらうと、感情と場面の快・不快が合うときに、日本の人は、人と結びつく感情を、離れる感情より強く感じたと答え、アメリカの人は、その逆に傾きました。
 
 <details><summary>詳しく — 確かめ方と、良い気持ちとの結びつき</summary>
 
-一つ目の研究では、日本の大学生 38 人とアメリカの大学生 49 人が、14 日続けて、その日いちばん感情の動いた出来事を思い出し、27 の感情をどれだけ強く感じたかを答えました。二つ目の研究では、思い出す出来事の違いのせいでないかを確かめるため、22 の決まった場面（21 は両方の国で同じ）について答えてもらいました。
+一つ目の研究では、日本の大学生 38 人とアメリカの大学生 49 人に、14 日続けて、その日いちばん感情の動いた出来事を思い出し、27 の感情をどれだけ強く感じたかを答えるよう頼みました。二つ目の研究では、思い出す出来事の違いのせいでないかを確かめるため、22 の種類の場面（21 は両方の国で同じ）それぞれについて、自分のいちばん最近の出来事を思い出して答えてもらいました。
 
-全体の良い気持ちとの結びつきは、日本の人では人と結びつく良い感情と強く、アメリカの人では離れる感情と強い傾向がありました。どちらの研究も、本人が答えた感じの強さで測っています。
+全体の良い気持ちとの結びつきは、日本の人では人と結びつく良い感情と強く、アメリカの人では離れる良い感情と強い傾向がありました。どちらの研究も、本人が答えた感じの強さで測っています。
 
 </details>
 
@@ -231,7 +231,7 @@
 
 <details><summary>出典</summary>
 
-出典：[Damasio, A. R. (1996)](https://doi.org/10.1098/rstb.1996.0125) "The somatic marker hypothesis and the possible functions of the prefrontal cortex", *Philosophical Transactions of the Royal Society B* 351:1413–1420（出版社の版の Wayback の記録で本文照合済。pp.1413–1418）／[Maia, T. V. & McClelland, J. L. (2004)](https://doi.org/10.1073/pnas.0406666101) "A reexamination of the evidence for the somatic marker hypothesis: What participants really know in the Iowa gambling task", *PNAS* 101(45):16075–16080（[出版社の版の Wayback の記録](https://web.archive.org/web/20231017013253/https://www.pnas.org/doi/pdf/10.1073/pnas.0406666101)で本文照合済。pp.16075・16079）。訳は Claude。
+出典：[Damasio, A. R. (1996)](https://doi.org/10.1098/rstb.1996.0125) "The somatic marker hypothesis and the possible functions of the prefrontal cortex", *Philosophical Transactions of the Royal Society B* 351:1413–1420（[出版社の版の Wayback の記録](https://web.archive.org/web/20191026202246/https://royalsocietypublishing.org/doi/pdf/10.1098/rstb.1996.0125)で本文照合済。pp.1413–1418）／[Maia, T. V. & McClelland, J. L. (2004)](https://doi.org/10.1073/pnas.0406666101) "A reexamination of the evidence for the somatic marker hypothesis: What participants really know in the Iowa gambling task", *PNAS* 101(45):16075–16080（[出版社の版の Wayback の記録](https://web.archive.org/web/20231017013253/https://www.pnas.org/doi/pdf/10.1073/pnas.0406666101)で本文照合済。pp.16075・16079）。訳は Claude。
 
 </details>
 
@@ -257,7 +257,7 @@
 
 <a id="emo-words"></a>ここまでの見方は、「感情」という同じ語で、少しずつ違うものを指してきました。体と脳の状態、感じられる気持ち、怒りや悲しみという言葉の概念です。近年は、これらを分けて書くことが求められています。
 
-神経科学者ラルフ・アドルフスは、感情の状態（脳と体の働きの状態）、その意識された経験（気持ち）、感情の概念、の三つを分けるよう求めました。神経科学者ジョセフ・ルドゥーは、脅威に応じて体を守る回路の働きと、意識される恐れの感じとを分けます。回路は感じに間接に寄与するが、回路の働きそのものは恐れではない、と書きました。こうした回路に関わる感じは、回路の働きや、それが起こした体全体の状態を意識が見つけ、評価し、名づけたときに起きる、という見方です。
+神経科学者ラルフ・アドルフスは、感情の状態（脳と体の働きの状態）、その意識された経験（気持ち）、感情の概念、の三つを分けるよう求めました。神経科学者ジョセフ・ルドゥーは、脅威に応じて体を守る回路の働きと、意識される恐れの感じとを分けます。ブラウンとの 2017 年の論文では、回路は感じに間接に寄与するが、回路の働きそのものは恐れではない、と書きました。こうした回路に関わる感じは、回路の働きや、それが起こした体全体の状態を意識が見つけ、評価し、名づけたときに起きる、という見方です。
 
 <details><summary>出典</summary>
 

@@ -11,7 +11,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトマネジメントとは、何でしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-専門の団体と方法論の持ち主（PMI・APM・AXELOS・P2M）の定義を並べると、届く先は、プロジェクトの要求や目的を、合意した条件の中で満たすことと書かれています。分かれるのは、何を当てるかです。知識・技能・道具・技法やプロセス・方法を当てると書く定義と、計画し、任せ、見守り、関わる人の意欲を引き出す働きや、チームを組んで成果を得る実践の能力を書く定義があります。進め方は一つに決まっておらず、プロジェクトに合わせて選び、仕立てるものだ、と PMI・APM・AXELOS は書いています。このページは、それを受けて、プロジェクトマネジメントを次のように一旦定義します。
+専門の団体と方法論の持ち主の定義（PMI・APM・AXELOS と、PMAJ が広める P2M）を並べると、届く先は、どれも、プロジェクトの要求や目的を満たすことです。合意した条件の中で、と書くのは APM です。分かれるのは、何を当てるかです。知識・技能・道具・技法やプロセス・方法を当てると書く定義と、計画し、任せ、見守り、関わる人の意欲を引き出す働きや、チームを組んで成果を得る実践の能力を書く定義があります。進め方は一つに決まっておらず、プロジェクトに合わせて選び、仕立てるものだ、と PMI・APM・AXELOS は書いています。このページは、それを受けて、プロジェクトマネジメントを次のように一旦定義します。
 </div>
 
 <p class="reader-lead" id="pm-definition"><span class="reader-lead__label">一旦の定義</span>プロジェクトマネジメントとは、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みです。</p>
@@ -69,7 +69,7 @@ APM の頁は、この定義を知識体系（APM Body of Knowledge）第 8 版�
 
 <p class="ps-def-head"><strong>AXELOS の解説の頁</strong>：プロジェクトのあらゆる面を計画し、任せ、見守り、制御し、関わる人の意欲を引き出して、プロジェクトの目的を達成すること。</p>
 
-原文は "Project management involves the planning, delegating, monitoring and controlling of all aspects of the project, and motivating those involved to achieve the project objectives." です。同じ頁は、その前に、新しい取り組みや変化を組織の中で始め、計画し、実行し、管理するための、決まったプロセスと原則を当てる専門の領域だ、とも書いています。管理する面には、時間・費用・範囲・品質・リスク・ベネフィット・持続可能性を挙げています。PRINCE2（2017 年版）の用語集も、ほぼ同じ言い方で、時間・費用・品質・範囲・ベネフィット・リスクの見込みの中で目的を達成すること、と書いています（原文は "The planning, delegating, monitoring and control of all aspects of the project, and the motivation of those involved, to achieve the project objectives within the expected performance targets for time, cost, quality, scope, benefits and risk."）。
+原文は "Project management involves the planning, delegating, monitoring and controlling of all aspects of the project, and motivating those involved to achieve the project objectives." です。同じ頁は、その前に、新しい取り組みや変化を組織の中で始め、計画し、実行し、管理するための、決まったプロセスと原則を当てる専門の領域だ、とも書いています。管理する面には、時間・費用・範囲・品質・リスク・ベネフィット・持続可能性を挙げています。PRINCE2（2017 年版）の用語集も、ほぼ同じ言い方で、時間・費用・品質・範囲・ベネフィット・リスクについて期待される目標の中で目的を達成すること、と書いています（原文は "The planning, delegating, monitoring and control of all aspects of the project, and the motivation of those involved, to achieve the project objectives within the expected performance targets for time, cost, quality, scope, benefits and risk."）。
 
 出典：AXELOS「What is Project Management?」（AXELOS は PRINCE2 を持つ会社で、2021 年に PeopleCert が買収した。今の PRINCE2 の版は PeopleCert が案内している。[Wayback の 2024-02-22 の記録](https://web.archive.org/web/20240222021124/https://www.axelos.com/certifications/prince2/what-is-project-management#:~:text=Project%20management%20involves)で本文を確認）／AXELOS「PRINCE2 2017 Glossary」（[AXELOS のサイトに置かれていた PDF の Wayback の記録](https://web.archive.org/web/20190410083024/https://www.axelos.com/getmedia/cdd7695c-9895-4d15-8f3f-2a014a231303/PRINCE2-2017-Glossary.aspx)で本文を確認。project management の項は p.12）。
 
@@ -93,13 +93,13 @@ PMI・APM・AXELOS は、どれも、進め方は一つに決まっておらず�
 
 **APM**<br>プロジェクトの流れ（ライフサイクル）の型として、段階を順に進める直線型（ウォーターフォール）、利用者の声を受けて段階を繰り返す反復型（アジャイル）、型の要素を合わせて新しい型をつくる組み合わせ型（ハイブリッド）を挙げ、ほかに、小さな納入を重ねて目指す状態に近づく増分型と、利用者の声を受けて大きな移り変わりを重ねる進化型も挙げています。組み合わせの例は、不確かさのいちばん大きい初めの要求の把握に反復型を使い、そのあとの展開に増分型や順に進める型を使うことです。どれを使うかは、求める成果と、見込まれる不確かさ・新しさ・どこまでリスクを取るかによる、と書いています。どこにでも通じる最善の進め方は無く、実際には、型の特徴を組み合わせることが多い、とも書いています。
 
-**AXELOS**<br>方法論 PRINCE2 の原則の一つに、プロジェクトの環境に合わせて仕立てること（Tailor to suit the project environment）を置いています。2017 年の改訂を説明した AXELOS の記事は、仕立てるとは、好きな所だけを選んで使うことではなく、PRINCE2 をプロジェクトの複雑さに合わせて整えることだ、としています。手引きの本体は、プロジェクトの環境・規模・複雑さ・重要さ・チームの力量・リスクに合わせて、使う方法そのものと、管理の仕方（報告やレビューの頻度と形式など）を整えることを、仕立ての目的に挙げています。
+**AXELOS**<br>方法論 PRINCE2 の原則の一つに、プロジェクトの環境に合わせて仕立てること（Tailor to suit the project environment）を置いています。2017 年の改訂を説明した AXELOS の記事は、仕立てるとは、好きな所だけを選んで使うことではなく、PRINCE2 をプロジェクトの複雑さに合わせて整えることだ、としています。手引きの本体は、プロジェクトの環境・規模・複雑さ・重要さ・チームの力量・リスクに合わせて、使う方法そのものと、管理の仕方（報告やレビューの頻度と、どこまで正式に行うかなど）を整えることを、仕立ての目的に挙げています。
 
 </div>
 
 <details><summary>出典（進め方の選び方）</summary>
 
-出典：PMI「What is Project Management?」（[Wayback の 2026-10-30 の記録](https://web.archive.org/web/20261030212850/https://www.pmi.org/about/what-is-project-management)で本文を確認。進め方の節の "each one needs to be tailored according to its unique needs" と "one of three primary approaches"、予測型・適応型・組み合わせの型の段）／PMI「PMBOK Guide」の紹介の頁（[Wayback の 2021-10-01 の記録](https://web.archive.org/web/20211001193133/https://www.pmi.org/pmbok-guide-standards/foundational/pmbok)。"12 principles of project management and eight project performance domains"、"an entire section devoted to tailoring the development approach and processes"）。PMBOK ガイドの本文は有料で、このページでは確かめていません。
+出典：PMI「What is Project Management?」（[Wayback の 2026-10-30 の記録](https://web.archive.org/web/20261030212850/https://www.pmi.org/about/what-is-project-management)で本文を確認。進め方の節の "each one needs to be tailored according to its unique needs" と "one of three primary approaches"、予測型・適応型・組み合わせの型の段）／PMI「PMBOK Guide」の紹介の頁（[Wayback の 2021-10-01 の記録](https://web.archive.org/web/20211001193133/https://www.pmi.org/pmbok-guide-standards/foundational/pmbok)。"12 principles of project management and eight project performance domains"、"an entire section devoted to tailoring the development approach and processes"）。PMBOK ガイドの本文は販売されているもので（PMI の会員は PDF を追加の費用なしで入手できる）、このページでは確かめていません。
 
 APM「What is a project management life cycle?」（[APM の公式の頁](https://www.apm.org.uk/resources/what-is-project-management/what-is-a-life-cycle/)で本文を確認。2026-12-04 に開いた。"Linear (waterfall) life cycles"・"Iterative (agile) life cycles"・"Hybrid life cycles" の段と、"depending on the desired outputs, benefits and outcomes and the expected uncertainty, novelty and risk appetite"、"There is no universal best approach"）。
 
