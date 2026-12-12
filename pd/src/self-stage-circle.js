@@ -14,7 +14,7 @@
   var SCRIPT = document.currentScript;
   var DATA_URL = new URL('../reader/self-stage-circle.json', SCRIPT ? SCRIPT.src : location.href).href;
   var VIEW_3D_URL = new URL('./self-stage-circle-3d.js', SCRIPT ? SCRIPT.src : location.href).href;
-  var STAGES, RINGS, AROUND, AXES, DEFAULT, TIMELINE, LINKS;
+  var STAGES, RINGS, AROUND, AXES, DEFAULT, TIMELINE, LINKS, C, LEGEND, ACT;
 
   function load(d) {
     STAGES = d.stages;
@@ -22,6 +22,10 @@
     RINGS = d.rings.map(function (g) { return [g.name, g.words]; });
     AROUND = d.around.map(function (z) { return [z.angle, z.word]; });
     AXES = d.axes;
+    /* 色・凡例・能動と受動と Falling の札も JSON から読む（デザインフローの円に重ねた図と同じ正本にする・2026-12-12） */
+    C = d.colors;
+    LEGEND = d.legend.map(function (z) { return [z.text, C[z.color]]; });
+    ACT = d.actions;
     /* 図の中のリンク（JSON の links）。行き先は JSON の置き場から引き、図を埋めたページ自身は外す（2026-12-09） */
     LINKS = (d.links || []).map(function (k) { return { label: k.label, href: new URL(k.href, DATA_URL).href }; })
       .filter(function (k) { return new URL(k.href).pathname !== location.pathname; });
@@ -114,32 +118,32 @@
       function endLayer() { if (has3D) o += '</g>'; }
       startLayer('axes');
       /* 軸 */
-      o += '<path d="M-235 0H235" stroke="#17211f"/>' + head([235, 0], [200, 0], '#17211f');
-      o += '<path d="M0 225V-170" stroke="#17211f"/><path d="M0 -170V-235" stroke="#17211f" stroke-dasharray="3 5"/>' + head([0, -235], [0, -200], '#17211f');
-      o += '<path d="M-60 -170H60" stroke="#17211f" stroke-width="2"/>';
+      o += '<path d="M-235 0H235" stroke="' + C.line + '"/>' + head([235, 0], [200, 0], C.line);
+      o += '<path d="M0 225V-170" stroke="' + C.line + '"/><path d="M0 -170V-235" stroke="' + C.line + '" stroke-dasharray="3 5"/>' + head([0, -235], [0, -200], C.line);
+      o += '<path d="M-60 -170H60" stroke="' + C.line + '" stroke-width="2"/>';
       AROUND.forEach(function (z) {
         var q = P(z[0], R + 115);
         o += '<text x="' + f1(q[0]) + '" y="' + f1(q[1] + 5) + '" text-anchor="middle" class="ssc-around">' + z[1] + '</text>';
       });
-      o += arc(-180, Math.max(f, -180), R, '#c9d1ce', 3) + arc(y, 180, R, '#c9d1ce', 3);
+      o += arc(-180, Math.max(f, -180), R, C.quiet, 3) + arc(y, 180, R, C.quiet, 3);
       endLayer();
       /* 前の段階を含む（0 から φ まで）・同一化する相手・持つこと（図 1−13 の値） */
       startLayer('relations');
-      if (cur.includes_previous && f > 0) o += arc(0, f, R, '#cfa6ee', 5);
+      if (cur.includes_previous && f > 0) o += arc(0, f, R, C.previous, 5);
       var idn = cur.identify;
-      if (idn) o += arc(idn.from, idn.to, R + 12, '#00a0a8', 6, idn.kind === 'bounded' || idn.kind === 'joined' ? '' : DASH);
+      if (idn) o += arc(idn.from, idn.to, R + 12, C.identify, 6, idn.kind === 'bounded' || idn.kind === 'joined' ? '' : DASH);
       var own = cur.own;
-      if (own) o += arc(own.from, own.to, R + 24, '#7a4a1e', 3, own.style === 'non-possessive' ? DASH : '');
+      if (own) o += arc(own.from, own.to, R + 24, C.own, 3, own.style === 'non-possessive' ? DASH : '');
       endLayer();
       startLayer('being');
-      o += arc(cur.being[1], j, R - 16, '#f0b400', 8);
+      o += arc(cur.being[1], j, R - 16, C.being, 8);
       endLayer();
       startLayer('self');
       var gaps = GAPS[cur.self_form] || [], dashed = cur.self_form === 'mixed' || cur.self_form === 'flowing';
       for (var g = 0; g < 24; g++) {
         if (gaps.indexOf(g) >= 0 || (dashed && g % 2)) continue;
         var d = (y - f) / 24, g1 = P(f + g * d), g2 = P(f + (g + 1) * d + .15);
-        o += '<path d="M' + f1(g1[0]) + ' ' + f1(g1[1]) + 'L' + f1(g2[0]) + ' ' + f1(g2[1]) + '" stroke="#8e2fc9" stroke-width="10" stroke-opacity="' +
+        o += '<path d="M' + f1(g1[0]) + ' ' + f1(g1[1]) + 'L' + f1(g2[0]) + ' ' + f1(g2[1]) + '" stroke="' + C.self + '" stroke-width="10" stroke-opacity="' +
           (.15 + .85 * Math.sin(Math.PI * (g + .5) / 24)).toFixed(2) + '"/>';
       }
       endLayer();
@@ -152,44 +156,41 @@
       o += tx([-8, -250], AXES.vertical.top[0], 'end', 0, 0, B) + tx([-8, -228], AXES.vertical.top[1], 'end', 0, 0, B);
       o += tx([-8, 222], AXES.vertical.bottom[0], 'end', 0, 0, B) + tx([-8, 244], AXES.vertical.bottom[1], 'end', 0, 0, B);
       var q = P(f), l = P(f, R + 18);
-      o += '<circle cx="' + f1(q[0]) + '" cy="' + f1(q[1]) + '" r="7" fill="#17211f"/>' + tx([l[0], l[1] + 5], '境目 φ', l[0] < 0 ? 'end' : 'start');
+      o += '<circle cx="' + f1(q[0]) + '" cy="' + f1(q[1]) + '" r="7" fill="' + C.line + '"/>' + tx([l[0], l[1] + 5], '境目 φ', l[0] < 0 ? 'end' : 'start');
       var q2 = P(y), l2 = P(y, R + 18);
-      o += '<circle cx="' + f1(q2[0]) + '" cy="' + f1(q2[1]) + '" r="7" fill="#17211f"/>' + tx([l2[0], l2[1] + 5], '境目 ψ', l2[0] < 0 ? 'end' : 'start');
+      o += '<circle cx="' + f1(q2[0]) + '" cy="' + f1(q2[1]) + '" r="7" fill="' + C.line + '"/>' + tx([l2[0], l2[1] + 5], '境目 ψ', l2[0] < 0 ? 'end' : 'start');
       endLayer();
       startLayer('legend');
-      [['紫の帯：自己（境目 φ から境目 ψ まで）', '#8e2fc9'], ['　破線：混ざる・流れる／切れ目：二面・複数', '#8e2fc9'],
-        ['黄の線：Being（対象化できる範囲）', '#a87b00'], ['赤の線：Falling。円の上から自己へ向かう', '#e00020'],
-        ['青緑の線：同一化・境目の例（破線：混ざる・開く）', '#00848b'], ['茶の線：持つことの例（破線：所有しない愛）', '#7a4a1e'],
-        ['淡い紫の線：前の段階を含む', '#a77bd0']].forEach(function (z, i) {
+      LEGEND.forEach(function (z, i) {
         o += tx([80, 300 + i * 22], z[0], 'start', z[1]);
       });
       LINKS.forEach(function (k, i) {
-        o += '<a class="ssc__link" href="' + k.href + '">' + tx([80, 466 + i * 26], k.label, 'start', '#1f7a4d', 0, ' text-decoration="underline" font-weight="700" font-size="19"') + '</a>';
+        o += '<a class="ssc__link" href="' + k.href + '">' + tx([80, 466 + i * 26], k.label, 'start', C.link, 0, ' text-decoration="underline" font-weight="700" font-size="19"') + '</a>';
       });
       endLayer();
       var sp = y - f;
       startLayer('action');
-      o += ev(f + sp * .15, f - 35, '能動＝Doing', '#1a8f3c', 'a') + ev(f - 80, f + sp * .45, '受動', '#1f5fd0', 'p');
+      o += ev(f + sp * .15, f - 35, ACT.active.label, C[ACT.active.color], 'a') + ev(f - 80, f + sp * .45, ACT.passive.label, C[ACT.passive.color], 'p');
       endLayer();
       startLayer('falling');
-      var Bf = P(f + (y - f) * .8, R - 30), A = P(180, R - 6), C = P((f + y) / 2 + 40, R - 150);
+      var Bf = P(f + (y - f) * .8, R - 30), A = P(180, R - 6), Cq = P((f + y) / 2 + 40, R - 150);
       /* Falling はどの線よりも太く（pjdhiro 2026-12-02：3 倍） */
-      o += curve(A, C, Bf, '#e00020', 16);
-      o += tx([.25 * A[0] + .5 * C[0] + .25 * Bf[0] - 10, .25 * A[1] + .5 * C[1] + .25 * Bf[1]], 'Falling', 'end', '#e00020');
+      o += curve(A, Cq, Bf, C[ACT.falling.color], 16);
+      o += tx([.25 * A[0] + .5 * Cq[0] + .25 * Bf[0] - 10, .25 * A[1] + .5 * Cq[1] + .25 * Bf[1]], ACT.falling.label, 'end', C[ACT.falling.color]);
       endLayer();
       /* 四つの輪：−i から i までを十二の枠に割り、1〜6 を 0°〜150° に置く。6 の語は 6.5 の枠の真ん中（Claude の置き方） */
       RINGS.forEach(function (gr, ri) {
         startLayer('ring-' + ri);
         var rr = R + 178 + ri * 40, nn = gr[1].length, NS = 12;
-        o += arc(0, 180, rr, '#b9c3bf', 14, ' stroke-opacity="0.35" stroke-linecap="round"');
-        o += arc(180 * S / NS, 180 * (S === 9 ? 12 : S + 1) / NS, rr, '#a01c6c', 14, ' stroke-opacity="0.25"');
+        o += arc(0, 180, rr, C.ring, 14, ' stroke-opacity="0.35" stroke-linecap="round"');
+        o += arc(180 * S / NS, 180 * (S === 9 ? 12 : S + 1) / NS, rr, C.ring_on, 14, ' stroke-opacity="0.25"');
         gr[1].forEach(function (word, wi) {
           var t = 180 * (wi === 9 ? 10.5 : wi + .5) / NS, p = P(t, rr), rt = t < 90 ? t : t - 180;
           o += '<text x="' + f1(p[0]) + '" y="' + f1(p[1] + 5) + '" text-anchor="middle" class="ssc-ring' + (wi === S ? ' is-on' : '') +
             '" transform="rotate(' + rt + ' ' + f1(p[0]) + ' ' + f1(p[1]) + ')">' + word + '</text>';
         });
         var e = P(180, rr);
-        o += tx([e[0] + 12, e[1] + 5], gr[0], 'start', '#6b7672');
+        o += tx([e[0] + 12, e[1] + 5], gr[0], 'start', C.ring_name);
         endLayer();
       });
       s.innerHTML = o;

@@ -1,0 +1,143 @@
+{
+"_about": "Web サーバーのたとえの図（デザインフローのページの畳み「Web サーバーにたとえると」）の正本。pd/scripts/build-design-flow-server-svg.py が pd/assets/img/design-flow-server.svg を作る（SVG は手で直さない）。words（橙の札の呼び名）と terms は、発達の円に重ねた図（pd/src/content/design-flow-circle.json）も引く。文字の {f:鍵} はデザインフローの図（pd/src/content/design-flow.json の key）の語、{w:鍵} は words、{t:鍵} は terms、属性の {c:名} は colors で置き換える。items は SVG の要素を上から順に並べたもの（el＝要素の名、a＝属性、t＝文字、c＝子）。",
+"viewBox": "0 0 880 700",
+"colors": {"ink": "#1b1e21", "orange": "#d0701a", "witness": "#2a9d74"},
+"words_note": "words は、フローの語を Web サーバーで言うときの呼び名（図では橙の札）。pjdhiro のたとえを、Claude が部品の名に当てたもの（2026-12-12）。止観する私には札を付けない（2026-12-12）。",
+"words": {"self": "サーバー機", "env": "クライアント", "event": "パケット", "request": "HTTP リクエスト", "response": "レスポンス", "nic": "NIC", "proc": "OS のネットワーク処理", "route": "サーバー内のルーティング", "write": "メモリ・ディスクへ書く", "app": "アプリケーション", "handler": "ハンドラ", "gate": "警報のしきい値", "driver": "起動の入口", "physical": "物理層", "signal": "信号", "hll": "高級言語", "near_signal": "信号に近い処理", "near_symbol": "記号に近い処理", "case": "筐体"},
+"terms": {"witness": "止観する私"},
+"alt": "作業（{f:analyze}〜{f:execute}）を自分の枠の内側に置き、自分の外への出力を環境への{f:response}とした配置の図に、Web サーバーの部品での呼び名を橙の札で重ねた図。環境は{w:env}、{f:event}は{w:event}、{f:request}は{w:request}、{f:response}は{w:response}、入力の段は{w:nic}で受ける、処理の段は{w:proc}、振り分けは{w:route}、作業は{w:app}、意識のゲートは{w:gate}、駆動源は{w:driver}。もとの図：左の大きな枠がサーバー（皮膚の内側の自分）で、入力・処理・出力の段ごとに{f:head}・{f:heart}・{f:body}の円が重なる。枠の左に{t:witness}（意識・自己）があり、止観で各段の変化を見る。出力は振り分けの決まりを通って、右の作業の箱の{f:analyze}に進む。{f:envision}・{f:design}・{f:execute}は薄く、範囲の外。右端の細い枠が環境で、{f:event}が自分と作業に入り、作業から{f:response}が出る。{f:analyze}から処理の段へ書き込みの矢印が戻る。上の駆動源は点線で、main() のような、すでに決まっているもの（なぜかは分からない）。左下の層の表は、下から信号が上がる向きで、{f:body}（{w:physical}。細胞・内臓が{w:nic}、骨・筋肉が{w:case}）・神経系・{f:heart}・{f:head}の順。",
+"items": [
+  {"el": "defs", "c": [
+    {"el": "marker", "a": {"id": "ar3", "viewBox": "0 0 10 10", "refX": "9", "refY": "5", "markerWidth": "7", "markerHeight": "7", "orient": "auto-start-reverse"}, "c": [
+      {"el": "path", "a": {"d": "M0,0 L10,5 L0,10 z", "fill": "currentColor"}}
+    ]}
+  ]},
+  {"el": "g", "a": {"font-size": "12", "fill": "currentColor", "stroke": "none"}, "c": [
+    {"el": "rect", "a": {"x": "14", "y": "40", "width": "762", "height": "616", "rx": "12", "fill": "none", "stroke": "currentColor", "stroke-width": "2.5"}},
+    {"el": "text", "a": {"x": "26", "y": "62", "font-size": "14", "font-weight": "700"}, "t": "サーバー（皮膚の内側の自分）"},
+    {"el": "rect", "a": {"x": "800", "y": "40", "width": "56", "height": "616", "rx": "12", "fill": "none", "stroke": "currentColor", "stroke-dasharray": "6 4"}},
+    {"el": "text", "a": {"x": "828", "y": "90", "text-anchor": "middle", "font-size": "14", "font-weight": "700"}, "t": "環"},
+    {"el": "text", "a": {"x": "828", "y": "110", "text-anchor": "middle", "font-size": "14", "font-weight": "700"}, "t": "境"},
+    {"el": "text", "a": {"x": "828", "y": "130", "text-anchor": "middle", "font-size": "11"}, "t": "（外）"},
+    {"el": "rect", "a": {"x": "806", "y": "296", "width": "44", "height": "96", "rx": "6", "fill": "{c:witness}", "fill-opacity": ".12", "stroke": "{c:witness}"}},
+    {"el": "text", "a": {"x": "828", "y": "322", "text-anchor": "middle", "font-size": "13", "font-weight": "700"}, "t": "成"},
+    {"el": "text", "a": {"x": "828", "y": "340", "text-anchor": "middle", "font-size": "13", "font-weight": "700"}, "t": "果"},
+    {"el": "text", "a": {"x": "828", "y": "362", "text-anchor": "middle", "font-size": "11"}, "t": "環境の"},
+    {"el": "text", "a": {"x": "828", "y": "375", "text-anchor": "middle", "font-size": "11"}, "t": "変化"},
+    {"el": "rect", "a": {"x": "582", "y": "12", "width": "136", "height": "64", "rx": "8", "fill": "#fff", "stroke": "currentColor", "stroke-dasharray": "5 4"}},
+    {"el": "text", "a": {"x": "650", "y": "34", "text-anchor": "middle", "font-size": "13", "font-weight": "700", "opacity": ".75"}, "t": "{f:driver}：main()？"},
+    {"el": "text", "a": {"x": "650", "y": "51", "text-anchor": "middle", "font-size": "11", "opacity": ".75"}, "t": "すでに決まっているもの"},
+    {"el": "text", "a": {"x": "650", "y": "65", "text-anchor": "middle", "font-size": "11", "opacity": ".75"}, "t": "なぜかは分からない"},
+    {"el": "path", "a": {"d": "M690 78 V183", "stroke": "currentColor", "stroke-dasharray": "4 4", "opacity": ".5", "fill": "none", "marker-end": "url(#ar3)"}},
+    {"el": "g", "a": {"fill": "none", "stroke": "currentColor"}, "c": [
+      {"el": "circle", "a": {"cx": "246", "cy": "191", "r": "34"}},
+      {"el": "circle", "a": {"cx": "294", "cy": "191", "r": "34"}},
+      {"el": "circle", "a": {"cx": "270", "cy": "225", "r": "34", "stroke-width": "2"}},
+      {"el": "circle", "a": {"cx": "246", "cy": "311", "r": "34"}},
+      {"el": "circle", "a": {"cx": "294", "cy": "311", "r": "34"}},
+      {"el": "circle", "a": {"cx": "270", "cy": "345", "r": "34", "stroke-width": "2"}},
+      {"el": "circle", "a": {"cx": "246", "cy": "431", "r": "34"}},
+      {"el": "circle", "a": {"cx": "294", "cy": "431", "r": "34"}},
+      {"el": "circle", "a": {"cx": "270", "cy": "465", "r": "34", "stroke-width": "2"}},
+      {"el": "path", "a": {"d": "M246 225 V273", "marker-end": "url(#ar3)"}},
+      {"el": "path", "a": {"d": "M294 225 V273", "marker-end": "url(#ar3)"}},
+      {"el": "path", "a": {"d": "M246 345 V393", "marker-end": "url(#ar3)"}},
+      {"el": "path", "a": {"d": "M294 345 V393", "marker-end": "url(#ar3)"}}
+    ]},
+    {"el": "text", "a": {"x": "270", "y": "140", "text-anchor": "middle", "opacity": ".7"}, "t": "{f:head}・{f:heart}・{f:body}（リソース）"},
+    {"el": "g", "a": {"font-size": "11", "text-anchor": "middle"}, "c": [
+      {"el": "text", "a": {"x": "234", "y": "186"}, "t": "{f:head}"},
+      {"el": "text", "a": {"x": "306", "y": "186"}, "t": "{f:heart}"},
+      {"el": "text", "a": {"x": "270", "y": "240"}, "t": "{f:body}"},
+      {"el": "text", "a": {"x": "234", "y": "306"}, "t": "{f:head}"},
+      {"el": "text", "a": {"x": "306", "y": "306"}, "t": "{f:heart}"},
+      {"el": "text", "a": {"x": "270", "y": "360"}, "t": "{f:body}"},
+      {"el": "text", "a": {"x": "234", "y": "426"}, "t": "{f:head}"},
+      {"el": "text", "a": {"x": "306", "y": "426"}, "t": "{f:heart}"},
+      {"el": "text", "a": {"x": "270", "y": "480"}, "t": "{f:body}"}
+    ]},
+    {"el": "g", "a": {"font-size": "12", "font-weight": "600"}, "c": [
+      {"el": "text", "a": {"x": "340", "y": "232"}, "t": "{f:in}"},
+      {"el": "text", "a": {"x": "340", "y": "248", "font-size": "11", "font-weight": "400"}, "t": "（{w:physical}から）"},
+      {"el": "text", "a": {"x": "340", "y": "366"}, "t": "{f:proc}"},
+      {"el": "text", "a": {"x": "340", "y": "510"}, "t": "{f:out}"}
+    ]},
+    {"el": "circle", "a": {"cx": "104", "cy": "330", "r": "66", "fill": "none", "stroke": "{c:witness}", "stroke-width": "1.5", "stroke-dasharray": "5 5"}},
+    {"el": "circle", "a": {"cx": "104", "cy": "330", "r": "46", "fill": "{c:witness}", "fill-opacity": ".15", "stroke": "{c:witness}", "stroke-width": "2"}},
+    {"el": "text", "a": {"x": "104", "y": "326", "text-anchor": "middle", "font-weight": "700"}, "t": "{t:witness}"},
+    {"el": "text", "a": {"x": "104", "y": "343", "text-anchor": "middle", "font-size": "11"}, "t": "意識・自己"},
+    {"el": "text", "a": {"x": "104", "y": "410", "text-anchor": "middle", "font-size": "11"}, "t": "見るだけ（一旦）"},
+    {"el": "text", "a": {"x": "104", "y": "250", "text-anchor": "middle", "fill": "{c:witness}", "font-weight": "600"}, "t": "止観：いつも待ち受け"},
+    {"el": "g", "a": {"stroke": "{c:witness}", "stroke-dasharray": "3 4", "fill": "none"}, "c": [
+      {"el": "line", "a": {"x1": "210", "y1": "205", "x2": "160", "y2": "294"}},
+      {"el": "line", "a": {"x1": "210", "y1": "328", "x2": "172", "y2": "330"}},
+      {"el": "line", "a": {"x1": "210", "y1": "448", "x2": "160", "y2": "366"}}
+    ]},
+    {"el": "line", "a": {"x1": "188", "y1": "190", "x2": "188", "y2": "470", "stroke": "{c:witness}", "stroke-width": "3", "stroke-dasharray": "10 6"}},
+    {"el": "text", "a": {"x": "188", "y": "522", "text-anchor": "middle", "fill": "{c:witness}", "font-size": "11", "font-weight": "700"}, "t": "意識のゲート"},
+    {"el": "text", "a": {"x": "188", "y": "537", "text-anchor": "middle", "fill": "{c:witness}", "font-size": "11"}, "t": "生存と信頼の二軸の信号が越える"},
+    {"el": "rect", "a": {"x": "356", "y": "418", "width": "148", "height": "70", "rx": "8", "fill": "none", "stroke": "currentColor", "stroke-dasharray": "4 3"}},
+    {"el": "text", "a": {"x": "430", "y": "437", "text-anchor": "middle", "font-size": "11", "font-weight": "600"}, "t": "振り分け（ルーティング）"},
+    {"el": "text", "a": {"x": "430", "y": "454", "text-anchor": "middle", "font-size": "11"}, "t": "無意識・魂・性格のような"},
+    {"el": "text", "a": {"x": "430", "y": "468", "text-anchor": "middle", "font-size": "11"}, "t": "決まり。意識的なものも"},
+    {"el": "text", "a": {"x": "430", "y": "482", "text-anchor": "middle", "font-size": "11"}, "t": "含む（仮定）"},
+    {"el": "path", "a": {"d": "M306 448 H352", "stroke": "currentColor", "stroke-width": "2", "fill": "none", "marker-end": "url(#ar3)"}},
+    {"el": "rect", "a": {"x": "595", "y": "309", "width": "110", "height": "230", "rx": "8", "fill": "none", "stroke": "currentColor"}},
+    {"el": "rect", "a": {"x": "602", "y": "323", "width": "96", "height": "32", "rx": "6", "fill": "{c:witness}", "fill-opacity": ".2", "stroke": "{c:witness}", "stroke-width": "2"}},
+    {"el": "text", "a": {"x": "650", "y": "344", "text-anchor": "middle", "font-size": "11", "font-weight": "700"}, "t": "{f:analyze}"},
+    {"el": "g", "a": {"opacity": ".35"}, "c": [
+      {"el": "rect", "a": {"x": "602", "y": "377", "width": "96", "height": "32", "rx": "6", "fill": "none", "stroke": "currentColor"}},
+      {"el": "rect", "a": {"x": "602", "y": "431", "width": "96", "height": "32", "rx": "6", "fill": "none", "stroke": "currentColor"}},
+      {"el": "rect", "a": {"x": "602", "y": "485", "width": "96", "height": "32", "rx": "6", "fill": "none", "stroke": "currentColor"}},
+      {"el": "text", "a": {"x": "650", "y": "398", "text-anchor": "middle", "font-size": "11"}, "t": "{f:envision}"},
+      {"el": "text", "a": {"x": "650", "y": "452", "text-anchor": "middle", "font-size": "11"}, "t": "{f:design}"},
+      {"el": "text", "a": {"x": "650", "y": "506", "text-anchor": "middle", "font-size": "11"}, "t": "{f:execute}"}
+    ]},
+    {"el": "text", "a": {"x": "650", "y": "558", "text-anchor": "middle", "font-size": "12", "font-weight": "600"}, "t": "{f:work}（{w:handler}・自己の内側）"},
+    {"el": "text", "a": {"x": "650", "y": "574", "text-anchor": "middle", "font-size": "11", "opacity": ".7"}, "t": "構想〜実行は、この図の範囲の外"},
+    {"el": "path", "a": {"d": "M506 448 H591", "stroke": "currentColor", "stroke-width": "2", "fill": "none", "marker-end": "url(#ar3)"}},
+    {"el": "text", "a": {"x": "548", "y": "440", "text-anchor": "middle", "font-size": "11"}, "t": "呼ぶ"},
+    {"el": "path", "a": {"d": "M796 186 H334", "stroke": "currentColor", "stroke-width": "2", "fill": "none", "marker-end": "url(#ar3)"}},
+    {"el": "text", "a": {"x": "590", "y": "178", "text-anchor": "middle", "font-size": "11"}, "t": "{f:event}"},
+    {"el": "path", "a": {"d": "M650 186 V305", "stroke": "currentColor", "stroke-width": "2", "fill": "none", "marker-end": "url(#ar3)"}},
+    {"el": "text", "a": {"x": "656", "y": "260", "font-size": "11"}, "t": "{f:request}"},
+    {"el": "path", "a": {"d": "M709 339 H802", "stroke": "currentColor", "stroke-width": "2", "fill": "none", "marker-end": "url(#ar3)"}},
+    {"el": "text", "a": {"x": "742", "y": "319", "text-anchor": "middle", "font-size": "11"}, "t": "出力"},
+    {"el": "text", "a": {"x": "742", "y": "334", "text-anchor": "middle", "font-size": "11"}, "t": "（作業結果）"},
+    {"el": "path", "a": {"d": "M598 350 C540 360 420 345 334 322", "stroke": "currentColor", "stroke-width": "1.5", "fill": "none", "marker-end": "url(#ar3)"}},
+    {"el": "text", "a": {"x": "440", "y": "300", "text-anchor": "middle", "font-size": "11"}, "t": "書き込み → 状態が変わる"},
+    {"el": "text", "a": {"x": "34", "y": "560", "font-size": "11", "font-weight": "600"}, "t": "円の中の層（下から信号が上がる。OSI の七層に当てた目安）"},
+    {"el": "g", "a": {"fill": "none", "stroke": "currentColor"}, "c": [
+      {"el": "rect", "a": {"x": "34", "y": "570", "width": "320", "height": "18", "rx": "3"}},
+      {"el": "rect", "a": {"x": "34", "y": "590", "width": "320", "height": "18", "rx": "3"}},
+      {"el": "rect", "a": {"x": "34", "y": "610", "width": "320", "height": "18", "rx": "3", "stroke-dasharray": "4 3"}},
+      {"el": "rect", "a": {"x": "34", "y": "630", "width": "320", "height": "18", "rx": "3", "stroke-width": "2"}}
+    ]},
+    {"el": "g", "a": {"font-size": "11"}, "c": [
+      {"el": "text", "a": {"x": "42", "y": "583"}, "t": "{f:head}：思考や言葉（L5〜L7）"},
+      {"el": "text", "a": {"x": "42", "y": "603"}, "t": "{f:heart}：感情や認知の処理（L3〜L4）"},
+      {"el": "text", "a": {"x": "42", "y": "623"}, "t": "神経系：信号を渡す（L2）"},
+      {"el": "text", "a": {"x": "42", "y": "643"}, "t": "{f:body}：{w:physical}（L1。細胞・内臓が {w:nic}、骨・筋肉が{w:case}）"}
+    ]},
+    {"el": "text", "a": {"x": "440", "y": "684", "text-anchor": "middle", "fill": "{c:witness}", "font-weight": "600"}, "t": "輪：書き込み・応答で頭・心・身体と環境が変わり、止観がまた捉える。戻る先は基準点（理想はゼロ）"}
+  ]},
+  {"el": "g", "a": {"fill": "{c:orange}", "font-weight": "600"}, "c": [
+    {"el": "text", "a": {"x": "300", "y": "62", "text-anchor": "start", "font-size": "11"}, "t": "橙の札＝Web サーバーの部品で言うと"},
+    {"el": "text", "a": {"x": "26", "y": "80", "text-anchor": "start", "font-size": "11"}, "t": "＝ {w:self}"},
+    {"el": "text", "a": {"x": "828", "y": "150", "text-anchor": "middle", "font-size": "11"}, "t": "クライ"},
+    {"el": "text", "a": {"x": "828", "y": "162", "text-anchor": "middle", "font-size": "11"}, "t": "アント"},
+    {"el": "text", "a": {"x": "590", "y": "202", "text-anchor": "middle", "font-size": "11"}, "t": "{w:event}（L1 の信号）"},
+    {"el": "text", "a": {"x": "658", "y": "276", "text-anchor": "start", "font-size": "11"}, "t": "{w:request}"},
+    {"el": "text", "a": {"x": "740", "y": "356", "text-anchor": "middle", "font-size": "11"}, "t": "{w:response}"},
+    {"el": "text", "a": {"x": "340", "y": "264", "text-anchor": "start", "font-size": "11"}, "t": "{w:nic} で受ける（L1→L2）"},
+    {"el": "text", "a": {"x": "340", "y": "384", "text-anchor": "start", "font-size": "11"}, "t": "{w:proc}（L3〜L4）"},
+    {"el": "text", "a": {"x": "740", "y": "371", "text-anchor": "middle", "font-size": "11"}, "t": "{w:nic} から"},
+    {"el": "text", "a": {"x": "740", "y": "384", "text-anchor": "middle", "font-size": "11"}, "t": "送り出す"},
+    {"el": "text", "a": {"x": "430", "y": "502", "text-anchor": "middle", "font-size": "11"}, "t": "{w:route}"},
+    {"el": "text", "a": {"x": "440", "y": "315", "text-anchor": "middle", "font-size": "11"}, "t": "{w:write}"},
+    {"el": "text", "a": {"x": "650", "y": "592", "text-anchor": "middle", "font-size": "11"}, "t": "{w:app}（L7）"},
+    {"el": "text", "a": {"x": "182", "y": "184", "text-anchor": "end", "font-size": "11"}, "t": "{w:gate}"},
+    {"el": "text", "a": {"x": "650", "y": "92", "text-anchor": "middle", "font-size": "11"}, "t": "{w:driver}"}
+  ]}
+]
+}

@@ -1,62 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" style="color:#1b1e21" viewBox="0 0 880 660" role="img" aria-label="発達の円の軸に、デザインフロー（黒）・Web サーバーのたとえ（橙）・発達（紫）の三つを重ねた図。横の軸は左が自分（サーバー）、右が環境（クライアント）。縦の軸は上が認知しにくい・小さい、下が認知しやすい・大きい。左に縦のグラデーションの帯があり、上が物理層（信号）、下が記号（高級言語）。帯から横に引いた点線で、自分の側の層を分ける：上から細胞・内臓（NIC）、神経系、心（無意識も含む。信号に近い処理）、頭（記号に近い処理）。その下に作業の箱（分析する〜実行する。ハンドラ）。処理の流れは、細胞・内臓から作業へ下りる赤紫の線。円の上に i、下に −i。円弧の左に止観する私（観る私）があり、点線で心を見る。その下の円弧に紫の帯（自己）。右下の円弧から、入力（変化・イベント・要求。リクエスト）が青の矢印で −i へ入り、青の矢印で細胞・内臓の層まで上がる。作業から緑の矢印が −i へ出て、出力（応答）として成果（環境の変化。クライアント側の変化）へ進む。左下に体躯（骨・筋肉。筐体）。">
-<defs><marker id="a7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#555"/></marker><marker id="mD" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1a8f3c"/></marker><marker id="mP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1f5fd0"/></marker></defs>
-<path d="M440 140 A190 190 0 0 0 440 520 Z" fill="#1d2b28" fill-opacity=".05"/>
+<svg xmlns="http://www.w3.org/2000/svg" style="color:#1b1e21" viewBox="0 0 880 660" role="img" aria-label="発達の円の軸に、デザインフロー（黒）・Web サーバーのたとえ（橙）・発達（紫）の三つを重ねた図。横の軸は左が自分（サーバー機）、右が自分以外（クライアント）。縦の軸は元の円のまま問いで、上が「内側？ 小さい？」、下が「大きい？ 外側？」。左に縦のグラデーションの帯があり、上が物理層（信号）、下が記号（高級言語）。帯から横に引いた点線で、自分の側の層を分ける：上から細胞・内臓（NIC）、神経系、心（無意識も含む。信号に近い処理）、頭（記号に近い処理）。層の右を、処理の赤紫の矢印が上から下へ進み、その下に作業の箱（現状を分析する〜実行する。ハンドラ）がある。止観する私（観る私）は左の円弧の上にいて、点線の括りで、細胞・内臓から頭までの層を見る。紫の帯（自己）は段階 5 の位置の円弧にあり、止観する私の点を含む。円の下の −i の近くに体躯（骨・筋肉。筐体）がある。右下の円弧の上の点から、入力（変化・イベント・要求。HTTP リクエスト）が青の矢印で −i を通って層の上まで入る。作業から緑の矢印が −i を通って出力（応答）として出て、右下の円弧の上のアウトカム（環境の変化。クライアント側の変化）へ進む。上の i に点がある。">
+<defs><marker id="a7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#555"/></marker><marker id="mD" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1a8f3c"/></marker><marker id="mP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1f5fd0"/></marker><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d0701a" stop-opacity=".85"/><stop offset="1" stop-color="#1d2b28" stop-opacity=".85"/></linearGradient></defs>
+<path d="M440 140 A190 190 0 0 0 440 520 Z" stroke="none" fill="#1d2b28" fill-opacity=".05"/>
 <circle cx="440" cy="330" r="190" fill="none" stroke="#1b1e21" opacity=".5"/>
 <path d="M220 330 H670" stroke="#1b1e21" opacity=".4" marker-end="url(#a7)"/>
 <path d="M440 540 V110" stroke="#1b1e21" opacity=".4" marker-end="url(#a7)"/>
 <text x="212" y="326" text-anchor="end" font-size="13" fill="#1b1e21" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">自分</text>
-<text x="212" y="339" text-anchor="end" font-size="12" fill="#c8630f" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">サーバー</text>
-<text x="678" y="326" text-anchor="start" font-size="13" fill="#1b1e21" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">環境</text>
-<text x="678" y="339" text-anchor="start" font-size="12" fill="#c8630f" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">クライアント</text>
-<text x="440" y="88" text-anchor="middle" font-size="11" fill="#1b1e21" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">認知しにくい・小さい</text>
-<text x="590" y="590" text-anchor="middle" font-size="11" fill="#1b1e21" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">認知しやすい・大きい</text>
+<text x="212" y="339" text-anchor="end" font-size="12" fill="#d0701a" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">サーバー機</text>
+<text x="678" y="326" text-anchor="start" font-size="13" fill="#1b1e21" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">自分以外</text>
+<text x="678" y="339" text-anchor="start" font-size="12" fill="#d0701a" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">クライアント</text>
+<text x="440" y="88" text-anchor="middle" font-size="11" fill="#1b1e21" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">内側？ 小さい？</text>
+<text x="440" y="574" text-anchor="middle" font-size="11" fill="#1b1e21" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">大きい？ 外側？</text>
 <circle cx="440" cy="140" r="5" fill="#1d2b28"/>
-<text x="452" y="134" text-anchor="start" font-size="10.5" fill="#1d2b28" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">i</text>
-<defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8630f" stop-opacity=".85"/><stop offset="1" stop-color="#1d2b28" stop-opacity=".85"/></linearGradient></defs>
+<text x="452" y="134" text-anchor="start" font-size="11" fill="#1d2b28" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">i</text>
 <rect x="70" y="150" width="12" height="280" rx="6" fill="url(#lg)"/>
-<text x="76" y="128" text-anchor="middle" font-size="10.5" fill="#c8630f" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">物理層</text>
-<text x="76" y="141" text-anchor="middle" font-size="9.5" fill="#c8630f" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">（信号）</text>
-<text x="76" y="448" text-anchor="middle" font-size="10.5" fill="#1d2b28" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">記号</text>
-<text x="76" y="461" text-anchor="middle" font-size="9.5" fill="#c8630f" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">（高級言語）</text>
+<text x="76" y="128" text-anchor="middle" font-size="11" fill="#d0701a" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">物理層</text>
+<text x="76" y="141" text-anchor="middle" font-size="11" fill="#d0701a" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">（信号）</text>
+<text x="76" y="448" text-anchor="middle" font-size="11" fill="#6f7774" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">記号</text>
+<text x="76" y="461" text-anchor="middle" font-size="11" fill="#d0701a" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">（高級言語）</text>
 <path d="M84 150 H440" stroke="#1d2b28" stroke-opacity=".45" stroke-dasharray="4 4" fill="none"/>
 <path d="M84 192 H440" stroke="#1d2b28" stroke-opacity=".45" stroke-dasharray="4 4" fill="none"/>
 <path d="M84 234 H440" stroke="#1d2b28" stroke-opacity=".45" stroke-dasharray="4 4" fill="none"/>
+<path d="M84 345 H440" stroke="#1d2b28" stroke-opacity=".45" stroke-dasharray="4 4" fill="none"/>
 <path d="M84 418 H440" stroke="#1d2b28" stroke-opacity=".45" stroke-dasharray="4 4" fill="none"/>
-<text x="387" y="314" text-anchor="middle" font-size="9" fill="#c8630f">信号に近い処理</text>
-<text x="384" y="392" text-anchor="middle" font-size="9" fill="#c8630f">記号に近い処理</text>
-<text x="384" y="188" text-anchor="middle" font-size="9" fill="#c8630f">NIC</text>
-<text x="387" y="301" text-anchor="middle" font-size="9" fill="#1d2b28">（無意識も含む）</text>
-<text x="384" y="175" text-anchor="middle" font-size="11" font-weight="700" fill="#1d2b28">細胞・内臓</text>
-<text x="384" y="217" text-anchor="middle" font-size="11" font-weight="700" fill="#1d2b28">神経系</text>
+<text x="387" y="314" text-anchor="middle" font-size="11" fill="#d0701a">信号に近い処理</text>
+<text x="384" y="392" text-anchor="middle" font-size="11" fill="#d0701a">記号に近い処理</text>
+<text x="384" y="188" text-anchor="middle" font-size="11" fill="#d0701a">NIC</text>
+<text x="387" y="301" text-anchor="middle" font-size="11" fill="#6f7774">（無意識も含む）</text>
+<text x="384" y="175" text-anchor="middle" font-size="11" font-weight="700" fill="#6f7774">細胞・内臓</text>
+<text x="384" y="217" text-anchor="middle" font-size="11" font-weight="700" fill="#6f7774">神経系</text>
 <text x="384" y="285" text-anchor="middle" font-size="11" font-weight="700" fill="#1d2b28">心</text>
 <text x="384" y="378" text-anchor="middle" font-size="11" font-weight="700" fill="#1d2b28">頭</text>
 <path d="M343 172 V430" stroke="#b8336a" stroke-width="2" fill="none" marker-end="url(#a7)"/>
-<rect x="330" y="434" width="108" height="46" rx="8" fill="#1d2b28" fill-opacity=".18" stroke="#1d2b28" stroke-width="2"/>
-<text x="384" y="453" text-anchor="middle" font-size="11" font-weight="700" fill="#1d2b28">作業</text><text x="384" y="467" text-anchor="middle" font-size="9" fill="#1d2b28">分析する〜実行する</text>
-<text x="322" y="452" text-anchor="end" font-size="10" fill="#c8630f" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">ハンドラ</text>
-<circle cx="263" cy="262" r="8" fill="#0f8b8d"/>
-<path d="M273 262 H338" stroke="#0f8b8d" stroke-dasharray="3 3" fill="none" marker-end="url(#a7)"/>
-<text x="250" y="252" text-anchor="end" font-size="10.5" fill="#0f8b8d" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">止観する私</text>
-<text x="250" y="265" text-anchor="end" font-size="9.5" fill="#7b4bb5" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">観る私</text>
-<path d="M251.8 356.4 A190 190 0 0 1 270.7 243.7" stroke="#7b4bb5" stroke-width="9" fill="none" opacity=".7" stroke-linecap="round"/>
-<text x="240" y="404" text-anchor="end" font-size="10.5" fill="#7b4bb5" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">自己</text>
-<circle cx="263" cy="262" r="8" fill="#0f8b8d" stroke="white" stroke-width="1.5"/>
-<path d="M242 398 C248 386 251 374 252 362" stroke="#7b4bb5" stroke-dasharray="2 3" fill="none"/>
+<rect x="312" y="434" width="144" height="46" rx="8" fill="#1d2b28" fill-opacity=".18" stroke="#1d2b28" stroke-width="2"/>
+<text x="384" y="453" text-anchor="middle" font-size="11" font-weight="700" fill="#1d2b28">作業</text>
+<text x="384" y="467" text-anchor="middle" font-size="11" fill="#1d2b28">現状を分析する〜実行する</text>
+<text x="304" y="452" text-anchor="end" font-size="11" fill="#d0701a" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">ハンドラ</text>
+<path d="M334 152 H328 V416 H334" stroke="#2a9d74" stroke-dasharray="3 3" fill="none"/>
+<path d="M273 262 H326" stroke="#2a9d74" stroke-dasharray="3 3" fill="none"/>
+<text x="250" y="252" text-anchor="end" font-size="11" fill="#2a9d74" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">止観する私</text>
+<text x="250" y="265" text-anchor="end" font-size="11" fill="#8e2fc9" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">観る私</text>
+<path d="M251.8 356.4 A190 190 0 0 1 270.7 243.7" stroke="#8e2fc9" stroke-width="9" fill="none" opacity=".7" stroke-linecap="round"/>
+<text x="240" y="404" text-anchor="end" font-size="11" fill="#8e2fc9" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">自己</text>
+<path d="M242 398 C248 386 251 374 252 362" stroke="#8e2fc9" stroke-dasharray="2 3" fill="none"/>
+<circle cx="263" cy="262" r="8" fill="#2a9d74" stroke="white" stroke-width="1.5"/>
 <circle cx="360" cy="502" r="3.5" fill="#1d2b28"/>
-<text x="350" y="516" text-anchor="end" font-size="10.5" fill="#1d2b28" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">体躯（骨・筋肉）</text>
-<text x="350" y="529" text-anchor="end" font-size="9.5" fill="#c8630f" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">筐体</text>
+<text x="350" y="516" text-anchor="end" font-size="11" fill="#6f7774" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">体躯（骨・筋肉）</text>
+<text x="350" y="529" text-anchor="end" font-size="11" fill="#d0701a" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">筐体</text>
 <circle cx="440" cy="520" r="6" fill="white" stroke="#1d2b28" stroke-width="2.5"/>
-<text x="428" y="540" text-anchor="end" font-size="10.5" fill="#1d2b28" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">−i</text>
+<text x="428" y="540" text-anchor="end" font-size="11" fill="#1d2b28" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">−i</text>
 <path d="M410 482 C418 498 428 510 434 515" stroke="#1a8f3c" stroke-width="3" fill="none" marker-end="url(#mD)"/>
 <circle cx="586" cy="452" r="6" fill="#1f5fd0"/>
 <path d="M580 458 C540 476 490 494 449 516" stroke="#1f5fd0" stroke-width="3" fill="none" marker-end="url(#mP)"/>
 <path d="M431 512 C431 470 429 300 425 174" stroke="#1f5fd0" stroke-width="2.2" fill="none" marker-end="url(#mP)"/>
-<text x="600" y="448" text-anchor="start" font-size="10.5" fill="#1f5fd0" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">入力：変化・イベント・要求</text>
-<text x="600" y="461" text-anchor="start" font-size="9.5" fill="#c8630f" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">リクエスト（パケット）</text>
+<text x="600" y="448" text-anchor="start" font-size="11" fill="#1f5fd0" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">入力：変化・イベント・要求</text>
+<text x="600" y="461" text-anchor="start" font-size="11" fill="#d0701a" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">HTTP リクエスト（パケット）</text>
 <path d="M448 524 C470 522 492 514 512 506" stroke="#1a8f3c" stroke-width="3" fill="none" marker-end="url(#mD)"/>
 <circle cx="520" cy="502" r="6" fill="#1a8f3c"/>
-<text x="470" y="546" text-anchor="middle" font-size="10.5" fill="#1a8f3c" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">出力（応答）</text>
-<text x="534" y="528" text-anchor="start" font-size="10.5" fill="#1a8f3c" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">成果：環境の変化</text>
-<text x="534" y="541" text-anchor="start" font-size="9.5" fill="#c8630f" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">クライアント側の変化</text>
-<text x="40" y="640" font-size="11"><tspan fill="#1d2b28" font-weight="700">黒＝デザインフロー</tspan>　<tspan fill="#c8630f" font-weight="700">橙＝サーバー</tspan>　<tspan fill="#7b4bb5" font-weight="700">紫＝発達</tspan>　<tspan fill="#b8336a" font-weight="700">赤紫＝処理</tspan>　<tspan fill="#1a8f3c" font-weight="700">太い緑の矢印＝能動（出力・成果）</tspan>　<tspan fill="#1f5fd0" font-weight="700">青の矢印＝受動（入力）</tspan></text>
+<text x="470" y="546" text-anchor="middle" font-size="11" fill="#1a8f3c" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">出力（応答）</text>
+<text x="534" y="528" text-anchor="start" font-size="11" fill="#1a8f3c" font-weight="700" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">アウトカム：環境の変化</text>
+<text x="534" y="541" text-anchor="start" font-size="11" fill="#d0701a" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">クライアント側の変化</text>
+<text x="40" y="624" font-size="11"><tspan fill="#1d2b28" font-weight="700">黒＝デザインフロー</tspan><tspan>　</tspan><tspan fill="#d0701a" font-weight="700">橙＝サーバー</tspan><tspan>　</tspan><tspan fill="#8e2fc9" font-weight="700">紫＝発達</tspan><tspan>　</tspan><tspan fill="#b8336a" font-weight="700">赤紫＝処理</tspan><tspan>　</tspan><tspan fill="#1a8f3c" font-weight="700">太い緑の矢印＝能動（出力・アウトカム）</tspan><tspan>　</tspan><tspan fill="#1f5fd0" font-weight="700">青の矢印＝受動（入力）</tspan></text>
+<text x="40" y="644" font-size="11"><tspan fill="#2a9d74" font-weight="700">青緑＝止観する私</tspan><tspan>　</tspan><tspan fill="#6f7774" font-weight="700">灰＝平面図に無く、この図で足した語</tspan></text>
 </svg>

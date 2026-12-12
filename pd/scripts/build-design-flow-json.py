@@ -34,8 +34,8 @@ ABOUT = ("デザインフローの図。正本は pd/knowledge/research/home-flo
 SHAPE_COLS = {"形": "t", "役": "role", "x": "x", "y": "y", "w": "w", "h": "h", "rx": "rx", "cx": "cx", "cy": "cy", "r": "r"}
 ARROW_COLS = {"道筋": "d", "太さ": "w", "注": "_"}
 TEXT_COLS = {"x": "x", "xEn": "xEn", "y": "y", "字": "s", "英字": "sEn", "太さ": "w", "寄せ": "a", "淡さ": "o",
-             "役": "role", "行き先": "href", "日本語": "ja", "英語": "en", "見出し": "ql", "言葉": "q"}
-TEXT_ORDER = ["x", "xEn", "y", "s", "sEn", "w", "a", "o", "role", "href", "ja", "en", "ql", "q"]
+             "役": "role", "行き先": "href", "日本語": "ja", "英語": "en", "見出し": "ql", "言葉": "q", "鍵": "key"}
+TEXT_ORDER = ["x", "xEn", "y", "s", "sEn", "w", "a", "o", "role", "key", "href", "ja", "en", "ql", "q"]
 SHAPE_ORDER = ["t", "role", "x", "y", "w", "h", "rx", "cx", "cy", "r"]
 ARROW_ORDER = ["d", "w", "_"]
 NUM = {"x", "y", "w", "h", "rx", "cx", "cy", "r", "xEn", "s", "sEn"}

@@ -1,0 +1,94 @@
+{
+"_about": "デザインフローを発達の円にじかに重ねた図（デザインフローのページの畳み「発達段階の単位円に、じかに重ねると」）の組み立ての表。図の中身の正本は三つで、ここには写さない：フローの語は pd/src/content/design-flow.json（key）、サーバーのたとえの語と色は pd/src/content/design-flow-server.json、発達の円の軸・周りの語・色・段階の φ ψ は pd/reader/self-stage-circle.json。ここに置くのは、置き場（座標）と、この図にだけある語・色。pd/scripts/build-design-flow-circle-svg.py が pd/assets/img/design-flow-merged-circle.svg を作る（SVG は手で直さない）。文字と属性の {f:鍵}＝フローの語、{w:鍵}＝サーバーの呼び名、{t:鍵}＝サーバーの図の terms、{v:名}＝サーバーの図の色、{s:道}＝発達の円の JSON（axes.horizontal.left・around:角度 など）、{k:名}＝発達の円の色、{c:名}＝この表の colors。el が label の行は、白い縁取りの付いた一行目が太字の札（lines は [色, 文字] の並び）。stage-band は、発達の円の stages の stage の φ から ψ までの円弧（中心 cx・cy、半径 r）。角度の取り方は発達の円と同じ（−i を 0、−1 を 90、i を 180）。",
+"viewBox": "0 0 880 660",
+"cx": 440,
+"cy": 330,
+"colors_note": "この図にだけある色：added＝平面図に無く、この図で足した語（灰）、flow＝デザインフローの語（黒）、process＝処理の流れ（赤紫）、ink＝軸と円、marker＝軸の矢じり。",
+"colors": {"added": "#6f7774", "flow": "#1d2b28", "process": "#b8336a", "ink": "#1b1e21", "marker": "#555"},
+"words_note": "灰の札（細胞・内臓・神経系・体躯（骨・筋肉）・記号・無意識も含む）は平面図に無く、この図で足した語。細胞・内臓・神経系・体躯（骨・筋肉）・記号・無意識も含む・自己・環境の変化は、この図にだけある語（pjdhiro 2026-12-12 の置き方）。",
+"alt": "発達の円の軸に、デザインフロー（黒）・Web サーバーのたとえ（橙）・発達（紫）の三つを重ねた図。横の軸は左が{s:axes.horizontal.left}（{w:self}）、右が{s:axes.horizontal.right}（{w:env}）。縦の軸は元の円のまま問いで、上が「{s:axes.vertical.top.0} {s:axes.vertical.top.1}」、下が「{s:axes.vertical.bottom.0} {s:axes.vertical.bottom.1}」。左に縦のグラデーションの帯があり、上が{w:physical}（{w:signal}）、下が記号（{w:hll}）。帯から横に引いた点線で、自分の側の層を分ける：上から細胞・内臓（{w:nic}）、神経系、{f:heart}（無意識も含む。{w:near_signal}）、{f:head}（{w:near_symbol}）。層の右を、処理の赤紫の矢印が上から下へ進み、その下に{f:work}の箱（{f:analyze}〜{f:execute}。{w:handler}）がある。{t:witness}（{s:around:135}）は左の円弧の上にいて、点線の括りで、細胞・内臓から{f:head}までの層を見る。紫の帯（自己）は段階 5 の位置の円弧にあり、{t:witness}の点を含む。円の下の −i の近くに体躯（骨・筋肉。{w:case}）がある。右下の円弧の上の点から、{f:in}（{f:event}・{f:request}。{w:request}）が青の矢印で −i を通って層の上まで入る。{f:work}から緑の矢印が −i を通って{f:out}（{f:response}）として出て、右下の円弧の上の{f:outcome}（環境の変化。{w:env}側の変化）へ進む。上の i に点がある。",
+"items": [
+  {"el": "defs", "c": [
+    {"el": "marker", "a": {"id": "a7", "viewBox": "0 0 10 10", "refX": "9", "refY": "5", "markerWidth": "7", "markerHeight": "7", "orient": "auto-start-reverse"}, "c": [
+      {"el": "path", "a": {"d": "M0 0 L10 5 L0 10 z", "fill": "{c:marker}"}}
+    ]},
+    {"el": "marker", "a": {"id": "mD", "viewBox": "0 0 10 10", "refX": "9", "refY": "5", "markerWidth": "6", "markerHeight": "6", "orient": "auto"}, "c": [
+      {"el": "path", "a": {"d": "M0 0 L10 5 L0 10 z", "fill": "{k:active}"}}
+    ]},
+    {"el": "marker", "a": {"id": "mP", "viewBox": "0 0 10 10", "refX": "9", "refY": "5", "markerWidth": "6", "markerHeight": "6", "orient": "auto"}, "c": [
+      {"el": "path", "a": {"d": "M0 0 L10 5 L0 10 z", "fill": "{k:passive}"}}
+    ]},
+    {"el": "linearGradient", "a": {"id": "lg", "x1": "0", "y1": "0", "x2": "0", "y2": "1"}, "c": [
+      {"el": "stop", "a": {"offset": "0", "stop-color": "{v:orange}", "stop-opacity": ".85"}},
+      {"el": "stop", "a": {"offset": "1", "stop-color": "{c:flow}", "stop-opacity": ".85"}}
+    ]}
+  ]},
+  {"el": "path", "a": {"d": "M440 140 A190 190 0 0 0 440 520 Z", "stroke": "none", "fill": "{c:flow}", "fill-opacity": ".05"}},
+  {"el": "circle", "a": {"cx": "440", "cy": "330", "r": "190", "fill": "none", "stroke": "{c:ink}", "opacity": ".5"}},
+  {"el": "path", "a": {"d": "M220 330 H670", "stroke": "{c:ink}", "opacity": ".4", "marker-end": "url(#a7)"}},
+  {"el": "path", "a": {"d": "M440 540 V110", "stroke": "{c:ink}", "opacity": ".4", "marker-end": "url(#a7)"}},
+  {"el": "label", "x": 212, "y": 326, "anchor": "end", "fs": 13, "lines": [["{c:ink}", "{s:axes.horizontal.left}"], ["{v:orange}", "{w:self}"]]},
+  {"el": "label", "x": 678, "y": 326, "anchor": "start", "fs": 13, "lines": [["{c:ink}", "{s:axes.horizontal.right}"], ["{v:orange}", "{w:env}"]]},
+  {"el": "label", "x": 440, "y": 88, "anchor": "middle", "fs": 11, "lines": [["{c:ink}", "{s:axes.vertical.top.0} {s:axes.vertical.top.1}"]]},
+  {"el": "label", "x": 440, "y": 574, "anchor": "middle", "fs": 11, "lines": [["{c:ink}", "{s:axes.vertical.bottom.0} {s:axes.vertical.bottom.1}"]]},
+  {"el": "circle", "a": {"cx": "440", "cy": "140", "r": "5", "fill": "{c:flow}"}},
+  {"el": "label", "x": 452, "y": 134, "anchor": "start", "fs": 11, "lines": [["{c:flow}", "i"]]},
+  {"el": "rect", "a": {"x": "70", "y": "150", "width": "12", "height": "280", "rx": "6", "fill": "url(#lg)"}},
+  {"el": "label", "x": 76, "y": 128, "anchor": "middle", "fs": 11, "lines": [["{v:orange}", "{w:physical}"], ["{v:orange}", "（{w:signal}）"]]},
+  {"el": "label", "x": 76, "y": 448, "anchor": "middle", "fs": 11, "lines": [["{c:added}", "記号"], ["{v:orange}", "（{w:hll}）"]]},
+  {"el": "path", "a": {"d": "M84 150 H440", "stroke": "{c:flow}", "stroke-opacity": ".45", "stroke-dasharray": "4 4", "fill": "none"}},
+  {"el": "path", "a": {"d": "M84 192 H440", "stroke": "{c:flow}", "stroke-opacity": ".45", "stroke-dasharray": "4 4", "fill": "none"}},
+  {"el": "path", "a": {"d": "M84 234 H440", "stroke": "{c:flow}", "stroke-opacity": ".45", "stroke-dasharray": "4 4", "fill": "none"}},
+  {"el": "path", "a": {"d": "M84 345 H440", "stroke": "{c:flow}", "stroke-opacity": ".45", "stroke-dasharray": "4 4", "fill": "none"}},
+  {"el": "path", "a": {"d": "M84 418 H440", "stroke": "{c:flow}", "stroke-opacity": ".45", "stroke-dasharray": "4 4", "fill": "none"}},
+  {"el": "text", "a": {"x": "387", "y": "314", "text-anchor": "middle", "font-size": "11", "fill": "{v:orange}"}, "t": "{w:near_signal}"},
+  {"el": "text", "a": {"x": "384", "y": "392", "text-anchor": "middle", "font-size": "11", "fill": "{v:orange}"}, "t": "{w:near_symbol}"},
+  {"el": "text", "a": {"x": "384", "y": "188", "text-anchor": "middle", "font-size": "11", "fill": "{v:orange}"}, "t": "{w:nic}"},
+  {"el": "text", "a": {"x": "387", "y": "301", "text-anchor": "middle", "font-size": "11", "fill": "{c:added}"}, "t": "（無意識も含む）"},
+  {"el": "text", "a": {"x": "384", "y": "175", "text-anchor": "middle", "font-size": "11", "font-weight": "700", "fill": "{c:added}"}, "t": "細胞・内臓"},
+  {"el": "text", "a": {"x": "384", "y": "217", "text-anchor": "middle", "font-size": "11", "font-weight": "700", "fill": "{c:added}"}, "t": "神経系"},
+  {"el": "text", "a": {"x": "384", "y": "285", "text-anchor": "middle", "font-size": "11", "font-weight": "700", "fill": "{c:flow}"}, "t": "{f:heart}"},
+  {"el": "text", "a": {"x": "384", "y": "378", "text-anchor": "middle", "font-size": "11", "font-weight": "700", "fill": "{c:flow}"}, "t": "{f:head}"},
+  {"el": "path", "a": {"d": "M343 172 V430", "stroke": "{c:process}", "stroke-width": "2", "fill": "none", "marker-end": "url(#a7)"}},
+  {"el": "rect", "a": {"x": "312", "y": "434", "width": "144", "height": "46", "rx": "8", "fill": "{c:flow}", "fill-opacity": ".18", "stroke": "{c:flow}", "stroke-width": "2"}},
+  {"el": "text", "a": {"x": "384", "y": "453", "text-anchor": "middle", "font-size": "11", "font-weight": "700", "fill": "{c:flow}"}, "t": "{f:work}"},
+  {"el": "text", "a": {"x": "384", "y": "467", "text-anchor": "middle", "font-size": "11", "fill": "{c:flow}"}, "t": "{f:analyze}〜{f:execute}"},
+  {"el": "label", "x": 304, "y": 452, "anchor": "end", "fs": 11, "lines": [["{v:orange}", "{w:handler}"]]},
+  {"el": "path", "a": {"d": "M334 152 H328 V416 H334", "stroke": "{v:witness}", "stroke-dasharray": "3 3", "fill": "none"}},
+  {"el": "path", "a": {"d": "M273 262 H326", "stroke": "{v:witness}", "stroke-dasharray": "3 3", "fill": "none"}},
+  {"el": "label", "x": 250, "y": 252, "anchor": "end", "fs": 11, "lines": [["{v:witness}", "{t:witness}"], ["{k:self}", "{s:around:135}"]]},
+  {"el": "stage-band", "stage": "5", "r": 190, "a": {"stroke": "{k:self}", "stroke-width": "9", "fill": "none", "opacity": ".7", "stroke-linecap": "round"}},
+  {"el": "label", "x": 240, "y": 404, "anchor": "end", "fs": 11, "lines": [["{k:self}", "自己"]]},
+  {"el": "path", "a": {"d": "M242 398 C248 386 251 374 252 362", "stroke": "{k:self}", "stroke-dasharray": "2 3", "fill": "none"}},
+  {"el": "circle", "a": {"cx": "263", "cy": "262", "r": "8", "fill": "{v:witness}", "stroke": "white", "stroke-width": "1.5"}},
+  {"el": "circle", "a": {"cx": "360", "cy": "502", "r": "3.5", "fill": "{c:flow}"}},
+  {"el": "label", "x": 350, "y": 516, "anchor": "end", "fs": 11, "lines": [["{c:added}", "体躯（骨・筋肉）"], ["{v:orange}", "{w:case}"]]},
+  {"el": "circle", "a": {"cx": "440", "cy": "520", "r": "6", "fill": "white", "stroke": "{c:flow}", "stroke-width": "2.5"}},
+  {"el": "label", "x": 428, "y": 540, "anchor": "end", "fs": 11, "lines": [["{c:flow}", "−i"]]},
+  {"el": "path", "a": {"d": "M410 482 C418 498 428 510 434 515", "stroke": "{k:active}", "stroke-width": "3", "fill": "none", "marker-end": "url(#mD)"}},
+  {"el": "circle", "a": {"cx": "586", "cy": "452", "r": "6", "fill": "{k:passive}"}},
+  {"el": "path", "a": {"d": "M580 458 C540 476 490 494 449 516", "stroke": "{k:passive}", "stroke-width": "3", "fill": "none", "marker-end": "url(#mP)"}},
+  {"el": "path", "a": {"d": "M431 512 C431 470 429 300 425 174", "stroke": "{k:passive}", "stroke-width": "2.2", "fill": "none", "marker-end": "url(#mP)"}},
+  {"el": "label", "x": 600, "y": 448, "anchor": "start", "fs": 11, "lines": [["{k:passive}", "{f:in}：{f:event}・{f:request}"], ["{v:orange}", "{w:request}（{w:event}）"]]},
+  {"el": "path", "a": {"d": "M448 524 C470 522 492 514 512 506", "stroke": "{k:active}", "stroke-width": "3", "fill": "none", "marker-end": "url(#mD)"}},
+  {"el": "circle", "a": {"cx": "520", "cy": "502", "r": "6", "fill": "{k:active}"}},
+  {"el": "label", "x": 470, "y": 546, "anchor": "middle", "fs": 11, "lines": [["{k:active}", "{f:out}（{f:response}）"]]},
+  {"el": "label", "x": 534, "y": 528, "anchor": "start", "fs": 11, "lines": [["{k:active}", "{f:outcome}：環境の変化"], ["{v:orange}", "{w:env}側の変化"]]},
+  {"el": "text", "a": {"x": "40", "y": "624", "font-size": "11"}, "c": [
+    {"el": "tspan", "a": {"fill": "{c:flow}", "font-weight": "700"}, "t": "黒＝デザインフロー"},
+    {"el": "tspan", "t": "　"},
+    {"el": "tspan", "a": {"fill": "{v:orange}", "font-weight": "700"}, "t": "橙＝サーバー"},
+    {"el": "tspan", "t": "　"},
+    {"el": "tspan", "a": {"fill": "{k:self}", "font-weight": "700"}, "t": "紫＝発達"},
+    {"el": "tspan", "t": "　"},
+    {"el": "tspan", "a": {"fill": "{c:process}", "font-weight": "700"}, "t": "赤紫＝処理"},
+    {"el": "tspan", "t": "　"},
+    {"el": "tspan", "a": {"fill": "{k:active}", "font-weight": "700"}, "t": "太い緑の矢印＝能動（出力・{f:outcome}）"},
+    {"el": "tspan", "t": "　"},
+    {"el": "tspan", "a": {"fill": "{k:passive}", "font-weight": "700"}, "t": "青の矢印＝受動（入力）"}]},
+  {"el": "text", "a": {"x": "40", "y": "644", "font-size": "11"}, "c": [
+    {"el": "tspan", "a": {"fill": "{v:witness}", "font-weight": "700"}, "t": "青緑＝{t:witness}"}, {"el": "tspan", "t": "　"},
+    {"el": "tspan", "a": {"fill": "{c:added}", "font-weight": "700"}, "t": "灰＝平面図に無く、この図で足した語"}
+  ]}
+]
+}
