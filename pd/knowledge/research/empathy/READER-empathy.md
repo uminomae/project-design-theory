@@ -81,6 +81,52 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 
 </details>
 
+## なぜ、共感という語が切り出されたのか
+
+<!--CP:why-cut-out-->
+<!--OPEN-->
+
+<a id="em-why-cut-out"></a>前の章の語が持ち出されたとき、それまでの説明の何が足りないと見られていたのかを、原典の言い方で見ます。
+
+ヒュームが sympathy の性質を説くのは、名声への愛を論じる節の頭です。人の誇りや卑下は、徳や美や富だけでなく、他人がどう見るかに大きく左右されます。ヒュームは、この現象を説明するには、まず sympathy の性質を明らかにしなければならない、と書きます。続けて、同じ国の人どうしの気質や考え方がよく似ているのも、土や気候の働きより sympathy から来ると見るほうが、ずっとありそうだ、とします。土や気候は変わらないのに、国の気質は百年も同じには保たれないからです。
+
+スミスの『道徳感情論』は、sympathy の章から始まります。その頭の一文は、人がどれほど利己的だと考えられようとも、人の本性には、他人の運命に関心を持たせ、他人の幸せを、それを見る喜びのほかに何も得なくても、自分に必要なものとする原理がある、です。続けて、哀れみと同情を例に挙げ、この気持ちは徳の高い人だけのものでなく、ひどい悪党にもまったく無いわけではない、と書きます。人を利己だけで説明する見方では、他人の不幸に動かされることが説明できません。
+
+ドイツ語の Einfühlung は、美学の問いから出てきました。美学者のローベルト・フィッシャーは、1873 年の学位論文『視覚の形の感じについて』の序で、物の形がなぜ気持ちを帯びて見えるのかについての、それまでの説明を挙げています。ケストリンは、1862 年の美学で、これを観念の連合で説明しました。体の大きさが心の大きさを思い出させる、というように、形が似たものを思い出させる、という説明です。フィッシャーは、連合とは別に、観念と対象の形とがじかに溶け合うことを分けたい、と考えました。手がかりは、夢の中で体が刺激を受けて、自分を空間の形に映し出す、というシェルナーの夢の本でした。フィッシャーは、それを、自分の体の形を、それとともに心を、知らないうちに対象の形の中へ移し入れることだとし、ここから、自分が Einfühlung と呼ぶ概念が出てきた、と書いています。
+
+リップスは、1903 年の『美学』で、感情移入の問いに入る章を、美学の形の原理は、感覚される形だけの原理ではない、という文で始めます。美の対象では、感覚されるものはいつも心の中身の「象徴」で、生かされ、魂を与えられている。そうなって初めて美の対象になる、と続けます。
+
+リップスは、1907 年の論文「他の自我についての知」で、この語を、他人の心を知る仕方の話へ広げました。そこでは、他人の心は自分との類推から推し量って知る、という説を退けています。自分が怒ると、顔がある形に歪む。他人の顔に同じ歪みを見ると、自分との類推から、そこに怒りに似たものがあると推し量る。この説に対して、リップスは、そもそも自分の怒りと自分の顔の歪みとのつながりを、どうやって知ったのか、と問います。他の自我がいることは、ほかの事実から説明できない新しいもので、そのまま認めるほかない、と書きます。経験だけでは、見えた身ぶりを心の動きの表れにすることができない。そこで、感情移入の節が続きます。
+
+ティチェナーは、1909 年の講義で、自分の考えの意味が、目に浮かぶ像だけでなく、筋肉の感じの像にも運ばれる、と述べる段で empathy の語を出しました。重々しさや慎みや誇りを、見るだけでなく、心の筋肉で感じたり、演じたりする。それを empathy の単純な場合だとし、この語を Einfühlung の訳として作ってよいなら、と断っています。
+
+日本語の「共感」が、いつ、何の訳として使われ始めたかは、まだ原典で照らしていません。🚧 工事中です。
+
+人の気持ちや心が、他人や物の形へ移り、また他人から自分へ移ってくることを、利己の計算や、観念の連合や、類推の推論に分けずに、一つのはたらきとして言う語が要った、と読めます。
+
+<details><summary>詳しく — 原文の鍵の文</summary>
+
+<div class="tablefit cols-2">
+
+| ヒューム 1739–40（1888 年の版） | 「In order to account for this phenomenon 'twill be necessary to take some compass, and first explain the nature of sympathy」（p.316）<br>訳：この現象を説明するには、少し回り道をして、まず sympathy の性質を明らかにしなければならない |
+|---|---|
+| スミス 1759 | 「How selfish soever man may be supposed, there are evidently some principles in his nature, which interest him in the fortune of others, and render their happiness necessary to him, though he derives nothing from it except the pleasure of seeing it」（p.1）<br>訳：人がどれほど利己的だと考えられようとも、人の本性には明らかに、他人の運命に関心を持たせ、他人の幸せを、それを見る喜びのほかに何も得なくても、自分に必要なものとする原理がある |
+| フィッシャー 1873 | 「Es ist also ein unbewusstes Versetzen der eigenen Leibform und hiemit auch der Seele in die Objektsform. Hieraus ergab sich mir der Begriff, den ich Einfühlung nenne」（p.VII）<br>訳：それは、自分の体の形を、それとともに心をも、知らないうちに対象の形の中へ移し入れることである。ここから、私が Einfühlung と呼ぶ概念が出てきた |
+| リップス 1903（本） | 「Im ästhetischen Objekt ist das Sinnliche jederzeit „Symbol" eines seelischen Inhaltes; es ist belebt oder beseelt」（p.96）<br>訳：美の対象では、感覚されるものはいつも心の中身の「象徴」であり、生かされ、魂を与えられている |
+| リップス 1907 | 「Auch hier ist es nichts mit dem angeblichen Schluß, jenem Schluß der „Analogie" von uns auf andere」（p.697）<br>訳：ここでも、言われているような推論、自分から他人への「類推」の推論は、成り立たない |
+
+</div>
+
+訳は Claude です。
+
+</details>
+
+<details><summary>出典</summary>
+
+出典：Hume, D. (1739–40) *A Treatise of Human Nature*。読んだのは Selby-Bigge 編の 1888 年の版（[Internet Archive の走査](https://archive.org/details/atreatiseofhuman00humeuoft)。本文照合済。pp.316–317）／Smith, A. (1759) *The Theory of Moral Sentiments*（[初版の走査](https://archive.org/details/bim_eighteenth-century_the-theory-of-moral-sent_smith-adam_1759)。本文照合済。p.1）／Vischer, R. (1873) *Ueber das optische Formgefühl: Ein Beitrag zur Aesthetik*. Leipzig: Credner（[Internet Archive の走査](https://archive.org/details/ueberdasoptisch00viscgoog)。ハーバード大学の所蔵。本文照合済。序 pp.V–VII）／Lipps, T. (1903) *Ästhetik*. 第 1 部（[Internet Archive の走査](https://archive.org/details/sthetikgrundleg00lippgoog)。本文照合済。p.96）／Lipps, T. (1907) "Das Wissen von fremden Ichen", *Psychologische Untersuchungen* 1. Leipzig: Engelmann（[Internet Archive の走査](https://archive.org/details/psychologischeu01lippgoog)。プリンストン大学の所蔵。本文照合済。pp.694・697–698・713）／Titchener, E. B. (1909) *Lectures on the Experimental Psychology of the Thought-Processes*（[Internet Archive の走査](https://archive.org/details/cu31924024573176)。本文照合済。p.21）。どれも OCR の文字で読みました。
+
+</details>
+
 ## 共感は、広くも狭くも定義されてきた
 
 <!--CP:sayings-->
