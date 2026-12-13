@@ -110,7 +110,7 @@ Value is a polysemous term bundling problem domains such as price, utility, norm
 
 Standalone explainer pages, written in Japanese and designed to be readable by an LLM with zero external context. Most are generated from source manuscripts in `knowledge/`; some early pages were written by hand. Most of the writing was done by Claude (Anthropic's AI), researching questions that pjdhiro asked. Do not treat what is written here as pjdhiro's judgment as it stands. Verification status — including retracted strong readings — is published on each page.
 
-#### プロジェクトデザイン概論
+#### プロジェクトデザイン論の入口 — 概論
 URL: https://uminomae.github.io/project-design-theory/reader/susumekata.html
 
 What is project design? Tracing, from primary sources, what project management, design research and psychology have seen and how the term 「プロジェクトデザイン」 is used, the page places the view of envisioning the way of proceeding itself as nested, through three viewpoints (Doing, Being, Falling). The entrance overview of project design. Status: updated over time (beta). Written by Claude from primary sources; pjdhiro's views are marked.
