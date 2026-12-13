@@ -46,7 +46,7 @@ function collect(site) {
       if (/<meta\s+name=["']robots["'][^>]*data-scope=["']search-out["']/i.test(html)) continue;
       const rel = sub === '.' ? name : `${sub}/${name}`;
       const rawTitle = decode((html.match(/<title>([^<]*)<\/title>/) || [])[1] || rel).trim();
-      const title = rawTitle.replace(/\s*[|｜]\s*(Project Design|プロジェクトデザイン論|創造とは|What Is Creation|意識とは|欠損駆動思考|pjdhiro)[^|｜]*$/, '').trim();
+      const title = rawTitle.replace(/\s*[|｜]\s*(Project Design|プロジェクトデザイン論?|創造とは|What Is Creation|意識とは|欠損駆動思考|pjdhiro)[^|｜]*$/, '').trim();
       const desc = decode((html.match(/<meta\s+name=["']description["']\s+content=["']([^"']*)["']/) || [])[1] || '').trim();
       pages.push({ url: `${site.url}${rel}`, title, desc });
     }
