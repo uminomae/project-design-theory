@@ -1,0 +1,190 @@
+/* article-cards.css — 記事を束ねるガイドページ（reader/shelf-ai-collab.html・-en.html）のカードの一覧と、絞り込みの操作（2026-12-13）。
+   形は note のような記事のカード（pjdhiro 2026-12-13）。色と字は tokens.css の変数だけを使う（DESIGN-RULES §0a）。
+   部品は pd/scripts/article_cards_markup.py が組み、動きは pd/src/article-cards.js。reader-flow.css の上に載せる。 */
+
+/* ===== 操作（語・カテゴリ・並べ替え） ===== */
+body.reader-flow .ac-controls {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0.5rem 0 1.25rem;
+    padding: 0.9rem 1rem;
+    background: var(--glass-bg-strong);
+    border: 1px solid var(--glass-border-soft);
+    border-radius: 10px;
+}
+body.reader-flow .ac-controls[hidden] { display: none; }
+body.reader-flow .ac-label {
+    display: inline-block;
+    min-width: 5.5em;
+    font-size: 0.85rem;
+    color: var(--mid);
+}
+body.reader-flow .ac-search,
+body.reader-flow .ac-sort {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+body.reader-flow .ac-search input {
+    flex: 1 1 14em;
+    min-width: 0;
+    padding: 0.45rem 0.7rem;
+    font: inherit;
+    font-size: 0.95rem;
+    color: var(--ink);
+    background: var(--white);
+    border: 1px solid var(--glass-border-faint);
+    border-radius: 6px;
+}
+body.reader-flow .ac-sort select {
+    padding: 0.35rem 0.5rem;
+    font: inherit;
+    font-size: 0.9rem;
+    color: var(--ink);
+    background: var(--white);
+    border: 1px solid var(--glass-border-faint);
+    border-radius: 6px;
+}
+body.reader-flow .ac-cats {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+}
+body.reader-flow .ac-chip {
+    padding: 0.25rem 0.8rem;
+    font: inherit;
+    font-size: 0.85rem;
+    color: var(--mid);
+    background: var(--white);
+    border: 1px solid var(--glass-border-faint);
+    border-radius: 999px;
+    cursor: pointer;
+}
+body.reader-flow .ac-chip:hover { border-color: var(--navy); color: var(--navy); }
+body.reader-flow .ac-chip[aria-pressed="true"] {
+    color: var(--white);
+    background: var(--navy);
+    border-color: var(--navy);
+}
+body.reader-flow .ac-status {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--mid);
+}
+body.reader-flow .ac-textbtn {
+    padding: 0;
+    font: inherit;
+    color: var(--navy);
+    background: none;
+    border: none;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+body.reader-flow .ac-chip:focus-visible,
+body.reader-flow .ac-textbtn:focus-visible,
+body.reader-flow .ac-search input:focus-visible,
+body.reader-flow .ac-sort select:focus-visible,
+body.reader-flow a.ac-card:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+}
+
+/* ===== カード（note のような記事のカード） ===== */
+body.reader-flow .reader-article ul.ac-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+    gap: 1rem;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    list-style: none;
+}
+body.reader-flow .reader-article ul.ac-cards > li.ac-item {
+    margin: 0;
+    padding: 0;
+}
+body.reader-flow .reader-article ul.ac-cards > li.ac-item::before { content: none; }
+body.reader-flow .reader-article ul.ac-cards > li.ac-item[hidden] { display: none; }
+body.reader-flow .reader-article a.ac-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    color: inherit;
+    text-decoration: none;
+    background: var(--glass-bg-strong);
+    border: 1px solid var(--glass-border-soft);
+    border-radius: 10px;
+    box-shadow: var(--glass-shadow);
+    transition: box-shadow 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+body.reader-flow .reader-article a.ac-card:hover {
+    border-color: var(--glass-border-faint);
+    box-shadow: var(--glass-shadow-modal);
+    transform: translateY(-2px);
+}
+body.reader-flow .ac-card__thumb {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1200 / 630;
+    object-fit: cover;
+}
+body.reader-flow .ac-card__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.9rem 1rem 1rem;
+}
+body.reader-flow .ac-card__cats {
+    display: flex;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+}
+body.reader-flow .ac-card__cat {
+    padding: 0.05rem 0.55rem;
+    font-size: 0.75rem;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    border-radius: 999px;
+}
+body.reader-flow .ac-card__title {
+    font-family: var(--serif-jp);
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 1.55;
+    color: var(--ink);
+}
+body.reader-flow .ac-card__desc {
+    font-size: 0.9rem;
+    font-weight: 300;
+    line-height: 1.75;
+    color: var(--mid);
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+body.reader-flow .ac-card__date {
+    margin-top: auto;
+    font-size: 0.8rem;
+    color: var(--mid);
+}
+body.reader-flow .ac-empty {
+    color: var(--mid);
+}
+
+/* ===== カテゴリの一覧（静的なリンク。?cat=… で絞った状態へ） ===== */
+body.reader-flow .reader-article ul.ac-catlist { margin-top: 0.5rem; }
+
+@media (max-width: 480px) {
+    body.reader-flow .reader-article ul.ac-cards { grid-template-columns: 1fr; }
+    body.reader-flow .ac-label { min-width: 0; }
+}

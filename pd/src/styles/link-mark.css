@@ -24,6 +24,7 @@ a[href^="http"]:not([href^="https://uminomae.github.io/project-design-theory/"])
 a.repo-card:not(.log-card) .repo-card__title::after,          /* pd：HOME のリンクのカード */
 a.repo-card.log-card .log-card__page::after,                 /* pd：HOME の探索ログのカード（題の行は問いなので、下のページの題に付ける） */
 a.reader-linkcard .reader-linkcard__title::after,            /* pd：読み物・概念ページのリンクカード */
+a.ac-card .ac-card__title::after,                            /* pd：記事を束ねるガイドページの記事のカード（article-cards.css） */
 a.knowledge-modal__pdf[href]:not([href^="#"])::after,        /* pd：HOME の調べの窓の PDF のボタン（今は隠してある） */
 .shelf-group__title > a[href]::after,                        /* pd：HOME の棚の見出し */
 .card-sub__title > a[href]::after,                           /* pd：HOME の棚の見出し（Doing の欄） */

@@ -931,10 +931,17 @@ PAGES = [
         "flow",
     ),
     (
-        # カテゴリ「AI 壁打ち」のガイド（記事を束ねる・2026-12-13）
-        ROOT / "knowledge/research/reader-shelves/READER-shelf-ai-kabeuchi.md",
-        ROOT / "scripts/reader-shelf-ai-kabeuchi-template.html",
-        ROOT / "reader/shelf-ai-kabeuchi.html",
+        # 「AI 協働のやり方」の記事を束ねるガイド（カードの一覧・カテゴリで絞る・2026-12-13）。
+        # カードは記事の HTML から組むので、記事（ai-kabeuchi ほか）より後に作る（scripts/article_cards_markup.py）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-ai-collab.md",
+        ROOT / "scripts/reader-shelf-ai-collab-template.html",
+        ROOT / "reader/shelf-ai-collab.html",
+        "flow",
+    ),
+    (
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-ai-collab-en.md",
+        ROOT / "scripts/reader-shelf-ai-collab-en-template.html",
+        ROOT / "reader/shelf-ai-collab-en.html",
         "flow",
     ),
     (
@@ -1879,6 +1886,10 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     rmap = RELEASE_MAPS.get(OUT.name)
     if rmap:
         date_paths.append(str(rmap[1]))
+    # 記事を束ねるガイドページ（2026-12-13）：カードの正本（JSON と並べた記事の HTML）の日付も見る
+    import article_cards_markup
+    if OUT.name in article_cards_markup.SHELVES:
+        date_paths += [str(p) for p in article_cards_markup.sources(OUT.name)]
 
     # 最終更新日は正本の git 履歴から取る。ただし未コミットの編集があるときは今日の日付
     # （MD 編集と再ビルドを同一コミットに入れる通常運用では、コミット前のビルド時点で
@@ -1996,6 +2007,8 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
 
     if screener_html is not None:
         html = html.replace("<!--SCREENER-->", screener_html, 1)
+    # 記事のカードの一覧とカテゴリの一覧（scripts/article_cards_markup.py）。畳みのあとに差し込み、後処理に通さない
+    html = article_cards_markup.expand(html, OUT.name)
     if rmap:
         # 章の畳み（fold_sections）のあとに差し込む。升目の button・details は後処理に通さない
         html = release_map_markup.fill_maps(html, rmap[0], rmap_data, OUT.name)

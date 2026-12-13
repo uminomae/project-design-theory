@@ -1,0 +1,19 @@
+{
+  "_note": "「AI 協働のやり方」のガイドページ（reader/shelf-ai-collab.html・-en.html）のカードの正本。記事の題・説明・日付は、ここに書かず、記事の HTML（h1・meta description・article:published_time・article:modified_time・og:image）から pd/scripts/article_cards_markup.py が取る。ここに置くのは、どの記事を並べるかと、カテゴリだけ。記事を足したら articles に一行足し、python3 pd/scripts/build-reader-lp.py で作り直す。食い違いは check.sh（article_cards_markup.py --check）が止める（2026-12-13）。",
+  "categories": [
+    {
+      "id": "ai-kabeuchi",
+      "ja": "AI 壁打ち",
+      "en": "AI as a sounding board",
+      "ja_desc": "AI に話しかけ、返ってきた答えを足場にして、自分の考えを広げたり確かめたりする使い方",
+      "en_desc": "Talking to an AI and using its answers as scaffolding to widen or check your own thinking"
+    }
+  ],
+  "articles": [
+    {
+      "ja": "ai-kabeuchi.html",
+      "en": "ai-kabeuchi-en.html",
+      "categories": ["ai-kabeuchi"]
+    }
+  ]
+}

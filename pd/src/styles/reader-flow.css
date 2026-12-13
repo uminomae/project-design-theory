@@ -509,8 +509,8 @@ body.reader-flow .reader-article .tablefit.scope td:nth-child(3) { width: 27%; }
    ページの中へ飛ぶリンク（#…）は印なし。同じサイトの別ページは紙の印、サイトの外は箱から出る矢印。
    印は文字（↗ など）でなく線画のマスクで描く：iPhone で絵文字に化けず、色はリンクの色（currentColor）に従う。
    行き先ごとの印（--link-mark）は link-mark.css（サイト全体で共用。style.css から読む）が a[href] に入れる。
-   リンクカード（.reader-linkcard）は本文の文字のリンクでないので、ここでは付けず、link-mark.css が題の後ろに付ける。 */
-body.reader-flow .reader-article a[href]:not([href^="#"]):not(.reader-linkcard)::after {
+   リンクカード（.reader-linkcard）と記事のカード（.ac-card・article-cards.css）は本文の文字のリンクでないので、ここでは付けず、link-mark.css が題の後ろに付ける。 */
+body.reader-flow .reader-article a[href]:not([href^="#"]):not(.reader-linkcard):not(.ac-card)::after {
     /* 改行しない空白に幅を持たせて印を載せる：印だけが次の行の頭に送られない */
     content: "\00a0";
     padding-left: 0.6em;

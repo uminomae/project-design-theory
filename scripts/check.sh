@@ -58,6 +58,9 @@ run "pd：心の現状分析手法を自他と認知の円に重ねた図が正�
 # サイト内検索の索引（pd/src/content/search-index.json と本文の索引 pd/src/content/search-body/*.json）が今の読み物と合うか。
 # 無くなったページの本文の索引が残っていても止める。作るのは build-reader-lp.py の終わり（2026-12-10）
 run "pd：サイト内検索の索引（題・見出し・本文）が今のページと合う" python3 -I pd/scripts/build-search-index.py --check
+# 記事を束ねるガイドページ（reader/shelf-ai-collab.html・-en）のカードが、記事の HTML と正本 JSON（ai-collab-articles.json）から組んだものと合うか。
+# 記事を直してガイドページを作り直し忘れると止める（2026-12-13）
+run "pd：AI 協働のやり方のガイドページのカードが、記事と合う" python3 -I pd/scripts/article_cards_markup.py --check
 run "pd：HOME の木が独立ページを網羅" python3 -I pd/scripts/home-coverage-check.py
 run "pd：src の JavaScript の構文" bash -c 'git ls-files -z "pd/src/*.js" "pd/src/*.mjs" | xargs -0 -n1 node --check'
 run "pd：wiki の孤立ページ・不在の出典・旧用語" bash -c 'cd pd && node scripts/wiki-lint.mjs --check --quiet'

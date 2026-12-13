@@ -124,10 +124,11 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 - One-line: Sets a paper that studied how intentions hard to put into words are put into words through dialogue with generative AI (Sato 2026, "Vibe to Code", Jxiv) beside the way pjdhiro has built this site. It first looks at the overlaps — using gaps as clues, moving between the vague and the concrete, leaving decisions with the human, agreeing first on what words mean, putting things into words within dialogue, writing conditions and limits first — and then places what looks different as other faces of the same thing.
 - Status: updated over time (beta). Written by Claude; pjdhiro's views are marked.
 
-### AI 壁打ち（カテゴリ）
-- URL: https://uminomae.github.io/project-design-theory/reader/shelf-ai-kabeuchi.html
-- One-line: The category page "AI kabeuchi" (using AI as a sounding board): a list of single articles, each cutting one way of researching and coming to know things with AI out of how pjdhiro has built this site, matched to a search phrase and a reader's interest.
-- Status: updated over time. Written by Claude.
+### AI 協働のやり方（ガイド）
+- URL: https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html
+- English: https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html
+- One-line: The guide page "Ways of collaborating with AI": cards of single articles, each cutting one way of researching and coming to know things with AI out of how pjdhiro has built this site, matched to a search phrase and a reader's interest. Articles can be filtered by category (for now "AI kabeuchi", using AI as a sounding board), searched and sorted; the view is kept in the URL query (cat, sort, q; e.g. shelf-ai-collab.html?cat=ai-kabeuchi&sort=new). Card titles and descriptions are generated from each article's own head.
+- Status: updated over time (beta). Written by Claude.
 
 ### AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする
 - URL: https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html
