@@ -65,10 +65,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 **一次情報**：
 - Burnet, F. M. (1959). *The Clonal Selection Theory of Acquired Immunity*. Cambridge University Press. 台帳に行がある。archive.org `clonalselectiont00burn`（https://archive.org/details/clonalselectiont00burn）。手元の PDF で pp.49–62 と p.34 を読んだ。
 - Tonegawa, S. (1987). Somatic generation of immune diversity（ノーベル講演）。台帳に行がある。手元の PDF で pp.381–386・pp.393–394・pp.400–401 と文献表を読み、全文を 10 の 11 乗の数の書き方で検索した。
-- Tonegawa, S. (1983). Somatic generation of antibody diversity. *Nature* 302, 575–581. doi:10.1038/302575a0。要旨だけ（Europe PMC）。
-- Hozumi, N., & Tonegawa, S. (1976). Evidence for somatic rearrangement of immunoglobulin genes coding for variable and constant regions. *PNAS* 73, 3628–3632. doi:10.1073/pnas.73.10.3628。要旨だけ（Europe PMC）。講演の文献 16。
 
-**照合の状態**：提唱の短い論文 Burnet（1957）は無料で読める写しが見つからず、書誌だけを確かめたので、同じ著者の 1959 年の講義録で代替しています。本文照合済（Burnet 1959、Tonegawa 1987）。Hozumi & Tonegawa 1976・Tonegawa 1983 は要旨照合済。
+**照合の状態**：提唱の短い論文 Burnet（1957）は無料で読める写しが見つからず、書誌だけを確かめたので、同じ著者の 1959 年の講義録で代替しています。本文照合済（Burnet 1959、Tonegawa 1987）。体細胞での組み換えを示した Hozumi & Tonegawa（1976。講演の文献 16）と、報告が引く総説 Tonegawa（1983）は、要旨（Europe PMC）までしか読めていない要旨照合済なので、同じ著者のノーベル講演（1987）で代わりにしています。
 
 **原典に書いてあること**：
 - クローンは抗原との接触の経験に応じて「栄えるか細る」（"prosper or dwindle"、p.56）。
@@ -94,9 +92,8 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 
 **一次情報**：
 - Serhan, C. N. (2014). Pro-resolving lipid mediators are leads for resolution physiology. *Nature* 510, 92–101. doi:10.1038/nature13479。PMC4263681（著者稿。PMC 版の題は "Novel Pro-Resolving Lipid Mediators in Inflammation Are Leads for Resolution Physiology"）。読者が開けるのは https://pmc.ncbi.nlm.nih.gov/articles/PMC4263681/ です（2026-12-04 に開いて本文が読めることを確かめました）。台帳に行がある。PMC の OAI で本文を取り、序・図 1 の説明と、「Cellular Events in Resolution of Acute Inflammation」「Resolution Agonists and Resolution Disruptors」「Chronic Inflammatory Disease Models」の節を読んだ。著者稿なので雑誌のページは控えられない。
-- Serhan, C. N., & Savill, J. (2005). Resolution of inflammation: the beginning programs the end. *Nat. Immunol.* 6, 1191–1197. doi:10.1038/ni1276。要旨だけ（Europe PMC）。
 
-**照合の状態**：本文照合済（Serhan 2014 の PMC の著者稿。節で控えた）。2005 は要旨照合済。
+**照合の状態**：本文照合済（Serhan 2014 の PMC の著者稿。節で控えた）。報告が引く Serhan & Savill（2005）は、要旨（Europe PMC）までしか読めていない要旨照合済なので、同じ著者の Serhan（2014）で代わりにしています。
 
 **原典に書いてあること**：
 - 収束はかつて受け身の過程と見られていたが、能動的にプログラムされた応答で「ありうる」（"may be"、序。自ら収まる急性炎症の収束について、動物の模型で）。
@@ -116,11 +113,10 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 **要旨**：皮膚の傷は、止血・炎症・増殖・再構築の相を、重なり合いながら順に経て治る、という教科書的な記述です。
 
 **一次情報**：
-- Guo, S., & DiPietro, L. A. (2010). Factors affecting wound healing. *J. Dent. Res.* 89, 219–229. doi:10.1177/0022034509359125。PMC2903966（PMC では無料だが、自動取得では取れなかった）。要旨は Europe PMC。
 - Landén, N. X., Li, D., & Ståhle, M. (2016). Transition from inflammation to proliferation: a critical step during wound healing. *Cell. Mol. Life Sci.* 73, 3861–3885. doi:10.1007/s00018-016-2268-0。PMC5021733（CC BY）。読者が開けるのは https://pmc.ncbi.nlm.nih.gov/articles/PMC5021733/ です（2026-12-04 に開いて本文が読めることを確かめました）。序・炎症期・マクロファージの節を読んだ。
 - Rodrigues, M., Kosaric, N., Bonham, C. A., & Gurtner, G. C. (2019). Wound healing: a cellular perspective. *Physiol. Rev.* 99, 665–706. doi:10.1152/physrev.00067.2017。台帳に行がある（[similar-papers]）。手元の PDF で pp.665–666 と p.688 を読んだ。読者が開けるのは https://europepmc.org/articles/PMC6442927 です（2026-12-04 に開いて本文が読めることを確かめました）。
 
-**照合の状態**：本文照合済（Landén・Rodrigues）。Guo & DiPietro は要旨照合済。
+**照合の状態**：本文照合済（Landén・Rodrigues）。報告が引く Guo & DiPietro（2010）は、PMC の本文が自動取得で取れず、要旨（Europe PMC）までの要旨照合済なので、四つの相の確かめ先にだけ使い、本文は Landén と Rodrigues で確かめています。
 
 **原典に書いてあること**：
 - Guo & DiPietro（要旨）：四つの相が、正しい順と時間で起きる必要がある。
@@ -232,10 +228,9 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D10-clini
 **要旨**：胚中心では、B 細胞が暗帯で変異し、明帯で選ばれることをくり返し、抗体の親和性が上がる、という説明です。
 
 **一次情報**：
-- Victora, G. D., & Nussenzweig, M. C. (2012). Germinal centers. *Annu. Rev. Immunol.* 30, 429–457. doi:10.1146/annurev-immunol-020711-075032。要旨だけ（Europe PMC）。著者の公開版は見つからなかった。
 - Mesin, L., Ersching, J., & Victora, G. D. (2016). Germinal center B cell dynamics. *Immunity* 45, 471–482. doi:10.1016/j.immuni.2016.09.001。PMC5123673（著者稿）。読者が開けるのは https://pmc.ncbi.nlm.nih.gov/articles/PMC5123673/ です（2026-12-04 に開いて本文が読めることを確かめました）。区域・選択・自己反応・クローンの多様性の節と図の説明を読んだ。
 
-**照合の状態**：本文照合済（Mesin 2016 の PMC の著者稿。節で控えた）。Victora & Nussenzweig 2012 は要旨照合済。
+**照合の状態**：本文照合済（Mesin 2016 の PMC の著者稿。節で控えた）。報告が引く総説 Victora & Nussenzweig（2012）は、著者の公開版が見つからず、要旨（Europe PMC）までの要旨照合済なので、同じ研究室の Mesin ら（2016）で代わりにしています。
 
 **原典に書いてあること（Mesin 2016）**：
 - 暗帯での増殖と変異、明帯での選択をくり返す「cyclic re-entry」は、今では広く正しいと見られている。
