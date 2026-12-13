@@ -217,7 +217,7 @@ They can be read as the same single thing seen from different sides: exploration
 
 <a id="ldd-method"></a>pjdhiro has experienced many times the phenomenon pjdhiro wants to call Love-Driven Development. From that experience, this page puts into words a viewpoint, a stance and a way of working toward projects. What it deals with is the driving source of projects. Projects are not limited to business; they include life and family. Such human activities are a domain sociology has broadly taken as its subject, and management studies and economics have dealt with part of it. This page reads that domain from the angle of the driving source, from the viewpoint of psychology. In doing so, it draws on structural similarities with physics (gravity and quantum theory) and on findings from neurophenomenology (a way of looking that sets descriptions of experience against findings on how nerves work).
 
-Put another way: when a project moves, people are thinking and feeling something. This page looks at that in light of how nerves work. Nerves, too, are made of the same matter as everything else in the universe and follow the same laws of physics. So when the way thinking and feeling move is set beside the behavior of gravity and quanta, there are places where the shapes look similar. This page uses those similar shapes as clues to infer the invisible driving source.
+When a project moves, people are thinking and feeling something. This page looks at that in light of how nerves work. Nerves, too, are made of the same matter as everything else in the universe and follow the same laws of physics. So when the way thinking and feeling move is set beside the behavior of gravity and quanta, there are places where the shapes look similar. This page uses those similar shapes as clues to infer the invisible driving source.
 
 Much of the knowledge cited here is what the four explorations have each researched. The papers and books cited are gathered in "[Sources and references](#ldd-refs)" at the end, and the pages of the four explorations in "[Links](#ldd-links)".
 
@@ -2383,7 +2383,7 @@ Part 8 brings the first and second halves together and looks at what Love-Driven
 
 <a id="ldd-definition"></a>Then what is what I want to call Love-Driven Development?
 
-Of the words in the title, this reader looked at Love and driving in the first half, and at development in the second half. This chapter bundles them together and places, by summarizing and arranging, what it is that I want to call Love-Driven Development. The answer of the first half was placed, for now, in the chapter "[That is the driving source of projects](#ldd-conclusion)", and the answer of the second half in the chapter "[The answer of the second half](#ldd-development-answer)".
+Of the words in the title, this reader looked at Love and driving in the first half, and at development in the second half. The answer of the first half was placed, for now, in the chapter "[That is the driving source of projects](#ldd-conclusion)", and the answer of the second half in the chapter "[The answer of the second half](#ldd-development-answer)".
 
 About what this view has been looking for, pjdhiro puts it as follows.
 
@@ -2486,7 +2486,7 @@ pjdhiro says that readers who have heard this far will probably ask the followin
 
 In work and in society, many ways of doing things come up in conversation: reproducibility, best practices, formulas for success, business plans. Hearing such words, one comes to think that a useful way of thinking is the shape of a way of doing things that worked, and that if one copies that shape, it will work the same way elsewhere. The physicist Feynman, in a talk given at the 1974 commencement of the California Institute of Technology, told of people on islands in the South Seas, called the cargo cult. As Feynman tells it, during the war airplanes landed on the islands and brought a great deal of goods. Wanting the same thing to happen again, the people built something like a runway, lit fires along its sides, made a man sit in a wooden hut, fitted him with wooden headphones and bamboo antennas, and waited for the airplanes. The form was perfect, yet no airplanes landed, Feynman says. Feynman made this an image of science that follows the rules and forms of research but is missing something essential. In ways of working too, the same thing can happen if, before copying a shape that worked, one does not check in what situation that shape worked.
 
-The use of this view is to check what one has received before applying theories or instructions. Part 7 applied this to checking words one has received ("[Where are the words of business misunderstood?](business-words-en.html#ldd-vision)") and to giving something form ("[Where does design come in?](#ldd-design-field)"), and looked at what changes when one checks in "[What changes when the input is arranged?](#ldd-effects)". This chapter looks at it from the side of in what situations, and under what conditions, it is useful.
+The use of this view is to check what one has received before applying theories or instructions. Part 7 applied this to checking words one has received ("[Where are the words of business misunderstood?](business-words-en.html#ldd-vision)") and to giving something form ("[Where does design come in?](#ldd-design-field)"), and looked at what changes when one checks in "[What changes when the input is arranged?](#ldd-effects)".
 
 <a id="ldd-scenes"></a>The ideas of management studies and project management each have situations where they work well. The table in the Part 1 chapter "[What has management studies seen as the driving source?](#ldd-management)" lined up representative ideas together with the situations where they are effective. Lining up in what situations and under what conditions this view is useful makes the difference from them easier to see. pjdhiro sees the situations where it is useful as follows.
 
@@ -2593,7 +2593,7 @@ Sources: R. P. Feynman (1974) "Cargo Cult Science", *Engineering and Science* 37
 
 The words "training the mind" are sometimes used to mean holding down unpleasant thoughts and weakness and becoming able to stay unshaken. On what happens when one holds down a thought, there is an old observation and there are experiments in psychology. The writer Dostoevsky, in his 1863 travel essay *Winter Notes on Summer Impressions*, wrote that one should try setting oneself the task of not remembering the white bear, and one will see that the cursed thing comes to mind every minute. The psychologist Wegner and colleagues tested this by experiment in 1987. University students who were asked to speak aloud whatever came to mind for five minutes, not to think of a white bear, and to ring a bell if one came to mind, thought of the white bear on average more than once a minute, counting bells and speech. When they were then asked to try to think of the white bear, they thought of it more than people who had been asked from the start to try to think of it. Wegner and colleagues wrote that trying to hold down a thought may itself produce preoccupation with that thought.
 
-Trying to hold something down makes one more caught by it. Then what happens if one starts instead from knowing what is going on and accepting it? This chapter looks at how to train the skill and how to practice from that side.
+Trying to hold something down makes one more caught by it. Then what happens if one starts instead from knowing what is going on and accepting it?
 
 pjdhiro sees practice as removing bugs from the system of the mind.
 
@@ -2726,9 +2726,7 @@ The other is that, although it is a way of seeing projects, it does not take the
 
 ## How I came to this question — background and history
 
-<a id="ldd-background"></a>From here on is the scaffolding of the main text: how this view came about, and where things were cited from.
-
-This reader has cited words from many fields, such as physics, psychology, management studies and Zen. pjdhiro writes as follows about why they went looking in various fields.
+<a id="ldd-background"></a>This reader has cited words from many fields, such as physics, psychology, management studies and Zen. pjdhiro writes as follows about why they went looking in various fields.
 
 <strong>pjdhiro's view (translated by Claude):</strong>Going to look in various fields was probably partly intellectual curiosity, and partly being drawn in like gravity, but the big thing was being troubled when conversations did not mesh. Because it got in the way, I looked for a common vocabulary; that is the background.
 

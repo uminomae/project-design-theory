@@ -231,7 +231,7 @@ Sources: [Edmondson (1999)](https://doi.org/10.2307/2666999) p.354 / [Vaillant (
 
 <!--OPEN-->
 
-In pjdhiro's view, one of the anxieties that defenses try to protect against is shame anxiety. But shame is an anxiety placed from pjdhiro's first impression on hearing the words, and the words of the literature on psychological safety are not the same as shame. This chapter looks at how the literature on psychological safety has written about anxiety and embarrassment, in the order of Schein's two anxieties and Edmondson's definition for teams. At the end, we look at Brown, who spoke about shame and vulnerability from outside the literature on psychological safety.
+In pjdhiro's view, one of the anxieties that defenses try to protect against is shame anxiety. But shame is an anxiety placed from pjdhiro's first impression on hearing the words, and the words of the literature on psychological safety are not the same as shame.
 
 ### Schein's (1995) two anxieties
 
@@ -271,7 +271,7 @@ Sources: [Brown (2010)](https://www.ted.com/talks/brene_brown_the_power_of_vulne
 
 <!--OPEN-->
 
-The view of pjdhiro quoted in the overview sees a state of mature defense as what we call high psychological safety. This chapter looks at what can be said about the maturity of defenses from this page's sources: the arrangement of the kinds and levels of defense; how immature defenses relate to personality disorders and workplace bullying; and how much defense is needed, in that order.
+The view of pjdhiro quoted in the overview sees a state of mature defense as what we call high psychological safety.
 
 As we saw in the chapter <a href="#the-mind-has-ways-of-protecting-itself">The mind has ways of protecting itself</a>, Vaillant distinguished "mature" defenses such as sublimation and humor from "immature" defenses such as projection, and held that which one uses makes a great difference to mental health. He also writes that when anxiety and loneliness are eased by empathy, "immature" defenses can come undone.
 
@@ -398,8 +398,6 @@ In Part 4 we look at why workplace measures tend to miss the mark, one misunders
 ## Common misunderstandings
 
 <!--OPEN-->
-
-This chapter looks at how psychological safety tends to be received in the workplace, and at the phenomena from which those readings arise.
 
 The first four are shifts that occur on the side of being protected from embarrassment and anxiety. The last two do not fit either viewpoint; they are shifts about how it is created and the conditions under which it works. The shift visible from the side of stages is what we inferred at the end of Part 1: depending on the stage of those who push them, measures may tend to take the shape of a single "right answer." That a difficult concept such as trust is received through plain words like reassurance and safety may also be one of the foundations of these shifts (pjdhiro's view quoted in the chapter [How do trust and psychological safety differ?](#how-do-trust-and-psychological-safety-differ)).
 
@@ -540,8 +538,6 @@ The work of digging deep into trust is going on in Parts 4 and 5 of [What I Want
 <!--PART:Appendix-->
 
 ## Open questions
-
-This chapter lists the questions that, within the range we searched, have not been answered.
 
 - In military-type organizations that treat individuals like parts, does lower psychological safety work better?
 - How far do the view that it works in work dealing with intangible things and the review's angle, that it carries more weight in work with uncertainty that calls for creativity or collaboration, overlap?
