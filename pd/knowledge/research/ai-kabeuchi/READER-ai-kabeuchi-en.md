@@ -97,9 +97,15 @@ The rule is that each line holds only a date and one line generalizing the view 
 
 <a id="kb-cue"></a>When what comes back from the sounding board differs from what you expected, it is not necessarily the AI's error. A 2026 paper that studied experienced designers working while instructing a generative AI in Japanese (Sato 2026, "Vibe to Code") writes that such deviations are not necessarily failures and can work as cues. It observed that when the mood or tone was off, people often looked again at their own words, asking what they had meant.
 
+What else the paper says (its view of AI as a "probabilistic mirror", and how the experienced designers behaved) is in the fold below.
+
+<details><summary>What else the paper says</summary>
+
 The paper also calls AI a "probabilistic mirror". The AI does not empathize and guess; it takes the words as they are and returns something, so the user is made to face the vagueness of their own words.
 
 The experienced designers, after narrowing down to details, deliberately went back to vague words to search again, and even when they had the AI put forward options, they kept the deciding on their own side.
+
+</details>
 
 A reading that sets this beside how this site is made is on another page (in Japanese).
 

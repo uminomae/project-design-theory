@@ -29,7 +29,13 @@ How do pjdhiro and Claude divide the work of writing the readers on this site?
 
 Claude sometimes makes mistakes. Even so, because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors. So that readers can check, the sources carry links to the originals.
 
+The AI model in use, and how it has changed, are in the fold below.
+
+<details><summary>The AI model in use</summary>
+
 At present, the writing and research are asked of Claude Opus 5.5. Until April 2026, Claude Opus 4.x was used, and pjdhiro felt something off about its Japanese and its reasoning.
+
+</details>
 
 ## Papers are placed as scaffolding for viewpoints
 
