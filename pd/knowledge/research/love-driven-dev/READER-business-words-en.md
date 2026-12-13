@@ -90,8 +90,9 @@ Words about the mind, such as psychological safety, GRIT, intrinsic motivation a
 
 <div class="tablefit cols-2">
 
-| Definition | A shared belief held by members of a team that the team is safe for interpersonal risk taking. It rests on trust and respect, and points to a climate in which people are comfortable being themselves (Edmondson, 1999). Schein writes of it as a condition that lowers learning anxiety so that disconfirming information can be received (Schein, 1995) |
+| Item | Content |
 |---|---|
+| Definition | A shared belief held by members of a team that the team is safe for interpersonal risk taking. It rests on trust and respect, and points to a climate in which people are comfortable being themselves (Edmondson, 1999). Schein writes of it as a condition that lowers learning anxiety so that disconfirming information can be received (Schein, 1995) |
 | Common misunderstandings | Getting along well; having no strictness. A system in which one is not punished. Something that can be made by declaring "please say anything" and putting systems in place. Something that is better the higher it is, in any organization |
 | Interpretation from the viewpoint of Love-Driven Development | The source encompasses both not having to fear punishment or ridicule, and being trusted and respected. In the field, only the former, which is easy to confirm with mechanisms and systems, is sometimes used. In the words of pjdhiro's question: hasn't it turned, before we knew it, into something with the nuance of caring only for lower-order needs? |
 | Conditions under which it works | pjdhiro sees it as perhaps working in work that deals with intangible things, such as services and design |
@@ -110,8 +111,9 @@ To read the theory of psychological safety, you can go from [What Is Psychologic
 
 <div class="tablefit cols-2">
 
-| Definition | Passion and perseverance for long-term goals. Maintaining effort and interest over years despite failure, adversity and plateaus (Duckworth et al., 2007) |
+| Item | Content |
 |---|---|
+| Definition | Passion and perseverance for long-term goals. Maintaining effort and interest over years despite failure, adversity and plateaus (Duckworth et al., 2007) |
 | Common misunderstandings | Endurance or guts. The strength to grit one's teeth and bear it. What people who quit did not have |
 | Interpretation from the viewpoint of Love-Driven Development | It can be read that one can keep persevering because one is drawn to a center and orbits around it. What the scale shows is how long effort and interest are sustained; what one was drawn by does not show up in the numbers |
 | Conditions under which it works | When describing, afterward, the behavior of people who keep going because they are drawn |
@@ -156,8 +158,9 @@ Sources: (in Japanese) *Seisenban Nihon kokugo daijiten*, ["わび【侘・詫�
 
 <div class="tablefit cols-2">
 
-| Definition | A process in which positive adaptation occurs within significant adversity (Luthar et al., 2000) |
+| Item | Content |
 |---|---|
+| Definition | A process in which positive adaptation occurs within significant adversity (Luthar et al., 2000) |
 | Common misunderstandings | An unbreakable mind. Individual strength acquired by training. What people who could not recover did not have |
 | Interpretation from the viewpoint of Love-Driven Development | In research, resilience is written as a process of keeping, or regaining, positive adaptation while exposed to significant adversity, and it occurs through both the person's own strength and the support around them. In workplaces, only the aspect of strength the person has tends to be taken out of it. In pjdhiro's view, recovery is close to a process of self-renewal in which a new self is created. Its key lies in self-acceptance of a kind that removes psychological defense mechanisms. Fluctuations and inner oppositions born in adversity swirl into a vortex, and from there the next self takes shape. The same shape as fluctuations opposing within one person and conflict producing something, seen in the value creation section of the chapter "[Where are the words of business misunderstood?](#ldd-creation)" |
 | Conditions under which it works | When looking, after adversity, at both the person and the field that supports them |
@@ -172,8 +175,9 @@ Sources: (in Japanese) *Seisenban Nihon kokugo daijiten*, ["わび【侘・詫�
 
 <div class="tablefit cols-2">
 
-| Definition | Doing an activity for the inherent interest and satisfaction of the activity itself (Ryan and Deci, 2000). The theory depicts this, as a tendency to seek novelty and challenge, to extend one's capacities and to learn, as an expression of the positive potential of human nature |
+| Item | Content |
 |---|---|
+| Definition | Doing an activity for the inherent interest and satisfaction of the activity itself (Ryan and Deci, 2000). The theory depicts this, as a tendency to seek novelty and challenge, to extend one's capacities and to learn, as an expression of the positive potential of human nature |
 | Common misunderstandings | A psychological state that is in everyone and works the same way if drawn out. A good thing to be cultivated. Something raised by rewards and goals |
 | Interpretation from the viewpoint of Love-Driven Development | In pjdhiro's view, the misunderstanding lies in speaking of one aspect of an ideal state as a psychological state. pjdhiro sees the stages of adult development theory as the only thing that can express it well (the fold under the table) |
 | Conditions under which it works | Activities attractive for their novelty, challenge or beauty. There, choice and having one's feelings acknowledged strengthen motivation, while tangible rewards promised in advance on condition of doing the task, deadlines and imposed goals weaken it (Ryan and Deci, 2000) |
@@ -216,8 +220,9 @@ The letter of Keats, who named this word, can be read in "[What is negative capa
 
 <div class="tablefit cols-2">
 
-| Definition | Being capable of being in uncertainties, mysteries and doubts without any irritable reaching after fact and reason. The poet Keats named it, in a letter to the poet's brothers in December 1817, as the quality that goes to form a man of achievement, especially in literature, and which Shakespeare possessed so enormously (Keats, 1817). In later research, for example, a paper studying public health nurses in Japanese local governments introduces it as the ability to stay in uncertainty and ambiguity without rushing to conclusions (Ujihara et al., 2026). 🚧 How the word has been used in psychoanalysis and clinical practice is under construction |
+| Item | Content |
 |---|---|
+| Definition | Being capable of being in uncertainties, mysteries and doubts without any irritable reaching after fact and reason. The poet Keats named it, in a letter to the poet's brothers in December 1817, as the quality that goes to form a man of achievement, especially in literature, and which Shakespeare possessed so enormously (Keats, 1817). In later research, for example, a paper studying public health nurses in Japanese local governments introduces it as the ability to stay in uncertainty and ambiguity without rushing to conclusions (Ujihara et al., 2026). 🚧 How the word has been used in psychoanalysis and clinical practice is under construction |
 | Common misunderstandings | It is taken as the endurance of gritting one's teeth and bearing what has no answer. It is also sometimes taken as indecision that puts off deciding, or as an individual ability to be trained and increased |
 | Interpretation from the viewpoint of Love-Driven Development | This passage of Keats's letter has no words of enduring or effort. The poet Coleridge, given as the opposite example, is written of as one who cannot remain content with half-knowledge. What anxiety is is looked at in the chapter "[What is anxiety?](love-driven-dev-en.html#ldd-uncertain)" and on the separate page "[What is anxiety?](anxiety.html)" (in Japanese). 🚧 How this word relates to the [holding](holding.html) of Kesson-Driven Thinking and to pjdhiro's view in the GRIT entry (endurance as resignation and acceptance) is under construction |
 | Conditions under which it works | Keats writes this as the case of a great poet. He closes this passage of the letter by saying that, pursued through, it would perhaps take one no further than this: that with a great poet the sense of Beauty overcomes every other consideration, or rather obliterates all consideration (Keats, 1817) |
@@ -229,8 +234,9 @@ The letter of Keats, who named this word, can be read in "[What is negative capa
 
 <div class="tablefit cols-2">
 
-| Definition | Psychology calls a state in which two or more motives or goals compete and one is torn over which to take conflict. Opposition between people over discrepant wishes, opinions or norms is also called interpersonal conflict (*Saishin shinrigaku jiten*). For ways of handling it, there is an arrangement that divides five modes — competing, collaborating, compromising, avoiding and accommodating — on the two axes of cooperativeness and assertiveness (Kilmann and Thomas, 1977) |
+| Item | Content |
 |---|---|
+| Definition | Psychology calls a state in which two or more motives or goals compete and one is torn over which to take conflict. Opposition between people over discrepant wishes, opinions or norms is also called interpersonal conflict (*Saishin shinrigaku jiten*). For ways of handling it, there is an arrangement that divides five modes — competing, collaborating, compromising, avoiding and accommodating — on the two axes of cooperativeness and assertiveness (Kilmann and Thomas, 1977) |
 | Common misunderstandings | Taking conflict as either good or bad. Either avoiding it or settling it quickly as something bad, or, conversely, seeking it as something that is better the more one clashes. Among researchers and practitioners too, an optimistic view that conflict raises performance and creativity and should be encouraged, and a pessimistic view that it usually harms functioning, have been argued side by side (Greer et al., 2012) |
 | Interpretation from the viewpoint of Love-Driven Development | pjdhiro sees conflict as having no good or bad: it may be bad, and it also has an aspect of collision just before creation. pjdhiro also sees much misunderstanding where an opposition of two things is sorted into good and bad by psychological impression (below the table) |
 | Conditions under which it works | The review sums up that conflict is less likely to harm functioning when conflicts over the content of the task can be handled apart from conflicts over personality and relationships, and when members feel they are within the same goals. Suppressed conflict can grow over time and become harder to resolve (Greer et al., 2012) |
@@ -257,8 +263,9 @@ All three look like two things in opposition. What differs is where, and what co
 
 <div class="tablefit cols-2">
 
-| Definition | The "entrepreneur's mind" row of the management studies table (vision, desire, instinct). Entrepreneurship research has two views: that opportunities are found, or that they are created (Alvarez and Barney, 2007) |
+| Item | Content |
 |---|---|
+| Definition | The "entrepreneur's mind" row of the management studies table (vision, desire, instinct). Entrepreneurship research has two views: that opportunities are found, or that they are created (Alvarez and Barney, 2007) |
 | Common misunderstandings | Something to be given to people through education |
 | Interpretation from the viewpoint of Love-Driven Development | What moves that mind lies beyond the reach of the table. It connects to the hypothesis in "[Is being itself the source?](love-driven-dev-en.html#ldd-conclusion-being)" in the chapter "What is still not known", that managers too may be one point orbiting a center |
 | Conditions under which it works | As a description of situations in which a vision brings people together |

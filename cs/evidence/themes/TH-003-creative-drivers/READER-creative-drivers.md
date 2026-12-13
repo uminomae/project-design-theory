@@ -136,8 +136,9 @@ page:
 
 <div class="tablefit cols-2">
 
-| ハイマン 1950 | 「to sustain the feelings which are stirred in him, as opposed to discharging them (as does the patient)」（p.82）<br>訳：自分の中にかき立てられた感情を、（患者がするように）吐き出すのでなく、保つこと |
+| 原典 | 書かれていること |
 |---|---|
+| ハイマン 1950 | 「to sustain the feelings which are stirred in him, as opposed to discharging them (as does the patient)」（p.82）<br>訳：自分の中にかき立てられた感情を、（患者がするように）吐き出すのでなく、保つこと |
 | 同 | 「the analyst's emotional sensitivity needs to be extensive rather than intensive, differentiating and mobile」（p.82）<br>訳：分析家の感情の感じやすさは、強くではなく広く、見分けられ、動けるものである必要がある |
 | ロジャーズ 1957 | 「To sense the client's anger, fear, or confusion as if it were your own, yet without your own anger, fear, or confusion getting bound up in it」（写しの p.4）<br>訳：来談者の怒りや恐れや混乱を、自分のもののように感じる。それでいて、自分の怒りや恐れや混乱がそこに巻き込まれない |
 | デセティとジャクソン 2004 | 「the person remains aware of the merging between the self and the other」（p.74）<br>訳：人は、自分と相手が溶け合っていることに気づいたままでいる |
@@ -160,8 +161,9 @@ page:
 
 <div class="tablefit cols-2">
 
-| 意識の理解が遅れる | 「Unconsciously I had grasped immediately the seriousness of the situation, hence the sense of worry which I experienced. But my conscious understanding lagged behind」（p.83）<br>訳：無意識では、状況の重さをすぐにつかんでいた。だから不安を感じた。けれども、意識での理解は遅れてついてきた |
+| 項目 | 書かれていること |
 |---|---|
+| 意識の理解が遅れる | 「Unconsciously I had grasped immediately the seriousness of the situation, hence the sense of worry which I experienced. But my conscious understanding lagged behind」（p.83）<br>訳：無意識では、状況の重さをすぐにつかんでいた。だから不安を感じた。けれども、意識での理解は遅れてついてきた |
 | 患者が創ったもの | 「the analyst's counter-transference is not only part and parcel of the analytic relationship, but it is the patient's creation, it is a part of the patient's personality」（p.83）<br>訳：分析家の逆転移は、分析の関係の一部であるだけでなく、患者が創ったものであり、患者の人格の一部である |
 | 分析家の側 | 「he will find ample stimulus for taking himself to task again and again and for continuing the analysis of his own problems」（p.83）<br>訳：分析家は、自分を何度でも問い直し、自分の問題の分析を続ける刺激を、十分に受け取るだろう |
 
@@ -187,8 +189,9 @@ page:
 
 <div class="tablefit cols-2">
 
-| 疑いの苛立ち | パース 1877：疑いは落ち着かない状態で、その苛立ちが、信念へ至ろうとするもがき（探究）を起こす |
+| 項目 | 中身 |
 |---|---|
+| 疑いの苛立ち | パース 1877：疑いは落ち着かない状態で、その苛立ちが、信念へ至ろうとするもがき（探究）を起こす |
 | 困りごと | デューイ 1910：考えることの起こりは、困ること・迷うこと・疑うこと。考えることは、ひとりでに燃え出すものではない |
 | 驚き | パース 1908：探究は、不思議な現象の観察から起こる |
 | 目的の無い遊び | パース 1908：目的を持たない心の遊び（ミュージング）の中から、探究の第一段階が始まる |

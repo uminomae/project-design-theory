@@ -18,8 +18,9 @@
 
 <div class="tablefit cols-2">
 
-| 語の定義 | 辞書と事典は、意思決定を、二つ以上の選択肢から一つを選ぶことと定義する。研究の報告には、課題を決め目標を置き行為を設計することを問題解決、評価して選ぶことを意思決定と呼び分けるものがある |
+| 項目 | 中身 |
 |---|---|
+| 語の定義 | 辞書と事典は、意思決定を、二つ以上の選択肢から一つを選ぶことと定義する。研究の報告には、課題を決め目標を置き行為を設計することを問題解決、評価して選ぶことを意思決定と呼び分けるものがある |
 | 合理的な選び方 | 値打ちは値段でなく各人が得る効用で測る（ベルヌーイ）。信念の度合いは、それに基づいて行動する用意の度合いで測る（ラムジー）。首尾一貫して選ぶ人は、期待効用を最大にするように振る舞う（サヴェッジ） |
 | 物差しに合わない選び方 | 確実さの近くでの安全の好み（アレ）と、情報の曖昧さを避ける好み（エルズバーグ）は、思慮深い人が熟慮しても、合理的な選び方の公理に従わない場面を示した |
 | 限定合理性 | 人は、選択肢を探して見つけなければならず、結果をよく知らない。求める水準を満たすものが見つかったら探すのを止める（サイモンの満足化）。どんな単純化が合うかは、環境の構造にもよるかもしれない |
@@ -52,8 +53,9 @@
 
 <div class="tablefit cols-2">
 
-| アメリカ心理学会の辞典 | 「the cognitive process of choosing between two or more alternatives」<br>訳：二つ以上の選択肢のあいだで選ぶ認知の過程。心理学者は、複雑な課題での多くの決定を統計で分析する道と、単純な決定を実験で操作する道の二つで理解しようとしてきた、と続けます |
+| 項目 | 書かれていること |
 |---|---|
+| アメリカ心理学会の辞典 | 「the cognitive process of choosing between two or more alternatives」<br>訳：二つ以上の選択肢のあいだで選ぶ認知の過程。心理学者は、複雑な課題での多くの決定を統計で分析する道と、単純な決定を実験で操作する道の二つで理解しようとしてきた、と続けます |
 | 『日本大百科全書』 | 「特定の状況あるいは将来おこると考えられる状況からの要求や要請に対応して、目標を選択し、その時点における利用可能な一群の手段のなかから特定の手段を選択すること。決定作成ともいう。」政治学と経営学の意思決定の研究は、第二次世界大戦の後に特に進んだ、と書きます |
 | 『最新 心理学事典』 | 「問題解決に当たって，実行可能な行為の中から最適と思われるものを選択すること。行為選択ともいう。」心理学の理論を、規範的な理論と記述的な理論に分け、応用のためのモデルを処方モデルと呼ぶ節があります |
 | 全米科学アカデミーの報告 | 「The first three of these activities—fixing agendas, setting goals, and designing actions—are usually called problem solving; the last, evaluating and choosing, is usually called decision making.」（pp.18–19 のあたり）<br>訳：課題を決める・目標を置く・行為を設計する、のはじめの三つはふつう問題解決と呼ばれ、最後の、評価して選ぶ、はふつう意思決定と呼ばれる |
@@ -91,8 +93,9 @@
 
 <div class="tablefit cols-2">
 
-| 二万ドゥカートのくじ | 貧しい人が、半々の見込みで何も無いか二万ドゥカートかのくじを九千で売るのは愚かか、に「Id mihi non videtur」（ベルヌーイ §3、p.176）<br>訳：私にはそう思えない |
+| 項目 | 書かれていること |
 |---|---|
+| 二万ドゥカートのくじ | 貧しい人が、半々の見込みで何も無いか二万ドゥカートかのくじを九千で売るのは愚かか、に「Id mihi non videtur」（ベルヌーイ §3、p.176）<br>訳：私にはそう思えない |
 | 千ドゥカートの儲け | 「pauperis magis refert lucrum facere mille ducatorum quam divitis, etsi pretium utrique idem sit」（ベルヌーイ §3、p.176）<br>訳：千ドゥカートの儲けは、値段は二人に同じでも、豊かな人より貧しい人にとって大事である |
 | 値段でなく効用 | 「valor non est aestimandus ex pretio rei, sed ex emolumento, quod unusquisque inde capessit」（ベルヌーイ §3、p.176）<br>訳：価値は、ものの値段からでなく、各人がそこから得る効用から見積もるべきだ |
 | 判決でなく助言 | 「non iudicia sed consilia danda sunt」（ベルヌーイ §2、p.176）<br>訳：与えるべきは判決ではなく助言である |
@@ -127,8 +130,9 @@
 
 <div class="tablefit cols-2">
 
-| 同語反復 | アレは、合理性を公理系への従いで定義すれば、合理的な人はベルヌーイの定式に従うべきだという主張は「une proposition purement tautologique」（純粋に同語反復の命題）になる、と書きます（1953、p.54） |
+| 項目 | 書かれていること |
 |---|---|
+| 同語反復 | アレは、合理性を公理系への従いで定義すれば、合理的な人はベルヌーイの定式に従うべきだという主張は「une proposition purement tautologique」（純粋に同語反復の命題）になる、と書きます（1953、p.54） |
 | 二つの合理性 | アレは、合理性の定義を、抽象的には自分自身と矛盾しないこと、経験的には合理的に振る舞うと考える理由のある人が実際にすることの観察、の二つに分け、後者をとります（1953、p.55） |
 | 確実さの近くの安全 | 「the preference for security in the neighbourhood of certainty」（アレのノーベル講演 1988、p.240）<br>訳：確実さの近くでの安全の好み |
 | どの回答者も | 「for every subject, there was no index, the maximization of whose mathematical expectation could explain the observed behaviour」（アレのノーベル講演 1988、p.240）<br>訳：どの回答者についても、その数学的期待値を最大にすることで、観察された振る舞いを説明できる指標は無かった |
@@ -168,8 +172,9 @@
 
 <div class="tablefit cols-2">
 
-| 二つの遊び場 | 「To the public works administrator, a playground was a physical facility, serving as a green oasis in the crowded gray city. To the recreation administrator, a playground was a social facility, where children could play together with adult help and guidance.」（講演 p.352）<br>訳：公共事業の長にとって、遊び場は、混み合った灰色の街の緑のオアシスとなる物の設備だった。レクリエーションの長にとって、遊び場は、子どもが大人の手助けと導きのもとで一緒に遊べる、社会の設備だった |
+| 項目 | 書かれていること |
 |---|---|
+| 二つの遊び場 | 「To the public works administrator, a playground was a physical facility, serving as a green oasis in the crowded gray city. To the recreation administrator, a playground was a social facility, where children could play together with adult help and guidance.」（講演 p.352）<br>訳：公共事業の長にとって、遊び場は、混み合った灰色の街の緑のオアシスとなる物の設備だった。レクリエーションの長にとって、遊び場は、子どもが大人の手助けと導きのもとで一緒に遊べる、社会の設備だった |
 | 管理の中心 | 「that decision making is the heart of administration」（講演 p.353。『経営行動』の言葉を自分で引いた所）<br>訳：決定が管理の中心である |
 | 探索と満足化 | 「As soon as he discovered an alternative for choice meeting his level of aspiration, he would terminate the search and choose that alternative. I called this mode of selection satisficing.」（講演 p.356）<br>訳：求める水準を満たす選択肢を見つけたらすぐに探索を止め、その選択肢を選ぶ。この選び方を私は満足化と呼んだ |
 | 最適化しない | 「Evidently, organisms adapt well enough to "satisfice"; they do not, in general, "optimize."」（1956、p.129）<br>訳：明らかに、生き物は「満足化」するのに十分なほどには適応している。ふつう「最適化」はしない |
@@ -207,8 +212,9 @@
 
 <div class="tablefit cols-2">
 
-| 意思決定の問題 | 「A decision problem is defined by the acts or options among which one must choose, the possible outcomes or consequences of these acts, and the contingencies or conditional probabilities that relate outcomes to acts.」（1981、p.453）<br>訳：意思決定の問題は、選ばなければならない行為、その行為のありうる結果、結果と行為を結ぶ条件付きの確率によって定義される |
+| 項目 | 書かれていること |
 |---|---|
+| 意思決定の問題 | 「A decision problem is defined by the acts or options among which one must choose, the possible outcomes or consequences of these acts, and the contingencies or conditional probabilities that relate outcomes to acts.」（1981、p.453）<br>訳：意思決定の問題は、選ばなければならない行為、その行為のありうる結果、結果と行為を結ぶ条件付きの確率によって定義される |
 | 決定の枠 | 「We use the term "decision frame" to refer to the decision-maker's conception of the acts, outcomes, and contingencies associated with a particular choice.」（1981、p.453）<br>訳：ある選択に伴う行為・結果・条件を、決める人がどう捉えているかを「決定の枠」と呼ぶ |
 | 近道の判断 | 「In general, these heuristics are quite useful, but sometimes they lead to severe and systematic errors.」（1974、p.1124）<br>訳：概して、これらの近道はとても役に立つが、ときに深刻で系統立った誤りに導く |
 | 価値を担うもの | 「the carriers of value are changes in wealth or welfare, rather than final states」（1979、p.277）<br>訳：価値を担うのは、最終的な状態でなく、富や暮らし向きの変化である |
@@ -243,8 +249,9 @@
 
 <div class="tablefit cols-2">
 
-| 限定合理性の地図 | 「Our research attempted to obtain a map of bounded rationality」（カーネマン 2003、p.1449）<br>訳：私たちの研究は、限定合理性の地図を得ようとした |
+| 項目 | 書かれていること |
 |---|---|
+| 限定合理性の地図 | 「Our research attempted to obtain a map of bounded rationality」（カーネマン 2003、p.1449）<br>訳：私たちの研究は、限定合理性の地図を得ようとした |
 | 帰無仮説の出どころ | 「The rational-agent model was our starting point and the main source of our null hypotheses」（カーネマン 2003、p.1449）<br>訳：合理的な行為者のモデルは、私たちの出発点であり、帰無仮説の主な出どころだった |
 | バットとボール | 「A bat and a ball cost $1.10 in total. The bat costs $1 more than the ball. How much does the ball cost?」（カーネマン 2003、p.1450。フレデリックの問い）<br>訳：バットとボールは合わせて 1 ドル 10 セント。バットはボールより 1 ドル高い。ボールはいくらか。プリンストン大学の学生の 50%（47/93）、ミシガン大学の学生の 56%（164/293）が誤った答えを出した |
 | 直観で決める | 「most judgments and most choices are made intuitively」（カーネマン 2003、p.1450）<br>訳：大半の判断と大半の選択は直観でなされる |
@@ -281,8 +288,9 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <div class="tablefit cols-2">
 
-| 比べた場面の少なさ | 「In an analysis of 156 decision points, we found that in only 28 was more than one option even identified. In only 16 did the FGC report doing any relative evaluation」（クラインら 1988、p.17）<br>訳：156 の決定点のうち、選択肢が二つ以上挙がったのは 28 だけで、指揮官が比べたと言ったのは 16 だけだった |
+| 項目 | 書かれていること |
 |---|---|
+| 比べた場面の少なさ | 「In an analysis of 156 decision points, we found that in only 28 was more than one option even identified. In only 16 did the FGC report doing any relative evaluation」（クラインら 1988、p.17）<br>訳：156 の決定点のうち、選択肢が二つ以上挙がったのは 28 だけで、指揮官が比べたと言ったのは 16 だけだった |
 | 決定をしていると感じない | 「the FGCs were clear that they were not aware of other options. That is why they did not feel that they were making decisions.」（クラインら 1988、p.12）<br>訳：指揮官たちは、ほかの選択肢に気づいていなかったとはっきり言った。だから、彼らは決定をしていると感じていなかった |
 | 実験室の型は、ほとんど無い | 「we found virtually no instances of the standard laboratory paradigm for decision making: conscious and deliberate selection of one alternative from several」（クラインら 1988、p.11）<br>訳：意思決定の実験室の標準の型、つまり幾つかの選択肢から一つを意識して熟慮して選ぶことの例は、ほとんど見つからなかった |
 | 呼び起こされる決定 | 「the decision is primed by the way the situation is recognized and not completely determined by that recognition」（クライン 1993、p.140）<br>訳：決定は、状況がどう見分けられるかによって呼び起こされるが、その見分けだけで決まり切るのではない |
@@ -320,8 +328,9 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <div class="tablefit cols-2">
 
-| 空間を絞る | 「somatic markers normally help constrain the decision-making space by making that space manageable for logic-based, cost-benefit analyses」（ダマシオ 1996、p.1415）<br>訳：体の印は、ふつう、意思決定の空間を、論理に基づく損得の分析で扱える大きさにすることで、絞るのを助ける |
+| 項目 | 書かれていること |
 |---|---|
+| 空間を絞る | 「somatic markers normally help constrain the decision-making space by making that space manageable for logic-based, cost-benefit analyses」（ダマシオ 1996、p.1415）<br>訳：体の印は、ふつう、意思決定の空間を、論理に基づく損得の分析で扱える大きさにすることで、絞るのを助ける |
 | 印が無いと | 「In the absence of a somatic marker, options and outcomes become virtually equalized」（ダマシオ 1996、p.1415）<br>訳：体の印が無いと、選択肢と結果はほぼ等しくなる |
 | 感じなしの決定 | ダマシオは、日々の決定のうちいくつもは間違いなく感じなしに進む、と書き、それは体の状態が起きていないことでなく、注意が向いていないだけだ、と続けます（1996、p.1416） |
 | 印は要らない | 「there is no need to appeal to nonconscious somatic markers」（マイアとマクレランド 2004、p.16075）<br>訳：無意識の体の印を持ち出す必要はない |
@@ -362,8 +371,9 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <div class="tablefit cols-2">
 
-| 寄せ集め | 「the maker of governmental policy is not a rational, unitary decisionmaker but rather a conglomerate of large organizations and political actors」（p.2）<br>訳：政府の政策をつくる者は、合理的で単一の意思決定者ではなく、大きな組織と政治の担い手の寄せ集めである |
+| 項目 | 書かれていること |
 |---|---|
+| 寄せ集め | 「the maker of governmental policy is not a rational, unitary decisionmaker but rather a conglomerate of large organizations and political actors」（p.2）<br>訳：政府の政策をつくる者は、合理的で単一の意思決定者ではなく、大きな組織と政治の担い手の寄せ集めである |
 | 組織の出力 | 「what the rational policy model analyst categorizes as "acts" and "choices" are instead outputs of large organizations functioning according to standard patterns of behavior」（p.3）<br>訳：合理的政策の模型が「行為」「選択」と分類するものは、実は、標準の行動の型に従って働く大きな組織の出力である |
 | 駆け引きの帰結 | 起きたことを「neither as choices nor as outputs」、政府の中で階層に並んだ担い手どうしの、重なり合う駆け引きのゲームの帰結として見ます（p.3） |
 | どの模型か | 「Which model an analyst employs does make a difference.」（p.56）<br>訳：分析者がどの模型を使うかで、違いが出る |
@@ -393,8 +403,9 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <div class="tablefit cols-2">
 
-| 行動を通して選好を見つける | 組織化された無秩序は「discovers preferences through action more than it acts on the basis of preferences」（p.1）<br>訳：選好に基づいて行動するより、行動を通して選好を見つける |
+| 項目 | 書かれていること |
 |---|---|
+| 行動を通して選好を見つける | 組織化された無秩序は「discovers preferences through action more than it acts on the basis of preferences」（p.1）<br>訳：選好に基づいて行動するより、行動を通して選好を見つける |
 | 組織とは | 「an organization is a collection of choices looking for problems, issues and feelings looking for decision situations in which they might be aired, solutions looking for issues to which they might be the answer, and decision makers looking for work」（p.2）<br>訳：組織は、問題を探す選択、表に出る場を探す論点と感情、答えになれる論点を探す解、仕事を探す意思決定者の寄せ集めである |
 | ゴミ箱 | 「one can view a choice opportunity as a garbage can into which various kinds of problems and solutions are dumped by participants as they are generated」（p.2）<br>訳：選択の機会を、参加者が、さまざまな問題と解を生まれるそばから投げ込むゴミ箱と見ることができる |
 | 決定とは | 「a decision is an outcome or interpretation of several relatively independent streams within an organization」（pp.2–3）<br>訳：決定は、組織の中のいくつかの相対的に独立した流れの帰結、あるいはその解釈である |
@@ -426,8 +437,9 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <div class="tablefit cols-2">
 
-| 順は単純でない | 「We find logic in delineating distinct phases of the strategic decision process, but not in postulating a simple sequential relationship between them.」（ミンツバーグら 1976、p.252）<br>訳：戦略的な決定の過程に別々の位相を描き分けることには筋があるが、位相のあいだに単純な順の関係を置くことには筋がない |
+| 項目 | 書かれていること |
 |---|---|
+| 順は単純でない | 「We find logic in delineating distinct phases of the strategic decision process, but not in postulating a simple sequential relationship between them.」（ミンツバーグら 1976、p.252）<br>訳：戦略的な決定の過程に別々の位相を描き分けることには筋があるが、位相のあいだに単純な順の関係を置くことには筋がない |
 | 三つの問い | 「What kind of a situation is this? What kind of a person am I? What does a person such as I do in a situation such as this」（マーチとオルセン 2004、p.4）<br>訳：これはどんな状況か。私はどんな者か。私のような者は、こういう状況で何をするか |
 | はっきりした論理 | 「a clear logic will dominate a less clear logic」（マーチとオルセン 2004、p.20）<br>訳：はっきりした論理が、はっきりしない論理を押さえて（行為を導く側に立つ） |
 | 正統への不満 | 「Although most organizational analyses begin and end with decision making, there is growing dissatisfaction with this orthodoxy.」（ワイク 1993、再録 p.6）<br>訳：組織の分析の多くは意思決定に始まり意思決定に終わるが、この正統への不満が高まっている |
@@ -453,8 +465,9 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <div class="tablefit cols-2">
 
-| 選ぶこと | 辞書と、合理的な選び方の理論は、意思決定を、選択肢の中から一つを選ぶことと見る。物差しは、結果ごとに確からしさと値打ちを掛け合わせて足した期待効用（ベルヌーイ・ラムジー・サヴェッジ）。熟慮した人がこの物差しに従わない場面もあり、そこには確実さの近くでの安全の好みや、情報の曖昧さが入っている（アレ・エルズバーグ） |
+| 項目 | 中身 |
 |---|---|
+| 選ぶこと | 辞書と、合理的な選び方の理論は、意思決定を、選択肢の中から一つを選ぶことと見る。物差しは、結果ごとに確からしさと値打ちを掛け合わせて足した期待効用（ベルヌーイ・ラムジー・サヴェッジ）。熟慮した人がこの物差しに従わない場面もあり、そこには確実さの近くでの安全の好みや、情報の曖昧さが入っている（アレ・エルズバーグ） |
 | 探して、止めること | サイモンは、選ぶ前に選択肢を探す働きを置き、十分によいものが見つかれば止める、と見る。どの単純化が合うかは環境の構造にもよる（サイモン・ギゲレンツァー） |
 | 捉えて、見積もること | 選ぶ人は、問題を枠に入れ、参照点からの得と損として見積もる。枠は言い表し方で動き、確からしさの見積もりは近道の判断に頼る（カーネマンとトヴェルスキー）。大半の判断は直観の速い働きでなされ、遅い働きの見張りはふだんゆるい、という見方がある（カーネマン）。さまざまな特徴を二つの一般的なシステムにまとめる見方は単純すぎるという批判（エヴァンズ）や、近道の判断の名札が過程の説明の代わりになっているという批判（ギゲレンツァー）もある |
 | 見分けて、試すこと | 経験のある人は、選択肢を比べるより、状況の型を見分け、最初の一案を取り、必要なら頭の中で試す。その直観が当たるかは、環境の規則性と学ぶ機会による（クライン・カーネマンとクライン） |
@@ -476,8 +489,9 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <div class="tablefit cols-2">
 
-| 1. サイモンの振り返りから入る | サイモンのノーベル賞の講演（1978、[nobelprize.org](https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf)、pp.343–371）。まず pp.352–356 で、ミルウォーキーの遊び場の調査から満足化までの道のりを、本人が振り返っています |
+| 項目 | 中身 |
 |---|---|
+| 1. サイモンの振り返りから入る | サイモンのノーベル賞の講演（1978、[nobelprize.org](https://www.nobelprize.org/uploads/2018/06/simon-lecture.pdf)、pp.343–371）。まず pp.352–356 で、ミルウォーキーの遊び場の調査から満足化までの道のりを、本人が振り返っています |
 | 2. 物差しと、その反例を読む | アレのノーベル賞の講演（1988、[nobelprize.org](https://www.nobelprize.org/uploads/2018/06/allais-lecture.pdf)、20 頁ほど）。まず pp.239–240 の、不確かさのもとでの選択の節。続けて、エルズバーグの RAND の論文（1961、[Wayback の RAND の PDF](https://web.archive.org/web/2018/https://www.rand.org/content/dam/rand/pubs/papers/2008/P2173.pdf)、33 頁）。まず pp.11–12 の二つの壺の問いと、p.16 から始まる第 III 節 |
 | 3. 判断のずれを読む | トヴェルスキーとカーネマンの 1981 年の論文（[ノースカロライナ州立大学の授業の頁](https://www.csc2.ncsu.edu/faculty/mpsingh/local/Social/f24/wrap/readings/Tversky+Kahneman-framing-1981.pdf)、pp.453–458 の 6 頁）。病気の問題が初めの頁にあります |
 | 4. 二人の仕事の全体を見る | カーネマンの 2003 年の論文（[プリンストン大学の頁の写し](https://web.archive.org/web/20240312165332/https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/maps_bounded_rationality_dk_2003.pdf)、pp.1449–1475 の 27 頁）。まず pp.1449–1452 で、地図の考えと、二つの働きと、バットとボールの問い |

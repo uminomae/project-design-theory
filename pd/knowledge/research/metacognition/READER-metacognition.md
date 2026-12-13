@@ -18,8 +18,9 @@
 
 <div class="tablefit cols-2">
 
-| メタ認知 | 認知の現象についての知識と認知（フラベル 1979。自分の認知に限らず、人一般・課題・方略についての知識も入る）。このページは、そのうち自分が考えていること・感じていることを対象として見る働きに注目する |
+| 項目 | 中身 |
 |---|---|
+| メタ認知 | 認知の現象についての知識と認知（フラベル 1979。自分の認知に限らず、人一般・課題・方略についての知識も入る）。このページは、そのうち自分が考えていること・感じていることを対象として見る働きに注目する |
 | 自己の対象化 | その中から見ていて見えなかったものが、対象として見えるようになること（キーガンの主体と客体） |
 | 他者視点取得 | 相手の立場に身を置き、相手から物事がどう見えるかを見ようとすること（デイヴィス 1980 の尺度が測るもの） |
 | 混ざる理由 | 人は、自分に向けられた他者の態度を取ることで、自分を対象にできるようになる（ミード 1934）。二つが混ざるのはそのためではないか、がこのページの仮説 |
@@ -86,8 +87,9 @@ pjdhiro は、止観で自分の中を観ていく作業を、こう説明して
 
 <div class="tablefit cols-2">
 
-| リーバーマンたち 2007 | 「The results indicated that affect labeling, relative to other forms of encoding, diminished the response of the amygdala and other limbic regions to negative emotional images. Additionally, affect labeling produced increased activity in a single brain region, right ventrolateral prefrontal cortex (RVLPFC).」（p.421）<br>訳：感情のラベリングは、ほかの受け取り方に比べて、否定的な感情の画像への扁桃体とほかの辺縁系の反応を弱めた。また、感情のラベリングでは、右の腹外側前頭前野という一つの部位の働きが強まった |
+| 原典 | 書かれていること |
 |---|---|
+| リーバーマンたち 2007 | 「The results indicated that affect labeling, relative to other forms of encoding, diminished the response of the amygdala and other limbic regions to negative emotional images. Additionally, affect labeling produced increased activity in a single brain region, right ventrolateral prefrontal cortex (RVLPFC).」（p.421）<br>訳：感情のラベリングは、ほかの受け取り方に比べて、否定的な感情の画像への扁桃体とほかの辺縁系の反応を弱めた。また、感情のラベリングでは、右の腹外側前頭前野という一つの部位の働きが強まった |
 | トーレとリーバーマン 2018 | 「Individuals are largely unaware of the regulatory effects of affect labeling」（p.119）<br>訳：人は、感情のラベリングが感情を調えることに、ほとんど気づいていない |
 | 同 | 「Although it does not require intent to regulate an emotional experience for it to be effective, affect labeling is not effortless as it does require a conscious conversion of either the internal emotional experience or the external evocative stimulus into a linguistic symbol.」（p.119）<br>訳：効くのに感情を調えようという意図は要らないが、感情のラベリングは手間なしではない。内の感情の体験か、外の感情を呼ぶものを、言葉の記号へ意識して置き換えることが要るからだ |
 | カシュダンたち 2015 | 「The skill of labeling experience with a high degree of specificity ... at other times defined as the skill of constructing and representing experience with a high degree of granularity (i.e., fine-grained distinctions).」（p.12・表 1）<br>訳：体験を、高い具体さで名づける技能。別のときには、体験を、高い粒度（細かい区別）で組み立てて表す技能と定義される |
@@ -166,8 +168,9 @@ pjdhiro は、精神が育つために大切なことを、二つ挙げていま
 
 <div class="tablefit cols-2">
 
-| 1. メタ認知の始まりを読む | フラベル 1979（[誌面の走査](https://jwilson.coe.uga.edu/emat7050/Students/Wilson/Flavell%20(1979).pdf)）。6 頁の短い論文で、p.906 の書き出しに定義があります |
+| 項目 | 中身 |
 |---|---|
+| 1. メタ認知の始まりを読む | フラベル 1979（[誌面の走査](https://jwilson.coe.uga.edu/emat7050/Students/Wilson/Flavell%20(1979).pdf)）。6 頁の短い論文で、p.906 の書き出しに定義があります |
 | 2. 主体と客体を読む | キーガン 2000（再録の [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)）の第 3 章、再録の版の p.45 前後 |
 | 3. 他者の態度と自己を読む | ミード 1934 の「The Self and the Organism」（[Wayback の記録](https://web.archive.org/web/20230324170239/https://brocku.ca/MeadProject/Mead/pubs2/mindself/Mead_1934_18.html)）と「Play, the Game, and the Generalized Other」（[Wayback の記録](https://web.archive.org/web/20261005153911/https://brocku.ca/MeadProject/Mead/pubs2/mindself/Mead_1934_20.html)） |
 | 4. 視点取得の測り方を読む | デイヴィス 1980（[著者の原稿の打ち直し](https://www.uv.es/friasnav/Davis_1980.pdf)）の要旨と尺度の項目 |

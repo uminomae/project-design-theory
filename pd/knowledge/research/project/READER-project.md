@@ -16,9 +16,11 @@
 
 <p class="reader-lead" id="pj-definition"><span class="reader-lead__label">一旦の定義</span>プロジェクトとは、独自の成果とその先の価値に向けて、始まりと終わりを区切って行う取り組みです。そのために人が一時的に集まる組み方として見ることも、先に立てる計画として見ることもあります。</p>
 
-## どの定義にも共通すること
+## 団体の定義に共通すること
 
 <!--OPEN-->
+
+<a id="どの定義にも共通すること"></a>
 
 <div class="ps-sub">
 
@@ -98,7 +100,7 @@ AXELOS は、プロジェクトマネジメントの手法 PRINCE2 の資格を�
 
 **行う取り組み**<br>PMI と APM は、プロジェクトを人が行う取り組み（endeavour）として、AXELOS は事業（venture）として書いています。
 
-**一時的に集まる組織**<br>プロジェクトを、会社のような長く続く組織とは別の「一時的な組織」として見る研究が、経営学の中にあります。バッカーは、研究開発のプロジェクト・演劇や映画の制作・緊急対応のチームなどを、前もって区切られた期間に、複雑な課題へ一緒に取り組む人の集まりとしてまとめました。英国政府の共通用語集は、人の集まりではなく、成果物を届けるためにつくられる、一時的なマネジメントの環境としてプロジェクトを書いています。一旦の定義の「人が一時的に集まる組み方」は、バッカーたちの見方です。人が集まって取り組むことの利点については、心理学者のウェグナーが交換記憶（transactive memory）という見方を出しています。ウェグナーは、一人ひとりの記憶とそのあいだの伝え合いを合わせた仕組みが、一人ひとりの記憶を合わせた以上のものになり、その利点が集団を作る動機になる、と書いています。ウェグナーの例は主に夫婦や家族で、これをプロジェクトに人が集まる理由に当てるのは、このページの読みです。
+**一時的に集まる組織**<br>プロジェクトを、会社のような長く続く組織とは別の「一時的な組織」として見る研究が、経営学の中にあります。バッカーは、研究開発のプロジェクト・演劇や映画の制作・緊急対応のチームなどを、前もって区切られた期間に、複雑な課題へ一緒に取り組む人の集まりとしてまとめました。英国政府の共通用語集は、人の集まりではなく、成果物を届けるためにつくられる、一時的なマネジメントの環境としてプロジェクトを書いています。一旦の定義の「人が一時的に集まる組み方」は、バッカーたちの見方です。人が集まって取り組むことの利点については、心理学者のウェグナーが交換記憶（transactive memory）という見方を出しています（この語を名付けたのは、1985 年のウェグナー、ジュリアーノ、ハーテルの三人の章です）。ウェグナーは、一人ひとりの記憶とそのあいだの伝え合いを合わせた仕組みが、一人ひとりの記憶を合わせた以上のものになり、その利点が集団を作る動機になる、と書いています。ウェグナーの例は主に夫婦や家族で、これをプロジェクトに人が集まる理由に当てるのは、このページの読みです。
 
 **先に立てる計画**<br>日本語の辞書は、プロジェクトを、企画・計画事業・研究開発計画（デジタル大辞泉）、研究や事業などの開発計画（精選版 日本国語大辞典）と、計画の側の語で書いています。
 
@@ -119,6 +121,8 @@ AXELOS は、プロジェクトマネジメントの手法 PRINCE2 の資格を�
 ウェグナーは、交換記憶を "a set of individual memory systems in combination with the communication that takes place between individuals" と定義しています（p.186）。その仕組みは "more than its individual component systems" だ、とも書いています（p.190）。利点が集団を作る動機になることは、"provide the impetus for the formation of many groups that would not even be formed otherwise" の所です（p.197）。弱みとして、集団の中で誰が何の知識を受け持つかの道筋がはっきり決まっていないと、情報が落ちることも挙げています（pp.197–198）。日本語の筋は、原文から Claude が訳したものです。
 
 出典：[Wegner (1987)](https://doi.org/10.1007/978-1-4612-4634-3_9) "Transactive Memory: A Contemporary Analysis of the Group Mind", B. Mullen & G. R. Goethals (Eds.), *Theories of Group Behavior*, pp.185–208, Springer（著者のサイトの文献表は 1986 年としています。[著者のハーバード大学の研究室のサイトにある誌面の走査](https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner%20Transactive%20Memory.pdf)で本文を確認。頁は誌面の頁）。
+
+名付けの出典：[Wegner, Giuliano & Hertel (1985)](https://doi.org/10.1007/978-1-4612-5044-9_12) "Cognitive Interdependence in Close Relationships", W. Ickes (Ed.), *Compatible and Incompatible Relationships*, pp.253–276, Springer。p.254 に "what we term *transactive memory*" とあります（[著者のハーバード大学の研究室のサイトにある誌面の走査](https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner,%20Giuliano,%20&%20Hertel%20(1985)%20Cognitive%20interdependence.pdf)で確認）。
 
 </details>
 

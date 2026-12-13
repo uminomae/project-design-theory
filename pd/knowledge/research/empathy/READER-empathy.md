@@ -28,8 +28,9 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 
 <div class="tablefit cols-2">
 
-| 狭い共感 | 相手と同じ形の感情を持ち、それが相手から来たと分かっている状態（de Vignemont と Singer 2006 の定義の趣旨） |
+| 項目 | 中身 |
 |---|---|
+| 狭い共感 | 相手と同じ形の感情を持ち、それが相手から来たと分かっている状態（de Vignemont と Singer 2006 の定義の趣旨） |
 | 広い共感 | 相手の状態を見ることで、自分の側に、相手の状態に合った状態が生まれる過程の全体。情動伝染も同情も含む（Preston と de Waal 2002） |
 | 分ける軸 | 自分と相手の区別があるか・状態が同じになるか（原典の軸）。何が同じになるか（気持ち・ふるまい・自分そのもの）と、本人が気づいているか（このページが足した軸） |
 | 似た言葉 | 情動伝染・模倣・心の理論・視点取得・同情・思いやり・共感的理解・感情移入・一体感・共鳴 |
@@ -61,8 +62,9 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 
 <div class="tablefit cols-2">
 
-| ヒューム 1739–40（1888 年の版） | 「that propensity we have to sympathize with others, and to receive by communication their inclinations and sentiments, however different from, or even contrary to our own」（p.316）<br>訳：他人に共に感じ、他人の傾きや気持ちを、自分のものとどれほど違っても、反対でさえあっても、伝わりによって受け取る、私たちの性向 |
+| 原典 | 書かれていること |
 |---|---|
+| ヒューム 1739–40（1888 年の版） | 「that propensity we have to sympathize with others, and to receive by communication their inclinations and sentiments, however different from, or even contrary to our own」（p.316）<br>訳：他人に共に感じ、他人の傾きや気持ちを、自分のものとどれほど違っても、反対でさえあっても、伝わりによって受け取る、私たちの性向 |
 | スミス 1759 | 「it is by changing places in fancy with the sufferer, that we come either to conceive or to be affected by what he feels」（p.3）<br>訳：苦しむ人と想像の中で場所を替えることによって、私たちは、その人が感じていることを思い描いたり、それに動かされたりする |
 | スミス 1759 | 「Sympathy … may now, however, without much impropriety, be made use of to denote our fellow-feeling with any passion whatever」（p.6）<br>訳：sympathy は、今では、どんな情念であれ、それを共に感じることを指すのに使ってもよいだろう |
 | リップス 1903（論文） | 「Sie ist die Tatsache, daß der Gegensatz zwischen mir und dem Gegenstand verschwindet, oder, richtiger gesagt, noch nicht besteht」（p.188）<br>訳：それは、私と対象とのあいだの対立が消える、正しく言えば、まだ無い、という事実である |
@@ -108,8 +110,9 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 
 <div class="tablefit cols-2">
 
-| ヒューム 1739–40（1888 年の版） | 「In order to account for this phenomenon 'twill be necessary to take some compass, and first explain the nature of sympathy」（p.316）<br>訳：この現象を説明するには、少し回り道をして、まず sympathy の性質を明らかにしなければならない |
+| 原典 | 書かれていること |
 |---|---|
+| ヒューム 1739–40（1888 年の版） | 「In order to account for this phenomenon 'twill be necessary to take some compass, and first explain the nature of sympathy」（p.316）<br>訳：この現象を説明するには、少し回り道をして、まず sympathy の性質を明らかにしなければならない |
 | スミス 1759 | 「How selfish soever man may be supposed, there are evidently some principles in his nature, which interest him in the fortune of others, and render their happiness necessary to him, though he derives nothing from it except the pleasure of seeing it」（p.1）<br>訳：人がどれほど利己的だと考えられようとも、人の本性には明らかに、他人の運命に関心を持たせ、他人の幸せを、それを見る喜びのほかに何も得なくても、自分に必要なものとする原理がある |
 | フィッシャー 1873 | 「Es ist also ein unbewusstes Versetzen der eigenen Leibform und hiemit auch der Seele in die Objektsform. Hieraus ergab sich mir der Begriff, den ich Einfühlung nenne」（p.VII）<br>訳：それは、自分の体の形を、それとともに心をも、知らないうちに対象の形の中へ移し入れることである。ここから、私が Einfühlung と呼ぶ概念が出てきた |
 | リップス 1903（本） | 「Im ästhetischen Objekt ist das Sinnliche jederzeit „Symbol" eines seelischen Inhaltes; es ist belebt oder beseelt」（p.96）<br>訳：美の対象では、感覚されるものはいつも心の中身の「象徴」であり、生かされ、魂を与えられている |
@@ -141,8 +144,9 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 
 <div class="tablefit cols-2">
 
-| 一 | 自分が、感情の状態にある |
+| 項目 | 中身 |
 |---|---|
+| 一 | 自分が、感情の状態にある |
 | 二 | その状態が、相手の感情の状態と同じ形をしている |
 | 三 | その状態が、相手の感情の状態を見るか想像することで生まれた |
 | 四 | 自分の感情の源が相手だと、自分で分かっている |
@@ -159,8 +163,9 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 
 <div class="tablefit cols-2">
 
-| プレストンとドゥ・ヴァール 2002 | 「any process where the attended perception of the object's state generates a state in the subject that is more applicable to the object's state or situation than to the subject's own prior state or situation」（p.4） |
+| 原典 | 書かれていること |
 |---|---|
+| プレストンとドゥ・ヴァール 2002 | 「any process where the attended perception of the object's state generates a state in the subject that is more applicable to the object's state or situation than to the subject's own prior state or situation」（p.4） |
 | 同 | 「All forms of empathy involve some level of emotional contagion and personal distress (if only at the representational level)」（p.4） |
 | ドゥ・ヴィニュモンとジンガー 2006 | 「(i) one is in an affective state; (ii) this state is isomorphic to another person's affective state; (iii) this state is elicited by the observation or imagination of another person's affective state; (iv) one knows that the other person is the source of one's own affective state」（p.435） |
 | 同 | 「emotional contagion involves affect sharing but does not meet the condition of self–other distinction」（p.435） |
@@ -202,8 +207,9 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 
 <div class="tablefit cols-2">
 
-| ハットフィールドら 1993 | 「The tendency to automatically mimic and synchronize expressions, vocalizations, postures, and movements with those of another person's and, consequently, to converge emotionally」（著者稿 pp.3–4。1992 年の章の定義を引いたもの） |
+| 原典 | 書かれていること |
 |---|---|
+| ハットフィールドら 1993 | 「The tendency to automatically mimic and synchronize expressions, vocalizations, postures, and movements with those of another person's and, consequently, to converge emotionally」（著者稿 pp.3–4。1992 年の章の定義を引いたもの） |
 | 同 | 「As people nonconsciously and automatically mimic their companions' fleeting expressions of emotion, they often come to feel pale reflections of their partners' feelings」（著者稿 p.3） |
 | 同 | 「They seem unaware of how swiftly and how completely they are able to track the expressive behaviors and emotions of others」（著者稿 p.10） |
 | ヒューム（1888 年の版） | 「The passions are so contagious, that they pass with the greatest facility from one person to another, and produce correspondent movements in all human breasts」（p.605） |
@@ -242,8 +248,9 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 
 <div class="tablefit cols-2">
 
-| チャートランドとバーグ 1999 | 「nonconscious mimicry of the postures, mannerisms, facial expressions, and other behaviors of one's interaction partners, such that one's behavior passively and unintentionally changes to match that of others」（p.893） |
+| 原典 | 書かれていること |
 |---|---|
+| チャートランドとバーグ 1999 | 「nonconscious mimicry of the postures, mannerisms, facial expressions, and other behaviors of one's interaction partners, such that one's behavior passively and unintentionally changes to match that of others」（p.893） |
 | 同 | 「Common to all such cases is that one typically does not notice doing these things—if at all—until after the fact」（p.893） |
 | リップス 1903（本） | 「Diese „Einfühlung" ist … nichts Anderes, als die eine Seite, und genauer gesagt, die Innenseite der Nachahmung」（pp.120–121）<br>訳：この感情移入は、真似の一つの面、もっと正しく言えば、真似の内側の面にほかならない |
 | ガレーゼ 2001 | 「Much of what we ascribe to the mind of others when witnessing their actions depends on the 'resonance mechanisms' that their actions trigger in us」（p.47） |
@@ -273,8 +280,9 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 
 <div class="tablefit cols-2">
 
-| プレマックとウッドラフ 1978 | 「An individual has a theory of mind if he imputes mental states to himself and others. A system of inferences of this kind is properly viewed as a theory because such states are not directly observable, and the system can be used to make predictions about the behavior of others」（p.515） |
+| 原典 | 書かれていること |
 |---|---|
+| プレマックとウッドラフ 1978 | 「An individual has a theory of mind if he imputes mental states to himself and others. A system of inferences of this kind is properly viewed as a theory because such states are not directly observable, and the system can be used to make predictions about the behavior of others」（p.515） |
 | 同 | 「they provide no support for the empathy view … Her choice of alternatives depends on who the actor is」（p.521） |
 | スミス 1759 | 「As we have no immediate experience of what other men feel, we can form no idea of the manner in which they are affected, but by conceiving what we ourselves should feel in the like situation」（p.2） |
 
@@ -304,8 +312,9 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 
 <div class="tablefit cols-2">
 
-| ジンガーとクリメッキ 2014 | 「in empathy one feels with someone, but one does not confuse oneself with the other … If this self–other distinction is not present, we speak of emotion contagion, a precursor of empathy that is already present in babies」（p.R875） |
+| 原典 | 書かれていること |
 |---|---|
+| ジンガーとクリメッキ 2014 | 「in empathy one feels with someone, but one does not confuse oneself with the other … If this self–other distinction is not present, we speak of emotion contagion, a precursor of empathy that is already present in babies」（p.R875） |
 | 同 | 「the sharing of suffering can at times be difficult, especially when the self–other distinction becomes blurred」（p.R875） |
 | 同 | 「Compassion is feeling for and not feeling with the other」（p.R875） |
 
@@ -337,8 +346,9 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 
 <div class="tablefit cols-2">
 
-| ロジャーズ 1957 | 「To sense the client's private world as if it were your own, but without ever losing the "as if" quality—this is empathy」（写しの p.4） |
+| 原典 | 書かれていること |
 |---|---|
+| ロジャーズ 1957 | 「To sense the client's private world as if it were your own, but without ever losing the "as if" quality—this is empathy」（写しの p.4） |
 | 同 | 「To sense the client's anger, fear, or confusion as if it were your own, yet without your own anger, fear, or confusion getting bound up in it」（写しの p.4） |
 | デセティとジャクソン 2004 | 「This last component reflects an active and controlled mechanism during which the person remains aware of the merging between the self and the other」（p.74） |
 
@@ -390,8 +400,9 @@ pjdhiro の「全く同じ状態になってしまう」に近い原典の言葉
 
 <div class="tablefit cols-2">
 
-| シェーラー（1926 年の第 3 版） | 「Nur ein gesteigerter Fall — sozusagen ein Grenzfall der Ansteckung — ist endlich die echte Einsfühlung (resp. Einssetzung) des eigenen mit einem fremden individuellen Ich」（p.16）<br>訳：伝染の高まった場合、いわば伝染の極みが、本当の一体感、つまり、自分の自我を、他人の個の自我と一つに置くことである |
+| 原典 | 書かれていること |
 |---|---|
+| シェーラー（1926 年の第 3 版） | 「Nur ein gesteigerter Fall — sozusagen ein Grenzfall der Ansteckung — ist endlich die echte Einsfühlung (resp. Einssetzung) des eigenen mit einem fremden individuellen Ich」（p.16）<br>訳：伝染の高まった場合、いわば伝染の極みが、本当の一体感、つまり、自分の自我を、他人の個の自我と一つに置くことである |
 | 同 | 「… sondern das fremde Ich geradezu (in allen seinen Grundhaltungen) mit dem eigenen Ich identifiziert wird. Auch hier ist die Identifikation ebenso unwillkürlich als unbewußt」（p.16）<br>訳：他人の自我が、その根の構えのすべてにおいて、まさに自分の自我と同一に置かれる。ここでも、その同一視は、思わず起き、同じく気づかれない |
 | 同 | 「Ich lebe dann nicht in „mir", sondern ganz in „ihm" (dem Andern, wie durch ihn hindurch)」（p.17）<br>訳：そのとき私は「私」の中で生きているのでなく、まったく「彼」の中で、彼を通して生きている |
 | リップス 1903（本） | 「So gewiß ich mich mit dem Akrobaten identifiziere, d. h. identisch fühle, so gewiß halte ich mich nicht für den Akrobaten」（p.123）<br>訳：私が芸人と自分を同一視している、つまり同一に感じているのが確かなのと同じくらい、私は自分を芸人だとは思っていない |
@@ -425,8 +436,9 @@ pjdhiro の「全く同じ状態になってしまう」に近い原典の言葉
 
 <div class="tablefit cols-2">
 
-| フロイト 1912 | 「Er soll dem gebenden Unbewussten des Kranken sein eigenes Unbewusstes als empfangendes Organ zuwenden, sich auf den Analysierten einstellen, wie der Receiver des Telephons zum Teller eingestellt ist」（p.486）<br>訳：医師は、患者の送ってくる無意識に、自分の無意識を、受け取る器官として向けるべきだ。電話の受話器が送話器に合わせられているように、分析を受ける人に自分を合わせるべきだ |
+| 原典 | 書かれていること |
 |---|---|
+| フロイト 1912 | 「Er soll dem gebenden Unbewussten des Kranken sein eigenes Unbewusstes als empfangendes Organ zuwenden, sich auf den Analysierten einstellen, wie der Receiver des Telephons zum Teller eingestellt ist」（p.486）<br>訳：医師は、患者の送ってくる無意識に、自分の無意識を、受け取る器官として向けるべきだ。電話の受話器が送話器に合わせられているように、分析を受ける人に自分を合わせるべきだ |
 | 同 | 「so ist das Unbewusste des Arztes befähigt, aus den ihm mitgeteilten Abkömmlingen des Unbewussten dies Unbewusste, welches die Einfälle des Kranken determiniert hat, wiederherzustellen」（p.486）<br>訳：そうすれば、医師の無意識は、伝えられた無意識の派生物から、患者の思いつきを決めていた無意識を、組み立て直すことができる |
 | フロイト 1915 | 「Es ist sehr bemerkenswert, daß das Ubw eines Menschen mit Umgehung des Bw auf das Ubw eines anderen reagieren kann」（p.262）<br>訳：ある人の無意識が、意識を迂回して、他の人の無意識に応じうるのは、とても注目すべきことだ |
 | ハイマン 1950 | 「The analyst's counter-transference is an instrument of research into the patient's unconscious」（p.81）<br>訳：分析家の逆転移は、患者の無意識を調べる道具である |
@@ -459,8 +471,9 @@ pjdhiro の「全く同じ状態になってしまう」に近い原典の言葉
 
 <div class="tablefit cols-2">
 
-| ヒューム（1888 年の版） | 「As in strings equally wound up, the motion of one communicates itself to the rest; so all the affections readily pass from one person to another, and beget correspondent movements in every human creature」（p.576） |
+| 原典 | 書かれていること |
 |---|---|
+| ヒューム（1888 年の版） | 「As in strings equally wound up, the motion of one communicates itself to the rest; so all the affections readily pass from one person to another, and beget correspondent movements in every human creature」（p.576） |
 | 同 | 「the minds of men are mirrors to one another, not only because they reflect each others emotions, but also because those rays of passions, sentiments and opinions may be often reverberated」（p.365） |
 | 同 | 「A good-natur'd man finds himself in an instant of the same humour with his company」（p.317） |
 | 同 | 「it proceeds from certain views and reflections, which will not escape the strict scrutiny of a philosopher, tho' they may the person himself, who makes them」（p.317） |
@@ -590,8 +603,9 @@ pjdhiro の「全く同じ状態になってしまう」に近い原典の言葉
 
 <div class="tablefit cols-2">
 
-| ロジャーズ 1957 | 「that each makes some perceived difference in the experiential field of the other」（写しの p.2）<br>訳：それぞれが、相手の経験の場に、何かの知覚される違いを生んでいること |
+| 原典 | 書かれていること |
 |---|---|
+| ロジャーズ 1957 | 「that each makes some perceived difference in the experiential field of the other」（写しの p.2）<br>訳：それぞれが、相手の経験の場に、何かの知覚される違いを生んでいること |
 | シェーラー（1926 年の第 3 版） | 母と子は、生まれる前から「auch für die Mutter selbst zwei Wesen」（p.27）<br>訳：母自身にとっても、二つの存在 |
 | 同 | 母の一体感は「(ekstatischer) Hingegebenheit an das Kindesich」（p.27）<br>訳：子の自我への、（我を忘れた）身のゆだね |
 | デュルケム 1912 | 「par elles-mêmes, les consciences individuelles sont fermées les unes aux autres ; elles ne peuvent communiquer qu'au moyen de signes où viennent se traduire leurs états intérieurs」（p.329）<br>訳：一人ひとりの意識は、それだけでは互いに閉じている。内側の状態を写すしるしを通してしか、通じ合えない |
@@ -622,8 +636,9 @@ pjdhiro の「全く同じ状態になってしまう」に近い原典の言葉
 
 <div class="tablefit cols-2">
 
-| 情動伝染 | 区別のつかないまま、気持ちが人から人へうつること |
+| 項目 | 中身 |
 |---|---|
+| 情動伝染 | 区別のつかないまま、気持ちが人から人へうつること |
 | 一体感 | 伝染の極みで、相手の自我と自分の自我が一つに置かれること（シェーラーの Einsfühlung） |
 | 無意識どうしの伝わり | ある人の無意識が、意識を迂回して、他の人の無意識に応じること（フロイト） |
 | 共鳴 | 二人のあいだで、気持ちや身体の動きが共に起きること。たとえとして使う |
@@ -674,8 +689,9 @@ pjdhiro の「全く同じ状態になってしまう」に近い原典の言葉
 
 <div class="tablefit cols-2">
 
-| シェーラー（1926 年の第 3 版） | 「Was beim Erwachsenen Einfühlung ist, ist dort Einsfühlung; was eigentlich nur beim Erwachsenen „Spiel" ist, ist dort „Ernst"」（p.24）<br>訳：大人で感情移入であるものが、そこでは一体感である。本当は大人でだけ「遊び」であるものが、そこでは「本気」である |
+| 原典 | 書かれていること |
 |---|---|
+| シェーラー（1926 年の第 3 版） | 「Was beim Erwachsenen Einfühlung ist, ist dort Einsfühlung; was eigentlich nur beim Erwachsenen „Spiel" ist, ist dort „Ernst"」（p.24）<br>訳：大人で感情移入であるものが、そこでは一体感である。本当は大人でだけ「遊び」であるものが、そこでは「本気」である |
 | 同 | 「Es ist daher ein Grundgesetz aller Gefühlsentwicklung sowohl vom Kinde zum Erwachsenen, als vom Tier zum Menschen, als vom Primitiven zum Zivilisierten, daß wir im unentwickelteren Zustande noch Einsfühlung finden, wo wir in entwickelteren Zuständen Nachfühlung finden」（p.113）<br>訳：だから、子どもから大人へ、動物から人へ、未開の人から文明の人へ、のどの感情の発達にも通じる根本の法則は、発達の進んだ状態で後から感じることが見られる所に、発達の進んでいない状態では、まだ一体感が見られる、ということである |
 | 同 | 「Spielt dasselbe Spiel das erwachsenere Kind, so haben wir dagegen nur mehr „Nachfühlung"」（p.114）<br>訳：同じ遊びを、もっと大きくなった子がすれば、そこにあるのは、もう「後から感じること」だけである |
 | 同 | 「so hat der Zivilisierte die Einsfühlungsfähigkeiten des Primitiven, der Erwachsene diejenige des Kindes fast ganz verloren」（p.33）<br>訳：文明の人は未開の人の、大人は子どもの、一体感の力を、ほとんどすっかり失った |
@@ -745,8 +761,9 @@ pjdhiro の「全く同じ状態になってしまう」に近い原典の言葉
 
 <div class="tablefit cols-2">
 
-| シェーラーが引くフロイト | 「Mitgefühl entsteht erst aus der Identifizierung」（シェーラー p.23）<br>訳：同情は、同一視からはじめて生まれる |
+| 項目 | 書かれていること |
 |---|---|
+| シェーラーが引くフロイト | 「Mitgefühl entsteht erst aus der Identifizierung」（シェーラー p.23）<br>訳：同情は、同一視からはじめて生まれる |
 | シェーラー（1926 年の第 3 版） | 「Mitgefühl … setzt gerade die phänomenale Ichdistanz voraus, die hier durch Einsfühlung aufgehoben ist」（p.23）<br>訳：同情は、まさに、自我のあいだの現れのうえでの距離を前提にする。その距離が、ここでは一体感によって消されている |
 | 同 | 「Lipps hat diesen Fall zu unrecht schon in der ästhetischen Einfühlung sehen wollen」（p.16）<br>訳：リップスは、この場合を、不当にも、美の感情移入の中にすでに見ようとした |
 | デュルケム 1912 | 「les individus se demandent avec stupeur comment ils ont pu se laisser emporter à ce point hors de leur caractère」（p.330）<br>訳：人々は、どうして自分が、これほど自分らしくない所まで運ばれてしまったのかと、驚いて自分に問う |
@@ -824,8 +841,9 @@ pjdhiro の「全く同じ状態になってしまう」に近い原典の言葉
 
 <div class="tablefit cols-2">
 
-| フロイト 1911 | 「Eine innere Wahrnehmung wird unterdrückt und zum Ersatz für sie kommt ihr Inhalt, nachdem er eine gewisse Entstellung erfahren hat, als Wahrnehmung von außen zum Bewußtsein」（pp.58–59）<br>訳：内側の知覚が抑えられ、その代わりに、その中身が、いくらかの歪みを受けたあとで、外からの知覚として意識に上る |
+| 項目 | 書かれていること |
 |---|---|
+| フロイト 1911 | 「Eine innere Wahrnehmung wird unterdrückt und zum Ersatz für sie kommt ihr Inhalt, nachdem er eine gewisse Entstellung erfahren hat, als Wahrnehmung von außen zum Bewußtsein」（pp.58–59）<br>訳：内側の知覚が抑えられ、その代わりに、その中身が、いくらかの歪みを受けたあとで、外からの知覚として意識に上る |
 | フロイト 1912（転移） | 「Das ergibt sozusagen ein Klischee (oder auch mehrere), welches im Laufe des Lebens regelmässig wiederholt, neu abgedruckt wird」（p.167）<br>訳：それは、いわば一つの（あるいはいくつかの）版になり、生涯のあいだ、決まって繰り返され、新しく刷り直される |
 | 同 | 「sie wird den Arzt in eine der psychischen „Reihen" einfügen, die der Leidende bisher gebildet hat」（p.168）<br>訳：それは医師を、病む人がこれまでに作ってきた心の「列」の一つに入れる |
 | クライン 1946 | 「split off parts of the ego are also projected on to the mother or, as I would rather call it, into the mother」（p.102）<br>訳：自我の切り離された部分も、母に向けて、あるいは、こう呼びたいのだが、母の中へ、投げ入れられる |
@@ -875,8 +893,9 @@ pjdhiro の「全く同じ状態になってしまう」に近い原典の言葉
 
 <div class="tablefit cols-2">
 
-| 1. 言葉の地図から入る | ドゥ・ヴィニュモンとジンガー 2006（[HAL に置かれた版](https://hal.science/ijn_00169584v1/file/empathy_TICS.pdf)）の初めの、共感を四つの条件で定めた段落と、そのあとの段。共感と、情動伝染・同情・視点取得の分け方が、短くまとまっています |
+| 項目 | 中身 |
 |---|---|
+| 1. 言葉の地図から入る | ドゥ・ヴィニュモンとジンガー 2006（[HAL に置かれた版](https://hal.science/ijn_00169584v1/file/empathy_TICS.pdf)）の初めの、共感を四つの条件で定めた段落と、そのあとの段。共感と、情動伝染・同情・視点取得の分け方が、短くまとまっています |
 | 2. 広い定義を読む | プレストンとドゥ・ヴァール 2002（[Wayback の記録](https://web.archive.org/web/20140327152421/http://www.emory.edu:80/LIVING_LINKS/publications/articles/Preston_deWaal_2002.pdf)）の p.4 の表 2。言葉ごとに、自分と相手の区別と、状態の一致が並んでいます |
 | 3. 情動伝染を読む | ハットフィールドら 1993（[著者稿の Wayback の記録](https://web.archive.org/web/20161205140018/http://elainehatfield.com/uploads/3/2/2/5/3225640/50._hatfield_cacioppo__rapson_1993.pdf)）。短い論文で、定義と、真似から気持ちが近づく流れが読めます |
 | 4. 一体感を読む | シェーラー *Wesen und Formen der Sympathie*（[Internet Archive](https://archive.org/details/wesen-und-formen-der-sympathie)）の第一部の初め、pp.9–25。伝染と一体感の区別があります。独語です |

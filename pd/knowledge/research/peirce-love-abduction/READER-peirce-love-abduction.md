@@ -18,8 +18,9 @@ Claude の読みでは、パースの創造的な愛は、力んでも育たな�
 
 <div class="tablefit cols-2">
 
-| 創造的な愛による進化（agapasm） | 進化には三つの様式がある。偶然の変異による進化（tychasm）、機械的な必然による進化（anancasm）、創造的な愛による進化（agapasm・アガパズム）。三つは同じ要素でできていて、前の二つは agapasm の退化した形とされる。退化は幾何学の語で、形の上では仲間に入るが、本物の性質を欠くもの（1893） |
+| 項目 | 中身 |
 |---|---|
+| 創造的な愛による進化（agapasm） | 進化には三つの様式がある。偶然の変異による進化（tychasm）、機械的な必然による進化（anancasm）、創造的な愛による進化（agapasm・アガパズム）。三つは同じ要素でできていて、前の二つは agapasm の退化した形とされる。退化は幾何学の語で、形の上では仲間に入るが、本物の性質を欠くもの（1893） |
 | アブダクション | 規則と目の前の結果から、それを説明する事例を推し量る推論。1878 年の論文では「仮説」と呼び、1908 年の論文では、探究の第一段階の推論をリトロダクションと呼ぶ |
 | 二つが重なって見えるところ | 驚きが考えを明るくすることと、考えに持つ前から引き寄せられること。このページで読んだ三つの論文では、パースは二つの論を名指しで結んでいない（Claude の読み） |
 | 語の二つの意味 | パースのアブダクションは、仮説を生み出す場面の推論。今の哲学で多いのは、仮説を正当化する場面の「最良の説明への推論」という意味。パースのアブダクションの著述には最良の説明という考えが出てこないことも、今の考えとの大きな違いの一つとされる（スタンフォード哲学百科事典） |
@@ -45,8 +46,9 @@ Claude の読みでは、パースの創造的な愛は、力んでも育たな�
 
 <div class="tablefit cols-2">
 
-| 愛は、愛を欠いたものに向かう | 「For self-love is no love; so if God's self is love, that which he loves must be defect of love; just as a luminary can light up only that which otherwise would be dark.」（p.268）<br>訳：自分への愛は愛ではない。だから、神そのものが愛なら、神が愛するのは愛の欠けでなければならない。灯りが照らせるのは、そうでなければ暗いものだけであるように。 |
+| 項目 | 書かれていること |
 |---|---|
+| 愛は、愛を欠いたものに向かう | 「For self-love is no love; so if God's self is love, that which he loves must be defect of love; just as a luminary can light up only that which otherwise would be dark.」（p.268）<br>訳：自分への愛は愛ではない。だから、神そのものが愛なら、神が愛するのは愛の欠けでなければならない。灯りが照らせるのは、そうでなければ暗いものだけであるように。 |
 | 円い運動 | 「The movement of love is circular, at one and the same impulse projecting creations into independency and drawing them into harmony.」（p.269）<br>訳：愛の運動は円い。同じ一つの衝動で、作ったものを独立へ押し出し、調和へ引き寄せる。 |
 | 愛らしいものにする | 「Love, recognizing germs of loveliness in the hateful, gradually warms it into life, and makes it lovely.」（p.270）<br>訳：愛は、憎むべきものの中に愛らしさの芽を認め、少しずつ温めて命を与え、愛らしいものにする。 |
 
@@ -78,8 +80,9 @@ Claude の読みでは、パースの創造的な愛は、力んでも育たな�
 
 <div class="tablefit cols-2">
 
-| 考えの agapasm | 「by an immediate attraction for the idea itself, whose nature is divined before the mind possesses it, by the power of sympathy, that is, by virtue of the continuity of mind」（p.287）<br>訳：考えそのものへの直接の引き寄せによって。その考えの性質は、心がそれを持つ前に、共感の力によって、つまり心の連続性によって察せられる。 |
+| 項目 | 書かれていること |
 |---|---|
+| 考えの agapasm | 「by an immediate attraction for the idea itself, whose nature is divined before the mind possesses it, by the power of sympathy, that is, by virtue of the continuity of mind」（p.287）<br>訳：考えそのものへの直接の引き寄せによって。その考えの性質は、心がそれを持つ前に、共感の力によって、つまり心の連続性によって察せられる。 |
 | 天才の予見 | 「by virtue of an attraction it exercises upon his mind, even before he has comprehended it. This is the phenomenon which has been well called the divination of genius; for it is due to the continuity between the man's mind and the Most High.」（p.288）<br>訳：その人が理解する前から、考えがその人の心にはたらかせる引き寄せによって。これは、天才の予見とうまく呼ばれてきた現象である。それは、その人の心と至高者との連続によるからである。 |
 | 直接の努力 | 「Direct endeavor can achieve almost nothing」「the deeper workings of the spirit take place in their own slow way, without our connivance」（p.282）<br>訳：直接の努力では、ほとんど何もできない。心の深いはたらきは、それ自身のゆっくりした歩みで、私たちの関与なしに進む。 |
 | 驚き | 「a succession of surprises wonderfully brightens the ideas」（p.282）<br>訳：驚きが続くと、考えは驚くほど明るくなる。 |
@@ -109,8 +112,9 @@ Claude の読みでは、パースの創造的な愛は、力んでも育たな�
 
 <div class="tablefit cols-2">
 
-| 演繹 | 規則：この袋の豆は、すべて白い。事例：これらの豆は、この袋から出した。結果：だから、これらの豆は白い。 |
+| 項目 | 中身 |
 |---|---|
+| 演繹 | 規則：この袋の豆は、すべて白い。事例：これらの豆は、この袋から出した。結果：だから、これらの豆は白い。 |
 | 帰納 | 事例：これらの豆は、この袋から出した。結果：これらの豆は白い。規則：だから、この袋の豆は、すべて白い。 |
 | 仮説 | 規則：この袋の豆は、すべて白い。結果：これらの豆は白い。事例：だから、これらの豆は、この袋から出した。 |
 
@@ -156,8 +160,9 @@ Douven (2011, 2025 年改訂) "[Abduction](https://plato.stanford.edu/entries/ab
 
 <div class="tablefit cols-2">
 
-| 純粋な遊び | 「In fact, it is Pure Play. Now, Play, we all know, is a lively exercise of one's powers. Pure Play has no rules, except this very law of liberty.」（p.92）<br>訳：それは、純粋な遊びだ。遊びとは、誰もが知るとおり、自分の力の生き生きとした使い方だ。純粋な遊びには、自由というこの決まりのほかに、規則が無い。 |
+| 項目 | 書かれていること |
 |---|---|
+| 純粋な遊び | 「In fact, it is Pure Play. Now, Play, we all know, is a lively exercise of one's powers. Pure Play has no rules, except this very law of liberty.」（p.92）<br>訳：それは、純粋な遊びだ。遊びとは、誰もが知るとおり、自分の力の生き生きとした使い方だ。純粋な遊びには、自由というこの決まりのほかに、規則が無い。 |
 | 自分と話す | 「With your eyes open, awake to what is about or within you, and open conversation with yourself; for such is all meditation.」（p.95）<br>訳：目を開き、周りと自分の内にあるものに目覚めて、自分との会話を始めなさい。すべての瞑想は、そういうものだから。 |
 | 探究の第一段階 | 「Its characteristic formula of reasoning I term Retroduction, i.e. reasoning from consequent to antecedent.」（pp.100–101）<br>訳：この段階に特有の推論の形を、私はリトロダクション、すなわち帰結から前件へ遡る推論と呼ぶ。 |
 | 本能的な理性 | 「Yet every plank of its advance is first laid by Retroduction alone, that is to say, by the spontaneous conjectures of instinctive reason」（p.104）<br>訳：けれども、その前進の板は、どれもまずリトロダクションだけによって、すなわち本能的な理性のひとりでに出てくる推測によって置かれる。 |
@@ -188,8 +193,9 @@ Douven (2011, 2025 年改訂) "[Abduction](https://plato.stanford.edu/entries/ab
 
 <div class="tablefit cols-2">
 
-| 近い：力んでも育たない | パースは、まっすぐな努力ではほとんど何もできず、心の深いはたらきは私たちの関与なしに進む、と書きます。Love駆動開発の「[開発とは、何を指すか](love-driven-dev.html#ldd-development)」で、pjdhiro は、開発を、気づいていない私と周りの環境によって開発されていく現象と見て、主体は私だ、と添えています。パースのほうも、合図が鳴ったら努力する、と努力の側を捨てていません。 |
+| 項目 | 中身 |
 |---|---|
+| 近い：力んでも育たない | パースは、まっすぐな努力ではほとんど何もできず、心の深いはたらきは私たちの関与なしに進む、と書きます。Love駆動開発の「[開発とは、何を指すか](love-driven-dev.html#ldd-development)」で、pjdhiro は、開発を、気づいていない私と周りの環境によって開発されていく現象と見て、主体は私だ、と添えています。パースのほうも、合図が鳴ったら努力する、と努力の側を捨てていません。 |
 | 近い：形になる前から引き寄せられる | パースは、考えに、持つ前から引き寄せられると書きます。Love駆動開発の「[Love を重力に重ねると、何が見えてくるのか](love-driven-dev.html#ldd-well)」で、pjdhiro は、Love の場の歪みに引き寄せられるように漂っているのが宇宙や私たちだ、という仮説を置いています。 |
 | 近い：対立するものも、愛の一面として抱く | パースの愛は、憎しみを反対物に持たず、偶然と必然の進化も愛の進化の退化した形とします。Love駆動開発の「[Love と呼びたいものは、何でないか](love-driven-dev.html#ldd-love-not)」で、pjdhiro は、権力欲や支配欲のようなものも Love の一面だと予想しています。 |
 | 近い：愛と欠けを、一つの動きに置く | パースは、神そのものが愛なら、神が愛するのは愛を欠いたものだ、と書きます。Love駆動開発の「[それが、プロジェクトの駆動源である](love-driven-dev.html#ldd-conclusion)」で、pjdhiro は、人を動かす欠けを「Loveと私とのギャップ」と言っています。向きは逆に見えます。パースでは、欠けているのは愛が向かう相手の側で、Love駆動開発では欠けは人の側で感じられ、人を動かします。 |
@@ -249,8 +255,9 @@ Love駆動開発は、pjdhiro が自分を観察してきたことから出て�
 
 <div class="tablefit cols-2">
 
-| 1. 日本語の論文で、進化的な愛の全体を見る | 伊藤邦武「[チャールズ・パースの「アガペー主義」](https://doi.org/10.20679/sprj.23.0_16)」『宗教哲学研究』23（2006）pp.16–31。J-STAGE で無料で読めます。「進化的な愛」を含む『モニスト』の連続論文を扱った論文です。創造的な愛の側 |
+| 項目 | 中身 |
 |---|---|
+| 1. 日本語の論文で、進化的な愛の全体を見る | 伊藤邦武「[チャールズ・パースの「アガペー主義」](https://doi.org/10.20679/sprj.23.0_16)」『宗教哲学研究』23（2006）pp.16–31。J-STAGE で無料で読めます。「進化的な愛」を含む『モニスト』の連続論文を扱った論文です。創造的な愛の側 |
 | 2. 「進化的な愛」を読む | 原文は *The Monist* 第 3 巻第 2 号（1893）。[Wikisource](https://en.wikisource.org/wiki/Evolutionary_Love) で読めます。全文の訳を原文と並べたページ「[パース「進化的な愛」を、日本語で読む](../translations/peirce-evolutionary-love-ja.html)」も、このサイトに置きました（訳は Claude によるもので、人の校閲はまだです）。この論文がみずから挙げる 1892 年の論文「心の法則（The Law of Mind）」も、「[パース「心の法則」を、日本語で読む](../translations/peirce-law-of-mind-ja.html)」に全文の訳を置きました。このページが頁を引いた Cohen 編『Chance, Love, and Logic』（1923）は、[Internet Archive](https://archive.org/details/chanceloveandlog00peiruoft) と [Project Gutenberg](https://www.gutenberg.org/ebooks/65274) にあります。日本語では、『世界の名著 48 パース ジェイムズ デューイ』（上山春平 責任編集、中央公論社、1968）のパースの論文集の第六章が「[進化の三様式](https://ndlsearch.ndl.go.jp/books/R100000002-I000000895929)」です。創造的な愛の側 |
 | 3. 三つの推論を読む | 1878 年の「演繹、帰納、仮説」。原文は *Popular Science Monthly* 第 13 巻（1878 年 8 月号）で、[Wikisource](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_13/August_1878/Illustrations_of_the_Logic_of_Science_VI) と、上の『Chance, Love, and Logic』にあります。アブダクションの側 |
 | 4. 遊びの中の仮説を読む | 1908 年の「神の実在についての、見過ごされた論証」。原文は [Wikisource](https://en.wikisource.org/wiki/A_Neglected_Argument_for_the_Reality_of_God) と、このページが頁を引いた [The Hibbert Journal の原誌（Internet Archive）](https://archive.org/details/sim_the-hibbert-journal-a-quarterly-review-of-religion_1908-1909_7_1) にあります。ミュージングと、探究の三つの段を書いた論文です |

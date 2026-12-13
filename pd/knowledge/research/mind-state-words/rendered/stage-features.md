@@ -414,7 +414,7 @@
     - <span class="sf-item" id="sf-st-oth-1"><span class="sf-no">1</span><b>幅広い人を包む</b>　原理を同じくする人も、幅広い人とその生き方も包む（p.62）</span>
     - <span class="sf-item" id="sf-st-oth-2"><span class="sf-no">2</span><b>加害者でも被害者でもありうる</b>　自分も相手も、加害者でも被害者でもありうると見る（p.63）</span>
     - <span class="sf-item" id="sf-st-oth-3"><span class="sf-no">3</span><b>人が育つのを助けたい</b>　人が育つのを助けたい、が最も強い動機の一つで、相手の育つ速さが遅い、あるいは本人にその気がないと感じて、苛立つことがある（p.65）</span>
-    - <span class="sf-item" id="sf-st-oth-4"><span class="sf-no">4</span><b>強い気持ちを分かち合う</b>　強い気持ちを、良いものも悪いものも、自分の中で認め、人と分かち合える。変化を促す力として自分を磨くには、他者からの思いやりと批判の両方が要る（p.68）</span>
+    - <span class="sf-item" id="sf-st-oth-4"><span class="sf-no">4</span><b>強い気持ちを分かち合う</b>　強い気持ちを、良いものも悪いものも、自分の中で認め、人と分かち合える。変化を促す力として自分を磨くには、他者からの思いやりと、批判的なフィードバックの両方が要る（p.68）</span>
     - <span class="sf-item" id="sf-st-oth-5"><span class="sf-no">5</span><b>それぞれの人生の劇の役者</b>　人を、それぞれの人生の劇の役者として見て、その劇に深く心を動かされる。人に自分を重ねて、その弱さを尊べる（p.69）</span>
     - <span class="sf-item" id="sf-st-love"><span class="sf-no">6</span><b>在ることとしての愛</b>　経験を重ねた戦略家の多くは、人を、独自の一人として、意識を育てていく大人として、人の苦しみを分かち合う仲間として深く尊ぶので、寛容と、相手を自分のものにしない愛（在ることとしての愛）を、いっそう表せるようになる。この段階から、人への善意と自分への思いやりが、続く構えになりうる（p.69）</span>
     - <span class="sf-item" id="sf-st-recipient"><span class="sf-no">7</span><b>受け手の求めを軽んじうる</b>　人を育てようとする善意の変革者の多くは、その努力の中で、受け手の求めと力を軽んじうることに気づいていない（p.69）</span>

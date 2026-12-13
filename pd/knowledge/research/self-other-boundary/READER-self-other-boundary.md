@@ -13,7 +13,7 @@
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-自他境界は、自分の感情と人の感情を区別することで、pjdhiro は感情処理の「処理」の段に置いています。人の気持ちは、意識しないうちに自分の中に移ってくることがあります。どちらのものか分からないまま動いてしまう状態を、pjdhiro は「自他未分離」と呼んでいます。心理学では、気持ちを分かち合うことに、自分と他者の区別が加わることが、共感の条件の一つと書かれています。その区別は子どものあいだに育ち、保てないと、相手でなく自分の苦痛のほうに向きやすい、とも書かれています。pjdhiro は、分けることを、内と外を分け、そのあと分け合う、二度の動きとして書いています。pjdhiro の図は、境界の融け具合と、相手が安心できるかの組み合わせで、起きることが四つに分かれる、と置いています。愛着の研究にも、自分と他者を似ていると見やすい人と、違うと見やすい人がいる、という結果があります。家族の心理学は、つながりながら自分と相手を見分けている度合いに近いものを、「自己の分化」と呼んできました（感情と知性を分ける心の内の面もあります）。
+自他境界は、自分の感情と人の感情を区別することで、pjdhiro は感情処理の「処理」の段に置いています。人の気持ちは、意識しないうちに自分の中に移ってくることがあります。どちらのものか分からないまま動いてしまう状態を、pjdhiro は「自他未分離」と呼んでいます。心理学では、気持ちを分かち合うことに、自分と他者の区別が加わることが、共感の条件の一つと書かれています。その区別は子どものあいだに育ち、保てないと、相手でなく自分の苦痛のほうに向きやすい、とも書かれています。pjdhiro は、分けることを、内と外を分け、そのあと分け合う、二度の動きとして書いています。pjdhiro の図は、境界の融け具合と、その相手といて自分が安心できるかの組み合わせで、起きることが四つに分かれる、と置いています。愛着の研究にも、自分と他者を似ていると見やすい人と、違うと見やすい人がいる、という結果があります。家族の心理学は、つながりながら自分と相手を見分けている度合いに近いものを、「自己の分化」と呼んできました（感情と知性を分ける心の内の面もあります）。
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>「自他境界」「心理的境界」は、このページでは pjdhiro の言葉として使います。心理学で一つに決まった用語ではありません。研究の語（自他の区別など）は、近い所を書いた別の語として並べます。英語で書かれた pjdhiro の文の訳と、図の読みは Claude によります。</p>
@@ -32,7 +32,7 @@
 
 pjdhiro は、これより前の 2023 年に、英語のブログで境界のことを書いていました。そこでは、ここで言う境界を「感情の境界」と断ったうえで、境界とは何かと問うことは、私とは何かと問うことと、ほとんど同じに感じる、と書いています。この問いには答えが無いが、境界を感じることはできる、とも書いています。
 
-pjdhiro は、のちの対話では、同じものを「自他境界」とも呼んでいます。英語では、personal boundaries と呼ばれることが多い語です。
+pjdhiro は、のちの対話では、同じものを「自他境界」とも呼んでいます。英語では、personal boundaries と呼ばれることが多い語です。ただし、英語の personal boundaries は、人との関わりの中で自分が引く線を広く指す語で、ここで言う感情の境界より広い範囲を含みます。
 
 ## 自他未分離から、分けていく
 
@@ -58,8 +58,9 @@ pjdhiro も、2023 年のブログで、幼いころに母の背におぶわれ�
 
 <div class="tablefit cols-2">
 
-| ラムたち 2016 | 「Self–other distinction … generally describes the ability to distinguish between the representations of our own actions, perceptions, sensations and emotions, and those of others」（p.2）<br>訳：自分と他者の区別は、一般に、自分の行為・知覚・感覚・感情の表象と、他者のそれとを見分ける力を言う |
+| 原典 | 書かれていること |
 |---|---|
+| ラムたち 2016 | 「Self–other distinction … generally describes the ability to distinguish between the representations of our own actions, perceptions, sensations and emotions, and those of others」（p.2）<br>訳：自分と他者の区別は、一般に、自分の行為・知覚・感覚・感情の表象と、他者のそれとを見分ける力を言う |
 | 同 | 「shared representations between self and others' emotions and the correct distinction between these two seem to be necessary conditions for empathy」（p.5）<br>訳：自分と他者の感情の分かち合われた表象と、その二つの正しい区別は、共感に要る条件らしい |
 | 同 | 「In empathy, accurate self–other distinction is important either to avoid the occurrence of personal distress or to prevent our own affective state egocentrically biasing how we empathize with others」（pp.2–3）<br>訳：共感で正しい自他の区別が大事なのは、本人の苦痛が起きるのを避けるため、または自分の感情の状態が、自分中心に共感を偏らせるのを防ぐためだ |
 | シュタインバイス 2016 | 「for the experience of empathy a distinction needs to be made that the primary source of one's feeling is the perception of someone else's experience」（p.3）<br>訳：共感の体験には、自分の気持ちの主な源が、他者の経験を知ったことにある、という区別が要る |
@@ -111,8 +112,9 @@ pjdhiro がここで書いているのは、人の感情を感じなくなった
 
 <div class="tablefit cols-2">
 
-| スコウロンとフリードランダー 1992 | 「Differentiation of self involves intrapsychic as well as interpersonal functioning, and refers to the degree to which one is able to balance (a) emotional and intellectual functioning and (b) intimacy and autonomy in interpersonal relationships」（p.4）<br>訳：自己の分化は、心の内の働きと人とのあいだの働きの両方を含み、(a) 感情の働きと知性の働き、(b) 人との関係での親密さと自律、を釣り合わせられる度合いを言う |
+| 原典 | 書かれていること |
 |---|---|
+| スコウロンとフリードランダー 1992 | 「Differentiation of self involves intrapsychic as well as interpersonal functioning, and refers to the degree to which one is able to balance (a) emotional and intellectual functioning and (b) intimacy and autonomy in interpersonal relationships」（p.4）<br>訳：自己の分化は、心の内の働きと人とのあいだの働きの両方を含み、(a) 感情の働きと知性の働き、(b) 人との関係での親密さと自律、を釣り合わせられる度合いを言う |
 | カラトラバたち 2022 | 「Differentiation of self (DoS) involves the capacity to maintain emotional objectivity amidst high levels of anxiety in a system while concurrently relating to key people in the system」（p.2）<br>訳：自己の分化は、まとまりの中の不安が高いときにも、感情の客観を保ちつつ、同時にそのまとまりの要の人たちと関わり続ける力を含む |
 | 同 | 「The less developed a person's self, the more others influence that individual's functioning」（p.2）<br>訳：自己が育っていない人ほど、ほかの人が、その人の働きを左右する |
 | 同 | 「fusion with others, defined as emotional overinvolvement with significant others and overidentification with one's family of origin」（p.2）<br>訳：他者との融合。大事な他者に感情で入り込み過ぎ、生まれた家に同一化し過ぎること、と定義される |
@@ -140,7 +142,7 @@ pjdhiro がここで書いているのは、人の感情を感じなくなった
 
 <figure class="glow-card reader-figure" id="sb-fig"><img src="../assets/img/self-other-boundary-emometacog-v1-4.jpg" alt="pjdhiro の図「私の感情メタ認知（v1.4）」。左に意識の座の二つの核（闘争と逃避の幅、間主観性）、中央に予測・誤差・精度・意識のゲートから気づき・名づけ・記憶へ進む流れ、右に自分で使う手順が描かれている。左下の間主観性の枠には、境界の融け具合（0 は硬い、10 は溶ける）と、相手の安全性（安心できる、できない）があり、その組み合わせが四つ書かれている。" style="width:100%;height:auto"><figcaption>pjdhiro の図「私の感情メタ認知（v1.4）」。境界の組み合わせは、左下の「間主観性」の枠にあります。</figcaption></figure>
 
-図の左下の枠は、二人の人のあいだを描いています。境界の融け具合（Bnd）は、0 の「硬い」から 10 の「溶ける」までの目盛りです。相手の安全性（O_attach）は、安心できる相手か（secure）、そうでないか（insecure）です。その組み合わせで、図は次の四つを書いています。
+図の左下の枠は、二人の人のあいだを描いています。境界の融け具合（Bnd）は、0 の「硬い」から 10 の「溶ける」までの目盛りです。相手の安全性（O_attach）は、その相手といて自分が安心できるか（secure）、そうでないか（insecure）です。その組み合わせで、図は次の四つを書いています。
 
 <div class="tablefit cols-3">
 
@@ -153,18 +155,19 @@ pjdhiro がここで書いているのは、人の感情を感じなくなった
 
 </div>
 
-図は、境界の硬さと融け方を、相手との関係と組みにして見ている、と読めます。同じように境界が融けていても、相手が安心できるなら安心として、安心できないなら入り込まれることとして、感じられるのでしょう。境界が硬いときも、相手しだいで、離れることの不安にも、一人で立っていられる安心にもなります。
+図は、境界の硬さと融け方を、相手との関係と組みにして見ている、と読めます。同じように境界が融けていても、その相手といて自分が安心できるなら安心として、安心できないなら入り込まれることとして、感じられるのでしょう。境界が硬いときも、相手しだいで、離れることの不安にも、一人で立っていられる安心にもなります。
 
 愛着の研究にも、自分と他者の似かたの見え方が、人によって違う、という結果があります。ミクリンサーとシェイヴァーは、2003 年の総説で、ミクリンサーが共同研究者と行った研究（1998・1999 年）をこうまとめています。愛着の不安の強い人は、安定した人より、他者を自分に似ていると見やすく、脅かされると、自分の記述を相手の記述に近づけた。愛着を避ける傾きの強い人は、逆に、他者を自分と違うと見やすかった。安定した人の他者の見え方には、こうした偏りが見られなかった。二人は、近さと融け合いを求めることが、不安の強い人に、否定的な自分の像を相手へ投影させ、見かけの近さを作らせる、とも書いています。
 
-図の「侵入溶解」と「分離不安」は、この二つの向きに近い所を描いているのかもしれません。ただし、二つは見ているものが違います。図の安全性は、相手が安心できるかどうか、つまり関係の側です。ミクリンサーたちの愛着の型は、その人が人との関係をどう持ちやすいか、つまり人の側です。
+図の「侵入溶解」と「分離不安」は、この二つの向きに近い所を描いているのかもしれません。ただし、二つは見ているものが違います。図の安全性は、その相手といて自分が安心できるかどうか、つまり関係の側です。ミクリンサーたちの愛着の型は、その人が人との関係をどう持ちやすいか、つまり人の側です。
 
 <details><summary>詳しく — 原文の鍵の文</summary>
 
 <div class="tablefit cols-2">
 
-| ミクリンサーとシェイヴァー 2003 | 「anxious people were more likely than secure people to perceive others as similar to them and to show a false consensus bias in both trait and opinion descriptions」（原稿 p.68）<br>訳：不安の強い人は、安定した人より、他者を自分に似ていると見やすく、特性と意見の記述の両方で、偽の合意の偏りを示した |
+| 原典 | 書かれていること |
 |---|---|
+| ミクリンサーとシェイヴァー 2003 | 「anxious people were more likely than secure people to perceive others as similar to them and to show a false consensus bias in both trait and opinion descriptions」（原稿 p.68）<br>訳：不安の強い人は、安定した人より、他者を自分に似ていると見やすく、特性と意見の記述の両方で、偽の合意の偏りを示した |
 | 同 | 「avoidant individuals were more likely than secure people to perceive others as dissimilar to them and to exhibit a false distinctiveness bias」（原稿 p.68）<br>訳：回避の強い人は、安定した人より、他者を自分と違うと見やすく、偽の独自性の偏りを示した |
 | 同 | 「secure persons' representations of others seemed to be unbiased by projective mechanisms」（原稿 p.69）<br>訳：安定した人の他者の表象は、投影のはたらきに偏らされていないようだった |
 | 同 | 「The search for proximity and fusion leads anxious individuals to project their negative self-views onto relationship partners in order to create some sort of consensus and illusory closeness」（原稿 p.34）<br>訳：近さと融け合いを求めることが、不安の強い人に、否定的な自己像を相手へ投影させ、ある種の合意と見かけの近さを作らせる |

@@ -18,8 +18,9 @@
 
 <div class="tablefit cols-2">
 
-| 美のありか | ヒュームは、美は心の中にだけある、という見方を紹介したうえで、すぐれた批評家たちが一致して下す評決を、趣味と美の基準とした |
+| 項目 | 中身 |
 |---|---|
+| 美のありか | ヒュームは、美は心の中にだけある、という見方を紹介したうえで、すぐれた批評家たちが一致して下す評決を、趣味と美の基準とした |
 | 数学の美 | 数学者 15 人が 60 の式でいちばん美しいとしたのはオイラーの等式だった。60 の式を通して、美しいと感じた度合いに応じて、絵や音楽の美と同じ脳の所がより強く働いた。その働きは、式を理解した度合いでは説明できなかった |
 | 考えを動かす美 | ポアンカレは、美の感覚が無意識の組み合わせをふるいにかけると書いた。パースは、考えが美しさのゆえに人を引き寄せ、本性の深みまで揺り動かすと書いた |
 | 言い当てられない美 | ソネット 116 番は、愛を、何でないかと、測れない値打ちの比喩で語る。事典は、寂びを、老いて枯れたものと豊かなものとが引き合う美と説明する |
@@ -48,8 +49,9 @@
 
 <div class="tablefit cols-2">
 
-| 感じはどれも正しい | 「All sentiment is right; because sentiment has a reference to nothing beyond itself」（p.208）<br>訳：感じはどれも正しい。感じは、それ自身の外の何ものも指していないからである。 |
+| 項目 | 書かれていること |
 |---|---|
+| 感じはどれも正しい | 「All sentiment is right; because sentiment has a reference to nothing beyond itself」（p.208）<br>訳：感じはどれも正しい。感じは、それ自身の外の何ものも指していないからである。 |
 | 美は心の中にある | 「Beauty is no quality in things themselves: It exists merely in the mind which contemplates them; and each mind perceives a different beauty.」（pp.208–209）<br>訳：美は物そのものの性質ではない。それを眺める心の中にだけあり、心ごとに違う美を感じる。 |
 | 基準 | 「the joint verdict of such, where-ever they are to be found, is the true standard of taste and beauty」（p.229）<br>訳：そうした批評家が見つかるところで、彼らが一致して下す評決が、趣味と美の本当の基準である。 |
 
@@ -85,8 +87,9 @@
 
 <div class="tablefit cols-2">
 
-| 結び合う全体 | 「each playing with perfect pitch to blend and bind together to form a single whole that is far greater than any of the parts」（デブリン 2002）<br>訳：それぞれが正しい音程で溶け合い結び合って、部分のどれよりもはるかに大きな一つの全体をなす。 |
+| 項目 | 書かれていること |
 |---|---|
+| 結び合う全体 | 「each playing with perfect pitch to blend and bind together to form a single whole that is far greater than any of the parts」（デブリン 2002）<br>訳：それぞれが正しい音程で溶け合い結び合って、部分のどれよりもはるかに大きな一つの全体をなす。 |
 | つなぎ結ぶもの | 「things that connect and bind together are ultimately more important, more valuable, and more beautiful than things that separate」（デブリン 2002）<br>訳：つなぎ結ぶものは、分けるものより、つまるところ大事で、価値があり、美しい。 |
 | 式がすること | 「they show how seemingly disparate elements are implicated in a unity, and do so concisely, with few moving parts」（クリース 2007）<br>訳：ばらばらに見えるものが一つのまとまりに巻き込まれていることを、動く部品を少なく、短く示す。 |
 | 美と理解 | ゼキらは、理解と美の評価の相関を「good but imperfect」と書いています。理解と美を別々に分析に入れると、内側眼窩前頭皮質の働きは美の経験だけで説明できました（Results の「Parametrically related activity in mOFC with beauty ratings, independently of understanding」の節と、Discussion の「Implications for future work」の節） |
@@ -131,8 +134,9 @@ Wilson, R. (2018) "Euler's Pioneering Equation"（[Gresham College の講演の�
 
 <div class="tablefit cols-2">
 
-| 美の感覚のふるい | 「it is this special aesthetic sensibility that plays the part of the delicate sieve」（ポアンカレ、英訳 p.60）<br>訳：細かなふるいの役を果たすのは、この特別な美の感覚である。 |
+| 項目 | 書かれていること |
 |---|---|
+| 美の感覚のふるい | 「it is this special aesthetic sensibility that plays the part of the delicate sieve」（ポアンカレ、英訳 p.60）<br>訳：細かなふるいの役を果たすのは、この特別な美の感覚である。 |
 | 美の観照 | パースは、目的の無い遊び（Pure Play）が「esthetic contemplation」の形をとることもある、と書いています（p.92）。ミュージングと名付けたのは、そのうちの、不思議に目を留めてその原因を思いめぐらす形です（「It is this last kind」、p.93） |
 | 美しさのゆえに | 心のあらゆる所から応えが返ってくるのは「for its beauty, for its supplying an ideal of life, and for its thoroughly satisfactory explanation of his whole threefold environment」（pp.97–98）<br>訳：その美しさのゆえに、生き方の理想を与えるゆえに、三つの世界の全体をまったく満足のいくように説明するゆえに。 |
 | 本性の深み | 「stirred to the depths of his nature by the beauty of the idea and by its august practicality」（pp.98–99）<br>訳：考えの美しさと、その気高い実際の役立ちによって、本性の深みまで揺り動かされる。 |
@@ -171,8 +175,9 @@ Peirce, C. S. (1908) "A Neglected Argument for the Reality of God", *The Hibbert
 
 <div class="tablefit cols-2">
 
-| 何でないか | 「Love is not love / Which alters when it alteration finds」（116 番 2–3 行）<br>訳：相手が変わるのを見て変わる愛は、愛ではない。 |
+| 項目 | 書かれていること |
 |---|---|
+| 何でないか | 「Love is not love / Which alters when it alteration finds」（116 番 2–3 行）<br>訳：相手が変わるのを見て変わる愛は、愛ではない。 |
 | 測れない値打ち | 「It is the star to every wand'ring bark, / Whose worth's unknown, although his height be taken.」（7–8 行）<br>訳：さまよう船のどれにとっても星で、高さは測れても、値打ちは知れない。 |
 | 愛する者だけが知る | 「it is only those who love who know of this」（Pooler 1918 の注・pp.111–112） |
 | 定義の不可能さ | 「a performance of the impossible definition of love」（Aquilina 2011） |
@@ -215,8 +220,9 @@ Aquilina, M. (2011) "'Let me (not) read you': Countersigning Shakespeare's Sonne
 
 <div class="tablefit cols-2">
 
-| 寂びの説明 | 「老いて枯れたものと、豊かで華麗なものは、相反する要素であるが、それらが一つの世界のなかで互いに引き合い、作用しあってその世界を活性化する」（『日本大百科全書』「さび」・堀越善太郎） |
+| 項目 | 書かれていること |
 |---|---|
+| 寂びの説明 | 「老いて枯れたものと、豊かで華麗なものは、相反する要素であるが、それらが一つの世界のなかで互いに引き合い、作用しあってその世界を活性化する」（『日本大百科全書』「さび」・堀越善太郎） |
 | 句の色 | 「さびは句の色なり。閑寂なる句をいふにあらず」（『去来抄』。『ブリタニカ国際大百科事典 小項目事典』「さび」の引用で読んだ） |
 | 中世から芭蕉へ | 藤原俊成が歌合の判詞で「姿さびて」と褒め言葉に使ったのが古い例で、心敬は連歌の最高の境地の一つとし、芭蕉が名詞の「さび」としてはっきり捉えた（『日本大百科全書』「さび」） |
 | 侘びの意味の移り | 初めは寂しい・心細いなどの消極的な価値を示したが、中世にその境地に心理的な美としての積極的な価値を見いだした（『百科事典マイペディア』「侘」） |
@@ -263,8 +269,9 @@ pjdhiro の言う原点 0 と、これらの見立てがどう関わるかは、
 
 <div class="tablefit cols-2">
 
-| 1. 式の美しさから入る | デブリン「The most beautiful equation in mathematics」（2002、[Wabash College の頁](https://www.wabash.edu/magazine/2002/WinterSpring2002/mostbeautiful.html)）。短い記事で、五つの数の出どころが一つずつ書かれています |
+| 項目 | 中身 |
 |---|---|
+| 1. 式の美しさから入る | デブリン「The most beautiful equation in mathematics」（2002、[Wabash College の頁](https://www.wabash.edu/magazine/2002/WinterSpring2002/mostbeautiful.html)）。短い記事で、五つの数の出どころが一つずつ書かれています |
 | 2. 脳の研究を読む | ゼキら「The experience of mathematical beauty and its neural correlates」（2014、[Europe PMC](https://europepmc.org/article/PMC/PMC3923150)） |
 | 3. 美のありかを読む | ヒューム「趣味の基準について」（1757、[Wikisource](https://en.wikisource.org/wiki/Four_Dissertations/Of_the_Standard_of_Taste)）。心の中にだけある、という見方は p.208 から、批評家の評決は p.229 です |
 | 4. 詩を読む | ソネット 116 番（[Folger Shakespeare](https://www.folger.edu/explore/shakespeares-works/shakespeares-sonnets/read/116/)）。続けて、アキリーナの論文（[マルタ大学の PDF](https://um.edu.mt/library/oar/bitstream/123456789/22317/1/Let_me_not_read_you_Countersigning_Shak.pdf)）で読み方を見ます |

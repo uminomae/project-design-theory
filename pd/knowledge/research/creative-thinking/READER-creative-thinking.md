@@ -18,8 +18,9 @@
 
 <div class="tablefit cols-2">
 
-| PISA の定義 | 新しく、役に立つ考えを生み、確かめ、よくしていくことに、実りある形で取り組む力（国際的な学力調査 PISA 2022 の定義の趣旨） |
+| 項目 | 中身 |
 |---|---|
+| PISA の定義 | 新しく、役に立つ考えを生み、確かめ、よくしていくことに、実りある形で取り組む力（国際的な学力調査 PISA 2022 の定義の趣旨） |
 | 生まれる過程 | 意識して取り組む段、取り組んでいないあいだに進む段、ふいに思いつく段、確かめる段（ポアンカレ 1908、ウォーラス 1926） |
 | 仮説を立てる思考 | まだ確かめられていない説明を先に立て、それを手がかりに考え進める思考。パースは、この推論を、探究の第一段階に置いた |
 | 駆動源の面 | 疑いの苛立ち、困りごと、驚き、目的の無い遊び、失敗の続き、美の感覚、考えそのものへの引き寄せ |
@@ -69,8 +70,9 @@ PISA の説明は、この二つを分けています。考えを広げる思考
 
 <div class="tablefit cols-2">
 
-| 定義 | 「…the competence to engage productively in the generation, evaluation and improvement of ideas that can result in original and effective solutions, advances in knowledge, and impactful expressions of imagination」（p.8）<br>訳：独創的で効果のある解決、知識の前進、影響力のある想像の表現につながりうる考えを生み、確かめ、よくしていくことに、実りある形で取り組む力。 |
+| 項目 | 書かれていること |
 |---|---|
+| 定義 | 「…the competence to engage productively in the generation, evaluation and improvement of ideas that can result in original and effective solutions, advances in knowledge, and impactful expressions of imagination」（p.8）<br>訳：独創的で効果のある解決、知識の前進、影響力のある想像の表現につながりうる考えを生み、確かめ、よくしていくことに、実りある形で取り組む力。 |
 | 広げる思考 | 「"Divergent thinking" – encompasses ideational fluency (number of ideas) and ideational flexibility (difference of ideas)」（p.18）<br>訳：広げる思考は、考えの流暢さ（考えの数）と、考えの柔軟さ（考えどうしの違い）を含む。 |
 | 絞る思考 | 「"Convergent thinking" – encompasses identifying and remediating weaknesses of ideas」（p.18）<br>訳：絞る思考は、考えの弱いところを見つけて直すことを含む。 |
 
@@ -104,8 +106,9 @@ PISA の説明は、この二つを分けています。考えを広げる思考
 
 <div class="tablefit cols-2">
 
-| 馬車のステップ | 「just as I put my foot on the step, the idea came to me, though nothing in my former thoughts seemed to have prepared me for it」（訳 p.53）<br>訳：ステップに足をかけたちょうどそのとき、前の考えには何の備えも無かったように見えたのに、その考えが来た。 |
+| 項目 | 書かれていること |
 |---|---|
+| 馬車のステップ | 「just as I put my foot on the step, the idea came to me, though nothing in my former thoughts seemed to have prepared me for it」（訳 p.53）<br>訳：ステップに足をかけたちょうどそのとき、前の考えには何の備えも無かったように見えたのに、その考えが来た。 |
 | 無意識の仕事 | 「these appearances of sudden illumination, obvious indications of a long course of previous unconscious work」（訳 p.55）<br>訳：こうしたふいのひらめきの現れは、その前に長く続いた無意識の仕事の、明らかなしるしである。 |
 | 実らない努力 | 「These efforts, however, were not as barren as one thought ; they set the unconscious machine in motion」（訳 p.56）<br>訳：けれども、その努力は思ったほど実りの無いものではなかった。それが無意識の機械を動かしていた。 |
 | 見分けること | 「Discovery is discernment, selection.」（訳 p.51）<br>訳：発見とは、見分けること、選ぶことである。 |
@@ -156,8 +159,9 @@ Knoblich, Ohlsson, Haider & Rhenius ([1999](https://doi.org/10.1037/0278-7393.25
 
 <div class="tablefit cols-2">
 
-| 考えることの起こり | 「the origin of thinking is some perplexity, confusion, or doubt. Thinking is not a case of spontaneous combustion」（p.12）<br>訳：考えることの起こりは、何かに困ること、迷うこと、疑うことである。考えることは、ひとりでに燃え出すものではない。 |
+| 項目 | 書かれていること |
 |---|---|
+| 考えることの起こり | 「the origin of thinking is some perplexity, confusion, or doubt. Thinking is not a case of spontaneous combustion」（p.12）<br>訳：考えることの起こりは、何かに困ること、迷うこと、疑うことである。考えることは、ひとりでに燃え出すものではない。 |
 | 五つの段 | 「(i) a felt difficulty ; (ii) its location and definition; (iii) suggestion of possible solution ; (iv) development by reasoning of the bearings of the suggestion ; (v) further observation and experiment leading to its acceptance or rejection」（p.72） |
 | 推論の芯 | 「Suggestion is the very heart of inference ; it involves going from what is present to something absent.」（p.75）<br>訳：思いつくことは、推論のまさに芯である。それは、目の前にあるものから、目の前に無いものへ行くことを含む。 |
 | 仮説 | 「Synonyms for this are supposition, conjecture, guess, hypothesis, and (in elaborate cases) theory.」（p.75）<br>訳：これの言い換えは、想定・推測・当て推量・仮説、そして（手の込んだ場合には）理論である。 |
@@ -202,8 +206,9 @@ Peirce (1877) "The Fixation of Belief", *Popular Science Monthly* 12:1–15（[C
 
 <div class="tablefit cols-2">
 
-| 1877–1878 年 | 「信念の固め方」と「演繹、帰納、仮説」を含む連作。疑いの苛立ちと、仮説の推論 |
+| 年 | 中身 |
 |---|---|
+| 1877–1878 年 | 「信念の固め方」と「演繹、帰納、仮説」を含む連作。疑いの苛立ちと、仮説の推論 |
 | 1893 年 | 「進化的な愛」。創造的な愛による進化（agapasm）と、考えへの引き寄せ |
 | 1908 年 | 「神の実在についての、見過ごされた論証」。目的の無い遊びの一つの形（ミュージング）と、探究の第一段階 |
 
@@ -223,8 +228,9 @@ Peirce (1877) "The Fixation of Belief", *Popular Science Monthly* 12:1–15（[C
 
 <div class="tablefit cols-2">
 
-| 考えの agapasm | 「by an immediate attraction for the idea itself, whose nature is divined before the mind possesses it, by the power of sympathy」（p.287）<br>訳：考えそのものへの直接の引き寄せによって。その考えの性質は、心がそれを持つ前に、共感の力によって察せられる。 |
+| 項目 | 書かれていること |
 |---|---|
+| 考えの agapasm | 「by an immediate attraction for the idea itself, whose nature is divined before the mind possesses it, by the power of sympathy」（p.287）<br>訳：考えそのものへの直接の引き寄せによって。その考えの性質は、心がそれを持つ前に、共感の力によって察せられる。 |
 | 天才の予見 | 「by virtue of an attraction it exercises upon his mind, even before he has comprehended it. This is the phenomenon which has been well called the divination of genius」（p.288）<br>訳：その人が理解する前から、考えがその人の心にはたらかせる引き寄せによって。これは、天才の予見とうまく呼ばれてきた現象である。 |
 | 直接の努力 | 「Direct endeavor can achieve almost nothing」（p.282）<br>訳：直接の努力では、ほとんど何もできない。 |
 | 驚き | 「a succession of surprises wonderfully brightens the ideas」（p.282）<br>訳：驚きが続くと、考えは驚くほど明るくなる。 |
@@ -245,8 +251,9 @@ Peirce (1877) "The Fixation of Belief", *Popular Science Monthly* 12:1–15（[C
 
 <div class="tablefit cols-2">
 
-| 疑いの苛立ち | パース 1877：疑いは落ち着かない状態で、その苛立ちが、信念へ至ろうとするもがき（探究）を起こす |
+| 項目 | 中身 |
 |---|---|
+| 疑いの苛立ち | パース 1877：疑いは落ち着かない状態で、その苛立ちが、信念へ至ろうとするもがき（探究）を起こす |
 | 困りごと | デューイ 1910：反省的な思考の起こりは、困ること・迷うこと・疑うこと。ひとりでに燃え出すものではない |
 | 驚き | パース 1908：探究は、不思議な現象の観察から起こる |
 | 目的の無い遊び | パース 1908：目的を持たない心の遊びのうち、不思議や結びつきの原因を思いめぐらす形（ミュージング）。はじめは受け身に印象を飲み込み、やがて観察と思いめぐらしへ移っていく |
@@ -304,8 +311,9 @@ Love駆動開発を読むと創造的思考のスキルが身につくかは、�
 
 <div class="tablefit cols-2">
 
-| 1. 定義から入る | PISA 2022 の創造的思考の評価の資料（[PDF](https://neqmap.bangkok.unesco.org/wp-content/uploads/2023/03/Thinking-Outside-the-Box-PISA-2022-Creative-Thinking-Assessment.pdf)）。25 頁の発表資料で、定義と測り方が短くまとまっています |
+| 項目 | 中身 |
 |---|---|
+| 1. 定義から入る | PISA 2022 の創造的思考の評価の資料（[PDF](https://neqmap.bangkok.unesco.org/wp-content/uploads/2023/03/Thinking-Outside-the-Box-PISA-2022-Creative-Thinking-Assessment.pdf)）。25 頁の発表資料で、定義と測り方が短くまとまっています |
 | 2. 体験の記録を読む | ポアンカレ『科学と方法』の章「数学上の発見」（英訳 1914、[Internet Archive](https://archive.org/details/cu31924012248179) の pp.46–63）。馬車のステップの話は p.53 です |
 | 3. 段階の名前を読む | ウォーラス『思考の技法』（1926、[Internet Archive](https://archive.org/details/theartofthought)）の第四章。四つの段階の名は pp.80–81 です |
 | 4. 仮説の置き場を読む | デューイ『思考の方法』（1910、[Internet Archive](https://archive.org/details/howwethink00deweiala)）の第六章「思考の完全な一続きの分析」。五つの段は p.72 です |
