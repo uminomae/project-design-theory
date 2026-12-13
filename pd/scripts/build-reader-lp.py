@@ -931,6 +931,13 @@ PAGES = [
         "flow",
     ),
     (
+        # カテゴリ「AI 壁打ち」のガイド（記事を束ねる・2026-12-13）
+        ROOT / "knowledge/research/reader-shelves/READER-shelf-ai-kabeuchi.md",
+        ROOT / "scripts/reader-shelf-ai-kabeuchi-template.html",
+        ROOT / "reader/shelf-ai-kabeuchi.html",
+        "flow",
+    ),
+    (
         # 独立ページを束ねる並び（付箋帳 i20261119004012n6t・2026-11-19）
         ROOT / "knowledge/research/reader-shelves/READER-shelf-translations.md",
         ROOT / "scripts/reader-shelf-translations-template.html",
