@@ -11,7 +11,7 @@
 歴史の事実は出典の畳みに挙げた資料によるもので、そこから先の見立ては、このページの仮説です。
 
 <div class="reader-lead"><span class="reader-lead__label">問い</span>
-道具が進化するたびに、人の差になるスキルは、どう変わってきたか。それを身体・思考・心の量で見ると、AI では何が差になりそうか。
+道具の変化と、人の差になるスキルには、どんな関係が見えるか。それを身体・思考・心の量で見ると、AI では何が差になりそうか。
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
