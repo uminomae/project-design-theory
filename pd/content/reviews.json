@@ -966,6 +966,15 @@
         "version": "1.011"
       }
     ],
+    "naegeli-abstammungslehre-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "negative-capability.html": [
       {
         "kind": "ai",
@@ -1052,6 +1061,24 @@
         "date": "2026-12-01",
         "commit": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
         "version": "1.005"
+      }
+    ],
+    "peirce-evolutionary-love-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.039",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "peirce-law-of-mind-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.011",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "peirce-love-abduction.html": [

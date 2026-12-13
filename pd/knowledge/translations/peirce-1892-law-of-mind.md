@@ -3,7 +3,7 @@
 - 原典：Charles S. Peirce, "The Law of Mind", *The Monist* 2(4), July 1892, pp.533–559。
 - 原文：初出の誌面の走査（[Internet Archive `jstor-27897003`](https://archive.org/details/jstor-27897003)。JSTOR Early Journal Content・パブリックドメイン）と一字ずつ照らした（2026-11-18・#173）。もとは [Wikisource「The Law of Mind」](https://en.wikisource.org/wiki/The_Law_of_Mind) の文字起こしから `scripts/wikisource-to-md.py` で取ったもの（斜体を残すよう、`<i>` を `*` に替えてから通した）。OCR の文字（`27897003_djvu.txt`）と語と句読点ごとに突き合わせ、違う所と、斜体・記号の付いた字は頁の画像で見た。
 - 照らして直したのは次のとおり。ギリシア文字（¶2 の τύχη、¶68 の ἀνάγκη。Wikisource は τὑχη・ὰνάγχη）。記号の付いた字（coördinate ほか coördin- の語すべて・amœba。Wikisource は coordinate・amoeba）。誌面で行末に co- と切れた二か所（¶56・¶57 の co-ordinated）は、行の中の形にそろえて coördinated とした。Wikisource で落ちていた斜体（¶17 の *instant*・*moment*、¶20 の *Acta Mathematica*。Wikisource は "Ada Mathematica"）。¶61 の "1 am"（I am。OCR も同じ）、¶17 の spread-out、¶35 の余分な句点（"without. the"）、¶38 の "series'"、¶39 の "-points"、¶68 の "o the"、¶41 の "0. 11"・"0. 111" の空きと "between o and i"（誌面は旧体の数字の 0 と 1）。節の見出しで誌面に句点の無い二つ（ANALYSIS OF TIME・RESTATEMENT OF THE LAW）。¶73 の終わりの一文（its function of calling out certain reactions on certain occasions.。Wikisource では段の外に置かれ、骨で落ちた）。¶74〜¶77 の頁（p.554）。脚注の印（¶34 の終わり）。
-- 二項定理の式（¶29〜¶32）と ¶44 の式は、Wikisource では式が落ちたり崩れたりしていたので、誌面から写した。誌面では A の下に分数を縦に積む形（A に p/(q+1) を掛けたもの）なので、`<sub>` に一行で書いた。
+- 二項定理の式（¶29〜¶32）と ¶44 の式は、Wikisource では式が落ちたり崩れたりしていたので、誌面から写した。誌面では A の下に分数を縦に積む形（A に p/(q+1) を掛けたもの）なので、原文の欄は `<sub>` に一行で書き、訳の欄は掛け算の形（A · p/(q+1)）で書いた。
 - 誌面の誤植と見える所も、誌面のまま置いた：¶22 の "escape seduction, If"（句点のはずの所が読点。Wikisource は句点に直している）、¶39 の "gaps he made"（be のはず）。
 - 誌面の小さな大文字の署名は大文字で置いた。引用符の形と、句読点の前の空きは直していない。
 - 段の分け方は Wikisource のまま。誌面で頁の頭から新しい段になる三か所（¶39 の [p.543]・¶43 の [p.545]・¶65 の [p.551]）は、原文も訳も段の中で行を空けた。¶64 と ¶65 のあいだに、誌面 p.550 の図がある（走査から切り出して訳の欄に置いた）。脚注は、誌面の * の所に `[注98]` と置いた（番号は Wikisource のもの）。
@@ -192,14 +192,15 @@
 
 > As an example of this reasoning, Euler's demonstration of the binomial theorem for integral powers may be given. The theorem is that (<i>x</i> + <i>y</i>)<sup><i>n</i></sup>, where <i>n</i> is a whole number, may be expanded into the sum of a series of terms of which the first is <i>x</i><sup><i>n</i></sup><i>y</i><sup>0</sup> and each of the others is derived from the next preceding by diminishing the exponent of <i>x</i> by 1 and multiplying by that exponent and at the same time increasing the exponent of <i>y</i> by 1 and dividing by that increased exponent. Now, suppose this proposition to be true for a certain exponent, <i>n</i> = <i>M</i>, then it must also be true for <i>n</i> = M + 1. [p.540] For let one of the terms in the expansion of (<i>x</i> + <i>y</i>)<sup>M</sup> be written A<i>x</i><sup><i>p</i></sup><i>y</i><sup><i>q</i></sup>. Then, this term with the two following will be
 
-この推論の例として、整数の冪についての二項定理の、オイラーによる証明を挙げることができる。定理は次のとおりである。(<i>x</i> + <i>y</i>)<sup><i>n</i></sup> は、<i>n</i> が整数であるとき、一続きの項の和に展開できる。その最初の項は <i>x</i><sup><i>n</i></sup><i>y</i><sup>0</sup> であり、ほかの各項は、すぐ前の項から、<i>x</i> の指数を 1 減らしてその指数を掛け、同時に <i>y</i> の指数を 1 増やしてその増やした指数で割ることによって得られる。さて、この命題がある指数 <i>n</i> = <i>M</i> について真であると仮定しよう。すると、それは <i>n</i> = M + 1 についても真でなければならない。[p.540] 実際、(<i>x</i> + <i>y</i>)<sup>M</sup> の展開の項の一つを A<i>x</i><sup><i>p</i></sup><i>y</i><sup><i>q</i></sup> と書くとしよう。すると、この項と、それに続く二つの項は次のようになる。
+この推論の例として、整数の冪についての二項定理の、オイラーによる証明を挙げることができる。定理は次のとおりである。(<i>x</i> + <i>y</i>)<sup><i>n</i></sup> は、<i>n</i> が正の整数であるとき、一続きの項の和に展開できる。その最初の項は <i>x</i><sup><i>n</i></sup><i>y</i><sup>0</sup> であり、ほかの各項は、すぐ前の項から、<i>x</i> の指数を 1 減らしてその指数を掛け、同時に <i>y</i> の指数を 1 増やしてその増やした指数で割ることによって得られる。さて、この命題がある指数 <i>n</i> = <i>M</i> について真であると仮定しよう。すると、それは <i>n</i> = M + 1 についても真でなければならない。[p.540] 実際、(<i>x</i> + <i>y</i>)<sup>M</sup> の展開の項の一つを A<i>x</i><sup><i>p</i></sup><i>y</i><sup><i>q</i></sup> と書くとしよう。すると、この項と、それに続く二つの項は次のようになる。
+訳注：掛けるのは減らす前の <i>x</i> の指数（¶30 の式では <i>p</i>）、割るのは増やしたあとの <i>y</i> の指数（¶30 の式では <i>q</i>+1）。
 
 ### ¶30　p.540
 
 > A<i>x</i><sup><i>p</i></sup><i>y</i><sup><i>q</i></sup> + A<sub><i>p</i>/(<i>q</i>+1)</sub><i>x</i><sup><i>p</i>−1</sup><i>y</i><sup><i>q</i>+1</sup> + A<sub><i>p</i>/(<i>q</i>+1) · (<i>p</i>−1)/(<i>q</i>+2)</sub><i>x</i><sup><i>p</i>−2</sup><i>y</i><sup><i>q</i>+2</sup>
 
-A<i>x</i><sup><i>p</i></sup><i>y</i><sup><i>q</i></sup> + A<sub><i>p</i>/(<i>q</i>+1)</sub><i>x</i><sup><i>p</i>−1</sup><i>y</i><sup><i>q</i>+1</sup> + A<sub><i>p</i>/(<i>q</i>+1) · (<i>p</i>−1)/(<i>q</i>+2)</sub><i>x</i><sup><i>p</i>−2</sup><i>y</i><sup><i>q</i>+2</sup>
-訳注：誌面では A の下に分数を縦に積んで組んであり、A にその分数を掛ける意味。ここでは添字の形で一行に写した。
+A<i>x</i><sup><i>p</i></sup><i>y</i><sup><i>q</i></sup> + A · <i>p</i>/(<i>q</i>+1) · <i>x</i><sup><i>p</i>−1</sup><i>y</i><sup><i>q</i>+1</sup> + A · <i>p</i>/(<i>q</i>+1) · (<i>p</i>−1)/(<i>q</i>+2) · <i>x</i><sup><i>p</i>−2</sup><i>y</i><sup><i>q</i>+2</sup>
+訳注：誌面では A の下に分数を縦に積んで組んであり、A にその分数を掛ける意味。原文の欄では添字の形で一行に写し、訳の欄では掛け算の形で書いた（¶32 も同じ）。
 
 ### ¶31　p.540
 
@@ -211,7 +212,7 @@ A<i>x</i><sup><i>p</i></sup><i>y</i><sup><i>q</i></sup> + A<sub><i>p</i>/(<i>q</
 
 > A[1 + <i>p</i>/(<i>q</i>+1)] <i>x</i><sup><i>p</i></sup><i>y</i><sup><i>q</i>+1</sup> + A<sub><i>p</i>/(<i>q</i>+1)</sub>[1 + (<i>p</i>−1)/(<i>q</i>+2)] <i>x</i><sup><i>p</i>−1</sup><i>y</i><sup><i>q</i>+2</sup><br>= A<sub>(<i>p</i>+<i>q</i>+1)/(<i>q</i>+1)</sub><i>x</i><sup><i>p</i></sup><i>y</i><sup><i>q</i>+1</sup> + A<sub>(<i>p</i>+<i>q</i>+1)/(<i>q</i>+1) · <i>p</i>/(<i>q</i>+2)</sub><i>x</i><sup><i>p</i>−1</sup><i>y</i><sup><i>q</i>+2</sup>.
 
-A[1 + <i>p</i>/(<i>q</i>+1)] <i>x</i><sup><i>p</i></sup><i>y</i><sup><i>q</i>+1</sup> + A<sub><i>p</i>/(<i>q</i>+1)</sub>[1 + (<i>p</i>−1)/(<i>q</i>+2)] <i>x</i><sup><i>p</i>−1</sup><i>y</i><sup><i>q</i>+2</sup><br>= A<sub>(<i>p</i>+<i>q</i>+1)/(<i>q</i>+1)</sub><i>x</i><sup><i>p</i></sup><i>y</i><sup><i>q</i>+1</sup> + A<sub>(<i>p</i>+<i>q</i>+1)/(<i>q</i>+1) · <i>p</i>/(<i>q</i>+2)</sub><i>x</i><sup><i>p</i>−1</sup><i>y</i><sup><i>q</i>+2</sup>.
+A[1 + <i>p</i>/(<i>q</i>+1)] <i>x</i><sup><i>p</i></sup><i>y</i><sup><i>q</i>+1</sup> + A · <i>p</i>/(<i>q</i>+1) · [1 + (<i>p</i>−1)/(<i>q</i>+2)] <i>x</i><sup><i>p</i>−1</sup><i>y</i><sup><i>q</i>+2</sup><br>= A · (<i>p</i>+<i>q</i>+1)/(<i>q</i>+1) · <i>x</i><sup><i>p</i></sup><i>y</i><sup><i>q</i>+1</sup> + A · (<i>p</i>+<i>q</i>+1)/(<i>q</i>+1) · <i>p</i>/(<i>q</i>+2) · <i>x</i><sup><i>p</i>−1</sup><i>y</i><sup><i>q</i>+2</sup>.
 
 ### ¶33　p.540
 
@@ -289,7 +290,7 @@ A[1 + <i>p</i>/(<i>q</i>+1)] <i>x</i><sup><i>p</i></sup><i>y</i><sup><i>q</i>+1<
 
 私たちの観念（ideas）は、線の上の点の代わりに実数について語るほうが、表しやすくなるだろう。どの実数も、ある意味では、ある列の極限である。というのも、どの実数にも、限りなく近づくことができるからである。どの実数も「規則的な」列の極限であるかどうかは、ひょっとすると疑いの余地があるかもしれない。しかし、アリストテレス性の定義で言われている列は、規則的であろうとなかろうと、すべての列を含むものと理解しなければならない。したがって、どの二つの点の間にも、数えられない点の列をとることができる、ということが含意されている。
 
-[p.545] 小数で表すのに有限の桁しか要らない数は、どれも通約できる（commensurable）。したがって、通約できない数は、小数の無限番目の桁を想定する。無限小（infinitesimal）という語は、無限番目（infinitieth）のラテン語の形にほかならない。つまり、centesimal（百分の）が centum（百）から作られたように、それは infinitum（無限）から作られた序数である。こうして、連続（continuity）は無限小の量を想定する。そのような量の観念には、何も矛盾したところはない。それらを足したり掛けたりするときに連続が壊されてはならず、したがって、それらはほかの量とまったく同じである。ただし、量の転置の三段論法（syllogism of transposed quantity）も、フェルマー的推論（Fermatian inference）も、それらにはあてはまらない。
+[p.545] 小数で表すのに有限の桁しか要らない数は、どれも通約できる（commensurable）。したがって、通約できない数は、小数の無限番目の桁を想定する。無限小（infinitesimal）という語は、無限番目（infinitieth）のラテン語の形にほかならない。つまり、centesimal（百番目の）が centum（百）から作られたように、それは infinitum（無限）から作られた序数である。こうして、連続（continuity）は無限小の量を想定する。そのような量の観念には、何も矛盾したところはない。それらを足したり掛けたりするときに連続が壊されてはならず、したがって、それらはほかの量とまったく同じである。ただし、量の転置の三段論法（syllogism of transposed quantity）も、フェルマー的推論（Fermatian inference）も、それらにはあてはまらない。
 訳注：量の転置の三段論法は ¶21〜¶24、フェルマー的推論は ¶28 で出てくる。¶29〜¶33 の二項定理の証明は後者の例。
 
 ### ¶44　p.545
@@ -342,7 +343,7 @@ A が有限の量で、<i>i</i> が無限小であるなら、ある意味では
 
 > To say that a state is *between* two states means that it affects one and is affected by the other. Between any two states in this sense lies an innumerable series of states affecting one another; and [p.547] if a state lies between a given state and any other state which can be reached by inserting states between this state and any third state, these inserted states not immediately affecting or being affected by either, then the second state mentioned immediately affects or is affected by the first, in the sense that in the one the other is *ipso facto* present in a reduced degree.
 
-ある状態が二つの状態の「あいだに（between）」あると言うことは、それが一方に働きかけ（affects）、もう一方から働きかけを受けるという意味である。この意味での任意の二つの状態のあいだには、互いに働きかけ合う状態の、数えられない（innumerable）系列がある。そして、[p.547] ある状態が、与えられた一つの状態と、次のような別の状態とのあいだにあるとしよう。その別の状態とは、この与えられた状態と任意の第三の状態とのあいだに状態を挿し入れていくことで到りうる状態であり、しかも挿し入れた状態は、どちらにも直接には働きかけず、どちらからも直接には働きかけを受けないものとする。そのとき、二番目に挙げた状態は、一番目の状態に直接に働きかけるか、それから直接に働きかけを受ける。それは、一方のうちに他方が、まさにそのことによって（ipso facto）、弱められた度合いで現にある、という意味においてである。
+ある状態が二つの状態の「あいだに（between）」あると言うことは、それが一方に働きかけ（affects）、もう一方から働きかけを受けるという意味である。この意味での任意の二つの状態のあいだには、一つが次に働きかけていく状態の、数えられない（innumerable）系列がある。そして、[p.547] ある状態が、与えられた一つの状態と、次のような別の状態とのあいだにあるとしよう。その別の状態とは、この与えられた状態と任意の第三の状態とのあいだに状態を挿し入れていくことで到りうる状態であり、しかも挿し入れた状態は、どちらにも直接には働きかけず、どちらからも直接には働きかけを受けないものとする。そのとき、二番目に挙げた状態は、一番目の状態に直接に働きかけるか、それから直接に働きかけを受ける。それは、一方のうちに他方が、まさにそのことによって（ipso facto）、弱められた度合いで現にある、という意味においてである。
 訳注：「二番目に挙げた状態」「一番目」は、出てきた順に数えれば、二番目＝与えられた状態、一番目＝あいだにある状態と読める。構文が込み入っており、読みが分かれうる。
 
 ### ¶52　p.547
@@ -381,7 +382,7 @@ A が有限の量で、<i>i</i> が無限小であるなら、ある意味では
 
 > Since space is continuous, it follows that there must be an immediate community of feeling between parts of mind infinitesimally near together. Without this, I believe it would have been [p.549] impossible for minds external to one another, ever to become coördinated, and equally impossible for any coördination to be established in the action of the nerve-matter of one brain.
 
-空間は連続している（continuous）のだから、無限小（infinitesimally）だけ近くにある心（mind）の部分どうしのあいだには、感じ（feeling）の直接の共有（community）がなければならない、ということになる。これがなければ、互いに外にある心どうしが協調する（coördinated）ようになることは、[p.549] 決してありえなかっただろうと私は思う。そして同じく、一つの脳の神経物質の働きの中に何らかの協調（coördination）が打ち立てられることも、ありえなかっただろう。
+空間は連続している（continuous）のだから、互いの隔たりが無限小（infinitesimally）である心（mind）の部分どうしのあいだには、感じ（feeling）の直接の共有（community）がなければならない、ということになる。これがなければ、互いに外にある心どうしが協調する（coördinated）ようになることは、[p.549] 決してありえなかっただろうと私は思う。そして同じく、一つの脳の神経物質の働きの中に何らかの協調（coördination）が打ち立てられることも、ありえなかっただろう。
 
 ### ¶58　p.549
 
@@ -455,7 +456,7 @@ A が有限の量で、<i>i</i> が無限小であるなら、ある意味では
 
 > That ideas can nowise be connected without continuity is sufficiently evident to one who reflects upon the matter. But still the opinion may be entertained that after continuity has once made the connection of ideas possible, then they may get to be connected in other modes than through continuity. Certainly, I cannot see how anyone can deny that the infinite diversity of the universe, which we call chance, may bring ideas into proximity which are not associated in one general idea. It may do this many times. But then the law of continuous spreading will produce a mental association; and this I suppose is an abridged statement of the way the universe has been evolved. But if I am asked whether a blind *ἀνάγκη* cannot bring ideas together, first I point out that it would not remain blind. There being a continuous connection between the ideas, they would infallibly become associated in a living, feeling, and perceiving general idea. Next, I cannot see what the mustness or necessity of this *ἀνάγκη* would consist in. In the absolute uniformity of the phenomenon, says the nominalist. Absolute is well put in ; for if it merely happened so three times in succession, or three million times in succession, in the absence of any reason, the coincidence could only be attributed to chance. But absolute uniformity must extend over the whole infinite future; and it is idle to [p.552] talk of that except as an idea. No; I think we can only hold that wherever ideas come together they tend to weld into general ideas; and wherever they are generally connected, general ideas govern the connection; and these general ideas are living feelings spread out.
 
-観念（idea）が連続（continuity）なしにはまったく結びつきえないことは、この事柄をよく考える人には十分に明らかである。しかしそれでも、次のような意見を持つことはできよう。いったん連続が観念の結びつきを可能にしたあとは、観念は連続を通じてではない別の仕方でも結びつくようになるかもしれない、という意見である。確かに、私たちが偶然（chance）と呼ぶ宇宙の無限の多様性が、一つの一般観念（general idea）の中で連合していない観念どうしを近くに寄せることがありうる、ということを、誰がどうして否定できるのか、私には分からない。それは何度もそうするかもしれない。しかしそうなれば、連続して広がる法則が、心の（mental）連合を生み出すだろう。そして、これが、宇宙が進化してきた仕方を縮めて述べたものだ、と私は思う。しかし、もし盲目のアナンケー（ἀνάγκη）が観念を寄せ集めることはできないのか、と問われるなら、私はまず、それは盲目のままではいないだろう、と指摘する。観念のあいだに連続した結びつきがあるのだから、観念は誤りなく、生きて、感じ（feeling）、知覚する一般観念の中で連合することになるだろう。次に、このアナンケーの「ねばならなさ（mustness）」すなわち必然（necessity）が何から成り立つのか、私には分からない。現象の絶対的な一様性の中に、と唯名論者（nominalist）は言う。「絶対的な」と入れたのは適切である。というのも、もし何の理由もなしに、ただ三度続けて、あるいは三百万度続けてそう起こっただけなら、その一致は偶然のせいにするしかないだろうからである。しかし、絶対的な一様性は、無限の未来の全体にわたらなければならない。そして、それについて観念として以外に [p.552] 語るのは空しい。そうではない。私たちが持てるのは、次の考えだけだと思う。観念が寄り集まるところではどこでも、観念は一般観念へと溶け合わさる傾向がある。観念が一般的に結びついているところではどこでも、一般観念がその結びつきを支配している。そして、これらの一般観念は、広がった生きた感じなのである。
+観念（idea）が連続（continuity）なしにはまったく結びつきえないことは、この事柄をよく考える人には十分に明らかである。しかしそれでも、次のような意見を持つことはできよう。いったん連続が観念の結びつきを可能にしたあとは、観念は連続を通じてではない別の仕方でも結びつくようになるかもしれない、という意見である。確かに、私たちが偶然（chance）と呼ぶ宇宙の無限の多様性が、一つの一般観念（general idea）の中で連合していない観念どうしを近くに寄せることがありうる、ということを、誰がどうして否定できるのか、私には分からない。それは何度もそうするかもしれない。しかしそうなれば、連続して広がる法則が、心の（mental）連合を生み出すだろう。そして、これが、宇宙が進化してきた仕方を縮めて述べたものだ、と私は思う。しかし、もし盲目のアナンケー（ἀνάγκη）が観念を寄せ集めることはできないのか、と問われるなら、私はまず、それは盲目のままではいないだろう、と指摘する。観念のあいだに連続した結びつきがあるのだから、観念は必ず、生きて、感じ（feeling）、知覚する一般観念の中で連合することになるだろう。次に、このアナンケーの「ねばならなさ（mustness）」すなわち必然（necessity）が何から成り立つのか、私には分からない。現象の絶対的な一様性の中に、と唯名論者（nominalist）は言う。「絶対的な」と入れたのは適切である。というのも、もし何の理由もなしに、ただ三度続けて、あるいは三百万度続けてそう起こっただけなら、その一致は偶然のせいにするしかないだろうからである。しかし、絶対的な一様性は、無限の未来の全体にわたらなければならない。そして、それについて観念として以外に [p.552] 語るのは空しい。そうではない。私たちが持てるのは、次の考えだけだと思う。観念が寄り集まるところではどこでも、観念は一般観念へと溶け合わさる傾向がある。観念が一般的に結びついているところではどこでも、一般観念がその結びつきを支配している。そして、これらの一般観念は、広がった生きた感じなのである。
 訳注：ἀνάγκη（アナンケー）はギリシア語で「必然・強制」。ギリシア思想で必然を人格化した女神の名でもある。
 ### ¶69　p.552
 
@@ -609,7 +610,7 @@ A が有限の量で、<i>i</i> が無限小であるなら、ある意味では
 
 > The recognition by one person of another's personality takes place by means to some extent identical with the means by which he is conscious of his own personality. The idea of the second personality, which is as much as to say that second personality itself, enters within the field of direct consciousness of the first person, and is as immediately perceived as his ego, though less strongly. At the same time, the opposition between the two persons is perceived, so that the externality of the second is recognised.
 
-ある人が別の人の人格（personality）を認めることは、ある程度まで、その人が自分自身の人格を意識する手立てと同じ手立てによって起こる。第二の人格の観念（idea）は、それはその第二の人格そのものと言うのと同じことだが、第一の人の直接の意識（consciousness）の場のなかに入り、その人の自我と同じだけ直接に知覚される。ただし、自我ほど強くはない。同時に、二人のあいだの対立も知覚されるので、第二の人の外にあること（externality）が認められる。
+ある人が別の人の人格（personality）を認めることは、ある程度まで、その人が自分自身の人格を意識する手立てと同じ手立てによって起こる。第二の人格の観念（idea）は、それはその第二の人格そのものと言うのと同じことだが、第一の人の直接の意識（consciousness）の場のなかに入り、その人の自我と同じだけ直接に知覚される。ただし、自我ほど強くはない。同時に、二人のあいだの対立も知覚されるので、第二の人が外にあること（externality）が認められる。
 
 ### ¶93　p.558
 
@@ -621,7 +622,7 @@ A が有限の量で、<i>i</i> が無限小であるなら、ある意味では
 
 > A difficulty which confronts the synechistic philosophy is this. In considering personality, that philosophy is forced to accept the doctrine of a personal God; but in considering communication, it cannot but admit that if there is a personal God, we must have a direct perception of that person and indeed be in personal communication with him. Now, if that be the case, the question arises how it is possible that the existence of this being should ever have been [p.559] doubted by anybody. The only answer that I can at present make is that facts that stand before our face and eyes and stare us in the face are far from being, in all cases, the ones most easily discerned. That has been remarked from time immemorial.
 
-synechism の（synechistic）哲学が直面する難点は、次のことである。人格（personality）を考えると、その哲学は人格をもつ神の説を受け入れざるをえない。しかし、伝え合い（communication）を考えると、もし人格をもつ神がいるなら、私たちはその人格を直接に知覚しているはずであり、それどころか、その神と人格的に伝え合っているはずだ、と認めざるをえない。さて、もしそうだとすれば、この存在者の存在が、いったいどうして誰かに疑われることなど [p.559] ありえたのか、という問いが生じる。今の私に返せる唯一の答えは、私たちの顔と目の前に立ち、まぎれもなく目に入っている事実が、いつも最もたやすく見分けられるものだとはとても言えない、ということである。このことは、大昔から言われてきた。
+synechism の（synechistic）哲学が直面する難点は、次のことである。人格（personality）を考えると、その哲学は人格をもつ神の説を受け入れざるをえない。しかし、伝え合い（communication）を考えると、もし人格をもつ神がいるなら、私たちはその人格的な存在（that person）を直接に知覚しているはずであり、それどころか、その神と人格的に伝え合っているはずだ、と認めざるをえない。さて、もしそうだとすれば、この存在者の存在が、いったいどうして誰かに疑われることなど [p.559] ありえたのか、という問いが生じる。今の私に返せる唯一の答えは、私たちの顔と目の前に立ち、まぎれもなく目に入っている事実が、いつも最もたやすく見分けられるものだとはとても言えない、ということである。このことは、大昔から言われてきた。
 
 ### ¶95　p.559
 

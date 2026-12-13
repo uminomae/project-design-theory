@@ -2,7 +2,7 @@
 
 <p class="reader-summary__title">概要</p>
 
-<p class="reader-lead"><span class="reader-lead__label">これは何か</span>アメリカの哲学者チャールズ・サンダース・パース（Charles Sanders Peirce・1839–1914）が 1892 年に書いた論文「The Law of Mind（心の法則）」の全文を、段ごとに日本語に訳したページです。パースはこの論文で、心の法則はただ一つだとし、観念は連続して広がり、ほかの観念に働きかける、と書きました。広がるうちに強さを失い、一般性を得ます。連続という考えを大事にする立場を、パースはこの論文で synechism と名づけています。</p>
+<p class="reader-lead"><span class="reader-lead__label">これは何か</span>アメリカの哲学者チャールズ・サンダース・パース（Charles Sanders Peirce・1839–1914）が 1892 年に書いた論文「The Law of Mind（心の法則）」の全文を、段ごとに日本語に訳したページです。パースはこの論文で、心の法則はただ一つだとし、観念には、連続して広がり、ある種のほかの観念に働きかける傾向がある、と書きました。広がるうちに強さを失い、一般性を得ます。連続という考えを大事にする立場を、パースはこの論文で synechism と名づけています。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">原典と訳</span>
 原典は Charles S. Peirce, "The Law of Mind", <i>The Monist</i> 2(4), July 1892, pp.533–559 です。原文は、初出の誌面の走査（<a href="https://www.jstor.org/stable/27897003">JSTOR</a> の Early Journal Content。<a href="https://archive.org/details/jstor-27897003">Internet Archive</a> にも同じ走査があります）と一字ずつ照らしたものを載せています。<b>訳は Claude（AI）によるもので、人の校閲はまだです。</b>誤訳がありうるので、引用や論拠には原文を使ってください。

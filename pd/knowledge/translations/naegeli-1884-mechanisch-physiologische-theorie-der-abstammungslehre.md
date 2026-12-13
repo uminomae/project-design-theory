@@ -63,7 +63,7 @@
 
 > So treten denn beim Ueberblick der ganzen literarischen Bewegung, welche die Entstehung der Organismen zum Gegenstand hat, einige Erscheinungen hervor, welche theils für unsere Zeit, theils auch für unsere Nation bemerkenswerth sind. Die eine derselben, die ich bereits angedeutet habe, wiederholt sich freilich überall, wo sich die allgemeine Theilnahme einer Frage zuwendet. Die Sicherheit [p.5] und Bestimmtheit des Urtheils nimmt zu, sowie sich die Berechtigung dazu vermindert.
 
-こうして、生物の成り立ちを対象とする文筆の動き全体を見渡すと、いくつかの現象が目につく。それは一つには私たちの時代にとって、一つには私たちの国民にとっても、注目に値する。そのうちの一つは、私がすでにほのめかしたものであり、たしかに、世の関心がある問いに向かう所ではどこでも繰り返される。判断の確かさと断定ぶりは、判断する資格が減るのにつれて増すのである。
+こうして、生物の成り立ちを対象とする文筆の動き全体を見渡すと、いくつかの現象が目につく。それは一つには私たちの時代にとって、一つには私たちの国民にとっても、注目に値する。そのうちの一つは、私がすでにほのめかしたものであり、たしかに、世の関心がある問いに向かう所ではどこでも繰り返される。判断の自信と断定ぶりは、判断する資格が減るのにつれて増すのである。
 
 ### ¶9　p.5
 
@@ -109,9 +109,9 @@
 
 > Ferner wurden, wie bereits erwähnt, die Bearbeitungen nicht unter dem Einfluss der exacten physiologischen Methode, sondern vom Standpunkte der beschreibenden Naturgeschichte aus unternommen. Da die letztere die Beantwortung allgemeiner Fragen betreffend den Zusammenhang der Dinge nur durch erweiterte Induction und durch Analogieschlüsse zu Stande bringt und bloss zur Wahrscheinlichkeit, nicht zur Gewissheit gelangt, so ist es begreiflich, dass sie immer zum Ausbau des Systems drängt, um jedes Einzelne im Zusammenhange mit dem Uebrigen und als Theil des Ganzen zu betrachten und zu prüfen. Daher beurtheilt auch der beschreibende Naturkundige, der ein Abstammungssystem aufgestellt hat, eine neue Thatsache, die ihm von anderer Seite geboten wird, nicht sowohl nach den Beobachtungen, aus denen sie erschlossen wurde, sondern vor allem nach dem Verhältniss, in welchem sie zu seinem System steht. Da er gewohnt ist, auf seinem Wege nur zur anfechtbaren Hypothese, nicht zum sicheren Gesetz zu kommen, so betrachtet er alles, auch das auf dem Wege genauer Beobachtung und strenger Kritik gewonnene, nicht als Thatsache, sondern als Meinungssache. Dies war beispielsweise der Fall mit der Thatsache von der gemeinschaftlichen Entstehung der Pflanzenarten und mit derjenigen von der Bedeutungslosigkeit der klimatischen und Ernährungseinflüsse auf die Entstehung der Varietäten, die ich beide hinlänglich begründet zu haben glaube[注1], und die ein unbefangener und gewissenhafter Beobachter leicht prüfen und bestätigen kann. [p.8] Diese Thatsachen fügten aber dem ganzen Meinungsgebäude der Abstammungslehre, wie es jetzt besteht, den schwersten Schaden zu und konnten daher von demselben auch nicht berücksichtigt werden, ohne sich selber aufzugeben. Sie wurden daher stillschweigend ad acta gelegt, — in gleicher Weise wie die neuen mikroskopischen und entwicklungsgeschichtlichen Thatsachen des dritten und vierten Decenniums unsers Jahrhunderts von einem berühmten Naturphilosophen, in dessen System sie nicht passten, mit den Worten beseitigt wurden: »Das kann ich nicht brauchen.«
 
-さらに、すでに述べたように、これらの仕事は、厳密な生理学の方法の影響のもとでではなく、記載の博物学の立場から企てられた。記載の博物学は、事物のつながりに関わる一般的な問いへの答えを、拡げた帰納と類推によってしか出せず、確からしさに達するだけで確かさには達しない。だから、それがいつも体系を組み上げる方へ向かうのは理解できる。個々のものを残りのものとのつながりの中で、全体の部分として見て、確かめるためである。そのため、由来の体系を立てた記載の博物学者は、ほかの方面から差し出された新しい事実を、それを導いた観察によってよりも、何よりもそれが自分の体系とどんな関係にあるかによって判断する。彼は、自分のやり方では争いうる仮説にしか行き着かず、確かな法則には行き着かないことに慣れている。そのため、あらゆるものを、精密な観察と厳しい批判によって得られたものまでも、事実としてではなく意見の問題として見る。たとえば、植物の種（Pflanzenarten）が群れで生じるという事実と、気候と栄養の影響（Ernährungseinflüsse）が変種（Varietäten）の成り立ちにとって意味を持たないという事実が、そうであった。私はこの二つを十分に根拠づけたと思っている[注1]。偏りがなく良心的な観察者なら、たやすく確かめ、裏付けることができる。しかしこれらの事実は、由来論のいまある意見の建物全体にもっとも重い損害を与えた。したがって、その建物の側からは、自分自身を捨てることなしには、これらを考えに入れることもできなかった。そこでこれらの事実は黙って棚上げされた（ad acta gelegt）。――ちょうど、今世紀の三番目と四番目の十年（おおよそ 1820 年代と 30 年代）の、顕微鏡と発生史の新しい事実が、ある名高い自然哲学者によって、自分の体系に合わなかったために「それは私には使えない」という言葉で片づけられたのと同じように。
+さらに、すでに述べたように、これらの仕事は、厳密な生理学の方法の影響のもとでではなく、記載の博物学の立場から企てられた。記載の博物学は、事物のつながりに関わる一般的な問いへの答えを、拡げた帰納と類推によってしか出せず、確からしさに達するだけで確かさには達しない。だから、それがいつも体系を組み上げる方へ向かうのは理解できる。個々のものを残りのものとのつながりの中で、全体の部分として見て、確かめるためである。そのため、由来の体系を立てた記載の博物学者は、ほかの方面から差し出された新しい事実を、それを導いた観察によってよりも、何よりもそれが自分の体系とどんな関係にあるかによって判断する。彼は、自分のやり方では争いうる仮説にしか行き着かず、確かな法則には行き着かないことに慣れている。そのため、あらゆるものを、精密な観察と厳しい批判によって得られたものまでも、事実としてではなく意見の問題として見る。たとえば、植物の種（Pflanzenarten）が近縁の形と同じ所に交じって生じる（gemeinschaftliche Entstehung）という事実と、気候と栄養の影響（Ernährungseinflüsse）が変種（Varietäten）の成り立ちにとって意味を持たないという事実が、そうであった。私はこの二つを十分に根拠づけたと思っている[注1]。偏りがなく良心的な観察者なら、たやすく確かめ、裏付けることができる。しかしこれらの事実は、由来論のいまある意見の建物全体にもっとも重い損害を与えた。したがって、その建物の側からは、自分自身を捨てることなしには、これらを考えに入れることもできなかった。そこでこれらの事実は黙って棚上げされた（ad acta gelegt）。――ちょうど、今世紀の三番目と四番目の十年（おおよそ 1820 年代と 30 年代）の、顕微鏡と発生史の新しい事実が、ある名高い自然哲学者によって、自分の体系に合わなかったために「それは私には使えない」という言葉で片づけられたのと同じように。
 
-訳注：「gemeinschaftliche Entstehung」は、注の第二の論文の題「Das gesellschaftliche Entstehen neuer Species」に合わせ、新しい種が一個体からでなく多くの個体の群れで生じることと読んだ。「名高い自然哲学者」は本文に名指しがない。「des dritten und vierten Decenniums unsers Jahrhunderts」は、今世紀（19 世紀）の第三と第四の十年。
+訳注：「gemeinschaftliche Entstehung」は、注の第二の論文の題「Das gesellschaftliche Entstehen neuer Species」に合わせて読んだ。その論文は、近縁の植物の形が同じ所に交じって住むことから、新しい種は親の形から離れた所でなく、近縁の形と共に住む中で生じる、とする（同誌 1873 年、pp.322–323・pp.343–344）。「名高い自然哲学者」は本文に名指しがない。「des dritten und vierten Decenniums unsers Jahrhunderts」は、今世紀（19 世紀）の第三と第四の十年。
 
 ### ¶16　p.8
 
@@ -159,7 +159,7 @@
 
 > Da bei der starken Vermehrung, welche allen Organismen von Natur eigenthümlich ist, fortwährend eine grosse Zahl von Individuen als Keime oder in späteren Entwicklungsstadien zu Grunde gehen muss, so bleiben nur diejenigen erhalten, welche in der Gesammtheit ihrer Eigenschaften sich als die lebensfähigeren erweisen. Der jeweilige Bestand der organischen Reiche an Sippen[注2], der unter den gegebenen äusseren Verhältnissen ein Gleichgewichtszustand ist, kann nur geändert werden, wenn neue existenzfähigere Sippen in die Gesammtheit eintreten und durch theilweise oder gänzliche Verdrängung bisheriger Sippen sich Raum schaffen. Jede einzelne Sippe kann nur durch eine allen Umständen angepasstere, eine individuelle Eigenschaft nur durch eine dem individuellen Träger oder der Sippe nützlichere ersetzt werden.
 
-すべての生物には生まれつき盛んに殖える性質がある。そのため、たえず多くの個体が、胚のうちに、あるいはもっと後の発生の段階で滅びなければならない。だから、性質の全体において、より生きる力のあるものと分かったものだけが残る。生物界がそのときどきに抱える類（Sippe）[注2]の顔ぶれは、与えられた外の条件のもとでの釣り合いの状態である。それが変わりうるのは、より生き延びる力のある新しい類が全体に入り、これまでの類を一部またはすっかり押しのけて、自分の場所をつくるときだけである。一つひとつの類は、あらゆる事情により適応した類によってしか、また個体のある性質は、その個体の担い手か類にとってより役立つ性質によってしか、置き換えられない。
+すべての生物には生まれつき盛んに殖える性質がある。そのため、たえず多くの個体が、胚のうちに、あるいはもっと後の発生の段階で滅びなければならない。だから、性質の全体において、より生きる力のあるものと分かったものだけが残る。生物界がそのときどきに抱える類（Sippe）[注2]の顔ぶれは、与えられた外の条件のもとでの釣り合いの状態である。それが変わりうるのは、より生き延びる力のある新しい類が全体に入り、これまでの類を一部またはすっかり押しのけて、自分の場所をつくるときだけである。一つひとつの類は、あらゆる事情により適応した類によってしか、また個体のある性質は、それを担う個体か類にとってより役立つ性質によってしか、置き換えられない。
 
 ### ¶23　p.10–11
 
@@ -341,7 +341,7 @@
 
 > Noch besser können wir das Pflanzenreich einem grossen von der Basis an verzweigten Baume vergleichen, an welchem die Enden der Zweige die gleichzeitig lebenden Pflanzenformen darstellen. Dieser Baum hat eine ungeheure Triebkraft, und er würde, wenn er sich ungehindert entwickeln könnte, ein unermessliches Buschwerk von zahllosen verworrenen Verzweigungen sein. Die Verdrängung schneidet als Gärtner ihn fortwährend aus, nimmt ihm Zweige und Aeste und gibt ihm ein gegliedertes Aussehen mit deutlich unterscheidbaren Theilen. Kinder, die den Gärtner täglich an der Arbeit sehen, könnten wohl meinen, dass er die Ursache sei, warum sich Aeste und Zweige bilden. Gleichwohl wäre der Baum, ohne die ewigen Nergeleien des Gärtners, allein noch viel weiter gekommen, zwar nicht an Höhe, wohl aber an Umfang, an Reichthum und Mannigfaltigkeit der Verzweigung.
 
-さらによいのは、植物界を、根元から枝分かれした一本の大きな木にたとえることである。その木では、枝の先端が同時に生きている植物の形を表す。この木はとてつもない伸びる力（Triebkraft）をもっており、妨げられずに育つことができたならば、もつれた無数の枝分かれから成る、計り知れない藪になるだろう。押しのけは庭師として、この木を絶えず刈り込み、枝や大枝を取り去り、はっきりと見分けられる部分から成る、区切りのある姿を与える。毎日庭師の仕事を見ている子どもは、庭師こそ大枝や枝ができる原因だと思うかもしれない。それでもこの木は、庭師の果てしない小言（Nergeleien）が無くても、ひとりでずっと先まで進んでいただろう。高さにおいてではないが、広がりにおいて、枝分かれの豊かさと多様さにおいてである。
+さらによいのは、植物界を、根元から枝分かれした一本の大きな木にたとえることである。その木では、枝の先端が同時に生きている植物の形を表す。この木はとてつもない伸びる力（Triebkraft）をもっており、妨げられずに育つことができたならば、もつれた無数の枝分かれから成る、計り知れない藪になるだろう。押しのけは庭師として、この木を絶えず刈り込み、枝や大枝を取り去り、はっきりと見分けられる部分から成る、区切りのある姿を与える。毎日庭師の仕事を見ている子どもは、庭師こそ大枝や枝ができる原因だと思うかもしれない。それでもこの木は、庭師の果てしない小言（Nergeleien）が無ければ、ひとりでもっとずっと先まで進んでいただろう。高さにおいてではないが、広がりにおいて、枝分かれの豊かさと多様さにおいてである。
 
 訳注：Nergeleien は誌面の綴り（今の綴りは Nörgeleien。けちをつけること）。庭師の刈り込みをこう呼んでいる。
 
@@ -371,7 +371,7 @@
 
 体制化された生きた物質（organisirte lebende Substanz）の中にある、発生を終えた状態の目に見える現れのための、目に見えない素質の本質。
 
-訳注：organisirt は、¶16-3 の organisirt sind（体制化されている）にそろえて「体制化された」とした。
+訳注：organisirt は、¶44 の organisirt sind（体制化されている）にそろえて「体制化された」とした。
 
 ### ¶55　p.19
 
@@ -445,9 +445,9 @@ III. 変化の原因
 
 > Die Eigenschaften, welche dauernd sind und sich somit vererben, sind in dem Idioplasma enthalten, welches sie von den Eltern auf die Kinder überträgt. Eine Ursache, welche die Organismen bleibend verändert, muss das Idioplasma umbilden. Wie ohnmächtig in dieser Beziehung die Ernährung, der wirksamste unter den äusseren Einflüssen, gegenüber den inneren Ursachen ist, ergibt sich am überzeugendsten aus den Erscheinungen bei der Fortpflanzung. Auf den Gegensatz zwischen Vererbung und Ernährung habe ich schon im Jahre 1856 hingewiesen (»die Individualität in der Natur«), indem ich sagte, dass nur die erste Keimanlage durch feste (organisirte) Substanz der Eltern erzeugt werde, und dass dieselbe fortan gemäss ihrer Organisation selbständig und ungestört durch die von der Mutter empfangene, gelöste (nicht organisirte) Nahrung sich entwickle.
 
-持続し、したがって遺伝する性質は、イディオプラズマ（Idioplasma）に含まれている。イディオプラズマがそれらを両親から子へ移す。生物を持続的に変える原因は、イディオプラズマを作り変えなければならない。この点で、外からの影響のうち最も働きの強い栄養（Ernährung）が、内的な原因に比べてどれほど無力であるか。それは生殖での現象から最も説得力をもって明らかになる。遺伝と栄養の対立については、私はすでに 1856 年に指摘した（『自然における個体性』）。そのとき私は、こう述べた。最初の胚の素質（Keimanlage）だけが両親の固い（組織された）物質によって生み出され、それ以後は、その体制に従い、母から受け取る溶けた（組織されていない）栄養に乱されず、自分で発生するのだ、と。
+持続し、したがって遺伝する性質は、イディオプラズマ（Idioplasma）に含まれている。イディオプラズマがそれらを両親から子へ移す。生物を持続的に変える原因は、イディオプラズマを作り変えなければならない。この点で、外からの影響のうち最も働きの強い栄養（Ernährung）が、内的な原因に比べてどれほど無力であるか。それは生殖での現象から最も説得力をもって明らかになる。遺伝と栄養の対立については、私はすでに 1856 年に指摘した（『自然における個体性』）。そのとき私は、こう述べた。最初の胚の原基（Keimanlage）だけが両親の固い（組織された）物質によって生み出され、それ以後は、その体制に従い、母から受け取る溶けた（組織されていない）栄養に乱されず、自分で発生するのだ、と。
 
-訳注：「»die Individualität in der Natur«」は誌面のとおり引用符つきで、書名か論文名と読める。Keimanlage は「胚の素質」とした。
+訳注：「»die Individualität in der Natur«」は誌面のとおり引用符つきで、書名か論文名と読める。Keimanlage は、熱が届き栄養を受けて発生する胚のもとを指すので「胚の原基」とした。原基に含まれる個々の性質の Anlagen は「素質」とした。
 
 ### ¶67　p.109–110
 
@@ -455,7 +455,7 @@ III. 変化の原因
 
 人間では、子は一般に父からも母からも同じだけを受け継ぐ。私たちが見て取れる特徴から推すと、子は、あるときは一方から、あるときは他方からより多くを受け取ったように見え、一つ一つの特徴では、あるときは父に、あるときは母に似る。しかし、多くの性質は潜在したままであり、本質的な遺産はイディオプラズマの性状にある。だから、父の側と母の側がほぼ同じだけ関わることは、きわめてありそうなことである。とはいえ、どの意見にも応えるために、私たちの考察には、若いときにも年をとってからもとりわけ父に似ていて、母からはわずかしか受け取っていないように見える子を選ぼう。この場合には、誰もが、父からの遺産は、母からの遺産を上回るとまでは言わなくとも、少なくともそれと等しいと見るだろう。ところが、この子が生まれたとき、あるいは母の乳で育つなら生まれてしばらく後に、この子をなしている物質のうち、父が出したのはおよそ百兆分の一にすぎず、残りはすべて母が出したのである。
 
-訳注：hundertbillionsten Theil・Hundertbillionenfache の Billion はドイツ語で 10^12 なので、「百兆（10^14）分の一」と訳した。
+訳注：Billion はドイツ語で 10^12 なので、hundertbillionsten Theil は「百兆（10^14）分の一」、¶68 の auf das Hundertbillionenfache は「百兆倍に」と訳した。
 
 ### ¶68　p.110
 
@@ -489,7 +489,7 @@ III. 変化の原因
 
 > Die Vererbung bei der geschlechtlichen Fortpflanzung lässt nur die eine Erklärung zu, dass die Anlagen bloss durch feste (unlösliche), nicht durch gelöste Stoffe übertragen werden. Bei dem Befruchtungsact vereinigt sich das väterliche mit dem mütterlichen Idioplasma zur idioplasmatischen Anlage des Kindes, wobei die beiderseitigen Antheile quantitativ wohl ziemlich gleich sein und der Ueberschuss der mütterlicherseits gelieferten Substanz aus indifferentem Ernährungsplasma bestehen dürfte. Alles, was von diesem Augenblicke an die Mutter zur Ernährung der Keimanlage und des Embryos beiträgt, tritt in gelöster Form in dieselben ein.
 
-有性生殖での遺伝が許す説明は一つしかない。素質は、固い（溶けない）物質によってだけ移され、溶けた物質によっては移されない、という説明である。受精の働きで、父のイディオプラズマと母のイディオプラズマが合わさって子のイディオプラズマの素質となる。そのとき、双方の分け前は量の上でほぼ等しく、母の側から出た物質の余りは、無関係な栄養プラズマ（Ernährungsplasma）でできているのだろう。この瞬間から母が胚の素質と胚（Embryo）の栄養のために出すものは、すべて溶けた形でそこに入る。
+有性生殖での遺伝が許す説明は一つしかない。素質は、固い（溶けない）物質によってだけ移され、溶けた物質によっては移されない、という説明である。受精の働きで、父のイディオプラズマと母のイディオプラズマが合わさって子のイディオプラズマの素質となる。そのとき、双方の分け前は量の上でほぼ等しく、母の側から出た物質の余りは、無関係な栄養プラズマ（Ernährungsplasma）でできているのだろう。この瞬間から母が胚の原基と胚（Embryo）の栄養のために出すものは、すべて溶けた形でそこに入る。
 
 ### ¶73　p.111–112
 
@@ -511,21 +511,21 @@ III. 変化の原因
 
 > Der Inhalt des Hühnereis verwandelt sich im Brütkasten innerhalb drei Wochen in ein Küchlein. Was ist die Ursache dieser Veränderung? Gewiss nicht die Wärme, obgleich dieselbe eine nothwendige Bedingung ist, wie jeder chemische Process nur innerhalb gewisser Temperaturgrenzen stattfindet. Ein paar Grade mehr oder weniger als Brütwärme würden die Entwicklung des Keims verhindern; der Inhalt des zerschlagenen Eies aber würde bei Brütwärme in Fäulniss übergehen und bei höherer Temperatur im besten Fall zum Eierkuchen werden. Ob während der Brützeit von dem Ei etwas Wärme aufgenommen oder abgegeben wird, ist für die Beurtheilung der Ursachen gleichgültig. Das Küchlein, das bereit ist, aus der Schale auszuschlüpfen, wird nahezu die nämliche Verbrennungswärme geben wie der Inhalt des unbebrüteten Eies; eine nennenswerthe Vermehrung oder Verminderung der Kraftsumme hat während der Entwicklung nicht stattgefunden.
 
-鶏卵の中身は、孵卵器の中で三週間のうちにひよこに変わる。この変化の原因は何か。決して熱ではない。熱は必要な条件ではあるが、それはどの化学の過程も一定の温度の範囲の中でしか起こらないのと同じである。孵卵の温度より数度高くても低くても、胚の発生は妨げられるだろう。ところが、割った卵の中身は、孵卵の温度では腐り、もっと高い温度ではせいぜい卵焼きになるだろう。孵卵のあいだに卵が熱をいくらか取り入れるか出すかは、原因の判断にとってどうでもよい。殻から出ようとしているひよこは、温めていない卵の中身とほぼ同じ燃焼熱を出すだろう。発生のあいだに、力の総量の目立つ増減は起こらなかったのである。
+鶏卵の中身は、孵卵器の中で三週間のうちにひよこに変わる。この変化の原因は何か。決して熱ではない。熱は必要な条件ではあるが、それはどの化学の過程も一定の温度の範囲の中でしか起こらないのと同じである。孵卵の温度より数度高くても低くても、胚の発生は妨げられるだろう。ところが、割った卵の中身は、孵卵の温度では腐り、もっと高い温度ではせいぜい卵焼きになるだろう。孵卵のあいだに卵が熱をいくらか取り入れるか出すかは、原因の判断にとってどうでもよい。殻から出ようとしているひよこは、温めていない卵の中身とほぼ同じ燃焼熱を出すだろう。発生のあいだに、力の総量（Kraftsumme）の目立つ増減は起こらなかったのである。
 
-訳注：Eierkuchen（字義は「卵の菓子」）は「卵焼き」とした。
+訳注：Kraftsumme は燃焼熱で比べる量で、今の言葉ではエネルギーの総量に当たる。Eierkuchen（字義は「卵の菓子」）は「卵焼き」とした。
 
 ### ¶76　p.112
 
 > Niemand wird bestreiten wollen, dass im Ei der ganze Umwandlungsprocess durch innere Ursachen erfolgt. Derselbe beginnt, wenn die Brütwärme die Keimanlage erreicht, und dann folgen die Entwicklungsstadien regelmässig auf einander, indem jedes mit mechanischer Nothwendigkeit aus dem nächst früheren hervorgeht. Wenn aber innerhalb der Eischale durch innere Ursachen aus einem Plasmatröpfchen sich ein Vogel entwickeln kann, warum sollten nicht in ganz analogen Entwicklungsprocessen innere Ursachen aus einem Urplasmatröpfchen durch eine Reihe von Organismen ebenfalls ein organisirtes Wesen zu Stande bringen können?
 
-卵の中の変わっていく過程の全体が内的な原因によって起こることは、誰も否定しようとはしないだろう。その過程は、孵卵の温度が胚の素質に届くと始まり、そこから発生の段階が規則正しく次々に続く。それぞれの段階は、機械的な必然性で、すぐ前の段階から出てくる。しかし、卵の殻の中で内的な原因によって一粒のプラズマの滴から一羽の鳥が発生しうるのなら、まったく類比的な発生の過程で、内的な原因が一粒の原プラズマ（Urplasma）の滴から、一連の生物を経て、同じように一つの組織された存在を生み出せないはずがあろうか。
+卵の中の変わっていく過程の全体が内的な原因によって起こることは、誰も否定しようとはしないだろう。その過程は、孵卵の温度が胚の原基に届くと始まり、そこから発生の段階が規則正しく次々に続く。それぞれの段階は、機械的な必然性で、すぐ前の段階から出てくる。しかし、卵の殻の中で内的な原因によって一粒のプラズマの滴から一羽の鳥が発生しうるのなら、まったく類比的な発生の過程で、内的な原因が一粒の原プラズマ（Urplasma）の滴から、一連の生物を経て、同じように一つの組織された存在を生み出せないはずがあろうか。
 
 ### ¶77　p.113
 
 > Allerdings besteht ein Unterschied zwischen beiden Fällen; das Plasmatröpfchen des Eies stammt von einem Vogel und enthält alle dauernden Eigenschaften desselben als Anlagen; das Urplasmatröpfchen dagegen besitzt noch gar keine Anlagen, sondern nur die Fähigkeit, solche zu erlangen. Dieser Unterschied macht aber für die Logik oder vielmehr für die Mechanik, welche hier im Spiele ist, nichts aus. Das Hauptgewicht beruht darin, dass in der Keimanlage eine eigenthümliche Beschaffenheit der Substanz gegeben ist, welche durch Einlagerung neuer Substanz wächst und sich dabei verändert, und dass eine Veränderung die andere mit Nothwendigkeit ablöst, bis der Vogel fertig ist. In dem Urplasmatröpfchen des ersten Wesens ist ebenfalls eine bestimmte, nur viel einfachere Beschaffenheit der Substanz vorhanden, welche dadurch, dass sie sich verändert, fernere Veränderungen bedingt und somit nothwendig zum Ausgangspunkt einer ganzen Reihe von verschiedenen Organisationen wird.
 
-たしかに、二つの場合には違いがある。卵のプラズマの滴は一羽の鳥から来ており、その鳥の持続するすべての性質を素質として含んでいる。これに対して、原プラズマの滴はまだ素質を一つももたず、素質を得る能力をもつだけである。しかし、この違いは、論理にとって、いやむしろここで働いている力学（Mechanik）にとって、何の差ももたらさない。要点はこうである。胚の素質には物質の独特の性状が与えられており、それは新しい物質が入り込むことで育ち、そのとき変わる。そして一つの変化が次の変化に必然的に引き継がれ、ついに鳥ができあがる。最初の存在の原プラズマの滴にも、同じように物質の特定の性状がある。ただ、はるかに単純である。この性状は、自分が変わることによってさらなる変化をもたらし、したがって必然的に、さまざまな体制の一続きの全体の出発点となるのである。
+たしかに、二つの場合には違いがある。卵のプラズマの滴は一羽の鳥から来ており、その鳥の持続するすべての性質を素質として含んでいる。これに対して、原プラズマの滴はまだ素質を一つももたず、素質を得る能力をもつだけである。しかし、この違いは、論理にとって、いやむしろここで働いている力学（Mechanik）にとって、何の差ももたらさない。要点はこうである。胚の原基には物質の独特の性状が与えられており、それは新しい物質が入り込むことで育ち、そのとき変わる。そして一つの変化が次の変化に必然的に引き継がれ、ついに鳥ができあがる。最初の存在の原プラズマの滴にも、同じように物質の特定の性状がある。ただ、はるかに単純である。この性状は、自分が変わることによってさらなる変化をもたらし、したがって必然的に、さまざまな体制の一続きの全体の出発点となるのである。
 
 ### ¶78　p.113
 
@@ -545,7 +545,7 @@ III. 変化の原因
 
 > Im Ei bildet sich der Embryo aus, indem er die umgebende Masse aufnimmt und assimilirt. Diese liefert ihm Stoff und Kraft, aber das eigentliche Agens, welches die Bewegung veranlasst und ihr die specifische Richtung ertheilt, ist die Keimanlage in ihren aufeinanderfolgenden Zuständen. Ebenso verhält es sich mit dem pflanzlichen und thierischen Embryo, der sich im Mutterleib entwickelt, und mit dem einzelligen Pflanzenkeim, der auf feuchter Erde keimt und wächst, nur dass ersterer die Lebensbedingungen aus der Mutter, letzterer aus der unorganischen Natur bezieht.
 
-卵の中では、胚は周りの塊を取り込み、同化することで形づくられる。この塊は胚に物質と力を与える。しかし運動を引き起こし、それに種に固有の向きを与える本来の作用因（Agens）は、相次ぐ状態にある胚の素質（Keimanlage）である。母体の中で発生する植物と動物の胚でも、湿った土の上で芽生えて育つ単細胞の植物の芽でも、事情は同じである。ただ、前者は生きる条件を母から得、後者は無機の自然から得るという違いがあるだけである。
+卵の中では、胚は周りの塊を取り込み、同化することで形づくられる。この塊は胚に物質と力を与える。しかし運動を引き起こし、それに種に固有の向きを与える本来の作用因（Agens）は、相次ぐ状態にある胚の原基（Keimanlage）である。母体の中で発生する植物と動物の胚でも、湿った土の上で芽生えて育つ単細胞の植物の芽でも、事情は同じである。ただ、前者は生きる条件を母から得、後者は無機の自然から得るという違いがあるだけである。
 
 ### ¶81　p.114
 
@@ -565,7 +565,7 @@ III. 変化の原因
 
 > Bei einer Anlagerung der Moleküle auf der Oberfläche des Krystalls ist eine vollkommen gleichbleibende Stellung derselben möglich und nothwendig; bei einer Einlagerung von Micellen oder krystallinischen Molekülgruppen aber, die ihrer Natur nach, wie die verschiedenen Krystalle in der nämlichen Mutterlauge, ungleich gross und ungleich gestaltet und überdem auch chemisch ungleich beschaffen sind, ist die Beibehaltung einer vollkommen gleichen Anordnung unmöglich, und es muss daher sowohl bei der Entwicklung des Individuums als bei der Entwicklung der Stämme das sich vermehrende Idioplasma, wenn auch noch so wenig, doch stetig seine Beschaffenheit verändern.
 
-結晶の表面に分子が付着する場合には、分子がまったく同じ位置をとり続けることが可能であり、また必然である。しかしミセルや結晶性の分子群が入り込む場合はそうではない。それらは、同じ母液の中のさまざまな結晶のように、その性質上、大きさも形も等しくなく、そのうえ化学的な性質も等しくない。だから、まったく同じ並びを保つことはできない。したがって、個体の発生においても、系統（Stämme）の発展においても、増えていくイディオプラズマは、たとえどれほどわずかであっても、たえずその性質を変えていかざるをえない。
+結晶の表面に分子が付着する場合には、分子がまったく同じ位置をとり続けることが可能であり、また必然である。しかしミセル、すなわち結晶性の分子群が入り込む場合はそうではない。それらは、同じ母液の中のさまざまな結晶のように、その性質上、大きさも形も等しくなく、そのうえ化学的な性質も等しくない。だから、まったく同じ並びを保つことはできない。したがって、個体の発生においても、系統（Stämme）の発展においても、増えていくイディオプラズマは、たとえどれほどわずかであっても、たえずその性質を変えていかざるをえない。
 
 ### ¶84　p.115
 
@@ -659,7 +659,7 @@ III. 変化の原因
 
 > Bei der Entwicklung der organischen Reiche herrschen ebenfalls die beiden Gesetze der Energie und der Entropie. Die Constanz der Energie regelt die Beziehungen der Organismen zur Aussenwelt, das Gesetz der Entropie weist der phylogenetischen Entwicklung eine bestimmte Richtung an. Die spontane Entstehung der allereinfachsten Wesen aus den Eiweissverbindungen und ihr Fortschritt zu etwas weniger einfachen Wesen zeigt uns, dass unter gewissen Bedingungen die Albuminate die Neigung haben, aus dem ungeordneten Zustand in den einfacher geordneten und aus diesem in complicirtere Zustände überzugehen. Es vermehrt sich also in den Abstammungsreihen der Organismen der Verwandlungsinhalt oder die Entropie. Der Umstand, dass die Organismen von aussen Kraft und Stoff aufnehmen, gehört zu den Bedingungen der Erhaltung der Energie und ändert nichts an der Bedeutung der entropischen Bewegung. Der andere Umstand, dass auch äussere Ursachen als ein zweites Moment auf die Verwandlung der Organismen einwirken, beeinträchtigt ebensowenig jene Bedeutung, indem [es bloss den Verwandlungsinhalt in den einzelnen Abstammungsreihen modificirt und ihm ein gewisses Gepräge aufdrückt.
 
-生物界の発展においても、エネルギーとエントロピーの二つの法則が支配している。エネルギーの保存は、生物と外界との関係を律する。エントロピーの法則は、系統の発展に一定の向きを指し示す。最も単純な生物が蛋白の化合物から自然に生じ、それよりいくらか単純でない生物へと進んだことは、次のことを示している。ある条件のもとで、アルブミン類（Albuminate）は、秩序のない状態から単純に秩序づけられた状態へ、そこからより込み入った状態へ移ろうとする傾向をもつ。したがって、生物の由来の系列の中では、変換の内容、すなわちエントロピーが増える。生物が外から力と物質を取り入れるという事情は、エネルギー保存（Erhaltung der Energie）の条件に属することであり、エントロピーの運動の意味を何も変えない。外的な原因もまた第二の要因（Moment）として生物の変化に働きかけるという、もう一つの事情も、その意味を少しも損なわない。外的な原因は、個々の由来の系列で変換の内容を変え、それにある刻印を押すだけだからである。
+生物界の発展においても、エネルギーとエントロピーの二つの法則が支配している。エネルギーの保存は、生物と外界との関係を律する。エントロピーの法則は、系統の発展に一定の向きを指し示す。最も単純な生物が蛋白の化合物から自然に生じ、それよりいくらか単純でない生物へと進んだことは、次のことを示している。ある条件のもとで、これらの蛋白の物質（Albuminate）は、秩序のない状態から単純に秩序づけられた状態へ、そこからより込み入った状態へ移ろうとする傾向をもつ。したがって、生物の由来の系列の中では、変換の内容、すなわちエントロピーが増える。生物が外から力と物質を取り入れるという事情は、エネルギー保存（Erhaltung der Energie）の条件に属することであり、エントロピーの運動の意味を何も変えない。外的な原因もまた第二の要因（Moment）として生物の変化に働きかけるという、もう一つの事情も、その意味を少しも損なわない。外的な原因は、個々の由来の系列で変換の内容を変え、それにある刻印を押すだけだからである。
 
 訳注：誌面は「indem [es bloss」で、es の前に角括弧のような印がある。誤植か汚れと見て、原文はそのまま残した。主語の es は中性単数で、直前の「ein zweites Moment」（第二の要因としての外的な原因）を受けると読んだ。
 
@@ -673,7 +673,7 @@ III. 変化の原因
 
 > Ueber den Einfluss der äusseren Verhältnisse auf die Varietätenbildung im Pflanzenreiche. Sitzungsber. d. math.-phys. Classe d. k. bayr. Acad. d. Wiss. zu München, 18. Nov. 1865. Das gesellschaftliche Entstehen neuer Species. Ebendaselbst 1. Febr. 1873.
 
-「植物界における変種の形成に対する外的な状況の影響について」ミュンヘン王立バイエルン学術アカデミー数学・物理学部会報告、1865 年 11 月 18 日。「新しい種の群れによる成り立ち」同誌、1873 年 2 月 1 日。
+「植物界における変種の形成に対する外的な状況の影響について」ミュンヘン王立バイエルン学術アカデミー数学・物理学部会報告、1865 年 11 月 18 日。「新しい種の、群生の中での成り立ち」同誌、1873 年 2 月 1 日。
 
 訳注：誌面では二つの文献が別の行に組まれている（二つ目は字下げした新しい行）。
 
