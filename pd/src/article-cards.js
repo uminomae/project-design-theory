@@ -109,15 +109,6 @@
         if (navigator.clipboard) navigator.clipboard.writeText(link).then(done, function () { prompt("URL", link); });
         else prompt("URL", link);
     });
-    // カテゴリの一覧のリンク（?cat=…）は、ページを読み直さずに絞り、カードの所へ戻す
-    Array.prototype.forEach.call(document.querySelectorAll("[data-ac-catlink]"), function (a) {
-        a.addEventListener("click", function (ev) {
-            if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button) return;
-            ev.preventDefault();
-            set({ cat: a.getAttribute("data-ac-catlink") }, true);
-            shelf.scrollIntoView({ behavior: "smooth", block: "start" });
-        });
-    });
     window.addEventListener("popstate", function () { state = read(); render(); });
 
     form.hidden = false;

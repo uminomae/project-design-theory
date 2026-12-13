@@ -4,16 +4,16 @@
     {
       "id": "ai-kabeuchi",
       "ja": "AI 壁打ち",
-      "en": "AI as a sounding board",
-      "ja_desc": "AI に話しかけ、返ってきた答えを足場にして、自分の考えを広げたり確かめたりする使い方",
-      "en_desc": "Talking to an AI and using its answers as scaffolding to widen or check your own thinking"
+      "en": "AI as a sounding board"
     }
   ],
   "articles": [
     {
       "ja": "ai-kabeuchi.html",
       "en": "ai-kabeuchi-en.html",
-      "categories": ["ai-kabeuchi"]
+      "categories": [
+        "ai-kabeuchi"
+      ]
     }
   ]
 }
