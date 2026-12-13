@@ -1,7 +1,7 @@
 # Mr. Charles S. Peirce's Onslaught on the Doctrine of Necessity（1892）— 原文と日本語訳
 
 - 原典：Paul Carus（署名は "Editor"）, "Mr. Charles S. Peirce's Onslaught on the Doctrine of Necessity", *The Monist* 2(4), July 1892, pp.560–582。パースの "The Doctrine of Necessity Examined"（*The Monist* 2(3), April 1892）への反論。
-- 原文：初出の誌面の走査（[Internet Archive `jstor-27897004`](https://archive.org/details/jstor-27897004)。JSTOR Early Journal Content・パブリックドメイン）から起こした（2026-11-18・#175）。Wikisource に文字起こしが無いので、OCR の文字（`27897004_djvu.txt`）から `scripts/ocr-to-md.py` で段の骨を作り、照らす役（Claude のサブエージェント）が全 23 頁を画像と照らして直した。
+- 原文：初出の誌面の走査（[Internet Archive `jstor-27897004`](https://archive.org/details/jstor-27897004)。JSTOR Early Journal Content・パブリックドメイン）から起こした（2026-11-18・#175）。Wikisource に文字起こしが無いので（同じ巻の文字起こしは Project Gutenberg #76880 にある）、OCR の文字（`27897004_djvu.txt`）から `scripts/ocr-to-md.py` で段の骨を作り、照らす役（Claude のサブエージェント）が全 23 頁を画像と照らして直した。
 - 直したのは次のとおり。段の切れ目（OCR は引用や箇条を行ごとに切り、頁の柱を段に入れていた）。落ちていた節の見出し（I・IV）と、二段に割れていた見出し。本文に混ざっていた脚注の切り離し。頁の印（OCR の骨は p.569 から一頁ずれていた）。文字の OCR の誤り約 40 件（rs→is、Feirce→Peirce、Hoffding→Höffding、Tvxv→Τυχή、"Vorli-sungen ii/u-r"→Vorlesungen über、*n*-dimensional ほか）。式（2 × 2 = 4、H<sub>2</sub>O ほか）。斜体約 60 か所。行の中のハイフンの語（non-verifiable・four-dimensional ほか）。
 - 誌面の誤植と見える所も、誌面のまま置いた：¶16 の "which I hola has produced"（hold か）、同じ ¶16 の "utterly unaccounted,"（for が落ちたか）、¶64 の "Mr. Peirce's views, Mr. Peirce"（句点のはずの所が読点）、署名の "EDITOR.."。p.578 の一つ目の "acternitatis" は二つ目に合わせて aeternitatis とした。引用符の形と句読点の前の空きは、ふつうの形にそろえた。
 - ゲーテ『ファウスト』の二行（¶109）は、原文の行の区切りを " / " で置いた。脚注5 は誌面で四段あるので、`### 注5` の下に段ごとに置いた。
@@ -296,7 +296,7 @@ II　因果はただの継起ではない
 
 > "The actual world is almost a chance-medley to the mind of a polyp. The interest which the uniformities of Nature have for an animal measures his place in the scale of intelligence."
 
-「現実の世界は、ポリプの心にとっては、ほとんどでたらめの寄せ集めである。自然の一様性（uniformity）が動物にとってもつ関心の大きさが、知性の段階でのその動物の位置を測る。」
+「現実の世界は、ポリプの心にとっては、ほとんどでたらめの寄せ集めである。動物が自然の一様性（uniformity）にどれほどの関心をもつかが、知性の段階でのその動物の位置を測る。」
 
 ### ¶47　p.569
 
@@ -415,7 +415,7 @@ III　パース氏の科学の論理
 
 > "To satisfy our doubts, therefore, it is necessary that a method should be found by which our beliefs may be caused by nothing human, but by some external permanency—by something upon which our thinking has no effect. . . . The method must be such that the ultimate conclusion of every man shall be the same. Such is the method of science" (ibid. p. 11.)
 
-「それゆえ、私たちの疑いを満たすには、私たちの信念が、人間的なものによってではなく、何か外にある恒常的なもの（external permanency）によって——私たちの考えが何の影響も与えないものによって——引き起こされるような方法が見いだされねばならない。……その方法は、すべての人の究極の結論が同じになるようなものでなければならない。そのようなものが科学の方法である」（同、11 頁）。
+「それゆえ、私たちの疑いを晴らすには、私たちの信念が、人間的なものによってではなく、何か外にある恒常的なもの（external permanency）によって——私たちの考えが何の影響も与えないものによって——引き起こされるような方法が見いだされねばならない。……その方法は、すべての人の究極の結論が同じになるようなものでなければならない。そのようなものが科学の方法である」（同、11 頁）。
 訳注：「同書」は、*Popular Science Monthly* の連載「科学の論理の例解」（1877–78）を指すと思われる。p. 11 は「信念の固め方」、pp. 293–300 は「私たちの観念を明晰にする方法」（How to Make Our Ideas Clear, 1878）の頁と思われる。確かめていない。
 
 ### ¶66　p.572
@@ -507,7 +507,7 @@ V　パース氏の進化論
 
 > "That single events should be hard and unintelligible, logic will permit without difficulty: we do not expect to make the shock of a personally experienced earthquake appear natural and reasonable by any amount of cogitation. But logic does expect things *general* to be understandable. To say that there is a universal law, and that it is a hard, ultimate, unintelligible fact, the why and wherefore of which can never be inquired into, at this a sound logic will revolt; and will pass over at once to a method of philosophising which does not thus barricade the road of discovery."
 
-「個々の出来事が硬く、理解できないものであることは、論理は難なく許すだろう。自分で経験した地震の衝撃を、どれほど思いめぐらしても、自然で理にかなったものに見せられるとは、私たちは期待しない。しかし論理は、*一般的な*ものごとが理解できることを期待する。普遍的な法則があり、しかもそれは硬く、究極的で、理解できない事実であって、その理由やいわれは決して問いえない、と言うこと——これには、健全な論理は反発するだろう。そして、このように発見の道をふさぐことのない哲学の仕方へと、すぐに移るだろう。」
+「個々の出来事が動かしがたく、理解できないものであることは、論理は難なく許すだろう。自分で経験した地震の衝撃を、どれほど思いめぐらしても、自然で理にかなったものに見せられるとは、私たちは期待しない。しかし論理は、*一般的な*ものごとが理解できることを期待する。普遍的な法則があり、しかもそれは動かしがたく、究極的で、理解できない事実であって、その理由やいわれは決して問いえない、と言うこと——これには、健全な論理は反発するだろう。そして、このように発見の道をふさぐことのない哲学の仕方へと、すぐに移るだろう。」
 
 ### ¶81　p.574
 
@@ -557,7 +557,7 @@ V　パース氏の進化論
 
 > How little after all we can escape the determinism of law as being a feature of the world will be seen from the fact, that the explanation for the evolution of law is presented by Mr. Peirce as being itself a law, i. e. a formula describing a regularity supposed to obtain in facts. Does not Mr. Peirce's formula, supposing it to be true, deserve the same reproach which he casts upon natural law in general, viz., that it is "a hard, ultimate, unintelligible fact, the why and wherefore of which can never be inquired into"?
 
-法則の決定論（determinism）を、世界の一つの特徴として、私たちがつまるところどれほど免れられないかは、次の事実から分かるだろう。すなわち、法則の進化の説明が、パース氏によって、それ自体一つの法則として、つまり事実の中に成り立つと想定される規則性（regularity）を記述する定式として、示されているという事実である。パース氏の定式は、それが真だと仮定するなら、彼が自然法則一般に投げかけたのと同じ非難——それは「硬く、究極的で、理解できない事実であって、その理由やいわれは決して問いえない」という非難——に値するのではないか。
+法則による決定（determinism）を、世界の一つの特徴として、私たちがつまるところどれほど免れられないかは、次の事実から分かるだろう。すなわち、法則の進化の説明が、パース氏によって、それ自体一つの法則として、つまり事実の中に成り立つと想定される規則性（regularity）を記述する定式として、示されているという事実である。パース氏の定式は、それが真だと仮定するなら、彼が自然法則一般に投げかけたのと同じ非難——それは「動かしがたく、究極的で、理解できない事実であって、その理由やいわれは決して問いえない」という非難——に値するのではないか。
 
 ### ¶89　p.575
 
@@ -664,7 +664,7 @@ VII　事実と法則
 
 > Mr. Peirce attempts to explain natural laws as if they were single and concrete facts. Where we have to look for reasons he evidently employs the method of searching for causes. He treats that which in its very nature is eternal, as if it were temporal. He regards the everlasting, the imperishable, the immutable as if it had originated, as if it were transient, as if it were the product of a development.
 
-パース氏は、自然法則を、あたかも一つの具体的な事実であるかのように説明しようとする。理由を探すべきところで、彼は明らかに原因を探す方法を用いている。その本性からして永遠であるものを、彼はあたかも時間的なものであるかのように扱う。永続するもの、滅びないもの、変わらないものを、あたかもそれが生じたものであり、移ろうものであり、発展の産物であるかのようにみなしている。
+パース氏は、自然法則を、あたかも個々の具体的な事実であるかのように説明しようとする。理由を探すべきところで、彼は明らかに原因を探す方法を用いている。その本性からして永遠であるものを、彼はあたかも時間的なものであるかのように扱う。永続するもの、滅びないもの、変わらないものを、あたかもそれが生じたものであり、移ろうものであり、発展の産物であるかのようにみなしている。
 
 ### ¶106　p.579
 
@@ -676,8 +676,8 @@ VIII　法則は説明できないものではない
 
 > But is not Mr. Peirce justified in declaring that law remains unexplained? Is law really as he says "hard, ultimate, inexplicable, immutable"? Law is to be regarded as immutable but not as ultimate or inexplicable, and thus Mr. Peirce's denunciation of natural law is not [p.580] justified. All natural laws must be conceived as forming one system ascending from the lower to the higher, from the more special to the more general. And the more comprehensive law represents in each case the reason for the less comprehensive law which is comprised in it. Thus we must finally reach the most general or all-comprehensive law, which is a description of that which is a universal quality of existence.
 
-しかし、法則は説明されないままだと言明するパース氏は、正しいのではないか。法則は本当に、彼が言うように「硬く、究極的で、説明できず、変わらない」ものなのか。法則は変わらないものとみなされるべきだが、究極的なもの、説明できないものとみなされるべきではない。それゆえ、パース氏の自然法則への非難は[p.580]正当ではない。すべての自然法則は、より低いものからより高いものへ、より特別なものからより一般的なものへと登っていく一つの体系をなすと考えられねばならない。そして、より包括的な法則は、それぞれの場合に、その中に含まれる、より包括的でない法則の理由を表す。こうして私たちは、最後には、最も一般的な、すなわちすべてを包む法則に至らねばならない。それは、存在の普遍的な性質であるものの記述である。
-訳注：引用の「硬く、究極的で、説明できず、変わらない」は、¶80 で引かれた文とは語が少し違う。「必然論の教義の吟味」の別の箇所によるのか、ケーラスのまとめなのかは確かめていない。
+しかし、法則は説明されないままだと言明するパース氏は、正しいのではないか。法則は本当に、彼が言うように「動かしがたく、究極的で、説明できず、変わらない」ものなのか。法則は変わらないものとみなされるべきだが、究極的なもの、説明できないものとみなされるべきではない。それゆえ、パース氏の自然法則への非難は[p.580]正当ではない。すべての自然法則は、より低いものからより高いものへ、より特別なものからより一般的なものへと登っていく一つの体系をなすと考えられねばならない。そして、より包括的な法則は、それぞれの場合に、その中に含まれる、より包括的でない法則の理由を表す。こうして私たちは、最後には、最も一般的な、すなわちすべてを包む法則に至らねばならない。それは、存在の普遍的な性質であるものの記述である。
+訳注：引用の「動かしがたく、究極的で、説明できず、変わらない」は、¶80 で引かれた文とは語が少し違う。「必然論の教義の吟味」の別の箇所によるのか、ケーラスのまとめなのかは確かめていない。
 
 ### ¶108　p.580
 
@@ -715,14 +715,14 @@ VIII　法則は説明できないものではない
 
 > But do not the most general reasons remain uncomprehended? [p.581] Do we not at last arrive at an ultimate law which, then, must be hard and inexplicable?
 
-しかし、最も一般的な理由は、理解されないまま残るのではないか。[p.581]私たちは最後には究極の法則に行き着き、そうなるとそれは、硬く、説明できないものであるほかないのではないか。
+しかし、最も一般的な理由は、理解されないまま残るのではないか。[p.581]私たちは最後には究極の法則に行き着き、そうなるとそれは、動かしがたく、説明できないものであるほかないのではないか。
 
 ### ¶114　p.581
 
 > Those laws which appear in every respect to be universal are the formal laws of mathematics, arithmetic, and their kindred sciences. And all these formal sciences are not only *not* mystical, unintelligible, and inexplicable, but they are the most perspicuous, most reliable, and most certain knowledge we possess. All their theorems admit of the most rigid demonstration, and the last shadow of mysticism has been removed by Hermann Grassmann. Owing to his searching investigations we are no longer in need of axioms which were formerly supposed to be the indispensable basis of mathematics.
 
 どの点から見ても普遍的であると見える法則は、数学・算術と、それに近い学の形式的な法則（formal laws）である。そして、これらの形式的な学はすべて、神秘的で、理解できず、説明できないもので*ない*ばかりか、私たちのもつ最も見通しのよい、最も頼れる、最も確かな知識である。それらの定理はすべて、最も厳密な証明を許す。そして、神秘主義の最後の影は、ヘルマン・グラスマンによって取り除かれた。彼の徹底した研究のおかげで、私たちは、かつては数学の欠くことのできない土台と考えられていた公理を、もう必要としない。
-訳注：グラスマン（Hermann Grassmann, 1809–77）はドイツの数学者。『算術教科書』（1861）で算術の定理を定義と帰納から導いたことを指すと思われる。
+訳注：グラスマン（Hermann Grassmann, 1809–77）はドイツの数学者。ケーラスは『哲学の根本問題』（*Fundamental Problems*）で、グラスマンの「延長論」（*Ausdehnungslehre*）の形式一般の理論を、算術・幾何・代数などをその特別な場合として含み、公理を必要としないものとして挙げている。ここもそれを指すと思われる。
 
 ### ¶115　p.581
 
@@ -800,7 +800,7 @@ IX　結論
 > This is the position of the Societies for Ethical Culture which are not confessedly but practically agnostics. Professor Adler's position is characterised in *The Monist*, Vol I, No. 4, p. 567, 599, and *The Open Court* Nos. 225 and 234. Mr. Salter bases ethics upon "the immovable rock of conscience." (See his *Ethical Religion*, p. 295.)
 
 これは倫理文化協会（Societies for Ethical Culture）の立場であり、彼らは、公言してはいないが、実際には不可知論者である。アドラー教授の立場は、『モニスト』第 1 巻第 4 号、567・599 頁 と、*The Open Court* 第 225 号・第 234 号で論じられている。ソールター氏は、倫理を「良心という動かない岩」の上に置く（彼の『倫理的宗教』（*Ethical Religion*）p. 295 を見よ）。
-訳注：フェリックス・アドラー（Felix Adler）はニューヨークで倫理文化協会を始めた人、ソールター（William M. Salter）はその講師の一人と思われる。
+訳注：フェリックス・アドラー（Felix Adler）はニューヨークで倫理文化協会を始めた人、ソールター（William M. Salter）はシカゴの倫理文化協会の講師で、1892 年からフィラデルフィアの協会の講師。
 
 ### 注4　p.572
 

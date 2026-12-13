@@ -17,6 +17,15 @@
         "date": "2026-12-03",
         "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
         "version": "1.006"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.018",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "base_version": "1.006"
       }
     ],
     "analogy.html": [
@@ -73,6 +82,15 @@
         "version": "1.011"
       }
     ],
+    "buckle-history-of-civilization-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "business-design-syllabus.html": [
       {
         "kind": "ai",
@@ -89,6 +107,24 @@
         "date": "2026-12-02",
         "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "version": "1.009"
+      }
+    ],
+    "carus-onslaught-on-necessity-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "clausius-bewegende-kraft-der-warme-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "cognitive-abilities.html": [
@@ -161,6 +197,24 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "darwin-historical-sketch-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "darwin-wallace-1858-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "debt.html": [
       {
         "kind": "ai",
@@ -186,6 +240,15 @@
         "date": "2026-12-02",
         "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "version": "1.010"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.028",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "base_version": "1.010"
       }
     ],
     "design.html": [
@@ -204,6 +267,15 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.033"
+      }
+    ],
+    "draper-intellectual-development-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "einstein-rosen-bridge.html": [
@@ -425,6 +497,15 @@
         "date": "2026-12-10",
         "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
         "version": "1.012"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.024",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "base_version": "1.012"
       }
     ],
     "intrinsic-motivation.html": [
@@ -614,6 +695,15 @@
         "date": "2026-12-10",
         "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
         "version": "1.016"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.028",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "base_version": "1.016"
       }
     ],
     "mintzberg-schools.html": [
@@ -695,6 +785,15 @@
         "date": "2026-12-03",
         "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
         "version": "1.023"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.036",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "base_version": "1.023"
       }
     ],
     "personality.html": [
@@ -939,6 +1038,15 @@
         "date": "2026-12-02",
         "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "version": "1.003"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.014",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "base_version": "1.003"
       }
     ],
     "site-evaluation.html": [
@@ -1038,6 +1146,15 @@
         "date": "2026-12-01",
         "commit": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
         "version": "1.019"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.033",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
+        "base_version": "1.019"
       }
     ],
     "to-james.html": [

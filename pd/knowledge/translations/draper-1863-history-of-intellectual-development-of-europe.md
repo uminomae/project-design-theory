@@ -50,7 +50,7 @@
 
 ［欄外：信仰の時代。］
 
-コンスタンティヌス（Constantine）大帝の政策は、必然的にキリスト教の異教化（paganization）へ向かった。キリスト教の純粋な教義が、衰えつつあった異教の観念と混ざり合ったのは、手段を選ばない政治家や官職目当ての者（placemen）が支配を握ったことの、避けられない帰結であった。こうして汚された信仰は、より広く、より容易に民衆に受け入れられたが、その代わりに、異教の観念のほうも新たに命を長らえることになった。この混ぜ物（adulteration）はあまりに徹底していたので、真なるものと偽なるものを切り分けることができたのは、宗教改革（Reformation）になってから、すなわち千年以上ののちのことであった。
+コンスタンティヌス（Constantine）大帝の政策は、必然的にキリスト教の異教化（paganization）へ向かった。キリスト教の純粋な教義が、衰えつつあった異教の観念と混ざり合ったのは、手段を選ばない政治家や官職にある者（placemen）が支配を握ったことの、避けられない帰結であった。こうして汚された信仰は、より広く、より容易に民衆に受け入れられたが、その代わりに、異教の観念のほうも新たに命を長らえることになった。この混ぜ物（adulteration）はあまりに徹底していたので、真なるものと偽なるものを切り分けることができたのは、宗教改革（Reformation）になってから、すなわち千年以上ののちのことであった。
 
 ### ¶4　p.298
 
@@ -106,7 +106,7 @@
 > As we have seen in the last Chapter, the course of political affairs had detached the power of the state from the philosophical and polytheistic parties. Joined to the new movement, it was not long before it gave significant proofs of the sincerity of its friendship by commencing an active persecution of the remnant of philosophy. It is to be borne in mind that the direction of the proselytism, which was thus leading to important results, was from below upward through society. As to philosophy, its action had been in the other direction; its depository in the few enlightened, in the few educated; its course, socially, from above downward. Under these circumstances, it was obvious enough that the prejudices of the ignorant populace would find, in the end, a full expression; that learning would have no consideration shown to it, or be denounced as mere magic; that philosophy would be looked upon as a vain, and therefore sinful pursuit. When once a political aspirant has bidden with the multitude for power, and still depends on their pleasure for effective support, it is no easy thing to refuse their wishes or hold back from their demands. Even Constantine himself felt the pressure of the influence to which he was allied, and was compelled to surrender his friend Sopater, the philosopher, who was accused of binding the winds in an adverse quarter by the influence of magic, so that the corn-ships could not reach Constantinople; and the Emperor was obliged to give orders for his decapitation, to satisfy the clamours in the theatre. Not that such requisitions were submitted to without a struggle, or that succeeding sovereigns were willing to make their dignity tacitly subordinate to ecclesiastical domination. It was the aim of Constantine to make theology a branch of politics: it was the hope of every bishop in the empire to make politics a branch of theology. Already, however, it was apparent that the ecclesiastical party would, in the end, get the upper hand, and that the reluctance of some of the emperors to obey its behests was merely the revolt of individual minds, and therefore epheme- [p.301] ral in its nature, and that the popular wishes would be abundantly gratified as soon as emperors arose who not merely, like Constantine, availed themselves of Christianity, but absolutely and sincerely adopted it.
 
 ［欄外：信仰と哲学の、それぞれの働き方。］
-［欄外：皇帝たちは教会の味方に抗う。］
+［欄外：皇帝たちは、味方である教会の勢力に抗う。］
 
 前の章で見たとおり、政治の成り行きは、国家（state）の権力を哲学の党派と多神教の党派から引き離していた。国家の権力は新しい運動と手を結ぶと、まもなく哲学（philosophy）の残りに対して積極的な迫害を始め、その友好が本気であることのはっきりした証しを示した。心に留めておくべきは、こうして重大な結果へ向かいつつあった改宗の勧誘（proselytism）が、社会の下から上へと向かうものだったことである。哲学のほうは、働きが逆の向きであった。哲学を蓄えていたのは少数の啓蒙された人々、少数の教育を受けた人々であり、哲学は社会の上から下へと伝わっていった。このような事情のもとでは、次のことは十分に明らかであった。無知な民衆の偏見が、ついには思うままに表に出ること。学問（learning）は何の顧慮も払われないか、ただの魔術として糾弾されること。哲学はむなしい、それゆえ罪深い営みと見なされること。政治の野心家がひとたび群衆に権力を求めて取り入り、しかもなお実際の支えを群衆の意向に頼っているならば、その望みを拒むことも、その要求を退けることも、たやすくはない。コンスタンティヌス自身でさえ、手を結んだ勢力の圧力を感じた。彼は友人であった哲学者ソパトロス（Sopater）を引き渡さざるをえなかった。ソパトロスは、魔術の力で風を逆の方角に縛りつけ、穀物船がコンスタンティノープルに着けないようにしたとして告発されたのである。皇帝は、劇場の叫び声に応えるために、彼の斬首を命じなければならなかった。といっても、このような要求が抵抗なしに受け入れられたわけではなく、また、のちの君主たちが、自らの威厳を黙って教会の支配の下に置こうとしたわけでもない。コンスタンティヌスの狙いは、神学を政治の一部門にすることであった。帝国のすべての司教の望みは、政治を神学の一部門にすることであった。しかしすでに、次のことは明らかであった。教会の党派（ecclesiastical party）が最後には優位に立つこと。何人かの皇帝がその命に従うのを渋ったのは、個々人の心の反抗にすぎず、それゆえ本性からして一時のものであったこと。そして、コンスタンティヌスのようにキリスト教を利用するだけでなく、心からまったくキリスト教を受け入れる皇帝が現れれば、民衆の望みはすぐに存分に満たされるだろうということ。
 
@@ -123,7 +123,7 @@
 ［欄外：皇帝ユリアヌス。］
 ［欄外：その後継者たちの迫害。］
 
-ユリアヌス（Julian）は異教の復興を短期間、効果なく試みたが、それは新しい教義の歩みをほんの一時押しとどめたにすぎなかった。新しい教義は、異教から借りた観念を取り込むことで、世の評価の中で絶えず力を増していた。ニカイア派（Nicenist）であったウァレンティニアヌス（Valentinian）と、アリウス派（Arian）であったウァレンス（Valens）の治世を通じて、事はユリアヌスの挿話がまるでなかったかのように進んだ。古い神々は、その存在を否定した者はかつて誰もいなかったようであるが、いまや悪霊（demons）とすっかり同一視され、その崇拝は魔術の行いという烙印を押された。法がこの罪を反逆と同等と見なしたので、これに対する激しい迫害が起こった。学問のためにローマ（Rome）へ来た者は、二十一歳を過ぎてそこに留まることを禁じられた。この迫害は名目上は妖術（the black art）に向けられていたが、実際にはその力は古い宗教の上に落ちた。というのも、異教の第一の働きはこの世の未来の出来事を予言することであり、それゆえ異教は占いと結びつき、魔術として罰せられたからである。
+ユリアヌス（Julian）は異教の復興を短期間、効果なく試みたが、それは新しい教義の歩みを、ほんの一時さえほとんど押しとどめなかった。新しい教義は、異教から借りた観念を取り込むことで、世の評価の中で絶えず力を増していた。ニカイア派（Nicenist）であったウァレンティニアヌス（Valentinian）と、アリウス派（Arian）であったウァレンス（Valens）の治世を通じて、事はユリアヌスの挿話がほとんどなかったかのように進んだ。古い神々は、その存在を否定した者はかつて誰もいなかったようであるが、いまや悪霊（demons）とすっかり同一視され、その崇拝は魔術の行いという烙印を押された。法がこの罪を反逆と同等と見なしたので、これに対する激しい迫害が起こった。学問のためにローマ（Rome）へ来た者は、二十一歳を過ぎてそこに留まることを禁じられた。この迫害は名目上は妖術（the black art）に向けられていたが、実際にはその力は古い宗教の上に落ちた。というのも、異教の第一の働きはこの世の未来の出来事を予言することであり、それゆえ異教は占いと結びつき、魔術として罰せられたからである。
 
 訳注：第 4 版（1866）は demons を dæmons と綴る。
 
@@ -157,7 +157,7 @@
 
 > But not only did the government thus constitute itself a thorough auxiliary of the new religion, it also tried to secure it from its own dissensions. Apostates were deprived of the right of bequeathing their own property. Inquisitors of faith were established; they were at once spies and judges, the prototypes of the most fearful tribunal of modern times. Theodosius, to whom the carrying into effect of these measures was due, found it, however, more expedient for himself to institute living emblems of his personal faith than to rely on any ambiguous creed. He therefore sentenced all those to be deprived of civil rights, and to be driven into exile, who did not accord with the belief of Damasus, the Bishop of Rome, and Peter, [p.303] the Bishop of Alexandria. Those who presumed to celebrate Easter on the same day as the Jews he condemned to death. “We will,” says he in his edict, “that all who embrace this creed be called Catholic Christians”—the rest are heretics.
 
-しかし政府は、こうして新しい宗教の徹底した補佐役となっただけではなかった。新しい宗教をその内部の分裂からも守ろうとした。背教者は、自分の財産を遺贈する権利を奪われた。信仰の審問官（Inquisitors of faith）が置かれた。彼らは密偵であると同時に裁判官であり、近代の最も恐ろしい法廷の原型であった。これらの措置を実行に移したのはテオドシウスであったが、彼は、どうとでも取れる信条に頼るよりも、自分の信仰の生きた標しを立てるほうが、自分にとって都合がよいと考えた。そこで彼は、ローマの司教ダマスス（Damasus）とアレクサンドリア（Alexandria）の司教ペトルス（Peter）の信仰に従わない者すべてに、市民の権利を奪い、追放に処するという判決を下した。ユダヤ人と同じ日に復活祭を祝おうとする者には、死刑を宣した。彼は勅令の中でこう言う。「この信条を奉じる者はすべて、カトリックのキリスト教徒と呼ばれるべきことを、朕は望む」。それ以外の者は異端である。
+しかし政府は、こうして新しい宗教の徹底した補佐役となっただけではなかった。新しい宗教をその内部の分裂からも守ろうとした。背教者は、自分の財産を遺贈する権利を奪われた。信仰の審問官（Inquisitors of faith）が置かれた。彼らは密偵であると同時に裁判官であり、近代の最も恐ろしい法廷の原型であった。これらの措置を実行に移したのはテオドシウスであったが、彼は、どうとでも取れる信条に頼るよりも、自分の信仰の生きた標しを立てるほうが、自分にとって都合がよいと考えた。そこで彼は、ローマの司教ダマスス（Damasus）とアレクサンドリア（Alexandria）の司教ペトルス（Peter）の信仰に従わない者すべてに、市民の権利を奪い、追放に処するという判決を下した。ユダヤ人と同じ日にあえて復活祭を祝った者には、死刑を宣した。彼は勅令の中でこう言う。「この信条を奉じる者はすべて、カトリックのキリスト教徒と呼ばれるべきことを、朕は定める」。それ以外の者は異端である。
 
 ### ¶13　p.303
 
@@ -170,7 +170,7 @@
 ［欄外：これらの出来事における聖職者の責任。］
 ［欄外：テッサロニケの虐殺。］
 
-公平な歴史は、世俗の権力によるこれらの暴虐で恥ずべき行いの源を聖職者（clergy）の影響に帰し、その罪の責めを聖職者に負わせざるをえない。不品行で節操のない女たち、宦官、取り巻き、絶対の権力を手にした乱暴な兵士たちの罪は、聖職者の側にある。しかし人間の本性は、どのような事態のもとでも、すっかり堕落しきることはない。人々が生きていた仕組みが彼らをこうした不正へと押しやったとしても、個人の正邪の感覚がときに自らを示した。本書では、仕組みの擁護しがたい帰結に対する、こうした個人の反抗に何度も出会うことになる。そのようにして、犠牲者と抑圧者のあいだに公然と割って入り、教会の財宝を使って奴隷を捕囚から買い戻した司教たちがいたのである。このことのゆえに、後の時代は、ミラノの大司教アンブロシウス（Ambrose）が行った欺瞞を、おそらく許すであろう。次のことを思い起こすからである。アンブロシウスはテオドシウス大帝（Theodosius the Great）に面と向かって、大帝が紀元 390 年にテッサロニケ（Thessalonica）の競技場で復讐の激情にかられて殺させた七千人の虐殺の責任を問い、自分と自分の一派が大きな恩を負っていたその皇帝という罪人に、この世で課しうるかぎりの悔い改めによって罪を償うことを容赦なく迫った。そして主君に、「皇帝は教会に属し、教会の中にいるが、教会の上にはいない」こと、むき出しの力は知性に道を譲らねばならないこと、最も卑しい人間でさえ神の前では権利をもつことを教えたのである。
+公平な歴史は、世俗の権力によるこれらの暴虐で恥ずべき行いの源を聖職者（clergy）の影響に帰し、その罪の責めを聖職者に負わせざるをえない。不品行で節操のない女たち、宦官、取り巻き、絶対の権力を手にした乱暴な兵士たちの罪は、聖職者の側にある。しかし人間の本性は、どのような事態のもとでも、すっかり堕落しきることはない。人々が生きていた仕組みが彼らをこうした不正へと押しやったとしても、個人の正邪の感覚がときに自らを示した。本書では、仕組みの擁護しがたい帰結に対する、こうした個人の反抗に何度も出会うことになる。そのようにして、犠牲者と抑圧者のあいだに公然と割って入り、教会の財宝を使って奴隷を捕囚から買い戻した司教たちがいたのである。このことのゆえに、後の時代は、ミラノの大司教アンブロシウス（Ambrose）が行った欺瞞を、おそらく許すであろう。次のことを思い起こすからである。アンブロシウスはテオドシウス大帝（Theodosius the Great）に面と向かって、大帝が紀元 390 年にテッサロニケ（Thessalonica）の競技場で復讐の激情にかられて殺させた七千人の虐殺の責任を問い、自分と自分の一派が大きな恩を負っていたその皇帝という罪人に、この世で課すことのできる償いの行（penance）によって、容赦なく罪を償わせた。そして主君に、「皇帝は教会に属し、教会の中にいるが、教会の上にはいない」こと、むき出しの力は知性に道を譲らねばならないこと、最も卑しい人間でさえ神の前では権利をもつことを教えたのである。
 
 訳注：「system」は冠詞の無い抽象の語で、人々を動かしていた制度・仕組みの全体を指す。「仕組み」と訳した。
 
@@ -234,7 +234,7 @@
 
 壁に幻灯（phantasmagoria）を映して見せようとする奇術師は、自分の龕灯（がんどう）（dark lantern）の明かりのほかはすべての灯を消しておくことが、幻をどれほど強めるかをよく知っている。私はこれから、ギリシアの学問の最後のゆらめく光がどのように消されたか、教父主義が、その連れである偏狭（Bigotry）に助けられて、自らの影響力の土台をどのように確かなものとして据えようとしたかを語らねばならない。
 
-訳注：誌面では Patristicism と Bigotry が her で受けられ、女性に擬人化されている。
+訳注：誌面では二つの her がともに Patristicism を受け、教父主義が女性に擬人化されている。Bigotry もその連れとして擬人化されている。
 
 ### ¶20　p.307–308
 
@@ -302,7 +302,7 @@
 ［欄外：アレクサンドリアでの支配を固く心に決める。］
 ［欄外：その市での暴動。］
 
-この記憶すべき出来事から数年のうちに、大司教テオフィロスは世を去った。その座を占めたのは、甥の聖キュリロス（St. Cyril）であった。彼は、ニトリアの修道士の間で五年暮らすことで、その聖なる、責任の重い職のために、わざわざ備えさせられていた。彼は然るべき用心のもとに、目の肥えたアレクサンドリアの人々に引き合わされ、彼らから、力のある、評判の説教者と認められた。しかし異教の論敵たちは、彼の説教のとりわけ凝った箇所に向けられる拍手やアンコールは、会衆の中に然るべく配置され、その手間に金を払われた人々がしたものだ、と言い立てた。彼の知的な素質について疑いが残るとしても、その心の質については疑いの余地がない。市の住民が分かれていた三つの党派、すなわちキリスト教徒・異教徒（Heathen）・ユダヤ人は、互いの争いによって絶えず騒ぎを起こしていた。最後のものについては、その数は四万を下らないと言われていた。司教の職そのものが、宗教の職であるよりもずっと、重要な市政の職となっており、パラボラニ（Parabolani）を通じて、市政を直接に取り仕切っていた。パラボラニは、病人と困窮者を探し出すことを務めとする市の伝道者という見せかけのもとで、実際には警察の隊、いやむしろ実のところ民兵をなしていたのである。キュリロスがこの力を表向きの目的からそらして用いた、その無節操なやり方は、皇帝がついにはその任命を大司教の手から取り上げ、人数を五、六百に減らさざるをえなかったという事実に示されている。土地のある事情が、ユダヤ人とキリスト教徒の間の敵意を強めており、劇場で両者の間に暴動が起きていた。これに続いて、通りでより深刻な衝突が起こった。ユダヤ人は、一時は敵に対して優位に立ち、彼らを辱め、虐殺した。しかしそれは一時のことにすぎなかった。キリスト教徒がキュリロスの鼓舞のもとに奮い立つと、暴徒はシナゴーグを荒らし、ユダヤ人の家々を略奪し、この違反者たちを市の外へ追い出そうとした。長官オレステス（Orestes）は暴動を止めるために介入せざるをえなかった。しかし大司教は、そうたやすく片づけられはしなかった。彼の古くからの仲間であるニトリアの修道士たちが、いまやテオフィロスの予言めいた見通しが正しかったことを示した。その狂信者のうち五百人が、砂漠から町へ群がり入った。長官自身が襲われ、その一人アンモニオス（Ammonius）が投げた石で頭に傷を負った。事の成り行きに驚いた、より身分のある市民たちが介入し、アンモニオスは捕らえられて、リクトル（lictor）の手で死刑に処された。キュリロスはひるまず、その遺体をカエサレウム（Cæsareum）に運ばせ、そこに安置し、異例の栄誉をもって葬った。彼は、倒れたこの熱狂者の名をアンモニオスからタウマシオス（Thaumasius）、すなわち「驚くべき者」に改めるよう指示し、この聖なる殉教者は列聖の栄誉を受けた。
+この記憶すべき出来事から数年のうちに、大司教テオフィロスは世を去った。その座を占めたのは、甥の聖キュリロス（St. Cyril）であった。彼は、ニトリアの修道士の間で五年暮らすことで、その聖なる、責任の重い職のために、わざわざ備えさせられていた。彼は然るべき用心のもとに、目の肥えたアレクサンドリアの人々に引き合わされ、彼らから、力のある、評判の説教者と認められた。しかし異教の論敵たちは、彼の説教のとりわけ凝った箇所に向けられる拍手やアンコールは、会衆の中に然るべく配置され、その手間に金を払われた人々がしたものだ、と言い立てた。彼の知的な素質について疑いが残るとしても、その心の質については疑いの余地がない。市の住民が分かれていた三つの党派、すなわちキリスト教徒・異教徒（Heathen）・ユダヤ人は、互いの争いによって絶えず騒ぎを起こしていた。最後のものについては、その数は四万を下らないと言われていた。司教の職そのものが、宗教の職であるよりもずっと、重要な市政の職となっており、パラボラニ（Parabolani）を通じて、市政を直接に取り仕切っていた。パラボラニは、病人と困窮者を探し出すことを務めとする市の伝道者という見せかけのもとで、実際には警察の隊、いやむしろ実のところ民兵をなしていたのである。キュリロスがこの力を表向きの目的からそらして用いた、その無節操なやり方は、皇帝がついにはその任命を大司教の手から取り上げ、人数を五、六百に減らさざるをえなかったという事実に示されている。土地のある事情が、ユダヤ人とキリスト教徒の間の敵意を強めており、劇場で両者の間に暴動が起きていた。これに続いて、通りでより深刻な衝突が起こった。ユダヤ人は、一時は敵に対して優位に立ち、彼らを辱め、虐殺した。しかしそれは一時のことにすぎなかった。キリスト教徒がキュリロスの鼓舞のもとに奮い立つと、暴徒はシナゴーグを荒らし、ユダヤ人の家々を略奪し、この違反者たちを市の外へ追い出そうとした。長官オレステス（Orestes）は暴動を止めるために介入せざるをえなかった。しかし大司教は、そうたやすく片づけられはしなかった。彼の古くからの仲間であるニトリアの修道士たちが、いまやテオフィロスの予言めいた見通しが正しかったことを示した。その狂信者のうち五百人が、砂漠から町へ群がり入った。長官自身が襲われ、その一人アンモニオス（Ammonius）が投げた石で頭に傷を負った。事の成り行きに驚いた、より身分のある市民たちが介入し、アンモニオスは捕らえられて、リクトル（lictor）の手で死刑に処された。キュリロスはひるまず、その遺体をカエサレウム（Cæsareum）に運ばせ、そこに安置して公に弔わせ、異例の栄誉をもって葬った。彼は、倒れたこの熱狂者の名をアンモニオスからタウマシオス（Thaumasius）、すなわち「驚くべき者」に改めるよう指示し、この聖なる殉教者は列聖の栄誉を受けた。
 
 訳注：「世を去った」の原文は had gone to his account（死んで神の前で申し開きをする、の意の言い回し）。リクトルは、ローマの役人に付き従い刑の執行に当たった下役。第 4 版（1866）は「the population of the city were divided」を「was divided」、「Of the last it was said」を「it is said」、「the Parabolani, who」を「which」とする。
 
