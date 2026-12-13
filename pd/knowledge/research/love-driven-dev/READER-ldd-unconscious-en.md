@@ -17,6 +17,8 @@ pjdhiro sees the human mind this way.
 
 <a id="ldd-unconscious"></a><strong>pjdhiro's view (translated by Claude):</strong>The human psyche is not built the way we think it is. Freud's transference; sources bearing on the definitions of trust and love, like Klein's object relations; Jung's archetypes; irrational behavior and the arising of feelings through psychological defense mechanisms, stages of development and states — none of us is built as admirably as we think.
 
+### What psychoanalysis has called the unconscious
+
 In a 1915 paper Freud wrote that, just as with physical things, the mind is not necessarily built the way it appears to us. Psychoanalysis has called the side of the mind's workings that moves without rising into consciousness the unconscious. It includes both what simply happens not to be in consciousness at the moment and what has been kept from rising into consciousness (the repressed). In a 1917 paper Jung divided the unconscious into the personal unconscious, which comes from the individual's memories, and the collective unconscious, common to all people. His clue was that fantasies with no root in the individual's memory appear in the same form as the themes of myths and legends all over the world; Jung sees the images that appear in the deep layer of the unconscious and the themes of myths as images of the same form. Jung also writes that humankind has drawn gods and devils from such primordial images. Hayao Kawai's readings of myths and folk tales are placed on the separate page "[Psychology that influenced pjdhiro](influences-psychology.html#河合隼雄--神話民話と元型)" (in Japanese; under construction).
 
 When thinking, in [Kesson-Driven Thinking](https://uminomae.github.io/project-design-theory/ks/), about what gets set to zero without being noticed, pjdhiro answered as follows.
@@ -24,6 +26,8 @@ When thinking, in [Kesson-Driven Thinking](https://uminomae.github.io/project-de
 <strong>pjdhiro's view (translated by Claude):</strong>Besides not being able to perceive it for bodily reasons, there is also behavior as if one does not want to perceive it for mental reasons, which is why it gets set to zero.
 
 What Freud calls the repressed is what has been kept from rising into consciousness, and this page reads it as overlapping with the side of what one does not want to perceive. What cannot be perceived for bodily reasons lies on a different side from the workings of the mind Freud dealt with in this paper.
+
+### Touching, in dreams, the side that does not go as one wishes
 
 Do people touch, in daily life, the side that moves without rising into consciousness? pjdhiro talks about dreams this way.
 
