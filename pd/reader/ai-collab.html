@@ -103,7 +103,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-collab/READER-ai-collab.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方 <span class="reader-version" data-reader-version="1.007" title="版。直すたびに 0.001 上がります">ver. 1.007</span></h1>
+                <h1>AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方 <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：このサイトの書き方</p>
             </header>
             <article class="reader-article prose-block">
@@ -155,14 +155,17 @@
 
 
 <p><a id="ac-eval"></a>pjdhiro は、このサイトの長い読み物を作りながら、pjdhiro の判断と Claude の判断の差を集めています。Claude の書いたものを pjdhiro がレビューし、判断がずれたところを、その理由と一緒に書き留めていく作業です。LLM の言葉で言うと、人の判断を正解とした評価セット（eval）を集めていることになります。</p>
+<h3 id="毎回読む指示に入れる文脈内学習">毎回読む指示に入れる：文脈内学習</h3>
 <p>書き留めた判断は、Claude が書き始める前に毎回読む指示に入れています。モデルそのものを学習し直すのではなく、読ませた文脈から振る舞いを変える、文脈内学習（in-context learning）にあたります。</p>
-<p>言い換えると、プログラミングのテストケースと回帰テストに近いものです。pjdhiro の判断を、期待する出力としてテストケースに書き、Claude が書いたものを、レビューのたびにそれと照らします。前に直した誤りがまたくり返されていないかを見るのが、回帰テストにあたります。pjdhiro の言い方では、長いサイトを作りながら、レビューのときの品質テストのようなものを組み立てている、ということになります。</p>
-<p>くり返した誤りのうち、機械で見分けられるものは、自動の検査に移しています。</p>
 <details class="acc"><summary>出典</summary>
 
 <p>出典：<a href="https://arxiv.org/abs/2005.14165">Brown ら (2020)</a> "Language Models are Few-Shot Learners", <em>Advances in Neural Information Processing Systems</em> 33（arXiv の版で本文照合済。「in-context learning」を、事前に学習した言語モデルへの入力の文を課題の指定として使うこと、と定義する §1 p.4。要旨では、勾配の更新やファインチューニングをせずに、課題と例を文のやりとりだけで与えると書く）。</p>
 </details>
 
+<h3 id="テストケースと回帰テストに近い">テストケースと回帰テストに近い</h3>
+<p>pjdhiro の判断を、期待する出力としてテストケースに書き、Claude が書いたものを、レビューのたびにそれと照らします。前に直した誤りがまたくり返されていないかを見るのが、回帰テストにあたります。pjdhiro の言い方では、長いサイトを作りながら、レビューのときの品質テストのようなものを組み立てている、ということになります。</p>
+<h3 id="自動の検査に移す">自動の検査に移す</h3>
+<p>くり返した誤りのうち、機械で見分けられるものは、自動の検査に移しています。</p>
 </div></details><details class="sec" id="ai-がこのページを使うとき" open><summary><h2 class="sec-h2">AI がこのページを使うとき</h2></summary><div class="secbody">
 
 

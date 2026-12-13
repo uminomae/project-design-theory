@@ -53,17 +53,23 @@ At present, the writing and research are asked of Claude Opus 5.5. Until April 2
 
 <a id="ac-eval"></a>While making the long readers on this site, pjdhiro is collecting the differences between pjdhiro's judgments and Claude's. It is the work of pjdhiro reviewing what Claude wrote, and writing down, together with the reasons, the places where the judgments diverged. In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer.
 
+### Into the instructions read every time: in-context learning
+
 The judgments written down are put into the instructions that Claude reads every time before starting to write. Rather than retraining the model itself, this changes its behavior through the context it is given to read, which corresponds to in-context learning.
-
-Put another way, it is close to test cases and regression tests in programming. pjdhiro's judgments are written into test cases as the expected output, and what Claude writes is checked against them at each review. Looking at whether an error corrected before is being repeated corresponds to a regression test. In pjdhiro's words, while making a long site, one is building something like a quality test for the time of review.
-
-Of the repeated errors, those a machine can detect are moved into automatic checks.
 
 <details><summary>Sources</summary>
 
 Sources: [Brown et al. (2020)](https://arxiv.org/abs/2005.14165) "Language Models are Few-Shot Learners", *Advances in Neural Information Processing Systems* 33 (full text checked against the arXiv version. "In-context learning" is defined as using the text input of a pretrained language model as a form of task specification, §1, p.4. The abstract says that tasks and examples are given purely through text interaction, without gradient updates or fine-tuning).
 
 </details>
+
+### Close to test cases and regression tests
+
+pjdhiro's judgments are written into test cases as the expected output, and what Claude writes is checked against them at each review. Looking at whether an error corrected before is being repeated corresponds to a regression test. In pjdhiro's words, while making a long site, one is building something like a quality test for the time of review.
+
+### Moved into automatic checks
+
+Of the repeated errors, those a machine can detect are moved into automatic checks.
 
 ## When an AI uses this page
 
