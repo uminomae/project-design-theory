@@ -748,6 +748,13 @@
         "date": "2026-12-02",
         "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
         "version": "1.015"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.042",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "kronig-theorie-der-gase-ja.html": [
@@ -1267,6 +1274,15 @@
         "date": "2026-12-03",
         "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
         "version": "1.004"
+      }
+    ],
+    "quetelet-lettres-probabilites-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "reading-directions.html": [

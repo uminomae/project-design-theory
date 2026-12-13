@@ -34,7 +34,7 @@
 
 > Je prendrai un exemple dans lequel les résultats des observations peuvent différer entre eux par mille degrés de grandeur. Pour fixer les idées, je supposerai que j’aie mesuré la hauteur du Drachenfelds, dont le sommet domine si majestueusement le cours du Rhin et qui semble dire un dernier adieu à ce beau fleuve, au moment où il quitte la vallée dans laquelle il était resserré. Je supposerai, de plus, qu’au lieu de trouver la hauteur réelle, j’aie obtenu chaque fois des valeurs différentes, mais sans qu’il existe aucune [p.114] cause qui donne une facilité plus grande aux erreurs, soit en plus, soit en moins. La moyenne de toutes ces valeurs particulières est un nombre qui n’est probablement pas la hauteur réelle de la montagne, mais qui s’en écartera peu. Je ne sais pas jusqu’où pourraient aller les limites des erreurs, si je continuais mes observations. Je substitue donc à une quantité que j’ignore, une autre que je connais; le tout est de connaître l’erreur à laquelle je m’expose.
 
-観測の結果どうしが、大きさにして千の段階だけ違いうるような例をとりましょう。考えをはっきりさせるため、ドラッヘンフェルス（Drachenfelds）の高さを測ったとします。その頂はライン川の流れをじつに堂々と見下ろし、川が狭く挟まれていた谷を出るところで、この美しい川に最後の別れを告げているかのようです。さらに、本当の高さが得られるのではなく、測るたびに違った値が得られたとします。ただし、誤差（erreurs）を、多すぎる側にも少なすぎる側にも、起こりやすくするような原因は何もないものとします。これら個々の値すべての平均（moyenne）は、おそらく山の本当の高さではないが、そこからはあまり離れない数です。観測を続けたら誤差の限界（limites）がどこまで及びうるのか、私にはわかりません。そこで私は、知らない量の代わりに、知っている別の量を置くのです。肝心なのは、自分がどれほどの誤差を負うことになるのかを知ることです。
+観測の結果どうしが、大きさにして千の段階だけ違いうるような例をとりましょう。考えをはっきりさせるため、ドラッヘンフェルス（Drachenfelds）の高さを測ったとします。その頂はライン川の流れをじつに堂々と見下ろし、川が狭く挟まれていた谷を出るところで、この美しい川に最後の別れを告げているかのようです。さらに、本当の高さが得られるのではなく、測るたびに違った値が得られたとします。ただし、誤差（erreurs）を、多すぎる側か少なすぎる側かのどちらかに、より起こりやすくするような原因は何もないものとします。これら個々の値すべての平均（moyenne）は、おそらく山の本当の高さではないが、そこからはあまり離れない数です。観測を続けたら誤差の限界（limites）がどこまで及びうるのか、私にはわかりません。そこで私は、知らない量の代わりに、知っている別の量を置くのです。肝心なのは、自分がどれほどの誤差を負うことになるのかを知ることです。
 
 訳注：Drachenfelds は誌面のまま（p.113 と p.115 の二か所とも語末に s がある）。
 
@@ -204,7 +204,7 @@
 
 > Je commencerai par grouper les deux séries d’observations, en procédant par différences de 1 centimètre; les groupes les plus forts seront ceux qui approcheront le plus de la moyenne, comme nous l’avons déjà suffisamment vu. Je fais alors la somme des observations contenues dans chaque groupe, à partir de la moyenne dans les deux sens, et j’arrête l’addition quand la somme vaut 1/2. Je note avec soin jusqu’où j’ai dû m’écarter de la moyenne pour arriver à former cette somme. Je supposerai que ce soit aux distances de + 6 centimètres et — 6 centimètres [注1]. Ce sont ces termes que l’on nomme les limites de *l’erreur probable;* il y a autant d’observations entre ces limites qu’au delà; il y a donc 1 contre 1 à parier que le même observateur, s’il recommençait son travail, ferait des erreurs qui seraient dans ces limites. C’est la grandeur de l’erreur probable qui nous servira désormais de *module de précision.*
 
-まず、二つの続きの観察を 1 センチメートルの刻みでまとめます。もうすでに十分見てきたように、いちばん大きなまとまりは、平均にいちばん近いものになるでしょう。次に、平均から両側へ向かって、各まとまりに入る観察の数を足していき、その和が 1/2 になったところで足すのをやめます。この和を作るのに平均からどこまで離れなければならなかったかを、注意して書き留めます。それが + 6 センチメートルと − 6 センチメートルの距離だったとしましょう。この二つの端を *確率誤差* の限界と呼びます。この限界の内側には外側と同じだけの観察があります。ですから、同じ観測者が仕事をやり直したとき、その誤差がこの限界の内に収まることに 1 対 1 で賭けることができます。今後は、この確率誤差の大きさを *精度の係数*（module de précision）として用います。
+まず、二つの続きの観察を 1 センチメートルの刻みでまとめます。もうすでに十分見てきたように、いちばん大きなまとまりは、平均にいちばん近いものになるでしょう。次に、平均から両側へ向かって、各まとまりに入る観察の数を足していき、その和が 1/2 になったところで足すのをやめます。この和を作るのに平均からどこまで離れなければならなかったかを、注意して書き留めます。それが + 6 センチメートルと − 6 センチメートル[注1]の距離だったとしましょう。この二つの端を *確率誤差* の限界と呼びます。この限界の内側には外側と同じだけの観察があります。ですから、同じ観測者が仕事をやり直したとき、その誤差がこの限界の内に収まることに 1 対 1 で賭けることができます。今後は、この確率誤差の大きさを *精度の係数*（module de précision）として用います。
 
 訳注：誌面の「quand la somme vaut 1/2」の 1/2 は縦組みの分数（½）。和は観察の総数に対する割合として読める。「au delà」は誌面で dolà のように見えるが、この頁の e はほかの所（de・le）でも o のように潰れており、delà と読む。
 
@@ -214,7 +214,7 @@
 
 二番目の続きの観察にも同じやり方をとり、確率誤差の限界として + 8 センチメートルと − 8 センチメートルを得たとしましょう。すると、相対的な精度は 6 対 8 のようだ、と言えるでしょう。
 
-訳注：誌面のまま。数字は、同じ頁の「+ 6」「+ 8」の字の形と照らして「6 est à 8」と読んだ。確率誤差が小さいほど締まりが強く精度が高いという ¶5・¶13 の説明からは、精度の比は確率誤差の比の逆（8 対 6）になる。誌面の「6 対 8」は、精度の係数（確率誤差）どうしの比として読めば合う。
+訳注：誌面のまま。数字は、同じ頁の「+ 6」「+ 8」の字の形と照らして「6 est à 8」と読んだ。確率誤差が小さいほど締まりが強く精度が高いという ¶22・¶30 の説明からは、精度の比は確率誤差の比の逆（8 対 6）になる。誌面の「6 対 8」は、精度の係数（確率誤差）どうしの比として読めば合う。
 
 ### ¶32　p.122–123
 
@@ -350,7 +350,7 @@
 
 第四の列がこのようにして作られると、それは経験にもとづいて、人がさらされる誤差（erreur）が第一の列に示された限界（limite）を越えて平均（moyenne）から隔たらない、さまざまな確率（probabilité）を与えます。たとえば、平均から負の側に 1 秒 5 を越えて隔たらない確率については、1000 のうち 418 の見込み（chances）、つまり 0.418 があります。同じように、正の側に 1 秒 5 を越えて隔たらない確率については 0.455 があります。
 
-訳注：「第四の列」は p.128 の表の「観察による隔たりの確率」の列。秒の印 s は時間の秒（¶10 の「時間の秒」）。0.418・0.455 は p.128 の表の −1,5 と +1,5 の行の 418・455 と合う。
+訳注：「第四の列」は p.128 の表の「観察による隔たりの確率」の列。秒の印 s は時間の秒（¶53 の「時間の秒」）。0.418・0.455 は p.128 の表の −1,5 と +1,5 の行の 418・455 と合う。418 は平均の組の負の側の 68 から −1,5 の組までの数の和（68 + 150 + 126 + 74）で、平均から負の側へ 1 秒 5 の組までに入る観測の 1000 のうちの数。455 も同じく正の側の和（100 + 148 + 129 + 78）。
 
 ### ¶45　p.129
 
@@ -370,7 +370,7 @@
 
 表の最後の列は、その前の列に入っている数の使い方の最初の例を示します。これらの数を、わたしたちの一般的な精度の表の数と一つずつ比べ、その表の中でどの位置を占めるかを確かめました。たとえば、隔たり（écart）−1 秒 5 についての確率 0.418 は、22 番目の位置にあります。第五の列に載っているのは、この位置の数です。ここで、観測が規則正しく進んでいるか、理論の示すとおりに平均から隔たっているかを見ることができます。数学的には、両端の項を除いて、順位はほぼ等しい間隔で並ぶはずです。そして、実際にそうなっています。一つの項から次の項までの距離は、6.5 という数でかなりよく表されるとみなせるからです。
 
-訳注：「— 1<sup>s</sup>5」は誌面のまま。上付きの s のあとにコンマが刷られていない（拡大して確かめた）。−1<sup>s</sup>,5 と読める。誌面の綴りは reconnaitre（¶6 の connaitre も）で、i に山形のアクサンが無い。22 番目は p.128 の表の −1,5 の行の 22,0 と合う。p.128 の表の第五の列の数の隣どうしの差は、負の側（平均の行の上の 2,6 から 9,5・16,6・22,0・28,0・35,0）で 6.9・7.1・5.4・6.0・7.0、正の側（平均の行の 4,0 から 10,5・18,5・27,0・35,5）で 6.5・8.0・8.5・8.5。両端の項（35,0→45,5 と 35,5→45,5）の差は 10.5・10.0。
+訳注：「— 1<sup>s</sup>5」は誌面のまま。上付きの s のあとにコンマが刷られていない（拡大して確かめた）。−1<sup>s</sup>,5 と読める。誌面の綴りは reconnaitre（¶49 の connaitre も）で、i に山形のアクサンが無い。22 番目は p.128 の表の −1,5 の行の 22,0 と合う。p.128 の表の第五の列の数の隣どうしの差は、負の側（平均の行の上の 2,6 から 9,5・16,6・22,0・28,0・35,0）で 6.9・7.1・5.4・6.0・7.0、正の側（平均の行の 4,0 から 10,5・18,5・27,0・35,5）で 6.5・8.0・8.5・8.5。両端の項（35,0→45,5 と 35,5→45,5）の差は 10.5・10.0。
 
 ### ¶48　p.130
 
@@ -426,7 +426,7 @@
 | +3.0 | » | » | 10 | 2 |
 | | | | 1000 | 1000 |
 
-訳注：誌面では最後の欄は「Nombre des observ. de chaq. groupe d’après」の下に「le calcul.」「l’expérience.」の二つに分かれている（見出しは小さな大文字）。ここでは二つの列に分けて見出しを繰り返した。この活字では 3 と 5、0 と 6 が見分けにくい。字は次の計算で決めた：第四の列の数は第三の列の隣どうしの差の 1000 倍（500−496＝4、496−486＝10、486−464＝22、464−418＝46、418−336＝82、336−215＝121、215−63＝152、63＋100＝163、247−100＝147、359−247＝112、431−359＝72、471−431＝40、490−471＝19、500−490＝10）で、¶8・¶9 の本文の 496・486・10 とも合う。第四の列の和は 1000、第五の列（p.128 の表の「相対」の列と同じ数）の和も 1000。第二の列は 6.5 ずつの等差（¶5 の訳注）。
+訳注：誌面では最後の欄は「Nombre des observ. de chaq. groupe d’après」の下に「le calcul.」「l’expérience.」の二つに分かれている（見出しは小さな大文字）。ここでは二つの列に分けて見出しを繰り返した。この活字では 3 と 5、0 と 6 が見分けにくい。字は次の計算で決めた：第四の列の数は第三の列の隣どうしの差の 1000 倍（500−496＝4、496−486＝10、486−464＝22、464−418＝46、418−336＝82、336−215＝121、215−63＝152、63＋100＝163、247−100＝147、359−247＝112、431−359＝72、471−431＝40、490−471＝19、500−490＝10）で、¶51 の本文の 496・486・10 とも合う。第四の列の和は 1000、第五の列（p.128 の表の「相対」の列と同じ数）の和も 1000。第二の列は 6.5 ずつの等差（¶48 の訳注）。
 
 ### ¶51　p.131–132
 
@@ -442,7 +442,7 @@
 
 この第三の列には、精度の表にもとづいて、理論の求める連続をもたせました。その列は、経験が実際に与えた数とごくわずかしか違わない数を示しています。似ていることを判断できるように、最後の列に観測された数を写しておきました。計算と経験がこれ以上よく一致して進むのはかなり難しいだろうことに、殿下も同意なさるでしょう。この一致は、イギリスの観測者（observateurs）の腕のよさを示しています。
 
-訳注：誌面の文は「第三の列」（Cette troisième colonne）のまま訳した。表で、最後の列（経験による数）と同じ単位で並ぶ計算の数は第四の列（計算による各群の観測の数）で、第四の列は第三の列の差から作られる（¶8）。
+訳注：誌面の文は「第三の列」（Cette troisième colonne）のまま訳した。表で、最後の列（経験による数）と同じ単位で並ぶ計算の数は第四の列（計算による各群の観測の数）で、第四の列は第三の列の差から作られる（¶51）。
 
 ### ¶53　p.132
 
@@ -664,7 +664,7 @@
 
 > Cette même loi de continuité nous permet de reconnaitre un fait plus remarquable; on pouvait le soupçonner, mais nous en trouvons ici la preuve : c’est que le nombre des réformes pour défaut de taille est exagéré de beaucoup. Non-seulement nous en avons la preuve, mais nous pouvons déterminer le montant de la fraude. Les documents officiels comptent 28620 hommes, sur cent mille, qui tombent au-dessous de 1<sup>m</sup>,570, et le calcul n’en donne que 26345. N’est-il pas à présumer que les 2275 hommes qui font la différence de ces nombres, ont été réformés frauduleusement? On le comprendra d’autant mieux, qu’il est très-facile de diminuer la taille de deux à trois centimètres, quand on y a un intérêt aussi majeur que celui de la réforme. D’une autre part, les autorités sont indulgentes, lorsqu’il s’agit de substituer à des hommes très-petits, d’autres hommes qui ont une taille plus avantageuse. Cette conjecture prend un nouveau degré de consistance, si l’on observe que 2275 hommes manquent dans les deux groupes qui arrivent immédiatement au-dessus de la limite 1<sup>m</sup>,570.
 
-この同じ連続の法則によって、もっと注目すべき事実を知ることができます。それは疑われてもいたことですが、ここでその証拠が見つかります。身長の不足による兵役免除の数が、ひどく誇張されているということです。証拠があるだけでなく、不正の量を定めることもできます。公の記録は、10 万人のうち 1<sup>m</sup>,570 を下回る男を 28620 人と数えていますが、計算では 26345 人にしかなりません。この二つの数の差をなす 2275 人は、不正に兵役を免除されたと推し量るべきではないでしょうか。兵役免除ほどの大きな利害がかかっているときには、身長を 2〜3 センチメートル低く見せるのはごくたやすいことを思えば、なおよくわかるでしょう。また一方で、当局は、ごく背の低い男の代わりに、もっと見栄えのよい身長の男を当てるときには寛大です。この推測は、1<sup>m</sup>,570 という限界（limite）のすぐ上の二つの組で 2275 人が欠けていることに目を向ければ、さらに確かさを増します。
+この同じ連続の法則によって、もっと注目すべき事実を知ることができます。それは推し量ることもできましたが、ここでその証拠が見つかります。身長の不足による兵役免除の数が、ひどく誇張されているということです。証拠があるだけでなく、不正の量を定めることもできます。公の記録は、10 万人のうち 1<sup>m</sup>,570 を下回る男を 28620 人と数えていますが、計算では 26345 人にしかなりません。この二つの数の差をなす 2275 人は、不正に兵役を免除されたと推し量るべきではないでしょうか。兵役免除ほどの大きな利害がかかっているときには、身長を 2〜3 センチメートル低く見せるのはごくたやすいことを思えば、なおよくわかるでしょう。また一方で、当局は、ごく背の低い男の代わりに、もっと見栄えのよい身長の男を当てるときには寛大です。この推測は、1<sup>m</sup>,570 という限界（limite）のすぐ上の二つの組で 2275 人が欠けていることに目を向ければ、さらに確かさを増します。
 
 訳注：28620 − 26345 = 2275 で、誌面の数は合う。
 
@@ -690,13 +690,15 @@
 
 > Il est un problème qui se présente fréquemment dans les applications de ce genre, c’est le suivant : on a réuni un certain nombre de mesures, et l’on connait la plus petite et la plus grande, celles qui servent de limites à la série; on demande d’apprécier, d’après ces seules données, comment doivent se grouper toutes les autres observations? Il semblerait au premier abord que ces données sont insuffisantes; il n’en est rien cependant, car nous avons tous les éléments de solution nécessaires. Ainsi, supposons que l’homme le plus grand qu’on ait mesuré en France soit de 2<sup>m</sup>,12 et le plus petit de 1<sup>m</sup>,12 seulement, et que le nombre des hommes sur lesquels ont pu porter les observations soit de 1 000 000; il me sera possible de dire comment ces hommes se trouvent distribués, quant à la taille, que je les divise soit par groupes procédant par différences de 1 centimètre, soit de toute autre manière. Il est évident d’abord que la taille moyenne se placera à égale distance des deux limites, et formera en conséquence leur moyenne arithmétique; cette taille moyenne est de 1<sup>m</sup>,62; et sur le million d’hommes mesurés, 500 000 auraient plus que cette taille, et 500 000 autres auraient moins. Quand on les distribue tous en dix groupes se succédant par différences de 1 décimètre, notre table de précision donne, pour les cinq groupes qui excèdent la moyenne, les valeurs suivantes, placées à 16 rangs de distance. [p.148]
 >
-> | 人数 | | |
+> | | | |
 > |---|---|---|
 > | 344535 | hommes ayant de 1<sup>m</sup>,62 | à 1<sup>m</sup>,72, |
 > | 478586 | id. id. id. | à 1<sup>m</sup>,82, |
 > | 498814 | id. id. id. | à 1<sup>m</sup>,92, |
 > | 490974 | id. id. id. | à 2<sup>m</sup>,02, |
 > | 499999 | id. id. id. | à 2<sup>m</sup>,12. |
+
+この種の応用でよく出てくる問題があります。次のものです。ある数の測定を集め、その最小と最大、つまり系列の限界となるものがわかっている。これらの与えられたものだけから、ほかのすべての観察がどう組に分かれるはずかを見積もれ、というものです。一見すると、これだけでは足りないように思えるでしょう。しかしそうではありません。解くのに要るものはすべてそろっているからです。たとえば、フランスで測った最も高い男が 2<sup>m</sup>,12、最も低い男がわずか 1<sup>m</sup>,12 で、観察の対象になりえた男の数が 1 000 000 人だとしましょう。私は、それらの男が身長についてどう分布しているかを、1 センチメートルずつの差で進む組に分けても、ほかのどんな分け方をしても、言うことができます。まず明らかなのは、平均の身長が二つの限界から等しい距離に置かれ、したがってその算術平均（moyenne arithmétique）になることです。この平均の身長は 1<sup>m</sup>,62 です。測った 100 万人のうち、500 000 人がこの身長より高く、別の 500 000 人が低いことになります。全員を 1 デシメートルずつの差で続く十の組に分けると、私たちの精度の表（table de précision）は、平均を超える五つの組について、16 段ずつ離れた次の値を与えます。
 
 | 人数 | | |
 |---|---|---|
@@ -706,15 +708,13 @@
 | 490974 | 同上 | 2<sup>m</sup>,02 まで |
 | 499999 | 同上 | 2<sup>m</sup>,12 まで |
 
-この種の応用でよく出てくる問題があります。次のものです。ある数の測定を集め、その最小と最大、つまり系列の限界となるものがわかっている。この二つの与えられたものだけから、ほかのすべての観察がどう組に分かれるはずかを見積もれ、というものです。一見すると、これだけでは足りないように思えるでしょう。しかしそうではありません。解くのに要るものはすべてそろっているからです。たとえば、フランスで測った最も高い男が 2<sup>m</sup>,12、最も低い男がわずか 1<sup>m</sup>,12 で、観察の対象になりえた男の数が 1 000 000 人だとしましょう。私は、それらの男が身長についてどう分布しているかを、1 センチメートルずつの差で進む組に分けても、ほかのどんな分け方をしても、言うことができます。まず明らかなのは、平均の身長が二つの限界から等しい距離に置かれ、したがってその算術平均（moyenne arithmétique）になることです。この平均の身長は 1<sup>m</sup>,62 です。測った 100 万人のうち、500 000 人がこの身長より高く、別の 500 000 人が低いことになります。全員を 1 デシメートルずつの差で続く十の組に分けると、私たちの精度の表（table de précision）は、平均を超える五つの組について、16 段ずつ離れた次の値を与えます。
-
 訳注：表の数は、1<sup>m</sup>,62 から各行の高さまでの男の数（累計）。誌面では「id.」を並べた行で組まれている。一行目は、誌面の字を拡大すると 344535 に見える（4 桁目が、あとの二つの表の 344335 の 3 と形が違う）。478586 − 134251 = 344335 で、計算とあとの表に合うのは 344335。四行目は誌面で 490974 に見える（3 桁目が、五行目の 9 と違って 0 の形）。498814 + 1160 = 499974、499999 − 25 = 499974 で、計算では 499974。どちらも誌面のままとした。ほかの行は、累計の差があとの表の数と合う（478586 − 344335 = 134251、498814 − 478586 = 20228、499999 − 499974 = 25）。一行目の 1<sup>m</sup>,62 は字が潰れて 1<sup>m</sup>,02 のようにも見えるが、平均 1<sup>m</sup>,62 と次の 1<sup>m</sup>,72 から 1<sup>m</sup>,62 と起こした。
 
 ### ¶88　p.148
 
 > Ce tableau nous montre que les hommes se classeraient ainsi qu’il suit pour l’ordre des grandeurs.
 >
-> | 人数 | | | | |
+> | | | | | |
 > |---|---|---|---|---|
 > | 344335 | hommes ayant | 1<sup>m</sup>,62 | plus | 10 centimèt. |
 > | 134251 | id. id. | 1<sup>m</sup>,62 | id. | 20 id. |
@@ -722,6 +722,8 @@
 > | 1160 | id. id. | 1<sup>m</sup>,62 | id. | 40 id. |
 > | 25 | id. id. | 1<sup>m</sup>,62 | id. | 50 id. |
 > | 1 | homme ayant plus de 2<sup>m</sup>,12. | | | |
+
+この表から、男たちは大きさの順に次のように分かれることがわかります。
 
 | 人数 | | | | |
 |---|---|---|---|---|
@@ -732,15 +734,13 @@
 | 25 | 同上 | 1<sup>m</sup>,62 | 足す | 50（同上） |
 | 1 | 人の男が 2<sup>m</sup>,12 を超える | | | |
 
-この表から、男たちは大きさの順に次のように分かれることがわかります。
-
 訳注：各行は、それぞれの 10 センチメートルの組に入る人数（前の表の累計の差）。合計は 344335 + 134251 + 20228 + 1160 + 25 + 1 = 500000 で、本文の 500 000 と合う。誌面の 1<sup>m</sup>,62 は字が潰れて、行によって 1<sup>m</sup>,02 のようにも見えるが、6 の形が読める行もあり（2 行目・4 行目）、平均の 1<sup>m</sup>,62 と起こした。
 
 ### ¶89　p.148
 
 > La même distribution aurait lieu pour les cinq groupes au-dessous de la moyenne, de sorte qu’on trouverait
 >
-> | 人数 | | | | |
+> | | | | | |
 > |---|---|---|---|---|
 > | 344335 | hommes ayant | 1<sup>m</sup>,62 | moins | 10 centimèt. |
 > | 134251 | id. id. | 1<sup>m</sup>,62 | id. | 20 id. |
@@ -748,6 +748,8 @@
 > | 1160 | id. id. | 1<sup>m</sup>,62 | id. | 40 id. |
 > | 25 | id. id. | 1<sup>m</sup>,62 | id. | 50 id. |
 > | 1 | homme ayant moins de 1<sup>m</sup>,12. | | | |
+
+平均より下の五つの組についても同じ分布になり、次のようになるでしょう。
 
 | 人数 | | | | |
 |---|---|---|---|---|
@@ -758,9 +760,7 @@
 | 25 | 同上 | 1<sup>m</sup>,62 | 引く | 50（同上） |
 | 1 | 人の男が 1<sup>m</sup>,12 に満たない | | | |
 
-平均より下の五つの組についても同じ分布になり、次のようになるでしょう。
-
-訳注：数は ¶8 の表と同じで、合計も 500000。1<sup>m</sup>,62 は ¶8 と同じく、潰れて 1<sup>m</sup>,02 のようにも見える行があるが 1<sup>m</sup>,62 と起こした。この表で第 21 書簡は終わる（誌面に区切りの線）。p.149 から第 22 書簡。
+訳注：数は ¶88 の表と同じで、合計も 500000。1<sup>m</sup>,62 は ¶88 と同じく、潰れて 1<sup>m</sup>,02 のようにも見える行があるが 1<sup>m</sup>,62 と起こした。この表で第 21 書簡は終わる（誌面に区切りの線）。p.149 から第 22 書簡。
 
 ### ¶90　p.149
 
@@ -842,7 +842,7 @@
 
 > Buffon, à qui j’ai emprunté les mesures citées précédemment, pense qu’on doit fixer les limites de la nature actuelle, pour la grandeur du corps humain, depuis deux pieds et demi jusqu’à huit pieds de hauteur; et, quoique cet intervalle soit bien considérable, ajoute-t-il, et que la différence paraisse énorme, elle est cependant plus grande dans quelques espèces d’animaux [注2].
 
-先に挙げた寸法を私が借りたビュフォン（Buffon）は、人間の体の大きさについて、今の自然の限界を、高さ二ピエ半から八ピエまでと定めるべきだと考えています。そして、この幅はたいへん大きく、その違いは途方もなく見えるけれども、いくつかの種の動物では違いはもっと大きい、と彼は付け加えています。
+先に挙げた寸法を私が借りたビュフォン（Buffon）は、人間の体の大きさについて、今の自然の限界を、高さ二ピエ半から八ピエまでと定めるべきだと考えています。そして、この幅はたいへん大きく、その違いは途方もなく見えるけれども、いくつかの種の動物では違いはもっと大きい、と彼は付け加えています[注2]。
 
 ### ¶101　p.152–153
 
@@ -912,9 +912,9 @@
 
 > Cependant je suis confus de devoir l’avouer, Tom Pouce n’a pas répondu à mon attente. J’ai pu céder un instant à l’entraînement général et admirer ce que j’allais nommer le grand homme; mais une inflexible mesure m’a répété jusqu’à trois fois, avec la plus rigoureuse opiniâtreté, que le général avait 70 centimètres de hauteur, et se trouvait par conséquent bien loin encore de ma limite inférieure. Il se place à peu près à égale distance des deux barrières qui comprennent entre elles les nains de différentes tailles.
 
-けれども、恥ずかしながら打ち明けねばなりません。親指トムは私の期待に応えませんでした。私も一瞬は世の熱に引き込まれ、危うく偉人と呼びかけた人を賛嘆しかけました。しかし、曲がることのない物差しが、このうえなく厳しい頑固さで三度までも私にくり返したのです。将軍の高さは 70 センチメートルで、したがって私の下の限界からはまだずっと遠い、と。将軍は、さまざまな身長の小人をあいだに挟む二つの柵から、ほぼ等しい距離の所にいます。
+けれども、恥ずかしながら打ち明けねばなりません。親指トムは私の期待に応えませんでした。私も一瞬は世の熱に引き込まれ、もう少しで偉人と呼ぶところだった人を賛嘆しもしました。しかし、曲がることのない物差しが、このうえなく厳しい頑固さで三度までも私にくり返したのです。将軍の高さは 70 センチメートルで、したがって私の下の限界からはまだずっと遠い、と。将軍は、さまざまな身長の小人をあいだに挟む二つの柵から、ほぼ等しい距離の所にいます。
 
-訳注：「ma limite inférieure」（私の下の限界）は、¶4 の二つの限界の下の方 0<sup>m</sup>,433（表の「小人の限界」）。小人を挟む「二つの柵」は、表の「小人の限界」0,433 と「背の低い人の限界」1,207 と読める（次の ¶7 で「この柵は大人の小人について決めたもの」と言う）。本文は「距離（distance）」が表の上のどの量かを言わない。メートルの差なら、0,70 から下の柵へ 0,267、上の柵へ 0,507 で、等しくない。誌面の「à peu près à égale distance」のまま訳した。
+訳注：「ma limite inférieure」（私の下の限界）は、¶105 の二つの限界の下の方 0<sup>m</sup>,433（表の「小人の限界」）。小人を挟む「二つの柵」は、表の「小人の限界」0,433 と「背の低い人の限界」1,207 と読める（次の ¶108 で「この柵は大人の小人について決めたもの」と言う）。本文は「距離（distance）」が表の上のどの量かを言わない。メートルの差なら、0,70 から下の柵へ 0,267、上の柵へ 0,507 で、等しくない。誌面の「à peu près à égale distance」のまま訳した。
 
 ### ¶108　p.154–155
 
@@ -990,7 +990,7 @@
 
 > Les mesures des poitrines des soldats écossais nous ont présenté un autre exemple de même nature; elles variaient en plus et en moins par rapport à leur moyenne commune, comme pourraient varier les différentes mesures prises sur une seule et même poitrine, mais par des moyens défectueux qui donnent lieu à de grandes chances d’erreurs.
 
-スコットランドの兵士の胸（poitrine）の測定も、同じ性質のもう一つの例を示してくれました。それらの測定は、共通の平均に対して上下に変わっていました。それは、ただ一つの同じ胸を、大きな誤差の見込みを生むような不完全な手段で測って取った、いくつもの測定が変わりうるのと同じでした。
+スコットランドの兵士の胸（poitrine）の測定も、同じ性質のもう一つの例を示してくれました。それらの測定は、共通の平均に対して上下に変わっていました。それは、ただ一つの同じ胸を、誤差の起こる見込みの大きい不完全な手段で測って取った、いくつもの測定が変わりうるのと同じでした。
 
 ### ¶119　p.216
 
