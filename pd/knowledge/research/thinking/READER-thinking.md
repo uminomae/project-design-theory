@@ -60,7 +60,7 @@
 <!--CP:origin-->
 <!--OPEN-->
 
-<a id="th-word"></a>日本語の「考える」は、古くは「かむがふ」とも書かれました。日本国語大辞典は、この語の意味の一つ目に、いくつかの物事を引き比べて調べること、勘案することを挙げています。その最初の実例は、『日本書紀』（720 年に成った本）の写本の一つ、熱田本に付けられた訓み（漢文に付けた日本語の読み）です。熱田本は 14 世紀の後半に写されて熱田社に納められた写本で、この訓みを確かめられるのは、その時のものです。物事を筋道を立てて思いはかる、あれこれと頭を働かせて判断する、という今のふつうの意味は、そのあとに並んでいます。ほかに、罪を問いただすこと、占って吉凶を判断することも、この語の意味でした。
+<a id="th-word"></a>日本語の「考える」は、古くは「かむがふ」とも書かれました。日本国語大辞典は、この語の意味の一つ目に、いくつかの物事を引き比べて調べること、勘案することを挙げています。その最初の実例は、『日本書紀』（720 年に成った本）の写本の一つ、熱田本に付けられた訓み（漢文に付けた日本語の読み）です。熱田本は 14 世紀の後半に写されて熱田社に納められた写本で、この訓みは、その写本に付けられたものです。物事を筋道を立てて思いはかる、あれこれと頭を働かせて判断する、という今のふつうの意味は、そのあとに並んでいます。ほかに、罪を問いただすこと、占って吉凶を判断することも、この語の意味でした。
 
 たとえば、二つの店の値段と品を見比べて、どちらで買うかを決めるとき、私たちは「考えた」と言います。古い意味は、この見比べる動きのほうに近いものでした。
 
@@ -95,7 +95,7 @@
 
 <details><summary>出典</summary>
 
-出典：プラトン『テアイテトス』189e–190a・『ソフィスト』263e（Jowett 訳『The Dialogues of Plato』第 3 版 第 4 巻、Oxford University Press 1892。[Internet Archive のウェルカム図書館の所蔵の走査](https://archive.org/details/b24750189_0004)で本文照合済。『テアイテトス』の「I mean the conversation which the soul holds with herself in considering of anything」「asking questions of herself and answering them, affirming and denying」、『ソフィスト』の「Are not thought and speech the same, with this exception, that what is called thought is the unuttered conversation of the soul with herself?」と「opinion is the end of thinking」）。
+出典：プラトン『テアイテトス』189e–190a・『ソフィスト』263e–264b（Jowett 訳『The Dialogues of Plato』第 3 版 第 4 巻、Oxford University Press 1892。[Internet Archive のロンドン王立内科医協会の所蔵本のデジタル画像（ウェルカム・コレクションの提供）](https://archive.org/details/b24750189_0004)で本文照合済。『テアイテトス』の「I mean the conversation which the soul holds with herself in considering of anything」「asking questions of herself and answering them, affirming and denying」、『ソフィスト』の「Are not thought and speech the same, with this exception, that what is called thought is the unuttered conversation of the soul with herself?」と「opinion is the end of thinking」）。
 
 </details>
 
@@ -137,7 +137,7 @@
 
 <a id="th-kant"></a>18 世紀のドイツの哲学者カントは、「考える」ことを、結ぶ働きとして書きました。『プロレゴメナ』で、感官の仕事は直観すること（見たり聞いたりして受け取ること）、悟性の仕事は考えることだ、と分けたうえで、考えるとは、表象を一つの意識の中で結ぶことだ、と書きます。そして、表象を一つの意識の中で結ぶことは判断なので、考えることは判断することと同じだ、と続けます。
 
-カントは『純粋理性批判』で、受け取る働きと考える働きの関係を、こう書いています。内容の無い思考は空で、概念の無い直観は盲目である。悟性は見ることができず、感官は考えることができない。二つが結びついたときにだけ、知ることが生まれる。けれども、だからといって、それぞれの持ち分を混ぜてはならず、注意深く分けて見分けなければならない、と。二つは見分けられるのに、一つになってはじめて働く、という書き方です。見分けられるのに切り離せないものを集めたページに、「[不二（非二元）とは](nondual.html)」があります。
+カントは『純粋理性批判』で、受け取る働きと考える働きの関係を、こう書いています。内容の無い思考は空で、概念の無い直観は盲目である。悟性は見ることができず、感官は考えることができない。二つが結びついたときにだけ、知ることが生まれる。けれども、だからといって、それぞれの持ち分を混ぜてはならず、注意深く分けて見分けなければならない、と。二つは見分けられるのに、一つになってはじめて知ることが生まれる、という書き方です。見分けられるのに切り離せないものを集めたページに、「[不二（非二元）とは](nondual.html)」があります。
 
 たとえば、空を見て「あれは雨雲だ」と言うとき、目に入った灰色のかたまりと、「雨雲」という概念とが、一つに結ばれています。目に入っただけでは何の雲か分からず、「雨雲」という言葉だけでは、どの雲のことか分かりません。
 
@@ -151,7 +151,7 @@
 
 <details><summary>出典</summary>
 
-出典：カント『プロレゴメナ』§22（Carus 訳『Kant's Prolegomena to Any Future Metaphysics』Open Court 1902。[Internet Archive のトロント大学の所蔵の走査](https://archive.org/details/kantsprolegomena00kantuoft)で本文照合済。pp.62–63 の「the business of the senses is to intuite—that of the understanding is to think. But thinking is uniting representations in one consciousness.」「Thinking therefore is the same as judging」）。／カント『純粋理性批判』A51/B75（Max Müller 訳 1881 第 2 巻。[Internet Archive のトロント大学の所蔵の走査](https://archive.org/details/immanuelkantscri02kantuoft)で本文照合済。「Thoughts without contents are empty, intuitions without concepts are blind」「The understanding cannot see, the senses cannot think」と、続く「they should always be carefully separated and distinguished」）。
+出典：カント『プロレゴメナ』§22（Carus 訳『Kant's Prolegomena to Any Future Metaphysics』Open Court、訳の著作権 1902。[Internet Archive のトロント大学の所蔵の走査](https://archive.org/details/kantsprolegomena00kantuoft)〔1949 年の再刊本〕で本文照合済。pp.62–63 の「the business of the senses is to intuite—that of the understanding is to think. But thinking is uniting representations in one consciousness.」「Thinking therefore is the same as judging」）。／カント『純粋理性批判』A51/B75（Max Müller 訳 1881 第 2 巻。[Internet Archive のトロント大学の所蔵の走査](https://archive.org/details/immanuelkantscri02kantuoft)で本文照合済。「Thoughts without contents are empty, intuitions without concepts are blind」「The understanding cannot see, the senses cannot think」と、続く「they should always be carefully separated and distinguished」）。
 
 </details>
 
@@ -176,7 +176,7 @@
 
 その例に、デューイは、注意深く根拠を調べることと、気ままな空想の流れのあいだにある、考えることの初歩の場面を挙げます。暖かい日に歩いていて、空気が涼しくなったのに気づき、雨が降りそうだと思い、見上げると日を遮る黒い雲が見えたので、足を速める人です。空気の涼しさは、雨を示すものとして扱われています。雲の形に人の顔を思い浮かべるのも、何かが別の何かを思い出させる点では同じですが、その顔が本当にあるかどうかは考えもしません。見たものと思い浮かんだものとのつながりを考え、見たものを信じる根拠として扱うかどうかで、二つは分かれます。
 
-デューイが、「考える」ことの起こりを困りごとに置き、仮説を思いつくことを推論の芯と呼んだ段は、「[創造的思考とは](creative-thinking.html#仮説は困ったところから出てくる)」で見ています。
+デューイが、「考える」ことの起こりを困りごとに置き、解決の見込みを思いつくことを推論の芯と呼んだ段は、「[創造的思考とは](creative-thinking.html#仮説は困ったところから出てくる)」で見ています。
 
 <details><summary>出典</summary>
 
@@ -435,7 +435,7 @@
 
 ### 分けることと、分けきれないことが、いっしょに書かれている
 
-カントは、受け取る働きと考える働きを、結びついてはじめて働くと書きながら、混ぜてはならないと書きました。デューイは、四つの意味を分けたうえで、境目は無く溶け合うと書きました。
+カントは、受け取る働きと考える働きが結びついてはじめて知ることが生まれると書きながら、混ぜてはならないと書きました。デューイは、四つの意味を分けたうえで、境目は無く溶け合うと書きました。
 
 「考える」ことを考える働きは「[メタ認知とは](metacognition.html)」に、考えが新しいものを生むところは「[創造的思考とは](creative-thinking.html)」に、自分で確かめられない知識を、人を信じて受け取って考えに使うところは「[知への信頼とは](knowledge-trust.html)」にあります。
 
@@ -497,7 +497,7 @@
 | 項目 | 中身 |
 |---|---|
 | 1. 使われ方の四つを読む | デューイ 1910『How We Think』第 1 章（[Internet Archive](https://archive.org/details/howwethink03dewegoog)）。第 1 章は pp.1–13 で、このページが主に引いたのは pp.1–9 です。このページの並べ方のいちばんの足場です |
-| 2. 声の無い対話を読む | プラトン『テアイテトス』189e–190a と『ソフィスト』263e（Jowett 訳 第 4 巻 [Internet Archive](https://archive.org/details/b24750189_0004)） |
+| 2. 声の無い対話を読む | プラトン『テアイテトス』189e–190a と『ソフィスト』263e–264b（Jowett 訳 第 4 巻 [Internet Archive](https://archive.org/details/b24750189_0004)） |
 | 3. 像と知性を読む | アリストテレス『魂について』第 3 巻 第 4〜8 章（[MIT の Internet Classics Archive](http://classics.mit.edu/Aristotle/soul.3.iii.html)） |
 | 4. 意識されることのすべてを読む | デカルト『省察』第二と『哲学原理』第 1 部 第 9 節（Veitch 訳 [Internet Archive](https://archive.org/details/themeditatiions00descuoft)）、ジェームズ『心理学原理』第 9 章（[psychclassics](http://psychclassics.yorku.ca/James/Principles/prin9.htm)） |
 | 5. 結ぶことと判断を読む | カント『プロレゴメナ』§22（Carus 訳 [Internet Archive](https://archive.org/details/kantsprolegomena00kantuoft)）、『純粋理性批判』A51/B75（Müller 訳 [Internet Archive](https://archive.org/details/immanuelkantscri02kantuoft)） |

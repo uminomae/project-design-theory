@@ -1636,6 +1636,13 @@
         "date": "2026-12-02",
         "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
         "version": "1.029"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.047",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "thomson-heat-ja.html": [

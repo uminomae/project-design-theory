@@ -17,11 +17,11 @@ pjdhiro の言葉（#206 の本文・2026-11-25）：
 | 面 | 原典 | 読んだ写し | 状態 |
 |---|---|---|---|
 | 日本語の「考える」 | 『精選版 日本国語大辞典』「考える」・『デジタル大辞泉』「考える」（小学館） | [コトバンク「考える」](https://kotobank.jp/word/%E8%80%83%E3%81%88%E3%82%8B-469308) | 本文照合済（辞典の項） |
-| 魂が自分と交わす対話 | プラトン『テアイテトス』189e–190a・『ソフィスト』263e | Jowett 訳 第 3 版 第 4 巻（Oxford 1892）。[Internet Archive（ウェルカム図書館の所蔵の走査）](https://archive.org/details/b24750189_0004) | 本文照合済（訳） |
+| 魂が自分と交わす対話 | プラトン『テアイテトス』189e–190a・『ソフィスト』263e–264b | Jowett 訳 第 3 版 第 4 巻（Oxford 1892）。[Internet Archive（ロンドン王立内科医協会の所蔵本のデジタル画像。ウェルカム・コレクションの提供）](https://archive.org/details/b24750189_0004) | 本文照合済（訳） |
 | 仮設から下る思考 | プラトン『国家』第 6 巻 511d–e | Jowett 訳。[MIT の Internet Classics Archive](http://classics.mit.edu/Plato/republic.7.vi.html) | 本文照合済（訳） |
 | 知性と像 | アリストテレス『魂について』第 3 巻 第 4 章 429a–430a・第 7 章 431a | J. A. Smith 訳。[MIT の Internet Classics Archive](http://classics.mit.edu/Aristotle/soul.3.iii.html) | 本文照合済（訳） |
 | 意識されることのすべて | デカルト『省察』第二・『哲学原理』第 1 部 第 9 節 | Veitch 訳（Chicago: Open Court, 1913）。[Internet Archive（トロント大の所蔵）](https://archive.org/details/themeditatiions00descuoft) | 本文照合済（訳） |
-| 表象を結ぶこと＝判断 | カント『プロレゴメナ』§22 | Carus 訳（Open Court 1902）。[Internet Archive（トロント大の所蔵）](https://archive.org/details/kantsprolegomena00kantuoft) | 本文照合済（訳） |
+| 表象を結ぶこと＝判断 | カント『プロレゴメナ』§22 | Carus 訳（Open Court、訳の著作権 1902。走査は 1949 年の再刊本）。[Internet Archive（トロント大の所蔵）](https://archive.org/details/kantsprolegomena00kantuoft) | 本文照合済（訳） |
 | 感性と悟性・規則と原理 | カント『純粋理性批判』A51/B75・A126・A299/B356 | Max Müller 訳（1881）第 2 巻。[Internet Archive（トロント大の所蔵）](https://archive.org/details/immanuelkantscri02kantuoft) | 本文照合済（訳） |
 | 意識のあらゆる形・流れ | ジェームズ『心理学原理』1890 第 9 章 | [psychclassics の第 9 章](http://psychclassics.yorku.ca/James/Principles/prin9.htm) | 本文照合済。第 9 章のほかの所は `pd/knowledge/research/william-james/README.md` §3 で照合済（sources §4-5。読み直したのは pp.224–225 だけ） |
 | 四つの意味と反省的思考 | デューイ『思考の方法（How We Think）』1910 第 1 章 | D. C. Heath 1910。[Internet Archive（Google の走査）](https://archive.org/details/howwethink03dewegoog) | 本文照合済 |
@@ -47,7 +47,7 @@ Gutenberg は 2026-11-25 にメンテナンス中で取れなかった。どれ�
 
 - 『テアイテトス』189e–190a（Jowett 訳 第 4 巻 p.252 あたり）：「I mean the conversation which the soul holds with herself in considering of anything.」訳：何かを考えるときに、魂が自分自身と交わす対話のことです。
   - 続けて：「the soul when thinking appears to me to be just talking—asking questions of herself and answering them, affirming and denying.」訳：考えているときの魂は、ただ話しているように私には見える。自分に問いを出し、それに答え、肯定し、否定している。決まって疑わなくなったところを、魂の「思い（opinion）」と呼ぶ（同じ段）。ソクラテスはこの段を「よく分からないことを話している」と前置きしている（「I speak of what I scarcely understand」）。
-- 『ソフィスト』263e：「what is called thought is the unuttered conversation of the soul with herself」訳：思考と呼ばれるものは、魂が自分自身と交わす、声に出さない対話である。唇を通って聞こえる流れが言葉で、思い（opinion）は「the end of thinking」（考えることの終わり）、と続く。
+- 『ソフィスト』263e：「what is called thought is the unuttered conversation of the soul with herself」訳：思考と呼ばれるものは、魂が自分自身と交わす、声に出さない対話である。唇を通って聞こえる流れが言葉で、思い（opinion）は「the end of thinking」（考えることの終わり）、と続く（264b）。
 
 ## 3. プラトン『国家』：仮設から下る思考と、原理へ上る知
 
@@ -67,7 +67,7 @@ Gutenberg は 2026-11-25 にメンテナンス中で取れなかった。どれ�
 
 ## 6. カント：表象を一つの意識の中で結ぶこと
 
-- 『プロレゴメナ』§22（Carus 訳 1902 pp.62–63）：「the business of the senses is to intuite—that of the understanding is to think. But thinking is uniting representations in one consciousness.」訳：感官の仕事は直観すること、悟性の仕事は考えること。そして考えるとは、表象を一つの意識の中で結ぶことである。続けて、表象を一つの意識の中で結ぶのは判断なので、「Thinking therefore is the same as judging」訳：考えることは、判断することと同じである。
+- 『プロレゴメナ』§22（Carus 訳 1902・1949 年の再刊本 pp.62–63）：「the business of the senses is to intuite—that of the understanding is to think. But thinking is uniting representations in one consciousness.」訳：感官の仕事は直観すること、悟性の仕事は考えること。そして考えるとは、表象を一つの意識の中で結ぶことである。続けて、表象を一つの意識の中で結ぶのは判断なので、「Thinking therefore is the same as judging」訳：考えることは、判断することと同じである。
 - 『純粋理性批判』A51/B75（Müller 訳 第 2 巻）：「Thoughts without contents are empty, intuitions without concepts are blind.」訳：内容の無い思考は空で、概念の無い直観は盲目である。二つの力は働きを取り替えられず、「The understanding cannot see, the senses cannot think」、結びついたときにだけ知ることが生まれる。だからといって、それぞれの持ち分を混ぜてよいわけではなく、注意深く分けて見分けなければならない、と続ける（同じ段）。
 - 同じ本 A126：悟性を、知ることの自発性・考える能力・概念や判断の能力と呼んできたが、「the faculty of rules」（規則の能力）と呼ぶのがその本質に近い。A299/B356：悟性を規則の能力としたのに対し、理性を「the faculty of principles」（原理の能力）と呼んで分ける。
 
@@ -88,7 +88,7 @@ Gutenberg は 2026-11-25 にメンテナンス中で取れなかった。どれ�
   4. 根拠を確かめる考え。反省的思考（reflective thought）：「Active, persistent, and careful consideration of any belief or supposed form of knowledge in the light of the grounds that support it, and the further conclusions to which it tends」（p.6）訳：信念や知識とされるものを、それを支える根拠と、そこから先に導かれる結論に照らして、能動的に、粘り強く、注意深く考えること。
 - 境目について：「There are, however, no sharp lines of demarcation between the various operations just outlined.」「the different modes of thinking blend insensibly into one another」（p.6）訳：並べた働きのあいだに、はっきりした境目は無い。考えることのいろいろな形は、気づかないうちに互いに溶け合っている。
 - 定義（pp.8–9）：「Thinking, for the purposes of this inquiry, is defined accordingly as that operation in which present facts suggest other facts (or truths) in such a way as to induce belief in the latter upon the ground or warrant of the former.」訳：この本では、考えることを、今ある事実が別の事実を示し、前者を根拠として後者を信じるように導く働き、と定める。例は、涼しくなった空気から雨を思うこと。雲に人の顔を思うのとは、示されたものを確かめようとするかで分かれる（pp.6–8）。
-- 考えることの起こりを困りごとに置く段と、仮説を思いつくことを推論の芯と呼ぶ段は、読み物「創造的思考とは」で照らしている（重ねて書かない）。
+- 考えることの起こりを困りごとに置く段と、解決の見込みを思いつくことを推論の芯と呼ぶ段は、読み物「創造的思考とは」で照らしている（重ねて書かない）。
 
 ## 9. 心理学の教科書：認知の一部としての思考
 
