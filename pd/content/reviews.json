@@ -782,6 +782,13 @@
         "date": "2026-12-02",
         "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "version": "1.045"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.055",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "looking-closer.html": [
@@ -1549,6 +1556,15 @@
         "date": "2026-12-02",
         "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "version": "1.015"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.026",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "base_version": "1.015"
       }
     ],
     "unsupported-ability-models.html": [
