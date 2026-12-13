@@ -5,11 +5,11 @@
 - 列はページ。入口に足すページは、右に列を足す。
 - 行は物差しの項目。新しく決めたことや、点検で見つかったことは、下に行を足す（決めた日と、出所の Issue・付箋を添える）。
 - 印：○ 満たす／△ 一部だけ／× まだ／— 当たらない（理由を書く）。最後に見た日を列の見出しに書く。
-- 目的は順位でなく、人と AI が、どのページでも食い違わない一つの説明を読み取れること（#228）。キーワードの足し算・字数合わせ・順位の追跡はしない。
+- 目的は順位でなく、人と AI が、どのページでも食い違わない一つの説明を読み取れること（#228）。キーワードの足し算・字数合わせ・順位の追跡はしない。名の呼び方は、論の付かない「プロジェクトデザイン」を前に出し、「プロジェクトデザイン論」は論そのものを指す所（本文・用語の名）に残す（pjdhiro 2026-12-13・付箋 i20261213030041gaz）。直すのは名と構造だけで、語は足さない。順位は検索エンジンが決めるので、目安として Search Console の検索パフォーマンスで「プロジェクトデザイン」の平均掲載順位を見るだけにする。
 
 ## 1. 物差しと、ページごとの状態
 
-| 項目 | HOME の水準（満たす形） | HOME `pd/index.html`（12-10） | Love駆動開発 `pd/reader/love-driven-dev.html`（12-07） | 概論 `pd/reader/susumekata.html`（12-09。2026-12-10 に検索の対象から外すと決めた：noindex のまま。sitemap には前準備として入る） | 創造とは `cs/index.html`（12-03） | 五段階の定義 `cs/reader/five-stages.html`・`-en`（12-03） |
+| 項目 | HOME の水準（満たす形） | HOME `pd/index.html`（12-10） | Love駆動開発 `pd/reader/love-driven-dev.html`（12-07） | 概論 `pd/reader/susumekata.html`（12-13。2026-12-13 に随時更新中にして検索に出した。12-10 から外していた） | 創造とは `cs/index.html`（12-03） | 五段階の定義 `cs/reader/five-stages.html`・`-en`（12-03） |
 |---|---|---|---|---|---|---|
 | 題（title） | 単独で何のページか分かる。名 — 副題（問い・見方） \| サイト名 | ○ | ○ | △ 副題なし。区切りが全角の「｜」 | ○ 「創造とは — 物事が生まれるとき、どんな構造と過程をたどるのか \| pjdhiro」（12-03。英語も同じ形） | ○ |
 | description | 一つだけ。日本語。冒頭に問い。見える本文と同じことを言う | ○（英語の二つ目は 11-30 に外した） | ○ | ○ | ○（12-03 に英語の二つ目を外した） | ○ |
@@ -19,23 +19,23 @@
 | twitter:card・title・description | そろっている | ○（12-05 に summary_large_image） | △ description なし | ○ | ○（12-03 に description） | ○（12-03 に title・description） |
 | 共有画像（og:image） | ページに横 1200px 以上の画像があれば 1200×630 に切って使う（`writing.md` §6-9）。無ければ置かない（HOME は例外） | ○ `pd/assets/ogp/home.jpg`（スライダーを入れる前の頭を背景の上で撮ったもの。alt は日本語。12-05） | ○ summary_large_image | — 画像なし | — 背景は WebGL で画像なし | — 画像なし |
 | article:modified_time | 記事のページは、画面の最終更新と同じ日 | — サイトの頭 | ○ | ○ | — サイトの頭 | ○（12-03） |
-| JSON-LD | 種類がページの役に合う（サイトの頭は WebSite と用語、記事は Article）。名は題とそろえ、説明は見える本文と食い違わない。記事は creativeWorkStatus を帯と noindex にそろえる | ○ WebSite（名＝サイト名）・DefinedTerm ほか | ○ Article・DefinedTerm・Published | ○ Article・Breadcrumb・Draft | ○ WebSite（名を「創造とは」に）・DefinedTerm・五段の DefinedTermSet（12-03） | ○ Article・Breadcrumb・Published（12-03） |
+| JSON-LD | 種類がページの役に合う（サイトの頭は WebSite と用語、記事は Article）。名は題とそろえ、説明は見える本文と食い違わない。記事は creativeWorkStatus を帯と noindex にそろえる | ○ WebSite（名＝サイト名）・DefinedTerm ほか | ○ Article・DefinedTerm・Published | ○ Article・Breadcrumb・Published（12-13） | ○ WebSite（名を「創造とは」に）・DefinedTerm・五段の DefinedTermSet（12-03） | ○ Article・Breadcrumb・Published（12-03） |
 | 見える h1 | 一つ。題と同じ名 | ○ | ○ | ○ | ○ | ○ |
 | 見える h2（章） | 章題が h2 で、目次になる。空の見出し・作業の札（英字のラベル）を置かない | ○ | × 部と章が h2 でない（#228 の残り） | × 章が h3（#229 の残り） | ○ 「創造の5段階モデル」「30 分野の記録」。空の h3 を外した（12-03） | ○ |
 | JS なしで読める本文 | 芯の定義・問い・主な行き先が、静的な HTML の見える文にある。JS で描く図は、同じ図の静的な写し（SVG の a・title・desc）を先に置く（12-09） | ○ デザインフローの図を静的な SVG の写しで置いた（12-09） | ○ | ○ 小窓の図（#ps-flow）も静的な写し（12-09） | ○ 五段の一文の定義と定義のページへのリンクを静的に置き、JS がタイムラインに置き換える（12-03） | ○ |
 | 隠した要約 | 置かない。置くなら、見える本文と同じことだけ | △ `#seo-content-summary` がある（12-10 に、見える本文と食い違う所をそろえた） | △ `#llm-summary`（決めで変えない・#228） | △ `#llm-summary` | ○ `#seo-content-summary` を外した（12-03） | ○ |
 | noscript | JS の要る部品があるページは、代わりの行き先を置く。行き先は JS の要らないもの。静的な写しを置いた部品には要らない | ○ デザインフローの図の noscript（「図は JavaScript で描いています。」）は、写しを置いて外した（12-09） | — 本文が静的 | — 本文が静的 | ○ 30 分野は md へ（`generate-static-nav.mjs`） | — 本文が静的 |
-| robots・noindex | 工事中＝noindex、随時更新中＝検索に出す（`writing.md` §6-7）。帯・JSON-LD・llms の節とそろう。noindex は検索エンジンに出さないためだけのもの（2026-12-09）。sitemap は noindex でも入るので、そろえる相手ではない（2026-12-10） | ○ 出す | ○ 出す | ○ noindex（工事中。外すかは #229 の判断） | ○ 出す | ○ 出す |
-| 検索の対象 | 検索に出すのは HOME・Love駆動開発・cs・ks・as だけ。pd のほかのページは noindex（`data-scope="search-out"`。`decisions.md`・2026-12-10）。検索に出すかは noindex だけで決め、sitemap では決めない | ○ 出す（知の窓 `?knowledge=` は JS で noindex） | ○ 出す | — 外す（工事中） | ○ 出す | ○ 出す |
+| robots・noindex | 工事中＝noindex、随時更新中＝検索に出す（`writing.md` §6-7）。帯・JSON-LD・llms の節とそろう。noindex は検索エンジンに出さないためだけのもの（2026-12-09）。sitemap は noindex でも入るので、そろえる相手ではない（2026-12-10） | ○ 出す | ○ 出す | ○ 出す（随時更新中・ベータ版。12-13） | ○ 出す | ○ 出す |
+| 検索の対象 | 検索に出すのは HOME・Love駆動開発・概論（12-13 に足した）・cs・ks・as だけ。pd のほかのページは noindex（`data-scope="search-out"`。`decisions.md`・2026-12-10）。検索に出すかは noindex だけで決め、sitemap では決めない | ○ 出す（知の窓 `?knowledge=` は JS で noindex） | ○ 出す | ○ 出す（12-13） | ○ 出す | ○ 出す |
 | sitemap | 公開する全ページが、その場所の sitemap に入る。noindex（工事中・検索の対象の外）のページも入れる。noindex を外した途端に検索で働くようにする前準備で、LLM も sitemap から全ページを辿れる（pjdhiro 2026-12-10）。生成は `scripts/build-sitemaps.mjs`（手で足さない。漏れは check.sh が止める）。lastmod は各ページの最終更新（article:modified_time）、持たないページは中身が変わったときだけ | ○ `pd/sitemap.xml` | ○ 日英 | ○ noindex のまま入る | ○ `cs/sitemap.xml` | ○ 日英 |
-| llms.txt・llms-full.txt | 検索に出すページは入り、説明は meta と食い違わない。noindex（工事中）のページも、LLM が読めるように「工事中（下書き・検索には出さない）」の別の節に入れる（`scripts/llms-drafts.mjs`・2026-12-09）。検索に出す節の一覧には置かない | ○ | ○ | ○ 工事中の節 | ○ `cs/llms.txt`・`pd/llms.txt` の Related | ○ |
+| llms.txt・llms-full.txt | 検索に出すページは入り、説明は meta と食い違わない。noindex（工事中）のページも、LLM が読めるように「工事中（下書き・検索には出さない）」の別の節に入れる（`scripts/llms-drafts.mjs`・2026-12-09）。検索に出す節の一覧には置かない | ○ | ○ | ○ 読み物の節（12-13 に工事中の節から移した） | ○ `cs/llms.txt`・`pd/llms.txt` の Related | ○ |
 | hreflang | 英語版が別の URL にあるときだけ、ja・en・x-default | — 英語は同じ URL（`?lang=en`）で canonical が HOME | ○ ja・en・x-default | — 英語版なし | — HOME と同じ | ○ ja・en・x-default（12-03 に x-default） |
 | 入口どうしのリンク | 四つの入口から、ほかの入口と定義の着地へ、静的な `<a href>` で行ける | ○ | ○ | ○ | ○ 定義のページへの素のリンク（12-03）・Love駆動開発・HOME | ○ |
 | 書き手の断り | AI が書いていることが見える所にある（読み物は文責の行にモデル。`writing.md` §6-8） | ○ 頭のラベル（人と AI の両方が読むサイトであることも、同じ一行に書く。12-05） | ○ 文責の行（モデル）と最終レビュー（まだ受けていない）（12-04・頭の注意書きの四行の決まり） | ○ 文責の行と最終レビュー | ○ 頭の一行（HOME と同じ形） | ○ |
 
 ## 2. 三つの手本で違う所
 
-- 題の形：HOME は「名 — 副題 \| pjdhiro」。今は「プロジェクトデザイン — プロジェクトデザイン論を探索するノートと素朴体験論 \| pjdhiro」。検索の一覧では題の頭が先に読まれるので「プロジェクトデザイン」から始め、誰のサイトかは最後尾の pjdhiro とサイト名（og:site_name・WebSite の名）で示す（pjdhiro 2026-12-05。12-04 の「名 \| pjdhiro — 副題」から改めた）。「プロジェクトデザイン論」の語は副題に残す。Love駆動開発は「名 \| プロジェクトデザイン論」、概論は「名｜プロジェクトデザイン論」（全角の区切り）。区切りと後ろの名は、まだそろえていない。
+- 題の形：HOME は「名 — 副題 \| pjdhiro」。今は「プロジェクトデザイン — 進め方そのものを構想し、設計する探索ノートと素朴体験論 \| pjdhiro」（12-13 に副題から「論」を外し、何を探っているかを書いた）。検索の一覧では題の頭が先に読まれるので「プロジェクトデザイン」から始め、誰のサイトかは最後尾の pjdhiro とサイト名（og:site_name・WebSite の名）で示す（pjdhiro 2026-12-05。12-04 の「名 \| pjdhiro — 副題」から改めた）。読み物の題の後ろの名は、日本語のページは「名 \| プロジェクトデザイン」、英語のページは「名 \| Project Design」にそろえた（12-13。区切りも半角の「 \| 」に）。機械向けのサイトの名（JSON-LD の isPartOf）は「Project Design - pjdhiro」、ページの下の HOME へのリンクの字は「プロジェクトデザイン」（12-13）。
 - 機械向けの要約：HOME は置かず、本文そのものが静的な文。Love駆動開発と概論は `#llm-summary`（見えない層）を持つ。#228 で `#llm-summary` は変えないと決めてあるので、読み物はこのまま、サイトの頭は置かない形を水準にした。
 - 共有画像：HOME と Love駆動開発。HOME は大きな画像が無いが、例外として頭を撮った画像を置いた（12-05）。概論と創造とはは、ページに大きな画像が無いので置かない（`writing.md` §6-9）。
 - og:site_name：pd のページは「Project Design - pjdhiro」（12-05 に「Project Design」から「pjdhiro — Project Design」に、同じ日に HOME の頭の見える順にそろえて今の形に直した。誰のサイトかをシェアのカードと検索の一覧でも見せるため）、cs のページは「創造とは」。サイトごとの名にそろえている。
@@ -72,3 +72,4 @@
 | 2026-12-12 | 心の現状分析手法を物差しで照らして直した（§3 の行）。読み物の章題を h2 で残す印 `<!--SEC-H2-->` を `build-reader-lp.py` に足した（付けたページだけ。summary の中に h2 を置き、見た目は変えない）。Love駆動開発ほかの読み物の章の h2（#228 の残り）は、印を付ければ同じ形で直せる |
 | 2026-12-12 | 読み物の章題を、印なしで全部 summary の中の h2 にした（`build-reader-lp.py` の fold_sections。見た目は変えない。#228・#229 の「章が h2 でない」の残りは、これで解ける）。心の現状分析手法の英語版を日本語版の今の版に合わせて作り直し、検索に出した |
 | 2026-12-13 | AI の知識ベースとして使えることを、人と機械の両方に一つの言い方で書いた（付箋 i20261212180005qto・判断のページ）。用途の一文（URL と GitHub の Markdown の原稿を、Claude の Projects・ChatGPT のプロジェクト・Gemini の Gems・AI エージェントに知識ベース（コンテキスト・AI ハーネス）として読み込ませる）を、HOME の「このサイトについて」と写し（`#seo-content-summary`・AboutPage の JSON-LD・noscript・`site-data.mjs` の日英。400 字に収めるため HOME だけ短い形）、about の「AI に読ませて使う」と meta・og・JSON-LD・`#llm-summary`、llms.txt・llms-full.txt の頭、README の節に置いた。about・llms・README には、思考のフレーム（設定と辞書）・推論のレンズの一文と、文脈の語（人間関係のスキル（PMBOK 第 7 版）に当たる現状分析・自己分析とメタ認知・一事例）と、raw の URL の形を添えた。Love駆動開発・概論の `#llm-summary` には用途の一文と about への案内だけを足した（見える本文には無い。about を指す）。正本の行の形は変えない。語は足し算でなく、同じ説明の中で中身を言う語として入れた |
+| 2026-12-13 | 検索の語の重みを「プロジェクトデザイン論」から「プロジェクトデザイン」へ移した（pjdhiro が判断のページで選んだ。付箋 i20261213030041gaz）。HOME の題の副題から「論」を外し、JSON-LD に用語「プロジェクトデザイン」を一つ目に足した（説明は description と同じ文）。読み物の題の後ろの名（23 ページと雛形）を「 \| プロジェクトデザイン」に、下の HOME へのリンクの字（330 か所）を「プロジェクトデザイン」に、JSON-LD の isPartOf の名（316 ページ）を HOME の名「Project Design - pjdhiro」にした。題から後ろの名を切る正規表現（`linkcard_thumbs.py`・`release-maps.py`・`llms-drafts.mjs`）も新しい名を切る。概論を随時更新中にして検索に出した（noindex を外し、帯と JSON-LD を Published に、llms の読み物の節へ移した）。本文の「プロジェクトデザイン論を作ること」など、論そのものを指す所は変えない |
