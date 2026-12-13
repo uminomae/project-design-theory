@@ -547,6 +547,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.004"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.013",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "base_version": "1.004"
       }
     ],
     "gravity-well.html": [
