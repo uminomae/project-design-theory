@@ -1572,6 +1572,15 @@
         "version": "1.029"
       }
     ],
+    "thomson-heat-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "three-and-seven.html": [
       {
         "kind": "ai",
