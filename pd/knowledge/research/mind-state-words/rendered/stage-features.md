@@ -145,7 +145,7 @@
 
 - **規則や正しさ**
     - <span class="sf-item" id="sf-conf-boat"><span class="sf-no">13</span><b>波風を立てない</b>　この段階の人は、ふつう、しきたりを守り、波風を立てないようにする（p.31）</span>
-    - <span class="sf-item" id="sf-conf-rules"><span class="sf-no">14</span><b>規則を問わずに従う</b>　規則を取り込み、問わずに従う。正しいか間違いかの二つに分ける（p.32）</span>
+    - <span class="sf-item" id="sf-conf-rules"><span class="sf-no">14</span><b>規則を問わずに従う</b>　規則を自分の内に取り込み始め、問わずに従う。正しいか間違いかの二つに分ける（p.32）</span>
     - <span class="sf-item" id="sf-conf-appear"><span class="sf-no">15</span><b>服装や話し方で判断する</b>　人は、服装や話し方や作法で判断される。身なりの整い、外見、家や職場の清潔さに、大きな気を配る（p.32）</span>
     - <span class="sf-item" id="sf-conf-rules-2"><span class="sf-no">16</span><b>自分たちのやり方が正しい</b>　自分たちのやり方を正しいと見る（p.34）</span>
     - <span class="sf-item" id="sf-conf-instr"><span class="sf-no">17</span><b>はっきりした指示を好む</b>　自分で始める自由より、はっきりした指示や助言や導きを好む（p.34）</span>
@@ -172,7 +172,7 @@
 <div class="sf-aspect" id="sf-conformist-defense" data-peek-title="順応 › 防衛">
 
 - **防衛**
-    - <span class="sf-item" id="sf-conf-def"><span class="sf-no">23</span><b>投影と取り入れ・否認</b>　主な対処は、投影と取り入れ。問題には、否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤を避ける（pp.33–34）</span>
+    - <span class="sf-item" id="sf-conf-def"><span class="sf-no">23</span><b>投影と取り入れ・否認</b>　主な対処は、投影と取り入れ。問題には、否認し、言い換え、良い面だけを見る。困ったら上の人に尋ねる。葛藤には、まだ気づかないか、気づいても脅かすものとして避ける（pp.33–34）</span>
 
 </div>
 
@@ -333,9 +333,9 @@
 <div class="sf-aspect" id="sf-pluralist-other" data-peek-title="多元 › 自分と他人">
 
 - **自分と他人**
-    - <span class="sf-item" id="sf-pl-oth-2"><span class="sf-no">1</span><b>場面によって違うふるまい</b>　人が場面によって違ってふるまうことを見る（p.57）</span>
+    - <span class="sf-item" id="sf-pl-oth-2"><span class="sf-no">1</span><b>場面によって違うふるまい</b>　（個人主義の形）人が場面によって違ってふるまうことを見る（p.57）</span>
     - <span class="sf-item" id="sf-pl-process"><span class="sf-no">2</span><b>成果から過程と関係へ</b>　この段階の個人主義の現れ方では、関心は、成果から、過程と関係へ移る（p.57）</span>
-    - <span class="sf-item" id="sf-pl-oth-3"><span class="sf-no">3</span><b>裁くことが少なくなる</b>　人を裁くことが少なくなる（p.58）</span>
+    - <span class="sf-item" id="sf-pl-oth-3"><span class="sf-no">3</span><b>裁くことが少なくなる</b>　（個人主義の形）人を裁くことが少なくなる（p.58）</span>
     - <span class="sf-item" id="sf-pl-oth-4"><span class="sf-no">4</span><b>自分の見方も解釈の一つ</b>　自分の見方も解釈の一つと知り、人に押しつけたくない。多元が多い集団では、どの声にも場を作ることが多い。一方で、近しい人にも自分のようになってほしいと願う（p.59）</span>
     - <span class="sf-item" id="sf-pl-diff"><span class="sf-no">5</span><b>違いそのものが関心の中心</b>　違いそのものが関心の中心になり、合意した目標に届くために違いを「まとめる」ことで脇へ置く、ということをしなくなる（p.59）</span>
     - <span class="sf-item" id="sf-pl-oth-5"><span class="sf-no">6</span><b>共感し、受け容れる力が増す</b>　自分に触れ、内省する力が大きく高まることで、人に共感する力と、違う考えやふるまいを受け容れる力が増す（p.60）</span>
@@ -573,7 +573,7 @@
 <div class="sf-aspect" id="sf-unitive-other" data-peek-title="ユニティブ › 自分と他人">
 
 - **自分と他人**
-    - <span class="sf-item" id="sf-un-oth-1"><span class="sf-no">1</span><b>開いた境</b>　開いた境を持ち、それまでのどの意味づけも、思いやりと平静をもって見届ける。つながっている感じと、自分が別で独自である感じが、過度に張りつめずに経験される。相手の本質を尊び、相手が違っていることを求めない（p.87）</span>
+    - <span class="sf-item" id="sf-un-oth-1"><span class="sf-no">1</span><b>開いた境</b>　開いた境を持ち、それまでのどの意味づけも、思いやりと平静をもって見届ける。つながっている感じと、自分が別で独自である感じが、過度に張りつめずに経験される。相手の本質を尊び、相手に、今と違う人であることを求めない（p.87）</span>
     - <span class="sf-item" id="sf-un-oth-2"><span class="sf-no">2</span><b>求めない濃い関係</b>　発達や年齢に関わりなく、人と、求めない濃い関係を持つ（p.88）</span>
     - <span class="sf-item" id="sf-un-aloof"><span class="sf-no">3</span><b>超然として見える</b>　とくに専門家・達成者の段階の人からは、人々に共通する目標や関心に十分に関わらず、超然としているように見えることがある（p.88）</span>
     - <span class="sf-item" id="sf-un-catalyst"><span class="sf-no">4</span><b>人の生の触媒</b>　批判する人には見えにくいが、ユニティブの大人は、人の生を形づくる触媒として働くことが多い（p.88）</span>

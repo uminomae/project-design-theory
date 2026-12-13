@@ -84,7 +84,7 @@
 <!--CP:research-->
 <!--OPEN-->
 
-<a id="cs-experiment"></a>ショウとネイヴは、事前登録した三つの実験で、AI の答えを受け取るときの人の推論を測りました。
+<a id="cs-experiment"></a>ショウとネイヴは、事前登録した三つの実験で、AI の答えを受け取るときの人の推論を測りました。参加者が解いたのは、直感で答えると誤りやすい七つの問い（認知反射テストを改めたもの）です。AI は、問いごとに、正しい答えか、言い切った形の直感の誤りかを返すように、実験の側で分けてありました。
 
 - 事前登録した三つの実験（試行を合わせた分析で 1,372 人。実験 1 の補助のオンライン標本 81 人を含む）では、参加者が AI に尋ね、AI が誤った答えを返した試行の 73.2% で、参加者がその誤りに従った
 - AI を使えた参加者は、AI の答えの半ばほどが誤っていても、使えない比較の参加者より自信が高く出た
@@ -132,14 +132,14 @@
 <!--CP:facets-->
 <!--OPEN-->
 
-<a id="cs-object"></a>ここからは、Claude が当ててみた仮説です。AI の出力の一部を、眺められるもの（客体）として扱えないまま、それに動かされて使っている形として、認知の降伏を読んでみます（キーガンの語では、これを主体として持つ、と言います。ふつうの日本語の「主体的」とは向きが逆です）。
+<a id="cs-object"></a>ここからは、Claude が当ててみた仮説です。AI の出力の一部を、眺められるもの（客体）として扱えないまま、それに動かされて使っている形として、認知の降伏を読んでみます（キーガンの語では、出力が主体になっている形です。キーガンは、客体は人が「持つ」もので、主体は人がそれで「ある」もの、と書いています。ふつうの日本語の「主体的」とは向きが逆です）。
 
 ### 主体と客体を、出力に借りると
 
 キーガンの主体と客体は、何年もかけて組み替わる心の形についての見方で、一回ごとの出力の受け取り方を書いたものではありません。ここでは、その見方を、短い時間の受け取り方に借ります。すると、AI の出力との関わり方には、二つの面がありそうです。
 
 - 客体として持つ面：出力を眺め、振り返り、扱える
-- 主体として持つ面：出力と一体になって、それに動かされる
+- 主体になっている面：出力と一体になって、それに動かされる
 
 キーガンは、一体になっているものには責任を持てない、と書いています。
 
@@ -155,7 +155,7 @@
 
 ### 出力は、自分を眺める鏡にもなるのか
 
-同じ出力を、自分を眺める鏡としても使えるのかもしれません。読み物「[Vibe to Code](vibe-to-code.html#vc-mirror)」が引いた論文は、AI を確率の鏡と呼んでいました。AI は共感せず、言葉を字面どおりに受け取り、確率で解釈した結果を返すので、使う人は自分の言葉の曖昧さに向き合わされる、という意味です。
+同じ出力を、自分を眺める鏡としても使えるのかもしれません。読み物「[Vibe to Code](vibe-to-code.html#vc-mirror)」が引いた論文は、AI を確率の鏡と呼んでいました。AI は共感せず、言葉を字面どおりに受け取り、確率で解釈した結果を返すので、使う人は自分の言葉の曖昧さに向き合わされる、という意味です。ただし、論文が調べたのは五人のデザイナーで、課題の基本の概念が AI とそろわなかった一人では、この働きは起きませんでした。
 
 - 鏡として向き合うと、AI の出力は、自分を眺めるための客体になるのかもしれない
 - 道具として使うことと、鏡として使うことは、一回の使い方の中で重なっているのかもしれない
@@ -163,7 +163,7 @@
 
 <details><summary>出典</summary>
 
-出典：Kegan (2000)「What "form" transforms? A constructive-developmental approach to transformative learning」Mezirow 編『Learning as Transformation』Jossey-Bass（Illeris 編『Contemporary Theories of Learning』Routledge, 2009 の第 3 章への再録で確認。再録は少し縮めた版。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)〔2025-01-21〕。主体と客体は p.45。2000 年の初出の頁は確かめていない）。認知の降伏の書誌は、章「認知の降伏という語は、どこから来たか」の出典にあります。
+出典：Kegan (2000)「What "form" transforms? A constructive-developmental approach to transformative learning」Mezirow 編『Learning as Transformation』Jossey-Bass（Illeris 編『Contemporary Theories of Learning』Routledge, 2009 の第 3 章への再録で確認。再録は少し縮めた版。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)〔2025-01-21〕。主体と客体は p.45。2000 年の初出の頁は確かめていない）。確率の鏡と、それが働く条件は、Sato, D. (2026)「Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study」Jxiv（[DOI](https://doi.org/10.51094/jxiv.5731)。第 2 版の PDF の本文で確認。§6.1、pp.47–48）。認知の降伏の書誌は、章「認知の降伏という語は、どこから来たか」の出典にあります。
 
 </details>
 
@@ -198,7 +198,7 @@ pjdhiro は、この感覚に覚えがあるそうです。AI が書く文章は
 <!--OPEN-->
 
 - AI の出力のどこが眺められ、どこに動かされているかは、何で変わるのか。
-- 認知の降伏の帯を下へ流れていくことは、どんなときに起き、どんなときに戻るのか。
+- AI への任せ方の帯を下へ流れていくことは、どんなときに起き、どんなときに戻るのか。
 - 認知の降伏を、創造の五つの段の一つの過程として見られるのか。
 
 ## このページの作り方
