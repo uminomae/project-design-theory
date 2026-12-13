@@ -462,7 +462,7 @@ Sources: Kuoan, *Shiniu tu song* [Verses on the Ten Oxherding Pictures] (with th
 
 <!--OPEN-->
 
-<a id="ldd-math"></a>Seen from the viewpoint of mathematics, how does the view of this reader look? Where, in the first place, was the shape that remains after something is repeated? If one goes back one step from the shape that remained, is the way it came decided as one? And is the driving source in the depths of what remained, turning without diverging? pjdhiro sees that these questions need the square root (root) of mathematics, which writes down the single step of going back one step. This chapter thinks about these three questions with the mathematics of repeating the same formula.
+<a id="ldd-math"></a>Seen from the viewpoint of mathematics, how does the view of this reader look? Where, in the first place, was the shape that remains after something is repeated? If one goes back one step from the shape that remained, is the way it came decided as one? And is the driving source in the depths of what remained, turning without diverging? pjdhiro sees that these questions need the square root (root) of mathematics, which writes down the single step of going back one step.
 
 Mathematics gives the impression that when you put a number into a formula, the answer is decided as one. There were mathematicians who studied how a point moves when the same formula is applied again and again. In France, Fatou and Julia studied this problem deeply after the interruption caused by the First World War. Julia, after being badly wounded in the war, received the Grand Prize in mathematics of the Paris Academy of Sciences in 1918 for this research.
 
