@@ -4,8 +4,7 @@
 
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">In short</span>
 <p>You throw a question at an AI and widen your thinking from what comes back. In Japanese this is called AI kabeuchi, hitting a ball against a wall. This page is one example of using it to research and to come to know things, cut out from how pjdhiro has been building this site.</p>
-<p>At its core is a stance: do not ask the AI's answers to be right in full. If they are 60 percent right, they can serve as scaffolding for widening your thinking. What misses is cut back against the original sources, and the gaps are written down for next time.</p>
-<p>Please read it as one case, not as a recommended method.</p>
+<p>At its core is a stance: do not ask the AI's answers to be right in full. If they are 60 percent right, they can serve as scaffolding for widening your thinking.</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -43,7 +42,7 @@ The use is less in polishing text than in researching and coming to know things.
 
 ("[How the collaboration with AI proceeds](ai-collab-en.html)")
 
-What is sought here is less the right answer itself than clues for where to widen one's thinking. The page "How the collaboration with AI proceeds" puts this stance as follows: Claude sometimes makes mistakes, but because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors.
+What is sought here is less the right answer itself than clues for where to widen one's thinking.
 
 ## Papers as scaffolding for viewpoints, not as argument
 
@@ -55,13 +54,13 @@ What is sought here is less the right answer itself than clues for where to wide
 
 ("[How the collaboration with AI proceeds](ai-collab-en.html)")
 
-So that this can be left to the reader, the sources carry links to the originals. Readers need not take the AI's answer as it is; they can follow it to the original and check.
+So that this can be left to the reader, the sources carry links to the originals, so that the AI's answer can be followed to the original and checked.
 
 ## What to do with the 40 percent that misses
 
 <!--OPEN-->
 
-<a id="kb-miss"></a>Here are three ways of handling it, cut out from how this site is made.
+<a id="kb-miss"></a>
 
 ### Cut back against the originals
 
@@ -69,7 +68,13 @@ So that this can be left to the reader, the sources carry links to the originals
 
 In the language of LLMs, a framework with no grounding in the originals is a plausible but unsupported output, what is called a hallucination. This is the work of checking it against an outside source of information, the cited sources. In information-processing terms, it is close to input validation: matching imported data against the master ledger and discarding records the ledger does not have.
 
-On this site too, Claude once wrote frameworks with plausible names such as "five pillars" and "a four-layer model", and those with no grounding in the originals were removed ("[Cut back against the originals](love-trajectory.html#lt-cut)", in Japanese).
+On this site too, there is a case of removing frameworks with plausible names.
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-trajectory.html#lt-cut" hreflang="ja">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable: cutting back what AI had inflated against the originals (in Japanese)</span><span class="reader-linkcard__sub">How frameworks such as "five pillars" and "a four-layer model" were checked against the originals and removed.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html#lt-cut</span></span>
+</a>
+</div>
 
 The current rules for research are in this site's "[How to research and check against the originals](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md)" (in Japanese).
 
@@ -115,11 +120,11 @@ A reading that sets this beside how this site is made is on another page (in Jap
 </a>
 </div>
 
-## When it holds, and where it does not fit
+## The conditions for this stance to work
 
 <!--OPEN-->
 
-<a id="kb-limits"></a>This stance seems to need a few conditions to work. What follows is Claude's reading of this site's material.
+<a id="kb-limits"></a>What follows is Claude's reading of this site's material.
 
 - **Use it at the widening stage**: 60 percent is enough at the stage of widening one's thinking. Deciding what to adopt or drop, and whether to publish, is done on this site by pjdhiro (the absolute principles in [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md)). It is not a stance of settling the deciding stage at 60 percent too.
 - **Keep the path to the originals open**: readers can tell the missing 40 percent apart only when they can follow the sources to the originals.
