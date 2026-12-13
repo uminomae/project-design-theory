@@ -535,6 +535,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "middle-voice.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-13",
+        "commit": "0217e693eba038d4d8ce042fb8c7ff81119bd1fb",
+        "version": "1.018",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "mind-state-words.html": [
       {
         "kind": "ai",
@@ -806,6 +815,15 @@
         "version": "1.023"
       }
     ],
+    "shelf-number.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-13",
+        "commit": "0217e693eba038d4d8ce042fb8c7ff81119bd1fb",
+        "version": "1.013",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "shikan.html": [
       {
         "kind": "ai",
@@ -813,6 +831,15 @@
         "date": "2026-12-02",
         "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "version": "1.003"
+      }
+    ],
+    "site-evaluation.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-13",
+        "commit": "0217e693eba038d4d8ce042fb8c7ff81119bd1fb",
+        "version": "1.016",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "society-stages.html": [
