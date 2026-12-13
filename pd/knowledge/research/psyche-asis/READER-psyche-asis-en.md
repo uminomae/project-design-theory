@@ -362,7 +362,7 @@ Do not give the other person labels such as a personality type or a solution. As
 2. **A hypothesis that separates inside and outside**: separate the holes to protect and the tolerance (internal factors) from the pressure of the environment (external factors), and infer which way the same words are likely to be taken
 3. **A held step**: writing guesses as guesses, look for the next step together
 
-The page also says that acceptance, inclusion and empathy often work better than analysis and interpretation (the chapter on matching).
+The page also says that acceptance, inclusion and empathy often seem to work better than analysis and interpretation (the chapter on matching).
 
 ### Separate the person's words from the AI's explanation
 
