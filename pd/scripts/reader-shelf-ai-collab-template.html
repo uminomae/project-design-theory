@@ -5,15 +5,15 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 「AI 協働のやり方」の記事を束ねるガイド（2026-12-13）。検索に出す（随時更新中）。note に貼った記事から、カテゴリで絞った状態の URL（?cat=…）でこのページへ動線を引く
-  - カードは正本に書かない。並べる記事とカテゴリは knowledge/research/reader-shelves/ai-collab-articles.json、題・説明・日付は記事の HTML から scripts/article_cards_markup.py が組む。絞り込み・並べ替え・語の検索と URL の状態は src/article-cards.js
+  - 「AI 協働のやり方」のノートを束ねるガイド（2026-12-13）。検索に出す（随時更新中）。note に貼ったノートから、カテゴリで絞った状態の URL（?cat=…）でこのページへ動線を引く
+  - カードは正本に書かない。並べるノートとカテゴリは knowledge/research/reader-shelves/ai-collab-articles.json、題・説明・日付はノートの HTML から scripts/article_cards_markup.py が組む。絞り込み・並べ替え・語の検索と URL の状態は src/article-cards.js
   - 英語版 reader/shelf-ai-collab-en.html と hreflang で結ぶ
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  この文書は「AI 協働のやり方」の記事を束ねるガイドです。記事のカードを並べたページで、本文の主張はありません。カードの題・説明・日付は、各記事の HTML（h1・meta description・公開日・更新日）から生成しています。
+  この文書は「AI 協働のやり方」のノートを束ねるガイドです。ノートのカードを並べたページで、本文の主張はありません。カードの題・説明・日付は、各ノートの HTML（h1・meta description・公開日・更新日）から生成しています。
   文責は Claude。
   ============================================================================
 -->
@@ -33,21 +33,21 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI 協働のやり方：AI 壁打ちほか、調べること・知ることに AI を使う記事の一覧 | プロジェクトデザイン</title>
+    <title>AI 協働のやり方：AI 壁打ちほか、調べること・知ることに AI を使うノートの一覧 | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html">
     <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html">
     <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html">
     <link rel="alternate" hreflang="x-default" href="https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="AI を使って調べたり考えたりするやり方を書いた記事の一覧です。カテゴリ（AI 壁打ちほか）で絞り込み、言葉で探し、並べ替えられます。">
+    <meta name="description" content="AI を使って調べたり考えたりするやり方を書いたノートの一覧です。カテゴリ（AI 壁打ちほか）で絞り込み、言葉で探し、並べ替えられます。">
     <meta property="og:title" content="AI 協働のやり方">
-    <meta property="og:description" content="AI を使って調べたり考えたりするやり方を書いた記事の一覧です。カテゴリ（AI 壁打ちほか）で絞り込み、言葉で探し、並べ替えられます。">
+    <meta property="og:description" content="AI を使って調べたり考えたりするやり方を書いたノートの一覧です。カテゴリ（AI 壁打ちほか）で絞り込み、言葉で探し、並べ替えられます。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="AI 協働のやり方">
-    <meta name="twitter:description" content="AI を使って調べたり考えたりするやり方を書いた記事の一覧です。カテゴリ（AI 壁打ちほか）で絞り込み、言葉で探し、並べ替えられます。">
+    <meta name="twitter:description" content="AI を使って調べたり考えたりするやり方を書いたノートの一覧です。カテゴリ（AI 壁打ちほか）で絞り込み、言葉で探し、並べ替えられます。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-13">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -65,7 +65,7 @@
         {
           "@type": "CollectionPage",
           "headline": "AI 協働のやり方",
-          "description": "AI を使って調べたり考えたりするやり方を書いた記事の一覧です。カテゴリ（AI 壁打ちほか）で絞り込み、言葉で探し、並べ替えられます。",
+          "description": "AI を使って調べたり考えたりするやり方を書いたノートの一覧です。カテゴリ（AI 壁打ちほか）で絞り込み、言葉で探し、並べ替えられます。",
           "keywords": "AI 協働, AI 協働 やり方, AI 壁打ち, AI 壁打ち やり方, 知の探索, Claude, ChatGPT",
           "url": "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
@@ -90,7 +90,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「AI 協働のやり方」の記事を束ねるガイドのページです（随時更新中・ベータ版）。AI を使って調べたり考えたりするやり方を書いた記事を、カードで並べています。カテゴリ（今は AI 壁打ち）で絞れ、絞った状態は URL のクエリ（cat・sort・q。例：shelf-ai-collab.html?cat=ai-kabeuchi&amp;sort=new）に載ります。カードの題・説明は各記事の冒頭のものです。</p>
+        <p>これは「AI 協働のやり方」のノートを束ねるガイドのページです（随時更新中・ベータ版）。AI を使って調べたり考えたりするやり方を書いたノートを、カードで並べています。カテゴリ（今は AI 壁打ち）で絞れ、絞った状態は URL のクエリ（cat・sort・q。例：shelf-ai-collab.html?cat=ai-kabeuchi&amp;sort=new）に載ります。カードの題・説明は各ノートの冒頭のものです。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -100,7 +100,7 @@
                 <!--LAST-REVIEW--><br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/reader-shelves/READER-shelf-ai-collab.md">GitHub の原稿</a><br>
-                注記：カードの題と説明は、各記事の題と冒頭の説明をそのまま並べています。
+                注記：カードの題と説明は、各ノートの題と冒頭の説明をそのまま並べています。
             </div>
             <header class="reader-hero">
                 <h1>AI 協働のやり方</h1>

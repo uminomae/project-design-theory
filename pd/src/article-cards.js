@@ -1,10 +1,10 @@
-/* article-cards.js — 記事を束ねるガイドページ（reader/shelf-ai-collab.html・-en.html）の、カードの絞り込み・並べ替え・語の検索。
+/* article-cards.js — ノートを束ねるガイドページ（reader/shelf-ai-collab.html・-en.html）の、カードの絞り込み・並べ替え・語の検索。
    カードと操作の部品は pd/scripts/article_cards_markup.py が静的な HTML に組む。JS が無くても、カードは静的なリンクとして読める。
    状態は URL のクエリに載せ、その状態のままリンクを貼れるようにする（pjdhiro 2026-12-13）：
      cat  … カテゴリの id（例 ai-kabeuchi）。無ければすべて
-     sort … new（新しい順・既定）・old（古い順）・updated（更新の新しい順）・title（題の順）
+     sort … updated（更新の新しい順・既定。ノートは書き直し続けるため）・new（公開の新しい順）・old（公開の古い順）・title（題の順）
      q    … 語。空白で区切った語の全部を、題と説明に含むカードだけを出す
-   例：shelf-ai-collab.html?cat=ai-kabeuchi&sort=new */
+   例：shelf-ai-collab.html?cat=ai-kabeuchi&sort=old */
 (function () {
     "use strict";
     var shelf = document.querySelector("[data-ac-shelf]");
@@ -33,10 +33,10 @@
     function read() {
         var p = new URLSearchParams(location.search);
         var cat = p.get("cat") || "";
-        var sort = p.get("sort") || "new";
+        var sort = p.get("sort") || "updated";
         return {
             cat: cats.indexOf(cat) >= 0 ? cat : "",
-            sort: SORTS.indexOf(sort) >= 0 ? sort : "new",
+            sort: SORTS.indexOf(sort) >= 0 ? sort : "updated",
             q: p.get("q") || ""
         };
     }
@@ -47,7 +47,7 @@
         var p = new URLSearchParams(location.search);
         ["cat", "sort", "q"].forEach(function (k) { p.delete(k); });
         if (s.cat) p.set("cat", s.cat);
-        if (s.sort !== "new") p.set("sort", s.sort);
+        if (s.sort !== "updated") p.set("sort", s.sort);
         if (s.q.trim()) p.set("q", s.q.trim());
         var qs = p.toString();
         return location.pathname + (qs ? "?" + qs : "") + location.hash;
@@ -96,7 +96,7 @@
     qInput.addEventListener("input", function () { set({ q: qInput.value }, false); });
     form.addEventListener("submit", function (ev) { ev.preventDefault(); });
     shelf.querySelector("[data-ac-reset]").addEventListener("click", function () {
-        set({ cat: "", sort: "new", q: "" }, true);
+        set({ cat: "", sort: "updated", q: "" }, true);
     });
     var copyBtn = shelf.querySelector("[data-ac-copy]");
     var copyLabel = copyBtn.textContent;

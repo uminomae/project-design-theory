@@ -37,42 +37,42 @@ END = "<!--ac-shelf:end-->"
 
 LABELS = {
     "ja": {
-        "controls": "記事を絞る・並べ替える",
+        "controls": "ノートを絞る・並べ替える",
         "search": "語で探す",
         "search_ph": "題と説明から探す",
         "cats": "カテゴリ",
         "all": "すべて",
         "sort": "並べ替え",
-        "sort_new": "新しい順",
-        "sort_old": "古い順",
+        "sort_new": "公開の新しい順",
+        "sort_old": "公開の古い順",
         "sort_updated": "更新の新しい順",
         "sort_title": "題の順",
-        "count": "{n} 本",
+        "count": "{n} 件",
         "reset": "条件を消す",
         "copy": "この状態のリンクをコピー",
-        "empty": "条件に合う記事はありません。",
+        "empty": "条件に合うノートはありません。",
         "published": "公開",
         "modified": "更新",
-        "list": "記事の一覧",
+        "list": "ノートの一覧",
     },
     "en": {
-        "controls": "Filter and sort the articles",
+        "controls": "Filter and sort the notes",
         "search": "Search",
         "search_ph": "Search titles and descriptions",
         "cats": "Category",
         "all": "All",
         "sort": "Sort",
-        "sort_new": "Newest first",
-        "sort_old": "Oldest first",
+        "sort_new": "Newest published",
+        "sort_old": "Oldest published",
         "sort_updated": "Recently updated",
         "sort_title": "By title",
-        "count": "Articles: {n}",
+        "count": "Notes: {n}",
         "reset": "Clear",
         "copy": "Copy a link to this view",
-        "empty": "No article matches.",
+        "empty": "No note matches.",
         "published": "Published",
         "modified": "Updated",
-        "list": "Articles",
+        "list": "Notes",
     },
 }
 
@@ -133,9 +133,9 @@ def items(lang: str, data: dict) -> list[dict]:
         it = article(a[lang])
         it["cats"] = a["categories"]
         out.append(it)
-    # 静的な並びは「新しい順」（JS の既定と同じ）。同じ日なら題の順
+    # 静的な並びは「更新の新しい順」（JS の既定と同じ。ノートは書き直し続けるため）。同じ日なら題の順
     out.sort(key=lambda it: it["title"])
-    out.sort(key=lambda it: it["published"], reverse=True)
+    out.sort(key=lambda it: it["modified"], reverse=True)
     return out
 
 
@@ -159,8 +159,8 @@ def cards_html(lang: str) -> str:
         f'<div class="ac-cats" role="group" aria-label="{e(L["cats"])}"><span class="ac-label">{e(L["cats"])}</span>'
         f'<button type="button" class="ac-chip" data-ac-cat="" aria-pressed="true">{e(L["all"])}</button>{cat_buttons}</div>'
         f'<label class="ac-sort"><span class="ac-label">{e(L["sort"])}</span><select name="sort" data-ac-sort>'
-        f'<option value="new">{e(L["sort_new"])}</option><option value="old">{e(L["sort_old"])}</option>'
-        f'<option value="updated">{e(L["sort_updated"])}</option><option value="title">{e(L["sort_title"])}</option>'
+        f'<option value="updated">{e(L["sort_updated"])}</option><option value="new">{e(L["sort_new"])}</option>'
+        f'<option value="old">{e(L["sort_old"])}</option><option value="title">{e(L["sort_title"])}</option>'
         f"</select></label>"
         f'<p class="ac-status"><span data-ac-count data-ac-count-tpl="{e(L["count"])}">{e(L["count"].format(n=len(its)))}</span>'
         f'<button type="button" class="ac-textbtn" data-ac-reset>{e(L["reset"])}</button>'
@@ -176,7 +176,7 @@ def cards_html(lang: str) -> str:
         chips = "".join(f'<span class="ac-card__cat">{e(cats[c])}</span>' for c in it["cats"])
         dates = f'{e(L["published"])} <time datetime="{e(it["published"])}">{e(it["published"])}</time>'
         if it["modified"] != it["published"]:
-            dates += f' ・ {e(L["modified"])} <time datetime="{e(it["modified"])}">{e(it["modified"])}</time>'
+            dates = f'{e(L["modified"])} <time datetime="{e(it["modified"])}">{e(it["modified"])}</time> ・ ' + dates
         lis.append(
             f'<li class="ac-item" data-cats="{e(" ".join(it["cats"]))}" data-published="{e(it["published"])}" '
             f'data-modified="{e(it["modified"])}">'
