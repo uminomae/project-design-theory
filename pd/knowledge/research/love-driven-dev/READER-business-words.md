@@ -68,7 +68,7 @@ pjdhiro は、期待外れになるかどうかは、能力と、心理防衛機
 
 <!--REF:経営学・起業研究-->
 
-起業家と MBA の学生の課題の調査：[Dew, Read, Sarasvathy & Wiltbank (2009)](https://doi.org/10.1016/j.jbusvent.2008.02.002) "Effectual versus predictive logics in entrepreneurial decision-making: Differences between experts and novices", *Journal of Business Venturing* 24(4):287–309（著者らの研究の拠点 effectuation.org に置かれた[誌面の PDF](https://effectuation.org/hubfs/Journal%20Articles/Other%20Unfiled%20Articles/Effectual-versus-predictive-logics-copy-1.pdf) で本文照合済。27 人と 37 人は p.287 の要旨、起業家の概説は p.288、選んだ条件（会社を興し、その一社に十年を超えてとどまり、株式公開まで導いたこと）と標本の数は p.294 の 5.2 節と表 2、市場調査を退けたことと予測の数字を信じなかった人数は p.298、まず売りに行くという起業家の言葉は p.298 の表 5、起業家の考え方をエフェクチュアルと呼ぶところは p.288、手段から始めて新しい目的を生む論理と料理人のたとえは p.293）。
+起業家と MBA の学生の課題の調査：[Dew, Read, Sarasvathy & Wiltbank (2009)](https://doi.org/10.1016/j.jbusvent.2008.02.002) "Effectual versus predictive logics in entrepreneurial decision-making: Differences between experts and novices", *Journal of Business Venturing* 24(4):287–309（著者らの研究の拠点 effectuation.org に置かれた[誌面の PDF](https://effectuation.org/hubfs/Journal%20Articles/Other%20Unfiled%20Articles/Effectual-versus-predictive-logics-copy-1.pdf) で本文照合済。27 人と 37 人は p.287 の要旨、起業家の概説は p.288、選んだ条件（会社を興し、その一社に十年を超えてとどまり、株式公開まで導いたこと）と標本の数は p.294 の 5.2 節と表 2、従来型の市場調査を退けたことと予測の数字を信じなかった人数は p.298、まず売りに行くという起業家の言葉は p.298 の表 5、起業家の考え方をエフェクチュアルと呼ぶところは p.288、手段から始めて新しい目的を生む論理と料理人のたとえは p.293）。
 
 </details>
 

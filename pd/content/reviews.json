@@ -71,6 +71,13 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.012"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.030",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "beauty.html": [
@@ -303,6 +310,13 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.005"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.019",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "developmental-stages.html": [
@@ -666,6 +680,13 @@
         "date": "2026-12-01",
         "commit": "954242bab90a8123231ae29beeea2f7a6d5b3d33",
         "version": "1.160"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.177",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "kaken-map.html": [
@@ -690,6 +711,15 @@
         "date": "2026-12-14",
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.022",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "knowledge-trust.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.015",
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
@@ -745,6 +775,15 @@
         "date": "2026-12-03",
         "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
         "version": "1.003"
+      }
+    ],
+    "love-driven-dev-refs.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.004",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "love-driven-dev.html": [

@@ -70,7 +70,7 @@
 <div class="sf-aspect" id="sf-self-protective-time" data-peek-title="自己保護 › 先の時間">
 
 - **先の時間**
-    - <span class="sf-item" id="sf-tm-sp"><span class="sf-no">8</span><b>行動の人</b>　この段階の二つの現れ方のうち、日和見の型（体の強さや地位の力を使い、人を脅して欲しいものを得ようとしうる側）は、考えと計画の人でなく、行動の人（p.25）</span>
+    - <span class="sf-item" id="sf-tm-sp"><span class="sf-no">8</span><b>行動の人</b>　この段階の二つの現れ方のうち、日和見の型（体の強さや地位の力を使い、人を脅して欲しいものを得ようとしうる側）は、考えと計画の人でなく、行動の人（pp.24–25）</span>
     - <span class="sf-item" id="sf-sp-causal"><span class="sf-no">9</span><b>失敗に責任を感じない</b>　行動と結果のつながり（直線の因果）がまだ分からないので、自分が起こした失敗や面倒に責任を感じない（p.26）</span>
     - <span class="sf-item" id="sf-tm-sp-2"><span class="sf-no">10</span><b>いましていることで自分を捉える</b>　自分を、いましていること・いましたいことで捉え、心の状態や計画、長い先の目標では捉えない（p.27）</span>
 
@@ -117,7 +117,7 @@
     - <span class="sf-item" id="sf-ro-trust"><span class="sf-no">1</span><b>決まりに従えば守られる</b>　（自己保護と順応のあいだの、規則志向の段階）決まりに従えば受け入れられて守られるので、世界をより信頼するようになる。友だちに自分のことを尋ねても世界は崩れない、だから「彼らを信頼できる」（p.28）</span>
     - <span class="sf-item" id="sf-conf-oth-1"><span class="sf-no">2</span><b>集団の一員の頼り合い</b>　人を、それぞれ大事な人として見て、分け合うことや守り合うことを知る最初の段階。集団の一員であることの頼り合いを喜ぶ（p.30）</span>
     - <span class="sf-item" id="sf-conf-oth-2"><span class="sf-no">3</span><b>仲間か敵か</b>　自分と他人の境は、混ざり、溶け合ってぼやけている。人を仲間か敵かで分け、属さない人を厳しく裁くことがある（p.31）</span>
-    - <span class="sf-item" id="sf-conf-feedback"><span class="sf-no">4</span><b>意見は批判として受け取る</b>　一人だけ取り上げられて意見をもらうことを好まない。意見は、批判として、何か間違ったこと・人を不快にさせたことをしたしるしとして受け取られる（p.31）</span>
+    - <span class="sf-item" id="sf-conf-feedback"><span class="sf-no">4</span><b>講評は批判として受け取る</b>　一人だけ取り上げられ、自分の行いについて講評を受けることを好まない。講評は、批判として、何か間違ったこと・人を不快にさせたことをしたしるしとして受け取られる（p.31）</span>
     - <span class="sf-item" id="sf-conf-model"><span class="sf-no">5</span><b>上司と同じ車</b>　有名な雑誌の「すてきな家」で見たのと同じ食卓を整えたり、上司と同じ車を持ったりすることが、心からうれしいことがある（p.31）</span>
     - <span class="sf-item" id="sf-conf-oth-3"><span class="sf-no">6</span><b>期待されるふるまいで見る</b>　他人も自分と同じように考え、望み、感じていると思い描き、その思い描いた望みに応えようとする（投影）。関係は、深い気持ちや動機より、期待されるふるまい（忠実さ・感じのよさ）で見る（p.33）</span>
     - <span class="sf-item" id="sf-conf-oth-4"><span class="sf-no">7</span><b>人に認められることにかかる値打ち</b>　人がいまどう思い、どう感じているかをいつも気にかける。自分の値打ちが、人に認められることにかかっているから（p.34）</span>
@@ -234,7 +234,7 @@
     - <span class="sf-item" id="sf-ex-main"><span class="sf-no">17</span><b>自分の特別さを失う</b>　見つけたばかりの、自分の特別さを失うこと（p.40）</span>
     - <span class="sf-item" id="sf-ex-main-2"><span class="sf-no">18</span><b>群れへ引き戻される</b>　人の群れの中へ引き戻され、ふたたび呑み込まれること（p.40）</span>
     - <span class="sf-item" id="sf-ex-main-3"><span class="sf-no">19</span><b>確かさを失う</b>　人の見方に開くと、いまの確かさと強い自分の感じを失うこと（p.40）</span>
-    - <span class="sf-item" id="sf-ex-main-4"><span class="sf-no">20</span><b>強い構えで打ち消す</b>　このおそれを、強い構えを見せ、知らないことや弱さを認めないことで打ち消す（p.40）</span>
+    - <span class="sf-item" id="sf-ex-main-4"><span class="sf-no">20</span><b>強い構えで打ち消す</b>　人の見方に開くと、確かさと強い自分の感じを失うというおそれを、強い構えを見せ、知らないことや弱さを認めないことで打ち消す（p.40）</span>
 
 </div>
 
@@ -286,7 +286,7 @@
     - <span class="sf-item" id="sf-tm-ach-3"><span class="sf-no">10</span><b>思い描いた目標と着いた現実</b>　この段階に入ったころ、思い描いた先の目標が、着いたときの現実をそのまま表すと思うことがある。着いてみて違うと知り、この段階の終わりまでに解ける（オファロン pp.29–30）</span>
     - <span class="sf-item" id="sf-tm-ach"><span class="sf-no">11</span><b>5〜10 年の幅で思い描く</b>　自分の過去と先を、5 年から 10 年ほどの幅で、ふだん思い描くようになる（p.41）</span>
     - <span class="sf-item" id="sf-tm-ach-2"><span class="sf-no">12</span><b>計画的に進め、見直す</b>　行動を計画的に進め、見直し、新しい目標へ向き直れる（p.42）</span>
-    - <span class="sf-item" id="sf-ach-ideal"><span class="sf-no">13</span><b>自分のやり方が皆に最善</b>　自分の考える理想の未来に沿って、人類をより良くするために働くことに身を投じる。自分のやり方が皆にとって最善だと確信している（p.42）</span>
+    - <span class="sf-item" id="sf-ach-ideal"><span class="sf-no">13</span><b>自分の立場が皆に最善</b>　自分の考える理想の未来に沿って、人類をより良くするために働くことに身を投じる。社会をどう良くするかについて、自分が支持する立場が皆にとって最善だと確信している（p.42）</span>
     - <span class="sf-item" id="sf-ach-urgent"><span class="sf-no">14</span><b>時間が過ぎていく切迫</b>　時間が過ぎていく、という切迫を感じることが多い。遺すもの、長く残る貢献が、自分の像にとって大事（p.47）</span>
 
 </div>
@@ -337,7 +337,7 @@
     - <span class="sf-item" id="sf-pl-process"><span class="sf-no">2</span><b>成果から過程と関係へ</b>　この段階の個人主義の現れ方では、関心は、成果から、過程と関係へ移る（p.57）</span>
     - <span class="sf-item" id="sf-pl-oth-3"><span class="sf-no">3</span><b>裁くことが少なくなる</b>　（個人主義の形）人を裁くことが少なくなる（p.58）</span>
     - <span class="sf-item" id="sf-pl-oth-4"><span class="sf-no">4</span><b>自分の見方も解釈の一つ</b>　自分の見方も解釈の一つと知り、人に押しつけたくない。多元が多い集団では、どの声にも場を作ることが多い。一方で、近しい人にも自分のようになってほしいと願う（p.59）</span>
-    - <span class="sf-item" id="sf-pl-diff"><span class="sf-no">5</span><b>違いそのものが関心の中心</b>　違いそのものが関心の中心になり、合意した目標に届くために違いを「まとめる」ことで脇へ置く、ということをしなくなる（p.59）</span>
+    - <span class="sf-item" id="sf-pl-diff"><span class="sf-no">5</span><b>違いそのものが関心の中心</b>　多元主義の現れ方では、違いそのものが関心の中心になり、合意した目標に届くために違いを「まとめる」ことで脇へ置く、ということをしなくなる（p.59）</span>
     - <span class="sf-item" id="sf-pl-oth-5"><span class="sf-no">6</span><b>共感し、受け容れる力が増す</b>　自分に触れ、内省する力が大きく高まることで、人に共感する力と、違う考えやふるまいを受け容れる力が増す（p.60）</span>
     - <span class="sf-item" id="sf-pl-dreamer"><span class="sf-no">7</span><b>夢を見るだけの人と見られる</b>　とくに達成を急ぐ達成者の場では、先の読めない人としておそれられたり、夢を見るだけで実行しない人として退けられたりすることがある。仕事で人を率いる立場では、一方的か、風変わりすぎて、つかみどころがない、と周りに見られることがある（p.61）</span>
 
@@ -354,7 +354,7 @@
 <div class="sf-aspect" id="sf-pluralist-time" data-peek-title="多元 › 先の時間">
 
 - **先の時間**
-    - <span class="sf-item" id="sf-pl-idealist"><span class="sf-no">10</span><b>困難を見落とす</b>　理想に燃え、自分の発見に夢中になるあまり、起こりうる困難や不利な面を見落とすことがある（p.57）</span>
+    - <span class="sf-item" id="sf-pl-idealist"><span class="sf-no">10</span><b>困難を見落とす</b>　個人主義の現れ方では、理想に燃え、自分の発見に夢中になるあまり、起こりうる困難や不利な面を見落とすことがある（p.57）</span>
     - <span class="sf-item" id="sf-tm-pl"><span class="sf-no">11</span><b>未来は本当には知りえない</b>　過去は過ぎ去り、未来は本当には知りえない（p.61）</span>
 
 </div>
@@ -399,7 +399,7 @@
 <div class="sf-aspect" id="sf-pluralist-org" data-peek-title="多元 › 組織">
 
 - **組織**
-    - <span class="sf-item" id="sf-pl-room"><span class="sf-no">25</span><b>余地と時間があれば価値を持ち込む</b>　自分でいられる余地と、自由に試す時間が与えられれば、職場に価値のあるものを持ち込める。問題を見る新しい見方を見つける（p.57）</span>
+    - <span class="sf-item" id="sf-pl-room"><span class="sf-no">25</span><b>余地と時間があれば価値を持ち込む</b>　個人主義の現れ方では、自分でいられる余地と、自由に試す時間が与えられれば、職場に価値のあるものを持ち込める。問題を見る新しい見方を見つける（p.57）</span>
 
 </div>
 
@@ -437,7 +437,7 @@
 
 - **先の時間**
     - <span class="sf-item" id="sf-st-history"><span class="sf-no">14</span><b>歴史の視野と一生の見通し</b>　時間の枠は、歴史の視野と一生の見通し（pp.62–63）</span>
-    - <span class="sf-item" id="sf-tm-st"><span class="sf-no">15</span><b>大きな目的に動かされる</b>　何でありうるかの像と、大きな目的に動かされる（p.64）</span>
+    - <span class="sf-item" id="sf-tm-st"><span class="sf-no">15</span><b>大きな目的に動かされる</b>　何でありうるかの像と、大きな目的に動かされることが多い（p.64）</span>
     - <span class="sf-item" id="sf-st-wise"><span class="sf-no">16</span><b>時代と地域を越えて賢く決める</b>　自分の時代と地域を越えて役立つ賢い決定をすることを、挑戦であり、義務であるとも感じる（p.70）</span>
 
 </div>
@@ -482,7 +482,7 @@
 
 - **組織**
     - <span class="sf-item" id="sf-st-intangible"><span class="sf-no">29</span><b>複数の物差しで測る</b>　人を大事な資本と見る戦略家の経営者や指導者は、組織の成功を測るのに複数の物差しを使う。望ましい職場では、目に見える成果も見えない成果も考えに入れ、働く人の心身の健康、美しい職場の環境、仕事と暮らしの釣り合い、広い地域への奉仕に気を配る（p.65）</span>
-    - <span class="sf-item" id="sf-st-stake"><span class="sf-no">30</span><b>誰を関わらせるかを選ぶ</b>　人の意見の要る問題で決めなければならないとき、要になる関係者のうち誰を関わらせるかを、自分で選ぶ（p.66）</span>
+    - <span class="sf-item" id="sf-st-stake"><span class="sf-no">30</span><b>誰を関わらせるかを選ぶ</b>　意思決定を担うリーダーは、人の意見の要る問題で決めなければならないとき、要になる関係者のうち誰を関わらせるかを、自分で選ぶ（p.66）</span>
 
 </div>
 
@@ -541,7 +541,7 @@
 <div class="sf-aspect" id="sf-construct-aware-fear" data-peek-title="構成への気づき（Construct-aware／Ego-aware） › 不安・おそれ">
 
 - **不安・おそれ**
-    - <span class="sf-item" id="sf-ca-futile"><span class="sf-no">16</span><b>地図で描くことの虚しさ</b>　ますます複雑な地図と近似で現実を描くことの虚しさに気づくと、限りを経験しながら、それを越える手立てを、そこへ連れてきた理性の手段の中に持たないので、ひどく苦しむことがある（p.78）</span>
+    - <span class="sf-item" id="sf-ca-futile"><span class="sf-no">16</span><b>地図で描くことの虚しさ</b>　構成に気づく形の人の中には、ますます複雑な地図と近似で現実を描くことの虚しさに気づき、その限りを経験しながら、それまで使ってきた理性の手段ではその限りを越えられず、ひどく苦しむ人がいる（p.78）</span>
     - <span class="sf-item" id="sf-ca-dep"><span class="sf-no">17</span><b>独りであることへの絶望</b>　人が本質的に独りであること、理性の営みでは長く続く意味を作れないことへの絶望（p.85）</span>
     - <span class="sf-item" id="sf-ca-main"><span class="sf-no">18</span><b>理解してくれる人はいない</b>　その複雑さのまま理解し、経験に寄り添ってくれる人は、ほとんどいないのではないか、ということ。そして、そうおそれる自分は思い上がっているのではないか、ということ（p.85）</span>
     - <span class="sf-item" id="sf-ca-main-2"><span class="sf-no">19</span><b>そのおそれ自体が傲慢か</b>　そうおそれること自体が、傲慢ではないかという不安（p.85）</span>

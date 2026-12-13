@@ -44,7 +44,7 @@
 |---|---|---|---|
 | Freud 1926『Hemmung, Symptom und Angst』 | archive.org のトルン大学図書館の走査（polishpublicdomain）・IPU ベルリンのコレクション。PD | 本文照合済（OCR の文字。崩れは二つの走査で突き合わせ） | pp.14, 39, 81–84, 121, 124–128, 133 |
 | Freud 1920『Jenseits des Lustprinzips』 | IPU ベルリンの初版の走査・Project Gutenberg #28220（第 2 版） | 本文照合済 | pp.10–11, 29 |
-| Freud 1917『Vorlesungen』第 25 講 | IPU ベルリンの初版の走査 | 本文照合済 | pp.457–479 |
+| Freud 1917『Vorlesungen』第 25 講 | IPU ベルリンの初版の走査 | 本文照合済 | pp.456–479 |
 | May 1950 *The Meaning of Anxiety* | archive.org `meaningofanxiety00mayr`（フロリダ大学の図書館の蔵書）。CCE 1977・1978 と著作権局の記録に更新が無く、米国で PD と見た | 本文照合済 | pp.140, 190–197, 205 |
 | Kierkegaard 1844 | Love駆動開発の実存主義の節（SKS 第 4 巻）を参照（sources §4-5） | 本文照合済（済んだ記録） | — |
 | 森田正馬 1928・1935・1921 | NDL デジタル（インターネット公開・PDM）・青空文庫。頁の画像で読んだ | 本文照合済 | 1928 pp.15, 19, 66, 210, 216／1935 p.224／1921 p.352 |

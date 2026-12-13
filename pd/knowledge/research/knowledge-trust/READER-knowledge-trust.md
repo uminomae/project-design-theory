@@ -41,11 +41,11 @@
 
 哲学者のハードウィグは 1985 年の論文で、人が信じていることの多くは、自分では証拠を持たないまま信じている、と書きました。人の知性は小さく、人生は短すぎるからです。そのうえで、素人が専門家に頼ることは、合理的な信じ方の欠けではなく、その一つの形だと論じました。専門家が良い理由を持っていると信じる良い理由があれば、自分も良い理由を持って信じられる、という形です。
 
-1991 年の続きの論文では、多くの分野で、信頼しない者は知ることができない、と書いています。受け取る人の信念の確かさは、伝える人の正直さや腕前の確かさに頼ります。だから、受け取る人は信頼し、伝える人は信頼に値しなければならない、とハードウィグは書きました。信頼を減らすように仕組みを作り直すと、多くの場合は無知になる、とも書いています。
+1991 年の続きの論文では、多くの分野で、信頼しない者は知ることができない、と書いています。受け取る人の信念の確かさは、伝える人の正直さや腕前の確かさに頼ります。だから、受け取る人は信頼し、伝える人は信頼に値しなければならない、とハードウィグは書きました。信頼に代わるものは多くの場合、無知なので、知識の中で信頼が受け持つ役割を小さくするように仕組みを作り直すべきだと、すぐに決めてはならない、とも書いています。
 
 ### 心理療法の研究では、知識を受け取るための構えとされた
 
-心理療法の研究者のフォナギーとアリソンは 2014 年の論文で、人から伝えられた知識を、信頼でき、ほかにも当てはまり、自分に関わるものとして受け取ろうとする構えを、認識の信頼と呼んでいます。この構えは、自分の気持ちを分かってもらう経験で開く、と二人は書いています。開かないと、確かめを際限なく求める過剰な警戒になり、人から学べなくなる、とも書いています。
+心理療法の研究者のフォナギーとアリソンは 2014 年の論文で、人から伝えられた知識を、信頼でき、ほかにも当てはまり、自分に関わるものとして受け取ろうとする構えを、認識の信頼と呼んでいます。この構えが開くには、自分のものの見方や感じ方を分かってもらう経験が欠かせない、と二人は書いています。養育者も他の人も、自分の経験も信じられないと、確かめを際限なく求める過剰な警戒になることがあり、信頼が無いと、人から伝えられたことで自分の理解を改めにくくなり、人から学ぶ力が落ちる、とも書いています。
 
 ### 認知の研究では、頼っていることが見えにくいとされた
 
@@ -55,13 +55,13 @@
 
 ### 集団の研究では、誰が何を知っているかを覚え合うとされた
 
-社会心理学者のウェグナーは、集団が、全員で同じことを覚えるのでなく、誰が何を知っているかを覚え合うことで、どの個人より大きな記憶の仕組みになる、と書きました。交換記憶と呼ばれる見方です。相手をその知識の置き場として知っていれば、中身を自分で持たなくても届きます。その利点が、それがなければ作られなかった集団を作る動機にもなる、とウェグナーは書いています。
+社会心理学者のウェグナーは、集団が、誰が何を知っているかを覚え合うことで、どの個人より大きな記憶の仕組みになる、と書きました。交換記憶と呼ばれる見方です。交換記憶には、皆が同じことを知っている型も、受け持ちを分けて別々のことを知っている型もあります。後の型では、相手をその知識の置き場として知っていれば、中身を自分で持たなくても届きます。その利点が、それがなければ作られなかった集団を作る動機にもなる、とウェグナーは書いています。
 
 <details><summary>出典</summary>
 
-出典：[Hardwig (1985)](https://doi.org/10.2307/2026523)「Epistemic Dependence」*The Journal of Philosophy* 82(7), pp.335–349（著者が勤めたテネシー大学の個人のサイトに置かれていた誌面の [Wayback の記録](https://web.archive.org/web/20150616073629/http://web.utk.edu/~jhardwig/EpDep.pdf)〔2015-06-16〕で本文を確認。証拠を持たずに信じることは p.335、合理性の一つの形と良い理由の定式は p.336）／[Hardwig (1991)](https://doi.org/10.2307/2027007)「The Role of Trust in Knowledge」*The Journal of Philosophy* 88(12), pp.693–708（同じサイトの誌面の [Wayback の記録](https://web.archive.org/web/20150616073635/http://web.utk.edu/~jhardwig/RoleTrust.pdf)〔2015-06-16〕で本文を確認。信頼しない者は知ることができないは p.693、伝える人の人柄と、信頼することと信頼に値することは p.700、信頼に代わるものは無知は p.707）／[Fonagy & Allison (2014)](https://doi.org/10.1037/a0036505)「The role of mentalizing and epistemic trust in the therapeutic relationship」*Psychotherapy* 51(3), pp.372–380（ユニバーシティ・カレッジ・ロンドンの機関リポジトリの[著者稿](https://discovery.ucl.ac.uk/1428567/1/Fonagy_and_Allison_Mentalizing_in_the_therapeutic_relationship_FINAL_180214_template_Applied.pdf)で本文を確認。頁は著者稿の頁。分かってもらう経験は p.2、認識の信頼の定義は p.4、過剰な警戒は p.10）／[Rozenblit & Keil (2002)](https://doi.org/10.1207/s15516709cog2605_1)「The misunderstood limits of folk science: an illusion of explanatory depth」*Cognitive Science* 26(5), pp.521–562（PubMed Central の[著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901/)で本文を確認。頁が無いので節の名で示す。錯覚の定義は要旨、役に立つかもしれない働きは「5. General discussion」）／[Sloman, Patterson & Barbey (2021)](https://doi.org/10.3389/fnsys.2021.675127)「Cognitive Neuroscience Meets the Community of Knowledge」*Frontiers in Systems Neuroscience* 15, 675127（Europe PMC の[全文](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8566950/fullTextXML)〔出版社の版・CC BY〕で本文を確認。取り違えは節「The Community of Knowledge and the Limits of the Individual」で、この説明は Wilson & Keil 1998 を引いたもの。頼る相手を知らないことは節「The Main Event: Outsourcing」）／[Wegner (1987)](https://doi.org/10.1007/978-1-4612-4634-3_9)「Transactive Memory: A Contemporary Analysis of the Group Mind」B. Mullen & G. R. Goethals (Eds.), *Theories of Group Behavior*, pp.185–208（著者のハーバード大学の研究室のサイトにある[誌面の走査](https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner%20Transactive%20Memory.pdf)で本文を確認。著者のサイトの文献表は 1986 年と書く。定義は p.186、置き場として知ることは p.189、集団を作る動機は p.197）
+出典：[Hardwig (1985)](https://doi.org/10.2307/2026523)「Epistemic Dependence」*The Journal of Philosophy* 82(7), pp.335–349（著者が勤めたテネシー大学の個人のサイトに置かれていた誌面の [Wayback の記録](https://web.archive.org/web/20150616073629/http://web.utk.edu/~jhardwig/EpDep.pdf)〔2015-06-16〕で本文を確認。証拠を持たずに信じることは p.335、合理性の一つの形と良い理由の定式は p.336）／[Hardwig (1991)](https://doi.org/10.2307/2027007)「The Role of Trust in Knowledge」*The Journal of Philosophy* 88(12), pp.693–708（同じサイトの誌面の [Wayback の記録](https://web.archive.org/web/20150616073635/http://web.utk.edu/~jhardwig/RoleTrust.pdf)〔2015-06-16〕で本文を確認。信頼しない者は知ることができないは p.693、伝える人の人柄と、信頼することと信頼に値することは p.700、信頼に代わるものは無知は p.707）／[Fonagy & Allison (2014)](https://doi.org/10.1037/a0036505)「The role of mentalizing and epistemic trust in the therapeutic relationship」*Psychotherapy* 51(3), pp.372–380（ユニバーシティ・カレッジ・ロンドンの機関リポジトリの[著者稿](https://discovery.ucl.ac.uk/1428567/1/Fonagy_and_Allison_Mentalizing_in_the_therapeutic_relationship_FINAL_180214_template_Applied.pdf)で本文を確認。頁は著者稿の頁。分かってもらう経験は p.2、認識の信頼の定義は p.4、過剰な警戒は pp.9–10、学ぶ力が落ちることは p.12）／[Rozenblit & Keil (2002)](https://doi.org/10.1207/s15516709cog2605_1)「The misunderstood limits of folk science: an illusion of explanatory depth」*Cognitive Science* 26(5), pp.521–562（PubMed Central の[著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901/)で本文を確認。頁が無いので節の名で示す。錯覚の定義は要旨、役に立つかもしれない働きは「5. General discussion」）／[Sloman, Patterson & Barbey (2021)](https://doi.org/10.3389/fnsys.2021.675127)「Cognitive Neuroscience Meets the Community of Knowledge」*Frontiers in Systems Neuroscience* 15, 675127（Europe PMC の[全文](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8566950/fullTextXML)〔出版社の版・CC BY〕で本文を確認。取り違えは節「The Community of Knowledge and the Limits of the Individual」で、この説明は Wilson & Keil 1998 を引いたもの。頼る相手を知らないことは節「The Main Event: Outsourcing」）／[Wegner (1987)](https://doi.org/10.1007/978-1-4612-4634-3_9)「Transactive Memory: A Contemporary Analysis of the Group Mind」B. Mullen & G. R. Goethals (Eds.), *Theories of Group Behavior*, pp.185–208（著者のハーバード大学の研究室のサイトにある[誌面の走査](https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner%20Transactive%20Memory.pdf)で本文を確認。著者のサイトの文献表は 1986 年と書く。定義は p.186、置き場として知ることは p.189、集団を作る動機は p.197、二つの型は pp.204–205）
 
-原文：「I believe too much; there is too much relevant evidence … intellect is too small and life too short.」（Hardwig 1985, p.335）／「rationality sometimes consists in refusing to think for one-self」（Hardwig 1985, p.336）／「In most disciplines, those who do not trust cannot know」（Hardwig 1991, p.693）／「In short, A must TRUST B … And B must be TRUSTWORTHY」（Hardwig 1991, p.700）／「For the alternative to trust is, often, ignorance.」（Hardwig 1991, p.707）／「an individual's willingness to consider new knowledge from another person as trustworthy, generalizable, and relevant to the self」（Fonagy & Allison 2014, 著者稿 p.4）／「the chronic lack of trust that we describe here as epistemic hypervigilance」（同 p.10）／「People feel they understand complex phenomena with far greater precision, coherence, and depth than they really do」（Rozenblit & Keil 2002, 要旨）／「often we do not know whom we are outsourcing to, or even that we are doing it」（Sloman ら 2021）／「one person has access to information in another's memory by virtue of knowing that the other person is a location for an item」（Wegner 1987, p.189）。日本語は Claude の訳
+原文：「I believe too much; there is too much relevant evidence … intellect is too small and life too short.」（Hardwig 1985, p.335）／「rationality sometimes consists in refusing to think for one-self」（Hardwig 1985, p.336）／「In most disciplines, those who do not trust cannot know」（Hardwig 1991, p.693）／「In short, A must TRUST B … And B must be TRUSTWORTHY」（Hardwig 1991, p.700）／「For the alternative to trust is, often, ignorance.」（Hardwig 1991, p.707）／「an individual's willingness to consider new knowledge from another person as trustworthy, generalizable, and relevant to the self」（Fonagy & Allison 2014, 著者稿 p.4）／「the chronic lack of trust that we describe here as epistemic hypervigilance」（同 p.10）／「the person has a (temporarily) reduced capacity to learn from "teachers"」（同 p.12）／「People feel they understand complex phenomena with far greater precision, coherence, and depth than they really do」（Rozenblit & Keil 2002, 要旨）／「often we do not know whom we are outsourcing to, or even that we are doing it」（Sloman ら 2021）／「one person has access to information in another's memory by virtue of knowing that the other person is a location for an item」（Wegner 1987, p.189）。日本語は Claude の訳
 
 </details>
 
@@ -97,17 +97,17 @@
 <a id="kt-shadow"></a>知への信頼という一つの語の下には、分けて見られる事柄がいくつもあります。原典に出てくるものを、四つの組に分けて並べます。分け方は、このページがしたものです。
 
 - **頼ることと、信じること**：ハードウィグの 1985 年の論文は、頼ること（依存）を、合理的な信じ方の形として書きました。1991 年の論文は、その依存が、伝える人の人柄への信頼に乗っていることを書きました。頼ることは、知識の量の話です。信頼は、相手への構えの話です。
-- **受け取る側の構えと、伝える側の値すること**：ハードウィグは、受け取る人が信頼することと、伝える人が信頼に値することの、両方を求めました。フォナギーとアリソンは、受け取る側の構えが、分かってもらう経験で開くことを書きました。同じ信頼の語でも、どちらの側を見ているかが違います。
-- **中身を持つことと、置き場を知っていること**：ウェグナーは、相手を知識の置き場として知っていれば、中身を持たなくても届く、と書きました。スローマンらも、個人の知識の多くは、浅い理解と、専門家の知識への指し手でできている、と書いています。
+- **受け取る側の構えと、伝える側の値すること**：ハードウィグは、受け取る人が信頼することと、伝える人が信頼に値することの、両方を求めました。フォナギーとアリソンは、受け取る側の構えが開くには、分かってもらう経験が欠かせないことを書きました。同じ信頼の語でも、どちらの側を見ているかが違います。
+- **中身を持つことと、置き場を知っていること**：ウェグナーは、相手を知識の置き場として知っていれば、中身を持たなくても届く、と書きました。スローマンらも、個人の知識の多くは、浅い理解や限られた実践の知恵と、専門家の知識への指し手でできている、と書いています。
 - **頼っていると知っていることと、知らないこと**：スローマンらは、人が誰に頼っているかも、頼っていることさえも、知らないことが多い、と書いています。ローゼンブリットとケイルは、専門家に任せることと、自分の知識を多く見積もることは別のことで、錯覚にはもう一歩が要る、と書いています。この二つは、一つの原典の主張ではありません。
 
-分けてみると、頼ることには二つの面が見えます。一つは、一人で確かめられる以上の知識の中で暮らせる面です。もう一つは、頼っていることが本人に見えにくい面です。ウェグナーは、誰が何を受け持つかの道筋が決まっていないと、集団の中で情報が落ちる、とも書いています。
+分けてみると、頼ることには二つの面が見えます。一つは、一人で確かめられる以上の知識の中で暮らせる面です。もう一つは、頼っていることが本人に見えにくい面です。ウェグナーは、誰が何を受け持つかの道筋が決まっていないと、集団の中で情報が落ちることがある、とも書いています。
 
 <details><summary>出典</summary>
 
 出典：専門家の知識への指し手は、[Sloman, Patterson & Barbey (2021)](https://doi.org/10.3389/fnsys.2021.675127)（Europe PMC の[全文](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8566950/fullTextXML)で本文を確認）の節「Justification and Communal Norms」（この言い方は Rabb ら 2019 を引いたもの）。任せることと多く見積もることの区別は、[Rozenblit & Keil (2002)](https://doi.org/10.1207/s15516709cog2605_1)（PubMed Central の[著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901/)で本文を確認）の「1. Introduction」。受け持ちの道筋は、[Wegner (1987)](https://doi.org/10.1007/978-1-4612-4634-3_9)（著者の研究室のサイトの[誌面の走査](https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner%20Transactive%20Memory.pdf)で本文を確認）の pp.197–198。書誌の全体は、章「知への信頼は、これまでどう言われてきたか」の出典にあります。
 
-原文：「most of an individual's knowledge is just more or less shallow understanding … along with a more-or-less precise pointer to expert knowledge」（Sloman ら 2021）／「One might then readily defer to experts (e.g., Putnam, 1975), but not be inclined to overestimate how much one knows.」（Rozenblit & Keil 2002）／「The most obvious source of difficulty is the incomplete specification of paths of knowledge responsibility within the group.」（Wegner 1987, pp.197–198）。日本語は Claude の訳
+原文：「most of an individual's knowledge is just more or less shallow understanding or very limited practical knowhow, along with a more-or-less precise pointer to expert knowledge」（Sloman ら 2021）／「One might then readily defer to experts (e.g., Putnam, 1975), but not be inclined to overestimate how much one knows.」（Rozenblit & Keil 2002）／「The most obvious source of difficulty is the incomplete specification of paths of knowledge responsibility within the group.」（Wegner 1987, pp.197–198）。日本語は Claude の訳
 
 </details>
 
@@ -122,15 +122,15 @@
 
 知識は、伝える人から受け取る人へ流れます。その流れは、二つの側の信頼に乗っています。受け取る人の側では、伝える人を信じることです。伝える人の側では、その信頼に値することです。ハードウィグは 1991 年の論文で、受け取る人は信頼し、伝える人は信頼に値しなければならない、と書きました。
 
-伝える人は、一人の専門家のことも、上の人のことも、誰が何を知っているかを分け持つ集まりのこともあります。受け取る人は、証拠を持たず、ときには十分に理解しないまま、伝える人を通して知ります。ハードウィグは 1985 年の論文で、共同の研究では、人が証拠を持たず、十分に理解もしないまま、代わりに知ることを認めないと、研究が知識にならない、と書いています。
+伝える人は、一人の専門家のことも、上の人のことも、誰が何を知っているかを分け持つ集まりのこともあります。受け取る人は、証拠を持たず、ときには十分に理解しないまま、伝える人を通して知ります。ハードウィグは 1985 年の論文で、共同の研究が知識を生むとするなら、人が証拠を持たず、十分に理解もしないまま、代わりに知ることを認めるか、知っているのは一人ひとりでなく研究者の共同体だと考えるかの、どちらかになる、と論じています。
 
 <!--FIGURE:knowledge-trust-flow-->
 
 <details><summary>出典</summary>
 
-出典：[Hardwig (1991)](https://doi.org/10.2307/2027007)（[Wayback の記録](https://web.archive.org/web/20150616073635/http://web.utk.edu/~jhardwig/RoleTrust.pdf)で本文を確認）。信頼することと信頼に値することは p.700。[Hardwig (1985)](https://doi.org/10.2307/2026523)（[Wayback の記録](https://web.archive.org/web/20150616073629/http://web.utk.edu/~jhardwig/EpDep.pdf)で本文を確認）。代わりに知ることは p.348。書誌の全体は、章「知への信頼は、これまでどう言われてきたか」の出典にあります。
+出典：[Hardwig (1991)](https://doi.org/10.2307/2027007)（[Wayback の記録](https://web.archive.org/web/20150616073635/http://web.utk.edu/~jhardwig/RoleTrust.pdf)で本文を確認）。信頼することと信頼に値することは p.700。[Hardwig (1985)](https://doi.org/10.2307/2026523)（[Wayback の記録](https://web.archive.org/web/20150616073629/http://web.utk.edu/~jhardwig/EpDep.pdf)で本文を確認）。代わりに知ることは p.348、共同体が知るという別の答えは p.349。書誌の全体は、章「知への信頼は、これまでどう言われてきたか」の出典にあります。
 
-原文：「In short, A must TRUST B … And B must be TRUSTWORTHY」（Hardwig 1991, p.700）／「someone can know "vicariously"—i.e., without possessing the evidence for the truth of what he knows, perhaps without even fully understanding what he knows」（Hardwig 1985, p.348）。日本語は Claude の訳
+原文：「In short, A must TRUST B … And B must be TRUSTWORTHY」（Hardwig 1991, p.700）／「someone can know "vicariously"—i.e., without possessing the evidence for the truth of what he knows, perhaps without even fully understanding what he knows」（Hardwig 1985, p.348）／「Perhaps that p is known, not by any one person, but by the community composed of A, B, C, D, and E.」（Hardwig 1985, p.349）。日本語は Claude の訳
 
 </details>
 
