@@ -2,7 +2,7 @@
 
 <p class="reader-summary__title">概要</p>
 
-<p class="reader-lead"><span class="reader-lead__label">これは何か</span>神学者ヘンリー・ジェイムズ（父）（Henry James Sr.・1811–1882）が 1863 年に出した本『Substance and Shadow（実体と影）』の第 24 章から、pp.439–443 を段ごとに日本語に訳したページです。ジェイムズはスウェーデンボリの神学に立ち、神がどうして自分でないものを創造できるのかを問います。この所では、被造物が意識を持つには、創造者と正反対の性質を自分の性質として持たなければならない、と論じます。その中の p.442 に、「創造的な愛（the creative Love）」のやさしさは、それに最も激しく敵対するものにだけ向けられる、という文があります。パースは「進化的な愛」（1893）の冒頭で、この文を引いて愛の論を始めました。</p>
+<p class="reader-lead"><span class="reader-lead__label">これは何か</span>神学者ヘンリー・ジェイムズ（父）（Henry James Sr.・1811–1882）が 1863 年に出した本『Substance and Shadow（実体と影）』の第 24 章から、pp.439–443 を段ごとに日本語に訳したページです。ジェイムズはスウェーデンボリの神学に立ち、神がどうして自分でないものを創造できるのかを問います。この所では、被造物が意識を持つには、創造者と正反対の性質を自分の性質として持たなければならない、と論じます。その中の p.442 に、「創造的な愛（the creative Love）」のやさしさは、それに最も激しく敵対するものにだけ向けられる、という文があります。パースは「進化的な愛」（1893）の冒頭の段で、この文を引いています。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">原典と訳</span>
 原典は Henry James, <i>Substance and Shadow: or, Morality and Religion in their Relation to Life: an Essay upon the Physics of Creation</i>, Boston: Ticknor and Fields, 1863 です。原文は、初版の走査（Cornell University Library 所蔵。<a href="https://archive.org/details/cu31924028936982">Internet Archive</a>）の OCR の文字から起こし、訳した範囲の頁を画像と照らしたものを載せています。<b>訳は Claude（AI）によるもので、人の校閲はまだです。</b>誤訳がありうるので、引用や論拠には原文を使ってください。
@@ -20,7 +20,7 @@
 <details><summary>載せた版と、権利について</summary>
 
 - 原文は 1863 年に出版され、ジェイムズは 1882 年に亡くなっています。日本でも米国でも、著作権の保護期間は終わっています（パブリックドメイン）。走査を置く Cornell University Library は、米国で知られている著作権の制限は無いとしています。
-- この本には、Wikisource などの文字起こしがありません。原文は、走査の OCR の文字から段を起こし、訳した範囲の頁を画像と照らして、文字（OCR の誤り）・斜体・行末で切れた語・脚注を直しました。
+- Wikisource にはこの本の走査の索引がありますが、訳した範囲の頁は文字起こしされていません。原文は、走査の OCR の文字から段を起こし、訳した範囲の頁を画像と照らして、文字（OCR の誤り）・斜体・行末で切れた語・脚注を直しました。
 - 訳は、既に出ている日本語訳を見ずに、Claude が原文から付けました。
 
 </details>

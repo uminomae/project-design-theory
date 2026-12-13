@@ -20,7 +20,7 @@
 <details><summary>載せた版と、権利について</summary>
 
 - 原文は 1858 年に出版され、マンセルは 1871 年に亡くなっています。日本でも米国でも、著作権の保護期間は終わっています（パブリックドメイン）。
-- この本には、Wikisource などの文字起こしがありません。原文は、走査の OCR の文字から段を起こし、序文の六頁を画像と照らして、文字（OCR の誤り）・斜体・行末で切れた語・脚注を直しました。行末で切れた語の分かれ目は、翌年の版（London: John Murray, 1859。<a href="https://archive.org/details/cu31924029245698">Internet Archive</a>）とも照らしました。
+- Wikisource には、この本の文字起こしがありません。原文は、走査の OCR の文字から段を起こし、序文の六頁を画像と照らして、文字（OCR の誤り）・斜体・行末で切れた語・脚注を直しました。行末で切れた語の分かれ目は、翌年の版（London: John Murray, 1859。<a href="https://archive.org/details/cu31924029245698">Internet Archive</a>）とも照らしました。
 - 訳は、既に出ている日本語訳を見ずに、Claude が原文から付けました。
 
 </details>

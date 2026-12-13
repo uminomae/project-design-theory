@@ -31,7 +31,7 @@
 - [ランキン「熱の力学的作用について」（1850）を、日本語で読む](../translations/rankine-mechanical-action-of-heat-ja.html)
 - [ハーシェル「ケトレーの確率論」（1850）を、日本語で読む](../translations/herschel-quetelet-probabilities-ja.html)
 - [クレーニッヒ「気体の理論の大要」（1856）を、日本語で読む](../translations/kronig-theorie-der-gase-ja.html)：気体を、飛び回ってぶつかる弾性の球の集まりと見る論文。「進化的な愛」の「クラウジウスとクレーニッヒの注目すべき論文」の段から。
-- [クラウジウス「熱と呼ぶ運動の種類について」（1857）を、日本語で読む](../translations/clausius-art-der-bewegung-ja.html)：分子の進む運動に、分子の中の回転や振動の運動を足して熱を説く論文。「進化的な愛」の「クラウジウスとクレーニッヒの注目すべき論文」の段から。
+- [クラウジウス「熱と呼ぶ運動の種類について」（1857）を、日本語で読む](../translations/clausius-art-der-bewegung-ja.html)：分子の進む運動に、分子全体の回転と分子の中の原子どうしの振動を足して熱を説く論文。「進化的な愛」の「クラウジウスとクレーニッヒの注目すべき論文」の段から。
 - [バックル『イギリス文明史』（1857）の、統計が示す規則性の所を、日本語で読む](../translations/buckle-history-of-civilization-ja.html)：殺人・自殺・結婚・宛名を書き忘れた手紙の数が、社会の全体では年ごとに同じになるという統計から、人の行いの規則性を論じる所。「進化的な愛」の「バックルの『文明史』第一巻が、この同じ考えを用いた」の段から。
 - [ダーウィンとウォレスのリンネ協会の論文（1858）を、日本語で読む](../translations/darwin-wallace-1858-ja.html)：自然選択の考えが初めて公にされた論文。
 - [マンセル『宗教的思考の限界』（1858）の序文を、日本語で読む](../translations/mansel-limits-of-religious-thought-ja.html)：「進化的な愛」がハミルトンの哲学の「弁護」と呼ぶ所。

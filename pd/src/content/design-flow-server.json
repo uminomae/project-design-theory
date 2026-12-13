@@ -126,7 +126,7 @@
     {"el": "text", "a": {"x": "26", "y": "80", "text-anchor": "start", "font-size": "11"}, "t": "＝ {w:self}"},
     {"el": "text", "a": {"x": "828", "y": "150", "text-anchor": "middle", "font-size": "11"}, "t": "クライ"},
     {"el": "text", "a": {"x": "828", "y": "162", "text-anchor": "middle", "font-size": "11"}, "t": "アント"},
-    {"el": "text", "a": {"x": "590", "y": "202", "text-anchor": "middle", "font-size": "11"}, "t": "{w:event}（L1 の信号）"},
+    {"el": "text", "a": {"x": "590", "y": "202", "text-anchor": "middle", "font-size": "11"}, "t": "{w:event}（{w:signal}）"},
     {"el": "text", "a": {"x": "658", "y": "276", "text-anchor": "start", "font-size": "11"}, "t": "{w:request}"},
     {"el": "text", "a": {"x": "740", "y": "356", "text-anchor": "middle", "font-size": "11"}, "t": "{w:response}"},
     {"el": "text", "a": {"x": "340", "y": "264", "text-anchor": "start", "font-size": "11"}, "t": "{w:nic} で受ける（L1→L2）"},
