@@ -33,6 +33,8 @@ Claude のセッションから ChatGPT（サブスク）にレビューを頼�
 
 レビューの直しをページに入れたら、台帳に足す：`python3 -I pd/scripts/review_log.py add <ページ>.html --ai "ChatGPT（<meta のモデル>）" --commit <meta の commit>`。頭の注意書きの最終レビューの行は、次の生成で台帳から埋まる（`writing.md` §6-8 の 2）。
 
+差分だけを見せて頼んだとき（前のレビューのあとに小さな直しが重なったページ）は、`git diff <前のレビューの commit>..<今の commit> -- <正本の md> <ひな形>` を頼む文に貼り、その箇所だけを見てもらう。台帳には `--ai-diff "ChatGPT（<モデル>）" --base <前のレビューの commit> --commit <meta の commit>` で足す。全体のレビューと分けて出る（2026-12-14）。
+
 ChatGPT.app の画面で頼むときも同じ置き場を使う。アプリに「`<置き場>/<話題>/01-request.md` を読み、`01-reply.md` に回答を書いて」と頼めば、Claude はそれを読む。このときは `thread` ができないので、続きも画面で行う。
 
 ## 読ませるもの
