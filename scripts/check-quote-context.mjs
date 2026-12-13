@@ -17,6 +17,7 @@ const FILES = [
   'pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md',
   'pd/knowledge/research/love-trajectory/READER-love-trajectory.md',
   'pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md',
+  'pd/knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self.md',
   'pd/knowledge/research/ai-collab/READER-ai-collab.md',
 ];
 
