@@ -373,6 +373,13 @@
         "date": "2026-12-10",
         "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
         "version": "1.024"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.035",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "enneagram.html": [
@@ -900,6 +907,13 @@
         "commit": "a5651af5fc08a3ea7507b19391fd190e179c5e44",
         "version": "1.002",
         "model": "ChatGPT（gpt-6.2-sol）"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.007",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "no-road-ahead.html": [
