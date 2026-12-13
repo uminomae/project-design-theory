@@ -155,7 +155,7 @@
 <div class="sf-aspect" id="sf-conformist-control" data-peek-title="順応 › 統制と不確かさ">
 
 - **統制と不確かさ**
-    - <span class="sf-item" id="sf-conf-uncert"><span class="sf-no">18</span><b>不確かさは意識に上らない</b>　不確かさや相反する気持ちは、自分そのものをおびやかすので、まだ意識に上らない（p.31）</span>
+    - <span class="sf-item" id="sf-conf-uncert"><span class="sf-no">18</span><b>不確かさは意識に上らない</b>　不確かさや相反する気持ちは、自分そのものをおびやかすので、まだ意識に上らない（著者は、この段階を「まだ〜ない」と描くこと自体に、西洋でよく見られる偏りがあると断っています）（p.31）</span>
     - <span class="sf-item" id="sf-conf-diverse"><span class="sf-no">19</span><b>違いや多様さに戸惑う</b>　好みや特性や信念や期待の同じ人と自分を重ね、その人たちに結ばれている。違う求めや見方、多様さや複雑さには、戸惑い、おびやかされる（p.32）</span>
 
 </div>
