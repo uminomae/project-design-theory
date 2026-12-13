@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://uminomae.github.io/project-design-theory/as/sitemap.xml
