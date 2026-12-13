@@ -1723,7 +1723,7 @@ A reading of the same chapter from the side of what drives creation is in the Wh
 
 Part 6 looked at the word Love and answered the first question. This is the end of the first half of the reader, whose theme was the driving source.
 
-From here is the second half, whose theme is development. Of the title Love-Driven Development, the first half looked at Love and driven. The second half looks at what the word development points to, and heads toward the second question of the opening.
+The theme of the second half is development. It looks at what the word development points to, and heads toward the second question of the opening.
 
 <!--/TURN-->
 
@@ -1974,7 +1974,7 @@ Then how should the words used within development be checked?
 
 <a id="ldd-screen"></a>In pjdhiro's view, vision, the words of the mind, and value are all names given to vortices born from the field, and vortices cannot be cut off from the field. It can be read that misunderstanding arises where they are cut off and handled like parts inside people or products. The same name may also reach people as different things depending on the developmental stage of the person receiving it ("[The same word is received differently at different stages](developmental-stages.html#同じ言葉が段階で違って受け取られる)" (in Japanese)). So in this part, we check the words used within development before applying theories or instructions. pjdhiro sees Love-Driven Development as something that arranges the words and numbers received before thinking and deciding (the input), a sieve that asks whether one is treating vortices as vortices. In this sieve, one first checks whether words such as value, trust, vision and creation are being treated as single things cut off from the field and the waves.
 
-The three chapters that follow look at this in turn: when checking the words one has received (Where are the words of business misunderstood?), when giving something form (Where does design come in?), and what changes when one checks and how far it works (What changes when the input is arranged?). The first chapter deals with words used in business and management settings, so it limits the discussion to business. The other two take examples from business, but the discussion is not limited to business. What this view is good for and in what situations it is useful are looked at together in the Part 8 chapter "[What is this view good for, and in what situations is it useful?](#ldd-use)".
+The places where one checks fall into the three chapters that follow: when checking the words one has received (Where are the words of business misunderstood?), when giving something form (Where does design come in?), and what changes when one checks and how far it works (What changes when the input is arranged?). The first chapter deals with words used in business and management settings, so it limits the discussion to business. The other two take examples from business, but the discussion is not limited to business. What this view is good for and in what situations it is useful are looked at together in the Part 8 chapter "[What is this view good for, and in what situations is it useful?](#ldd-use)".
 
 
 ## Where are the words of business misunderstood?

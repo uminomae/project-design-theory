@@ -146,7 +146,7 @@ Cockburn and Williams report from interviews that awkward teams, as they were en
 
 </details>
 
-pjdhiro sees the field of computer science as something that could also be called an imitation of humans and organizations. In this chapter, taking easy-to-grasp examples such as AI as clues, we look from the viewpoint of computer science for shapes similar to this page's way of seeing.
+pjdhiro sees the field of computer science as something that could also be called an imitation of humans and organizations. Taking easy-to-grasp examples such as AI as clues, we will look from the viewpoint of computer science for shapes similar to this page's way of seeing.
 
 🚧 Under construction.
 
@@ -220,7 +220,7 @@ The Japanese word for philosophy, *tetsugaku*, was made to translate the English
 
 Hearing that it seeks fundamental principles, one may think of it as a study that leaves action behind and works out correct answers in the head. In Ming China, Xu Ai, a disciple of Wang Yangming, asked him this. People know that they should be devoted to their father and follow their elder brother, yet there are times when they cannot do it. So are knowing and doing not two things? Wang Yangming answered that to know and not to do is simply not yet to know. Knowing something and still not being able to do it is familiar to everyone, and Wang Yangming saw it as not yet knowing.
 
-Philosophy, too, has currents that do not cut knowing off from action, and currents that do not first divide the knowing self from the known thing. This chapter lines up this reader's way of seeing with four currents of philosophy: pragmatism, pure experience, existentialism and the Eastern classics. It lines up, in the words of the original texts, where they look close and where they look different. At the end of the chapter there is a guide for reading further in the original texts.
+Philosophy, too, has currents that do not cut knowing off from action, and currents that do not first divide the knowing self from the known thing. Lining up four of these currents, pragmatism, pure experience, existentialism and the Eastern classics, with this reader's way of seeing in the words of the original texts, there are places where they look close and places where they look different. A guide for reading further in the original texts is at the end of the chapter.
 
 ### <span class="toc-sec"></span>Checking happens within practice
 
