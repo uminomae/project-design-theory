@@ -4,7 +4,7 @@
 
 ## してよいこと
 
-- pjdhiro の Chrome（Claude in Chrome）で、pjdhiro がすでにサインインしている Search Console を開く。
+- pjdhiro の Chrome（Claude in Chrome）で、pjdhiro がすでにサインインしている Search Console を開く。プロパティは `https://uminomae.github.io/`（このサイトはその下にある。`…/project-design-theory/` だけのプロパティは無い）。
 - このサイト（`https://uminomae.github.io/project-design-theory/` の下）の公開した URL について、URL 検査を回し、結果を読む。
 - 検索に出すと決めたページ（`docs/seo-pages.md` の表で「検索に出す」としたもの）の URL について、インデックス登録をリクエストする。
 - カバレッジ・sitemap の状態・検索の表示回数を読んで、報告する。
@@ -21,3 +21,5 @@
 2. Search Console の上の検索の欄に URL を入れて、URL 検査を回す。
 3. 「インデックス登録をリクエスト」を押す。一日に頼める数には上限があるので、新しく出したページと、大きく直したページに絞る。
 4. 結果（登録済み・リクエスト済み・エラー）を、そのページの付箋か報告に書く。
+
+2026-12-13 の時点で、URL 検査は「参照元サイトマップが検出されませんでした」と出る。`project-design-theory/sitemap.xml` をプロパティに出すか（サイトマップの追加）は設定の変更なので、pjdhiro が決める。
