@@ -60,7 +60,7 @@
 
 pjdhiro のやり方を一事例として紹介するページ（やり方の紹介のページ）の、ページ構造の決まり（2026-12-13）。
 
-- **どのページか**：今は Love駆動開発（`love-driven-dev.html`・`-en.html`）と、心の現状分析手法（解説 `psyche-asis.html`・`-en.html` と、まとめ `psyche-asis-summary.html`）と、AI 協働のやり方の記事（AI協働の進め方 `ai-collab.html`・`-en.html`〔2026-12-14〕・AI 壁打ちのやり方の一例 `ai-kabeuchi.html`・`-en.html`）。概念ページ（語を定義するページ・`concept-pages.md`）とは別の種類で、一つのページを両方に入れない。Love駆動開発を分けたページ（`ldd-*.html`）は、題材の章を外に出したもので、やり方の紹介そのものではないので入れない。
+- **どのページか**：今は Love駆動開発（`love-driven-dev.html`・`-en.html`）と、心の現状分析手法（解説 `psyche-asis.html`・`-en.html` と、まとめ `psyche-asis-summary.html`）と、AI 協働のやり方の記事（AI協働の進め方 `ai-collab.html`・`-en.html`〔2026-12-14〕・AI 壁打ちのやり方の一例 `ai-kabeuchi.html`・`-en.html`・AI 壁打ちで自己分析する一例 `ai-kabeuchi-self.html`・`-en.html`〔2026-12-14〕）。概念ページ（語を定義するページ・`concept-pages.md`）とは別の種類で、一つのページを両方に入れない。Love駆動開発を分けたページ（`ldd-*.html`）は、題材の章を外に出したもので、やり方の紹介そのものではないので入れない。
 - **目印**：雛形の `<head>`（viewport の次）に `<meta name="pd-page-kind" content="pjdhiro-method">`、`<body>` に `data-page-kind="pjdhiro-method"` を置く。雛形に書き、生成物には手で書かない。種類に入れるときは二つと、下の正本の行を足す。外すときは三つとも外す。
 - **畳みは必ず置く**：目印のあるページは、概要のすぐ後、本文が始まる前に、閉じた畳み「LLM への申し送り事項」（英語は「Notes handed over to LLMs」。`details#llm-handover`）を一つ持つ。申し送りが無いときも畳みは置き、中に「無し」（英語は「None」）と書く。目印と正本の片方だけ・置く所が無いときは、`build-reader-lp.py` が止める。
 - **人にも見せる**：LLM への配慮は隠さず、人にも見える畳みにする。人の読む流れは、閉じた畳みで妨げない。
@@ -71,7 +71,7 @@ pjdhiro のやり方を一事例として紹介するページ（やり方の紹
 
 ## ノート（ノート集に並べるページ）
 
-ノート集（`shelf-*` のガイド。今は「AI協働のやり方 ノート集」）に並べ、そのつど書き直し続けるページの決まり（2026-12-14）。今は AI協働の進め方（`ai-collab.html`・`-en.html`）と AI 壁打ちのやり方の一例（`ai-kabeuchi.html`・`-en.html`）。上の「やり方の紹介のページ」の決まりも、あわせて当てる。
+ノート集（`shelf-*` のガイド。今は「AI協働のやり方 ノート集」）に並べ、そのつど書き直し続けるページの決まり（2026-12-14）。今は AI協働の進め方（`ai-collab.html`・`-en.html`）と AI 壁打ちのやり方の一例（`ai-kabeuchi.html`・`-en.html`）と AI 壁打ちで自己分析する一例（`ai-kabeuchi-self.html`・`-en.html`）。上の「やり方の紹介のページ」の決まりも、あわせて当てる。
 
 - **章は開いて置く**：どの章にも `<!--OPEN-->` を置き、章ごと畳まない。上の「開くか閉じるか」のページごとの決めは、ノートではこれに代える。
 - **一段落に一つの主旨**：主旨を段落の頭に置き、二つめの主旨が出たら段落を分ける。概要の「今の答え」のような枠の中も、主旨ごとに段落を分ける。

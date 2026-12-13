@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/ai-kabeuchi-self.html を直接編集しないでください。
+  正本:   knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 分類「AI 協働のやり方」のノート（カテゴリ AI 壁打ち・2026-12-14・付箋 i20261213180400sde）。検索に出す（随時更新中・ベータ版）。英語版 ai-kabeuchi-self-en.html と hreflang で結ぶ。llms.txt・llms-full.txt・sitemap.xml に置く
+  - やり方の紹介のページ（docs/rules/structure.md）。申し送りの正本は knowledge/research/method-pages/llm-handover.json
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「AI 壁打ちで自己分析する一例：自分にしか読めなかったやり方を、AI と言葉にする」のページです（随時更新中・ベータ版）。AI 壁打ちを自己分析に使う一例。AI に役を与えるのでなく、自分の判断の仕方を AI が読める文書に書き出し、AI がそれで同じように判断できるかを試し、外れた所を自分の輪郭として書き留める。本人の言葉と AI の文を分け、AI の読みを本人が正し、膨らんだものは原典で削り、判定は本人に委ねる。Claude が repo を見て、働いていると読めた pjdhiro の使い方を取り出したページ。
+  本人の言葉は「pjdhiro の振り返り：」などのカードで引用（私というアプリを、読めるようにした一年で出すと決めた言葉の再掲）。ほかの文は Claude。repo（このサイトの原稿と規約）にあるものだけで組んでいる。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
+    <meta name="pd-page-kind" content="pjdhiro-method">
+    <title>AI 壁打ちで自己分析する一例：自分にしか読めなかったやり方を、AI と言葉にする | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self-en.html">
+    <link rel="alternate" hreflang="x-default" href="https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="AI 壁打ちを自己分析に使う一例。AI に役を与えるのでなく、自分の判断の仕方を AI が読める文書に書き出し、AI がそれで同じように判断できるかを試し、外れた所を自分の輪郭として書き留める。本人の言葉と AI の文を分け、AI の読みを本人が正し、膨らんだものは原典で削り、判定は本人に委ねる。Claude が repo を見て、働いていると読めた pjdhiro の使い方を取り出したページ。">
+    <meta property="og:title" content="AI 壁打ちで自己分析する一例：自分にしか読めなかったやり方を、AI と言葉にする">
+    <meta property="og:description" content="AI 壁打ちを自己分析に使う一例。AI に役を与えるのでなく、自分の判断の仕方を AI が読める文書に書き出し、AI がそれで同じように判断できるかを試し、外れた所を自分の輪郭として書き留める。本人の言葉と AI の文を分け、AI の読みを本人が正し、膨らんだものは原典で削り、判定は本人に委ねる。Claude が repo を見て、働いていると読めた pjdhiro の使い方を取り出したページ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="AI 壁打ちで自己分析する一例：自分にしか読めなかったやり方を、AI と言葉にする">
+    <meta name="twitter:description" content="AI 壁打ちを自己分析に使う一例。AI に役を与えるのでなく、自分の判断の仕方を AI が読める文書に書き出し、AI がそれで同じように判断できるかを試し、外れた所を自分の輪郭として書き留める。本人の言葉と AI の文を分け、AI の読みを本人が正し、膨らんだものは原典で削り、判定は本人に委ねる。Claude が repo を見て、働いていると読めた pjdhiro の使い方を取り出したページ。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-14">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "AI 壁打ちで自己分析する一例：自分にしか読めなかったやり方を、AI と言葉にする",
+          "description": "AI 壁打ちを自己分析に使う一例。AI に役を与えるのでなく、自分の判断の仕方を AI が読める文書に書き出し、AI がそれで同じように判断できるかを試し、外れた所を自分の輪郭として書き留める。本人の言葉と AI の文を分け、AI の読みを本人が正し、膨らんだものは原典で削り、判定は本人に委ねる。Claude が repo を見て、働いていると読めた pjdhiro の使い方を取り出したページ。",
+          "keywords": "AI 壁打ち, AI 壁打ち 自己分析, ChatGPT 壁打ち 自己分析, 自己分析, メタ認知, リファクタリング, ハルシネーション, 生成 AI 使い方, AI 協働, Claude, 心の現状分析手法, Love駆動開発, プロジェクトデザイン",
+          "url": "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-14",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Published",
+          "about": [{"@type": "Thing", "name": "AI 壁打ち"}, {"@type": "Thing", "name": "AI 協働"}, {"@type": "Thing", "name": "自己分析"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方の言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow" data-page-kind="pjdhiro-method">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「AI 壁打ちで自己分析する一例：自分にしか読めなかったやり方を、AI と言葉にする」のページです（随時更新中・ベータ版）。AI 壁打ちを自己分析に使う一例。AI に役を与えるのでなく、自分の判断の仕方を AI が読める文書に書き出し、AI がそれで同じように判断できるかを試し、外れた所を自分の輪郭として書き留める。本人の言葉と AI の文を分け、AI の読みを本人が正し、膨らんだものは原典で削り、判定は本人に委ねる。Claude が repo を見て、働いていると読めた pjdhiro の使い方を取り出したページ。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が調査し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>AI 壁打ちで自己分析する一例：自分にしか読めなかったやり方を、AI と言葉にする</h1>
+                <p class="reader-subtitle">AI 協働のやり方：自分を知ることに、AI 壁打ちを使う</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="love-trajectory.html">私というアプリを、読めるようにした一年</a> ・
+                <a href="ai-kabeuchi-self-en.html" hreflang="en" lang="en">English</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

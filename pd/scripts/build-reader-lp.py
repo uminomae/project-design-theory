@@ -505,6 +505,21 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 壁打ちで自己分析する一例（分類「AI 協働のやり方」のノート・カテゴリ AI 壁打ち・やり方の紹介のページ・2026-12-14）。
+        # 検索の語（ai 壁打ち 自己分析）に合わせた視点で、私というアプリを、読めるようにした一年・心の現状分析手法から切り取る
+        ROOT / "knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self.md",
+        ROOT / "scripts/reader-ai-kabeuchi-self-template.html",
+        ROOT / "reader/ai-kabeuchi-self.html",
+        "flow",
+    ),
+    (
+        # 英語版（Claude の訳・2026-12-14）。日本語版を直したら、同じ作業で合わせる
+        ROOT / "knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self-en.md",
+        ROOT / "scripts/reader-ai-kabeuchi-self-en-template.html",
+        ROOT / "reader/ai-kabeuchi-self-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/reading-directions/READER-reading-directions.md",
         ROOT / "scripts/reader-reading-directions-template.html",
         ROOT / "reader/reading-directions.html",
