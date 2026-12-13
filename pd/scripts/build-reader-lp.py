@@ -475,6 +475,21 @@ PAGES = [
         "flow",
     ),
     (
+        # AI協働の進め方（分類「AI 協働のやり方」の正本・やり方の紹介のページ・2026-12-14）。
+        # Love駆動開発の巻末の節 #ldd-collab から、サイト全体に当たる所を分けた
+        ROOT / "knowledge/research/ai-collab/READER-ai-collab.md",
+        ROOT / "scripts/reader-ai-collab-template.html",
+        ROOT / "reader/ai-collab.html",
+        "flow",
+    ),
+    (
+        # 英語版（Claude の訳・2026-12-14）。日本語版を直したら、同じ作業で合わせる
+        ROOT / "knowledge/research/ai-collab/READER-ai-collab-en.md",
+        ROOT / "scripts/reader-ai-collab-en-template.html",
+        ROOT / "reader/ai-collab-en.html",
+        "flow",
+    ),
+    (
         # AI 壁打ちのやり方の一例（分類「AI 協働のやり方」の単発の記事・やり方の紹介のページ・2026-12-13）。
         # 検索の語と読む人の興味に合わせた視点で repo を切り取る。repo にあるものと引いた出典だけで組む
         ROOT / "knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md",

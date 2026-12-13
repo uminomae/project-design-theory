@@ -24,7 +24,7 @@ pjdhiro expects that if what Claude writes is 60 percent right, it works as scaf
 
 <a id="kb-what"></a>On this page, an AI sounding board means throwing a question at an AI, taking what comes back, and throwing the next question, so that the back-and-forth lets you check and widen your own thinking.
 
-Many of the readers on this site are written in that very form. pjdhiro puts questions and requests to Claude (Anthropic's AI), and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward ("[How the collaboration with AI proceeds](love-driven-dev-en.html#ldd-collab)").
+Many of the readers on this site are written in that very form. pjdhiro puts questions and requests to Claude (Anthropic's AI), and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward ("[How the collaboration with AI proceeds](ai-collab-en.html)").
 
 The use is less in polishing text than in researching and coming to know things. To build a theory of project design, this site has gathered theories from psychology, management, physics and elsewhere. That way of gathering is itself a sounding board with AI.
 
@@ -34,9 +34,9 @@ The use is less in polishing text than in researching and coming to know things.
 
 <strong>pjdhiro's view (translated by Claude):</strong>I can't check whether Claude is right. It's too broad. Still, if what Claude writes is 60 percent right, I expect it to work as scaffolding for divergent thinking. At least, I think readers will notice something about their own viewpoint. What subject sees what object is something like a foundation running through this page, and I think there is a certain meaning even in just contributing to that. Because it would be hard to make every understanding in one leap. It took me many years too.
 
-("[How the collaboration with AI proceeds](love-driven-dev-en.html#ldd-collab)")
+("[How the collaboration with AI proceeds](ai-collab-en.html)")
 
-What is sought here is less the right answer itself than clues for where to widen one's thinking. The Love-Driven Development reader puts this stance as follows: Claude sometimes makes mistakes, but because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors.
+What is sought here is less the right answer itself than clues for where to widen one's thinking. The page "How the collaboration with AI proceeds" puts this stance as follows: Claude sometimes makes mistakes, but because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors.
 
 ## Papers as scaffolding for viewpoints, not as argument
 
@@ -44,7 +44,7 @@ What is sought here is less the right answer itself than clues for where to wide
 
 <strong>pjdhiro's view (translated by Claude):</strong>I refer to various papers, but not for argument; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
 
-("[How the collaboration with AI proceeds](love-driven-dev-en.html#ldd-collab)")
+("[How the collaboration with AI proceeds](ai-collab-en.html)")
 
 So that this can be left to the reader, the sources carry links to the originals. Readers need not take the AI's answer as it is; they can follow it to the original and check.
 
@@ -62,7 +62,7 @@ On this site too, Claude once wrote frameworks with plausible names such as "fiv
 
 ### Write down the gaps and put them into the instructions read every time
 
-<a id="kb-eval"></a>pjdhiro reviews what Claude wrote and writes down, together with the reasons, the places where pjdhiro's judgment and Claude's diverged. The judgments written down are put into the instructions that Claude reads every time before starting to write ("[How the collaboration with AI proceeds](love-driven-dev-en.html#ldd-collab)").
+<a id="kb-eval"></a>pjdhiro reviews what Claude wrote and writes down, together with the reasons, the places where pjdhiro's judgment and Claude's diverged. The judgments written down are put into the instructions that Claude reads every time before starting to write ("[How the collaboration with AI proceeds](ai-collab-en.html)").
 
 In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer. Rather than retraining the model, it changes behavior through the context it is given to read, which corresponds to in-context learning (Brown et al. 2020). In programming terms, pjdhiro's judgments are test cases holding the expected output, and checking whether an error corrected before is being repeated is a regression test.
 
@@ -76,7 +76,7 @@ The rule is that each line holds only a date and one line generalizing the view 
 
 ### Move repeated errors into automatic checks
 
-<a id="kb-check"></a>Of the repeated errors, those a machine can detect are moved into automatic checks ("[How the collaboration with AI proceeds](love-driven-dev-en.html#ldd-collab)"). For example, there is a check that a card with pjdhiro's words is not placed without a sentence saying why those words came up ([check-quote-context.mjs](https://github.com/uminomae/project-design-theory/blob/main/scripts/check-quote-context.mjs)). It reduces what a person must look at by eye every time, so that attention goes only where judgment is needed.
+<a id="kb-check"></a>Of the repeated errors, those a machine can detect are moved into automatic checks ("[How the collaboration with AI proceeds](ai-collab-en.html)"). For example, there is a check that a card with pjdhiro's words is not placed without a sentence saying why those words came up ([check-quote-context.mjs](https://github.com/uminomae/project-design-theory/blob/main/scripts/check-quote-context.mjs)). It reduces what a person must look at by eye every time, so that attention goes only where judgment is needed.
 
 ## A gap can also be a cue to look again at your own words
 
@@ -128,8 +128,8 @@ A reading that sets this beside how this site is made is on another page (in Jap
 <a id="kb-links"></a>This page is cut out from the following pages.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="love-driven-dev-en.html#ldd-collab">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What I Want to Call Love-Driven Development β: How the collaboration with AI proceeds</span><span class="reader-linkcard__sub">The 60 percent scaffolding, how papers are placed, and making gaps in judgment into an evaluation set.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html#ldd-collab</span></span>
+<a class="reader-linkcard glow-link" href="ai-collab-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The 60 percent scaffolding, how papers are placed, and making gaps in judgment into an evaluation set.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-collab-en.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="love-trajectory.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable (in Japanese)</span><span class="reader-linkcard__sub">The record of a year of cutting back what AI had inflated against the originals, and rewriting it in plain words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
@@ -153,7 +153,7 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 
 <details><summary>Sources</summary>
 
-- Brown, T. B. et al. (2020). Language Models are Few-Shot Learners. *Advances in Neural Information Processing Systems* 33 ([arXiv](https://arxiv.org/abs/2005.14165); checked as in the sources of "[How the collaboration with AI proceeds](love-driven-dev-en.html#ldd-collab)")
+- Brown, T. B. et al. (2020). Language Models are Few-Shot Learners. *Advances in Neural Information Processing Systems* 33 ([arXiv](https://arxiv.org/abs/2005.14165); checked as in the sources of "[How the collaboration with AI proceeds](ai-collab-en.html)")
 - Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv ([DOI](https://doi.org/10.51094/jxiv.5731); pages and checking in "[pjdhiro's way, set beside Vibe to Code](vibe-to-code.html#vc-paper)", in Japanese)
 
 </details>

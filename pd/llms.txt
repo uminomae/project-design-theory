@@ -127,8 +127,14 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 ### AI 協働のやり方（ガイド）
 - URL: https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html
 - English: https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html
-- One-line: The guide page "Ways of collaborating with AI": cards of notes on how to use AI to research and think things through, each kept up to date. Notes can be filtered by category (for now "AI kabeuchi", using AI as a sounding board), searched and sorted; the view is kept in the URL query (cat, sort, q; e.g. shelf-ai-collab.html?cat=ai-kabeuchi&sort=new). Card titles and descriptions are generated from each article's own head.
+- One-line: The guide page "Ways of collaborating with AI": cards of notes on how to use AI to research and think things through, each kept up to date. Notes can be filtered by category (for now "Overall approach" and "AI kabeuchi", using AI as a sounding board), searched and sorted; the view is kept in the URL query (cat, sort, q; e.g. shelf-ai-collab.html?cat=ai-kabeuchi&sort=new). Card titles and descriptions are generated from each article's own head.
 - Status: updated over time (beta). Written by Claude.
+
+### AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方
+- URL: https://uminomae.github.io/project-design-theory/reader/ai-collab.html
+- One-line: How pjdhiro and an AI (Claude) divide the work of writing the readers on this site; the page other pages point to for the overall approach, and the first entry of the guide "Ways of collaborating with AI". pjdhiro puts questions and requests, and Claude researches and answers; papers are placed as scaffolding for viewpoints, not as argument; gaps in judgment are written down with their reasons and put into the instructions Claude reads every time (close to an evaluation set and regression tests). Split out from the back-matter section of Love-Driven Development (2026-12-14).
+- Status: updated over time (beta). Written by Claude; pjdhiro's words are quoted and marked.
+- English version: https://uminomae.github.io/project-design-theory/reader/ai-collab-en.html — "How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site", translated by Claude from the Japanese page (2026-12-14).
 
 ### AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする
 - URL: https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html
