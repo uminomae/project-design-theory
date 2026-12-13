@@ -1219,6 +1219,13 @@
         "commit": "9dc60abb117a73299dee0fad48ea65bca096efba",
         "version": "1.009",
         "who": "pjdhiro"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.013",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "psyche-asis.html": [
@@ -1578,6 +1585,15 @@
         "date": "2026-12-01",
         "commit": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
         "version": "1.020"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.032",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
+        "base_version": "1.020"
       }
     ]
   }
