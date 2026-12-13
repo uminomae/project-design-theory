@@ -36,7 +36,7 @@
 
 <a id="km-hubs"></a>概念ページのうち、ほかの読み物から多く呼ばれているものを並べます（6 ページ以上）。数は、どれだけ重要かではなく、どれだけ多くの話題から呼ばれているかの目安です。形は、まだ分けていません。
 
-- [発達段階とは](developmental-stages.html)：46 ページから
+- [自我の発達段階とは](developmental-stages.html)：46 ページから
 - [心理的防衛機制とは](defense-mechanisms.html)：25 ページから
 - [不安とは](anxiety.html)：21 ページから
 - [止観とは](shikan.html)：20 ページから

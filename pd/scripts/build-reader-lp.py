@@ -973,7 +973,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 能動・受動と Falling を、自他と認知の円に置く（試し・工事中。旧題 自己と自他と認知の円）。図は src/self-stage-circle.js。発達段階とはにも埋め込む（pjdhiro 2026-12-02）
+        # 能動・受動と Falling を、自他と認知の円に置く（試し・工事中。旧題 自己と自他と認知の円）。図は src/self-stage-circle.js。自我の発達段階とはにも埋め込む（pjdhiro 2026-12-02）
         ROOT / "knowledge/research/self-stage-circle/READER-self-stage-circle.md",
         ROOT / "scripts/reader-self-stage-circle-template.html",
         ROOT / "reader/self-stage-circle.html",
@@ -1002,7 +1002,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 恐れから、発達段階と性格をつないでみる（工事中・探索中のノート）。仮定と仮説を番号つきで先に置き、その上で暫定の見取りを組む（2026-12-09）。
+        # 恐れから、自我の発達段階と性格をつないでみる（工事中・探索中のノート）。仮定と仮説を番号つきで先に置き、その上で暫定の見取りを組む（2026-12-09）。
         # HOME・棚・サイトマップに載せず、ほかのページからもまだ指さない
         ROOT / "knowledge/research/fear-stages-personality/READER-fear-stages-personality.md",
         ROOT / "scripts/reader-fear-stages-personality-template.html",

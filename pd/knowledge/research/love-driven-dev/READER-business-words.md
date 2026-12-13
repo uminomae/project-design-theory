@@ -210,7 +210,7 @@ GRIT を読み解くとき、pjdhiro が先に気にかけているのは、そ�
 
 </details>
 
-内発的動機の論を読むなら、[内発的動機とは](intrinsic-motivation.html)から、ライアンとデシの論文へ辿れます。段階の論は、[発達段階とは](developmental-stages.html)から辿れます。
+内発的動機の論を読むなら、[内発的動機とは](intrinsic-motivation.html)から、ライアンとデシの論文へ辿れます。段階の論は、[自我の発達段階とは](developmental-stages.html)から辿れます。
 
 <a id="ldd-negative-capability"></a>
 
