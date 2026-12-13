@@ -128,7 +128,7 @@ page:
 
 段階の移り方について、pjdhiro は、プリゴジンの散逸構造が近いと見ています。縁と渦はほとんど同時に起き、そのために場が揺らぎ、そのあとに新しい安定になります。瞬時に起きたように見えても、始まりは場が揺らいだときにある、という見方です。
 
-（参考：[Love駆動開発と呼びたいもの](https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html#ldd-vortex) の章「言葉は、波間に見えた渦の名前」）
+（参考：Love駆動開発と呼びたいもの β から分けたページ「[創造は、どんな形をしているのか](https://uminomae.github.io/project-design-theory/reader/ldd-creation.html#ldd-vortex)」の中の「言葉は、波間に見えた渦の名前」）
 
 </div>
 </details>

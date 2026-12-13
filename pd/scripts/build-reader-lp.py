@@ -41,6 +41,34 @@ PAGES = [
         "flow",
     ),
     (
+        # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-viewpoints.md",
+        ROOT / "scripts/reader-ldd-viewpoints-template.html",
+        ROOT / "reader/ldd-viewpoints.html",
+        "flow",
+    ),
+    (
+        # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-creation.md",
+        ROOT / "scripts/reader-ldd-creation-template.html",
+        ROOT / "reader/ldd-creation.html",
+        "flow",
+    ),
+    (
+        # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-physics.md",
+        ROOT / "scripts/reader-ldd-physics-template.html",
+        ROOT / "reader/ldd-physics.html",
+        "flow",
+    ),
+    (
+        # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-unconscious.md",
+        ROOT / "scripts/reader-ldd-unconscious-template.html",
+        ROOT / "reader/ldd-unconscious.html",
+        "flow",
+    ),
+    (
         # 第七部の章「事業の言葉は、どこで誤解されるか」を別ページに分けた（2026-12-13）。
         # 元のページの前に作る（<!--MOVED-ANCHORS--> の表）。出典は元のページの後の出典と参照の一覧に入る
         ROOT / "knowledge/research/love-driven-dev/READER-business-words.md",
@@ -108,6 +136,34 @@ PAGES = [
         ROOT / "knowledge/research/psychological-safety/READER-psychological-safety-en.md",
         ROOT / "scripts/reader-psychological-safety-en-template.html",
         ROOT / "reader/psychological-safety-en.html",
+        "flow",
+    ),
+    (
+        # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-viewpoints-en.md",
+        ROOT / "scripts/reader-ldd-viewpoints-en-template.html",
+        ROOT / "reader/ldd-viewpoints-en.html",
+        "flow",
+    ),
+    (
+        # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-creation-en.md",
+        ROOT / "scripts/reader-ldd-creation-en-template.html",
+        ROOT / "reader/ldd-creation-en.html",
+        "flow",
+    ),
+    (
+        # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-physics-en.md",
+        ROOT / "scripts/reader-ldd-physics-en-template.html",
+        ROOT / "reader/ldd-physics-en.html",
+        "flow",
+    ),
+    (
+        # Love駆動開発の章を別ページに分けた（2026-12-13）。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-unconscious-en.md",
+        ROOT / "scripts/reader-ldd-unconscious-en-template.html",
+        ROOT / "reader/ldd-unconscious-en.html",
         "flow",
     ),
     (

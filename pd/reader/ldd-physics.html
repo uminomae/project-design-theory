@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/ldd-physics.html を直接編集しないでください。
+  正本:   knowledge/research/love-driven-dev/READER-ldd-physics.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - Love駆動開発と呼びたいもの β の第二部の章「物理と、構造はどこまで似ているか」を、ページが長すぎて読み込めないため、中身を変えずに別ページに分けた（2026-12-13）。元のページの古いアンカーは src/reader-flow.js がここへ送る
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）の第二部の章「物理と、構造はどこまで似ているか」を、別のページに分けたものです。
+  心で感じていることと、物理が描く形とが、どこまで同じ構造をしているか。四つの探究と物理の形（重力の井戸・波の位相・観測・場の揺らぎ）、心という解釈装置、神経の中で量子は効いているか（未決着）を見る。
+  章は初めから開いていますが、出典は閉じた details 要素の中にあります。前後の文脈は元のページで読むこと。
+  pjdhiro 本人の言葉は「pjdhiro の見方／問い：」などで引用。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>物理と、構造はどこまで似ているか | プロジェクトデザイン論</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ldd-physics.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/ldd-physics.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/ldd-physics-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="心で感じていることと、物理が描く形とが、どこまで同じ構造をしているか。四つの探究と物理の形（重力の井戸・波の位相・観測・場の揺らぎ）、心という解釈装置、神経の中で量子は効いているか（未決着）を見る。">
+    <meta property="og:title" content="物理と、構造はどこまで似ているか">
+    <meta property="og:description" content="心で感じていることと、物理が描く形とが、どこまで同じ構造をしているか。四つの探究と物理の形（重力の井戸・波の位相・観測・場の揺らぎ）、心という解釈装置、神経の中で量子は効いているか（未決着）を見る。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ldd-physics.html">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="物理と、構造はどこまで似ているか">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-13">
+    <meta property="article:modified_time" content="2026-12-13">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "物理と、構造はどこまで似ているか",
+          "description": "心で感じていることと、物理が描く形とが、どこまで同じ構造をしているか。四つの探究と物理の形（重力の井戸・波の位相・観測・場の揺らぎ）、心という解釈装置、神経の中で量子は効いているか（未決着）を見る。",
+          "keywords": "物理, 構造, 重力の井戸, 波の位相, 観測, 場の揺らぎ, 量子, ボーム, Love駆動開発, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/ldd-physics.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ldd-physics.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-13",
+          "dateModified": "2026-12-13",
+          "creativeWorkStatus": "Published",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="ldd-physics.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="ldd-physics-en.html" hreflang="en" lang="en">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）の第二部の章「物理と、構造はどこまで似ているか」を、別のページに分けたものです。心で感じていることと、物理が描く形とが、どこまで同じ構造をしているか。四つの探究と物理の形（重力の井戸・波の位相・観測・場の揺らぎ）、心という解釈装置、神経の中で量子は効いているか（未決着）を見る。前後の文脈は元のページで読むこと。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-13<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-ldd-physics.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero" id="overview">
+                <h1>物理と、構造はどこまで似ているか <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">Love駆動開発と呼びたいもの β の第二部から</p>
+            </header>
+            <article class="reader-article prose-block">
+<p>このページは、「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」の第二部の章「物理と、構造はどこまで似ているか」を、別のページに分けたものです。前後の文脈は、元のページで読めます。</p>
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="物理と構造はどこまで似ているか" open><summary><h2 class="sec-h2">物理と、構造はどこまで似ているか</h2></summary><div class="secbody">
+
+
+<p><a id="ldd-physics"></a>この章の問いは、心で感じていることと、物理が描く形とが、どこまで同じ構造をしているか、です。たとえに、熱さを置きます。サウナに入ると、肌が熱いと感じます。熱い、という感じは一つです。十九世紀の後半の物理は、気体の温度を、目に見えない無数の分子の、動きのエネルギーの平均と結びつけて説明しました。一つの感じの下で、無数の分子の動きが起きていたことになります。</p>
+<p>このたとえで言いたいことは、二つです。一つめは、下の層の説明が見つかっても、上の層の感じは消えないことです。分子の動きが分かったあとも、熱いという感じはそのままあり、説明は、体が何を受け取っていたのかを教えてくれただけでした。だから、物理と心を並べても、心は分子の動きにすぎない、という話にはなりません。二つめは、感じの下に、まだ見えていない層があるかもしれないことです。引き寄せられる、何かが湧く、という感じの下にも、熱にとっての分子の動きのようなものがあるのではないか。これが、このあとに置く pjdhiro の見立てです。それが物理と同じ法則に従うかは、まだ分かりません。この章は、まず形がどこまで似ているかを見ます。</p>
+<p>一つのものを、いくつもの形から見るやり方は、物理の中にもあります。物理学者のボームは、教科書『量子論』（1951 年）で、光がある場面では粒子のように、別の場面では波のようにふるまうことを説明するのに、<a href="love-driven-dev.html#ldd-blind-elephant">群盲象を評す</a>の話を引きました。象という一つの考えが盲人たちの別々の経験をまとめるように、光についての別々の経験をまとめる一つの考えを見つけられるか、と問います。この章で並べる物理の形も、どれか一つが Love の答えなのでなく、見えない駆動源の一面に触れているものとして並べます。</p>
+<p>第二部の二つの章は、<a href="gravity-well.html">重力の井戸</a>と、畳みで触れた古典から量子への縮尺の持ち替え、波間の渦と場の揺らぎと、物理の形を借りてきました。この章では、借りた形を一か所に集め、この読み物が部品にしている四つの探究のそれぞれが、物理のどの形と重なって見えるかを置きます。</p>
+<ul>
+<li>駆動源は、重力の井戸の中心に。動かしている中心が、動かされている側からは見えにくい形です。</li>
+<li>欠損は、波の向き（位相）に。それだけでは数に出ないのに、働いている形です。</li>
+<li>意識は、測ることに。測るあいだ、測る側と測られる側を合わせて一つに書く形です。</li>
+<li>創造は、場の揺らぎに。名前の付いた渦が、場から切り離せない形です。</li>
+</ul>
+<p>どれも、見えないものが、見える動きを決めている、という形です。物理の側の説明は、畳み「詳しく — 四つの探究と、物理の形」に置きます。</p>
+<p>借りられるのは、その下に一つの見立てがあるからです。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見立て：</strong>抽象的には、そして本質的には、私は　物質を構成する波動と広い意味での愛は、同じ物理法則に従っているのではないか？という見立てです。　たとえるならば、重力や素粒子の波動が人体でも起きているかもしれない、などの。妄想ですが。</p>
+</blockquote>
+<p>pjdhiro が考えているのは、脳の神経に伝わる神経伝達物質と、その後の信号の処理の中で、量子論的なことが起きているのではないか、ということです。心という解釈装置が、それを愛や感情として認知している。人間の認知と解釈は、そのようにできているのではないか、という見立てです。</p>
+<p>同じ法則であるかどうかは、確かめる手前に置いたままです。問い続けているのは、構造がどこまで似ているかです。脳の中で量子の効果が働いているかは、量子生物学で調べられていて、まだ答えが出ていません（畳み「見立てを文字どおりに取ると」）。</p>
+<details class="acc"><summary>詳しく — 四つの探究と、物理の形</summary>
+
+<p><strong>駆動源と重力。</strong> 重力の井戸の図では、周りのものは、中心の質量がつくるくぼみに沿って回ります。動かしている中心が、動かされている側からは見えにくいところが、前の章の駆動源と重なります。</p>
+<p><strong>欠損と、波の位相。</strong> 量子力学の波には、大きさと向き（位相）があります。粒子がどのあたりに見つかるかの確率は、波の大きさ（絶対値の二乗。位置ごとの確率の密度）で決まり、向きは入りません。けれど条件をそろえて二つの波を重ねると、向きの差が、干渉の縞としてはっきり現れます。位相そのものは、それだけでは数に出ないのに、重なったところで確かな違いを生む。</p>
+<p>認知の上では 0 なのに働いている値、という欠損駆動思考の形（第三部の「<a href="love-driven-dev.html#ldd-kesson">信号と考えがずれると、欠けを感じる</a>」の章で、虚軸のたとえとして見ます）と、ここが重なります。重なるのは、振る舞いのほうです。虚軸の値は大きさで、行動の軸への射影が 0 になります。位相は向きで、絶対値をとると消えます。数に出ない理由は別ですが、それだけでは数に出ないのに働いている、というところが同じです。</p>
+<p><strong>意識と、観測。</strong> 量子の世界では、測ることが、相手の状態を変えることがあります。たとえば位置を正確に測ると、運動量が乱されます。測定の模型では、測るあいだ、測られる対象と、装置の中の小さな部分（プローブ）を、合わせて一つの系として、その時間の変化を書きます。測り終えたあとは、プローブの側だけを測り、目盛りに読みます。模型が書いているのはここまでで、観る側と観られる側が分けられなくなる、とは書いていません。このページは、測るあいだ二つを合わせて書くこの形を、自分を分けていくメタ認知の行き着く先と重ねて、たとえとして見ています。</p>
+<p><strong>創造と、場の揺らぎ。</strong> 場の量子論では、粒子は場の揺れ方の一つ（励起）として現れます。これとは別に、流体の話として、超流動のヘリウムでは、渦の回りの流れ（循環）が、決まった単位でしか現れません。流体の中では、渦そのものが、流体から切り離せない形として現れる例があります。どちらも、名前の付いた渦を場から取り出せない、という創造の形と重なります。</p>
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：Born (1954) ノーベル講演 "The statistical interpretation of quantum mechanics"（<a href="https://www.nobelprize.org/uploads/2018/06/born-lecture.pdf">確率は絶対値の二乗。nobelprize.org の PDF</a> で本文照合済。PDF の p.7）／<a href="https://doi.org/10.1103/PhysRevA.67.042105">Ozawa (2003)</a> <em>Phys. Rev. A</em> 67:042105（測るあいだ、対象と装置の中のプローブを合わせて一つの系として書く。著者の arXiv の投稿稿 <a href="https://arxiv.org/abs/quant-ph/0207121v1">quant-ph/0207121v1</a> で本文照合済。測定の模型と、そのあとプローブの側だけを測ること p.2、位置と運動量のばらつきが有限の状態では、位置を測る誤差と運動量の擾乱が両方ゼロにはならず、その積は素朴な限界より小さくできる箇所 p.3）・Rozema et al. (2012) <em>Phys. Rev. Lett.</em> 109:100404（一つの光子の偏光の二つの成分で、測る誤差と擾乱の積が素朴な限界より小さくなることを実験で示した。著者の arXiv の投稿稿 1208.0034v2 で本文照合済。p.1 の要旨・p.2）／<a href="https://doi.org/10.1098/rspa.1961.0029">Vinen (1961)</a> <em>Proc. R. Soc. A</em> 260:218（超流動の渦の量子化。出版社 Royal Society の PDF の Wayback の記録（2019 年 10 月 26 日）で本文照合済。p.218 の要旨）。</p>
+</details>
+
+</details>
+
+<details class="acc"><summary>詳しく — 心という解釈装置</summary>
+
+<p>体の中で起きた信号を、心が解釈して感情として感じ取る、という見方は、研究にもあります。ここで言う感情は、感じられる気持ちのことです。「感情」の語は、体と脳の状態、感じられる気持ち、言葉の概念を、一緒に指してきました（「<a href="emotion.html#emo-meanings">感情とは</a>」）。バレットの構成主義的な情動の理論（英語では emotion の理論）は、脳が体の内側からの信号を、それまでに覚えた概念で解釈し、その場で情動をつくっている、と考えます。同じ感覚にも、いくつもの原因がありうる、という説明です。</p>
+<p>この読み物の言葉で言えば、体は値そのものの大きさを受け取り、心という解釈装置が、それを射影して、愛や不安として読む。同じ見えない先が、どう読まれるかは、湧いている信号で変わります。</p>
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：<a href="https://doi.org/10.1093/scan/nsw154">Barrett (2017)</a> "The theory of constructed emotion: an active inference account of interoception and categorization", <em>Social Cognitive and Affective Neuroscience</em> 12(1):1（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/">PMC5390700</a> の全文で本文照合済。概念で感覚を分類して情動をつくる箇所は「The computational architecture of the brain is a conceptual system plus pattern generators」の節、同じ感覚にいくつもの原因がありうる箇所は p.7 の脚注 14）。</p>
+</details>
+
+</details>
+
+<details class="acc"><summary>見立てを文字どおりに取ると — 神経の中で、量子は効いているか</summary>
+
+<p>pjdhiro は、同じ法則なのではないかと思うほど似ていることがあり、同じ法則であれば、むしろ信じやすい、と感じています。</p>
+<p>人の体も物質でできていて、物理の法則の外にあるとは考えにくいものです。ただ、神経の信号の処理に量子の効果がどこまで効いているかは、研究者のあいだでもまだ答えが出ていません。</p>
+<p>生き物の中で量子の効果が働くことは、量子生物学として調べられています。たとえば、酵素の反応で、粒子が壁をすり抜けるトンネル効果が関わっていることが知られています。</p>
+<p>脳については、提案と、2020 年代の実験の芽と、反対の計算があります。いまの神経科学は、神経伝達物質の放出と受け取り、その後の電気の信号を、ほとんど古典の物理で書いています。脳の中の量子の効果の総説も、研究は大部分が理論にとどまる、とまとめています。量子の効果が神経の信号の処理に効いているかは、確かめられても、否定されきってもいない、というのが現在地です。情動や愛そのものを、脳の中の量子の効果と結びつけて調べた査読の研究は、ここで確かめた文献の中には見当たりません。pjdhiro の見立ては、この確かめの手前に置いたままです。</p>
+<details class="acc"><summary>詳しく — 提案・実験・反論の一つずつ</summary>
+
+<p>脳については、いくつかの提案があります。ペンローズとハメロフは、神経細胞の中の微小管で量子の過程が進み、それがある条件で自ずと収縮するたびに意識の瞬間が生じる、という説を出しました。フィッシャーは、リンの原子核のスピンが、脳の中で量子の情報を長く保てるかもしれない、と提案しました。イオンチャネルの中で、量子のコヒーレンスがイオンの通り方に関わるかもしれない、という提案と計算もあります。</p>
+<p>2020 年代には、実験も出てきました。バブコックらは、ブタの脳から取った微小管を溶液に入れて調べ、微小管の中に並ぶトリプトファンが、紫外の光を受けて集団でまとまって光る状態（超放射）をつくることを理論で予測し、その予測と合う、光る効率（蛍光の量子収率）の高まりを実験で測りました。試験管の中の結果で、脳の代謝で出る光がこの状態を通って速く情報を運ぶかもしれない、というのは著者の見通しです。カーンらは、ラットに微小管を安定させる薬を打つと、麻酔のガスで、意識を失った目安とした正向反射（仰向けから姿勢を戻す反射）が消えるまでが平均 69 秒遅れることを示し、麻酔のガスが微小管に結びつくことが意識を失わせる、と示唆しました。量子の効果そのものは測っていません。気分に近いところでは、エッテンバーグらが、躁のモデルのラット（ケタミンで動きを増やしたもの）で、核スピンの違うリチウムの同位体（⁶Li と ⁷Li）を比べ、くり返した試験の四回めには、⁶Li のほうが動きの増えを強く長く抑えたと報告し、核スピンの違いが原因かもしれない、という読みを考察の終わりに置いています。人の脳では、カースケンスとロペス・ペレスが、MRI の信号から、意識に関わる脳の働きが量子のもつれを媒介しているのかもしれない、と示唆しました。</p>
+<p>反対の計算や反論もあります。テグマークは、神経の発火と微小管の励起のモデルで、体温の脳の中では量子の重なりがごく短い時間で壊れ、神経の働きが変わるのにかかる時間よりずっと短い、と見積もりました。プレイヤーとホアは、フィッシャーの提案に要る、何時間も続くもつれに対して、二つのポズナー分子にまたがる核スピンのもつれの寿命は、理想化した計算でも上限は 37 分で、実際はもっと短いだろうと計算しました。カースケンスらの MRI の信号には、ウォーレンが、体温の熱平衡に近い小さなスピンの系の集まりにはもつれは期待できず、報告された信号には古典の物理での説明を除けない、と反論しています。</p>
+</details>
+
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：<a href="https://doi.org/10.1146/annurev-biochem-051710-133623">Klinman &amp; Kohen (2013)</a> <em>Annu. Rev. Biochem.</em> 82:471（酵素のトンネル効果。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4066974/">NIH の PMC にある著者稿の頁</a>の Wayback の記録（2025 年 2 月 15 日）で本文照合済。要旨と「Tunneling」の節）／<a href="https://doi.org/10.1016/j.plrev.2013.08.002">Hameroff &amp; Penrose (2014)</a> <em>Phys. Life Rev.</em> 11:39（<a href="https://web.archive.org/web/20150522052651/http://www.quantumconsciousness.org/sites/default/files/Hameroff%20Penrose%20-%20Consciousness%20in%20the%20Universe-A%20Review%20of%20the%20Orch%20OR%20Theory%20-%202013%20-%20Physics%20of%20Life%20Reviews.pdf">著者 Hameroff のサイトにあった誌面の PDF の Wayback の記録</a>（2015 年 5 月 22 日）で本文照合済。p.39 の要旨）／<a href="https://doi.org/10.1016/j.aop.2015.08.020">Fisher (2015)</a> <em>Ann. Phys.</em> 362:593（著者の arXiv の投稿稿 <a href="https://arxiv.org/abs/1508.05929v2">1508.05929v2</a> で本文照合済。p.1 の要旨）／<a href="https://doi.org/10.1088/1367-2630/12/8/085001">Vaziri &amp; Plenio (2010)</a> <em>New J. Phys.</em> 12:085001（出版社 IOP の公開版で本文照合済。p.1 の要旨）／<a href="https://doi.org/10.1103/PhysRevE.61.4194">Tegmark (2000)</a> <em>Phys. Rev. E</em> 61:4194（著者の arXiv の投稿稿 <a href="https://arxiv.org/abs/quant-ph/9907009v2">quant-ph/9907009v2</a> で本文照合済。p.1 の要旨）／<a href="https://doi.org/10.1021/acs.jpcb.3c07936">Babcock, Montes-Cabrera, Oberhofer, Chergui, Celardo &amp; Kurian (2024)</a> “Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures”, <em>J. Phys. Chem. B</em> 128(17):4035–4046（出版社 ACS の CC BY 版を預けた <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11075083/">PMC11075083</a> で本文照合済。要旨・Samples の節・Conclusions）／<a href="https://doi.org/10.1523/ENEURO.0291-24.2024">Khan ら (2024)</a> “Microtubule-Stabilizer Epothilone B Delays Anesthetic-Induced Unconsciousness in Rats”, <em>eNeuro</em> 11(8):ENEURO.0291-24.2024（<a href="https://www.eneuro.org/content/11/8/ENEURO.0291-24.2024">出版社 SfN の公開版</a>で本文照合済。要旨・Significance Statement・Materials and Methods）／<a href="https://doi.org/10.1016/j.pbb.2020.172875">Ettenberg, Ayala, Krug, Collins, Mayes &amp; Fisher (2020)</a> “Differential effects of lithium isotopes in a ketamine-induced hyperactivity model of mania”, <em>Pharmacol. Biochem. Behav.</em> 190:172875（<a href="https://web.archive.org/web/20240415172032/https://www.kitp.ucsb.edu/sites/default/files/users/mpaf/Ettenberg%20et%20al%202020.pdf">共著者 Fisher の UCSB の頁に置かれた誌面の Wayback の記録</a>（2024 年 4 月 15 日）で本文照合済。p.1・2.1・4）／<a href="https://doi.org/10.1088/2399-6528/ac94be">Kerskens &amp; López Pérez (2022)</a> “Experimental indications of non-classical brain functions”, <em>J. Phys. Commun.</em> 6(10):105001（<a href="https://iopscience.iop.org/article/10.1088/2399-6528/ac94be">出版社 IOP の公開版</a>（CC BY）で本文照合済。要旨・Discussion）／<a href="https://doi.org/10.1098/rsif.2018.0494">Player &amp; Hore (2018)</a> “Posner qubits: spin dynamics of entangled Ca9(PO4)6 molecules and their role in neural processing”, <em>J. R. Soc. Interface</em> 15(147):20180494（Royal Society が預けた <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6228494/">PMC6228494</a> で本文照合済。要旨・Discussion・Conclusion）／<a href="https://doi.org/10.1088/2399-6528/acc4a8">Warren (2023)</a> “Comment on: ‘Experimental indications of non-classical brain function’ 2022 Journal of Physics Communications 6 105001”, <em>J. Phys. Commun.</em> 7(3):038001（<a href="https://iopscience.iop.org/article/10.1088/2399-6528/acc4a8">出版社 IOP の公開版</a>（CC BY）で本文照合済）／<a href="https://doi.org/10.1116/1.5135170">Adams &amp; Petruccione (2020)</a> “Quantum effects in the brain: A review”, <em>AVS Quantum Sci.</em> 2(2):022901（著者の arXiv の投稿稿 <a href="https://arxiv.org/abs/1910.08423v1">1910.08423v1</a> で本文照合済。III Conclusion）。</p>
+</details>
+
+</details>
+
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：Bohm (1951) <em>Quantum Theory</em>, Prentice-Hall, p.26（Dover の復刻〔1951 年版をそのまま再刊したもの〕を、<a href="https://books.google.co.jp/books?id=GKVGDwAAQBAJ&amp;pg=PA26">Google ブックスの出版社の試し読み</a>で本文照合済）。</p>
+
+
+<p>出典：<a href="https://doi.org/10.1002/andp.18571760302">Clausius (1857)</a> <em>Ann. Phys.</em> 176:353（同時代の英訳 <a href="https://doi.org/10.1080/14786445708642360">"On the Nature of the Motion which we call Heat"</a>, <em>Phil. Mag.</em> 4th ser. 14:108–127（1857 年。訳者名は誌面に無い）を、<a href="https://archive.org/details/londonedinburghp14maga">Internet Archive にあるロンドン自然史博物館図書館蔵の走査</a>（パブリックドメイン）で本文照合済（訳）。訳 p.111）／<a href="https://doi.org/10.1080/14786446008642818">Maxwell (1860)</a> <em>Phil. Mag.</em> 4th ser. 19:19, 20:21（<a href="https://archive.org/details/londonedinburghp19maga">Internet Archive にあるロンドン自然史博物館図書館蔵の走査</a>（パブリックドメイン）で本文照合済。第 1 部 pp.19・30）。</p>
+</details>
+
+
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
