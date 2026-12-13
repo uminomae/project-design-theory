@@ -5,6 +5,7 @@ commit のたびに 0.001 上がる版を、題の隣に出す（Love駆動開�
 ほかのページは 2026-12-10 から。付箋 i20261210041149jmj）。
 
 - 数えるのは、正本とテンプレートに触れた commit（`git rev-list --count <commit> -- <正本> <テンプレート>`）。
+  原典の訳のページは、正本が <!--JA-TEXT:…--> で差し込む訳の本文の md（pd/knowledge/translations/）も数える（2026-12-14）。
   生成物（reader/*.html）は数えない。生成物を数えると、生成し直すたびに数が動き、落ち着かない。
 - 正本かテンプレートに commit 前の変更（index でも作業ツリーでも）があれば、次の commit の分として 1 を足す。
   生成 → check → commit の順で回すと、commit したあとの数と同じ版が出る（最終更新日と同じ考え方）。
@@ -68,9 +69,24 @@ def _git(*args: str) -> str:
     ).stdout.strip()
 
 
+_JA_TEXT = re.compile(r"<!--JA-TEXT:(.*?)-->")
+
+
+@lru_cache(maxsize=None)
 def _paths(name: str) -> list[str]:
+    """数える正本：正本の md・テンプレートと、正本が <!--JA-TEXT:…--> で差し込む訳の本文の md。
+
+    原典の訳のページは、訳と原文の本文が pd/knowledge/translations/ の対訳の md にあり、正本の md は頭の案内だけ。
+    訳の本文を直しても版が上がるよう、差し込む md も数える（2026-12-14）。差し込む先は今の正本から読む。
+    """
     src, tpl = pages()[name]
-    return [str(src), str(tpl)]
+    found = [str(src), str(tpl)]
+    if src.exists():
+        for m in _JA_TEXT.finditer(src.read_text(encoding="utf-8")):
+            p = str((src.parent / m.group(1).strip()).resolve())
+            if p not in found:
+                found.append(p)
+    return found
 
 
 def steps(name: str, commit: str | None = None) -> int:
