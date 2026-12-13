@@ -212,7 +212,7 @@ Love駆動開発を、事業構想学のような既存の分野の中のどこ�
 
 <strong>pjdhiro の問い：</strong>プロジェクトの構造を言ってるのか、プロジェクトを眺める視点なのか、プロジェクトがなぜ生まれ動くのかの原理のことなのか、デザインプロセスを言ってるのか。
 
-四つの探究を並べると、どれか一つには収まりません。駆動源は、なぜ生まれ動くのかという原理に近く、[重力の井戸](#ldd-well)（重力場を、質量のまわりのくぼみとして描いた絵）は、何がどこにあるかという構造に近い。[場 → 波 → 縁 → 渦 → 束](#ldd-vortex)（「創造とは」が置く、創造の五つの段階）は、どう進むかというプロセスに近く、[自分を分けていく作業](#ldd-center)（メタ認知で、自分の感情や考えを対象として観ていくこと）は、どこから眺めるかという視点に近い。
+四つの探究を並べると、どれか一つには収まりません。駆動源は、なぜ生まれ動くのかという原理に近く、[重力の井戸](#ldd-well)（重力場を、質量のまわりのくぼみとして描いた絵）は、何がどこにあるかという構造に近い。[場 → 波 → 縁 → 渦 → 束](ldd-creation.html#ldd-vortex)（「創造とは」が置く、創造の五つの段階）は、どう進むかというプロセスに近く、[自分を分けていく作業](#ldd-center)（メタ認知で、自分の感情や考えを対象として観ていくこと）は、どこから眺めるかという視点に近い。
 
 同じ一つのものを、別々の側から見たもの、と読めます。構想の手前に、そして構想が言葉になったあとも、その下で動き続けている見えないものに、別々の側から触れてきた探究です。
 
@@ -315,161 +315,18 @@ Love と呼びたいものは、目では見えません。第二部では、見
 
 <!--OPEN-->
 
-pjdhiro は、デザインや構想の成果について「私が作ろうとしているようで、場が渦を巻くように生まれてくる」と話しています。できあがったものだけを見ていると、それを生んだまわりの動きは見えません。では、物事は、どんな流れを通って生まれてくるのでしょうか。その流れを書いているのが、探究の一つ「創造とは」です。この読み物は、このページの後半まで、創造の形を見るための基礎として使います。
+「創造とは」は、創造が、場 → 波 → 縁 → 渦 → 束 と進むと置いています。
 
-### <span class="toc-sec"></span>創造は、場・波・縁・渦・束と進む
-
-「創造とは」は、創造が、場 → 波 → 縁 → 渦 → 束 と進むと置いています。「創造とは」のトップページの五段階の説明を短くまとめると、場は、波が立つ前の、安定した海のような状態です。波は、状況が変わり、差が分かれて向かい合うこと。縁は、異質なものが出会い、ぶつかる境目。渦は、二つが見分けられるのに一つであるかのようにまとまること。束は、新しい形として残る集まりで、それがまた次の場になります。この定義は暫定で、調べで見つかる特徴を組み込んで補強していく、とも書いています。
-
-pjdhiro は、五段階を海のたとえでも言い換えています。海 → 波 → 波間 → 渦 → 海流 の並びで、場は海、波は波、縁は波間、渦は渦、束は海流にあたります（「創造とは」の[五段階の表](https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html)の「海のたとえ」の列）。
-
-### <span class="toc-sec"></span>似た形は、多くの領域で報告されている
-
-この形と似たものが、[30 の学問領域](https://uminomae.github.io/project-design-theory/cs/?modal=domains)で報告されています。
-
-<a id="ldd-field"></a>ここから先、「場」という言葉は、創造の五段階の場も、物理の場も、同じ言葉で呼びます。渦が巻く、その下に広がっているもののことです。呼び名が同じなのは、二つの場が同じものだと言うためではなく、物理の場から似た形を借りて見るためです。
-
-<figure class="glow-card reader-figure"><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）</figcaption></figure>
+この章の本文は、別のページに分けました。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="https://uminomae.github.io/project-design-theory/cs/">
-<img class="reader-linkcard__thumb" src="../assets/thumbs/creation-space.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造とは</span><span class="reader-linkcard__sub">創造の5段階（場→波→縁→渦→束）を 30 の学問領域から探る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs</span></span>
+<a class="reader-linkcard glow-link" href="ldd-creation.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造は、どんな形をしているのか</span><span class="reader-linkcard__sub">創造の五段階と、30 の学問領域で似た形が報告されている事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-creation.html</span></span>
 </a>
 </div>
 
-pjdhiro は、この創造の形を、大海と波の像にいちばん近いと見ています。また、渦を、場の揺らぎそのものが形になったもので、場から切り離して取り出せないものと見ています。
-
-<details><summary>詳しく — 似た形が報告されている例を、五つのまとまりで</summary>
-
-似た形が報告されている例を、調べた 30 の領域から選び、五つのまとまりに分けて挙げます。ほかの領域にも、似た形の例がたくさんあります。原典が五段階で書いているわけではなく、Claude が論の記述を分析して、五段階の順に並べました。
-
-- 素朴な事例（恋愛）：場は、互いを知らない二人が、それぞれの暮らしの中にいること。波は、二人が出会い、相手に惹かれること。縁は、近づくほど、考え方や暮らし方の違いや、思い描いていた相手と目の前の相手の違いがぶつかること。渦は、二人がそれぞれ別の人のまま、一つであるかのようになること。束は、二人で重ねた暮らしや約束が残り、次の日々の場になること。結婚の始めの夫婦の研究は、下の畳みに置きます。
-- 経営学（イノベーションと、組織の進化）：
-  - イノベーション（シュンペーターの新しい結合）：場は、慣れた道筋をくり返す経済の循環。波は、慣れた道筋から外れて新しいことをしようとする人と、周りの社会の抵抗、自分の内の抵抗。縁は、生産の手段を古い使い道から引き抜き、競争相手と直に戦うこと。渦は、引き抜いたものを新しく組み合わせて使うこと（新しい結合）。束は、新しい結合が群れになって起き、今ある体系を乱して適応を強い、革命と、その結果の吸収が交互に来ること。
-  - イノベーション（野中らの組織的知識創造）：場は、組織とプロジェクト（数か月から数年）。波は、暗黙知と形式知、秩序とカオスなど、相反して見える組。縁は、外からの変化や上からの難題（揺らぎ）で、ルーチン・習慣・認知の枠組みが崩れ、危機感が生まれること。渦は、対話で概念が生まれ、正当化を経て原型になること。束は、原型に形を得た概念が別の部署や階層へ広がり、次のサイクルを始めること。
-  - 組織の進化（March の探索と活用）：場は、組織の知（コード）と、そこに属する個人。波は、新しい可能性の探索と、既知の確かさの活用。縁は、短期と長期、個人の知と組織の知の利得のぶつかり。コードは、コードより現実に合っている個人たちのうち、コードと違う考えから学ぶ。渦は、学びの遅い個人や人の入れ替わりが多様さを保ち、コードの知が上がること（入れ替わりが効くのは、個人がコードを速く取り込む条件のとき）。束は、探索と活用の釣り合いが保たれること。March は、この釣り合いを、組織が生き延びて栄えるための主な要因と見ています。
-- 心理学（良い面と悪い面の行き来。クライン）：場は、乳児の心の中。波は、満たされるときと満たされないときで、愛と憎しみが分かれ、良い面を大きくして恐ろしい面から身を守ること（理想化）。縁は、分けて持っていた二つの面がぶつかり、失う恐れ、罪の感じ、喪に近い気持ちが湧くこと。渦は、愛する面と憎む面が、離れていない一人の相手のものと感じられること。傷つけたと感じた相手を直そうとする動き（償い）が前に出て、少しずつ信を取り戻す。クラインは、喪の中の大人についても、亡くした相手が完全ではなかったと分かることに耐えながら、信と愛を失わずにいられるようになる、と書いています。束は、分ける動きが形を変えて残り、不安の場面がくり返し経験されること。
-- 生化学（生命科学と化学の二つ）：
-  - 受精（生命科学。マウスの受精卵の研究から）：場は、受精の起きる卵の中。波は、雌と雄に分かれた二つの配偶子、卵と精子がそれぞれ持ってくる、半数ずつのゲノム（母方と父方）。縁は、核の膜が崩れて最初の分裂に入るときに、二つのゲノムの染色体が初めて出会うこと。渦は、二つのゲノムのまわりに紡錘体が一つずつでき、並んで一つの分裂を進めながら、二つのゲノムが混ざらずに見分けられるままでいること。束は、二つの細胞の胚になり、続く分裂で、母方と父方の染色体の空間の分かれ方が少しずつ弱まっていくこと。
-  - 化学（BZ 反応）：場は、一つの容器の溶液（臭素酸イオンと有機酸と触媒が溶けている）。波は、二つの物質が中間体を取り合うこと。縁は、一方が臨界の濃度を下回ると別の過程に切り替わり、その過程が間接に元へ戻すこと。渦は、どちらの過程も勝ちきらず、行き来が安定した形として残ること。束は、この反応のモデルの計算で、振動が続く条件のとき、違う初めの濃度から同じ一つの周期の軌道に近づくこと。
-- 物理学（散逸構造。ベナール対流を例に）：場は、下から温められた液体の層。平均の状態から外れる小さなゆらぎが、いつも起きては打ち消されている。波は、温度の勾配がある値を越えると、一部のゆらぎが育つこと。縁は、浮力による対流では、浮力と、それを抑える粘性・熱伝導との競り合い（ベナールが実験した、上の面が開いた薄い層では、表面張力の温度による違いも効く）。越えたあとは、いくつもの乱れの型のうち、いちばん速く育つ型が優勢になる。渦は、育ったゆらぎが、外とのエネルギーのやりとりで支えられた秩序になり、層が細胞に分かれること。束は、ばらばらの多角形が、ゆっくり正六角形の網に近づいていくこと（ベナールの実験で報告された傾向）。
-
-それぞれの形から外れた場合も、記録には残っています。新しい結合の波の中では、適応できない経営が滅びることがあります。探索だけに偏った組織は未熟な案が散り、活用だけに偏った組織は最適でない安定に閉じ込められます。受精卵では、二つの紡錘体が並びそこねると、核を二つ持つ細胞ができるなど、分裂が乱れることがあります。BZ 反応は、条件が外れると、振動が起きずに定常に落ち着きます。ベナール対流は、温度の勾配が分かれ目の値より小さいと、ゆらぎが消えて元に戻ります。
-
-ほかの領域の記録にも、同じ列で整理した論が並んでいます。ただ、どの論も当てはまるとは限らず、統合に至らなかった形や、当てはまらなかった論も記録に残っています。
-
-<details><summary>詳しく — 原典と、分野ごとの記録</summary>
-
-五つの事例の原典と、それを読んだ分野ごとの記録です。論の中身と、五段階に似ているかの読みは、記録の側にあります。30 の領域の記録の一覧は、[創造とは](https://uminomae.github.io/project-design-theory/cs/?modal=domains)の窓で開けます。五つの領域とテーマは pjdhiro が選び、どの論を取り上げるかは Claude が選びました。原典は、どれも本文に当たって確かめています。
-
-- 物理学（散逸構造）：[Prigogine（1977）](https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf)・[Rayleigh（1916）](https://doi.org/10.1080/14786441608635602)・[Bénard（1901）](https://archive.org/details/lestourbillonsce00bena)。[物理学の記録](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D02-physics.md)の論 8、[複雑系科学の記録](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D29-complexity-science.md)の論 1。
-- 生命科学（受精）：[Reichmann ら（2018）](https://doi.org/10.1126/science.aar7462)。
-- 化学（BZ 反応）：[Field と Noyes（1974）](https://doi.org/10.1063/1.1681288)。[化学の記録](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D03-chemistry.md)の論 3。
-- 心理学（クライン）：Klein（1946・[1940](https://archive.org/details/ijp-xxi-1940-2)）。理想化と信頼の違いは、「信頼とは」の章「[理想化と信頼は、どう違うのか](trust.html#ldd-idealize)」で見ます。
-- 素朴な事例（恋愛）：Niehuis らは既婚と同棲のカップルを一度の調査で比べ、Murray らは新婚の夫婦を結婚から三年のあいだ追いました。[Niehuis ら（2013）](https://www.bgsu.edu/content/dam/BGSU/college-of-arts-and-sciences/NCFMR/documents/WP/WP-13-05.pdf)・[Murray ら（2011）](https://doi.org/10.1177/0956797611403155)。
-- 経営学（イノベーション）：シュンペーター（[1912](https://doi.org/10.3790/978-3-428-51746-6)・[1939](https://archive.org/details/in.ernet.dli.2015.150123)・[1942](https://archive.org/details/in.ernet.dli.2015.190072)）は[経済学の記録](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D21-economics.md)の論 1、Nonaka ら（[1996](https://doi.org/10.1016/0160-791X(96)00001-2)・[2000](https://doi.org/10.1016/S0024-6301(99)00115-6)）は[経営学の記録](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D22-business-management.md)の論 1。
-- 経営学（組織の進化）：[March（1991）](https://doi.org/10.1287/orsc.2.1.71)。経営学の記録の論 5。
-
-芸術には、神話も入れます。『古事記』上巻の、イザナギとイザナミが天の御柱を廻って国を生む話です（原典は『国史大系』第 7 巻、1898、pp.10–11。[国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/991097)）。pjdhiro は、[スピノル場の理解のために民話をあててみる](https://uminomae.github.io/pjdhiro/20250616baToMinwa/)（2025）で、この話に触れています。
-
-</details>
-
-</details>
-
-### <span class="toc-sec"></span>駆動源は、どこにあるのか
-
-ただ、「創造とは」が問うているのは、物事が生まれるときの構造と過程です。何が渦を巻くまでの波を生み出しているのか、つまり駆動源は、そこでは問われていません。
-
-では、目に見えて名前の付いた渦と、その下の波や場とは、どういう関係なのでしょうか。pjdhiro は、言葉や記号は場の渦を指す一面の切り取りで、渦は波と、波は場とひと続きだと見ています。渦が渦になりたい原因を持つのではなく、海が波を生み出すのだ、と（畳み「[言葉は、波間に見えた渦の名前](#ldd-vortex)」）。この先に出てくる意識も、信頼も、価値も、構想も、波間の渦に当てた名前として読んでみてください。Love駆動開発が見ようとしているのは、その波を生んでいるもののほうです。
-
-<details><summary>出典</summary>
-
-<!--REF:創造-->
-
-出典：Prigogine (1977) [“Time, Structure and Fluctuations”](https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf), ノーベル化学賞講演（本文照合済。Nobel 財団の PDF。pp.267・272–273・277。頁は講演集の頁）／Rayleigh (1916) [“On convection currents in a horizontal layer of fluid, when the higher temperature is on the under side”](https://doi.org/10.1080/14786441608635602), *Philosophical Magazine* (6) 32(192):529–546（本文照合済。pp.529–540）／Bénard (1901) [*Les tourbillons cellulaires dans une nappe liquide propageant de la chaleur par convection, en régime permanent*](https://archive.org/details/lestourbillonsce00bena), Paris: Gauthier-Villars（本文照合済。仏語原文。Internet Archive の走査の OCR の文字で読んだ。pp.1–6）／Reichmann, Nijmeijer, Hossain, Eguren, Schneider, Politi, Roberti, Hufnagel, Hiiragi & Ellenberg (2018) [“Dual-spindle formation in zygotes keeps parental genomes apart in early mammalian embryos”](https://doi.org/10.1126/science.aar7462), *Science* 361(6398):189–193（本文照合済。査読の前に公開された著者稿の [bioRxiv の版](https://doi.org/10.1101/198275)（2018-04-16・CC BY-NC-ND 4.0）で読んだ。pp.3–7。頁は bioRxiv の版の頁で、誌面とは違う）／Field & Noyes (1974) [“Oscillations in chemical systems. IV. Limit cycle behavior in a model of a real chemical reaction”](https://doi.org/10.1063/1.1681288), *Journal of Chemical Physics* 60(5):1877–1884（本文照合済。pp.1877–1879・1882–1884。読んだ写しは授業用の写しで、権利は確かめていない）／Klein (1946) “Notes on some schizoid mechanisms”, *International Journal of Psycho-Analysis* [27:99–110](https://pep-web.org/browse/document/IJP.027.0099A)（PEP-Web の記録・本文は有料。本文照合済。pp.99・101・105・109。読んだ写しは、上げた人と権利が確かめられないので、リンクを張りません）／Klein (1940) “Mourning and its relation to manic-depressive states”, *International Journal of Psycho-Analysis* [21:125–153](https://archive.org/details/ijp-xxi-1940-2)（本文照合済。Internet Archive の走査の OCR の文字で読んだ。pp.132・137–138）／Niehuis, Reifman & Lee (2013) [*Disillusionment in cohabiting and married couples: A national study*](https://www.bgsu.edu/content/dam/BGSU/college-of-arts-and-sciences/NCFMR/documents/WP/WP-13-05.pdf), National Center for Family & Marriage Research Working Paper WP-13-05（本文照合済。pp.3–8）／Murray, Griffin, Derrick, Harris, Aloni & Leder (2011) [“Tempting fate or inviting happiness? Unrealistic idealization prevents the decline of marital satisfaction”](https://doi.org/10.1177/0956797611403155), *Psychological Science* 22(5):619–626（本文照合済。[PMC の著者稿](https://pmc.ncbi.nlm.nih.gov/articles/PMC4094166/)）／Nonaka, Umemoto & Senoo (1996) [“From information processing to knowledge creation: A paradigm shift in business management”](https://doi.org/10.1016/0160-791X(96)00001-2), *Technology in Society* 18(2):203–218（本文照合済。pp.205–216。出版社の誌面の写しで、教科書の付属サイトに置かれたもの。権利は確かめていない）／Nonaka, Toyama & Konno (2000) [“SECI, Ba and leadership: a unified model of dynamic knowledge creation”](https://doi.org/10.1016/S0024-6301(99)00115-6), *Long Range Planning* 33(1):5–34（本文照合済。ノルウェー技術博物館の研究計画のサイトに置かれた誌面の写し。p.7・pp.26–28。権利は確かめていない）／Schumpeter (1912) *Theorie der wirtschaftlichen Entwicklung*, Leipzig: Duncker & Humblot（本文照合済。[2006 年の Duncker & Humblot の復刻](https://doi.org/10.3790/978-3-428-51746-6)で読んだ。頁は 1912 年の頁。pp.103・117–120・132・158・174・452–453）／Schumpeter (1939) [*Business Cycles*, Vol. I](https://archive.org/details/in.ernet.dli.2015.150123), McGraw-Hill（本文照合済。Internet Archive の走査の OCR の文字で読んだ。pp.100–101）／Schumpeter (1942) [*Capitalism, Socialism and Democracy*](https://archive.org/details/in.ernet.dli.2015.190072), Harper & Brothers（本文照合済。Internet Archive の走査の OCR の文字で読んだ。第 2 版と見られる。p.83）／March (1991) [“Exploration and exploitation in organizational learning”](https://doi.org/10.1287/orsc.2.1.71), *Organization Science* 2(1):71–87（本文照合済。読んだ写しは授業用の写しで、権利は確かめていない）。分野ごとの記録：[物理学](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D02-physics.md)・[化学](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D03-chemistry.md)・[経営学](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D22-business-management.md)・[経済学](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D21-economics.md)・[複雑系科学](https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/evidence-D29-complexity-science.md)。
-
-</details>
-
-<details class="pd-column"><summary>言葉は、波間に見えた渦の名前</summary>
-
-創造の形の中で、言葉はどこに当たるのでしょうか。言葉や記号は、意識に上がる形のことか、と Claude が尋ねたとき、pjdhiro はこう答えました。
-
-<a id="ldd-vortex"></a><strong>pjdhiro の見方：</strong>通常、言語、記号、数値は一面の切り取りです。場の渦を指してる。しかし、渦は波によって、波は場によって連続です。海で言うならば、海の渦は視覚的には切り分けられますが、渦が渦になりたい原因を持つのではなく、海が波を生み出すからです。
-
-この章で見た創造の五段階を、pjdhiro は「場と揺らぎが渦を生む」と縮めます。言葉や記号や数値で切り取れるのは、人が認知できた大きさの世界、波間に見えた渦のほうです。同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られうることは、「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」で見ています。
-
-<details><summary>詳しく — 渦は波と、波は海と、ひと続き</summary>
-
-何が渦を巻くまでの波を生み出しているのかを追うには、縮尺を変えることになります。経営学の表が見てきたのは、市場、組織、集団、人の心と、どれも人が目で見て、言葉で話せる大きさでした。
-
-海のたとえでは、渦は波と、波は海と、ひと続きです。では、波を生んでいるのは何でしょうか。海の波の多くは、風が立てています。その風は、太陽が大気を温めるむらから生まれます。潮の満ち引きは、月と太陽の引力が起こしています。渦を見て、渦が自分の力で回っていると思うと、波を生んでいるものを見落とします。
-
-人が名前を当てたのは、認知しやすい形でした。では、何が、認知しやすさを決めているのでしょうか。目に見える光は、電磁波の中のごく狭い帯です。人はその帯の中にだけ、色の名前を当ててきました。超音波で周りを探るコウモリなら、世界をまったく別の形に切り取っているでしょう。切り取り方は、切り取る側の受け取り方で決まります。
-
-</details>
-
-<details class="pd-column"><summary>水と波は、離れていない（東洋の古いたとえ）</summary>
-
-<a id="ldd-water"></a>東洋の思想にも、同じ形のたとえがあります。『大乗起信論』（真諦訳）は、大海の水が風で波立つことを引いて、水の相と風の相は離れない、と書きます。別の訳（実叉難陀訳）は、海の水と波は、一つでもなく、別のものでもない、と書きます。二つに分けて名前を付けても、離れてはいない、という見方です。
-
-この論書では、風は迷い（無明）のたとえで、このページの駆動源とは向きが違います。引用は Claude が大正蔵で確かめたもので、pjdhiro は原典を読んでいません。
-
-<details><summary>出典</summary>
-
-<!--REF:東洋の思想-->
-
-出典：[『大乗起信論』真諦訳](https://21dzk.l.u-tokyo.ac.jp/SAT2018/satdb2018pre.php?mode=detail&ob=1&mode2=2&useid=1666_,32,0576c)（大正蔵 32 巻 No.1666、576 頁下段「如大海水因風波動，水相風相不相捨離」）・[実叉難陀訳](https://21dzk.l.u-tokyo.ac.jp/SAT2018/satdb2018pre.php?mode=detail&ob=1&mode2=2&useid=1667_,32,0585b)（大正蔵 32 巻 No.1667、585 頁中段「如海水與波非一非異」）（どちらも SAT 大蔵経テキストデータベースで本文照合済）。
-
-</details>
-
-</details>
-
-<details class="pd-column"><summary>古典物理から、量子論へ</summary>
-
-物理にも、縮尺を持ち替えた例があります。十九世紀の終わり、力学・熱・光・電磁気の理論は大きな成功を収め、残る課題は少ないと考えた人もいました。残った小さな食い違いを追って原子の中を覗くと、位置や速さといった常識の言葉が、そのままでは通じませんでした。それでも、その微細な世界の理解が、物がなぜ硬いのか、なぜ太陽が光り続けるのか、という大きな世界の説明になりました。
-
-駆動源を追うのも、同じ向きの持ち替えです。市場や組織や心という、名前の付いた渦の大きさから、その下の波と場へ下りていきます。目に見える大きさの言葉が通じにくい層に、大きな世界を動かしているものがあるかもしれない、という形が似ています。pjdhiro も、止観で自分を分けていった先を「古典から量子論に変わるような、違う感覚」と言っています（畳み「[見えない中心を、自分を分けて見る](#ldd-center)」）。
-
-<details><summary>詳しく — 二つの雲から、量子論まで</summary>
-
-1900 年、ケルヴィン卿は講演で、熱と光の理論にかかる「二つの雲」を挙げました。一つは、光を伝える弾性体と考えられていたエーテルの中を、地球がどう動けるのか、という問題で、地球とエーテルの相対の動きを捉えようとした実験も難点になっていました。もう一つは、エネルギー等分配の理論が、気体や固体の比熱と合わないことです。同じ年、プランクは、熱い物体が出す光の色の分布を説明するために、共振子に配るエネルギーを、とびとびの等しい塊を単位に数えました。一つめの雲は、のちに相対性理論につながる問題の一つになり、二つめの雲は、プランクの熱放射の研究と並んで、量子論の出発点の一つになりました。
-
-量子論の世界では、粒子の位置と運動量を、同時にいくらでも正確に決めることはできません（不確定性原理）。電子は、粒のようにも、波のようにも振る舞います。日常の言葉で組み立てた直観は、ここでは何度も裏切られます。
-
-それでも、この微細な世界の理解が、大きな世界を説明しました。原子が潰れずに形を保つこと（不確定性原理）、たくさんの原子が集まっても潰れず、量に応じた体積を保つこと（パウリの排他原理）。原子どうしが結びついて分子になること（化学結合）。太陽の中心で水素がヘリウムに変わり、光り続けること（トンネル効果がその反応を起こりやすくしている）。半導体と、いま使っているコンピューターも、この理解の上に建っています。
-
-</details>
-
-<details><summary>出典</summary>
-
-<!--REF:物理と科学史-->
-
-出典：[Kelvin (1901)](https://doi.org/10.1080/14786440109462664) "Nineteenth Century Clouds over the Dynamical Theory of Heat and Light", *Phil. Mag.* 6th ser. 2:1–40（1900 年 4 月 27 日の王立研究所での講演。[Internet Archive にある Smithsonian Libraries 蔵の誌面の走査](https://archive.org/details/londonedinburgh621901lond)（パブリックドメイン）で本文照合済。二つの雲 pp.1–2、エーテルの実験 p.7、比熱 p.18）／[Passon (2021)](https://doi.org/10.1119/10.0005620) "Kelvin's clouds", *Am. J. Phys.* 89(11):1037–1041（二つの雲がのちに特殊相対論と量子力学で解かれたこと。[arXiv 2106.16033 の版](https://arxiv.org/abs/2106.16033)（CC BY）で本文照合済。p.1 の要旨）／Planck (1900) *Verh. Dtsch. Phys. Ges.* 2:237（[Internet Archive にあるハーバード大学図書館蔵の走査](https://archive.org/details/verhandlungende01goog)（パブリックドメイン）で本文照合済。エネルギーを有限の等しい塊から成るとする箇所 pp.239–240）／[Heisenberg (1927)](https://doi.org/10.1007/BF01397280) *Z. Phys.* 43:172（[NASA の英訳 TM-77379](https://ntrs.nasa.gov/citations/19840008978)（1983 年、NASA の公開 PDF）で本文照合済（訳）。訳 p.2・p.7）／[Lieb (1990)](https://doi.org/10.1090/S0273-0979-1990-15831-8) "The stability of matter: from atoms to stars", *Bull. Amer. Math. Soc.* 22(1):1–49（物質の安定性とパウリの排他原理。Dyson と Lenard 1967 の証明を引く。[出版社 AMS の PDF の Wayback の記録](https://web.archive.org/web/20220811/https://www.ams.org/journals/bull/1990-22-01/S0273-0979-1990-15831-8/S0273-0979-1990-15831-8.pdf)（2022 年 8 月 11 日）で本文照合済。pp.1・7・15）／Pauling (1954) ノーベル講演 "Modern structural chemistry"（[ハイトラーとロンドン 1927 の水素分子の扱い。nobelprize.org の PDF](https://www.nobelprize.org/uploads/2018/06/pauling-lecture.pdf) で本文照合済。p.2）／Bethe (1967) ノーベル講演 "Energy production in stars"（障壁を通り抜ける理論と、[その恒星への適用の歴史。nobelprize.org の PDF](https://www.nobelprize.org/uploads/2018/06/bethe-lecture.pdf) で本文照合済。pp.2・6）／[Bethe (1939)](https://doi.org/10.1103/PhysRev.55.434) *Phys. Rev.* 55:434（[出版社 APS の PDF の Wayback の記録](https://web.archive.org/web/20260908235523/https://journals.aps.org/pr/pdf/10.1103/PhysRev.55.434)（2026 年 9 月 8 日）で本文照合済。p.434 の要旨）。
-
-</details>
-
-</details>
-
-<details class="pd-column"><summary>粒子は、場の揺れ方だった</summary>
-
-物理の微細な世界にも、名前の付き方が波間の渦と似ているところがあります。場の量子論では、電子や光子は、場の揺れ方の一つ（励起）として扱われます。電子という名前は、場のある揺れ方に、人が当てた言葉です。似ているのは、場から切り離せない一つの状態に名前が付いている、という点です（電子が渦の形をしている、という意味ではありません）。
-
-この見方では、粒子は、ほかの場との相互作用の中で生まれたり、吸収されたりします。粒子が一つもない真空でも、場は揺らいでいます（ディラックが 1927 年に、光子を電磁場の揺れのひと塊として書き、光の放出と吸収を扱ったのが始まりの一つです）。
-
-一個の電子を、それだけで独立した小さな玉として思い描くと、この世界ではつまずきます。電子は、一つの粒として数えられるものでもあり、場のある揺れ方に人がつけた名前でもあります。この先に出てくる意識や信頼という名前も、同じように、場から切り離せない揺れ方に当てた名前として読めます。
-
-<details><summary>出典</summary>
-
-<!--REF:物理と科学史-->
-
-出典：[Dirac (1927)](https://doi.org/10.1098/rspa.1927.0039) "The Quantum Theory of the Emission and Absorption of Radiation", *Proc. R. Soc. A* 114:243（[出版社 Royal Society の PDF の Wayback の記録](https://web.archive.org/web/20210921014432/https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.1927.0039)（2021 年 9 月 21 日）で本文照合済。pp.243–245）。
-
-</details>
-
-</details>
-
-</details>
+<!--MOVED-ANCHORS:ldd-creation.html-->
 
 ## Love を重力に重ねると、何が見えてくるのか
 
@@ -547,106 +404,16 @@ pjdhiro は、この創造の形を、大海と波の像にいちばん近いと
 
 <a id="ldd-physics"></a>この章の問いは、心で感じていることと、物理が描く形とが、どこまで同じ構造をしているか、です。たとえに、熱さを置きます。サウナに入ると、肌が熱いと感じます。熱い、という感じは一つです。十九世紀の後半の物理は、気体の温度を、目に見えない無数の分子の、動きのエネルギーの平均と結びつけて説明しました。一つの感じの下で、無数の分子の動きが起きていたことになります。
 
-このたとえで言いたいことは、二つです。一つめは、下の層の説明が見つかっても、上の層の感じは消えないことです。分子の動きが分かったあとも、熱いという感じはそのままあり、説明は、体が何を受け取っていたのかを教えてくれただけでした。だから、物理と心を並べても、心は分子の動きにすぎない、という話にはなりません。二つめは、感じの下に、まだ見えていない層があるかもしれないことです。引き寄せられる、何かが湧く、という感じの下にも、熱にとっての分子の動きのようなものがあるのではないか。これが、このあとに置く pjdhiro の見立てです。それが物理と同じ法則に従うかは、まだ分かりません。この章は、まず形がどこまで似ているかを見ます。
+この章の本文は、別のページに分けました。
 
-一つのものを、いくつもの形から見るやり方は、物理の中にもあります。物理学者のボームは、教科書『量子論』（1951 年）で、光がある場面では粒子のように、別の場面では波のようにふるまうことを説明するのに、[群盲象を評す](#ldd-blind-elephant)の話を引きました。象という一つの考えが盲人たちの別々の経験をまとめるように、光についての別々の経験をまとめる一つの考えを見つけられるか、と問います。この章で並べる物理の形も、どれか一つが Love の答えなのでなく、見えない駆動源の一面に触れているものとして並べます。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-physics.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">物理と、構造はどこまで似ているか</span><span class="reader-linkcard__sub">心で感じていることと、物理が描く形の、構造の似かたを見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-physics.html</span></span>
+</a>
+</div>
 
-第二部の二つの章は、[重力の井戸](gravity-well.html)と、畳みで触れた古典から量子への縮尺の持ち替え、波間の渦と場の揺らぎと、物理の形を借りてきました。この章では、借りた形を一か所に集め、この読み物が部品にしている四つの探究のそれぞれが、物理のどの形と重なって見えるかを置きます。
-
-- 駆動源は、重力の井戸の中心に。動かしている中心が、動かされている側からは見えにくい形です。
-- 欠損は、波の向き（位相）に。それだけでは数に出ないのに、働いている形です。
-- 意識は、測ることに。測るあいだ、測る側と測られる側を合わせて一つに書く形です。
-- 創造は、場の揺らぎに。名前の付いた渦が、場から切り離せない形です。
-
-どれも、見えないものが、見える動きを決めている、という形です。物理の側の説明は、畳み「詳しく — 四つの探究と、物理の形」に置きます。
-
-借りられるのは、その下に一つの見立てがあるからです。
-
-<strong>pjdhiro の見立て：</strong>抽象的には、そして本質的には、私は　物質を構成する波動と広い意味での愛は、同じ物理法則に従っているのではないか？という見立てです。　たとえるならば、重力や素粒子の波動が人体でも起きているかもしれない、などの。妄想ですが。
-
-pjdhiro が考えているのは、脳の神経に伝わる神経伝達物質と、その後の信号の処理の中で、量子論的なことが起きているのではないか、ということです。心という解釈装置が、それを愛や感情として認知している。人間の認知と解釈は、そのようにできているのではないか、という見立てです。
-
-同じ法則であるかどうかは、確かめる手前に置いたままです。問い続けているのは、構造がどこまで似ているかです。脳の中で量子の効果が働いているかは、量子生物学で調べられていて、まだ答えが出ていません（畳み「見立てを文字どおりに取ると」）。
-
-<details><summary>詳しく — 四つの探究と、物理の形</summary>
-
-**駆動源と重力。** 重力の井戸の図では、周りのものは、中心の質量がつくるくぼみに沿って回ります。動かしている中心が、動かされている側からは見えにくいところが、前の章の駆動源と重なります。
-
-**欠損と、波の位相。** 量子力学の波には、大きさと向き（位相）があります。粒子がどのあたりに見つかるかの確率は、波の大きさ（絶対値の二乗。位置ごとの確率の密度）で決まり、向きは入りません。けれど条件をそろえて二つの波を重ねると、向きの差が、干渉の縞としてはっきり現れます。位相そのものは、それだけでは数に出ないのに、重なったところで確かな違いを生む。
-
-認知の上では 0 なのに働いている値、という欠損駆動思考の形（第三部の「[信号と考えがずれると、欠けを感じる](#ldd-kesson)」の章で、虚軸のたとえとして見ます）と、ここが重なります。重なるのは、振る舞いのほうです。虚軸の値は大きさで、行動の軸への射影が 0 になります。位相は向きで、絶対値をとると消えます。数に出ない理由は別ですが、それだけでは数に出ないのに働いている、というところが同じです。
-
-**意識と、観測。** 量子の世界では、測ることが、相手の状態を変えることがあります。たとえば位置を正確に測ると、運動量が乱されます。測定の模型では、測るあいだ、測られる対象と、装置の中の小さな部分（プローブ）を、合わせて一つの系として、その時間の変化を書きます。測り終えたあとは、プローブの側だけを測り、目盛りに読みます。模型が書いているのはここまでで、観る側と観られる側が分けられなくなる、とは書いていません。このページは、測るあいだ二つを合わせて書くこの形を、自分を分けていくメタ認知の行き着く先と重ねて、たとえとして見ています。
-
-**創造と、場の揺らぎ。** 場の量子論では、粒子は場の揺れ方の一つ（励起）として現れます。これとは別に、流体の話として、超流動のヘリウムでは、渦の回りの流れ（循環）が、決まった単位でしか現れません。流体の中では、渦そのものが、流体から切り離せない形として現れる例があります。どちらも、名前の付いた渦を場から取り出せない、という創造の形と重なります。
-
-<details><summary>出典</summary>
-
-<!--REF:物理と科学史-->
-
-出典：Born (1954) ノーベル講演 "The statistical interpretation of quantum mechanics"（[確率は絶対値の二乗。nobelprize.org の PDF](https://www.nobelprize.org/uploads/2018/06/born-lecture.pdf) で本文照合済。PDF の p.7）／[Ozawa (2003)](https://doi.org/10.1103/PhysRevA.67.042105) *Phys. Rev. A* 67:042105（測るあいだ、対象と装置の中のプローブを合わせて一つの系として書く。著者の arXiv の投稿稿 [quant-ph/0207121v1](https://arxiv.org/abs/quant-ph/0207121v1) で本文照合済。測定の模型と、そのあとプローブの側だけを測ること p.2、位置と運動量のばらつきが有限の状態では、位置を測る誤差と運動量の擾乱が両方ゼロにはならず、その積は素朴な限界より小さくできる箇所 p.3）・Rozema et al. (2012) *Phys. Rev. Lett.* 109:100404（一つの光子の偏光の二つの成分で、測る誤差と擾乱の積が素朴な限界より小さくなることを実験で示した。著者の arXiv の投稿稿 1208.0034v2 で本文照合済。p.1 の要旨・p.2）／[Vinen (1961)](https://doi.org/10.1098/rspa.1961.0029) *Proc. R. Soc. A* 260:218（超流動の渦の量子化。出版社 Royal Society の PDF の Wayback の記録（2019 年 10 月 26 日）で本文照合済。p.218 の要旨）。
-
-</details>
-
-</details>
-
-<details><summary>詳しく — 心という解釈装置</summary>
-
-体の中で起きた信号を、心が解釈して感情として感じ取る、という見方は、研究にもあります。ここで言う感情は、感じられる気持ちのことです。「感情」の語は、体と脳の状態、感じられる気持ち、言葉の概念を、一緒に指してきました（「[感情とは](emotion.html#emo-meanings)」）。バレットの構成主義的な情動の理論（英語では emotion の理論）は、脳が体の内側からの信号を、それまでに覚えた概念で解釈し、その場で情動をつくっている、と考えます。同じ感覚にも、いくつもの原因がありうる、という説明です。
-
-この読み物の言葉で言えば、体は値そのものの大きさを受け取り、心という解釈装置が、それを射影して、愛や不安として読む。同じ見えない先が、どう読まれるかは、湧いている信号で変わります。
-
-<details><summary>出典</summary>
-
-<!--REF:神経と情動-->
-
-出典：[Barrett (2017)](https://doi.org/10.1093/scan/nsw154) "The theory of constructed emotion: an active inference account of interoception and categorization", *Social Cognitive and Affective Neuroscience* 12(1):1（[PMC5390700](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390700/) の全文で本文照合済。概念で感覚を分類して情動をつくる箇所は「The computational architecture of the brain is a conceptual system plus pattern generators」の節、同じ感覚にいくつもの原因がありうる箇所は p.7 の脚注 14）。
-
-</details>
-
-</details>
-
-<details><summary>見立てを文字どおりに取ると — 神経の中で、量子は効いているか</summary>
-
-pjdhiro は、同じ法則なのではないかと思うほど似ていることがあり、同じ法則であれば、むしろ信じやすい、と感じています。
-
-人の体も物質でできていて、物理の法則の外にあるとは考えにくいものです。ただ、神経の信号の処理に量子の効果がどこまで効いているかは、研究者のあいだでもまだ答えが出ていません。
-
-生き物の中で量子の効果が働くことは、量子生物学として調べられています。たとえば、酵素の反応で、粒子が壁をすり抜けるトンネル効果が関わっていることが知られています。
-
-脳については、提案と、2020 年代の実験の芽と、反対の計算があります。いまの神経科学は、神経伝達物質の放出と受け取り、その後の電気の信号を、ほとんど古典の物理で書いています。脳の中の量子の効果の総説も、研究は大部分が理論にとどまる、とまとめています。量子の効果が神経の信号の処理に効いているかは、確かめられても、否定されきってもいない、というのが現在地です。情動や愛そのものを、脳の中の量子の効果と結びつけて調べた査読の研究は、ここで確かめた文献の中には見当たりません。pjdhiro の見立ては、この確かめの手前に置いたままです。
-
-<details><summary>詳しく — 提案・実験・反論の一つずつ</summary>
-
-脳については、いくつかの提案があります。ペンローズとハメロフは、神経細胞の中の微小管で量子の過程が進み、それがある条件で自ずと収縮するたびに意識の瞬間が生じる、という説を出しました。フィッシャーは、リンの原子核のスピンが、脳の中で量子の情報を長く保てるかもしれない、と提案しました。イオンチャネルの中で、量子のコヒーレンスがイオンの通り方に関わるかもしれない、という提案と計算もあります。
-
-2020 年代には、実験も出てきました。バブコックらは、ブタの脳から取った微小管を溶液に入れて調べ、微小管の中に並ぶトリプトファンが、紫外の光を受けて集団でまとまって光る状態（超放射）をつくることを理論で予測し、その予測と合う、光る効率（蛍光の量子収率）の高まりを実験で測りました。試験管の中の結果で、脳の代謝で出る光がこの状態を通って速く情報を運ぶかもしれない、というのは著者の見通しです。カーンらは、ラットに微小管を安定させる薬を打つと、麻酔のガスで、意識を失った目安とした正向反射（仰向けから姿勢を戻す反射）が消えるまでが平均 69 秒遅れることを示し、麻酔のガスが微小管に結びつくことが意識を失わせる、と示唆しました。量子の効果そのものは測っていません。気分に近いところでは、エッテンバーグらが、躁のモデルのラット（ケタミンで動きを増やしたもの）で、核スピンの違うリチウムの同位体（⁶Li と ⁷Li）を比べ、くり返した試験の四回めには、⁶Li のほうが動きの増えを強く長く抑えたと報告し、核スピンの違いが原因かもしれない、という読みを考察の終わりに置いています。人の脳では、カースケンスとロペス・ペレスが、MRI の信号から、意識に関わる脳の働きが量子のもつれを媒介しているのかもしれない、と示唆しました。
-
-反対の計算や反論もあります。テグマークは、神経の発火と微小管の励起のモデルで、体温の脳の中では量子の重なりがごく短い時間で壊れ、神経の働きが変わるのにかかる時間よりずっと短い、と見積もりました。プレイヤーとホアは、フィッシャーの提案に要る、何時間も続くもつれに対して、二つのポズナー分子にまたがる核スピンのもつれの寿命は、理想化した計算でも上限は 37 分で、実際はもっと短いだろうと計算しました。カースケンスらの MRI の信号には、ウォーレンが、体温の熱平衡に近い小さなスピンの系の集まりにはもつれは期待できず、報告された信号には古典の物理での説明を除けない、と反論しています。
-
-</details>
-
-<details><summary>出典</summary>
-
-<!--REF:神経と情動-->
-
-出典：[Klinman & Kohen (2013)](https://doi.org/10.1146/annurev-biochem-051710-133623) *Annu. Rev. Biochem.* 82:471（酵素のトンネル効果。[NIH の PMC にある著者稿の頁](https://pmc.ncbi.nlm.nih.gov/articles/PMC4066974/)の Wayback の記録（2025 年 2 月 15 日）で本文照合済。要旨と「Tunneling」の節）／[Hameroff & Penrose (2014)](https://doi.org/10.1016/j.plrev.2013.08.002) *Phys. Life Rev.* 11:39（[著者 Hameroff のサイトにあった誌面の PDF の Wayback の記録](https://web.archive.org/web/20150522052651/http://www.quantumconsciousness.org/sites/default/files/Hameroff%20Penrose%20-%20Consciousness%20in%20the%20Universe-A%20Review%20of%20the%20Orch%20OR%20Theory%20-%202013%20-%20Physics%20of%20Life%20Reviews.pdf)（2015 年 5 月 22 日）で本文照合済。p.39 の要旨）／[Fisher (2015)](https://doi.org/10.1016/j.aop.2015.08.020) *Ann. Phys.* 362:593（著者の arXiv の投稿稿 [1508.05929v2](https://arxiv.org/abs/1508.05929v2) で本文照合済。p.1 の要旨）／[Vaziri & Plenio (2010)](https://doi.org/10.1088/1367-2630/12/8/085001) *New J. Phys.* 12:085001（出版社 IOP の公開版で本文照合済。p.1 の要旨）／[Tegmark (2000)](https://doi.org/10.1103/PhysRevE.61.4194) *Phys. Rev. E* 61:4194（著者の arXiv の投稿稿 [quant-ph/9907009v2](https://arxiv.org/abs/quant-ph/9907009v2) で本文照合済。p.1 の要旨）／[Babcock, Montes-Cabrera, Oberhofer, Chergui, Celardo & Kurian (2024)](https://doi.org/10.1021/acs.jpcb.3c07936) “Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures”, *J. Phys. Chem. B* 128(17):4035–4046（出版社 ACS の CC BY 版を預けた [PMC11075083](https://pmc.ncbi.nlm.nih.gov/articles/PMC11075083/) で本文照合済。要旨・Samples の節・Conclusions）／[Khan ら (2024)](https://doi.org/10.1523/ENEURO.0291-24.2024) “Microtubule-Stabilizer Epothilone B Delays Anesthetic-Induced Unconsciousness in Rats”, *eNeuro* 11(8):ENEURO.0291-24.2024（[出版社 SfN の公開版](https://www.eneuro.org/content/11/8/ENEURO.0291-24.2024)で本文照合済。要旨・Significance Statement・Materials and Methods）／[Ettenberg, Ayala, Krug, Collins, Mayes & Fisher (2020)](https://doi.org/10.1016/j.pbb.2020.172875) “Differential effects of lithium isotopes in a ketamine-induced hyperactivity model of mania”, *Pharmacol. Biochem. Behav.* 190:172875（[共著者 Fisher の UCSB の頁に置かれた誌面の Wayback の記録](https://web.archive.org/web/20240415172032/https://www.kitp.ucsb.edu/sites/default/files/users/mpaf/Ettenberg%20et%20al%202020.pdf)（2024 年 4 月 15 日）で本文照合済。p.1・2.1・4）／[Kerskens & López Pérez (2022)](https://doi.org/10.1088/2399-6528/ac94be) “Experimental indications of non-classical brain functions”, *J. Phys. Commun.* 6(10):105001（[出版社 IOP の公開版](https://iopscience.iop.org/article/10.1088/2399-6528/ac94be)（CC BY）で本文照合済。要旨・Discussion）／[Player & Hore (2018)](https://doi.org/10.1098/rsif.2018.0494) “Posner qubits: spin dynamics of entangled Ca9(PO4)6 molecules and their role in neural processing”, *J. R. Soc. Interface* 15(147):20180494（Royal Society が預けた [PMC6228494](https://pmc.ncbi.nlm.nih.gov/articles/PMC6228494/) で本文照合済。要旨・Discussion・Conclusion）／[Warren (2023)](https://doi.org/10.1088/2399-6528/acc4a8) “Comment on: ‘Experimental indications of non-classical brain function’ 2022 Journal of Physics Communications 6 105001”, *J. Phys. Commun.* 7(3):038001（[出版社 IOP の公開版](https://iopscience.iop.org/article/10.1088/2399-6528/acc4a8)（CC BY）で本文照合済）／[Adams & Petruccione (2020)](https://doi.org/10.1116/1.5135170) “Quantum effects in the brain: A review”, *AVS Quantum Sci.* 2(2):022901（著者の arXiv の投稿稿 [1910.08423v1](https://arxiv.org/abs/1910.08423v1) で本文照合済。III Conclusion）。
-
-</details>
-
-</details>
-
-<details><summary>出典</summary>
-
-<!--REF:物理と科学史-->
-
-出典：Bohm (1951) *Quantum Theory*, Prentice-Hall, p.26（Dover の復刻〔1951 年版をそのまま再刊したもの〕を、[Google ブックスの出版社の試し読み](https://books.google.co.jp/books?id=GKVGDwAAQBAJ&pg=PA26)で本文照合済）。
-
-<!--REF:物理と科学史-->
-
-出典：[Clausius (1857)](https://doi.org/10.1002/andp.18571760302) *Ann. Phys.* 176:353（同時代の英訳 ["On the Nature of the Motion which we call Heat"](https://doi.org/10.1080/14786445708642360), *Phil. Mag.* 4th ser. 14:108–127（1857 年。訳者名は誌面に無い）を、[Internet Archive にあるロンドン自然史博物館図書館蔵の走査](https://archive.org/details/londonedinburghp14maga)（パブリックドメイン）で本文照合済（訳）。訳 p.111）／[Maxwell (1860)](https://doi.org/10.1080/14786446008642818) *Phil. Mag.* 4th ser. 19:19, 20:21（[Internet Archive にあるロンドン自然史博物館図書館蔵の走査](https://archive.org/details/londonedinburghp19maga)（パブリックドメイン）で本文照合済。第 1 部 pp.19・30）。
-
-</details>
+<!--MOVED-ANCHORS:ldd-physics.html-->
 
 <!--TURN-->
 
@@ -862,7 +629,7 @@ pjdhiro は、この探究で、少なくとも「価値創造とは何か」に
 
 <details><summary>詳しく — 受け取る側の、五つの段</summary>
 
-作り手が商品に価値を込めることも、実際に起きています。込めることと、顧客の意識で感じることがどうつながるかを見るために、「価値」という言葉を分けておきます。「創造は、どんな形をしているのか」の章の畳み「[言葉は、波間に見えた渦の名前](#ldd-vortex)」で見た、[「創造とは」](https://uminomae.github.io/project-design-theory/cs/)が置く創造の過程、場 → 波 → 縁 → 渦 → 束 を、受け取る側に当てはめてみると、たとえば次のように分けられます。
+作り手が商品に価値を込めることも、実際に起きています。込めることと、顧客の意識で感じることがどうつながるかを見るために、「価値」という言葉を分けておきます。「創造は、どんな形をしているのか」の章の畳み「[言葉は、波間に見えた渦の名前](ldd-creation.html#ldd-vortex)」で見た、[「創造とは」](https://uminomae.github.io/project-design-theory/cs/)が置く創造の過程、場 → 波 → 縁 → 渦 → 束 を、受け取る側に当てはめてみると、たとえば次のように分けられます。
 
 - 場：顧客が生きている状況、関係、知っていること、価値観。世界や時代、文化のような広いものも含みます。
 - 波：場の中に差が生まれ、顧客と製品に分かれます。需要と供給のように、求める側と差し出す側が向かい合います。
@@ -930,63 +697,16 @@ pjdhiro は、この探究で、少なくとも「価値創造とは何か」に
 
 人の心は、本人が思っているとおりにできているのでしょうか。小説『ジキル博士とハイド氏』のいちばん大事な場面は、作者のスティーヴンソンが起きて考えたものではありませんでした。スティーヴンソンは、筋が思いつかずに二日のあいだ悩みました。二日目の夜、眠っているあいだに見た夢の中に、ハイドが薬をのんで、追っ手の目の前で姿を変える場面がありました。目が覚めてから、スティーヴンソンは、残りの部分を、起きたまま自分で考えて書きました。のちに随筆「夢についての一章」（1888 年）で、スティーヴンソンは、夢の中で話を作って見せてくれる者たちを「小さな人たち」と呼び、その者たちは誰なのか、夢を見ているのは誰なのか、と問いました。夢を見ているのは自分だ、とスティーヴンソンは答えています。けれども、起きて自分で書いたつもりの部分にも、小さな人たちのやり方が見える、とも書いています。
 
-pjdhiro は、人の心について、こう見ています。
+この章の本文は、別のページに分けました。
 
-<a id="ldd-unconscious"></a><strong>pjdhiro の見方：</strong>人の心理は自分が思っているようにはできていない。フロイトの転移、クラインの対象関係のような信頼や愛の定義に関するような発生源、ユングの元型、心理防衛機制に発達段階と状態による非合理的な行動や感情発生など、みんな思っているほど立派にはできてない。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-unconscious.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">無意識とは、何か</span><span class="reader-linkcard__sub">人の心は、本人が思っているとおりにできているのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-unconscious.html</span></span>
+</a>
+</div>
 
-フロイトは 1915 年の論文で、物と同じように、心も、私たちに見えているとおりにできているとは限らない、と書きました。心の働きのうち、意識に上らずに動いている側を、精神分析は無意識と呼んできました。そこには、今たまたま意識に上っていないだけのものと、意識に上がることを退けられたもの（抑圧されたもの）の両方が入ります。ユングは 1917 年の論文で、無意識を、個人の記憶から来る個人的無意識と、どの人にも共通する集合的無意識に分けました。手がかりにしたのは、個人の記憶に根をもたない空想が、世界中の神話や伝説の主題と同じ形で現れることで、ユングは、無意識の深い層に現れる像と神話の主題を、同じ形の像と見ています。人類はそうした原初の像から神々や悪魔を引き出してきた、とも書いています。河合隼雄の神話・民話の読みは、独立ページ「[影響を受けた心理学](influences-psychology.html#河合隼雄--神話民話と元型)」に置きます（工事中）。
-
-[欠損駆動思考](https://uminomae.github.io/project-design-theory/ks/)で、気づかれないままゼロにされてしまうものは何かを考えたとき、pjdhiro は次のように答えています。
-
-<strong>pjdhiro の見方：</strong>ゼロとしてしまう理由が身体的な理由で認知できないことのほかに、精神的な理由で認知したくないかのような振る舞いもあるのです。
-
-フロイトの言う抑圧されたものは、意識に上がることを退けられたもので、このページは、認知したくないものの側に重なると読みます。体の理由で認知できないものは、フロイトがこの論文で扱った心の働きとは別の側にあります。
-
-意識に上らずに動いている側に、人は暮らしの中で触れることがあるのでしょうか。pjdhiro は、夢について、こう話しています。
-
-<a id="ldd-dream"></a><strong>pjdhiro の体験：</strong>私は睡眠夢について思い返すことを習慣にしています。目覚めの時に。日記をつける意義のような効果があるように感じますが、一番は、自分がコントロールできないものが明らかにあることを受容しやすい。私が思う私は狭い。と。
-
-フロイトは 1900 年の『夢解釈』で、自分自身の夢を主な材料にし、自己分析で読み解いています。本の中で最初に読み解いた夢について、フロイトは、読み解くうちに夢の意味が見えてきたと書き、夢の中身は願望の充足で、その動機は願望だった、とまとめました。ユングは、1914 年に準備した講演で、夢を、意識の流れの外から、たまたま起きたように見えるものとして書き出しています。そのうえで、ふだんの意識ではあまり認められない考えや傾向が、眠っているあいだにおのずから動き出すところに、無意識が意識を補う働きを見ました。夢を頭で理解しなくても、人はそれから影響を受けることがある、ともユングは書いています。
-
-<details class="pd-column" id="ldd-dream-research"><summary>夢は、どう研究されてきたか</summary>
-
-夢は、精神分析の中でも、眠っている脳の研究でも調べられてきました。ここでは、三つを並べます。
-
-夢と神話。ユングは 1917 年の論文で、無意識の深い層から来る像を、個人のことに引き戻して読むのは適さない、と書き、一人の患者の夢を例に挙げています。患者は、広く流れの速い川を、浅瀬を見つけて渡ろうとしたとき、水の中に隠れていた大きな蟹に足をつかまれる夢を見て、怖くなって目を覚ましました。ユングは、蟹を、夢の中身を外の対象に当てて読む分析では汲み尽くせない、無意識の生きた中身として読み、水辺で怪物と戦う英雄の神話とよく似ていると書きました。同じ箇所でユングは、神話を、民族の夢と呼んでいます。
-
-夢を見ている脳。そのあと、夢は、眠っている人の脳を測って調べられるようにもなりました。夢は、長くレム睡眠（眠りの中で、目がすばやく動く時期）と結びつけて考えられてきましたが、レム睡眠でない眠りでも見られます（シクラリら、2017 年）。シクラリらは、眠っている人を夜のあいだに何度も起こし、夢を見ていたか、何かを体験していたが中身を思い出せないか、何も体験していなかったかを聞きました。どちらの眠りでも、夢を見ていたと答えたときは、脳の後ろの側の領域で、ゆっくりした波の活動が減っていました。別の 7 人で、レム睡眠でない眠りのあいだ、この領域の活動を見ていると、起こす前に、その人が夢を見ていたと答えるかどうかを、87% の割合で当てることができました。
-
-夢の中の人と話す。起きてから語る夢は、ゆがんだり忘れられたりしやすく、それが夢の研究の難しさでした（コンコリーら、2021 年）。コンコリーらの四つの研究室は、夢の中で夢だと気づいている人（明晰夢を見ている人）に、眠ったまま計算の問いや、はいかいいえで答える問いなどを聞かせ、目の動きや顔の筋肉の動きで答えてもらいました。36 人のうち 6 人が、合わせて 29 回、正しく答えました。合図で明晰夢だと確かめられたあいだに問いを試みた 158 回のうち、正しい答えが返ったのは 18.4% でした。
-
-</details>
-
-<details><summary>出典</summary>
-
-<!--REF:心理学-->
-
-出典：Freud (1915) "Das Unbewußte", *Internationale Zeitschrift für ärztliche Psychoanalyse* [3(4):189–203](https://archive.org/details/z319154)・[3(5):257–269](https://archive.org/details/z319155)（本文照合済。独語の原文を読んだ。抑圧と無意識の範囲は p.189、無意識を置く理由と思い上がりの語は pp.189–190、推し量りを自分に向けることは p.192、カントの戒めと「見えているとおりにできているとは限らない」は p.193、潜在と抑圧・前意識・検閲は pp.193–194。写しは、[Internet Archive にある国際精神分析大学ベルリンのコレクション](https://archive.org/details/z319154)の誌面。パブリックドメイン）／Jung (1917) *Die Psychologie der unbewußten Prozesse*、英訳 Hecht "The Psychology of the Unconscious Processes"、Long (ed.) *Collected Papers on Analytical Psychology*, 2nd ed. (1920) 第 14 章（本文照合済（訳）。Hecht の英訳で読んだ。第 5 節「The Personal and the Impersonal Unconscious」pp.408–416。空想が伝説の主題と同じ形で現れることと原初の像は p.410、神々と悪魔は p.411。写しは [Project Gutenberg #48225](https://www.gutenberg.org/ebooks/48225)。パブリックドメイン）。
-
-原典を読むなら：フロイトの論文は、日本語訳が『フロイト全集 14』（岩波書店、2010）に「無意識」の題で入っています（[CiNii Books](https://ci.nii.ac.jp/ncid/BB03371699)）。ユングの論文は、Project Gutenberg の英訳の第 5 節から読めます。のちに書き改められた版（*Über die Psychologie des Unbewussten*）の日本語訳は、『無意識の心理』（高橋義孝訳、人文書院）です（[CiNii Books](https://ci.nii.ac.jp/ncid/BB24397125)）。
-
-<!--REF:心理学-->
-
-出典：章の終わりの夢の段＝Freud (1900) [*Die Traumdeutung*](https://archive.org/details/Freud_1900_Die_Traumdeutung_k), Leipzig und Wien: Franz Deuticke（本文照合済。独語の初版を読んだ。自分の夢を材料にすることと自己分析は第 2 章 p.71、最初の夢の意味が見えてきたことと、中身は願望の充足・動機は願望は p.82。写しは、[Internet Archive にある国際精神分析大学ベルリンのコレクション](https://archive.org/details/Freud_1900_Die_Traumdeutung_k)）／Jung "The Psychology of Dreams"（Dora Hecht 訳。1914 年のベルンの医学会のために準備され、戦争で会が延びた講演）, *Collected Papers on Analytical Psychology*, 2nd ed., London: Baillière, Tindall and Cox, 1920, 第 12 章 pp.299–311（本文照合済（訳）。たまたま起きたように見えることは p.299、無意識の補う働きと、頭で理解しなくても影響を受けることは p.307。写しは [Internet Archive の Universal Library の版](https://archive.org/details/CollectedPapersOnAnalyticalPsychology)）。
-
-<!--REF:心理学-->
-
-出典：コラム「夢は、どう研究されてきたか」＝Jung (1917) "The Psychology of the Unconscious Processes"（Dora Hecht 訳）, *Collected Papers on Analytical Psychology*, 2nd ed., 1920（本文照合済（訳）。集合的な像を個人のことに引き戻すのは適さないことと、蟹の夢は pp.417–418、蟹を、外の対象に当てて読む分析では汲み尽くせない無意識の中身と読むことは p.435、英雄の神話と「民族の夢」は pp.436–437。写しは章の頭と同じ [Internet Archive の Universal Library の版](https://archive.org/details/CollectedPapersOnAnalyticalPsychology)）／[Siclari et al. (2017)](https://doi.org/10.1038/nn.4545) "The neural correlates of dreaming", *Nature Neuroscience* 20(6):872–878（本文照合済。[PMC5462120](https://pmc.ncbi.nlm.nih.gov/articles/PMC5462120/) の著者稿。レム睡眠と結びつけられてきたこととレム睡眠でない眠りの夢・後ろの側の領域・その場で当てたことは要旨、起こして聞いた三つの答えは結果の節の頭、別の 7 人で当てた割合 87% は三つ目の実験の節）／[Konkoly et al. (2021)](https://doi.org/10.1016/j.cub.2021.01.026) "Real-time dialogue between experimenters and dreamers during REM sleep", *Current Biology* 31(7):1417–1427.e6（本文照合済。[PMC8162929](https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/) の著者稿。起きてからの報告のゆがみと忘れ・36 人・6 人で 29 回・四つの研究室は要旨、合図で確かめられた明晰夢のあいだの 158 回のうち 18.4% は結果の節）。
-
-原典を読むなら：『夢解釈』の初版の日本語訳は、『夢解釈　初版』上・下（金関猛訳、中央公論新社、2012）です（[CiNii Books](https://ci.nii.ac.jp/ncid/BB09485996)）。
-
-<!--REF:心理学-->
-
-出典：章の頭のスティーヴンソンの随筆＝Stevenson (1888) "A Chapter on Dreams", *Scribner's Magazine* 3(1):122–128（本文照合済。初出の誌面を読んだ。写しは [Internet Archive にある 1888 年 1 月号](https://archive.org/details/sim_scribners-magazine_1888-01_3_1)。のちに *Across the Plains*（1892）に収められた。頁は、同じ文を照らした [Biographical Edition（Scribner、1905 年の版権）](https://archive.org/details/acrossplainswith00stevuoft) のもので、連載のように語り、行き先を知らせないことと、彼らは誰か・夢を見ているのは誰かの問いは pp.224–225、夢を見ているのは自分で、起きているときにも手を貸していることは p.225、残りは起きたまま意識して作ったが、その多くに小さな人たちのやり方が見えることは p.228、二日頭を絞って二晩めに窓の場面と姿を変える場面を夢に見たことは pp.227–228。パブリックドメイン）。
-
-<!--REF:心理学-->
-
-出典：第四部の頭の、Love と信頼・安心を重ねて書いてきた研究の段＝[Plutchik (2001)](https://kli.ac.at/webroot/files/file/Evolution%20%26%20Cognition/2001%207-2.pdf) "Integration, differentiation, and derivatives of emotion", *Evolution and Cognition* 7(2):114–125（本文照合済。喜びと受容の混ざりは愛 p.118 の図 2、混ざりの表 p.119 の表 3、受容から派生した「信頼する」は p.123 の表 5。くわしくは「信頼とは」の「[信頼は、感情の中で、どこにあるのか](trust.html#ldd-emotion)」の章）／Bowlby (1958) "The nature of the child's tie to his mother", *International Journal of Psycho-Analysis* 39:350–373（本文照合済。[Stony Brook 大学の愛着研究のサイトにある組み直しの写し](https://psychology.psy.sunysb.edu/attachment/online/Bowlby_1958_childs%20tie.pdf)）／[Fisher (1998)](https://doi.org/10.1007/s12110-998-1010-5) "Lust, attraction, and attachment in mammalian reproduction", *Human Nature* 9(1):23–52（本文照合済。pp.23–24。[著者のサイトの PDF](https://helenfisher.com/downloads/articles/10lustattraction.pdf)。三つの系は本文で仮説として出されている）／[Acevedo, Aron, Fisher & Brown (2012)](https://doi.org/10.1093/scan/nsq092) "Neural correlates of long-term intense romantic love", *Social Cognitive and Affective Neuroscience* 7(2):145–159（本文照合済。[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3277362/)。強い恋を自己申告した人だけを選んだ研究）／Fredrickson (2016) "Love: Positivity resonance as a fresh, evidence-based perspective on an age-old topic"（本文照合済。[著者の研究室のサイトにある、刊行前の原稿](https://peplab.web.unc.edu/wp-content/uploads/sites/18901/2019/06/Fredrickson2016ChapteronLoveforHandbookofEmotions.pdf)。「愛している」が指すものと、積み重ねでできる思い・絆・親しさ・約束は p.3）。ボウルビィ・フィッシャー・アセベドらの三つは、独立ページ「[Love とは、どう言われてきたか](love-history.html#愛着--ボウルビィ1958-年)」の表にも並べています。
-
-</details>
+<!--MOVED-ANCHORS:ldd-unconscious.html-->
 
 ## 信頼や愛の感じは、どこから来るのか
 
@@ -1002,7 +722,7 @@ pjdhiro は、人の心について、こう見ています。
 
 精神分析は、信頼や愛の感じのいくらかが、目の前の相手からだけでなく、本人の中にすでにある型からも来る、と書いてきました。フロイトは 1912 年に、人は生まれ持ったものと子どもの頃の影響から、どんな条件で、どのように人を愛するかの型を身につけ、それを生涯くり返す、と書いています。型の一部は、本人に知られないまま残ります。愛を求める気持ちが現実で満たされきっていないと、その型は、新しく出会う人に向けられます。治療の場でそれが医師に向くことを、フロイトは転移と呼びました。同じ論文でフロイトは、共感（Sympathie）や友情や信頼のような感情の結びつきも、本人にはどれほど純粋に感じられていても、たどると性の欲動につながっている、と書いています。
 
-クラインは 1946 年に、乳児は最初の対象を、満たしてくれる良いものと、満たしてくれない悪いものに分けて受け取り、それが愛と憎しみの分かれ目になる、と書きました。ユングは 1917 年に、転移の中には、本人の記憶では説明のつかない、人に共通する原初の像も映し出される、と書きました（「[無意識とは、何か](#ldd-unconscious)」の章）。同じ論文でユングは、そうした像が周りの人に映し出されると、度を越えた持ち上げや見下しになり、のぼせ上がりや衝突を生む、と書いています。1919 年の論文では、受け継がれた心の型を、元型の語で呼んでいます。
+クラインは 1946 年に、乳児は最初の対象を、満たしてくれる良いものと、満たしてくれない悪いものに分けて受け取り、それが愛と憎しみの分かれ目になる、と書きました。ユングは 1917 年に、転移の中には、本人の記憶では説明のつかない、人に共通する原初の像も映し出される、と書きました（「[無意識とは、何か](ldd-unconscious.html#ldd-unconscious)」の章）。同じ論文でユングは、そうした像が周りの人に映し出されると、度を越えた持ち上げや見下しになり、のぼせ上がりや衝突を生む、と書いています。1919 年の論文では、受け継がれた心の型を、元型の語で呼んでいます。
 
 三人に共通するのは、信頼や愛の感じのいくらかが、目の前の相手からだけでなく、本人が意識していない型から来る、と見ているところです。三人が描く型は、子どもの頃の関係の版（フロイト）、良いものと悪いものに分けられた像（クライン）、人に共通する像（ユング）と、それぞれ違います。どれが正しいかを決めるより、群盲象を評すように、同じものの違う面に触れていると見ることもできます。
 
@@ -1218,7 +938,7 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 <a id="ldd-love"></a><strong>pjdhiro の見方：</strong>Loveとは何か？で、Loveと呼ばれるものを列挙していったら広くなるよね。そこを出発点にしていくといいよね。それの駆動源を。場なのか渦なのか。ヒントは受容と信頼という感情。もしくは価値とは？で当てたいろんな側面に同じ言葉を当ててる可能性。Loveという場でLoveの揺らぎと衝突、そこでLoveが生まれて、Loveの束になる。そんな感じの。
 
-同じ一つの言葉が、いろいろな面に当てられているのかもしれません。人は、認知しやすい大きさの渦に名前を当てます（「[言葉は、波間に見えた渦の名前](#ldd-vortex)」の畳み）。Love のいちばん狭い切り取り方は、恋や好意のような感情です。pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているものです。pjdhiro には、これを Love と言い切るほどの自信はなく、この読み物が「Love と呼びたいもの」と書くのは、そのためです。
+同じ一つの言葉が、いろいろな面に当てられているのかもしれません。人は、認知しやすい大きさの渦に名前を当てます（「[言葉は、波間に見えた渦の名前](ldd-creation.html#ldd-vortex)」の畳み）。Love のいちばん狭い切り取り方は、恋や好意のような感情です。pjdhiro が Love と呼びたいのは、その感情も含めて、それらを動かしているものです。pjdhiro には、これを Love と言い切るほどの自信はなく、この読み物が「Love と呼びたいもの」と書くのは、そのためです。
 
 Love という言葉そのものも、読む人の心の状態によって、違うものとして受け取られうるのかもしれません。段階の記述を根拠にして推測した受け取られ方は、<!--WORD-PEEK:love-->の表で見られます。
 
@@ -1248,7 +968,7 @@ Love と呼びたいものは、恋愛や好意の感情に限らず、感情は
 
 <!--OPEN-->
 
-渦は波の、波は場の一つの状態で、人は渦の形に名前を当ててきました（「[言葉は、波間に見えた渦の名前](#ldd-vortex)」の畳み）。では、Love と呼びたいものは、場・波・渦のどこにあるのでしょうか。
+渦は波の、波は場の一つの状態で、人は渦の形に名前を当ててきました（「[言葉は、波間に見えた渦の名前](ldd-creation.html#ldd-vortex)」の畳み）。では、Love と呼びたいものは、場・波・渦のどこにあるのでしょうか。
 
 シェイクスピアの『から騒ぎ』で、若い貴族のクローディオは、婚礼の場で花嫁のヒーローを不貞だと責めて立ち去ります。その場にいた修道士は、ヒーローは死んだと知らせるよう勧め、わけをこう話します。持っているものを、人は持っているあいだ、その値打ちどおりには大事にしない。欠けて失われてはじめて、持っていたあいだには見えなかった良さを見つける。
 
@@ -1278,7 +998,7 @@ pjdhiro は、そこで感じるものを、頭頂の先にへその緒でつな
 
 **人がその中にいる場と、その歪み。** pjdhiro は、宇宙や私たちを、Love の場の歪みに引き寄せられるように漂っているもの、と見る仮説を置いています（同じ章の [pjdhiro の仮説](#ldd-well)）。
 
-**場の揺らぎや波、対立するものが出会って渦を生む姿。** 場が揺らいで波が立ち、異なるものが縁で出会い、渦として結びつく、という創造の過程です（「[言葉は、波間に見えた渦の名前](#ldd-vortex)」の畳み）。pjdhiro は、この姿がいちばん認知しやすいから、人はそこを恋や愛と括ったのだろう、と見ています（この章の頭の pjdhiro の見方）。
+**場の揺らぎや波、対立するものが出会って渦を生む姿。** 場が揺らいで波が立ち、異なるものが縁で出会い、渦として結びつく、という創造の過程です（「[言葉は、波間に見えた渦の名前](ldd-creation.html#ldd-vortex)」の畳み）。pjdhiro は、この姿がいちばん認知しやすいから、人はそこを恋や愛と括ったのだろう、と見ています（この章の頭の pjdhiro の見方）。
 
 </details>
 
@@ -1398,7 +1118,7 @@ pjdhiro は、重力、海と波と渦、粒でできた場、臍の緒、ワー
 | たとえ | 見せたいこと | 読む |
 |---|---|---|
 | 重力（重力の井戸、重力場） | 動かない中心が、周りのすべてを動かしている。中にいると、歪みは見えない | [Love を重力に重ねると、何が見えてくるのか](#ldd-well) |
-| 海と波と渦 | 渦は波と、波は海とひと続きで、名前が付くのは渦のほう。Love と呼びたいものは、海かもしれないし、波かもしれないし、渦を生む姿かもしれない | [言葉は、波間に見えた渦の名前](#ldd-vortex) |
+| 海と波と渦 | 渦は波と、波は海とひと続きで、名前が付くのは渦のほう。Love と呼びたいものは、海かもしれないし、波かもしれないし、渦を生む姿かもしれない | [言葉は、波間に見えた渦の名前](ldd-creation.html#ldd-vortex) |
 | 粒でできた場 | Love の粒でできているかのような、波の現れる場 | [pjdhiro の仮説](#ldd-well) |
 | 臍の緒 | 確かめずにつながっている。その先は見えないのに、安定する | [確かめずにつながっている安定](#ldd-love-umbilical) |
 | ワームホール | 観るものだけになったときに感じる、他者との接続のようなもの | [ずれを知らせる物差し](#ldd-love-scale) |
@@ -1832,7 +1552,7 @@ Love駆動開発の名前は、何度も遭遇した出来事に、あとから�
 
 <strong>pjdhiro の例：</strong>（本人の言葉を、本人の頼みで言い直したもの）作り手が「市場調査はいらないので、良い商品を作らせてください。実際に顧客が使っている現場を見て、共感して感じ取りたいので、行かせてください」と願います。それに対して、雇った側が「現場を推測した調査があるので、その報告書を見てください」と返します。
 
-pjdhiro は、[言語や記号や数値は一面の切り取りで、場の渦を指している](#ldd-vortex)と見ています。報告書は、現場を言葉や数にしたもので、渦の側にあります。現場に行くことは、その渦を生んでいる場の揺らぎに、体で触れに行くことです。
+pjdhiro は、[言語や記号や数値は一面の切り取りで、場の渦を指している](ldd-creation.html#ldd-vortex)と見ています。報告書は、現場を言葉や数にしたもので、渦の側にあります。現場に行くことは、その渦を生んでいる場の揺らぎに、体で触れに行くことです。
 
 🚧 報告書と現場の違いを、渦と場の揺らぎの言葉でどこまで言えるかは、工事中です。
 
@@ -1933,7 +1653,7 @@ pjdhiro は、入力を整えることの効き目を、軽く考えても二種
 
 <details><summary>詳しく — ② バイアスが減る（抽象を具体と取り違える誤りと、それを減らす方法）</summary>
 
-<a id="ldd-use-2"></a>渦のように認知しやすいものに、惑わされることが減ります。pjdhiro は、認知の歪みや限界への対処になると見ています。このページでは、「創造は、どんな形をしているのか」の章の畳み「[言葉は、波間に見えた渦の名前](#ldd-vortex)」で、人が名前を当てたのは認知しやすい形だった、と見ました。名前の付いた渦を、場から切り離された物として扱うところで、誤りが起きやすくなります。
+<a id="ldd-use-2"></a>渦のように認知しやすいものに、惑わされることが減ります。pjdhiro は、認知の歪みや限界への対処になると見ています。このページでは、「創造は、どんな形をしているのか」の章の畳み「[言葉は、波間に見えた渦の名前](ldd-creation.html#ldd-vortex)」で、人が名前を当てたのは認知しやすい形だった、と見ました。名前の付いた渦を、場から切り離された物として扱うところで、誤りが起きやすくなります。
 
 哲学者のホワイトヘッドは、1925 年の『科学と近代世界』の第 3 章で、抽象を具体と取り違える誤りを「置き違えられた具体性の誤り」と名付けました。同じ箇所で、知性がこの罠に落ちる必要はない、とも書いています。抽象を捨てるのでなく、抽象だと分かったうえで使う、という向きです。渦に名前を当てることと、名前の付いた渦を物として扱うことの違いは、この区別と同じ形をしています。
 
@@ -2221,58 +1941,16 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 
 <a id="ldd-education"></a>教育の視点から、この読み物の見方を見ると、どう見えるでしょうか。
 
-学校の授業というと、先生が前で説明し、生徒が席で聞く形が思い浮かびます。知識は、知っている先生から、まだ知らない生徒へ流れます。教育の分野では、これとは別に、学び手どうしが教え合い、学び合う形が、ピア・ラーニングと呼ばれて調べられてきました。ピアは、仲間という意味です。高等教育の研究者のサンプソンとバウドらは、1999 年の論文で、学生が一緒に取り組み、互いと共に、互いから学ぶことを、相互のピア・ラーニングと呼んでいます。仲間の一人が先生の代わりに教える形（ピア・チュータリング）との違いは、学生どうしの権限と立場が近く、共に学ぶことに重きがあるところだ、と書いています。
+この章の本文は、別のページに分けました。
 
-この学び合いの形について、pjdhiro は次のように見ています。
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-viewpoints.html#教育の視点で見る">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発を、五つの視点で見る：教育の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#教育の視点で見る</span></span>
+</a>
+</div>
 
-<strong>pjdhiro の見方：</strong>教育分野のLove駆動開発とも言える。プログラミングでいうとペアプロ。
-
-教育の分野では、学び合いを授業に組み込む手法が、いくつも試されてきました。四つを並べます。プログラミングのペアプロは、次の章「[計算機科学の視点で見る](#ldd-pair-programming)」で見ます。
-
-- ピア・インストラクション：物理学者のマズールらが、ハーバード大学の、物理を専攻しない学生向けの物理の講義で続けてきた手法です。先生が、考え方を問う選択式の問いを出します。学生は一、二分で自分の答えを出し、そのあと周りの人と、理屈を説明して互いを納得させ合います。最後に、もう一度答えます。話し合いのあとで正しく答える人は大きく増えました。ただ、それは、話し合う前の正答率が 35〜70% のとき、つまり正しく答えた人と誤った人が混ざっているときでした。正答率がそれより低いと、問いがあいまいなのか、実りある話し合いができるほど分かっている人が少なすぎるのかもしれず、それより高いと、話し合う益は少ない、とクラウチとマズールは書いています。
-- 相互教授：心理学者のパリンサーとブラウンが 1984 年に報告した、文章を読み取る力を育てる手法です。読み取りの苦手な七年生（日本の中学一年生にあたる）を対象にしました。要約する・問いを立てる・分かりにくいところを明らかにする・先を予測する、の四つを、先生と生徒が交代で「先生」の役になって進めます。先に行った一対一の予備の研究では、はじめは大人の先生が手本を見せ、生徒は自分の番が来ても、進め役をうまく担えませんでした。十回を終えるころには、生徒は、かなり練れた言い換えと問いを出すようになっていました。この手法の芯は大人と生徒の交代です。生徒どうしが手本を見せ合う姿は、大きめの集団で行った二つめの研究で現れました。
-- ピア・レスポンス：日本語教育の池田玲子は、1999 年の論文で、作文を書き直す途中に、学習者どうしが読み合って話し合う活動を調べました。学習者どうしの話し合いでは、話し合いを進めるための発話や、言い方を和らげる発話が出ていました。教師との一対一の指導では、学習者の側の、話し合いを進める発話は見られず、和らげる発話もほとんど見られませんでした（和らげる発話の割合は、学習者どうしで 3.4%、教師との指導で 0.7%）。池田は、これを、学習者自身が学習活動をコントロールしている姿と読んでいます。
-- 協同学習：研究者のジョンソンとジョンソンは、協力・競争・個人での取り組みについての研究を、2009 年の論文でまとめています。互いの目標がつながっている、つまり一緒に組む人が目標を果たすときにだけ自分も果たせる、と感じられることを、正の相互依存と呼びます。そう感じられるとき、励まし合い、助け合うやりとりが起きる、と書いています。
-
-四つに共通するのは、教える役を先生一人に置いたままにせず、学び手が互いの学びに関わる場を、授業の中に組み込むことです。この読み物の言葉で読むと、これらの手法は、教える中身より先に、教室という場の関わり合いの形に手を入れています。目標をつなげる、役を回す、立場をそろえる、といった手の入れ方です。そう読むと、学びは、その関わり合いの中に湧いてくるもの、と見えてきます。池田の調べで、同じ立場どうしになると話し合いの進め方そのものが変わったのは、その一つの例と読めます。次の章で、できあがるシステムが、それを作る人たちの関わり合いを写す、と見るのと、同じ向きです。
-
-<details><summary>詳しく — 四つの手法の手順と、確かめられた範囲</summary>
-
-ピア・インストラクションでは、話し合いは、たいてい二〜四分です。問いへの答えは成績に入れず、加わり続けたことに少し点を与えます。力学の考え方を問う試験で、伸びを測る値（規格化した伸び。授業の全体の平均点の事前と事後から出します）は、従来の講義だった 1990 年の 0.25 から、この手法を入れた 1991 年の 0.49 へ上がりました。1990 年は事前の試験をしておらず、1991〜1994 年の事前の平均で代えています。話し合いで答えを変えた学生の大半は、誤りから正しい答えへ変わりました。話し合いの前後の答えの組の全体のうち、正しい答えから誤りへ変わったのは 6% でした。話し合いの前に、問いの 80% を超えて正しく答えた学生は一人もいませんでした。
-
-相互教授の手順の形は、発達心理学者のヴィゴツキーの最近接発達領域を足場にしています。最近接発達領域は、子どもが一人で届く水準と、自分より知っている人に導かれれば加われる水準との隔たりです。パリンサーとブラウンは、大人は最後に、考える役の主なところを子どもに渡し、支え、共感する聞き手の立場をとる、と書いています。二つめの研究の 3 日目の対話では、生徒どうしが応じ合ったのは一度だけで、ほとんどが先生とのやりとりでしたが、13 日目には、大人の先生の励ましを受けて、生徒が互いに応じていました。
-
-池田の調べは、一組の学習者の事例を分けて見たものです。作文の中身についてのやりとりには、中級の学習者の言葉の知識では足りなかった、と限りも書いています。
-
-ジョンソンとジョンソンは、協力の効き目を左右するものとして、正の相互依存・一人ひとりの責任・互いを促すやりとり・人と関わる技能の適切な使い方・集団での振り返り、の五つを挙げています。協力・競争・個人での取り組みについての研究は、110 年で 1,200 を超える、とも書いています。
-
-サンプソンとバウドらは、教師が知の権威を持つ協同学習（cooperative）と、学び手の参加と、教える側が統制を分け合うことに重きを置く協働学習（collaborative）を分け、相互のピア・ラーニングを協働学習の一部と見ています。教師の役は、より間接的で、促す側に回るが、それでも欠かせない、と書いています。
-
-</details>
-
-<details><summary>出典</summary>
-
-<!--REF:教育-->
-
-出典：J. Sampson, D. Boud, R. Cohen, F. Gaynor (1999) "Designing peer learning"（オーストラレーシア高等教育研究開発学会〔HERDSA〕の 1999 年の大会の論文。DOI なし）。学会の会議録の置き場の [Wayback の記録](https://web.archive.org/web/20080728173456/http://www.herdsa.org.au/wp-content/uploads/conference/1999/pdf/Sampson.PDF)で本文照合済。学生が一緒に取り組み、互いと共に、互いから学ぶ（"students working together to learn with and from each other"）は p.1 の要旨、ピア・チュータリングとの違い（"the power and status of the students is similar and the emphasis is on learning together"）と、協同学習と協働学習の区別、教師の役は p.2。
-
-<!--REF:教育-->
-
-出典：[C. H. Crouch, E. Mazur (2001)](https://doi.org/10.1119/1.1374249) "Peer Instruction: Ten years of experience and results", *American Journal of Physics* 69(9), 970–977（出版社の版は有料。大学の授業の頁に置かれた[出版社の版の写し](https://users.wfu.edu/gemmerj/files/S23/FYS/PhysEd.pdf)で本文照合済）。手順と話し合いの長さは p.970、1990 年と 1991 年の伸びは p.971 と p.972 の表（1990 年は事前の試験が無く、1991〜1994 年の平均で代えたことは表の注 a）、話し合う前の正答率が 35〜70% のとき正答が大きく増える（"as long as the initial percentage of correct answers to a ConcepTest is between 35% and 70%"）は p.972、正しい答えから誤りへ変わったのが 6%（全設問の答えの組のうち）は pp.972–973 と図 4、35% 未満なら問いがあいまいか、分かっている人が少なすぎる（"the ConcepTest may be ambiguous, or too few students may understand the relevant concepts"）と、70% 超のときの見立ては p.974。
-
-<!--REF:教育-->
-
-出典：[A. S. Palincsar, A. L. Brown (1984)](https://doi.org/10.1207/s1532690xci0102_1) "Reciprocal teaching of comprehension-fostering and comprehension-monitoring activities", *Cognition and Instruction* 1(2), 117–175（出版社の版は有料。大学の授業の資料に置かれた出版社の版の走査の [Wayback の記録](https://web.archive.org/web/20261111235335/https://eclass-b.uoa.gr/modules/document/file.php/PHS122/%CE%91%CF%81%CE%B8%CF%81%CE%B1/Reciprocal%20teaching.pdf)で本文照合済）。四つの活動と、教える人と生徒が交代で対話を率いること、七年生の読み取りの苦手な生徒（"seventh grade poor comprehenders"）は p.117 の要旨、最近接発達領域と大人が聞き手に回ることは pp.122–123、手順は p.124、一対一の予備の研究（"Pilot Study"）で、はじめは手本を見せ、十回の終わりには練れた言い換えと問いを出していた（"by the end of ten sessions were providing paraphrases and questions of some sophistication"）は pp.124–125、集団で生徒どうしが手本と返しを出し合ったことと、3 日目と 13 日目の対話は p.160。
-
-<!--REF:教育-->
-
-出典：池田玲子 (1999)「ピア・レスポンスが可能にすること―中級学習者の場合―」『世界の日本語教育』9, 29–43（発行元の国際交流基金の[リポジトリ](https://jpf.repo.nii.ac.jp/record/281/files/Sekai09_ikeda.pdf)の [Wayback の記録](https://web.archive.org/web/20240907113745/https://jpf.repo.nii.ac.jp/record/281/files/Sekai09_ikeda.pdf)で本文照合済）。ピア・レスポンスの定義と、話し合いを進める発話・和らげる発話、学習者自身による学習活動のコントロールは p.29、話し合いを進める発話が学習者どうしの話し合いにだけ見られたことは pp.38–39 の §4-2-1、和らげる発話の割合（"ピア 3.4%，カンファ 0.7%"）は p.40 の §4-2-2、教師とのカンファレンスに見られなかった理由の読みは p.41、一組の事例であることと限りは pp.41–42。
-
-<!--REF:教育-->
-
-出典：[D. W. Johnson, R. T. Johnson (2009)](https://doi.org/10.3102/0013189X09339057) "An educational psychology success story: Social interdependence theory and cooperative learning", *Educational Researcher* 38(5), 365–379（出版社の版は有料。著者の研究所のサイトの置き場の[出版社の版の写し](https://static1.squarespace.com/static/55b8e334e4b0e176420c9949/t/57273f5b86db4345e7323102/1462189915305/ER.CL-Success-Story-Pub-Version-09.pdf)で本文照合済）。1,200 を超える研究は p.365、正の相互依存の定義と五つの要素は p.366、正の相互依存から生まれる、互いを促すやりとり（promotive interaction）は p.368。
-
-</details>
+<!--MOVED-ANCHORS:ldd-viewpoints.html-->
 
 ## 計算機科学の視点で見る
 
@@ -2280,143 +1958,14 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 
 <a id="ldd-computing"></a>計算機科学の視点から、この読み物の見方を見ると、どう見えるでしょうか。
 
-コンピュータのしくみは、機械の論理で決まり、それを作る人や組織の事情とは関わりがないように見えます。プログラマのコンウェイは、1968 年に雑誌『データメーション』に載せた論文で、こんな例を挙げています。ある研究の請負の組織で、八人が、COBOL と ALGOL という二つのプログラミング言語の翻訳のプログラム（コンパイラ）を作ることになりました。手間を見積もって、COBOL に五人、ALGOL に三人を割り当てました。できあがった COBOL のコンパイラは五つの段階で動き、ALGOL のコンパイラは三つの段階で動きました。コンウェイは、システムを設計する組織は、その組織の意思の通い方の形を写した設計を作るように縛られている、と書いています。この見方は、のちにコンウェイの法則と呼ばれるようになりました。
-
-<a id="ldd-inverse-conway"></a>この法則は、逆からも使われます。ほしいシステムの形があるなら、先にチームの分け方を変えておく、というもので、逆コンウェイの作戦と呼ばれます。2010 年にリーロイとサイモンズが名付けました。
-
-Love駆動開発の言葉に置き換えると、できあがるもの（渦）は、それを作る人たちの関わり合い（場から波）を写す、ということです。だから、できあがるものを変えたいなら、先に関わり合いのほうに手を入れます。逆コンウェイの作戦は、その手の入れ方の一つです。
-
-ただ、関わり合いは、組織図の線だけでは決まりません。同じ向きのことは、ほかの名前でも言われてきました。
-
-- DevOps：2009 年、写真共有サイト Flickr のオールスポーとハモンドは、開発と運用が力を合わせ、一日に十回を超えて新しい版を出せるようになった話をしました。決め手として、道具と並んで挙げたのは文化で、互いの専門を尊重すること、互いを信頼すること、失敗は起きるものと構えること、責めないこと、の四つでした。
-- アメーバ経営：京セラの稲盛和夫は、組織を小さな集団に分けて独立採算で運営し、集団のあいだに売り買いを起こして、一人ひとりが経営に加わる形を作りました。稲盛は、その土台を人の心だと書いています。
-
-どちらも、形（開発と運用の協力の仕方・採算の単位）を変えながら、その下にある信頼や心に手を入れています。Love駆動開発は、その下の層、つまり場に何が湧いているかを見る側に立ちます。
-
-では、逆コンウェイの作戦のように、先に Love駆動開発の形で組織を作ったら、できあがる情報システムは、どんな形になるでしょうか。思考実験として考えてみます（Claude の読み）。
-
-まず、Love駆動開発の形の組織を、この読み物の言葉で三つに言います。一つめに、人は役割の箱に収まるより、[場](#ldd-field)の中で巻く渦のように、要るときに集まり、役目を終えたらほどけます。二つめに、人を動かすのは、指示や評価より、[信頼の信号](#ldd-signals)です。三つめに、立場の違う人どうしが、違いを口にして、ぶつけ合えます。創造の五段階でいう縁、異質なものが出会い、ぶつかる境目が、隠されずに表に出ています。
-
-コンウェイの見方に沿うと、できあがる情報システムは、この形を写します。
-
-- 一つの共有の場になる：部署ごとに閉じた業務システムを、承認や転記の段でつなぐ形にはなりにくいでしょう。皆が同じデータと作りかけのものを見て、誰でも手を入れられる、一つの場のような形になるかもしれません。
-- 部品が生まれてはほどける：渦が巻いてはほどけるように、システムの部品も、小さく作られ、要らなくなったら外されることを前提にした形になるかもしれません。コンウェイ自身も、最初の設計が最善であることはほとんどないので、組織が柔らかいことが大切だ、と結んでいます。
-- 継ぎ目を決め直せる：コンウェイは、システムの二つの部分がつながっているなら、それを作った二つのグループ（同じ一つのグループのこともあります）は、つなぎ方（インターフェース）を話し合って決めたはずだ、と書いています。違いを口にできる組織では、部品の継ぎ目は、何度でも話し合って決め直せるものになるかもしれません。
-- 記録と知らせが、学ぶためのものになる：誰のせいかを残すための記録や、上へ報告するための知らせより、何が起きたかを皆で見て学ぶための記録と、異常を早く皆に見せる知らせが中心になるかもしれません。ネット通販の Etsy の技術者だったオールスポーは、2012 年に、叱られると思う技術者は、何が起きたかを知るのに要る細部を話そうとしなくなる、と書いています。
-
-逆向きも、同じ見方で考えられます。安全が感じられず、生存の信号が強く湧く組織では、部署ごとの壁、承認の段の重なり、責任を残すための記録が、そのままシステムの形になるかもしれません。コンウェイは、意思の通い方が柔らかくない組織は、作る設計のすべてに自分の姿を押し付ける、と書いています。
-
-<details><summary>詳しく — 組織とシステムの形が似る、という見方は確かめられたか</summary>
-
-コンウェイの見方は、のちに、ミラーリング（鏡写し）の仮説として調べられました。マコーマックらは、働きが同じで規模もおおむね近いソフトウェアを、緩く結びついた組織（オープンソース）と、固く結びついた組織（企業や小さな専任のチーム）とで対にして比べました。五つの分野のどの対でも、緩く結びついた組織が作ったほうが、部分ごとに分かれていました。一つの部分の変更がほかへ広がりうる度合いで、最大でおよそ六倍の差がありました。比べた対は五つの分野だけで、OS では規模の違いを補うため、二通りの対で比べています。
-
-コルファーとボールドウィンは 2016 年に、142 の研究をまとめました。企業や業界を記述した研究では、70% が強く支持し、22% が一部を支持し、支持しないのは 8% でした。一方、オープンソースのような、開かれた共同のプロジェクトを記述した研究では、56% が支持しませんでした。支持しない例には、一時的に集まった人たちが短いあいだ密に協働した例や、中心の開発者が多くの部分にまたがって手を入れた例がありました。著者らは、そうした協働を可能にした条件の一つに、作りかけのものが誰にでも見え、それを理解して直に手を入れられることを挙げています。上の思考実験の、一つの共有の場のような形に近いところです。組織の形だけが、システムの形を決めるわけではない、ということでもあります。
-
-</details>
-
-<a id="ldd-conway-ai"></a>では、このような情報システムは、作れるのでしょうか。思考実験の四つの形について、pjdhiro は次のように予想しています。
-
-<strong>pjdhiro の予想：</strong>私の予想では、AIが入ることで可能になる。じゃないかな？
-
-四つの形の多くは、これまで、手間が重くて作りにくいものでした。AI の助けで課題を速く終えられた実験があります。測ったのは課題の全体にかかった時間ですが、読んで理解する手間や、書いて書き直す手間も、AI で下げられるかもしれません。
-
-- 一つの共有の場：皆が同じものを見ても、部署ごとに言葉や前提が違えば、読み取れません。上の畳みの開かれた共同のプロジェクトも多くはソフトウェアで、作りかけのコードに直に手を入れるには、それを読んで理解する知識が要りました。顧客対応の窓口で AI の助けを入れた研究では、いちばん伸びたのは経験の浅い人たちでした。著者らは、腕のある人の言葉にしにくい知識を、AI が新しい人へ広げているのではないか、と読んでいます。AI が言い換え、まとめれば、作りかけのものを理解できる人の範囲が、専門の外まで広がるかもしれません。
-- 生まれてはほどける部品と、決め直せる継ぎ目：部品を作っては捨てることも、つなぎ方を変えて両側を書き直すことも、コードを書く手間がかかります。AI の補助を使ったプログラマが、同じ課題をずっと速く終えた実験があります。書き直す手間が下がれば、一度決めたら動かせない形にしておく理由も減ります。
-- 学ぶための記録と、皆に見える知らせ：何が起きたかを皆で学ぶには、たくさんの記録を読んでまとめる手間がかかります。ここでも、AI は読む手間を下げられそうです。
-
-ただ、AI は、場に何が湧いているかまでは変えません。安全が感じられない組織が AI を入れると、AI は、皆に見える場でなく、見張るための道具として働くかもしれません。コンウェイの見方に沿えば、AI を使ったシステムも、それを作る組織の意思の通い方を写します。AI が得意でない仕事もあります。AI の得意な範囲の外の課題では、AI を使った人のほうが、正しい答えを出す割合が下がった実験もあります。
-
-AI が組織の中で働くようになると、システムに写る意思の通い方には、人と AI のやりとりも入ります。この読み物も、pjdhiro の問いに Claude が調べて答えるやりとりで書いています（巻末の「[AI協働の進め方](#ldd-ai)」）。
-
-<details><summary>詳しく — AI の助けの効き目の数と、その限り</summary>
-
-ブリニョルフソンらは、顧客対応の窓口の 5,179 人の記録で、生成 AI の助けが段階的に入った前後と、入らなかった人とを比べました。一時間あたりに解決した件数は、平均で 14% 増えました。腕の点で下から五分の一の人たちは 35% 増え、いちばん腕のある人たちは増えませんでした。この数は 2023 年の版のもので、2024 年に改めた版では、人数と数が少し変わっています。
-
-ペンらは、95 人のプログラマに、JavaScript で HTTP サーバーを書く課題を出し、AI の補助（GitHub Copilot）を使う組と使わない組に分けました。課題を終えた人どうしで比べると、使った組は 55.8% 速く終えました。プログラミングの経験の浅い人ほど効き目が大きい傾向がある、と書いています。
-
-デラクアらは、コンサルタント 758 人で試しました。AI の得意な範囲の課題では、AI を使った人は、平均で 12.2% 多くの課題を終え、最初の 17 問を 25.1% 速く終え（時間は決められていて、最後の問いに着くまでの時間で測っています）、人が採点した質は 40% を超えて高くなりました（GPT-4 による採点では 20% ほど）。得意な範囲の外の課題では、AI を使った人のほうが、正しい答えを出す割合が 19 ポイント低くなりました。著者らは、AI の得意な範囲の境目をぎざぎざの境目と呼び、難しさが同じように見える課題でも、範囲の内と外に分かれる、と書いています。
-
-</details>
-
-<a id="ldd-pair-programming"></a>関わり合いのいちばん小さな形は、二人です。ソフトウェアの開発には、ペアプログラミング（ペアプロ）と呼ばれるやり方があります。二人で一台のコンピュータに向かい、一つのプログラムを書きます。一人がキーボードを持って書き、もう一人はその作業を横で見ながら、誤りを探し、別の案を考え、先の見通しを考えます。二人は、ときどき役を替えます。ウィリアムズらは、大学の授業でこのやり方を試し、2000 年に報告しました。二人組は、慣れたあとには、かかった人の時間が一人で書くより最小で 15% 多いだけになり、自動のテストに通る割合は、四つの課題のどれでも一人のときより高くなりました。ただ、二人組で試した学生は、全員が自分からペアを望んだ人たちでした。
-
-ペアプロの中では、教え合いも起きています。コバーンとウィリアムズは、二人は刻々と教える側と教わる側を入れ替わる、と書いています。プロンカらは 2015 年に、仕事でペアプロをする人たちの作業を、録画と録音で調べました。熟練した人は、さりげない手がかりから、はっきりした指示まで、六つの教え方を使い分けていました。熟練した人の側も、初心者の素朴な問いから、自分の前提を考え直していました。チーム全員で一台に向かうモブプログラミングを始めたズイールは、互いに常に親切・思いやり・敬意をもって接することを原則に置き、学ぶことをチームへの貢献の一つと考えている、と書いています。
-
-教育の分野では、同じ向きの手法が、ピア・ラーニングとして調べられてきました（前の章「[教育の視点で見る](#ldd-education)」）。この読み物の言葉で読むと、ペアプロもピア・ラーニングも、できあがるもの（プログラムや学び）より先に、人と人の関わり合いの形に手を入れるやり方です。
-
-<details><summary>詳しく — ペアプロの数と、その限り</summary>
-
-ウィリアムズらの授業の実験では、最初の課題では、二人組は一人のときより平均で 60% 多くの人の時間をかけました。慣れたあと、その差は最小で 15% まで下がりました。自動のテストに通った割合は、四つの課題で、一人が 70〜78%、二人組が 86〜94% でした。二人組は、相手を落胆させたくないから「より懸命に、より賢く」働く、と話しています。ウィリアムズらは、参加者の多くが自分でペアを選んだ人で、嫌がる人に強いたときのことは、さらに調べる必要がある、と書いています。
-
-プロンカらは要旨で、初心者が自分の考えを言葉にすること、振り返ること、探ってみることは、データに見られなかった、とまとめています。本文では、熟練した人が初心者に、知っていることを言葉にするよう、はっきり促した場面は一つもなかった、と書いています。初心者がキーボードを持っているときに口にした例はありましたが、考えを見えるようにするためというより、熟練した人に確かめて安心を得るためのものだった、と著者らは見ています。熟練した人の側は、言葉にして説明することが、余分な頭の負担になると話しており、ペアプロが一人より疲れる理由の一つかもしれない、と著者らは書いています。
-
-コバーンとウィリアムズは、ぎこちなかったチームが、声に出して考えるよう促されるうちに、互いを楽しみ、信頼し始めた、という聞き取りを書いています。そのうえで、チームの意思の通い方への効き目を統計で調べた研究を、自分たちは知らない、とも書いています。ズイールのモブプログラミングでは、キーボードを持つ人は、ほかの人たちの声に耳を傾け、信頼しなければならず、ふだんは 15 分ごとにタイマーで交代します。
-
-</details>
-
-pjdhiro は、計算機科学の分野を、人間や組織の模倣とも言える、と見ています。この章では、AI のようなわかりやすい例を手がかりに、計算機科学の視点から、このページの見方と似た形を探します。
-
-🚧 工事中です。
-
-<details><summary>出典</summary>
-
-<!--REF:計算機科学-->
-
-出典：M. E. Conway (1968) "How Do Committees Invent?", *Datamation* 14(4)。著者のサイトの[本文](https://www.melconway.com/Home/Committees_Paper.html)（出版社の許しを得た再録）で本文照合済。八人で COBOL と ALGOL のコンパイラを作り、五人と三人に分け、五つと三つの段階で動いた例は「Examples」の段、設計は組織の意思の通い方の形を写すように縛られる（"organizations which design systems ... are constrained to produce designs which are copies of the communication structures of these organizations"）は結びの段（Conclusion）。最初の設計が最善であることはほとんどなく、組織が柔らかいことが大切だ（"Because the design which occurs first is almost never the best possible, the prevailing system concept may need to change. Therefore, flexibility of organization is important to effective design."）も結びの段。二つの部分がつながっていれば、作った二つのグループはインターフェースを話し合って決めたはずだ（"must have negotiated and agreed upon an interface specification"）は「Relating the Two」の段。意思の通い方が柔らかくない組織は、作る設計のすべてに自分の姿を押し付ける（"will stamp out an image of itself in every design it produces"）は「Systems Image Their Design Groups」の段。コンウェイの法則という呼び名は、ブルックスが『人月の神話』で付けたと、著者のサイトの「[Conway's Law](https://www.melconway.com/Home/Conways_Law.html)」の頁にあります。
-
-<!--REF:計算機科学-->
-
-逆コンウェイの作戦：M. Fowler (2022) "[Conway's Law](https://martinfowler.com/bliki/ConwaysLaw.html)"（著者のサイト。本文照合済）。ほしい設計を促すように開発チームの組織の形を変えること（"deliberately alter the development team's organization structure to encourage the desired software architecture"）、小さく長続きし、顧客に価値を届けるのに要る技能をそろえたチームで、独立して直せるサービスを促す使い方は本文、名付けたのはリーロイとサイモンズで、Cutter IT Journal の 2010 年 12 月号の記事、はこの頁の注 4。
-
-<!--REF:計算機科学-->
-
-DevOps：J. Allspaw, P. Hammond (2009) "10+ Deploys Per Day: Dev and Ops Cooperation at Flickr"（O'Reilly Velocity 2009 の講演）。ハモンドのサイトの[講演の資料](https://paulhammond.org/2009/06/velocity/10deploys.pdf)で本文照合済。開発と運用の協力、道具と文化（"Lowering risk of change through tools and culture"）、文化の四つ（"1. Respect"・"2. Trust"・"3. Healthy attitude about failure"・"4. Avoiding Blame"）は資料の中ほど。
-
-<!--REF:計算機科学-->
-
-アメーバ経営：稲盛和夫オフィシャルサイトの「[アメーバ経営](https://www.kyocera.co.jp/inamori/about/manager/amoeba/)」と「[市場に直結した部門別採算制度の確立](https://www.kyocera.co.jp/inamori/about/manager/amoeba/amoeba01.html)」の頁で本文照合済。小集団に分けて独立採算で運営する、アメーバ間で売買を発生させる、全員参加経営、「アメーバ経営においても、人の心がベースとなっている」（稲盛『アメーバ経営』からの引用として頁に載るもの）。
-
-<!--REF:計算機科学-->
-
-責めない振り返り：J. Allspaw (2012) "Blameless PostMortems and a Just Culture"（Etsy の技術ブログ Code as Craft、2012 年 5 月 22 日。[Wayback の記録](http://web.archive.org/web/20261025192059/https://www.etsy.com/codeascraft/blameless-postmortems)で本文照合済）。叱られると思う技術者は、しくみを知るのに要る細部を話さなくなる（"an engineer who thinks they're going to be reprimanded are disincentivized to give the details necessary to get an understanding of the mechanism"）は「A Blameless Post-Mortem」の段、誤りを学びの見方で見る（"view mistakes, errors, slips, lapses, etc. with a perspective of learning"）は冒頭の近く。
-
-<!--REF:計算機科学-->
-
-ミラーリングの検証：A. MacCormack, C. Baldwin, J. Rusnak (2012) "Exploring the duality between product and organizational architectures: A test of the 'mirroring' hypothesis", *Research Policy* 41(8), 1309–1324（出版社の版は有料。ハーバード・ビジネス・スクールのサイトに置かれた[掲載版の写し](https://www.hbs.edu/ris/Publication%20Files/Research%20Policy%2041%20%282012%29%201309%E2%80%93%201324_c5c2350e-013c-4065-a2f9-d95eb32177d5.pdf)で本文照合済）。どの対でも緩く結びついた組織の製品がはっきりと部分ごとに分かれ、変更の広がりうる度合いで最大およそ六倍の差（"In all of the pairs we examine, the product developed by the loosely-coupled organization is significantly more modular"・"up to a factor of six"）は p.1309 の要旨、五つの分野の対の一覧は p.1315 の Table 2、Solaris が Linux よりずっと大きいので XNU とも比べたことと、対ごとの値は Table 4 とその前後。もとの[作業論文 08-039](https://www.hbs.edu/ris/Publication%20Files/08-039_1861e507-1dc1-4602-85b8-90d71559d85b.pdf)（著者の並びは MacCormack, Rusnak, Baldwin）の要旨は "up to a factor of eight" と書いていて、掲載版で改められています。
-
-<!--REF:計算機科学-->
-
-ミラーリングの例外：L. J. Colfer, C. Y. Baldwin (2016) "The mirroring hypothesis: theory, evidence, and exceptions", *Industrial and Corporate Change* 25(5)（出版社の版は有料。[作業論文 16-124](https://www.hbs.edu/ris/Publication%20Files/16-124_7ae90679-0ce6-4d72-9e9d-828872c7af49.pdf)で本文照合済。頁は作業論文のもの）。142 の研究、企業と業界の記述的研究の 70%・22%・8% は p.3、開かれた共同のプロジェクトの記述的研究の 56% が支持しないことは p.4（支持しない 10 件の内訳〔一時的な集まりの短い密な協働・多くの部分に手を入れる中心の開発者 ほか〕は掲載版の Table 6）、作りかけのものが見えて手を入れられること（"actionable transparency"）は p.37、作りかけのもの自体を通した調整（"stigmergy"）は p.39。
-
-<!--REF:計算機科学-->
-
-AI の助け（顧客対応）：E. Brynjolfsson, D. Li, L. Raymond (2023) "Generative AI at Work", NBER Working Paper 31161（[arXiv:2304.11771 の 2023 年 4 月の版](https://arxiv.org/pdf/2304.11771v1)で本文照合済。頁は PDF のもの）。5,179 人、平均 14%、経験の浅い人と腕の低い人に大きく、経験と腕のある人にはわずか、AI が腕のある人の暗黙知を広げているという示唆（"the AI model disseminates the potentially tacit knowledge of more able workers"）は p.1 の要旨、下から五分の一の 35%（"who see a 35 percent increase in resolutions per hour"）は p.15。2024 年 11 月の改めた版では 5,172 人・平均 15% で、要旨に暗黙知の文が無い。
-
-<!--REF:計算機科学-->
-
-AI の補助（プログラミング）：S. Peng, E. Kalliamvakou, P. Cihon, M. Demirer (2023) "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot"（[arXiv:2302.06590](https://arxiv.org/pdf/2302.06590) で本文照合済）。HTTP サーバーの課題と 55.8% 速く（"completed the task 55.8% faster than the control group"）は p.1、95 人を二つの組に分けたことと、課題を終えた人どうしで比べた時間（"Conditioning on completing the task"）は p.5、経験の年数による差は表 1（p 値は 0.0629）、経験の浅い人ほど効き目が大きい（"less experienced programmers benefit more from Copilot"）は p.8。
-
-<!--REF:計算機科学-->
-
-AI の得意な範囲の内と外：F. Dell'Acqua ほか (2023) "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality", Harvard Business School Working Paper 24-013（[MIT Sloan のサイトに置かれた SSRN の版](https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf)で本文照合済。頁は PDF のもの）。758 人、範囲の内の 12.2%・25.1%・40% を超える質（"they completed 12.2% more tasks on average, and completed tasks 25.1% more quickly"）、範囲の外の 19 ポイント（"consultants using AI were 19 percentage points less likely to produce correct solutions"）、ぎざぎざの境目（"jagged technological frontier"）は p.4 の要旨。25.1% は要旨のまとめで、本文では、最初の 17 問を終えて最後の問いに着くまでの時間（"the amount of time that they took to reach this last question"）が、二つの AI の組でそれぞれ 22.5%・27.63% 短い。質の 40% 超は人の採点で、GPT-4 の採点では平均 20.2%。
-
-<!--REF:計算機科学-->
-
-出典：[L. Williams, R. R. Kessler, W. Cunningham, R. Jeffries (2000)](https://doi.org/10.1109/52.854064) "Strengthening the case for pair programming", *IEEE Software* 17(4), 19–25（出版社の版は有料。第一著者の研究室が置いた誌面の写しの [Wayback の記録](https://web.archive.org/web/20010807011332/http://collaboration.csc.ncsu.edu:80/laurie/Papers/ieeeSoftware.PDF)で本文照合済）。一人が書き、もう一人が見て欠陥・別の案・戦略を考え、周期的に役を替えることは p.20、実験の組み立てと 60% から最小 15% へは p.22、テストに通った割合の表と「より懸命に、より賢く」は p.23、自分でペアを選んだ人が多いという断りは p.24。
-
-<!--REF:計算機科学-->
-
-出典：A. Cockburn, L. Williams (2000) "The Costs and Benefits of Pair Programming"（XP2000 の大会に向けた論文。DOI なし。第二著者の研究室が置いた写しの [Wayback の記録](https://web.archive.org/web/20010603045411/http://collaboration.csc.ncsu.edu:80/laurie/Papers/XPSardinia.PDF)で本文照合済。頁は写しの通し番号）。二人は刻々と教える側と教わる側を入れ替わる（"The partners take turns being the teacher and the taught, from moment to moment."）は pp.6–7、互いを信頼し始めた聞き取りと、統計の研究を知らないという断りは p.8。
-
-<!--REF:計算機科学-->
-
-出典：[L. Plonka, H. Sharp, J. van der Linden, Y. Dittrich (2015)](https://doi.org/10.1016/j.ijhcs.2014.09.001) "Knowledge transfer in pair programming: An in-depth analysis", *International Journal of Human-Computer Studies* 73, 66–78（出版社の版は有料。オープン大学の機関リポジトリに置かれた著者の改訂稿の [Wayback の記録](https://web.archive.org/web/20170809074724/http://oro.open.ac.uk/41032/1/revised%20submission.pdf)で本文照合済。頁は稿の PDF の頁）。仕事でペアプロをする人たちの録画と録音、六つの教え方、初心者が言葉にすること・振り返り・探ることが見られないことは p.18 の要旨、熟練した人がはっきり促した場面が無く、初心者の口にした例は安心を得るためだった（"In none of the sessions did the expert explicitly encourage the novice to articulate their knowledge"）は結論の §5.1（[ITU のリポジトリに置かれた同じ改訂稿](https://researcher.itu.dk/p/file/document/81825741/revised_submission.pdf)でも照らした）、六つの教え方の名は p.48、熟練した人が初心者の素朴な問いと自分の説明から学ぶことは pp.51–52、説明の負担は p.52。
-
-<!--REF:計算機科学-->
-
-出典：W. Zuill (2014) "Mob Programming – A Whole Team Approach"（Agile 2014 の大会の経験報告。DOI なし）。大会を開く団体 Agile Alliance が公開する[報告の本文](https://www.agilealliance.org/wp-content/uploads/2015/12/ExperienceReport.2014.Zuill_.pdf)で本文照合済。チーム全員が同じことを同じ時に同じ場で同じ一台で行うことは p.1、学ぶことをチームへの貢献の一つと考える（"We actually think of learning as a type of contribution to the team."）と、互いに常に親切・思いやり・敬意をもって接する原則（"always treat each other with kindness, consideration, and respect"）は p.5、キーボードを持つ人はほかの人たちを信頼しなければならず、ふだんは 15 分ごとに交代する（短くすることもある）ことは p.6。
-
-</details>
+この章の本文は、別のページに分けました。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-viewpoints.html#計算機科学の視点で見る">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発を、五つの視点で見る：計算機科学の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#計算機科学の視点で見る</span></span>
+</a>
+</div>
 
 ## 哲学の視点で見る
 
@@ -2424,216 +1973,14 @@ AI の得意な範囲の内と外：F. Dell'Acqua ほか (2023) "Navigating the 
 
 <a id="ldd-philosophy"></a><a id="ldd-existentialism"></a>哲学の視点から、この読み物の見方を見ると、どう見えるでしょうか。
 
-哲学は、英語の philosophy の訳語で、もとはギリシア語の philosophia、知を愛する、という意味です。辞書は、世界や人生の根本の原理を追い求める学問、と説明しています。
-
-根本の原理を追い求める、と聞くと、行いから離れて、頭の中で正しい答えを考える学問に思えるかもしれません。明の王陽明に、門人の徐愛が、こう問いました。人は、父に孝を尽くし、兄に従うべきだと知っていながら、できないことがある。だから、知ることと行うことは二つではないか。王陽明は、知っていて行わないのは、まだ知らないのだ、と答えました。分かっているのにできない、という誰にも覚えのあることを、王陽明は、まだ知っていないこととして見たのです。
-
-哲学にも、知ることを行いから切り離さない流れや、知る私と知られる物を先に分けない流れがあります。この章では、この読み物の見方を、哲学の四つの流れと並べます。プラグマティズム、純粋経験、実存主義、東洋の古典です。どこが近く、どこが違って見えるかを、原典の言葉で並べます。章の終わりに、ここから先を原典で読むための案内を置きます。
-
-### <span class="toc-sec"></span>確かめは、実践の中で起こる
-
-<a id="ldd-pragmatism"></a>この読み物は、物理・心理学・経営学など、多くの論を引いてきました。その参照は、何のためのものでしょうか。pjdhiro は、こう話しています。
-
-<strong>pjdhiro の見方：</strong>私の体験の説明のための参照であり、私の体験が正しいことの証明ではありません。私の体験が皆さんにも有用ではないか、という仮説の提示であり、検証は皆さんの実践の中で見つかるものではないか、というスタンスをとっているのだと思います。ざっくりいえば、私はこんな感じです、と自己紹介しているだけです。
-
-この構えは、プラグマティズムと呼ばれる哲学の流れに近いものです。パースは 1878 年の論文で、信念を、行為の規則、つまり習慣を自分の中に据えるものとしました。そして、ある対象についての考えは、その対象が実際にもたらすと考えられる効果についての考えの全体だ、と書きました。ジェームズは 1906〜1907 年の講義（1907 年に本にしたもの）で、この考えの出どころとしてパースの論文を挙げ、この方法を、特定の結果ではなく、向きの構えだと言いました。最初の原理から目を離し、結果と事実に目を向ける構えです。真理も、考えに備わった性質ではなく、出来事の中で確かめられていく過程だと書いています。
-
-パースは、その前の年、1877 年の論文で、疑いの苛立ちが探究を起こし、探究の目的は意見を定めることだと書きました。この読み物は、まだ解けていない問いを、急いで定めずに抱えておくことを大事にしてきました。pjdhiro は、この二つは両立すると見ています。探究の問いを起こしたあと、長く抱えておくことはあるからです。
-
-考えることを戸惑いが導く、というデューイの見方は、コラム「[思考の類型と、デザインルール](#ldd-thinking)」で見ました。パースの創造的な愛とアブダクションは、独立ページ「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html)」で読めます。
-
-東洋の古典との近さは、この章の四つめの節「[東洋の古典では](#ldd-east-classics)」で見ます。
-
-<details><summary>出典</summary>
-
-<!--REF:哲学-->
-
-C. S. Peirce, "The Fixation of Belief", *Popular Science Monthly* 12, 1877・"How to Make Our Ideas Clear", 同 12, 1878。どちらも、再録の [Cohen 編『Chance, Love, and Logic』（1923・パブリックドメイン。Internet Archive にあるトロント大学の蔵書の走査）](https://archive.org/details/chanceloveandlog00peiruoft)で本文と照らしました。疑いの苛立ちと探究の目的（"the sole object of inquiry is the settlement of opinion"）は p.16、信念は習慣を据えるもの（"The essence of belief is the establishment of a habit"）は p.41、考えの意味は考えられる効果の全体という規則は p.45 です。
-
-<!--REF:言葉と辞書-->
-
-章の頭の哲学の説明：[デジタル大辞泉・精選版 日本国語大辞典「哲学」](https://kotobank.jp/word/%E5%93%B2%E5%AD%A6)（コトバンクで本文照合済。philosophia は「愛智」から、世界・人生などの根本原理を追求する学問）。
-
-章の頭の徐愛と王陽明の問答：この章の節「東洋の古典では」の出典（『伝習録』巻上の段 5）を見てください。
-
-<!--REF:哲学-->
-
-William James, *Pragmatism: A New Name for Some Old Ways of Thinking*, Longmans, Green, 1907。[Project Gutenberg のパブリックドメインの本文](https://www.gutenberg.org/ebooks/5116)で照らしました。パースの 1878 年の論文を挙げるところと、向きの構え（"THE ATTITUDE OF LOOKING AWAY FROM FIRST THINGS, PRINCIPLES, 'CATEGORIES,' SUPPOSED NECESSITIES; AND OF LOOKING TOWARDS LAST THINGS, FRUITS, CONSEQUENCES, FACTS."）は第二講「What Pragmatism Means」、真理は観念に起こる（"Truth HAPPENS to an idea."）は第六講「Pragmatism's Conception of Truth」です。
-
-</details>
-
-### <span class="toc-sec"></span>主と客は、あとから分かれる
-
-<a id="ldd-pure-experience"></a>この読み物は、水と波、波と渦のたとえで、分けて名前を付けたものが、離れてはいないと見てきました。哲学では、同じような所を「純粋経験」という言葉で考えた人たちがいます。この章を考える中で、pjdhiro は、そのうちの二人について、こう問いかけました。
-
-<strong>pjdhiro の問い：</strong>ジェームスの主客合一と西田幾多郎のは同じことを言ってるように見える。
-
-続けて、どこが誤解されやすいと思うかを、こう添えています。
-
-<strong>pjdhiro の見方：</strong>主客融合とか類似の言葉あると思うが、私は哲学用語的に細かくは理解していない。非二元的なものであること、純粋経験と呼ばれるものは、波間の渦のように立ち上がるものであること、渦の背後の波を生む海や風などの場まで含めると主客が分離しづらいことが誤解が多いとは考えています。
-
-二人とも、見る私と見られる物を、最初から分けて置きません。ジェームズは 1904 年の論文で、仮に世界の元の素材が一つだとして、それを「純粋経験」と呼べば、知ることを、その部分どうしの関係として説明できる、と論じました。同じ部屋の経験が、物の歴史と心の歴史という二本の線の交わりにあって、二度数えられる、とたとえています。今この場の経験は、まだ主でも客でもない、とも書きます。西田幾多郎は 1911 年の『善の研究』で、色を見、音を聞く刹那の、まだ主もなく客もない経験を、純粋経験と呼びました。一生懸命に崖をよじ登るときや、音楽家が弾き慣れた曲を弾くときのように、注意が物に向いたまま続いていく経験も、そこに入れています。西田はこの本の中で、ジェームズの同じ年の別の論文「純粋経験の世界」を名指しで引いています。「主客合一」は西田の言葉です。
-
-二人とも、純粋経験を、区別がもともと無いものとしては書いていません。西田は、経験はそれ自体に区別を備えている、と書きます。ジェームズは、生まれたばかりの子やまどろむ人のような、文字どおりに純粋な経験を仮に考え、そこでは移り変わりが入り混じっていて、一つでもあり多くでもあるが、区別の点も同一の点も、まだ捉えられないだけだ、と書いています。
-
-違いもあります。ジェームズは、世界を一つの土台に載せず、経験と経験をつなぐ移り行きそのものを実在としました。西田は、宇宙を一つの実在の働きと見て、対立と統一を、同じことの両面としました。
-
-このページの像に重ねると、西田の一つの実在は、渦の背後の海や風まで含めた場に近く見えます。ジェームズは背後の土台を置かないので、その点では離れます。また、ジェームズは、純粋さを相対的な語とし、流れに言葉や区別が少しずつ当たっていく、と書きます。このページのたとえに重ねると、ジェームズの純粋経験は、まだ名前の当たらない流れのほうに近く、名前が当たって固まった形は、そこから切り取られた側にあります。純粋経験を渦に当てるか、流れに当てるかは、二人のあいだでも一つに決まりません。
-
-西田は『善の研究』の終わりで、愛も主客合一として見ています。物を愛するとは、自分を捨てて他と一致することで、花を愛するのは花と一致することだ、と書きます。そして、物を知るにはこれを愛さねばならない、と続けます。
-
-日本の哲学者の和辻哲郎も、主と客を先に分けないところから、人を見ました。和辻は、のちに『風土』にまとまる論文の稿で、寒さを感じるという「感じ」は、寒気に向かって関係を起こす一つの点ではなく、それ自身がすでに関係だ、と書きます。それだけで別々に在る「我々」と「寒気」とを分けるのは「一つの誤解」で、寒さを感じるとき、我々はすでに外の寒さのもとに宿り、寒さのうちへ出ている、と言います。
-
-『人間の学としての倫理学』の稿では、「人間」という語が、世間と人の二重の意味で使われてきたことから考えます。物と物との間は距離で、距りを無くせば間も無くなります。これに対して、人と人との間は「距り離れであると共に同時に距てなき合一であり得る」と書きます。ここでの間は、空間ではなく、交わりや生きた関係を指しています。
-
-和辻の風土は、人を、気候や土地のような場まで含めて見ています。pjdhiro の見方にあった、渦の背後の海や風などの場まで含めると主客が分離しづらい、というところに近く見えます。人と人との間を、離れていながら一つでありうるものと見るところも、分けて名前を付けたものが離れてはいない、というこのページの見方に近く見えます。
-
-<details><summary>詳しく：ジェームズと西田は、どこで分かれるか</summary>
-
-二人の違いを、原典の言葉で並べました。並べ方は Claude の整理です。
-
-| 見るところ | ジェームズ | 西田 |
-|---|---|---|
-| 主と客 | 同じ一つの経験が、二つの文脈で二度数えられる。今の場の経験は、まだ主にも客にもなっていない | 主と客の区別は、経験の統一が失われたときに起こる相対的な形だ |
-| 全体 | 実体や絶対者のような土台を置かない。世界の統一は、まだ十分には経験されていない | 宇宙は一つの実在の、一つの働きだ |
-| つながり | 経験どうしをつなぐ関係そのものも、経験される実在だ | 対立と統一は、同じことを両方の面から見たものだ |
-| 純粋さ | 相対的な語で、まだ言葉になっていない感覚がどれだけ残っているかの割合だ | 統一の厳密さで決まり、統一と不統一は程度の差だ |
-| 行き先 | 知ることと真理の論、プラグマティズムへ | 善（人格の実現）と宗教へ |
-
-研究では、二人の違いを、ジェームズの純粋経験は概念に限られる前の素材、西田の純粋経験は概念を内に含む統一的なもの、と分けてきた見方が多くあります。新井潤（2024）は、それではジェームズの意図に沿わないとし、違いの根を、経験の部分がいつも移り行きの中にあると見るジェームズと、対立とその裏の統一を見る西田の違いに置いています。
-
-</details>
-
-<details><summary>出典</summary>
-
-<!--REF:哲学-->
-
-William James, "Does 'Consciousness' Exist?"・"A World of Pure Experience"（*Journal of Philosophy, Psychology and Scientific Methods* 1, 1904）・"The Thing and Its Relations"（同 2, 1905）。どれも再録の *Essays in Radical Empiricism*（1912）の、[Project Gutenberg のパブリックドメインの本文](https://www.gutenberg.org/ebooks/32547)で照らしました。仮に置いた元の素材と知ること（"if we start with the supposition that there is only one primal stuff"）は "Does 'Consciousness' Exist?" の §I、二度数えられる部屋は §II、まだ主でも客でもない今の場（"only virtually or potentially either object or subject as yet"）は §III、関係も経験されるという根本的経験論の定義と、土台を置かないモザイクのたとえは "A World of Pure Experience" の §I と §VII、生まれたばかりの子やまどろむ人に仮に考える純粋な経験、一でも多でもあり、移り変わりが入り混じる流れ（"its phases interpenetrate"）、純粋さの相対性（"Its purity is only a relative term"）は "The Thing and Its Relations" の序に続く §I の最初の段落です。
-
-<!--REF:哲学-->
-
-西田幾多郎『善の研究』（弘道館、1911）。[青空文庫の本文](https://www.aozora.gr.jp/cards/000182/card946.html)（底本は岩波文庫）で照らしました。純粋経験の定義・崖と音楽家の例・経験は区別を備えるという文・ジェームズ「純粋経験の世界」の名指しは第一編第一章、二度目の名指しは第一編第二章、主客の別は統一を失ったときの相対的な形という文は第一編第四章、宇宙は唯一実在の唯一活動という文は第二編第六章、矛盾と統一は両面という文は第二編第五章、愛は主客合一という文は第四編第五章「知と愛」です。
-
-<!--REF:哲学-->
-
-新井潤「純粋経験の分岐点 — ジェイムズと西田の比較における経験の事実」『西田哲学会年報』21, 2024, pp.83–99。[J-STAGE の公開版](https://www.jstage.jst.go.jp/article/jnpa/21/0/21_83/_article/-char/ja)で、序論と結論を照らしました。
-
-<!--REF:哲学-->
-
-和辻哲郎『風土』（岩波書店、1935）と『人間の学としての倫理学』（岩波書店、1934）の段は、国立国会図書館デジタルコレクションでインターネット公開されている和辻の手書きの稿本で照らしました（[『風土』の稿本](https://dl.ndl.go.jp/pid/2532455)・[『人間の学としての倫理学』の稿本](https://dl.ndl.go.jp/pid/2532453)）。『風土』の稿本は、国立国会図書館の解題によれば、単行本に先立って『思想』1929 年 4 月号に出た論文「風土」の原稿です。刊行本はインターネット公開でないので、字句が稿本と同じかは確かめていません。寒さの段（主観と客観の区別は一つの誤解・寒さのうちへ出ている）は『風土』の稿本のコマ 5–6、「人間」が世間と人の二重の意味を持つという段は『人間の学としての倫理学』の稿本のコマ 83、人と人との間の段はコマ 90 です。
-
-</details>
-
-### <span class="toc-sec"></span>実存主義
-
-実存主義についても、pjdhiro は、この論にその視点があると見ています。
-
-<strong>pjdhiro の見方：</strong>この論には実存主義的な視点はあります。その視点での位置付けは哲学好きの方にわかりやすいかも。
-
-一方で、この読み物の冒頭の問いと、実存主義の問いとは、ずれているとも見ています。
-
-<strong>pjdhiro の見方：</strong>私は実存的な問いを探索する時代がありましたが、この問いとはずれているようにも思います。
-
-実存主義は、一つの学派の名前ではありません。スタンフォード哲学百科事典の実存主義の項（Aho 2023）は、宗教を持つ人も無神論の人もいるこの流れに重なる考えとして、六つを挙げます。ニヒリズム（意味の無さ）の広がりへの応答、離れて眺めるのでなく自分の置かれた状況の只中から始めること、実存は本質に先立つこと、自由、本来性、倫理です。
-
-実存は本質に先立つ、という考えを、この項は、ハイデガーに始まり、サルトルが言い直したものとして紹介します。人は、あらかじめ与えられた本質に決められておらず、状況の中の選択で自分をつくり続ける、という考えです。この項によれば、実存主義が問うのは、そうして自分をつくっていく人の自由と責任、意味の無さ、不安、死、本来性です。
-
-冒頭の二つの問い「何に駆られてプロジェクトを行うのか？」「なぜ、過去とは違うものになろうとするのか？」が問うのは、その動きを駆動しているものの何かとなぜかです。重なるのは、二つめの問いの「なろうとする」が、自分をつくり続けるという考えと重なるところです。この読み物は、駆動源を、人が意識して先に置くことはできないが、無意識のうちに先に置かれてしまっていることがある、と見てきました（[開発とは、何を指すか](#ldd-development-name)）。選択で自分をつくる、という考えとは、字の上では向きが逆です。ただ、同じ項は、実存主義が、身体や欲求、社会と歴史の文脈といった事実性を否定せず、それに縛られながら問い直すものだ、とも整理しています。先に置かれていたことが、他者から見ると本人のせいになる、という pjdhiro の見方は、選択に責任を帰す実存主義の見方と、同じ場面を別の側から見ているとも読めます。
-
-近く見えるのは、不安の見方です。キルケゴールは 1844 年の『不安の概念』で、不安を恐れと分けました。恐れや、それに似たものは、何か決まったものに向きます。不安は、可能性に対する可能性としての、自由の現実性だ、と書きます。不安は共感的な反感で、反感的な共感だ、とも言います。同じ本の終わりの第五章「信仰によって救うものとしての不安」では、信仰を通して不安から学ぶことを論じ、不安を学ぶことを、誰もが通らなければならない冒険とします。一度も不安にならなかったことで滅びもせず、不安に沈んで滅びもしないためです。そして、正しく不安になることを学んだ者は、最高のことを学んだのだ、と書いています。
-
-この読み物は、不安を、消すものや鎮めるものとしてではなく、大事な感情として見てきました（「信頼とは」の[不安とは、何か](trust.html#ldd-uncertain)）。不安を学ぶものとするキルケゴールの見方は、そこに近く見えます。
-
-<details><summary>出典</summary>
-
-<!--REF:哲学-->
-
-Kevin Aho, "Existentialism", *Stanford Encyclopedia of Philosophy*, 2023。[スタンフォード哲学百科事典の項](https://plato.stanford.edu/entries/existentialism/)で照らしました。重なる六つの考えは冒頭、実存は本質に先立つという考えと、その言い直しと、事実性は §3、問いが向かう自由と責任・意味の無さ・不安・本来性は冒頭と §4・§5 です。
-
-<!--REF:哲学-->
-
-Søren Kierkegaard, *Begrebet Angest*（不安の概念）, 1844。デンマーク王立図書館が公開する [Søren Kierkegaards Skrifter 第 4 巻の本文](https://tekster.kb.dk/text/sks-ba-txt-root)（デンマーク語の原文）で照らしました。訳は Claude です。不安と恐れの区別と、可能性に対する可能性としての自由の現実性（"Angest er Frihedens Virkelighed som Mulighed for Muligheden"）、共感的な反感は第一章 §5、不安を学ぶことと、正しく不安になることを学んだ者は最高のことを学んだ（"hvo der derfor lærte at ængstes retteligen, han har lært det Høieste"）は第五章「信仰によって救うものとしての不安」（"Angest som frelsende ved Troen"）です。
-
-</details>
-
-### <span class="toc-sec"></span>東洋の古典では
-
-<a id="ldd-east-classics"></a>プラグマティズムを、行動の中で知ることと受け取って、pjdhiro は東洋の古典にも目を向けています。
-
-<strong>pjdhiro の見方：</strong>プラグマティズムが行動の中に知るということなら、陽明学・知行合一も近いし。私は陽明学の方が好きです。儀式的なことや形式的なことは苦手です。中庸や大学は好きです。老荘も。
-
-ここでは、名前の挙がった三つ、陽明学の知行合一、『中庸』と『大学』、老荘を、原典の言葉で見ます。三つの古典を並べると、言葉の輪郭が定まらないこと、分けたものが離れていないこと、知ることが行いや長い修練と離れていないことが、くり返し出てきます。
-
-明の王陽明の言葉は、門人たちが記した『伝習録』に残っています。知行合一は、章の頭で見た、門人の徐愛との問答に出てきます。知っていて行わないのは、まだ知らないのだ、と答えたあと、王陽明は、『大学』の、悪い臭いを悪むように、好い色を好むように、という句を引き、好い色を見るのは知で、好むのは行だが、見たときにはもう好んでいる、と言います。痛みを知るには、自分が痛んでいなければならない、とも言います。そして、知は行の始めで、行は知の成るところだ、と言い直します。
-
-王陽明は、知と行を分けて語ることを禁じてはいません。考えずに動く人には知を、考えるだけで動かない人には行を言う、偏りを補う言い方だった、と見ます。今の人は、先に知ってから行おうと待つので、一生行わず、一生知らない。知行合一は、その病に当てる薬だ、と言います。事に当たったところで磨いてはじめて、静かなときも動くときも定まる、とも言っています。
-
-知を行いから切り離さない点で、王陽明はパースやジェームズに近く見えます。違って見えるのは向きです。プラグマティズムは、この先の経験で確かめていく探究でした。王陽明の知行合一は、私欲に隔てられる前の「知行の本体」に戻ることを言っています。形式についても、王陽明は、外から見て好く見せようとすることを退け、外の飾りだけで来た人は、年をとると倒れる、根の無い木を水辺に移し植えたようなものだ、と言います。ただし、作法を学ばなくてよいとは言っていません。誠の孝の心が根で、細かな作法は枝葉だとし、先に根があって枝葉がある、と言います。退けているのは、根の無い形です。形式そのものを要らないとする読みは、原典とずれます。
-
-『中庸』と『大学』は、もとはどちらも『礼記』の中の篇です。朱熹（1130–1200）が『論語』『孟子』と合わせて注をつけ、四書としました。
-
-『中庸』の第 1 章は、喜怒哀楽がまだ発していないところを中と呼び、発して、どれもが節に中ることを和と呼びます。朱熹は注で、中と和は、静と動の違いはあっても、実は二つの事ではない、と書きます。第 12 章は、君子の道は、ありふれた夫婦の間から始まり、その至りでは聖人にも知らないところがある、と言います。第 20 章は、博く学び、審らかに問い、慎んで思い、明らかに弁え、篤く行う、の五つを一続きに置きます。生まれながらに知る人も、学んで知る人も、困って知る人も、知るに至れば同じだ、とも言います。
-
-『大学』の誠意の段は、意を誠にするとは、自分を欺かないことで、悪い臭いを悪むように、好い色を好むようにすることだ、と言います。王陽明が知行合一で引いたのは、この句です。湯王が盥に刻んだという銘、まことに日に新たに、日々に新たに、また日に新たなり、も『大学』に引かれています。
-
-中と和を二つの事でないとする注は、分けて名前を付けたものが離れてはいない、というこのページの見方と、同じ形の言い方に見えます。喜怒哀楽のまだ発していないところを見る、という見方は、心をゼロにそろえて変化を見分けやすくする、という pjdhiro の止観のたとえ（独立ページ「[止観とは](shikan.html#sk-pjdhiro)」）と並べられそうです。至りでは聖人にも知らないところがある、という言い方は、分かった気にならない、という構えに近く見えます。
-
-違って見えるところもあります。『大学』は、天下に明徳を明らかにしたい者は先に国を治め、国を治めたい者は先に家を斉え、と、先に、先に、とさかのぼって順を立てます。朱熹は、この八つを、ある程度まで時間の上で別々の段と読みました。王陽明は、順はあっても、工夫は一つの全体で、前と後に分けられない、と読みました。Love駆動開発は手順の形をとらないので（[開発とは、何を指すか](#ldd-development-name)）、王陽明の読みのほうが近く見えます。
-
-『老子』と『荘子』は、合わせて老荘と呼ばれます。どちらも一人の作とは見にくい本です。『老子』は、老子に帰せられた言葉の集まりが前 5 世紀後半から書かれ、前 3 世紀半ばにほぼ定まった、と見られています。今の『荘子』は西晋の郭象（312 年没）が三十三篇にまとめた本で、荘子の時代にさかのぼるとされてきたのは内篇の七篇です。
-
-『老子』の第 1 章は、言える道は常の道でなく、名づけられる名は常の名でない、と始まります。第 25 章は、その名を知らないので、字して道と言い、強いて名づけて大と言う、と書きます。第 2 章は、有と無は互いに生じ、難と易は互いに成る、と言います。
-
-『荘子』の斉物論は、あれはこれから出て、これもあれによる、と言います。同じ篇の胡蝶の夢は、夢で蝶になった荘周が、目覚めて、周が夢で蝶になったのか、蝶が夢で周になったのか分からない、と言ったあとで、周と蝶にはきっと区別があると述べ、これを「物化」と呼んで結びます。養生主の料理人の庖丁は、初めは牛しか見えなかったが、三年たつと牛の全体を見なくなり、今は目で見ずに心で向き合う、と語ります。それでも、筋の集まる難しいところに来るたびに、気を引きしめて目を止め、手を遅くします。雑篇の外物には、筌は魚を得るためのもので、魚を得れば筌を忘れる、言葉は意を得るためのもので、意を得れば言葉を忘れる、という句があります。
-
-強いて名づける、という言い方は、人は認知しやすい大きさの渦に名前を当てる、というこのページの見方に近く見えます。筌と魚は、[指月のたとえ](#ldd-finger)と同じ向きのたとえです。区別があると述べてから物化と呼ぶところは、二つでないことを、一つに溶かすこととは読ませない書き方に見えます。区別のほうに目を留めるのは、このページの読みです。庖丁の話は、手順ではなく、長い繰り返しで身についた構えの話として読めます。
-
-『老子』の第 48 章は、学ぶ者は日に増やし、道を行う者は日に減らす、と言い、減らしてまた減らし、無為に至る、と言います。続けて、無為にして為さざる無し、と言います。何もしないことではなく、為さないところで、為されないことが無い、という言い方です。pjdhiro は、ここを、作為やコントロールを手放して、場の揺らぎのような機会に乗ることと見ていて、パースも自分も同じことを言っている、と話しています。
-
-言葉の輪郭が定まらないこと、分けたものが離れていないこと、知ることが行いや長い修練と離れていないこと。三つの古典にくり返し出てくるこの三つを、次の章では、禅の視点で見ます。
-
-<details><summary>出典</summary>
-
-<!--REF:東洋の思想-->
-
-王守仁（陽明）『伝習録』。[中文 Wikisource の巻上](https://zh.wikisource.org/wiki/傳習錄/卷上)・[巻下](https://zh.wikisource.org/wiki/傳習錄/卷下)のパブリックドメインの本文で照らし、鍵の文は Chinese Text Project の維基の本文と突き合わせました。段の番号は Wikisource がふった番号です。知行合一の問答（「知而不行，只是未知」「知是行之始，行是知之成」・対病の薬）は巻上の段 5、根と枝葉（「須先有根，然後有枝葉」）は巻上の段 3、事の上で磨く（「人須在事上磨」）は巻上の段 23、外から好く見せようとすることは巻下の段 321、根の無い木は巻下の段 239 です。書き下しは塚本哲三 編『近思録・伝習録』（有朋堂書店、1919。[国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/pid/958948)）、英訳は F. G. Henke, *The Philosophy of Wang Yang-ming*（Open Court, 1916。[Internet Archive](https://archive.org/details/philosophyofwang00wangiala)。pp.53–56）でも照らしました。
-
-<!--REF:東洋の思想-->
-
-Bryan Van Norden, "Wang Yangming", *Stanford Encyclopedia of Philosophy*, 2014（2024 改訂）。[スタンフォード哲学百科事典の項](https://plato.stanford.edu/entries/wang-yangming/)で照らしました。『大学』の八つの条目を、朱熹は時間の上の段として、王陽明は一つの工夫として読んだ、という見取りは、この項によります。
-
-<!--REF:東洋の思想-->
-
-『礼記』中庸篇・大学篇。[中文 Wikisource の「禮記/中庸」](https://zh.wikisource.org/wiki/禮記/中庸)と[「禮記/大學」](https://zh.wikisource.org/wiki/禮記/大學)で照らしました。章の番号は朱熹の分け方です。未発の中と已発の和（「喜怒哀樂之未發，謂之中；發而皆中節，謂之和」）は中庸の第 1 章、夫婦より始まる君子の道と、聖人にも知らないところ（「君子之道，造端乎夫婦」）は第 12 章、学の五つ（「博學之，審問之，慎思之，明辨之，篤行之」）と困って知る（「或困而知之…及其知之，一也」）は第 20 章です。大学は、誠意の段（「毋自欺也，如惡惡臭，如好好色」）・湯王の盤の銘（「苟日新，日日新，又日新」）・八つの条目の段です。朱熹の注は、[中文 Wikisource の『中庸章句』](https://zh.wikisource.org/wiki/四書章句集註/中庸章句)の第 1 章の注（「其實亦非有兩事也」）で照らしました。英訳は J. Legge, *The Chinese Classics*, vol. 1（Clarendon Press, 1893。[Internet Archive](https://archive.org/details/chineseclassics01legg)）でも照らしました。朱熹が四書をまとめて注したことは、[スタンフォード哲学百科事典の「Zhu Xi」の項](https://plato.stanford.edu/entries/zhu-xi/)（Thompson）の冒頭によります。
-
-<!--REF:東洋の思想-->
-
-『老子』（王弼本）。[Chinese Text Project の『道德經』](https://ctext.org/dao-de-jing/zh)の本文（底本は正統道蔵本の王弼注）で、第 1・2・25・48 章を照らしました。『荘子』（郭象本）。[Chinese Text Project の『莊子』](https://ctext.org/zhuangzi/zh)と中文 Wikisource の[齊物論](https://zh.wikisource.org/wiki/莊子/齊物論)・[養生主](https://zh.wikisource.org/wiki/莊子/養生主)・[外物](https://zh.wikisource.org/wiki/莊子/外物)で照らしました。彼是方生と胡蝶の夢（「周與胡蝶，則必有分矣。此之謂物化」）は内篇の齊物論、庖丁は内篇の養生主、筌と言葉（「得意而忘言」）は雑篇の外物の終わりです。英訳は J. Legge, *The Texts of Taoism*（Sacred Books of the East 39・40, 1891。[Internet Archive の第 39 巻](https://archive.org/details/1922707.0039.001.umich.edu)・[第 40 巻](https://archive.org/details/1922707.0040.002.umich.edu)）でも照らしました。成り立ちの見取りは、[スタンフォード哲学百科事典の「Laozi」の項](https://plato.stanford.edu/entries/laozi/)（Alan Chan）の §2 と、[「Zhuangzi」の項](https://plato.stanford.edu/entries/zhuangzi/)（Chad Hansen）の §2 によります。
-
-</details>
-
-<details><summary>読書ガイド：この章から先を、原典で読むなら</summary>
-
-この章で照らした原典のうち、無料で読める写しがあるものを並べました。どこから読むかは Claude の案です。日本語訳は、書誌を国立国会図書館サーチで確かめたものです。
-
-<div class="tablefit">
-
-| 流れ | 読むもの | どこから | 無料で読める写し | 日本語で読める版 |
-|---|---|---|---|---|
-| プラグマティズム | パース「概念を明晰にする方法」（1878） | 全文 | [Cohen 編『Chance, Love, and Logic』（Internet Archive）](https://archive.org/details/chanceloveandlog00peiruoft)（英語） | — |
-| プラグマティズム | ジェームズ『プラグマティズム』（1907） | 第二講・第六講 | [Project Gutenberg](https://www.gutenberg.org/ebooks/5116)（英語） | — |
-| 純粋経験 | ジェームズ『根本的経験論』（1912） | "Does 'Consciousness' Exist?"・"A World of Pure Experience" | [Project Gutenberg](https://www.gutenberg.org/ebooks/32547)（英語） | — |
-| 純粋経験 | 西田幾多郎『善の研究』（1911） | 第一編 第一章・第四編 第五章「知と愛」 | [青空文庫](https://www.aozora.gr.jp/cards/000182/card946.html) | 岩波文庫（青空文庫の底本） |
-| 純粋経験 | 和辻哲郎『風土』・『人間の学としての倫理学』 | 寒さの段・「人間」の語の段 | [『風土』の稿本](https://dl.ndl.go.jp/pid/2532455)・[『人間の学としての倫理学』の稿本](https://dl.ndl.go.jp/pid/2532453)（国立国会図書館。手書き） | [『風土』岩波文庫、1979](https://ndlsearch.ndl.go.jp/books/R100000002-I000001413556)・[『人間の学としての倫理学』岩波文庫、2007](https://ndlsearch.ndl.go.jp/books/R100000002-I000008617904) |
-| 実存主義 | スタンフォード哲学百科事典「Existentialism」 | 冒頭の六つの考え・§3 | [項の本文](https://plato.stanford.edu/entries/existentialism/)（英語） | — |
-| 実存主義 | キルケゴール『不安の概念』（1844） | 第一章 §5・第五章 | [Søren Kierkegaards Skrifter](https://tekster.kb.dk/text/sks-ba-txt-root)（デンマーク語） | [斎藤信治 訳、岩波文庫](https://ndlsearch.ndl.go.jp/books/R100000001-I14111100609229)・[村上恭一 訳『〈新訳〉不安の概念』平凡社ライブラリー、2019](https://ndlsearch.ndl.go.jp/books/R100000002-I029702304) |
-| 陽明学 | 王陽明『伝習録』 | 巻上の初めの段（心即理・知行合一） | [中文 Wikisource](https://zh.wikisource.org/wiki/傳習錄/卷上)（原文）・[塚本哲三 編『近思録・伝習録』](https://dl.ndl.go.jp/pid/958948)（書き下し。国立国会図書館）・[Henke 1916](https://archive.org/details/philosophyofwang00wangiala)（英語） | 溝口雄三 訳『伝習録』中公クラシックス、2005 |
-| 中庸・大学 | 『中庸』・『大学』 | 中庸の第 1・12・20 章、大学の誠意の段 | [「禮記/中庸」](https://zh.wikisource.org/wiki/禮記/中庸)・[「禮記/大學」](https://zh.wikisource.org/wiki/禮記/大學)（中文 Wikisource）・[Legge 1893](https://archive.org/details/chineseclassics01legg)（英語） | — |
-| 老荘 | 『老子』・『荘子』 | 老子の第 1・2・25・48 章、荘子の斉物論・養生主 | [『道德經』](https://ctext.org/dao-de-jing/zh)・[『莊子』](https://ctext.org/zhuangzi/zh)（Chinese Text Project。原文と英訳） | 蜂屋邦夫 訳注『老子』岩波文庫、2008・福永光司・興膳宏 訳『荘子』（内篇・外篇・雑篇）ちくま学芸文庫、2013 |
-
+この章の本文は、別のページに分けました。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-viewpoints.html#哲学の視点で見る">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発を、五つの視点で見る：哲学の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#哲学の視点で見る</span></span>
+</a>
 </div>
-
-</details>
 
 ## 禅の視点で見る
 
@@ -2641,98 +1988,29 @@ Bryan Van Norden, "Wang Yangming", *Stanford Encyclopedia of Philosophy*, 2014�
 
 <a id="ldd-zen"></a>禅の視点から、この読み物の見方を見ると、どう見えるでしょうか。
 
-禅には、静かに座って心を空っぽにする修行、という印象があります。宋の時代の禅僧、廓庵の『十牛図』は、修行を、牛を探して連れ帰る十の場面として描いています。その一番目、牛を探しに出る場面の序は、もともと失っていないのに、なぜ追い求めるのか、と始まります。探しに出た人は、牛を連れ帰り、やがて牛も自分も見えなくなります。道筋はそこで終わりません。九番目の場面では、もとに還り、水はおのずと果てしなく、花はおのずと紅い、と、物があるがままに見えています。十番目では、ひょうたんを提げて、酒屋や魚屋の並ぶ町へ入り、そこで出会う人々を導いて仏と成らせます。心を空っぽにしたところで終わらず、あるがままの自分に還り、町の暮らしという現実の中で、人と関わっていくところまで続く道筋です。この読み物は、これを、どこか遠くにある理想の自分を達成するのではなく、ありのままの自分を他者との暮らしの中で実現していく道筋として読みます。
+この章の本文は、別のページに分けました。
 
-この読み物は、ところどころで、禅や仏教の言葉を引いてきました。pjdhiro は、禅の教えをこの読み物の参考になるものと見ています。そして、禅を、自分の精神を開発していく、歴史のあるやり方と見ています。そこで、禅の視点でも見ます。まず、ここまでに引いた言葉の場所を並べます。
-
-- 指月のたとえ：月を指し示す指は、月そのものではない、という仏教のたとえです（[指月のたとえ](#ldd-finger)）。
-- 水と波は、離れていない：水が風で波立っても、波は水から離れたものではない。二つに分けて名前を付けても、離れてはいない、というたとえです。禅宗の書物ではなく、大乗仏教の論書のたとえです（[水と波は、離れていない](#ldd-water)）。
-- 止観：心を静めて、対象を観ていく修行です。pjdhiro は、これを、自分の中を心で指さすように観ていく作業、とたとえています。止観は仏教に広くある修行の語で、天台宗で体系立てられました。禅宗だけのものではありません（独立ページ「[止観とは](shikan.html)」・この部の章「[どう鍛えるのか、どう修行するのか](#ldd-practice)」）。
-- 般若心経：「不生不滅 不垢不浄 不増不減」と、対を一つずつ打ち消していく経です。禅宗だけの経ではなく、禅宗に限らず多くの宗派で読まれてきた経です（背景と経緯の[感情処理から、二つでないものへ](#ldd-shingyo)・概念ページ「[般若心経とは](heart-sutra.html)」）。
-
-禅宗の外のものも、pjdhiro が禅に通じると見て、ここに並べています。
-
-このうち般若心経について、pjdhiro は次のように見ています。
-
-<strong>pjdhiro の見方：</strong>般若心経はこの論と最も近いとも思う。般若心経解説ですか？と聞かれたら、その影響は否定できませんね。
-
-🚧 工事中：禅の教えを知識として整理し、この読み物の見方と並べるところは、原典を確かめてから書きます。
-
-<details><summary>出典</summary>
-
-<!--REF:東洋の思想-->
-
-出典：廓庵『十牛図頌』（慈遠の序を付けたもの。卍新纂続蔵経 第 64 冊 No.1269「住鼎州梁山廓庵和尚十牛圖頌并序」）。CBETA の[電子版の本文](https://cbetaonline.dila.edu.tw/zh/X1269_001)で本文照合済。十の場面の名（尋牛・見跡・見牛・得牛・牧牛・騎牛歸家・忘牛存人・人牛俱忘・返本還源・入鄽垂手）は各段の題、一番目の序「從來不失，何用追尋？」は X64n1269_p0773c02、九番目の序「本來清淨，不受一塵」と頌の「水自茫茫花自紅」は p0774c20–c23、十番目の序「提瓢入市，䇿杖還家。酒肆魚行，化令成佛」は p0775a08。訳は Claude。
-
-</details>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-viewpoints.html#禅の視点で見る">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発を、五つの視点で見る：禅の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#禅の視点で見る</span></span>
+</a>
+</div>
 
 ## 数学の視点で見る
 
 <!--OPEN-->
 
-<a id="ldd-math"></a>数学の視点から、この読み物の見方を見ると、どう見えるでしょうか。何かをくり返したあとに残った形は、そもそもどこにあったのでしょうか。残った形から一つ前へ遡ると、来た道は一つに決まるのでしょうか。そして、駆動源は、回転しながら発散せずに残ったものの奥にあるのでしょうか。pjdhiro は、この問いには、一つ前へ遡る一段を書く数学の平方根（ルート）が要る、と見ています。この章は、この三つの問いを、同じ式をくり返す数学で考えます。
+<a id="ldd-math"></a>数学の視点から、この読み物の見方を見ると、どう見えるでしょうか。何かをくり返したあとに残った形は、そもそもどこにあったのでしょうか。残った形から一つ前へ遡ると、来た道は一つに決まるのでしょうか。そして、駆動源は、回転しながら発散せずに残ったものの奥にあるのでしょうか。
 
-数学には、式に数を入れると、答えが一つに決まる、という印象があります。同じ式をくり返し当てると、点がどう動くかを調べた数学者たちがいます。フランスのファトゥとジュリアは、第一次世界大戦による中断のあと、この問題を深く調べました。ジュリアは、戦争で重い傷を負ったあと、この研究で 1918 年にパリ科学アカデミーの数学の大賞を受けています。
+この章の本文は、別のページに分けました。
 
-いちばん簡単な例は、二乗をくり返すことです。0.9 を二乗すると 0.81、もう一度二乗すると約 0.66 になり、くり返すと 0 に近づいていきます。1.1 から始めると、1.21、約 1.46 と増え、限りなく大きくなります。1 だけは、何度二乗しても 1 のままです。複素数でも同じことが起きます。複素数を二乗すると、原点からの距離は二乗になり、向きの角度は二倍になります（複素数の掛け算が回転になることは、前提知識のページ「[回転の掛け算](rotation-multiplication.html)」にあります）。そのため、原点からの距離が 1 より小さい点は 0 へ、1 より大きい点は限りなく遠くへ行き、半径 1 の円の上の点だけが円の上に残ります。このように、くり返したときに行き先が分かれる境目の点の集まりを、ジュリア集合と呼びます。二乗のくり返しでは、ジュリア集合は半径 1 の円です。式のどこにも、半径 1 は書かれていません。半径 1 は、くり返した結果として、境目に現れます。
-
-<a id="ldd-julia"></a>別の読み物「[意思決定とは](decision-making.html#dm-circle)」には、半径 1 の円と二つの軸で意思決定を見る仮の案を、工事中の章として置いています。そこには、円の半径 1 を、人はどこで知るのか、という問いを残しました。この問いを考えるときの見方について、pjdhiro は次のように話しています。
-
-<strong>pjdhiro の見方：</strong>この問いを考える際に、"発散して残るもの"という視点で考えてしまいます。答えが見つかっているわけではありません。マンデルブロ集合のように、r=1 のような半径に収まるものは、そもそもどこにあったのか？　発散前後の比喩として漸化式を遡ることで、ヒントにならないかと。
-
-ここで使う漸化式は、一つ前の値から次の値を決める式で、高校の数学では数列の決め方として習います。二乗のくり返しも漸化式で、次の値は前の値の二乗です。漸化式を遡るとは、次の値から一つ前の値へ戻ることで、二乗を遡ると平方根をとることになります。0.5 から遡ると、約 0.71、約 0.84、約 0.92、約 0.96 と、下から 1 に近づきます。4 から遡ると、2、約 1.41、約 1.19、約 1.09 と、上から 1 に近づきます。進める向きでは境目から離れていった点が、遡る向きでは、0 から始める場合を除き、どちら側から始めても境目に寄っていきます。カードの中のマンデルブロ集合は、二乗のたびに決まった数を足す式で、境目がひとつながりで残るときの、足す数を集めた地図です（すぐ下で式を見ます）。
-
-0 以外の数を遡るときには、一段ごとに答えが二つあります。二乗して 0.5 になる数は、約 0.71 と約 −0.71 の二つです。進める向きでは、この二つが同じ 0.5 に重なり、次の値を見ても、どちらから来たのかは分かりません。
-
-この遡る視点を、pjdhiro は、意思決定の定義のためというより、この読み物の見方そのもののたとえとして見ています。
-
-<strong>pjdhiro のたとえ：</strong>Love駆動開発の数学的なたとえです。ジュリア集合の漸化式を遡るような数学に近いと思う。
-
-ここでジュリア集合を描くのに使う二次式は、z → z² + c と書けます。z をくり返し二乗して、そのたびに決まった数 c を足す漸化式です。上の二乗のくり返しは、c = 0 の場合でした。式の中で、c がどこから来るのかは、式の外に残ります。この c について、pjdhiro は次のように問うています。
-
-<strong>pjdhiro の問い：</strong>その c は重力や Love と呼びたいものだったり、宇宙の法則のようなものだったりすると仮定し、非二元、問いで遡る、などのワードと重ねると、かなり似た数学になりませんか？
-
-かなり似ている、と Claude は読んでいます。似て見えるところは三つあります。
-
-- 境目は、先に引かれずに現れます。c を決めて z → z² + c をくり返すと、限りなく大きくなる点と、そうならない点が分かれ、その境目がジュリア集合として現れます。どこに境目を引くかは、どこにも書かれていません。この読み物は、Love と呼びたいものを、渦や形が分かれて見えてくる前の場として見てきました。c をその場の性質と置くと、何が残り、どんな境目ができるかを、場が決めている、と読めます。
-- 境目では、二つが見分けられるのに、切り離せません。ジュリア集合のどの点の、どれほど近くにも、限りなく大きくなる点と、そうならない点の両方があります。pjdhiro の問いにある非二元は、二つが見分けられるのに切り離せない構造のことです。この読み物は、それを二つでないものとして見てきました（背景と経緯の「[感情処理から、二つでないものへ](#ldd-shingyo)」）。境目の点は、その形をしています。
-- 遡ることは、消えた枝を探すことに当たります。進める向きでは、一段ごとに、二つの一つ前の値が一つに重なり、どちらだったかが消えます。遡る向きでは、一段ごとに、ふつうは二つの枝が開きます（行き先が c のところでは、二つが重なります）。問いを持って遡ることは、進める向きで見えなくなった枝を、一段ずつ探しにいくことに近いものです。
-
-違って見えるところもあります。c は、z から何も受け取りません。z がどう動いても、c は変わりません。この読み物は、場と、そこに巻く渦が、互いに関わり合うと見てきました。また、くり返しと二乗のような式があれば、多くのものが似て見えます。似ていることは、この読み物の見方を支える論拠にはなりません。式と、その性質は、数学で確かめられた事実です。似て見えるところと違って見えるところは、どれも Claude の読みです。
-
-こうした違いを並べたあとも、pjdhiro は、この視点を次のように見ています。
-
-<strong>pjdhiro の見方：</strong>ジュリア集合の漸化式を遡ってみる、という視点は私は好きです。何も意味しないようで、いつの間にか足場になっている気がします。非二元、問いの探索、物事の境界、コサインに隠れたサインの大きさの比喩で表現された違和感の正体。
-
-コサインに隠れたサインの大きさは、「意思決定とは」の仮の案のたとえです。半径 1 の円の上を点が回っていて、横の軸に落ちた影（コサイン）だけが見えているとき、見えない縦の成分（サイン）の大きさが、違和感として感じられる、というものです。この読み物の章「[信号と考えがずれると、欠けを感じる](#ldd-kesson)」の、虚軸に値があって、しかも認知上は 0、というたとえと同じ形をしています。
-
-<details><summary>詳しく — ジュリア集合の定義と、遡る向きで確かめられていること</summary>
-
-ジュリア集合の定義は、正確には次のとおりです。ある点のどんなに小さい近くをとっても、くり返したときの動きがそろわない（くり返しの関数の列が、そこで正規族にならない）点の集まりを、ジュリア集合と呼びます。そうでない点の集まりは、ファトゥ集合と呼ばれます。数学者のミルナーは、おおまかに言えば、近くの動きがおとなしい点がファトゥ集合に、どんなに近くでも動きが荒い点がジュリア集合に入る、と説明しています。二乗のくり返しでは、円の内側はすべて 0 へ、外側はすべて限りなく遠くへ行くので、どちらもファトゥ集合です。円の上の点では、どんなに近くにも、0 へ行く点と遠くへ行く点の両方があるので、ジュリア集合はちょうど半径 1 の円になります。
-
-z → z² + c のような多項式では、くり返しても限りなく大きくならない点の集まりを、充填ジュリア集合と呼びます。ジュリア集合は、その縁（境界）にあたります。縁の点は、それ自体は限りなく大きくなりませんが、どれほど近くにも、限りなく大きくなる点があります。
-
-遡る向きについては、次のことが確かめられています。ジュリア集合の一点から始めて、一つ前の点をすべて求め、その一つ前の点をすべて求め、とくり返すと、集めた点は、ジュリア集合のどの点にも、いくらでも近づきます。ミルナーは、これをジュリア集合の絵を描くやり方として紹介し、二次式では一つ前の点を求めるのが易しいのでよく使われる、と書いています。進める向きの式は、ジュリア集合の上で近くの点どうしを引き離す向きに働きやすく、遡る向きでは近づけ合う向きに働きやすいので、計算の丸めの誤差に強いやり方だ、とも書いています。
-
-c によって、残る形は二つに分かれます。z → z² + c では、0 から始めた点が限りなく大きくならないとき、充填ジュリア集合とジュリア集合は、ひとつながりになります。0 から始めた点が限りなく大きくなるとき、どちらも数えきれないほどの小さなかけらに分かれます。この二つのどちらかしか起きないことは、おもにファトゥとジュリアによる、とミルナーは書いています。
-
-ひとつながりで残る c を集めた地図が、マンデルブロ集合です。マンデルブロは、計算機で、当時は同じものと考えていた二つの集合の絵を描き、本土から離れた小島がいくつもあるように見えたので、集合はいくつにも分かれていると予想しました。雑誌の編集者は、その小島を汚れと思い、絵から丁寧に消したそうです。1982 年に、ドゥアディとハバードが、この集合にマンデルブロ集合という名を付け、集合がひとつながりであることを示しました。マンデルブロも、のちに、小島はとても細い糸で本土につながっている、と見るようになりました。
-
-</details>
-
-<details><summary>詳しく — 合わないところを、もう一つ</summary>
-
-二乗のくり返しで、半径 1 の円の上の点は、一回ごとに角度が二倍になります。「意思決定とは」の仮の案の円では、回る速さを定めていません。同じ円でも、点の動き方は別のものです。円と二つの軸のたとえと、漸化式を遡るたとえは、同じ式で書けるわけではありません。
-
-</details>
-
-<details><summary>出典</summary>
-
-<!--REF:数学-->
-
-出典：J. Milnor (1990) "[Dynamics in One Complex Variable: Introductory Lectures](https://arxiv.org/abs/math/9201272)"（ストーニーブルック数理科学研究所の講義録。1991 年 9 月の改訂版。arXiv の本文で照合済）。ファトゥとジュリアの研究と、ジュリアの 1918 年の大賞、ジュリア集合とファトゥ集合の定義、二乗のくり返しのジュリア集合が単位円であることは p.3-1、ジュリア集合の一点の一つ前の点をくり返し集めるとジュリア集合のどこにでも近づくこと（定理 3.9）と、それを使う絵の描き方は p.3-6、充填ジュリア集合の定義とジュリア集合がその縁であること（補題 17.1）は p.17-1、ひとつながりか数えきれないかけらかの二択（定理 17.3）は p.17-2、マンデルブロ集合の定義と、マンデルブロが二つの集合を同じものと考えていたこと、編集者が小島をごみと思って消した話、ドゥアディとハバードの 1982 年の仕事は付録 F の p.F-1。
-
-</details>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ldd-viewpoints.html#数学の視点で見る">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発を、五つの視点で見る：数学の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#数学の視点で見る</span></span>
+</a>
+</div>
 
 ## この見方は、何の役に立ち、どんな場面で役立つか
 
@@ -2931,6 +2209,10 @@ pjdhiro は、修行を、心のシステムからバグを取ることとして
 | 見る側の心を整える技 | [止観とは](shikan.html) |
 | 湧いた感情を受け止め、整理し、消化すること | [感情処理とは](emotional-processing.html) |
 | 構想・心の言葉・価値創造の三つの言葉で、受け取った言葉を確かめる（第七部の章を分けたもの） | [事業の言葉は、どこで誤解されるか](business-words.html) |
+| 教育・計算機科学・哲学・禅・数学の五つの視点から見る（第八部の五つの章を分けたもの） | [Love駆動開発を、五つの視点で見る](ldd-viewpoints.html) |
+| 創造の五段階と、30 の学問領域で似た形が報告されている事例（第二部の章を分けたもの） | [創造は、どんな形をしているのか](ldd-creation.html) |
+| 心で感じていることと物理が描く形の、構造の似かた（第二部の章を分けたもの） | [物理と、構造はどこまで似ているか](ldd-physics.html) |
+| 人の心は、本人が思っているとおりにできているのか（第四部の章を分けたもの） | [無意識とは、何か](ldd-unconscious.html) |
 | 各章に置いた出典（論文と本）を、分野ごとに一覧で | [出典と参照](love-driven-dev-refs.html) |
 
 ## このページの言葉
@@ -2943,9 +2225,9 @@ pjdhiro は、修行を、心のシステムからバグを取ることとして
 - <span id="term-finger">**指月**</span>：月を指し示す指は、月そのものではない、という仏教のたとえ。明快に表現するほど一面的に誤解される、という配慮から、このページの言葉や仮説は Love と呼びたいものそのものではなく、それを指す指として置いています（[初出](#ldd-finger)）。
 - <span id="term-four">**四つの探究**</span>：「創造とは」「意識とは」「欠損駆動思考」と、読み物「愛は、重力に似ていないか」。このページが部品として呼び出す、pjdhiro のこの一年の探究です（[初出](#ldd-four)）。
 - <span id="term-well">**重力の井戸**</span>：重力場を、質量のまわりのすり鉢のようなくぼみ（重力ポテンシャルの深さ）として描いた絵。絵の中では、中心は動かず、何もないかのように見え、自分からは見えません。くわしくは[重力の井戸とは](gravity-well.html)（[初出](#ldd-well)）。
-- <span id="term-five">**場 → 波 → 縁 → 渦 → 束**</span>：「創造とは」が置く、創造の五つの段階。場が現れ、波が立ち、異なるものが縁で出会い、渦として結びつき、束として新しい形になります（[初出](#ldd-vortex)）。
-- <span id="term-field">**場**</span>：渦が巻く、その下に広がっているもの。創造の五段階の場も、物理の場も、同じ言葉で呼びます。同じものだと言うためではなく、物理の場から似た形を借りて見るためです（[初出](#ldd-field)）。
-- <span id="term-vortex">**波間の渦**</span>：言葉や記号で切り取れるのは、人が認知できた大きさの世界、海の波間に見えた渦のほう、というたとえ。渦は波と、波は海とひと続きです（[初出](#ldd-field)）。
+- <span id="term-five">**場 → 波 → 縁 → 渦 → 束**</span>：「創造とは」が置く、創造の五つの段階。場が現れ、波が立ち、異なるものが縁で出会い、渦として結びつき、束として新しい形になります（[初出](ldd-creation.html#ldd-vortex)）。
+- <span id="term-field">**場**</span>：渦が巻く、その下に広がっているもの。創造の五段階の場も、物理の場も、同じ言葉で呼びます。同じものだと言うためではなく、物理の場から似た形を借りて見るためです（[初出](ldd-creation.html#ldd-field)）。
+- <span id="term-vortex">**波間の渦**</span>：言葉や記号で切り取れるのは、人が認知できた大きさの世界、海の波間に見えた渦のほう、というたとえ。渦は波と、波は海とひと続きです（[初出](ldd-creation.html#ldd-field)）。
 - <span id="term-signals">**生存と信頼の信号**</span>：「意識とは」が置く、人が世界を切り取る二つの方向。生き延びられるかどうか（生存）と、つながっていられるかどうか（信頼）です（[初出](#ldd-signals)）。
 - <span id="term-kesson">**欠損**</span>：「欠損駆動思考」の言葉。一つの文で定めず、pjdhiro の言い方（虚軸に値があって、認知上は 0 の直観・実軸でゼロと定義されたものが、虚軸で意味があった・違和感や欠けを感じること ほか）を、欠損の面として並べる。予測との誤差で気づかれるものでもある（[初出](#ldd-kesson)）。
 - <span id="term-imaginary">**虚軸**</span>：回転の掛け算で見ると分かりやすい軸。もとの数直線と直角に立つ軸で、その上の値は、もとの軸の上で測ると 0 になります。pjdhiro は、欠損の体感を「虚軸に値があって、しかも、認知上は 0 の直観」とたとえます（[初出](#ldd-kesson)）。

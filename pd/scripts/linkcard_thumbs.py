@@ -133,7 +133,7 @@ def _target_any(page: Path, href: str) -> Path | None:
 def _page_name(text: str) -> str:
     m = re.search(r"<title>(.*?)</title>", text, re.S)
     s = html.unescape(m.group(1)).strip() if m else ""
-    return re.split(r"\s*[|｜]\s*Project Design|\s+—\s+pjdhiro", s)[0].strip()
+    return re.split(r"\s*[|｜]\s*(?:Project Design|プロジェクトデザイン論)|\s+—\s+pjdhiro", s)[0].strip()
 
 
 def _plain(s: str) -> str:
