@@ -790,9 +790,13 @@ To read the originals: Vaillant's paper can be read in full on PMC. The classifi
 
 The previous chapter saw that the mind has moves to protect itself from anxiety and pain, and that those moves are not visible to the person using them. Then when does that protection loosen?
 
+### A listening style that gives back draws less resistance
+
 Faced with a stubborn person, we tend to think that the protection is that person's personality, and that the only way is to break it down with well-reasoned argument. There is research that checked, in a word, that the sun works better than the north wind. In 1993 the psychologist Miller and colleagues, when giving people with drinking problems the results of an assessment of their drinking, assigned them by lot to a style that argues the need to change and confronts resistance, and a style that listens and reflects back the person's own views. In the group with the listening style, the resistant statements the person showed during the session were about half. Miller writes that resistance varies considerably with the counselor's style. Yet in both groups, the results of the assessment were given back and reality was shown. What differed was the way it was given back.
 
 At the core of the listening style is the way of listening that Carl Rogers, of client-centered therapy, called empathy: listening carefully to what the other says and giving it back slightly rephrased (active listening). Miller explains Rogers's empathy as this reflective listening, and writes that this way of giving back is less likely to call up resistance. The six conditions Rogers named are on the separate page "[What is anxiety?](anxiety.html#守りに戻るか向き合い続けるか)" (in Japanese).
+
+### The side that points at the mind and the side that enfolds
 
 As examples of things that loosen the protection, that enfold, pjdhiro names empathy, holding, reverie and not-knowing. On that basis, pjdhiro sees what is important for mental growth like this.
 
@@ -2079,6 +2083,8 @@ Sources: Beck's map: London Museum "How Harry Beck revolutionised the Tube map" 
 
 Then what changes when the input is arranged?
 
+### <span class="toc-sec"></span>Arranging the input adds one more direction of seeing
+
 When we hear the word analysis, we picture someone pursuing a single way of seeing to its end. Around us there is also analysis that adds ways of seeing. When a shadow is found on a chest X-ray at a health checkup, the detailed examination uses CT, which goes round the body and builds cross-sectional images from data measured from many directions, to check the size and depth of the shadow that one picture could not show. A navigation system choosing a route also layers traffic jams, roadworks and the congestion of each time of day over a flat road map, and gives the fastest route. The road that looks shortest on the map can turn out, seen with the layered information, to be the slowest. 3D glasses producing depth from two slightly offset pictures have the same shape. Analysis is not only digging deep into one way of seeing; it is also adding axes of seeing, and seeing what looked flat as a shape with depth.
 
 Arranging the input also has this shape. When one asks of the words and numbers one has received whether one is treating vortices as vortices, then where one had been looking only at shapes with names, one more direction is added: seeing from the side of the field that produces those shapes.
@@ -2249,6 +2255,8 @@ Without judging by good and bad, one can look, as a structure, at what is recogn
 <a id="ldd-development-answer"></a>At the head of the second half, we asked again what the word development points to. Here, for now, is what can be said from the chapters so far in answer to the question in this part's title.
 
 Following the answer of the first half, what moves the whole of what is called development may be the gap, the lack, between what I want to call Love and oneself (the chapter "[That is the driving source of projects](#ldd-conclusion)"). What people can do within it is to check the words and numbers they have received before applying theories or instructions (arranging the input). How to use this is in the chapter "[How can the words of development be checked without cutting them off from the field?](#ldd-screen)", and its effects are in the chapter "[What changes when the input is arranged?](#ldd-effects)".
+
+### Checking and fixing, and self-renewal
 
 <a id="ldd-debug"></a>The work of development has stages of checking and fixing what was made, such as testing, debugging and refactoring. These are often spoken of as unglamorous work for maintaining quality, and tend to be taken as something separate from creation, which produces something new. What are the stages of checking and fixing for?
 
@@ -2488,6 +2496,8 @@ In work and in society, many ways of doing things come up in conversation: repro
 
 The use of this view is to check what one has received before applying theories or instructions. Part 7 applied this to checking words one has received ("[Where are the words of business misunderstood?](business-words-en.html#ldd-vision)") and to giving something form ("[Where does design come in?](#ldd-design-field)"), and looked at what changes when one checks in "[What changes when the input is arranged?](#ldd-effects)".
 
+### Situations where it is seen as useful
+
 <a id="ldd-scenes"></a>The ideas of management studies and project management each have situations where they work well. The table in the Part 1 chapter "[What has management studies seen as the driving source?](#ldd-management)" lined up representative ideas together with the situations where they are effective. Lining up in what situations and under what conditions this view is useful makes the difference from them easier to see. pjdhiro sees the situations where it is useful as follows.
 
 <strong>pjdhiro's view (translated by Claude):</strong>I think it is a viewpoint useful to those who commission projects. Also, for example, when one wants to process the emotion of anxiety in a mature form that is not defense (impatience or evading responsibility).
@@ -2516,7 +2526,9 @@ Finance and accounting are tools that measure value with the yardstick of money.
 
 🚧 Under construction: cases and images that support this fourth situation will be added. What this view brings in each situation, and how it differs from the effective situations lined up in the Part 1 table, will also be written.
 
-<a id="ldd-skills2030"></a>Apart from situations, one can also look from the side of the skills that will be needed from now on. The World Economic Forum, in its report *[Future of Jobs Report 2027](https://www.weforum.org/publications/the-future-of-jobs-report-2027/)* (December 2026), showed the skills that will be core in 2032, from a survey of employers around the world: skills that many employers already consider core today, and that many employers also expect to be used more by 2032. The skills the report's text names in this section are AI literacy; AI, automation and data application; agility, flexibility and resilience; creative thinking; analytical and systems thinking; leadership and social influence; collaboration; and curiosity and lifelong learning. Positioned closer to the centre of the section are cybersecurity and networks; quality and risk management; talent management; business ethics and governance; motivation and self-awareness; and active listening and empathy.
+### Overlap with the skills needed from now on
+
+<a id="ldd-skills2030"></a>The World Economic Forum, in its report *[Future of Jobs Report 2027](https://www.weforum.org/publications/the-future-of-jobs-report-2027/)* (December 2026), showed the skills that will be core in 2032, from a survey of employers around the world: skills that many employers already consider core today, and that many employers also expect to be used more by 2032. The skills the report's text names in this section are AI literacy; AI, automation and data application; agility, flexibility and resilience; creative thinking; analytical and systems thinking; leadership and social influence; collaboration; and curiosity and lifelong learning. Positioned closer to the centre of the section are cybersecurity and networks; quality and risk management; talent management; business ethics and governance; motivation and self-awareness; and active listening and empathy.
 
 The previous edition, *[The Future of Jobs Report 2025](https://www.weforum.org/publications/the-future-of-jobs-report-2025/)* (2025), also had a figure built on the same idea, "Core skills in 2030". Looking at that figure, pjdhiro wrote the following.
 
@@ -2553,7 +2565,9 @@ Sources: World Economic Forum (2026) [*Future of Jobs Report 2027*](https://www.
 
 Of the rest, pjdhiro sees that this view can also be used for leadership and social influence, and for talent management.
 
-pjdhiro also sees, though, that it is not needed in every kind of work. There are businesses that make a profit even when one moves without thinking, on bare desire for control, and there are areas that go well without knowing this view. This view comes alive when the situation that one's way of doing things presupposes and the situation in front of one are out of line. As in the table of the Part 1 chapter "[What has management studies seen as the driving source?](#ldd-management)", every idea has situations where it works. pjdhiro sees that in work that delivers fixed things to fixed customers, the current way tends to work as it is, while in work where the other side is broad and what they want is hard to read, misalignment tends to happen.
+### Useful when one's way of working and the situation do not match
+
+pjdhiro also sees that it is not needed in every kind of work. There are businesses that make a profit even when one moves without thinking, on bare desire for control, and there are areas that go well without knowing this view. This view comes alive when the situation that one's way of doing things presupposes and the situation in front of one are out of line. As in the table of the Part 1 chapter "[What has management studies seen as the driving source?](#ldd-management)", every idea has situations where it works. pjdhiro sees that in work that delivers fixed things to fixed customers, the current way tends to work as it is, while in work where the other side is broad and what they want is hard to read, misalignment tends to happen.
 
 To show where this view stands using well-known words, what is near it is the discussion of Teal organizations. Frederic Laloux, in his 2014 book *Reinventing Organizations*, lined up the forms of organizations as stages. Laloux wrote that later stages are better read not as better but as more complex ways of dealing with the world, and held that every stage has situations it fits well. Laloux described moving on to Teal as gaining distance from one's own ego and making smaller the desires to control, to look good and to fit in. He also wrote that there are two ways of living: from fear and scarcity, and from trust and abundance.
 
@@ -2591,9 +2605,11 @@ Sources: R. P. Feynman (1974) "Cargo Cult Science", *Engineering and Science* 37
 
 <a id="ldd-practice"></a>Are ways of seeing and feeling things, and emotions and thoughts, things one can achieve through effort and endurance?
 
+### Holding a thought down makes one more caught by it
+
 The words "training the mind" are sometimes used to mean holding down unpleasant thoughts and weakness and becoming able to stay unshaken. On what happens when one holds down a thought, there is an old observation and there are experiments in psychology. The writer Dostoevsky, in his 1863 travel essay *Winter Notes on Summer Impressions*, wrote that one should try setting oneself the task of not remembering the white bear, and one will see that the cursed thing comes to mind every minute. The psychologist Wegner and colleagues tested this by experiment in 1987. University students who were asked to speak aloud whatever came to mind for five minutes, not to think of a white bear, and to ring a bell if one came to mind, thought of the white bear on average more than once a minute, counting bells and speech. When they were then asked to try to think of the white bear, they thought of it more than people who had been asked from the start to try to think of it. Wegner and colleagues wrote that trying to hold down a thought may itself produce preoccupation with that thought.
 
-Trying to hold something down makes one more caught by it. Then what happens if one starts instead from knowing what is going on and accepting it?
+### The side of knowing and the side of accepting
 
 pjdhiro sees practice as removing bugs from the system of the mind.
 
@@ -2718,7 +2734,7 @@ In the main text, several chapters have set it beside other people's theories. H
 
 </div>
 
-Looking across the table, the places where it looks different gather, for now, into two.
+### The places where it looks different gather, for now, into two
 
 One is that it sees the yardsticks of good and bad as perhaps not applying to what I want to call Love. Freud divides drives into two (while warning against applying them too hastily to good and evil, and writing that both are indispensable), Wilber divides it under two names, and Peirce gives love a good destination. This reader does not divide it there, and leaves it under one name. This view is placed, as a question, in the chapter "[What is still not known](#ldd-open)".
 

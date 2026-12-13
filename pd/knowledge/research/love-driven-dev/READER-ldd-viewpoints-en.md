@@ -72,6 +72,8 @@ Sources: [D. W. Johnson, R. T. Johnson (2009)](https://doi.org/10.3102/0013189X0
 
 <a id="ldd-computing"></a>Seen from the viewpoint of computer science, how does the view of this reader look?
 
+### <span class="toc-sec"></span>Systems reflect the shape of the organization that builds them
+
 The workings of a computer seem to be decided by the logic of the machine and to have nothing to do with the circumstances of the people and organizations that build it. The programmer Conway, in a paper published in 1968 in the magazine *Datamation*, gives an example like this. In a contract research organization, eight people were to build translating programs (compilers) for two programming languages, COBOL and ALGOL. After estimating the work, they assigned five people to COBOL and three to ALGOL. The COBOL compiler that resulted ran in five phases, and the ALGOL compiler ran in three. Conway writes that organizations which design systems are constrained to produce designs which are copies of the communication structures of these organizations. This view later came to be called Conway's law.
 
 <a id="ldd-inverse-conway"></a>This law is also used in reverse. If there is a shape of system one wants, one changes the way teams are divided first; this is called the inverse Conway maneuver. LeRoy and Simons named it in 2010.
@@ -85,7 +87,9 @@ Still, interactions are not decided by the lines of an organization chart alone.
 
 Both, while changing the form (the way development and operations cooperate, the units of accounting), work on the trust and the heart beneath it. Love-Driven Development stands on the side of looking at the layer beneath that, that is, at what is welling up in the field.
 
-Then, like the inverse Conway maneuver, if one first built an organization in the shape of Love-Driven Development, what shape would the information system that results take? Let us think about it as a thought experiment (Claude's reading).
+### <span class="toc-sec"></span>If, like the inverse Conway maneuver, the organization were first given the shape of Love-Driven Development
+
+Let us think about it as a thought experiment (Claude's reading).
 
 First, the organization in the shape of Love-Driven Development is described in three points in the words of this reader. First, rather than fitting into the boxes of roles, people gather when needed and come apart when their task is done, like vortices swirling in the [field](ldd-creation-en.html#ldd-field). Second, what moves people is [signals of trust](love-driven-dev-en.html#ldd-signals) rather than instructions or evaluations. Third, people of different standing can voice their differences and bring them up against each other. The edge of the five stages of creation, the border where heterogeneous things meet and collide, is out in the open, not hidden.
 
@@ -105,6 +109,8 @@ Conway's view was later studied as the mirroring hypothesis. MacCormack and coll
 In 2016, Colfer and Baldwin brought together 142 studies. Among studies describing companies and industries, 70% strongly supported the hypothesis, 22% partly supported it, and 8% did not support it. On the other hand, among studies describing open collaborative projects such as open source, 56% did not support it. The cases that did not support it included people who gathered temporarily and collaborated closely for a short time, and core developers who worked on many parts. The authors name, as one of the conditions that made such collaboration possible, that the work in progress was visible to anyone and could be understood and worked on directly. This is close to the form like one shared field in the thought experiment above. It also means that the shape of the organization is not the only thing that decides the shape of the system.
 
 </details>
+
+### <span class="toc-sec"></span>AI assistance, and its limits
 
 <a id="ldd-conway-ai"></a>Then can such an information system be built? About the four forms of the thought experiment, pjdhiro guesses as follows.
 
@@ -130,6 +136,8 @@ Dell'Acqua and colleagues tested this with 758 consultants. On tasks within the 
 
 </details>
 
+### <span class="toc-sec"></span>Pair programming, two people writing together
+
 <a id="ldd-pair-programming"></a>The smallest form of interaction is two people. In software development there is a practice called pair programming. Two people sit at one computer and write one program. One holds the keyboard and writes, and the other watches that work from the side, looking for errors, thinking of other options, and thinking about the way ahead. The two switch roles from time to time. Williams and colleagues tried this practice in a university course and reported in 2000. Once used to it, the pairs spent at minimum only 15% more person-hours than writing alone, and the share passing the automated tests was higher than for individuals in every one of four assignments. But the students who tried it in pairs were all people who had wanted to pair of their own accord.
 
 Teaching one another also happens inside pair programming. Cockburn and Williams write that the two take turns being the teacher and the taught, from moment to moment. In 2015, Plonka and colleagues studied the work of people who pair-program at their jobs through video and audio recordings. The experienced people used six ways of teaching, from subtle hints to explicit instructions. The experienced side, too, reconsidered their own assumptions from the novices' naive questions. Zuill, who started mob programming, in which the whole team sits at one computer, writes that the team holds as a principle always treating each other with kindness, consideration and respect, and thinks of learning as one kind of contribution to the team.
@@ -145,6 +153,8 @@ In their abstract, Plonka and colleagues sum up that novices putting their own t
 Cockburn and Williams report from interviews that awkward teams, as they were encouraged to think out loud, began to enjoy and trust one another. They also write that they know of no study that has examined, with statistics, the effect on a team's communication. In Zuill's mob programming, the person holding the keyboard must listen to and trust the voices of the others, and they usually switch every 15 minutes by timer.
 
 </details>
+
+### <span class="toc-sec"></span>Seeing computer science as an imitation of humans and organizations
 
 pjdhiro sees the field of computer science as something that could also be called an imitation of humans and organizations. Taking easy-to-grasp examples such as AI as clues, we will look from the viewpoint of computer science for shapes similar to this page's way of seeing.
 

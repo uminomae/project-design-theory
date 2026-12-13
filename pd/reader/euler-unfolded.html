@@ -46,7 +46,7 @@
     <meta name="twitter:title" content="オイラーの等式が、たたんだもの">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-26">
-    <meta property="article:modified_time" content="2026-12-04">
+    <meta property="article:modified_time" content="2026-12-14">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -66,7 +66,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/euler-unfolded.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-26",
-          "dateModified": "2026-12-04",
+          "dateModified": "2026-12-14",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "オイラーの等式"}, {"@type": "Thing", "name": "単位円"}, {"@type": "Thing", "name": "禅"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -91,14 +91,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-04<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-14<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-04・<a href="https://github.com/uminomae/project-design-theory/blob/0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0/pd/knowledge/research/euler-unfolded/READER-euler-unfolded.md">ver. 1.044</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/euler-unfolded/READER-euler-unfolded.md">GitHub の原稿</a><br>
                 注記：<b>探索中のノートです。</b>
             </div>
             <header class="reader-hero">
-                <h1>オイラーの等式が、たたんだもの <span class="reader-version" data-reader-version="1.053" title="版。直すたびに 0.001 上がります">ver. 1.053</span></h1>
+                <h1>オイラーの等式が、たたんだもの <span class="reader-version" data-reader-version="1.054" title="版。直すたびに 0.001 上がります">ver. 1.054</span></h1>
                 <p class="reader-subtitle">禅の円と、単位円は似ていないか</p>
             </header>
             <article class="reader-article prose-block">
@@ -229,6 +229,7 @@
 
 
 <p><a id="eo-e"></a><span class="step-mark">見方</span>等式を単位円の上で見ると、不思議な所が一つあります。円の式なのに、出てくる数が e です。</p>
+<h3 id="2-や-10-と違うe-だけの働き">2 や 10 と違う、e だけの働き</h3>
 <p>e と聞いて思い浮かぶのは、2.718… という数、自然対数の底、指数や対数の計算を足し算で扱えるようにしてくれる便利な数、くらいではないでしょうか。指数の曲がった線を、まっすぐな線にして扱うときに出てくる数、という覚え方もあります。教科書でも、利息の計算から出てくる数として習うことがあります（下の寄り道）。</p>
 <p>けれども、その覚え方からは、e が 2 や 10 より特別な理由は見えてきません。</p>
 <p><span class="step-mark step-mark--math">数学では</span>対数を使えば、底が 2 でも 10 でも、掛け算は足し算になり、指数の曲線は、目盛りを対数にしたグラフでまっすぐな線になります。この働きだけなら、底は e でなくてもかまいません。</p>
@@ -241,7 +242,8 @@
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>e が単位円で大活躍する。という表現は、e と π が一つのものであるかのような感動を、素朴な感覚として経験してもらえそうなコピーなのかもね。</p>
 </blockquote>
-<p>pjdhiro は、禅の円と等式が似て見えるのは、e が単位円で大活躍しているように感じるからだ、と見ています。では、育ち方の数が、なぜ円の上でこれほど働くのでしょうか。</p>
+<p>pjdhiro は、禅の円と等式が似て見えるのは、e が単位円で大活躍しているように感じるからだ、と見ています。</p>
+<h3 id="育ち方の数がなぜ円の上で働くのか">育ち方の数が、なぜ円の上で働くのか</h3>
 <p>高校の教科書の順では、まず数直線があり、その上で e を作り、あとから複素数へ広げます。その順で見ると、円に e が出てくるのは、広げた先でたまたま起きたことに見えます。Claude が e を、数直線の世界と平面の世界の接続点と言い表したとき、pjdhiro は見る向きを逆にしています。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>平面の世界が本当の空間としてフツーに近いものとすると、それを一次元で表すなら、ステレオ投影のようなことになりますよね？人類はステレオ投影した先のことをやってるような感じです。</p>
@@ -529,13 +531,14 @@ console.log(&quot;s = −2 → w =&quot;, show(w([-2, 0])), &quot;／ s = 3 → 
 
 <p>三つの世界のつなぎ方は、二つあります。地球儀と平面のあいだは、ステレオ投影で、そこに e は出てきません。船の地図と平面のあいだは、e<sup>x + iθ</sup> で巻きつけ、log でほどくつなぎ方です（このページでは「ほどく」と書きます。数学の正式な語では対数で、複素数では多価なので、一つの枝を選びます）。巻きつけると、横の座標 θ は回った角度に、縦の座標 x は大きさ e<sup>x</sup> になります。横は 2π ごとに同じ点を指すので、地図の横の線は、円に何周も巻きつきます。二つは、形の変え方が逆です。ステレオ投影は、丸い形を平らに開きます。巻きつけるのは、まっすぐな座標を円に巻きます。</p>
 <p>底が e のときだけ、船の地図の横の目盛が、単位円の上を左回りに歩いた道のりと、そのまま同じ数になります（1 以外の正の数 c が底なら、角度 θ だけ回すための横の目盛は θ/ln c）。e<sup>x + iθ</sup> は、どんな x でも 0 にも ∞ にもなりません（x = −10 で大きさはおよそ 0.000045、x = 10 でおよそ 22026）。だから、e で巻きつけて届くのは、地球儀から南極と北極を除いた所の全部です。0 と ∞ が地球儀の両極として並ぶのは、平面に ∞ を一点足して閉じたからです。</p>
-<p><span class="step-mark">見方</span>こう並べると、e の居場所が見えてきます。e は、地球儀の両極そのものでも、地球儀から平面へのステレオ投影でもなく、船の地図と平面のあいだを訳す数です（訳す・通訳・翻訳には正式な語は無く、このページの見方の言葉です）。pjdhiro は、写す元の世界と写した先の数直線の混乱について、こう話しています。</p>
+<h3 id="e-は船の地図と平面のあいだを訳す">e は、船の地図と平面のあいだを訳す</h3>
+<p><span class="step-mark">見方</span>e は、地球儀の両極そのものでも、地球儀から平面へのステレオ投影でもなく、船の地図と平面のあいだを訳す数です（訳す・通訳・翻訳には正式な語は無く、このページの見方の言葉です）。pjdhiro は、写す元の世界と写した先の数直線の混乱について、こう話しています。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>ステレオ投影元の世界と、投影先の数直線とが、分けられずに混乱してる。その翻訳がオイラーの等式のような接点で理解できるし、今回はネイピア数の本質に迫るものだと思うのです。</p>
 </blockquote>
 <p><span class="step-mark">見方</span>このページは、カードの「翻訳」を、ステレオ投影そのものではなく、e の働きに当てて読みます。e は、船の地図のまっすぐな座標（大きさの対数と回った角度）と、平面の回る向きとのあいだの通訳です。e が単位円で大活躍するのは、巻きつけるときもほどくときも、回った角度を、そのまま肩の数として受け持つ通訳だから、と見ることができそうです。</p>
 <p><span class="step-mark step-mark--math">数学では</span>0 と ∞ を入れ替える変換は、三つの世界で、それぞれ次の形になります。入れ替える z → 1/z は、地球儀では 1 と −1 を通る軸のまわりに 180 度回すこと、船の地図では真ん中の点のまわりに 180 度回すこと（x を −x に、θ を −θ に）です。向きはそのままで大きさを「1 ÷ その大きさ」にする鏡 z → 1/z̄ は、地球儀では赤道を鏡にした折り返し、船の地図では縦の座標が 0 の横の線を鏡にした、上下の折り返しです。どれも、地球儀と船の地図の上では形を変えずに（1/z̄ は鏡なので、左右は裏返ります）0 と ∞ を入れ替え、単位円を単位円に移します。だから 0 と ∞ は、入れ替えても形の変わらない、対等な二つの極です。たとえば n と 1/n は、地球儀では赤道をはさんで同じだけ北と南に離れ、船の地図では横の線 x = 0 をはさんで同じだけ上と下に離れて、向かい合います。</p>
-<p><strong>経線の一周と、赤道の一周を移し合う（ケーリー変換）</strong></p>
+<h3 id="経線の一周と赤道の一周を移し合うケーリー変換">経線の一周と、赤道の一周を移し合う（ケーリー変換）</h3>
 <p><span class="step-mark">見方</span>この章の絵を見直していたとき、pjdhiro は、このページの中心をこう言い当てています。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>このページで大事なのは、北極と南極を結ぶ一周と、赤道の一周を変換することだと思う。それに正式な名前があるならそれを使うべき。かなり重要だと思う。無限大とは何かを定義する上で。</p>
@@ -554,8 +557,9 @@ console.log(&quot;s = −2 → w =&quot;, show(w([-2, 0])), &quot;／ s = 3 → 
 </ul>
 </details>
 
+<h3 id="二つの一周のあいだでe-と-i-が受け持つもの">二つの一周のあいだで、e と i が受け持つもの</h3>
 <p><span class="step-mark step-mark--math">数学では</span>e も、この二つの一周のあいだで働きます。e<sup>x</sup>（x は実数）は、実数の直線を、経線の半分（0 から ∞ へ、南極から北極へ）に移します。e<sup>iθ</sup> は、同じ直線を赤道に巻きつけます。入力の直線に i を掛けて 90 度回すと、出力は経線の半分から、赤道に何周も巻きつく形へ変わります。ここで回すのは地球儀ではなく、e に入れる前の直線です。上の、経線を赤道へ移す 90 度の回転とは、別の操作です。</p>
-<p>ここで、e と i の分担が分かれます。平面の上で直角の向きを生むのは、e ではなく i です。e は、その i の向きへ回る速さを、ちょうど 1 にする目盛です。そして e<sup>x</sup> は、南極と北極のあいだを埋めますが、どちらの極にも着きません。</p>
+<p>平面の上で直角の向きを生むのは、e ではなく i です。e は、その i の向きへ回る速さを、ちょうど 1 にする目盛です。そして e<sup>x</sup> は、南極と北極のあいだを埋めますが、どちらの極にも着きません。</p>
 
 
 </div></details><div class="reader-part" id="part-3"><p class="reader-part__no">結び</p><p class="reader-part__title">禅の円</p></div><details class="sec" id="禅の円に戻る" open><summary><h2 class="sec-h2">禅の円に戻る</h2></summary><div class="secbody">
@@ -702,7 +706,7 @@ console.log(&quot;s = −2 → w =&quot;, show(w([-2, 0])), &quot;／ s = 3 → 
 
 </div></details><details class="sec" id="補足立体の回転と並べると"><summary><h2 class="sec-h2">補足：立体の回転と並べると</h2></summary><div class="secbody">
 <p><a id="eo-quat"></a><span class="step-mark step-mark--math">数学では</span>章「<a href="#eo-fold4">四元数から平面へ：二つの向きを使わないと、複素数を掛ける回転と同じ回転が出てくる</a>」の続きです。四元数で回す式と、二つの向きを使わずに並べた対比の表、その場で動かせる計算、二周で戻る回し手とスピン、行列での書き方を置きます。</p>
-<p><strong>立体の回転は、数で挟んで書く</strong></p>
+<h3 id="立体の回転は数で挟んで書く"><span class="toc-sec"></span>立体の回転は、数で挟んで書く</h3>
 <p>四元数の掛け算は、順番を入れ替えると答えが変わることがあります（i と j を掛けると k、j と i を掛けると −k）。ただし、実の部分の数（ふつうの実数）は、どの四元数と掛けても、順番で答えが変わりません。掛け算を成分にばらすと、順番で答えが変わるのは、向きの違う虚の向きどうしを掛けた所だけです。</p>
 <p>立体の中の点 v を、軸 u（長さ 1 の虚の向き）のまわりに角度 θ だけ回すには、点を xi + yj + zk の形に置き、q = e<sup>uθ/2</sup> という数で前と後ろから挟みます。</p>
 <p>v' = q v q<sup>−1</sup></p>
@@ -722,8 +726,9 @@ console.log(&quot;s = −2 → w =&quot;, show(w([-2, 0])), &quot;／ s = 3 → 
 <p>q と −q は、同じ回転を表します。挟むと符号が二回出て、打ち消し合うからです。だから、回し手 q の側は、立体が一周（θ = 2π）しても −1 になるだけで、もとの 1 に戻るのは二周（θ = 4π）したときです。電子のスピンの状態を書くベクトルが、二回転（4π）でやっと元の符号に戻ると言われるのは、この性質のことです。向きそのものは一周で戻ります。</p>
 </details>
 
-<p>この書き方には、平面の回転を e<sup>iθ</sup> で書いたときには見えなかった部品が出てきます。回す軸 u、角度を半分ずつ前と後ろに分けること、掛ける順番、それに、二周してやっと元に戻る回し手 q（上の畳み）です。続けて、四元数の二つの向きを使わずにオイラーの側と並べ、この四つが等式の中ではどこへ行ったのかを見ます。</p>
-<p><a id="eo-pair"></a><strong>二つの向きを使わずに、オイラーの側と並べる</strong></p>
+<p>この書き方には、平面の回転を e<sup>iθ</sup> で書いたときには見えなかった部品が出てきます。回す軸 u、角度を半分ずつ前と後ろに分けること、掛ける順番、それに、二周してやっと元に戻る回し手 q（上の畳み）です。</p>
+<p><a id="eo-pair"></a></p>
+<h3 id="二つの向きを使わずにオイラーの側と並べる"><span class="toc-sec"></span>二つの向きを使わずに、オイラーの側と並べる</h3>
 <p>四元数の w・i・j・k の四つの向きのうち、二つを使わない（0 と置く）と、平面が一枚残ります。そこでは、e<sup>iθ</sup> を掛けるのと同じ回転が書けます。</p>
 <p>どの二つを使わないかで、残る平面が変わります。挟む式 q v q<sup>−1</sup> は、実の部分を 0 と置いて使う式です。だから、この式でオイラーの等式と並べるには、実の向きを含まない平面を残します。ここでは、実の部分 w と k を 0 と置いて使わずに、i と j の平面を残し、軸を k にします。</p>
 <p>両側に同じ項目を並べると、次のようになります。</p>
@@ -843,7 +848,8 @@ print(&quot;四元数の側　：横&quot;, round(r[1], 4), &quot;縦&quot;, rou
 print(&quot;四元数の側の実の部分と k：&quot;, round(r[0], 4), round(r[3], 4))</code></pre>
 </details>
 
-<p><a id="eo-parts"></a>二つの式は同じ点に着きます。本文の章で挙げた四つの部品のうち、最後の「二周で戻る回し手」を、もう少し見ます。</p>
+<p><a id="eo-parts"></a></p>
+<h3 id="二周でやっと戻る回し手"><span class="toc-sec"></span>二周でやっと戻る回し手</h3>
 <p>四つのうち最後の「二周で戻る回し手」は、角度を半分にした形をしています。回し手 q = e<sup>kθ/2</sup> を 2 回掛けると、q<sup>2</sup> = e<sup>kθ</sup> になります。実の数と k だけで書ける四元数の中では、2 回掛けると e<sup>kθ</sup> になる数は二つあります。q はその一つ（もう一つは −q）で、e<sup>kθ</sup> の角度を半分にした数です。立体の回転は、q を前と後ろから挟んで（q v q<sup>−1</sup>）、半分ずつ受け持って角度 θ 回します。だから、回されるものが一周（θ = 2π）して元に戻ったとき、q 自身は半分の所 e<sup>kπ</sup> = −1 にいます。二周してやっと 1 に戻ります。</p>
 <p>pjdhiro は、この形について、こう話しています。</p>
 <blockquote class="reader-callout reader-request">
@@ -872,6 +878,7 @@ print(&quot;四元数の側の実の部分と k：&quot;, round(r[0], 4), round(
 <p>挟む式 q v q<sup>−1</sup> を行列にすると、その中で、オイラーの掛け算が、同じ数を両側から半分ずつ掛ける形で行われています。上の「実の向きを含む平面で並べると」の畳みで見た、同じ q で両側から挟む式と同じ形が、左下の角の複素数の掛け算に現れています。</p>
 </details>
 
+<h3 id="人の認知と立体の回転"><span class="toc-sec"></span>人の認知と、立体の回転</h3>
 <p><span class="step-mark">見方</span>なぜ人は、一番下の段の数直線から数学を積み上げるのでしょうか。立体の回転について、pjdhiro は、創造とはの見方と並べて、こう話しています。</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>創造とは、は、四元数による三次元の回転を言ってます。反対側に回転子がいる。それが本質なのではなく、本質の現れではありますが、同時に、道具と認知がそうだから。数学と三次元の制約により、現象をそう認識してしまう人間の特徴があり、でも、それ以外はどうせ理解に苦しむから実用的でない。</p>
