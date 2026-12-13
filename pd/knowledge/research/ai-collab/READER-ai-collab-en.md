@@ -73,9 +73,6 @@ Sources: [Brown et al. (2020)](https://arxiv.org/abs/2005.14165) "Language Model
 <a class="reader-linkcard glow-link" href="ai-kabeuchi-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking</span><span class="reader-linkcard__sub">The 60 percent scaffolding, how papers are placed, cutting back against the originals, and writing down the gaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="love-driven-dev-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What I Want to Call Love-Driven Development β</span><span class="reader-linkcard__sub">The long reader written with this approach.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html</span></span>
-</a>
 </div>
 
 The other articles on how to collaborate with AI are listed on the guide page.
