@@ -1533,13 +1533,20 @@ def ja_text_markdown(path: Path) -> str:
             if no == "¶1":
                 out.append("\n<!--OPEN-->\n")
         orig, trans, notes = [], [], []
+        in_quote = False
         for line in body.split("\n"):
             if line.startswith(">"):
                 s = line[1:].lstrip(" ") if line.strip() != ">" else ""
                 if s.startswith("（誌面の表"):
                     continue
+                # 訳をはさんで分かれた原文の段（注の第二の段など）は、空の行で区切って別の段にする
+                if not in_quote and orig and orig[-1] != "":
+                    orig.append("")
+                in_quote = True
                 orig.append(s)
-            elif line.startswith("訳注："):
+                continue
+            in_quote = False
+            if line.startswith("訳注："):
                 if "道具" in line or "Wikisource" in line:
                     continue
                 notes.append(line)
