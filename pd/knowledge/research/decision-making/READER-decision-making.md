@@ -150,7 +150,7 @@
 
 ## 十分によいところで、探すのを止める
 
-<a id="dm-simon"></a>第一部の物差しは、選ぶ人が選択肢と、それぞれの結果やその確からしさを知っていて、それらを比べられることを前提にしていました。サイモンは、その前提が現場で成り立つかを問いました。
+<a id="dm-simon"></a>第一部の物差しは、選ぶ人が選択肢と、それぞれの結果と、その確からしさ（与えられた確率か、選ぶ人の信念の度合いとしての確率）を手にしていて、それらを比べられることを前提にしていました。サイモンは、その前提が現場で成り立つかを問いました。
 
 サイモンは、1978 年のノーベル経済学賞の講演で、自分の研究の出発点を振り返っています。1934〜35 年に、アメリカのミルウォーキー市で、公共のレクリエーション施設の運営を調べたときのことです。二つの部署の長は、予算の配分を、予算を少し足したときの効き目が釣り合うように決めてはいませんでした。サイモンによれば、二人は、同じ遊び場を違うものとして見ていました。公共事業の長にとって、遊び場は、混み合った灰色の街の中の緑のオアシスとなる、物の設備でした。レクリエーションの長にとって、遊び場は、子どもたちが大人の手助けのもとで一緒に遊ぶ、社会の設備でした。サイモンは、二人が予算を釣り合わせなかったのは、仕事の成果を測れる生産関数が無く、二人の持つ質的な見方も互いに相容れず、知的に「できなかった」からだ、と書いています。そして、こうした場面で人はどうやって合理的に決められるのか、と問いを立てました。
 
@@ -288,7 +288,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 </div>
 
-同じ本で、ラーナン・リプシッツは、行為の決定は伝統的に選択肢の中から選ぶことと定義されてきた、と書いたうえで、決定を「R だから A をせよ」という形の、行為の論拠を実行することと定義してみよう、と提案しています（1993、pp.172・180）。オラサヌとコノリーは、自然な場面の決定の特徴を八つ挙げていますが、この八つは厳密な定義には届かない、と自分で断っています（1993、pp.7・10）。クラインは、分析するやり方が使われやすい場面として、データが抽象的なとき、組み合わせが多いとき、利害が割れるとき、決定の正当化が求められるときを挙げています（1993、p.146）。
+同じ本で、ラーナン・リプシッツは、行為の決定は伝統的に選択肢の中から選ぶことと定義されてきた、と書いたうえで、決定を「R だから A をせよ」という形の、行為の論拠を実行することと定義してみよう、と提案しています（1993、pp.172・180）。オラサヌとコノリーは、自然な場面の決定の特徴を八つ挙げていますが、この八つは厳密な定義には届かない、と自分で断っています（1993、pp.7・10）。クラインは、分析するやり方が使われやすい場面として、データが抽象的なとき、組み合わせが多いとき、利害が割れるとき、選んだ行動の正当化を強く求められるときを挙げています（1993、p.146）。
 
 </details>
 
@@ -387,7 +387,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 | 組織とは | 「an organization is a collection of choices looking for problems, issues and feelings looking for decision situations in which they might be aired, solutions looking for issues to which they might be the answer, and decision makers looking for work」（p.2）<br>訳：組織は、問題を探す選択、表に出る場を探す論点と感情、答えになれる論点を探す解、仕事を探す意思決定者の寄せ集めである |
 | ゴミ箱 | 「one can view a choice opportunity as a garbage can into which various kinds of problems and solutions are dumped by participants as they are generated」（p.2）<br>訳：選択の機会を、参加者が、さまざまな問題と解を生まれるそばから投げ込むゴミ箱と見ることができる |
 | 決定とは | 「a decision is an outcome or interpretation of several relatively independent streams within an organization」（pp.2–3）<br>訳：決定は、組織の中のいくつかの相対的に独立した流れの帰結、あるいはその解釈である |
-| 解決は最も多い形でない | 「resolution of problems as a style for making decisions is not the most common style, except under conditions where flight is severely restricted (for instance, specialized access) or a few conditions under light load」（p.9）<br>訳：問題を解決することは、逃避がきびしく限られる条件（たとえば、専門に分けた参加の構造）と、負荷の軽い一部の条件を除いて、決定のしかたとして最も多いものではない |
+| 解決は最も多い形でない | 「resolution of problems as a style for making decisions is not the most common style, except under conditions where flight is severely restricted (for instance, specialized access) or a few conditions under light load」（p.9）<br>訳：問題を解決することは、逃避がきびしく限られる条件（たとえば、各問題が一つの選択の機会にしか入れない構造）と、負荷の軽い一部の条件を除いて、決定のしかたとして最も多いものではない |
 | 物差しが合わない | 「Measured against a conventional normative model of rational choice, the garbage can process does appear pathological, but such standards are not really appropriate.」（p.16）<br>訳：通常の合理的選択の規範の模型で測ると、ゴミ箱の過程は病的に見えるが、その物差しはふさわしくない |
 | 選ぶことを可能にする | 「It is clear that the garbage can process does not resolve problems well. But it does enable choices to be made and problems resolved, even when the organization is plagued with goal ambiguity and conflict」（p.16）<br>訳：ゴミ箱の過程が問題をうまく解かないことははっきりしている。けれど、組織が目標の曖昧さと対立に悩まされているときでも、選択がなされ、問題が解かれることを可能にする |
 
@@ -403,7 +403,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 ## 選ぶことの前と、外にあるもの
 
-<a id="dm-beyond"></a>決定がうまくいかなかったとき、選択肢の比べ方がまずかったのでは、と振り返ることがあります。この章の三つの研究は、比べる一瞬より前と外に目を向けました。ミンツバーグらは、1976 年の論文で、組織に入った学生のチームが、決定のあとか終わり近くに関わった人たちに聞き取って組み立て直した、25 の戦略的な決定の過程を分析しました。前もって決まった手順の無い、構造化されていない決定です。そうした決定にも、識別・展開・選択の三つの位相があることを示しました。ただし、位相を描き分けることには筋があるが、位相のあいだに単純な順を置くことには筋がない、と書いています。この論文が決定を「行為への特定の約束」と定義したことは、章「[意思決定という語は、何を指してきたか](#dm-words)」で見ました。
+<a id="dm-beyond"></a>決定がうまくいかなかったとき、選択肢の比べ方がまずかったのでは、と振り返ることがあります。この章の三つの研究は、比べる一瞬より前と外に目を向けました。ミンツバーグらは、1976 年の論文で、組織に入った学生のチームが、関わった人たちに、決定のあとか過程の終わり近くに聞き取って組み立て直した、25 の戦略的な決定の過程を分析しました。前もって決まった手順の無い、構造化されていない決定です。そうした決定にも、識別・展開・選択の三つの位相があることを示しました。ただし、位相を描き分けることには筋があるが、位相のあいだに単純な順を置くことには筋がない、と書いています。この論文が決定を「行為への特定の約束」と定義したことは、章「[意思決定という語は、何を指してきたか](#dm-words)」で見ました。
 
 ジェイムズ・マーチとヨハン・オルセンは、結果を見積もって選ぶ見方と並べて、もう一つの行為のしかたを置きました。結果の論理では、人は、選択肢は何か、自分は何を大事にするか、選択肢はそれにどんな結果をもたらすかを問い、いちばんよいものを選びます。適切さの論理では、人は、これはどんな状況か、私はどんな者か、私のような者はこういう状況で何をするか、の三つの問いに答えて行為します。二人は、適切だとされる規則が、技術上の効率や道徳上の受け入れられやすさを保証するわけではない、と断っています。二人は 2004 年の作業論文で、どちらか一方を他方の特殊な場合とみなす扱いを、論理の違いを打ち消すので満足のいくものでない、と書いています。そして、より見込みのある道かもしれないとして、何をすべきかの示し方のはっきりさで論理を分け、はっきりした論理のほうが、はっきりしない論理を押さえて行為を導く、という仮説を出しています。
 
@@ -429,7 +429,7 @@ System 1・System 2 の名の出どころは、文献によって書き方が違
 
 <details><summary>出典</summary>
 
-出典：[Mintzberg, Raisinghani & Théorêt (1976)](https://doi.org/10.2307/2392045)（[著者のサイトの誌面の写し](https://mintzberg.org/sites/default/files/article/download/hm_the_structure_of_unstructured_decision_processes.pdf)で本文照合済。pp.246・252）。March, J. G. & Olsen, J. P. (2004) *The logic of appropriateness*, ARENA Working Paper 04/09, University of Oslo（[オスロ大学の研究所が公開していた PDF の Wayback の記録](https://web.archive.org/web/20171215112311/http://www.sv.uio.no/arena/english/research/publications/arena-working-papers/2001-2010/2004/wp04_9.pdf)で本文照合済。pp.2–5・20）。[Weick, K. E. (1993)](https://doi.org/10.2307/2393339) "The collapse of sensemaking in organizations: The Mann Gulch disaster", *Administrative Science Quarterly* 38(4), 628–652（[ALNAP の再録版](https://alnap.org/documents/12477/The_Collapse_of_Sensemaking_in_Organizations_The_Mann_Gulch.pdf)で本文照合済。頁は再録版の PDF の頁。pp.2・6–9）。訳は Claude。
+出典：[Mintzberg, Raisinghani & Théorêt (1976)](https://doi.org/10.2307/2392045)（[著者のサイトの誌面の写し](https://mintzberg.org/sites/default/files/article/download/hm_the_structure_of_unstructured_decision_processes.pdf)で本文照合済。pp.246・248・252）。March, J. G. & Olsen, J. P. (2004) *The logic of appropriateness*, ARENA Working Paper 04/09, University of Oslo（[オスロ大学の研究所が公開していた PDF の Wayback の記録](https://web.archive.org/web/20171215112311/http://www.sv.uio.no/arena/english/research/publications/arena-working-papers/2001-2010/2004/wp04_9.pdf)で本文照合済。pp.2–5・20）。[Weick, K. E. (1993)](https://doi.org/10.2307/2393339) "The collapse of sensemaking in organizations: The Mann Gulch disaster", *Administrative Science Quarterly* 38(4), 628–652（[ALNAP の再録版](https://alnap.org/documents/12477/The_Collapse_of_Sensemaking_in_Organizations_The_Mann_Gulch.pdf)で本文照合済。頁は再録版の PDF の頁。pp.2・6–9）。訳は Claude。
 
 </details>
 
@@ -511,7 +511,7 @@ pjdhiro は、漸化式 z → z<sup>2</sup> + c（マンデルブロ集合やジ
 
 - 見える側の次の値は、見える側だけで見込んだ値（x<sup>2</sup> + a）より、y<sup>2</sup> だけ足りません。二乗なので、効くのは隠れた成分の大きさだけです。
 - 決めて縦の成分を捨てても（y = 0）、次の一歩で、隠れた側に b が現れます。b は、力のうち、認識の軸からずれている分です。
-- この式を遡る一段は、いまの点を w と書くと、±√(w − c) です。大きさは一つに決まり、符号は二つの枝に分かれます。一つ前の点は、z と −z の二つの枝になります。二つは、原点を中心に半回転させた写しです。
+- この式を遡る一段は、いまの点を w と書くと、±√(w − c) です。大きさは一つに決まり、符号は二つの枝に分かれます。一つ前の点は、z と −z の二つの枝になります。二つは、原点を中心に半回転させた写しです。w = c のときだけ、二つは原点で重なり、一つになります。
 
 ### 決めることを、どう置き直すか
 

@@ -519,7 +519,7 @@ pjdhiro が 2026-11-17 に、案のページのボタンで選んだ形（`docs/
 | the Absolute / the Infinite | 絶対者／無限者 | 形容詞は 絶対的な／無限な |
 | relativity of human knowledge | 人間の知識の相対性 | |
 | Being / Absolute Being | 存在者／絶対的な存在者 | |
-| the Deity | 神性 | |
+| the Deity | 神 | 神の本性（the Divine Nature）と分ける |
 | goodness / good | 善さ／善い | |
 | Noumenon / Phænomenon | ヌーメノン／現象 | 誌面の æ はそのまま |
 | ignoratio elenchi | 論点のすりかえ | 原語を残す |
@@ -542,7 +542,7 @@ pjdhiro が 2026-11-17 に、案のページのボタンで選んだ形（`docs/
 | intellectual intuition / intellectual vision | 知的直観／知的な見ること | |
 | Reason / Understanding | 理性／悟性 | Vernunft／Verstand |
 | Rationalism / Intellectualism | 合理論／知性論 | |
-| the Deity / the Divinity | 神性／神的なもの | |
+| the Deity / the Divinity | 神／神的なもの | 冠詞のない deity と Godhead は 神性 |
 | learned ignorance | 学識ある無知 | |
 | indifference | 無差別 | シェリングの語 |
 | correality | 共に実在すること | |

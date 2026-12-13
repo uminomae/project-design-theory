@@ -97,7 +97,7 @@
 「理屈に猛り、心を空想で養われた民」（"Gens ratione ferox, et mentem pasta chimæris."）[注4]  
 （「理性に猛り、空想に養われた心」）
 
-この説は、フィヒテが据え、シェリングが展開したものであり、経験を*学*（*science*）の名に値しないとみなす。経験は、現象的なもの、移ろうもの、依存するものについてだけのものであるから、それ自体のうちに実在をもたず、確実性と知識の妥当な基礎として打ち立てることのできないものについてだけのものだ、というのである。それゆえ、哲学は捨てられるか、さもなければ、われわれが一者（the One）、絶対者（the Absolute）、無条件者（the Unconditioned）を、直接に、それ自体においてつかむことができなければならない。そして彼らは、一種の*知的な見ること*（*intellectual vision*）[注5]によってそれをすると称する。この働きにおいて、理性は、感覚の世界の上へ舞い上がるだけでなく、人格的な意識の圏をも越えて、大胆にも絶対的な存在のまさに中心に身を置き、自分は実際にその存在と同一であると主張する。そしてそこから、存在をそれ自体において、またその関係において見渡し、われわれに神性（the Deity）の本性を明かし、造られたあらゆるものの由来を初めから終わりまで説明するのである。
+この説は、フィヒテが据え、シェリングが展開したものであり、経験を*学*（*science*）の名に値しないとみなす。経験は、現象的なもの、移ろうもの、依存するものについてだけのものであるから、それ自体のうちに実在をもたず、確実性と知識の妥当な基礎として打ち立てることのできないものについてだけのものだ、というのである。それゆえ、哲学は捨てられるか、さもなければ、われわれが一者（the One）、絶対者（the Absolute）、無条件者（the Unconditioned）を、直接に、それ自体においてつかむことができなければならない。そして彼らは、一種の*知的な見ること*（*intellectual vision*）[注5]によってそれをすると称する。この働きにおいて、理性は、感覚の世界の上へ舞い上がるだけでなく、人格的な意識の圏をも越えて、大胆にも絶対的な存在のまさに中心に身を置き、自分は実際にその存在と同一であると主張する。そしてそこから、存在をそれ自体において、またその関係において見渡し、われわれに神（the Deity）の本性を明かし、造られたあらゆるものの由来を初めから終わりまで説明するのである。
 
 訳注：「Founded by Fichte…」は詩句のあとで字下げなしに続くので、同じ段の続きとして扱った。詩句の訳の一行目はラテン語の訳、二行目はハミルトン自身の英訳の訳である。ferox は「猛り」と訳した。of which it is the complement は、it を知性と取り、complement を ¶68 の total complement と同じく「総体」と読んで、「知性はそれらの概念の総体」と訳した。intellectual vision は、訳語の決まった intellectual intuition（知的直観）と区別するため「知的な見ること」とした。
 
@@ -133,7 +133,7 @@
 
 > The divine nature is essentially comprehensible. For the three ideas constitute the nature of the Deity; and the very nature of ideas is to be conceived. God, in fact, exists to us, only in so far as he is known; and the degree of our knowledge must always determine the measure of our faith. The relation of God to the universe is therefore manifest, and the creation easily understood. To create, is not to make something out of nothing, for this is contradictory, but to originate from self. We create so often as we exert our free causality, and something is created by us, when something begins to be by virtue of the free causality which belongs to us. To create is, therefore, to cause, not with nothing, but with the very essence of our being—with our [p.9] force, our will, our personality. The divine creation is of the same character. God, as he is a cause, is able to create; as he is an absolute cause, he cannot but create. In creating the universe, he does not draw it from nothing; he draws it from himself. The creation of the universe is thus necessary; it is a manifestation of the Deity, but not the Deity absolutely in himself; it is God passing into activity, but not exhausted in the act.
 
-神の本性は本質的に理解可能である。なぜなら、三つの観念が神性の本性をなしており、観念の本性とはまさに考えられることだからである。実際、神はわれわれにとって、知られるかぎりにおいてのみ存在する。そしてわれわれの知識の程度が、つねにわれわれの信仰の大きさを定めるはずである。それゆえ神と宇宙との関係は明らかであり、創造はたやすく理解される。創造するとは、無から何かを作ることではない。それは矛盾だからである。創造するとは、自己から生じさせることである。われわれは自分の自由な因果性を働かせるたびに創造しており、われわれに属する自由な因果性の力によって何かが存在し始めるとき、その何かはわれわれによって創造されたのである。それゆえ創造するとは、無をもってではなく、われわれの存在の本質そのもの、すなわちわれわれの力、われわれの意志、われわれの人格をもって、原因となることである。神の創造も同じ性格をもつ。神は原因であるかぎり創造することができ、絶対的原因であるかぎり創造せざるをえない。宇宙を創造するとき、神はそれを無から引き出すのではなく、自分自身から引き出す。こうして宇宙の創造は必然的である。それは神性の現れであるが、それ自体において絶対的にある神性ではない。それは活動へと移りゆく神であるが、その働きのうちに尽きてしまう神ではない。
+神の本性は本質的に理解可能である。なぜなら、三つの観念が神の本性をなしており、観念の本性とはまさに考えられることだからである。実際、神はわれわれにとって、知られるかぎりにおいてのみ存在する。そしてわれわれの知識の程度が、つねにわれわれの信仰の大きさを定めるはずである。それゆえ神と宇宙との関係は明らかであり、創造はたやすく理解される。創造するとは、無から何かを作ることではない。それは矛盾だからである。創造するとは、自己から生じさせることである。われわれは自分の自由な因果性を働かせるたびに創造しており、われわれに属する自由な因果性の力によって何かが存在し始めるとき、その何かはわれわれによって創造されたのである。それゆえ創造するとは、無をもってではなく、われわれの存在の本質そのもの、すなわちわれわれの力、われわれの意志、われわれの人格をもって、原因となることである。神の創造も同じ性格をもつ。神は原因であるかぎり創造することができ、絶対的原因であるかぎり創造せざるをえない。宇宙を創造するとき、神はそれを無から引き出すのではなく、自分自身から引き出す。こうして宇宙の創造は必然的である。それは神の現れであるが、それ自体において絶対的にある神ではない。それは活動へと移りゆく神であるが、その働きのうちに尽きてしまう神ではない。
 
 ### ¶18　p.9
 
@@ -355,7 +355,7 @@
 > > "Miri homines! *Nihil* esse aliquid statuantve negentve;  
 > > Quodque negant statuunt, quod statuuntque negant."  
 
-ラピュタか帝国（the Empire）の外では、意識を消し去ることの上に哲学を立て、意識を失った哲学者を神と同一とする説に、筋道立てた反駁を加えるのは無駄であろう。絶対者の直観は、明らかに、恣意的な抽象と、自分を欺く想像との産物である。無差別の点に達するために、われわれは抽象によって意識の客観を消し去り、抽象によって意識の主観を消し去る。しかし、何が残るのか。*無*である。「われわれは自分に*何も*意識しない」（*Nil* conscimus nobis）。そこでわれわれは、ゼロを実体化する。ゼロに*絶対者*の名で洗礼をほどこす。そして、絶対的な欠如を思弁しているにすぎないのに、絶対的な存在を観照していると思いこむ。[注11] この真実は、シェリングのもっとも名高い二人の追随者によって、じっさいには認められている。ヘーゲル（Hegel）はついに直観を捨て、「*純粋な*、すなわち*規定されない存在*」を「*純粋な無*」と置き換えられるものとみなす。一方オーケン（Oken）は、直観にはとどまるにしても、大胆にも、神性すなわち絶対者をゼロと同一視する。神を、彼は無とし、無を、彼は神とする。
+ラピュタか帝国（the Empire）の外では、意識を消し去ることの上に哲学を立て、意識を失った哲学者を神と同一とする説に、筋道立てた反駁を加えるのは無駄であろう。絶対者の直観は、明らかに、恣意的な抽象と、自分を欺く想像との産物である。無差別の点に達するために、われわれは抽象によって意識の客観を消し去り、抽象によって意識の主観を消し去る。しかし、何が残るのか。*無*である。「われわれは自分に*何も*意識しない」（*Nil* conscimus nobis）。そこでわれわれは、ゼロを実体化する。ゼロに*絶対者*の名で洗礼をほどこす。そして、絶対的な欠如を思弁しているにすぎないのに、絶対的な存在を観照していると思いこむ。[注11] この真実は、シェリングのもっとも名高い二人の追随者によって、じっさいには認められている。ヘーゲル（Hegel）はついに直観を捨て、「*純粋な*、すなわち*規定されない存在*」を「*純粋な無*」と置き換えられるものとみなす。一方オーケン（Oken）は、直観にはとどまるにしても、大胆にも、神すなわち絶対者をゼロと同一視する。神を、彼は無とし、無を、彼は神とする。
 
 「そして無は、
 すべてであり、すべては無である。」[注12]
@@ -522,7 +522,7 @@
 
 > In the *third* place, the restrictions to which our author subjects intelligence, divine and human, implicitly deny a knowledge—even a concept—of the absolute, both to God and man.—"The condition of intelligence," says M. Cousin, "*is difference;* and an act of knowledge is only possible where there exists a *plurality of terms*. Unity does not suffice for conception; variety is necessary; nay more, not only is variety necessary, there must like-[p.31]wise subsist an intimate relation between the principles of unity and variety; without which, the variety not being perceived by the unity, the one is as if it could not perceive, and the other as if it could not be perceived. Look back for a moment into yourselves, and you will find, that what constitutes intelligence in our feeble consciousness, is, that there are there several terms, of which the one perceives the other, of which the other is perceived by the first: in this consists self-knowledge,—in this consists self-comprehension,—in this consists intelligence: intelligence without consciousness is the abstract possibility of intelligence, not intelligence in the act; and consciousness implies diversity and difference. Transfer all this from human to absolute intelligence;—that is to say, refer the ideas to the only intelligence to which they can belong. You have thus, if I may so express myself, the life of absolute intelligence; you have this intelligence with the complete development of the elements which are necessary for it to be a true intelligence; you have all the *momenta* whose relation and motion constitute the reality of knowledge."—In all this, so far as human intelligence is concerned, we cordially agree; for a more complete admission could not be imagined, not only that a knowledge, and even a notion, of the absolute is impossible for man, but that we are unable to conceive the possibility of such a knowledge, even in the Deity, without contradicting our human conceptions of the possibility of intelligence itself. Our author, however, recognises no contradiction; and, without argument or explanation, accords a knowledge of that which can only be known under the negation of all difference and plurality, to that which can only know under the affirmation of both.
 
-*第三に*、著者が神の知性と人間の知性に課す制限は、神にも人間にも、絶対者についての知識を、さらには概念をさえ、暗に否定する。クザンは言う。「知性の条件は*差異である*。認識の働きは、*項が複数*あるところでしか成り立たない。考えることには、統一だけでは足りない。多様が必要である。それどころか、多様が必要であるだけでなく、統一の原理と多様の原理のあいだに密接な関係もなければならない。その関係がなければ、多様は統一によって知覚されず、一方は知覚できないかのようであり、他方は知覚されえないかのようである。少しのあいだ自分自身を振り返ってみよ。そうすれば、私たちの弱い意識において知性を成り立たせているのは、そこにいくつかの項があり、その一方が他方を知覚し、その他方が初めのものによって知覚される、ということだと分かるだろう。ここに自己を知ることが成り立ち、ここに自己を理解することが成り立ち、ここに知性が成り立つ。意識をともなわない知性は、知性の抽象的な可能性であって、働いている知性ではない。そして意識は、多様と差異を含む。これらすべてを、人間の知性から絶対的な知性へ移してみよ。すなわち、これらの理念を、それらが属しうる唯一の知性に帰してみよ。そうすれば、こう言ってよければ、絶対的な知性の生命が得られる。真の知性であるために必要な要素がすべて展開した姿で、この知性が得られる。その関係と運動が知識の実在を成り立たせる、すべての*契機*（momenta）が得られる。」　人間の知性に関するかぎり、私たちはこのすべてに心から同意する。なぜなら、絶対者についての知識、さらには観念さえも人間には不可能であるだけでなく、そのような知識の可能性を、神性（the Deity）においてさえ、知性の可能性そのものについての私たち人間の考えと矛盾せずには考えることができない、ということを、これ以上完全に認めた言葉は想像できないからである。ところが著者は、そこに何の矛盾も認めない。そして論証も説明もなしに、あらゆる差異と複数性を否定したもとでしか知られえないものについての知識を、差異と複数性の両方を肯定したもとでしか知ることのできないものに与えてしまう。
+*第三に*、著者が神の知性と人間の知性に課す制限は、神にも人間にも、絶対者についての知識を、さらには概念をさえ、暗に否定する。クザンは言う。「知性の条件は*差異である*。認識の働きは、*項が複数*あるところでしか成り立たない。考えることには、統一だけでは足りない。多様が必要である。それどころか、多様が必要であるだけでなく、統一の原理と多様の原理のあいだに密接な関係もなければならない。その関係がなければ、多様は統一によって知覚されず、一方は知覚できないかのようであり、他方は知覚されえないかのようである。少しのあいだ自分自身を振り返ってみよ。そうすれば、私たちの弱い意識において知性を成り立たせているのは、そこにいくつかの項があり、その一方が他方を知覚し、その他方が初めのものによって知覚される、ということだと分かるだろう。ここに自己を知ることが成り立ち、ここに自己を理解することが成り立ち、ここに知性が成り立つ。意識をともなわない知性は、知性の抽象的な可能性であって、働いている知性ではない。そして意識は、多様と差異を含む。これらすべてを、人間の知性から絶対的な知性へ移してみよ。すなわち、これらの理念を、それらが属しうる唯一の知性に帰してみよ。そうすれば、こう言ってよければ、絶対的な知性の生命が得られる。真の知性であるために必要な要素がすべて展開した姿で、この知性が得られる。その関係と運動が知識の実在を成り立たせる、すべての*契機*（momenta）が得られる。」　人間の知性に関するかぎり、私たちはこのすべてに心から同意する。なぜなら、絶対者についての知識、さらには観念さえも人間には不可能であるだけでなく、そのような知識の可能性を、神（the Deity）においてさえ、知性の可能性そのものについての私たち人間の考えと矛盾せずには考えることができない、ということを、これ以上完全に認めた言葉は想像できないからである。ところが著者は、そこに何の矛盾も認めない。そして論証も説明もなしに、あらゆる差異と複数性を否定したもとでしか知られえないものについての知識を、差異と複数性の両方を肯定したもとでしか知ることのできないものに与えてしまう。
 
 訳注：「momenta」は、ヘーゲル風の「契機」の意に取った。
 
@@ -574,7 +574,7 @@
 
 > The vice of M. Cousin's definition of the absolute by absolute cause, is manifested likewise in its applications. He maintains that his theory can alone explain the nature and relations of the Deity; and on its absolute incompetency to fulfil the conditions of a rational theism, we are willing to rest our demonstration of its radical unsoundness.
 
-絶対者を絶対的な原因によって定義するクザン氏の定義の欠陥は、その応用においても同じように現れる。彼は、自分の理論だけが神性（the Deity）の本性と関係を説明できると主張する。われわれは、この理論が合理的な有神論の条件をまったく満たしえないという点に、この理論が根本から健全でないことの論証を委ねてよいと考える。
+絶対者を絶対的な原因によって定義するクザン氏の定義の欠陥は、その応用においても同じように現れる。彼は、自分の理論だけが神（the Deity）の本性と関係を説明できると主張する。われわれは、この理論が合理的な有神論の条件をまったく満たしえないという点に、この理論が根本から健全でないことの論証を委ねてよいと考える。
 
 ### ¶71　p.34
 
@@ -586,7 +586,7 @@
 
 > We must be very brief.—The subjection of the Deity to a necessity—a necessity of self-manifestation identical with the creation of the universe, is contradictory of the fundamental postulates of a divine nature. On this theory, God is not distinct from the world; the creature is a modification of the creator. Now, without objecting that the simple subordination of the Deity [p.35] to necessity, is in itself tantamount to his dethronement, let us see to what consequences this necessity, on the hypothesis of M. Cousin, inevitably leads. On this hypothesis, one of two alternatives must be admitted. God, as necessarily determined to pass from absolute essence to relative manifestation, is determined to pass either *from the better to the worse, or from the worse to the better.* A third possibility, that *both states are equal,* as contradictory in itself, and as contradicted by our author, it is not necessary to consider.
 
-ごく手短に述べなければならない。神性を必然に、すなわち宇宙の創造と同一である自己顕現の必然に従わせることは、神の本性についての根本的な要請と矛盾する。この理論では、神は世界と区別されず、被造物は創造者の変様（modification）である。さて、神性を必然に従わせることは、ただそれだけで神をその座から降ろすことに等しい、という異論は持ち出さないでおくとして、クザン氏の仮説のもとで、この必然がどのような帰結にどうしても行きつくかを見てみよう。この仮説のもとでは、二つの選択肢のうちどちらかを認めなければならない。神は、絶対的な本質から相対的な顕現へと移るよう必然的に規定されているのだから、*より善いものからより悪いものへ*移るか、*より悪いものからより善いものへ*移るか、そのどちらかへと規定されている。*二つの状態は等しい*という第三の可能性は、それ自体として矛盾しており、また著者自身によって否定されているので、考える必要はない。
+ごく手短に述べなければならない。神を必然に、すなわち宇宙の創造と同一である自己顕現の必然に従わせることは、神の本性についての根本的な要請と矛盾する。この理論では、神は世界と区別されず、被造物は創造者の変様（modification）である。さて、神を必然に従わせることは、ただそれだけで神をその座から降ろすことに等しい、という異論は持ち出さないでおくとして、クザン氏の仮説のもとで、この必然がどのような帰結にどうしても行きつくかを見てみよう。この仮説のもとでは、二つの選択肢のうちどちらかを認めなければならない。神は、絶対的な本質から相対的な顕現へと移るよう必然的に規定されているのだから、*より善いものからより悪いものへ*移るか、*より悪いものからより善いものへ*移るか、そのどちらかへと規定されている。*二つの状態は等しい*という第三の可能性は、それ自体として矛盾しており、また著者自身によって否定されているので、考える必要はない。
 
 ### ¶73　p.35
 
@@ -606,7 +606,7 @@
 
 > It is no answer to these difficulties for M. Cousin to say, that the Deity, though a cause which cannot choose but create, is not however exhausted in the act; and though passing with all the elements of his being into the universe, that he remains entire in his essence, and with all the superiority of the cause over the effect. The dilemma is unavoidable:—Either the Deity is independent of the universe for his being or perfection; on which alternative our author must abandon his theory of God, and the necessity of creation: Or the Deity is dependent on his manifestation in the universe for his being or perfection; on which alternative, his doctrine is assailed by the difficulties previously stated.
 
-クザン氏が次のように言っても、これらの難点への答えにはならない。すなわち、神性は創造せずにはいられない原因ではあるが、その働きにおいて尽きてしまうのではない。自らの存在のあらゆる要素をもって宇宙へ移りながらも、その本質においては全きままにとどまり、結果に対する原因の優位をすべて保っている、と。ジレンマは避けられない。神性はその存在または完全性について宇宙から独立しているか、そうであれば著者は、神についての自らの理論と創造の必然性とを捨てなければならない。あるいは、神性はその存在または完全性について宇宙における自らの顕現に依存しているか、そうであれば著者の説は先に述べた難点に攻められる。
+クザン氏が次のように言っても、これらの難点への答えにはならない。すなわち、神は創造せずにはいられない原因ではあるが、その働きにおいて尽きてしまうのではない。自らの存在のあらゆる要素をもって宇宙へ移りながらも、その本質においては全きままにとどまり、結果に対する原因の優位をすべて保っている、と。ジレンマは避けられない。神はその存在または完全性について宇宙から独立しているか、そうであれば著者は、神についての自らの理論と創造の必然性とを捨てなければならない。あるいは、神はその存在または完全性について宇宙における自らの顕現に依存しているか、そうであれば著者の説は先に述べた難点に攻められる。
 
 ### ¶76　p.35–36
 
@@ -788,7 +788,7 @@
 
 [したがって、敬虔な哲学の次の言明は真である。「理解された神（God）は、まったく神ではないだろう」、「神は、われわれが考えうるとおりにあると考えることは、冒瀆である」。神的なもの（the Divinity）は、ある意味では啓示されており、ある意味では隠されている。神は、知られていると同時に知られていない。しかし、あらゆる真の宗教の最後で最高の奉献は、一つの祭壇――Ἀγνώστῳ Θεῷ（知られざる神に）――「*知られざる、また知りえない神に*」でなければならない。この極みにおいて、自然と啓示、異教とキリスト教は一つになる。そして、どちらの源からも証言はあまりに多いので、私はどれも引くのを控えねばならない。――クザン氏はこの学説を退けないだろう、と考えるのは私の誤りだろうか。]
 
-訳注：the Divinity は、用語集の訳語 the Deity（神性）と区別して「神的なもの」と訳した。Ἀγνώστῳ Θεῷ は与格で「知られざる神に」と読んだ。続く英語の文句は「知りえない」を足しているが、誌面のとおりに訳した。
+訳注：the Divinity は、用語集の訳語 the Deity（神）と区別して「神的なもの」と訳した。Ἀγνώστῳ Θεῷ は与格で「知られざる神に」と読んだ。続く英語の文句は「知りえない」を足しているが、誌面のとおりに訳した。
 
 ### 注9　p.17
 
@@ -817,12 +817,12 @@
 >
 > These verses are preserved to us from an ancient poet by John of Salisbury, and they denote the comparison of which Buchanan has made so admirable a use in his *Calvini Epicedium*.]
 
-[この行はマニリウス（Manilius）からのものである。しかし、シェリングの説を言い表すものとしては足りない。彼の説では、神性（the deity）は十全に知られるのでなければ知られず、神性の十全な知識は絶対的な神性にだけ可能だからである。つまり、神性にあずかる者には可能でない。マニリウスには、ほかにも（詩としては）ほめてよい一行があり、趣旨は似ているが、こちらのほうが異論を招きにくい。
+[この行はマニリウス（Manilius）からのものである。しかし、シェリングの説を言い表すものとしては足りない。彼の説では、神（the deity）は十全に知られるのでなければ知られず、神性の十全な知識は絶対的な神にだけ可能だからである。つまり、神性にあずかる者には可能でない。マニリウスには、ほかにも（詩としては）ほめてよい一行があり、趣旨は似ているが、こちらのほうが異論を招きにくい。
 
 「そして各人は、小さな像のうちにある神の写しである」（Exemplumque Dei quisque est in imagine parva）
 （「各人はそれ自身、神の小さな写しである」）
 
-というのも、われわれは反対の極端へはね返ってはならないからである。人間は神性（the Deity）と同一ではないが、それでも「神の像に似せて造られた」ものである。じっさい、われわれが神的なものを感じとり、受けとることができるのは、人間の本性と神の本性とのあいだの類比によってだけである。聖プロスペル（St Prosper）が言うように、「神に所有される者でなければ、だれも神を所有しない」（Nemo possidet Deum, nisi qui possidetur a Deo）。セネカ（Seneca）も言う。「善き人の一人ひとりのうちに、神が住む」（In unoquoque virorum bonorum habitat Deus）。プロティノス（Plotinus）も言う。「完成へ向かい、道徳的な知恵によって魂に根づいた徳は、神を示す。しかし、真の徳を欠いた神は、空しい名である」。ヤコービ（Jacobi）も言う。「徳を享受することから、有徳なるものの観念が生じる。自由を享受することから、自由なるものの観念が、生を享受することから、生けるものの観念が、神的なものを享受することから、神のようなものの観念が、そして神の観念が生じる」。ゲーテ（Goethe）も言う。
+というのも、われわれは反対の極端へはね返ってはならないからである。人間は神（the Deity）と同一ではないが、それでも「神の像に似せて造られた」ものである。じっさい、われわれが神的なものを感じとり、受けとることができるのは、人間の本性と神の本性とのあいだの類比によってだけである。聖プロスペル（St Prosper）が言うように、「神に所有される者でなければ、だれも神を所有しない」（Nemo possidet Deum, nisi qui possidetur a Deo）。セネカ（Seneca）も言う。「善き人の一人ひとりのうちに、神が住む」（In unoquoque virorum bonorum habitat Deus）。プロティノス（Plotinus）も言う。「完成へ向かい、道徳的な知恵によって魂に根づいた徳は、神を示す。しかし、真の徳を欠いた神は、空しい名である」。ヤコービ（Jacobi）も言う。「徳を享受することから、有徳なるものの観念が生じる。自由を享受することから、自由なるものの観念が、生を享受することから、生けるものの観念が、神的なものを享受することから、神のようなものの観念が、そして神の観念が生じる」。ゲーテ（Goethe）も言う。
 
 「目が太陽のようでなかったなら、
 どうしてわれわれは光を見ることができようか。
