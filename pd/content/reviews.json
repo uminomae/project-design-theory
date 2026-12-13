@@ -466,6 +466,15 @@
         "date": "2026-12-02",
         "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "version": "1.004"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.014",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "base_version": "1.004"
       }
     ],
     "fundamental-theorem-of-algebra-analogy.html": [
@@ -1069,6 +1078,15 @@
         "date": "2026-12-14",
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.039",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "peirce-glassy-essence-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
