@@ -362,6 +362,15 @@
         "date": "2026-12-02",
         "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "version": "1.002"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.010",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "base_version": "1.002"
       }
     ],
     "emerging-abilities.html": [
@@ -1172,6 +1181,13 @@
         "date": "2026-12-03",
         "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
         "version": "1.009"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.027",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "plan.html": [
