@@ -54,7 +54,7 @@ Claude は間違えることがあります。それでも今は、考えを広�
 ### いつ使うか
 
 - このサイトの読み物を、誰がどう書いたものかを知ってから読みたいとき
-- AI 協働のやり方を書いたほかの記事を読む前に、全体の進め方を押さえたいとき
+- AI協働のやり方を書いたほかの記事を読む前に、全体の進め方を押さえたいとき
 
 ### 一つに丸めない
 
@@ -86,10 +86,10 @@ pjdhiro のやり方を、視点の一つとして、ほかの人の研究と並
 </a>
 </div>
 
-AI 協働のやり方を書いたほかの記事は、ガイドのページに並べています。
+AI協働のやり方を書いたほかの記事は、ガイドのページに並べています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働のやり方</span><span class="reader-linkcard__sub">AI 壁打ちほか、調べること・知ることに AI を使う記事の一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、調べること・知ることに AI を使う記事の一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html</span></span>
 </a>
 </div>

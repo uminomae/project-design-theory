@@ -1,4 +1,4 @@
-# AI 協働のやり方
+# AI協働のやり方 ノート集
 
 <p class="reader-summary__title">概要</p>
 

@@ -1,4 +1,4 @@
-# Ways of Collaborating with AI
+# Ways of Collaborating with AI: A Collection of Notes
 
 <!--English edition of READER-shelf-ai-collab.md, translated by Claude (2026-12-13). The cards are built from the English notes themselves.-->
 
