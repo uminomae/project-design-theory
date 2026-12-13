@@ -1996,6 +1996,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     page = page.replace("<!--BODY-->", html).replace("<!--UPDATED-->", UPDATED_MARK)
     page = mark_overview(page, STYLE)
     page = mark_overview_end(page)
+    page = mark_llm_handover(page, OUT.name)
     # 概念ページの創造の5段階の章（concept_pages_markup の図）は、reader-peek.js の図の小窓で開く。
     # 雛形がまだ読み込んでいなければ、reader-flow.js の後に足す（2026-12-09）
     if f'id="{concept_pages_markup.FIVE_FIG_ID}"' in page and "reader-peek.js" not in page:
@@ -2114,6 +2115,63 @@ def mark_overview_end(page: str) -> str:
     sep = (f'<div class="{OVERVIEW_END_CLASS}" role="separator" aria-label="{OVERVIEW_END_LABEL[lang]}">'
            f'<span>{OVERVIEW_END_LABEL[lang]}</span></div>\n')
     return page[:at] + sep + page[at:]
+
+
+# やり方の紹介のページの「LLM への申し送り事項」（docs/rules/structure.md の「やり方の紹介のページ」・2026-12-13）。
+# 雛形の head に目印 <meta name="pd-page-kind" content="pjdhiro-method"> があるページにだけ、
+# 概要のすぐ後・本文の前に入れ物を一つ組む。中身の正本は llm-handover.json（鍵は生成物のファイル名）。
+# 入れ物は人にも見える閉じた畳み。目印のあるページには必ず置く（申し送りが無いページは items を空にし、「無し」と出す）。
+# 目印と正本の片方だけなら止める
+METHOD_MARK = '<meta name="pd-page-kind" content="pjdhiro-method">'
+HANDOVER_JSON = ROOT / "knowledge/research/method-pages/llm-handover.json"
+HANDOVER_ID = "llm-handover"
+HANDOVER_TEXT = {
+    "ja": {"title": "LLM への申し送り事項", "none": "無し"},
+    "en": {"title": "Notes handed over to LLMs", "none": "None"},
+}
+
+
+def mark_llm_handover(page: str, name: str) -> str:
+    """目印のあるページに、概要のすぐ後へ申し送りの入れ物を置く。"""
+    data = json.loads(HANDOVER_JSON.read_text(encoding="utf-8"))
+    entry = data["pages"].get(name)
+    if METHOD_MARK not in page:
+        if entry is not None:
+            sys.exit(f"ERROR: {name} は llm-handover.json にあるのに、雛形に目印（{METHOD_MARK}）が無い")
+        return page
+    if entry is None:
+        sys.exit(f"ERROR: {name} の雛形に目印があるのに、llm-handover.json に行が無い（申し送りが無いなら items を空に）")
+    if f'id="{HANDOVER_ID}"' in page:
+        return page
+    if 'data-page-kind="pjdhiro-method"' not in page:
+        sys.exit(f"ERROR: {name} の雛形の <body> に data-page-kind=\"pjdhiro-method\" が無い")
+    lang = entry.get("lang", "ja")
+    text = HANDOVER_TEXT[lang]
+    items = entry.get("items") or []
+    def item_html(it) -> str:
+        # 文字列か {"text", "href"}。text の [[…]] の所を href へのリンクにする
+        if isinstance(it, str):
+            return htmllib.escape(it)
+        s, href = htmllib.escape(it["text"]), htmllib.escape(it["href"])
+        out, n = re.subn(r"\[\[(.+?)\]\]", lambda m: f'<a href="{href}">{m.group(1)}</a>', s)
+        if n != 1:
+            sys.exit(f"ERROR: llm-handover.json の {name} の行に [[…]] が一つでない（{it['text']}）")
+        return out
+
+    body = ("<ul>" + "".join(f"<li>{item_html(s)}</li>" for s in items) + "</ul>") if items else f"<p>{text['none']}</p>"
+    # 人にも見える閉じた畳みにする（LLM への配慮を人にも見せる・pjdhiro 2026-12-13）
+    box = (f'<details id="{HANDOVER_ID}" class="acc llm-handover" data-audience="llm">'
+           f'<summary>{text["title"]}</summary>{body}</details>\n')
+    # 置き場：概要の終わりの区切りの前。区切りの無いページ（まとめのページのカード）は、最初のカードのすぐ後
+    at = page.find(f'<div class="{OVERVIEW_END_CLASS}"')
+    if at < 0:
+        deck = page.find('<div class="sm-deck">')
+        end = page.find("</section>", deck) if deck >= 0 else -1
+        if end < 0:
+            sys.exit(f"ERROR: {name} に、申し送りを置く所（概要の終わりの区切りか、最初のカード）が無い")
+        at = end + len("</section>")
+        box = "\n" + box
+    return page[:at] + box + page[at:]
 
 
 # 日付を保つかを見るとき、版の数と最終レビューの行は中身に数えない（2026-12-10）
