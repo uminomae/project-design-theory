@@ -82,7 +82,7 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 - What is the unconscious? (無意識とは、何か): https://uminomae.github.io/project-design-theory/reader/ldd-unconscious.html (English: https://uminomae.github.io/project-design-theory/reader/ldd-unconscious-en.html) — the Part 4 chapter "What is the unconscious?" of What I Want to Call Love-Driven Development β. Moved out of the page on 2026-12-13 without changing its content; the main page keeps a short entry.
 - Sources and references: https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs.html (English: https://uminomae.github.io/project-design-theory/reader/love-driven-dev-refs-en.html) — the papers and books placed in each chapter, gathered by field, with a link back to each chapter. Moved out of the page on 2026-12-13 because the page had grown too long to load; read what a source supports in its chapter.
 
-### プロジェクトデザイン概論
+### プロジェクトデザイン論の入口 — 概論
 - URL: https://uminomae.github.io/project-design-theory/reader/susumekata.html
 - One-line: What is project design? Tracing, from primary sources, what project management, design research and psychology have seen and how the term 「プロジェクトデザイン」 is used, the page places the view of envisioning the way of proceeding itself as nested, through three viewpoints (Doing, Being, Falling). The entrance overview of project design.
 - Status: updated over time (beta). Written by Claude from primary sources; pjdhiro's views are marked.
