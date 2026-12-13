@@ -135,7 +135,7 @@
 | 2102 | Campbell (1976) "Assessing the Impact of Planned Social Chan | 写し・頁：https://jmde.journals.publicknowledgeproject.org/index.php/jmde_1/article/view/297 |
 | 2114 | Jobs (2005) "You've got to find what you love", スタンフォード大学の卒業 | 写し・頁：https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says |
 | 2236 | de Vignemont & Singer (2006) "The empathic brain: how, when  | DOI：https://doi.org/10.1016/j.tics.2006.08.008 |
-| 2294 | 『般若波羅蜜多心経』玄奘訳（大正蔵 8 巻 No.251、848 頁下段「不生不滅，不垢不淨，不增不減」。CBETA の | 写し・頁：https://cbetaonline.dila.edu.tw/zh/T0251_001 |
+| 2294 | 『般若波羅蜜多心経』玄奘訳（大正蔵 8 巻 No.251、848 頁下段 9〜10 行「不生不滅。不垢不淨不増不減。」。SAT の | 写し・頁：https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html |
 | 2350 | Born (1954) ノーベル講演 "The statistical interpretation of quantu | 写し・頁：https://www.nobelprize.org/uploads/2018/06/born-lecture.pdf |
 | 2350 | Ozawa (2003) Phys. Rev. A 67:042105（測るあいだ、対象と装置の中のプローブを合わせて一 | DOI：https://doi.org/10.1103/PhysRevA.67.042105<br>写し・頁：https://arxiv.org/abs/quant-ph/0207121v1 |
 | 2350 | Vinen (1961) Proc. R. Soc. A 260:218（超流動の渦の量子化。出版社 Royal Soc | DOI：https://doi.org/10.1098/rspa.1961.0029 |

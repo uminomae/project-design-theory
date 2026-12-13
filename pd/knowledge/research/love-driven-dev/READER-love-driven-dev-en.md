@@ -2760,7 +2760,7 @@ In that work, pjdhiro met what is not two (non-duality), and the yardsticks of g
 
 <!--REF:Eastern thought-->
 
-Sources: *Prajñāpāramitā Heart Sutra*, Xuanzang's translation (Taishō vol. 8 No.251, p.848c, "不生不滅，不垢不淨，不增不減"; full text checked against [the CBETA electronic text](https://cbetaonline.dila.edu.tw/zh/T0251_001)).
+Sources: *Prajñāpāramitā Heart Sutra*, Xuanzang's translation (Taishō vol. 8 No.251, p.848c, lines 9–10, "不生不滅。不垢不淨不増不減。"; full text checked against [the SAT Daizōkyō Text Database](https://21dzk.l.u-tokyo.ac.jp/SAT2018/T0251.html), with the Taishō's printed full stops only).
 
 </details>
 
