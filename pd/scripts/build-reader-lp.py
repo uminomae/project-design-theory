@@ -1762,6 +1762,69 @@ def claude_prompt(data_path: Path) -> str:
     return "\n".join(lines)
 
 
+# 仮定（A1〜）と仮説（H1〜）の記号を、その見出しへのリンクにするページ（2026-12-13・付箋 i202612130114177py）。
+# 本文の記号に説明もリンクも無く、途中のアンカーから来た人に A1 が何か分からなかったため。
+# 見出しは正本 MD の「#### A1　名前」の形。本文の記号は二つの書き方を取る：
+#   A1     … 見出しへのリンクだけ
+#   {A1}   … 「仮定 A1「名前」」と短い名前を添える。章の頭で初めて出る所に、読みやすさを見て正本に書く
+#   A1〜A6 … 範囲は、その見出しの章（h2）へのリンク
+# 見出しには data-peek を付け、reader-peek.js が跳ばずに小窓で定義を開く（雛形で読み込む）
+AH_LINK_PAGES = {"fear-stages-personality.html"}
+AH_KIND = {"A": "仮定", "H": "仮説"}
+
+
+def link_assumptions(html: str, src_name: str) -> str:
+    heads = {}
+    for m in re.finditer(r'<h4 id="([ah]\d+-[^"]*)">([AH]\d+)　(.*?)</h4>', html):
+        name = re.sub(r"<[^>]+>", "", m.group(3))
+        name = re.sub(r"（[^（）]*）$", "", htmllib.unescape(name)).strip()
+        h2s = re.findall(r'<h2 id="([^"]+)"', html[: m.start()])
+        heads[m.group(2)] = (m.group(1), name, h2s[-1] if h2s else m.group(1))
+    if not heads:
+        sys.exit(f"ERROR: 仮定・仮説の見出し（#### A1　…）が無い（{src_name}）")
+    html = re.sub(r'<h4 id="([ah]\d+-[^"]*)">', r'<h4 id="\1" data-peek>', html)
+
+    def ref(label: str) -> tuple[str, str, str]:
+        if label not in heads:
+            sys.exit(f"ERROR: 記号 {label} の見出しが無い（{src_name}）")
+        return heads[label]
+
+    def link(m: re.Match) -> str:
+        if m.group("r1"):
+            a, b = m.group("r1"), m.group("r2")
+            chap = ref(a)[2]
+            return f'<a class="ah-ref" href="#{chap}">{a}〜{b}</a>'
+        label = m.group("named") or m.group("bare")
+        hid, name, _ = ref(label)
+        title = htmllib.escape(f"{AH_KIND[label[0]]} {label}：{name}", quote=True)
+        if m.group("named"):
+            return (f'<a class="ah-ref" href="#{hid}" title="{title}">{AH_KIND[label[0]]} {label}</a>'
+                    f"「{htmllib.escape(name, quote=False)}」")
+        return f'<a class="ah-ref" href="#{hid}" title="{title}">{label}</a>'
+
+    pat = re.compile(
+        r"(?P<r1>(?<![A-Za-z0-9])[AH]\d+)〜(?P<r2>[AH]\d+)(?![0-9])"
+        r"|\{(?P<named>[AH]\d+)\}"
+        r"|(?<![A-Za-z0-9_\-#{])(?P<bare>[AH]\d+)(?![0-9A-Za-z}])"
+    )
+    # 文字の所だけを置き換える。見出し・既にあるリンク・コード・図の中は触らない
+    out, skip = [], 0
+    for tok in re.split(r"(<[^>]+>)", html):
+        if tok.startswith("<"):
+            m = re.match(r"<(/?)(a|h[1-6]|code|pre|svg|script|style)\b", tok)
+            if m:
+                skip += -1 if m.group(1) else 1
+            out.append(tok)
+        elif skip > 0 or not tok:
+            out.append(tok)
+        else:
+            out.append(pat.sub(link, tok))
+    html = "".join(out)
+    if re.search(r"\{[AH]\d+\}", html):
+        sys.exit(f"ERROR: 名前を添える記号 {{A1}} の形が、リンクにならずに残った（{src_name}）")
+    return html
+
+
 def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     md = SRC.read_text(encoding="utf-8")
 
@@ -1825,6 +1888,8 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     html = re.sub(r"<h1[^>]*>.*?</h1>\s*", "", html, count=1)
     # 概念ページの創造の5段階の章は、題を変えても id を前のまま保つ（2026-12-09）
     html = concept_pages_markup.keep_ids(html)
+    if OUT.name in AH_LINK_PAGES:
+        html = link_assumptions(html, SRC.name)
 
     if rmap:
         import release_map_markup
