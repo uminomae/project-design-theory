@@ -28,7 +28,13 @@ When you cannot check whether an AI's answers are right, how can you use an AI s
 
 <a id="kb-what"></a>On this page, an AI sounding board means throwing a question at an AI, taking what comes back, and throwing the next question, so that the back-and-forth lets you check and widen your own thinking.
 
-Many of the readers on this site are written in that very form. pjdhiro puts questions and requests to Claude (Anthropic's AI), and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward ("[How the collaboration with AI proceeds](ai-collab-en.html)").
+Many of the readers on this site are written in that very form. How they are written is in the fold below.
+
+<details><summary>How this site is written</summary>
+
+pjdhiro puts questions and requests to Claude (Anthropic's AI), and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward ("[How the collaboration with AI proceeds](ai-collab-en.html)").
+
+</details>
 
 The use is less in polishing text than in researching and coming to know things. To build a theory of project design, this site has gathered theories from psychology, management, physics and elsewhere. That way of gathering is itself a sounding board with AI.
 
@@ -134,7 +140,9 @@ A reading that sets this beside how this site is made is on another page (in Jap
 
 <!--OPEN-->
 
-<a id="kb-ai"></a>This page can also be given to an AI to use. For example, you might hand this page's URL or manuscript to Claude or ChatGPT and have it act as a sounding board for your research. This section lists, drawn from the main text, what the AI should keep to when it does.
+<a id="kb-ai"></a>This page can also be given to an AI to use. For example, you might hand this page's URL or manuscript to Claude or ChatGPT and have it act as a sounding board for your research. What the AI should keep to when it does is drawn from the main text and listed in the fold below.
+
+<details><summary>What the AI should keep to</summary>
 
 ### When to use it
 
@@ -154,6 +162,8 @@ A reading that sets this beside how this site is made is on another page (in Jap
 ### Keep pjdhiro's words apart from the AI's explanation
 
 - The cards "pjdhiro's view:" are pjdhiro's own words. The other text is explanation written by Claude
+
+</details>
 
 ## Related pages
 

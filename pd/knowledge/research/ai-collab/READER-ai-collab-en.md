@@ -75,7 +75,9 @@ Of the repeated errors, those a machine can detect are moved into automatic chec
 
 <!--OPEN-->
 
-<a id="ac-ai"></a>This page can also be given to an AI to read and use. For example, when you hand readers on this site to Claude or ChatGPT, it can be used to let the AI know first whose words they are and how they were written. This section lists, drawn from the body, what the AI should keep to at that time.
+<a id="ac-ai"></a>This page can also be given to an AI to read and use. For example, when you hand readers on this site to Claude or ChatGPT, it can be used to let the AI know first whose words they are and how they were written. What the AI should keep to at that time is drawn from the body and listed in the fold below.
+
+<details><summary>What the AI should keep to</summary>
 
 ### When to use it
 
@@ -90,6 +92,8 @@ Of the repeated errors, those a machine can detect are moved into automatic chec
 ### Keep the person's words and the AI's explanation apart
 
 - The "pjdhiro's view:" cards are pjdhiro's own words. The other text is explanation written by Claude
+
+</details>
 
 ## Related pages
 
