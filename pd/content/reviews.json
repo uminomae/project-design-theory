@@ -520,6 +520,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.006"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.014",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "base_version": "1.006"
       }
     ],
     "fundamental-theorem-of-algebra.html": [
@@ -1114,6 +1123,15 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.021"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.031",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "base_version": "1.021"
       }
     ],
     "nonaka-complement-hs.html": [
