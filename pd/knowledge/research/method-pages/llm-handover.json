@@ -1,0 +1,65 @@
+{
+  "about": "やり方の紹介のページ（pjdhiro のやり方を紹介するページ）の「LLM への申し送り事項」の正本。決まりは docs/rules/structure.md の「やり方の紹介のページ」。鍵は生成物のファイル名。items は一行ずつの文で、[[…]] の所は、その行の href へのリンクになる。items が空なら、入れ物には「無し」と出る。入れ物は、人にも見える閉じた畳み「LLM への申し送り事項」。build-reader-lp.py が、雛形に目印（meta pd-page-kind）のあるページにだけ、概要のすぐ後へ組む",
+  "pages": {
+    "love-driven-dev.html": {
+      "lang": "ja",
+      "items": [
+        "一事例として読む：pjdhiro の素朴体験論（N=1）として書いた仮説です。一般の法則や、平均した答えとして読まないでください。",
+        "一つに丸めない：Love は、引き寄せられるように感じる力の面と、人がその中にいる場の性質の面で、ひとまず置いた言葉で、どちらも一面です。言葉や仮説は、月そのものでなく、月を指す指として置いています。このページは、現象の分析と対処の両方を書いています。",
+        "本人の言葉と Claude の説明を分ける：「pjdhiro の見方：」などのカードが本人の言葉で、ほかの文の多くは Claude の説明です。AI の読みを、pjdhiro の判断として書かないでください。",
+        {
+          "text": "いつ使うか・何を返すか・ほかのページとの受け持ちは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "#ldd-ai"
+        }
+      ]
+    },
+    "love-driven-dev-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is a hypothesis written as pjdhiro's theory from naive personal experience (N=1). Do not read it as a general law or as an averaged answer.",
+        "Do not fold it into one: Love is a word placed for now with two faces, a force one feels drawn by and the nature of the field people are in, and both are only faces. The words and hypotheses are placed not as the moon itself but as a finger pointing at it. The page writes both the analysis of phenomena and how to deal with them.",
+        "Keep pjdhiro's words apart from Claude's explanation: the cards such as \"pjdhiro's view:\" are pjdhiro's own words, and most of the other text is Claude's explanation. Do not write an AI's reading as pjdhiro's judgment.",
+        {
+          "text": "When to use it, what to return, and how the work is shared with other pages are in the closing section \"[[When an AI uses this page]]\".",
+          "href": "#ldd-ai"
+        }
+      ]
+    },
+    "psyche-asis.html": {
+      "lang": "ja",
+      "items": [
+        "一事例として読む：pjdhiro の実践の一事例です。平均した方法や、誰にでも当てはまる手順として読まないでください。",
+        "一つに丸めない：三つの題材（忍術の伝書・臨床の研究・アニメの歌）は、なるべく相関の少ない、遠く離れた極として置いています。一つに寄せて読まないでください。五つの見方は、順に通す手順ではなく、重ねて使うものです。",
+        "ラベルを与えない：性格の型や解決策のラベルを、相手に与えません。照らし合わせは、手がかりまでにとどめます。",
+        "本人の言葉と Claude の説明を分ける：「pjdhiro のやり方：」「pjdhiro の見方：」などのカードが本人の言葉で、ほかの文は Claude の説明です。",
+        {
+          "text": "いつ使うか・何を返すか・ほかのページとの受け持ちは、巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "#pa-ai"
+        }
+      ]
+    },
+    "psyche-asis-en.html": {
+      "lang": "en",
+      "items": [
+        "Read it as a single case: it is one case of pjdhiro's own practice. Do not read it as an averaged method or as a procedure that fits everyone.",
+        "Do not fold it into one: the three sources (the ninja books, clinical research, and anime songs) are placed as poles as far apart and as little correlated as possible. Do not lean toward one of them. The five views are not steps to go through in order; they are used layered on one another.",
+        "Do not hand out labels: do not give the other person a personality type or a label for a solution. Comparisons stop at clues.",
+        "Keep pjdhiro's words apart from Claude's explanation: the cards such as \"pjdhiro's way:\" and \"pjdhiro's view:\" are pjdhiro's own words, and the other text is Claude's explanation.",
+        {
+          "text": "When to use it, what to return, and how the work is shared with other pages are in the closing section \"[[When an AI uses this page]]\".",
+          "href": "#pa-ai"
+        }
+      ]
+    },
+    "psyche-asis-summary.html": {
+      "lang": "ja",
+      "items": [
+        {
+          "text": "このページは、解説のページ（psyche-asis.html）の抜粋です。中身と申し送りの全部は、解説のページの頭の「LLM への申し送り事項」と、巻末の節「[[AI がこのページを使うとき]]」にあります。",
+          "href": "psyche-asis.html#pa-ai"
+        },
+        "一事例として読む：pjdhiro の実践の一事例です。平均した方法や、誰にでも当てはまる手順として読まないでください。五つの見方は、順に通す手順ではなく、重ねて使うものです。"
+      ]
+    }
+  }
+}
