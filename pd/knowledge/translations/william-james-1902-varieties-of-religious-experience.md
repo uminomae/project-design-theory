@@ -11,7 +11,7 @@
 
 > Insane conditions have this advantage, that they isolate special factors of the mental life, and enable us to inspect them unmasked by their more usual surroundings. They play the part in mental anatomy which the scalpel and the microscope play in the anatomy of the body.
 
-異常な状態には、心の生活の特定の要素を切り離し、それをふだんの周りに覆われないまま見られるようにしてくれる、という利点がある。異常な状態は、体の解剖でメスと顕微鏡が果たす役を、心の解剖で果たす。
+精神の病の状態には、心の生活の特定の要素を切り離し、それをふだんの周りに覆われないまま見られるようにしてくれる、という利点がある。精神の病の状態は、体の解剖でメスと顕微鏡が果たす役を、心の解剖で果たす。
 
 訳注：第 1 講「宗教と神経学（Religion and Neurology）」。宗教の天才には神経の不安定さを示す人が多い、という指摘を受けて、だから宗教の価値が下がるわけではない、と論じる流れの中の文。
 
@@ -19,7 +19,7 @@
 
 > Now in all of us, however constituted, but to a degree the greater in proportion as we are intense and sensitive and subject to diversified temptations, and to the greatest possible degree if we are decidedly psychopathic, does the normal evolution of character chiefly consist in the straightening out and unifying of the inner self. The higher and the lower feelings, the useful and the erring impulses, begin by being a comparative chaos within us — they must end by forming a stable system of functions in right subordination. Unhappiness is apt to characterize the period of order-making and struggle.
 
-さて、私たちの誰においても、どんな成り立ちの人であれ、性格のふつうの育ちは、主に、内なる自己をまっすぐにし、一つにまとめていくことにある。その度合いは、私たちが激しく、感じやすく、さまざまな誘惑にさらされているほど大きく、はっきりと神経の病の気質（psychopathic）をもつなら、考えうるいちばん大きい。高い感情と低い感情、役に立つ衝動と誤る衝動は、はじめは私たちの中で比較的な混沌である。それらは終わりには、正しい従い合いのうちにある、安定したはたらきの仕組みを作らなければならない。秩序をつくり、もがく時期には、不幸がつきまといやすい。
+さて、私たちの誰においても、どんな成り立ちの人であれ、性格のふつうの育ちは、主に、内なる自己をまっすぐにし、一つにまとめていくことにある。その度合いは、私たちが激しく、感じやすく、さまざまな誘惑にさらされているほど大きく、はっきりと神経の病の気質（psychopathic）をもつなら、考えうるいちばん大きい。高い感情と低い感情、役に立つ衝動と誤る衝動は、はじめは私たちの中で比較的な混沌である。それらは終わりには、正しい上下の順に収まった、安定したはたらきの仕組みを作らなければならない。秩序をつくり、もがく時期には、不幸がつきまといやすい。
 
 訳注：第 8 講「分かれた自己と、その一つになる過程（The Divided Self, and the Process of Its Unification）」。psychopathic は、当時の語で、神経の不安定な気質を広く指す。今の「サイコパス」の意味ではない。
 
@@ -57,7 +57,7 @@
 
 > It is that our normal waking consciousness, rational consciousness as we call it, is but one special type of consciousness, whilst all about it, parted from it by the filmiest of screens, there lie potential forms of consciousness entirely different.
 
-それは、ふだん目覚めている私たちの意識、私たちが理性の意識と呼ぶものは、意識の一つの特別な型にすぎず、そのまわりには、ごく薄い幕で隔てられて、まったく違う意識の形がありうる、ということである。
+それは、ふだん目覚めている私たちの意識、私たちが理性の意識と呼ぶものは、意識の一つの特別な型にすぎず、そのまわりには、ごく薄い幕で隔てられて、まったく違う意識の形が潜んでいる、ということである。
 
 訳注：亜酸化窒素（笑気）で自分が経験したことから、ジェームズが得たという結論の段。
 
@@ -65,7 +65,7 @@
 
 > This overcoming of all the usual barriers between the individual and the Absolute is the great mystic achievement. In mystic states we both become one with the Absolute and we become aware of our oneness.
 
-個人と絶対者（the Absolute）のあいだのふだんの隔てをすべて越えることが、神秘の大きな達成である。神秘の状態で、私たちは絶対者と一つになり、かつ、自分たちが一つであることに気づく。
+個人と絶対者（the Absolute）のあいだのふだんの隔てをすべて越えることが、神秘の大きな達成である。神秘の状態で、私たちは絶対者と一つになり、かつ、絶対者と一つであることに気づく。
 
 ### 文9　p.422–423
 

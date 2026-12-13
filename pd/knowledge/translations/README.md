@@ -484,10 +484,10 @@ pjdhiro が 2026-11-17 に、案のページのボタンで選んだ形（`docs/
 |---|---|---|
 | mechanical action of heat | 熱の力学的作用 | |
 | molecular vortices / atmosphere (of the atom) / nucleus | 分子渦／（原子の）大気／核 | |
-| vis viva | 活力 | 今の運動エネルギーに当たる |
+| vis viva | 活力 | 今の運動エネルギーに当たる。ランキンは重さの単位あたり v²/2g と書く |
 | real specific heat / apparent specific heat | 真の比熱／見かけの比熱 | 真の比熱の記号は黒体文字の k（𝔨） |
 | latent heat / total heat / constituent heat | 潜熱／全熱／構成熱 | |
-| expansive power / mechanical power | 膨張の動力／力学的な動力 | |
+| expansive power / mechanical power | 膨張の動力／力学的な動力 | 今の仕事（仕事の量）に当たる。時間あたりの仕事率ではない |
 | superficial-atomic elasticity | 原子表面の弾性 | |
 | absolute zero of heat / of temperature | 熱の絶対零度／温度の絶対零度 | |
 | perfect gas / imperfect gas / permanent gases | 完全気体／不完全気体／永久気体 | |

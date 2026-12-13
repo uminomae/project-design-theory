@@ -39,7 +39,7 @@
 
 > So our self-feeling in this world depends entirely on what we back ourselves to be and do. It is determined by the ratio of our actualities to our supposed potentialities; a fraction of which our pretensions are the denominator and the numerator our success: thus, Self-esteem = Success / Pretensions. Such a fraction may be increased [p.311] as well by diminishing the denominator as by increasing the numerator.
 
-だから、この世での私たちの自分についての感情（self-feeling）は、自分が何であり何をすると自分に賭けているかに、まったくかかっている。それは、私たちにできていることと、できるはずだと思っていることとの比で決まる。求め（pretensions）を分母に、成功を分子にした分数である。すなわち、自尊（Self-esteem）＝成功／求め。この分数は、分子を増やすのと同じように、分母を減らしても [p.311] 大きくなる。
+だから、この世での私たちの自分についての感情（self-feeling）は、自分が何であり何をすると自分に賭けているかに、まったくかかっている。それは、私たちにできていることと、できるはずだと思っていることとの比で決まる。求め（pretensions）を分母に、成功を分子にした分数である。すなわち、自尊（Self-esteem）＝成功／求め。この分数は大きくできる。[p.311] 分子を増やすことによってと同じように、分母を減らすことによっても。
 
 ### 文6　p.311
 
@@ -76,7 +76,7 @@
 
 > Each Thought is thus born an owner, and dies owned, transmitting whatever it realized as its Self to its own later proprietor.
 
-こうして、一つ一つの思考は、持ち主として生まれ、持たれて死に、自分の自己として実現したものを、のちの自分の持ち主へ渡していく。
+こうして、一つ一つの思考は、持ち主として生まれ、持たれて死に、自分の自己として捉えていたものを、のちの自分の持ち主へ渡していく。
 
 訳注：この前の段でジェームズは、常識のたとえを置く。同じ焼き印のついた家畜がばらばらにさまよっても、持ち主が来て集めるから群れになる、と常識は言う。ジェームズは、魂のような別の持ち主を立てず、今の思考が、前の思考を受け取って持ち主になる、と答える。
 
@@ -84,7 +84,7 @@
 
 > It appropriates to itself, it is the actual focus of accretion, the hook from which the chain of past selves dangles, planted firmly [p.341] in the Present, which alone passes for real, and thus keeping the chain from being a purely ideal thing. Anon the hook itself will drop into the past with all it carries, and then be treated as an object and appropriated by a new Thought in the new present which will serve as living hook in turn.
 
-思考は自分に引き寄せる。思考は、寄り集まりの実際の焦点であり、過去の自己の鎖が垂れ下がる鉤である。その鉤は、ただ一つ現実として通る今（Present）に、しっかり [p.341] 打ち込まれていて、そうして鎖を、ただ頭の中だけのものにしないでいる。やがて鉤そのものも、ぶら下げたもの全部と一緒に過去へ落ち、対象として扱われ、新しい今の新しい思考に引き受けられる。その思考が、こんどは生きた鉤になる。
+思考は自分に引き寄せる。思考は、寄り集まりの実際の焦点であり、過去の自己の鎖が垂れ下がる鉤である。その鉤はしっかりと打ち込まれている。[p.341] 打ち込まれた先は、ただ一つ現実として通る今（Present）で、そうして鉤は鎖を、ただ頭の中だけのものにしないでいる。やがて鉤そのものも、ぶら下げたもの全部と一緒に過去へ落ち、対象として扱われ、新しい今の新しい思考に引き受けられる。その思考が、こんどは生きた鉤になる。
 
 ### 文13　p.341
 
@@ -104,7 +104,7 @@
 
 me のこうした変化は、I によって、あるいは外から見る人によって認められ、重いこともあれば軽いこともある。
 
-訳注：節「自己の変容（The Mutations of the Self）」の頭。ジェームズは変化を、記憶の変化と、今の体と精神の自己の変化の二つに分け（p.373）、例として、二か月のあいだ別の名で暮らし、その間を何も覚えていなかったアンセル・ボーンの事例を、本人の許しを得て書く（pp.391–392）。
+訳注：節「自己の変容（The Mutations of the Self）」に入る直前の文。ジェームズは変化を、記憶の変化と、今の体と精神の自己の変化の二つに分け（p.373）、例として、二か月のあいだ別の名で暮らし、その間を何も覚えていなかったアンセル・ボーンの事例を、本人の許しを得て書く（pp.391–392）。
 
 ### 文16　p.400
 

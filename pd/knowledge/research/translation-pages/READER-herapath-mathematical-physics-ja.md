@@ -2,7 +2,7 @@
 
 <p class="reader-summary__title">概要</p>
 
-<p class="reader-lead"><span class="reader-lead__label">これは何か</span>ジョン・ヘラパス（John Herapath）が 1847 年に出した『Mathematical Physics（数理物理学）』第 1 巻から、気体の運動論の所を、段ごとに日本語に訳したページです。ヘラパスはここで、気体を、器の中で四方へ動き回り、互いにぶつかり、器の壁を打つ小さな粒子の集まりと見ます。その衝突の積み重ねが気体の弾性（圧力）になり、粒子の内部運動が熱で、その度合いが温度だ、と置きます。そこから、定義と命題を重ねて、気体の膨張と収縮の法則、絶対的な寒さ（今の絶対零度に当たる）、粒子の数と質量と速さの関係を導きます。パースは「進化的な愛」（1893）の ¶20 で、ヘラパスが 1847 年にこの本で気体の運動論の輪郭を描いていた、と書きます。</p>
+<p class="reader-lead"><span class="reader-lead__label">これは何か</span>ジョン・ヘラパス（John Herapath）が 1847 年に出した『Mathematical Physics（数理物理学）』第 1 巻から、気体の運動論の所を、段ごとに日本語に訳したページです。ヘラパスはここで、気体を、器の中で四方へ動き回り、互いにぶつかり、器の壁を打つ小さな粒子の集まりと見ます。その衝突の積み重ねが気体の弾性（圧力）になり、物体の中で粒子が行き来する運動（内部運動）が熱で、その度合いが温度だ、と置きます。そこから、定義と命題を重ねて、気体の膨張と収縮の法則、絶対的な寒さ（今の絶対零度に当たる）、粒子の数と質量と速さの関係を導きます。パースは「進化的な愛」（1893）の ¶20 で、ヘラパスが 1847 年にこの本で気体の運動論の輪郭を描いていた、と書きます。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">原典と訳</span>
 原典は John Herapath, <i>Mathematical Physics; or the Mathematical Principles of Natural Philosophy</i>, vol. 1, London: Whittaker and Co., and Herapath’s Railway Journal Office, 1847 です。原文は、ハーバード大学図書館の写しの走査（<a href="https://books.google.com/books?id=nH0tAAAAYAAJ">Google Books</a>）の頁の画像から起こしたものを載せています。<b>訳は Claude（AI）によるもので、人の校閲はまだです。</b>誤訳がありえます。引用や論拠には原文を使ってください。

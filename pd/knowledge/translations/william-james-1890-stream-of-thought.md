@@ -11,7 +11,7 @@
 
 > 1) Every thought tends to be part of a personal consciousness. 2) Within each personal consciousness thought is always changing. 3) Within each personal consciousness thought is sensibly continuous. 4) It always appears to deal with objects independent of itself. 5) It is interested in some parts of these objects to the exclusion of others, and welcomes or rejects — chooses from among them, in a word — all the while.
 
-1）どの思考も、ある人の意識（personal consciousness）の一部になろうとする。2）人の意識の中で、思考はいつも変わっている。3）人の意識の中で、思考は感じとして続いている。4）思考は、いつも、自分とは別の対象を扱っているように見える。5）思考は、その対象のある部分に関心を持ってほかを除き、絶えず迎え入れたり退けたり、一言でいえば、その中から選んでいる。
+1）どの思考も、ある人の意識（personal consciousness）の一部をなす傾向がある。2）人の意識の中で、思考はいつも変わっている。3）人の意識の中で、思考は感じとして続いている。4）思考は、いつも、自分から独立した対象を扱っているように見える。5）思考は、その対象のある部分に関心を持ってほかを除き、絶えず迎え入れたり退けたり、一言でいえば、その中から選んでいる。
 
 訳注：章の頭に置かれた、思考の五つの性格。章はこの五つを順に扱う。
 

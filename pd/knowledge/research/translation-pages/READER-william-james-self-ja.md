@@ -2,10 +2,10 @@
 
 <p class="reader-summary__title">概要</p>
 
-<p class="reader-lead"><span class="reader-lead__label">これは何か</span>米国の哲学者・心理学者ウィリアム・ジェームズ（William James・1842–1910）が、自己と意識について書いた原典を、読む順に並べたページです。ジェームズは、自分の自己の全体を、知る側の I と、知られる側の Me の二つの面に見分けました。そして、その二つを別々のものとは呼ばず、見分けたその時にも同じものだ、と書きました。I をつかまえて置ける「もの」とせず、流れていく思考そのものに置いたことでも知られています。このページは、どの本のどこを開けばその文が読めるかを、一行ずつ示します。各行の下に、鍵になる文の原文と、日本語の訳を並べました。I と me の区別を体で感じた体験から、ここの文に辿り着いた記録は、「[ジェームズに辿り着くまで](../reader/to-james.html)」にあります。</p>
+<p class="reader-lead"><span class="reader-lead__label">これは何か</span>米国の哲学者・心理学者ウィリアム・ジェームズ（William James・1842–1910）が、自己と意識について書いた原典を、読む順に並べたページです。ジェームズは、自分の自己の全体を、知る側の I と、知られる側の Me の二つの面に見分けました。そして、その二つを別々のものとは呼ばず、見分けるその時にも I と me は同じだという常識の言い分を、始めから術語で崩してはならない、と書きました。I をつかまえて置ける「もの」とせず、流れていく思考そのものに置いたことでも知られています。このページは、どの本のどこを開けばその文が読めるかを、一行ずつ示します。各行の下に、鍵になる文の原文と、日本語の訳を並べました。I と me の区別を体で感じた体験から、ここの文に辿り着いた記録は、「<a href="../reader/to-james.html">ジェームズに辿り着くまで</a>」にあります。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">原典と訳</span>
-原典は四つです。『心理学（短縮版）』（1892）、『心理学原理』（1890）の第 9 章と第 10 章、『宗教的経験の諸相』（1902）、論文「「意識」は存在するか」（1904）。どれもパブリックドメインで、Internet Archive の走査と、York 大学の古典の全文（Classics in the History of Psychology）で読めます。鍵の文は、走査の頁と照らして起こしました。<b>訳は Claude（AI）によるもので、人の校閲はまだです。</b>誤訳がありうるので、引用や論拠には原文を使ってください。
+原典は四つです。『心理学（短縮版）』（1892）、『心理学原理』（1890）の第 9 章と第 10 章、『宗教的経験の諸相』（1902）、論文「「意識」は存在するか」（1904）。どれもパブリックドメインで、Internet Archive の走査で読めます。『心理学原理』の二つの章と 1904 年の論文は、York 大学の古典の全文（Classics in the History of Psychology）でも読めます。鍵の文は、走査の頁と照らして起こしました。<b>訳は Claude（AI）によるもので、人の校閲はまだです。</b>誤訳がありうるので、引用や論拠には原文を使ってください。
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">読む順</span>
@@ -17,7 +17,7 @@
 | 1 | 『心理学（短縮版）』1892 第 12 章「The Self」 | [Internet Archive の p.176](https://archive.org/details/b21293648/page/176/mode/1up) | I と Me を名づけた一段。短く、入口にいちばん良い |
 | 2 | 『心理学原理』1890 第 10 章「The Consciousness of Self」 | [Classics in the History of Psychology の第 10 章](http://psychclassics.yorku.ca/James/Principles/prin10.htm)（頁の印つき）・[Internet Archive の p.291](https://archive.org/details/theprinciplesofp01jameuoft/page/291/mode/1up) | Me の中身（物の自己・社会の自己・精神の自己）、I（純粋自我）、同一性の感じ（温かさと親しさ）、自己の変容、章のまとめ |
 | 3 | 『心理学原理』1890 第 9 章「The Stream of Thought」 | [Classics in the History of Psychology の第 9 章](http://psychclassics.yorku.ca/James/Principles/prin9.htm)・[Internet Archive の p.224](https://archive.org/details/theprinciplesofp01jameuoft/page/224/mode/1up) | 思考の五つの性格、意識の流れ、名前を思い出せない時の隙間、縁（fringe） |
-| 4 | 『宗教的経験の諸相』1902 | [Internet Archive](https://archive.org/details/cu31924006651610/page/22/mode/1up)（第 1 講 p.22 から） | 異常は心の要素を切り離して見せる、分かれた自己、意識の縁、神秘の状態の四つのしるし、より広い自己 |
+| 4 | 『宗教的経験の諸相』1902 | [Internet Archive](https://archive.org/details/cu31924006651610/page/22/mode/1up)（第 1 講 p.22 から） | 精神の病の状態は心の要素を切り離して見せる、分かれた自己、意識の縁、神秘の状態の四つのしるし、より広い自己 |
 | 5 | 「「意識」は存在するか」1904 | [Internet Archive の初出の誌面](https://archive.org/details/jstor-2011942/mode/1up)・[Classics in the History of Psychology](http://psychclassics.yorku.ca/James/consciousness.htm) | 意識は「もの」でなく「はたらき」（知ること）。純粋経験 |
 | 6 | その後の研究 | [スタンフォード哲学百科事典の項](https://plato.stanford.edu/entries/self-consciousness-phenomenological/) §2・§4、[Guillot 2017](https://doi.org/10.1007/s13164-016-0313-4) | ジェームズの「経験はみな人のもの」「温かさと親しさ」が、今の自己意識の議論の出発点として引かれている |
 
@@ -76,7 +76,7 @@
 
 開く所：『The Varieties of Religious Experience』（New York, London: Longmans, Green, 1902）。頁の画像は [Internet Archive](https://archive.org/details/cu31924006651610/page/22/mode/1up)。第 1 講 p.22、第 8 講 p.170、第 10 講 p.232、第 16・17 講 pp.379–429（神秘主義）、第 20 講 p.515。
 
-エディンバラ大学のギフォード講義（1901–1902）をまとめた本です。ジェームズは、宗教の教えでなく、宗教を経験する人の心の側を、手記や証言を集めて調べます。異常な状態は心の要素を切り離して見せる、という見方から始め、分かれた自己が一つになる過程、意識の場の縁、神秘の状態のしるしを書き、結論で、意識している人は、より広い自己と続いている、と置きます。
+エディンバラ大学のギフォード講義（1901–1902）をまとめた本です。ジェームズは、宗教の教えでなく、宗教を経験する人の心の側を、手記や証言を集めて調べます。精神の病の状態は心の要素を切り離して見せる、という見方から始め、分かれた自己が一つになる過程、意識の場の縁、神秘の状態のしるしを書き、結論で、意識している人は、より広い自己と続いている、と置きます。
 
 <!--JA-TEXT:../../translations/william-james-1902-varieties-of-religious-experience.md-->
 

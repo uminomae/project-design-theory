@@ -123,6 +123,15 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.027"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.041",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "base_version": "1.027"
       }
     ],
     "capacity-after-ai.html": [
@@ -825,6 +834,13 @@
         "date": "2026-12-03",
         "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
         "version": "1.021"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.031",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "love-trajectory.html": [
@@ -1299,6 +1315,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "rankine-mechanical-action-of-heat-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.010",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "reading-directions.html": [
       {
         "kind": "ai",
@@ -1420,6 +1445,15 @@
         "date": "2026-12-13",
         "commit": "19c4a958d8f35390a46355dc39bd048bd109ec87",
         "version": "1.020",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "shelf-translations.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.033",
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
@@ -1592,6 +1626,15 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.003"
+      }
+    ],
+    "william-james-self-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.008",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "zen-circle-hs.html": [
