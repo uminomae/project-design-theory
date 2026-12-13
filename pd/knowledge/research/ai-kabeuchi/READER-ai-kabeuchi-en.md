@@ -61,7 +61,7 @@ So that this can be left to the reader, the sources carry links to the originals
 
 <!--OPEN-->
 
-<a id="kb-miss"></a>Even if 60 percent is enough, what misses is not left alone. Here are three ways of handling it, cut out from how this site is made.
+<a id="kb-miss"></a>Here are three ways of handling it, cut out from how this site is made.
 
 ### Cut back against the originals
 
