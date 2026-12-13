@@ -22,4 +22,8 @@
 3. 「インデックス登録をリクエスト」を押す。一日に頼める数には上限があるので、新しく出したページと、大きく直したページに絞る。
 4. 結果（登録済み・リクエスト済み・エラー）を、そのページの付箋か報告に書く。
 
-2026-12-13 の時点で、URL 検査は「参照元サイトマップが検出されませんでした」と出る。`project-design-theory/sitemap.xml` をプロパティに出すか（サイトマップの追加）は設定の変更なので、pjdhiro が決める。
+## sitemap
+
+プロパティ `https://uminomae.github.io/` に、このサイトの sitemap を四つ送ってある（2026-12-13。pjdhiro が決めた）：`project-design-theory/sitemap.xml`・`project-design-theory/cs/sitemap.xml`・`…/ks/sitemap.xml`・`…/as/sitemap.xml`。sitemap を足すのは、新しい場所が sitemap を持ったときだけ。
+
+送った直後の状態は、どれも「取得できませんでした」だった。ファイルは 200・application/xml で返り、XML として読める（pd は 184 件）。`/pjdhiro/sitemap.xml` は 2025-01-13 から同じ表示のまま。次に Search Console を開いたときに状態を見て、まだ取れていなければ報告する。
