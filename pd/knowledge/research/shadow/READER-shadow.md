@@ -83,6 +83,11 @@
 
 1928 年の英訳には、「アニマとアニムス」の章があります。外で強い役を演じるほど、内ではアニマが育つ、アニマはペルソナと逆の働きだから、と書いています（pp.210–211）。アニムスも、アニマと同じように、嫉妬深い恋人のようにふるまう、とも書いています（p.227）。章の終わり近くでは、アニマ（とアニムス）は、自分で動く働きのまとまりで、育っていないために人格の座を奪ってきた、と書いています。意識に上げることで、無意識へ渡る橋ができる、という見方です（p.231）。
 
+<aside id="sh-listen-1" class="reader-listening glow-card" aria-labelledby="sh-listen-1-title">
+  <h3 id="sh-listen-1-title" class="reader-listening__title">あわせて聴きたい</h3>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/2j1r3ubqqxuoTFaPVnTV1j" title="Spotifyで聴く ReoNa「ANIMA」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+</aside>
+
 ## シャドーの陰に隠れる細かな事柄
 
 <!--CP:shadow-details-->
