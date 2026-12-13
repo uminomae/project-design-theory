@@ -436,6 +436,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "fear-stages-personality.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.026",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "forgiveness-salvation.html": [
       {
         "kind": "ai",
@@ -487,6 +496,15 @@
         "date": "2026-12-14",
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "heart-sutra.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.006",
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
@@ -783,6 +801,15 @@
         "version": "1.012"
       }
     ],
+    "mandeville-grumbling-hive-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.010",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "mansel-limits-of-religious-thought-ja.html": [
       {
         "kind": "ai",
@@ -1031,6 +1058,15 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.008"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.019",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "base_version": "1.008"
       }
     ],
     "project-management.html": [
@@ -1167,6 +1203,15 @@
         "date": "2026-12-01",
         "commit": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
         "version": "1.007"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.018",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
+        "base_version": "1.007"
       }
     ],
     "self-other-boundary.html": [
@@ -1194,6 +1239,13 @@
         "date": "2026-12-03",
         "commit": "abb85d93759ab938cb27c1b4a42117d59d023264",
         "version": "1.023"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.047",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "shelf-ai-society.html": [

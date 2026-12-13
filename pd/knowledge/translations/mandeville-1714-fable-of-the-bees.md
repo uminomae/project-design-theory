@@ -33,7 +33,8 @@
 
 > Vast Numbers throng'd the fruitful Hive; / Yet those vast Numbers made 'em thrive; / Millions endeavouring to supply / Each other's Lust and Vanity; / [p.3] Whilst other Millions were employ'd, / To see their Handy-works destroy'd; / They furnish'd half the Universe; / Yet had more Work than Labourers. / Some with vast Stocks, and little Pains / Jump'd into Business of great Gains; / And some were damn'd to Sythes and Spades, / And all those hard laborious Trades; / Where willing Wretches daily sweat, / And wear out Strength and Limbs to eat:
 
-実り豊かな巣には、おびただしい数がひしめいていた。 / それでも、そのおびただしい数が巣を栄えさせた。 / 何百万もが、互いの / 情欲と虚栄を満たそうと励み、 / [p.3] また別の何百万もが、 / 自分たちの手仕事が壊されるのを見るために雇われていた。 / 彼らは世界の半分に品を納め、 / それでも働き手より仕事の方が多かった。 / 大きな元手を持つ者は、ほとんど苦労もなく / 大もうけの商売に飛び込み、 / ある者は大鎌と鋤に縛りつけられ、 / あらゆるきつい骨折り仕事に就いた。 / そこでは、すすんで働く哀れな者たちが日々汗を流し、 / 食うために力と手足をすり減らす。
+実り豊かな巣には、おびただしい数がひしめいていた。 / それでも、そのおびただしい数が巣を栄えさせた。 / 何百万もが、互いの / 情欲と虚栄を満たそうと励み、 / [p.3] また別の何百万もが、 / 先の者たちの手仕事を使ってすり減らす役に就いていた。 / 彼らは世界の半分に品を納め、 / それでも働き手より仕事の方が多かった。 / 大きな元手を持つ者は、ほとんど苦労もなく / 大もうけの商売に飛び込み、 / ある者は大鎌と鋤に縛りつけられ、 / あらゆるきつい骨折り仕事に就いた。 / そこでは、すすんで働く哀れな者たちが日々汗を流し、 / 食うために力と手足をすり減らす。
+訳注：To see their Handy-works destroy'd の their は、先の何百万（作り手）を指すと読んだ。後の版の注釈（G）でマンデヴィルはこの二行を引き、怠け者や放蕩者も、勤勉な者が作る物を着て、すり減らしている、と説く。
 
 ### ¶5　p.3
 
@@ -55,7 +56,7 @@
 
 > Physicians valu'd Fame and Wealth / Above the drooping Patient's Health, / Or their own Skill: The greatest Part / Study'd, instead of Rules of Art, / Grave pensive Looks, and dull Behaviour, / To gain th'Apothecary's Favour; / The Praise of Mid-wives, Priests and all, / That serv'd at Birth or Funeral. / To bear with th'ever-talking Tribe, / And hear my Lady's Aunt prescribe; / With formal Smile, and kind How d'ye, / To fawn on all the Family; / [p.5] And, which of all the greatest Curse is, / T' endure th' Impertinence of Nurses.
 
-医者たちは、名声と富を / 弱っていく患者の健康より重んじ、 / 自分の腕前よりも重んじた。大半は / 医術の法則を学ぶかわりに、 / もっともらしい思案顔と、重々しいふるまいを学んだ。 / 薬屋のひいきを得るため、 / 産婆や司祭や、お産や葬式に仕える / すべての人の褒め言葉を得るため。 / しゃべり通しの連中をがまんし、 / 奥様の叔母上が薬を指図するのを聞くため。 / 型どおりの笑みと、親身な「ご機嫌いかが」で / 一家の誰にでも取り入るため。 / [p.5] そして何より一番の災いは、 / 付き添いの女たちの差し出口に耐えること。
+医者たちは、名声と富を / 弱っていく患者の健康より重んじ、 / 自分の腕前よりも重んじた。大半は / 医術の法則を学ぶかわりに、 / もっともらしい思案顔と、重々しいふるまいを学んだ。 / 薬屋のひいきを得るため、 / 産婆や司祭や、お産や葬式に仕える / すべての人の褒め言葉を得るため。 / しゃべり通しの連中をがまんし、 / 奥様の叔母上が薬を指図するのを聞くことも学んだ。 / 型どおりの笑みと、親身な「ご機嫌いかが」で / 一家の誰にでも取り入ることも。 / [p.5] そして何より一番の災いは、 / 付き添いの女たちの差し出口に耐えること。
 訳注：Nurses は病人の世話をする付き添い女。乳母も含みうる。
 
 ### ¶8　p.5
@@ -152,7 +153,7 @@
 
 > The very Moment it departs, / And Honesty fills all their Hearts; / There shews 'em like th'Instructive Tree, / Those Crimes which they're asham'd to see; / Which now in Silence they confess, / By blushing at their Ugliness; / Like Children, that would hide their Faults, / And by their Colour own their Thoughts; / Imag'ning, when they're look'd upon, / That others see what they have done,
 
-不正が去ったまさにその瞬間、 / 正直（Honesty）が彼らの心をすっかり満たす。 / 正直は、あの教えの木のように、 / 見るのも恥ずかしい罪を彼らに見せる。 / 彼らはいま、黙ってそれを認める。 / 自分の醜さに顔を赤らめることで。 / 過ちを隠そうとしながら、 / 顔の色で思いを白状してしまう子どものように。 / 人に見られると、 / 自分のしたことを見透かされていると思い込んで。
+不正が去ったまさにその瞬間、 / 正直（Honesty）が彼らの心をすっかり満たす。 / 正直は、あの教えの木のように、 / 見るのも恥ずかしい罪を彼らに見せる。 / 彼らはいま、黙ってそれを認める。 / その醜さに顔を赤らめることで。 / 過ちを隠そうとしながら、 / 顔の色で思いを白状してしまう子どものように。 / 人に見られると、 / 自分のしたことを見透かされていると思い込んで。
 訳注：th'Instructive Tree は、食べると善悪を知る楽園の木（創世記 2–3 章）。その実を食べたアダムとイブは自分の裸を恥じた。
 
 ### ¶21　p.11–12
@@ -188,15 +189,16 @@
 
 > Among the King's great Ministers, / And all th'inferior Officers / The Change was great; (P) for frugally / They now liv'd on their Salary, / That a poor Bee should ten times come / To ask his Due, a trifling Sum, / And by some well hir'd Clerk be made, / To give a Crown, or ne'er be paid; / Would now be call'd a downright Cheat, / Tho' formerly a Perquisite. / All Places, manag'd first by Three, / Who watch'd each others Knavery, / And often for a Fellow-feeling, / Promoted one another's stealing, / [p.15] Are happily supply'd by One, / By which some thousands more are gone.
 
-王の大臣たちのあいだでも、 / 下の役人みなのあいだでも、 / 変わりようは大きかった。(P) いまや彼らは / 倹約して給料だけで暮らしたのだから。 / 貧しい蜂が、わずかな額の / 自分の取り分を求めて十度も足を運び、 / たっぷり雇われた書記に / 一クラウン出さされるか、さもなくば決して払ってもらえない—— / そんなことは、前は「役得」だったが、 / いまでは、まぎれもない詐欺と呼ばれるだろう。 / はじめは三人で切り盛りしていた役職は、 / 互いのならず者ぶりを見張り、 / しばしば同病相憐れんで / 互いの盗みに手を貸していたが、 / [p.15] めでたくも一人で足りるようになった。 / そのおかげで、さらに何千もがいなくなった。
+王の大臣たちのあいだでも、 / 下の役人みなのあいだでも、 / 変わりようは大きかった。(P) いまや彼らは / 倹約して給料だけで暮らしたのだから。 / 貧しい蜂が、わずかな額の / 自分の取り分を求めて十度も足を運び、 / 給金をたっぷり受けている書記に / 一クラウン出さされるか、さもなくば決して払ってもらえない—— / そんなことは、前は「役得」だったが、 / いまでは、まぎれもない詐欺と呼ばれるだろう。 / はじめは三人で切り盛りしていた役職は、 / 互いのならず者ぶりを見張り、 / しばしば利害を同じくして / 互いの盗みに手を貸していたが、 / [p.15] めでたくも一人で足りるようになった。 / そのおかげで、さらに何千もがいなくなった。
 訳注：Crown は 5 シリングの銀貨。
+訳注：Fellow-feeling は「同情」のほか、「利害を共にすること」も言う。ここは後の意味で読んだ。
 
 ### ¶26　p.15
 
 > (Q) No Honour now could be content, / To live and owe for what was spent. / Liv'ries in Broker's Shops are hung, / They part with Coaches for a song; / Sell stately Horses by whole sets; / And Country-Houses to pay Debts.
 
-(Q) 爵位のある者も、いまでは、 / 使った分を借りにしたまま暮らすことに甘んじられなくなった。 / 召使いのお仕着せは古物屋の店に吊るされ、 / 馬車は二束三文で手放され、 / 立派な馬は組ごと売られ、 / 借金を払うために田舎の屋敷も売られる。
-訳注：Honour は「名誉」と、閣下と呼ばれる「爵位のある人」を掛ける。
+(Q) 名誉ある方々（Honour）も、いまでは、 / 使った分を借りにしたまま暮らすことに甘んじられなくなった。 / 召使いのお仕着せは古物屋の店に吊るされ、 / 馬車は二束三文で手放され、 / 立派な馬は組ごと売られ、 / 借金を払うために田舎の屋敷も売られる。
+訳注：Honour は「名誉」と、閣下と呼ばれる「爵位のある人」を掛ける。注釈（Q）は、名誉を、人を務めと約束に縛っておく原理とし、それは身分の高い人にだけ見られ、貴族の子は生まれつき持つ、と皮肉る。
 
 ### ¶27　p.15
 
@@ -254,7 +256,7 @@
 
 > The Moral. / *Then leave Complaints: Fools only strive* / (T) *To make a Great an honest Hive.* / (V) *T'enjoy the World's Conveniencies, / Be fam'd in War, yet live in Ease / Without great Vices, is a vain* / Eutopia *seated in the Brain. / Fraud, Luxury and Pride must live, / Whilst we the Benefits receive. / Hunger's a dreadful Plague, no doubt, / Yet who digests or thrives without? / Do we not owe the Growth of Wine / To the dry shabby crooked Vine? / Which, whilst its shutes neglected stood, / Choak'd other Plants, and ran to Wood; / But blest us with its noble Fruit, / As soon as it was ty'd and cut: / So Vice is beneficial found, / When its by Justice lopt and bound;* / [p.20] *Nay, where their People would be great, / As necessary to the State, / As Hunger is to make 'em eat. / Bare Vertue can't make Nations live / In Splendour, they, that would revive / A Golden Age, must be as free, / For Acorns, as for Honesty.*
 
-教訓 / ならば不平はやめよ。愚か者だけが / (T) 偉大な巣を正直な巣にしようと骨を折る。 / (V) 世の便利さを楽しみ、 / 戦争で名を上げ、それでいて安楽に暮らすことを、 / 大きな悪徳（Vices）無しに望むのは、 / 頭の中にだけあるむなしいユートピア。 / 不正（Fraud）・奢侈（Luxury）・自尊心（Pride）は生きていなければならない。 / 私たちがその恩恵を受けているあいだは。 / 飢えは恐ろしい災いに違いない。 / だが、飢え無しに、誰が消化し、育つというのか。 / ぶどう酒が育つのは、 / 乾いて、みすぼらしく、ねじれたぶどうの木のおかげではないか。 / その木は、若枝を放っておかれているあいだは、 / ほかの草木を締めつけ、枝ばかり伸ばしたが、 / 縛られ、刈り込まれるとすぐに、 / その高貴な実で私たちを恵んだ。 / そのように、悪徳（Vice）も、 / 正義によって枝を落とされ縛られるとき、役に立つと分かる。 / [p.20] いや、民が偉大であろうとするところでは、 / 悪徳は国にとって、 / 飢えが人に物を食べさせるのと同じほど必要なのだ。 / ただの美徳（Vertue）では、国々を / 栄華のうちに生かすことはできない。黄金時代を / よみがえらせたい者は、 / 正直（Honesty）にも、どんぐりにも、同じく甘んじなければならない。
+教訓 / ならば不平はやめよ。愚か者だけが / (T) 偉大な巣を正直な巣にしようと骨を折る。 / (V) 世の便利さを楽しみ、 / 戦争で名を上げ、それでいて安楽に暮らすことを、 / 大きな悪徳（Vices）無しに望むのは、 / 頭の中にだけあるむなしいユートピア。 / 不正（Fraud）・奢侈（Luxury）・自尊心（Pride）は生きていなければならない。 / 私たちがその恩恵を受けているあいだは。 / 飢えは恐ろしい災いに違いない。 / だが、飢え無しに、誰が消化し、育つというのか。 / ぶどう酒が採れるのは、 / 乾いて、みすぼらしく、ねじれたぶどうの木のおかげではないか。 / その木は、若枝を放っておかれているあいだは、 / ほかの草木を締めつけ、枝ばかり伸ばしたが、 / 縛られ、刈り込まれるとすぐに、 / その高貴な実で私たちを恵んだ。 / そのように、悪徳（Vice）も、 / 正義によって枝を落とされ縛られるとき、役に立つと分かる。 / [p.20] いや、民が偉大であろうとするところでは、 / 悪徳は国にとって、 / 飢えが人に物を食べさせるのと同じほど必要なのだ。 / ただの美徳（Vertue）では、国々を / 栄華のうちに生かすことはできない。黄金時代を / よみがえらせたい者は、 / 正直（Honesty）にも、どんぐりにも、同じく甘んじなければならない。
 訳注：「The Moral.」の本文は、誌面では全体が斜体で、Eutopia だけが立体（小型大文字）。p.20 の後に「FINIS」があるが、段には入れなかった。
 訳注：綴りは Eutopia。「良い所」（eu-topia）と「どこにも無い所」（ou-topia＝ユートピア）を掛けると読める。
 訳注：1705 年の小冊子は dry, crooked, shabby Vine・his Noble Fruit・When it's by Justice。1714 年版は dry shabby crooked Vine・its noble Fruit・When its。

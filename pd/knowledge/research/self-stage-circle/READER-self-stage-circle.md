@@ -67,7 +67,7 @@ pjdhiro は、Falling と Doing の違いを、問いの形で置いています
 </a>
 </div>
 
-段階の記述は、クック＝グロイター（2013 年）から取っています（出典は「図のデータ」の章の終わり）。
+段階の記述は、クック＝グロイター（2013 年）から取っています（出典は「図のデータ」の章の終わり）。著者は、5/6 と 6 は当てはまる人が少なく、文章完成法の答えから組み立てたので、自律的（5）までより記述が暫定的だとしています（p.74）。
 
 - 横の軸は、左が自分、右が自分以外です。縦の軸は、上が「認知しづらい」「内側」「小さい」、下が「認知しやすい」「外側」「大きい」です。
 - 円の周りの語（深層心理・観る私・思考、感情・身体・皮膚、爪、髪・他者、身近な世界・原子・素粒子）は、軸を説明するための補足の語です。
@@ -103,7 +103,7 @@ pjdhiro は、Falling と Doing の違いを、問いの形で置いています
 
 自己の帯の形と、同一化する相手・持つこと・前の段階を含むことの線は、次の記述から描きました：混ざり分かれていない自己（1・p.22）／内の本当の自己と外の自己の二面（2/3・p.25）／仲間との境目が混ざる（3・p.30）／いくつもの声（4/5・p.58）／流れるような自己の見方（5/6・p.76）／当事者の間のはっきりした境目（4・p.46）／系の一部として結び合う（5・p.63）／開いた境目と、ほかのすべての生き物との同一化（6・p.87、p.89）／同一化の相手が段階で移ること（p.16）／所有を言う（2・p.23）／持っている物の世界（2/3・p.25）／物と地位のしるし（3・p.32）／所有しない愛（5・p.69）／後の段階が前の段階を部分として含む（p.8）。
 
-「主な関心」の語は、各段階の関心（preoccupation）などの記述から取りました：生存（1・p.22）／欲求の充足（2・p.22）／支配と優位（2/3・p.27）／所属（3・p.34）／人と違うこと（3/4・p.35）／目標の達成（4・p.49）／今を感じること（4/5・p.61）／自己実現（5・p.72）／理性と言葉の限界（5/6・p.85）／力まずに経験を受け取る（6・p.86。6 は、関心の対象の記述もありますが、ここでは経験への姿勢の記述から取りました）。
+「主な関心」の語は、各段階の関心（preoccupation）などの記述から取りました：生存（1・p.22。他者を生きるための源とする記述から）／欲求の充足（2・p.22）／支配と優位（2/3・p.27）／所属（3・p.34）／人と違うこと（3/4・p.35）／目標の達成（4・p.49）／今を感じること（4/5・p.61）／自己実現（5・p.72）／理性と言葉の限界（5/6・p.85）／力まずに経験を受け取る（6・p.86。6 は、関心の対象の記述もありますが、ここでは経験への姿勢の記述から取りました）。
 
 </details>
 
@@ -123,6 +123,6 @@ pjdhiro は、Falling と Doing の違いを、問いの形で置いています
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか。人やプロジェクトを動かしているもの（駆動源）が何かを探す読み物</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="mind-state-words.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか</span><span class="reader-linkcard__sub">この図と同じクック＝グロイター 2013 の記述を、段階ごと・面ごとに全部並べた表と、言葉ごとの受け取られ方の表</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか</span><span class="reader-linkcard__sub">この図と同じクック＝グロイター 2013 の記述を、衝動の段階（2）から先について、段階ごと・面ごとに縮めて並べた表と、言葉ごとの受け取られ方の表</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html</span></span>
 </a>
 </div>
