@@ -475,6 +475,21 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 壁打ちのやり方の一例（分類「AI 協働のやり方」の単発の記事・やり方の紹介のページ・2026-12-13）。
+        # 検索の語と読む人の興味に合わせた視点で repo を切り取る。repo にあるものと引いた出典だけで組む
+        ROOT / "knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md",
+        ROOT / "scripts/reader-ai-kabeuchi-template.html",
+        ROOT / "reader/ai-kabeuchi.html",
+        "flow",
+    ),
+    (
+        # 英語版（Claude の訳・2026-12-13）。日本語版を直したら、同じ作業で合わせる
+        ROOT / "knowledge/research/ai-kabeuchi/READER-ai-kabeuchi-en.md",
+        ROOT / "scripts/reader-ai-kabeuchi-en-template.html",
+        ROOT / "reader/ai-kabeuchi-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/reading-directions/READER-reading-directions.md",
         ROOT / "scripts/reader-reading-directions-template.html",
         ROOT / "reader/reading-directions.html",

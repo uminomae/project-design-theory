@@ -2336,6 +2336,14 @@ pjdhiro は、この長い読み物を作りながら、pjdhiro の判断と Cla
 
 言い換えると、プログラミングのテストケースと回帰テストに近いものです。pjdhiro の判断を、期待する出力としてテストケースに書き、Claude が書いたものを、レビューのたびにそれと照らします。前に直した誤りがまたくり返されていないかを見るのが、回帰テストにあたります。くり返した誤りのうち、機械で見分けられるものは、自動の検査に移しています。pjdhiro の言い方では、長いサイトを作りながら、レビューのときの品質テストのようなものを組み立てている、ということになります。
 
+このやり方を、調べること・知ることに AI を使う AI 壁打ちの一例として切り取ったページもあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ai-kabeuchi.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする</span><span class="reader-linkcard__sub">6 割の足場・論文の置き方・外れた所を原典で削り、ずれを書き留めること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html</span></span>
+</a>
+</div>
+
 <details><summary>出典</summary>
 
 <!--REF:計算機科学-->

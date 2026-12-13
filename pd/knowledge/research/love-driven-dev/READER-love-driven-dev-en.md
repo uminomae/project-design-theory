@@ -2800,6 +2800,14 @@ While making this long reader, pjdhiro is collecting the differences between pjd
 
 Put another way, it is close to test cases and regression tests in programming. pjdhiro's judgments are written into test cases as the expected output, and what Claude writes is checked against them at each review. Looking at whether an error corrected before is being repeated corresponds to a regression test. Of the repeated errors, those a machine can detect are moved into automatic checks. In pjdhiro's words, while making a long site, one is building something like a quality test for the time of review.
 
+There is also a page that cuts this way of working out as one example of using AI as a sounding board to research and to come to know things.
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ai-kabeuchi-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking</span><span class="reader-linkcard__sub">The 60 percent scaffolding, how papers are placed, cutting back against the originals, and writing down the gaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html</span></span>
+</a>
+</div>
+
 <details><summary>Sources</summary>
 
 <!--REF:Computer science-->
