@@ -247,7 +247,7 @@ pjdhiro は、出来事を、リソのエニアグラムの 81 の状況と照�
 
 ### <span class="toc-sec"></span>簡易版として — 発達の段階を見る
 
-リソのエニアグラムは、本を手にしないと試せません。そこで、このページでは、クック＝グロイターの成人の発達段階を紹介します。<!--出どころ:発言 2026-12-11-->
+リソのエニアグラムは、本を手にしないと試せません。そこで、このページでは、クック＝グロイターの自我の発達段階を紹介します。<!--出どころ:発言 2026-12-11-->
 
 pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分ける見方も役に立つと見ています。<!--出どころ:発言 2026-12-10-->
 
@@ -256,7 +256,7 @@ pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="developmental-stages.html#ds-threat" data-peek-remote>
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">発達段階とは：段階ごとの、不安と防衛</span><span class="reader-linkcard__sub">発達の段階ごとに、何が脅威に見え、どう守るかを一枚の表で。小窓で開き、詳しい章へのリンクも付いています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html#ds-threat</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">自我の発達段階とは：段階ごとの、不安と防衛</span><span class="reader-linkcard__sub">発達の段階ごとに、何が脅威に見え、どう守るかを一枚の表で。小窓で開き、詳しい章へのリンクも付いています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html#ds-threat</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="mind-state-words.html#段階の特徴">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の状態で言葉はどう誤解されるのか：段階の特徴</span><span class="reader-linkcard__sub">同じ言葉が、発達の段階ごとに、どう受け止められるか</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/mind-state-words.html#段階の特徴</span></span>
@@ -347,7 +347,7 @@ ICD-11 のパーソナリティ障害の分類を紹介した論文は、次の�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="fear-stages-personality.html#守りたい穴ごとに同じ言葉はどう聞こえるか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、発達段階と性格をつないでみる：守りたい穴ごとに、同じ言葉はどう聞こえるか</span><span class="reader-linkcard__sub">同じ言葉が、穴ごとにどう届くかを試しに組んだ表。強い圧のもとで前の反応に戻るときの仮説も、同じページにあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html#守りたい穴ごとに同じ言葉はどう聞こえるか</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、自我の発達段階と性格をつないでみる：守りたい穴ごとに、同じ言葉はどう聞こえるか</span><span class="reader-linkcard__sub">同じ言葉が、穴ごとにどう届くかを試しに組んだ表。強い圧のもとで前の反応に戻るときの仮説も、同じページにあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html#守りたい穴ごとに同じ言葉はどう聞こえるか</span></span>
 </a>
 </div>
 
@@ -442,7 +442,7 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">発達段階とは：固着と退行</span><span class="reader-linkcard__sub">段階が進んでも、前のところへ戻ることがある</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">自我の発達段階とは：固着と退行</span><span class="reader-linkcard__sub">段階が進んでも、前のところへ戻ることがある</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある</span></span>
 </a>
 </div>
 

@@ -85,7 +85,7 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | 自分 | Self |  | 26 | 60 |  | 14 |  | 700 |  |  |  | self |
 | 意識とは（as）↗ | Consciousness (as)↗ | as/ | 64 | 60 |  | 11 |  |  |  |  |  |  |
 | 自我を見るページ↗ | The ego↗ | reader/shelf-self.html | 190 | 60 |  | 11 |  |  |  |  |  |  |
-| 発達段階と Falling の図↗ | Stages and Falling↗ | reader/self-stage-circle.html | 306 | 60 | 258 | 11 |  |  |  |  |  |  |
+| 自我の発達段階と Falling の図↗ | Stages and Falling↗ | reader/self-stage-circle.html | 306 | 60 | 258 | 11 |  |  |  |  |  |  |
 | 頭・心・身体（三つが重なって動く） | Head, heart, and body (the three move overlapping) |  | 270 | 151 |  | 12 |  | 700 | middle | 0.7 |  |  |
 | 能力とは↗ | Abilities↗ | reader/abilities.html | 270 | 132 |  | 10 |  |  | middle |  |  |  |
 | 頭 | Head |  | 234 | 186 |  | 11 |  |  | middle | 0.75 |  | head |
@@ -107,7 +107,7 @@ HOME の「プロジェクトデザインのフロー」に置く図の正本で
 | 変化・イベント | Change / event |  | 420 | 179 |  | 11 |  |  | middle |  |  | event |
 | 身体や神経の信号 | Body and nerve signals |  | 420 | 202 |  | 10 |  |  | middle | 0.85 |  |  |
 | 止観とは↗ | Shikan↗ | reader/shikan.html | 340 | 228 |  | 10 |  |  |  |  |  |  |
-| 発達段階とは↗ | Developmental stages↗ | reader/developmental-stages.html | 340 | 242 |  | 10 |  |  |  |  |  |  |
+| 自我の発達段階とは↗ | Developmental stages↗ | reader/developmental-stages.html | 340 | 242 |  | 10 |  |  |  |  |  |  |
 | メタ認知とは↗ | Metacognition↗ | reader/metacognition.html | 340 | 256 |  | 10 |  |  |  |  |  |  |
 | 情報処理 | Information processing |  | 208 | 278 |  | 10 |  |  | end | 0.85 |  |  |
 | 思考とは↗ | Thinking↗ | reader/thinking.html | 208 | 291 |  | 10 |  |  | end |  |  |  |
