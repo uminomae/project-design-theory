@@ -118,6 +118,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "clausius-art-der-bewegung-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "clausius-bewegende-kraft-der-warme-ja.html": [
       {
         "kind": "ai",
@@ -251,6 +260,15 @@
         "base_version": "1.010"
       }
     ],
+    "design-flow.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.026",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "design.html": [
       {
         "kind": "ai",
@@ -319,6 +337,15 @@
         "date": "2026-12-10",
         "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
         "version": "1.012"
+      }
+    ],
+    "emotional-processing.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.022",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "empathy.html": [
@@ -420,6 +447,24 @@
         "version": "1.016"
       }
     ],
+    "hamilton-philosophy-of-the-unconditioned-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "herapath-mathematical-physics-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.010",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "holding.html": [
       {
         "kind": "ai",
@@ -453,6 +498,15 @@
         "date": "2026-12-13",
         "commit": "8c35fb3265f44f4425d56c9947106492ebba420b",
         "version": "1.002",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "information-processing.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.004",
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
@@ -517,6 +571,15 @@
         "version": "1.016"
       }
     ],
+    "james-substance-and-shadow-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "julia-potential-hs.html": [
       {
         "kind": "ai",
@@ -560,6 +623,15 @@
         "date": "2026-12-02",
         "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
         "version": "1.015"
+      }
+    ],
+    "kronig-theorie-der-gase-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.012",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "life-drivers.html": [
@@ -623,6 +695,15 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.012"
+      }
+    ],
+    "mansel-limits-of-religious-thought-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.010",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "material-checklist.html": [

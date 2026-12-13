@@ -63,7 +63,7 @@
 
 > Whether all pressive forces be not the same as this gaseous action is a question we do not at present intend to consider. It might come under our notice hereafter, when we shall have had more opportunities of collating our principles with experiments. In the meantime it is sufficient to anticipate that our inquiries, whatever be the possibility of the existence of another kind of pressive force, lead us to conclude that nature operates by no other.
 
-圧する力（pressive forces）はすべて、この気体の働きと同じものではないか。この問いを、私たちは今は考えるつもりがない。私たちの原理を実験と照らし合わせる機会がもっと得られたのちに、取り上げることになるかもしれない。さしあたっては、次のことを先回りして言っておけば足りる。別の種類の圧する力がありうるかどうかはともかく、私たちの探究は、自然がそれ以外の力では働いていない、という結論へ私たちを導く。
+圧する力（pressive forces）はすべて、この気体の働きと同じものではないか。この問いを、私たちは今は考えるつもりがない。私たちの原理を実験と照らし合わせる機会がもっと得られたのちに、取り上げることになるかもしれない。さしあたっては、次のことを先回りして言っておけば足りる。別の種類の圧する力がありうるかどうかはともかく、私たちの探究は、自然がほかの種類の圧する力では働いていない、という結論へ私たちを導く。
 
 ### ¶9　p.16
 
@@ -177,7 +177,7 @@
 
 §43　熱（heat）の本性をこのように見ると、熱はもっぱら振動の運動に限られる。そして、同じ温度であるためには、振動する粒子が小さいほど、その速さ（velocity）は、ちょうど質量（mass）に反比例して大きくなければならない。振動の幅も大きくなるかもしれない。しかし、それは必ずそうなるわけではない。粒子は、温度も、温度を伝える力も少しも変えずに、より頻繁に振動することができるからである。とはいえ、一般に言えば、粒子が小さいほど、その振れ幅は長い。
 
-訳注：温度を粒子一つの運動量（質量×速さ）で測るという §41 の定めから、同じ温度なら速さが質量に反比例する、という筋。今の運動論では、温度は粒子一つの運動エネルギーの平均に比例し、速さの二乗が質量に反比例する。
+訳注：温度を粒子一つの運動量（質量×速さ）で測るという §41 の定めから、同じ温度なら速さが質量に反比例する、という筋。今の運動論では、温度は粒子一つの運動エネルギーの平均に比例し、同じ温度なら速さの二乗の平均が質量に反比例する。
 
 ### ¶25　p.217
 
@@ -485,7 +485,7 @@
 
 > *Cor.* 6. Since, if the temperatures are the same, the volumes are inversely proportional to the elasticities, it follows that the volumes being the same, the squares of the temperatures are as the elasticities. Hence, therefore, the same results would be obtained by measuring the temperatures by the elasticities, under an invariable volume, as by the volumes under an invariable compression, which is conformable to what MM. Dulong and Petit say they have found from experiment.
 
-系 6　温度が同じなら体積は弾性に反比例するので、体積が同じなら温度の二乗は弾性に比例することになる。したがって、体積を一定にして弾性で温度を測っても、圧縮を一定にして体積で温度を測っても、同じ結果が得られるはずである。これは、デュロンとプティが実験から見いだしたと述べていることに合っている。
+系 6　温度が同じなら体積は弾性に反比例するので、体積が同じなら温度の二乗は弾性に比例することになる。したがって、体積を一定にして弾性で温度を測っても、圧縮する力を一定にして体積で温度を測っても、同じ結果が得られるはずである。これは、デュロンとプティが実験から見いだしたと述べていることに合っている。
 
 ### ¶72　p.245
 
@@ -497,13 +497,13 @@
 
 > In the preceding theorems and their corollaries, we have not considered whether the media be homogeneous or not, or whether their particles be [p.246] similar or dissimilar. The Theorems are totally independent of all considerations of homogeneity or similarity, and are, therefore, equally applicable to all gases, simple or compound, supposing, however, their particles to be indefinitely small, or their diameters to have no sensible proportion to the lines they describe.
 
-前の定理とその系では、媒質が一様（homogeneous）かどうか、またその粒子が互いに似ているかどうかは考えなかった。これらの定理は、一様さ（homogeneity）や似ているかどうかの考察にまったくよらず、したがって単体でも化合物でも、すべての気体に等しく当てはまる。ただし、粒子がいくらでも小さい、すなわち粒子の直径が、粒子の描く線（道筋）に比べて目に見えるほどの割合をもたないと仮定してである。
+前の定理とその系では、媒質が一様（homogeneous）かどうか、またその粒子が互いに似ているかどうかは考えなかった。これらの定理は、一様さ（homogeneity）や似ているかどうかの考察にまったくよらず、したがって単一のものでも複合したものでも、すべての気体に等しく当てはまる。ただし、粒子がいくらでも小さい、すなわち粒子の直径が、粒子の描く線（道筋）に比べて目に見えるほどの割合をもたないと仮定してである。
 
 ### ¶74　p.246
 
 > One of the longest known laws of gaseous bodies is that of the volume being reciprocally proportional to the elasticity. This law is demonstrated in Proposition II, and is one that I have been careful to establish by a clear and explicit proof, as well on account of its own importance, as of its being the foundation of most of the other deductions on the properties of gaseous bodies. I have, however, shown, in the Scholium to Proposition II, that the same law would result from the supposition of the particles being either perfectly or imperfectly elastic. But though this is true in the present instance, it is not so universally. For if we suppose a medium to be composed of elastic particles, and to be kept in a gaseous state by the actions of its particles on one another, and on the particles of the containing body; and if we also suppose the temperature to be equal to the momenta which these gaseous particles impress on the particles of the other bodies, then we find that, in order to preserve the temperature of the containing body, the gaseous particles must have such motions as will repel the particles of the containing body with momenta equal to the momenta which they had previous to the contact. But to do this, the particles of the gas, if they and the particles of the containing body [p.247] are unequal, will have different motions before and after the collision, which is evidently absurd. And if the gas should be transferred into a different body whose particles are larger or smaller than the particles of the other body, the temperature and elasticity of the gas will be changed, though both the capacity and temperature of the two containing bodies should be the same. Besides, the temperatures of the gas and of the containing bodies would never be the same, if their particles were unequal. Nor could a gas, constituted of elastic particles, follow the laws of either of the other propositions.
 
-気体の物体（gaseous bodies）の法則のうちで最も古くから知られているものの一つは、体積が弾性（elasticity）に反比例する（reciprocally proportional）という法則である。この法則は命題 II で証明した。私はこれを、はっきりした明示的な証明で打ち立てるよう気を配った。それ自体が大事だからでもあり、気体の物体の性質について引き出すほかの結論のほとんどの土台だからでもある。ただし私は命題 II の注解で、粒子（particles）が完全に弾性的だと考えても、不完全に弾性的だと考えても、同じ法則が出てくることを示した。しかし、この場合にはそれが成り立っても、いつも成り立つわけではない。というのは、ある媒質（medium）が弾性のある粒子でできていて、その粒子どうしの作用と、器（containing body）の粒子への作用とによって気体の状態に保たれていると考え、さらに温度（temperature）が、この気体の粒子がほかの物体の粒子に与える運動量（momenta）に等しいと考えると、次のことがわかる。器の温度を保つには、気体の粒子は、器の粒子を、接触の前に自分が持っていた運動量に等しい運動量ではね返すような運動をしなければならない。ところがそうするには、気体の粒子は、もし器の粒子と等しくなければ、衝突（collision）の前と後とで違う運動を持つことになる。これは明らかに不合理である。また、その気体を、粒子が前の物体の粒子より大きい、あるいは小さい別の物体へ移すと、二つの器の容積（capacity）も温度も同じであっても、気体の温度と弾性は変わってしまう。そのうえ、粒子が等しくなければ、気体の温度と器の温度は決して同じにならない。さらに、弾性のある粒子でできた気体は、ほかの命題のどの法則にも従いえない。
+気体の物体（gaseous bodies）の法則のうちで最も古くから知られているものの一つは、体積が弾性（elasticity）に反比例する（reciprocally proportional）という法則である。この法則は命題 II で証明した。私はこれを、はっきりした明示的な証明で打ち立てるよう気を配った。それ自体が大事だからでもあり、気体の物体の性質について引き出すほかの結論のほとんどの土台だからでもある。ただし私は命題 II の注解で、粒子（particles）が完全に弾性的だと考えても、不完全に弾性的だと考えても、同じ法則が出てくることを示した。しかし、この場合にはそれが成り立っても、いつも成り立つわけではない。というのは、ある媒質（medium）が弾性のある粒子でできていて、その粒子どうしの作用と、器（containing body）の粒子への作用とによって気体の状態に保たれていると考え、さらに温度（temperature）が、この気体の粒子がほかの物体の粒子に与える運動量（momenta）に等しいと考えると、次のことがわかる。器の温度を保つには、気体の粒子は、器の粒子を、その器の粒子が接触の前に持っていた運動量に等しい運動量ではね返すような運動をしなければならない。ところがそうするには、気体の粒子は、もし器の粒子と等しくなければ、衝突（collision）の前と後とで違う運動を持つことになる。これは明らかに不合理である。また、その気体を、粒子が前の物体の粒子より大きい、あるいは小さい別の物体へ移すと、二つの器の容積（capacity）も温度も同じであっても、気体の温度と弾性は変わってしまう。そのうえ、粒子が等しくなければ、気体の温度と器の温度は決して同じにならない。さらに、弾性のある粒子でできた気体は、ほかの命題のどの法則にも従いえない。
 
 訳注：「弾性のある粒子」は、ぶつかってはね返る粒子のこと。ヘラパスは、気体の粒子を硬い（完全には弾性的でない）物体とみなす自分の衝突の理論を前提にしている。capacity は器の容積（命題 I の系の「容積が等しく温度の同じ物体」と同じ語）で、熱容量ではない。
 
@@ -511,7 +511,7 @@
 
 > If any method were known of experimentally determining the ratio of the temperatures of two bodies, we might easily devise ways enough of putting our theory to the test of observation; but since this is not the case, independent of theorems drawn from our principles, we are obliged to search for such consequences as are not under the control of the ratio, or of the quantity of temperature. The inference drawn in the first *Cor.* to Proposition IV is precisely of this kind, and presents us with a law that is easily examined by experiment. Indeed this law was discovered several years ago by MM. Dalton and Gay Lussac, and has been established by many experiments. It is one of the most important laws relative to the expansion and contraction of gaseous bodies that has yet been discovered; and affords not only a striking instance of the coincidence of the present theory of the constitution of gases with phenomena, but also a corroboration of our theory of collision; because [p.248] on no other theory of collision would the same gaseous laws follow.
 
-もし二つの物体の温度の比を実験で定める方法が知られていれば、私たちの理論を観測で試す方法はいくらでもたやすく考え出せるだろう。しかしそうではないので、私たちの原理から引き出した定理とは別に、温度の比にも温度の量にも左右されない帰結を探さなければならない。命題 IV の系 1 で引き出した推論は、まさにこの種のものであり、実験でたやすく確かめられる法則を与える。実際この法則は、何年か前にドルトン（Dalton）とゲイ＝リュサック（Gay-Lussac）の両氏が見いだし、多くの実験で確かめられている。これは、気体の物体の膨張（expansion）と収縮（contraction）について今までに見いだされた法則のうちで最も大事なものの一つである。そしてこの法則は、気体の成り立ちについての今の理論が現象とよく合うことの際立った例になるだけでなく、私たちの衝突の理論の裏づけにもなる。ほかのどんな衝突の理論からも、同じ気体の法則は出てこないからである。
+もし二つの物体の温度の比を実験で定める方法が知られていれば、私たちの理論を観測で試す方法はいくらでもたやすく考え出せるだろう。しかし、私たちの原理から引き出した定理によらずには、そうした方法は無い。そこで、温度の比にも温度の量にも左右されない帰結を探さなければならない。命題 IV の系 1 で引き出した推論は、まさにこの種のものであり、実験でたやすく確かめられる法則を与える。実際この法則は、何年か前にドルトン（Dalton）とゲイ＝リュサック（Gay-Lussac）の両氏が見いだし、多くの実験で確かめられている。これは、気体の物体の膨張（expansion）と収縮（contraction）について今までに見いだされた法則のうちで最も大事なものの一つである。そしてこの法則は、気体の成り立ちについての今の理論が現象とよく合うことの際立った例になるだけでなく、私たちの衝突の理論の裏づけにもなる。ほかのどんな衝突の理論からも、同じ気体の法則は出てこないからである。
 
 訳注：「温度の比を実験で定める方法が無い」は、ヘラパスの真の温度（粒子の運動量に比例する量）を、当時の温度計の目盛りからは直接に測れないという意味。
 
@@ -573,7 +573,7 @@
 
 <i>D</i> ＝ <i>E</i>・<b>G</b>/(<b>B</b>・<i>T</i><sup>2</sup>)
 
-訳注：三つの式は <i>N</i> ＝ <b>N</b>/<i>V</i>、<i>D</i> ＝ <b>G</b>/<i>V</i> と同じことで、32°F・弾性 <b>B</b> では <i>E</i> ＝ <b>B</b>、<i>N</i> ＝ <b>N</b>、<i>D</i> ＝ <b>G</b> になる。弾性が真の温度の二乗に比例するのは、ヘラパスが温度を粒子の運動量（速さ）に比例する量とみなすから。今の言い方では、圧力は絶対温度（速さの二乗に比例する量）に比例する。
+訳注：三つの式は <i>N</i> ＝ <b>N</b>/<i>V</i>、<i>D</i> ＝ <b>G</b>/<i>V</i> と同じことで、32°F・弾性 <b>B</b> では <i>E</i> ＝ <b>B</b>、<i>N</i> ＝ <b>N</b>、<i>D</i> ＝ <b>G</b> になる。弾性が真の温度の二乗に比例するのは、ヘラパスが温度を粒子の運動量（速さ）に比例する量とみなすから。今の言い方では、単位体積の中の粒子の数が一定なら、圧力は絶対温度（速さの二乗の平均に比例する量）に比例する。
 
 ### ¶79　p.249
 
@@ -603,7 +603,7 @@
 
 この点が精確でないことは、熱の法則を調べるうえで大きな不便であり、私たち自身の研究をひどく妨げている。私たちの表はどれも何年もかけて作ったもので、そのいくつかはすでに鉛版（stereotype）にしてあるが、すべてリュサックとドルトンの実験が精確だと信じて計算したものである。また、ほかの計算の多くは、気体の冷却の力についてのデュロンとプティの名高い論文が出た直後に行った。そのため、この著作をほとんど作り直さなければ、どこも改められない。そのような労を取る気はまったく無い。したがって、リュサックとドルトンが定めた膨張の率をそのまま使う。
 
-訳注：「Cooling Power of Gases」はデュロンとプティの冷却についての論文（1817）を指すと見られる。stereotyped は、組んだ活字から鉛版を取って刷り増しに備えたこと。
+訳注：「Cooling Power of Gases」は、デュロンとプティの、温度の測り方と熱の伝わり方（とくに気体の中での冷却）についての論文を指すと見られる。『化学・物理学年報』（<i>Annales de chimie et de physique</i>）第 7 巻に載った。巻の扉の年は 1817 年だが、同じ巻に 1818 年 1〜3 月の記事が入っており、号が出たのは 1818 年。stereotyped は、組んだ活字から鉛版を取って刷り増しに備えたこと。
 
 ### ¶83　p.250
 
@@ -710,6 +710,8 @@
 > It has, in *Cor.* 5 to Proposition III, been remarked that the augmentations of volume in mercury and any gas have so nearly a given proportion, between certain temperatures, that scarcely any difference can be observed. With this fact, therefore, it will be no difficult matter to examine the preceding Theorem by direct experiment, in a more general way than we have yet supposed; for all the other ratios might be easily determined by methods already known, and the temperatures might be measured between the limits alluded to by a common mercurial thermometer, either in the way that is pointed out in *Cor.* 5, Proposition IV, or by dividing the thermometer into equal parts, letting the freezing point stand at 80° and the boiling at 110°; in which case the divisions would indicate the squares of the temperatures. Thus all the ratios might be obtained by experiment independently of each other; consequently, by combining any of them according to the theory, we shall be able to see whether the result agrees with that given by experiment.
 
 命題 III の系 5 で、ある温度の間では、水銀と任意の気体の体積の増え方がほとんど一定の割合を保ち、違いがほとんど見えないことを述べた。したがってこの事実を使えば、前の定理を、これまで考えたより一般的な形で、直接の実験によって確かめるのは難しくない。ほかの比はみな、すでに知られた方法でたやすく決められるし、温度は、いま触れた範囲の中なら、ふつうの水銀温度計（thermometer）で測れるからである。測り方は、命題 IV の系 5 で示したやり方でもよいし、温度計を等しい目盛りに分け、氷点を 80°、沸点を 110° とするやり方でもよい。後の場合、目盛りは温度の二乗を示すことになる。こうしてすべての比を、互いに独立に実験で得ることができる。その結果、理論に従ってそれらのどれかを組み合わせれば、その結果が実験の与える結果と合うかどうかを見ることができる。
+
+訳注：段の頭の「命題 III の系 5」は誌面のとおり。命題 III には系が二つしかなく、水銀と気体の膨張の比べは命題 IV の系 5（¶70）にある。
 
 訳注：ヘラパスの温度（真の温度）は、その二乗が気体の体積（一定の圧力のもと）に比例する量。80 から 110 への比 1.375 は、ゲイ＝リュサック（Gay-Lussac）とドルトン（Dalton）の、氷点から沸点までの膨張 0.375 に当たる。
 
@@ -1203,6 +1205,8 @@
 
 <i>E</i><sup>2</sup> ∝ (<i>N</i>・<i>T</i><sup>3</sup>・<i>C</i>)/√<i>G</i>　(16)
 
+訳注：「(3) により」は誌面のとおり。式 (3)（¶110）にこの関係は無く、<i>M</i> ∝ √<i>G</i> は命題 VIII の系 3 の式 (8)（¶121）にある。
+
 ### ¶135　p.263
 
 > *Scholium* 1.
@@ -1263,7 +1267,7 @@
 
 同じように、これらの定理によって、気体の比熱（specific heat）と呼ばれているものが何であるかも決められる。これらの比熱は、等しい体積をとるにせよ等しい重さをとるにせよ、その中の粒子の数に比例する。等しい体積をとれば、酸素の比熱は水素の 4 倍になるはずであり、等しい重さをとれば、水素の比熱が酸素の 4 倍になるはずである。じっさい、気体の比熱は、等しい体積では比重の平方根に比例し、等しい重さではその平方根に反比例するはずである。ドラローシュ（Delaroche）、ベラール（Bérard）、ヘイクラフト（Haycraft）らの実験によれば、等しい体積での比熱はすべての気体でほぼ同じであるらしい。これらの学者の比熱は、決まった分だけ温度を高くした気体の流れを、氷か水で囲んだ管に通して求めたものである。この本の後の部分で、これらの実験はじつは比熱とは関わりがなく、重力の影響を除いた気体の熱を伝える力（conducting power）によるものであって、彼らの得た結果はその単純な帰結であることを示す。
 
-訳注：今の物理では、同じ体積・圧力・温度の二原子気体の定積比熱はほぼ等しく、ドラローシュとベラールの結果のほうに近い。
+訳注：「等しい体積での比熱」は、等しい体積ずつとった気体の熱容量を比べたもの（体積を一定に保って測る定積比熱とは別）。ドラローシュとベラールは、気体をほぼ一定の圧力で管に流して測っている。今の物理では、同じ圧力・温度で等しい体積をとった二原子気体の熱容量はほぼ等しく、ドラローシュとベラールの結果のほうに近い。
 
 ### ¶144　p.264
 
@@ -1275,7 +1279,7 @@
 
 > In reference to this matter M. Lamé has mentioned, (vol. i, p. 489 of his ‘Cours de Physique,’ second edition,) that when glass balloons are filled with different gases, and immersed in water of the same excess of temperature, hydrogen manifests a quicker disposition to receive heat than any other gas, which he attributed to the less size, and therefore greater mobility of its particles. That is a part of the cause, but the chief part consists in the much fewer number of particles for the heat to be distributed among.
 
-このことについて、ラメ氏（M. Lamé）は、自著の『物理学講義』（*Cours de Physique*）第 2 版の第 1 巻 p.489 で、ガラスの球形の容器にいろいろな気体を満たし、同じだけ温度を高くした水に沈めると、水素はほかのどの気体よりも速く熱を受け取る性質を示すと述べている。ラメはそれを、水素の粒子がより小さく、そのためより動きやすいことに帰した。それは原因の一部ではあるが、主な部分は、熱を分け合う粒子の数がずっと少ないことにある。
+このことについて、ラメ氏（M. Lamé）は、自著の『物理学講義』（*Cours de Physique*）第 2 版の第 1 巻 p.489 で、ガラスの球形の容器にいろいろな気体を満たし、気体より同じだけ温度の高い水に沈めると、水素はほかのどの気体よりも速く熱を受け取る性質を示すと述べている。ラメはそれを、水素の粒子がより小さく、そのためより動きやすいことに帰した。それは原因の一部ではあるが、主な部分は、熱を分け合う粒子の数がずっと少ないことにある。
 
 ### ¶146　p.265
 

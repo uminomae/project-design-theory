@@ -69,7 +69,7 @@
   {"el": "circle", "a": {"cx": "586", "cy": "452", "r": "6", "fill": "{k:passive}"}},
   {"el": "path", "a": {"d": "M580 458 C540 476 490 494 449 516", "stroke": "{k:passive}", "stroke-width": "3", "fill": "none", "marker-end": "url(#mP)"}},
   {"el": "path", "a": {"d": "M431 512 C431 470 429 300 425 174", "stroke": "{k:passive}", "stroke-width": "2.2", "fill": "none", "marker-end": "url(#mP)"}},
-  {"el": "label", "x": 600, "y": 448, "anchor": "start", "fs": 11, "lines": [["{k:passive}", "{f:in}：{f:event}・{f:request}"], ["{v:orange}", "{w:request}（{w:event}）"]]},
+  {"el": "label", "x": 600, "y": 448, "anchor": "start", "fs": 11, "lines": [["{k:passive}", "{f:in}：{f:event}・{f:request}"], ["{v:orange}", "{w:event}・{w:request}"]]},
   {"el": "path", "a": {"d": "M448 524 C470 522 492 514 512 506", "stroke": "{k:active}", "stroke-width": "3", "fill": "none", "marker-end": "url(#mD)"}},
   {"el": "circle", "a": {"cx": "520", "cy": "502", "r": "6", "fill": "{k:active}"}},
   {"el": "label", "x": 470, "y": 546, "anchor": "middle", "fs": 11, "lines": [["{k:active}", "{f:out}（{f:response}）"]]},

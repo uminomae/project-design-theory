@@ -7,7 +7,7 @@
 - 式の書き方：誌面で分数として縦に組まれた式は、/ で一行に書いた。誌面が掛け算に使う点は、原文では点のまま、訳では中黒（・）にした。独立の行の式は、原文でも訳でも独立の行に置いた。式の番号 (1)〜(13) は誌面のとおり。
 - 段の分け方：誌面の段落のとおり。題は一つの段にした（¶1）。節の番号 1.〜20.（10. は無い）は誌面のとおり段の頭に残した。
 - **訳は Claude（AI）によるもの。** 2026-11-24 に訳した。英訳・日本語訳などの既にある訳を見ずに、独語の原文から付けた。読む役に原文の起こしと訳の案を出させ、照らす役に原文と画像・訳を段ごとに照らさせ、Claude がつないで入れた（#175）。**人の校閲はまだ。** 誤訳がありうる。引用や論拠には原文を使う。訳語は `README.md` の用語集（クラウジウスの表・1857 の行）でそろえた。`訳注：` の行は Claude の注。
-- クラウジウスは、気体の分子が一定の速さでまっすぐ飛ぶ（進む運動）というクレーニッヒの見方に同意したうえで、分子の中の構成部分も回転や振動の運動をしていて、その活力も熱に入る、と足す。気体の法則が近似でしか成り立たないわけ、固体・液体・気体の違い、蒸発、状態が変わるときの熱の発生と消費、化合する気体の体積の比を説く。そのあと、壁への衝突の数を角度ごとに足し合わせて圧力の式 <i>p</i> = <i>nmu</i><sup>2</sup>/3<i>v</i> を出し、氷点での分子の速さ（酸素で 461 m/s ほど）を求め、進む運動の活力 <i>K</i> と熱の全体 <i>H</i> の比 <i>K</i>/<i>H</i> = 3/2 (<i>c′</i>/<i>c</i> − 1) を比熱の比から出す。単純な気体ではその比が 0.6315 ほどになり、進む運動だけでは熱の全体にならない、と結ぶ。lebendige Kraft は「活力」（今の運動エネルギーに当たる）、fortschreitende Bewegung は「進む運動」（今の並進運動）と訳した。
+- クラウジウスは、気体の分子が一定の速さでまっすぐ飛ぶ（進む運動）というクレーニッヒの見方に同意したうえで、分子全体の回転と、分子の中の原子どうしの振動も考え、それらの運動の活力も熱に入る、と足す。気体の法則が近似でしか成り立たないわけ、固体・液体・気体の違い、蒸発、状態が変わるときの熱の発生と消費、化合する気体の体積の比を説く。そのあと、壁への衝突の数を角度ごとに足し合わせて圧力の式 <i>p</i> = <i>nmu</i><sup>2</sup>/3<i>v</i> を出し、氷点での分子の速さ（酸素で 461 m/s ほど）を求め、進む運動の活力 <i>K</i> と熱の全体 <i>H</i> の比 <i>K</i>/<i>H</i> = 3/2 (<i>c′</i>/<i>c</i> − 1) を比熱の比から出す。体積に不規則さのない単体の気体と、化合のときに体積が減らなかった化合物の気体ではその比が 0.6315 ほどになり、進む運動だけでは熱の全体にならない、と結ぶ。lebendige Kraft は「活力」（今の運動エネルギーに当たる）、fortschreitende Bewegung は「進む運動」（今の並進運動）と訳した。
 - 段の見出しの頁は誌面の頁。段の途中で頁が変わるところは `[p.N]`。頁をまたいで切れた語は、ヘルムホルツ・クラウジウス 1850・クレーニッヒの対訳と同じく「Ge- [p.373] schwindigkeit」の形で残した。
 
 ### ¶1　p.353
@@ -22,7 +22,7 @@
 
 > 1. Schon bevor ich meine erste, im Jahre 1850 veröffentlichte Abhandlung über die Wärme schrieb, in welcher vorausgesetzt ist, dass die Wärme eine Bewegung sey, hatte ich mir über die Art dieser Bewegung eine bestimmte Vorstellung gebildet, welche ich auch schon zu verschiedenen Untersuchungen und Rechnungen angewandt hatte. Ich habe diese Vorstellung in meinen bisherigen Abhandlungen absichtlich unerwähnt gelassen, weil es mein Wunsch war, die Schlüsse, welche sich aus gewissen allgemeinen Principien ableiten lassen, von denjenigen, welche eine bestimmte Art der Bewegung voraussetzen, zu trennen, und weil ich hoffte, meine Ansicht über die letztere und die daraus hervorgehenden speciellen Folgerungen später in einer besonderen Abhandlung zusammenfassen zu können. Die Ausführung dieses Planes hat sich aber länger verzögert, als ich anfangs glaubte, indem ich, theils wegen der Schwierigkeit des Gegenstandes, theils wegen anderer Arbeiten, der Entwickelung noch nicht den Grad von Vollständigkeit geben konnte, welcher mir für die Publication nothwendig zu seyn schien.
 
-1. 1850 年に公にした熱（Wärme）についての最初の論文は、熱が一つの運動であることを前提にしている。その論文を書く前から、私はこの運動の種類についてはっきりした考えを持っており、それをいくつかの研究や計算にも使っていた。この考えを、私はこれまでの論文ではわざと述べずにおいた。ある一般的な原理から導くことのできる結論と、運動のある決まった種類を前提にする結論とを分けておきたかったからであり、また後者についての私の見方と、そこから出てくる個々の帰結とを、のちに別の論文にまとめられると思っていたからである。しかしこの計画を実行するのは、はじめに思ったより遅れた。対象が難しいこと、ほかの仕事があったことから、公にするのに要ると思われる程度の完全さを、まだその展開に与えられなかったためである。
+1. 1850 年に公にした熱（Wärme）についての最初の論文は、熱が一つの運動であることを前提にしている。その論文を書く前から、私はこの運動の種類についてはっきりした考えを持っており、それをいくつかの研究や計算にも使っていた。この考えを、私はこれまでの論文ではわざと述べずにおいた。ある一般的な原理から導くことのできる結論と、運動のある決まった種類を前提にする結論とを分けておきたかったからであり、またその運動の種類についての私の見方と、そこから出てくる個々の帰結とを、のちに別の論文にまとめられると思っていたからである。しかしこの計画を実行するのは、はじめに思ったより遅れた。対象が難しいこと、ほかの仕事があったことから、公にするのに要ると思われる程度の完全さを、まだその展開に与えられなかったためである。
 
 訳注：sey は当時の綴りで、今の sei。
 
@@ -30,7 +30,7 @@
 
 > In neuerer Zeit ist nun von *Krönig* eine Abhandlung unter dem Titel »Grundzüge einer Theorie der Gase« [注1] veröffentlicht, in welcher ich einen Theil meiner eigenen Ansichten wiedergefunden habe. Ich bin weit davon entfernt, *Krönig* gegenüber, welcher auf diese Ansichten [p.354] eben so selbstständig wie ich gekommen ist, und sie vor mir veröffentlicht hat, irgend ein Prioritätsrecht zu beanspruchen. Da indessen der Gegenstand durch diese Abhandlung einmal angeregt ist, so glaube ich nun auch den Theil meiner Ansichten, welchen ich in ihr noch nicht gefunden habe, veröffentlichen zu müssen. Ich beschränke mich dabei aber für jetzt auf die kurze Anführung einiger Hauptpunkte, indem ich mir eine vollständigere Auseinandersetzung für später vorbehalte [注2].
 
-ところが近ごろ、クレーニッヒ（Krönig）によって[「気体の理論の大要」](kronig-theorie-der-gase-ja.html)という題の論文が公にされ [注1]、その中に私は自分の見方の一部を見いだした。クレーニッヒは私と同じく自分の力でこれらの見方に行き着き、しかも私より先に公にしたのだから、彼に対して何らかの先取権を言い立てるつもりは、私にはまったくない。とはいえ、この論文によって一度この問題が持ち出されたからには、その中にまだ見られない私の見方の部分も、今は公にしなければならないと考える。ただし今のところは、いくつかの要点を短く挙げるだけにとどめ、もっと詳しい説明は後に譲る [注2]。
+ところが近ごろ、クレーニッヒ（Krönig）によって[「気体の理論の大要」](kronig-theorie-der-gase-ja.html)という題の論文が公にされ [注1]、その中に私は自分の見方の一部を見いだした。クレーニッヒは私と同じく自分の力でこれらの見方に [p.354] 行き着き、しかも私より先に公にしたのだから、彼に対して何らかの先取権を言い立てるつもりは、私にはまったくない。とはいえ、この論文によって一度この問題が持ち出されたからには、その中にまだ見られない私の見方の部分も、今は公にしなければならないと考える。ただし今のところは、いくつかの要点を短く挙げるだけにとどめ、もっと詳しい説明は後に譲る [注2]。
 
 ### ¶4　p.354
 
@@ -52,7 +52,7 @@
 
 > Ferner glaube ich, dass innerhalb der einzelnen in fortschreitender Bewegung begriffenen Massen auch eine Vibration stattfindet. Solche Vibrationen sind in verschiedener Weise denkbar. Selbst wenn man sich auf die Betrachtung [p.355] der Massenatome allein beschränkt, und diese als absolut starr ansieht, so bleibt es doch noch möglich, dass ein Molecül, welches aus mehreren Atomen besteht, nicht ebenfalls eine absolut starre Masse bildet, sondern dass in ihm die einzelnen Atome innerhalb gewisser Gränzen beweglich sind, und daher gegen einander schwingen können.
 
-さらに私は、進む運動をしている個々の塊（Masse）の内部でも、震え（Vibration）が起きていると考える。このような震えはさまざまな仕方で考えることができる。質量原子（Massenatom）だけを考えることにし、しかもそれをまったく変形しないものと見るとしても、いくつかの原子（Atom）から成る分子が、それと同じようにまったく変形しない塊になっているのではなく、その中の個々の原子がある限度の内で動くことができ、そのため互いに対して振動できる、ということはなお考えられる。
+さらに私は、進む運動をしている個々の塊（Masse）の内部でも、震え（Vibration）が起きていると考える。このような震えはさまざまな仕方で考えることができる。[p.355] 質量原子（Massenatom）だけを考えることにし、しかもそれをまったく変形しないものと見るとしても、いくつかの原子（Atom）から成る分子が、それと同じようにまったく変形しない塊になっているのではなく、その中の個々の原子がある限度の内で動くことができ、そのため互いに対して振動できる、ということはなお考えられる。
 
 訳注：Massenatom は、重さを持つ物質の原子のこと。次の段の「もっと細かい物質」（feinerer Stoff。当時の考えでいうエーテルのようなもの）と区別するための言い方で、ここでは「質量原子」と訳す。Gränzen は当時の綴りで、今の Grenzen。
 
@@ -80,7 +80,7 @@
 
 > Denkt man sich eine Anzahl von Molecülen, deren Bestandtheile in lebhafter Bewegung sind, die aber keine fortschreitende Bewegung haben, so wird diese von selbst entstehen, indem zwei sich berührende Molecüle durch die Bewegung der Bestandtheile von einander gestossen werden, wobei natürlich die Bewegung der Bestandtheile einen entsprechenden Verlust an lebendiger Kraft erleiden muss. [p.356] Umgekehrt, wenn eine Anzahl in fortschreitender Bewegung begriffener Molecüle in ihren Bestandtheilen keine Bewegung hätte, so würde diese bald durch die Stösse der Molecüle gegeneinander und gegen die festen Wände erzeugt werden. Erst wenn alle Bewegungen, welche überhaupt entstehen können, ein gewisses von der Beschaffenheit der Molecüle abhängiges Verhältniss zu einander haben, werden sie sich gegenseitig nicht weiter vermehren oder vermindern.
 
-構成部分は盛んに運動しているが、進む運動は持たない分子がいくつかあるとしよう。すると進む運動はおのずと生じる。触れ合っている二つの分子が、構成部分の運動によって互いに突き放されるからである。そのとき当然、構成部分の運動は、それに見合うだけ活力を失わなければならない。逆に、進む運動をしているいくつかの分子が、その構成部分には運動を持たないとすれば、構成部分の運動は、分子どうしの衝突や、分子が固い壁に当たる衝突によって、やがて生み出されるだろう。起こりうるすべての運動が、分子の性質によって決まるある比を互いになしたとき、はじめて、それらの運動は互いをそれ以上増やしも減らしもしなくなる。
+構成部分は盛んに運動しているが、進む運動は持たない分子がいくつかあるとしよう。すると進む運動はおのずと生じる。触れ合っている二つの分子が、構成部分の運動によって互いに突き放されるからである。そのとき当然、構成部分の運動は、それに見合うだけ活力を失わなければならない。[p.356] 逆に、進む運動をしているいくつかの分子が、その構成部分には運動を持たないとすれば、構成部分の運動は、分子どうしの衝突や、分子が固い壁に当たる衝突によって、やがて生み出されるだろう。起こりうるすべての運動が、分子の性質によって決まるある比を互いになしたとき、はじめて、それらの運動は互いをそれ以上増やしも減らしもしなくなる。
 
 ### ¶11　p.356
 
@@ -92,7 +92,7 @@
 
 > 4. Die Erklärung der Expansivkraft des Gases und ihrer Abhängigkeit von Volumen und Temperatur, wie sie *Krönig* gegeben hat, erleidet durch das Hinzukommen der anderen Bewegungen keine wesentliche Aenderung. Der Druck des Gases gegen eine feste Wand hat seinen Grund darin, dass die Molecüle fortwährend in grosser Zahl gegen die Wand fliegen und von ihr abprallen. Die Kraft, welche dadurch entstehen muss, ist erstens bei gleicher Bewegungsgeschwindigkeit dem Volumen der gegebenen Gasmenge umgekehrt proportional, und zweitens bei gleichem [p.357] Volumen der lebendigen Kraft der fortschreitenden Bewegung proportional, ohne dass die anderen Bewegungen dabei unmittelbar in Betracht kommen.
 
-4. 気体の膨張力と、それが体積（Volumen）と温度（Temperatur）によってどう変わるかについて、クレーニッヒが与えた説明は、ほかの運動が加わっても本質的には変わらない。固い壁に対する気体の圧力（Druck）は、分子が絶えず多数で壁に向かって飛び、壁からはね返ることにもとづく。それによって生じるはずの力は、第一に、運動の速さが同じなら、与えられた量の気体の体積に反比例し、第二に、体積が同じなら、進む運動の活力に比例する。そのとき、ほかの運動は直接にはかかわらない。
+4. 気体の膨張力と、それが体積（Volumen）と温度（Temperatur）によってどう変わるかについて、クレーニッヒが与えた説明は、ほかの運動が加わっても本質的には変わらない。固い壁に対する気体の圧力（Druck）は、分子が絶えず多数で壁に向かって飛び、壁からはね返ることにもとづく。それによって生じるはずの力は、第一に、運動の速さが同じなら、与えられた量の気体の体積に反比例し、第二に、[p.357] 体積が同じなら、進む運動の活力に比例する。そのとき、ほかの運動は直接にはかかわらない。
 
 ### ¶13　p.357
 
@@ -140,11 +140,11 @@
 
 2）一回の衝突（Stoss）の時間、すなわち、一つの分子がほかの分子か固い壁にぶつかるとき、衝突によって起こるとおりにその運動を変えるのに要する時間は、二つの衝突のあいだに過ぎる時間に比べて、無視できるほど小さくなければならない。
 
-### ¶19　p.358
+### ¶19　p.358–359
 
 > 3) Der Einfluss der Molecularkräfte muss verschwindend klein seyn. Hierin liegt zweierlei. Zunächst wird gefordert, dass die Kraft, mit welcher die sämmtlichen Molecüle sich in ihren mittleren Entfernungen noch gegenseitig anziehen, gegen die aus der Bewegung entstehende Expansivkraft verschwindet. Nun befinden sich aber die Molecüle nicht immer in ihren mittleren Entfernungen von einander, sondern bei der Bewegung kommt oft ein Molecül in unmittelbare Nähe eines anderen oder einer ebenfalls aus wirksamen Molecülen bestehenden festen Wand, und in solchen Momenten treten natürlich die Molecularkräfte in Thätigkeit. Die zweite Forderung besteht daher darin, dass die Theile des von einem Molecüle beschriebenen Weges, auf welchen diese Kräfte von Einfluss sind, indem [p.359] sie die Bewegung des Molecüls in Richtung oder Geschwindigkeit merklich ändern, gegen die Theile des Weges, auf welchen die Kräfte als unwirksam betrachtet werden können, verschwinden.
 
-3）分子の力（Molecularkraft）の影響は、無視できるほど小さくなければならない。ここには二つのことが含まれている。第一に求められるのは、すべての分子がその平均の距離（mittlere Entfernung）にあってなお互いに引き合う力が、運動から生じる膨張力（Expansivkraft）に比べて消えるほど小さいことである。ところが分子はいつも互いに平均の距離にあるわけではなく、運動の中で一つの分子がほかの分子のすぐ近くに来たり、同じく作用する分子からできている固い壁のすぐ近くに来たりすることがよくある。そうした瞬間には、当然、分子の力がはたらき始める。そこで第二の要求は、一つの分子が描く道のうち、これらの力が分子の運動の向きや速さ（Geschwindigkeit）を目立って変えることで影響を及ぼす部分が、力がはたらかないものと見なしてよい部分に比べて、消えるほど小さいことである。
+3）分子の力（Molecularkraft）の影響は、無視できるほど小さくなければならない。ここには二つのことが含まれている。第一に求められるのは、すべての分子がその平均の距離（mittlere Entfernung）にあってなお互いに引き合う力が、運動から生じる膨張力（Expansivkraft）に比べて消えるほど小さいことである。ところが分子はいつも互いに平均の距離にあるわけではなく、運動の中で一つの分子がほかの分子のすぐ近くに来たり、同じく作用する分子からできている固い壁のすぐ近くに来たりすることがよくある。そうした瞬間には、当然、分子の力がはたらき始める。そこで第二の要求は、一つの分子が描く道のうち、これらの力が [p.359] 分子の運動の向きや速さ（Geschwindigkeit）を目立って変えることで影響を及ぼす部分が、力がはたらかないものと見なしてよい部分に比べて、消えるほど小さいことである。
 
 訳注：誌面では「Bewegnng」とも見える。この頁の刷りでは u と n の見分けがつきにくい所が多い（「Expau-」など）ので、Bewegung と起こした。
 
@@ -196,11 +196,11 @@
 
 訳注：進む運動（fortschreitende Bewegung）は今の並進運動に当たる。wälzend は「転がる、ころがり回る」で、ここでは回転の運動を指すと読める。
 
-### ¶27　p.360
+### ¶27　p.360–361
 
 > Im *gasförmigen* Zustande endlich sind die Molecüle durch die Bewegung ganz aus den Sphären ihrer gegenseitigen Anziehung herausgekommen, und fliegen nun nach den gewöhnlichen Bewegungsgesetzen geradlinig fort. Wenn [p.361] zwei solcher Molecüle in ihrer Bewegung zusammenstossen, so fliegen sie im Allgemeinen mit derselben Heftigkeit wieder auseinander, mit der sie zusammengeflogen sind, was um so leichter geschehen kann, als ein Molecül von einem einzelnen anderen Molecüle mit viel geringerer Kraft angezogen wird, als von der ganzen Menge von Molecülen, welche es im flüssigen oder festen Zustand in seiner Nähe hat.
 
-最後に*気体の*状態では、分子は運動によって、互いに引き合う力の及ぶ範囲（Sphäre）からすっかり外へ出ており、ふつうの運動の法則に従ってまっすぐ飛んでいく。そうした分子が二つ、動いているうちにぶつかると、たいていは、ぶつかり合ったときと同じ勢いで、ふたたび離れて飛んでいく。このことは、一つの分子がほかの一つの分子から引かれる力が、液体や固体の状態でまわりにある多数の分子全体から引かれる力よりずっと小さいだけに、それだけ起こりやすい。
+最後に*気体の*状態では、分子は運動によって、互いに引き合う力の及ぶ範囲（Sphäre）からすっかり外へ出ており、ふつうの運動の法則に従ってまっすぐ飛んでいく。[p.361] そうした分子が二つ、動いているうちにぶつかると、たいていは、ぶつかり合ったときと同じ勢いで、ふたたび離れて飛んでいく。このことは、一つの分子がほかの一つの分子から引かれる力が、液体や固体の状態でまわりにある多数の分子全体から引かれる力よりずっと小さいだけに、それだけ起こりやすい。
 
 ### ¶28　p.361
 
@@ -220,11 +220,11 @@
 
 まず液体の表面を考えよう。私の考えでは、運動がさまざまであるために、ときどき次のようなことが起こる。一つの分子が、進む運動・振動の運動・回転の運動がうまく重なり合ったことで、隣の分子からたいへんな勢いではじき飛ばされ、隣の分子が引き戻す力によってその速さをすっかり失う前に、もうそれらの作用の及ぶ範囲（Wirkungssphäre）の外に出てしまい、そのまま液体の上の空間を飛んでいく。
 
-### ¶31　p.361
+### ¶31　p.361–362
 
 > Denken wir uns diesen Raum begränzt und anfänglich leer, so wird er sich mit den fortgeschleuderten Molecülen allmählich mehr und mehr füllen. Diese Molecüle verhalten sich nun in dem Raume ganz wie ein Gas, und stossen daher in ihrer Bewegung gegen die Wände. Eine dieser Wände wird aber von der Flüssigkeit selbst gebil- [p.362] det, und diese wird, wenn ein Molecül gegen sie stösst, dasselbe im Allgemeinen nicht wieder zurücktreiben, sondern durch die Anziehung, welche die übrigen Molecüle bei der Annäherung sogleich wieder ausüben, festhalten und in sich aufnehmen. Der Gleichgewichtszustand wird also eintreten, wenn so viel Molecüle in dem oberen Raume verbreitet sind, dass durchschnittlich während einer Zeiteinheit eben so viele Molecüle gegen die Flüssigkeitsoberfläche stossen, und von dieser festgehalten werden, als andere Molecüle von ihr ausgesandt werden. Der eintretende Gleichgewichtszustand ist demnach nicht ein Ruhezustand, in welchem die Verdampfung aufgehört hat, sondern ein Zustand, in welchem fortwährend Verdampfung und Niederschlag stattfinden, die beide gleich stark sind, und sich daher compensiren.
 
-この空間が囲われていて、初めは空であると考えると、空間ははじき飛ばされた分子でしだいに満ちていく。これらの分子は、その空間の中でまったく気体と同じようにふるまい、したがって動きながら壁（Wand）にぶつかる。ところが、壁の一つは液体そのものでできている。分子がこの壁にぶつかると、液体はたいていその分子を跳ね返さず、近づいたとたんにほかの分子がふたたび及ぼす引力によって、つかまえて自分の中に取り込む。そこで、上の空間に分子が十分に広がって、平均して単位時間（Zeiteinheit）のあいだに液体の表面にぶつかってつかまえられる分子の数が、表面から送り出されるほかの分子の数とちょうど同じになったとき、釣り合いの状態（Gleichgewichtszustand）が生じる。したがって、こうして生じる釣り合いの状態は、蒸発が止んだ静止の状態ではなく、蒸発と凝結（Niederschlag）が絶えず起きていて、その二つが同じ強さであるために打ち消し合っている状態である。
+この空間が囲われていて、初めは空であると考えると、空間ははじき飛ばされた分子でしだいに満ちていく。これらの分子は、その空間の中でまったく気体と同じようにふるまい、したがって動きながら壁（Wand）にぶつかる。ところが、壁の一つは液体そのものでできている。[p.362] 分子がこの壁にぶつかると、液体はたいていその分子を跳ね返さず、近づいたとたんにほかの分子がふたたび及ぼす引力によって、つかまえて自分の中に取り込む。そこで、上の空間に広がった分子が、平均して単位時間（Zeiteinheit）のあいだに液体の表面にぶつかってつかまえられる分子の数と、表面から送り出されるほかの分子の数とがちょうど同じになるだけの数になったとき、釣り合いの状態（Gleichgewichtszustand）が生じる。したがって、こうして生じる釣り合いの状態は、蒸発が止んだ静止の状態ではなく、蒸発と凝結（Niederschlag）が絶えず起きていて、その二つが同じ強さであるために打ち消し合っている状態である。
 
 訳注：Niederschlag は「沈着・凝結」。ここでは蒸気が液体に戻ることを指すので「凝結」と訳した。
 
@@ -260,11 +260,11 @@
 
 訳注：誌面では「für die Raumeinheit.」の後ろに小さな点が見えるが、文は続いているので句点と取らずに起こした。
 
-### ¶36　p.363
+### ¶36　p.363–364
 
 > Einen anderen Einfluss übt aber der Druck des Gases auf das Innere der Flüssigkeit aus. Auch hier, oder an den Stellen, wo die Flüssigkeitsmasse von einer Gefässwand begränzt wird, kann es vorkommen, dass die Molecüle sich mit solcher Kraft von einander werfen, dass für den Augenblick der Zusammenhang der Masse gelöst wird. Der dadurch entstehende kleine leere Raum ist aber von allen Seiten von Massen umgeben, welche den bewegten Molecülen keinen Durchgang verstatten, und er wird sich daher nur dann zu einer Dampfblase vergrössern und als [p.364] solche erhalten können, wenn fortwährend von den inneren Flüssigkeitswänden so viel Molecüle fortgeschleudert werden, dass der dadurch entstehende innere Dampfdruck dem Drucke, welcher von aussen wirkt, und die entstandene Blase wieder zusammen zu drücken sucht, das Gleichgewicht halten kann. Die Expansivkraft des eingeschlossenen Dampfes muss demnach um so grösser seyn, je grösser der Druck ist, unter dem die Flüssigkeit steht, und es erklärt sich daraus die Abhängigkeit der Siedetemperatur vom Drucke.
 
-しかし、気体の圧力は、液体の内部には別の影響を及ぼす。内部でも、あるいは液体のかたまりが容器（Gefäss）の壁に接する所でも、分子どうしがたいへん強い力で互いに離れ合い、一瞬、かたまりのつながりが断たれることが起こりうる。しかし、それによってできる小さな空いた空間は、四方を、動いている分子を通さないかたまりに囲まれている。そのため、この空間が蒸気の泡（Dampfblase）にまで大きくなり、泡として保たれうるのは、内側の液体の壁から絶えず多くの分子が飛び出して、それによって内側に生じる蒸気の圧力が、外から働いてできた泡を押しつぶそうとする圧力と釣り合うことができる場合に限られる。したがって、閉じ込められた蒸気の膨張力（Expansivkraft）は、液体にかかっている圧力が大きいほど大きくなければならない。ここから、沸騰の温度（Siedetemperatur）が圧力によって変わることが説明される。
+しかし、気体の圧力は、液体の内部には別の影響を及ぼす。内部でも、あるいは液体のかたまりが容器（Gefäss）の壁に接する所でも、分子どうしがたいへん強い力で互いに離れ合い、一瞬、かたまりのつながりが断たれることが起こりうる。しかし、それによってできる小さな空いた空間は、四方を、動いている分子を通さないかたまりに囲まれている。そのため、この空間が蒸気の泡（Dampfblase）にまで大きくなり、[p.364] 泡として保たれうるのは、内側の液体の壁から絶えず多くの分子が飛び出して、それによって内側に生じる蒸気の圧力が、外から働いてできた泡を押しつぶそうとする圧力と釣り合うことができる場合に限られる。したがって、閉じ込められた蒸気の膨張力（Expansivkraft）は、液体にかかっている圧力が大きいほど大きくなければならない。ここから、沸騰の温度（Siedetemperatur）が圧力によって変わることが説明される。
 
 ### ¶37　p.364
 
@@ -292,11 +292,11 @@
 
 まず*内部の*仕事（innere Arbeit）を考える。
 
-### ¶41　p.364
+### ¶41　p.364–365
 
 > Wenn die Molecüle eines Körpers ihre Lage zu einander ändern, so kann dieses entweder in dem Sinne geschehen, in welchem die den Molecülen inne wohnenden Kräfte sie zu bewegen suchen, oder im entgegengesetzten [p.365] Sinne. Im ersteren Falle wird den Molecülen während des Ueberganges aus der einen Lage in die andere von den Kräften eine gewisse Geschwindigkeit mitgetheilt, deren lebendige Kraft sich sogleich in Wärme verwandelt; im letzteren Falle ist es, sofern wir von fremden aussergewöhnlichen Kräften für jetzt absehen, die Wärme, durch welche die Molecüle sich in Richtungen bewegen, die den inneren Kräften entgegengesetzt sind, und die Verzögerung, welche die Molecüle dabei durch die entgegenwirkenden Kräfte erleiden, kommt als Verminderung der Wärmebewegung zum Vorschein.
 
-物体の分子が互いの位置を変えるとき、それは、分子に備わっている力が分子を動かそうとする向きに起こることもあれば、その反対の向きに起こることもある。前の場合には、一つの位置から別の位置へ移る間に、力によって分子にある速さ（Geschwindigkeit）が与えられ、その活力（lebendige Kraft）はすぐに熱に変わる。後の場合には、ほかから来る並外れた力をいまは考えないことにすれば、分子を内部の力に逆らう向きに動かすのは熱であり、そのとき分子が逆向きに働く力から受ける減速は、熱の運動（Wärmebewegung）が減ることとして現れる。
+物体の分子が互いの位置を変えるとき、それは、分子に備わっている力が分子を動かそうとする向きに起こることもあれば、その反対の向きに起こることもある。[p.365] 前の場合には、一つの位置から別の位置へ移る間に、力によって分子にある速さ（Geschwindigkeit）が与えられ、その活力（lebendige Kraft）はすぐに熱に変わる。後の場合には、ほかから来る並外れた力をいまは考えないことにすれば、分子を内部の力に逆らう向きに動かすのは熱であり、そのとき分子が逆向きに働く力から受ける減速は、熱の運動（Wärmebewegung）が減ることとして現れる。
 
 訳注：活力（lebendige Kraft）は、今の運動エネルギーに当たる。
 
@@ -324,11 +324,11 @@
 
 内部の仕事のほかに、さらに*外部の*仕事（äussere Arbeit）と、それに対応する熱の量（Wärmemenge）の変化を考えなければならない。
 
-### ¶46　p.365
+### ¶46　p.365–366
 
 > Was zunächst die Wärmeänderungen eines permanenten Gases betrifft, welches zusammengedrückt wird, oder sich unter Ueberwindung eines Gegendruckes ausdehnt, so hat schon *Krönig* am Schlusse seiner Abhandlung angeführt, dass, wenn eine der Wände, gegen welche die [p.366] Gasmolecüle stossen, selbst in Bewegung ist, dann von dieser die Molecüle nicht mit denselben Geschwindigkeiten zurückgeworfen werden, mit denen sie herankamen. Wenn die Wand den Molecülen entgegenkommt, so ist die Geschwindigkeit der Molecüle beim Verlassen der Wand im Allgemeinen grösser als vorher, und wenn die Wand zurückweicht, kleiner. Es lässt sich durch specielle mathematische Betrachtungen ohne Schwierigkeiten nachweisen, dass die dadurch entstehende Vermehrung oder Verminderung der lebendigen Kraft gerade der von der Expansivkraft des Gases gethanen äusseren Arbeit entsprechen muss; indessen ist es nicht einmal nothwendig, diesen Satz besonders zu beweisen, da er eine unmittelbare Folge des allgemeinen Gesetzes von der Aequivalenz von lebendiger Kraft und Arbeit ist.
 
-まず、押し縮められる永久気体（permanentes Gas）や、逆向きの圧力（Gegendruck）に打ち勝って膨張する永久気体の熱の変化については、すでに*クレーニッヒ*が論文の終わりで次のことを述べている。気体の分子が衝突する壁の一つがそれ自身動いているときには、分子はその壁から、近づいてきたときと同じ速さでははね返されない。壁が分子に向かって進んでくるときには、壁を離れるときの分子の速さはふつう前より大きく、壁が退くときには小さい。それによって生じる活力の増減が、ちょうど気体の膨張力がする外部の仕事に対応しなければならないことは、特別な数学的な考察によって難なく示すことができる。しかし、この命題をわざわざ証明する必要さえない。それは、活力と仕事が等しい値をもつ（Aequivalenz）という一般の法則から直ちに出てくるからである。
+まず、押し縮められる永久気体（permanentes Gas）や、逆向きの圧力（Gegendruck）に打ち勝って膨張する永久気体の熱の変化については、すでに*クレーニッヒ*が論文の終わりで次のことを述べている。[p.366] 気体の分子が衝突する壁の一つがそれ自身動いているときには、分子はその壁から、近づいてきたときと同じ速さでははね返されない。壁が分子に向かって進んでくるときには、壁を離れるときの分子の速さはふつう前より大きく、壁が退くときには小さい。それによって生じる活力の増減が、ちょうど気体の膨張力がする外部の仕事に対応しなければならないことは、特別な数学的な考察によって難なく示すことができる。しかし、この命題をわざわざ証明する必要さえない。それは、活力と仕事が等価である（Aequivalenz）という一般の法則から直ちに出てくるからである。
 
 訳注：永久気体（permanentes Gas）は、当時、圧力をかけても液体にできないと考えられていた気体（空気・水素など）を言う。
 
@@ -338,11 +338,11 @@
 
 壁がたいへんゆっくり動き、動いている壁に対する気体の圧力が、止まっている壁に対する圧力と同じ大きさであるときには、仕事を求めるのに壁の速さは関わらず、壁が全体として動いた道のりだけが関わる。反対に、壁の速さが大きく、そのために壁の近くで気体がはっきり濃くなったり薄くなったりするときには、いつも、動いている間に気体が実際に及ぼしている圧力を計算に入れなければならない。
 
-### ¶48　p.366
+### ¶48　p.366–367
 
 > Wenn zwischen zwei Gefässen, welche mit Gas von verschiedener Dichtigkeit gefüllt sind, oder von denen das eine anfangs leer ist, ein Ueberströmen stattfindet, so wird dabei im Ganzen genommen keine Arbeit gethan, und es kann daher auch keine Aenderung der im Ganzen vorhandenen Wärmemenge eintreten. Damit ist aber nicht gesagt, dass nicht in jedem der beiden Gefässe für sich eine Aenderung der Wärmemenge stattfinden könne, denn eine Gasmasse, deren Molecüle Bewegungen haben, unter denen eine bestimmte Richtung vorwaltet, verhält sich zu angränzenden Gasmassen ähnlich wie eine bewegte Wand, und wenn die bewegte Gasmasse gegen ruhende Wände [p.367] stösst, so kommt dabei ebenso viel, wie die der ganzen Masse gemeinsame fortschreitende Bewegung an lebendiger Kraft verliert, als Wärmebewegung zum Vorschein.
 
-密度（Dichtigkeit）の違う気体を入れた二つの容器の間で、あるいは一方が初めは空の二つの容器の間で、気体が流れ移る（Ueberströmen）ときには、全体としては仕事はなされず、したがって全体にある熱の量も変わりえない。しかし、だからといって、二つの容器のそれぞれで熱の量が変わりえないということではない。分子の運動にある決まった向きが勝っている気体のかたまりは、隣の気体のかたまりに対して、動いている壁と似たふるまいをするからである。そして、動いている気体のかたまりが止まっている壁に当たるときには、かたまり全体に共通の進む運動（fortschreitende Bewegung）が失う活力と同じだけが、熱の運動として現れる。
+密度（Dichtigkeit）の違う気体を入れた二つの容器の間で、あるいは一方が初めは空の二つの容器の間で、気体が流れ移る（Ueberströmen）ときには、全体としては仕事はなされず、したがって全体にある熱の量も変わりえない。しかし、だからといって、二つの容器のそれぞれで熱の量が変わりえないということではない。分子の運動にある決まった向きが勝っている気体のかたまりは、隣の気体のかたまりに対して、動いている壁と似たふるまいをするからである。そして、動いている気体のかたまりが止まっている壁に [p.367] 当たるときには、かたまり全体に共通の進む運動（fortschreitende Bewegung）が失う活力と同じだけが、熱の運動として現れる。
 
 訳注：進む運動（fortschreitende Bewegung）は、今の並進運動に当たる。ここでの Dichtigkeit は Dichte（密度）と同じ意味に取った。
 
@@ -410,11 +410,11 @@
 
 訳注：「先の規則」は、同じ体積に同じ数の粒子があり、その粒子は単体の気体では原子一つ、化合物の気体では分子一つである、という見方を指す。
 
-### ¶58　p.368
+### ¶58　p.368–369
 
 > 13. Indem ich nach einem Erklärungsgrunde für diese merkwürdige Erscheinung, und überhaupt nach einem ge- [p.369] meinsamen Gesetze für die Volumenverhältnisse der Gase suchte, bin ich endlich bei folgender Ansicht als der wahrscheinlichsten stehen geblieben, welche ich dem wissenschaftlichen Publikum wenigstens als eine Hypothese, die der weiteren Prüfung werth ist, glaube vorlegen zu dürfen.
 
-13. この注目すべき現象を説明する根拠を探し、さらに広く気体の体積の比についての共通の法則を探すうちに、私は最後に、次の見方がもっとも確からしいという所に落ち着いた。少なくとも、さらに検討する値打ちのある仮説として、学界に示してよいと考える。
+13. この注目すべき現象を説明する根拠を探し、さらに広く [p.369] 気体の体積の比についての共通の法則を探すうちに、私は最後に、次の見方がもっとも確からしいという所に落ち着いた。少なくとも、さらに検討する値打ちのある仮説として、学界に示してよいと考える。
 
 ### ¶59　p.369
 
@@ -436,11 +436,11 @@
 
 たとえば、酸素と窒素が等しい体積ずつ与えられているとしよう。これらの気体が混合物をつくるとき、その中にはある数の分子があり、どの分子も酸素の原子二つか、窒素の原子二つからできている。いま、この混合物が化合物に変わると考えると、化合物も同じ数の分子を含む。ただ組み立てが違い、どの分子も酸素の原子一つと窒素の原子一つからできている。したがって、体積が変わる理由はない。これに対して、酸素一体積と窒素二体積が与えられているときは、混合物ではどの分子も二つの原子から、化合物ではどの分子も三つの原子からできている。したがって、化合が起こることで分子の数は 3 : 2 の比で減った。それゆえ、体積も同じ比で小さくならなければならなかった。
 
-### ¶62　p.369
+### ¶62　p.369–370
 
 > Es giebt bekanntlich einige einfache Stoffe, welche im gasförmigen Zustande nicht dasjenige Volumen einnehmen, welches man nach ihrem Atomgewichte und nach dem Volumen ihrer Verbindungen erwarten sollte, sondern ein [p.370] anderes in den meisten Fällen kleineres, welches zu jenem in einem einfachen Verhältniss steht. Eine speciellere Betrachtung dieser Stoffe würde hier um so weniger an ihrem Orte seyn, als zwei derselben, Schwefel und Phosphor, auch in anderer Beziehung, durch die Mannichfaltigkeit der Zustände, welche sie annehmen können, ein so auffälliges Verhalten zeigen, dass man wohl von der Chemie noch besondere Aufschlüsse über diese Körper erwarten darf, welche dann zugleich mit den anderen Unregelmässigkeiten vielleicht auch diejenigen des Dampfvolumens erklären. Indessen möchte ich doch an einen Umstand erinnern, der möglicher Weise in einigen Fällen zur Erklärung beitragen kann, nämlich den, dass die obige Annahme, dass die Molecüle der einfachen Stoffe aus je *zwei* Atomen bestehen, zwar die einfachste, aber nicht die einzig mögliche ist.
 
-知られているように、いくつかの単体は、気体の状態で、その原子量（Atomgewicht）とその化合物の体積から期待される体積を占めず、別の、たいていはより小さい体積を占める。その体積は期待される体積と簡単な比をなしている。これらの単体をここでくわしく考えるのは、場違いであろう。そのうちの二つ、硫黄と燐は、とりうる状態の多様さという別の点でも、きわめて目立つふるまいを示すので、これらの物体については化学からさらに特別な解明が期待してよいだろう。そのことを思えば、なおさら場違いである。その解明は、ほかの不規則さとともに、おそらく蒸気の体積の不規則さも説明するだろう。それでも、場合によっては説明の助けになりうる一つの事情を思い出してもらいたい。すなわち、単体の分子はそれぞれ*二つ*の原子からできているという先の仮定は、もっとも単純ではあるが、ただ一つありうるものではない、ということである。
+知られているように、いくつかの単体は、気体の状態で、その原子量（Atomgewicht）とその化合物の体積から期待される体積を占めず、[p.370] 別の、たいていはより小さい体積を占める。その体積は期待される体積と簡単な比をなしている。これらの単体をここでくわしく考えるのは、場違いであろう。そのうちの二つ、硫黄と燐は、とりうる状態の多様さという別の点でも、きわめて目立つふるまいを示すので、これらの物体については化学からさらに特別な解明が期待してよいだろう。そのことを思えば、なおさら場違いである。その解明は、ほかの不規則さとともに、おそらく蒸気の体積の不規則さも説明するだろう。それでも、場合によっては説明の助けになりうる一つの事情を思い出してもらいたい。すなわち、単体の分子はそれぞれ*二つ*の原子からできているという先の仮定は、もっとも単純ではあるが、ただ一つありうるものではない、ということである。
 
 訳注：zwei は誌面で斜体。um so weniger … als は「…なので、なおさら…でない」の意で、ここでは理由の文（als 以下）を後ろに回して訳した。
 
@@ -466,11 +466,11 @@
 
 14. まず、気体が容器（Gefäss）の壁（Wand）に及ぼす圧力（Druck）が、その分子の運動にどのように依存するかを示す式を導こう。
 
-### ¶66　p.370
+### ¶66　p.370–371
 
 > Da es auf die Gestalt des Gefässes nicht ankommt, so wollen wir die Gestalt so wählen, wie es für die Betrachtung am bequemsten ist. Wir nehmen an, das Gefäss sey [p.371] sehr flach, indem zwei ebene parallele Wände sich so nahe gegenüberstehen, dass ihr Abstand gegen die übrigen Dimensionen des Gefässes verschwindend klein ist. Dann braucht man die Fälle, in welchen die Molecüle gegen eine der kleinen Seitenwände stossen, nicht besonders zu berücksichtigen, und kann annehmen, jedes Molecül bewege sich so lange geradlinig fort, bis es entweder gegen ein anderes Molecül, oder gegen eine der grossen parallelen Wände stösst. Uebrigens würde die Berücksichtigung der Seitenwände an dem Endresultate gar nichts ändern, und nur die Entwickelung weitläufiger machen.
 
-容器の形は結果にかかわらないので、考えるのにもっとも都合のよい形を選ぼう。容器はごく平たく、二枚の平らな平行の壁が互いにごく近く向かい合っていて、その間隔が容器のほかの寸法に比べて無視できるほど小さいとする。そうすると、分子が小さい側壁（Seitenwand）に衝突する場合を特に考えに入れる必要はなく、どの分子も、ほかの分子か、大きな平行の壁の一方に衝突するまでは、まっすぐに進むと仮定できる。なお、側壁を考えに入れても、最後の結果はまったく変わらず、式の展開が長くなるだけである。
+容器の形は結果にかかわらないので、考えるのにもっとも都合のよい形を選ぼう。容器は [p.371] ごく平たく、二枚の平らな平行の壁が互いにごく近く向かい合っていて、その間隔が容器のほかの寸法に比べて無視できるほど小さいとする。そうすると、分子が小さい側壁（Seitenwand）に衝突する場合を特に考えに入れる必要はなく、どの分子も、ほかの分子か、大きな平行の壁の一方に衝突するまでは、まっすぐに進むと仮定できる。なお、側壁を考えに入れても、最後の結果はまったく変わらず、式の展開が長くなるだけである。
 
 ### ¶67　p.371
 
@@ -492,11 +492,11 @@
 
 分子どうしが運動を互いに乱すことはなく、どの分子も壁に当たるまでまっすぐに飛び続けると仮定しても、壁が受ける衝突の総数は変わらない。
 
-### ¶70　p.371
+### ¶70　p.371–372
 
 > Ferner ist es zwar in der Wirklichkeit nicht nöthig, dass ein Molecül, wie es nach den gewöhnlichen Elasticitätsgesetzen bei elastischen Kugeln an einer vollkommen ebenen Wand seyn müsste, unter demselben Winkel und mit derselben Geschwindigkeit von der Wand zurückfliegt, welche es beim Heranfliegen hatte; nach den Regeln der Wahr- [p.372] scheinlichkeit kann man aber annehmen, dass es eben so viele Molecüle giebt, deren Zurückwerfungswinkel in ein gewisses Intervall, z. B. zwischen 60° und 61°, fällt, als solche, deren Einfallswinkel in dieses Intervall fällt, und auch an der Geschwindigkeit der Molecüle wird im Ganzen genommen durch die Wand nichts geändert. Es kann daher in dem Endresultate keinen Unterschied hervorbringen, wenn man annimmt, dass für jedes Molecül der Winkel und die Geschwindigkeit der Zurückwerfung gleich denen des Einfalls seyen. Hiernach würde ein Molecül in denselben Richtungen, welche ein Lichtstrahl zwischen ebenen Spiegeln wählt, so oft zwischen den beiden grossen Wänden hin- und hergehen, bis es einmal eine Seitenwand träfe, von dieser zurückgeworfen würde es eine ähnliche Reihe von Hin- und Hergängen beginnen u. s. f.
 
-さらに、実際には、分子が壁から、近づいてきたときと同じ角度と同じ速さ（Geschwindigkeit）で跳ね返るとはかぎらない。そうなるのは、ふつうの弾性の法則に従って、弾性のある球が完全に平らな壁に当たる場合である。しかし、確からしさ（Wahrscheinlichkeit）の規則に従えば、反射角がある区間、たとえば 60° から 61° のあいだに入る分子は、入射角がその区間に入る分子と同じ数だけあると仮定できる。また、全体として見れば、分子の速さも壁によってまったく変わらない。したがって、どの分子についても反射の角と速さが入射の角と速さに等しいと仮定しても、最後の結果に違いは生じない。そうすると、分子は、光線が平らな鏡のあいだでたどるのと同じ方向に、二つの大きな壁のあいだを行き来し、いつか側壁に当たると、そこで跳ね返されて、また同じような行き来の列を始める、ということになる。
+さらに、実際には、分子が壁から、近づいてきたときと同じ角度と同じ速さ（Geschwindigkeit）で跳ね返るとはかぎらない。そうなるのは、ふつうの弾性の法則に従って、弾性のある球が完全に平らな壁に当たる場合である。しかし、確からしさ（Wahrscheinlichkeit）の規則に従えば、[p.372] 反射角がある区間、たとえば 60° から 61° のあいだに入る分子は、入射角がその区間に入る分子と同じ数だけあると仮定できる。また、全体として見れば、分子の速さも壁によってまったく変わらない。したがって、どの分子についても反射の角と速さが入射の角と速さに等しいと仮定しても、最後の結果に違いは生じない。そうすると、分子は、光線が平らな鏡のあいだでたどるのと同じ方向に、二つの大きな壁のあいだを行き来し、いつか側壁に当たると、そこで跳ね返されて、また同じような行き来の列を始める、ということになる。
 
 訳注：hin- und hergehen・Hin- und Hergängen のハイフンは、語の後半を省いた印で、誌面のとおり残した。träfe の後ろがコンマで次の文につながるのも誌面のとおり。
 
@@ -520,7 +520,7 @@
 
 訳注：<i>h</i>/cos <i>ϑ</i> は誌面では本文の行の中の小さな分数。角の記号は誌面で ϑ（シータの異体）。
 
-訳注：段の頭の schwindigkeit は、前の頁の終わりで切れた Geschwindigkeit（速さ）の後ろ半分。<i>u</i> は分子の速さ。<i>h</i> は前の頁までで定められた量で、この範囲では定義が出ない。
+訳注：p.373 の頭の schwindigkeit は、p.372 の終わりの Ge- と合わせて Geschwindigkeit（速さ）となる。<i>u</i> は分子の速さ。<i>h</i> は同じ段で定めた、二つの壁の間隔。
 
 ### ¶73　p.373
 
@@ -550,13 +550,13 @@
 
 訳注：Gränzkreise（境の円）は当時の綴り（今の Grenzkreise）。
 
-### ¶74　p.373
+### ¶74　p.373–374
 
 > 17. Um die Stärke eines Stosses zu bestimmen, muss die ganze Geschwindigkeit in zwei Componenten zerlegt werden, die eine parallel der Wand, die andere senkrecht darauf. Die erstere wird durch den Stoss nicht geändert, und kommt also bei der Bestimmung der Stärke des Stosses nicht in Betracht, die letztere aber, welche ihrer Grösse nach durch <i>u</i>.cos ϑ dargestellt wird, wird durch den Stoss in die entgegengesetzte verwandelt. Die Wirkung der Wand auf das Molecül besteht also darin, dass sie ihm in der Richtung der Normale in dem einen Sinne die Geschwindigkeit <i>u</i> cos ϑ entzieht, und im anderen Sinne dieselbe Geschwindigkeit mittheilt, oder, was dasselbe ist, dass sie ihm im letzteren Sinne die Geschwindigkeit 2<i>u</i>.cos ϑ mittheilt. Daraus ergiebt sich als Grösse der Bewegung, [p.374] welche dem Molecüle mitgetheilt wird, wenn wir die Masse des Molecüls mit <i>m</i> bezeichnen:
 >
 > (3) 2<i>mu</i>.cos ϑ.
 
-17. 一回の衝突の強さを決めるには、速さ（Geschwindigkeit）の全体を二つの成分に分けなければならない。一つは壁（Wand）に平行な成分、もう一つは壁に垂直な成分である。前者は衝突によって変わらないので、衝突の強さを決めるときには考えに入れなくてよい。後者は大きさが <i>u</i> cos ϑ で表され、衝突によって逆向きのものに変わる。したがって、壁が分子に及ぼす作用は、法線の方向の一方の向きに速さ <i>u</i> cos ϑ を奪い、もう一方の向きに同じ速さを与えることである。同じことだが、後者の向きに速さ 2<i>u</i> cos ϑ を与えることである。ここから、分子の質量を <i>m</i> とすると、分子に与えられる運動の量（Grösse der Bewegung）は次のとおりになる。
+17. 一回の衝突の強さを決めるには、速度（Geschwindigkeit）の全体を二つの成分に分けなければならない。一つは壁（Wand）に平行な成分、もう一つは壁に垂直な成分である。前者は衝突によって変わらないので、衝突の強さを決めるときには考えに入れなくてよい。後者は大きさが <i>u</i> cos ϑ で表され、衝突によって逆向きのものに変わる。したがって、壁が分子に及ぼす作用は、法線の方向の一方の向きに速度 <i>u</i> cos ϑ を奪い、もう一方の向きに同じ速度を与えることである。同じことだが、後者の向きに速度 2<i>u</i> cos ϑ を与えることである。ここから、分子の質量を <i>m</i> とすると、[p.374] 分子に与えられる運動の量（Grösse der Bewegung）は次のとおりになる。
 
 (3) 2<i>mu</i> cos ϑ
 
@@ -596,7 +596,7 @@
 
 ここで壁が自由に動けるものと考えると、分子の衝突によって壁が押し戻されないためには、反対の側から逆向きの力がはたらいていなければならない。衝突の数が非常に多く、一つ一つの衝突は弱いので、この逆向きの力は絶え間なくはたらく力と考えてよい。この力の強さは、前の式で表された運動を単位時間のあいだに生み出せる、ということで決まる。ところで、力が単位時間のあいだに生み出せる運動の量は、その力そのものの尺度である。したがって前の式は、そのままその力を表し、それゆえ、その力とつり合っている、気体（Gas）が及ぼす圧力（Druck）も表す。
 
-### ¶78　p.374
+### ¶78　p.374–375
 
 > Nennen wir den Flächeninhalt der Wand α, und den Druck auf die Flächeneinheit <i>p</i>, so ergiebt sich;
 >
@@ -610,7 +610,7 @@
 
 <i>p</i> = <i>nmu</i><sup>2</sup>/3α<i>h</i>
 
-この式に出てくる積 α<i>h</i> は、容器（Gefäss）の容積、つまり気体の体積（Volumen）を表す。これを <i>v</i> とすると、次のようになる。
+[p.375] この式に出てくる積 α<i>h</i> は、容器（Gefäss）の容積、つまり気体の体積（Volumen）を表す。これを <i>v</i> とすると、次のようになる。
 
 (6) <i>p</i> = <i>nmu</i><sup>2</sup>/3<i>v</i>
 
@@ -654,11 +654,11 @@
 
 訳注：活力（lebendige Kraft）は今の運動エネルギーに当たる。進む運動（fortschreitende Bewegung）は今の並進運動に当たる。式の番号 (6<sub>a</sub>) は誌面では 6 に小さな a が添えてある。Const. は定数（Constante）の略。
 
-### ¶81　p.375
+### ¶81　p.375–376
 
 > 18. Wir können die gefundenen Gleichungen zunächst zu einem interessanten Schlusse anwenden, nämlich zur [p.376] Bestimmung der Geschwindigkeit <i>u</i>, mit welcher sich die einzelnen Gasmolecüle bewegen.
 
-18. 得られた式は、まず一つの興味深い結論に使うことができる。つまり、一つ一つの気体の分子が動く速さ <i>u</i> を決めることである。
+18. 得られた式は、まず一つの興味深い結論に使うことができる。つまり、[p.376] 一つ一つの気体の分子が動く速さ <i>u</i> を決めることである。
 
 ### ¶82　p.376
 
@@ -678,7 +678,7 @@
 
 (7) <i>u</i><sup>2</sup> = 3<i>gpv</i>/<i>q</i>
 
-訳注：Schwerkraft <i>g</i>（重力）は、ここでは重力の加速度を指す（次の段で <i>g</i> = 9.80896 メートル）。
+訳注：Schwerkraft <i>g</i>（重力）は、ここでは重力の加速度を指す（次の段で <i>g</i> = 9.80896 メートル。今の書き方では 9.80896 m/s²）。
 
 ### ¶83　p.376
 
@@ -782,7 +782,7 @@
 
 このとき、単位をそろえるために、熱量（Wärmemenge）を普通の熱の単位ではなく、活力の力学的な単位、言いかえれば仕事の単位で測ったものと考える。それには、普通のやり方で測った熱量を、仕事の単位に対する熱の当量（Wärmeaequivalent）で割ればよい。この当量を、前と同じく <i>A</i> と呼ぶ。こうして決めた熱量を <i>H</i> と呼ぶことにする。
 
-### ¶89　p.377
+### ¶89　p.377–378
 
 > Bezeichnen wir ferner die specifische Wärme des Gases bei constantem Volumen, oder die wahre specifische Wärme mit <i>c</i>, so ist die Vermehrung der in dem Gasquantum <i>q</i> enthaltenen Wärmemenge bei einer Temperaturerhöhung um <i>dT</i>:
 >
@@ -802,7 +802,7 @@
 
 (9) <i>H</i> = <i>qc</i>/<i>A</i>・<i>T</i>
 
-定数を足す必要はない。前に述べたように、気体の中にある熱は進む運動の活力に比例し、したがって絶対温度に比例するからである。
+[p.378] 定数を足す必要はない。前に述べたように、気体の中にある熱は進む運動の活力に比例し、したがって絶対温度に比例するからである。
 
 訳注：Gasquantum <i>q</i> は気体の量（重さで測った量）。誌面では式 (9) の後の文が p.378 の頭から始まり、字下げが無いので同じ段の続きとした。
 
@@ -814,7 +814,7 @@
 
 訳注：誌面では Ausdruck の s が浮いて「Au<sup>s</sup>druck」のように組まれている。組みの乱れで、語は Ausdruck。
 
-### ¶91　p.378
+### ¶91　p.378–379
 
 > Die Wärmemenge, welche man dem Gasquantum <i>q</i> mittheilen muss, damit seine Temperatur um <i>dT</i> und sein Volumen um <i>dv</i> wächst, wird ausgedrückt durch
 >
@@ -868,7 +868,7 @@
 
 (10) <i>q</i>(<i>c'</i> − <i>c</i>)/<i>A</i>・<i>T</i> = <i>pv</i>
 
-この式を使うと、(9) は次のようになる。
+[p.379] この式を使うと、(9) は次のようになる。
 
 (11) <i>H</i> = <i>c</i>/(<i>c'</i> − <i>c</i>)・<i>pv</i>
 
@@ -914,7 +914,7 @@
 
 訳注：「unvollkommenen Gaszustande」は、気体が理想の気体からずれている状態（実在の気体であること）を指す。
 
-### ¶94　p.379
+### ¶94　p.379–380
 
 > Für diejenigen einfachen Gase, welche in Bezug auf ihr Volumen keine Unregelmässigkeiten zeigen, und die [p.380] zusammengesetzten, welche bei der Zusammensetzung keine Volumenverminderung erlitten haben, ist <i>γ</i> und somit auch <i>K</i>/<i>H</i> gleich. Bei diesen Gasen ist angenähert:
 >
@@ -926,7 +926,7 @@
 >
 > Für diejenigen zusammengesetzten Gase dagegen, deren Volumen bei der Zusammensetzung abgenommen hat, ist <i>γ</i> grösser und demgemäss <i>K</i>/<i>H</i> kleiner, und zwar um so mehr, je kleiner das Volumen der Verbindung im Verhältniss zu der Summe der Volumen ihrer Bestandtheile ist, wenn die letzteren als sämmtlich gasförmig gedacht werden.
 
-体積の点で不規則さを示さない単体の気体と、化合のときに体積が減らなかった化合物の気体では、<i>γ</i> は等しく、したがって <i>K</i>/<i>H</i> も等しい。これらの気体では、およそ次のとおりである。
+体積の点で不規則さを示さない単体の気体と、[p.380] 化合のときに体積が減らなかった化合物の気体では、<i>γ</i> は等しく、したがって <i>K</i>/<i>H</i> も等しい。これらの気体では、およそ次のとおりである。
 
 <i>γ'</i>/<i>γ</i> = 1.421,
 

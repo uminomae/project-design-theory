@@ -7,7 +7,7 @@
 - 式の書き方：誌面で分数として縦に組まれた式は、/ で一行に書いた。誌面が掛け算に使う点（<i>m</i> . <i>c</i> . <i>a</i>）は原文では点のまま、訳では中黒（・）にした。独立の行の式は、原文でも訳でも独立の行に置いた。
 - 段の分け方：誌面の段落のとおり。題は一つの段にした（¶1）。
 - **訳は Claude（AI）によるもの。** 2026-11-23 に訳した。英訳・日本語訳などの既にある訳を見ずに、独語の原文から付けた。読む役に原文の起こしと訳の案を出させ、照らす役に原文と画像・訳を段ごとに照らさせ、Claude がつないで入れた（#175）。**人の校閲はまだ。** 誤訳がありうる。引用や論拠には原文を使う。訳語は `README.md` の用語集（クレーニッヒの表）でそろえた。`訳注：` の行は Claude の注。
-- クレーニッヒは、気体を、空っぽの空間を一定の速さでまっすぐに飛び、壁や互いにぶつかってはね返る、完全に弾性のある球（原子）の集まりと見る。壁のでこぼこで道筋は計算できないほど不規則になるが、確率の計算に従って、原子が六つの向きに同じ速さで動くと単純化してよい、とする。そこから、圧力が <i>nmc</i><sup>2</sup>/<i>v</i> に比例することを導き、<i>mc</i><sup>2</sup>（原子の活力）を絶対零度から数えた温度と置いて、マリオットの法則・ゲイ＝リュサックの法則・同じ体積に同じ数の原子、を出し、重さ・拡散・比熱・膨張と圧縮のときの温度に当てはめる。lebendige Kraft は「活力」（今の運動エネルギーに当たる。ここでは ½ の無い <i>mc</i><sup>2</sup>）と訳した。
+- クレーニッヒは、気体を、空っぽの空間を一定の速さでまっすぐに飛び、壁や互いにぶつかってはね返る、完全に弾性のある球（原子）の集まりと見る。壁のでこぼこで道筋は計算できないほど不規則になるが、確率の計算に従って、原子が六つの向きに同じ速さで動くと単純化してよい、とする。そこから、圧力が <i>nmc</i><sup>2</sup>/<i>v</i> に比例することを導き、<i>mc</i><sup>2</sup>（原子の活力）を絶対零度から数えた温度と置いて、マリオットの法則・ゲイ＝リュサックの法則・圧力と温度が等しければ同じ体積に同じ数の原子、を出し、重さ・拡散・比熱・膨張と圧縮のときの温度に当てはめる。lebendige Kraft は「活力」（今の運動エネルギーに当たる。ここでは ½ の無い <i>mc</i><sup>2</sup>）と訳した。
 - 段の見出しの頁は誌面の頁。段の途中で頁が変わるところは `[p.N]`。頁をまたいで切れた語は、ヘルムホルツ・クラウジウスの対訳と同じく「bis- [p.316] her」の形で残した。
 
 ### ¶1　p.315
@@ -60,7 +60,9 @@ VII. 気体の理論の大要　A. クレーニッヒ博士（著者からの寄
 
 > In einem rechtwinklig parallelepipedischen Gefäss mit ebenen Wänden und von den Dimensionen <i>x</i>, <i>y</i>, <i>z</i> seyen <i>n</i> Gasatome, jedes von der Masse <i>m</i>, enthalten. Der von dem Gefäss umschlossene Raum sey in 1/6 <i>n</i> gleiche Würfel zerlegt. In einem bestimmten Momente seyen in jedem dieser Würfel 6 Atome befindlich, die sich bezüglich in den Richtungen +<i>x</i>, −<i>x</i>, +<i>y</i>, −<i>y</i>, +<i>z</i>, −<i>z</i> mit der gemeinschaftlichen Geschwindigkeit <i>c</i> bewegen. Nehmen wir an, die Atome afficirten sich gegenseitig durchaus nicht, gingen vielmehr jedesmal bis zu einer Wand hin ungehindert fort. (Solche Atome, deren Mittelpunkte in derselben graden Linie sich bewegen, verhalten sich auch wirklich so, als ob sie einander nicht afficirten, da sie bei jedem Zusammenstoss nur ihre beiderseitigen Geschwindigkeiten vertauschen.) Es soll der Druck bestimmt werden, den z. B. eine der beiden Wände <i>yz</i> durch das Gas erleidet.
 
-平らな壁をもつ直方体の容器があり、その寸法を <i>x</i>, <i>y</i>, <i>z</i> とする。その中に、質量（Masse）がそれぞれ <i>m</i> の気体の原子が <i>n</i> 個入っているとする。容器に囲まれた空間を、等しい立方体 <i>n</i>/6 個に分ける。ある瞬間に、どの立方体にも原子が 6 個あり、それぞれ +<i>x</i>, −<i>x</i>, +<i>y</i>, −<i>y</i>, +<i>z</i>, −<i>z</i> の向きに、共通の速さ <i>c</i> で動いているとする。原子どうしは互いにまったく影響し合わず（afficiren）、毎回、壁のところまで妨げられずに進むと仮定しよう。（中心が同じ直線の上を動く原子どうしは、実際にも、互いに影響し合わないかのようにふるまう。ぶつかり合う（Zusammenstoss）たびに、互いの速さを取り替えるだけだからである。）ここで、たとえば二つある <i>yz</i> の壁の一方が気体から受ける圧力（Druck）を求めることにする。
+平らな壁をもつ直方体の容器があり、その寸法を <i>x</i>, <i>y</i>, <i>z</i> とする。その中に、質量（Masse）がそれぞれ <i>m</i> の気体の原子が <i>n</i> 個入っているとする。容器に囲まれた空間を、等しい立方体 <i>n</i>/6 個に分ける。ある瞬間に、どの立方体にも原子が 6 個あり、それぞれ +<i>x</i>, −<i>x</i>, +<i>y</i>, −<i>y</i>, +<i>z</i>, −<i>z</i> の向きに、共通の速さ <i>c</i> で動いているとする。原子どうしは互いにまったく影響し合わず（afficiren）、毎回、壁のところまで妨げられずに進むと仮定しよう。（中心が同じ直線の上を動く原子どうしは、実際にも、互いに影響し合わないかのようにふるまう。ぶつかり合う（Zusammenstoss）たびに、互いの速度を取り替えるだけだからである。）ここで、たとえば二つある <i>yz</i> の壁の一方が気体から受ける圧力（Druck）を求めることにする。
+
+訳注：Geschwindigkeit はふつう「速さ」と訳したが、向きを含む所（¶7 の取り替え、¶15・¶16 の鉛直の成分、¶21 の向きが逆のもの）は「速度」とした。
 
 訳注：「1/6 <i>n</i>」は誌面では小さな分数 ⅙ に <i>n</i> を続けた形。「bezüglich」はここでは「それぞれ（順に）」の意。「afficiren」は当時の語で「作用する・影響を及ぼす」。
 
@@ -112,7 +114,7 @@ VII. 気体の理論の大要　A. クレーニッヒ博士（著者からの寄
 
 <i>p</i><sub>1</sub> = <i>p</i><sub>2</sub>、<i>t</i><sub>1</sub> = <i>t</i><sub>2</sub>、<i>v</i><sub>1</sub> = <i>v</i><sub>2</sub> から <i>n</i><sub>1</sub> = <i>n</i><sub>2</sub> が出る。つまり、異なる気体でも、圧力と温度が等しければ、等しい空間には同じ数の原子が含まれる。
 
-訳注：誌面では「<i>v</i><sub>2</sub> = <i>v</i><sub>2</sub>」で、<i>v</i><sub>1</sub> = <i>v</i><sub>2</sub> の誤植と見える。原文は誌面のとおりに置き、訳では <i>v</i><sub>1</sub> = <i>v</i><sub>2</sub> とした。結論は今のアボガドロの法則に当たる（ただし本文は「分子」でなく「原子」と言う）。下付きの字は `<sub>` で示した。
+訳注：誌面では「<i>v</i><sub>2</sub> = <i>v</i><sub>2</sub>」で、<i>v</i><sub>1</sub> = <i>v</i><sub>2</sub> の誤植と見える。原文は誌面のとおりに置き、訳では <i>v</i><sub>1</sub> = <i>v</i><sub>2</sub> とした。結論は今のアボガドロの法則に当たる（ただし本文は「分子」でなく「原子」と言う）。
 
 ### ¶13　p.318
 
@@ -140,13 +142,13 @@ VII. 気体の理論の大要　A. クレーニッヒ博士（著者からの寄
 
 > Das Atom verlasse zur Zeit 0 die Erde mit einer Geschwindigkeit, deren verticale Componente <i>c</i> ist. Das Atom wird nach der Zeit <i>c</i>/<i>g</i> auf dem höchsten Punkte seiner [p.319] Bahn mit der Geschwindigkeit 0, und nach der Zeit 2<i>c</i>/<i>g</i> wieder auf der Erde mit der Geschwindigkeit <i>c</i> anlangen. In der Zeiteinheit wird es <i>g</i>/2<i>c</i> mal gegen die Erde mit der Geschwindigkeit <i>c</i> stossen; folglich ist sein Druck gegen die Erde oder sein Gewicht = <i>m</i>.<i>c</i>.<i>g</i>/2<i>c</i> = <i>mg</i>/2, also unabhängig von seiner Geschwindigkeit, d. h. auch unabhängig von seiner Temperatur.
 
-原子が、時刻 0 に、鉛直の成分（verticale Componente）が <i>c</i> である速さで地面を離れるとする。原子は、時間 <i>c</i>/<i>g</i> ののちに、その道筋（Bahn）のいちばん高い点に速さ 0 で達し、時間 2<i>c</i>/<i>g</i> ののちに、ふたたび速さ <i>c</i> で地面に戻る。単位時間のうちに、原子は <i>g</i>/2<i>c</i> 回、速さ <i>c</i> で地面に衝突する。したがって、地面に対する原子の圧力、つまりその重さは <i>m</i>・<i>c</i>・<i>g</i>/2<i>c</i> = <i>mg</i>/2 であり、原子の速さによらない。すなわち、その温度にもよらない。
+原子が、時刻 0 に、鉛直の成分（verticale Componente）が <i>c</i> である速度で地面を離れるとする。原子は、時間 <i>c</i>/<i>g</i> ののちに、その道筋（Bahn）のいちばん高い点に速さ 0 で達し、時間 2<i>c</i>/<i>g</i> ののちに、ふたたび速さ <i>c</i> で地面に戻る。単位時間のうちに、原子は <i>g</i>/2<i>c</i> 回、速さ <i>c</i> で地面に衝突する。したがって、地面に対する原子の圧力、つまりその重さは <i>m</i>・<i>c</i>・<i>g</i>/2<i>c</i> = <i>mg</i>/2 であり、原子の速さによらない。すなわち、その温度にもよらない。
 
 訳注：<i>g</i> は重力の加速度。「Erde」は前の段では「地球」、ここでは原子が離れる面として「地面」と訳した。
 
 訳注：重さが <i>mg</i>/2 となるのは誌面のとおり。¶8 で圧力を <i>m</i>・<i>c</i>・<i>a</i>（質量×速さ×単位時間の衝突の回数）と置いた式をそのまま当てはめたもので、衝突一回の運動量の変化を今の数え方の 2<i>mc</i> でなく <i>mc</i> としているため、<i>mg</i> の半分になる。
 
-### ¶16　p.319
+### ¶16　p.319–320
 
 > Es soll ferner, wenn ein Atom zwischen zwei horizontalen Wänden oscillirt, deren verticaler Abstand <i>z</i> ist, der Unterschied der Drucke bestimmt werden, welche das Atom nach unten und nach oben hin ausübt. Das Atom verlasse zur Zeit 0 die untere Wand mit einer Geschwindigkeit, deren verticale Componente <i>c</i> ist. Das Atom würde, wenn die obere Wand nicht da wäre, nach der Zeit <i>c</i>/<i>g</i> die Höhe <i>c</i><sup>2</sup>/2<i>g</i> mit der Geschwindigkeit 0 erreichen. Ist nun <i>z</i> > <i>c</i><sup>2</sup>/2<i>g</i>, so haben wir offenbar den eben betrachteten Fall. Das Atom übt nach unten den Druck <i>mg</i>/2, nach oben den Druck 0 aus, und die Differenz beider Drucke ist <i>mg</i>/2. Für den Fall <i>z</i> < <i>c</i><sup>2</sup>/2<i>g</i> dagegen erreicht das Atom die obere Wand nach der Zeit (<i>c</i> − √(<i>c</i><sup>2</sup> − 2<i>gz</i>))/<i>g</i> mit einer Geschwindigkeit, deren verticale Componente √(<i>c</i><sup>2</sup> − 2<i>gz</i>) ist. Setzt man in die oben für den Druck aufgestellte Formel <i>m</i>.<i>c</i>.<i>a</i> die der vorliegenden Aufgabe entsprechenden Werthe ein, so ergiebt sich, dass der Druck des Atoms nach unten
 >
@@ -158,13 +160,13 @@ VII. 気体の理論の大要　A. クレーニッヒ博士（著者からの寄
 >
 > ist, woraus für die Differenz beider Drucke wiederum der Werth <i>mg</i>/2 folgt. Da diess Resultat durch eine etwaige horizontale Componente der Bewegung eines Atoms gar nicht afficirt wird, so erleidet ein ge- [p.320] schlossenes Gefäss, in welchem <i>n</i> Atome von der Masse <i>m</i> enthalten sind, dadurch die Gewichtsvermehrung <i>nmg</i>/2.
 
-さらに、一つの原子が、鉛直の間隔が <i>z</i> の二枚の水平な壁のあいだを往復する（oscilliren）とき、原子が下へ向けて及ぼす圧力と上へ向けて及ぼす圧力の差を求めよう。原子は時刻 0 に、鉛直の成分（Componente）が <i>c</i> の速さで下の壁を離れるとする。上の壁がなければ、原子は時間 <i>c</i>/<i>g</i> の後に、高さ <i>c</i><sup>2</sup>/2<i>g</i> に速さ 0 で達する。そこで <i>z</i> > <i>c</i><sup>2</sup>/2<i>g</i> なら、明らかに、いま見た場合と同じである。原子は下へ <i>mg</i>/2 の圧力を、上へ 0 の圧力を及ぼし、二つの圧力の差は <i>mg</i>/2 である。これに対して <i>z</i> < <i>c</i><sup>2</sup>/2<i>g</i> の場合には、原子は時間 (<i>c</i> − √(<i>c</i><sup>2</sup> − 2<i>gz</i>))/<i>g</i> の後に、鉛直の成分が √(<i>c</i><sup>2</sup> − 2<i>gz</i>) の速さで上の壁に達する。先に圧力について立てた式 <i>m</i>・<i>c</i>・<i>a</i> に、この問題に当たる値を入れると、原子が下へ及ぼす圧力は
+さらに、一つの原子が、鉛直の間隔が <i>z</i> の二枚の水平な壁のあいだを往復する（oscilliren）とき、原子が下へ向けて及ぼす圧力と上へ向けて及ぼす圧力の差を求めよう。原子は時刻 0 に、鉛直の成分（Componente）が <i>c</i> の速度で下の壁を離れるとする。上の壁がなければ、原子は時間 <i>c</i>/<i>g</i> の後に、高さ <i>c</i><sup>2</sup>/2<i>g</i> に速さ 0 で達する。そこで <i>z</i> > <i>c</i><sup>2</sup>/2<i>g</i> なら、明らかに、いま見た場合と同じである。原子は下へ <i>mg</i>/2 の圧力を、上へ 0 の圧力を及ぼし、二つの圧力の差は <i>mg</i>/2 である。これに対して <i>z</i> < <i>c</i><sup>2</sup>/2<i>g</i> の場合には、原子は時間 (<i>c</i> − √(<i>c</i><sup>2</sup> − 2<i>gz</i>))/<i>g</i> の後に、鉛直の成分が √(<i>c</i><sup>2</sup> − 2<i>gz</i>) の速度で上の壁に達する。先に圧力について立てた式 <i>m</i>・<i>c</i>・<i>a</i> に、この問題に当たる値を入れると、原子が下へ及ぼす圧力は
 
-<i>mcg</i>/2(<i>c</i> − √(<i>c</i><sup>2</sup> − 2<i>gz</i>))、
+<i>mcg</i>/[2(<i>c</i> − √(<i>c</i><sup>2</sup> − 2<i>gz</i>))]、
 
 上へ及ぼす圧力は
 
-<i>m</i>√(<i>c</i><sup>2</sup> − 2<i>gz</i>)・<i>g</i>/2(<i>c</i> − √(<i>c</i><sup>2</sup> − 2<i>gz</i>))
+<i>m</i>√(<i>c</i><sup>2</sup> − 2<i>gz</i>)・<i>g</i>/[2(<i>c</i> − √(<i>c</i><sup>2</sup> − 2<i>gz</i>))]
 
 となる。ここから、二つの圧力の差として、ふたたび <i>mg</i>/2 という値が出てくる。この結果は、原子の運動に水平の成分があっても少しも影響を受けない（afficiren）。だから、質量 <i>m</i> の原子を <i>n</i> 個含む閉じた容器は、それによって <i>nmg</i>/2 だけ重さが増す。
 
@@ -174,9 +176,9 @@ VII. 気体の理論の大要　A. クレーニッヒ博士（著者からの寄
 
 > Hieraus lässt sich leicht ableiten, dass das *Archimedi'sche* Gesetz für Gase gültig seyn, und dass ein specifisch leichteres Gas innerhalb eines schwereren emporsteigen muss, und umgekehrt.
 
-ここから、アルキメデスの法則が気体についても成り立つこと、また比重（specifisches Gewicht）の小さい気体は、それより重い気体の中では上へ昇らなければならず、その逆も成り立つことが、たやすく導かれる。
+ここから、アルキメデスの法則が気体についても成り立たなければならないこと、また比重（specifisches Gewicht）の小さい気体は、それより重い気体の中では上へ昇らなければならず、その逆も成り立つことが、たやすく導かれる。
 
-訳注：「gültig seyn」は誌面のとおり（「成り立つ（はずである）」という接続法の形）。
+訳注：「gültig seyn」は誌面のとおり。seyn は sein の古い綴りの不定詞で、文末の muss がここにも掛かる（gültig seyn muss）。
 
 ### ¶18　p.320
 
@@ -200,11 +202,11 @@ VII. 気体の理論の大要　A. クレーニッヒ博士（著者からの寄
 
 式 <i>Q</i> = <i>nt</i> に当たる微分方程式（Differentialgleichung）は、体積を単位に測るなら、すべての気体が等しく一定の比熱（specifische Wärme）を持つことを表している。
 
-### ¶21　p.320
+### ¶21　p.320–321
 
 > Mehrere der oben abgeleiteten Gesetze sind bekanntlich durch die genauesten Versuche als nicht in aller Strenge richtig erkannt worden. Eine ganz unbeschränkte Gültig- [p.321] keit dieser Gesetze lässt sich auch nicht erwarten. Zwischen zwei parallelen ebenen Wänden, deren Entfernung <i>x</i> ist, sollen zwei Atome in derselben auf den Wänden senkrecht stehenden Linie oscilliren. Zur Zeit 0 soll von jeder Wand ein Atom mit der Geschwindigkeit <i>c</i> ausgehen. Es ist im Vorhergehenden angenommen, dass beide Atome sich gegenseitig nicht afficiren, dass deshalb jedes Atom die ganze Linie <i>x</i> immerfort hin und zurück durchläuft. Dann ist die Anzahl der Stösse beider Atome gegen eine Wand während der Zeiteinheit 2.<i>c</i>/2<i>x</i>. In Wirklichkeit gehen aber beide Atome nicht durch einander hindurch; sie stossen in der Mitte ihrer Bahn central zusammen und gehen, nachdem ihre gegenseitige Berührung aufgehört hat, mit Geschwindigkeiten auseinander, die den früheren gleich und entgegengesetzt sind. Es stossen also nicht beide Atome gegen beide Wände, sondern gegen eine Wand stösst immer dasselbe Atom. Hier sind nun je nach der verschiedenen Zeit, die für die Wirkung der Elasticität erforderlich ist, drei Fälle möglich, zwischen denen sich a priori nicht entscheiden lässt. Entweder gebraucht jedes Atom, um einmal den Weg von der Wand aus bis zum Zusammenstoss mit dem andern Atom und wieder bis zu der Wand zurück zu durchlaufen, genau die Zeit 2.½<i>x</i>/<i>c</i>, oder eine kleinere, oder eine grössere Zeit. Im ersten Falle ist die oben abgeleitete Formel für den Druck vollkommen richtig; im zweiten Falle würde der Druck <i>p</i> grösser als <i>nmc</i><sup>2</sup>/<i>v</i> seyn, im dritten Falle kleiner. — Aehnliche Betrachtungen lassen sich auch in Bezug auf mehrere der übrigen entwickelten Gesetze anstellen.
 
-上で導いた法則のいくつかは、よく知られているように、きわめて精密な実験（Versuch）によって、厳密には正しくないと認められている。これらの法則がまったく無制限に成り立つことも、期待できない。間隔が <i>x</i> の二枚の平行な平らな壁のあいだで、二つの原子が、壁に垂直な同じ一本の線の上を往復するとしよう。時刻 0 に、それぞれの壁から一つずつ原子が速さ <i>c</i> で出発するとする。これまでは、二つの原子は互いに影響しあわず、それゆえどちらの原子も線 <i>x</i> の全体をたえず行き来すると仮定してきた。そうすると、一枚の壁に対する二つの原子の衝突の回数は、単位時間あたり 2・<i>c</i>/2<i>x</i> になる。しかし実際には、二つの原子は互いを通り抜けはしない。二つは道のりの真ん中で正面から（central）衝突し、互いの接触が終わった後、前と大きさが等しく向きが逆の速さで離れていく。したがって、二つの原子がともに両方の壁に当たるのではなく、一枚の壁にはいつも同じ原子が当たる。ここで、弾性（Elasticität）がはたらくのに要する時間の違いに応じて、三つの場合がありうる。そのどれであるかは、前もって（a priori）は決められない。各原子が、壁を出て相手の原子と衝突し、ふたたび壁に戻るまでの道のりを一回通るのに、ちょうど時間 2・½<i>x</i>/<i>c</i> を要するか、それより短い時間か、長い時間を要するかである。第一の場合には、上で導いた圧力の式はまったく正しい。第二の場合には、圧力 <i>p</i> は <i>nmc</i><sup>2</sup>/<i>v</i> より大きくなり、第三の場合には小さくなる。――ほかに展開した法則のいくつかについても、同じような考察ができる。
+上で導いた法則のいくつかは、よく知られているように、きわめて精密な実験（Versuch）によって、厳密には正しくないと認められている。これらの法則がまったく無制限に成り立つことも、期待できない。間隔が <i>x</i> の二枚の平行な平らな壁のあいだで、二つの原子が、壁に垂直な同じ一本の線の上を往復するとしよう。時刻 0 に、それぞれの壁から一つずつ原子が速さ <i>c</i> で出発するとする。これまでは、二つの原子は互いに影響しあわず、それゆえどちらの原子も線 <i>x</i> の全体をたえず行き来すると仮定してきた。そうすると、一枚の壁に対する二つの原子の衝突の回数は、単位時間あたり 2・<i>c</i>/2<i>x</i> になる。しかし実際には、二つの原子は互いを通り抜けはしない。二つは道のりの真ん中で正面から（central）衝突し、互いの接触が終わった後、前と大きさが等しく向きが逆の速度で離れていく。したがって、二つの原子がともに両方の壁に当たるのではなく、一枚の壁にはいつも同じ原子が当たる。ここで、弾性（Elasticität）がはたらくのに要する時間の違いに応じて、三つの場合がありうる。そのどれであるかは、前もって（a priori）は決められない。各原子が、壁を出て相手の原子と衝突し、ふたたび壁に戻るまでの道のりを一回通るのに、ちょうど時間 2・½<i>x</i>/<i>c</i> を要するか、それより短い時間か、長い時間を要するかである。第一の場合には、上で導いた圧力の式はまったく正しい。第二の場合には、圧力 <i>p</i> は <i>nmc</i><sup>2</sup>/<i>v</i> より大きくなり、第三の場合には小さくなる。――ほかに展開した法則のいくつかについても、同じような考察ができる。
 
 訳注：<i>v</i> は体積を表す文字で、<i>p</i> = <i>nmc</i><sup>2</sup>/<i>v</i> は ¶8 で導いた圧力の式。「afficiren」は「作用を及ぼす・影響する」の意。
 
@@ -216,7 +218,7 @@ VII. 気体の理論の大要　A. クレーニッヒ博士（著者からの寄
 
 訳注：Temperaturverhältnisse は「温度のありさま・関係」。ここでは体積の変化にともなう温度の変わり方を指すので「温度の関係」と訳した。
 
-### ¶23　p.321
+### ¶23　p.321–322
 
 > Es seyen gegeben zwei Gefässe von gleichem Volumen und mit einer gemeinschaftlichen Scheidewand, das erste gefüllt mit <i>n</i> Gasatomen von der Masse <i>m</i> und der Ge- [p.322] schwindigkeit <i>c</i>, das zweite luftleer. Von der Scheidewand werde ein Stück <i>w</i> fortgenommen. Diejenigen Atome, welche gegen <i>w</i> gestossen haben würden, müssen nun durch die Oeffnung hindurchgehen und von den höckerigen Wänden des zweiten Gefässes nach verschiedenen Richtungen zurückprallen. Bald werden in der Zeiteinheit durch die Oeffnung <i>w</i> eben so viel Atome in der einen als in der entgegengesetzten Richtung passiren, und es herrscht in beiden Gefässen gleicher Druck. Bei diesem Vorgange ist aber offenbar <i>c</i> ungeändert geblieben, folglich auch <i>mc</i><sup>2</sup>. Hieraus ergiebt sich: wenn ein Gas sich ausdehnt, ohne einen Widerstand zu überwinden, so erleidet es dabei keine Temperaturveränderung.
 

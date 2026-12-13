@@ -465,7 +465,7 @@ pjdhiro が 2026-11-17 に、案のページのボタンで選んだ形（`docs/
 | Atom / Gasatom / Molecül | 原子／気体の原子／分子 | クレーニッヒは「分子」でなく「原子」と言う |
 | vollkommen (absolut) elastisch | 完全に弾性のある・完全に弾性的 | |
 | Stoss / Zusammenstoss / zurückprallen | 衝突／衝突・ぶつかり合い／はね返る | |
-| Geschwindigkeit / verticale Componente | 速さ／鉛直の成分 | |
+| Geschwindigkeit / verticale Componente | 速さ（向きを含む所は速度）／鉛直の成分 | |
 | oscilliren | 振動する／往復する | つり合いの位置のまわり（¶5）は振動、壁のあいだ（¶16・¶21）は往復 |
 | afficiren | 影響し合う・作用を及ぼす | |
 | Bahn | 道筋 | |
