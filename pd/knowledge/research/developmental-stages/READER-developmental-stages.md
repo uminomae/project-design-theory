@@ -237,7 +237,7 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 </div>
 
-図のマスの置き方は、オファロンが段階を分ける三つの問い（2020 年、p.18）とバルタの説明（2020 年、p.101）によるものです。各マスと「対象にできる」の列の言葉は、オファロンが段階ごとに現れる状態として並べた記述（pp.28–29）とバルタの説明（pp.73, 78, 79）から要約しました。6.0・6.5 の行は、オファロンの表 3 とバルタ pp.78–79 の記述を一つのマスにまとめたものです。4.0 の行の、価値観が育ちや文化で作られたことは、クック＝グロイターの多元の記述から取りました（2013 年、p.53）。「対象にできない」の列は、同じ資料とクック＝グロイター（2013 年）の段階の記述から読み取って書いたもので、論文にこの形の表はありません。
+図のマスの置き方は、オファロンが段階を分ける三つの問い（2020 年、p.18）とバルタの説明（2020 年、p.101）によるものです。各マスと「対象にできる」の列の言葉は、オファロンが段階ごとに現れる状態として並べた記述（pp.28–29）と、段階ごとの混同と状態の移りの表（表 2・表 3、pp.29–33）と、バルタの説明（pp.73, 78, 79）から要約しました。6.0・6.5 の行は、オファロンの表 3 とバルタ pp.78–79 の記述を一つのマスにまとめたものです。クック＝グロイターの段階の記述から取った語もあります。3.0 の行の、自分の声を持つことと少し離れて観た自分は専門家の記述（2013 年、pp.35–36）、3.5 の行の、自分の信念の矛盾は達成者の記述（p.42）、4.0 の行の、価値観が育ちや文化で作られたことは多元の記述（p.53）からです。「対象にできない」の列は、同じ資料とクック＝グロイター（2013 年）の段階の記述から読み取って書いたもので、論文にこの形の表はありません。
 
 <details><summary>詳しく — 段階と、一時的な状態</summary>
 
@@ -263,7 +263,7 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 <!--REF:発達-->
 
-出典：O'Fallon, T. (2020). [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf). *Integral Review* 16(1)（本文で確認。pp.18, 22, 26, 28–29）／Barta, K. (2020). [Seven Perspectives on the STAGES Developmental Model](https://integral-review.org/issues/vol_16_no_1_barta_seven_perspectives_on_the_stages_developmental_model.pdf). *Integral Review* 16(1)（本文で確認。pp.73, 78, 79, 101。ものの見方の広さスクリーナーの表と同じ）／Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego Development*](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（prepublication version・著者のサイトに置かれていた版の写しで、本文で確認。pp.3, 4, 7, 53。頁は論文の刷りの頁）
+出典：O'Fallon, T. (2020). [States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf). *Integral Review* 16(1)（本文で確認。pp.18, 22, 26, 28–33）／Barta, K. (2020). [Seven Perspectives on the STAGES Developmental Model](https://integral-review.org/issues/vol_16_no_1_barta_seven_perspectives_on_the_stages_developmental_model.pdf). *Integral Review* 16(1)（本文で確認。pp.73, 78, 79, 101。ものの見方の広さスクリーナーの表と同じ）／Cook-Greuter, S. R. (2013). [*Nine Levels of Increasing Embrace in Ego Development*](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（prepublication version・著者のサイトに置かれていた版の写しで、本文で確認。pp.3, 4, 7, 35–36, 42, 53。頁は論文の刷りの頁）
 
 ## 何が脅威に見え、どう守るかが、段階で変わる
 
