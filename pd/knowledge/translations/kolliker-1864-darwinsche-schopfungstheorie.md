@@ -22,7 +22,7 @@
 
 > Nicht leicht hat im Gebiete der Naturwissenschaften in neuerer Zeit ein Werk mehr Aufsehen gemacht als Darwin's Buch »On the origin of species, London 1860« und wurde von allen Seiten das Grossartige der Leistungen dieses Forschers anerkannt und der Werth seiner Untersuchungen als ein bleibender bezeichnet. — Die bisherigen Aeusserungen über Darwin's Arbeit, die übrigens meist als mehr weniger aphoristische zu bezeichnen sind, haben nun aber noch keineswegs zu einer Einigung der Ansichten geführt und ist es daher wohl nichts weniger als überflüssig, eine sorgfältige Prüfung derselben vorzunehmen. Sollte auch bei einer solchen Untersuchung, wie es bei der Schwierigkeit des Gegenstandes mehr als wahrscheinlich ist, das Wahre noch nicht herauskommen, so wird dieselbe doch gewiss, wenn sie nur unbefangen angestellt wird, den Zwiespalt der Ansichten läutern helfen und der richtigen Erkenntniss näher führen.
 
-自然科学の領域で近ごろ、ダーウィンの本『種の起源』（On the origin of species, London 1860）ほど評判を呼んだ著作はそうそう無く、この研究者の業績の壮大さはあらゆる方面から認められ、その研究の価値は永く残るものと評された。—— ところが、ダーウィンの仕事についてのこれまでの発言は、そもそも多かれ少なかれ断片的なものと言うべきものが大半であるが、見解の一致にはまだまったく至っていない。それゆえ、それを念入りに吟味することは、決して余計なことではないだろう。そのような検討によっても、事柄の難しさからしてありそうなことだが、真なるものがまだ出てこないとしても、その検討は、偏りなく行われさえすれば、見解の対立を澄ませ、正しい認識に近づける助けにはきっとなるだろう。
+自然科学の領域で近ごろ、ダーウィンの本『種の起源』（On the origin of species, London 1860）ほど評判を呼んだ著作はそうそう無く、この研究者の業績の壮大さはあらゆる方面から認められ、その研究の価値は永く残るものと評された。—— ところが、ダーウィンの仕事についてのこれまでの発言は、そもそも多かれ少なかれ断片的なものと言うべきものが大半であるが、見解の一致にはまだまったく至っていない。それゆえ、それを念入りに吟味することは、決して余計なことではないだろう。そのような検討によっても、事柄の難しさからしてきわめてありそうなことだが、真なるものがまだ出てこないとしても、その検討は、偏りなく行われさえすれば、見解の対立を澄ませ、正しい認識に近づける助けにはきっとなるだろう。
 訳注：「London 1860」は誌面のとおり。『種の起源』の初版は 1859 年 11 月に London の Murray から出た。
 
 ### ¶3　p.174–175
@@ -37,7 +37,7 @@
 
 > Mit Bezug auf seine *Grundanschauungen* ist erstens hervorzuheben, dass Darwin im vollsten Sinne des Wortes *Teleolog* ist. Ganz bestimmt sagt er (Erste Aufl. St. 199, 200), dass jede Einzelnheit im Baue eines Thieres zum Besten desselben erschaffen worden sei und fasst er die ganze Formenreihe der Thiere nur von diesem Gesichtspuncte auf. Zweitens glaubt Darwin nicht an allgemeine Naturgesetze, die in ganz selbstständigen Schöpfungen auch immer in derselben Weise sich kund geben und kommt er so zu dem Ausspruche, dass die Einheit in der Formenreihe aller Geschöpfe (unity of type), ihre natürlichen Verwandtschaften und vielen Uebergänge nur nach seiner Theorie einer allmählichen Entwicklung derselben auseinander, eines genetischen Zusammenhanges derselben erklärt werden könne. Wäre jede Species selbstständig geschaffen, so liesse sich diese wunderbare Harmonie nicht begreifen.
 
-その*根本の見方*について言えば、第一に強調すべきは、ダーウィンが言葉の最も完全な意味で*目的論者（Teleolog）*だということである。彼はきわめてはっきりと（初版 199・200 頁）、動物の体のつくりのあらゆる細部は、その動物の利益のために創造されたのだと言い、動物の形の系列全体をこの観点からだけとらえている。第二に、ダーウィンは、まったく独立した創造においても常に同じ仕方で現れる一般的な自然法則というものを信じず、こうして、すべての生き物の形の系列にある統一（unity of type）、それらの自然の類縁関係、そして多くの移行は、それらが互いから次第に発展（Entwicklung）したという彼の理論、すなわちそれらの発生上のつながり（genetischer Zusammenhang）によってのみ説明できる、という言明に至る。もし種がそれぞれ独立に創造されたのであれば、この驚くべき調和は理解できないだろう、というのである。
+その*根本の見方*について言えば、第一に強調すべきは、ダーウィンが言葉の最も完全な意味で*目的論者*（Teleolog）だということである。彼はきわめてはっきりと（初版 199・200 頁）、動物の体のつくりのあらゆる細部は、その動物の利益のために創造されたのだと言い、動物の形の系列全体をこの観点からだけとらえている。第二に、ダーウィンは、まったく独立した創造においても常に同じ仕方で現れる一般的な自然法則というものを信じず、こうして、すべての生き物の形の系列にある統一（unity of type）、それらの自然の類縁関係、そして多くの移行は、それらが互いから次第に発展（Entwicklung）したという彼の理論、すなわちそれらの発生上のつながり（genetischer Zusammenhang）によってのみ説明できる、という言明に至る。もし種がそれぞれ独立に創造されたのであれば、この驚くべき調和は理解できないだろう、というのである。
 訳注：「初版 199・200 頁」は『種の起源』初版（1859）の頁と読んだ。原文の略記「St.」（注1 にも出る）の意味は、誌面に説明が無い。
 
 ### ¶5　p.175
@@ -63,7 +63,7 @@
 > Aehnlich verhält es sich auch mit den *Tauben*, auf die Darwin so hohen Werth legt, und ist hier namentlich hervorzuheben, dass noch [p.176] keinerlei Untersuchungen über die wichtige Frage vorliegen, welche Formen bei diesen Thieren krankhaften Ursprunges sind und durch Vererbung eine gewisse Constanz erhielten. So gut als ein Mops nicht eine Species sondern ein Hundecretin ist, könnten auch die kurzschnäbeligen Tauben u. a. in den Bereich des Pathologischen gehören.
 
 ダーウィンがきわめて重きを置く*ハト*についても同様であり、ここでとりわけ強調すべきは、[p.176] この動物で、どの形が病的な起源のもので、遺伝によってある程度の恒常性を得たのか、という重要な問いについての研究が、まだまったく無いことである。パグが一つの種ではなく犬のクレチン（Hundecretin）であるのと同じく、嘴の短いハトなども病的なものの領域に属するのかもしれない。
-訳注：Hundecretin は Hund（犬）と Cretin（クレチン病の者）をつないだ語。クレチン病は先天性の甲状腺機能の低下による発育の障害で、当時の医学の語。
+訳注：Hundecretin は Hund（犬）と Cretin（クレチン病の者）をつないだ語。パグを、種ではなく、人のクレチン病に当たる病的な形の犬だとする言い方。Cretin は当時の医学の語で、クレチン病は今は先天性の甲状腺機能の低下による発育の障害を指す。
 
 ### ¶9　p.176
 
@@ -146,7 +146,7 @@
 
 > Wenn Darwin Recht hat, muss sich zeigen lassen, dass durch Züchtung [p.178] Formen entstehen, die wie die jetzigen scharf getrennten Thierformen sich nicht mehr fruchtbar paaren, was nicht geschehen ist.
 
-ダーウィンが正しいのなら、育種（Züchtung）によって、今のはっきり分かれた動物の形のように、[p.178] もはや交配して子をなさない形が生じることを示せるはずである。だが、それはなされていない。
+ダーウィンが正しいのなら、育種（Züchtung）によって、[p.178] 今のはっきり分かれた動物の形のように、もはや交配して子をなさない形が生じることを示せるはずである。だが、それはなされていない。
 
 ### ¶22　p.178
 
@@ -158,7 +158,7 @@
 
 > Die Varietäten entstehen ohne Einwirkung von Zweckbegriffen oder eines Principes des Nützlichen nach allgemeinen Naturgesetzen und sind nützlich oder schädlich oder indifferent. Die Annahme dass ein Organismus *nur* eines bestimmten Zweckes wegen da sei und nicht allein die Verkörperung eines allgemeinen Gedankens oder Gesetzes darstelle, setzt eine einseitige Auffassung des ganzen Seienden voraus. Allerdings hat jedes Organ, erfüllt jeder Organismus seinen Zweck, allein darauf beruht der Grund seiner Existenz nicht. Jeder Organismus ist auch hinreichend vollkommen für den Zweck, dem er dient und ist ein Grund für seine Vervollkommnung wenigstens nicht in ihm zu suchen.
 
-変種は、目的の概念や有用なものの原理の作用なしに、一般の自然法則にしたがって生じ、有用でもあり、有害でもあり、どちらでもないこともある。ある生物が、ある決まった目的のため*だけ*にそこにあり、一般の考えや法則の具体化（Verkörperung）を表すだけのものではない、という想定は、存在するもの全体についての一面的な見方を前提している。たしかに、どの器官も、どの生物も、その目的を果たしている。しかし、その存在の根拠はそこにあるのではない。どの生物も、自分が仕える目的のためには十分に完全でもあり、それが完成されていく根拠は、少なくともその生物の中に求めるべきではない。
+変種は、目的の概念や有用なものの原理の作用なしに、一般の自然法則にしたがって生じ、有用でもあり、有害でもあり、どちらでもないこともある。ある生物が、ある決まった目的のため*だけ*にそこにあり、一般の考えや法則の具体化（Verkörperung）を表すだけのものではない、という想定は、存在するもの全体についての一面的な見方を前提している。たしかに、どの器官にもその目的があり、どの生物もその目的を果たしている。しかし、その存在の根拠はそこにあるのではない。どの生物も、自分が仕える目的のためには十分に完全でもあり、それが完成されていく根拠は、少なくともその生物の中に求めるべきではない。
 
 ### ¶24　p.178
 
@@ -249,7 +249,7 @@ B. 自然全体を支配する発展の法則（Entwicklungsgesetz）の作用�
 
 > Bei der ersten Möglichkeit könnte man sich einen colossalen ursprünglichen Keim denken. Um diesen hätte sich eine Schale zu bilden und dann könnte das Ganze in seichtem Gewässer nach dem Typus der Vögel und beschuppten Amphibien zu einem Thiere von einer solchen Grösse sich entfalten, dass dasselbe nach dem Durchbrechen der Schale gleich fähig wäre, für sich allein fortzukommen, etwa wie jetzt eine junge Schlange oder ein Saurier. — Diesen Gedanken hat Oken seiner Zeit ausgesponnen, doch entfernt sich derselbe von allem Erfahrungsgemässen in einer solchen Weise, dass er wohl keinen Anhänger gehabt hat und auch kaum je haben wird, es sei denn, dass R. Wagner sich zu demselben zu bekennen gedenkt, da er gelegentlich die Vermuthung geäussert hat, es sei ein aus Zellen gebildeter Keimstock der Ausgangspunct der Schöpfung aller Organismen gewesen. Da jedoch R. Wagner wohlweislich es unterlassen hat zu schildern, wie von einem solchen Keimstocke Säugethiere und höhere Geschöpfe überhaupt sich ablösten, so nehme ich an, dass es ihm wohl nicht unangenehm sein wird, wenn dieser phantastische Keimstock keiner weiteren kritischen Beleuchtung unterzogen wird.
 
-第一の可能性については、途方もなく大きな原初の胚を考えることができるだろう。そのまわりに殻ができ、それから全体が浅い水の中で、鳥や鱗のある両生類（beschuppte Amphibien）の型にしたがって、殻を破るとすぐに独りで生きていけるほどの大きさの動物に育った、というのである。ちょうど今の若いヘビやトカゲのように。—— この考えはかつてオーケン（Oken）が紡ぎ出したものだが、あらゆる経験にかなうことからあまりにかけ離れているので、おそらく支持者はいなかったし、これからもまず現れないだろう。ただし、R・ヴァーグナー（R. Wagner）がこれを奉じるつもりなら別である。彼は折にふれて、細胞からなる胚の株（Keimstock）が、すべての生物の創造の出発点だった、という推測を述べたことがあるからである。しかし R・ヴァーグナーは、そのような胚の株から哺乳類やそもそも高等な生き物がどう分かれ出たのかを描くことを、賢明にも控えたので、この空想的な胚の株をこれ以上批判の光にあてなくても、彼はおそらく不愉快には思わないだろう、と私は考える。
+第一の可能性については、途方もなく大きな原初の胚を考えることができるだろう。そのまわりに殻ができなければならず、そうすれば全体は浅い水の中で、鳥や鱗のある両生類（beschuppte Amphibien）の型にしたがって、殻を破るとすぐに独りで生きていけるほどの大きさの動物に育ちうるだろう、というのである。ちょうど今の若いヘビやトカゲのように。—— この考えはかつてオーケン（Oken）が紡ぎ出したものだが、あらゆる経験にかなうことからあまりにかけ離れているので、おそらく支持者はいなかったし、これからもまず現れないだろう。ただし、R・ヴァーグナー（R. Wagner）がこれを奉じるつもりなら別である。彼は折にふれて、細胞からなる胚の株（Keimstock）が、すべての生物の創造の出発点だった、という推測を述べたことがあるからである。しかし R・ヴァーグナーは、そのような胚の株から哺乳類やそもそも高等な生き物がどう分かれ出たのかを描くことを、賢明にも控えたので、この空想的な胚の株をこれ以上批判の光にあてなくても、彼はおそらく不愉快には思わないだろう、と私は考える。
 訳注：「鱗のある両生類（beschuppte Amphibien）」は、当時の分類で爬虫類を両生類に含めて呼んだ言い方。¶50 にも出る。
 訳注：Oken はローレンツ・オーケン、R. Wagner はルドルフ・ヴァーグナーと読める。誌面は姓と頭文字だけ。
 
@@ -258,6 +258,7 @@ B. 自然全体を支配する発展の法則（Entwicklungsgesetz）の作用�
 > An die Stelle der erwähnten ersten Möglichkeit hat in neuester Zeit Karl Snell in Jena (Die Schöpfung des Menschen, Jena 1863) wenigstens mit Bezug auf den Menschen die zweit genannte gesetzt, doch erfährt man aus der Arbeit dieses Gelehrten nicht, wie er im Einzelnen diese langsame Entwicklung sich denkt. Snell macht auf das Larvenleben der Insecten aufmerksam und scheint sich zu denken, dass der Mensch (und folgerichtig auch das Säugethier) unter gewissen embryonalen Formen lange lebte. Da aber keine dieser Formen so ist, dass ein selbstständiges Leben in denselben möglich wäre, so müsste Snell annehmen, dass ein Säugethierkeim 1. etwa eine Fischform lieferte, die dann 2. allenfalls in eine Batrachierform überging und vielleicht erst 3. eine Säugethierform [p.181] erzeugte. Snell denkt sich, dass der Mensch lange lange Zeit, durch viele Aeonen in den primitiven Formen lebte und sich fortpflanzte und macht sich höchst originelle Vorstellungen von diesen Vorfahren des Menschen. Obschon im Bau Thieren gleich, sollen sie doch keine Thiere gewesen sein und namentlich durch den Blick und Ausdruck sich unterschieden haben, die ihnen etwas »Ergreifendes, Ahnungsvolles und Tiefes« verliehen! — Obschon Gegner der Darwin'schen Theorie, dass der Mensch durch natürliche Züchtung aus den Thieren hervorgegangen, so meint er doch, dass aus Einer Stammgattung, welche zu den Voreltern des Menschen zählte, sowohl Menschliches als Thierisches hervorging und die Schranke zwischen Mensch und Thier ursprünglich nicht bestand!
 
 上に挙げた第一の可能性の代わりに、最近、イェーナのカール・スネル（Karl Snell）（『人間の創造』Die Schöpfung des Menschen, Jena 1863）が、少なくとも人間については、二つ目に挙げたものを置いた。しかし、この学者の仕事からは、彼がこのゆっくりとした発生を個々にどう考えているのかは分からない。スネルは昆虫の幼虫の生活に注意を促し、人間（そして筋道からいえば哺乳類も）が、ある種の胚の形のままで長く生きた、と考えているらしい。しかし、それらの形のどれも、その形で独立に生きることができるようなものではないので、スネルは、哺乳類の胚が 1. たとえば魚の形を生み、それが次に 2. ことによると両生類（Batrachier）の形に移り、おそらくやっと 3. 哺乳類の形を [p.181] 生んだ、と想定しなければならないだろう。スネルは、人間が長い長いあいだ、何アイオーンにもわたって原始的な形のまま生き、繁殖したと考え、人間のこの祖先について、きわめて独特な考えを抱いている。それらは体のつくりでは動物と同じでも、動物ではなかったとされ、とりわけまなざしと表情によって区別され、それがそれらに何か「心を揺さぶる、予感に満ちた、深いもの」を与えていたというのである！ —— スネルは、人間が自然選択によって動物から生じたというダーウィンの理論には反対しながら、人間の祖先に数えられる一つの祖先の属から、人間的なものも動物的なものも生じ、人間と動物の境はもともと無かった、と考えるのである！
+訳注：「Jena 1863」は誌面のとおり。スネルはイェーナ大学の数学と物理学の教授で、この本の題の頁にある刊行地は Leipzig（Arnoldische Buchhandlung, 1863）。
 訳注：Batrachier は当時、両生類全体を指すこともあれば、カエルの類（無尾類）を指すこともある。ここでは魚と哺乳類のあいだの段として挙がっており、「両生類」と訳した。¶61 の Batrachier も参照。
 
 ### ¶39　p.181
@@ -307,9 +308,9 @@ B. 自然全体を支配する発展の法則（Entwicklungsgesetz）の作用�
 
 > 1. Vor Allem nenne ich den *Generationswechsel*, bei dem höhere Thiere Formen durchlaufen, die mit gewissen einfachen Typen übereinstimmen und nicht unmittelbar aus diesen durch Metamorphose hervorgehen, sondern durch einen Act ungeschlechtlicher Zeugung entstehen, bei welchem das zeugende Vorthier (Amme) nicht nothwendig zu Grunde geht. — Namentlich sind es aber gewisse Formen des Generationswechsels, die zusammen mit der andern Zeugungsgeschichte der betreffenden Thierabtheilungen sogar lebhaft für meine Hypothese der [p.182] heterogenen Zeugung zu sprechen scheinen, und zwar diejenigen der Hydrozoa (Huxley).
 
-1. 何よりもまず、私は*世代交代（Generationswechsel）*を挙げる。世代交代では、より高い動物が、ある単純な型と一致する形を通るが、それらの形から変態（Metamorphose）によって直接に生じるのではなく、無性の生殖の働きによって生じ、そのとき生む側の前の動物（乳母 Amme）は必ずしも滅びない。—— とりわけ、世代交代のある種の形は、その動物の群のほかの生殖の歴史とあわせて、私の [p.182] 異種発生の仮説を強く支えるようにさえ見える。すなわち、ヒドロ虫類（Hydrozoa）（ハクスリー）のそれである。
+1. 何よりもまず、私は*世代交代*（Generationswechsel）を挙げる。世代交代では、より高い動物が、ある単純な型と一致する形を通るが、それらの形から変態（Metamorphose）によって直接に生じるのではなく、無性の生殖の働きによって生じ、そのとき生む側の前の動物（乳母 Amme）は必ずしも滅びない。—— とりわけ、世代交代のある種の形は、その動物の群のほかの生殖の歴史とあわせて、私の [p.182] 異種発生の仮説を強く支えるようにさえ見える。すなわち、ヒドロ虫類（Hydrozoa）（ハクスリー）のそれである。
 訳注：Amme（乳母）は、世代交代の研究でステーンストルプ（Steenstrup）が使った語で、無性の生殖で次の世代を生む個体（または世代）を指す。
-訳注：「Hydrozoa (Huxley)」は、Hydrozoa という群の名がハクスリーによるものであることを示す。
+訳注：「Hydrozoa (Huxley)」は、ハクスリーの分け方による Hydrozoa を指すと読める。群の名 Hydrozoa はオーウェン（Owen, 1843）が先に使っている。ここでの Hydrozoa は、¶47 に挙がるとおり、今は鉢クラゲ類に入る Aurelia などのクラゲも含む広い群である。
 
 ### ¶47　p.182
 
@@ -322,7 +323,7 @@ B. 自然全体を支配する発展の法則（Entwicklungsgesetz）の作用�
 
 > Neben den Hydrozoen ist auch der Generationswechsel der *Echinodermen* erwähnenswerth, vor Allem wegen der so sonderbaren und abweichenden Formen der Larven, bei denen es gewiss sehr nahe liegt, sie mit fertigen einfachen Thierformen zu vergleichen, die einmal ein selbstständiges Leben führten. Es ist jedoch die Stellung dieser Larven doch eine andere, als die der polypoiden Ammen der einfachen Medusen, und gleichen sie mehr der Scyphistomaform der höheren Quallen, immerhin wird man es nicht als unmöglich bezeichnen können, dass auch einmal solche Larven existirten, die geschlechtlich sich fortpflanzten, um [p.183] so mehr wenn man bedenkt, dass eine Fortpflanzung durch Generationswechsel durchaus nicht allgemein den Echinodermen zukommt und es auch Arten giebt (Ophiolepis squamata, Asteracanthion Mülleri, Echinaster spec.), die aus Eiern direct Seesterne bilden. Diese Thatsache scheint mir um so mehr für einen auch hier noch jetzt sich vollziehenden Schöpfungsact zu sprechen, als bei andern Arten der Gattungen Ophiolepis und Asteracanthion nach Hensen's neuesten Erfahrungen auch Fortpflanzung durch Larven sich findet und somit die Verhältnisse an die erinnern, die die Medusen zeigen.
 
-ヒドロ虫類と並んで、*棘皮動物（Echinodermen）*の世代交代も挙げておく価値がある。とりわけ幼生の形がきわめて奇妙で外れているためであり、それを、かつて独立の生活を送った出来上がった単純な動物の形と比べたくなるのは、ごく自然なことである。もっとも、これらの幼生の位置は、単純なクラゲのポリプ状の乳母とは違い、むしろ高等なクラゲのスキフィストマの形に似ている。それでも、かつて有性で殖えるそのような幼生がいたことを、ありえないとは言えないだろう。[p.183] まして、世代交代による繁殖が棘皮動物にまったく一般的ではなく、卵から直接にヒトデをつくる種（Ophiolepis squamata、Asteracanthion Mülleri、Echinaster spec.）もあることを考えれば、なおさらである。この事実は、ここでも今なお起きつつある創造の働きを示しているように、私にはなおさら思われる。というのも、ヘンゼン（Hensen）の最新の観察によれば、Ophiolepis 属と Asteracanthion 属のほかの種には幼生による繁殖もあり、事情がクラゲに見られるものを思い起こさせるからである。
+ヒドロ虫類と並んで、*棘皮動物*（Echinodermen）の世代交代も挙げておく価値がある。とりわけ幼生の形がきわめて奇妙で外れているためであり、それを、かつて独立の生活を送った出来上がった単純な動物の形と比べたくなるのは、ごく自然なことである。もっとも、これらの幼生の位置は、単純なクラゲのポリプ状の乳母とは違い、むしろ高等なクラゲのスキフィストマの形に似ている。それでも、かつて有性で殖えるそのような幼生がいたことを、ありえないとは言えないだろう。[p.183] まして、世代交代による繁殖が棘皮動物にまったく一般的ではなく、卵から直接にヒトデをつくる種（Ophiolepis squamata、Asteracanthion Mülleri、Echinaster spec.）もあることを考えれば、なおさらである。この事実は、ここでも今なお起きつつある創造の働きを示しているように、私にはなおさら思われる。というのも、ヘンゼン（Hensen）の最新の観察によれば、Ophiolepis 属と Asteracanthion 属のほかの種には幼生による繁殖もあり、事情がクラゲに見られるものを思い起こさせるからである。
 訳注：Ophiolepis はクモヒトデの属、Asteracanthion と Echinaster はヒトデの属の名（当時の名）。Hensen はヴィクトル・ヘンゼンと読める。
 
 ### ¶49　p.183
@@ -373,13 +374,13 @@ B. 自然全体を支配する発展の法則（Entwicklungsgesetz）の作用�
 
 > Nehmen wir an, mein allgemeines Entwicklungsgesetz wirke so auf die Entwicklung der Organismen ein, dass dieselben nur ganz allmählich und langsam in neue Formen übergehen, so dass anfangs nur Varietäten und dann erst Species entstehen, so stellen wir uns factisch ganz auf den [p.185] Standpunct von Darwin und haben dann alle Einwürfe und Mängel zu tragen, die gegen seine Aufstellung auch von dieser Seite sich ergeben, vor Allem 1) dass kein allmähliches Entstehen einer Species aus einer andern demonstrirt ist, 2) dass aus vorweltlicher Zeit keine Uebergänge verschiedener Thierformen ineinander bekannt sind und 3) dass man keine Varietäten kennt, die wie Species auf die Dauer sich unfruchtbar begatten. Auch liesse sich vielleicht noch mit Recht sagen, dass bei der Annahme einer langsamen Entwicklung der Arten und Gattungen selbst die colossalen Zeitperioden kaum ausreichen möchten, die zwischen den verschiedenen Perioden der Bildung der Erdrinde in der Mitte liegen.
 
-私の一般の発展の法則が生物の発生にはたらいて、生物がまったく次第に、ゆっくりと新しい形に移り、初めは変種だけが、やっと後になって種が生じる、と想定するなら、われわれは事実上まったく [p.185] ダーウィンの立場に立つことになり、そうなると、彼の説に対してこの面から出てくるすべての異論と欠点を負わなければならない。とりわけ、1) ある種が別の種から次第に生じることは示されていないこと、2) 前の世界の時代から、異なる動物の形が互いに移り変わったものは知られていないこと、そして 3) 種のように、ずっと交配しても子ができない変種は知られていないこと、である。さらに、種や属がゆっくりと発展すると想定すると、地殻の形成のさまざまな時期のあいだにある途方もなく長い時間でさえ、ほとんど足りないだろう、とも、おそらく正当に言えるだろう。
+私の一般の発展の法則が生物の発生にはたらいて、生物がまったく次第に、ゆっくりと新しい形に移り、初めは変種だけが、やっと後になって種が生じる、と想定するなら、われわれは事実上まったく [p.185] ダーウィンの立場に立つことになり、そうなると、彼の説に対してこの面から出てくるすべての異論と欠点を負わなければならない。とりわけ、1) ある種が別の種から次第に生じることは示されていないこと、2) 前の世界の時代から、異なる動物の形が互いに移り変わったものは知られていないこと、そして 3) 種のように、長く交配を重ねても子孫が続かない変種は知られていないこと、である。さらに、種や属がゆっくりと発展すると想定すると、地殻の形成のさまざまな時期のあいだにある途方もなく長い時間でさえ、ほとんど足りないだろう、とも、おそらく正当に言えるだろう。
 
 ### ¶56　p.185
 
 > Folgen wir auf der andern Seite der Auffassung, dass die Uebergänge von Organismus zu Organismus mehr sprungweise geschahen, so dass z. B. ein Urorganismus gleich Wesen zeugte, die wie Species sich verhielten oder selbst noch mehr verschieden waren, wie etwa ein Hydraspolyp und eine einfache Qualle, ein Distoma und seine Amme, so gewinnen wir folgende Vortheile:
 
-他方で、生物から生物への移行がむしろ飛躍的に起きたという見方に従い、たとえば一つの原生物（Urorganismus）がすぐに、種のようにふるまう生き物、あるいはそれ以上に異なる生き物を —— たとえばヒドラ・ポリプと単純なクラゲ、ジストマ（Distoma）とその乳母のように —— 生んだとすれば、われわれは次の利点を得る。
+他方で、生物から生物への移行がむしろ飛躍的に起きたという見方に従い、たとえば一つの原生物（Urorganismus）がすぐに、互いに別の種どうしのような間柄の生き物、あるいはそれ以上に異なる生き物を —— たとえばヒドラ・ポリプと単純なクラゲ、ジストマ（Distoma）とその乳母のように —— 生んだとすれば、われわれは次の利点を得る。
 訳注：Distoma は当時の吸虫の属の名（「二口虫」とも訳された）。ここでは吸虫の成体と、その幼生の世代（乳母）との違いを例にしている。
 
 ### ¶57　p.185
@@ -392,7 +393,7 @@ B. 自然全体を支配する発展の法則（Entwicklungsgesetz）の作用�
 
 > 2. Stört uns dann der Mangel an Uebergängen zwischen Species und Gattungen nicht.
 
-2. そうなれば、種と属のあいだに移行が無いことは、われわれの妨げにならない。
+2. そうなれば、種どうし、属どうしのあいだに移行が無いことは、われわれの妨げにならない。
 
 ### ¶59　p.185
 
