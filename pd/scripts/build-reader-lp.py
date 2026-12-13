@@ -1080,6 +1080,14 @@ PAGES = [
         "flow",
     ),
     (
+        # シャドーとは（工事中）。ユングの影（シャドー）の語を、パブリックドメインの英訳（1923・1928）と
+        # クック＝グロイター（2013）で読めたところだけ置く概念ページ。アニマ・アニムスとアダマスを周りの節に置く（2026-12-13）
+        ROOT / "knowledge/research/shadow/READER-shadow.md",
+        ROOT / "scripts/reader-shadow-template.html",
+        ROOT / "reader/shadow.html",
+        "flow",
+    ),
+    (
         # 般若心経とは（工事中）。玄奘訳を段ごとに読み、学派ごとの読みと成り立ちの論争を割れたまま並べる概念ページ。
         # 不二（非二元）とはと Love駆動開発に散っていた心経の説明を一つにまとめた（2026-12-12）
         ROOT / "knowledge/research/heart-sutra/READER-heart-sutra.md",

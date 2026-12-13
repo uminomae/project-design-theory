@@ -1,0 +1,164 @@
+# シャドーとは
+
+<div class="reader-lead glow-card" id="sh-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>自分では気づいていない、自分のもう一方の側。ユングは、それを影（シャドー）と呼びました。人の本性は光だけでできているのでなく、影にも満ちている、と書いています。</p>
+<p>このページは、pjdhiro の求めで、Claude がユングの英訳と成人の発達の研究を原典で読み、読めたところだけを置いたものです。シャドーの近くに出てくるペルソナとアニマ・アニムスも、節に置いています。</p>
+<p>🚧 まだ中途半端なページです。語が切り出された文脈、陰に隠れる細かな事柄、五段階への当てはめ、段階ごとの受け取られ方の推測、図は工事中です。</p>
+</div>
+
+<p class="reader-summary__title">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>自分では見ていない自分の側を、ユングはどう書き、そのあとの発達の研究はどう扱ってきたのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>ユングの英訳（1923 年・1928 年）では、シャドー（影）は、意識が見ていない側の心を指して使われています。ユングは、影を人の本性の一部と見て、説明して片づけると人格が形を失う、とも書きました。</p>
+<p>成人の発達の研究では、クック＝グロイターが、影を抑え込むことを守りの一つに挙げる段階と、影を自分のものとして認め始める段階を書いています（2013 年）。</p>
+</div>
+
+<!--FIGURE:shadow-definition-->
+
+<details><summary>要点 — 定義・よくある誤解・このページの視点・効く条件</summary>
+
+<div class="tablefit cols-2">
+
+| このページの定義 | 本人の意識が見ていない、心のもう一方の側。本人には扱いにくく、ほかの人の目には見えることがある（ユングの英訳 1923 年・1928 年の言い方に沿って、一旦置いたもの） |
+|---|---|
+| よくある誤解 | 取り除けばよい悪いところと受け取る。ユングは、影を説明して片づけると、人格が形を失うと書いている。影を持つのは自分だけだと受け取る。ユングは、そう思い込んで落ち込む人がいると書いている |
+| このページの視点 | ユングの語を芯に、そのあとの発達の研究での扱いまでを、原典で読めたところだけ並べる |
+| 効く条件 | 🚧 工事中 |
+
+</div>
+
+</details>
+
+## シャドーは、これまでどう言われてきたか
+
+<!--CP:sayings-->
+<!--OPEN-->
+
+<a id="sh-sayings"></a>シャドーは、スイスの精神科医ユングの語です。このページが本文を読めた英訳では、次のように使われています。
+
+1923 年の英訳『心理学的類型』で、ユングは、ものごとを振り返って考える人が、行動する人を見るとき、その人の前向きな姿でなく、影だけを見る、と書きました。そして、話が混乱しないように、人とその影、つまり無意識とを分けて見るのがよい、と続けています（p.203）。
+
+1928 年の英訳『分析心理学の二つの論文』は、心の影の側は意識の目から外れているので、本人はそれを扱えない、と書いています（pp.23–24）。この段は、神経症についてのフロイトの見方を、ユングが紹介している所です。
+
+同じ本で、ユングは、人の本性は光だけでできているのでなく、影にも満ちている、と書きました。分析で得た洞察が痛みを伴うのはそのためです。影の側を持つのが自分だけでないことを忘れて、ひどく落ち込む人がいる、とも書いています（p.143）。
+
+同じ本の後半では、悪く見えるものを、意味の無いものとして説明して片づけると、人格はそれに対応する影を奪われ、形を失う、と書いています。生きた形が立体に見えるには、深い影が要る、という言い方です（p.266）。
+
+成人の発達の研究では、クック＝グロイターが、段階ごとの記述の中で影の語を使っています（2013 年）。
+
+## シャドーという語は、どこから来たか
+
+<!--CP:origin-->
+<!--OPEN-->
+
+<a id="sh-origin"></a>シャドーは、英語の shadow（影）をそのまま片仮名にした語です。同じ論文の英訳を、二つの版で比べると、語の置き方が変わっています。
+
+1917 年の論文「無意識の過程の心理学」の英訳（論文集の第 2 版。読んだのは 1920 年の刷り）は、神経症の症状が出るのは、自分の性格の「もう一方の側」が見えないときだ、と書き、それを「魂の暗い側」（dark side of the soul）と呼んでいます（第 2 節）。この論文を書き直した版の英訳（1928 年）では、同じ所が「心の影の側」（shadow side of the mind）になっています（pp.23–24）。1928 年の英訳の訳者の序文は、もとの論文が 1920 年の論文集に別の題で入っていたこと、書き直しで骨組みしか残っていないことを書いています（p.v）。
+
+🚧 ドイツ語の原文で、ユングがいつから影（Schatten）の語をこの意味で使ったかは、まだ確かめていません。
+
+## なぜ、シャドーという語が切り出されたのか
+
+<!--CP:why-cut-out-->
+<!--OPEN-->
+
+🚧 工事中
+
+## シャドーの近くに置かれる像
+
+<!--CP:neighbors-->
+<!--OPEN-->
+
+<a id="sh-neighbors"></a>ユングは、影のほかにも、心の中の働きに人のような名を付けています。このページは、シャドーを芯に置き、その周りに、ペルソナとアニマ・アニムスを置きます。
+
+### ペルソナ
+
+<a id="sh-persona"></a>ユングは、外に向けた態度、つまり外の性格をペルソナと呼び、内に向けた態度をアニマ、または魂と呼びました（1923 年、p.593）。1928 年の英訳は、人が自分を仮面（ペルソナ）の役と同じものと見るほど、内からの働きにさらされる、と書いています（p.210）。
+
+### アニマとアニムス
+
+<a id="sh-anima"></a>1923 年の英訳の定義の章で、ユングは、魂（soul）の項の題に、括弧でアニマ（anima）を添えています。ユングは、魂を、はっきり区切られた一つのまとまった働きで、一つの人格のように表せるもの、としています（「Soul」の項、p.588）。そのうえで、内に向けた態度をアニマと呼び（p.593）、男性のアニマを言うなら、女性については、論理の上でアニムスと言わなければならない、と書きました（p.595）。男女の分け方は、ユングの書き方のままです。
+
+1928 年の英訳には、「アニマとアニムス」の章があります。外で強い役を演じるほど、内ではアニマが育つ、アニマはペルソナと逆の働きだから、と書いています（pp.210–211）。アニムスも、アニマと同じように、嫉妬深い恋人のようにふるまう、とも書いています（p.227）。章の終わり近くでは、アニマ（とアニムス）は、自分で動く働きのまとまりで、育っていないために人格の座を奪ってきた、と書いています。意識に上げることで、無意識へ渡る橋ができる、という見方です（p.231）。
+
+## シャドーの陰に隠れる細かな事柄
+
+<!--CP:shadow-details-->
+<!--OPEN-->
+
+🚧 工事中
+
+## シャドーを、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+<a id="sh-definition"></a>このページは、シャドーを、ユングの英訳（1923 年・1928 年）の言い方に沿って、一旦、次のように置きます。
+
+**シャドーは、本人の意識が見ていない、心のもう一方の側です。本人には扱いにくく、ほかの人の目には見えることがあります。**
+
+## 創造の5段階にあてはめると
+
+<!--CP:five-stages-->
+<!--OPEN-->
+
+当てはめは、保留にしています。シャドーを、創造の五つの段（場・波・縁・渦・束）の一つの過程として見られるかは、まだ判断がついていません。
+
+## このサイトの中で、シャドーは何を指すか
+
+<!--CP:in-this-site-->
+<!--OPEN-->
+
+<a id="sh-in-site"></a>このサイトでは、シャドーや影の語を、次の所で使っています。
+
+- [起業家の漸化式と、ジュリア集合](julia-potential.html#jp-shadow)：自己を二つの重なりと見る探った読みの中で、自我と、気づいていない側として
+- [自己実現とは](self-realization.html#sr-accept)：弱さも悪さも受け容れる、という見方の論拠の一つとして、ユングの「影にも満ちている」の段を
+- [心の状態で言葉はどう誤解されるのか](mind-state-words.html)：クック＝グロイターの段階ごとの記述の中の、影の抑え込みとして
+
+## 発達の段階によって、どう受け取られうるか
+
+<!--CP:stage-reception-->
+<!--OPEN-->
+
+<a id="sh-stages"></a>クック＝グロイター（2013 年）は、自我の発達の段階ごとの記述の中で、影の語を次のように使っています。段階の名は、このサイトの「[発達段階とは](developmental-stages.html)」の呼び方にそろえています。
+
+<div class="tablefit cols-2">
+
+| 段階 | 原典の記述 |
+|---|---|
+| 達成者 | 主な守りは、知性化、合理化、影の抑え込み（p.49） |
+| 戦略家 | 主な関心の一つに、影を自分のものとし始めること（p.62）。これまで切り離してきた自分の部分を見つけ直し、影の側をより深く認められる（p.67） |
+| 構成への気づき | この段階の人の中には、自分を人の理解の頂きと見る誘惑と、人に今と違っていてほしいという望みを、前の段階の変革者の根の影と見る人がいる（p.84） |
+
+</div>
+
+🚧 それぞれの段階で、シャドーという語がどう受け取られうるかの推測は、工事中です。段階の上下は、優劣ではありません。
+
+## 保持論点
+
+<!--CP:open-questions-->
+<!--OPEN-->
+
+<a id="sh-open"></a>
+
+- ユングが後の著作『アイオーン』（1951 年）の章「影」などでまとめて書いたシャドーの説明は、英訳（1923 年・1928 年）の言い方と、どこが同じで、どこが違うか。
+- ドイツ語の原文で、ユングがいつから影（Schatten）の語をこの意味で使ったか。
+- ユングは、シャドーとアニマ・アニムスの関係を、どう書いたか。
+- シャドーを、創造の五つの段の一つの過程として見られるか。
+
+## このページの作り方
+
+<!--CP:how-made-->
+
+pjdhiro の求めで、シャドーの語を一つのページにまとめました（2026-12-13）。ページの範囲（ユングの語を芯に、そのあとの発達の研究での扱いまで）と、アニマ・アニムスを周りの節に置く形は、pjdhiro が選びました。書いたのは、パブリックドメインの英訳と、著者が配っていた論文の本文で読めたところだけです。ユングの英訳の引用の訳は Claude によります。
+
+## 出典
+
+<!--CP:sources-->
+
+- [Jung (1923)](https://archive.org/details/psychological_types) *Psychological Types*, tr. H. G. Baynes（本文照合済。英訳の初版で、米国ではパブリックドメイン。読んだのは、Internet Archive にあるカナダのビクトリア大学図書館の走査。p.203 に「He does not see the positive man, but only his shadow」と「it is, I think, a good thing to detach the man from his shadow, the unconscious」、定義の章の「Soul」の項 p.588 から、p.593 に「I term the outer attitude, or outer character, the persona, the inner attitude I term the anima, or soul」、p.595 に「If, therefore, we speak of the anima of a man, we must logically speak of the animus of a woman」）。
+- [Jung (1928)](https://archive.org/details/dli.ministry.24254) *Two Essays on Analytical Psychology*, tr. H. G. & C. F. Baynes（本文照合済。英訳の初版で、米国ではパブリックドメイン。Internet Archive にあるインドの公的機関 Digital Library of India の走査で読んだ。訳者の序文 p.v に、もとの論文が 1920 年の論文集に別の題で入っていたこと。pp.23–24 に「this shadow side of the mind, being withdrawn from conscious scrutiny, cannot be dealt with by the patient」〔フロイトの見方を紹介する段〕。p.143 に「human nature is not constituted wholly of light, but also abounds in shadows」と「forgetting that they are not unique in having a shadow side」。第 II 部の章「Anima and Animus」の pp.210–211 に「he becomes inwardly a woman, the anima, because the anima is the opposite function to the persona」、p.227 に「The animus also, like the anima, is a kind of jealous lover」、p.231 に「the autonomous complex of the anima (and the animus) is a psychological function which has only usurped personality」。p.266 に「To explain them as meaningless robs the personality of its corresponding shadow, and with this it also loses form. The 'living form' needs deep shadows in order to appear plastic」）。
+- Jung (1917) "The Psychology of the Unconscious Processes", tr. Hecht, in Long (ed.) *Collected Papers on Analytical Psychology*, 2nd ed.（1920 年の刷り）第 14 章（本文照合済（訳）。写しは [Project Gutenberg #48225](https://www.gutenberg.org/ebooks/48225)。米国でパブリックドメイン。第 2 節「The Sexual Theory」に「these only arise when we cannot see the other side of our character」と「this dark side of the soul does not come within the purview of consciousness」）。
+- [Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf) *Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making*（本文照合済。著者が配っていた刊行前の版で、読んだのは、著者のサイト cook-greuter.com にあった版の Wayback の記録。p.49 に「Chief defenses: Intellectualization, rationalization, suppression of shadow」、p.62 に「beginning to own shadow」、p.67 に「The shadow side of the self can be acknowledged to a greater degree」、p.84 に「as a basic shadow in change agents at earlier stages」）。
