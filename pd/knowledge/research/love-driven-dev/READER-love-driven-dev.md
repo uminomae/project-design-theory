@@ -2320,37 +2320,15 @@ pjdhiro は、修行を、心のシステムからバグを取ることとして
 
 ## AI協働の進め方
 
-<a id="ldd-collab"></a>この読み物は、pjdhiro と AI（Claude）の協働で書いています。pjdhiro が Claude に問いや依頼を出し、Claude が調べて答えます。そのやりとりを、対話のようにくり返して進めています。引用のカード（「pjdhiro の問い」「pjdhiro の見方」など）は pjdhiro の言葉で、それ以外の地の文は Claude が書いています。
-
-Claude は間違えることがあります。それでも今は、考えを広く発散させたいので、多少の誤りがあっても、関連しそうな知識を集める方を選んでいます。読む人が確かめられるように、出典には原典へのリンクを付けています。
-
-この読み物は、たくさんの論文や研究を引いています。それを何のために置いているのかを、pjdhiro は次のように言います。
-
-<strong>pjdhiro の見方：</strong>様々な論文を参照してますが、論証のためではなく、視点や理解の足場として有用かもしれないので用意している、という感じです。Claude が間違えているかどうかは読者に委ねる。無責任ですが、言葉足らずで全く理解できないよりも、私が指し示しているものを少しでも伝えられたらと思っています。
-
-<strong>pjdhiro の見方：</strong>私は Claude が正しいかどうかを確かめることはできない。広すぎて。とはいえ、Claude の記述することが 6 割当たっていれば、発散思考の足場として機能すると期待している。少なくとも、読者自身の視点について気づきがあると思っている。どんな主体がどんな対象を見るのかというのは、このページに流れる基礎のようなもので、そのことに資するだけでも一定の意味があると思う。全ての理解を一足飛びに行うことは難しいだろうから。私も長い年月がかかった。
-
-いまは、記述と調べを Claude Opus 5.5 に頼んでいます。2026 年 4 月までは Claude Opus 4.x を使っていて、pjdhiro はその日本語や推論に違和感を感じていました。その頃に書いた箇所には、その違和感が残っているところもあります。
-
-pjdhiro は、この長い読み物を作りながら、pjdhiro の判断と Claude の判断の差を集めています。Claude の書いたものを pjdhiro がレビューし、判断がずれたところを、その理由と一緒に書き留めていく作業です。LLM の言葉で言うと、人の判断を正解とした評価セット（eval）を集めていることになります。書き留めた判断は、Claude が書き始める前に毎回読む指示に入れています。モデルそのものを学習し直すのではなく、読ませた文脈から振る舞いを変える、文脈内学習（in-context learning）にあたります。
-
-言い換えると、プログラミングのテストケースと回帰テストに近いものです。pjdhiro の判断を、期待する出力としてテストケースに書き、Claude が書いたものを、レビューのたびにそれと照らします。前に直した誤りがまたくり返されていないかを見るのが、回帰テストにあたります。くり返した誤りのうち、機械で見分けられるものは、自動の検査に移しています。pjdhiro の言い方では、長いサイトを作りながら、レビューのときの品質テストのようなものを組み立てている、ということになります。
-
-このやり方を、調べること・知ることに AI を使う AI 壁打ちの一例として切り取ったページもあります。
+<a id="ldd-collab"></a>この読み物は、pjdhiro と AI（Claude）の協働で書いています。pjdhiro が Claude に問いや依頼を出し、Claude が調べて答えます。分担・論文の置き方・判断のずれを集めるやり方は、このサイトの読み物に共通なので、別のページにまとめました。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="ai-kabeuchi.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする</span><span class="reader-linkcard__sub">6 割の足場・論文の置き方・外れた所を原典で削り、ずれを書き留めること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html</span></span>
+<a class="reader-linkcard glow-link" href="ai-collab.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</span><span class="reader-linkcard__sub">分担・論文を視点の足場として置くこと・判断のずれを評価セットとして集めること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-collab.html</span></span>
 </a>
 </div>
 
-<details><summary>出典</summary>
-
-<!--REF:計算機科学-->
-
-出典：[Brown ら (2020)](https://arxiv.org/abs/2005.14165) "Language Models are Few-Shot Learners", *Advances in Neural Information Processing Systems* 33（arXiv の版で本文照合済。「in-context learning」を、事前に学習した言語モデルへの入力の文を課題の指定として使うこと、と定義する §1 p.4。要旨では、勾配の更新やファインチューニングをせずに、課題と例を文のやりとりだけで与えると書く）。
-
-</details>
+この読み物は、2026 年 4 月まで Claude Opus 4.x で書いていました。pjdhiro はその日本語や推論に違和感を感じていて、その頃に書いた箇所には、その違和感が残っているところもあります。
 
 ## 出典と参照
 

@@ -24,7 +24,7 @@ pjdhiro は、Claude の書くことが 6 割当たっていれば、発散思�
 
 <a id="kb-what"></a>このページでは、AI に問いを投げ、返ってきた答えを受けて次の問いを投げる、そのくり返しで自分の考えを確かめたり広げたりすることを、AI 壁打ちと呼びます。
 
-このサイトの読み物の多くは、その壁打ちの形のまま書かれています。pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が調べて答えます。そのやりとりを、対話のようにくり返して進めています（「[AI協働の進め方](love-driven-dev.html#ldd-collab)」）。
+このサイトの読み物の多くは、その壁打ちの形のまま書かれています。pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が調べて答えます。そのやりとりを、対話のようにくり返して進めています（「[AI協働の進め方](ai-collab.html)」）。
 
 使い道は、文章を整えることより、調べること・知ることにあります。このサイトは、プロジェクトデザイン論を作るために、心理学・経営学・物理などの論を集めてきました。その集め方そのものが、AI との壁打ちです。
 
@@ -34,9 +34,9 @@ pjdhiro は、Claude の書くことが 6 割当たっていれば、発散思�
 
 <strong>pjdhiro の見方：</strong>私は Claude が正しいかどうかを確かめることはできない。広すぎて。とはいえ、Claude の記述することが 6 割当たっていれば、発散思考の足場として機能すると期待している。少なくとも、読者自身の視点について気づきがあると思っている。どんな主体がどんな対象を見るのかというのは、このページに流れる基礎のようなもので、そのことに資するだけでも一定の意味があると思う。全ての理解を一足飛びに行うことは難しいだろうから。私も長い年月がかかった。<!--出どころ:decisions 2026-12-13-->
 
-（「[AI協働の進め方](love-driven-dev.html#ldd-collab)」）
+（「[AI協働の進め方](ai-collab.html)」）
 
-ここで求めているのは、正しい答えそのものより、考えを広げる先の手がかりです。Love駆動開発の読み物は、この構えを、Claude は間違えることがあるが、今は考えを広く発散させたいので、多少の誤りがあっても関連しそうな知識を集める方を選んでいる、と書いています。
+ここで求めているのは、正しい答えそのものより、考えを広げる先の手がかりです。「AI協働の進め方」のページは、この構えを、Claude は間違えることがあるが、今は考えを広く発散させたいので、多少の誤りがあっても関連しそうな知識を集める方を選んでいる、と書いています。
 
 ## 論文は、論証でなく視点の足場に置く
 
@@ -44,7 +44,7 @@ pjdhiro は、Claude の書くことが 6 割当たっていれば、発散思�
 
 <strong>pjdhiro の見方：</strong>様々な論文を参照してますが、論証のためではなく、視点や理解の足場として有用かもしれないので用意している、という感じです。Claude が間違えているかどうかは読者に委ねる。無責任ですが、言葉足らずで全く理解できないよりも、私が指し示しているものを少しでも伝えられたらと思っています。<!--出どころ:decisions 2026-12-13-->
 
-（「[AI協働の進め方](love-driven-dev.html#ldd-collab)」）
+（「[AI協働の進め方](ai-collab.html)」）
 
 読む人に委ねるために、出典には原典へのリンクを付けています。読む人は、AI の答えをそのまま受け取らずに、原典まで辿って確かめることができます。
 
@@ -62,7 +62,7 @@ LLM の言葉で言うと、原典に根拠の無い枠組みは、もっとも�
 
 ### ずれを書き留め、毎回読む指示に入れる
 
-<a id="kb-eval"></a>pjdhiro は、Claude の書いたものをレビューし、pjdhiro の判断と Claude の判断がずれたところを、その理由と一緒に書き留めています。書き留めた判断は、Claude が書き始める前に毎回読む指示に入れています（「[AI協働の進め方](love-driven-dev.html#ldd-collab)」）。
+<a id="kb-eval"></a>pjdhiro は、Claude の書いたものをレビューし、pjdhiro の判断と Claude の判断がずれたところを、その理由と一緒に書き留めています。書き留めた判断は、Claude が書き始める前に毎回読む指示に入れています（「[AI協働の進め方](ai-collab.html)」）。
 
 LLM の言葉で言うと、人の判断を正解とした評価セット（eval）を集めていることになります。モデルを学習し直すのではなく、読ませた文脈から振る舞いを変えるので、文脈内学習（in-context learning）にあたります（Brown ら 2020）。プログラミングにたとえると、pjdhiro の判断が期待する出力を書いたテストケースで、前に直した誤りがまたくり返されていないかを見るのが回帰テストです。
 
@@ -76,7 +76,7 @@ LLM の言葉で言うと、人の判断を正解とした評価セット（eval
 
 ### くり返す誤りは、自動の検査に移す
 
-<a id="kb-check"></a>くり返した誤りのうち、機械で見分けられるものは、自動の検査に移しています（「[AI協働の進め方](love-driven-dev.html#ldd-collab)」）。たとえば、pjdhiro の言葉のカードが、なぜその言葉が出たのかの文なしに置かれていないか、を見る検査があります（[check-quote-context.mjs](https://github.com/uminomae/project-design-theory/blob/main/scripts/check-quote-context.mjs)）。人が毎回目で見る所を減らし、判断の要る所にだけ目を向けるためです。
+<a id="kb-check"></a>くり返した誤りのうち、機械で見分けられるものは、自動の検査に移しています（「[AI協働の進め方](ai-collab.html)」）。たとえば、pjdhiro の言葉のカードが、なぜその言葉が出たのかの文なしに置かれていないか、を見る検査があります（[check-quote-context.mjs](https://github.com/uminomae/project-design-theory/blob/main/scripts/check-quote-context.mjs)）。人が毎回目で見る所を減らし、判断の要る所にだけ目を向けるためです。
 
 ## ずれは、自分の言葉を見直す手がかりにもなる
 
@@ -128,8 +128,8 @@ LLM の言葉で言うと、人の判断を正解とした評価セット（eval
 <a id="kb-links"></a>このページは、次のページから切り取っています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-collab">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β：AI協働の進め方</span><span class="reader-linkcard__sub">6 割の足場・論文の置き方・判断のずれを評価セットにすること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html#ldd-collab</span></span>
+<a class="reader-linkcard glow-link" href="ai-collab.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</span><span class="reader-linkcard__sub">6 割の足場・論文の置き方・判断のずれを評価セットにすること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-collab.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="love-trajectory.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年</span><span class="reader-linkcard__sub">AI が膨らませたものを原典で削り、普通の言葉に直していった一年の軌跡。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
@@ -153,7 +153,7 @@ AI 協働のやり方を書いたほかの記事は、ガイドのページに�
 
 <details><summary>出典</summary>
 
-- Brown, T. B. ほか (2020). Language Models are Few-Shot Learners. *Advances in Neural Information Processing Systems* 33（[arXiv](https://arxiv.org/abs/2005.14165)。照合は「[AI協働の進め方](love-driven-dev.html#ldd-collab)」の出典の畳み）
+- Brown, T. B. ほか (2020). Language Models are Few-Shot Learners. *Advances in Neural Information Processing Systems* 33（[arXiv](https://arxiv.org/abs/2005.14165)。照合は「[AI協働の進め方](ai-collab.html)」の出典の畳み）
 - Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（[DOI](https://doi.org/10.51094/jxiv.5731)。頁と照合は「[Vibe to Code と並べて見る、pjdhiro のやり方](vibe-to-code.html#vc-paper)」）
 
 </details>

@@ -2784,37 +2784,15 @@ How this year was traveled is laid out in another reader, "[A year of making the
 
 ## How the collaboration with AI proceeds
 
-<a id="ldd-collab"></a>This reader is written in collaboration between pjdhiro and an AI (Claude). pjdhiro puts questions and requests to Claude, and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward. The quoted cards ("pjdhiro's question", "pjdhiro's view" and so on) are pjdhiro's words, and the rest of the body text is written by Claude.
-
-Claude sometimes makes mistakes. Even so, because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors. So that readers can check, the sources carry links to the originals.
-
-This reader cites many papers and studies. pjdhiro says the following about what they are placed there for.
-
-<strong>pjdhiro's view (translated by Claude):</strong>I refer to various papers, but not for argument; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
-
-<strong>pjdhiro's view (translated by Claude):</strong>I can't check whether Claude is right. It's too broad. Still, if what Claude writes is 60 percent right, I expect it to work as scaffolding for divergent thinking. At least, I think readers will notice something about their own viewpoint. What subject sees what object is something like a foundation running through this page, and I think there is a certain meaning even in just contributing to that. Because it would be hard to make every understanding in one leap. It took me many years too.
-
-At present, the writing and research are asked of Claude Opus 5.5. Until April 2026, Claude Opus 4.x was used, and pjdhiro felt something off about its Japanese and its reasoning. Some of the passages written then still carry that sense of something off.
-
-While making this long reader, pjdhiro is collecting the differences between pjdhiro's judgments and Claude's. It is the work of pjdhiro reviewing what Claude wrote, and writing down, together with the reasons, the places where the judgments diverged. In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer. The judgments written down are put into the instructions that Claude reads every time before starting to write. Rather than retraining the model itself, this changes its behavior through the context it is given to read, which corresponds to in-context learning.
-
-Put another way, it is close to test cases and regression tests in programming. pjdhiro's judgments are written into test cases as the expected output, and what Claude writes is checked against them at each review. Looking at whether an error corrected before is being repeated corresponds to a regression test. Of the repeated errors, those a machine can detect are moved into automatic checks. In pjdhiro's words, while making a long site, one is building something like a quality test for the time of review.
-
-There is also a page that cuts this way of working out as one example of using AI as a sounding board to research and to come to know things.
+<a id="ldd-collab"></a>This reader is written in collaboration between pjdhiro and an AI (Claude). pjdhiro puts questions and requests to Claude, and Claude researches and answers. The division of work, how papers are placed, and the way gaps in judgment are collected are shared by the readers on this site, so they are gathered on a separate page.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="ai-kabeuchi-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking</span><span class="reader-linkcard__sub">The 60 percent scaffolding, how papers are placed, cutting back against the originals, and writing down the gaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html</span></span>
+<a class="reader-linkcard glow-link" href="ai-collab-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The division of work, placing papers as scaffolding for viewpoints, and collecting gaps in judgment as an evaluation set.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-collab-en.html</span></span>
 </a>
 </div>
 
-<details><summary>Sources</summary>
-
-<!--REF:Computer science-->
-
-Sources: [Brown et al. (2020)](https://arxiv.org/abs/2005.14165) "Language Models are Few-Shot Learners", *Advances in Neural Information Processing Systems* 33 (full text checked against the arXiv version. "In-context learning" is defined as using the text input of a pretrained language model as a form of task specification, §1, p.4. The abstract says that tasks and examples are given purely through text interaction, without gradient updates or fine-tuning).
-
-</details>
+Until April 2026, this reader was written with Claude Opus 4.x. pjdhiro felt something off about its Japanese and its reasoning, and some of the passages written then still carry that sense of something off.
 
 ## Sources and references
 

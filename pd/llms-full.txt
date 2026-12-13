@@ -284,6 +284,11 @@ URL: https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html
 
 Sets a paper that studied how intentions hard to put into words are put into words through dialogue with generative AI (Sato 2026, "Vibe to Code", Jxiv) beside the way pjdhiro has built this site. It first looks at the overlaps — using gaps as clues, moving between the vague and the concrete, leaving decisions with the human, agreeing first on what words mean, putting things into words within dialogue, writing conditions and limits first — and then places what looks different as other faces of the same thing. Status: updated over time (beta). Written by Claude; pjdhiro's views are marked.
 
+#### AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方
+URL: https://uminomae.github.io/project-design-theory/reader/ai-collab.html
+
+How pjdhiro and an AI (Claude) divide the work of writing the readers on this site; the page other pages point to for the overall approach, and the first entry of the guide "Ways of collaborating with AI". pjdhiro puts questions and requests, and Claude researches and answers. Claude sometimes makes mistakes, but for now the choice is to gather knowledge that seems related even with some errors, with links to the originals so readers can check. Papers are placed not as argument but as scaffolding for viewpoints, and pjdhiro expects that if what Claude writes is 60 percent right, it can scaffold divergent thinking. pjdhiro reviews what Claude wrote and writes down, with the reasons, the places where the judgments diverged; these go into the instructions Claude reads every time — in LLM terms an evaluation set used through in-context learning, in programming terms test cases and regression tests. Split out from the back-matter section of Love-Driven Development (2026-12-14). English version: https://uminomae.github.io/project-design-theory/reader/ai-collab-en.html
+
 #### AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする
 URL: https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html
 
