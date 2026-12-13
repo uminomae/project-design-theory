@@ -181,9 +181,6 @@ body.reader-flow .ac-empty {
     color: var(--mid);
 }
 
-/* ===== カテゴリの一覧（静的なリンク。?cat=… で絞った状態へ） ===== */
-body.reader-flow .reader-article ul.ac-catlist { margin-top: 0.5rem; }
-
 @media (max-width: 480px) {
     body.reader-flow .reader-article ul.ac-cards { grid-template-columns: 1fr; }
     body.reader-flow .ac-label { min-width: 0; }

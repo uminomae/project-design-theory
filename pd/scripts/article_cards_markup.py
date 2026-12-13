@@ -6,9 +6,8 @@
 - 記事の題・説明・日付・絵：記事の HTML そのもの（h1・meta description・article:published_time・
   article:modified_time・og:image）。記事を作り直せば、ガイドページを作り直したときにカードも揃う。
 
-- expand(html, out_name)：build-reader-lp.py が本文に差し込む。印は二つ。
+- expand(html, out_name)：build-reader-lp.py が本文に差し込む。印は一つ。
   <!--ARTICLE-CARDS-->：絞り込み・並べ替え・語の検索の操作（JS で出す）と、カードの一覧（静的なリンク。JS なしでも読める）。
-  <!--ARTICLE-CATEGORIES-->：カテゴリの一覧。各行は、そのカテゴリで絞った状態の URL（?cat=…）へのリンク。
 - python3 -I pd/scripts/article_cards_markup.py --check：公開の HTML のカードが、今の記事の HTML と正本 JSON から
   組んだものと同じかを見る。記事を直してガイドページを作り直し忘れたら 1 で終わる（check.sh が呼ぶ）。
 
@@ -55,7 +54,6 @@ LABELS = {
         "published": "公開",
         "modified": "更新",
         "list": "記事の一覧",
-        "count_cat": "（{n} 本）",
     },
     "en": {
         "controls": "Filter and sort the articles",
@@ -75,7 +73,6 @@ LABELS = {
         "published": "Published",
         "modified": "Updated",
         "list": "Articles",
-        "count_cat": " ({n})",
     },
 }
 
@@ -196,22 +193,6 @@ def cards_html(lang: str) -> str:
     )
 
 
-def categories_html(lang: str) -> str:
-    data = load()
-    L = LABELS[lang]
-    rows = []
-    for c in data["categories"]:
-        n = sum(1 for a in data["articles"] if c["id"] in a["categories"])
-        rows.append(
-            f'<li><a href="?cat={e(c["id"])}" data-ac-catlink="{e(c["id"])}">{e(c[lang])}</a>'
-            f'{e(L["count_cat"].format(n=n))}：{e(c[lang + "_desc"])}</li>'
-            if lang == "ja" else
-            f'<li><a href="?cat={e(c["id"])}" data-ac-catlink="{e(c["id"])}">{e(c[lang])}</a>'
-            f'{e(L["count_cat"].format(n=n))}: {e(c[lang + "_desc"])}</li>'
-        )
-    return f'<ul class="ac-catlist">{"".join(rows)}</ul>'
-
-
 def sources(out_name: str) -> list[Path]:
     """最終更新日を取る正本：JSON と、並べた記事の HTML。"""
     data = load()
@@ -220,13 +201,12 @@ def sources(out_name: str) -> list[Path]:
 
 
 def expand(html_body: str, out_name: str) -> str:
-    if "<!--ARTICLE-CARDS-->" not in html_body and "<!--ARTICLE-CATEGORIES-->" not in html_body:
+    if "<!--ARTICLE-CARDS-->" not in html_body:
         return html_body
     if out_name not in SHELVES:
         sys.exit(f"ERROR: カードの印があるが、{out_name} が article_cards_markup.SHELVES に無い")
     lang = SHELVES[out_name]
     html_body = html_body.replace("<!--ARTICLE-CARDS-->", cards_html(lang), 1)
-    html_body = html_body.replace("<!--ARTICLE-CATEGORIES-->", categories_html(lang), 1)
     return html_body
 
 
@@ -245,9 +225,6 @@ def check() -> int:
             bad += 1
         elif m.group(0) != cards_html(lang):
             print(f"NG: {name} のカードが、記事の HTML・{DATA.name} と食い違う。python3 pd/scripts/build-reader-lp.py で作り直す")
-            bad += 1
-        if categories_html(lang) not in text:
-            print(f"NG: {name} のカテゴリの一覧が、{DATA.name} と食い違う")
             bad += 1
     return 1 if bad else 0
 
