@@ -17,11 +17,11 @@
 pjdhiro が問いや依頼を出し、Claude が調べて答えます。引用のカードは pjdhiro の言葉で、それ以外の地の文は Claude が書いています。Claude は間違えることがありますが、今は考えを広く発散させたいので、多少の誤りがあっても関連しそうな知識を集める方を選んでいます。pjdhiro は、Claude の書いたものをレビューし、判断がずれたところを、その理由と一緒に書き留めて、Claude が書き始める前に毎回読む指示に入れています。
 </div>
 
-<p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。引用のカードが pjdhiro の言葉で、ほかの文は Claude が書いています。</p>
+<p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。</p>
 
 ## pjdhiro が問い、Claude が調べて答える
 
-<a id="ac-how"></a>このサイトの読み物は、pjdhiro と AI（Claude）の協働で書いています。pjdhiro が Claude に問いや依頼を出し、Claude が調べて答えます。そのやりとりを、対話のようにくり返して進めています。引用のカード（「pjdhiro の問い」「pjdhiro の見方」など）は pjdhiro の言葉で、それ以外の地の文は Claude が書いています。
+<a id="ac-how"></a>pjdhiro が Claude に問いや依頼を出し、Claude が調べて答えます。そのやりとりを、対話のようにくり返して進めています。引用のカード（「pjdhiro の問い」「pjdhiro の見方」など）は pjdhiro の言葉で、それ以外の地の文は Claude が書いています。
 
 Claude は間違えることがあります。それでも今は、考えを広く発散させたいので、多少の誤りがあっても、関連しそうな知識を集める方を選んでいます。読む人が確かめられるように、出典には原典へのリンクを付けています。
 
@@ -76,8 +76,16 @@ Claude は間違えることがあります。それでも今は、考えを広�
 <a class="reader-linkcard glow-link" href="love-trajectory.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年</span><span class="reader-linkcard__sub">AI が膨らませたものを原典で削り、普通の言葉に直していった一年の軌跡。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-collab">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β：AI協働の進め方</span><span class="reader-linkcard__sub">この進め方で書いてきた長い読み物。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html#ldd-collab</span></span>
+<a class="reader-linkcard glow-link" href="love-driven-dev.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">この進め方で書いてきた長い読み物。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
+</div>
+
+pjdhiro のやり方を、視点の一つとして、ほかの人の研究と並べて見たページもあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="vibe-to-code.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Vibe to Code と並べて見る、pjdhiro のやり方</span><span class="reader-linkcard__sub">生成 AI との対話で言葉にならないものを言葉にしていく、ほかの人の作業と並べて、pjdhiro のやり方を見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/vibe-to-code.html</span></span>
 </a>
 </div>
 

@@ -64,7 +64,7 @@ On this site too, Claude once wrote frameworks with plausible names such as "fiv
 
 <a id="kb-eval"></a>pjdhiro reviews what Claude wrote and writes down, together with the reasons, the places where pjdhiro's judgment and Claude's diverged. The judgments written down are put into the instructions that Claude reads every time before starting to write ("[How the collaboration with AI proceeds](ai-collab-en.html)").
 
-In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer. Rather than retraining the model, it changes behavior through the context it is given to read, which corresponds to in-context learning (Brown et al. 2020). In programming terms, pjdhiro's judgments are test cases holding the expected output, and checking whether an error corrected before is being repeated is a regression test.
+In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer, and changing behavior through the context given to read. The details are in the evaluation-set section of "[How the collaboration with AI proceeds](ai-collab-en.html#ac-eval)".
 
 This site's repository is public, so the actual instructions can be read (in Japanese).
 
@@ -153,7 +153,6 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 
 <details><summary>Sources</summary>
 
-- Brown, T. B. et al. (2020). Language Models are Few-Shot Learners. *Advances in Neural Information Processing Systems* 33 ([arXiv](https://arxiv.org/abs/2005.14165); checked as in the sources of "[How the collaboration with AI proceeds](ai-collab-en.html)")
 - Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv ([DOI](https://doi.org/10.51094/jxiv.5731); pages and checking in "[pjdhiro's way, set beside Vibe to Code](vibe-to-code.html#vc-paper)", in Japanese)
 
 </details>

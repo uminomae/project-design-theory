@@ -64,7 +64,7 @@ LLM の言葉で言うと、原典に根拠の無い枠組みは、もっとも�
 
 <a id="kb-eval"></a>pjdhiro は、Claude の書いたものをレビューし、pjdhiro の判断と Claude の判断がずれたところを、その理由と一緒に書き留めています。書き留めた判断は、Claude が書き始める前に毎回読む指示に入れています（「[AI協働の進め方](ai-collab.html)」）。
 
-LLM の言葉で言うと、人の判断を正解とした評価セット（eval）を集めていることになります。モデルを学習し直すのではなく、読ませた文脈から振る舞いを変えるので、文脈内学習（in-context learning）にあたります（Brown ら 2020）。プログラミングにたとえると、pjdhiro の判断が期待する出力を書いたテストケースで、前に直した誤りがまたくり返されていないかを見るのが回帰テストです。
+LLM の言葉で言うと、人の判断を正解とした評価セット（eval）を集め、読ませた文脈から振る舞いを変えていることになります。くわしくは「[AI協働の進め方](ai-collab.html#ac-eval)」の評価セットの節にまとめています。
 
 このサイトの repo は公開なので、その指示の実物も読めます。
 
@@ -153,7 +153,6 @@ AI 協働のやり方を書いたほかのノートは、ガイドのページ�
 
 <details><summary>出典</summary>
 
-- Brown, T. B. ほか (2020). Language Models are Few-Shot Learners. *Advances in Neural Information Processing Systems* 33（[arXiv](https://arxiv.org/abs/2005.14165)。照合は「[AI協働の進め方](ai-collab.html)」の出典の畳み）
 - Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（[DOI](https://doi.org/10.51094/jxiv.5731)。頁と照合は「[Vibe to Code と並べて見る、pjdhiro のやり方](vibe-to-code.html#vc-paper)」）
 
 </details>

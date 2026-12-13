@@ -103,7 +103,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
+                <h1>AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする <span class="reader-version" data-reader-version="1.008" title="版。直すたびに 0.001 上がります">ver. 1.008</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：調べること・知ることに、AI を使う</p>
             </header>
             <article class="reader-article prose-block">
@@ -155,7 +155,7 @@ pjdhiro は、Claude の書くことが 6 割当たっていれば、発散思�
 <p>このサイトでも、「5 つの柱」「4 層モデル」のような、もっともらしい名前の付いた枠組みを Claude が書いていたことがあり、原典に根拠の無いものは外しました（「<a href="love-trajectory.html#lt-cut">AI が膨らませたものを、原典に当たって削った</a>」）。今の調べ方の決まりは、このサイトの規約の「<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md">調べ方と原典の照合</a>」にあります。</p>
 <h3 id="ずれを書き留め毎回読む指示に入れる">ずれを書き留め、毎回読む指示に入れる</h3>
 <p><a id="kb-eval"></a>pjdhiro は、Claude の書いたものをレビューし、pjdhiro の判断と Claude の判断がずれたところを、その理由と一緒に書き留めています。書き留めた判断は、Claude が書き始める前に毎回読む指示に入れています（「<a href="ai-collab.html">AI協働の進め方</a>」）。</p>
-<p>LLM の言葉で言うと、人の判断を正解とした評価セット（eval）を集めていることになります。モデルを学習し直すのではなく、読ませた文脈から振る舞いを変えるので、文脈内学習（in-context learning）にあたります（Brown ら 2020）。プログラミングにたとえると、pjdhiro の判断が期待する出力を書いたテストケースで、前に直した誤りがまたくり返されていないかを見るのが回帰テストです。</p>
+<p>LLM の言葉で言うと、人の判断を正解とした評価セット（eval）を集め、読ませた文脈から振る舞いを変えていることになります。くわしくは「<a href="ai-collab.html#ac-eval">AI協働の進め方</a>」の評価セットの節にまとめています。</p>
 <p>このサイトの repo は公開なので、その指示の実物も読めます。</p>
 <ul>
 <li><a href="https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md">CLAUDE.md</a>：Claude が始めに読む指示。作業の種類ごとに、何を読むかを決めています。</li>
@@ -229,7 +229,6 @@ pjdhiro は、Claude の書くことが 6 割当たっていれば、発散思�
 <details class="acc"><summary>出典</summary>
 
 <ul>
-<li>Brown, T. B. ほか (2020). Language Models are Few-Shot Learners. <em>Advances in Neural Information Processing Systems</em> 33（<a href="https://arxiv.org/abs/2005.14165">arXiv</a>。照合は「<a href="ai-collab.html">AI協働の進め方</a>」の出典の畳み）</li>
 <li>Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（<a href="https://doi.org/10.51094/jxiv.5731">DOI</a>。頁と照合は「<a href="vibe-to-code.html#vc-paper">Vibe to Code と並べて見る、pjdhiro のやり方</a>」）</li>
 </ul>
 </details>

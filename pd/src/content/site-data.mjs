@@ -478,7 +478,7 @@ export const TRANSLATIONS = {
       "https://github.com/uminomae/project-design-theory\n\nこのrepoを読んで、中にある理論構造\n（Falling/Being/Doing の三つの基底、創造の5段階モデル、\n生存と信頼の信号、三角測量など）を参考に、\n「○○」というテーマを多角的に分析してください。",
     "howto.harness.heading": "B. LLM協働環境を自分のプロジェクトに導入する",
     "howto.harness.desc":
-      "CLAUDE.md と docs/rules/（判断の仕方・誤りの型・書き方・調べ方）の設計を参考にできます。",
+      "CLAUDE.md と docs/rules/（判断の仕方・誤りの型・書き方・調べ方）の設計を参考にできます。pjdhiro と Claude の進め方は「<a href=\"./reader/ai-collab.html\">AI協働の進め方</a>」にまとめています。",
     "howto.harness.ex1":
       "「CLAUDE.mdと規約の設計を参考に、LLM協働環境を構築したい」",
     "howto.harness.ex2":
@@ -871,7 +871,7 @@ export const TRANSLATIONS = {
       "https://github.com/uminomae/project-design-theory\n\nPlease read this repo, and using the\ntheoretical structures within (the three foundations of Falling/Being/Doing,\nFive-Stage Model of Creation, the signals of\nsurvival and trust, triangulation, etc.), analyze the topic\n\"○○\" from multiple perspectives.",
     "howto.harness.heading": "B. Set Up LLM Collaboration in Your Project",
     "howto.harness.desc":
-      "Reference the design of CLAUDE.md and docs/rules/ (how to judge, recurring error types, how to write, how to research).",
+      "Reference the design of CLAUDE.md and docs/rules/ (how to judge, recurring error types, how to write, how to research). How pjdhiro and Claude work together is summarized in \"<a href=\"./reader/ai-collab-en.html\" hreflang=\"en\">How the collaboration with AI proceeds</a>\".",
     "howto.harness.ex1":
       "\"I want to build an LLM collaboration environment based on the CLAUDE.md and rules design\"",
     "howto.harness.ex2":

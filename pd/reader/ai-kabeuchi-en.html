@@ -159,7 +159,7 @@ pjdhiro expects that if what Claude writes is 60 percent right, it works as scaf
 <p>On this site too, Claude once wrote frameworks with plausible names such as "five pillars" and "a four-layer model", and those with no grounding in the originals were removed ("<a href="love-trajectory.html#lt-cut">Cut back against the originals</a>", in Japanese). The current rules for research are in this site's "<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md">How to research and check against the originals</a>" (in Japanese).</p>
 <h3 id="write-down-the-gaps-and-put-them-into-the-instructions-read-every-time">Write down the gaps and put them into the instructions read every time</h3>
 <p><a id="kb-eval"></a>pjdhiro reviews what Claude wrote and writes down, together with the reasons, the places where pjdhiro's judgment and Claude's diverged. The judgments written down are put into the instructions that Claude reads every time before starting to write ("<a href="ai-collab-en.html">How the collaboration with AI proceeds</a>").</p>
-<p>In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer. Rather than retraining the model, it changes behavior through the context it is given to read, which corresponds to in-context learning (Brown et al. 2020). In programming terms, pjdhiro's judgments are test cases holding the expected output, and checking whether an error corrected before is being repeated is a regression test.</p>
+<p>In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer, and changing behavior through the context given to read. The details are in the evaluation-set section of "<a href="ai-collab-en.html#ac-eval">How the collaboration with AI proceeds</a>".</p>
 <p>This site's repository is public, so the actual instructions can be read (in Japanese).</p>
 <ul>
 <li><a href="https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md">CLAUDE.md</a>: the instructions Claude reads first. They set what to read for each kind of work.</li>
@@ -233,7 +233,6 @@ pjdhiro expects that if what Claude writes is 60 percent right, it works as scaf
 <details class="acc"><summary>Sources</summary>
 
 <ul>
-<li>Brown, T. B. et al. (2020). Language Models are Few-Shot Learners. <em>Advances in Neural Information Processing Systems</em> 33 (<a href="https://arxiv.org/abs/2005.14165">arXiv</a>; checked as in the sources of "<a href="ai-collab-en.html">How the collaboration with AI proceeds</a>")</li>
 <li>Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv (<a href="https://doi.org/10.51094/jxiv.5731">DOI</a>; pages and checking in "<a href="vibe-to-code.html#vc-paper">pjdhiro's way, set beside Vibe to Code</a>", in Japanese)</li>
 </ul>
 </details>

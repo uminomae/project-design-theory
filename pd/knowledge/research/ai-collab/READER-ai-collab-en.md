@@ -17,11 +17,11 @@ How do pjdhiro and Claude divide the work of writing the readers on this site?
 pjdhiro puts questions and requests, and Claude researches and answers. The quoted cards are pjdhiro's words, and the rest of the body text is written by Claude. Claude sometimes makes mistakes, but because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors. pjdhiro reviews what Claude wrote, writes down, together with the reasons, the places where the judgments diverged, and puts them into the instructions that Claude reads every time before starting to write.
 </div>
 
-<p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case of pjdhiro's practice. The quoted cards are pjdhiro's words, and the other text is written by Claude.</p>
+<p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case of pjdhiro's practice.</p>
 
 ## pjdhiro asks, Claude researches and answers
 
-<a id="ac-how"></a>The readers on this site are written in collaboration between pjdhiro and an AI (Claude). pjdhiro puts questions and requests to Claude, and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward. The quoted cards ("pjdhiro's question", "pjdhiro's view" and so on) are pjdhiro's words, and the rest of the body text is written by Claude.
+<a id="ac-how"></a>pjdhiro puts questions and requests to Claude, and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward. The quoted cards ("pjdhiro's question", "pjdhiro's view" and so on) are pjdhiro's words, and the rest of the body text is written by Claude.
 
 Claude sometimes makes mistakes. Even so, because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors. So that readers can check, the sources carry links to the originals.
 
@@ -73,8 +73,8 @@ Sources: [Brown et al. (2020)](https://arxiv.org/abs/2005.14165) "Language Model
 <a class="reader-linkcard glow-link" href="ai-kabeuchi-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking</span><span class="reader-linkcard__sub">The 60 percent scaffolding, how papers are placed, cutting back against the originals, and writing down the gaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="love-driven-dev-en.html#ldd-collab">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">What I Want to Call Love-Driven Development β: How the collaboration with AI proceeds</span><span class="reader-linkcard__sub">The long reader written with this approach.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html#ldd-collab</span></span>
+<a class="reader-linkcard glow-link" href="love-driven-dev-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What I Want to Call Love-Driven Development β</span><span class="reader-linkcard__sub">The long reader written with this approach.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html</span></span>
 </a>
 </div>
 
