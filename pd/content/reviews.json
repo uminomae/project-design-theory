@@ -1,6 +1,15 @@
 {
   "about": "読み物のレビューの台帳。どのページの、どの版を、誰がレビューしたか。頭の注意書きの最終レビューの行はここから生成する（pd/scripts/review_log.py・付箋 i20261210041149jmj・2026-12-10）",
   "pages": {
+    "abilities.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-13",
+        "commit": "8c35fb3265f44f4425d56c9947106492ebba420b",
+        "version": "1.025",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "ai-society.html": [
       {
         "kind": "ai",
@@ -91,6 +100,15 @@
         "version": "1.013"
       }
     ],
+    "cognitive-surrender.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-13",
+        "commit": "8c35fb3265f44f4425d56c9947106492ebba420b",
+        "version": "1.010",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "competency-frameworks.html": [
       {
         "kind": "ai",
@@ -140,6 +158,15 @@
         "date": "2026-12-12",
         "commit": "936554b472d40c4bcc60824be58daac657e47f19",
         "version": "1.028",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "debt.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-13",
+        "commit": "8c35fb3265f44f4425d56c9947106492ebba420b",
+        "version": "1.021",
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
@@ -231,6 +258,15 @@
         "version": "1.024"
       }
     ],
+    "enneagram.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-13",
+        "commit": "8c35fb3265f44f4425d56c9947106492ebba420b",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "euler-formula.html": [
       {
         "kind": "ai",
@@ -256,6 +292,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.002"
+      }
+    ],
+    "falling.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-13",
+        "commit": "8c35fb3265f44f4425d56c9947106492ebba420b",
+        "version": "1.036",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "forgiveness-salvation.html": [
@@ -303,6 +348,15 @@
         "version": "1.016"
       }
     ],
+    "holding.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-13",
+        "commit": "8c35fb3265f44f4425d56c9947106492ebba420b",
+        "version": "1.006",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "influences-management.html": [
       {
         "kind": "ai",
@@ -319,6 +373,15 @@
         "date": "2026-12-02",
         "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "version": "1.011"
+      }
+    ],
+    "information-processing-patterns.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-13",
+        "commit": "8c35fb3265f44f4425d56c9947106492ebba420b",
+        "version": "1.002",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "inseparable-abilities.html": [
@@ -697,6 +760,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "protected-holes.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-13",
+        "commit": "8c35fb3265f44f4425d56c9947106492ebba420b",
+        "version": "1.021",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "psyche-asis-summary.html": [
       {
         "kind": "shikkuri",
@@ -875,6 +947,15 @@
         "date": "2026-12-13",
         "commit": "0217e693eba038d4d8ce042fb8c7ff81119bd1fb",
         "version": "1.016",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "situation-analysis.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-13",
+        "commit": "8c35fb3265f44f4425d56c9947106492ebba420b",
+        "version": "1.008",
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
