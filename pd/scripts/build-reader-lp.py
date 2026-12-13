@@ -1775,6 +1775,36 @@ def check_no_symbols(html: str, src_name: str) -> None:
         sys.exit(f"ERROR: 本文で仮定・仮説を番号で呼んでいる（{src_name}・用語で書く）：\n  " + "\n  ".join(hits))
 
 
+# 本文の中で、仮定・仮説に立つ言い方を、その定義の小窓へのリンクにする（pjdhiro 2026-12-13）。
+# 正本 MD に {A1:言い方} と書く。番号は正本の中の目印だけで、ページには出さない（リンクの字は言い方のまま）。
+# 番号は、h2「…（仮定）」の下の h4 を順に A1〜、h2「…（仮説）」の下の h4 を順に H1〜 と数える。
+# 見出しに data-peek を付け、reader-peek.js が跳ばずに小窓で定義を開く（雛形で読み込む）
+def link_assumption_phrases(html: str, src_name: str) -> str:
+    heads, kind, n = {}, None, 0
+    for m in re.finditer(r'<h([24]) id="([^"]+)"[^>]*>(.*?)</h\1>', html, flags=re.S):
+        if m.group(1) == "2":
+            t = re.sub(r"<[^>]+>", "", m.group(3))
+            kind = "A" if t.endswith("（仮定）") else "H" if t.endswith("（仮説）") else None
+            n = 0
+        elif kind:
+            n += 1
+            heads[f"{kind}{n}"] = m.group(2)
+    if len(heads) != 13:
+        sys.exit(f"ERROR: 仮定・仮説の見出しが 13 でない（{src_name}・{len(heads)}）")
+    for hid in heads.values():
+        html = html.replace(f'<h4 id="{hid}">', f'<h4 id="{hid}" data-peek>', 1)
+
+    def link(m: re.Match) -> str:
+        if m.group(1) not in heads:
+            sys.exit(f"ERROR: {{{m.group(1)}:…}} の見出しが無い（{src_name}）")
+        return f'<a class="ah-ref" href="#{heads[m.group(1)]}">{m.group(2)}</a>'
+
+    html = re.sub(r"\{([AH]\d+):([^{}<]+)\}", link, html)
+    if re.search(r"\{[AH]\d+[:}]", html):
+        sys.exit(f"ERROR: {{A1:言い方}} の形が、リンクにならずに残った（{src_name}）")
+    return html
+
+
 def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     md = SRC.read_text(encoding="utf-8")
 
@@ -1839,6 +1869,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # 概念ページの創造の5段階の章は、題を変えても id を前のまま保つ（2026-12-09）
     html = concept_pages_markup.keep_ids(html)
     if OUT.name in NO_SYMBOL_PAGES:
+        html = link_assumption_phrases(html, SRC.name)
         check_no_symbols(html, SRC.name)
 
     if rmap:
