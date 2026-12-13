@@ -475,6 +475,21 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 壁打ちのやり方の一例（分類「AI 協働のやり方」の単発の記事・やり方の紹介のページ・2026-12-13）。
+        # 検索の語と読む人の興味に合わせた視点で repo を切り取る。repo にあるものと引いた出典だけで組む
+        ROOT / "knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md",
+        ROOT / "scripts/reader-ai-kabeuchi-template.html",
+        ROOT / "reader/ai-kabeuchi.html",
+        "flow",
+    ),
+    (
+        # 英語版（Claude の訳・2026-12-13）。日本語版を直したら、同じ作業で合わせる
+        ROOT / "knowledge/research/ai-kabeuchi/READER-ai-kabeuchi-en.md",
+        ROOT / "scripts/reader-ai-kabeuchi-en-template.html",
+        ROOT / "reader/ai-kabeuchi-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/reading-directions/READER-reading-directions.md",
         ROOT / "scripts/reader-reading-directions-template.html",
         ROOT / "reader/reading-directions.html",
@@ -973,7 +988,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 能動・受動と Falling を、自他と認知の円に置く（試し・工事中。旧題 自己と自他と認知の円）。図は src/self-stage-circle.js。発達段階とはにも埋め込む（pjdhiro 2026-12-02）
+        # 能動・受動と Falling を、自他と認知の円に置く（試し・工事中。旧題 自己と自他と認知の円）。図は src/self-stage-circle.js。自我の発達段階とはにも埋め込む（pjdhiro 2026-12-02）
         ROOT / "knowledge/research/self-stage-circle/READER-self-stage-circle.md",
         ROOT / "scripts/reader-self-stage-circle-template.html",
         ROOT / "reader/self-stage-circle.html",
@@ -1002,7 +1017,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 恐れから、発達段階と性格をつないでみる（工事中・探索中のノート）。仮定と仮説を番号つきで先に置き、その上で暫定の見取りを組む（2026-12-09）。
+        # 恐れから、自我の発達段階と性格をつないでみる（工事中・探索中のノート）。仮定と仮説を番号つきで先に置き、その上で暫定の見取りを組む（2026-12-09）。
         # HOME・棚・サイトマップに載せず、ほかのページからもまだ指さない
         ROOT / "knowledge/research/fear-stages-personality/READER-fear-stages-personality.md",
         ROOT / "scripts/reader-fear-stages-personality-template.html",

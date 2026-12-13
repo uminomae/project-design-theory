@@ -119,7 +119,7 @@
 
 ### 講座のあとの、自我の発達の段階
 
-精神科医のダニエルズたちは、ラヴィンジャーの自我の発達の理論（発達段階とはで見ています）とエニアグラムが重なる、と書いています。どちらも、自我を、人が意味をつくるときの枠組みと見て、その枠組みが、より広い世界観と深い共感へ育ちうると見ている、という重なりです。型ごとに自我の形は違っても、どの型の成長の道にも共通するのは、気づきと共感が増し、自我との同一化が減ることだ、とも書いています。
+精神科医のダニエルズたちは、ラヴィンジャーの自我の発達の理論（自我の発達段階とはで見ています）とエニアグラムが重なる、と書いています。どちらも、自我を、人が意味をつくるときの枠組みと見て、その枠組みが、より広い世界観と深い共感へ育ちうると見ている、という重なりです。型ごとに自我の形は違っても、どの型の成長の道にも共通するのは、気づきと共感が増し、自我との同一化が減ることだ、とも書いています。
 
 ダニエルズたちは、エニアグラムの講座を受けた大人 122 人の自我の発達の段階を、講座の前と 18 か月後に、ラヴィンジャーの文章完成法で測りました。
 
@@ -281,7 +281,7 @@ pjdhiro は、リソのエニアグラムについて、次のような印象を
 
 pjdhiro は、リソのエニアグラムを実践でどう使ってきたのでしょうか。
 
-心の概念を人と分け合うときに、実践でいちばん役に立ったのはリソのエニアグラムで、学問では成人の発達の理論が多い、と pjdhiro は書いています（言葉は「[発達段階とは](developmental-stages.html#ds-sharing)」のカード）。pjdhiro が使ってきたのは、型と障害が似ているかよりも、一つの型の中にある、健全さの段階です。
+心の概念を人と分け合うときに、実践でいちばん役に立ったのはリソのエニアグラムで、学問では成人の発達の理論が多い、と pjdhiro は書いています（言葉は「[自我の発達段階とは](developmental-stages.html#ds-sharing)」のカード）。pjdhiro が使ってきたのは、型と障害が似ているかよりも、一つの型の中にある、健全さの段階です。
 
 <strong>pjdhiro の見方：</strong>リソのエニアグラムは、タイプごとの健全な状態と不健全な状態を 9 段階に分けて現象を記述しています。そこの不健全な状態はパーソナリティ障害の類型と似ています。なので、どのくらいの不健全さか？　そこから健全な状態になっていく過程でどのような変化が見られるか、経過とゴールを判断するのに役立ちました。
 
@@ -292,11 +292,11 @@ pjdhiro は、リソのエニアグラムを実践でどう使ってきたので
 型とレベルを掛けて、いまの心の状態を見直す見方と、発達の段階とレベルの違いは、次のページで試しています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="protected-holes.html#発達段階と発達のレベルリソはどこが違うか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れの種類とは：「発達段階」と「発達のレベル（リソ）」は、どこが違うか</span><span class="reader-linkcard__sub">型とレベルを掛けて、いまの心の状態を見直します。「発達段階」と「発達のレベル（リソ）」の違いの表もあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/protected-holes.html#発達段階と発達のレベルリソはどこが違うか</span></span>
+<a class="reader-linkcard glow-link" href="protected-holes.html#自我の発達段階と発達のレベルリソはどこが違うか">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れの種類とは：「自我の発達段階」と「発達のレベル（リソ）」は、どこが違うか</span><span class="reader-linkcard__sub">型とレベルを掛けて、いまの心の状態を見直します。「自我の発達段階」と「発達のレベル（リソ）」の違いの表もあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/protected-holes.html#自我の発達段階と発達のレベルリソはどこが違うか</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="fear-stages-personality.html#掛け合わせて見る三つのページ">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、発達段階と性格をつないでみる：掛け合わせて見る三つのページ</span><span class="reader-linkcard__sub">型と障害の似かたと、レベルの見方を、恐れでつなぐ足場にしています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html#掛け合わせて見る三つのページ</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、自我の発達段階と性格をつないでみる：掛け合わせて見る三つのページ</span><span class="reader-linkcard__sub">型と障害の似かたと、レベルの見方を、恐れでつなぐ足場にしています</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html#掛け合わせて見る三つのページ</span></span>
 </a>
 </div>
 
