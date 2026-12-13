@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/ai-kabeuchi-en.html を直接編集しないでください。
+  正本:   knowledge/research/ai-kabeuchi/READER-ai-kabeuchi-en.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 分類「AI 協働のやり方」の単発の記事（2026-12-13・付箋 i202612131122006wb）。検索に出す（随時更新中・ベータ版）。日本語版 ai-kabeuchi.html の英語版（Claude の訳・2026-12-13）。hreflang で結ぶ。llms.txt・llms-full.txt・sitemap.xml に置く
+  - やり方の紹介のページ（docs/rules/structure.md）。申し送りの正本は knowledge/research/method-pages/llm-handover.json
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+This document is the English edition of "One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking" (updated over time, beta). One case of using AI as a sounding board (AI kabeuchi) to research and to come to know things. Rather than asking an AI's answers to be right in full, pjdhiro expects that 60 percent right is enough to scaffold divergent thinking, and places papers as scaffolding for viewpoints. What misses is cut back against the original sources, and gaps in judgment are written down and put into the instructions the AI reads every time. English edition, translated by Claude.
+  Responsible for the text: Claude.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
+    <meta name="pd-page-kind" content="pjdhiro-method">
+    <title>One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html">
+    <link rel="alternate" hreflang="x-default" href="https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="One case of using AI as a sounding board (AI kabeuchi) to research and to come to know things. Rather than asking an AI's answers to be right in full, pjdhiro expects that 60 percent right is enough to scaffold divergent thinking, and places papers as scaffolding for viewpoints. What misses is cut back against the original sources, and gaps in judgment are written down and put into the instructions the AI reads every time. English edition, translated by Claude.">
+    <meta property="og:title" content="One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking">
+    <meta property="og:description" content="One case of using AI as a sounding board (AI kabeuchi) to research and to come to know things. Rather than asking an AI's answers to be right in full, pjdhiro expects that 60 percent right is enough to scaffold divergent thinking, and places papers as scaffolding for viewpoints. What misses is cut back against the original sources, and gaps in judgment are written down and put into the instructions the AI reads every time. English edition, translated by Claude.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-13">
+    <meta property="article:modified_time" content="2026-12-13">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking",
+          "description": "One case of using AI as a sounding board (AI kabeuchi) to research and to come to know things. Rather than asking an AI's answers to be right in full, pjdhiro expects that 60 percent right is enough to scaffold divergent thinking, and places papers as scaffolding for viewpoints. What misses is cut back against the original sources, and gaps in judgment are written down and put into the instructions the AI reads every time. English edition, translated by Claude.",
+          "keywords": "AI sounding board, AI kabeuchi, using generative AI, AI collaboration, divergent thinking, Claude, CLAUDE.md, in-context learning, evaluation set, regression test, checking against original sources, Love-Driven Development, project design theory",
+          "url": "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html",
+          "inLanguage": "en",
+          "datePublished": "2026-12-13",
+          "dateModified": "2026-12-13",
+          "creativeWorkStatus": "Published",
+          "about": [{"@type": "Thing", "name": "AI sounding board"}, {"@type": "Thing", "name": "AI collaboration"}, {"@type": "Thing", "name": "Divergent thinking"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Dialogue partner. The quoted views"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow" data-page-kind="pjdhiro-method">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="ai-kabeuchi.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="ai-kabeuchi-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition of the page "One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking" (updated over time, beta; Japanese original: ai-kabeuchi.html). One case of using AI as a sounding board (AI kabeuchi) to research and to come to know things. Rather than asking an AI's answers to be right in full, pjdhiro expects that 60 percent right is enough to scaffold divergent thinking, and places papers as scaffolding for viewpoints. What misses is cut back against the original sources, and gaps in judgment are written down and put into the instructions the AI reads every time. English edition, translated by Claude. pjdhiro's own words are quoted in the cards "pjdhiro's view:" and "pjdhiro's remark:"; the rest is written by Claude. Built only from this site's manuscripts and rules and the sources cited there. Read it as one case, not as a general method.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched and written by an AI (Claude Opus 5.5), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-13<br>
+                Last review: none yet for this English edition.<br>
+                Status: <b>Updated over time (beta)</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi-en.md">the English manuscript on GitHub</a><br>
+                Note: <b>Translated by Claude from the Japanese version on 2026-12-13</b>. The original is <a href="ai-kabeuchi.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking</h1>
+                <p class="reader-subtitle">Ways of collaborating with AI: using AI to research and to come to know things</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--English edition of READER-ai-kabeuchi.md, translated by Claude (2026-12-13). The quoted cards reuse the English already published on love-driven-dev-en.html where it exists; the others are translated by Claude and marked so.-->
+
+<div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">In short</span>
+<p>You throw a question at an AI and widen your thinking from what comes back. In Japanese this is called AI kabeuchi, hitting a ball against a wall. This page is one example of using it to research and to come to know things, cut out from how pjdhiro has been building this site.</p>
+<p>At its core is a stance: do not ask the AI's answers to be right in full. If they are 60 percent right, they can serve as scaffolding for widening your thinking. What misses is cut back against the original sources, and the gaps are written down for next time.</p>
+<p>Please read it as one case, not as a recommended method.</p>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Question</span>
+When you cannot check whether an AI's answers are right, how can you use an AI sounding board to research and to come to know things?
+</div>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+pjdhiro expects that if what Claude writes is 60 percent right, it works as scaffolding for divergent thinking. Even with some errors, knowledge that seems related is gathered widely, and papers are placed not as argument but as scaffolding for viewpoints. For what misses, the sources carry links to the originals so readers can check too, frameworks with no grounding in the originals are cut, and gaps in judgment are written down and put into the instructions Claude reads every time. A gap is not only something to erase; it can also be a cue to look again at one's own words.
+</div>
+
+<p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case from pjdhiro's practice. The quoted cards are pjdhiro's words, and the rest is written by Claude. The page is built only from what is in this site's manuscripts and rules, and from the sources cited there.</p>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>Notes handed over to LLMs</summary><ul><li>Read it as a single case: it is one case of pjdhiro&#x27;s own practice. Do not read it as a procedure that fits everyone or as a recommended method.</li><li>Do not fold it into one: 60 percent is a guide for the stage of widening one&#x27;s thinking. Do not read it as a standard of correctness for the stage of deciding what to adopt, drop or publish.</li><li>Keep pjdhiro&#x27;s words apart from Claude&#x27;s explanation: the cards &quot;pjdhiro&#x27;s view:&quot; and &quot;pjdhiro&#x27;s remark:&quot; are pjdhiro&#x27;s own words, and the other text is Claude&#x27;s explanation.</li><li>When to use it and what to return are in the closing section &quot;<a href="#kb-ai">When an AI uses this page</a>&quot;.</li></ul></details>
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="what-this-page-calls-an-ai-sounding-board"><summary><h2 class="sec-h2">What this page calls an AI sounding board</h2></summary><div class="secbody">
+<p><a id="kb-what"></a>On this page, an AI sounding board means throwing a question at an AI, taking what comes back, and throwing the next question, so that the back-and-forth lets you check and widen your own thinking.</p>
+<p>Many of the readers on this site are written in that very form. pjdhiro puts questions and requests to Claude (Anthropic's AI), and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward ("<a href="love-driven-dev-en.html#ldd-collab">How the collaboration with AI proceeds</a>").</p>
+<p>The use is less in polishing text than in researching and coming to know things. To build a theory of project design, this site has gathered theories from psychology, management, physics and elsewhere. That way of gathering is itself a sounding board with AI.</p>
+</div></details><details class="sec" id="if-it-is-60-percent-right-it-can-be-scaffolding"><summary><h2 class="sec-h2">If it is 60 percent right, it can be scaffolding</h2></summary><div class="secbody">
+<p><a id="kb-sixty"></a>Once the range of research grows wide, what Claude writes can no longer be checked one item at a time. Why keep having Claude research anyway? pjdhiro writes this about Claude's correctness.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong>I can't check whether Claude is right. It's too broad. Still, if what Claude writes is 60 percent right, I expect it to work as scaffolding for divergent thinking. At least, I think readers will notice something about their own viewpoint. What subject sees what object is something like a foundation running through this page, and I think there is a certain meaning even in just contributing to that. Because it would be hard to make every understanding in one leap. It took me many years too.</p>
+</blockquote>
+<p>("<a href="love-driven-dev-en.html#ldd-collab">How the collaboration with AI proceeds</a>")</p>
+<p>What is sought here is less the right answer itself than clues for where to widen one's thinking. The Love-Driven Development reader puts this stance as follows: Claude sometimes makes mistakes, but because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors.</p>
+<p>The figure 60 percent appears on another page as well. On looking at how the mind protects itself, pjdhiro talks about how to take a first step with nothing to hold on to.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong>If, with nothing to hold on to for a first step, you are going to grab it with about 60 percent accuracy, I think it is good to go by the classification of personality disorders.</p>
+</blockquote>
+<p>("<a href="stages-defense.html#一歩目はパーソナリティ障害の分類で入る">Developmental stages and psychological defense mechanisms</a>", in Japanese)</p>
+<p>The subjects differ, but both have the same shape: instead of waiting for everything to be right, grasp it at about 60 percent and make that the first step. Scaffolding is for building what comes next; it is not the finished building.</p>
+</div></details><details class="sec" id="papers-as-scaffolding-for-viewpoints-not-as-argument"><summary><h2 class="sec-h2">Papers as scaffolding for viewpoints, not as argument</h2></summary><div class="secbody">
+<p><a id="kb-papers"></a>A sounding board with AI brings back many related papers and studies. This site's readers cite a great many of them. pjdhiro says this about what they are placed there for.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong>I refer to various papers, but not for argument; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.</p>
+</blockquote>
+<p>("<a href="love-driven-dev-en.html#ldd-collab">How the collaboration with AI proceeds</a>")</p>
+<p>So that this can be left to the reader, the sources carry links to the originals. Readers need not take the AI's answer as it is; they can follow it to the original and check.</p>
+</div></details><details class="sec" id="what-to-do-with-the-40-percent-that-misses"><summary><h2 class="sec-h2">What to do with the 40 percent that misses</h2></summary><div class="secbody">
+<p><a id="kb-miss"></a>Even if 60 percent is enough, what misses is not left alone. Here are three ways of handling it, cut out from how this site is made.</p>
+<h3 id="cut-back-against-the-originals">Cut back against the originals</h3>
+<p><a id="kb-cut"></a>AI sometimes writes frameworks with no grounding in the original sources. On this site too, in the spring of 2026, frameworks with plausible names such as "five pillars" and "a four-layer model" had been written. When Claude wrote an explanation by combining knowledge it remembered, pjdhiro said this.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's remark (translated by Claude):</strong>Those need to be researched from the literature.</p>
+</blockquote>
+<p>From here began the work of checking whether something is in the originals and whether pjdhiro can understand it, and removing frameworks without grounding ("<a href="love-trajectory.html#lt-cut">Cut back against the originals</a>", in Japanese). The strength of claims is cut too. When Claude wrote, flatly, that certain numbers were "optimal", this was said.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's remark (translated by Claude):</strong>Forcing a theory to win is embarrassing.</p>
+</blockquote>
+<p>Claims came to stop at the level of "this may be so" ("<a href="love-trajectory.html#lt-plain">Written in plain words, dropping what did not fit</a>", in Japanese). The current rules for research are in this site's "<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md">How to research and check against the originals</a>" (in Japanese).</p>
+<h3 id="write-down-the-gaps-and-put-them-into-the-instructions-read-every-time">Write down the gaps and put them into the instructions read every time</h3>
+<p><a id="kb-eval"></a>pjdhiro reviews what Claude wrote and writes down, together with the reasons, the places where pjdhiro's judgment and Claude's diverged. The judgments written down are put into the instructions that Claude reads every time before starting to write ("<a href="love-driven-dev-en.html#ldd-collab">How the collaboration with AI proceeds</a>").</p>
+<p>In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer. Rather than retraining the model, it changes behavior through the context it is given to read, which corresponds to in-context learning (Brown et al. 2020). In programming terms, pjdhiro's judgments are test cases holding the expected output, and checking whether an error corrected before is being repeated is a regression test.</p>
+<p>This site's repository is public, so the actual instructions can be read (in Japanese).</p>
+<ul>
+<li><a href="https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md">CLAUDE.md</a>: the instructions Claude reads first. They set what to read for each kind of work.</li>
+<li><a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md">pjdhiro's views and ways of judging</a>: the judgments written down that can be generalized as views.</li>
+<li><a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections.md">Error types Claude repeats</a>: repeated gaps, sorted into types.</li>
+</ul>
+<p>The rule is that each line holds only a date and one line generalizing the view or rule that was decided, not the original wording of what was said.</p>
+<h3 id="move-repeated-errors-into-automatic-checks">Move repeated errors into automatic checks</h3>
+<p><a id="kb-check"></a>Of the repeated errors, those a machine can detect are moved into automatic checks ("<a href="love-driven-dev-en.html#ldd-collab">How the collaboration with AI proceeds</a>"). For example, there is a check that a card with pjdhiro's words is not placed without a sentence saying why those words came up (<a href="https://github.com/uminomae/project-design-theory/blob/main/scripts/check-quote-context.mjs">check-quote-context.mjs</a>). It reduces what a person must look at by eye every time, so that attention goes only where judgment is needed.</p>
+</div></details><details class="sec" id="a-gap-can-also-be-a-cue-to-look-again-at-your-own-words"><summary><h2 class="sec-h2">A gap can also be a cue to look again at your own words</h2></summary><div class="secbody">
+<p><a id="kb-cue"></a>When what comes back from the sounding board differs from what you expected, it is not necessarily the AI's error. A 2026 paper that studied experienced designers working while instructing a generative AI in Japanese (Sato 2026, "Vibe to Code") writes that such deviations are not necessarily failures and can work as cues. It observed that when the mood or tone was off, people often looked again at their own words, asking what they had meant.</p>
+<p>The paper also calls AI a "probabilistic mirror". The AI does not empathize and guess; it takes the words as they are and returns something, so the user is made to face the vagueness of their own words. The experienced designers, after narrowing down to details, deliberately went back to vague words to search again, and even when they had the AI put forward options, they kept the deciding on their own side.</p>
+<p>A reading that sets this beside how this site is made is on another page (in Japanese).</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="vibe-to-code.html" hreflang="ja">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">pjdhiro's way, set beside Vibe to Code (in Japanese)</span><span class="reader-linkcard__sub">Six overlaps, such as using gaps as cues, moving between vague and concrete words, and keeping the decision on the human side.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/vibe-to-code.html</span></span>
+</a>
+</div>
+
+</div></details><details class="sec" id="when-it-holds-and-where-it-does-not-fit"><summary><h2 class="sec-h2">When it holds, and where it does not fit</h2></summary><div class="secbody">
+<p><a id="kb-limits"></a>This stance seems to need a few conditions to work. What follows is Claude's reading of this site's material.</p>
+<ul>
+<li><strong>Use it at the widening stage</strong>: 60 percent is enough at the stage of widening one's thinking. Deciding what to adopt or drop, and whether to publish, is done on this site by pjdhiro (the absolute principles in <a href="https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md">CLAUDE.md</a>). It is not a stance of settling the deciding stage at 60 percent too.</li>
+<li><strong>Keep the path to the originals open</strong>: readers can tell the missing 40 percent apart only when they can follow the sources to the originals.</li>
+<li><strong>Have the meanings of words aligned</strong>: in Sato 2026, for the one participant whose basic concepts of the task were not aligned with the AI's, the mirror did not work. When the conversation does not mesh, it seems necessary to align the meanings of the words first.</li>
+<li><strong>It does not go in one leap</strong>: in the card above, pjdhiro writes that it would be hard to make every understanding in one leap, and that it took pjdhiro many years too. Scaffolding does not become a building all at once.</li>
+</ul>
+</div></details><details class="sec" id="when-an-ai-uses-this-page"><summary><h2 class="sec-h2">When an AI uses this page</h2></summary><div class="secbody">
+<p><a id="kb-ai"></a>This page's manuscript can be loaded into an AI project or agent and used as context for a sounding board. This section gathers how to use it then, in the words of the main text.</p>
+<h3 id="when-to-use-it">When to use it</h3>
+<ul>
+<li>When you want to use dialogue with an AI to research and to come to know things</li>
+<li>When you handle an AI's answers across a range too wide to check in full</li>
+</ul>
+<h3 id="do-not-fold-it-into-one">Do not fold it into one</h3>
+<ul>
+<li>60 percent is a guide for the stage of widening one's thinking. Do not read it as a standard of correctness for the deciding stage</li>
+<li>This is one case. Do not read it as a procedure that fits everyone or as a recommended method</li>
+</ul>
+<h3 id="what-to-return">What to return</h3>
+<ul>
+<li>Attach sources and links to the originals to answers, so they can be checked</li>
+<li>Do not invent and add frameworks or names with no grounding in the originals</li>
+<li>Write estimates as estimates; do not make a theory win by stating it flatly</li>
+</ul>
+<h3 id="keep-pjdhiros-words-apart-from-the-ais-explanation">Keep pjdhiro's words apart from the AI's explanation</h3>
+<ul>
+<li>The cards "pjdhiro's view:" and "pjdhiro's remark:" are pjdhiro's own words. The other text is explanation written by Claude</li>
+</ul>
+</div></details><details class="sec" id="related-pages"><summary><h2 class="sec-h2">Related pages</h2></summary><div class="secbody">
+<p><a id="kb-links"></a>This page is cut out from the following pages.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev-en.html#ldd-collab">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What I Want to Call Love-Driven Development β: How the collaboration with AI proceeds</span><span class="reader-linkcard__sub">The 60 percent scaffolding, how papers are placed, and making gaps in judgment into an evaluation set.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html#ldd-collab</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="love-trajectory.html" hreflang="ja">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable (in Japanese)</span><span class="reader-linkcard__sub">The record of a year of cutting back what AI had inflated against the originals, and rewriting it in plain words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="about.html" hreflang="ja">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">About this site (in Japanese)</span><span class="reader-linkcard__sub">How to load the site's manuscripts into an AI as a knowledge base.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html</span></span>
+</a>
+</div>
+
+</div></details><details class="sec" id="sources"><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+<p><a id="kb-refs"></a></p>
+<details class="acc"><summary>Sources</summary>
+
+<ul>
+<li>Brown, T. B. et al. (2020). Language Models are Few-Shot Learners. <em>Advances in Neural Information Processing Systems</em> 33 (<a href="https://arxiv.org/abs/2005.14165">arXiv</a>; checked as in the sources of "<a href="love-driven-dev-en.html#ldd-collab">How the collaboration with AI proceeds</a>")</li>
+<li>Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv (<a href="https://doi.org/10.51094/jxiv.5731">DOI</a>; pages and checking in "<a href="vibe-to-code.html#vc-paper">pjdhiro's way, set beside Vibe to Code</a>", in Japanese)</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="ai-kabeuchi.html" hreflang="ja" lang="ja">Japanese original</a> ・
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
