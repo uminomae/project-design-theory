@@ -547,6 +547,15 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.016"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.024",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "base_version": "1.016"
       }
     ],
     "hamilton-philosophy-of-the-unconditioned-ja.html": [

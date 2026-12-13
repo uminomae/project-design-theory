@@ -359,7 +359,7 @@ This analogy also has places where it does not fit. Under gravity, every thing f
 
 <details><summary>More — the gravitational field and the gravity well</summary>
 
-Here, gravity is seen as a gravitational field. A gravitational field is distorted around a mass. General relativity writes this distortion as the curvature of spacetime. In Newtonian mechanics, the gravitational field around a mass can be drawn as the depth of a hollow (the gravitational potential).
+Here, gravity is seen as a gravitational field. A gravitational field arises around a mass. General relativity writes it as the curvature of spacetime. In Newtonian mechanics, the gravitational field around a mass can be drawn as the depth of a hollow (the gravitational potential).
 
 The picture that makes this hollow three-dimensional is the gravity well. What the picture depicts, and how far it is fact of physics and where it becomes an analogy, are gathered in [What is a gravity well?](gravity-well.html) (in Japanese).
 
