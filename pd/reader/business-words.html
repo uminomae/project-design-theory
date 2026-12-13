@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/business-words.html を直接編集しないでください。
+  正本:   knowledge/research/love-driven-dev/READER-business-words.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - Love駆動開発と呼びたいもの β の第七部の章「事業の言葉は、どこで誤解されるか」を、ページが長すぎて読み込めないため、中身を変えずに別ページに分けた（2026-12-13）。元のページの古いアンカーは src/reader-flow.js がここへ送る
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）の第七部の章「事業の言葉は、どこで誤解されるか」を、別のページに分けたものです。
+  受け取った言葉を、理論や指示を当てる前に確かめる使い方（元のページの「開発の言葉を、場から切り離さずに、どう確かめるか」）を、構想・心の言葉・価値創造の三つで見ます。
+  章は初めから開いていますが、出典は閉じた details 要素の中にあります。前後の文脈（駆動源の見方・入力を整えること）は元のページで読むこと。
+  pjdhiro 本人の言葉は「pjdhiro の見方／問い：」で引用。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>事業の言葉は、どこで誤解されるか | プロジェクトデザイン論</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/business-words.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/business-words.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/business-words-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="事業の場面でよく使われる三つの言葉、構想・心の言葉（心理的安全性・GRIT・レジリエンス・内発的動機・ネガティブ・ケイパビリティ・葛藤・起業家精神）・価値創造で、受け取った言葉を確かめる使い方を見る。「Love駆動開発と呼びたいもの β」の第七部の章を分けたページ。">
+    <meta property="og:title" content="事業の言葉は、どこで誤解されるか">
+    <meta property="og:description" content="事業の場面でよく使われる三つの言葉、構想・心の言葉（心理的安全性・GRIT・レジリエンス・内発的動機・ネガティブ・ケイパビリティ・葛藤・起業家精神）・価値創造で、受け取った言葉を確かめる使い方を見る。「Love駆動開発と呼びたいもの β」の第七部の章を分けたページ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/business-words.html">
+    <meta property="og:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/love-driven-dev-dark.jpg">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="事業の言葉は、どこで誤解されるか">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-13">
+    <meta property="article:modified_time" content="2026-12-13">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "事業の言葉は、どこで誤解されるか",
+          "description": "事業の場面でよく使われる三つの言葉、構想・心の言葉（心理的安全性・GRIT・レジリエンス・内発的動機・ネガティブ・ケイパビリティ・葛藤・起業家精神）・価値創造で、受け取った言葉を確かめる使い方を見る。「Love駆動開発と呼びたいもの β」の第七部の章を分けたページ。",
+          "keywords": "Love駆動開発, 構想, エフェクチュエーション, 心理的安全性, GRIT, レジリエンス, 内発的動機, ネガティブ・ケイパビリティ, 葛藤, 起業家精神, 価値創造, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/business-words.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/business-words.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-13",
+          "dateModified": "2026-12-13",
+          "creativeWorkStatus": "Published",
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "isPartOf": {"@type": "WebSite", "name": "プロジェクトデザイン論", "url": "https://uminomae.github.io/project-design-theory/"},
+          "isBasedOn": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語の切り替え">
+            <a class="active" href="business-words.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="business-words-en.html" hreflang="en" lang="en">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「Love駆動開発と呼びたいもの β」（https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html）の第七部の章「事業の言葉は、どこで誤解されるか」を、別のページに分けたものです。受け取った言葉を確かめる使い方を、事業の場面でよく使われる三つの言葉、構想・心の言葉・価値創造で見ます。前後の文脈は元のページで読むこと。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-13<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-business-words.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero" id="overview">
+                <h1>事業の言葉は、どこで誤解されるか <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">構想・心の言葉・価値創造 — Love駆動開発と呼びたいもの β から</p>
+            </header>
+            <article class="reader-article prose-block">
+<p>このページは、「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」の第七部の章「<a href="love-driven-dev.html#事業の言葉はどこで誤解されるか">事業の言葉は、どこで誤解されるか</a>」を、別のページに分けたものです。</p>
+<p>受け取った言葉を確かめる使い方を、事業の場面でよく使われる三つの言葉、構想・心の言葉・価値創造で見ます。</p>
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="構想" open><summary><h2 class="sec-h2">構想</h2></summary><div class="secbody">
+
+
+<p>構想は、どこから来るのでしょうか。</p>
+<p>事業の進め方としてよく示されるのは、まず市場を調べて構想を立て、それから動き出す、という順番です。経験を積んだ起業家がどう進めるかを、調べた研究があります。デューやサラスバシーたちは、会社をいくつも興し、15 年を超える経験を持つ起業家 27 人と、経営大学院（MBA）の学生 37 人に、同じ新しい製品で事業を立ち上げる課題を解いてもらい、考えていることを声に出してもらいました。起業家の多くは、アンケートのような市場調査のやり方を退けました。課題に書かれた市場の予測の数字を信じないと言った人は、起業家では 27 人中 15 人、学生では 37 人中 2 人でした。ある起業家は、課題に答えて、アンケートのような調べの代わりに、まず売りに行き、売ることそのものを市場調査にする、機械ができる前から、と話しています。</p>
+<p>この調査が拠りどころにしている見方は、エフェクチュエーションと呼ばれています（「<a href="love-driven-dev.html#ldd-management">経営学は、何を駆動源と見てきたか</a>」の表にも置いています）。手元にある手段から始めて、新しい目的を生み出していく、という見方です。デューたちは、レシピのとおりに作る料理人と、手元にある材料から作れる料理を思い描く料理人の違いにたとえ、経験を積んだ起業家の考え方を後者の形と見ています。</p>
+<p>pjdhiro は、自己紹介で、この形に近いことを言っています。</p>
+<div id="ldd-kousou-faces">
+
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-housekeeper"></a><strong>pjdhiro の体験：</strong>私は自己紹介で、家政婦さんみたいなことが得意です、とよく言いますね。プロジェクトをリードする人材に対し、未来のビジョンを持ち、到達までの構想と計画をもち、不確実性を貫通するような予測と信念を持つ、力強い人というイメージがあると思っていて、そのような方ではないので、誤解しないように。不確実性には、（現場に行く＋判断し適応する）を再帰的にやってるだけのシンプルなプロセスかもしれません。</p>
+</blockquote>
+<p>家政婦は、訪ねた家にある材料や道具と、その日の暮らしの様子から、できることを組み立てます。手元にある材料から作れる料理を思い描く料理人の側の仕事と読めます。現場に行き、判断し、適応することをくり返す進め方は、デューたちの調査で、ある起業家が、まず売りに行き、売ることそのものを市場調査にする、と話していたことにも重なります。構想が、動いた先で形をとることもある、という一面です。構想の出どころについて、pjdhiro は、ほかの面も並べています。</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-vision"></a><strong>pjdhiro の見方：</strong>構想は叡智のような素晴らしいものかもしれない、ただの心理防衛かもしれない、行動の先に生まれるかもしれない。</p>
+</blockquote>
+</div>
+
+<p>このページは、構想がどこから、なぜ、どのように湧くのかを問います（「<a href="love-driven-dev.html#ldd-question">何がプロジェクトを動かしているのか</a>」の章）。その手前で働いている駆動源、Love と呼びたいものが分かるまでは、構想が何なのかも分からないのではないか、と pjdhiro は見ています。構想とされるものの 5W1H や、構造、プロセスが分からないうちに、出どころを一つに決めると、分かった気になって、探す手が止まります。「信頼とは」の「<a href="trust.html#ldd-expect">期待と信頼は、どう違うのか</a>」の章の言葉で見ると、構想が持つ先の像には、期待が乗っています。構想が人を動かすのは、ここなのかもしれません。その像が先を見通したものなのか、不安から身を守るために保たれているものなのかは、像の中身だけでは見分けにくいところがあります。</p>
+<p>事業構想という言葉が期待外れと言われることについての pjdhiro の見方は、「信頼とは」の「<a href="trust.html#ldd-uncertain-practice">期待と信頼は、どう違うのか</a>」の章にあります。構想という語そのものが、辞書や研究でどう書かれ、発達の段階でどう違って受け取られうるかは、「<a href="kousou.html">構想とは</a>」で見ています。</p>
+<details class="pd-column"><summary>原子で分かったことにしていたら</summary>
+
+<p>物質は原子でできている、という説明が立ち、それを支える実験の証拠が積み重なりました。けれどそこで分かったことにしていたら、原子の中の原子核や、さらに小さな素粒子は探されませんでした。</p>
+</details>
+
+<details class="acc"><summary>詳しく — 構想は心理防衛か（期待が乗った像と、見分けの手がかり）</summary>
+
+<p>pjdhiro は、期待外れになるかどうかは、能力と、心理防衛機制の強さによる、と見ています。この見方に沿うと、能力が像に追いつけば、像は現実になります。防衛が強いと、裏切られを認めずに像を保つ（理想化）か、裏切られる手前で動きを止める、と読めます。</p>
+<p>先の脅威が不確かだと備えが難しくなり、それが不安につながること（Grupe と Nitschke 2013 年）は、「信頼とは」の「<a href="trust.html#ldd-uncertain">不安とは、何か</a>」の章の畳みで見ています。見えない先を脅威と感じ、生存の信号が湧いているとき、構想は先を埋める像として求められやすいのかもしれません。信頼の問題を生存の達成で解こうとする誤適用と、同じ形に見えます。</p>
+<p>見分けの手がかりは、期待と信頼の違いから出てきます。</p>
+<ul>
+<li>pjdhiro の見方では、期待は見積もりの精度を高めるものではありません。そうだとすると、見積もりは別の道具で行うことになります。Kahneman と Tversky（1977 年）は、目の前の計画の中身から見る見方と、似た事例の結果の分布から見る見方を分け、前者に頼ると計画は甘くなりやすい、と書きました。似た事例の数字と並べたとき、構想がそのまま残るかどうかが、一つの手がかりです。</li>
+<li>像が、良いことだけでできているか、合わないところも含んでいるか。「信号と考えがずれると、欠けを感じる」の章の言葉で言えば、合わないところを欠損として抱えたままの構想は、良いことも悪いことも含めて持っている、と読めます。信頼と呼べるかは、信頼が何かを探している途中なので、ここでは決めません。理想化では、良い面が強められ、像に合わない面は小さく扱われます。</li>
+</ul>
+<p>期待が動き出すエネルギーだとすると、防衛として働く構想が、人を動かし続けることもある、ということになります。Taylor と Brown（1988 年）は、自分や将来を実際より良く見る傾向が、ふつうの考え方の特徴で、心の健康の他の面を支えているようだ、と研究をまとめて論じました。期待が無ければ始められなかった、という面もあります。pjdhiro が引く、ひきこもりからの脱却の流れ（「信頼とは」の「<a href="trust.html#ldd-expect">期待と信頼は、どう違うのか</a>」の章）でも、期待と自惚れは、最初の二つに置かれています。見分ける人も、同じ不確かさの中に立っています。だから見分けは一度で済まず、動きながらくり返されます。</p>
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：Kahneman &amp; Tversky (1977) <em>Intuitive Prediction: Biases and Corrective Procedures</em>, Decision Research Technical Report PTR-1042-77-6（米国防高等研究計画局の委託の技術報告書。<a href="https://web.archive.org/web/20150204120725/http://www.dtic.mil/dtic/tr/fulltext/u2/a047747.pdf">DTIC ADA047747 の PDF の Wayback の記録</a>（2015 年 2 月 4 日）で本文照合済。p.2-2）／<a href="https://doi.org/10.1037/0033-2909.103.2.193">Taylor &amp; Brown (1988)</a> <em>Psychological Bulletin</em> 103(2):193（<a href="https://taylorlab.psych.ucla.edu/wp-content/uploads/sites/5/2014/10/1988_Illusion-and-well-being_A-social-psychological-perspective-on-mental-health.pdf">著者 Taylor の UCLA の研究室のサイトにある誌面の PDF</a> で本文照合済。p.193 の要旨）。</p>
+</details>
+
+</details>
+
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>起業家と MBA の学生の課題の調査：<a href="https://doi.org/10.1016/j.jbusvent.2008.02.002">Dew, Read, Sarasvathy &amp; Wiltbank (2009)</a> "Effectual versus predictive logics in entrepreneurial decision-making: Differences between experts and novices", <em>Journal of Business Venturing</em> 24(4):287–309（著者らの研究の拠点 effectuation.org に置かれた<a href="https://effectuation.org/hubfs/Journal%20Articles/Other%20Unfiled%20Articles/Effectual-versus-predictive-logics-copy-1.pdf">誌面の PDF</a> で本文照合済。27 人と 37 人は p.287 の要旨、起業家の概説は p.288、選んだ条件（会社を興し、その一社に十年を超えてとどまり、株式公開まで導いたこと）と標本の数は p.294 の 5.2 節と表 2、市場調査を退けたことと予測の数字を信じなかった人数は p.298、まず売りに行くという起業家の言葉は p.298 の表 5、起業家の考え方をエフェクチュアルと呼ぶところは p.288、手段から始めて新しい目的を生む論理と料理人のたとえは p.293）。</p>
+</details>
+
+</div></details><details class="sec" id="心の言葉" open><summary><h2 class="sec-h2">心の言葉</h2></summary><div class="secbody">
+
+
+<p>では、この見方は、構想のほかに、どこで使えるのでしょうか。</p>
+<p>Google の人事の部門が 180 を超える社内のチームを調べたとき、分析をした人たちは、優れたチームになる個人の特性と技能の組み合わせが見つかると見込んでいました。結果は違い、誰がチームにいるかより、メンバーがどう関わり合い、仕事をどう組み立て、自分たちの貢献をどう捉えているかのほうが、チームの成果と強く関わっていて、中でも群を抜いていたのが心理的安全性でした。その心理的安全性という言葉は、いま職場で、一人ひとりの内側の性質のように受け取られることがあります。チームの良さを、一人ひとりの内側にあるものの組み合わせとして見る受け取り方が、調べた人たちのはじめの見込みにも、広まった言葉の受け取られ方にも出ている、と読めます。</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-words"></a><strong>pjdhiro の見方：</strong>心に関する経営学ワードは誤解が生まれそうなことを視点の違いから説明できそうな気がする。それはLove駆動開発の活用法だと思う。</p>
+</blockquote>
+<p>心理的安全性、GRIT、内発的動機、ネガティブ・ケイパビリティなど、心に関する言葉が、経営の現場でよく使われます。理論の側では集団や関係のこととして書かれているものも多いのに、現場では、人の内側にある能力や資質や状態として受け取られ、育てる、測る、引き出すものになりがちです。このページで見てきた側からは、安心も、粘りも、意欲も、場と揺らぎが生む渦に当てた名前で、人の内側にも、人と人の間にもまたがっています。言葉はどれも、合う場面ではそのまま効き、誤解は、見ている視点の違いのところで生まれています。</p>
+<details class="acc"><summary>詳しく — 言葉ごとに（定義、よくある誤解、Love駆動開発の視点で見た解釈、効く条件）</summary>
+
+<h3 id="心理的安全性">心理的安全性</h3>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>定義</th>
+<th>対人関係のリスクを取っても安全だ、という集団で共有された信念。土台には信頼と尊重があり、人が自分らしくいられる空気を指す（エドモンドソン、1999 年）。シャインは、学ぶことへの不安を下げて、期待を裏切る知らせを受け取れるようにする条件として書いている（シャイン、1995 年）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="定義">よくある誤解</td>
+<td data-label="対人関係のリスクを取っても安全だ、という集団で共有された信念。土台には信頼と尊重があり、人が自分らしくいられる空気を指す（エドモンドソン、1999 年）。シャインは、学ぶことへの不安を下げて、期待を裏切る知らせを受け取れるようにする条件として書いている（シャイン、1995 年）">仲が良いこと、厳しさが無いこと。罰されない仕組みのこと。「何でも言ってください」と宣言し、制度を整えれば作れるもの。どの組織でも、高いほど良いもの</td>
+</tr>
+<tr>
+<td data-label="定義">Love駆動開発の視点で見た解釈</td>
+<td data-label="対人関係のリスクを取っても安全だ、という集団で共有された信念。土台には信頼と尊重があり、人が自分らしくいられる空気を指す（エドモンドソン、1999 年）。シャインは、学ぶことへの不安を下げて、期待を裏切る知らせを受け取れるようにする条件として書いている（シャイン、1995 年）">原典は、罰や嘲笑を恐れずに済むことと、信頼され、尊重されることの両方を包んでいる。現場では、仕組みや制度で確かめやすい前者だけが使われることがある。pjdhiro の問いの言葉では、いつの間にか低次欲求だけをケアしているようなニュアンスに変わっていないか、という形</td>
+</tr>
+<tr>
+<td data-label="定義">効く条件</td>
+<td data-label="対人関係のリスクを取っても安全だ、という集団で共有された信念。土台には信頼と尊重があり、人が自分らしくいられる空気を指す（エドモンドソン、1999 年）。シャインは、学ぶことへの不安を下げて、期待を裏切る知らせを受け取れるようにする条件として書いている（シャイン、1995 年）">pjdhiro は、サービスやデザインのような無形のものを扱う仕事で効くのではないか、と見ている</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>では、心理的に安全で安心ならば、良いことが起きるのでしょうか。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>いいえ。保身や日和見の精神で求められる安心・安全は、心理防衛機制による依存のような状態もあります。</p>
+</blockquote>
+<p>シャインの書いた安心は、期待を裏切る知らせを受け取れるようにするための条件でした。同じ名前の安心が、その知らせから守られ続けるための条件として求められると、防衛を下ろす側でなく、保つ側に働きます（参考：<a href="love-driven-dev.html#ldd-defense">心は、自分を守るしくみを持っている</a>）。</p>
+<p>心理的安全性の論を読むなら、<a href="psychological-safety.html">心理的安全性とは</a>から、エドモンドソンとシャインの論文へ辿れます。</p>
+<h3 id="grit">GRIT</h3>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>定義</th>
+<th>長期の目標に向けた情熱と粘り強さ。失敗や逆境や停滞があっても、何年も努力と関心を保つこと（ダックワースほか、2007 年）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="定義">よくある誤解</td>
+<td data-label="長期の目標に向けた情熱と粘り強さ。失敗や逆境や停滞があっても、何年も努力と関心を保つこと（ダックワースほか、2007 年）">我慢や根性。歯を食いしばって耐える力。やめた人には無かったもの</td>
+</tr>
+<tr>
+<td data-label="定義">Love駆動開発の視点で見た解釈</td>
+<td data-label="長期の目標に向けた情熱と粘り強さ。失敗や逆境や停滞があっても、何年も努力と関心を保つこと（ダックワースほか、2007 年）">粘り続けられるのは、中心に引き寄せられて、その周りを回っているから、と読める。尺度で分かるのは、努力と関心がどれほど続くかで、何に引かれていたかは数に出ない</td>
+</tr>
+<tr>
+<td data-label="定義">効く条件</td>
+<td data-label="長期の目標に向けた情熱と粘り強さ。失敗や逆境や停滞があっても、何年も努力と関心を保つこと（ダックワースほか、2007 年）">引き寄せられて続けている人の振る舞いを、あとから記述するとき</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>GRIT を読み解くとき、pjdhiro が先に気にかけているのは、その芯にある忍耐強さが、どんな忍耐を指しているかです。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>GRITは忍耐強さですね。忍耐というものがあまり分解されていないのです。侘びと近いと思っています。諦念と受容。</p>
+</blockquote>
+<p>上の定義は、失敗や逆境や停滞があっても、何年も努力と関心を保つこと、と書いています。保つという同じ振る舞いの中には、違う心のありようが入りえます。歯を食いしばって押し返す固い忍耐もあれば、思うようにならないことを受け容れながら続ける柔らかい忍耐もあります。逆境のあとに立ち直る過程（下の<a href="#ldd-resilience">レジリエンス</a>の項）と、どこで重なるのかも、定義からは分かりません。その忍耐を支えているのがどんな心の働きなのかを分けないまま、粘り強さを測り、育てようとすると、よくある誤解の行の「我慢や根性」に寄っていきやすいのかもしれません。pjdhiro がカードで挙げた諦念と受容は、柔らかい側の忍耐の心のありようです。</p>
+<p><a id="ldd-wabi"></a>その柔らかい忍耐を、pjdhiro は侘びの像で言っています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>侘びとは諦念の先の忍耐というイメージが私にはあります。</p>
+</blockquote>
+<p>辞書と事典によると、侘びという言葉は、もとは、気落ちすることや思いわずらうことを指していました。中世の草庵の暮らしと茶の湯の中で、簡素の中にある閑寂な趣を指す言葉として、積極的に評価されるようにもなりました。百科事典が引く江戸の茶書『禅茶録』は、不自由でも不自由と思う念を生じず、足りなくても足りないと思う念を起こさないことを、侘びと書いています（下の畳み）。足りなさを押し返して耐えるのとは別の向きで、足りないままを受け取って続く忍耐の姿として読めます。急いで埋めずに分からないまま耐えることは、「信頼とは」の「<a href="trust.html#ldd-uncertain">不安とは、何か</a>」の章と、下の<a href="#ldd-negative-capability">ネガティブ・ケイパビリティ</a>の項でも扱っています。</p>
+<details class="acc"><summary>詳しく — 侘びは、辞書と事典でどう書かれているか</summary>
+
+<p>国語辞典は、「わび」を動詞「わびる」の名詞化として、四つの意味を並べています。一つ目は、わびしく思うこと、思いわずらうこと、気落ちすることで、例に挙げられているのは『万葉集』の歌です。二つ目は、閑居を楽しむこと。三つ目は、茶道や俳諧で言う閑寂な風趣で、簡素の中にある落ち着いたさびしい感じです。千利休が「わびの本意」として、「花をのみ待つらん人に山里の雪間の草の春を見せばや」の歌をいつも口ずさんでいた、という江戸の初めの咄本の例が添えられています。四つ目は、「詫」の字で書く、あやまることです。</p>
+<p>百科事典は、「わび」を動詞「わぶ」の名詞形とし、もとは、不運にあって落ちぶれること、失望し落胆すること、その結果、心細くはかなく思うことを言った、と書いています。それが、中世の隠者たちの草庵の暮らしの中で、世俗の名誉や利害を重んじる見方から自由であることのあかしとして、高く評価されるようになり、さらに、武野紹鷗や千利休たちの「侘数寄（わびずき）」の茶の、根本の精神になっていった、と続けます。同じ項は、江戸の茶書『禅茶録』から次の一節を引いています。</p>
+<blockquote class="reader-callout">
+<p>其不自由なるも，不自由なりとおもふ念を不生，不足も不足の念を起さず，不調も不調の念を抱かぬを侘なりと心得べきなり</p>
+</blockquote>
+<p>不自由でも不自由と思う念を生じず、足りなくても足りないと思う念を起こさず、整わなくても整わないと思う念を抱かないことを、侘びと心得るように、という意味です。</p>
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：『精選版 日本国語大辞典』<a href="https://kotobank.jp/word/%E4%BE%98%E3%81%B3">「わび【侘・詫】」</a>（小学館。コトバンクの公開版で本文照合済）／『改訂新版 世界大百科事典』<a href="https://kotobank.jp/word/%E4%BE%98-152618">「侘」</a>（平凡社。堀信夫 執筆の段。コトバンクの公開版で本文照合済。『禅茶録』の一節は、この項の引用による）。</p>
+</details>
+
+</details>
+
+<p><a id="ldd-resilience"></a></p>
+<h3 id="レジリエンス">レジリエンス</h3>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>定義</th>
+<th>大きな逆境の中で、前向きな適応が起きる過程（ルーサーほか、2000 年）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="定義">よくある誤解</td>
+<td data-label="大きな逆境の中で、前向きな適応が起きる過程（ルーサーほか、2000 年）">折れない心。鍛えて身につける、個人の強さ。立ち直れなかった人には無かったもの</td>
+</tr>
+<tr>
+<td data-label="定義">Love駆動開発の視点で見た解釈</td>
+<td data-label="大きな逆境の中で、前向きな適応が起きる過程（ルーサーほか、2000 年）">研究では、レジリエンスは、大きな逆境にさらされながら、よい適応を保つ、または取り戻す過程として書かれ、本人の力と周りの支えの両方で起きる。職場では、そのうち本人が持つ強さの面だけが取り出されやすい。pjdhiro の見方では、立ち直りは、新たな自分が創られていく自己刷新の過程に近い。その鍵は、心理防衛機制を外すような自己受容にある。逆境で生まれた揺らぎと内側の対立が渦を巻き、そこから次の自分が形になる。「<a href="#ldd-creation">事業の言葉は、どこで誤解されるか</a>」の章の価値創造の段で見る、一人の内側で揺らぎが対立し、葛藤が何かを生み出す形と同じ</td>
+</tr>
+<tr>
+<td data-label="定義">効く条件</td>
+<td data-label="大きな逆境の中で、前向きな適応が起きる過程（ルーサーほか、2000 年）">逆境のあとで、人と、その人を支える場の両方を見るとき</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>…忍耐強さは諦念と受容、レジリエンスも同様の心理防衛機制の少ない状態が生む発達段階というか状態だと思う。</p>
+</blockquote>
+<p><a id="ldd-intrinsic"></a></p>
+<h3 id="内発的動機">内発的動機</h3>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>定義</th>
+<th>活動そのものの面白さや満足のために行うこと（ライアンとデシ、2000 年）。理論はこれを、新しさや挑戦を求め、力を伸ばし、学ぼうとする傾向として、人の前向きな潜在力の現れとして描いている</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="定義">よくある誤解</td>
+<td data-label="活動そのものの面白さや満足のために行うこと（ライアンとデシ、2000 年）。理論はこれを、新しさや挑戦を求め、力を伸ばし、学ぼうとする傾向として、人の前向きな潜在力の現れとして描いている">誰の中にもあり、引き出せば同じように働く心理状態。育てるべき良いもの。報酬や目標で高めるもの</td>
+</tr>
+<tr>
+<td data-label="定義">Love駆動開発の視点で見た解釈</td>
+<td data-label="活動そのものの面白さや満足のために行うこと（ライアンとデシ、2000 年）。理論はこれを、新しさや挑戦を求め、力を伸ばし、学ぼうとする傾向として、人の前向きな潜在力の現れとして描いている">pjdhiro の見方では、誤解は、理想状態の一面を心理状態として言っているところにある。それをうまく表現できるのは、成人の発達理論の段階しかない、と見ている（表の下の畳み）</td>
+</tr>
+<tr>
+<td data-label="定義">効く条件</td>
+<td data-label="活動そのものの面白さや満足のために行うこと（ライアンとデシ、2000 年）。理論はこれを、新しさや挑戦を求め、力を伸ばし、学ぼうとする傾向として、人の前向きな潜在力の現れとして描いている">新しさや挑戦や美しさに惹かれる活動。そこでは、選べることや気持ちが受け止められることが意欲を強め、課題をこなすことを条件に前もって約束された、形のある報酬や、締め切りや押し付けられた目標は弱める（ライアンとデシ、2000 年）</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>では、内発的動機は、どこから湧くのでしょうか。理論は、そこを問わず、進化の中で得た傾向と見て、それを引き出し保つ条件と弱める条件を調べています。この読み物は、そこをもう一段探してきました。人は、Love と呼びたい場の歪みの中で、Love と私とのギャップを欠けとして体で感じ、その欠けに動かされる、という見方です（「<a href="love-driven-dev.html#ldd-conclusion">それが、プロジェクトの駆動源である</a>」の章）。この見方では、活動そのものの面白さに動かされることも、その駆動が生む渦の一つに当てた名前です。pjdhiro は、同じ駆動が、成果の向きにも、お金や名誉や権力の向きにも、知識のようなお金にならないものの向きにもドリフトすると見ています（<a href="love-driven-dev.html#ldd-drift">起業家の心に足した視点</a>）。内発的動機の誤解は、その中から、成長し学ぶ理想の向きだけを取り出すところにある、と読めます。</p>
+<details class="acc"><summary>詳しく — 理想状態の一面と、心理状態</summary>
+
+<p>表の「Love駆動開発の視点で見た解釈」の行は、pjdhiro の次の言葉から書きました。内発的動機がどこで誤解されるかを話していたときの言葉です。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>「内発的動機」の誤解は、「理想状態」の一面を言っていて、心理状態を。でも、それをうまく表現できるのは、成人の発達理論の段階しかないと思う。</p>
+</blockquote>
+<p>ライアンとデシ（2000 年）は、内発的動機を、新しさや挑戦を求め、学ぼうとする、人の前向きな潜在力の現れとして描いています。pjdhiro は、これを、ある理想の状態の一面と見ています。職場では、それが、誰の中にもあって引き出せば同じように働く心理状態として受け取られます（表の「よくある誤解」の行）。pjdhiro が誤解と言うのは、この取り違えです。</p>
+<p>理想の状態を表すものとして pjdhiro が挙げるのが、成人の発達理論の段階です。段階ごとに、何がいちばん脅威に見えるかと、それに対してどう心を守るかが変わります（「<a href="love-driven-dev.html#ldd-stages">発達の段階で、何が脅威に見えるかが変わる</a>」の章）。</p>
+<p>理論の中には、内側から駆り立てられていても、自分の一部としては感じられない動き方も書かれています。ライアンとデシは、罪悪感や不安を避けるため、あるいは誇りのような自分の価値の高まりを得るために動く形を、取り入れと呼びました。心が不安から自分を守る動きは、「<a href="love-driven-dev.html#ldd-defense">心は、自分を守るしくみを持っている</a>」の章で見ました。心理防衛機制と内発的動機について、pjdhiro は、次のように言っています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>人は心理防衛機制に沿って感じてしまい、行動化することまである。それは強い意欲で止められない。精神疾患やパーソナリティ障害のように。なので、内発的動機を「都合良い方向に使う」ために、行う施策は、おそらくですが、精神医学や治療に近い</p>
+</blockquote>
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：<a href="https://doi.org/10.1037/0003-066X.55.1.68">Ryan &amp; Deci (2000)</a> <em>American Psychologist</em> 55(1):68（前向きな潜在力 pp.69–70・取り入れ p.73。本文照合は「<a href="intrinsic-motivation.html">内発的動機とは</a>」のページ）。pjdhiro の二つの言葉も、そのページに置いています。</p>
+</details>
+
+</details>
+
+<p>内発的動機の論を読むなら、<a href="intrinsic-motivation.html">内発的動機とは</a>から、ライアンとデシの論文へ辿れます。段階の論は、<a href="developmental-stages.html">発達段階とは</a>から辿れます。</p>
+<p><a id="ldd-negative-capability"></a></p>
+<h3 id="ネガティブケイパビリティ">ネガティブ・ケイパビリティ</h3>
+<p>この語を名づけたキーツの手紙は、「<a href="negative-capability.html">ネガティブ・ケイパビリティとは</a>」で読めます。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>定義</th>
+<th>事実や理由へ苛立って手を伸ばさずに、不確かさや神秘や疑いの中にいられること。詩人のキーツが 1817 年 12 月に弟たちへ書いた手紙で、とりわけ文学で何かを成し遂げる人をつくる質、シェイクスピアが大いに持っていた質として名づけた（キーツ、1817 年）。のちの研究では、たとえば日本の自治体の保健師を調べた論文が、不確かさやあいまいさの中に、結論を急がずに留まる力と紹介している（Ujihara ほか、2026 年）。🚧 精神分析や臨床で、この語がどう使われてきたかは、工事中</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="定義">よくある誤解</td>
+<td data-label="事実や理由へ苛立って手を伸ばさずに、不確かさや神秘や疑いの中にいられること。詩人のキーツが 1817 年 12 月に弟たちへ書いた手紙で、とりわけ文学で何かを成し遂げる人をつくる質、シェイクスピアが大いに持っていた質として名づけた（キーツ、1817 年）。のちの研究では、たとえば日本の自治体の保健師を調べた論文が、不確かさやあいまいさの中に、結論を急がずに留まる力と紹介している（Ujihara ほか、2026 年）。🚧 精神分析や臨床で、この語がどう使われてきたかは、工事中">答えの出ないことに、歯を食いしばって耐える我慢の力だと受け取られる。決めずに先送りする優柔不断や、訓練で鍛えて増やす個人の能力として受け取られることもある</td>
+</tr>
+<tr>
+<td data-label="定義">Love駆動開発の視点で見た解釈</td>
+<td data-label="事実や理由へ苛立って手を伸ばさずに、不確かさや神秘や疑いの中にいられること。詩人のキーツが 1817 年 12 月に弟たちへ書いた手紙で、とりわけ文学で何かを成し遂げる人をつくる質、シェイクスピアが大いに持っていた質として名づけた（キーツ、1817 年）。のちの研究では、たとえば日本の自治体の保健師を調べた論文が、不確かさやあいまいさの中に、結論を急がずに留まる力と紹介している（Ujihara ほか、2026 年）。🚧 精神分析や臨床で、この語がどう使われてきたかは、工事中">キーツの手紙のこの段には、耐えることや努力の語は無い。反対の例に挙がる詩人のコールリッジは、半端な知のままでは満足していられない人として書かれている。不安とは何かは、「信頼とは」の「<a href="trust.html#ldd-uncertain">不安とは、何か</a>」の章と、独立ページ「<a href="anxiety.html">不安とは</a>」で見ている。🚧 欠損駆動思考の<a href="holding.html">抱持</a>や、GRIT の項の pjdhiro の見方（忍耐は諦念と受容）と、この語がどう関わるかは、工事中</td>
+</tr>
+<tr>
+<td data-label="定義">効く条件</td>
+<td data-label="事実や理由へ苛立って手を伸ばさずに、不確かさや神秘や疑いの中にいられること。詩人のキーツが 1817 年 12 月に弟たちへ書いた手紙で、とりわけ文学で何かを成し遂げる人をつくる質、シェイクスピアが大いに持っていた質として名づけた（キーツ、1817 年）。のちの研究では、たとえば日本の自治体の保健師を調べた論文が、不確かさやあいまいさの中に、結論を急がずに留まる力と紹介している（Ujihara ほか、2026 年）。🚧 精神分析や臨床で、この語がどう使われてきたかは、工事中">キーツは、偉大な詩人の場合として書いている。この話を突き詰めると、偉大な詩人では美の感覚がほかのあらゆる考えにまさる、というより考えをすべて消してしまう、ということになるだろう、と手紙のこの段を結んでいる（キーツ、1817 年）</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p><a id="ldd-conflict"></a></p>
+<h3 id="葛藤">葛藤</h3>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>定義</th>
+<th>二つ以上の動機や目標が競り合い、どちらを取るかで迷う状態を、心理学は葛藤と呼ぶ。人と人の間で、願いや意見や規範が食い違って対立することも、対人葛藤と呼ばれる（『最新 心理学事典』）。処理の仕方については、競う、協力する、妥協する、避ける、譲る、の五つの型を、協力と主張の二つの軸で分ける整理がある（キルマンとトーマス、1977 年）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="定義">よくある誤解</td>
+<td data-label="二つ以上の動機や目標が競り合い、どちらを取るかで迷う状態を、心理学は葛藤と呼ぶ。人と人の間で、願いや意見や規範が食い違って対立することも、対人葛藤と呼ばれる（『最新 心理学事典』）。処理の仕方については、競う、協力する、妥協する、避ける、譲る、の五つの型を、協力と主張の二つの軸で分ける整理がある（キルマンとトーマス、1977 年）">葛藤を、良いか悪いかのどちらか一つで受け取る。悪いものとして避けるか早く収めるか、逆に、ぶつかるほど良いものとして求めるか、のどちらかになる。研究者と実務家の側でも、葛藤は成果や創造を高めるので促すべきだとする楽観的な見方と、たいていは働きを損なうとする悲観的な見方とが、並んで論じられてきた（Greer ほか、2012 年）</td>
+</tr>
+<tr>
+<td data-label="定義">Love駆動開発の視点で見た解釈</td>
+<td data-label="二つ以上の動機や目標が競り合い、どちらを取るかで迷う状態を、心理学は葛藤と呼ぶ。人と人の間で、願いや意見や規範が食い違って対立することも、対人葛藤と呼ばれる（『最新 心理学事典』）。処理の仕方については、競う、協力する、妥協する、避ける、譲る、の五つの型を、協力と主張の二つの軸で分ける整理がある（キルマンとトーマス、1977 年）">pjdhiro は、葛藤には善悪がなく、悪い場合もあれば、創造の直前の衝突としての面もある、と見ている。二つのことが対立するのを、心理的な印象で善悪に分けてしまうところに誤解が多い、とも見ている（表の下）</td>
+</tr>
+<tr>
+<td data-label="定義">効く条件</td>
+<td data-label="二つ以上の動機や目標が競り合い、どちらを取るかで迷う状態を、心理学は葛藤と呼ぶ。人と人の間で、願いや意見や規範が食い違って対立することも、対人葛藤と呼ばれる（『最新 心理学事典』）。処理の仕方については、競う、協力する、妥協する、避ける、譲る、の五つの型を、協力と主張の二つの軸で分ける整理がある（キルマンとトーマス、1977 年）">葛藤が働きを損ないにくいのは、仕事の中身をめぐる対立を、人柄や関係をめぐる対立と分けて扱えるときと、メンバーが同じ目標の中にいると感じているときだ、と総説はまとめている。抑え込まれた葛藤は、時とともに大きくなり、解きにくくなることがある（Greer ほか、2012 年）</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>葛藤の表を読んで、pjdhiro は、葛藤の善悪について次のように言っています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>葛藤は善悪がない。悪い場合の事例を出しつつも、まさに創造の直前の衝突としてのポジティブな面もある。ピンチはチャンス！のような。ダブルバインドや認知的不協和とか、二つのことが対立することを心理的な印象で善悪判断してしまうので誤解が多いと感じる。</p>
+</blockquote>
+<p>チームの葛藤の研究も、葛藤を良いか悪いかの一つには決めていません。総説によると、人柄や関係をめぐる葛藤は、成果を下げる向きで一貫していて、仕事の手順や役割をめぐる葛藤は、それよりもさらに成果や満足を下げる向きにあります。たとえば、手術の最中に麻酔科医が外科医の人柄や力量を悪く言えば、生まれた緊張は仕事の妨げになるだけです（総説のたとえ話）。一方、仕事の中身をめぐる葛藤は、116 本の研究を合わせたメタ分析で、全体としては成果との関係が見られず、仕事の中身の対立が関係の対立と結びつきにくい研究では、成果と正の関係がありました（Greer ほか 2012 年）。「<a href="https://uminomae.github.io/project-design-theory/cs/">創造とは</a>」は、創造の五段階の縁を「異質なものが出会い、ぶつかる境目」と書いています。</p>
+<details class="acc"><summary>詳しく — 葛藤、認知的不協和、ダブルバインドは、何が違うか</summary>
+
+<p>三つとも、二つのことが対立しているように見えます。違うのは、どこで、何と何がぶつかるかです。</p>
+<ul>
+<li><strong>葛藤</strong>：一人の中で、二つ以上の動機や目標が競り合うことを指します。レビンは、これを、どちらも欲しい（接近と接近）、どちらも避けたい（回避と回避）、一つの目標に引かれもし避けたくもある（接近と回避）、の三つの型に分けました。人と人の間で、願いや意見や規範が食い違うことも、対人葛藤と呼ばれます（『最新 心理学事典』）。</li>
+<li><strong>認知的不協和</strong>：一人の中で、知っていることや信じていることどうしが合わない状態を指します。合わなさは、それを減らそうとする圧力を生み、人は自分の考えや態度のほうを変えて減らすことがあります（『デジタル大辞泉』、フェスティンガーとカールスミス 1959 年）。フェスティンガーとカールスミスの実験では、退屈な作業を面白かったと人に言わされ、あとで作業の面白さを聞くと、報酬が 1 ドルだった人たちの評価は、言わされなかった人たち（対照）より高くなりました。報酬が 20 ドルだった人たちと対照のあいだには、はっきりした差がありませんでした。著者は、1 ドルの人たちが、言ったことに合わせて自分を説得した、と解釈しています。</li>
+<li><strong>ダブルバインド</strong>：🚧 工事中です（ベイトソンら 1956 年の原典を読んで書きます）。</li>
+</ul>
+</details>
+
+<h3 id="起業家精神">起業家精神</h3>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>定義</th>
+<th>経営学の表の「起業家の心」の行（ビジョン、欲、本能）。起業の研究には、機会を見つけるものと見るか、つくるものと見るか、という二つの見方がある（アルバレスとバーニー、2007 年）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="定義">よくある誤解</td>
+<td data-label="経営学の表の「起業家の心」の行（ビジョン、欲、本能）。起業の研究には、機会を見つけるものと見るか、つくるものと見るか、という二つの見方がある（アルバレスとバーニー、2007 年）">教育で人に持たせるもの</td>
+</tr>
+<tr>
+<td data-label="定義">Love駆動開発の視点で見た解釈</td>
+<td data-label="経営学の表の「起業家の心」の行（ビジョン、欲、本能）。起業の研究には、機会を見つけるものと見るか、つくるものと見るか、という二つの見方がある（アルバレスとバーニー、2007 年）">その心が何に動かされているかは、表の届かないところ。経営者もまた中心を回る一つの点かもしれないという、「まだ分からないこと」の章の「<a href="love-driven-dev.html#ldd-conclusion-being">存在そのものが、源なのか</a>」の仮説につながる</td>
+</tr>
+<tr>
+<td data-label="定義">効く条件</td>
+<td data-label="経営学の表の「起業家の心」の行（ビジョン、欲、本能）。起業の研究には、機会を見つけるものと見るか、つくるものと見るか、という二つの見方がある（アルバレスとバーニー、2007 年）">ビジョンが人をまとめる場面の記述として</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>出典：<a href="https://doi.org/10.2307/2666999">Edmondson (1999)</a> <em>Administrative Science Quarterly</em> 44(2):350（MIT の授業の読み物として大学のサーバーに置かれた誌面の走査で本文照合済。定義 p.354）／<a href="https://hdl.handle.net/1721.1/2576">Schein (1995)</a> "Kurt Lewin's Change Theory in the Field and in the Classroom: Notes Toward a Model of Managed Learning", MIT Sloan Working Paper 3821（MIT の機関リポジトリにある PDF の Wayback の記録（2025 年 6 月 22 日）で本文照合済。pp.3–5）／<a href="https://doi.org/10.1037/0022-3514.92.6.1087">Duckworth, Peterson, Matthews &amp; Kelly (2007)</a> <em>Journal of Personality and Social Psychology</em> 92(6):1087（著者のペンシルベニア大学の頁にあった誌面の PDF の Wayback の記録（2014 年 7 月 26 日）で本文照合済。定義 pp.1087–1088）／<a href="https://doi.org/10.1111/1467-8624.00164">Luthar, Cicchetti &amp; Becker (2000)</a> <em>Child Development</em> 71(3):543（米国国立医学図書館の PMC にある著者稿 PMC1885202 で本文照合済。p.543）／<a href="https://doi.org/10.1037/0003-066X.55.1.68">Ryan &amp; Deci (2000)</a> <em>American Psychologist</em> 55(1):68（著者たちの Center for Self-Determination Theory のサイトにある誌面の PDF で本文照合済。pp.70–72）／<a href="https://www.gutenberg.org/ebooks/35698">Keats, letter to George and Thomas Keats (1817 年 12 月)</a>（Colvin 編 <em>Letters of John Keats to His Family and Friends</em>, Macmillan, 1891 年初版・1925 年の刷の Letter XXIV を、Project Gutenberg の公開版で本文照合済。定義の文とコールリッジ・美の感覚の文は p.48）／<a href="https://doi.org/10.7759/cureus.101208">Ujihara, Onashi, Suzuki ほか (2026)</a> "Negative Capability-Related Dimensions Among Local Government Public Health Nurses in Japan and Their Associated Factors", <em>Cureus</em> 18(1):e101208（出版社の公開版〔CC BY〕で本文照合済。紹介の文 p.2）／<a href="https://doi.org/10.1177/001316447703700204">Kilmann &amp; Thomas (1977)</a> "Developing a forced-choice measure of conflict-handling behavior: The 'MODE' instrument", <em>Educational and Psychological Measurement</em> 37(2):309–325（共著者 Kilmann の会社のサイトにある誌面の PDF で本文照合済。五つの型 p.309 の要旨、Thomas と Kilmann の 1974 年の質問紙 p.313・p.325、二つの軸 p.310）／<a href="https://doi.org/10.1111/j.1365-2923.2012.04321.x">Greer, Saygi, Aaldering &amp; de Dreu (2012)</a> "Conflict in medical teams: opportunity or danger?", <em>Medical Education</em> 46(10):935–942（出版社の無料公開版で本文照合済。節 Introduction・Conflict types・Effective conflict management）／<a href="https://doi.org/10.1037/h0041593">Festinger &amp; Carlsmith (1959)</a> "Cognitive consequences of forced compliance", <em>Journal of Abnormal and Social Psychology</em> 58:203–210（York University の Classics in the History of Psychology の打ち直しで本文照合済。pp.203–204・207–208。照合は「創造とは」の心理学の記録）／<a href="https://kotobank.jp/word/%E8%91%9B%E8%97%A4">『最新 心理学事典』「葛藤」</a>（佐藤健二・大渕憲一 執筆。コトバンクの公開版で本文照合済）／<a href="https://kotobank.jp/word/%E8%AA%8D%E7%9F%A5%E7%9A%84%E4%B8%8D%E5%8D%94%E5%92%8C">『デジタル大辞泉』「認知的不協和」</a>（小学館。コトバンクの公開版で本文照合済）／<a href="https://doi.org/10.1002/sej.4">Alvarez &amp; Barney (2007)</a> "Discovery and creation: alternative theories of entrepreneurial action", <em>Strategic Entrepreneurship Journal</em> 1(1–2):11–26（研究の拠点 effectuation.org に置かれた誌面の PDF で本文照合済。機会を見つける見方とつくる見方を二つの理論として並べる要旨 p.11）。葛藤の表を除き、よくある誤解の例は、出典のない見聞です。</p>
+</details>
+
+</details>
+
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>Google のチームの調査：Julia Rozovsky "The five keys to a successful Google team", re:Work（Google の人事の部門のサイト）, 2015 年 11 月 17 日（<a href="https://web.archive.org/web/20160113235433/https://rework.withgoogle.com/blog/five-keys-to-a-successful-google-team/">Wayback の記録</a>（2016 年 1 月 13 日）で本文照合済。2 年・200 を超える聞き取り・180 を超えるチーム、個人の特性と技能の組み合わせが見つかると思っていたこと、誰がいるかより関わり方が効いたこと、五つの要素と心理的安全性がいちばん大きかったこと）。</p>
+</details>
+
+</div></details><details class="sec" id="価値創造" open><summary><h2 class="sec-h2">価値創造</h2></summary><div class="secbody">
+
+
+<p>事業とは価値創造である、という言い方は、経営学にもビジネスの現場にもたくさんあります。では、その価値は、どこで生まれ、その「創造」は、誰がするのでしょうか。</p>
+<p>ノートン、モチョン、アリエリーの実験では、説明書を見ながら折り紙を折った人たちに、自分の作品をいくらで買うかを聞くと、平均で 23 セントの値を付けました。同じ作品に、折っていない人たちが付けた値は 5 セントで、ほとんど紙くずと見ていました。折った人たちの付けた値は、折り紙の上手な人が折った作品に、ほかの人たちが付けた 27 セントと、ほとんど変わりませんでした。実験が測ったのは、いくら払うかです。同じ作品に付く値が、折った本人とそうでない人とで違いました。このページの見方では、同じ紙の価値は、紙の中ではなく、それを折った人の側で生まれていた、と読めます。「<a href="love-driven-dev.html#ldd-value">価値は、受け取る人の意識で生まれる</a>」の章で見たとおり、価値を感じている状態は、それを受け取る人の意識の中にあります。この実験では、折った本人が、その受け取る人でした。作り手が込めたものは、受け取る人の中で信号が湧くきっかけになります。</p>
+<p>では、創造は誰がするのでしょうか。pjdhiro は、こう見ています。</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-creation"></a><strong>pjdhiro の見方：</strong>創造は個人の能力だけではない。</p>
+</blockquote>
+<p>創造が、場と揺らぎが渦を生む過程ならば、渦は場から切り離せず、作る人もまた、場の中の一つの渦と読めます。一人で何かを生み出すときも、一人の内側で揺らぎが対立し、葛藤が何かを生み出しているのかもしれない、と pjdhiro は見ています。</p>
+<details class="acc"><summary>詳しく — スローガンとしての価値創造と、二つの指摘</summary>
+
+<p>pjdhiro は、場と渦の関係が常識になっていないから、価値創造という言葉はスローガンのように掲げられ、多くのバズワードと同じように誤解もされている、と見ています。価値は商品の中に埋め込むもの、創造はクリエーターがするもの、という受け取り方です。</p>
+<p>意識の信号と創造、ここまでの二つの視点から、この受け取り方に二つの指摘が出てきます。そもそも価値はどこで生まれるのか。そもそも創造は誰がするのか。</p>
+<p>また pjdhiro は、個人という渦ばかり見ていると、その渦と切り離せない場や、そこにある対立や揺らぎを軽く見がちになる、と見ています。その見方のままだと、場に関わらずに、渦だけを直接つくろうとしがちになるのかもしれません。人に指示を出すときも、自分で作るときも同じです。</p>
+</details>
+
+<details class="acc"><summary>詳しく — 利益と、長期の問い</summary>
+
+<p>pjdhiro は、Love駆動開発を理解すると、善いとされることが条件付きの正解だと分かる、と言います。その例として挙げたのが、次の問いです。</p>
+<blockquote class="reader-callout reader-request">
+<p><a id="ldd-profit"></a><strong>pjdhiro の問い：</strong>「利益を出すのが良い」だとして、それは長期を殺してまでも？</p>
+</blockquote>
+<p>利益の物差しだけで決めると、人を引き寄せていた場の形そのものを壊すことがあるのかもしれません。pjdhiro は、このジレンマに陥ったときに要る考え方と視点を Love駆動開発がもたらし、それが経営者の意思決定に必要な要素だ、と見ています。</p>
+</details>
+
+<details class="acc"><summary>出典</summary>
+
+
+
+<p>折り紙の実験：<a href="https://doi.org/10.1016/j.jcps.2011.08.002">Norton, Mochon &amp; Ariely (2012)</a> "The IKEA effect: When labor leads to love", <em>Journal of Consumer Psychology</em> 22(3):453–460（<a href="http://nrs.harvard.edu/urn-3:HUL.InstRepos:12136084">ハーバード大学の機関リポジトリ DASH にある著者稿</a>で本文照合済。実験 1B の 23 セント・5 セント・上手な人の作品の 27 セントは著者稿の pp.10–11）。</p>
+</details>
+
+
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン論</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

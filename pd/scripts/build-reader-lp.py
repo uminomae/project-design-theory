@@ -41,6 +41,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 第七部の章「事業の言葉は、どこで誤解されるか」を別ページに分けた（2026-12-13）。
+        # 元のページの前に作る（<!--MOVED-ANCHORS--> の表）。出典は元のページの後の出典と参照の一覧に入る
+        ROOT / "knowledge/research/love-driven-dev/READER-business-words.md",
+        ROOT / "scripts/reader-business-words-template.html",
+        ROOT / "reader/business-words.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/love-driven-dev/READER-love-driven-dev.md",
         ROOT / "scripts/reader-love-driven-dev-template.html",
         ROOT / "reader/love-driven-dev.html",
@@ -100,6 +108,14 @@ PAGES = [
         ROOT / "knowledge/research/psychological-safety/READER-psychological-safety-en.md",
         ROOT / "scripts/reader-psychological-safety-en-template.html",
         ROOT / "reader/psychological-safety-en.html",
+        "flow",
+    ),
+    (
+        # 第七部の章「事業の言葉は、どこで誤解されるか」を別ページに分けた（2026-12-13）。
+        # 元のページの前に作る（<!--MOVED-ANCHORS--> の表）。出典は元のページの後の出典と参照の一覧に入る
+        ROOT / "knowledge/research/love-driven-dev/READER-business-words-en.md",
+        ROOT / "scripts/reader-business-words-en-template.html",
+        ROOT / "reader/business-words-en.html",
         "flow",
     ),
     (
@@ -1552,8 +1568,9 @@ def fold_sections(html: str) -> str:
     return "".join(out)
 
 
-REFS_STASH: dict[str, str] = {}  # 元のページの名（love-driven-dev.html）→ 集めた出典の一覧
+REFS_STASH: dict[str, dict[str, list[str]]] = {}  # 元のページの名（love-driven-dev.html）→ 分野ごとの出典の行
 CURRENT_OUT: list[str] = [""]     # いま作っているページの名
+PAGE_IDS: dict[str, set[str]] = {}  # 作ったページの名 → その中の id（<!--MOVED-ANCHORS:…--> の表に使う）
 
 
 def collect_refs(html: str) -> str:
@@ -1565,13 +1582,19 @@ def collect_refs(html: str) -> str:
     """
     # 一覧を別ページに出すとき（2026-12-13・Love駆動開発が長すぎて読み込めないため）：
     # 元のページの <!--REFS-PAGE:元.html--> は一覧を作って REFS_STASH に預け、本文からは消す。
-    # 先のページの <!--REFS-FROM:元.html--> に、預けた一覧を差し込む。章へのリンクは元のページを指す
+    # 先のページの <!--REFS-FROM:元.html,元2.html--> に、預けた一覧を分野ごとに合わせて差し込む。章へのリンクは元のページを指す
+    # （章を別ページに分けたときは、その別ページの出典も同じ一覧に入れる）
     frm = re.search(r"(?:<p>)?<!--REFS-FROM:([^>]+?)-->(?:</p>)?", html)
     if frm:
-        key = frm.group(1).strip()
-        if key not in REFS_STASH:
-            sys.exit(f"ERROR: <!--REFS-FROM:{key}--> の一覧が無い（PAGES で元のページを先に作る）")
-        return html.replace(frm.group(0), REFS_STASH[key], 1)
+        merged: dict[str, list[str]] = {}
+        for key in [k.strip() for k in frm.group(1).split(",") if k.strip()]:
+            if key not in REFS_STASH:
+                sys.exit(f"ERROR: <!--REFS-FROM:{key}--> の一覧が無い（PAGES で元のページを先に作る）")
+            for field, items in REFS_STASH[key].items():
+                merged.setdefault(field, []).extend(items)
+        out = "".join(f'<h4>{field}</h4><ul class="reader-refs">{"".join(items)}</ul>'
+                      for field, items in merged.items())
+        return html.replace(frm.group(0), out, 1)
     page_m = re.search(r"(?:<p>)?<!--REFS-PAGE:([^>]+?)-->(?:</p>)?", html)
     marker = page_m or re.search(r"(?:<p>)?<!--REFS-->(?:</p>)?", html)
     if not marker:
@@ -1596,7 +1619,8 @@ def collect_refs(html: str) -> str:
     html = re.sub(r"<!--REF:.*?-->", "", html)
     if page_m:
         # 出典の段落の中のページ内リンク（#ldd-emotion など）も、元のページを指すようにする
-        REFS_STASH[CURRENT_OUT[0]] = out.replace('href="#', f'href="{base}#')
+        REFS_STASH[CURRENT_OUT[0]] = {
+            field: [i.replace('href="#', f'href="{base}#') for i in items] for field, items in groups.items()}
         return html.replace(page_m.group(0), "", 1)
     return re.sub(r"(?:<p>)?<!--REFS-->(?:</p>)?", lambda _: out, html, count=1)
 
@@ -1692,8 +1716,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     date_paths = [str(SRC)] + [str(p) for p in ja_paths]
     CURRENT_OUT[0] = OUT.name
     # 出典の一覧を別ページに出したとき（collect_refs）、先のページの日付は元のページの正本からも取る
-    for name in re.findall(r"<!--REFS-FROM:([^>]+?)-->", body_md):
-        date_paths += [str(src) for src, _, out, _ in PAGES if out.name == name.strip()]
+    for names in re.findall(r"<!--REFS-FROM:([^>]+?)-->", body_md):
+        for name in names.split(","):
+            date_paths += [str(src) for src, _, out, _ in PAGES if out.name == name.strip()]
     # 段階の表は、一つの JSON（#236）から <!--STAGE-TABLE:名前--> に差し込む
     import stage_table_markup
     # 日付は、そのページの表を組んだ写し（rendered/<名前>.md）から取る。JSON 全体の履歴は使わない
@@ -1889,6 +1914,21 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # git の最終コミット日は、移動やリンクの一括置換でも進むので、それだけでは日付を変えない
     # （repo の引っ越しで全ページが 2026-11-07 になりかけた。pjdhiro 2026-11-08）
     # 版と最終レビューの行だけが変わったときも、中身は変わっていないので日付を保ち、その二つだけを書き換える（2026-12-10）
+    # 章を別ページに分けたとき（2026-12-13・Love駆動開発が長すぎて読み込めないため）：
+    # 元のページの <!--MOVED-ANCHORS:先.html--> を、先のページにだけある id → 先のページの URL の表にする。
+    # 古いアンカー（love-driven-dev.html#ldd-vision など）で来た人を、src/reader-flow.js が先のページへ送る。
+    # PAGES で先のページを元のページより前に作る
+    def _moved(mm):
+        target = mm.group(1).strip()
+        if target not in PAGE_IDS:
+            sys.exit(f"ERROR: <!--MOVED-ANCHORS:{target}--> の先のページがまだ作られていない（PAGES の順）")
+        own = set(re.findall(r'\bid="([^"]+)"', page))
+        table = {i: f"{target}#{i}" for i in sorted(PAGE_IDS[target] - own)}
+        return ('<script type="application/json" class="moved-anchors">'
+                + json.dumps(table, ensure_ascii=False) + "</script>")
+    page = re.sub(r"(?:<p>)?<!--MOVED-ANCHORS:([^>]+?)-->(?:</p>)?", _moved, page)
+    PAGE_IDS[OUT.name] = set(re.findall(r'\bid="([^"]+)"', page))
+
     kept = kept_date(OUT, page)
     if kept:
         page = page.replace(UPDATED_MARK, kept)

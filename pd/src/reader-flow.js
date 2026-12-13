@@ -66,8 +66,24 @@
       if (history.replaceState) history.replaceState(null, '', '#' + id);
     }
   });
+  /* 章を別ページに分けたとき（2026-12-13）、古いアンカーで来た人を新しいページへ送る。
+     表は build-reader-lp.py が <!--MOVED-ANCHORS:先.html--> から作る（script.moved-anchors） */
+  var moved = {};
+  [].forEach.call(document.querySelectorAll('script.moved-anchors'), function (s) {
+    try { var m = JSON.parse(s.textContent); for (var k in m) moved[k] = m[k]; } catch (err) {}
+  });
+  function sendMoved(id) {
+    if (document.getElementById(id) || !moved[id]) return false;
+    location.replace(moved[id]);
+    return true;
+  }
+  window.addEventListener('hashchange', function () {
+    sendMoved(decodeURIComponent(location.hash.slice(1)));
+  });
   if (location.hash) {
-    jumpTo(decodeURIComponent(location.hash.slice(1)), false);
+    var startId = decodeURIComponent(location.hash.slice(1));
+    if (sendMoved(startId)) return;
+    jumpTo(startId, false);
   }
 
   /* ---- 目次を章から自動生成 ---- */

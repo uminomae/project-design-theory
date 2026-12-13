@@ -9,4 +9,4 @@ date: 2026-12-13
 
 <a id="ldd-refs"></a>The sources placed in each chapter of "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)" are gathered here by field. The chapter name at the head of each line leads back to the chapter where that source is placed. Related pages are in "[Links](love-driven-dev-en.html#ldd-links)" at the end of the original page.
 
-<!--REFS-FROM:love-driven-dev-en.html-->
+<!--REFS-FROM:love-driven-dev-en.html,business-words-en.html-->
