@@ -27,6 +27,10 @@ const SITE_ROOT = new URL('../../', import.meta.url);
 const BE = 'var(--df-be, #2563b8)';
 const DO = 'var(--df-do, #c8402a)';
 const LN = 'var(--df-ln, #1f7a4d)';
+// 前景と下地（2026-12-13）：JSON に focus があれば（素朴体験の図）、骨格を focus.base（形・矢印）・focus.baseText（リンクでない文字）の淡さにし、
+// リンクの札を前景の色（--df-fg。既定はサイトの --gold）と太字で、地の色の縁取り（--df-halo）を付けて上に描く。focus の無い図は今までどおり。
+const FG = 'var(--df-fg, var(--gold, #8a7040))';
+const HALO = 'var(--df-halo, #fff)';
 
 const dataPromises = {};
 let summaryPromise = null;
@@ -78,18 +82,24 @@ function shapeSvg(shape) {
     return `<rect x="${shape.x}" y="${shape.y}" width="${shape.w}" height="${shape.h}" rx="${shape.rx || 0}" ${style}${dash}/>`;
 }
 
-function textSvg(item, lang) {
+function textSvg(item, lang, focus) {
     const en = lang === 'en';
+    // 凡例の見本（role sample）も、リンクと同じ前景の色にする
+    const fg = focus && (item.href || item.role === 'sample');
+    const opacity = item.href || fg ? null
+        : focus ? Math.min(item.o != null ? item.o : 1, focus.baseText)
+        : item.o;
     const size = (en && item.sEn) || item.s || 11;
     const x = (en && item.xEn != null) ? item.xEn : item.x;
     const attrs = [
         `x="${x}"`,
         `y="${item.y}"`,
         `font-size="${size}"`,
-        item.w ? `font-weight="${item.w}"` : '',
+        item.w || fg ? `font-weight="${item.w || 600}"` : '',
         item.a ? `text-anchor="${item.a}"` : '',
-        item.o != null && !item.href ? `opacity="${item.o}"` : '',
-        item.href || item.role === 'sample' ? `fill="${LN}"` : 'fill="currentColor"',
+        opacity != null ? `opacity="${opacity}"` : '',
+        fg ? `fill="${FG}" stroke="${HALO}" stroke-width="3" stroke-linejoin="round" paint-order="stroke"`
+            : item.href || item.role === 'sample' ? `fill="${LN}"` : 'fill="currentColor"',
     ].filter(Boolean).join(' ');
     // 欄の <br> で行を分ける（長いラベルを骨格を変えずに収める。2026-12-10）
     const lines = pick(item, lang).split('<br>');
@@ -114,9 +124,13 @@ export function renderDesignFlow(container, data, lang = document.documentElemen
         + `<title id="${id}-t">${esc(title)}</title><desc id="${id}-d">${esc(desc)}</desc>`
         + `<style>.df-link:hover text,.df-link:focus text{text-decoration:underline}.df-link:focus{outline:none}.df-link:focus-visible text{text-decoration:underline;text-decoration-thickness:2px}</style>`
         + `<defs><marker id="${id}-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="${DO}"/></marker></defs>`
-        + data.shapes.map(shapeSvg).join('')
-        + arrows
-        + data.texts.map((item) => textSvg(item, lang)).join('')
+        + (data.focus
+            ? `<g opacity="${data.focus.base}">${data.shapes.map(shapeSvg).join('')}${arrows}</g>`
+                + data.texts.filter((item) => !item.href).map((item) => textSvg(item, lang, data.focus)).join('')
+                + data.texts.filter((item) => item.href).map((item) => textSvg(item, lang, data.focus)).join('')
+            : data.shapes.map(shapeSvg).join('')
+                + arrows
+                + data.texts.map((item) => textSvg(item, lang)).join(''))
         + '</svg>';
     container.innerHTML = `<div class="df-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch">${svg}</div>`;
     container.dataset.designFlowRendered = lang;

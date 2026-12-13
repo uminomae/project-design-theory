@@ -1763,14 +1763,12 @@ def claude_prompt(data_path: Path) -> str:
 
 
 # 仮定・仮説の番号（A1・H1 ほか）を、人の読む本文で呼ばないページ（writing.md §6-5・pjdhiro 2026-12-13）。
-# 番号と名前の対応は、雛形の LLM 向けの案内と機械可読要約にだけ置く。第一部の見出し（h4）と要点の表の範囲（A1〜A6）は除いて見る
+# 番号と名前の対応は、雛形の LLM 向けの案内と機械可読要約にだけ置く。見出しと要点の表にも出さない（2026-12-13）
 NO_SYMBOL_PAGES = {"fear-stages-personality.html"}
 
 
 def check_no_symbols(html: str, src_name: str) -> None:
-    body = re.sub(r"<h4\b.*?</h4>", "", html, flags=re.S)
-    body = re.sub(r"[AH]\d+〜[AH]\d+", "", body)
-    text = htmllib.unescape(re.sub(r"<[^>]+>", "", body))
+    text = htmllib.unescape(re.sub(r"<[^>]+>", "", html))
     hits = [text[max(0, m.start() - 15): m.end() + 15].replace("\n", " ")
             for m in re.finditer(r"(?<![A-Za-z0-9])[AH]\d(?![0-9A-Za-z])", text)]
     if hits:
