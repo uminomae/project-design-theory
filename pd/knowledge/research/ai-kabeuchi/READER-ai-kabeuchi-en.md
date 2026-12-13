@@ -15,12 +15,17 @@ When you cannot check whether an AI's answers are right, how can you use an AI s
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-pjdhiro expects that if what Claude writes is 60 percent right, it works as scaffolding for divergent thinking. Even with some errors, knowledge that seems related is gathered widely, and papers are placed not as argument but as scaffolding for viewpoints. For what misses, the sources carry links to the originals so readers can check too, frameworks with no grounding in the originals are cut, and gaps in judgment are written down and put into the instructions Claude reads every time. A gap is not only something to erase; it can also be a cue to look again at one's own words.
+<p>pjdhiro expects that if what Claude writes is 60 percent right, it works as scaffolding for divergent thinking.</p>
+<p>Even with some errors, knowledge that seems related is gathered widely, and papers are placed not as argument but as scaffolding for viewpoints.</p>
+<p>For what misses, the sources carry links to the originals so readers can check too, frameworks with no grounding in the originals are cut, and gaps in judgment are written down and put into the instructions Claude reads every time.</p>
+<p>A gap is not only something to erase; it can also be a cue to look again at one's own words.</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case from pjdhiro's practice. The quoted cards are pjdhiro's words, and the rest is written by Claude. The page is built only from what is in this site's manuscripts and rules, and from the sources cited there.</p>
 
 ## What this page calls an AI sounding board
+
+<!--OPEN-->
 
 <a id="kb-what"></a>On this page, an AI sounding board means throwing a question at an AI, taking what comes back, and throwing the next question, so that the back-and-forth lets you check and widen your own thinking.
 
@@ -29,6 +34,8 @@ Many of the readers on this site are written in that very form. pjdhiro puts que
 The use is less in polishing text than in researching and coming to know things. To build a theory of project design, this site has gathered theories from psychology, management, physics and elsewhere. That way of gathering is itself a sounding board with AI.
 
 ## If it is 60 percent right, it can be scaffolding
+
+<!--OPEN-->
 
 <a id="kb-sixty"></a>Once the range of research grows wide, what Claude writes can no longer be checked one item at a time. Why keep having Claude research anyway? pjdhiro writes this about Claude's correctness.
 
@@ -40,6 +47,8 @@ What is sought here is less the right answer itself than clues for where to wide
 
 ## Papers as scaffolding for viewpoints, not as argument
 
+<!--OPEN-->
+
 <a id="kb-papers"></a>A sounding board with AI brings back many related papers and studies. This site's readers cite a great many of them. pjdhiro says this about what they are placed there for.
 
 <strong>pjdhiro's view (translated by Claude):</strong>I refer to various papers, but not for argument; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
@@ -50,6 +59,8 @@ So that this can be left to the reader, the sources carry links to the originals
 
 ## What to do with the 40 percent that misses
 
+<!--OPEN-->
+
 <a id="kb-miss"></a>Even if 60 percent is enough, what misses is not left alone. Here are three ways of handling it, cut out from how this site is made.
 
 ### Cut back against the originals
@@ -58,7 +69,9 @@ So that this can be left to the reader, the sources carry links to the originals
 
 In the language of LLMs, a framework with no grounding in the originals is a plausible but unsupported output, what is called a hallucination. This is the work of checking it against an outside source of information, the cited sources. In information-processing terms, it is close to input validation: matching imported data against the master ledger and discarding records the ledger does not have.
 
-On this site too, Claude once wrote frameworks with plausible names such as "five pillars" and "a four-layer model", and those with no grounding in the originals were removed ("[Cut back against the originals](love-trajectory.html#lt-cut)", in Japanese). The current rules for research are in this site's "[How to research and check against the originals](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md)" (in Japanese).
+On this site too, Claude once wrote frameworks with plausible names such as "five pillars" and "a four-layer model", and those with no grounding in the originals were removed ("[Cut back against the originals](love-trajectory.html#lt-cut)", in Japanese).
+
+The current rules for research are in this site's "[How to research and check against the originals](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md)" (in Japanese).
 
 ### Write down the gaps and put them into the instructions read every time
 
@@ -80,9 +93,13 @@ The rule is that each line holds only a date and one line generalizing the view 
 
 ## A gap can also be a cue to look again at your own words
 
+<!--OPEN-->
+
 <a id="kb-cue"></a>When what comes back from the sounding board differs from what you expected, it is not necessarily the AI's error. A 2026 paper that studied experienced designers working while instructing a generative AI in Japanese (Sato 2026, "Vibe to Code") writes that such deviations are not necessarily failures and can work as cues. It observed that when the mood or tone was off, people often looked again at their own words, asking what they had meant.
 
-The paper also calls AI a "probabilistic mirror". The AI does not empathize and guess; it takes the words as they are and returns something, so the user is made to face the vagueness of their own words. The experienced designers, after narrowing down to details, deliberately went back to vague words to search again, and even when they had the AI put forward options, they kept the deciding on their own side.
+The paper also calls AI a "probabilistic mirror". The AI does not empathize and guess; it takes the words as they are and returns something, so the user is made to face the vagueness of their own words.
+
+The experienced designers, after narrowing down to details, deliberately went back to vague words to search again, and even when they had the AI put forward options, they kept the deciding on their own side.
 
 A reading that sets this beside how this site is made is on another page (in Japanese).
 
@@ -94,6 +111,8 @@ A reading that sets this beside how this site is made is on another page (in Jap
 
 ## When it holds, and where it does not fit
 
+<!--OPEN-->
+
 <a id="kb-limits"></a>This stance seems to need a few conditions to work. What follows is Claude's reading of this site's material.
 
 - **Use it at the widening stage**: 60 percent is enough at the stage of widening one's thinking. Deciding what to adopt or drop, and whether to publish, is done on this site by pjdhiro (the absolute principles in [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md)). It is not a stance of settling the deciding stage at 60 percent too.
@@ -101,6 +120,8 @@ A reading that sets this beside how this site is made is on another page (in Jap
 - **Have the meanings of words aligned**: in Sato 2026, for the one participant whose basic concepts of the task were not aligned with the AI's, the mirror did not work. When the conversation does not mesh, it seems necessary to align the meanings of the words first.
 
 ## When an AI uses this page
+
+<!--OPEN-->
 
 <a id="kb-ai"></a>This page can also be given to an AI to use. For example, you might hand this page's URL or manuscript to Claude or ChatGPT and have it act as a sounding board for your research. This section lists, drawn from the main text, what the AI should keep to when it does.
 
@@ -125,6 +146,8 @@ A reading that sets this beside how this site is made is on another page (in Jap
 
 ## Related pages
 
+<!--OPEN-->
+
 <a id="kb-links"></a>This page is cut out from the following pages.
 
 <div class="reader-linkcards">
@@ -148,6 +171,8 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 </div>
 
 ## Sources
+
+<!--OPEN-->
 
 <a id="kb-refs"></a>
 

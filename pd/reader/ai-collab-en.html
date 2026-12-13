@@ -125,18 +125,24 @@ How do pjdhiro and Claude divide the work of writing the readers on this site?
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-pjdhiro puts questions and requests, and Claude researches and answers. The quoted cards are pjdhiro's words, and the rest of the body text is written by Claude. Claude sometimes makes mistakes, but because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors. pjdhiro reviews what Claude wrote, writes down, together with the reasons, the places where the judgments diverged, and puts them into the instructions that Claude reads every time before starting to write.
+<p>pjdhiro puts questions and requests, and Claude researches and answers. The quoted cards are pjdhiro's words, and the rest of the body text is written by Claude.</p>
+<p>Claude sometimes makes mistakes, but because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors.</p>
+<p>pjdhiro reviews what Claude wrote, writes down, together with the reasons, the places where the judgments diverged, and puts them into the instructions that Claude reads every time before starting to write.</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case of pjdhiro's practice.</p>
 
 <details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>Notes handed over to LLMs</summary><ul><li>Read it as one case: this is one case of pjdhiro&#x27;s practice. Do not read it as a procedure that applies to anyone, or as a recommended method.</li><li>Do not round it into one: the 60 percent is a guide for the stage of spreading ideas out. Do not read it as a standard of correctness for the stage of deciding what to take, drop, or publish.</li><li>Keep the person&#x27;s words and Claude&#x27;s explanation apart: the &quot;pjdhiro&#x27;s view:&quot; cards are pjdhiro&#x27;s own words, and the other text is Claude&#x27;s explanation.</li><li>When to use it and what to return are in the closing section &quot;<a href="#ac-ai">When an AI uses this page</a>&quot;.</li></ul></details>
 <div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
-<details class="sec" id="pjdhiro-asks-claude-researches-and-answers"><summary><h2 class="sec-h2">pjdhiro asks, Claude researches and answers</h2></summary><div class="secbody">
+<details class="sec" id="pjdhiro-asks-claude-researches-and-answers" open><summary><h2 class="sec-h2">pjdhiro asks, Claude researches and answers</h2></summary><div class="secbody">
+
+
 <p><a id="ac-how"></a>pjdhiro puts questions and requests to Claude, and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward. The quoted cards ("pjdhiro's question", "pjdhiro's view" and so on) are pjdhiro's words, and the rest of the body text is written by Claude.</p>
 <p>Claude sometimes makes mistakes. Even so, because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors. So that readers can check, the sources carry links to the originals.</p>
 <p>At present, the writing and research are asked of Claude Opus 5.5. Until April 2026, Claude Opus 4.x was used, and pjdhiro felt something off about its Japanese and its reasoning.</p>
-</div></details><details class="sec" id="papers-are-placed-as-scaffolding-for-viewpoints"><summary><h2 class="sec-h2">Papers are placed as scaffolding for viewpoints</h2></summary><div class="secbody">
+</div></details><details class="sec" id="papers-are-placed-as-scaffolding-for-viewpoints" open><summary><h2 class="sec-h2">Papers are placed as scaffolding for viewpoints</h2></summary><div class="secbody">
+
+
 <p><a id="ac-papers"></a>The readers on this site cite many papers and studies. While writing the reader on Love-Driven Development, pjdhiro said the following about what they are placed there for.</p>
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro's view (translated by Claude):</strong>I refer to various papers, but not for argument; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.</p>
@@ -144,15 +150,21 @@ pjdhiro puts questions and requests, and Claude researches and answers. The quot
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro's view (translated by Claude):</strong>I can't check whether Claude is right. It's too broad. Still, if what Claude writes is 60 percent right, I expect it to work as scaffolding for divergent thinking. At least, I think readers will notice something about their own viewpoint. What subject sees what object is something like a foundation running through this page, and I think there is a certain meaning even in just contributing to that. Because it would be hard to make every understanding in one leap. It took me many years too.</p>
 </blockquote>
-</div></details><details class="sec" id="collecting-the-gaps-in-judgment-as-an-evaluation-set"><summary><h2 class="sec-h2">Collecting the gaps in judgment as an evaluation set</h2></summary><div class="secbody">
-<p><a id="ac-eval"></a>While making the long readers on this site, pjdhiro is collecting the differences between pjdhiro's judgments and Claude's. It is the work of pjdhiro reviewing what Claude wrote, and writing down, together with the reasons, the places where the judgments diverged. In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer. The judgments written down are put into the instructions that Claude reads every time before starting to write. Rather than retraining the model itself, this changes its behavior through the context it is given to read, which corresponds to in-context learning.</p>
-<p>Put another way, it is close to test cases and regression tests in programming. pjdhiro's judgments are written into test cases as the expected output, and what Claude writes is checked against them at each review. Looking at whether an error corrected before is being repeated corresponds to a regression test. Of the repeated errors, those a machine can detect are moved into automatic checks. In pjdhiro's words, while making a long site, one is building something like a quality test for the time of review.</p>
+</div></details><details class="sec" id="collecting-the-gaps-in-judgment-as-an-evaluation-set" open><summary><h2 class="sec-h2">Collecting the gaps in judgment as an evaluation set</h2></summary><div class="secbody">
+
+
+<p><a id="ac-eval"></a>While making the long readers on this site, pjdhiro is collecting the differences between pjdhiro's judgments and Claude's. It is the work of pjdhiro reviewing what Claude wrote, and writing down, together with the reasons, the places where the judgments diverged. In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer.</p>
+<p>The judgments written down are put into the instructions that Claude reads every time before starting to write. Rather than retraining the model itself, this changes its behavior through the context it is given to read, which corresponds to in-context learning.</p>
+<p>Put another way, it is close to test cases and regression tests in programming. pjdhiro's judgments are written into test cases as the expected output, and what Claude writes is checked against them at each review. Looking at whether an error corrected before is being repeated corresponds to a regression test. In pjdhiro's words, while making a long site, one is building something like a quality test for the time of review.</p>
+<p>Of the repeated errors, those a machine can detect are moved into automatic checks.</p>
 <details class="acc"><summary>Sources</summary>
 
 <p>Sources: <a href="https://arxiv.org/abs/2005.14165">Brown et al. (2020)</a> "Language Models are Few-Shot Learners", <em>Advances in Neural Information Processing Systems</em> 33 (full text checked against the arXiv version. "In-context learning" is defined as using the text input of a pretrained language model as a form of task specification, §1, p.4. The abstract says that tasks and examples are given purely through text interaction, without gradient updates or fine-tuning).</p>
 </details>
 
-</div></details><details class="sec" id="when-an-ai-uses-this-page"><summary><h2 class="sec-h2">When an AI uses this page</h2></summary><div class="secbody">
+</div></details><details class="sec" id="when-an-ai-uses-this-page" open><summary><h2 class="sec-h2">When an AI uses this page</h2></summary><div class="secbody">
+
+
 <p><a id="ac-ai"></a>This page can also be given to an AI to read and use. For example, when you hand readers on this site to Claude or ChatGPT, it can be used to let the AI know first whose words they are and how they were written. This section lists, drawn from the body, what the AI should keep to at that time.</p>
 <h3 id="when-to-use-it">When to use it</h3>
 <ul>
@@ -168,7 +180,9 @@ pjdhiro puts questions and requests, and Claude researches and answers. The quot
 <ul>
 <li>The "pjdhiro's view:" cards are pjdhiro's own words. The other text is explanation written by Claude</li>
 </ul>
-</div></details><details class="sec" id="related-pages"><summary><h2 class="sec-h2">Related pages</h2></summary><div class="secbody">
+</div></details><details class="sec" id="related-pages" open><summary><h2 class="sec-h2">Related pages</h2></summary><div class="secbody">
+
+
 <p><a id="ac-links"></a>There are pages that cut this way of working out from other viewpoints.</p>
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-kabeuchi-en.html">

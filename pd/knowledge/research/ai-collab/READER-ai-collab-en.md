@@ -14,12 +14,16 @@ How do pjdhiro and Claude divide the work of writing the readers on this site?
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-pjdhiro puts questions and requests, and Claude researches and answers. The quoted cards are pjdhiro's words, and the rest of the body text is written by Claude. Claude sometimes makes mistakes, but because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors. pjdhiro reviews what Claude wrote, writes down, together with the reasons, the places where the judgments diverged, and puts them into the instructions that Claude reads every time before starting to write.
+<p>pjdhiro puts questions and requests, and Claude researches and answers. The quoted cards are pjdhiro's words, and the rest of the body text is written by Claude.</p>
+<p>Claude sometimes makes mistakes, but because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors.</p>
+<p>pjdhiro reviews what Claude wrote, writes down, together with the reasons, the places where the judgments diverged, and puts them into the instructions that Claude reads every time before starting to write.</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case of pjdhiro's practice.</p>
 
 ## pjdhiro asks, Claude researches and answers
+
+<!--OPEN-->
 
 <a id="ac-how"></a>pjdhiro puts questions and requests to Claude, and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward. The quoted cards ("pjdhiro's question", "pjdhiro's view" and so on) are pjdhiro's words, and the rest of the body text is written by Claude.
 
@@ -29,6 +33,8 @@ At present, the writing and research are asked of Claude Opus 5.5. Until April 2
 
 ## Papers are placed as scaffolding for viewpoints
 
+<!--OPEN-->
+
 <a id="ac-papers"></a>The readers on this site cite many papers and studies. While writing the reader on Love-Driven Development, pjdhiro said the following about what they are placed there for.
 
 <strong>pjdhiro's view (translated by Claude):</strong>I refer to various papers, but not for argument; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
@@ -37,9 +43,15 @@ At present, the writing and research are asked of Claude Opus 5.5. Until April 2
 
 ## Collecting the gaps in judgment as an evaluation set
 
-<a id="ac-eval"></a>While making the long readers on this site, pjdhiro is collecting the differences between pjdhiro's judgments and Claude's. It is the work of pjdhiro reviewing what Claude wrote, and writing down, together with the reasons, the places where the judgments diverged. In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer. The judgments written down are put into the instructions that Claude reads every time before starting to write. Rather than retraining the model itself, this changes its behavior through the context it is given to read, which corresponds to in-context learning.
+<!--OPEN-->
 
-Put another way, it is close to test cases and regression tests in programming. pjdhiro's judgments are written into test cases as the expected output, and what Claude writes is checked against them at each review. Looking at whether an error corrected before is being repeated corresponds to a regression test. Of the repeated errors, those a machine can detect are moved into automatic checks. In pjdhiro's words, while making a long site, one is building something like a quality test for the time of review.
+<a id="ac-eval"></a>While making the long readers on this site, pjdhiro is collecting the differences between pjdhiro's judgments and Claude's. It is the work of pjdhiro reviewing what Claude wrote, and writing down, together with the reasons, the places where the judgments diverged. In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer.
+
+The judgments written down are put into the instructions that Claude reads every time before starting to write. Rather than retraining the model itself, this changes its behavior through the context it is given to read, which corresponds to in-context learning.
+
+Put another way, it is close to test cases and regression tests in programming. pjdhiro's judgments are written into test cases as the expected output, and what Claude writes is checked against them at each review. Looking at whether an error corrected before is being repeated corresponds to a regression test. In pjdhiro's words, while making a long site, one is building something like a quality test for the time of review.
+
+Of the repeated errors, those a machine can detect are moved into automatic checks.
 
 <details><summary>Sources</summary>
 
@@ -48,6 +60,8 @@ Sources: [Brown et al. (2020)](https://arxiv.org/abs/2005.14165) "Language Model
 </details>
 
 ## When an AI uses this page
+
+<!--OPEN-->
 
 <a id="ac-ai"></a>This page can also be given to an AI to read and use. For example, when you hand readers on this site to Claude or ChatGPT, it can be used to let the AI know first whose words they are and how they were written. This section lists, drawn from the body, what the AI should keep to at that time.
 
@@ -66,6 +80,8 @@ Sources: [Brown et al. (2020)](https://arxiv.org/abs/2005.14165) "Language Model
 - The "pjdhiro's view:" cards are pjdhiro's own words. The other text is explanation written by Claude
 
 ## Related pages
+
+<!--OPEN-->
 
 <a id="ac-links"></a>There are pages that cut this way of working out from other viewpoints.
 
