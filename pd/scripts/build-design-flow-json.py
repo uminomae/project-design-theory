@@ -108,6 +108,10 @@ def build(md):
         "desc": {"ja": meta["説明（日本語）"], "en": meta["説明（英語）"]},
         "shapes": [], "arrows": [], "texts": [],
     }
+    if "下地の淡さ" in meta:
+        # 前景と下地（2026-12-13）：骨格（形・矢印・リンクでない文字）を淡くし、リンクの札を前景の色で上に出す。
+        # 書かない図（プロジェクトデザインのフロー）は今までどおりに描く
+        data["focus"] = {"base": float(meta["下地の淡さ"]), "baseText": float(meta.get("下地の文字の淡さ", meta["下地の淡さ"]))}
     groups = []
     if base:
         data["shapes"], data["arrows"] = base["shapes"], base["arrows"]
@@ -137,6 +141,8 @@ def dump(data, groups):
     L.append('    "ja": ' + json.dumps(data["desc"]["ja"], ensure_ascii=False) + ",")
     L.append('    "en": ' + json.dumps(data["desc"]["en"], ensure_ascii=False))
     L.append("  },")
+    if "focus" in data:
+        L.append('  "focus": ' + one(data["focus"]) + ",")
     for key in ("shapes", "arrows"):
         L.append(f'  "{key}": [')
         L += ["    " + one(o) + ("," if i < len(data[key]) - 1 else "") for i, o in enumerate(data[key])]
