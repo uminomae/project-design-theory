@@ -8,7 +8,7 @@
 - 要約の「That …」の一項ずつを、一つの段にした。項の終わりの "(I. 24)" "(Bk. V., Chap. VI.)" などは、本の中の節と章の参照。
 - パースの引き方：パースは本の名を挙げずに引く。語を落とした所や言い換えた所（¶8・¶9・¶10・¶11・¶57・¶59）は、その段の訳注に書いた。"public spirit" はニューカムの語ではなく、パースが三つ目の愛を呼んだ語。
 - **訳は Claude（AI）によるもの。** 2026-11-18 に訳した。読む役（Claude のサブエージェント）に原文の起こしと訳の案を出させ、照らす役に原文と段ごとに照らさせ、Claude が直して入れた（#175）。**人の校閲はまだ。** 誤訳がありうる。引用や論拠には原文を使う。訳語は `README.md` の用語集でそろえ、パースが引いた句は「進化的な愛」の対訳と同じ訳語にした。`訳注：` の行は Claude の注。
-- 段の見出しの頁は本の頁。段の途中で頁が変わるところは `[p.N]`。段の番号は、訳した範囲の中の通し番号。
+- 段の見出しの頁は本の頁。段の途中で頁が変わるところは `[p.N]`（訳の中の印は、語順が原文と違うため、おおよその位置）。段の番号は、訳した範囲の中の通し番号。
 
 ### ¶1　p.534
 
@@ -27,7 +27,7 @@
 > It is instructive to seek out a classification of the interests which actuate men in promoting the good of themselves or others. Our present stand-point leads us to consider three motives to human action:
 
 自分自身または他者の善を推し進めるときに人を動かす利害（interests）を分類してみることは、教えるところが多い。私たちの今の立場からは、人間の行為の三つの動機（three motives to human action）を考えることになる。
-訳注：パースは「進化的な愛」の ¶7 で、この段の "three motives to human action" と、続く三段の三つの愛を、そのまま引く。
+訳注：パースは「進化的な愛」の ¶7〜¶10 で、この段の "three motives to human action" と、続く三段の三つの愛を、そのまま引く。
 
 ### ¶4　p.534
 
@@ -57,8 +57,8 @@
 
 > The love of self, or *egoism*, as it has recently been called in philosophy, or selfishness, as its abnormal development is familiarly termed, is not so great an evil as is commonly supposed. It would indeed be a most destructive agent if it were absolute; that is, if men in general were so selfish as to care absolutely nothing for the happiness of their fellows. But, as a matter of fact, moral training and the habit of obedience to law have so modified the inherent selfishness of the individual as to render it comparatively harmless. One reason for this harmlessness is that, as a general rule, every man can promote his own interests a great deal more effectively than he can promote any one else's, or than any one else can promote his. Another is that the selfish man can get little help from his fellow-men. But the most cogent reason of all is that men cannot promote their own economic interests except through promoting those of their fellow-men.
 
-自己への愛（the love of self）は、最近では哲学で利己主義（*egoism*）と呼ばれ、その異常な発達は世間で利己心（selfishness）と呼ばれているが、一般に思われているほど大きな悪ではない。もしそれが絶対的なものであれば、すなわち、もし人々が一般に、仲間の幸福をまったく気にかけないほど利己的であれば、それはたしかに最も破壊的な作用因となるだろう。しかし実際には、道徳の訓練と法に従う習慣とが、個人に生まれつき備わった利己心を和らげ、それを比較的害のないものにしている。この無害さの理由の一つは、通例として、誰でも、他の誰かの利益を推し進めるよりも、また他の誰かが彼の利益を推し進めるよりも、自分自身の利益をはるかに効果的に推し進めることができる、ということである。もう一つは、利己的な人は仲間からほとんど助けを得られない、ということである。しかし、すべての中で最も説得力のある理由は、人は仲間の経済的な利益を推し進めることを通してしか、自分自身の経済的な利益を推し進めることができない、ということである。
-訳注：パースは ¶11 でこの段を引くとき、"commonly supposed" のあとの四文と "as a general rule" を落とし、次の文の頭を大文字にしてつないでいる。
+自己への愛（the love of self）は、最近では哲学で利己主義（*egoism*）と呼ばれ、その異常な発達は世間で利己心（selfishness）と呼ばれているが、一般に思われているほど大きな悪ではない。もしそれが絶対的なものであれば、すなわち、もし人々が一般に、仲間の幸福をまったく気にかけないほど利己的であれば、それはたしかにきわめて破壊的な作用因となるだろう。しかし実際には、道徳の訓練と法に従う習慣とが、個人に生まれつき備わった利己心を和らげ、それを比較的害のないものにしている。この無害さの理由の一つは、通例として、誰でも、他の誰かの利益を推し進めるよりも、また他の誰かが彼の利益を推し進めるよりも、自分自身の利益をはるかに効果的に推し進めることができる、ということである。もう一つは、利己的な人は仲間からほとんど助けを得られない、ということである。しかし、すべての中で最も説得力のある理由は、人は仲間の経済的な利益を推し進めることを通してしか、自分自身の経済的な利益を推し進めることができない、ということである。
+訳注：パースは ¶11 でこの段を引くとき、"commonly supposed" のあとの二文と、その次の文の頭 "One reason for this harmlessness is that, as a general rule," を落とし、"every man" の頭を大文字にしてつないでいる。
 
 ### ¶9　p.535
 
@@ -79,13 +79,13 @@
 > In thirty or forty years nearly all the people now on the active stage of life in this country will have passed from that stage, and a new generation will have taken their places. To one loving mankind at large the happiness of that coming generation should be the first object. Now, although at first sight it might seem almost hopeless to attempt doing anything for this coming generation, yet by looking more closely we find that its happiness depends almost entirely upon our own actions. To promote its happiness we should bequeath to it physical and moral health, a thorough training in correct principles of action, and such laws and institutions as shall best allow it to promote its welfare. We should avoid allowing it to be encumbered by criminals. Love of mankind at large should prompt us to take such measures as shall discourage or prevent the bringing forth of children by the pauper and criminal classes. No measure of repression would be too severe in the attainment of the latter object. The consideration due to a degraded man of any class is as nothing compared with that due to the society of the future. Many a good man has gone to his grave through the failure of society to hang one criminal. No higher or purer source of human happiness exists than the tender sentiments of man towards man. But these very sentiments are a source of enduring injury in the repugnance which they generate to a really effective system of dealing with the dangerous class in our population.
 
 三十年か四十年のうちに、いまこの国で人生の活動の舞台に立っている人々のほとんどすべてがその舞台を去り、新しい世代が彼らの場所を占めているだろう。人類全体を愛する者（one loving mankind at large）にとって、来たるべきその世代の幸福こそが第一の目的であるべきである。さて、一見すると、この来たるべき世代のために何かをしようとするのはほとんど望みがないように思えるかもしれない。しかし、もっと詳しく見ると、その幸福はほとんどまったく私たち自身の行為にかかっていることがわかる。その幸福を推し進めるために、私たちはその世代に、身体と道徳の健康、正しい行為の原則における徹底した訓練、そしてその世代が自らの福利を最もよく推し進めることのできるような法と制度を遺すべきである。私たちは、その世代が犯罪者という重荷を負わされることを避けるべきである。人類全体への愛は、貧民と犯罪者の階級（the pauper and criminal classes）が子どもを産むことを思いとどまらせるか防ぐような手段をとるよう、私たちを促すはずである。後者の目的を達するためなら、どんな抑圧の手段も厳しすぎることはない。どんな階級の者であれ、堕落した人に払うべき配慮は、未来の社会に払うべき配慮に比べれば無に等しい。社会が一人の犯罪者を絞首刑にしそこなったために墓に入った善人は少なくない。人間の幸福の源として、人の人に対するやさしい情（the tender sentiments of man towards man）より高く、より純粋なものは存在しない。しかし、まさにこの情が、私たちの人口のうちの危険な階級を扱う本当に効果的な制度への嫌悪を生み、そのことで永続する害の源（a source of enduring injury）となっている。
-訳注：パースは「進化的な愛」（1893）の ¶12 で、この段の "no measure of repression would be too severe" を犯罪者の扱いのこととして引き、前の文を「貧しい者と悪徳の者の多産に歯止めをかける」と言い換える。ニューカムの「後者の目的」は、貧民と犯罪者の階級が子どもを産むのを防ぐことである。同じ ¶12 は、この段の "tender sentiments of man towards man" と "source of enduring injury" も引く。
+訳注：パースは「進化的な愛」（1893）の ¶12 で、この段の "no measure of repression would be too severe" を犯罪者の扱いのこととして引き、前の文を「貧しい者と悪徳の者の多産に歯止めをかける」と言い換える。ニューカムの「後者の目的」は、貧民と犯罪者の階級が子どもを産むのを防ぐことである。同じ ¶12 は、この段の "tender sentiments of man towards man" も引く。"no higher or purer source of human happiness exists" と "source of enduring injury" は、その前の ¶11 で引く。
 
 ### ¶12　p.536–537
 
 > After promoting the birth of good stock, the next step would be its proper education. Here only careful experiment can show what society is able to do. The casual remarks which the budding child hears dropped from its parents at table, and from which he forms an idea of the spirit which animates men, is a more powerful instrument of education, moral or immoral, than any other. This would suggest the foundation of institutions for the correction of children of tender age who are in [p.537] danger of becoming criminals. But it is an open question whether such institutions are or can be made to succeed. The danger which besets most charitable institutions devoted to the rearing of children is that of being conducted from a sentimental rather than a scientific point of view.
 
-良い血統（good stock）の誕生を推し進めたあとの次の段階は、その適切な教育であろう。ここで社会に何ができるかは、注意深い実験によってしか示せない。育ちはじめた子どもが食卓で親の口からこぼれるのを聞き、そこから人を動かしている精神についての考えを形づくる何気ない言葉は、道徳的なものであれ不道徳なものであれ、ほかのどんなものよりも強力な教育の道具である。このことは、犯罪者になる危険のある [p.537] 幼い子どもを矯正する施設の設立を示唆するだろう。しかし、そうした施設が成功しているのか、成功させうるのかは、未解決の問題である。子どもの養育に当てられた慈善施設（charitable institutions）の大半につきまとう危険は、科学的な観点からではなく、感傷的な観点から運営されることである。
+良い血統（good stock）の子が生まれるよう推し進めたあとの次の段階は、その子らの適切な教育であろう。ここで社会に何ができるかは、注意深い実験によってしか示せない。育ちはじめた子どもが食卓で親の口からこぼれるのを聞き、そこから人を動かしている精神についての考えを形づくる何気ない言葉は、道徳的なものであれ不道徳なものであれ、ほかのどんなものよりも強力な教育の道具である。このことは、犯罪者になる危険のある [p.537] 幼い子どもを矯正する施設の設立を示唆するだろう。しかし、そうした施設が成功しているのか、成功させうるのかは、未解決の問題である。子どもの養育に当てられた慈善施設（charitable institutions）の大半につきまとう危険は、科学的な観点からではなく、感傷的な観点から運営されることである。
 
 ### ¶13　p.537
 
@@ -152,7 +152,7 @@
 
 > That capital is the result of abstinence from present gratification for the sake of future good, and, in order to be [p.540] effective, must be so applied as to increase the ultimate product of a fixed amount of labor (II. 29, 30);
 
-資本（capital）は、将来の善のために現在の満足を控える節欲（abstinence）の結果であり、[p.540] 効果をもつためには、一定量の労働（labor）の最終的な生産物を増やすように用いられなければならない、ということ（II. 29, 30）。
+資本（capital）は、将来の益のために現在の満足を控える節欲（abstinence）の結果であり、[p.540] 効果をもつためには、一定量の労働（labor）の最終的な生産物を増やすように用いられなければならない、ということ（II. 29, 30）。
 
 ### ¶24　p.540
 
@@ -188,7 +188,8 @@
 
 > That bank credits constitute an integral part of the volume of the currency, and should be included with specie and bank-notes in estimating that volume (II. 96–99);
 
-銀行信用（bank credits）は通貨の量の不可欠な一部をなしており、その量を見積もるときには、正貨（specie）や銀行券とともに含めるべきである、ということ（II. 96–99）。
+銀行預金の残高（bank credits）は通貨の量の不可欠な一部をなしており、その量を見積もるときには、正貨（specie）や銀行券とともに含めるべきである、ということ（II. 96–99）。
+訳注：bank credits は、本の II. 96 で、銀行の帳簿に預金者の名で記された、銀行から金を受け取る権利とされる。
 
 ### ¶30　p.540
 
@@ -332,7 +333,7 @@
 
 > That the proportion of the unemployed will in the long-run be nearly the same, whatever financial policy we adopt, and however men spend their money;
 
-失業者（the unemployed）の割合は、どんな通貨の政策をとっても、また人々がどのように金を費やしても、長期的にはほぼ同じであろう、ということ。
+失業者（the unemployed）の割合は、どんな財政・金融の政策（financial policy）をとっても、また人々がどのように金を費やしても、長期的にはほぼ同じであろう、ということ。
 
 ### ¶54　p.542
 
@@ -376,7 +377,7 @@
 
 > That the benefit of every industrial establishment is measured by the product it turns out, and not by the employment which it gives to labor or capital; that, on the contrary, the labor and capital which it absorbs are to be placed on the debit side of its account with society (Bk. IV., Chap. XIII., and V. 13);
 
-どの産業施設（industrial establishment）の益も、それが生み出す生産物によって測られるのであって、それが労働や資本に与える雇用によって測られるのではない。むしろ反対に、それが吸収する労働と資本は、社会との勘定の借方に置かれるべきである、ということ（第 IV 編第 XIII 章、および V. 13）。
+どの産業施設（industrial establishment）の益も、それが生み出す生産物によって測られるのであって、それが労働や資本を用いること（employment）によって測られるのではない。むしろ反対に、それが吸収する労働と資本は、社会との勘定の借方に置かれるべきである、ということ（第 IV 編第 XIII 章、および V. 13）。
 
 ### ¶61　p.543
 

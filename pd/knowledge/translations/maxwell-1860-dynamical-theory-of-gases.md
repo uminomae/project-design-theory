@@ -22,7 +22,7 @@ V. 気体の動力学的理論（dynamical theory of gases）の例解（illustr
 
 > So many of the properties of matter, especially when in the gaseous form, can be deduced from the hypothesis that their minute parts are in rapid motion, the velocity increasing with the temperature, that the precise nature of this motion becomes a subject of rational curiosity. Daniel Bernouilli, Herapath, Joule, Krönig, Clausius, &c. have shown that the relations between pressure, temperature, and density in a perfect gas can be explained by supposing the particles to move with uniform velocity in straight lines, striking against the sides of the containing vessel and thus producing pressure. It is not necessary to suppose each particle to travel to any great distance in the same straight line; for the effect in producing pressure will be the same if the particles strike against each other; so that the straight line described may be very short. M. Clausius has determined the mean length of path in terms of the average distance [p.20] of the particles, and the distance between the centres of two particles when collision takes place. We have at present no means of ascertaining either of these distances; but certain phænomena, such as the internal friction of gases, the conduction of heat through a gas, and the diffusion of one gas through another, seem to indicate the possibility of determining accurately the mean length of path which a particle describes between two successive collisions. In order to lay the foundation of such investigations on strict mechanical principles, I shall demonstrate the laws of motion of an indefinite number of small, hard, and perfectly elastic spheres acting on one another only during impact.
 
-物質の性質の多く、とりわけ気体の形にあるときの性質の多くは、物質の微小な部分が速く運動していて、その速度（velocity）が温度（temperature）とともに増す、という仮説から導くことができる。そのため、この運動の正確な性質は、理にかなった好奇心の対象になる。ダニエル・ベルヌーイ、ヘラパス、ジュール、クレーニッヒ、クラウジウスらは、完全な気体での圧力（pressure）・温度・密度（density）の関係が、次のように考えれば説明できることを示した。粒子（particles）は直線の上を一様な速度で動き、入れている容器（vessel）の壁に当たり、そうして圧力を生む。各粒子が同じ直線の上を長い距離にわたって進むと考える必要はない。粒子どうしが互いに当たっても、圧力を生む効果は同じだからである。したがって、粒子の描く直線はごく短くてよい。クラウジウス氏は、道のりの平均の長さ（mean length of path）を、粒子のあいだの平均の距離と、衝突（collision）が起こるときの二つの粒子の中心のあいだの距離とで表した。今のところ、この二つの距離のどちらも確かめる手立てはない。しかし、気体の内部摩擦（internal friction）、気体の中の熱の伝導（conduction of heat）、一つの気体の別の気体の中への拡散（diffusion）のような、いくつかの現象は、一つの粒子が続く二つの衝突のあいだに描く道のりの平均の長さを、正確に決められる見込みを示しているように思われる。そのような研究の土台を厳密な力学の原理の上に置くために、私は、数の限りない、小さく、硬く、完全に弾性のある球で、衝突（impact）のあいだだけ互いに作用し合うものについて、運動の法則を証明する。
+物質の性質の多く、とりわけ気体の形にあるときの性質の多くは、物質の微小な部分が速く運動していて、その速度（velocity）が温度（temperature）とともに増す、という仮説から導くことができる。そのため、この運動の正確な性質は、理にかなった好奇心の対象になる。ダニエル・ベルヌーイ、ヘラパス、ジュール、クレーニッヒ、クラウジウスらは、完全な気体での圧力（pressure）・温度・密度（density）の関係が、次のように考えれば説明できることを示した。粒子（particles）は直線の上を一様な速度で動き、入れている容器（vessel）の壁に当たり、そうして圧力を生む。各粒子が同じ直線の上を長い距離にわたって進むと考える必要はない。粒子どうしが互いに当たっても、圧力を生む効果は同じだからである。したがって、粒子の描く直線はごく短くてよい。クラウジウス氏は、道のりの平均の長さ（mean length of path）を、粒子のあいだの平均の距離と、衝突（collision）が起こるときの二つの粒子の中心のあいだの距離とで表した。今のところ、この二つの距離のどちらも確かめる手立てはない。しかし、気体の内部摩擦（internal friction）、気体の中の熱の伝導（conduction of heat）、一つの気体の別の気体の中への拡散（diffusion）のような、いくつかの現象は、一つの粒子が続く二つの衝突のあいだに描く道のりの平均の長さを、正確に決められる見込みを示しているように思われる。そのような研究の土台を厳密な力学の原理の上に置くために、私は、個数を特に定めない、小さく、硬く、完全に弾性のある球で、衝突（impact）のあいだだけ互いに作用し合うものについて、運動の法則を証明する。
 
 訳注：「Bernouilli」は誌面のとおりの綴り（普通は Bernoulli）。「phænomena」は phenomena の古い綴り。
 
@@ -884,7 +884,7 @@ MN・<i>v</i><sup>2</sup>/(4<i>n</i><sup>2</sup><i>l</i><sup>3</sup>)・(<i>n</i
 >
 > NMB <i>v</i>/(2<i>nl</i><sup>2</sup>) (<i>z</i> − <i>z</i>′)<i>e</i><sup>−<i>n</i></sup> <i>dz dz</i>′ <i>dn</i>.
 
-系を <i>xy</i> 平面に平行な層に分け、各層の並進の運動（motion of translation）を <i>x</i> の向きに <i>u</i> とし、<i>u</i> = A + B<i>z</i> とする。<i>xy</i> 平面の正の側と負の側にある層のあいだの、互いの作用を考えなければならない。まず、この平面の両側で距離 <i>z</i> と −<i>z</i>′ のところにある、どちらも単位面積の二つの層 <i>dz</i> と <i>dz</i>′ のあいだの作用を定めよう。<i>dz</i> から出発して単位時間に <i>nl</i> と (<i>n</i> + <i>dn</i>)<i>l</i> のあいだの距離まで届く粒子の数は、(19) によって
+系を <i>xy</i> 平面に平行な層に分け、各層の並進の運動（motion of translation）を <i>x</i> の向きに <i>u</i> とし、<i>u</i> = A + B<i>z</i> とする。<i>xy</i> 平面の正の側と負の側にある層のあいだの、互いの作用を考えなければならない。まず、この平面の両側で距離 <i>z</i> と −<i>z</i>′ のところにある、どちらも単位面積の二つの層 <i>dz</i> と <i>dz</i>′ のあいだの作用を定めよう。単位時間に <i>dz</i> から出発する粒子のうち、<i>nl</i> と (<i>n</i> + <i>dn</i>)<i>l</i> のあいだの距離まで届くものの数は、(19) によって
 
 N・(<i>v</i>/<i>l</i>)・<i>e</i><sup>−<i>n</i></sup>・<i>dz</i>・<i>dn</i>
 
@@ -922,7 +922,7 @@ NMB・<i>v</i>/(2<i>nl</i><sup>2</sup>)・(<i>z</i> − <i>z</i>′)<i>e</i><sup
 >
 > <i>l</i> = (3/2)(μ/ρ)√(π/2<i>k</i>). (25)
 
-まず <i>z</i>′ について <i>z</i>′ = 0 から <i>z</i>′ = <i>z</i> − <i>nl</i> まで積分しなければならない。そうすると、層 <i>dz</i> と <i>xy</i> 平面より下にあるすべての層とのあいだの作用として
+まず <i>z</i>′ について、<i>z</i>′ = 0 と <i>z</i>′ = <i>z</i> − <i>nl</i> のあいだで積分しなければならない。そうすると、層 <i>dz</i> と <i>xy</i> 平面より下にあるすべての層とのあいだの作用として
 
 (1/2)NMB・<i>v</i>/(2<i>nl</i><sup>2</sup>)・(<i>n</i><sup>2</sup><i>l</i><sup>2</sup> − <i>z</i><sup>2</sup>)<i>e</i><sup>−<i>n</i></sup>・<i>dz</i>・<i>dn</i>
 
@@ -1304,7 +1304,7 @@ Bρ<sub>2</sub><i>l</i><sub>1</sub>
 
 これらの運動量は、当たり合う粒子のあいだで質量の比に分けられる。そのため全体のうち M<sub>1</sub>/(M<sub>1</sub> + M<sub>2</sub>) が第一の種類の粒子に、M<sub>2</sub>/(M<sub>1</sub> + M<sub>2</sub>) が第二の種類の粒子に行く。
 
-訳注：lodge は、層の外から飛び込んできた粒子がこの層の中で衝突して止まる（運動量をそこに置いていく）ことを言う。
+訳注：lodge は、層の外から飛び込んできた粒子が、この層の中で次の衝突を迎えることを言う。粒子が止まるのではなく、その道のりがここで終わり、衝突で運動量をこの層に渡す（¶76 の「道のりの終わりが層 α の中にある」もの）。
 
 ### ¶82　20 巻 p.26
 
@@ -1498,7 +1498,7 @@ A = C = ⅓K<i>v</i><sub>1</sub><sup>3</sup>、B = D = ⅓K<i>v</i><sub>2</sub><
 >
 > Q<sub>1</sub> = U/<i>v</i><sub>1</sub>, and Q<sub>2</sub> = −U/<i>v</i><sub>2</sub>. (45)
 
-栓を通る気体の一方の運動の方程式は、圧力による力を抵抗（resistance）による力に加え、それを運動を起こす力（moving force）に等しいとおけば得られる。運動を起こす力は、運動がゆっくりな場合にはまったく無視してよい。第一の気体についての結果は次のとおりである。
+栓を通る気体の一方の運動の方程式は、圧力による力を抵抗（resistance）による力に加え、それを、気体の運動量を変える力（moving force。質量と加速度の積に当たる）に等しいとおけば得られる。この力は、運動がゆっくりな場合にはまったく無視してよい。第一の気体についての結果は次のとおりである。
 
 (<i>dp</i><sub>1</sub>/<i>dx</i>)・(Aρ<sub>1</sub><i>l</i><sub>1</sub> + Bρ<sub>2</sub><i>l</i><sub>1</sub>・M<sub>1</sub>/(M<sub>1</sub> + M<sub>2</sub>)) + (<i>dp</i><sub>2</sub>/<i>dx</i>)・Cρ<sub>1</sub><i>l</i><sub>2</sub>・M<sub>1</sub>/(M<sub>1</sub> + M<sub>2</sub>) + N<sub>1</sub>Bρ<sub>2</sub><i>v</i><sub>1</sub>・(M<sub>1</sub>M<sub>2</sub>/(M<sub>1</sub> + M<sub>2</sub>))・(V<sub>1</sub> − V<sub>2</sub>) + ρ<sub>1</sub><i>v</i><sub>1</sub>V<sub>1</sub>/L = 0　(42)
 
@@ -1634,7 +1634,7 @@ Q<sub>1</sub> = U/<i>v</i><sub>1</sub>、Q<sub>2</sub> = −U/<i>v</i><sub>2</su
 
 (<i>dp</i><sub>1</sub>/<i>dx</i>)(Aρ<sub>1</sub><i>l</i><sub>1</sub>(M<sub>1</sub>+M<sub>2</sub>)+Bρ<sub>2</sub><i>l</i><sub>1</sub>M<sub>1</sub>−Cρ<sub>1</sub><i>l</i><sub>2</sub>M<sub>1</sub>)+Bρ<sub>1</sub>ρ<sub>2</sub><i>v</i><sub>1</sub>M<sub>2</sub>(V<sub>1</sub>−V<sub>2</sub>)=0　(52)
 
-訳注：(52) は誌面で二行に分けて組まれている（二行目は「+Bρ<sub>1</sub>ρ<sub>2</sub>…」から）。(50)・(51) の <i>q</i>・<i>l</i>・<i>k</i> は命題 XIV・XV の記号で、<i>l</i> は道のりの平均の長さ。
+訳注：(52) は誌面で二行に分けて組まれている（二行目は「+Bρ<sub>1</sub>ρ<sub>2</sub>…」から）。(50)・(51) の <i>q</i> は命題 XIV の式 (28) の、揺動の運動で運ばれる物質の量で、<i>l</i> は道のりの平均の長さ。<i>k</i><sub>1</sub> は、第 I 部の <i>p</i> = <i>k</i>ρ（¶53）を第一の気体に当てたときの <i>p</i><sub>1</sub>/ρ<sub>1</sub>。
 
 ### ¶98　20 巻 p.30
 
@@ -1898,7 +1898,7 @@ J=772 フィート・ポンド、<i>p</i>=1 平方フィートあたり 2116 ポ
 
 <i>u</i><sup>2</sup> = <i>a</i><sup>2</sup><i>x</i><sup>2</sup> + <i>b</i><sup>2</sup><i>y</i><sup>2</sup> + <i>c</i><sup>2</sup><i>z</i><sup>2</sup>
 
-訳注：分布の法則の式は誌面では N の後に分数 1/(α√π) と <i>e</i> の累乗が並ぶ形で組まれている。最後の式では、<i>u</i>・<i>x</i>・<i>y</i>・<i>z</i> がそれぞれの量の平均の値を表している（命題 V と同じ書き方）。
+訳注：分布の法則の式は誌面では N の後に分数 1/(α√π) と <i>e</i> の累乗が並ぶ形で組まれている。最後の式では、<i>u</i>・<i>x</i>・<i>y</i>・<i>z</i> がそれぞれの量の平均の値を表している（命題 V と同じ書き方）。この平均の値は、符号のある量をそのまま平均したもの（原点のまわりに対称な分布では 0 になる）ではなく、二乗して平均した値を表す。<i>x</i><sup>2</sup> は <i>x</i> の二乗の平均に当たる（¶129 の訳注と同じ）。
 
 ### ¶114　20 巻 p.33
 
@@ -2146,7 +2146,7 @@ M<sub>1</sub>U<sub>1</sub><sup>2</sup> = M<sub>2</sub>U<sub>2</sub><sup>2</sup> 
 
 ほかの軸についての活力（*vires vivæ*）を足し合わせると、粒子のそれぞれの系で、並進の活力の全体は回転の活力の全体に等しいことがわかる。また、命題 VI で証明したとおり、並進の活力の全体は系が違っても同じである。
 
-訳注：*vires vivæ* は *vis viva* の複数形。
+訳注：*vires vivæ* は *vis viva* の複数形。「並進の活力の全体」は、¶130 の三つの軸それぞれの平均の活力を足したもので、粒子一つあたりの平均について言う。系の粒子すべての活力の和ではない。
 
 ### ¶132　20 巻 p.36
 

@@ -456,12 +456,30 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "helmholtz-erhaltung-der-kraft-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "herapath-mathematical-physics-ja.html": [
       {
         "kind": "ai",
         "date": "2026-12-14",
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.010",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "herschel-quetelet-probabilities-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.011",
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
@@ -614,6 +632,13 @@
         "date": "2026-12-10",
         "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
         "version": "1.011"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.022",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "kousou.html": [
@@ -631,6 +656,15 @@
         "date": "2026-12-14",
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.012",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
+    "ldd-physics.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.002",
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
@@ -677,6 +711,15 @@
         "date": "2026-12-03",
         "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
         "version": "1.006"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.015",
+        "model": "ChatGPT（GPT-6.2 Astra）",
+        "base": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "base_version": "1.006"
       }
     ],
     "man.html": [
@@ -713,6 +756,15 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.003"
+      }
+    ],
+    "maxwell-dynamical-theory-of-gases-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "metacognition.html": [
@@ -803,6 +855,15 @@
         "date": "2026-12-03",
         "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
         "version": "1.002"
+      }
+    ],
+    "newcomb-political-economy-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.009",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "ninja-mind.html": [

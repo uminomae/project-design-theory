@@ -90,7 +90,7 @@
 
 > The theory of Probabilities has been characterised by Laplace, one of those who have contributed most largely to its advance, — as ‘good sense reduced to a system of calculation;’ and such, no doubt, it is. But it must be especially noticed that there is hardly any subject to which thought can be applied, which calls for so continuous an application of that excellent quality, or in which it is easier to make mistakes from simple want of circumspection. And, moreover, that its reduction to calculation is attended with difficulties of a very peculiar nature, such as occur in no other application of mathematical analysis to practical subjects, arising out of the great magnitudes of the numbers concerned, which defeat the ordinary processes of arithmetical and logarithmic calculation, by exhausting the patience of the computer, and require special methods of *approximate* evaluation to bring them within the compass of human industry. These methods form a conspicuous feature of the general subject, and have furnished scope for very extraordinary displays of mathematical talent and invention. That very large numbers will inevitably be concerned in questions where numerous and independent contingencies may take place, and in any order or mode of combination, will be apparent to any one who considers the astonishing *fecundity* of such combinations numerically estimated, when the combining elements are many. For example, the number of possible ‘hands’ at whist (regard being had to the trump) is 1,270,027,119,200.
 
-確率論は、その進歩に最も大きく貢献した人の一人であるラプラス（Laplace）によって、「計算の体系に還元された良識」と特徴づけられた。そして疑いなく、そのとおりのものである。しかし、とりわけ注意しなければならないのは、思考を向けうる主題のなかで、この優れた資質をこれほど絶え間なく働かせることを求めるもの、あるいは単なる慎重さの欠如から誤りを犯しやすいものは、ほとんど無いということである。さらに、それを計算に還元するには、実際の主題への数学的解析のほかのどの応用にも見られない、きわめて特異な性質の困難が伴う。それは関わる数の大きさから生じる困難であり、その数は計算者の忍耐を使い果たさせることで、算術と対数による通常の計算の手続きを打ち負かし、人間の勤勉の及ぶ範囲に収めるために、*近似*による評価の特別な方法を必要とする。これらの方法はこの主題全体の目立った特徴をなし、数学の才能と創意のまことに並外れた発揮に場を与えてきた。数多くの独立した偶然事が、どんな順序や組み合わせ方でも起こりうる問題に、非常に大きな数がどうしても関わってくることは、組み合わさる要素が多いときに、そうした組み合わせを数で見積もったときの驚くべき*多産さ*を考える人には誰にでも明らかだろう。たとえば、ホイストで起こりうる「手」の数は（切り札を考えに入れると）1,270,027,119,200 である。
+確率論は、その進歩に最も大きく貢献した人の一人であるラプラス（Laplace）によって、「計算の体系に還元された良識」と特徴づけられた。そして疑いなく、そのとおりのものである。しかし、とりわけ注意しなければならないのは、思考を向けうる主題のなかで、この優れた資質をこれほど絶え間なく働かせることを求めるもの、あるいは単なる慎重さの欠如からこれほど誤りを犯しやすいものは、ほとんど無いということである。さらに、それを計算に還元するには、実際の主題への数学的解析のほかのどの応用にも見られない、きわめて特異な性質の困難が伴う。それは関わる数の大きさから生じる困難であり、その数は計算者の忍耐を使い果たさせることで、算術と対数による通常の計算の手続きを打ち負かし、人間の勤勉の及ぶ範囲に収めるために、*近似*による評価の特別な方法を必要とする。これらの方法はこの主題全体の目立った特徴をなし、数学の才能と創意のまことに並外れた発揮に場を与えてきた。数多くの独立した偶然事が、どんな順序や組み合わせ方でも起こりうる問題に、非常に大きな数がどうしても関わってくることは、組み合わさる要素が多いときに、そうした組み合わせを数で見積もったときの驚くべき*多産さ*を考える人には誰にでも明らかだろう。たとえば、ホイストで起こりうる「手」の数は（切り札を考えに入れると）1,270,027,119,200 である。
 訳注：ラプラスの句は『確率の哲学的試論』の結びの句（le bon sens réduit au calcul）を英語にしたもの。
 訳注：ホイスト（whist）は四人で 13 枚ずつ配るトランプの遊び。
 
@@ -112,7 +112,7 @@
 
 > Common sense, it may perhaps be said, would tell us as much as this. No doubt it might suggest some such propositions as likely enough to be true; and the usual course of inductive reasoning up to causes tacitly assumes their truth. But when we come to demand what number of trials may reasonably be expected to bring out into prominence a very small given preponderance of facility? or to declare within what limits of accuracy such preponderance may reasonably be expected to be represented on the upshot or final average of a given number of trials? — or, lastly, what is the probability that on a given number of trials such an average will represent the preponderant facility in question within given limits of exactness? — all of them, and especially the last, evidently practical questions of much interest; we find ourselves forced to appeal from the unaided judgment of simple good sense, to strict numerical calculation, — taking [p.10] for its basis not a mere *aperçu*, but a rigorous demonstration of the truth of the propositions above stated. This is very much the case with all the more important conclusions of this theory; when generally enunciated, they are almost universally seen to be pretty plainly conformable to ordinary clear judging apprehension of their relations. Even the apparently paradoxical conclusions by which we are occasionally startled, lose that aspect when their exact wording is duly attended to, and all the conditions implied in it clearly apprehended. It is their applicability to exact computation, and the means they afford thereby to precise determinations useful in practice, which give them all their value.
 
-常識でもこれくらいはわかる、と言われるかもしれない。たしかに常識は、そうした命題を、真であってもおかしくないものとして示唆するかもしれない。そして原因へとさかのぼる帰納的推論のふつうの道筋は、暗にそれらが真であると前提している。しかし、与えられたごく小さな起きやすさの優位を目立たせるには、何回の試行を見込むのが理にかなうか、と問うとき。あるいは、与えられた回数の試行の結末、すなわち最終の平均（average）に、そうした優位がどの程度の精確さの限度内で表れると見込むのが理にかなうか、と言い切ろうとするとき。―― あるいは最後に、与えられた回数の試行で、そうした平均が、問題の優位な起きやすさを、与えられた精確さの限度内で表す確率はいくらか、と問うとき ―― これらはどれも、とりわけ最後のものは、明らかに大いに興味のある実際の問いである ―― われわれは、単なる良識の助けのない判断から、厳密な数の計算へと訴えざるをえなくなる。その計算は、[p.10] 単なる*見当*（aperçu）ではなく、上に述べた命題が真であることの厳密な論証を土台とする。この理論のより重要な結論はどれも、おおむねこうである。一般的に言い表されると、それらは、その関係をふつうにはっきりと判断して捉えたものと、かなり明白に合っていると、ほとんど誰にでも見える。ときにわれわれを驚かせる、一見すると逆説的な結論でさえ、その正確な言い回しにしかるべく注意を払い、そこに含まれるすべての条件をはっきり捉えれば、その様相を失う。それらに価値のすべてを与えるのは、それらが精密な計算に当てはめられること、そしてそれによって、実際に役立つ精密な決定の手段を与えることなのである。
+常識でもこれくらいはわかる、と言われるかもしれない。たしかに常識は、そうした命題を、真であってもおかしくないものとして示唆するかもしれない。そして原因へとさかのぼる帰納的推論のふつうの道筋は、暗にそれらが真であると前提している。しかし、与えられたごく小さな起きやすさの優位を目立たせるには、何回の試行を見込むのが理にかなうか、と問うとき。あるいは、与えられた回数の試行の結末、すなわち最終の平均（average）に、そうした優位がどの程度の精確さの限度内で表れると見込むのが理にかなうか、と言い切ろうとするとき。―― あるいは最後に、与えられた回数の試行で、そうした平均が、問題の優位な起きやすさを、与えられた精確さの限度内で表す確率はいくらか、と問うとき ―― これらはどれも、とりわけ最後のものは、明らかに大いに興味のある実際の問いである ―― われわれは、単なる良識が助けなしに下す判断から、厳密な数の計算へと訴えざるをえなくなる。その計算は、[p.10] 単なる*見当*（aperçu）ではなく、上に述べた命題が真であることの厳密な論証を土台とする。この理論のより重要な結論はどれも、おおむねこうである。一般的に言い表されると、それらは、その関係をふつうにはっきりと判断して捉えたものと、かなり明白に合っていると、ほとんど誰にでも見える。ときにわれわれを驚かせる、一見すると逆説的な結論でさえ、その正確な言い回しにしかるべく注意を払い、そこに含まれるすべての条件をはっきり捉えれば、その様相を失う。それらに価値のすべてを与えるのは、それらが精密な計算に当てはめられること、そしてそれによって、実際に役立つ精密な決定の手段を与えることなのである。
 
 ### ¶17　p.10
 
@@ -185,6 +185,7 @@
 
 「もし二人の男が、全財産を賭けて勝負しようと決めたとしたら」［等しい財産で、等しい危険のもとに、と仮定する］、「その取り決めの結果はどうなるであろうか。一方は財産を二倍にするだけであり、[p.16]他方は自分の財産を無にするであろう。損と得のあいだにはどんな割合があるか。すべてと無とのあいだにあるのと同じ割合である。一方の得はほどほどの額にすぎないが、他方の損は数の上では無限であり、道徳的には、一生の労働をもってしても財産を取り戻すのに足りないかもしれないほど大きい。」
 訳注：［ ］内は書評者が引用に差し挟んだ補い（原文の角括弧のとおり）。
+訳注：「道徳的には（morally）」は、¶26 の道徳的期待（moral expectation）の moral と同じく、善悪の意味ではなく、損をする本人にとっての重さを言う。
 
 ### ¶28　p.16
 
@@ -234,7 +235,7 @@
 
 われわれは三つの要請から出発する。第一に、複合した出来事、すなわち二つ以上の独立した単純な出来事が同時に起こることの確率は、その構成要素を一つずつ考えたときの確率の積である。第二に、何らかの数値の決定で犯される誤差の大きさと、それを犯す確率とのあいだには、ある関係、すなわち結びつきの数の法則（law）（いまのところ知られていない）があり、誤差が大きいほどその確率は小さくなる。それは何らかの規則的な進み方の法則（LAW）に従うのであり、*その法則は必ず一般的で、すべての場合に等しく当てはまるのでなければならない。誤差の原因は、すべての場合に等しく知られていないと仮定されているのだから*。そして、確率という抽象的な考えが基づいているのは、場合ごとの何らかの特殊性にではなく、この無知になのである。第三に、誤差は、数の上での[p.20]大きさが等しければ、真の値を超えていようと、足りなかろうと、どんな向きにそれていようと、等しく起こりやすい。この最後の要請によって、われわれは、確率の関数を、数学の言葉で*偶関数*と呼ばれるもの、すなわち誤差の二乗の関数であって、正の値にも負の値にも同じになるものと仮定せざるをえない。そしてこの要請そのものは、誤差の原因とその働き方についての、われわれの*完全な*無知の状態を言い表したものにほかならない。この関数の形を決めるために、空間の関係が関わる場合を考えよう。ある玉を、与えられた印の上に落ちるように意図して、与えられた高さから落とすとする。どこに落ちようと、印からのその偏り（deviation）は*誤差*であり、その誤差の確率は、その二乗の、*すなわち*任意の直交する二方向での偏りの二乗の和の、未知の関数である。さて、どの偏りの確率も、その大きさだけにより、向きにはよらないのだから、これら直交する偏りのそれぞれの確率も、*それ自身の*二乗の同じ関数でなければならない。そして、観測された斜めの偏りは、同時に起こると仮定された直交する二つの偏りと等価であり、したがって、それらを単純な構成要素とする複合した出来事なのだから、その確率は、それらの別々の確率の積となる。こうして、われわれの未知の関数の形は、次の条件から決まることになる。すなわち、二つの独立した要素についてのそうした関数の積が、それらの和についての同じ関数に等しい、という条件である。ところが、この性質が、指数関数すなわち真数の関数（antilogarithmic function）に特有の性質であり、それだけに属することは、代数学のどの著作でも示されている。してみれば、誤差を犯す確率を表すのは、誤差の二乗についてのこの関数である。したがって、その確率は、誤差の二乗が算術級数的に増えるにつれて、幾何級数的に減る。そしてここからさらに、試行を繰り返したときに、ある与えられた誤差の組を続けて犯す確率は、要請1により、それらの別々の確率の積なのだから、それらの誤差がいくら多くても、その二乗の和についての同じ指数関数で表されねばならず、したがって、その和が最小のときに最大となる、ということが導かれる。
 訳注：要請 2 の LAW は誌面で小型の大文字、続く「その法則は……のだから」は斜体。いずれも書評者の強調と読める。
-訳注：ここで示される論は、今日の書き方でいえば、φ(x²)·φ(y²) = φ(x² + y²) を満たす関数は指数関数 φ(t) = C·e^(−kt) に限られる、というもの。
+訳注：ここで示される論は、今日の書き方でいえば、φ(x²)·φ(y²) = φ(x² + y²) を満たす関数は（恒等的に 0 のものを除いて）指数関数 φ(t) = e^(−kt) に限られる、というもの。
 
 ### ¶35　p.20–21
 
@@ -280,9 +281,9 @@
 
 > Now this result, be it observed, is a *mean* as distinguished from an *average*. The distinction is one of much importance, and is very properly insisted on by M. Quetelet, who proposes to use the word mean only for the former, and to speak of the latter as the ‘arithmetical’ mean. We prefer the term average, not only because both are truly arithmetical means, but because the latter term carries already with it that vitiated and vulgar association which renders it less fit for exact and philosophical use. An average may exist of the most different objects, as of the heights of houses in a town, or the sizes of books in a library. It may be convenient, to convey a general notion of the things averaged; but involves no conception of a natural and recognisable central magnitude, all differences from which ought to be regarded as deviations from a standard. The notion of a mean, on the other hand, does imply such a conception, standing distinguished from an average by this very feature, viz. the regular march of the groups, increasing to a maximum, and thence again diminishing. An average gives us no assurance that the future will be like the past. A mean may be reckoned on with the most implicit confidence. All the philosophical value of statistical results depends on a due appreciation of this distinction and acceptance of its consequences.
 
-さて、注意してほしいが、この結果は、*平均（average）*と区別された*平均（mean）*である。この区別はたいへん重要であり、ケトレー氏がまことに正当にも強調しているところである。氏は、mean の語を前者にだけ用い、後者を「算術」平均（‘arithmetical’ mean）と呼ぶことを提案している。われわれは average の語のほうを好む。どちらもまことに算術平均であるからというだけでなく、average の語は、すでに汚れた俗な連想を伴っており、そのせいで厳密で哲学的な用法には向きにくいからである。平均（average）は、きわめて異なる対象についても成り立ちうる。たとえば町の家々の高さや、図書館の本の大きさの平均（average）である。それは平均したものについての大まかな観念を伝えるには便利かもしれない。しかし、自然の、見分けのつく中心の大きさ、つまりそこからの違いがすべて標準からの偏り（deviation）とみなされるべきような大きさの概念は、何も含んでいない。これに対して平均（mean）の観念は、まさにそうした概念を含んでおり、まさに次の特徴によって平均（average）から区別される。すなわち、組が規則正しく進み、最大に向かって増し、そこから再び減っていくことである。平均（average）は、未来が過去と同じであるという保証を何も与えない。平均（mean）は、まったく疑いのない信頼をもって当てにしてよい。統計（statistics）の結果の哲学的な価値は、すべて、この区別を正しく見きわめ、その帰結を受け入れることにかかっている。
+さて、注意してほしいが、この結果は、*平均（average）*と区別された*平均（mean）*である。この区別はたいへん重要であり、ケトレー氏がまことに正当にも強調しているところである。氏は、mean の語を、いま述べた平均（mean）にだけ用い、平均（average）のほうを「算術」平均（‘arithmetical’ mean）と呼ぶことを提案している。われわれは average の語のほうを好む。どちらもまことに算術平均であるからというだけでなく、average の語は、すでに汚れた俗な連想を伴っており、そのせいで厳密で哲学的な用法には向きにくいからである。平均（average）は、きわめて異なる対象についても成り立ちうる。たとえば町の家々の高さや、図書館の本の大きさの平均（average）である。それは平均したものについての大まかな観念を伝えるには便利かもしれない。しかし、自然の、見分けのつく中心の大きさ、つまりそこからの違いがすべて標準からの偏り（deviation）とみなされるべきような大きさの概念は、何も含んでいない。これに対して平均（mean）の観念は、まさにそうした概念を含んでおり、まさに次の特徴によって平均（average）から区別される。すなわち、組が規則正しく進み、最大に向かって増し、そこから再び減っていくことである。平均（average）は、未来が過去と同じであるという保証を何も与えない。平均（mean）は、まったく疑いのない信頼をもって当てにしてよい。統計（statistics）の結果の哲学的な価値は、すべて、この区別を正しく見きわめ、その帰結を受け入れることにかかっている。
 訳注：訳語の表では mean と average をどちらも「平均」とするが、この段と次の段は両者の区別そのものを論じるので、そのつど原語を括弧で添えた。
-訳注：「We prefer the term average」は、後者（ケトレーが「算術」平均と呼ぶもの）を指す語として average を好む、の意。
+訳注：「We prefer the term average」は、平均（average）のほう（ケトレーが「算術」平均と呼ぶもの）を指す語として average を好む、の意。
 
 ### ¶42　p.23–24
 
@@ -301,7 +302,7 @@
 > ‘I now ask if it would be exaggerating to make an even wager that a person little practised in measuring the human body, would make a mistake of an inch in measuring a chest of more than 40 inches in circumference. Well! admitting this probable error, 5738 measurements made on the same individual, would certainly not group themselves with more regularity as to the order of magnitude than these 5738 measurements made on the Scotch soldiers; and if the two series were given us without their being particularly designated, we should be much embarrassed to state which series was taken from 5738 different soldiers, and which was obtained from one individual with less skill and ruder means of appreciation.’ (P. 92. *Transl.*)
 
 「さて問うが、人体を測ることにあまり慣れていない者が、胸囲 40 インチを超える胸を測るとき 1 インチの誤りを犯すということに、五分五分の賭けをするのは誇張だろうか。よろしい！ この確率誤差を認めるなら、同じ一人の個人について行った 5738 回の測定は、大きさの順について、スコットランド兵について行ったこの 5738 回の測定より規則正しく群がることは、確かにないだろう。そして、もし二つの系列が、とくにどちらと示されずに与えられたなら、どちらの系列が 5738 人の異なる兵士から取られ、どちらが一人の個人から、より劣った腕前とより粗い評価の手段で得られたのかを言うのに、われわれはたいへん困るだろう。」（p.92、英訳）
-訳注：「五分五分の賭け（even wager）」が成り立つ誤差、すなわち犯すか犯さないかが等しく見込まれる誤差が、確率誤差の意味である。
+訳注：「五分五分の賭け（even wager）」が成り立つ誤差、すなわち誤差がその値を超えるか超えないかが等しく見込まれる値が、確率誤差の意味である。
 訳注：「Transl.」は、ケトレーの『確率論についての書簡』の英訳（1849）を指す。
 
 ### ¶45　p.24–25
@@ -309,7 +310,7 @@
 > This is assuredly an over-statement. So far from less skill being supposed in the measurements of the individual, the probable error of nature is nearly half as much more than that assumed [p.25] here for the term of comparison (1 inch); and it is clearly beyond the bounds of any supposable negligence or rudeness of practice, to commit such errors as the extreme registered deviations (7 inches one way and 9 the other), in a series of such measurements however multiplied; or even half those amounts.
 
 これは確かに言い過ぎである。個人の測定に劣った腕前が想定されているどころか、自然の確率誤差は、ここで比較の項として [p.25] 想定された値（1 インチ）より、その半分ほども大きい。そして、記録された極端な偏り（一方に 7 インチ、他方に 9 インチ）ほどの誤差を、こうした測定の系列でいくら回数を重ねても犯すこと、いやその半分の量でさえ犯すことは、想定しうるどんな不注意や粗い手際の限度をも明らかに越えている。
-訳注：「自然の確率誤差」は ¶8 の 1·381 インチを指し、比較の 1 インチの約 1.4 倍であることを「半分ほども大きい」と言っている。
+訳注：「自然の確率誤差」は ¶42 の 1·381 インチを指し、比較の 1 インチの約 1.4 倍であることを「半分ほども大きい」と言っている。
 
 ### ¶46　p.25
 
@@ -321,8 +322,8 @@
 
 > The answer to this question must evidently depend, first, on the ‘probable’ deviation from the mean or typical value; secondly, on the number of cases experience has offered, or within which we agree to limit our range of speculation. We have already seen that 20,000 might be betted against 1 that an observed deviation, one way or other from the type, will not exceed sixfold its ‘probable’ value; and therefore we shall have double that amount of chances against such a deviation in either direction separately. Among 40,000 individuals, therefore, we are entitled to expect to find one so far deviating from the mean type in excess, and one in defect. Beyond this the probabilities decrease with extreme rapidity. Thus, for a 7-fold deviation, we must seek our specimen among 263,000; and, for an 8, 9, 10-fold, among 4,760,000, 250,000,000, and 25,000,000,000 respectively.
 
-この問いへの答えは、明らかに、第一に、平均すなわち典型的な値からの「確率」偏り（‘probable’ deviation）に、第二に、経験が示した場合の数、あるいはわれわれが考察の範囲をそこに限ると取り決める場合の数にかかっている。すでに見たように、観察された偏りが、型からどちらの向きにであれ、その「確率」値の六倍を超えないことに、20,000 対 1 で賭けてよい。したがって、どちらか一方の向きだけについてそのような偏りが起こらない見込み（chances）は、その二倍となる。それゆえ 40,000 人の中には、平均の型からそれほど上に外れた者が一人、下に外れた者が一人見つかると期待してよい。これを越えると、確率はきわめて急速に減っていく。たとえば七倍の偏りなら、その見本は 263,000 人の中に探さねばならず、八倍、九倍、十倍なら、それぞれ 4,760,000 人、250,000,000 人、25,000,000,000 人の中に探さねばならない。
-訳注：「すでに見たように」は ¶2 の射手の例（確率誤差 10 インチに対し 60 インチ、つまり六倍を越えるのは 20,000 発に一発もない）を指す。
+この問いへの答えは、明らかに、第一に、平均すなわち典型的な値からの「確率」偏り（‘probable’ deviation）に、第二に、経験が示した場合の数、あるいはわれわれが考察の範囲をそこに限ると取り決める場合の数にかかっている。すでに見たように、観察された偏りが、型からどちらの向きにであれ、その「確率」値の六倍を超えないことに、20,000 対 1 で賭けてよい。したがって、どちらか一方の向きだけについてなら、そのような偏りが起こらない方に、その二倍の見込み（chances）で賭けられる。それゆえ 40,000 人の中には、平均の型からそれほど上に外れた者が一人、下に外れた者が一人見つかると期待してよい。これを越えると、確率はきわめて急速に減っていく。たとえば七倍の偏りなら、その見本は 263,000 人の中に探さねばならず、八倍、九倍、十倍なら、それぞれ 4,760,000 人、250,000,000 人、25,000,000,000 人の中に探さねばならない。
+訳注：「すでに見たように」は ¶36 の射手の例（確率誤差 10 インチに対し 60 インチ、つまり六倍を越えるのは 20,000 発に一発もない）を指す。
 
 ### ¶48　p.25–26
 
@@ -338,8 +339,9 @@
 実際の限界は、上にも下にも、はるかに広いことは言うまでもない。ケトレー氏は、バーチ（Birch）を典拠として、確かに記録された人間の身長の最小を 17 インチとしている。「ポーランド王の名高い小人ベベ（Bebé）は、それより背が高かった。」近年で最も名高い小人、C・ストラットン（C. Stratton、*別名*トム・サム〔Tom Thumb〕）は、この限界を 10 インチ上回る[注9]。17 インチを最小とし、*徴集兵*の型から上にも同じだけの偏りを認めて、我らの著者は巨人の限界を、仮に 9 フィート 3 インチと定めている。われわれはこれさえも広げたい。フリードリヒ大王（Frederick the Great）のスウェーデン人の護衛（8 フィート 3 インチ）、ハンター（Hunter）の収蔵品に骨格が飾られている名高い「アイルランドの巨人」バーン（Byrne、8 フィート 4 インチ）、ディーメルブルック（Diemerbroeck）とレイ（Ray）が証言するスホーンホーフェン（Schoonhaven）のオランダの巨人（8 フィート 6 インチ）、そして皇帝マクシミヌス（Maximin）といった小人たちは措くとしても――われわれには、ガッバラ（Gabbara）という名のアラブ人（9 フィート 9 インチ）、「われわれの時代に見られた最も背の高い男」についてのプリニウス（Pliny）の証言があり（『博物誌』第 7 巻、ワーナー・クラブ版英訳 第 2 巻 200 頁）、また、サッルスティウス庭園（Sallustian Gardens）の地下室に、珍品として「プシオ（Pusio）とセクンディッラ（Secundilla）という名の、ほかの二人」の遺体が保存され、彼らはガッバラより半フィート高かった（10 フィート 3 インチ）という証言もある。ミイラは偽物かもしれない。だが、クラウディウス（Claudius）が見せた生きたアラブ人は、何らかの吟味を逃れることはまずなかっただろう。しかも近代においてさえ、少なくとも「信頼に値する」という形容を拒めない証言が、バシャン（Basan）のあの者――その寝台は「人の腕尺で」九キュビトであった――や、背丈が六キュビト半（11 フィート 5 インチ）とはっきり記されたペリシテ人の仲間を名乗ってもおかしくない巨人の存在について、ある。たとえば、「すぐれた学者にして医師」であり王立協会の会員であったトマス・モリニュー（Thomas Molyneux）博士は、ライデン（Leyden）の医学校に保存されている形の整った人間の*前頭骨（os frontis）*について書いており、自ら注意深く測ったその寸法から、それは身長 11 フィートから 12 フィートの間の人のものであったと結論している。「みごとな背丈であり」と彼は言う、「巨人並み（gigantick）と呼ばれるにまことにふさわしいものである。」[注10] モリニューはこの記述に [p.27] ほかのいくつかの例の覚え書きを添えており、それらに改めて注意を向けるのもおそらく無駄ではあるまい。たとえば、フランスとポルトガルの王アンリ三世（Henry III.）の宇宙誌家であったアンドレ・テヴェ（Andreas Thevet）が見て測った骨格の例で、それは 1559 年に死んだ身長 11 フィート 5 インチの男のものであった[注11]。さらに、ほとんど 10 フィートの男と、まさしく 10 フィートの女の例が、ベカヌス（Beccanus）の『アントウェルペン起源論』（Origines Antwerpianæ、1569）で、目撃者として証言されており、その男は彼自身の住まいから 10 マイル以内に住んでいた。デッグ（Degg）博士（『哲学紀要』〔Phil. Trans.〕第 35 巻 363 頁）には、1686 年にレプトン（Repton）で、長さ 9 フィートの人骨が掘り出されたことの記述がある。
 訳注：「そのような小人たち（such pigmies）」は、8 フィートを超える巨人たちをこう呼んだ皮肉。
 訳注：「バシャンのあの者」はバシャンの王オグ（申命記 3:11、寝台が九キュビト）、「ペリシテ人」はゴリアテ（サムエル記上 17:4、六キュビト半）。原文は名を出さずに指している。
+訳注：「The celebrated dwarf Bebé, king of Poland」は、英文の字面ではベベを王と同格に置いている。ケトレーの仏語（Bébé, le nain si connu du roi de Pologne）に従い、「ポーランド王の」と訳した。
 訳注：「Henry III., king of France and Portugal」は原文のまま。アンリ三世が王位にあったのはフランスとポーランドである。
-訳注：「Wern. Cl. Transl.」はワーナー・クラブ（Wernerian Club）による『博物誌』の英訳。注3 の「Wern. Club. Transl.」と同じもの。
+訳注：「Wern. Cl. Transl.」はワーナー・クラブ（Wernerian Club）による『博物誌』の英訳。注9 の「Wern. Club. Transl.」と同じもの。
 訳注：「9. ft」の句点の位置は原文のまま。
 
 ### ¶50　p.27
@@ -410,7 +412,7 @@
 
 > Such tendencies are often apparent enough, without any refined considerations, or reference to any calculus. Thus, on the consideration of thirteen instances of coincidence between the direction of circular polarisation in rock crystal, with that of certain oblique faces in its crystalline form,—it was asserted that the phenomena were connected in that invariable manner which is one of the characters of efficient causation. The chances against such a coincidence happening thirteen times in succession by mere accident are more than 8000 to 1; and this, therefore, was the probability that some law of nature, some cause, was concerned. Subsequent observation has brought forward no exception; but, on the contrary, other cases of a similar character have arisen, which go to place the observed tendency in *uncounteracted* connexion with the efficient cause—which, however, still remains concealed. So again, an examination of the elements of all known cometary orbits has disclosed a tendency to direct or easterly motion, increasing in the degree of its prominence with the approach to coincidence of the orbit with the plane of the ecliptic,—and especially marked in the cases where calculation has assigned elliptic elements to the orbit. Here we have a tendency pointing to a cause, still unknown, but with whose effects we are so far familiar that we can trace its action throughout the planetary system, with only two known exceptions among its most remote and insignificant constituents.
 
-こうした傾向は、手の込んだ考察も、どんな計算法への参照もなしに、十分に見てとれることが多い。たとえば、水晶における円偏光の向きと、その結晶形のある斜めの面の向きとが一致する十三の例を考えて、——これらの現象は、作用因による因果（causation）の特徴の一つである、あの不変のしかたで結びついていると主張された。そのような一致が、ただの偶然で十三回続けて起こることに対する見込みは、8000 対 1 を超える。したがってこれが、何らかの自然の法則（law）、何らかの原因が関わっていることの確率（probability）であった。その後の観察は一つの例外も持ち出さず、むしろ反対に、同じ性質の別の例が現れてきて、観察された傾向を、作用因と*打ち消されることのない*結びつきのうちに置く方向に働いている。——ただし、その作用因はなお隠れたままである。また同様に、知られているすべての彗星の軌道要素を調べると、順行すなわち東向きの運動への傾向があらわになった。それは軌道が黄道面と一致に近づくにつれて目立ちかたを増し、——そして、計算が軌道に楕円の要素を与えた場合に、とりわけ顕著である。ここに、いまだ知られていない原因を指す傾向がある。しかしその効果にはわれわれはかなり馴染んでおり、惑星系の全体にわたってその働きをたどることができる。既知の例外は、その最も遠く最も取るに足らない構成員のうちの二つだけである。
+こうした傾向は、手の込んだ考察も、どんな計算法への参照もなしに、十分に見てとれることが多い。たとえば、水晶における円偏光の向きと、その結晶形のある斜めの面の向きとが一致する十三の例を考えて、——これらの現象は、作用因による因果（causation）の特徴の一つである、あの不変のしかたで結びついていると主張された。そのような一致が、ただの偶然で十三回続けて起こることについては、起こらない方が 8000 対 1 を超えて有利である。したがってこれが、何らかの自然の法則（law）、何らかの原因が関わっていることの確率（probability）であった。その後の観察は一つの例外も持ち出さず、むしろ反対に、同じ性質の別の例が現れてきて、観察された傾向を、作用因と*打ち消されることのない*結びつきのうちに置く方向に働いている。——ただし、その作用因はなお隠れたままである。また同様に、知られているすべての彗星の軌道要素を調べると、順行すなわち東向きの運動への傾向があらわになった。それは軌道が黄道面と一致に近づくにつれて目立ちかたを増し、——そして、計算が軌道に楕円の要素を与えた場合に、とりわけ顕著である。ここに、いまだ知られていない原因を指す傾向がある。しかしその効果にはわれわれはかなり馴染んでおり、惑星系の全体にわたってその働きをたどることができる。既知の例外は、その最も遠く最も取るに足らない構成員のうちの二つだけである。
 訳注：「8000 対 1」は、2 の 13 乗（8192）から出したと読める。原文は数の出し方を書いていない。
 
 ### ¶61　p.32–33
@@ -432,7 +434,7 @@
 
 > The causes, or tendencies indicative of causes, which may be disclosed by the assemblage and comparison of numerous recorded instances, are classed by M. Quetelet under three heads: constant, variable, and accidental. The latter class may be considered as entirely eliminated by their mutual destruction when vast numbers are concerned, and the whole series of collected cases is so investigated as to afford a single result. The same process also will in great measure destroy the effect of variable causes, if their variation be periodical in its law, and the observations be made indifferently in all the phases of their period. It is the peculiar property, however, of causes of this latter description, through whatever train of circumstances their action is propagated, ultimately to emerge to view in manifestations equally periodical with the causes themselves. In cases of dynamical action this peculiarity is susceptible of demonstration, and has been so demonstrated under the name of the ‘principle of forced vibrations;’ and experience abundantly proves its general applicability to every case of indirect action, whether physical or moral. To those, therefore, who personally watch the developement of phenomena, and register effects as [p.35] they arise with sufficient exactness, such causes will be detected, and their periods at the same time disclosed by the periodical fluctuations they occasion; or they may be searched for, if suspected to exist overlaid by accidental errors, by dividing the series of observed results into groups, differing in *phase* (*i. e.*, dividing the extent of the period suspected into several equal portions, and grouping the results observed in each together). The influence of the periodical cause suspected will then become apparent under the form of differences in the mean results of the several groups. Of this process every part of science teems with examples. In astronomy we owe to it the grand discoveries of aberration of light, the nutation of the earth's axis, the separation of the effects of the sun and moon on the tides, and an infinity of others; in meteorology, that of the diurnal and annual fluctuations of the barometer; in magnetism, the daily and annual changes in the direction and intensity of the magnetic forces; and in statistics, the annual oscillations observable in all the great elements of population, which the researches of M. Quetelet have placed in a distinct light.
 
-多数の記録された例を寄せ集め比べることであらわにされうる原因、あるいは原因を示す傾向を、ケトレー氏は三つの部類に分けている。恒常的なもの、可変的なもの、偶然的なもの、である。最後の部類は、膨大な数が関わり、集めた場合の系列の全体を一つの結果が得られるように調べるとき、相殺によってすっかり消去されるとみなしてよい。同じ手順は、可変的な原因の効果もまた、その変化がその法則において周期的であり、観測がその周期のあらゆる位相で分け隔てなく行われるなら、かなりの程度まで打ち消すだろう。しかし、この後者の種類の原因に特有の性質は、その作用がどんな事情の連なりを通して伝わろうとも、最後には原因そのものと等しく周期的な現れとなって目に見えてくる、ということである。力学的な作用の場合には、この特性は証明が可能であり、じっさい「強制振動の原理（principle of forced vibrations）」の名のもとに証明されてきた。そして経験は、物理的であれ道徳的であれ、間接的な作用のあらゆる場合にそれが一般に当てはまることを十分に証明している。それゆえ、みずから現象の展開を見守り、効果が [p.35] 生じるのに合わせて十分な正確さで記録する人々にとっては、こうした原因は見いだされ、同時にその周期も、原因が引き起こす周期的な変動によってあらわにされるだろう。あるいは、偶然の誤差に覆われて存在すると疑われるなら、観測された結果の系列を*位相*の異なる群に分けることによって、その原因を探すことができる（*すなわち*、疑われる周期の長さをいくつかの等しい部分に分け、それぞれの部分で観測された結果をまとめて一つの群にする）。そうすれば、疑われる周期的な原因の影響は、いくつかの群の平均（mean）の結果の違いという形で見えてくるだろう。この手順の例は、科学のどの部分にも満ちている。天文学では、光行差、地軸の章動、潮汐に対する太陽と月の効果の分離、その他無数の大発見がこれに負っている。気象学では、気圧計の日変化と年変化の発見が、磁気学では、磁力の向きと強さの日ごとと年ごとの変化が、そして統計では、人口のあらゆる大きな要素に観察される年ごとの振動が、これに負っている。この振動は、ケトレー氏の研究がはっきりした光のもとに置いたものである。
+多数の記録された例を寄せ集め比べることであらわにされうる原因、あるいは原因を示す傾向を、ケトレー氏は三つの部類に分けている。恒常的なもの、可変的なもの、偶然的なもの、である。最後の部類は、膨大な数が関わり、集めた場合の系列の全体を一つの結果が得られるように調べるとき、相殺によってすっかり消去されるとみなしてよい。同じ手順は、可変的な原因の効果もまた、その変化がその法則において周期的であり、観測がその周期のあらゆる位相で分け隔てなく行われるなら、かなりの程度まで打ち消すだろう。しかし、この後者の種類の原因に特有の性質は、その作用がどんな事情の連なりを通して伝わろうとも、最後には原因そのものと同じ周期をもつ現れとなって目に見えてくる、ということである。力学的な作用の場合には、この特性は証明が可能であり、じっさい「強制振動の原理（principle of forced vibrations）」の名のもとに証明されてきた。そして経験は、物理的であれ道徳的であれ、間接的な作用のあらゆる場合にそれが一般に当てはまることを十分に証明している。それゆえ、みずから現象の展開を見守り、効果が [p.35] 生じるのに合わせて十分な正確さで記録する人々にとっては、こうした原因は見いだされ、同時にその周期も、原因が引き起こす周期的な変動によってあらわにされるだろう。あるいは、偶然の誤差に覆われて存在すると疑われるなら、観測された結果の系列を*位相*の異なる群に分けることによって、その原因を探すことができる（*すなわち*、疑われる周期の長さをいくつかの等しい部分に分け、それぞれの部分で観測された結果をまとめて一つの群にする）。そうすれば、疑われる周期的な原因の影響は、いくつかの群の平均（mean）の結果の違いという形で見えてくるだろう。この手順の例は、科学のどの部分にも満ちている。天文学では、光行差、地軸の章動、潮汐に対する太陽と月の効果の分離、その他無数の大発見がこれに負っている。気象学では、気圧計の日変化と年変化の発見が、磁気学では、磁力の向きと強さの日ごとと年ごとの変化が、そして統計では、人口のあらゆる大きな要素に観察される年ごとの振動が、これに負っている。この振動は、ケトレー氏の研究がはっきりした光のもとに置いたものである。
 
 ### ¶64　p.35
 
@@ -452,7 +454,7 @@
 
 > Astronomy affords us a very remarkable example of this nature, which we adduce, by reason of a singular misconception of the true incidence of the argument from probability which has prevailed in a quarter where we should least have expected to meet it. The scattering of the stars over the heavens, does it offer any indication of law? In particular, in the apparent proximity of the stars called ‘double,’ do we recognise the influence of any *tendency to proximity*, pointing to a cause exceptional to the abstract law of probability resulting from equality of chances *as respects the area occupied by each star?* To place this question in a clear light, let us suppose that, neglecting stars below the seventh magnitude, we have measured the distance of each from its nearest neighbour, and calculated the squares of the sines of half these distances, which therefore stand to each other in the relative proportion of the areas occupied exclusively by each star. Suppose we fix upon a circular space of 4″ in radius as the unit of superficial area, and that we arrange all the results so obtained in groups, progressively increasing from 0 by the constant difference of one such unit. Now the fact, to which M. Struve originally called attention[注15], and on which we believe all astronomers are agreed, is, that the first of these groups *is out of all proportion richer than any of the others;* and that the numbers degrade in the groups adjacent with excessive rapidity; so that, for example, calculating on the numbers given by Struve[注16], we find the first group to contain 180 cases, the next three 68, or on an average 22 each; the next twelve 70, or 6 each on an average; and the next forty-eight only 94 in all, averaging 2 to each; while a general average[注17] would assign only one star to 540,000 such units of area. The case, then, is parallel to that of a target of vast size, marked out into 6700 millions of equidistant rings, riddled with shot marks in the bull's eye, and with a tolerable sprinkling in the first 50 or 60 rings, beyond which the whole area offers nothing for remark indi- [p.37] cative of any particular local tendency, though *dotted all over with marks*, in the sparing manner above described. Any one who should view such a target, bearing in mind what is said above, must feel convinced that a totally different system of aiming had been followed in planting the interior and exterior balls.
 
-天文学は、この種のきわめて注目すべき例をわれわれに与えてくれる。それをここに挙げるのは、確率からの論の本当の当たりどころについての奇妙な誤解が、われわれがそれに出会うとは最も予想しなかった方面で行き渡っているからである。星々が天空に散らばっているさまは、何らかの法則の兆しを示しているだろうか。とりわけ、「二重」と呼ばれる星々の見かけの近さのうちに、われわれは何らかの*近づく傾向*の影響を認めるだろうか。それは、*それぞれの星が占める面積に関して*見込みが等しいことから生じる抽象的な確率の法則に対して、例外となる原因を指しているのだろうか。この問いをはっきりした光のもとに置くために、七等級より暗い星は無視して、各星からいちばん近い隣の星までの距離を測り、その距離の半分の正弦の二乗を計算したとしよう。これらは、したがって、それぞれの星が専有する面積の相対的な比で互いに並ぶ。半径 4″ の円の広さを面積の単位に定め、こうして得たすべての結果を、0 からこの単位一つずつの一定の差で順に増えていく群に並べたとしよう。さて、シュトルーヴェ（Struve）氏がはじめて注意を促し[注15]、すべての天文学者が同意していると思われる事実は、これらの群の最初のものが*他のどの群とも釣り合わないほど豊か*であり、隣り合う群では数が極端に急速に減っていく、ということである。たとえば、シュトルーヴェの与えた数で計算すると[注16]、最初の群は 180 例を含み、次の三つは 68、すなわち平均してそれぞれ 22、次の十二は 70、すなわち平均してそれぞれ 6、そして次の四十八はすべて合わせてわずか 94、一つあたり平均 2 である。これに対して、全体の平均[注17]は、こうした面積の単位 540,000 にわずか星一つを割り当てるにすぎない。とすれば、この場合は、等間隔の 67 億の輪に区切られた途方もなく大きな的の場合に似ている。その中心の黒点には弾の跡がびっしりとあき、最初の 50 か 60 の輪にはほどほどに散らばっていて、その外では、全域が、先に述べたまばらなしかたで*一面に跡が点在している*ものの、何か特定の局所的な傾向を [p.37] 示すような目立つものは何もない。このような的を、上に述べたことを心に留めて見る人は誰でも、内側の弾と外側の弾を撃ち込むのに、まったく違った狙いかたがとられたと確信せざるをえないだろう。
+天文学は、この種のきわめて注目すべき例をわれわれに与えてくれる。それをここに挙げるのは、確率からの論の本当の当たりどころについての奇妙な誤解が、われわれがそれに出会うとは最も予想しなかった方面で行き渡っているからである。星々が天空に散らばっているさまは、何らかの法則の兆しを示しているだろうか。とりわけ、「二重」と呼ばれる星々の見かけの近さのうちに、われわれは何らかの*互いに近くにある傾向*の影響を認めるだろうか。それは、*それぞれの星が占める面積に関して*見込みが等しいことから生じる抽象的な確率の法則に対して、例外となる原因を指しているのだろうか。この問いをはっきりした光のもとに置くために、七等級より暗い星は無視して、各星からいちばん近い隣の星までの距離を測り、その距離の半分の正弦の二乗を計算したとしよう。これらは、したがって、それぞれの星が専有する面積の相対的な比で互いに並ぶ。半径 4″ の円の広さを面積の単位に定め、こうして得たすべての結果を、0 からこの単位一つずつの一定の差で順に増えていく群に並べたとしよう。さて、シュトルーヴェ（Struve）氏がはじめて注意を促し[注15]、すべての天文学者が同意していると思われる事実は、これらの群の最初のものが*他のどの群とも釣り合わないほど豊か*であり、隣り合う群では数が極端に急速に減っていく、ということである。たとえば、シュトルーヴェの与えた数で計算すると[注16]、最初の群は 180 例を含み、次の三つは 68、すなわち平均してそれぞれ 22、次の十二は 70、すなわち平均してそれぞれ 6、そして次の四十八はすべて合わせてわずか 94、一つあたり平均 2 である。これに対して、全体の平均[注17]は、こうした面積の単位 540,000 にわずか星一つを割り当てるにすぎない。とすれば、この場合は、等間隔の 67 億の輪に区切られた途方もなく大きな的の場合に似ている。その中心の黒点には弾の跡がびっしりとあき、最初の 50 か 60 の輪にはほどほどに散らばっていて、その外では、全域が、先に述べたまばらなしかたで*一面に跡が点在している*ものの、何か特定の局所的な傾向を [p.37] 示すような目立つものは何もない。このような的を、上に述べたことを心に留めて見る人は誰でも、内側の弾と外側の弾を撃ち込むのに、まったく違った狙いかたがとられたと確信せざるをえないだろう。
 訳注：「6700 millions」は 67 億（6,700,000,000）。
 
 ### ¶67　p.37
@@ -493,7 +495,7 @@
 
 > Among those branches of knowledge which are most effectually advanced by the consideration of mean or average results concluded from great masses of registered facts, to the exclusion of individual instances, statistics hold beyond all question the most important rank as regards the social well-being of man. To this subject M. Quetelet devotes the fourth and last division of his work; not, indeed, to the delivery of statistical tables or [p.40] results, nor to the actual discussion of any particular class of documents, but to the points which it so much imports to have generally well understood of the methods and principles which ought to prevail in the collection and subsequent employment of such documents.
 
-記録された事実の大きな集まりから、個々の事例を除いて引き出した平均（mean, average）の結果を考えることによって最も効果的に進む知識の分野のうちで、人間の社会的な福祉にかかわる点では、統計（statistics）が疑いなく最も重要な地位を占める。ケトレー氏はこの主題に、著作の第四の、そして最後の部を充てている。もっとも、それは統計表や [p.40] 結果を示すためでも、特定の種類の資料を実際に論じるためでもなく、そうした資料の収集とその後の使用において行きわたるべき方法と原理について、広く十分に理解されていることが大いに肝要な点を論じるためである。
+記録された事実の大きな集まりから引き出した平均（mean, average）の結果を、個々の事例を措いて考えることによって最も効果的に進む知識の分野のうちで、人間の社会的な福祉にかかわる点では、統計（statistics）が疑いなく最も重要な地位を占める。ケトレー氏はこの主題に、著作の第四の、そして最後の部を充てている。もっとも、それは統計表や [p.40] 結果を示すためでも、特定の種類の資料を実際に論じるためでもなく、そうした資料の収集とその後の使用において行きわたるべき方法と原理について、広く十分に理解されていることが大いに肝要な点を論じるためである。
 
 ### ¶73　p.40–41
 
@@ -539,7 +541,7 @@
 
 > The analysis of the population returns of a great nation, or rather the drawing from that analysis, duly executed according to rational classifications, just and philosophical conclusions, is a task calling for the exercise of much acuteness and discrimination in appreciating the influence which the relative proportions between the classes, as to age, condition, calling, must necessarily have on national character and habits, and in weighing [p.44]—with reference to future prospects—the probable influence on that character and those habits which is involved in even a very moderate observed change from time to time, in those proportions.
 
-大きな国民の人口の報告を分析すること、あるいはむしろ、合理的な分類に従ってしかるべく行ったその分析から、正しく哲学的な結論を引き出すことは、多くの鋭さと識別を働かせることを要する仕事である。年齢、身分、職業についての階層間の相対的な割合が、国民の性格と習慣に必ずもつはずの影響を評価するにあたっても、また、——将来の見通しに照らして——[p.44] その割合に時を追って観察される、ごく穏やかな変化にさえ含まれている、その性格と習慣への蓋然的な影響を量るにあたってもそうである。
+大きな国民の人口の報告を分析すること、あるいはむしろ、合理的な分類に従ってしかるべく行ったその分析から、正しく哲学的な結論を引き出すことは、多くの鋭さと識別を働かせることを要する仕事である。年齢、身分、職業についての階層間の相対的な割合が、国民の性格と習慣に必ずもつはずの影響を評価するにあたっても、また、[p.44]——将来の見通しに照らして——その割合に時を追って観察される、ごく穏やかな変化にさえ含まれている、その性格と習慣への蓋然的な影響を量るにあたってもそうである。
 訳注：原文では weigh-／ing が p.43 と p.44 にまたがる。起こしでは語をつなぎ、[p.44] を語のあとに置いた。
 
 ### ¶80　p.44
@@ -586,7 +588,7 @@
 
 > Taxation, too, is an element of political condition easily enough represented in figures, but in which it is hardly possible to get two persons to agree in their interpretation. M. Quetelet sums up his few and cursory remarks on this subject with a dictum which, notwithstanding Mr. Norman, most Englishmen will feel to be intended for their peculiar consolation:—‘It has been justly remarked,’ he says, ‘that those are the most civilised countries who [which] pay proportionally the most to the government.’
 
-課税もまた、政治的な状態の一つの要素で、数字で表すのは十分にたやすいが、その解釈について二人の人の意見を一致させることはほとんど不可能である。ケトレー氏はこの主題についての、少なくまた走り書きの所見を、一つの格言で締めくくっている。ノーマン氏（Mr. Norman）にもかかわらず、たいていのイギリス人は、それが自分たちだけの慰めのために言われたものと感じるだろう。——「次のことは」と彼は言う、「正しくも指摘されてきた。政府に比例して最も多くを払う国々こそ〔who［which］〕、最も文明化した国々である。」
+課税もまた、政治的な状態の一つの要素で、数字で表すのは十分にたやすいが、その解釈について二人の人の意見を一致させることはほとんど不可能である。ケトレー氏はこの主題についての、少なくまた走り書きの所見を、一つの格言で締めくくっている。ノーマン氏（Mr. Norman）にもかかわらず、たいていのイギリス人は、それが自分たちだけの慰めのために言われたものと感じるだろう。——「次のことは」と彼は言う、「正しくも指摘されてきた。政府に、割合で見て最も多くを払う国々こそ〔who［which］〕、最も文明化した国々である。」
 訳注：誌面では、この引用は行ごとに頭に ‘ を置く組み方（昔の英国の引用の組み方）。起こしでは最初と最後の引用符だけを残した。
 訳注：who [which] の角括弧は、評者が英訳の who に which を添えたものと読める。訳では原文の形を残した。
 
@@ -621,7 +623,7 @@
 > ‘What a mass of errors have we not accumulated in treating of pauperism! To probe this leprosy of society we have had recourse to lists of the poor, and very often without inquiring if these lists were complete and comparable in different countries or even within the limits of the same country. Real poverty is nearly always very different from the poverty officially returned. . . . . *In Belgium a man will enter his name on the list of paupers to escape serving in the civic guard, or to obtain other advantages, without receiving a farthing of public benevolence*’ [*! !*]
 
 「貧困（pauperism）を論じるにあたって、私たちはなんと多くの誤りを積み重ねてきたことか！ 社会のこの癩病を探るために、私たちは貧民の名簿に頼ってきた。しかも、それらの名簿が完全か、異なる国々のあいだで、あるいは同じ国の範囲のなかでさえ比べられるものかを問わずに、ということがきわめて多い。本当の貧困は、公式に報告された貧困とほとんどいつも大いに異なる。. . . . . *ベルギーでは、人は、公の慈善から一ファージングも受け取らずに、市民軍の務めを逃れるため、あるいはほかの利益を得るために、貧民の名簿に自分の名を載せるのである*」[*! !*]
-訳注：誌面では、角括弧は立体、中の二つの ! は斜体で、閉じ引用符のあとに [! !] と組まれている。最後の文の斜体と [! !] は、評者が付けた強調と驚きの印と読める。farthing は英国の最小額の硬貨（ファージング）。
+訳注：誌面では、角括弧は立体、中の二つの ! は斜体で、閉じ引用符のあとに [! !] と組まれている。最後の文の斜体と [! !] は、評者が付けた強調と驚きの印と読める。farthing は英国の小額の銅貨（ファージング）で、四分の一ペニー。
 
 ### ¶92　p.47–48
 
@@ -641,7 +643,7 @@
 > ‘The principal considerations which should guide an administration as to the questions to be asked are the following:—
 
 「行政が、問うべき問いについて導きとすべき主な考慮は、次のとおりである。——
-訳注：誌面では、この引用の段（¶26–¶30）はそれぞれ ‘ で始まり、閉じる引用符が無い（段ごとに引用が続く組み方）。起こしも訳もその形のまま。
+訳注：誌面では、この引用の段（¶94–¶98）はそれぞれ ‘ で始まり、閉じる引用符が無い（段ごとに引用が続く組み方）。起こしも訳もその形のまま。
 
 ### ¶95　p.48
 
@@ -672,13 +674,13 @@
 > . . . . . . . . . ‘Simplicity and clearness of demand, together with uniformity in the forms to be filled up, are essential conditions to obtain comparable results. Without them, no statistics are possible. When the question relates to ages, professions, or diseases, it is of the greatest importance to employ classifications perfectly identical, in order that the general information may be compared even to the slightest detail. The most perfect unity should reign throughout the whole. It is to establish a unity like this that in certain States, such as Belgium and Piedmont, central commissions have been formed to collect and arrange the different elements which should be included in the national statistics. The necessity of such institutions is particularly shown when we see in very enlightened countries the principal departments sometimes publish very different numbers to express the same things, or make classifications which render comparison impossible.’ (*Transl.* pp. 196, 197.)
 
 . . . . . . . . . 「求めの単純さと明瞭さは、書き込む様式の一様さとともに、比べられる結果を得るための本質的な条件である。それなしには、どんな統計も成り立たない。問いが年齢、職業、病気にかかわるときには、一般的な情報がごく細かな点まで比べられるように、まったく同一の分類を用いることが最も重要である。全体を通じて、最も完全な統一が行きわたるべきである。このような統一を打ち立てるために、ベルギーやピエモンテのようないくつかの国では、国の統計に含めるべきさまざまな要素を集め整えるための中央委員会が作られた。そうした機関の必要は、きわめて啓蒙された国々で、主な省庁が同じものを表すのにまるで異なる数を公にしたり、比較を不可能にする分類を行ったりすることがあるのを見るとき、とりわけよく示される。」（英訳 pp.196, 197）
-訳注：誌面では、¶30 とこの段のあいだに、省略を示す点の行（九つほどの点）が一行置かれている。起こしではそれを段の頭に置いた。
+訳注：誌面では、¶98 とこの段のあいだに、省略を示す点の行（九つほどの点）が一行置かれている。起こしではそれを段の頭に置いた。
 
 ### ¶100　p.48–49
 
 > Not to secure facility for the verification of the documents we collect, is to miss one of the principal aims of the science. Statistics are only of value according to their exactness, without which they can serve but to establish error. Every statistical document requires a twofold examination—a moral and a material one; the former being, in all cases, by far the most important, as it involves the inquiry into the influence under which it has [p.49] been collected—a point on which the whole colouring of the document essentially depends:—
 
-集める資料の検証の便を確保しないことは、この科学の主な目的の一つを取り逃がすことである。統計は、その正確さに応じてしか価値をもたず、正確さがなければ、誤り（error）を打ち立てるのに役立つだけである。どの統計の資料も、二重の吟味——道徳的な吟味と物質的な吟味——を要する。前者は、どの場合にも群を抜いて重要である。それは、その資料がどのような影響のもとで集められて [p.49] きたかの調べを含むからであり、この点に資料の色合いの全体が本質的にかかっているのである。——
+集める資料の検証の便を確保しないことは、この科学の主な目的の一つを取り逃がすことである。統計は、その正確さに応じてしか価値をもたず、正確さがなければ、誤り（error）を打ち立てるのに役立つだけである。どの統計の資料も、二重の吟味——道徳面の吟味と実質面の吟味——を要する。前者は、どの場合にも群を抜いて重要である。それは、その資料がどのような影響のもとで集められて [p.49] きたかの調べを含むからであり、この点に資料の色合いの全体が本質的にかかっているのである。——
 
 ### ¶101　p.49
 
@@ -743,7 +745,7 @@
 > ‘4. By “comparing elements which are not comparable.”’
 
 「四、『比べられない要素どうしを比べる』こと。」
-訳注：¶7–10 は、ケトレーの挙げる四つをハーシェルが一重引用符でくくり、その中のケトレーの文言を二重引用符で示したもの。
+訳注：¶107–¶110 は、ケトレーの挙げる四つをハーシェルが一重引用符でくくり、その中のケトレーの文言を二重引用符で示したもの。
 
 ### ¶111　p.50
 
@@ -782,7 +784,7 @@
 > This position M. Quetelet illustrates by a reference to the Criminal Statistics of Belgium. — Prior to 1830 the official returns gave only the number of crimes *known* and *prosecuted*, but for the seven years from 1833 to 1839 they included also the number of crimes known, but which were not prosecuted because the authors were unknown. Now it was found that this latter number proceeded from year to year with even more regularity than that of crimes prosecuted. No doubt, therefore, the number of crimes altogether unknown to justice, could it have been made a matter of registry, would have presented a similar constancy. Of known crimes against person, two-thirds were regularly prosecuted, and one-third escaped, the authors being undiscovered. In the case of crimes against property the proportions were reversed, and were nearly those of one-fourth and three-fourths; the graver crimes being those most sure of detection. On the whole it would appear from these records that out of 1154 crimes annually known to justice in Belgium, only 416, or little more than one-third, formed subjects of prosecution. Assuming, then, that the number of unknown crimes is equal to that of known (this would hardly be admissible for crimes against person), the amount of prosecuted crimes in Belgium would not exceed one-sixth of those actually committed.
 
 ケトレー氏は、この立場をベルギーの犯罪統計を引いて例示している。——1830 年より前、公式の報告は、*知られ*、かつ*訴追された*犯罪の数だけを示していた。ところが 1833 年から 1839 年までの七年については、知られてはいたが、犯人が不明のため訴追されなかった犯罪の数も含めていた。すると、この後者の数は、訴追された犯罪の数よりもさらに規則正しく年々推移していることがわかった。したがって、司法にまったく知られなかった犯罪の数も、もし登録できたとすれば、同じような一定性を示しただろうことは疑いない。知られた対人犯罪のうち、三分の二はきまって訴追され、三分の一は犯人が見つからずに逃れた。財産に対する犯罪では割合が逆になり、ほぼ四分の一と四分の三であった。重い犯罪ほど確実に発覚していたのである。全体として、これらの記録からは、ベルギーで毎年司法に知られる 1154 件の犯罪のうち、訴追の対象となったのは 416 件、三分の一を少し上回るにすぎなかったようである。そこで、知られない犯罪の数が知られた犯罪の数に等しいと仮定すれば（対人犯罪についてはこの仮定はまず認められないだろうが）、ベルギーで訴追された犯罪の量は、実際に犯された犯罪の六分の一を超えないことになる。
-訳注：416/1154 は約 0.36。原文は「三分の一を少し上回る」で合う。「六分の一」は、知られた分のおよそ三分の一を、知られない分を足して倍にした分母で割った見積もり。
+訳注：416/1154 は約 0.36。原文は「三分の一を少し上回る」で合う。「六分の一」は、知られた分のおよそ三分の一を、知られない分を足して倍にした分母で割った見積もり。掲げた件数でそのまま計算すると 416/(1154×2) は約 0.18 で、六分の一（約 0.167）を少し上回り、原文の「超えない」とは厳密には合わない。
 
 ### ¶117　p.51
 
@@ -974,7 +976,7 @@
 | 48 | 1 | 1 | 1 |
 | 合計 | 5738 | 5738 | 5738 |
 
-訳注：誌面ではこの表が p.23 の下に脚注（*）として置かれている。誌面では横（行が組、列がインチ）に組まれているが、狭い画面で読めるよう、縦に組み直した。観察の 39 インチの欄は誌面で「!073」と刷られて見えるが、本文（¶9 の 1073）と合計 5738 から 1073 と読んだ（観察の行を足すと 5738 になる）。また、誌面の「M. Quetelet」の行の数を足すと 5735 で、刷られた合計 5738 と合わない。数は誌面のまま起こした。
+訳注：誌面ではこの表が p.23 の下に脚注（*）として置かれている。誌面では横（行が組、列がインチ）に組まれているが、狭い画面で読めるよう、縦に組み直した。観察の 39 インチの欄は誌面で「!073」と刷られて見えるが、本文（¶43 の 1073）と合計 5738 から 1073 と読んだ（観察の行を足すと 5738 になる）。また、誌面の「M. Quetelet」の行の数を足すと 5735 で、刷られた合計 5738 と合わない。数は誌面のまま起こした。
 
 ### 注9　p.26
 
@@ -987,7 +989,7 @@
 > Dr. Molyneux was brother to the celebrated astronomer of that name. (See Phil. Trans. vol. xv. p. 880. and vol. xxii. 487.) He gives engravings of this extraordinary bone, accompanied by one of a similar bone of ordinary size for comparison. Its dimensions are stated [p.27] as follows. Coronal suture, measured along its course from orbit to orbit, 21 in. Breadth from back to front to junction of the bones of the nose, 9·1 in.; from side to side following the convexity of the skull, 12·2 in. [N.B. Just as our last revise is going to press we are informed, on the highest authority, that this *might* have been a case of hydrocephalus, though it *could* not have been known as such to Molyneux.]
 
 モリニュー博士は、同じ名の名高い天文学者の兄弟であった（『哲学紀要』第 15 巻 880 頁、および第 22 巻 487 頁を見よ）。彼はこの並外れた骨の版画を、比較のための普通の大きさの同じ骨の版画を添えて載せている。その寸法は [p.27] 次のように記されている。冠状縫合を、眼窩から眼窩までその走りに沿って測って 21 インチ。後ろから前へ、鼻の骨の接合部までの幅 9·1 インチ。頭蓋の丸みに沿って横から横まで 12·2 インチ。〔付記。われわれの最後の校正刷りが印刷に回されようとするまさにそのとき、最も確かな筋から、これは水頭症の例であった*かもしれない*、ただしモリニューにはそうと知られることは*ありえなかった*、と知らされた。〕
-訳注：誌面では、角括弧の付記は注4 の続きとして同じ字下げで置かれている。
+訳注：誌面では、角括弧の付記はこの注の続きとして同じ字下げで置かれている。
 
 ### 注11　p.27
 
@@ -1005,7 +1007,7 @@
 
 > * The chances against throwing an ace only nine times in succession, are ten millions to one.
 
-1 の目をわずか九回続けて出すことに対する見込みは、一千万対一である。
+1 の目をわずか九回続けて出すことについてさえ、起こらない方が一千万対一で有利である。
 
 ### 注14　p.34
 
