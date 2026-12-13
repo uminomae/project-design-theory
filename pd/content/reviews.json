@@ -1518,6 +1518,13 @@
         "date": "2026-12-03",
         "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
         "version": "1.010"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.030",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "stages-screener.html": [
@@ -1601,6 +1608,15 @@
         "base_version": "1.015"
       }
     ],
+    "trust.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.011",
+        "model": "ChatGPT（GPT-6.2 Astra）"
+      }
+    ],
     "unsupported-ability-models.html": [
       {
         "kind": "ai",
@@ -1626,6 +1642,15 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.003"
+      }
+    ],
+    "weismann-significance-of-sexual-reproduction-ja.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-14",
+        "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
+        "version": "1.012",
+        "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
     "william-james-self-ja.html": [
