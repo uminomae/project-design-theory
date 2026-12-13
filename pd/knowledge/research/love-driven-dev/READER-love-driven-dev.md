@@ -2318,17 +2318,9 @@ pjdhiro は、修行を、心のシステムからバグを取ることとして
 
 </details>
 
-## AI協働の進め方
+## この読み物を書いたモデル
 
-<a id="ldd-collab"></a>この読み物は、pjdhiro と AI（Claude）の協働で書いています。pjdhiro が Claude に問いや依頼を出し、Claude が調べて答えます。分担・論文の置き方・判断のずれを集めるやり方は、このサイトの読み物に共通なので、別のページにまとめました。
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</span><span class="reader-linkcard__sub">分担・論文を視点の足場として置くこと・判断のずれを評価セットとして集めること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-collab.html</span></span>
-</a>
-</div>
-
-この読み物は、2026 年 4 月まで Claude Opus 4.x で書いていました。pjdhiro はその日本語や推論に違和感を感じていて、その頃に書いた箇所には、その違和感が残っているところもあります。
+<a id="ldd-collab"></a>この読み物は、2026 年 4 月まで Claude Opus 4.x で書いていました。pjdhiro はその日本語や推論に違和感を感じていて、その頃に書いた箇所には、その違和感が残っているところもあります。
 
 ## 出典と参照
 

@@ -2782,17 +2782,9 @@ How this year was traveled is laid out in another reader, "[A year of making the
 
 </details>
 
-## How the collaboration with AI proceeds
+## The model that wrote this reader
 
-<a id="ldd-collab"></a>This reader is written in collaboration between pjdhiro and an AI (Claude). pjdhiro puts questions and requests to Claude, and Claude researches and answers. The division of work, how papers are placed, and the way gaps in judgment are collected are shared by the readers on this site, so they are gathered on a separate page.
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="ai-collab-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The division of work, placing papers as scaffolding for viewpoints, and collecting gaps in judgment as an evaluation set.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-collab-en.html</span></span>
-</a>
-</div>
-
-Until April 2026, this reader was written with Claude Opus 4.x. pjdhiro felt something off about its Japanese and its reasoning, and some of the passages written then still carry that sense of something off.
+<a id="ldd-collab"></a>Until April 2026, this reader was written with Claude Opus 4.x. pjdhiro felt something off about its Japanese and its reasoning, and some of the passages written then still carry that sense of something off.
 
 ## Sources and references
 
