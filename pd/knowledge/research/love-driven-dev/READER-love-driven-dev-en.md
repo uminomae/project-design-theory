@@ -2784,7 +2784,7 @@ How this year was traveled is laid out in another reader, "[A year of making the
 
 ## How the collaboration with AI proceeds
 
-<a id="ldd-ai"></a>This reader is written in collaboration between pjdhiro and an AI (Claude). pjdhiro puts questions and requests to Claude, and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward. The quoted cards ("pjdhiro's question", "pjdhiro's view" and so on) are pjdhiro's words, and the rest of the body text is written by Claude.
+<a id="ldd-collab"></a>This reader is written in collaboration between pjdhiro and an AI (Claude). pjdhiro puts questions and requests to Claude, and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward. The quoted cards ("pjdhiro's question", "pjdhiro's view" and so on) are pjdhiro's words, and the rest of the body text is written by Claude.
 
 Claude sometimes makes mistakes. Even so, because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors. So that readers can check, the sources carry links to the originals.
 

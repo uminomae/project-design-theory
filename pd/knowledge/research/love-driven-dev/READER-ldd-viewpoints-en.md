@@ -118,7 +118,7 @@ Many of the four forms have until now been hard to build because the work was he
 
 Still, AI does not change what is welling up in the field. If an organization where safety is not felt brings in AI, AI might work not as a field visible to everyone but as a tool for watching over people. Following Conway's view, a system that uses AI also reflects the communication of the organization that builds it. There is also work AI is not good at. There is an experiment in which, on tasks outside the range AI is good at, the people using AI produced correct answers at a lower rate.
 
-When AI comes to work inside organizations, the communication reflected in the system also includes the exchanges between people and AI. This reader too is written through an exchange in which Claude researches and answers pjdhiro's questions (the back-matter chapter "[How the collaboration with AI proceeds](love-driven-dev-en.html#ldd-ai)").
+When AI comes to work inside organizations, the communication reflected in the system also includes the exchanges between people and AI. This reader too is written through an exchange in which Claude researches and answers pjdhiro's questions (the back-matter chapter "[How the collaboration with AI proceeds](love-driven-dev-en.html#ldd-collab)").
 
 <details><summary>In more detail: the numbers on the effect of AI assistance, and their limits</summary>
 
