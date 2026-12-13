@@ -38,14 +38,6 @@ The use is less in polishing text than in researching and coming to know things.
 
 What is sought here is less the right answer itself than clues for where to widen one's thinking. The Love-Driven Development reader puts this stance as follows: Claude sometimes makes mistakes, but because for now the aim is to let ideas spread out widely, the choice is to gather knowledge that seems related, even with some errors.
 
-The figure 60 percent appears on another page as well. On looking at how the mind protects itself, pjdhiro talks about how to take a first step with nothing to hold on to.
-
-<strong>pjdhiro's view (translated by Claude):</strong>If, with nothing to hold on to for a first step, you are going to grab it with about 60 percent accuracy, I think it is good to go by the classification of personality disorders.
-
-("[Developmental stages and psychological defense mechanisms](stages-defense.html#一歩目はパーソナリティ障害の分類で入る)", in Japanese)
-
-The subjects differ, but both have the same shape: instead of waiting for everything to be right, grasp it at about 60 percent and make that the first step. Scaffolding is for building what comes next; it is not the finished building.
-
 ## Papers as scaffolding for viewpoints, not as argument
 
 <a id="kb-papers"></a>A sounding board with AI brings back many related papers and studies. This site's readers cite a great many of them. pjdhiro says this about what they are placed there for.
@@ -62,15 +54,11 @@ So that this can be left to the reader, the sources carry links to the originals
 
 ### Cut back against the originals
 
-<a id="kb-cut"></a>AI sometimes writes frameworks with no grounding in the original sources. On this site too, in the spring of 2026, frameworks with plausible names such as "five pillars" and "a four-layer model" had been written. When Claude wrote an explanation by combining knowledge it remembered, pjdhiro said this.
+<a id="kb-cut"></a>What an AI writes is checked against whether it is in the original sources and whether you can understand it yourself, and what has no grounding is removed.
 
-<strong>pjdhiro's remark (translated by Claude):</strong>Those need to be researched from the literature.
+In the language of LLMs, a framework with no grounding in the originals is a plausible but unsupported output, what is called a hallucination. This is the work of checking it against an outside source of information, the cited sources. In information-processing terms, it is close to input validation: matching imported data against the master ledger and discarding records the ledger does not have.
 
-From here began the work of checking whether something is in the originals and whether pjdhiro can understand it, and removing frameworks without grounding ("[Cut back against the originals](love-trajectory.html#lt-cut)", in Japanese). The strength of claims is cut too. When Claude wrote, flatly, that certain numbers were "optimal", this was said.
-
-<strong>pjdhiro's remark (translated by Claude):</strong>Forcing a theory to win is embarrassing.
-
-Claims came to stop at the level of "this may be so" ("[Written in plain words, dropping what did not fit](love-trajectory.html#lt-plain)", in Japanese). The current rules for research are in this site's "[How to research and check against the originals](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md)" (in Japanese).
+On this site too, Claude once wrote frameworks with plausible names such as "five pillars" and "a four-layer model", and those with no grounding in the originals were removed ("[Cut back against the originals](love-trajectory.html#lt-cut)", in Japanese). The current rules for research are in this site's "[How to research and check against the originals](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md)" (in Japanese).
 
 ### Write down the gaps and put them into the instructions read every time
 
@@ -111,11 +99,10 @@ A reading that sets this beside how this site is made is on another page (in Jap
 - **Use it at the widening stage**: 60 percent is enough at the stage of widening one's thinking. Deciding what to adopt or drop, and whether to publish, is done on this site by pjdhiro (the absolute principles in [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md)). It is not a stance of settling the deciding stage at 60 percent too.
 - **Keep the path to the originals open**: readers can tell the missing 40 percent apart only when they can follow the sources to the originals.
 - **Have the meanings of words aligned**: in Sato 2026, for the one participant whose basic concepts of the task were not aligned with the AI's, the mirror did not work. When the conversation does not mesh, it seems necessary to align the meanings of the words first.
-- **It does not go in one leap**: in the card above, pjdhiro writes that it would be hard to make every understanding in one leap, and that it took pjdhiro many years too. Scaffolding does not become a building all at once.
 
 ## When an AI uses this page
 
-<a id="kb-ai"></a>This page's manuscript can be loaded into an AI project or agent and used as context for a sounding board. This section gathers how to use it then, in the words of the main text.
+<a id="kb-ai"></a>This page can also be given to an AI to use. For example, you might hand this page's URL or manuscript to Claude or ChatGPT and have it act as a sounding board for your research. This section lists, drawn from the main text, what the AI should keep to when it does.
 
 ### When to use it
 
@@ -131,11 +118,10 @@ A reading that sets this beside how this site is made is on another page (in Jap
 
 - Attach sources and links to the originals to answers, so they can be checked
 - Do not invent and add frameworks or names with no grounding in the originals
-- Write estimates as estimates; do not make a theory win by stating it flatly
 
 ### Keep pjdhiro's words apart from the AI's explanation
 
-- The cards "pjdhiro's view:" and "pjdhiro's remark:" are pjdhiro's own words. The other text is explanation written by Claude
+- The cards "pjdhiro's view:" are pjdhiro's own words. The other text is explanation written by Claude
 
 ## Related pages
 

@@ -13,7 +13,7 @@
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
 この文書は「AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする」のページです（随時更新中・ベータ版）。AI 壁打ちを、調べることや知ることに使う一例。AI の答えに全部の正しさを求めず、6 割当たっていれば発散思考の足場になると見て、論文も視点の足場として置く。外れた所は原典に当たって削り、判断のずれを書き留めて AI が毎回読む指示に入れる。pjdhiro のやり方を、一事例として切り取ったページ。
-  本人の言葉は「pjdhiro の見方：」「pjdhiro の指摘：」で引用。ほかの文は Claude。repo（このサイトの原稿と規約）にあるものと、そこで引いた出典だけで組んでいる。
+  本人の言葉は「pjdhiro の見方：」で引用。ほかの文は Claude。repo（このサイトの原稿と規約）にあるものと、そこで引いた出典だけで組んでいる。
   文責は Claude。
   ============================================================================
 -->
@@ -102,7 +102,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <h1>AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：調べること・知ることに、AI を使う</p>
             </header>
             <article class="reader-article prose-block">
@@ -126,7 +126,7 @@ pjdhiro は、Claude の書くことが 6 割当たっていれば、発散思�
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。引用のカードが pjdhiro の言葉で、ほかの文は Claude が書いています。このページは、このサイトの原稿と規約にあるものと、そこで引いた出典だけで組んでいます。</p>
 
-<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一事例として読む：pjdhiro の実践の一事例です。誰にでも当てはまる手順や、勧める方法として読まないでください。</li><li>一つに丸めない：6 割は、考えを広げる段の目安です。採るか落とすか・公開するかを決める段の、正しさの基準として読まないでください。</li><li>本人の言葉と Claude の説明を分ける：「pjdhiro の見方：」「pjdhiro の指摘：」のカードが本人の言葉で、ほかの文は Claude の説明です。</li><li>いつ使うか・何を返すかは、巻末の節「<a href="#kb-ai">AI がこのページを使うとき</a>」にあります。</li></ul></details>
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一事例として読む：pjdhiro の実践の一事例です。誰にでも当てはまる手順や、勧める方法として読まないでください。</li><li>一つに丸めない：6 割は、考えを広げる段の目安です。採るか落とすか・公開するかを決める段の、正しさの基準として読まないでください。</li><li>本人の言葉と Claude の説明を分ける：「pjdhiro の見方：」のカードが本人の言葉で、ほかの文は Claude の説明です。</li><li>いつ使うか・何を返すかは、巻末の節「<a href="#kb-ai">AI がこのページを使うとき</a>」にあります。</li></ul></details>
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="このページでいう-ai-壁打ち"><summary><h2 class="sec-h2">このページでいう AI 壁打ち</h2></summary><div class="secbody">
 <p><a id="kb-what"></a>このページでは、AI に問いを投げ、返ってきた答えを受けて次の問いを投げる、そのくり返しで自分の考えを確かめたり広げたりすることを、AI 壁打ちと呼びます。</p>
@@ -139,12 +139,6 @@ pjdhiro は、Claude の書くことが 6 割当たっていれば、発散思�
 </blockquote>
 <p>（「<a href="love-driven-dev.html#ldd-collab">AI協働の進め方</a>」）</p>
 <p>ここで求めているのは、正しい答えそのものより、考えを広げる先の手がかりです。Love駆動開発の読み物は、この構えを、Claude は間違えることがあるが、今は考えを広く発散させたいので、多少の誤りがあっても関連しそうな知識を集める方を選んでいる、と書いています。</p>
-<p>6 割という数は、別のページにも出てきます。人の心の守りの動きを見るとき、手がかりの無い一歩目をどう踏むかについて、pjdhiro は次のように話しています。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>一歩目に何のとっかかりもない中で、6 割くらいの精度で鷲掴みするなら、パーソナリティ障害の分類でいくのが良いと思っています。</p>
-</blockquote>
-<p>（「<a href="stages-defense.html#一歩目はパーソナリティ障害の分類で入る">自我の発達段階と心理的防衛機制</a>」）</p>
-<p>題材は違いますが、どちらも、全部の正しさがそろうのを待たずに、6 割くらいでつかんで一歩目にする、という形をしています。足場は、そこから先を組むためのもので、完成した建物ではありません。</p>
 </div></details><details class="sec" id="論文は論証でなく視点の足場に置く"><summary><h2 class="sec-h2">論文は、論証でなく視点の足場に置く</h2></summary><div class="secbody">
 <p><a id="kb-papers"></a>AI と壁打ちしていると、関連する論文や研究がいくつも返ってきます。このサイトの読み物は、それをたくさん引いています。何のために置いているのかを、pjdhiro は次のように言います。</p>
 <blockquote class="reader-callout reader-request">
@@ -155,15 +149,9 @@ pjdhiro は、Claude の書くことが 6 割当たっていれば、発散思�
 </div></details><details class="sec" id="外れた-4-割をどう扱うか"><summary><h2 class="sec-h2">外れた 4 割を、どう扱うか</h2></summary><div class="secbody">
 <p><a id="kb-miss"></a>6 割で足りるとしても、外れた所を放っておくわけではありません。このサイトの作り方から、扱い方を三つ切り取ります。</p>
 <h3 id="原典に当たって削る">原典に当たって削る</h3>
-<p><a id="kb-cut"></a>AI は、原典に根拠の無い体系を書くことがあります。このサイトでも、2026 年の春に「5 つの柱」「4 層モデル」のような、もっともらしい名前の付いた枠組みが書かれていました。Claude が覚えている知識を合わせて説明を書いたとき、pjdhiro はこう言いました。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の指摘：</strong>それらを文献からリサーチする必要があるのですよ</p>
-</blockquote>
-<p>ここから、原典にあるか、本人が理解できるかで確かめ、根拠の無い枠組みは外す作業が始まりました（「<a href="love-trajectory.html#lt-cut">AI が膨らませたものを、原典に当たって削った</a>」）。主張の強さも削ります。Claude がある数を「最適」と言い切って書いたときには、こう言われています。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の指摘：</strong>無理に論を勝たせる姿は恥ずかしい</p>
-</blockquote>
-<p>主張は「〜かもしれない」くらいの見立てにとどめることになりました（「<a href="love-trajectory.html#lt-plain">普通の言葉で書き、しっくりこないものを落とした</a>」）。今の調べ方の決まりは、このサイトの規約の「<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md">調べ方と原典の照合</a>」にあります。</p>
+<p><a id="kb-cut"></a>AI の書いたものは、原典にあるか、自分が理解できるかで確かめ、根拠の無いものは外します。</p>
+<p>LLM の言葉で言うと、原典に根拠の無い枠組みは、もっともらしいのに裏付けの無い出力、いわゆるハルシネーションに当たります。それを、出典という外の情報源に突き合わせて確かめる作業です。情報処理にたとえると、取り込んだデータを元の台帳と照合し、台帳に無いレコードは捨てる、入力の検証に近いものです。</p>
+<p>このサイトでも、「5 つの柱」「4 層モデル」のような、もっともらしい名前の付いた枠組みを Claude が書いていたことがあり、原典に根拠の無いものは外しました（「<a href="love-trajectory.html#lt-cut">AI が膨らませたものを、原典に当たって削った</a>」）。今の調べ方の決まりは、このサイトの規約の「<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md">調べ方と原典の照合</a>」にあります。</p>
 <h3 id="ずれを書き留め毎回読む指示に入れる">ずれを書き留め、毎回読む指示に入れる</h3>
 <p><a id="kb-eval"></a>pjdhiro は、Claude の書いたものをレビューし、pjdhiro の判断と Claude の判断がずれたところを、その理由と一緒に書き留めています。書き留めた判断は、Claude が書き始める前に毎回読む指示に入れています（「<a href="love-driven-dev.html#ldd-collab">AI協働の進め方</a>」）。</p>
 <p>LLM の言葉で言うと、人の判断を正解とした評価セット（eval）を集めていることになります。モデルを学習し直すのではなく、読ませた文脈から振る舞いを変えるので、文脈内学習（in-context learning）にあたります（Brown ら 2020）。プログラミングにたとえると、pjdhiro の判断が期待する出力を書いたテストケースで、前に直した誤りがまたくり返されていないかを見るのが回帰テストです。</p>
@@ -192,10 +180,9 @@ pjdhiro は、Claude の書くことが 6 割当たっていれば、発散思�
 <li><strong>広げる段で使う</strong>：6 割で足りるのは、考えを広げる段です。採るか落とすか、公開するかを決めるのは、このサイトでは pjdhiro です（<a href="https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md">CLAUDE.md</a> の絶対原則）。決める段まで 6 割で済ませる、という構えではありません。</li>
 <li><strong>原典へ辿れるようにしておく</strong>：外れた 4 割を読む人が見分けられるのは、出典から原典へ辿れるときです。</li>
 <li><strong>言葉の中身がそろっている</strong>：Sato 2026 では、課題の基本の概念が AI とそろっていなかった一人には、鏡の働きが起きませんでした。話が噛み合わないときは、先に言葉の中身をすり合わせる必要がありそうです（「<a href="vibe-to-code.html#vc-align">話が噛み合わないとき、先に言葉の中身をすり合わせる</a>」）。</li>
-<li><strong>一足飛びには進まない</strong>：上のカードで pjdhiro は、全ての理解を一足飛びに行うことは難しく、自分も長い年月がかかった、と書いています。足場は、一度で建物になるものではありません。</li>
 </ul>
 </div></details><details class="sec" id="ai-がこのページを使うとき"><summary><h2 class="sec-h2">AI がこのページを使うとき</h2></summary><div class="secbody">
-<p><a id="kb-ai"></a>このページの原稿は、AI のプロジェクトやエージェントに読み込ませて、壁打ちのコンテキストに使えます。この節は、そのときの使い方を、本文の言葉でまとめたものです。</p>
+<p><a id="kb-ai"></a>このページは、AI に読ませて使うこともできます。たとえば、このページの URL や原稿を Claude や ChatGPT に渡して、調べものの壁打ちの相手をさせるときです。この節は、そのとき AI に守ってほしいことを、本文から抜き出して並べたものです。</p>
 <h3 id="いつ使うか">いつ使うか</h3>
 <ul>
 <li>調べることや知ることに、AI との対話を使いたいとき</li>
@@ -210,11 +197,10 @@ pjdhiro は、Claude の書くことが 6 割当たっていれば、発散思�
 <ul>
 <li>答えには、確かめられるように出典と原典へのリンクを付けます</li>
 <li>原典に根拠の無い枠組みや名前を、作って足しません</li>
-<li>見立ては見立てと書き、言い切りで論を勝たせません</li>
 </ul>
 <h3 id="本人の言葉とai-の説明を分ける">本人の言葉と、AI の説明を分ける</h3>
 <ul>
-<li>「pjdhiro の見方：」「pjdhiro の指摘：」のカードは、本人の言葉です。ほかの文は、Claude が書いた説明です</li>
+<li>「pjdhiro の見方：」のカードは、本人の言葉です。ほかの文は、Claude が書いた説明です</li>
 </ul>
 </div></details><details class="sec" id="関連するページ"><summary><h2 class="sec-h2">関連するページ</h2></summary><div class="secbody">
 <p><a id="kb-links"></a>このページは、次のページから切り取っています。</p>
