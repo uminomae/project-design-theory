@@ -1791,13 +1791,20 @@ def link_assumption_phrases(html: str, src_name: str) -> str:
             heads[f"{kind}{n}"] = m.group(2)
     if len(heads) != 13:
         sys.exit(f"ERROR: 仮定・仮説の見出しが 13 でない（{src_name}・{len(heads)}）")
-    for hid in heads.values():
-        html = html.replace(f'<h4 id="{hid}">', f'<h4 id="{hid}" data-peek>', 1)
+    # 読んですぐ、このページが置いている仮定・仮説と分かるように、リンクに小さな札を添え、小窓の題にも同じ語を付ける（pjdhiro 2026-12-13）
+    kind_of = {"A": "このページの仮定", "H": "このページの仮説"}
+    for key, hid in heads.items():
+        m = re.search(f'<h4 id="{re.escape(hid)}">(.*?)</h4>', html, flags=re.S)
+        name = htmllib.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+        t = htmllib.escape(f"{kind_of[key[0]]}：{name}", quote=True)
+        html = html.replace(f'<h4 id="{hid}">', f'<h4 id="{hid}" data-peek data-peek-title="{t}">', 1)
 
     def link(m: re.Match) -> str:
         if m.group(1) not in heads:
             sys.exit(f"ERROR: {{{m.group(1)}:…}} の見出しが無い（{src_name}）")
-        return f'<a class="ah-ref" href="#{heads[m.group(1)]}">{m.group(2)}</a>'
+        kind = kind_of[m.group(1)[0]]
+        return (f'<a class="ah-ref" href="#{heads[m.group(1)]}">{m.group(2)}'
+                f'<span class="ah-ref__kind">{kind}</span></a>')
 
     html = re.sub(r"\{([AH]\d+):([^{}<]+)\}", link, html)
     if re.search(r"\{[AH]\d+[:}]", html):

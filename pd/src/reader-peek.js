@@ -129,7 +129,8 @@
       title = sum ? sum.textContent.replace(/^詳しく\s*[—–-]\s*/, '') : '';
       Array.prototype.forEach.call(el.children, function (c) { if (c !== sum) nodes.push(c); });
     } else {
-      title = el.textContent.trim();
+      /* 見出しの題は data-peek-title があればそれを使う（仮定・仮説の小窓に「このページの仮説」を付ける・2026-12-13） */
+      title = el.getAttribute('data-peek-title') || el.textContent.trim();
       var n = el.nextElementSibling;
       while (n && !isSubhead(n)) { nodes.push(n); n = n.nextElementSibling; }
     }

@@ -885,3 +885,11 @@ ul.cell-list li { margin: 0 0 .2em; }
 .reader-figure figcaption:has(ul) { text-align: left; }
 .reader-figure figcaption ul { margin: 0; padding-left: 1.2em; }
 .reader-figure figcaption li + li { margin-top: .2rem; }
+
+/* 本文で、このページの仮定・仮説に立つ言い方のリンクと、それに添える札（恐れから、発達段階と性格をつないでみる・2026-12-13） */
+body.reader-flow a.ah-ref { text-decoration-style: dotted; text-underline-offset: 0.2em; }
+body.reader-flow .ah-ref__kind {
+  display: inline-block; margin-left: 0.35em; padding: 0 0.5em;
+  font-size: 0.86em; line-height: 1.5; vertical-align: 0.08em; white-space: nowrap;
+  border: 1px solid currentColor; border-radius: 999px; text-decoration: none; opacity: 0.85;
+}
