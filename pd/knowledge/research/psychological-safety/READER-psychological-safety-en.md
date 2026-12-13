@@ -215,6 +215,8 @@ In Part 2, following the view of pjdhiro quoted in the overview, we look at a st
 
 As we will see in the next chapter, Schein also writes that when the anxiety of learning stays high, people can become defensive.
 
+### Reassurance that loosens defenses, and reassurance that hardens them
+
 Then, if people are psychologically safe and reassured, do good things happen?
 
 <strong>pjdhiro's view (translated by Claude):</strong>No. The reassurance and safety sought in a spirit of self-protection or opportunism can also be a state like dependence produced by psychological defense mechanisms.
@@ -331,7 +333,9 @@ We set side by side sources that have written of the absence of threat and the p
 
 Porges, of polyvagal theory, wrote in a 2022 paper that feeling safe is not the same as the removal of threat. He also writes that the usual way of thinking has assumed that removing threat makes us feel safe, and implicitly treated removing it as enough. When cues of safety are present, the social engagement system is said to be able to dampen responses to threat.
 
-Other sources have two similar sides. We arrange five pairs into the side concerned with threat and the side of cues of safety or trust. This division is one made on this page.
+### Five sources: the side of threat and the side of cues
+
+We arrange five pairs into the side concerned with threat and the side of cues of safety or trust. This division is one made on this page.
 
 <div class="tablefit cols-4">
 
@@ -347,11 +351,15 @@ Other sources have two similar sides. We arrange five pairs into the side concer
 
 The "biological" in the question quoted in the section on physical safety in the chapter on common misunderstandings can be read, following the word "lower-order needs" that comes after it, as placed on the side of Maslow's safety needs; it can also be read, as in Porges's framework, as a state of the body's autonomic nervous system. The two are different ways of cutting. In Porges's framework, feeling safe is itself written of as a state of the body.
 
+### Where does the word reptile appear?
+
 In the texts of Yamagishi that we could check, words such as reptile, brain or biology do not appear. Yamagishi's "assurance" (anshin) is a word on the side of social systems: fixing relationships, monitoring, taking collateral, and so on.
 
 The word reptile appears in the debate around polyvagal theory (see the next "More"). Cook-Greuter, too, writes of defenses by dividing them into flight, fight and freeze coming from the reptilian brain, and psychological ones such as denial, projection and rationalization.
 
-Words that come out as the same kanji when translated into Japanese point to different sides in different sources. Porges's "safety" has its weight on the side of cues; Maslow's "safety" on the side of the absence of threat. Yamagishi's "anshin" (assurance) points to the side of systems, while the everyday Japanese word "anshin" points to a settled feeling. This may be one of the reasons what psychological safety points to keeps wavering. The view of survival signals and trust signals is written about in the chapter of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-signals).
+### Words with the same kanji point to different sides in different sources
+
+Porges's "safety" has its weight on the side of cues; Maslow's "safety" on the side of the absence of threat. Yamagishi's "anshin" (assurance) points to the side of systems, while the everyday Japanese word "anshin" points to a settled feeling. This may be one of the reasons what psychological safety points to keeps wavering. The view of survival signals and trust signals is written about in the chapter of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-signals).
 
 Sources: [Porges (2022)](https://doi.org/10.3389/fnint.2022.871227) *Frontiers in Integrative Neuroscience* 16:871227 (checked in the text. p.2, pp.8–9) / [Porges (2021)](https://doi.org/10.1016/j.cpnec.2021.100069) *Comprehensive Psychoneuroendocrinology* 7:100069 (checked in the text. §5) / [Terai, Morita & Yamagishi (2003)](https://doi.org/10.14966/jssp.KJ00004224827) 「信頼と継続的関係における安心」 [Assurance in trust and continuing relationships; title translated by Claude] *Japanese Journal of Social Psychology* 18(3):172–179, in Japanese (checked in the text. Definitions p.173; distinction p.177) / [Maslow (1943)](https://doi.org/10.1037/h0054346) *Psychological Review* 50(4):370–396 (checked in the text. pp.377, 379, 386, 388–389) / [Edmondson (1999)](https://doi.org/10.2307/2666999) p.354 / [Schein (1995)](https://hdl.handle.net/1721.1/2581) pp.5–7 / [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf) p.9
 
@@ -517,17 +525,23 @@ So far we have looked at why measures tend to miss the mark, one misunderstandin
 
 pjdhiro's view of metacognition and stages of development also appears in the section of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-use-3) on how far theories and common sense work. The stability felt beyond metacognition is also written about [on the same page](love-driven-dev-en.html#ldd-love-umbilical). How metacognition and meditation relate to stages of development has not yet been checked against sources on this page.
 
-There is also an argument that tried to bring attention to one's own reactions into a group's conversation. In 1991 Bohm and colleagues wrote a proposal for dialogue. What is placed at the core of dialogue is the suspension of thoughts, impulses and judgments. Suspension is said to be neither repressing reactions nor postponing them. It is bringing reactions, feelings and opinions out where they can be seen, within oneself and by others, and continuing to attend to them. They write that the movement of thought then slows down, and the structure of what we do automatically comes into view.
+### Attending to one's own reactions in a group's conversation
+
+In 1991 Bohm and colleagues wrote a proposal for dialogue. What is placed at the core of dialogue is the suspension of thoughts, impulses and judgments. Suspension is said to be neither repressing reactions nor postponing them. It is bringing reactions, feelings and opinions out where they can be seen, within oneself and by others, and continuing to attend to them. They write that the movement of thought then slows down, and the structure of what we do automatically comes into view.
 
 Bohm and colleagues also touch on the difficulty of holding dialogue in existing organizations. In an organization, they write, there may be a fear of voicing thoughts that could be seen as criticism of those above or of the culture's norms. So dialogue in an organization would begin by exploring the suspicion and fear that taking part arouses. They do not use the term psychological safety. Suspension runs in the opposite direction from a defense that keeps one from feeling anxiety, and in asking us to notice our reactions it can be read as close to the view of metacognition above (Claude's reading).
 
 Sources: Bohm, Factor & Garrett (1991). *Dialogue — A Proposal* (checked in the text of a [copy](https://www.capacitie.org/content/dialogue/DialogueProposal.pdf) whose non-commercial distribution the authors permitted. Suspension: section "How to start a Dialogue"; fear in organizations: section "Dialogue in Existing Organizations")
 
-There is also an argument that tried to make development part of the daily systems of the organization. In a 2016 book, the developmental psychologists Kegan, Lahey and colleagues wrote that in ordinary organizations many people are doing a "second job" that nobody pays them for: covering weaknesses, managing how they appear to others, hiding inadequacies, uncertainties and limitations. They also write that people are built to protect themselves, but equally built to grow psychologically.
+### Making development part of the organization's daily systems
+
+In a 2016 book, the developmental psychologists Kegan, Lahey and colleagues wrote that in ordinary organizations many people are doing a "second job" that nobody pays them for: covering weaknesses, managing how they appear to others, hiding inadequacies, uncertainties and limitations. They also write that people are built to protect themselves, but equally built to grow psychologically.
 
 The authors saw the three organizations taken up in the book as having created cultures that are safe enough and demanding enough, where everyone has stopped hiding, and called them Deliberately Developmental Organizations (DDOs). Theories of adult development are said to show the mechanisms by which, under such organizational practices, people bring to light, face, and move beyond the assumptions that bind them and their defensive routines. In placing safety and demand as a pair, this can be read as running in a different direction from the reading in Part 4, being kind, with no rigor (Claude's reading).
 
 Sources: Kegan, Lahey, Fleming, Miller & Helsing (2016). *An Everyone Culture: Becoming a Deliberately Developmental Organization*. Harvard Business Review Press (checked in the text of the [introduction](https://developmentaledge.com/wp-content/uploads/2026/06/An-Everyone-Culture-Introduction-Chapter.pdf) placed on the site of The Developmental Edge, of which co-author Fleming is a co-founder. The second job p.1; protecting and growing p.2; DDO pp.3–4)
+
+### Balancing safety with discipline and accountability
 
 The military paper seen in Part 4's section "That higher is better and it is needed everywhere" concluded that psychological safety should be raised while being balanced with discipline and accountability. Taking up this balance, pjdhiro sees it as follows.
 
