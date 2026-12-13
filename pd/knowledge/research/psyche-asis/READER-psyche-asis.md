@@ -71,18 +71,18 @@ pjdhiro は、止観を三つのものにたとえています。<!--出どこ�
 
 - 「忍の本は正心」と書く。術そのものは末で、本は心のほう
 - 正心とは、仁義忠信を守ること。忍の術を、私欲のために使わない
-- 私欲が薄れていくと、道の心（道心）が、雲の晴れた月のように現れる。そのとき心は明らかになる
+- 私欲が薄れていくと、道の心（道心）が、雲の晴れた月のように、明らかに現れる
 
 （<a href="https://www.digital.archives.go.jp/item/4465135">正心の巻の写本の画像</a>）
 
 仁義忠信は、儒学の語です。一般には、次のように読まれています。
 
 - **仁**：人の心。人の苦しみを見過ごせない心が、仁の芽
-- **義**：人の路。不正を恥じる心が、義の芽
+- **義**：人の路。自分の不善を恥じ、人の不善を憎む心が、義の芽
 - **忠**：己を尽くすこと
 - **信**：実をもってすること。偽らないこと
 
-（仁と義の「人の心」「人の路」は<a href="https://ctext.org/mengzi/gaozi-i">『孟子』告子上</a>、「芽」（端）は<a href="https://ctext.org/mengzi/gong-sun-chou-i">『孟子』公孫丑上</a>、忠と信は朱子の<a href="https://zh.wikisource.org/wiki/論語集註_(四庫全書本)/卷01">『論語集註』学而</a>の注）
+（仁と義の「人の心」「人の路」は<a href="https://ctext.org/mengzi/gaozi-i">『孟子』告子上</a>、「芽」（端）は<a href="https://ctext.org/mengzi/gong-sun-chou-i">『孟子』公孫丑上</a>、義の芽の羞悪の読みは朱子の<a href="https://www.chineseclassic.com/13jing/montzu/monzu03.htm">『孟子集注』公孫丑上</a>の注、忠と信は朱子の<a href="https://zh.wikisource.org/wiki/論語集註_(四庫全書本)/卷01">『論語集註』学而</a>の注）
 
 <strong>pjdhiro の見方：</strong>仁は思いやり、義は道徳・規範のことだと思います。そこだけでも十分そうですが、さらに忠信がつくのは、利己的で世俗的な欲を離れて、自分の命や我が子のような、本当に大切な物事に尽くしたいという、諦念や受容の状態が必要なのだと思います。<!--出どころ:発言 2026-12-11-->
 
@@ -99,11 +99,11 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 - まず、自分が感じていること、思ったことを指さすように観る
 - その上で、起きていることを、知的に、記号・情報・知識として扱う
 
-メタ認知は、自分の心の動きを、外から眺めるように対象として捉える力です。[どこまで捉えられるかは、発達の段階で違う](self-stage-circle.html)、と pjdhiro は見ています。自分の感情を指さすにも、ある程度この力が要ります。この力は止観で鍛えられ、止観で静めた心の中で、自分の心の動きに気づけるようになります。<!--出どころ:decisions 2026-12-11-->
+ここでいうメタ認知は、自分の心の動きを、外から眺めるように対象として捉える力です。[どこまで捉えられるかは、発達の段階で違う](self-stage-circle.html)、と pjdhiro は見ています。自分の感情を指さすにも、ある程度この力が要ります。この力は止観で鍛えられ、止観で静めた心の中で、自分の心の動きに気づけるようになる、とも pjdhiro は見ています。<!--出どころ:decisions 2026-12-11-->
 
 <details><summary>臨床では — 脱中心化</summary>
 
-認知行動療法とマインドフルネスの研究は、自分の考えや感じを少し外から見る位置へ移る力を、脱中心化と呼びます。気づく・自分と同じものと見なさなくなる・振り回されにくくなる、の三つの過程に分けられています。
+認知行動療法とマインドフルネスの研究は、自分の考えや感じを少し外から見る位置へ移る力を、脱中心化と呼びます。バーンスタインらは、これを、気づく・自分と同じものと見なさなくなる・考えの内容に反応しすぎなくなる、の三つの過程に分けるモデルを提案しています。
 
 このページでは、見る自分と、見られる考えや感じを分ける所を重ねて見ています。同じものではありません。
 
@@ -113,7 +113,7 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 
 <details><summary>臨床では — メンタライジング</summary>
 
-ベイトマンとフォナギーは、メンタライジングを、自分と人を、心の状態から理解していく営みと書いています。この力は、早い時期の人との関係の質に根ざして育ちます。境界性パーソナリティ障害では、強い苦しさの中で、とくに人との関わりの場面で、この力が消えたように見えやすい、とされます。
+ベイトマンとフォナギーは、メンタライジングを、自分と人を、心の状態から理解していく営みと書いています。二人は、この力が、早い時期の人との関係の質に根ざして育つ、と考えています。境界性パーソナリティ障害では、この力が人との関わりの中で揺らぎやすく、強い苦しさの中、とくに人を失う、または失いそうだという苦しさの中で、消えたように見えやすい、とされます。
 
 このページでは、自己の対象化の力が育ちで違い、強い苦しさの中で働きにくくなる所を重ねて見ています。同じものではありません。
 
@@ -123,7 +123,7 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 </a>
 </div>
 
-出典：[Bateman & Fonagy (2010)](https://doi.org/10.1002/j.2051-5545.2010.tb00255.x) "Mentalization based treatment for borderline personality disorder", *World Psychiatry* 9(1):11–15（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2816926/)で確認。p.11、節「What is mentalization?」と「Mentalization based treatment」）
+出典：[Bateman & Fonagy (2010)](https://doi.org/10.1002/j.2051-5545.2010.tb00255.x) "Mentalization based treatment for borderline personality disorder", *World Psychiatry* 9(1):11–15（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC2816926/)で確認。pp.11–12、節「What is mentalization?」と「Mentalization based treatment」）
 
 </details>
 
@@ -171,17 +171,17 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 
 <strong>pjdhiro の見方：</strong>溶け込むは、まさにこれだと思います。好むは、<a href="falling.html">Falling</a> に近いもの。心の底は、無意識の固着のようなものです。<!--出どころ:発言 2026-12-11-->
 
-相手の心の油断から入ること（<a href="ninja-mind.html#nm-shoninki-ten-23l">『正忍記』の条</a>）や、化けて交わるときに心を温和に持つこと（<a href="ninja-mind.html#nm-ninpiden-26r">『忍秘伝』の条</a>）の原文（翻字）は、「忍術の伝書に書かれた、心の持ち方」に並べています。
+相手の心の油断から入ること（<a href="ninja-mind.html#nm-shoninki-ten-23l">『正忍記』の条</a>）や、化けて商工の人に交わるときに心を温和に持つこと（<a href="ninja-mind.html#nm-ninpiden-26r">『忍秘伝』の条</a>）の原文（翻字）は、「忍術の伝書に書かれた、心の持ち方」に並べています。
 
 </details>
 
 <details><summary>臨床では — 共感の「かのように」</summary>
 
-心理療法家のロジャーズは、共感を、相手の内側の世界を自分のもののように感じながら、「かのように」を決して失わないこと、と書きました（1957 年）。神経科学のデセティとジャクソンも、相手と重なって感じながら、重なっていることに気づいている働きを、共感の成分に挙げています（2004 年）。
+心理療法家のロジャーズは、共感を、相手の内側の世界を自分のもののように感じながら、「かのように」を決して失わないこと、と書きました（1957 年）。神経科学のデセティとジャクソンも、相手と感情を分かち合うことと、一時的に相手と重なっても、自分と相手を取り違えないことを、共感の成分に挙げています（2004 年）。
 
 ロジャーズは、感じている最中にも、自分と相手の区別を保つことを大事にしました。pjdhiro のやり方でも、感じながら分けていることがあり、あとで振り返って分けることもあります。二つは同時に進みます。このページでは、簡単のために、溶け込むことと分けて見ることを、順に書いています。重ねて見ているのは、自分の感じと相手の感じを分けて扱う所です。<!--出どころ:発言 2026-12-11-->
 
-出典：[Rogers (1957)](https://doi.org/10.1037/h0045357) "The necessary and sufficient conditions of therapeutic personality change", *Journal of Consulting Psychology* 21(2):95–103（2007 年の再録を打ち直した、授業の頁に置かれていた写しで読んだ。[Wayback の記録](https://web.archive.org/web/20160129172525/http://www.shoreline.edu/dchris/psych236/Documents/Rogers.pdf)、元は Shoreline Community College の授業の頁。写しの p.4）／[Decety & Jackson (2004)](https://doi.org/10.1177/1534582304267187) "The functional architecture of human empathy", *Behavioral and Cognitive Neuroscience Reviews* 3(2):71–100（デセティのシカゴ大学の頁にあった誌面の版の [Wayback の記録](https://web.archive.org/web/20060517100302/http://home.uchicago.edu:80/~decety/publications/Decety_BCNR_2004.pdf)で本文を確認。p.74）
+出典：[Rogers (1957)](https://doi.org/10.1037/h0045357) "The necessary and sufficient conditions of therapeutic personality change", *Journal of Consulting Psychology* 21(2):95–103（2007 年の再録を打ち直した、授業の頁に置かれていた写しで読んだ。[Wayback の記録](https://web.archive.org/web/20160129172525/http://www.shoreline.edu/dchris/psych236/Documents/Rogers.pdf)、元は Shoreline Community College の授業の頁。写しの p.4）／[Decety & Jackson (2004)](https://doi.org/10.1177/1534582304267187) "The functional architecture of human empathy", *Behavioral and Cognitive Neuroscience Reviews* 3(2):71–100（デセティのシカゴ大学の頁にあった誌面の版の [Wayback の記録](https://web.archive.org/web/20060517100302/http://home.uchicago.edu:80/~decety/publications/Decety_BCNR_2004.pdf)で本文を確認。pp.74–75）
 
 </details>
 
@@ -201,7 +201,7 @@ pjdhiro は、この分析の土台を、メタ認知に置いています。<!-
 <aside id="pa-listen-2" class="reader-listening glow-card" aria-labelledby="pa-listen-2-title">
   <h3 id="pa-listen-2-title" class="reader-listening__title">あわせて聴きたい</h3>
   <p>心にふれる魔法</p>
-  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/5hdV3SdDnisJEd7rEhUZyD" title="Spotifyで聴く 北川理恵「Touch!!」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/5hdV3SdDnisJEd7rEhUZyD" title="Spotifyで聴く 北川理恵「ヒーリングっど♥プリキュア Touch!!」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
 </aside>
 
 ## pjdhiro は、出来事を、性格と発達に照らし合わせる — エニアグラムを軸に
