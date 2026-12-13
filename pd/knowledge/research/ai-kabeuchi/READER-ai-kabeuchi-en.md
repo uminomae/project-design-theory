@@ -139,6 +139,14 @@ A reading that sets this beside how this site is made is on another page (in Jap
 </a>
 </div>
 
+Other articles on ways of collaborating with AI are listed on the guide page.
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html?cat=ai-kabeuchi">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI</span><span class="reader-linkcard__sub">Articles on using AI as a sounding board and more, to research and to come to know things. Filter them by category, search them, and sort them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
+</a>
+</div>
+
 ## Sources
 
 <a id="kb-refs"></a>

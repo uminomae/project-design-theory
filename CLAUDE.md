@@ -59,6 +59,8 @@
 | 読み物の部・章・節を立てる・組み直す、目次を触る、やり方の紹介のページ（Love駆動開発・心の現状分析手法）を作る・直す | `docs/rules/structure.md`：部・束・章・節・小節・畳みの使い分けと、目次に節を出す長い章の物差し、開くか閉じるかの置き場（2026-12-07）。やり方の紹介のページの「LLM への申し送り事項」の畳みの決まり（2026-12-13） |
 | 検索の入口（HOME・Love駆動開発・概論・創造とは）の題・説明・機械向けの写し・見出しを触る、入口を足す | `docs/seo-pages.md`：HOME の水準の物差しと、ページごとに満たしているかの表。直したら同じ作業で表を直す（pjdhiro 2026-12-03） |
 | HOME を作る・直す | `pd/index.html` の `<head>` のコメント「HOME の組み立ての決まり」が正本：部品（章題・ガイド文・リンクのカード・棚・頭の部品・右下の top・目次）ごとの受け持ち。HOME を開けば必ず目に入る所に置き、ここには写さない（pjdhiro 2026-11-30） |
+| 検索に出すページを公開した・Google Search Console を触る | `docs/tools/search-console.md`：Claude が pjdhiro の Chrome で URL 検査を回し、インデックス登録をリクエストしてよい。サインインと設定の変更は pjdhiro がする（2026-12-13） |
+| note の下書きを作る | `docs/tools/note-draft.md`：Claude が pjdhiro の Chrome で note に下書きを作り保存してよい。公開・サインイン・設定は pjdhiro がする。中身は公開している材料だけ（2026-12-13） |
 | 司令塔のセッションの始め・「付箋帳」「違和感帳」と言われた | `docs/tools/fusen-cho.md`：手元の指示を付箋のように置く帳面（アーティファクト）の読み方・返事の書き方・しまい方。2026-11-17 に違和感帳（`docs/tools/iwakan-cho.md`・読むだけで残す）から移った |
 
 新しい指摘を受けたら、同じセッションで stance.md か corrections.md（正本）に足し、芯は commit のときに pre-commit が作り直す（手で回すなら `python3 -I scripts/rules-core.py`。食い違いは check.sh が止める）。足すときは、まず既にある行に溶かせるかを見る。正本の行には、日付・番号と、決めた見方や決まりを一般にした一行だけを書く。発言の原文と場面は写さない。読みに迷ったときのために原文を残すなら、本体の checkout の手元の `dialogues/rules-history/`（git に入らない。2026-11-28 に `stance-history.md`・`corrections-history.md` をここへ移した）の同じ節に足す。ページや Issue ごとの判定は decisions.md に、見方として一般化できる一行だけを stance.md に書く。代表例（corrections-examples.md）は型ごとに一、二件に保ち、足すなら入れ替える。

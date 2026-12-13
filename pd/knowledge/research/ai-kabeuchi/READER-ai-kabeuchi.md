@@ -139,6 +139,14 @@ LLM の言葉で言うと、人の判断を正解とした評価セット（eval
 </a>
 </div>
 
+AI 協働のやり方を書いたほかの記事は、ガイドのページに並べています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="shelf-ai-collab.html?cat=ai-kabeuchi">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働のやり方</span><span class="reader-linkcard__sub">AI 壁打ちほか、調べること・知ることに AI を使う記事の一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
+</a>
+</div>
+
 ## 出典
 
 <a id="kb-refs"></a>
