@@ -2,7 +2,7 @@
 # 公開ページの点検（.claude/skills/public-page-review/SKILL.md）を通したかの印。
 #
 #   bash scripts/public-page-review.sh          commit しようとしている公開ページと、見る節を出す
-#   bash scripts/public-page-review.sh --done   表を通したあとに走らせ、今の index に印を置く
+#   bash scripts/public-page-review.sh --done   表を通したあとに走らせ、今の index に印を置く（同じ index で check.sh が通っていること）
 #
 # .githooks/pre-commit が、公開ページを含む commit を、今の index と同じ印が無ければ止める。
 # 印は worktree ごと（git rev-parse --git-dir の下）で、中身は index の tree の番号と置いた時刻。
@@ -41,6 +41,21 @@ fi
 
 if [ "$mode" = done ]; then
   tree="$(git write-tree)" || exit 1
+  # check.sh が、この index のまま通っていることを求める（pjdhiro 2026-12-14・corrections-k.md K1）
+  check_stamp="$gitdir/CHECK_PASSED"
+  if [ ! -f "$check_stamp" ]; then
+    echo "止めた：この index で bash scripts/check.sh が通った印が無い。git add のあとに check.sh を回し、通ってから --done を走らせる。" >&2
+    exit 1
+  fi
+  read -r passed_tree passed_at < "$check_stamp"
+  if [ "$passed_tree" != "$tree" ]; then
+    echo "止めた：check.sh が通ったあとに、index の中身が変わった（通った：${passed_tree:0:7}・今：${tree:0:7}）。もう一度 check.sh を回す。" >&2
+    exit 1
+  fi
+  if [ $(( $(date +%s) - passed_at )) -gt 3600 ]; then
+    echo "止めた：check.sh が通ってから 60 分を超えた。もう一度 check.sh を回す。" >&2
+    exit 1
+  fi
   echo "$tree $(date +%s)" > "$stamp"
   echo "印を置いた（index ${tree:0:7}）。このまま commit できる。git add で中身を変えたら、もう一度通す。"
   exit 0

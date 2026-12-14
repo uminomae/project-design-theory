@@ -114,7 +114,7 @@ This document is the English edition of "An AI Sounding Board for Research — T
 <!--English edition of READER-ai-kabeuchi.md, translated by Claude (2026-12-13; rebuilt around the blind men and the elephant on 2026-12-14). The quoted cards reuse the English already published on love-driven-dev-en.html where it exists; the others are translated by Claude and marked so. Factor analysis is a figure for insight; do not let it read as a computation.-->
 
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">In short</span>
-<p>An AI's answers cannot be checked one by one. Why can they still be used for research? This page cuts out, from how pjdhiro has been building this site, one example of using an AI sounding board to research. In Japanese this is called AI kabeuchi, hitting a ball against a wall.</p>
+<p>An AI's answers cannot be checked one by one. Why can they still be used for research? This page cuts out, from how pjdhiro has been building this site, one example of using an AI sounding board to research. In Japanese this is called AI kabeuchi, hitting a ball against a wall. It also offers a way to take things when you want a 100 percent correct answer from AI.</p>
 <p>At its core is the stance of the blind men and the elephant (blind men touch different parts of an elephant and each says it is a different thing). Each AI answer and each theory is only one side, but layered together they show a shape that no single side states directly.</p>
 </div>
 
@@ -156,6 +156,27 @@ When you cannot check an AI's answers one by one, how can you use an AI sounding
 <p>pjdhiro puts questions and requests to Claude (Anthropic's AI), and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward ("<a href="ai-collab-en.html">How the collaboration with AI proceeds</a>").</p>
 </details>
 
+</div></details><details class="sec" id="when-you-want-a-100-percent-correct-answer-from-ai" open><summary><h2 class="sec-h2">When you want a 100 percent correct answer from AI</h2></summary><div class="secbody">
+
+
+<p><a id="kb-hundred"></a>Ask an AI a question, and a neat answer comes back at once. Can that answer be taken as correct just as it is?</p>
+<h3 id="an-ai-can-answer-plausibly-even-when-it-does-not-know">An AI can answer plausibly even when it does not know</h3>
+<p><a id="kb-plausible"></a>The companies that make AI also write in their help pages that AI makes mistakes. Anthropic's help says that Claude can write things that might look correct but are very mistaken. It also says not to rely on Claude as a single source of truth. OpenAI's help says that ChatGPT might sound confident even when it is wrong. It also says that confidence is not a sign of reliability.</p>
+<p>Why does it make mistakes? A paper by researchers at OpenAI and elsewhere (Kalai et al. 2025) likens language models to students facing hard exam questions. Its argument is that, under the way models are trained and evaluated, guessing with a plausible answer scores higher than saying "I don't know." It also says that such bluffs are often overconfident and specific.</p>
+<p>The same paper also says that a model which gives no plausible falsehoods could easily be built. It would answer only a fixed set of questions and say "I don't know" to everything else.</p>
+<h3 id="feeling-settled-does-not-always-mean-the-problem-is-solved">Feeling settled does not always mean the problem is solved</h3>
+<p><a id="kb-closure"></a>Staying without an answer is unsettling. In psychology, the desire for a firm answer to a problem, together with a dislike of ambiguity, is called the need for cognitive closure (Suzuki and Sakurai 2003).</p>
+<p>This need is described as having two tendencies (Roets and Van Hiel 2011). One is to seize an answer quickly, and the other is to keep holding an answer once it has been seized. Both are said to work to avoid the discomfort of having no answer. People differ in how strong the need is, and it can also rise for a while in situations such as time pressure.</p>
+<p>A study of learning with AI has a result that overlaps with this. Bastani et al. 2025 had about 1,000 high school students in Turkey use AI in math practice. Students who practiced with the plain AI often used it by asking for answers and copying them. Their practice scores went up, but on the exam taken without AI, they scored 17 percent lower than students who never had AI.</p>
+<p>Even so, the students did not perceive that they had done worse or learned less. With a tutor AI built not to give answers away, this drop largely disappeared (a table that sets this beside other studies is in "<a href="comprehension-debt.html#cd-ai-evidence">Is the comprehension debt piled up since long ago settled by AI?</a>", in Japanese).</p>
+<p>This paragraph is Claude's reading. A confident, specific answer may satisfy the wish to seize an answer quickly, before the problem is solved. Taking the feeling of being settled for having solved the problem may stop you short of checking what missed.</p>
+<p>The tendency to accept an AI's answer without checking it is also looked at in the concept page "<a href="cognitive-surrender.html">What is cognitive surrender</a>" (under construction, in Japanese).</p>
+<h3 id="how-to-take-it-that-ai-makes-mistakes">How to take it that AI makes mistakes</h3>
+<p><a id="kb-accept"></a>So how should the fact that AI makes mistakes be taken? pjdhiro sees it this way.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong>I have given up on AI not making mistakes, and I am thinking about how to make use of them. That is no different from how it is between people, or in the age of the internet and social media.</p>
+</blockquote>
+<p>Answers heard from people, and answers read on the internet or social media, can also miss. This page takes an AI's answers, like those, as one side of the elephant. No decision rests on one answer; several sides are layered to tell where something misses. How to layer them is in the next chapter, and how to handle what misses is in "<a href="#kb-miss">What to do with what misses</a>".</p>
 </div></details><details class="sec" id="line-up-every-theory-as-one-side-of-the-elephant" open><summary><h2 class="sec-h2">Line up every theory as one side of the elephant</h2></summary><div class="secbody">
 
 
@@ -304,6 +325,7 @@ When you cannot check an AI's answers one by one, how can you use an AI sounding
 <ul>
 <li>Attach sources and links to the originals to answers, so they can be checked</li>
 <li>Do not invent and add frameworks or names with no grounding in the originals</li>
+<li>Where something cannot be checked, say that it cannot be checked. Do not fill it with a confident guess</li>
 </ul>
 <h3 id="keep-pjdhiros-words-apart-from-the-ais-explanation">Keep pjdhiro's words apart from the AI's explanation</h3>
 <ul>
@@ -344,6 +366,12 @@ When you cannot check an AI's answers one by one, how can you use an AI sounding
 <details class="acc"><summary>Sources</summary>
 
 <ul>
+<li>Anthropic. Claude is providing incorrect or misleading responses. What's going on? Claude Help Center (<a href="https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on">text in English</a>; <a href="https://support.claude.com/ja/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on">text in Japanese</a>; text checked on 2026-12-14: "Claude can write things that might look correct but are very mistaken", "Users should not rely on Claude as a singular source of truth")</li>
+<li>OpenAI. Does ChatGPT tell the truth? OpenAI Help Center (<a href="https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth">text</a>; text checked on 2026-12-14: "Sometimes, it might sound confident—even when it’s wrong", "Confidence isn’t reliability")</li>
+<li>Kalai, A. T., Nachum, O., Vempala, S. S., &amp; Zhang, E. (2025). Why Language Models Hallucinate. <a href="https://arxiv.org/abs/2509.04664">arXiv:2509.04664</a> (text checked in version 1: the abstract's "Like students facing hard exam questions, large language models sometimes guess when uncertain, producing plausible yet incorrect statements instead of admitting uncertainty", p.4's "Bluffs are often overconfident and specific", p.8's "a non-hallucinating model could be easily created, using a question-answer database and a calculator, which answers a fixed set of questions … and otherwise outputs IDK")</li>
+<li>Suzuki, K., &amp; Sakurai, S. (2003). The construction, reliability and validity of a Japanese Need for Closure Scale. The Japanese Journal of Psychology, 74(3), 270–275, in Japanese (<a href="https://doi.org/10.4992/jjpsy.74.270">DOI</a>; <a href="https://www.jstage.jst.go.jp/article/jjpsy1926/74/3/74_3_270/_pdf">full text on J-STAGE</a>; the definition on p.270, translated by Claude: "the desire for a firm answer to a problem, and a dislike of ambiguity")</li>
+<li>Roets, A., &amp; Van Hiel, A. (2011). Item selection and validation of a brief, 15-item version of the Need for Closure Scale. Personality and Individual Differences, 50(1), 90–94 (<a href="https://doi.org/10.1016/j.paid.2010.09.004">DOI</a>; text checked in the <a href="https://web.archive.org/web/20170922094220/https://biblio.ugent.be/publication/1255265/file/6753166.pdf">Wayback Machine copy</a> of the author's version held in Ghent University's repository: p.4's "the urgency tendency refers to the inclination to ‘seize’ on closure quickly whereas the permanence tendency refers to the desire to maintain or ‘freeze’ on closure. Both tendencies serve to avoid the aversive lack of closure", "NFC may be temporarily increased by situational manipulations (e.g., noise or time pressure)")</li>
+<li>Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., &amp; Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122 (<a href="https://doi.org/10.1073/pnas.2422633122">DOI</a>; text checked in the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/">full text on PMC</a>: "students often use GPT Base as a “crutch” by asking for and copying solutions", "students actually perform worse than those who never had access (17% reduction in grades for GPT Base)", "they did not perceive that they performed worse or learned less")</li>
 <li>Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv (<a href="https://doi.org/10.51094/jxiv.5731">DOI</a>; pages and checking in "<a href="vibe-to-code.html#vc-paper">pjdhiro's way, set beside Vibe to Code</a>", in Japanese)</li>
 </ul>
 </details>

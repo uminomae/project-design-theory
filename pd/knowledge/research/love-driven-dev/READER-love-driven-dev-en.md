@@ -816,6 +816,15 @@ Of the examples on the enfolding side, pjdhiro says this about what not-knowing 
 
 🚧 Under construction: the theories of Hayao Kawai and the Jungians will be written after reading and checking the full text of the sources.
 
+A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you, by layering the side that observes one's own mind as an object with the side that merges with the other person, is gathered in "A Method for Analyzing the Current State of the Mind".
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+</a>
+</div>
+
 <details><summary>Sources</summary>
 
 <!--REF:Psychology-->
@@ -2147,6 +2156,15 @@ Sources: Whitehead (1925) *[Science and the Modern World](https://www.gutenberg.
 
 </details>
 
+A case of pjdhiro's way of layering several ways of seeing when analyzing the present state of a person's mind is gathered in "A Method for Analyzing the Current State of the Mind".
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+</a>
+</div>
+
 ### <span class="toc-sec"></span>What else changes?
 
 <details><summary>More — others: understanding the conditions of application</summary>
@@ -2534,7 +2552,18 @@ Finance and accounting are tools that measure value with the yardstick of money.
 
 🚧 Under construction: cases and images that support this fourth situation will be added. What this view brings in each situation, and how it differs from the effective situations lined up in the Part 1 table, will also be written.
 
-### Overlap with the skills needed from now on
+### In communication
+
+<a id="ldd-communication"></a>As for communication, pjdhiro sees the way of seeing the present state of one's own mind or of the person in front of you as Love-driven communication. A case of it is gathered in "A Method for Analyzing the Current State of the Mind".<!--出どころ:付箋 i20261212040447hpy-->
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+</a>
+</div>
+
+### Overlap with the skills needed from now on (World Economic Forum)
 
 <a id="ldd-skills2030"></a>The World Economic Forum, in its report *[Future of Jobs Report 2027](https://www.weforum.org/publications/the-future-of-jobs-report-2027/)* (December 2026), showed the skills that will be core in 2032, from a survey of employers around the world: skills that many employers already consider core today, and that many employers also expect to be used more by 2032. The skills the report's text names in this section are AI literacy; AI, automation and data application; agility, flexibility and resilience; creative thinking; analytical and systems thinking; leadership and social influence; collaboration; and curiosity and lifelong learning. Positioned closer to the centre of the section are cybersecurity and networks; quality and risk management; talent management; business ethics and governance; motivation and self-awareness; and active listening and empathy.
 
@@ -2555,7 +2584,7 @@ Of the skills in this section of the 2027 report, the six whose topics overlap w
 
 In its survey of employers (Future of Jobs Survey 2026), the report asked two things about 34 skills. One is whether the employer considers the skill core in 2027. The other is whether the use of the skill will increase, decrease or stay the same by 2032. Figure 3.13, "Core skills in 2032", takes the share for the former on the horizontal axis, and on the vertical axis the share answering "increase" minus the share answering "decrease". The upper-right section, where both are higher than the median of all the skills, is "Core skills 2032". The size of each dot is the share, among the employers who named the skill as core, who answered that it is difficult to hire for. The skills listed above are the ones the text names as this section; in the figure, technological literacy (excluding AI) is also in the same section. The skill names above are the report's own English names.
 
-The skills are chosen from the World Economic Forum's Global Skills Taxonomy and are divided into the five areas of New Economy Skills: AI, data and digital skills; human-centric skills; maker skills; energy and resource transition skills; and business and management skills. Seen by the colors of the figure, the six read as overlapping with this reader all fall in the area of human-centric skills. The report describes this area as a set of uniquely human abilities, such as collaboration, critical thinking, emotional intelligence, creativity and ethical reasoning.
+The skills are chosen from the World Economic Forum's Global Skills Taxonomy and are divided into the five areas of New Economy Skills: AI, data and digital skills; human-centric skills; maker skills; energy and resource transition skills; and business and management skills. Seen by the colors of the figure, the six read as overlapping with this reader all fall in the area of human-centric skills. The report describes this area as a set of uniquely human abilities, such as collaboration, critical thinking, emotional intelligence, creativity and ethical reasoning. The area overlaps a good deal with what are often called soft skills or human skills.
 
 The report also, for the first time, built into its main body an estimate of the pathways for moving from declining jobs to growing jobs. Of the 138 pathways with data, analytical and systems thinking is estimated to narrow the skill gap between the job before the move and the job moved to in 32 pathways, curiosity and lifelong learning in 31, and creative thinking in 29. Motivation and self-awareness neither narrowed nor widened the gap in the pathways from declining to growing jobs. Active listening and empathy is left out of the figure as an item that neither narrows nor widens the gap in any pathway.
 
