@@ -35,7 +35,7 @@
 </details>
 
 <div class="reader-lead" id="pa-aim"><span class="reader-lead__label">広がり</span>
-<p><strong>ほかの分野では：</strong>人と関わる場面の現状分析に使うやり方です。プロジェクトマネジメントでいう人間関係のスキル（PMBOK ガイド第 7 版の 2.2.4.4）に当たり（<a href="interpersonal-skills.html">人間関係のスキル</a>）、<!--出どころ:decisions 2026-12-12-->デザイン思考でいう共感の、pjdhiro のやり方でもあります（<a href="empathy.html">共感とは</a>）。<!--出どころ:decisions 2026-12-12--></p>
+<p><strong>ほかの分野では：</strong>人と関わる場面の現状分析に使うやり方です。プロジェクトマネジメントでいう人間関係のスキル（PMBOK ガイド第 7 版の 2.2.4.4）に当たり（<a href="interpersonal-skills.html">人間関係のスキル</a>）、<!--出どころ:decisions 2026-12-12-->デザイン思考でいう共感の、pjdhiro のやり方でもあります（<a href="empathy.html">共感とは</a>）。<!--出どころ:decisions 2026-12-12-->起業家の意思決定の論、エフェクチュエーションとは、何をつくるかに何を観るかを重ねる形でつながります（<a href="psyche-effectuation.html">何をつくるかと、何を観るか</a>）。<!--出どころ:decisions 2026-12-14--></p>
 <p><strong>このサイトの論では：</strong>pjdhiro は、この手法を Love駆動のコミュニケーションと見ています。自己刷新という開発でもあり、他者との組織開発でもあり、創造の縁の段階でもある、と見ています（<a href="love-driven-dev.html">Love駆動開発</a>・<a href="../cs/">創造とは</a>）。<!--出どころ:付箋 i20261212040447hpy-->頭で扱う記号や情報も、信頼という感情に乗って流れているのかもしれません（<a href="knowledge-trust.html">知への信頼とは</a>）。<!--出どころ:decisions 2026-12-11--></p>
 </div>
 
