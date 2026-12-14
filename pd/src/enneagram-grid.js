@@ -127,7 +127,25 @@
   var body = el('div', 'eg-body');
   body.appendChild(list);
   body.appendChild(panel);
-  root.appendChild(legend());
+  // 表の題と、その脇の i（押すと表の読み方を開く）
+  var head = el('div', 'eg-head');
+  head.appendChild(el('p', 'eg-head__title', '81 升の表 — 九つの型 × 九つのレベル'));
+  var info = el('button', 'eg-info', 'i');
+  info.type = 'button';
+  info.setAttribute('aria-label', '表の読み方');
+  info.setAttribute('aria-expanded', 'false');
+  var leg = legend();
+  leg.id = 'eg-legend-' + Math.random().toString(36).slice(2, 8);
+  leg.hidden = true;
+  info.setAttribute('aria-controls', leg.id);
+  info.addEventListener('click', function () {
+    var open = leg.hidden;
+    leg.hidden = !open;
+    info.setAttribute('aria-expanded', String(open));
+  });
+  head.appendChild(info);
+  root.appendChild(head);
+  root.appendChild(leg);
   root.appendChild(openBtn);
   root.appendChild(tabs);
   root.appendChild(body);
