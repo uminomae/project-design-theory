@@ -48,7 +48,14 @@ export default (() => {
     )
   }
 
+  // Menu の右に「Claude に質問する」を置く（このページについて聞く）。部品はサイトの pd/src/ask-page.js を、wiki の一つ上の根から読む（2026-12-14）
   ProjectDesignTopNav.afterDOMLoaded = `
+    const mountAskPage = () => {
+      const m = location.pathname.match(/^(.*\\/)wiki\\//);
+      if (!m) return;
+      import(m[1] + "src/ask-page.js").then((mod) => mod.mountAskPage()).catch(() => {});
+    };
+    document.addEventListener("nav", mountAskPage);
     document.addEventListener("click", (e) => {
       const details = document.querySelector(".pd-top-nav__details");
       if (!details || !details.open) return;

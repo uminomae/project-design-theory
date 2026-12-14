@@ -3,6 +3,8 @@
 // ページ側に .top-bar の [data-menu-toggle] と <nav class="site-menu" id="site-menu"> を置く。
 import { getMenuItems, TRANSLATIONS } from './content/site-data.mjs';
 import { createMenuController, renderSiteMenu } from './ui/menu.js';
+// Menu の左に「Claude に質問する」を置く（このページについて聞く。ask-page.js・2026-12-14）
+import './ask-page.js';
 
 const menuElement = document.getElementById('site-menu');
 const toggleButton = document.querySelector('[data-menu-toggle]');

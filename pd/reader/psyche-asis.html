@@ -63,6 +63,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/enneagram-grid.css">
+    <script src="../src/enneagram-grid.js" defer></script>
     <link rel="stylesheet" href="../src/styles/reader.css">
     <link rel="stylesheet" href="../src/styles/reader-flow.css">
     <script type="application/ld+json">
@@ -115,7 +117,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/psyche-asis/READER-psyche-asis.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>心の現状分析手法（私の場合） <span class="reader-version" data-reader-version="1.222" title="版。直すたびに 0.001 上がります">ver. 1.222</span></h1>
+                <h1>心の現状分析手法（私の場合） <span class="reader-version" data-reader-version="1.224" title="版。直すたびに 0.001 上がります">ver. 1.224</span></h1>
                 <p class="reader-subtitle">pjdhiro の実践の一事例</p>
             </header>
             <article class="reader-article prose-block">
@@ -477,20 +479,17 @@
 </table></div>
 </div>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-enneagram-9x9">
-<img src="../assets/img/concept-enneagram-9x9.svg" alt="九つの型 × 九つのレベルの模式図。横に九つの型（1 完璧を求める人・2 助ける人・3 達成する人・4 個性的な人・5 調べる人・6 忠実な人・7 熱中する人・8 挑む人・9 平和をもたらす人）が並び、各列の見出しに根の恐れ・根の願い・特徴の抜粋がある。縦に九つのレベル（1 解放・2 心の力・3 社会での値打ち・4 偏り・社会での役割・5 人を動かそうとする・6 過剰な埋め合わせ・7 踏みにじり・8 囚われと強迫・9 病的な破壊）が並び、1〜3 が健全、4〜6 が通常、7〜9 が不健全の帯で括られている。1 の型のレベル 7 から 7 の型のレベル 1 へ斜めの破線が引かれ、線より左上の 28 の升に、型ごとの各レベルの題（たとえば 1 の型のレベル 7「許さない人間嫌い」、2 の型のレベル 1「私心のない愛他家」）が入り、右下は省いてある。下のレベルほど色が濃い。" loading="lazy">
-<figcaption>横に九つの型、縦に健全さの九つのレベルを置いた、81 の升のイメージです。升の題は見本として、斜めの線より左上にだけ入れました。どの型の九つのレベルも、リソとハドソンの『新版 エニアグラム【基礎編】』（KADOKAWA）の型ごとの章で読めます。どの型でも、レベルが下がるほど色が濃くなり、自我と防衛の構造への囚われが強まることを表します（レベルの名前はエニアグラム研究所の解説による）。</figcaption>
-</figure>
+<div class="ennea-grid" data-ennea-grid="../src/content/enneagram-81.json"><noscript><p><a href="enneagram.html#型の中の健全さの九つのレベル">81 升の表は、エニアグラムとはのページにもあります。</a></p></noscript></div>
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="enneagram.html">
+<a class="reader-linkcard glow-link" href="enneagram.html#型の中の健全さの九つのレベル">
 <img class="reader-linkcard__thumb" src="../assets/ogp/enneagram.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">エニアグラムとは</span><span class="reader-linkcard__sub">九つの型の根の恐れと根の願い、九つのレベルの名前、研究と出どころ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/enneagram.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">エニアグラムとは：型の中の、健全さの九つのレベル</span><span class="reader-linkcard__sub">九つの型の表と、レベルが下がるほど囚われが強まる、という説明の出どころ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/enneagram.html#型の中の健全さの九つのレベル</span></span>
 </a>
 </div>
 
 <h3 id="簡易版として--発達の段階を見る"><span class="toc-sec"></span>簡易版として — 発達の段階を見る</h3>
-<p>リソのエニアグラムは、本を手にしないと試せません。そこで、このページでは、クック＝グロイターの自我の発達段階を紹介します。</p>
+<p>リソのエニアグラムを詳しく試すには、本が要ります（81 の升は、上の表で一通り見られます）。そこで、このページでは、簡易版として、クック＝グロイターの自我の発達段階を紹介します。</p>
 <p>pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分ける見方も役に立つと見ています。</p>
 <ul>
 <li>発達の段階ごとに、認知の特徴がある</li>
@@ -589,7 +588,6 @@
 <details class="acc"><summary>出典</summary>
 
 <p>原典は、ほかの読み物で本文を確かめたものを引いています。型を守りの型とする説明＝アレクサンダーとシュニプケの解説・Hook et al. (2021)／下がると防衛的になり、上がると囚われがゆるむ＝The Enneagram Institute「How the Enneagram System Works」の「The Levels of Development」の節（この二つは、上のカードの「エニアグラムとは」に訳と出典）／レベルは日ごと刻々と上下する＝Riso &amp; Hudson (1996) 第 13 章 pp.419–420（「恐れの種類とは」に出典）</p>
-<p>日本語で読むなら：ドン・リチャード・リソ、ラス・ハドソン『<a href="https://www.amazon.co.jp/dp/4041073170">新版 エニアグラム【基礎編】 自分を知る9つのタイプ</a>』（KADOKAWA）。このページが引く英語の原典は、上のとおりです。</p>
 </details>
 
 </details>

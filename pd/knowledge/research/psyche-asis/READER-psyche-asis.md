@@ -236,18 +236,18 @@ pjdhiro は、出来事を、リソのエニアグラムの 81 の状況と照�
 
 </div>
 
-<!--FIGURE:enneagram-9x9-->
+<div class="ennea-grid" data-ennea-grid="../src/content/enneagram-81.json"><noscript><p><a href="enneagram.html#型の中の健全さの九つのレベル">81 升の表は、エニアグラムとはのページにもあります。</a></p></noscript></div>
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="enneagram.html">
+<a class="reader-linkcard glow-link" href="enneagram.html#型の中の健全さの九つのレベル">
 <img class="reader-linkcard__thumb" src="../assets/ogp/enneagram.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">エニアグラムとは</span><span class="reader-linkcard__sub">九つの型の根の恐れと根の願い、九つのレベルの名前、研究と出どころ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/enneagram.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">エニアグラムとは：型の中の、健全さの九つのレベル</span><span class="reader-linkcard__sub">九つの型の表と、レベルが下がるほど囚われが強まる、という説明の出どころ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/enneagram.html#型の中の健全さの九つのレベル</span></span>
 </a>
 </div>
 
 ### <span class="toc-sec"></span>簡易版として — 発達の段階を見る
 
-リソのエニアグラムは、本を手にしないと試せません。そこで、このページでは、クック＝グロイターの自我の発達段階を紹介します。<!--出どころ:発言 2026-12-11-->
+リソのエニアグラムを詳しく試すには、本が要ります（81 の升は、上の表で一通り見られます）。そこで、このページでは、簡易版として、クック＝グロイターの自我の発達段階を紹介します。<!--出どころ:decisions 2026-12-14-->
 
 pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分ける見方も役に立つと見ています。<!--出どころ:発言 2026-12-10-->
 
@@ -356,8 +356,6 @@ ICD-11 のパーソナリティ障害の分類を紹介した論文は、次の�
 <details><summary>出典</summary>
 
 原典は、ほかの読み物で本文を確かめたものを引いています。型を守りの型とする説明＝アレクサンダーとシュニプケの解説・Hook et al. (2021)／下がると防衛的になり、上がると囚われがゆるむ＝The Enneagram Institute「How the Enneagram System Works」の「The Levels of Development」の節（この二つは、上のカードの「エニアグラムとは」に訳と出典）／レベルは日ごと刻々と上下する＝Riso & Hudson (1996) 第 13 章 pp.419–420（「恐れの種類とは」に出典）
-
-日本語で読むなら：ドン・リチャード・リソ、ラス・ハドソン『[新版 エニアグラム【基礎編】 自分を知る9つのタイプ](https://www.amazon.co.jp/dp/4041073170)』（KADOKAWA）。このページが引く英語の原典は、上のとおりです。
 
 </details>
 

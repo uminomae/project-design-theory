@@ -41,6 +41,7 @@
 | p.336 | "rationality sometimes consists in refusing to think for one-self" | 素人は専門家より認識の上で劣る（その専門の事柄では）ので、自分で考えないことが合理的なことがある。論文の三つの部の二つめの主張 |
 | p.336 | "one can have good reasons for believing a proposition if one has good reasons to believe that others have good reasons to believe it" | 定式「B は、A が p を信じる良い理由を持つと信じる良い理由を持つ」。これは p の真理の証拠ではない種類の良い理由だ、と書く |
 | p.339 | "more is known that is relevant to the truth of one's beliefs than anyone could know by himself" | 複雑な文化では、一人で知りうる以上のことが知られている。B の信念を不合理とすると、知られていることが多い文化ほど個人の信念が不合理になる、という逆説になる |
+| p.340 | "This is, I think, an extremely pervasive model of rationality" | 「自分で考えよ」を芯にした合理性の型は、ひどく広く行き渡っている。デカルトの方法的懐疑の下にあり、多くの認識論に暗に含まれる |
 | p.340 | "this model provides us with a romantic ideal which is thoroughly unrealistic" | 「自分で考えよ」（カント）を芯にした合理性の型は、現実に合わない理想で、全部で自律を求めれば、かえって粗く確かめられていない信念を持つことになる |
 | p.345 | "Could I then be said to know that a quark is a fundamental particle, though I don't even understand what I know?" | 理解していないことを知っていると言えるのか、という問い |
 | p.348 | "someone can know "vicariously"—i.e., without possessing the evidence for the truth of what he knows, perhaps without even fully understanding what he knows" | 共同の研究では、証拠を持たずに、十分に理解もせずに「代わりに知る」ことを認めないと、研究が知識にならない |

@@ -1,0 +1,68 @@
+/* エニアグラムとは の 81 升の表（src/enneagram-grid.js）。色は tokens.css の navy の濃さで、下のレベルほど濃い */
+.ennea-grid { margin: 1.2rem 0 1.6rem; font-family: var(--sans); }
+.ennea-grid .eg-open { margin: 0 0 .8rem auto; }
+
+.eg-tabs { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 6px; margin: 0 0 .8rem; }
+.eg-tab { display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 44px; padding: 6px 4px; border: 1px solid var(--glass-border-faint); border-radius: 10px; background: var(--glass-bg-medium); color: var(--navy); font: inherit; font-size: .78rem; line-height: 1.3; cursor: pointer; }
+.eg-tab__n { font-weight: 700; font-size: 1rem; }
+.eg-tab[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.eg-tab:focus-visible, .eg-row:focus-visible, .eg-cell:focus-visible, .eg-x:focus-visible { outline: 3px solid #2563b8; outline-offset: 2px; }
+@media (max-width: 899px) {
+  .eg-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.eg-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+@media (max-width: 899px) { .eg-body { grid-template-columns: minmax(0, 1fr); } }
+body.reader-flow .ennea-grid .eg-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.eg-list li { margin: 0; padding: 0; }
+.eg-list li::before { content: none; }
+.eg-row { display: flex; flex-direction: column; align-items: flex-start; width: 100%; min-height: 44px; padding: 6px 12px; border: 1px solid rgba(46, 58, 110, .18); border-radius: 8px; background: rgba(46, 58, 110, var(--eg-a, .1)); color: var(--ink); font: inherit; text-align: start; cursor: pointer; }
+.eg-row.is-deep { color: #fff; }
+.eg-row__lv { font-size: .78rem; opacity: .85; }
+.eg-row__title { font-size: .98rem; font-weight: 500; }
+.eg-row[aria-pressed="true"], .eg-cell[aria-pressed="true"] { box-shadow: 0 0 0 3px #c9a24a; }
+
+.eg-panel, .eg-modal__side, .eg-sheet__box { font-size: .92rem; line-height: 1.75; color: var(--ink); }
+.eg-panel { padding: 12px 16px; border: 1px solid var(--glass-border-faint); border-radius: 12px; background: var(--glass-bg-strong); position: sticky; top: 4.5rem; }
+.eg-panel p, .eg-modal__side p, .eg-sheet__box p { margin: 0 0 .6rem; }
+.eg-panel__hint { color: var(--mid); }
+.ennea-grid .eg-panel__title, .eg-modal .eg-panel__title { margin: 0 0 .4rem; font-size: 1rem; line-height: 1.5; color: var(--navy); font-family: var(--sans); text-shadow: none; }
+.eg-panel__dl { margin: 0; }
+.eg-panel__dl dt { font-size: .78rem; font-weight: 700; color: var(--navy); margin-top: .55rem; }
+.eg-panel__dl dt:first-child { margin-top: 0; }
+.eg-panel__dl dd { margin: .1rem 0 0; }
+@media (max-width: 899px) { .eg-panel { position: static; } }
+
+/* 全画面 */
+html.eg-lock { overflow: hidden; }
+.eg-modal { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; border: 0; padding: 0; color: var(--ink); background: #fff; font-family: var(--sans); overflow: hidden; }
+.eg-modal[open] { display: flex; flex-direction: column; }
+.eg-modal::backdrop { background: rgba(15, 23, 42, .45); }
+.eg-modal__head { display: flex; align-items: center; gap: .5rem; padding: .4rem .6rem .4rem 1rem; border-bottom: 1px solid #e2e8f0; flex: none; }
+.eg-modal__title { flex: 1; min-width: 0; margin: 0; font-size: 1rem; font-weight: 700; line-height: 1.5; color: #0f172a; text-shadow: none; font-family: var(--sans); }
+.eg-x { flex: none; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: transparent; font-size: 1.4rem; line-height: 1; cursor: pointer; color: #334155; }
+.eg-x:hover { background: #f1f5f9; }
+.eg-modal__wrap { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 320px; }
+.eg-modal__grid { min-height: 0; overflow: auto; padding: .6rem; }
+.eg-modal__side { min-height: 0; overflow: auto; padding: 14px 16px; border-left: 1px solid #e2e8f0; }
+@media (max-width: 899px) {
+  .eg-modal__wrap { grid-template-columns: minmax(0, 1fr); }
+  .eg-modal__side { display: none; }
+}
+.eg-table { border-collapse: separate; border-spacing: 3px; width: 100%; min-width: 560px; table-layout: fixed; }
+@media (max-width: 899px) { .eg-table { min-width: 720px; } }
+.eg-modal__cap { margin: 0 0 .4rem; font-size: .82rem; line-height: 1.6; color: var(--mid); position: sticky; left: 0; max-width: calc(100vw - 1.2rem); }
+.eg-table th { font-weight: 500; font-size: .74rem; line-height: 1.3; color: var(--navy); vertical-align: bottom; padding: 2px; text-align: center; }
+.eg-table thead th { vertical-align: bottom; }
+.eg-table tbody th { text-align: start; vertical-align: middle; }
+.eg-corner { width: 96px; color: var(--mid) !important; }
+.eg-th__n, .eg-rh__n { display: block; font-weight: 700; font-size: .95rem; }
+.eg-th__name, .eg-rh__name { display: block; }
+.eg-rh__range { display: block; font-size: .68rem; color: var(--mid); }
+.eg-break th, .eg-break td { border-top: 2px dashed rgba(46, 58, 110, .35); padding-top: 4px; }
+.eg-table td { padding: 0; }
+.eg-cell { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 52px; padding: 4px; border: 1px solid rgba(46, 58, 110, .16); border-radius: 6px; background: rgba(46, 58, 110, var(--eg-a, .1)); color: var(--ink); font: inherit; font-size: .74rem; line-height: 1.35; text-align: center; cursor: pointer; }
+.eg-cell.is-deep { color: #fff; }
+.eg-sheet { position: absolute; left: 0; right: 0; bottom: 0; max-height: 60%; overflow: auto; padding: 8px 16px 18px; background: #fff; border-top: 1px solid #cbd5e1; border-radius: 16px 16px 0 0; box-shadow: 0 -8px 30px rgba(15, 23, 42, .18); }
+.eg-sheet[hidden] { display: none; }
+.eg-sheet__x { float: right; margin: 0 -6px 0 8px; }

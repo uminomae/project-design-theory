@@ -11,9 +11,15 @@ This page is the chapter "How far does it resemble physics in structure?" of Par
 
 <!--OPEN-->
 
-<a id="ldd-physics"></a>The question of this chapter is how far what is felt in the mind and the shapes that physics draws have the same structure. As an analogy, take heat. When you go into a sauna, your skin feels hot. The feeling of hot is one. In the latter half of the nineteenth century, physics explained the temperature of a gas by linking it to the average energy of the flying-about motion of countless invisible molecules. Beneath one feeling, the motion of countless molecules turned out to be going on.
+<a id="ldd-physics"></a>The question of this chapter is how far what is felt in the mind and the shapes that physics draws have the same structure.
+
+### Beneath one feeling, there is an unseen layer
+
+As an analogy, take heat. When you go into a sauna, your skin feels hot. The feeling of hot is one. In the latter half of the nineteenth century, physics explained the temperature of a gas by linking it to the average energy of the flying-about motion of countless invisible molecules. Beneath one feeling, the motion of countless molecules turned out to be going on.
 
 What this analogy is meant to say is two things. The first is that even when an explanation of the layer below is found, the feeling of the layer above does not disappear. Even after the motion of molecules was understood, the feeling of hot remained as it was; the explanation only told us what the body had been receiving. So setting physics and the mind side by side does not become a story that the mind is nothing but the motion of molecules. The second is that beneath a feeling there may be a layer not yet seen. Beneath the feelings of being drawn, or of something welling up, might there also be something like what the motion of molecules is for heat? This is pjdhiro's estimate, placed below. Whether it follows the same laws as physics is not yet known. This chapter first looks at how far the shapes resemble each other.
+
+### Which shapes of physics the four explorations overlap with
 
 Physics, too, has a way of seeing one thing from several shapes. The physicist Bohm, in his textbook *Quantum Theory* (1951), cited the story of [the blind men and the elephant](love-driven-dev-en.html#ldd-blind-elephant) to explain that light behaves like particles in some situations and like waves in others. Just as the one idea of an elephant brings together the blind men's separate experiences, he asks whether one idea can be found that brings together the separate experiences of light. The shapes of physics lined up in this chapter, too, are not set out with any one of them as Love's answer, but as each touching one face of the invisible driving source.
 
@@ -24,15 +30,7 @@ The two chapters of Part 2 borrowed shapes from physics: the [gravity well](grav
 - Awareness, with measuring: while measuring, the measuring side and the measured side are written together as one.
 - Creation, with the fluctuation of the field: a named vortex cannot be cut off from the field.
 
-Each is a shape in which something unseen decides a movement that is seen. The physics side is placed in the fold "More — the four explorations and the shapes of physics".
-
-They can be borrowed because there is one estimate beneath them.
-
-<strong>pjdhiro's estimate (translated by Claude):</strong>Abstractly, and essentially, my estimate is: don't the wave motion that makes up matter and love in the broad sense follow the same laws of physics? To give an analogy, the wave motion of gravity and elementary particles may be happening in the human body too, and so on. It's a fantasy, though.
-
-What pjdhiro is thinking is that something quantum-theoretical may be happening in the neurotransmitters transmitted to the brain's nerves and in the processing of signals that follows. The mind, as an apparatus of interpretation, perceives that as love and emotion. The estimate is that human cognition and interpretation may be made that way.
-
-Whether it is the same law is left before the point of checking. What keeps being asked is how far the structures resemble each other. Whether quantum effects work in the processing of nerve signals in the brain is being studied in quantum biology, and there is no answer yet (the fold "Taking the estimate literally").
+Each is a shape in which something unseen decides a movement that is seen.
 
 <details><summary>More — the four explorations and the shapes of physics</summary>
 
@@ -55,6 +53,16 @@ Sources: Born (1954) Nobel lecture "The statistical interpretation of quantum me
 </details>
 
 </details>
+
+### Do the wave motion of matter and love follow the same laws?
+
+They can be borrowed because there is one estimate beneath them.
+
+<strong>pjdhiro's estimate (translated by Claude):</strong>Abstractly, and essentially, my estimate is: don't the wave motion that makes up matter and love in the broad sense follow the same laws of physics? To give an analogy, the wave motion of gravity and elementary particles may be happening in the human body too, and so on. It's a fantasy, though.
+
+What pjdhiro is thinking is that something quantum-theoretical may be happening in the neurotransmitters transmitted to the brain's nerves and in the processing of signals that follows. The mind, as an apparatus of interpretation, perceives that as love and emotion. The estimate is that human cognition and interpretation may be made that way.
+
+Whether it is the same law is left before the point of checking. What keeps being asked is how far the structures resemble each other. Whether quantum effects work in the processing of nerve signals in the brain is being studied in quantum biology, and there is no answer yet (the fold "Taking the estimate literally").
 
 <details><summary>More — the mind as an apparatus of interpretation</summary>
 
