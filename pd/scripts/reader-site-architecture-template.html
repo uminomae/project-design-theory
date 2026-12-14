@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/site-architecture.html を直接編集しないでください。
+  正本:   knowledge/research/site-about/READER-site-architecture.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - サイトのアーキテクチャ（2026-12-14。arc42 の 12 の節・C4・UML・DITA で、公開ページの種類と関係を示す）
+  - 工事中は noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「サイトのアーキテクチャ」です。公開ページの種類と関係を、arc42 の節立てと C4・UML・DITA で示す設計書です。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>サイトのアーキテクチャ | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-architecture.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="このサイトの公開ページを、ファイルの集まりとして説明する設計書。節立ては arc42 の 12 の節、図は C4 モデル（コンテキスト・コンテナ・コンポーネント）と UML の記号、ページの種類は OASIS DITA の型（HOME・棚は map、概念ページと論の読み物は concept、ノートは task、ガイドは concept と task を束ねる map）。種類ごとの schema.org の型（予定）と、横断する部品（頭の断り・状態・LLM 向けの要約）も並べる。範囲は公開の HTML だけで、GitHub の Markdown の原稿の側は範囲の外。">
+    <meta property="og:title" content="サイトのアーキテクチャ">
+    <meta property="og:description" content="このサイトの公開ページを、ファイルの集まりとして説明する設計書。節立ては arc42 の 12 の節、図は C4 モデル（コンテキスト・コンテナ・コンポーネント）と UML の記号、ページの種類は OASIS DITA の型（HOME・棚は map、概念ページと論の読み物は concept、ノートは task、ガイドは concept と task を束ねる map）。種類ごとの schema.org の型（予定）と、横断する部品（頭の断り・状態・LLM 向けの要約）も並べる。範囲は公開の HTML だけで、GitHub の Markdown の原稿の側は範囲の外。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/site-architecture.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="サイトのアーキテクチャ">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-14">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "サイトのアーキテクチャ",
+          "description": "このサイトの公開ページを、ファイルの集まりとして説明する設計書。節立ては arc42 の 12 の節、図は C4 モデル（コンテキスト・コンテナ・コンポーネント）と UML の記号、ページの種類は OASIS DITA の型（HOME・棚は map、概念ページと論の読み物は concept、ノートは task、ガイドは concept と task を束ねる map）。種類ごとの schema.org の型（予定）と、横断する部品（頭の断り・状態・LLM 向けの要約）も並べる。範囲は公開の HTML だけで、GitHub の Markdown の原稿の側は範囲の外。",
+          "keywords": "サイトのアーキテクチャ, arc42, C4 モデル, UML, DITA, schema.org, ページの種類, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-14",
+          "dateModified": "<!--UPDATED-->",
+                    "about": [{"@type": "Thing", "name": "サイトのアーキテクチャ"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「サイトのアーキテクチャ」です。このサイトの公開ページを、ファイルの集まりとして説明する設計書。節立ては arc42 の 12 の節、図は C4 モデル（コンテキスト・コンテナ・コンポーネント）と UML の記号、ページの種類は OASIS DITA の型（HOME・棚は map、概念ページと論の読み物は concept、ノートは task、ガイドは concept と task を束ねる map）。種類ごとの schema.org の型（予定）と、横断する部品（頭の断り・状態・LLM 向けの要約）も並べる。範囲は公開の HTML だけで、GitHub の Markdown の原稿の側は範囲の外。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>このサイトの公開ページの設計書です。図と表は AI（Claude Opus 5.5）が書いています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-architecture.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>サイトのアーキテクチャ</h1>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="about.html">このサイトについて</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
