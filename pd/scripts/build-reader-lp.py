@@ -1003,6 +1003,13 @@ PAGES = [
         "flow",
     ),
     (
+        # WEF『仕事の未来レポート2027』のスキル 16 に、このサイトのページを当てた案内（2026-12-14）
+        ROOT / "knowledge/research/wef-2027/READER-wef-2027-skills.md",
+        ROOT / "scripts/reader-wef-2027-skills-template.html",
+        ROOT / "reader/wef-2027-skills.html",
+        "flow",
+    ),
+    (
         # このサイトを外の物差しで測った結果の並び（docs/RELEASE-STAGES.md の公開の顔・pjdhiro 2026-11-26）
         ROOT / "knowledge/research/site-evaluation/READER-site-evaluation.md",
         ROOT / "scripts/reader-site-evaluation-template.html",
