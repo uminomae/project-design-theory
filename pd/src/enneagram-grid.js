@@ -1,49 +1,36 @@
 /*
-  エニアグラムとは の章「型の中の、健全さの九つのレベル」の 81 升の表。
+  81 升の表。エニアグラムとはの章「型の中の、健全さの九つのレベル」と、心の現状分析手法の #pa-81 に置く。
   本文：型を選ぶつまみと、選んだ型の九つのレベル。升を押すと、すぐ下（広い幅では横）の欄に説明。
   全画面：81 升を一度に。升を押すと、広い幅では右の欄、狭い幅では下から出るシートに説明。
   Esc・戻る：上の一つだけを閉じる（シート → 全画面の順）。開くたびに履歴に一段を足す。
   フォーカス：開いたら閉じるボタンへ、閉じたら開いたボタン（押した升）へ戻す。
   文の出どころ：型の名前・根の恐れ・根の願い＝ページの表（アレクサンダーとシュニプケの訳）。
   レベルの名前と範囲の説明＝ページの章の本文（エニアグラム研究所の解説の要約）。
-  升の題＝ページの見本（斜めの線より左上の 28 升だけ）。研究所や本の文は写さない。
+  データ：src/content/enneagram-81.json（data-ennea-grid の値で場所を変えられる。ほかのページでも使う）。
+  升の題＝このページが作った見本（81 升すべて。本の題の訳ではない）。研究所や本の文は写さない。
 */
 (function () {
   'use strict';
   var root = document.querySelector('[data-ennea-grid]');
   if (!root) return;
+  var src = root.getAttribute('data-ennea-grid') || '../src/content/enneagram-81.json';
+  fetch(src).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(start).catch(function (e) {
+    if (window.console) console.error(e);
+    root.textContent = '';
+    var a = document.createElement('a');
+    a.href = 'enneagram.html#型の中の健全さの九つのレベル';
+    a.textContent = '81 升の表を読み込めませんでした。エニアグラムとはのページで開く';
+    root.appendChild(a);
+  });
 
-  var TYPES = [
-    ['完璧を求める人', '悪いこと、堕落していること', '善くあること、誠実であること'],
-    ['助ける人', '愛される値打ちがないこと、望まれないこと', '愛されること'],
-    ['達成する人', '値打ちがないこと、取るに足りないこと、人を失望させること', '価値があり、受け容れられること'],
-    ['個性的な人', '自分らしさや、自分だけの意味がないこと', '内側の経験にもとづく意味があること'],
-    ['調べる人', '役に立たないこと、無力なこと、できないこと', '有能で、力があること'],
-    ['忠実な人', '安心と支えがないこと', '安心と支えがあること'],
-    ['熱中する人', '縛られること、痛みの中にいること', '幸せで、満たされていること'],
-    ['挑む人', '人に傷つけられること、支配されること', '主導権を持ち、自分と人を守ること'],
-    ['平和をもたらす人', 'つながりが切れること、離れること、迷うこと', '内と外の世界に、平和と安定があること']
-  ];
-  var LEVELS = ['解放', '心の力', '社会での値打ち', '偏り・社会での役割', '人を動かそうとする', '過剰な埋め合わせ', '踏みにじり', '囚われと強迫', '病的な破壊'];
-  // 升の題の見本。型ごとに、レベル 1 から順に。斜めの線より左上（型 k はレベル 8−k まで）だけ
-  var TITLES = [
-    ['賢明な現実家', '分別ある人', '原則を説く教師', '理想の改革者', '秩序の人', '裁く完璧主義者', '許さない人間嫌い'],
-    ['私心のない愛他家', '思いやる人', '育む助け手', 'あふれる友', '独占する「親密」', '尊大な「聖人」'],
-    ['本物の人', '自信ある人', '抜きん出た模範', '張り合う地位追い', '体面を気にする実務家'],
-    ['霊感の創り手', '自分を知る直観家', '自分を明かす個人', '想像の耽美家'],
-    ['先駆の見者', '見抜く観察者', '集中する革新者'],
-    ['勇敢な英雄', '引きつける友'],
-    ['恍惚の味わい手'],
-    [],
-    []
-  ];
-  var RANGE = function (l) { return l <= 3 ? '健全' : (l <= 6 ? '通常' : '不健全'); };
-  var UP = '解説は、健全の方へ上がることは、心と体がいまここにある度合いが増すことと同時に起き、性格の防衛の構造への囚われがゆるむ、と書いています。';
-  var DOWN = '解説は、レベルを下がるほど、人は自我にとらわれ、性格は防衛的で、反応的で、自動的になる、と書いています。';
-  var LEVEL_NOTE = {
-    5: '解説は、レベル 5 では、人が自分と人を思うように動かして心の必要を満たそうとし、人との衝突を生む、と例を挙げています。',
-    6: '解説は、レベル 5 のやり方で満たされず、不安が増すと、レベル 6 へ下がることがあり、振る舞いがより押しつけがましく、攻撃的になる、と例を挙げています。'
-  };
+  function start(D) {
+  var TYPES = D.types.map(function (t) { return [t.name, t.fear, t.desire]; });
+  var LEVELS = D.levels.map(function (x) { return x.name; });
+  var TITLES = D.titles;
+  var RANGE = function (l) { return D.levels[l - 1].range; };
+  var UP = D.explain.up;
+  var DOWN = D.explain.down;
+  var LEVEL_NOTE = D.explain.level_note;
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -61,7 +48,7 @@
     box.appendChild(el('p', 'eg-panel__kicker', RANGE(l) + 'の範囲'));
     box.appendChild(el('h3', 'eg-panel__title', t + '　' + T[0] + ' × レベル ' + l + '　' + LEVELS[l - 1]));
     var ti = title(t, l);
-    box.appendChild(el('p', 'eg-panel__name', ti ? '見本の題：' + ti : 'この升の見本の題は、省いています。'));
+    box.appendChild(el('p', 'eg-panel__name', '見本の題：' + ti));
     var dl = el('dl', 'eg-panel__dl');
     dl.appendChild(el('dt', null, '型の根の恐れ'));
     dl.appendChild(el('dd', null, T[1]));
@@ -113,7 +100,7 @@
       shade(b, l);
       b.appendChild(el('span', 'eg-row__lv', 'レベル ' + l + '　' + LEVELS[l - 1]));
       var ti = title(t, l);
-      b.appendChild(el('span', 'eg-row__title' + (ti ? '' : ' is-empty'), ti || '（見本の題は省略）'));
+      b.appendChild(el('span', 'eg-row__title', ti));
       b.dataset.l = String(l);
       b.addEventListener('click', function (e) {
         var lv = Number(e.currentTarget.dataset.l);
@@ -159,7 +146,7 @@
     var wrap = el('div', 'eg-modal__wrap');
     var scroller = el('div', 'eg-modal__grid');
     grid = el('table', 'eg-table');
-    var cap = el('p', 'eg-modal__cap', '升を押すと説明が出ます。升の題は見本で、斜めの線より左上の 28 升だけに入れています。');
+    var cap = el('p', 'eg-modal__cap', '升を押すと説明が出ます。升の題は、このページが作った見本です。');
     scroller.appendChild(cap);
     var thead = el('thead');
     var hr = el('tr');
@@ -189,9 +176,8 @@
         b.type = 'button';
         shade(b, l);
         var ti = title(t, l);
-        b.textContent = ti || '';
-        if (!ti) b.classList.add('is-empty');
-        b.setAttribute('aria-label', '型 ' + t + ' ' + TYPES[t - 1][0] + '、レベル ' + l + ' ' + LEVELS[l - 1] + (ti ? '、見本の題 ' + ti : ''));
+        b.textContent = ti;
+        b.setAttribute('aria-label', '型 ' + t + ' ' + TYPES[t - 1][0] + '、レベル ' + l + ' ' + LEVELS[l - 1] + '、見本の題 ' + ti);
         b.dataset.t = String(t);
         b.dataset.l = String(l);
         td.appendChild(b);
@@ -297,4 +283,5 @@
     while (sheetBox.firstChild) side.appendChild(sheetBox.firstChild);
     closeTop();
   });
+  }
 })();

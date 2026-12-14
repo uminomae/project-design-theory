@@ -236,16 +236,18 @@ pjdhiro は、出来事を、リソのエニアグラムの 81 の状況と照�
 
 </div>
 
+<div class="ennea-grid" data-ennea-grid="../src/content/enneagram-81.json"><noscript><p><a href="enneagram.html#型の中の健全さの九つのレベル">81 升の表は、エニアグラムとはのページにもあります。</a></p></noscript></div>
+
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="enneagram.html#型の中の健全さの九つのレベル">
 <img class="reader-linkcard__thumb" src="../assets/ogp/enneagram.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">エニアグラムとは：型の中の、健全さの九つのレベル</span><span class="reader-linkcard__sub">81 の升の表。型を選び、レベルを押すと説明が出る。九つの型の根の恐れと根の願いも</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/enneagram.html#型の中の健全さの九つのレベル</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">エニアグラムとは：型の中の、健全さの九つのレベル</span><span class="reader-linkcard__sub">九つの型の表と、レベルが下がるほど囚われが強まる、という説明の出どころ</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/enneagram.html#型の中の健全さの九つのレベル</span></span>
 </a>
 </div>
 
 ### <span class="toc-sec"></span>簡易版として — 発達の段階を見る
 
-リソのエニアグラムを詳しく試すには、本が要ります（81 の升は、エニアグラムとはの表で一通り見られます）。そこで、このページでは、簡易版として、クック＝グロイターの自我の発達段階を紹介します。<!--出どころ:decisions 2026-12-14-->
+リソのエニアグラムを詳しく試すには、本が要ります（81 の升は、上の表で一通り見られます）。そこで、このページでは、簡易版として、クック＝グロイターの自我の発達段階を紹介します。<!--出どころ:decisions 2026-12-14-->
 
 pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分ける見方も役に立つと見ています。<!--出どころ:発言 2026-12-10-->
 
