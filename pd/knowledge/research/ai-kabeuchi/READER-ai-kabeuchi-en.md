@@ -77,7 +77,7 @@ For example, "What Is Creation" has looked at how widely forms similar to the fi
 
 As the starting point for measuring similarity, pjdhiro set thesis, antithesis, synthesis. It is a pattern of thought in which two things oppose each other, collide, and become something new that contains both.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Say we put the starting point at thesis, antithesis, synthesis. Look for things that resemble it, and even the birth of the electron turns out to resemble it. Then, if we line up what the opposition, the collision and the integration were in each case, I think the structure and process of the five stages come to be understood, like the blind men and the elephant. Each is one side, and none of them is wrong.
+<strong>pjdhiro's view (translated by Claude):</strong> Say we put the starting point at thesis, antithesis, synthesis. Look for things that resemble it, and even the birth of the electron turns out to resemble it. Then, if we line up what the opposition, the collision and the integration were in each case, I think the structure and process of the five stages come to be understood, like the blind men and the elephant. Each is one side, and none of them is wrong.
 
 ("[Research history](../cs/reader/research-history.html#出発点に置いた正反合くらいの対立と統合)" in What Is Creation, in Japanese)
 
@@ -108,7 +108,7 @@ In What Is Creation, AI chose about 10 theories per field, about 300 across the 
 
 <a id="kb-papers"></a>A sounding board with AI brings back many related papers and studies. This site's readers cite a great many of them. pjdhiro says this about what they are placed there for.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I refer to various papers, but not for argument; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
+<strong>pjdhiro's view (translated by Claude):</strong> I refer to various papers, but not for argument; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
 
 ("[How the collaboration with AI proceeds](ai-collab-en.html)")
 
@@ -207,7 +207,7 @@ Even after a gap is put into the instructions, the same gap can recur. The docum
 
 <a id="kb-sixty"></a>Once the range of research grows wide, pjdhiro can no longer read and check everything Claude writes. Why keep having Claude research anyway? pjdhiro writes this about Claude's correctness.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I can't check whether Claude is right. It's too broad. Still, if what Claude writes is 60 percent right, I expect it to work as scaffolding for divergent thinking. At least, I think readers will notice something about their own viewpoint. What subject sees what object is something like a foundation running through this page, and I think there is a certain meaning even in just contributing to that. Because it would be hard to make every understanding in one leap. It took me many years too.
+<strong>pjdhiro's view (translated by Claude):</strong> I can't check whether Claude is right. It's too broad. Still, if what Claude writes is 60 percent right, I expect it to work as scaffolding for divergent thinking. At least, I think readers will notice something about their own viewpoint. What subject sees what object is something like a foundation running through this page, and I think there is a certain meaning even in just contributing to that. Because it would be hard to make every understanding in one leap. It took me many years too.
 
 ("[How the collaboration with AI proceeds](ai-collab-en.html)")
 
@@ -246,7 +246,7 @@ The tendency to accept an AI's answer without checking it is also looked at in t
 
 <a id="kb-accept"></a>pjdhiro sees it this way.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I have given up on AI not making mistakes, and I am thinking about how to make use of them. That is no different from how it is between people, or in the age of the internet and social media.<!--出どころ:decisions 2026-12-14-->
+<strong>pjdhiro's view (translated by Claude):</strong> I have given up on AI not making mistakes, and I am thinking about how to make use of them. That is no different from how it is between people, or in the age of the internet and social media.<!--出どころ:decisions 2026-12-14-->
 
 One difference remains, though: an AI's misses tend to take a confident, specific form. The way on this page takes an AI's answers too, like answers from people or social media, as one side of the elephant.
 

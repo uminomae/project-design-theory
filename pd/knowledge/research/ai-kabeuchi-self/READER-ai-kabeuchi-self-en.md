@@ -105,7 +105,7 @@ What surprised Claude was that the weight is placed on the misses rather than th
 
 For example, once, while searching with Claude for how to put deficit-driven thinking into words, the conversation stopped going anywhere. pjdhiro later looked back like this.
 
-<strong>pjdhiro's look back (translated by Claude):</strong>I was doing subtraction. But it didn't feel right. It wasn't a one-dimensional number line, but Claude interpreted it that way and the conversation stopped going anywhere.<!--出どころ:decisions 2026-12-14-->
+<strong>pjdhiro's look back (translated by Claude):</strong> I was doing subtraction. But it didn't feel right. It wasn't a one-dimensional number line, but Claude interpreted it that way and the conversation stopped going anywhere.<!--出どころ:decisions 2026-12-14-->
 
 ("[What I Want to Call Love-Driven Development β](love-driven-dev-en.html#ldd-subtraction)"; originally from a chapter of Deficit-Driven Thinking)
 
@@ -138,7 +138,7 @@ The strongest guard is set not against the AI being wrong, but against the AI's 
 
 <a id="ks-readable"></a>Claude expected that self-analysis is done to find your faults and fix them. When writing a page looking back on pjdhiro's year of work, too, Claude read the starting point as fixing one's faults (debugging). pjdhiro corrected it like this.
 
-<strong>pjdhiro's look back (translated by Claude):</strong>It is not that I wanted to debug. Finding bugs was welcome, though. At first, I think I raised the readability of code that was running. It was simple and short, but only I could understand it.<!--出どころ:decisions 2026-12-14-->
+<strong>pjdhiro's look back (translated by Claude):</strong> It is not that I wanted to debug. Finding bugs was welcome, though. At first, I think I raised the readability of code that was running. It was simple and short, but only I could understand it.<!--出どころ:decisions 2026-12-14-->
 
 ("[A Year of Making the App Called Me Readable](love-trajectory.html#lt-why)", in Japanese)
 
@@ -146,7 +146,7 @@ In software terms, this is refactoring: tidying code so it reads better without 
 
 Weak points are handled in the same direction. pjdhiro has gathered, on one page, the way of looking at oneself from the mind's weak points (vulnerabilities). pjdhiro puts the direction of that way like this.
 
-<strong>pjdhiro's view (translated by Claude):</strong>By looking at weak points, you get closer to the essence. It is only to know.<!--出どころ:decisions 2026-12-14-->
+<strong>pjdhiro's view (translated by Claude):</strong> By looking at weak points, you get closer to the essence. It is only to know.<!--出どころ:decisions 2026-12-14-->
 
 ("[Knowing the Whole from Vulnerability](via-vulnerability.html#vk-define)", in Japanese)
 
@@ -183,7 +183,7 @@ What surprised Claude was that questions not yet solved are treated not as thing
 
 <a id="ks-check"></a>When checking against outside measures, too, the line stays on the person's side. In October 2026, pjdhiro remade, against papers, a tool that estimates the breadth of one's way of seeing by stages of adult development (the [screener](stages-screener.html), in Japanese). When deciding how to judge a person in the middle of moving between stages, pjdhiro said this.
 
-<strong>pjdhiro's judgment (translated by Claude):</strong>Delete the judgment of the transition period. It is better to treat it as a gradation and leave the judgment to the person.<!--出どころ:decisions 2026-12-14-->
+<strong>pjdhiro's judgment (translated by Claude):</strong> Delete the judgment of the transition period. It is better to treat it as a gradation and leave the judgment to the person.<!--出どころ:decisions 2026-12-14-->
 
 ("[A Year of Making the App Called Me Readable](love-trajectory.html#lt-check)", in Japanese)
 
@@ -195,7 +195,7 @@ What finally decides whether to keep or drop something is the person's own sense
 
 <a id="ks-method"></a>In pjdhiro's way, the one who analyzes is first placed on the side being tested. In a post in January 2026, about how to test a framework that gathered up pjdhiro's way of thinking, pjdhiro wrote this.
 
-<strong>pjdhiro's words (translated by Claude):</strong>To check "does this framework work on myself?", I am making myself its first tester.<!--出どころ:decisions 2026-12-14-->
+<strong>pjdhiro's words (translated by Claude):</strong> To check "does this framework work on myself?", I am making myself its first tester.<!--出どころ:decisions 2026-12-14-->
 
 ("[A Year of Making the App Called Me Readable](love-trajectory.html#lt-name)", in Japanese)
 
@@ -209,7 +209,7 @@ The views written out are also trained by first applying them to oneself. pjdhir
 
 pjdhiro looks back that, as the work of looking at oneself in parts went on, the person writing changed.
 
-<strong>pjdhiro's look back (translated by Claude):</strong>I broke myself down with metacognition. I split myself into modules the way you split out functions, and also gathered things into lists like developmental stages. Because of that, my processing speed went up, and the amount I could hold in memory without going past my cognitive limits grew. As a result of being able to handle more, I became able to handle things broadly. There was that kind of refinement, or version upgrade, too. Even though it was supposed to be analysis. This happens a lot, doesn't it.<!--出どころ:decisions 2026-12-14-->
+<strong>pjdhiro's look back (translated by Claude):</strong> I broke myself down with metacognition. I split myself into modules the way you split out functions, and also gathered things into lists like developmental stages. Because of that, my processing speed went up, and the amount I could hold in memory without going past my cognitive limits grew. As a result of being able to handle more, I became able to handle things broadly. There was that kind of refinement, or version upgrade, too. Even though it was supposed to be analysis. This happens a lot, doesn't it.<!--出どころ:decisions 2026-12-14-->
 
 ("[A Year of Making the App Called Me Readable](love-trajectory.html#lt-changed)", in Japanese)
 

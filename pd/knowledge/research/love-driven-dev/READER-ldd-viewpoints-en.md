@@ -17,7 +17,7 @@ When one thinks of a school class, the picture that comes to mind is the teacher
 
 About this form of learning from one another, pjdhiro sees it as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>You could also call it the Love-Driven Development of the education field. In programming terms, it's pair programming.
+<strong>pjdhiro's view (translated by Claude):</strong> You could also call it the Love-Driven Development of the education field. In programming terms, it's pair programming.
 
 In the field of education, many methods that build learning from one another into classes have been tried. Four are lined up here. Pair programming in programming is looked at in the next chapter, "[Seen from computer science](#ldd-pair-programming)".
 
@@ -114,7 +114,7 @@ In 2016, Colfer and Baldwin brought together 142 studies. Among studies describi
 
 <a id="ldd-conway-ai"></a>Then can such an information system be built? About the four forms of the thought experiment, pjdhiro guesses as follows.
 
-<strong>pjdhiro's guess (translated by Claude):</strong>My guess is that it becomes possible with AI coming in. Don't you think?
+<strong>pjdhiro's guess (translated by Claude):</strong> My guess is that it becomes possible with AI coming in. Don't you think?
 
 Many of the four forms have until now been hard to build because the work was heavy. There are experiments in which tasks were finished faster with AI assistance. What they measured was the time taken for the task as a whole, but the work of reading and understanding and the work of writing and rewriting might also be lowered with AI.
 
@@ -236,7 +236,7 @@ Philosophy, too, has currents that do not cut knowing off from action, and curre
 
 <a id="ldd-pragmatism"></a>This reader has cited many theories, from physics, psychology, management studies and elsewhere. What are those references for? pjdhiro says this.
 
-<strong>pjdhiro's view (translated by Claude):</strong>They are references for explaining my experience, not proof that my experience is right. I think I am taking the stance of presenting a hypothesis that my experience might be useful to you as well, and that its verification is something found in your own practice. Roughly speaking, I am just introducing myself: this is what I am like.
+<strong>pjdhiro's view (translated by Claude):</strong> They are references for explaining my experience, not proof that my experience is right. I think I am taking the stance of presenting a hypothesis that my experience might be useful to you as well, and that its verification is something found in your own practice. Roughly speaking, I am just introducing myself: this is what I am like.
 
 This stance is close to the current of philosophy called pragmatism. In an 1878 paper, Peirce treated belief as something that sets up in us a rule of action, that is, a habit. And he wrote that our idea of an object is the whole of our idea of the effects that the object is conceived to have in practice. In his lectures of 1906–1907 (published as a book in 1907), James named Peirce's paper as the origin of this idea, and called the method not a particular result but an attitude of orientation: the attitude of looking away from first principles and looking towards results and facts. He also wrote that truth is not a property that belongs to an idea, but a process in which it comes to be verified through events.
 
@@ -268,11 +268,11 @@ Sources: William James, *Pragmatism: A New Name for Some Old Ways of Thinking*, 
 
 <a id="ldd-pure-experience"></a>With the analogies of water and waves, and of waves and vortices, this reader has seen that what we divide and name is not apart. In philosophy, there were people who thought about a similar place with the words "pure experience". While thinking about this chapter, pjdhiro posed this question about two of them.
 
-<strong>pjdhiro's question (translated by Claude):</strong>James's unity of subject and object and Nishida Kitarō's seem to be saying the same thing.
+<strong>pjdhiro's question (translated by Claude):</strong> James's unity of subject and object and Nishida Kitarō's seem to be saying the same thing.
 
 He went on to add where he thinks misunderstanding is likely.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I think there are words like fusion of subject and object, or similar words, but I don't understand them in detail as philosophical terms. I do think misunderstandings are common about these points: that it is non-dual; that what is called pure experience rises up like a vortex between the waves; and that once you include the field behind the vortex, such as the sea and the wind that give rise to the waves, subject and object are hard to separate.
+<strong>pjdhiro's view (translated by Claude):</strong> I think there are words like fusion of subject and object, or similar words, but I don't understand them in detail as philosophical terms. I do think misunderstandings are common about these points: that it is non-dual; that what is called pure experience rises up like a vortex between the waves; and that once you include the field behind the vortex, such as the sea and the wind that give rise to the waves, subject and object are hard to separate.
 
 Neither of them sets the seeing self and the seen thing apart from the start. In a 1904 paper, James argued that if we suppose the world has only one primal stuff and call it "pure experience", knowing can be explained as a relation between portions of it. He gave the image of the experience of one room that stands at the crossing of two lines, the history of a thing and the history of a mind, and is counted twice. He also wrote that the experience of the present field is not yet either subject or object. In *An Inquiry into the Good* (1911), Nishida Kitarō called pure experience the experience of the instant of seeing a colour or hearing a sound, when there is not yet subject or object. He also included experiences that go on with attention held on things, such as climbing a cliff with all one's might, or a musician playing a piece he knows well. In this book, Nishida cites by name another paper of James's from the same year, "A World of Pure Experience". "Unity of subject and object" (*shukaku gōitsu*) is Nishida's phrase.
 
@@ -330,11 +330,11 @@ Sources: Watsuji Tetsurō, *Fūdo* [Climate and Culture] (Iwanami Shoten, 1935) 
 
 On existentialism too, pjdhiro sees that this theory has that viewpoint.
 
-<strong>pjdhiro's view (translated by Claude):</strong>This theory does have an existentialist viewpoint. Placing it from that viewpoint might be easy to understand for people who like philosophy.
+<strong>pjdhiro's view (translated by Claude):</strong> This theory does have an existentialist viewpoint. Placing it from that viewpoint might be easy to understand for people who like philosophy.
 
 On the other hand, he also sees the question at the opening of this reader and the question of existentialism as out of line with each other.
 
-<strong>pjdhiro's view (translated by Claude):</strong>There was a period when I explored existential questions, but I also think they are out of line with this question.
+<strong>pjdhiro's view (translated by Claude):</strong> There was a period when I explored existential questions, but I also think they are out of line with this question.
 
 Existentialism is not the name of one school. The entry on existentialism in the *Stanford Encyclopedia of Philosophy* (Aho 2023) lists six ideas that overlap in this current, which includes both religious people and atheists: a response to the spread of meaninglessness (nihilism); starting not from detached observation but from within the situation one is placed in; existence preceding essence; freedom; authenticity; and ethics.
 
@@ -362,7 +362,7 @@ Sources: Søren Kierkegaard, *Begrebet Angest* (The Concept of Anxiety), 1844. C
 
 <a id="ldd-east-classics"></a>Taking pragmatism as knowing within action, pjdhiro has also turned his eyes to the Eastern classics.
 
-<strong>pjdhiro's view (translated by Claude):</strong>If pragmatism means knowing within action, then the Yangming school's unity of knowledge and action is close too. I like the Yangming school better. I'm not good with ritual things or formal things. I like the *Doctrine of the Mean* and the *Great Learning*. Laozi and Zhuangzi too.
+<strong>pjdhiro's view (translated by Claude):</strong> If pragmatism means knowing within action, then the Yangming school's unity of knowledge and action is close too. I like the Yangming school better. I'm not good with ritual things or formal things. I like the *Doctrine of the Mean* and the *Great Learning*. Laozi and Zhuangzi too.
 
 Here, the three that were named, the Yangming school's unity of knowledge and action, the *Doctrine of the Mean* and the *Great Learning*, and Laozi and Zhuangzi, are looked at in the words of the original texts. When the three classics are lined up, three things come up again and again: that the outline of words is not fixed, that what has been divided is not apart, and that knowing is not apart from action and long training.
 
@@ -464,7 +464,7 @@ Some things outside the Zen school are also lined up here, because pjdhiro sees 
 
 Of these, pjdhiro sees the Heart Sutra as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I also think the Heart Sutra is the closest to this theory. If someone asked, "Is this a commentary on the Heart Sutra?", I couldn't deny its influence.
+<strong>pjdhiro's view (translated by Claude):</strong> I also think the Heart Sutra is the closest to this theory. If someone asked, "Is this a commentary on the Heart Sutra?", I couldn't deny its influence.
 
 🚧 Under construction: organizing the teachings of Zen as knowledge and lining them up with this reader's way of seeing will be written after checking the original sources.
 
@@ -488,7 +488,7 @@ The simplest example is repeated squaring. Squaring 0.9 gives 0.81, squaring aga
 
 <a id="ldd-julia"></a>In another reader, "[What is decision-making?](decision-making.html#dm-circle)" (in Japanese), a provisional idea of seeing decision-making with a circle of radius 1 and two axes is placed as a chapter under construction. There, the question was left of where people come to know the radius 1 of the circle. About the way of seeing when thinking about this question, pjdhiro says the following.
 
-<strong>pjdhiro's view (translated by Claude):</strong>When I think about this question, I end up thinking from the viewpoint of "what remains through diverging". It is not that I have found an answer. Like the Mandelbrot set, where, in the first place, was what fits within a radius like r=1? I wonder whether going back up the recurrence relation, as a metaphor for before and after diverging, might give a hint.
+<strong>pjdhiro's view (translated by Claude):</strong> When I think about this question, I end up thinking from the viewpoint of "what remains through diverging". It is not that I have found an answer. Like the Mandelbrot set, where, in the first place, was what fits within a radius like r=1? I wonder whether going back up the recurrence relation, as a metaphor for before and after diverging, might give a hint.
 
 The recurrence relation used here is a formula that decides the next value from the value one before; in high-school mathematics it is learned as a way of defining a sequence. Repeated squaring is also a recurrence relation: the next value is the square of the value before. Going back up a recurrence relation means returning from the next value to the value one before, and going back up squaring means taking the square root. Going back from 0.5, it approaches 1 from below: about 0.71, about 0.84, about 0.92, about 0.96. Going back from 4, it approaches 1 from above: 2, about 1.41, about 1.19, about 1.09. Points that moved away from the boundary in the forward direction draw closer to the boundary in the backward direction, from whichever side they start, except when starting from 0. The Mandelbrot set in the card is, for the formula that adds a fixed number at each squaring, a map that gathers the numbers to add for which the boundary remains in one connected piece (the formula is seen just below).
 
@@ -496,11 +496,11 @@ When going back from a number other than 0, there are two answers at each step. 
 
 pjdhiro sees this viewpoint of going back not so much as something for defining decision-making, but as an analogy for the very view of this reader.
 
-<strong>pjdhiro's image (translated by Claude):</strong>It is a mathematical analogy for Love-Driven Development. I think it is close to a mathematics like going back up the recurrence relation of a Julia set.
+<strong>pjdhiro's image (translated by Claude):</strong> It is a mathematical analogy for Love-Driven Development. I think it is close to a mathematics like going back up the recurrence relation of a Julia set.
 
 The quadratic formula used here to draw Julia sets can be written z → z² + c. It is a recurrence relation that squares z again and again and adds a fixed number c each time. The repeated squaring above was the case c = 0. Where c comes from is left outside the formula. About this c, pjdhiro asks the following.
 
-<strong>pjdhiro's question (translated by Claude):</strong>If we suppose that this c is gravity, or what I want to call Love, or something like a law of the universe, and lay it over words such as non-duality and going back through questions, doesn't it become a rather similar mathematics?
+<strong>pjdhiro's question (translated by Claude):</strong> If we suppose that this c is gravity, or what I want to call Love, or something like a law of the universe, and lay it over words such as non-duality and going back through questions, doesn't it become a rather similar mathematics?
 
 Claude reads it as rather similar. There are three places where it looks similar.
 
@@ -512,7 +512,7 @@ There are also places where it looks different. c receives nothing from z. Howev
 
 Even after these differences were lined up, pjdhiro sees this viewpoint as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I like the viewpoint of trying to go back up the recurrence relation of a Julia set. It seems to mean nothing, yet I feel that before I knew it, it has become a foothold. Non-duality, the search through questions, the boundaries of things, and what the sense of something being off, expressed in the metaphor of the size of the sine hidden in the cosine, really is.
+<strong>pjdhiro's view (translated by Claude):</strong> I like the viewpoint of trying to go back up the recurrence relation of a Julia set. It seems to mean nothing, yet I feel that before I knew it, it has become a foothold. Non-duality, the search through questions, the boundaries of things, and what the sense of something being off, expressed in the metaphor of the size of the sine hidden in the cosine, really is.
 
 The size of the sine hidden in the cosine is an analogy in the provisional idea of "What is decision-making?". When a point is turning on a circle of radius 1 and only its shadow cast on the horizontal axis (the cosine) is visible, the size of the invisible vertical component (the sine) is felt as a sense of something being off. It has the same shape as the analogy in this reader's chapter "[When signals and thoughts part, one feels a lack](love-driven-dev-en.html#ldd-kesson)" of having a value on the imaginary axis and yet being 0 in cognition.
 

@@ -31,17 +31,17 @@ Sources: [Cook-Greuter (2013)](https://web.archive.org/web/20211028144039/http:/
 
 When pjdhiro first heard the words, they connected them with a fear different from every row of the table.
 
-<strong>pjdhiro's impression (translated by Claude):</strong>When I first heard the words, I thought they were connected with the word "shame anxiety."
+<strong>pjdhiro's impression (translated by Claude):</strong> When I first heard the words, I thought they were connected with the word "shame anxiety."
 
 If we trace the history of the words, "psychological safety" has been used in different places with different contents: in a theory of the conditions for creativity, in training where people learn in groups, in organizational change, and in research on teams. It is a term that spread with different contents in each place, with nothing showing that a single definition was inherited (the chapter <a href="#history-of-the-term">History of the term</a>).
 
 pjdhiro places this shame anxiety inside a wider view.
 
-<strong>pjdhiro's view (translated by Claude):</strong>The aspect of defense against anxiety is important. I put forward one viewpoint within it, the anxiety called shame anxiety, but to put it comprehensively, it's defense against anxiety. That's what a state without psychological safety is.
+<strong>pjdhiro's view (translated by Claude):</strong> The aspect of defense against anxiety is important. I put forward one viewpoint within it, the anxiety called shame anxiety, but to put it comprehensively, it's defense against anxiety. That's what a state without psychological safety is.
 
 On that basis, pjdhiro sees a state of high psychological safety as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I think a mature state of defense is what we call high psychological safety.
+<strong>pjdhiro's view (translated by Claude):</strong> I think a mature state of defense is what we call high psychological safety.
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 They are connected with anxiety. The link to shame comes from pjdhiro's first impression on hearing the words; the word in Edmondson's (1999) definition is not shame but embarrass. Cook-Greuter writes that what becomes the main fear, and how people protect themselves, differ by <a href="#what-looks-threatening-changes-with-the-stage-of-development">stage of development</a>. pjdhiro sees a state without psychological safety as a state of <a href="#the-mind-has-ways-of-protecting-itself">defense against anxiety</a>, and places shame anxiety as one of the anxieties within it. On that basis, pjdhiro sees a state of <a href="#defenses-differ-in-maturity">mature defense</a> as what we call high psychological safety. Not being embarrassed for speaking up is part of the content of Edmondson's (1999) definition (<a href="#how-has-the-literature-on-psychological-safety-written-about-anxiety-and-embarrassment">How has the literature on psychological safety written about anxiety and embarrassment?</a>). pjdhiro also sees that the reassurance and safety sought in a spirit of self-protection or opportunism can include a state like dependence produced by psychological defense mechanisms. Perhaps workplace measures so often miss the mark because of these differences in how the term is received: for example, taking it to mean that you are safe as long as you are not punished, that it can be created by declaring "Please say anything," or that it is about one's own reassurance and safety. We look at these one by one in the chapter <a href="#common-misunderstandings">Common misunderstandings</a>. The shape of measures and rules also tends to change with the stage of the people who push them; at the Conformist and Expert stages they can be read as tending to take the shape of a single "right answer" (<a href="#the-stage-of-those-who-push-the-measures">The stage of those who push the measures</a>).
@@ -80,7 +80,7 @@ How people protect themselves at each stage (defense; we look at it in Part 2) a
 
 This chapter also looks at stages of psychological safety: the four stages set out by Timothy R. Clark, and research that followed teams over time. Clark is the founder of LeaderFactor, a leadership assessment and training company, and is a different person from Edmondson, who spread the term psychological safety. These are stages of psychological safety itself, and are separate from the stage of mental development of the person who receives the term. In a conversation about what kinds of organization psychological safety works in, pjdhiro also raised the following view about such stages.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Or else psychological safety has stages. For each stage there are organizations that fit it.
+<strong>pjdhiro's view (translated by Claude):</strong> Or else psychological safety has stages. For each stage there are organizations that fit it.
 
 ### The stage of mental development of the person who receives it
 
@@ -102,7 +102,7 @@ Some research that followed teams over time does not fit the shape of climbing a
 
 pjdhiro overlaps this decline with what they have seen in close relationships.
 
-<strong>pjdhiro's view (translated by Claude):</strong>From my experience too, in close relationships, such as between spouses or friends, I often see mental growth like positive transference and negative transference. It isn't that expectations and ideals head in a straight line toward reassurance, wrapped in happiness. Defenses like idealization peel away, anxiety arises, and from there, by accepting reality, I think there is a psychological safety like resignation.
+<strong>pjdhiro's view (translated by Claude):</strong> From my experience too, in close relationships, such as between spouses or friends, I often see mental growth like positive transference and negative transference. It isn't that expectations and ideals head in a straight line toward reassurance, wrapped in happiness. Defenses like idealization peel away, anxiety arises, and from there, by accepting reality, I think there is a psychological safety like resignation.
 
 In their discussion, the authors of this study give two explanations for the decline. One is the stages of the work. At the beginning, many questions are allowed in order to grasp the task together. As the task comes into view, questions and comments are more easily taken as things that slow the work down. As the deadline nears, the team closes, and it becomes harder to reopen discussion. The other is that at the beginning members have little experience yet of taking risks together, so they assume safety from the team's setup and first impressions and extend trust, which is then tested later. Noting that initial enthusiasm cooling over time is not unusual in teams, they also cite research in which newcomers' job satisfaction starts high and falls. They do not use the word idealization. Both are explanations offered in the discussion, not things measured and tested. Because the study measured three times over five months, whether safety comes back after falling was not followed.
 
@@ -180,7 +180,7 @@ Schein and Bennis's book deals with training in which people learn in groups (la
 
 pjdhiro reads these two ways of creating it from the side of psychological defense.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Reducing threat is a state where psychological defense mechanisms aren't triggered; barriers to change means giving up psychological defense mechanisms and accepting reality. I think this has been reported a lot in counseling practice, by Shinya Nitta, Rogers and others. The methods and the difficulties.
+<strong>pjdhiro's view (translated by Claude):</strong> Reducing threat is a state where psychological defense mechanisms aren't triggered; barriers to change means giving up psychological defense mechanisms and accepting reality. I think this has been reported a lot in counseling practice, by Shinya Nitta, Rogers and others. The methods and the difficulties.
 
 The methods and difficulties, on the counseling side, of the process in which defenses loosen and reality is accepted are looked at in the chapter "Going back to defense, or keeping on facing it" of [What Is Anxiety](anxiety.html#守りに戻るか向き合い続けるか) (in Japanese).
 
@@ -218,7 +218,7 @@ As we will see in the next chapter, Schein also writes that when the anxiety of 
 
 Then, if people are psychologically safe and reassured, do good things happen?
 
-<strong>pjdhiro's view (translated by Claude):</strong>No. The reassurance and safety sought in a spirit of self-protection or opportunism can also be a state like dependence produced by psychological defense mechanisms.
+<strong>pjdhiro's view (translated by Claude):</strong> No. The reassurance and safety sought in a spirit of self-protection or opportunism can also be a state like dependence produced by psychological defense mechanisms.
 
 Defenses have not been written about only as something bad. Vaillant writes that the choice of defenses is not something we can make intentionally. On that basis, he held that whether one uses "mature" defenses such as sublimation and humor or "immature" defenses such as projection makes a great difference to mental health. He also writes that when anxiety and loneliness are eased by empathy, "immature" defenses can come undone. The whole range of defense levels is written about in the chapter of the same name in [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-defense). Anna Freud described identification with the aggressor as one of the stages in the normal development of the superego.
 
@@ -288,7 +288,7 @@ Vaillant writes that immature defenses are common in personality disorders, and 
 
 A paper reviewing research on the perpetration of bullying writes, citing earlier studies, that when a workplace's psychosocial safety climate (a shared perception that management prioritizes workers' psychological health) is strong, opportunities for aggression are held down. Psychosocial safety climate is defined as a concept separate from Edmondson's psychological safety (the belief that it is safe to take interpersonal risks). On the relation between the two, pjdhiro sees it as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I think they're pointing at much the same thing. Because the individual and the organization interact.
+<strong>pjdhiro's view (translated by Claude):</strong> I think they're pointing at much the same thing. Because the individual and the organization interact.
 
 The relation between a person's defenses and the strength of the threat in the setting is looked at later, in the section <a href="#how-much-defense-is-needed">How much defense is needed</a>.
 
@@ -298,7 +298,7 @@ Sources: [Di Giuseppe & Perry (2021)](https://doi.org/10.3389/fpsyg.2021.718440)
 
 If defenses differ in maturity, how much defense is needed should differ too. From the name of the term itself, pjdhiro raises the question as follows.
 
-<strong>pjdhiro's question (translated by Claude):</strong>Going by the term psychological safety itself, you can infer both defending for the sake of safety, and being in a state that is safe even without defending, can't you?
+<strong>pjdhiro's question (translated by Claude):</strong> Going by the term psychological safety itself, you can infer both defending for the sake of safety, and being in a state that is safe even without defending, can't you?
 
 Perry's rating scales arrange the seven levels from the least adaptive to the most adaptive, and describe, level by level, what each protects the mind from. The most mature level is described as taking in internal and external stress without distortion, acknowledging one's own limits, and relying on help when it is available. Among the levels in the immature category are ones that attribute stress to the outside as unbearable, ones that do not acknowledge parts of reality, and ones that distort images of oneself and others. This page reads the arrangement as one that can also be read as degrees of how far a threat can be taken in without distortion.
 
@@ -328,7 +328,7 @@ Part 3 holds views that do not fit within the two viewpoints of defense against 
 
 We set side by side sources that have written of the absence of threat and the presence of cues of safety or trust as separate things. Edmondson's definition wrapped protection from embarrassment, rejection and punishment together with respect and trust in a single confidence. There is a view that sees these two as separate axes.
 
-<a id="ps-two-axes"></a><strong>pjdhiro's question (translated by Claude):</strong>I think there are two axes, something like polyvagal theory. Isn't Yamagishi saying something about reptiles?
+<a id="ps-two-axes"></a><strong>pjdhiro's question (translated by Claude):</strong> I think there are two axes, something like polyvagal theory. Isn't Yamagishi saying something about reptiles?
 
 Porges, of polyvagal theory, wrote in a 2022 paper that feeling safe is not the same as the removal of threat. He also writes that the usual way of thinking has assumed that removing threat makes us feel safe, and implicitly treated removing it as enough. When cues of safety are present, the social engagement system is said to be able to dampen responses to threat.
 
@@ -386,7 +386,7 @@ Edmondson and Lei's 2014 review describes psychological safety as "people's perc
 
 The 1999 definition held that the confidence that one will not be embarrassed, rejected or punished stems from mutual respect and trust ([How has the literature on psychological safety written about anxiety and embarrassment?](#how-has-the-literature-on-psychological-safety-written-about-anxiety-and-embarrassment)). About the word trust that lies at that foundation, pjdhiro sees it as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>If it's rapport or trust, those are difficult concepts, difficult enough that Love-Driven Development is searching for them, so I think plain, simple words like reassurance and safety lead to a lot of misunderstanding.
+<strong>pjdhiro's view (translated by Claude):</strong> If it's rapport or trust, those are difficult concepts, difficult enough that Love-Driven Development is searching for them, so I think plain, simple words like reassurance and safety lead to a lot of misunderstanding.
 
 Trust itself is looked at in Parts 4 and 5 of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-discern), side by side with expectation, faith, idealization, assurance and dependence, and attachment.
 
@@ -414,7 +414,7 @@ The word "safety" is used, in everyday life and in the fields of accidents and h
 
 Read toward physical safety, psychological safety sounds like something close to the basic needs for staying alive.
 
-<strong>pjdhiro's question (translated by Claude):</strong>It's psychologically safe, not biologically safe, right? Hasn't the nuance shifted, before we noticed, to taking care only of lower-order needs?
+<strong>pjdhiro's question (translated by Claude):</strong> It's psychologically safe, not biologically safe, right? Hasn't the nuance shifted, before we noticed, to taking care only of lower-order needs?
 
 In Japanese, there are examples of academic commentaries that render "safe" in the original as "anshin shite" (feeling reassured). The three Japanese academic commentaries we checked appeared in journals of safety engineering, of quality and safety in health care, and of occupational health. All three journals belong to fields concerned with preventing accidents and harm to health. However, we did not find material that directly supports the view that the Japanese word "anzen" (safety) pulls the reading toward physical safety. Where the commentaries appeared remains only a situational clue.
 
@@ -434,7 +434,7 @@ The 1999 definition writes, alongside not being punished, of not being embarrass
 
 On where the misreading occurs when it is read toward punishment, pjdhiro sees it as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Edmondson puts weight on psychological defense against weakness and wretchedness. I think what causes the misunderstanding is that some people, from the word safety, take it at the entrance to be a matter of wrongdoing, sin, gratitude or apology.
+<strong>pjdhiro's view (translated by Claude):</strong> Edmondson puts weight on psychological defense against weakness and wretchedness. I think what causes the misunderstanding is that some people, from the word safety, take it at the entrance to be a matter of wrongdoing, sin, gratitude or apology.
 
 The view that separates wrongdoing from weakness is one pjdhiro took from Shinya Nitta's way of dividing them ([What Is Anxiety](anxiety.html), in Japanese).
 
@@ -444,7 +444,7 @@ Research on emotion has distinguished shame, in which one's whole self is negate
 
 On the closeness of shame and guilt, pjdhiro sees it as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Shame and guilt are as closely linked as two sides of a coin. I think that is something that could even be a hint at the very essence of the mind, but here, an emotion that exists as something non-dual is one aspect, and it is strictly something at the level of consciousness. For example, I think a person who is angry is angry without knowing, even themselves, whether it is a lid on sadness, a defense against wretchedness, or a way of coping with the anxiety that the defense is about to peel away.
+<strong>pjdhiro's view (translated by Claude):</strong> Shame and guilt are as closely linked as two sides of a coin. I think that is something that could even be a hint at the very essence of the mind, but here, an emotion that exists as something non-dual is one aspect, and it is strictly something at the level of consciousness. For example, I think a person who is angry is angry without knowing, even themselves, whether it is a lid on sadness, a defense against wretchedness, or a way of coping with the anxiety that the defense is about to peel away.
 
 The directions of shrinking may include one that leans toward being protected from harm and one that moves from a group belief to the individual level; perhaps there is not just one direction.
 
@@ -466,7 +466,7 @@ Sources: [Argyris (1987)](https://doi.org/10.21825/philosophica.82481) Seeking t
 
 In the section on physical safety, we saw examples of Japanese commentaries that render "safe" as "feeling reassured." Attention also turns to whose reassurance it is taken to be.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Isn't everyone conveniently interpreting it as "my own reassurance and safety"? In order to act selfishly.
+<strong>pjdhiro's view (translated by Claude):</strong> Isn't everyone conveniently interpreting it as "my own reassurance and safety"? In order to act selfishly.
 
 The 1999 definition is not an individual's feeling but a belief shared by the team. It was studied as something that promotes behavior through which a team learns (asking for help, talking about errors, and so on). Reading it only as being protected oneself can be read as dropping both of these.
 
@@ -488,7 +488,7 @@ Much research shows links with learning and performance, and it has been widely 
 
 Then is psychological safety needed in the same way in every kind of work and organization?
 
-<strong>pjdhiro's view (translated by Claude):</strong>In military-type organizations that treat individuals like parts, I think psychological safety is low, but that may work better. I think it's effective when dealing with intangible things like services and design (just a hunch).
+<strong>pjdhiro's view (translated by Claude):</strong> In military-type organizations that treat individuals like parts, I think psychological safety is low, but that may work better. I think it's effective when dealing with intangible things like services and design (just a hunch).
 
 The research side also has clues about the conditions under which it works. Edmondson's 1999 paper writes that, in very routine, repetitive work, learning behavior can lower efficiency and harm performance. At the same time, it goes on to say that even teams doing routine production need learning behavior for self-management and occasional process improvement. The 2014 review wrote that the link between psychological safety and performance makes theoretical sense particularly when there is uncertainty and creativity or collaboration is needed. The reason given is that without elements of uncertainty or collaboration, the need to face interpersonal risk is not prominent in the first place.
 
@@ -498,7 +498,7 @@ There is research in which performance was better in a combination with relative
 
 Then can the same be said of situations where errors or misconduct must be stopped?
 
-<strong>pjdhiro's view (translated by Claude):</strong>If you're talking in the context of compliance, misconduct or governance, that would be different, though.
+<strong>pjdhiro's view (translated by Claude):</strong> If you're talking in the context of compliance, misconduct or governance, that would be different, though.
 
 The research so far has looked at speaking up directed toward learning and creativity. Speaking up in the direction of stopping and reporting errors and dangers has, in aviation safety, been asked of crew members, junior ones included. Crew resource management training in aviation began by correcting the lack of assertiveness of junior crew members and the authoritarian behavior of captains, and later moved toward treating error as normal and managing it. Training in the leadership role that comes with command was also created for new captains.
 
@@ -520,7 +520,7 @@ Sources: [Edmondson (1999)](https://doi.org/10.2307/2666999) p.354 / [Edmondson 
 
 So far we have looked at why measures tend to miss the mark, one misunderstanding at a time. At the end of Part 1, we inferred that depending on the stage of those who push them, measures may tend to take the shape of a single "right answer." Then what should we do?
 
-<strong>pjdhiro's view (translated by Claude):</strong>One solution is to have the higher-order perspective of the stages of development through metacognition, and I thought that's why mindfulness and meditation have become popular. My aim is less relaxation or concentration than something like growth or purification at a more basic level.
+<strong>pjdhiro's view (translated by Claude):</strong> One solution is to have the higher-order perspective of the stages of development through metacognition, and I thought that's why mindfulness and meditation have become popular. My aim is less relaxation or concentration than something like growth or purification at a more basic level.
 
 pjdhiro's view of metacognition and stages of development also appears in the section of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-use-3) on how far theories and common sense work. The stability felt beyond metacognition is also written about [on the same page](love-driven-dev-en.html#ldd-love-umbilical). How metacognition and meditation relate to stages of development has not yet been checked against sources on this page.
 
@@ -544,7 +544,7 @@ Sources: Kegan, Lahey, Fleming, Miller & Helsing (2016). *An Everyone Culture: B
 
 The military paper seen in Part 4's section "That higher is better and it is needed everywhere" concluded that psychological safety should be raised while being balanced with discipline and accountability. Taking up this balance, pjdhiro sees it as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Balance matters. I think psychological safety too is probably a one-sided cut, like the blind men and the elephant. In other words, I'm looking for its driving source. That's why I'm digging into "What is trust?"
+<strong>pjdhiro's view (translated by Claude):</strong> Balance matters. I think psychological safety too is probably a one-sided cut, like the blind men and the elephant. In other words, I'm looking for its driving source. That's why I'm digging into "What is trust?"
 
 The work of digging deep into trust is going on in Parts 4 and 5 of [What I Want to Call Love-Driven Development](love-driven-dev-en.html#ldd-discern), in the form of comparing trust one by one with expectation, faith, idealization, assurance and dependence, and attachment.
 
