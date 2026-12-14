@@ -24,7 +24,7 @@ pjdhiro は、自分が扱いたい現象を、こう言っています。
 
 <!--FIGURE:empathy-definition-->
 
-<details><summary>要点 — 定義・視点・よくある誤解・効く条件</summary>
+<details><summary>要点 — 定義・視点・効く条件</summary>
 
 <div class="tablefit cols-2">
 
