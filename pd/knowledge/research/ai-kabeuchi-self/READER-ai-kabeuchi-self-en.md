@@ -152,7 +152,7 @@ A method written out can also be given to an AI to read, so that it becomes a pa
 
 pjdhiro looks back that, as the work of looking at oneself in parts went on, the person writing changed.
 
-<strong>pjdhiro's look back (translated by Claude):</strong>I broke myself down with metacognition, split myself into modules the way you split out functions, gathered things into lists like developmental stages, and because of that my processing speed went up, the amount I could hold in memory without going past my cognitive limits grew, and as a result, being able to handle more, I became able to handle things broadly. There was that kind of refinement, or version upgrade, too. Even though it was supposed to be analysis. This happens a lot, doesn't it.<!--出どころ:decisions 2026-12-14-->
+<strong>pjdhiro's look back (translated by Claude):</strong>I broke myself down with metacognition. I split myself into modules the way you split out functions, and also gathered things into lists like developmental stages. Because of that, my processing speed went up, and the amount I could hold in memory without going past my cognitive limits grew. As a result of being able to handle more, I became able to handle things broadly. There was that kind of refinement, or version upgrade, too. Even though it was supposed to be analysis. This happens a lot, doesn't it.<!--出どころ:decisions 2026-12-14-->
 
 ("[A Year of Making the App Called Me Readable](love-trajectory.html#lt-changed)", in Japanese)
 
