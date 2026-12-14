@@ -5,9 +5,9 @@
   Esc・戻る：上の一つだけを閉じる（シート → 全画面の順）。開くたびに履歴に一段を足す。
   フォーカス：開いたら閉じるボタンへ、閉じたら開いたボタン（押した升）へ戻す。
   文の出どころ：型の名前・根の恐れ・根の願い＝ページの表（アレクサンダーとシュニプケの訳）。
-  レベルの名前と範囲の説明＝ページの章の本文（エニアグラム研究所の解説の要約）。
+  レベルの名前＝ページの章の本文。
   データ：src/content/enneagram-81.json（data-ennea-grid の値で場所を変えられる。ほかのページでも使う）。
-  升の題＝このページが作った見本（81 升すべて。本の題の訳ではない）。研究所や本の文は写さない。
+  升の題と説明＝このページが作った見本（81 升すべて。本の題や文の訳ではない）。研究所や本の文は写さない。
 */
 (function () {
   'use strict';
@@ -28,9 +28,7 @@
   var LEVELS = D.levels.map(function (x) { return x.name; });
   var TITLES = D.titles;
   var RANGE = function (l) { return D.levels[l - 1].range; };
-  var UP = D.explain.up;
-  var DOWN = D.explain.down;
-  var LEVEL_NOTE = D.explain.level_note;
+  var NOTES = D.notes;
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -41,30 +39,27 @@
   function title(t, l) { return TITLES[t - 1][l - 1] || ''; }
   function shade(btn, l) { btn.style.setProperty('--eg-a', String(0.05 + l * 0.07)); if (l >= 7) btn.classList.add('is-deep'); }
 
-  // 説明を box に書く
+  // 説明を box に書く：見出しと中身の組み
   function explain(box, t, l) {
     box.textContent = '';
     var T = TYPES[t - 1];
-    box.appendChild(el('p', 'eg-panel__kicker', RANGE(l) + 'の範囲'));
     box.appendChild(el('h3', 'eg-panel__title', t + '　' + T[0] + ' × レベル ' + l + '　' + LEVELS[l - 1]));
-    var ti = title(t, l);
-    box.appendChild(el('p', 'eg-panel__name', '見本の題：' + ti));
     var dl = el('dl', 'eg-panel__dl');
-    dl.appendChild(el('dt', null, '型の根の恐れ'));
-    dl.appendChild(el('dd', null, T[1]));
-    dl.appendChild(el('dt', null, '型の根の願い'));
-    dl.appendChild(el('dd', null, T[2]));
-    box.appendChild(dl);
-    box.appendChild(el('p', null, l <= 3 ? UP : DOWN));
-    if (LEVEL_NOTE[l]) box.appendChild(el('p', null, LEVEL_NOTE[l]));
-    box.appendChild(el('p', 'eg-panel__wip', '🚧 この升だけの説明は、工事中です。'));
-    var p = el('p', 'eg-panel__link');
-    var a = el('a', null, 'エニアグラム研究所の、型 ' + t + ' のページ（英語。Levels of Development の節）');
+    function item(k, v) { dl.appendChild(el('dt', null, k)); var dd = el('dd', null); if (typeof v === 'string') dd.textContent = v; else dd.appendChild(v); dl.appendChild(dd); }
+    item('見本の題', title(t, l));
+    item('様子', NOTES[t - 1][l - 1]);
+    item('健全さ', RANGE(l) + 'の範囲（レベル 1〜3 が健全、4〜6 が通常、7〜9 が不健全）');
+    item('根の恐れ', T[1]);
+    item('根の願い', T[2]);
+    var a = el('a', null, 'エニアグラム研究所の型 ' + t + ' のページ（英語）');
     a.href = 'https://www.enneagraminstitute.com/type-' + t + '/';
     a.target = '_blank';
     a.rel = 'noopener';
-    p.appendChild(a);
-    box.appendChild(p);
+    var more = el('span', null);
+    more.appendChild(a);
+    more.appendChild(document.createTextNode('の Levels of Development の節'));
+    item('詳しく読む', more);
+    box.appendChild(dl);
   }
 
   /* ---- 本文：型を選ぶつまみ ＋ 九つのレベル ＋ 説明の欄 ---- */

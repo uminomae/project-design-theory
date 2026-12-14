@@ -26,13 +26,11 @@ body.reader-flow .ennea-grid .eg-list { list-style: none; margin: 0; padding: 0;
 .eg-panel { padding: 12px 16px; border: 1px solid var(--glass-border-faint); border-radius: 12px; background: var(--glass-bg-strong); position: sticky; top: 4.5rem; }
 .eg-panel p, .eg-modal__side p, .eg-sheet__box p { margin: 0 0 .6rem; }
 .eg-panel__hint { color: var(--mid); }
-.eg-panel__kicker { font-size: .78rem; color: var(--mid); margin-bottom: .2rem !important; }
 .ennea-grid .eg-panel__title, .eg-modal .eg-panel__title { margin: 0 0 .4rem; font-size: 1rem; line-height: 1.5; color: var(--navy); font-family: var(--sans); text-shadow: none; }
-.eg-panel__name { font-weight: 700; }
-.eg-panel__dl { margin: 0 0 .6rem; }
-.eg-panel__dl dt { font-size: .78rem; color: var(--mid); }
-.eg-panel__dl dd { margin: 0 0 .3rem; }
-.eg-panel__wip { color: var(--mid); }
+.eg-panel__dl { margin: 0; }
+.eg-panel__dl dt { font-size: .78rem; font-weight: 700; color: var(--navy); margin-top: .55rem; }
+.eg-panel__dl dt:first-child { margin-top: 0; }
+.eg-panel__dl dd { margin: .1rem 0 0; }
 @media (max-width: 899px) { .eg-panel { position: static; } }
 
 /* 全画面 */
