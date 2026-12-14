@@ -66,7 +66,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 読み物「[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-effectuation)」で、pjdhiro は、エフェクチュエーションの論では起業家を動かすものは謎のまま残っている、と見ています。<!--出どころ:decisions 2026-12-14-->このサイトが追いかけてきたのは、この所です。
 
-<div class="tablefit pe-stack">
+<div class="tablefit ks-stack">
 
 | 問い | 一般の知識（頼める人） | このサイトのやり方 | このサイトの説明 |
 |---|---|---|---|
@@ -82,7 +82,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <a id="pe-bird"></a>手中の鳥（Bird in Hand）は、手元にあるもの、つまり自分は誰か・何を知っているか・誰を知っているか、から始める原則です（Read ほか 2009, 表 1, p.3。名と短い言い方は effectuation.org。以下も同じ）。三つとも、自分の棚卸しの問いです。
 
-<div class="tablefit pe-stack">
+<div class="tablefit ks-stack">
 
 | 問い | 一般の知識（頼める人） | このサイトのやり方 | このサイトの説明 |
 |---|---|---|---|
@@ -100,7 +100,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <a id="pe-loss"></a>許容できる損失（Affordable Loss）は、失ってよい以上を賭けない原則です。持っているお金や暮らしの、すでに分かっていることから決める、と書かれています（Sarasvathy & Dew 2005, pp.554–555）。心の負荷は、そこに入っていません。
 
-<div class="tablefit pe-stack">
+<div class="tablefit ks-stack">
 
 | 問い | 一般の知識（頼める人） | このサイトのやり方 | このサイトの説明 |
 |---|---|---|---|
@@ -118,7 +118,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <a id="pe-quilt"></a>クレイジーキルト（Crazy Quilt）は、早いうちに仲間と組む原則です。仲間は、自分で選んで加わる人だ、と書かれています（Sarasvathy & Dew 2005, p.556）。相手の何を観て組むかは、書かれていません。
 
-<div class="tablefit pe-stack">
+<div class="tablefit ks-stack">
 
 | 問い | 一般の知識（頼める人） | このサイトのやり方 | このサイトの説明 |
 |---|---|---|---|
@@ -136,7 +136,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <a id="pe-lemonade"></a>レモネード（Lemonade）は、驚きを機会にする原則です（Read ほか 2009, 表 1, p.3）。驚いたときに心が守りに寄ることは、書かれていません。
 
-<div class="tablefit pe-stack">
+<div class="tablefit ks-stack">
 
 | 問い | 一般の知識（頼める人） | このサイトのやり方 | このサイトの説明 |
 |---|---|---|---|
@@ -153,7 +153,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <a id="pe-pilot"></a>飛行機のパイロット（Pilot in the Plane）は、制御できることに力を注ぐ原則です。未来を制御できる限り、予測しなくてよい、と書かれています（Read ほか 2009, 表 1, p.3）。
 
-<div class="tablefit pe-stack">
+<div class="tablefit ks-stack">
 
 | 問い | 一般の知識（頼める人） | このサイトのやり方 | このサイトの説明 |
 |---|---|---|---|
