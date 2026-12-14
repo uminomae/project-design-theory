@@ -490,7 +490,7 @@ PAGES = [
         "flow",
     ),
     (
-        # AI 壁打ちで群盲象を評す（分類「AI 協働のやり方」の単発の記事・やり方の紹介のページ・2026-12-13）。
+        # AI 壁打ちを調査に使う（分類「AI 協働のやり方」の単発の記事・やり方の紹介のページ・2026-12-13）。
         # 検索の語と読む人の興味に合わせた視点で repo を切り取る。repo にあるものと引いた出典だけで組む
         ROOT / "knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md",
         ROOT / "scripts/reader-ai-kabeuchi-template.html",

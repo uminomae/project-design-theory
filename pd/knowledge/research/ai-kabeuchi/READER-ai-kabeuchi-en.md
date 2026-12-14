@@ -1,4 +1,4 @@
-# An AI Sounding Board, Like the Blind Men and the Elephant: Layer One-Sided Theories to See the Whole
+# An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole
 
 <!--English edition of READER-ai-kabeuchi.md, translated by Claude (2026-12-13; rebuilt around the blind men and the elephant on 2026-12-14). The quoted cards reuse the English already published on love-driven-dev-en.html where it exists; the others are translated by Claude and marked so. Factor analysis is a figure for insight; do not let it read as a computation.-->
 

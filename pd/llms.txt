@@ -136,11 +136,11 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 - Status: updated over time (beta). Written by Claude; pjdhiro's words are quoted and marked.
 - English version: https://uminomae.github.io/project-design-theory/reader/ai-collab-en.html — "How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site", translated by Claude from the Japanese page (2026-12-14).
 
-### AI 壁打ちで群盲象を評す：一面ずつの論を重ねて、全体の形を見る
+### AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る
 - URL: https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html
 - One-line: One case of using AI as a sounding board (AI kabeuchi, "hitting a ball against a wall") to research and to come to know things, cut out from how pjdhiro has built this site; the first article in the guide "Ways of Collaborating with AI: A Collection of Notes". Like the blind men and the elephant, every theory and every AI answer is taken as one side, none of them wrong and each wrong somewhere: theories from many fields (in What Is Creation, about 300 from 30 fields) are lined up with the same question, distant sides are layered, and the shape of the whole is pointed to between them. The page calls this insight and likens it to factor analysis, only as a figure: no numbers are gathered and nothing is computed. pjdhiro expects that 60 percent right is enough to serve as scaffolding, and places papers as scaffolding for viewpoints, not as argument. What misses is cut back against the original sources, gaps in judgment are written down and put into the instructions the AI reads every time (an evaluation set, in-context learning), and repeated errors that a machine can detect are moved into automatic checks. Built only from the site's manuscripts and rules and the sources cited there. One case, not a recommended method.
 - Status: updated over time (beta). Written by Claude; pjdhiro's words are quoted and marked.
-- English version: https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html — "An AI Sounding Board, Like the Blind Men and the Elephant: Layer One-Sided Theories to See the Whole", translated by Claude from the Japanese page (2026-12-13; rebuilt 2026-12-14).
+- English version: https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html — "An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole", translated by Claude from the Japanese page (2026-12-13; rebuilt 2026-12-14).
 
 ### AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする
 - URL: https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html
