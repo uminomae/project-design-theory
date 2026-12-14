@@ -1,0 +1,328 @@
+/* 全ページの Menu の隣の「Claude に質問する」（src/ask-page.js が読み込む。決まりは docs/DESIGN-RULES.md §17・2026-12-14）
+   読み物・cs・as・ks・wiki のどれでも同じに見えるよう、窓は色と字をここで決め、ページの変数に頼らない。
+   ボタンは置き場ごとに、隣の Menu と同じ見た目を受ける（読み物は .menu-toggle、cs・as・ks は帯の字、wiki は Quartz の Menu）。 */
+
+.ask-page__trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 44px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.ask-page__trigger svg {
+    flex: none;
+}
+
+/* 読み物・訳：Menu（.menu-toggle）の形をそのまま受け、字だけ和文にそろえる */
+.ask-page__trigger--reader {
+    font-family: var(--sans, sans-serif);
+    font-size: 0.85rem;
+    letter-spacing: 0.02em;
+}
+
+/* cs・as・ks のトップ：上の帯の字の色（各サイトの --cs・--as・--ks-topbar-link-color。as は明るい帯になる）を受ける。
+   広い幅（xl・1200px 以上）では帯の右端、狭い幅では三本線の左 */
+#kesson-topbar {
+    --ask-topbar-color: var(--cs-topbar-link-color, var(--as-topbar-link-color, var(--ks-topbar-link-color, rgba(255, 255, 255, 0.82))));
+    --ask-topbar-hover: var(--cs-topbar-link-hover-color, var(--as-topbar-link-hover-color, var(--ks-topbar-link-hover-color, #fff)));
+}
+
+.ask-page__trigger--navbar {
+    padding: 0 0.85rem;
+    margin-left: auto;
+    margin-right: 0.5rem;
+    border: 1px solid color-mix(in srgb, var(--ask-topbar-color) 35%, transparent);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ask-topbar-color);
+    font: inherit;
+    font-size: 0.85rem;
+}
+
+.ask-page__trigger--navbar:hover,
+.ask-page__trigger--navbar:focus-visible {
+    color: var(--ask-topbar-hover);
+    border-color: color-mix(in srgb, var(--ask-topbar-hover) 60%, transparent);
+    outline: none;
+}
+
+/* 狭い幅で題の欄（.topbar-brand-wrap）が縮まないと、ボタンと三本線が二段目に折れる（320px の ks）。題の欄を縮めて一段に保つ */
+@media (max-width: 1199.98px) {
+    #kesson-topbar .topbar-brand-wrap {
+        flex: 1 1 0;
+        min-width: 0;
+    }
+}
+
+@media (min-width: 1200px) {
+    #kesson-topbar .ask-page__trigger--navbar {
+        order: 3;
+        margin-left: 0.75rem;
+        margin-right: 0;
+    }
+}
+
+/* wiki：Quartz の Menu（.pd-top-nav__summary）と同じ丸 */
+.pd-top-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.ask-page__trigger--wiki {
+    padding: 0.45rem 0.95rem;
+    min-height: 0;
+    border: 1px solid color-mix(in srgb, var(--secondary) 18%, var(--lightgray));
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--light) 92%, white 8%);
+    color: var(--darkgray);
+    font-family: var(--headerFont);
+    font-size: 0.98rem;
+    line-height: 1;
+}
+
+.ask-page__trigger--wiki:hover,
+.ask-page__trigger--wiki:focus-visible {
+    color: var(--secondary);
+}
+
+/* 狭い幅（800px 以下）の wiki は、Menu を横いっぱいに広げる形を保ち、その右に置く */
+@media (max-width: 800px) {
+    .pd-top-nav__details {
+        flex: 1 1 auto;
+    }
+}
+
+/* 狭い幅では吹き出しだけ。名前は title と読み上げ（.ask-page__label を画面の外へ）で伝える */
+@media (max-width: 600px) {
+    .ask-page__trigger {
+        justify-content: center;
+        min-width: 44px;
+    }
+
+    .ask-page__trigger--reader,
+    .ask-page__trigger--navbar {
+        padding: 0 0.7rem;
+    }
+
+    .ask-page__trigger--wiki {
+        padding: 0.45rem 0.7rem;
+        align-self: stretch;
+    }
+
+    .ask-page__label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+    }
+}
+
+/* === 窓 === */
+dialog.ask-page {
+    width: min(600px, calc(100vw - 1.5rem));
+    max-height: 85vh;
+    margin: auto;
+    padding: 1.5rem;
+    border: 1px solid rgba(15, 23, 42, 0.12);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.97);
+    color: #1d2330;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+    font-family: "Noto Sans JP", system-ui, sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
+dialog.ask-page::backdrop {
+    background: rgba(8, 12, 24, 0.45);
+    backdrop-filter: blur(2px);
+}
+
+.ask-page__form {
+    margin: 0;
+}
+
+.ask-page__head {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    margin-bottom: 0.4rem;
+}
+
+.ask-page__title {
+    flex: 1 1 auto;
+    margin: 0;
+    font-family: "Noto Serif JP", serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #1d2330;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.ask-page__how-btn,
+.ask-page__close {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: none;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.ask-page__how-btn span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.4rem;
+    height: 1.4rem;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    font-size: 0.8rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.ask-page__how-btn:is(:hover, :focus-visible),
+.ask-page__close:is(:hover, :focus-visible) {
+    opacity: 1;
+}
+
+.ask-page__page {
+    margin: 0 0 0.8rem;
+    font-size: 0.85rem;
+    color: #4a5263;
+}
+
+.ask-page__page-title {
+    color: #1d2330;
+}
+
+.ask-page__row {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.ask-page__input,
+.ask-page__send {
+    font: inherit;
+    font-size: 0.95rem;
+    color: #1d2330;
+    background: #fff;
+    border: 1px solid rgba(15, 23, 42, 0.18);
+    border-radius: 6px;
+    min-height: 44px;
+    padding: 0.4rem 0.8rem;
+    margin: 0;
+}
+
+.ask-page__input {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: 16px;
+}
+
+.ask-page__send {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.ask-page__input:focus,
+.ask-page__send:is(:hover, :focus-visible) {
+    border-color: #1f3a68;
+    outline: 2px solid rgba(31, 58, 104, 0.25);
+    outline-offset: 0;
+}
+
+.ask-page__account {
+    margin: 0.45rem 0 0;
+    font-size: 0.8rem;
+    color: #4a5263;
+}
+
+/* claude.ai の欄に入る文の見本（打つたびに変わる） */
+.ask-page__preview-label {
+    margin: 1rem 0 0.3rem;
+    font-size: 0.8rem;
+    color: #4a5263;
+}
+
+.ask-page__preview {
+    margin: 0;
+    padding: 0.7rem 0.85rem;
+    max-height: 14rem;
+    overflow: auto;
+    border-radius: 6px;
+    background: #f2f4f7;
+    color: #2b3140;
+    font-family: inherit;
+    font-size: 0.82rem;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* 押すと何が起きるか（popover）。HOME の .site-search__how-pop と同じ形 */
+.ask-page__how {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    height: fit-content;
+    width: min(36rem, calc(100vw - 32px));
+    max-height: calc(100vh - 64px);
+    overflow: auto;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid rgba(15, 23, 42, 0.12);
+    border-radius: 12px;
+    background: #fff;
+    color: #1d2330;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+    font-family: "Noto Sans JP", system-ui, sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.ask-page__how :is(ul, ol) {
+    padding-left: 1.2rem;
+    margin: 0;
+}
+
+.ask-page__how > p {
+    margin: 0 0 0.3rem;
+    font-weight: 600;
+}
+
+.ask-page__how :is(ul, ol) + p {
+    margin-top: 0.9rem;
+}
+
+/* 狭い幅では、入力欄を一行に広げ、「Claude で聞く ↗」をその下に置く */
+@media (max-width: 480px) {
+    dialog.ask-page {
+        padding: 1.1rem;
+    }
+
+    .ask-page__row {
+        flex-wrap: wrap;
+    }
+
+    .ask-page__input {
+        flex-basis: 100%;
+    }
+}
