@@ -1,0 +1,5 @@
+# SEO を済ませた記録。列：ページ（repo の根からの道）・日付・版（英語版と入口は -）・commit・メモ。新しい行を下に足す（scripts/page-ledger.py seo）
+pd/reader/love-driven-dev.html	2026-12-14	1.378	b33828a301a666ce3ef7271d2b25a6489377c842	付箋 i20261214055848txu の語・章の h2・twitter:description。seo-pages.md の物差しを満たした（隠した要約は変えない決め）
+pd/reader/love-driven-dev-en.html	2026-12-14	-	b33828a301a666ce3ef7271d2b25a6489377c842	日本語版と同じ直し
+pd/reader/creative-thinking-en.html	2026-12-14	-	b33828a301a666ce3ef7271d2b25a6489377c842	英語版を作って検索に出した（日本語版は noindex）
+pd/reader/wef-2027-skills-en.html	2026-12-14	-	b33828a301a666ce3ef7271d2b25a6489377c842	英語版を作って検索に出した（日本語版は noindex）

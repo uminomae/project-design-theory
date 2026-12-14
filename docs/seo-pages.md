@@ -94,3 +94,4 @@
 | 2026-12-14 | Love駆動開発（日英）に、現場で効く力を探す人の語を出した（付箋 i20261214055848txu・pjdhiro が判断のページのボタンで選んだ）。Google トレンド（日本・世界、過去 12 か月）では、心理的安全性・傾聴が大きく横ばい、現場力は小さいが伸び、英語は emotional intelligence・active listening・soft skills・psychological safety の順。本文にもうある語（心理的安全性・積極的傾聴・システム思考・自己認識・仕事の未来レポート）を JSON-LD の keywords と `#llm-summary` に出し、description・og・JSON-LD の Article・llms の終わりに WEF の中核スキルとの重なりの一文を足し、章の見出しに「世界経済フォーラム」を入れた。ソフトスキル・ヒューマンスキルは pjdhiro が入れると決め、本文の WEF の人を中心にしたスキルの段に、それと重なる所の多い領域だという一文を足して受けた。現場力・非認知能力は本文に無いので入れていない。 |
 | 2026-12-14 | 表の「見える h2（章）」の行を、Love駆動開発と概論とも ○ に直した。12-12 の直し（章題を summary の中の h2 で置く）が日英の公開ページに出ているのを確かめた（Love駆動開発 45・英語版 55・概論 7）。行だけが古いままだった |
 | 2026-12-14 | Love駆動開発（日英）に twitter:description を足した（og:description と同じ文）。物差しの行はこれで、変えないと決めた隠した要約のほかは ○ になった |
+| 2026-12-14 | ページごとに SEO を済ませた日と版を、台帳 `docs/page-ledger.md`（材料 `docs/page-ledger-seo.tsv`・`scripts/page-ledger.py seo`）に残すことにした。この表は物差しと入口ごとの照らし、台帳はページごとの済んだ日と版 |
