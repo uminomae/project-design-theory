@@ -46,8 +46,8 @@
     box.appendChild(el('h3', 'eg-panel__title', t + '　' + T[0] + ' × レベル ' + l + '　' + LEVELS[l - 1]));
     var dl = el('dl', 'eg-panel__dl');
     function item(k, v) { dl.appendChild(el('dt', null, k)); var dd = el('dd', null); if (typeof v === 'string') dd.textContent = v; else dd.appendChild(v); dl.appendChild(dd); }
-    item('見本の題', title(t, l));
-    item('様子', NOTES[t - 1][l - 1]);
+    item('人物像', title(t, l));
+    item('現れ方', NOTES[t - 1][l - 1]);
     item('健全さ', RANGE(l) + 'の範囲（レベル 1〜3 が健全、4〜6 が通常、7〜9 が不健全）');
     item('根の恐れ', T[1]);
     item('根の願い', T[2]);
@@ -172,7 +172,7 @@
         shade(b, l);
         var ti = title(t, l);
         b.textContent = ti;
-        b.setAttribute('aria-label', '型 ' + t + ' ' + TYPES[t - 1][0] + '、レベル ' + l + ' ' + LEVELS[l - 1] + '、見本の題 ' + ti);
+        b.setAttribute('aria-label', '型 ' + t + ' ' + TYPES[t - 1][0] + '、レベル ' + l + ' ' + LEVELS[l - 1] + '、人物像 ' + ti);
         b.dataset.t = String(t);
         b.dataset.l = String(l);
         td.appendChild(b);
