@@ -527,6 +527,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 何をつくるかと、何を観るか（ノート・エフェクチュエーションと心の現状分析手法を重ねる・日本語だけ・2026-12-14・付箋 i20261214081022ew4）
+        ROOT / "knowledge/research/psyche-effectuation/READER-psyche-effectuation.md",
+        ROOT / "scripts/reader-psyche-effectuation-template.html",
+        ROOT / "reader/psyche-effectuation.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/reading-directions/READER-reading-directions.md",
         ROOT / "scripts/reader-reading-directions-template.html",
         ROOT / "reader/reading-directions.html",

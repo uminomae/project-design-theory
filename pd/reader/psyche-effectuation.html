@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/psyche-effectuation.html を直接編集しないでください。
+  正本:   knowledge/research/psyche-effectuation/READER-psyche-effectuation.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - ノート（2026-12-14・付箋 i20261214081022ew4）。日本語だけ。心の現状分析手法の「広がり」と HOME の棚（心の現状分析手法の下）から結ぶ。工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - やり方の紹介のページの決まり（docs/rules/structure.md の「ノート」）を当てる。申し送りの正本は knowledge/research/method-pages/llm-handover.json
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる」のページです（工事中）。エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。
+  本人の見方は「pjdhiro は…と見ています」の文で示す。ほかの文は Claude。原則の中身は論文の頁で引き、五つの比喩の名は effectuation.org を出典にする。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
+    <meta name="pd-page-kind" content="pjdhiro-method">
+    <title>何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。">
+    <meta property="og:title" content="何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる">
+    <meta property="og:description" content="エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる">
+    <meta name="twitter:description" content="エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-14">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる",
+          "description": "エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。",
+          "keywords": "エフェクチュエーション, effectuation, サラスバシー, Sarasvathy, コーゼーション, 手中の鳥, 許容可能な損失, クレイジーキルト, レモネード, 飛行機のパイロット, 心の現状分析手法, 意思決定, 起業家, 内発的動機, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-14",
+          "dateModified": "2026-12-14",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "エフェクチュエーション"}, {"@type": "Thing", "name": "心の現状分析手法"}, {"@type": "Thing", "name": "意思決定"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow" data-page-kind="pjdhiro-method">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる」のページです（工事中）。エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が調査し、執筆しています。</b>最終更新：2026-12-14<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：<b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/psyche-effectuation/READER-psyche-effectuation.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <p class="reader-subtitle">ノート：意思決定の論を、言葉の層と、その手前の層で重ねる</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--ノート（2026-12-14・付箋 i20261214081022ew4）。形・題・日本語だけ・心の現状分析手法の「広がり」からのリンクは、判断のページで pjdhiro が選んだ。馴染むかを確かめるページで、合わせにいかない。一次の文で言える一致と、Claude の読みと、ずれを分けて書く。五つの比喩の名は effectuation.org を出典にし、2001 年の論文の言葉として書かない。調べの記録や Issue を読者に指さない-->
+
+<div class="reader-lead glow-card" id="pe-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>エフェクチュエーションは、熟練の起業家が、声に出して考えながら事業の課題を解いた記録から、何をつくるかの決め方を取り出した論です。心の現状分析手法は、決める人の中で、心がいまどう動いているかを観るやり方です。</p>
+<p>二つは、本当に馴染むのでしょうか。原典の頁で並べると、ずれのほうが目立ちます。それでも重ねてみると、エフェクチュエーションが名前だけを挙げ、どう観るかを書いていない所が、いくつか見えてきます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<div class="reader-lead"><span class="reader-lead__label">問い</span>
+心の現状分析手法は、エフェクチュエーションと馴染むのか。
+</div>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>一次の文どうしで言える一致は、一つです。エフェクチュエーションは、未来を制御できる限り予測しなくてよい、と書きます。心の現状分析手法は、分析の精度を詰めず、可能性の範囲をカバーするように対処する、と書きます。</p>
+<p>ほかの原則との重なりは、Claude の読みです。どれにも大きなずれがあります。エフェクチュエーションは外へ働きかけて何をつくるかを決める論で、心の現状分析手法は内を静めていま何が起きているかを観るやり方です。</p>
+<p>二つは、同じ意思決定を、違う層で見ています。エフェクチュエーションが拾ったのは、起業家の発言や思考という、言葉や記号の層です。このサイトは、その手前の、心や身体の信号の層から組み立てています。だから、エフェクチュエーションの原則が名前だけを挙げている所（自分は誰か・誰と組むか・何を失えるか・驚き）に、心の何を観るかを足すことができます。この重ね方は Claude の読みです。</p>
+</div>
+
+<p class="reader-lead"><span class="reader-lead__label">注意</span>二つの論を重ねた読みの一つです。エフェクチュエーションの紹介でも、心の現状分析手法の手引きでもありません。</p>
+
+<details class="acc"><summary>このサイトの書き方</summary>
+
+<p>pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が調べて答えます（「<a href="ai-collab.html">AI協働の進め方</a>」）。このページも、Claude が原典を読んで書きました。</p>
+</details>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>重ねた読みの一つとして読む：「馴染む」と言い切ったページではありません。一次の文で言える一致は一つで、ほかの重なりは Claude の読みです。</li><li>一つに丸めない：二つの「制御」は別のものです。コーゼーションを記号の側、エフェクチュエーションを心の側、と当てないでください。</li><li>名前の出どころを分ける：五つの比喩の名は effectuation.org のもので、2001 年の論文の言葉ではありません。</li><li>本人の見方と Claude の説明を分ける：「pjdhiro は…と見ています」の文が本人の見方で、ほかの文は Claude の説明です。</li><li>いつ使うか・何を返すかは、巻末の節「<a href="#pe-ai">AI がこのページを使うとき</a>」にあります。</li></ul></details>
+<div class="reader-overview-end"></div>
+
+<details class="sec" id="エフェクチュエーションは何を書いた論か" open><summary><h2 class="sec-h2">エフェクチュエーションは、何を書いた論か</h2></summary><div class="secbody">
+
+
+<p><a id="pe-what"></a>エフェクチュエーションは、経営学者のサラスバシー（Sarasvathy）が、熟練の起業家の考え方を調べて名付けた論です。</p>
+<h3 id="手段から始めて目標をつくる">手段から始めて、目標をつくる</h3>
+<p>目標を先に決め、そこへ行く一番よい手段を選ぶ考え方を、サラスバシーはコーゼーションと呼びます。エフェクチュエーションは逆に、手元の手段から始め、関わる人と一緒に、目標をあとからつくっていきます（Sarasvathy の Darden の論文）。</p>
+<p>二つは、どちらか一方を選ぶものではありません。サラスバシーは、二つとも人の推論の一部で、同時に、重なり合って働くと書いています。論文で二つを対にしたのは、説明を分かりやすくするためだ、とも書いています（Sarasvathy 2001, p.245）。</p>
+<h3 id="五つの原則">五つの原則</h3>
+<p>いまよく知られている五つの原則の名は、提唱者たちの研究の集まりのサイト（effectuation.org の「Effectuation 101」）にあります。中身は、論文の頁で引きます。</p>
+<ul>
+<li><strong>手中の鳥（Bird in Hand）</strong>：自分は誰か・何を知っているか・誰を知っているか、という手元の手段から始める（Read ほか 2009, 表 1, p.3）</li>
+<li><strong>許容可能な損失（Affordable Loss）</strong>：見返りの予測でなく、失っても耐えられる額で決める。額は、持っているお金や暮らしなど、すでに分かっていることから決める（Sarasvathy &amp; Dew 2005, pp.554–555）</li>
+<li><strong>クレイジーキルト（Crazy Quilt）</strong>：約束してくれる人と組む。加わる人ごとに、手段と制約が増えていく（Read ほか 2009, 表 1, p.3・Sarasvathy &amp; Dew 2005, p.556）</li>
+<li><strong>レモネード（Lemonade）</strong>：驚きを避けず、予期しないことを新しい機会に変える（Read ほか 2009, 表 1, p.3）</li>
+<li><strong>飛行機のパイロット（Pilot in the Plane）</strong>：未来を制御できる限り、予測しなくてよい（Sarasvathy 2001, p.252）</li>
+</ul>
+<p>2001 年の論文では、原則は四つで、名前も違います（許容できる損失・戦略的な提携・偶然の活用・予測できない未来の制御。Sarasvathy 2001, p.252）。比喩の名は、のちに付いたものです。</p>
+<h3 id="どうやって調べたか">どうやって調べたか</h3>
+<p><a id="pe-method"></a>サラスバシーは 1997 年に、売上 2 億ドルから 65 億ドルの会社を作った 30 人の創業者を訪ね、同じ 10 の課題を、約 2 時間、声に出して考え続けながら解いてもらいました。その録音を書き起こして分析し、原則を取り出しています（Sarasvathy の Darden の論文）。</p>
+<p>マーケティングの課題で比べた研究（Read ほか 2009）では、熟練の起業家 27 人と、起業の経験の少ない管理職 37 人に、同じように声に出して考えてもらいました。熟練の起業家は、会社を作って 10 年以上とどまり、上場させ、年に 2 億ドル以上を売り上げるまでにした人で、全員が男性でした（p.7）。</p>
+</div></details><details class="sec" id="二つは違う層を見ている" open><summary><h2 class="sec-h2">二つは、違う層を見ている</h2></summary><div class="secbody">
+
+
+<p><a id="pe-layers"></a>エフェクチュエーションと心の現状分析手法は、何を拾っているかが違います。</p>
+<h3 id="エフェクチュエーションが拾ったもの">エフェクチュエーションが拾ったもの</h3>
+<p>エフェクチュエーションの材料は、起業家が課題を解きながら話した言葉です。拾えるのは、言葉にされた考え、つまり言葉や記号で行われる情報の処理です。話しているあいだに、心や身体で何が起きていたかは、言葉にされない限り材料に入りません。</p>
+<p>起業家の行動が先にあり、エフェクチュエーションは、それを外から切り出して名付けた論です。</p>
+<h3 id="心の現状分析手法が観るもの">心の現状分析手法が観るもの</h3>
+<p>心の現状分析手法は、その手前の層を観ます。止観で観る側の心を静め、相手に溶け込み、手がかりと照らし合わせ、穴・圧・耐性の要因に分け、三つの軸でモデル化します（<a href="psyche-asis.html">心の現状分析手法</a>）。思考は、身体や心の信号が処理された結果の上で動いている、とこのサイトは見ています（<a href="emotional-processing.html#ep-layers">感情処理とは</a>）。</p>
+<p>pjdhiro は、このサイトを一言でいえば意思決定の論で、エフェクチュエーションよりもさらに、起業家の内面の謎（内発的動機や、決めるまでの過程）を追いかけている、と見ています。エフェクチュエーションが調べた起業家と同じことを、やっている人の一人として、中から書いている、という位置です。</p>
+<h3 id="成功した人だけを見ない">成功した人だけを見ない</h3>
+<p>エフェクチュエーションの調べの相手は、大きく成功した熟練の起業家でした（上の「どうやって調べたか」）。サラスバシー自身は、一つの成功した会社の陰には、いくつもの「失敗した」会社があり、規範があるとすれば失敗を避けることより扱うことにある、と書いています（Sarasvathy 2001, p.259）。</p>
+<p>このサイトは、誰もが自分の人生の起業家のように生きている、と見ます。行動に善悪をつけず、成功した人だけに絞りません。起業家に焦点を当てることもできる、汎用の見方です。</p>
+</div></details><details class="sec" id="原則ごとに照らし合わせる" open><summary><h2 class="sec-h2">原則ごとに、照らし合わせる</h2></summary><div class="secbody">
+
+
+<p><a id="pe-table"></a>原則ごとに、一次の文で言える一致と、Claude の読みと、ずれを分けて並べます。</p>
+<div class="tablefit pe-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>原則（一次の文）</th>
+<th>心の現状分析手法の所</th>
+<th>一次の文で言える一致</th>
+<th>Claude の読み</th>
+<th>ずれ・馴染まない所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="原則（一次の文）">手中の鳥：自分は誰か・何を知っているか・誰を知っているか、から始める</td>
+<td data-label="心の現状分析手法の所">止観で観る側の心を静め、自分が感じていることを指さす</td>
+<td data-label="一次の文で言える一致">言える文は無い</td>
+<td data-label="Claude の読み">いまの自分の心を観ることは、「自分は誰か」の棚卸しに近いのかもしれない</td>
+<td data-label="ずれ・馴染まない所">手中の鳥は、外へ働きかけるための手段の棚卸し。止観は観る前の準備で、手段として使う向きが無い</td>
+</tr>
+<tr>
+<td data-label="原則（一次の文）">許容可能な損失：失っても耐えられる額で決める</td>
+<td data-label="心の現状分析手法の所">穴・圧・耐性。圧が耐性を超えていれば、受け取り方が守りの側へ寄るかもしれない</td>
+<td data-label="一次の文で言える一致">言える文は無い</td>
+<td data-label="Claude の読み">耐性は、心の側の「失っても耐えられる幅」に当たるのかもしれない</td>
+<td data-label="ずれ・馴染まない所">許容可能な損失は、決める人が先に決める上限。耐性は観る相手の状態で、本人が決める上限ではない。お金と時間か、心の負荷か、も違う</td>
+</tr>
+<tr>
+<td data-label="原則（一次の文）">クレイジーキルト：約束してくれる人と組み、手段と制約を増やす</td>
+<td data-label="心の現状分析手法の所">溶け込む。自己刷新は、関わる相手にも同時に起きる</td>
+<td data-label="一次の文で言える一致">言える文は無い</td>
+<td data-label="Claude の読み">相手と一緒に変わっていく所は、一緒にキルトを縫う所に近いのかもしれない</td>
+<td data-label="ずれ・馴染まない所">キルトは約束と交渉で縫う。溶け込むは感じることで、約束を取りつけない</td>
+</tr>
+<tr>
+<td data-label="原則（一次の文）">レモネード：予期しないことを、新しい機会に変える</td>
+<td data-label="心の現状分析手法の所">抱持：曖昧さや、わからなさに耐える</td>
+<td data-label="一次の文で言える一致">言える文は無い</td>
+<td data-label="Claude の読み">予期しないものを避けずに抱える所は近い</td>
+<td data-label="ずれ・馴染まない所">レモネードは驚きを機会に変えて使う。心の現状分析手法は抱えて消化するまでで、機会に変えるとは書いていない</td>
+</tr>
+<tr>
+<td data-label="原則（一次の文）">飛行機のパイロット：未来を制御できる限り、予測しなくてよい</td>
+<td data-label="心の現状分析手法の所">照らし合わせは手がかりまで。精度は詰めず、可能性の範囲をカバーするように対処する</td>
+<td data-label="一次の文で言える一致">予測の精度に頼らずに動く</td>
+<td data-label="Claude の読み">—</td>
+<td data-label="ずれ・馴染まない所">エフェクチュエーションの制御は、行動で環境をつくること。心の現状分析手法でいう制御は、守りたい穴を守る手立ての一つで、心理的防衛機制と並ぶ健全な制御。同じ語で、別のもの</td>
+</tr>
+<tr>
+<td data-label="原則（一次の文）">コーゼーションとの対：二つの論理は、重なって働く</td>
+<td data-label="心の現状分析手法の所">頭で記号を扱うことと、心を観ることは、別々に動いていない</td>
+<td data-label="一次の文で言える一致">言える文は無い（心の現状分析手法は、二つの論理を名指さない）</td>
+<td data-label="Claude の読み">どちらも、二つを対立させずに重ねて扱う</td>
+<td data-label="ずれ・馴染まない所">コーゼーションを記号の側、エフェクチュエーションを心の側、と当てることはできない。エフェクチュエーションは、記号と感情を分けていない</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>原則の中身の頁は、上の「五つの原則」に書いています。心の現状分析手法の所は、<a href="psyche-asis.html">心の現状分析手法</a>の本文から取りました。</p>
+</div></details><details class="sec" id="名前を挙げて観方を書いていない所" open><summary><h2 class="sec-h2">名前を挙げて、観方を書いていない所</h2></summary><div class="secbody">
+
+
+<p><a id="pe-join"></a>上の表のずれは、重ねると、つなぎ目にも見えてきます。エフェクチュエーションは、決めるときに手がかりにするものの名前を挙げています。けれども、それをどう観るかは書いていません。そこに、心の現状分析手法が入ります。この節は、Claude の読みです。</p>
+<ul>
+<li><strong>手中の鳥の「自分は誰か」</strong>：始める手段に挙げていますが、自分をどう観るかは書いていません（Read ほか 2009, 表 1, p.3）。ここに、止観と、自分を一段上から観ること（<a href="metacognition.html">メタ認知とは</a>）が入ります。</li>
+<li><strong>クレイジーキルトの「自分で加わる人」</strong>：仲間は、自分で選んで加わる人だ、と書きます（Sarasvathy &amp; Dew 2005, p.556）。相手の何を観るかは書いていません。ここに、溶け込むと照らし合わせるが入ります。</li>
+<li><strong>許容可能な損失の「すでに分かっていること」</strong>：持っているお金や暮らしから、失える額を決める、と書きます（Sarasvathy &amp; Dew 2005, pp.554–555）。心の負荷は入っていません。ここに、穴・圧・耐性が入ります。</li>
+<li><strong>レモネードの「驚き」</strong>：驚きを機会に変えよ、と書きます（Read ほか 2009, 表 1, p.3）。驚いたときに、心が守りに寄ることは書いていません。ここに、三つの軸（悪と弱・防衛と制御・自と他）が入ります。</li>
+</ul>
+<p>Darden の論文は、目標が、創業者たちのさまざまな想像と、多様な願いから生まれてくる、とも書いています。その願いがどこから来るのか（<a href="intrinsic-motivation.html">内発的動機とは</a>）も、エフェクチュエーションは名前を挙げるところで止まっています。</p>
+<h3 id="重ねるときに気をつける所">重ねるときに、気をつける所</h3>
+<p>エフェクチュエーションも、考え方（effectual reasoning）の論で、行動だけを書いた論ではありません。だから、「エフェクチュエーションは行動、心の現状分析手法は認知」と分けるより、どう決めるか（手段・約束・損失）と、心の何を観るかの、二つの層を重ねる、と言うほうが原典に合います。</p>
+<p>このサイトのデザインフローの段でいえば、心の現状分析手法は「現状を分析する」に、エフェクチュエーションは「構想する」から「実行する」に入ります（<a href="design-flow.html">デザインフロー</a>）。</p>
+<p>許容可能な損失は、四つの研究・783 社をまとめた分析で、新しい事業の業績と有意な関わりが出ませんでした（Read, Song &amp; Smit 2009, p.583）。原則のどれもが、同じように確かめられているわけではありません。</p>
+</div></details><details class="sec" id="ai-がこのページを使うとき" open><summary><h2 class="sec-h2">AI がこのページを使うとき</h2></summary><div class="secbody">
+
+
+<p><a id="pe-ai"></a>このページは、AI に読ませて使うこともできます。たとえば、起業や新しい事業の意思決定を、心の側からも見たいときです。そのとき AI に守ってほしいことを、畳みに置いています。</p>
+<details class="acc"><summary>AI に守ってほしいこと</summary>
+
+<h4 id="いつ使うか">いつ使うか</h4>
+<ul>
+<li>エフェクチュエーションの原則を、決める人の心の動きと重ねて考えたいとき</li>
+<li>予測の効かない場面で、何をつくるかと、いま何が起きているかを、両方見たいとき</li>
+</ul>
+<h4 id="一つに丸めない">一つに丸めない</h4>
+<ul>
+<li>「馴染む」と言い切らないでください。一次の文で言える一致は一つで、ほかは Claude の読みです</li>
+<li>二つの「制御」を、同じものとして扱わないでください</li>
+<li>コーゼーションを記号の側、エフェクチュエーションを心の側、と当てないでください</li>
+<li>五つの比喩の名を、2001 年の論文の言葉として書かないでください</li>
+</ul>
+<h4 id="何を返すか">何を返すか</h4>
+<ul>
+<li>原則の中身は、論文の頁で引いてください</li>
+<li>確かめられないことは、確かめられないと書きます</li>
+</ul>
+<h4 id="本人の言葉とai-の説明を分ける">本人の言葉と、AI の説明を分ける</h4>
+<ul>
+<li>「pjdhiro は…と見ています」の文は、本人の見方です。ほかの文は、Claude が書いた説明です</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="関連するページ" open><summary><h2 class="sec-h2">関連するページ</h2></summary><div class="secbody">
+
+
+<p><a id="pe-links"></a>このページは、次のページと重ねて読めます。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法</span><span class="reader-linkcard__sub">止観・溶け込む・照らし合わせる・要因に分ける・三つの軸の、五つの見方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="decision-making.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">意思決定とは</span><span class="reader-linkcard__sub">決めることが、研究でどう言われてきたかを見る概念ページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/decision-making.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-management">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">エフェクチュエーションを、ほかの経営学の考え方と並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html#ldd-management</span></span>
+</a>
+</div>
+
+</div></details><details class="sec" id="出典" open><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+
+
+<p><a id="pe-refs"></a></p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Sarasvathy, S. D. (2001). Causation and Effectuation: Toward a Theoretical Shift from Economic Inevitability to Entrepreneurial Contingency. <em>Academy of Management Review</em>, 26(2), 243–263（<a href="https://doi.org/10.5465/amr.2001.4378020">DOI</a>・<a href="https://effectuation.org/hubfs/Journal%20Articles/2016/06/amr01-inevitability-to-contingency-1.pdf">effectuation.org が置いた誌面の写し</a>。本文で確認。pp.245・252・259）</li>
+<li>Sarasvathy, S. D. What makes entrepreneurs entrepreneurial? Darden Graduate School of Business Administration, University of Virginia（<a href="https://web.archive.org/web/20120831225349/http://effectuation.org:80/sites/default/files/documents/what-makes-entrepreneurs-entrepreneurial-sarasvathy.pdf">effectuation.org にあった写しの Wayback の記録・2012-08-31</a>。本文で確認。1 頁目の調べ方と、二つの考え方の説明）</li>
+<li>Sarasvathy, S. D., &amp; Dew, N. (2005). New market creation through transformation. <em>Journal of Evolutionary Economics</em>, 15(5), 533–565（<a href="https://hdl.handle.net/10945/41240">米海軍大学院の機関リポジトリの写し</a>。本文で確認。pp.554–556）</li>
+<li>Read, S., Dew, N., Sarasvathy, S. D., Song, M., &amp; Wiltbank, R. (2009). Marketing under Uncertainty: The Logic of an Effectual Approach. <em>Journal of Marketing</em>, 73(3), 1–18（<a href="https://doi.org/10.1509/jmkg.73.3.001">DOI</a>・<a href="https://effectuation.org/hubfs/Journal%20Articles/2017/06/Marketing-under-Uncertainty.pdf">effectuation.org が置いた誌面の写し</a>。本文で確認。表 1 p.3・p.7）</li>
+<li>Read, S., Song, M., &amp; Smit, W. (2009). A meta-analytic review of effectuation and venture performance. <em>Journal of Business Venturing</em>, 24(6), 573–587（<a href="https://doi.org/10.1016/j.jbusvent.2008.02.005">DOI</a>・<a href="https://effectuation.org/hubfs/Journal%20Articles/2017/05/A-meta-analytic-review-of-effectuation-and-venture-performance.pdf">effectuation.org が置いた誌面の版</a>。本文で確認。p.583）</li>
+<li>Effectuation 101. effectuation.org（<a href="https://effectuation.org/effectuation-101">本文</a>。2026-12-14 に本文を確認。五つの原則の名）</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="psyche-asis.html">心の現状分析手法</a> ・
+                <a href="decision-making.html">意思決定とは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
