@@ -1636,6 +1636,15 @@
     }
    ]
   },
+  "reader/site-architecture.html": {
+   "title": "サイトのアーキテクチャ",
+   "overview": [
+    {
+     "label": "このページ",
+     "text": "このサイトの公開ページを、ファイルの集まりとして説明する設計書です。中身の解説はしません。節立ては arc42 の 12 の節に、図は C4 モデルの段に、ページの種類は OASIS DITA の型に従います。範囲は人が読む HTML の側だけで、GitHub の Markdown の原稿（LLM が読む側）は、あとで別の図にします。"
+    }
+   ]
+  },
   "reader/site-evaluation.html": {
    "title": "このサイトの評価",
    "overview": [
