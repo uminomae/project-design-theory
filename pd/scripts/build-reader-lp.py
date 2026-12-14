@@ -1175,6 +1175,14 @@ PAGES = [
         "flow",
     ),
     (
+        # リーダーシップとは（工事中）。リーダーシップの語を、権利の切れた本と無料で読める論文で本文を読めたところだけで置く
+        # 概念ページ。社会的影響力は、集団や組織の内と外に向く影響で分けて置く（2026-12-14）
+        ROOT / "knowledge/research/leadership/READER-leadership.md",
+        ROOT / "scripts/reader-leadership-template.html",
+        ROOT / "reader/leadership.html",
+        "flow",
+    ),
+    (
         # 般若心経とは（工事中）。玄奘訳を段ごとに読み、学派ごとの読みと成り立ちの論争を割れたまま並べる概念ページ。
         # 不二（非二元）とはと Love駆動開発に散っていた心経の説明を一つにまとめた（2026-12-12）
         ROOT / "knowledge/research/heart-sutra/READER-heart-sutra.md",
