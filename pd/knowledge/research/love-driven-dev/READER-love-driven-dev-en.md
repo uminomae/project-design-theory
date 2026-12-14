@@ -1819,7 +1819,7 @@ Sources: [*Seisenban Nihon kokugo daijiten*, "開発 (kaihatsu)"](https://kotoba
 
 <details><summary>More — what grows without intention is also included in development</summary>
 
-The word development is easily taken, as in business development or product development, as the act of people intentionally making something and moving it along as they wish. Moving things along intentionally certainly is part of development. But as seen at the head of this chapter, intention, control and consciousness all seem less certain than the words suggest. pjdhiro includes in development what is developed unconsciously without intention, what grows, and what changes.
+The word development can be taken, as in business development or product development, as the act of people intentionally making something and moving it along as they wish. Moving things along intentionally certainly is part of development. But as seen at the head of this chapter, intention, control and consciousness all seem less certain than the words suggest. pjdhiro includes in development what is developed unconsciously without intention, what grows, and what changes.
 
 After reading this section, pjdhiro posed this question.
 
@@ -2266,7 +2266,7 @@ Following the answer of the first half, what moves the whole of what is called d
 
 ### Checking and fixing, and self-renewal
 
-<a id="ldd-debug"></a>The work of development has stages of checking and fixing what was made, such as testing, debugging and refactoring. These are often spoken of as unglamorous work for maintaining quality, and tend to be taken as something separate from creation, which produces something new. What are the stages of checking and fixing for?
+<a id="ldd-debug"></a>The work of development has stages of checking and fixing what was made, such as testing, debugging and refactoring. These can look like unglamorous work for maintaining quality, and seem separate from creation, which produces something new. What are the stages of checking and fixing for?
 
 <strong>pjdhiro's view (translated by Claude):</strong>Debugging and refactoring may also exist for creation. At least in the sense of self-renewal. I think it gains something like mental strength that doesn't let others manipulate your life and doesn't create hesitation in your thinking. It doesn't mean not listening to others. It's for taking them as reference and including them.
 
