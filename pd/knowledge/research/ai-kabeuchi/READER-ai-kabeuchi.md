@@ -5,7 +5,14 @@
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>AI の答えは、一つずつ確かめきれません。それでも調べものに使えるのはなぜか。このサイトを作ってきた pjdhiro のやり方から、AI 壁打ちを調べることに使う一例を切り取りました。</p>
 <p>芯は、群盲象を評す（目の見えない人たちが象の別々の所を触り、それぞれ違うものだと言った、というたとえ）の構えです。AI の答えも論も、一つずつは一面でも、重ねると、どの面にも直には書かれていない形が見えてきます。</p>
-<p>AI 壁打ちを、自己分析に使うやり方を探していた方には、別のノート「<a href="ai-kabeuchi-self.html">AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする</a>」があります。</p>
+</div>
+
+AI 壁打ちを、自己分析に使うやり方を探していた方には、別のノートがあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ai-kabeuchi-self.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする</span><span class="reader-linkcard__sub">AI を人の平均的な読みとして使い、自分の判断の仕方を AI に先に予想させ、外れた所を自分の輪郭として書き留める一例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -18,7 +25,11 @@ AI の答えを一つずつ確かめきれないとき、AI 壁打ちを、調�
 <p>pjdhiro は、AI と多くの分野の論を集め、一つずつを象の一面として並べます。どれも間違えてはいないが、どれもどこか間違えている、という見方です。<!--出どころ:decisions 2026-12-14--></p>
 <p>pjdhiro は、Claude の書くことが 6 割当たっていれば、発散思考の足場として働く、と見ています。<!--出どころ:decisions 2026-12-13-->一つの答えで決めず、ほかの面と重ねて見るので、外れた所があっても足場になります。</p>
 <p>ここでいう洞察は、いくつもの面が別々の向きに引き合う、そのあいだの一点を指し示すことです。統計の手法の因子分析が、多くの測った値の重なりから、直には測れない共通の因子を見ようとするのに、たとえられます。</p>
-<p>外れた 4 割には、二つの手を打ちます。<strong>原典に当たって削る。判断のずれを書き留めて、AI が毎回読む指示に入れる。</strong>同じずれを、次からくり返しにくくするためです。</p>
+<p>外れた 4 割には、二つの手を打ちます。</p>
+<ol class="reader-lead__list">
+<li>原典に当たって削る。</li>
+<li>判断のずれを書き留めて、AI が毎回読む指示に入れる。同じずれを、次からくり返しにくくするためです。</li>
+</ol>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。</p>
