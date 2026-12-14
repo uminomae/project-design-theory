@@ -20,11 +20,11 @@
 
 <!--STAGE-FEATURES-->
 
-同じ段階の記述から、私の中心・眺められるもの・他者の見え方・主な関心の四つを取り、段階のボタンで動かして見る試しの図もあります。
+同じ段階の記述から、私の中心・自分で眺められるもの・他者の見え方・主な関心の四つを取り、段階のボタンで動かして見る試しの図もあります。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="self-stage-circle.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">能動・受動と Falling を、自他と認知の円に置く（試し）</span><span class="reader-linkcard__sub">段階を移すと、何を眺められ、何の中から見ているかが円の上で動く。語の縮めと角度は Claude の仮</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">能動・受動と Falling を、自他と認知の円に置く（試し）</span><span class="reader-linkcard__sub">段階を移すと、自分の何を眺められ、何の中から見ているかが円の上で動く。語の縮めと角度は Claude の仮</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/self-stage-circle.html</span></span>
 </a>
 </div>
 
