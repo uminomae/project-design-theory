@@ -7,6 +7,14 @@
 <p>二つは、本当に馴染むのでしょうか。原典の頁で並べると、ずれのほうが目立ちます。それでも重ねてみると、エフェクチュエーションが名前だけを挙げ、どう観るかを書いていない所が、いくつか見えてきます。</p>
 </div>
 
+<p>エフェクチュエーションそのものの説明（定義・原則・調べ方）は、概念ページにまとめています。</p>
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="effectuation.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">エフェクチュエーションとは</span><span class="reader-linkcard__sub">手元の手段から始めて、作れる結果を選ぶ。原典で言える一般の説明を置く概念ページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/effectuation.html</span></span>
+</a>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <div class="reader-lead"><span class="reader-lead__label">問い</span>
@@ -33,7 +41,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <!--OPEN-->
 
-<a id="pe-what"></a>エフェクチュエーションは、経営学者のサラスバシー（Sarasvathy）が、熟練の起業家の考え方を調べて名付けた論です。
+<a id="pe-what"></a>エフェクチュエーションは、経営学者のサラスバシー（Sarasvathy）が、熟練の起業家の考え方を調べて名付けた論です。語の説明は、概念ページ「[エフェクチュエーションとは](effectuation.html)」にまとめています。
 
 ### 手段から始めて、目標をつくる
 
@@ -163,6 +171,9 @@ Darden の論文は、目標が、創業者たちのさまざまな想像と、�
 <a id="pe-links"></a>このページは、次のページと重ねて読めます。
 
 <div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="effectuation.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">エフェクチュエーションとは</span><span class="reader-linkcard__sub">エフェクチュエーションの定義・原則・調べ方を、原典で読めたところだけで置く概念ページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/effectuation.html</span></span>
+</a>
 <a class="reader-linkcard glow-link" href="psyche-asis.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法</span><span class="reader-linkcard__sub">止観・溶け込む・照らし合わせる・要因に分ける・三つの軸の、五つの見方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
 </a>
