@@ -103,7 +103,7 @@ pjdhiro compares shikan to three things.<!--出どころ:発言 2026-12-11-->
 
 <details><summary>In the ninja arts</summary>
 
-<strong>pjdhiro's view (translated by Claude):</strong>I interpret shikan and seishin (正心, the right mind) in the ninja arts as similar. If you can point even at selfish desire, you can see what is clouding the mind. If that cloud of desire can be removed, some ways of solving problems become possible.<!--出どころ:発言 2026-12-11-->
+<strong>pjdhiro's view (translated by Claude):</strong> I interpret shikan and seishin (正心, the right mind) in the ninja arts as similar. If you can point even at selfish desire, you can see what is clouding the mind. If that cloud of desire can be removed, some ways of solving problems become possible.<!--出どころ:発言 2026-12-11-->
 
 *Bansenshūkai* (萬川集海), a book that collects the ninja arts, compiled in 1676 according to the National Archives of Japan, places seishin at the root of the arts. Seishin means not using the arts for selfish desire, and as selfish desire fades, the mind becomes clear, like the moon when the clouds have cleared (<a href="https://www.digital.archives.go.jp/item/4465133">description and images of the manuscript</a>, in Japanese; <a href="https://www.digital.archives.go.jp/item/4465135">the seishin volume</a>).
 
@@ -130,7 +130,7 @@ More: [What Is Shikan](shikan.html#sk-pjdhiro) (in Japanese).
 
 <a id="pa-merge"></a>The second is merging into the other.
 
-<strong>pjdhiro's view (translated by Claude):</strong>With the initialized mind, I thin the boundary between myself and the other, and feel as if fusing with them. I think it is what is called emotional contagion, mother–infant non-separation, transference, or the forming of rapport.<!--出どころ:発言 2026-12-11-->
+<strong>pjdhiro's view (translated by Claude):</strong> With the initialized mind, I thin the boundary between myself and the other, and feel as if fusing with them. I think it is what is called emotional contagion, mother–infant non-separation, transference, or the forming of rapport.<!--出どころ:発言 2026-12-11-->
 
 This step is only for looking at another person's mind. When looking at one's own mind (self-analysis), skip this step and go on to the next.
 
@@ -171,7 +171,7 @@ More: [What Are Developmental Stages: anxiety and defense at each stage](develop
 
 ### Matching stops at clues
 
-<strong>pjdhiro's view (translated by Claude):</strong>I don't push the precision of the analysis. I am not a doctor, so the purpose is different.<!--出どころ:発言 2026-12-11-->
+<strong>pjdhiro's view (translated by Claude):</strong> I don't push the precision of the analysis. I am not a doctor, so the purpose is different.<!--出どころ:発言 2026-12-11-->
 
 - Making the analysis finer does not always help to solve problems. Acceptance, inclusion and empathy often seem to work better than analysis and interpretation. This is because in projects, the purpose is more often the other person's long-term change or a short-term response than a diagnosis made the way a doctor would<!--出どころ:発言 2026-12-11-->
 - Neither stage nor personality divides sharply into zero or one. They are spectrums, with degrees of strength. What matching shows is no more than a clue. The response is made so as to cover that range of possibilities<!--出どころ:発言 2026-12-10-->
@@ -182,7 +182,7 @@ What follows is supplementary. The overlap with the books of the ninja arts and 
 
 <details><summary>In the ninja arts</summary>
 
-<strong>pjdhiro's view (translated by Claude):</strong>With the table of 81, I see through the desires and fears that could be called gaps in the mind. Including the defenses against them, I use this for responding and for solving problems. Like the ninja art of mimushi, I look at gaps, but the use is to protect, like a white-hat hacker.<!--出どころ:発言 2026-12-11-->
+<strong>pjdhiro's view (translated by Claude):</strong> With the table of 81, I see through the desires and fears that could be called gaps in the mind. Including the defenses against them, I use this for responding and for solving problems. Like the ninja art of mimushi, I look at gaps, but the use is to protect, like a white-hat hacker.<!--出どころ:発言 2026-12-11-->
 
 Mimushi no jutsu (身虫の術), in the Yōnin volume of *Bansenshūkai*, is the art of turning a person who serves the enemy into one's own agent. The book adds that its list of who could be turned is rough, and that one should consider the bottom of the person's heart and decide with care (<a href="https://www.digital.archives.go.jp/item/4351711">images of the manuscript</a>).
 
@@ -240,7 +240,7 @@ pjdhiro lists things such as these.<!--出どころ:発言 2026-12-10-->
 
 ### Reading the three axes as one flow
 
-<strong>pjdhiro's interpretation (translated by Claude):</strong>Evil and weakness are the holes one wants to protect. Not being able to protect them is seen as fear. To protect them, one uses psychological defense mechanisms or healthy control. These are directed toward oneself or toward others.<!--出どころ:発言 2026-12-10-->
+<strong>pjdhiro's interpretation (translated by Claude):</strong> Evil and weakness are the holes one wants to protect. Not being able to protect them is seen as fear. To protect them, one uses psychological defense mechanisms or healthy control. These are directed toward oneself or toward others.<!--出どころ:発言 2026-12-10-->
 
 <div class="tablefit cols-2">
 
@@ -254,7 +254,7 @@ pjdhiro lists things such as these.<!--出どころ:発言 2026-12-10-->
 
 ### A comparison with program code
 
-<strong>pjdhiro's comparison (translated by Claude):</strong>In terms of program code, evil and weakness are the parts of the specifications that cannot be removed which are felt to be bad, and the parts felt to be weak. They are not only bad, but they are parts that tend to produce bugs and vulnerabilities. For example, a web server is weaker than a closed system. Defense is processing that gets through the moment, but later builds up or causes trouble for other processes. Healthy control is processing that closes the process on the spot, without letting it build up and without pushing it onto others. When defense becomes excessive and the system stops functioning, it becomes pathology.<!--出どころ:発言 2026-12-11-->
+<strong>pjdhiro's comparison (translated by Claude):</strong> In terms of program code, evil and weakness are the parts of the specifications that cannot be removed which are felt to be bad, and the parts felt to be weak. They are not only bad, but they are parts that tend to produce bugs and vulnerabilities. For example, a web server is weaker than a closed system. Defense is processing that gets through the moment, but later builds up or causes trouble for other processes. Healthy control is processing that closes the process on the spot, without letting it build up and without pushing it onto others. When defense becomes excessive and the system stops functioning, it becomes pathology.<!--出どころ:発言 2026-12-11-->
 
 Dividing the mind into specifications and processing in this way lets what looked like one lump be cut into several factors, pjdhiro sees. Because they can be handled symbolically, as knowledge and information, one can come to see them not as someone's fault, but as a struggle of forces inside a mechanism.<!--出どころ:発言 2026-12-11-->
 
@@ -275,13 +275,13 @@ pjdhiro sees it as follows.<!--出どころ:発言 2026-12-10-->
 
 <a id="pa-caution"></a>The aim of this page is to let readers look, finely separated through pjdhiro's case, at things they do naturally but have not put into words. Noticing even part of it is useful for metacognitive skills, pjdhiro sees.<!--出どころ:発言 2026-12-11-->
 
-<strong>pjdhiro's view (translated by Claude):</strong>Staying away from power like a feudal lord's, honor like a samurai's and wealth like a merchant's, quietly enduring, and solving problems. I think that is what it is for.<!--出どころ:発言 2026-12-11-->
+<strong>pjdhiro's view (translated by Claude):</strong> Staying away from power like a feudal lord's, honor like a samurai's and wealth like a merchant's, quietly enduring, and solving problems. I think that is what it is for.<!--出どころ:発言 2026-12-11-->
 
 - When one tries to make it a tool for quickly gaining status or honor, it does not seem to work well. Perhaps because the process of enduring suffering is passed through somewhere along the way<!--出どころ:decisions 2026-12-11-->
 - It seems to fit better in times such as putting the brakes on going too far<!--出どころ:decisions 2026-12-11-->
 - This page can be either medicine or poison<!--出どころ:decisions 2026-12-11-->
 
-<strong>pjdhiro's view (translated by Claude):</strong>For me, this method is the core of communication. It includes care such as guessing how the other person feels and making things reach others, and it includes care for psychology and feelings, not only thinking, symbols, knowledge and information.<!--出どころ:発言 2026-12-12-->
+<strong>pjdhiro's view (translated by Claude):</strong> For me, this method is the core of communication. It includes care such as guessing how the other person feels and making things reach others, and it includes care for psychology and feelings, not only thinking, symbols, knowledge and information.<!--出どころ:発言 2026-12-12-->
 
 This method may look as if it deals only with the mind. Yet it does not run separately from thinking with the head and solving problems with symbols.<!--出どころ:decisions 2026-12-12-->
 
@@ -299,23 +299,23 @@ This method may look as if it deals only with the mind. Yet it does not run sepa
 
 ### How to face it
 
-<strong>pjdhiro's view (translated by Claude):</strong>When my child was a baby, I was delighted by the poop they passed, as if it were a treasure. I think this method of analysis is close to that kind of work.<!--出どころ:発言 2026-12-12-->
+<strong>pjdhiro's view (translated by Claude):</strong> When my child was a baby, I was delighted by the poop they passed, as if it were a treasure. I think this method of analysis is close to that kind of work.<!--出どころ:発言 2026-12-12-->
 
 - As the ninja book says, for the clouds over the mind to clear, one ends up letting go of selfish desire. That also means accepting what one most wants to avoid, and it requires enduring<!--出どころ:decisions 2026-12-11-->
 - Merging, matching and splitting into factors need <a href="holding.html">holding</a>: bearing ambiguity and not knowing. While the details of the object cannot yet be separated and made clear, one faces the urge to ease the discomfort quickly<!--出どころ:decisions 2026-12-12-->
 
 ### How to train
 
-<a id="pa-train"></a><strong>pjdhiro's view (translated by Claude):</strong>To train this way of looking, it is good to actually implement it. That is, things such as:<!--出どころ:発言 2026-12-10-->
+<a id="pa-train"></a><strong>pjdhiro's view (translated by Claude):</strong> To train this way of looking, it is good to actually implement it. That is, things such as:<!--出どころ:発言 2026-12-10-->
 
 - Debugging and refactoring oneself
 - Raising children, and educating
 
 ### How to receive this description
 
-<strong>pjdhiro's view (translated by Claude):</strong>It has been 15 years since I began doing consciously what I used to do naturally without being aware of it, what I had simply become. I am writing this while looking back on results that appear over spans of several years. Cause and effect are hard to prove, and I offer this as a hypothesis inferred from the results I looked back on.<!--出どころ:発言 2026-12-11-->
+<strong>pjdhiro's view (translated by Claude):</strong> It has been 15 years since I began doing consciously what I used to do naturally without being aware of it, what I had simply become. I am writing this while looking back on results that appear over spans of several years. Cause and effect are hard to prove, and I offer this as a hypothesis inferred from the results I looked back on.<!--出どころ:発言 2026-12-11-->
 
-<strong>pjdhiro's track record (translated by Claude):</strong>In my experience, it took about five years before practicing this page actually helped me make decisions.<!--出どころ:付箋 i20261212031927i3v-->
+<strong>pjdhiro's track record (translated by Claude):</strong> In my experience, it took about five years before practicing this page actually helped me make decisions.<!--出どころ:付箋 i20261212031927i3v-->
 
 - Words are received differently depending on the stage. So it seems one can only speak through images and comparisons<!--出どころ:decisions 2026-12-11-->
 

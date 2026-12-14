@@ -3,7 +3,7 @@
 
 <div class="reader-lead glow-card" id="ct-gist"><span class="reader-lead__label">In short</span>
 <p>The World Economic Forum names "creative thinking" as one of the skills that will be core in 2032. pjdhiro said they wanted to set the general definition and the research on it side by side with what Love-Driven Development may relate to, and asked the following.</p>
-<p><strong>pjdhiro's question (translated by Claude):</strong>Look into whether hypothesis thinking is also involved in creative thinking. Peirce seems to be involved, through abduction. If so, the question of what drives hypothesis thinking also arises.</p>
+<p><strong>pjdhiro's question (translated by Claude):</strong> Look into whether hypothesis thinking is also involved in creative thinking. Peirce seems to be involved, through abduction. If so, the question of what drives hypothesis thinking also arises.</p>
 <p>Claude looked into the original sources to answer this question. It gives a footing for thinking about what moves the "creative thinking" that is so often recommended.</p>
 </div>
 
@@ -39,9 +39,9 @@ A guide to the separate pages that look at thinking, reasoning and the abilities
 
 <!--OPEN-->
 
-<a id="ct-wef"></a>The World Economic Forum, in its report *Future of Jobs Report 2027*, shows the skills that will be core in 2032, from a survey of employers around the world. They are skills that many employers already consider core today, and where the employers who expect them to grow in importance by 2032 far outnumber those who expect them to decline. Creative thinking is one of them. Among the employers surveyed (from May to September 2026, mainly companies with 500 or more employees), 42% consider creative thinking core in 2027. That puts it fifth, after AI literacy; AI, automation and data application; agility, flexibility and resilience; and analytical and systems thinking. It is also named as a skill that is hard to hire for, after the two AI skills.
+<a id="ct-wef"></a>The World Economic Forum, in its report *Future of Jobs Report 2027*, shows the skills that will be core in 2032, from a survey of employers around the world. They are skills for which both the share of employers who consider them core today and the expected net increase in their use by 2032 are above the median of all the skills. Creative thinking is one of them. Among the employers surveyed (from May to September 2026, mainly companies with 500 or more employees), 42% consider creative thinking core in 2027. That puts it fifth, after AI literacy; AI, automation and data application; agility, flexibility and resilience; and analytical and systems thinking. It is also named as a skill that is hard to hire for, after the two AI skills.
 
-The report divides skills into five domains. Creative thinking falls in the domain of "human-centric skills". The report explains this domain as a group of distinctly human abilities, such as collaboration, critical thinking, emotional intelligence, creativity and ethical reasoning. In the text, it also groups creative thinking with analytical and systems thinking and calls them "cognitive skills".
+The report divides skills into five domains, and creative thinking falls in the domain of "human-centric skills". How the domains are divided, and how the report describes this one, are set out in the guide page's "[What skills did the report list?](wef-2027-skills-en.html#wf-report)". In the text, it also groups creative thinking with analytical and systems thinking and calls them "cognitive skills".
 
 The report also, for the first time, builds into its main body the paths for moving from shrinking jobs to growing ones. Applying the expected change in skills up to 2032, it estimates that, of the 138 paths for which there is data, creative thinking narrows the skill gap between the job before the move and the job after it on 29 paths. Together with analytical and systems thinking (32) and curiosity and lifelong learning (31), it is one of the three big skills that narrow the gap. This is an estimate combining employers' expectations with the skill ratings of a US occupational database (O*NET). What it counts is pairs of jobs, not numbers of people.
 
@@ -290,7 +290,7 @@ Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discove
 
 Love-Driven Development is pjdhiro's theory from naive personal experience, which sees what moves a project as "something I want to call Love". After reading a summary Claude made of Peirce's creative love, pjdhiro answered as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Peirce's creative love is close. To what I want to call Love.
+<strong>pjdhiro's view (translated by Claude):</strong> Peirce's creative love is close. To what I want to call Love.
 
 Using this view as a clue, here are five things it may relate to.
 

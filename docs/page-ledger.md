@@ -11,12 +11,14 @@
 - 状態：ページの頭の「状態：」（工事中・随時更新中（ベータ版）ほか）。検索：○ 出す／× noindex。
 - AI 全体・AI 差分・しっくり感：いちばん新しいものの版と日付（`pd/content/reviews.json`）。（+N）は、そのあと N 版進んだ。
 - SEO：検索の入口として整え終えた日と版（`docs/page-ledger-seo.tsv`。`python3 scripts/page-ledger.py seo <ページ>` で足す）。物差しは `docs/seo-pages.md`。
+- しっくり感を待っているページの一覧は、手で書く `docs/page-ledger-shikkuri.md`（優先の高・低と、見てほしいところ）。
+- 作り直すとき：Astra（ChatGPT）のレビューを記録したとき・pjdhiro のしっくり感を確かめたとき・SEO を済ませたときは、同じ commit で必ず作り直す。ほかに、見る前とセッションの終わり。
 
 ## 入口
 
 | ページ | 状態 | 検索 | main | SEO |
 |---|---|---|---|---|
-| HOME `pd/index.html` | - | ○ | = | 12-13 |
+| HOME `pd/index.html` | - | ○ | ≠ | 12-13 |
 | 創造とは `cs/index.html` | - | ○ | = | 12-03 |
 | 欠損駆動思考 `ks/index.html` | - | ○ | = | - |
 | 意識とは `as/index.html` | - | ○ | = | - |
@@ -34,7 +36,7 @@
 | `ldd-unconscious.html` | 無意識とは、何か | 1.004 | = | 随時更新中（ベータ版） | ○ | - | - | - | - |
 | `ldd-viewpoints.html` | Love駆動開発を、五つの視点で見る | 1.010 | = | 随時更新中（ベータ版） | ○ | - | - | - | - |
 | `love-driven-dev-refs.html` | Love駆動開発と呼びたいもの：出典と参照 | 1.005 | = | 随時更新中（ベータ版） | ○ | 1.004・12-14（+1） | - | - | - |
-| `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.378 | = | 随時更新中（ベータ版） | ○ | 1.289・12-04（+89） | - | - | 12-14・1.378 |
+| `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.379 | 1.378 | 随時更新中（ベータ版） | ○ | 1.289・12-04（+90） | - | - | 12-14・1.378（+1） |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.016 | = | 随時更新中（ベータ版） | ○ | 1.006・12-03（+10） | 1.006→1.015・12-14（+1） | - | 12-13・1.015（+1） |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.013 | = | 随時更新中（ベータ版） | ○ | 1.013・12-14 | - | 1.009・12-13（+4） | - |
 | `psyche-asis.html` | 心の現状分析手法（私の場合） — pjdhiro の実践の一事例 | 1.227 | = | 随時更新中（ベータ版） | ○ | 1.218・12-14（+9） | - | 1.214・12-13（+13） | 12-12・1.158（+69） |
@@ -64,13 +66,14 @@
 | `complex-plane.html` | 複素平面で考える | 1.038 | = | 工事中 | × | 1.026・12-01（+12） | 1.026→1.037・12-14（+1） | - | - |
 | `comprehension-debt-term.html` | 理解負債とは | 1.028 | = | 工事中 | × | 1.004・12-03（+24） | - | - | - |
 | `comprehension-debt.html` | 昔から積もった理解負債は、AI で清算されるのか | 1.227 | = | 工事中 | × | 1.014・12-02（+213） | - | - | - |
-| `creative-thinking.html` | 創造的思考とは | 1.038 | = | 工事中 | × | 1.028・12-12（+10） | - | - | 12-14・1.037（+1） |
+| `creative-thinking.html` | 創造的思考とは | 1.039 | 1.038 | 工事中 | × | 1.028・12-12（+11） | - | - | 12-14・1.037（+2） |
 | `debt.html` | 負債とは | 1.023 | = | 工事中 | × | 1.021・12-13（+2） | - | - | 12-09・1.012（+11） |
-| `decision-making.html` | 意思決定とは | 1.026 | = | 工事中 | × | 1.009・12-02（+17） | 1.009→1.020・12-14（+6） | - | - |
+| `decision-making.html` | 意思決定とは | 1.027 | 1.026 | 工事中 | × | 1.009・12-02（+18） | 1.009→1.020・12-14（+7） | - | - |
 | `defense-mechanisms.html` | 心理的防衛機制とは | 1.033 | = | 工事中 | × | 1.010・12-02（+23） | 1.010→1.028・12-14（+5） | - | - |
 | `design-flow.html` | プロジェクトデザインのフロー — 自分から、作業を通って環境へ出る流れ | 1.027 | = | 工事中 | × | 1.026・12-14（+1） | - | - | 12-09・1.007（+20） |
 | `design.html` | デザインとは | 1.023 | = | 工事中 | × | 1.019・12-14（+4） | - | - | - |
 | `developmental-stages.html` | 自我の発達段階とは | 1.070 | = | 工事中 | × | 1.033・12-04（+37） | - | - | - |
+| `effectuation.html` | エフェクチュエーションとは | 1.002 | - | 工事中 | × | - | - | - | - |
 | `einstein-rosen-bridge.html` | つながっているのに、通れない橋 | 1.011 | = | 工事中 | × | 1.002・12-02（+9） | 1.002→1.010・12-14（+1） | - | - |
 | `emerging-abilities.html` | 新しく注目されている能力 | 1.031 | = | 工事中 | × | 1.024・12-12（+7） | - | - | - |
 | `emotion-history.html` | 感情は、どう言われてきたか | 1.006 | = | 工事中 | × | 1.003・12-12（+3） | - | - | - |
@@ -134,7 +137,7 @@
 | `project-management.html` | プロジェクトマネジメントとは | 1.006 | = | 工事中 | × | 1.003・12-12（+3） | - | - | - |
 | `project.html` | プロジェクトとは | 1.008 | = | 工事中 | × | 1.005・12-12（+3） | - | - | - |
 | `protected-holes.html` | 恐れの種類とは | 1.024 | = | 工事中 | × | 1.021・12-13（+3） | - | - | - |
-| `psyche-effectuation.html` | 何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる | 1.002 | = | 工事中 | × | - | - | - | - |
+| `psyche-effectuation.html` | 何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる | 1.005 | 1.002 | 工事中 | × | - | - | - | - |
 | `psychological-safety.html` | 心理的安全性とは | 1.037 | = | 随時更新中（ベータ版） | × | 1.028・12-12（+9） | - | - | 11-14 |
 | `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.015 | = | 工事中 | × | 1.004・12-03（+11） | - | - | - |
 | `reasoning.html` | 推論とは | 1.030 | = | 工事中 | × | 1.020・12-02（+10） | - | - | - |
@@ -147,11 +150,11 @@
 | `shelf-love.html` | Love と駆動源を見るページ | 1.035 | = | 工事中 | × | 1.032・12-13（+3） | - | - | - |
 | `shelf-mind.html` | 心の動きを見るページ | 1.047 | = | 工事中 | × | 1.046・12-14（+1） | - | - | - |
 | `shelf-number.html` | 数と回転を見るページ | 1.014 | = | 工事中 | × | 1.013・12-13（+1） | - | - | - |
-| `shelf-org.html` | 経営学と金融を見るページ | 1.020 | = | 工事中 | × | 1.018・12-13（+2） | - | - | - |
+| `shelf-org.html` | 経営学と金融を見るページ | 1.021 | 1.020 | 工事中 | × | 1.018・12-13（+3） | - | - | - |
 | `shelf-self.html` | 自我を見るページ | 1.023 | = | 工事中 | × | 1.020・12-13（+3） | - | - | 12-01・1.006（+17） |
 | `shelf-translations.html` | 原典を日本語で読む | 1.036 | = | 工事中 | × | 1.033・12-14（+3） | - | - | - |
 | `shikan.html` | 止観とは | 1.015 | = | 工事中 | × | 1.003・12-02（+12） | 1.003→1.014・12-14（+1） | - | - |
-| `site-evaluation.html` | このサイトの評価 | 1.017 | = | 工事中 | × | 1.016・12-13（+1） | - | - | - |
+| `site-evaluation.html` | このサイトの評価 | 1.018 | 1.017 | 工事中 | × | 1.016・12-13（+2） | - | - | - |
 | `situation-analysis.html` | プロジェクトの現状を、どう分析するか — 現状分析の手法の案内 | 1.011 | = | 工事中 | × | 1.008・12-13（+3） | - | - | - |
 | `society-stages.html` | 人類や社会に、発達段階はあるのか | 1.014 | = | 工事中 | × | 1.006・12-05（+8） | - | - | - |
 | `soft-skills.html` | ソフトスキル・非認知能力とは | 1.012 | = | 工事中 | × | 1.003・12-02（+9） | - | - | - |
@@ -166,7 +169,7 @@
 | `trust.html` | 信頼とは | 1.015 | = | 工事中 | × | 1.011・12-14（+4） | - | - | - |
 | `unsupported-ability-models.html` | 広く知られたが、測定で残らなかった分け方 | 1.010 | = | 工事中 | × | 1.002・12-02（+8） | - | - | - |
 | `via-vulnerability.html` | 脆弱性から、全体を知る | 1.016 | = | 工事中 | × | 1.004・12-03（+12） | - | - | - |
-| `wef-2027-skills.html` | 2032 年に求められるスキルと、このサイトの読み物 | 1.008 | 1.007 | 工事中 | × | - | - | - | 12-14・1.003（+5） |
+| `wef-2027-skills.html` | 2032 年に求められるスキルと、このサイトの読み物 | 1.009 | 1.007 | 工事中 | × | - | - | - | 12-14・1.003（+6） |
 | `zen-circle-hs.html` | 禅の円を、高校の数学で読む | 1.033 | = | 工事中 | × | 1.020・12-01（+13） | 1.020→1.032・12-14（+1） | - | - |
 
 ## 原典の訳
@@ -212,14 +215,14 @@
 | `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 |
 | `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 |
 | `business-words-en.html` | Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | - |
-| `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 |
+| `creative-thinking-en.html` | What Is Creative Thinking? | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `ldd-creation-en.html` | What shape does creation take? | = | Updated over time (beta) | ○ | - |
 | `ldd-physics-en.html` | How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | - |
 | `ldd-unconscious-en.html` | What is the unconscious? | = | Updated over time (beta) | ○ | - |
 | `ldd-viewpoints-en.html` | Love-Driven Development seen from five viewpoints | = | Updated over time (beta) | ○ | - |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | - |
 | `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): one case from pjdhiro&#x27;s practice | = | Updated over time (beta) | ○ | - |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
 | `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes on concrete practices, AI as a sounding board and more | = | Updated over time (beta) | ○ | 12-14 |
-| `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
+| `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | ≠ | Updated over time (beta) | ○ | 12-14 |

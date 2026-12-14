@@ -2076,6 +2076,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
             return re.sub(r"<tr\b.*?</tr>", _row, table, flags=re.S)
         html = re.sub(r"<table\b.*?</table>", _label_cells, html, flags=re.S)
         html = html.replace("<blockquote>", '<blockquote class="reader-callout">')
+        # 英語版のカードの札（pjdhiro's view (translated by Claude):）のあとに空きを入れる。
+        # 日本語の「：」に合わせて空き無しで書くと、札と本文がくっついて見える（2026-12-14）
+        html = re.sub(r"(<strong>pjdhiro's [^<:]{1,40}:</strong>)(?=[^\s<])", r"\1 ", html)
         # pjdhiro 本人の言葉（「pjdhiro の問い：」等で始まる段落）は gravity-love と同じ引用カードに載せる（#20）
         html = re.sub(
             # 段落の頭にページ内リンクの印（<a id="…"></a>）があっても、引用カードに載せる（#96・2026-11-10）
