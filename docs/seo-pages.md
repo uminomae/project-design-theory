@@ -16,7 +16,7 @@
 | canonical | 自分の URL | ○ | ○ | ○ | ○ | ○ |
 | og:title・description・type・url・locale | そろっている | ○ | ○ | ○ | ○ | ○ |
 | og:site_name | ある。pd のページは「Project Design - pjdhiro」（12-05） | ○ Project Design - pjdhiro | ○ Project Design - pjdhiro | ○ Project Design - pjdhiro | ○ 創造とは（12-03） | ○ 創造とは／What Is Creation |
-| twitter:card・title・description | そろっている | ○（12-05 に summary_large_image） | △ description なし | ○ | ○（12-03 に description） | ○（12-03 に title・description） |
+| twitter:card・title・description | そろっている | ○（12-05 に summary_large_image） | ○（12-14 に日英へ description。og:description と同じ文） | ○ | ○（12-03 に description） | ○（12-03 に title・description） |
 | 共有画像（og:image） | ページに横 1200px 以上の画像があれば 1200×630 に切って使う（`writing.md` §6-9）。無ければ置かない（HOME は例外） | ○ `pd/assets/ogp/home.jpg`（スライダーを入れる前の頭を背景の上で撮ったもの。alt は日本語。12-05） | ○ summary_large_image | — 画像なし | — 背景は WebGL で画像なし | — 画像なし |
 | article:modified_time | 記事のページは、画面の最終更新と同じ日 | — サイトの頭 | ○ | ○ | — サイトの頭 | ○（12-03） |
 | JSON-LD | 種類がページの役に合う（サイトの頭は WebSite と用語、記事は Article）。名は題とそろえ、説明は見える本文と食い違わない。記事は creativeWorkStatus を帯と noindex にそろえる | ○ WebSite（名＝サイト名）・DefinedTerm ほか | ○ Article・DefinedTerm・Published | ○ Article・Breadcrumb・Published（12-13） | ○ WebSite（名を「創造とは」に）・DefinedTerm・五段の DefinedTermSet（12-03） | ○ Article・Breadcrumb・Published（12-03） |
@@ -93,3 +93,4 @@
 | 2026-12-14 | 調べもののノートの題の頭を、使い道の「AI 壁打ちを調査に使う」にし、群盲象を評すをそのあとに置いた（群盲象を評すは、調査に使うことの中の一つの構え・題の形は pjdhiro が示した）。題・og・twitter・JSON-LD・llms・HOME の棚・ノート集のカード・互いの案内をそろえた。 |
 | 2026-12-14 | Love駆動開発（日英）に、現場で効く力を探す人の語を出した（付箋 i20261214055848txu・pjdhiro が判断のページのボタンで選んだ）。Google トレンド（日本・世界、過去 12 か月）では、心理的安全性・傾聴が大きく横ばい、現場力は小さいが伸び、英語は emotional intelligence・active listening・soft skills・psychological safety の順。本文にもうある語（心理的安全性・積極的傾聴・システム思考・自己認識・仕事の未来レポート）を JSON-LD の keywords と `#llm-summary` に出し、description・og・JSON-LD の Article・llms の終わりに WEF の中核スキルとの重なりの一文を足し、章の見出しに「世界経済フォーラム」を入れた。ソフトスキル・ヒューマンスキルは pjdhiro が入れると決め、本文の WEF の人を中心にしたスキルの段に、それと重なる所の多い領域だという一文を足して受けた。現場力・非認知能力は本文に無いので入れていない。 |
 | 2026-12-14 | 表の「見える h2（章）」の行を、Love駆動開発と概論とも ○ に直した。12-12 の直し（章題を summary の中の h2 で置く）が日英の公開ページに出ているのを確かめた（Love駆動開発 45・英語版 55・概論 7）。行だけが古いままだった |
+| 2026-12-14 | Love駆動開発（日英）に twitter:description を足した（og:description と同じ文）。物差しの行はこれで、変えないと決めた隠した要約のほかは ○ になった |
