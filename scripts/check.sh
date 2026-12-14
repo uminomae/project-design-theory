@@ -156,8 +156,15 @@ if [ -n "$scan_ruler_reader" ] && [ -n "$current_reader" ] && [ "$scan_ruler_rea
 fi
 
 echo
+check_stamp="$(cd "$(git rev-parse --git-dir)" && pwd)/CHECK_PASSED"
 if [ ${#failed[@]} -gt 0 ]; then
+  rm -f "$check_stamp"
   echo "落ちた検査：${failed[*]}"
   exit 1
+fi
+# 通った印：今の index の tree の番号と時刻。scripts/public-page-review.sh --done が同じ番号を求める
+# （check.sh の失敗を | tail で隠して commit が進んだ繰り返しを、仕組みで止める。corrections-k.md K1・pjdhiro 2026-12-14）
+if tree_now="$(git write-tree 2>/dev/null)"; then
+  echo "$tree_now $(date +%s)" > "$check_stamp"
 fi
 echo "すべて通った"

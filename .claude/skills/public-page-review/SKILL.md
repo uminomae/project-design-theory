@@ -28,7 +28,7 @@ description: 公開ページ（読み物・四つの入口・wiki・cs/as/ks の
 
 1. `bash scripts/public-page-review.sh`：commit しようとしている公開ページと、見る節を出す。
 2. 出た節を、この表で通す。当たったものを直す。
-3. `bash scripts/public-page-review.sh --done`：今の index に印を置く。そのあと commit する。
+3. `git add` のあとに `bash scripts/check.sh` を通し、続けて `bash scripts/public-page-review.sh --done`：今の index に印を置く。そのあと commit する。`--done` は、同じ index で 60 分以内に check.sh が通った印（`.git` の下の `CHECK_PASSED`）が無ければ止まる（2026-12-14・check.sh の失敗を `| tail` で隠して commit が進んだ繰り返しから）。
 
 印は worktree ごとで、index の tree の番号と時刻が入る。印のあとに `git add` で中身を変えた・60 分を超えたときは止まるので、通し直す。merge の commit には走らないので、develop への取り込みは止めない。印は「走らせた」ことしか確かめられない。表を読まずに `--done` を走らせない。フックは本体の checkout の `.githooks/` の版が動き、道具は commit をする worktree の版が動く（道具の無い古い worktree では止まらない。`bash scripts/sync-develop.sh` で揃える）。`--no-verify` とクラウドのセッションの commit では走らない（`docs/PUBLISH-CHECK.md`「ここは仕組みで止まらない」）。
 
