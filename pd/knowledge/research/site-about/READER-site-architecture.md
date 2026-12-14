@@ -13,7 +13,7 @@
 <tr><td>図の細かさの段</td><td>C4 モデル</td><td>コンテキスト図（3 節）・コンテナ図（5.1）・コンポーネント図（5.2）</td></tr>
 <tr><td>図の記号</td><td>UML 2.5.1</td><td>箱・矢印・«…» の印（ステレオタイプ）</td></tr>
 <tr><td>ページの種類</td><td>OASIS DITA 1.3</td><td>concept・task・map ほか（5.2）</td></tr>
-<tr><td>機械が読む型</td><td>schema.org</td><td>種類ごとの型（5.3。いまは予定）</td></tr>
+<tr><td>機械が読む型</td><td>schema.org</td><td>種類ごとの型（5.3）</td></tr>
 </tbody>
 </table></div>
 
@@ -101,19 +101,19 @@ C4 の Container は、実行時の境界です。静的なサイトの中のペ
 ### 5.3 種類ごとの一枚
 
 <div class="tablefit ks-stack"><table>
-<thead><tr><th>ページの種類</th><th>DITA</th><th>役目</th><th>schema.org（予定）</th><th>見本</th></tr></thead>
+<thead><tr><th>ページの種類</th><th>DITA</th><th>役目</th><th>schema.org</th><th>見本</th></tr></thead>
 <tbody>
 <tr><td>HOME・検索の入口</td><td>map</td><td>全体の目次</td><td>CollectionPage</td><td><a href="../index.html">HOME</a></td></tr>
 <tr><td>棚・ノート集</td><td>map</td><td>題材ごとの目次</td><td>CollectionPage</td><td><a href="shelf-ai-collab.html">AI協働のやり方 ノート集</a></td></tr>
 <tr><td>ガイド</td><td>map（concept と task を束ねる）</td><td>やり方の紹介。多くの概念ページを引く</td><td>TechArticle</td><td><a href="psyche-asis.html">心の現状分析手法（私の場合）</a></td></tr>
-<tr><td>概念ページ</td><td>concept</td><td>一つの語を定義する。46 本が同じ様式</td><td>DefinedTerm（集まりは DefinedTermSet）</td><td><a href="debt.html">負債とは</a></td></tr>
+<tr><td>概念ページ</td><td>concept</td><td>一つの語を定義する。46 本が同じ様式</td><td>Article（mainEntity に DefinedTerm。集まりは DefinedTermSet）</td><td><a href="debt.html">負債とは</a></td></tr>
 <tr><td>論・調べの読み物</td><td>concept</td><td>論と、調べた結果</td><td>Article</td><td><a href="julia-potential.html">起業家の漸化式と、ジュリア集合</a></td></tr>
 <tr><td>ノート</td><td>task</td><td>具体の手順。書き換え続ける</td><td>TechArticle</td><td><a href="ai-kabeuchi.html">AI 壁打ちを調査に使う</a></td></tr>
 <tr><td>翻訳</td><td>元と同じ</td><td>英語版・論文の対訳</td><td>元と同じ型</td><td><a href="shelf-translations.html">翻訳の棚</a></td></tr>
 </tbody>
 </table></div>
 
-いまは、どのページも schema.org の型が Article です。種類ごとの型に直すのは、別の作業にしています（11 節）。
+DefinedTerm は、語そのものを表す型で、記事の型（CreativeWork）ではありません。書いた人や更新日を持てないので、概念ページは Article とし、ページが定義する語を mainEntity の DefinedTerm に置きます。検索の入口のうち、Love駆動開発はガイド、概論は論の読み物として、それぞれの種類の型を持ちます。種類の表に無い「このサイトについて」は AboutPage です。
 
 ## 6. 動き（Runtime View）
 
@@ -184,7 +184,7 @@ LLM は、各ページの頭の要約と schema.org の記述を読み、「正�
 
 <!--OPEN-->
 
-- schema.org の型が、どのページも Article のまま。種類ごとの型に直すのは、別の作業。
+- schema.org の型は、ページの種類の表を見て、テンプレートごとに手で書いている。新しいページを足すときに、種類と型がずれうる。
 - この図は手で描いている。ページが増えると、実物とずれうる。
 - Markdown の原稿の側（LLM が読む側）の図が、まだ無い。
 

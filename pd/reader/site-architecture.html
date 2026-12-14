@@ -46,7 +46,7 @@
     <meta name="twitter:title" content="サイトのアーキテクチャ">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-14">
-    <meta property="article:modified_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-15">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -66,7 +66,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-14",
-          "dateModified": "2026-12-14",
+          "dateModified": "2026-12-15",
                     "about": [{"@type": "Thing", "name": "サイトのアーキテクチャ"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
@@ -90,13 +90,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>このサイトの公開ページの設計書です。図と表は AI（Claude Opus 5.5）が書いています。</b>最終更新：2026-12-14<br>
+                <b>このサイトの公開ページの設計書です。図と表は AI（Claude Opus 5.5）が書いています。</b>最終更新：2026-12-15<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-architecture.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>サイトのアーキテクチャ <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <h1>サイトのアーキテクチャ <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
             </header>
             <article class="reader-article prose-block">
 <p class="reader-summary__title" id="overview">概要</p>
@@ -112,7 +112,7 @@
 <tr><td data-label="何を決めるか">図の細かさの段</td><td data-label="標準">C4 モデル</td><td data-label="このページで使う所">コンテキスト図（3 節）・コンテナ図（5.1）・コンポーネント図（5.2）</td></tr>
 <tr><td data-label="何を決めるか">図の記号</td><td data-label="標準">UML 2.5.1</td><td data-label="このページで使う所">箱・矢印・«…» の印（ステレオタイプ）</td></tr>
 <tr><td data-label="何を決めるか">ページの種類</td><td data-label="標準">OASIS DITA 1.3</td><td data-label="このページで使う所">concept・task・map ほか（5.2）</td></tr>
-<tr><td data-label="何を決めるか">機械が読む型</td><td data-label="標準">schema.org</td><td data-label="このページで使う所">種類ごとの型（5.3。いまは予定）</td></tr>
+<tr><td data-label="何を決めるか">機械が読む型</td><td data-label="標準">schema.org</td><td data-label="このページで使う所">種類ごとの型（5.3）</td></tr>
 </tbody>
 </table></div></div>
 
@@ -194,19 +194,19 @@
 
 <h3 id="53-種類ごとの一枚">5.3 種類ごとの一枚</h3>
 <div class="tablefit ks-stack"><div class="tablewrap"><table>
-<thead><tr><th>ページの種類</th><th>DITA</th><th>役目</th><th>schema.org（予定）</th><th>見本</th></tr></thead>
+<thead><tr><th>ページの種類</th><th>DITA</th><th>役目</th><th>schema.org</th><th>見本</th></tr></thead>
 <tbody>
-<tr><td data-label="ページの種類">HOME・検索の入口</td><td data-label="DITA">map</td><td data-label="役目">全体の目次</td><td data-label="schema.org（予定）">CollectionPage</td><td data-label="見本"><a href="../index.html">HOME</a></td></tr>
-<tr><td data-label="ページの種類">棚・ノート集</td><td data-label="DITA">map</td><td data-label="役目">題材ごとの目次</td><td data-label="schema.org（予定）">CollectionPage</td><td data-label="見本"><a href="shelf-ai-collab.html">AI協働のやり方 ノート集</a></td></tr>
-<tr><td data-label="ページの種類">ガイド</td><td data-label="DITA">map（concept と task を束ねる）</td><td data-label="役目">やり方の紹介。多くの概念ページを引く</td><td data-label="schema.org（予定）">TechArticle</td><td data-label="見本"><a href="psyche-asis.html">心の現状分析手法（私の場合）</a></td></tr>
-<tr><td data-label="ページの種類">概念ページ</td><td data-label="DITA">concept</td><td data-label="役目">一つの語を定義する。46 本が同じ様式</td><td data-label="schema.org（予定）">DefinedTerm（集まりは DefinedTermSet）</td><td data-label="見本"><a href="debt.html">負債とは</a></td></tr>
-<tr><td data-label="ページの種類">論・調べの読み物</td><td data-label="DITA">concept</td><td data-label="役目">論と、調べた結果</td><td data-label="schema.org（予定）">Article</td><td data-label="見本"><a href="julia-potential.html">起業家の漸化式と、ジュリア集合</a></td></tr>
-<tr><td data-label="ページの種類">ノート</td><td data-label="DITA">task</td><td data-label="役目">具体の手順。書き換え続ける</td><td data-label="schema.org（予定）">TechArticle</td><td data-label="見本"><a href="ai-kabeuchi.html">AI 壁打ちを調査に使う</a></td></tr>
-<tr><td data-label="ページの種類">翻訳</td><td data-label="DITA">元と同じ</td><td data-label="役目">英語版・論文の対訳</td><td data-label="schema.org（予定）">元と同じ型</td><td data-label="見本"><a href="shelf-translations.html">翻訳の棚</a></td></tr>
+<tr><td data-label="ページの種類">HOME・検索の入口</td><td data-label="DITA">map</td><td data-label="役目">全体の目次</td><td data-label="schema.org">CollectionPage</td><td data-label="見本"><a href="../index.html">HOME</a></td></tr>
+<tr><td data-label="ページの種類">棚・ノート集</td><td data-label="DITA">map</td><td data-label="役目">題材ごとの目次</td><td data-label="schema.org">CollectionPage</td><td data-label="見本"><a href="shelf-ai-collab.html">AI協働のやり方 ノート集</a></td></tr>
+<tr><td data-label="ページの種類">ガイド</td><td data-label="DITA">map（concept と task を束ねる）</td><td data-label="役目">やり方の紹介。多くの概念ページを引く</td><td data-label="schema.org">TechArticle</td><td data-label="見本"><a href="psyche-asis.html">心の現状分析手法（私の場合）</a></td></tr>
+<tr><td data-label="ページの種類">概念ページ</td><td data-label="DITA">concept</td><td data-label="役目">一つの語を定義する。46 本が同じ様式</td><td data-label="schema.org">Article（mainEntity に DefinedTerm。集まりは DefinedTermSet）</td><td data-label="見本"><a href="debt.html">負債とは</a></td></tr>
+<tr><td data-label="ページの種類">論・調べの読み物</td><td data-label="DITA">concept</td><td data-label="役目">論と、調べた結果</td><td data-label="schema.org">Article</td><td data-label="見本"><a href="julia-potential.html">起業家の漸化式と、ジュリア集合</a></td></tr>
+<tr><td data-label="ページの種類">ノート</td><td data-label="DITA">task</td><td data-label="役目">具体の手順。書き換え続ける</td><td data-label="schema.org">TechArticle</td><td data-label="見本"><a href="ai-kabeuchi.html">AI 壁打ちを調査に使う</a></td></tr>
+<tr><td data-label="ページの種類">翻訳</td><td data-label="DITA">元と同じ</td><td data-label="役目">英語版・論文の対訳</td><td data-label="schema.org">元と同じ型</td><td data-label="見本"><a href="shelf-translations.html">翻訳の棚</a></td></tr>
 </tbody>
 </table></div></div>
 
-<p>いまは、どのページも schema.org の型が Article です。種類ごとの型に直すのは、別の作業にしています（11 節）。</p>
+<p>DefinedTerm は、語そのものを表す型で、記事の型（CreativeWork）ではありません。書いた人や更新日を持てないので、概念ページは Article とし、ページが定義する語を mainEntity の DefinedTerm に置きます。検索の入口のうち、Love駆動開発はガイド、概論は論の読み物として、それぞれの種類の型を持ちます。種類の表に無い「このサイトについて」は AboutPage です。</p>
 </div></details><details class="sec" id="6-動きruntime-view" open><summary><h2 class="sec-h2">6. 動き（Runtime View）</h2></summary><div class="secbody">
 
 
@@ -270,7 +270,7 @@
 
 
 <ul>
-<li>schema.org の型が、どのページも Article のまま。種類ごとの型に直すのは、別の作業。</li>
+<li>schema.org の型は、ページの種類の表を見て、テンプレートごとに手で書いている。新しいページを足すときに、種類と型がずれうる。</li>
 <li>この図は手で描いている。ページが増えると、実物とずれうる。</li>
 <li>Markdown の原稿の側（LLM が読む側）の図が、まだ無い。</li>
 </ul>
