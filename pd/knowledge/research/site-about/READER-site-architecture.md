@@ -115,6 +115,49 @@ C4 の Container は、実行時の境界です。静的なサイトの中のペ
 
 DefinedTerm は、語そのものを表す型で、記事の型（CreativeWork）ではありません。書いた人や更新日を持てないので、概念ページは Article とし、ページが定義する語を mainEntity の DefinedTerm に置きます。検索の入口のうち、Love駆動開発はガイド、概論は論の読み物として、それぞれの種類の型を持ちます。種類の表に無い「このサイトについて」は AboutPage です。
 
+### 5.4 クラスで書くと
+
+ページの種類は、オブジェクト指向のクラスにたとえられます。種類がクラスで、一枚一枚のページがインスタンスです。どの種類にもある部品（8 節）は、親のクラスに置いた属性にあたります。
+
+```
+// ページの種類を、クラスで書く
+abstract class 公開ページ {
+  頭の断り; 状態; 最終レビュー; LLM向けの要約;   // 8 節の部品
+  schema型;
+}
+
+abstract class 目次 extends 公開ページ {          // DITA の map
+  束ねる: 公開ページ[];
+}
+class HOME   extends 目次 { schema型 = "CollectionPage"; }
+class 棚     extends 目次 { schema型 = "CollectionPage"; }
+class ガイド extends 目次 {
+  schema型 = "TechArticle";
+  引く: 概念ページ[];
+}
+
+class 概念ページ extends 公開ページ implements 概念ページの様式 {   // DITA の concept
+  schema型 = "Article";
+  定義する語: DefinedTerm;                        // schema.org の mainEntity
+}
+class 読み物 extends 公開ページ { schema型 = "Article"; }        // DITA の concept
+class ノート extends 公開ページ { schema型 = "TechArticle"; }    // DITA の task
+```
+
+<div class="tablefit cols-2"><table>
+<thead><tr><th>クラスの語</th><th>このサイトで当たるもの</th></tr></thead>
+<tbody>
+<tr><td>クラス</td><td>ページの種類（5.3 の表の一行）</td></tr>
+<tr><td>インスタンス</td><td>一枚のページ（<a href="debt.html">負債とは</a> など）</td></tr>
+<tr><td>親から受け継ぐ属性</td><td>どの種類にもある部品（8 節）</td></tr>
+<tr><td>インタフェースの実装</td><td>概念ページが、概念ページの様式に従うこと（図 3 の白抜きの三角）</td></tr>
+<tr><td>ほかのクラスを指す属性</td><td>束ねる・引くのリンク（図 3 の矢印）</td></tr>
+<tr><td>同じクラスの別のインスタンス</td><td>翻訳（言語だけが違う）</td></tr>
+</tbody>
+</table></div>
+
+たとえが届かない所が一つあります。このサイトには、種類ごとのクラス定義にあたるファイルがありません。テンプレートはページごとに一つずつあり、種類ごとの決まりは、規約の文書とテンプレートに写した部品で守っています。だから、親のクラスを直せば全部のページが変わる、とはなりません（11 節）。
+
 ## 6. 動き（Runtime View）
 
 <!--OPEN-->
