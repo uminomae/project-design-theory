@@ -5,7 +5,14 @@
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">In short</span>
 <p>An AI's answers cannot be checked one by one. Why can they still be used for research? This page cuts out, from how pjdhiro has been building this site, one example of using an AI sounding board to research. In Japanese this is called AI kabeuchi, hitting a ball against a wall.</p>
 <p>At its core is the stance of the blind men and the elephant (blind men touch different parts of an elephant and each says it is a different thing). Each AI answer and each theory is only one side, but layered together they show a shape that no single side states directly.</p>
-<p>If you were looking for how to use an AI sounding board for self-analysis, see the other note, "<a href="ai-kabeuchi-self-en.html">An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample</a>".</p>
+</div>
+
+If you were looking for how to use an AI sounding board for self-analysis, there is another note.
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ai-kabeuchi-self-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample</span><span class="reader-linkcard__sub">One case of using the AI as a reading of the average person: the AI predicts one's way of judging first, and where it misses is written down as the outline of oneself.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self-en.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -18,7 +25,11 @@ When you cannot check an AI's answers one by one, how can you use an AI sounding
 <p>pjdhiro gathers theories from many fields with AI and lines each one up as one side of the elephant. The view is that none of them is wrong, yet each is wrong somewhere.</p>
 <p>pjdhiro expects that if what Claude writes is 60 percent right, it works as scaffolding for divergent thinking. Because no decision rests on one answer, and each is seen layered with the other sides, it can serve as scaffolding even where it misses.</p>
 <p>Insight, as this page uses the word, means pointing to one point between several sides that pull in different directions. It can be likened to factor analysis, a statistical method that looks, through the overlap of many measured values, for common factors that cannot be measured directly.</p>
-<p>The 40 percent that misses is met with two moves. <strong>Cut it back against the original sources. Write down the gaps in judgment and put them into the instructions the AI reads every time.</strong> This is so that the same gap is less likely to recur.</p>
+<p>The 40 percent that misses is met with two moves.</p>
+<ol class="reader-lead__list">
+<li>Cut it back against the original sources.</li>
+<li>Write down the gaps in judgment and put them into the instructions the AI reads every time, so that the same gap is less likely to recur.</li>
+</ol>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case from pjdhiro's practice.</p>

@@ -5,7 +5,14 @@
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>AI 壁打ちで自己分析をするとき、AI に何を任せればよいのでしょうか。このページは、自分を知ることに AI 壁打ちを使う pjdhiro の一例を、Claude（AI）が書いたものです。</p>
 <p>Claude は、このサイトの原稿と規約を置いた repo を読み直し、驚いた所を取り出しました。いちばんの驚きは、AI を賢い相談相手としてより、人の平均的な読みとして使っていたことです。</p>
-<p>AI 壁打ちを、調べることや知ることに使うやり方を探していた方には、別のノート「<a href="ai-kabeuchi.html">AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る</a>」があります。</p>
+</div>
+
+AI 壁打ちを、調べることや知ることに使うやり方を探していた方には、別のノートがあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ai-kabeuchi.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る</span><span class="reader-linkcard__sub">どの論も一面と見て重ねる構え・6 割の足場・論文の置き方・外れた所を原典で削り、ずれを書き留めること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>
