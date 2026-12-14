@@ -1,5 +1,5 @@
 ---
-note: "Short English edition of READER-psyche-asis.md (condensed and translated by Claude on 2026-12-12 from the Japanese version 1.161; brought in line with the Japanese version 1.208 on 2026-12-13). It is not a full translation: it keeps the gist, the overview with its figures, the aim, the notice, the key points, the five steps with pjdhiro's comparisons, and the essentials of the closing chapter, and leaves out the listening asides, most link cards, most of the folds on ninja books and clinical research, the open questions and the notes on how the page was made (pjdhiro 2026-12-11). This English page is not kept in step with every change to the Japanese page. When it is updated, change the version and date in scripts/reader-psyche-asis-en-template.html. pjdhiro's words are only those already published on the Japanese page; each keeps the same source mark (出どころ) and is translated by Claude. Sources and links are the same as on the Japanese page. Links to pages that do not have an English version point to the Japanese page and say '(in Japanese)'."
+note: "Short English edition of READER-psyche-asis.md (condensed and translated by Claude on 2026-12-12 from the Japanese version 1.161; brought in line with the Japanese version 1.208 on 2026-12-13; on 2026-12-14 only the 81-cell table and the paragraph on the simpler version in #pa-81 were brought in line with the Japanese version 1.226, without changing the version shown on the page). It is not a full translation: it keeps the gist, the overview with its figures, the aim, the notice, the key points, the five steps with pjdhiro's comparisons, and the essentials of the closing chapter, and leaves out the listening asides, most link cards, most of the folds on ninja books and clinical research, the open questions and the notes on how the page was made (pjdhiro 2026-12-11). This English page is not kept in step with every change to the Japanese page. When it is updated, change the version and date in scripts/reader-psyche-asis-en-template.html. pjdhiro's words are only those already published on the Japanese page; each keeps the same source mark (出どころ) and is translated by Claude. Sources and links are the same as on the Japanese page. Links to pages that do not have an English version point to the Japanese page and say '(in Japanese)'."
 ---
 # A Method for Analyzing the Current State of the Mind (in My Case)
 
@@ -161,14 +161,11 @@ pjdhiro matches events against the 81 situations of Riso's Enneagram. The close 
 
 </div>
 
+<div class="ennea-grid" data-ennea-grid="../src/content/enneagram-81-en.json"><noscript><p><a href="enneagram.html#型の中の健全さの九つのレベル">The table of 81 is also on What Is the Enneagram (in Japanese).</a></p></noscript></div>
+
 ### As a simpler version — looking at stages of development
 
-Riso's Enneagram cannot be tried without the book. So this page introduces Cook-Greuter's stages of adult development.<!--出どころ:発言 2026-12-11-->
-
-pjdhiro sees, as a simpler tool, that a view which sorts fears by stage of development is also useful.<!--出どころ:発言 2026-12-10-->
-
-- Each stage of development has its own features of cognition
-- These can look like personality, as ways in which fear appears<!--出どころ:発言 2026-12-10-->
+Trying Riso's Enneagram in detail takes the book. So, as a simpler version, this page introduces Cook-Greuter's stages of adult development.<!--出どころ:decisions 2026-12-14--> pjdhiro sees that the features of cognition at each stage of development can also look like personality, as ways in which fear appears, so a view that sorts fears by stage is also useful.<!--出どころ:発言 2026-12-10-->
 
 More: [What Are Developmental Stages: anxiety and defense at each stage](developmental-stages.html#ds-threat) and [How Are Words Misunderstood Depending on the State of Mind: features of each stage](mind-state-words.html#段階の特徴) (both in Japanese).
 
