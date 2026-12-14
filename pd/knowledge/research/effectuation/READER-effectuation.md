@@ -156,11 +156,20 @@
 <a id="ef-in-site"></a>このサイトが、エフェクチュエーションをどう見ているかは、次のページにあります。
 
 - [何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる](psyche-effectuation.html)：エフェクチュエーションの原則を、心の現状分析手法と、原則ごとに照らし合わせたノート
-- [Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか](love-driven-dev.html#ldd-management)：エフェクチュエーションを、ほかの経営学の考え方と並べた表
+- [Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか](love-driven-dev.html#ldd-management)：経営学の考え方を、何を駆動源と見てきたかで並べた表。エフェクチュエーションは、駆動源を起業家の心に置く考え方の行にある
+- [起業家の漸化式と、ジュリア集合：補足：木で意思決定を見る、経営学のほかの見方](julia-potential.html#jp-effectuation)：エフェクチュエーションの進み方を、木の中を歩きながら進む、入れ子の深さ優先探索として置いた所
+- [起業家の漸化式と、ジュリア集合：c は、一歩ごとに同じだけ引き寄せる](julia-potential.html#jp-drift)：起業家を動かすものを、漸化式の `c` に置いた章
+- [プロジェクトデザインのフロー](../index.html#pd-flow-title)：自分から作業を通って環境へ出る流れと、その上の駆動源を描いた HOME の図
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-effectuation.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる</span><span class="reader-linkcard__sub">エフェクチュエーションと、心の現状分析手法が馴染むかを、原則ごとに確かめるノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-effectuation.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="julia-potential.html#jp-effectuation">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">起業家の漸化式と、ジュリア集合：補足：木で意思決定を見る、経営学のほかの見方</span><span class="reader-linkcard__sub">エフェクチュエーションの進み方を、入れ子の深さ優先探索として置いた所。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/julia-potential.html#jp-effectuation</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-management">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">経営学の考え方を、何を駆動源と見てきたかで並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html#ldd-management</span></span>
 </a>
 </div>
 
