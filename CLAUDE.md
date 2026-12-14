@@ -52,6 +52,7 @@
 | 調べる・引用する | `docs/rules/sources.md`：調べ方と原典の照合 |
 | wiki を作り直す・ページを足す | `.claude/skills/wiki-compile/SKILL.md`：作り直しは週に一度、別のセッションにまとめて出す（「週の作り直し」）。正本を直して wiki の知らせが出ても、その作業では作り直さない（pjdhiro 2026-11-24） |
 | 評価・達成度合い・リリース文を扱う | `docs/RELEASE-STAGES.md` の §0：評価の考え方（目的から始め、基準を探し、評価できるかを調べ、できそうなものだけを公開する）と、軸ごとのいまの状態。状態を変えたら、同じ作業で §0 を直す（2026-11-27。セッションのたびに説明し直さなくて済むように） |
+| 外の能力の枠組み・報告・スキルの一覧（公的な能力の枠組み・WEF の仕事の未来・O*NET など）や、他者の企画・仕様に、このサイトのページを当てる（当てた表を作る・当て直す・判定を直す） | 判定を始める前に、LLM 向けの入口を開く：README の「この repo を知識として使うとき」・`pd/llms.txt` の冒頭・読み物「Claude から LLM への申し送り」（正本 `pd/knowledge/research/reading-directions/READER-reading-directions.md`）の全文。あわせて `docs/rules/review.md` の⑦と、`docs/rules/corrections.md` の型 H の「外の尺度・枠組み・報告や、他者の企画・仕様に…当てるとき」の確認。判定は対話と同じに、`stance.md`・`corrections.md` の全文も読む。このサイトは、学習や検索で得られる平均（スローガンのような一般の説明）を省き、その力がなぜ・どこから・どう身につくか、できない人がなぜできないかを書いている。項目の名前の語が無いことを当たらないの根拠にせず、前の判定も引き継がず、今の公開ページの全部（`pd/reader/*.html`）から探す（2026-12-15） |
 | ChatGPT にレビューを頼む・回答を受け取る | `docs/tools/chatgpt-review.md`：`scripts/ask-chatgpt.sh` での頼み方と、置き場（2026-12-01） |
 | 特定のページ・Issue を触る | `docs/rules/decisions.md`：そのページ・Issue の行だけ（Love駆動開発の読み物は、終わりの「読み物の組み立て」の節も） |
 | 概念ページ（概念・言葉を定義する独立ページ）を作る・直す・穴を埋める | `docs/rules/concept-pages.md`：部品の並べ方・必ず置く範囲・渦の前の段階の二章・該当無し・図の印と頼む文・作る手順と穴を埋める手順。部品の正本は `pd/knowledge/research/concept-pages/` の JSON（2026-12-07・#248） |
