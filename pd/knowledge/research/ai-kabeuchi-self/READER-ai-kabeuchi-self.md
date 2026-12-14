@@ -5,7 +5,7 @@
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>AI 壁打ちで自己分析をするとき、AI に何を任せればよいのでしょうか。このページは、自分を知ることに AI 壁打ちを使う pjdhiro の一例を、Claude（AI）が書いたものです。</p>
 <p>Claude は、このサイトの原稿と規約を置いた repo を読み直し、驚いた所を取り出しました。いちばんの驚きは、AI を賢い相談相手としてより、人の平均的な読みとして使っていたことです。</p>
-<p>調べることや知ることに AI 壁打ちを使う一例は、別のノート「<a href="ai-kabeuchi.html">AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする</a>」にまとめています。</p>
+<p>AI 壁打ちを、調べることや知ることに使うやり方を探していた方には、別のノート「<a href="ai-kabeuchi.html">AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする</a>」があります。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>

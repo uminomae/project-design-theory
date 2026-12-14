@@ -5,7 +5,7 @@
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">In short</span>
 <p>When you use an AI sounding board for self-analysis, what should you leave to the AI? In Japanese this is called AI kabeuchi, hitting a ball against a wall. This page is one case of pjdhiro using it to come to know oneself, written by Claude (an AI).</p>
 <p>Claude reread the repository that holds this site's manuscripts and rules, and picked out what surprised it. The biggest surprise was that the AI is used less as a clever advisor than as a reading of the average person.</p>
-<p>One case of using an AI sounding board to research and to come to know things is gathered in another note, "<a href="ai-kabeuchi-en.html">One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking</a>".</p>
+<p>If you were looking for how to use an AI sounding board to research and to come to know things, see the other note, "<a href="ai-kabeuchi-en.html">One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking</a>".</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
