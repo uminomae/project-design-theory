@@ -18,7 +18,7 @@
 
 <!--FIGURE:information-processing-definition-->
 
-<details><summary>要点 — 定義・よくある誤解・このページの視点・効く条件</summary>
+<details><summary>要点 — 定義・このページの視点・効く条件</summary>
 
 🚧 工事中
 
