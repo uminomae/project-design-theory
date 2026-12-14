@@ -366,11 +366,15 @@ Sources: Søren Kierkegaard, *Begrebet Angest* (The Concept of Anxiety), 1844. C
 
 Here, the three that were named, the Yangming school's unity of knowledge and action, the *Doctrine of the Mean* and the *Great Learning*, and Laozi and Zhuangzi, are looked at in the words of the original texts. When the three classics are lined up, three things come up again and again: that the outline of words is not fixed, that what has been divided is not apart, and that knowing is not apart from action and long training.
 
+#### The Yangming school's unity of knowledge and action
+
 The words of Wang Yangming of the Ming dynasty remain in the *Chuanxi lu* (Instructions for Practical Living), recorded by his disciples. The unity of knowledge and action appears in the exchange with his disciple Xu Ai seen at the head of the chapter. After answering that to know and not to do is simply not yet to know, Wang Yangming cites the phrase from the *Great Learning*, as when we hate a bad smell, and as when we love a beautiful colour, and says that seeing the beautiful colour belongs to knowing and loving it belongs to doing, but that when one sees it, one already loves it. He also says that to know pain, one must oneself have been in pain. And he restates it: knowing is the beginning of doing, and doing is the completion of knowing.
 
 Wang Yangming does not forbid speaking of knowing and doing separately. He sees it as a way of speaking that made up for a one-sidedness: to people who act without thinking, one speaks of knowing, and to people who only think and do not act, one speaks of doing. People today wait to know first and then act, so they never act all their lives and never know all their lives. The unity of knowledge and action is a medicine for that illness, he says. He also says that only by polishing oneself where one meets affairs does one become settled both in stillness and in movement.
 
 In not cutting knowing off from action, Wang Yangming looks close to Peirce and James. What looks different is the direction. Pragmatism was an inquiry that checks things in the experience to come. Wang Yangming's unity of knowledge and action speaks of returning to "the original substance of knowing and doing", before it is separated by selfish desires. On form, too, Wang Yangming rejects trying to look good from outside, and says that people who have come along only with outer ornament fall down when they grow old, like a tree without roots transplanted to the waterside. But he does not say that one need not learn the forms of conduct. He takes the mind of true filial devotion as the root and the detailed forms as branches and leaves, and says that first there is the root, and then the branches and leaves. What he rejects is form without roots. A reading that takes form itself as unnecessary is out of line with the original text.
+
+#### The *Doctrine of the Mean* and the *Great Learning*
 
 The *Doctrine of the Mean* and the *Great Learning* were both originally chapters of the *Book of Rites*. Zhu Xi (1130–1200) annotated them together with the *Analects* and the *Mencius*, and made them the Four Books.
 
@@ -382,6 +386,8 @@ The commentary that the Mean and harmony are not two things looks like a way of 
 
 There are also places that look different. The *Great Learning* sets out an order by going back step by step: those who wished to make bright virtue shine throughout the world first ordered their states; those who wished to order their states first regulated their families; and so on. Zhu Xi read these eight items as, to some degree, separate stages in time. Wang Yangming read them as having an order, yet as a single whole of effort that cannot be divided into before and after. Since Love-Driven Development does not take the form of a procedure ([What does development point to?](love-driven-dev-en.html#ldd-development-name)), Wang Yangming's reading looks closer.
 
+#### Lao-Zhuang
+
 The *Laozi* and the *Zhuangzi* are together called Lao-Zhuang. Both are books that are hard to see as the work of one person. For the *Laozi*, it is thought that a collection of sayings attributed to Laozi began to be written down in the late fifth century BCE and was almost settled by the middle of the third century BCE. The present *Zhuangzi* is the book that Guo Xiang of the Western Jin (died 312) arranged into thirty-three chapters, and the seven Inner Chapters are the ones that have been held to go back to Zhuangzi's time.
 
 Chapter 1 of the *Laozi* begins: the way that can be told is not the constant way; the name that can be named is not the constant name. Chapter 25 writes: I do not know its name, so I style it "the way", and forcing a name on it, I call it "great". Chapter 2 says that being and non-being give rise to each other, and difficult and easy complete each other.
@@ -391,6 +397,8 @@ Chapter 1 of the *Laozi* begins: the way that can be told is not the constant wa
 The phrase "forcing a name on it" looks close to this page's view that people fit names to vortices of a size they can easily recognize. The fish trap and the fish is an image pointing the same way as [the finger pointing at the moon](love-driven-dev-en.html#ldd-finger). Stating that there is a distinction and then calling it the transformation of things looks like a way of writing that does not let not-two be read as melting into one. Dwelling on the side of the distinction is this page's reading. The story of the cook Ding can be read not as a story of procedure but as one of a stance acquired through long repetition.
 
 Chapter 48 of the *Laozi* says that those who learn increase day by day, and those who practise the way decrease day by day, and that decreasing and decreasing again, one reaches non-action (*wuwei*). It goes on: through non-action, nothing is left undone. It is a way of speaking that does not mean doing nothing, but that where one does not act, there is nothing that is not done. pjdhiro sees this as letting go of contrivance and control and riding on opportunities like fluctuations of the field, and says that Peirce and he himself are saying the same thing.
+
+#### What comes up again and again in the three
 
 That the outline of words is not fixed, that what has been divided is not apart, and that knowing is not apart from action and long training: the next chapter looks at these three, which come up again and again in the three classics, through the viewpoint of Zen.
 
