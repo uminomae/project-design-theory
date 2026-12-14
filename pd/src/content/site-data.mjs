@@ -180,6 +180,11 @@ export const TRANSLATIONS = {
     "search.label": "このサイトについて、Claude に質問する",
     "search.button": "Claude で聞く",
     "search.account": "claude.ai が新しいタブで開き、Claude がこのサイトを読んで答えます。claude.ai のアカウントが必要です。",
+    "askPage.label": "このページについて、Claude に質問する",
+    "askPage.page": "このページ：",
+    "askPage.placeholder": "空なら、要点を聞きます",
+    "askPage.account": "claude.ai が新しいタブで開き、Claude がこのページを読んで答えます。claude.ai のアカウントが必要です。",
+    "askPage.preview": "claude.ai の欄に入る文（送る前に書き直せます）",
     "search.how.summary": "押すと何が起きるか",
     "search.how.body":
       "<p>仕組み</p><ol><li>ボタンを押すと、claude.ai が新しいタブで開きます。</li><li>入力欄には、あなたの質問と、このサイトを読んで答えるよう Claude にお願いする文が、あらかじめ入っています。</li><li>送信するのはあなたです。内容を確認し、必要なら書き直してから送信できます。送信すると、Claude がこのサイトを読んで答えます（claude.ai の側で Web 検索が有効になっているときに限ります）。</li><li>このサイトは GitHub Pages で公開している静的なページで、サーバー上でプログラムを動かすことができません。そのため、質問や答えを受け取ることはできず、claude.ai のタブの中を見ることもできません。</li></ol><p>注意</p><ul><li>claude.ai が開いたら、送信する前に全文を読み、内容を確認してください。Claude の答えには、間違いが含まれることがあります。</li></ul>",
@@ -573,6 +578,11 @@ export const TRANSLATIONS = {
     "search.label": "Ask Claude about this site",
     "search.button": "Ask Claude",
     "search.account": "Opens claude.ai in a new tab, where Claude reads this site and answers. You need a claude.ai account.",
+    "askPage.label": "Ask Claude about this page",
+    "askPage.page": "This page: ",
+    "askPage.placeholder": "Empty: asks for the main points",
+    "askPage.account": "Opens claude.ai in a new tab, where Claude reads this page and answers. You need a claude.ai account.",
+    "askPage.preview": "Text that goes into the claude.ai box (you can edit it before sending)",
     "search.how.summary": "What happens when you press it",
     "search.how.body":
       "<p>How it works</p><ol><li>Pressing the button opens claude.ai in a new tab.</li><li>The input box already contains your question, together with a request asking Claude to read this site and answer.</li><li>You send it yourself. You can check the text and edit it before sending. Claude then reads this site and answers (only when web search is turned on in claude.ai).</li><li>This site is a set of static pages published on GitHub Pages and cannot run programs on a server. It therefore cannot receive your question or the answer, and cannot see inside the claude.ai tab.</li></ol><p>Caution</p><ul><li>When claude.ai opens, read the whole text and check it before sending. Claude's answers may contain mistakes.</li></ul>",
