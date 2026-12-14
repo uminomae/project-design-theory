@@ -151,8 +151,8 @@
 エニアグラムの型は、パーソナリティ障害の型と似ているのでしょうか。パーソナリティ障害の分け方そのものは、性格とはで見ています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="personality.html#パーソナリティ障害の分け方も型から重さと特性へ">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">性格とは：パーソナリティ障害の分け方も、型から重さと特性へ</span><span class="reader-linkcard__sub">型で分ける見方と特性で測る見方、パーソナリティ障害の分け方（DSM-5 の十の型と ICD-11 の重さと特性）を見ます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/personality.html#パーソナリティ障害の分け方も型から重さと特性へ</span></span>
+<a class="reader-linkcard glow-link" href="personality.html#パーソナリティ障害の分類も型から重さと特性を組み合わせる分け方へ">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">性格とは：パーソナリティ障害の分類も、型から、重さと特性を組み合わせる分け方へ</span><span class="reader-linkcard__sub">型で分ける見方と特性で測る見方、パーソナリティ障害の分け方（DSM-5 の十の型と ICD-11 の重さと特性）を見ます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/personality.html#パーソナリティ障害の分類も型から重さと特性を組み合わせる分け方へ</span></span>
 </a>
 </div>
 

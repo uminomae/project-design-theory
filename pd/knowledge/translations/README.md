@@ -136,7 +136,7 @@ pjdhiro が 2026-11-17 に、案のページのボタンで選んだ形（`docs/
 | political economy / economics / economist | 政治経済学／経済学／経済学者 | |
 | capital / interest / rent / wages | 資本／利子／地代／賃金 | |
 | abstinence | 節欲 | シーニアの語 |
-| class / trades-union | 階級／労働組合 | |
+| class / trades-union | 階級／労働組合 | パースの ¶9・¶11 の class は、人の集まりの意味にも広がる（¶9 の訳注） |
 
 ### ダーウィン・ウォレス：表
 
@@ -184,7 +184,7 @@ pjdhiro が 2026-11-17 に、案のページのボタンで選んだ形（`docs/
 |---|---|---|
 | Private Vices, Publick Benefits | 私的な悪徳は公共の利益 | パースの対訳（1893 の ¶14）にそろえた |
 | Vice / Vertue | 悪徳／美徳 | |
-| Luxury / Pride / Avarice / Prodigality | 奢侈／自尊心／強欲／浪費 | |
+| Luxury / Pride / Avarice / Prodigality | 奢侈／高慢／強欲／浪費 | |
 | Honesty / Fraud / Knaves | 正直／不正／ならず者 | |
 | Hive / Grumbling | 巣／ぶつぶつ言う | 題は「ぶつぶつ言う蜂の巣、または正直になったならず者たち」 |
 | Jove / Merc'ry | ジュピター／メルクリウス | |
@@ -316,7 +316,7 @@ pjdhiro が 2026-11-17 に、案のページのボタンで選んだ形（`docs/
 | loi / loi de sortie / loi des grands nombres | 法則／出方の法則／大数の法則 | |
 | cause accidentelle / constante / variable | 偶然的な原因／恒常的な原因／可変的な原因 | ハーシェルの対訳にそろえた |
 | homme moyen / type | 平均人／型 | |
-| taille / poitrine / conscrit | 身長／胸（胸囲）／徴集兵 | |
+| taille / poitrine / conscrit | 身長／胸（胸囲）／徴集兵 | conscrit は徴兵検査を受けた若者の全体（免除された人も含む）。¶72 の訳注 |
 | épreuve / tirage / urne / boule | 試行／引き出し／壺／球 | 数を確かめる意の épreuves は「試し」 |
 | observation / observateur | 観測（測る場面）・観察／観測者 | |
 | hasard / pile ou croix | 偶然／表か裏か | |
@@ -394,7 +394,7 @@ pjdhiro が 2026-11-17 に、案のページのボタンで選んだ形（`docs/
 |---|---|---|
 | natural selection / selection | 自然選択／選択 | ダーウィン・ウォレスの表と同じ |
 | sexual reproduction / asexual reproduction / amphigonic reproduction / monogonic reproduction | 有性生殖／無性生殖／両性生殖／単性の生殖 | monogonic は amphigonic と対の語（訳注） |
-| germ-plasm / germ-cell / germ | 生殖質／生殖細胞／胚 | |
+| germ-plasm / germ-cell / germ | 生殖質／生殖細胞／胚種 | embryo（胚）と分けるため、germ は「胚種」 |
 | idioplasm | イディオプラズム | ネーゲリの語 |
 | heredity / hereditary tendency | 遺伝／遺伝の傾向 | |
 | variability / individual variability / individual difference / individual character | 変異性／個体の変異性／個体差／個体の形質 | |
@@ -487,7 +487,7 @@ pjdhiro が 2026-11-17 に、案のページのボタンで選んだ形（`docs/
 | vis viva | 活力 | 今の運動エネルギーに当たる。ランキンは重さの単位あたり v²/2g と書く |
 | real specific heat / apparent specific heat | 真の比熱／見かけの比熱 | 真の比熱の記号は黒体文字の k（𝔨） |
 | latent heat / total heat / constituent heat | 潜熱／全熱／構成熱 | |
-| expansive power / mechanical power | 膨張の動力／力学的な動力 | 今の仕事（仕事の量）に当たる。時間あたりの仕事率ではない |
+| expansive power / mechanical power / power | 膨張の仕事／力学的な仕事／仕事 | 今の仕事（仕事の量）に当たる。時間あたりの仕事率ではない。原文の work（useful work ほか）も「仕事」なので、どちらの語かは原文で見る。カルノーの motive power of heat は、クラウジウスの表にそろえて「熱の動力」 |
 | superficial-atomic elasticity | 原子表面の弾性 | |
 | absolute zero of heat / of temperature | 熱の絶対零度／温度の絶対零度 | |
 | perfect gas / imperfect gas / permanent gases | 完全気体／不完全気体／永久気体 | |

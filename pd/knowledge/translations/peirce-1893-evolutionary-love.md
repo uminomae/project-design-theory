@@ -67,6 +67,7 @@
 > The love of a limited class having common interests and feelings with one's self;
 
 自分と共通の利害と感情をもつ、限られた階級（class）への愛、
+訳注：class は、社会の階級のほか、利害や感情を共にする人の集まりも言う。ここの class は、後の意味にも広がる。¶11 でパースは、この語を古風な意味にとる読みにも触れる。
 
 ### ¶10　p.179
 

@@ -63,7 +63,7 @@
 
 > Among the many Priests of *Jove*, / Hir'd to draw Blessings from Above, / Some few were Learn'd and Eloquent, / But thousands Hot and Ignorant: / Yet all pass'd Muster that could hide / Their Sloth, Lust, Avarice and Pride; / For which they were as fam'd as Taylors / For Cabbage, or for Brandy, Sailors: / Some Meagre look'd, and meanly clad, / Would mystically pray for Bread, / Meaning by that an ample Store, / Yet lit'rally receiv'd no more; / And, whilst these holy Drudges starv'd, / Some lazy Ones, for which they serv'd, / Indulg'd their Ease, with all the Graces / Of Health and Plenty in their Faces.
 
-ジュピター（Jove）の数多い司祭たち、 / 天から祝福を引き出すために雇われた者たちのうち、 / 学があって弁の立つ者はほんのわずかで、 / 何千もが熱くなりやすく無知だった。 / それでも、怠惰・情欲・強欲・自尊心（Pride）を / 隠せる者はみな審査を通った。 / こうした悪徳で彼らは名高かった。仕立屋が / 布のくすね（Cabbage）で、水夫がブランデーで名高いように。 / やせこけた顔で、みすぼらしい身なりの者たちは / 神秘の意味でパンを祈った。 / それで豊かな蓄えを意味していたのに、 / 文字どおりにはパンしか受け取らなかった。 / そして、この聖なる下働きたちが飢えているあいだに、 / 彼らが代わりを勤めていた怠け者たちは / 安楽にふけり、顔には / 健康と豊かさの恵みをすべてたたえていた。
+ジュピター（Jove）の数多い司祭たち、 / 天から祝福を引き出すために雇われた者たちのうち、 / 学があって弁の立つ者はほんのわずかで、 / 何千もが熱くなりやすく無知だった。 / それでも、怠惰・情欲・強欲・高慢（Pride）を / 隠せる者はみな審査を通った。 / こうした悪徳で彼らは名高かった。仕立屋が / 布のくすね（Cabbage）で、水夫がブランデーで名高いように。 / やせこけた顔で、みすぼらしい身なりの者たちは / 神秘の意味でパンを祈った。 / それで豊かな蓄えを意味していたのに、 / 文字どおりにはパンしか受け取らなかった。 / そして、この聖なる下働きたちが飢えているあいだに、 / 彼らが代わりを勤めていた怠け者たちは / 安楽にふけり、顔には / 健康と豊かさの恵みをすべてたたえていた。
 訳注：Cabbage は仕立屋が注文主の布の余りをくすねること、またその布。
 訳注：最後の四行は、聖職禄を持つ者が自分は勤めず、安い給金の助任の司祭に勤めを代わらせていたことを言うと読める。
 
@@ -116,7 +116,7 @@
 
 > (I) The Root of Evil Avarice, / That damn'd ill-natur'd banefull Vice, / [p.9] Was Slave to Prodigality, / (K) That noble Sin; (L) whilst Luxury / Employ'd a Million of the Poor, / (M) And odious Pride a Million more; / Envy it self, and Vanity, / Were Ministers of Industry; / Their darling Folly, Fickleness / In Dyet, Furniture and Dress, / That strange ridic'lous Vice, was made / The very Wheel that turn'd the Trade. / Their Laws and Cloaths were equally / Objects of Mutability; / For, what was well done for a time, / In half a Year became a Crime; / Yet whilst they alter'd thus their Laws, / Still finding and correcting Flaws, / They mended by Inconstancy / Faults, which no Prudence could foresee.
 
-(I) 悪の根である強欲、 / あの忌まわしい、性悪な、害毒の悪徳は、 / [p.9] 浪費の奴隷だった。 / (K) あの高貴な罪の。(L) 一方、奢侈（Luxury）は / 百万の貧しい者を雇い、 / (M) 憎むべき自尊心（Pride）は、さらに百万を雇った。 / 嫉妬そのものも、虚栄も、 / 勤労に仕える召使い（大臣）だった。 / 彼らのお気に入りの愚かさ、 / 食べ物と家具と衣服の移り気、 / あの奇妙で、ばかげた悪徳が、 / 商売を回す車輪そのものにされた。 / 彼らの法と衣服は、ひとしく / 移ろいの的だった。 / ある時にはよくなされたことが、 / 半年たつと罪になったのだから。 / それでも、そうして法を変え、 / 欠陥を見つけては直し続けるうちに、 / 彼らは移り気によって、 / どんな思慮も見通せなかった過ちを繕った。
+(I) 悪の根である強欲、 / あの忌まわしい、性悪な、害毒の悪徳は、 / [p.9] 浪費の奴隷だった。 / (K) あの高貴な罪の。(L) 一方、奢侈（Luxury）は / 百万の貧しい者を雇い、 / (M) 憎むべき高慢（Pride）は、さらに百万を雇った。 / 嫉妬そのものも、虚栄も、 / 勤労に仕える召使い（大臣）だった。 / 彼らのお気に入りの愚かさ、 / 食べ物と家具と衣服の移り気、 / あの奇妙で、ばかげた悪徳が、 / 商売を回す車輪そのものにされた。 / 彼らの法と衣服は、ひとしく / 移ろいの的だった。 / ある時にはよくなされたことが、 / 半年たつと罪になったのだから。 / それでも、そうして法を変え、 / 欠陥を見つけては直し続けるうちに、 / 彼らは移り気によって、 / どんな思慮も見通せなかった過ちを繕った。
 訳注：The Root of Evil は「金銭を愛することは、あらゆる悪の根」（テモテへの第一の手紙 6:10）を下敷きにする。
 訳注：Ministers は「召使い・手先」と「大臣」を掛ける。
 訳注：印は I の次が K で、J は使われていない（当時は I と J を一つの文字として扱った）。
@@ -242,7 +242,7 @@
 
 > As Pride and Luxury decrease, / So by degrees they leave the Seas. / Not Merchants now, but Companies / Remove whole Manufacturies. / All Arts and Crafts neglected lie; / (S) Content, the Bane of Industry, / [p.18] Makes 'em admire their homely Store, / And neither seek nor covet more.
 
-自尊心（Pride）と奢侈（Luxury）が減るにつれ、 / 彼らはしだいに海を離れる。 / いまでは商人ひとりではなく、会社ごとが / 工場をまるごと引き払う。 / あらゆる技と手仕事は打ち捨てられ、 / (S) 勤労の毒である満足が、 / [p.18] 彼らに自分たちの質素な蓄えをありがたがらせ、 / それ以上を求めも欲しがりもさせない。
+高慢（Pride）と奢侈（Luxury）が減るにつれ、 / 彼らはしだいに海を離れる。 / いまでは商人ひとりではなく、会社ごとが / 工場をまるごと引き払う。 / あらゆる技と手仕事は打ち捨てられ、 / (S) 勤労の毒である満足が、 / [p.18] 彼らに自分たちの質素な蓄えをありがたがらせ、 / それ以上を求めも欲しがりもさせない。
 訳注：Companies は、東インド会社のような特許の交易会社を指すと読める。
 
 ### ¶33　p.18
@@ -256,7 +256,7 @@
 
 > The Moral. / *Then leave Complaints: Fools only strive* / (T) *To make a Great an honest Hive.* / (V) *T'enjoy the World's Conveniencies, / Be fam'd in War, yet live in Ease / Without great Vices, is a vain* / Eutopia *seated in the Brain. / Fraud, Luxury and Pride must live, / Whilst we the Benefits receive. / Hunger's a dreadful Plague, no doubt, / Yet who digests or thrives without? / Do we not owe the Growth of Wine / To the dry shabby crooked Vine? / Which, whilst its shutes neglected stood, / Choak'd other Plants, and ran to Wood; / But blest us with its noble Fruit, / As soon as it was ty'd and cut: / So Vice is beneficial found, / When its by Justice lopt and bound;* / [p.20] *Nay, where their People would be great, / As necessary to the State, / As Hunger is to make 'em eat. / Bare Vertue can't make Nations live / In Splendour, they, that would revive / A Golden Age, must be as free, / For Acorns, as for Honesty.*
 
-教訓 / ならば不平はやめよ。愚か者だけが / (T) 偉大な巣を正直な巣にしようと骨を折る。 / (V) 世の便利さを楽しみ、 / 戦争で名を上げ、それでいて安楽に暮らすことを、 / 大きな悪徳（Vices）無しに望むのは、 / 頭の中にだけあるむなしいユートピア。 / 不正（Fraud）・奢侈（Luxury）・自尊心（Pride）は生きていなければならない。 / 私たちがその恩恵を受けているあいだは。 / 飢えは恐ろしい災いに違いない。 / だが、飢え無しに、誰が消化し、育つというのか。 / ぶどう酒が採れるのは、 / 乾いて、みすぼらしく、ねじれたぶどうの木のおかげではないか。 / その木は、若枝を放っておかれているあいだは、 / ほかの草木を締めつけ、枝ばかり伸ばしたが、 / 縛られ、刈り込まれるとすぐに、 / その高貴な実で私たちを恵んだ。 / そのように、悪徳（Vice）も、 / 正義によって枝を落とされ縛られるとき、役に立つと分かる。 / [p.20] いや、民が偉大であろうとするところでは、 / 悪徳は国にとって、 / 飢えが人に物を食べさせるのと同じほど必要なのだ。 / ただの美徳（Vertue）では、国々を / 栄華のうちに生かすことはできない。黄金時代を / よみがえらせたい者は、 / 正直（Honesty）にも、どんぐりにも、同じく甘んじなければならない。
+教訓 / ならば不平はやめよ。愚か者だけが / (T) 偉大な巣を正直な巣にしようと骨を折る。 / (V) 世の便利さを楽しみ、 / 戦争で名を上げ、それでいて安楽に暮らすことを、 / 大きな悪徳（Vices）無しに望むのは、 / 頭の中にだけあるむなしいユートピア。 / 不正（Fraud）・奢侈（Luxury）・高慢（Pride）は生きていなければならない。 / 私たちがその恩恵を受けているあいだは。 / 飢えは恐ろしい災いに違いない。 / だが、飢え無しに、誰が消化し、育つというのか。 / ぶどう酒が採れるのは、 / 乾いて、みすぼらしく、ねじれたぶどうの木のおかげではないか。 / その木は、若枝を放っておかれているあいだは、 / ほかの草木を締めつけ、枝ばかり伸ばしたが、 / 縛られ、刈り込まれるとすぐに、 / その高貴な実で私たちを恵んだ。 / そのように、悪徳（Vice）も、 / 正義によって枝を落とされ縛られるとき、役に立つと分かる。 / [p.20] いや、民が偉大であろうとするところでは、 / 悪徳は国にとって、 / 飢えが人に物を食べさせるのと同じほど必要なのだ。 / ただの美徳（Vertue）では、国々を / 栄華のうちに生かすことはできない。黄金時代を / よみがえらせたい者は、 / 正直（Honesty）にも、どんぐりにも、同じく甘んじなければならない。
 訳注：「The Moral.」の本文は、誌面では全体が斜体で、Eutopia だけが立体（小型大文字）。p.20 の後に「FINIS」があるが、段には入れなかった。
 訳注：綴りは Eutopia。「良い所」（eu-topia）と「どこにも無い所」（ou-topia＝ユートピア）を掛けると読める。
 訳注：1705 年の小冊子は dry, crooked, shabby Vine・his Noble Fruit・When it's by Justice。1714 年版は dry shabby crooked Vine・its noble Fruit・When its。
