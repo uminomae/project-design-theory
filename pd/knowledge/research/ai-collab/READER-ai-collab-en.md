@@ -87,7 +87,7 @@ Of the repeated errors, those a machine can detect are moved into automatic chec
 ### Do not round it into one
 
 - This is one case. Do not read it as a procedure that applies to anyone, or as a recommended method
-- The 60 percent is a guide for the stage of spreading ideas out. Do not read it as a standard of correctness for the stage of deciding
+- The 60 percent is a figure for a lower bound, meaning that even with only about that much right, it can be used at the stage of spreading ideas out. Do not read it as a fixed ratio, or as a standard of correctness for the stage of deciding
 
 ### Keep the person's words and the AI's explanation apart
 

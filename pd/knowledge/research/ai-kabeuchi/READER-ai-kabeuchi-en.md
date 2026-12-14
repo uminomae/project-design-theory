@@ -24,7 +24,7 @@ When you cannot check an AI's answers one by one, how can you use an AI sounding
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>pjdhiro gathers theories from many fields with AI and lines each one up as one side of the elephant. The view is that none of them is wrong, yet each is wrong somewhere.</p>
 <p>Layering the sides that have been lined up yields insight. Insight, as this page uses the word, means pointing to one point between several sides that pull in different directions. It can be likened to factor analysis, a statistical method that looks, through the overlap of many measured values, for common factors that cannot be measured directly.</p>
-<p>pjdhiro expects that if what Claude writes is 60 percent right, it works as scaffolding for divergent thinking. Because no decision rests on one answer, and each is seen layered with the other sides, it can serve as scaffolding even where it misses.</p>
+<p>pjdhiro expects that even if what Claude writes is only about 60 percent right, it works as scaffolding for divergent thinking. Because no decision rests on one answer, and each is seen layered with the other sides, it can serve as scaffolding even where it misses.</p>
 <p>What misses is not left as it is. Two moves are made.</p>
 <ol class="reader-lead__list">
 <li>Cut it back against the original sources.</li>
@@ -86,7 +86,7 @@ In What Is Creation, AI chose about 10 theories per field, about 300 across the 
 
 Each paper, too, is one side of the elephant. So that this can be left to the reader, the sources carry links to the originals, so that the AI's answer can be followed to the original and checked.
 
-## If it is 60 percent right, it can be scaffolding
+## Even if only about 60 percent right, it can be scaffolding
 
 <!--OPEN-->
 
@@ -96,7 +96,7 @@ Each paper, too, is one side of the elephant. So that this can be left to the re
 
 ("[How the collaboration with AI proceeds](ai-collab-en.html)")
 
-Because no decision rests on one answer alone, and each is seen layered with the other sides, it can serve as scaffolding even where it misses. What is sought here is less the right answer itself than clues for where to widen one's thinking.
+The 60 percent is neither a measured ratio nor a set guide. It is an exaggerated figure for a lower bound: even if only about 60 percent is right, it can still be used. Because no decision rests on one answer alone, and each is seen layered with the other sides, it can serve as scaffolding even where it misses. What is sought here is less the right answer itself than clues for where to widen one's thinking.
 
 ## What layering shows is insight
 
@@ -116,7 +116,7 @@ In this figure, the parts of an AI sounding board correspond as follows.
 | A common factor | The elephant the blind men are touching: a common shape that no side states directly |
 | The part unique to that value | What belongs to that theory alone, or where the AI's answer misses |
 
-What is alike is that the common shape is not written directly on any one side, and comes into view only once several sides are layered. Put the 60 percent in these terms, and what misses is the part unique to that side. Since the common shape is seen by layering sides, it is not moved much by what one side gets wrong. That is the reading here.
+What is alike is that the common shape is not written directly on any one side, and comes into view only once several sides are layered. Put the point about scaffolding in these terms, and what misses is the part unique to that side. Since the common shape is seen by layering sides, it is not moved much by what one side gets wrong. That is the reading here.
 
 ### Where the figure does not reach
 
@@ -197,7 +197,7 @@ A reading that sets this beside how this site is made is on another page (in Jap
 <a id="kb-limits"></a>What follows is Claude's reading of this site's material.
 
 - **Line them up with the same question**: sides can be compared when they are lined up with the same question. If the yardstick for similarity is loose, everything looks similar. What Is Creation puts the necessity of opposition and collision at the core of what counts as similar ("[Attempts at refutation and blind testing](../cs/reader/research-history.html#rh-falsify)", in Japanese).
-- **Use it at the widening stage**: 60 percent is enough at the stage of widening one's thinking. Deciding what to adopt or drop, and whether to publish, is done on this site by pjdhiro (the absolute principles in [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md)). It is not a stance of settling the deciding stage at 60 percent too.
+- **Use it at the widening stage**: what misses can still serve as scaffolding at the stage of widening one's thinking. Deciding what to adopt or drop, and whether to publish, is done on this site by pjdhiro (the absolute principles in [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md)). It is not a stance of settling the deciding stage too with hits and misses still mixed in.
 - **The point indicated is one side too**: the one point indicated by layering is also one side of the elephant. If a theory against it is found, it wavers.
 - **Keep the path to the originals open**: readers can tell what misses apart only when they can follow the sources to the originals.
 - **Have the meanings of words aligned**: in Sato 2026, for the one participant whose basic concepts of the task were not aligned with the AI's, the mirror did not work. When the conversation does not mesh, it seems necessary to align the meanings of the words first.
@@ -221,7 +221,7 @@ A reading that sets this beside how this site is made is on another page (in Jap
 - Do not derive a conclusion from one theory or one answer. Line up several sides with the same question
 - Do not push theories from different contexts into one average. Keep the differences between sides, and the directions in which they pull, as they are
 - Factor analysis is a figure for insight. Do not read it as the result of a computation, or as a statistically right answer
-- 60 percent is a guide for the stage of widening one's thinking. Do not read it as a standard of correctness for the deciding stage
+- 60 percent is a figure for a lower bound, meaning that even with only about that much right, it can be used at the stage of widening one's thinking. Do not read it as a fixed ratio, or as a standard of correctness for the deciding stage
 - This is one case. Do not read it as a procedure that fits everyone or as a recommended method
 
 ### What to return
