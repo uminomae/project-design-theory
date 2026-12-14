@@ -68,7 +68,9 @@ The same paper also says that a model which gives no plausible falsehoods could 
 
 This need is described as having two tendencies (Roets and Van Hiel 2011). One is to seize an answer quickly, and the other is to keep holding an answer once it has been seized. Both are said to work to avoid the discomfort of having no answer. People differ in how strong the need is, and it can also rise for a while in situations such as time pressure.
 
-A study of learning with AI has a result that overlaps with this. Bastani et al. 2025 had about 1,000 high school students in Turkey use AI in math practice. Students who practiced with the plain AI often used it by asking for answers and copying them. Their practice scores went up, but on the exam taken without AI, they scored 17 percent lower than students who never had AI. Even so, the students did not perceive that they had done worse or learned less. With a tutor AI built not to give answers away, this drop largely disappeared (a table that sets this beside other studies is in "[Is the comprehension debt piled up since long ago settled by AI?](comprehension-debt.html#cd-ai-evidence)", in Japanese).
+A study of learning with AI has a result that overlaps with this. Bastani et al. 2025 had about 1,000 high school students in Turkey use AI in math practice. Students who practiced with the plain AI often used it by asking for answers and copying them. Their practice scores went up, but on the exam taken without AI, they scored 17 percent lower than students who never had AI.
+
+Even so, the students did not perceive that they had done worse or learned less. With a tutor AI built not to give answers away, this drop largely disappeared (a table that sets this beside other studies is in "[Is the comprehension debt piled up since long ago settled by AI?](comprehension-debt.html#cd-ai-evidence)", in Japanese).
 
 This paragraph is Claude's reading. A confident, specific answer may satisfy the wish to seize an answer quickly, before the problem is solved. Taking the feeling of being settled for having solved the problem may stop you short of checking what missed.
 
