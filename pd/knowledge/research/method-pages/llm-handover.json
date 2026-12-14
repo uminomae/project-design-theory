@@ -89,6 +89,8 @@
       "lang": "ja",
       "items": [
         "一事例として読む：pjdhiro の実践の一事例です。誰にでも当てはまる手順や、勧める方法として読まないでください。",
+        "一面として読む：どの論も AI の答えも、間違えてはいないが、どこか間違えている一面です。一つの論や答えから結論を導かず、違う文脈の論を一つの平均に押し込まないでください。",
+        "たとえはたとえとして読む：因子分析は、洞察を思い描くためのたとえです。計算した結果や、統計の正解として読まないでください。",
         "一つに丸めない：6 割は、考えを広げる段の目安です。採るか落とすか・公開するかを決める段の、正しさの基準として読まないでください。",
         "本人の言葉と Claude の説明を分ける：「pjdhiro の見方：」のカードが本人の言葉で、ほかの文は Claude の説明です。",
         {
@@ -101,6 +103,8 @@
       "lang": "en",
       "items": [
         "Read it as a single case: it is one case of pjdhiro's own practice. Do not read it as a procedure that fits everyone or as a recommended method.",
+        "Read each as one side: every theory and every AI answer is one side, not wrong, yet wrong somewhere. Do not derive a conclusion from one theory or answer, and do not push theories from different contexts into one average.",
+        "Read the figure as a figure: factor analysis is a figure for picturing insight. Do not read it as the result of a computation or as a statistically right answer.",
         "Do not fold it into one: 60 percent is a guide for the stage of widening one's thinking. Do not read it as a standard of correctness for the stage of deciding what to adopt, drop or publish.",
         "Keep pjdhiro's words apart from Claude's explanation: the cards \"pjdhiro's view:\" are pjdhiro's own words, and the other text is Claude's explanation.",
         {

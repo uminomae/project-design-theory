@@ -490,7 +490,7 @@ PAGES = [
         "flow",
     ),
     (
-        # AI 壁打ちのやり方の一例（分類「AI 協働のやり方」の単発の記事・やり方の紹介のページ・2026-12-13）。
+        # AI 壁打ちを調査に使う（分類「AI 協働のやり方」の単発の記事・やり方の紹介のページ・2026-12-13）。
         # 検索の語と読む人の興味に合わせた視点で repo を切り取る。repo にあるものと引いた出典だけで組む
         ROOT / "knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md",
         ROOT / "scripts/reader-ai-kabeuchi-template.html",
@@ -505,7 +505,7 @@ PAGES = [
         "flow",
     ),
     (
-        # AI 壁打ちで自己分析する一例（分類「AI 協働のやり方」のノート・カテゴリ AI 壁打ち・やり方の紹介のページ・2026-12-14）。
+        # AI 壁打ちで自己分析（分類「AI 協働のやり方」のノート・カテゴリ AI 壁打ち・やり方の紹介のページ・2026-12-14）。
         # 検索の語（ai 壁打ち 自己分析）に合わせた視点で、私というアプリを、読めるようにした一年・心の現状分析手法から切り取る
         ROOT / "knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self.md",
         ROOT / "scripts/reader-ai-kabeuchi-self-template.html",

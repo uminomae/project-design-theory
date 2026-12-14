@@ -103,7 +103,7 @@ Of the repeated errors, those a machine can detect are moved into automatic chec
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-kabeuchi-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking</span><span class="reader-linkcard__sub">The 60 percent scaffolding, how papers are placed, cutting back against the originals, and writing down the gaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole</span><span class="reader-linkcard__sub">Layering every theory as one side, the 60 percent scaffolding, how papers are placed, cutting back against the originals, and writing down the gaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html</span></span>
 </a>
 </div>
 
