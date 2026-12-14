@@ -1,4 +1,80 @@
 # SEO を済ませた記録。列：ページ（repo の根からの道）・日付・版（英語版と入口は -）・commit・メモ。新しい行を下に足す（scripts/page-ledger.py seo）
+# 2026-12-14 より前の行と、メモが「commit から拾った」の行は、検索に出る所（題・説明文・og・twitter・robots・hreflang・JSON-LD）を、SEO の意図の題の commit で変えたものを git の履歴から拾ったもの。検索から外した commit・サイト全体の様式の直し（20 ページを超える）・本文の直しについでに説明文を合わせたものは入れていない
+pd/reader/love-driven-dev.html	2026-11-07	-	ee79c6385222e92a8a0f236ad48b555cddf3a529	commit から拾った：feat(pd): Love駆動開発の読み物に OGP 画像を付ける
+pd/index.html	2026-11-08	-	5dab4b0b9bec62846882a83f5d3e0887981991cb	commit から拾った：fix(pd): gravity-love の説明文を今の冒頭に揃え、Love駆動開発の noindex を外す（#69・#71）
+pd/reader/gravity-love.html	2026-11-08	-	5dab4b0b9bec62846882a83f5d3e0887981991cb	commit から拾った：fix(pd): gravity-love の説明文を今の冒頭に揃え、Love駆動開発の noindex を外す（#69・#71）
+pd/reader/love-driven-dev.html	2026-11-08	-	5dab4b0b9bec62846882a83f5d3e0887981991cb	commit から拾った：fix(pd): gravity-love の説明文を今の冒頭に揃え、Love駆動開発の noindex を外す（#69・#71）
+pd/reader/love-driven-dev.html	2026-11-09	-	261782978cffea420d831fabd6623704c91d4071	commit から拾った：docs(pd): Love駆動開発の第三部より後を並べ替える（期待と信頼を章に出す・第四部 最初の問いに戻る・第五部 使い道）。概要の流れ・llm-summary・説明文を並びに合わせる（案・pjdhiro の確かめ待ち）
+pd/reader/love-driven-dev.html	2026-11-09	-	341a9fed4aa7aa3c2443d9ba07f64a6cd4961d78	commit から拾った：docs(pd): Love駆動開発の冒頭の概要・機械向けの要約・meta の説明文を、今の章立て（第四部は Love という語・後半は開発）に合わせる
+pd/index.html	2026-11-14	-	472155ede3aeb28f912beb44a29e0ff826e56dd3	commit から拾った：pd: Love駆動開発の英語版を、今の日本語版 1.036（第七部「実践」・禅の章・参照とリンク集の分け直し・補足資料の第二部への移動・二つの問い）に合わせて訳し直す。変わった 171 行だけを訳し、ほかは前の英訳を使う。英語版のテンプレートの meta・og・JSON-LD（abstract・articleSection を足す）・機械向けの要約・題の下の二つの問い・概要の構成を今の版に合わせる。日本語版と心理的安全性とは（日英）に og:locale:alternate・workTranslation、心理的安全性とはに hreflang の x-default と twitter:description、HOME に og:locale・Love駆動開発の英語版を指す JSON-LD と noscript の案内を足す。llms.txt の英語版の行を直す（違和感帳 i20261114034544wfh）
+pd/reader/love-driven-dev-en.html	2026-11-14	-	472155ede3aeb28f912beb44a29e0ff826e56dd3	commit から拾った：pd: Love駆動開発の英語版を、今の日本語版 1.036（第七部「実践」・禅の章・参照とリンク集の分け直し・補足資料の第二部への移動・二つの問い）に合わせて訳し直す。変わった 171 行だけを訳し、ほかは前の英訳を使う。英語版のテンプレートの meta・og・JSON-LD（abstract・articleSection を足す）・機械向けの要約・題の下の二つの問い・概要の構成を今の版に合わせる。日本語版と心理的安全性とは（日英）に og:locale:alternate・workTranslation、心理的安全性とはに hreflang の x-default と twitter:description、HOME に og:locale・Love駆動開発の英語版を指す JSON-LD と noscript の案内を足す。llms.txt の英語版の行を直す（違和感帳 i20261114034544wfh）
+pd/reader/love-driven-dev-en.html	2026-11-14	-	ea25894e9b85258ca81e7bd030cfc1620d43f995	commit から拾った：pd: 心理的安全性とは（日英）の noindex を外し、sitemap.xml・llms.txt に入れる（工事中の帯は残す）。Love駆動開発の第七部の修行の章で、前の段の終わりの一文（Claude の読み）と同じ趣旨を断りなしでくり返していた段を、日英とも外す（2346ae6 でリンクを結ぶときに重なった）。英語版の版の表記を日本語版 1.037 に揃える。decisions に noindex の行を足す（違和感帳 i20261114034544wfh の続き・pjdhiro「noindex　を外して。明らかにおかしいところは日本語版も直して」）
+pd/reader/love-driven-dev-en.html	2026-11-14	-	eac01ef1d68b259f34851b175aab2035400a1736	commit から拾った：pd: Love駆動開発と呼びたいもの β の英語版を足す（love-driven-dev-en.html）。日本語版 1.012 の英訳で、版と日付を上の帯・題の横・巻末に書く。日英の切り替えは HOME と同じ JA・EN のボタン（.lang-toggle）を両方の上の帯に置き、hreflang（ja・en・x-default）でつなぐ
+pd/reader/love-driven-dev.html	2026-11-14	1.036	472155ede3aeb28f912beb44a29e0ff826e56dd3	commit から拾った：pd: Love駆動開発の英語版を、今の日本語版 1.036（第七部「実践」・禅の章・参照とリンク集の分け直し・補足資料の第二部への移動・二つの問い）に合わせて訳し直す。変わった 171 行だけを訳し、ほかは前の英訳を使う。英語版のテンプレートの meta・og・JSON-LD（abstract・articleSection を足す）・機械向けの要約・題の下の二つの問い・概要の構成を今の版に合わせる。日本語版と心理的安全性とは（日英）に og:locale:alternate・workTranslation、心理的安全性とはに hreflang の x-default と twitter:description、HOME に og:locale・Love駆動開発の英語版を指す JSON-LD と noscript の案内を足す。llms.txt の英語版の行を直す（違和感帳 i20261114034544wfh）
+pd/reader/love-driven-dev.html	2026-11-14	1.012	eac01ef1d68b259f34851b175aab2035400a1736	commit から拾った：pd: Love駆動開発と呼びたいもの β の英語版を足す（love-driven-dev-en.html）。日本語版 1.012 の英訳で、版と日付を上の帯・題の横・巻末に書く。日英の切り替えは HOME と同じ JA・EN のボタン（.lang-toggle）を両方の上の帯に置き、hreflang（ja・en・x-default）でつなぐ
+pd/reader/peirce-love-abduction.html	2026-11-14	1.003	598476486f5ec3acd9e3bdae59f549c7d5ee566c	commit から拾った：pd: パースの創造的な愛と、アブダクションに OG 画像を付ける（pd/assets/ogp/peirce-love-abduction.png・1200×630。三と七の読み物の画像と同じ明るい地に、題と、愛の円い運動〔中心から独立へ押し出し、調和へ引き寄せる〕の図。og:image・twitter:image・summary_large_image。違和感帳 i20261114130620at3）。Love駆動開発の Love の表の段落の終わりの文に、pjdhiro の形どおり主語「Loveと呼びたいものは、」を付け、英語版の同じ段落にも同じ趣旨の一文を足す（違和感帳 i202611140427519io の 12:40 の追記）
+pd/reader/psychological-safety-en.html	2026-11-14	-	472155ede3aeb28f912beb44a29e0ff826e56dd3	commit から拾った：pd: Love駆動開発の英語版を、今の日本語版 1.036（第七部「実践」・禅の章・参照とリンク集の分け直し・補足資料の第二部への移動・二つの問い）に合わせて訳し直す。変わった 171 行だけを訳し、ほかは前の英訳を使う。英語版のテンプレートの meta・og・JSON-LD（abstract・articleSection を足す）・機械向けの要約・題の下の二つの問い・概要の構成を今の版に合わせる。日本語版と心理的安全性とは（日英）に og:locale:alternate・workTranslation、心理的安全性とはに hreflang の x-default と twitter:description、HOME に og:locale・Love駆動開発の英語版を指す JSON-LD と noscript の案内を足す。llms.txt の英語版の行を直す（違和感帳 i20261114034544wfh）
+pd/reader/psychological-safety-en.html	2026-11-14	-	ea25894e9b85258ca81e7bd030cfc1620d43f995	commit から拾った：pd: 心理的安全性とは（日英）の noindex を外し、sitemap.xml・llms.txt に入れる（工事中の帯は残す）。Love駆動開発の第七部の修行の章で、前の段の終わりの一文（Claude の読み）と同じ趣旨を断りなしでくり返していた段を、日英とも外す（2346ae6 でリンクを結ぶときに重なった）。英語版の版の表記を日本語版 1.037 に揃える。decisions に noindex の行を足す（違和感帳 i20261114034544wfh の続き・pjdhiro「noindex　を外して。明らかにおかしいところは日本語版も直して」）
+pd/reader/psychological-safety.html	2026-11-14	1.002	472155ede3aeb28f912beb44a29e0ff826e56dd3	commit から拾った：pd: Love駆動開発の英語版を、今の日本語版 1.036（第七部「実践」・禅の章・参照とリンク集の分け直し・補足資料の第二部への移動・二つの問い）に合わせて訳し直す。変わった 171 行だけを訳し、ほかは前の英訳を使う。英語版のテンプレートの meta・og・JSON-LD（abstract・articleSection を足す）・機械向けの要約・題の下の二つの問い・概要の構成を今の版に合わせる。日本語版と心理的安全性とは（日英）に og:locale:alternate・workTranslation、心理的安全性とはに hreflang の x-default と twitter:description、HOME に og:locale・Love駆動開発の英語版を指す JSON-LD と noscript の案内を足す。llms.txt の英語版の行を直す（違和感帳 i20261114034544wfh）
+pd/reader/psychological-safety.html	2026-11-14	1.003	ea25894e9b85258ca81e7bd030cfc1620d43f995	commit から拾った：pd: 心理的安全性とは（日英）の noindex を外し、sitemap.xml・llms.txt に入れる（工事中の帯は残す）。Love駆動開発の第七部の修行の章で、前の段の終わりの一文（Claude の読み）と同じ趣旨を断りなしでくり返していた段を、日英とも外す（2346ae6 でリンクを結ぶときに重なった）。英語版の版の表記を日本語版 1.037 に揃える。decisions に noindex の行を足す（違和感帳 i20261114034544wfh の続き・pjdhiro「noindex　を外して。明らかにおかしいところは日本語版も直して」）
+pd/reader/psychological-safety.html	2026-11-14	-	fee1f10d97be0b2b24dc06251329dd9046b42985	commit から拾った：pd: 心理的安全性とはの英語版を足す（psychological-safety-en.html）。日本語版と英語版を上の行のリンクと hreflang でつなぎ、英語の読み物では目次の言葉も英語にする
+pd/reader/peirce-evolutionary-love-ja.html	2026-11-18	1.002	811d43c374706e15881ba786eae89f65b1e0612e	commit から拾った：pd: 「パース「進化的な愛」を、日本語で読む」も公開ページにする。訳の人の校閲の前だが noindex を外し、sitemap.xml・llms.txt・llms-full.txt に入れた。校閲前の帯と JSON-LD の Draft は残す。decisions の行に足す（pjdhiro「はい、そちらも」・#164）
+pd/reader/peirce-law-of-mind-ja.html	2026-11-18	1.002	7234090b676889dfb852190f7694e567878000cf	commit から拾った：pd: 「パース「心の法則」を、日本語で読む」を公開ページにする。訳の人の校閲の前だが noindex を外し、sitemap.xml・llms.txt・llms-full.txt に入れた。校閲前の帯と JSON-LD の Draft は残す。decisions に行（pjdhiro「公開ページにできる？」・#173）
+pd/reader/metacognition.html	2026-11-22	1.004	143cd3383d4ca74d641985695080c403da619720	commit から拾った：pd: メタ認知とはを工事中から外して検索に出す（noindex を外し sitemap・llms.txt に入れる）。冒頭の帯と概要に、見つかったことを書き足していく場だと書く（pjdhiro の頼み）
+pd/reader/herapath-mathematical-physics-ja.html	2026-11-25	1.001	a9088a846706b9ae2c0c6184c150ef41e018b990	commit から拾った：pd: ヘラパス『数理物理学』第 1 巻（1847）の気体の運動論の三か所の対訳を作り、公開ページにする（#175 の A17）
+pd/reader/self-realization.html	2026-11-28	1.010	6640149ff29cbb34ef7246ef45bcb871ee507795	commit から拾った：pd: 自己実現とはの noindex を外し、sitemap.xml と llms.txt に入れる（工事中のまま。ページを見た pjdhiro の判断）
+pd/index.html	2026-11-30	-	b5eccfb6bf200fbfdcc826c00649d007ab99aa1b	commit から拾った：feat(pd): HOME と Love駆動開発の題・説明を、検索の入口として組み直す（techo#174・#221）
+pd/reader/love-driven-dev.html	2026-11-30	1.265	b5eccfb6bf200fbfdcc826c00649d007ab99aa1b	commit から拾った：feat(pd): HOME と Love駆動開発の題・説明を、検索の入口として組み直す（techo#174・#221）
+pd/reader/middle-voice.html	2026-12-01	1.006	3d52bf64d1093c614c2e1af5c4adb55bce710298	commit から拾った：feat(pd): 「中動とは」を工事中から随時更新中（ベータ版）に移し、検索に出す（#234）
+pd/reader/shelf-self.html	2026-12-01	1.006	3d52bf64d1093c614c2e1af5c4adb55bce710298	commit から拾った：feat(pd): 「中動とは」を工事中から随時更新中（ベータ版）に移し、検索に出す（#234）
+pd/reader/self-stage-circle.html	2026-12-02	1.008	2f1b27969c6fcb946ff0033e7a3d6672fe26eded	commit から拾った：feat(pd): 円の図のページに OG 画像とモデルの行を足し、二つを公開ページの決まりにする
+cs/index.html	2026-12-03	-	2e7f5e40a2a4826b87944b9c27e3b5ac57b2e740	commit から拾った：feat(cs): 創造とはの入口を HOME の水準の SEO にそろえ、物差しの表を置く
+cs/index.html	2026-12-03	-	cf12e7add60ea2006e12e14dd63c497f504c382f	commit から拾った：fix(cs): 創造とはの題に冒頭の問いを足し、波間の渦を随時更新中の印にそろえる
+pd/index.html	2026-12-04	-	86e3d975e944422f64bb7959386fbe16c7295000	commit から拾った：fix(pd): HOME の題を「名 | pjdhiro — 副題」の順にし、検索の一覧で誰のサイトかが見えるようにする
+pd/index.html	2026-12-05	-	653b234969fac0ff25094780021871679138e45c	commit から拾った：fix(pd): HOME の題の副題を「プロジェクトデザイン論の、探索中のノートと素朴体験論」にする
+pd/index.html	2026-12-05	-	71f22b00917f1eb396057dda3253eb0b0e599d4d	commit から拾った：fix(pd): HOME の題を「プロジェクトデザイン | pjdhiro — 探索中のノートと素朴体験論」にする
+pd/index.html	2026-12-05	-	cf0ca9d49c89b476aa4d6011163faf2199b2b4ba	commit から拾った：fix(pd): HOME の題の副題を「プロジェクトデザイン論を探索するノートと素朴体験論」にする
+pd/reader/love-driven-dev-en.html	2026-12-05	-	9753ab7ab9c0d2c915c87d38d352c768a8a7a558	commit から拾った：fix(pd): Love駆動開発の英語版を、日本語版 1.312 に合わせて訳し直す
+pd/index.html	2026-12-09	-	f469538b071e909509ee124f1d3a6df51e4083db	commit から拾った：fix(pd,cs): 探索ログの読み物のうち検索に出ていた 3 枚（愛は、重力に似ていないか・なぜ 3 と 7 だけが特別なのか・波間の渦）を工事中・noindex に戻し、sitemap・llms・HOME の JSON-LD と隠した要約から外す
+pd/reader/debt.html	2026-12-09	1.009	14c26a0edc46de4e4c0b540b1d61f9329800d637	commit から拾った：feat(pd): 負債とはに OG 画像を足し、理解負債の読み物の第二部の頭からカードで指す
+pd/reader/debt.html	2026-12-09	1.012	6148a4cb410e45b5e4e26417f8e65c682a52994a	commit から拾った：fix(pd): 負債とはの説明文と機械向けの要約から、本文で外した面を外す
+pd/reader/design-flow.html	2026-12-09	1.007	04035732be1087c4106de5edbc54e23077bff370	commit から拾った：feat(pd): プロジェクトデザインのフローの図を、水平の矢印で組み直し、題を改め、拡大のモーダルを付ける
+pd/reader/fear-stages-personality.html	2026-12-09	1.002	bcdde2a34b5c172a6a0ba70a372f90b9441db432	commit から拾った：feat(pd): 「恐れから、発達段階と性格をつないでみる」を随時更新中にして検索に出し、関わる六ページと重なりを要約とリンクで分ける
+pd/index.html	2026-12-10	-	22c197ae63c4a50e48af48bbdf95aa03dfe4a007	commit から拾った：fix(pd): HOME の機械向けの写しを今の画面にそろえ、ダッシュ・一人称・文体・数の写し・重複・英語の表記ゆれを直す
+pd/reader/psyche-asis.html	2026-12-11	1.068	90845c55d2d12f136405cba8677656d7113085f7	commit から拾った：feat(pd): 心の現状分析手法の noindex を外し、随時更新中（ベータ版）にして sitemap と llms の検索に出す節に入れる
+pd/reader/psyche-asis.html	2026-12-12	1.158	8a519564ac5e305d007a492ebc8a23c76ec7e304	commit から拾った：fix(pd): 心の現状分析手法の検索の入口を整える（説明文を問いから始まる短い形にし、プロジェクトデザインの現状分析・人間関係のスキル〔PMBOK 第 7 版 2.2.4.4〕の位置づけを本文の広がりと説明文にそろえる・twitter の説明と JSON-LD の画像を足す・章題を summary の中の h2 で残す印を足す・道案内からリンクする）
+pd/index.html	2026-12-13	-	3378dd9f9197d6f1f5c22e7871fef72d383366b2	commit から拾った：fix(pd): HOME を「プロジェクトデザイン」と、とは・やり方・例・スキルの語の入口にする
+pd/index.html	2026-12-13	-	5f4cc2e71f9ff2bebfa3e10d07d1618f22dd035f	commit から拾った：docs(pd): サイトの URL と GitHub の原稿を AI の知識ベースに読み込んで使えることを、HOME・about・llms・README・入口の要約に一つの言い方で書き、心の現状分析手法に「AI がこのページを使うとき」の節を日英で足す
+pd/reader/about.html	2026-12-13	1.017	5f4cc2e71f9ff2bebfa3e10d07d1618f22dd035f	commit から拾った：docs(pd): サイトの URL と GitHub の原稿を AI の知識ベースに読み込んで使えることを、HOME・about・llms・README・入口の要約に一つの言い方で書き、心の現状分析手法に「AI がこのページを使うとき」の節を日英で足す
+pd/reader/ai-kabeuchi-en.html	2026-12-13	-	11dd68ab1661211e0145693c6c0917296ab21566	commit から拾った：fix(pd): AI 壁打ちの記事に twitter:description を足す（日英）
+pd/reader/ai-kabeuchi-en.html	2026-12-13	-	a7239467d52e12bf392d0710a04aa46eceb8bf4c	commit から拾った：feat(pd): AI 協働のやり方の単発の記事「AI 壁打ちのやり方の一例」を日英で足し、検索に出す
+pd/reader/ai-kabeuchi.html	2026-12-13	1.003	11dd68ab1661211e0145693c6c0917296ab21566	commit から拾った：fix(pd): AI 壁打ちの記事に twitter:description を足す（日英）
+pd/reader/ai-kabeuchi.html	2026-12-13	1.001	a7239467d52e12bf392d0710a04aa46eceb8bf4c	commit から拾った：feat(pd): AI 協働のやり方の単発の記事「AI 壁打ちのやり方の一例」を日英で足し、検索に出す
+pd/reader/love-driven-dev-en.html	2026-12-13	-	3e3b7ba7aad2cb2705ff1cebdd3a7c3a7a82eeef	commit から拾った：fix(pd): AI 協働を書いた読み物三つを随時更新中にして検索に出し、Love駆動開発の説明文に協働の一文を足す
+pd/reader/love-driven-dev.html	2026-12-13	1.353	3e3b7ba7aad2cb2705ff1cebdd3a7c3a7a82eeef	commit から拾った：fix(pd): AI 協働を書いた読み物三つを随時更新中にして検索に出し、Love駆動開発の説明文に協働の一文を足す
+pd/reader/love-trajectory.html	2026-12-13	1.015	3e3b7ba7aad2cb2705ff1cebdd3a7c3a7a82eeef	commit から拾った：fix(pd): AI 協働を書いた読み物三つを随時更新中にして検索に出し、Love駆動開発の説明文に協働の一文を足す
+pd/reader/reading-directions.html	2026-12-13	1.045	3e3b7ba7aad2cb2705ff1cebdd3a7c3a7a82eeef	commit から拾った：fix(pd): AI 協働を書いた読み物三つを随時更新中にして検索に出し、Love駆動開発の説明文に協働の一文を足す
+pd/reader/shelf-ai-collab-en.html	2026-12-13	-	23e0df9970c6de3aec2e8e28294a5f0c8bac1fda	commit から拾った：feat(pd): 「AI 協働のやり方」のガイドページを、記事のカード・カテゴリの絞り込み・並べ替え・語の検索で仕上げる（日英）
+pd/reader/shelf-ai-collab.html	2026-12-13	1.001	23e0df9970c6de3aec2e8e28294a5f0c8bac1fda	commit から拾った：feat(pd): 「AI 協働のやり方」のガイドページを、記事のカード・カテゴリの絞り込み・並べ替え・語の検索で仕上げる（日英）
+pd/reader/shelf-ai-kabeuchi.html	2026-12-13	-	23e0df9970c6de3aec2e8e28294a5f0c8bac1fda	commit から拾った：feat(pd): 「AI 協働のやり方」のガイドページを、記事のカード・カテゴリの絞り込み・並べ替え・語の検索で仕上げる（日英）
+pd/reader/vibe-to-code.html	2026-12-13	1.015	3e3b7ba7aad2cb2705ff1cebdd3a7c3a7a82eeef	commit から拾った：fix(pd): AI 協働を書いた読み物三つを随時更新中にして検索に出し、Love駆動開発の説明文に協働の一文を足す
+pd/reader/susumekata.html	2026-12-13	1.134	dbfa267b6149bcd6afa905ddb46317d45345868d	commit から拾った：fix(pd): 検索の一覧と機械向けの名で「プロジェクトデザイン」を前に出し、概論を検索に出す（サイト全体の直しの中で、概論は随時更新中にして noindex を外した）
+pd/reader/ai-kabeuchi-en.html	2026-12-14	-	49737bd7ef845cdf15b4f9f799a13e83e44ff14f	commit から拾った：fix(pd): 調べもののノートの題の頭を使い道にし、「AI 壁打ちを調査に使う — 群盲象を評す：…」にする
+pd/reader/ai-kabeuchi-en.html	2026-12-14	-	4b37f816778cc0cdfd1987b3b61be5d7e653e3df	commit から拾った：fix(pd): AI 壁打ちの調べもののノートを群盲象を評すで組み直し、二本の題を AI 壁打ち＋概念の形にする
+pd/reader/ai-kabeuchi-self-en.html	2026-12-14	-	2bbe118774637edded4671192f7a3ec58436ffe5	commit から拾った：feat(pd): ノート「AI 壁打ちで自己分析する一例」を日英で足し、検索に出す
+pd/reader/ai-kabeuchi-self-en.html	2026-12-14	-	4b37f816778cc0cdfd1987b3b61be5d7e653e3df	commit から拾った：fix(pd): AI 壁打ちの調べもののノートを群盲象を評すで組み直し、二本の題を AI 壁打ち＋概念の形にする
+pd/reader/ai-kabeuchi-self.html	2026-12-14	1.001	2bbe118774637edded4671192f7a3ec58436ffe5	commit から拾った：feat(pd): ノート「AI 壁打ちで自己分析する一例」を日英で足し、検索に出す
+pd/reader/ai-kabeuchi-self.html	2026-12-14	1.007	4b37f816778cc0cdfd1987b3b61be5d7e653e3df	commit から拾った：fix(pd): AI 壁打ちの調べもののノートを群盲象を評すで組み直し、二本の題を AI 壁打ち＋概念の形にする
+pd/reader/ai-kabeuchi.html	2026-12-14	1.018	49737bd7ef845cdf15b4f9f799a13e83e44ff14f	commit から拾った：fix(pd): 調べもののノートの題の頭を使い道にし、「AI 壁打ちを調査に使う — 群盲象を評す：…」にする
+pd/reader/ai-kabeuchi.html	2026-12-14	1.016	4b37f816778cc0cdfd1987b3b61be5d7e653e3df	commit から拾った：fix(pd): AI 壁打ちの調べもののノートを群盲象を評すで組み直し、二本の題を AI 壁打ち＋概念の形にする
+pd/reader/creative-thinking-en.html	2026-12-14	-	95746b5bc3ec99c3da748355682a8ac645723c61	commit から拾った：feat(reader): 創造的思考とはと 2032 年に求められるスキルの案内の英語版を、随時更新中にして検索に出す
+pd/reader/creative-thinking.html	2026-12-14	1.037	f2dad77585b02a1e8054762df12cd967a5ba5ca2	commit から拾った：feat(reader): 2032 年に求められるスキルの案内と創造的思考とはに英語版を置き、日英を hreflang・HOME の英語の棚・Love駆動開発の英語版から結ぶ
+pd/reader/love-driven-dev-en.html	2026-12-14	-	b8ba6a6ab7f1a0f1da38e0a642a1e7cfe217ba53	commit から拾った：feat(pd): Love駆動開発に、本文にある WEF の中核スキルとソフトスキルの語を、検索と機械の読む所にも出す
+pd/reader/love-driven-dev.html	2026-12-14	1.372	b8ba6a6ab7f1a0f1da38e0a642a1e7cfe217ba53	commit から拾った：feat(pd): Love駆動開発に、本文にある WEF の中核スキルとソフトスキルの語を、検索と機械の読む所にも出す
+pd/reader/shelf-ai-collab-en.html	2026-12-14	-	24f613106fb8151d6fae8d30e8f40fda5a7b6cb9	commit から拾った：feat(pd): ガイドの題を「AI協働のやり方 ノート集」にし、HOME の棚・リンクのカード・llms をそろえる（日英）
+pd/reader/shelf-ai-collab.html	2026-12-14	1.007	24f613106fb8151d6fae8d30e8f40fda5a7b6cb9	commit から拾った：feat(pd): ガイドの題を「AI協働のやり方 ノート集」にし、HOME の棚・リンクのカード・llms をそろえる（日英）
+pd/reader/wef-2027-skills-en.html	2026-12-14	-	95746b5bc3ec99c3da748355682a8ac645723c61	commit から拾った：feat(reader): 創造的思考とはと 2032 年に求められるスキルの案内の英語版を、随時更新中にして検索に出す
+pd/reader/wef-2027-skills.html	2026-12-14	1.003	f2dad77585b02a1e8054762df12cd967a5ba5ca2	commit から拾った：feat(reader): 2032 年に求められるスキルの案内と創造的思考とはに英語版を置き、日英を hreflang・HOME の英語の棚・Love駆動開発の英語版から結ぶ
 pd/reader/love-driven-dev.html	2026-12-14	1.378	b33828a301a666ce3ef7271d2b25a6489377c842	付箋 i20261214055848txu の語・章の h2・twitter:description。seo-pages.md の物差しを満たした（隠した要約は変えない決め）
 pd/reader/love-driven-dev-en.html	2026-12-14	-	b33828a301a666ce3ef7271d2b25a6489377c842	日本語版と同じ直し
 pd/reader/creative-thinking-en.html	2026-12-14	-	b33828a301a666ce3ef7271d2b25a6489377c842	英語版を作って検索に出した（日本語版は noindex）
