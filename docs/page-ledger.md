@@ -71,7 +71,7 @@
 | `design-flow.html` | プロジェクトデザインのフロー — 自分から、作業を通って環境へ出る流れ | 1.027 | = | 工事中 | × | 1.026・12-14（+1） | - | - | 12-09・1.007（+20） |
 | `design.html` | デザインとは | 1.023 | = | 工事中 | × | 1.019・12-14（+4） | - | - | - |
 | `developmental-stages.html` | 自我の発達段階とは | 1.070 | = | 工事中 | × | 1.033・12-04（+37） | - | - | - |
-| `effectuation.html` | エフェクチュエーションとは | 1.001 | - | 工事中 | × | - | - | - | - |
+| `effectuation.html` | エフェクチュエーションとは | 1.002 | - | 工事中 | × | - | - | - | - |
 | `einstein-rosen-bridge.html` | つながっているのに、通れない橋 | 1.011 | = | 工事中 | × | 1.002・12-02（+9） | 1.002→1.010・12-14（+1） | - | - |
 | `emerging-abilities.html` | 新しく注目されている能力 | 1.031 | = | 工事中 | × | 1.024・12-12（+7） | - | - | - |
 | `emotion-history.html` | 感情は、どう言われてきたか | 1.006 | = | 工事中 | × | 1.003・12-12（+3） | - | - | - |
@@ -135,7 +135,7 @@
 | `project-management.html` | プロジェクトマネジメントとは | 1.006 | = | 工事中 | × | 1.003・12-12（+3） | - | - | - |
 | `project.html` | プロジェクトとは | 1.008 | = | 工事中 | × | 1.005・12-12（+3） | - | - | - |
 | `protected-holes.html` | 恐れの種類とは | 1.024 | = | 工事中 | × | 1.021・12-13（+3） | - | - | - |
-| `psyche-effectuation.html` | 何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる | 1.004 | 1.002 | 工事中 | × | - | - | - | - |
+| `psyche-effectuation.html` | 何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる | 1.005 | 1.002 | 工事中 | × | - | - | - | - |
 | `psychological-safety.html` | 心理的安全性とは | 1.037 | = | 随時更新中（ベータ版） | × | 1.028・12-12（+9） | - | - | 11-14 |
 | `psychological-well-being.html` | 心理的ウェルビーイングとは | 1.015 | = | 工事中 | × | 1.004・12-03（+11） | - | - | - |
 | `reasoning.html` | 推論とは | 1.030 | = | 工事中 | × | 1.020・12-02（+10） | - | - | - |
@@ -209,18 +209,18 @@
 
 | ページ | 題 | main | 状態 | 検索 | SEO |
 |---|---|---|---|---|---|
-| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | - |
-| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 |
-| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 |
-| `business-words-en.html` | Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | - |
-| `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 |
-| `ldd-creation-en.html` | What shape does creation take? | = | Updated over time (beta) | ○ | - |
-| `ldd-physics-en.html` | How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | - |
-| `ldd-unconscious-en.html` | What is the unconscious? | = | Updated over time (beta) | ○ | - |
-| `ldd-viewpoints-en.html` | Love-Driven Development seen from five viewpoints | = | Updated over time (beta) | ○ | - |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
+| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | ≠ | Updated over time (beta) | ○ | - |
+| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `business-words-en.html` | Where are the words of business misunderstood? | ≠ | Updated over time (beta) | ○ | - |
+| `creative-thinking-en.html` | What Is Creative Thinking? | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `ldd-creation-en.html` | What shape does creation take? | ≠ | Updated over time (beta) | ○ | - |
+| `ldd-physics-en.html` | How far does it resemble physics in structure? | ≠ | Updated over time (beta) | ○ | - |
+| `ldd-unconscious-en.html` | What is the unconscious? | ≠ | Updated over time (beta) | ○ | - |
+| `ldd-viewpoints-en.html` | Love-Driven Development seen from five viewpoints | ≠ | Updated over time (beta) | ○ | - |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | - |
-| `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): one case from pjdhiro&#x27;s practice | = | Updated over time (beta) | ○ | - |
-| `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
+| `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): one case from pjdhiro&#x27;s practice | ≠ | Updated over time (beta) | ○ | - |
+| `psychological-safety-en.html` | What Is Psychological Safety | ≠ | Updated over time (beta) | × | 11-14 |
 | `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes on concrete practices, AI as a sounding board and more | = | Updated over time (beta) | ○ | 12-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
