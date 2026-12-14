@@ -29,6 +29,7 @@
   var TITLES = D.titles;
   var RANGE = function (l) { return D.levels[l - 1].range; };
   var NOTES = D.notes;
+  var FOOT = '健全はレベル 1〜3、通常は 4〜6、不健全は 7〜9。「詳しく」は、エニアグラム研究所の型のページ（英語）の Levels of Development の節へ。';
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -43,22 +44,18 @@
   function explain(box, t, l) {
     box.textContent = '';
     var T = TYPES[t - 1];
-    box.appendChild(el('h3', 'eg-panel__title', t + '　' + T[0] + ' × レベル ' + l + '　' + LEVELS[l - 1]));
+    box.appendChild(el('h3', 'eg-panel__title', t + '　' + T[0] + ' × レベル ' + l + '　' + LEVELS[l - 1] + '（' + RANGE(l) + '）'));
     var dl = el('dl', 'eg-panel__dl');
     function item(k, v) { dl.appendChild(el('dt', null, k)); var dd = el('dd', null); if (typeof v === 'string') dd.textContent = v; else dd.appendChild(v); dl.appendChild(dd); }
     item('人物像', title(t, l));
     item('現れ方', NOTES[t - 1][l - 1]);
-    item('健全さ', RANGE(l) + 'の範囲（レベル 1〜3 が健全、4〜6 が通常、7〜9 が不健全）');
     item('根の恐れ', T[1]);
     item('根の願い', T[2]);
-    var a = el('a', null, 'エニアグラム研究所の型 ' + t + ' のページ（英語）');
+    var a = el('a', null, '型 ' + t + ' の解説（英語）');
     a.href = 'https://www.enneagraminstitute.com/type-' + t + '/';
     a.target = '_blank';
     a.rel = 'noopener';
-    var more = el('span', null);
-    more.appendChild(a);
-    more.appendChild(document.createTextNode('の Levels of Development の節'));
-    item('詳しく読む', more);
+    item('詳しく', a);
     box.appendChild(dl);
   }
 
@@ -119,6 +116,7 @@
   root.appendChild(openBtn);
   root.appendChild(tabs);
   root.appendChild(body);
+  root.appendChild(el('p', 'eg-foot', FOOT));
   pick(1);
 
   /* ---- 全画面：81 升 ---- */
@@ -141,7 +139,7 @@
     var wrap = el('div', 'eg-modal__wrap');
     var scroller = el('div', 'eg-modal__grid');
     grid = el('table', 'eg-table');
-    var cap = el('p', 'eg-modal__cap', '升を押すと説明が出ます。升の題は、このページが作った見本です。');
+    var cap = el('p', 'eg-modal__cap', '升を押すと説明が出ます。' + FOOT);
     scroller.appendChild(cap);
     var thead = el('thead');
     var hr = el('tr');

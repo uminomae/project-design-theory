@@ -28,6 +28,7 @@ body.reader-flow .ennea-grid .eg-list { list-style: none; margin: 0; padding: 0;
 .eg-panel__hint { color: var(--mid); }
 .ennea-grid .eg-panel__title, .eg-modal .eg-panel__title { margin: 0 0 .4rem; font-size: 1rem; line-height: 1.5; color: var(--navy); font-family: var(--sans); text-shadow: none; }
 .eg-panel__dl { margin: 0; }
+.ennea-grid .eg-foot { margin: .6rem 0 0; font-size: .8rem; line-height: 1.6; color: var(--mid); }
 .eg-panel__dl dt { font-size: .78rem; font-weight: 700; color: var(--navy); margin-top: .55rem; }
 .eg-panel__dl dt:first-child { margin-top: 0; }
 .eg-panel__dl dd { margin: .1rem 0 0; }
