@@ -433,6 +433,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 英語版（Claude の訳・2026-12-14）。日本語版と同じく工事中で noindex。日本語版を直したら、同じ作業で合わせる
+        ROOT / "knowledge/research/creative-thinking/READER-creative-thinking-en.md",
+        ROOT / "scripts/reader-creative-thinking-en-template.html",
+        ROOT / "reader/creative-thinking-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/via-vulnerability/READER-via-vulnerability.md",
         ROOT / "scripts/reader-via-vulnerability-template.html",
         ROOT / "reader/via-vulnerability.html",
@@ -1007,6 +1014,13 @@ PAGES = [
         ROOT / "knowledge/research/wef-2027/READER-wef-2027-skills.md",
         ROOT / "scripts/reader-wef-2027-skills-template.html",
         ROOT / "reader/wef-2027-skills.html",
+        "flow",
+    ),
+    (
+        # 英語版（Claude の訳・2026-12-14）。日本語版と同じく工事中で noindex。日本語版を直したら、同じ作業で合わせる
+        ROOT / "knowledge/research/wef-2027/READER-wef-2027-skills-en.md",
+        ROOT / "scripts/reader-wef-2027-skills-en-template.html",
+        ROOT / "reader/wef-2027-skills-en.html",
         "flow",
     ),
     (

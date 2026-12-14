@@ -35,8 +35,10 @@ page	susumekata	-	reader/susumekata.html	道案内のページ（考える順番
 page	unsupported-ability-models	10020 10040	reader/unsupported-ability-models.html	測定で残らなかった分け方
 page	competency-frameworks	-	reader/competency-frameworks.html	測った結果（このサイトを公的な能力の枠組みで測った表）
 page	wef-2027-skills	-	reader/wef-2027-skills.html	道案内（報告のスキルに、このサイトのページを当てた表）
+page	wef-2027-skills-en	-	reader/wef-2027-skills-en.html	英語版
 page	complex-plane	-	reader/complex-plane.html	目次のページ（複素数の法則十七）
 page	creative-thinking	10020 09010 01010	reader/creative-thinking.html	PISA の定義・創造性の心理
+page	creative-thinking-en	-	reader/creative-thinking-en.html	英語版（区分は日本語版に合わせる）
 page	darwin-historical-sketch-ja	45020 01080	translations/darwin-historical-sketch-ja.html	対訳
 page	darwin-wallace-1858-ja	45020 01080	translations/darwin-wallace-1858-ja.html	対訳
 page	decision-making	07060 10040 07010	reader/decision-making.html	意思決定
