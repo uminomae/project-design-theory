@@ -1,0 +1,321 @@
+{
+  "about": "English data for the 81-cell Enneagram table, translated by Claude from pd/src/content/enneagram-81.json (the Japanese data). The type names, root fears and root desires are translated from the Japanese table on What Is the Enneagram; the level names are the names the Japanese page gives in English. The cell titles (titles) and descriptions (notes) are examples made by this site from each type's root fear and root desire and the level names, translated from the Japanese; they are not taken or translated from the books or from the Enneagram Institute. titles and notes are [type-1][level-1]. When the Japanese data changes, change this file too. Long words in the type and level names carry soft hyphens (U+00AD) so that narrow cells break them at a syllable.",
+  "pages": [
+    "reader/psyche-asis-en.html#pa-81"
+  ],
+  "updated": "2026-12-14",
+  "types": [
+    {
+      "n": 1,
+      "name": "Perfec­tionist",
+      "fear": "Being bad, being corrupt",
+      "desire": "Being good, having integrity",
+      "institute": "https://www.enneagraminstitute.com/type-1/"
+    },
+    {
+      "n": 2,
+      "name": "Helper",
+      "fear": "Being unworthy of love, being unwanted",
+      "desire": "Being loved",
+      "institute": "https://www.enneagraminstitute.com/type-2/"
+    },
+    {
+      "n": 3,
+      "name": "Achiever",
+      "fear": "Being worthless or insignificant, letting people down",
+      "desire": "Being valuable and accepted",
+      "institute": "https://www.enneagraminstitute.com/type-3/"
+    },
+    {
+      "n": 4,
+      "name": "Individ­ualist",
+      "fear": "Having no identity or meaning of one's own",
+      "desire": "Having meaning grounded in inner experience",
+      "institute": "https://www.enneagraminstitute.com/type-4/"
+    },
+    {
+      "n": 5,
+      "name": "Investi­gator",
+      "fear": "Being useless, helpless or incapable",
+      "desire": "Being capable and competent",
+      "institute": "https://www.enneagraminstitute.com/type-5/"
+    },
+    {
+      "n": 6,
+      "name": "Loyalist",
+      "fear": "Having no security or support",
+      "desire": "Having security and support",
+      "institute": "https://www.enneagraminstitute.com/type-6/"
+    },
+    {
+      "n": 7,
+      "name": "Enthu­siast",
+      "fear": "Being trapped, being in pain",
+      "desire": "Being happy and fulfilled",
+      "institute": "https://www.enneagraminstitute.com/type-7/"
+    },
+    {
+      "n": 8,
+      "name": "Chal­lenger",
+      "fear": "Being hurt or controlled by others",
+      "desire": "Being in charge, protecting oneself and others",
+      "institute": "https://www.enneagraminstitute.com/type-8/"
+    },
+    {
+      "n": 9,
+      "name": "Peace­maker",
+      "fear": "Losing connection, being separated, being lost",
+      "desire": "Peace and stability in the inner and outer worlds",
+      "institute": "https://www.enneagraminstitute.com/type-9/"
+    }
+  ],
+  "levels": [
+    {
+      "n": 1,
+      "name": "Liberation",
+      "range": "Healthy"
+    },
+    {
+      "n": 2,
+      "name": "Psycho­logical Capacity",
+      "range": "Healthy"
+    },
+    {
+      "n": 3,
+      "name": "Social Value",
+      "range": "Healthy"
+    },
+    {
+      "n": 4,
+      "name": "Imbalance / Social Role",
+      "range": "Average"
+    },
+    {
+      "n": 5,
+      "name": "Inter­personal Control",
+      "range": "Average"
+    },
+    {
+      "n": 6,
+      "name": "Over­compen­sation",
+      "range": "Average"
+    },
+    {
+      "n": 7,
+      "name": "Violation",
+      "range": "Unhealthy"
+    },
+    {
+      "n": 8,
+      "name": "Obsession and Compul­sion",
+      "range": "Unhealthy"
+    },
+    {
+      "n": 9,
+      "name": "Patho­logical Destruc­tiveness",
+      "range": "Unhealthy"
+    }
+  ],
+  "titles": [
+    [
+      "Forgiving of self and others",
+      "Values fairness",
+      "Principled",
+      "Driven to improve",
+      "Insists on procedure",
+      "Scolds with rightness",
+      "Blames without mercy",
+      "Bound by rules",
+      "Destroys by judging"
+    ],
+    [
+      "Quietly lends a hand",
+      "Reads others' feelings",
+      "Gives support freely",
+      "Eager to show closeness",
+      "Holds on through caring",
+      "Makes others feel indebted",
+      "Binds by blaming",
+      "Demands devotion in return",
+      "Destroys by playing the victim"
+    ],
+    [
+      "Present apart from titles",
+      "Believes in room to grow",
+      "Capable and encour­aging",
+      "Compares by results",
+      "Calculates how one is seen",
+      "Exag­gerates achieve­ments",
+      "Uses any means",
+      "Piles lie on lie",
+      "Sets out to crush others"
+    ],
+    [
+      "Turns pain into work",
+      "Alert to the heart's movements",
+      "Expresses things as they are",
+      "Immersed in longing",
+      "Shuts oneself in",
+      "Makes mood an excuse",
+      "Blames oneself and withdraws",
+      "Sinks into despair",
+      "Breaks oneself"
+    ],
+    [
+      "Sees deeply into things",
+      "Notices the details",
+      "Puts knowledge into form",
+      "Keeps storing knowledge",
+      "Lives in one's head",
+      "Pushes others away with logic",
+      "Withdraws from the world",
+      "Swallowed by thoughts",
+      "Cuts off reality"
+    ],
+    [
+      "Stands trusting oneself",
+      "Builds trust",
+      "Holds one's post",
+      "Leans on something to rely on",
+      "Wavers and hesitates",
+      "Suspicious and on guard",
+      "Clings in fear",
+      "Creates enemies",
+      "Driven toward self-destruction"
+    ],
+    [
+      "Full of gratitude",
+      "Cheerful and enjoying",
+      "Turns curiosity into form",
+      "Keeps branching out",
+      "Distracts oneself",
+      "Keeps wanting more",
+      "Acts on impulse",
+      "Without brakes",
+      "Falls into panic"
+    ],
+    [
+      "Uses strength for others",
+      "Steady and resolute",
+      "Protects the weak",
+      "Moves by practical gain",
+      "Takes control",
+      "Pushes through by force",
+      "Casts off mercy",
+      "Believes oneself all-powerful",
+      "Tears everything down"
+    ],
+    [
+      "At peace from the heart",
+      "At ease with anyone",
+      "Brings calm to a group",
+      "Goes along with others",
+      "Looks away and gets by",
+      "Makes things look small",
+      "Stubbornly unmoving",
+      "Absent in mind",
+      "Loses oneself"
+    ]
+  ],
+  "notes": [
+    [
+      "Keeps hold of what is right while accepting the imperfections of others and of oneself. Looks to what to do next rather than blaming mistakes.",
+      "Sees things fairly and makes reasoned judgments. Has standards of one's own while listening to what others have to say.",
+      "Keeps one's word and behaves as an example. Tells others what one thinks is right in calm words.",
+      "Notices what is lacking and cannot leave it unfixed. Begins to demand effort from oneself and others to match an ideal.",
+      "Arranges procedures and rules in detail and finds it hard to accept other ways. Shows irritation not openly but as rigidity.",
+      "Points out others' errors and takes on a preaching tone. Holds down inner irritation by showing that one is right.",
+      "Sees only in black and white and allows not even small violations. Can no longer doubt one's own rightness.",
+      "Caught by rules one has set, and what one says and does begin to diverge. Unable to admit this, holds to them even more rigidly.",
+      "Trying to punish what one has judged bad, breaks people and relationships. In the name of rightness, also drives oneself into a corner."
+    ],
+    [
+      "Helps people without seeking anything in return, and does not mention having helped. Also admits one's own needs honestly.",
+      "Sensitive to how people feel, and stays close with warmth. Finds the good in others and puts it into words.",
+      "Glad to be of use to people, and actually lends a hand. Giving and receiving are in balance.",
+      "Shows goodwill with words and gifts, and tries to get close. The wish to be important to the other grows stronger.",
+      "Takes care of things no one asked for, trying to make a place for oneself inside the other. Does not voice one's own needs.",
+      "Counts what one has done and asks for thanks. When feeling unrewarded, discontent seeps into one's words.",
+      "Appeals to the other's guilt to keep them from leaving. The fear of not being loved comes to the surface.",
+      "Demands a return for all one has done, as if it were owed. When refused, blames strongly.",
+      "Presents oneself as a victim to move those around. Troubles of body and mind also become a way to keep people tied."
+    ],
+    [
+      "Feels one's own worth even apart from achievements and recognition. Faces people as one is, without pretense.",
+      "Believes in one's own and others' growth, and develops strengths in a positive way. The drive toward goals reaches those around.",
+      "Produces excellent results and becomes an example to others. Also uses one's abilities to lift others up.",
+      "Attention turns to winning against others, and one begins to measure oneself by results. Being busy becomes proof of worth.",
+      "Thinks about how one is seen, and arranges behavior and talk to match. Puts the impression before one's real feelings.",
+      "Makes one's own results look bigger and treats others' credit lightly. The fear of being seen as worthless grows.",
+      "Uses deception and evasion to hide failure. Looking successful matters more than anything.",
+      "Tells more lies to protect a lie. Fearing being seen through, grows more wary.",
+      "Tries at all costs to defeat anyone who threatens one's worth. No longer hesitates to hurt people."
+    ],
+    [
+      "Turns one's own pain and experience into a form that reaches others. Accepts being oneself without comparing.",
+      "Notices subtle movements in one's own and others' feelings. With this sensitivity, also stays close to others' pain.",
+      "Puts what one feels honestly into words or forms. Shows without fear that one differs from others.",
+      "Trying to deepen feelings, slips into a world of imagination. Attention turns to what is missing, and longing grows.",
+      "Keeps a distance from people to avoid being hurt. The feeling of not being understood grows stronger.",
+      "Steps outside rules and promises because one is special. Depending on mood, stops doing even what one can do.",
+      "Dislikes oneself and cuts off relations with people. Exhaustion and emptiness make it hard to move.",
+      "Feels one has no worth at all and cannot escape dark thoughts. Others' help hardly gets through.",
+      "Trying to escape suffering, turns toward hurting oneself. A state in which support from those around is needed at once."
+    ],
+    [
+      "Sees things broadly and deeply and grasps their essence. Not caught by knowing, stays engaged with the world.",
+      "Observes well and notices what others overlook. Curiosity leads to new understanding.",
+      "Organizes what one has learned into useful forms. Creates new things with original thinking.",
+      "Does not move until prepared, and keeps gathering knowledge and skills. Anxiety about not knowing drives the learning.",
+      "Absorbed in thought, puts people and the body second. Cuts down on involvement to protect one's own time and energy.",
+      "Dismisses others' ideas with logic and takes a provocative stance. Dislikes others stepping into one's thinking.",
+      "Cuts off almost all contact with people and withdraws. Tries to stay alone even at the cost of what one needs.",
+      "Frightening thoughts will not leave, and it becomes hard to tell them from reality. Sleep and meals also fall into disorder.",
+      "Tries to escape by cutting oneself off from the world. A state in which support from those around is needed at once."
+    ],
+    [
+      "Has found support within, without relying on the outside. Can trust others and trust oneself.",
+      "Sincere, and relied on by others. Connects people and values companions.",
+      "Takes on responsibility and steadily carries out duties. Works hard for the group.",
+      "Seeks security by leaning on rules, superiors and companions. Cautious, prepares for dangers ahead.",
+      "Swings between obeying and resisting, and finds it hard to decide. Out of anxiety, what one says changes easily.",
+      "Suspects others' motives and turns blame onto others. Tries to cancel out anxiety with a hard attitude.",
+      "Nearly crushed by anxiety, clings to someone strong. Feels unable to do anything alone.",
+      "Those around look like enemies, and one feels under attack. Suspicion begins to part from the facts.",
+      "Trying to escape fear, acts in ways that corner oneself. A state in which support from those around is needed at once."
+    ],
+    [
+      "Deeply satisfied with what is here and now, and grateful. Joy continues quietly.",
+      "Finds everything interesting and brightens those around. Opens honestly to new experiences.",
+      "Connects many interests and actually gives them form. Moves things forward with positive energy.",
+      "Adds one new pleasure or plan after another. Anxiety about missing out creates busyness.",
+      "Cannot stay with one thing; talk and interests keep shifting. Turns attention away from pain or boredom.",
+      "Wanting more and enjoying more will not stop. Tries to fill dissatisfaction with quantity.",
+      "To avoid pain, acts without thinking of the consequences. Stops caring about people and promises.",
+      "Swings of mood become intense, and one cannot hold back one's actions. Escaping becomes everything.",
+      "Feels there is nowhere left to escape, and is swallowed by fear. A state in which support from those around is needed at once."
+    ],
+    [
+      "Uses strength not to protect oneself but to let others thrive. Can also show weakness.",
+      "Decides with confidence and does not waver. Honest, and speaks directly.",
+      "Takes the lead to open the way and shields people in weak positions. Leads others by being dependable.",
+      "Looks at things in terms of whether they are useful or give power. Insists on deciding and acting for oneself.",
+      "Runs the scene and tries to move things as one wishes. Avoids being seen as weak.",
+      "Makes people obey with threats and a loud voice. When opposed, pushes even harder.",
+      "Thinks it does not matter if people get hurt, and shows no mercy. Can no longer trust anyone.",
+      "Becomes convinced one can do anything and no one can stop one. Also takes dangerous gambles.",
+      "Rather than be controlled, sets out to break those around and oneself. A state in which support from those around is needed at once."
+    ],
+    [
+      "Calm inside and out, and firmly feels one's own strength. Connected with others and with oneself.",
+      "Accepts people and puts the other at ease. Without bias, recognizes many points of view.",
+      "Stands between people and settles conflicts. Calm behavior supports the group.",
+      "Goes along with what others want so as not to make waves. One's own wishes grow blurred.",
+      "Even when problems arise, pretends not to see and puts them off. Retreats into familiar things.",
+      "Treats problems lightly, as if they were nothing much. Hardly moves even when told to.",
+      "Refuses to change and lets what is said pass by. Strongly wants to be left alone.",
+      "Feelings drift away from reality, and the days pass in a daze. Cannot get anything done.",
+      "Feels as if one is nowhere, and withdraws from everything. A state in which support from those around is needed at once."
+    ]
+  ]
+}

@@ -7,19 +7,70 @@
   文の出どころ：型の名前・根の恐れ・根の願い＝ページの表（アレクサンダーとシュニプケの訳）。
   レベルの名前＝ページの章の本文。
   データ：src/content/enneagram-81.json（data-ennea-grid の値で場所を変えられる。ほかのページでも使う）。
+  英語のページ（<html lang="en">）では画面の文を英語にし、データは src/content/enneagram-81-en.json（日本語のデータから訳したもの）を指す。
   升の題と説明＝このページが作った見本（81 升すべて。本の題や文の訳ではない）。研究所や本の文は写さない。
 */
 (function () {
   'use strict';
   var root = document.querySelector('[data-ennea-grid]');
   if (!root) return;
+  // 画面の文。英語のページでは英語にする
+  var EN = /^en/i.test(document.documentElement.lang || '');
+  var SP = EN ? ' ' : '　';
+  var L = EN ? {
+    fail: 'Could not load the table of 81. Open it on What Is the Enneagram (in Japanese)',
+    legendTitle: 'How to read the table',
+    legend: [
+      ['Type', 'Nine. Choose one with the buttons above (in full screen they sit side by side)'],
+      ['Level', '1–3 are healthy, 4–6 average, 7–9 unhealthy. The darker the color, the stronger the grip of the protection'],
+      ['Press a cell', 'Portrait, how it shows, root fear and root desire. The portrait and how it shows are examples made by this site'],
+      ['More', 'The Levels of Development section on the Enneagram Institute\'s page for the type']
+    ],
+    level: 'Level ',
+    portrait: 'Portrait', shows: 'How it shows', fear: 'Root fear', desire: 'Root desire', more: 'More',
+    typeLink: function (t) { return 'About type ' + t + ' (Enneagram Institute)'; },
+    chooseType: 'Choose a type', levelsOf: 'The nine levels of the chosen type',
+    hintLevel: 'Press a level to see its description here.',
+    open: 'Open all 81 cells in full screen',
+    headTitle: 'Table of 81 — nine types × nine levels',
+    modalTitle: 'Nine types × nine levels (81 cells)',
+    close: 'Close',
+    cap: 'Press a cell to see its description. Levels 1–3 are healthy, 4–6 average, 7–9 unhealthy.',
+    corner: 'Level \\ Type',
+    cellLabel: function (t, tn, l, ln, ti) { return 'Type ' + t + ' ' + tn + ', level ' + l + ' ' + ln + ', portrait: ' + ti; },
+    hintCell: 'Press a cell to see its description here.',
+    sheet: 'Description of the cell', closeSheet: 'Close the description'
+  } : {
+    fail: '81 升の表を読み込めませんでした。エニアグラムとはのページで開く',
+    legendTitle: '表の読み方',
+    legend: [
+      ['型', '九つ。上のつまみで選ぶ（全画面では横に並ぶ）'],
+      ['レベル', '1〜3 は健全、4〜6 は通常、7〜9 は不健全。色が濃いほど、守りへの囚われが強い'],
+      ['升を押すと', '人物像・現れ方・根の恐れ・根の願い。人物像と現れ方は、このページが作った見本'],
+      ['詳しく', 'エニアグラム研究所の型のページ（英語）の Levels of Development の節へ']
+    ],
+    level: 'レベル ',
+    portrait: '人物像', shows: '現れ方', fear: '根の恐れ', desire: '根の願い', more: '詳しく',
+    typeLink: function (t) { return '型 ' + t + ' の解説（英語）'; },
+    chooseType: '型を選ぶ', levelsOf: '選んだ型の九つのレベル',
+    hintLevel: 'レベルを押すと、ここに説明が出ます。',
+    open: '全画面で 81 升を開く',
+    headTitle: '81 升の表 — 九つの型 × 九つのレベル',
+    modalTitle: '九つの型 × 九つのレベル（81 升）',
+    close: '閉じる',
+    cap: '升を押すと説明が出ます。レベル 1〜3 は健全、4〜6 は通常、7〜9 は不健全。',
+    corner: 'レベル＼型',
+    cellLabel: function (t, tn, l, ln, ti) { return '型 ' + t + ' ' + tn + '、レベル ' + l + ' ' + ln + '、人物像 ' + ti; },
+    hintCell: '升を押すと、ここに説明が出ます。',
+    sheet: '升の説明', closeSheet: '説明を閉じる'
+  };
   var src = root.getAttribute('data-ennea-grid') || '../src/content/enneagram-81.json';
   fetch(src).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(start).catch(function (e) {
     if (window.console) console.error(e);
     root.textContent = '';
     var a = document.createElement('a');
     a.href = 'enneagram.html#型の中の健全さの九つのレベル';
-    a.textContent = '81 升の表を読み込めませんでした。エニアグラムとはのページで開く';
+    a.textContent = L.fail;
     root.appendChild(a);
   });
 
@@ -30,15 +81,10 @@
   var RANGE = function (l) { return D.levels[l - 1].range; };
   var NOTES = D.notes;
   // 表の読み方（凡例）。升ごとに繰り返さず、ここに一度だけ
-  var LEGEND = [
-    ['型', '九つ。上のつまみで選ぶ（全画面では横に並ぶ）'],
-    ['レベル', '1〜3 は健全、4〜6 は通常、7〜9 は不健全。色が濃いほど、守りへの囚われが強い'],
-    ['升を押すと', '人物像・現れ方・根の恐れ・根の願い。人物像と現れ方は、このページが作った見本'],
-    ['詳しく', 'エニアグラム研究所の型のページ（英語）の Levels of Development の節へ']
-  ];
+  var LEGEND = L.legend;
   function legend() {
     var box = el('div', 'eg-legend');
-    box.appendChild(el('p', 'eg-legend__title', '表の読み方'));
+    box.appendChild(el('p', 'eg-legend__title', L.legendTitle));
     var dl = el('dl', null);
     LEGEND.forEach(function (x) { dl.appendChild(el('dt', null, x[0])); dl.appendChild(el('dd', null, x[1])); });
     box.appendChild(dl);
@@ -58,18 +104,18 @@
   function explain(box, t, l) {
     box.textContent = '';
     var T = TYPES[t - 1];
-    box.appendChild(el('h3', 'eg-panel__title', t + '　' + T[0] + ' × レベル ' + l + '　' + LEVELS[l - 1] + '（' + RANGE(l) + '）'));
+    box.appendChild(el('h3', 'eg-panel__title', t + SP + T[0] + ' × ' + L.level + l + SP + LEVELS[l - 1] + (EN ? ' (' + RANGE(l) + ')' : '（' + RANGE(l) + '）')));
     var dl = el('dl', 'eg-panel__dl');
     function item(k, v) { dl.appendChild(el('dt', null, k)); var dd = el('dd', null); if (typeof v === 'string') dd.textContent = v; else dd.appendChild(v); dl.appendChild(dd); }
-    item('人物像', title(t, l));
-    item('現れ方', NOTES[t - 1][l - 1]);
-    item('根の恐れ', T[1]);
-    item('根の願い', T[2]);
-    var a = el('a', null, '型 ' + t + ' の解説（英語）');
+    item(L.portrait, title(t, l));
+    item(L.shows, NOTES[t - 1][l - 1]);
+    item(L.fear, T[1]);
+    item(L.desire, T[2]);
+    var a = el('a', null, L.typeLink(t));
     a.href = 'https://www.enneagraminstitute.com/type-' + t + '/';
     a.target = '_blank';
     a.rel = 'noopener';
-    item('詳しく', a);
+    item(L.more, a);
     box.appendChild(dl);
   }
 
@@ -77,12 +123,12 @@
   root.textContent = '';
   var tabs = el('div', 'eg-tabs');
   tabs.setAttribute('role', 'group');
-  tabs.setAttribute('aria-label', '型を選ぶ');
+  tabs.setAttribute('aria-label', L.chooseType);
   var list = el('ol', 'eg-list');
-  list.setAttribute('aria-label', '選んだ型の九つのレベル');
+  list.setAttribute('aria-label', L.levelsOf);
   var panel = el('div', 'eg-panel');
   panel.setAttribute('aria-live', 'polite');
-  panel.appendChild(el('p', 'eg-panel__hint', 'レベルを押すと、ここに説明が出ます。'));
+  panel.appendChild(el('p', 'eg-panel__hint', L.hintLevel));
   var cur = 1;
 
   TYPES.forEach(function (T, i) {
@@ -104,7 +150,7 @@
       var b = el('button', 'eg-row');
       b.type = 'button';
       shade(b, l);
-      b.appendChild(el('span', 'eg-row__lv', 'レベル ' + l + '　' + LEVELS[l - 1]));
+      b.appendChild(el('span', 'eg-row__lv', L.level + l + SP + LEVELS[l - 1]));
       b.appendChild(el('span', 'eg-row__lv-s', l + ' ' + LEVELS[l - 1]));
       var ti = title(t, l);
       b.appendChild(el('span', 'eg-row__title', ti));
@@ -139,20 +185,20 @@
       list.appendChild(li);
     }
     panel.textContent = '';
-    panel.appendChild(el('p', 'eg-panel__hint', 'レベルを押すと、ここに説明が出ます。'));
+    panel.appendChild(el('p', 'eg-panel__hint', L.hintLevel));
   }
 
-  var openBtn = el('button', 'fig-zoom eg-open', '全画面で 81 升を開く');
+  var openBtn = el('button', 'fig-zoom eg-open', L.open);
   openBtn.type = 'button';
   var body = el('div', 'eg-body');
   body.appendChild(list);
   body.appendChild(panel);
   // 表の題と、その脇の i（押すと表の読み方を開く）
   var head = el('div', 'eg-head');
-  head.appendChild(el('p', 'eg-head__title', '81 升の表 — 九つの型 × 九つのレベル'));
+  head.appendChild(el('p', 'eg-head__title', L.headTitle));
   var info = el('button', 'eg-info', 'i');
   info.type = 'button';
-  info.setAttribute('aria-label', '表の読み方');
+  info.setAttribute('aria-label', L.legendTitle);
   info.setAttribute('aria-expanded', 'false');
   var leg = legend();
   leg.id = 'eg-legend-' + Math.random().toString(36).slice(2, 8);
@@ -180,22 +226,22 @@
     dlg = el('dialog', 'eg-modal');
     dlg.setAttribute('aria-labelledby', 'eg-modal-title');
     var head = el('div', 'eg-modal__head');
-    var h = el('h2', 'eg-modal__title', '九つの型 × 九つのレベル（81 升）');
+    var h = el('h2', 'eg-modal__title', L.modalTitle);
     h.id = 'eg-modal-title';
     var x = el('button', 'eg-x', '×');
     x.type = 'button';
-    x.setAttribute('aria-label', '閉じる');
+    x.setAttribute('aria-label', L.close);
     x.addEventListener('click', function () { closeTop(); });
     head.appendChild(h);
     head.appendChild(x);
     var wrap = el('div', 'eg-modal__wrap');
     var scroller = el('div', 'eg-modal__grid');
     grid = el('table', 'eg-table');
-    var cap = el('p', 'eg-modal__cap', '升を押すと説明が出ます。レベル 1〜3 は健全、4〜6 は通常、7〜9 は不健全。');
+    var cap = el('p', 'eg-modal__cap', L.cap);
     scroller.appendChild(cap);
     var thead = el('thead');
     var hr = el('tr');
-    hr.appendChild(el('th', 'eg-corner', 'レベル＼型'));
+    hr.appendChild(el('th', 'eg-corner', L.corner));
     TYPES.forEach(function (T, i) {
       var th = el('th', null);
       th.scope = 'col';
@@ -222,7 +268,7 @@
         shade(b, l);
         var ti = title(t, l);
         b.textContent = ti;
-        b.setAttribute('aria-label', '型 ' + t + ' ' + TYPES[t - 1][0] + '、レベル ' + l + ' ' + LEVELS[l - 1] + '、人物像 ' + ti);
+        b.setAttribute('aria-label', L.cellLabel(t, TYPES[t - 1][0], l, LEVELS[l - 1], ti));
         b.dataset.t = String(t);
         b.dataset.l = String(l);
         td.appendChild(b);
@@ -248,17 +294,17 @@
     scroller.appendChild(grid);
     side = el('div', 'eg-modal__side');
     side.setAttribute('aria-live', 'polite');
-    side.appendChild(el('p', 'eg-panel__hint', '升を押すと、ここに説明が出ます。'));
+    side.appendChild(el('p', 'eg-panel__hint', L.hintCell));
     wrap.appendChild(scroller);
     wrap.appendChild(side);
     // 狭い幅：下から出るシート
     sheet = el('div', 'eg-sheet');
     sheet.setAttribute('role', 'region');
-    sheet.setAttribute('aria-label', '升の説明');
+    sheet.setAttribute('aria-label', L.sheet);
     sheet.hidden = true;
     var sx = el('button', 'eg-x eg-sheet__x', '×');
     sx.type = 'button';
-    sx.setAttribute('aria-label', '説明を閉じる');
+    sx.setAttribute('aria-label', L.closeSheet);
     sx.addEventListener('click', function () { closeTop(); });
     sheetBox = el('div', 'eg-sheet__box');
     sheet.appendChild(sx);
