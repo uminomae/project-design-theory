@@ -598,4 +598,4 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | `pd/knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self.md`（#ks-readable・英語版も） | 弱点を見つめることで本質に迫る。知るだけです（カード。「脆弱性から、全体を知る」#vk-define と同じ言葉を再掲） | via-vulnerability #vk-define | 2026-12-14 |
 | `pd/knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self.md`（#ks-method・英語版も） | 私自身を最初のテスターとしています（カード。「私というアプリを、読めるようにした一年」#lt-name と同じ言葉を再掲） | love-trajectory #lt-name | 2026-12-14 |
 | `pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md`（#kb-face・英語版も） | 例えば出発点を正反合としましょう（カード。創造とは「調査の経緯」#出発点に置いた正反合くらいの対立と統合 と同じ言葉を再掲。英語は Claude の訳） | cs research-history | 2026-12-14 |
-| `pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md`（概要の今の答え・英語版も） | どの論も象の一面として並べる、どれも間違えてはいない（本文の帰属。上の正反合のカードの趣旨） | cs research-history | 2026-12-14 |
+| `pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md`（概要の今の答え・英語版も） | どの論も象の一面として並べる、どれも間違えてはいないが、どれもどこか間違えている（本文の帰属。前半は上の正反合のカードの趣旨。後半は 2026-12-14 に pjdhiro が見方として置いた。#kb-face の「一つの論から、結論を導かない」にも） | cs research-history・発言 2026-12-14 | 2026-12-14 |

@@ -15,29 +15,27 @@ When you cannot check an AI's answers one by one, how can you use an AI sounding
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>pjdhiro gathers theories from many fields with AI and lines each one up as one side of the elephant. The view is that each is one side, and none of them is wrong.</p>
+<p>pjdhiro gathers theories from many fields with AI and lines each one up as one side of the elephant. The view is that none of them is wrong, yet each is wrong somewhere.</p>
 <p>pjdhiro expects that if what Claude writes is 60 percent right, it works as scaffolding for divergent thinking. Because no decision rests on one answer, and each is seen layered with the other sides, it can serve as scaffolding even where it misses.</p>
-<p>Insight, as this page uses the word, means pointing to one point between several sides that pull in different directions. It can be likened to factor analysis, a statistical method that looks, through the overlap of many measured values, for common factors that cannot be measured directly. It is only a figure: no numbers are gathered and nothing is computed.</p>
-<p>What misses is cut back against the original sources. Gaps in judgment are written down and put into the instructions Claude reads every time.</p>
+<p>Insight, as this page uses the word, means pointing to one point between several sides that pull in different directions. It can be likened to factor analysis, a statistical method that looks, through the overlap of many measured values, for common factors that cannot be measured directly.</p>
+<p>The 40 percent that misses is met with two moves. <strong>Cut it back against the original sources. Write down the gaps in judgment and put them into the instructions the AI reads every time.</strong> This is so that the same gap is less likely to recur.</p>
 </div>
 
-<p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case from pjdhiro's practice. The quoted cards are pjdhiro's words, and the rest is written by Claude. The page is built only from what is in this site's manuscripts and rules, and from the sources cited there.</p>
+<p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case from pjdhiro's practice.</p>
 
 ## What this page calls an AI sounding board
 
 <!--OPEN-->
 
-<a id="kb-what"></a>On this page, an AI sounding board means throwing a question at an AI, taking what comes back, and throwing the next question, so that the back-and-forth lets you check and widen your own thinking.
+<a id="kb-what"></a>On this page, an AI sounding board means throwing a question at an AI, taking what comes back, and throwing the next question, again and again. Its use is less in polishing text than in researching and coming to know things.
 
-Many of the readers on this site are written in that very form. How they are written is in the fold below.
+To build a theory of project design, this site has gathered theories from psychology, management, physics and elsewhere through a sounding board with AI. Many of its readers are written in that same form.
 
 <details><summary>How this site is written</summary>
 
 pjdhiro puts questions and requests to Claude (Anthropic's AI), and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward ("[How the collaboration with AI proceeds](ai-collab-en.html)").
 
 </details>
-
-The use is less in polishing text than in researching and coming to know things. To build a theory of project design, this site has gathered theories from psychology, management, physics and elsewhere. That way of gathering is itself a sounding board with AI.
 
 ## Line up every theory as one side of the elephant
 
@@ -57,7 +55,9 @@ No single theory is picked; every one is lined up, one row at a time, with the s
 
 ### Do not derive a conclusion from one theory
 
-No conclusion is derived with one theory as its ground. Every type of theory gathered is kept as knowledge, and used as a viewpoint that cuts away what the thing is not ("[pjdhiro's views and ways of judging](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)", section 1-1, in Japanese).
+Each of the blind men in the parable is not wrong about the part he touched. Yet each is wrong somewhere, in saying that the whole elephant has that shape. Theories and AI answers are seen in the same way.
+
+So no conclusion is derived with one theory as its ground. Every type of theory gathered is kept as knowledge, and used as a viewpoint that cuts away what the thing is not ("[pjdhiro's views and ways of judging](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)", section 1-1, in Japanese).
 
 ### AI is the partner in lining them up
 
