@@ -227,10 +227,8 @@ export const TRANSLATIONS = {
     "doing.communication.title": "コミュニケーション",
     "doing.communication.body":
       "情報処理と感情処理。心の反応を通じて感じ取る感情の側面を中心に扱います。",
-    "doing.communication.case":
-      "自分や目の前の人の心のいまを見る pjdhiro のやり方の事例は、「心の現状分析手法」にまとめています。",
     "doing.communication.caseDesc":
-      "初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、五つの見方",
+      "初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、pjdhiro のやり方の事例",
     "repo.kesson": "欠損駆動思考",
     "repo.kessonDesc":
       "記号の上では 0 と出るところで、人は何を感じているのか。欠けている感じや違和感を駆動源にする、思考や精神の構えを見る探究",
@@ -632,10 +630,8 @@ export const TRANSLATIONS = {
     "doing.communication.title": "Communication",
     "doing.communication.body":
       "Information processing and emotional processing. We focus on the emotional aspects perceived through our inner responses.",
-    "doing.communication.case":
-      "A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you is gathered in \"A Method for Analyzing the Current State of the Mind\".",
     "doing.communication.caseDesc":
-      "Initializing, merging, matching, splitting into factors, modeling. Five ways of seeing the present state of one's own mind or of the person in front of you.",
+      "Initializing, merging, matching, splitting into factors, modeling. pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.",
     "repo.kesson": "Kesson-Driven Thinking",
     "repo.kessonDesc":
       "What do people sense where symbols read zero? An exploration of a stance of mind driven by a sense of lack or unease",
