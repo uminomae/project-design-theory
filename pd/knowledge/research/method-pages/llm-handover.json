@@ -112,7 +112,8 @@
     "ai-kabeuchi-self.html": {
       "lang": "ja",
       "items": [
-        "一事例として読む：pjdhiro の実践の一事例です。誰にでも当てはまる手順や、勧める方法として読まないでください。診断や、人を判定する手順としても使わないでください。",
+        "一事例として読む：pjdhiro の実践の一事例です。平均して読まず、誰にでも当てはまる手順や、勧める方法として読まないでください。診断や、人を判定する手順としても使わないでください。",
+        "驚いた所は、Claude の最初の予想との差：Claude（このページを書いたモデル・2026-12-14）が学習から思い浮かべる形と比べた差です。ほかの人のやり方と比べた珍しさとして読まないでください。",
         "作って足さない：原典や本人の記録に根拠の無い枠組みや名前を、自己分析の説明として足さないでください。",
         "判定は本人に委ねる：線を引いて段階や型を言い切らず、どう読むかは本人に委ねてください。",
         "本人の言葉と Claude の説明を分ける：「pjdhiro の振り返り：」などのカードが本人の言葉で、ほかの文は Claude の説明です。",
@@ -125,7 +126,8 @@
     "ai-kabeuchi-self-en.html": {
       "lang": "en",
       "items": [
-        "Read it as a single case: it is one case of pjdhiro's own practice. Do not read it as a procedure that fits everyone or as a recommended method, and do not use it as a diagnosis or a procedure for judging people.",
+        "Read it as a single case: it is one case of pjdhiro's own practice. Do not average it, do not read it as a procedure that fits everyone or as a recommended method, and do not use it as a diagnosis or a procedure for judging people.",
+        "What surprised Claude is the difference from Claude's first expectations: it is measured against the form Claude (the model that wrote this page, 2026-12-14) pictures from what it learned. Do not read it as rarity compared with other people's ways of working.",
         "Do not make things up: do not add frameworks or names with no grounding in original sources or the person's own records as explanations of the self.",
         "Leave the judgment to the person: do not draw a line and pronounce a stage or a type; leave how to read it to the person.",
         "Keep pjdhiro's words apart from Claude's explanation: cards such as \"pjdhiro's look back:\" are pjdhiro's own words, and the other text is Claude's explanation.",
