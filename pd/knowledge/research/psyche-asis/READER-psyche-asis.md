@@ -317,8 +317,8 @@ pjdhiro は、もっと簡易なものとして、発達の段階で恐れを分
 - **重さの上に型**：精神分析の流れでは、人格の組織化の水準（重さ）の上に、型を並べて見る（カーンバーグのモデル、精神分析の側の診断の手引き PDM）
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="personality.html#パーソナリティ障害の分け方も型から重さと特性へ">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">性格とは：パーソナリティ障害の分け方も、型から重さと特性へ</span><span class="reader-linkcard__sub">DSM-5 の十の型、代わりの案のモデル、ICD-11 の重さと特性の分類</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/personality.html#パーソナリティ障害の分け方も型から重さと特性へ</span></span>
+<a class="reader-linkcard glow-link" href="personality.html#パーソナリティ障害の分類も型から重さと特性を組み合わせる分け方へ">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">性格とは：パーソナリティ障害の分類も、型から、重さと特性を組み合わせる分け方へ</span><span class="reader-linkcard__sub">DSM-5 の十の型、代わりの案のモデル、ICD-11 の重さと特性の分類</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/personality.html#パーソナリティ障害の分類も型から重さと特性を組み合わせる分け方へ</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="defense-mechanisms.html#重さの水準とその上に並ぶ型">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心理的防衛機制とは：重さの水準と、その上に並ぶ型</span><span class="reader-linkcard__sub">人格の組織化の水準の上に、パーソナリティ障害の型を並べる見方</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/defense-mechanisms.html#重さの水準とその上に並ぶ型</span></span>

@@ -8,7 +8,7 @@
 - 表：誌面の数の表は Markdown の表にした。原文の表は見出しも誌面のまま、訳の表は見出しの語だけを訳し、数は同じ。
 - 段の分け方：誌面の段落のとおり。題・読んだ日・序論と要約の見出し・節の見出し・付録の見出し・表は、それぞれ一つの段にした。
 - **訳は Claude（AI）によるもの。** 2026-11-20 に訳した。既にある訳を見ずに、英語の原文から付けた。読む役に原文の起こしと訳の案を出させ、照らす役に原文と画像・訳を段ごとに照らさせ、Claude がつないで入れた（#175）。**人の校閲はまだ。** 誤訳がありうる。引用や論拠には原文を使う。訳語は `README.md` の用語集（ランキンの表）でそろえた。`訳注：` の行は Claude の注。
-- ランキンは、原子が核とそれを包む弾性のある大気からなり、熱はその大気の粒子の回転や振動の活力である、という分子渦の仮説を序論で要約し、そこから熱と膨張の動力の相互の変換の式を導く（第 I 節）。それを気体の真の比熱と見かけの比熱（第 II 節）、水の蒸発の潜熱と全熱（第 III 節）、完全気体として扱った水蒸気と蒸気機関の動力（第 IV 節と付録）に当てはめる。atmosphere は「大気」、vis viva は「活力」（今の運動エネルギーに当たる量）とした。
+- ランキンは、原子が核とそれを包む弾性のある大気からなり、熱はその大気の粒子の回転や振動の活力である、という分子渦の仮説を序論で要約し、そこから熱と膨張の仕事の相互の変換の式を導く（第 I 節）。それを気体の真の比熱と見かけの比熱（第 II 節）、水の蒸発の潜熱と全熱（第 III 節）、完全気体として扱った水蒸気と蒸気機関の仕事（第 IV 節と付録）に当てはめる。atmosphere は「大気」、vis viva は「活力」（今の運動エネルギーに当たる量）とした。
 - 段の見出しの頁は誌面の頁。段の途中で頁が変わるところは `[p.N]`。
 
 ### ¶1　p.147
@@ -49,7 +49,8 @@ VII. 熱の力学的作用について、とくに気体と蒸気における。
 
 > The investigation which I have now to describe, relates to the mutual conversion of heat and mechanical power by means of the expansion and contraction of gases and vapours.
 
-ここで述べる研究は、気体と蒸気の膨張と収縮によって、熱と力学的な動力とが互いに移り変わることにかかわる。
+ここで述べる研究は、気体と蒸気の膨張と収縮によって、熱と力学的な仕事とが互いに移り変わることにかかわる。
+訳注：ランキンの power（mechanical power・expansive power ほか）は、今の仕事（力と距離の積）に当たる量で、時間あたりの仕事率ではない。この訳では「仕事」と訳した。
 
 ### ¶7　p.147
 
@@ -115,7 +116,7 @@ VII. 熱の力学的作用について、とくに気体と蒸気における。
 
 > This supposition appears to have been first definitely stated by Sir Humphry Davy. It has since been supported by Mr Joule, whose valuable experiments to establish the convertibility of heat and mechanical power are well known. So far as I am aware, however, its consequences have not hitherto been mathematically developed.
 
-この仮定をはじめてはっきり述べたのは、サー・ハンフリー・デイヴィであったようである。その後、ジュール氏がこれを支持した。熱と力学的な動力が互いに移り変わりうることを確かめた氏の貴重な実験はよく知られている。しかし、私の知る限り、この仮定から何が導かれるかは、これまで数学的に展開されていない。
+この仮定をはじめてはっきり述べたのは、サー・ハンフリー・デイヴィであったようである。その後、ジュール氏がこれを支持した。熱と力学的な仕事が互いに移り変わりうることを確かめた氏の貴重な実験はよく知られている。しかし、私の知る限り、この仮定から何が導かれるかは、これまで数学的に展開されていない。
 
 訳注：ジュールはジェイムズ・プレスコット・ジュール（James Prescott Joule）と考えられる。
 
@@ -665,7 +666,7 @@ Log P = α − β/τ　(XVI.)
 
 > Section I.—Of the Mutual Conversion of Heat and Expansive Power.
 
-第 I 節　熱と膨張の動力との相互の変換について
+第 I 節　熱と膨張の仕事との相互の変換について
 
 ### ¶64　p.156
 
@@ -675,7 +676,7 @@ Log P = α − β/τ　(XVI.)
 >
 > represents the *depth of fall*, which is equivalent to *one degree of rise of temperature* in any given weight of the substance under consideration.
 
-(1.) 与えられた質量の物質の中にある熱の量は、分子渦の仮説によっても、熱の現象を運動に帰する他のどの仮説によっても、その運動に等しい力学的な動力で測られる。力学的な動力は、与えられた物体の系の中でその総量が物体どうしの相互の作用では変えられない量である。ただし、その分布と形は変わりうる。このことは序論の式 XII. に表されている。そこでは、重さの単位の中の熱の量 Q が、高さ <i>v</i><sup>2</sup>/2<i>g</i> で表される。これは、物体が分子の振動の速さを得るために落ちなければならない高さである。この高さに物体の重さを掛けると、その物体の熱をなす振動に等しい力学的な動力が得られる。序論の式 XIII. で与えた重さの単位の真の比熱、
+(1.) 与えられた質量の物質の中にある熱の量は、分子渦の仮説によっても、熱の現象を運動に帰する他のどの仮説によっても、その運動に等しい力学的な仕事で測られる。力学的な仕事は、与えられた物体の系の中でその総量が物体どうしの相互の作用では変えられない量である。ただし、その分布と形は変わりうる。このことは序論の式 XII. に表されている。そこでは、重さの単位の中の熱の量 Q が、高さ <i>v</i><sup>2</sup>/2<i>g</i> で表される。これは、物体が分子の振動の速さを得るために落ちなければならない高さである。この高さに物体の重さを掛けると、その物体の熱をなす振動に等しい力学的な仕事が得られる。序論の式 XIII. で与えた重さの単位の真の比熱、
 
 <i>d</i>Q/<i>d</i>τ = 3<i>k</i>/2C<i>n</i>μ
 
@@ -691,13 +692,13 @@ Log P = α − β/τ　(XVI.)
 
 > (2.) Mr Joule, indeed, has made several very interesting series of experiments, in order to ascertain the quantity of heat developed in various substances [p.157] by mechanical power employed in different ways, viz., by electric currents excited by the rotation of a magnet, by the forcing of water through narrow tubes, by the agitation of water and oil with a paddle, by the compression of air, and by the friction of air rushing through a narrow orifice. The value of the depth of fall equivalent to a rise of one degree of Fahrenheit's scale in the temperature of a mass of water, as determined by that gentleman, varies, in the different series of experiments, between the limits of 760 feet and 890 feet, the value in which Mr Joule appears to place the greatest confidence being about 780 feet.
 
-(2.) なるほどジュール氏は、さまざまな仕方で用いた力学的な動力によって、いろいろな物質の中に [p.157] 生じる熱の量を確かめるために、いくつかのたいへん興味深い一連の実験を行った。すなわち、磁石の回転で起こした電流によって、細い管に水を押し通すことによって、水と油を羽根でかき回すことによって、空気を圧縮することによって、そして狭い口を通って噴き出す空気の摩擦によってである。ある量の水の温度を華氏の目盛で一度上げることに等しい落下の高さの値は、同氏が決めたところでは、実験の系列によって 760 フィートから 890 フィートの範囲で変わる。ジュール氏が最も信を置いているらしい値は、およそ 780 フィートである。
+(2.) なるほどジュール氏は、さまざまな仕方で用いた力学的な仕事によって、いろいろな物質の中に [p.157] 生じる熱の量を確かめるために、いくつかのたいへん興味深い一連の実験を行った。すなわち、磁石の回転で起こした電流によって、細い管に水を押し通すことによって、水と油を羽根でかき回すことによって、空気を圧縮することによって、そして狭い口を通って噴き出す空気の摩擦によってである。ある量の水の温度を華氏の目盛で一度上げることに等しい落下の高さの値は、同氏が決めたところでは、実験の系列によって 760 フィートから 890 フィートの範囲で変わる。ジュール氏が最も信を置いているらしい値は、およそ 780 フィートである。
 
 ### ¶67　p.157
 
 > Although the smallness of the differences of temperature measured in those experiments renders the numerical results somewhat uncertain, it appears to me that, as evidence of the convertibility of heat and mechanical power, they are unexceptionable. Nevertheless, there is reason to believe that the true mechanical equivalent of heat is considerably less than any of the values deduced from Mr Joule's experiments; for in all of them there are causes of loss of power, the effect of which it is impossible to calculate. In all machinery, a portion of the power which disappears is carried off by waves of condensation and expansion, along the supports of the machine, and through the surrounding air: this portion cannot be estimated, and is, of course, not operative in producing heat within the machine. It is also impossible to calculate, where friction is employed to produce heat, what amount of it has been lost in the production of electricity, a power which is, no doubt, convertible into heat, but which, in such experiments, probably escapes without undergoing that conversion. To make the determination of the mechanical equivalent of heat by electro-magnetic experiments correct, it is necessary that the whole of the mechanical power should be converted into magnetic power, the whole of the magnetic power into what are called electric currents, and the whole of the power of the electric currents into heat, not one of which conditions is likely to be exactly fulfilled. Even in producing heat by the compression of air, it must not be assumed that the whole of the mechanical power is expended in raising the temperature.
 
-それらの実験で測った温度の差が小さいため、数値の結果はいくらか不確かである。それでも、熱と力学的な動力が互いに変換できることの証拠としては、非の打ちどころがないと私には思われる。とはいえ、熱の真の力学的当量は、ジュール氏の実験から導かれたどの値よりもかなり小さいと考える理由がある。それらの実験のどれにも動力を失わせる原因があり、その効果を計算することができないからである。どんな機械でも、消える動力の一部は、凝縮と膨張の波によって、機械の支えを伝わり、また周りの空気を通って運び去られる。この部分は見積もることができず、もちろん機械の中で熱を生むはたらきをしない。また、熱を生むために摩擦を用いるときには、そのうちどれだけが電気を生むことに失われたかを計算することもできない。電気は疑いなく熱に変換できる動力だが、こうした実験では、おそらくその変換を経ずに逃げてしまう。電磁気の実験による熱の力学的当量の決定を正しいものにするには、力学的な動力の全部が磁気の動力に、磁気の動力の全部がいわゆる電流に、電流の動力の全部が熱に変換されなければならない。これらの条件のどれ一つとして、厳密に満たされそうにはない。空気の圧縮によって熱を生む場合でさえ、力学的な動力の全部が温度を上げることに費やされると決めてかかってはならない。
+それらの実験で測った温度の差が小さいため、数値の結果はいくらか不確かである。それでも、熱と力学的な仕事が互いに変換できることの証拠としては、非の打ちどころがないと私には思われる。とはいえ、熱の真の力学的当量は、ジュール氏の実験から導かれたどの値よりもかなり小さいと考える理由がある。それらの実験のどれにも仕事を失わせる原因があり、その効果を計算することができないからである。どんな機械でも、消える仕事の一部は、凝縮と膨張の波によって、機械の支えを伝わり、また周りの空気を通って運び去られる。この部分は見積もることができず、もちろん機械の中で熱を生むはたらきをしない。また、熱を生むために摩擦を用いるときには、そのうちどれだけが電気を生むことに失われたかを計算することもできない。電気は、疑いなく熱に変換できる仕事の一つの形だが、こうした実験では、おそらくその変換を経ずに逃げてしまう。電磁気の実験による熱の力学的当量の決定を正しいものにするには、力学的な仕事の全部が磁気の仕事に、磁気の仕事の全部がいわゆる電流に、電流の仕事の全部が熱に変換されなければならない。これらの条件のどれ一つとして、厳密に満たされそうにはない。空気の圧縮によって熱を生む場合でさえ、力学的な仕事の全部が温度を上げることに費やされると決めてかかってはならない。
 
 訳注：「waves of condensation and expansion」の condensation は、ここでは媒質が密になること（疎密波の「密」）で、蒸気の凝縮ではない。
 
@@ -737,7 +738,7 @@ Log P = α − β/τ　(XVI.)
 
 > (5.) The relation now to be investigated between heat and mechanical power, is that which exists between the power expended in compressing a body into a smaller volume, and the increase of heat in consequence of such a compression, and conversely, between the heat which disappears, or, as it is said, becomes *latent*, during the expansion of a body to a greater volume, and the mechanical power gained or developed by that expansion. Those phenomena, according to the hypothesis now under consideration, as well as every hypothesis which ascribes heat to motion, are simply the transformation of mechanical power from one shape into another.
 
-(5.) これから調べる熱と力学的な動力との関係は、物体をより小さな体積に圧縮するのに費やす動力と、その圧縮の結果としての熱の増加との間にある関係であり、逆に、物体がより大きな体積に膨張するあいだに消える熱、いわゆる*潜熱となる*熱と、その膨張によって得られる、つまり生じる力学的な動力との間にある関係である。これらの現象は、いま考えている仮説によっても、熱を運動に帰するどの仮説によっても、力学的な動力が一つの形から別の形へ変わることにすぎない。
+(5.) これから調べる熱と力学的な仕事との関係は、物体をより小さな体積に圧縮するのに費やす仕事と、その圧縮の結果としての熱の増加との間にある関係であり、逆に、物体がより大きな体積に膨張するあいだに消える熱、いわゆる*潜熱となる*熱と、その膨張によって得られる、つまり生じる力学的な仕事との間にある関係である。これらの現象は、いま考えている仮説によっても、熱を運動に帰するどの仮説によっても、力学的な仕事が一つの形から別の形へ変わることにすぎない。
 
 ### ¶72　p.158
 
@@ -749,7 +750,7 @@ Log P = α − β/τ　(XVI.)
 
 > It is not, however, to be taken for granted, that *all* the power expended in [p.159] compressing a body appears in the form of heat. More or less power may be consumed or developed by changes of molecular arrangement, or of the internal distribution of the density of the atomic atmospheres; and changes of molecular arrangement or distribution may develope or consume heat, independently of changes of volume.
 
-しかし、物体を [p.159] 圧縮するのに費やした動力の*すべて*が熱の形で現れると決めてかかってはならない。分子の配置の変化や、原子の大気の内部での密度の分布の変化によって、多かれ少なかれ動力が費やされたり生じたりしうる。また、分子の配置や分布の変化は、体積の変化とは関わりなく、熱を生じたり費やしたりしうる。
+しかし、物体を [p.159] 圧縮するのに費やした仕事の*すべて*が熱の形で現れると決めてかかってはならない。分子の配置の変化や、原子の大気の内部での密度の分布の変化によって、多かれ少なかれ仕事が費やされたり生じたりしうる。また、分子の配置や分布の変化は、体積の変化とは関わりなく、熱を生じたり費やしたりしうる。
 
 ### ¶74　p.159
 
@@ -815,7 +816,7 @@ Log P = α − β/τ　(XVI.)
 >
 > +QM . 2μ/<i>k</i>M ψ(<i>u</i>, D, τ)<i>u</i><sup>2</sup> (δD/D − 3 δ<i>u</i>/<i>u</i>) <i>du</i>.
 
-いま、原子の平均の密度が限りなく小さな量 δD だけ増すとしよう。すると層は距離 −δ(R<i>u</i>)=−<i>u</i>δR−Rδ<i>u</i> だけ核に近づく。そして、その距離にわたって先に述べた向心力を受けるので、振動の*活力*は、力学的な動力（すなわち*熱*）に当たる量だけ増す。その量は、その距離とその力との積、つまり
+いま、原子の平均の密度が限りなく小さな量 δD だけ増すとしよう。すると層は距離 −δ(R<i>u</i>)=−<i>u</i>δR−Rδ<i>u</i> だけ核に近づく。そして、その距離にわたって先に述べた向心力を受けるので、振動の*活力*は、力学的な仕事（すなわち*熱*）に当たる量だけ増す。その量は、その距離とその力との積、つまり
 
 −8πR<sup>2</sup> μ/<i>k</i>M QD<i>u</i>ψ(<i>u</i>, D, τ)<i>du</i>×δ(R<i>u</i>)
 
@@ -1029,11 +1030,11 @@ U = κ/τ
 >
 > Where Π, when positive, represents expansive power given out, when negative, compressive power absorbed; and Q′ represents, when positive, heat given out, when negative, heat absorbed.
 
-任意の物質のうち、重さが*単位*（1）である一部分が、温度と体積のさまざまな変化を経て、ついにもとの体積と温度に戻されるとする。すると、物質の中の熱の絶対量も、分子の配置と分布も、はじめと同じであるから、それらの変化の効果は消える。*そして、費やされた活力と生み出された活力の代数和は、膨張と圧縮の形であれ、熱の形であれ、ゼロに等しくなければならない。*——すなわち、全体として、何らかの力学的な動力が膨張の形で現れ、物体から出されたなら、それと等しい量が物体に与えられ、熱の形で消えていなければならない。また、何らかの力学的な動力が熱の形で現れ、物体から出されたなら、それと等しい量が物体に与えられ、圧縮の形で消えていなければならない。この原理を記号で表すと
+任意の物質のうち、重さが*単位*（1）である一部分が、温度と体積のさまざまな変化を経て、ついにもとの体積と温度に戻されるとする。すると、物質の中の熱の絶対量も、分子の配置と分布も、はじめと同じであるから、それらの変化の効果は消える。*そして、費やされた活力と生み出された活力の代数和は、膨張と圧縮の形であれ、熱の形であれ、ゼロに等しくなければならない。*——すなわち、全体として、何らかの力学的な仕事が膨張の形で現れ、物体から出されたなら、それと等しい量が物体に与えられ、熱の形で消えていなければならない。また、何らかの力学的な仕事が熱の形で現れ、物体から出されたなら、それと等しい量が物体に与えられ、圧縮の形で消えていなければならない。この原理を記号で表すと
 
 Δ Π + Δ Q′ = 0 . . . . . . (8.)
 
-ここで Π は、正のときは出された膨張の動力を、負のときは吸われた圧縮の動力を表す。Q′ は、正のときは出された熱を、負のときは吸われた熱を表す。
+ここで Π は、正のときは出された膨張の仕事を、負のときは吸われた圧縮の仕事を表す。Q′ は、正のときは出された熱を、負のときは吸われた熱を表す。
 
 訳注：誌面の Π と Δ は小さい字形で組まれている。
 
@@ -1073,7 +1074,7 @@ U = κ/τ
 
 − δV . ((τ + δτ − κ)/(C<i>n</i>M)) (1/V − <i>d</i>/<i>d</i>V . (U + (<i>d</i>U/<i>dτ</i>) δτ))
 
-であり、膨張によって出される動力は
+であり、膨張によって出される仕事は
 
 δV (P + (<i>d</i>P/<i>dτ</i>) δτ)
 
@@ -1107,7 +1108,7 @@ U = κ/τ
 
 \+ δV ((τ − κ)/(C<i>n</i>M)) (1/V − <i>d</i>U/<i>d</i>V)
 
-であり、圧縮で吸われる動力は
+であり、圧縮で吸われる仕事は
 
 − δV . P
 
@@ -1119,7 +1120,7 @@ U = κ/τ
 >
 > <i>d</i>P/<i>dτ</i> = (1/(C<i>n</i>M)) (1/V − <i>d</i>U/<i>d</i>V) . . . (9.)
 
-これで物体はあらゆる点でもとの状態に戻ったから、*活力*の原理により、体積の変化にともなう二つの動力の和は、四つの熱の量の符号を逆にした和に等しくなければならない。その足し算をし、和を共通の因子 δV δτ で割ると、次の式が得られる。
+これで物体はあらゆる点でもとの状態に戻ったから、*活力*の原理により、体積の変化にともなう二つの仕事の和は、四つの熱の量の符号を逆にした和に等しくなければならない。その足し算をし、和を共通の因子 δV δτ で割ると、次の式が得られる。
 
 <i>d</i>P/<i>dτ</i> = (1/(C<i>n</i>M)) (1/V − <i>d</i>U/<i>d</i>V) . . . (9.)
 
@@ -1215,13 +1216,13 @@ U = κ/τ + (1 + τ <i>d</i>/<i>dτ</i>) ∫<i>d</i>V . F (D, τ/κ)/V
 
 > Carnôt, in fact, considers heat to be something of a peculiar kind, whether a condition or a substance, the total amount of which in nature is incapable of increase or of diminution. It is not, therefore, according to his theory, convertible into mechanical power; but is capable, by its transmission through substances under particular circumstances, of causing mechanical power to be developed. He supposes a body to go through certain changes of temperature and volume, and to return at last to its primitive volume and temperature, and conceives, in accordance with his view of the nature of heat, that it must have given out exactly the same quantity of heat that it has absorbed. The transmission of this heat he regards as the cause of the production of an amount of mechanical power, depending on the quantity of heat transmitted and on the temperature at which the transmission has taken place. According to these principles, a body, having received a certain quantity of heat, is capable of giving out not only all the heat it has received, but also a quantity of mechanical power which did not before exist.
 
-実際、カルノーは、熱を、状態であれ物質であれ、ある特別な種類のものと考え、自然の中でのその総量は増えも減りもしないとする。したがって彼の理論では、熱は力学的な動力に変わりうるものではない。しかし熱は、特定の状況の下で物質の中を伝わることによって、力学的な動力を生じさせることができる。彼は、物体が温度と体積のある変化を経て、最後にもとの体積と温度に戻ると仮定し、熱の性質についての自分の見方に沿って、物体は吸ったのとちょうど同じ量の熱を出したはずだと考える。そして、この熱が伝わることを、ある量の力学的な動力が生み出される原因とみなす。その量は、伝わった熱の量と、伝わったときの温度とによる。これらの原理によれば、ある量の熱を受け取った物体は、受け取った熱をすべて出すことができるうえに、それまで存在しなかった量の力学的な動力も出すことができる。
+実際、カルノーは、熱を、状態であれ物質であれ、ある特別な種類のものと考え、自然の中でのその総量は増えも減りもしないとする。したがって彼の理論では、熱は力学的な仕事に変わりうるものではない。しかし熱は、特定の状況の下で物質の中を伝わることによって、力学的な仕事を生じさせることができる。彼は、物体が温度と体積のある変化を経て、最後にもとの体積と温度に戻ると仮定し、熱の性質についての自分の見方に沿って、物体は吸ったのとちょうど同じ量の熱を出したはずだと考える。そして、この熱が伝わることを、ある量の力学的な仕事が生み出される原因とみなす。その量は、伝わった熱の量と、伝わったときの温度とによる。これらの原理によれば、ある量の熱を受け取った物体は、受け取った熱をすべて出すことができるうえに、それまで存在しなかった量の力学的な仕事も出すことができる。
 
 ### ¶107　p.164
 
 > According to the theory of this Essay, on the contrary, and to every conceivable theory which regards heat as a modification of motion, no mechanical power can be given out in the shape of expansion unless the quantity of heat emitted by the body in returning to its primitive temperature and volume is *less* than the quantity of heat originally received: the excess of the latter quantity above the former disappearing as heat, to appear as expansive power, so that the sum of the *vis viva* in those two forms continues unchanged.
 
-これに対して、この論文の理論によれば、また熱を運動の一つの様態とみなす考えうるすべての理論によれば、物体がもとの温度と体積に戻るあいだに出す熱の量が、はじめに受け取った熱の量より*少なく*なければ、膨張の形で力学的な動力を出すことはできない。後者の量が前者を超える分は、熱としては消え、膨張の動力として現れる。こうして、その二つの形での*活力*の和は変わらないままである。
+これに対して、この論文の理論によれば、また熱を運動の一つの様態とみなす考えうるすべての理論によれば、物体がもとの温度と体積に戻るあいだに出す熱の量が、はじめに受け取った熱の量より*少なく*なければ、膨張の形で力学的な仕事を出すことはできない。後者の量が前者を超える分は、熱としては消え、膨張の仕事として現れる。こうして、その二つの形での*活力*の和は変わらないままである。
 
 ### ¶108　p.165
 
@@ -1571,7 +1572,7 @@ E = 0·003665；<i>m</i>/Δ = 10513。
 
 <i>n</i> M Q′ = − (1/C) ∫<sub>V<sub>1</sub></sub><sup><i>s</i> V<sub>1</sub></sup> <i>d</i> V . τ/V = − <i>n</i> M V<sub>1</sub> ∫<sub>1</sub><sup><i>s</i></sup> P <i>d s</i> (25.)
 
-これは実のところ、圧縮に使われた力学的な動力に等しい。温度を一定に保つときには、これは次のようになる。
+これは実のところ、圧縮に使われた力学的な仕事に等しい。温度を一定に保つときには、これは次のようになる。
 
 <i>n</i> M Q′<sub>(τ)</sub> = (τ/C) log<sub><i>e</i></sub> . 1/<i>s</i> (26.)
 
@@ -1755,7 +1756,7 @@ K<sub>s</sub> = 𝔨 + P <i>d</i> V/<i>d τ</i> = 𝔨 (1 + N . (τ/V) (<i>d</i>
 
 > It is obvious, that if the vapour thus produced is reconverted into the liquid state *at the same temperature*, the heat given out during the liquefaction must be [p.172] equal to that consumed during the evaporation; for as the sum of the expansive and compressive powers, and of those dependent on molecular arrangement during the whole process, is equal to zero, so must the sum of the quantities of heat absorbed and evolved.
 
-こうして生じた蒸気を*同じ温度で*液体の状態に戻すなら、液化の間に出される熱は、蒸発の間に使われた熱に [p.172] 等しくなければならないことは明らかである。なぜなら、過程の全体を通じて、膨張と圧縮の動力、および分子の配置にかかわる動力の和がゼロに等しいのだから、吸われた熱と出された熱の量の和もゼロでなければならないからである。
+こうして生じた蒸気を*同じ温度で*液体の状態に戻すなら、液化の間に出される熱は、蒸発の間に使われた熱に [p.172] 等しくなければならないことは明らかである。なぜなら、過程の全体を通じて、膨張と圧縮の仕事、および分子の配置にかかわる仕事の和がゼロに等しいのだから、吸われた熱と出された熱の量の和もゼロでなければならないからである。
 
 ### ¶149　p.172
 
@@ -1779,13 +1780,13 @@ K<sub>s</sub> = 𝔨 + P <i>d</i> V/<i>d τ</i> = 𝔨 (1 + N . (τ/V) (<i>d</i>
 
 > According to the mechanical theory of heat, on the other hand, the quantity of heat expended must vary with the intermediate circumstances; for otherwise no power could be gained by the alternate evaporation and liquefaction of a fluid at different temperatures.
 
-これに対して、熱の力学的な理論によれば、使われる熱の量は途中の事情によって変わらなければならない。さもなければ、流体を異なる温度で蒸発と液化を交互にさせることで、動力を得ることはできないはずだからである。
+これに対して、熱の力学的な理論によれば、使われる熱の量は途中の事情によって変わらなければならない。さもなければ、流体を異なる温度で蒸発と液化を交互にさせることで、仕事を得ることはできないはずだからである。
 
 ### ¶153　p.172
 
 > (19.) The law of the latent and total heat of evaporation is immediately deducible from the principle of the constancy of the total *vis viva* in the two forms of heat and expansive power, when the body has returned to its primitive density and temperature, as already laid down in Article 7.
 
-(19.) 蒸発の潜熱と全熱の法則は、第 7 条ですでに述べた原理、すなわち、物体がもとの密度と温度に戻ったとき、熱と膨張の動力という二つの形の*活力*の総和が一定であるという原理から、ただちに導ける。
+(19.) 蒸発の潜熱と全熱の法則は、第 7 条ですでに述べた原理、すなわち、物体がもとの密度と温度に戻ったとき、熱と膨張の仕事という二つの形の*活力*の総和が一定であるという原理から、ただちに導ける。
 
 ### ¶154　p.172
 
@@ -1797,7 +1798,7 @@ K<sub>s</sub> = 𝔨 + P <i>d</i> V/<i>d τ</i> = 𝔨 (1 + N . (τ/V) (<i>d</i>
 
 > Let a portion of fluid in the liquid state be raised from a certain temperature to a higher temperature: let it be evaporated at the higher temperature: let the vapour then be allowed to expand, being maintained always at the temperature of saturation for its density, until it is restored to the original temperature, at which temperature let it be liquefied :—then *the excess of the heat absorbed by the fluid above the heat given out, will be equal to the expansive power generated.*
 
-液体の状態にある流体の一部を、ある温度からより高い温度へ上げる。その高い温度で蒸発させる。次に、その蒸気を、つねにその密度に応じる飽和の温度に保ちながら、もとの温度に戻るまで膨張させる。その温度で液化させる。すると、*流体が吸った熱が出した熱を上回る分は、生じた膨張の動力に等しい。*
+液体の状態にある流体の一部を、ある温度からより高い温度へ上げる。その高い温度で蒸発させる。次に、その蒸気を、つねにその密度に応じる飽和の温度に保ちながら、もとの温度に戻るまで膨張させる。その温度で液化させる。すると、*流体が吸った熱が出した熱を上回る分は、生じた膨張の仕事に等しい。*
 
 ### ¶156　p.172
 
@@ -1819,7 +1820,7 @@ K<sub>s</sub> = 𝔨 + P <i>d</i> V/<i>d τ</i> = 𝔨 (1 + N . (τ/V) (<i>d</i>
 
 K<sub>L</sub> (τ<sub>1</sub> − τ<sub>0</sub>)
 
-次の膨張の動力を生む。
+次の膨張の仕事を生む。
 
 ∫<sub><i>v</i><sub>0</sub></sub><sup><i>v</i><sub>1</sub></sup> <i>d v</i> . P
 
@@ -1837,7 +1838,7 @@ K<sub>L</sub> (τ<sub>1</sub> − τ<sub>0</sub>)
 
 L<sub>1</sub>
 
-次の膨張の動力を生む。
+次の膨張の仕事を生む。
 
 P<sub>1</sub> (V<sub>1</sub> − <i>v</i><sub>1</sub>)
 
@@ -1855,7 +1856,7 @@ P<sub>1</sub> (V<sub>1</sub> − <i>v</i><sub>1</sub>)
 
 − ∫<sub>τ<sub>0</sub></sub><sup>τ<sub>1</sub></sup> <i>d τ</i> . K<sub>s</sub>
 
-次の膨張の動力を生む。
+次の膨張の仕事を生む。
 
 ∫<sub>V<sub>1</sub></sub><sup>V<sub>0</sub></sup> <i>d</i> V . P
 
@@ -1875,7 +1876,7 @@ P<sub>1</sub> (V<sub>1</sub> − <i>v</i><sub>1</sub>)
 
 L<sub>0</sub>
 
-次の圧縮の動力を使う。
+次の圧縮の仕事を使う。
 
 P<sub>0</sub> (V<sub>0</sub> − <i>v</i><sub>0</sub>).
 
@@ -1887,7 +1888,7 @@ P<sub>0</sub> (V<sub>0</sub> − <i>v</i><sub>0</sub>).
 >
 > = P<sub>1</sub> (V<sub>1</sub> − <i>v</i><sub>1</sub>) − P<sub>0</sub> (V<sub>0</sub> − <i>v</i><sub>0</sub>) + ∫<sub><i>v</i><sub>0</sub></sub><sup><i>v</i><sub>1</sub></sup> <i>d v</i> . P + ∫<sub>V<sub>1</sub></sub><sup>V<sub>0</sub></sup> <i>d</i> V · P (31.)
 
-消えた熱と、生じた膨張の動力との間の式は、次のとおりである。
+消えた熱と、生じた膨張の仕事との間の式は、次のとおりである。
 
 L<sub>1</sub> − L<sub>0</sub> + K<sub>L</sub> (τ<sub>1</sub> − τ<sub>0</sub>) − ∫<sub>τ<sub>0</sub></sub><sup>τ<sub>1</sub></sup> <i>d τ</i> . K<sub>s</sub>
 
@@ -2079,7 +2080,7 @@ H = K<sub>w</sub> (1091°·7 + ·305 (T° − 32°)) 華氏の目盛りについ
 
 > Section IV.—Of the Mechanical Action of Steam, treated as a Perfect Gas, and the Power of the Steam-Engine.
 
-第 IV 節　完全気体として扱った水蒸気の力学的作用と、蒸気機関の動力について
+第 IV 節　完全気体として扱った水蒸気の力学的作用と、蒸気機関の仕事について
 
 ### ¶176　p.175
 
@@ -2207,13 +2208,13 @@ P V=(1696 <i>v</i> ϖ)/(τ) · τ . . . (39.)
 
 > The difference, which is of no practical importance in calculating the power of the steam-engine, arises in the estimation of the density of liquid water.
 
-この差は、蒸気機関の動力を計算するうえでは実際上の重みが無く、液体の水の密度の見積もり方から生じる。
+この差は、蒸気機関の仕事を計算するうえでは実際上の重みが無く、液体の水の密度の見積もり方から生じる。
 
 ### ¶184　p.177
 
 > (22.) Unit of weight of steam at saturation, of the elasticity P<sub>1</sub> and volume V<sub>1</sub> corresponding to the absolute temperature τ<sub>1</sub>, being cut off from external sources of heat, it is now to be investigated what amount of power it will produce in expanding to a lower pressure P<sub>2</sub> and temperature τ<sub>2</sub>.
 
-(22.) 絶対温度 τ<sub>1</sub> に当たる弾性 P<sub>1</sub>・体積 V<sub>1</sub> の、飽和した水蒸気の重さの単位を、外の熱源から断つ。これが、より低い圧力 P<sub>2</sub>・温度 τ<sub>2</sub> まで膨張するとき、どれだけの動力を生むかを、これから調べる。
+(22.) 絶対温度 τ<sub>1</sub> に当たる弾性 P<sub>1</sub>・体積 V<sub>1</sub> の、飽和した水蒸気の重さの単位を、外の熱源から断つ。これが、より低い圧力 P<sub>2</sub>・温度 τ<sub>2</sub> まで膨張するとき、どれだけの仕事を生むかを、これから調べる。
 
 訳注：ここの「弾性」は圧力のこと。
 
@@ -2327,7 +2328,7 @@ K<sub>s</sub> δτ=𝔨 (δτ+N τ/V δV)
 
 > The utmost error which can arise from using these exponents is about 1/100 of the whole power of the engine, and that only in extreme cases.
 
-これらの指数を使うことで生じうる誤りは、最も大きくても機関の全動力の約 1/100 であり、それも極端な場合に限られる。
+これらの指数を使うことで生じうる誤りは、最も大きくても機関の仕事の全体の約 1/100 であり、それも極端な場合に限られる。
 
 ### ¶191　p.178–179
 
@@ -2405,7 +2406,7 @@ P<sub>1</sub> V<sub>1</sub> (1/(1−σ)−σ/(1−σ) <i>s</i><sup>1−1/σ</sup
 >
 > P<sub>1</sub> <i>c</i> S<sub>2</sub>=<i>c s</i> P<sub>1</sub> V<sub>1</sub>.
 
-*第一に*、水蒸気の一部が、蒸気の通り道と、シリンダーの一方の端の*すき間*（クリアランス）と呼ばれる空間を満たすのに使われることによる、動力の損失。こうして使われる水蒸気のかさを、膨張の終わりに水蒸気が満たす空間 S<sub>2</sub> の割合 <i>c</i> の分、すなわち <i>c</i> S<sub>2</sub> とする。するとこれによる動力の損失は
+*第一に*、水蒸気の一部が、蒸気の通り道と、シリンダーの一方の端の*すき間*（クリアランス）と呼ばれる空間を満たすのに使われることによる、仕事の損失。こうして使われる水蒸気のかさを、膨張の終わりに水蒸気が満たす空間 S<sub>2</sub> の割合 <i>c</i> の分、すなわち <i>c</i> S<sub>2</sub> とする。するとこれによる仕事の損失は
 
 P<sub>1</sub> <i>c</i> S<sub>2</sub>=<i>c s</i> P<sub>1</sub> V<sub>1</sub>
 
@@ -2471,7 +2472,7 @@ R A <i>u</i>=R W V<sub>1</sub> (1−<i>c</i>) <i>s</i> . . . (49.)
 
 > We have now the means of calculating the circumstances attending the working of a steam-engine according to the principle of the conservation of *vis viva*, or, in other words, of the equality of power and effect, which regulates the action of all machines that move with an uniform or periodical velocity.
 
-これで、蒸気機関のはたらきに伴う事情を、*活力*の保存の原理、言いかえれば動力と効果が等しいという原理にしたがって計算する手立てがそろった。この原理は、一様な速さ、または周期的な速さで動くすべての機械の作用を律している。
+これで、蒸気機関のはたらきに伴う事情を、*活力*の保存の原理、言いかえれば仕事と効果が等しいという原理にしたがって計算する手立てがそろった。この原理は、一様な速さ、または周期的な速さで動くすべての機械の作用を律している。
 
 ### ¶203　p.180
 
@@ -2543,7 +2544,7 @@ P<sub>1</sub>=ϖ (V<sub>0</sub>/V<sub>1</sub>)<sup>12/11</sup> . . . (52.)
 
 > The greatest error in computing the pressure by means of this formula is about 1/50 of an atmosphere, and occurs at the pressure of four atmospheres, so that it is 1/200 of the whole pressure. This is sufficiently accurate for practice, in calculating the power of steam-engines; but should a more accurate result be required, the approximate value of the pressure may be used to calculate the temperature by means of Equation XV.; and the temperature thus determined (which will be correct to 1/5 of a centigrade degree) may then be used in conjunction with the volume to compute a corrected value of the pressure, according to Equation (38.) The pressure, as thus ascertained, will be correct to 1/2000 of its amount, which may be considered the greatest degree of accuracy attainable.
 
-この式で圧力を計算したときの最も大きい誤りは、約 1/50 気圧で、4 気圧の圧力のところで起こる。したがって、圧力全体の 1/200 である。蒸気機関の動力を計算するのには、実用上これで十分に正確である。しかし、もっと正確な結果が要るなら、圧力の近似の値を使って、式 XV. で温度を計算すればよい。こうして決めた温度（摂氏の 1/5 度まで正しい）を、体積と合わせて使い、式 (38.) にしたがって圧力の直した値を計算すればよい。こうして確かめた圧力は、その大きさの 1/2000 まで正しく、これは得られる精度の最も高いものとみてよい。
+この式で圧力を計算したときの最も大きい誤りは、約 1/50 気圧で、4 気圧の圧力のところで起こる。したがって、圧力全体の 1/200 である。蒸気機関の仕事を計算するのには、実用上これで十分に正確である。しかし、もっと正確な結果が要るなら、圧力の近似の値を使って、式 XV. で温度を計算すればよい。こうして決めた温度（摂氏の 1/5 度まで正しい）を、体積と合わせて使い、式 (38.) にしたがって圧力の直した値を計算すればよい。こうして確かめた圧力は、その大きさの 1/2000 まで正しく、これは得られる精度の最も高いものとみてよい。
 
 ### ¶211　p.181
 
@@ -2731,7 +2732,7 @@ P<sub>1</sub>/P<sub>2</sub>=7200/648、したがって
 
 > (32.) In order to shew the limit of the effect which may be expected from the expenditure of a given quantity of heat in evaporating water, and also to verify the approximate method employed in calculating the expansive action of the steam, I shall now investigate the *maximum gross effect*, including resistance of all kinds, producible by evaporating unity of weight of water at a higher temperature and liquefying it at a lower, and compare, in two examples, the power produced, with the heat which disappears during the action of the steam, as calculated directly.
 
-(32.) 与えられた量の熱を水の蒸発に費やすとき、期待できる効果の限界を示すため、また水蒸気の膨張の作用の計算に用いた近似の方法を確かめるため、これから*効果の総量の最大*を調べる。これは、重さの単位の水を高い温度で蒸発させ、低い温度で液化させることで生み出せる効果で、あらゆる種類の抵抗を含む。そして二つの例で、生み出される動力と、水蒸気が作用するあいだに消える熱を直接に計算したものとを比べる。
+(32.) 与えられた量の熱を水の蒸発に費やすとき、期待できる効果の限界を示すため、また水蒸気の膨張の作用の計算に用いた近似の方法を確かめるため、これから*効果の総量の最大*を調べる。これは、重さの単位の水を高い温度で蒸発させ、低い温度で液化させることで生み出せる効果で、あらゆる種類の抵抗を含む。そして二つの例で、生み出される仕事と、水蒸気が作用するあいだに消える熱を直接に計算したものとを比べる。
 
 訳注：shew は show の古い綴り。
 
@@ -2759,7 +2760,7 @@ P<sub>1</sub>V<sub>1</sub> 1/(1−σ) (1 − <i>s</i><sup>1−1/σ</sup>) =P<sub
 >
 > must be abstracted, to reduce it to the primitive temperature τ<sub>2</sub>.
 
-この操作で動力に変わる熱を直接に計算するため、τ<sub>1</sub>、τ<sub>2</sub> をそれぞれ蒸発と液化の絶対温度とし、L<sub>2</sub> を低いほうの温度 τ<sub>2</sub> での蒸発の潜熱とする。すると、τ<sub>2</sub> を定点として出発したときの、τ<sub>1</sub> での蒸発の全熱は、式 (33.) により、
+この操作で仕事に変わる熱を直接に計算するため、τ<sub>1</sub>、τ<sub>2</sub> をそれぞれ蒸発と液化の絶対温度とし、L<sub>2</sub> を低いほうの温度 τ<sub>2</sub> での蒸発の潜熱とする。すると、τ<sub>2</sub> を定点として出発したときの、τ<sub>1</sub> での蒸発の全熱は、式 (33.) により、
 
 H<sub>2,1</sub>=L<sub>2</sub> +·305 K<sub>W</sub> (τ<sub>1</sub>−τ<sub>2</sub>).
 
@@ -2799,7 +2800,7 @@ H<sub>2,1</sub> −K<sub>W</sub> (1−<i>m</i>) (τ<sub>1</sub>−τ<sub>2</sub>
 
 =(1−<i>m</i>) L<sub>2</sub> +K<sub>W</sub> (·305 − (1−<i>m</i>)/2) (τ<sub>1</sub>−τ<sub>2</sub>) . . . (56.)
 
-が消えた熱である。計算が正しく行われていれば、これは生み出された動力を表す式 (55.) と合うはずである。
+が消えた熱である。計算が正しく行われていれば、これは生み出された仕事を表す式 (55.) と合うはずである。
 
 訳注：誌面では二行の式を右の波括弧でまとめ、一つの番号 (56.) を付けている。
 
@@ -2823,7 +2824,7 @@ H<sub>2,1</sub> −K<sub>W</sub> (1−<i>m</i>) (τ<sub>1</sub>−τ<sub>2</sub>
 
 1/(1−σ)=7　1−σ=1/7
 
-である。[p.185] この場合に動力を計算するためのデータは、
+である。[p.185] この場合に仕事を計算するためのデータは、
 
 P<sub>1</sub>=1 平方フィートあたり 8468 ポンド
 
@@ -2873,7 +2874,7 @@ P<sub>2</sub>/P<sub>1</sub>=1/8、ここから <i>s</i>=8<sup>6/7</sup> =5·944
 >
 > 1−<i>m</i>=·14 nearly = proportion of steam liquefied during the expansion.
 
-動力に変わった熱を直接に計算するため、次の値を用いる。
+仕事に変わった熱を直接に計算するため、次の値を用いる。
 
 τ<sub>1</sub>=C+144°·1（摂氏）　τ<sub>2</sub>=C+81°·7
 
@@ -2893,11 +2894,11 @@ H<sub>2,1</sub>=568°·7 K<sub>W</sub> = ボイラーで費やされた熱
 >
 > differing by only 0°·7 from the amount as calculated from the power produced.
 
-これらのデータから計算すると、力学的な動力に変わった熱は
+これらのデータから計算すると、力学的な仕事に変わった熱は
 
 91°·6 K<sub>W</sub>
 
-となり、生み出された動力から計算した量と 0°·7 しか違わない。
+となり、生み出された仕事から計算した量と 0°·7 しか違わない。
 
 ### ¶229　p.185
 
@@ -2983,11 +2984,11 @@ H<sub>2,1</sub>=558°·6 K<sub>W</sub> = ボイラーで費やされた熱
 
 1−<i>m</i>=·148 ほど = 膨張のあいだに液化する水蒸気
 
-である。[p.186] ここから、直接に計算した、動力に変わった熱は
+である。[p.186] ここから、直接に計算した、仕事に変わった熱は
 
 95°·8 K<sub>W</sub>
 
-となり、生み出された動力からの計算と合う。
+となり、生み出された仕事からの計算と合う。
 
 ### ¶235　p.186
 

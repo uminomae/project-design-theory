@@ -2,7 +2,7 @@
 
 - 原典：August Weismann, "Die Bedeutung der sexuellen Fortpflanzung für die Selektions-Theorie", Jena: G. Fischer, 1886。著者はドイツの動物学者（1834–1914）。原文にしたのは、その英訳 "The Significance of Sexual Reproduction in the Theory of Natural Selection"（Edward B. Poulton, Selmar Schönland, Arthur E. Shipley 編 *Essays upon Heredity and Kindred Biological Problems*, Oxford: Clarendon Press, 1889 の第 V 論文・pp.251–297）。
 - 訳した範囲：第 V 論文の題（p.251）、著者の序文（pp.252–253）、目次（p.254）、本文の全部（pp.255–297。目次の §1〜§24 に当たる所）の 132 段と、本文の脚注 23。巻末の付録 I〜VI（pp.298–332）と、論文集のほかの論文は訳していない（`docs/rules/sources.md` §11 の 6）。
-- 範囲を決めたわけ：パースは「進化的な愛」（1893）の ¶21 で、「Weismann, too, though he calls himself a Darwinian, holds that nothing is due to chance, but that all forms are simple mechanical resultants of the heredity from two parents.」と書き、注62 を付ける。論文の名も頁も挙げない。英訳の論文集（第 1 巻・1889）の目次から、二つの親からの遺伝の混ぜ合わせが変異の源だと論じる論文として、この第 V 論文を本文で確かめた（目次の §13「The source of individual variation lies in sexual reproduction」p.272、p.276 の「each of the former unites within itself the hereditary tendencies of two parents」）。第 V 論文の本文の全部（約 43 頁）・核の §12〜§16（約 12 頁）・本文と付録（約 78 頁）・第 2 巻（1892）の「Amphimixis」第 III 部（約 47 頁）の四つの案と、英訳か独語の原論文かを、pjdhiro にボタンで示し、「第 5 論文の本文全部」「英訳 1889」を選んだ（2026-11-25・Claude がすすめた案と同じ）。英訳を選んだのは、パースが読んだと見られる形で、¶21 の言い方もこの英訳に近いため。本文はネーゲリの説への反論（§2）と自然選択の擁護から始まり、パースが ¶21 で同じくネーゲリを挙げるのとも重なる。序文は本文の頭に置かれた論文の一部なので入れた。
+- 範囲を決めたわけ：パースは「進化的な愛」（1893）の ¶21 で、「Weismann, too, though he calls himself a Darwinian, holds that nothing is due to chance, but that all forms are simple mechanical resultants of the heredity from two parents.」と書き、注62 を付ける。論文の名も頁も挙げない。英訳の論文集（第 1 巻・1889）の目次から、二つの親からの遺伝の混ぜ合わせが変異の源だと論じる論文として、この第 V 論文を本文で確かめた（目次の §13「The source of individual variation lies in sexual reproduction」p.272、p.276 の「each of the former unites within itself the hereditary tendencies of two parents」）。第 V 論文の本文の全部（約 43 頁）・核の §12〜§16（約 12 頁）・本文と付録（約 78 頁）・第 2 巻（1892）の「Amphimixis」第 III 部（約 47 頁）の四つの案と、英訳か独語の原論文かを、pjdhiro にボタンで示し、「第 5 論文の本文全部」「英訳 1889」を選んだ（2026-11-25・Claude がすすめた案と同じ）。1889 年の英訳を使ったのは、パースの ¶21 の言い方と比べるため。本文はネーゲリの説への反論（§2）と自然選択の擁護から始まり、パースが ¶21 で同じくネーゲリを挙げるのとも重なる。序文は本文の頭に置かれた論文の一部なので入れた。
 - 原文：英訳の走査（[Internet Archive `essaysuponheredi00weisuoft`](https://archive.org/details/essaysuponheredi00weisuoft)。トロント大学の写し）から起こした（2026-11-25・#175）。頁と画像の対応は、葉の番号 n で p = n − 17（p.251＝`page/n268`〜p.297＝`page/n314`）。同じ英訳には Project Gutenberg の文字起こし（[#48132](https://www.gutenberg.org/ebooks/48132)・2015）があるが、それとは照らしていない。OCR の文字（`essaysuponheredi00weisuoft_djvu.txt`。崩れが多く、pp.251–254 は入っていない）を下敷きに、読む役（Claude のサブエージェント）六つが四十七頁を画像と一行ずつ照らして起こし訳の案を付け、照らす役六つが段ごとに照らした。
 - 直したのは次のとおり。頁の柱と折丁の印を外した。OCR の文字の誤りを直し、記号の付いた字（Nägeli・Häckel・仏語の引用の é・è・œ ほか）を画像で入れた。行末で切れた語をつないだ（もとからハイフンのある複合語 germ-plasm・cross-breeding・non-hereditary・well-adapted ほかは残した。頁をまたいで切れた語は `un- [p.259] known` の形）。小さな大文字の語は、ふつうの大文字小文字にした。引用符は誌面の形（‘ ’ “ ”）のまま。当時の綴り（develope・developes・resistent）は誌面のまま。
 - 誌面のまま置いたもの：p.286 の「merely accelerated’ assimilation」（開きの引用符が無い）。p.285 の一行目の行末は、走査で頁の角の折れにかかり、undergo と読んだ（訳注に書いた）。誤植と見たものはほかに無い。
@@ -422,13 +422,13 @@ V.
 
 > Hence the transformation of a species can only take place by the smallest steps, and must depend upon the accumulation of those differences which characterise individuals, or, as we call them, ‘individual differences.’ There is no doubt that these differences are always present, and thus, at first sight, it appears to be simply a matter of course that they will afford the material by means of which natural selection produces new forms of life. But the case is not so simple as it appeared to be until recently; that is if I am right in believing that in all animals and plants which are reproduced by true germs, only those characters which were potentially present in the germ of the parent can be transmitted to the succeeding generation.
 
-したがって、種の変形は最も小さな歩みでしか起こりえず、個体を特徴づける違い、すなわち私たちが「個体差」（‘individual differences’）と呼ぶものの積み重ねによらなければならない。これらの違いがいつもあることは疑いない。だから、一見したところ、それらが、自然選択が新しい生命の形をつくり出すための材料を与えるというのは、まったく当然のことのように見える。しかし事情は、つい最近までそう見えていたほど単純ではない。つまり、真の胚（true germs）によって殖えるすべての動物と植物において、親の胚（germ）のなかに潜在的にあった形質だけが次の世代に伝えられうる、と私が信じているのが正しければ、である。
+したがって、種の変形は最も小さな歩みでしか起こりえず、個体を特徴づける違い、すなわち私たちが「個体差」（‘individual differences’）と呼ぶものの積み重ねによらなければならない。これらの違いがいつもあることは疑いない。だから、一見したところ、それらが、自然選択が新しい生命の形をつくり出すための材料を与えるというのは、まったく当然のことのように見える。しかし事情は、つい最近までそう見えていたほど単純ではない。つまり、真の胚種（true germs）によって殖えるすべての動物と植物において、親の胚種（germ）のなかに潜在的にあった形質だけが次の世代に伝えられうる、と私が信じているのが正しければ、である。
 
 ### ¶42　p.266
 
 > I believe that heredity depends upon the fact that a small portion of the effective substance of the germ, the germ-plasm, remains unchanged during the development of the ovum into an organism, and that this part of the germ-plasm serves as a foundation from which the germ-cells of the new organism are produced[注6]. There is therefore continuity of the germ-plasm from one generation to another. One might represent the germ-plasm by the metaphor of a long creeping root-stock from which plants arise at intervals, these latter representing the individuals of successive generations.
 
-私は、遺伝が次の事実によると信じている。胚のはたらく物質、すなわち生殖質（germ-plasm）の小さな一部が、卵（ovum）が生物へと発生するあいだ変わらないままでおり、生殖質のこの部分が土台となって、そこから新しい生物の生殖細胞（germ-cells）がつくられる、という事実である[注6]。それゆえ、生殖質には、一つの世代から次の世代への連続性（continuity）がある。生殖質を、長く這う根茎（root-stock）のたとえで表すこともできよう。その根茎からは間をおいて植物が生じ、その植物が、続く世代の個体を表すのである。
+私は、遺伝が次の事実によると信じている。胚種のはたらく物質、すなわち生殖質（germ-plasm）の小さな一部が、卵（ovum）が生物へと発生するあいだ変わらないままでおり、生殖質のこの部分が土台となって、そこから新しい生物の生殖細胞（germ-cells）がつくられる、という事実である[注6]。それゆえ、生殖質には、一つの世代から次の世代への連続性（continuity）がある。生殖質を、長く這う根茎（root-stock）のたとえで表すこともできよう。その根茎からは間をおいて植物が生じ、その植物が、続く世代の個体を表すのである。
 
 ### ¶43　p.266–267
 
@@ -446,7 +446,7 @@ V.
 
 > The opposite view has, up to the present time, been maintained, and it has been assumed, as a matter of course, that acquired characters can be transmitted; furthermore, extremely complicated and artificial theories have been constructed in order to explain how it may be possible for changes produced by the action of external influences, in the course of a life-time, to be communicated to the germ and thus to become hereditary. But no single fact is known which really proves that acquired characters can be transmitted, for the ascertained facts which seem to point to the transmission of artificially produced diseases cannot be considered as a proof; and as long as such proof is wanting we have no right to make this supposition, unless compelled to do so by the impossibility of suggesting a mode in which the transformation of species can take place without its aid. (See Appendix IV, p. 310.)
 
-今日まで支持されてきたのは反対の見方であり、獲得形質（acquired character）は伝えられうると、当然のことのように仮定されてきた。そのうえ、生涯のあいだに外の影響のはたらきで生じた変化が、どのようにして胚（germ）に伝わり、そうして遺伝するようになりうるのかを説明するために、きわめて込み入った、作為的な理論が組み立てられてきた。しかし、獲得形質が伝えられうることを本当に証明する事実は、一つとして知られていない。人為的に起こされた病気が伝えられることを示すかに見える、確かめられた事実も、証明とはみなせないからである。そして、そうした証明が欠けているかぎり、この仮定を立てる権利は私たちにはない。ただし、それの助けなしに種の変形（transformation of species）が起こりうる仕方を示すことができず、やむなくそうする場合は別である。（付録 IV、p.310 を見よ。）
+今日まで支持されてきたのは反対の見方であり、獲得形質（acquired character）は伝えられうると、当然のことのように仮定されてきた。そのうえ、生涯のあいだに外の影響のはたらきで生じた変化が、どのようにして胚種（germ）に伝わり、そうして遺伝するようになりうるのかを説明するために、きわめて込み入った、作為的な理論が組み立てられてきた。しかし、獲得形質が伝えられうることを本当に証明する事実は、一つとして知られていない。人為的に起こされた病気が伝えられることを示すかに見える、確かめられた事実も、証明とはみなせないからである。そして、そうした証明が欠けているかぎり、この仮定を立てる権利は私たちにはない。ただし、それの助けなしに種の変形（transformation of species）が起こりうる仕方を示すことができず、やむなくそうする場合は別である。（付録 IV、p.310 を見よ。）
 
 ### ¶46　p.267
 
@@ -464,7 +464,7 @@ V.
 
 > The origin of individual variability has been hitherto represented somewhat as follows. The phenomena of heredity lead to the conclusion that each organism is capable of producing germs, from which, theoretically at least, exact copies of the parent may arise. In reality this is never the case, because each organism possesses the power of reacting on the different external influences with which it is brought into contact, a power without which it could neither develope nor exist. Each organism reacting in a different way must be to some extent changed. Favourable nutrition makes such an organism strong and large; unfavourable nutrition renders it small and weak, and what is true of the whole organism may also be said of its parts. Now it is obvious that even the children of the same mother meet with influences different in kind and degree, from the very beginning of their existence, so that they must necessarily become unlike, even if we suppose them to have been derived from absolutely identical germs, with precisely the same hereditary tendencies.
 
-個体の変異性の起源は、これまでおおよそ次のように描かれてきた。遺伝の現象からは、どの生物も胚（germ）を生み出すことができ、少なくとも理屈のうえでは、その胚から親の正確な写しが生じうる、という結論が導かれる。現実には決してそうならない。どの生物も、触れ合うさまざまな外の影響に応じて反応する力を持っており、その力なしには発生することも存在することもできないからである。それぞれ違った仕方で反応する生物は、いくらかは変わらざるをえない。好ましい栄養はそうした生物を強く大きくし、好ましくない栄養は小さく弱くする。そして、体全体について言えることは、その部分についても言える。さて、同じ母の子どもでさえ、その存在のまさに始まりから、種類も程度も違う影響に出会うことは明らかである。それゆえ、たとえまったく同一の胚から、寸分違わぬ遺伝の傾向を持って出てきたと仮定しても、子どもたちは必ず似ないものになる。
+個体の変異性の起源は、これまでおおよそ次のように描かれてきた。遺伝の現象からは、どの生物も胚種（germ）を生み出すことができ、少なくとも理屈のうえでは、その胚種から親の正確な写しが生じうる、という結論が導かれる。現実には決してそうならない。どの生物も、触れ合うさまざまな外の影響に応じて反応する力を持っており、その力なしには発生することも存在することもできないからである。それぞれ違った仕方で反応する生物は、いくらかは変わらざるをえない。好ましい栄養はそうした生物を強く大きくし、好ましくない栄養は小さく弱くする。そして、体全体について言えることは、その部分についても言える。さて、同じ母の子どもでさえ、その存在のまさに始まりから、種類も程度も違う影響に出会うことは明らかである。それゆえ、たとえまったく同一の胚種から、寸分違わぬ遺伝の傾向を持って出てきたと仮定しても、子どもたちは必ず似ないものになる。
 
 ### ¶49　p.268
 
@@ -488,7 +488,7 @@ V.
 
 > Similar experiments with identical results were made twenty years ago by Alexis Jordan[注9], who chiefly made use of *Draba verna* in his researches. These experiments furnish very strong proofs, because they were originally undertaken without the bias which may be given by a theory. Jordan only intended to decide experimentally whether the numerous forms of the plant, as it occurs wild in different habitats, are mere varieties or true species. He found that the different forms do not pass into one another, and [p.270] are in all cases re-transformed after they have been altered by cultivation in a soil different from that in which they usually grow, and he therefore assumed that they were true species. All these experiments therefore confirm the conclusion that external influences may alter the individual, but that the changes produced are not transmitted to the germs, and are never hereditary.
 
-同じような実験が、同じ結果とともに、二十年前にアレクシ・ジョルダン（Alexis Jordan）[注9]によって行われた。彼は研究に主としてドラバ・ウェルナ（*Draba verna*）を用いた。これらの実験は非常に強い証拠となる。もともと、理論が与えうる先入見なしに始められたものだからである。ジョルダンは、この植物がさまざまな生育地で野生のまま現れるときの数多くの形が、単なる変種（varieties）なのか、真の種（species）なのかを、実験で決めようとしただけであった。彼は、違う形どうしは互いに移り変わらないこと、そして、[p.270] ふだん育つのとは違う土で育てて変わったあとでも、どの場合にももとに戻ることを見いだし、それゆえ、それらは真の種であると考えた。したがって、これらの実験はどれも、外の影響は個体を変えうるが、生じた変化は胚（germs）に伝えられず、決して遺伝しない、という結論を裏づける。
+同じような実験が、同じ結果とともに、二十年前にアレクシ・ジョルダン（Alexis Jordan）[注9]によって行われた。彼は研究に主としてドラバ・ウェルナ（*Draba verna*）を用いた。これらの実験は非常に強い証拠となる。もともと、理論が与えうる先入見なしに始められたものだからである。ジョルダンは、この植物がさまざまな生育地で野生のまま現れるときの数多くの形が、単なる変種（varieties）なのか、真の種（species）なのかを、実験で決めようとしただけであった。彼は、違う形どうしは互いに移り変わらないこと、そして、[p.270] ふだん育つのとは違う土で育てて変わったあとでも、どの場合にももとに戻ることを見いだし、それゆえ、それらは真の種であると考えた。したがって、これらの実験はどれも、外の影響は個体を変えうるが、生じた変化は胚種（germs）に伝えられず、決して遺伝しない、という結論を裏づける。
 
 ### ¶53　p.270
 
@@ -548,7 +548,7 @@ V.
 
 > It is well known that this process consists in the coalescence of two distinct germ-cells, or perhaps only of their nuclei. These germ-cells contain the germ-substance, the germ-plasm, and this again, owing to its specific molecular structure, is the bearer of the hereditary tendencies of the organism from which the germ-cell has been derived. Thus in amphigonic reproduction two groups of hereditary tendencies are as it were combined. I regard this combination as the cause of hereditary individual characters, and I believe that the production of such characters is the true significance of amphigonic reproduction. The object of this process is to create those individual differences which form the material out of which natural selection produces new species.
 
-よく知られているように、この過程は、二つの別々の生殖細胞の、あるいはおそらくその核だけの、融合（coalescence）にある。これらの生殖細胞は胚の物質（germ-substance）、すなわち生殖質を含んでおり、生殖質はさらに、それに特有の（specific）分子の構造によって、その生殖細胞が出てきた生物の遺伝の傾向の担い手となっている。こうして両性生殖では、遺伝の傾向の二つの群が、いわば組み合わされる。私はこの組み合わせを遺伝する個体の形質の原因とみなし、そうした形質を生み出すことこそが両性生殖の真の意味（significance）であると信じる。この過程の目的は、自然選択が新しい種をつくりだすための材料となる、個体差をつくりだすことにある。
+よく知られているように、この過程は、二つの別々の生殖細胞の、あるいはおそらくその核だけの、融合（coalescence）にある。これらの生殖細胞は胚種の物質（germ-substance）、すなわち生殖質を含んでおり、生殖質はさらに、それに特有の（specific）分子の構造によって、その生殖細胞が出てきた生物の遺伝の傾向の担い手となっている。こうして両性生殖では、遺伝の傾向の二つの群が、いわば組み合わされる。私はこの組み合わせを遺伝する個体の形質の原因とみなし、そうした形質を生み出すことこそが両性生殖の真の意味（significance）であると信じる。この過程の目的は、自然選択が新しい種をつくりだすための材料となる、個体差をつくりだすことにある。
 
 訳注：「specific molecular structure」の specific は「特有の」と訳したが、「その種に固有の」とも読める。
 
@@ -568,7 +568,7 @@ V.
 
 > Although the individuals of such a species might be actually different, they would be potentially identical: in the mature state they might differ, but they must have been identical in origin. The germs of all of them must contain exactly the same hereditary tendencies, and if it were possible for their development to take place under exactly the same conditions, identical individuals would be produced.
 
-そうした種の個体は、現実には（actually）違っていることがありうるとしても、潜在的には（potentially）同一であろう。成熟した状態では違っていることがありうるが、起源においては同一であったにちがいない。そのすべての胚（germs）は、まったく同じ遺伝の傾向を含んでいるにちがいなく、もしその発生がまったく同じ条件のもとで起こることができたなら、同一の個体が生み出されるであろう。
+そうした種の個体は、現実には（actually）違っていることがありうるとしても、潜在的には（potentially）同一であろう。成熟した状態では違っていることがありうるが、起源においては同一であったにちがいない。そのすべての胚種（germs）は、まったく同じ遺伝の傾向を含んでいるにちがいなく、もしその発生がまったく同じ条件のもとで起こることができたなら、同一の個体が生み出されるであろう。
 
 ### ¶66　p.273
 
@@ -624,7 +624,7 @@ V.
 
 > We do not know the number of generations over which the specific hereditary tendencies of the first generation can make themselves felt. Many facts seem to indicate however that the number is large, and it is at all events greater than six. When we remember that, in the tenth generation, a single germ contains 1024 different germ-plasms, with their inherent hereditary tendencies, it is quite clear that continued sexual reproduction can never lead to the re-appearance of exactly the same combination, but that new ones must always arise.
 
-第一世代に特有の遺伝の傾向が、何世代にわたって現れうるのか、その数を私たちは知らない。しかし多くの事実は、その数が大きいことを示しているように見え、いずれにしても六よりは大きい。第十世代では、一つの胚（germ）が、それぞれに固有の遺伝の傾向を持つ 1024 の異なる生殖質を含むことを思い起こせば、有性生殖を続けても、まったく同じ組み合わせが再び現れることは決してなく、常に新しい組み合わせが生じるはずであることは、まったく明らかである。
+第一世代に特有の遺伝の傾向が、何世代にわたって現れうるのか、その数を私たちは知らない。しかし多くの事実は、その数が大きいことを示しているように見え、いずれにしても六よりは大きい。第十世代では、一つの胚種（germ）が、それぞれに固有の遺伝の傾向を持つ 1024 の異なる生殖質を含むことを思い起こせば、有性生殖を続けても、まったく同じ組み合わせが再び現れることは決してなく、常に新しい組み合わせが生じるはずであることは、まったく明らかである。
 
 ### ¶75　p.276
 
@@ -738,7 +738,7 @@ V.
 
 > Edouard van Beneden expresses this idea in the following words:—‘Il semble que la faculté que possèdent les cellules, de se multiplier par division soit limitée: il arrive un moment où elles ne sont plus capables de se diviser ultérieurement, à moins qu’elles ne subissent le phénomène du rajeunissement par le fait de la fécondation. [p.283] Chez les animaux et les plantes les seules cellules capables d’être rajeunies sont les œufs; les seules capables de rajeunir sont les spermatocytes. Toutes les autres parties de l’individu sont vouées à la mort. La fécondation est la condition de la continuité de la vie. Par elle le générateur échappe à la mort’ (l. c., p. 405). Victor Hensen thinks it possible that the germ and its products are prevented from dying by means of normal fertilization: he says that the law which states that every egg must be fertilized, was formulated before the discovery of parthenogenesis and cannot now be maintained, but that we are nevertheless compelled to assume that even the most completely parthenogenetic species requires fertilization after many generations (l. c., p. 236).
 
-エドゥアール・ヴァン・ベネーデンは、この考えを次のような言葉で表している。「細胞が持つ、分裂によって殖える能力は限られているように見える。細胞がそれ以上分裂することができなくなる時が来る。受精（fécondation）という出来事によって若返り（rajeunissement）の現象を受けないかぎりは。[p.283] 動物と植物において、若返らされうる唯一の細胞は卵であり、若返らせうる唯一の細胞は雄の生殖細胞（spermatocytes）である。個体の他のすべての部分は死を運命づけられている。受精は生命の連続の条件である。受精によって、産みだす者は死を免れる」（前掲書、p.405）。ヴィクトル・ヘンゼンは、胚（germ）とその産物が、ふつうの受精によって死なずにすむ、ということはありうると考えている。彼は、すべての卵は受精しなければならないとする法則は、単為生殖（parthenogenesis）の発見以前に立てられたもので、今では維持できないと言う。しかし、それでもなお私たちは、最も完全に単為生殖の種でさえ、多くの世代ののちには受精を必要とすると仮定せざるをえない、とも言う（前掲書、p.236）。
+エドゥアール・ヴァン・ベネーデンは、この考えを次のような言葉で表している。「細胞が持つ、分裂によって殖える能力は限られているように見える。細胞がそれ以上分裂することができなくなる時が来る。受精（fécondation）という出来事によって若返り（rajeunissement）の現象を受けないかぎりは。[p.283] 動物と植物において、若返らされうる唯一の細胞は卵であり、若返らせうる唯一の細胞は雄の生殖細胞（spermatocytes）である。個体の他のすべての部分は死を運命づけられている。受精は生命の連続の条件である。受精によって、産みだす者は死を免れる」（前掲書、p.405）。ヴィクトル・ヘンゼンは、胚種（germ）とその産物が、ふつうの受精によって死なずにすむ、ということはありうると考えている。彼は、すべての卵は受精しなければならないとする法則は、単為生殖（parthenogenesis）の発見以前に立てられたもので、今では維持できないと言う。しかし、それでもなお私たちは、最も完全に単為生殖の種でさえ、多くの世代ののちには受精を必要とすると仮定せざるをえない、とも言う（前掲書、p.236）。
 
 訳注：引用の中のフランス語は、ヴァン・ベネーデンの原文のまま英訳に置かれている。「l. c.」は loco citato（前掲書）。spermatocytes は、今の用語では精子になる前の段階の細胞（精母細胞）を指すが、ここでは受精によって卵を若返らせる雄の側の細胞を指すので、「雄の生殖細胞」とした。
 
