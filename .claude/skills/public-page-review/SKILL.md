@@ -186,6 +186,7 @@ description: 公開ページ（読み物・四つの入口・wiki・cs/as/ks の
 - [ ] 章の頭の部品を外した・並べ替えたら、375px で目次から各章へ跳び、章題が右上の Menu の下に入らない（2026-11-30・HOME の英字のラベルを外したら、章題が上がって Menu に隠れた。`scroll-margin-top` で下げた）
 - [ ] cs・as・ks の上の帯に部品を足したら、320px で帯が一段のまま（高さ 53px）かを測る。題の欄が縮まないと、足した部品と三本線が二段目に折れる。as の帯は明るいので、字の色を帯の変数（`--as-topbar-link-color` ほか）から取る（2026-12-14・Menu の隣の Claude に質問する。320px の ks で二段になり、as では白い字が明るい帯に消えていた）
 - [ ] 全ページに出る窓（Menu の隣の Claude に質問する）を直したら、wiki でも Esc で閉じるかを見る。Quartz は document で Esc を止めるので、`<dialog>` の既定では閉じない（2026-12-14）
+- [ ] 日本語で作った部品（表・つまみ・升）を英語のページにも置いたら、375px と全画面で、英語の長い語（Overcompensation・Perfectionist など）が升や見出しからはみ出さず、字の途中で割れていない。`overflow-wrap: anywhere` だけでは「Perfectioni/st」と割れるので、長い語にはデータの側でソフトハイフン（U+00AD）を入れる。各升の `scrollWidth` が `clientWidth` を超えないかを測る（2026-12-14・81 升の表の英語版）
 - [ ] コンソールにエラーが無い
 - [ ] ks・as のトップは `pd/src/page-check.js` を回す（`docs/TESTING.md`）
 
