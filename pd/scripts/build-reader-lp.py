@@ -1024,6 +1024,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 人材管理を O*NET の定義の四つの働きに分け、このサイトのページを当てた案内（2026-12-14）
+        ROOT / "knowledge/research/talent-management/READER-talent-management.md",
+        ROOT / "scripts/reader-talent-management-template.html",
+        ROOT / "reader/talent-management.html",
+        "flow",
+    ),
+    (
         # このサイトを外の物差しで測った結果の並び（docs/RELEASE-STAGES.md の公開の顔・pjdhiro 2026-11-26）
         ROOT / "knowledge/research/site-evaluation/READER-site-evaluation.md",
         ROOT / "scripts/reader-site-evaluation-template.html",
