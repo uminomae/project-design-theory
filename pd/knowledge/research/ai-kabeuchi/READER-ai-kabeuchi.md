@@ -3,7 +3,7 @@
 <!--分類「AI 協働のやり方」の単発の記事。検索の語（ai 壁打ち）の枠の中で、調べること・知ることに使う向きを狙う。題の頭は使い道（調査に使う）、そのあとに群盲象を評す（概念の語はボタンで pjdhiro が選び、題の形も pjdhiro が示した・2026-12-14）。repo にあるものと、そこで引いた出典だけから組む（stance.md 2-7・2026-12-13）。新しいやり方を足さない。因子分析は洞察のたとえで、計算をしたと読ませない（stance.md 1-1・2026-12-14）-->
 
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>AI の答えは、一つずつ確かめきれません。それでも調べものに使えるのはなぜか。このサイトを作ってきた pjdhiro のやり方から、AI 壁打ちを調べることに使う一例を切り取りました。</p>
+<p>AI の答えは、一つずつ確かめきれません。それでも調べものに使えるのはなぜか。このサイトを作ってきた pjdhiro のやり方から、AI 壁打ちを調べることに使う一例を切り取りました。AI に 100% の正解を求めたくなるときの、受け止め方も添えています。</p>
 <p>芯は、群盲象を評す（目の見えない人たちが象の別々の所を触り、それぞれ違うものだと言った、というたとえ）の構えです。AI の答えも論も、一つずつは一面でも、重ねると、どの面にも直には書かれていない形が見えてきます。</p>
 </div>
 
@@ -47,6 +47,40 @@ AI の答えを一つずつ確かめきれないとき、AI 壁打ちを、調�
 pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が調べて答えます。そのやりとりを、対話のようにくり返して進めています（「[AI協働の進め方](ai-collab.html)」）。
 
 </details>
+
+## AI に、100% の正解を求めるとき
+
+<!--OPEN-->
+
+<a id="kb-hundred"></a>AI に問いを投げると、すぐに整った答えが返ってきます。その答えを、そのまま正解として受け取ってよいのでしょうか。
+
+### AI は、分からないときにも、もっともらしく答えることがある
+
+<a id="kb-plausible"></a>AI を作っている会社も、AI が間違えることをヘルプに書いています。Anthropic のヘルプは、Claude が、正しく見えても大きく間違ったことを書く場合がある、と書いています。Claude を唯一の情報源として頼らないように、とも書いています。OpenAI のヘルプは、ChatGPT が、間違っているときにも自信ありげに聞こえることがある、と書いています。自信があることは、信頼できることの印にならない、とも書いています。
+
+なぜ間違えるのか。OpenAI などの研究者の論文（Kalai ほか 2025）は、言語モデルを、試験の難しい問題に向かう学生にたとえています。分からないときに「分かりません」と言うより、もっともらしい答えで当て推量をしたほうが、学習と評価の仕組みのうえで点が高くなる、という論です。外れた当て推量は、自信ありげで具体的になりやすい、とも書いています。
+
+同じ論文は、もっともらしい誤りを出さない AI なら、簡単に作れる、とも書いています。決まった問いにだけ答え、ほかには「分かりません」と返す AI です。
+
+### すっきりしても、問題が解けたとは限らない
+
+<a id="kb-closure"></a>答えが分からないままでいるのは、落ち着かないものです。心理学では、問題にはっきりした答えを求め、曖昧さを嫌う欲求を、認知的完結欲求と呼びます（鈴木・桜井 2003）。
+
+この欲求には、二つの向きがあると説明されています（Roets と Van Hiel 2011）。答えを早くつかみたい向きと、一度つかんだ答えを持ち続けたい向きです。どちらも、答えの無い落ち着かなさを避ける働きとされます。強さには人ごとの違いがあり、時間に追われる場面などでは、一時的に強まることもあります。
+
+AI を使った学びの研究に、この話と重なる結果があります。Bastani ほか 2025 は、トルコの高校生約 1,000 人の数学の練習に、AI を使わせました。普通の AI で練習した生徒は、答えを聞いて写す使い方をよくしていました。練習の点は上がりましたが、AI を外した試験では、AI を使わなかった生徒より 17% 低くなりました。それでも、生徒たちは、点が下がったとも、学びが減ったとも感じていませんでした。答えを出さないように作った家庭教師の AI では、この下がりはほぼ消えています（ほかの研究と並べた表は「[昔から積もった理解負債は、AI で清算されるのか](comprehension-debt.html#cd-ai-evidence)」）。
+
+この段は Claude の読みです。自信ありげで具体的な答えは、問題が解ける前に、答えを早くつかみたい気持ちを満たしてしまうことがあるのではないか。すっきりしたことを、解けたことと取り違えると、外れた所を確かめる手前で止まってしまうかもしれません。
+
+AI の答えを確かめないまま受け取ってしまう傾向は、概念ページ「[認知の降伏とは](cognitive-surrender.html)」（工事中）でも見ています。
+
+### AI が間違うことを、どう受け止めるか
+
+<a id="kb-accept"></a>では、AI が間違うことを、どう受け止めればよいのか。pjdhiro は、次のように見ています。
+
+<strong>pjdhiro の見方：</strong>私は、AI が間違うことは諦めていて、それを利用する方法を考えている。それは人間同士でも、インターネットや SNS の時代と変わらない。<!--出どころ:decisions 2026-12-14-->
+
+人に聞いた答えも、インターネットや SNS で読んだ答えも、外れることがあります。このページは、AI の答えも、それらと同じく、象の一面として受け取ります。一つの答えで決めず、いくつもの面を重ねて、外れた所を見分けていきます。重ね方は次の章で、外れた所の扱い方は「[外れた所を、どう扱うか](#kb-miss)」で見ます。
 
 ## どの論も、象の一面として並べる
 
@@ -228,6 +262,7 @@ LLM の言葉で言うと、人の判断を正解とした評価セット（eval
 
 - 答えには、確かめられるように出典と原典へのリンクを付けます
 - 原典に根拠の無い枠組みや名前を、作って足しません
+- 確かめられないことは、確かめられないと書きます。自信ありげな当て推量で埋めません
 
 ### 本人の言葉と、AI の説明を分ける
 
@@ -272,6 +307,12 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <details><summary>出典</summary>
 
+- Anthropic. Claude is providing incorrect or misleading responses. What's going on? Claude ヘルプセンター（[英語の本文](https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on)・[日本語の本文](https://support.claude.com/ja/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on)。2026-12-14 に本文を確認。「Claude can write things that might look correct but are very mistaken」「Users should not rely on Claude as a singular source of truth」）
+- OpenAI. Does ChatGPT tell the truth? OpenAI Help Center（[本文](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth)。2026-12-14 に本文を確認。「Sometimes, it might sound confident—even when it’s wrong」「Confidence isn’t reliability」）
+- Kalai, A. T., Nachum, O., Vempala, S. S., & Zhang, E. (2025). Why Language Models Hallucinate. [arXiv:2509.04664](https://arxiv.org/abs/2509.04664)（第 1 版で本文を確認。要旨の「Like students facing hard exam questions, large language models sometimes guess when uncertain, producing plausible yet incorrect statements instead of admitting uncertainty」、p.4 の「Bluffs are often overconfident and specific」、p.8 の「a non-hallucinating model could be easily created, using a question-answer database and a calculator, which answers a fixed set of questions … and otherwise outputs IDK」）
+- 鈴木公基・桜井茂男 (2003). 認知的完結欲求尺度の作成と信頼性・妥当性の検討. 心理学研究, 74(3), 270–275（[DOI](https://doi.org/10.4992/jjpsy.74.270)・[J-STAGE の全文](https://www.jstage.jst.go.jp/article/jjpsy1926/74/3/74_3_270/_pdf)。p.270 の定義「問題に対して確固たる答を求め，曖昧さを嫌う欲求」）
+- Roets, A., & Van Hiel, A. (2011). Item selection and validation of a brief, 15-item version of the Need for Closure Scale. Personality and Individual Differences, 50(1), 90–94（[DOI](https://doi.org/10.1016/j.paid.2010.09.004)。ゲント大学の機関リポジトリに置かれた著者稿の [Wayback Machine の写し](https://web.archive.org/web/20170922094220/https://biblio.ugent.be/publication/1255265/file/6753166.pdf)で本文を確認。p.4 の「the urgency tendency refers to the inclination to ‘seize’ on closure quickly whereas the permanence tendency refers to the desire to maintain or ‘freeze’ on closure. Both tendencies serve to avoid the aversive lack of closure」「NFC may be temporarily increased by situational manipulations (e.g., noise or time pressure)」）
+- Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122（[DOI](https://doi.org/10.1073/pnas.2422633122)・[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/)で本文を確認。「students often use GPT Base as a “crutch” by asking for and copying solutions」「students actually perform worse than those who never had access (17% reduction in grades for GPT Base)」「they did not perceive that they performed worse or learned less」）
 - Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（[DOI](https://doi.org/10.51094/jxiv.5731)。頁と照合は「[Vibe to Code と並べて見る、pjdhiro のやり方](vibe-to-code.html#vc-paper)」）
 
 </details>
