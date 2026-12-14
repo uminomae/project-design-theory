@@ -816,6 +816,15 @@ Of the examples on the enfolding side, pjdhiro says this about what not-knowing 
 
 🚧 Under construction: the theories of Hayao Kawai and the Jungians will be written after reading and checking the full text of the sources.
 
+A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you, by layering the side that observes one's own mind as an object with the side that merges with the other person, is gathered in "A Method for Analyzing the Current State of the Mind".
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+</a>
+</div>
+
 <details><summary>Sources</summary>
 
 <!--REF:Psychology-->
@@ -2147,6 +2156,15 @@ Sources: Whitehead (1925) *[Science and the Modern World](https://www.gutenberg.
 
 </details>
 
+A case of pjdhiro's way of layering several ways of seeing when analyzing the present state of a person's mind is gathered in "A Method for Analyzing the Current State of the Mind".
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+</a>
+</div>
+
 ### <span class="toc-sec"></span>What else changes?
 
 <details><summary>More — others: understanding the conditions of application</summary>
@@ -2533,6 +2551,17 @@ Then what about what one takes as value when deciding? pjdhiro sees the characte
 Finance and accounting are tools that measure value with the yardstick of money. What deciding by the yardstick of money alone can break was seen in Part 7, in "[Profit and the long-term question](business-words-en.html#ldd-profit)". In the public post "[A 60/40 portfolio for life](https://uminomae.github.io/pjdhiro/20250429AlternativeInvestment/)" (in Japanese), pjdhiro also writes that "for-profit and non-profit are difficult", and sees hints of the right answer in an uncorrelated direction, like an imaginary axis.
 
 🚧 Under construction: cases and images that support this fourth situation will be added. What this view brings in each situation, and how it differs from the effective situations lined up in the Part 1 table, will also be written.
+
+### In communication
+
+<a id="ldd-communication"></a>As for communication, pjdhiro sees the way of seeing the present state of one's own mind or of the person in front of you as Love-driven communication. A case of it is gathered in "A Method for Analyzing the Current State of the Mind".<!--出どころ:付箋 i20261212040447hpy-->
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. A case of pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+</a>
+</div>
 
 ### Overlap with the skills needed from now on
 
