@@ -58,7 +58,7 @@ Sources: Born (1954) Nobel lecture "The statistical interpretation of quantum me
 
 They can be borrowed because there is one estimate beneath them.
 
-<strong>pjdhiro's estimate (translated by Claude):</strong>Abstractly, and essentially, my estimate is: don't the wave motion that makes up matter and love in the broad sense follow the same laws of physics? To give an analogy, the wave motion of gravity and elementary particles may be happening in the human body too, and so on. It's a fantasy, though.
+<strong>pjdhiro's estimate (translated by Claude):</strong> Abstractly, and essentially, my estimate is: don't the wave motion that makes up matter and love in the broad sense follow the same laws of physics? To give an analogy, the wave motion of gravity and elementary particles may be happening in the human body too, and so on. It's a fantasy, though.
 
 What pjdhiro is thinking is that something quantum-theoretical may be happening in the neurotransmitters transmitted to the brain's nerves and in the processing of signals that follows. The mind, as an apparatus of interpretation, perceives that as love and emotion. The estimate is that human cognition and interpretation may be made that way.
 
