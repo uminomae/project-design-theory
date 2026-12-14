@@ -820,6 +820,15 @@ pjdhiro は、守りをゆるめる、包み込むようなことの例として
 
 🚧 工事中：河合隼雄・ユング派の論は、原典の本文を読んで確かめてから書きます。
 
+自分の心を対象として観る側と、相手に溶け込む側を重ねて、自分や目の前の人の心のいまを見る pjdhiro のやり方の事例は、「心の現状分析手法」にまとめています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、pjdhiro のやり方の事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+</a>
+</div>
+
 <details><summary>出典</summary>
 
 <!--REF:心理学-->
@@ -1685,6 +1694,15 @@ pjdhiro は、入力を整えることの効き目を、軽く考えても二種
 
 </details>
 
+人の心のいまを分析するときに、いくつもの見方を重ねて使う pjdhiro のやり方の事例は、「心の現状分析手法」にまとめています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、pjdhiro のやり方の事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+</a>
+</div>
+
 ### <span class="toc-sec"></span>ほかに、何が変わるのか
 
 <details><summary>詳しく — ほかに：適用条件がわかる</summary>
@@ -2069,6 +2087,17 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 ファイナンスと会計は、お金の物差しで価値を測る道具です。お金の物差しだけで決めたときに何を壊しうるかは、第七部の「[利益と、長期の問い](business-words.html#ldd-profit)」で見ました。pjdhiro は公開の投稿「[人生の60/40ポートフォリオ](https://uminomae.github.io/pjdhiro/20250429AlternativeInvestment/)」でも、「営利と非営利は難しい」と書き、虚軸のような無相関の方向に正解のヒントがある、と見ています。
 
 🚧 工事中：この四つめの場面を支える事例やたとえは、これから補います。それぞれの場面で、この見方が何をもたらすかと、第一部の表が並べた効果的な状況との違いも、これから書きます。
+
+### コミュニケーションの場面で
+
+<a id="ldd-communication"></a>コミュニケーションの場面について、pjdhiro は、自分や目の前の人の心のいまを見るやり方を、Love駆動のコミュニケーションと見ています。その事例は「心の現状分析手法」にまとめています。<!--出どころ:付箋 i20261212040447hpy-->
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、pjdhiro のやり方の事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+</a>
+</div>
 
 ### これから求められるスキル（世界経済フォーラム）との重なり
 
