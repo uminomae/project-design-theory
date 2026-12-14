@@ -1,0 +1,246 @@
+"""ページの台帳（docs/page-ledger.md）を作る。SEO を済ませた記録（docs/page-ledger-seo.tsv）を足す。
+
+台帳は、公開のページごとに、今の版・main に出ている版・公開の状態・検索に出すか・
+AI のレビューと pjdhiro のしっくり感をどの版で受けたか・SEO を済ませた日と版を、一つの表に並べる（2026-12-14）。
+
+材料（台帳はここから作るだけで、手で直さない）：
+- 版：pd/scripts/reader_version.py（正本とひな形に触れた commit の数）
+- レビュー・しっくり感：pd/content/reviews.json（pd/scripts/review_log.py で足す）
+- 公開の状態・検索：生成したページの「状態：」の行と robots の noindex
+- main の版：origin/main の同じページ（手元の origin/main。fetch していなければ古い）
+- SEO を済ませた記録：docs/page-ledger-seo.tsv（このスクリプトの seo で足す。手で書き足してもよい）
+
+使い方：
+  python3 scripts/page-ledger.py                       台帳を作り直す
+  python3 scripts/page-ledger.py seo <ページ> [--date YYYY-MM-DD] [--note 文]
+                                                       SEO を済ませた記録を足して、台帳を作り直す
+      <ページ> は repo の根からの道（pd/reader/love-driven-dev.html）か、読み物のファイル名（love-driven-dev.html）
+"""
+from __future__ import annotations
+
+import argparse
+import re
+import subprocess
+import sys
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PD = ROOT / "pd"
+OUT = ROOT / "docs/page-ledger.md"
+SEO = ROOT / "docs/page-ledger-seo.tsv"
+SEO_HEAD = "# SEO を済ませた記録。列：ページ（repo の根からの道）・日付・版（英語版と入口は -）・commit・メモ。新しい行を下に足す（scripts/page-ledger.py seo）\n"
+
+sys.path.insert(0, str(PD / "scripts"))
+import reader_version  # noqa: E402
+import review_log  # noqa: E402
+
+# 読み物のほかに台帳に載せる入口
+ENTRANCES = [
+    ("pd/index.html", "HOME"),
+    ("cs/index.html", "創造とは"),
+    ("ks/index.html", "欠損駆動思考"),
+    ("as/index.html", "意識とは"),
+]
+
+
+def git(*args: str) -> str:
+    r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
+    return r.stdout.strip() if r.returncode == 0 else ""
+
+
+def rel(p: Path) -> str:
+    return p.resolve().relative_to(ROOT).as_posix()
+
+
+def read_seo() -> list[list[str]]:
+    if not SEO.exists():
+        return []
+    rows = []
+    for line in SEO.read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#"):
+            rows.append((line.split("\t") + [""] * 5)[:5])
+    return rows
+
+
+def last_seo(rows: list[list[str]]) -> dict[str, list[str]]:
+    out: dict[str, list[str]] = {}
+    for r in rows:
+        out[r[0]] = r  # 後ろの行が新しい
+    return out
+
+
+def page_facts(text: str) -> tuple[str, str, bool]:
+    """題・状態・検索に出すか。"""
+    m = re.search(r"<title>([^<]*)</title>", text)
+    title = re.sub(r"\s*\|\s*[^|]*$", "", m.group(1)).strip() if m else ""
+    m = re.search(r"(?:状態：|Status: )(?:🚧\s*)?<b>([^<]*)</b>", text)
+    status = m.group(1) if m else "-"
+    noindex = re.search(r'<meta name="robots" content="[^"]*noindex', text) is not None
+    return title, status, not noindex
+
+
+def main_text(path: str) -> str | None:
+    r = subprocess.run(["git", "show", f"origin/main:{path}"], cwd=ROOT, capture_output=True, text=True)
+    return r.stdout if r.returncode == 0 else None
+
+
+def ver_of(text: str | None) -> str | None:
+    if text is None:
+        return None
+    m = re.search(r'data-reader-version="([^"]*)"', text)
+    return m.group(1) if m else None
+
+
+def review_cell(name: str, entries: list[dict], kind: str, now: int) -> str:
+    e = review_log._latest(entries, kind)
+    if not e:
+        return "-"
+    vname = e.get("reviewed_page", name)
+    if kind == "ai-diff":
+        v = f'{e["base_version"]}→{e["version"]}'
+    else:
+        v = e["version"]
+    cell = f'{v}・{e["date"][5:]}'
+    if vname == name:
+        ahead = now - reader_version.steps(name, e["commit"])
+        if ahead > 0:
+            cell += f"（+{ahead}）"
+    else:
+        cell += f"（{vname} として）"
+    return cell
+
+
+def seo_cell(r: list[str] | None, now: int | None, name: str | None) -> str:
+    if not r:
+        return "-"
+    cell = r[1][5:]
+    if r[2] and r[2] != "-":
+        cell += f"・{r[2]}"
+        if now is not None and name and r[3]:
+            try:
+                ahead = now - reader_version.steps(name, r[3])
+                if ahead > 0:
+                    cell += f"（+{ahead}）"
+            except subprocess.CalledProcessError:
+                pass
+    return cell
+
+
+def build() -> str:
+    reviews = review_log.load()["pages"]
+    seo = last_seo(read_seo())
+    pages = reader_version._all()  # 日本語版：名前 → (正本, ひな形, 生成物)
+    lines = [
+        "# ページの台帳",
+        "",
+        "<!-- 生成物。手で直さない。python3 scripts/page-ledger.py で作り直す。commit のたびには作り直さない（版と main は動き続ける）ので、見る前・SEO やレビューを記録したとき・セッションの終わりに作り直す。merge で食い違ったら、作り直して取る -->",
+        "",
+        f"作った日：{date.today().isoformat()}（main は、そのときの手元の origin/main）。",
+        "",
+        "公開のページごとに、版・main に出ている版・状態・検索・レビュー・しっくり感・SEO を一つに並べる（2026-12-14）。",
+        "",
+        "- 版：ver. 1.xxx（`pd/scripts/reader_version.py`。正本とひな形に触れた commit で 0.001）。英語版は数えない。",
+        "- main：origin/main に出ている版。= は今の版と同じ、- は main に無い（手元の origin/main で見る）。",
+        "- 状態：ページの頭の「状態：」（工事中・随時更新中（ベータ版）ほか）。検索：○ 出す／× noindex。",
+        "- AI 全体・AI 差分・しっくり感：いちばん新しいものの版と日付（`pd/content/reviews.json`）。（+N）は、そのあと N 版進んだ。",
+        "- SEO：検索の入口として整え終えた日と版（`docs/page-ledger-seo.tsv`。`python3 scripts/page-ledger.py seo <ページ>` で足す）。物差しは `docs/seo-pages.md`。",
+        "- しっくり感を待っているページの一覧は、手で書く `docs/page-ledger-shikkuri.md`（優先の高・低と、見てほしいところ）。",
+        "- 作り直すとき：Astra（ChatGPT）のレビューを記録したとき・pjdhiro のしっくり感を確かめたとき・SEO を済ませたときは、同じ commit で必ず作り直す。ほかに、見る前とセッションの終わり。",
+        "",
+        "## 入口",
+        "",
+        "| ページ | 状態 | 検索 | main | SEO |",
+        "|---|---|---|---|---|",
+    ]
+    for path, label in ENTRANCES:
+        p = ROOT / path
+        if not p.exists():
+            continue
+        text = p.read_text(encoding="utf-8")
+        _t, status, search = page_facts(text)
+        mt = main_text(path)
+        same = "-" if mt is None else ("=" if mt == text else "≠")
+        lines.append(f"| {label} `{path}` | {status} | {'○' if search else '×'} | {same} | {seo_cell(seo.get(path), None, None)} |")
+
+    def section(title: str, names: list[str]) -> None:
+        lines.extend(["", f"## {title}", "",
+                      "| ページ | 題 | 版 | main | 状態 | 検索 | AI 全体 | AI 差分 | しっくり感 | SEO |",
+                      "|---|---|---|---|---|---|---|---|---|---|"])
+        for name in names:
+            _src, _tpl, out = pages[name]
+            text = out.read_text(encoding="utf-8")
+            title, status, search = page_facts(text)
+            now = reader_version.steps(name)
+            v = reader_version.fmt(now)
+            mv = ver_of(main_text(rel(out)))
+            mcell = "-" if mv is None else ("=" if mv == v else mv)
+            ents = reviews.get(name, [])
+            lines.append(
+                f"| `{name}` | {title} | {v} | {mcell} | {status} | {'○' if search else '×'} | "
+                f"{review_cell(name, ents, 'ai', now)} | {review_cell(name, ents, 'ai-diff', now)} | "
+                f"{review_cell(name, ents, 'shikkuri', now)} | {seo_cell(seo.get(rel(out)), now, name)} |"
+            )
+
+    reader = sorted(n for n in pages if pages[n][2].parent.name == "reader")
+    trans = sorted(n for n in pages if pages[n][2].parent.name != "reader")
+    # 検索に出すページを先に
+    def searched(n: str) -> bool:
+        return page_facts(pages[n][2].read_text(encoding="utf-8"))[2]
+    section("読み物（検索に出す）", [n for n in reader if searched(n)])
+    section("読み物（noindex）", [n for n in reader if not searched(n)])
+    section("原典の訳", trans)
+
+    # 英語版
+    lines.extend(["", "## 英語版", "", "版は数えない（訳した日本語版の版はページに手で書く）。main：= 同じ・≠ 違う・- 無い。", "",
+                  "| ページ | 題 | main | 状態 | 検索 | SEO |", "|---|---|---|---|---|---|"])
+    for out in sorted((PD / "reader").glob("*-en.html")) + sorted((PD / "translations").glob("*-en.html")):
+        path = rel(out)
+        text = out.read_text(encoding="utf-8")
+        title, status, search = page_facts(text)
+        mt = main_text(path)
+        same = "-" if mt is None else ("=" if mt == text else "≠")
+        lines.append(f"| `{out.name}` | {title} | {same} | {status} | {'○' if search else '×'} | {seo_cell(seo.get(path), None, None)} |")
+    return "\n".join(lines) + "\n"
+
+
+def resolve(page: str) -> str:
+    p = ROOT / page
+    if p.exists():
+        return rel(p)
+    for d in ("pd/reader", "pd/translations"):
+        if (ROOT / d / page).exists():
+            return f"{d}/{page}"
+    sys.exit(f"ERROR: {page} が見つからない")
+
+
+def add_seo(page: str, day: str, note: str) -> None:
+    path = resolve(page)
+    name = Path(path).name
+    ver = reader_version.version(name) if name in reader_version.pages() else "-"
+    commit = git("rev-parse", "HEAD")
+    if not SEO.exists():
+        SEO.write_text(SEO_HEAD, encoding="utf-8")
+    with SEO.open("a", encoding="utf-8") as f:
+        f.write("\t".join([path, day, ver, commit, note]) + "\n")
+    print(f"足した：{path}\t{day}\t{ver}")
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd", nargs="?", choices=["seo"])
+    ap.add_argument("page", nargs="?")
+    ap.add_argument("--date", default=date.today().isoformat())
+    ap.add_argument("--note", default="")
+    a = ap.parse_args()
+    if a.cmd == "seo":
+        if not a.page:
+            sys.exit("ページを書く")
+        add_seo(a.page, a.date, a.note)
+    text = build()
+    OUT.write_text(text, encoding="utf-8")
+    print(f"作った：{rel(OUT)}")
+
+
+if __name__ == "__main__":
+    main()

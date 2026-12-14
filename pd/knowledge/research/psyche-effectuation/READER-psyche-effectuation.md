@@ -7,6 +7,14 @@
 <p>二つは、本当に馴染むのでしょうか。原典の頁で並べると、ずれのほうが目立ちます。それでも重ねてみると、エフェクチュエーションが名前だけを挙げ、どう観るかを書いていない所が、いくつか見えてきます。</p>
 </div>
 
+<p>エフェクチュエーションそのものの説明（定義・原則・調べ方）は、概念ページにまとめています。</p>
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="effectuation.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">エフェクチュエーションとは</span><span class="reader-linkcard__sub">手元の手段から始めて、作れる結果を選ぶ。原典で言える一般の説明を置く概念ページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/effectuation.html</span></span>
+</a>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <div class="reader-lead"><span class="reader-lead__label">問い</span>
@@ -33,7 +41,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <!--OPEN-->
 
-<a id="pe-what"></a>エフェクチュエーションは、経営学者のサラスバシー（Sarasvathy）が、熟練の起業家の考え方を調べて名付けた論です。
+<a id="pe-what"></a>エフェクチュエーションは、経営学者のサラスバシー（Sarasvathy）が、熟練の起業家の考え方を調べて名付けた論です。語の説明は、概念ページ「[エフェクチュエーションとは](effectuation.html)」にまとめています。
 
 ### 手段から始めて、目標をつくる
 
@@ -75,7 +83,13 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 心の現状分析手法は、その手前の層を観ます。止観で観る側の心を静め、相手に溶け込み、手がかりと照らし合わせ、穴・圧・耐性の要因に分け、三つの軸でモデル化します（[心の現状分析手法](psyche-asis.html)）。思考は、身体や心の信号が処理された結果の上で動いている、とこのサイトは見ています（[感情処理とは](emotional-processing.html#ep-layers)）。
 
-pjdhiro は、このサイトを一言でいえば意思決定の論で、エフェクチュエーションよりもさらに、起業家の内面の謎（内発的動機や、決めるまでの過程）を追いかけている、と見ています。<!--出どころ:decisions 2026-12-14-->エフェクチュエーションが調べた起業家と同じことを、やっている人の一人として、中から書いている、という位置です。<!--出どころ:decisions 2026-12-14-->
+pjdhiro は、このサイトを一言でいえば意思決定の論と見ています。<!--出どころ:decisions 2026-12-14-->[Love駆動開発と呼びたいもの β](love-driven-dev.html#ldd-management)は、経営学の考え方を、何を駆動源と見ているかで七つに並べ、エフェクチュエーションを「起業家の心」の所に置きました。その心が何に動かされているかを問わない限りでの正解、という置き方です。このサイトが追いかけてきたのは、その先にある、起業家の心を動かしている駆動源（内発的動機や、決めるまでの過程）です。<!--出どころ:decisions 2026-12-14-->エフェクチュエーションが調べた起業家と同じことを、やっている人の一人として、中から書いている、という位置です。<!--出どころ:decisions 2026-12-14-->
+
+### このサイトの地図で見ると
+
+<a id="pe-map"></a>このサイトの HOME の「[プロジェクトデザインのフロー](../index.html#pd-flow-title)」の図は、自分（頭・心・身体）から、作業（現状を分析する・構想する・設計する・実行する）を通って、環境へ出る流れを描き、その上に駆動源を置いています。エフェクチュエーションが書いたのは、主に作業の所、手持ちの手段から何をつくるかを決める進み方です。心の現状分析手法が観るのは、自分の枠の中の心です。このサイトが追いかけているのは、その上の駆動源です。
+
+読み物「[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-effectuation)」は、エフェクチュエーションの進み方を、木の中を歩きながら進む、入れ子の深さ優先探索として置きました。同じ読み物で pjdhiro は、エフェクチュエーションの論では起業家を動かすものは謎のまま残っている、と見ています。<!--出どころ:decisions 2026-12-14-->その謎のまま残る駆動源を、一歩ごとに同じだけ引き寄せるもの（漸化式の `c`）として式に置いたのが、その読み物です（[c は、一歩ごとに同じだけ引き寄せる](julia-potential.html#jp-drift)）。
 
 ### 成功した人だけを見ない
 
@@ -115,7 +129,7 @@ pjdhiro は、このサイトを一言でいえば意思決定の論で、エフ
 - **許容可能な損失の「すでに分かっていること」**：持っているお金や暮らしから、失える額を決める、と書きます（Sarasvathy & Dew 2005, pp.554–555）。心の負荷は入っていません。ここに、穴・圧・耐性が入ります。
 - **レモネードの「驚き」**：驚きを機会に変えよ、と書きます（Read ほか 2009, 表 1, p.3）。驚いたときに、心が守りに寄ることは書いていません。ここに、三つの軸（悪と弱・防衛と制御・自と他）が入ります。
 
-Darden の論文は、目標が、創業者たちのさまざまな想像と、多様な願いから生まれてくる、とも書いています。その願いがどこから来るのか（[内発的動機とは](intrinsic-motivation.html)）も、エフェクチュエーションは名前を挙げるところで止まっています。
+Darden の論文は、目標が、創業者たちのさまざまな想像と、多様な願いから生まれてくる、とも書いています。その願いがどこから来るのか（[内発的動機とは](intrinsic-motivation.html)）も、エフェクチュエーションは名前を挙げるところで止まっています。Love駆動開発が駆動源と呼んで追ってきたのは、この所です（[経営学は、何を駆動源と見てきたか](love-driven-dev.html#ldd-management)）。
 
 ### 重ねるときに、気をつける所
 
@@ -163,6 +177,9 @@ Darden の論文は、目標が、創業者たちのさまざまな想像と、�
 <a id="pe-links"></a>このページは、次のページと重ねて読めます。
 
 <div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="effectuation.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">エフェクチュエーションとは</span><span class="reader-linkcard__sub">エフェクチュエーションの定義・原則・調べ方を、原典で読めたところだけで置く概念ページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/effectuation.html</span></span>
+</a>
 <a class="reader-linkcard glow-link" href="psyche-asis.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法</span><span class="reader-linkcard__sub">止観・溶け込む・照らし合わせる・要因に分ける・三つの軸の、五つの見方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
 </a>

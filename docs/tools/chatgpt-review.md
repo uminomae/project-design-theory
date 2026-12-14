@@ -31,7 +31,7 @@ Claude のセッションから ChatGPT（サブスク）にレビューを頼�
 
 `.cache/chatgpt-review/box/<話題>/`（本体の checkout。git に入らない。場所は `bash scripts/ask-chatgpt.sh --box`）。`01-request.md`・`01-reply.md`、続きは `02-` から。`meta` は頼んだ版・モデル・深さ（答えたモデルの証明ではない）、`thread` は会話の番号、`01-log.jsonl` は作業の記録。
 
-レビューの直しをページに入れたら、台帳に足す：`python3 -I pd/scripts/review_log.py add <ページ>.html --ai "ChatGPT（<meta のモデル>）" --commit <meta の commit>`。頭の注意書きの最終レビューの行は、次の生成で台帳から埋まる（`writing.md` §6-8 の 2）。
+レビューの直しをページに入れたら、台帳に足す：`python3 -I pd/scripts/review_log.py add <ページ>.html --ai "ChatGPT（<meta のモデル>）" --commit <meta の commit>`。続けて、台帳 `docs/page-ledger.md` を `python3 scripts/page-ledger.py` で作り直し、同じ commit に入れる（2026-12-14）。頭の注意書きの最終レビューの行は、次の生成で台帳から埋まる（`writing.md` §6-8 の 2）。
 
 差分だけを見せて頼んだとき（前のレビューのあとに小さな直しが重なったページ）は、`git diff <前のレビューの commit>..<今の commit> -- <正本の md> <ひな形>` を頼む文に貼り、その箇所だけを見てもらう。台帳には `--ai-diff "ChatGPT（<モデル>）" --base <前のレビューの commit> --commit <meta の commit>` で足す。全体のレビューと分けて出る（2026-12-14）。
 

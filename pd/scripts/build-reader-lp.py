@@ -1197,6 +1197,14 @@ PAGES = [
         "flow",
     ),
     (
+        # エフェクチュエーションとは（工事中）。エフェクチュエーションの語を、サラスバシーと共同研究者の論文で本文を
+        # 読めたところだけで置く概念ページ。心の現状分析手法と重ねた読みは psyche-effectuation のノート（2026-12-14）
+        ROOT / "knowledge/research/effectuation/READER-effectuation.md",
+        ROOT / "scripts/reader-effectuation-template.html",
+        ROOT / "reader/effectuation.html",
+        "flow",
+    ),
+    (
         # 般若心経とは（工事中）。玄奘訳を段ごとに読み、学派ごとの読みと成り立ちの論争を割れたまま並べる概念ページ。
         # 不二（非二元）とはと Love駆動開発に散っていた心経の説明を一つにまとめた（2026-12-12）
         ROOT / "knowledge/research/heart-sutra/READER-heart-sutra.md",
@@ -2075,6 +2083,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
             return re.sub(r"<tr\b.*?</tr>", _row, table, flags=re.S)
         html = re.sub(r"<table\b.*?</table>", _label_cells, html, flags=re.S)
         html = html.replace("<blockquote>", '<blockquote class="reader-callout">')
+        # 英語版のカードの札（pjdhiro's view (translated by Claude):）のあとに空きを入れる。
+        # 日本語の「：」に合わせて空き無しで書くと、札と本文がくっついて見える（2026-12-14）
+        html = re.sub(r"(<strong>pjdhiro's [^<:]{1,40}:</strong>)(?=[^\s<])", r"\1 ", html)
         # pjdhiro 本人の言葉（「pjdhiro の問い：」等で始まる段落）は gravity-love と同じ引用カードに載せる（#20）
         html = re.sub(
             # 段落の頭にページ内リンクの印（<a id="…"></a>）があっても、引用カードに載せる（#96・2026-11-10）

@@ -15,7 +15,7 @@ Is the human mind built the way the person thinks it is? The most important scen
 
 pjdhiro sees the human mind this way.
 
-<a id="ldd-unconscious"></a><strong>pjdhiro's view (translated by Claude):</strong>The human psyche is not built the way we think it is. Freud's transference; sources bearing on the definitions of trust and love, like Klein's object relations; Jung's archetypes; irrational behavior and the arising of feelings through psychological defense mechanisms, stages of development and states — none of us is built as admirably as we think.
+<a id="ldd-unconscious"></a><strong>pjdhiro's view (translated by Claude):</strong> The human psyche is not built the way we think it is. Freud's transference; sources bearing on the definitions of trust and love, like Klein's object relations; Jung's archetypes; irrational behavior and the arising of feelings through psychological defense mechanisms, stages of development and states — none of us is built as admirably as we think.
 
 ### What psychoanalysis has called the unconscious
 
@@ -23,7 +23,7 @@ In a 1915 paper Freud wrote that, just as with physical things, the mind is not 
 
 When thinking, in [Kesson-Driven Thinking](https://uminomae.github.io/project-design-theory/ks/), about what gets set to zero without being noticed, pjdhiro answered as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Besides not being able to perceive it for bodily reasons, there is also behavior as if one does not want to perceive it for mental reasons, which is why it gets set to zero.
+<strong>pjdhiro's view (translated by Claude):</strong> Besides not being able to perceive it for bodily reasons, there is also behavior as if one does not want to perceive it for mental reasons, which is why it gets set to zero.
 
 What Freud calls the repressed is what has been kept from rising into consciousness, and this page reads it as overlapping with the side of what one does not want to perceive. What cannot be perceived for bodily reasons lies on a different side from the workings of the mind Freud dealt with in this paper.
 
@@ -31,7 +31,7 @@ What Freud calls the repressed is what has been kept from rising into consciousn
 
 Do people touch, in daily life, the side that moves without rising into consciousness? pjdhiro talks about dreams this way.
 
-<a id="ldd-dream"></a><strong>pjdhiro's experience (translated by Claude):</strong>I make a habit of thinking back over my sleep dreams. When I wake up. I feel it has an effect like the point of keeping a diary, but above all, it makes it easier to accept that there clearly are things I cannot control. The me that I think of is narrow. Like that.
+<a id="ldd-dream"></a><strong>pjdhiro's experience (translated by Claude):</strong> I make a habit of thinking back over my sleep dreams. When I wake up. I feel it has an effect like the point of keeping a diary, but above all, it makes it easier to accept that there clearly are things I cannot control. The me that I think of is narrow. Like that.
 
 In *The Interpretation of Dreams* (1900), Freud took his own dreams as his main material and interpreted them through self-analysis. Of the first dream he interprets in the book, Freud writes that the meaning of the dream came into view as he interpreted it, and sums up that the content of the dream was the fulfillment of a wish, and its motive was a wish. In a lecture he prepared in 1914, Jung begins by describing the dream as something that seems to happen by chance, from outside the stream of consciousness. He then saw a compensating work of the unconscious toward consciousness in the way thoughts and tendencies little acknowledged in everyday consciousness start to move of themselves during sleep. Jung also writes that people can be influenced by a dream even without understanding it with the head.
 
