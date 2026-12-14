@@ -89,6 +89,8 @@ Management studies, too, has seen the driving source in many places: markets and
 
 Each way of thinking works well in situations that suit it. Yet laid on top of one another, they feel like the parable of the blind men and the elephant: each surely touches part of the elephant, and still something seems missing. Going down from the outside inward, one finally arrives at the entrepreneur's mind. What Love-Driven Development follows is what lies further behind that mind and moves it.
 
+### The seven driving sources, and the situations where they work
+
 The table below sorts representative ways of thinking into seven groups by what they see as the driving source. They are ordered from the external environment toward the inside of the person, and the right-hand column gives the situations where each works well.
 
 <div class="tablefit cols-3">
@@ -1434,11 +1436,25 @@ Sources: The letters of Einstein and Freud: Albert Einstein & Sigmund Freud, *Wa
 
 A vortex is one state of a wave, and a wave one state of the field, and people have given names to the shapes of vortices (the fold "[Words are names for the vortices seen between the waves](ldd-creation-en.html#ldd-vortex)"). Then where among field, wave and vortex is what I want to call Love?
 
+### The center and the field, and the figure that gives rise to vortices
+
 In Shakespeare's *Much Ado About Nothing*, the young nobleman Claudio accuses his bride Hero of unfaithfulness at the wedding and walks away. A friar who was there advises them to announce that Hero has died, and explains why. While people have something, they do not prize it as much as it is worth. Only when it is lacking and lost do they find the good in it that they could not see while they had it.
 
 <a id="ldd-love-faces"></a><strong>pjdhiro's view (translated by Claude):</strong>The field may be Love, or the fluctuations and waves of the field may be Love. The figure of producing vortices as if in opposition from exactly opposite directions may be close to Love. I think it is precisely because the phenomenon there is easy to perceive that people lumped it together as romance and love
 
 What I want to call Love has the aspect of a center that does not move and looks as if nothing is there, like the center of a gravity well (the chapter "[What comes into view when Love is laid over gravity?](#ldd-well)"). It also has the aspect of the field people are in and its distortion, and the aspect of the figure of fluctuations of the field and opposing things meeting and producing vortices. Because one is inside, the field itself cannot be observed directly. What can be observed are the things moved by the distortion, and the signals that well up in the body. pjdhiro also estimates that the wave motion that makes up matter and love in the broad sense may follow the same laws, and sees the mind, as an apparatus of interpretation, as perceiving that as love and emotion (see also: [Supplementary material — structural similarities with physics](#ldd-physics)).
+
+<details><summary>More — the aspects of center, field and vortex</summary>
+
+**A center that does not move and looks as if nothing is there.** In the figure of the gravity well, the center never moves once. Even so, everything around revolves along the hollow that center makes. From oneself standing inside, that center cannot be seen. What pjdhiro has been looking for is a driving source like this center (the chapter "[What comes into view when Love is laid over gravity?](#ldd-well)").
+
+**The field people are in, and its distortion.** pjdhiro puts forward the hypothesis that sees the universe and us as drifting as if drawn by the distortions of the field of Love ([pjdhiro's hypothesis](#ldd-well) in the same chapter).
+
+**The figure of the fluctuation of the field and waves, of opposing things meeting and giving rise to a vortex.** It is the process of creation in which the field fluctuates, waves rise, different things meet at an edge and bind as a vortex (the fold "[Words are names for the vortices seen between the waves](ldd-creation-en.html#ldd-vortex)"). pjdhiro sees that because this figure is the easiest to perceive, people probably bundled it as romantic love or love (pjdhiro's view at the head of this chapter).
+
+</details>
+
+### A stability connected without confirming
 
 <a id="ldd-love-umbilical"></a>Another aspect is the stability of being connected without confirming, felt beyond metacognition. This aspect is about a sense pjdhiro felt at the end of observing their own inside.
 
@@ -1453,18 +1469,6 @@ pjdhiro writes of not being able to see beyond it as stability, not anxiety.
 When one cannot see ahead, people may feel anxiety. What anxiety is was seen in the chapter "[What is anxiety?](#ldd-uncertain)" in Part 5.
 
 This page calls this sense "the stability of being connected without confirming". It is one person's report of introspection, and is placed not as evidence but as one aspect of what I want to call Love.
-
-<a id="ldd-love-scale"></a>The body receives this stability, and gaps from it, as signals. The gaps are felt as a sense of something being off, or as a lack (the chapter "[When signals and thoughts part, one feels a lack](#ldd-kesson)"). pjdhiro sees it as possible that this sense of stability is being used as the measure by which things are evaluated.
-
-<details><summary>More — the aspects of center, field and vortex</summary>
-
-**A center that does not move and looks as if nothing is there.** In the figure of the gravity well, the center never moves once. Even so, everything around revolves along the hollow that center makes. From oneself standing inside, that center cannot be seen. What pjdhiro has been looking for is a driving source like this center (the chapter "[What comes into view when Love is laid over gravity?](#ldd-well)").
-
-**The field people are in, and its distortion.** pjdhiro puts forward the hypothesis that sees the universe and us as drifting as if drawn by the distortions of the field of Love ([pjdhiro's hypothesis](#ldd-well) in the same chapter).
-
-**The figure of the fluctuation of the field and waves, of opposing things meeting and giving rise to a vortex.** It is the process of creation in which the field fluctuates, waves rise, different things meet at an edge and bind as a vortex (the fold "[Words are names for the vortices seen between the waves](ldd-creation-en.html#ldd-vortex)"). pjdhiro sees that because this figure is the easiest to perceive, people probably bundled it as romantic love or love (pjdhiro's view at the head of this chapter).
-
-</details>
 
 <details><summary>More — when stability wells up though one cannot see ahead</summary>
 
@@ -1546,6 +1550,10 @@ Sources (pjdhiro's words on Fūjin, in Japanese): salvation and forgiveness = pj
 </details>
 
 </details>
+
+### Making the stability a measure
+
+<a id="ldd-love-scale"></a>The body receives this stability, and gaps from it, as signals. The gaps are felt as a sense of something being off, or as a lack (the chapter "[When signals and thoughts part, one feels a lack](#ldd-kesson)"). pjdhiro sees it as possible that this sense of stability is being used as the measure by which things are evaluated.
 
 <details><summary>More — a measure that tells of a gap</summary>
 
