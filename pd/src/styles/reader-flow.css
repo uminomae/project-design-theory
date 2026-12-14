@@ -718,6 +718,26 @@ body.reader-flow a.jump-hit { animation: jump-hit 2.4s ease-out; border-radius: 
     body.reader-flow .reader-article .tablefit.ia-stack td:nth-child(3)::before { content: "頭の働きと、何がつながっているか"; }
 }
 
+/* 五列の照らし合わせの表（psyche-effectuation）：狭い幅では一行を一枚に積み、二列目からは列の名を頭に出す（cf-stack と同じ形・2026-12-14） */
+@media (max-width: 600px) {
+    body.reader-flow .reader-article .tablefit.pe-stack thead { display: none; }
+    body.reader-flow .reader-article .tablefit.pe-stack table,
+    body.reader-flow .reader-article .tablefit.pe-stack tbody,
+    body.reader-flow .reader-article .tablefit.pe-stack tr,
+    body.reader-flow .reader-article .tablefit.pe-stack td { display: block; width: auto; }
+    body.reader-flow .reader-article .tablefit.pe-stack tr { border-bottom: 1px solid var(--glass-border-soft); padding: 10px 12px; }
+    body.reader-flow .reader-article .tablefit.pe-stack tbody tr:last-child { border-bottom: none; }
+    body.reader-flow .reader-article .tablefit.pe-stack td { border-bottom: none; padding: 2px 0; }
+    body.reader-flow .reader-article .tablefit.pe-stack td:first-child { width: auto; font-weight: 500; }
+    body.reader-flow .reader-article .tablefit.pe-stack td:nth-child(n+2)::before {
+        display: block; font-size: 0.72rem; color: var(--navy); opacity: 0.7;
+    }
+    body.reader-flow .reader-article .tablefit.pe-stack td:nth-child(2)::before { content: "心の現状分析手法の所"; }
+    body.reader-flow .reader-article .tablefit.pe-stack td:nth-child(3)::before { content: "一次の文で言える一致"; }
+    body.reader-flow .reader-article .tablefit.pe-stack td:nth-child(4)::before { content: "Claude の読み"; }
+    body.reader-flow .reader-article .tablefit.pe-stack td:nth-child(5)::before { content: "ずれ・馴染まない所"; }
+}
+
 /* 升目の絵（kaken-map・kokoro-scale-map。生成は scripts/release_map_markup.py、押したときは src/reader-release-map.js・2026-11-26）
    塗りは三つ：読み物のページ（navy）・創造とはの記録（gold）・両方（斜めに二色）。空きは枠だけ */
 body.reader-flow .rmap { margin: 1rem 0 1.5rem; }
