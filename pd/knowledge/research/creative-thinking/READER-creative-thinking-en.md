@@ -3,7 +3,7 @@
 
 <div class="reader-lead glow-card" id="ct-gist"><span class="reader-lead__label">In short</span>
 <p>The World Economic Forum names "creative thinking" as one of the skills that will be core in 2032. pjdhiro said they wanted to set the general definition and the research on it side by side with what Love-Driven Development may relate to, and asked the following.</p>
-<p><strong>pjdhiro's question (translated by Claude):</strong>Look into whether hypothesis thinking is also involved in creative thinking. Peirce seems to be involved, through abduction. If so, the question of what drives hypothesis thinking also arises.</p>
+<p><strong>pjdhiro's question (translated by Claude):</strong> Look into whether hypothesis thinking is also involved in creative thinking. Peirce seems to be involved, through abduction. If so, the question of what drives hypothesis thinking also arises.</p>
 <p>Claude looked into the original sources to answer this question. It gives a footing for thinking about what moves the "creative thinking" that is so often recommended.</p>
 </div>
 
@@ -290,7 +290,7 @@ Riso with Hudson (1996) *Personality Types: Using the Enneagram for Self-Discove
 
 Love-Driven Development is pjdhiro's theory from naive personal experience, which sees what moves a project as "something I want to call Love". After reading a summary Claude made of Peirce's creative love, pjdhiro answered as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Peirce's creative love is close. To what I want to call Love.
+<strong>pjdhiro's view (translated by Claude):</strong> Peirce's creative love is close. To what I want to call Love.
 
 Using this view as a clue, here are five things it may relate to.
 

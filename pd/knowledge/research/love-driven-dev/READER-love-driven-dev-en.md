@@ -12,19 +12,19 @@ note: "English version of READER-love-driven-dev.md (translated by Claude, 2026-
 
 After a year of exploring the shapes things take as they come into being, and human consciousness, one question remained.
 
-<a id="ldd-question"></a><strong>pjdhiro's question (translated by Claude):</strong>What drives us to do projects? What drives us to live?
+<a id="ldd-question"></a><strong>pjdhiro's question (translated by Claude):</strong> What drives us to do projects? What drives us to live?
 
 Businesses and projects are usually told starting from a vision. The picture is that there are first a purpose and a plan, and people move along them.
 
 About the results of design and vision, pjdhiro feels the following.
 
-<strong>pjdhiro's experience (translated by Claude):</strong>…It seems as if I am trying to make it, but it is born as if the field were swirling into a vortex. I feel so many driving sources that I cannot tell whether it is me or the environment. Is it causation? Is it correlation?
+<strong>pjdhiro's experience (translated by Claude):</strong> …It seems as if I am trying to make it, but it is born as if the field were swirling into a vortex. I feel so many driving sources that I cannot tell whether it is me or the environment. Is it causation? Is it correlation?
 
 Looking back, it seems as though something had begun to move before the vision was put into words. pjdhiro sees this feeling of dots connecting within one person as close to what Steve Jobs talked about in a [Stanford commencement speech](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says) (2005). After dropping out of college, he sat in on a calligraphy class because he found it interesting, with no prospect of it ever being useful, and ten years later it became the beautiful typography of the first Macintosh. Jobs said that you cannot connect the dots looking forward; you can only connect them looking backward.
 
 <a id="ldd-drive"></a>On this page, whatever moves people and projects is called the **driving source**. The first question asks the "what" of the driving source, and the other question asks the "why".
 
-<a id="ldd-question-why"></a><strong>pjdhiro's question (translated by Claude):</strong>Why do we try to become something different from what we were?
+<a id="ldd-question-why"></a><strong>pjdhiro's question (translated by Claude):</strong> Why do we try to become something different from what we were?
 
 With this "try to become", pjdhiro wants to say, without separating them, both the passive sense of becoming without meaning to and the active sense of seeming to try to become. A trial figure that places the difference between passive and active, and becoming drawn in without meaning to (Falling), on one circle is in "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle.html)" (in Japanese). The first half of this reader (Parts 1 to 6) looks at the first question, and the second half (Part 7) at the second. Part 8 bundles the two together and looks at what what I want to call Love-Driven Development is.
 
@@ -57,7 +57,7 @@ Sources: [Shane & Venkataraman (2000)](https://doi.org/10.5465/amr.2000.2791611)
 To the dots that connect looking backward, pjdhiro adds the following image.
 
 <blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro's image (translated by Claude):</strong>Heading toward the North Star, circling around it — that is one image of what I want to call Love.</p>
+<p><strong>pjdhiro's image (translated by Claude):</strong> Heading toward the North Star, circling around it — that is one image of what I want to call Love.</p>
 </blockquote>
 
 </details>
@@ -68,7 +68,7 @@ To the dots that connect looking backward, pjdhiro adds the following image.
 
 When explaining Love-Driven Development, pjdhiro has put answering the following question at the core of the explanation.
 
-<a id="ldd-management"></a><strong>pjdhiro's question (translated by Claude):</strong>What is the driving source of a project?
+<a id="ldd-management"></a><strong>pjdhiro's question (translated by Claude):</strong> What is the driving source of a project?
 
 In England's Premier League, Leicester City won the league in 2016 under manager Claudio Ranieri. Nine months later, with 13 games left, the team was one point above the relegation zone, and the club dismissed Ranieri. In its statement, the club wrote that there was no doubt Ranieri was the most successful manager in the club's history.
 
@@ -153,7 +153,7 @@ Sources: The Ramakrishna story: *The Gospel of Sri Ramakrishna*, M's (Mahendrana
 
 So far, the ways of thinking in management studies have been lined up from this reader's own viewpoint: what each treats as the driving source. Then how does Love-Driven Development differ from them?
 
-<a id="ldd-what"></a><strong>pjdhiro's view (translated by Claude):</strong>Until now, the concepts of a project have been grouped in ways like moving people by goals (management by objectives), by their motivation (motivation theory), or by a vision (vision-led management). I think I went one step further and looked for why those arise.
+<a id="ldd-what"></a><strong>pjdhiro's view (translated by Claude):</strong> Until now, the concepts of a project have been grouped in ways like moving people by goals (management by objectives), by their motivation (motivation theory), or by a vision (vision-led management). I think I went one step further and looked for why those arise.
 
 Among these groupings so far, the view of moving people by goals puts weight on setting goals and on the people who have taken them on checking their progress as they go. The view of moving people by motivation puts weight on people's motivation and on the conditions that nurture or undermine it. The two are different views, but both look at how purpose and motivation set the direction in which people go. Yet it happens that a person decides their own purpose, is full of motivation, and still ends up somewhere entirely different.
 
@@ -207,7 +207,7 @@ Sources: [Rubin & Ford (1970)](https://doi.org/10.1086/150317) *ApJ* 159:379 (fu
 
 While thinking about where to place Love-Driven Development within existing fields such as the study of business conception, pjdhiro asked again what this name points to in the first place.
 
-<strong>pjdhiro's question (translated by Claude):</strong>Am I talking about the structure of a project, or a viewpoint for looking at projects, or the principle of why projects are born and move, or a design process?
+<strong>pjdhiro's question (translated by Claude):</strong> Am I talking about the structure of a project, or a viewpoint for looking at projects, or the principle of why projects are born and move, or a design process?
 
 Placed side by side, the four explorations do not fit into any single one of these. The driving source is close to the principle of why things are born and move. [The gravity well](#ldd-well) (a picture of a gravitational field drawn as a hollow around a mass) is close to a structure, of what is where. [Field → wave → edge → vortex → bundle](ldd-creation-en.html#ldd-vortex) (the five stages of creation set out in "What Is Creation") is close to a process, of how things proceed. [The work of dividing oneself](#ldd-center) (observing one's own feelings and thoughts as objects through metacognition) is close to a viewpoint, of where one looks from.
 
@@ -249,7 +249,7 @@ The words "ai" and "Love" are often read first as the feeling of romantic love. 
 
 Even saying "what I want to call Love", what the word Love points to differs by person and era. When looking at what Love is, pjdhiro first asked Claude this.
 
-<a id="ldd-love-history"></a><strong>pjdhiro's request (translated by Claude):</strong>So that it's clear I'm dealing with LOVE in a broad range, first sort out the existing kinds of Love.
+<a id="ldd-love-history"></a><strong>pjdhiro's request (translated by Claude):</strong> So that it's clear I'm dealing with LOVE in a broad range, first sort out the existing kinds of Love.
 
 Just as everyday "liking" divides into kinds, the words that have been translated as Japanese *ai* or English love were different words in the sources.
 
@@ -331,7 +331,7 @@ The body of this chapter has been moved to a separate page.
 
 In the shape of creation, the field fluctuates, waves rise, and vortices swirl between the waves. Then what do that field, and the driving source that makes the vortices swirl, resemble? To pjdhiro, gravity felt close. Seeing that Love also seems related to something like a gravitational field, pjdhiro placed the following hypothesis.
 
-<a id="ldd-well"></a><strong>pjdhiro's hypothesis (translated by Claude):</strong>In a field where waves appear as if made of grains of love, a Love field, the universe and we drift as if drawn by the distortions of the field of Love.
+<a id="ldd-well"></a><strong>pjdhiro's hypothesis (translated by Claude):</strong> In a field where waves appear as if made of grains of love, a Love field, the universe and we drift as if drawn by the distortions of the field of Love.
 
 To the two faces of Love set out in Part 1, the force one feels drawn by and the character of a field, pjdhiro adds, as an analogy, the relation between gravity and spacetime. Gravity is felt as a force that draws things, and in general relativity it is also written as a character of a field: the distortion of spacetime around a mass. Stars and light alike travel along that distortion, and those inside do not see a hollowed surface with their eyes. The mortar-shaped picture of the depth of gravity as written in Newtonian mechanics (the gravitational potential) is called a **gravity well** on this site. Dots connecting within one person, being moved by fluctuations of the field, and people gathering and something beginning to be born may all, to put it as an analogy, happen within that distortion.
 
@@ -377,19 +377,19 @@ This part proceeds in three steps: the center that cannot be seen from oneself, 
 
 First, what pjdhiro was looking for.
 
-<strong>pjdhiro's background (translated by Claude):</strong>As the energy that goes field → wave → edge → vortex until it swirls into a vortex, I am looking for a driving engine like a void, a center that is zero and does nothing, like gravity or love.
+<strong>pjdhiro's background (translated by Claude):</strong> As the energy that goes field → wave → edge → vortex until it swirls into a vortex, I am looking for a driving engine like a void, a center that is zero and does nothing, like gravity or love.
 
 In the figure of the gravity well, the center never moves once ([three properties of the center](gravity-well.html#gw-center), in Japanese). Even so, every orbit in the figure follows the hollow this unmoving place has made. And, as seen in the main text, from the bottom of the well that very center does not show up.
 
 If the center cannot be seen from oneself, seeing it means dividing the self that is looking.
 
-<a id="ldd-shikan"></a><strong>pjdhiro's view (translated by Claude):</strong>Metacognition should also be the work of dividing oneself. When you practice *shikan* (stopping and seeing), watching the inside of yourself as if pointing at it as an object, in the end the observing I remains. From trying to watch even that, the watching I and the watched I become the same. They can no longer be divided. The process from there becomes a different sense, as if changing from classical to quantum. If I were to explain metacognition, the closest analogy, I think, is the work of looking at an electron in ever finer detail.
+<a id="ldd-shikan"></a><strong>pjdhiro's view (translated by Claude):</strong> Metacognition should also be the work of dividing oneself. When you practice *shikan* (stopping and seeing), watching the inside of yourself as if pointing at it as an object, in the end the observing I remains. From trying to watch even that, the watching I and the watched I become the same. They can no longer be divided. The process from there becomes a different sense, as if changing from classical to quantum. If I were to explain metacognition, the closest analogy, I think, is the work of looking at an electron in ever finer detail.
 
 *Shikan* is a Buddhist practice that pairs calming the mind with observing things as they are. pjdhiro likens it to the work of setting the mind to 0 and going to look at the 1 that has been set, and points with the mind at what wells up. The history of *shikan*, and pjdhiro's words on *shikan*, are gathered on the separate page "[What is shikan?](shikan.html)" (in Japanese).
 
 At the end of dividing, the layer changes. The I that envisions, plans and decides can be written in classical terms. When that I is divided, the observing I and the observed I can no longer be divided, and from there on it becomes a different sensation. What is felt beyond that, pjdhiro writes as follows.
 
-<strong>pjdhiro's image (translated by Claude):</strong>……After only the one who observes and the one observed remain, rather than a sense of stability from the two fusing, what is close is a feeling of calm, as if the presence of a mother, connected by an umbilical cord to the top of the head of the I that can only look, brings stability. ……Boundlessness is the sense that what lies beyond cannot be seen. As an expression I used the analogy of the umbilical cord and the mother, but a fetus probably does not recognize that there is a mother in the first place. In the same way, the field or the great ocean is something one does not know. If you include the circulation of the nutrients and oxygen the mother takes in, what lies beyond is connected with the whole universe.
+<strong>pjdhiro's image (translated by Claude):</strong> ……After only the one who observes and the one observed remain, rather than a sense of stability from the two fusing, what is close is a feeling of calm, as if the presence of a mother, connected by an umbilical cord to the top of the head of the I that can only look, brings stability. ……Boundlessness is the sense that what lies beyond cannot be seen. As an expression I used the analogy of the umbilical cord and the mother, but a fetus probably does not recognize that there is a mother in the first place. In the same way, the field or the great ocean is something one does not know. If you include the circulation of the nutrients and oxygen the mother takes in, what lies beyond is connected with the whole universe.
 
 One cannot see ahead, and yet one is stable. The primary source for this flow is [chapter 2](gravity-love.html#gl-center) to [chapter 4](gravity-love.html#gl-manager) of the sister reader "Isn't Love like gravity?" (in Japanese).
 
@@ -438,11 +438,11 @@ What do people receive from the world as important? Only the conditions for stay
 
 Typical conditions for staying alive are money and safety. pjdhiro talks about an example of their own like this.
 
-<strong>pjdhiro's example (translated by Claude):</strong>I thought I was chasing money, but actually I was worried about my position among people, because losing would be miserable.
+<strong>pjdhiro's example (translated by Claude):</strong> I thought I was chasing money, but actually I was worried about my position among people, because losing would be miserable.
 
 Money looks like a condition for staying alive. Yet what pjdhiro thought they were chasing and what they actually cared about were different. The signals people receive do not seem to be just one kind.
 
-<a id="ldd-signals"></a><strong>pjdhiro's view (translated by Claude):</strong>Probably humans have a system that processes something like signals of trust, and it is given weight. Separate from material survival. Enough that people can even take their own lives.
+<a id="ldd-signals"></a><strong>pjdhiro's view (translated by Claude):</strong> Probably humans have a system that processes something like signals of trust, and it is given weight. Separate from material survival. Enough that people can even take their own lives.
 
 ["What Is Consciousness"](https://uminomae.github.io/project-design-theory/as/) (in Japanese) holds that there are two directions in what people pick up from the world as important: whether they can stay alive (survival), and whether they can stay connected (trust). The two work at the same time and enter into each other. The system separate from material survival in pjdhiro's view corresponds to this direction of trust. Part 4 looks at this direction of trust as [something similar to the feeling called Love](#ldd-part4-premise).
 
@@ -459,7 +459,7 @@ Symbols such as words and numbers are lined up in a single row, so when things a
 
 "What Is Consciousness" looks, in the direction of survival, at threat, safety, status and resources, and in the direction of trust, at attachment, belonging, trust and intersubjectivity (experience and meaning being shared between people). Why is trust placed separately from survival? pjdhiro had knowledge in the head from books on psychoanalysis, developmental psychology, neurotransmitters and neuroeconomics ([Psychology that influenced pjdhiro](influences-psychology.html), in Japanese). Within that, pjdhiro had the following experience.
 
-<strong>pjdhiro's experience (translated by Claude):</strong>At the last stage of metacognition, when, like an ouroboros, the seeing I and the seen I are born, there is no sense of fit there; rather, separate from the seeing I, there is a feeling as if there is something, a presence, at the end of a cable like an umbilical cord beyond the top of my head, that gives a stability like the universe.
+<strong>pjdhiro's experience (translated by Claude):</strong> At the last stage of metacognition, when, like an ouroboros, the seeing I and the seen I are born, there is no sense of fit there; rather, separate from the seeing I, there is a feeling as if there is something, a presence, at the end of a cable like an umbilical cord beyond the top of my head, that gives a stability like the universe.
 
 This stability looks like something other than what is gained by securing the conditions for staying alive. pjdhiro sees it as possible that people cut out the longing for the presence that gives this sense of reassurance, reading it as trust (pjdhiro's own words are in "[A measure that tells of a gap](#ldd-love-scale)" in the chapter "What aspects does what I want to call Love have?").
 
@@ -471,7 +471,7 @@ This stability looks like something other than what is gained by securing the co
 
 Symbols such as words and numbers are lined up in a single row. In pjdhiro's estimation, people anticipate (predict) two values, survival and trust. When what is received is a single row of symbols, things like "agreement on the value concerning survival, but the value on the trust side unknown" happen.
 
-<strong>pjdhiro's view (translated by Claude):</strong>…A sense that something is off arises: that excessively chasing desires related to survival might damage trust.
+<strong>pjdhiro's view (translated by Claude):</strong> …A sense that something is off arises: that excessively chasing desires related to survival might damage trust.
 
 The source of that sense cannot be found on the symbols. Even so, one can hold that sense without closing it, keeping it open.
 
@@ -501,7 +501,7 @@ The same direction has been measured within the home, too. For three weeks, 107 
 
 As something pjdhiro wants to check through neurophenomenology, pjdhiro poses the following question about how those signals are tied between the body and consciousness. "Objects of metacognition" and "holding" in the question are words used as the axes that divide stages on the prerequisite page "[What are developmental stages?](developmental-stages.html#どこまでを包容しているか)" (in Japanese): what one can see as an object, and how much one can hold without dividing it off.
 
-<a id="ldd-body"></a><strong>pjdhiro's question (translated by Claude):</strong>What are the signals that tie the body and consciousness, with respect to the objects of metacognition and to holding them? This is very important, tangled up with the mystery of where mind and body connect.
+<a id="ldd-body"></a><strong>pjdhiro's question (translated by Claude):</strong> What are the signals that tie the body and consciousness, with respect to the objects of metacognition and to holding them? This is very important, tangled up with the mystery of where mind and body connect.
 
 ["What Is Consciousness"](https://uminomae.github.io/project-design-theory/as/) (in Japanese), in its working framework (a view that describes consciousness in four layers), places the source of the signals in the sense by which the body receives its own internal state. This sense, receiving heartbeat, breathing and the condition of the internal organs, is called interoception. Some research holds that the brain predicts the state of the body ahead of time, moment by moment, and corrects the prediction with the signals that arrive; in this view, what stands out as a signal is the gap from the prediction. The sense of the inside of the body arrives, before becoming words, as a vague feeling, roughly whether it is pleasant or unpleasant, calm or aroused. This may be why the source of the sense of something being off cannot be found on the symbols. It may also be for the same reason that what I want to call Love is hard to find when searched for on words and numbers.
 
@@ -547,7 +547,7 @@ In the 1980s, Klein and colleagues interviewed fireground commanders about how t
 
 How does pjdhiro feel that lack in the body?
 
-<a id="ldd-kesson"></a><strong>pjdhiro's image (translated by Claude):</strong>If I were to liken the bodily sense I call kesson-driven thinking, it is an intuition that has a value on the imaginary axis and yet is 0 in cognition.
+<a id="ldd-kesson"></a><strong>pjdhiro's image (translated by Claude):</strong> If I were to liken the bodily sense I call kesson-driven thinking, it is an intuition that has a value on the imaginary axis and yet is 0 in cognition.
 
 The imaginary axis is an axis standing at right angles to the original number line, and its value, measured on the original axis, comes out as 0. It is like how, measuring height from above a map, even the highest mountain comes out as 0. Measured with words and numbers it is 0, and yet the body is receiving something: that is the shape of this image.
 
@@ -557,7 +557,7 @@ pjdhiro sees that when thoughts and the mind part from the signals welling up in
 
 An error is a subtraction: taking the difference between the expected value and the value that occurred. While looking with Claude for how to put kesson-driven thinking, the conversation once stopped going anywhere. pjdhiro later looked back on where it had got stuck like this.
 
-<a id="ldd-subtraction"></a><strong>pjdhiro's reflection (translated by Claude):</strong>I was doing subtraction. But it didn't feel right. It wasn't a one-dimensional number line, but Claude interpreted it that way and the conversation stopped going anywhere.
+<a id="ldd-subtraction"></a><strong>pjdhiro's reflection (translated by Claude):</strong> I was doing subtraction. But it didn't feel right. It wasn't a one-dimensional number line, but Claude interpreted it that way and the conversation stopped going anywhere.
 
 Subtracting on a one-dimensional number line, the value on an axis standing at right angles does not show up in the difference. Subtraction outside the number line is laid out in the chapter of Kesson-Driven Thinking "[“I was doing subtraction. Outside the number line.”](https://uminomae.github.io/project-design-theory/ks/#ks-subtraction)" (in Japanese).
 
@@ -596,7 +596,7 @@ People sometimes feel this magnitude, which does not show up in numbers, as some
 
 The stability of "one cannot see ahead, and yet one is stable", touched on in [Seeing the invisible center by dividing oneself](#ldd-center) in the chapter "What comes into view when Love is laid over gravity?", may also be a magnitude received at this 0.
 
-<strong>pjdhiro's view (translated by Claude):</strong>As for why one can observe the imaginary axis in zero: one answer is that I do feel the stability of the umbilical cord, and that may be all of it. That is why I was following the signals of survival and trust in "What Is Consciousness". I think wondering what it is, if that signal wells up at a place that is zero, is the noticing of kesson.
+<strong>pjdhiro's view (translated by Claude):</strong> As for why one can observe the imaginary axis in zero: one answer is that I do feel the stability of the umbilical cord, and that may be all of it. That is why I was following the signals of survival and trust in "What Is Consciousness". I think wondering what it is, if that signal wells up at a place that is zero, is the noticing of kesson.
 
 </details>
 
@@ -618,7 +618,7 @@ pjdhiro thought that this exploration could at least answer "what is value creat
 
 The first answer that comes to mind is: inside the product. It is usual to think that makers put value into a product. Something hard to explain with that idea happens when listening to a song. A song one has heard many times may suddenly pierce the heart when heard after a heartbreak. Not one note of the song has changed. What changed is what wells up inside the listener.
 
-<a id="ldd-value"></a><strong>pjdhiro's view (translated by Claude):</strong>Value is born in the customer's consciousness. Through the signals at the stage before it.
+<a id="ldd-value"></a><strong>pjdhiro's view (translated by Claude):</strong> Value is born in the customer's consciousness. Through the signals at the stage before it.
 
 Value is a vague word in which things of different natures are mixed in one term. Let us apply the process of creation set out in ["What Is Creation"](https://uminomae.github.io/project-design-theory/cs/), field → wave → edge → vortex → bundle, to the receiving side, and follow it with the song at the head of the chapter. The song, at the stage of the edge where it meets the listener, becomes a trigger for signals to well up. What pierces the heart is the stage of the vortex, where consciousness receives the many signals that welled up as one important whole: the state of feeling value. The reputation "a great song" and the number sold are the bundle that has become words and numbers. The song did not change; the listener's field changed with the heartbreak. From meeting the same song, a different vortex from before has formed. Seen this way, the maker putting something in and the listener feeling it in their consciousness can be read as one continuous movement. When people usually say "value", the trigger at the edge, the state of the vortex, and the bundle that has become words, evaluations and prices overlap in one word, making it hard to see what is happening where.
 
@@ -669,7 +669,7 @@ In Parts 4 and 5, before going on to what I want to call Love, two questions are
 
 In the chapter at the end of Part 1, "[What has the word Love pointed to?](#ldd-love-history)", what has been called Love was lined up. Looking at it, pjdhiro sees it this way.
 
-<a id="ldd-part4-premise"></a><strong>pjdhiro's view (translated by Claude):</strong>I think the feeling called Love resembles feelings like trust and reassurance.
+<a id="ldd-part4-premise"></a><strong>pjdhiro's view (translated by Claude):</strong> I think the feeling called Love resembles feelings like trust and reassurance.
 
 On the side of research, too, Love has been written about overlapping with what are called trust and reassurance, sometimes mixed into a single word. In the classification of emotions, something close to trust is placed right next to love; in attachment research, the bond that has been called love is written in the word attachment, and attachment to a mate is said to come, in humans, with calm and security. Whether they look overlapping because they are similar, or because they are received mixed together, is not yet known. In Parts 4 and 5, the side of trust and reassurance is divided finely and looked at from the viewpoints of psychology.
 
@@ -716,7 +716,7 @@ The composer Berlioz saw Harriet Smithson play Ophelia in *Hamlet*, performed by
 
 pjdhiro's words in the previous chapter named, as sources bearing on the definitions of trust and love, Freud's transference, Klein's object relations and Jung's archetypes. Of the psychology that influenced pjdhiro, pjdhiro names Freud's transference first.
 
-<a id="ldd-source"></a><strong>pjdhiro's impression (translated by Claude):</strong>The phenomenon of transference became a starting point for me to think, from experience, about emotional contagion in general.
+<a id="ldd-source"></a><strong>pjdhiro's impression (translated by Claude):</strong> The phenomenon of transference became a starting point for me to think, from experience, about emotional contagion in general.
 
 Psychoanalysis has written that some of the feelings of trust and love come not only from the person in front of one, but also from patterns already within oneself. In 1912 Freud wrote that, from what they are born with and the influences of childhood, people acquire a pattern of under what conditions and how they love, and repeat it throughout life. Part of the pattern remains unknown to the person. When the need for love is not fully satisfied in reality, that pattern is turned toward new people one meets. Freud called its being turned toward the doctor in the setting of treatment transference. In the same paper Freud writes that emotional ties such as sympathy (Sympathie), friendship and trust, however pure they feel to the person, lead back, when traced, to sexual drives.
 
@@ -762,7 +762,7 @@ An excuse is thought of as something a person says knowingly. The fox's excuse i
 
 pjdhiro wrote about the relation between how such movements come out and personality in the entry "Personality" of a page of pjdhiro's own terms, as follows.
 
-<a id="ldd-defense"></a><strong>pjdhiro's view (translated by Claude):</strong>Personality can also be called the strength and tendencies of psychological defense. People have psychological patterns for a given moment (like methods or functions in an emotion-processing library), and use them constantly. Because the same pattern of processing seems to run in similar situations, it becomes the bias called personality.
+<a id="ldd-defense"></a><strong>pjdhiro's view (translated by Claude):</strong> Personality can also be called the strength and tendencies of psychological defense. People have psychological patterns for a given moment (like methods or functions in an emotion-processing library), and use them constantly. Because the same pattern of processing seems to run in similar situations, it becomes the bias called personality.
 
 Psychoanalysis has called the mind's moves to protect itself from anxiety and pain defense mechanisms (each defense mechanism is gathered on the separate page "[What are psychological defense mechanisms?](defense-mechanisms.html)", in Japanese; under construction). Vaillant renamed these moves involuntary coping mechanisms and wrote that, like fever, they are not a sign of illness but a coping response. Which move comes out cannot be chosen, and is not visible to the person using it. Vaillant arranged defenses into levels and also placed that arrangement on a continuum of the maturity of personality. The difference between despairing, blaming others and accepting after an expectation is betrayed can also be read as a difference in how defense comes out. The fox that called the grapes sour can also be read not as having chosen an excuse, but as having been protected by such a move from the disappointment of not reaching them.
 
@@ -802,7 +802,7 @@ At the core of the listening style is the way of listening that Carl Rogers, of 
 
 As examples of things that loosen the protection, that enfold, pjdhiro names empathy, holding, reverie and not-knowing. On that basis, pjdhiro sees what is important for mental growth like this.
 
-<a id="ldd-holding"></a><strong>pjdhiro's view (translated by Claude):</strong>I think two things are important for mental growth: active things that point at the mind, like cognitive behavioral therapy, shikan or metacognition; and being in situations that undo defense, like empathy and relationships of trust. So much so that I think those two alone are enough. Separation and inclusion. That is, poking at defense and pulling one back to reality, and making a safe situation where defense is not needed. I think that, often, I feel that the balance spoken of in child-rearing and education is about this.
+<a id="ldd-holding"></a><strong>pjdhiro's view (translated by Claude):</strong> I think two things are important for mental growth: active things that point at the mind, like cognitive behavioral therapy, shikan or metacognition; and being in situations that undo defense, like empathy and relationships of trust. So much so that I think those two alone are enough. Separation and inclusion. That is, poking at defense and pulling one back to reality, and making a safe situation where defense is not needed. I think that, often, I feel that the balance spoken of in child-rearing and education is about this.
 
 The first is the side of watching one's own mind as an object, the side that points. Watching emotions as objects appears as emotional metacognition in the chapter "[Why are feelings similar to trust hard to tell apart?](#ldd-discern)". Cognitive behavioral therapy and *shikan* (the separate page "[What is shikan?](shikan.html)", in Japanese) are examples of this side.
 
@@ -812,7 +812,7 @@ The second is the enfolding side, of situations that undo protection. What Winni
 
 Of the examples on the enfolding side, pjdhiro says this about what not-knowing points to.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I think it was the Jungians such as Hayao Kawai: when one comes to have the same experience as the client, like empathy or countertransference, the subjective state at that time is re-experiencing, just as it is, the sense of "not knowing" the conflicts and problems the client carries. I think that's what it said. It's that state of being troubled, lost and at a loss. Not knowing what to do. Not knowing what is wrong either. Not knowing the problem or the solution. That kind of not-knowing.
+<strong>pjdhiro's view (translated by Claude):</strong> I think it was the Jungians such as Hayao Kawai: when one comes to have the same experience as the client, like empathy or countertransference, the subjective state at that time is re-experiencing, just as it is, the sense of "not knowing" the conflicts and problems the client carries. I think that's what it said. It's that state of being troubled, lost and at a loss. Not knowing what to do. Not knowing what is wrong either. Not knowing the problem or the solution. That kind of not-knowing.
 
 🚧 Under construction: the theories of Hayao Kawai and the Jungians will be written after reading and checking the full text of the sources.
 
@@ -853,7 +853,7 @@ If fear lay on the side of the other, what is frightening should be frightening 
 
 When considering whether Love-Driven Development could be drawn as a diagram of a mechanism with inputs and outputs, pjdhiro also touched on how that mechanism differs from person to person.
 
-<a id="ldd-stages"></a><strong>pjdhiro's view (translated by Claude):</strong>The details and complexity this system can handle differ by stage of development. But the position of zero and the rough movement are the same. It looks like it will turn out to be something like that.
+<a id="ldd-stages"></a><strong>pjdhiro's view (translated by Claude):</strong> The details and complexity this system can handle differ by stage of development. But the position of zero and the rough movement are the same. It looks like it will turn out to be something like that.
 
 Research on adult development writes that the mechanism by which people make meaning of themselves and the world is reorganized several times over a lifetime, and has called each of these a stage (see also: [What are developmental stages?](developmental-stages.html), in Japanese; a trial figure placing on a circle how the range of the self moves with the stages is "[Placing active, passive and Falling on the circle of development (trial)](self-stage-circle.html)", in Japanese). Cook-Greuter writes that the main anxieties and the defenses often used change from stage to stage.
 
@@ -899,7 +899,7 @@ For example, you may feel that you yourself know best whether you trust someone.
 
 pjdhiro sees the reason the word trust gets confused this way.
 
-<a id="ldd-discern"></a><strong>pjdhiro's view (translated by Claude):</strong>The word trust is confusing because, depending on the subject's state and environment, it occurs in every kind of case. Even something others could not call trust, even something irrational, the subject ends up feeling as trust. Like faith.
+<a id="ldd-discern"></a><strong>pjdhiro's view (translated by Claude):</strong> The word trust is confusing because, depending on the subject's state and environment, it occurs in every kind of case. Even something others could not call trust, even something irrational, the subject ends up feeling as trust. Like faith.
 
 Some research has found that how far similar feelings can be told apart differs from person to person, and theories of development have also written of it as changing with growth in the same person. Cook-Greuter writes that the fineness of the words for expressing feelings changes with each stage of ego development. The table below sums up that description stage by stage. The names of the stages are the same as in the table of the previous chapter.
 
@@ -921,7 +921,7 @@ Reading the table from top to bottom, the way feelings are distinguished changes
 
 When thinking about the flow of Part 4, pjdhiro said this about what is difficult in this part.
 
-<strong>pjdhiro's view (translated by Claude):</strong>The problem is a matter of the degree of emotional metacognition, like: can one tell trust, faith and expectation apart?
+<strong>pjdhiro's view (translated by Claude):</strong> The problem is a matter of the degree of emotional metacognition, like: can one tell trust, faith and expectation apart?
 
 Emotional metacognition is watching one's own emotions as objects. Even if they are hard to separate inside the person, what can be told apart from outside can be lined up. The chapters that follow take up the similar feelings grouped by viewpoint of psychological theory, and line up where they can be told apart from trust from outside. Each theory, like one of [the blind men feeling the elephant](#ldd-blind-elephant), touches one aspect of the elephant. Each time the viewpoint changes, another aspect of trust and reassurance comes into view.
 
@@ -969,13 +969,13 @@ A word often mixed up with trust in everyday life is expectation. Is expectation
 
 James Stockdale, a US Navy officer taken prisoner in the Vietnam War, was held in a prison camp from 1965 to 1973, with no date of release set. Later, asked by the management researcher Jim Collins who did not make it out alive, he answered that it was the optimists. They expected to be out by Christmas. When that failed, they set their expectation again on Easter, then on Thanksgiving, and died in despair. Stockdale himself, he says, never let go of the belief that he would get out in the end, while continuing to face the harsh reality of the present.
 
-<a id="ldd-expect"></a><strong>pjdhiro's view (translated by Claude):</strong>Shinya Nitta poses the question "Is expectation bad?" and answers it. I agree from experience, and I think the kickoff comes after expectation is betrayed. After that, people despair, blame others, or accept.
+<a id="ldd-expect"></a><strong>pjdhiro's view (translated by Claude):</strong> Shinya Nitta poses the question "Is expectation bad?" and answers it. I agree from experience, and I think the kickoff comes after expectation is betrayed. After that, people despair, blame others, or accept.
 
 In Shinya Nitta's theory, expectation is also called *ate* (counting on someone). It is the movement of the mind in which a self trying to be perfect counts on the other as omnipotent; Nitta counts it among the mind's moves to protect itself from discomfort, and also places it as the source of compulsion. About trust, Nitta writes of a different movement. Rather than hiding one's fragility and trying to be perfect, when the other supports that fragility, trust in the other wells up. Trust, Nitta writes, is born from forming relationships of mutual help.
 
 pjdhiro gives this example of blaming others when expectations are not met in practice.
 
-<a id="ldd-uncertain-practice"></a><strong>pjdhiro's view (translated by Claude):</strong>I think this is the cause of being told that the word business conception, or the concept of project design, is not as useful as one expects, or being sneered at with "that's not a vision, it's a delusion". I think it is an example of blaming others when "expectation" is not met in practice.
+<a id="ldd-uncertain-practice"></a><strong>pjdhiro's view (translated by Claude):</strong> I think this is the cause of being told that the word business conception, or the concept of project design, is not as useful as one expects, or being sneered at with "that's not a vision, it's a delusion". I think it is an example of blaming others when "expectation" is not met in practice.
 
 Seeing the other or a plan only in its good aspects is one of the places where vision is easily misunderstood, and we look at it in the section on vision in the chapter "[Where are the words of business misunderstood?](business-words-en.html#ldd-vision)".
 
@@ -983,7 +983,7 @@ The working notes of "What Is Consciousness" make a provisional arrangement that
 
 pjdhiro says this about what the word trust is applied to.
 
-<strong>pjdhiro's view (translated by Claude):</strong>In what I call trust, I feel something like a vector heading toward stability and integration, and I apply the word to that.
+<strong>pjdhiro's view (translated by Claude):</strong> In what I call trust, I feel something like a vector heading toward stability and integration, and I apply the word to that.
 
 That some things feel like trust to the person but cannot be called trust by others was seen in the chapter "[Why are feelings similar to trust hard to tell apart?](#ldd-discern)". Since what trust is is still being searched for, this page does not settle on one, and lines up several aspects.
 
@@ -1007,19 +1007,19 @@ Sources: pages on Shinya Nitta's website "Seishin bunseki tōgō riron" (in Japa
 
 The previous chapter saw that after an expectation is betrayed, people despair, blame others, or accept. How is that acceptance connected with trust? In a dialogue about acceptance, pjdhiro lines up two flows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Kübler-Ross's "acceptance of death" sets the psychological changes of the dying as five stages: "denial", "anger", "bargaining", "depression", "acceptance". I think this fits quite well for "acceptance" other than of death too. And a person named Shinya Nitta holds that recovery from social withdrawal proceeds "expectation", "conceit", "meddling", "being betrayed", "resignation". Anger produces withdrawal. In bargaining, predictions of the future such as anticipation and wariness come in. When betrayed, one becomes depressed. Acceptance is achieved by giving up, by letting go. I think the two are similar.
+<strong>pjdhiro's view (translated by Claude):</strong> Kübler-Ross's "acceptance of death" sets the psychological changes of the dying as five stages: "denial", "anger", "bargaining", "depression", "acceptance". I think this fits quite well for "acceptance" other than of death too. And a person named Shinya Nitta holds that recovery from social withdrawal proceeds "expectation", "conceit", "meddling", "being betrayed", "resignation". Anger produces withdrawal. In bargaining, predictions of the future such as anticipation and wariness come in. When betrayed, one becomes depressed. Acceptance is achieved by giving up, by letting go. I think the two are similar.
 
 The move from "being betrayed" to "resignation" in Nitta's sequence that pjdhiro cites corresponds to acceptance, among the three that follow a betrayed expectation (despair, blaming others, acceptance). pjdhiro later restated what these two sequences point to from the side of expectation and defense (on levels of defense, see the chapter "[The mind has mechanisms to protect itself](#ldd-defense)").
 
-<strong>pjdhiro's view (translated by Claude):</strong>Expectation is useful when starting to move, but it often ends in disappointment, and one is let down. But from there one sets out toward acceptance. I think this means psychological defense loosening and moving toward mature defense.
+<strong>pjdhiro's view (translated by Claude):</strong> Expectation is useful when starting to move, but it often ends in disappointment, and one is let down. But from there one sets out toward acceptance. I think this means psychological defense loosening and moving toward mature defense.
 
 pjdhiro sees that attitude of acceptance as a healthy way of holding expectations, like this.
 
-<strong>pjdhiro's view (translated by Claude):</strong>An attitude that can accept even ending in disappointment (accepting reality) is probably the healthy way to hold expectations. That attitude gives others reassurance, and I think it is close to the word self-confidence. It does not become something that worries others and drags them in. However, using it cleverly can lead to attracting people, drawing them in, and using it in marketing to make money, so judging good and bad is difficult.
+<strong>pjdhiro's view (translated by Claude):</strong> An attitude that can accept even ending in disappointment (accepting reality) is probably the healthy way to hold expectations. That attitude gives others reassurance, and I think it is close to the word self-confidence. It does not become something that worries others and drags them in. However, using it cleverly can lead to attracting people, drawing them in, and using it in marketing to make money, so judging good and bad is difficult.
 
 Acceptance is not only something that turns toward the other person or reality after an expectation fails. While rereading this reader, pjdhiro placed acceptance turned toward oneself at the start of self-actualization.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I think self-acceptance is at the first position of self-actualization. You could also call it self-approval. You could also call it trust in oneself. Being convinced of oneself including what one cannot do and one's bad parts. That attitude has confidence. There is no pretense. A state that has accepted weakness. Because there is no defense of weakness, there is also little anxiety. To be precise, anxiety does arise, but one can be with the anxiety. I think this is one definition of courage. I think it is one definition of reassurance.
+<strong>pjdhiro's view (translated by Claude):</strong> I think self-acceptance is at the first position of self-actualization. You could also call it self-approval. You could also call it trust in oneself. Being convinced of oneself including what one cannot do and one's bad parts. That attitude has confidence. There is no pretense. A state that has accepted weakness. Because there is no defense of weakness, there is also little anxiety. To be precise, anxiety does arise, but one can be with the anxiety. I think this is one definition of courage. I think it is one definition of reassurance.
 
 Maslow wrote that the need for self-actualization clearly emerges as the needs for physiology, safety, love and esteem come to be satisfied to some degree first, and also wrote that, about self-actualization, little is yet known either experimentally or clinically (1943). pjdhiro's view places at its start accepting oneself including what one cannot do and one's bad parts, and sees it both as trust in oneself and as one definition of reassurance. The healthy way of holding expectations in the previous chapter and this self-acceptance are both spoken of in words of confidence and reassurance. The history of the word self-actualization, and the theories that have placed accepting at the core of self-actualization, are looked at in "[What is self-actualization?](self-realization.html)" (in Japanese).
 
@@ -1059,11 +1059,11 @@ There is also a study that followed people for a year after a bad result became 
 
 While thinking about where in this reader to treat the anxiety of not being able to see ahead, pjdhiro said this.
 
-<strong>pjdhiro's view (translated by Claude):</strong>The feeling of anxiety is very important. It is not the opposite of reassurance either.
+<strong>pjdhiro's view (translated by Claude):</strong> The feeling of anxiety is very important. It is not the opposite of reassurance either.
 
 On what anxiety is, pjdhiro cites one definition from the theory of the psychiatrist Shinya Nitta.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I like Shinya Nitta's definition: something like the dissociation that happens when returning from a state of psychological defense to facing reality.
+<strong>pjdhiro's view (translated by Claude):</strong> I like Shinya Nitta's definition: something like the dissociation that happens when returning from a state of psychological defense to facing reality.
 
 Nitta writes that "anxiety is precisely dissociation". Dissociation in Nitta's sense is a movement exactly opposite to the work that protects the mind (defense): the protection peels away, and the unpleasant self that had been protected comes out. In Nitta's explanation, when dissociation is still partly subject to defense and control, symptoms centered on anxiety come to the fore. Nitta writes that the two go back and forth, as "defense ⇔ dissociation", and writes of the movement of the protection peeling away as something everyone has. Read with this definition, anxiety wells up where the protection comes undone and one begins to face what one had not been looking at. The faith and idealization seen in this group are moves on the side of that protection.
 
@@ -1145,11 +1145,11 @@ In Act 3 of Shakespeare's *Othello*, the general Othello, right after seeing his
 
 On a page that made the five stages of creation into a diagram, pjdhiro named this move as a phenomenon to be especially careful of, and later restated it like this.
 
-<a id="ldd-idealize"></a><strong>pjdhiro's view (translated by Claude):</strong>Like Nonaka's three excesses, anything in excess is as bad as falling short. Self-destruction through excessive "good" is a phenomenon I feel around the various things that pass for "correct answers": one easily judges the fluctuation on the opposite side as "bad", chooses only the "good", and goes to excess and becomes fixed. Examples: justice, perfection, affection, value, being creative, knowledge, diversity, joy, power, peace.
+<a id="ldd-idealize"></a><strong>pjdhiro's view (translated by Claude):</strong> Like Nonaka's three excesses, anything in excess is as bad as falling short. Self-destruction through excessive "good" is a phenomenon I feel around the various things that pass for "correct answers": one easily judges the fluctuation on the opposite side as "bad", chooses only the "good", and goes to excess and becomes fixed. Examples: justice, perfection, affection, value, being creative, knowledge, diversity, joy, power, peace.
 
 On the same day, pjdhiro went on like this.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I feel that even confident, idealistic policies have self-destruction through excessive "good".
+<strong>pjdhiro's view (translated by Claude):</strong> I feel that even confident, idealistic policies have self-destruction through excessive "good".
 
 Psychoanalysis has called the movement of seeing the other as larger and higher than they really are idealization (Freud 1914). Klein tied it to the movement of selecting only the good aspects and seeing the opposite aspects split off, and counted idealization among the early moves that protect against anxiety, and at the same time wrote that it is part of normal development (1946). The infant holds the satisfying object and the frustrating object apart, and protects itself from the terrifying aspect by enlarging the good aspect. What pjdhiro's fixing of "good", Klein's idealization and Nitta's *ate* have in common is a movement of selecting and enlarging the good aspect and keeping the opposite side split off.
 
@@ -1189,7 +1189,7 @@ There is a view that being able to stand on one's own feet without relying on ot
 
 Because there is someone to return to, one can go out into unfamiliar places. Around the time of writing the sister reader "Isn't Love like gravity?", pjdhiro looked back on a year of working with AI using the image of the umbilical cord (the chapter "[What comes into view when Love is laid over gravity?](#ldd-center)") like this.
 
-<a id="ldd-safety"></a><strong>pjdhiro's view (translated by Claude):</strong>For me, this year of collaborating with AI was exactly a sense of reassurance between me and a boundless AI, the brain of the world. Connected by an umbilical cord, entrusting my arguments with reassurance.
+<a id="ldd-safety"></a><strong>pjdhiro's view (translated by Claude):</strong> For me, this year of collaborating with AI was exactly a sense of reassurance between me and a boundless AI, the brain of the world. Connected by an umbilical cord, entrusting my arguments with reassurance.
 
 Winnicott wrote that the chief characteristic of infancy is dependence (1960). Wherever there is an infant there is always someone caring for it, and at first infant and care are one unit that cannot be separated. Winnicott called not only physically holding the infant but the whole of the provision surrounding the infant "holding", and wrote that it is reliable, not mechanically, but in a way that includes empathy for the other. Dependence is at first a dependence in which the infant is not even aware of the care, and later becomes a dependence aware of needing care. From there, Winnicott writes, as memories of care accumulate and a feeling of being able to rely on the environment (confidence) grows, the infant moves in the direction of managing without actual care.
 
@@ -1223,7 +1223,7 @@ It was also said that holding a sense of something being off without resolving i
 
 When one feels helpless, someone who is beside one and holds one's hand is a support. Then what about when the other person is not there? Eisenberger and colleagues gave heat pain to women who were in long-term relationships, while showing them photographs of their partner, of a stranger and of an object (2011). The relationships had lasted three and a half years on average, from nine months to thirteen years, and three of the women were married. While they were looking at their partner's photograph, the unpleasantness of the pain was reported as weaker than with the other photographs, and in trials with strong pain, activity in the brain regions involved in pain was also smaller. With the partner's photograph, compared with a stranger's, a region that works when receiving a signal that one is not in danger was more strongly active, and the longer the relationship had lasted, the more strongly it was active. The partner was not in the room. The authors read the partner's image as working as a safety signal. It can be read that what eased the pain was not the body in front of them but the partner who had come to live, over the years, inside the person who looked.
 
-<a id="ldd-attach"></a><strong>pjdhiro's view (translated by Claude):</strong>Because there is someone one can trust "within". I think it's fine even if they are not physically there, even if they are dead. I think even the memory of one's mother from when one was small is fine.
+<a id="ldd-attach"></a><strong>pjdhiro's view (translated by Claude):</strong> Because there is someone one can trust "within". I think it's fine even if they are not physically there, even if they are dead. I think even the memory of one's mother from when one was small is fine.
 
 Attachment research has written that as children repeatedly experience their relationship with those who raise them, they come to hold that relationship as expectations about themselves and the other. Bowlby called the mental models of oneself and the other that give rise to these expectations internal working models. Internal working model is a term for a relationship remaining in the mind, and it works even when the other is not present. The accumulation includes not only experiences of feeling reassured but also experiences of not being responded to. Seeing trust as expectations accumulated through repetition like this is one aspect seen from the side of attachment research.
 
@@ -1255,7 +1255,7 @@ In the three viewpoints so far, trust and reassurance were seen through their di
 
 About the classification of emotions, pjdhiro speaks like this.
 
-<a id="ldd-emotion"></a><strong>pjdhiro's view (translated by Claude):</strong>As a classification of emotions, what is closest to a definition of Love in the narrow, positive sense is the emotion of trust
+<a id="ldd-emotion"></a><strong>pjdhiro's view (translated by Claude):</strong> As a classification of emotions, what is closest to a definition of Love in the narrow, positive sense is the emotion of trust
 
 Among theories that depict emotions as a small number of basic emotions and their mixtures is Plutchik's theory. In a 2001 paper Plutchik arranged eight basic emotions on a circle and wrote that two adjacent ones, when mixed, become another emotion. In that paper, love is a mixture of joy and acceptance. Acceptance is written as the emotion on meeting a member of one's group, and the word "trusting" is listed as a personality word derived from acceptance. On Plutchik's circle, what is close to trust is placed right next to love.
 
@@ -1267,7 +1267,7 @@ The "love" of the research read here is a narrower word than what this reader wa
 
 In the Part 3 chapter "[People cut out the world with signals of survival and trust](#ldd-signals)", pjdhiro saw the signals as perhaps the survival signals of fight and flight, and mental signals of pleasure and displeasure such as trust and aversion. On the diagram this view came from, pjdhiro wrote this.
 
-<strong>pjdhiro's question (translated by Claude):</strong>Why can a certain species of cannibalistic shrimp breed, with the female shedding its shell and taking the risk to its life? Isn't it because there are switches of fight (anger) and flight (fear), and one more of trust (liking) and aversion? Simply. And human instinct too.
+<strong>pjdhiro's question (translated by Claude):</strong> Why can a certain species of cannibalistic shrimp breed, with the female shedding its shell and taking the risk to its life? Isn't it because there are switches of fight (anger) and flight (fear), and one more of trust (liking) and aversion? Simply. And human instinct too.
 
 On Plutchik's circle, basic emotions face each other, such as anger and fear, and acceptance and disgust. The mixtures of adjacent pairs also face each other in four pairs: aggressiveness (anger and anticipation) and awe (fear and surprise), love (joy and acceptance) and remorse (sadness and disgust), optimism and disappointment, and submission and contempt. Plutchik does not treat two of these pairs specially, apart from the others.
 
@@ -1277,7 +1277,7 @@ Taking out two pairs is pjdhiro's hypothesis. The figure below draws that hypoth
 
 About badness and weakness, and forgiveness and salvation, in the figure, pjdhiro speaks like this.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Badness and weakness are what one wants to defend. This is from Shinya Nitta. Not unhealthy defense, but as healthy emotional processing, forgiveness and salvation too. Forgiveness is gratitude and apology. Shinya Nitta is also the hint for this.
+<strong>pjdhiro's view (translated by Claude):</strong> Badness and weakness are what one wants to defend. This is from Shinya Nitta. Not unhealthy defense, but as healthy emotional processing, forgiveness and salvation too. Forgiveness is gratitude and apology. Shinya Nitta is also the hint for this.
 
 In Shinya Nitta's original text, apology is at the core of the ring of forgiveness (the processing of anger), and gratitude is written as the state of mind when the ring of forgiveness and the ring of salvation (the processing of misery) work at the same time (in the passage dealing with dying people).
 
@@ -1413,7 +1413,7 @@ If love is seen as one of the warm feelings that well up in the chest, nights li
 
 As seen in the chapter at the end of Part 1, "[What has the word Love pointed to?](#ldd-love-history)", lining up what has been called Love makes it very broad. About how to handle this breadth, pjdhiro talks like this.
 
-<a id="ldd-love"></a><strong>pjdhiro's view (translated by Claude):</strong>If you list what is called Love under "What is Love?", it becomes broad. It would be good to make that the starting point. Its driving source. Is it the field or the vortex? The hint is the emotions of acceptance and trust. Or the possibility that the same word is applied to the various aspects we applied it to under "What is value?". In a field called Love, fluctuations of Love and collision, Love is born there, and becomes a bundle of Love. Something like that.
+<a id="ldd-love"></a><strong>pjdhiro's view (translated by Claude):</strong> If you list what is called Love under "What is Love?", it becomes broad. It would be good to make that the starting point. Its driving source. Is it the field or the vortex? The hint is the emotions of acceptance and trust. Or the possibility that the same word is applied to the various aspects we applied it to under "What is value?". In a field called Love, fluctuations of Love and collision, Love is born there, and becomes a bundle of Love. Something like that.
 
 Perhaps the same single word is applied to various aspects. People give names to vortices of a size easy to perceive (the fold "[Words are names for the vortices seen between the waves](ldd-creation-en.html#ldd-vortex)"). The narrowest way of cutting out Love is as a feeling, such as falling in love or fondness. What pjdhiro wants to call Love includes those feelings, and is what moves them. pjdhiro is not confident enough to state flatly that this is Love, and that is why this reader writes "what I want to call Love".
 
@@ -1427,7 +1427,7 @@ While looking at the schools of strategy in management studies one by one by wha
 
 In the summer of 1932, the physicist Einstein, in a project of the League of Nations' institute, asked Freud, who had founded psychoanalysis, a question by letter: is there a way to free human beings from the calamity of war? In September of that year, Freud wrote his reply from Vienna. Having divided human drives into two, those that seek to unite and those that seek to destroy, he wrote that hardly ever does only one of them work alone. He also wrote that even the love drive directed at an object must borrow the drive to master it in order to obtain that object. In this letter, Freud writes of the two as separate drives.
 
-<a id="ldd-love-not"></a><strong>pjdhiro's view (translated by Claude):</strong>Probably something like a desire for power or domination is in the driving source. Whether that is Love is a very important question, and my guess is that it is one aspect of Love. I think sad things like war happen because of something I want to call Love.
+<a id="ldd-love-not"></a><strong>pjdhiro's view (translated by Claude):</strong> Probably something like a desire for power or domination is in the driving source. Whether that is Love is a very important question, and my guess is that it is one aspect of Love. I think sad things like war happen because of something I want to call Love.
 
 What I want to call Love is not limited to the emotions of romance or liking; emotion is its most easily perceived aspect. Nor does it include only what feels good. It may not even be something to which the yardsticks of good and bad, or rational or not, apply (this hypothesis is left as a question in the chapter "[What is still not known](#ldd-open)"). People are inside it, and they themselves are part of it, so it does not seem to be something one can point to from outside, take out and look at.
 
@@ -1449,7 +1449,7 @@ A vortex is one state of a wave, and a wave one state of the field, and people h
 
 In Shakespeare's *Much Ado About Nothing*, the young nobleman Claudio accuses his bride Hero of unfaithfulness at the wedding and walks away. A friar who was there advises them to announce that Hero has died, and explains why. While people have something, they do not prize it as much as it is worth. Only when it is lacking and lost do they find the good in it that they could not see while they had it.
 
-<a id="ldd-love-faces"></a><strong>pjdhiro's view (translated by Claude):</strong>The field may be Love, or the fluctuations and waves of the field may be Love. The figure of producing vortices as if in opposition from exactly opposite directions may be close to Love. I think it is precisely because the phenomenon there is easy to perceive that people lumped it together as romance and love
+<a id="ldd-love-faces"></a><strong>pjdhiro's view (translated by Claude):</strong> The field may be Love, or the fluctuations and waves of the field may be Love. The figure of producing vortices as if in opposition from exactly opposite directions may be close to Love. I think it is precisely because the phenomenon there is easy to perceive that people lumped it together as romance and love
 
 What I want to call Love has the aspect of a center that does not move and looks as if nothing is there, like the center of a gravity well (the chapter "[What comes into view when Love is laid over gravity?](#ldd-well)"). It also has the aspect of the field people are in and its distortion, and the aspect of the figure of fluctuations of the field and opposing things meeting and producing vortices. Because one is inside, the field itself cannot be observed directly. What can be observed are the things moved by the distortion, and the signals that well up in the body. pjdhiro also estimates that the wave motion that makes up matter and love in the broad sense may follow the same laws, and sees the mind, as an apparatus of interpretation, as perceiving that as love and emotion (see also: [Supplementary material — structural similarities with physics](#ldd-physics)).
 
@@ -1473,7 +1473,7 @@ pjdhiro likens what is felt there to a feeling of calm, as if the presence of a 
 
 pjdhiro writes of not being able to see beyond it as stability, not anxiety.
 
-<a id="ldd-love-unseen"></a><strong>pjdhiro's experience (translated by Claude):</strong>Boundlessness cannot be seen beyond. And yet it is not instability but a sense of stability.
+<a id="ldd-love-unseen"></a><strong>pjdhiro's experience (translated by Claude):</strong> Boundlessness cannot be seen beyond. And yet it is not instability but a sense of stability.
 
 When one cannot see ahead, people may feel anxiety. What anxiety is was seen in the chapter "[What is anxiety?](#ldd-uncertain)" in Part 5.
 
@@ -1511,7 +1511,7 @@ Attachment research has seen people as holding, in their minds, images of others
 
 However, what has been measured is the effect of images of others who can be named. There are also experiments that measured something close to an other given no name. When people were asked to record, moment by moment, how strongly they felt an invisible presence while watching footage of magnificent nature, the sense lasted from beginning to end, and afterward it was felt not as an agent like a god or Buddha, but as something like the air enveloping nature.
 
-<a id="ldd-fujin"></a><strong>pjdhiro's view (translated by Claude):</strong>I express this by applying the word Fūjin, the wind god.
+<a id="ldd-fujin"></a><strong>pjdhiro's view (translated by Claude):</strong> I express this by applying the word Fūjin, the wind god.
 
 The other is an experiment that exposed people to words suggesting the sacred, without their noticing that this was a manipulation. In a task of rearranging sentences, words such as spirit, divine and sacred were mixed in. The words could be read, but people did not notice that they were a manipulation related to the later task. Then the brain-wave response was measured when people made errors on a subsequent task. This response is held to be linked to bracing against one's own errors. In people who believe in God, this response became smaller. In people who do not, it became larger instead. The authors conclude that for believers, religion may soften anxious responses to one's own errors.
 
@@ -1568,7 +1568,7 @@ Sources (pjdhiro's words on Fūjin, in Japanese): salvation and forgiveness = pj
 
 By what logic the signal of trust wells up is not yet known. About what people compare things against when they feel something is off, or good or bad, pjdhiro estimates like this.
 
-<strong>pjdhiro's estimate (translated by Claude):</strong>Maybe part of it is evaluating by similarity to the experience of reassurance. From when we were fetuses. When I do metacognition I feel that kind of stability. When only the one who observes remains, I feel something like a connection with others somewhere. Like a wormhole. Maybe the gap from that sense is used as the measure of a sense of something being off, or of good and bad. Beauty, goodness and so on.
+<strong>pjdhiro's estimate (translated by Claude):</strong> Maybe part of it is evaluating by similarity to the experience of reassurance. From when we were fetuses. When I do metacognition I feel that kind of stability. When only the one who observes remains, I feel something like a connection with others somewhere. Like a wormhole. Maybe the gap from that sense is used as the measure of a sense of something being off, or of good and bad. Beauty, goodness and so on.
 
 A wormhole is something considered in physics as a bridge connecting two distant places (for the physics, see "[A bridge that is connected but cannot be crossed](einstein-rosen-bridge.html)" (in Japanese); it was set beside pjdhiro's image in [chapter 4](gravity-love.html#gl-manager) of the sister reader "Isn't Love like gravity?", in Japanese).
 
@@ -1590,7 +1590,7 @@ How can something one is inside and cannot see be understood through an analogy?
 
 pjdhiro has likened the stability felt beyond metacognition to the umbilical cord and the mother ([the stability of being connected without confirming](#ldd-love-umbilical)). About that analogy, pjdhiro adds this.
 
-<a id="ldd-love-like"></a><strong>pjdhiro's image (translated by Claude):</strong>As an expression I used the analogy of the umbilical cord and the mother, but a fetus probably does not recognize that there is a mother in the first place. In the same way, the field or the great ocean is something one does not know.
+<a id="ldd-love-like"></a><strong>pjdhiro's image (translated by Claude):</strong> As an expression I used the analogy of the umbilical cord and the mother, but a fetus probably does not recognize that there is a mother in the first place. In the same way, the field or the great ocean is something one does not know.
 
 pjdhiro has used many analogies: gravity; the sea, waves and vortices; a field made of grains; the umbilical cord; the wormhole. What each analogy is meant to show is as follows.
 
@@ -1634,7 +1634,7 @@ If someone else had already discussed the same thing as what I want to call Love
 
 Having seen introductions to that theory through a web search, pjdhiro sees it as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>As I thought, when I look at the introductions to agapasm that come up when I search the web, they express the driving source and development, don't they. It's as if I am reinventing the wheel.
+<strong>pjdhiro's view (translated by Claude):</strong> As I thought, when I look at the introductions to agapasm that come up when I search the web, they express the driving source and development, don't they. It's as if I am reinventing the wheel.
 
 Lining up where the theories are alike and where they differ gives the following.
 
@@ -1677,7 +1677,7 @@ Japanese papers and translations, and an order for reading other papers, are lis
 
 Here we return to the question posed at the very start of Part 1.
 
-<a id="ldd-conclusion"></a><strong>pjdhiro's question (translated by Claude):</strong>What drives us to do projects? What drives us to live?
+<a id="ldd-conclusion"></a><strong>pjdhiro's question (translated by Claude):</strong> What drives us to do projects? What drives us to live?
 
 At the head of Part 1, we began from the picture that first there are goals and plans, and people move along them. Going through the parts so far, the answer takes another form.
 
@@ -1689,7 +1689,7 @@ People move when they feel that something is missing. That missingness is usuall
 
 In the table in "[What has management studies seen as the driving source?](#ldd-management)", markets, goals, motivation and the entrepreneur's mind are lined up as driving sources. Following on from the point that there is no framework for analyzing the founders of family businesses that have lasted a thousand years, only about three generations at most, pjdhiro says this.
 
-<strong>pjdhiro's view (translated by Claude):</strong>So management studies and the concept of management are vortices too
+<strong>pjdhiro's view (translated by Claude):</strong> So management studies and the concept of management are vortices too
 
 In every project, people move within the distortion of the field without being able to fully intend or fully control.
 
@@ -1697,7 +1697,7 @@ The table's row for "the inside of the person" was set down as right as long as 
 
 After reading this section, pjdhiro added one viewpoint about the entrepreneur's mind.
 
-<a id="ldd-drift"></a><strong>pjdhiro's view (translated by Claude):</strong>There is a viewpoint I want to add here. Aren't the personality and physical traits called entrepreneurial "manifestations of something equivalent"? For example, being driven by Love toward the direction called results is common to humankind, but some people drift in the direction of money, honor or power, and others are drawn to things that don't make money, like knowledge or descendants. I want to treat this phenomenon, which might be called "personality", as equivalent. Not good and bad, but each being a manifestation. Understanding that leads to "acceptance". And of course to the recognition of separation called diversity.
+<a id="ldd-drift"></a><strong>pjdhiro's view (translated by Claude):</strong> There is a viewpoint I want to add here. Aren't the personality and physical traits called entrepreneurial "manifestations of something equivalent"? For example, being driven by Love toward the direction called results is common to humankind, but some people drift in the direction of money, honor or power, and others are drawn to things that don't make money, like knowledge or descendants. I want to treat this phenomenon, which might be called "personality", as equivalent. Not good and bad, but each being a manifestation. Understanding that leads to "acceptance". And of course to the recognition of separation called diversity.
 
 pjdhiro's view of personality as the strength and tendencies of psychological defense is in the chapter "[The mind has mechanisms to protect itself](#ldd-defense)".
 
@@ -1757,7 +1757,7 @@ The theme of the second half is development. It looks at what the word developme
 
 <a id="ldd-development-why"></a>The second question set out at the opening was "Why do we try to become something different from what we were?" Before turning to this question, we look at what the word development points to. pjdhiro questions the commonplace of moving things along as planned like this.
 
-<a id="ldd-development"></a><strong>pjdhiro's question (translated by Claude):</strong>For example, is the work of business development really something that can be intended, controlled and done consciously?
+<a id="ldd-development"></a><strong>pjdhiro's question (translated by Claude):</strong> For example, is the work of business development really something that can be intended, controlled and done consciously?
 
 ### <span class="toc-sec"></span>Development includes what grows without being intended
 
@@ -1765,7 +1765,7 @@ Seen from the side of research, all three of intention, control and consciousnes
 
 The sequence of envisioning, planning and executing is a description that takes out, from what is happening, the parts people can consciously engage with. In the same time that sequence proceeds, processes not written in the sequence also proceed. Among them are things that have not yet happened: what will likely happen, and what may happen. The "development" of the title points to the whole that includes both. The people who think they are moving it are also inside that whole. pjdhiro puts it like this.
 
-<strong>pjdhiro's view (translated by Claude):</strong>It is the phenomenon of being developed by the me I am not aware of and the environment around me. Though the subject is me.
+<strong>pjdhiro's view (translated by Claude):</strong> It is the phenomenon of being developed by the me I am not aware of and the environment around me. Though the subject is me.
 
 <a id="ldd-asis-tobe"></a>Let us draw this view as a figure, borrowing the form of analysis that compares the current state (as-is) with the target state (to-be). At every point, the me I think I am at that time is heading for the destination. When one looks back and connects the dots, a path that had been drawn toward what I want to call Love comes into view. The gap does not exist from the start as the distance between now and the destination; it arises between the direction at each moment and the path seen afterward.
 
@@ -1832,7 +1832,7 @@ The word development can be taken, as in business development or product develop
 
 After reading this section, pjdhiro posed this question.
 
-<a id="ldd-grow-age"></a><strong>pjdhiro's view (translated by Claude):</strong>To begin with, have we been able to grow intentionally? All the time since we were born. Even as adults, we learn from raising children, learn from customers' complaints, and keep growing without intending to, and then age without wanting to.
+<a id="ldd-grow-age"></a><strong>pjdhiro's view (translated by Claude):</strong> To begin with, have we been able to grow intentionally? All the time since we were born. Even as adults, we learn from raising children, learn from customers' complaints, and keep growing without intending to, and then age without wanting to.
 
 The body receives signals, feelings move, relationships between people change, and the field fluctuates. pjdhiro sees force majeure and events not well understood piling up there too. In the fold "A structure, a viewpoint, a principle, or a process?" in the chapter "[What does Love-Driven Development see as the driving source?](#ldd-what)", it was written that something invisible keeps moving beneath the vision even after it is put into words.
 
@@ -1848,7 +1848,7 @@ The end is not settled as one either. "What Is Creation" places the bundle as a 
 
 Coming undone, drifting apart and going back are also included in development on this page.
 
-<strong>pjdhiro's view (translated by Claude):</strong>The image is like a depth-first search algorithm. I think there is something like exhaustive search that assumes misses. It isn't perfect. But it is reflected in later decisions. If you bundle it in language, it gets called "experience" or "failure". In the sense of a resource needed for development.
+<strong>pjdhiro's view (translated by Claude):</strong> The image is like a depth-first search algorithm. I think there is something like exhaustive search that assumes misses. It isn't perfect. But it is reflected in later decisions. If you bundle it in language, it gets called "experience" or "failure". In the sense of a resource needed for development.
 
 Depth-first search is a way of searching that goes down one path to a dead end, and if it is a dead end, goes back and searches the next path.
 
@@ -1862,7 +1862,7 @@ About vision and planning, pjdhiro holds the stance that vision and planning may
 
 For this stance, pjdhiro named one word to apply.
 
-<a id="ldd-taisho"></a><strong>pjdhiro's view (translated by Claude):</strong>On this, I think the word *taisho* (dealing with things) might be good. For now.
+<a id="ldd-taisho"></a><strong>pjdhiro's view (translated by Claude):</strong> On this, I think the word *taisho* (dealing with things) might be good. For now.
 
 Dealing with things is not directed only at what has already happened. pjdhiro sees envisioning as something done including not only what is happening but also what will likely happen and what may happen, and calls dealing with what has not yet happened dealing with uncertainty.
 
@@ -1911,7 +1911,7 @@ The three are sometimes placed as if nested. In a product development project, f
 
 After reading this section, pjdhiro pointed out that the image of the word plan cannot be shared.
 
-<a id="ldd-plan-word"></a><strong>pjdhiro's view (translated by Claude):</strong>Whether "a plan with a beginning, an end and a goal" refers to the ideal when tackling something for the first time, or to a routine one has done for years — I think the term plan has something psychological in it. Wanting to control the environment, wanting to put responsibility somewhere, wanting agreement. What everyone was faintly aware of, PMBOK 7 brought in line with reality as predictive and adaptive. There must have been people for whom that was inconvenient. To give an analogy, in the project called life, how does each of us think about the significance of making plans? Some of us think they're unreliable, and for others, wishing it would be so becomes energy.
+<a id="ldd-plan-word"></a><strong>pjdhiro's view (translated by Claude):</strong> Whether "a plan with a beginning, an end and a goal" refers to the ideal when tackling something for the first time, or to a routine one has done for years — I think the term plan has something psychological in it. Wanting to control the environment, wanting to put responsibility somewhere, wanting agreement. What everyone was faintly aware of, PMBOK 7 brought in line with reality as predictive and adaptive. There must have been people for whom that was inconvenient. To give an analogy, in the project called life, how does each of us think about the significance of making plans? Some of us think they're unreliable, and for others, wishing it would be so becomes energy.
 
 On this page, people are both subjects of action and one vortex swirling within events. The divisions differ too. A project in general has a set beginning and end. In this page's table, neither the beginning nor the end of development is settled as one. In the five stages of "[What Is Creation](https://uminomae.github.io/project-design-theory/cs/)", the bundle becomes the next field again, and may return to the field without reaching integration. What Is Creation writes the five stages as the process by which beings come into being, not limited to human ideas or skills but including matter, phenomena and the mind.
 
@@ -1931,7 +1931,7 @@ Sources: (in Japanese) *Dejitaru Daijisen* and *Seisenban Nihon kokugo daijiten*
 
 The name Love-Driven Development was given afterward to events encountered again and again ([background and history](#ldd-name)). The driving source is what I want to call Love, and people are inside it. The "driven" in a method's name says what the developer places first and proceeds from (in test-driven development, the tests are written before the program itself). Then do people place what they want to call Love first? pjdhiro sees it this way.
 
-<strong>pjdhiro's view (translated by Claude):</strong>You can't consciously, actively place it first, but sometimes it has already been placed first unconsciously, and from others' point of view, that is the person's own doing.
+<strong>pjdhiro's view (translated by Claude):</strong> You can't consciously, actively place it first, but sometimes it has already been placed first unconsciously, and from others' point of view, that is the person's own doing.
 
 Procedures are written on the premise that the person moving things can manipulate the other, so Love-Driven Development does not take the form of a procedure. Even so, people do not do nothing. Where not everything can be controlled, people deal with what is happening and with what may happen. What this page writes is the structure and process of that phenomenon. To this question, pjdhiro answers that Love-Driven Development is "both an analysis of the phenomenon and a way of dealing with it" (on the word dealing, see the fold "[Procedures, and the stance toward vision and planning](#ldd-taisho)").
 
@@ -1959,7 +1959,7 @@ Sources: [IT glossary e-Words, "Test-driven development"](https://e-words.jp/w/%
 
 After reading this reader, pjdhiro named the philosopher Wilber's integral theory.
 
-<a id="ldd-wilber"></a><strong>pjdhiro's view (translated by Claude):</strong>I think Wilber's integral theory is close too. The process of development. I don't remember the driving source
+<a id="ldd-wilber"></a><strong>pjdhiro's view (translated by Claude):</strong> I think Wilber's integral theory is close too. The process of development. I don't remember the driving source
 
 In a 1997 paper, Wilber looked at consciousness and its development from four aspects: the inside of one person (intention), the outside of one person (behavior), the inside of a group (culture), and the outside of a group (society). Every aspect, Wilber writes, unfolds through a dozen or so stages. And he wrote that inner consciousness can continue a process of transcending while including the earlier stages.
 
@@ -1973,7 +1973,7 @@ There are also places that look different. Wilber gives Eros a direction toward 
 
 After reading this section, pjdhiro restated Eros and Agape in pjdhiro's own words.
 
-<a id="ldd-wilber-eros-agape"></a><strong>pjdhiro's view (translated by Claude):</strong>A feeling of seeking, and a feeling of embracing, right. A positive activeness, and an active passivity like acceptance. I treat both of those driving sources, while they stay vague, as what I want to call Love.
+<a id="ldd-wilber-eros-agape"></a><strong>pjdhiro's view (translated by Claude):</strong> A feeling of seeking, and a feeling of embracing, right. A positive activeness, and an active passivity like acceptance. I treat both of those driving sources, while they stay vague, as what I want to call Love.
 
 Wilber wrote what reaches up and what embraces what came before and reaches down separately, under the two names Eros and Agape. This reader does not separate the two, and keeps them under one name. If only the upward direction is seen as the driving source, the movement of the embracing side is placed outside the driving. If both are put into what I want to call Love, both seeking and moving forward and accepting can be read as movements within the same driving.
 
@@ -2021,7 +2021,7 @@ Then how can this view be used on the side of giving something form? If the reco
 
 When we hear the word design, we picture the work of a maker shaping a form accurately and beautifully. There is a map that set aside that "accurately". The London Underground map that Harry Beck put together in 1931 was not geographically accurate. It did not place the stations or the distances between them as they are above ground; it chose to make it clear at a glance where each line connected and where one could change trains. The Underground company at first rejected it as too radical. When it was issued on trial in 1932 and passengers' opinions were heard, it was well received, and it was printed the following year. What decided the merit of this map was less its accuracy as a map than the way it was used by people looking for connections underground. It can be read that the work of giving form did not end when the map was drawn, but continued until its merit was recognized within the people who used it.
 
-<a id="ldd-design-field"></a><strong>pjdhiro's view (translated by Claude):</strong>Regarding a project's vision, design and way of working, the recognition and creation of value is design work.
+<a id="ldd-design-field"></a><strong>pjdhiro's view (translated by Claude):</strong> Regarding a project's vision, design and way of working, the recognition and creation of value is design work.
 
 The chapters so far have seen that the state of feeling value is in the consciousness of the one who receives, and that creation is the process in which field and fluctuation produce vortices. If so, what the work called design engages with is both what is given form (the vortex) and the field in which it is born and received. Engaging with the field can be read as working with attention not only to the thing given form and the people who make it, but also to the circumstances and relationships around it, and the oppositions and fluctuations in them. Even engaging with the field does not mean vortices are born as one wishes.
 
@@ -2029,11 +2029,11 @@ The chapters so far have seen that the state of feeling value is in the consciou
 
 First, from the field of the receiving side. pjdhiro sees it like this.
 
-<strong>pjdhiro's view (translated by Claude):</strong>People who can see only vortices take the fluctuations of the field lightly.
+<strong>pjdhiro's view (translated by Claude):</strong> People who can see only vortices take the fluctuations of the field lightly.
 
 For example, pjdhiro says, a job posting seeking a creator who embeds value in products is not a wrong action. But people who believe in it wholeheartedly, pjdhiro also says, will trouble the creator with nonsensical instructions after hiring. And after that, pjdhiro says, the creator may achieve value creation while being puzzled by the instructions. As a likely scene of nonsensical instructions, pjdhiro gives the following example.
 
-<strong>pjdhiro's example (translated by Claude):</strong>(pjdhiro's words, restated at pjdhiro's request) The maker asks: "We don't need market research, so let me make a good product. I want to see the places where customers actually use it and sense it through empathy, so let me go." To this, the hiring side replies: "There is research that has estimated the field, so look at that report."
+<strong>pjdhiro's example (translated by Claude):</strong> (pjdhiro's words, restated at pjdhiro's request) The maker asks: "We don't need market research, so let me make a good product. I want to see the places where customers actually use it and sense it through empathy, so let me go." To this, the hiring side replies: "There is research that has estimated the field, so look at that report."
 
 pjdhiro sees that [language, symbols and numbers are cut-outs of one aspect, pointing at the vortices of the field](ldd-creation-en.html#ldd-vortex). A report is the field put into words and numbers, and is on the side of the vortex. Going to the field is going to touch, with one's body, the fluctuations of the field that produce that vortex.
 
@@ -2045,7 +2045,7 @@ pjdhiro sees that [language, symbols and numbers are cut-outs of one aspect, poi
 
 Next, the field on the making side. The previous chapter read the person who makes as one vortex in the field too. pjdhiro's experience cited in the chapter "[What drives a project?](#ldd-question)" (it seems as if I am trying to make it, but it is born as if the field were swirling into a vortex) was about the results of design and vision. pjdhiro also saw that looking only at the vortex called the individual tends to make one take lightly the field and the oppositions and fluctuations in it. About people and organizations that produce results, pjdhiro says this.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I sometimes see people or organizations that seem to reproduce "producing results in any environment". It might be genius, might be the strength to see things through, might be chance, or they might only be pretending to be able to reproduce it. I often think there could be more viewpoints on "producing results".
+<strong>pjdhiro's view (translated by Claude):</strong> I sometimes see people or organizations that seem to reproduce "producing results in any environment". It might be genius, might be the strength to see things through, might be chance, or they might only be pretending to be able to reproduce it. I often think there could be more viewpoints on "producing results".
 
 🚧 Concrete cases of the field on the making side, and pjdhiro's remarks on them, are under construction.
 
@@ -2074,7 +2074,7 @@ Read in this page's words, design rules look closer to arrangements on the side 
 
 Then what moves thinking itself? In the same chapter 1, Dewey placed the origin of thinking in some perplexity, confusion or doubt. He also wrote that thinking is not a case of spontaneous combustion, that there is something that occasions it. pjdhiro sees it this way.
 
-<strong>pjdhiro's view (translated by Claude):</strong>The driving source of thinking is a mystery too. It might be Love. Desire for knowledge, or deficiency, for the sake of a sense of reassurance.
+<strong>pjdhiro's view (translated by Claude):</strong> The driving source of thinking is a mystery too. It might be Love. Desire for knowledge, or deficiency, for the sake of a sense of reassurance.
 
 <details><summary>Sources</summary>
 
@@ -2106,7 +2106,7 @@ When we hear the word analysis, we picture someone pursuing a single way of seei
 
 Arranging the input also has this shape. When one asks of the words and numbers one has received whether one is treating vortices as vortices, then where one had been looking only at shapes with names, one more direction is added: seeing from the side of the field that produces those shapes.
 
-<a id="ldd-effects"></a><strong>pjdhiro's view (translated by Claude):</strong>With many viewpoints, understanding and expressive power become like a number line becoming a plane. …… One is less often misled by things easy to perceive, like vortices.
+<a id="ldd-effects"></a><strong>pjdhiro's view (translated by Claude):</strong> With many viewpoints, understanding and expressive power become like a number line becoming a plane. …… One is less often misled by things easy to perceive, like vortices.
 
 pjdhiro sees the effects of arranging the input as, at a light estimate, of two kinds: analysis becoming sharper, and biases decreasing. pjdhiro also names others, such as understanding the conditions of application, being able to give consideration to qualitative matters, and becoming stronger against change. As viewpoints and dimensions increase, what was seen as a single row of numbers comes to be seen as a plane, and the error of treating named vortices as things cut off from the field becomes less likely. One can see how far theories and common sense work, and becomes less likely to miss what does not show up in numbers, what happens outside the plan, and what may happen from now on. However, knowing Love-Driven Development does not promise success. Its advantage may lie in not lowering the probability of success. How it works also changes with the cognitive level and personality of the person using it.
 
@@ -2171,11 +2171,11 @@ A case of pjdhiro's way of layering several ways of seeing when analyzing the pr
 
 <a id="ldd-use-3"></a>One comes to see how far theories and common sense work. pjdhiro sees this as a major contribution of this reader.
 
-<strong>pjdhiro's view (translated by Claude):</strong>By lining up the major existing cultures, values and viewpoints, putting into words what each is driven by, and coming to know what I want to call Love in order to deal with things they cannot explain or that don't go well with them, won't we notice that what was held to be good was conditional?
+<strong>pjdhiro's view (translated by Claude):</strong> By lining up the major existing cultures, values and viewpoints, putting into words what each is driven by, and coming to know what I want to call Love in order to deal with things they cannot explain or that don't go well with them, won't we notice that what was held to be good was conditional?
 
 As examples where those conditions come into view, pjdhiro names metacognition and taking others' perspectives.
 
-<strong>pjdhiro's view (translated by Claude):</strong>For example, metacognition is the objectification of the self, and taking others' perspectives means growth for a certain stage of development, but for people who have already reached that stage it means stagnation. In this way we can pin down the range in which existing theories work.
+<strong>pjdhiro's view (translated by Claude):</strong> For example, metacognition is the objectification of the self, and taking others' perspectives means growth for a certain stage of development, but for people who have already reached that stage it means stagnation. In this way we can pin down the range in which existing theories work.
 
 Whether taking others' perspectives is good changes, in pjdhiro's view, with which stage of development the person is at. [The question of profit and the long term](business-words-en.html#ldd-profit) is also one pjdhiro gave as an example of something held to be good being a conditional right answer. In this page's tables, each condition is written in the "Situations where it works" column of [the management studies table](#ldd-management) and the "Conditions under which it works" row of [the tables of the words of the mind](business-words-en.html#ldd-words).
 
@@ -2241,7 +2241,7 @@ Sources: Jobs (2005) "[You've got to find what you love](https://news.stanford.e
 
 pjdhiro likens Love-Driven Development to test code.
 
-<strong>pjdhiro's view (translated by Claude):</strong>It's one of many pieces of test code. There are things my theory can break down. Like clearing up misunderstandings. It differs with the user's cognitive level and personality too. There is such a thing as fit.
+<strong>pjdhiro's view (translated by Claude):</strong> It's one of many pieces of test code. There are things my theory can break down. Like clearing up misunderstandings. It differs with the user's cognitive level and personality too. There is such a thing as fit.
 
 As the quotation says, how it works changes with the cognitive level and personality of the person using it. As written about the people who make, in the value creation section of the chapter "[Where are the words of business misunderstood?](business-words-en.html#ldd-creation)", the person using it can also be seen as one vortex. Those who use it are not necessarily managers or those who give instructions.
 
@@ -2251,7 +2251,7 @@ As the quotation says, how it works changes with the cognitive level and persona
 
 pjdhiro says there are also clients who push "should" arguments, such as "a professional should be able to make it without doing such research". This can be read as the view that creation is something managed by people's ability, coming out as a "should" argument.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Maybe it's a way of surviving so as not to get dragged in by clients like that.
+<strong>pjdhiro's view (translated by Claude):</strong> Maybe it's a way of surviving so as not to get dragged in by clients like that.
 
 If one understands that the instruction comes from seeing value only on the side of symbols and creation only on the side of ability, one may be spared from taking the "should" argument as one's own inadequacy.
 
@@ -2262,7 +2262,7 @@ If one understands that the instruction comes from seeing value only on the side
 <a id="ldd-profit-aware"></a>
 pjdhiro sees value as born in the customer's consciousness and changing with the customer's knowledge and consciousness. pjdhiro sees that if society does not recognize pollution or side effects, even bad products have value; selling products full of whitewashing and side effects makes more money, and those who know about it don't make money because of their ethics.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Making money in business and being able to recognize value are separate. Often you make more money not knowing. It is also a realization that it's decided by fit with customers.
+<strong>pjdhiro's view (translated by Claude):</strong> Making money in business and being able to recognize value are separate. Often you make more money not knowing. It is also a realization that it's decided by fit with customers.
 
 Without judging by good and bad, one can look, as a structure, at what is recognized as value.
 
@@ -2286,13 +2286,13 @@ Following the answer of the first half, what moves the whole of what is called d
 
 <a id="ldd-debug"></a>The work of development has stages of checking and fixing what was made, such as testing, debugging and refactoring. These can look like unglamorous work for maintaining quality, and seem separate from creation, which produces something new. What are the stages of checking and fixing for?
 
-<strong>pjdhiro's view (translated by Claude):</strong>Debugging and refactoring may also exist for creation. At least in the sense of self-renewal. I think it gains something like mental strength that doesn't let others manipulate your life and doesn't create hesitation in your thinking. It doesn't mean not listening to others. It's for taking them as reference and including them.
+<strong>pjdhiro's view (translated by Claude):</strong> Debugging and refactoring may also exist for creation. At least in the sense of self-renewal. I think it gains something like mental strength that doesn't let others manipulate your life and doesn't create hesitation in your thinking. It doesn't mean not listening to others. It's for taking them as reference and including them.
 
 In this view, the stages of checking and fixing are directed not only at what was made but also at the person making it. Rechecking one's own knowledge and experience, and continuing to be oneself while rearranging what is inside, is self-renewal. It could also be called the creation of the self. What gets fixed is the gaps in the mind through which manipulative others get in, something like an individual's security holes. The freedom from hesitation that grows there is not for shutting out outside voices. It can be read that because one can stay intact while receiving outside voices, one can take them as reference and take them in. pjdhiro sees this not breaking down as the power to provide psychological safety to the field. Psychological safety is something shared in the field, and the power to provide it to the field lies within each person. pjdhiro sees these two as compatible ([What is psychological safety?](psychological-safety-en.html)). It can be read that an individual's power connects to the psychological safety of the field in this direction: when there is someone who does not break down on receiving outside voices, the other people in that field also find it easier to speak up.
 
 Then what kind of state is staying intact while receiving outside voices?
 
-<strong>pjdhiro's view (translated by Claude):</strong>Keeping the general-purpose module called me open so that it accepts any input, and because of that my behavior gets busy with error handling — something like conditional branches grows for processing that fast, without bugs.
+<strong>pjdhiro's view (translated by Claude):</strong> Keeping the general-purpose module called me open so that it accepts any input, and because of that my behavior gets busy with error handling — something like conditional branches grows for processing that fast, without bugs.
 
 If you narrow the input, what does not fit is rejected at the entrance, and processing becomes easier. In exchange, what can be received becomes narrow. If you keep the input open, what does not fit also comes in, so the work of handling it after receiving increases. In this view, that way of handling grows within the stages of checking and fixing. Errors can be read less as something to avoid than as material from which the way of handling grows. The patterns of the mind's processing seen in the chapter "[The mind has mechanisms to protect itself](#ldd-defense)" can also be read as being rearranged in this way.
 
@@ -2300,9 +2300,9 @@ If you narrow the input, what does not fit is rejected at the entrance, and proc
 
 pjdhiro says that even amid a climate demanding new, ambitious and creative things, pjdhiro has kept debugging their own knowledge and experience, as usual.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Doing something creative may not only be having AI make something in a creative atmosphere. It may not be sparkly. It may be born in the unglamorous stages of testing, quality control and debugging. Like gears spinning round and round with inverse elements.
+<strong>pjdhiro's view (translated by Claude):</strong> Doing something creative may not only be having AI make something in a creative atmosphere. It may not be sparkly. It may be born in the unglamorous stages of testing, quality control and debugging. Like gears spinning round and round with inverse elements.
 
-<strong>pjdhiro's view (translated by Claude):</strong>To do ambitious, creative things, I keep debugging. Myself. Like refactoring, like code aiming for consistent behavior of "the app called 'me'". Test-driven development too. You could also say it raises security. So nothing intrudes. So it doesn't get hacked. Reality, that is.
+<strong>pjdhiro's view (translated by Claude):</strong> To do ambitious, creative things, I keep debugging. Myself. Like refactoring, like code aiming for consistent behavior of "the app called 'me'". Test-driven development too. You could also say it raises security. So nothing intrudes. So it doesn't get hacked. Reality, that is.
 
 The view likening oneself to an "app" also appears in words looking back on this year's work (see also: "the app called me" in [How I came to this question — background and history](#ldd-background)).
 
@@ -2338,7 +2338,7 @@ Sources: Riso with Hudson (1996) *Personality Types: Using the Enneagram for Sel
 
 In its second half, the sister reader "Isn't Love like gravity?" asked what the role of a manager is ([chapter 5](gravity-love.html#gl-hypothesis), in Japanese). From there, questions not yet answered remain.
 
-<a id="ldd-open"></a><strong>pjdhiro's question (translated by Claude):</strong>The role of a manager is decision-making. But the role concerning being is not yet clarified. Could it be that being itself is the source?
+<a id="ldd-open"></a><strong>pjdhiro's question (translated by Claude):</strong> The role of a manager is decision-making. But the role concerning being is not yet clarified. Could it be that being itself is the source?
 
 <a id="ldd-conclusion-being"></a>This reader has seen the driving source as the distortion of the field people are in, but where in this picture the people who decide and move things, managers for example, are is not yet known. The view that the very presence of the person who decides makes the shape of the well's hollow, and the view that that person too is one point drawn to the center and orbiting it, can hold at the same time. Just as a planet orbits the sun while having moons orbit around it, people can be drawn as being moved within the distortion of the field while also having a small hollow around themselves. The first view, of whether being itself is the source, is left as a question, neither adopted nor dropped. Besides the hypothesis that there may be no good and bad or rationality (the fold below), the questions left open are as follows.
 
@@ -2350,7 +2350,7 @@ In its second half, the sister reader "Isn't Love like gravity?" asked what the 
 
 The sister reader "Isn't Love like gravity?" sets two views side by side here ([chapter 4](gravity-love.html#gl-manager), [chapter 5](gravity-love.html#gl-hypothesis), in Japanese). One is the view that the very presence of the person who decides makes the shape of the well's hollow. In the word decision-making, deciding and moving things, and the presence of the person who decides, are still contained undivided. It reads that dividing off the side of movement reveals a layer that does not move but decides the shape around it. The other is the view that that person too is one point drawn to the center and orbiting it.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Even managers may be drawn by a central driving source like love.
+<strong>pjdhiro's view (translated by Claude):</strong> Even managers may be drawn by a central driving source like love.
 
 The two can hold at the same time (the picture of the planet and its moons above). "People may be part of a field I want to call Love, and inside its distortion" in "[That is the driving source of projects](#ldd-conclusion)" stands on the second view.
 
@@ -2360,7 +2360,7 @@ The two can hold at the same time (the picture of the planet and its moons above
 
 In working on a mechanism for processing emotions, the yardsticks of good and bad gradually came off ("From emotion processing to what is not two" in [Background and history](#ldd-background)). From there, pjdhiro holds the following question.
 
-<strong>pjdhiro's question (translated by Claude):</strong>Might there be no good and bad, no rationality?
+<strong>pjdhiro's question (translated by Claude):</strong> Might there be no good and bad, no rationality?
 
 People gather because it is a good vision. Things proceed because it is a rational plan. Beyond the vision, such explanations work well. Good and bad and rationality are judgments made on the axis of thinking and deciding. But if the driving source lies at right angles to that axis, and is read as 0 on the axis of thinking and deciding, then the yardsticks of good or bad, rational or not, may not apply in the first place to the attraction that wells up there.
 
@@ -2371,7 +2371,7 @@ The moment one divides into good and evil, rational and irrational, that itself 
 
 At the root of the view of dividing oneself, pjdhiro places the following question ([chapter 6](gravity-love.html#gl-roots) of the sister reader "Isn't Love like gravity?", in Japanese).
 
-<strong>pjdhiro's question (translated by Claude):</strong>What if a human (*ningen*) exists in the between of person and person, and the self (*jibun*) exists where one has divided oneself? I think a question like that is at the root. The word *jibun* expresses exactly that.
+<strong>pjdhiro's question (translated by Claude):</strong> What if a human (*ningen*) exists in the between of person and person, and the self (*jibun*) exists where one has divided oneself? I think a question like that is at the root. The word *jibun* expresses exactly that.
 
 (In Japanese, *ningen* (human) is written with the characters for "person" and "between", and *jibun* (self) with the characters for "oneself" and "part, divide".)
 
@@ -2379,7 +2379,7 @@ This question is within the picture of the gravity well. As seen in the table "[
 
 The three Japanese words for human (*ningen*), space (*kūkan*) and time (*jikan*) all contain the character 間, "between". Asked what pjdhiro feels in the between of person and person, pjdhiro gave the following experience.
 
-<a id="ldd-between"></a><strong>pjdhiro's experience (translated by Claude):</strong>Other people's feelings and viewpoints sometimes appear inside me, as if contagious, as if copied. Before I think it, it has already happened. For example, it isn't like looking at someone and thinking "they look sad"; without noticing, it has become "I am sad", and I notice afterward. It may be an illusion, but that's how I feel it. Atmosphere, or sensing, or empathy — as if there were something in the between of person and person.
+<a id="ldd-between"></a><strong>pjdhiro's experience (translated by Claude):</strong> Other people's feelings and viewpoints sometimes appear inside me, as if contagious, as if copied. Before I think it, it has already happened. For example, it isn't like looking at someone and thinking "they look sad"; without noticing, it has become "I am sad", and I notice afterward. It may be an illusion, but that's how I feel it. Atmosphere, or sensing, or empathy — as if there were something in the between of person and person.
 
 Psychology and neuroscience have called something close to this way of appearing emotional contagion. De Vignemont and Singer (2006) defined empathy narrowly: a state in which, by observing or imagining the other's emotion, an emotion isomorphic to the other's arises in oneself, and one knows that the other is its source. On that basis, they separate emotional contagion as a state in which emotion is shared but self and other are not distinguished. Their example is an infant who starts crying when other infants cry. pjdhiro's experience can be read as a flow in which an emotion that appeared without distinction is distinguished afterward. The record of checking this theory is in the intersubjectivity record of "[What Is Consciousness](https://uminomae.github.io/project-design-theory/as/)" (in Japanese). How close words such as empathy and emotional contagion are used differently is in the table of the separate page "[What is empathy?](empathy.html#em-usage)" (in Japanese).
 
@@ -2393,7 +2393,7 @@ Sources: de Vignemont & Singer (2006) "[The empathic brain: how, when and why?](
 
 About space and time too, pjdhiro has experiences of what had been divided wavering.
 
-<strong>pjdhiro's experience (translated by Claude):</strong>With time and space too, reading the theory of relativity breaks down my common sense. What I naively thought was space turns out to be something like time, and what I thought was time turns out to be something like space.
+<strong>pjdhiro's experience (translated by Claude):</strong> With time and space too, reading the theory of relativity breaks down my common sense. What I naively thought was space turns out to be something like time, and what I thought was time turns out to be something like space.
 
 In special relativity, how much of the separation between two events counts as time and how much as space changes with the motion of the observer. Two events that happen at the same time in separate places for one observer happen at different times for an observer moving along the line joining the two places. So this theory writes space and time combined into one, as spacetime.
 
@@ -2421,11 +2421,11 @@ Of the words in the title, this reader looked at Love and driving in the first h
 
 About what this view has been looking for, pjdhiro puts it as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Maybe I was looking for two things: the "method" of decision-making and judgment, and a source like truth (or the driving source of that existence).
+<strong>pjdhiro's view (translated by Claude):</strong> Maybe I was looking for two things: the "method" of decision-making and judgment, and a source like truth (or the driving source of that existence).
 
 <a id="ldd-tree-rings"></a>Then from where does this view see the whole? About what happens when one tries to express this view and the five stages of creation as a single viewpoint, pjdhiro sees it as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>If I express Love-Driven Development or the five stages of creation as a viewpoint, it seems it would turn into something paradoxical: seeing the whole by seeing the here and now.
+<strong>pjdhiro's view (translated by Claude):</strong> If I express Love-Driven Development or the five stages of creation as a viewpoint, it seems it would turn into something paradoxical: seeing the whole by seeing the here and now.
 
 This paradox can be seen in one picture by comparing it to the growth rings of a tree. The cross-section of a stump is one surface cut through the tree as it is now. On that surface, the years from when the tree grew to that height to this year are lined up as rings. The thin rings of years when it did not grow much and the thick rings of years when it grew well are on the same surface. Looking down on the forest from the sky is also one way of seeing the whole. Growth rings are a different way: seeing the whole from the past to now by looking at the present cross-section.
 
@@ -2516,7 +2516,7 @@ The body of this chapter has been moved to a separate page.
 
 pjdhiro says that readers who have heard this far will probably ask the following.
 
-<a id="ldd-use"></a><strong>pjdhiro's question (translated by Claude):</strong>So what's it good for? How do you use it?
+<a id="ldd-use"></a><strong>pjdhiro's question (translated by Claude):</strong> So what's it good for? How do you use it?
 
 In work and in society, many ways of doing things come up in conversation: reproducibility, best practices, formulas for success, business plans. Hearing such words, one comes to think that a useful way of thinking is the shape of a way of doing things that worked, and that if one copies that shape, it will work the same way elsewhere. The physicist Feynman, in a talk given at the 1974 commencement of the California Institute of Technology, told of people on islands in the South Seas, called the cargo cult. As Feynman tells it, during the war airplanes landed on the islands and brought a great deal of goods. Wanting the same thing to happen again, the people built something like a runway, lit fires along its sides, made a man sit in a wooden hut, fitted him with wooden headphones and bamboo antennas, and waited for the airplanes. The form was perfect, yet no airplanes landed, Feynman says. Feynman made this an image of science that follows the rules and forms of research but is missing something essential. In ways of working too, the same thing can happen if, before copying a shape that worked, one does not check in what situation that shape worked.
 
@@ -2526,27 +2526,27 @@ The use of this view is to check what one has received before applying theories 
 
 <a id="ldd-scenes"></a>The ideas of management studies and project management each have situations where they work well. The table in the Part 1 chapter "[What has management studies seen as the driving source?](#ldd-management)" lined up representative ideas together with the situations where they are effective. Lining up in what situations and under what conditions this view is useful makes the difference from them easier to see. pjdhiro sees the situations where it is useful as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I think it is a viewpoint useful to those who commission projects. Also, for example, when one wants to process the emotion of anxiety in a mature form that is not defense (impatience or evading responsibility).
+<strong>pjdhiro's view (translated by Claude):</strong> I think it is a viewpoint useful to those who commission projects. Also, for example, when one wants to process the emotion of anxiety in a mature form that is not defense (impatience or evading responsibility).
 
 pjdhiro also sees situations where it is useful for readers outside Japan.
 
-<strong>pjdhiro's view (translated by Claude):</strong>For people in cultures other than Japan who are interested in Zen, I think it would be useful as a different viewpoint. People interested in meditation or mindfulness, for example.
+<strong>pjdhiro's view (translated by Claude):</strong> For people in cultures other than Japan who are interested in Zen, I think it would be useful as a different viewpoint. People interested in meditation or mindfulness, for example.
 
 The first is the situation of the side that commissions a project. The second is the situation in which, when anxiety wells up, one wants to process the emotion without relying on the protections of impatience or evading responsibility. The view that anxiety is not something to erase was seen in the chapter "[What is anxiety?](#ldd-uncertain)", and the mechanisms of protection in the chapter "[The mind has mechanisms to protect itself](#ldd-defense)". The third that pjdhiro named is the situation in which people in cultures other than Japan who are interested in Zen, meditation or mindfulness come across this view as a different viewpoint. The places where this reader cited words of Zen and Buddhism are lined up in this part's chapter "[Seen from Zen](#ldd-zen)".
 
 The fourth is the situation of making decisions.
 
-<strong>pjdhiro's view (translated by Claude):</strong>It affects the quality of decision-making. Because one does not get caught by one side of things. It is like personal security that prevents exploitative intrusions such as fraud, exploitation, glossing over and drawing others in. Put another way, even just separating things and making them clear, that understanding can be used as a tool. But the decision-maker has to judge whether to use it or not.
+<strong>pjdhiro's view (translated by Claude):</strong> It affects the quality of decision-making. Because one does not get caught by one side of things. It is like personal security that prevents exploitative intrusions such as fraud, exploitation, glossing over and drawing others in. Put another way, even just separating things and making them clear, that understanding can be used as a tool. But the decision-maker has to judge whether to use it or not.
 
 pjdhiro added the following about what the second half of the card meant to convey.
 
-<strong>pjdhiro's view (translated by Claude):</strong>If one only uses a concept as a tool, "breaking it down and making it clear" for understanding may be enough. But whether that concept is fit as a tool for a solution can be grasped three-dimensionally, from a multi-axis viewpoint, by being able to handle what was separated abstractly, inclusively and non-dually, so as to embrace it.
+<strong>pjdhiro's view (translated by Claude):</strong> If one only uses a concept as a tool, "breaking it down and making it clear" for understanding may be enough. But whether that concept is fit as a tool for a solution can be grasped three-dimensionally, from a multi-axis viewpoint, by being able to handle what was separated abstractly, inclusively and non-dually, so as to embrace it.
 
 That is: if one cuts things apart and makes them clear, they can be used as tools. But to judge whether a tool fits the solution, handling what was cut apart so as to wrap it up lets one see it three-dimensionally, from several axes.
 
 Then what about what one takes as value when deciding? pjdhiro sees the character of their own decision-making as follows.
 
-<strong>pjdhiro's view (translated by Claude):</strong>As my character, I keep an eye on both the for-profit and the non-profit. I have finance and accounting as a foundation. Also, I make project decisions as if pushing multi-axis values, like a radar chart, in the z direction. My sense of values about value may be a little multi-axis.
+<strong>pjdhiro's view (translated by Claude):</strong> As my character, I keep an eye on both the for-profit and the non-profit. I have finance and accounting as a foundation. Also, I make project decisions as if pushing multi-axis values, like a radar chart, in the z direction. My sense of values about value may be a little multi-axis.
 
 Finance and accounting are tools that measure value with the yardstick of money. What deciding by the yardstick of money alone can break was seen in Part 7, in "[Profit and the long-term question](business-words-en.html#ldd-profit)". In the public post "[A 60/40 portfolio for life](https://uminomae.github.io/pjdhiro/20250429AlternativeInvestment/)" (in Japanese), pjdhiro also writes that "for-profit and non-profit are difficult", and sees hints of the right answer in an uncorrelated direction, like an imaginary axis.
 
@@ -2569,7 +2569,7 @@ Finance and accounting are tools that measure value with the yardstick of money.
 
 The previous edition, *[The Future of Jobs Report 2025](https://www.weforum.org/publications/the-future-of-jobs-report-2025/)* (2025), also had a figure built on the same idea, "Core skills in 2030". Looking at that figure, pjdhiro wrote the following.
 
-<strong>pjdhiro's thoughts (translated by Claude):</strong>I would be glad if this helps in acquiring these new skills.
+<strong>pjdhiro's thoughts (translated by Claude):</strong> I would be glad if this helps in acquiring these new skills.
 
 Of the skills in this section of the 2027 report, the six whose topics overlap with chapters of this reader are the following. Whether reading it makes one acquire the skill has not been checked.
 
@@ -2652,13 +2652,13 @@ The words "training the mind" are sometimes used to mean holding down unpleasant
 
 pjdhiro sees practice as removing bugs from the system of the mind.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Removing bugs from the system of the mind. There are two. The first is knowing how the system works. Concretely, dividing objects finely through *shikan*, and gaining psychological knowledge. Through that, knowing what is happening. The second is loosening defense, accepting weakness and badness, and processing emotions.
+<strong>pjdhiro's view (translated by Claude):</strong> Removing bugs from the system of the mind. There are two. The first is knowing how the system works. Concretely, dividing objects finely through *shikan*, and gaining psychological knowledge. Through that, knowing what is happening. The second is loosening defense, accepting weakness and badness, and processing emotions.
 
 The first is the side of knowing the mechanisms of one's own mind and what happens within it. With *shikan*, one watches the inside of oneself finely, as if pointing at it with the mind. What kind of work *shikan* is, together with pjdhiro's analogy, is gathered on the standalone page "[What is *shikan*?](shikan.html#sk-pjdhiro)" (in Japanese). Psychological knowledge is what was seen in Part 4, "[How does the mind feel trust and reassurance?](#ldd-part4-premise)", as the unconscious and the mechanisms of defense.
 
 Of the mind's mechanisms, pjdhiro has summed up the mechanism for processing emotions as a flow of input, processing and output, on the page "[Emotion processing](https://uminomae.github.io/pjdhiro/emotional-processing/)" (in Japanese) on pjdhiro's own site.
 
-<strong>pjdhiro's summary (translated by Claude):</strong>The flow of emotion processing.<br>
+<strong>pjdhiro's summary (translated by Claude):</strong> The flow of emotion processing.<br>
 Input (meditation, emotional contagion): receiving emotional stimuli from the external environment and from relationships. Inwardly, making full use of one's own bodily reactions, sense of something being off, and so on, to recognize feelings and thoughts below consciousness.<br>
 Processing (emotional metacognition, psychological boundaries, values, acceptance): using metacognition to observe feelings and see one's own reactions objectively. By being aware of psychological boundaries, distinguishing others' feelings from one's own.<br>
 Output (interpretation, compassion): discharging the feelings after processing. What cannot be fully processed accumulates and leaks (projection, acting out, and so on).
@@ -2667,7 +2667,7 @@ What each of the six words in the brackets of input and processing (meditation, 
 
 The second is the side of loosening the mind's protection, accepting one's weakness and badness, and processing emotions. The situations in which protection loosens were seen in the chapter "[In what situations does the mind's defense loosen?](#ldd-holding)", and acceptance in the chapter "[How do acceptance and trust differ?](#how-do-acceptance-and-trust-differ)". pjdhiro sums up what they keep in mind when processing emotions as two things, in "My practice" on the same page.
 
-<strong>pjdhiro's practice (translated by Claude):</strong>Simply, I am aware of the following two things. To put it in an image, like "shining light on it and wrapping it in wind".<br>
+<strong>pjdhiro's practice (translated by Claude):</strong> Simply, I am aware of the following two things. To put it in an image, like "shining light on it and wrapping it in wind".<br>
 "Being": noticing what is in the mind and in thoughts. Just being, as it is.<br>
 "Dividing": dividing what is vague (making differences clear). Sharing (sharing, and wrapping up).
 
@@ -2783,11 +2783,11 @@ The other is that, although it is a way of seeing projects, it does not take the
 
 <a id="ldd-background"></a>This reader has cited words from many fields, such as physics, psychology, management studies and Zen. pjdhiro writes as follows about why they went looking in various fields.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Going to look in various fields was probably partly intellectual curiosity, and partly being drawn in like gravity, but the big thing was being troubled when conversations did not mesh. Because it got in the way, I looked for a common vocabulary; that is the background.
+<strong>pjdhiro's view (translated by Claude):</strong> Going to look in various fields was probably partly intellectual curiosity, and partly being drawn in like gravity, but the big thing was being troubled when conversations did not mesh. Because it got in the way, I looked for a common vocabulary; that is the background.
 
 This reader is written as pjdhiro's theory from naive personal experience. pjdhiro writes as follows about what lies beneath that name.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Into the name "theory from naive personal experience" I have also put my despair and resignation. That is because I could not rule out something like a brain in a vat. However hard I try to keep a scientific attitude, however objective the things I show, I cannot reach it. Whether I experience, consult, ask, or am taught, I just cannot reach it. I think it is a resignation like Descartes'. If there is meaning in a gorilla writing gorilla studies, perhaps that much I can offer the world. That is something like a last hope.
+<strong>pjdhiro's view (translated by Claude):</strong> Into the name "theory from naive personal experience" I have also put my despair and resignation. That is because I could not rule out something like a brain in a vat. However hard I try to keep a scientific attitude, however objective the things I show, I cannot reach it. Whether I experience, consult, ask, or am taught, I just cannot reach it. I think it is a resignation like Descartes'. If there is meaning in a gorilla writing gorilla studies, perhaps that much I can offer the world. That is something like a last hope.
 
 <a id="ldd-name"></a>The name Love-Driven Development was given afterward to events encountered again and again. As pjdhiro remembers it, pjdhiro was calling it "Love駆動開発" (Love-Driven Development) to friends around 2022–2023. Writing it in blogs and posts came after that: it appeared as "LOVE駆動開発" (LOVE-driven development) in the tags of a post in May 2025, and became "Love駆動開発" in February 2026.
 
@@ -2797,7 +2797,7 @@ The name came first, and this year has been a search for what it is that I want 
 
 Because phenomena similar to the five stages of creation are common across fields, "What Is Creation" has researched similar things in [30 academic domains](https://uminomae.github.io/project-design-theory/cs/?modal=domains). In the course of looking for the driving source, when trying to picture what moves things behind the sea and the waves, applying the words nothingness, zero or emptiness only caused more confusion, and pjdhiro was looking for a shape that could be grasped with the eyes and plain senses.
 
-<strong>pjdhiro's request (translated by Claude):</strong>A schematic diagram of the universe that draws gravity in 3D as a distortion in the z direction. What if, at its sun-like center, there were the concept of love? That the place that does not move is the driving engine. A place that is nothingness, zero, where seeing itself is hard to see from itself. Draw that.
+<strong>pjdhiro's request (translated by Claude):</strong> A schematic diagram of the universe that draws gravity in 3D as a distortion in the z direction. What if, at its sun-like center, there were the concept of love? That the place that does not move is the driving engine. A place that is nothingness, zero, where seeing itself is hard to see from itself. Draw that.
 
 From this request were born the picture of the [gravity well](gravity-well.html) and the reader "[Isn't Love like gravity?](gravity-love.html)" (both in Japanese).
 
@@ -2825,7 +2825,7 @@ The hypothesis "Might there be no good and bad, no rationality?" in the chapter 
 
 <a id="ldd-my-app"></a>pjdhiro likens this year's work to refactoring the app called oneself. It began with improving the readability of code that ran but that only its author could read. Giving names that express the content, splitting out functions and making modules made it easier to connect with other things, and the structure became clearer.
 
-<strong>pjdhiro's words (translated by Claude):</strong>It was work that could also be described as: the app called me was a black box, and I coded its behavior and functions in a new language as quality tests.
+<strong>pjdhiro's words (translated by Claude):</strong> It was work that could also be described as: the app called me was a black box, and I coded its behavior and functions in a new language as quality tests.
 
 Writing something whose inside cannot be seen from its behavior. It is the same way of writing as gravity having been described by how the things it moves move, seen in the chapter "What does Love-Driven Development see as the driving source?". It was work begun as analysis, but the amount that could be handled grew, and it was the one writing who changed.
 
