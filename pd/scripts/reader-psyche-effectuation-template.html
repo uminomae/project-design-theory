@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/psyche-effectuation.html を直接編集しないでください。
+  正本:   knowledge/research/psyche-effectuation/READER-psyche-effectuation.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - ノート（2026-12-14・付箋 i20261214081022ew4）。日本語だけ。心の現状分析手法の「広がり」と HOME の棚（心の現状分析手法の下）から結ぶ。工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - やり方の紹介のページの決まり（docs/rules/structure.md の「ノート」）を当てる。申し送りの正本は knowledge/research/method-pages/llm-handover.json
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる」のページです（工事中）。エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。
+  本人の見方は「pjdhiro は…と見ています」の文で示す。ほかの文は Claude。原則の中身は論文の頁で引き、五つの比喩の名は effectuation.org を出典にする。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
+    <meta name="pd-page-kind" content="pjdhiro-method">
+    <title>何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。">
+    <meta property="og:title" content="何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる">
+    <meta property="og:description" content="エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる">
+    <meta name="twitter:description" content="エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-14">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる",
+          "description": "エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。",
+          "keywords": "エフェクチュエーション, effectuation, サラスバシー, Sarasvathy, コーゼーション, 手中の鳥, 許容可能な損失, クレイジーキルト, レモネード, 飛行機のパイロット, 心の現状分析手法, 意思決定, 起業家, 内発的動機, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-14",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "エフェクチュエーション"}, {"@type": "Thing", "name": "心の現状分析手法"}, {"@type": "Thing", "name": "意思決定"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow" data-page-kind="pjdhiro-method">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる」のページです（工事中）。エフェクチュエーション（熟練の起業家が声に出して考えた記録から取り出した、何をつくるかの決め方）と、心の現状分析手法（決める人の心がいまどう動いているかを観るやり方）を、原典の頁で照らし合わせる。一次の文で言える一致は、予測の精度に頼らずに動く所の一つ。ずれも並べ、原則が名前だけを挙げている所に、心の何を観るかを重ねる。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が調査し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                状態：<b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/psyche-effectuation/READER-psyche-effectuation.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる</h1>
+                <p class="reader-subtitle">ノート：意思決定の論を、言葉の層と、その手前の層で重ねる</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="psyche-asis.html">心の現状分析手法</a> ・
+                <a href="decision-making.html">意思決定とは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
