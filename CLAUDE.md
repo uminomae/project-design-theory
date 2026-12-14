@@ -58,7 +58,7 @@
 | 図（フロー図・インフォグラフィック・円の図）を作る・置く・頼む | `docs/rules/figures.md`：同じことを平面図・たとえ・単位円の三回で示す決まりと、段階の特徴から図のレベル感を見る判定の問いと対比表（試し・2026-12-12） |
 | 読み物の部・章・節を立てる・組み直す、目次を触る、やり方の紹介のページ（Love駆動開発・心の現状分析手法）を作る・直す | `docs/rules/structure.md`：部・束・章・節・小節・畳みの使い分けと、目次に節を出す長い章の物差し、開くか閉じるかの置き場（2026-12-07）。やり方の紹介のページの「LLM への申し送り事項」の畳みの決まり（2026-12-13） |
 | 検索の入口（HOME・Love駆動開発・概論・創造とは）の題・説明・機械向けの写し・見出しを触る、入口を足す | `docs/seo-pages.md`：HOME の水準の物差しと、ページごとに満たしているかの表。直したら同じ作業で表を直す（pjdhiro 2026-12-03） |
-| ページの公開・レビュー・しっくり感・SEO の状態を見る、SEO を済ませたと記録する | `docs/page-ledger.md`：ページごとの版・main の版・状態・検索・AI のレビュー・しっくり感・SEO を一つに並べた台帳（生成物）。SEO を済ませたら `python3 scripts/page-ledger.py seo <ページ>` で `docs/page-ledger-seo.tsv` に日と版を足す。見る前とセッションの終わりに `python3 scripts/page-ledger.py` で作り直す（2026-12-14） |
+| ページの公開・レビュー・しっくり感・SEO の状態を見る、SEO を済ませたと記録する | `docs/page-ledger.md`：ページごとの版・main の版・状態・検索・AI のレビュー・しっくり感・SEO を一つに並べた台帳（生成物）。SEO を済ませたら `python3 scripts/page-ledger.py seo <ページ>` で `docs/page-ledger-seo.tsv` に日と版を足す。見る前とセッションの終わりに `python3 scripts/page-ledger.py` で作り直す（2026-12-14）。Astra（ChatGPT）のレビューを記録したとき・pjdhiro のしっくり感を確かめたとき・SEO を済ませたときは、同じ commit で必ず作り直す。pjdhiro のしっくり感を待つページは `docs/page-ledger-shikkuri.md` に足す（2026-12-14） |
 | HOME を作る・直す | `pd/index.html` の `<head>` のコメント「HOME の組み立ての決まり」が正本：部品（章題・ガイド文・リンクのカード・棚・頭の部品・右下の top・目次）ごとの受け持ち。HOME を開けば必ず目に入る所に置き、ここには写さない（pjdhiro 2026-11-30） |
 | 検索に出すページを公開した・Google Search Console を触る | `docs/tools/search-console.md`：Claude が pjdhiro の Chrome で URL 検査を回し、インデックス登録をリクエストしてよい。サインインと設定の変更は pjdhiro がする（2026-12-13） |
 | note の下書きを作る | `docs/tools/note-draft.md`：Claude が pjdhiro の Chrome で note に下書きを作り保存してよい。公開・サインイン・設定は pjdhiro がする。中身は公開している材料だけ（2026-12-13） |

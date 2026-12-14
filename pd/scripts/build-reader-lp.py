@@ -1059,6 +1059,13 @@ PAGES = [
         "flow",
     ),
     (
+        # サイトのアーキテクチャ（2026-12-14。arc42・C4・UML・DITA で公開ページの種類と関係を示す。工事中）
+        ROOT / "knowledge/research/site-about/READER-site-architecture.md",
+        ROOT / "scripts/reader-site-architecture-template.html",
+        ROOT / "reader/site-architecture.html",
+        "flow",
+    ),
+    (
         # 学問の地図（docs/RELEASE-STAGES.md 3.2 の段 1・pjdhiro 2026-11-26 判断のページ「升目の絵（触れた所を塗る）」）。
         # 数と升目は docs/release-stages/kaken-map.json（scripts/release-maps.py が TSV から作る）から差し込む
         ROOT / "knowledge/research/site-evaluation/READER-kaken-map.md",
