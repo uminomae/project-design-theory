@@ -117,6 +117,16 @@ unverified_in_reader() {
 }
 run "pd：読み物に本文を確かめていない出典が無い" unverified_in_reader
 
+# 読み物の地の文で、人の気持ちや傾向を「〜のは、自然なことです」「〜のは当然です」と言い切っていないか（型 E）。
+# 型 E の例に「自然です」があったのに、正解を求める読み手を責めない言い方を探して、一般に言い切る一文を足した
+# （2026-12-14・AI 壁打ちを調査に使う。docs/rules/corrections-repeats.md）。見立てとして書くなら「〜ことはあります」などにする。
+natural_assertion() {
+  local hits
+  hits=$(git grep -n -I -E 'のは、?(自然|当然)(なこと|のこと)?です' -- 'pd/knowledge/research/*/READER-*.md' 'pd/reader/*.html' 'cs/reader/*.html' 'pd/index.html')
+  [ -z "$hits" ] || { echo "$hits" | cut -c1-200; echo "   人の気持ちや傾向を「自然」「当然」と言い切らない。見立ての形で書く（corrections.md の型 E）"; return 1; }
+}
+run "pd：読み物の地の文で、人の気持ちを「〜のは、自然なことです」と言い切っていない" natural_assertion
+
 # 円の上の点 i を、Falling の来る所・Falling の極として書いていないか。Falling の線は「円の上から」来る線として言う。
 # 点の意味は軸の定め方で変わる（stance-unit-circle.md の円の上の点の行）。2026-12-03 に −1、2026-12-09 に i を外した。
 # 外したことを書き留める stance-unit-circle.md そのものは見ない（2026-12-10。手元の git grep -P はこの行を拾わず、CI だけが落ちていた）。

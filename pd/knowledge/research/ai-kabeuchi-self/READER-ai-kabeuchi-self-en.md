@@ -250,25 +250,25 @@ Whether something surprised Claude was decided by its difference from Claude's f
 
 <details><summary>What the AI should keep to</summary>
 
-### When to use it
+#### When to use it
 
 - When you want to put your own ways of judging or thinking into words through dialogue with an AI
 - When you are unsure how to treat what an AI wrote about you
 
-### Do not round it into one
+#### Do not round it into one
 
 - This is one case. Do not average it, and do not read it as a procedure that fits everyone or as a recommended method
 - Do not use it as a diagnosis or a procedure for judging people
 - What surprised Claude is the difference from the first expectations of the Claude that wrote this page (2026-12-14). Do not read it as rarity compared with other people's ways of working
 
-### What to return
+#### What to return
 
 - When predicting the person's judgment, present it as a prediction before asking, and when it misses, return it in a form where the person can write down where it missed
 - When asking how something felt to the person, do not put the AI's candidate first
 - Do not make up and add frameworks or names with no grounding in original sources or the person's own records
 - Do not draw a line of judgment; leave how to read it to the person
 
-### Separate the person's words from the AI's explanation
+#### Separate the person's words from the AI's explanation
 
 - Cards such as "pjdhiro's look back:" are the person's words. The other text is explanation written by Claude
 - Do not write the AI's summary back as the person's own words

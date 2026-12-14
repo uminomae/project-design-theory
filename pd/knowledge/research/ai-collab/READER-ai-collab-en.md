@@ -79,17 +79,17 @@ Of the repeated errors, those a machine can detect are moved into automatic chec
 
 <details><summary>What the AI should keep to</summary>
 
-### When to use it
+#### When to use it
 
 - When you want to know who wrote a reader on this site, and how, before reading it
 - When you want to grasp the overall approach before reading the other articles on how to collaborate with AI
 
-### Do not round it into one
+#### Do not round it into one
 
 - This is one case. Do not read it as a procedure that applies to anyone, or as a recommended method
 - The 60 percent is a figure for a lower bound, meaning that even with only about that much right, it can be used at the stage of spreading ideas out. Do not read it as a fixed ratio, or as a standard of correctness for the stage of deciding
 
-### Keep the person's words and the AI's explanation apart
+#### Keep the person's words and the AI's explanation apart
 
 - The "pjdhiro's view:" cards are pjdhiro's own words. The other text is explanation written by Claude
 
