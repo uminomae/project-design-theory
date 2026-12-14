@@ -29,7 +29,21 @@
   var TITLES = D.titles;
   var RANGE = function (l) { return D.levels[l - 1].range; };
   var NOTES = D.notes;
-  var FOOT = '健全はレベル 1〜3、通常は 4〜6、不健全は 7〜9。「詳しく」は、エニアグラム研究所の型のページ（英語）の Levels of Development の節へ。';
+  // 表の読み方（凡例）。升ごとに繰り返さず、ここに一度だけ
+  var LEGEND = [
+    ['型', '九つ。上のつまみで選ぶ（全画面では横に並ぶ）'],
+    ['レベル', '1〜3 は健全、4〜6 は通常、7〜9 は不健全。色が濃いほど、守りへの囚われが強い'],
+    ['升を押すと', '人物像・現れ方・根の恐れ・根の願い。人物像と現れ方は、このページが作った見本'],
+    ['詳しく', 'エニアグラム研究所の型のページ（英語）の Levels of Development の節へ']
+  ];
+  function legend() {
+    var box = el('div', 'eg-legend');
+    box.appendChild(el('p', 'eg-legend__title', '表の読み方'));
+    var dl = el('dl', null);
+    LEGEND.forEach(function (x) { dl.appendChild(el('dt', null, x[0])); dl.appendChild(el('dd', null, x[1])); });
+    box.appendChild(dl);
+    return box;
+  }
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -113,10 +127,10 @@
   var body = el('div', 'eg-body');
   body.appendChild(list);
   body.appendChild(panel);
+  root.appendChild(legend());
   root.appendChild(openBtn);
   root.appendChild(tabs);
   root.appendChild(body);
-  root.appendChild(el('p', 'eg-foot', FOOT));
   pick(1);
 
   /* ---- 全画面：81 升 ---- */
@@ -139,7 +153,7 @@
     var wrap = el('div', 'eg-modal__wrap');
     var scroller = el('div', 'eg-modal__grid');
     grid = el('table', 'eg-table');
-    var cap = el('p', 'eg-modal__cap', '升を押すと説明が出ます。' + FOOT);
+    var cap = el('p', 'eg-modal__cap', '升を押すと説明が出ます。レベル 1〜3 は健全、4〜6 は通常、7〜9 は不健全。');
     scroller.appendChild(cap);
     var thead = el('thead');
     var hr = el('tr');
