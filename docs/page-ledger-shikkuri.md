@@ -1,0 +1,24 @@
+# pjdhiro のしっくり感で見てもらうページ
+
+pjdhiro が自分のしっくり感でレビューすべきページを、ここに一行ずつ足す（手で書く正本。2026-12-14 に手元の `.cache/` から git に移した）。pjdhiro のしっくり感を確かめたら、「済み」の欄に日付を書き、`pd/content/reviews.json` に記録して（`pd/scripts/review_log.py`）、台帳 `docs/page-ledger.md` を `python3 scripts/page-ledger.py` で作り直し、同じ commit に入れる。
+
+優先の欄：
+- **高**：pjdhiro が先に見ると決めたページ。
+- **低**：まだ pjdhiro のしっくり感を確かめていないページの既定。足すときは、とくに言われなければ低で入れる。
+
+## 高
+
+| 足した日 | ページ | 正本 | いまの状態 | 見てほしいところ | 済み |
+|---|---|---|---|---|---|
+| 2026-12-14 | 人材管理と、このサイトの読み物（`pd/reader/talent-management.html`） | `pd/knowledge/research/talent-management/READER-talent-management.md` | develop f97d71df5（レビューの高・中を直し、案 A で要点の畳みと出典の章を足した）。noindex。main には未送 | 働きごとの判定（見極める＝候補、ほか三つ＝確か）がしっくりくるか／「並べて見えること」の読み（当たるページが集まるのは心の側の説明）／Love駆動開発の見立てを引いた段の置き方 | |
+| 2026-12-14 | リーダーシップとは（`pd/reader/leadership.html`） | `pd/knowledge/research/leadership/READER-leadership.md` | develop 89de53e81 の時点で ver. 1.003。概念ページ。工事中・noindex。作業は leadership-concept のセッション | 一旦の定義（集団が目指すものへ向かうように、集団の内から人に働きかけ、人の動きと関わりをまとめる働き）がしっくりくるか／言われ方の並べ方 | |
+| 2026-12-14 | AI 壁打ちを調査に使う（`pd/reader/ai-kabeuchi.html`・英語版 `ai-kabeuchi-en.html`）。AI協働のやり方 ノート集のノート | `pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md`（英語版 `READER-ai-kabeuchi-en.md`） | ver. 1.028。随時更新中・検索に出す。13 回めのレビューの直しまで main 済み（a3a8062be）。Google に登録済み | Claude が書いた章の頭とカードへのつなぎ（主張→例→カードの前提）が、カードの趣旨に合うか／因子分析と比べた表／AI を作っている会社のヘルプの引き方 | |
+| 2026-12-14 | AI 壁打ちで自己分析（`pd/reader/ai-kabeuchi-self.html`・英語版 `ai-kabeuchi-self-en.html`）。同じノート集のノート | `pd/knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self.md`（英語版 `READER-ai-kabeuchi-self-en.md`） | ver. 1.010。随時更新中・検索に出す。main 済み（a04a83c45）。Google にインデックス登録をリクエストした（日英・12-14） | Claude が repo を読んで「自己分析として働いている」と読んだ所の取り出し方と、その読みがしっくりくるか／カードの置き場 | |
+| 2026-12-14 | AI協働の進め方（`pd/reader/ai-collab.html`・英語版 `ai-collab-en.html`）。同じノート集のノート | `pd/knowledge/research/ai-collab/READER-ai-collab.md`（英語版 `READER-ai-collab-en.md`） | ver. 1.013。随時更新中・検索に出す。main 済み（a04a83c45）。Love駆動開発の巻末の節 `#ldd-collab` から分けた独立の正本 | 題（今の節題を活かした Claude の案）／サイト全体に当たる所と、Love駆動開発に残した所の分け方 | |
+
+## 低
+
+まだ pjdhiro のしっくり感を確かめていないページを、ここに入れる。
+
+| 足した日 | ページ | 正本 | いまの状態 | 見てほしいところ | 済み |
+|---|---|---|---|---|---|
