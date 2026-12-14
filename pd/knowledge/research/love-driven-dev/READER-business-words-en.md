@@ -23,11 +23,11 @@ pjdhiro says something close to this form when introducing himself.
 
 <div id="ldd-kousou-faces">
 
-<a id="ldd-housekeeper"></a><strong>pjdhiro's experience (translated by Claude):</strong>When I introduce myself, I often say that I'm good at the kind of things a housekeeper does. I think there is an image of people who lead projects as strong people who have a vision of the future, have a conception and a plan for getting there, and have forecasts and convictions that pierce through uncertainty, and I'm not that kind of person, so please don't misunderstand. Against uncertainty, it may be a simple process of just doing (going to the site + judging and adapting) recursively.
+<a id="ldd-housekeeper"></a><strong>pjdhiro's experience (translated by Claude):</strong> When I introduce myself, I often say that I'm good at the kind of things a housekeeper does. I think there is an image of people who lead projects as strong people who have a vision of the future, have a conception and a plan for getting there, and have forecasts and convictions that pierce through uncertainty, and I'm not that kind of person, so please don't misunderstand. Against uncertainty, it may be a simple process of just doing (going to the site + judging and adapting) recursively.
 
 A housekeeper puts together what can be done from the ingredients and tools in the house they visit and from how life is going there that day. This can be read as the work of the cook who imagines what dishes can be made from the ingredients at hand. The way of proceeding by repeatedly going to the site, judging and adapting also overlaps with what one entrepreneur in the study by Dew and colleagues said: first go and sell, making the selling itself the market research. It is one aspect: a vision may also take shape at the end of moving. About where vision comes from, pjdhiro also lines up other aspects.
 
-<a id="ldd-vision"></a><strong>pjdhiro's view (translated by Claude):</strong>Vision may be something wonderful like wisdom, may be mere psychological defense, may be born at the end of action.
+<a id="ldd-vision"></a><strong>pjdhiro's view (translated by Claude):</strong> Vision may be something wonderful like wisdom, may be mere psychological defense, may be born at the end of action.
 
 </div>
 
@@ -80,7 +80,7 @@ Then where else, besides vision, can this view be used?
 
 When Google's people operations department studied more than 180 teams inside the company, the people doing the analysis expected to find the combination of individual traits and skills that makes an excellent team. The result was different: how members interact, how they structure their work and how they view their contributions were more strongly related to the team's results than who is on the team, and what stood out far above the rest was psychological safety. That term, psychological safety, is now sometimes received in workplaces as if it were a quality inside each individual. It can be read that a way of receiving that sees the goodness of a team as a combination of what lies inside each individual shows both in the researchers' initial expectation and in how the term came to be received once it spread.
 
-<a id="ldd-words"></a><strong>pjdhiro's view (translated by Claude):</strong>I feel that the misunderstandings likely to arise around management buzzwords about the mind could be explained by differences in viewpoint. I think that is a use of Love-Driven Development.
+<a id="ldd-words"></a><strong>pjdhiro's view (translated by Claude):</strong> I feel that the misunderstandings likely to arise around management buzzwords about the mind could be explained by differences in viewpoint. I think that is a use of Love-Driven Development.
 
 Words about the mind, such as psychological safety, GRIT, intrinsic motivation and negative capability, are often used in management settings. Many are written on the theory side as matters of groups and relationships, yet in the field they tend to be received as abilities, qualities or states inside the person, things to be cultivated, measured or drawn out. From the side this page has been looking from, reassurance, perseverance and motivation are all names given to vortices that field and fluctuation produce, with feet both inside people and between people. Each word works as it is in situations that suit it, and misunderstanding arises at differences in viewpoint.
 
@@ -101,7 +101,7 @@ Words about the mind, such as psychological safety, GRIT, intrinsic motivation a
 
 Then, if one is psychologically safe and reassured, do good things happen?
 
-<strong>pjdhiro's view (translated by Claude):</strong>No. Reassurance and safety sought in a spirit of self-protection or opportunism can also be a state like dependence through psychological defense mechanisms.
+<strong>pjdhiro's view (translated by Claude):</strong> No. Reassurance and safety sought in a spirit of self-protection or opportunism can also be a state like dependence through psychological defense mechanisms.
 
 The reassurance Schein wrote of was a condition for being able to receive disconfirming information. When reassurance of the same name is sought as a condition for continuing to be protected from that information, it works on the side of keeping defense up rather than letting it down (see also: [The mind has mechanisms to protect itself](love-driven-dev-en.html#ldd-defense)).
 
@@ -122,13 +122,13 @@ To read the theory of psychological safety, you can go from [What Is Psychologic
 
 In reading GRIT, what pjdhiro is concerned with first is what kind of endurance the perseverance at its core points to.
 
-<strong>pjdhiro's view (translated by Claude):</strong>GRIT is perseverance, isn't it. The thing called endurance hasn't been broken down much. I think it's close to wabi. Resignation and acceptance.
+<strong>pjdhiro's view (translated by Claude):</strong> GRIT is perseverance, isn't it. The thing called endurance hasn't been broken down much. I think it's close to wabi. Resignation and acceptance.
 
 The definition above says maintaining effort and interest over years despite failure, adversity and plateaus. Within the same behavior of maintaining, different states of mind can be present. There is a hard endurance that pushes back with gritted teeth, and there is also a soft endurance that keeps going while accepting that things do not go as one wishes. Where it overlaps with the process of recovering after adversity (the [resilience](#ldd-resilience) entry below) cannot be told from the definition either. If one measures perseverance and tries to cultivate it without separating what workings of the mind support that endurance, it may easily drift toward "endurance or guts" in the common misunderstandings row. The resignation and acceptance pjdhiro named in the card are the states of mind of the soft side of endurance.
 
 <a id="ldd-wabi"></a>pjdhiro describes that soft endurance with the image of wabi.
 
-<strong>pjdhiro's view (translated by Claude):</strong>For me, wabi has the image of endurance beyond resignation.
+<strong>pjdhiro's view (translated by Claude):</strong> For me, wabi has the image of endurance beyond resignation.
 
 According to dictionaries and encyclopedias, the word *wabi* originally pointed to being dispirited and to worrying. In the life of medieval grass hermitages and the tea ceremony, it also came to be valued positively as a word for the quiet, lonely taste found in simplicity. The Edo-period tea book *Zencharoku*, quoted by the encyclopedia, writes that wabi is not giving rise to the thought of being constrained even when constrained, and not raising the thought of lack even when lacking (the fold below). This can be read as a form of endurance that, in a different direction from pushing back against lack and bearing it, receives the lack as it is and carries on. Bearing not knowing without hurrying to fill it is also treated in the chapter "[What is anxiety?](love-driven-dev-en.html#ldd-uncertain)" and in the entry on [negative capability](#ldd-negative-capability) below.
 
@@ -167,7 +167,7 @@ Sources: (in Japanese) *Seisenban Nihon kokugo daijiten*, ["わび【侘・詫�
 
 </div>
 
-<strong>pjdhiro's view (translated by Claude):</strong>…Perseverance is resignation and acceptance, and resilience too is, I think, a stage of development, or rather a state, produced by a state with few psychological defense mechanisms in the same way.
+<strong>pjdhiro's view (translated by Claude):</strong> …Perseverance is resignation and acceptance, and resilience too is, I think, a stage of development, or rather a state, produced by a state with few psychological defense mechanisms in the same way.
 
 <a id="ldd-intrinsic"></a>
 
@@ -190,7 +190,7 @@ Then where does intrinsic motivation well up from? The theory does not ask that;
 
 The "Interpretation from the viewpoint of Love-Driven Development" row of the table was written from the following words of pjdhiro's, said while talking about where intrinsic motivation is misunderstood.
 
-<strong>pjdhiro's view (translated by Claude):</strong>The misunderstanding of "intrinsic motivation" is that it speaks of one aspect of an "ideal state" — as a psychological state. But I think the only thing that can express that well is the stages of adult development theory.
+<strong>pjdhiro's view (translated by Claude):</strong> The misunderstanding of "intrinsic motivation" is that it speaks of one aspect of an "ideal state" — as a psychological state. But I think the only thing that can express that well is the stages of adult development theory.
 
 Ryan and Deci (2000) depict intrinsic motivation as an expression of the positive potential of human nature, seeking novelty and challenge and wanting to learn. pjdhiro sees this as one aspect of a certain ideal state. In workplaces, it is received as a psychological state that is in everyone and works the same way if drawn out (the "Common misunderstandings" row of the table). What pjdhiro calls a misunderstanding is this mix-up.
 
@@ -198,7 +198,7 @@ What pjdhiro names as expressing the ideal state is the stages of adult developm
 
 The theory also describes ways of moving that, even though driven from within, are not felt as part of oneself. Ryan and Deci called acting to avoid guilt or anxiety, or to attain ego enhancements such as pride, introjection. The mind's moves to protect itself from anxiety were seen in the chapter "[The mind has mechanisms to protect itself](love-driven-dev-en.html#ldd-defense)". About psychological defense mechanisms and intrinsic motivation, pjdhiro says the following.
 
-<strong>pjdhiro's view (translated by Claude):</strong>People end up feeling along their psychological defense mechanisms, and even go as far as acting out. That can't be stopped by strong motivation. Like mental illness or personality disorders. So measures taken to "use intrinsic motivation in a convenient direction" are probably close to psychiatry or treatment
+<strong>pjdhiro's view (translated by Claude):</strong> People end up feeling along their psychological defense mechanisms, and even go as far as acting out. That can't be stopped by strong motivation. Like mental illness or personality disorders. So measures taken to "use intrinsic motivation in a convenient direction" are probably close to psychiatry or treatment
 
 <details><summary>Sources</summary>
 
@@ -245,7 +245,7 @@ The letter of Keats, who named this word, can be read in "[What is negative capa
 
 Having read the conflict table, pjdhiro says the following about the good and bad of conflict.
 
-<strong>pjdhiro's view (translated by Claude):</strong>Conflict has no good or bad. While giving examples of bad cases, it also has a positive side, exactly as the collision just before creation. Like "a crisis is a chance!" With double binds and cognitive dissonance and so on, people judge an opposition of two things as good or bad by psychological impression, so I feel there is a lot of misunderstanding.
+<strong>pjdhiro's view (translated by Claude):</strong> Conflict has no good or bad. While giving examples of bad cases, it also has a positive side, exactly as the collision just before creation. Like "a crisis is a chance!" With double binds and cognitive dissonance and so on, people judge an opposition of two things as good or bad by psychological impression, so I feel there is a lot of misunderstanding.
 
 Research on team conflict does not settle conflict as one of good or bad either. According to the review, conflict over personality and relationships consistently tends to lower performance, and conflict over task procedures and roles tends to lower performance and satisfaction even more. For example, if an anesthesiologist speaks ill of a surgeon's character or competence in the middle of an operation, the tension produced only gets in the way of the work (the review's illustration). On the other hand, conflict over the content of the task showed, in a meta-analysis combining 116 studies, no relation to performance overall, and in studies where task conflict was less tied to relationship conflict, it was positively related to performance (Greer et al. 2012). "[What Is Creation](https://uminomae.github.io/project-design-theory/cs/)" writes the edge of the five stages of creation as "the border where heterogeneous things meet and collide".
 
@@ -300,7 +300,7 @@ In an experiment by Norton, Mochon and Ariely, people who had folded origami whi
 
 Then who does creation? pjdhiro sees it this way.
 
-<a id="ldd-creation"></a><strong>pjdhiro's view (translated by Claude):</strong>Creation is not only an individual's ability.
+<a id="ldd-creation"></a><strong>pjdhiro's view (translated by Claude):</strong> Creation is not only an individual's ability.
 
 If creation is the process in which field and fluctuation produce vortices, vortices cannot be cut off from the field, and the person who makes can also be read as one vortex in the field. pjdhiro sees that even when one person produces something alone, fluctuations may be opposing within that one person, and conflict may be producing something.
 
@@ -318,7 +318,7 @@ pjdhiro also sees that looking only at the vortex called the individual tends to
 
 pjdhiro says that understanding Love-Driven Development lets one see that what is held to be good is a conditional right answer. The question given as an example is the following.
 
-<a id="ldd-profit"></a><strong>pjdhiro's question (translated by Claude):</strong>Suppose "making a profit is good" — even at the cost of killing the long term?
+<a id="ldd-profit"></a><strong>pjdhiro's question (translated by Claude):</strong> Suppose "making a profit is good" — even at the cost of killing the long term?
 
 Deciding by the yardstick of profit alone may destroy the very shape of the field that was drawing people. pjdhiro sees Love-Driven Development as bringing the way of thinking and viewpoint needed when falling into this dilemma, and that as an element needed for managers' decision-making.
 
