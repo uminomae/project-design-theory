@@ -1,24 +1,24 @@
-# One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking
+# An AI Sounding Board, Like the Blind Men and the Elephant: Layer One-Sided Theories to See the Whole
 
-<!--English edition of READER-ai-kabeuchi.md, translated by Claude (2026-12-13). The quoted cards reuse the English already published on love-driven-dev-en.html where it exists; the others are translated by Claude and marked so.-->
+<!--English edition of READER-ai-kabeuchi.md, translated by Claude (2026-12-13; rebuilt around the blind men and the elephant on 2026-12-14). The quoted cards reuse the English already published on love-driven-dev-en.html where it exists; the others are translated by Claude and marked so. Factor analysis is a figure for insight; do not let it read as a computation.-->
 
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">In short</span>
-<p>You throw a question at an AI and widen your thinking from what comes back. In Japanese this is called AI kabeuchi, hitting a ball against a wall. This page is one example of using it to research and to come to know things, cut out from how pjdhiro has been building this site.</p>
-<p>At its core is a stance: do not ask the AI's answers to be right in full. If they are 60 percent right, they can serve as scaffolding for widening your thinking.</p>
-<p>If you were looking for how to use an AI sounding board for self-analysis, see the other note, "<a href="ai-kabeuchi-self-en.html">One Way to Use an AI Sounding Board for Self-Analysis: Putting into Words, with AI, a Way of Working Only I Could Read</a>".</p>
+<p>An AI's answers cannot be checked one by one. Why can they still be used for research? This page cuts out, from how pjdhiro has been building this site, one example of using an AI sounding board to research. In Japanese this is called AI kabeuchi, hitting a ball against a wall.</p>
+<p>At its core is the stance of the blind men and the elephant (blind men touch different parts of an elephant and each says it is a different thing). Each AI answer and each theory is only one side, but layered together they show a shape that no single side states directly.</p>
+<p>If you were looking for how to use an AI sounding board for self-analysis, see the other note, "<a href="ai-kabeuchi-self-en.html">An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample</a>".</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Question</span>
-When you cannot check whether an AI's answers are right, how can you use an AI sounding board to research and to come to know things?
+When you cannot check an AI's answers one by one, how can you use an AI sounding board to research and to come to know things?
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
-<p>pjdhiro expects that if what Claude writes is 60 percent right, it works as scaffolding for divergent thinking.</p>
-<p>Even with some errors, knowledge that seems related is gathered widely, and papers are placed not as argument but as scaffolding for viewpoints.</p>
-<p>For what misses, the sources carry links to the originals so readers can check too, frameworks with no grounding in the originals are cut, and gaps in judgment are written down and put into the instructions Claude reads every time.</p>
-<p>A gap is not only something to erase; it can also be a cue to look again at one's own words.</p>
+<p>pjdhiro gathers theories from many fields with AI and lines each one up as one side of the elephant. The view is that each is one side, and none of them is wrong.</p>
+<p>pjdhiro expects that if what Claude writes is 60 percent right, it works as scaffolding for divergent thinking. Because no decision rests on one answer, and each is seen layered with the other sides, it can serve as scaffolding even where it misses.</p>
+<p>Insight, as this page uses the word, means pointing to one point between several sides that pull in different directions. It can be likened to factor analysis, a statistical method that looks, through the overlap of many measured values, for common factors that cannot be measured directly. It is only a figure: no numbers are gathered and nothing is computed.</p>
+<p>What misses is cut back against the original sources. Gaps in judgment are written down and put into the instructions Claude reads every time.</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case from pjdhiro's practice. The quoted cards are pjdhiro's words, and the rest is written by Claude. The page is built only from what is in this site's manuscripts and rules, and from the sources cited there.</p>
@@ -39,6 +39,42 @@ pjdhiro puts questions and requests to Claude (Anthropic's AI), and Claude resea
 
 The use is less in polishing text than in researching and coming to know things. To build a theory of project design, this site has gathered theories from psychology, management, physics and elsewhere. That way of gathering is itself a sounding board with AI.
 
+## Line up every theory as one side of the elephant
+
+<!--OPEN-->
+
+<a id="kb-face"></a>A sounding board with AI brings back theories from many fields in answer to a single question. How are they used? A clear example is this site's "What Is Creation". It has held the shape of how things come into being up against theories from 30 fields, such as mathematics, physics, psychology, management and religious studies. pjdhiro set what counts as similar as follows.
+
+<strong>pjdhiro's view (translated by Claude):</strong>Say we put the starting point at thesis, antithesis, synthesis. Look for things that resemble it, and even the birth of the electron turns out to resemble it. Then, if we line up what the opposition, the collision and the integration were in each case, I think the structure and process of the five stages come to be understood, like the blind men and the elephant. Each is one side, and none of them is wrong.
+
+("[Research history](../cs/reader/research-history.html#出発点に置いた正反合くらいの対立と統合)" in What Is Creation, in Japanese)
+
+Thesis, antithesis, synthesis is a pattern of thought in which two things oppose each other, collide, and become something new that contains both.
+
+### Line them up one row at a time, with the same question
+
+No single theory is picked; every one is lined up, one row at a time, with the same question: what opposed what, how they collided, how they were integrated, and what became the new stable state. Cases that never reached integration are not set aside either; they go in the same table. Layer the sides lined up this way, and a common shape that none of the theories states directly comes into view. In What Is Creation, that shape is set out as the structure and process of five stages ("[The five stages of creation](../cs/reader/five-stages-en.html)").
+
+### Do not derive a conclusion from one theory
+
+No conclusion is derived with one theory as its ground. Every type of theory gathered is kept as knowledge, and used as a viewpoint that cuts away what the thing is not ("[pjdhiro's views and ways of judging](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)", section 1-1, in Japanese).
+
+### AI is the partner in lining them up
+
+In What Is Creation, AI chose about 10 theories per field, about 300 across the 30 fields. After that, the theories have been checked again, one by one, against the original sources.
+
+## Papers too are placed as scaffolding for viewpoints
+
+<!--OPEN-->
+
+<a id="kb-papers"></a>A sounding board with AI brings back many related papers and studies. This site's readers cite a great many of them. pjdhiro says this about what they are placed there for.
+
+<strong>pjdhiro's view (translated by Claude):</strong>I refer to various papers, but not for argument; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
+
+("[How the collaboration with AI proceeds](ai-collab-en.html)")
+
+Each paper, too, is one side of the elephant. So that this can be left to the reader, the sources carry links to the originals, so that the AI's answer can be followed to the original and checked.
+
 ## If it is 60 percent right, it can be scaffolding
 
 <!--OPEN-->
@@ -49,19 +85,35 @@ The use is less in polishing text than in researching and coming to know things.
 
 ("[How the collaboration with AI proceeds](ai-collab-en.html)")
 
-What is sought here is less the right answer itself than clues for where to widen one's thinking.
+Because no decision rests on one answer alone, and each is seen layered with the other sides, it can serve as scaffolding even where it misses. What is sought here is less the right answer itself than clues for where to widen one's thinking.
 
-## Papers as scaffolding for viewpoints, not as argument
+## What layering shows is insight
 
 <!--OPEN-->
 
-<a id="kb-papers"></a>A sounding board with AI brings back many related papers and studies. This site's readers cite a great many of them. pjdhiro says this about what they are placed there for.
+<a id="kb-insight"></a>What is one doing when one layers sides to see the shape of the whole? This page calls it insight: pointing to one point between several sides that pull in different directions.
 
-<strong>pjdhiro's view (translated by Claude):</strong>I refer to various papers, but not for argument; it's more that I prepare them because they might be useful as scaffolding for viewpoints and understanding. Whether Claude is wrong or not, I leave to the reader. It's irresponsible, but rather than being so short of words that it can't be understood at all, I hope to convey even a little of what I am pointing at.
+### Likened to factor analysis
 
-("[How the collaboration with AI proceeds](ai-collab-en.html)")
+Insight is easier to picture when likened to factor analysis, a statistical method. Factor analysis looks at how many measured values (for example, test scores in several subjects) go together, and estimates factors that work in common behind them but cannot be measured directly. Each value is taken as the sum of a part explained by the common factors and a part unique to that value.
 
-So that this can be left to the reader, the sources carry links to the originals, so that the AI's answer can be followed to the original and checked.
+In this figure, the parts of an AI sounding board correspond as follows.
+
+| The figure (factor analysis) | What it corresponds to in an AI sounding board |
+|---|---|
+| Each measured value | Each theory, or one answer from an AI |
+| A common factor | The elephant the blind men are touching: a common shape that no side states directly |
+| The part unique to that value | What belongs to that theory alone, or where the AI's answer misses |
+
+What is alike is that the common shape is not written directly on any one side, and comes into view only once several sides are layered. Put the 60 percent in these terms, and the missing 40 percent is the part unique to that side. Since the common shape is seen by layering sides, it is not moved much by what one side gets wrong. That is the reading here.
+
+### Where the figure does not reach
+
+Factor analysis gathers numbers and estimates the factors by computation from how the values go together. This site gathers no numbers and computes nothing. Nor does it seek a statistically right answer. It goes only as far as pointing, between the layered sides, to one point, asking whether it might be here.
+
+### Choose distant sides
+
+Layering only theories from nearby fields, the same era, or the same vocabulary just thickens sides that face the same way, and the shape is slow to appear. For what words cannot fully describe (the mind, creation, Love and the like), this site aims to shed light from three viewpoints that are as little correlated and as far from one another as it can manage. The three pull in different directions, and the point they indicate settles where they balance. Whether they are distant enough is checked by removing one viewpoint and seeing whether the point moves ("[pjdhiro's views and ways of judging](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)", section 1-1, in Japanese).
 
 ## What to do with the 40 percent that misses
 
@@ -133,7 +185,9 @@ A reading that sets this beside how this site is made is on another page (in Jap
 
 <a id="kb-limits"></a>What follows is Claude's reading of this site's material.
 
+- **Line them up with the same question**: sides can be compared when they are lined up with the same question. If the yardstick for similarity is loose, everything looks similar. What Is Creation puts the necessity of opposition and collision at the core of what counts as similar ("[Attempts at refutation and blind testing](../cs/reader/research-history.html#rh-falsify)", in Japanese).
 - **Use it at the widening stage**: 60 percent is enough at the stage of widening one's thinking. Deciding what to adopt or drop, and whether to publish, is done on this site by pjdhiro (the absolute principles in [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md)). It is not a stance of settling the deciding stage at 60 percent too.
+- **The point indicated is one side too**: the one point indicated by layering is also one side of the elephant. If a theory against it is found, it wavers.
 - **Keep the path to the originals open**: readers can tell the missing 40 percent apart only when they can follow the sources to the originals.
 - **Have the meanings of words aligned**: in Sato 2026, for the one participant whose basic concepts of the task were not aligned with the AI's, the mirror did not work. When the conversation does not mesh, it seems necessary to align the meanings of the words first.
 
@@ -148,10 +202,14 @@ A reading that sets this beside how this site is made is on another page (in Jap
 ### When to use it
 
 - When you want to use dialogue with an AI to research and to come to know things
+- When you gather theories from many fields and look for a common shape
 - When you handle an AI's answers across a range too wide to check in full
 
 ### Do not fold it into one
 
+- Do not derive a conclusion from one theory or one answer. Line up several sides with the same question
+- Do not push theories from different contexts into one average. Keep the differences between sides, and the directions in which they pull, as they are
+- Factor analysis is a figure for insight. Do not read it as the result of a computation, or as a statistically right answer
 - 60 percent is a guide for the stage of widening one's thinking. Do not read it as a standard of correctness for the deciding stage
 - This is one case. Do not read it as a procedure that fits everyone or as a recommended method
 
@@ -173,6 +231,9 @@ A reading that sets this beside how this site is made is on another page (in Jap
 <a id="kb-links"></a>This page is cut out from the following pages.
 
 <div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../cs/reader/research-history.html" hreflang="ja">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Research History: Where the Five Stages of Creation Came From, and How They Have Been Examined (in Japanese)</span><span class="reader-linkcard__sub">How theories from 30 fields were gathered with AI, lined up as sides, and checked again against the original sources.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs/reader/research-history.html</span></span>
+</a>
 <a class="reader-linkcard glow-link" href="ai-collab-en.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The 60 percent scaffolding, how papers are placed, and making gaps in judgment into an evaluation set.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-collab-en.html</span></span>
 </a>

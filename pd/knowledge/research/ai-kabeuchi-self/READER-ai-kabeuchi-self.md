@@ -1,11 +1,11 @@
-# AI 壁打ちで自己分析する一例：自分にしか読めなかったやり方を、AI と言葉にする
+# AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする
 
 <!--分類「AI 協働のやり方」のノート（カテゴリ AI 壁打ち）。検索の語（ai 壁打ち 自己分析・chatgpt 壁打ち 自己分析）に合わせた視点で、Claude が repo を読み直して驚いた所（Claude が学習から最初に思い浮かべる形との差）を中心に、pjdhiro の使い方を紹介する（pjdhiro 2026-12-14・付箋 i20261213180400sde）。材料は repo にあるもの（規約の stance.md・corrections.md・session.md と git の履歴・hooks と検査・公開の読み物）だけ。新しいやり方を足さない。ほかの人のやり方とは比べない。カードは、それぞれのページで出すと決めた言葉の再掲。数は 2026-12-14 に git log --no-merges と grep で数えた-->
 
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>AI 壁打ちで自己分析をするとき、AI に何を任せればよいのでしょうか。このページは、自分を知ることに AI 壁打ちを使う pjdhiro の一例を、Claude（AI）が書いたものです。</p>
 <p>Claude は、このサイトの原稿と規約を置いた repo を読み直し、驚いた所を取り出しました。いちばんの驚きは、AI を賢い相談相手としてより、人の平均的な読みとして使っていたことです。</p>
-<p>AI 壁打ちを、調べることや知ることに使うやり方を探していた方には、別のノート「<a href="ai-kabeuchi.html">AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする</a>」があります。</p>
+<p>AI 壁打ちを、調べることや知ることに使うやり方を探していた方には、別のノート「<a href="ai-kabeuchi.html">AI 壁打ちで群盲象を評す：一面ずつの論を重ねて、全体の形を見る</a>」があります。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -108,7 +108,7 @@ Claude の読みは、数を一本の数直線の上に置く見方でした。�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-kabeuchi.html#kb-cue">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする：ずれは、自分の言葉を見直す手がかりにもなる</span><span class="reader-linkcard__sub">期待とずれた答えを、AI の誤りとして消すだけでなく、自分の言葉を見直す入口にする。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html#kb-cue</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちで群盲象を評す：一面ずつの論を重ねて、全体の形を見る：ずれは、自分の言葉を見直す手がかりにもなる</span><span class="reader-linkcard__sub">期待とずれた答えを、AI の誤りとして消すだけでなく、自分の言葉を見直す入口にする。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html#kb-cue</span></span>
 </a>
 </div>
 

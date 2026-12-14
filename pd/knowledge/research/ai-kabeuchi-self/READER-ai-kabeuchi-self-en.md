@@ -1,11 +1,11 @@
-# One Way to Use an AI Sounding Board for Self-Analysis: Putting into Words, with AI, a Way of Working Only I Could Read
+# An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample
 
 <!--English edition of READER-ai-kabeuchi-self.md, translated by Claude (2026-12-14). The quoted cards are re-quoted from love-trajectory.html, via-vulnerability.html (Japanese only) and love-driven-dev-en.html, translated by Claude, and marked so.-->
 
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">In short</span>
 <p>When you use an AI sounding board for self-analysis, what should you leave to the AI? In Japanese this is called AI kabeuchi, hitting a ball against a wall. This page is one case of pjdhiro using it to come to know oneself, written by Claude (an AI).</p>
 <p>Claude reread the repository that holds this site's manuscripts and rules, and picked out what surprised it. The biggest surprise was that the AI is used less as a clever advisor than as a reading of the average person.</p>
-<p>If you were looking for how to use an AI sounding board to research and to come to know things, see the other note, "<a href="ai-kabeuchi-en.html">One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking</a>".</p>
+<p>If you were looking for how to use an AI sounding board to research and to come to know things, see the other note, "<a href="ai-kabeuchi-en.html">An AI Sounding Board, Like the Blind Men and the Elephant: Layer One-Sided Theories to See the Whole</a>".</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>
@@ -108,7 +108,7 @@ That a gap is not necessarily the AI's error, and can also be a cue to look agai
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-kabeuchi-en.html#kb-cue">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">One Way to Use AI as a Sounding Board: If It Is 60 Percent Right, It Can Scaffold Divergent Thinking: A gap can also be a cue to look again at your own words</span><span class="reader-linkcard__sub">Not only erasing an answer that missed as the AI's error, but using it as a way in to look again at your own words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html#kb-cue</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">An AI Sounding Board, Like the Blind Men and the Elephant: Layer One-Sided Theories to See the Whole: A gap can also be a cue to look again at your own words</span><span class="reader-linkcard__sub">Not only erasing an answer that missed as the AI's error, but using it as a way in to look again at your own words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html#kb-cue</span></span>
 </a>
 </div>
 
