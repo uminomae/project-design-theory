@@ -389,7 +389,7 @@ At the end of dividing, the layer changes. The I that envisions, plans and decid
 
 <strong>pjdhiro's image (translated by Claude):</strong>……After only the one who observes and the one observed remain, rather than a sense of stability from the two fusing, what is close is a feeling of calm, as if the presence of a mother, connected by an umbilical cord to the top of the head of the I that can only look, brings stability. ……Boundlessness is the sense that what lies beyond cannot be seen. As an expression I used the analogy of the umbilical cord and the mother, but a fetus probably does not recognize that there is a mother in the first place. In the same way, the field or the great ocean is something one does not know. If you include the circulation of the nutrients and oxygen the mother takes in, what lies beyond is connected with the whole universe.
 
-One cannot see ahead, and yet one is stable. Apart from the reassurance gained by confirming, there is also a reassurance of being connected without confirming. The primary source for this flow is [chapter 2](gravity-love.html#gl-center) to [chapter 4](gravity-love.html#gl-manager) of the sister reader "Isn't Love like gravity?" (in Japanese).
+One cannot see ahead, and yet one is stable. The primary source for this flow is [chapter 2](gravity-love.html#gl-center) to [chapter 4](gravity-love.html#gl-manager) of the sister reader "Isn't Love like gravity?" (in Japanese).
 
 </details>
 
@@ -1452,7 +1452,7 @@ pjdhiro writes of not being able to see beyond it as stability, not anxiety.
 
 When one cannot see ahead, people may feel anxiety. What anxiety is was seen in the chapter "[What is anxiety?](#ldd-uncertain)" in Part 5.
 
-That is, apart from the reassurance gained by confirming, there is a reassurance of being connected without confirming. This page calls it "the stability of being connected without confirming". It is one person's report of introspection, and is placed not as evidence but as one aspect of what I want to call Love.
+This page calls this sense "the stability of being connected without confirming". It is one person's report of introspection, and is placed not as evidence but as one aspect of what I want to call Love.
 
 <a id="ldd-love-scale"></a>The body receives this stability, and gaps from it, as signals. The gaps are felt as a sense of something being off, or as a lack (the chapter "[When signals and thoughts part, one feels a lack](#ldd-kesson)"). pjdhiro sees it as possible that this sense of stability is being used as the measure by which things are evaluated.
 
@@ -1468,7 +1468,7 @@ That is, apart from the reassurance gained by confirming, there is a reassurance
 
 <details><summary>More — when stability wells up though one cannot see ahead</summary>
 
-Though one cannot see ahead, why does stability well up rather than anxiety? The sister reader "Isn't Love like gravity?" lines up three threads on why it is stability rather than anxiety ([chapter 4](gravity-love.html#gl-manager), in Japanese). What cannot be seen is not because something is missing but because one is riding on it. Stability comes not from knowing but from being connected. Not seeing ahead becomes anxiety when one sees what lies ahead as other; if one is not cut off, the unseen ahead becomes the side one belongs to. These three are an arrangement that used first-person reports as material, not a proof. In this picture, the one connected to is not seen and has not been confirmed. The reassurance gained by confirming and the stability of being connected without confirming look alike from outside and differ inside.
+Though one cannot see ahead, why does stability well up rather than anxiety? The sister reader "Isn't Love like gravity?" lines up three threads on why it is stability rather than anxiety ([chapter 4](gravity-love.html#gl-manager), in Japanese). What cannot be seen is not because something is missing but because one is riding on it. Stability comes not from knowing but from being connected. Not seeing ahead becomes anxiety when one sees what lies ahead as other; if one is not cut off, the unseen ahead becomes the side one belongs to. These three are an arrangement that used first-person reports as material, not a proof. In this picture, the one connected to is not seen and has not been confirmed.
 
 The dividing line changes from person to person, and even within the same person from time to time, and both may be welling up within one person. At the stage of bearing the anxiety of not seeing ahead without filling it, it can be read that the signal of survival is still sounding and the signal of trust is holding it down. pjdhiro sees wondering what it would be if something welled up in a place where the signal is zero as the noticing of kesson (the [fold](#ldd-kesson) in the chapter "When signals and thoughts part, one feels a lack"). In the research looked at here, there is not yet an index for measuring from outside which is welling up and telling them apart.
 
