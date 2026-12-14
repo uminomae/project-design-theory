@@ -31,7 +31,7 @@ The form Claude first pictures from what it learned is this: you give the AI the
 
 Rereading this site's repository, pjdhiro's way of working pointed in a different direction from this form almost everywhere. The table below lines up the places that differed, starting with the ones that surprised Claude most. From the next chapter on, they are taken in the table's order, from the top row.
 
-<div class="tablefit"><table>
+<div class="tablefit cols-2 ks-stack"><table>
 <thead><tr><th>What Claude first pictured</th><th>What could be read in the repository</th></tr></thead>
 <tbody>
 <tr><td>The AI is placed as a clever partner who analyzes you.</td><td>The AI is used as a reading of the average person.</td></tr>
@@ -172,14 +172,10 @@ Applied to self-analysis, the list of error types is also a list of how the aver
 
 As you widen your thinking with AI, the AI also writes frameworks with plausible names. In pjdhiro's case these were things like "five pillars" and "a four-layer model". They were checked by whether they are in the original sources and whether pjdhiro could understand them, and those with no grounding were removed. In LLM terms, these are outputs that sound plausible but have no support, so-called hallucinations.
 
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="love-trajectory.html#lt-cut">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする: AI が膨らませたものを、原典に当たって削った</span><span class="reader-linkcard__sub">In Japanese. The time when frameworks with no grounding in the originals were removed and the definition of each word was kept.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html#lt-cut</span></span>
-</a>
-<a class="reader-linkcard glow-link" href="love-trajectory.html#lt-plain">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする: 普通の言葉で書き、しっくりこないものを落とした</span><span class="reader-linkcard__sub">In Japanese. The time when claims were kept to estimates and the pages were rewritten in plain, textbook-like sentences.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html#lt-plain</span></span>
-</a>
-</div>
+Both periods are described on the page about that year:
+
+- When frameworks with no grounding in the originals were removed and the definition of each word was kept ("[A Year of Making the App Called Me Readable](love-trajectory.html#lt-cut)", in Japanese)
+- When claims were kept to estimates and the pages were rewritten in plain, textbook-like sentences ("[A Year of Making the App Called Me Readable](love-trajectory.html#lt-plain)", in Japanese)
 
 Questions not yet solved, and discomfort and confusion, are kept as held points. Of this site's readings, 45 pages have held points (as of 2026-12-14). It is also decided that the AI does not press for answers to questions the person is holding.
 

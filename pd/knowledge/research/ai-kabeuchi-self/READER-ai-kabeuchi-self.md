@@ -31,7 +31,7 @@ Claude が学習から最初に思い浮かべる形は、AI に聞き手やコ�
 
 このサイトの repo を読み直すと、pjdhiro のやり方は、ほとんどの所でこの形と向きが違っていました。違っていた所を、大きく驚いた所から次の表に並べます。次の章から、表の上の行から順に見ていきます。
 
-<div class="tablefit"><table>
+<div class="tablefit cols-2 ks-stack"><table>
 <thead><tr><th>Claude が最初に思い浮かべた形</th><th>repo で読めたこと</th></tr></thead>
 <tbody>
 <tr><td>AI を、自分を分析してくれる賢い相手として置く。</td><td>AI を、人の平均的な読みとして使う。</td></tr>
