@@ -115,26 +115,19 @@ C4 の Container は、実行時の境界です。静的なサイトの中のペ
 
 DefinedTerm は、語そのものを表す型で、記事の型（CreativeWork）ではありません。書いた人や更新日を持てないので、概念ページは Article とし、ページが定義する語を mainEntity の DefinedTerm に置きます。検索の入口のうち、Love駆動開発はガイド、概論は論の読み物として、それぞれの種類の型を持ちます。種類の表に無い「このサイトについて」は AboutPage です。
 
-### 5.4 クラス図で書くと
+### 5.4 クラスにたとえると
 
-5.3 の表を、UML のクラス図で書き直したものです。ページの種類を一つのクラスにし、名前の区画の上に DITA の型をステレオタイプ（«…»）として付けます。属性の区画には schema.org の型を書きます。図 3 と同じく、白抜きの三角の点線はインタフェースの実現、«use» の点線は使う関係です。
-
-<figure class="glow-card reader-figure sa-fig"><div style="overflow-x:auto"><svg viewBox="0 0 720 420" role="img" aria-labelledby="sa-u-t sa-u-d" style="display:block;width:100%;min-width:560px;height:auto"><title id="sa-u-t">ページの種類の UML クラス図</title><desc id="sa-u-d">六つのクラス。上の段は «map» の HOME・検索の入口（schema.org は CollectionPage）、棚・ノート集（CollectionPage）、ガイド（TechArticle）。下の段は «concept» の概念ページ（Article。mainEntity は DefinedTerm）、論・調べの読み物（Article）、«task» のノート（TechArticle）。概念ページは «interface» 概念ページの様式を実現する（白抜きの三角の点線）。ガイドは概念ページを使う（«use» の点線）。コメントの箱：どの種類にもある部品は、クラスの属性に書かず、8 節に置く。</desc><defs><marker id="sa-a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10" fill="none" stroke="currentColor"/></marker><marker id="sa-a6" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0L12,6L0,12z" fill="var(--bg, #fff)" stroke="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="20" y="20" width="200" height="86"/><path d="M20 66 L220 66"/><rect x="260" y="20" width="200" height="86"/><path d="M260 66 L460 66"/><rect x="500" y="20" width="200" height="86"/><path d="M500 66 L700 66"/><rect x="20" y="190" width="200" height="86"/><path d="M20 236 L220 236"/><rect x="260" y="190" width="200" height="86"/><path d="M260 236 L460 236"/><rect x="500" y="190" width="200" height="86"/><path d="M500 236 L700 236"/><rect x="20" y="350" width="200" height="56"/><path d="M120 280 L120 346" marker-end="url(#sa-a6)" stroke-dasharray="5 4"/><path d="M540 108 L200 186" marker-end="url(#sa-a5)" stroke-dasharray="5 4"/><path d="M300 340 L686 340 L700 354 L700 406 L300 406 Z M686 340 L686 354 L700 354"/></g><g fill="currentColor" font-size="12" text-anchor="middle"><text x="120" y="38" font-size="11">«map»</text><text x="120" y="56" font-weight="700" font-size="14">HOME・検索の入口</text><text x="30" y="90" font-size="11" text-anchor="start">schema.org = CollectionPage</text><text x="360" y="38" font-size="11">«map»</text><text x="360" y="56" font-weight="700" font-size="14">棚・ノート集</text><text x="270" y="90" font-size="11" text-anchor="start">schema.org = CollectionPage</text><text x="600" y="38" font-size="11">«map»</text><text x="600" y="56" font-weight="700" font-size="14">ガイド</text><text x="510" y="90" font-size="11" text-anchor="start">schema.org = TechArticle</text><text x="120" y="208" font-size="11">«concept»</text><text x="120" y="226" font-weight="700" font-size="14">概念ページ</text><text x="30" y="260" font-size="11" text-anchor="start">schema.org = Article</text><text x="360" y="208" font-size="11">«concept»</text><text x="360" y="226" font-weight="700" font-size="14">論・調べの読み物</text><text x="270" y="260" font-size="11" text-anchor="start">schema.org = Article</text><text x="600" y="208" font-size="11">«task»</text><text x="600" y="226" font-weight="700" font-size="14">ノート</text><text x="510" y="260" font-size="11" text-anchor="start">schema.org = TechArticle</text><text x="30" y="272" font-size="11" text-anchor="start">mainEntity = DefinedTerm</text><text x="120" y="370" font-size="11">«interface»</text><text x="120" y="390" font-weight="700" font-size="14">概念ページの様式</text><text x="400" y="134" font-size="11">«use»</text><text x="310" y="364" font-size="11" text-anchor="start">どの種類にもある部品（頭の断り・状態・最終レビュー・</text><text x="310" y="382" font-size="11" text-anchor="start">LLM 向けの要約）は、クラスの属性に書かず、</text><text x="310" y="400" font-size="11" text-anchor="start">8 節（arc42 の横断的な概念）に置く</text></g></svg></div><figcaption>図 4　ページの種類のクラス図（UML 2.5.1 の記法）</figcaption></figure>
+ページの種類はクラスに、一枚一枚のページはインスタンスにたとえられます。たとえとして合うのは、次の表の所までです。
 
 <div class="tablefit cols-2"><table>
-<thead><tr><th>標準の語</th><th>このサイトで当たるもの</th></tr></thead>
+<thead><tr><th>UML の語</th><th>このサイトで当たるもの</th></tr></thead>
 <tbody>
-<tr><td>クラス（UML の Class）</td><td>ページの種類（5.3 の表の一行）</td></tr>
-<tr><td>属性（Class の区画）</td><td>schema.org の型と、概念ページの mainEntity</td></tr>
-<tr><td>ステレオタイプ（UML の Stereotype）</td><td>DITA の型（map・concept・task）</td></tr>
-<tr><td>インタフェースの実現（UML の InterfaceRealization）</td><td>概念ページが、概念ページの様式に従うこと</td></tr>
-<tr><td>使う関係（UML の Usage «use»）</td><td>ガイドが概念ページを引くこと</td></tr>
-<tr><td>コメント（UML の Comment）</td><td>図に添える断り書き</td></tr>
-<tr><td>横断的な概念（arc42 の 8 節）</td><td>どの種類にもある部品</td></tr>
+<tr><td>クラス</td><td>ページの種類（5.3 の表の一行）</td></tr>
+<tr><td>インスタンス</td><td>一枚のページ（<a href="debt.html">負債とは</a> など）</td></tr>
+<tr><td>インタフェースの実現</td><td>概念ページが、概念ページの様式に従うこと（図 3 の白抜きの三角）</td></tr>
+<tr><td>使う関係（«use»）</td><td>ガイドが概念ページを引くこと（図 3 の «use» の点線）</td></tr>
 </tbody>
 </table></div>
-
-この図には、クラスどうしの継承の線を引いていません。このサイトには、種類ごとの定義にあたるファイルがありません。テンプレートはページごとに一つずつあり、種類ごとの決まりは、規約の文書と、テンプレートに写した部品で守っています。どの種類にもある部品も、親のクラスとして描かず、8 節に横断的な概念として置きます（11 節）。
 
 ## 6. 動き（Runtime View）
 
