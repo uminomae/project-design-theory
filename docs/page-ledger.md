@@ -34,7 +34,7 @@
 | `ldd-unconscious.html` | 無意識とは、何か | 1.004 | = | 随時更新中（ベータ版） | ○ | - | - | - | - |
 | `ldd-viewpoints.html` | Love駆動開発を、五つの視点で見る | 1.010 | = | 随時更新中（ベータ版） | ○ | - | - | - | - |
 | `love-driven-dev-refs.html` | Love駆動開発と呼びたいもの：出典と参照 | 1.005 | = | 随時更新中（ベータ版） | ○ | 1.004・12-14（+1） | - | - | - |
-| `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.378 | 1.377 | 随時更新中（ベータ版） | ○ | 1.289・12-04（+89） | - | - | 12-14・1.378 |
+| `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.378 | = | 随時更新中（ベータ版） | ○ | 1.289・12-04（+89） | - | - | 12-14・1.378 |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.016 | = | 随時更新中（ベータ版） | ○ | 1.006・12-03（+10） | 1.006→1.015・12-14（+1） | - | - |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.013 | = | 随時更新中（ベータ版） | ○ | 1.013・12-14 | - | 1.009・12-13（+4） | - |
 | `psyche-asis.html` | 心の現状分析手法（私の場合） — pjdhiro の実践の一事例 | 1.227 | = | 随時更新中（ベータ版） | ○ | 1.218・12-14（+9） | - | 1.214・12-13（+13） | - |
@@ -105,7 +105,7 @@
 | `knowledge-map.html` | 間にある概念 | 1.023 | = | 工事中 | × | 1.022・12-14（+1） | - | - | - |
 | `knowledge-trust.html` | 知への信頼とは | 1.018 | = | 工事中 | × | 1.015・12-14（+3） | - | - | - |
 | `kousou.html` | 構想とは | 1.047 | = | 工事中 | × | 1.042・12-14（+5） | - | - | - |
-| `leadership.html` | リーダーシップとは | 1.003 | 1.002 | 工事中 | × | - | - | - | - |
+| `leadership.html` | リーダーシップとは | 1.004 | 1.002 | 工事中 | × | - | - | - | - |
 | `life-drivers.html` | 人生の駆動源は、何として見られてきたか | 1.057 | = | 工事中 | × | 1.055・12-14（+2） | - | - | - |
 | `looking-closer.html` | 細かく見ていくと、何が起きるか | 1.010 | = | 工事中 | × | 1.003・12-03（+7） | - | - | - |
 | `love-history.html` | Love とは、どう言われてきたか | 1.035 | = | 工事中 | × | 1.031・12-14（+4） | - | - | - |
@@ -217,7 +217,7 @@
 | `ldd-physics-en.html` | How far does it resemble physics in structure? | = | Updated over time (beta) | ○ | - |
 | `ldd-unconscious-en.html` | What is the unconscious? | = | Updated over time (beta) | ○ | - |
 | `ldd-viewpoints-en.html` | Love-Driven Development seen from five viewpoints | = | Updated over time (beta) | ○ | - |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | - |
 | `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): one case from pjdhiro&#x27;s practice | = | Updated over time (beta) | ○ | - |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | - |
