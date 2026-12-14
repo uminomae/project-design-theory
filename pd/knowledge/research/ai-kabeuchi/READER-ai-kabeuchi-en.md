@@ -5,6 +5,7 @@
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">In short</span>
 <p>You throw a question at an AI and widen your thinking from what comes back. In Japanese this is called AI kabeuchi, hitting a ball against a wall. This page is one example of using it to research and to come to know things, cut out from how pjdhiro has been building this site.</p>
 <p>At its core is a stance: do not ask the AI's answers to be right in full. If they are 60 percent right, they can serve as scaffolding for widening your thinking.</p>
+<p>If you were looking for how to use an AI sounding board for self-analysis, see the other note, "<a href="ai-kabeuchi-self-en.html">One Way to Use an AI Sounding Board for Self-Analysis: Putting into Words, with AI, a Way of Working Only I Could Read</a>".</p>
 </div>
 
 <p class="reader-summary__title">Overview</p>

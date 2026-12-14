@@ -5,6 +5,7 @@
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>AI 壁打ちで自己分析をするとき、AI に何を任せればよいのでしょうか。このページは、自分を知ることに AI 壁打ちを使う pjdhiro の一例を、Claude（AI）が書いたものです。</p>
 <p>Claude は、このサイトの原稿と規約を置いた repo を読み直し、驚いた所を取り出しました。いちばんの驚きは、AI を賢い相談相手としてより、人の平均的な読みとして使っていたことです。</p>
+<p>AI 壁打ちを、調べることや知ることに使うやり方を探していた方には、別のノート「<a href="ai-kabeuchi.html">AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする</a>」があります。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -52,14 +53,6 @@ Claude が学習から最初に思い浮かべる形は、AI に聞き手やコ�
 pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が調べて答えます。そのやりとりを、対話のようにくり返して進めています（「[AI協働の進め方](ai-collab.html)」）。
 
 </details>
-
-調べることや知ることに AI 壁打ちを使う話は、別のノートにまとめています。
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="ai-kabeuchi.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちのやり方の一例：6 割当たっていれば、発散思考の足場にする</span><span class="reader-linkcard__sub">調べること・知ることに AI 壁打ちを使うときの構え。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html</span></span>
-</a>
-</div>
 
 ## AI を、人の平均的な読みとして使う
 

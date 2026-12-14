@@ -5,6 +5,7 @@
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>AI に問いを投げ、返ってきた答えを受けて考えを広げる。いわゆる AI 壁打ちを、調べることや知ることに使う一例です。このサイトを作ってきた pjdhiro のやり方から切り取りました。</p>
 <p>芯は、AI の答えに全部の正しさを求めず、6 割当たっていれば考えを広げる足場になる、と見る構えです。</p>
+<p>AI 壁打ちを、自己分析に使うやり方を探していた方には、別のノート「<a href="ai-kabeuchi-self.html">AI 壁打ちで自己分析する一例：自分にしか読めなかったやり方を、AI と言葉にする</a>」があります。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
