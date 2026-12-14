@@ -636,13 +636,12 @@
       "type": "concept",
       "src": "pd/knowledge/research/leadership/READER-leadership.md",
       "html": "pd/reader/leadership.html",
-      "words": [],
+      "words": ["leadership"],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "yes", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {
         "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-14）"},
-        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-14）"},
-        "stage-reception": {"value": "no", "note": "原典の記述の表はあるが、受け取られ方の推測は「🚧 工事中」（2026-12-14）"}
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-14）"}
       }
     },
     {

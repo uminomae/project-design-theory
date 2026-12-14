@@ -1993,6 +1993,94 @@
       "heading": null,
       "ja": "かけがえのない一生の仕事を、自分の独自さの表れであり、同時に人類と分かち合う営みの一部として、大事にする。意味をつくる責任は負うが、自分を、自分の魂のただ一人の主とは見ない",
       "label": "かけがえのない一生の仕事"
+    },
+    {
+      "id": "conf-lead",
+      "stage": "conformist",
+      "aspect": "org",
+      "source": "cg2013",
+      "page": "31",
+      "heading": null,
+      "ja": "上からの導きや、自分を率いる人からの導きを期待する。まだ立場を示して自分を表す備えが無い",
+      "en": "Expect guidance from above or from those who lead them; not yet ready to take a stand and express themselves",
+      "label": "上からの導きを期待する"
+    },
+    {
+      "id": "ex-lead",
+      "stage": "expert",
+      "aspect": "org",
+      "source": "cg2013",
+      "page": "39",
+      "heading": null,
+      "ja": "根本の問いや込み入ったことに縛られないので、はっきりした、実際的なリーダーシップの型を持つ。「私のするとおりにすれば、うまくいく」",
+      "en": "Have a clear-minded, pragmatic leadership style because they are unencumbered by fundamental questions and complexities: “Do what I do and you will be fine.”",
+      "label": "実際的なリーダーシップの型"
+    },
+    {
+      "id": "ach-lead",
+      "stage": "achiever",
+      "aspect": "org",
+      "source": "cg2013",
+      "page": "46",
+      "heading": null,
+      "ja": "要るなら、周りに合わせてふるまいを変えることも、率いる立場に就くこともできる",
+      "en": "Can adjust behavior in order to fit in if necessary, or take on a leadership position, whichever is required",
+      "label": "要るなら率いる立場に就く"
+    },
+    {
+      "id": "pl-lead",
+      "stage": "pluralist",
+      "aspect": "org",
+      "source": "cg2013",
+      "page": "61",
+      "heading": null,
+      "ja": "仕事で人を管理しなければならないとき、独断的にも、独特にもなりえて、周りは、そのような率いる人のどこに立てばよいか分からなくなる",
+      "en": "When they have to manage others as part of a job, they can be autocratic or idiosyncratic, and one never knows where one stands with such a leader",
+      "label": "率いる人として掴みにくい"
+    },
+    {
+      "id": "st-lead",
+      "stage": "strategist",
+      "aspect": "org",
+      "source": "cg2013",
+      "page": "64",
+      "heading": null,
+      "ja": "人の役に最も立つために、自分が最も大きくあらねばならないと知る。サーバントのリーダーシップも、スチュワードのリーダーシップも、より大きなシステムと、これからの世代への配慮の一部になる",
+      "en": "Realize they need to be the most they can in order to be of most service to others; both servant and steward leadership are part of one’s care for the larger system and future generations",
+      "label": "仕える・預かるリーダーシップ"
+    },
+    {
+      "id": "st-lead-2",
+      "stage": "strategist",
+      "aspect": "org",
+      "source": "cg2013",
+      "page": "66",
+      "heading": null,
+      "ja": "よく知ったうえで戦略の決定をすることが、この段階の率いる人の力の一部。意見を求める要の利害関係者を、自分で選ぶ",
+      "en": "Making informed strategic decisions is part of the Strategist leader’s power; she chooses which pivotal stakeholders to involve",
+      "label": "知ったうえで決める"
+    },
+    {
+      "id": "st-lead-3",
+      "stage": "strategist",
+      "aspect": "org",
+      "source": "cg2013",
+      "page": "70–71",
+      "heading": null,
+      "ja": "中には、理想の世界の大きな構想に人を導く、カリスマを持つ道徳的なリーダーになる人もいる。従う人は、そうしたリーダーとその構想の限界や、自分のためになっている面を見抜けないことが多い",
+      "en": "Some become charismatic moral leaders who inspire others to follow their great vision of an ideal world order; followers often do not have the wherewithal to see the limitations and self-serving aspects of such a leader",
+      "label": "カリスマを持つ道徳的なリーダー"
+    },
+    {
+      "id": "ca-lead",
+      "stage": "construct-aware",
+      "aspect": "org",
+      "source": "cg2013",
+      "page": "83",
+      "heading": null,
+      "ja": "率いる人として、自分で新しい組織をつくるか、人類への自分の最善の寄与と思うことを一人で行う傾向がある。組織で触媒や変革の役を取るのを好む人もいるが、変革の仕事が済んだと感じると、すぐにその役を離れる",
+      "en": "As leaders, they tend to build their own novel organizations or work alone; some take on the roles of catalysts or transformers in organizations, but readily leave these when they feel their transformational work is done",
+      "label": "新しい組織か、一人で"
     }
   ],
   "readings": [
@@ -4866,6 +4954,93 @@
           "uni-emo-2"
         ]
       }
+    },
+    {
+      "id": "leadership-self-protective",
+      "word": "leadership",
+      "stage": "self-protective",
+      "text": "リーダーシップは、相手の求めを知って人を思うように動かす力として、あるいは味方を束ねて敵に向かう力として受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "leadership-conformist",
+      "word": "leadership",
+      "stage": "conformist",
+      "text": "リーダーシップは、自分が持つものより、上の人や率いる人が持ち、導きを与えてくれるものとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-lead",
+          "conf-instr"
+        ]
+      }
+    },
+    {
+      "id": "leadership-expert",
+      "word": "leadership",
+      "stage": "expert",
+      "text": "リーダーシップは、腕の確かな人が正しいやり方を示し、人をその基準に従わせることとして受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "ex-lead",
+          "ex-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "leadership-achiever",
+      "word": "leadership",
+      "stage": "achiever",
+      "text": "リーダーシップは、目標に届くために、要るときに引き受ける役として受け取られるのかもしれない。皆のために決めることを、その役の中身と見るのかもしれない",
+      "basis": {
+        "items": [
+          "ach-lead",
+          "ach-control-2"
+        ]
+      }
+    },
+    {
+      "id": "leadership-pluralist",
+      "word": "leadership",
+      "stage": "pluralist",
+      "text": "リーダーシップは、平等と一人ひとりの声を重んじる価値とぶつかる、上に立つ力として、ためらいとともに受け取られるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-text",
+          "pl-love",
+          "pl-lead"
+        ]
+      }
+    },
+    {
+      "id": "leadership-strategist",
+      "word": "leadership",
+      "stage": "strategist",
+      "text": "リーダーシップは、人が育つのを助け、より大きなシステムとこれからの世代に仕える働きとして受け取られるのかもしれない。どの声を選んで決めるかも、その働きに入るのかもしれない",
+      "basis": {
+        "items": [
+          "st-oth-3",
+          "st-lead",
+          "st-lead-2",
+          "st-lead-3"
+        ]
+      }
+    },
+    {
+      "id": "leadership-construct-aware",
+      "word": "leadership",
+      "stage": "construct-aware",
+      "text": "リーダーシップは、決まった組織の役より、自分が人類への寄与と思う仕事の一つの形として受け取られるのかもしれない。済めば離れる役として",
+      "basis": {
+        "items": [
+          "ca-lead",
+          "ca-seeds"
+        ]
+      }
     }
   ],
   "tables": {
@@ -6856,6 +7031,53 @@
         {
           "stage": "unitive",
           "reading": "ku-unitive"
+        }
+      ]
+    },
+    {
+      "id": "leadership",
+      "page": "leadership",
+      "lang": "ja",
+      "term": "リーダーシップ",
+      "yomi": "りーだーしっぷ",
+      "title": "「リーダーシップ」の受け取られ方",
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "リーダーシップの受け取られ方（推測）"
+      },
+      "notes": [
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述のうち、率いる人やリーダーシップの語を使った所（面は「組織」）と、人への関わり方や決め方のうち率いることに近い所を、面の名を添えて並べたものです。自己保護の段階の記述（pp.24–27）には、率いる人やリーダーシップの語が出てこないので、人への関わり方だけを入れています。推測の列は、同じ行の根拠から、リーダーシップの語がどう受け取られうるかを推測した Claude の推測です。研究者が「リーダーシップ」という語の受け取られ方について書いたものではありません。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "leadership-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "leadership-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "leadership-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "leadership-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "leadership-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "leadership-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "leadership-construct-aware",
+          "label": "構成への気づき（Construct-aware／Ego-aware）"
         }
       ]
     }
