@@ -3,7 +3,7 @@
 <!--English edition of READER-ai-kabeuchi.md, translated by Claude (2026-12-13; rebuilt around the blind men and the elephant on 2026-12-14). The quoted cards reuse the English already published on love-driven-dev-en.html where it exists; the others are translated by Claude and marked so. Factor analysis is a figure for insight; do not let it read as a computation.-->
 
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">In short</span>
-<p>An AI's answers cannot be checked one by one. Why can they still be used for research? This page cuts out, from how pjdhiro has been building this site, one example of using an AI sounding board to research. In Japanese this is called AI kabeuchi, hitting a ball against a wall. It also offers a way to take things when you want a 100 percent correct answer from AI.</p>
+<p>An AI can answer plausibly even when it does not know. So why do some people seem to make good use of it for research? This page cuts out, from how pjdhiro has been building this site, one example of using an AI sounding board to research. In Japanese this is called AI kabeuchi, hitting a ball against a wall.</p>
 <p>At its core is the stance of the blind men and the elephant (blind men touch different parts of an elephant and each says it is a different thing). Each AI answer and each theory is only one side, but layered together they show a shape that no single side states directly.</p>
 </div>
 
@@ -18,71 +18,43 @@ If you were looking for how to use an AI sounding board for self-analysis, there
 <p class="reader-summary__title">Overview</p>
 
 <div class="reader-lead"><span class="reader-lead__label">Question</span>
-When you cannot check an AI's answers one by one, how can you use an AI sounding board to research and to come to know things?
+AI can make mistakes, so why can an AI sounding board still be used to research and to come to know things?
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>pjdhiro gathers theories from many fields with AI and lines each one up as one side of the elephant. The view is that none of them is wrong, yet each is wrong somewhere.</p>
 <p>Layering the sides that have been lined up yields insight. Insight, as this page uses the word, means pointing to one point between several sides that pull in different directions. It can be likened to factor analysis, a statistical method that looks, through the overlap of many measured values, for common factors that cannot be measured directly.</p>
-<p>pjdhiro expects that even if what Claude writes is only about 60 percent right, it works as scaffolding for divergent thinking. Because no decision rests on one answer, and each is seen layered with the other sides, it can serve as scaffolding even where it misses.</p>
-<p>What misses is not left as it is. Two moves are made.</p>
+<p>Where each side misses is not left as it is. Two moves are made.</p>
 <ol class="reader-lead__list">
 <li>Cut it back against the original sources.</li>
 <li>Write down the gaps in judgment and put them into the instructions the AI reads every time, so that the same gap is less likely to recur.</li>
 </ol>
+<p>pjdhiro expects that even if what Claude writes is only about 60 percent right, it works as scaffolding for divergent thinking. Because no decision rests on one answer, and each is seen layered with the other sides, it can serve as scaffolding even where it misses.</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case from pjdhiro's practice.</p>
 
-## What this page calls an AI sounding board
+## How does an AI get things wrong?
 
 <!--OPEN-->
 
-<a id="kb-what"></a>On this page, an AI sounding board means throwing a question at an AI, taking what comes back, and throwing the next question, again and again. Its use is less in polishing text than in researching and coming to know things.
+<a id="kb-plausible"></a>Ask an AI a question, and a neat answer comes back at once. How far can that answer be relied on?
 
-To build a theory of project design, this site has gathered theories from psychology, management, physics and elsewhere through a sounding board with AI. Many of its readers are written in that same form.
-
-<details><summary>How this site is written</summary>
-
-pjdhiro puts questions and requests to Claude (Anthropic's AI), and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward ("[How the collaboration with AI proceeds](ai-collab-en.html)").
-
-</details>
-
-## When you want a 100 percent correct answer from AI
-
-<!--OPEN-->
-
-<a id="kb-hundred"></a>Ask an AI a question, and a neat answer comes back at once. Can that answer be taken as correct just as it is?
-
-### An AI can answer plausibly even when it does not know
-
-<a id="kb-plausible"></a>The companies that make AI also write in their help pages that AI makes mistakes. Anthropic's help says that Claude can write things that might look correct but are very mistaken. It also says not to rely on Claude as a single source of truth. OpenAI's help says that ChatGPT might sound confident even when it is wrong. It also says that confidence is not a sign of reliability.
+The companies that make AI also write in their help pages that AI makes mistakes. Anthropic's help says that Claude can write things that might look correct but are very mistaken. It also says not to rely on Claude as a single source of truth. OpenAI's help says that ChatGPT might sound confident even when it is wrong. It also says that confidence is not a sign of reliability.
 
 Why does it make mistakes? A paper by researchers at OpenAI and elsewhere (Kalai et al. 2025) likens language models to students facing hard exam questions. Its argument is that, under the way models are trained and evaluated, guessing with a plausible answer scores higher than saying "I don't know." It also says that such bluffs are often overconfident and specific.
 
 The same paper also says that a model which gives no plausible falsehoods could easily be built. It would answer only a fixed set of questions and say "I don't know" to everything else.
 
-### Feeling settled does not always mean the problem is solved
+<a id="kb-what"></a>Even so, to build a theory of project design, this site has gathered theories from psychology, management, physics and elsewhere through a sounding board with AI. On this page, an AI sounding board means throwing a question at an AI, taking what comes back, and throwing the next question, again and again. Its use is less in polishing text than in researching and coming to know things.
 
-<a id="kb-closure"></a>Staying without an answer is unsettling. In psychology, the desire for a firm answer to a problem, together with a dislike of ambiguity, is called the need for cognitive closure (Suzuki and Sakurai 2003).
+<details><summary>How this site is written</summary>
 
-This need is described as having two tendencies (Roets and Van Hiel 2011). One is to seize an answer quickly, and the other is to keep holding an answer once it has been seized. Both are said to work to avoid the discomfort of having no answer. People differ in how strong the need is, and it can also rise for a while in situations such as time pressure.
+pjdhiro puts questions and requests to Claude (Anthropic's AI), and Claude researches and answers. The exchange is repeated, like a dialogue, to move forward ("[How the collaboration with AI proceeds](ai-collab-en.html)"). Many of this site's readers are written in that same form.
 
-A study of learning with AI has a result that overlaps with this. Bastani et al. 2025 had about 1,000 high school students in Turkey use AI in math practice. Students who practiced with the plain AI often used it by asking for answers and copying them. Their practice scores went up, but on the exam taken without AI, they scored 17 percent lower than students who never had AI.
+</details>
 
-Even so, the students did not perceive that they had done worse or learned less. With a tutor AI built not to give answers away, this drop largely disappeared (a table that sets this beside other studies is in "[Is the comprehension debt piled up since long ago settled by AI?](comprehension-debt.html#cd-ai-evidence)", in Japanese).
-
-This paragraph is Claude's reading. A confident, specific answer may satisfy the wish to seize an answer quickly, before the problem is solved. Taking the feeling of being settled for having solved the problem may stop you short of checking what missed.
-
-The tendency to accept an AI's answer without checking it is also looked at in the concept page "[What is cognitive surrender](cognitive-surrender.html)" (under construction, in Japanese).
-
-### How to take it that AI makes mistakes
-
-<a id="kb-accept"></a>So how should the fact that AI makes mistakes be taken? pjdhiro sees it this way.
-
-<strong>pjdhiro's view (translated by Claude):</strong>I have given up on AI not making mistakes, and I am thinking about how to make use of them. That is no different from how it is between people, or in the age of the internet and social media.<!--出どころ:decisions 2026-12-14-->
-
-Answers heard from people, and answers read on the internet or social media, can also miss. This page takes an AI's answers, like those, as one side of the elephant. No decision rests on one answer; several sides are layered to tell where something misses. How to layer them is in the next chapter, and how to handle what misses is in "[What to do with what misses](#kb-miss)".
+So why can an AI that makes mistakes be used for research?
 
 ## Line up every theory as one side of the elephant
 
@@ -122,18 +94,6 @@ In What Is Creation, AI chose about 10 theories per field, about 300 across the 
 
 Each paper, too, is one side of the elephant. So that this can be left to the reader, the sources carry links to the originals, so that the AI's answer can be followed to the original and checked.
 
-## Even if only about 60 percent right, it can be scaffolding
-
-<!--OPEN-->
-
-<a id="kb-sixty"></a>Once the range of research grows wide, what Claude writes can no longer be checked one item at a time. Why keep having Claude research anyway? pjdhiro writes this about Claude's correctness.
-
-<strong>pjdhiro's view (translated by Claude):</strong>I can't check whether Claude is right. It's too broad. Still, if what Claude writes is 60 percent right, I expect it to work as scaffolding for divergent thinking. At least, I think readers will notice something about their own viewpoint. What subject sees what object is something like a foundation running through this page, and I think there is a certain meaning even in just contributing to that. Because it would be hard to make every understanding in one leap. It took me many years too.
-
-("[How the collaboration with AI proceeds](ai-collab-en.html)")
-
-The 60 percent is neither a measured ratio nor a set guide. It is an exaggerated figure for a lower bound: even if only about 60 percent is right, it can still be used. Because no decision rests on one answer alone, and each is seen layered with the other sides, it can serve as scaffolding even where it misses. What is sought here is less the right answer itself than clues for where to widen one's thinking.
-
 ## What layering shows is insight
 
 <!--OPEN-->
@@ -152,7 +112,7 @@ In this figure, the parts of an AI sounding board correspond as follows.
 | A common factor | The elephant the blind men are touching: a common shape that no side states directly |
 | The part unique to that value | What belongs to that theory alone, or where the AI's answer misses |
 
-What is alike is that the common shape is not written directly on any one side, and comes into view only once several sides are layered. Put the point about scaffolding in these terms, and what misses is the part unique to that side. Since the common shape is seen by layering sides, it is not moved much by what one side gets wrong. That is the reading here.
+What is alike is that the common shape is not written directly on any one side, and comes into view only once several sides are layered. In these terms, where an AI's answer misses is the part unique to that side. Since the common shape is seen by layering sides, it is not moved much by what one side gets wrong. That is the reading here.
 
 ### Where the figure does not reach
 
@@ -202,6 +162,52 @@ The rule is that each line holds only a date and one line generalizing the view 
 
 <a id="kb-check"></a>Of the repeated errors, those a machine can detect are moved into automatic checks ("[How the collaboration with AI proceeds](ai-collab-en.html)"). For example, there is a check that a card with pjdhiro's words is not placed without a sentence saying why those words came up ([check-quote-context.mjs](https://github.com/uminomae/project-design-theory/blob/main/scripts/check-quote-context.mjs)). It reduces what a person must look at by eye every time, so that attention goes only where judgment is needed.
 
+## When you want a 100 percent correct answer from AI
+
+<!--OPEN-->
+
+<a id="kb-hundred"></a>With the way described so far, do an AI's answers become 100 percent correct?
+
+### Even if only about 60 percent right, it can be scaffolding
+
+<a id="kb-sixty"></a>Once the range of research grows wide, what Claude writes can no longer be checked one item at a time. Why keep having Claude research anyway? pjdhiro writes this about Claude's correctness.
+
+<strong>pjdhiro's view (translated by Claude):</strong>I can't check whether Claude is right. It's too broad. Still, if what Claude writes is 60 percent right, I expect it to work as scaffolding for divergent thinking. At least, I think readers will notice something about their own viewpoint. What subject sees what object is something like a foundation running through this page, and I think there is a certain meaning even in just contributing to that. Because it would be hard to make every understanding in one leap. It took me many years too.
+
+("[How the collaboration with AI proceeds](ai-collab-en.html)")
+
+The 60 percent is neither a measured ratio nor a set guide. It is an exaggerated figure for a lower bound: even if only about 60 percent is right, it can still be used. Because no decision rests on one answer alone, and each is seen layered with the other sides, it can serve as scaffolding even where it misses. What is sought here is less the right answer itself than clues for where to widen one's thinking.
+
+### Feeling settled does not always mean the problem is solved
+
+<a id="kb-closure"></a>Even so, wanting a correct answer is natural. Staying without an answer is unsettling. In psychology, the desire for a firm answer to a problem, together with a dislike of ambiguity, is called the need for cognitive closure (Suzuki and Sakurai 2003).
+
+This need is described as having two tendencies (Roets and Van Hiel 2011). One is to seize an answer quickly, and the other is to keep holding an answer once it has been seized. Both are said to work to avoid the discomfort of having no answer. People differ in how strong the need is, and it can also rise for a while in situations such as time pressure.
+
+A study of learning with AI has a result that overlaps with this. Bastani et al. 2025 had about 1,000 high school students in Turkey use AI in math practice. Students who practiced with the plain AI often used it by asking for answers and copying them. Their practice scores went up, but on the exam taken without AI, they scored 17 percent lower than students who never had AI.
+
+Even so, the students did not perceive that they had done worse or learned less. With a tutor AI built not to give answers away, this drop largely disappeared (a table that sets this beside other studies is in "[Is the comprehension debt piled up since long ago settled by AI?](comprehension-debt.html#cd-ai-evidence)", in Japanese).
+
+This paragraph is Claude's reading. A confident, specific answer may satisfy the wish to seize an answer quickly, before the problem is solved. Taking the feeling of being settled for having solved the problem may stop you short of checking what missed.
+
+The tendency to accept an AI's answer without checking it is also looked at in the concept page "[What is cognitive surrender](cognitive-surrender.html)" (under construction, in Japanese).
+
+### How to take it that AI makes mistakes
+
+<a id="kb-accept"></a>So how should the fact that AI makes mistakes be taken? pjdhiro sees it this way.
+
+<strong>pjdhiro's view (translated by Claude):</strong>I have given up on AI not making mistakes, and I am thinking about how to make use of them. That is no different from how it is between people, or in the age of the internet and social media.<!--出どころ:decisions 2026-12-14-->
+
+Answers heard from people, and answers read on the internet or social media, can also miss. The way on this page, too, takes an AI's answers, like those, as one side of the elephant. No decision rests on one answer; several sides are layered to tell where something misses.
+
+People do not check all the knowledge they use by themselves; they take it in by trusting those who pass it on. This is looked at, together with how research has put it, in a concept page (under construction, in Japanese).
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="knowledge-trust.html" hreflang="ja">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Trust in Knowledge (in Japanese)</span><span class="reader-linkcard__sub">For when you look again at whom what you have understood rests on trusting.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/knowledge-trust.html</span></span>
+</a>
+</div>
+
 ## A gap can also be a cue to look again at your own words
 
 <!--OPEN-->
@@ -230,7 +236,9 @@ A reading that sets this beside how this site is made is on another page (in Jap
 
 <!--OPEN-->
 
-<a id="kb-limits"></a>What follows is Claude's reading of this site's material.
+<a id="kb-limits"></a>AI can make mistakes, so why can it be used for research? In this site's one example, an AI's answers are not taken as correct; they are layered as sides that include misses, what misses is cut back against the originals, and the deciding has been kept on the human side.
+
+What follows is Claude's reading of this site's material: the conditions for this stance to work.
 
 - **Line them up with the same question**: sides can be compared when they are lined up with the same question. If the yardstick for similarity is loose, everything looks similar. What Is Creation puts the necessity of opposition and collision at the core of what counts as similar ("[Attempts at refutation and blind testing](../cs/reader/research-history.html#rh-falsify)", in Japanese).
 - **Use it at the widening stage**: what misses can still serve as scaffolding at the stage of widening one's thinking. Deciding what to adopt or drop, and whether to publish, is done on this site by pjdhiro (the absolute principles in [CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md)). It is not a stance of settling the deciding stage too with hits and misses still mixed in.
@@ -313,8 +321,8 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 - OpenAI. Does ChatGPT tell the truth? OpenAI Help Center ([text](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth); text checked on 2026-12-14: "Sometimes, it might sound confident—even when it’s wrong", "Confidence isn’t reliability")
 - Kalai, A. T., Nachum, O., Vempala, S. S., & Zhang, E. (2025). Why Language Models Hallucinate. [arXiv:2509.04664](https://arxiv.org/abs/2509.04664) (text checked in version 1: the abstract's "Like students facing hard exam questions, large language models sometimes guess when uncertain, producing plausible yet incorrect statements instead of admitting uncertainty", p.4's "Bluffs are often overconfident and specific", p.8's "a non-hallucinating model could be easily created, using a question-answer database and a calculator, which answers a fixed set of questions … and otherwise outputs IDK")
 - Suzuki, K., & Sakurai, S. (2003). The construction, reliability and validity of a Japanese Need for Closure Scale. The Japanese Journal of Psychology, 74(3), 270–275, in Japanese ([DOI](https://doi.org/10.4992/jjpsy.74.270); [full text on J-STAGE](https://www.jstage.jst.go.jp/article/jjpsy1926/74/3/74_3_270/_pdf); the definition on p.270, translated by Claude: "the desire for a firm answer to a problem, and a dislike of ambiguity")
-- Roets, A., & Van Hiel, A. (2011). Item selection and validation of a brief, 15-item version of the Need for Closure Scale. Personality and Individual Differences, 50(1), 90–94 ([DOI](https://doi.org/10.1016/j.paid.2010.09.004); text checked in the [Wayback Machine copy](https://web.archive.org/web/20170922094220/https://biblio.ugent.be/publication/1255265/file/6753166.pdf) of the author's version held in Ghent University's repository: p.4's "the urgency tendency refers to the inclination to ‘seize’ on closure quickly whereas the permanence tendency refers to the desire to maintain or ‘freeze’ on closure. Both tendencies serve to avoid the aversive lack of closure", "NFC may be temporarily increased by situational manipulations (e.g., noise or time pressure)")
-- Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122 ([DOI](https://doi.org/10.1073/pnas.2422633122); text checked in the [full text on PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/): "students often use GPT Base as a “crutch” by asking for and copying solutions", "students actually perform worse than those who never had access (17% reduction in grades for GPT Base)", "they did not perceive that they performed worse or learned less")
+- Roets, A., & Van Hiel, A. (2011). Item selection and validation of a brief, 15-item version of the Need for Closure Scale. Personality and Individual Differences, 50(1), 90–94 ([DOI](https://doi.org/10.1016/j.paid.2010.09.004); text checked in the [Wayback Machine copy](https://web.archive.org/web/20170922094220/https://biblio.ugent.be/publication/1255265/file/6753166.pdf) of the author's version held in Ghent University's repository: p.4 of the author's version,  "the urgency tendency refers to the inclination to ‘seize’ on closure quickly whereas the permanence tendency refers to the desire to maintain or ‘freeze’ on closure. Both tendencies serve to avoid the aversive lack of closure", "NFC may be temporarily increased by situational manipulations (e.g., noise or time pressure)")
+- Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122 ([DOI](https://doi.org/10.1073/pnas.2422633122); text checked in the [full text on PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/): the introduction's "students often use GPT Base as a “crutch” by asking for and copying solutions", the abstract's "students actually perform worse than those who never had access (17% reduction in grades for GPT Base)", and, in the results' "Student Perception" paragraph, "they did not perceive that they performed worse or learned less")
 - Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv ([DOI](https://doi.org/10.51094/jxiv.5731); pages and checking in "[pjdhiro's way, set beside Vibe to Code](vibe-to-code.html#vc-paper)", in Japanese)
 
 </details>

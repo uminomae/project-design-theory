@@ -3,7 +3,7 @@
 <!--分類「AI 協働のやり方」の単発の記事。検索の語（ai 壁打ち）の枠の中で、調べること・知ることに使う向きを狙う。題の頭は使い道（調査に使う）、そのあとに群盲象を評す（概念の語はボタンで pjdhiro が選び、題の形も pjdhiro が示した・2026-12-14）。repo にあるものと、そこで引いた出典だけから組む（stance.md 2-7・2026-12-13）。新しいやり方を足さない。因子分析は洞察のたとえで、計算をしたと読ませない（stance.md 1-1・2026-12-14）-->
 
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>AI の答えは、一つずつ確かめきれません。それでも調べものに使えるのはなぜか。このサイトを作ってきた pjdhiro のやり方から、AI 壁打ちを調べることに使う一例を切り取りました。AI に 100% の正解を求めたくなるときの、受け止め方も添えています。</p>
+<p>AI は、分からないときにも、もっともらしく答えることがあります。それなのに、調べものに使いこなしているように見える人がいるのは、なぜでしょうか。このサイトを作ってきた pjdhiro のやり方から、AI 壁打ちを調べることに使う一例を切り取りました。</p>
 <p>芯は、群盲象を評す（目の見えない人たちが象の別々の所を触り、それぞれ違うものだと言った、というたとえ）の構えです。AI の答えも論も、一つずつは一面でも、重ねると、どの面にも直には書かれていない形が見えてきます。</p>
 </div>
 
@@ -18,71 +18,43 @@ AI 壁打ちを、自己分析に使うやり方を探していた方には、�
 <p class="reader-summary__title">概要</p>
 
 <div class="reader-lead"><span class="reader-lead__label">問い</span>
-AI の答えを一つずつ確かめきれないとき、AI 壁打ちを、調べることや知ることに、どう使えるか。
+AI は間違えることがあるのに、なぜ AI 壁打ちを、調べることや知ることに使えるのか。
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>pjdhiro は、AI と多くの分野の論を集め、一つずつを象の一面として並べます。どれも間違えてはいないが、どれもどこか間違えている、という見方です。<!--出どころ:decisions 2026-12-14--></p>
 <p>並べた面を重ねて、洞察を得ます。ここでいう洞察は、いくつもの面が別々の向きに引き合う、そのあいだの一点を指し示すことです。統計の手法の因子分析が、多くの測った値の重なりから、直には測れない共通の因子を見ようとするのに、たとえられます。</p>
-<p>pjdhiro は、Claude の書くことが、たとえ 6 割ほどしか当たっていなくても、発散思考の足場として働く、と見ています。<!--出どころ:decisions 2026-12-13-->一つの答えで決めず、ほかの面と重ねて見るので、外れた所があっても足場になります。</p>
-<p>外れた所は、そのままにせず、二つの手を打ちます。</p>
+<p>一つずつの面の外れた所は、そのままにせず、二つの手を打ちます。</p>
 <ol class="reader-lead__list">
 <li>原典に当たって削る。</li>
 <li>判断のずれを書き留めて、AI が毎回読む指示に入れる。同じずれを、次からくり返しにくくするためです。</li>
 </ol>
+<p>pjdhiro は、Claude の書くことが、たとえ 6 割ほどしか当たっていなくても、発散思考の足場として働く、と見ています。<!--出どころ:decisions 2026-12-13-->一つの答えで決めず、ほかの面と重ねて見るので、外れた所があっても足場になります。</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。</p>
 
-## このページでいう AI 壁打ち
+## AI は、どんなふうに間違えるのか
 
 <!--OPEN-->
 
-<a id="kb-what"></a>このページでは、AI に問いを投げ、返ってきた答えを受けて次の問いを投げる、そのくり返しを AI 壁打ちと呼びます。使い道は、文章を整えることより、調べること・知ることにあります。
+<a id="kb-plausible"></a>AI に問いを投げると、すぐに整った答えが返ってきます。その答えは、どれくらい当てになるのでしょうか。
 
-このサイトは、プロジェクトデザイン論を作るために、心理学・経営学・物理などの論を、AI との壁打ちで集めてきました。読み物の多くも、その形のまま書かれています。
-
-<details><summary>このサイトの書き方</summary>
-
-pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が調べて答えます。そのやりとりを、対話のようにくり返して進めています（「[AI協働の進め方](ai-collab.html)」）。
-
-</details>
-
-## AI に、100% の正解を求めるとき
-
-<!--OPEN-->
-
-<a id="kb-hundred"></a>AI に問いを投げると、すぐに整った答えが返ってきます。その答えを、そのまま正解として受け取ってよいのでしょうか。
-
-### AI は、分からないときにも、もっともらしく答えることがある
-
-<a id="kb-plausible"></a>AI を作っている会社も、AI が間違えることをヘルプに書いています。Anthropic のヘルプは、Claude が、正しく見えても大きく間違ったことを書く場合がある、と書いています。Claude を唯一の情報源として頼らないように、とも書いています。OpenAI のヘルプは、ChatGPT が、間違っているときにも自信ありげに聞こえることがある、と書いています。自信があることは、信頼できることの印にならない、とも書いています。
+AI を作っている会社も、AI が間違えることをヘルプに書いています。Anthropic のヘルプは、Claude が、正しく見えても大きく間違ったことを書く場合がある、と書いています。Claude を唯一の情報源として頼らないように、とも書いています。OpenAI のヘルプは、ChatGPT が、間違っているときにも自信ありげに聞こえることがある、と書いています。自信があることは、信頼できることの印にならない、とも書いています。
 
 なぜ間違えるのか。OpenAI などの研究者の論文（Kalai ほか 2025）は、言語モデルを、試験の難しい問題に向かう学生にたとえています。分からないときに「分かりません」と言うより、もっともらしい答えで当て推量をしたほうが、学習と評価の仕組みのうえで点が高くなる、という論です。外れた当て推量は、自信ありげで具体的になりやすい、とも書いています。
 
 同じ論文は、もっともらしい誤りを出さない AI なら、簡単に作れる、とも書いています。決まった問いにだけ答え、ほかには「分かりません」と返す AI です。
 
-### すっきりしても、問題が解けたとは限らない
+<a id="kb-what"></a>それでも、このサイトは、プロジェクトデザイン論を作るために、心理学・経営学・物理などの論を、AI との壁打ちで集めてきました。このページでは、AI に問いを投げ、返ってきた答えを受けて次の問いを投げる、そのくり返しを AI 壁打ちと呼びます。使い道は、文章を整えることより、調べること・知ることにあります。
 
-<a id="kb-closure"></a>答えが分からないままでいるのは、落ち着かないものです。心理学では、問題にはっきりした答えを求め、曖昧さを嫌う欲求を、認知的完結欲求と呼びます（鈴木・桜井 2003）。
+<details><summary>このサイトの書き方</summary>
 
-この欲求には、二つの向きがあると説明されています（Roets と Van Hiel 2011）。答えを早くつかみたい向きと、一度つかんだ答えを持ち続けたい向きです。どちらも、答えの無い落ち着かなさを避ける働きとされます。強さには人ごとの違いがあり、時間に追われる場面などでは、一時的に強まることもあります。
+pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が調べて答えます。そのやりとりを、対話のようにくり返して進めています（「[AI協働の進め方](ai-collab.html)」）。読み物の多くも、その形のまま書かれています。
 
-AI を使った学びの研究に、この話と重なる結果があります。Bastani ほか 2025 は、トルコの高校生約 1,000 人の数学の練習に、AI を使わせました。普通の AI で練習した生徒は、答えを聞いて写す使い方をよくしていました。練習の点は上がりましたが、AI を外した試験では、AI を使わなかった生徒より 17% 低くなりました。
+</details>
 
-それでも、生徒たちは、点が下がったとも、学びが減ったとも感じていませんでした。答えを出さないように作った家庭教師の AI では、この下がりはほぼ消えています（ほかの研究と並べた表は「[昔から積もった理解負債は、AI で清算されるのか](comprehension-debt.html#cd-ai-evidence)」）。
-
-この段は Claude の読みです。自信ありげで具体的な答えは、問題が解ける前に、答えを早くつかみたい気持ちを満たしてしまうことがあるのではないか。すっきりしたことを、解けたことと取り違えると、外れた所を確かめる手前で止まってしまうかもしれません。
-
-AI の答えを確かめないまま受け取ってしまう傾向は、概念ページ「[認知の降伏とは](cognitive-surrender.html)」（工事中）でも見ています。
-
-### AI が間違うことを、どう受け止めるか
-
-<a id="kb-accept"></a>では、AI が間違うことを、どう受け止めればよいのか。pjdhiro は、次のように見ています。
-
-<strong>pjdhiro の見方：</strong>私は、AI が間違うことは諦めていて、それを利用する方法を考えている。それは人間同士でも、インターネットや SNS の時代と変わらない。<!--出どころ:decisions 2026-12-14-->
-
-人に聞いた答えも、インターネットや SNS で読んだ答えも、外れることがあります。このページは、AI の答えも、それらと同じく、象の一面として受け取ります。一つの答えで決めず、いくつもの面を重ねて、外れた所を見分けていきます。重ね方は次の章で、外れた所の扱い方は「[外れた所を、どう扱うか](#kb-miss)」で見ます。
+間違えることのある AI を、なぜ調べものに使えるのでしょうか。
 
 ## どの論も、象の一面として並べる
 
@@ -122,18 +94,6 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 
 一本ずつの論文も、象の一面です。読む人に委ねるために、出典には原典へのリンクを付け、AI の答えを原典まで辿って確かめられるようにしています。
 
-## 6 割ほどしか当たらなくても、足場になる
-
-<!--OPEN-->
-
-<a id="kb-sixty"></a>調べる範囲が広くなると、Claude の書いたことを一つずつ確かめることはできなくなります。それでも Claude に調べさせ続けるのはなぜか。pjdhiro は、Claude の正しさについて、次のように書いています。
-
-<strong>pjdhiro の見方：</strong>私は Claude が正しいかどうかを確かめることはできない。広すぎて。とはいえ、Claude の記述することが 6 割当たっていれば、発散思考の足場として機能すると期待している。少なくとも、読者自身の視点について気づきがあると思っている。どんな主体がどんな対象を見るのかというのは、このページに流れる基礎のようなもので、そのことに資するだけでも一定の意味があると思う。全ての理解を一足飛びに行うことは難しいだろうから。私も長い年月がかかった。<!--出どころ:decisions 2026-12-13-->
-
-（「[AI協働の進め方](ai-collab.html)」）
-
-6 割は、測った割合でも、決まった目安でもありません。たとえ 6 割ほどしか当たっていなくても使える、という下限を、大げさに言ったたとえです。一つの答えだけで決めず、ほかの面と重ねて見るので、外れた所があっても足場になります。ここで求めているのは、正しい答えそのものより、考えを広げる先の手がかりです。
-
 ## 重ねて見えるものは、洞察
 
 <!--OPEN-->
@@ -152,7 +112,7 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 | 共通の因子 | 目の見えない人たちが触っている象。どの面にも直には書かれていない共通の形 |
 | その値だけに固有の部分 | その論だけの事情や、AI の答えの外れた所 |
 
-似ているのは、共通の形が一つの面には直に書かれておらず、いくつもの面を重ねて初めて見える所です。足場の話をこのたとえで言い直すと、外れた所は、その面に固有の部分に当たります。共通の形は面を重ねて見るので、一つの面の外れでは大きく動かない、という見立てです。
+似ているのは、共通の形が一つの面には直に書かれておらず、いくつもの面を重ねて初めて見える所です。このたとえで言うと、AI の答えの外れた所は、その面に固有の部分に当たります。共通の形は面を重ねて見るので、一つの面の外れでは大きく動かない、という見立てです。
 
 ### たとえの届かない所
 
@@ -202,6 +162,52 @@ LLM の言葉で言うと、人の判断を正解とした評価セット（eval
 
 <a id="kb-check"></a>くり返した誤りのうち、機械で見分けられるものは、自動の検査に移しています（「[AI協働の進め方](ai-collab.html)」）。たとえば、pjdhiro の言葉のカードが、なぜその言葉が出たのかの文なしに置かれていないか、を見る検査があります（[check-quote-context.mjs](https://github.com/uminomae/project-design-theory/blob/main/scripts/check-quote-context.mjs)）。人が毎回目で見る所を減らし、判断の要る所にだけ目を向けるためです。
 
+## AI に、100% の正解を求めるとき
+
+<!--OPEN-->
+
+<a id="kb-hundred"></a>ここまでのやり方で、AI の答えは 100% 正しくなるのでしょうか。
+
+### 6 割ほどしか当たらなくても、足場になる
+
+<a id="kb-sixty"></a>調べる範囲が広くなると、Claude の書いたことを一つずつ確かめることはできなくなります。それでも Claude に調べさせ続けるのはなぜか。pjdhiro は、Claude の正しさについて、次のように書いています。
+
+<strong>pjdhiro の見方：</strong>私は Claude が正しいかどうかを確かめることはできない。広すぎて。とはいえ、Claude の記述することが 6 割当たっていれば、発散思考の足場として機能すると期待している。少なくとも、読者自身の視点について気づきがあると思っている。どんな主体がどんな対象を見るのかというのは、このページに流れる基礎のようなもので、そのことに資するだけでも一定の意味があると思う。全ての理解を一足飛びに行うことは難しいだろうから。私も長い年月がかかった。<!--出どころ:decisions 2026-12-13-->
+
+（「[AI協働の進め方](ai-collab.html)」）
+
+6 割は、測った割合でも、決まった目安でもありません。たとえ 6 割ほどしか当たっていなくても使える、という下限を、大げさに言ったたとえです。一つの答えだけで決めず、ほかの面と重ねて見るので、外れた所があっても足場になります。ここで求めているのは、正しい答えそのものより、考えを広げる先の手がかりです。
+
+### すっきりしても、問題が解けたとは限らない
+
+<a id="kb-closure"></a>それでも、正しい答えが欲しくなるのは、自然なことです。答えが分からないままでいるのは、落ち着かないものです。心理学では、問題にはっきりした答えを求め、曖昧さを嫌う欲求を、認知的完結欲求と呼びます（鈴木・桜井 2003）。
+
+この欲求には、二つの向きがあると説明されています（Roets と Van Hiel 2011）。答えを早くつかみたい向きと、一度つかんだ答えを持ち続けたい向きです。どちらも、答えの無い落ち着かなさを避ける働きとされます。強さには人ごとの違いがあり、時間に追われる場面などでは、一時的に強まることもあります。
+
+AI を使った学びの研究に、この話と重なる結果があります。Bastani ほか 2025 は、トルコの高校生約 1,000 人の数学の練習に、AI を使わせました。普通の AI で練習した生徒は、答えを聞いて写す使い方をよくしていました。練習の点は上がりましたが、AI を外した試験では、AI を使わなかった生徒より 17% 低くなりました。
+
+それでも、生徒たちは、点が下がったとも、学びが減ったとも感じていませんでした。答えを出さないように作った家庭教師の AI では、この下がりはほぼ消えています（ほかの研究と並べた表は「[昔から積もった理解負債は、AI で清算されるのか](comprehension-debt.html#cd-ai-evidence)」）。
+
+この段は Claude の読みです。自信ありげで具体的な答えは、問題が解ける前に、答えを早くつかみたい気持ちを満たしてしまうことがあるのではないか。すっきりしたことを、解けたことと取り違えると、外れた所を確かめる手前で止まってしまうかもしれません。
+
+AI の答えを確かめないまま受け取ってしまう傾向は、概念ページ「[認知の降伏とは](cognitive-surrender.html)」（工事中）でも見ています。
+
+### AI が間違うことを、どう受け止めるか
+
+<a id="kb-accept"></a>では、AI が間違うことを、どう受け止めればよいのか。pjdhiro は、次のように見ています。
+
+<strong>pjdhiro の見方：</strong>私は、AI が間違うことは諦めていて、それを利用する方法を考えている。それは人間同士でも、インターネットや SNS の時代と変わらない。<!--出どころ:decisions 2026-12-14-->
+
+人に聞いた答えも、インターネットや SNS で読んだ答えも、外れることがあります。このページのやり方も、AI の答えを、それらと同じく、象の一面として受け取ります。一つの答えで決めず、いくつもの面を重ねて、外れた所を見分けていきます。
+
+人は、使う知識の全部を自分で確かめているわけではなく、伝えてくれる人を信じて受け取っています。このことは、概念ページ（工事中）で、研究での言われ方と並べて見ています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="knowledge-trust.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">知への信頼とは</span><span class="reader-linkcard__sub">分かったことが、誰を信じて成り立っているかを見直すときに。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/knowledge-trust.html</span></span>
+</a>
+</div>
+
 ## ずれは、自分の言葉を見直す手がかりにもなる
 
 <!--OPEN-->
@@ -230,7 +236,9 @@ LLM の言葉で言うと、人の判断を正解とした評価セット（eval
 
 <!--OPEN-->
 
-<a id="kb-limits"></a>ここからは、このサイトの材料から Claude が読んだことです。
+<a id="kb-limits"></a>AI は間違えることがあるのに、なぜ調べものに使えるのか。このサイトの一例では、AI の答えを正解として受け取らず、外れを含んだ一面として重ね、外れた所は原典に当たって削り、決めるのは人の側に残してきました。
+
+ここからは、このサイトの材料から Claude が読んだ、この構えが働く条件です。
 
 - **同じ問いで並べる**：重ねる面は、同じ問いで並べたときに比べられます。似ているかの物差しがゆるいと、何にでも似て見えます。創造とはでは、対立や衝突が欠かせないことを、似ているかの芯に置いています（「[反証と盲検を試みた](../cs/reader/research-history.html#rh-falsify)」）。
 - **広げる段で使う**：外れた所があっても足場になるのは、考えを広げる段です。採るか落とすか、公開するかを決めるのは、このサイトでは pjdhiro です（[CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md) の絶対原則）。決める段まで、当たり外れの混じったままで済ませる、という構えではありません。
@@ -313,8 +321,8 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 - OpenAI. Does ChatGPT tell the truth? OpenAI Help Center（[本文](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth)。2026-12-14 に本文を確認。「Sometimes, it might sound confident—even when it’s wrong」「Confidence isn’t reliability」）
 - Kalai, A. T., Nachum, O., Vempala, S. S., & Zhang, E. (2025). Why Language Models Hallucinate. [arXiv:2509.04664](https://arxiv.org/abs/2509.04664)（第 1 版で本文を確認。要旨の「Like students facing hard exam questions, large language models sometimes guess when uncertain, producing plausible yet incorrect statements instead of admitting uncertainty」、p.4 の「Bluffs are often overconfident and specific」、p.8 の「a non-hallucinating model could be easily created, using a question-answer database and a calculator, which answers a fixed set of questions … and otherwise outputs IDK」）
 - 鈴木公基・桜井茂男 (2003). 認知的完結欲求尺度の作成と信頼性・妥当性の検討. 心理学研究, 74(3), 270–275（[DOI](https://doi.org/10.4992/jjpsy.74.270)・[J-STAGE の全文](https://www.jstage.jst.go.jp/article/jjpsy1926/74/3/74_3_270/_pdf)。p.270 の定義「問題に対して確固たる答を求め，曖昧さを嫌う欲求」）
-- Roets, A., & Van Hiel, A. (2011). Item selection and validation of a brief, 15-item version of the Need for Closure Scale. Personality and Individual Differences, 50(1), 90–94（[DOI](https://doi.org/10.1016/j.paid.2010.09.004)。ゲント大学の機関リポジトリに置かれた著者稿の [Wayback Machine の写し](https://web.archive.org/web/20170922094220/https://biblio.ugent.be/publication/1255265/file/6753166.pdf)で本文を確認。p.4 の「the urgency tendency refers to the inclination to ‘seize’ on closure quickly whereas the permanence tendency refers to the desire to maintain or ‘freeze’ on closure. Both tendencies serve to avoid the aversive lack of closure」「NFC may be temporarily increased by situational manipulations (e.g., noise or time pressure)」）
-- Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122（[DOI](https://doi.org/10.1073/pnas.2422633122)・[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/)で本文を確認。「students often use GPT Base as a “crutch” by asking for and copying solutions」「students actually perform worse than those who never had access (17% reduction in grades for GPT Base)」「they did not perceive that they performed worse or learned less」）
+- Roets, A., & Van Hiel, A. (2011). Item selection and validation of a brief, 15-item version of the Need for Closure Scale. Personality and Individual Differences, 50(1), 90–94（[DOI](https://doi.org/10.1016/j.paid.2010.09.004)。ゲント大学の機関リポジトリに置かれた著者稿の [Wayback Machine の写し](https://web.archive.org/web/20170922094220/https://biblio.ugent.be/publication/1255265/file/6753166.pdf)で本文を確認。著者稿の p.4 の「the urgency tendency refers to the inclination to ‘seize’ on closure quickly whereas the permanence tendency refers to the desire to maintain or ‘freeze’ on closure. Both tendencies serve to avoid the aversive lack of closure」「NFC may be temporarily increased by situational manipulations (e.g., noise or time pressure)」）
+- Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122（[DOI](https://doi.org/10.1073/pnas.2422633122)・[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/)で本文を確認。序論の「students often use GPT Base as a “crutch” by asking for and copying solutions」、要旨の「students actually perform worse than those who never had access (17% reduction in grades for GPT Base)」、結果の「Student Perception」の段の「they did not perceive that they performed worse or learned less」）
 - Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（[DOI](https://doi.org/10.51094/jxiv.5731)。頁と照合は「[Vibe to Code と並べて見る、pjdhiro のやり方](vibe-to-code.html#vc-paper)」）
 
 </details>
