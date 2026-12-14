@@ -236,9 +236,13 @@ pjdhiro は、リソのエニアグラムについて、次のような印象を
 
 名前の訳は、このページによるものです。
 
-<!--FIGURE:enneagram-9x9-->
+下の表で、九つの型と九つのレベルを掛けた 81 の升を見られます。型を選ぶと、その型の九つのレベルが並び、レベルを押すと説明が出ます。「全画面で 81 升を開く」では、九つの型を一度に見られます。
 
-図は 81 の升のイメージで、升の題は見本です。1 の型のレベル 7 から 7 の型のレベル 1 へ引いた斜めの線より左上にだけ題を入れ、右下は省いています。型ごとの九つのレベルの題と中身の全部は、本で読めます。日本語で読める本：ドン・リチャード・リソ、ラス・ハドソン『[新版 エニアグラム【基礎編】 自分を知る9つのタイプ](https://www.amazon.co.jp/dp/4041073170)』（KADOKAWA）。
+<div class="ennea-grid" data-ennea-grid>
+<noscript><img src="../assets/img/concept-enneagram-9x9.svg" alt="九つの型 × 九つのレベルの模式図。横に九つの型、縦に九つのレベルが並び、斜めの線より左上の 28 の升に見本の題が入り、下のレベルほど色が濃い。" style="width:100%;height:auto"><p>型ごとの九つのレベルの説明（英語）は、エニアグラム研究所の型のページの Levels of Development の節にあります：<a href="https://www.enneagraminstitute.com/type-1/">型 1　完璧を求める人</a>・<a href="https://www.enneagraminstitute.com/type-2/">型 2　助ける人</a>・<a href="https://www.enneagraminstitute.com/type-3/">型 3　達成する人</a>・<a href="https://www.enneagraminstitute.com/type-4/">型 4　個性的な人</a>・<a href="https://www.enneagraminstitute.com/type-5/">型 5　調べる人</a>・<a href="https://www.enneagraminstitute.com/type-6/">型 6　忠実な人</a>・<a href="https://www.enneagraminstitute.com/type-7/">型 7　熱中する人</a>・<a href="https://www.enneagraminstitute.com/type-8/">型 8　挑む人</a>・<a href="https://www.enneagraminstitute.com/type-9/">型 9　平和をもたらす人</a></p></noscript>
+</div>
+
+升の題は、このページの見本です。そのレベルの人が外からどう見えるかを、一言で表しています。1 の型のレベル 7 から 7 の型のレベル 1 へ引いた斜めの線より左上の 28 升にだけ入れ、右下は省いています。型ごとの九つのレベルの中身は、ドン・リチャード・リソ、ラス・ハドソン『[新版 エニアグラム【基礎編】 自分を知る9つのタイプ](https://www.amazon.co.jp/dp/4041073170)』（KADOKAWA）の型ごとの章で読めます。
 
 - **何を説明するか**：解説は、このレベルが、同じ型の人どうしの違いと、人がよい方へも悪い方へも変わることを説明する、と書いています。人を正しく見るには、その時その人が、型のレベルのどこにいるか、健全・通常・不健全のどの範囲で動いているかを見る必要がある、とも書いています。
 - **下がると、上がると**：レベルを下がるほど、人は自我にとらわれ、性格は防衛的で、反応的で、自動的になる、と解説は書いています。逆に、健全の方へ上がることは、心と体がいまここにある度合いが増すことと同時に起き、性格の防衛の構造への囚われがゆるむ、と書いています。
