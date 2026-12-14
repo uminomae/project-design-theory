@@ -29,6 +29,21 @@
   var TITLES = D.titles;
   var RANGE = function (l) { return D.levels[l - 1].range; };
   var NOTES = D.notes;
+  // 表の読み方（凡例）。升ごとに繰り返さず、ここに一度だけ
+  var LEGEND = [
+    ['型', '九つ。上のつまみで選ぶ（全画面では横に並ぶ）'],
+    ['レベル', '1〜3 は健全、4〜6 は通常、7〜9 は不健全。色が濃いほど、守りへの囚われが強い'],
+    ['升を押すと', '人物像・現れ方・根の恐れ・根の願い。人物像と現れ方は、このページが作った見本'],
+    ['詳しく', 'エニアグラム研究所の型のページ（英語）の Levels of Development の節へ']
+  ];
+  function legend() {
+    var box = el('div', 'eg-legend');
+    box.appendChild(el('p', 'eg-legend__title', '表の読み方'));
+    var dl = el('dl', null);
+    LEGEND.forEach(function (x) { dl.appendChild(el('dt', null, x[0])); dl.appendChild(el('dd', null, x[1])); });
+    box.appendChild(dl);
+    return box;
+  }
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -43,22 +58,18 @@
   function explain(box, t, l) {
     box.textContent = '';
     var T = TYPES[t - 1];
-    box.appendChild(el('h3', 'eg-panel__title', t + '　' + T[0] + ' × レベル ' + l + '　' + LEVELS[l - 1]));
+    box.appendChild(el('h3', 'eg-panel__title', t + '　' + T[0] + ' × レベル ' + l + '　' + LEVELS[l - 1] + '（' + RANGE(l) + '）'));
     var dl = el('dl', 'eg-panel__dl');
     function item(k, v) { dl.appendChild(el('dt', null, k)); var dd = el('dd', null); if (typeof v === 'string') dd.textContent = v; else dd.appendChild(v); dl.appendChild(dd); }
-    item('見本の題', title(t, l));
-    item('様子', NOTES[t - 1][l - 1]);
-    item('健全さ', RANGE(l) + 'の範囲（レベル 1〜3 が健全、4〜6 が通常、7〜9 が不健全）');
+    item('人物像', title(t, l));
+    item('現れ方', NOTES[t - 1][l - 1]);
     item('根の恐れ', T[1]);
     item('根の願い', T[2]);
-    var a = el('a', null, 'エニアグラム研究所の型 ' + t + ' のページ（英語）');
+    var a = el('a', null, '型 ' + t + ' の解説（英語）');
     a.href = 'https://www.enneagraminstitute.com/type-' + t + '/';
     a.target = '_blank';
     a.rel = 'noopener';
-    var more = el('span', null);
-    more.appendChild(a);
-    more.appendChild(document.createTextNode('の Levels of Development の節'));
-    item('詳しく読む', more);
+    item('詳しく', a);
     box.appendChild(dl);
   }
 
@@ -116,6 +127,25 @@
   var body = el('div', 'eg-body');
   body.appendChild(list);
   body.appendChild(panel);
+  // 表の題と、その脇の i（押すと表の読み方を開く）
+  var head = el('div', 'eg-head');
+  head.appendChild(el('p', 'eg-head__title', '81 升の表 — 九つの型 × 九つのレベル'));
+  var info = el('button', 'eg-info', 'i');
+  info.type = 'button';
+  info.setAttribute('aria-label', '表の読み方');
+  info.setAttribute('aria-expanded', 'false');
+  var leg = legend();
+  leg.id = 'eg-legend-' + Math.random().toString(36).slice(2, 8);
+  leg.hidden = true;
+  info.setAttribute('aria-controls', leg.id);
+  info.addEventListener('click', function () {
+    var open = leg.hidden;
+    leg.hidden = !open;
+    info.setAttribute('aria-expanded', String(open));
+  });
+  head.appendChild(info);
+  root.appendChild(head);
+  root.appendChild(leg);
   root.appendChild(openBtn);
   root.appendChild(tabs);
   root.appendChild(body);
@@ -141,7 +171,7 @@
     var wrap = el('div', 'eg-modal__wrap');
     var scroller = el('div', 'eg-modal__grid');
     grid = el('table', 'eg-table');
-    var cap = el('p', 'eg-modal__cap', '升を押すと説明が出ます。升の題は、このページが作った見本です。');
+    var cap = el('p', 'eg-modal__cap', '升を押すと説明が出ます。レベル 1〜3 は健全、4〜6 は通常、7〜9 は不健全。');
     scroller.appendChild(cap);
     var thead = el('thead');
     var hr = el('tr');
@@ -172,7 +202,7 @@
         shade(b, l);
         var ti = title(t, l);
         b.textContent = ti;
-        b.setAttribute('aria-label', '型 ' + t + ' ' + TYPES[t - 1][0] + '、レベル ' + l + ' ' + LEVELS[l - 1] + '、見本の題 ' + ti);
+        b.setAttribute('aria-label', '型 ' + t + ' ' + TYPES[t - 1][0] + '、レベル ' + l + ' ' + LEVELS[l - 1] + '、人物像 ' + ti);
         b.dataset.t = String(t);
         b.dataset.l = String(l);
         td.appendChild(b);
