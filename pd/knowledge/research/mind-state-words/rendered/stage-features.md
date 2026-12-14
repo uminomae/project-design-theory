@@ -179,7 +179,8 @@
 <div class="sf-aspect" id="sf-conformist-org" data-peek-title="順応 › 組織">
 
 - **組織**
-    - <span class="sf-item" id="sf-conf-org"><span class="sf-no">24</span><b>明確な階層のある組織</b>　明確な同一性と階層のある組織に引き寄せられる。指示と導きを好み、命令と統制の軍のような組織に惹かれる（p.34）</span>
+    - <span class="sf-item" id="sf-conf-lead"><span class="sf-no">24</span><b>上からの導きを期待する</b>　上からの導きや、自分を率いる人からの導きを期待する。まだ立場を示して自分を表す備えが無い（p.31）</span>
+    - <span class="sf-item" id="sf-conf-org"><span class="sf-no">25</span><b>明確な階層のある組織</b>　明確な同一性と階層のある組織に引き寄せられる。指示と導きを好み、命令と統制の軍のような組織に惹かれる（p.34）</span>
 
 </div>
 
@@ -251,6 +252,7 @@
     - <span class="sf-item" id="sf-ex-detail"><span class="sf-no">22</span><b>細部に目が向く</b>　自分の専門の分野で、いちばん新しい製品や手順を知っていることに自分を重ねる。細部に目が向くことが、管理職に上がった専門家がうまくいかないことの多い理由の一つで、部署や組織の全体と狙いが見えず、それに沿って優先順位を付けられない（p.37）</span>
     - <span class="sf-item" id="sf-ex-org"><span class="sf-no">23</span><b>専門職の一部がなじむ段階</b>　技術者、技術官僚、官僚と、さまざまな専門職の一部が、この段階になじむ（p.39）</span>
     - <span class="sf-item" id="sf-ex-noq"><span class="sf-no">24</span><b>「私のするとおりにすれば大丈夫」</b>　根本の問いや複雑さに煩わされないので、明快で実利的な率い方をする。「私のするとおりにすれば大丈夫」（p.39）</span>
+    - <span class="sf-item" id="sf-ex-lead"><span class="sf-no">25</span><b>実際的なリーダーシップの型</b>　根本の問いや込み入ったことに縛られないので、はっきりした、実際的なリーダーシップの型を持つ。「私のするとおりにすれば、うまくいく」（p.39）</span>
 
 </div>
 
@@ -322,6 +324,13 @@
 
 - **防衛**
     - <span class="sf-item" id="sf-ach-def"><span class="sf-no">24</span><b>知性化・合理化・影の抑え込み</b>　知性化、合理化、影の抑え込み（p.49）</span>
+
+</div>
+
+<div class="sf-aspect" id="sf-achiever-org" data-peek-title="達成者 › 組織">
+
+- **組織**
+    - <span class="sf-item" id="sf-ach-lead"><span class="sf-no">25</span><b>要るなら率いる立場に就く</b>　要るなら、周りに合わせてふるまいを変えることも、率いる立場に就くこともできる（p.46）</span>
 
 </div>
 
@@ -400,6 +409,7 @@
 
 - **組織**
     - <span class="sf-item" id="sf-pl-room"><span class="sf-no">25</span><b>余地と時間があれば価値を持ち込む</b>　個人主義の現れ方では、自分でいられる余地と、自由に試す時間が与えられれば、職場に価値のあるものを持ち込める。問題を見る新しい見方を見つける（p.57）</span>
+    - <span class="sf-item" id="sf-pl-lead"><span class="sf-no">26</span><b>率いる人として掴みにくい</b>　仕事で人を管理しなければならないとき、独断的にも、独特にもなりえて、周りは、そのような率いる人のどこに立てばよいか分からなくなる（p.61）</span>
 
 </div>
 
@@ -481,8 +491,11 @@
 <div class="sf-aspect" id="sf-strategist-org" data-peek-title="戦略家 › 組織">
 
 - **組織**
-    - <span class="sf-item" id="sf-st-intangible"><span class="sf-no">29</span><b>複数の物差しで測る</b>　人を大事な資本と見る戦略家の経営者や指導者は、組織の成功を測るのに複数の物差しを使う。望ましい職場では、目に見える成果も見えない成果も考えに入れ、働く人の心身の健康、美しい職場の環境、仕事と暮らしの釣り合い、広い地域への奉仕に気を配る（p.65）</span>
-    - <span class="sf-item" id="sf-st-stake"><span class="sf-no">30</span><b>誰を関わらせるかを選ぶ</b>　意思決定を担うリーダーは、人の意見の要る問題で決めなければならないとき、要になる関係者のうち誰を関わらせるかを、自分で選ぶ（p.66）</span>
+    - <span class="sf-item" id="sf-st-lead"><span class="sf-no">29</span><b>仕える・預かるリーダーシップ</b>　人の役に最も立つために、自分が最も大きくあらねばならないと知る。サーバントのリーダーシップも、スチュワードのリーダーシップも、より大きなシステムと、これからの世代への配慮の一部になる（p.64）</span>
+    - <span class="sf-item" id="sf-st-intangible"><span class="sf-no">30</span><b>複数の物差しで測る</b>　人を大事な資本と見る戦略家の経営者や指導者は、組織の成功を測るのに複数の物差しを使う。望ましい職場では、目に見える成果も見えない成果も考えに入れ、働く人の心身の健康、美しい職場の環境、仕事と暮らしの釣り合い、広い地域への奉仕に気を配る（p.65）</span>
+    - <span class="sf-item" id="sf-st-stake"><span class="sf-no">31</span><b>誰を関わらせるかを選ぶ</b>　意思決定を担うリーダーは、人の意見の要る問題で決めなければならないとき、要になる関係者のうち誰を関わらせるかを、自分で選ぶ（p.66）</span>
+    - <span class="sf-item" id="sf-st-lead-2"><span class="sf-no">32</span><b>知ったうえで決める</b>　よく知ったうえで戦略の決定をすることが、この段階の率いる人の力の一部。意見を求める要の利害関係者を、自分で選ぶ（p.66）</span>
+    - <span class="sf-item" id="sf-st-lead-3"><span class="sf-no">33</span><b>カリスマを持つ道徳的なリーダー</b>　中には、理想の世界の大きな構想に人を導く、カリスマを持つ道徳的なリーダーになる人もいる。従う人は、そうしたリーダーとその構想の限界や、自分のためになっている面を見抜けないことが多い（pp.70–71）</span>
 
 </div>
 
@@ -560,6 +573,7 @@
 
 - **組織**
     - <span class="sf-item" id="sf-ca-dispensable"><span class="sf-no">22</span><b>自分が要らなくなるとき</b>　組織で触媒や変革の役を担う人は、自分が要らなくなったとき、つまり組織そのものが自分で変わり、自分で組み立てるようになったときに、うまくいったと感じる（p.83）</span>
+    - <span class="sf-item" id="sf-ca-lead"><span class="sf-no">23</span><b>新しい組織か、一人で</b>　率いる人として、自分で新しい組織をつくるか、人類への自分の最善の寄与と思うことを一人で行う傾向がある。組織で触媒や変革の役を取るのを好む人もいるが、変革の仕事が済んだと感じると、すぐにその役を離れる（p.83）</span>
 
 </div>
 
