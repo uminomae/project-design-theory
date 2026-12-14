@@ -433,6 +433,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 英語版（Claude の訳・2026-12-14）。日本語版と同じく工事中で noindex。日本語版を直したら、同じ作業で合わせる
+        ROOT / "knowledge/research/creative-thinking/READER-creative-thinking-en.md",
+        ROOT / "scripts/reader-creative-thinking-en-template.html",
+        ROOT / "reader/creative-thinking-en.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/via-vulnerability/READER-via-vulnerability.md",
         ROOT / "scripts/reader-via-vulnerability-template.html",
         ROOT / "reader/via-vulnerability.html",
@@ -1010,6 +1017,20 @@ PAGES = [
         "flow",
     ),
     (
+        # 英語版（Claude の訳・2026-12-14）。日本語版と同じく工事中で noindex。日本語版を直したら、同じ作業で合わせる
+        ROOT / "knowledge/research/wef-2027/READER-wef-2027-skills-en.md",
+        ROOT / "scripts/reader-wef-2027-skills-en-template.html",
+        ROOT / "reader/wef-2027-skills-en.html",
+        "flow",
+    ),
+    (
+        # 人材管理を O*NET の定義の四つの働きに分け、このサイトのページを当てた案内（2026-12-14）
+        ROOT / "knowledge/research/talent-management/READER-talent-management.md",
+        ROOT / "scripts/reader-talent-management-template.html",
+        ROOT / "reader/talent-management.html",
+        "flow",
+    ),
+    (
         # このサイトを外の物差しで測った結果の並び（docs/RELEASE-STAGES.md の公開の顔・pjdhiro 2026-11-26）
         ROOT / "knowledge/research/site-evaluation/READER-site-evaluation.md",
         ROOT / "scripts/reader-site-evaluation-template.html",
@@ -1151,6 +1172,14 @@ PAGES = [
         ROOT / "knowledge/research/shadow/READER-shadow.md",
         ROOT / "scripts/reader-shadow-template.html",
         ROOT / "reader/shadow.html",
+        "flow",
+    ),
+    (
+        # リーダーシップとは（工事中）。リーダーシップの語を、権利の切れた本と無料で読める論文で本文を読めたところだけで置く
+        # 概念ページ。社会的影響力は、集団や組織の内と外に向く影響で分けて置く（2026-12-14）
+        ROOT / "knowledge/research/leadership/READER-leadership.md",
+        ROOT / "scripts/reader-leadership-template.html",
+        ROOT / "reader/leadership.html",
         "flow",
     ),
     (

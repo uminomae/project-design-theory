@@ -55,13 +55,17 @@
 
 2020 年の報告は、2025 年に向けて要る上位十五のスキルを挙げました。一番目は分析的思考と革新で、能動的な学びと学び方、複雑な問題の解決、批判的思考と分析、創造性と独創性と主体性、と続きます。報告は、批判的思考と問題解決は毎年上位にあり、この年に新しく出てきたのは、能動的な学び・回復力・ストレスへの耐性・柔軟性のような自己管理のスキルだ、と書いています。
 
-2027 年の報告（2026 年 12 月）は、この版で AI のスキルが中核のスキルの順位の一番上に来た、と書いています。いま中核と見られているスキルの一番は AI リテラシーで、雇用主の 53% が挙げ、AI・自動化・データの活用（52%）が続きます。そのあとに、機敏さ・柔軟性・レジリエンス、分析的思考とシステム思考、創造的思考が続きます。報告は、上位十のうち七つは技術でないスキルだ、とも書いています。
-
-2032 年までに最も速く伸びると見込まれるスキルも、上位四つが技術のスキルで、一番は AI リテラシーです。82% の雇用主が、その使われ方が増えると見込んでいます。人を中心にしたスキル（機敏さ・柔軟性・レジリエンス、創造的思考、分析的思考とシステム思考）が、そのすぐあとに続きます。報告は、AI のスキルを中核に挙げた雇用主の約半数が、機敏さ・柔軟性・レジリエンス、分析的思考とシステム思考、創造的思考も中核に挙げていて、AI のスキルを単独の技術の要件として扱っていない、と書いています。
+2027 年の報告（2026 年 12 月）は、この版で AI のスキルが中核のスキルの順位の一番上に来た、と書いています。2032 年までに最も速く伸びると見込まれるスキルでも、一番は AI リテラシーです。報告は、AI のスキルを中核に挙げた雇用主の約半数が、機敏さ・柔軟性・レジリエンス、分析的思考とシステム思考、創造的思考も中核に挙げていて、AI のスキルを単独の技術の要件として扱っていない、と書いています。
 
 減る側を見ると、プログラミングについて見方が分かれました。24% の雇用主が、2032 年までに使われ方が減ると見込んでいます。プログラミングを中核に挙げた雇用主も、前の版の 17% から 13% に下がりました。手作業や機械の操作に結びついたスキル（機械の操作・建設と据え付け・材料の取り扱いと加工）は、増えると見込む雇用主と減ると見込む雇用主がほぼ同じで、49〜57% は変わらないと見ています。報告は、これをそのスキルが大切でなくなったしるしとは読まないように、と書いています。
 
-2027 年の報告のスキルのうち 16 を、このサイトのどのページで読めるかは、「[2032 年に求められるスキルと、このサイトの読み物](wef-2027-skills.html)」に並べています。
+中核と伸びる見込みの上位の並びと、そこに挙がるスキル 16 のそれぞれにこのサイトのどのページが当たるかを知りたい方には、次の案内のページがあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="wef-2027-skills.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">2032 年に求められるスキルと、このサイトの読み物</span><span class="reader-linkcard__sub">報告が挙げるスキル 16 のそれぞれに、このサイトのどのページが当たるかを、根拠の一文とともに並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/wef-2027-skills.html</span></span>
+</a>
+</div>
 
 <details><summary>詳しく — 雇い主の調査ではないが、同じ向きの見方：経済協力開発機構（OECD）</summary>
 
@@ -71,7 +75,7 @@ OECD の『スキルの見通し 2019』は、デジタル化した職場で生�
 
 <details><summary>出典</summary>
 
-出典：World Economic Forum (2016) *The Future of Jobs*（[WEF の PDF](https://www3.weforum.org/docs/WEF_Future_of_Jobs.pdf) で本文照合済。第四次産業革命は p.5、36% は p.21、社会的スキルは p.22）。World Economic Forum (2020) *The Future of Jobs Report 2020*（[WEF の PDF](https://www3.weforum.org/docs/WEF_Future_of_Jobs_2020.pdf) で本文照合済。自己管理のスキルは p.35、上位十五のスキルの図は p.36）。World Economic Forum (2026) [*Future of Jobs Report 2027*](https://www.weforum.org/publications/the-future-of-jobs-report-2027/)（2026 年 12 月。[WEF の PDF](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf) で本文照合済。AI が事業を変える最も大きな力と見られていることは p.6、上位十のうち七つは技術でないスキル・上位四つの伸びるスキルが技術のスキルであること・プログラミングが減ると見込む 24% は p.7、AI のスキルが順位の一番上に上がったことと中核のスキルの割合は p.36・図 3.3 p.37、プログラミングを中核に挙げた 17% から 13% は p.37、AI のスキルと一緒に選ばれたスキルと「stand-alone technical requirements」は p.41、伸びるスキルの 82% は p.43、手作業のスキルの 49〜57% は p.44、人を中心にしたスキルの説明は Box 3.1・p.34、回答した経営層は p.107）。OECD ([2019](https://doi.org/10.1787/df80bc12-en)) *OECD Skills Outlook 2019: Thriving in a Digital World*（出版者 OECD の公開の PDF の [Wayback の記録](https://web.archive.org/web/20200509112040id_/https://www.oecd-ilibrary.org/docserver/df80bc12-en.pdf?expires=1589024128&id=id&accname=guest&checksum=0E98D7022A9706B854C706C2F4743B02)で本文照合済。幅の広いスキルは p.3、伸びる職は p.12、補うスキルは p.22）。創造的思考を世界経済フォーラムがどう置き、PISA がどう定義したかは「[創造的思考とは](creative-thinking.html)」にあります。
+出典：World Economic Forum (2016) *The Future of Jobs*（[WEF の PDF](https://www3.weforum.org/docs/WEF_Future_of_Jobs.pdf) で本文照合済。第四次産業革命は p.5、36% は p.21、社会的スキルは p.22）。World Economic Forum (2020) *The Future of Jobs Report 2020*（[WEF の PDF](https://www3.weforum.org/docs/WEF_Future_of_Jobs_2020.pdf) で本文照合済。自己管理のスキルは p.35、上位十五のスキルの図は p.36）。World Economic Forum (2026) [*Future of Jobs Report 2027*](https://www.weforum.org/publications/the-future-of-jobs-report-2027/)（2026 年 12 月。[WEF の PDF](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf) で本文照合済。AI が事業を変える最も大きな力と見られていることは p.6、プログラミングが減ると見込む 24% は p.7、AI のスキルが順位の一番上に上がったことは p.36、プログラミングを中核に挙げた 17% から 13% は p.37、AI のスキルと一緒に選ばれたスキルと「stand-alone technical requirements」は p.41、伸びるスキルの一番が AI リテラシーであることは p.43、手作業のスキルの 49〜57% は p.44、回答した経営層は p.107）。OECD ([2019](https://doi.org/10.1787/df80bc12-en)) *OECD Skills Outlook 2019: Thriving in a Digital World*（出版者 OECD の公開の PDF の [Wayback の記録](https://web.archive.org/web/20200509112040id_/https://www.oecd-ilibrary.org/docserver/df80bc12-en.pdf?expires=1589024128&id=id&accname=guest&checksum=0E98D7022A9706B854C706C2F4743B02)で本文照合済。幅の広いスキルは p.3、伸びる職は p.12、補うスキルは p.22）。創造的思考を世界経済フォーラムがどう置き、PISA がどう定義したかは「[創造的思考とは](creative-thinking.html)」にあります。
 
 </details>
 
