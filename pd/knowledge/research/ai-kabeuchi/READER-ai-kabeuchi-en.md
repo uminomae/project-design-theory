@@ -4,7 +4,7 @@
 
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">In short</span>
 <p>An AI can answer plausibly even when it does not know. So why do some people seem to make good use of it for research? This page cuts out, from how pjdhiro has been building this site, one example of using an AI sounding board to research. In Japanese this is called AI kabeuchi, hitting a ball against a wall.</p>
-<p>At its core is the stance of the blind men and the elephant (blind men touch different parts of an elephant and each says it is a different thing). Each AI answer and each theory is only one side, but layered together they can show a shape that no single side states directly.</p>
+<p>At its core is the stance of the blind men and the elephant. In the parable, blind men touch different parts of an elephant and each says it is a different thing. Each AI answer and each theory is only one side, but layered together they can show a shape that no single side states directly.</p>
 </div>
 
 If you were looking for how to use an AI sounding board for self-analysis, there is another note.
@@ -23,7 +23,7 @@ AI can make mistakes, so why can an AI sounding board still be used to research 
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>pjdhiro gathers theories from many fields with AI and lines each one up as one side of the elephant. The view is that none of them is wrong, yet each is wrong somewhere.</p>
-<p>Layering the sides that have been lined up yields insight. Insight, as this page uses the word, means pointing to one point between several sides that pull in different directions. It can be likened to factor analysis, a statistical method that looks, through the overlap of many measured values, for common factors that cannot be measured directly.</p>
+<p>Layering the sides that have been lined up yields insight. Insight, as this page uses the word, means pointing to one point between several sides that pull in different directions. It can be likened to factor analysis in statistics. Factor analysis is a method that looks, through the overlap of many measured values, for common factors that cannot be measured directly.</p>
 <p>Where each side misses is not left as it is. Two moves are made.</p>
 <ol class="reader-lead__list">
 <li>Cut it back against the original sources.</li>
@@ -40,15 +40,24 @@ AI can make mistakes, so why can an AI sounding board still be used to research 
 
 <a id="kb-plausible"></a>Ask an AI a question, and a neat answer comes back at once. How far can that answer be relied on?
 
-The companies that make AI also write in their help pages that AI makes mistakes. Anthropic's help says that Claude can write things that might look correct but are very mistaken. It also says not to rely on Claude as a single source of truth. OpenAI's help says that ChatGPT might sound confident even when it is wrong. It also says that confidence is not a sign of reliability.
+### The makers too write that it makes mistakes
 
-Why does it make mistakes? A paper by researchers at OpenAI and elsewhere (Kalai et al. 2025) likens language models to students facing hard exam questions. Its argument is that, under the way models are trained and evaluated, guessing with a plausible answer scores higher than saying "I don't know." It also says that such bluffs are often overconfident and specific.
+- Anthropic's help: it says that Claude can write things that might look correct but are very mistaken, and that it should not be relied on as a single source of truth.
+- OpenAI's help: it says that ChatGPT might sound confident even when it is wrong, and that confidence is not a sign of reliability.
 
-The paper calls such plausible errors hallucinations. It also says that a model which gives no hallucinations could easily be built. It would answer only a fixed set of questions and say "I don't know" to everything else.
+### Why does it make mistakes?
 
-The same paper also says that if instructions stated a confidence target and grading penalized wrong answers, guessing would no longer pay.
+A paper by researchers at OpenAI and elsewhere (Kalai et al. 2025) calls the plausible errors of language models hallucinations. It likens language models to students facing hard exam questions, and says the following.
 
-<a id="kb-what"></a>Even so, to build a theory of project design, this site has gathered theories from psychology, management, physics and elsewhere through a sounding board with AI. On this page, an AI sounding board means throwing a question at an AI, taking what comes back, and throwing the next question, again and again. Its use is less in polishing text than in researching and coming to know things.
+- **Guessing scores higher**: under the way models are trained and evaluated, guessing with a plausible answer scores higher than saying "I don't know." Such bluffs are often overconfident and specific.
+- **A model with no hallucinations is easy to build**: it would answer only a fixed set of questions and say "I don't know" to everything else.
+- **Change the grading, and guessing stops paying**: if instructions stated a confidence target and grading penalized wrong answers, guessing would no longer pay.
+
+### What this page calls an AI sounding board
+
+<a id="kb-what"></a>Even so, to build a theory of project design, this site has gathered theories from psychology, management, physics and elsewhere through a sounding board with AI.
+
+On this page, an AI sounding board means throwing a question at an AI, taking what comes back, and throwing the next question, again and again. Its use is less in polishing text than in researching and coming to know things.
 
 <details><summary>How this site is written</summary>
 
@@ -62,7 +71,11 @@ So why can an AI that makes mistakes be used for research?
 
 <!--OPEN-->
 
-<a id="kb-face"></a>A sounding board with AI brings back theories from many fields in answer to a single question. How are they used? A clear example is this site's "What Is Creation". It has held the shape of how things come into being up against theories from 30 fields, such as mathematics, physics, psychology, management and religious studies. pjdhiro set what counts as similar as follows. Thesis, antithesis, synthesis is a pattern of thought in which two things oppose each other, collide, and become something new that contains both.
+<a id="kb-face"></a>A sounding board with AI brings back theories from many fields in answer to a single question. This site does not pick one of them; it lines up every one as one side of the elephant.
+
+For example, "What Is Creation" has looked at how widely forms similar to the five stages of how things come into being appear across 30 fields, such as mathematics, physics, psychology, management and religious studies.
+
+As the starting point for measuring similarity, pjdhiro set thesis, antithesis, synthesis. It is a pattern of thought in which two things oppose each other, collide, and become something new that contains both.
 
 <strong>pjdhiro's view (translated by Claude):</strong>Say we put the starting point at thesis, antithesis, synthesis. Look for things that resemble it, and even the birth of the electron turns out to resemble it. Then, if we line up what the opposition, the collision and the integration were in each case, I think the structure and process of the five stages come to be understood, like the blind men and the elephant. Each is one side, and none of them is wrong.
 
@@ -70,13 +83,22 @@ So why can an AI that makes mistakes be used for research?
 
 ### Line them up one row at a time, with the same question
 
-No single theory is picked; every one is lined up, one row at a time, with the same question: what opposed what, how they collided, how they were integrated, and what became the new stable state. Cases that never reached integration are not set aside either; they go in the same table. Layer the sides lined up this way, and a common shape that none of the theories states directly can come into view. In What Is Creation, the five-stage hypothesis, set out first from experience, is being checked again against the sides lined up ("[The five stages of creation](../cs/reader/five-stages-en.html)").
+When lining them up, the same questions are put to every theory, and each is written as one row of a table. In What Is Creation, the questions are these four.
+
+- What opposed what
+- How they collided
+- How they were integrated
+- What became the new stable state
+
+Cases that never reached integration are not set aside either; they go in the same table.
+
+Layer the sides lined up this way, and a common shape that none of the theories states directly can come into view. In What Is Creation, the five-stage hypothesis, set out first from experience, is being checked again against the sides lined up ("[The five stages of creation](../cs/reader/five-stages-en.html)").
 
 ### Do not derive a conclusion from one theory
 
 Each of the blind men in the parable is not wrong about the part he touched. Yet each is wrong somewhere, in saying that the whole elephant has that shape. Theories and AI answers are seen in the same way.
 
-So no conclusion is derived with one theory as its ground. Every type of theory gathered is kept as knowledge, and used as a viewpoint that cuts away what the thing is not. One removes the parts of which one can say "it is not this type," and looks at the outline that remains ("[pjdhiro's views and ways of judging](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)", section 1-1, in Japanese).
+Every type of theory gathered is kept as knowledge, and used as a viewpoint that cuts away what the thing is not. One removes the parts of which one can say "it is not this type," and looks at the outline that remains ("[pjdhiro's views and ways of judging](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)", section 1-1, in Japanese).
 
 ### AI is the partner in lining them up
 
@@ -100,7 +122,7 @@ Each paper, too, is one side of the elephant. So that this can be left to the re
 
 ### Likened to factor analysis
 
-Insight is easier to picture when likened to factor analysis, a statistical method. Factor analysis looks at how many measured values (for example, test scores in several subjects) go together, and estimates factors that work in common behind them but cannot be measured directly. Each value is taken as the sum of a part explained by the common factors and a part unique to that value.
+Factor analysis is a statistical method. It looks at how many measured values (for example, test scores in several subjects) go together, and estimates factors that work in common behind them but cannot be measured directly. Each value is taken as the sum of a part explained by the common factors and a part unique to that value.
 
 In this figure, the parts of an AI sounding board correspond as follows.
 
@@ -110,19 +132,27 @@ In this figure, the parts of an AI sounding board correspond as follows.
 | A common factor | The elephant the blind men are touching: a common shape that no side states directly |
 | The part unique to that value | What belongs to that theory alone, or where the AI's answer misses |
 
-What is alike is that the common shape is not written directly on any one side, and comes into view only once several sides are layered. In these terms, where an AI's answer misses is the part unique to that side. Since the common shape is seen by layering sides, it is not moved much by what one side gets wrong. That is the reading here.
+What is alike is that the common shape is not written directly on any one side, and comes into view only once several sides are layered.
+
+In these terms, where an AI's answer misses is the part unique to that side. Since the common shape is seen by layering sides, it is not moved much by what one side gets wrong. That is the reading here.
 
 ### Where the figure does not reach
 
-Factor analysis gathers numbers and estimates the factors by computation from how the values go together. This site gathers no numbers and computes nothing. Nor does it seek a statistically right answer. It goes only as far as pointing, between the layered sides, to one point, asking whether it might be here.
+Factor analysis and this site's way differ in the following points.
 
-Factor analysis draws common factors out of the correlations between values. This site, the other way around, chooses distant sides with little correlation.
+| Difference | Factor analysis | This site |
+|---|---|---|
+| Material | Gathers numbers | Gathers no numbers |
+| Computation | Estimates the factors by computation from how the values go together | Computes nothing. Seeks no statistically right answer either; it goes only as far as pointing, between the layered sides, to one point, asking whether it might be here |
+| Correlation | Draws common factors out of the correlations between values | The other way around, chooses distant sides with little correlation |
 
 ### Choose distant sides
 
-Layering only theories from nearby fields, the same era, or the same vocabulary just thickens sides that face the same way, and the shape is slow to appear. For what words cannot fully describe (the mind, creation, Love and the like), this site aims to shed light from three viewpoints that are as little correlated and as far from one another as it can manage. The three pull in different directions, and the point they indicate is seen as settling where they balance.
+Layering only theories from nearby fields, the same era, or the same vocabulary just thickens sides that face the same way, and the shape is slow to appear.
 
-For example, this site's reviews of its readers keep three checks apart as checks that do not face the same way: matching against facts, reading without context, and the conditions under which things break down ("[A careful review of the readers](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/review.md)", in Japanese).
+For what words cannot fully describe (the mind, creation, Love and the like), this site aims to shed light from three viewpoints that are as far from one another as it can manage. The three pull in different directions, and the point they indicate is seen as settling where they balance.
+
+The same view is used to split checks. This site's reviews of its readers keep three checks apart as checks that do not face the same way: matching against facts, reading without context, and the conditions under which things break down ("[A careful review of the readers](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/review.md)", in Japanese).
 
 If removing one viewpoint moves that point a great deal, that viewpoint is taken to have been pulling in a different direction. This way of checking is set as an aim; there is no case yet of it having been tried ("[pjdhiro's views and ways of judging](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)", section 1-1, in Japanese).
 
@@ -134,9 +164,12 @@ If removing one viewpoint moves that point a great deal, that viewpoint is taken
 
 ### Cut back against the originals
 
-<a id="kb-cut"></a>What an AI writes is checked against whether it is in the original sources and whether you can understand it yourself, and what has no grounding is removed.
+<a id="kb-cut"></a>What an AI writes is checked against whether it is in the original sources and whether you can understand it yourself, and what has no grounding is removed (the current rules: "[How to research and check against the originals](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md)", in Japanese).
 
-In the language of LLMs, a framework with no grounding in the originals is a plausible but unsupported output, what is called a hallucination. This is the work of checking it against an outside source of information, the cited sources. In information-processing terms, it is close to input validation: matching imported data against the master ledger and discarding records the ledger does not have.
+Put in other terms, it corresponds to the following two.
+
+- **In the language of LLMs**: a framework with no grounding in the originals is a hallucination. This is the work of checking it against an outside source of information, the cited sources.
+- **In information-processing terms**: it is close to input validation, matching imported data against the master ledger and discarding records the ledger does not have.
 
 On this site too, there is a case of removing frameworks with plausible names.
 
@@ -146,13 +179,11 @@ On this site too, there is a case of removing frameworks with plausible names.
 </a>
 </div>
 
-The current rules for research are in this site's "[How to research and check against the originals](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/sources.md)" (in Japanese).
-
 ### Write down the gaps and put them into the instructions read every time
 
 <a id="kb-eval"></a>pjdhiro reviews what Claude wrote and writes down, together with the reasons, the places where pjdhiro's judgment and Claude's diverged. The judgments written down are put into the instructions that Claude reads every time before starting to write ("[How the collaboration with AI proceeds](ai-collab-en.html)").
 
-In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer, and changing behavior through the context given to read. The details are in the evaluation-set section of "[How the collaboration with AI proceeds](ai-collab-en.html#ac-eval)".
+In the language of LLMs, this amounts to collecting an evaluation set (eval) that takes human judgment as the right answer, and changing behavior through the context given to read (details: the evaluation set in "[How the collaboration with AI proceeds](ai-collab-en.html#ac-eval)").
 
 This site's repository is public, so the actual instructions can be read (in Japanese).
 
@@ -180,17 +211,32 @@ Even after a gap is put into the instructions, the same gap can recur. The docum
 
 ("[How the collaboration with AI proceeds](ai-collab-en.html)")
 
-The 60 percent is neither a measured ratio nor a set guide. It is a figure that deliberately sets the lower bound low: even if only about 60 percent is right, it can still be used. pjdhiro sees that because each answer is seen layered with the other sides, it can be used as scaffolding even where it misses. What is sought here is less the right answer itself than clues for where to widen one's thinking.
+The 60 percent is neither a measured ratio nor a set guide. It is a figure that deliberately sets the lower bound low: even if only about 60 percent is right, it can still be used.
+
+pjdhiro sees that because each answer is seen layered with the other sides, it can be used as scaffolding even where it misses. What is sought here is less the right answer itself than clues for where to widen one's thinking.
 
 ### Feeling settled does not always mean the problem is solved
 
 <a id="kb-closure"></a>Even so, there are times when one wants a correct answer. Staying without an answer is unsettling. In psychology, the desire for a firm answer to a problem, together with a dislike of ambiguity, is called the need for cognitive closure (Suzuki and Sakurai 2003).
 
-This need is described as having two tendencies (Roets and Van Hiel 2011). One is to seize an answer quickly, and the other is to keep holding an answer once it has been seized. Both are said to work to avoid the discomfort of having no answer. People differ in how strong the need is, and it can also rise for a while in situations such as time pressure.
+This need is described as having two tendencies (Roets and Van Hiel 2011). Both are said to work to avoid the discomfort of having no answer.
 
-A study of learning with AI has the following result. Bastani et al. 2025 studied the math practice of nearly 1,000 students in grades 9 to 11 at one high school in Turkey, dividing them by classroom into three arms: a plain AI, a tutor AI built not to give answers away, and no AI. Students in the plain-AI arm often used it by asking for answers and copying them. Their practice scores went up, but on the exam taken without AI, they scored 17 percent lower than the no-AI arm.
+- To seize an answer quickly
+- To keep holding an answer once it has been seized
 
-Even so, the students in that arm did not perceive that they had done worse or learned less. In the tutor-AI arm, this drop largely disappeared (a table that sets this beside other studies is in "[Is the comprehension debt piled up since long ago settled by AI?](comprehension-debt.html#cd-ai-evidence)", in Japanese).
+People differ in how strong the need is, and it can also rise for a while in situations such as time pressure.
+
+A study of learning with AI has the following result. Bastani et al. 2025 studied the math practice of nearly 1,000 students in grades 9 to 11 at one high school in Turkey. By classroom, they were divided into three arms.
+
+- A plain-AI arm
+- A tutor-AI arm, with an AI built not to give answers away
+- A no-AI arm
+
+Students in the plain-AI arm often used it by asking for answers and copying them. Their practice scores went up, but on the exam taken without AI, they scored 17 percent lower than the no-AI arm.
+
+Even so, the students in that arm did not perceive that they had done worse or learned less.
+
+In the tutor-AI arm, this drop largely disappeared (a table that sets this beside other studies is in "[Is the comprehension debt piled up since long ago settled by AI?](comprehension-debt.html#cd-ai-evidence)", in Japanese).
 
 This paragraph is Claude's reading. A confident, specific answer may satisfy the wish to seize an answer quickly, before the problem is solved. Taking the feeling of being settled for having solved the problem may stop you short of checking what missed.
 
@@ -198,11 +244,11 @@ The tendency to accept an AI's answer without checking it is also looked at in t
 
 ### How to take it that AI makes mistakes
 
-<a id="kb-accept"></a>So how should the fact that AI makes mistakes be taken? pjdhiro sees it this way.
+<a id="kb-accept"></a>pjdhiro sees it this way.
 
 <strong>pjdhiro's view (translated by Claude):</strong>I have given up on AI not making mistakes, and I am thinking about how to make use of them. That is no different from how it is between people, or in the age of the internet and social media.<!--出どころ:decisions 2026-12-14-->
 
-One difference remains, though: as seen in the first chapter, an AI's misses tend to take a confident, specific form. The way on this page takes an AI's answers too, like answers from people or social media, as one side of the elephant.
+One difference remains, though: an AI's misses tend to take a confident, specific form. The way on this page takes an AI's answers too, like answers from people or social media, as one side of the elephant.
 
 People do not check all the knowledge they use by themselves; they take it in by trusting those who pass it on. This is looked at, together with how research has put it, in a concept page (under construction, in Japanese).
 
@@ -216,7 +262,7 @@ People do not check all the knowledge they use by themselves; they take it in by
 
 <!--OPEN-->
 
-<a id="kb-cue"></a>When what comes back from the sounding board differs from what you expected, it is not necessarily the AI's error. A 2026 paper that studied experienced designers working while instructing a generative AI in Japanese (Sato 2026, "Vibe to Code") writes that such deviations are not necessarily failures and can work as cues. It observed that when the mood or tone was off, people often looked again at their own words, asking what they had meant.
+<a id="kb-cue"></a>When what comes back from the sounding board differs from what you expected, it is not necessarily the AI's error. Sato 2026, "Vibe to Code", is a paper that studied experienced designers working while instructing a generative AI in Japanese. It writes that such deviations are not necessarily failures and can work as cues. It observed that when the mood or tone was off, people often looked again at their own words, asking what they had meant.
 
 What else the paper says (its view of AI as a "probabilistic mirror", and how the experienced designers behaved) is in the fold below.
 
