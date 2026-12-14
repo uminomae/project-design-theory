@@ -46,6 +46,14 @@
 
 2032 年の中核スキルと、Love駆動開発の章との重なりは、Love駆動開発の「[この見方は、何の役に立ち、どんな場面で役立つか](love-driven-dev.html#ldd-skills2030)」に置いてあります。そこでは、創造的思考を、創造の五段階の章と重なるものとして読んでいます。
 
+創造的思考のほかに報告が挙げるスキルに、このサイトのどのページが当たるかを知りたい方には、次の案内のページがあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="wef-2027-skills.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">2032 年に求められるスキルと、このサイトの読み物</span><span class="reader-linkcard__sub">報告が挙げるスキル 16 のそれぞれに、このサイトのどのページが当たるかを、根拠の一文とともに並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/wef-2027-skills.html</span></span>
+</a>
+</div>
+
 <details><summary>出典</summary>
 
 出典：World Economic Forum (2026) [*Future of Jobs Report 2027*](https://www.weforum.org/publications/the-future-of-jobs-report-2027/)（2026 年 12 月。[報告の PDF](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf) で本文照合済。五つの領域と「Human-centric skills」の説明 Box 3.1・p.34、2027 年の中核スキルの割合と「cognitive skills」 p.36・図 3.3 p.37、雇い入れにくさ p.49、2032 年の中核スキル 図 3.13 と本文 p.53、職を移る道筋を本体に組み込んだのは初めてであることと O*NET p.64、隔たりを縮める 32・31・29 と 138 の道筋 p.76・図 4.10 p.78）。
