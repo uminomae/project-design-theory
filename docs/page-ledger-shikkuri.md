@@ -15,6 +15,7 @@ pjdhiro が自分のしっくり感でレビューすべきページを、ここ
 | 2026-12-14 | AI 壁打ちを調査に使う（`pd/reader/ai-kabeuchi.html`・英語版 `ai-kabeuchi-en.html`）。AI協働のやり方 ノート集のノート | `pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md`（英語版 `READER-ai-kabeuchi-en.md`） | ver. 1.028。随時更新中・検索に出す。13 回めのレビューの直しまで main 済み（a3a8062be）。Google に登録済み | Claude が書いた章の頭とカードへのつなぎ（主張→例→カードの前提）が、カードの趣旨に合うか／因子分析と比べた表／AI を作っている会社のヘルプの引き方 | |
 | 2026-12-14 | AI 壁打ちで自己分析（`pd/reader/ai-kabeuchi-self.html`・英語版 `ai-kabeuchi-self-en.html`）。同じノート集のノート | `pd/knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self.md`（英語版 `READER-ai-kabeuchi-self-en.md`） | ver. 1.010。随時更新中・検索に出す。main 済み（a04a83c45）。Google にインデックス登録をリクエストした（日英・12-14） | Claude が repo を読んで「自己分析として働いている」と読んだ所の取り出し方と、その読みがしっくりくるか／カードの置き場 | |
 | 2026-12-14 | AI協働の進め方（`pd/reader/ai-collab.html`・英語版 `ai-collab-en.html`）。同じノート集のノート | `pd/knowledge/research/ai-collab/READER-ai-collab.md`（英語版 `READER-ai-collab-en.md`） | ver. 1.013。随時更新中・検索に出す。main 済み（a04a83c45）。Love駆動開発の巻末の節 `#ldd-collab` から分けた独立の正本 | 題（今の節題を活かした Claude の案）／サイト全体に当たる所と、Love駆動開発に残した所の分け方 | |
+| 2026-12-14 | 何をつくるかと、何を観るか — エフェクチュエーションと心の現状分析手法を重ねる（`pd/reader/psyche-effectuation.html`）。概念ページ「エフェクチュエーションとは」から指すノート | `pd/knowledge/research/psyche-effectuation/READER-psyche-effectuation.md` | develop aefe00cc7（概念ページと重なる説明を外し、節へのリンクにした）。日本語だけ・工事中・noindex。main には未送 | 「pjdhiro は…と見ています」の三か所（意思決定の論・駆動源の表に結んだ内面の謎・やっている人の一人として中から書く）の言い方／違う層の章と「このサイトの地図で見ると」の置き方／原則ごとの表の Claude の読みとずれ／最初の印象のカードを置くか（判断のページの欄は空だった） | |
 
 ## 低
 
