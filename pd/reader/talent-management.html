@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/talent-management.html を直接編集しないでください。
+  正本:   knowledge/research/talent-management/READER-talent-management.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 人材管理を O*NET の定義の四つの働きに分け、このサイトのページを当てた案内（2026-12-14。範囲・置き場・題は pjdhiro がボタンで選んだ）
+  - 工事中のあいだは noindex。検索に出すかは pjdhiro が決める。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「人材管理と、このサイトの読み物」です。人材管理を、米国労働省の O*NET のスキル「Management of Personnel Resources」の定義にならって四つの働き（人を見極める・育てる・動機づける・仕事を指揮する）に分け、このサイトのページを当てた案内です。物差しは「公的な能力の枠組みで測った、このサイトの範囲」と同じ（確か・候補・当たらない）。当て方は Claude の読みで、根拠はページの本文の一文です。この表は、サイトが人材管理の力を育てる効き目を示すものではありません。リーダーシップの定義は扱いません。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>人材管理と、このサイトの読み物 | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/talent-management.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="人材管理を、米国労働省の職業情報 O*NET のスキル「Management of Personnel Resources」の定義にならって、人を見極める・育てる・動機づける・仕事を指揮するの四つの働きに分け、このサイトのページを当てた案内。四つとも扱うページがあり（ソフトスキル・非認知能力とは、心理的安全性とは、内発的動機とは、メンバーの自我の発達段階から進め方をデザインする ほか）、働きごとに根拠の一文を添えた。人材管理の全体や、採用・評価・配置の手順を主題にするページは無い。測ったのは範囲で、読むと人材管理がうまくなるかは確かめていない。">
+    <meta property="og:title" content="人材管理と、このサイトの読み物">
+    <meta property="og:description" content="人材管理を、米国労働省の職業情報 O*NET のスキル「Management of Personnel Resources」の定義にならって、人を見極める・育てる・動機づける・仕事を指揮するの四つの働きに分け、このサイトのページを当てた案内。四つとも扱うページがあり（ソフトスキル・非認知能力とは、心理的安全性とは、内発的動機とは、メンバーの自我の発達段階から進め方をデザインする ほか）、働きごとに根拠の一文を添えた。人材管理の全体や、採用・評価・配置の手順を主題にするページは無い。測ったのは範囲で、読むと人材管理がうまくなるかは確かめていない。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/talent-management.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="人材管理と、このサイトの読み物">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-14">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "人材管理と、このサイトの読み物",
+          "description": "人材管理を、米国労働省の職業情報 O*NET のスキル「Management of Personnel Resources」の定義にならって、人を見極める・育てる・動機づける・仕事を指揮するの四つの働きに分け、このサイトのページを当てた案内。四つとも扱うページがあり（ソフトスキル・非認知能力とは、心理的安全性とは、内発的動機とは、メンバーの自我の発達段階から進め方をデザインする ほか）、働きごとに根拠の一文を添えた。人材管理の全体や、採用・評価・配置の手順を主題にするページは無い。測ったのは範囲で、読むと人材管理がうまくなるかは確かめていない。",
+          "keywords": "人材管理, Talent management, Management of Personnel Resources, O*NET, 採用, 育成, 動機づけ, チームの運営, 心理的安全性, 内発的動機, 自我の発達段階, 照合, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/talent-management.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/talent-management.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-14",
+          "dateModified": "2026-12-14",
+                    "about": [{"@type": "Thing", "name": "人材管理と、このサイトの読み物"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。案内の範囲・置き場・題を選んだ。引用した見方の言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「人材管理と、このサイトの読み物」です。人材管理を、米国労働省の職業情報 O*NET のスキル「Management of Personnel Resources」の定義にならって、人を見極める・育てる・動機づける・仕事を指揮するの四つの働きに分け、このサイトのページを当てた案内。四つとも扱うページがあり（ソフトスキル・非認知能力とは、心理的安全性とは、内発的動機とは、メンバーの自我の発達段階から進め方をデザインする ほか）、働きごとに根拠の一文を添えた。人材管理の全体や、採用・評価・配置の手順を主題にするページは無い。測ったのは範囲で、読むと人材管理がうまくなるかは確かめていない。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>人材管理の四つの働きに、このサイトのページを当てた案内です。当て方と根拠の選び方は AI（Claude Opus 5.5 ほか）の読みです。</b>最終更新：2026-12-14<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/talent-management/READER-talent-management.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>人材管理と、このサイトの読み物 <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+            </header>
+            <article class="reader-article prose-block">
+<!--人材管理（人を見極め、育て、動機づけ、仕事を指揮すること）に役立つ、このサイトのページを当てた案内（2026-12-14）。範囲は米国労働省の O*NET のスキル「Management of Personnel Resources」の定義の四つの働き、置き場は独立のページ、題はこの形、と pjdhiro がボタンで選んだ。物差しは「公的な能力の枠組みで測った、このサイトの範囲」と同じ。定義の文は O*NET OnLine の本文で照合済（2026-12-14）。当て方と根拠の選び方は Claude の読み。リーダーシップの定義は「リーダーシップとは」の受け持ちで、ここでは扱わない-->
+
+<div class="reader-lead glow-card" id="tm-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>人材管理を、米国労働省の職業情報 O*NET の定義にならって、人を見極める・育てる・動機づける・仕事を指揮する、の四つの働きに分けました。</p>
+<p>四つとも、扱うページがこのサイトにあります。働きごとに、当たるページと、根拠にした本文の一文を並べました。人材管理の全体を主題にするページは、まだありません。</p>
+</div>
+
+<p>人材管理は、世界経済フォーラムの報告が 2032 年の中核に挙げたスキルの一つです。報告のスキルの並びで、このサイトを測った結果は、別のページにあります。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="wef-2027-skills.html#wf-table">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">2032 年に求められるスキルと、このサイトの読み物：16 のスキルと、当たるページ</span><span class="reader-linkcard__sub">報告が挙げるスキル 16 に、このサイトのページを当てた表。人材管理の行は「当たらない」で、このページはその中身を四つの働きに分けて見直します。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/wef-2027-skills.html#wf-table</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="competency-frameworks.html#cf-method">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">公的な能力の枠組みで測った、このサイトの範囲：物差し</span><span class="reader-linkcard__sub">国・国際機関・団体が出した能力の枠組みに、このサイトのページを当てた結果。このページの物差しは、ここから借りています。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/competency-frameworks.html#cf-method</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>人を見極め、育て、動機づけ、仕事を指揮するときに役立つ内容は、このサイトのどこで読めるのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>O*NET の定義を四つの働きに分けると、四つとも、扱うページがあります。見極めるは「ソフトスキル・非認知能力とは」、育てるは「心理的安全性とは」、動機づけるは「内発的動機とは」、仕事を指揮するは「メンバーの自我の発達段階から、進め方をデザインする」が、その働きの芯を主題にした節を持ちます。</p>
+<p>ただ、四つを束ねて、人材管理の全体を主題にするページはありません。世界経済フォーラムのスキルの表で、人材管理が「当たらない」なのは、このためです。採用・評価・配置の手順や、人事の制度を説明するページもありません。</p>
+</div>
+
+<p class="reader-lead"><span class="reader-lead__label">注意</span>このページが測ったのは、働きを扱うページがあるか（範囲）だけです。読むと人材管理がうまくなるかは、確かめていません。</p>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="人材管理を四つの働きに分ける" open><summary><h2 class="sec-h2">人材管理を、四つの働きに分ける</h2></summary><div class="secbody">
+
+
+<p><a id="tm-scope"></a>世界経済フォーラムの報告『仕事の未来レポート2027』は、人材管理（Talent management）を 2032 年の中核の区画に入れています。ただ、報告はスキルごとの定義の文を載せていません。</p>
+<p>そこで、このページは、米国労働省の職業情報 O*NET が置いたスキル「Management of Personnel Resources（人の資源の管理）」の定義を借ります。定義の文は、働いている人を動機づけ、育て、指揮し、仕事に最も適した人を見極めること、です。この文を、次の四つの働きに分けました。</p>
+<ul>
+<li><strong>人を見極める</strong>：仕事に最も適した人を見極める（採用と配置）。</li>
+<li><strong>育てる</strong>：働く人を育てる。</li>
+<li><strong>動機づける</strong>：働く人の意欲を引き出す。</li>
+<li><strong>仕事を指揮する</strong>：働いている人の仕事を指揮する（チームの運営）。</li>
+</ul>
+<p>O*NET は、この力の高さの例も置いています。高いほうの例は、成果の高い会社の採用と研修の仕組みを管理すること。低いほうの例は、仕事を仕上げられずにいる同僚を励ますことです。このページは、この幅のどこかに役立つ内容を持つページを当てます。</p>
+<p>評価（人事評価）は、O*NET の定義の文には別の働きとして出てきません。このページでは、見極めると育てるの中で見ます。</p>
+<p>リーダーシップは、報告でも O*NET でも、人材管理とは別のスキルです。率いる人とは何かは、このページでは扱いません。</p>
+<details class="acc"><summary>出典と、読み方の断り</summary>
+
+<ul>
+<li>四つへの分け方と、日本語の訳は Claude のものです。定義の文の順（動機づける・育てる・指揮する・見極める）を、仕事の流れの順に並べ替えました。</li>
+<li>O*NET の定義は、米国の職業の分類のためのもので、日本の人事の実務の言葉とは、指すものがずれることがあります。</li>
+</ul>
+<p>出典：O*NET OnLine, <a href="https://www.onetonline.org/find/descriptor/result/2.B.5.d">2.B.5.d Management of Personnel Resources</a>（U.S. Department of Labor, Employment and Training Administration。CC BY 4.0。定義の文と、力の高さの例の本文を 2026-12-14 に確認）／World Economic Forum (2026) <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027/"><em>Future of Jobs Report 2027</em></a>（2032 年の中核スキル p.53・図 3.13）</p>
+</details>
+
+</div></details><details class="sec" id="物差し" open><summary><h2 class="sec-h2">物差し</h2></summary><div class="secbody">
+
+
+<p><a id="tm-method"></a>物差しは、「<a href="competency-frameworks.html#cf-method">公的な能力の枠組みで測った、このサイトの範囲</a>」と同じです。働きごとに、扱うページがあるかを三つに分けました。</p>
+<ul>
+<li><strong>確か</strong>：ページのある節が、その働きの芯を主題として説明している。すべての面でなくてもよく、足りない面は注に書きました。</li>
+<li><strong>候補</strong>：このサイトの著者のやり方を、その働きの説明と読めるかどうかで決まるもの。どちらとも決めずに残しました。</li>
+<li><strong>当たらない</strong>：その働きを主題として説明する節が無い。語が一文で出るだけのものも、ここに入れました。</li>
+</ul>
+<p>扱いの深さも、二つに分けました。<strong>説明</strong>は、説明しているだけのもの。<strong>問い・課題</strong>は、読む人がその働きを使って確かめる問いが、その節にあるものです。今回の四つは、どれも説明でした。</p>
+<p>当て方は Claude の読みです。根拠は、ページの本文の一文です。</p>
+</div></details><details class="sec" id="四つの働きと当たるページ" open><summary><h2 class="sec-h2">四つの働きと、当たるページ</h2></summary><div class="secbody">
+
+
+<p><a id="tm-table"></a></p>
+<div class="tablefit cf-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>働き</th>
+<th>判定と深さ</th>
+<th>当たるページ</th>
+<th>根拠（ページの本文から）</th>
+<th>注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="働き">人を見極める<br>（採用と配置）</td>
+<td data-label="判定と深さ">確か・説明</td>
+<td data-label="当たるページ"><a href="soft-skills.html#取り繕い">ソフトスキル・非認知能力とは</a>（確か）</td>
+<td data-label="根拠（ページの本文から）">「採用に使われると知っていれば、強みを大きく、弱みを小さく答えるかもしれません。」</td>
+<td data-label="注">人の力を質問紙で測るときに起きる歪みの面。同じ節は、こうした歪みが仕事ぶりの予測に与える影響は小さかった、という研究も引く。採用や配置の手順、面接の組み立ての説明は無い。「<a href="method-stages.html">メンバーの自我の発達段階から、進め方をデザインする</a>」は、段階の名を一人ひとりを判定する札にしない、と断っている</td>
+</tr>
+<tr>
+<td data-label="働き">育てる</td>
+<td data-label="判定と深さ">確か・説明</td>
+<td data-label="当たるページ">①<a href="psychological-safety.html#発達を組織の日々の仕組みにする">心理的安全性とは</a>（確か）<br>②<a href="love-driven-dev.html#心を指差す側と包み込む側">Love駆動開発と呼びたいもの β</a>（候補）</td>
+<td data-label="根拠（ページの本文から）">①「著者らは、本で取り上げた三つの組織を、十分に安全で、十分に求める文化をつくり、皆が隠れるのをやめた組織と見て、発達指向型組織（DDO）と呼びました。」／②「つまり、防衛を突いて現実に引き戻すこと、防衛が不要な安全な状況にすること。」</td>
+<td data-label="注">①は、組織の日々の仕事の中で人が育つしくみ。②は、心が育つのに要る二つを書いた pjdhiro の見方で、子育てや教育も含めて言っている。職場で人を育てる説明と読めるかは、決めずに残した。研修の組み立ての説明は無い。大人がどう育つか（技能を足す横の広がりと、段階が移る縦の変容）は「<a href="developmental-stages.html">自我の発達段階とは</a>」にある</td>
+</tr>
+<tr>
+<td data-label="働き">動機づける</td>
+<td data-label="判定と深さ">確か・説明</td>
+<td data-label="当たるページ">①<a href="intrinsic-motivation.html#誤解-7-外から条件を整えれば引き出せる">内発的動機とは</a>（確か）<br>②<a href="management-drivers.html#動機づけ理論">経営学の考え方は、どこまで効くか</a>（確か）</td>
+<td data-label="根拠（ページの本文から）">①「成果に応じて前もって約束された物の報酬や、締め切りや、押し付けられた目標は、意欲を弱めます。」／②「周りから求められた行動の価値や決まりが、どこまで自分のものとして取り込まれているかを、自律の度合いが続いていく並びとして見る。」</td>
+<td data-label="注">①の節は、理論の示す条件を整えれば意欲を引き出せる、という受け取り方を見直す節で、引いた一文は、その受け取り方の足場として書かれている。②は自己決定理論を、経営学の駆動源の一つとして、よく効く場面と並べる。Love駆動開発は、意欲で動かす見方を、<a href="love-driven-dev.html#love駆動開発は何を駆動源と見るのか">これまでの括り方の一つ</a>として見る</td>
+</tr>
+<tr>
+<td data-label="働き">仕事を指揮する<br>（チームの運営）</td>
+<td data-label="判定と深さ">確か・説明</td>
+<td data-label="当たるページ">①<a href="method-stages.html#進め方の部品を段階の記述から組む">メンバーの自我の発達段階から、進め方をデザインする</a>（確か）<br>②<a href="psychological-safety.html#エドモンドソン1999-年のチームの定義">心理的安全性とは</a>（確か）</td>
+<td data-label="根拠（ページの本文から）">①「進め方を、六つの部品に分けます。」／②「この論文は、チームの心理的安全性が学習行動を後押しする、という仮説を立てて調べています。」</td>
+<td data-label="注">①は、区切りの長さ・計画の置き方・決まりの示し方・決め方・不安への手当て・振り返りを、メンバーの様子に合わせて組む案。効き目は確かめられていない、と断っている。②は、チームで学ぶ行動を後押しする場の条件の面。上司の加害（虐待的な監督）を扱う研究は「<a href="defense-mechanisms.html#未熟な防衛は周りの人にどう現れるか">心理的防衛機制とは</a>」にある</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="並べて見えること" open><summary><h2 class="sec-h2">並べて見えること</h2></summary><div class="secbody">
+
+
+<p><a id="tm-findings"></a>四つの働きに当たるページは、どれも、人の心がどう動くか（測られると取り繕う、守りながら育つ、条件で意欲が弱まる、場の安全で学ぶ）を説明するページです。人事の制度や手順（採用の選考・評価の制度・処遇・配置の決め方）を説明するページは、ありません。</p>
+<p>このサイトが人材管理に役立つのは、人を管理する側の道具よりも、働く人の心の側の説明だ、とこのページは読みます。pjdhiro も、Love駆動開発の見方が人材管理に使えると見ています（「<a href="love-driven-dev.html#ldd-skills2030">Love駆動開発と呼びたいもの β</a>」）。</p>
+</div></details><details class="sec" id="まだ測っていないこと" open><summary><h2 class="sec-h2">まだ測っていないこと</h2></summary><div class="secbody">
+
+
+<p><a id="tm-next"></a>このページが測ったのは、働きを扱うページがあるか（範囲）だけです。次の二つは、まだ測っていません。</p>
+<ul>
+<li>教材としての質：説明がどれだけよくできているかを、書いた側とは別の読み手が見ること。</li>
+<li>読んだ人の変化：ページを読んだ人の、人の見極め方・育て方・動機づけ方・仕事の指揮の仕方が変わったか。</li>
+</ul>
+<p>日本の人事の実務で使われる分け方（採用・配置・育成・評価・処遇など）で当て直すことも、まだしていません。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="wef-2027-skills.html">2032 年に求められるスキルと、このサイトの読み物</a> ・
+                <a href="competency-frameworks.html">公的な能力の枠組みで測った、このサイトの範囲</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
