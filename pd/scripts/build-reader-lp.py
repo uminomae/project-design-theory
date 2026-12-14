@@ -1190,6 +1190,14 @@ PAGES = [
         "flow",
     ),
     (
+        # エフェクチュエーションとは（工事中）。エフェクチュエーションの語を、サラスバシーと共同研究者の論文で本文を
+        # 読めたところだけで置く概念ページ。心の現状分析手法と重ねた読みは psyche-effectuation のノート（2026-12-14）
+        ROOT / "knowledge/research/effectuation/READER-effectuation.md",
+        ROOT / "scripts/reader-effectuation-template.html",
+        ROOT / "reader/effectuation.html",
+        "flow",
+    ),
+    (
         # 般若心経とは（工事中）。玄奘訳を段ごとに読み、学派ごとの読みと成り立ちの論争を割れたまま並べる概念ページ。
         # 不二（非二元）とはと Love駆動開発に散っていた心経の説明を一つにまとめた（2026-12-12）
         ROOT / "knowledge/research/heart-sutra/READER-heart-sutra.md",
