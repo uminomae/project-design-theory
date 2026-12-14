@@ -512,19 +512,157 @@ AI は、古い記録を探し、今の説明と照らし合わせる手間を�
 
 <a id="cd-part4"></a><a id="心の成長にはどんな負債が残るのか"></a>ここまでは、世界の知識の負債を見てきました。知識の負債は、使っているものと、それを理解している量との差でした。ここで見るのは、暮らしが求めるものと、育ってきた心との差です。知識の差が、受け取る人の段階で違って扱われうることは、概念ページ「[理解負債とは](comprehension-debt-term.html#cdt-gap-stages)」に表を置いています。ここでは、心の段階そのものが移るときに、何が残るのかを見ます。
 
+### <span class="toc-sec"></span>暮らしに合わせたやり方が、あとに残る
+
 <a id="cd-life"></a>人は、その時々の暮らしに合わせて生き方を覚えます。周りの期待に応えることで、居場所を得たり、仕事を任せてもらえたりします。生活が変わると、そのやり方を続けることに苦しさが生まれることがあります。
 
 これを負債の形に当てると、先に受け取るのは、その暮らしで早く居場所を得られることです。あとに残るのは、暮らしが変わったときに、身につけたやり方を組み直す手間です。技術的負債が、製品を早く出す代わりに、無理のある作りを直す手間を残すのと同じ形です。
 
 残り方は、二つありそうです。以前のやり方がそのまま残る場合と、一つのことに打ち込んで、別のことを後回しにした分が残る場合です。どちらも、本人が選ばなくても、暮らしの求めが変わることで差が開くことがあります。
 
+<details class="acc" id="理解しないまま超えると何が残るのか"><summary>以前のやり方が残ること</summary>
+
+<a id="cd-wilber"></a>返さないまま先へ進んだ差は、そのあと何として残るのでしょうか。思想家のケン・ウィルバーは、前のものを含みそこなうと病理になる、と書きました。理解しないまま超えたものは、消えずに残り、あとで別の形で表に出るのかもしれません。pjdhiro は、このページの負債の語に近いのは、発達の固着だと見ています。
+
+章の頭の問いに、ここで戻ります。返し方の道を、原典の文で一つずつ見ます。
+
+<details><summary>詳しく — 後回しにしたものは、どう残り、どう返せるのか</summary>
+
+#### 何が残るのか
+
+章「[負債の形で見ると、何が見えるのか](#cd-three)」で見たように、自我の発達では、過去が消化されないまま残ることが、いろいろな名で言われてきました。次の表は、ウィルバーが文化の波について書いた記述と、理解負債と、自我の発達で残ったものを、同じ行に並べたものです。三つを一つの行に並べるのは、このページの読みです。
+
+<div class="tablefit ks-stack">
+
+| 項目 | ウィルバー（文化の波） | 理解負債 | 自我の発達（心） |
+|---|---|---|---|
+| 何が残るか | 含まれずに、解離し抑圧された昨日 | 理論を持つ人がいなくなっても、動き続けるプログラム（ナウア。参考：[理解負債とは](comprehension-debt-term.html#cdt-naur)） | 手放さずに持ち続けた前の段の自己や、消化しないうちに切り離した面（ウィルバー 1984）。満たされない安全の欲求は、地の下に残り続け、満たされるのを求め続ける（マズロー 1956） |
+| いつ表に出るか | ゆがんで出た波の形が、後の波に受け継がれるとき | 変更の求めに、応えられなくなるとき（ナウア） | ストレスの下で、後ろの段階を使うか、そこへ戻るとき（クック＝グロイター 2013） |
+| 後から正すと | 正せるが、代価は大きい | 壊さずに変えるために、まず理解する余分な時間がかかる（ゴーマン） | 消化されないまま残った名残に、層ごとに触れ直し、感じ直す（ウィルバー 1984 の第二部） |
+
+</div>
+
+表から言えること：
+
+- どれも、超えたものは消えずに残り、圧のかかった場面で表に出る、という形に見えます
+- 後から正すことはできても、高くつく、という向きも近く見えます
+- 負債が積もることを、過去が消化されないまま残ることに、取り立てが圧のかかった場面で表に出ることを、前の段階へ戻ることに、重ねてみることもできそうです。この重ね方は、このページの読みです
+
+#### 負債の語に近いのは、発達の中で残ったものなのか
+
+pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退行の像に近いと見ています。そして、このページの負債という語に近いのは、発達の固着ではないか、と見ています。自我の発達で残ったものの原典の文は、章「[負債の形で見ると、何が見えるのか](#cd-three)」の表にあります。
+
+#### 誰が享受し、誰が負担するのか
+
+仕事に打ち込んで、人に任せる力が育った年月を、会計と金融の図（[負債とは](debt.html#db-two-eyes)）に当ててみます。育った力を享受するのは、本人と、仕事の場の人たちです。後回しにした時間を負担するのは、身近な人たちと、のちの本人です。第五章「[その不利益は、誰が払ったのか](#cd-put)」の言い方で言えば、今の自分が先へ進む面を受け、未来の自分が返す面を受ける形に、身近な人へ移した分が重なります。この当て方は、このページの読みです。
+
+#### 返すとは、何をすることか
+
+原典には、いくつもの返し方が書かれています。
+
+- 触れ直して、組み込み直す：ウィルバーは、切り離した面を気づきへ戻し、中心の自己に組み込み直すことを、覆いを取る手法の狙いとして書いています。消化されないまま残った名残に、要るなら層ごとに触れ直し、感じ直して、止まっていた部分を、発達の歩みへ戻す、とも書いています
+- 安全を足場に、少しずつ進む：マズローは、安全だと感じられる子だけが、健やかに前へ育つ勇気を持てる、と書いています。手を貸す人は、前へ誘うだけでなく、退いて傷を癒やし、力を取り戻すことも尊重しなければならない、とも書いています
+- 締め出した自分を受け入れる：ロジャーズは、それまで締め出してきた自分の部分を受け入れ、自分についての考えを作り直すことを書いています
+- 別の計画へ移る：ユングは、人生の午後を、午前の計画で生きることはできない、と書いています（参考：[表の元にした記述](#人生の時間の中でも同じ形の差は起きてきたか)）
+
+#### 身につけた力は、返すのに使えるのか
+
+クック＝グロイターは、前の段階に手が届き、場面と必要に応じて、その強みを選んで使えることを、後の段階の力のしるしと見ています。打ち込んだ年月に育った力も、そのように選んで使える力の一つになるのかもしれません。
+
+一方で、クック＝グロイターは、ふだん見落とす自分の振る舞いに触れられるのは、人との親密なやりとりの中だけで、人からの思いやりと、批判的なフィードバックの両方が要る、とも書いています。これは AI の前に書かれた文です。AI から助言を得られる今も、人との関わり方は、暮らしの中の人とのやりとりで育つ、とこのページは読みます。いつもより成熟していない守りに戻ったときには、それを一時の後戻りと気づき、自分を許して先へ進める人もいる、とも書いています。
+
+どれか一つが正しい返し方、というわけではなさそうです。どの道が合うかは、何を後回しにしてきたか、誰がそれを負担してきたかによっても、人それぞれに違うのかもしれません。
+
+</details>
+
+<details><summary>詳しく — ウィルバーは、何と書いたのか</summary>
+
+ウィルバーがここで書いているのは、一人の人の発達というより、瞬間から瞬間への受け継ぎと、文化の波のことです。
+
+- 前の瞬間の全体は、ある程度は超えられても、含まれなければならない。含まないと、今は自分の昨日を解離し、抑圧する
+- 含みそこなえば、病理になる
+- ある時代の波が歪んだ形で現れると、その形は後に受け継がれる。後の波は前の病理をある程度は正せるが、その代価は大きい
+
+ここでの病理の語は、悪いものの名としてでなく、超えたものが含まれずに切り離されたまま残る形の名として借ります。
+
+</details>
+
+<details><summary>出典</summary>
+
+出典：Wilber の Kosmos 三部作の第二巻（抜粋のときの仮の題〔working title〕は *Kosmic Karma and Creativity*。抜粋 C の頭の注に書かれている）の抜粋 A「An Integral Age at the Leading Edge」（出版社 Shambhala が運営した著者のサイト「Ken Wilber Online」に著者が出した抜粋。2006 年の Wayback の記録で確認。頁番号は無い）。含まないと解離と抑圧になる、は [Part I](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part1.cfm)（「it also must be included, or the present suffers a dissociation and repression of its own yesterday」）。さもなければ病理、は [Part IV の 1 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part4-1.cfm)（「which the succeeding moment must include, on pain of pathology」）。ゆがんで出た波は、そのゆがんだ形のまま後に受け継がれる、と、後の波が前の病理を正すが代価が大きい、は [Part II](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part2.cfm)（「If a particular wave emerges in a deformed, warped, fragmented, or pathological fashion … then that unhealthy form will be inherited by the future」「subsequent waves can, to some extent, transcend and redress previous pathologies: but at what a cost!」）。Part I・II・IV は、瞬間から瞬間への受け継ぎと、文化の波についての段。[Part III の 2 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part3-2.cfm)は、一人一人が段階を一から上ることに触れ、段階ごとに病理があるので、多くの段階を含む文化ほど病む仕方も多い、と書くが、段階ごとの病理の中身を論じた段ではない。表のナウア・カニンガムの書誌と引いた文は、章「[負債の形で見ると、何が見えるのか](#cd-three)」と[理解負債とは](comprehension-debt-term.html#cdt-naur)の出典にある／Wilber, K. (1984). [The developmental spectrum and psychopathology: Part I, Stages and types of pathology](https://www.atpweb.org/jtparchive/trps-16-84-01-075.pdf). *Journal of Transpersonal Psychology*, 16(1), 75–118（本文で確認。p.84 の「The lower self-stage is (barring fixation) released and negated, but the lower basic structure remains in existence as a necessary rung in the ladder of consciousness, and must therefore be integrated」、p.85 の「Morbid preservation, in other words, is nothing but fixation」「Morbid negation, on the other hand, is a differentiation or dis-identification from a component before it has been properly integrated, digested, and assimilated」）／Wilber, K. (1984). [The developmental spectrum and psychopathology: Part II, Treatment modalities](https://www.atpweb.org/jtparchive/trps-16-84-02-137.pdf). *Journal of Transpersonal Psychology*, 16(2), 137–166（本文で確認。p.139 の「The uncovering techniques are designed specifically to bring these unconscious aspects back into awareness, where they can be re-integrated with the central self」、p.153 の「One of the aims of psychotherapy in general is to re-contact and re-experience the particular undigested subphase residues, layer by layer if necessary」「to be released or "freed-up" to rejoin the ongoing march of structural organization and development」）／[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。p.5 の「We consider the trailing or secondary stage as a place people employ or fall back to under stress」、p.20 の「It is seen as a sign of later stage capacity if one has access to prior stages and can choose to employ their strengths depending on the context and the need of the situation」、p.68 の「Only the dynamic and intimate exchange with others makes it possible to get in touch with aspects of one's behavior one would otherwise tend to overlook」「One needs both the caring and the critical presence of others」、p.71 の「When they use less mature defenses, they may realize it as momentary fallback」「able to forgive themselves and move on」。頁は論文の刷りの頁）／Maslow (1956) "Defense and growth", *Merrill-Palmer Quarterly* 3(1):36–47（本文で確認。パブリックドメイン。[Internet Archive が走査した誌面](https://archive.org/details/sim_merrill-palmer-quarterly_fall-1956_3_1)。p.40 の「only a child who feels safe dares to grow forward healthily」「the ungratified safety needs will remain forever underground, always calling for satisfaction」、p.44 の「We must be quite ready, not only to beckon forward, but to respect retreat to lick wounds, to recover strength」）／Rogers (1946) の書誌と引いた文は、章「[負債の形で見ると、何が見えるのか](#cd-three)」の出典に、Jung「The Stages of Life」の書誌は、畳み「[仕事や人との関わりで、育つものとあとに残るもの](#人生の時間の中でも同じ形の差は起きてきたか)」の出典にあります。日本語は Claude の訳
+
+</details>
+
+</details>
+
+### <span class="toc-sec"></span>キーガンが見た、大人の暮らしの課題
+
 心理学者のキーガンは、大人の暮らしには、働くこと、親になること、パートナーであること、多様な社会で生きることなど、いくつもの課題があると考えました。
 
+<details class="acc" id="発達の段階で同じ形の差は起きてきたか"><summary>キーガンが考えた大人の暮らしの課題</summary>
+
+<a id="cd-kegan"></a>負債の形は、人の心の発達の中にもあるのでしょうか。キーガンは、現代の大人の生活を、ほとんどの大人が同時に取っている難しい科目（大人の生活の隠れたカリキュラム）にたとえ、生活の求めと人の心との差を問いました。その差は、怠けからだけでなく、求めのほうが変わったところからも生まれ、求めが変わるたびにまた開くのかもしれません。
+
+#### 負債の形に当てると、どこが同じで、どこが違うのか
+
+表の左はキーガンの記述、右はこのページの読みです。
+
+<div class="tablefit ks-stack">
+
+| 項目 | キーガンの記述 | 負債に当てると（このページの読み） |
+|---|---|---|
+| 何と何の差か | 生活のカリキュラムが求める心と、人の心との差 | 暮らしの仕組みが求める心と、人が育ててきた心との差 |
+| どう開くか | ピーターの難しさは、カリキュラムが質的に難しくなったから | 人が怠けたからだけでなく、求めのほうが変わったところからも開く |
+| どう埋めるか | もっと多く知るだけでなく、違う仕方で知る | 知識を足して返すのでなく、知り方ごと移る |
+| 一度埋めれば済むか | 書き込む心も到達点ではなく、そのあとの課題もある | 生活の求めが変わるたびに、また開く |
+| 先に受け取ったものはあるか | 多くの大人は、周りの価値と期待に書き込まれる心から始まる（p.46） | 社会への適応。周りに合わせた心を先に受け取り、それで暮らしを回しながら、自分の信念で書き込む心への移りを後に回す（pjdhiro の見方） |
+
+</div>
+
+表から言えること：
+
+- 差が積もり、求めが変わったときに表に出る点は、ほかの負債と同じ形に見えます
+- 差を誰かの怠けとしてだけ見ると、見落とすものがあります
+- 先に受け取ったものは、社会への適応だ、と pjdhiro は見ています。ユングのペルソナもその一つで、ほかにもあるかもしれない、というのです。そう見ると、ここでも、先に受け取ったものに、あとで払う約束が残る、という負債の形がそろいます
+
+#### 科目は、プロジェクトでもあるのか
+
+pjdhiro は、この科目の一つ一つを、どれもプロジェクトとして見ています。親になることも、パートナーであることも、働くことも、多様な社会で生きることも、プロジェクトの対象に入ります。そう見ると、生活の求めと人の心との差は、プロジェクトが求めるものと、それを進める人の心との差としても読めるかもしれません（参考：[Love駆動開発と呼びたいもの](love-driven-dev.html)）。
+
+<details><summary>詳しく — キーガンの問いと、心の移り変わり、ピーターの話</summary>
+
+#### キーガンは、何を問うたのか
+
+pjdhiro は、キーガンが成人の発達について書いたことが、この問いに関わりそうだと見ていました。キーガンが 1994 年の本『In Over Our Heads』（頭まで水に浸かって、手に負えない、という意味の言い回し）で立てたのは、現代の大人の生活が、人に何を求めているか、という問いです。
+
+- 今の西洋の文化を一つの学校と見ると、親になること、パートナーであること、働くこと、多様になる社会で生きることは、ほとんどの大人が同時に取っている科目にあたる
+- キーガンはこれを、大人の生活の隠れたカリキュラムと呼んだ
+- 本の問いは、そこで成功するには何が要るのか、だった（2000 年の章での本人のまとめ）
+
+#### 心は、どう移っていくのか
+
+- 多くの大人がたどるのは、周りの価値と期待に書き込まれる心から、それらについて自分の信念の体系で選び、書き込む心への移り変わり
+- 周りに形づくられる心は、それ自体が十分に尊重できる複雑な心。ただ、現代の大人のカリキュラムよりも、思春期の隠れたカリキュラムのほうによく合う
+- 今の課題は、もっと多く知ることだけでなく、違う仕方で知ることを求める（リーダーシップ研究者のロナルド・ハイフェッツの言う適応の課題を借りた言い方）
+- 自分の信念で書き込む心も到達点ではなく、そのあとの課題もある
+
+#### ピーターは、なぜ手に負えなくなったのか
+
+キーガンが例に挙げたピーターは、長く勤めた会社で、任されていた製品の線が独立した事業部になり、その長になって難しさに向き合います。キーガンは、それはピーターの学び方が悪かったからでも、足りなかったからでもない、と書いています。向き合う生活のカリキュラムが、質的に難しくなったからだ、というのです。
+
+</details>
+
+<details><summary>出典</summary>
+
+出典：Kegan (2000)「What "form" transforms? A constructive-developmental approach to transformative learning」Mezirow 編『Learning as Transformation』Jossey-Bass（Illeris 編『Contemporary Theories of Learning』Routledge, 2009 の第 3 章への再録で確認。再録は少し縮めた版。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)〔2025-01-21〕。隠れたカリキュラムと 1994 年の本の問いは再録の p.40、知り方は何を知っているかでなくどう知るかだ、は p.44〔「not what we know but our way of knowing」〕、主体と客体は p.45、書き込まれる心から書き込む心へは p.46〔「from being psychologically "written by" the socializing press to "writing upon" it」〕、思春期と現代の大人のカリキュラム・違う仕方で知ること・学び方が悪かったからではないことは p.49〔「not merely knowing more but knowing differently」「it does not mean he did not learn well or did not learn enough」〕、門限の例は p.48〔「What appears to be a call for a specific behavior … or the acquisition of a specific knowledge … actually turns out to be something more epistemological」〕、技術の課題と適応の課題は p.49〔「not technical challenges (the sort that can be addressed by what I call "informational learning"), but adaptive challenges」〕、その先の課題は pp.51–52。2000 年の初出の頁は確かめていない）／Debold「Epistemology, Fourth Order Consciousness, and the Subject-Object Relationship, or… How the Self Evolves with Robert Kegan」*What Is Enlightenment?* 第 22 号（発行元のサイトの頁の [Wayback の記録](https://web.archive.org/web/20030702110017/http://wie.org:80/j22/kegan.asp)〔2003-07-02〕の一頁目で確認。「the stance of being shaped by our surround is actually insufficient to handle modern life」）
+
+</details>
+
+</details>
+
+### <span class="toc-sec"></span>打ち込んだ年月に、育つものと残るもの
+
 たとえば、仕事に打ち込んで、人に任せる力が育つことがあります。その年月に、身近な人と過ごす時間を後回しにしてきたことが、仕事を離れてから寂しさとして表れることもあります。一つのことに力を注いだ同じ年月に、育ったものと、あとに残ったものがあります。育ったものを誰が享受し、あとに残ったものを誰が負担するのか、と見ると、ここにも会計と金融の図の見方が当てはまりそうです。
-
-AI から助言を得られる今も、人との関わり方は日々の暮らしの中で育ちます。これまでに身につけた力を、後回しにしてきたことに使う。そこから、心の負債を少しずつ返せるのでしょうか。
-
-原典を見ると、返し方は一つではなさそうです。消化しないまま残したものに触れ直して組み込み直す、安全を足場に少しずつ前へ進む、前の段階の強みを選んで使う、人とのやりとりの中で自分の見落としに気づく、午前とは別の計画で午後を生きる、と、いくつもの道が書かれています。どの道を、いつ、どれだけ使うかは、人それぞれなのかもしれません。
 
 <details class="acc" id="人生の時間の中でも同じ形の差は起きてきたか"><summary>仕事や人との関わりで、育つものとあとに残るもの</summary>
 
@@ -608,141 +746,13 @@ pjdhiro は、職業の側からも見ています。
 
 </details>
 
-<details class="acc" id="発達の段階で同じ形の差は起きてきたか"><summary>キーガンが考えた大人の暮らしの課題</summary>
+### <span class="toc-sec"></span>心の負債は、返せるのか
 
-<a id="cd-kegan"></a>負債の形は、人の心の発達の中にもあるのでしょうか。キーガンは、現代の大人の生活を、ほとんどの大人が同時に取っている難しい科目（大人の生活の隠れたカリキュラム）にたとえ、生活の求めと人の心との差を問いました。その差は、怠けからだけでなく、求めのほうが変わったところからも生まれ、求めが変わるたびにまた開くのかもしれません。
+AI から助言を得られる今も、人との関わり方は日々の暮らしの中で育ちます。これまでに身につけた力を、後回しにしてきたことに使う。そこから、心の負債を少しずつ返せるのでしょうか。
 
-#### 負債の形に当てると、どこが同じで、どこが違うのか
+原典を見ると、返し方は一つではなさそうです。消化しないまま残したものに触れ直して組み込み直す、安全を足場に少しずつ前へ進む、前の段階の強みを選んで使う、人とのやりとりの中で自分の見落としに気づく、午前とは別の計画で午後を生きる、と、いくつもの道が書かれています。どの道を、いつ、どれだけ使うかは、人それぞれなのかもしれません。
 
-表の左はキーガンの記述、右はこのページの読みです。
-
-<div class="tablefit ks-stack">
-
-| 項目 | キーガンの記述 | 負債に当てると（このページの読み） |
-|---|---|---|
-| 何と何の差か | 生活のカリキュラムが求める心と、人の心との差 | 暮らしの仕組みが求める心と、人が育ててきた心との差 |
-| どう開くか | ピーターの難しさは、カリキュラムが質的に難しくなったから | 人が怠けたからだけでなく、求めのほうが変わったところからも開く |
-| どう埋めるか | もっと多く知るだけでなく、違う仕方で知る | 知識を足して返すのでなく、知り方ごと移る |
-| 一度埋めれば済むか | 書き込む心も到達点ではなく、そのあとの課題もある | 生活の求めが変わるたびに、また開く |
-| 先に受け取ったものはあるか | 多くの大人は、周りの価値と期待に書き込まれる心から始まる（p.46） | 社会への適応。周りに合わせた心を先に受け取り、それで暮らしを回しながら、自分の信念で書き込む心への移りを後に回す（pjdhiro の見方） |
-
-</div>
-
-表から言えること：
-
-- 差が積もり、求めが変わったときに表に出る点は、ほかの負債と同じ形に見えます
-- 差を誰かの怠けとしてだけ見ると、見落とすものがあります
-- 先に受け取ったものは、社会への適応だ、と pjdhiro は見ています。ユングのペルソナもその一つで、ほかにもあるかもしれない、というのです。そう見ると、ここでも、先に受け取ったものに、あとで払う約束が残る、という負債の形がそろいます
-
-#### 科目は、プロジェクトでもあるのか
-
-pjdhiro は、この科目の一つ一つを、どれもプロジェクトとして見ています。親になることも、パートナーであることも、働くことも、多様な社会で生きることも、プロジェクトの対象に入ります。そう見ると、生活の求めと人の心との差は、プロジェクトが求めるものと、それを進める人の心との差としても読めるかもしれません（参考：[Love駆動開発と呼びたいもの](love-driven-dev.html)）。
-
-<details><summary>詳しく — キーガンの問いと、心の移り変わり、ピーターの話</summary>
-
-#### キーガンは、何を問うたのか
-
-pjdhiro は、キーガンが成人の発達について書いたことが、この問いに関わりそうだと見ていました。キーガンが 1994 年の本『In Over Our Heads』（頭まで水に浸かって、手に負えない、という意味の言い回し）で立てたのは、現代の大人の生活が、人に何を求めているか、という問いです。
-
-- 今の西洋の文化を一つの学校と見ると、親になること、パートナーであること、働くこと、多様になる社会で生きることは、ほとんどの大人が同時に取っている科目にあたる
-- キーガンはこれを、大人の生活の隠れたカリキュラムと呼んだ
-- 本の問いは、そこで成功するには何が要るのか、だった（2000 年の章での本人のまとめ）
-
-#### 心は、どう移っていくのか
-
-- 多くの大人がたどるのは、周りの価値と期待に書き込まれる心から、それらについて自分の信念の体系で選び、書き込む心への移り変わり
-- 周りに形づくられる心は、それ自体が十分に尊重できる複雑な心。ただ、現代の大人のカリキュラムよりも、思春期の隠れたカリキュラムのほうによく合う
-- 今の課題は、もっと多く知ることだけでなく、違う仕方で知ることを求める（リーダーシップ研究者のロナルド・ハイフェッツの言う適応の課題を借りた言い方）
-- 自分の信念で書き込む心も到達点ではなく、そのあとの課題もある
-
-#### ピーターは、なぜ手に負えなくなったのか
-
-キーガンが例に挙げたピーターは、長く勤めた会社で、任されていた製品の線が独立した事業部になり、その長になって難しさに向き合います。キーガンは、それはピーターの学び方が悪かったからでも、足りなかったからでもない、と書いています。向き合う生活のカリキュラムが、質的に難しくなったからだ、というのです。
-
-</details>
-
-<details><summary>出典</summary>
-
-出典：Kegan (2000)「What "form" transforms? A constructive-developmental approach to transformative learning」Mezirow 編『Learning as Transformation』Jossey-Bass（Illeris 編『Contemporary Theories of Learning』Routledge, 2009 の第 3 章への再録で確認。再録は少し縮めた版。バース大学の教員の頁に置かれていた本の写しの [Wayback の記録](https://web.archive.org/web/20250121094512/https://people.bath.ac.uk/edspd/Weblinks/MA_ULL/Resources/General/Illeris%202009%20Contemporary%20Theories%20of%20Learning.pdf)〔2025-01-21〕。隠れたカリキュラムと 1994 年の本の問いは再録の p.40、知り方は何を知っているかでなくどう知るかだ、は p.44〔「not what we know but our way of knowing」〕、主体と客体は p.45、書き込まれる心から書き込む心へは p.46〔「from being psychologically "written by" the socializing press to "writing upon" it」〕、思春期と現代の大人のカリキュラム・違う仕方で知ること・学び方が悪かったからではないことは p.49〔「not merely knowing more but knowing differently」「it does not mean he did not learn well or did not learn enough」〕、門限の例は p.48〔「What appears to be a call for a specific behavior … or the acquisition of a specific knowledge … actually turns out to be something more epistemological」〕、技術の課題と適応の課題は p.49〔「not technical challenges (the sort that can be addressed by what I call "informational learning"), but adaptive challenges」〕、その先の課題は pp.51–52。2000 年の初出の頁は確かめていない）／Debold「Epistemology, Fourth Order Consciousness, and the Subject-Object Relationship, or… How the Self Evolves with Robert Kegan」*What Is Enlightenment?* 第 22 号（発行元のサイトの頁の [Wayback の記録](https://web.archive.org/web/20030702110017/http://wie.org:80/j22/kegan.asp)〔2003-07-02〕の一頁目で確認。「the stance of being shaped by our surround is actually insufficient to handle modern life」）
-
-</details>
-
-</details>
-
-<details class="acc" id="理解しないまま超えると何が残るのか"><summary>以前のやり方が残ること</summary>
-
-<a id="cd-wilber"></a>返さないまま先へ進んだ差は、そのあと何として残るのでしょうか。思想家のケン・ウィルバーは、前のものを含みそこなうと病理になる、と書きました。理解しないまま超えたものは、消えずに残り、あとで別の形で表に出るのかもしれません。pjdhiro は、このページの負債の語に近いのは、発達の固着だと見ています。
-
-章の頭の問いに、ここで戻ります。返し方の道を、原典の文で一つずつ見ます。
-
-<details><summary>詳しく — 後回しにしたものは、どう残り、どう返せるのか</summary>
-
-#### 何が残るのか
-
-章「[負債の形で見ると、何が見えるのか](#cd-three)」で見たように、自我の発達では、過去が消化されないまま残ることが、いろいろな名で言われてきました。次の表は、ウィルバーが文化の波について書いた記述と、理解負債と、自我の発達で残ったものを、同じ行に並べたものです。三つを一つの行に並べるのは、このページの読みです。
-
-<div class="tablefit ks-stack">
-
-| 項目 | ウィルバー（文化の波） | 理解負債 | 自我の発達（心） |
-|---|---|---|---|
-| 何が残るか | 含まれずに、解離し抑圧された昨日 | 理論を持つ人がいなくなっても、動き続けるプログラム（ナウア。参考：[理解負債とは](comprehension-debt-term.html#cdt-naur)） | 手放さずに持ち続けた前の段の自己や、消化しないうちに切り離した面（ウィルバー 1984）。満たされない安全の欲求は、地の下に残り続け、満たされるのを求め続ける（マズロー 1956） |
-| いつ表に出るか | ゆがんで出た波の形が、後の波に受け継がれるとき | 変更の求めに、応えられなくなるとき（ナウア） | ストレスの下で、後ろの段階を使うか、そこへ戻るとき（クック＝グロイター 2013） |
-| 後から正すと | 正せるが、代価は大きい | 壊さずに変えるために、まず理解する余分な時間がかかる（ゴーマン） | 消化されないまま残った名残に、層ごとに触れ直し、感じ直す（ウィルバー 1984 の第二部） |
-
-</div>
-
-表から言えること：
-
-- どれも、超えたものは消えずに残り、圧のかかった場面で表に出る、という形に見えます
-- 後から正すことはできても、高くつく、という向きも近く見えます
-- 負債が積もることを、過去が消化されないまま残ることに、取り立てが圧のかかった場面で表に出ることを、前の段階へ戻ることに、重ねてみることもできそうです。この重ね方は、このページの読みです
-
-#### 負債の語に近いのは、発達の中で残ったものなのか
-
-pjdhiro は、ウィルバーのこの言い方を、精神分析の固着と退行の像に近いと見ています。そして、このページの負債という語に近いのは、発達の固着ではないか、と見ています。自我の発達で残ったものの原典の文は、章「[負債の形で見ると、何が見えるのか](#cd-three)」の表にあります。
-
-#### 誰が享受し、誰が負担するのか
-
-仕事に打ち込んで、人に任せる力が育った年月を、会計と金融の図（[負債とは](debt.html#db-two-eyes)）に当ててみます。育った力を享受するのは、本人と、仕事の場の人たちです。後回しにした時間を負担するのは、身近な人たちと、のちの本人です。第五章「[その不利益は、誰が払ったのか](#cd-put)」の言い方で言えば、今の自分が先へ進む面を受け、未来の自分が返す面を受ける形に、身近な人へ移した分が重なります。この当て方は、このページの読みです。
-
-#### 返すとは、何をすることか
-
-原典には、いくつもの返し方が書かれています。
-
-- 触れ直して、組み込み直す：ウィルバーは、切り離した面を気づきへ戻し、中心の自己に組み込み直すことを、覆いを取る手法の狙いとして書いています。消化されないまま残った名残に、要るなら層ごとに触れ直し、感じ直して、止まっていた部分を、発達の歩みへ戻す、とも書いています
-- 安全を足場に、少しずつ進む：マズローは、安全だと感じられる子だけが、健やかに前へ育つ勇気を持てる、と書いています。手を貸す人は、前へ誘うだけでなく、退いて傷を癒やし、力を取り戻すことも尊重しなければならない、とも書いています
-- 締め出した自分を受け入れる：ロジャーズは、それまで締め出してきた自分の部分を受け入れ、自分についての考えを作り直すことを書いています
-- 別の計画へ移る：ユングは、人生の午後を、午前の計画で生きることはできない、と書いています（参考：[表の元にした記述](#人生の時間の中でも同じ形の差は起きてきたか)）
-
-#### 身につけた力は、返すのに使えるのか
-
-クック＝グロイターは、前の段階に手が届き、場面と必要に応じて、その強みを選んで使えることを、後の段階の力のしるしと見ています。打ち込んだ年月に育った力も、そのように選んで使える力の一つになるのかもしれません。
-
-一方で、クック＝グロイターは、ふだん見落とす自分の振る舞いに触れられるのは、人との親密なやりとりの中だけで、人からの思いやりと、批判的なフィードバックの両方が要る、とも書いています。これは AI の前に書かれた文です。AI から助言を得られる今も、人との関わり方は、暮らしの中の人とのやりとりで育つ、とこのページは読みます。いつもより成熟していない守りに戻ったときには、それを一時の後戻りと気づき、自分を許して先へ進める人もいる、とも書いています。
-
-どれか一つが正しい返し方、というわけではなさそうです。どの道が合うかは、何を後回しにしてきたか、誰がそれを負担してきたかによっても、人それぞれに違うのかもしれません。
-
-</details>
-
-<details><summary>詳しく — ウィルバーは、何と書いたのか</summary>
-
-ウィルバーがここで書いているのは、一人の人の発達というより、瞬間から瞬間への受け継ぎと、文化の波のことです。
-
-- 前の瞬間の全体は、ある程度は超えられても、含まれなければならない。含まないと、今は自分の昨日を解離し、抑圧する
-- 含みそこなえば、病理になる
-- ある時代の波が歪んだ形で現れると、その形は後に受け継がれる。後の波は前の病理をある程度は正せるが、その代価は大きい
-
-ここでの病理の語は、悪いものの名としてでなく、超えたものが含まれずに切り離されたまま残る形の名として借ります。
-
-</details>
-
-<details><summary>出典</summary>
-
-出典：Wilber の Kosmos 三部作の第二巻（抜粋のときの仮の題〔working title〕は *Kosmic Karma and Creativity*。抜粋 C の頭の注に書かれている）の抜粋 A「An Integral Age at the Leading Edge」（出版社 Shambhala が運営した著者のサイト「Ken Wilber Online」に著者が出した抜粋。2006 年の Wayback の記録で確認。頁番号は無い）。含まないと解離と抑圧になる、は [Part I](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part1.cfm)（「it also must be included, or the present suffers a dissociation and repression of its own yesterday」）。さもなければ病理、は [Part IV の 1 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part4-1.cfm)（「which the succeeding moment must include, on pain of pathology」）。ゆがんで出た波は、そのゆがんだ形のまま後に受け継がれる、と、後の波が前の病理を正すが代価が大きい、は [Part II](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part2.cfm)（「If a particular wave emerges in a deformed, warped, fragmented, or pathological fashion … then that unhealthy form will be inherited by the future」「subsequent waves can, to some extent, transcend and redress previous pathologies: but at what a cost!」）。Part I・II・IV は、瞬間から瞬間への受け継ぎと、文化の波についての段。[Part III の 2 頁](https://web.archive.org/web/2006/http://wilber.shambhala.com/html/books/kosmos/excerptA/part3-2.cfm)は、一人一人が段階を一から上ることに触れ、段階ごとに病理があるので、多くの段階を含む文化ほど病む仕方も多い、と書くが、段階ごとの病理の中身を論じた段ではない。表のナウア・カニンガムの書誌と引いた文は、章「[負債の形で見ると、何が見えるのか](#cd-three)」と[理解負債とは](comprehension-debt-term.html#cdt-naur)の出典にある／Wilber, K. (1984). [The developmental spectrum and psychopathology: Part I, Stages and types of pathology](https://www.atpweb.org/jtparchive/trps-16-84-01-075.pdf). *Journal of Transpersonal Psychology*, 16(1), 75–118（本文で確認。p.84 の「The lower self-stage is (barring fixation) released and negated, but the lower basic structure remains in existence as a necessary rung in the ladder of consciousness, and must therefore be integrated」、p.85 の「Morbid preservation, in other words, is nothing but fixation」「Morbid negation, on the other hand, is a differentiation or dis-identification from a component before it has been properly integrated, digested, and assimilated」）／Wilber, K. (1984). [The developmental spectrum and psychopathology: Part II, Treatment modalities](https://www.atpweb.org/jtparchive/trps-16-84-02-137.pdf). *Journal of Transpersonal Psychology*, 16(2), 137–166（本文で確認。p.139 の「The uncovering techniques are designed specifically to bring these unconscious aspects back into awareness, where they can be re-integrated with the central self」、p.153 の「One of the aims of psychotherapy in general is to re-contact and re-experience the particular undigested subphase residues, layer by layer if necessary」「to be released or "freed-up" to rejoin the ongoing march of structural organization and development」）／[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（本文で確認。p.5 の「We consider the trailing or secondary stage as a place people employ or fall back to under stress」、p.20 の「It is seen as a sign of later stage capacity if one has access to prior stages and can choose to employ their strengths depending on the context and the need of the situation」、p.68 の「Only the dynamic and intimate exchange with others makes it possible to get in touch with aspects of one's behavior one would otherwise tend to overlook」「One needs both the caring and the critical presence of others」、p.71 の「When they use less mature defenses, they may realize it as momentary fallback」「able to forgive themselves and move on」。頁は論文の刷りの頁）／Maslow (1956) "Defense and growth", *Merrill-Palmer Quarterly* 3(1):36–47（本文で確認。パブリックドメイン。[Internet Archive が走査した誌面](https://archive.org/details/sim_merrill-palmer-quarterly_fall-1956_3_1)。p.40 の「only a child who feels safe dares to grow forward healthily」「the ungratified safety needs will remain forever underground, always calling for satisfaction」、p.44 の「We must be quite ready, not only to beckon forward, but to respect retreat to lick wounds, to recover strength」）／Rogers (1946) の書誌と引いた文は、章「[負債の形で見ると、何が見えるのか](#cd-three)」の出典に、Jung「The Stages of Life」の書誌は、畳み「[仕事や人との関わりで、育つものとあとに残るもの](#人生の時間の中でも同じ形の差は起きてきたか)」の出典にあります。日本語は Claude の訳
-
-</details>
-
-</details>
+### <span class="toc-sec"></span>心の段階と、理解負債はどうつながるのか
 
 二つがどうつながるのかは、まだ確かめていない問いです。手がかりになりそうなのは、キーガンの分け方です。キーガンは、知識を足せば応えられる課題と、違う仕方で知ることを求める課題とを分けました。AI による清算がどちらに当たるのかは、まだ言えません（次の畳み）。
 
@@ -1131,6 +1141,8 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 
 <a id="cd-lens"></a>題の問いへの今の答えは、清算は AI で起きるかもしれず、返して終えるだけでなく、常識の土台ごと替わることもありうる、です。副題の問いには、人は先へ進みたいから負債を負い、負ったから恐れる、と pjdhiro は見ています。章ごとの今の答えと、それぞれが清算にどう効くかは、冒頭の[地図](#cd-map)の表で一覧できます。
 
+### 二つの負債を、同じ問いで並べる
+
 本文の問いは、世界の知識の負債と、心の成長に残る負債（第九章）の両方に向けてきました。同じ三つの問いに、二つを並べて答えます。
 
 <div class="tablefit ks-stack">
@@ -1146,7 +1158,7 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 
 二つを並べると、どちらも、先に受け取ったものと、あとに残る手間の差として見えます。
 
-残った問いは、下の「残っている問い」に置きました。
+### 負債は、群盲の一つの面
 
 負債の形は、プログラムにも、経営にも、心にも、発達の段階にも、人生の時間にも見えました。pjdhiro は、同じ形が心理学にもあることを、本質的なのかもしれない、と見ています。
 
@@ -1157,6 +1169,8 @@ AI が理解負債を生むだけでなく、その解決にも使えるなら�
 - 同じ言葉が、段階でどう違って受け取られるのか（[自我の発達段階とは](developmental-stages.html)）
 
 負債という一つの語から、どこまで見えるのかは、まだ問いのままです。
+
+残った問いは、下の「残っている問い」に置きました。
 
 <details class="acc" id="保持論点"><summary>残っている問い</summary>
 
