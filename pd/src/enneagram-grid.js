@@ -105,17 +105,37 @@
       b.type = 'button';
       shade(b, l);
       b.appendChild(el('span', 'eg-row__lv', 'レベル ' + l + '　' + LEVELS[l - 1]));
+      b.appendChild(el('span', 'eg-row__lv-s', l + ' ' + LEVELS[l - 1]));
       var ti = title(t, l);
       b.appendChild(el('span', 'eg-row__title', ti));
       b.dataset.l = String(l);
       b.addEventListener('click', function (e) {
-        var lv = Number(e.currentTarget.dataset.l);
-        list.querySelectorAll('.eg-row').forEach(function (x) { x.setAttribute('aria-pressed', String(x === e.currentTarget)); });
+        var me = e.currentTarget;
+        var lv = Number(me.dataset.l);
+        if (window.matchMedia('(max-width: 899px)').matches) {
+          // 狭い幅：押した行のすぐ下に開く（アコーディオン）。もう一度押すと閉じる
+          var acc = me.nextElementSibling;
+          var wasOpen = !acc.hidden;
+          list.querySelectorAll('.eg-acc').forEach(function (x) { x.hidden = true; x.textContent = ''; });
+          list.querySelectorAll('.eg-row').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); x.setAttribute('aria-expanded', 'false'); });
+          if (wasOpen) return;
+          explain(acc, cur, lv);
+          acc.hidden = false;
+          me.setAttribute('aria-pressed', 'true');
+          me.setAttribute('aria-expanded', 'true');
+          me.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+          return;
+        }
+        list.querySelectorAll('.eg-row').forEach(function (x) { x.setAttribute('aria-pressed', String(x === me)); });
         explain(panel, cur, lv);
-        if (window.matchMedia('(max-width: 899px)').matches) panel.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
       });
       b.setAttribute('aria-pressed', 'false');
+      b.setAttribute('aria-expanded', 'false');
+      var acc = el('div', 'eg-acc');
+      acc.hidden = true;
+      acc.setAttribute('aria-live', 'polite');
       li.appendChild(b);
+      li.appendChild(acc);
       list.appendChild(li);
     }
     panel.textContent = '';
