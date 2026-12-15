@@ -41,12 +41,24 @@
 
 見本の組：概念ページ `pd/reader/effectuation.html`（どう言われてきたか・どこから来たか・隣の語・一旦の定義。手順は書かない）と、やり方 `pd/reader/psyche-effectuation.html`（五つの原則ごとに、実際にやるときの知識を並べ、概念ページを 30 ほどのリンクで呼ぶ）。
 
-## 6. まだ決めていないこと
+## 6. 読み物を、手順があるかで分けた結果（2026-12-16）
 
-- 読み物（日本語の 69 枚）の分け方。何をするページかで分けた試しの束（外の論の系譜・数学と物理の足場・構造の類似の試し・進め方の部品・体験の記録・派生・図と目次に近いもの）を出してあり、pjdhiro が見ている。手順を持つページは、やり方の側に寄りうる。
+日本語の読み物 69 枚の本文を読んで判定した（Claude。判定は pjdhiro が見る）。手順が主な中身のページ（実装）は 0 枚で、読み物は実装ではない。
+
+| 束 | 数 | 中身 | ページ |
+|---|---|---|---|
+| 手順のかけらがある | 10 | 一つの節に、行う動作の並びや組み方がある。やり方へ切り出せる候補 | method-stages・situation-analysis・three-and-seven・man・method-design・susumekata・fear-stages-personality・ldd-viewpoints・method-frameworks・stages-defense |
+| 使う条件・確かめの問いがある | 8 | 手順は無いが、いつ使うか（効く条件・合う場）や、使うときに当てる問いを持つ。呼ぶ前の条件にあたる | method-conditions・nonaka-complement・via-vulnerability・business-words・love-history・management-drivers・mintzberg-schools・nonaka-complement-hs |
+| 手順が無い | 51 | 知識の説明・歴史・比較・たとえ・仮説・体験の記録 | 残り |
+
+数えなかったもの：「原典と、読む順」の読む順の案内、「要点」の表の効く条件の一行。迷う例：ldd-viewpoints の手順はほかの人の手法の紹介、stages-defense は一手だけ、man の「説明書の読み方」は書き方の型。
+
+## 7. まだ決めていないこと
+
+- 読み物の、手順が無い 51 枚を、さらに分けるか。何をするページかで分けた試しの束（外の論の系譜・数学と物理の足場・構造の類似の試し・進め方の部品・体験の記録・派生・図と目次に近いもの）を出してあり、pjdhiro が見ている。手順を持つページは、やり方の側に寄りうる。
 - サイトの説明・参照・道具・転送・原典の訳の扱い。
 - 目次（ファサード）の決まり。
 
-## 7. 外の標準の使い方（決めた）
+## 8. 外の標準の使い方（決めた）
 
 外の標準は、種類の名前と決まりを付けるときの語彙として引く。目的のシステムに合うかを先に審査しない。そのまま当て、収まらない所を、基準か対象のどちらを直すかの材料として拾う。調べは `SURVEY-knowledge-types.md`（知識の型）・`SURVEY-software-design-standards.md`（ソフトウェア設計）・`SURVEY-page-kinds.md`・`MATCH-dita.md`。
