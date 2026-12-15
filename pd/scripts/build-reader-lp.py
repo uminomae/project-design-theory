@@ -13,6 +13,7 @@ READER を更新したら本スクリプトを再実行して LP を追随させ
 """
 import html as htmllib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -2126,6 +2127,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     page = mark_overview(page, STYLE)
     page = mark_overview_end(page)
     page = mark_llm_handover(page, OUT.name)
+    page = mark_trail(page, OUT)
     # 概念ページの創造の5段階の章（concept_pages_markup の図）は、reader-peek.js の図の小窓で開く。
     # 雛形がまだ読み込んでいなければ、reader-flow.js の後に足す（2026-12-09）
     if f'id="{concept_pages_markup.FIVE_FIG_ID}"' in page and "reader-peek.js" not in page:
@@ -2260,6 +2262,69 @@ HANDOVER_TEXT = {
 }
 
 
+# 並びの案内（2026-12-16・pd/knowledge/research/site-about/MATCH-dita.md）。
+# 棚（READER-shelf-*.md）の箇条に載るページに、その棚へ戻るリンクと、同じ棚の前後のページへのリンクを置く。
+# DITA の map の入れ子から生まれる parent・previous・next のリンクに当たる。棚の箇条の順が並びの順。
+# 棚の箇条の行の頭のリンク（「- [題](x.html)」）だけを数え、文の中のリンクは数えない。置き場は本文（article）の後・footer の前
+SHELF_DIR = ROOT / "knowledge/research/reader-shelves"
+TRAIL_TEXT = {
+    "ja": {"aria": "この並び", "label": "この並び", "prev": "前へ", "next": "次へ"},
+    "en": {"aria": "This series", "label": "This series", "prev": "Previous", "next": "Next"},
+}
+_SHELVES: "list | None" = None
+
+
+def shelves() -> list:
+    """[(棚の題, 棚の HTML, [(題, ページの HTML), …]), …]。ページは resolve した Path。"""
+    global _SHELVES
+    if _SHELVES is None:
+        _SHELVES = []
+        for md in sorted(SHELF_DIR.glob("READER-shelf-*.md")):
+            text = md.read_text(encoding="utf-8")
+            head = re.search(r"^# (.+)$", text, re.M)
+            if not head:
+                sys.exit(f"ERROR: 棚の正本に題（# ）が無い（{md.name}）")
+            shelf_html = (ROOT / "reader" / (md.stem.removeprefix("READER-") + ".html")).resolve()
+            items, seen = [], set()
+            for m in re.finditer(r"^[ \t]*- \[([^\]]+)\]\(([^)#\s:]+\.html)\)", text, re.M):
+                path = (ROOT / "reader" / m.group(2)).resolve()
+                if path in seen or path == shelf_html or not path.exists():
+                    continue
+                seen.add(path)
+                items.append((re.sub(r"[*_`]", "", m.group(1)), path))
+            _SHELVES.append((head.group(1).strip(), shelf_html, items))
+    return _SHELVES
+
+
+def mark_trail(page: str, out: Path) -> str:
+    """棚に載るページの、本文の後に並びの案内を置く。どの棚にも載らないページは、そのまま返す。"""
+    me = out.resolve()
+    lang = "en" if re.search(r'<html[^>]*\blang="en', page) else "ja"
+    t = TRAIL_TEXT[lang]
+    rel = lambda p: htmllib.escape(os.path.relpath(p, me.parent))
+    rows = []
+    for title, shelf_html, items in shelves():
+        at = next((i for i, (_, p) in enumerate(items) if p == me), None)
+        if at is None:
+            continue
+        cells = [f'<span class="reader-trail__label">{t["label"]}</span>'
+                 f'<a class="reader-trail__up" href="{rel(shelf_html)}">{htmllib.escape(title)}</a>']
+        if at > 0:
+            pt, pp = items[at - 1]
+            cells.append(f'<a class="reader-trail__prev" rel="prev" href="{rel(pp)}">← {t["prev"]}：{htmllib.escape(pt)}</a>')
+        if at + 1 < len(items):
+            nt, np_ = items[at + 1]
+            cells.append(f'<a class="reader-trail__next" rel="next" href="{rel(np_)}">{t["next"]}：{htmllib.escape(nt)} →</a>')
+        rows.append('<p class="reader-trail__row">' + "".join(cells) + "</p>")
+    if not rows:
+        return page
+    foot = '<footer class="reader-footer">'
+    if foot not in page:
+        sys.exit(f"ERROR: {out.name} は棚に載るのに、並びの案内を置く所（{foot}）が無い")
+    nav = f'<nav class="reader-trail" aria-label="{t["aria"]}">' + "".join(rows) + "</nav>\n            "
+    return page.replace(foot, nav + foot, 1)
+
+
 def mark_llm_handover(page: str, name: str) -> str:
     """目印のあるページに、概要のすぐ後へ申し送りの入れ物を置く。"""
     data = json.loads(HANDOVER_JSON.read_text(encoding="utf-8"))
@@ -2309,6 +2374,8 @@ _REVIEW_RE = re.compile(r"(最終レビュー：).*?(<br>)")
 
 
 def _mask_meta(s: str) -> str:
+    # 並びの案内（mark_trail）は中身でないので、変わっても日付を進めない
+    s = re.sub(r'<nav class="reader-trail".*?</nav>\n?', "", s, flags=re.S)
     s = re.sub(r' <span class="reader-version" [^>]*>[^<]*</span>', "", s)
     s = _VERSION_RE.sub(lambda m: (m.group(1) or m.group(3)) + "\x01" + (m.group(2) or m.group(4)), s)
     return _REVIEW_RE.sub(lambda m: m.group(1) + "\x01" + m.group(2), s)
