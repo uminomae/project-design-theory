@@ -20,8 +20,8 @@
 |---|---|---|---|---|
 | HOME `pd/index.html` | - | ○ | = | 12-13 |
 | 創造とは `cs/index.html` | - | ○ | = | 12-03 |
-| 欠損駆動思考 `ks/index.html` | - | ○ | ≠ | 12-16 |
-| 意識とは `as/index.html` | - | ○ | ≠ | 12-16 |
+| 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
+| 意識とは `as/index.html` | - | ○ | = | 12-16 |
 
 ## 読み物（検索に出す）
 
@@ -30,13 +30,13 @@
 | `ai-collab.html` | AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方 | 1.016 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.016 |
 | `ai-kabeuchi-self.html` | AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする | 1.013 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-14・1.007（+6） |
 | `ai-kabeuchi.html` | AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | 1.031 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-14・1.016（+15） |
-| `business-words.html` | 事業の言葉は、どこで誤解されるか | 1.010 | 1.009 | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.010 |
-| `ldd-creation.html` | 創造は、どんな形をしているのか — Love駆動開発 | 1.008 | 1.007 | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008 |
-| `ldd-physics.html` | 物理と、構造はどこまで似ているか — Love駆動開発 | 1.010 | 1.009 | 随時更新中（ベータ版） | ○ | 1.002・12-14（+8） | - | - | 12-16・1.010 |
-| `ldd-unconscious.html` | 無意識とは、何か — Love駆動開発 | 1.008 | 1.007 | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008 |
-| `ldd-viewpoints.html` | Love駆動開発を、五つの視点で見る | 1.014 | 1.013 | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.014 |
-| `love-driven-dev-refs.html` | Love駆動開発と呼びたいもの：出典と参照 | 1.008 | 1.007 | 随時更新中（ベータ版） | ○ | 1.004・12-14（+4） | - | - | 12-16・1.008 |
-| `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.383 | 1.382 | 随時更新中（ベータ版） | ○ | 1.289・12-04（+94） | - | - | 12-14・1.378（+5） |
+| `business-words.html` | 事業の言葉は、どこで誤解されるか | 1.010 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.010 |
+| `ldd-creation.html` | 創造は、どんな形をしているのか — Love駆動開発 | 1.008 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008 |
+| `ldd-physics.html` | 物理と、構造はどこまで似ているか — Love駆動開発 | 1.010 | = | 随時更新中（ベータ版） | ○ | 1.002・12-14（+8） | - | - | 12-16・1.010 |
+| `ldd-unconscious.html` | 無意識とは、何か — Love駆動開発 | 1.008 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008 |
+| `ldd-viewpoints.html` | Love駆動開発を、五つの視点で見る | 1.014 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.014 |
+| `love-driven-dev-refs.html` | Love駆動開発と呼びたいもの：出典と参照 | 1.008 | = | 随時更新中（ベータ版） | ○ | 1.004・12-14（+4） | - | - | 12-16・1.008 |
+| `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.383 | = | 随時更新中（ベータ版） | ○ | 1.289・12-04（+94） | - | - | 12-14・1.378（+5） |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.018 | = | 随時更新中（ベータ版） | ○ | 1.006・12-03（+12） | 1.006→1.015・12-14（+3） | - | 12-13・1.015（+3） |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.018 | = | 随時更新中（ベータ版） | ○ | 1.013・12-14（+5） | - | 1.009・12-13（+9） | 12-16・1.017（+2） |
 | `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.238 | = | 随時更新中（ベータ版） | ○ | 1.218・12-14（+20） | - | 1.214・12-13（+24） | 12-16・1.234（+5） |
@@ -216,14 +216,14 @@
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |
 | `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 |
 | `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 |
-| `business-words-en.html` | Where are the words of business misunderstood? | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `business-words-en.html` | Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | 12-16 |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 |
-| `ldd-creation-en.html` | What shape does creation take? — Love-Driven Development | ≠ | Updated over time (beta) | ○ | 12-16 |
-| `ldd-physics-en.html` | How far does it resemble physics in structure? — Love-Driven Development | ≠ | Updated over time (beta) | ○ | 12-16 |
-| `ldd-unconscious-en.html` | What is the unconscious? — Love-Driven Development | ≠ | Updated over time (beta) | ○ | 12-16 |
-| `ldd-viewpoints-en.html` | Love-Driven Development seen from five viewpoints | ≠ | Updated over time (beta) | ○ | 12-16 |
-| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 |
-| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `ldd-creation-en.html` | What shape does creation take? — Love-Driven Development | = | Updated over time (beta) | ○ | 12-16 |
+| `ldd-physics-en.html` | How far does it resemble physics in structure? — Love-Driven Development | = | Updated over time (beta) | ○ | 12-16 |
+| `ldd-unconscious-en.html` | What is the unconscious? — Love-Driven Development | = | Updated over time (beta) | ○ | 12-16 |
+| `ldd-viewpoints-en.html` | Love-Driven Development seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 |
+| `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
+| `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
 | `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): a current-state analysis framework, one case from pjdhiro&#x27;s practice | = | Updated over time (beta) | ○ | 12-16 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
 | `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes on concrete practices, AI as a sounding board and more | = | Updated over time (beta) | ○ | 12-14 |
