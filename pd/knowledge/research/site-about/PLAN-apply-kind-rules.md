@@ -11,7 +11,7 @@
 
 今後も、管理のための印を増やすかもしれない（別のセッションで進めている UML の見立てなど）。役の印は、その一つ目として、増やせる形で入れる（2026-12-16・pjdhiro）。
 
-- 形（決めた）：一つの見方に一つの印。`<meta name="pd-facet-（見方の名）" content="…">`。役は `pd-facet-role`。値は readme・map・proc・std-lib・own-lib・other-lib・adapter・check・log・other の十（adapter は 2026-12-16 に足した）。
+- 形（決めた）：一つの見方に一つの印。`<meta name="pd-facet-（見方の名）" content="…">`。役は `pd-facet-role`。値は readme・map・proc・std-lib・own-lib・other-lib・adapter・check・app・log・other の十一（adapter と app は 2026-12-16 に足した）。
 - 見方の台帳：`pd/knowledge/research/site-about/FACETS.json`。見方ごとに、名・値の一覧・値を一つだけ持つか・正本の表・決めた文書を書く。見方を足すときは、台帳に一行を足すだけで、検査が読む。
 - 正本の表：見方ごとに一つ（役は `ROLE-pages.tsv`。path・値・why）。
 - 文責の印（決めた・2026-12-16）：問いと仮説は誰のもので、調べの文責は誰か。役の印とも、種類の分類とも別に、独立した印として扱う（全部のページに当てうる見方）。印の名の案は `pd-facet-authorship`。値の案（Claude・仮）：pjdhiro の見方を書いたもの／pjdhiro の問いや見方に Claude が調べて答えたもの／pjdhiro の依頼で Claude が作り、pjdhiro のチェックが入っていないもの（今その注記を持つ雛形は 6 枚）。進め方は、種類の作業と別に決める。
