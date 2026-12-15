@@ -179,7 +179,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-effectuation.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか</span><span class="reader-linkcard__sub">原則のとおりに動くなら、どんな知識が関わり、このサイトのどこにあるかを並べたノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-effectuation.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">エフェクチュエーションを実際にやるときの、細かな知識</span><span class="reader-linkcard__sub">実際にやるときに足りなくなる細かな知識と、それがこのサイトのどこにあるかを並べたガイド。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-effectuation.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="love-driven-dev.html#ldd-management">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか</span><span class="reader-linkcard__sub">経営学の考え方を、何を駆動源と見てきたかで並べた表。エフェクチュエーションは、駆動源を起業家の心に置く考え方の行にある。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html#ldd-management</span></span>

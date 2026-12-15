@@ -905,7 +905,7 @@ body.reader-flow .ah-ref__kind {
 }
 
 /* 表の見出しなどの隣に置く、丸囲みの i の印。押すと説明を小窓（reader-peek.js の data-peek）で開く。
-   文字は CSS で描き、表の data-label（狭い幅で積むときの列の名）に混ざらないようにする（2026-12-15・何をつくるかと、何を観るか） */
+   文字は CSS で描き、表の data-label（狭い幅で積むときの列の名）に混ざらないようにする（2026-12-15・psyche-effectuation） */
 .reader-article a.info-i {
     display: inline-flex;
     align-items: center;

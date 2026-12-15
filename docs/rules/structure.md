@@ -56,11 +56,20 @@
 - 置いたら、正本の頭に `<!--文章の決まり：…writing-rules.json…-->` の印を置き、`decisions.md` のそのページの行は判定（題・公開・しっくり感）とファイルを指す一文に縮める。同じ決めを二か所に書かない。
 - `bash scripts/check.sh` が、JSON として読めるか・入れ物に id と決まりがあるか・正本の頭の印・指している文書があるかを見る（`scripts/check-writing-rules.py`）。
 
+## ページの種類の印（どの公開の HTML にも）
+
+公開される HTML は、どれも種類を一つ持つ（2026-12-15）。種類と基準・当てはめ・分析は `pd/knowledge/research/site-about/CLASSIFY-html.md`、ファイルごとの表は同じ所の `CLASSIFY-html.tsv`。
+
+- **印**：`<head>` の viewport の次に `<meta name="pd-page-kind" content="…">`。値は `map`（目次）・`concept`（概念ページ）・`pjdhiro-method`（やり方の紹介）・`reading`（読み物）・`reference`（参照）・`tool`（道具）・`site`（サイトの説明）・`redirect`（転送）・`system`（仕組み）。雛形に書き、生成物に手で書かない（雛形の無いページだけ、ページに書く）。
+- **元との関係は属性**：翻訳・原典の訳・派生（分けた章・やさしく読む版・まとめ・出典）は、種類でなく `<meta name="pd-page-relation" content="translation|source-translation|derived">`。種類は、元と別に、読み手が何をしに来るかで決める。
+- **JSON-LD の型は種類から**：目次は CollectionPage、このサイトについては AboutPage、ほかは Article（読み物の一本だけ ScholarlyArticle）。概念ページは mainEntity に DefinedTerm。検索に出さないページは JSON-LD を持たなくてよい。
+- **検査**：`scripts/check-page-kinds.py`（check.sh から回る）。ページを足すときは、まず種類を決めて印を書く。
+
 ## やり方の紹介のページ（LLM への申し送り事項の畳み）
 
 pjdhiro のやり方を一事例として紹介するページ（やり方の紹介のページ）の、ページ構造の決まり（2026-12-13）。
 
-- **どのページか**：今は Love駆動開発（`love-driven-dev.html`・`-en.html`）と、心の現状分析手法（解説 `psyche-asis.html`・`-en.html` と、まとめ `psyche-asis-summary.html`）と、AI 協働のやり方の記事（AI協働の進め方 `ai-collab.html`・`-en.html`〔2026-12-14〕・AI 壁打ちを調査に使う `ai-kabeuchi.html`・`-en.html`・AI 壁打ちで自己分析 `ai-kabeuchi-self.html`・`-en.html`〔2026-12-14〕）。概念ページ（語を定義するページ・`concept-pages.md`）とは別の種類で、一つのページを両方に入れない。Love駆動開発を分けたページ（`ldd-*.html`）は、題材の章を外に出したもので、やり方の紹介そのものではないので入れない。
+- **どのページか**：今は Love駆動開発（`love-driven-dev.html`・`-en.html`）と、心の現状分析手法（解説 `psyche-asis.html`・`-en.html` と、まとめ `psyche-asis-summary.html`）と、AI 協働のやり方の記事（AI協働の進め方 `ai-collab.html`・`-en.html`〔2026-12-14〕・AI 壁打ちを調査に使う `ai-kabeuchi.html`・`-en.html`・AI 壁打ちで自己分析 `ai-kabeuchi-self.html`・`-en.html`〔2026-12-14〕）と、何をつくるかと、何を観るか（`psyche-effectuation.html`）。概念ページ（語を定義するページ・`concept-pages.md`）とは別の種類で、一つのページを両方に入れない。Love駆動開発を分けたページ（`ldd-*.html`）は、題材の章を外に出したもので、やり方の紹介そのものではないので入れない。
 - **目印**：雛形の `<head>`（viewport の次）に `<meta name="pd-page-kind" content="pjdhiro-method">`、`<body>` に `data-page-kind="pjdhiro-method"` を置く。雛形に書き、生成物には手で書かない。種類に入れるときは二つと、下の正本の行を足す。外すときは三つとも外す。
 - **畳みは必ず置く**：目印のあるページは、概要のすぐ後、本文が始まる前に、閉じた畳み「LLM への申し送り事項」（英語は「Notes handed over to LLMs」。`details#llm-handover`）を一つ持つ。申し送りが無いときも畳みは置き、中に「無し」（英語は「None」）と書く。目印と正本の片方だけ・置く所が無いときは、`build-reader-lp.py` が止める。
 - **人にも見せる**：LLM への配慮は隠さず、人にも見える畳みにする。人の読む流れは、閉じた畳みで妨げない。

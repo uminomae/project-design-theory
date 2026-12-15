@@ -61,4 +61,4 @@
 - 図や表に読み方・解説（列の意味・印の意味・どこまで確かめたか）が要るときは、本文の節や段に書かない。図表の題の近く（表なら、その列の見出しの隣）に丸囲みの i の印を置き、押すと小窓で開く（pjdhiro 2026-12-15）。読み方の節は長く退屈になり、本文の答えより先に読ませてしまうため。
 - 形：説明の本体は `<details id="…" data-peek hidden><summary>題</summary>…</details>` に書き、印は `<a class="info-i" href="#…" aria-label="…について"></a>`（文字は CSS で描く。表の data-label に混ざらない）。小窓は `reader-peek.js`、印の見た目は `reader-flow.css` の `.info-i`。雛形に `reader-peek.js` が無ければ足す。
 - 同じ列の表が何枚あっても、説明の本体は一つにし、どの表の印からも同じ小窓を開く。
-- 見本：何をつくるかと、何を観るか（`pd/reader/psyche-effectuation.html`）の表の四つの列。
+- 見本：エフェクチュエーションを実際にやるときの、細かな知識（`pd/reader/psyche-effectuation.html`）の表の四つの列。
