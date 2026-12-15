@@ -10,6 +10,14 @@
 <p>三つは、pjdhiro が、なるべく相関の少ない、遠く離れたものを選びました。あいだは読む人の類推に任せ、そこを埋める見方は、ガイド「<a href="interpersonal-skills.html">人間関係のスキル</a>」からたどれます。<!--出どころ:付箋 i20261212033931rgz--></p>
 </div>
 
+SWOT や PESTEL のような、プロジェクトの現状分析のフレームワークを探していた方には、別の案内のページがあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="situation-analysis.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの現状を、どう分析するか — 現状分析の手法の案内</span><span class="reader-linkcard__sub">PESTEL・ファイブフォース・7S・As-Is・SWOT・BCG と心の現状分析手法を、見る所ごとに並べる（工事中）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis.html</span></span>
+</a>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 このページは、pjdhiro の五つの見方を、一章に一つずつ見ていきます。初期化する（止観）から始め、溶け込む、照らし合わせる、要因に分ける、モデル化する、と続けます。そのあと、pjdhiro の狙いと、使うときの注意を置きます。終わりに、分析のあとの対処に役立つページを並べます。
