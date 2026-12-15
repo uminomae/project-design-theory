@@ -8,6 +8,8 @@
 
 <p class="reader-summary__title">概要</p>
 
+<a id="nr-parent"></a>このページは、概念ページ「[時間とは](time.html)」の、時間の向きを見る読み物です。
+
 始まりは、このサイトを作っている pjdhiro が、[起業家の漸化式と、ジュリア集合](julia-potential.html)の木の図を見ていたときの問いでした。
 
 <strong>pjdhiro の問い：</strong>未来は待っているのか、作るのか。過去は私のものか。未来が向こうからやってくるのか、過去が向こうへ伸びていくのか。
