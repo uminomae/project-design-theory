@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「代数学の基本定理」のページです（工事中）。目次「複素平面で考える」（reader/complex-plane.html）の表の 2 にあたる独立ページ。芯は二つ：x² + 1 = 0 は数直線の上に答えが無く、平面では 0 の真上と真下（i と −i）に二つの答えを持つこと。zⁿ = 1 の答えは、半径 1 の円を n 等分する点で、距離 1 の数は掛けても伸び縮みせず回るだけなので、n 回で何周かして 1 に戻ること。その間に、n 次方程式は複素数の中に重なりも数えて n 個の答えを持ち、係数が複素数でも平面の外の数は要らない（代数学の基本定理）ことを、表と一段で置く。証明は本文に置かず、考え方（大きな円の上で値が 0 のまわりを n 周する輪を、一点まで縮める）だけを畳みに置いた。説明は微積分を使わず中学の数学で読める言葉で書き、pjdhiro が複素平面の何に惹かれているのかは決めずに置く。図は二つ（src/reader-microworlds.js の fta-square-plus-one・fta-roots-of-unity）。
+この文書は「代数学の基本定理とは」のページです（工事中）。目次「複素平面とは」（reader/complex-plane.html）の表の 2 にあたる独立ページ。芯は二つ：x² + 1 = 0 は数直線の上に答えが無く、平面では 0 の真上と真下（i と −i）に二つの答えを持つこと。zⁿ = 1 の答えは、半径 1 の円を n 等分する点で、距離 1 の数は掛けても伸び縮みせず回るだけなので、n 回で何周かして 1 に戻ること。その間に、n 次方程式は複素数の中に重なりも数えて n 個の答えを持ち、係数が複素数でも平面の外の数は要らない（代数学の基本定理）ことを、表と一段で置く。証明は本文に置かず、考え方（大きな円の上で値が 0 のまわりを n 周する輪を、一点まで縮める）だけを畳みに置いた。説明は微積分を使わず中学の数学で読める言葉で書き、pjdhiro が複素平面の何に惹かれているのかは決めずに置く。図は二つ（src/reader-microworlds.js の fta-square-plus-one・fta-roots-of-unity）。
   数学の説明は教科書にある事実の要約で、Claude が書いた。人の意識や駆動源への当てはめは、このページには書かず、ページ「代数学の基本定理から、構造の類似を考える」（reader/fundamental-theorem-of-algebra-analogy.html）を一文で指すだけ。
   pjdhiro 本人の言葉は「pjdhiro の見方：」で引用。
   文責は Claude。
@@ -34,18 +34,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-page-kind" content="concept">
-    <title>代数学の基本定理 | Project Design</title>
+    <title>代数学の基本定理とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="x² + 1 = 0 は数直線の上に答えが無く、平面まで広げると 0 の真上と真下の i と −i が答えになる。n 次方程式は、複素数の平面まで広げると、重なりも数えてちょうど n 個の答えを持ち、平面より外の数は要らない（代数学の基本定理）。zⁿ = 1 の答えは、半径 1 の円を n 等分する点で、回って 1 に戻る。微積分を使わず、中学の数学で読める言葉で説明する（工事中）。">
-    <meta property="og:title" content="代数学の基本定理">
+    <meta property="og:title" content="代数学の基本定理とは">
     <meta property="og:description" content="x² + 1 = 0 は数直線の上に答えが無く、平面まで広げると 0 の真上と真下の i と −i が答えになる。n 次方程式は、複素数の平面まで広げると、重なりも数えてちょうど n 個の答えを持ち、平面より外の数は要らない（代数学の基本定理）。zⁿ = 1 の答えは、半径 1 の円を n 等分する点で、回って 1 に戻る。微積分を使わず、中学の数学で読める言葉で説明する（工事中）。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="代数学の基本定理">
+    <meta name="twitter:title" content="代数学の基本定理とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-25">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -61,7 +61,7 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "代数学の基本定理",
+          "headline": "代数学の基本定理とは",
           "description": "x² + 1 = 0 は数直線の上に答えが無く、平面まで広げると 0 の真上と真下の i と −i が答えになる。n 次方程式は、複素数の平面まで広げると、重なりも数えてちょうど n 個の答えを持ち、平面より外の数は要らない（代数学の基本定理）。zⁿ = 1 の答えは、半径 1 の円を n 等分する点で、回って 1 に戻る。微積分を使わず、中学の数学で読める言葉で説明する（工事中）。",
           "keywords": "代数学の基本定理, 複素数, 複素平面, 方程式, 次数, 虚数, 1 の累乗根, 円の等分, 数直線, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html",
@@ -87,7 +87,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「代数学の基本定理」のページです（工事中）。x² + 1 = 0 は数直線の上に答えが無く、平面まで広げると 0 の真上と真下の i と −i が答えになる。n 次方程式は、複素数の平面まで広げると、重なりも数えてちょうど n 個の答えを持ち、平面より外の数は要らない（代数学の基本定理）。zⁿ = 1 の答えは、半径 1 の円を n 等分する点で、回って 1 に戻る。微積分を使わず、中学の数学で読める言葉で説明する。目次「複素平面で考える」の独立ページの一つ。</p>
+        <p>これは「代数学の基本定理とは」のページです（工事中）。x² + 1 = 0 は数直線の上に答えが無く、平面まで広げると 0 の真上と真下の i と −i が答えになる。n 次方程式は、複素数の平面まで広げると、重なりも数えてちょうど n 個の答えを持ち、平面より外の数は要らない（代数学の基本定理）。zⁿ = 1 の答えは、半径 1 の円を n 等分する点で、回って 1 に戻る。微積分を使わず、中学の数学で読める言葉で説明する。目次「複素平面とは」の独立ページの一つ。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -99,7 +99,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/fundamental-theorem-of-algebra/READER-fundamental-theorem-of-algebra.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>代数学の基本定理</h1>
+                <h1>代数学の基本定理とは</h1>
                 <p class="reader-subtitle">n 次の方程式は、平面に n 個の答えを持つ</p>
             </header>
             <article class="reader-article prose-block">
@@ -107,8 +107,8 @@
             </article>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
-                <a href="complex-plane.html">複素平面で考える（目次）</a> ・
-                <a href="rotation-multiplication.html">回転の掛け算</a> ・
+                <a href="complex-plane.html">複素平面とは（目次）</a> ・
+                <a href="rotation-multiplication.html">回転の掛け算とは</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

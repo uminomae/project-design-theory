@@ -255,7 +255,7 @@ Just as everyday "liking" divides into kinds, the words that have been translate
 
 Moreover, Love in the sources has not been written only as a feeling directed at people. What it is written as is not one thing: a movement of the mind, a mind or practice to be cultivated, a desire seeking what is lacking, a relationship, a principle or force that moves the world, God itself. What it is directed at also differs from source to source: from one particular person to all living beings and God. Some sources also explained the makeup of the world by love. Nor has it been written only as something good; it has also been written as the root of suffering and the seed of deeds deserving punishment. Modern dictionaries, too, line up affection for family, romantic love, religious uses and more under one word, which shows that the single word Love has been applied to a very broad range.
 
-Who called what Love, and when, is gathered in detail, from the full text of the sources, on the separate page "[How has Love been spoken of?](love-history.html)" (in Japanese; under construction), in the order of the Buddhist stream, the stream of Western philosophy, and modern dictionaries, psychology and neuroscience. pjdhiro thinks that what is closest, for now, to what pjdhiro wants to call Love is what is in Peirce's "[evolution by creative love](peirce-love-abduction.html)" (in Japanese).
+Who called what Love, and when, is gathered in detail, from the full text of the sources, on the separate page "[What is Love?](love-history.html)" (in Japanese; under construction), in the order of the Buddhist stream, the stream of Western philosophy, and modern dictionaries, psychology and neuroscience. pjdhiro thinks that what is closest, for now, to what pjdhiro wants to call Love is what is in Peirce's "[evolution by creative love](peirce-love-abduction.html)" (in Japanese).
 
 <details><summary>More — words, ways of writing, objects, good and bad, dictionaries</summary>
 
@@ -1570,7 +1570,7 @@ By what logic the signal of trust wells up is not yet known. About what people c
 
 <strong>pjdhiro's estimate (translated by Claude):</strong> Maybe part of it is evaluating by similarity to the experience of reassurance. From when we were fetuses. When I do metacognition I feel that kind of stability. When only the one who observes remains, I feel something like a connection with others somewhere. Like a wormhole. Maybe the gap from that sense is used as the measure of a sense of something being off, or of good and bad. Beauty, goodness and so on.
 
-A wormhole is something considered in physics as a bridge connecting two distant places (for the physics, see "[A bridge that is connected but cannot be crossed](einstein-rosen-bridge.html)" (in Japanese); it was set beside pjdhiro's image in [chapter 4](gravity-love.html#gl-manager) of the sister reader "Isn't Love like gravity?", in Japanese).
+A wormhole is something considered in physics as a bridge connecting two distant places (for the physics, see "[What is the Einstein–Rosen bridge?](einstein-rosen-bridge.html)" (in Japanese); it was set beside pjdhiro's image in [chapter 4](gravity-love.html#gl-manager) of the sister reader "Isn't Love like gravity?", in Japanese).
 
 </details>
 
@@ -2878,7 +2878,7 @@ How this year was traveled is laid out in another reader, "[A year of making the
 - [What are developmental stages?](developmental-stages.html) (in Japanese): the stages of adult development, and what looks threatening at each stage and how one protects oneself.
 - [What is anshin?](anshin.html) (in Japanese): follows the word *anshin* (reassurance) in the order of its history.
 - [Peirce's creative love, and abduction](peirce-love-abduction.html) (in Japanese): looks at the main points of Peirce's "evolutionary love" and abduction, and places pjdhiro's view that what I want to call Love resembles Peirce's agapism.
-- [How has Love been spoken of?](love-history.html) (in Japanese): lines up who called what Love, and when, from the full text of the original sources.
+- [What is Love?](love-history.html) (in Japanese): lines up who called what Love, and when, from the full text of the original sources.
 - [What is intrinsic motivation?](intrinsic-motivation.html) (in Japanese): looks again at intrinsic motivation (self-determination theory) from the image of the person the theory depicts.
 - [A year of making the app called me readable](love-trajectory.html) (in Japanese): follows pjdhiro's year until what I want to call Love-Driven Development came into being.
 

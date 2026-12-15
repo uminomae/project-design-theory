@@ -49,7 +49,7 @@
 
 パースは 1878 年の論文で、推論を、分析的な演繹と、総合的な推論とに分け、総合的な推論を帰納と仮説に分けました。1883 年の論文でも、確からしさの推論を、演繹と、知識を広げる推論とに分け、広げる推論を帰納と仮説に分けています。三つの形の豆の袋の例と、1908 年に三つを探究の三つの段階として並べ直したことは、「[パースの創造的な愛と、アブダクション](peirce-love-abduction.html#pa-three)」の章「三つの推論」にあります。
 
-いまの数え方も一つではありません。『インターネット哲学百科事典』の項目は、演繹と帰納の二つの区別が、多くの入門の教科書で当たり前のように示されている、と書き、二つしかないとする見方には批判もあることを紹介しています。『スタンフォード哲学百科事典』の項目「アブダクション」は、アブダクションはふつう、演繹・帰納と並ぶ三つの主な推論の一つと考えられている、と書きます。心理学で頭の能力を測る研究の整理（CHC）は、新しい問題を解く力（流動性知能）の下に、帰納や一般的な系列推論など、測れる推論の能力を五つ並べています。そこに、仮説を思いつく力や類推の名の付いた能力はありません。詳しくは「[知能は、どう分けられてきたか](intelligence-structure.html#ca-chc)」にあります。
+いまの数え方も一つではありません。『インターネット哲学百科事典』の項目は、演繹と帰納の二つの区別が、多くの入門の教科書で当たり前のように示されている、と書き、二つしかないとする見方には批判もあることを紹介しています。『スタンフォード哲学百科事典』の項目「アブダクション」は、アブダクションはふつう、演繹・帰納と並ぶ三つの主な推論の一つと考えられている、と書きます。心理学で頭の能力を測る研究の整理（CHC）は、新しい問題を解く力（流動性知能）の下に、帰納や一般的な系列推論など、測れる推論の能力を五つ並べています。そこに、仮説を思いつく力や類推の名の付いた能力はありません。詳しくは「[知能とは](intelligence-structure.html#ca-chc)」にあります。
 
 並べてみると、数が分かれるのは、何を単位に数えるかが違うからのように見えます（このページの読み）。結論が必ず出るかで切ると、二つになります。広げる推論を、何を引くかでさらに切ると、パースの三つになります。間に立つ判断が要るかと、必然を与えるかで切ると、カントの形になります。知能検査の因子分析の研究を踏まえた分類で切ると、心理測定の狭い能力になります。類推は、どの単位で数えるかによって、帰納の一種にも、独立の一つにも、三つの組み合わせにもなってきました。
 
@@ -153,7 +153,7 @@
 
 パースは 1883 年の論文で、類推では、引く集まりが小さく、同じ事例を二度引かない、と書き、その推測の仕方を、帰納と仮説のあとに演繹が続く組み立てとして読み解きました。地球・火星・木星・土星が自転しているので、ほかの惑星も自転しているだろう、と推測する例で、手元の四つから、大きな惑星という種類のものはみな自転すると推測し（帰納）、残りの惑星はその種類の性質をいくつも持つので同じ種類に入ると推測し（仮説）、だから残りも自転すると引く（演繹）、という組み立てです。
 
-三つの形の分け方で類推に独立の席が無いのは、類推が、どの形にも入り込んでいるからかもしれません。アリストテレスでは帰納の隣か帰納の一つとして、カントでは帰納と並ぶ一つとして、ヒュームでは経験から推し量る推論の下に、パースでは三つの形の組み合わせとして現れます。三つの形のどれにも収まりきらず、どれからも切り離せない働きとして、このページは類推を置いておきます（このページの読み）。ミルが紹介した「関係の類似」は、pjdhiro の言う構造の類似に近いのかもしれません。離れたものの構造を重ねる働きが、心理学や認知科学でどう研究されてきたかは、独立ページ「[類推と、構造の類似を見抜く力](analogy.html)」で見ます。
+三つの形の分け方で類推に独立の席が無いのは、類推が、どの形にも入り込んでいるからかもしれません。アリストテレスでは帰納の隣か帰納の一つとして、カントでは帰納と並ぶ一つとして、ヒュームでは経験から推し量る推論の下に、パースでは三つの形の組み合わせとして現れます。三つの形のどれにも収まりきらず、どれからも切り離せない働きとして、このページは類推を置いておきます（このページの読み）。ミルが紹介した「関係の類似」は、pjdhiro の言う構造の類似に近いのかもしれません。離れたものの構造を重ねる働きが、心理学や認知科学でどう研究されてきたかは、独立ページ「[類推とは](analogy.html)」で見ます。
 
 <details><summary>詳しく — 原文の鍵の文</summary>
 
@@ -176,7 +176,7 @@
 
 このページの定め方では、知識を広げる側の形は、どれも「似ている」ことを当てにします。形が互いの中に見つかるのも、そのためかもしれません（このページの読み）。どの形も、それだけでは知識を確かなものにしきれません。
 
-「考える」という語が何を指してきたかは「[思考とは](thinking.html)」に、頭の能力がどう分けられ、測られてきたかは「[頭脳の能力とされてきたもの](cognitive-abilities.html)」にあります。新しい考えを生み、確かめ、よくしていく力の全体は「[創造的思考とは](creative-thinking.html)」にあります。推論の形の一つとしての類推は、「[類推と、構造の類似を見抜く力](analogy.html)」で見ています。
+「考える」という語が何を指してきたかは「[思考とは](thinking.html)」に、頭の能力がどう分けられ、測られてきたかは「[頭脳の能力とされてきたもの](cognitive-abilities.html)」にあります。新しい考えを生み、確かめ、よくしていく力の全体は「[創造的思考とは](creative-thinking.html)」にあります。推論の形の一つとしての類推は、「[類推とは](analogy.html)」で見ています。
 
 <!--PART:巻末|原典と、このページの作り方-->
 
@@ -195,7 +195,7 @@
 
 <details><summary>出典</summary>
 
-出典：Aristotle, *Prior Analytics*, trans. A. J. Jenkinson（[The Internet Classics Archive・全文](http://classics.mit.edu/Aristotle/prior.mb.txt)で本文照合済（訳）。I.1・II.23–27）。Aristotle, *Topics*, trans. W. A. Pickard-Cambridge（[全文](http://classics.mit.edu/Aristotle/topics.mb.txt)で本文照合済（訳）。I.12）。Aristotle, *Rhetoric*, trans. W. Rhys Roberts（[全文](http://classics.mit.edu/Aristotle/rhetoric.mb.txt)で本文照合済（訳）。I.2）。Kant, I. (1800) *Logik. Ein Handbuch zu Vorlesungen*, hrsg. G. B. Jäsche（Akademie-Ausgabe Bd. IX。[Kant im Korpus](https://korpora.org/kant/aa09/114.html) で本文照合済。§§41–44 pp.114–115・§§81–84 pp.131–133）。Hume, D. (1748) *An Enquiry Concerning Human Understanding*（Chicago: Open Court, 1907。[Internet Archive `cu31924014603967`](https://archive.org/details/cu31924014603967)・Cornell 大学図書館の走査で本文照合済。§IV Part II p.37・§IX p.108）。Mill, J. S. (1843) *A System of Logic, Ratiocinative and Inductive*（8th ed., New York: Harper & Brothers, 1874。[Internet Archive `systemoflogicrat01mill`](https://archive.org/details/systemoflogicrat01mill)・米国議会図書館の走査で本文照合済。Book II ch.III pp.140–146・Book III ch.XX §§1–3 pp.393–397）。Peirce, C. S. (1878) "Deduction, Induction, and Hypothesis", *Popular Science Monthly* 13, pp.470–482（[Wikisource](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_13/August_1878/Illustrations_of_the_Logic_of_Science_VI) で本文照合済）。Peirce, C. S. (1883) "A Theory of Probable Inference", in *Studies in Logic by Members of the Johns Hopkins University*, Boston: Little, Brown, pp.126–181（[Internet Archive `studiesinlogic00peiruoft`](https://archive.org/details/studiesinlogic00peiruoft)・Toronto 大学の走査で本文照合済。pp.143・158–160）。Shanahan, T. "Deductive and Inductive Arguments", *Internet Encyclopedia of Philosophy*（[iep.utm.edu](https://iep.utm.edu/deductive-inductive-arguments/) で本文照合済）。Douven, I. (2011, substantive revision 2025) "Abduction", *Stanford Encyclopedia of Philosophy*（[plato.stanford.edu](https://plato.stanford.edu/entries/abduction/) で本文照合済。§1）。CHC の整理は「[知能は、どう分けられてきたか](intelligence-structure.html)」の出典（McGrew 2009）による。
+出典：Aristotle, *Prior Analytics*, trans. A. J. Jenkinson（[The Internet Classics Archive・全文](http://classics.mit.edu/Aristotle/prior.mb.txt)で本文照合済（訳）。I.1・II.23–27）。Aristotle, *Topics*, trans. W. A. Pickard-Cambridge（[全文](http://classics.mit.edu/Aristotle/topics.mb.txt)で本文照合済（訳）。I.12）。Aristotle, *Rhetoric*, trans. W. Rhys Roberts（[全文](http://classics.mit.edu/Aristotle/rhetoric.mb.txt)で本文照合済（訳）。I.2）。Kant, I. (1800) *Logik. Ein Handbuch zu Vorlesungen*, hrsg. G. B. Jäsche（Akademie-Ausgabe Bd. IX。[Kant im Korpus](https://korpora.org/kant/aa09/114.html) で本文照合済。§§41–44 pp.114–115・§§81–84 pp.131–133）。Hume, D. (1748) *An Enquiry Concerning Human Understanding*（Chicago: Open Court, 1907。[Internet Archive `cu31924014603967`](https://archive.org/details/cu31924014603967)・Cornell 大学図書館の走査で本文照合済。§IV Part II p.37・§IX p.108）。Mill, J. S. (1843) *A System of Logic, Ratiocinative and Inductive*（8th ed., New York: Harper & Brothers, 1874。[Internet Archive `systemoflogicrat01mill`](https://archive.org/details/systemoflogicrat01mill)・米国議会図書館の走査で本文照合済。Book II ch.III pp.140–146・Book III ch.XX §§1–3 pp.393–397）。Peirce, C. S. (1878) "Deduction, Induction, and Hypothesis", *Popular Science Monthly* 13, pp.470–482（[Wikisource](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_13/August_1878/Illustrations_of_the_Logic_of_Science_VI) で本文照合済）。Peirce, C. S. (1883) "A Theory of Probable Inference", in *Studies in Logic by Members of the Johns Hopkins University*, Boston: Little, Brown, pp.126–181（[Internet Archive `studiesinlogic00peiruoft`](https://archive.org/details/studiesinlogic00peiruoft)・Toronto 大学の走査で本文照合済。pp.143・158–160）。Shanahan, T. "Deductive and Inductive Arguments", *Internet Encyclopedia of Philosophy*（[iep.utm.edu](https://iep.utm.edu/deductive-inductive-arguments/) で本文照合済）。Douven, I. (2011, substantive revision 2025) "Abduction", *Stanford Encyclopedia of Philosophy*（[plato.stanford.edu](https://plato.stanford.edu/entries/abduction/) で本文照合済。§1）。CHC の整理は「[知能とは](intelligence-structure.html)」の出典（McGrew 2009）による。
 
 </details>
 

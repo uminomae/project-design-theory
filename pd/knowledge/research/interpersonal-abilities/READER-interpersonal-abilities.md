@@ -1,4 +1,4 @@
-# 人と関わる力
+# 人と関わる力とは
 
 <p class="reader-summary__title">概要</p>
 

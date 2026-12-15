@@ -11,7 +11,7 @@
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「オイラーの式」のページです（工事中）。目次「複素平面で考える」（reader/complex-plane.html）の表の 1 にあたる独立ページ。芯は三つ：数直線の上で同じ数を掛け続けると大きさが変わるか裏返るだけだが、平面では 0 からの距離が 1 の数は掛け続けても大きくならずに同じ角度ずつ回り続けること。円の上を回る点の影の長さ（cos θ・sin θ）が波を描くこと。e^{iθ} = cos θ + i sin θ は、半径 1 の円の上を 1 から道のり θ だけ回った点を指数の形で書いたもので、θ = π で e^{iπ} + 1 = 0 になり、e・π・i・1・0 が一度ずつ出ること。指数は「同じ数を何回掛けるか」、cos と sin は「円の上の点の影の長さ」から入り、指数の決まり（掛けると指数が足される）と回る数の掛け算（掛けると角度が足される）が同じ形であることを本文に置く。e の決め方（1 + x/n を n 回掛ける）と、e のときだけ回る角度が道のりと合うことは、結果と図を本文に、導き方を畳みに置いた。説明は微積分を使わず中学の数学で読める言葉で書き、pjdhiro が複素平面の何に惹かれているのかは決めずに置く。図は三つ（src/reader-microworlds.js の euler-repeat・euler-shadow・euler-compound）。
+この文書は「オイラーの式とは」のページです（工事中）。目次「複素平面とは」（reader/complex-plane.html）の表の 1 にあたる独立ページ。芯は三つ：数直線の上で同じ数を掛け続けると大きさが変わるか裏返るだけだが、平面では 0 からの距離が 1 の数は掛け続けても大きくならずに同じ角度ずつ回り続けること。円の上を回る点の影の長さ（cos θ・sin θ）が波を描くこと。e^{iθ} = cos θ + i sin θ は、半径 1 の円の上を 1 から道のり θ だけ回った点を指数の形で書いたもので、θ = π で e^{iπ} + 1 = 0 になり、e・π・i・1・0 が一度ずつ出ること。指数は「同じ数を何回掛けるか」、cos と sin は「円の上の点の影の長さ」から入り、指数の決まり（掛けると指数が足される）と回る数の掛け算（掛けると角度が足される）が同じ形であることを本文に置く。e の決め方（1 + x/n を n 回掛ける）と、e のときだけ回る角度が道のりと合うことは、結果と図を本文に、導き方を畳みに置いた。説明は微積分を使わず中学の数学で読める言葉で書き、pjdhiro が複素平面の何に惹かれているのかは決めずに置く。図は三つ（src/reader-microworlds.js の euler-repeat・euler-shadow・euler-compound）。
   数学の説明は教科書にある事実の要約で、Claude が書いた。人の意識への当てはめは、このページには書かず、探索の記録 pd/knowledge/research/julia-potential/EXPLORE-formulas-consciousness-20261125.md の節「i を掛けること（90 度の回転）と、i² = −1」と「指数関数と対数関数（オイラーの式・対数らせん・log の多価）」を一文で指すだけ。
   pjdhiro 本人の言葉は「pjdhiro の見方：」で引用。
   文責は Claude。
@@ -34,21 +34,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-page-kind" content="concept">
-    <title>オイラーの式 | Project Design</title>
+    <title>オイラーの式とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/euler-formula.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="robots" content="noindex">
     <meta name="description" content="数直線の上で同じ数を掛け続けると、大きさが変わるか裏返るだけだが、平面では 0 からの距離が 1 の数を掛け続けると、大きくならずに同じ角度ずつ回り続ける。円の上を回る点の影（cos θ と sin θ）は波を描く。オイラーの式 e^{iθ} = cos θ + i sin θ は、半径 1 の円の上を道のり θ だけ回った点を指数の形で書いたもので、θ = π で e^{iπ} + 1 = 0 になり、e・π・i・1・0 が一度ずつ出る。微積分を使わず、中学の数学で読める言葉で説明する（工事中）。">
-    <meta property="og:title" content="オイラーの式">
+    <meta property="og:title" content="オイラーの式とは">
     <meta property="og:description" content="数直線の上で同じ数を掛け続けると、大きさが変わるか裏返るだけだが、平面では 0 からの距離が 1 の数を掛け続けると、大きくならずに同じ角度ずつ回り続ける。円の上を回る点の影（cos θ と sin θ）は波を描く。オイラーの式 e^{iθ} = cos θ + i sin θ は、半径 1 の円の上を道のり θ だけ回った点を指数の形で書いたもので、θ = π で e^{iπ} + 1 = 0 になり、e・π・i・1・0 が一度ずつ出る。微積分を使わず、中学の数学で読める言葉で説明する（工事中）。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/euler-formula.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="オイラーの式">
+    <meta name="twitter:title" content="オイラーの式とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-25">
-    <meta property="article:modified_time" content="2026-12-02">
+    <meta property="article:modified_time" content="2026-12-16">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -61,14 +61,14 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "オイラーの式",
+          "headline": "オイラーの式とは",
           "description": "数直線の上で同じ数を掛け続けると、大きさが変わるか裏返るだけだが、平面では 0 からの距離が 1 の数を掛け続けると、大きくならずに同じ角度ずつ回り続ける。円の上を回る点の影（cos θ と sin θ）は波を描く。オイラーの式 e^{iθ} = cos θ + i sin θ は、半径 1 の円の上を道のり θ だけ回った点を指数の形で書いたもので、θ = π で e^{iπ} + 1 = 0 になり、e・π・i・1・0 が一度ずつ出る。微積分を使わず、中学の数学で読める言葉で説明する（工事中）。",
           "keywords": "オイラーの式, オイラーの等式, 複素数, 複素平面, 指数, 三角関数, cos, sin, 波, 回転, 単位円, 数直線, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-25",
-          "dateModified": "2026-12-02",
+          "dateModified": "2026-12-16",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "オイラーの式"}, {"@type": "Thing", "name": "複素数"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -87,19 +87,19 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「オイラーの式」のページです（工事中）。数直線の上で同じ数を掛け続けると、大きさが変わるか裏返るだけだが、平面では 0 からの距離が 1 の数を掛け続けると、大きくならずに同じ角度ずつ回り続ける。円の上を回る点の影（cos θ と sin θ）は波を描く。オイラーの式 e^{iθ} = cos θ + i sin θ は、半径 1 の円の上を道のり θ だけ回った点を指数の形で書いたもので、θ = π で e^{iπ} + 1 = 0 になり、e・π・i・1・0 が一度ずつ出る。微積分を使わず、中学の数学で読める言葉で説明する。目次「複素平面で考える」の独立ページの一つ。</p>
+        <p>これは「オイラーの式とは」のページです（工事中）。数直線の上で同じ数を掛け続けると、大きさが変わるか裏返るだけだが、平面では 0 からの距離が 1 の数を掛け続けると、大きくならずに同じ角度ずつ回り続ける。円の上を回る点の影（cos θ と sin θ）は波を描く。オイラーの式 e^{iθ} = cos θ + i sin θ は、半径 1 の円の上を道のり θ だけ回った点を指数の形で書いたもので、θ = π で e^{iπ} + 1 = 0 になり、e・π・i・1・0 が一度ずつ出る。微積分を使わず、中学の数学で読める言葉で説明する。目次「複素平面とは」の独立ページの一つ。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-02<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-16<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-02・<a href="https://github.com/uminomae/project-design-theory/blob/2361ba5afb82ee17688acdd35d8fe2501c215d55/pd/knowledge/research/euler-formula/READER-euler-formula.md">ver. 1.012</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/euler-formula/READER-euler-formula.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>オイラーの式 <span class="reader-version" data-reader-version="1.021" title="版。直すたびに 0.001 上がります">ver. 1.021</span></h1>
+                <h1>オイラーの式とは <span class="reader-version" data-reader-version="1.022" title="版。直すたびに 0.001 上がります">ver. 1.022</span></h1>
                 <p class="reader-subtitle">掛け続けると回る数と、その影がつくる波</p>
             </header>
             <article class="reader-article prose-block">
@@ -122,7 +122,7 @@
 
 <p><a id="eu-turn"></a>2³ は、2 を 3 回掛けた数で、2 × 2 × 2 = 8 です。右上の小さな数（指数）は、同じ数を何回掛けるかを表します。</p>
 <p>数直線の上で、1 に同じ数を掛け続けてみます。2 を掛け続けると、1、2、4、8 と大きくなっていきます。0.5 を掛け続けると、1、0.5、0.25 と 0 に近づいていきます。−1 を掛け続けると、1、−1、1、−1 と、0 をはさんで右と左を行き来します。数直線の上でできるのは、大きさを変えることと、向きを裏返すことだけです。</p>
-<p>数を平面まで広げると、掛け算は「伸ばして、回す」ことになります。0 からの距離が 2 の数を掛けると、距離が 2 倍に伸び、その数の角度だけ回ります。0 からの距離が 1 の数を掛けると、伸びも縮みもせずに、回るだけです。i を掛けると 90 度回ることは、読み物「<a href="rotation-multiplication.html">回転の掛け算</a>」で、数直線から一歩ずつ説明しています。</p>
+<p>数を平面まで広げると、掛け算は「伸ばして、回す」ことになります。0 からの距離が 2 の数を掛けると、距離が 2 倍に伸び、その数の角度だけ回ります。0 からの距離が 1 の数を掛けると、伸びも縮みもせずに、回るだけです。i を掛けると 90 度回ることは、読み物「<a href="rotation-multiplication.html">回転の掛け算とは</a>」で、数直線から一歩ずつ説明しています。</p>
 <p>0 からの距離が 1 で、角度が 30 度の数を、1 に掛け続けてみます。点は、半径 1 の円の上を 30 度ずつ回ります。12 回掛けると、合わせて 360 度回って、1 に戻ります。何回掛けても、点は円の外へも内へも出ません。同じ数を掛け続けても大きくならずに回り続けることは、数直線の上では起きません。</p>
 <p>下の図では、平面をクリックして掛ける数を決め、1 に何回も掛けていけます。</p>
 <div class="microworld glow-card" data-microworld="euler-repeat" role="group" aria-label="対話：同じ数を、1 に掛け続ける">
@@ -216,18 +216,18 @@
 </div></details><details class="sec" id="このあとに読むもの" open><summary><h2 class="sec-h2">このあとに読むもの</h2></summary><div class="secbody">
 
 
-<p><a id="eu-more"></a>独立ページ「<a href="fundamental-theorem-of-algebra.html">代数学の基本定理</a>」で見た、z<sup>n</sup> = 1 の答え（円を n 等分する点）は、オイラーの式で e<sup>2πik/n</sup>（k = 0、1、…、n − 1）と書けます。</p>
+<p><a id="eu-more"></a>独立ページ「<a href="fundamental-theorem-of-algebra.html">代数学の基本定理とは</a>」で見た、z<sup>n</sup> = 1 の答え（円を n 等分する点）は、オイラーの式で e<sup>2πik/n</sup>（k = 0、1、…、n − 1）と書けます。</p>
 <p>禅の円と単位円は似ていないか、という問いから、単位円を基本に並べ直して、オイラーの等式がたたんでいたものを開くページは、「<a href="euler-unfolded.html">オイラーの等式が、たたんだもの</a>」にあります。同じ回転を立体を回す数（四元数）と並べて見える部品（回す軸・半分ずつ両側に分けること・掛ける順番）も、そのページの補足にあります。</p>
 <p>数学者たちがオイラーの等式を美しいと呼んできたことと、数学者が式を見て美しいと感じたときの脳の活動を調べた研究は、読み物「<a href="beauty.html#bt-euler">美とは</a>」の章「数学者が、いちばん美しいと呼んできた式」にあります。</p>
 <p>e<sup>z</sup> を返す関数 exp の説明書（定義・前提・例・使い所・注意・関連）は、「<a href="man.html#man-exp">人類の man</a>」にあります。</p>
-<p>複素数が関わるほかの数学は、目次「<a href="complex-plane.html">複素平面で考える</a>」に並べています。</p>
+<p>複素数が関わるほかの数学は、目次「<a href="complex-plane.html">複素平面とは</a>」に並べています。</p>
 </div></details>
             </article>
-            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-number.html">数と回転を見るページ</a><a class="reader-trail__prev" rel="prev" href="angle-rotation.html">← 前へ：三角関数から複素平面まで、回転を扱うための角度の話だった</a><a class="reader-trail__next" rel="next" href="fundamental-theorem-of-algebra.html">次へ：代数学の基本定理 →</a></p></nav>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-number.html">数と回転を見るページ</a><a class="reader-trail__prev" rel="prev" href="angle-rotation.html">← 前へ：三角関数から複素平面まで、回転を扱うための角度の話だった</a><a class="reader-trail__next" rel="next" href="fundamental-theorem-of-algebra.html">次へ：代数学の基本定理とは →</a></p></nav>
             <footer class="reader-footer">
                 <a href="../index.html">プロジェクトデザイン</a> ・
-                <a href="complex-plane.html">複素平面で考える（目次）</a> ・
-                <a href="rotation-multiplication.html">回転の掛け算</a> ・
+                <a href="complex-plane.html">複素平面とは（目次）</a> ・
+                <a href="rotation-multiplication.html">回転の掛け算とは</a> ・
                 <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
             </footer>
         </div>

@@ -1,6 +1,6 @@
 # 人と関わる力（調べの記録）
 
-独立ページ「人と関わる力」（`pd/reader/interpersonal-abilities.html`・正本 `READER-interpersonal-abilities.md`・2026-11-26・工事中・noindex・#208 の A5）の調べの記録。
+独立ページ「人と関わる力とは」（`pd/reader/interpersonal-abilities.html`・正本 `READER-interpersonal-abilities.md`・2026-11-26・工事中・noindex・#208 の A5）の調べの記録。
 
 ## 答える問い
 

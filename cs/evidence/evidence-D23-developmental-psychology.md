@@ -162,7 +162,7 @@ source_archive: "evidence/archive/pre-rerun-20260407/evidence/evidence-D23-devel
 
 **一次情報**：
 
-- Bowlby, J. (1958). The nature of the child's tie to his mother. *International Journal of Psycho-Analysis* 39(5), 350–373（PubMed の書誌に DOI の記載は無い）。Stony Brook 大学の愛着研究のサイトの組み直しの写し（https://psychology.psy.sunysb.edu/attachment/online/Bowlby_1958_childs%20tie.pdf ）。この repo の Love の歴史の読み物（読み物「Love とは、どう言われてきたか」）が本文照合済にしている。読んだ頁：写しの pp.1–2・p.16・pp.20–21。
+- Bowlby, J. (1958). The nature of the child's tie to his mother. *International Journal of Psycho-Analysis* 39(5), 350–373（PubMed の書誌に DOI の記載は無い）。Stony Brook 大学の愛着研究のサイトの組み直しの写し（https://psychology.psy.sunysb.edu/attachment/online/Bowlby_1958_childs%20tie.pdf ）。この repo の Love の歴史の読み物（読み物「Love とは」）が本文照合済にしている。読んだ頁：写しの pp.1–2・p.16・pp.20–21。
 - Ainsworth, M. D. S. & Bowlby, J. (1991). An ethological approach to personality development. *American Psychologist* 46(4), 333–341. DOI 10.1037/0003-066X.46.4.333。同じサイトの組み直しの写し（https://psychology.psy.sunysb.edu/attachment/online/ainsworth_bowlby_1991.pdf 、12 頁。誌面の頁は無く、写しの頁で控えた）。読んだ頁：写しの p.2・pp.6–9。
 - Bretherton, I. (1992). The origins of attachment theory: John Bowlby and Mary Ainsworth. *Developmental Psychology* 28(5), 759–775. DOI 10.1037/0012-1649.28.5.759。同じサイトの組み直しの写し（https://psychology.psy.sunysb.edu/attachment/online/inge_origins.pdf 、44 頁）。二次資料。読んだ頁：写しの p.1・p.11・pp.19–20・pp.23–24・p.27・p.30。
 - Waters, E., Merrick, S., Treboux, D., Crowell, J. & Albersheim, L. (2000). Attachment security in infancy and early adulthood: A twenty-year longitudinal study. *Child Development* 71(3), 684–689. DOI 10.1111/1467-8624.00176。同じサイトの写し（https://psychology.psy.sunysb.edu/attachment/online/ew_stability.pdf ）。読んだ頁：写しの pp.1–4。

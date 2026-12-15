@@ -1,6 +1,6 @@
 # いろんな引き算
 
-ふつうの引き算は、一本の数直線の上で、二つの数の差をとります。答えは一つの数で、0 なら差は無いと読みます。数学には、ほかの形の引き算もあります。このページでは、一本の数直線の上の引き算では 0 と出る差や、そもそも出てこない差を測る引き算を、九つ見ます。初めの三つは、欠損駆動思考の章に関わる引き算です。数学 III の知識は要りません。虚軸や i が初めての人は、先に「<a href="rotation-multiplication.html">回転の掛け算</a>」を読むと分かりやすくなります。
+ふつうの引き算は、一本の数直線の上で、二つの数の差をとります。答えは一つの数で、0 なら差は無いと読みます。数学には、ほかの形の引き算もあります。このページでは、一本の数直線の上の引き算では 0 と出る差や、そもそも出てこない差を測る引き算を、九つ見ます。初めの三つは、欠損駆動思考の章に関わる引き算です。数学 III の知識は要りません。虚軸や i が初めての人は、先に「<a href="rotation-multiplication.html">回転の掛け算とは</a>」を読むと分かりやすくなります。
 
 ## 二乗した姿の差と、根 — 二つの根が重なる 0
 
@@ -103,7 +103,7 @@ sin(x + π) = −sin x なので、二つを足すと、どの x でも sin x + 
 
 数の掛け算は、順番を変えても答えが同じです。2 × 3 − 3 × 2 = 0 です。
 
-「<a href="rotation-multiplication.html">回転の掛け算</a>」で見たように、立体の回転を計算する四元数では、i × j = k、j × i = −k です。順番を入れ替えて引くと、i × j − j × i = k − (−k) = 2k で、0 になりません。
+「<a href="rotation-multiplication.html">回転の掛け算とは</a>」で見たように、立体の回転を計算する四元数では、i × j = k、j × i = −k です。順番を入れ替えて引くと、i × j − j × i = k − (−k) = 2k で、0 になりません。
 
 二つのものを、順番を入れ替えて掛けたものの差（AB − BA）を、交換子と呼びます。交換子は、順番によってどれだけ違うかを測る引き算です。ふつうの数（実数や複素数）では、いつも 0 です。
 
@@ -124,6 +124,6 @@ sin(x + π) = −sin x なので、二つを足すと、どの x でも sin x + 
 </a>
 <a class="reader-linkcard glow-link" href="rotation-multiplication.html">
 <img class="reader-linkcard__thumb" src="../assets/thumbs/project-design.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">回転の掛け算</span><span class="reader-linkcard__sub">虚軸と i、四元数の掛ける順番を、数直線から順に説明しています。</span><span class="reader-linkcard__url">project-design-theory/reader/rotation-multiplication.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">回転の掛け算とは</span><span class="reader-linkcard__sub">虚軸と i、四元数の掛ける順番を、数直線から順に説明しています。</span><span class="reader-linkcard__url">project-design-theory/reader/rotation-multiplication.html</span></span>
 </a>
 </div>

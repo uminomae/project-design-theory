@@ -1,8 +1,8 @@
-# 複素平面で考える
+# 複素平面とは
 
 <div class="reader-lead glow-card" id="cp-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>複素数が関わる数学の法則を、分野で絞らずに並べた目次です。</p>
-<p>はじめに読むなら、入口に「<a href="euler-unfolded.html">オイラーの等式が、たたんだもの</a>」、おさらいに「<a href="angle-rotation.html">三角関数から複素平面まで、回転を扱うための角度の話だった</a>」と「<a href="rotation-multiplication.html">回転の掛け算</a>」があります。関数の説明書は「<a href="man.html">人類の man</a>」に集めています。</p>
+<p>はじめに読むなら、入口に「<a href="euler-unfolded.html">オイラーの等式が、たたんだもの</a>」、おさらいに「<a href="angle-rotation.html">三角関数から複素平面まで、回転を扱うための角度の話だった</a>」と「<a href="rotation-multiplication.html">回転の掛け算とは</a>」があります。関数の説明書は「<a href="man.html">人類の man</a>」に集めています。</p>
 <p>数直線と直角に交わるもう一本の軸を扱う道具（虚軸・四元数・時間と空間・交流など）を、素朴な言葉と数学の二段で並べた一覧は「<a href="orthogonal-axis-tools.html">直交する軸を扱っている道具たち</a>」にあります。</p>
 </div>
 
@@ -18,8 +18,8 @@
 
 | 考えるページ | もとにする法則 |
 |---|---|
-| <span class="cp-think">[オイラーの等式が、たたんだもの](euler-unfolded.html)</span><span class="cp-think-note">工事中。禅の円と単位円は似ていないか、から、単位円を基本に並べ直して等式がたたんだものを開く</span> | <span class="cp-law"><span class="cp-num">1</span>[オイラーの式](euler-formula.html) `e^{iθ} = cos θ + i sin θ`</span><span class="cp-sub">大きさ 1 の数を掛け続けると、大きさは変わらず、角度だけが進む。それを一つの式で書いたもの</span><span class="cp-sub"><b>働いているもの</b>：回る</span><span class="cp-sub"><b>数直線だと見えないこと</b>：同じ向きに掛け続けても、大きくならずに回り続けること</span> |
-| <span class="cp-think">[代数学の基本定理から、構造の類似を考える](fundamental-theorem-of-algebra-analogy.html)</span><span class="cp-think-note">工事中</span> | <span class="cp-law"><span class="cp-num">2</span>[代数学の基本定理](fundamental-theorem-of-algebra.html)</span><span class="cp-sub">x の 2 乗・3 乗…を含む方程式（n 次方程式）は、複素数まで広げると、必ず n 個の答えを持つ（重なる答えも数える）</span><span class="cp-sub"><b>働いているもの</b>：答えが二つ・いくつかに分かれて、平面に並ぶ</span><span class="cp-sub"><b>数直線だと見えないこと</b>：`x² + 1 = 0` の「答えなし」が、平面では数直線の上と下に一つずつ（`i` と `−i`）</span> |
+| <span class="cp-think">[オイラーの等式が、たたんだもの](euler-unfolded.html)</span><span class="cp-think-note">工事中。禅の円と単位円は似ていないか、から、単位円を基本に並べ直して等式がたたんだものを開く</span> | <span class="cp-law"><span class="cp-num">1</span>[オイラーの式とは](euler-formula.html) `e^{iθ} = cos θ + i sin θ`</span><span class="cp-sub">大きさ 1 の数を掛け続けると、大きさは変わらず、角度だけが進む。それを一つの式で書いたもの</span><span class="cp-sub"><b>働いているもの</b>：回る</span><span class="cp-sub"><b>数直線だと見えないこと</b>：同じ向きに掛け続けても、大きくならずに回り続けること</span> |
+| <span class="cp-think">[代数学の基本定理から、構造の類似を考える](fundamental-theorem-of-algebra-analogy.html)</span><span class="cp-think-note">工事中</span> | <span class="cp-law"><span class="cp-num">2</span>[代数学の基本定理とは](fundamental-theorem-of-algebra.html)</span><span class="cp-sub">x の 2 乗・3 乗…を含む方程式（n 次方程式）は、複素数まで広げると、必ず n 個の答えを持つ（重なる答えも数える）</span><span class="cp-sub"><b>働いているもの</b>：答えが二つ・いくつかに分かれて、平面に並ぶ</span><span class="cp-sub"><b>数直線だと見えないこと</b>：`x² + 1 = 0` の「答えなし」が、平面では数直線の上と下に一つずつ（`i` と `−i`）</span> |
 
 </div>
 

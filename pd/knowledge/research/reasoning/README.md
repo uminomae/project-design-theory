@@ -40,7 +40,7 @@
 | Douven「Abduction」『スタンフォード哲学百科事典』（2011 初出・2025-06-18 改訂） | [plato.stanford.edu](https://plato.stanford.edu/entries/abduction/) | 本文照合済（事典の項目）。§1 | 「Abduction is normally thought of as being one of three major types of inference, the other two being deduction and induction.」帰納とアブダクションは「both are ampliative」、違いは説明への訴え |
 | CHC（McGrew 2009 ほか） | `cognitive-abilities/README.md` の行（本文照合済） | 写さずリンク | Gf の狭い能力 RG・I・RQ・RP・RE。仮説・類推の名の能力は無い |
 
-照らさずに残したもの：Gentner (1983) "Structure-Mapping: A Theoretical Framework for Analogy", *Cognitive Science* 7(2), 155–170, DOI 10.1207/s15516709cog0702_3 は、OpenAlex で OA（bronze）と出たが、置き場が確認画面を返し、Wayback に PDF の写しも無い。未照合（確認画面）。類推を独立の過程として扱う認知科学の側は、M7「類推と、構造の類似を見抜く力」で読める原典を探す。ほかに、ニヤーヤ学派の比定（upamāna）のように、推論と別の知る手立てとして類似を数える伝統もあるが、今回は照らしていない。OpenStax *Introduction to Philosophy* 5.2 は、JavaScript の要る頁で文字を取れず、照らしていない。
+照らさずに残したもの：Gentner (1983) "Structure-Mapping: A Theoretical Framework for Analogy", *Cognitive Science* 7(2), 155–170, DOI 10.1207/s15516709cog0702_3 は、OpenAlex で OA（bronze）と出たが、置き場が確認画面を返し、Wayback に PDF の写しも無い。未照合（確認画面）。類推を独立の過程として扱う認知科学の側は、M7「類推とは」で読める原典を探す。ほかに、ニヤーヤ学派の比定（upamāna）のように、推論と別の知る手立てとして類似を数える伝統もあるが、今回は照らしていない。OpenStax *Introduction to Philosophy* 5.2 は、JavaScript の要る頁で文字を取れず、照らしていない。
 
 並べ方：数え方の表の「何で分けたか」の列と、数が分かれるのは数える単位が違うから、という読みは Claude がした。四つの形の表は、問いの三つに類推を足したこのページの並べ方で、どの論者の数え方でもない、とページに書いた。
 
@@ -49,7 +49,7 @@
 | 原典 | 状態 | なぜ |
 |---|---|---|
 | ポパー『探究の論理』（1934）・英訳 *The Logic of Scientific Discovery*（1959） | 未照合（書籍） | 無料で読める版が見つからなかった（Internet Archive は貸し出しだけ）。帰納の限界の側は、ヒュームとパースの本文で書けた |
-| ポリア『いかにして問題をとくか』（1945）・*Mathematics and Plausible Reasoning*（1954） | 未照合（書籍） | 同じ。類推を発見の手として扱う論は、M7「類推と、構造の類似を見抜く力」の調べで、読める原典を探す |
+| ポリア『いかにして問題をとくか』（1945）・*Mathematics and Plausible Reasoning*（1954） | 未照合（書籍） | 同じ。類推を発見の手として扱う論は、M7「類推とは」の調べで、読める原典を探す |
 | パース 1903 年のハーバードの講義（アブダクションは新しい考えを持ち込む唯一の操作、など） | 未照合（上げた人の分からない写しで読んだ） | `peirce-love-abduction/README.md` の 2026-11-18 の行のとおり、公開ページから外したもの。ここでも載せない |
 | パースが類推を帰納と仮説の合成と見た箇所として、地図で挙げていた「全集の箇所」 | — | 全集（CP）の頁でなく、1883 年の論文の本文（pp.158–160）で見つかった。全集の番号は確かめていないので書かない |
 
@@ -62,7 +62,7 @@
 ## 呼び出す・呼ばれるページ
 
 - パースの三つの推論と 1908 年の探究の三段階：「パースの創造的な愛と、アブダクション」（`reader/peirce-love-abduction.html#pa-three`・`#pa-musement`）を指す。写さない。
-- 思考とは（M1）・頭脳の能力は、どう分けられてきたか（M3）・類推と、構造の類似を見抜く力（M7）：2026-11-25 の時点でページが無いので、工事中の言及だけ。ページができたら、リンクに替える。
+- 思考とは（M1）・頭脳の能力は、どう分けられてきたか（M3）・類推とは（M7）：2026-11-25 の時点でページが無いので、工事中の言及だけ。ページができたら、リンクに替える。
 - 創造的思考とは：`reader/creative-thinking.html`。仮説を生む・確かめるの並べ方はそちらにある。
 
 ## 残したこと

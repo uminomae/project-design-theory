@@ -295,7 +295,7 @@ pjdhiro は、感情処理の実践として、二つのことを意識してい
 - 先が見えないときに湧く感情：「[不安とは](anxiety.html)」
 - 安心が、守りをほどくのか、固めるのか：「[安心とは](anshin.html)」
 - チームで思ったことを言えるかどうか：「[心理的安全性とは](psychological-safety.html)」
-- 人と関わる力と括られてきたもの：「[人と関わる力](interpersonal-abilities.html)」
+- 人と関わる力と括られてきたもの：「[人と関わる力とは](interpersonal-abilities.html)」
 - このサイトの中心の読み物：「[Love駆動開発と呼びたいもの β](love-driven-dev.html#ldd-what)」
 - 感情処理の言葉が、どの頃から出ていたか：「[私というアプリを、読めるようにした一年](love-trajectory.html#lt-before)」
 
