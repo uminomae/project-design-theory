@@ -14,7 +14,7 @@
 - 形（決めた）：一つの見方に一つの印。`<meta name="pd-facet-（見方の名）" content="…">`。役は `pd-facet-role`。値は readme・map・proc・std-lib・own-lib・other-lib・adapter・check・log・other の十（adapter は 2026-12-16 に足した）。
 - 見方の台帳：`pd/knowledge/research/site-about/FACETS.json`。見方ごとに、名・値の一覧・値を一つだけ持つか・正本の表・決めた文書を書く。見方を足すときは、台帳に一行を足すだけで、検査が読む。
 - 正本の表：見方ごとに一つ（役は `ROLE-pages.tsv`。path・値・why）。
-- 二つ目の見方（決めた・2026-12-16）：問いと仮説は誰のもので、調べの文責は誰か。分類（役）の一つにせず、別の印にする。印の名の案は `pd-facet-authorship`。値の案（Claude・仮）：pjdhiro の見方を書いたもの／pjdhiro の問いや見方に Claude が調べて答えたもの／pjdhiro の依頼で Claude が作り、pjdhiro のチェックが入っていないもの（今その注記を持つ雛形は 6 枚）。値は、役の印を入れたあとに決める。
+- 文責の印（決めた・2026-12-16）：問いと仮説は誰のもので、調べの文責は誰か。役の印とも、種類の分類とも別に、独立した印として扱う（全部のページに当てうる見方）。印の名の案は `pd-facet-authorship`。値の案（Claude・仮）：pjdhiro の見方を書いたもの／pjdhiro の問いや見方に Claude が調べて答えたもの／pjdhiro の依頼で Claude が作り、pjdhiro のチェックが入っていないもの（今その注記を持つ雛形は 6 枚）。進め方は、種類の作業と別に決める。
 - 今の種類の印（`pd-page-kind`）と属性（relation・subject・form）は、そのまま残す。台帳には、今の属性も見方として並べて書く（印の名は変えない）。
 - 雛形に書き、生成物に手で書かない。
 - 検査：`scripts/check-page-kinds.py` が台帳を読み、どの見方も、値が台帳の中・表と合う、を見る。

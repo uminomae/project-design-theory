@@ -19,9 +19,9 @@
 | 目次 | ファサード・map | 目次 10＋読み物 7 | 決めた |
 | やり方（手順書） | 実装（関数本体）。手順が書いてある | やり方 7＋読み物 2（読み物の二枚は、手順が主とまでは言えない、いちばん近いもの） | 決めた |
 | 標準ライブラリ | API のような名前だけ。実装は無い。処理の手順から呼ばれるときの、言葉の意味を書く。人類の辞書に名称があり、一般語として誰もが使える語 | 概念ページ 40＋読み物 22 | 決めた |
-| 自作ライブラリ | 同じく名前だけで、実装は無い。このサイトが立てた独自の語・見立て・仮説（一般の辞書に無い） | 概念ページ 5＋読み物 22 | 決めた |
+| 自作ライブラリ | 同じく名前だけで、実装は無い。このサイトが立てた独自の語・見立て・仮説（一般の辞書に無い） | 概念ページ 5＋読み物 17 | 決めた |
 | 他者の自作ライブラリ | 外の著者が立てた語と論を、そのまま持ち込んだもの | 原典の訳 28＋読み物 2 | 決めた |
-| アダプタ | アダプタ。他者の自作ライブラリを、このシステムの切り口（駆動源・創造の五段階など）で使えるようにつなぐ | 読み物 1（ミンツバーグの学派） | 決めた（2026-12-16） |
+| アダプタ | アダプタ。他者の自作ライブラリを、このシステムの切り口（駆動源・創造の五段階など）で使えるようにつなぐ | 読み物 6（ミンツバーグの学派ほか） | 決めた（2026-12-16） |
 | チェック・テスト文 | 型チェック・テスト・例外。使う前の条件、使いながら当てる問い、取り違え（§6c） | 読み物 7 | 仮（Claude の仕分け） |
 | 記録 | ログ。体験・作業・読書の記録 | 読み物 5 | 仮（Claude の仕分け） |
 | その他 | ― | 読み物 1（Vibe to Code）。ほかに参照 1・道具 1・用語集 1 | 仮 |
@@ -103,7 +103,7 @@
 
 ### 自作ライブラリ
 
-サブの分類（pjdhiro の見立て・2026-12-16）：「〇〇とは」が馴染む自作の語・pjdhiro の仮説・構造類似からの仮説・アダプタ・何かのサブモジュール。「pjdhiro の問いに Claude の責任で調べたもの」は、分類でなく別の印（問いと調べの文責）にする（決めた）。印の案は `PLAN-apply-kind-rules.md` §1。今の 27 枚の題と骨格、サブの分類の案（自作の語・仮説・構造の類似の試し・つなぐ見立て）は `ANALYSIS-own-library.md`。
+サブの分類（pjdhiro の見立て・2026-12-16）：「〇〇とは」が馴染む自作の語・pjdhiro の仮説・構造類似からの仮説・何かのサブモジュール。アダプタは自作ライブラリのサブにせず、独立した種類のまま置く（決めた）。自作ライブラリで仕分けたアダプタの 5 枚（恐れから発達段階と性格を・発達段階と防衛機制・自他と認知の円・感情の球・人類の man）は、アダプタへ移した。問いと調べの文責の印は、この分類とは別に独立して扱う（決めた・`PLAN-apply-kind-rules.md` §1）。分析は `ANALYSIS-own-library.md`。
 
 | 決まり | 出どころ | 状態 |
 |---|---|---|
@@ -169,9 +169,9 @@
 |---|---|---|
 | 手順書（実装） | 2 | method-stages・method-design |
 | 標準ライブラリ | 22 | analogy・angle-rotation・complex-plane・einstein-rosen-bridge・emerging-abilities・emotion-history・euler-formula・executive-functions・fundamental-theorem-of-algebra・inseparable-abilities・intelligence-structure・interpersonal-abilities・looking-closer・love-history・orthogonal-axis-tools・rotation-multiplication・society-stages・subtraction-kinds・thinking-dispositions・unsupported-ability-models・life-drivers・ldd-unconscious |
-| 自作ライブラリ | 22 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・fear-stages-personality・stages-defense・self-stage-circle・via-vulnerability・no-road-ahead・information-processing-patterns・emotion-sphere・ldd-creation・ldd-physics・ldd-viewpoints・man |
+| 自作ライブラリ | 17 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・via-vulnerability・no-road-ahead・information-processing-patterns・ldd-creation・ldd-physics・ldd-viewpoints |
 | チェック・テスト文 | 7 | method-conditions・management-drivers・business-words・mind-state-words・nonaka-complement・nonaka-complement-hs・method-frameworks |
-| アダプタ | 1 | mintzberg-schools |
+| アダプタ | 6 | mintzberg-schools・fear-stages-personality・stages-defense・self-stage-circle・emotion-sphere・man |
 | 目次（ファサード・map） | 7 | susumekata・knowledge-map・interpersonal-skills・abilities・design-flow・cognitive-abilities・situation-analysis |
 | 記録（ログ） | 5 | breath-filter・to-james・love-trajectory・influences-management・influences-psychology |
 | それ以外 | 1 | vibe-to-code |
