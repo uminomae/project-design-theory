@@ -33,8 +33,9 @@ run "pd：章を指すカードの題と URL の行" python3 -I pd/scripts/linkc
 run "pd：進化的な愛の引いている文献の訳の一覧" python3 -I pd/scripts/cited-translations-check.py
 # Love駆動開発の版番号（1.xxx）が、正本とテンプレートに触れた commit の数と合うか。1.500 に届いたら、2.x にするかを
 # pjdhiro に諮る知らせも出す（pd/scripts/reader_version.py・docs/rules/decisions.md・pjdhiro 2026-11-13）。
-# 毎回読む芯（docs/rules/stance-core.md・corrections-core.md）が正本と食い違っていないか（2026-11-19・付箋帳 i20261118130216b6l）。
-run "規約：毎回読む芯が正本と一致" python3 -I scripts/rules-core.py --check
+# 毎回読む芯（docs/rules/core.md）と CLAUDE.md が字数の上限の中か。芯は上限を超えたら、足す前に削る
+# （規約の見直しの決めたこと 3・手順 4 で上限を決めた・2026-12-16）。
+run "規約：芯と CLAUDE.md の字数の上限" python3 -I scripts/check-core-size.py
 run "pd：読み物の版番号" python3 -I pd/scripts/reader_version.py --check
 run "目標の段：学問の地図と誤解の台帳の表が TSV と合う（RELEASE-STAGES 3.2・3.3）" python3 -I scripts/release-maps.py --check
 run "blog：一覧のカードが記事の頭の meta と合う" python3 -I scripts/blog-index.py --check
@@ -124,7 +125,7 @@ run "pd：読み物に本文を確かめていない出典が無い" unverified_
 
 # 読み物の地の文で、人の気持ちや傾向を「〜のは、自然なことです」「〜のは当然です」と言い切っていないか（型 E）。
 # 型 E の例に「自然です」があったのに、正解を求める読み手を責めない言い方を探して、一般に言い切る一文を足した
-# （2026-12-14・AI 壁打ちを調査に使う。docs/rules/corrections-repeats.md）。見立てとして書くなら「〜ことはあります」などにする。
+# （2026-12-14・AI 壁打ちを調査に使う。docs/rules/records/corrections-repeats.md）。見立てとして書くなら「〜ことはあります」などにする。
 natural_assertion() {
   local hits
   hits=$(git grep -n -I -E 'のは、?(自然|当然)(なこと|のこと)?です' -- 'pd/knowledge/research/*/READER-*.md' 'pd/reader/*.html' 'cs/reader/*.html' 'pd/index.html')

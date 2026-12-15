@@ -9,12 +9,6 @@ if [ -f "$top/scripts/check-voice-source.py" ]; then
   (cd "$top" && python3 -I scripts/check-voice-source.py) || exit 1
 fi
 
-# 毎回読む芯（docs/rules/stance-core.md・corrections-core.md）を、正本を入れる commit で作り直して一緒に入れる。
-# 正本だけを直して芯を作り直し忘れ、develop の check.sh が落ちたため（2026-11-19・0b1cc772 のあと）。
-if [ -f "$top/scripts/rules-core.py" ] && git diff --cached --name-only | grep -qE '^docs/rules/(stance|corrections)\.md$'; then
-  (cd "$top" && python3 -I scripts/rules-core.py >/dev/null && git add docs/rules/stance-core.md docs/rules/corrections-core.md) || exit 1
-fi
-
 # デザインフローの図の静的な写し（HOME・概論・図の独立ページ）を、正本の JSON か描く JS を入れる commit で作り直して一緒に入れる。
 # 図は JS で描くので、検索エンジンと AI のために写しを置いている。JSON だけを直すと写しが古くなる（2026-12-09）。
 if [ -f "$top/pd/scripts/build-design-flow-static.mjs" ] && git diff --cached --name-only | grep -qE '^pd/src/(content/design-flow(-naive)?\.json|ui/design-flow\.js)$'; then

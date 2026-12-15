@@ -90,6 +90,16 @@
 | 書誌を Crossref で照らす（点検の表 §3） | 外への通信が要るので check.sh に入れない。手で回す道具（`check-cs-evidence.mjs --crossref` ほか）が既にある |
 | K0 問いが前の決めを踏まえているか | 文の意味で、機械では読めない |
 
+**二巡目（手順 4 から受けたもの・2026-12-16）**
+
+| すること | 仕組み | 確かめ |
+|---|---|---|
+| 芯の字数の上限（core.md 12,000 字・CLAUDE.md 4,000 字） | check.sh の `scripts/check-core-size.py` | 芯に字を足して超えさせると落ち、戻すと通る |
+| 正本から作る芯を外す | `stance-core.md`・`corrections-core.md`・`scripts/rules-core.py` を消し、pre-commit の作り直しと check.sh の一致の検査を外した | check.sh が通る |
+| 要約から再開したとき芯を入れ直す | `.claude/hooks/core-after-compact.sh`（SessionStart の compact） | `scripts/test-core-after-compact.sh`（全文が入る・大きすぎれば Read を促す） |
+| guard-wrap-up.sh の問いの知らせ | 「公開」を「新しいページを初めて読者に出すか」に替えた（分かれ道 2）。記録の置き場を `docs/rules/records/` に直した | 文の直しだけ |
+| 繰り返しの回数を数える | `scripts/count-repeats.py`（週のまとめで使う。任意） | 型 Q の行数が記録の表の行と合う（10 行） |
+
 規約の本文（`docs/rules/`）で「機械で止める道は無い」「まだ作っていない」と書いた行（corrections-repeats.md の型 Q・corrections-k.md の K4 と K0 の 12-12）を、仕組みの名前に置き換える直しは、手順 4 のセッションに任せた。
 
 ## 手順 3：分かれ道（どちらを先にするかが無い組）
