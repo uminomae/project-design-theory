@@ -41,7 +41,7 @@ description: 公開ページ（読み物・四つの入口・wiki・cs/as/ks の
 | `node pd/scripts/reader-anchor-check.mjs` | 読み物の中の「§2」などと、ほかの読み物の章へ飛ぶリンクの行き先（章題を変えると切れる。b03be3d で Love駆動開発の章へのリンク 5 本が切れていた） |
 | `node pd/scripts/reader-self-defense-lint.mjs pd/reader/<ページ>.html` | Claude が Claude に説明している地の文（型 F。ba223be「この見方も、同時に持っておきます」） |
 | `node pd/scripts/reader-attribution-audit.mjs <正本.md>` | pjdhiro の言葉・出典を足したとき。一文ごとの帰属と、表のセル |
-| `node scripts/check-public-notices.mjs` | 読者に見える文字に今までの repo の名前、記録の見出しに作業の節、横に送る表。数が増えていないか |
+| `node scripts/check-public-notices.mjs` | 読者に見える文字に今までの repo の名前（2026-12-16 から check.sh が止める）、記録の見出しに作業の節、横に送る表。数が増えていないか |
 | check.sh の「pd：src の JavaScript の構文」 | `pd/src` の文（`site-data.mjs` の各国語の文など）を足したとき。英語の文の一重引用符（gorilla's）が一重引用符の文字列を閉じると、モジュールごと読めなくなる。HOME は日本語の静的な文で出るので画面では気づきにくく、言語の切り替えが止まる。3001 で切り替えも押して確かめる（2026-11-29・HOME の頭の文） |
 | `scripts/publish-check.sh --all` | 手元だけの語を足したとき・書庫を入れたとき |
 
@@ -49,7 +49,7 @@ description: 公開ページ（読み物・四つの入口・wiki・cs/as/ks の
 
 - [ ] 作業の印・内部連絡：照合中・判断が要る・司令塔が直す の節、Issue の番号、モデルの名前、生成の記録、`access_status`、進み具合の板（f870559・cdc4a4c・stance 2-7）。モデルの名前の例外は、「AI協働の進め方」のページ（ai-collab.html）と Love駆動開発の巻末の節「この読み物を書いたモデル」の注記（2026-12-14 に分けた）と、頭の注意書きの、書いたモデルとレビューしたモデル（`writing.md` §6-8・2026-12-02・12-04）だけ
 - [ ] 道具の呼び出しの文字の残り（invoke・parameter の閉じタグ。b03be3d で正本と精読ノートの終わりに残り、公開ページに出ていた。check.sh が見る。2026-11-29 に、新しく作った正本と調べの記録の終わりに content の閉じタグが残り、develop に入った。check.sh の検査が git に入っていないファイルを見ていなかったので、`--untracked` を足した・理解負債は、昔からあったのか）
-- [ ] 今までの repo の名前と URL（project-design・creation-space・awareness-space・kesson-space。meta・llms.txt・aria の文言・テストの例も。aed76ee・7ba5240・607202a・ae86a76）
+- [ ] 今までの repo の名前と URL（project-design・creation-space・awareness-space・kesson-space。meta・llms.txt・aria の文言・テストの例も。aed76ee・7ba5240・607202a・ae86a76）。読み物と入口の読者に見える文字は機械が見る（check.sh の `check-public-notices.mjs --strict names`・2026-12-16）。meta・llms.txt・aria は機械の外なので目で見る
 - [ ] 読者が開けないリンク：非公開のアーカイブの Issue、claude.ai のアーティファクト（8adbbb4・3d97f55・stance 2-7）
 - [ ] 作業の途中の Issue（番号もリンクも。工事中の印の「（#64）」「（探索：#89）」「追跡 Issue」「検証プログラム #5」）と、探索・調べの記録（`knowledge/research/` の EXPLORE・SURVEY・RR などの md）を、読者に指す文やリンク。工事中は「🚧 工事中」とだけ書く。載せない中身を記録へのリンクで代えない。引いてよい md は、ページの原稿（正本）・本人の言葉の出所（発言集）・原典の訳・誰でも回せる計算。対話録（もとの `pd/knowledge/notes/dialogue/`）は 2026-11-28 に手元へ移したので、GitHub へのリンクを張らない（軌跡の出典で 2 本を外した）。経緯そのものが中身のページ（軌跡・申し送り・cs の記録の窓）は別。もう一つの例外は、pjdhiro が読み物からの参照として名指しした調べの記録で、`docs/rules/decisions.md` に行があり、`scripts/check-public-notices.mjs` の `RECORD_ALLOW` に一本ずつ載せたものだけ。今は「呼吸は、何と何の境目として取り上げられてきたか」（`breath/SURVEY-breath-boundaries-20261127.md`）の一本で、to-james と breath-filter から指す。添え文は、読者がそこで何を得られるかを書き、作業の途中の言い方を入れない（2026-11-27・Claude がこの行を理由に、名指しの記録を読み物から指さずにいた）。名指しの無い記録には広げない（2026-11-26・付箋 i20261126111918wjk・stance 2-7「読者は管理者ではない」。機械が見る：`node scripts/check-public-notices.mjs --list` の workrefs）
 - [ ] 非公開の repo の中のパスと中身（f870559 の origin-survey）。名前と番号までなら書いてよい（`~/dev/CLAUDE.md`）
@@ -263,4 +263,5 @@ description: 公開ページ（読み物・四つの入口・wiki・cs/as/ks の
 - 2026-12-09：§6 に、JS で描く図のリンクとラベルを静的な HTML にも置き、正本との食い違いを check.sh で止める行を足した（HOME のデザインフローの図）。
 - 2026-12-13：§5 に、幅の広い図を本文や畳みに置いたら 375px での字の大きさを見積もり、読めなければ「拡大する」などを付ける行を足した（デザインフローの畳みの二つの図）。
 - 2026-12-11：§4 に、章を指すリンクのカードの題を「ページ名：章名」にし、URL の行も章のアンカーまで書く行を足した（`linkcard_thumbs.py --check-titles` が check.sh で見る）。
+- 2026-12-16：§2 の今までの repo の名前の行を、機械が見る形にした（当たりが 0 になったので check.sh で止める。規約の見直しの手順 5）。
 - 2026-12-15：§3 に、外の能力の枠組み・報告にページを当てた表のページで、語合わせと前の判定の引き継ぎで「当たらない」を付けていないかを見る行を足した（能力の枠組みの表・5ccc33895 の再発防止の入れ残し）。

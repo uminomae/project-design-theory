@@ -75,7 +75,7 @@ run "cs・as：記録が書いた wiki の誤りの残り（知らせるだけ�
 # 公開のページと記録について、今は当たりがあるので、落とさずに数を知らせる三つ（2026-11-10・#111）：
 # 読み物と入口の本文の今までの repo の名前・公開の調査の記録の作業の節・読み物の表の横送り。
 # 当たりが 0 になったものは、--strict <名前> を付けて「止める」に上げる（名前は names・sections・tables）。
-# 記録の作業の節は 2026-11-10 に 0 になったので、止める（--strict sections）。ほかの二つは知らせるだけ。
+# 記録の作業の節は 2026-11-10 に 0 になったので、止める（--strict sections）。今までの repo の名前は 2026-12-16 に止めるに上げた。
 # 工事中（noindex）のページを llms.txt・llms-full.txt の「工事中」の節に並べたか、その節の外の一覧に置いていないか。
 # noindex は検索エンジンに出さないためだけのもので、LLM には工事中と分かる節で読ませる（writing.md §6-7・2026-12-09）。
 run "llms：工事中（noindex）のページの節" node scripts/llms-drafts.mjs --check
@@ -83,7 +83,11 @@ run "llms：工事中（noindex）のページの節" node scripts/llms-drafts.m
 # もう無いページ・最終更新の日付とのずれ・入れるか外すかの決まっていない公開の html を止める（pjdhiro 2026-12-10）。
 run "sitemap：公開する全ページ" node scripts/build-sitemaps.mjs --check
 run "pd：公開の HTML の種類の印と JSON-LD の型（CLASSIFY-html.md §4）" python3 -I scripts/check-page-kinds.py
-run "公開のページと記録（作業の節と、Issue・探索の記録を読者に指すものと、読み物の印と noindex の食い違いは止める。ほかは知らせるだけ）" node scripts/check-public-notices.mjs --strict sections,workrefs,stage
+# 今までの repo の名前は 2026-12-16 に 0 になったので、止める（--strict names・規約の見直しの手順 5）。表の横送りは知らせるだけ。
+run "公開のページと記録（作業の節と、今までの repo の名前と、Issue・探索の記録を読者に指すものと、読み物の印と noindex の食い違いは止める。表の横送りは知らせるだけ）" node scripts/check-public-notices.mjs --strict sections,names,workrefs,stage
+# ChatGPT のレビューの答えがあるのに、レビューの台帳（pd/content/reviews.json）にその版か後の版の行が無い読み物の数。
+# 手元の .cache/chatgpt-review/box だけを見るので、GitHub Actions では見ない。止めずに知らせるだけ（型 K の K0・規約の見直しの手順 5・2026-12-16）。
+run "pd：レビューの答えがあるのに台帳に無い読み物（知らせるだけ）" python3 -I scripts/check-review-ledger.py --count
 # 読み物の「ざっくりいうと」が一段落 140 字・五段落（ふだんは三段落）を超えるページの数。止めずに知らせるだけ（writing.md §5-16・2026-11-27）。0 になったら止めるに上げる。
 run "pd：ざっくりいうとの長さ（知らせるだけ）" python3 -I pd/scripts/gist-length-check.py --count
 # 概念ページの穴（必ず置く部品が無い・部分的）の数と、穴の表の auto が古いページ・食い違いの数。止めずに知らせるだけ
