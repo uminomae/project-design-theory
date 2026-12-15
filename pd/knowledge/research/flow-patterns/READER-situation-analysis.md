@@ -10,7 +10,7 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合） — pjdhiro の実践の一事例</span><span class="reader-linkcard__sub">止観で見る側の心を初期化し、五つの見方を重ねて、人の心のいまを見る</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例</span><span class="reader-linkcard__sub">止観で見る側の心を初期化し、五つの見方を重ねて、人の心のいまを見る</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
 </a>
 </div>
 
