@@ -795,6 +795,16 @@ body.reader-flow .rmap-list li { margin: 0.2rem 0; }
         content: attr(data-label);
         display: block; font-size: 0.72rem; color: var(--navy); opacity: 0.7; margin-top: 6px;
     }
+    /* 見出しに i の印（.info-i）がある表は、積んでも見出しを消さず、列の名と印を頭に一行で並べる。消すと狭い幅で小窓を開けない（2026-12-15・figures §5） */
+    body.reader-flow .reader-article .tablefit.ks-stack thead:has(.info-i) { display: block; }
+    body.reader-flow .reader-article .tablefit.ks-stack thead:has(.info-i) tr {
+        display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 8px 12px;
+        border-bottom: 1px solid var(--glass-border-soft);
+    }
+    body.reader-flow .reader-article .tablefit.ks-stack thead:has(.info-i) th {
+        display: inline-flex; align-items: center; width: auto; padding: 0; border: none;
+        font-size: 0.72rem; font-weight: 500;
+    }
 }
 
 /* プロジェクト手法の適用条件（method-conditions.html）。一件ずつの枠を積む。ほかのページの小窓にも写るので、共通の CSS に置く。表にせず、どの幅でも横に送らない（stance 2-7） */
