@@ -65,6 +65,8 @@
 | note の下書きを作る | `docs/tools/note-draft.md`：Claude が pjdhiro の Chrome で note に下書きを作り保存してよい。公開・サインイン・設定は pjdhiro がする。中身は公開している材料だけ（2026-12-13） |
 | 司令塔のセッションの始め・「付箋帳」「違和感帳」と言われた | `docs/tools/fusen-cho.md`：手元の指示を付箋のように置く帳面（アーティファクト）の読み方・返事の書き方・しまい方。2026-11-17 に違和感帳（`docs/tools/iwakan-cho.md`・読むだけで残す）から移った |
 
+**規約の見直し中（2026-12-15〜・`docs/rules-rework/PLAN.md`）**：新しい指摘は正本に足さず、`docs/rules-rework/INBOX.md` に一行で溜める（下の段の「足す」は、見直しが終わるまで止める）。大きな判定や書き直し（多くの行の判定・章の組み直しなど）は、始める前に物差しの案と迷う例を出して pjdhiro に決めてもらい、決まるまで repo の表や本文を直さない。
+
 新しい指摘を受けたら、同じセッションで stance.md か corrections.md（正本）に足し、芯は commit のときに pre-commit が作り直す（手で回すなら `python3 -I scripts/rules-core.py`。食い違いは check.sh が止める）。足すときは、まず既にある行に溶かせるかを見る。正本の行には、日付・番号と、決めた見方や決まりを一般にした一行だけを書く。発言の原文と場面は写さない。読みに迷ったときのために原文を残すなら、本体の checkout の手元の `dialogues/rules-history/`（git に入らない。2026-11-28 に `stance-history.md`・`corrections-history.md` をここへ移した）の同じ節に足す。ページや Issue ごとの判定は decisions.md に、見方として一般化できる一行だけを stance.md に書く。代表例（corrections-examples.md）は型ごとに一、二件に保ち、足すなら入れ替える。
 
 ## セッションの終わりに
