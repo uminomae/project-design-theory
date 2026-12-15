@@ -1230,6 +1230,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 時間とは（工事中・骨組みだけ）。読み物「時間とは：時間の向き - 僕の前に道はない」（no-road-ahead）の親の
+        # 概念ページ。部品の見出しだけを置き、子の読み物への案内を置く（2026-12-16）
+        ROOT / "knowledge/research/time/READER-time.md",
+        ROOT / "scripts/reader-time-template.html",
+        ROOT / "reader/time.html",
+        "flow",
+    ),
+    (
         # 情報処理とは（工事中・骨組みだけ）。感情処理とはと対になる、情報処理を定義する概念ページ（2026-12-10）。
         # 型の解説は情報処理のデザインパターンが受け持つ。HOME は能力とはの棚の思考とはの隣に置く（能力とはの並びにも）
         ROOT / "knowledge/research/information-processing/READER-information-processing.md",
