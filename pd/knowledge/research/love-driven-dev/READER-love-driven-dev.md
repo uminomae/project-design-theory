@@ -704,7 +704,7 @@ pjdhiro は、この探究で、少なくとも「価値創造とは何か」に
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-unconscious.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">無意識とは、何か</span><span class="reader-linkcard__sub">人の心は、本人が思っているとおりにできているのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-unconscious.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">無意識とは</span><span class="reader-linkcard__sub">人の心は、本人が思っているとおりにできているのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-unconscious.html</span></span>
 </a>
 </div>
 
@@ -2273,7 +2273,7 @@ pjdhiro は、修行を、心のシステムからバグを取ることとして
 | 教育・計算機科学・哲学・禅・数学の五つの視点から見る（第八部の五つの章を分けたもの） | [Love駆動開発を、五つの視点で見る](ldd-viewpoints.html) |
 | 創造の五段階と、30 の学問領域で似た形が報告されている事例（第二部の章を分けたもの） | [創造は、どんな形をしているのか](ldd-creation.html) |
 | 心で感じていることと物理が描く形の、構造の似かた（第二部の章を分けたもの） | [物理と、構造はどこまで似ているか](ldd-physics.html) |
-| 人の心は、本人が思っているとおりにできているのか（第四部の章を分けたもの） | [無意識とは、何か](ldd-unconscious.html) |
+| 人の心は、本人が思っているとおりにできているのか（第四部の章を分けたもの） | [無意識とは](ldd-unconscious.html) |
 | 各章に置いた出典（論文と本）を、分野ごとに一覧で | [出典と参照](love-driven-dev-refs.html) |
 
 ## このページの言葉

@@ -11,7 +11,7 @@
 
 今後も、管理のための印を増やすかもしれない（別のセッションで進めている UML の見立てなど）。役の印は、その一つ目として、増やせる形で入れる（2026-12-16・pjdhiro）。
 
-- 形（決めた）：一つの見方に一つの印。`<meta name="pd-facet-（見方の名）" content="…">`。役は `pd-facet-role`。値は readme・map・proc・std-lib・own-lib・other-lib・check・log・other の九つ。
+- 形（決めた）：一つの見方に一つの印。`<meta name="pd-facet-（見方の名）" content="…">`。役は `pd-facet-role`。値は readme・map・proc・std-lib・own-lib・other-lib・adapter・check・log・other の十（adapter は 2026-12-16 に足した）。
 - 見方の台帳：`pd/knowledge/research/site-about/FACETS.json`。見方ごとに、名・値の一覧・値を一つだけ持つか・正本の表・決めた文書を書く。見方を足すときは、台帳に一行を足すだけで、検査が読む。
 - 正本の表：見方ごとに一つ（役は `ROLE-pages.tsv`。path・値・why）。
 - 今の種類の印（`pd-page-kind`）と属性（relation・subject・form）は、そのまま残す。台帳には、今の属性も見方として並べて書く（印の名は変えない）。
@@ -30,6 +30,7 @@
 | 標準ライブラリ | 手順の章が無いこと、「これまでどう言われてきたか」の章 | std-2 の並べ方 |
 | 自作ライブラリ | 手順の章が無いこと、「どこから立てたか」「依存と差分」の章、外れの条件 | own-4 の固さの書き分け |
 | 他者の自作ライブラリ | 書誌とリンク、呼んでいるページの一覧 | src-1 の訳と注の分け |
+| アダプタ | つなぐ元とつなぐ先の名指し、元の書誌とリンク | 元の語と言い直しの分け |
 | チェック・テスト文 | 三層の印（型チェック・テスト・例外）と、対象の欄 | chk-3 の確かさの注 |
 | 記録 | 日付 | log-3 |
 

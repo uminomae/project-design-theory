@@ -936,9 +936,9 @@
    "from": "description"
   },
   "reader/ldd-unconscious.html": {
-   "title": "無意識とは、何か",
+   "title": "無意識とは",
    "image": "assets/ogp/love-driven-dev-dark.jpg",
-   "alt": "無意識とは、何か",
+   "alt": "無意識とは",
    "overview": [
     {
      "text": "人の心は、本人が思っているとおりにできているのか。『ジキル博士とハイド氏』から始め、人の心理は自分が思っているようにはできていない、という pjdhiro の見方と、無意識についての心理学の言葉を見る。「Love駆動開発と呼びたいもの β」の第四部の章を分けたページ。"
@@ -971,7 +971,7 @@
    ]
   },
   "reader/life-drivers.html": {
-   "title": "人生の駆動源は、何として見られてきたか",
+   "title": "駆動源とは：人生の駆動源は、何として見られてきたか",
    "overview": [
     {
      "text": "始まりは、このサイトを作っている pjdhiro の次の問いでした。"
