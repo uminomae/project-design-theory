@@ -51,6 +51,8 @@
 | 使う条件・確かめの問いがある | 8 | 手順は無いが、いつ使うか（効く条件・合う場）や、使うときに当てる問いを持つ。呼ぶ前の条件にあたる | method-conditions・nonaka-complement・via-vulnerability・business-words・love-history・management-drivers・mintzberg-schools・nonaka-complement-hs |
 | 手順が無い | 51 | 知識の説明・歴史・比較・たとえ・仮説・体験の記録 | 残り |
 
+見立て（pjdhiro）：使う条件の束は、API の説明の一部とも言えるが、型チェックのようなものにも見える。テスト文やコンパイラのチェックのような。仮（Claude）：効く条件・合う場は、呼ぶ前に満たすかを確かめる型チェック・前提条件に、使うときに当てる問いは、実行のあとで結果を確かめるテストに近いかもしれない。
+
 数えなかったもの：「原典と、読む順」の読む順の案内、「要点」の表の効く条件の一行。迷う例：ldd-viewpoints の手順はほかの人の手法の紹介、stages-defense は一手だけ、man の「説明書の読み方」は書き方の型。
 
 ## 7. まだ決めていないこと
