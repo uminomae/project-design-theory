@@ -22,9 +22,9 @@
 | 自作ライブラリ | 同じく名前だけで、実装は無い。このサイトが立てた独自の語・見立て・仮説（一般の辞書に無い） | 概念ページ 5＋読み物 17 | 決めた |
 | 他者の自作ライブラリ | 外の著者が立てた語と論を、そのまま持ち込んだもの | 原典の訳 28＋読み物 2 | 決めた |
 | アダプタ | アダプタ。他者の自作ライブラリや標準ライブラリ（一般の語）を、このシステムの切り口（駆動源・創造の五段階など）で使えるようにつなぐ。一般の語の誤解を解く・足す・補うのも含む | 読み物 6（ミンツバーグの学派ほか） | 決めた（2026-12-16） |
-| チェック・テスト文 | 型チェック・テスト・例外。使う前の条件、使いながら当てる問い、取り違え（§6c） | 読み物 7 | 仮（Claude の仕分け） |
+| チェック・テスト文 | 型チェック・テスト・例外。使う前の条件、使いながら当てる問い、取り違え（§6c）。ほかの実装と並べて輪郭を見る差分テストも含む | 読み物 8 | 仮（Claude の仕分け） |
 | 記録 | ログ。体験・作業・読書の記録 | 読み物 5 | 仮（Claude の仕分け） |
-| その他 | ― | 読み物 1（Vibe to Code）。ほかに参照 1・道具 1・用語集 1 | 仮 |
+| その他 | ― | 参照 1・道具 1・用語集 1（読み物は 0） | 仮 |
 
 アダプタを入れた（2026-12-16・決めた）：ミンツバーグの学派のページは、他者の自作ライブラリをこのシステムで使うときのインターフェースのようなモジュール（pjdhiro の見立て）。コードでいえばアダプタ。外の分類は他者の自作ライブラリのまま持ち、このサイトの切り口を重ねる所だけを持つ。経緯は `ANALYSIS-std-readings.md` §4。
 
@@ -142,6 +142,7 @@
 | 型チェック（使う前の条件）・テスト（使いながら当てる問い）・例外（取り違え・限界）の三層を、見分けられる形で並べる | 案 | 決めた |
 | 研究の限界（自己申告・一事例など）は、例外と分けて「確かさの注」に置く | 案 | 決めた |
 | 当てる先（概念ページ・やり方）から、リンクで呼ばれる | 案 | 決めた |
+| 差分テスト：自作ライブラリと他者の実装に同じ場面を通し、重なる所と違う所を並べて、自作の輪郭を見る。どちらが良いかは決めない。例は Vibe to Code（Love駆動開発の差分テスト） | pjdhiro・2026-12-16 | 決めた |
 
 ### 記録（ログ）
 
@@ -176,11 +177,10 @@
 | 手順書（実装） | 2 | method-stages・method-design |
 | 標準ライブラリ | 22 | analogy・angle-rotation・complex-plane・einstein-rosen-bridge・emerging-abilities・emotion-history・euler-formula・executive-functions・fundamental-theorem-of-algebra・inseparable-abilities・intelligence-structure・interpersonal-abilities・looking-closer・love-history・orthogonal-axis-tools・rotation-multiplication・society-stages・subtraction-kinds・thinking-dispositions・unsupported-ability-models・life-drivers・ldd-unconscious |
 | 自作ライブラリ | 17 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・via-vulnerability・no-road-ahead・information-processing-patterns・ldd-creation・ldd-physics・ldd-viewpoints |
-| チェック・テスト文 | 7 | method-conditions・management-drivers・business-words・mind-state-words・nonaka-complement・nonaka-complement-hs・method-frameworks |
+| チェック・テスト文 | 8 | method-conditions・management-drivers・business-words・mind-state-words・nonaka-complement・nonaka-complement-hs・method-frameworks・vibe-to-code |
 | アダプタ | 6 | mintzberg-schools・fear-stages-personality・stages-defense・self-stage-circle・emotion-sphere・man |
 | 目次（ファサード・map） | 7 | susumekata・knowledge-map・interpersonal-skills・abilities・design-flow・cognitive-abilities・situation-analysis |
 | 記録（ログ） | 5 | breath-filter・to-james・love-trajectory・influences-management・influences-psychology |
-| それ以外 | 1 | vibe-to-code |
 
 - 役を見直した（2026-12-16・決めた）：頭脳の能力とされてきたもの・プロジェクトの現状を、どう分析するか を目次へ、忍術の伝書に書かれた、心の持ち方 を他者の自作ライブラリへ移した。パースの創造的な愛と、アブダクション も他者の自作ライブラリへ移した。無意識とは、何か は標準ライブラリのまま。人生の駆動源は、何として見られてきたか は、まだ無い「駆動源とは」の下に入れる（一旦）。分析は `ANALYSIS-std-readings.md`。
 - 手順書は、読み物の中では主な中身とまで言えるものが無く、いちばん近い二枚を置いた。やり方の種類へ移す候補。
