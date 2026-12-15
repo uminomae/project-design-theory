@@ -60,9 +60,10 @@
 
 公開される HTML は、どれも種類を一つ持つ（2026-12-15）。種類と基準・当てはめ・分析は `pd/knowledge/research/site-about/CLASSIFY-html.md`、ファイルごとの表は同じ所の `CLASSIFY-html.tsv`。
 
-- **印**：`<head>` の viewport の次に `<meta name="pd-page-kind" content="…">`。値は `map`（目次）・`concept`（概念ページ）・`pjdhiro-method`（やり方の紹介）・`reading`（読み物）・`reference`（参照）・`tool`（道具）・`site`（サイトの説明）・`redirect`（転送）・`system`（仕組み）。雛形に書き、生成物に手で書かない（雛形の無いページだけ、ページに書く）。
-- **元との関係は属性**：翻訳・原典の訳・派生（分けた章・やさしく読む版・まとめ・出典）は、種類でなく `<meta name="pd-page-relation" content="translation|source-translation|derived">`。種類は、元と別に、読み手が何をしに来るかで決める。
+- **印**：`<head>` の viewport の次に `<meta name="pd-page-kind" content="…">`。値は `map`（目次）・`concept`（概念ページ）・`pjdhiro-method`（やり方の紹介）・`reading`（読み物）・`source-translation`（原典の訳）・`reference`（参照）・`tool`（道具）・`site`（サイトの説明）・`redirect`（転送）・`system`（仕組み）。雛形に書き、生成物に手で書かない（雛形の無いページだけ、ページに書く）。
+- **元との関係は属性**：翻訳・派生（分けた章・やさしく読む版・まとめ・出典）は、種類でなく `<meta name="pd-page-relation" content="translation|derived">`。原典の訳だけは種類にした（2026-12-16）。種類は、元と別に、読み手が何をしに来るかで決める。
 - **JSON-LD の型は種類から**：目次は CollectionPage、このサイトについては AboutPage、ほかは Article（読み物の一本だけ ScholarlyArticle）。概念ページは mainEntity に DefinedTerm。検索に出さないページは JSON-LD を持たなくてよい。
+- **公開しないもの**：開発用の見本（`pd/src/` の HTML）と、しまったページ（`pd/reader/archive/`）は `pages.yml` で出さない（2026-12-16）。
 - **検査**：`scripts/check-page-kinds.py`（check.sh から回る）。ページを足すときは、まず種類を決めて印を書く。
 
 ## やり方の紹介のページ（LLM への申し送り事項の畳み）

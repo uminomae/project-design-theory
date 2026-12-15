@@ -4,10 +4,11 @@
 - 公開される HTML のすべてに、<meta name="pd-page-kind"> が一つあり、値が決まりの中にある。
 - 元のあるページの <meta name="pd-page-relation"> は、一つまでで、値が決まりの中にある。
 - 転送（redirect）は refresh を持ち、refresh を持つものは転送。
-- 翻訳（translation）は lang が ja でないか hreflang を持つ。原典の訳（source-translation）は translations/ にある。
+- 翻訳（translation）は lang が ja でないか hreflang を持つ。種類が原典の訳（source-translation）のページは translations/ にあり、translations/ のページは原典の訳。
 - JSON-LD の、そのページを指す型が、種類と合う。
 
 対象は .github/workflows/pages.yml が本体として写す HTML（index・404・reader・translations・redirects/reader・src・content）。
+pages.yml が出さない開発用の見本（src/ の HTML）としまったページ（reader/archive/）は除く。
 """
 import glob
 import json
@@ -16,14 +17,15 @@ import re
 import sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pd")
-KINDS = {"map", "concept", "pjdhiro-method", "reading", "reference", "tool", "site", "redirect", "system"}
-RELATIONS = {"translation", "source-translation", "derived"}
+KINDS = {"map", "concept", "pjdhiro-method", "reading", "source-translation", "reference", "tool", "site", "redirect", "system"}
+RELATIONS = {"translation", "derived"}
 # 種類ごとに、そのページを指す JSON-LD の型として許すもの。None は JSON-LD を持たなくてよい
 TYPES = {
     "map": {"CollectionPage"},
     "concept": {"Article"},
     "pjdhiro-method": {"Article"},
     "reading": {"Article", "ScholarlyArticle"},
+    "source-translation": {"Article"},
     "reference": {"Article"},
     "tool": {"Article"},
     "site": {"Article", "AboutPage"},
@@ -37,7 +39,8 @@ def files():
     out = ["index.html", "404.html"]
     for pat in ("reader/**/*.html", "translations/*.html", "redirects/reader/*.html", "src/**/*.html", "content/**/*.html"):
         out += sorted(glob.glob(pat, recursive=True))
-    return out
+    hidden = ("reader/archive/", "src/backgrounds/", "src/shaders/diag.html")
+    return [f for f in out if not f.startswith(hidden)]
 
 
 def page_type(s):
@@ -78,8 +81,8 @@ def main():
         rel = rels[0] if rels else ""
         if rel == "translation" and not (re.search(r'<html[^>]*lang="(?!ja)', s) or "hreflang" in s):
             errs.append(f"{f}：翻訳なのに、lang も hreflang も元と分からない")
-        if (rel == "source-translation") != f.startswith("translations/"):
-            errs.append(f"{f}：原典の訳の印と、translations/ の置き場が食い違う")
+        if (k == "source-translation") != f.startswith("translations/"):
+            errs.append(f"{f}：種類の原典の訳と、translations/ の置き場が食い違う")
         want = TYPES[k]
         if want is None:
             continue

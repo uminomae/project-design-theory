@@ -14,8 +14,8 @@ reader/analogy.html	reader/analogy.html	reading		残り（本文を持つ）
 reader/angle-rotation.html	reader/angle-rotation.html	reading		残り（本文を持つ）
 reader/anshin.html	reader/anshin.html	concept		印（概念ページの正本。-en は元の印）
 reader/anxiety.html	reader/anxiety.html	concept		印（概念ページの正本。-en は元の印）
-reader/archive/energy-flow-rhythm.html	reader/archive/energy-flow-rhythm.html	system		印（sitemap に無く、リンクも無い）
-reader/archive/energy-flow.html	reader/archive/energy-flow.html	reading		残り（保管の版。sitemap に無い）
+reader/archive/energy-flow-rhythm.html	reader/archive/energy-flow-rhythm.html	（公開しない）		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
+reader/archive/energy-flow.html	reader/archive/energy-flow.html	（公開しない）		残り（保管の版。sitemap に無い）。2026-12-16 に公開から外した
 reader/beauty.html	reader/beauty.html	concept		印（概念ページの正本。-en は元の印）
 reader/breath-filter.html	reader/breath-filter.html	reading		残り（本文を持つ）
 reader/business-design-syllabus.html	reader/business-design-syllabus.html	site		中身（主語がこのサイト）
@@ -160,34 +160,34 @@ reader/vibe-to-code.html	reader/vibe-to-code.html	reading		残り（本文を持
 reader/wef-2027-skills-en.html	reader/wef-2027-skills-en.html	site	translation	中身（主語がこのサイト）
 reader/wef-2027-skills.html	reader/wef-2027-skills.html	site		中身（主語がこのサイト）
 reader/zen-circle-hs.html	reader/zen-circle-hs.html	reading	derived	中身（元の一部か、易しく書き直したもの）
-translations/buckle-history-of-civilization-ja.html	translations/buckle-history-of-civilization-ja.html	reading	source-translation	中身（原典を読む）
-translations/carus-onslaught-on-necessity-ja.html	translations/carus-onslaught-on-necessity-ja.html	reading	source-translation	中身（原典を読む）
-translations/clausius-art-der-bewegung-ja.html	translations/clausius-art-der-bewegung-ja.html	reading	source-translation	中身（原典を読む）
-translations/clausius-bewegende-kraft-der-warme-ja.html	translations/clausius-bewegende-kraft-der-warme-ja.html	reading	source-translation	中身（原典を読む）
-translations/darwin-historical-sketch-ja.html	translations/darwin-historical-sketch-ja.html	reading	source-translation	中身（原典を読む）
-translations/darwin-wallace-1858-ja.html	translations/darwin-wallace-1858-ja.html	reading	source-translation	中身（原典を読む）
-translations/draper-intellectual-development-ja.html	translations/draper-intellectual-development-ja.html	reading	source-translation	中身（原典を読む）
-translations/hamilton-philosophy-of-the-unconditioned-ja.html	translations/hamilton-philosophy-of-the-unconditioned-ja.html	reading	source-translation	中身（原典を読む）
-translations/helmholtz-erhaltung-der-kraft-ja.html	translations/helmholtz-erhaltung-der-kraft-ja.html	reading	source-translation	中身（原典を読む）
-translations/herapath-mathematical-physics-ja.html	translations/herapath-mathematical-physics-ja.html	reading	source-translation	中身（原典を読む）
-translations/herschel-quetelet-probabilities-ja.html	translations/herschel-quetelet-probabilities-ja.html	reading	source-translation	中身（原典を読む）
-translations/james-substance-and-shadow-ja.html	translations/james-substance-and-shadow-ja.html	reading	source-translation	中身（原典を読む）
-translations/kolliker-darwinsche-schopfungstheorie-ja.html	translations/kolliker-darwinsche-schopfungstheorie-ja.html	reading	source-translation	中身（原典を読む）
-translations/kronig-theorie-der-gase-ja.html	translations/kronig-theorie-der-gase-ja.html	reading	source-translation	中身（原典を読む）
-translations/mandeville-grumbling-hive-ja.html	translations/mandeville-grumbling-hive-ja.html	reading	source-translation	中身（原典を読む）
-translations/mansel-limits-of-religious-thought-ja.html	translations/mansel-limits-of-religious-thought-ja.html	reading	source-translation	中身（原典を読む）
-translations/maxwell-dynamical-theory-of-gases-ja.html	translations/maxwell-dynamical-theory-of-gases-ja.html	reading	source-translation	中身（原典を読む）
-translations/mill-examination-of-hamilton-ja.html	translations/mill-examination-of-hamilton-ja.html	reading	source-translation	中身（原典を読む）
-translations/naegeli-abstammungslehre-ja.html	translations/naegeli-abstammungslehre-ja.html	reading	source-translation	中身（原典を読む）
-translations/newcomb-political-economy-ja.html	translations/newcomb-political-economy-ja.html	reading	source-translation	中身（原典を読む）
-translations/peirce-evolutionary-love-ja.html	translations/peirce-evolutionary-love-ja.html	reading	source-translation	中身（原典を読む）
-translations/peirce-glassy-essence-ja.html	translations/peirce-glassy-essence-ja.html	reading	source-translation	中身（原典を読む）
-translations/peirce-law-of-mind-ja.html	translations/peirce-law-of-mind-ja.html	reading	source-translation	中身（原典を読む）
-translations/quetelet-lettres-probabilites-ja.html	translations/quetelet-lettres-probabilites-ja.html	reading	source-translation	中身（原典を読む）
-translations/rankine-mechanical-action-of-heat-ja.html	translations/rankine-mechanical-action-of-heat-ja.html	reading	source-translation	中身（原典を読む）
-translations/thomson-heat-ja.html	translations/thomson-heat-ja.html	reading	source-translation	中身（原典を読む）
-translations/weismann-significance-of-sexual-reproduction-ja.html	translations/weismann-significance-of-sexual-reproduction-ja.html	reading	source-translation	中身（原典を読む）
-translations/william-james-self-ja.html	translations/william-james-self-ja.html	reading	source-translation	中身（原典を読む）
+translations/buckle-history-of-civilization-ja.html	translations/buckle-history-of-civilization-ja.html	source-translation		中身（原典を読む）
+translations/carus-onslaught-on-necessity-ja.html	translations/carus-onslaught-on-necessity-ja.html	source-translation		中身（原典を読む）
+translations/clausius-art-der-bewegung-ja.html	translations/clausius-art-der-bewegung-ja.html	source-translation		中身（原典を読む）
+translations/clausius-bewegende-kraft-der-warme-ja.html	translations/clausius-bewegende-kraft-der-warme-ja.html	source-translation		中身（原典を読む）
+translations/darwin-historical-sketch-ja.html	translations/darwin-historical-sketch-ja.html	source-translation		中身（原典を読む）
+translations/darwin-wallace-1858-ja.html	translations/darwin-wallace-1858-ja.html	source-translation		中身（原典を読む）
+translations/draper-intellectual-development-ja.html	translations/draper-intellectual-development-ja.html	source-translation		中身（原典を読む）
+translations/hamilton-philosophy-of-the-unconditioned-ja.html	translations/hamilton-philosophy-of-the-unconditioned-ja.html	source-translation		中身（原典を読む）
+translations/helmholtz-erhaltung-der-kraft-ja.html	translations/helmholtz-erhaltung-der-kraft-ja.html	source-translation		中身（原典を読む）
+translations/herapath-mathematical-physics-ja.html	translations/herapath-mathematical-physics-ja.html	source-translation		中身（原典を読む）
+translations/herschel-quetelet-probabilities-ja.html	translations/herschel-quetelet-probabilities-ja.html	source-translation		中身（原典を読む）
+translations/james-substance-and-shadow-ja.html	translations/james-substance-and-shadow-ja.html	source-translation		中身（原典を読む）
+translations/kolliker-darwinsche-schopfungstheorie-ja.html	translations/kolliker-darwinsche-schopfungstheorie-ja.html	source-translation		中身（原典を読む）
+translations/kronig-theorie-der-gase-ja.html	translations/kronig-theorie-der-gase-ja.html	source-translation		中身（原典を読む）
+translations/mandeville-grumbling-hive-ja.html	translations/mandeville-grumbling-hive-ja.html	source-translation		中身（原典を読む）
+translations/mansel-limits-of-religious-thought-ja.html	translations/mansel-limits-of-religious-thought-ja.html	source-translation		中身（原典を読む）
+translations/maxwell-dynamical-theory-of-gases-ja.html	translations/maxwell-dynamical-theory-of-gases-ja.html	source-translation		中身（原典を読む）
+translations/mill-examination-of-hamilton-ja.html	translations/mill-examination-of-hamilton-ja.html	source-translation		中身（原典を読む）
+translations/naegeli-abstammungslehre-ja.html	translations/naegeli-abstammungslehre-ja.html	source-translation		中身（原典を読む）
+translations/newcomb-political-economy-ja.html	translations/newcomb-political-economy-ja.html	source-translation		中身（原典を読む）
+translations/peirce-evolutionary-love-ja.html	translations/peirce-evolutionary-love-ja.html	source-translation		中身（原典を読む）
+translations/peirce-glassy-essence-ja.html	translations/peirce-glassy-essence-ja.html	source-translation		中身（原典を読む）
+translations/peirce-law-of-mind-ja.html	translations/peirce-law-of-mind-ja.html	source-translation		中身（原典を読む）
+translations/quetelet-lettres-probabilites-ja.html	translations/quetelet-lettres-probabilites-ja.html	source-translation		中身（原典を読む）
+translations/rankine-mechanical-action-of-heat-ja.html	translations/rankine-mechanical-action-of-heat-ja.html	source-translation		中身（原典を読む）
+translations/thomson-heat-ja.html	translations/thomson-heat-ja.html	source-translation		中身（原典を読む）
+translations/weismann-significance-of-sexual-reproduction-ja.html	translations/weismann-significance-of-sexual-reproduction-ja.html	source-translation		中身（原典を読む）
+translations/william-james-self-ja.html	translations/william-james-self-ja.html	source-translation		中身（原典を読む）
 reader/buckle-history-of-civilization-ja.html	redirects/reader/buckle-history-of-civilization-ja.html	redirect		印
 reader/carus-onslaught-on-necessity-ja.html	redirects/reader/carus-onslaught-on-necessity-ja.html	redirect		印
 reader/clausius-art-der-bewegung-ja.html	redirects/reader/clausius-art-der-bewegung-ja.html	redirect		印
@@ -216,10 +216,10 @@ reader/rankine-mechanical-action-of-heat-ja.html	redirects/reader/rankine-mechan
 reader/thomson-heat-ja.html	redirects/reader/thomson-heat-ja.html	redirect		印
 reader/weismann-significance-of-sexual-reproduction-ja.html	redirects/reader/weismann-significance-of-sexual-reproduction-ja.html	redirect		印
 reader/william-james-self-ja.html	redirects/reader/william-james-self-ja.html	redirect		印
-src/backgrounds/frame.html	src/backgrounds/frame.html	system		印（sitemap に無く、リンクも無い）
-src/backgrounds/intro-samples.html	src/backgrounds/intro-samples.html	system		印（sitemap に無く、リンクも無い）
-src/backgrounds/membrane-tune.html	src/backgrounds/membrane-tune.html	system		印（sitemap に無く、リンクも無い）
-src/backgrounds/samples.html	src/backgrounds/samples.html	system		印（sitemap に無く、リンクも無い）
-src/backgrounds/studio.html	src/backgrounds/studio.html	system		印（sitemap に無く、リンクも無い）
-src/shaders/diag.html	src/shaders/diag.html	system		印（sitemap に無く、リンクも無い）
+src/backgrounds/frame.html	src/backgrounds/frame.html	（公開しない）		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
+src/backgrounds/intro-samples.html	src/backgrounds/intro-samples.html	（公開しない）		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
+src/backgrounds/membrane-tune.html	src/backgrounds/membrane-tune.html	（公開しない）		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
+src/backgrounds/samples.html	src/backgrounds/samples.html	（公開しない）		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
+src/backgrounds/studio.html	src/backgrounds/studio.html	（公開しない）		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
+src/shaders/diag.html	src/shaders/diag.html	（公開しない）		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
 content/experiments/emotion-sphere.html	content/experiments/emotion-sphere.html	reading		残り（本文を持つ）

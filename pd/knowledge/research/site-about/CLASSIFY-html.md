@@ -118,14 +118,17 @@ Wiki・cs・as・ks・blog は、別のコンテナなので外す（図 2）。
 - **H4 本文の無いページ**：information-processing-patterns は、章がすべて「工事中」。
 - **H5 決まりの文書が古い**：psyche-effectuation は目印を持つが、`structure.md` の「どのページか」に無い。
 
-### 判定を pjdhiro に残すもの
+### pjdhiro が決めたこと（2026-12-16）
 
-- 外の物差しでこのサイトの範囲を測ったページ（competency-frameworks・kaken-map・talent-management・wef-2027-skills・business-design-syllabus・material-checklist）は、§1 の問い（このサイトそのものを知るために来るか）に当てて、サイトの説明にした。読み物にするなら、問いを直す。
-- 原典の訳は、読み物にした。原典の訳を一つの種類にするかは、決めていない。
+- 外の物差しでこのサイトの範囲を測ったページ（competency-frameworks・kaken-map・talent-management・wef-2027-skills・business-design-syllabus・material-checklist）は、§1 の問いのとおりサイトの説明。
+- 原典の訳は、読み物から分けて一つの種類（`source-translation`）にする。元との関係の印は付けない（種類が関係を含む）。
+- H3：開発用の見本（src/ の HTML 6 枚）と、しまったページ（reader/archive/ の 2 枚）は、公開から外す（`pages.yml` で出さない。git には残す）。
+- H4：information-processing-patterns は、工事中（noindex）のまま出しておく。
+- 種類は、目次・概念ページ・やり方の紹介・読み物・原典の訳・参照・道具・サイトの説明・転送・仕組みの十。
 
 ## 4. HTML の決まり（この分析から）
 
-1. **どの公開の HTML にも、種類を一つ書く**：`<head>` の viewport の次に `<meta name="pd-page-kind" content="…">`。値は `map`・`concept`・`pjdhiro-method`・`reading`・`reference`・`tool`・`site`・`redirect`・`system` のどれか。雛形に書き、生成物に手で書かない。
-2. **元のあるページは、関係も書く**：`<meta name="pd-page-relation" content="…">`。値は `translation`・`source-translation`・`derived`。
-3. **JSON-LD の型は種類から決まる**：map は CollectionPage。site は、このサイトについてだけ AboutPage で、ほかは Article。concept は Article に、mainEntity の DefinedTerm を付ける。pjdhiro-method・reading・reference・tool は Article（読み物の一本だけ ScholarlyArticle）。redirect・system は持たない。
-4. **検査**：`scripts/check-page-kinds.py` が、公開される HTML のすべてについて、1〜3 を見る。check.sh から回す。
+1. **どの公開の HTML にも、種類を一つ書く**：`<head>` の viewport の次に `<meta name="pd-page-kind" content="…">`。値は `map`（目次）・`concept`（概念ページ）・`pjdhiro-method`（やり方の紹介）・`reading`（読み物）・`source-translation`（原典の訳）・`reference`（参照）・`tool`（道具）・`site`（サイトの説明）・`redirect`（転送）・`system`（仕組み）のどれか。雛形に書き、生成物に手で書かない。
+2. **元のあるページは、関係も書く**：`<meta name="pd-page-relation" content="…">`。値は `translation`・`derived`（原典の訳は種類で表す）。
+3. **JSON-LD の型は種類から決まる**：map は CollectionPage。site は、このサイトについてだけ AboutPage で、ほかは Article。concept は Article に、mainEntity の DefinedTerm を付ける。pjdhiro-method・reading・source-translation・reference・tool は Article（読み物の一本だけ ScholarlyArticle）。redirect・system は持たない。
+4. **検査**：`scripts/check-page-kinds.py` が、公開される HTML のすべてについて、1〜3 を見る（`pages.yml` が出さない見本と archive は除く）。check.sh から回す。
