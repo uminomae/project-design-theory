@@ -13,6 +13,7 @@ READER を更新したら本スクリプトを再実行して LP を追随させ
 """
 import html as htmllib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -527,7 +528,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 何をつくるかと、何を観るか（ノート・エフェクチュエーションと心の現状分析手法を重ねる・日本語だけ・2026-12-14・付箋 i20261214081022ew4）
+        # エフェクチュエーションを実際にやるときの、細かな知識（ガイド・旧題「何をつくるかと、何を観るか」・日本語だけ・2026-12-14・付箋 i20261214081022ew4）
         ROOT / "knowledge/research/psyche-effectuation/READER-psyche-effectuation.md",
         ROOT / "scripts/reader-psyche-effectuation-template.html",
         ROOT / "reader/psyche-effectuation.html",
@@ -1035,6 +1036,14 @@ PAGES = [
         ROOT / "knowledge/research/talent-management/READER-talent-management.md",
         ROOT / "scripts/reader-talent-management-template.html",
         ROOT / "reader/talent-management.html",
+        "flow",
+    ),
+    (
+        # 用語集：概念ページの語と一旦の定義の並び（2026-12-16・site-about/MATCH-dita.md）。
+        # 正本は scripts/build-glossary.py が概念ページの生成物から作る。main が、ほかのページの後で作り直してから組む
+        ROOT / "knowledge/research/concept-pages/READER-glossary.md",
+        ROOT / "scripts/reader-glossary-template.html",
+        ROOT / "reader/glossary.html",
         "flow",
     ),
     (
@@ -2126,6 +2135,7 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     page = mark_overview(page, STYLE)
     page = mark_overview_end(page)
     page = mark_llm_handover(page, OUT.name)
+    page = mark_trail(page, OUT)
     # 概念ページの創造の5段階の章（concept_pages_markup の図）は、reader-peek.js の図の小窓で開く。
     # 雛形がまだ読み込んでいなければ、reader-flow.js の後に足す（2026-12-09）
     if f'id="{concept_pages_markup.FIVE_FIG_ID}"' in page and "reader-peek.js" not in page:
@@ -2247,17 +2257,80 @@ def mark_overview_end(page: str) -> str:
 
 
 # やり方の紹介のページの「LLM への申し送り事項」（docs/rules/structure.md の「やり方の紹介のページ」・2026-12-13）。
-# 雛形の head に目印 <meta name="pd-page-kind" content="pjdhiro-method"> があるページにだけ、
+# 雛形の head に目印 <meta name="pd-page-subject" content="pjdhiro-method"> があるページにだけ、
 # 概要のすぐ後・本文の前に入れ物を一つ組む。中身の正本は llm-handover.json（鍵は生成物のファイル名）。
 # 入れ物は人にも見える閉じた畳み。目印のあるページには必ず置く（申し送りが無いページは items を空にし、「無し」と出す）。
 # 目印と正本の片方だけなら止める
-METHOD_MARK = '<meta name="pd-page-kind" content="pjdhiro-method">'
+METHOD_MARK = '<meta name="pd-page-subject" content="pjdhiro-method">'
 HANDOVER_JSON = ROOT / "knowledge/research/method-pages/llm-handover.json"
 HANDOVER_ID = "llm-handover"
 HANDOVER_TEXT = {
     "ja": {"title": "LLM への申し送り事項", "none": "無し"},
     "en": {"title": "Notes handed over to LLMs", "none": "None"},
 }
+
+
+# 並びの案内（2026-12-16・pd/knowledge/research/site-about/MATCH-dita.md）。
+# 棚（READER-shelf-*.md）の箇条に載るページに、その棚へ戻るリンクと、同じ棚の前後のページへのリンクを置く。
+# DITA の map の入れ子から生まれる parent・previous・next のリンクに当たる。棚の箇条の順が並びの順。
+# 棚の箇条の行の頭のリンク（「- [題](x.html)」）だけを数え、文の中のリンクは数えない。置き場は本文（article）の後・footer の前
+SHELF_DIR = ROOT / "knowledge/research/reader-shelves"
+TRAIL_TEXT = {
+    "ja": {"aria": "この並び", "label": "この並び", "prev": "前へ", "next": "次へ"},
+    "en": {"aria": "This series", "label": "This series", "prev": "Previous", "next": "Next"},
+}
+_SHELVES: "list | None" = None
+
+
+def shelves() -> list:
+    """[(棚の題, 棚の HTML, [(題, ページの HTML), …]), …]。ページは resolve した Path。"""
+    global _SHELVES
+    if _SHELVES is None:
+        _SHELVES = []
+        for md in sorted(SHELF_DIR.glob("READER-shelf-*.md")):
+            text = md.read_text(encoding="utf-8")
+            head = re.search(r"^# (.+)$", text, re.M)
+            if not head:
+                sys.exit(f"ERROR: 棚の正本に題（# ）が無い（{md.name}）")
+            shelf_html = (ROOT / "reader" / (md.stem.removeprefix("READER-") + ".html")).resolve()
+            items, seen = [], set()
+            for m in re.finditer(r"^[ \t]*- \[([^\]]+)\]\(([^)#\s:]+\.html)\)", text, re.M):
+                path = (ROOT / "reader" / m.group(2)).resolve()
+                if path in seen or path == shelf_html or not path.exists():
+                    continue
+                seen.add(path)
+                items.append((re.sub(r"[*_`]", "", m.group(1)), path))
+            _SHELVES.append((head.group(1).strip(), shelf_html, items))
+    return _SHELVES
+
+
+def mark_trail(page: str, out: Path) -> str:
+    """棚に載るページの、本文の後に並びの案内を置く。どの棚にも載らないページは、そのまま返す。"""
+    me = out.resolve()
+    lang = "en" if re.search(r'<html[^>]*\blang="en', page) else "ja"
+    t = TRAIL_TEXT[lang]
+    rel = lambda p: htmllib.escape(os.path.relpath(p, me.parent))
+    rows = []
+    for title, shelf_html, items in shelves():
+        at = next((i for i, (_, p) in enumerate(items) if p == me), None)
+        if at is None:
+            continue
+        cells = [f'<span class="reader-trail__label">{t["label"]}</span>'
+                 f'<a class="reader-trail__up" href="{rel(shelf_html)}">{htmllib.escape(title)}</a>']
+        if at > 0:
+            pt, pp = items[at - 1]
+            cells.append(f'<a class="reader-trail__prev" rel="prev" href="{rel(pp)}">← {t["prev"]}：{htmllib.escape(pt)}</a>')
+        if at + 1 < len(items):
+            nt, np_ = items[at + 1]
+            cells.append(f'<a class="reader-trail__next" rel="next" href="{rel(np_)}">{t["next"]}：{htmllib.escape(nt)} →</a>')
+        rows.append('<p class="reader-trail__row">' + "".join(cells) + "</p>")
+    if not rows:
+        return page
+    foot = '<footer class="reader-footer">'
+    if foot not in page:
+        sys.exit(f"ERROR: {out.name} は棚に載るのに、並びの案内を置く所（{foot}）が無い")
+    nav = f'<nav class="reader-trail" aria-label="{t["aria"]}">' + "".join(rows) + "</nav>\n            "
+    return page.replace(foot, nav + foot, 1)
 
 
 def mark_llm_handover(page: str, name: str) -> str:
@@ -2272,8 +2345,8 @@ def mark_llm_handover(page: str, name: str) -> str:
         sys.exit(f"ERROR: {name} の雛形に目印があるのに、llm-handover.json に行が無い（申し送りが無いなら items を空に）")
     if f'id="{HANDOVER_ID}"' in page:
         return page
-    if 'data-page-kind="pjdhiro-method"' not in page:
-        sys.exit(f"ERROR: {name} の雛形の <body> に data-page-kind=\"pjdhiro-method\" が無い")
+    if 'data-page-subject="pjdhiro-method"' not in page:
+        sys.exit(f"ERROR: {name} の雛形の <body> に data-page-subject=\"pjdhiro-method\" が無い")
     lang = entry.get("lang", "ja")
     text = HANDOVER_TEXT[lang]
     items = entry.get("items") or []
@@ -2309,6 +2382,8 @@ _REVIEW_RE = re.compile(r"(最終レビュー：).*?(<br>)")
 
 
 def _mask_meta(s: str) -> str:
+    # 並びの案内（mark_trail）は中身でないので、変わっても日付を進めない
+    s = re.sub(r'<nav class="reader-trail".*?</nav>\n?', "", s, flags=re.S)
     s = re.sub(r' <span class="reader-version" [^>]*>[^<]*</span>', "", s)
     s = _VERSION_RE.sub(lambda m: (m.group(1) or m.group(3)) + "\x01" + (m.group(2) or m.group(4)), s)
     return _REVIEW_RE.sub(lambda m: m.group(1) + "\x01" + m.group(2), s)
@@ -2336,9 +2411,19 @@ def update_sitemaps() -> None:
         sys.exit("ERROR: scripts/build-sitemaps.mjs が止まった（上の知らせを見る）")
 
 
+GLOSSARY_OUT = ROOT / "reader/glossary.html"
+
+
 def main() -> None:
     for src, tpl, out, style in PAGES:
+        if out == GLOSSARY_OUT:
+            continue
         build(src, tpl, out, style)
+    # 用語集は概念ページの生成物から作るので、ほかのページの後に正本を作り直して組む
+    subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "build-glossary.py")], check=True)
+    for src, tpl, out, style in PAGES:
+        if out == GLOSSARY_OUT:
+            build(src, tpl, out, style)
     # 読み物を作り直したら、ページの概要（モーダル）とサイト内検索の索引も作り直す。新しいページはここで自動で入る（2026-12-10）
     for script in ("build-page-summaries.py", "build-search-index.py"):
         subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / script)], check=True)

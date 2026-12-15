@@ -3,7 +3,7 @@
 # 1. 欄にかなが一字も無ければ止める：pjdhiro への返事は日本語（メモリ「返答は日本語」）。長いセッションの後半で、
 #    箱の recap・ask・ボタンが英語になるのを、確認の文では四度止められなかった。
 # 2. wrap_up に問い（ask）があれば、止めずに知らせを返す：頼まれた作業の範囲に残った小さな項目を「しますか」と聞いていないか
-#    （corrections.md の型 P・corrections-repeats.md の 2026-12-14）。判断は判断のページで聞く（stance 2-8）。
+#    （corrections.md の型 P・docs/rules/records/corrections-repeats.md の 2026-12-14）。判断は判断のページで聞く（stance 2-8）。
 python3 -c '
 import json, re, sys
 d = json.load(sys.stdin)
@@ -27,5 +27,5 @@ if bad:
     sys.exit(2)
 if tool.endswith("wrap_up") and (inp.get("ask") or "").strip():
     print(json.dumps({"hookSpecificOutput": {"hookEventName": "PreToolUse", "additionalContext":
-        "知らせ（型 P）：この問いは、取り消せない・価値判断・公開・しっくり感のどれかに当たるか。頼まれた作業の範囲に残った項目なら、聞かずに済ませて伝える。専門の語には何のためのものかを一言添える。"}}, ensure_ascii=False))
+        "知らせ（型 P）：この問いは、取り消せない・価値判断・新しいページを初めて読者に出すか・しっくり感のどれかに当たるか。頼まれた作業の範囲に残った項目なら、聞かずに済ませて伝える。専門の語には何のためのものかを一言添える。"}}, ensure_ascii=False))
 '

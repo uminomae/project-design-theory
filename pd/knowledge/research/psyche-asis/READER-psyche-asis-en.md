@@ -229,7 +229,7 @@ pjdhiro lists things such as these.<!--出どころ:発言 2026-12-10-->
 
 ### Guessing
 
-- Words close to a hole one wants to protect may arrive as something different, even when they are the same words
+- Words that stimulate the hole a person is protecting may arrive like blame or a threat, even when they are the same words
 - If pressure exceeds tolerance, both the way words are received and the way feelings are handled may lean toward defense
 
 ## pjdhiro models with three axes — psychodynamics

@@ -33,8 +33,9 @@ run "pd：章を指すカードの題と URL の行" python3 -I pd/scripts/linkc
 run "pd：進化的な愛の引いている文献の訳の一覧" python3 -I pd/scripts/cited-translations-check.py
 # Love駆動開発の版番号（1.xxx）が、正本とテンプレートに触れた commit の数と合うか。1.500 に届いたら、2.x にするかを
 # pjdhiro に諮る知らせも出す（pd/scripts/reader_version.py・docs/rules/decisions.md・pjdhiro 2026-11-13）。
-# 毎回読む芯（docs/rules/stance-core.md・corrections-core.md）が正本と食い違っていないか（2026-11-19・付箋帳 i20261118130216b6l）。
-run "規約：毎回読む芯が正本と一致" python3 -I scripts/rules-core.py --check
+# 毎回読む芯（docs/rules/core.md）と CLAUDE.md が字数の上限の中か。芯は上限を超えたら、足す前に削る
+# （規約の見直しの決めたこと 3・手順 4 で上限を決めた・2026-12-16）。
+run "規約：芯と CLAUDE.md の字数の上限" python3 -I scripts/check-core-size.py
 run "pd：読み物の版番号" python3 -I pd/scripts/reader_version.py --check
 run "目標の段：学問の地図と誤解の台帳の表が TSV と合う（RELEASE-STAGES 3.2・3.3）" python3 -I scripts/release-maps.py --check
 run "blog：一覧のカードが記事の頭の meta と合う" python3 -I scripts/blog-index.py --check
@@ -75,14 +76,20 @@ run "cs・as：記録が書いた wiki の誤りの残り（知らせるだけ�
 # 公開のページと記録について、今は当たりがあるので、落とさずに数を知らせる三つ（2026-11-10・#111）：
 # 読み物と入口の本文の今までの repo の名前・公開の調査の記録の作業の節・読み物の表の横送り。
 # 当たりが 0 になったものは、--strict <名前> を付けて「止める」に上げる（名前は names・sections・tables）。
-# 記録の作業の節は 2026-11-10 に 0 になったので、止める（--strict sections）。ほかの二つは知らせるだけ。
+# 記録の作業の節は 2026-11-10 に 0 になったので、止める（--strict sections）。今までの repo の名前は 2026-12-16 に止めるに上げた。
 # 工事中（noindex）のページを llms.txt・llms-full.txt の「工事中」の節に並べたか、その節の外の一覧に置いていないか。
 # noindex は検索エンジンに出さないためだけのもので、LLM には工事中と分かる節で読ませる（writing.md §6-7・2026-12-09）。
 run "llms：工事中（noindex）のページの節" node scripts/llms-drafts.mjs --check
 # sitemap（pd・cs・ks・as）が公開する全ページを持つか（noindex のページも前準備として入れる）。新しいページの漏れ・
 # もう無いページ・最終更新の日付とのずれ・入れるか外すかの決まっていない公開の html を止める（pjdhiro 2026-12-10）。
 run "sitemap：公開する全ページ" node scripts/build-sitemaps.mjs --check
-run "公開のページと記録（作業の節と、Issue・探索の記録を読者に指すものと、読み物の印と noindex の食い違いは止める。ほかは知らせるだけ）" node scripts/check-public-notices.mjs --strict sections,workrefs,stage
+run "pd：公開の HTML の種類の印と JSON-LD の型（CLASSIFY-html.md §4）" python3 -I scripts/check-page-kinds.py
+run "pd：用語集が今の概念ページと合う（build-glossary.py）" python3 -I pd/scripts/build-glossary.py --check
+# 今までの repo の名前は 2026-12-16 に 0 になったので、止める（--strict names・規約の見直しの手順 5）。表の横送りは知らせるだけ。
+run "公開のページと記録（作業の節と、今までの repo の名前と、Issue・探索の記録を読者に指すものと、読み物の印と noindex の食い違いは止める。表の横送りは知らせるだけ）" node scripts/check-public-notices.mjs --strict sections,names,workrefs,stage
+# ChatGPT のレビューの答えがあるのに、レビューの台帳（pd/content/reviews.json）にその版か後の版の行が無い読み物の数。
+# 手元の .cache/chatgpt-review/box だけを見るので、GitHub Actions では見ない。止めずに知らせるだけ（型 K の K0・規約の見直しの手順 5・2026-12-16）。
+run "pd：レビューの答えがあるのに台帳に無い読み物（知らせるだけ）" python3 -I scripts/check-review-ledger.py --count
 # 読み物の「ざっくりいうと」が一段落 140 字・五段落（ふだんは三段落）を超えるページの数。止めずに知らせるだけ（writing.md §5-16・2026-11-27）。0 になったら止めるに上げる。
 run "pd：ざっくりいうとの長さ（知らせるだけ）" python3 -I pd/scripts/gist-length-check.py --count
 # 概念ページの穴（必ず置く部品が無い・部分的）の数と、穴の表の auto が古いページ・食い違いの数。止めずに知らせるだけ
@@ -119,7 +126,7 @@ run "pd：読み物に本文を確かめていない出典が無い" unverified_
 
 # 読み物の地の文で、人の気持ちや傾向を「〜のは、自然なことです」「〜のは当然です」と言い切っていないか（型 E）。
 # 型 E の例に「自然です」があったのに、正解を求める読み手を責めない言い方を探して、一般に言い切る一文を足した
-# （2026-12-14・AI 壁打ちを調査に使う。docs/rules/corrections-repeats.md）。見立てとして書くなら「〜ことはあります」などにする。
+# （2026-12-14・AI 壁打ちを調査に使う。docs/rules/records/corrections-repeats.md）。見立てとして書くなら「〜ことはあります」などにする。
 natural_assertion() {
   local hits
   hits=$(git grep -n -I -E 'のは、?(自然|当然)(なこと|のこと)?です' -- 'pd/knowledge/research/*/READER-*.md' 'pd/reader/*.html' 'cs/reader/*.html' 'pd/index.html')

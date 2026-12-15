@@ -1,6 +1,6 @@
 # 読み物の組み立てと目次
 
-読み物（`pd/reader/` ほか、正本 `READER-*.md` から `pd/scripts/build-reader-lp.py` で組むページ）の、部・章・節・畳みの使い分けと、目次に何を出すかの決まり。読み物の部・章・節を立てる・組み直すとき、目次を触るときに読む（2026-12-07）。見た目と部品のクラスは `pd/docs/DESIGN-RULES.md` §13・§16、書き方は `writing.md` §5。
+台帳（芯 `core.md` 8 部の索引から引く）。読み物（`pd/reader/` ほか、正本 `READER-*.md` から `pd/scripts/build-reader-lp.py` で組むページ）の、部・章・節・畳みの使い分けと、目次に何を出すかの決まり。読み物の部・章・節を立てる・組み直すとき、目次を触るときに読む（2026-12-07）。見た目と部品のクラスは `pd/docs/DESIGN-RULES.md` §13・§16、書き方は `writing.md` §5。
 
 ## 段の使い分け
 
@@ -44,8 +44,8 @@
 ## くり返しと断りの置き場
 
 - 同じページに全文がある原典の記述を、表の列でもう一度全文で出さない。列は、記述に振った番号と短い見出しの札に縮め、押すと、その記述を含む一段上（面などの括り）を小窓で開き、指した記述に印を付けてそこまで送る。周りも読めるように、記述一つだけを抜き出さない。頁で指さない（小窓の中で探しにくい）。原典と推測の一対は行ごとに保つ（2026-12-11・心の状態で言葉はどう誤解されるのか）。
-- どの項目にも当たる断りは、ページの頭に一度だけ置き、項目の畳みごとにくり返さない。項目ごとの特記事項は、閉じた畳みに入れる（2026-12-11）。
-- 章の頭の段に断りを詰めない。頭は一文にし、読み方の断りは出典の畳みに箇条で置く（2026-12-11）。
+- どの項目にも当たる断りは、ページ全体の状態なら題の上の帯の注記、作り方・確かめ方なら巻末の「このページについて」に一度だけ置き（2026-12-16・置き場の表）、項目の畳みごとにくり返さない。項目ごとの特記事項は、閉じた畳みに入れる（2026-12-11）。
+- 章の頭の段に断りを詰めない。頭は一文にし、段の限界・推測の断りは、段の後ろの小さな畳み「注 — 」に一度だけ置く。図表の読み方は題の近くの i の小窓（2026-12-11・2026-12-16 に置き場の表で改めた）。
 - 表のセルに文が二つ以上あるときは、文を消さずにセルの中の箇条に割る（2026-12-11）。
 - 表の列の読み方は、文でなく凡例の箇条にする。題の下の情報（載っている所など）は、ラベル付きの一行にし、題にある情報をくり返さない（2026-12-11）。
 
@@ -56,12 +56,22 @@
 - 置いたら、正本の頭に `<!--文章の決まり：…writing-rules.json…-->` の印を置き、`decisions.md` のそのページの行は判定（題・公開・しっくり感）とファイルを指す一文に縮める。同じ決めを二か所に書かない。
 - `bash scripts/check.sh` が、JSON として読めるか・入れ物に id と決まりがあるか・正本の頭の印・指している文書があるかを見る（`scripts/check-writing-rules.py`）。
 
+## ページの種類の印（どの公開の HTML にも）
+
+公開される HTML は、どれも種類を一つ持つ（2026-12-15）。種類と基準・当てはめ・分析は `pd/knowledge/research/site-about/CLASSIFY-html.md`、ファイルごとの表は同じ所の `CLASSIFY-html.tsv`。
+
+- **印**：`<head>` の viewport の次に `<meta name="pd-page-kind" content="…">`。種類は中身の型で決め、DITA 1.3 の型にそろえる（2026-12-16・`pd/knowledge/research/site-about/MATCH-dita.md`）。値は `map`（目次）・`concept`（説明。読み物・やり方の紹介・このサイトの説明）・`term`（概念ページ。concept を特殊化した型で、語の定義を持つ）・`reference`（参照。文献の表と、外の物差しにページを当てた表）・`topic`（どの型にも当たらないもの。原典の訳と道具）・`redirect`（転送）・`system`（仕組み）。雛形に書き、生成物に手で書かない（雛形の無いページだけ、ページに書く）。
+- **読み手の目的・主題・元との関係は属性**：種類の印の次に、当たるものだけを書く。`<meta name="pd-page-relation" content="translation|derived|source-translation">`（翻訳・派生〔分けた章・やさしく読む版・まとめ・出典〕・原典の訳）、`<meta name="pd-page-subject" content="pjdhiro-method|this-site">`（やり方の紹介・このサイトの説明）、`<meta name="pd-page-form" content="tool">`（道具）。読み手に見せる種類の名（やり方の紹介・原典の訳・サイトの説明・道具）は、この属性から読む。
+- **JSON-LD の型は種類から**：map は CollectionPage、about だけ AboutPage、ほかは Article（読み物の一本だけ ScholarlyArticle）。term は mainEntity に DefinedTerm。検索に出さないページは JSON-LD を持たなくてよい。
+- **公開しないもの**：開発用の見本（`pd/src/` の HTML）と、しまったページ（`pd/reader/archive/`）は `pages.yml` で出さない（2026-12-16）。
+- **検査**：`scripts/check-page-kinds.py`（check.sh から回る）。ページを足すときは、まず種類を決めて印を書く。
+
 ## やり方の紹介のページ（LLM への申し送り事項の畳み）
 
 pjdhiro のやり方を一事例として紹介するページ（やり方の紹介のページ）の、ページ構造の決まり（2026-12-13）。
 
-- **どのページか**：今は Love駆動開発（`love-driven-dev.html`・`-en.html`）と、心の現状分析手法（解説 `psyche-asis.html`・`-en.html` と、まとめ `psyche-asis-summary.html`）と、AI 協働のやり方の記事（AI協働の進め方 `ai-collab.html`・`-en.html`〔2026-12-14〕・AI 壁打ちを調査に使う `ai-kabeuchi.html`・`-en.html`・AI 壁打ちで自己分析 `ai-kabeuchi-self.html`・`-en.html`〔2026-12-14〕）。概念ページ（語を定義するページ・`concept-pages.md`）とは別の種類で、一つのページを両方に入れない。Love駆動開発を分けたページ（`ldd-*.html`）は、題材の章を外に出したもので、やり方の紹介そのものではないので入れない。
-- **目印**：雛形の `<head>`（viewport の次）に `<meta name="pd-page-kind" content="pjdhiro-method">`、`<body>` に `data-page-kind="pjdhiro-method"` を置く。雛形に書き、生成物には手で書かない。種類に入れるときは二つと、下の正本の行を足す。外すときは三つとも外す。
+- **どのページか**：今は Love駆動開発（`love-driven-dev.html`・`-en.html`）と、心の現状分析手法（解説 `psyche-asis.html`・`-en.html` と、まとめ `psyche-asis-summary.html`）と、AI 協働のやり方の記事（AI協働の進め方 `ai-collab.html`・`-en.html`〔2026-12-14〕・AI 壁打ちを調査に使う `ai-kabeuchi.html`・`-en.html`・AI 壁打ちで自己分析 `ai-kabeuchi-self.html`・`-en.html`〔2026-12-14〕）と、何をつくるかと、何を観るか（`psyche-effectuation.html`）。概念ページ（語を定義するページ・`concept-pages.md`）とは別の種類で、一つのページを両方に入れない。Love駆動開発を分けたページ（`ldd-*.html`）は、題材の章を外に出したもので、やり方の紹介そのものではないので入れない。
+- **目印**：雛形の `<head>`（種類の印 `concept` の次）に `<meta name="pd-page-subject" content="pjdhiro-method">`、`<body>` に `data-page-subject="pjdhiro-method"` を置く（2026-12-16 に、種類から主題の属性へ移した）。雛形に書き、生成物には手で書かない。種類に入れるときは二つと、下の正本の行を足す。外すときは三つとも外す。
 - **畳みは必ず置く**：目印のあるページは、概要のすぐ後、本文が始まる前に、閉じた畳み「LLM への申し送り事項」（英語は「Notes handed over to LLMs」。`details#llm-handover`）を一つ持つ。申し送りが無いときも畳みは置き、中に「無し」（英語は「None」）と書く。目印と正本の片方だけ・置く所が無いときは、`build-reader-lp.py` が止める。
 - **人にも見せる**：LLM への配慮は隠さず、人にも見える畳みにする。人の読む流れは、閉じた畳みで妨げない。
 - **置き場**：概要の終わりの区切り（`.reader-overview-end`）の前。区切りの無いページ（まとめのページのカード）は、最初のカード（入口の一枚）のすぐ後。

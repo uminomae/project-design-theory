@@ -38,13 +38,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
-    <meta name="pd-page-kind" content="pjdhiro-method">
-    <title>心の現状分析手法（まとめ） | Project Design</title>
+    <meta name="pd-page-kind" content="concept">
+    <meta name="pd-page-subject" content="pjdhiro-method">
+    <meta name="pd-page-relation" content="derived">
+    <title>心の現状分析手法（まとめ） | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="心の現状分析手法の、入口かつまとめのページ。人の心の、いまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する）を重ねて見る pjdhiro のやり方を、コンパクトにまとめた。詳しくは解説のページへ。">
+    <meta name="description" content="心の現状分析手法の、入口かつまとめのページ。人の心の、いまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する）を、関数のようにつないで同時に回す、pjdhiro の心の現状分析のフレームワークを、コンパクトにまとめた。詳しくは解説のページへ。">
     <meta property="og:title" content="心の現状分析手法（まとめ）">
-    <meta property="og:description" content="心の現状分析手法の、入口かつまとめのページ。人の心の、いまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する）を重ねて見る pjdhiro のやり方を、コンパクトにまとめた。詳しくは解説のページへ。">
+    <meta property="og:description" content="心の現状分析手法の、入口かつまとめのページ。人の心の、いまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する）を、関数のようにつないで同時に回す、pjdhiro の心の現状分析のフレームワークを、コンパクトにまとめた。詳しくは解説のページへ。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
@@ -54,11 +56,11 @@
     <meta property="og:image:alt" content="心の現状分析手法の図。縦は心の層、横は自分と相手。五つの見方をその平面に置き、見方どうしの関係を矢印で示す">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="心の現状分析手法（まとめ）">
-    <meta name="twitter:description" content="心の現状分析手法の、入口かつまとめのページ。人の心の、いまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する）を重ねて見る pjdhiro のやり方を、コンパクトにまとめた。詳しくは解説のページへ。">
+    <meta name="twitter:description" content="心の現状分析手法の、入口かつまとめのページ。人の心の、いまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する）を、関数のようにつないで同時に回す、pjdhiro の心の現状分析のフレームワークを、コンパクトにまとめた。詳しくは解説のページへ。">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/psyche-asis.png">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-12">
-    <meta property="article:modified_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-16">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -71,15 +73,15 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "TechArticle",
+          "@type": "Article",
           "headline": "心の現状分析手法（まとめ）",
-          "description": "心の現状分析手法の、入口かつまとめのページ。人の心の、いまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する）を重ねて見る pjdhiro のやり方を、コンパクトにまとめた。詳しくは解説のページへ。",
-          "keywords": "心理の現状分析, プロジェクトデザイン, 現状分析, 人間関係のスキル, 対人スキル, PMBOK 第 7 版, 止観, エニアグラム, リソ, 健全さのレベル, 自我の発達段階, クック＝グロイター, 守りたい穴, 脆弱性, 耐性, ストレス, 感情処理, 力動, 新田信也, 素朴体験論",
+          "description": "心の現状分析手法の、入口かつまとめのページ。人の心の、いまの状態を、五つの見方（初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する）を、関数のようにつないで同時に回す、pjdhiro の心の現状分析のフレームワークを、コンパクトにまとめた。詳しくは解説のページへ。",
+          "keywords": "心理の現状分析, プロジェクトデザイン, 現状分析, 現状分析のフレームワーク, 現状分析の手法, 人間関係のスキル, 対人スキル, PMBOK 第 7 版, 止観, エニアグラム, リソ, 健全さのレベル, 自我の発達段階, クック＝グロイター, 守りたい穴, 脆弱性, 耐性, ストレス, 感情処理, ラポール, プルチックの感情の輪, 力動, 新田信也, 精神分析統合理論, 素朴体験論",
           "url": "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-12",
-          "dateModified": "2026-12-14",
+          "dateModified": "2026-12-16",
           "image": "https://uminomae.github.io/project-design-theory/assets/ogp/psyche-asis.png",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "心理の現状分析"}, {"@type": "Thing", "name": "止観"}, {"@type": "Thing", "name": "エニアグラム"}, {"@type": "Thing", "name": "人間関係のスキル"}],
@@ -91,7 +93,7 @@
     }
     </script>
 </head>
-<body class="reader-flow" data-page-kind="pjdhiro-method">
+<body class="reader-flow" data-page-subject="pjdhiro-method">
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
@@ -106,13 +108,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5）が調査し、執筆しています。</b>最終更新：2026-12-14<br>
+                <b>この記事は AI（Claude Opus 5.5）が調査し、執筆しています。</b>最終更新：2026-12-16<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/psyche-asis/READER-psyche-asis-summary.md">ver. 1.013</a>／<a href="about.html#shikkuri">しっくり感</a>（pjdhiro）・2026-12-13・<a href="https://github.com/uminomae/project-design-theory/blob/9dc60abb117a73299dee0fad48ea65bca096efba/pd/knowledge/research/psyche-asis/READER-psyche-asis-summary.md">ver. 1.009</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/psyche-asis/psyche-asis.json">GitHub の原稿</a>
             </div>
             <header class="reader-hero" id="overview">
-                <h1>心の現状分析手法（まとめ） <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
+                <h1>心の現状分析手法（まとめ） <span class="reader-version" data-reader-version="1.018" title="版。直すたびに 0.001 上がります">ver. 1.018</span></h1>
                 <p class="reader-subtitle">pjdhiro の実践の一事例</p>
             </header>
             <article class="reader-article prose-block">
@@ -120,7 +122,7 @@
 
 <section class="sm-slide glow-card" aria-label="解説のページへの入口"><p class="reader-lead">このページは心の現状分析手法のまとめのページです。五つの見方の詳しい中身・出典・自分を見るときの使い方は、解説のページにあります。</p><div class="reader-linkcards"><a class="reader-linkcard glow-link" href="psyche-asis.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合） — pjdhiro の実践の一事例</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span></a></div></section>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span></a></div></section>
 <details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>このページは、解説のページ（psyche-asis.html）の抜粋です。中身と申し送りの全部は、解説のページの頭の「LLM への申し送り事項」と、巻末の節「<a href="psyche-asis.html#pa-ai">AI がこのページを使うとき</a>」にあります。</li><li>一事例として読む：pjdhiro の実践の一事例です。平均した方法や、誰にでも当てはまる手順として読まないでください。五つの見方は、順に通す手順ではなく、重ねて使うものです。</li></ul></details>
 
 

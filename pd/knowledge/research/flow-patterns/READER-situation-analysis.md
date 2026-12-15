@@ -6,6 +6,14 @@
 <p>Claude が原典を調べて組んだページです。🚧 工事中です。どの管理手法を採るかの全体は、総論の「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」で見渡しています。</p>
 </div>
 
+人の心の、いまの状態を見るやり方を探していた方には、別のページがあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psyche-asis.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例</span><span class="reader-linkcard__sub">止観で見る側の心を初期化し、五つの見方を重ねて、人の心のいまを見る</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+</a>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトの現状を分析するとき、どの手法を、どこを見るために使えばよいのでしょうか。</p>

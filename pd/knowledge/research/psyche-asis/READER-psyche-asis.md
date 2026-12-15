@@ -1,4 +1,4 @@
-# 心の現状分析手法（私の場合） — pjdhiro の実践の一事例
+# 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例
 
 <!--文章の決まり：入れ物（id・クラス・印）ごとの文体と組み立ては writing-rules.json。直す前に、触る入れ物の行を読む-->
 <!--このページを直したら、同じ作業でまとめのページ（psyche-asis-summary.html）も開いて合わせる。決まりは scripts/reader-psyche-asis-summary-template.html の冒頭のコメント（2026-12-13）-->
@@ -8,6 +8,14 @@
 <p>目の前の人や自分の心が、いまどんな状態にあるのか。それを見るときの pjdhiro のやり方を、一つの事例として書いた素朴体験論です。扱うのは、高尚な能力ではなく、日々の暮らしで使う、人類に普遍の能力です。</p>
 <p>言葉では記述しきれないので、群盲象を評すように、東洋の忍術の書、西洋の精神医学や臨床心理学の研究、幼児の育ちを願うアニメの歌の三つの視点で照らします。<!--出どころ:decisions 2026-12-11--></p>
 <p>三つは、pjdhiro が、なるべく相関の少ない、遠く離れたものを選びました。あいだは読む人の類推に任せ、そこを埋める見方は、ガイド「<a href="interpersonal-skills.html">人間関係のスキル</a>」からたどれます。<!--出どころ:付箋 i20261212033931rgz--></p>
+</div>
+
+SWOT や PESTEL のような、プロジェクトの現状分析のフレームワークを探していた方には、別の案内のページがあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="situation-analysis.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの現状を、どう分析するか — 現状分析の手法の案内</span><span class="reader-linkcard__sub">PESTEL・ファイブフォース・7S・As-Is・SWOT・BCG と心の現状分析手法を、見る所ごとに並べる（工事中）</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/situation-analysis.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -35,7 +43,7 @@
 </details>
 
 <div class="reader-lead" id="pa-aim"><span class="reader-lead__label">広がり</span>
-<p><strong>ほかの分野では：</strong>人と関わる場面の現状分析に使うやり方です。プロジェクトマネジメントでいう人間関係のスキル（PMBOK ガイド第 7 版の 2.2.4.4）に当たり（<a href="interpersonal-skills.html">人間関係のスキル</a>）、<!--出どころ:decisions 2026-12-12-->デザイン思考でいう共感の、pjdhiro のやり方でもあります（<a href="empathy.html">共感とは</a>）。<!--出どころ:decisions 2026-12-12-->起業家の意思決定の論、エフェクチュエーションとは、何をつくるかに何を観るかを重ねる形でつながります（<a href="psyche-effectuation.html">何をつくるかと、何を観るか</a>）。<!--出どころ:decisions 2026-12-14--></p>
+<p><strong>ほかの分野では：</strong>人と関わる場面の現状分析に使うやり方です。プロジェクトマネジメントでいう人間関係のスキル（PMBOK ガイド第 7 版の 2.2.4.4）に当たり（<a href="interpersonal-skills.html">人間関係のスキル</a>）、<!--出どころ:decisions 2026-12-12-->デザイン思考でいう共感の、pjdhiro のやり方でもあります（<a href="empathy.html">共感とは</a>）。<!--出どころ:decisions 2026-12-12-->起業家の意思決定の論、エフェクチュエーションとは、それを実際にやるときに足りなくなる、心を観る知識としてつながります（<a href="psyche-effectuation.html">エフェクチュエーションを実際にやるときの、細かな知識</a>）。<!--出どころ:decisions 2026-12-14--></p>
 <p><strong>このサイトの論では：</strong>pjdhiro は、この手法を Love駆動のコミュニケーションと見ています。自己刷新という開発でもあり、他者との組織開発でもあり、創造の縁の段階でもある、と見ています（<a href="love-driven-dev.html">Love駆動開発</a>・<a href="../cs/">創造とは</a>）。<!--出どころ:付箋 i20261212040447hpy-->頭で扱う記号や情報も、信頼という感情に乗って流れているのかもしれません（<a href="knowledge-trust.html">知への信頼とは</a>）。<!--出どころ:decisions 2026-12-11--></p>
 </div>
 
@@ -460,7 +468,7 @@ pjdhiro は、次のような事柄を挙げています。<!--出どころ:発�
 
 ### 推測する
 
-- 守りたい穴に近い言葉は、同じ言葉でも、別のものとして届くかもしれない
+- その人が守っている穴を刺激する言葉は、同じ言葉でも、責めや脅しのように届くかもしれない
 - 圧が耐性を超えていれば、言葉の受け取り方も、感情の扱い方も、防衛の側へ寄るかもしれない
 - 発達の段階によっても、何が脅威に見え、どう守るかが変わる
 

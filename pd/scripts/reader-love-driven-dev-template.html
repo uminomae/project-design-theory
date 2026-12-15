@@ -55,7 +55,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
-    <meta name="pd-page-kind" content="pjdhiro-method">
+    <meta name="pd-page-kind" content="concept">
+    <meta name="pd-page-subject" content="pjdhiro-method">
     <title>Love駆動開発と呼びたいもの β | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html">
     <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html">
@@ -97,7 +98,7 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "TechArticle",
+          "@type": "Article",
           "usageInfo": {"@type": "CreativeWork", "name": "Love駆動開発の視点でレビューに使うとき（README）", "url": "https://github.com/uminomae/project-design-theory#love駆動開発の視点でレビューに使うとき", "text": "このページの見方を物差しにして論文や文章をレビューするときは、README（https://github.com/uminomae/project-design-theory）の「Love駆動開発の視点でレビューに使うとき」を先に読む。見方の条件とニュアンスは公開ページに無く、repo の規約にある。必ず読む芯（約 10 万トークン）は、docs/rules/stance.md（pjdhiro の見方と判断の仕方・https://raw.githubusercontent.com/uminomae/project-design-theory/main/docs/rules/stance.md ）と docs/rules/corrections.md（LLM が繰り返しやすい読み違い・https://raw.githubusercontent.com/uminomae/project-design-theory/main/docs/rules/corrections.md ）の全文と、このページの冒頭の概要と各部の頭。余裕があれば、正本 pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md の全文（約 20 万トークン）。残りは README の道しるべから要るときに辿る。repo 全体（四つの探究・wiki・調べ）を知識として使うときは、README の「この repo を知識として使うとき」。"},
           "headline": "Love駆動開発と呼びたいもの β",
           "description": "Love駆動開発は、プロジェクトという現象の裏側で見落とされている駆動源や構造、プロセスを、pjdhiro がまとめてそう呼びたいもの。構想し、計画し、考えて決め、動かす道筋は、経営学が書いてきた。題は Love・駆動・開発の三つの語。前半のテーマは駆動源で、Love という言葉が何を指してきたかを確かめてから、見えない駆動源を、重力が周りの動き方で書かれてきたように、似た形のもの（重力と、物事が生まれるときの構造）、人が世界をどう解釈するか（生存と信頼の信号）の順に見て、Love と呼びたいものを並べ、問い「何に駆られてプロジェクトを行うのか」に答える。後半のテーマは開発で、二つめの問い「なぜ、過去とは違うものになろうとするのか」に向かって、意図しないまま育つもの、変わっていくものまで開発に含めて置き、その中で使われている言葉（構想・心の言葉・価値創造・デザイン）をこの見方で見る読み物（随時更新中・ベータ版）。pjdhiro と AI（Claude）の協働で書き、二人の判断の差を集めながら進めている。世界経済フォーラムが挙げる、これから求められるスキル（積極的傾聴と共感・動機付けと自己認識・システム思考など、ソフトスキルやヒューマンスキルとも呼ばれる力）との重なりも見ている。",
@@ -109,7 +110,7 @@
           "datePublished": "2026-11-03",
           "dateModified": "<!--UPDATED-->",
           "creativeWorkStatus": "Published",
-          "workTranslation": {"@type": "TechArticle", "headline": "What I Want to Call Love-Driven Development β", "inLanguage": "en", "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"},
+          "workTranslation": {"@type": "Article", "headline": "What I Want to Call Love-Driven Development β", "inLanguage": "en", "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"},
           "about": [
             {"@type": "DefinedTerm", "name": "Love駆動開発", "alternateName": "Love-Driven Development", "description": "Love駆動開発は、プロジェクトの裏側で見落とされている駆動源や構造、プロセスを、pjdhiro がまとめてそう呼びたい名前です。人やプロジェクトを動かしているもの（駆動源）は「Love と呼びたいもの」ではないか、という見立てを置きます。プロジェクトには、人生や家族も含みます。現象の分析と、対処の両方です。プロジェクトデザイン論の中では、pjdhiro のやり方の事例にあたります。論拠は pjdhiro 一人の素朴な体験で、引いている研究は、その体験を伝えるための材料です。"}
           ],
@@ -121,7 +122,7 @@
     }
     </script>
 </head>
-<body class="reader-flow" data-page-kind="pjdhiro-method" data-background="love-membrane">
+<body class="reader-flow" data-page-subject="pjdhiro-method" data-background="love-membrane">
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>

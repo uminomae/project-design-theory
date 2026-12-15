@@ -79,3 +79,14 @@ pd/reader/love-driven-dev.html	2026-12-14	1.378	b33828a301a666ce3ef7271d2b25a648
 pd/reader/love-driven-dev-en.html	2026-12-14	-	b33828a301a666ce3ef7271d2b25a6489377c842	日本語版と同じ直し
 pd/reader/creative-thinking-en.html	2026-12-14	-	b33828a301a666ce3ef7271d2b25a6489377c842	英語版を作って検索に出した（日本語版は noindex）
 pd/reader/wef-2027-skills-en.html	2026-12-14	-	b33828a301a666ce3ef7271d2b25a6489377c842	英語版を作って検索に出した（日本語版は noindex）
+pd/reader/psyche-effectuation.html	2026-12-15	1.014	81150f07a8c63e9ea485787b35ec67e4f345515f	工事中から随時更新中にして検索に出した。説明文を問いの形に、JSON-LD を TechArticle・Published に、llms を読み物の節へ
+pd/reader/psyche-effectuation.html	2026-12-15	1.029	0c6ff03b41bf558c4d65625eb2dca54d14e6a55c	説明文を本文の動機と予測して計画する節にそろえ、seo-pages の前の題を直した
+pd/reader/psyche-asis.html	2026-12-15	1.232	bad6981d0eebfa072d3609d8b73da6e18a6cd95c	現状分析 フレームワーク：説明文に SWOT・PESTEL と並べた位置の一文、ざっくりいうとの下に手法の案内への迷い込みの案内、題の後ろの名をプロジェクトデザインに
+pd/reader/psyche-asis-summary.html	2026-12-15	1.016	bad6981d0eebfa072d3609d8b73da6e18a6cd95c	現状分析 フレームワーク：説明文に SWOT・PESTEL と並べた位置の一文、題の後ろの名をプロジェクトデザインに
+pd/reader/psyche-asis-en.html	2026-12-15	-	bad6981d0eebfa072d3609d8b73da6e18a6cd95c	current-state analysis framework：説明文に SWOT・PESTEL と並べた位置の一文
+pd/reader/psyche-asis.html	2026-12-16	1.233	369b71071869cecdc9742a2a2df57cb05525e016	現状分析 フレームワーク：pjdhiro の見方に合わせ、説明文と機械向けの写しで、このやり方を心の現状分析のフレームワーク（部品を関数のようにつなぎ、同時に回す）として書いた
+pd/reader/psyche-asis-summary.html	2026-12-16	1.017	369b71071869cecdc9742a2a2df57cb05525e016	現状分析 フレームワーク：pjdhiro の見方に合わせ、説明文と機械向けの写しで、このやり方を心の現状分析のフレームワーク（部品を関数のようにつなぎ、同時に回す）として書いた
+pd/reader/psyche-asis-en.html	2026-12-16	-	369b71071869cecdc9742a2a2df57cb05525e016	現状分析 フレームワーク：pjdhiro の見方に合わせ、説明文と機械向けの写しで、このやり方を心の現状分析のフレームワーク（部品を関数のようにつなぎ、同時に回す）として書いた
+pd/reader/psyche-asis.html	2026-12-16	1.234	0faab31a7319e1ecf1d713e7e1215106a5c34cae	題の副題に現状分析のフレームワークを入れた
+pd/reader/psyche-asis-en.html	2026-12-16	-	0faab31a7319e1ecf1d713e7e1215106a5c34cae	題の副題に現状分析のフレームワークを入れた
+pd/reader/psyche-effectuation.html	2026-12-16	1.038	de7cb08ffef4515bb92a518ee40268029db2a85b	説明文・og・twitter・JSON-LD・機械向けの要約の旧い列の名を、表の新しい列の名に直した
