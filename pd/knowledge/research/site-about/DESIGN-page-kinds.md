@@ -11,12 +11,29 @@
 
 ## 2. 種類の見立て
 
+概念ページは二種類ある（決めた）：標準ライブラリと自作ライブラリ。決まりも分ける（表の下）。
+
 | 種類 | コードのたとえ | 状態 |
 |---|---|---|
 | 目次 | ファサード・map | 決めた |
 | やり方 | 実装（関数本体）。手順が書いてある | 決めた |
-| 概念ページ | API のような名前だけ。実装は無い。処理の手順から呼ばれるときの、言葉の意味を書く | 決めた |
+| 概念ページ：標準ライブラリ | API のような名前だけ。実装は無い。処理の手順から呼ばれるときの、言葉の意味を書く。人類の辞書に名称があり、一般語として誰もが使える語 | 決めた |
+| 概念ページ：自作ライブラリ | 同じく名前だけで、実装は無い。このサイトが立てた独自の語（一般の辞書に無い） | 決めた |
 | 読み物 | 未定。一種類ではなさそう（§5） | 未定 |
+
+決めた：一般の辞書に無い、このサイトが立てた語（Falling・抱持・重力の井戸・恐れの種類・知への信頼など）の概念ページは、自作ライブラリ。一般語の概念ページは標準ライブラリ。
+
+決めた：標準ライブラリと自作ライブラリは、ページの決まりが違うものになる。重要な分け方。違いは「これまでどう言われてきたか」で、標準の語にはそれがあり、自作の語には無い。
+
+今の様式（2026-12-16 に見た）：概念ページの部品の様式は一つで、自作の語にも同じ章立てを当てている。たとえば Falling・抱持にも「これまでどう言われてきたか」の章がある。重力の井戸は様式から外れた章立て。
+
+見立て（pjdhiro）：同じ Unix 系でも、同じ名前のコマンドの実装は違い、man を読まないと分からない。標準と自作の違いは、そんな感じ。仮（Claude）：標準ライブラリの語は、名前は誰もが使えるが、このサイトでの読みは、このサイトのページを読まないと分からない。
+
+決めた：標準ライブラリの概念ページは、その語にはさまざまな実装がある、という態度で書く（例：共感という語には、さまざまな実装がある）。このサイトの読みも、その実装の一つとして置く。
+
+案（Claude）：
+- 標準ライブラリ：これまでどう言われてきたか（辞書・用例・研究。ほかの実装）と、このサイトでの読み（この実装）を書き、どこが違うかを示す。
+- 自作ライブラリ：これまでどう言われてきたかは無い。代わりに、どこから立てたか（体験と、切り出した理由）と、近い標準の語のどこを使い、どこが違うか（依存と差分）を書く。
 
 ## 3. 分け目：手順があるか（決めた）
 
@@ -54,6 +71,36 @@
 見立て（pjdhiro）：使う条件の束は、API の説明の一部とも言えるが、型チェックのようなものにも見える。テスト文やコンパイラのチェックのような。仮（Claude）：効く条件・合う場は、呼ぶ前に満たすかを確かめる型チェック・前提条件に、使うときに当てる問いは、実行のあとで結果を確かめるテストに近いかもしれない。
 
 数えなかったもの：「原典と、読む順」の読む順の案内、「要点」の表の効く条件の一行。迷う例：ldd-viewpoints の手順はほかの人の手法の紹介、stages-defense は一手だけ、man の「説明書の読み方」は書き方の型。
+
+## 6b. 読み物のサブ分類（2026-12-16・Claude の案）
+
+束は、標準ライブラリ・自作ライブラリ・チェック・テスト文・手順書・それ以外（pjdhiro が出した束）に、これまでに出た分類から目次と記録を足したもの。題・章立て・手順の判定を見て振り分けた。派生（章を分けたもの・やさしく読む版）は中身の種類でなく元との関係なので、束にせず印にする。
+
+| 束 | 数 | ページ |
+|---|---|---|
+| 手順書（実装） | 2 | method-stages・method-design |
+| 標準ライブラリ | 27 | analogy・angle-rotation・cognitive-abilities・complex-plane・einstein-rosen-bridge・emerging-abilities・emotion-history・euler-formula・executive-functions・fundamental-theorem-of-algebra・inseparable-abilities・intelligence-structure・interpersonal-abilities・looking-closer・love-history・mintzberg-schools・ninja-mind・orthogonal-axis-tools・peirce-love-abduction・rotation-multiplication・society-stages・subtraction-kinds・thinking-dispositions・unsupported-ability-models・life-drivers・situation-analysis・ldd-unconscious |
+| 自作ライブラリ | 22 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・fear-stages-personality・stages-defense・self-stage-circle・via-vulnerability・no-road-ahead・information-processing-patterns・emotion-sphere・ldd-creation・ldd-physics・ldd-viewpoints・man |
+| チェック・テスト文 | 7 | method-conditions・management-drivers・business-words・mind-state-words・nonaka-complement・nonaka-complement-hs・method-frameworks |
+| 目次（ファサード・map） | 5 | susumekata・knowledge-map・interpersonal-skills・abilities・design-flow |
+| 記録（ログ） | 5 | breath-filter・to-james・love-trajectory・influences-management・influences-psychology |
+| それ以外 | 1 | vibe-to-code |
+
+- 手順書は、読み物の中では主な中身とまで言えるものが無く、いちばん近い二枚を置いた。やり方の種類へ移す候補。
+- 迷う例：ミンツバーグの学派・愛の系譜・現状分析（標準の説明が主で、使う条件の行を持つ）、人生の駆動源（自作の枠で外の論を並べる）、無意識とは（外の論と体験の両方）、人類の man（自作の見立てで、書き方の型でもある）、能力とは・複素平面（本文が少なく目次に近い）。
+
+## 6c. チェック・テスト文の抜き出し（2026-12-16・Claude の下読み）
+
+使う条件や確かめの問いを持つ読み物 18 枚から、三つの層の文を取り出した。計 709 件（型チェック 185・テスト 124・例外 400）。一覧は見本帳にある。
+
+| 層 | 中身 |
+|---|---|
+| 型チェック | 使う前に合っているかを見る条件（いつ効くか・合う場・前提） |
+| テスト | 使ったあと・使いながら当てる確かめの問い、測り方、外れの条件 |
+| 例外 | 取り違え・よくある誤解・限界・効かない場合 |
+
+- テストは、野中を補う二枚の当てる問い、脆弱性を見つめる六つの問い、three-and-seven の反証条件と批判役の問いに集まる。経営学の駆動源とミンツバーグの学派は、効く条件と誤解の対だけで、テストが無い。
+- まだ決めていないこと：研究の限界（自己申告・一事例など）を例外と同じ層に置くか。書き方の決まり（確度の札・説明書の見出し）をどの種類に置くか。
 
 ## 7. まだ決めていないこと
 
