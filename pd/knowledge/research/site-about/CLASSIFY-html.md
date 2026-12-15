@@ -55,6 +55,8 @@ Wiki・cs・as・ks・blog は、別のコンテナなので外す（図 2）。
 | 2-5 | サイトの説明 | このサイトそのものを知るために来るか | 題か頭の一文の主語が、このサイト | reference | AboutPage・Article |
 | 2-6 | 読み物 | 一つの主題についての見方を読むために来るか | 本文を持ち、上のどれにも当たらない | concept | Article |
 
+§3 の分析で、問い 2-7「参照（出典を引くために来るか。DITA の reference）」を足し、段 1 を種類から属性に移した（K4・K5）。上の表は、当てはめる前に決めたままにしてある。
+
 2-6 は残りを受けるだけにしない。「本文を持つ」ことを確かめ、本文の無いものが流れ込んだら §3 で拾う。
 
 ### 属性（種類を増やさずに付ける。今回の当てはめでは見ない）
@@ -62,10 +64,68 @@ Wiki・cs・as・ks・blog は、別のコンテナなので外す（図 2）。
 - 誰の言葉か：実践・見立て・整理・振り返り・原典の訳
 - 書き換え続けるか（ノート）・どの目次に属すか
 
-## 2. 当てはめ
+## 2. 当てはめ（2026-12-15）
 
-（§1 を決めたあとに書く）
+224 ファイル（index・404・reader 159・translations 28・転送の元 28・src 6・content 1）に、§1 の問いを上から当てた。印は HTML から機械で抜いた（抜いた値：転送・sitemap・ほかのページからのリンクの数・言語・hreflang・概念ページの正本・目印・本文の文字数・リンクの中の文字の割合・入力の部品の数・JSON-LD の型）。
+
+**印だけで一つに決まったもの**：転送 29・原典の訳 28・翻訳 15・概念ページ 45・やり方の紹介 6・仕組み 7。
+
+**印では決まらなかったもの**（どこにも入らない、二つ以上に入る、中身と食い違う）：
+
+| 当たった所 | ページ | 中身で見ると |
+|---|---|---|
+| どこにも入らない（目次の印に届かない） | shelf-love・shelf-mind・shelf-number・shelf-org・shelf-self・shelf-translations（リンクの割合 0.13〜0.34） | 目次。項目の題だけがリンクで、説明の文はリンクの外にある |
+| 本文が短い（800 字未満） | ai-society（649 字）・shelf-ai-society（650 字）・information-processing-patterns（528 字） | 前の二つは目次。後ろは、章がすべて「工事中」の読み物 |
+| 道具に入る（入力の部品がある） | index・julia-potential（77）・no-road-ahead・mind-state-words・method-conditions・interpersonal-skills・shelf-ai-collab・emotion-sphere | 図の中の切り替えや絞り込み。道具ではない |
+| 道具に入らない | stages-screener（部品は script が後から組むので 0） | 道具 |
+| サイトの説明に入る（「このサイト」の語） | empathy・ai-collab・design-flow・knowledge-map・material-checklist | 概念ページ・やり方の紹介・読み物・読み物・サイトの説明 |
+| サイトの説明に入る（題の主語がこのサイト） | competency-frameworks・kaken-map・talent-management・wef-2027-skills（ほか business-design-syllabus） | 外の物差しで、このサイトの範囲を測ったもの。サイトの説明 |
+| 派生（元を名指し） | ldd-creation・ldd-physics・ldd-unconscious・ldd-viewpoints・love-driven-dev-refs・julia-potential-hs・nonaka-complement-hs・zen-circle-hs・psyche-asis-summary | どれも頭で元を名指しする。ただし元の種類は継がない（§3 の K4） |
+| 仕組み（sitemap に無く、リンクも無い） | src/ の見本 6・archive/energy-flow-rhythm | 開発の見本と、比較の草稿 |
+
+**中身で決めた種類**（ファイルごとの表は `CLASSIFY-html.tsv`）：
+
+| 種類 | 枚数 | 関係（属性） |
+|---|---|---|
+| 目次 map | 11 | 翻訳 1 |
+| 概念ページ concept | 47 | 翻訳 2 |
+| やり方の紹介 pjdhiro-method | 12 | 翻訳 5・派生 1（まとめ） |
+| 読み物 reading | 103 | 原典の訳 28・翻訳 5・派生 7（分けた章 4・やさしく読む版 3） |
+| 参照 reference | 2 | 派生 1・翻訳 1（Love駆動開発の出典と参照） |
+| 道具 tool | 1 | — |
+| サイトの説明 site | 11 | 翻訳 1 |
+| 転送 redirect | 29 | — |
+| 仕組み system | 8 | — |
+
+すべてのファイルが、どれか一つに入った。ただし、それは §3 の直しを入れたあと。§1 のままでは入らなかった。
 
 ## 3. 分けられなかったものの分析
 
-（§2 のあとに書く）
+### 基準がおかしかったもの（§1 を直す）
+
+- **K1 目次の印**：リンクの中の文字の割合では、棚を目次と判定できない。棚は、項目の題だけがリンクで、ガイド文がリンクの外にあるため。→ 印を「本文の項目のほとんどが、ほかのページへのリンクで始まる」に替える。
+- **K2 道具の印**：入力の部品の有無では分けられない。読み物の図にも切り替えの部品があり、本当の道具（スクリーナー）は部品を script で後から組む。→ 静的な HTML からは読めない。HTML に種類を書くしかない（H1）。
+- **K3 サイトの説明の印**：「このサイト」の語では、主語がこのサイトかどうかを判定できない。→ 中身で決めて、HTML に書く（H1）。
+- **K4 元のあるページの種類**：「元の種類を継ぐ」は誤り。Love駆動開発から分けた章は、やり方の紹介でなく読み物（決まりの `structure.md` もそう書いている）。出典と参照は、引くための一覧。→ 元との関係（翻訳・原典の訳・派生）は、種類でなく属性にする。どのページも段 2 の問いで種類を決める。DITA が型と属性を分けているのと同じ形。
+- **K5 種類が一つ足りない**：Love駆動開発の出典と参照は、どの種類にも当たらない。読み手は出典を引くために来る。DITA の reference（"quick access to fact-based information"）と、Diátaxis の reference に当たる。→ 種類「参照」を足す。
+- **K6 重なり**：「AI協働の進め方」（このサイトを書くやり方）は、やり方の紹介とサイトの説明の両方に当たる。上から順に問う決まりで、やり方の紹介に入る。定義は直さない。
+
+### HTML がおかしかったもの（HTML を直す）
+
+- **H1 種類が HTML に書かれていない**：種類を書いているのは、やり方の紹介の 12 枚（`pjdhiro-method`）だけ。概念ページも、HTML に共通の印が無い（「保持論点」の章は、概念ページの 12 枚に無く、ほかの 14 枚にある）。→ どの HTML にも種類を一つ書く（§4）。
+- **H2 JSON-LD の型が種類と食い違う**：やり方の紹介の 12 枚が TechArticle（schema.org の定義は手順・仕様）。ai-society は目次なのに Article。
+- **H3 読み手の流れの外のファイルが公開されている**：src/ の見本 6 枚（`pages.yml` が src/ を丸ごと写すため）と、archive の 2 枚（sitemap に無い。一枚はどこからもリンクされない）。公開をやめるかは pjdhiro が決める。
+- **H4 本文の無いページ**：information-processing-patterns は、章がすべて「工事中」。
+- **H5 決まりの文書が古い**：psyche-effectuation は目印を持つが、`structure.md` の「どのページか」に無い。
+
+### 判定を pjdhiro に残すもの
+
+- 外の物差しでこのサイトの範囲を測ったページ（competency-frameworks・kaken-map・talent-management・wef-2027-skills・business-design-syllabus・material-checklist）は、§1 の問い（このサイトそのものを知るために来るか）に当てて、サイトの説明にした。読み物にするなら、問いを直す。
+- 原典の訳は、読み物にした。原典の訳を一つの種類にするかは、決めていない。
+
+## 4. HTML の決まり（この分析から）
+
+1. **どの公開の HTML にも、種類を一つ書く**：`<head>` の viewport の次に `<meta name="pd-page-kind" content="…">`。値は `map`・`concept`・`pjdhiro-method`・`reading`・`reference`・`tool`・`site`・`redirect`・`system` のどれか。雛形に書き、生成物に手で書かない。
+2. **元のあるページは、関係も書く**：`<meta name="pd-page-relation" content="…">`。値は `translation`・`source-translation`・`derived`。
+3. **JSON-LD の型は種類から決まる**：map は CollectionPage。site は、このサイトについてだけ AboutPage で、ほかは Article。concept は Article に、mainEntity の DefinedTerm を付ける。pjdhiro-method・reading・reference・tool は Article（読み物の一本だけ ScholarlyArticle）。redirect・system は持たない。
+4. **検査**：`scripts/check-page-kinds.py` が、公開される HTML のすべてについて、1〜3 を見る。check.sh から回す。
