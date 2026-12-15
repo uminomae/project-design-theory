@@ -1,4 +1,4 @@
-# 時間の向き - 僕の前に道はない
+# 時間とは：時間の向き - 僕の前に道はない
 
 <div class="reader-lead glow-card" id="nr-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>時間を、自分が未来へ向かって進むと見ることも、未来が向こうからやってくると見ることもできます。このページは、「未来は待っているのか、作るのか」という pjdhiro の問いに、Claude が調べて答えています。</p>
