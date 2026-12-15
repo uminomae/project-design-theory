@@ -16,7 +16,7 @@ pjdhiro は、誰もが自分の人生の起業家のように生きている、
 
 </details>
 
-<details id="pe-i-gen" data-peek hidden><summary>教科書の知識と、頼める人の列</summary>
+<details id="pe-i-gen" data-peek hidden><summary>本や専門家に聞くことの列</summary>
 
 この列には、その問いに答える一般的な教科書の知識と、ふつう相談する専門家を書いています。どちらも Claude の学習時の知識から短く書いたもので、教科書の原典とは照らしていません。
 
@@ -24,9 +24,9 @@ pjdhiro は、誰もが自分の人生の起業家のように生きている、
 
 </details>
 
-<details id="pe-i-how" data-peek hidden><summary>このサイトの手順の列</summary>
+<details id="pe-i-how" data-peek hidden><summary>やり方を書いたページの列</summary>
 
-この列には、このサイトのページのうち、手順が書いてある所へのリンクを置いています。手順とは、何に対して何をするかが書いてあり、そのとおりにやってみられるものです。説明だけで手順の無い所は、隣の「このサイトの説明」の列に置いています。
+この列には、このサイトのページのうち、手順が書いてある所へのリンクを置いています。手順とは、何に対して何をするかが書いてあり、そのとおりにやってみられるものです。説明だけで手順の無い所は、隣の「考え方を書いたページ」の列に置いています。
 
 - **一部だけ：** 問いの一部にだけ答える手順です。
 - **🚧 工事中：** このサイトに、まだ手順が無い所です。
@@ -34,7 +34,7 @@ pjdhiro は、誰もが自分の人生の起業家のように生きている、
 
 </details>
 
-<details id="pe-i-exp" data-peek hidden><summary>このサイトの説明の列</summary>
+<details id="pe-i-exp" data-peek hidden><summary>考え方を書いたページの列</summary>
 
 この列には、このサイトのページのうち、語・見方・研究・体験を説明している所へのリンクを置いています。説明だけで、何をするかまでは書いていません。ほかのページの手順を名前で挙げるだけの所も、こちらに置いています。
 
@@ -79,7 +79,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <div class="tablefit ks-stack">
 
-| 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 教科書の知識と、頼める人 <a class="info-i" href="#pe-i-gen" aria-label="教科書の知識と、頼める人の列について"></a> | このサイトの手順 <a class="info-i" href="#pe-i-how" aria-label="このサイトの手順の列について"></a> | このサイトの説明 <a class="info-i" href="#pe-i-exp" aria-label="このサイトの説明の列について"></a> |
+| 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
 | 何に動かされて、それをやろうとしているか | 起業の動機の分け方（機会を見て始めるか、必要に迫られて始めるか）。ミッションやビジョンの書き方<br>頼める人：キャリアコンサルタント・コーチ | 🚧 工事中 | [Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか](love-driven-dev.html#ldd-management)<br>[Love駆動開発と呼びたいもの β：それがプロジェクトの駆動源である](love-driven-dev.html#それがプロジェクトの駆動源である)<br>[内発的動機とは：内発的動機は、どこから湧くのか](intrinsic-motivation.html#内発的動機はどこから湧くのか)<br>[人生の駆動源は、何として見られてきたか](life-drivers.html) |
 | 追っているつもりのものと、本当に追っているものが、ずれていないか | — | 🚧 工事中 | [Love駆動開発と呼びたいもの β](love-driven-dev.html#ldd-drift)の、お金・名誉・知識へのドリフト<br>[起業家の漸化式と、ジュリア集合](julia-potential.html#jp-drift) |
@@ -95,7 +95,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <div class="tablefit ks-stack">
 
-| 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 教科書の知識と、頼める人 <a class="info-i" href="#pe-i-gen" aria-label="教科書の知識と、頼める人の列について"></a> | このサイトの手順 <a class="info-i" href="#pe-i-how" aria-label="このサイトの手順の列について"></a> | このサイトの説明 <a class="info-i" href="#pe-i-exp" aria-label="このサイトの説明の列について"></a> |
+| 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
 | 自分はどんな人か（何を大事にし、何を怖れるか） | 価値観の書き出し。強みの診断の道具<br>頼める人：キャリアコンサルタント | [恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-personality.html#使うときの手がかり)（強い反応が湧いた場面で、触れた穴を仮に置く） | [心の現状分析手法](psyche-asis.html#pa-axes)の三つの軸<br>[エニアグラムとは](enneagram.html) |
 | 自分の見方に、どんな偏りがあるか | 認知バイアスの一覧 | [AI 壁打ちを調査に使う：同じ問いで一行ずつ並べる](ai-kabeuchi.html#同じ問いで一行ずつ並べる)<br>[ものの見方の広さスクリーナー](stages-screener.html#答える)（16 問に答え、見方の広さの見当をつける） | [メタ認知とは](metacognition.html)<br>[心理的防衛機制とは](defense-mechanisms.html) |
@@ -113,7 +113,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <div class="tablefit ks-stack">
 
-| 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 教科書の知識と、頼める人 <a class="info-i" href="#pe-i-gen" aria-label="教科書の知識と、頼める人の列について"></a> | このサイトの手順 <a class="info-i" href="#pe-i-how" aria-label="このサイトの手順の列について"></a> | このサイトの説明 <a class="info-i" href="#pe-i-exp" aria-label="このサイトの説明の列について"></a> |
+| 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
 | お金を、いくらまで失ってよいか | 生活費の何か月分を残すか。自己資金と借入の分け方。資金繰りの表<br>頼める人：FP・税理士・金融機関 | 🚧 工事中 | — |
 | 時間・評判・関係を、どこまで失ってよいか | 機会費用（エフェクチュエーションの原典は、始めのうちは機会費用を考えない、と書きます。Sarasvathy & Dew 2005, pp.552–555） | 🚧 工事中 | — |
@@ -131,7 +131,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <div class="tablefit ks-stack">
 
-| 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 教科書の知識と、頼める人 <a class="info-i" href="#pe-i-gen" aria-label="教科書の知識と、頼める人の列について"></a> | このサイトの手順 <a class="info-i" href="#pe-i-how" aria-label="このサイトの手順の列について"></a> | このサイトの説明 <a class="info-i" href="#pe-i-exp" aria-label="このサイトの説明の列について"></a> |
+| 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
 | 誰と組むか | 共同創業者の選び方。取引先の与信 | 🚧 工事中 | [信頼とは](trust.html) |
 | 相手は何を望み、何を怖れているか | 顧客や取引先への聞き取り | [心の現状分析手法：溶け込み、戻って、分けて見る](psyche-asis.html#溶け込み戻って分けて見る)<br>[推測する](psyche-asis.html#推測する)<br>[脆弱性から、全体を知る：見つめるときの問い](via-vulnerability.html#vk-questions) | [共感とは](empathy.html) |
@@ -149,7 +149,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <div class="tablefit ks-stack">
 
-| 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 教科書の知識と、頼める人 <a class="info-i" href="#pe-i-gen" aria-label="教科書の知識と、頼める人の列について"></a> | このサイトの手順 <a class="info-i" href="#pe-i-how" aria-label="このサイトの手順の列について"></a> | このサイトの説明 <a class="info-i" href="#pe-i-exp" aria-label="このサイトの説明の列について"></a> |
+| 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
 | 外で、何が変わったか | 環境の変化を見る型（PESTEL） | [プロジェクトの進め方をデザインする：状況を見立てる](method-design.html#状況を見立てる)<br>[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html#進め方を組むときの使い方)<br>[プロジェクトの現状を、どう分析するか：使うときに気をつけること](situation-analysis.html#使うときに気をつけること)（工事中） | — |
 | 驚いたとき、自分の心はどう動いたか | — | 一部だけ：[止観とは：立った 1 を、心で指さす](shikan.html#立った-1-を心で指さす)（湧いた思いを、一つずつ対象として捉える）<br>[恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-personality.html#使うときの手がかり)<br>[心の現状分析手法：推測する](psyche-asis.html#推測する) | [不安とは](anxiety.html)<br>[心理的防衛機制とは](defense-mechanisms.html) |
@@ -166,7 +166,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <div class="tablefit ks-stack">
 
-| 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 教科書の知識と、頼める人 <a class="info-i" href="#pe-i-gen" aria-label="教科書の知識と、頼める人の列について"></a> | このサイトの手順 <a class="info-i" href="#pe-i-how" aria-label="このサイトの手順の列について"></a> | このサイトの説明 <a class="info-i" href="#pe-i-exp" aria-label="このサイトの説明の列について"></a> |
+| 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
 | いまの状況はどうなっているか | SWOT 分析。業界の五つの力（ファイブフォース）。3C<br>頼める人：中小企業診断士 | [プロジェクトの現状を、どう分析するか：SWOT](situation-analysis.html#sa-swot)（元の使い方：問題を書き出して四つに分け、束ね、話し合って解決案を出す）<br>[プロジェクトの進め方をデザインする：状況を見立てる](method-design.html#状況を見立てる) | [ファイブフォース](situation-analysis.html#sa-five-forces)（工事中） |
 | どこが自分で動かせて、どこが動かせないか | — | 一部だけ：[心の現状分析手法](psyche-asis.html#pa-load)の、内の要因（穴・耐性）と外の要因（圧）に分ける所<br>動かせる所と動かせない所を分ける手順は🚧 工事中 | — |
@@ -184,8 +184,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 そこで、実際にやるときには、次の問いが出てきます。いつ、予測して計画するやり方に移るのか。飛行機のパイロットの表の「いまの状況はどうなっているか」「どう進めるか」の行にある分析の型や事業計画書を、いつ、どう使うのか。原典は、どこで移るかまでは書いていません。
 
-- **このサイトの手順**：[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html)の「進め方を組むときの使い方」に、分析の型を使う時と使い方があります。[メンバーの自我の発達段階から、進め方をデザインする](method-stages.html)の「計画の置き方」に、計画の量を何で決めるかがあります。
-- **このサイトの説明**：[エフェクチュエーションとは](effectuation.html#ef-scope)の「どんな場面で役立つとされるか」に、二つの論理の使い分けがあります。[起業家の漸化式と、ジュリア集合](julia-potential.html)の補足に、未来を予測できるなら先の木を全部描いて選ぶ、という見方があります。[計画とは](plan.html)に、計画がなぜ外れるとされているかがあります。[プロジェクトデザイン論の入口](susumekata.html)に、予測型・反復型・適応型の進め方の呼び分けがあります。
+- **やり方を書いたページ**：[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html)の「進め方を組むときの使い方」に、分析の型を使う時と使い方があります。[メンバーの自我の発達段階から、進め方をデザインする](method-stages.html)の「計画の置き方」に、計画の量を何で決めるかがあります。
+- **考え方を書いたページ**：[エフェクチュエーションとは](effectuation.html#ef-scope)の「どんな場面で役立つとされるか」に、二つの論理の使い分けがあります。[起業家の漸化式と、ジュリア集合](julia-potential.html)の補足に、未来を予測できるなら先の木を全部描いて選ぶ、という見方があります。[計画とは](plan.html)に、計画がなぜ外れるとされているかがあります。[プロジェクトデザイン論の入口](susumekata.html)に、予測型・反復型・適応型の進め方の呼び分けがあります。
 
 ## このサイトのページの使い方
 
@@ -193,7 +193,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <a id="pe-layers"></a>このサイトのページが多く扱うのは、やっている自分と、相手の心の中です。たとえば、何に動かされて始めるのか、損をどこまで受け止められるか、相手が何を望み何を怖れているか、驚いたときに心がどう動くか、です。
 
-エフェクチュエーションの原則のとおりに動こうとして、手が止まることがあります。そのときは、手中の鳥・許容できる損失などの節の表で、止まった問いに近い行を探してください。「教科書の知識と、頼める人」の列が埋まっている行は、本や専門の人のほうが早く答えられます。「このサイトの手順」の列は、そのとおりにやってみられる所です。
+エフェクチュエーションの原則のとおりに動こうとして、手が止まることがあります。そのときは、手中の鳥・許容できる損失などの節の表で、止まった問いに近い行を探してください。「本や専門家に聞くこと」の列が埋まっている行は、本や専門の人のほうが早く答えられます。「やり方を書いたページ」の列は、このサイトのページのうち、そのとおりにやってみられる所です。
 
 <details><summary>詳しく：エフェクチュエーションの原則が手がかりに挙げるものと、心の現状分析手法</summary>
 
@@ -225,7 +225,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 - エフェクチュエーションを、成功の正解として扱わないでください。原典は教えられる原則として示していますが、成功した人の決め方を外から書いた論です
 - 表の行を、全部やるべき手順として返さないでください。知らなくても成功する人も、知っていても失敗する人もいます
-- 教科書の知識と頼める人の列は、原典と照らしていない説明です。使うときは、その分野の原典や専門の人で確かめてください
+- 「本や専門家に聞くこと」の列は、原典と照らしていない説明です。使うときは、その分野の原典や専門の人で確かめてください
 
 #### 一つに丸めない
 
@@ -265,7 +265,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 - **教科書の知識の概念ページ**：SWOT 分析のほかの、教科書に載る型（ファイブフォース・3C・PESTEL・ビジネスモデルの図など）と、資金の計画・契約・交渉。要るときに、概念ページを一つずつ作ります。
 - **手順**：駆動源を確かめる手順。家計から損失の上限を決める手順。時間や関係の損失の上限。人脈・技能・手元の資産の棚卸し。誰と組むかを見極める手順。撤退の線を決める手順。
-- **説明はあるが、手順の無い所**：表で「このサイトの手順」が工事中で、「このサイトの説明」だけがある行。語や見方の説明はあっても、何に対して何をするかまでは書いていません。
+- **説明はあるが、手順の無い所**：表で「やり方を書いたページ」が工事中で、「考え方を書いたページ」だけがある行。語や見方の説明はあっても、何に対して何をするかまでは書いていません。
 - **驚きを機会に変える所**：顧客への聞き取りや、小さく作って試すこと。
 - **届け出・会計・税**：このサイトでは扱っていません。専門の人に頼む所です。
 
