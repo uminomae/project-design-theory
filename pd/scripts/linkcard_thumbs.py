@@ -192,7 +192,9 @@ def check_titles() -> int:
             title = _plain(TITLE.search(m.group(4)).group(1))
             url = _plain(URL.search(m.group(4)).group(1))
             sep = ": " if p.name.endswith("-en.html") else "："
-            if not (title.startswith(name + sep) and len(title) > len(name + sep)):
+            # 題に副題（「 — 」の後ろ）を足したページは、副題の前の短い名でもよい（2026-12-16・ks・as の題）
+            names = {name, re.split(r"\s+—\s+", name)[0]}
+            if not any(title.startswith(n + sep) and len(title) > len(n + sep) for n in names):
                 bad.append(f"{where}：題「{title}」→「{name}{sep}{head or '章名'}」の形に")
             if not url.endswith("#" + href.split("#", 1)[1]) and not url.endswith("#" + aid):
                 bad.append(f"{where}：URL の行「{url}」→ #{aid} まで書く")

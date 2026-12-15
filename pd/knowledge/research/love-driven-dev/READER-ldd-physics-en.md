@@ -5,7 +5,14 @@ status: chapter of Part 2 of the English Love-Driven Development page, moved wit
 date: 2026-12-13
 ---
 
-This page is the chapter "How far does it resemble physics in structure?" of Part 2 of "[What I Want to Call Love-Driven Development β](love-driven-dev-en.html)", moved to a separate page. The surrounding context can be read on the original page.
+This page is the chapter "How far does it resemble physics in structure?" of Part 2 of the reader below, "What I Want to Call Love-Driven Development β", moved to a separate page. The surrounding context can be read on the original page.
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">What I Want to Call Love-Driven Development β</span><span class="reader-linkcard__sub">What drives us to do projects? Why do we try to become something different from what we were?</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html</span></span>
+</a>
+</div>
 
 ## How far does it resemble physics in structure?
 
