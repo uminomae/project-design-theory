@@ -1059,7 +1059,7 @@ PAGES = [
         "flow",
     ),
     (
-        # サイトのアーキテクチャ（2026-12-14。arc42・C4・UML・DITA で公開ページの種類と関係を示す。工事中）
+        # このサイトのページの種類（2026-12-14。平面図と表、本・事例報告・IT の三つのたとえ。工事中）
         ROOT / "knowledge/research/site-about/READER-site-architecture.md",
         ROOT / "scripts/reader-site-architecture-template.html",
         ROOT / "reader/site-architecture.html",

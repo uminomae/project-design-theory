@@ -79,3 +79,4 @@ pd/reader/love-driven-dev.html	2026-12-14	1.378	b33828a301a666ce3ef7271d2b25a648
 pd/reader/love-driven-dev-en.html	2026-12-14	-	b33828a301a666ce3ef7271d2b25a6489377c842	日本語版と同じ直し
 pd/reader/creative-thinking-en.html	2026-12-14	-	b33828a301a666ce3ef7271d2b25a6489377c842	英語版を作って検索に出した（日本語版は noindex）
 pd/reader/wef-2027-skills-en.html	2026-12-14	-	b33828a301a666ce3ef7271d2b25a6489377c842	英語版を作って検索に出した（日本語版は noindex）
+pd/reader/psyche-effectuation.html	2026-12-15	1.014	81150f07a8c63e9ea485787b35ec67e4f345515f	工事中から随時更新中にして検索に出した。説明文を問いの形に、JSON-LD を TechArticle・Published に、llms を読み物の節へ

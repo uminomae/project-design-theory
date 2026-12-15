@@ -795,6 +795,16 @@ body.reader-flow .rmap-list li { margin: 0.2rem 0; }
         content: attr(data-label);
         display: block; font-size: 0.72rem; color: var(--navy); opacity: 0.7; margin-top: 6px;
     }
+    /* 見出しに i の印（.info-i）がある表は、積んでも見出しを消さず、列の名と印を頭に一行で並べる。消すと狭い幅で小窓を開けない（2026-12-15・figures §5） */
+    body.reader-flow .reader-article .tablefit.ks-stack thead:has(.info-i) { display: block; }
+    body.reader-flow .reader-article .tablefit.ks-stack thead:has(.info-i) tr {
+        display: flex; flex-wrap: wrap; gap: 4px 14px; padding: 8px 12px;
+        border-bottom: 1px solid var(--glass-border-soft);
+    }
+    body.reader-flow .reader-article .tablefit.ks-stack thead:has(.info-i) th {
+        display: inline-flex; align-items: center; width: auto; padding: 0; border: none;
+        font-size: 0.72rem; font-weight: 500;
+    }
 }
 
 /* プロジェクト手法の適用条件（method-conditions.html）。一件ずつの枠を積む。ほかのページの小窓にも写るので、共通の CSS に置く。表にせず、どの幅でも横に送らない（stance 2-7） */
@@ -893,3 +903,29 @@ body.reader-flow .ah-ref__kind {
   font-size: 0.86em; line-height: 1.5; vertical-align: 0.08em; white-space: nowrap;
   border: 1px solid currentColor; border-radius: 999px; text-decoration: none; opacity: 0.85;
 }
+
+/* 表の見出しなどの隣に置く、丸囲みの i の印。押すと説明を小窓（reader-peek.js の data-peek）で開く。
+   文字は CSS で描き、表の data-label（狭い幅で積むときの列の名）に混ざらないようにする（2026-12-15・何をつくるかと、何を観るか） */
+.reader-article a.info-i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.25em;
+    height: 1.25em;
+    margin-left: 0.25em;
+    border: 1px solid var(--mute);
+    border-radius: 50%;
+    color: var(--mute);
+    text-decoration: none;
+    vertical-align: 0.1em;
+    font-size: 0.8rem;
+    line-height: 1;
+}
+.reader-article a.info-i::before {
+    content: "i";
+    font-family: var(--serif-en);
+    font-style: italic;
+    font-weight: 600;
+}
+.reader-article a.info-i:hover,
+.reader-article a.info-i:focus-visible { color: var(--text, inherit); border-color: currentColor; }

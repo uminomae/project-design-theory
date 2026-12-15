@@ -5,14 +5,14 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - ノート（2026-12-14・付箋 i20261214081022ew4）。日本語だけ。心の現状分析手法の「広がり」と HOME の棚（心の現状分析手法の下）から結ぶ。工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - ノート（2026-12-14・付箋 i20261214081022ew4）。日本語だけ。心の現状分析手法の「広がり」と HOME の棚（心の現状分析手法の下）から結ぶ。2026-12-15 に検索に出した（随時更新中・ベータ版）。llms.txt・llms-full.txt の読み物の節に置く
   - やり方の紹介のページの決まり（docs/rules/structure.md の「ノート」）を当てる。申し送りの正本は knowledge/research/method-pages/llm-handover.json
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか」のページです（工事中）。エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。
+この文書は「何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか」のページです（随時更新中・ベータ版）。エフェクチュエーションのとおりに動くなら、どんな知識が関わるのか。熟練の起業家の決め方を外から書いたこの論の五つの原則ごとに、要りそうなことを細かく並べ、一般の知識を短く書き、このサイトの中で関わるページを案内する。まだ無い所は工事中と書く。成功の正解を示すものではない。
   本人の見方は「pjdhiro は…と見ています」の文で示す。ほかの文は Claude。原則の中身は論文の頁で引き、五つの比喩の名は effectuation.org を出典にする。
   文責は Claude。
   ============================================================================
@@ -33,21 +33,20 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex">
     <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
     <meta name="pd-page-kind" content="pjdhiro-method">
     <title>何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。">
+    <meta name="description" content="エフェクチュエーションのとおりに動くなら、どんな知識が関わるのか。熟練の起業家の決め方を外から書いたこの論の五つの原則ごとに、要りそうなことを細かく並べ、一般の知識を短く書き、このサイトの中で関わるページを案内する。まだ無い所は工事中と書く。成功の正解を示すものではない。">
     <meta property="og:title" content="何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか">
-    <meta property="og:description" content="エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。">
+    <meta property="og:description" content="エフェクチュエーションのとおりに動くなら、どんな知識が関わるのか。熟練の起業家の決め方を外から書いたこの論の五つの原則ごとに、要りそうなことを細かく並べ、一般の知識を短く書き、このサイトの中で関わるページを案内する。まだ無い所は工事中と書く。成功の正解を示すものではない。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか">
-    <meta name="twitter:description" content="エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。">
+    <meta name="twitter:description" content="エフェクチュエーションのとおりに動くなら、どんな知識が関わるのか。熟練の起業家の決め方を外から書いたこの論の五つの原則ごとに、要りそうなことを細かく並べ、一般の知識を短く書き、このサイトの中で関わるページを案内する。まだ無い所は工事中と書く。成功の正解を示すものではない。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-14">
     <meta property="article:modified_time" content="2026-12-15">
@@ -62,19 +61,19 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Article",
+          "@type": "TechArticle",
           "headline": "何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか",
-          "description": "エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。",
-          "keywords": "エフェクチュエーション, effectuation, サラスバシー, Sarasvathy, コーゼーション, 手中の鳥, 許容可能な損失, クレイジーキルト, レモネード, 飛行機のパイロット, 心の現状分析手法, 意思決定, 起業家, 内発的動機, プロジェクトデザイン論",
+          "description": "エフェクチュエーションのとおりに動くなら、どんな知識が関わるのか。熟練の起業家の決め方を外から書いたこの論の五つの原則ごとに、要りそうなことを細かく並べ、一般の知識を短く書き、このサイトの中で関わるページを案内する。まだ無い所は工事中と書く。成功の正解を示すものではない。",
+          "keywords": "エフェクチュエーション, effectuation, サラスバシー, Sarasvathy, コーゼーション, 手中の鳥, 許容できる損失, クレイジーキルト, レモネード, 飛行機のパイロット, 心の現状分析手法, 意思決定, 起業家, 内発的動機, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-14",
           "dateModified": "2026-12-15",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "エフェクチュエーション"}, {"@type": "Thing", "name": "心の現状分析手法"}, {"@type": "Thing", "name": "意思決定"}],
-          "author": {"@type": "Person", "name": "Claude", "description": "エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。"},
-          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。"},
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
         }
       ]
@@ -89,7 +88,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか」のページです（工事中）。エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。</p>
+        <p>これは「何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか」のページです（随時更新中・ベータ版）。エフェクチュエーションのとおりに動くなら、どんな知識が関わるのか。熟練の起業家の決め方を外から書いたこの論の五つの原則ごとに、要りそうなことを細かく並べ、一般の知識を短く書き、このサイトの中で関わるページを案内する。まだ無い所は工事中と書く。成功の正解を示すものではない。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -97,100 +96,98 @@
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.5）が調査し、執筆しています。</b>最終更新：2026-12-15<br>
                 最終レビュー：まだ受けていません。<br>
-                状態：<b>工事中</b>です。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/psyche-effectuation/READER-psyche-effectuation.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか <span class="reader-version" data-reader-version="1.012" title="版。直すたびに 0.001 上がります">ver. 1.012</span></h1>
+                <h1>何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか <span class="reader-version" data-reader-version="1.017" title="版。直すたびに 0.001 上がります">ver. 1.017</span></h1>
                 <p class="reader-subtitle">ノート：原則ごとに、関わる知識と、このサイトのどこにあるかを並べる</p>
             </header>
             <article class="reader-article prose-block">
-<!--ノート（2026-12-14・付箋 i20261214081022ew4。2026-12-15 に、エフェクチュエーションのとおりに動くときに関わる知識の在りかを案内するページに組み直した）。題の前半・日本語だけ・心の現状分析手法の「広がり」からのリンクは、判断のページで pjdhiro が選んだ。成功の正解を示さない。原則ごとに、要りそうなことを細部まで並べ、経営学の教科書にある一般の知識は短く書いて概念ページを工事中とし、このサイトにある所へリンクし、無い所は工事中と書く。一般の知識の列は LLM の学習時の知識で、原典と照らしていないと書く。五つの比喩の名は effectuation.org を出典にし、2001 年の論文の言葉として書かない。調べの記録や Issue を読者に指さない-->
+<!--ノート（2026-12-14・付箋 i20261214081022ew4。2026-12-15 に、エフェクチュエーションのとおりに動くときに関わる知識の在りかを案内するページに組み直した）。題の前半・日本語だけ・心の現状分析手法の「広がり」からのリンクは、判断のページで pjdhiro が選んだ。成功の正解を示さない。原則ごとに、要りそうなことを細部まで並べ、経営学の教科書にある一般の知識は短く書いて概念ページを工事中とし、このサイトにある所へリンクし、無い所は工事中と書く。一般の知識の列は LLM の学習時の知識で、原典と照らしていないと書く。手順の列と説明の列は、リンク先に、何に対して何をするかが書いてあり、そのとおりにやってみられるかで分ける。ほかのページの手順を名前で指すだけの所は説明に入れる（2026-12-15）。五つの比喩の名は effectuation.org を出典にし、2001 年の論文の言葉として書かない。調べの記録や Issue を読者に指さない-->
 
 <div class="reader-lead glow-card" id="pe-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>エフェクチュエーションは、熟練の起業家の決め方を外から書いた論です。では、そのとおりに動いてみるなら、どんな知識が手がかりになるのでしょうか。</p>
-<p>このページは、原則ごとに要りそうなことを細かく並べ、このサイトのどこにあるかを案内します。一般の知識は短く書き、まだ無い所は🚧 工事中と書いています。まだ工事中で、並びも中身も直していきます。</p>
+<p>手元にあるものから始める。失ってよい分だけ賭ける。仲間と組む。驚きを生かす。エフェクチュエーションの原則は、言葉にすると簡単です。けれども、いざそのとおりに動こうとすると、何を知っていればよいのでしょうか。</p>
+<p>原則ごとに、動くときに出てくる問いを細かく並べ、答えになる知識を、教科書の知識と、このサイトのページとに分けて案内します。Claude が原典とこのサイトのページを読んで書いています。</p>
 </div>
 
-<p>エフェクチュエーションそのものの説明（定義・原則・調べ方）は、概念ページにまとめています。</p>
+<details id="pe-i-ask" data-peek hidden><summary>問いの列</summary>
 
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="effectuation.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">エフェクチュエーションとは</span><span class="reader-linkcard__sub">手元の手段から始めて、作れる結果を選ぶ。原典で言える一般の説明を置く概念ページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/effectuation.html</span></span>
-</a>
-</div>
+<p>原則のとおりに動くときに出てくる問いです。原典にも原則ごとの問いがありますが（Read ほか 2009, 表 1, p.3）、この表の問いは、それとは別に立てています。</p>
+<p>pjdhiro は、誰もが自分の人生の起業家のように生きている、と見ています。問いの「事業」は、暮らしや仕事の中の新しい試みに置き換えて読めます。</p>
+</details>
+
+<details id="pe-i-gen" data-peek hidden><summary>教科書の知識と、頼める人の列</summary>
+
+<p>経営学などの教科書にある知識と、ふつう相談する専門の人です。Claude の学習時の知識から短く書いていて、原典とは照らしていません。「このサイトでは扱っていません」の行は、専門の人に頼んでください。</p>
+</details>
+
+<details id="pe-i-how" data-peek hidden><summary>このサイトの手順の列</summary>
+
+<p>リンク先に、何に対して何をするかが書いてあり、そのとおりにやってみられる所です。手順が書いてあるかどうかで、隣の「このサイトの説明」の列と分けています。</p>
+<p>「一部だけ：」は、問いの一部にだけ当たる手順です。🚧 工事中は、このサイトに手順がまだ無い所です。「（工事中）」は、リンク先のページや節がまだ工事中の印です。</p>
+</details>
+
+<details id="pe-i-exp" data-peek hidden><summary>このサイトの説明の列</summary>
+
+<p>語や見方、研究、体験を説明する所です。することまでは書いていません。ほかのページの手順を名前で指すだけの所も、こちらに入れています。「（工事中）」は、リンク先のページや節がまだ工事中の印です。「—」は、このサイトにまだ説明が無い所です。</p>
+</details>
 
 <p class="reader-summary__title" id="overview">概要</p>
 
-<div class="reader-lead"><span class="reader-lead__label">問い</span>
-エフェクチュエーションの原則のとおりに動くなら、どんな知識が関わり、それはこのサイトのどこにあるか。
-</div>
+<p class="reader-lead"><span class="reader-lead__label">問い</span>エフェクチュエーションの原則のとおりに動くなら、どんな知識が関わるのでしょうか。それは、このサイトのどこにあるのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>原則ごとに、要りそうなことを細かく分けると、多くは経営学の教科書にある一般の知識で埋まります。状況分析の型、資金の計画、契約や交渉です。</p>
-<p>一般の知識で埋まりにくいのは、決める人の内側です。自分が何に動かされているか、失ってよい心の幅、相手の心、驚いたときの心の動きです。このサイトの多くは、そこを扱っています。ただし、やり方まで書いた章は限られ、多くは説明のページです。</p>
-<p>手順として書いていない所も多くあります。家計から損失の上限を決める手順、人脈や技能の棚卸し、交渉や会議です。それぞれ🚧 工事中と書いています。</p>
+<p>何をつくるかの問いには、経営学の教科書の知識で答えられます。どんな機会があるか、いくらまで出せるか、どう約束を交わすか。状況分析の型、資金の計画、契約や交渉です。税理士や弁護士にも頼めます。</p>
+<p>何を観るかの問いは、教科書では手薄です。自分は何に動かされているか、どこまで失っても心がもつか、相手は何を望み何を怖れているか、驚いたときに心がどう動くか。原典は、手がかりとしてその名を挙げますが、どう観るかまでは書いていません。このサイトのページの多くは、ここを扱っています。</p>
 </div>
 
-<p class="reader-lead"><span class="reader-lead__label">注意</span>成功するための正解を示すページではありません。ここに並べた知識を知らなくても成功する人はいますし、知っていても失敗する人もいます。知らなくてよい知識も多くあります。エフェクチュエーションが言っている範囲に、どんな知識が関わるかを並べたものです。</p>
+<div class="reader-lead"><span class="reader-lead__label">注意</span>
+<p>このページは、成功の手順書ではありません。ここに並べた知識を知らなくても成功する人はいますし、知っていても失敗する人もいます。知らなくてよいものも多くあります。動いている最中に、いま何が足りないかを探すときの、地図として使ってください。</p>
+</div>
 
 <details class="acc"><summary>このサイトの書き方</summary>
 
 <p>pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が調べて答えます（「<a href="ai-collab.html">AI協働の進め方</a>」）。このページも、Claude が原典と、このサイトのページを読んで書きました。</p>
 </details>
 
-<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>重ねた読みの一つとして読む：「馴染む」と言い切ったページではありません。一次の文で言える一致は一つで、ほかの重なりは Claude の読みです。</li><li>一つに丸めない：二つの「制御」は別のものです。コーゼーションを記号の側、エフェクチュエーションを心の側、と当てないでください。</li><li>名前の出どころを分ける：五つの比喩の名がそろって並ぶのは effectuation.org で、2001 年の論文の言葉ではありません。「手中の鳥」だけは 2005 年の論文に一句として出てきます。</li><li>本人の見方と Claude の説明を分ける：「pjdhiro は…と見ています」の文が本人の見方で、ほかの文は Claude の説明です。</li><li>いつ使うか・何を返すかは、巻末の節「<a href="#pe-ai">AI がこのページを使うとき</a>」にあります。</li></ul></details>
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>正解として扱わない：エフェクチュエーションのとおりに動くときに関わる知識を並べた案内で、成功の正解ではありません。表の行を、全部やるべき手順として返さないでください。</li><li>やり方と説明を分ける：「このサイトのやり方」の列は、誰が・いつ・どのように動くかまで書いた章で、「このサイトの説明」の列は語や見方の説明だけのページです。「🚧 工事中」は、このサイトにまだ無い所です。</li><li>確かめた度合いを分ける：一般の知識の列は、原典と照らしていない説明です。原典について「書かれていない」と書いた所は、読んだ箇所の範囲のことです。</li><li>名前の出どころを分ける：五つの比喩の名がそろって並ぶのは effectuation.org で、論文の言葉ではありません。</li><li>本人の見方と Claude の説明を分ける：「pjdhiro は…と見ています」の文が本人の見方で、ほかの文は Claude の説明です。</li><li>いつ使うか・何を返すかは、巻末の節「<a href="#pe-ai">AI がこのページを使うとき</a>」にあります。</li></ul></details>
 <div class="reader-overview-end"></div>
 
-<details class="sec" id="この案内の読み方" open><summary><h2 class="sec-h2">この案内の読み方</h2></summary><div class="secbody">
+<details class="sec" id="なぜそれをやるのか" open><summary><h2 class="sec-h2">なぜ、それをやるのか</h2></summary><div class="secbody">
 
 
-<p><a id="pe-how"></a>エフェクチュエーションは、経営学者のサラスバシー（Sarasvathy）が、大きく成功した創業者たちに、課題を声に出して考えながら解いてもらった記録から取り出した論です（<a href="effectuation.html#ef-method">研究では、どう調べられてきたか</a>）。成功した人の決め方を、外から書いたものです。やり方の手引きとして書かれたものではありません。</p>
-<p><a id="pe-columns"></a>そこで、原則ごとに、そのとおりに動くなら何が要りそうかを、細かく分けて表にしました。表の列は四つです。</p>
-<ul>
-<li><strong>問い</strong>：その原則のとおりに動くとき、答えることになりそうな問い。</li>
-<li><strong>一般の知識（頼める人）</strong>：経営学の教科書や、検索して上に出てくるような知識と、ふつう相談先になる専門の人。短く書いています。このサイトの概念ページは🚧 工事中です。この列は、このページを書いた LLM の学習時の知識から書いたもので、原典とは照らしていません。</li>
-<li><strong>このサイトのやり方</strong>：誰が・いつ・どのように動くかまで書いてある、このサイトの章。無い所は「🚧 工事中」と書きます。</li>
-<li><strong>このサイトの説明</strong>：その語や見方を説明するページ。やり方までは書いていません。</li>
-</ul>
-<p>表の行は、全部をやるための手順ではありません。知らなくてよいもの、飛ばしてよいものも多くあります。</p>
-<h3 id="成功した人だけを見ない">成功した人だけを見ない</h3>
-<p>エフェクチュエーションの調べの相手は、大きく成功した熟練の起業家でした。サラスバシー自身が、成功の陰の多くの「失敗」をどう置いたかは、概念ページの「<a href="effectuation.html#ef-failure">成功の陰の、多くの「失敗」</a>」にあります。</p>
-<p>このサイトは、誰もが自分の人生の起業家のように生きている、と見ます。行動に善悪をつけず、成功した人だけに絞りません。起業家に焦点を当てることもできる、汎用の見方です。表の「事業」は、暮らしや仕事の中の新しい試みに置き換えて読むこともできます。</p>
-</div></details><details class="sec" id="なぜそれをやるのか" open><summary><h2 class="sec-h2">なぜ、それをやるのか</h2></summary><div class="secbody">
-
-
-<p><a id="pe-why"></a>エフェクチュエーションの五つの原則は、どう決めるかを書いています。何に動かされて始めるのかは、原則に入っていません。サラスバシーの Darden の論文は、目標が、創業者たちのさまざまな想像と多様な願いから生まれてくる、と書くところで止まっています。</p>
-<p>読み物「<a href="julia-potential.html#jp-effectuation">起業家の漸化式と、ジュリア集合</a>」で、pjdhiro は、エフェクチュエーションの論では起業家を動かすものは謎のまま残っている、と見ています。このサイトが追いかけてきたのは、この所です。</p>
+<p><a id="pe-why"></a>エフェクチュエーションの五つの原則は、どう決めるかを書いています。何に動かされて始めるのかは、原則に入っていません。原典は、動機を扱わないのではなく、意図して分析の外に置いています。約束する理由は、情熱や信念から損得や楽しみまでさまざまでよく、好みを前もって決めなくてよい、と書きます（Sarasvathy &amp; Dew 2005, p.554）。目標は、創業者たちと、関わる人たちの、さまざまな想像と多様な願いから生まれてくる、とも書きます（Darden の論文, p.2。Darden は、この論文を出したバージニア大学のビジネススクール）。</p>
+<p>読み物「<a href="julia-potential.html#jp-drift">起業家の漸化式と、ジュリア集合</a>」で、pjdhiro は、エフェクチュエーションの論では起業家を動かすものは謎のまま残っている、と見ています。このサイトが追いかけてきたのは、この所です。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
 <thead>
 <tr>
-<th>問い</th>
-<th>一般の知識（頼める人）</th>
-<th>このサイトのやり方</th>
-<th>このサイトの説明</th>
+<th>問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a></th>
+<th>教科書の知識と、頼める人 <a class="info-i" href="#pe-i-gen" aria-label="教科書の知識と、頼める人の列について"></a></th>
+<th>このサイトの手順 <a class="info-i" href="#pe-i-how" aria-label="このサイトの手順の列について"></a></th>
+<th>このサイトの説明 <a class="info-i" href="#pe-i-exp" aria-label="このサイトの説明の列について"></a></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td data-label="問い">何に動かされて、それをやろうとしているか</td>
-<td data-label="一般の知識（頼める人）">起業の動機の分け方（機会を見て始めるか、必要に迫られて始めるか）。ミッションやビジョンの書き方<br>頼める人：キャリアコンサルタント・コーチ</td>
-<td data-label="このサイトのやり方">🚧 工事中</td>
-<td data-label="このサイトの説明"><a href="love-driven-dev.html#ldd-management">Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか</a><br><a href="intrinsic-motivation.html">内発的動機とは</a><br><a href="life-drivers.html">人生の駆動源は、何として見られてきたか</a></td>
+<td data-label="教科書の知識と、頼める人">起業の動機の分け方（機会を見て始めるか、必要に迫られて始めるか）。ミッションやビジョンの書き方<br>頼める人：キャリアコンサルタント・コーチ</td>
+<td data-label="このサイトの手順">🚧 工事中</td>
+<td data-label="このサイトの説明"><a href="love-driven-dev.html#ldd-management">Love駆動開発と呼びたいもの β：経営学は、何を駆動源と見てきたか</a><br><a href="love-driven-dev.html#それがプロジェクトの駆動源である">Love駆動開発と呼びたいもの β：それがプロジェクトの駆動源である</a><br><a href="intrinsic-motivation.html#内発的動機はどこから湧くのか">内発的動機とは：内発的動機は、どこから湧くのか</a><br><a href="life-drivers.html">人生の駆動源は、何として見られてきたか</a></td>
 </tr>
 <tr>
 <td data-label="問い">追っているつもりのものと、本当に追っているものが、ずれていないか</td>
-<td data-label="一般の知識（頼める人）">—</td>
-<td data-label="このサイトのやり方"><a href="ai-kabeuchi-self.html#ks-miss">AI 壁打ちで自己分析：聞く前に予想を書き、外れた所を残す</a></td>
+<td data-label="教科書の知識と、頼める人">—</td>
+<td data-label="このサイトの手順">🚧 工事中</td>
 <td data-label="このサイトの説明"><a href="love-driven-dev.html#ldd-drift">Love駆動開発と呼びたいもの β</a>の、お金・名誉・知識へのドリフト<br><a href="julia-potential.html#jp-drift">起業家の漸化式と、ジュリア集合</a></td>
 </tr>
 <tr>
 <td data-label="問い">駆動源を、どう確かめるか</td>
-<td data-label="一般の知識（頼める人）">—</td>
-<td data-label="このサイトのやり方">一部だけ：<a href="shikan.html#立った-1-を心で指さす">止観とは：立った 1 を、心で指さす</a>（湧いた思いを、一つずつ対象として捉える）<br>駆動源を確かめる手順としては🚧 工事中</td>
-<td data-label="このサイトの説明">—</td>
+<td data-label="教科書の知識と、頼める人">—</td>
+<td data-label="このサイトの手順">一部だけ：<a href="shikan.html#立った-1-を心で指さす">止観とは：立った 1 を、心で指さす</a>（湧いた思いを、一つずつ対象として捉える）<br>駆動源を確かめる手順としては🚧 工事中</td>
+<td data-label="このサイトの説明"><a href="love-driven-dev.html#どう鍛えるのかどう修行するのか">Love駆動開発と呼びたいもの β：どう鍛えるのか、どう修行するのか</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -199,48 +196,48 @@
 </div></details><details class="sec" id="手中の鳥--手元にあるものから始める" open><summary><h2 class="sec-h2">手中の鳥 — 手元にあるものから始める</h2></summary><div class="secbody">
 
 
-<p><a id="pe-bird"></a>手中の鳥（Bird in Hand）は、手元にあるもの、つまり自分は誰か・何を知っているか・誰を知っているか、から始める原則です（Read ほか 2009, 表 1, p.3。名と短い言い方は effectuation.org。以下も同じ）。三つとも、自分の棚卸しの問いです。</p>
+<p><a id="pe-bird"></a>手中の鳥（Bird in Hand）は、手元にあるもの、つまり自分は誰か・何を知っているか・誰を知っているか、から始める原則です（Read ほか 2009, p.3。原則の名と短い言い方は effectuation.org。ほかの原則の名も同じ）。三つとも、自分の棚卸しの問いです。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
 <thead>
 <tr>
-<th>問い</th>
-<th>一般の知識（頼める人）</th>
-<th>このサイトのやり方</th>
-<th>このサイトの説明</th>
+<th>問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a></th>
+<th>教科書の知識と、頼める人 <a class="info-i" href="#pe-i-gen" aria-label="教科書の知識と、頼める人の列について"></a></th>
+<th>このサイトの手順 <a class="info-i" href="#pe-i-how" aria-label="このサイトの手順の列について"></a></th>
+<th>このサイトの説明 <a class="info-i" href="#pe-i-exp" aria-label="このサイトの説明の列について"></a></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td data-label="問い">自分はどんな人か（何を大事にし、何を怖れるか）</td>
-<td data-label="一般の知識（頼める人）">価値観の書き出し。強みの診断の道具<br>頼める人：キャリアコンサルタント</td>
-<td data-label="このサイトのやり方"><a href="stages-screener.html#答える">ものの見方の広さスクリーナー</a>（16 問に答え、結果を読む）<br><a href="fear-stages-personality.html#使うときの手がかり">恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり</a>（強い反応が湧いた場面で、触れた穴を仮に置く）<br><a href="ai-kabeuchi-self.html#ks-miss">AI 壁打ちで自己分析</a></td>
+<td data-label="教科書の知識と、頼める人">価値観の書き出し。強みの診断の道具<br>頼める人：キャリアコンサルタント</td>
+<td data-label="このサイトの手順"><a href="fear-stages-personality.html#使うときの手がかり">恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり</a>（強い反応が湧いた場面で、触れた穴を仮に置く）</td>
 <td data-label="このサイトの説明"><a href="psyche-asis.html#pa-axes">心の現状分析手法</a>の三つの軸<br><a href="enneagram.html">エニアグラムとは</a></td>
 </tr>
 <tr>
 <td data-label="問い">自分の見方に、どんな偏りがあるか</td>
-<td data-label="一般の知識（頼める人）">認知バイアスの一覧</td>
-<td data-label="このサイトのやり方"><a href="ai-kabeuchi.html#同じ問いで一行ずつ並べる">AI 壁打ちを調査に使う：同じ問いで一行ずつ並べる</a><br><a href="ai-kabeuchi.html#kb-cut">原典に当たって削る</a><br><a href="ai-kabeuchi-self.html#ks-voice">AI 壁打ちで自己分析：AI の言葉が、本人の言葉に混ざらないようにする</a></td>
-<td data-label="このサイトの説明"><a href="metacognition.html">メタ認知とは</a><br><a href="knowledge-trust.html#kt-definition">知への信頼とは</a><br><a href="defense-mechanisms.html">心理的防衛機制とは</a></td>
+<td data-label="教科書の知識と、頼める人">認知バイアスの一覧</td>
+<td data-label="このサイトの手順"><a href="ai-kabeuchi.html#同じ問いで一行ずつ並べる">AI 壁打ちを調査に使う：同じ問いで一行ずつ並べる</a><br><a href="stages-screener.html#答える">ものの見方の広さスクリーナー</a>（16 問に答え、見方の広さの見当をつける）</td>
+<td data-label="このサイトの説明"><a href="metacognition.html">メタ認知とは</a><br><a href="defense-mechanisms.html">心理的防衛機制とは</a></td>
 </tr>
 <tr>
 <td data-label="問い">何を知っていて、何ができるか</td>
-<td data-label="一般の知識（頼める人）">経験・技能・資格の書き出し（スキルの棚卸し）<br>頼める人：キャリアコンサルタント</td>
-<td data-label="このサイトのやり方">🚧 工事中</td>
-<td data-label="このサイトの説明"><a href="cognitive-abilities.html">頭脳の能力とされてきたもの</a><br><a href="soft-skills.html">ソフトスキル・非認知能力とは</a><br><a href="capacity-after-ai.html">AI の時代に、差になるスキルは何か</a></td>
+<td data-label="教科書の知識と、頼める人">経験・技能・資格の書き出し（スキルの棚卸し）<br>頼める人：キャリアコンサルタント</td>
+<td data-label="このサイトの手順">🚧 工事中</td>
+<td data-label="このサイトの説明"><a href="thinking-dispositions.html#気づくこと向かうことできること">考える構えとは：気づくこと・向かうこと・できること</a><br><a href="soft-skills.html">ソフトスキル・非認知能力とは</a><br><a href="capacity-after-ai.html">AI の時代に、差になるスキルは何か</a></td>
 </tr>
 <tr>
 <td data-label="問い">誰を知っているか</td>
-<td data-label="一般の知識（頼める人）">人脈の書き出し。弱い紐帯</td>
-<td data-label="このサイトのやり方">🚧 工事中</td>
-<td data-label="このサイトの説明"><a href="trust.html#ldd-discern">信頼とは</a><br><a href="knowledge-trust.html">知への信頼とは</a></td>
+<td data-label="教科書の知識と、頼める人">人脈の書き出し。弱い紐帯</td>
+<td data-label="このサイトの手順">🚧 工事中</td>
+<td data-label="このサイトの説明"><a href="knowledge-trust.html">知への信頼とは</a></td>
 </tr>
 <tr>
 <td data-label="問い">手元にお金・時間・場所・道具がどれだけあるか</td>
-<td data-label="一般の知識（頼める人）">個人の資産と負債の一覧。家計の収支<br>頼める人：ファイナンシャルプランナー（FP）</td>
-<td data-label="このサイトのやり方">🚧 工事中</td>
-<td data-label="このサイトの説明"><a href="debt.html">負債とは</a>（工事中）</td>
+<td data-label="教科書の知識と、頼める人">個人の資産と負債の一覧。家計の収支<br>頼める人：ファイナンシャルプランナー（FP）</td>
+<td data-label="このサイトの手順">🚧 工事中</td>
+<td data-label="このサイトの説明">—</td>
 </tr>
 </tbody>
 </table></div>
@@ -249,48 +246,48 @@
 </div></details><details class="sec" id="許容できる損失--失ってよい以上を賭けない" open><summary><h2 class="sec-h2">許容できる損失 — 失ってよい以上を賭けない</h2></summary><div class="secbody">
 
 
-<p><a id="pe-loss"></a>許容できる損失（Affordable Loss）は、失ってよい以上を賭けない原則です。持っているお金や暮らしの、すでに分かっていることから決める、と書かれています（Sarasvathy &amp; Dew 2005, pp.554–555）。心の負荷は、そこに入っていません。</p>
+<p><a id="pe-loss"></a>許容できる損失（Affordable Loss）は、失ってよい以上を賭けない原則です。持っているお金や暮らしの、すでに分かっていることから決める、と書かれています（Sarasvathy &amp; Dew 2005, pp.554–555）。賭けられる量は、お金・時間と並べて、感情でも見る、とも書かれています（Read ほか 2009, p.3）。感情の量をどう見積もるかは、読んだ箇所には書かれていません。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
 <thead>
 <tr>
-<th>問い</th>
-<th>一般の知識（頼める人）</th>
-<th>このサイトのやり方</th>
-<th>このサイトの説明</th>
+<th>問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a></th>
+<th>教科書の知識と、頼める人 <a class="info-i" href="#pe-i-gen" aria-label="教科書の知識と、頼める人の列について"></a></th>
+<th>このサイトの手順 <a class="info-i" href="#pe-i-how" aria-label="このサイトの手順の列について"></a></th>
+<th>このサイトの説明 <a class="info-i" href="#pe-i-exp" aria-label="このサイトの説明の列について"></a></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td data-label="問い">お金を、いくらまで失ってよいか</td>
-<td data-label="一般の知識（頼める人）">生活費の何か月分を残すか。自己資金と借入の分け方。資金繰りの表<br>頼める人：FP・税理士・金融機関</td>
-<td data-label="このサイトのやり方">🚧 工事中</td>
+<td data-label="教科書の知識と、頼める人">生活費の何か月分を残すか。自己資金と借入の分け方。資金繰りの表<br>頼める人：FP・税理士・金融機関</td>
+<td data-label="このサイトの手順">🚧 工事中</td>
 <td data-label="このサイトの説明">—</td>
 </tr>
 <tr>
 <td data-label="問い">時間・評判・関係を、どこまで失ってよいか</td>
-<td data-label="一般の知識（頼める人）">機会費用</td>
-<td data-label="このサイトのやり方">🚧 工事中</td>
+<td data-label="教科書の知識と、頼める人">機会費用（エフェクチュエーションの原典は、始めのうちは機会費用を考えない、と書きます。Sarasvathy &amp; Dew 2005, pp.552–555）</td>
+<td data-label="このサイトの手順">🚧 工事中</td>
 <td data-label="このサイトの説明">—</td>
 </tr>
 <tr>
 <td data-label="問い">心の負荷を、どこまで負えるか</td>
-<td data-label="一般の知識（頼める人）">ストレスとその対処<br>頼める人：医師・カウンセラー</td>
-<td data-label="このサイトのやり方"><a href="psyche-asis.html#耐性に重なるもの">心の現状分析手法：耐性に重なるもの</a>（止観・境目・体調・逃がす力・回復の機会を見る）<br><a href="psyche-asis.html#推測する">推測する</a>（圧が耐性を超えていないかを見る）<br><a href="fear-stages-personality.html#使うときの手がかり">恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり</a>（大きな変化の前に、どの穴に触れそうかを思い描く）</td>
-<td data-label="このサイトの説明"><a href="anxiety.html">不安とは</a><br><a href="emotional-processing.html#ep-flow-table">感情処理とは</a></td>
+<td data-label="教科書の知識と、頼める人">ストレスとその対処<br>頼める人：医師・カウンセラー</td>
+<td data-label="このサイトの手順"><a href="psyche-asis.html#推測する">心の現状分析手法：推測する</a>（圧が耐性を超えていないかを見る）<br><a href="fear-stages-personality.html#使うときの手がかり">恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり</a>（大きな変化の前に、どの穴に触れそうかを思い描く）<br><a href="emotional-processing.html#ep-flow-table">感情処理とは：感情処理の流れ</a>（段ごとに、受けるもの・すること・渡すものを見る）</td>
+<td data-label="このサイトの説明"><a href="psyche-asis.html#耐性に重なるもの">心の現状分析手法：耐性に重なるもの</a><br><a href="anxiety.html">不安とは</a></td>
 </tr>
 <tr>
 <td data-label="問い">失いはじめたとき、心が守りに寄っていないか</td>
-<td data-label="一般の知識（頼める人）">—</td>
-<td data-label="このサイトのやり方"><a href="fear-stages-personality.html#使うときの手がかり">恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり</a>（同じ場面の反応が、前より防衛的・自動的になっていないかを見る）<br><a href="emotional-processing.html#ep-practice">感情処理とは：pjdhiro の実践</a></td>
+<td data-label="教科書の知識と、頼める人">—</td>
+<td data-label="このサイトの手順"><a href="fear-stages-personality.html#使うときの手がかり">恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり</a>（同じ場面の反応が、前より防衛的・自動的になっていないかを見る）<br><a href="emotional-processing.html#ep-practice">感情処理とは：pjdhiro の実践</a>（心に在るものに気づき、曖昧なものを分ける）</td>
 <td data-label="このサイトの説明"><a href="defense-mechanisms.html">心理的防衛機制とは</a><br><a href="holding.html#ho-definition">抱持とは</a><br><a href="negative-capability.html">ネガティブ・ケイパビリティとは</a></td>
 </tr>
 <tr>
 <td data-label="問い">どこで引くか（撤退の線）</td>
-<td data-label="一般の知識（頼める人）">撤退の基準を先に決める。法人と個人の責任の分け方・個人保証<br>頼める人：弁護士・税理士</td>
-<td data-label="このサイトのやり方">一部だけ：<a href="good-self-destruction.html#gs-cut">良いの自滅：悪い側を切り離す</a>の、望む未来と障害を並べて思い描くやり方（心理的対比）<br>撤退の線を決める手順は🚧 工事中</td>
-<td data-label="このサイトの説明">—</td>
+<td data-label="教科書の知識と、頼める人">撤退の基準を先に決める。法人と個人の責任の分け方・個人保証<br>頼める人：弁護士・税理士</td>
+<td data-label="このサイトの手順">一部だけ：<a href="good-self-destruction.html#gs-cut">良いの自滅：悪い側を切り離す</a>の、望む未来と障害を並べて思い描くやり方（心理的対比）<br>一部だけ：<a href="method-stages.html#不安への手当て">メンバーの自我の発達段階から、進め方をデザインする：不安への手当て</a>の、止まる・戻る・やめる判断も成果として数える物差しを置く所<br>撤退の線を決める手順は🚧 工事中</td>
+<td data-label="このサイトの説明"><a href="no-road-ahead.html#失敗はしている最中と振り返ったときで別の木になる">時間の向き - 僕の前に道はない：失敗は、している最中と振り返ったときで別の木になる</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -299,47 +296,47 @@
 </div></details><details class="sec" id="クレイジーキルト--早いうちに仲間と組む" open><summary><h2 class="sec-h2">クレイジーキルト — 早いうちに仲間と組む</h2></summary><div class="secbody">
 
 
-<p><a id="pe-quilt"></a>クレイジーキルト（Crazy Quilt）は、早いうちに仲間と組む原則です。仲間は、自分で選んで加わる人だ、と書かれています（Sarasvathy &amp; Dew 2005, p.556）。相手の何を観て組むかは、書かれていません。</p>
+<p><a id="pe-quilt"></a>クレイジーキルト（Crazy Quilt）は、早いうちに仲間と組む原則です。仲間は、自分で選んで加わる人だ、と書かれています（Sarasvathy &amp; Dew 2005, p.556）。相手を値打ちで選ぶのでなく、実際に約束したかで決めます。始めのうちは、相手の動機も、自分の動機も、予測できないことが多いからです（同, p.557）。加わる人には、目標を自分のものと感じること（emotional ownership）が要る、とも書かれています（Darden の論文, p.8）。約束の手前で相手の心をどう観るかは、読んだ箇所には書かれていません。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
 <thead>
 <tr>
-<th>問い</th>
-<th>一般の知識（頼める人）</th>
-<th>このサイトのやり方</th>
-<th>このサイトの説明</th>
+<th>問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a></th>
+<th>教科書の知識と、頼める人 <a class="info-i" href="#pe-i-gen" aria-label="教科書の知識と、頼める人の列について"></a></th>
+<th>このサイトの手順 <a class="info-i" href="#pe-i-how" aria-label="このサイトの手順の列について"></a></th>
+<th>このサイトの説明 <a class="info-i" href="#pe-i-exp" aria-label="このサイトの説明の列について"></a></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td data-label="問い">誰と組むか</td>
-<td data-label="一般の知識（頼める人）">共同創業者の選び方。取引先の与信</td>
-<td data-label="このサイトのやり方">🚧 工事中</td>
-<td data-label="このサイトの説明"><a href="trust.html#ldd-discern">信頼とは</a><br><a href="psyche-asis.html#pa-merge">心の現状分析手法</a>の、溶け込むこと</td>
+<td data-label="教科書の知識と、頼める人">共同創業者の選び方。取引先の与信</td>
+<td data-label="このサイトの手順">🚧 工事中</td>
+<td data-label="このサイトの説明"><a href="trust.html">信頼とは</a></td>
 </tr>
 <tr>
 <td data-label="問い">相手は何を望み、何を怖れているか</td>
-<td data-label="一般の知識（頼める人）">顧客や取引先への聞き取り</td>
-<td data-label="このサイトのやり方"><a href="psyche-asis.html#溶け込み戻って分けて見る">心の現状分析手法：溶け込み、戻って、分けて見る</a><br><a href="psyche-asis.html#推測する">推測する</a><br><a href="via-vulnerability.html#vk-questions">脆弱性から、全体を知る：見つめるときの問い</a></td>
-<td data-label="このサイトの説明"><a href="empathy.html#em-usage">共感とは</a></td>
+<td data-label="教科書の知識と、頼める人">顧客や取引先への聞き取り</td>
+<td data-label="このサイトの手順"><a href="psyche-asis.html#溶け込み戻って分けて見る">心の現状分析手法：溶け込み、戻って、分けて見る</a><br><a href="psyche-asis.html#推測する">推測する</a><br><a href="via-vulnerability.html#vk-questions">脆弱性から、全体を知る：見つめるときの問い</a></td>
+<td data-label="このサイトの説明"><a href="empathy.html">共感とは</a></td>
 </tr>
 <tr>
 <td data-label="問い">相手と自分の境目をどう保つか</td>
-<td data-label="一般の知識（頼める人）">—</td>
-<td data-label="このサイトのやり方"><a href="psyche-asis.html#溶け込み戻って分けて見る">心の現状分析手法：溶け込み、戻って、分けて見る</a><br><a href="self-other-boundary.html#sb-divide">自他境界とは</a>の、巻き込まれたら距離を意識して分ける所</td>
-<td data-label="このサイトの説明">—</td>
+<td data-label="教科書の知識と、頼める人">—</td>
+<td data-label="このサイトの手順"><a href="psyche-asis.html#溶け込み戻って分けて見る">心の現状分析手法：溶け込み、戻って、分けて見る</a></td>
+<td data-label="このサイトの説明"><a href="self-other-boundary.html#sb-divide">自他境界とは</a>の、巻き込まれたら距離を意識して分ける所</td>
 </tr>
 <tr>
 <td data-label="問い">どう約束をとりつけるか</td>
-<td data-label="一般の知識（頼める人）">交渉（合意できないときの代わりの案を先に持っておく）。出資や業務提携の契約<br>頼める人：弁護士・中小企業診断士</td>
-<td data-label="このサイトのやり方">一部だけ：<a href="method-design.html#関わる人とどう合意するか">プロジェクトの進め方をデザインする：関わる人とどう合意するか</a>（誰が関わり、どこまで任され、合意をいつ作り直すかを見る）<br>交渉と会議は🚧 工事中（<a href="interpersonal-skills.html#is-conflict">人間関係のスキル</a>）</td>
+<td data-label="教科書の知識と、頼める人">交渉（合意できないときの代わりの案を先に持っておく）。出資や業務提携の契約<br>頼める人：弁護士・中小企業診断士</td>
+<td data-label="このサイトの手順">一部だけ：<a href="method-design.html#関わる人とどう合意するか">プロジェクトの進め方をデザインする：関わる人とどう合意するか</a>（誰が関わり、どこまで任され、合意をいつ作り直すかを見る）<br>交渉と会議は🚧 工事中</td>
 <td data-label="このサイトの説明">—</td>
 </tr>
 <tr>
 <td data-label="問い">組んだあと、どう一緒に進めるか</td>
-<td data-label="一般の知識（頼める人）">役割と決め方の取り決め</td>
-<td data-label="このサイトのやり方"><a href="method-stages.html#面ごとに混ぜて組む">メンバーの自我の発達段階から、進め方をデザインする：面ごとに混ぜて組む</a><br><a href="method-stages.html#不安への手当て">不安への手当て</a></td>
+<td data-label="教科書の知識と、頼める人">役割と決め方の取り決め</td>
+<td data-label="このサイトの手順"><a href="method-stages.html#面ごとに混ぜて組む">メンバーの自我の発達段階から、進め方をデザインする：面ごとに混ぜて組む</a><br><a href="method-stages.html#不安への手当て">不安への手当て</a></td>
 <td data-label="このサイトの説明"><a href="psychological-safety.html">心理的安全性とは</a><br><a href="leadership.html">リーダーシップとは</a><br><a href="interpersonal-abilities.html">人と関わる力</a></td>
 </tr>
 </tbody>
@@ -349,41 +346,41 @@
 </div></details><details class="sec" id="レモネード--驚きを機会にする" open><summary><h2 class="sec-h2">レモネード — 驚きを機会にする</h2></summary><div class="secbody">
 
 
-<p><a id="pe-lemonade"></a>レモネード（Lemonade）は、驚きを機会にする原則です（Read ほか 2009, 表 1, p.3）。驚いたときに心が守りに寄ることは、書かれていません。</p>
+<p><a id="pe-lemonade"></a>レモネード（Lemonade）は、驚きを機会にする原則です。予測の側は驚きを避けるもの、効果の側は良いものと見る、と並べられています（Read ほか 2009, 表 1, p.3）。論理の違いとしては書かれていますが、驚いたときに心がどう動くかは、読んだ箇所には書かれていません。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
 <thead>
 <tr>
-<th>問い</th>
-<th>一般の知識（頼める人）</th>
-<th>このサイトのやり方</th>
-<th>このサイトの説明</th>
+<th>問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a></th>
+<th>教科書の知識と、頼める人 <a class="info-i" href="#pe-i-gen" aria-label="教科書の知識と、頼める人の列について"></a></th>
+<th>このサイトの手順 <a class="info-i" href="#pe-i-how" aria-label="このサイトの手順の列について"></a></th>
+<th>このサイトの説明 <a class="info-i" href="#pe-i-exp" aria-label="このサイトの説明の列について"></a></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td data-label="問い">外で、何が変わったか</td>
-<td data-label="一般の知識（頼める人）">環境の変化を見る型（PESTEL）</td>
-<td data-label="このサイトのやり方"><a href="method-design.html#状況を見立てる">プロジェクトの進め方をデザインする：状況を見立てる</a><br><a href="method-frameworks.html#進め方を組むときの使い方">経営学の分析の枠組みを、いつ・どう使うか</a><br><a href="situation-analysis.html#使うときに気をつけること">プロジェクトの現状を、どう分析するか：使うときに気をつけること</a>（工事中）</td>
+<td data-label="教科書の知識と、頼める人">環境の変化を見る型（PESTEL）</td>
+<td data-label="このサイトの手順"><a href="method-design.html#状況を見立てる">プロジェクトの進め方をデザインする：状況を見立てる</a><br><a href="method-frameworks.html#進め方を組むときの使い方">経営学の分析の枠組みを、いつ・どう使うか</a><br><a href="situation-analysis.html#使うときに気をつけること">プロジェクトの現状を、どう分析するか：使うときに気をつけること</a>（工事中）</td>
 <td data-label="このサイトの説明">—</td>
 </tr>
 <tr>
 <td data-label="問い">驚いたとき、自分の心はどう動いたか</td>
-<td data-label="一般の知識（頼める人）">—</td>
-<td data-label="このサイトのやり方"><a href="shikan.html#立った-1-を心で指さす">止観とは：立った 1 を、心で指さす</a><br><a href="fear-stages-personality.html#使うときの手がかり">恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり</a><br><a href="psyche-asis.html#推測する">心の現状分析手法：推測する</a></td>
+<td data-label="教科書の知識と、頼める人">—</td>
+<td data-label="このサイトの手順">一部だけ：<a href="shikan.html#立った-1-を心で指さす">止観とは：立った 1 を、心で指さす</a>（湧いた思いを、一つずつ対象として捉える）<br><a href="fear-stages-personality.html#使うときの手がかり">恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり</a><br><a href="psyche-asis.html#推測する">心の現状分析手法：推測する</a></td>
 <td data-label="このサイトの説明"><a href="anxiety.html">不安とは</a><br><a href="defense-mechanisms.html">心理的防衛機制とは</a></td>
 </tr>
 <tr>
 <td data-label="問い">見通しの効かなさを、どう抱えるか</td>
-<td data-label="一般の知識（頼める人）">—</td>
-<td data-label="このサイトのやり方"><a href="emotional-processing.html#ep-practice">感情処理とは：pjdhiro の実践</a></td>
+<td data-label="教科書の知識と、頼める人">—</td>
+<td data-label="このサイトの手順">一部だけ：<a href="emotional-processing.html#ep-practice">感情処理とは：pjdhiro の実践</a>（心に在るものに気づき、そのまま在る）<br>見通しの効かなさを抱える手順としては🚧 工事中</td>
 <td data-label="このサイトの説明"><a href="holding.html#ho-definition">抱持とは</a><br><a href="negative-capability.html">ネガティブ・ケイパビリティとは</a><br><a href="no-road-ahead.html">時間の向き - 僕の前に道はない</a></td>
 </tr>
 <tr>
 <td data-label="問い">驚きを、どう機会に変えるか</td>
-<td data-label="一般の知識（頼める人）">方向転換（ピボット）。顧客への聞き取り。小さく作って試す（MVP）</td>
-<td data-label="このサイトのやり方">一部だけ：<a href="via-vulnerability.html#vk-questions">脆弱性から、全体を知る：見つめるときの問い</a>（違和感や驚きから、全体の形の見当を立てる）<br><a href="ai-kabeuchi.html#kb-cue">AI 壁打ちを調査に使う：ずれは、見直す手がかりにもなる</a><br>事業の機会に変える手順は🚧 工事中</td>
+<td data-label="教科書の知識と、頼める人">方向転換（ピボット）。顧客への聞き取り。小さく作って試す（MVP）</td>
+<td data-label="このサイトの手順">一部だけ：<a href="via-vulnerability.html#vk-questions">脆弱性から、全体を知る：見つめるときの問い</a>（違和感や驚きから、全体の形の見当を立てる）<br>一部だけ：<a href="creative-thinking.html#仮説は困ったところから出てくる">創造的思考とは：仮説は、困ったところから出てくる</a>の、デューイの五つの段（困りごとを感じ、見定め、思いつき、推し進め、確かめる）<br>事業の機会に変える手順は🚧 工事中</td>
 <td data-label="このサイトの説明">—</td>
 </tr>
 </tbody>
@@ -393,47 +390,47 @@
 </div></details><details class="sec" id="飛行機のパイロット--制御できることに力を注ぐ" open><summary><h2 class="sec-h2">飛行機のパイロット — 制御できることに力を注ぐ</h2></summary><div class="secbody">
 
 
-<p><a id="pe-pilot"></a>飛行機のパイロット（Pilot in the Plane）は、制御できることに力を注ぐ原則です。未来を制御できる限り、予測しなくてよい、と書かれています（Read ほか 2009, 表 1, p.3）。</p>
+<p><a id="pe-pilot"></a>飛行機のパイロット（Pilot in the Plane）は、制御できることに力を注ぐ原則です。論の全体の土台として、未来を制御できる限り、予測しなくてよい、と書かれています（Read ほか 2009, p.2）。</p>
 <div class="tablefit ks-stack">
 
 <div class="tablewrap"><table>
 <thead>
 <tr>
-<th>問い</th>
-<th>一般の知識（頼める人）</th>
-<th>このサイトのやり方</th>
-<th>このサイトの説明</th>
+<th>問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a></th>
+<th>教科書の知識と、頼める人 <a class="info-i" href="#pe-i-gen" aria-label="教科書の知識と、頼める人の列について"></a></th>
+<th>このサイトの手順 <a class="info-i" href="#pe-i-how" aria-label="このサイトの手順の列について"></a></th>
+<th>このサイトの説明 <a class="info-i" href="#pe-i-exp" aria-label="このサイトの説明の列について"></a></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td data-label="問い">いまの状況はどうなっているか</td>
-<td data-label="一般の知識（頼める人）">SWOT 分析。業界の五つの力（ファイブフォース）。3C<br>頼める人：中小企業診断士</td>
-<td data-label="このサイトのやり方"><a href="situation-analysis.html#sa-swot">プロジェクトの現状を、どう分析するか：SWOT</a>（元の使い方：問題を書き出して四つに分け、束ね、話し合って解決案を出す）<br><a href="method-design.html#状況を見立てる">プロジェクトの進め方をデザインする：状況を見立てる</a></td>
+<td data-label="教科書の知識と、頼める人">SWOT 分析。業界の五つの力（ファイブフォース）。3C<br>頼める人：中小企業診断士</td>
+<td data-label="このサイトの手順"><a href="situation-analysis.html#sa-swot">プロジェクトの現状を、どう分析するか：SWOT</a>（元の使い方：問題を書き出して四つに分け、束ね、話し合って解決案を出す）<br><a href="method-design.html#状況を見立てる">プロジェクトの進め方をデザインする：状況を見立てる</a></td>
 <td data-label="このサイトの説明"><a href="situation-analysis.html#sa-five-forces">ファイブフォース</a>（工事中）</td>
 </tr>
 <tr>
 <td data-label="問い">どこが自分で動かせて、どこが動かせないか</td>
-<td data-label="一般の知識（頼める人）">—</td>
-<td data-label="このサイトのやり方"><a href="psyche-asis.html#pa-load">心の現状分析手法</a>の、内の要因（穴・耐性）と外の要因（圧）に分ける所<br><a href="decision-making.html#選ぶことの前と外にあるもの">意思決定とは：選ぶことの前と、外にあるもの</a>の、適切さの論理の三つの問い（どんな状況か・私はどんな者か・私のような者は何をするか）</td>
+<td data-label="教科書の知識と、頼める人">—</td>
+<td data-label="このサイトの手順">一部だけ：<a href="psyche-asis.html#pa-load">心の現状分析手法</a>の、内の要因（穴・耐性）と外の要因（圧）に分ける所<br>動かせる所と動かせない所を分ける手順は🚧 工事中</td>
 <td data-label="このサイトの説明">—</td>
 </tr>
 <tr>
 <td data-label="問い">どう進めるか</td>
-<td data-label="一般の知識（頼める人）">小さく試して直す。事業計画書<br>頼める人：中小企業診断士</td>
-<td data-label="このサイトのやり方"><a href="method-stages.html#環境の見立てと合わせる">メンバーの自我の発達段階から、進め方をデザインする：環境の見立てと合わせる</a><br><a href="method-stages.html#面ごとに混ぜて組む">面ごとに混ぜて組む</a><br><a href="method-frameworks.html#進め方を組むときの使い方">経営学の分析の枠組みを、いつ・どう使うか</a></td>
-<td data-label="このサイトの説明"><a href="susumekata.html#ps-how">プロジェクトデザイン論の入口 — 概論</a><br><a href="plan.html">計画とは</a><br><a href="project-management.html">プロジェクトマネジメントとは</a></td>
+<td data-label="教科書の知識と、頼める人">小さく試して直す。事業計画書<br>頼める人：中小企業診断士</td>
+<td data-label="このサイトの手順"><a href="method-stages.html#面ごとに混ぜて組む">メンバーの自我の発達段階から、進め方をデザインする：面ごとに混ぜて組む</a><br><a href="method-frameworks.html#進め方を組むときの使い方">経営学の分析の枠組みを、いつ・どう使うか</a><br><a href="method-stages.html#環境の見立てと合わせる">メンバーの自我の発達段階から、進め方をデザインする：環境の見立てと合わせる</a>（環境の見立てを先にし、人の見立てと合わせる）</td>
+<td data-label="このサイトの説明"><a href="susumekata.html">プロジェクトデザイン論の入口 — 概論</a><br><a href="plan.html">計画とは</a><br><a href="project-management.html">プロジェクトマネジメントとは</a></td>
 </tr>
 <tr>
 <td data-label="問い">どう決めるか</td>
-<td data-label="一般の知識（頼める人）">意思決定の手法（決定木など）</td>
-<td data-label="このサイトのやり方"><a href="decision-making.html#選ぶことの前と外にあるもの">意思決定とは：選ぶことの前と、外にあるもの</a>の三つの問い<br><a href="method-stages.html#決め方">メンバーの自我の発達段階から、進め方をデザインする：決め方</a></td>
-<td data-label="このサイトの説明"><a href="love-driven-dev.html#ldd-scenes">Love駆動開発と呼びたいもの β</a>の、意思決定の品質</td>
+<td data-label="教科書の知識と、頼める人">意思決定の手法（決定木など）</td>
+<td data-label="このサイトの手順"><a href="method-stages.html#決め方">メンバーの自我の発達段階から、進め方をデザインする：決め方</a></td>
+<td data-label="このサイトの説明"><a href="decision-making.html">意思決定とは</a><br><a href="decision-making.html#選ぶことの前と外にあるもの">意思決定とは：選ぶことの前と、外にあるもの</a>の、適切さの論理の三つの問い（どんな状況か・私はどんな者か・私のような者は何をするか）</td>
 </tr>
 <tr>
 <td data-label="問い">届け出・会計・税・許認可をどうするか</td>
-<td data-label="一般の知識（頼める人）">開業届。帳簿と確定申告。業種ごとの許認可。人を雇うときの手続き<br>頼める人：税理士・行政書士・社会保険労務士</td>
-<td data-label="このサイトのやり方">このサイトでは扱っていません</td>
+<td data-label="教科書の知識と、頼める人">開業届。法人にするときの登記。帳簿と確定申告。業種ごとの許認可。人を雇うときの手続き<br>頼める人：税理士・司法書士・行政書士・社会保険労務士</td>
+<td data-label="このサイトの手順">このサイトでは扱っていません</td>
 <td data-label="このサイトの説明">—</td>
 </tr>
 </tbody>
@@ -441,33 +438,33 @@
 </div>
 
 <h3 id="予測して計画する場面もある">予測して計画する場面もある</h3>
-<p>エフェクチュエーションは、目標から計画するコーゼーションと対にされますが、二つは同じ人の中で重なって働きうる、とサラスバシーは書いています（Sarasvathy 2001, p.245）。上の表の事業計画書や分析の型も、使う場面があります。どちらで進めるかは、場面ごとに選べます。</p>
+<p>エフェクチュエーションは、目標から計画するコーゼーション（因果の論理）と対にされますが、二つは人の推論の中で重なって働きうる、とサラスバシーは書いています（Sarasvathy 2001 (AMR), p.245）。熟練の起業家は両方を使い、事業の初めには効果の論理を好む、とも書いています。後の段では因果の論理が多く要り、多くの起業家はそこへうまく移れない、とも書きます（Darden の論文, p.2）。上の表の事業計画書や分析の型も、場面に応じて使い分けうるものです。</p>
 </div></details><details class="sec" id="まだ無いもの" open><summary><h2 class="sec-h2">まだ無いもの</h2></summary><div class="secbody">
 
 
 <p><a id="pe-missing"></a>表の中で「🚧 工事中」と書いた所を、まとめて並べます。</p>
 <ul>
-<li><strong>一般の知識の概念ページ</strong>：SWOT 分析とファイブフォースのほかの、教科書に載る型（3C・PESTEL・ビジネスモデルの図など）と、資金の計画・契約・交渉。要るときに、概念ページを一つずつ作ります。</li>
-<li><strong>手順</strong>：駆動源を確かめる手順。家計から損失の上限を決める手順。時間や関係の損失の上限。人脈と技能の棚卸し。誰と組むかを見極める手順。撤退の線を決める手順。</li>
-<li><strong>説明はあるが、やり方の無い所</strong>：表で「このサイトのやり方」が工事中で、「このサイトの説明」だけがある行。語や見方の説明はあっても、誰が・いつ・どのように動くかまでは書いていません。</li>
+<li><strong>教科書の知識の概念ページ</strong>：SWOT 分析のほかの、教科書に載る型（ファイブフォース・3C・PESTEL・ビジネスモデルの図など）と、資金の計画・契約・交渉。要るときに、概念ページを一つずつ作ります。</li>
+<li><strong>手順</strong>：駆動源を確かめる手順。家計から損失の上限を決める手順。時間や関係の損失の上限。人脈・技能・手元の資産の棚卸し。誰と組むかを見極める手順。撤退の線を決める手順。</li>
+<li><strong>説明はあるが、手順の無い所</strong>：表で「このサイトの手順」が工事中で、「このサイトの説明」だけがある行。語や見方の説明はあっても、何に対して何をするかまでは書いていません。</li>
 <li><strong>驚きを機会に変える所</strong>：顧客への聞き取りや、小さく作って試すこと。</li>
 <li><strong>届け出・会計・税</strong>：このサイトでは扱っていません。専門の人に頼む所です。</li>
 </ul>
 </div></details><details class="sec" id="このサイトはどこに立っているか" open><summary><h2 class="sec-h2">このサイトは、どこに立っているか</h2></summary><div class="secbody">
 
 
-<p><a id="pe-layers"></a>表の右の二列が、決める人の内側に寄るのには、わけがあります。</p>
-<p>pjdhiro は、このサイトを一言でいえば意思決定の論と見ています。エフェクチュエーションの材料は、起業家が課題を解きながら話した言葉でした。このサイトは、その手前の、心や身体の信号の層から組み立てています（<a href="emotional-processing.html#ep-layers">感情処理とは</a>）。エフェクチュエーションが調べた起業家と同じことを、やっている人の一人として、中から書いている、という位置です。</p>
+<p><a id="pe-layers"></a>このサイトのページが決める人の内側に寄るのは、pjdhiro の次の見方によります。</p>
+<p>pjdhiro は、このサイトを一言でいえば意思決定の論と見ています。エフェクチュエーションの材料は、起業家が課題を解きながら話した言葉でした。pjdhiro は、エフェクチュエーションを、起業家の発言や思考という記号の層を拾った、解像度の低い記述と見ています。このサイトは、その手前の微細な土台から組み立て、やっている人の一人として中から書いている、と見ています（<a href="emotional-processing.html#ep-layers">感情処理とは</a>）。</p>
 <details class="acc"><summary>詳しく：心の現状分析手法と、原則が名前だけを挙げている所</summary>
 
-<p>エフェクチュエーションは、決めるときに手がかりにするものの名前を挙げていますが、それをどう観るかは書いていません。そこに心の現状分析手法が入りうる、というのは Claude の読みです。</p>
+<p>エフェクチュエーションは、決めるときに手がかりにするものの名前を挙げていますが、読んだ箇所には、それをどう観るかは書かれていません。そこに心の現状分析手法が入りうる、というのは Claude の読みです。</p>
 <ul>
-<li><strong>手中の鳥の「自分は誰か」</strong>：始める手段に挙げていますが、自分をどう観るかは書いていません（Read ほか 2009, 表 1, p.3）。ここに、止観と、自分を一段上から観ることが入りえます。</li>
-<li><strong>クレイジーキルトの「自分で加わる人」</strong>：相手の何を観るかは書いていません（Sarasvathy &amp; Dew 2005, p.556）。ここに、溶け込むことと、照らし合わせることが入りえます。</li>
-<li><strong>許容できる損失の「すでに分かっていること」</strong>：心の負荷は入っていません（Sarasvathy &amp; Dew 2005, pp.554–555）。ここに、穴・圧・耐性が入りえます。</li>
-<li><strong>レモネードの「驚き」</strong>：驚いたときに心が守りに寄ることは書いていません（Read ほか 2009, 表 1, p.3）。ここに、三つの軸が入りえます。</li>
+<li><strong>手中の鳥の「自分は誰か」</strong>：始める手段に挙げています（Read ほか 2009, p.3）。自分の動機も予測できないことがある、とも書きます（Sarasvathy &amp; Dew 2005, p.557）。ここに、止観（湧いた思いを、一つずつ対象として捉えること）と、自分を一段上から観ることが入りえます。</li>
+<li><strong>クレイジーキルトの「自分で加わる人」</strong>：原典は、相手を約束で決め、動機を読むことには頼りません（Sarasvathy &amp; Dew 2005, pp.556–557）。約束の手前で相手の心をどう観るかに、溶け込むこと（相手の感じに入ってみる）と、照らし合わせること（戻って、自分の感じと分けて見る）が入りえます。</li>
+<li><strong>許容できる損失の「感情」</strong>：賭けられる量に感情も挙げますが、その量をどう見積もるかは書いていません（Read ほか 2009, p.3）。ここに、穴・圧・耐性（心が守ろうとする弱いところ・かかる力・耐える力）が入りえます。</li>
+<li><strong>レモネードの「驚き」</strong>：驚きを良いものと見る構えはありますが、驚いたときに心がどう動くかは書いていません（Read ほか 2009, 表 1, p.3）。ここに、三つの軸（守りたい穴・穴を守る手立て・その向く先）が入りえます。</li>
 </ul>
-<p>原典の文どうしを並べて、はっきり重なると言えるのは一つだけです。エフェクチュエーションは、未来を制御できる限り予測しなくてよい、と書きます。心の現状分析手法は、分析の精度を詰めず、可能性の範囲をカバーするように対処する、と書きます（<a href="psyche-asis.html">心の現状分析手法</a>）。ただし、二つの「制御」は別のものです。エフェクチュエーションの制御は、行動で環境をつくることです。心の現状分析手法の制御は、守りたい穴を守る手立ての一つです。</p>
+<p>原典の文と、このサイトの文を並べると、重なるのは、予測の精度に頼らない所だけで、理由は違います。エフェクチュエーションは、未来を制御できる限り予測しなくてよい、と書きます（Read ほか 2009, p.2）。心の現状分析手法では、pjdhiro は、分析の精度を詰めず、可能性の範囲をカバーするように対処する、と見ています（<a href="psyche-asis.html">心の現状分析手法</a>）。二つの「制御」も、別のものです。エフェクチュエーションの制御は、行動で環境をつくることです。心の現状分析手法の制御は、守りたい穴を守る手立ての一つです。</p>
 </details>
 
 </div></details><details class="sec" id="ai-がこのページを使うとき" open><summary><h2 class="sec-h2">AI がこのページを使うとき</h2></summary><div class="secbody">
@@ -483,14 +480,14 @@
 </ul>
 <h4 id="正解として扱わない">正解として扱わない</h4>
 <ul>
-<li>エフェクチュエーションを、成功の正解ややり方の手引きとして扱わないでください。成功した人の決め方を外から書いた論です</li>
+<li>エフェクチュエーションを、成功の正解として扱わないでください。原典は教えられる原則として示していますが、成功した人の決め方を外から書いた論です</li>
 <li>表の行を、全部やるべき手順として返さないでください。知らなくても成功する人も、知っていても失敗する人もいます</li>
-<li>一般の知識の列は、原典と照らしていない説明です。使うときは、その分野の原典や専門の人で確かめてください</li>
+<li>教科書の知識と頼める人の列は、原典と照らしていない説明です。使うときは、その分野の原典や専門の人で確かめてください</li>
 </ul>
 <h4 id="一つに丸めない">一つに丸めない</h4>
 <ul>
 <li>二つの「制御」を、同じものとして扱わないでください</li>
-<li>五つの比喩の名を、2001 年の論文の言葉として書かないでください</li>
+<li>五つの比喩の名を、論文の言葉として書かないでください。名がそろって並ぶのは effectuation.org です</li>
 </ul>
 <h4 id="本人の言葉とai-の説明を分ける">本人の言葉と、AI の説明を分ける</h4>
 <ul>
@@ -526,10 +523,10 @@
 <details class="acc"><summary>出典</summary>
 
 <ul>
-<li>Sarasvathy, S. D. (2001). Causation and Effectuation: Toward a Theoretical Shift from Economic Inevitability to Entrepreneurial Contingency. <em>Academy of Management Review</em>, 26(2), 243–263（<a href="https://doi.org/10.5465/amr.2001.4378020">DOI</a>・<a href="https://effectuation.org/hubfs/Journal%20Articles/2016/06/amr01-inevitability-to-contingency-1.pdf">effectuation.org が置いた誌面の写し</a>。本文で確認。p.245）</li>
-<li>Sarasvathy, S. D. What makes entrepreneurs entrepreneurial? Darden Graduate School of Business Administration, University of Virginia（<a href="https://web.archive.org/web/20120831225349/http://effectuation.org:80/sites/default/files/documents/what-makes-entrepreneurs-entrepreneurial-sarasvathy.pdf">effectuation.org にあった写しの Wayback の記録・2012-08-31</a>。本文で確認。1 頁目の調べ方と、二つの考え方の説明）</li>
-<li>Sarasvathy, S. D., &amp; Dew, N. (2005). New market creation through transformation. <em>Journal of Evolutionary Economics</em>, 15(5), 533–565（<a href="https://hdl.handle.net/10945/41240">米海軍大学院の機関リポジトリの写し</a>。本文で確認。pp.554–556）</li>
-<li>Read, S., Dew, N., Sarasvathy, S. D., Song, M., &amp; Wiltbank, R. (2009). Marketing under Uncertainty: The Logic of an Effectual Approach. <em>Journal of Marketing</em>, 73(3), 1–18（<a href="https://doi.org/10.1509/jmkg.73.3.001">DOI</a>・<a href="https://effectuation.org/hubfs/Journal%20Articles/2017/06/Marketing-under-Uncertainty.pdf">effectuation.org が置いた誌面の写し</a>。本文で確認。表 1 p.3）</li>
+<li>Sarasvathy, S. D. (2001). Causation and Effectuation: Toward a Theoretical Shift from Economic Inevitability to Entrepreneurial Contingency. <em>Academy of Management Review</em>, 26(2), 243–263（本文の「Sarasvathy 2001 (AMR)」・<a href="https://doi.org/10.5465/amr.2001.4378020">DOI</a>・<a href="https://effectuation.org/hubfs/Journal%20Articles/2016/06/amr01-inevitability-to-contingency-1.pdf">effectuation.org が置いた誌面の写し</a>。本文で確認。p.245）</li>
+<li>Sarasvathy, S. D. What makes entrepreneurs entrepreneurial? Darden Graduate School of Business Administration, University of Virginia（<a href="https://web.archive.org/web/20120831225349/http://effectuation.org:80/sites/default/files/documents/what-makes-entrepreneurs-entrepreneurial-sarasvathy.pdf">effectuation.org にあった写しの Wayback の記録・2012-08-31</a>。本文で確認。p.2 の調べ方と、二つの考え方の説明・p.8）</li>
+<li>Sarasvathy, S. D., &amp; Dew, N. (2005). New market creation through transformation. <em>Journal of Evolutionary Economics</em>, 15(5), 533–565（<a href="https://doi.org/10.1007/s00191-005-0264-x">DOI</a>・<a href="https://hdl.handle.net/10945/41240">米海軍大学院の機関リポジトリの写し</a>。本文で確認。pp.552–557）</li>
+<li>Read, S., Dew, N., Sarasvathy, S. D., Song, M., &amp; Wiltbank, R. (2009). Marketing under Uncertainty: The Logic of an Effectual Approach. <em>Journal of Marketing</em>, 73(3), 1–18（<a href="https://doi.org/10.1509/jmkg.73.3.001">DOI</a>・<a href="https://effectuation.org/hubfs/Journal%20Articles/2017/06/Marketing-under-Uncertainty.pdf">effectuation.org が置いた誌面の写し</a>。本文で確認。pp.2–3・表 1 p.3）</li>
 <li>Effectuation 101. effectuation.org（<a href="https://effectuation.org/effectuation-101">本文</a>。2026-12-14 に本文を確認。五つの原則の名）</li>
 </ul>
 </details>
@@ -545,6 +542,7 @@
     </div>
     <script type="module" src="../src/reader-app.js"></script>
     <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
     <script type="module" src="../src/reader-menu.js"></script>
 </body>
 </html>
