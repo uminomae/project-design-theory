@@ -11,7 +11,7 @@
 
 今後も、管理のための印を増やすかもしれない（別のセッションで進めている UML の見立てなど）。役の印は、その一つ目として、増やせる形で入れる（2026-12-16・pjdhiro）。
 
-- 形の案（Claude）：一つの見方に一つの印。`<meta name="pd-facet-（見方の名）" content="…">`。役は `pd-facet-role`。値は readme・map・proc・std-lib・own-lib・other-lib・check・log・other の九つ。
+- 形（決めた）：一つの見方に一つの印。`<meta name="pd-facet-（見方の名）" content="…">`。役は `pd-facet-role`。値は readme・map・proc・std-lib・own-lib・other-lib・check・log・other の九つ。
 - 見方の台帳：`pd/knowledge/research/site-about/FACETS.json`。見方ごとに、名・値の一覧・値を一つだけ持つか・正本の表・決めた文書を書く。見方を足すときは、台帳に一行を足すだけで、検査が読む。
 - 正本の表：見方ごとに一つ（役は `ROLE-pages.tsv`。path・値・why）。
 - 今の種類の印（`pd-page-kind`）と属性（relation・subject・form）は、そのまま残す。台帳には、今の属性も見方として並べて書く（印の名は変えない）。
@@ -61,11 +61,11 @@
 - 束ごとに `bash scripts/check.sh` と穴の表の数の減りを見る。
 - main へ送るのは、確かめが済んだあと。判断待ちのページがあれば名指しで聞く。
 
-## 6. 判断の待ち
+## 6. 決めたこと・待ち
 
-| 問い | Claude の推奨 |
+| 問い | 答え |
 |---|---|
-| Q1 管理の印の形 | 一つの見方に一つの印（`pd-facet-…`）と、見方の台帳 FACETS.json |
-| Q2 標準ライブラリの読み物のケース | A・B・C の三つで仕分けを始め、収まらないものはケースを足す |
+| Q1 管理の印の形 | 決めた：一つの見方に一つの印（`pd-facet-…`）と、見方の台帳 FACETS.json（2026-12-16） |
+| Q2 標準ライブラリの読み物のケース | 決めた：A・B・C の三つで仕分けを始め、収まらないものはケースを足す（2026-12-16） |
 
-チェック・テスト文の扱いと直す順は、別に話す。
+待ち：チェック・テスト文の扱い（別に話す）と、直す順。
