@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/glossary.html を直接編集しないでください。
+  正本:   knowledge/research/concept-pages/READER-glossary.md（これも生成物。scripts/build-glossary.py が概念ページから作る）
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 概念ページの語と一旦の定義の並び。DITA の glossgroup、schema.org の DefinedTermSet の行き先（2026-12-16・knowledge/research/site-about/MATCH-dita.md）
+  - noindex を外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「用語集」です。このサイトの概念ページで定義している語を並べ、語ごとに一旦の定義（か、定義のある章へのリンク）を置いています。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-page-kind" content="map">
+    <meta name="robots" content="noindex">
+    <title>用語集 | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/glossary.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="このサイトの概念ページで定義している語を一つに並べたページ。語ごとに、概念ページの一旦の定義の一文目か、定義のある章へのリンクを置く。">
+    <meta property="og:title" content="用語集">
+    <meta property="og:description" content="このサイトの概念ページで定義している語を一つに並べたページ。語ごとに、概念ページの一旦の定義の一文目か、定義のある章へのリンクを置く。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/glossary.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="用語集">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-16">
+    <meta property="article:modified_time" content="2026-12-16">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "headline": "用語集",
+          "description": "このサイトの概念ページで定義している語を一つに並べたページ。語ごとに、概念ページの一旦の定義の一文目か、定義のある章へのリンクを置く。",
+          "keywords": "用語集, 概念ページ, 定義, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/glossary.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-16",
+          "dateModified": "2026-12-16",
+                    "about": [{"@type": "Thing", "name": "用語集"}],
+          "mainEntity": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"},
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「用語集」です。このサイトの概念ページで定義している語を一つに並べたページ。語ごとに、概念ページの一旦の定義の一文目か、定義のある章へのリンクを置く。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>概念ページから生成した並びです。仕組みは AI（Claude Opus 5.5）が作っています。</b>最終更新：2026-12-16<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/concept-pages/READER-glossary.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>用語集 <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+            </header>
+            <article class="reader-article prose-block">
+<!-- 生成物：pd/scripts/build-glossary.py が概念ページから作る。手で直さない -->
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">このページ</span>このサイトの概念ページで定義している語を、一つの並びにしたページです。語ごとに、概念ページの「一旦の定義」を置きます。定義がページの頭にある語は、その一文目を引きます。定義が章にある語は、その章へのリンクを置きます。くわしい定義と、その語がこれまでどう言われてきたかは、それぞれの概念ページにあります。</p>
+
+<p>いまは 45 語のうち 23 語に、一旦の定義があります。まだ無い語は「🚧 工事中」としています。</p>
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="語と一旦の定義" open><summary><h2 class="sec-h2">語と、一旦の定義</h2></summary><div class="secbody">
+
+
+<ul>
+<li><strong><a href="design.html">デザイン</a></strong>：デザインとは、まだ無いものを発想し、その姿と道筋を構想し、先々に起きうることまで多くの面から配慮して決めていく働き、またその案。</li>
+<li><strong><a href="kousou.html">構想</a></strong>：構想とは、これからすることの中身と道筋を、先に組み立てて思い描くこと、またその像。</li>
+<li><strong><a href="emotion.html">感情</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="empathy.html">共感</a></strong>：一旦の定義は、章「<a href="empathy.html#共感を一旦どう定義するか">共感を、一旦どう定義するか</a>」にあります。</li>
+<li><strong><a href="psychological-safety.html">心理的安全性</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="project.html">プロジェクト</a></strong>：プロジェクトとは、独自の成果とその先の価値に向けて、始まりと終わりを区切って行う取り組みです。</li>
+<li><strong><a href="project-management.html">プロジェクトマネジメント</a></strong>：プロジェクトマネジメントとは、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みです。</li>
+<li><strong><a href="plan.html">計画</a></strong>：計画とは、行う前に、目指すものと、そこへ向かう手段や順序を考えておくこと、またその考えの中身です。</li>
+<li><strong><a href="comprehension-debt-term.html">理解負債</a></strong>：一旦の定義は、章「<a href="comprehension-debt-term.html#理解負債を一旦どう定義するか">理解負債を、一旦どう定義するか</a>」にあります。</li>
+<li><strong><a href="falling.html">Falling</a></strong>：Being・Doing との違いで言うと、Falling（引かれてなってしまうこと）は、本人には起きていること（Being）のように感じられ、ほかの人からはしていること（Doing）に見えることです。</li>
+<li><strong><a href="soft-skills.html">ソフトスキル・非認知能力</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="negative-capability.html">ネガティブ・ケイパビリティ</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="metacognition.html">メタ認知</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="nondual.html">不二（非二元）</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="anxiety.html">不安</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="middle-voice.html">中動</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="intrinsic-motivation.html">内発的動機</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="creative-thinking.html">創造的思考</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="anshin.html">安心</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="psychological-well-being.html">心理的ウェルビーイング</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="defense-mechanisms.html">心理的防衛機制</a></strong>：一旦の定義は、章「<a href="defense-mechanisms.html#防衛機制を一旦どう定義するか">防衛機制を、一旦どう定義するか</a>」にあります。</li>
+<li><strong><a href="thinking.html">思考</a></strong>：一旦の定義は、章「<a href="thinking.html#思考を一旦どう定義するか">思考を、一旦どう定義するか</a>」にあります。</li>
+<li><strong><a href="personality.html">性格</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="decision-making.html">意思決定</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="emotional-processing.html">感情処理</a></strong>：一旦の定義は、章「<a href="emotional-processing.html#感情処理を一旦どう定義するか入力から出力まで">感情処理を、一旦どう定義するか：入力から出力まで</a>」にあります。</li>
+<li><strong><a href="reasoning.html">推論</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="shikan.html">止観</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="beauty.html">美</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="self-other-boundary.html">自他境界</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="self-realization.html">自己実現</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="forgiveness-salvation.html">赦しと救い</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="gravity-well.html">重力の井戸</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="developmental-stages.html">発達段階</a></strong>：🚧 一旦の定義は工事中</li>
+<li><strong><a href="protected-holes.html">恐れの種類</a></strong>：恐れの種類は、心が無意識に守ろうとする弱いところ（守りたい穴）が、どれかという違いです。</li>
+<li><strong><a href="debt.html">負債</a></strong>：負債は、貸し手と借り手の間で、借り手が先に受け取り、決まった額をあとで渡すと約束したものです。</li>
+<li><strong><a href="knowledge-trust.html">知への信頼</a></strong>：一旦の定義は、章「<a href="knowledge-trust.html#知への信頼を一旦どう定義するか">知への信頼を、一旦どう定義するか</a>」にあります。</li>
+<li><strong><a href="cognitive-surrender.html">認知の降伏</a></strong>：一旦の定義は、章「<a href="cognitive-surrender.html#認知の降伏を一旦どう定義するか">認知の降伏を、一旦どう定義するか</a>」にあります。</li>
+<li><strong><a href="holding.html">抱持</a></strong>：一旦の定義は、章「<a href="holding.html#抱持を一旦どう定義するか">抱持を、一旦どう定義するか</a>」にあります。</li>
+<li><strong><a href="shadow.html">シャドー</a></strong>：一旦の定義は、章「<a href="shadow.html#シャドーを一旦どう定義するか">シャドーを、一旦どう定義するか</a>」にあります。</li>
+<li><strong><a href="leadership.html">リーダーシップ</a></strong>：一旦の定義は、章「<a href="leadership.html#リーダーシップを一旦どう定義するか">リーダーシップを、一旦どう定義するか</a>」にあります。</li>
+<li><strong><a href="effectuation.html">エフェクチュエーション</a></strong>：一旦の定義は、章「<a href="effectuation.html#エフェクチュエーションを一旦どう定義するか">エフェクチュエーションを、一旦どう定義するか</a>」にあります。</li>
+<li><strong><a href="heart-sutra.html">般若心経</a></strong>：一旦の定義は、章「<a href="heart-sutra.html#般若心経を一旦どう定義するか">般若心経を、一旦どう定義するか</a>」にあります。</li>
+<li><strong><a href="enneagram.html">エニアグラム</a></strong>：一旦の定義は、章「<a href="enneagram.html#エニアグラムを一旦どう定義するか">エニアグラムを、一旦どう定義するか</a>」にあります。</li>
+<li><strong><a href="information-processing.html">情報処理</a></strong>：一旦の定義は、章「<a href="information-processing.html#情報処理を一旦どう定義するか">情報処理を、一旦どう定義するか</a>」にあります。</li>
+<li><strong><a href="trust.html">信頼</a></strong>：一旦の定義は、章「<a href="trust.html#信頼を一旦どう定義するか">信頼を、一旦どう定義するか</a>」にあります。</li>
+</ul>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="knowledge-map.html">間にある概念</a> ・
+                <a href="site-architecture.html">このサイトのページの種類</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

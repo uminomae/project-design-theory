@@ -127,7 +127,7 @@ LLM は、各ページの頭の要約と、機械向けの記述（schema.org）
 <tbody>
 <tr><td>目次</td><td>map</td><td>—</td><td>CollectionPage</td></tr>
 <tr><td>やり方の紹介</td><td>concept</td><td>主題：pjdhiro のやり方</td><td>Article</td></tr>
-<tr><td>概念ページ</td><td>term（concept を特殊化した型。語の定義を持つ）</td><td>—</td><td>Article（mainEntity に DefinedTerm。集まりは DefinedTermSet）</td></tr>
+<tr><td>概念ページ</td><td>term（concept を特殊化した型。語の定義を持つ）</td><td>—</td><td>Article（mainEntity に DefinedTerm。集まりは DefinedTermSet で、<a href="glossary.html">用語集</a>がその行き先）</td></tr>
 <tr><td>読み物</td><td>concept</td><td>—</td><td>Article</td></tr>
 <tr><td>原典の訳</td><td>topic</td><td>元との関係：原典の訳</td><td>Article</td></tr>
 <tr><td>参照</td><td>reference</td><td>—</td><td>Article</td></tr>

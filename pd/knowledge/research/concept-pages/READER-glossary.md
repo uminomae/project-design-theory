@@ -1,0 +1,59 @@
+<!-- 生成物：pd/scripts/build-glossary.py が概念ページから作る。手で直さない -->
+
+# 用語集
+
+<p class="reader-summary__title">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">このページ</span>このサイトの概念ページで定義している語を、一つの並びにしたページです。語ごとに、概念ページの「一旦の定義」を置きます。定義がページの頭にある語は、その一文目を引きます。定義が章にある語は、その章へのリンクを置きます。くわしい定義と、その語がこれまでどう言われてきたかは、それぞれの概念ページにあります。</p>
+
+いまは 45 語のうち 23 語に、一旦の定義があります。まだ無い語は「🚧 工事中」としています。
+
+## 語と、一旦の定義
+
+<!--OPEN-->
+
+- **[デザイン](design.html)**：デザインとは、まだ無いものを発想し、その姿と道筋を構想し、先々に起きうることまで多くの面から配慮して決めていく働き、またその案。
+- **[構想](kousou.html)**：構想とは、これからすることの中身と道筋を、先に組み立てて思い描くこと、またその像。
+- **[感情](emotion.html)**：🚧 一旦の定義は工事中
+- **[共感](empathy.html)**：一旦の定義は、章「[共感を、一旦どう定義するか](empathy.html#共感を一旦どう定義するか)」にあります。
+- **[心理的安全性](psychological-safety.html)**：🚧 一旦の定義は工事中
+- **[プロジェクト](project.html)**：プロジェクトとは、独自の成果とその先の価値に向けて、始まりと終わりを区切って行う取り組みです。
+- **[プロジェクトマネジメント](project-management.html)**：プロジェクトマネジメントとは、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みです。
+- **[計画](plan.html)**：計画とは、行う前に、目指すものと、そこへ向かう手段や順序を考えておくこと、またその考えの中身です。
+- **[理解負債](comprehension-debt-term.html)**：一旦の定義は、章「[理解負債を、一旦どう定義するか](comprehension-debt-term.html#理解負債を一旦どう定義するか)」にあります。
+- **[Falling](falling.html)**：Being・Doing との違いで言うと、Falling（引かれてなってしまうこと）は、本人には起きていること（Being）のように感じられ、ほかの人からはしていること（Doing）に見えることです。
+- **[ソフトスキル・非認知能力](soft-skills.html)**：🚧 一旦の定義は工事中
+- **[ネガティブ・ケイパビリティ](negative-capability.html)**：🚧 一旦の定義は工事中
+- **[メタ認知](metacognition.html)**：🚧 一旦の定義は工事中
+- **[不二（非二元）](nondual.html)**：🚧 一旦の定義は工事中
+- **[不安](anxiety.html)**：🚧 一旦の定義は工事中
+- **[中動](middle-voice.html)**：🚧 一旦の定義は工事中
+- **[内発的動機](intrinsic-motivation.html)**：🚧 一旦の定義は工事中
+- **[創造的思考](creative-thinking.html)**：🚧 一旦の定義は工事中
+- **[安心](anshin.html)**：🚧 一旦の定義は工事中
+- **[心理的ウェルビーイング](psychological-well-being.html)**：🚧 一旦の定義は工事中
+- **[心理的防衛機制](defense-mechanisms.html)**：一旦の定義は、章「[防衛機制を、一旦どう定義するか](defense-mechanisms.html#防衛機制を一旦どう定義するか)」にあります。
+- **[思考](thinking.html)**：一旦の定義は、章「[思考を、一旦どう定義するか](thinking.html#思考を一旦どう定義するか)」にあります。
+- **[性格](personality.html)**：🚧 一旦の定義は工事中
+- **[意思決定](decision-making.html)**：🚧 一旦の定義は工事中
+- **[感情処理](emotional-processing.html)**：一旦の定義は、章「[感情処理を、一旦どう定義するか：入力から出力まで](emotional-processing.html#感情処理を一旦どう定義するか入力から出力まで)」にあります。
+- **[推論](reasoning.html)**：🚧 一旦の定義は工事中
+- **[止観](shikan.html)**：🚧 一旦の定義は工事中
+- **[美](beauty.html)**：🚧 一旦の定義は工事中
+- **[自他境界](self-other-boundary.html)**：🚧 一旦の定義は工事中
+- **[自己実現](self-realization.html)**：🚧 一旦の定義は工事中
+- **[赦しと救い](forgiveness-salvation.html)**：🚧 一旦の定義は工事中
+- **[重力の井戸](gravity-well.html)**：🚧 一旦の定義は工事中
+- **[発達段階](developmental-stages.html)**：🚧 一旦の定義は工事中
+- **[恐れの種類](protected-holes.html)**：恐れの種類は、心が無意識に守ろうとする弱いところ（守りたい穴）が、どれかという違いです。
+- **[負債](debt.html)**：負債は、貸し手と借り手の間で、借り手が先に受け取り、決まった額をあとで渡すと約束したものです。
+- **[知への信頼](knowledge-trust.html)**：一旦の定義は、章「[知への信頼を、一旦どう定義するか](knowledge-trust.html#知への信頼を一旦どう定義するか)」にあります。
+- **[認知の降伏](cognitive-surrender.html)**：一旦の定義は、章「[認知の降伏を、一旦どう定義するか](cognitive-surrender.html#認知の降伏を一旦どう定義するか)」にあります。
+- **[抱持](holding.html)**：一旦の定義は、章「[抱持を、一旦どう定義するか](holding.html#抱持を一旦どう定義するか)」にあります。
+- **[シャドー](shadow.html)**：一旦の定義は、章「[シャドーを、一旦どう定義するか](shadow.html#シャドーを一旦どう定義するか)」にあります。
+- **[リーダーシップ](leadership.html)**：一旦の定義は、章「[リーダーシップを、一旦どう定義するか](leadership.html#リーダーシップを一旦どう定義するか)」にあります。
+- **[エフェクチュエーション](effectuation.html)**：一旦の定義は、章「[エフェクチュエーションを、一旦どう定義するか](effectuation.html#エフェクチュエーションを一旦どう定義するか)」にあります。
+- **[般若心経](heart-sutra.html)**：一旦の定義は、章「[般若心経を、一旦どう定義するか](heart-sutra.html#般若心経を一旦どう定義するか)」にあります。
+- **[エニアグラム](enneagram.html)**：一旦の定義は、章「[エニアグラムを、一旦どう定義するか](enneagram.html#エニアグラムを一旦どう定義するか)」にあります。
+- **[情報処理](information-processing.html)**：一旦の定義は、章「[情報処理を、一旦どう定義するか](information-processing.html#情報処理を一旦どう定義するか)」にあります。
+- **[信頼](trust.html)**：一旦の定義は、章「[信頼を、一旦どう定義するか](trust.html#信頼を一旦どう定義するか)」にあります。

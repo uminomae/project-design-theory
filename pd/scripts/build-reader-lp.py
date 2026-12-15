@@ -1039,6 +1039,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 用語集：概念ページの語と一旦の定義の並び（2026-12-16・site-about/MATCH-dita.md）。
+        # 正本は scripts/build-glossary.py が概念ページの生成物から作る。main が、ほかのページの後で作り直してから組む
+        ROOT / "knowledge/research/concept-pages/READER-glossary.md",
+        ROOT / "scripts/reader-glossary-template.html",
+        ROOT / "reader/glossary.html",
+        "flow",
+    ),
+    (
         # このサイトを外の物差しで測った結果の並び（docs/RELEASE-STAGES.md の公開の顔・pjdhiro 2026-11-26）
         ROOT / "knowledge/research/site-evaluation/READER-site-evaluation.md",
         ROOT / "scripts/reader-site-evaluation-template.html",
@@ -2403,9 +2411,19 @@ def update_sitemaps() -> None:
         sys.exit("ERROR: scripts/build-sitemaps.mjs が止まった（上の知らせを見る）")
 
 
+GLOSSARY_OUT = ROOT / "reader/glossary.html"
+
+
 def main() -> None:
     for src, tpl, out, style in PAGES:
+        if out == GLOSSARY_OUT:
+            continue
         build(src, tpl, out, style)
+    # 用語集は概念ページの生成物から作るので、ほかのページの後に正本を作り直して組む
+    subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "build-glossary.py")], check=True)
+    for src, tpl, out, style in PAGES:
+        if out == GLOSSARY_OUT:
+            build(src, tpl, out, style)
     # 読み物を作り直したら、ページの概要（モーダル）とサイト内検索の索引も作り直す。新しいページはここで自動で入る（2026-12-10）
     for script in ("build-page-summaries.py", "build-search-index.py"):
         subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / script)], check=True)

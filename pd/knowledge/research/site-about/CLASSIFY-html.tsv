@@ -223,3 +223,4 @@ src/backgrounds/samples.html	src/backgrounds/samples.html	（公開しない）	
 src/backgrounds/studio.html	src/backgrounds/studio.html	（公開しない）	—		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
 src/shaders/diag.html	src/shaders/diag.html	（公開しない）	—		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
 content/experiments/emotion-sphere.html	content/experiments/emotion-sphere.html	reading	concept		残り（本文を持つ）
+reader/glossary.html	knowledge/research/concept-pages/READER-glossary.md	（2026-12-16 に足した）	map		概念ページの語と一旦の定義の並び。DITA の glossgroup・DefinedTermSet の行き先（MATCH-dita.md）
