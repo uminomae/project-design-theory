@@ -5,14 +5,14 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - ノート（2026-12-14・付箋 i20261214081022ew4）。日本語だけ。心の現状分析手法の「広がり」と HOME の棚（心の現状分析手法の下）から結ぶ。工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - ノート（2026-12-14・付箋 i20261214081022ew4）。日本語だけ。心の現状分析手法の「広がり」と HOME の棚（心の現状分析手法の下）から結ぶ。2026-12-15 に検索に出した（随時更新中・ベータ版）。llms.txt・llms-full.txt の読み物の節に置く
   - やり方の紹介のページの決まり（docs/rules/structure.md の「ノート」）を当てる。申し送りの正本は knowledge/research/method-pages/llm-handover.json
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか」のページです（工事中）。エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。
+この文書は「何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか」のページです（随時更新中・ベータ版）。エフェクチュエーションのとおりに動くなら、どんな知識が関わるのか。熟練の起業家の決め方を外から書いたこの論の五つの原則ごとに、要りそうなことを細かく並べ、一般の知識を短く書き、このサイトの中で関わるページを案内する。まだ無い所は工事中と書く。成功の正解を示すものではない。
   本人の見方は「pjdhiro は…と見ています」の文で示す。ほかの文は Claude。原則の中身は論文の頁で引き、五つの比喩の名は effectuation.org を出典にする。
   文責は Claude。
   ============================================================================
@@ -33,21 +33,20 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex">
     <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
     <meta name="pd-page-kind" content="pjdhiro-method">
     <title>何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。">
+    <meta name="description" content="エフェクチュエーションのとおりに動くなら、どんな知識が関わるのか。熟練の起業家の決め方を外から書いたこの論の五つの原則ごとに、要りそうなことを細かく並べ、一般の知識を短く書き、このサイトの中で関わるページを案内する。まだ無い所は工事中と書く。成功の正解を示すものではない。">
     <meta property="og:title" content="何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか">
-    <meta property="og:description" content="エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。">
+    <meta property="og:description" content="エフェクチュエーションのとおりに動くなら、どんな知識が関わるのか。熟練の起業家の決め方を外から書いたこの論の五つの原則ごとに、要りそうなことを細かく並べ、一般の知識を短く書き、このサイトの中で関わるページを案内する。まだ無い所は工事中と書く。成功の正解を示すものではない。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか">
-    <meta name="twitter:description" content="エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。">
+    <meta name="twitter:description" content="エフェクチュエーションのとおりに動くなら、どんな知識が関わるのか。熟練の起業家の決め方を外から書いたこの論の五つの原則ごとに、要りそうなことを細かく並べ、一般の知識を短く書き、このサイトの中で関わるページを案内する。まだ無い所は工事中と書く。成功の正解を示すものではない。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-14">
     <meta property="article:modified_time" content="2026-12-15">
@@ -62,19 +61,19 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Article",
+          "@type": "TechArticle",
           "headline": "何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか",
-          "description": "エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。",
-          "keywords": "エフェクチュエーション, effectuation, サラスバシー, Sarasvathy, コーゼーション, 手中の鳥, 許容可能な損失, クレイジーキルト, レモネード, 飛行機のパイロット, 心の現状分析手法, 意思決定, 起業家, 内発的動機, プロジェクトデザイン論",
+          "description": "エフェクチュエーションのとおりに動くなら、どんな知識が関わるのか。熟練の起業家の決め方を外から書いたこの論の五つの原則ごとに、要りそうなことを細かく並べ、一般の知識を短く書き、このサイトの中で関わるページを案内する。まだ無い所は工事中と書く。成功の正解を示すものではない。",
+          "keywords": "エフェクチュエーション, effectuation, サラスバシー, Sarasvathy, コーゼーション, 手中の鳥, 許容できる損失, クレイジーキルト, レモネード, 飛行機のパイロット, 心の現状分析手法, 意思決定, 起業家, 内発的動機, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-14",
           "dateModified": "2026-12-15",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "エフェクチュエーション"}, {"@type": "Thing", "name": "心の現状分析手法"}, {"@type": "Thing", "name": "意思決定"}],
-          "author": {"@type": "Person", "name": "Claude", "description": "エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。"},
-          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。"},
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
         }
       ]
@@ -89,7 +88,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか」のページです（工事中）。エフェクチュエーション（熟練の起業家の決め方を外から書いた論）のとおりに動くなら、どんな知識が関わるかを、原則ごとに細かく並べる。一般の知識は短く書き、このサイトの中で関わるページを案内し、まだ無い所は工事中と書く。成功の正解を示すものではない。</p>
+        <p>これは「何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか」のページです（随時更新中・ベータ版）。エフェクチュエーションのとおりに動くなら、どんな知識が関わるのか。熟練の起業家の決め方を外から書いたこの論の五つの原則ごとに、要りそうなことを細かく並べ、一般の知識を短く書き、このサイトの中で関わるページを案内する。まだ無い所は工事中と書く。成功の正解を示すものではない。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -97,11 +96,11 @@
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.5）が調査し、執筆しています。</b>最終更新：2026-12-15<br>
                 最終レビュー：まだ受けていません。<br>
-                状態：<b>工事中</b>です。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/psyche-effectuation/READER-psyche-effectuation.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか <span class="reader-version" data-reader-version="1.013" title="版。直すたびに 0.001 上がります">ver. 1.013</span></h1>
+                <h1>何をつくるかと、何を観るか — エフェクチュエーションに関わる知識の在りか <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
                 <p class="reader-subtitle">ノート：原則ごとに、関わる知識と、このサイトのどこにあるかを並べる</p>
             </header>
             <article class="reader-article prose-block">
@@ -109,7 +108,7 @@
 
 <div class="reader-lead glow-card" id="pe-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>エフェクチュエーションは、熟練の起業家の決め方を外から書いた論です。では、そのとおりに動いてみるなら、どんな知識が手がかりになるのでしょうか。</p>
-<p>このページは、原則ごとに要りそうなことを細かく並べ、このサイトのどこにあるかを案内します。題の「何をつくるか」は事業や試みの側、「何を観るか」は自分や相手の心の側です。一般の知識は短く書き、まだ無い所は🚧 工事中と書いています。並びも中身も、これから直していきます。</p>
+<p>このページは、原則ごとに要りそうなことを細かく並べ、このサイトのどこにあるかを案内します。題の「何をつくるか」は事業や試みの側、「何を観るか」は自分や相手の心の側です。一般の知識は短く書き、まだ無い所は🚧 工事中と書いています。</p>
 </div>
 
 <p>エフェクチュエーションそのものの説明（定義・原則・調べ方）は、概念ページにまとめています。</p>
@@ -127,9 +126,9 @@
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>原則ごとに、要りそうなことを細かく分けると、多くは経営学の教科書にある一般の知識で埋まります。状況分析の型、資金の計画、契約や交渉です。</p>
-<p>このサイトのページが厚いのは、決める人の内側です。自分が何に動かされているか、失ってよい心の幅、相手の心、驚いたときの心の動きです。この表では、そこの一般の知識の列を空けた行が多くあります。ただし、このサイトでも、やり方まで書いた章は限られ、多くは説明のページです。</p>
-<p>手順として書いていない所も多くあります。家計から損失の上限を決める手順、人脈や技能の棚卸し、交渉や会議です。それぞれ🚧 工事中と書いています。</p>
+<p>関わる知識は、題の二つに分かれます。</p>
+<p>一つは、何をつくるかの側です。状況分析の型、資金の計画、契約や交渉。多くは経営学の教科書にあり、税理士や弁護士などの専門の人にも頼めます。</p>
+<p>もう一つは、何を観るかの側です。自分が何に動かされているか、どこまで失っても心がもつか、相手が何を望み何を怖れているか、驚いたときに心がどう動くか。一般の知識では手薄なところで、このサイトのページの多くは、ここを扱っています。</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>成功するための正解を示すページではありません。ここに並べた知識を知らなくても成功する人はいますし、知っていても失敗する人もいます。知らなくてよい知識も多くあります。エフェクチュエーションが言っている範囲に、どんな知識が関わるかを並べたものです。</p>
