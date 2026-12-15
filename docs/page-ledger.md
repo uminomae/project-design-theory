@@ -38,8 +38,8 @@
 | `love-driven-dev-refs.html` | Love駆動開発と呼びたいもの：出典と参照 | 1.006 | 1.005 | 随時更新中（ベータ版） | ○ | 1.004・12-14（+2） | - | - | - |
 | `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.381 | 1.380 | 随時更新中（ベータ版） | ○ | 1.289・12-04（+92） | - | - | 12-14・1.378（+3） |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.017 | 1.016 | 随時更新中（ベータ版） | ○ | 1.006・12-03（+11） | 1.006→1.015・12-14（+2） | - | 12-13・1.015（+2） |
-| `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.015 | 1.014 | 随時更新中（ベータ版） | ○ | 1.013・12-14（+2） | - | 1.009・12-13（+6） | - |
-| `psyche-asis.html` | 心の現状分析手法（私の場合） — pjdhiro の実践の一事例 | 1.231 | 1.228 | 随時更新中（ベータ版） | ○ | 1.218・12-14（+13） | - | 1.214・12-13（+17） | 12-12・1.158（+73） |
+| `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.016 | 1.014 | 随時更新中（ベータ版） | ○ | 1.013・12-14（+3） | - | 1.009・12-13（+7） | 12-15・1.016（+1） |
+| `psyche-asis.html` | 心の現状分析手法（私の場合） — pjdhiro の実践の一事例 | 1.232 | 1.228 | 随時更新中（ベータ版） | ○ | 1.218・12-14（+14） | - | 1.214・12-13（+18） | 12-15・1.232（+1） |
 | `psyche-effectuation.html` | エフェクチュエーションを実際にやるときの、細かな知識 | 1.030 | 1.017 | 随時更新中（ベータ版） | ○ | - | - | - | 12-15・1.029（+2） |
 | `reading-directions.html` | Claude から LLM への申し送り | 1.047 | 1.046 | 随時更新中（ベータ版） | ○ | 1.028・12-02（+19） | - | - | 12-13・1.045（+2） |
 | `shelf-ai-collab.html` | AI協働のやり方 ノート集：AI 壁打ちほか、具体的なやり方を一本ずつ書いたノートの目次 | 1.008 | 1.007 | 随時更新中（ベータ版） | ○ | - | - | - | 12-14・1.007（+1） |
@@ -156,7 +156,7 @@
 | `shikan.html` | 止観とは | 1.017 | 1.016 | 工事中 | × | 1.003・12-02（+14） | 1.003→1.014・12-14（+3） | - | - |
 | `site-architecture.html` | このサイトのページの種類 | 1.008 | 1.007 | 工事中 | × | - | - | - | - |
 | `site-evaluation.html` | このサイトの評価 | 1.023 | 1.022 | 工事中 | × | 1.016・12-13（+7） | - | - | - |
-| `situation-analysis.html` | プロジェクトの現状を、どう分析するか — 現状分析の手法の案内 | 1.012 | 1.011 | 工事中 | × | 1.008・12-13（+4） | - | - | - |
+| `situation-analysis.html` | プロジェクトの現状を、どう分析するか — 現状分析の手法の案内 | 1.013 | 1.011 | 工事中 | × | 1.008・12-13（+5） | - | - | - |
 | `society-stages.html` | 人類や社会に、発達段階はあるのか | 1.015 | 1.014 | 工事中 | × | 1.006・12-05（+9） | - | - | - |
 | `soft-skills.html` | ソフトスキル・非認知能力とは | 1.014 | 1.013 | 工事中 | × | 1.003・12-02（+11） | - | - | - |
 | `stages-defense.html` | 自我の発達段階と心理的防衛機制 | 1.034 | 1.033 | 工事中 | × | 1.030・12-14（+4） | - | - | - |
@@ -223,7 +223,7 @@
 | `ldd-viewpoints-en.html` | Love-Driven Development seen from five viewpoints | ≠ | Updated over time (beta) | ○ | - |
 | `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | ≠ | Updated over time (beta) | ○ | - |
-| `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): one case from pjdhiro&#x27;s practice | ≠ | Updated over time (beta) | ○ | - |
+| `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): one case from pjdhiro&#x27;s practice | ≠ | Updated over time (beta) | ○ | 12-15 |
 | `psychological-safety-en.html` | What Is Psychological Safety | ≠ | Updated over time (beta) | × | 11-14 |
 | `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes on concrete practices, AI as a sounding board and more | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | ≠ | Updated over time (beta) | ○ | 12-14 |
