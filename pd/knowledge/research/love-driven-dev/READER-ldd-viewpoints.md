@@ -5,7 +5,14 @@ status: Love駆動開発と呼びたいもの β の第八部の章を、ペー�
 date: 2026-12-13
 ---
 
-このページは、「[Love駆動開発と呼びたいもの β](love-driven-dev.html)」の第八部の章「教育の視点で見る」「計算機科学の視点で見る」「哲学の視点で見る」「禅の視点で見る」「数学の視点で見る」を、別のページに分けたものです。前後の文脈は、元のページで読めます。
+このページは、次の読み物「Love駆動開発と呼びたいもの β」の第八部の章「教育の視点で見る」「計算機科学の視点で見る」「哲学の視点で見る」「禅の視点で見る」「数学の視点で見る」を、別のページに分けたものです。前後の文脈は、元のページで読めます。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β</span><span class="reader-linkcard__sub">何に駆られてプロジェクトを行うのか。なぜ、過去とは違うものになろうとするのか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
+</div>
 
 ## 教育の視点で見る
 
