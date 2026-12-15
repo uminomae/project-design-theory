@@ -18,12 +18,14 @@
 | README | サイトの説明。このサイトが何で、どう使うか | サイトの説明 10（このサイトについて・ページの種類・評価・LLM への申し送り など） | 決めた |
 | 目次 | ファサード・map | 目次 10＋読み物 7 | 決めた |
 | やり方（手順書） | 実装（関数本体）。手順が書いてある | やり方 7＋読み物 2（読み物の二枚は、手順が主とまでは言えない、いちばん近いもの） | 決めた |
-| 標準ライブラリ | API のような名前だけ。実装は無い。処理の手順から呼ばれるときの、言葉の意味を書く。人類の辞書に名称があり、一般語として誰もが使える語 | 概念ページ 40＋読み物 24 | 決めた |
+| 標準ライブラリ | API のような名前だけ。実装は無い。処理の手順から呼ばれるときの、言葉の意味を書く。人類の辞書に名称があり、一般語として誰もが使える語 | 概念ページ 40＋読み物 23 | 決めた |
 | 自作ライブラリ | 同じく名前だけで、実装は無い。このサイトが立てた独自の語・見立て・仮説（一般の辞書に無い） | 概念ページ 5＋読み物 22 | 決めた |
-| 他者の自作ライブラリ | 外の著者が立てた語と論を、そのまま持ち込んだもの | 原典の訳 28＋読み物 1 | 決めた |
+| 他者の自作ライブラリ | 外の著者が立てた語と論を、そのまま持ち込んだもの | 原典の訳 28＋読み物 2 | 決めた |
 | チェック・テスト文 | 型チェック・テスト・例外。使う前の条件、使いながら当てる問い、取り違え（§6c） | 読み物 7 | 仮（Claude の仕分け） |
 | 記録 | ログ。体験・作業・読書の記録 | 読み物 5 | 仮（Claude の仕分け） |
 | その他 | ― | 読み物 1（Vibe to Code）。ほかに参照 1・道具 1・用語集 1 | 仮 |
+
+見立て（pjdhiro・2026-12-16・仮）：ミンツバーグの学派のページは、他者の自作ライブラリをこのシステムで使うときのインターフェースのようなモジュール。仮（Claude）：コードでいえばアダプタ。種類の候補。詳しくは `ANALYSIS-std-readings.md` §4。
 
 見立て（Claude・2026-12-16）：読み物は一つの種類でなく、入れ物の名前だった。中を仕分けると、概念ページと同じ標準ライブラリ・自作ライブラリが多く、目次・手順書・チェック・テスト文・記録がまじる。コードのたとえの種類は、今の HTML の種類（概念ページ・読み物）を横切る。仕分けは §6b、チェック・テスト文の中身は §6c。
 
@@ -155,14 +157,14 @@
 | 束 | 数 | ページ |
 |---|---|---|
 | 手順書（実装） | 2 | method-stages・method-design |
-| 標準ライブラリ | 24 | analogy・angle-rotation・complex-plane・einstein-rosen-bridge・emerging-abilities・emotion-history・euler-formula・executive-functions・fundamental-theorem-of-algebra・inseparable-abilities・intelligence-structure・interpersonal-abilities・looking-closer・love-history・mintzberg-schools・orthogonal-axis-tools・peirce-love-abduction・rotation-multiplication・society-stages・subtraction-kinds・thinking-dispositions・unsupported-ability-models・life-drivers・ldd-unconscious |
+| 標準ライブラリ | 23 | analogy・angle-rotation・complex-plane・einstein-rosen-bridge・emerging-abilities・emotion-history・euler-formula・executive-functions・fundamental-theorem-of-algebra・inseparable-abilities・intelligence-structure・interpersonal-abilities・looking-closer・love-history・mintzberg-schools・orthogonal-axis-tools・rotation-multiplication・society-stages・subtraction-kinds・thinking-dispositions・unsupported-ability-models・life-drivers・ldd-unconscious |
 | 自作ライブラリ | 22 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・fear-stages-personality・stages-defense・self-stage-circle・via-vulnerability・no-road-ahead・information-processing-patterns・emotion-sphere・ldd-creation・ldd-physics・ldd-viewpoints・man |
 | チェック・テスト文 | 7 | method-conditions・management-drivers・business-words・mind-state-words・nonaka-complement・nonaka-complement-hs・method-frameworks |
 | 目次（ファサード・map） | 7 | susumekata・knowledge-map・interpersonal-skills・abilities・design-flow・cognitive-abilities・situation-analysis |
 | 記録（ログ） | 5 | breath-filter・to-james・love-trajectory・influences-management・influences-psychology |
 | それ以外 | 1 | vibe-to-code |
 
-- 役を見直した（2026-12-16・決めた）：頭脳の能力とされてきたもの・プロジェクトの現状を、どう分析するか を目次へ、忍術の伝書に書かれた、心の持ち方 を他者の自作ライブラリへ移した。人生の駆動源は、何として見られてきたか は、まだ無い「駆動源とは」の下に入れる（一旦）。分析は `ANALYSIS-std-readings.md`。
+- 役を見直した（2026-12-16・決めた）：頭脳の能力とされてきたもの・プロジェクトの現状を、どう分析するか を目次へ、忍術の伝書に書かれた、心の持ち方 を他者の自作ライブラリへ移した。パースの創造的な愛と、アブダクション も他者の自作ライブラリへ移した。無意識とは、何か は標準ライブラリのまま。人生の駆動源は、何として見られてきたか は、まだ無い「駆動源とは」の下に入れる（一旦）。分析は `ANALYSIS-std-readings.md`。
 - 手順書は、読み物の中では主な中身とまで言えるものが無く、いちばん近い二枚を置いた。やり方の種類へ移す候補。
 - 迷う例：ミンツバーグの学派・愛の系譜・現状分析（標準の説明が主で、使う条件の行を持つ）、人生の駆動源（自作の枠で外の論を並べる）、無意識とは（外の論と体験の両方）、人類の man（自作の見立てで、書き方の型でもある）、能力とは・複素平面（本文が少なく目次に近い）。
 

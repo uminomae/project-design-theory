@@ -1,4 +1,4 @@
-# 実行機能と作業記憶
+# 能力とは：実行機能と作業記憶
 
 <p class="reader-summary__title">概要</p>
 
