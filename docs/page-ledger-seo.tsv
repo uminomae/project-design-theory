@@ -90,3 +90,19 @@ pd/reader/psyche-asis-en.html	2026-12-16	-	369b71071869cecdc9742a2a2df57cb05525e
 pd/reader/psyche-asis.html	2026-12-16	1.234	0faab31a7319e1ecf1d713e7e1215106a5c34cae	題の副題に現状分析のフレームワークを入れた
 pd/reader/psyche-asis-en.html	2026-12-16	-	0faab31a7319e1ecf1d713e7e1215106a5c34cae	題の副題に現状分析のフレームワークを入れた
 pd/reader/psyche-effectuation.html	2026-12-16	1.038	de7cb08ffef4515bb92a518ee40268029db2a85b	説明文・og・twitter・JSON-LD・機械向けの要約の旧い列の名を、表の新しい列の名に直した
+pd/reader/ldd-creation.html	2026-12-16	1.008	ade33b84351393a23646d362b40c5b715daadd00	パンくず（サイト › Love駆動開発 › このページ）・isPartOf をメインの Article に・題に「 — Love駆動開発」・説明文の終わりにどの部の章かを足し・頭をメインへのリンクカードにした
+pd/reader/ldd-creation-en.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	パンくず（サイト › Love駆動開発 › このページ）・isPartOf をメインの Article に・題に「 — Love駆動開発」・説明文の終わりにどの部の章かを足し・頭をメインへのリンクカードにした
+pd/reader/ldd-physics.html	2026-12-16	1.010	ade33b84351393a23646d362b40c5b715daadd00	パンくず（サイト › Love駆動開発 › このページ）・isPartOf をメインの Article に・題に「 — Love駆動開発」・説明文の終わりにどの部の章かを足し・頭をメインへのリンクカードにした
+pd/reader/ldd-physics-en.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	パンくず（サイト › Love駆動開発 › このページ）・isPartOf をメインの Article に・題に「 — Love駆動開発」・説明文の終わりにどの部の章かを足し・頭をメインへのリンクカードにした
+pd/reader/ldd-unconscious.html	2026-12-16	1.008	ade33b84351393a23646d362b40c5b715daadd00	パンくず（サイト › Love駆動開発 › このページ）・isPartOf をメインの Article に・題に「 — Love駆動開発」・説明文の終わりにどの部の章かを足し・頭をメインへのリンクカードにした
+pd/reader/ldd-unconscious-en.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	パンくず（サイト › Love駆動開発 › このページ）・isPartOf をメインの Article に・題に「 — Love駆動開発」・説明文の終わりにどの部の章かを足し・頭をメインへのリンクカードにした
+pd/reader/ldd-viewpoints.html	2026-12-16	1.014	ade33b84351393a23646d362b40c5b715daadd00	パンくず（サイト › Love駆動開発 › このページ）・isPartOf をメインの Article に・説明文の終わりにどの部分を分けたページかを足し・頭をメインへのリンクカードにした。題はそのまま
+pd/reader/ldd-viewpoints-en.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	パンくず（サイト › Love駆動開発 › このページ）・isPartOf をメインの Article に・説明文の終わりにどの部分を分けたページかを足し・頭をメインへのリンクカードにした。題はそのまま
+pd/reader/love-driven-dev-refs.html	2026-12-16	1.008	ade33b84351393a23646d362b40c5b715daadd00	パンくず（サイト › Love駆動開発 › このページ）・isPartOf をメインの Article に・説明文の終わりにどの部分を分けたページかを足し・頭をメインへのリンクカードにした。題はそのまま
+pd/reader/love-driven-dev-refs-en.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	パンくず（サイト › Love駆動開発 › このページ）・isPartOf をメインの Article に・説明文の終わりにどの部分を分けたページかを足し・頭をメインへのリンクカードにした。題はそのまま
+pd/reader/business-words.html	2026-12-16	1.010	ade33b84351393a23646d362b40c5b715daadd00	独立のページとして、パンくず（サイト › このページ）を足した。題と説明文はそのまま
+pd/reader/business-words-en.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	独立のページとして、パンくず（サイト › このページ）を足した。題と説明文はそのまま
+pd/reader/ai-collab.html	2026-12-16	1.016	ade33b84351393a23646d362b40c5b715daadd00	物差しで照らし、題・説明文・og・twitter・JSON-LD に食い違いが無かったので記録だけ
+pd/reader/ai-collab-en.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	物差しで照らし、題・説明文・og・twitter・JSON-LD に食い違いが無かったので記録だけ
+ks/index.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	題・og:title・twitter:title に副題「記号の上では 0 と出るところで、人は何を感じているのか」を足し、転送の雛形と表の題もそろえた
+as/index.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	題・og:title・twitter:title に副題「人は、何で世界を切り取っているのか」を足し、転送の雛形と表の題もそろえた
