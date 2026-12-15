@@ -1,225 +1,225 @@
-path	source	kind	relation	why
-index.html	index.html	map		中身
-404.html	404.html	system		印（sitemap に無く、リンクも無い）
-reader/abilities.html	reader/abilities.html	reading		残り（本文を持つ）
-reader/about.html	reader/about.html	site		中身（主語がこのサイト）
-reader/ai-collab-en.html	reader/ai-collab-en.html	pjdhiro-method	translation	印
-reader/ai-collab.html	reader/ai-collab.html	pjdhiro-method		印
-reader/ai-kabeuchi-en.html	reader/ai-kabeuchi-en.html	pjdhiro-method	translation	印
-reader/ai-kabeuchi-self-en.html	reader/ai-kabeuchi-self-en.html	pjdhiro-method	translation	印
-reader/ai-kabeuchi-self.html	reader/ai-kabeuchi-self.html	pjdhiro-method		印
-reader/ai-kabeuchi.html	reader/ai-kabeuchi.html	pjdhiro-method		印
-reader/ai-society.html	reader/ai-society.html	map		中身（本文が、ほかのページを指す項目の並び）
-reader/analogy.html	reader/analogy.html	reading		残り（本文を持つ）
-reader/angle-rotation.html	reader/angle-rotation.html	reading		残り（本文を持つ）
-reader/anshin.html	reader/anshin.html	concept		印（概念ページの正本。-en は元の印）
-reader/anxiety.html	reader/anxiety.html	concept		印（概念ページの正本。-en は元の印）
-reader/archive/energy-flow-rhythm.html	reader/archive/energy-flow-rhythm.html	（公開しない）		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
-reader/archive/energy-flow.html	reader/archive/energy-flow.html	（公開しない）		残り（保管の版。sitemap に無い）。2026-12-16 に公開から外した
-reader/beauty.html	reader/beauty.html	concept		印（概念ページの正本。-en は元の印）
-reader/breath-filter.html	reader/breath-filter.html	reading		残り（本文を持つ）
-reader/business-design-syllabus.html	reader/business-design-syllabus.html	site		中身（主語がこのサイト）
-reader/business-words-en.html	reader/business-words-en.html	reading	translation	残り（本文を持つ）
-reader/business-words.html	reader/business-words.html	reading		残り（本文を持つ）
-reader/capacity-after-ai.html	reader/capacity-after-ai.html	reading		残り（本文を持つ）
-reader/cognitive-abilities.html	reader/cognitive-abilities.html	reading		残り（本文を持つ）
-reader/cognitive-surrender.html	reader/cognitive-surrender.html	concept		印（概念ページの正本。-en は元の印）
-reader/competency-frameworks.html	reader/competency-frameworks.html	site		中身（主語がこのサイト）
-reader/complex-plane.html	reader/complex-plane.html	reading		残り（本文を持つ）
-reader/comprehension-debt-term.html	reader/comprehension-debt-term.html	concept		印（概念ページの正本。-en は元の印）
-reader/comprehension-debt.html	reader/comprehension-debt.html	reading		残り（本文を持つ）
-reader/creative-thinking-en.html	reader/creative-thinking-en.html	concept	translation	印（概念ページの正本。-en は元の印）
-reader/creative-thinking.html	reader/creative-thinking.html	concept		印（概念ページの正本。-en は元の印）
-reader/debt.html	reader/debt.html	concept		印（概念ページの正本。-en は元の印）
-reader/decision-making.html	reader/decision-making.html	concept		印（概念ページの正本。-en は元の印）
-reader/defense-mechanisms.html	reader/defense-mechanisms.html	concept		印（概念ページの正本。-en は元の印）
-reader/design-flow.html	reader/design-flow.html	reading		残り（本文を持つ）
-reader/design.html	reader/design.html	concept		印（概念ページの正本。-en は元の印）
-reader/developmental-stages.html	reader/developmental-stages.html	concept		印（概念ページの正本。-en は元の印）
-reader/effectuation.html	reader/effectuation.html	concept		印（概念ページの正本。-en は元の印）
-reader/einstein-rosen-bridge.html	reader/einstein-rosen-bridge.html	reading		残り（本文を持つ）
-reader/emerging-abilities.html	reader/emerging-abilities.html	reading		残り（本文を持つ）
-reader/emotion-history.html	reader/emotion-history.html	reading		残り（本文を持つ）
-reader/emotion.html	reader/emotion.html	concept		印（概念ページの正本。-en は元の印）
-reader/emotional-processing.html	reader/emotional-processing.html	concept		印（概念ページの正本。-en は元の印）
-reader/empathy.html	reader/empathy.html	concept		印（概念ページの正本。-en は元の印）
-reader/enneagram.html	reader/enneagram.html	concept		印（概念ページの正本。-en は元の印）
-reader/euler-formula.html	reader/euler-formula.html	reading		残り（本文を持つ）
-reader/euler-unfolded.html	reader/euler-unfolded.html	reading		残り（本文を持つ）
-reader/executive-functions.html	reader/executive-functions.html	reading		残り（本文を持つ）
-reader/falling.html	reader/falling.html	concept		印（概念ページの正本。-en は元の印）
-reader/fear-stages-personality.html	reader/fear-stages-personality.html	reading		残り（本文を持つ）
-reader/forgiveness-salvation.html	reader/forgiveness-salvation.html	concept		印（概念ページの正本。-en は元の印）
-reader/fundamental-theorem-of-algebra-analogy.html	reader/fundamental-theorem-of-algebra-analogy.html	reading		残り（本文を持つ）
-reader/fundamental-theorem-of-algebra.html	reader/fundamental-theorem-of-algebra.html	reading		残り（本文を持つ）
-reader/good-self-destruction.html	reader/good-self-destruction.html	reading		残り（本文を持つ）
-reader/gravity-love.html	reader/gravity-love.html	reading		残り（本文を持つ）
-reader/gravity-well.html	reader/gravity-well.html	concept		印（概念ページの正本。-en は元の印）
-reader/heart-sutra.html	reader/heart-sutra.html	concept		印（概念ページの正本。-en は元の印）
-reader/holding.html	reader/holding.html	concept		印（概念ページの正本。-en は元の印）
-reader/influences-management.html	reader/influences-management.html	reading		残り（本文を持つ）
-reader/influences-psychology.html	reader/influences-psychology.html	reading		残り（本文を持つ）
-reader/information-processing-patterns.html	reader/information-processing-patterns.html	reading		残り（本文を持つ）
-reader/information-processing.html	reader/information-processing.html	concept		印（概念ページの正本。-en は元の印）
-reader/inseparable-abilities.html	reader/inseparable-abilities.html	reading		残り（本文を持つ）
-reader/intelligence-structure.html	reader/intelligence-structure.html	reading		残り（本文を持つ）
-reader/interpersonal-abilities.html	reader/interpersonal-abilities.html	reading		残り（本文を持つ）
-reader/interpersonal-skills.html	reader/interpersonal-skills.html	reading		残り（本文を持つ）
-reader/intrinsic-motivation.html	reader/intrinsic-motivation.html	concept		印（概念ページの正本。-en は元の印）
-reader/julia-potential-hs.html	reader/julia-potential-hs.html	reading	derived	中身（元の一部か、易しく書き直したもの）
-reader/julia-potential.html	reader/julia-potential.html	reading		残り（本文を持つ）
-reader/kaken-map.html	reader/kaken-map.html	site		中身（主語がこのサイト）
-reader/knowledge-map.html	reader/knowledge-map.html	reading		残り（本文を持つ）
-reader/knowledge-trust.html	reader/knowledge-trust.html	concept		印（概念ページの正本。-en は元の印）
-reader/kousou.html	reader/kousou.html	concept		印（概念ページの正本。-en は元の印）
-reader/ldd-creation-en.html	reader/ldd-creation-en.html	reading	translation	中身（元の一部か、易しく書き直したもの）
-reader/ldd-creation.html	reader/ldd-creation.html	reading	derived	中身（元の一部か、易しく書き直したもの）
-reader/ldd-physics-en.html	reader/ldd-physics-en.html	reading	translation	中身（元の一部か、易しく書き直したもの）
-reader/ldd-physics.html	reader/ldd-physics.html	reading	derived	中身（元の一部か、易しく書き直したもの）
-reader/ldd-unconscious-en.html	reader/ldd-unconscious-en.html	reading	translation	中身（元の一部か、易しく書き直したもの）
-reader/ldd-unconscious.html	reader/ldd-unconscious.html	reading	derived	中身（元の一部か、易しく書き直したもの）
-reader/ldd-viewpoints-en.html	reader/ldd-viewpoints-en.html	reading	translation	中身（元の一部か、易しく書き直したもの）
-reader/ldd-viewpoints.html	reader/ldd-viewpoints.html	reading	derived	中身（元の一部か、易しく書き直したもの）
-reader/leadership.html	reader/leadership.html	concept		印（概念ページの正本。-en は元の印）
-reader/life-drivers.html	reader/life-drivers.html	reading		残り（本文を持つ）
-reader/looking-closer.html	reader/looking-closer.html	reading		残り（本文を持つ）
-reader/love-driven-dev-en.html	reader/love-driven-dev-en.html	pjdhiro-method	translation	印
-reader/love-driven-dev-refs-en.html	reader/love-driven-dev-refs-en.html	reference	translation	中身（出典の一覧を引くために来る）
-reader/love-driven-dev-refs.html	reader/love-driven-dev-refs.html	reference	derived	中身（出典の一覧を引くために来る）
-reader/love-driven-dev.html	reader/love-driven-dev.html	pjdhiro-method		印
-reader/love-history.html	reader/love-history.html	reading		残り（本文を持つ）
-reader/love-trajectory.html	reader/love-trajectory.html	reading		残り（本文を持つ）
-reader/man.html	reader/man.html	reading		残り（本文を持つ）
-reader/management-drivers.html	reader/management-drivers.html	reading		残り（本文を持つ）
-reader/material-checklist.html	reader/material-checklist.html	site		中身（主語がこのサイト）
-reader/metacognition.html	reader/metacognition.html	concept		印（概念ページの正本。-en は元の印）
-reader/method-conditions.html	reader/method-conditions.html	reading		残り（本文を持つ）
-reader/method-design.html	reader/method-design.html	reading		残り（本文を持つ）
-reader/method-frameworks.html	reader/method-frameworks.html	reading		残り（本文を持つ）
-reader/method-stages.html	reader/method-stages.html	reading		残り（本文を持つ）
-reader/middle-voice.html	reader/middle-voice.html	concept		印（概念ページの正本。-en は元の印）
-reader/mind-state-words.html	reader/mind-state-words.html	reading		残り（本文を持つ）
-reader/mintzberg-schools.html	reader/mintzberg-schools.html	reading		残り（本文を持つ）
-reader/negative-capability.html	reader/negative-capability.html	concept		印（概念ページの正本。-en は元の印）
-reader/ninja-mind.html	reader/ninja-mind.html	reading		残り（本文を持つ）
-reader/no-road-ahead.html	reader/no-road-ahead.html	reading		残り（本文を持つ）
-reader/nonaka-complement-hs.html	reader/nonaka-complement-hs.html	reading	derived	中身（元の一部か、易しく書き直したもの）
-reader/nonaka-complement.html	reader/nonaka-complement.html	reading		残り（本文を持つ）
-reader/nondual.html	reader/nondual.html	concept		印（概念ページの正本。-en は元の印）
-reader/orthogonal-axis-tools.html	reader/orthogonal-axis-tools.html	reading		残り（本文を持つ）
-reader/peirce-love-abduction.html	reader/peirce-love-abduction.html	reading		残り（本文を持つ）
-reader/personality.html	reader/personality.html	concept		印（概念ページの正本。-en は元の印）
-reader/plan.html	reader/plan.html	concept		印（概念ページの正本。-en は元の印）
-reader/production-apparatus.html	reader/production-apparatus.html	reading		残り（本文を持つ）
-reader/project-management.html	reader/project-management.html	concept		印（概念ページの正本。-en は元の印）
-reader/project.html	reader/project.html	concept		印（概念ページの正本。-en は元の印）
-reader/protected-holes.html	reader/protected-holes.html	concept		印（概念ページの正本。-en は元の印）
-reader/psyche-asis-en.html	reader/psyche-asis-en.html	pjdhiro-method	translation	印
-reader/psyche-asis-summary.html	reader/psyche-asis-summary.html	pjdhiro-method	derived	印
-reader/psyche-asis.html	reader/psyche-asis.html	pjdhiro-method		印
-reader/psyche-effectuation.html	reader/psyche-effectuation.html	pjdhiro-method		印
-reader/psychological-safety-en.html	reader/psychological-safety-en.html	concept	translation	印（概念ページの正本。-en は元の印）
-reader/psychological-safety.html	reader/psychological-safety.html	concept		印（概念ページの正本。-en は元の印）
-reader/psychological-well-being.html	reader/psychological-well-being.html	concept		印（概念ページの正本。-en は元の印）
-reader/reading-directions.html	reader/reading-directions.html	site		中身（主語がこのサイト）
-reader/reasoning.html	reader/reasoning.html	concept		印（概念ページの正本。-en は元の印）
-reader/rotation-multiplication.html	reader/rotation-multiplication.html	reading		残り（本文を持つ）
-reader/self-other-boundary.html	reader/self-other-boundary.html	concept		印（概念ページの正本。-en は元の印）
-reader/self-realization.html	reader/self-realization.html	concept		印（概念ページの正本。-en は元の印）
-reader/self-stage-circle.html	reader/self-stage-circle.html	reading		残り（本文を持つ）
-reader/shadow.html	reader/shadow.html	concept		印（概念ページの正本。-en は元の印）
-reader/shelf-ai-collab-en.html	reader/shelf-ai-collab-en.html	map	translation	中身（本文が、ほかのページを指す項目の並び）
-reader/shelf-ai-collab.html	reader/shelf-ai-collab.html	map		中身（本文が、ほかのページを指す項目の並び）
-reader/shelf-ai-society.html	reader/shelf-ai-society.html	map		中身（本文が、ほかのページを指す項目の並び）
-reader/shelf-love.html	reader/shelf-love.html	map		中身（本文が、ほかのページを指す項目の並び）
-reader/shelf-mind.html	reader/shelf-mind.html	map		中身（本文が、ほかのページを指す項目の並び）
-reader/shelf-number.html	reader/shelf-number.html	map		中身（本文が、ほかのページを指す項目の並び）
-reader/shelf-org.html	reader/shelf-org.html	map		中身（本文が、ほかのページを指す項目の並び）
-reader/shelf-self.html	reader/shelf-self.html	map		中身（本文が、ほかのページを指す項目の並び）
-reader/shelf-translations.html	reader/shelf-translations.html	map		中身（本文が、ほかのページを指す項目の並び）
-reader/shikan.html	reader/shikan.html	concept		印（概念ページの正本。-en は元の印）
-reader/site-architecture.html	reader/site-architecture.html	site		中身（主語がこのサイト）
-reader/site-evaluation.html	reader/site-evaluation.html	site		中身（主語がこのサイト）
-reader/situation-analysis.html	reader/situation-analysis.html	reading		残り（本文を持つ）
-reader/society-stages.html	reader/society-stages.html	reading		残り（本文を持つ）
-reader/soft-skills.html	reader/soft-skills.html	concept		印（概念ページの正本。-en は元の印）
-reader/stages-defense.html	reader/stages-defense.html	reading		残り（本文を持つ）
-reader/stages-screener.html	reader/stages-screener.html	tool		中身（問いに答えると帯が返る）
-reader/subtraction-kinds.html	reader/subtraction-kinds.html	reading		残り（本文を持つ）
-reader/susumekata.html	reader/susumekata.html	reading		残り（本文を持つ）
-reader/talent-management.html	reader/talent-management.html	site		中身（主語がこのサイト）
-reader/thinking-definitions.html	reader/thinking-definitions.html	redirect		印
-reader/thinking-dispositions.html	reader/thinking-dispositions.html	reading		残り（本文を持つ）
-reader/thinking.html	reader/thinking.html	concept		印（概念ページの正本。-en は元の印）
-reader/three-and-seven.html	reader/three-and-seven.html	reading		残り（本文を持つ）
-reader/to-james.html	reader/to-james.html	reading		残り（本文を持つ）
-reader/trust.html	reader/trust.html	concept		印（概念ページの正本。-en は元の印）
-reader/unsupported-ability-models.html	reader/unsupported-ability-models.html	reading		残り（本文を持つ）
-reader/via-vulnerability.html	reader/via-vulnerability.html	reading		残り（本文を持つ）
-reader/vibe-to-code.html	reader/vibe-to-code.html	reading		残り（本文を持つ）
-reader/wef-2027-skills-en.html	reader/wef-2027-skills-en.html	site	translation	中身（主語がこのサイト）
-reader/wef-2027-skills.html	reader/wef-2027-skills.html	site		中身（主語がこのサイト）
-reader/zen-circle-hs.html	reader/zen-circle-hs.html	reading	derived	中身（元の一部か、易しく書き直したもの）
-translations/buckle-history-of-civilization-ja.html	translations/buckle-history-of-civilization-ja.html	source-translation		中身（原典を読む）
-translations/carus-onslaught-on-necessity-ja.html	translations/carus-onslaught-on-necessity-ja.html	source-translation		中身（原典を読む）
-translations/clausius-art-der-bewegung-ja.html	translations/clausius-art-der-bewegung-ja.html	source-translation		中身（原典を読む）
-translations/clausius-bewegende-kraft-der-warme-ja.html	translations/clausius-bewegende-kraft-der-warme-ja.html	source-translation		中身（原典を読む）
-translations/darwin-historical-sketch-ja.html	translations/darwin-historical-sketch-ja.html	source-translation		中身（原典を読む）
-translations/darwin-wallace-1858-ja.html	translations/darwin-wallace-1858-ja.html	source-translation		中身（原典を読む）
-translations/draper-intellectual-development-ja.html	translations/draper-intellectual-development-ja.html	source-translation		中身（原典を読む）
-translations/hamilton-philosophy-of-the-unconditioned-ja.html	translations/hamilton-philosophy-of-the-unconditioned-ja.html	source-translation		中身（原典を読む）
-translations/helmholtz-erhaltung-der-kraft-ja.html	translations/helmholtz-erhaltung-der-kraft-ja.html	source-translation		中身（原典を読む）
-translations/herapath-mathematical-physics-ja.html	translations/herapath-mathematical-physics-ja.html	source-translation		中身（原典を読む）
-translations/herschel-quetelet-probabilities-ja.html	translations/herschel-quetelet-probabilities-ja.html	source-translation		中身（原典を読む）
-translations/james-substance-and-shadow-ja.html	translations/james-substance-and-shadow-ja.html	source-translation		中身（原典を読む）
-translations/kolliker-darwinsche-schopfungstheorie-ja.html	translations/kolliker-darwinsche-schopfungstheorie-ja.html	source-translation		中身（原典を読む）
-translations/kronig-theorie-der-gase-ja.html	translations/kronig-theorie-der-gase-ja.html	source-translation		中身（原典を読む）
-translations/mandeville-grumbling-hive-ja.html	translations/mandeville-grumbling-hive-ja.html	source-translation		中身（原典を読む）
-translations/mansel-limits-of-religious-thought-ja.html	translations/mansel-limits-of-religious-thought-ja.html	source-translation		中身（原典を読む）
-translations/maxwell-dynamical-theory-of-gases-ja.html	translations/maxwell-dynamical-theory-of-gases-ja.html	source-translation		中身（原典を読む）
-translations/mill-examination-of-hamilton-ja.html	translations/mill-examination-of-hamilton-ja.html	source-translation		中身（原典を読む）
-translations/naegeli-abstammungslehre-ja.html	translations/naegeli-abstammungslehre-ja.html	source-translation		中身（原典を読む）
-translations/newcomb-political-economy-ja.html	translations/newcomb-political-economy-ja.html	source-translation		中身（原典を読む）
-translations/peirce-evolutionary-love-ja.html	translations/peirce-evolutionary-love-ja.html	source-translation		中身（原典を読む）
-translations/peirce-glassy-essence-ja.html	translations/peirce-glassy-essence-ja.html	source-translation		中身（原典を読む）
-translations/peirce-law-of-mind-ja.html	translations/peirce-law-of-mind-ja.html	source-translation		中身（原典を読む）
-translations/quetelet-lettres-probabilites-ja.html	translations/quetelet-lettres-probabilites-ja.html	source-translation		中身（原典を読む）
-translations/rankine-mechanical-action-of-heat-ja.html	translations/rankine-mechanical-action-of-heat-ja.html	source-translation		中身（原典を読む）
-translations/thomson-heat-ja.html	translations/thomson-heat-ja.html	source-translation		中身（原典を読む）
-translations/weismann-significance-of-sexual-reproduction-ja.html	translations/weismann-significance-of-sexual-reproduction-ja.html	source-translation		中身（原典を読む）
-translations/william-james-self-ja.html	translations/william-james-self-ja.html	source-translation		中身（原典を読む）
-reader/buckle-history-of-civilization-ja.html	redirects/reader/buckle-history-of-civilization-ja.html	redirect		印
-reader/carus-onslaught-on-necessity-ja.html	redirects/reader/carus-onslaught-on-necessity-ja.html	redirect		印
-reader/clausius-art-der-bewegung-ja.html	redirects/reader/clausius-art-der-bewegung-ja.html	redirect		印
-reader/clausius-bewegende-kraft-der-warme-ja.html	redirects/reader/clausius-bewegende-kraft-der-warme-ja.html	redirect		印
-reader/darwin-historical-sketch-ja.html	redirects/reader/darwin-historical-sketch-ja.html	redirect		印
-reader/darwin-wallace-1858-ja.html	redirects/reader/darwin-wallace-1858-ja.html	redirect		印
-reader/draper-intellectual-development-ja.html	redirects/reader/draper-intellectual-development-ja.html	redirect		印
-reader/hamilton-philosophy-of-the-unconditioned-ja.html	redirects/reader/hamilton-philosophy-of-the-unconditioned-ja.html	redirect		印
-reader/helmholtz-erhaltung-der-kraft-ja.html	redirects/reader/helmholtz-erhaltung-der-kraft-ja.html	redirect		印
-reader/herapath-mathematical-physics-ja.html	redirects/reader/herapath-mathematical-physics-ja.html	redirect		印
-reader/herschel-quetelet-probabilities-ja.html	redirects/reader/herschel-quetelet-probabilities-ja.html	redirect		印
-reader/james-substance-and-shadow-ja.html	redirects/reader/james-substance-and-shadow-ja.html	redirect		印
-reader/kolliker-darwinsche-schopfungstheorie-ja.html	redirects/reader/kolliker-darwinsche-schopfungstheorie-ja.html	redirect		印
-reader/kronig-theorie-der-gase-ja.html	redirects/reader/kronig-theorie-der-gase-ja.html	redirect		印
-reader/mandeville-grumbling-hive-ja.html	redirects/reader/mandeville-grumbling-hive-ja.html	redirect		印
-reader/mansel-limits-of-religious-thought-ja.html	redirects/reader/mansel-limits-of-religious-thought-ja.html	redirect		印
-reader/maxwell-dynamical-theory-of-gases-ja.html	redirects/reader/maxwell-dynamical-theory-of-gases-ja.html	redirect		印
-reader/mill-examination-of-hamilton-ja.html	redirects/reader/mill-examination-of-hamilton-ja.html	redirect		印
-reader/naegeli-abstammungslehre-ja.html	redirects/reader/naegeli-abstammungslehre-ja.html	redirect		印
-reader/newcomb-political-economy-ja.html	redirects/reader/newcomb-political-economy-ja.html	redirect		印
-reader/peirce-evolutionary-love-ja.html	redirects/reader/peirce-evolutionary-love-ja.html	redirect		印
-reader/peirce-glassy-essence-ja.html	redirects/reader/peirce-glassy-essence-ja.html	redirect		印
-reader/peirce-law-of-mind-ja.html	redirects/reader/peirce-law-of-mind-ja.html	redirect		印
-reader/quetelet-lettres-probabilites-ja.html	redirects/reader/quetelet-lettres-probabilites-ja.html	redirect		印
-reader/rankine-mechanical-action-of-heat-ja.html	redirects/reader/rankine-mechanical-action-of-heat-ja.html	redirect		印
-reader/thomson-heat-ja.html	redirects/reader/thomson-heat-ja.html	redirect		印
-reader/weismann-significance-of-sexual-reproduction-ja.html	redirects/reader/weismann-significance-of-sexual-reproduction-ja.html	redirect		印
-reader/william-james-self-ja.html	redirects/reader/william-james-self-ja.html	redirect		印
-src/backgrounds/frame.html	src/backgrounds/frame.html	（公開しない）		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
-src/backgrounds/intro-samples.html	src/backgrounds/intro-samples.html	（公開しない）		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
-src/backgrounds/membrane-tune.html	src/backgrounds/membrane-tune.html	（公開しない）		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
-src/backgrounds/samples.html	src/backgrounds/samples.html	（公開しない）		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
-src/backgrounds/studio.html	src/backgrounds/studio.html	（公開しない）		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
-src/shaders/diag.html	src/shaders/diag.html	（公開しない）		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
-content/experiments/emotion-sphere.html	content/experiments/emotion-sphere.html	reading		残り（本文を持つ）
+path	source	kind	dita_kind	relation	why
+index.html	index.html	map	map		中身
+404.html	404.html	system	system		印（sitemap に無く、リンクも無い）
+reader/abilities.html	reader/abilities.html	reading	concept		残り（本文を持つ）
+reader/about.html	reader/about.html	site	concept		中身（主語がこのサイト）
+reader/ai-collab-en.html	reader/ai-collab-en.html	pjdhiro-method	concept	translation	印
+reader/ai-collab.html	reader/ai-collab.html	pjdhiro-method	concept		印
+reader/ai-kabeuchi-en.html	reader/ai-kabeuchi-en.html	pjdhiro-method	concept	translation	印
+reader/ai-kabeuchi-self-en.html	reader/ai-kabeuchi-self-en.html	pjdhiro-method	concept	translation	印
+reader/ai-kabeuchi-self.html	reader/ai-kabeuchi-self.html	pjdhiro-method	concept		印
+reader/ai-kabeuchi.html	reader/ai-kabeuchi.html	pjdhiro-method	concept		印
+reader/ai-society.html	reader/ai-society.html	map	map		中身（本文が、ほかのページを指す項目の並び）
+reader/analogy.html	reader/analogy.html	reading	concept		残り（本文を持つ）
+reader/angle-rotation.html	reader/angle-rotation.html	reading	concept		残り（本文を持つ）
+reader/anshin.html	reader/anshin.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/anxiety.html	reader/anxiety.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/archive/energy-flow-rhythm.html	reader/archive/energy-flow-rhythm.html	（公開しない）	—		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
+reader/archive/energy-flow.html	reader/archive/energy-flow.html	（公開しない）	—		残り（保管の版。sitemap に無い）。2026-12-16 に公開から外した
+reader/beauty.html	reader/beauty.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/breath-filter.html	reader/breath-filter.html	reading	concept		残り（本文を持つ）
+reader/business-design-syllabus.html	reader/business-design-syllabus.html	site	concept		中身（主語がこのサイト）
+reader/business-words-en.html	reader/business-words-en.html	reading	concept	translation	残り（本文を持つ）
+reader/business-words.html	reader/business-words.html	reading	concept		残り（本文を持つ）
+reader/capacity-after-ai.html	reader/capacity-after-ai.html	reading	concept		残り（本文を持つ）
+reader/cognitive-abilities.html	reader/cognitive-abilities.html	reading	concept		残り（本文を持つ）
+reader/cognitive-surrender.html	reader/cognitive-surrender.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/competency-frameworks.html	reader/competency-frameworks.html	site	reference		中身（主語がこのサイト）
+reader/complex-plane.html	reader/complex-plane.html	reading	concept		残り（本文を持つ）
+reader/comprehension-debt-term.html	reader/comprehension-debt-term.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/comprehension-debt.html	reader/comprehension-debt.html	reading	concept		残り（本文を持つ）
+reader/creative-thinking-en.html	reader/creative-thinking-en.html	concept	term	translation	印（概念ページの正本。-en は元の印）
+reader/creative-thinking.html	reader/creative-thinking.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/debt.html	reader/debt.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/decision-making.html	reader/decision-making.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/defense-mechanisms.html	reader/defense-mechanisms.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/design-flow.html	reader/design-flow.html	reading	concept		残り（本文を持つ）
+reader/design.html	reader/design.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/developmental-stages.html	reader/developmental-stages.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/effectuation.html	reader/effectuation.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/einstein-rosen-bridge.html	reader/einstein-rosen-bridge.html	reading	concept		残り（本文を持つ）
+reader/emerging-abilities.html	reader/emerging-abilities.html	reading	concept		残り（本文を持つ）
+reader/emotion-history.html	reader/emotion-history.html	reading	concept		残り（本文を持つ）
+reader/emotion.html	reader/emotion.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/emotional-processing.html	reader/emotional-processing.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/empathy.html	reader/empathy.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/enneagram.html	reader/enneagram.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/euler-formula.html	reader/euler-formula.html	reading	concept		残り（本文を持つ）
+reader/euler-unfolded.html	reader/euler-unfolded.html	reading	concept		残り（本文を持つ）
+reader/executive-functions.html	reader/executive-functions.html	reading	concept		残り（本文を持つ）
+reader/falling.html	reader/falling.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/fear-stages-personality.html	reader/fear-stages-personality.html	reading	concept		残り（本文を持つ）
+reader/forgiveness-salvation.html	reader/forgiveness-salvation.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/fundamental-theorem-of-algebra-analogy.html	reader/fundamental-theorem-of-algebra-analogy.html	reading	concept		残り（本文を持つ）
+reader/fundamental-theorem-of-algebra.html	reader/fundamental-theorem-of-algebra.html	reading	concept		残り（本文を持つ）
+reader/good-self-destruction.html	reader/good-self-destruction.html	reading	concept		残り（本文を持つ）
+reader/gravity-love.html	reader/gravity-love.html	reading	concept		残り（本文を持つ）
+reader/gravity-well.html	reader/gravity-well.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/heart-sutra.html	reader/heart-sutra.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/holding.html	reader/holding.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/influences-management.html	reader/influences-management.html	reading	concept		残り（本文を持つ）
+reader/influences-psychology.html	reader/influences-psychology.html	reading	concept		残り（本文を持つ）
+reader/information-processing-patterns.html	reader/information-processing-patterns.html	reading	concept		残り（本文を持つ）
+reader/information-processing.html	reader/information-processing.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/inseparable-abilities.html	reader/inseparable-abilities.html	reading	concept		残り（本文を持つ）
+reader/intelligence-structure.html	reader/intelligence-structure.html	reading	concept		残り（本文を持つ）
+reader/interpersonal-abilities.html	reader/interpersonal-abilities.html	reading	concept		残り（本文を持つ）
+reader/interpersonal-skills.html	reader/interpersonal-skills.html	reading	concept		残り（本文を持つ）
+reader/intrinsic-motivation.html	reader/intrinsic-motivation.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/julia-potential-hs.html	reader/julia-potential-hs.html	reading	concept	derived	中身（元の一部か、易しく書き直したもの）
+reader/julia-potential.html	reader/julia-potential.html	reading	concept		残り（本文を持つ）
+reader/kaken-map.html	reader/kaken-map.html	site	reference		中身（主語がこのサイト）
+reader/knowledge-map.html	reader/knowledge-map.html	reading	concept		残り（本文を持つ）
+reader/knowledge-trust.html	reader/knowledge-trust.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/kousou.html	reader/kousou.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/ldd-creation-en.html	reader/ldd-creation-en.html	reading	concept	translation	中身（元の一部か、易しく書き直したもの）
+reader/ldd-creation.html	reader/ldd-creation.html	reading	concept	derived	中身（元の一部か、易しく書き直したもの）
+reader/ldd-physics-en.html	reader/ldd-physics-en.html	reading	concept	translation	中身（元の一部か、易しく書き直したもの）
+reader/ldd-physics.html	reader/ldd-physics.html	reading	concept	derived	中身（元の一部か、易しく書き直したもの）
+reader/ldd-unconscious-en.html	reader/ldd-unconscious-en.html	reading	concept	translation	中身（元の一部か、易しく書き直したもの）
+reader/ldd-unconscious.html	reader/ldd-unconscious.html	reading	concept	derived	中身（元の一部か、易しく書き直したもの）
+reader/ldd-viewpoints-en.html	reader/ldd-viewpoints-en.html	reading	concept	translation	中身（元の一部か、易しく書き直したもの）
+reader/ldd-viewpoints.html	reader/ldd-viewpoints.html	reading	concept	derived	中身（元の一部か、易しく書き直したもの）
+reader/leadership.html	reader/leadership.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/life-drivers.html	reader/life-drivers.html	reading	concept		残り（本文を持つ）
+reader/looking-closer.html	reader/looking-closer.html	reading	concept		残り（本文を持つ）
+reader/love-driven-dev-en.html	reader/love-driven-dev-en.html	pjdhiro-method	concept	translation	印
+reader/love-driven-dev-refs-en.html	reader/love-driven-dev-refs-en.html	reference	reference	translation	中身（出典の一覧を引くために来る）
+reader/love-driven-dev-refs.html	reader/love-driven-dev-refs.html	reference	reference	derived	中身（出典の一覧を引くために来る）
+reader/love-driven-dev.html	reader/love-driven-dev.html	pjdhiro-method	concept		印
+reader/love-history.html	reader/love-history.html	reading	concept		残り（本文を持つ）
+reader/love-trajectory.html	reader/love-trajectory.html	reading	concept		残り（本文を持つ）
+reader/man.html	reader/man.html	reading	concept		残り（本文を持つ）
+reader/management-drivers.html	reader/management-drivers.html	reading	concept		残り（本文を持つ）
+reader/material-checklist.html	reader/material-checklist.html	site	reference		中身（主語がこのサイト）
+reader/metacognition.html	reader/metacognition.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/method-conditions.html	reader/method-conditions.html	reading	concept		残り（本文を持つ）
+reader/method-design.html	reader/method-design.html	reading	concept		残り（本文を持つ）
+reader/method-frameworks.html	reader/method-frameworks.html	reading	concept		残り（本文を持つ）
+reader/method-stages.html	reader/method-stages.html	reading	concept		残り（本文を持つ）
+reader/middle-voice.html	reader/middle-voice.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/mind-state-words.html	reader/mind-state-words.html	reading	concept		残り（本文を持つ）
+reader/mintzberg-schools.html	reader/mintzberg-schools.html	reading	concept		残り（本文を持つ）
+reader/negative-capability.html	reader/negative-capability.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/ninja-mind.html	reader/ninja-mind.html	reading	concept		残り（本文を持つ）
+reader/no-road-ahead.html	reader/no-road-ahead.html	reading	concept		残り（本文を持つ）
+reader/nonaka-complement-hs.html	reader/nonaka-complement-hs.html	reading	concept	derived	中身（元の一部か、易しく書き直したもの）
+reader/nonaka-complement.html	reader/nonaka-complement.html	reading	concept		残り（本文を持つ）
+reader/nondual.html	reader/nondual.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/orthogonal-axis-tools.html	reader/orthogonal-axis-tools.html	reading	concept		残り（本文を持つ）
+reader/peirce-love-abduction.html	reader/peirce-love-abduction.html	reading	concept		残り（本文を持つ）
+reader/personality.html	reader/personality.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/plan.html	reader/plan.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/production-apparatus.html	reader/production-apparatus.html	reading	concept		残り（本文を持つ）
+reader/project-management.html	reader/project-management.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/project.html	reader/project.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/protected-holes.html	reader/protected-holes.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/psyche-asis-en.html	reader/psyche-asis-en.html	pjdhiro-method	concept	translation	印
+reader/psyche-asis-summary.html	reader/psyche-asis-summary.html	pjdhiro-method	concept	derived	印
+reader/psyche-asis.html	reader/psyche-asis.html	pjdhiro-method	concept		印
+reader/psyche-effectuation.html	reader/psyche-effectuation.html	pjdhiro-method	concept		印
+reader/psychological-safety-en.html	reader/psychological-safety-en.html	concept	term	translation	印（概念ページの正本。-en は元の印）
+reader/psychological-safety.html	reader/psychological-safety.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/psychological-well-being.html	reader/psychological-well-being.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/reading-directions.html	reader/reading-directions.html	site	concept		中身（主語がこのサイト）
+reader/reasoning.html	reader/reasoning.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/rotation-multiplication.html	reader/rotation-multiplication.html	reading	concept		残り（本文を持つ）
+reader/self-other-boundary.html	reader/self-other-boundary.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/self-realization.html	reader/self-realization.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/self-stage-circle.html	reader/self-stage-circle.html	reading	concept		残り（本文を持つ）
+reader/shadow.html	reader/shadow.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/shelf-ai-collab-en.html	reader/shelf-ai-collab-en.html	map	map	translation	中身（本文が、ほかのページを指す項目の並び）
+reader/shelf-ai-collab.html	reader/shelf-ai-collab.html	map	map		中身（本文が、ほかのページを指す項目の並び）
+reader/shelf-ai-society.html	reader/shelf-ai-society.html	map	map		中身（本文が、ほかのページを指す項目の並び）
+reader/shelf-love.html	reader/shelf-love.html	map	map		中身（本文が、ほかのページを指す項目の並び）
+reader/shelf-mind.html	reader/shelf-mind.html	map	map		中身（本文が、ほかのページを指す項目の並び）
+reader/shelf-number.html	reader/shelf-number.html	map	map		中身（本文が、ほかのページを指す項目の並び）
+reader/shelf-org.html	reader/shelf-org.html	map	map		中身（本文が、ほかのページを指す項目の並び）
+reader/shelf-self.html	reader/shelf-self.html	map	map		中身（本文が、ほかのページを指す項目の並び）
+reader/shelf-translations.html	reader/shelf-translations.html	map	map		中身（本文が、ほかのページを指す項目の並び）
+reader/shikan.html	reader/shikan.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/site-architecture.html	reader/site-architecture.html	site	concept		中身（主語がこのサイト）
+reader/site-evaluation.html	reader/site-evaluation.html	site	map		中身（主語がこのサイト）
+reader/situation-analysis.html	reader/situation-analysis.html	reading	concept		残り（本文を持つ）
+reader/society-stages.html	reader/society-stages.html	reading	concept		残り（本文を持つ）
+reader/soft-skills.html	reader/soft-skills.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/stages-defense.html	reader/stages-defense.html	reading	concept		残り（本文を持つ）
+reader/stages-screener.html	reader/stages-screener.html	tool	topic		中身（問いに答えると帯が返る）
+reader/subtraction-kinds.html	reader/subtraction-kinds.html	reading	concept		残り（本文を持つ）
+reader/susumekata.html	reader/susumekata.html	reading	concept		残り（本文を持つ）
+reader/talent-management.html	reader/talent-management.html	site	reference		中身（主語がこのサイト）
+reader/thinking-definitions.html	reader/thinking-definitions.html	redirect	redirect		印
+reader/thinking-dispositions.html	reader/thinking-dispositions.html	reading	concept		残り（本文を持つ）
+reader/thinking.html	reader/thinking.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/three-and-seven.html	reader/three-and-seven.html	reading	concept		残り（本文を持つ）
+reader/to-james.html	reader/to-james.html	reading	concept		残り（本文を持つ）
+reader/trust.html	reader/trust.html	concept	term		印（概念ページの正本。-en は元の印）
+reader/unsupported-ability-models.html	reader/unsupported-ability-models.html	reading	concept		残り（本文を持つ）
+reader/via-vulnerability.html	reader/via-vulnerability.html	reading	concept		残り（本文を持つ）
+reader/vibe-to-code.html	reader/vibe-to-code.html	reading	concept		残り（本文を持つ）
+reader/wef-2027-skills-en.html	reader/wef-2027-skills-en.html	site	reference	translation	中身（主語がこのサイト）
+reader/wef-2027-skills.html	reader/wef-2027-skills.html	site	reference		中身（主語がこのサイト）
+reader/zen-circle-hs.html	reader/zen-circle-hs.html	reading	concept	derived	中身（元の一部か、易しく書き直したもの）
+translations/buckle-history-of-civilization-ja.html	translations/buckle-history-of-civilization-ja.html	source-translation	topic		中身（原典を読む）
+translations/carus-onslaught-on-necessity-ja.html	translations/carus-onslaught-on-necessity-ja.html	source-translation	topic		中身（原典を読む）
+translations/clausius-art-der-bewegung-ja.html	translations/clausius-art-der-bewegung-ja.html	source-translation	topic		中身（原典を読む）
+translations/clausius-bewegende-kraft-der-warme-ja.html	translations/clausius-bewegende-kraft-der-warme-ja.html	source-translation	topic		中身（原典を読む）
+translations/darwin-historical-sketch-ja.html	translations/darwin-historical-sketch-ja.html	source-translation	topic		中身（原典を読む）
+translations/darwin-wallace-1858-ja.html	translations/darwin-wallace-1858-ja.html	source-translation	topic		中身（原典を読む）
+translations/draper-intellectual-development-ja.html	translations/draper-intellectual-development-ja.html	source-translation	topic		中身（原典を読む）
+translations/hamilton-philosophy-of-the-unconditioned-ja.html	translations/hamilton-philosophy-of-the-unconditioned-ja.html	source-translation	topic		中身（原典を読む）
+translations/helmholtz-erhaltung-der-kraft-ja.html	translations/helmholtz-erhaltung-der-kraft-ja.html	source-translation	topic		中身（原典を読む）
+translations/herapath-mathematical-physics-ja.html	translations/herapath-mathematical-physics-ja.html	source-translation	topic		中身（原典を読む）
+translations/herschel-quetelet-probabilities-ja.html	translations/herschel-quetelet-probabilities-ja.html	source-translation	topic		中身（原典を読む）
+translations/james-substance-and-shadow-ja.html	translations/james-substance-and-shadow-ja.html	source-translation	topic		中身（原典を読む）
+translations/kolliker-darwinsche-schopfungstheorie-ja.html	translations/kolliker-darwinsche-schopfungstheorie-ja.html	source-translation	topic		中身（原典を読む）
+translations/kronig-theorie-der-gase-ja.html	translations/kronig-theorie-der-gase-ja.html	source-translation	topic		中身（原典を読む）
+translations/mandeville-grumbling-hive-ja.html	translations/mandeville-grumbling-hive-ja.html	source-translation	topic		中身（原典を読む）
+translations/mansel-limits-of-religious-thought-ja.html	translations/mansel-limits-of-religious-thought-ja.html	source-translation	topic		中身（原典を読む）
+translations/maxwell-dynamical-theory-of-gases-ja.html	translations/maxwell-dynamical-theory-of-gases-ja.html	source-translation	topic		中身（原典を読む）
+translations/mill-examination-of-hamilton-ja.html	translations/mill-examination-of-hamilton-ja.html	source-translation	topic		中身（原典を読む）
+translations/naegeli-abstammungslehre-ja.html	translations/naegeli-abstammungslehre-ja.html	source-translation	topic		中身（原典を読む）
+translations/newcomb-political-economy-ja.html	translations/newcomb-political-economy-ja.html	source-translation	topic		中身（原典を読む）
+translations/peirce-evolutionary-love-ja.html	translations/peirce-evolutionary-love-ja.html	source-translation	topic		中身（原典を読む）
+translations/peirce-glassy-essence-ja.html	translations/peirce-glassy-essence-ja.html	source-translation	topic		中身（原典を読む）
+translations/peirce-law-of-mind-ja.html	translations/peirce-law-of-mind-ja.html	source-translation	topic		中身（原典を読む）
+translations/quetelet-lettres-probabilites-ja.html	translations/quetelet-lettres-probabilites-ja.html	source-translation	topic		中身（原典を読む）
+translations/rankine-mechanical-action-of-heat-ja.html	translations/rankine-mechanical-action-of-heat-ja.html	source-translation	topic		中身（原典を読む）
+translations/thomson-heat-ja.html	translations/thomson-heat-ja.html	source-translation	topic		中身（原典を読む）
+translations/weismann-significance-of-sexual-reproduction-ja.html	translations/weismann-significance-of-sexual-reproduction-ja.html	source-translation	topic		中身（原典を読む）
+translations/william-james-self-ja.html	translations/william-james-self-ja.html	source-translation	topic		中身（原典を読む）
+reader/buckle-history-of-civilization-ja.html	redirects/reader/buckle-history-of-civilization-ja.html	redirect	topic		印
+reader/carus-onslaught-on-necessity-ja.html	redirects/reader/carus-onslaught-on-necessity-ja.html	redirect	topic		印
+reader/clausius-art-der-bewegung-ja.html	redirects/reader/clausius-art-der-bewegung-ja.html	redirect	topic		印
+reader/clausius-bewegende-kraft-der-warme-ja.html	redirects/reader/clausius-bewegende-kraft-der-warme-ja.html	redirect	topic		印
+reader/darwin-historical-sketch-ja.html	redirects/reader/darwin-historical-sketch-ja.html	redirect	topic		印
+reader/darwin-wallace-1858-ja.html	redirects/reader/darwin-wallace-1858-ja.html	redirect	topic		印
+reader/draper-intellectual-development-ja.html	redirects/reader/draper-intellectual-development-ja.html	redirect	topic		印
+reader/hamilton-philosophy-of-the-unconditioned-ja.html	redirects/reader/hamilton-philosophy-of-the-unconditioned-ja.html	redirect	topic		印
+reader/helmholtz-erhaltung-der-kraft-ja.html	redirects/reader/helmholtz-erhaltung-der-kraft-ja.html	redirect	topic		印
+reader/herapath-mathematical-physics-ja.html	redirects/reader/herapath-mathematical-physics-ja.html	redirect	topic		印
+reader/herschel-quetelet-probabilities-ja.html	redirects/reader/herschel-quetelet-probabilities-ja.html	redirect	topic		印
+reader/james-substance-and-shadow-ja.html	redirects/reader/james-substance-and-shadow-ja.html	redirect	topic		印
+reader/kolliker-darwinsche-schopfungstheorie-ja.html	redirects/reader/kolliker-darwinsche-schopfungstheorie-ja.html	redirect	topic		印
+reader/kronig-theorie-der-gase-ja.html	redirects/reader/kronig-theorie-der-gase-ja.html	redirect	topic		印
+reader/mandeville-grumbling-hive-ja.html	redirects/reader/mandeville-grumbling-hive-ja.html	redirect	topic		印
+reader/mansel-limits-of-religious-thought-ja.html	redirects/reader/mansel-limits-of-religious-thought-ja.html	redirect	topic		印
+reader/maxwell-dynamical-theory-of-gases-ja.html	redirects/reader/maxwell-dynamical-theory-of-gases-ja.html	redirect	topic		印
+reader/mill-examination-of-hamilton-ja.html	redirects/reader/mill-examination-of-hamilton-ja.html	redirect	topic		印
+reader/naegeli-abstammungslehre-ja.html	redirects/reader/naegeli-abstammungslehre-ja.html	redirect	topic		印
+reader/newcomb-political-economy-ja.html	redirects/reader/newcomb-political-economy-ja.html	redirect	topic		印
+reader/peirce-evolutionary-love-ja.html	redirects/reader/peirce-evolutionary-love-ja.html	redirect	topic		印
+reader/peirce-glassy-essence-ja.html	redirects/reader/peirce-glassy-essence-ja.html	redirect	topic		印
+reader/peirce-law-of-mind-ja.html	redirects/reader/peirce-law-of-mind-ja.html	redirect	topic		印
+reader/quetelet-lettres-probabilites-ja.html	redirects/reader/quetelet-lettres-probabilites-ja.html	redirect	topic		印
+reader/rankine-mechanical-action-of-heat-ja.html	redirects/reader/rankine-mechanical-action-of-heat-ja.html	redirect	topic		印
+reader/thomson-heat-ja.html	redirects/reader/thomson-heat-ja.html	redirect	topic		印
+reader/weismann-significance-of-sexual-reproduction-ja.html	redirects/reader/weismann-significance-of-sexual-reproduction-ja.html	redirect	topic		印
+reader/william-james-self-ja.html	redirects/reader/william-james-self-ja.html	redirect	topic		印
+src/backgrounds/frame.html	src/backgrounds/frame.html	（公開しない）	—		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
+src/backgrounds/intro-samples.html	src/backgrounds/intro-samples.html	（公開しない）	—		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
+src/backgrounds/membrane-tune.html	src/backgrounds/membrane-tune.html	（公開しない）	—		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
+src/backgrounds/samples.html	src/backgrounds/samples.html	（公開しない）	—		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
+src/backgrounds/studio.html	src/backgrounds/studio.html	（公開しない）	—		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
+src/shaders/diag.html	src/shaders/diag.html	（公開しない）	—		印（sitemap に無く、リンクも無い）。2026-12-16 に公開から外した
+content/experiments/emotion-sphere.html	content/experiments/emotion-sphere.html	reading	concept		残り（本文を持つ）

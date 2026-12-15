@@ -2247,11 +2247,11 @@ def mark_overview_end(page: str) -> str:
 
 
 # やり方の紹介のページの「LLM への申し送り事項」（docs/rules/structure.md の「やり方の紹介のページ」・2026-12-13）。
-# 雛形の head に目印 <meta name="pd-page-kind" content="pjdhiro-method"> があるページにだけ、
+# 雛形の head に目印 <meta name="pd-page-subject" content="pjdhiro-method"> があるページにだけ、
 # 概要のすぐ後・本文の前に入れ物を一つ組む。中身の正本は llm-handover.json（鍵は生成物のファイル名）。
 # 入れ物は人にも見える閉じた畳み。目印のあるページには必ず置く（申し送りが無いページは items を空にし、「無し」と出す）。
 # 目印と正本の片方だけなら止める
-METHOD_MARK = '<meta name="pd-page-kind" content="pjdhiro-method">'
+METHOD_MARK = '<meta name="pd-page-subject" content="pjdhiro-method">'
 HANDOVER_JSON = ROOT / "knowledge/research/method-pages/llm-handover.json"
 HANDOVER_ID = "llm-handover"
 HANDOVER_TEXT = {
@@ -2272,8 +2272,8 @@ def mark_llm_handover(page: str, name: str) -> str:
         sys.exit(f"ERROR: {name} の雛形に目印があるのに、llm-handover.json に行が無い（申し送りが無いなら items を空に）")
     if f'id="{HANDOVER_ID}"' in page:
         return page
-    if 'data-page-kind="pjdhiro-method"' not in page:
-        sys.exit(f"ERROR: {name} の雛形の <body> に data-page-kind=\"pjdhiro-method\" が無い")
+    if 'data-page-subject="pjdhiro-method"' not in page:
+        sys.exit(f"ERROR: {name} の雛形の <body> に data-page-subject=\"pjdhiro-method\" が無い")
     lang = entry.get("lang", "ja")
     text = HANDOVER_TEXT[lang]
     items = entry.get("items") or []

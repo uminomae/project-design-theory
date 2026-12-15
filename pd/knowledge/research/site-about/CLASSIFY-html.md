@@ -128,7 +128,9 @@ Wiki・cs・as・ks・blog は、別のコンテナなので外す（図 2）。
 
 ## 4. HTML の決まり（この分析から）
 
-1. **どの公開の HTML にも、種類を一つ書く**：`<head>` の viewport の次に `<meta name="pd-page-kind" content="…">`。値は `map`（目次）・`concept`（概念ページ）・`pjdhiro-method`（やり方の紹介）・`reading`（読み物）・`source-translation`（原典の訳）・`reference`（参照）・`tool`（道具）・`site`（サイトの説明）・`redirect`（転送）・`system`（仕組み）のどれか。雛形に書き、生成物に手で書かない。
-2. **元のあるページは、関係も書く**：`<meta name="pd-page-relation" content="…">`。値は `translation`・`derived`（原典の訳は種類で表す）。
-3. **JSON-LD の型は種類から決まる**：map は CollectionPage。site は、このサイトについてだけ AboutPage で、ほかは Article。concept は Article に、mainEntity の DefinedTerm を付ける。pjdhiro-method・reading・source-translation・reference・tool は Article（読み物の一本だけ ScholarlyArticle）。redirect・system は持たない。
+2026-12-16 に、`MATCH-dita.md` の分析から、種類を中身の型（DITA 1.3 の型）にそろえ、読み手の目的・主題・元との関係を属性に移した（pjdhiro が選んだ）。上の十の種類は、次のように移った：目次→map、読み物・やり方の紹介・サイトの説明（about・site-architecture・reading-directions・business-design-syllabus）→concept、概念ページ→term、参照・サイトの説明のうち外の物差しにページを当てた表（competency-frameworks・talent-management・wef-2027-skills・kaken-map・material-checklist）→reference、サイトの説明の site-evaluation（評価の目次）→map、原典の訳・道具→topic。
+
+1. **どの公開の HTML にも、種類を一つ書く**：`<head>` の viewport の次に `<meta name="pd-page-kind" content="…">`。値は `map`・`concept`・`term`（概念ページ。concept の特殊化）・`reference`・`topic`・`redirect`・`system` のどれか。雛形に書き、生成物に手で書かない。
+2. **属性は当たるものだけ書く**：`pd-page-relation`（`translation`・`derived`・`source-translation`）、`pd-page-subject`（`pjdhiro-method`・`this-site`）、`pd-page-form`（`tool`）。
+3. **JSON-LD の型は種類から決まる**：map は CollectionPage。concept は Article（about だけ AboutPage、読み物の一本だけ ScholarlyArticle）。term は Article に、mainEntity の DefinedTerm を付ける。reference・topic は Article。redirect・system は持たない。
 4. **検査**：`scripts/check-page-kinds.py` が、公開される HTML のすべてについて、1〜3 を見る（`pages.yml` が出さない見本と archive は除く）。check.sh から回す。
