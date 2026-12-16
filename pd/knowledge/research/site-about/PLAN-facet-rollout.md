@@ -47,11 +47,33 @@
 - 対象に cs・as・ks を足す。
 - 新しいページは、印を付けないと入らない。Claude が判断の仕方を当てて付け、初めて出すかを聞くときに、種類も一緒に聞く。
 
-## 4. cs・as・ks の 28 枚
+## 4. cs・as・ks の 32 枚（案・Claude・2026-12-16）
 
-- 判断の仕方の問いを全部当て、一枚ずつ案を出す（はいの番号と、二つ以上なら吟味）。
-- 種類の外の候補（Claude の見立て）：archive の 4 枚・dev-components の 2 枚・design-system・clear-storage・devlog の prompts の 9 枚・threejs の試し。どれも Q1 の答えに従う。
-- 読み物（cs の五段階・創造の駆動源・研究の歴史・渦など）とサイトの入口（各 index）は、ほかと同じく仕分ける。
+数え直すと 32 枚だった（前の 28 は、しまったもの 4 枚を数えていなかった）。判断の仕方（設計図書 §2b）の問いを全部当て、子は親に合わせる・親は目次でもよい、もあわせて当てた。創造とは・意識とは・欠損駆動思考は、このサイトが立てた見立てなので、その中の読み物は自作ライブラリの子とした。
+
+| ページ | はいの問い | 案 | 迷い |
+|---|---|---|---|
+| `cs/index.html`（創造とは） | 4 目次・9 自作 | `map` | 五段階の図と 30 分野の記録への入口が主。自作ライブラリの親の目次（能力とはと同じ形） |
+| `ks/index.html`（欠損駆動思考） | 4 目次・9 自作 | `map` | 同じ。調べ・devlog・跡への入口が主 |
+| `as/index.html`（意識とは） | 9 自作・4 目次 | `own-lib` | 子の読み物が無く、本文（生存と信頼の軸）がこのページにある。目次にするなら `map` |
+| `cs/reader/five-stages.html`・`-en` | 9 自作 | `own-lib` | 五段階の今の定義 |
+| `cs/reader/creative-drivers.html` | 9 自作・（標準） | `own-lib` | 論を集めて当てるが、問いは五段階の駆動源で、親（創造とは）に合わせた。論の解説が主なら `std-lib` |
+| `cs/reader/wave-vortex.html` | 9 自作（構造類似） | `own-lib` | 渦の直観を物理の歴史で確かめる探索のノート |
+| `cs/reader/research-history.html` | 5 記録・9 自作 | `log` | 仮説が調べられてきた道のりが主。五段階の説明が主なら `own-lib` |
+| `ks/connection-stability.html` | 9 自作・（標準） | `own-lib` | 欠損駆動思考の探究の一つ。親に合わせた |
+| `ks/signal-layers.html` | 9 自作・（標準） | `own-lib` | 同じ |
+| `cs/sources.html`（原典の台帳） | 4 目次・7 外部 | `map` | 材料の論文の索引（用語集と同じく、ライブラリの索引） |
+| `cs/evidence/…/ref08_kelvin-1867_on-vortex-atoms_zapatopi.html` | 7 外部 | `ext-lib` | 原典の写し（1867）。公開に置いておくかは別に見る |
+| `ks/devlog.html` | 5 記録 | `log` | 開発の記録を見せる窓 |
+| `ks/consciousness.html`（意識の構造） | 2 アプリ・（試し） | `app` | 動かして見る試作。試しとして外すなら `outside` |
+| `ks/threejs/01consciousness.html` | — | `outside` | 前の試作 |
+| しまったもの 4 枚（`as/archive/…` 2・`cs/archive/dashboard.html`・`ks/archive/guides/meta-overview.html`） | 0 | `outside` | |
+| 開発用 4 枚（`as/dev-components.html`・`cs/dev-components.html`・`ks/design-system.html`・`cs/clear-storage.html`） | 0 | `outside` | |
+| devlog の表紙の生成 9 枚（`ks/content/devlog/prompts/session-00N-generator.html`） | 0 | `outside` | |
+
+数：`own-lib` 8・`map` 3・`log` 2・`ext-lib` 1・`app` 1・`outside` 17。
+
+迷いの大きいもの（pjdhiro に聞く）：as の入口（`own-lib` か `map`）・調査の経緯（`log` か `own-lib`）・意識の構造（`app` か `outside`）。
 
 ## 5. 担い手と順
 
