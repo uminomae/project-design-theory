@@ -6,7 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - このサイトのページの種類（2026-12-14。公開ページの種類と関係を平面図と表で示し、本・事例報告・IT の三つのたとえを畳みに置く。2026-12-15 に「サイトのアーキテクチャ」から置き直した）
-  - 工事中は noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 工事中は noindex（llms.txt・llms-full.txt では工事中の節に並ぶ）。外すときは、sitemap.xml に入れ、llms の検索に出す節へ移す
 -->
 <!--
   ============================================================================
@@ -37,9 +37,9 @@
     <title>このサイトのページの種類 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-architecture.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の役（README・目次・やり方・標準ライブラリ・自作ライブラリ・外部ライブラリ・アダプタ・テストコード・アプリ・記録）と、C4・UML・DITA で描いた構造を示す。">
+    <meta name="description" content="このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の種類（ナレッジタイプ）と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内する。">
     <meta property="og:title" content="このサイトのページの種類">
-    <meta property="og:description" content="このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の役（README・目次・やり方・標準ライブラリ・自作ライブラリ・外部ライブラリ・アダプタ・テストコード・アプリ・記録）と、C4・UML・DITA で描いた構造を示す。">
+    <meta property="og:description" content="このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の種類（ナレッジタイプ）と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内する。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/site-architecture.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
@@ -47,7 +47,7 @@
     <meta name="twitter:title" content="このサイトのページの種類">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-14">
-    <meta property="article:modified_time" content="2026-12-16">
+    <meta property="article:modified_time" content="2026-12-17">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -61,16 +61,16 @@
         {
           "@type": "Article",
           "headline": "このサイトのページの種類",
-          "description": "このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の役（README・目次・やり方・標準ライブラリ・自作ライブラリ・外部ライブラリ・アダプタ・テストコード・アプリ・記録）と、C4・UML・DITA で描いた構造を示す。",
+          "description": "このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の種類（ナレッジタイプ）と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内する。",
           "keywords": "ページの種類, 役, ライブラリ, C4 モデル, UML, DITA, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-14",
-          "dateModified": "2026-12-16",
+          "dateModified": "2026-12-17",
                     "about": [{"@type": "Thing", "name": "このサイトのページの種類"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
-          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "サイトの作り手。見方を立て、採否を判定する"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
         }
       ]
@@ -85,24 +85,24 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「このサイトのページの種類」です。このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の役（README・目次・やり方・標準ライブラリ・自作ライブラリ・外部ライブラリ・アダプタ・テストコード・アプリ・記録）と、C4・UML・DITA で描いた構造を示す。文責は Claude。</p>
+        <p>これは「このサイトのページの種類」です。このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の種類（ナレッジタイプ）と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内する。文責は Claude。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>このサイトの公開ページの種類の案内です。図と表は AI（Claude Opus 5.5）が書いています。</b>最終更新：2026-12-16<br>
+                <b>このサイトの公開ページの種類の案内です。図と表は AI（Claude Opus 5.5）が書いています。</b>最終更新：2026-12-17<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-architecture.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>このサイトのページの種類 <span class="reader-version" data-reader-version="1.018" title="版。直すたびに 0.001 上がります">ver. 1.018</span></h1>
+                <h1>このサイトのページの種類 <span class="reader-version" data-reader-version="1.019" title="版。直すたびに 0.001 上がります">ver. 1.019</span></h1>
             </header>
             <article class="reader-article prose-block">
 <p class="reader-summary__title" id="overview">概要</p>
 
-<p class="reader-lead"><span class="reader-lead__label">このページ</span>このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作りを示します。ページの種類は、コードの何に当たるか（ナレッジタイプ）で分け、公開の全ページの頭に印で書いています。作りは、ソフトウェアの設計図の描き方を三つ借りて描きます。何が何に入り、どこで動くかは C4 モデル、ファイルと使われ方は UML、一枚の中身の型は DITA です。四つの見方には、それぞれの詳しいページがあります。</p>
+<p class="reader-lead"><span class="reader-lead__label">このページ</span>このサイトのページは、どんな部品で、どう組み合わさっているか。それを、四つの見方で読み替えて描きます。ページの種類は、コードの何に当たるか（ナレッジタイプ）で分け、公開の全ページの頭に印で書いています。今の答えは、語の意味を書くライブラリ（標準・自作・外部）が日本語の 179 枚のうち 116 枚で、手順を書くやり方は 9 枚です。ほかの三つの見方は、ソフトウェアの設計図の描き方を借ります。何が何に入り、どこで動くかは C4 モデル、ファイルと使われ方は UML、一枚の中身の型は DITA で描きます。見方ごとに、詳しいページがあります。</p>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="何のシステムとして見るか" open><summary><h2 class="sec-h2">何のシステムとして見るか</h2></summary><div class="secbody">
@@ -124,133 +124,20 @@
 </tbody>
 </table></div></div>
 
-<p>C4・UML・DITA は外の標準を、名前と決まりを付ける語彙として借ります。厳密に合わせることは目的にせず、収まらない所は「気になっていること」に書きます。</p>
-</div></details><details class="sec" id="外から見た形c4-のシステムとコンテナ" open><summary><h2 class="sec-h2">外から見た形（C4 のシステムとコンテナ）</h2></summary><div class="secbody">
+<p>C4・UML・DITA は外の標準を、名前と決まりを付ける語彙として借ります。厳密に合わせることは目的にせず、収まらない所は各ページの終わりに書きます。</p>
+</div></details><details class="sec" id="四つの見方で分かること" open><summary><h2 class="sec-h2">四つの見方で分かること</h2></summary><div class="secbody">
 
 
-<p>使う人は二通りです。読み手はブラウザで読むか、自分の LLM に入れて使います。pjdhiro は書き、判定します。つながる外のシステムは、GitHub（原稿の置き場・自動の生成・公開）、claude.ai、検索エンジンです。「Claude に質問する」のボタンは、読み手のタブに claude.ai を開くだけで、サイトは何も受け取りません。</p>
-<p>C4 のコンテナは、動いているコードか、置かれたデータを囲む、実行時の境界です。このサイトでは四つあります。</p>
-<div class="tablefit ks-stack"><div class="tablewrap"><table>
-<thead><tr><th>コンテナ</th><th>中身</th><th>どこで動くか</th><th>無いと</th></tr></thead>
-<tbody>
-<tr><td data-label="コンテナ">知識ベース</td><td data-label="中身">ページの本体。原稿の Markdown・公開の HTML・<a href="../llms.txt">llms.txt</a>・wiki</td><td data-label="どこで動くか">読み手の LLM に読み込まれて動く。人はブラウザで読む</td><td data-label="無いと">使うものが無い</td></tr>
-<tr><td data-label="コンテナ">作業の設定</td><td data-label="中身">書く手伝いをする Claude Code への決まり</td><td data-label="どこで動くか">pjdhiro の手元</td><td data-label="無いと">書く手伝いが、決まりを知らずに動く</td></tr>
-<tr><td data-label="コンテナ">ブラウザのアプリ</td><td data-label="中身">ページの JavaScript（目次・検索・図・スクリーナー）</td><td data-label="どこで動くか">読み手のブラウザ</td><td data-label="無いと">図や検索が動かない。文は読める</td></tr>
-<tr><td data-label="コンテナ">作る・確かめるプログラム</td><td data-label="中身">原稿から HTML を作り、公開の前に確かめる</td><td data-label="どこで動くか">手元と GitHub Actions</td><td data-label="無いと">ページを作れず、誤りが止まらない</td></tr>
-</tbody>
-</table></div></div>
-
-<p>🚧 工事中：システムとコンテナの図。</p>
-</div></details><details class="sec" id="ページの種類役c4-のコンポーネント" open><summary><h2 class="sec-h2">ページの種類＝役（C4 のコンポーネント）</h2></summary><div class="secbody">
-
-
-<p>知識ベースの中のページを、コードの何に当たるかで十の役に分けます。役は C4 のコンポーネントに当てます。数は、日本語の公開ページ（HOME・読み物・原典の訳・試作）を、ページの印から数えたものです。</p>
-<div class="tablefit ks-stack"><div class="tablewrap"><table>
-<thead><tr><th>役</th><th>コードのたとえ</th><th>数</th><th>例</th></tr></thead>
-<tbody>
-<tr><td data-label="役">README</td><td data-label="コードのたとえ">このサイトが何で、どう使うかの説明</td><td data-label="数">10</td><td data-label="例"><a href="about.html">このサイトについて</a></td></tr>
-<tr><td data-label="役">目次</td><td data-label="コードのたとえ">ファサード。中身のページを並べて指す。用語集も含む</td><td data-label="数">18</td><td data-label="例"><a href="../index.html">HOME</a></td></tr>
-<tr><td data-label="役">やり方（手順書）</td><td data-label="コードのたとえ">実装（関数の本体）。手順が書いてある</td><td data-label="数">9</td><td data-label="例"><a href="psyche-asis.html">心の現状分析手法</a></td></tr>
-<tr><td data-label="役">標準ライブラリ</td><td data-label="コードのたとえ">名前だけで、実装は無い。誰もが使う一般の語の意味を書く</td><td data-label="数">62</td><td data-label="例"><a href="debt.html">負債とは</a></td></tr>
-<tr><td data-label="役">自作ライブラリ</td><td data-label="コードのたとえ">同じく名前だけ。このサイトが立てた語・見立て・仮説</td><td data-label="数">24</td><td data-label="例"><a href="falling.html">Falling とは</a></td></tr>
-<tr><td data-label="役">外部ライブラリ</td><td data-label="コードのたとえ">外の著者の語と論を、そのまま持ち込んだもの。原典の訳など</td><td data-label="数">30</td><td data-label="例"><a href="../translations/peirce-evolutionary-love-ja.html">パース「進化的な愛」を、日本語で読む</a></td></tr>
-<tr><td data-label="役">アダプタ</td><td data-label="コードのたとえ">外の論や一般の語を、このサイトの切り口で使えるようにつなぐ</td><td data-label="数">6</td><td data-label="例"><a href="mintzberg-schools.html">ミンツバーグの学派を、駆動源と創造の流れで見る</a></td></tr>
-<tr><td data-label="役">テストコード</td><td data-label="コードのたとえ">使う前の条件、使いながら当てる問い、取り違え</td><td data-label="数">8</td><td data-label="例"><a href="method-conditions.html">プロジェクト手法の適用条件</a></td></tr>
-<tr><td data-label="役">アプリ</td><td data-label="コードのたとえ">実行できるプログラム。入力を受けて結果を返す</td><td data-label="数">1</td><td data-label="例"><a href="stages-screener.html">ものの見方の広さスクリーナー</a></td></tr>
-<tr><td data-label="役">記録（ログ）</td><td data-label="コードのたとえ">体験・作業・読書の記録</td><td data-label="数">5</td><td data-label="例"><a href="breath-filter.html">聞こえていなかった呼吸の音</a></td></tr>
-</tbody>
-</table></div></div>
-
-<p>役を分ける大事な目は、手順があるかです。手順でなければ、どれだけ知識を書いても実行できません。ライブラリのページはやり方を書かず、やり方のページから呼ばれます。一方で、すでに実行している人にとっては、していることに付く共通の名前として役に立ちます。</p>
-<p>標準ライブラリと自作ライブラリは、書き方の決まりが違います。標準の語には「これまでどう言われてきたか」があり、このサイトの読みを、その語のいくつもある実装の一つとして置きます。自作の語にはそれが無いので、どこから立てたかと、近い標準の語のどこを使い、どこが違うかを書きます。</p>
-<p>役は、各ページの HTML の頭に <code>&lt;meta name="pd-knowledge-type"&gt;</code> の印で書きます。英語版は元のページと同じ役です。転送・見つからないときのページなどは、役の外として <code>outside</code> を書きます。印の値は、公開の前の検査が決まりの一覧と照らします。</p>
-<p>🚧 工事中：コンポーネントの図（役どうしの呼び出し。やり方がライブラリを呼ぶ、など）。</p>
-</div></details><details class="sec" id="ファイルと使われ方uml" open><summary><h2 class="sec-h2">ファイルと使われ方（UML）</h2></summary><div class="secbody">
-
-
-<p>UML では、ページの中身でなく、システムの仕組みと使われ方を描きます。公開ページは置かれるファイル（Artifact）、置き先は GitHub Pages、使う人（Actor）は読み手・LLM・pjdhiro・Claude と見ます。描く面は三つです。</p>
-<div class="tablefit cols-3"><div class="tablewrap"><table>
-<thead><tr><th>面</th><th>使う語</th><th>描くこと</th></tr></thead>
-<tbody>
-<tr><td data-label="面">ファイル</td><td data-label="使う語">Artifact・Manifestation・Deployment</td><td data-label="描くこと">原稿の Markdown と雛形から HTML を作り、Pages に置く</td></tr>
-<tr><td data-label="面">使われ方</td><td data-label="使う語">UseCase・Actor</td><td data-label="描くこと">読み手が得る結果ごとに一つ：入口を選ぶ・理解する・自分を測る・引用を原文で確かめる・AI に読ませる</td></tr>
-<tr><td data-label="面">ページどうし</td><td data-label="使う語">Dependency・Usage・Abstraction</td><td data-label="描くこと">語を頼る・部品を呼んで組む・同じ中身の別の段や言語（英語版・やさしく読む版・まとめ・訳）</td></tr>
-</tbody>
-</table></div></div>
-
-<details class="acc"><summary>公開ページを、UML の語で分けた数</summary>
-
-<p>HOME・読み物・原典の訳と wiki を、ファイル・読み込む JavaScript・リンクで洗って分けました（2026-12-16）。一枚が二つ以上に入ることがあります。</p>
-<div class="tablefit ks-stack"><div class="tablewrap"><table>
-<thead><tr><th>面</th><th>分け</th><th>決まり</th><th>数</th></tr></thead>
-<tbody>
-<tr><td data-label="面">使われ方</td><td data-label="分け">Package（棚）</td><td data-label="決まり">ページを束ね、名前の空間を与える。棚のページと HOME</td><td data-label="数">10</td></tr>
-<tr><td data-label="面">使われ方</td><td data-label="分け">UseCase の起点（入口）</td><td data-label="決まり">読み手か LLM が、ここから何をするかを選ぶ所</td><td data-label="数">5</td></tr>
-<tr><td data-label="面">使われ方</td><td data-label="分け">UseCase「自分を測る」</td><td data-label="決まり">読み手が答えて、結果を受け取る</td><td data-label="数">1</td></tr>
-<tr><td data-label="面">使われ方</td><td data-label="分け">UseCase「束から選ぶ」</td><td data-label="決まり">カードや升目を絞り込み、押して中身を出す</td><td data-label="数">3</td></tr>
-<tr><td data-label="面">ファイル</td><td data-label="分け">Artifact と Manifestation</td><td data-label="決まり">原稿と雛形から作るページ</td><td data-label="数">184</td></tr>
-<tr><td data-label="面">ファイル</td><td data-label="分け">«Script»：動かして確かめる</td><td data-label="決まり">その場で触って動かすコードを持つ</td><td data-label="数">11</td></tr>
-<tr><td data-label="面">ファイル</td><td data-label="分け">«Script»：図を描く</td><td data-label="決まり">そのページだけの図を描くコードを持つ</td><td data-label="数">14</td></tr>
-<tr><td data-label="面">ファイル</td><td data-label="分け">Deployment の転送</td><td data-label="決まり">今までの URL を今の場所へ送るだけのページ</td><td data-label="数">2</td></tr>
-<tr><td data-label="面">ページどうし</td><td data-label="分け">Usage</td><td data-label="決まり">一か所に書いた中身を、小窓で呼び出す側</td><td data-label="数">9</td></tr>
-<tr><td data-label="面">ページどうし</td><td data-label="分け">Dependency の行き先</td><td data-label="決まり">頼られるためにある概念ページ</td><td data-label="数">46</td></tr>
-<tr><td data-label="面">ページどうし</td><td data-label="分け">Abstraction：英語版</td><td data-label="決まり">同じ中身を別の言語で</td><td data-label="数">15</td></tr>
-<tr><td data-label="面">ページどうし</td><td data-label="分け">Abstraction：やさしく読む・まとめ</td><td data-label="決まり">同じ中身を別の段で</td><td data-label="数">4</td></tr>
-<tr><td data-label="面">ページどうし</td><td data-label="分け">Abstraction：訳</td><td data-label="決まり">原典の訳。引用の頼り先にもなる</td><td data-label="数">28</td></tr>
-<tr><td data-label="面">ページどうし</td><td data-label="分け">Abstraction：wiki</td><td data-label="決まり">知識の記録から作り直すページの群れ</td><td data-label="数">1</td></tr>
-</tbody>
-</table></div></div>
-
-</details>
-
-<p>論の概念は、UML のクラスにしません。クラスにすると、概念を属性と関連で閉じることになり、言葉で書ききれないものを書ききらない、というこのサイトの見方とぶつかります。概念どうしは、頼る（Dependency）の矢までにとどめます。</p>
-<p>🚧 工事中：書く・確かめる・判定する・公開する、の流れの図。</p>
-</div></details><details class="sec" id="一枚の中身の型dita" open><summary><h2 class="sec-h2">一枚の中身の型（DITA）</h2></summary><div class="secbody">
-
-
-<p>DITA は、技術文書を型のある単位（topic）に分けて書く、OASIS の標準です。主な型は、何であるかに答える concept、どうやるかに答える task、事実をすぐ引ける reference、topic を束ねる map です。一枚のページは、型を持つ topic をいくつか束ねたものと見ます。</p>
-<p>役と DITA の型は、別の目です。役はコードの何に当たるか、DITA の型は一枚がどの形で書かれているかを見ます。役ごとに一つの型を当てることはしません。見本のページを七枚選び、中身を読んで型を当てました。</p>
-<div class="tablefit ks-stack"><div class="tablewrap"><table>
-<thead><tr><th>見本のページ</th><th>役</th><th>DITA の型</th><th>型の中の組み立て</th></tr></thead>
-<tbody>
-<tr><td data-label="見本のページ"><a href="../index.html">HOME</a></td><td data-label="役">目次</td><td data-label="DITA の型">map</td><td data-label="型の中の組み立て">棚を見出しにし、定義のカードと図は概要の concept として入れる</td></tr>
-<tr><td data-label="見本のページ"><a href="debt.html">負債とは</a></td><td data-label="役">標準ライブラリ</td><td data-label="DITA の型">concept</td><td data-label="型の中の組み立て">使われ方・語の由来・一旦の定義などの節。一行の定義は用語集の型に分け、ほかのページから呼ぶ</td></tr>
-<tr><td data-label="見本のページ"><a href="julia-potential.html">起業家の漸化式と、ジュリア集合</a></td><td data-label="役">自作ライブラリ</td><td data-label="DITA の型">concept</td><td data-label="型の中の組み立て">問い・仮説・組み直し。部ごとに一つの topic にし、map で並べる</td></tr>
-<tr><td data-label="見本のページ"><a href="psyche-asis.html">心の現状分析手法</a></td><td data-label="役">やり方</td><td data-label="DITA の型">task（一般の task）</td><td data-label="型の中の組み立て">場面・五つの見方・対処へ。手順の段は、一つずつの手順の要素に分けず、本文と節で書く</td></tr>
-<tr><td data-label="見本のページ"><a href="stages-screener.html">ものの見方の広さスクリーナー</a></td><td data-label="役">アプリ</td><td data-label="DITA の型">task（一般の task）</td><td data-label="型の中の組み立て">始める前に・答える・読み方</td></tr>
-<tr><td data-label="見本のページ"><a href="../translations/peirce-evolutionary-love-ja.html">パース「進化的な愛」を、日本語で読む</a></td><td data-label="役">外部ライブラリ</td><td data-label="DITA の型">reference</td><td data-label="型の中の組み立て">段ごとの原文と訳の対と脚注。訳した人の解釈は別の concept にする</td></tr>
-<tr><td data-label="見本のページ"><a href="about.html">このサイトについて</a></td><td data-label="役">README</td><td data-label="DITA の型">map</td><td data-label="型の中の組み立て">説明の段は concept、案内の段は見出しとリンク</td></tr>
-</tbody>
-</table></div></div>
-
-<p>心の現状分析手法は、問いの見出しで進む読み物の形で書いていますが、手順を述べるので task として受けます。七つの型は、どれも DITA の型を元に、このサイト向けに名を付け直したもの（特殊化）として組みます。</p>
-<p>🚧 工事中：ほかのページへの当てはめと、型の名。DITA の型は、まだページの印にしていません。</p>
-</div></details><details class="sec" id="置き先c4-のデプロイ" open><summary><h2 class="sec-h2">置き先（C4 のデプロイ）</h2></summary><div class="secbody">
-
-
-<div class="tablefit cols-3"><div class="tablewrap"><table>
-<thead><tr><th>置き先</th><th>入るもの</th><th>例</th></tr></thead>
-<tbody>
-<tr><td data-label="置き先">読み手の LLM エージェント</td><td data-label="入るもの">知識ベース。入れることがインストール</td><td data-label="例">Claude・ChatGPT・Gemini のプロジェクト、「Claude に質問する」で開くチャット</td></tr>
-<tr><td data-label="置き先">Claude Code</td><td data-label="入るもの">原稿の置き場の上で、作業の設定と知識ベース</td><td data-label="例">pjdhiro の手元</td></tr>
-<tr><td data-label="置き先">読み手のブラウザと GitHub Pages</td><td data-label="入るもの">Pages が知識ベースを配り、ブラウザでアプリが動く</td><td data-label="例">—</td></tr>
-<tr><td data-label="置き先">GitHub Actions と手元</td><td data-label="入るもの">作る・確かめるプログラム</td><td data-label="例">—</td></tr>
-</tbody>
-</table></div></div>
-
+<p><a href="site-knowledge-type.html">ナレッジタイプ</a>では、ページを十の種類に分けます。分ける大事な目は、手順があるかです。ライブラリのページはやり方を書かず、やり方のページから呼ばれます。</p>
+<p><a href="site-c4.html">C4 で見る</a>と、中身の知識ベースは、手元・GitHub Pages・読み手の LLM の三か所に置かれます。ページの JavaScript はブラウザのアプリとして動き、原稿から HTML を作るプログラムは手元と GitHub Actions で動きます。五枚の図で描いています。</p>
+<p><a href="site-uml.html">UML で見る</a>と、公開の HTML は、原稿から作るファイル・人の使われ方・ページどうしの関係の三つの面で働きます。論の概念は、UML のクラスにしません。</p>
+<p><a href="site-dita.html">DITA で見る</a>と、一枚の中身は、語を説明する型・原典の訳の型・問いを立てて探る型が多くなります。型は DITA の元の型から、このサイト向けに名を付け直して足しました。</p>
 </div></details><details class="sec" id="気になっていること" open><summary><h2 class="sec-h2">気になっていること</h2></summary><div class="secbody">
 
 
 <ul>
-<li>知識ベースは、LLM に読み込まれて、はじめて動く。web のアプリがサーバに置かれて動くのと同じ形と見れば、C4 のコンテナに収まる。自然言語をコードと見ることが前提になる。</li>
-<li>C4 のコンポーネントは、関わり合う働きのまとまり。役は型で分けたまとまりなので、たとえば標準ライブラリは、題材の関わりが薄いまま一つになる。全部のページに役があることを取って、役をコンポーネントにした。</li>
-<li>人がブラウザで読むことは、C4 では使う人の矢として描くだけになる。人の使われ方は UML で描く。</li>
-<li>役の境目は、今は粗い。その他が少なくなれば足りるとして、厳密さは後で詰める。</li>
+<li>知識ベースは、LLM に読み込まれて、はじめて動く。web のアプリがサーバに置かれて動くのと同じ形と見れば、C4 の container に収まる。自然言語をコードと見ることが前提になる。</li>
 </ul>
-<details class="acc"><summary>出典</summary>
-
-<p>出典：Simon Brown「C4 model」の <a href="https://c4model.com/abstractions">Abstractions</a>・<a href="https://c4model.com/abstractions/container">Container</a>（「a runtime boundary around some code that is being executed or some data that is being stored」）・<a href="https://c4model.com/abstractions/component">Component</a>（「a grouping of related functionality encapsulated behind a well-defined interface」）・<a href="https://c4model.com/diagrams/deployment">Deployment diagram</a> の各ページ／OMG「<a href="https://www.omg.org/spec/UML/2.5.1/PDF">Unified Modeling Language 2.5.1</a>」（2017。Dependency と Usage は §7.7.3.1・§7.7.3.2、Package は §12.1、«Script» などの標準の型の印は表 22.1 を確認）／OASIS「<a href="https://docs.oasis-open.org/dita/dita/v1.3/dita-v1.3-part3-all-inclusive.html">DITA Version 1.3 Part 3: All-Inclusive Edition, Errata 02</a>」（2018。concept は §3.10.1.1 の「answers the question "what is?"」、task は §3.10.2.1 の「A task answers the question of "how to?"」、reference は §2.7.1.2 の「quick access to fact-based information」、map は §2.2.2.1 の「DITA maps are documents that organize topics and other resources into structured collections of information.」、特殊化は §2.5.3）。日本語は Claude の訳</p>
-</details>
 </div></details>
             </article>
             <footer class="reader-footer">

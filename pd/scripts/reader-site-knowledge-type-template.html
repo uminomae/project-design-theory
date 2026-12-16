@@ -6,7 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - ナレッジタイプ：ページをコードの部品にたとえる（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
-  - 工事中は noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 工事中は noindex（llms.txt・llms-full.txt では工事中の節に並ぶ）。外すときは、sitemap.xml に入れ、llms の検索に出す節へ移す
 -->
 <!--
   ============================================================================
@@ -70,7 +70,7 @@
           "dateModified": "<!--UPDATED-->",
                     "about": [{"@type": "Thing", "name": "ナレッジタイプ：ページをコードの部品にたとえる"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
-          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "サイトの作り手。見方を立て、採否を判定する"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
         }
       ]
@@ -91,7 +91,7 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>「このサイトのページの種類」の、一つの見方のページです。図と表は AI（Claude Opus 5.5）が書いています。</b>最終更新：<!--UPDATED--><br>
+                <b>図と表は AI（Claude Opus 5.5）が書いています。</b>最終更新：<!--UPDATED--><br>
                 <!--LAST-REVIEW--><br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-knowledge-type.md">GitHub の原稿</a>

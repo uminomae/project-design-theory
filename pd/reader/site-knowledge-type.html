@@ -6,7 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - ナレッジタイプ：ページをコードの部品にたとえる（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
-  - 工事中は noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 工事中は noindex（llms.txt・llms-full.txt では工事中の節に並ぶ）。外すときは、sitemap.xml に入れ、llms の検索に出す節へ移す
 -->
 <!--
   ============================================================================
@@ -47,7 +47,7 @@
     <meta name="twitter:title" content="ナレッジタイプ：ページをコードの部品にたとえる">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-16">
-    <meta property="article:modified_time" content="2026-12-16">
+    <meta property="article:modified_time" content="2026-12-17">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -67,10 +67,10 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-16",
-          "dateModified": "2026-12-16",
+          "dateModified": "2026-12-17",
                     "about": [{"@type": "Thing", "name": "ナレッジタイプ：ページをコードの部品にたとえる"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
-          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "サイトの作り手。見方を立て、採否を判定する"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
         }
       ]
@@ -91,42 +91,39 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>「このサイトのページの種類」の、一つの見方のページです。図と表は AI（Claude Opus 5.5）が書いています。</b>最終更新：2026-12-16<br>
+                <b>図と表は AI（Claude Opus 5.5）が書いています。</b>最終更新：2026-12-17<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-knowledge-type.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>ナレッジタイプ：ページをコードの部品にたとえる <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <h1>ナレッジタイプ：ページをコードの部品にたとえる <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
             </header>
             <article class="reader-article prose-block">
 <p class="reader-summary__title" id="overview">概要</p>
 
-<p class="reader-lead"><span class="reader-lead__label">このページ</span>公開のページを、プログラムの部品にたとえて分けた種類を、ナレッジタイプと呼びます。全部の公開ページの頭に、HTML の印 <code>pd-knowledge-type</code> として書いています。このページは、どんなシステムと読んだか、種類と判断の仕方、当てはまるかを示します。親は<a href="site-architecture.html">このサイトのページの種類</a>です。</p>
+<p class="reader-lead"><span class="reader-lead__label">このページ</span>公開のページを、プログラムの部品にたとえて分けた種類を、ナレッジタイプと呼びます。全部の公開ページの頭に、HTML の印 <code>pd-knowledge-type</code> として書いています。問いは、ページがプログラムの部品なら、どの部品が多いか、です。今の答えは、語の意味を書くライブラリ（標準・自作・外部）が 179 枚のうち 116 枚で、手順を書くやり方は 9 枚です。親は<a href="site-architecture.html">このサイトのページの種類</a>です。</p>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="当てはめる前提" open><summary><h2 class="sec-h2">当てはめる前提</h2></summary><div class="secbody">
+<details class="sec" id="どんなシステムと読むか" open><summary><h2 class="sec-h2">どんなシステムと読むか</h2></summary><div class="secbody">
 
 
-<div class="pd-view"><p>ナレッジタイプは、ファイルをプログラムの部品にたとえる見方です。このサイトはふつうのプログラムではないので、どう読み替えたかを先に置きます。ナレッジタイプはすべてこの読みの上に立ちます。</p><div class="tablewrap"><table><tr><th>問い</th><th>この見方での読み</th></tr><tr><td data-label="問い">何のシステムか</td><td data-label="この見方での読み">公開ページを、<b>人間か LLM エージェントが読み、読んだことをもとに作業をするシステム</b>と読む</td></tr><tr><td data-label="問い">コードは何か</td><td data-label="この見方での読み">ページそのもの。<b>人間と LLM に向けて自然言語で書いたコード</b>。一枚を一つの部品と見る</td></tr><tr><td data-label="問い">ページは何に近いか</td><td data-label="この見方での読み"><b>ライブラリ</b>。概念の名前で書いたやり方は、呼ぶ先の中身を読み手が持っていなければ動かない</td></tr><tr><td data-label="問い">インストールとは</td><td data-label="この見方での読み">読み手が知識を持つこと</td></tr><tr><td data-label="問い">誰が使うか</td><td data-label="この見方での読み">読み手。人間と LLM エージェントの両方</td></tr><tr><td data-label="問い">部品の分け方</td><td data-label="この見方での読み">一枚の主な中身で、<b>ナレッジタイプ</b>を一つ付ける（README・目次・やり方・標準ライブラリ・自作ライブラリなど）。英語版は元の日本語のページと同じナレッジタイプ</td></tr><tr><td data-label="問い">どう守るか</td><td data-label="この見方での読み">ナレッジタイプは公開の HTML の全部に印 <code>pd-knowledge-type</code> として入れ、検査で止める</td></tr><tr><td data-label="問い">扱わないもの</td><td data-label="この見方での読み">ファイルを作る・置く・どこで動くかの関係（UML・C4 が受け持つ）。ページの型と骨組み（DITA が受け持つ）</td></tr></table></div><p class="mut">ほかの三つの見方は、同じ repo を別のシステムとして読んでいる（DITA＝技術文書の集まり、UML＝文書を作って公開するシステム、C4＝LLM に入れて使うソフトウェア）。この読みはナレッジタイプだけのもの。詳しくは下の 1〜3。</p></div>
-
-</div></details><details class="sec" id="どんなシステムとして読むか"><summary><h2 class="sec-h2">どんなシステムとして読むか</h2></summary><div class="secbody">
-<div class="pd-view"><p>公開ページを、人間か LLM エージェントが読み、読んだことをもとに作業をするシステムと読みます。ページは、人間と LLM に向けて自然言語で書いたコードです。</p> <p>ページはライブラリに近いものです。概念の名前で書いたやり方は、呼ぶ先の中身を読み手が持っていなければ動きません。読み手が知識を持つことが、インストールに当たります。</p></div>
-
-</div></details><details class="sec" id="どんなファイルを見るか"><summary><h2 class="sec-h2">どんなファイルを見るか</h2></summary><div class="secbody">
-<div class="pd-view"><p>pd・cs・as・ks の公開の HTML の全部です。一枚を一つの単位にし、その主な中身でナレッジタイプを決めます。英語版は元の日本語のページと同じナレッジタイプにします。</p></div>
+<div><p>ナレッジタイプは、ファイルをプログラムの部品にたとえる見方です。このサイトはふつうのプログラムではないので、どう読み替えたかを先に置きます。ナレッジタイプはすべてこの読みの上に立ちます。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>問い</th><th>この見方での読み</th></tr><tr><td data-label="問い">何のシステムか</td><td data-label="この見方での読み">公開ページを、<b>人間か LLM エージェントが読み、読んだことをもとに作業をするシステム</b>と読む</td></tr><tr><td data-label="問い">コードは何か</td><td data-label="この見方での読み">ページそのもの。<b>人間と LLM に向けて自然言語で書いたコード</b>。一枚を一つの部品と見る</td></tr><tr><td data-label="問い">ページは何に近いか</td><td data-label="この見方での読み"><b>ライブラリ</b>。概念の名前で書いたやり方は、呼ぶ先の中身を読み手が持っていなければ動かない</td></tr><tr><td data-label="問い">インストールとは</td><td data-label="この見方での読み">読み手が知識を持つこと</td></tr><tr><td data-label="問い">誰が使うか</td><td data-label="この見方での読み">読み手。人間と LLM エージェントの両方</td></tr><tr><td data-label="問い">部品の分け方</td><td data-label="この見方での読み">一枚の主な中身で、<b>ナレッジタイプ</b>を一つ付ける（README・目次・やり方・標準ライブラリ・自作ライブラリなど）。英語版は元の日本語のページと同じナレッジタイプ</td></tr><tr><td data-label="問い">どう守るか</td><td data-label="この見方での読み">ナレッジタイプは公開の HTML の全部に印 <code>pd-knowledge-type</code> として入れ、検査で止める</td></tr><tr><td data-label="問い">扱わないもの</td><td data-label="この見方での読み">ファイルを作る・置く・どこで動くかの関係（UML・C4 が受け持つ）。ページの型と骨組み（DITA が受け持つ）</td></tr></table></div></div></div>
 
 </div></details><details class="sec" id="種類と判断の仕方"><summary><h2 class="sec-h2">種類と判断の仕方</h2></summary><div class="secbody">
-<div class="pd-view"><div class="tablewrap"><table><tr><th>ナレッジタイプ</th><th>印の値</th><th>コードのたとえ</th><th>数</th></tr> <tr><td data-label="ナレッジタイプ">README</td><td data-label="印の値"><code>readme</code></td><td data-label="コードのたとえ">このシステムが何で、どう使うか</td><td data-label="数">10</td></tr> <tr><td data-label="ナレッジタイプ">目次</td><td data-label="印の値"><code>map</code></td><td data-label="コードのたとえ">ファサード。ライブラリの索引（用語集）も含む</td><td data-label="数">18</td></tr> <tr><td data-label="ナレッジタイプ">やり方</td><td data-label="印の値"><code>proc</code></td><td data-label="コードのたとえ">実装（関数本体）。手順が書いてある</td><td data-label="数">9</td></tr> <tr><td data-label="ナレッジタイプ">標準ライブラリ</td><td data-label="印の値"><code>std-lib</code></td><td data-label="コードのたとえ">一般の語の意味。名前だけで実装は無い</td><td data-label="数">62</td></tr> <tr><td data-label="ナレッジタイプ">自作ライブラリ</td><td data-label="印の値"><code>own-lib</code></td><td data-label="コードのたとえ">このサイトが立てた語・見立て・仮説</td><td data-label="数">24</td></tr> <tr><td data-label="ナレッジタイプ">外部ライブラリ</td><td data-label="印の値"><code>ext-lib</code></td><td data-label="コードのたとえ">外の著者の語と論を、そのまま持ち込んだもの（原典の訳）</td><td data-label="数">30</td></tr> <tr><td data-label="ナレッジタイプ">アダプタ</td><td data-label="印の値"><code>adapter</code></td><td data-label="コードのたとえ">外の論や一般の語を、このサイトの切り口で使えるようにつなぐ</td><td data-label="数">6</td></tr> <tr><td data-label="ナレッジタイプ">テストコード</td><td data-label="印の値"><code>test</code></td><td data-label="コードのたとえ">使う前の条件・当てる問い・取り違え・差分テスト</td><td data-label="数">8（仮）</td></tr> <tr><td data-label="ナレッジタイプ">アプリ</td><td data-label="印の値"><code>app</code></td><td data-label="コードのたとえ">入力を受けて結果を返す</td><td data-label="数">1</td></tr> <tr><td data-label="ナレッジタイプ">記録</td><td data-label="印の値"><code>log</code></td><td data-label="コードのたとえ">体験・作業・読書のログ</td><td data-label="数">5（仮）</td></tr> <tr><td data-label="ナレッジタイプ">その他</td><td data-label="印の値"><code>other</code></td><td data-label="コードのたとえ">どれにも当たらない</td><td data-label="数">0</td></tr> <tr><td data-label="ナレッジタイプ">種類の外</td><td data-label="印の値"><code>outside</code></td><td data-label="コードのたとえ">転送・404・しまったもの・開発用の見本</td><td data-label="数">—</td></tr></table></div> <p class="mut">数は pd の日本語の公開ページ（HOME・読み物・原典の訳・試作）を印から数えたもの。</p></div>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>ナレッジタイプ</th><th>印の値</th><th>コードのたとえ</th><th>数</th></tr> <tr><td data-label="ナレッジタイプ">README</td><td data-label="印の値"><code>readme</code></td><td data-label="コードのたとえ">このシステムが何で、どう使うか</td><td data-label="数">14</td></tr> <tr><td data-label="ナレッジタイプ">目次</td><td data-label="印の値"><code>map</code></td><td data-label="コードのたとえ">ファサード（中の部品をまとめて見せる窓口）。ライブラリの索引（用語集）も含む</td><td data-label="数">19</td></tr> <tr><td data-label="ナレッジタイプ">やり方</td><td data-label="印の値"><code>proc</code></td><td data-label="コードのたとえ">実装（関数本体）。手順が書いてある</td><td data-label="数">9</td></tr> <tr><td data-label="ナレッジタイプ">標準ライブラリ</td><td data-label="印の値"><code>std-lib</code></td><td data-label="コードのたとえ">一般の語の意味。名前だけで実装は無い</td><td data-label="数">62</td></tr> <tr><td data-label="ナレッジタイプ">自作ライブラリ</td><td data-label="印の値"><code>own-lib</code></td><td data-label="コードのたとえ">このサイトが立てた語・見立て・仮説</td><td data-label="数">24</td></tr> <tr><td data-label="ナレッジタイプ">外部ライブラリ</td><td data-label="印の値"><code>ext-lib</code></td><td data-label="コードのたとえ">外の著者の語と論を、そのまま持ち込んだもの（原典の訳）</td><td data-label="数">30</td></tr> <tr><td data-label="ナレッジタイプ">アダプタ</td><td data-label="印の値"><code>adapter</code></td><td data-label="コードのたとえ">外の論や一般の語を、このサイトの切り口で使えるようにつなぐ</td><td data-label="数">6</td></tr> <tr><td data-label="ナレッジタイプ">テストコード</td><td data-label="印の値"><code>test</code></td><td data-label="コードのたとえ">使う前の条件・当てる問い・取り違え</td><td data-label="数">8</td></tr> <tr><td data-label="ナレッジタイプ">アプリ</td><td data-label="印の値"><code>app</code></td><td data-label="コードのたとえ">入力を受けて結果を返す</td><td data-label="数">1</td></tr> <tr><td data-label="ナレッジタイプ">記録</td><td data-label="印の値"><code>log</code></td><td data-label="コードのたとえ">体験・作業・読書のログ</td><td data-label="数">5</td></tr> <tr><td data-label="ナレッジタイプ">その他</td><td data-label="印の値"><code>other</code></td><td data-label="コードのたとえ">どれにも当たらない</td><td data-label="数">0</td></tr> <tr><td data-label="ナレッジタイプ">種類の外</td><td data-label="印の値"><code>outside</code></td><td data-label="コードのたとえ">転送・404・しまったもの・開発用の見本</td><td data-label="数">1</td></tr></table></div></div> <p>数は 2026-12-16 に、pd の日本語の公開ページ（HOME・読み物・原典の訳・試作・404）179 枚を、印から数えたもの。英語版は元のページと同じ種類なので数えない。</p><p>種類を分ける大事な目は、手順があるかです。手順でなければ、どれだけ知識を書いても実行できません。ライブラリのページはやり方を書かず、やり方のページから呼ばれます。一方で、すでに実行している人にとっては、していることに付く共通の名前として役に立ちます。</p><p>標準ライブラリと自作ライブラリは、書き方の決まりが違います。標準の語には「これまでどう言われてきたか」があり、このサイトの読みを、その語のいくつもある実装の一つとして置きます。自作の語にはそれが無いので、どこから立てたかと、近い標準の語のどこを使い、どこが違うかを書きます。</p></div>
 
 <h3 id="判断の仕方">判断の仕方</h3>
-<div class="pd-view"><p>一枚の主な中身に、次の問いを全部当てます。「はい」が一つならそのナレッジタイプ、二つ以上なら吟味して一つに決めます。あわせて、子は親に合わせる・親は目次でもよい、を当てます。</p> <div class="tablewrap"><table><tr><th>番</th><th>問い</th><th>はいなら</th></tr> <tr><td data-label="番">0</td><td data-label="問い">転送するだけか。公開しないか</td><td data-label="はいなら">種類の外</td></tr> <tr><td data-label="番">1</td><td data-label="問い">このサイトが何で、どう使うかを書くか</td><td data-label="はいなら">README</td></tr> <tr><td data-label="番">2</td><td data-label="問い">入力を受けて、結果を返すか</td><td data-label="はいなら">アプリ</td></tr> <tr><td data-label="番">3</td><td data-label="問い">行う動作の並び（手順）が主な中身か</td><td data-label="はいなら">やり方</td></tr> <tr><td data-label="番">4</td><td data-label="問い">自分では論じず、案内と並びだけか</td><td data-label="はいなら">目次</td></tr> <tr><td data-label="番">5</td><td data-label="問い">起きたことを、日付を持って書くか</td><td data-label="はいなら">記録</td></tr> <tr><td data-label="番">6</td><td data-label="問い">使う前の条件・当てる問い・取り違え・差分テストが主か</td><td data-label="はいなら">テストコード</td></tr> <tr><td data-label="番">7</td><td data-label="問い">外の著者の語と論を、書き換えずに持ち込むか</td><td data-label="はいなら">外部ライブラリ</td></tr> <tr><td data-label="番">8</td><td data-label="問い">他者の論や一般の語を、このサイトの切り口でつなぐか</td><td data-label="はいなら">アダプタ</td></tr> <tr><td data-label="番">9</td><td data-label="問い">語・見立て・仮説の意味を書くか</td><td data-label="はいなら">一般の語なら標準、このサイトが立てたものなら自作</td></tr> <tr><td data-label="番">10</td><td data-label="問い">どれにも当たらない</td><td data-label="はいなら">その他</td></tr></table></div></div>
+<div><p>一枚の主な中身に、次の問いを全部当てます。「はい」が一つなら、そのナレッジタイプです。二つ以上なら、本文の大半を占めるほうにします。子のページは親のページに合わせ、親は目次でもよい、とします。</p> <div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>番</th><th>問い</th><th>はいなら</th></tr> <tr><td data-label="番">0</td><td data-label="問い">転送するだけか。公開しないか</td><td data-label="はいなら">種類の外</td></tr> <tr><td data-label="番">1</td><td data-label="問い">このサイトが何で、どう使うかを書くか</td><td data-label="はいなら">README</td></tr> <tr><td data-label="番">2</td><td data-label="問い">入力を受けて、結果を返すか</td><td data-label="はいなら">アプリ</td></tr> <tr><td data-label="番">3</td><td data-label="問い">行う動作の並び（手順）が主な中身か</td><td data-label="はいなら">やり方</td></tr> <tr><td data-label="番">4</td><td data-label="問い">自分では論じず、案内と並びだけか</td><td data-label="はいなら">目次</td></tr> <tr><td data-label="番">5</td><td data-label="問い">起きたことを、日付を持って書くか</td><td data-label="はいなら">記録</td></tr> <tr><td data-label="番">6</td><td data-label="問い">使う前の条件・当てる問い・取り違えが主か</td><td data-label="はいなら">テストコード</td></tr> <tr><td data-label="番">7</td><td data-label="問い">外の著者の語と論を、書き換えずに持ち込むか</td><td data-label="はいなら">外部ライブラリ</td></tr> <tr><td data-label="番">8</td><td data-label="問い">他者の論や一般の語を、このサイトの切り口でつなぐか</td><td data-label="はいなら">アダプタ</td></tr> <tr><td data-label="番">9</td><td data-label="問い">語・見立て・仮説の意味を書くか</td><td data-label="はいなら">一般の語なら標準、このサイトが立てたものなら自作</td></tr> <tr><td data-label="番">10</td><td data-label="問い">どれにも当たらない</td><td data-label="はいなら">その他</td></tr></table></div></div></div>
 
 </div></details><details class="sec" id="当てはまるか"><summary><h2 class="sec-h2">当てはまるか</h2></summary><div class="secbody">
-<div class="pd-view"><p>全部の公開ページにナレッジタイプが付き、その他は 0 になりました。印の無いページと、決まりの外の値は、検査で止まります。</p></div>
+<div><p>全部の公開ページにナレッジタイプが付き、その他は 0 枚です。印の無いページと、決まりの外の値は、公開の前の検査で止まります。</p></div>
 
 </div></details><details class="sec" id="収まらない所"><summary><h2 class="sec-h2">収まらない所</h2></summary><div class="secbody">
-<div class="pd-view"><ul> <li>テストコードと記録の仕分けは、仮（Claude の仕分け）のまま。</li> <li>ナレッジタイプの境目は粗い。その他が少なければ足りるとし、厳密さは後で詰める。</li> <li>この分け方は、いくつもある分け方の一つ。一つのフィルターとして、決まりを分けたり管理に使ったりする。</li> </ul></div>
+<div><ul><li>たとえが外れる所：ページは機械のように実行されません。読み手が読んで、はじめて働きます。どのページを呼ぶかも、プログラムの呼び出しのようには決まっていません。同じページが、読み手の知識によって別の働きをします。</li><li>テストコードと記録は、Claude が本文を読んで仕分けました。この二つの境目は、ほかの種類より粗いままです。</li><li>種類の境目は粗い。その他が 0 枚なので今の分け方で足りるとし、二つに当たるページは本文の大半で決めています。</li><li>この分け方は、いくつもある分け方の一つです。決まりを分けたり、ページを管理したりするための一つのフィルターとして使います。</li></ul></div>
+
+</div></details><details class="sec" id="このページについて"><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+<div><p>種類は、Claude が一枚ずつ本文を読んで当て、HTML の印に書きました。印の値は、公開の前の検査が決まりの一覧と照らします。</p></div>
 </div></details>
             </article>
             <footer class="reader-footer">

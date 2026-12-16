@@ -6,7 +6,7 @@
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
   - このサイトのページの種類（2026-12-14。公開ページの種類と関係を平面図と表で示し、本・事例報告・IT の三つのたとえを畳みに置く。2026-12-15 に「サイトのアーキテクチャ」から置き直した）
-  - 工事中は noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 工事中は noindex（llms.txt・llms-full.txt では工事中の節に並ぶ）。外すときは、sitemap.xml に入れ、llms の検索に出す節へ移す
 -->
 <!--
   ============================================================================
@@ -37,9 +37,9 @@
     <title>このサイトのページの種類 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-architecture.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の役（README・目次・やり方・標準ライブラリ・自作ライブラリ・外部ライブラリ・アダプタ・テストコード・アプリ・記録）と、C4・UML・DITA で描いた構造を示す。">
+    <meta name="description" content="このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の種類（ナレッジタイプ）と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内する。">
     <meta property="og:title" content="このサイトのページの種類">
-    <meta property="og:description" content="このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の役（README・目次・やり方・標準ライブラリ・自作ライブラリ・外部ライブラリ・アダプタ・テストコード・アプリ・記録）と、C4・UML・DITA で描いた構造を示す。">
+    <meta property="og:description" content="このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の種類（ナレッジタイプ）と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内する。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/site-architecture.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
@@ -61,7 +61,7 @@
         {
           "@type": "Article",
           "headline": "このサイトのページの種類",
-          "description": "このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の役（README・目次・やり方・標準ライブラリ・自作ライブラリ・外部ライブラリ・アダプタ・テストコード・アプリ・記録）と、C4・UML・DITA で描いた構造を示す。",
+          "description": "このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の種類（ナレッジタイプ）と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内する。",
           "keywords": "ページの種類, 役, ライブラリ, C4 モデル, UML, DITA, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
@@ -70,7 +70,7 @@
           "dateModified": "<!--UPDATED-->",
                     "about": [{"@type": "Thing", "name": "このサイトのページの種類"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
-          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "サイトの作り手。見方を立て、採否を判定する"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
         }
       ]
@@ -85,7 +85,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「このサイトのページの種類」です。このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の役（README・目次・やり方・標準ライブラリ・自作ライブラリ・外部ライブラリ・アダプタ・テストコード・アプリ・記録）と、C4・UML・DITA で描いた構造を示す。文責は Claude。</p>
+        <p>これは「このサイトのページの種類」です。このサイトを、LLM エージェントに入れて使うソフトウェアとして見たときの作り。ページの十の種類（ナレッジタイプ）と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内する。文責は Claude。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
