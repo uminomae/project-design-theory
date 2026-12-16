@@ -112,7 +112,7 @@ def page_fields(fm_text: str, src: Path, out: Path) -> dict:
         "TITLE": str(page["title"]),
         "SLUG": out.stem,
         "DESCRIPTION": str(page["description"]),
-        # 役の印（DESIGN-page-kinds.md §2・§2b）。値は正本の page: の role
+        # 役の印（DESIGN-page-kinds.md §4・§5）。値は正本の page: の role
         "FACET_ROLE": str(page["role"]),
         "HEAD_EXTRA": '<meta name="robots" content="noindex">' if noindex else "",
         "H1": str(page["h1"]),

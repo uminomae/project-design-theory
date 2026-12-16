@@ -9,7 +9,7 @@
 - 道具（form tool）は種類 topic。やり方の紹介（subject pjdhiro-method）は種類 concept。
 - JSON-LD の、そのページを指す型が、種類と合う。
 - 役の印 <meta name="pd-facet-role">（ソフトウェアのたとえの種類）が一つあり、値が決まりの中にある
-  （値の定義と判断の仕方は pd/knowledge/research/site-about/DESIGN-page-kinds.md の §2・§2b。2026-12-16）。
+  （値の定義と判断の仕方は pd/knowledge/research/site-about/DESIGN-page-kinds.md の §4・§5。2026-12-16）。
   pd・cs・as・ks の全部で止める。値を決めていないページ（ROLE_PENDING）だけは、知らせるだけ。
 
 対象は .github/workflows/pages.yml が本体として写す HTML（index・404・reader・translations・redirects/reader・src・content）。
@@ -28,7 +28,7 @@ ATTRS = {
     "subject": {"pjdhiro-method", "this-site"},
     "form": {"tool"},
 }
-# 役の値（DESIGN-page-kinds.md §2。outside は種類の外：転送・404・しまったもの・開発用の見本）
+# 役の値（DESIGN-page-kinds.md §4。outside は種類の外：転送・404・しまったもの・開発用の見本）
 ROLES = {"readme", "map", "proc", "std-lib", "own-lib", "ext-lib", "adapter", "test", "app", "log", "other", "outside"}
 # 役の印を見る束（pd のほかに。pages.yml はディレクトリごと出す）
 ROLE_WARN_ROOTS = ("cs", "as", "ks")
@@ -156,7 +156,7 @@ def main():
         print(f"知らせ：値を決めていないページの役の印（pd-facet-role）が無い {len(warns)} 件（ROLE_PENDING。止めない）")
     if errs:
         print("\n".join(errs))
-        print(f"ERROR: ページの種類の印の食い違い {len(errs)} 件（決まりは pd/knowledge/research/site-about/CLASSIFY-html.md の §4、役の印は DESIGN-page-kinds.md の §2・§2b）")
+        print(f"ERROR: ページの種類の印の食い違い {len(errs)} 件（決まりは pd/knowledge/research/site-about/CLASSIFY-html.md の §4、役の印は DESIGN-page-kinds.md の §4・§5）")
         sys.exit(1)
     print(f"OK：{len(files())} ファイル")
 

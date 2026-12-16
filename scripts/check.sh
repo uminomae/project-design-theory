@@ -83,7 +83,7 @@ run "llms：工事中（noindex）のページの節" node scripts/llms-drafts.m
 # sitemap（pd・cs・ks・as）が公開する全ページを持つか（noindex のページも前準備として入れる）。新しいページの漏れ・
 # もう無いページ・最終更新の日付とのずれ・入れるか外すかの決まっていない公開の html を止める（pjdhiro 2026-12-10）。
 run "sitemap：公開する全ページ" node scripts/build-sitemaps.mjs --check
-run "pd：公開の HTML の種類の印と JSON-LD の型（CLASSIFY-html.md §4）と役の印（DESIGN-page-kinds.md §2）" python3 -I scripts/check-page-kinds.py
+run "pd：公開の HTML の種類の印と JSON-LD の型（CLASSIFY-html.md §4）と役の印（DESIGN-page-kinds.md §4）" python3 -I scripts/check-page-kinds.py
 run "pd：用語集が今の概念ページと合う（build-glossary.py）" python3 -I pd/scripts/build-glossary.py --check
 # 今までの repo の名前は 2026-12-16 に 0 になったので、止める（--strict names・規約の見直しの手順 5）。表の横送りは知らせるだけ。
 run "公開のページと記録（作業の節と、今までの repo の名前と、Issue・探索の記録を読者に指すものと、読み物の印と noindex の食い違いは止める。表の横送りは知らせるだけ）" node scripts/check-public-notices.mjs --strict sections,names,workrefs,stage
