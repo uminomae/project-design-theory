@@ -2,19 +2,21 @@
 
 ## 0. この文書について
 
-作成：Claude。pjdhiro との対話で決めた見方と、決まりの案を残す。「決めた」は pjdhiro が決めたもの、「案」は Claude が出して残すとしたもの、「仮」は Claude の読み。判定は pjdhiro。repo 全体の回り方は `SYSTEM-core.md`、ページの今の振り分けは `CLASSIFY-html.md`。
+作成：Claude。pjdhiro との対話で決めた見方と、決まりの案を残す。「決めた」は pjdhiro が決めたもの、「案」は Claude が出して残すとしたもの、「仮」は Claude の読み。判定は pjdhiro。
 
-正本と、食い違ったときの向き（決めた・2026-12-16）：
-- ページごとの分類の正本は、公開の HTML の印（§10）。分類はそこにだけ書く。
-- 2026-12-16 未明に入れた種類の印 `pd-page-kind`（DITA の型）と属性の印（relation・subject・form）、その決まり（規約 `docs/rules/structure.md`・`CLASSIFY-html.md` §4）は叩き台。2026-12-16 午後の作業（この文書の §3・§6・§8、役の印 `pd-facet-role`）で直す。食い違ったら、午後の作業の側を取り、印と決まりの方を直す。
+拠り所（決めた・2026-12-16 夕）：
+- ページの分類の決まりは、2026-12-16 に決めて全ページに入れた役の印 `pd-facet-role`（§4・§5・§10）だけ。
+- UML・C4・DITA の決まりは、この文書の §2・§3・§6・§8・§9 に、2026-12-16 の対話で一つずつ確かめて決めたものだけ。印にはまだしていない。
+- 12-15 夜〜12-16 未明に置いた種類の印 `pd-page-kind`・属性の印（relation・subject・form）・その決まり（DITA への当て方・分類の表・システムの読み）は破棄した。やり方の紹介の目印（`pd-page-subject` の pjdhiro-method。12-13 から）は、畳みを置く機能が使うので残す。
 
 | 決めごと | 正本 |
 |---|---|
-| ページごとの分類 | 公開の HTML の印 |
+| ページごとの分類 | 公開の HTML の役の印 |
 | 役の値・判断の仕方・種類ごとの決まり | この文書の §4・§5・§6 |
 | 役の印の付け方 | `PLAN-facet-management.md` |
-| DITA の型 | この文書の §6（印 `pd-page-kind` の値は、ここに合わせて直す） |
-| UML の分類 | この文書の §8.2（印 `pd-page-relation` の値は、ここに合わせて直す） |
+| DITA の型 | この文書の §6（印はまだ無い） |
+| UML の分類 | この文書の §8（印はまだ無い） |
+| C4 の段 | この文書の §3・§9（印は足さない。component は役の印、container は置き場から読む） |
 | 印の値を確かめる | `scripts/check-page-kinds.py`。役の値の一覧は、この文書の §4 の表と同じかを検査が見る |
 
 組み直した（2026-12-16）：外の標準（DITA・UML・C4）でシステムを描く章を足し、C4 の段の順に並べ直した。前の節の番号は、§1→§1、§4→§1.1、§8→§2.1、§2→§4、§3→§4.1、§2b→§5、§5→§6、§6→§7.1、§6b→§7.2、§6c→§7.3、§7→§11。
@@ -39,7 +41,7 @@
 
 ### 2.1 外の標準の使い方（決めた）
 
-外の標準は、種類の名前と決まりを付けるときの語彙として引く。目的のシステムに合うかを先に審査しない。そのまま当て、収まらない所を、基準か対象のどちらを直すかの材料として拾う。調べは `SURVEY-knowledge-types.md`（知識の型）・`SURVEY-software-design-standards.md`（ソフトウェア設計）・`SURVEY-page-kinds.md`・`MATCH-dita.md`。
+外の標準は、種類の名前と決まりを付けるときの語彙として引く。目的のシステムに合うかを先に審査しない。そのまま当て、収まらない所を、基準か対象のどちらを直すかの材料として拾う。調べは `SURVEY-knowledge-types.md`（知識の型）・`SURVEY-software-design-standards.md`（ソフトウェア設計）。
 
 ### 2.2 受け持ち（決めた・2026-12-16）
 
@@ -297,7 +299,7 @@ container は、システムが働くために、どこかで動いているか�
 
 手順を問いの見出しの読み物で書いたページも、general task で受ける。手順の段は、番号の付いた steps でなく steps-informal と節に置く（心の現状分析手法で決めた）。DITA の型は、役（§4）と別の物差しで、役ごとに一つの型を当てはしない。
 
-7 枚の組み立ては、pjdhiro が見本帳で「合う」とした（2026-12-16）。種類の印 `pd-page-kind` の値（map・concept・term・reference・topic ほか）は、規約 `docs/rules/structure.md` が決める。
+7 枚の組み立ては、pjdhiro が見本帳で「合う」とした（2026-12-16）。DITA の型は、まだページの印にしていない。
 
 🚧 工事中：残りの種類の型とタグ。
 
@@ -409,12 +411,11 @@ UML は、このシステムの仕組みと使われ方を描く。ページの�
 | 印 | 軸 | 入れた日 | 状態 | 付いた数 | 値の正本 | ページごとの値を書く所 | 検査 |
 |---|---|---|---|---|---|---|---|
 | `pd-facet-role` | 役＝C4 の component（§4） | 12-16 昼 | **決めた・守る**。足すときは壊さない | 259（全部） | この文書の §4 の表 | 雛形 `*/scripts/*-template.html` があれば雛形、無ければ HTML | 値と全ページの有無。値の一覧はこの文書 §4 と照らす |
-| `pd-page-kind` | DITA の型（§6） | 12-16 未明 | 叩き台。§6 に合わせて直す | 218（pd） | 規約 `docs/rules/structure.md` | 同じ | 値・JSON-LD の型との合い |
-| `pd-page-relation` | UML の Abstraction（§8.2） | 12-16 未明 | 叩き台。§8.2 に合わせて直す | 52（pd） | `CLASSIFY-html.md` §4 | 同じ | 値・訳の lang |
-| `pd-page-subject` | 何を扱うか（やり方の紹介・このサイト） | 12-16 未明 | 叩き台。物差しに当てていない | 23（pd） | `CLASSIFY-html.md` §4 | 同じ。`<body data-page-subject>` と対 | 値・body との対 |
-| `pd-page-form` | 形（道具） | 12-16 未明 | 叩き台。物差しに当てていない | 1（pd） | `CLASSIFY-html.md` §4 | 同じ | 種類 topic との対 |
+| `pd-page-subject`（値 pjdhiro-method だけ） | やり方の紹介の目印 | 12-13 | 残す。畳み「LLM への申し送り事項」を置く機能が使う | 23（pd） | 規約 `docs/rules/structure.md` の「やり方の紹介のページ」 | 雛形。`<body data-page-subject>` と対 | body との対 |
 | `pd-facet-authorship` | 文責 | まだ | 計画だけ | 0 | `PLAN-facet-rollout.md` | ― | ― |
-| JSON-LD の `@type` | 検索の型 | 12-15 | 種類の印から出す | 197 | 種類の印 | 同じ | 種類との合い |
+| JSON-LD の `@type` | 検索の型 | ― | 印ではない。決まりは `docs/seo-pages.md` | 197 | `docs/seo-pages.md` | 雛形 | ― |
+
+破棄した印（2026-12-16 夕）：`pd-page-kind`（DITA の型の叩き台）・`pd-page-relation`・`pd-page-subject` の this-site・`pd-page-form`。公開の HTML と雛形から外した。
 
 - 雛形から作るページは、HTML だけを直すと作り直しで消える。印を足す・直すときは雛形を直して作り直す。
 - UML の分類のうち印の無いもの（Manifestation・Usage・Dependency の行き先・Package・UseCase）と、C4 の container（置き場から分かる）は、ファイルから読み、印にしない。
@@ -425,8 +426,7 @@ UML は、このシステムの仕組みと使われ方を描く。ページの�
 - 種類のテストコードと記録は、仮（Claude の仕分け）のまま。
 - アダプタとアプリの決まりの行は、仮（Claude の案）のまま。
 - 文責の印の値（`PLAN-apply-kind-rules.md` §1）。
-- ページの印の章（§10）は、Claude の案のまま。
-- 叩き台の印を、午後の作業に合わせて直す作業（§0。直す向きは決めた）。印 `pd-page-kind` を §6 の決めた型に直す 4 枚：心の現状分析手法（§6 は task、印は concept）・スクリーナー（task／topic）・このサイトについて（map／concept）・パースの訳（reference／topic）。§8.2 の Abstraction と印 `pd-page-relation` も、派生の範囲が違う。直すには、残りの種類の DITA の型を組み、規約 structure.md・雛形・JSON-LD の型・検査を合わせて直す。
+- DITA の型（§6）と UML の分類（§8）を、ページの印にするか。するなら、どの印にどの値を書くか（役の印は変えない）。
 - 🚧 の三つ：component の図の矢（§3.4）、残りの種類の DITA の型（§6）、Activity（§8.3）。
 - 脆弱性から、全体を知る の三つへの分け方（`ANALYSIS-own-library.md` §4）は決めたが、分ける作業はまだ。
 

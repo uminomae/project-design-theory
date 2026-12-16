@@ -3,7 +3,7 @@
 
 概念ページ（種類の印が term の日本語のページ）を、概念ページの台帳（concept-pages.json）の順に並べ、
 語の名（JSON-LD の DefinedTerm）と、ページの「一旦の定義」の一文目までを置く。一旦の定義の無いページは「🚧 工事中」。
-DITA の glossgroup（定義の集まり）と、schema.org の DefinedTermSet の行き先に当たる（2026-12-16・site-about/MATCH-dita.md）。
+schema.org の DefinedTermSet の行き先に当たる（2026-12-16）。
 生成物の reader/*.html から読むので、build-reader-lp.py が概念ページを作ったあとに回す（build-reader-lp.py の main が回す）。
 --check：正本が今の概念ページと合っているかだけを見る（check.sh）。
 """
@@ -55,7 +55,8 @@ def render() -> str:
             continue
         html = ROOT.parent / p["html"]
         s = html.read_text(encoding="utf-8")
-        if 'pd-page-kind" content="term"' not in s or not re.search(r'<html[^>]*\blang="ja"', s):
+        # 概念ページ：JSON-LD の mainEntity が DefinedTerm
+        if not re.search(r'"mainEntity"\s*:\s*\{\s*"@type"\s*:\s*"DefinedTerm"', s) or not re.search(r'<html[^>]*\blang="ja"', s):
             continue
         name = (term_name(s) or "").strip()
         if not name:

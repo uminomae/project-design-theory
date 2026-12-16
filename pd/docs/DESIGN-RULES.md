@@ -411,7 +411,7 @@ HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の
 | 転回点 | `.reader-turn` | `reader-flow.css` | §13。部と部のあいだに一つずつ |
 | 図の拡大 | `figure[data-zoom]` ＞ `.fig-zoom`・`dialog.fig-zoom-modal` | `reader-flow.css`・`reader-peek.js` の 3 | 画像の図も、リンクを持つ図をページに直に置いた SVG も同じボタンとモーダルで開く（2026-12-12） |
 | まとめのカード | `.sm-deck` ＞ `section.sm-slide.glow-card` | `summary-slides.css` | まとめのページ（`summary_markup.py`）。カードの中は `reader-lead`・`reader-lead__question`・`reader-lead__list`・`reader-linkcard` を使い、縦に並べる。スライドで一枚ずつ見せる切り替えは置かない（ページを送るのと変わらない）。図の説明は図の下の畳み「図の解説」に置く。並べ方だけを持ち、色・字・枠を足さない（2026-12-12） |
-| 並びの案内（棚へ戻る・前へ・次へ） | `nav.reader-trail` ＞ `p.reader-trail__row`（`.reader-trail__label`・`a.reader-trail__up`・`a.reader-trail__prev`・`a.reader-trail__next`） | `reader.css` | 棚（`READER-shelf-*.md`）の箇条に載るページの、本文の後・footer の前に、build（`build-reader-lp.py` の `mark_trail`）が棚ごとに一行置く。DITA の map が作る parent・previous・next のリンクに当たる（2026-12-16・`pd/knowledge/research/site-about/MATCH-dita.md`）。並びの順は棚の箇条の順。正本 MD と雛形に手で書かない。中身でないので、変わっても最終更新の日付を進めない |
+| 並びの案内（棚へ戻る・前へ・次へ） | `nav.reader-trail` ＞ `p.reader-trail__row`（`.reader-trail__label`・`a.reader-trail__up`・`a.reader-trail__prev`・`a.reader-trail__next`） | `reader.css` | 棚（`READER-shelf-*.md`）の箇条に載るページの、本文の後・footer の前に、build（`build-reader-lp.py` の `mark_trail`）が棚ごとに一行置く。DITA の map が作る parent・previous・next のリンクに当たる（2026-12-16）。並びの順は棚の箇条の順。正本 MD と雛形に手で書かない。中身でないので、変わっても最終更新の日付を進めない |
 
 ページの埋め込みに残っているもの（2026-12-04 に見た）：
 

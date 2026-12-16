@@ -1039,7 +1039,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 用語集：概念ページの語と一旦の定義の並び（2026-12-16・site-about/MATCH-dita.md）。
+        # 用語集：概念ページの語と一旦の定義の並び（2026-12-16）。
         # 正本は scripts/build-glossary.py が概念ページの生成物から作る。main が、ほかのページの後で作り直してから組む
         ROOT / "knowledge/research/concept-pages/READER-glossary.md",
         ROOT / "scripts/reader-glossary-template.html",
@@ -2278,7 +2278,7 @@ HANDOVER_TEXT = {
 }
 
 
-# 並びの案内（2026-12-16・pd/knowledge/research/site-about/MATCH-dita.md）。
+# 並びの案内（2026-12-16）。
 # 棚（READER-shelf-*.md）の箇条に載るページに、その棚へ戻るリンクと、同じ棚の前後のページへのリンクを置く。
 # DITA の map の入れ子から生まれる parent・previous・next のリンクに当たる。棚の箇条の順が並びの順。
 # 棚の箇条の行の頭のリンク（「- [題](x.html)」）だけを数え、文の中のリンクは数えない。置き場は本文（article）の後・footer の前
