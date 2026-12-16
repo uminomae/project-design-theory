@@ -9,14 +9,17 @@
 
 対象は .github/workflows/pages.yml が本体として写す HTML（index・404・reader・translations・redirects/reader・src・content）。
 pages.yml が出さない開発用の見本（src/ の HTML）としまったページ（reader/archive/）は除く。
+見るのは git が追うファイル（と、まだ add していない新しいファイル）だけ。.gitignore で外した原典の写し
+（cs/knowledge/raw/ の Shift_JIS の HTML など）は公開されないので見ない（2026-12-17）。
 """
 import glob
 import os
 import re
+import subprocess
 import sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pd")
-# 役の値（DESIGN-page-kinds.md §4。outside は種類の外：転送・404・しまったもの・開発用の見本）
+# ナレッジタイプの値（DESIGN-page-kinds.md §4。outside は種類の外：転送・404・しまったもの・開発用の見本）
 ROLES = {"readme", "map", "proc", "std-lib", "own-lib", "ext-lib", "adapter", "test", "app", "log", "other", "outside"}
 # ナレッジタイプの印を見る束（pd のほかに。pages.yml はディレクトリごと出す）
 ROLE_OTHER_ROOTS = ("cs", "as", "ks")
@@ -24,13 +27,33 @@ ROLE_OTHER_ROOTS = ("cs", "as", "ks")
 ROLE_PENDING = set()
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
+
+def tracked():
+    """git が追う HTML と、まだ add していない新しい HTML（無視されたものは入れない）。REPO からの相対の道。"""
+    r = subprocess.run(
+        ["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", "*.html"],
+        cwd=REPO, capture_output=True, check=True,
+    )
+    return {f for f in r.stdout.decode("utf-8").split("\0") if f and os.path.exists(os.path.join(REPO, f))}
+
+
+TRACKED = None
+
+
+def is_tracked(rel):
+    global TRACKED
+    if TRACKED is None:
+        TRACKED = tracked()
+    return os.path.normpath(rel) in TRACKED
+
+
 def files():
     os.chdir(ROOT)
     out = ["index.html", "404.html"]
     for pat in ("reader/**/*.html", "translations/*.html", "redirects/reader/*.html", "src/**/*.html", "content/**/*.html"):
         out += sorted(glob.glob(pat, recursive=True))
     hidden = ("reader/archive/", "src/backgrounds/", "src/shaders/diag.html")
-    return [f for f in out if not f.startswith(hidden)]
+    return [f for f in out if not f.startswith(hidden) and is_tracked(os.path.join("pd", f))]
 
 
 def roles(s):
@@ -50,7 +73,7 @@ def other_files():
     for d in ROLE_OTHER_ROOTS:
         for f in sorted(glob.glob(os.path.join(REPO, d, "**", "*.html"), recursive=True)):
             rel = os.path.relpath(f, REPO)
-            if "/node_modules/" in rel or "/scripts/" in rel:
+            if "/node_modules/" in rel or "/scripts/" in rel or not is_tracked(rel):
                 continue
             out.append(rel)
     return out
@@ -78,7 +101,7 @@ def main():
     errs = []
     dv = design_roles()
     if dv != ROLES:
-        errs.append(f"役の値の一覧が、設計図書 §4 の表と食い違う（設計図書だけ：{sorted(dv - ROLES)}・検査だけ：{sorted(ROLES - dv)}）")
+        errs.append(f"ナレッジタイプの値の一覧が、設計図書 §4 の表と食い違う（設計図書だけ：{sorted(dv - ROLES)}・検査だけ：{sorted(ROLES - dv)}）")
     warns = []
     for f in other_files():
         e = role_err(f, open(os.path.join(REPO, f), encoding="utf-8").read())

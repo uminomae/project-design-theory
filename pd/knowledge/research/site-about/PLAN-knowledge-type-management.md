@@ -1,12 +1,12 @@
 # 分類の印と、その文書の管理（2026-12-16）
 
-種類（役）の分類と判断の仕方ができた（`DESIGN-page-kinds.md` §4・§5）。この分類は、repo の公開の HTML の全部（pd・cs・ks・as）に当てる。ほかの軸の分類（文責・UML の見立てなど）も、あとから増えうる。
+ナレッジタイプの分類と判断の仕方ができた（`DESIGN-page-kinds.md` §4・§5）。この分類は、repo の公開の HTML の全部（pd・cs・ks・as）に当てる。ほかの軸の分類（文責・UML の見立てなど）も、あとから増えうる。
 
 決めた（pjdhiro・2026-12-16）：複雑にしない。ページごとの分類は HTML の印の一か所だけに書き、別の一元管理の表は持たない。二か所をそろえる決まりは作らない。
 
 ## 1. HTML への埋め込み（案）
 
-- 一つの軸に一つの印：`<meta name="pd-knowledge-（軸の名）" content="（値のコード）">`。役は `pd-knowledge-type`。置き場は `<head>` の viewport の次（2026-12-16 夕に、前の印 `pd-page-kind` を破棄した）。
+- 一つの軸に一つの印：`<meta name="pd-knowledge-（軸の名）" content="（値のコード）">`。ナレッジタイプは `pd-knowledge-type`。置き場は `<head>` の viewport の次（2026-12-16 夕に、前の印 `pd-page-kind` を破棄した）。
 - 値は英字のコード（`readme`・`map`・`proc`・`std-lib`・`own-lib`・`ext-lib`・`adapter`・`test`・`app`・`log`・`other`・`outside`）。日本語の名は HTML に書かない。名を変えても、HTML は触らずに済む。
 - サブの分類と親を足すなら、別の印にする（`pd-knowledge-type-sub`・`pd-knowledge-parent`）。要るかは、印を入れるときに決める。
 - 書くのは雛形だけ。生成物に手で書かない（今の決まりと同じ）。

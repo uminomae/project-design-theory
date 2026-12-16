@@ -1,6 +1,6 @@
 # 全部の公開 HTML に、ナレッジタイプの印を付ける計画（2026-12-16・Claude の案）
 
-役の分類（`DESIGN-page-kinds.md` §4・§5）を、repo の公開の HTML の全部に、印 `<meta name="pd-knowledge-type">` として付ける。印は HTML（雛形）の一か所だけに書き、別の表は持たない（`PLAN-facet-management.md`）。
+ナレッジタイプの分類（`DESIGN-page-kinds.md` §4・§5）を、repo の公開の HTML の全部に、印 `<meta name="pd-knowledge-type">` として付ける。印は HTML（雛形）の一か所だけに書き、別の表は持たない（`PLAN-knowledge-type-management.md`）。
 
 ## 0. 対象（2026-12-16 に数えた）
 
@@ -25,7 +25,7 @@
 
 今の仕分けから写す。写しの表は作業のあいだだけの一時のもので、残さない（正本は HTML の印）。
 
-| 今の印（CLASSIFY） | 枚数 | 役の値 |
+| 今の印（CLASSIFY） | 枚数 | ナレッジタイプの値 |
 |---|---|---|
 | map | 11 | `map` |
 | site | 11 | `readme` |
@@ -35,7 +35,7 @@
 | 用語集 | 1 | `map` |
 | source-translation | 28 | `ext-lib` |
 | concept（概念ページ） | 47 | 自作の語の 5 枚は `own-lib`、ほかは `std-lib`（英語版は元と同じ） |
-| reading（読み物） | 74 | 設計図書 §7.2 の仕分けのとおり（手順書は `proc`、チェックは `test`、記録は `log` …）。§6b に無い行（英語版など）は元に合わせる |
+| reading（読み物） | 74 | 設計図書 §7.2 の仕分けのとおり（手順書は `proc`、テストコードは `test`、記録は `log` …）。§7.2 に無い行（英語版など）は元に合わせる |
 | redirect・system・公開しない | 29＋1＋8 | `outside`（Q1） |
 | 時間とは | 1 | 判断の仕方を当てる（案は `std-lib`） |
 
