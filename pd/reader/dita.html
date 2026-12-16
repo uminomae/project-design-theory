@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/dita.html を直接編集しないでください。
+  正本:   knowledge/research/dita/READER-dita.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「DITA とは」のページです。DITA（Darwin Information Typing Architecture）を定義する概念ページ（工事中）。OASIS が仕様を出している、技術文書を型を持つ topic に分けて XML で書き、map で束ねて使い回す仕組みを、DITA 1.3 の本文で照らして置く。このサイトへの当てはめは「DITA で見る：一枚の中身の型」が受け持つ。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <title>DITA とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/dita.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="DITA（Darwin Information Typing Architecture）を定義する概念ページ（工事中）。OASIS が仕様を出している、技術文書を型を持つ topic に分けて XML で書き、map で束ねて使い回す仕組みを、DITA 1.3 の本文で照らして置く。このサイトへの当てはめは「DITA で見る：一枚の中身の型」が受け持つ。">
+    <meta property="og:title" content="DITA とは">
+    <meta property="og:description" content="DITA（Darwin Information Typing Architecture）を定義する概念ページ（工事中）。OASIS が仕様を出している、技術文書を型を持つ topic に分けて XML で書き、map で束ねて使い回す仕組みを、DITA 1.3 の本文で照らして置く。このサイトへの当てはめは「DITA で見る：一枚の中身の型」が受け持つ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/dita.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="DITA とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-17">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "DITA とは",
+          "description": "DITA（Darwin Information Typing Architecture）を定義する概念ページ（工事中）。OASIS が仕様を出している、技術文書を型を持つ topic に分けて XML で書き、map で束ねて使い回す仕組みを、DITA 1.3 の本文で照らして置く。このサイトへの当てはめは「DITA で見る：一枚の中身の型」が受け持つ。",
+          "keywords": "DITA, Darwin Information Typing Architecture, OASIS, topic, 情報の型, 特殊化, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/dita.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/dita.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "DITA", "url": "https://uminomae.github.io/project-design-theory/reader/dita.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-17",
+          "dateModified": "2026-12-17",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "DITA"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「DITA とは」のページです。DITA（Darwin Information Typing Architecture）を定義する概念ページ（工事中）。OASIS が仕様を出している、技術文書を型を持つ topic に分けて XML で書き、map で束ねて使い回す仕組みを、DITA 1.3 の本文で照らして置く。このサイトへの当てはめは「DITA で見る：一枚の中身の型」が受け持つ。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-17<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/dita/READER-dita.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>DITA とは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">技術文書を、型を持つ部品に分けて書く仕組み</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="dita-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>同じ説明を、マニュアルにも、ヘルプにも、ウェブにも載せたいとき、文書を一枚ずつ書き直すと、どこかで中身がずれます。DITA は、技術文書を、型を持つ小さな部品に分けて書き、組み合わせて使い回すための仕組みです。</p>
+<p>このサイトも、一枚のページの中身がどんな形で書かれているかを見るのに、DITA の型を借りています。その当てはめは「<a href="site-dita.html">DITA で見る：一枚の中身の型</a>」にあります。ここでは、DITA という語そのものを見ます。</p>
+<p>🚧 まだ部品の多くが工事中のページです。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>DITA とは、何を決める、どんな仕組みなのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>OASIS が仕様を出している、XML で技術文書を書くための仕組みです。主題ごとにまとまった情報（topic）を、concept・reference・task などの型に分けて書き、map で束ね、使い回します。既にある型から、新しい型を派生させることもできます。</p>
+</div>
+
+<details class="acc"><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+<p>🚧 工事中</p>
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="dita-はどう言われてきたか" open><summary><h2 class="sec-h2">DITA は、どう言われてきたか</h2></summary><div class="secbody">
+
+
+<div><p>仕様（DITA 1.3）は、DITA を次のように定義します。</p><blockquote class="reader-callout">"The Darwin Information Typing Architecture (DITA) is an XML-based architecture for authoring, producing, and delivering topic-oriented, information-typed content that can be reused and single-sourced in a variety of ways."（<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/introduction-to-dita.html">§2.1</a>）</blockquote><p>主題ごとにまとまり、情報の型を持つ中身を、書き、作り、届けるための、XML による仕組みで、その中身はいろいろな形で使い回せ、一つの原稿からいくつもの出力を作れる、という定義です（日本語は Claude の訳）。</p><p>🚧 仕様の外での言われ方は工事中</p></div>
+
+</div></details><details class="sec" id="dita-という語はどこから来たか" open><summary><h2 class="sec-h2">DITA という語は、どこから来たか</h2></summary><div class="secbody">
+
+
+<div><p>DITA は Darwin Information Typing Architecture の略です（<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/introduction-to-dita.html">§2.1</a>）。仕様は標準化の団体 OASIS が出していて、このページが読んだのは DITA 1.3（errata02）です。</p><p>🚧 名の由来と、1.3 より前の版の来歴は工事中</p></div>
+
+</div></details><details class="sec" id="なぜdita-という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、DITA という語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<div><p>仕様は、DITA を、情報の型分け・意味を表す印・部品に分けること・使い回し・やり取りといった求めに応えるよう設計した、と書きます（<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/basic-concepts.html">§2.1.2</a>）。一つの原稿から、いくつもの形の出力を作ることも挙げています。</p><p>既にある型から、新しい文書の型と、新しい情報の分野を作れるようにも設計されています（<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/introduction-to-dita.html">§2.1</a>）。仕様の全体は、主題ごとの情報を書いて整理するための文書の型の組と、型を組み合わせる・広げる・絞るための仕組みを決めています（<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/introduction/dita-release-overview.html">§1</a>）。</p></div>
+
+</div></details><details class="sec" id="dita-の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">DITA の陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<div><p>DITA は、次の部品を想定しています。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>部品</th><th>何か</th><th>出典</th></tr><tr><td data-label="部品">topic</td><td data-label="何か">題を持つ情報の単位で、それだけで分かり、いくつもの場で使える。本文は任意。一つの主題か一つの問いに答えるくらいの短さにする</td><td data-label="出典"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/topicdefined.html">§2.2.1.1</a></td></tr><tr><td data-label="部品">情報の型（information type）</td><td data-label="何か">topic の型（concept・reference・task など）を見分け、違う種類の情報をはっきり区別する</td><td data-label="出典"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/information-typing.html">§2.2.1.4</a></td></tr><tr><td data-label="部品">map</td><td data-label="何か">topic とほかの資源を、構造のある集まりにまとめる文書。階層と topic どうしの関係を決める</td><td data-label="出典"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/definition-of-ditamaps.html">§2.2.2.1</a></td></tr><tr><td data-label="部品">特殊化（specialization）</td><td data-label="何か">既にある型から、新しい要素の型や属性を、はっきり形式に沿って派生させる仕組み。派生した型は、元の型の意味と既定の処理を受け継ぐ</td><td data-label="出典"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/specialization.html">§2.5.3</a>・<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/specialization-overview.html">§2.5.3.1</a></td></tr><tr><td data-label="部品">使い回し（conref・keys）</td><td data-label="何か">conref は中身を使い回す仕組みで、ほかの所の中身を引き込める。keys は鍵を間に挟んで参照する仕組みで、鍵は参照より前に定義しなくてよい</td><td data-label="出典"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/conref.html">§2.4.2</a>・<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/keys-core-concepts.html">§2.3.4.1</a></td></tr><tr><td data-label="部品">条件つきの処理</td><td data-label="何か">@audience（読み手）などの属性で要素に条件を付け、処理のときに、出す・出さない・印を付けるを決める。どれをするかは、条件つきの処理のプロファイルが指定する</td><td data-label="出典"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/condproc.html">§2.4.3</a>・<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/conditional-processing-attributes.html">§2.2.4.2.1</a></td></tr><tr><td data-label="部品">subject scheme</td><td data-label="何か">属性に入れてよい値と、主題の定義を決める map</td><td data-label="出典"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/subject-scheme-maps-and-usage.html">§2.2.3</a></td></tr><tr><td data-label="部品">言語（@xml:lang）</td><td data-label="何か">要素の中身の言語と、（任意で）地域を示す</td><td data-label="出典"><a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/xmllang.html">§2.4.6.1</a></td></tr></table></div></div><p>日本語は Claude の訳です。</p></div>
+
+</div></details><details class="sec" id="dita-を一旦どう定義するか" open><summary><h2 class="sec-h2">DITA を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<div><p>このページでは、DITA を、技術文書を型を持つ topic に分けて XML で書き、map で束ねて使い回すための仕組み、と一旦置きます。仕様の定義と、部品の表を短くしたものです。</p></div>
+
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="このサイトの中でdita-は何を描くか" open><summary><h2 class="sec-h2">このサイトの中で、DITA は何を描くか</h2></summary><div class="secbody">
+
+
+<div><p>このサイトは、公開の HTML の一枚を、型を持つ topic をいくつか束ねて一枚に出したもの、と見て、各ページに一つ、主の型を当てています。XML に書き換えはしません。元の型から特殊化して足した型の定義と、一枚ずつのページへの当てはめは「<a href="site-dita.html">DITA で見る：一枚の中身の型</a>」にあります。</p></div>
+
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<div><p>名・作られた目的・部品は、OASIS の DITA 1.3（errata02・part3 all-inclusive）の仕様の、表の出典の欄に挙げた節の本文を開いて照らしました（2026-12-17）。日本語は Claude の訳です。文責は Claude です。</p></div>
+
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<div><ul><li>OASIS. Darwin Information Typing Architecture (DITA) Version 1.3, Errata 02, Part 3: All-Inclusive Edition. <a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/introduction/dita-release-overview.html">§1</a>・<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/introduction-to-dita.html">§2.1</a>・<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/basic-concepts.html">§2.1.2</a>（ほかの節は部品の表の出典の欄。2026-12-17 に読んだ）</li></ul></div>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="site-architecture.html">このサイトのページの種類</a> ・
+                <a href="site-dita.html">DITA で見る：一枚の中身の型</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

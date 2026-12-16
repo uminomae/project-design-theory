@@ -1103,6 +1103,38 @@ PAGES = [
         "flow",
     ),
     (
+        # C4 モデルとは（工事中）。四つの見方の概念ページ（標準・自作ライブラリ）。このサイトへの当てはめは
+        # site-c4.html、目次は site-architecture.html（2026-12-17）
+        ROOT / "knowledge/research/c4-model/READER-c4-model.md",
+        ROOT / "scripts/reader-c4-model-template.html",
+        ROOT / "reader/c4-model.html",
+        "flow",
+    ),
+    (
+        # UML とは（工事中）。四つの見方の概念ページ（標準・自作ライブラリ）。このサイトへの当てはめは
+        # site-uml.html、目次は site-architecture.html（2026-12-17）
+        ROOT / "knowledge/research/uml/READER-uml.md",
+        ROOT / "scripts/reader-uml-template.html",
+        ROOT / "reader/uml.html",
+        "flow",
+    ),
+    (
+        # DITA とは（工事中）。四つの見方の概念ページ（標準・自作ライブラリ）。このサイトへの当てはめは
+        # site-dita.html、目次は site-architecture.html（2026-12-17）
+        ROOT / "knowledge/research/dita/READER-dita.md",
+        ROOT / "scripts/reader-dita-template.html",
+        ROOT / "reader/dita.html",
+        "flow",
+    ),
+    (
+        # ナレッジタイプとは（工事中）。四つの見方の概念ページ（標準・自作ライブラリ）。このサイトへの当てはめは
+        # site-knowledge-type.html、目次は site-architecture.html（2026-12-17）
+        ROOT / "knowledge/research/knowledge-type/READER-knowledge-type.md",
+        ROOT / "scripts/reader-knowledge-type-template.html",
+        ROOT / "reader/knowledge-type.html",
+        "flow",
+    ),
+    (
         # 学問の地図（docs/RELEASE-STAGES.md 3.2 の段 1・pjdhiro 2026-11-26 判断のページ「升目の絵（触れた所を塗る）」）。
         # 数と升目は docs/release-stages/kaken-map.json（scripts/release-maps.py が TSV から作る）から差し込む
         ROOT / "knowledge/research/site-evaluation/READER-kaken-map.md",
