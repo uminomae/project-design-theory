@@ -7,6 +7,7 @@ import { KNOWLEDGE_ENTRIES, MENU_ITEMS, SHADER_PATHS, TRANSLATIONS } from './con
 import { getSearchParams } from './lib/query-state.js';
 import { createHomeToc } from './ui/home-toc.js';
 import { createHeroGallery } from './ui/hero-gallery.js';
+import { runHeroIntro } from './ui/hero-intro.js';
 import { createI18n, detectLang } from './ui/i18n.js';
 import { createMenuController, renderSiteMenu } from './ui/menu.js';
 import { createModalController } from './ui/modal.js';
@@ -17,6 +18,7 @@ import { createSiteFind } from './ui/site-find.js';
 
 // 背景の読み込み中にも、スクロールに合わせてスライダーを止める。
 bindHomeScroll(createHeroGallery(document.querySelector('[data-hero-gallery]')));
+runHeroIntro();
 
 try {
     await loadRandomShader(SHADER_PATHS, import.meta.url);
