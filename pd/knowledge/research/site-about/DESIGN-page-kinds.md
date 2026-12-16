@@ -281,7 +281,7 @@ container は、システムが働くために、どこかで動いているか�
 | 起きたことを飾らずに書き、日付を持つ | 案 | 決めた |
 | あとから書き換えず、書き足す | 案 | 決めた |
 | 一般の決まりや手順に丸めない | 案 | 決めた |
-### DITA の型で書く（Claude の案・2026-12-16・型の名とタグは仮）
+### DITA の型で書く（7 枚の当て方は決めた・2026-12-16・型の名とタグは仮）
 
 種類ごとの中身の型は、DITA 1.3 の型を特殊化して組む。特殊化した型は元の型の意味を受け継ぎ、中身の決まりは元と同じか狭いので、元の型の中の場所に意味の名を付け直す形になる（DITA 1.3 Part 3 §2.5.3.1・§2.5.3.4）。名の頭に pd を付ける。一枚のページは、型を持つ topic をいくつか束ねた出力と見る。
 
@@ -294,6 +294,8 @@ container は、システムが働くために、どこかで動いているか�
 | pdSelfCheck | task（general task） | ものの見方の広さスクリーナー | 始める前に（prereq）・答える（steps と object）・読み方（result） |
 | pdTranslation | reference | パースの創造的な愛の訳 | 段ごとの原文と訳の対（@xml:lang で分ける）・脚注。本人の解釈は別の concept にして一枚に入れる |
 | pdSiteGuide | map | このサイトについて | 説明の段は concept の topic、案内の段は topichead と topicref |
+
+手順を問いの見出しの読み物で書いたページも、general task で受ける。手順の段は、番号の付いた steps でなく steps-informal と節に置く（心の現状分析手法で決めた）。DITA の型は、役（§4）と別の物差しで、役ごとに一つの型を当てはしない。
 
 7 枚の組み立ては、pjdhiro が見本帳で「合う」とした（2026-12-16）。種類の印 `pd-page-kind` の値（map・concept・term・reference・topic ほか）は、規約 `docs/rules/structure.md` が決める。
 
@@ -424,7 +426,7 @@ UML は、このシステムの仕組みと使われ方を描く。ページの�
 - アダプタとアプリの決まりの行は、仮（Claude の案）のまま。
 - 文責の印の値（`PLAN-apply-kind-rules.md` §1）。
 - ページの印の章（§10）は、Claude の案のまま。
-- 叩き台の印を、午後の作業に合わせて直す作業（§0）。§6 の DITA の型と印 `pd-page-kind` は、試しの 7 枚のうち 4 枚で食い違う：心の現状分析手法（§6 は task、印は concept）・スクリーナー（task／topic）・このサイトについて（map／concept）・パースの訳（reference／topic）。§8.2 の Abstraction と印 `pd-page-relation` も、派生の範囲が違う。直すには、残りの種類の DITA の型を組み、規約 structure.md・雛形・JSON-LD の型・検査を合わせて直す。
+- 叩き台の印を、午後の作業に合わせて直す作業（§0。直す向きは決めた）。印 `pd-page-kind` を §6 の決めた型に直す 4 枚：心の現状分析手法（§6 は task、印は concept）・スクリーナー（task／topic）・このサイトについて（map／concept）・パースの訳（reference／topic）。§8.2 の Abstraction と印 `pd-page-relation` も、派生の範囲が違う。直すには、残りの種類の DITA の型を組み、規約 structure.md・雛形・JSON-LD の型・検査を合わせて直す。
 - 🚧 の三つ：component の図の矢（§3.4）、残りの種類の DITA の型（§6）、Activity（§8.3）。
 - 脆弱性から、全体を知る の三つへの分け方（`ANALYSIS-own-library.md` §4）は決めたが、分ける作業はまだ。
 
