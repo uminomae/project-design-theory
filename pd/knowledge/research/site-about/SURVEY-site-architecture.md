@@ -30,7 +30,7 @@ PDF の頁 ＝ 印刷の頁 ＋ 42（UML 2.5.1）。
 | arc42 v9.1.3 | https://arc42.org/overview ・ https://docs.arc42.org/section-5/ ・ license CC BY-SA 4.0 | 本文照合済。12 節。§8 Crosscutting Concepts |
 | C4 notation independent / container の定義 / FAQ（静的 HTML のサーバー側アプリは一つの container・arc42 との対応） | https://c4model.com/diagrams/notation ・ /abstractions/container ・ /faq | 本文照合済 |
 | Kruchten 1995 4+1 | https://www.cs.ubc.ca/~gregor/teaching/papers/4+1view-architecture.pdf （UBC 授業ページの写し） | 本文照合済 |
-| OASIS DITA 1.3 Part 3 Errata 02 | https://docs.oasis-open.org/dita/dita/v1.3/dita-v1.3-part3-all-inclusive.html | 本文照合済。topic §2.2.1.1・concept §3.10.1.1・task §3.10.2.1・reference §3.10.3.1・glossentry §3.10.5.1.1・map §2.2.2.1 |
+| OASIS DITA 1.3 Part 3 Errata 02 | https://docs.oasis-open.org/dita/dita/v1.3/dita-v1.3-part3-all-inclusive.html | 本文照合済。topic §2.2.1.1・concept §3.10.1.1・task §3.10.2.1・reference §2.7.1.2（topic の節。§3.10.3.1 は要素の節で、文は「quick access to facts」。2026-12-16 に照らし直した）・glossentry §3.10.5.1.1・map §2.2.2.1 |
 | Diátaxis | https://diataxis.fr/ | 本文照合済（ライセンスは GitHub の LICENSE.rst で CC BY-SA 4.0） |
 | schema.org V30.1：WebSite・WebPage・CollectionPage・Article・TechArticle・HowTo・DefinedTerm・DefinedTermSet・LearningResource・isPartOf・hasPart・about・creativeWorkStatus | https://schema.org/<型名> | 本文照合済（LearningResource・creativeWorkStatus は pending） |
 | Google の HowTo のリッチリザルト終了 | https://developers.google.com/search/blog/2023/08/howto-faq-changes | 本文照合済 |
