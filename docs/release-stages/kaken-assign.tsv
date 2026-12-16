@@ -189,4 +189,8 @@ page	ai-kabeuchi-self-en	-	reader/ai-kabeuchi-self-en.html	英語版
 page	shelf-ai-collab	-	reader/shelf-ai-collab.html	「AI 協働のやり方」の記事を束ねるガイド（記事のカードの一覧・カテゴリで絞る）
 page	shelf-ai-collab-en	-	reader/shelf-ai-collab-en.html	英語版
 page	site-architecture	-	reader/site-architecture.html	公開ページの種類と関係の図と表（中身は呼ぶ先のページの側）
+page	site-knowledge-type	-	reader/site-knowledge-type.html	ナレッジタイプ：ページをコードの部品にたとえる（「このサイトのページの種類」の子）
+page	site-dita	-	reader/site-dita.html	DITA で見る：一枚の中身の型（「このサイトのページの種類」の子）
+page	site-uml	-	reader/site-uml.html	UML で見る：ファイルと使われ方（「このサイトのページの種類」の子）
+page	site-c4	-	reader/site-c4.html	C4 で見る：何が何に入り、どこで動くか（「このサイトのページの種類」の子）
 page	glossary	-	reader/glossary.html	概念ページの語と一旦の定義の並び（中身は呼ぶ先のページの側）

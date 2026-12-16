@@ -1075,6 +1075,34 @@ PAGES = [
         "flow",
     ),
     (
+        # ナレッジタイプ（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
+        ROOT / "knowledge/research/site-about/READER-site-knowledge-type.md",
+        ROOT / "scripts/reader-site-knowledge-type-template.html",
+        ROOT / "reader/site-knowledge-type.html",
+        "flow",
+    ),
+    (
+        # DITA で見る（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
+        ROOT / "knowledge/research/site-about/READER-site-dita.md",
+        ROOT / "scripts/reader-site-dita-template.html",
+        ROOT / "reader/site-dita.html",
+        "flow",
+    ),
+    (
+        # UML で見る（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
+        ROOT / "knowledge/research/site-about/READER-site-uml.md",
+        ROOT / "scripts/reader-site-uml-template.html",
+        ROOT / "reader/site-uml.html",
+        "flow",
+    ),
+    (
+        # C4 で見る（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
+        ROOT / "knowledge/research/site-about/READER-site-c4.md",
+        ROOT / "scripts/reader-site-c4-template.html",
+        ROOT / "reader/site-c4.html",
+        "flow",
+    ),
+    (
         # 学問の地図（docs/RELEASE-STAGES.md 3.2 の段 1・pjdhiro 2026-11-26 判断のページ「升目の絵（触れた所を塗る）」）。
         # 数と升目は docs/release-stages/kaken-map.json（scripts/release-maps.py が TSV から作る）から差し込む
         ROOT / "knowledge/research/site-evaluation/READER-kaken-map.md",
