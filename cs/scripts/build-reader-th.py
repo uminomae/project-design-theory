@@ -35,7 +35,7 @@ PAGES = {
     "research-history": "evidence/themes/TH-002-research-history/READER-research-history.md",
     "creative-drivers": "evidence/themes/TH-003-creative-drivers/READER-creative-drivers.md",
 }
-PAGE_KEYS = ["title", "description", "h1", "subtitle", "issue", "banner", "footer"]
+PAGE_KEYS = ["title", "description", "h1", "subtitle", "issue", "banner", "footer", "role"]
 
 # 信頼度バッジ: 正本 MD 内の表記をテンプレート定義のバッジ span に変換する
 # 目次挿入位置マーカー（正本 MD 側に置く）と、pandoc 変換を生き延びる placeholder
@@ -112,6 +112,8 @@ def page_fields(fm_text: str, src: Path, out: Path) -> dict:
         "TITLE": str(page["title"]),
         "SLUG": out.stem,
         "DESCRIPTION": str(page["description"]),
+        # 役の印（DESIGN-page-kinds.md §2・§2b）。値は正本の page: の role
+        "FACET_ROLE": str(page["role"]),
         "HEAD_EXTRA": '<meta name="robots" content="noindex">' if noindex else "",
         "H1": str(page["h1"]),
         "SUBTITLE": str(page["subtitle"]),

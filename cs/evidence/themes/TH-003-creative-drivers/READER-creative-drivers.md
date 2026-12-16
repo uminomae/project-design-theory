@@ -23,6 +23,7 @@ build_recipe:
     - pjdhiro の言葉は、#168 と decisions・stance に写した原文から引いた。作っていない
 # ページの題・説明・見出し（scripts/build-reader-th.py がテンプレートの PAGE_ の差し込み口に入れる）
 page:
+  role: own-lib
   title: 創造の駆動源は何？（工事中）
   description: 創造は、何に動かされて起きるのか。「創造とは」の五段階が書く形の次に、創造の駆動源を、心理・思考・感覚という人の内面の面から見る読み物です。工事中です。
   h1: 創造の駆動源は何？

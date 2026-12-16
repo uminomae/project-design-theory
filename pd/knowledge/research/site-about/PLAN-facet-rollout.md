@@ -71,9 +71,11 @@
 | 開発用 4 枚（`as/dev-components.html`・`cs/dev-components.html`・`ks/design-system.html`・`cs/clear-storage.html`） | 0 | `outside` | |
 | devlog の表紙の生成 9 枚（`ks/content/devlog/prompts/session-00N-generator.html`） | 0 | `outside` | |
 
-数：`own-lib` 8・`map` 3・`log` 2・`ext-lib` 1・`outside` 17・保留 1。
+数：`own-lib` 7・`map` 3・`log` 2・`ext-lib` 1・`outside` 18・保留 1（書き込んだあとに数え直した。案のときの 8・17 は数え違い）。
 
-迷いの大きかった三つのうち、as の入口は `own-lib`、調査の経緯は `log` に決めた（pjdhiro・2026-12-16）。意識の構造は保留。ほかの 28 枚は案のまま。
+迷いの大きかった三つのうち、as の入口は `own-lib`、調査の経緯は `log` に決めた（pjdhiro・2026-12-16）。意識の構造は保留。ほかの 28 枚は案のとおりに書き込んだ。
+
+書き込んだ（2026-12-16）：意識の構造を除く 31 枚に印を入れ、検査は cs・as・ks でも止める（値を決めていない意識の構造だけは `ROLE_PENDING` で知らせるだけ）。cs の読み物三本の値は、正本の front matter の `page:` の `role` に書き、生成で差し込む。五段階は雛形に書く。
 
 ## 5. 担い手と順
 
