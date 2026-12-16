@@ -56,9 +56,9 @@
 - 置いたら、正本の頭に `<!--文章の決まり：…writing-rules.json…-->` の印を置き、`decisions.md` のそのページの行は判定（題・公開・しっくり感）とファイルを指す一文に縮める。同じ決めを二か所に書かない。
 - `bash scripts/check.sh` が、JSON として読めるか・入れ物に id と決まりがあるか・正本の頭の印・指している文書があるかを見る（`scripts/check-writing-rules.py`）。
 
-## ページの役の印（どの公開の HTML にも）
+## ページのナレッジタイプの印（どの公開の HTML にも）
 
-公開される HTML は、どれも役の印 `<meta name="pd-facet-role">` を一つ持つ（2026-12-16）。値・判断の仕方・印の台帳は `pd/knowledge/research/site-about/DESIGN-page-kinds.md`（§4・§5・§10）、付け方は同じ所の `PLAN-facet-management.md`。雛形に書き、生成物に手で書かない（雛形の無いページだけ、ページに書く）。検査は `scripts/check-page-kinds.py`。
+公開される HTML は、どれもナレッジタイプの印 `<meta name="pd-knowledge-type">` を一つ持つ（2026-12-16）。値・判断の仕方・印の台帳は `pd/knowledge/research/site-about/DESIGN-page-kinds.md`（§4・§5・§10）、付け方は同じ所の `PLAN-facet-management.md`。雛形に書き、生成物に手で書かない（雛形の無いページだけ、ページに書く）。検査は `scripts/check-page-kinds.py`。
 
 - **公開しないもの**：開発用の見本（`pd/src/` の HTML）と、しまったページ（`pd/reader/archive/`）は `pages.yml` で出さない（2026-12-16）。
 

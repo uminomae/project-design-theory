@@ -6,9 +6,9 @@
 
 ## 1. HTML への埋め込み（案）
 
-- 一つの軸に一つの印：`<meta name="pd-facet-（軸の名）" content="（値のコード）">`。役は `pd-facet-role`。置き場は `<head>` の viewport の次（2026-12-16 夕に、前の印 `pd-page-kind` を破棄した）。
+- 一つの軸に一つの印：`<meta name="pd-knowledge-（軸の名）" content="（値のコード）">`。役は `pd-knowledge-type`。置き場は `<head>` の viewport の次（2026-12-16 夕に、前の印 `pd-page-kind` を破棄した）。
 - 値は英字のコード（`readme`・`map`・`proc`・`std-lib`・`own-lib`・`ext-lib`・`adapter`・`test`・`app`・`log`・`other`・`outside`）。日本語の名は HTML に書かない。名を変えても、HTML は触らずに済む。
-- サブの分類と親を足すなら、別の印にする（`pd-facet-role-sub`・`pd-facet-parent`）。要るかは、印を入れるときに決める。
+- サブの分類と親を足すなら、別の印にする（`pd-knowledge-type-sub`・`pd-knowledge-parent`）。要るかは、印を入れるときに決める。
 - 書くのは雛形だけ。生成物に手で書かない（今の決まりと同じ）。
 
 ## 2. 置き場
@@ -21,7 +21,7 @@
 
 ## 3. 新しいページを作るとき（案）
 
-- 検査（`scripts/check-page-kinds.py` を広げる）が、公開の HTML に役の印が一つあり、値が決まりの中にあるかを見る。印が無いページは止まる。
+- 検査（`scripts/check-page-kinds.py` を広げる）が、公開の HTML にナレッジタイプの印が一つあり、値が決まりの中にあるかを見る。印が無いページは止まる。
 - 印は、Claude が判断の仕方（設計図書 §5）の問いを全部当てて付ける。新しいページを初めて読者に出すかを pjdhiro に聞くときに、種類も一緒に聞く。
 
 ## 4. 変える とき（案）

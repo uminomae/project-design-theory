@@ -32,7 +32,7 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="pd-facet-role" content="readme">
+    <meta name="pd-knowledge-type" content="readme">
     <meta name="robots" content="noindex">
     <title>このサイトのページの種類 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-architecture.html">
@@ -97,7 +97,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-architecture.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>このサイトのページの種類 <span class="reader-version" data-reader-version="1.016" title="版。直すたびに 0.001 上がります">ver. 1.016</span></h1>
+                <h1>このサイトのページの種類 <span class="reader-version" data-reader-version="1.017" title="版。直すたびに 0.001 上がります">ver. 1.017</span></h1>
             </header>
             <article class="reader-article prose-block">
 <p class="reader-summary__title" id="overview">概要</p>
@@ -108,21 +108,23 @@
 <details class="sec" id="何のシステムとして見るか" open><summary><h2 class="sec-h2">何のシステムとして見るか</h2></summary><div class="secbody">
 
 
-<p>公開ページは、人間か LLM エージェントが読み、読んだことをもとに何かの作業をします。ページは、人間と LLM に向けて、自然言語で書いたコードと見ます。このシステムの仕様は一行だけで、LLM の仕様に従い、確率的に文章を出力します。</p>
+<p>同じページを、目的によって別のものとして読めます。このページでは、四つの見方で読み替えて描きます。見方ごとに、得意な描く対象が違います。見方どうしで、使う人や置き先がそろわないことがあります。</p>
+<p>ナレッジタイプと C4 では、次のように読みます。公開ページは、人間か LLM エージェントが読み、読んだことをもとに何かの作業をします。ページは、人間と LLM に向けて、自然言語で書いたコードと見ます。このシステムの仕様は一行だけで、LLM の仕様に従い、確率的に文章を出力します。</p>
 <p>ページはライブラリに近いものです。概念の名前で書いたやり方も、呼ぶ先の中身を読み手が持っていなければ動きません。たとえば「エフェクチュエーションをやる」と書いてあっても、エフェクチュエーションの中身を知らない読み手には実行できません。読み手の LLM に知識を入れることが、インストールに当たります。</p>
-</div></details><details class="sec" id="三つの描き方の受け持ち" open><summary><h2 class="sec-h2">三つの描き方の受け持ち</h2></summary><div class="secbody">
+</div></details><details class="sec" id="四つの見方の受け持ち" open><summary><h2 class="sec-h2">四つの見方の受け持ち</h2></summary><div class="secbody">
 
 
-<div class="tablefit cols-3"><div class="tablewrap"><table>
-<thead><tr><th>描き方</th><th>描くもの</th><th>単位</th></tr></thead>
+<div class="tablefit cols-4"><div class="tablewrap"><table>
+<thead><tr><th>見方</th><th>システムを何と読むか</th><th>描くもの</th><th>単位</th></tr></thead>
 <tbody>
-<tr><td data-label="描き方">C4 モデル</td><td data-label="描くもの">何が何に入り、どこで動くか</td><td data-label="単位">サイトと、それを作る道具の全体</td></tr>
-<tr><td data-label="描き方">UML 2.5.1</td><td data-label="描くもの">ファイルの関係・人の使われ方・ページどうしの関係</td><td data-label="単位">ページとファイル</td></tr>
-<tr><td data-label="描き方">DITA 1.3</td><td data-label="描くもの">一枚の中身の型と骨組み</td><td data-label="単位">ページ</td></tr>
+<tr><td data-label="見方">ナレッジタイプ（コードのたとえ）</td><td data-label="システムを何と読むか">プログラム。ページはライブラリ・関数・ファサード・テスト</td><td data-label="描くもの">一枚が、全体の中で何の働きをするか</td><td data-label="単位">ページ</td></tr>
+<tr><td data-label="見方">C4 モデル</td><td data-label="システムを何と読むか">LLM に入れて使うソフトウェア。LLM は動かす機械</td><td data-label="描くもの">何が何に入り、どこで動くか</td><td data-label="単位">サイトと、それを作る道具の全体</td></tr>
+<tr><td data-label="見方">UML 2.5.1</td><td data-label="システムを何と読むか">文書を作って公開するシステム。LLM も使う人</td><td data-label="描くもの">ファイルの関係・人の使われ方・ページどうしの関係</td><td data-label="単位">ページとファイル</td></tr>
+<tr><td data-label="見方">DITA 1.3</td><td data-label="システムを何と読むか">読み手に伝える技術文書の集まり</td><td data-label="描くもの">一枚の中身の型と骨組み</td><td data-label="単位">ページ</td></tr>
 </tbody>
 </table></div></div>
 
-<p>どれも外の標準を、名前と決まりを付ける語彙として借ります。厳密に合わせることは目的にせず、収まらない所は「気になっていること」に書きます。</p>
+<p>C4・UML・DITA は外の標準を、名前と決まりを付ける語彙として借ります。厳密に合わせることは目的にせず、収まらない所は「気になっていること」に書きます。</p>
 </div></details><details class="sec" id="外から見た形c4-のシステムとコンテナ" open><summary><h2 class="sec-h2">外から見た形（C4 のシステムとコンテナ）</h2></summary><div class="secbody">
 
 
@@ -161,7 +163,7 @@
 
 <p>役を分ける大事な目は、手順があるかです。手順でなければ、どれだけ知識を書いても実行できません。ライブラリのページはやり方を書かず、やり方のページから呼ばれます。一方で、すでに実行している人にとっては、していることに付く共通の名前として役に立ちます。</p>
 <p>標準ライブラリと自作ライブラリは、書き方の決まりが違います。標準の語には「これまでどう言われてきたか」があり、このサイトの読みを、その語のいくつもある実装の一つとして置きます。自作の語にはそれが無いので、どこから立てたかと、近い標準の語のどこを使い、どこが違うかを書きます。</p>
-<p>役は、各ページの HTML の頭に <code>&lt;meta name="pd-facet-role"&gt;</code> の印で書きます。英語版は元のページと同じ役です。転送・見つからないときのページなどは、役の外として <code>outside</code> を書きます。印の値は、公開の前の検査が決まりの一覧と照らします。</p>
+<p>役は、各ページの HTML の頭に <code>&lt;meta name="pd-knowledge-type"&gt;</code> の印で書きます。英語版は元のページと同じ役です。転送・見つからないときのページなどは、役の外として <code>outside</code> を書きます。印の値は、公開の前の検査が決まりの一覧と照らします。</p>
 <p>🚧 工事中：コンポーネントの図（役どうしの呼び出し。やり方がライブラリを呼ぶ、など）。</p>
 </div></details><details class="sec" id="ファイルと使われ方uml" open><summary><h2 class="sec-h2">ファイルと使われ方（UML）</h2></summary><div class="secbody">
 

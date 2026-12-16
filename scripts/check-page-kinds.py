@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""公開の HTML の役の印を確かめる（pd/knowledge/research/site-about/DESIGN-page-kinds.md の §4・§5。2026-12-16）。
+"""公開の HTML のナレッジタイプの印を確かめる（pd/knowledge/research/site-about/DESIGN-page-kinds.md の §4・§5。2026-12-16）。
 
-- 役の印 <meta name="pd-facet-role">（ソフトウェアのたとえの種類）が一つあり、値が決まりの中にある。
+- ナレッジタイプの印 <meta name="pd-knowledge-type">（ソフトウェアのたとえの種類）が一つあり、値が決まりの中にある。
   pd・cs・as・ks の全部で止める。値を決めていないページ（ROLE_PENDING）だけは、知らせるだけ。
 - 値の一覧（ROLES）は、設計図書 §4 の表の「印の値」の列と同じでなければ止める。
 - やり方の紹介の目印 <meta name="pd-page-subject" content="pjdhiro-method">（2026-12-13）を持つページは、
@@ -18,7 +18,7 @@ import sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pd")
 # 役の値（DESIGN-page-kinds.md §4。outside は種類の外：転送・404・しまったもの・開発用の見本）
 ROLES = {"readme", "map", "proc", "std-lib", "own-lib", "ext-lib", "adapter", "test", "app", "log", "other", "outside"}
-# 役の印を見る束（pd のほかに。pages.yml はディレクトリごと出す）
+# ナレッジタイプの印を見る束（pd のほかに。pages.yml はディレクトリごと出す）
 ROLE_OTHER_ROOTS = ("cs", "as", "ks")
 # 値を決めていないページ。決めたら外す（2026-12-16：意識の構造はしまい、転送ページと archive の写しを outside にした）
 ROLE_PENDING = set()
@@ -34,13 +34,13 @@ def files():
 
 
 def roles(s):
-    return re.findall(r'<meta name="pd-facet-role" content="([^"]*)">', s)
+    return re.findall(r'<meta name="pd-knowledge-type" content="([^"]*)">', s)
 
 
 def role_err(f, s):
     r = roles(s)
     if len(r) != 1 or r[0] not in ROLES:
-        return f"{f}：pd-facet-role が一つでないか、値が決まりの外（{r}）"
+        return f"{f}：pd-knowledge-type が一つでないか、値が決まりの外（{r}）"
     return None
 
 
@@ -92,10 +92,10 @@ def main():
         if '<meta name="pd-page-subject" content="pjdhiro-method">' in s and 'data-page-subject="pjdhiro-method"' not in s:
             errs.append(f"{f}：やり方の紹介の目印があるのに、<body> に data-page-subject が無い")
     if warns:
-        print(f"知らせ：値を決めていないページの役の印（pd-facet-role）が無い {len(warns)} 件（ROLE_PENDING。止めない）")
+        print(f"知らせ：値を決めていないページのナレッジタイプの印（pd-knowledge-type）が無い {len(warns)} 件（ROLE_PENDING。止めない）")
     if errs:
         print("\n".join(errs))
-        print(f"ERROR: 役の印の食い違い {len(errs)} 件（決まりは pd/knowledge/research/site-about/DESIGN-page-kinds.md の §4・§5）")
+        print(f"ERROR: ナレッジタイプの印の食い違い {len(errs)} 件（決まりは pd/knowledge/research/site-about/DESIGN-page-kinds.md の §4・§5）")
         sys.exit(1)
     print(f"OK：{len(files())} ファイル")
 

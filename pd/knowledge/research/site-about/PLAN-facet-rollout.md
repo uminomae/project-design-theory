@@ -1,6 +1,6 @@
-# 全部の公開 HTML に、役の印を付ける計画（2026-12-16・Claude の案）
+# 全部の公開 HTML に、ナレッジタイプの印を付ける計画（2026-12-16・Claude の案）
 
-役の分類（`DESIGN-page-kinds.md` §4・§5）を、repo の公開の HTML の全部に、印 `<meta name="pd-facet-role">` として付ける。印は HTML（雛形）の一か所だけに書き、別の表は持たない（`PLAN-facet-management.md`）。
+役の分類（`DESIGN-page-kinds.md` §4・§5）を、repo の公開の HTML の全部に、印 `<meta name="pd-knowledge-type">` として付ける。印は HTML（雛形）の一か所だけに書き、別の表は持たない（`PLAN-facet-management.md`）。
 
 ## 0. 対象（2026-12-16 に数えた）
 
@@ -19,7 +19,7 @@
 | Q1 種類の外のページ（転送・404・しまったもの・開発用の見本・生成の記録）に、印を付けるか | 値 `outside` を付ける。全部のページに印があることを検査で見られる |
 | Q2 英語版（*-en）の値 | 元の日本語のページと同じ値 |
 | Q3 印だけを足す commit で、読み物の版（ver.）が全部 0.001 上がる。よいか | 一度だけなので、上げる。最終更新日も動く |
-| Q4 サブの分類と親の印（`pd-facet-role-sub`・`pd-facet-parent`）も、今付けるか | 今は役の印だけ。サブと親は、要る場面が出てから |
+| Q4 サブの分類と親の印（`pd-knowledge-type-sub`・`pd-knowledge-parent`）も、今付けるか | 今はナレッジタイプの印だけ。サブと親は、要る場面が出てから |
 
 ## 2. pd に付ける（機械で写す）
 
@@ -43,7 +43,7 @@
 
 ## 3. 検査を広げる
 
-- `scripts/check-page-kinds.py` に、役の印を足す：公開の HTML の全部に `pd-facet-role` が一つあり、値が決まりの中にある。印の無いページは check.sh で止まる。
+- `scripts/check-page-kinds.py` に、ナレッジタイプの印を足す：公開の HTML の全部に `pd-knowledge-type` が一つあり、値が決まりの中にある。印の無いページは check.sh で止まる。
 - 対象に cs・as・ks を足す。
 - 新しいページは、印を付けないと入らない。Claude が判断の仕方を当てて付け、初めて出すかを聞くときに、種類も一緒に聞く。
 

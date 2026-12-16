@@ -2,11 +2,11 @@
 """pd の公開の HTML の JSON-LD を確かめる（決まりは docs/seo-pages.md の JSON-LD の行）。
 
 - JSON として読めるか。
-- ページの主の型があり、決まりの型（MAIN）の一つか。役の印が outside のページは見ない。
+- ページの主の型があり、決まりの型（MAIN）の一つか。ナレッジタイプの印が outside のページは見ない。
 - 頭の型（@graph の各項と、ブロックの頭）は決まりの一覧（ALLOWED）の中か。about などの入れ子の型は見ない。
 - 概念ページの台帳（concept-pages.json）の type が concept のページは、mainEntity に DefinedTerm を持つか。
 
-型は役の印（pd-facet-role）からは決めない。役と検索の型は別の物差し（2026-12-16）。
+型はナレッジタイプの印（pd-knowledge-type）からは決めない。役と検索の型は別の物差し（2026-12-16）。
 """
 import glob
 import json
@@ -19,7 +19,7 @@ MAIN = {"Article", "ScholarlyArticle", "CollectionPage", "AboutPage"}
 ALLOWED = MAIN | {"WebSite", "BreadcrumbList", "DefinedTerm", "DefinedTermSet",
                   "ImageObject", "ItemList", "FAQPage", "Person", "Organization"}
 LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
-ROLE = re.compile(r'<meta name="pd-facet-role" content="([^"]*)"')
+ROLE = re.compile(r'<meta name="pd-knowledge-type" content="([^"]*)"')
 
 
 def top_items(data):
