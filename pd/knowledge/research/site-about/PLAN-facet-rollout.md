@@ -55,25 +55,25 @@
 |---|---|---|---|
 | `cs/index.html`（創造とは） | 4 目次・9 自作 | `map` | 五段階の図と 30 分野の記録への入口が主。自作ライブラリの親の目次（能力とはと同じ形） |
 | `ks/index.html`（欠損駆動思考） | 4 目次・9 自作 | `map` | 同じ。調べ・devlog・跡への入口が主 |
-| `as/index.html`（意識とは） | 9 自作・4 目次 | `own-lib` | 子の読み物が無く、本文（生存と信頼の軸）がこのページにある。目次にするなら `map` |
+| `as/index.html`（意識とは） | 9 自作・4 目次 | `own-lib`（pjdhiro・決めた） | 子の読み物が無く、本文（生存と信頼の軸）がこのページにある |
 | `cs/reader/five-stages.html`・`-en` | 9 自作 | `own-lib` | 五段階の今の定義 |
 | `cs/reader/creative-drivers.html` | 9 自作・（標準） | `own-lib` | 論を集めて当てるが、問いは五段階の駆動源で、親（創造とは）に合わせた。論の解説が主なら `std-lib` |
 | `cs/reader/wave-vortex.html` | 9 自作（構造類似） | `own-lib` | 渦の直観を物理の歴史で確かめる探索のノート |
-| `cs/reader/research-history.html` | 5 記録・9 自作 | `log` | 仮説が調べられてきた道のりが主。五段階の説明が主なら `own-lib` |
+| `cs/reader/research-history.html` | 5 記録・9 自作 | `log`（pjdhiro・決めた） | 仮説が調べられてきた道のりが主 |
 | `ks/connection-stability.html` | 9 自作・（標準） | `own-lib` | 欠損駆動思考の探究の一つ。親に合わせた |
 | `ks/signal-layers.html` | 9 自作・（標準） | `own-lib` | 同じ |
 | `cs/sources.html`（原典の台帳） | 4 目次・7 外部 | `map` | 材料の論文の索引（用語集と同じく、ライブラリの索引） |
 | `cs/evidence/…/ref08_kelvin-1867_on-vortex-atoms_zapatopi.html` | 7 外部 | `ext-lib` | 原典の写し（1867）。公開に置いておくかは別に見る |
 | `ks/devlog.html` | 5 記録 | `log` | 開発の記録を見せる窓 |
-| `ks/consciousness.html`（意識の構造） | 2 アプリ・（試し） | `app` | 動かして見る試作。試しとして外すなら `outside` |
+| `ks/consciousness.html`（意識の構造） | 2 アプリ・（試し） | 保留 | ページの中身がおかしく、直す（戻す）かを先に見る（pjdhiro・2026-12-16）。どのページからもリンクが無い。値は直したあとに決める |
 | `ks/threejs/01consciousness.html` | — | `outside` | 前の試作 |
 | しまったもの 4 枚（`as/archive/…` 2・`cs/archive/dashboard.html`・`ks/archive/guides/meta-overview.html`） | 0 | `outside` | |
 | 開発用 4 枚（`as/dev-components.html`・`cs/dev-components.html`・`ks/design-system.html`・`cs/clear-storage.html`） | 0 | `outside` | |
 | devlog の表紙の生成 9 枚（`ks/content/devlog/prompts/session-00N-generator.html`） | 0 | `outside` | |
 
-数：`own-lib` 8・`map` 3・`log` 2・`ext-lib` 1・`app` 1・`outside` 17。
+数：`own-lib` 8・`map` 3・`log` 2・`ext-lib` 1・`outside` 17・保留 1。
 
-迷いの大きいもの（pjdhiro に聞く）：as の入口（`own-lib` か `map`）・調査の経緯（`log` か `own-lib`）・意識の構造（`app` か `outside`）。
+迷いの大きかった三つのうち、as の入口は `own-lib`、調査の経緯は `log` に決めた（pjdhiro・2026-12-16）。意識の構造は保留。ほかの 28 枚は案のまま。
 
 ## 5. 担い手と順
 
