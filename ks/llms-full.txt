@@ -42,9 +42,6 @@ Three.js immersive visualization that embodies the kesson-driven aesthetic:
 - Breathing space (contraction, expansion, luminescence)
 - Interactive 3D experience representing the thinking framework
 
-### Consciousness Page (consciousness.html)
-Consciousness-themed experience page with raymarching SDF entities, exploring the relationship between consciousness structure and kesson-driven thinking.
-
 ### Devlog (devlog.html)
 Development log documenting the creation process of this site (Kesson-Driven Thinking) itself — a meta-documentation of how kesson-driven thinking applies to its own site development.
 

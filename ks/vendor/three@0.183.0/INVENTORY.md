@@ -13,7 +13,7 @@
 
 - `ks/index.html`
 - `ks/devlog.html`
-- `ks/consciousness.html`
+- `ks/archive/consciousness.html`（しまった試作）
 
 （三つとも import map の `three` と `three/addons/`）
 

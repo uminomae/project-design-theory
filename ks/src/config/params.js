@@ -75,7 +75,7 @@ export const sceneParams = {
     camTargetZ: 0,
 };
 
-// --- 意識SDFパラメータ（consciousness.html専用） ---
+// --- 意識SDFパラメータ（しまった試作 archive/consciousness.html 専用。意識とはの背景「観られる者」に写した） ---
 // Dev panelから調整し、1つの実装バリエーションとして保持する。
 export const consciousnessParams = {
     // Geometry / flow defaults (from latest accepted dev-panel export)

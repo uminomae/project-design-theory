@@ -32,8 +32,8 @@ ATTRS = {
 ROLES = {"readme", "map", "proc", "std-lib", "own-lib", "ext-lib", "adapter", "test", "app", "log", "other", "outside"}
 # 役の印を見る束（pd のほかに。pages.yml はディレクトリごと出す）
 ROLE_WARN_ROOTS = ("cs", "as", "ks")
-# 値を決めていないページ（2026-12-16：意識の構造は直すかを見てから決める）。決めたら外す
-ROLE_PENDING = {"ks/consciousness.html"}
+# 値を決めていないページ。決めたら外す（2026-12-16：意識の構造はしまい、転送ページと archive の写しを outside にした）
+ROLE_PENDING = set()
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 # 種類ごとに、そのページを指す JSON-LD の型として許すもの。None は JSON-LD を持たなくてよい
 TYPES = {
