@@ -8,6 +8,9 @@
 - 翻訳（translation）は lang が ja でないか hreflang を持つ。元との関係が原典の訳（source-translation）のページは translations/ にあり、translations/ のページは原典の訳。
 - 道具（form tool）は種類 topic。やり方の紹介（subject pjdhiro-method）は種類 concept。
 - JSON-LD の、そのページを指す型が、種類と合う。
+- 役の印 <meta name="pd-facet-role">（ソフトウェアのたとえの種類）が一つあり、値が決まりの中にある
+  （値の定義と判断の仕方は pd/knowledge/research/site-about/DESIGN-page-kinds.md の §2・§2b。2026-12-16）。
+  pd は止める。cs・as・ks はまだ仕分けていないので、知らせるだけ（ROLE_WARN_ROOTS）。
 
 対象は .github/workflows/pages.yml が本体として写す HTML（index・404・reader・translations・redirects/reader・src・content）。
 pages.yml が出さない開発用の見本（src/ の HTML）としまったページ（reader/archive/）は除く。
@@ -25,6 +28,11 @@ ATTRS = {
     "subject": {"pjdhiro-method", "this-site"},
     "form": {"tool"},
 }
+# 役の値（DESIGN-page-kinds.md §2。outside は種類の外：転送・404・しまったもの・開発用の見本）
+ROLES = {"readme", "map", "proc", "std-lib", "own-lib", "ext-lib", "adapter", "test", "app", "log", "other", "outside"}
+# 役の印をまだ止めない束（2026-12-16：cs・as・ks は仕分けていない）。仕分けたら外して止める
+ROLE_WARN_ROOTS = ("cs", "as", "ks")
+REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 # 種類ごとに、そのページを指す JSON-LD の型として許すもの。None は JSON-LD を持たなくてよい
 TYPES = {
     "map": {"CollectionPage"},
@@ -66,10 +74,41 @@ def page_type(s):
     return nodes[0]
 
 
+def roles(s):
+    return re.findall(r'<meta name="pd-facet-role" content="([^"]*)">', s)
+
+
+def role_err(f, s):
+    r = roles(s)
+    if len(r) != 1 or r[0] not in ROLES:
+        return f"{f}：pd-facet-role が一つでないか、値が決まりの外（{r}）"
+    return None
+
+
+def other_files():
+    """cs・as・ks の公開の HTML（pages.yml はディレクトリごと出す）。雛形（scripts/）は除く。"""
+    out = []
+    for d in ROLE_WARN_ROOTS:
+        for f in sorted(glob.glob(os.path.join(REPO, d, "**", "*.html"), recursive=True)):
+            rel = os.path.relpath(f, REPO)
+            if "/node_modules/" in rel or "/scripts/" in rel:
+                continue
+            out.append(rel)
+    return out
+
+
 def main():
     errs = []
+    warns = []
+    for f in other_files():
+        e = role_err(f, open(os.path.join(REPO, f), encoding="utf-8").read())
+        if e:
+            warns.append(e)
     for f in files():
         s = open(f, encoding="utf-8").read()
+        e = role_err(f, s)
+        if e:
+            errs.append(e)
         kinds = re.findall(r'<meta name="pd-page-kind" content="([^"]*)">', s)
         attrs = {a: re.findall(rf'<meta name="pd-page-{a}" content="([^"]*)">', s) for a in ATTRS}
         if len(kinds) != 1 or kinds[0] not in KINDS:
@@ -111,9 +150,11 @@ def main():
             me = node.get("mainEntity")
             if not (isinstance(me, dict) and me.get("@type") == "DefinedTerm"):
                 errs.append(f"{f}：概念ページなのに、mainEntity の DefinedTerm が無い")
+    if warns:
+        print(f"知らせ：cs・as・ks の役の印（pd-facet-role）が無いか決まりの外 {len(warns)} 件（まだ仕分けていないので止めない）")
     if errs:
         print("\n".join(errs))
-        print(f"ERROR: ページの種類の印の食い違い {len(errs)} 件（決まりは pd/knowledge/research/site-about/CLASSIFY-html.md の §4）")
+        print(f"ERROR: ページの種類の印の食い違い {len(errs)} 件（決まりは pd/knowledge/research/site-about/CLASSIFY-html.md の §4、役の印は DESIGN-page-kinds.md の §2・§2b）")
         sys.exit(1)
     print(f"OK：{len(files())} ファイル")
 
