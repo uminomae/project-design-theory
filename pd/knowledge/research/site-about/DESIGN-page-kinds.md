@@ -400,18 +400,22 @@ UML は、このシステムの仕組みと使われ方を描く。ページの�
 | 読み手のブラウザ と GitHub Pages | Pages が知識ベースを配り、ブラウザでアプリが動く | — |
 | GitHub Actions と手元 | 作る・確かめる script | pages.yml ほか |
 
-## 10. ページの印（Claude の案・2026-12-16）
+## 10. ページの印の台帳（2026-12-16 夕に実物で数えた）
 
-分類は、公開の HTML の印の一か所だけに書く（`PLAN-facet-management.md`・決めた）。この章は、印ごとにどの物差しに当たるかと、決まりの置き場だけを書く。値の一覧と決まりは書き直さない。
+分類は、公開の HTML の印の一か所だけに書く（`PLAN-facet-management.md`・決めた）。この章は、今ある印の全部を、一つの表で引けるようにする台帳。数は公開の HTML（pd・cs・as・ks の 259 ファイル。開発用の 5 枚は除く）で数えた。
 
-| 印 | 当たる物差し | 決まりの置き場 |
-|---|---|---|
-| `pd-page-kind` | DITA の型（§6） | 規約 `docs/rules/structure.md`。今の値は叩き台で、§6 に合わせて直す |
-| `pd-facet-role` | C4 の component＝ページの種類（§4） | 値の定義はこの文書の §4、判断は §5、付け方は `PLAN-facet-management.md` |
-| `pd-page-relation` | UML の Abstraction（§8.2） | `CLASSIFY-html.md` §4。今の値（translation・derived・source-translation）は叩き台で、§8.2 に合わせて直す。derived は分けた章・出典も含み、§8.2 のやさしく読む・まとめより広い |
-| `pd-page-subject`・`pd-page-form` | どの物差しにもまだ当てていない | `CLASSIFY-html.md` §4 |
+| 印 | 軸 | 入れた日 | 状態 | 付いた数 | 値の正本 | ページごとの値を書く所 | 検査 |
+|---|---|---|---|---|---|---|---|
+| `pd-facet-role` | 役＝C4 の component（§4） | 12-16 昼 | **決めた・守る**。足すときは壊さない | 259（全部） | この文書の §4 の表 | 雛形 `*/scripts/*-template.html` があれば雛形、無ければ HTML | 値と全ページの有無。値の一覧はこの文書 §4 と照らす |
+| `pd-page-kind` | DITA の型（§6） | 12-16 未明 | 叩き台。§6 に合わせて直す | 218（pd） | 規約 `docs/rules/structure.md` | 同じ | 値・JSON-LD の型との合い |
+| `pd-page-relation` | UML の Abstraction（§8.2） | 12-16 未明 | 叩き台。§8.2 に合わせて直す | 52（pd） | `CLASSIFY-html.md` §4 | 同じ | 値・訳の lang |
+| `pd-page-subject` | 何を扱うか（やり方の紹介・このサイト） | 12-16 未明 | 叩き台。物差しに当てていない | 23（pd） | `CLASSIFY-html.md` §4 | 同じ。`<body data-page-subject>` と対 | 値・body との対 |
+| `pd-page-form` | 形（道具） | 12-16 未明 | 叩き台。物差しに当てていない | 1（pd） | `CLASSIFY-html.md` §4 | 同じ | 種類 topic との対 |
+| `pd-facet-authorship` | 文責 | まだ | 計画だけ | 0 | `PLAN-facet-rollout.md` | ― | ― |
+| JSON-LD の `@type` | 検索の型 | 12-15 | 種類の印から出す | 197 | 種類の印 | 同じ | 種類との合い |
 
-値は検査 `scripts/check-page-kinds.py` が見る。UML の分類のうち印の無いもの（Manifestation・Usage・Dependency の行き先・Package・UseCase）は、ファイル（正本の md の有無・名前・置き場・読み込む JavaScript・概念ページの台帳）から読み、印にしない。
+- 雛形から作るページは、HTML だけを直すと作り直しで消える。印を足す・直すときは雛形を直して作り直す。
+- UML の分類のうち印の無いもの（Manifestation・Usage・Dependency の行き先・Package・UseCase）と、C4 の container（置き場から分かる）は、ファイルから読み、印にしない。
 
 ## 11. まだ決めていないこと（2026-12-16 に見直した）
 
