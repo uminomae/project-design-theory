@@ -413,7 +413,7 @@ UML は、このシステムの仕組みと使われ方を描く。ページの�
 | `pd-facet-role` | 役＝C4 の component（§4） | 12-16 昼 | **決めた・守る**。足すときは壊さない | 259（全部） | この文書の §4 の表 | 雛形 `*/scripts/*-template.html` があれば雛形、無ければ HTML | 値と有無（pd 218・cs・as・ks 33。reader/archive・src の 8 枚は見ない）。値の一覧はこの文書 §4 と照らす |
 | `pd-page-subject`（値 pjdhiro-method だけ） | やり方の紹介の目印 | 働きは 12-13、今の名は 12-16 未明 | 残す。畳み「LLM への申し送り事項」を置く機能が使う | 12（pd。雛形も 12） | 規約 `docs/rules/structure.md` の「やり方の紹介のページ」 | 雛形。`<body data-page-subject>` と対 | body との対 |
 | `pd-facet-authorship` | 文責 | まだ | 計画だけ | 0 | `PLAN-facet-rollout.md` | ― | ― |
-| JSON-LD の `@type` | 検索の型 | ― | 印ではない。決まりは `docs/seo-pages.md` | 197 | `docs/seo-pages.md` | 雛形 | ― |
+| JSON-LD の `@type` | 検索の型 | ― | 印ではない。決まりは `docs/seo-pages.md`。役からは決めない | 197 | `docs/seo-pages.md` | 雛形 | 読めるか・頭の型が一覧の中か・概念ページの DefinedTerm（`scripts/check-jsonld.py`・pd だけ） |
 
 破棄した印（2026-12-16 夕）：`pd-page-kind`（DITA の型の叩き台）・`pd-page-relation`・`pd-page-subject` の this-site・`pd-page-form`。公開の HTML と雛形から外した。
 
