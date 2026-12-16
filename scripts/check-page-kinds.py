@@ -16,7 +16,7 @@ import re
 import sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pd")
-# 役の値（DESIGN-page-kinds.md §4。outside は種類の外：転送・404・しまったもの・開発用の見本）
+# ナレッジタイプの値（DESIGN-page-kinds.md §4。outside は種類の外：転送・404・しまったもの・開発用の見本）
 ROLES = {"readme", "map", "proc", "std-lib", "own-lib", "ext-lib", "adapter", "test", "app", "log", "other", "outside"}
 # ナレッジタイプの印を見る束（pd のほかに。pages.yml はディレクトリごと出す）
 ROLE_OTHER_ROOTS = ("cs", "as", "ks")
@@ -78,7 +78,7 @@ def main():
     errs = []
     dv = design_roles()
     if dv != ROLES:
-        errs.append(f"役の値の一覧が、設計図書 §4 の表と食い違う（設計図書だけ：{sorted(dv - ROLES)}・検査だけ：{sorted(ROLES - dv)}）")
+        errs.append(f"ナレッジタイプの値の一覧が、設計図書 §4 の表と食い違う（設計図書だけ：{sorted(dv - ROLES)}・検査だけ：{sorted(ROLES - dv)}）")
     warns = []
     for f in other_files():
         e = role_err(f, open(os.path.join(REPO, f), encoding="utf-8").read())

@@ -58,7 +58,7 @@
 
 ## ページのナレッジタイプの印（どの公開の HTML にも）
 
-公開される HTML は、どれもナレッジタイプの印 `<meta name="pd-knowledge-type">` を一つ持つ（2026-12-16）。値・判断の仕方・印の台帳は `pd/knowledge/research/site-about/DESIGN-page-kinds.md`（§4・§5・§10）、付け方は同じ所の `PLAN-facet-management.md`。雛形に書き、生成物に手で書かない（雛形の無いページだけ、ページに書く）。検査は `scripts/check-page-kinds.py`。
+公開される HTML は、どれもナレッジタイプの印 `<meta name="pd-knowledge-type">` を一つ持つ（2026-12-16）。値・判断の仕方・印の台帳は `pd/knowledge/research/site-about/DESIGN-page-kinds.md`（§4・§5・§10）、付け方は同じ所の `PLAN-knowledge-type-management.md`。雛形に書き、生成物に手で書かない（雛形の無いページだけ、ページに書く）。検査は `scripts/check-page-kinds.py`。
 
 - **公開しないもの**：開発用の見本（`pd/src/` の HTML）と、しまったページ（`pd/reader/archive/`）は `pages.yml` で出さない（2026-12-16）。
 
