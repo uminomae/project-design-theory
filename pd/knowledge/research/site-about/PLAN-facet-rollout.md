@@ -65,15 +65,15 @@
 | `cs/sources.html`（原典の台帳） | 4 目次・7 外部 | `map` | 材料の論文の索引（用語集と同じく、ライブラリの索引） |
 | `cs/evidence/…/ref08_kelvin-1867_on-vortex-atoms_zapatopi.html` | 7 外部 | `ext-lib` | 原典の写し（1867）。公開に置いておくかは別に見る |
 | `ks/devlog.html` | 5 記録 | `log` | 開発の記録を見せる窓 |
-| `ks/consciousness.html`（意識の構造） | 2 アプリ・（試し） | 保留 | ページの中身がおかしく、直す（戻す）かを先に見る（pjdhiro・2026-12-16）。どのページからもリンクが無い。値は直したあとに決める |
+| `ks/consciousness.html`（意識の構造） | 2 アプリ・（試し） | `outside` | ページの中身がおかしく、試作を `ks/archive/consciousness.html` にしまい、もとの URL は入口へ送る転送にした（pjdhiro・2026-12-16・711f86d43）。転送のページは `outside` |
 | `ks/threejs/01consciousness.html` | — | `outside` | 前の試作 |
 | しまったもの 4 枚（`as/archive/…` 2・`cs/archive/dashboard.html`・`ks/archive/guides/meta-overview.html`） | 0 | `outside` | |
 | 開発用 4 枚（`as/dev-components.html`・`cs/dev-components.html`・`ks/design-system.html`・`cs/clear-storage.html`） | 0 | `outside` | |
 | devlog の表紙の生成 9 枚（`ks/content/devlog/prompts/session-00N-generator.html`） | 0 | `outside` | |
 
-数：`own-lib` 7・`map` 3・`log` 2・`ext-lib` 1・`outside` 18・保留 1（書き込んだあとに数え直した。案のときの 8・17 は数え違い）。
+数：`own-lib` 7・`map` 3・`log` 2・`ext-lib` 1・`outside` 19（転送になった意識の構造を含む。書き込んだあとに数え直した。案のときの 8・17 は数え違い）。
 
-迷いの大きかった三つのうち、as の入口は `own-lib`、調査の経緯は `log` に決めた（pjdhiro・2026-12-16）。意識の構造は保留。ほかの 28 枚は案のとおりに書き込んだ。
+迷いの大きかった三つのうち、as の入口は `own-lib`、調査の経緯は `log` に決めた（pjdhiro・2026-12-16）。意識の構造はしまって転送にした。ほかの 28 枚は案のとおりに書き込んだ。
 
 書き込んだ（2026-12-16）：意識の構造を除く 31 枚に印を入れ、検査は cs・as・ks でも止める（値を決めていない意識の構造だけは `ROLE_PENDING` で知らせるだけ）。cs の読み物三本の値は、正本の front matter の `page:` の `role` に書き、生成で差し込む。五段階は雛形に書く。
 
