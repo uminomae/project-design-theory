@@ -67,7 +67,7 @@
 pjdhiro のやり方を一事例として紹介するページ（やり方の紹介のページ）の、ページ構造の決まり（2026-12-13）。
 
 - **どのページか**：今は Love駆動開発（`love-driven-dev.html`・`-en.html`）と、心の現状分析手法（解説 `psyche-asis.html`・`-en.html` と、まとめ `psyche-asis-summary.html`）と、AI 協働のやり方の記事（AI協働の進め方 `ai-collab.html`・`-en.html`〔2026-12-14〕・AI 壁打ちを調査に使う `ai-kabeuchi.html`・`-en.html`・AI 壁打ちで自己分析 `ai-kabeuchi-self.html`・`-en.html`〔2026-12-14〕）と、何をつくるかと、何を観るか（`psyche-effectuation.html`）。概念ページ（語を定義するページ・`concept-pages.md`）とは別の種類で、一つのページを両方に入れない。Love駆動開発を分けたページ（`ldd-*.html`）は、題材の章を外に出したもので、やり方の紹介そのものではないので入れない。
-- **目印**：雛形の `<head>` に `<meta name="pd-page-subject" content="pjdhiro-method">`、`<body>` に `data-page-subject="pjdhiro-method"` を置く（2026-12-16 に、種類から主題の属性へ移した）。雛形に書き、生成物には手で書かない。種類に入れるときは二つと、下の正本の行を足す。外すときは三つとも外す。
+- **目印**：雛形の `<head>` に `<meta name="pd-page-subject" content="pjdhiro-method">`、`<body>` に `data-page-subject="pjdhiro-method"` を置く（働きは 2026-12-13 から。今の名は 2026-12-16）。雛形に書き、生成物には手で書かない。種類に入れるときは二つと、下の正本の行を足す。外すときは三つとも外す。
 - **畳みは必ず置く**：目印のあるページは、概要のすぐ後、本文が始まる前に、閉じた畳み「LLM への申し送り事項」（英語は「Notes handed over to LLMs」。`details#llm-handover`）を一つ持つ。申し送りが無いときも畳みは置き、中に「無し」（英語は「None」）と書く。目印と正本の片方だけ・置く所が無いときは、`build-reader-lp.py` が止める。
 - **人にも見せる**：LLM への配慮は隠さず、人にも見える畳みにする。人の読む流れは、閉じた畳みで妨げない。
 - **置き場**：概要の終わりの区切り（`.reader-overview-end`）の前。区切りの無いページ（まとめのページのカード）は、最初のカード（入口の一枚）のすぐ後。

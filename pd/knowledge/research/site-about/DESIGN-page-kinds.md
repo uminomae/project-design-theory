@@ -7,7 +7,7 @@
 拠り所（決めた・2026-12-16 夕）：
 - ページの分類の決まりは、2026-12-16 に決めて全ページに入れた役の印 `pd-facet-role`（§4・§5・§10）だけ。
 - UML・C4・DITA の決まりは、この文書の §2・§3・§6・§8・§9 に、2026-12-16 の対話で一つずつ確かめて決めたものだけ。印にはまだしていない。
-- 12-15 夜〜12-16 未明に置いた種類の印 `pd-page-kind`・属性の印（relation・subject・form）・その決まり（DITA への当て方・分類の表・システムの読み）は破棄した。やり方の紹介の目印（`pd-page-subject` の pjdhiro-method。12-13 から）は、畳みを置く機能が使うので残す。
+- 12-15 夜〜12-16 未明に置いた種類の印 `pd-page-kind`・属性の印（relation・subject・form）・その決まり（DITA への当て方・分類の表・システムの読み）は破棄した。やり方の紹介の目印（`pd-page-subject` の pjdhiro-method。働きは 12-13 から、今の名は 12-16 未明から）は、畳みを置く機能が使うので残す。
 
 | 決めごと | 正本 |
 |---|---|
@@ -294,7 +294,7 @@ container は、システムが働くために、どこかで動いているか�
 | pdInquiry | concept | 起業家の漸化式と、ジュリア集合 | 問い・仮説・組み直し・仮説の一覧。部ごとに一つの topic にし、map で並べる |
 | pdPractice | task（general task） | 心の現状分析手法 | 場面（context）・五つの見方（steps-informal と節）・対処へ（postreq） |
 | pdSelfCheck | task（general task） | ものの見方の広さスクリーナー | 始める前に（prereq）・答える（steps と object）・読み方（result） |
-| pdTranslation | reference | パースの創造的な愛の訳 | 段ごとの原文と訳の対（@xml:lang で分ける）・脚注。本人の解釈は別の concept にして一枚に入れる |
+| pdTranslation | reference | パース「進化的な愛」を、日本語で読む（translations/peirce-evolutionary-love-ja） | 段ごとの原文と訳の対（@xml:lang で分ける）・脚注。本人の解釈は別の concept にして一枚に入れる |
 | pdSiteGuide | map | このサイトについて | 説明の段は concept の topic、案内の段は topichead と topicref |
 
 手順を問いの見出しの読み物で書いたページも、general task で受ける。手順の段は、番号の付いた steps でなく steps-informal と節に置く（心の現状分析手法で決めた）。DITA の型は、役（§4）と別の物差しで、役ごとに一つの型を当てはしない。
@@ -325,7 +325,7 @@ container は、システムが働くために、どこかで動いているか�
 
 ### 7.2 読み物のサブ分類（2026-12-16・Claude の案）
 
-束は、標準ライブラリ・自作ライブラリ・チェック・テスト文・手順書・それ以外（pjdhiro が出した束）に、これまでに出た分類から目次と記録を足したもの。題・章立て・手順の判定を見て振り分けた。派生（章を分けたもの・やさしく読む版）は中身の種類でなく元との関係なので、束にせず印にする。
+束は、標準ライブラリ・自作ライブラリ・チェック・テスト文・手順書・それ以外（pjdhiro が出した束）に、これまでに出た分類から目次と記録を足したもの。題・章立て・手順の判定を見て振り分けた。派生（章を分けたもの・やさしく読む版）は中身の種類でなく元との関係なので、束にしない（UML の Abstraction・§8.2）。
 
 | 束 | 数 | ページ |
 |---|---|---|
@@ -410,8 +410,8 @@ UML は、このシステムの仕組みと使われ方を描く。ページの�
 
 | 印 | 軸 | 入れた日 | 状態 | 付いた数 | 値の正本 | ページごとの値を書く所 | 検査 |
 |---|---|---|---|---|---|---|---|
-| `pd-facet-role` | 役＝C4 の component（§4） | 12-16 昼 | **決めた・守る**。足すときは壊さない | 259（全部） | この文書の §4 の表 | 雛形 `*/scripts/*-template.html` があれば雛形、無ければ HTML | 値と全ページの有無。値の一覧はこの文書 §4 と照らす |
-| `pd-page-subject`（値 pjdhiro-method だけ） | やり方の紹介の目印 | 12-13 | 残す。畳み「LLM への申し送り事項」を置く機能が使う | 23（pd） | 規約 `docs/rules/structure.md` の「やり方の紹介のページ」 | 雛形。`<body data-page-subject>` と対 | body との対 |
+| `pd-facet-role` | 役＝C4 の component（§4） | 12-16 昼 | **決めた・守る**。足すときは壊さない | 259（全部） | この文書の §4 の表 | 雛形 `*/scripts/*-template.html` があれば雛形、無ければ HTML | 値と有無（pd 218・cs・as・ks 33。reader/archive・src の 8 枚は見ない）。値の一覧はこの文書 §4 と照らす |
+| `pd-page-subject`（値 pjdhiro-method だけ） | やり方の紹介の目印 | 働きは 12-13、今の名は 12-16 未明 | 残す。畳み「LLM への申し送り事項」を置く機能が使う | 12（pd。雛形も 12） | 規約 `docs/rules/structure.md` の「やり方の紹介のページ」 | 雛形。`<body data-page-subject>` と対 | body との対 |
 | `pd-facet-authorship` | 文責 | まだ | 計画だけ | 0 | `PLAN-facet-rollout.md` | ― | ― |
 | JSON-LD の `@type` | 検索の型 | ― | 印ではない。決まりは `docs/seo-pages.md` | 197 | `docs/seo-pages.md` | 雛形 | ― |
 

@@ -5,16 +5,16 @@
 ## 0. 決まりの置き場
 
 - 規約は見直し中なので、正本（`docs/rules/structure.md`・`concept-pages.md`）にはまだ足さない。`docs/rules-rework/INBOX.md` に一行を置き、決まりの本文は設計図書 §6 を指す。見直しの作り直しのときに、台帳へ移す。
-- 種類の見立て（コードのたとえ）は、いくつもある分け方の一つ（設計図書 §4）。今の種類の印（DITA の型・`pd-page-kind`）は残し、並べて持つ。（2026-12-16 夕に変えた：昨夜〔12-15 夜〜12-16 未明〕の種類の印 `pd-page-kind` と属性 relation・subject（やり方の紹介の目印は残す）・form は破棄した。設計図書 §0）
+- 種類の見立て（コードのたとえ）は、いくつもある分け方の一つ（設計図書 §4）。ページの印は役の印だけにする。（2026-12-16 夕に変えた：昨夜〔12-15 夜〜12-16 未明〕の種類の印 `pd-page-kind` と属性 relation・subject（やり方の紹介の目印は残す）・form は破棄した。設計図書 §0）
 
 ## 1. 印を付ける（管理の印は増やせる形にする）
 
 今後も、管理のための印を増やすかもしれない（別のセッションで進めている UML の見立てなど）。役の印は、その一つ目として、増やせる形で入れる（2026-12-16・pjdhiro）。
 
-- 形（決めた）：一つの見方に一つの印。`<meta name="pd-facet-（見方の名）" content="…">`。役は `pd-facet-role`。値は readme・map・proc・std-lib・own-lib・ext-lib・adapter・test・app・log・other の十一（adapter と app は 2026-12-16 に足した）。
+- 形（決めた）：一つの見方に一つの印。`<meta name="pd-facet-（見方の名）" content="…">`。役は `pd-facet-role`。値は readme・map・proc・std-lib・own-lib・ext-lib・adapter・test・app・log・other・outside の十二（adapter・app・outside は 2026-12-16 に足した）。
 - 台帳と正本の表は持たない（pjdhiro・2026-12-16・決めた）。ページごとの分類は HTML の印（雛形）だけに書き、一覧は要るときに印から集める。詳しくは `PLAN-facet-management.md`。
 - 文責の印（決めた・2026-12-16）：問いと仮説は誰のもので、調べの文責は誰か。役の印とも、種類の分類とも別に、独立した印として扱う（全部のページに当てうる見方）。印の名の案は `pd-facet-authorship`。値の案（Claude・仮）：pjdhiro の見方を書いたもの／pjdhiro の問いや見方に Claude が調べて答えたもの／pjdhiro の依頼で Claude が作り、pjdhiro のチェックが入っていないもの（今その注記を持つ雛形は 6 枚）。進め方は、種類の作業と別に決める。
-- 今の種類の印（`pd-page-kind`）と属性（relation・subject・form）は、そのまま残す。台帳には、今の属性も見方として並べて書く（印の名は変えない）。（2026-12-16 夕に変えた：昨夜〔12-15 夜〜12-16 未明〕の種類の印 `pd-page-kind` と属性 relation・subject（やり方の紹介の目印は残す）・form は破棄した。設計図書 §0）
+- 台帳（設計図書 §10）には、残した印（役・やり方の紹介の目印）だけを書く。（2026-12-16 夕に変えた：昨夜〔12-15 夜〜12-16 未明〕の種類の印 `pd-page-kind` と属性 relation・subject（やり方の紹介の目印は残す）・form は破棄した。設計図書 §0）
 - 雛形に書き、生成物に手で書かない。
 - 検査：`scripts/check-page-kinds.py` を広げ、役の印が一つあり、値が決まりの中にあるかを見る。
 

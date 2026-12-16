@@ -7,7 +7,7 @@
 | 束 | 枚数 | 今の仕分け |
 |---|---|---|
 | pd（`check-page-kinds.py` が見る公開の HTML） | 218 | `CLASSIFY-html.tsv`（12-16 夕に破棄）に行がある（無いのは 時間とは の 1 枚） |
-| cs・as・ks | 28 | まだ仕分けていない。DITA の印（`pd-page-kind`）も無い |
+| cs・as・ks | 28 | まだ仕分けていない |
 
 - pd の雛形：読み物と概念ページは `pd/scripts/reader-*-template.html`。雛形が見当たらないのは 3 枚（thinking-definitions・gravity-love・three-and-seven）で、どこに書くかを作業の始めに確かめる。原典の訳・転送・HOME・`content/`・`src/` の印をどこに書いているかも、同じく確かめる。
 - cs・as・ks の HTML は、ページそのものが正本のものが多い。生成の道具があるかを、作業の始めに確かめる。

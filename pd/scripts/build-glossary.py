@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """用語集のページの正本（knowledge/research/concept-pages/READER-glossary.md）を、概念ページから作る。
 
-概念ページ（種類の印が term の日本語のページ）を、概念ページの台帳（concept-pages.json）の順に並べ、
+概念ページ（JSON-LD の mainEntity が DefinedTerm の日本語のページ）を、概念ページの台帳（concept-pages.json）の順に並べ、
 語の名（JSON-LD の DefinedTerm）と、ページの「一旦の定義」の一文目までを置く。一旦の定義の無いページは「🚧 工事中」。
 schema.org の DefinedTermSet の行き先に当たる（2026-12-16）。
 生成物の reader/*.html から読むので、build-reader-lp.py が概念ページを作ったあとに回す（build-reader-lp.py の main が回す）。
