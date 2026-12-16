@@ -391,6 +391,82 @@
       "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
     },
     {
+      "id": "c4-model-definition",
+      "page": "c4-model",
+      "anchor": "READER-c4-model.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "C4 モデルが何かを、一枚で見せる（今の答えと一旦の定義に合わせる）",
+      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「C4 モデルとは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページの「今の答え」と「一旦の定義」が言う、C4 モデルが何か、の一点。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと一旦の定義の言葉と、そこに出る部品の名だけ。入れてはならない語：このサイトへの当てはめの数や結果（当てはめのページが受け持つ）、原典で照らしていない説明。依る正本：pd/knowledge/research/c4-model/READER-c4-model.md の冒頭の「今の答え」と、章「C4 モデルを、一旦どう定義するか」。",
+      "inputs": [
+        "READER-c4-model.md の冒頭の「今の答え」",
+        "READER-c4-model.md の章「C4 モデルを、一旦どう定義するか」"
+      ],
+      "status": "none",
+      "image": null,
+      "alt": null,
+      "caption": null,
+      "reading": null,
+      "made_with": null,
+      "updated": null,
+      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+    },
+    {
+      "id": "uml-definition",
+      "page": "uml",
+      "anchor": "READER-uml.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "UMLが何かを、一枚で見せる（今の答えと一旦の定義に合わせる）",
+      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「UML とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページの「今の答え」と「一旦の定義」が言う、UMLが何か、の一点。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと一旦の定義の言葉と、そこに出る部品の名だけ。入れてはならない語：このサイトへの当てはめの数や結果（当てはめのページが受け持つ）、原典で照らしていない説明。依る正本：pd/knowledge/research/uml/READER-uml.md の冒頭の「今の答え」と、章「UMLを、一旦どう定義するか」。",
+      "inputs": [
+        "READER-uml.md の冒頭の「今の答え」",
+        "READER-uml.md の章「UMLを、一旦どう定義するか」"
+      ],
+      "status": "none",
+      "image": null,
+      "alt": null,
+      "caption": null,
+      "reading": null,
+      "made_with": null,
+      "updated": null,
+      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+    },
+    {
+      "id": "dita-definition",
+      "page": "dita",
+      "anchor": "READER-dita.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "DITAが何かを、一枚で見せる（今の答えと一旦の定義に合わせる）",
+      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「DITA とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページの「今の答え」と「一旦の定義」が言う、DITAが何か、の一点。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと一旦の定義の言葉と、そこに出る部品の名だけ。入れてはならない語：このサイトへの当てはめの数や結果（当てはめのページが受け持つ）、原典で照らしていない説明。依る正本：pd/knowledge/research/dita/READER-dita.md の冒頭の「今の答え」と、章「DITAを、一旦どう定義するか」。",
+      "inputs": [
+        "READER-dita.md の冒頭の「今の答え」",
+        "READER-dita.md の章「DITAを、一旦どう定義するか」"
+      ],
+      "status": "none",
+      "image": null,
+      "alt": null,
+      "caption": null,
+      "reading": null,
+      "made_with": null,
+      "updated": null,
+      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+    },
+    {
+      "id": "knowledge-type-definition",
+      "page": "knowledge-type",
+      "anchor": "READER-knowledge-type.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "ナレッジタイプが何かを、一枚で見せる（今の答えと一旦の定義に合わせる）",
+      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「ナレッジタイプとは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページの「今の答え」と「一旦の定義」が言う、ナレッジタイプが何か、の一点。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと一旦の定義の言葉と、そこに出る部品の名だけ。入れてはならない語：このサイトへの当てはめの数や結果（当てはめのページが受け持つ）、原典で照らしていない説明。依る正本：pd/knowledge/research/knowledge-type/READER-knowledge-type.md の冒頭の「今の答え」と、章「ナレッジタイプを、一旦どう定義するか」。",
+      "inputs": [
+        "READER-knowledge-type.md の冒頭の「今の答え」",
+        "READER-knowledge-type.md の章「ナレッジタイプを、一旦どう定義するか」"
+      ],
+      "status": "none",
+      "image": null,
+      "alt": null,
+      "caption": null,
+      "reading": null,
+      "made_with": null,
+      "updated": null,
+      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+    },
+    {
       "id": "information-processing-definition",
       "page": "information-processing",
       "anchor": "READER-information-processing.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
