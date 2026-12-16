@@ -35,7 +35,7 @@
 | 用語集 | 1 | `map` |
 | source-translation | 28 | `ext-lib` |
 | concept（概念ページ） | 47 | 自作の語の 5 枚は `own-lib`、ほかは `std-lib`（英語版は元と同じ） |
-| reading（読み物） | 74 | §6b の仕分けのとおり（手順書は `proc`、チェックは `test`、記録は `log` …）。§6b に無い行（英語版など）は元に合わせる |
+| reading（読み物） | 74 | 設計図書 §7.2 の仕分けのとおり（手順書は `proc`、チェックは `test`、記録は `log` …）。§6b に無い行（英語版など）は元に合わせる |
 | redirect・system・公開しない | 29＋1＋8 | `outside`（Q1） |
 | 時間とは | 1 | 判断の仕方を当てる（案は `std-lib`） |
 

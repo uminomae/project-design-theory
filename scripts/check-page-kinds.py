@@ -19,7 +19,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pd")
 # 役の値（DESIGN-page-kinds.md §4。outside は種類の外：転送・404・しまったもの・開発用の見本）
 ROLES = {"readme", "map", "proc", "std-lib", "own-lib", "ext-lib", "adapter", "test", "app", "log", "other", "outside"}
 # 役の印を見る束（pd のほかに。pages.yml はディレクトリごと出す）
-ROLE_WARN_ROOTS = ("cs", "as", "ks")
+ROLE_OTHER_ROOTS = ("cs", "as", "ks")
 # 値を決めていないページ。決めたら外す（2026-12-16：意識の構造はしまい、転送ページと archive の写しを outside にした）
 ROLE_PENDING = set()
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -47,7 +47,7 @@ def role_err(f, s):
 def other_files():
     """cs・as・ks の公開の HTML（pages.yml はディレクトリごと出す）。雛形（scripts/）は除く。"""
     out = []
-    for d in ROLE_WARN_ROOTS:
+    for d in ROLE_OTHER_ROOTS:
         for f in sorted(glob.glob(os.path.join(REPO, d, "**", "*.html"), recursive=True)):
             rel = os.path.relpath(f, REPO)
             if "/node_modules/" in rel or "/scripts/" in rel:

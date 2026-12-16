@@ -56,7 +56,7 @@ def render() -> str:
         html = ROOT.parent / p["html"]
         s = html.read_text(encoding="utf-8")
         # 概念ページ：JSON-LD の mainEntity が DefinedTerm
-        if not re.search(r'"mainEntity"\s*:\s*\{\s*"@type"\s*:\s*"DefinedTerm"', s) or not re.search(r'<html[^>]*\blang="ja"', s):
+        if not term_name(s) or not re.search(r'<html[^>]*\blang="ja"', s):
             continue
         name = (term_name(s) or "").strip()
         if not name:
