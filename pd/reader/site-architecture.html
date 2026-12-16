@@ -97,7 +97,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-architecture.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>このサイトのページの種類 <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
+                <h1>このサイトのページの種類 <span class="reader-version" data-reader-version="1.015" title="版。直すたびに 0.001 上がります">ver. 1.015</span></h1>
             </header>
             <article class="reader-article prose-block">
 <p class="reader-summary__title" id="overview">概要</p>
@@ -116,7 +116,7 @@
 <div class="tablefit cols-3"><div class="tablewrap"><table>
 <thead><tr><th>描き方</th><th>描くもの</th><th>単位</th></tr></thead>
 <tbody>
-<tr><td data-label="描き方">C4 モデル</td><td data-label="描くもの">何が何に入り、どこで動くか</td><td data-label="単位">サイト全体</td></tr>
+<tr><td data-label="描き方">C4 モデル</td><td data-label="描くもの">何が何に入り、どこで動くか</td><td data-label="単位">サイトと、それを作る道具の全体</td></tr>
 <tr><td data-label="描き方">UML 2.5.1</td><td data-label="描くもの">ファイルの関係・人の使われ方・ページどうしの関係</td><td data-label="単位">ページとファイル</td></tr>
 <tr><td data-label="描き方">DITA 1.3</td><td data-label="描くもの">一枚の中身の型と骨組み</td><td data-label="単位">ページ</td></tr>
 </tbody>
@@ -142,7 +142,7 @@
 </div></details><details class="sec" id="ページの種類役c4-のコンポーネント" open><summary><h2 class="sec-h2">ページの種類＝役（C4 のコンポーネント）</h2></summary><div class="secbody">
 
 
-<p>知識ベースの中のページを、コードの何に当たるかで十の役に分けます。役は C4 のコンポーネントに当てます。数は、日本語の公開ページ（HOME・読み物・原典の訳）を、ページの印から数えたものです。</p>
+<p>知識ベースの中のページを、コードの何に当たるかで十の役に分けます。役は C4 のコンポーネントに当てます。数は、日本語の公開ページ（HOME・読み物・原典の訳・試作）を、ページの印から数えたものです。</p>
 <div class="tablefit ks-stack"><div class="tablewrap"><table>
 <thead><tr><th>役</th><th>コードのたとえ</th><th>数</th><th>例</th></tr></thead>
 <tbody>
@@ -152,7 +152,7 @@
 <tr><td data-label="役">標準ライブラリ</td><td data-label="コードのたとえ">名前だけで、実装は無い。誰もが使う一般の語の意味を書く</td><td data-label="数">62</td><td data-label="例"><a href="debt.html">負債とは</a></td></tr>
 <tr><td data-label="役">自作ライブラリ</td><td data-label="コードのたとえ">同じく名前だけ。このサイトが立てた語・見立て・仮説</td><td data-label="数">24</td><td data-label="例"><a href="falling.html">Falling とは</a></td></tr>
 <tr><td data-label="役">外部ライブラリ</td><td data-label="コードのたとえ">外の著者の語と論を、そのまま持ち込んだもの。原典の訳など</td><td data-label="数">30</td><td data-label="例"><a href="../translations/peirce-evolutionary-love-ja.html">パース「進化的な愛」を、日本語で読む</a></td></tr>
-<tr><td data-label="役">アダプタ</td><td data-label="コードのたとえ">外の論や一般の語を、このサイトの切り口で使えるようにつなぐ</td><td data-label="数">5</td><td data-label="例"><a href="mintzberg-schools.html">ミンツバーグの学派を、駆動源と創造の流れで見る</a></td></tr>
+<tr><td data-label="役">アダプタ</td><td data-label="コードのたとえ">外の論や一般の語を、このサイトの切り口で使えるようにつなぐ</td><td data-label="数">6</td><td data-label="例"><a href="mintzberg-schools.html">ミンツバーグの学派を、駆動源と創造の流れで見る</a></td></tr>
 <tr><td data-label="役">テストコード</td><td data-label="コードのたとえ">使う前の条件、使いながら当てる問い、取り違え</td><td data-label="数">8</td><td data-label="例"><a href="method-conditions.html">プロジェクト手法の適用条件</a></td></tr>
 <tr><td data-label="役">アプリ</td><td data-label="コードのたとえ">実行できるプログラム。入力を受けて結果を返す</td><td data-label="数">1</td><td data-label="例"><a href="stages-screener.html">ものの見方の広さスクリーナー</a></td></tr>
 <tr><td data-label="役">記録（ログ）</td><td data-label="コードのたとえ">体験・作業・読書の記録</td><td data-label="数">5</td><td data-label="例"><a href="breath-filter.html">聞こえていなかった呼吸の音</a></td></tr>
@@ -214,8 +214,8 @@
 <tr><td data-label="見本のページ"><a href="../index.html">HOME</a></td><td data-label="役">目次</td><td data-label="DITA の型">map</td><td data-label="型の中の組み立て">棚を見出しにし、定義のカードと図は概要の concept として入れる</td></tr>
 <tr><td data-label="見本のページ"><a href="debt.html">負債とは</a></td><td data-label="役">標準ライブラリ</td><td data-label="DITA の型">concept</td><td data-label="型の中の組み立て">使われ方・語の由来・一旦の定義などの節。一行の定義は用語集の型に分け、ほかのページから呼ぶ</td></tr>
 <tr><td data-label="見本のページ"><a href="julia-potential.html">起業家の漸化式と、ジュリア集合</a></td><td data-label="役">自作ライブラリ</td><td data-label="DITA の型">concept</td><td data-label="型の中の組み立て">問い・仮説・組み直し。部ごとに一つの topic にし、map で並べる</td></tr>
-<tr><td data-label="見本のページ"><a href="psyche-asis.html">心の現状分析手法</a></td><td data-label="役">やり方</td><td data-label="DITA の型">task</td><td data-label="型の中の組み立て">場面・五つの見方・対処へ。手順の段は、番号の無い手順と節に置く</td></tr>
-<tr><td data-label="見本のページ"><a href="stages-screener.html">ものの見方の広さスクリーナー</a></td><td data-label="役">アプリ</td><td data-label="DITA の型">task</td><td data-label="型の中の組み立て">始める前に・答える・読み方</td></tr>
+<tr><td data-label="見本のページ"><a href="psyche-asis.html">心の現状分析手法</a></td><td data-label="役">やり方</td><td data-label="DITA の型">task（一般の task）</td><td data-label="型の中の組み立て">場面・五つの見方・対処へ。手順の段は、一つずつの手順の要素に分けず、本文と節で書く</td></tr>
+<tr><td data-label="見本のページ"><a href="stages-screener.html">ものの見方の広さスクリーナー</a></td><td data-label="役">アプリ</td><td data-label="DITA の型">task（一般の task）</td><td data-label="型の中の組み立て">始める前に・答える・読み方</td></tr>
 <tr><td data-label="見本のページ"><a href="../translations/peirce-evolutionary-love-ja.html">パース「進化的な愛」を、日本語で読む</a></td><td data-label="役">外部ライブラリ</td><td data-label="DITA の型">reference</td><td data-label="型の中の組み立て">段ごとの原文と訳の対と脚注。訳した人の解釈は別の concept にする</td></tr>
 <tr><td data-label="見本のページ"><a href="about.html">このサイトについて</a></td><td data-label="役">README</td><td data-label="DITA の型">map</td><td data-label="型の中の組み立て">説明の段は concept、案内の段は見出しとリンク</td></tr>
 </tbody>

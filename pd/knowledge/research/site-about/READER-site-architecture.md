@@ -19,7 +19,7 @@
 <div class="tablefit cols-3"><table>
 <thead><tr><th>描き方</th><th>描くもの</th><th>単位</th></tr></thead>
 <tbody>
-<tr><td>C4 モデル</td><td>何が何に入り、どこで動くか</td><td>サイト全体</td></tr>
+<tr><td>C4 モデル</td><td>何が何に入り、どこで動くか</td><td>サイトと、それを作る道具の全体</td></tr>
 <tr><td>UML 2.5.1</td><td>ファイルの関係・人の使われ方・ページどうしの関係</td><td>ページとファイル</td></tr>
 <tr><td>DITA 1.3</td><td>一枚の中身の型と骨組み</td><td>ページ</td></tr>
 </tbody>
@@ -51,7 +51,7 @@ C4 のコンテナは、動いているコードか、置かれたデータを�
 
 <!--OPEN-->
 
-知識ベースの中のページを、コードの何に当たるかで十の役に分けます。役は C4 のコンポーネントに当てます。数は、日本語の公開ページ（HOME・読み物・原典の訳）を、ページの印から数えたものです。
+知識ベースの中のページを、コードの何に当たるかで十の役に分けます。役は C4 のコンポーネントに当てます。数は、日本語の公開ページ（HOME・読み物・原典の訳・試作）を、ページの印から数えたものです。
 
 <div class="tablefit ks-stack"><table>
 <thead><tr><th>役</th><th>コードのたとえ</th><th>数</th><th>例</th></tr></thead>
@@ -62,7 +62,7 @@ C4 のコンテナは、動いているコードか、置かれたデータを�
 <tr><td>標準ライブラリ</td><td>名前だけで、実装は無い。誰もが使う一般の語の意味を書く</td><td>62</td><td><a href="debt.html">負債とは</a></td></tr>
 <tr><td>自作ライブラリ</td><td>同じく名前だけ。このサイトが立てた語・見立て・仮説</td><td>24</td><td><a href="falling.html">Falling とは</a></td></tr>
 <tr><td>外部ライブラリ</td><td>外の著者の語と論を、そのまま持ち込んだもの。原典の訳など</td><td>30</td><td><a href="../translations/peirce-evolutionary-love-ja.html">パース「進化的な愛」を、日本語で読む</a></td></tr>
-<tr><td>アダプタ</td><td>外の論や一般の語を、このサイトの切り口で使えるようにつなぐ</td><td>5</td><td><a href="mintzberg-schools.html">ミンツバーグの学派を、駆動源と創造の流れで見る</a></td></tr>
+<tr><td>アダプタ</td><td>外の論や一般の語を、このサイトの切り口で使えるようにつなぐ</td><td>6</td><td><a href="mintzberg-schools.html">ミンツバーグの学派を、駆動源と創造の流れで見る</a></td></tr>
 <tr><td>テストコード</td><td>使う前の条件、使いながら当てる問い、取り違え</td><td>8</td><td><a href="method-conditions.html">プロジェクト手法の適用条件</a></td></tr>
 <tr><td>アプリ</td><td>実行できるプログラム。入力を受けて結果を返す</td><td>1</td><td><a href="stages-screener.html">ものの見方の広さスクリーナー</a></td></tr>
 <tr><td>記録（ログ）</td><td>体験・作業・読書の記録</td><td>5</td><td><a href="breath-filter.html">聞こえていなかった呼吸の音</a></td></tr>
@@ -136,8 +136,8 @@ DITA は、技術文書を型のある単位（topic）に分けて書く、OASI
 <tr><td><a href="../index.html">HOME</a></td><td>目次</td><td>map</td><td>棚を見出しにし、定義のカードと図は概要の concept として入れる</td></tr>
 <tr><td><a href="debt.html">負債とは</a></td><td>標準ライブラリ</td><td>concept</td><td>使われ方・語の由来・一旦の定義などの節。一行の定義は用語集の型に分け、ほかのページから呼ぶ</td></tr>
 <tr><td><a href="julia-potential.html">起業家の漸化式と、ジュリア集合</a></td><td>自作ライブラリ</td><td>concept</td><td>問い・仮説・組み直し。部ごとに一つの topic にし、map で並べる</td></tr>
-<tr><td><a href="psyche-asis.html">心の現状分析手法</a></td><td>やり方</td><td>task</td><td>場面・五つの見方・対処へ。手順の段は、番号の無い手順と節に置く</td></tr>
-<tr><td><a href="stages-screener.html">ものの見方の広さスクリーナー</a></td><td>アプリ</td><td>task</td><td>始める前に・答える・読み方</td></tr>
+<tr><td><a href="psyche-asis.html">心の現状分析手法</a></td><td>やり方</td><td>task（一般の task）</td><td>場面・五つの見方・対処へ。手順の段は、一つずつの手順の要素に分けず、本文と節で書く</td></tr>
+<tr><td><a href="stages-screener.html">ものの見方の広さスクリーナー</a></td><td>アプリ</td><td>task（一般の task）</td><td>始める前に・答える・読み方</td></tr>
 <tr><td><a href="../translations/peirce-evolutionary-love-ja.html">パース「進化的な愛」を、日本語で読む</a></td><td>外部ライブラリ</td><td>reference</td><td>段ごとの原文と訳の対と脚注。訳した人の解釈は別の concept にする</td></tr>
 <tr><td><a href="about.html">このサイトについて</a></td><td>README</td><td>map</td><td>説明の段は concept、案内の段は見出しとリンク</td></tr>
 </tbody>
