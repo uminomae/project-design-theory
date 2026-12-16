@@ -10,11 +10,20 @@
 一つでも外れたら 1 で終わる。
 """
 import json
+import os
+import subprocess
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def git_known(root, *specs):
+    """git が追うファイルと、まだ add していない新しいファイル（.gitignore で無視されたものは入れない）の絶対の道。"""
+    r = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", *specs],
+                       cwd=root, capture_output=True, check=True)
+    return {os.path.normpath(os.path.join(root, f)) for f in r.stdout.decode("utf-8").split("\0") if f}
 SEARCH = ["pd/knowledge", "cs/knowledge", "as/knowledge", "ks/knowledge"]
 REF = re.compile(r"[\w./-]+\.(?:md|json)\b")
 
@@ -70,6 +79,8 @@ def main() -> int:
     files = []
     for d in SEARCH:
         files += sorted((ROOT / d).rglob("writing-rules.json")) if (ROOT / d).exists() else []
+    known = git_known(ROOT, "*writing-rules.json")
+    files = [f for f in files if os.path.normpath(str(f)) in known]
     errs = []
     for f in files:
         errs += check(f)

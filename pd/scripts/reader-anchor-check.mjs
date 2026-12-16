@@ -16,6 +16,7 @@
 // exit 0 = OK / exit 1 = 破損アンカーあり
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -29,7 +30,9 @@ if (!DIRS.includes('reader')) {
   process.exit(0);
 }
 
-const files = DIRS.flatMap((d) => readdirSync(join(pdRoot, d)).filter((x) => x.endsWith('.html')).map((x) => `${d}/${x}`));
+// git が追うファイルと add 前の新しいファイルだけ（.gitignore で無視されたものは見ない。2026-12-17）
+const known = new Set(execFileSync('git', ['ls-files', '-z', '--cached', '--others', '--exclude-standard', '--', ...DIRS], { cwd: pdRoot, encoding: 'utf8' }).split('\0').filter(Boolean));
+const files = DIRS.flatMap((d) => readdirSync(join(pdRoot, d)).filter((x) => x.endsWith('.html')).map((x) => `${d}/${x}`)).filter((f) => known.has(f));
 if (!files.length) {
   console.log('SKIP — reader/*.html なし');
   process.exit(0);

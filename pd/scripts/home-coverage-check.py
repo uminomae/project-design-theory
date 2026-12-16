@@ -15,8 +15,10 @@
 <head> のコメント）の棚の節に従い、今の群に入れる。どの群にも合わないものは「その他のページ」へ。
 （2026-12-10）
 """
+import os
 import pathlib
 import re
+import subprocess
 import sys
 
 # pjdhiro が HOME から外すと決めたページ（2026-12-10・付箋 i202612100226086bk）
@@ -24,6 +26,13 @@ HOME_EXCLUDED = {"vibe-to-code.html"}
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PD = ROOT / "pd"
+
+
+def git_known(root, *specs):
+    """git が追うファイルと、まだ add していない新しいファイル（.gitignore で無視されたものは入れない）の絶対の道。"""
+    r = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", *specs],
+                       cwd=root, capture_output=True, check=True)
+    return {os.path.normpath(os.path.join(root, f)) for f in r.stdout.decode("utf-8").split("\0") if f}
 
 
 def home_tree_text() -> str:
@@ -44,7 +53,8 @@ def main() -> int:
     tree = set(re.findall(r'href="\./reader/([\w\-]+\.html)', home_tree_text()))
     site_data = (PD / "src/content/site-data.mjs").read_text(encoding="utf-8")
     missing = []
-    for path in sorted((PD / "reader").glob("*.html")):
+    known = git_known(ROOT, "pd/reader/*.html")
+    for path in sorted(p for p in (PD / "reader").glob("*.html") if os.path.normpath(str(p)) in known):
         name = path.name
         text = path.read_text(encoding="utf-8")
         if re.search(r'http-equiv="refresh"', text, flags=re.I):
