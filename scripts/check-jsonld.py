@@ -6,7 +6,7 @@
 - 頭の型（@graph の各項と、ブロックの頭）は決まりの一覧（ALLOWED）の中か。about などの入れ子の型は見ない。
 - 概念ページの台帳（concept-pages.json）の type が concept のページは、mainEntity に DefinedTerm を持つか。
 
-型はナレッジタイプの印（pd-knowledge-type）からは決めない。役と検索の型は別の物差し（2026-12-16）。
+型はナレッジタイプの印（pd-knowledge-type）からは決めない。ナレッジタイプと検索の型は別の物差し（2026-12-16）。
 """
 import glob
 import json

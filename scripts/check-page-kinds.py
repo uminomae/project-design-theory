@@ -8,7 +8,7 @@
   <body> にも data-page-subject="pjdhiro-method" を持つ。
 
 対象は .github/workflows/pages.yml が本体として写す HTML（index・404・reader・translations・redirects/reader・src・content）。
-pages.yml が出さない開発用の見本（src/ の HTML）としまったページ（reader/archive/）は除く。
+開発用の見本（src/backgrounds/・src/shaders/diag.html）としまったページ（reader/archive/）は除く。
 見るのは git が追うファイル（と、まだ add していない新しいファイル）だけ。.gitignore で外した原典の写し
 （cs/knowledge/raw/ の Shift_JIS の HTML など）は公開されないので見ない（2026-12-17）。
 """
