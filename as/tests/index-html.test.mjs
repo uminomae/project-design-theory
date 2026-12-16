@@ -5,10 +5,11 @@ import { resolve } from 'node:path';
 
 const indexHtml = readFileSync(resolve(process.cwd(), 'index.html'), 'utf8');
 
-test('graphic switcher exposes only Fujin-Raijin in markup', () => {
+test('graphic switcher exposes Fujin-Raijin and The Observed in markup', () => {
     const modeMatches = [...indexHtml.matchAll(/data-graphic-mode="([^"]+)"/g)].map((match) => match[1]);
-    assert.deepEqual(modeMatches, ['raijin']);
+    assert.deepEqual(modeMatches, ['raijin', 'mirareru']);
     assert.match(indexHtml, /data-i18n="graphicModeRaijin"/);
+    assert.match(indexHtml, /data-i18n="graphicModeMirareru"/);
     assert.doesNotMatch(indexHtml, /data-graphic-mode="uzu"/);
 });
 

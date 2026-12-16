@@ -209,6 +209,7 @@
   <nav id="graphic-switcher" role="group" aria-label="背景グラフィック切り替え">
     <span class="graphic-switcher-label" data-lang-pending>背景</span>
     <button type="button" data-graphic-mode="raijin" class="active" aria-pressed="true" data-i18n="graphicModeRaijin">風神雷神</button>
+    <button type="button" data-graphic-mode="mirareru" aria-pressed="false" data-i18n="graphicModeMirareru">観られる者</button>
   </nav>
   <div id="dev-version-inline" class="dev-version-inline" aria-live="polite" hidden></div>
   <a id="dev-components-link" class="dev-components-link" href="./dev-components.html">Components</a>
@@ -252,7 +253,7 @@
   </div>
 
   <!-- control-guide は camera 操作がある背景用の説明枠。
-       現在の公開モードは風神雷神のみで camera 操作を使わないため、JS 側で非表示にする。 -->
+       現在の公開モード（風神雷神・観られる者）は camera 操作を使わないため、JS 側で非表示にする。 -->
   <div id="control-guide">
     <div class="guide-row guide-desktop">
       <span class="guide-key" data-i18n="controlGuideScroll">scroll</span>

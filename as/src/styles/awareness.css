@@ -224,3 +224,38 @@ html.as-bg-static #canvas-container canvas {
     height: 96vh;
   }
 }
+
+/* 背景「観られる者」は暗いので、背景に直接のる字だけを明るくする（カードの中の字はそのまま） */
+html[data-as-graphic="mirareru"] {
+  --as-mirareru-ink: rgba(215, 239, 255, 0.94);
+  --as-mirareru-ink-soft: rgba(190, 220, 245, 0.78);
+  --as-mirareru-glow: 0 0 12px rgba(4, 7, 17, 0.85);
+}
+
+html[data-as-graphic="mirareru"] .tagline,
+html[data-as-graphic="mirareru"] .tagline-en,
+html[data-as-graphic="mirareru"] #title-h1,
+html[data-as-graphic="mirareru"] .room-narration-text,
+html[data-as-graphic="mirareru"] .footer-signature,
+html[data-as-graphic="mirareru"] #graphic-switcher button.active {
+  color: var(--as-mirareru-ink);
+  text-shadow: var(--as-mirareru-glow);
+}
+
+html[data-as-graphic="mirareru"] .graphic-switcher-label,
+html[data-as-graphic="mirareru"] #graphic-switcher button,
+html[data-as-graphic="mirareru"] .reports-ai-notice,
+html[data-as-graphic="mirareru"] .tech-footer-line,
+html[data-as-graphic="mirareru"] #scroll-hint span,
+html[data-as-graphic="mirareru"] #scroll-hint .arrow,
+html[data-as-graphic="mirareru"] .guide-key,
+html[data-as-graphic="mirareru"] .guide-action,
+html[data-as-graphic="mirareru"] .page-top__arrow,
+html[data-as-graphic="mirareru"] .page-top__label {
+  color: var(--as-mirareru-ink-soft);
+  text-shadow: var(--as-mirareru-glow);
+}
+
+html[data-as-graphic="mirareru"] #graphic-switcher button.active {
+  border-bottom-color: var(--as-mirareru-ink-soft);
+}

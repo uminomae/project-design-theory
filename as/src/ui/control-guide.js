@@ -1,4 +1,4 @@
-export const MODES_WITHOUT_CONTROL_GUIDE = new Set(['raijin', 'uzu']);
+export const MODES_WITHOUT_CONTROL_GUIDE = new Set(['raijin', 'mirareru', 'uzu']);
 
 export function shouldShowControlGuide(mode) {
     return !MODES_WITHOUT_CONTROL_GUIDE.has(mode);

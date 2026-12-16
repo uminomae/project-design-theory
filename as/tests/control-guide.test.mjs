@@ -12,8 +12,9 @@ import {
     normalizeMode,
 } from '../src/background-mode.js';
 
-test('background modes are single-mode raijin for public UI', () => {
-    assert.deepEqual(AVAILABLE_BACKGROUND_MODES, ['raijin']);
+test('background modes are raijin and mirareru for public UI', () => {
+    assert.deepEqual(AVAILABLE_BACKGROUND_MODES, ['raijin', 'mirareru']);
+    assert.equal(normalizeMode('mirareru'), 'mirareru');
     assert.equal(DEFAULT_MODE, 'raijin');
     assert.equal(normalizeMode('raijin'), 'raijin');
     assert.equal(normalizeMode('uzu'), 'raijin');
@@ -22,6 +23,7 @@ test('background modes are single-mode raijin for public UI', () => {
 
 test('control guide stays hidden for public background modes', () => {
     assert.equal(MODES_WITHOUT_CONTROL_GUIDE.has('raijin'), true);
+    assert.equal(MODES_WITHOUT_CONTROL_GUIDE.has('mirareru'), true);
     assert.equal(MODES_WITHOUT_CONTROL_GUIDE.has('uzu'), true);
     assert.equal(shouldShowControlGuide('raijin'), false);
     assert.equal(shouldShowControlGuide('uzu'), false);

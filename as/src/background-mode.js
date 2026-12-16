@@ -1,5 +1,5 @@
 export const DEFAULT_MODE = 'raijin';
-export const AVAILABLE_BACKGROUND_MODES = ['raijin'];
+export const AVAILABLE_BACKGROUND_MODES = ['raijin', 'mirareru'];
 const MODES = new Set(AVAILABLE_BACKGROUND_MODES);
 
 export function normalizeMode(mode) {
@@ -16,6 +16,8 @@ function syncModeQuery(mode) {
 
 function setButtonState(mode) {
     const normalized = normalizeMode(mode);
+    // 背景ごとに字の色を変えるため、今の背景を html に書く（awareness.css）
+    document.documentElement.dataset.asGraphic = normalized;
     document.querySelectorAll('[data-graphic-mode]').forEach((button) => {
         if (!(button instanceof HTMLButtonElement)) return;
         const isActive = button.dataset.graphicMode === normalized;
@@ -26,6 +28,7 @@ function setButtonState(mode) {
 
 const MODULE_MAP = {
     raijin: () => import('./backgrounds/kitai.js'),
+    mirareru: () => import('./backgrounds/mirareru.js'),
 };
 
 let activeModule = null;
