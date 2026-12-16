@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+"""pd の公開の HTML の JSON-LD を確かめる（決まりは docs/seo-pages.md の JSON-LD の行）。
+
+- JSON として読めるか。
+- ページの主の型があり、決まりの型（MAIN）の一つか。役の印が outside のページは見ない。
+- 頭の型（@graph の各項と、ブロックの頭）は決まりの一覧（ALLOWED）の中か。about などの入れ子の型は見ない。
+- 概念ページの台帳（concept-pages.json）の type が concept のページは、mainEntity に DefinedTerm を持つか。
+
+型は役の印（pd-facet-role）からは決めない。役と検索の型は別の物差し（2026-12-16）。
+"""
+import glob
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+MAIN = {"Article", "ScholarlyArticle", "CollectionPage", "AboutPage"}
+ALLOWED = MAIN | {"WebSite", "BreadcrumbList", "DefinedTerm", "DefinedTermSet",
+                  "ImageObject", "ItemList", "FAQPage", "Person", "Organization"}
+LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
+ROLE = re.compile(r'<meta name="pd-facet-role" content="([^"]*)"')
+
+
+def top_items(data):
+    if isinstance(data, list):
+        return data
+    if isinstance(data, dict) and "@graph" in data:
+        return data["@graph"]
+    return [data]
+
+
+def main():
+    concept = {p["html"] for p in json.load(open(ROOT / "pd/knowledge/research/concept-pages/concept-pages.json", encoding="utf-8"))["pages"] if p.get("type") == "concept"}
+    files = sorted(glob.glob(str(ROOT / "pd/reader/*.html")) + glob.glob(str(ROOT / "pd/translations/*.html")) + [str(ROOT / "pd/index.html")])
+    errs = []
+    for f in files:
+        rel = str(Path(f).relative_to(ROOT))
+        s = open(f, encoding="utf-8").read()
+        role = ROLE.search(s)
+        if role and role.group(1) == "outside":
+            continue
+        blocks = LD.findall(s)
+        if not blocks:
+            errs.append(f"{rel}: JSON-LD が無い")
+            continue
+        mains, alltypes, defined = [], [], False
+        for b in blocks:
+            try:
+                data = json.loads(b)
+            except json.JSONDecodeError as e:
+                errs.append(f"{rel}: JSON-LD が読めない（{e}）")
+                continue
+            for it in top_items(data):
+                if not isinstance(it, dict):
+                    continue
+                t = it.get("@type")
+                for x in (t if isinstance(t, list) else [t]):
+                    alltypes.append(x)
+                    if x in MAIN:
+                        mains.append(x)
+                me = it.get("mainEntity")
+                if isinstance(me, dict) and me.get("@type") == "DefinedTerm":
+                    defined = True
+        bad = sorted(set(alltypes) - ALLOWED)
+        if bad:
+            errs.append(f"{rel}: 決まりに無い型 {', '.join(bad)}")
+        if not mains:
+            errs.append(f"{rel}: 主の型（{'・'.join(sorted(MAIN))}）が無い")
+        if rel in concept and not defined:
+            errs.append(f"{rel}: 概念ページなのに mainEntity に DefinedTerm が無い")
+    for e in errs:
+        print("  " + e)
+    if errs:
+        print(f"ERROR: JSON-LD の食い違い {len(errs)} 件（決まりは docs/seo-pages.md の JSON-LD の行）")
+        return 1
+    print(f"OK：{len(files)} ファイル")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
