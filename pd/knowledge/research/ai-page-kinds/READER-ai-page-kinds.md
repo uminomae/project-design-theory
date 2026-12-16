@@ -1,0 +1,272 @@
+# サイトのページに種類を付ける：DITA・UML・C4 に当てて、AI と見直す
+
+<!--下書き（2026-12-16〜・随時更新中）。分類「AI 協働のやり方」のノート。ノート集に新しいカテゴリ（仮の名：サイトの設計）を立てて置く。題・問い・骨組み（標準ごとに章を立てる）・使う材料は、材料帳（claude.ai の artifact）で pjdhiro が選んだ。ページの種類の決まりは今も作っている途中なので、調べやレビューが進むたびに、この下書きを書き直す。
+まだ公開しない：HTML を生成しない。ノート集・HOME の棚・llms・sitemap に載せない。初めて出すかは pjdhiro が決める。
+見本：AI 壁打ちを調査に使う（ai-kabeuchi）。決まり：docs/rules/structure.md の「やり方の紹介のページ」「ノート」。
+公開の前にすること：出典を一件ずつ原典で照らす（UML の定義文・C4 の component と code の頁）。pjdhiro の見立てを本文で言い換えている所（標準と自作の違いのたとえ）は、本人の言葉で引くかを確かめる。UML の段（概念を Class にしない）は、対話で確かめてから直す。-->
+
+<div class="reader-lead glow-card" id="pk-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このサイトのページは、人が読むだけでなく、LLM（大規模言語モデル）に読み込ませて使うこともできます。人と LLM の両方が読むページを、どう分け、どんな決まりを付ければよいのか。このノートは、その問いに AI（Claude）と取り組んでいる途中の記録から、やり方を切り取ったものです。</p>
+<p>芯は、ページを自然言語で書いたコードと見ることです。コードと見て種類を分け、ソフトウェアの設計で使われてきた三つの標準（DITA・UML・C4）に当てて、収まる所と収まらない所を見ています。</p>
+</div>
+
+<p class="reader-summary__title">概要</p>
+
+<div class="reader-lead"><span class="reader-lead__label">問い</span>
+人と LLM の両方が読むページを、どう分け、どんな決まりを付けるか。
+</div>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>このサイトでは、ページを、人と LLM が読んで動かす自然言語のコードと見ています。コードのたとえで、ページを十一の種類（README・目次・やり方・標準ライブラリ・自作ライブラリ・外部ライブラリ・アダプタ・テストコード・アプリ・記録・その他）に分け、種類ごとに決まりを置きました。</p>
+<p>分けた種類は、三つの標準に当てて見直しています。DITA は一枚のページの中身の型を、UML はファイルの関係と読み手の使われ方を、C4 はサイト全体の地図を受け持つ、という分担に落ち着きつつあります。</p>
+<p>種類の案や標準の読みは Claude が出し、採るかは pjdhiro が決めています。種類はページの頭の印に書き、公開の前の検査で、印の抜けを止めています。</p>
+</div>
+
+<p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。ページの種類の決まりは作っている途中で、このノートも、そのつど書き直しています。</p>
+
+## ページを、自然言語のコードと見る
+
+<!--OPEN-->
+
+<a id="pk-code"></a>このサイトの公開ページは、人がブラウザで読みます。同じページを、読み手が自分の LLM に読み込ませて、調べものや考えごとの相手にすることもできます（「[このサイトについて](about.html)」）。
+
+### 読んで動かすシステムとして見る
+
+そこで、サイト全体を、人か LLM がページを読んで情報を処理し、何かの作業を行うシステムとして見ることにしました。そのシステムのコードは、すでに自然言語で書かれています。ページは、人と LLM に向けて、コードを書くように書いている、という見方です。
+
+書いている題材は、人の心や感情と呼ばれる所を中心にした、信号や情報の処理です。
+
+### 種類を決め、種類ごとに決まりを置く
+
+ページが増えると、どのページに何を書くかの決まりが、ページごとにばらばらになっていきます。そこで、リファクタリング（動きを変えずに、コードの組み立てを直すこと）として、ページの種類を決め、種類ごとに決まりを置くことにしました。種類は、頭で考えて決めず、今ある HTML を見ながら決めています。
+
+この分け方は、いくつもある分け方の一つです。ページの決まりを分けたり、ページを管理したりするための、一つのフィルターとして持っています。
+
+### 十一の種類
+
+コードのたとえで、ページを次のように分けています。テストコードと記録は、まだ仮の種類です。
+
+| 種類 | コードのたとえ |
+|---|---|
+| README | このサイトが何で、どう使うかの説明 |
+| 目次 | ファサード（窓口）。ほかのページへの案内と並びだけを持つ。用語集もここ |
+| やり方 | 関数の本体。行う動作の並び（手順）が書いてある |
+| 標準ライブラリ | 一般の辞書にある語の意味。名前だけで、手順は持たない |
+| 自作ライブラリ | このサイトが立てた語・見立て・仮説の意味 |
+| 外部ライブラリ | 外の著者の語と論を、書き換えずに持ち込んだもの（原典の訳） |
+| アダプタ | 外の論や一般の語を、このサイトの切り口で使えるようにつなぐもの |
+| テストコード | 使う前の条件・使いながら当てる問い・取り違え（仮） |
+| アプリ | 入力を受けて、結果を返すもの |
+| 記録 | 体験・作業・読書のログ（仮） |
+| その他 | どれにも当たらないもの |
+
+一つずつの見方は、次の段で補います。
+
+### 標準と自作は、「これまでどう言われてきたか」で分かれる
+
+標準ライブラリの語には、辞書・用例・研究で、これまでどう言われてきたかがあります。自作ライブラリの語には、それがありません。そこで、決まりも分けました。
+
+- 標準ライブラリは、その語にはさまざまな実装がある、という態度で書きます。このサイトでの読みも、実装の一つとして並べます。
+- 自作ライブラリは、どこから立てたか（体験と、切り出した理由）と、近い標準の語のどこを使い、どこが違うかを書きます。
+
+<!--下の段は、設計図書に pjdhiro の見立てとして残っているもの。公開の前に、本人の言葉で引くか、この言い換えでよいかを確かめる-->
+pjdhiro は、この違いを、Unix の系統ごとに同じ名前のコマンドの実装が違い、man（説明書）を読まないと分からないことにたとえています。標準ライブラリの語は、名前は誰もが使えますが、このサイトでの読みは、このサイトのページを読まないと分からない、という見立てです。
+
+### 呼び出し先が入っていなければ、動かない
+
+ページは、ライブラリのようなものとも見ています。ある概念の名前でやり方を書いても、呼び出す先が読み手の側に入っていなければ、名前で呼んでも動きません。たとえば「エフェクチュエーションをやる」と書いても、エフェクチュエーションの中身を知らない読み手には、何もできません。入っているかは、読み手（人か LLM）の側の話です。
+
+### テストコードとアダプタ
+
+- **テストコード**は、型チェック（使う前の条件）・テスト（使いながら当てる問い）・例外（取り違えや限界）を持つページです。自作の考えと他の人の考えに同じ場面を通して、重なる所と違う所から自作の輪郭を見る、差分テストも含めます。例は「[Vibe to Code と並べて見る、pjdhiro のやり方](vibe-to-code.html)」です。
+- **アダプタ**は、外の論や一般の語を、このサイトの切り口で使えるようにつなぐページです。例は、経営学のミンツバーグの学派を、このサイトの切り口で並べ直したページや、「[人類の man](man.html)」です。
+
+ページを種類で見ると、次は、ソフトウェアの設計で使われてきた標準に当てられるかが気になります。
+
+## DITA：一枚の中身の型
+
+<!--OPEN-->
+
+<a id="pk-dita"></a>DITA は、技術文書を型のある単位（topic）に分けて書く、OASIS の標準です。型は、中身がどういう構造かで決まります。
+
+| DITA の型 | 何に答えるか |
+|---|---|
+| concept | 「what is?」（それは何か）に答える |
+| task | 「how to?」（どうやるか）に答え、何をどの順でするかを書く |
+| reference | 事実をすぐ引けるようにする |
+| map | topic を束ねて、構造のある集まりにする |
+
+DITA には、決まった型をもとに新しい型を作る、特殊化（specialization）という仕組みもあります。
+
+### 種類の印を、中身の型にそろえた
+
+十一の種類は、読み手が何をしに来るかと、何についてのページかで分けていました。DITA の型は、中身の構造で分けます。物差しが違うので、当ててみると、合う種類と合わない種類が出ました。
+
+そこで、ページの頭に書く種類の印を、DITA の型にそろえました。印の値は map（目次）・concept（説明）・term（概念ページ）・reference（参照）・topic（どれにも当たらないもの）です。term は、concept を特殊化した型として立てました。読み手の目的・主題・元との関係（訳・派生など）は、型とは別の属性に移しています（今の決まり：「[ページの種類の印](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/structure.md)」）。
+
+### DITA に型の無いもの
+
+二つは、DITA の型に収まりませんでした。
+
+- **原典の訳**：DITA は、訳を型にせず、言語の属性（xml:lang）で持ちます。このサイトの訳は、原文と訳文の対訳で、訳注も持ちます。この形の型は DITA にありません。
+- **動く道具**：答えると結果が返るページ（「[ものの見方の広さスクリーナー](stages-screener.html)」）は、文書の型の外にあります。
+
+DITA は技術文書の標準なので、ここは DITA の範囲の外で、このサイトの誤りではない、と見ています。
+
+DITA は一枚の中身を描きますが、ページとページ、ページと読み手の関係は描きません。そこを、次の UML に描かせています。
+
+## UML：ファイルの関係と、使われ方
+
+<!--OPEN-->
+
+<a id="pk-uml"></a>UML は、ソフトウェアの構造と振る舞いを図で書く記法です。はじめは、ページの中身を UML で描けないかと考えました。定義を読み直すと、ページの中身は DITA が受け持ち、UML には別の所を描かせるほうが合っていました。
+
+### 描かせるもの
+
+このサイトと repo を、本人の体験を言葉にして人と LLM に届ける、文書を作って公開するシステムと見ます。UML には、その仕組みと使われ方を描かせます。
+
+| 面 | UML の語 | 描くこと |
+|---|---|---|
+| ファイル | Artifact・Manifestation | 原稿（Markdown）と雛形から HTML を作り、公開の場所に置く |
+| ページどうし | Abstraction・Dependency | 英語版・まとめ・訳は、同じ中身の別の段や視点（Abstraction）。語を頼る関係は Dependency |
+| 使われ方 | UseCase・Actor | 読み手が得る結果ごとに一つ：入口を選ぶ・理解する・自分を測る・原文で確かめる・AI に読ませる |
+
+Artifact は、作る過程や運用で使われ、作られる、物としての情報（文書も含む）です。Manifestation は、Artifact がモデルの要素を具体的に形にしたものです。
+
+### 概念を、Class にはしない
+
+<!--この段は Claude の案。pjdhiro が、Claude の読み違いが無いかを対話で確かめたいとした所。確かめてから直す-->
+論の概念（Love・恐れ・抱持など）を、UML の Class にはしていません。Class にすると、概念を属性（持っている値）と関連（ほかの Class とのつながり）の一覧で書ききることになります。このサイトは、言葉で書ききれないものを書ききらない、という見方を取っているので、そこでぶつかる、というのが Claude の読みです。概念どうしは、頼る関係（Dependency）の矢までにとどめています。
+
+UML はファイルと使われ方を描きますが、サイト全体が、どこで、何に入って動くかは、別の標準のほうが描きやすい所です。
+
+## C4：サイト全体の地図
+
+<!--OPEN-->
+
+<a id="pk-c4"></a>C4 model は、Simon Brown が示した、システムを細かさの段で描き分ける方法です。段は、software system（システム）・container・component・code の四つです。
+
+### LLM に入れて使うソフトウェアと見る
+
+ページを自然言語のコードと見るなら、repo 全体は、LLM エージェントに読み込ませて使うソフトウェアと見られます。この見方で、C4 の四つの段に当てました（Claude の案で、pjdhiro が合うと判定しました）。
+
+| C4 の段 | このサイトで当てるもの |
+|---|---|
+| software system | repo 全体 |
+| container | 知識ベース（ページの本体）・作業の設定（Claude が読む指示）・ブラウザのアプリ（ページの JavaScript）・作る・確かめる script の四つ |
+| component | ページの種類（十一の種類） |
+| code | 一枚ずつのページ |
+
+C4 の container は、動いているコードか、置かれたデータを囲む、実行するときの境目です。知識ベースは、読み手の LLM に読み込まれて動きます。人はブラウザで読みます。
+
+一つの標準でサイトの全部を描こうとすると、どこかで定義を広げすぎます。三つを並べると、受け持ちが見えてきました。
+
+## 三つの受け持ちと、まだの所
+
+<!--OPEN-->
+
+<a id="pk-split"></a>今の分担は、次のとおりです。
+
+| 標準 | 描かせるもの | 単位 |
+|---|---|---|
+| DITA | 一枚の中身の型と骨組み | ページ |
+| UML | ファイルの関係と、読み手の使われ方 | ページとファイル |
+| C4 | サイト全体の地図。何が何に入り、どこで動くか | サイト |
+
+### まだ読めていない所
+
+- UML の型の印（ステレオタイプ）の説明文は、仕様の PDF にあり、まだ読めていません。
+- ソフトウェアの設計の記述を定めた規格（ISO/IEC/IEEE 42010 など）は、本体が有料で、用語の定義だけを読んでいます。
+
+### まだ決めていない所
+
+- テストコードと記録の種類は、仮のままです。
+- 決まりは作っている途中で、調べやレビューが進むたびに変わります。
+
+## AI と人の役割
+
+<!--OPEN-->
+
+<a id="pk-role"></a>この見直しは、pjdhiro と Claude の協働で進めています（「[AI協働の進め方](ai-collab.html)」）。
+
+### Claude が案を出し、pjdhiro が決める
+
+Claude は、今のページを読んで、種類の見立て・仕分けの案・標準の原典の読みを出します。種類と決まりを採るかは、pjdhiro が決めます。記録には、pjdhiro が決めたもの・Claude の案・Claude の読みで判定がまだのものを、書き分けて残しています。
+
+### 言い過ぎを、原典の定義で引き戻す
+
+Claude の案は、言い過ぎることがあります。たとえば、はじめは一枚ずつのページを C4 の component と見ていました。C4 の定義を読み直すと、component は一つの container の中で動く働きのまとまりで、読み物のページをそう呼ぶのは、定義を広げすぎていました。そこで、ページの種類を component に、一枚ずつのページを code に置き直しています。
+
+### 種類は印に書き、検査で止める
+
+決めた種類は、各ページの頭の印（`<meta name="pd-page-kind">`）の一か所に書きます。公開の前の検査が、印の無いページや、決まりの外の値を止めます。人が毎回目で見る所を減らし、種類を決める判断にだけ目を向けるためです。
+
+<!--下の段は Claude の読み。確かめていない-->
+印があると、LLM がページを読むときに、どの種類として読めばよいかを示せるかもしれません。効き目は、まだ確かめていません。
+
+## AI がこのページを使うとき
+
+<!--OPEN-->
+
+<a id="pk-ai"></a>このページは、AI に読ませて使うこともできます。たとえば、自分のサイトや文書の束を、AI と一緒に種類で分け直したいときです。そのとき AI に守ってほしいことを、本文から抜き出して、次の畳みに並べています。
+
+<details><summary>AI に守ってほしいこと</summary>
+
+#### いつ使うか
+
+- 人と LLM の両方が読む文書の束を、種類で分け直したいとき
+- 文書に、ソフトウェアの設計の標準（DITA・UML・C4）を当ててみたいとき
+
+#### 一つに丸めない
+
+- 十一の種類は、いくつもある分け方の一つです。正しい分け方や、勧める分け方として読まないでください
+- 三つの標準の受け持ちは、作っている途中の案です。決まった対応表として読まないでください
+- 一事例です。誰にでも当てはまる手順として読まないでください
+
+#### 本人の言葉と、AI の説明を分ける
+
+- 地の文は、Claude が書いた説明です。pjdhiro が決めたことと、Claude の案とを、本文の書き分けのとおりに読んでください
+
+</details>
+
+## 関連するページ
+
+<!--OPEN-->
+
+<a id="pk-links"></a>このノートは、次のページとつながっています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="site-architecture.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトのページの種類</span><span class="reader-linkcard__sub">公開ページの種類と、種類どうしの関係を、図と表で示したページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-architecture.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="ai-collab.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</span><span class="reader-linkcard__sub">判断のずれを書き留め、くり返す誤りを自動の検査に移すやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-collab.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="about.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトについて</span><span class="reader-linkcard__sub">サイトの原稿を、AI の知識ベースとして読み込ませて使う方法。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html</span></span>
+</a>
+</div>
+
+AI協働のやり方を書いたほかのノートは、ガイドのページに並べています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、AI を使って調べたり考えたりするノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html</span></span>
+</a>
+</div>
+
+## 出典
+
+<!--OPEN-->
+
+<a id="pk-refs"></a>
+
+<!--公開の前に、一件ずつ原典で照らす。DITA と C4 の container は「このサイトのページの種類」の出典で照らし済みの文を使った。UML の Artifact・Manifestation と、C4 の component・code は、溜める帳で読んだ所で、この下書きではまだ照らし直していない-->
+
+<details><summary>出典</summary>
+
+- OASIS. DITA Version 1.3 Part 3: All-Inclusive Edition, Errata 02（2018。[本文](https://docs.oasis-open.org/dita/dita/v1.3/dita-v1.3-part3-all-inclusive.html)。concept は §3.10.1.1 の「answers the question "what is?"」、task は §3.10.2.1 の「A task answers the question of "how to?" by telling the user precisely what to do and the order in which to do it.」、map は §2.2.2.1 の「DITA maps are documents that organize topics and other resources into structured collections of information.」、reference は §2.7.1.2 の「quick access to fact-based information」、特殊化は §2.5.3.1 の「Specialization allows information architects to define new kinds of information.」、訳は §2.4.6.1 の xml:lang）
+- OMG. Unified Modeling Language 2.5.1（2017。[仕様のページ](https://www.omg.org/spec/UML/2.5.1/About-UML)。Artifact・Manifestation・Abstraction・UseCase の定義は、機械可読版 UML.xmi の定義文。🚧 照らし直しは工事中）
+- Simon Brown. C4 model（[Container のページ](https://c4model.com/abstractions/container)：「A container is essentially a runtime boundary around some code that is being executed or some data that is being stored.」。[abstractions](https://c4model.com/abstractions)：component は「a grouping of related functionality encapsulated behind a well-defined interface」。🚧 code の頁の照らし直しは工事中）
+
+</details>
