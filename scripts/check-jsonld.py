@@ -10,11 +10,20 @@
 """
 import glob
 import json
+import os
+import subprocess
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def git_known(root, *specs):
+    """git が追うファイルと、まだ add していない新しいファイル（.gitignore で無視されたものは入れない）の絶対の道。"""
+    r = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", *specs],
+                       cwd=root, capture_output=True, check=True)
+    return {os.path.normpath(os.path.join(root, f)) for f in r.stdout.decode("utf-8").split("\0") if f}
 MAIN = {"Article", "ScholarlyArticle", "CollectionPage", "AboutPage"}
 ALLOWED = MAIN | {"WebSite", "BreadcrumbList", "DefinedTerm", "DefinedTermSet",
                   "ImageObject", "ItemList", "FAQPage", "Person", "Organization"}
@@ -32,7 +41,9 @@ def top_items(data):
 
 def main():
     concept = {p["html"] for p in json.load(open(ROOT / "pd/knowledge/research/concept-pages/concept-pages.json", encoding="utf-8"))["pages"] if p.get("type") == "concept"}
+    known = git_known(ROOT, "pd/*.html")
     files = sorted(glob.glob(str(ROOT / "pd/reader/*.html")) + glob.glob(str(ROOT / "pd/translations/*.html")) + [str(ROOT / "pd/index.html")])
+    files = [f for f in files if os.path.normpath(f) in known]
     errs = []
     for f in files:
         rel = str(Path(f).relative_to(ROOT))

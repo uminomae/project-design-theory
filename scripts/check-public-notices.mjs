@@ -37,7 +37,9 @@ const list = args.includes('--list');
 const strict = new Set((opt('--strict') || '').split(',').filter(Boolean));
 
 const read = (rel) => readFileSync(join(ROOT, rel), 'utf8');
-const ls = (rel, re) => (existsSync(join(ROOT, rel)) ? readdirSync(join(ROOT, rel)).filter((n) => re.test(n)).sort().map((n) => `${rel}/${n}`) : []);
+// git が追うファイルと add 前の新しいファイルだけ（.gitignore で無視されたものは公開されないので見ない。2026-12-17）
+const known = new Set(execFileSync('git', ['ls-files', '-z', '--cached', '--others', '--exclude-standard'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 26 }).split('\0').filter(Boolean));
+const ls = (rel, re) => (existsSync(join(ROOT, rel)) ? readdirSync(join(ROOT, rel)).filter((n) => re.test(n)).sort().map((n) => `${rel}/${n}`).filter((f) => known.has(f)) : []);
 
 const results = {};
 

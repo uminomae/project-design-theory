@@ -28,6 +28,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from "node:fs";
 import { join, basename, dirname, resolve } from "node:path";
 import { homedir } from "node:os";
+import { execFileSync } from "node:child_process";
 
 const ROOT = resolve(new URL("..", import.meta.url).pathname.replace(/\/$/, ""));
 const PD_SOURCES = join(ROOT, "wiki", "sources");
@@ -110,8 +111,10 @@ function findPdWiki(stem) {
 // pd wiki frontmatter の manifest_id: "DXX-SYY" を解析してマップを構築
 function buildManifestIdIndex() {
   const idx = new Map(); // source_id -> pd wiki path
+  // git が追うファイルと add 前の新しいファイルだけ（.gitignore で無視されたものは見ない。2026-12-17）
+  const known = new Set(execFileSync("git", ["ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", "."], { cwd: PD_SOURCES, encoding: "utf8" }).split("\0").filter(Boolean));
   for (const f of readdirSync(PD_SOURCES)) {
-    if (!f.endsWith(".md")) continue;
+    if (!f.endsWith(".md") || !known.has(f)) continue;
     const fullPath = join(PD_SOURCES, f);
     const text = readFileSync(fullPath, "utf8");
     const m = text.match(/manifest_id:\s*["']?([A-Z0-9]+-S\d+)["']?/);
