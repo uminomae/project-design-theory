@@ -50,8 +50,8 @@
 | サブの分類 | 枚数 | ページ（今の題） |
 |---|---|---|
 | 1 「〇〇とは」が馴染む自作ライブラリ | 7 | falling（Falling とは）・holding（抱持とは）・gravity-well（重力の井戸とは）・protected-holes（恐れの種類とは）・knowledge-trust（知への信頼とは）・good-self-destruction（良いの自滅）・via-vulnerability（脆弱性から、全体を知る） |
-| 2 pjdhiro の仮説・アブダクション | 2 | production-apparatus（生産装置の変化）・no-road-ahead（時間の向き - 僕の前に道はない） |
-| 3 pjdhiro の構造類似からの仮説・アブダクション | 5 | euler-unfolded（オイラーの等式が、たたんだもの）・julia-potential（起業家の漸化式と、ジュリア集合）・fundamental-theorem-of-algebra-analogy（代数学の基本定理から、構造の類似を考える）・three-and-seven（なぜ 3 と 7 だけが特別なのか）・gravity-love（愛は、重力に似ていないか） |
+| 2 仮説 | 2 | production-apparatus（生産装置の変化）・no-road-ahead（時間の向き - 僕の前に道はない） |
+| 3 仮説（構造類似） | 5 | euler-unfolded（オイラーの等式が、たたんだもの）・julia-potential（起業家の漸化式と、ジュリア集合）・fundamental-theorem-of-algebra-analogy（代数学の基本定理から、構造の類似を考える）・three-and-seven（なぜ 3 と 7 だけが特別なのか）・gravity-love（愛は、重力に似ていないか） |
 | 4 pjdhiro の問いに対して、Claude の責任で調査したもの | 2 | comprehension-debt（昔から積もった理解負債は、AI で清算されるのか）・capacity-after-ai（AI の時代に、差になるスキルは何か） |
 | 5 アダプタ | 5 | fear-stages-personality（恐れから、自我の発達段階と性格をつないでみる）・stages-defense（自我の発達段階と心理的防衛機制）・self-stage-circle（能動・受動と Falling を、自他と認知の円に置く（試し））・emotion-sphere（感情は何に駆られて動くのか）・man（人類の man） |
 | 6 何かのサブモジュール | 6 | ldd-creation・ldd-physics・ldd-viewpoints（Love駆動開発の章を分けたもの）・zen-circle-hs（オイラーの等式が、たたんだもの のやさしい版）・julia-potential-hs（起業家の漸化式と、ジュリア集合 のやさしい版）・information-processing-patterns（情報処理のデザインパターン。冒頭に「語の定義は概念ページ『情報処理とは』が受け持つ」とある） |
@@ -74,8 +74,8 @@
 
 | ページ | 移した先 | 理由（Claude） |
 |---|---|---|
-| comprehension-debt（昔から積もった理解負債は、AI で清算されるのか） | 2 pjdhiro の仮説 | 問いは pjdhiro のもので、負債を「進むための面」で見る見立てをページが追う |
-| capacity-after-ai（AI の時代に、差になるスキルは何か） | 2 pjdhiro の仮説 | 今の答え（受け止める側の量、とくに受容）は、ページの仮説として置かれている |
+| comprehension-debt（昔から積もった理解負債は、AI で清算されるのか） | 2 仮説 | 問いは pjdhiro のもので、負債を「進むための面」で見る見立てをページが追う |
+| capacity-after-ai（AI の時代に、差になるスキルは何か） | 2 仮説 | 今の答え（受け止める側の量、とくに受容）は、ページの仮説として置かれている |
 
 これで五つの分類は、1 が 7 枚・2 が 4 枚・3 が 5 枚・アダプタが 5 枚・サブモジュールが 6 枚。印の値の案は `PLAN-apply-kind-rules.md` §1。
 
@@ -99,6 +99,8 @@
 - man（人類の man）：アダプタのまま（pjdhiro・2026-12-16）。一般の数学の関数の説明書に、このサイトで開いた前提を書き足す形で、一般の語の誤解を解く・足す・補う。標準ライブラリを、このサイトの自作ライブラリのように使えるようにするもの。これでアダプタの元に、標準ライブラリも入った。
 
 迷う例の四つは、これで決まった。
+
+名を変えた（pjdhiro・2026-12-16・決めた）：サブの分類の「pjdhiro の仮説・アブダクション」を「仮説」に、「pjdhiro の構造類似からの仮説・アブダクション」を「仮説（構造類似）」にした。
 
 足した（2026-12-16・決めた）：標準ライブラリから looking-closer（重力の井戸とは：細かく見ていくと、何が起きるか）を移し、サブモジュールに入れた。親の重力の井戸が自作の語なので、子の種類を親に合わせた。自作ライブラリは 23 枚、サブモジュールは 8 枚。
 
