@@ -41,6 +41,8 @@ export function createHeroGallery(root) {
     let elapsed = 0;
     let paused = false;
     let scrollHidden = false;
+    // 開いたときの始まり（大きい題）の間は、図が出るまで自動送りを数えない（src/ui/hero-intro.js）。
+    let introPending = document.documentElement.classList.contains('home-intro');
     let onScreen = !('IntersectionObserver' in window);
     let transition = null;
     let frame = 0;
@@ -66,7 +68,7 @@ export function createHeroGallery(root) {
     register(debt, async () => (await import('./hero-debt-preview.js')).createDebtPreview);
 
     function isVisible() {
-        return !scrollHidden && onScreen && !document.hidden;
+        return !scrollHidden && !introPending && onScreen && !document.hidden;
     }
 
     function canPlay() {
@@ -196,6 +198,10 @@ export function createHeroGallery(root) {
     });
     reducedMotion.addEventListener('change', syncMotion);
     document.addEventListener('visibilitychange', syncMotion);
+    document.addEventListener('home-intro-reveal', () => {
+        introPending = false;
+        syncMotion();
+    }, { once: true });
     if ('IntersectionObserver' in window) {
         const observer = new IntersectionObserver(([entry]) => {
             onScreen = entry.isIntersecting;
