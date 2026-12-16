@@ -18,8 +18,8 @@
 | README | サイトの説明。このサイトが何で、どう使うか | サイトの説明 10（このサイトについて・ページの種類・評価・LLM への申し送り など） | 決めた |
 | 目次 | ファサード・map。ライブラリの索引（用語集）も含む | 目次 10＋用語集 1＋読み物 7 | 決めた |
 | やり方（手順書） | 実装（関数本体）。手順が書いてある | やり方 7＋読み物 2（読み物の二枚は、手順が主とまでは言えない、いちばん近いもの） | 決めた |
-| 標準ライブラリ | API のような名前だけ。実装は無い。処理の手順から呼ばれるときの、言葉の意味を書く。人類の辞書に名称があり、一般語として誰もが使える語 | 概念ページ 40＋読み物 22 | 決めた |
-| 自作ライブラリ | 同じく名前だけで、実装は無い。このサイトが立てた独自の語・見立て・仮説（一般の辞書に無い） | 概念ページ 5＋読み物 17 | 決めた |
+| 標準ライブラリ | API のような名前だけ。実装は無い。処理の手順から呼ばれるときの、言葉の意味を書く。人類の辞書に名称があり、一般語として誰もが使える語 | 概念ページ 40＋読み物 21 | 決めた |
+| 自作ライブラリ | 同じく名前だけで、実装は無い。このサイトが立てた独自の語・見立て・仮説（一般の辞書に無い） | 概念ページ 5＋読み物 18 | 決めた |
 | 他者の自作ライブラリ | 外の著者が立てた語と論を、そのまま持ち込んだもの | 原典の訳 28＋読み物 2 | 決めた |
 | アダプタ | アダプタ。他者の自作ライブラリや標準ライブラリ（一般の語）を、このシステムの切り口（駆動源・創造の五段階など）で使えるようにつなぐ。一般の語の誤解を解く・足す・補うのも含む | 読み物 6（ミンツバーグの学派ほか） | 決めた（2026-12-16） |
 | チェック・テスト文 | 型チェック・テスト・例外。使う前の条件、使いながら当てる問い、取り違え（§6c）。ほかの実装と並べて輪郭を見る差分テストも含む | 読み物 8 | 仮（Claude の仕分け） |
@@ -97,7 +97,9 @@
 
 サブの分類（pjdhiro・2026-12-16・決めた）：親と子（サブモジュール）だけで分ける。分野の束（数学・心・能力…）では分けない。親は「〇〇とは」、子は「〇〇とは：副題」の題で、親に下がる。いまの子は、能力とは：〜 の 5 枚・感情とは：〜・自我の発達段階とは：〜・駆動源とは：〜。英語版（-en）は、親の別の言語の版として扱う。
 
-迷う例（まだ決めていない）：能力とは の親は、概念ページでなく目次（abilities）にある。重力の井戸とは：細かく見ていくと は、親の重力の井戸がこのサイトの語に近いので、自作ライブラリのサブモジュールへ移す候補。
+親は目次でもよい（pjdhiro・2026-12-16・決めた）：ソフトウェアのパッケージの入口（`__init__.py`）のように、実装を持たず下のモジュールを並べて見せる親を認める。例は 能力とは（abilities）で、能力とは：〜 の 5 枚の親。能力の一旦の定義が書けたら、その目次の冒頭に置く。
+
+子の種類は親に合わせる（pjdhiro・2026-12-16・決めた）：重力の井戸とは：細かく見ていくと は、中身は物理の借り物だが、親の重力の井戸が自作ライブラリ（自作の語）なので、自作ライブラリのサブモジュールへ移した。迷う例は、これで無い。
 
 | 決まり | 出どころ | 状態 |
 |---|---|---|
@@ -193,8 +195,8 @@
 | 束 | 数 | ページ |
 |---|---|---|
 | 手順書（実装） | 2 | method-stages・method-design |
-| 標準ライブラリ | 22 | analogy・angle-rotation・complex-plane・einstein-rosen-bridge・emerging-abilities・emotion-history・euler-formula・executive-functions・fundamental-theorem-of-algebra・inseparable-abilities・intelligence-structure・interpersonal-abilities・looking-closer・love-history・orthogonal-axis-tools・rotation-multiplication・society-stages・subtraction-kinds・thinking-dispositions・unsupported-ability-models・life-drivers・ldd-unconscious |
-| 自作ライブラリ | 17 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・via-vulnerability・no-road-ahead・information-processing-patterns・ldd-creation・ldd-physics・ldd-viewpoints |
+| 標準ライブラリ | 21 | analogy・angle-rotation・complex-plane・einstein-rosen-bridge・emerging-abilities・emotion-history・euler-formula・executive-functions・fundamental-theorem-of-algebra・inseparable-abilities・intelligence-structure・interpersonal-abilities・love-history・orthogonal-axis-tools・rotation-multiplication・society-stages・subtraction-kinds・thinking-dispositions・unsupported-ability-models・life-drivers・ldd-unconscious |
+| 自作ライブラリ | 18 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・via-vulnerability・no-road-ahead・information-processing-patterns・ldd-creation・ldd-physics・ldd-viewpoints・looking-closer |
 | チェック・テスト文 | 8 | method-conditions・management-drivers・business-words・mind-state-words・nonaka-complement・nonaka-complement-hs・method-frameworks・vibe-to-code |
 | アダプタ | 6 | mintzberg-schools・fear-stages-personality・stages-defense・self-stage-circle・emotion-sphere・man |
 | 目次（ファサード・map） | 7 | susumekata・knowledge-map・interpersonal-skills・abilities・design-flow・cognitive-abilities・situation-analysis |
