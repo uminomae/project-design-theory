@@ -99,8 +99,29 @@ def other_files():
     return out
 
 
+def design_roles():
+    """設計図書 §4 の表の「印の値」の列を読む。検査の ROLES と食い違えば止める。"""
+    d = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pd", "knowledge", "research", "site-about", "DESIGN-page-kinds.md")
+    vs = set()
+    on = False
+    for line in open(d, encoding="utf-8"):
+        if line.startswith("| 種類 | 印の値 |"):
+            on = True
+            continue
+        if on:
+            if not line.startswith("|"):
+                break
+            m = re.match(r"\|[^|]*\| `([a-z-]+)` \|", line)
+            if m:
+                vs.add(m.group(1))
+    return vs
+
+
 def main():
     errs = []
+    dv = design_roles()
+    if dv != ROLES:
+        errs.append(f"役の値の一覧が、設計図書 §4 の表と食い違う（設計図書だけ：{sorted(dv - ROLES)}・検査だけ：{sorted(ROLES - dv)}）")
     warns = []
     for f in other_files():
         e = role_err(f, open(os.path.join(REPO, f), encoding="utf-8").read())
