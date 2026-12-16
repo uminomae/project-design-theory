@@ -19,6 +19,8 @@ import path from 'node:path';
 import { execSync } from 'node:child_process';
 
 const root = execSync('git rev-parse --show-toplevel').toString().trim();
+// git が追うファイルと add 前の新しいファイルだけを見る（.gitignore で無視されたものは公開されない。2026-12-17）
+const known = new Set(execSync('git ls-files -z --cached --others --exclude-standard', { cwd: root, maxBuffer: 1 << 26 }).toString().split('\0').filter(Boolean));
 const args = process.argv.slice(2);
 const list = args.includes('--list');
 const si = args.indexOf('--strict');
@@ -86,7 +88,7 @@ for (const f of files.sort()) {
 const htmlFiles = ['pd/index.html', 'cs/index.html', 'as/index.html', 'ks/index.html'];
 for (const d of ['cs/reader', 'as/reader', 'ks/reader']) {
   const dir = path.join(root, d);
-  if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir)) if (f.endsWith('.html')) htmlFiles.push(`${d}/${f}`);
+  if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir)) if (f.endsWith('.html') && known.has(`${d}/${f}`)) htmlFiles.push(`${d}/${f}`);
 }
 for (const rel of htmlFiles) {
   const f = path.join(root, rel);
@@ -108,7 +110,7 @@ for (const rel of htmlFiles) {
 // scripts/check.sh は --strict all,wiki で止める。
 const wdir = path.join(root, 'pd/wiki/sources');
 if (fs.existsSync(wdir)) {
-  const noUrl = fs.readdirSync(wdir).filter((f) => f.endsWith('.md') && !/https?:\/\//.test(fs.readFileSync(path.join(wdir, f), 'utf8')));
+  const noUrl = fs.readdirSync(wdir).filter((f) => f.endsWith('.md') && known.has(`pd/wiki/sources/${f}`) && !/https?:\/\//.test(fs.readFileSync(path.join(wdir, f), 'utf8')));
   if (noUrl.length) {
     const isStrict = strict.includes('wiki');
     if (isStrict) bad += noUrl.length;

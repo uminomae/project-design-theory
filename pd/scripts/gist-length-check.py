@@ -12,9 +12,17 @@ import glob
 import html
 import os
 import re
+import subprocess
 import sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "reader")
+
+
+def git_known(root, *specs):
+    """git が追うファイルと、まだ add していない新しいファイル（.gitignore で無視されたものは入れない）の絶対の道。"""
+    r = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", *specs],
+                       cwd=root, capture_output=True, check=True)
+    return {os.path.normpath(os.path.join(root, f)) for f in r.stdout.decode("utf-8").split("\0") if f}
 MAX_CHARS = 140
 MAX_PARAS = 5
 USUAL_PARAS = 3
@@ -35,7 +43,8 @@ def gist_lengths(text):
 def main():
     over = []
     exceptions = []
-    for f in sorted(glob.glob(os.path.join(ROOT, "*.html"))):
+    known = git_known(ROOT, "*.html")
+    for f in sorted(f for f in glob.glob(os.path.join(ROOT, "*.html")) if os.path.normpath(f) in known):
         lens = gist_lengths(open(f, encoding="utf-8").read())
         if lens is None:
             continue
