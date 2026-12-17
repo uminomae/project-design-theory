@@ -1263,6 +1263,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 収束で指すとは（工事中）。偏りの違う見方を並べ、共に持つ所として概念を指すやり方を定義する
+        # 自作ライブラリの概念ページ（#263・2026-12-17）
+        ROOT / "knowledge/research/convergent-pointing/READER-convergent-pointing.md",
+        ROOT / "scripts/reader-convergent-pointing-template.html",
+        ROOT / "reader/convergent-pointing.html",
+        "flow",
+    ),
+    (
         # 抱持とは（工事中）。違和感を問いとして抱え保つこと（欠損駆動思考の言葉）を定義する概念ページ。
         # 欠損駆動思考の入口・信号の層と Love駆動開発に散っていた説明を一つにまとめた（2026-12-11）
         ROOT / "knowledge/research/holding/READER-holding.md",
