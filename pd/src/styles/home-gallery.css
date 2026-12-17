@@ -362,7 +362,7 @@ body.is-scrolled #hero::before {
     opacity: 0;
 }
 
-/* 図と問いの文字も、下のリンクと同じページへの押す所（src/ui/hero-gallery.js・2026-12-17） */
+/* 図と問いの文字も、下のリンクと同じページへの押す所（src/ui/hero-gallery.js・2026-12-17）。下線は出さず、指の印で見せる */
 [data-gallery-slide]:has(.hero-gallery__action[href]) {
     cursor: pointer;
 }
@@ -400,13 +400,6 @@ body.is-scrolled #hero::before {
 
 .hero-gallery__slide--circle .hero-gallery__action {
     font-size: clamp(0.72rem, 1vw, 0.8rem);
-}
-
-/* 問いの文字も押す所なので、ポイントしたときは行き先の題と同じく下線を出す（2026-12-17） */
-.hero-gallery__action:is(:hover, :focus-visible) > span:first-child,
-.hero-gallery__title:hover {
-    text-decoration: underline;
-    text-underline-offset: 0.25em;
 }
 
 :is(.hero-gallery__slide--ldd, .hero-gallery__slide--overview) .hero-gallery__caption {
