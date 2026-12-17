@@ -13,11 +13,12 @@
     "words の一項目ずつは、アダプタ（kind: adapter・2026-12-18）。一般の語（標準ライブラリ。たとえば「計画」）に、外の論の自我の発達段階（外部ライブラリ）を当てて、このサイト用に訳す。アダプタを md のページでなく JSON の項目に持ち、まとめのページ（目次）が畳んで並べる。図は pd/scripts/uml_form_marks.py が、正本 md の interface の印とこの項目から描く。"
   ],
   "adapts": {
-    "_about": "words の種類がアダプタの項目ごとの、元と先（2026-12-18）。元は全部の項目で同じ。先は項目の page の概念ページ（無ければ term）。ページの一覧 pd/pages.json が拾う",
-    "from": [
+    "_about": "words の種類がアダプタの項目ごとの、束ねる約束と、つなぐもの（2026-12-18）。約束とつなぐものの一つ目は全部の項目で同じ。項目ごとに、その page の概念ページ（無ければ term）を足す。ページの一覧 pd/pages.json が拾う",
+    "hub": "段階での受け取られ方",
+    "members": [
       "reader/developmental-stages.html"
     ],
-    "to": "page"
+    "item_member": "page"
   },
   "sources": {
     "cg2013": {

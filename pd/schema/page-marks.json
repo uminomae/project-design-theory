@@ -204,11 +204,11 @@
     },
     "adapts": {
      "$ref": "#/$defs/adapts",
-     "description": "<meta name=\"pd-adapts-from\"> と <meta name=\"pd-adapts-to\">。アダプタが何（元）を何（先）へつなぐか。設計図書 §8.7"
+     "description": "<meta name=\"pd-adapts-hub\"> と <meta name=\"pd-adapts-members\">。アダプタが、どの約束で、何と何をつなぐか。設計図書 §8.7"
     },
     "itemAdapters": {
      "type": "object",
-     "description": "<meta name=\"pd-adapts-items\"> が指す JSON の、種類がアダプタの項目ごとの元と先。設計図書 §8.7",
+     "description": "<meta name=\"pd-adapts-items\"> が指す JSON の、種類がアダプタの項目ごとの、束ねる約束と、つなぐもの。設計図書 §8.7",
      "properties": {
       "source": {
        "type": "string"
@@ -238,23 +238,20 @@
   "adapts": {
    "type": "object",
    "required": [
-    "from",
-    "to"
+    "hub",
+    "members"
    ],
    "properties": {
-    "from": {
-     "type": "array",
-     "items": {
-      "type": "string"
-     },
-     "description": "元。公開のページなら URL、ほかは名"
+    "hub": {
+     "type": "string",
+     "description": "束ねる約束（ページの «interface» の名）"
     },
-    "to": {
+    "members": {
      "type": "array",
      "items": {
       "type": "string"
      },
-     "description": "先。公開のページなら URL、ほかは名"
+     "description": "約束でつなぐもの。公開のページなら URL、ほかは名。並びに向きは無い"
     }
    }
   }

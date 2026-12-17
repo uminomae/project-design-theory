@@ -209,6 +209,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 目撃者とは（工事中）。sākṣin の語の来歴と、ウィルバーの目撃者・引いた原典・自己と同じとするかを原典で並べる概念ページ（2026-12-18）
+        ROOT / "knowledge/research/witness/READER-witness.md",
+        ROOT / "scripts/reader-witness-template.html",
+        ROOT / "reader/witness.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/witness-and-code/READER-witness-and-code.md",
         ROOT / "scripts/reader-witness-and-code-template.html",
         ROOT / "reader/witness-and-code.html",
