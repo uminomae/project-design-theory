@@ -864,6 +864,27 @@
       "zoom_title": "海の像の図"
     },
     {
+      "id": "man-uml",
+      "page": "man",
+      "anchor": "READER-man.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-man.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-man.svg",
+      "alt": "«interface» 説明書の図。操作は二つ：何を受け取り、何を返すか・省略されている既定値。exp(z) が、点線と白い三角で、この約束を満たす。",
+      "caption": "説明書の約束と、それを満たす関数（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "説明書の図"
+    },
+    {
       "id": "business-words-uml",
       "page": "business-words",
       "anchor": "READER-business-words.md の UML の印の近く（段 6・ページに開いて置く）",
