@@ -211,6 +211,12 @@ function init() {
   window.addEventListener('resize', onResize);
   onScroll();
 
+  // ⚠ 問題が起きやすい所。背景がスクロールに付いてきすぎる（敏感すぎる）バグが二度報告された
+  //   （2026-12-07：WebGPU 版でこの上限が抜けていた。2026-12-17：読み物で敏感すぎると再び報告）。
+  //   一フレームに進める量の上限（MAX_SCROLL_STEP・既定 0.002）と係数 0.02 を、外したり大きくしたりしない。
+  //   変えるときは、同じ追い方を持つ六つのファイル（shaders/main.js・main2.js・main3.js・main4.js・
+  //   webgpu-runtime.js・webgpu-background-core.js）を一緒にそろえ、HOME と読み物の両方で動きを見る。
+  //   ?dev の開発パネル（dev-panel.js）は上限を 0.005 に上書きするので、確かめるときは ?dev を外す。
   const MAX_SCROLL_STEP = () => window.__shaderScrollStep || 0.002;
   const clockStart = performance.now();
   const clock = {
