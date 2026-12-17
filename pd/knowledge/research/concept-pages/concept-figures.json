@@ -1639,6 +1639,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "十の型の図"
+    },
+    {
+      "id": "emotion-sphere-uml",
+      "page": "emotion-sphere",
+      "anchor": "pd/content/experiments/emotion-sphere.html の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "pd/content/experiments/emotion-sphere.html の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-emotion-sphere.svg",
+      "alt": "«interface» 同じ場面を、別の理論で見るの図。操作は二つ：見るところ・原典。新田信也・ジェームズ・A・ラッセル・リサ・フェルドマン・バレット・ウィリアム・ジェームズ・評価理論・メラニー・クライン・ハインツ・コフート・エドワード・トロニック・ジューン・タングニーらの九つの論が、点線と白い三角で、この約束を満たす。",
+      "caption": "同じ場面を別の理論で見る約束と、それを満たす九つの論（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_handwritten_pages.py（手書きの HTML の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": false,
+      "from_uml": true,
+      "zoom_title": "九つの論の図"
     }
   ]
 }
