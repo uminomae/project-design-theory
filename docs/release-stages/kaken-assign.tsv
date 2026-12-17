@@ -197,7 +197,7 @@ page	shelf-ai-collab-en	-	reader/shelf-ai-collab-en.html	英語版
 page	site-architecture	-	reader/site-architecture.html	公開ページの種類と関係の図と表（中身は呼ぶ先のページの側）
 page	site-knowledge-type	-	reader/site-knowledge-type.html	ナレッジタイプ：ページをコードの部品にたとえる（「このサイトのページの種類」の子）
 page	site-dita	-	reader/site-dita.html	DITA で見る：一枚の中身の型（「このサイトのページの種類」の子）
-page	site-uml	-	reader/site-uml.html	UML で見る：ファイルと使われ方（「このサイトのページの種類」の子）
+page	site-uml	-	reader/site-uml.html	UML で見る：論の概念と、ファイルと使われ方（「このサイトのページの種類」の子）
 page	site-c4	-	reader/site-c4.html	C4 で見る：何が何に入り、どこで動くか（「このサイトのページの種類」の子）
 page	c4-model	-	reader/c4-model.html	C4 モデルを定義する概念（工事中。「このサイトのページの種類」の四つの見方の一つ。区分は中身が入ってから当てる）
 page	uml	-	reader/uml.html	UML を定義する概念（工事中。「このサイトのページの種類」の四つの見方の一つ。区分は中身が入ってから当てる）

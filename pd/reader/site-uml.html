@@ -5,14 +5,14 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - UML で見る：ファイルと使われ方（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
+  - UML で見る：論の概念と、ファイルと使われ方（2026-12-16。「このサイトのページの種類」の子。四つの見方の一つ）
   - 工事中は noindex（llms.txt・llms-full.txt では工事中の節に並ぶ）。外すときは、sitemap.xml に入れ、llms の検索に出す節へ移す
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-  この文書は「UML で見る：ファイルと使われ方」です。このサイトを、論の概念のモデルと読み、あわせてサイトの組み立てを文書を作って公開するシステムとして描き、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。使う要素の定義と判断の基準を置く。
+  この文書は「UML で見る：論の概念と、ファイルと使われ方」です。このサイトを、論の概念のモデルと読み、あわせてサイトの組み立てを文書を作って公開するシステムとして描き、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。使う要素の定義と判断の基準を置く。
   文責は Claude。
   ============================================================================
 -->
@@ -37,17 +37,17 @@
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="adapter">
     <meta name="robots" content="noindex">
-    <title>UML で見る：ファイルと使われ方 | Project Design</title>
+    <title>UML で見る：論の概念と、ファイルと使われ方 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-uml.html">
     <link rel="icon" href="../favicon.ico">
     <meta name="description" content="このサイトを、論の概念のモデルと読み、あわせてサイトの組み立てを文書を作って公開するシステムとして描き、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。使う要素の定義と判断の基準を置く。">
-    <meta property="og:title" content="UML で見る：ファイルと使われ方">
+    <meta property="og:title" content="UML で見る：論の概念と、ファイルと使われ方">
     <meta property="og:description" content="このサイトを、論の概念のモデルと読み、あわせてサイトの組み立てを文書を作って公開するシステムとして描き、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。使う要素の定義と判断の基準を置く。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/site-uml.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="UML で見る：ファイルと使われ方">
+    <meta name="twitter:title" content="UML で見る：論の概念と、ファイルと使われ方">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-16">
     <meta property="article:modified_time" content="2026-12-17">
@@ -63,7 +63,7 @@
       "@graph": [
         {
           "@type": "Article",
-          "headline": "UML で見る：ファイルと使われ方",
+          "headline": "UML で見る：論の概念と、ファイルと使われ方",
           "description": "このサイトを、論の概念のモデルと読み、あわせてサイトの組み立てを文書を作って公開するシステムとして描き、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。使う要素の定義と判断の基準を置く。",
           "keywords": "UML, Artifact, ステレオタイプ, ページの種類, プロジェクトデザイン論",
           "url": "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
@@ -71,7 +71,7 @@
           "inLanguage": "ja",
           "datePublished": "2026-12-16",
           "dateModified": "2026-12-17",
-                    "about": [{"@type": "Thing", "name": "UML で見る：ファイルと使われ方"}],
+                    "about": [{"@type": "Thing", "name": "UML で見る：論の概念と、ファイルと使われ方"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "サイトの作り手。見方を立て、採否を判定する"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -88,7 +88,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「UML で見る：ファイルと使われ方」です。このサイトを、論の概念のモデルと読み、あわせてサイトの組み立てを文書を作って公開するシステムとして描き、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。使う要素の定義と判断の基準を置く。文責は Claude。</p>
+        <p>これは「UML で見る：論の概念と、ファイルと使われ方」です。このサイトを、論の概念のモデルと読み、あわせてサイトの組み立てを文書を作って公開するシステムとして描き、UML 2.5.1 の要素と標準の印を公開ページに当てた結果。使う要素の定義と判断の基準を置く。文責は Claude。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -100,7 +100,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-uml.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>UML で見る：ファイルと使われ方 <span class="reader-version" data-reader-version="1.022" title="版。直すたびに 0.001 上がります">ver. 1.022</span></h1>
+                <h1>UML で見る：論の概念と、ファイルと使われ方 <span class="reader-version" data-reader-version="1.023" title="版。直すたびに 0.001 上がります">ver. 1.023</span></h1>
             </header>
             <article class="reader-article prose-block">
 <p class="reader-summary__title" id="overview">概要</p>
@@ -129,7 +129,7 @@
 <div><ul><li>プロファイルは、元のメタモデルに限った拡張を定め、特定の場や分野に合わせるもの：<span>"A profile defines limited extensions to a reference metamodel with the purpose of adapting the metamodel to a specific platform or domain."</span>（<a href="https://www.omg.org/spec/UML/20161101/UML.xmi">UML.xmi</a>）</li><li>印（stereotype）は、既にある語をどう広げてよいかを定め、分野の語や書き方を使えるようにするもの：<span>"A stereotype defines how an existing metaclass may be extended, and enables the use of platform or domain specific terminology or notation in place of, or in addition to, the ones used for the extended metaclass."</span>（<a href="https://www.omg.org/spec/UML/20161101/UML.xmi">UML.xmi</a>）</li><li>仕様は、前もって決めた印の組（Standard Profile）を持ち、対応する道具はその全部を扱う：<span>"The Standard Profile specifies a set of predefined standard stereotypes. A conforming tool shall support all of the stereotypes in the Standard Profile."</span>（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.1（679 頁）</a>）</li><li>このサイトでは、標準の印を先に使う。標準の印で受けられないときだけ、このサイトの印を足す。今は足す印が無い。</li><li>Abstraction は «Trace» と «Refine» に、Artifact は «Document» と «Script» に、標準の印で分ける。</li></ul></div>
 
 <h3 id="使う標準の印">使う標準の印</h3>
-<div><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>印</th><th>付く語</th><th>定義（原文）</th><th>短く</th><th>このサイトで</th></tr><tr><td data-label="印"><code>«File»</code></td><td data-label="付く語">Artifact</td><td data-label="定義（原文）">A physical file in the context of the system developed.（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">作るシステムの中の、物理的なファイル</td><td data-label="このサイトで">—（下の四つの元）</td></tr><tr><td data-label="印"><code>«Document»</code></td><td data-label="付く語">Artifact</td><td data-label="定義（原文）">A human-readable file. Subclass of «File».（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">人が読むファイル</td><td data-label="このサイトで">公開の HTML の全部</td></tr><tr><td data-label="印"><code>«Script»</code></td><td data-label="付く語">Artifact</td><td data-label="定義（原文）">A script file that can be interpreted by a computer system. Subclass of «File».（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">計算機が解釈して動かすファイル</td><td data-label="このサイトで">ページが読み込む JavaScript</td></tr><tr><td data-label="印"><code>«Derive»</code></td><td data-label="付く語">Abstraction</td><td data-label="定義（原文）">Specifies a derivation relationship among model elements that are usually, but not necessarily, of the same type. A derived dependency specifies that the client may be computed from the supplier. …（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">相手から計算で作れる、という関係</td><td data-label="このサイトで">正本の md と雛形 → HTML</td></tr><tr><td data-label="印"><code>«Refine»</code></td><td data-label="付く語">Abstraction</td><td data-label="定義（原文）">Specifies a refinement relationship between model elements at different semantic levels, such as analysis and design. … The mapping may or may not be computable…（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">同じものを違う意味の段で書いた関係。計算で作れるとは限らない</td><td data-label="このサイトで">やさしく読む・まとめ、wiki</td></tr><tr><td data-label="印"><code>«Trace»</code></td><td data-label="付く語">Abstraction</td><td data-label="定義（原文）">Specifies a trace relationship between model elements or sets of model elements that represent the same concept in different models. … it is rarely computable and is usually informal.（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">同じ概念を別のモデルで表した関係。計算で作れることはまれ</td><td data-label="このサイトで">英語版・訳</td></tr></table></div></div><p>Usage に付く印（«Call»・«Create»・«Instantiate»・«Responsibility»・«Send»）は、操作や型の生成のためのもので、ページどうしには当てない。</p></div>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>印</th><th>付く語</th><th>定義（原文）</th><th>短く</th><th>このサイトで</th></tr><tr><td data-label="印"><code>«File»</code></td><td data-label="付く語">Artifact</td><td data-label="定義（原文）">A physical file in the context of the system developed.（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">作るシステムの中の、物理的なファイル</td><td data-label="このサイトで">—（下の四つの元）</td></tr><tr><td data-label="印"><code>«Document»</code></td><td data-label="付く語">Artifact</td><td data-label="定義（原文）">A human-readable file. Subclass of «File».（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">人が読むファイル</td><td data-label="このサイトで">公開の HTML の全部</td></tr><tr><td data-label="印"><code>«Script»</code></td><td data-label="付く語">Artifact</td><td data-label="定義（原文）">A script file that can be interpreted by a computer system. Subclass of «File».（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">計算機が解釈して動かすファイル</td><td data-label="このサイトで">ページが読み込む JavaScript</td></tr><tr><td data-label="印"><code>«Derive»</code></td><td data-label="付く語">Abstraction</td><td data-label="定義（原文）">Specifies a derivation relationship among model elements that are usually, but not necessarily, of the same type. A derived dependency specifies that the client may be computed from the supplier. …（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">相手から計算で作れる、という関係</td><td data-label="このサイトで">正本の md と雛形 → HTML</td></tr><tr><td data-label="印"><code>«Refine»</code></td><td data-label="付く語">Abstraction</td><td data-label="定義（原文）">Specifies a refinement relationship between model elements at different semantic levels, such as analysis and design. … The mapping may or may not be computable…（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">同じものを違う意味の段で書いた関係。計算で作れるとは限らない</td><td data-label="このサイトで">やさしく読む・まとめ、wiki</td></tr><tr><td data-label="印"><code>«Trace»</code></td><td data-label="付く語">Abstraction</td><td data-label="定義（原文）">Specifies a trace relationship between model elements or sets of model elements that represent the same concept in different models. … it is rarely computable and is usually informal.（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">同じ概念を別のモデルで表した関係。計算で作れることはまれ</td><td data-label="このサイトで">英語版・訳</td></tr></table></div></div><p>Usage に付く印（«Call»・<wbr>«Create»・<wbr>«Instantiate»・<wbr>«Responsibility»・<wbr>«Send»）は、操作や型の生成のためのもので、ページどうしには当てない。</p></div>
 
 </div></details><details class="sec" id="判断の基準"><summary><h2 class="sec-h2">判断の基準</h2></summary><div class="secbody">
 <div><p>一枚ごとに、下の基準を全部当て、当たる分類をすべて書き出します。UML は面ごとに別の向きから描くので、一枚が面をまたいで重なるのはふつうです。</p></div>
