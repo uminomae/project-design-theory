@@ -738,6 +738,27 @@
       "zoom_title": "般若心経のクラス図"
     },
     {
+      "id": "witness-definition",
+      "page": "witness",
+      "anchor": "READER-witness.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）。下書きで、まだ組み立てに入れていない",
+      "purpose": "目撃者の形を一枚で見せる：思いや感じを見るが、それ自体は対象にならない見る側、という点と、言い方の系譜",
+      "prompt": null,
+      "inputs": [
+        "READER-witness.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-witness-definition.svg",
+      "alt": "目撃者のクラス図。性質は二つ：思い・感じ・体・世界を見る。目撃者そのものは対象にならない。言い方の下位は、ウパニシャッド・サーンキヤ・シャンカラ・ウィルバー・心理学。見る者と見られるものの関係は、分けておく形と二つでない形。One Taste・止観につながる。制約：特別な体験や、到達する状態と読まない。",
+      "caption": "目撃者を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "目撃者のクラス図"
+    },
+    {
       "id": "empathy-definition",
       "page": "empathy",
       "anchor": "READER-empathy.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
@@ -895,11 +916,11 @@
       ],
       "status": "live",
       "image": "../assets/img/uml-man.svg",
-      "alt": "«interface» 説明書の図。操作は二つ：何を受け取り、何を返すか・省略されている既定値。exp(z) が、点線と白い三角で、この約束を満たす。",
-      "caption": "説明書の約束と、それを満たす関数（表と章から描いた図）",
+      "alt": "«interface» 説明書の図。操作は、説明書の見出しの九つ：一行目・定義・何をしているか・前提・例・使い所・注意・関連・詳しく読むページ。exp(z) の説明書が、点線と白い三角で、この約束を満たす。",
+      "caption": "説明書の形の約束と、それを満たす説明書（説明書の読み方の表と、説明書から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,

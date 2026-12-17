@@ -51,7 +51,7 @@
     <meta name="twitter:title" content="数学の関数の man">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-26">
-    <meta property="article:modified_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -71,7 +71,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/man.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-26",
-          "dateModified": "2026-12-17",
+          "dateModified": "2026-12-18",
                     "about": [{"@type": "Thing", "name": "指数関数"}, {"@type": "Thing", "name": "複素数"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
@@ -95,13 +95,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>説明書の文は AI（Claude Opus 5.5 ほか）が書き、数は計算で確かめています。</b>最終更新：2026-12-17<br>
+                <b>説明書の文は AI（Claude Opus 5.5 ほか）が書き、数は計算で確かめています。</b>最終更新：2026-12-18<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-04・<a href="https://github.com/uminomae/project-design-theory/blob/0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0/pd/knowledge/research/man/READER-man.md">ver. 1.009</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/man/READER-man.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>数学の関数の man <span class="reader-version" data-reader-version="1.028" title="版。直すたびに 0.001 上がります">ver. 1.028</span></h1>
+                <h1>数学の関数の man <span class="reader-version" data-reader-version="1.029" title="版。直すたびに 0.001 上がります">ver. 1.029</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="man-gist"><span class="reader-lead__label">ざっくりいうと</span>
@@ -172,36 +172,15 @@
 </table></div>
 </div>
 
-<p>いま引ける説明書は、次の一件です。</p>
-<div class="tablefit">
-
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>関数</th>
-<th>何を受け取り、何を返すか</th>
-<th>省略されている既定値</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="関数">exp(z)</td>
-<td data-label="何を受け取り、何を返すか">複素数 z を受け取り、e の z 乗を返す</td>
-<td data-label="省略されている既定値">回す軸と、掛ける順番</td>
-</tr>
-</tbody>
-</table></div>
-</div>
-
 <details id="fig-man-uml-props" data-peek hidden><summary>説明書の図のプロパティ</summary>
 
 <ul>
 <li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
 <li>ページの種類（ナレッジタイプ）：アダプタ（interface の印）</li>
 <li>約束（«interface»）の名：「説明書」</li>
-<li>操作：「何を受け取り、何を返すか」「省略されている既定値」</li>
+<li>操作：「一行目」「定義」「何をしているか」「前提」「例」「使い所」「注意」「関連」「詳しく読むページ」</li>
 <li>約束を満たすもの：「exp(z)」</li>
-<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>読み取り元：interface の印のすぐ後の形の約束の表（1 列目）と、説明書（help-doc）の名</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
 </details>
@@ -209,21 +188,28 @@
 <p class="fig-title"><b>説明書の図</b> <a class="info-i" href="#fig-man-uml-props" aria-label="説明書の図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-man-uml" data-zoom data-zoom-title="説明書の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 406" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 説明書の図。操作は二つ：何を受け取り、何を返すか・省略されている既定値。exp(z) が、点線と白い三角で、この約束を満たす。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 658" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 説明書の図。操作は、説明書の見出しの九つ：一行目・定義・何をしているか・前提・例・使い所・注意・関連・詳しく読むページ。exp(z) の説明書が、点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>
-<rect x="380" y="20" width="440" height="136" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="380" y="20" width="440" height="388" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
 <text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">説明書</text>
 <line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
-<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">何を受け取り、何を返すか()</text>
-<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">省略されている既定値()</text>
-<path d="M600.0,286 L600.0,172" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
-<rect x="475.0" y="286" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="600.0" y="321" font-size="18" text-anchor="middle" fill="#0f172a">exp(z)</text>
-<path d="M590.0,172 L600.0,156 L610.0,172 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
-<text x="600.0" y="386" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの見方の章</text>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">一行目()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">定義()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">何をしているか()</text>
+<text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">前提()</text>
+<text x="398" y="260" font-size="18" text-anchor="start" fill="#0f172a">例()</text>
+<text x="398" y="296" font-size="18" text-anchor="start" fill="#0f172a">使い所()</text>
+<text x="398" y="332" font-size="18" text-anchor="start" fill="#0f172a">注意()</text>
+<text x="398" y="368" font-size="18" text-anchor="start" fill="#0f172a">関連()</text>
+<text x="398" y="404" font-size="18" text-anchor="start" fill="#0f172a">詳しく読むページ()</text>
+<path d="M600.0,538 L600.0,424" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="475.0" y="538" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="573" font-size="18" text-anchor="middle" fill="#0f172a">exp(z)</text>
+<path d="M590.0,424 L600.0,408 L610.0,424 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="638" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの説明書</text>
 </svg>
-<figcaption>説明書の約束と、それを満たす関数（表と章から描いた図）</figcaption>
+<figcaption>説明書の形の約束と、それを満たす説明書（説明書の読み方の表と、説明書から描いた図）</figcaption>
 </figure>
 
 </div></details><details class="sec" id="expz" open><summary><h2 class="sec-h2">exp(z)</h2></summary><div class="secbody">
