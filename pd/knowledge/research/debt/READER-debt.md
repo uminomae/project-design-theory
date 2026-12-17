@@ -15,6 +15,11 @@
 <p>同じ約束でも、どちらの側から見るかで、返す負担にも梃子にも見えるのではないか、とこのページは読みます。</p>
 </div>
 
+<!--UML:class 負債 | abstract-->
+<!--UML:attr 当事者 | 貸し手と借り手-->
+<!--UML:attr 約束 | 先に受け取り、あとで決まった額を渡す-->
+<!--UML:attr 線を引く所 | 不確かな先の価値の幅-->
+
 <!--FIGURE:debt-definition-->
 
 <details><summary>要点 — 語の定義・このページの視点・効く条件</summary>
@@ -44,6 +49,9 @@
 
 ソフトウェアの側では、負債の語がたとえとして借りられてきました。プログラマのウォード・カニンガムは、1992 年の報告で、最初のコードを出荷することは、借金をするようなものだ、と書きました。理解負債も、この流れの上にある名です（参考：[理解負債とは](comprehension-debt-term.html)）。
 
+<!--UML:genset 言い方 | 会計の目・金融の目・ソフトウェアのたとえ・このサイトの一旦の定義 | このサイトの一旦の定義-->
+<!--UML:assoc 理解負債 | 負債の語を借りた名-->
+
 <details><summary>出典</summary>
 
 出典：[Merton (1974)](https://doi.org/10.1111/j.1540-6261.1974.tb03058.x)「On the Pricing of Corporate Debt: The Risk Structure of Interest Rates」*The Journal of Finance* 29(2), pp.449–470（出版社の版の PDF の [Wayback の記録](https://web.archive.org/web/20230818151015/https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1540-6261.1974.tb03058.x)〔2023-08-18〕で本文を確認。約束は pp.452–453 の「the firm promises to pay a total of B dollars to the bondholders on the specified calendar date T」「in the event this payment is not met, the bondholders immediately take over the company」、コールと同じ式は p.454 の「This isomorphic price relationship between levered equity of the firm and a call option」）／Gray, Merton & Bodie (2006)「A New Framework for Analyzing and Managing Macrofinancial Risks of an Economy」NBER Working Paper 12637（[NBER の PDF](https://www.nber.org/papers/w12637.pdf)。会社の負債は p.12 の「The debt of the corporate sector can be described as default-free debt combined with a short of a put option on corporate assets」、会社の貸借対照表は p.5 の Figure 1 の「Debt (default-free value minus put option)」「Equity (call option on corporate assets)」）／Cunningham (1992)「[The WyCash Portfolio Management System](http://c2.com/doc/oopsla92.html)」OOPSLA '92 Experience Report（著者のサイトの全文で確認。「Shipping first time code is like going into debt.」。DOI は [10.1145/157709.157715](https://doi.org/10.1145/157709.157715)）。日本語は Claude の訳
@@ -60,6 +68,8 @@
 貸し借りの語のうち、英語の credit（信用・貸し）の来歴は、辞書で確かめられます。credit は、ラテン語の crēdere から来ています。1879 年のラテン語の辞書は、crēdere を、もとは貸すことを言う商いの語で、そこから、任せること、頼ること、信じることへ広がった、と書いています。**貸すことと信じることが、一つの動詞に並んでいます。**
 
 ただし、語がつながっていることは、貸すことと信じることが同じ形だという証にはなりません。人を信じても、返してもらう約束や期日は生まれないからです。
+
+<!--UML:constraint 貸すと信じるの語のつながりを、同じ形の証と読まない-->
 
 <details><summary>出典</summary>
 
@@ -86,6 +96,8 @@
 <a id="db-margin"></a>医師のジョージ・ビアードは、1881 年の本で、負債の形にも触れています。代金の一部を自分で出し、残りを借りて株を買うこと（証拠金で買うこと）は、ふつうの賭け事より神経に悪い、とビアードは書きました。理由は二つあります。ふつうの賭け手が賭けるのはたいてい持ち金の全部だが、証拠金で買う人は持ち金よりずっと多くを危うさにさらすこと。そして、株を買う人は、お金だけでなく、商い・社会・宗教の場での立場まで危うさにさらすことです。
 
 会社の負債と比べると、どちらも借り入れを使いますが、借りる人が違います。ビアードの証拠金では株を買う本人が、マートンの約束では会社が借ります。会社が借りるなら、株主は、株に払ったお金を失うことはあっても、満期に足りない分まで追加で払うわけではありません。負債の重さは、借り入れの有る無しより、誰が借り、足りない分を誰が負うかで変わるようです。この比べは、このページの読みです。
+
+<!--UML:distinct 証拠金の借り入れ | 足りない分を負う人が違う-->
 
 </details>
 
@@ -122,6 +134,8 @@
 <p>負債は、貸し手と借り手の間で、借り手が先に受け取り、決まった額をあとで渡すと約束したものです。先の価値が不確かなとき、負債は、その幅のどこで切って、誰に何を渡すかの線になります。</p>
 </div>
 
+<!--FIGURE:debt-promise-->
+
 <a id="db-example"></a>数の例で見ます。ある会社の先の価値が 50 から 150 のどこかになり、会社は 100 を借りて、満期に 100 を返す約束をしているとします。
 
 <div class="tablefit cols-3">
@@ -135,6 +149,8 @@
 </div>
 
 貸し手の取り分は 100 を上限に止まり、株主の取り分は 0 を床に止まって、上は先の価値が大きいほど伸びます。**50 から 150 の幅に、100 のところで一本の線を引き、線の下を貸し手に、線の上を株主に渡している、と見られます。**
+
+<!--UML:attr 取り分 | 貸し手は上限まで、株主は床から上-->
 
 <!--FIGURE:debt-line-across-uncertainty-->
 
@@ -212,7 +228,7 @@
 <!--CP:five-stages-->
 <!--OPEN-->
 
-🚧 当てはめは、保留にしています。負債が、場から立ち上がる一つの過程として見られるかは、まだ判断がついていません。
+当てはめは、保留にしています。負債が、場から立ち上がる一つの過程として見られるかは、まだ判断がついていません。
 
 ## 負債は、プロジェクトデザインの中で何を指すか
 
@@ -222,6 +238,8 @@
 <a id="db-site"></a>このサイトは、プロジェクトの駆動源を追ってきました。負債が梃子なら、人はなぜ負債を負ってまで進むのか、と問えます。**この問いは、何がプロジェクトを動かすのか、という問いの一つの面です。** 読み物「[昔から積もった理解負債は、AI で清算されるのか](comprehension-debt.html#cd-why)」は、この問いを、理解負債と心の成長の話として追っています。
 
 負債は、このサイトが間にある概念と呼ぶものの一つです。いくつかのもののあいだに立ち、区別を残したまま、それらをつなぐ概念です。今は、会計と金融の間に置いています（参考：[間にある概念](knowledge-map.html)）。
+
+<!--UML:assoc 間にある概念 | 会計と金融の間に立つ-->
 
 ## 段階によって、どう受け取られうるか
 
@@ -269,6 +287,8 @@ Schuld の一語が負債と罪を一緒に言うことも、その受け取ら�
 <a id="db-metaphor"></a>会計と金融の負債は、契約や法律で決まった義務です（会計では、法律上の義務に準じるものも含みます）。数の例の借り入れなら、誰が何を受け取り、誰が損を受けるかは、契約の条件で決まります。数の例の取り分も、その約束から計算できます。
 
 技術的負債・理解負債・心に残る負債は、この約束をたとえとして借りた名です。カニンガムも、最初のコードの出荷を、借金をする「ようなもの」と書いています。**理解負債を負うときの貸し手（未来の自分たちや、頼ってくれる人たち）は、契約の上の貸し手ではありません。**
+
+<!--UML:constraint たとえの負債の貸し手を、契約の上の貸し手と読まない-->
 
 ## 保持論点
 
