@@ -641,6 +641,27 @@
       "zoom_title": "リーダーシップのクラス図"
     },
     {
+      "id": "vulnerability-definition",
+      "page": "vulnerability",
+      "anchor": "READER-vulnerability.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "脆弱性を、劣った所でなく、全体と、全体にかかる力との関係で決まる弱さとして見る、という一点を見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-vulnerability.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-vulnerability-definition.svg",
+      "alt": "脆弱性のクラス図。脆弱性は一般の語そのもの（抽象）。性質は二つ：全体と、全体にかかる力との関係で決まる。ほかの脆弱性が突かれたあとで、初めて突ける状態になることがある。下位の言い方は、NIST の指針・このサイトの一旦の定義（強めて描く）。脆弱性から、全体を知るにつながる。制約は二つ：劣った所や、直すべき欠点と読まない、全体だけで決まるものと読まない。",
+      "caption": "脆弱性を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "脆弱性のクラス図"
+    },
+    {
       "id": "effectuation-definition",
       "page": "effectuation",
       "anchor": "READER-effectuation.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
@@ -722,6 +743,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "エフェクチュエーションの操作の図"
+    },
+    {
+      "id": "vulnerability-questions-uml",
+      "page": "vulnerability-questions",
+      "anchor": "READER-vulnerability-questions.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-vulnerability-questions.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-vulnerability-questions.svg",
+      "alt": "脆弱性のクラス図。操作は三つ：見つめるときの問い・自己を見るとき・チーム・組織・システムを見るとき。左に、考え方のページを関連の線で結ぶ。やり方のページは、まだ無い（工事中）。",
+      "caption": "脆弱性の操作と、頼るやり方・考え方（章と表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "脆弱性の操作の図"
     },
     {
       "id": "fear-stages-personality-uml",

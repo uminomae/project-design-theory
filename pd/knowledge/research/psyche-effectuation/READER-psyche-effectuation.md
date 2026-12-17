@@ -140,7 +140,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 | 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
 | 誰と組むか | 共同創業者の選び方。取引先の与信 | 🚧 工事中 | [信頼とは](trust.html) |
-| 相手は何を望み、何を怖れているか | 顧客や取引先への聞き取り | [心の現状分析手法：溶け込み、戻って、分けて見る](psyche-asis.html#溶け込み戻って分けて見る)<br>[推測する](psyche-asis.html#推測する)<br>[脆弱性から、全体を知る：見つめるときの問い](via-vulnerability.html#vk-questions) | [共感とは](empathy.html) |
+| 相手は何を望み、何を怖れているか | 顧客や取引先への聞き取り | [心の現状分析手法：溶け込み、戻って、分けて見る](psyche-asis.html#溶け込み戻って分けて見る)<br>[推測する](psyche-asis.html#推測する)<br>[脆弱性を見つめる問いと、使う先：見つめるときの問い](vulnerability-questions.html#vk-questions) | [共感とは](empathy.html) |
 | 相手と自分の境目をどう保つか | — | [心の現状分析手法：溶け込み、戻って、分けて見る](psyche-asis.html#溶け込み戻って分けて見る) | [自他境界とは](self-other-boundary.html#sb-divide)の、巻き込まれたら距離を意識して分ける所 |
 | どう約束をとりつけるか | 交渉（合意できないときの代わりの案を先に持っておく）。出資や業務提携の契約<br>頼める人：弁護士・中小企業診断士 | 一部だけ：[プロジェクトの進め方をデザインする：関わる人とどう合意するか](method-design.html#関わる人とどう合意するか)（誰が関わり、どこまで任され、合意をいつ作り直すかを見る）<br>交渉と会議は🚧 工事中 | — |
 | 組んだあと、どう一緒に進めるか | 役割と決め方の取り決め | [メンバーの自我の発達段階から、進め方をデザインする：面ごとに混ぜて組む](method-stages.html#面ごとに混ぜて組む)<br>[不安への手当て](method-stages.html#不安への手当て) | [心理的安全性とは](psychological-safety.html)<br>[リーダーシップとは](leadership.html)<br>[人と関わる力とは](interpersonal-abilities.html) |
@@ -160,7 +160,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 | 外で、何が変わったか | 環境の変化を見る型（PESTEL） | [プロジェクトの進め方をデザインする：状況を見立てる](method-design.html#状況を見立てる)<br>[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html#進め方を組むときの使い方)<br>[プロジェクトの現状を、どう分析するか：使うときに気をつけること](situation-analysis.html#使うときに気をつけること)（工事中） | — |
 | 驚いたとき、自分の心はどう動いたか | — | 一部だけ：[止観とは：立った 1 を、心で指さす](shikan.html#立った-1-を心で指さす)（湧いた思いを、一つずつ対象として捉える）<br>[恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-use.html#使うときの手がかり)<br>[心の現状分析手法：推測する](psyche-asis.html#推測する) | [不安とは](anxiety.html)<br>[心理的防衛機制とは](defense-mechanisms.html) |
 | 見通しの効かなさを、どう抱えるか | — | 一部だけ：[感情処理とは：pjdhiro の実践](emotional-processing.html#ep-practice)（心に在るものに気づき、そのまま在る）<br>見通しの効かなさを抱える手順としては🚧 工事中 | [抱持とは](holding.html#ho-definition)<br>[ネガティブ・ケイパビリティとは](negative-capability.html)<br>[時間とは：時間の向き - 僕の前に道はない](no-road-ahead.html) |
-| 驚きを、どう機会に変えるか | 方向転換（ピボット）。顧客への聞き取り。小さく作って試す（MVP） | 一部だけ：[脆弱性から、全体を知る：見つめるときの問い](via-vulnerability.html#vk-questions)（違和感や驚きから、全体の形の見当を立てる）<br>一部だけ：[創造的思考とは：仮説は、困ったところから出てくる](creative-thinking.html#仮説は困ったところから出てくる)の、デューイの五つの段（困りごとを感じ、見定め、思いつき、推し進め、確かめる）<br>事業の機会に変える手順は🚧 工事中 | — |
+| 驚きを、どう機会に変えるか | 方向転換（ピボット）。顧客への聞き取り。小さく作って試す（MVP） | 一部だけ：[脆弱性を見つめる問いと、使う先：見つめるときの問い](vulnerability-questions.html#vk-questions)（違和感や驚きから、全体の形の見当を立てる）<br>一部だけ：[創造的思考とは：仮説は、困ったところから出てくる](creative-thinking.html#仮説は困ったところから出てくる)の、デューイの五つの段（困りごとを感じ、見定め、思いつき、推し進め、確かめる）<br>事業の機会に変える手順は🚧 工事中 | — |
 
 </div>
 

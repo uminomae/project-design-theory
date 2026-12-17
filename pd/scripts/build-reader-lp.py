@@ -447,6 +447,20 @@ PAGES = [
         "flow",
     ),
     (
+        # 脆弱性とは（工事中・標準ライブラリ）。読み物「脆弱性から、全体を知る」の脆弱性の語の章を、言葉を変えずに移した概念ページ（2026-12-17）
+        ROOT / "knowledge/research/vulnerability/READER-vulnerability.md",
+        ROOT / "scripts/reader-vulnerability-template.html",
+        ROOT / "reader/vulnerability.html",
+        "flow",
+    ),
+    (
+        # 脆弱性を見つめる問いと、使う先（工事中・やり方）。読み物「脆弱性から、全体を知る」の問いと使う先の章を、言葉を変えずに移した（2026-12-17）
+        ROOT / "knowledge/research/via-vulnerability/READER-vulnerability-questions.md",
+        ROOT / "scripts/reader-vulnerability-questions-template.html",
+        ROOT / "reader/vulnerability-questions.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/beauty/READER-beauty.md",
         ROOT / "scripts/reader-beauty-template.html",
         ROOT / "reader/beauty.html",

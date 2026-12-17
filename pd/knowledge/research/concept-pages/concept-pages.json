@@ -658,6 +658,22 @@
       }
     },
     {
+      "id": "vulnerability",
+      "title": "脆弱性とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/vulnerability/READER-vulnerability.md",
+      "html": "pd/reader/vulnerability.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-17）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-17）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-17）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-17）"}
+      }
+    },
+    {
       "id": "effectuation",
       "title": "エフェクチュエーションとは",
       "type": "concept",
