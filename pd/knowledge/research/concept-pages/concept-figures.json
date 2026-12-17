@@ -259,19 +259,21 @@
       "page": "falling",
       "anchor": "READER-falling.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
       "purpose": "同じ一つの動きが、本人には起きていること（Being）のように感じられ、ほかの人からはしていること（Doing）に見えること",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「Falling とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：Falling（引かれてなってしまうこと）は、同じ一つの動きが、本人には起きていること（Being）のように感じられ、ほかの人からはしていること（Doing）に見えること。形：真ん中に、上から何かに引かれるように流れる一本の線を置き、その上に「Falling（引かれてなってしまうこと）」と名を付ける。左に「本人」、右に「ほかの人」と書いた小さな印を置く。本人の側に「起きていること（Being）のように感じられる」、ほかの人の側に「していること（Doing）に見える」と添える。本人とほかの人は、同じ大きさ・同じ明るさで描き、どちらが正しいかを感じさせない。縦横比は 16:9（横 1600px 以上）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にし、語を増やさない。入れる語（このページの「今の答え」と「一旦の定義」の言葉だけ）：Falling（引かれてなってしまうこと）、本人、ほかの人、起きていること（Being）のように感じられる、していること（Doing）に見える。入れてはならない語と形：場・波・縁・渦・束の五つの段（同じページの章「創造の5段階にあてはめると」の別の図が受け持つ）、駆動源の語、中動、Becoming を題にした語、能動と受動を両端に置いた一本の軸、四象限、箱や円を Being・矢印を Doing に当てる描き方（HOME の図の凡例の Being・Doing と取り違えやすいため）、人の顔、出典の無い新しい説明。依る正本：pd/knowledge/research/falling/READER-falling.md の冒頭の「今の答え」と、章「Falling を、一旦どう定義するか」の「一旦の定義」の、Being・Doing との違いで言う段。",
+      "prompt": null,
       "inputs": [
-        "READER-falling.md の冒頭の「今の答え」",
-        "READER-falling.md の章「Falling を、一旦どう定義するか」の、Being・Doing との違いで言う段"
+        "READER-falling.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-falling-definition.svg",
+      "alt": "Falling のクラス図。Falling は見る向きの一つで、Doing・Being と並ぶ三つ目の向き。性質は五つ：本人からは起きていること（Being）に感じられ、周りからはしていること（Doing）に見え、中身はなることと引き寄せられることを併せ、創造の段では場から渦まで、渦の前は私とは関わりなく見える。Love駆動開発（駆動源を Falling の側に見る）と自他と認知の円につながり、Becoming（名に選ばなかった語）・Doing・Being とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は三つ：されるだけの受け身と読まない、思わず行動に出ることと読まない、三つの区切りを厳密な分類と読まない。",
+      "caption": "Falling を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "今の答えか、一旦の定義の Being・Doing との違いで言う段を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "Falling のクラス図"
     },
     {
       "id": "defense-mechanisms-definition",
@@ -627,20 +629,22 @@
       "id": "effectuation-definition",
       "page": "effectuation",
       "anchor": "READER-effectuation.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
-      "purpose": "コーゼーションは結果から手段を選び（多くから一つへ）、エフェクチュエーションは手段から結果を選ぶ（一つから多くへ）、という向きの違い一点を見せる",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「エフェクチュエーションとは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：コーゼーションは、ある結果を与えられたものとし、その結果を作る手段の中から選ぶ（多くの手段から一つの結果へ）。エフェクチュエーションは、手段の組を与えられたものとし、その手段で作れるいくつもの結果の中から選ぶ（一つの手段の組から多くの結果へ）。形：左右に二つの図を並べる。左（コーゼーション）は、小さな丸の手段を四つほど左に置き、右の一つの結果へ線を集める。右（エフェクチュエーション）は、左に手段の組を一つの囲みで置き、右のいくつかの結果へ線を広げる。どちらか一方を優れたものに見せない。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。字は狭い画面でも読めるよう 28px 以上にし、語を増やさない。入れる語（このページの「今の答え」と「一旦の定義」の言葉だけ）：コーゼーション、エフェクチュエーション、手段、結果、選ぶ。入れてはならない語と形：五つの原則の比喩の名と絵（鳥・レモネード・キルト・飛行機）、成功や失敗を感じさせる印、出典の無い新しい説明。依る正本：pd/knowledge/research/effectuation/READER-effectuation.md の冒頭の「今の答え」と、章「エフェクチュエーションを、一旦どう定義するか」。",
+      "purpose": "エフェクチュエーションの輪郭を、一枚で見せる（手段から始め、作れる結果の中から選ぶ決め方の過程として）",
+      "prompt": null,
       "inputs": [
-        "READER-effectuation.md の冒頭の「今の答え」",
-        "READER-effectuation.md の章「エフェクチュエーションを、一旦どう定義するか」"
+        "READER-effectuation.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-effectuation-definition.svg",
+      "alt": "エフェクチュエーションのクラス図。エフェクチュエーションは決め方の過程の一つで、何を与えられたものとし、何の中から選ぶかで見る。性質は四つ：出発点は手元の手段の組、選ぶものはその手段で作れる結果、拠る論理は予測より制御、目標は願いから時間とともに生まれる。やるときの細かな知識・Love駆動開発・起業家の漸化式につながり、コーゼーション（結果を与え、手段から選ぶ）とは区別する。創造の5段階（保留）と段階の受け取られ方（工事中）の二つの切り口を実現する。制約は四つ：コーゼーションと二つに一つと読まない、熟練の起業家にもいつも正しいと読まない、成功の確率を上げる手順と読まない、作られる結果をよいものと読まない。",
+      "caption": "エフェクチュエーションを一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "エフェクチュエーションのクラス図"
     },
     {
       "id": "heart-sutra-definition",

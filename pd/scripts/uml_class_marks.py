@@ -192,7 +192,8 @@ def draw(m):
         ry += 80
     if m["interfaces"]:
         out.append(text(elbow + 8, ry - 8, "実現", 14, anchor="start", fill=MID))
-    wide = cx + cw / 2 + 30 > 820  # 中央の箱が広いと、右に注の場所が無い。注は図の下の段に置く
+    # 中央の箱が広いか、制約の文が右の注の箱（幅 360）に収まらないときは、注を図の下の段に置く
+    wide = cx + cw / 2 + 30 > 820 or any((len(c) + 2) * 17 + 32 > 360 for c in m["constraint"])
     if m["constraint"] and not wide:
         ny = ry + 10
         nh = 24 + 32 * len(m["constraint"])
