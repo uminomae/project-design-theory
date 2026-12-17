@@ -186,6 +186,12 @@
     animation: home-intro-in 1.3s ease 5.3s backwards;
 }
 
+/* 始まりの間、まだ見えていない題の欄・図・左下の文は押せない（透明でも押せる所に重なっているため）。
+   飛ばすために押したときは、指やボタンを離してその押しの click が済むまで html.home-intro-hold で押せないままにする（2026-12-17）。 */
+:is(.home-intro, .home-intro-hold) #hero :is(.hero-masthead, .hero-gallery, .hero-notice) {
+    pointer-events: none;
+}
+
 @keyframes home-intro-title {
     0% { opacity: 0; filter: blur(4px); }
     16% { opacity: 1; filter: blur(0); }
