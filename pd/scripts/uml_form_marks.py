@@ -5,7 +5,9 @@
   1 列目の行＝約束を満たす見方（Realization）。見方ごとに「（見方）では…」で始まる章か、見方の名だけの章・小見出し（## か ###）が、その実現の中身。
 - テストコード <!--UML:tests 約束の名-->：何を確かめるページか。印のあとの最初の章の見出し＝使う前の制約（Constraint）、
   太字で始まる箇条（- **…**）＝使うときの条件、ページの表の 1 列目の行＝確かめる場合（テストの件）。
-  確かめる場合は、アダプタのページのどれかの表の 1 列目と、同じ並びでなければならない（片方だけ増えたら止める）。
+  確かめる場合を JSON の正本から組むページは、その一覧の印（JSON_CASES）から JSON の名を読む。
+  約束を置いたアダプタがあれば、確かめる場合は、そのページのどれかの表の 1 列目と同じ並びでなければならない（片方だけ増えたら止める）。
+  まだ無ければ止めず、対の約束が無いと知らせる。
 - 記録 <!--UML:instances 型の名-->：印のあとの章（「このページ」で始まる章の手前まで）＝同じ型の、時ごとの姿
   （InstanceSpecification）。並び＝時の順。枠の値は見出しから読めないので、要る章にだけ <!--UML:slot 枠 = 値--> を手で置く。
 """
@@ -78,6 +80,19 @@ def interface(md):
     return {"name": name, "ops": head[1:], "realizations": real, "tables": [[r[0] for r in b if r] for _, b in tables(md)]}
 
 
+# 確かめる場合を md の表でなく JSON の正本から組むページの印 → その JSON から名を読む関数（2026-12-17）
+# ページには、同じ JSON から組んだ一覧がもう出ている。表を二つ置かず、正本を一つに保つ
+def _method_names():
+    import json
+    from pathlib import Path
+    p = Path(__file__).resolve().parent.parent / "knowledge/research/method-conditions/method-conditions.json"
+    return [m["name"] for m in json.loads(p.read_text(encoding="utf-8"))["methods"]]
+
+
+# 組み立ての中では、印が先に一覧の HTML（id="mc-index"）に置き換わっていることがある。どちらでも読む
+JSON_CASES = {"<!--METHOD-INDEX-->": _method_names, 'id="mc-index"': _method_names}
+
+
 def tests(md):
     name = one(md, "tests")
     rest = md.split(f"<!--UML:tests {name}-->", 1)[1]
@@ -85,11 +100,16 @@ def tests(md):
     if not h:
         raise ValueError("tests の印のあとに章が無い")
     t = tables(rest)
-    if not t:
+    src = next((f for k, f in JSON_CASES.items() if k in rest), None)
+    if src:
+        cases = src()
+    elif t:
+        cases = [r[0] for r in t[0][1] if r]
+    else:
         raise ValueError("tests の印のあとに、確かめる場合の表が無い")
     return {"name": name, "constraint": h.group(1).strip(),
             "conditions": re.findall(r"^- \*\*(.+?)\*\*", rest, re.M),
-            "cases": [r[0] for r in t[0][1] if r]}
+            "cases": cases, "from_json": bool(src)}
 
 
 def instances(md):
@@ -179,6 +199,8 @@ def _draw_interface_tall(a, W, ix, iw, top, b):
 def draw_tests(t):
     """使う前の制約・使うときの条件・確かめる場合"""
     W, cw, cols = 1200, 265, 2
+    if max((len(c) for c in t["cases"]), default=0) > 14:  # 長い名は一列に（はみ出さない）
+        cw, cols = 540, 1
     b = [_box(20, 20, 560, 70, fill="#fffbea"), _t(300, 50, "{" + t["constraint"] + "}", 17),
          _t(300, 76, "«constraint»・使う前の制約", 14, fill=MUTE),
          _box(20, 110, 560, 40 + 30 * len(t["conditions"])), _t(300, 138, "使うときの条件", 16, weight="bold")]
@@ -188,8 +210,9 @@ def draw_tests(t):
     for i, c in enumerate(t["cases"]):
         x, y = 640 + (i % cols) * (cw + 10), 90 + (i // cols) * 44
         b += [_box(x, y, cw, 36, fill="#f8fafc", sw=1.3), _t(x + cw / 2, y + 24, c, 15)]
-    H = 90 + ((len(t["cases"]) + 1) // cols) * 44 + 50
-    b.append(_t(910, H - 20, f"確かめる場合 {len(t['cases'])}：約束を置いたページの表と同じ並び", 14, fill=MUTE))
+    H = 90 + ((len(t["cases"]) + cols - 1) // cols) * 44 + 50
+    note = "手法の一覧（正本の JSON）から" if t.get("from_json") else "約束を置いたページの表と同じ並び"
+    b.append(_t(910, H - 20, f"確かめる場合 {len(t['cases'])}：{note}", 14, fill=MUTE))
     return _svg(W, max(H, 190 + 30 * len(t["conditions"])), b)
 
 

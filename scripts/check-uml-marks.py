@@ -52,6 +52,7 @@ def md_files():
 
 def main():
     errs = []
+    notes = []  # 止めない知らせ
     figs = {f["id"]: f for f in json.loads(FIGURES.read_text(encoding="utf-8"))["figures"]}
     marked = {}
     practice = {}
@@ -177,7 +178,7 @@ def main():
     faces = {v["name"]: (rel, v) for rel, v in form["interface"].values()}
     for page, (rel, t) in form["tests"].items():
         if t["name"] not in faces:
-            errs.append(f"{rel}：確かめる約束「{t['name']}」を、どのアダプタも <!--UML:interface …--> で置いていない")
+            notes.append(f"{rel}：確かめる約束「{t['name']}」を置いたアダプタは、まだ無い（対の約束は後に置く）")
         elif t["cases"] not in faces[t["name"]][1]["tables"]:
             errs.append(f"{rel}：確かめる場合の表の 1 列目が、{faces[t['name']][0]} のどの表の 1 列目とも合わない（片方だけ増えたか、並びが違う）")
 
@@ -186,6 +187,8 @@ def main():
         return 1
     print(f"OK：UML の印のあるページ 概念 {len(marked)} 枚・やり方 {len(practice)} 枚・"
           f"アダプタ {len(form['interface'])} 枚・テストコード {len(form['tests'])} 枚・記録 {len(form['instances'])} 枚")
+    for n in notes:
+        print("知らせ：" + n)
     return 0
 
 
