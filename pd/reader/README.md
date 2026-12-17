@@ -162,7 +162,7 @@
 | `shelf-org.html` | `knowledge/research/reader-shelves/READER-shelf-org.md`（経営学と金融を見るページ。独立ページの題と一行の説明を並べただけのページ。HOME のモジュールの「経営学と金融」の見出しから張る・2026-11-26 に数と組織を見るページ〔shelf-number-org〕を分けた） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
 | `shelf-translations.html` | `knowledge/research/reader-shelves/READER-shelf-translations.md`（原典を日本語で読む。独立ページの題と一行の説明を並べただけのページ。HOME の「独立ページ」の節の見出しから張る・付箋帳 i20261119004012n6t） | flow（トップと同じ Menu。章は最初から開く。並べたページの多くが工事中のあいだは noindex） |
 | `abilities.html` | `knowledge/research/reader-shelves/READER-abilities.md`（能力とは。能力のジャンルの入口。思考とは・頭脳の能力は、どう分けられてきたか〔テストで測る能力＝一部〕・新しく注目されている能力・#206 の M5・M6〔工事中の名前と問い〕・メタ認知とは・AI の時代に、差になるスキルは何かを、題と答える問い一行で並べる。HOME の「モジュール」の小見出し「能力とは」から張る・pjdhiro 2026-11-26「能力という上位概念の下に思考がありますね」） | flow（トップと同じ Menu。章は最初から開く。工事中のあいだは noindex） |
-| `man.html` | `knowledge/research/man/READER-man.md`（このサイトの man。数学の関数を man ページの形の説明書で並べるガイド。最初の一件は exp(z)。各 man から定義と解説のページへ、そのページからここへ戻す。HOME の「数と回転」と、数と回転を見るページから張る・DESIGN-INTENT G4・pjdhiro 2026-11-26「ガイドのような独立ページを作って、そこからリンクさせるのがいいと思うけど」） | flow（トップと同じ Menu。章は最初から開く。工事中のあいだは noindex） |
+| `man.html` | `knowledge/research/man/READER-man.md`（数学の関数の man。数学の関数を man ページの形の説明書で並べるガイド。最初の一件は exp(z)。各 man から定義と解説のページへ、そのページからここへ戻す。HOME の「数と回転」と、数と回転を見るページから張る・DESIGN-INTENT G4・pjdhiro 2026-11-26「ガイドのような独立ページを作って、そこからリンクさせるのがいいと思うけど」） | flow（トップと同じ Menu。章は最初から開く。工事中のあいだは noindex） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 
