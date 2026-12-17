@@ -21,7 +21,34 @@ export function runHeroIntro() {
         document.dispatchEvent(new Event('home-intro-reveal'));
     }
 
-    function finish() {
+    // 始まりの間に押した一回は、飛ばすための押しとして使い、図のリンクには渡さない（2026-12-17）。
+    // 始まりの間は CSS で図の側を押せなくしてある。押して飛ばしたときは、離してその押しの click が済むまで
+    // html.home-intro-hold で押せないままにする（タップの click は離したときの位置で行き先が決まるため。長押しでも漏らさない）。
+    const RELEASE_EVENTS = ['pointerup', 'pointercancel', 'touchend', 'touchcancel'];
+
+    function holdUntilRelease() {
+        root.classList.add('home-intro-hold');
+        let timer = 0;
+        function release() {
+            clearTimeout(timer);
+            root.classList.remove('home-intro-hold');
+            RELEASE_EVENTS.forEach(type => window.removeEventListener(type, onUp, true));
+            window.removeEventListener('click', onClick, true);
+        }
+        // 離したあとの click は、同じ流れか少し後に来る。来なければ（指で動かしたときなど）少し待って外す。
+        function onUp() {
+            clearTimeout(timer);
+            timer = setTimeout(release, 400);
+        }
+        function onClick() {
+            setTimeout(release, 0);
+        }
+        RELEASE_EVENTS.forEach(type => window.addEventListener(type, onUp, { capture: true, passive: true }));
+        window.addEventListener('click', onClick, { capture: true, passive: true });
+    }
+
+    function finish(event) {
+        if (event && (event.type === 'pointerdown' || event.type === 'touchstart')) holdUntilRelease();
         reveal();
         clearTimeout(fallback);
         root.classList.remove('home-intro');
@@ -42,5 +69,5 @@ export function runHeroIntro() {
     notice?.addEventListener('animationend', onEnd);
     SKIP_EVENTS.forEach(type => window.addEventListener(type, finish, { capture: true, passive: true }));
     // アニメが走らない環境（背面のタブなど）でも、印を残さない。
-    fallback = setTimeout(finish, 6000);
+    fallback = setTimeout(() => finish(), 8000);
 }

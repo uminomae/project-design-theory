@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ナレッジタイプの印から、種類ごとのページの数を出す（DESIGN-page-kinds.md §0・§4。2026-12-17）。
 
-数は設計書に書かず、この出力を正本にする。公開ページの原稿は、出力の日付と範囲を添えて写す。
+層 2 の数と、層 1 × 層 2 の組の数を出す。数は設計書に書かず、この出力を正本にする。公開ページの原稿は、出力の日付と範囲を添えて写す。
 対象のファイルは scripts/check-page-kinds.py と同じ（git が追う公開の HTML）。
 
   python3 scripts/count-page-kinds.py            # pd（日本語・英語の別）と、cs・as・ks
@@ -18,13 +18,15 @@ spec = importlib.util.spec_from_file_location("cpk", os.path.join(HERE, "check-p
 cpk = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(cpk)
 
-ORDER = ["readme", "map", "proc", "std-lib", "own-lib", "ext-lib", "adapter", "test", "app", "log", "other", "outside"]
+ORDER = ["map", "proc", "std-lib", "own-lib", "ext-lib", "adapter", "test", "log", "other", "outside"]
+PLACE_ORDER = ["readme", "docs", "src", "bin", "outside"]
 
 
 def value(path):
     with open(path, encoding="utf-8") as fh:
-        r = cpk.roles(fh.read())
-    return r[0] if len(r) == 1 else "?"
+        s = fh.read()
+    r = cpk.roles(s)
+    return (r[0] if len(r) == 1 else "?"), cpk.place(s)
 
 
 def main():
@@ -35,7 +37,8 @@ def main():
     for f in pd + other:
         top = f.split("/")[0]
         lang = "en" if os.path.basename(f)[:-5].endswith("-en") else "ja"
-        rows.append((top, lang, value(f), f))
+        v, pl = value(f)
+        rows.append((top, lang, v, f, pl))
     if len(sys.argv) == 3 and sys.argv[1] == "--list":
         for r in sorted(x for x in rows if x[2] == sys.argv[2]):
             print(r[3])
@@ -52,6 +55,16 @@ def main():
         print(f"| {v} | {a} | {b} | {d} | {a + b + d} |")
     print(f"| 計 | {tot['a']} | {tot['b']} | {tot['d']} | {sum(tot.values())} |")
     print("英語版は名前が -en のページ。種類の外（outside）は転送・404・しまったもの・開発用の見本。")
+    print()
+    print("# 置き場（層 1）× ナレッジタイプ（層 2）の組（英語版・cs・as・ks も入れた計）")
+    vs = [v for v in ORDER if any(r[2] == v for r in rows)]
+    print("| 置き場 | " + " | ".join(vs) + " | 計 |")
+    print("|---" * (len(vs) + 2) + "|")
+    pc = Counter((r[4], r[2]) for r in rows)
+    for pl in PLACE_ORDER:
+        n = [pc[(pl, v)] for v in vs]
+        print(f"| {pl} | " + " | ".join(str(x) if x else "" for x in n) + f" | {sum(n)} |")
+    print("空きの升は、その組が出てこないもの。")
 
 
 if __name__ == "__main__":

@@ -191,6 +191,17 @@ export function createHeroGallery(root) {
     }
 
     steps.forEach(button => button.addEventListener('click', () => show(Number(button.dataset.galleryStep), true)));
+    // 図と問いの文字を押しても、下のリンク（.hero-gallery__action）と同じページへ行く（2026-12-17）。
+    // 読み上げとキーの操作は下のリンク一つに保ち、ここは押す所を広げるだけにする。文字を選んでいるときは飛ばない。
+    slideArea.addEventListener('click', (event) => {
+        if (event.defaultPrevented || event.button !== 0) return;
+        if (event.target.closest('a, button, input, select, textarea')) return;
+        if (String(getSelection?.() || '')) return;
+        const link = event.target.closest('[data-gallery-slide]')?.querySelector('.hero-gallery__action[href]');
+        if (!link) return;
+        if (event.metaKey || event.ctrlKey || event.shiftKey) window.open(link.href, '_blank', 'noopener');
+        else location.href = link.href;
+    });
     pause?.addEventListener('click', () => {
         paused = !paused;
         pause.setAttribute('aria-pressed', String(paused));
