@@ -1,0 +1,217 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://uminomae.github.io/project-design-theory/schema/page-marks.json",
+ "title": "Page marks of Project Design Theory",
+ "description": "このサイトの公開ページの head に書く印の値と意味。生成物（scripts/build-pages-json.py）で、値と意味の正本は設計図書：https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/DESIGN-page-kinds.md",
+ "$defs": {
+  "knowledgeType": {
+   "description": "<meta name=\"pd-knowledge-type\">。ナレッジタイプ（層 2）。設計図書 §4",
+   "oneOf": [
+    {
+     "const": "map",
+     "title": "目次",
+     "description": "ファサード・map。ライブラリの索引（用語集）も含む"
+    },
+    {
+     "const": "proc",
+     "title": "やり方（手順書）",
+     "description": "実装（関数本体）。手順が書いてある"
+    },
+    {
+     "const": "std-lib",
+     "title": "標準ライブラリ",
+     "description": "API のような名前だけ。実装は無い。処理の手順から呼ばれるときの、言葉の意味を書く。人類の辞書に名称があり、一般語として誰もが使える語"
+    },
+    {
+     "const": "own-lib",
+     "title": "自作ライブラリ",
+     "description": "同じく名前だけで、実装は無い。このサイトが立てた独自の語・見立て・仮説（一般の辞書に無い）"
+    },
+    {
+     "const": "ext-lib",
+     "title": "外部ライブラリ",
+     "description": "外の著者が立てた語と論を持ち込んだもの。原典の訳と、外の論の概念ページの二つがある"
+    },
+    {
+     "const": "adapter",
+     "title": "アダプタ",
+     "description": "アダプタ。外部ライブラリや標準ライブラリ（一般の語）を、このシステムの切り口（駆動源・創造の五段階など）で使えるようにつなぐ。一般の語の誤解を解く・足す・補うのも含む"
+    },
+    {
+     "const": "test",
+     "title": "テストコード",
+     "description": "型チェック・テスト・例外。使う前の条件、使いながら当てる問い、取り違え（§7.3）。ほかの実装と並べて輪郭を見る差分テストも含む"
+    },
+    {
+     "const": "log",
+     "title": "記録",
+     "description": "ログ。体験・作業・読書の記録"
+    },
+    {
+     "const": "other",
+     "title": "その他",
+     "description": "―"
+    },
+    {
+     "const": "outside",
+     "title": "種類の外",
+     "description": "転送・404・しまったもの・開発用の見本・生成の記録。層 1 の外（outside）と必ず組になる"
+    }
+   ]
+  },
+  "knowledgePlace": {
+   "description": "<meta name=\"pd-knowledge-place\">。置き場（層 1）。設計図書 §4.0",
+   "oneOf": [
+    {
+     "const": "readme",
+     "title": "説明（README）",
+     "description": "このサイトが何で、どう使い、どこに何があるか"
+    },
+    {
+     "const": "docs",
+     "title": "設計の文書（docs/）",
+     "description": "サイトそのものの設計・構造・外の枠組みとの対応"
+    },
+    {
+     "const": "src",
+     "title": "本体（src/）",
+     "description": "論・語・手順・記録"
+    },
+    {
+     "const": "bin",
+     "title": "道具（bin/）",
+     "description": "入力を受けて結果を返す道具"
+    },
+    {
+     "const": "outside",
+     "title": "外（種類の外）",
+     "description": "古い URL からの転送など"
+    }
+   ]
+  },
+  "authorship": {
+   "description": "<meta name=\"pd-knowledge-authorship\">。文責＝人間のチェックの程度。設計図書 §4.2",
+   "oneOf": [
+    {
+     "const": "pjdhiro-view",
+     "description": "問いも、答えの芯にある見方（立てた語・像・物差し・体験）も pjdhiro のもの。Claude は調べて書く"
+    },
+    {
+     "const": "pjdhiro-question",
+     "description": "問いは pjdhiro のもの。答えは Claude が研究を調べて組んだ"
+    },
+    {
+     "const": "claude-request",
+     "description": "pjdhiro の依頼で Claude が作り、pjdhiro のチェックが入ったと確かめられないもの"
+    },
+    {
+     "const": "claude-own",
+     "description": "Claude 自身の読み（サイトを描いた図・外の物差しで測った評価・読む向き）"
+    },
+    {
+     "const": "external",
+     "description": "問いも論も外の著者のもの（原典の訳・原典の写し）"
+    },
+    {
+     "const": "outside",
+     "description": "種類の外のページ（ナレッジタイプの outside と組）"
+    }
+   ]
+  },
+  "status": {
+   "description": "<meta name=\"pd-page-status\">。ページの状態。設計図書 §10.1",
+   "oneOf": [
+    {
+     "const": "draft",
+     "title": "工事中",
+     "description": "帯の状態の行が「工事中」のページ"
+    },
+    {
+     "const": "beta",
+     "title": "随時更新中（ベータ版）",
+     "description": "帯の状態の行が「随時更新中（ベータ版）」のページ"
+    }
+   ]
+  },
+  "page": {
+   "type": "object",
+   "required": [
+    "url",
+    "path",
+    "title",
+    "lang",
+    "knowledgeType",
+    "knowledgePlace",
+    "authorship"
+   ],
+   "properties": {
+    "url": {
+     "type": "string",
+     "format": "uri"
+    },
+    "path": {
+     "type": "string",
+     "description": "repo の中の道"
+    },
+    "title": {
+     "type": "string"
+    },
+    "lang": {
+     "type": "string"
+    },
+    "knowledgeType": {
+     "$ref": "#/$defs/knowledgeType"
+    },
+    "knowledgePlace": {
+     "$ref": "#/$defs/knowledgePlace"
+    },
+    "authorship": {
+     "$ref": "#/$defs/authorship"
+    },
+    "status": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/status"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "description": "null は帯に状態の行が無いページ"
+    },
+    "version": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "題の隣の版（ver. 1.xxx の数）。null は版の無いページ"
+    },
+    "parents": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "format": "uri"
+     },
+     "description": "このページを呼ぶ目次（map）のページ"
+    },
+    "calls": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "format": "uri"
+     },
+     "description": "本文からリンクで呼ぶ、ほかの公開のページ"
+    }
+   }
+  }
+ },
+ "type": "object",
+ "properties": {
+  "pages": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/page"
+   }
+  }
+ }
+}

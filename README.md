@@ -148,6 +148,8 @@ HOME の目次の背骨は、Falling（引かれてなってしまうこと）�
 - `docs/`：この repo 全体の方針と規約
 - `redirects/`：今までの URL を今の場所へ送る転送ページの雛形（`python3 redirects/build.py`）
 
+ソフトウェアとして見たときの大きなかたまり（C4 の container）と、その正本へのリンクは `ARCHITECTURE.md`。公開ページごとの種類と依存の一覧（機械向け）は `pd/pages.json`。
+
 ## 手元で見る
 
 `bash scripts/serve.sh [port]`（既定 3001）。公開と同じ並びで配ります（`/` が pd、`/as/`・`/ks/`・`/cs/`、`/wiki/`）。`/wiki/` は `pd/quartz` で `npm ci` を済ませたときだけ作ります。

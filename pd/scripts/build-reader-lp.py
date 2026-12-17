@@ -2548,6 +2548,8 @@ def main() -> None:
     # 読み物を作り直したら、ページの概要（モーダル）とサイト内検索の索引も作り直す。新しいページはここで自動で入る（2026-12-10）
     for script in ("build-page-summaries.py", "build-search-index.py"):
         subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / script)], check=True)
+    # ページの部品表（pd/pages.json）と印の値の schema も作り直す（2026-12-18）
+    subprocess.run([sys.executable, "-I", str(ROOT.parent / "scripts" / "build-pages-json.py")], check=True)
     update_sitemaps()
 
 

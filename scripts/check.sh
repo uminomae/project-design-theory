@@ -61,6 +61,9 @@ run "pd：心の現状分析手法を自他と認知の円に重ねた図が正�
 run "pd：サイト内検索の索引（題・見出し・本文）が今のページと合う" python3 -I pd/scripts/build-search-index.py --check
 # 記事を束ねるガイドページ（reader/shelf-ai-collab.html・-en）のカードが、記事の HTML と正本 JSON（ai-collab-articles.json）から組んだものと合うか。
 # 記事を直してガイドページを作り直し忘れると止める（2026-12-13）
+# ページの部品表（pd/pages.json）と印の値の schema（pd/schema/page-marks.json）が、今のページと設計図書の表から作ったものと合うか。
+# 読み物は build-reader-lp.py の終わりで作り直す。手書きのページ（cs・as・ks・HOME）を直したら手で回す（2026-12-18）
+run "pd：ページの部品表と印の値の schema が今のページと合う" python3 -I scripts/build-pages-json.py --check
 run "pd：AI 協働のやり方のガイドページのカードが、記事と合う" python3 -I pd/scripts/article_cards_markup.py --check
 run "pd：HOME の木が独立ページを網羅" python3 -I pd/scripts/home-coverage-check.py
 run "pd：src の JavaScript の構文" bash -c 'git ls-files -z "pd/src/*.js" "pd/src/*.mjs" | xargs -0 -n1 node --check'
