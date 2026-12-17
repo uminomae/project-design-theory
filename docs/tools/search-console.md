@@ -2,6 +2,8 @@
 
 検索に出すページを公開したら、Claude が Google Search Console で URL 検査を回し、インデックス登録をリクエストしてよい（pjdhiro 2026-12-13）。
 
+SEO を済ませたページは、main に出したあと、インデックス登録のリクエストまでを一組の作業にする。SEO を済ませた記録（`docs/page-ledger-seo.tsv`）を足すときは、同じ作業でリクエストし、結果を記録に書く（2026-12-17）。
+
 ## してよいこと
 
 - pjdhiro の Chrome（Claude in Chrome）で、pjdhiro がすでにサインインしている Search Console を開く。プロパティは `https://uminomae.github.io/`（このサイトはその下にある。`…/project-design-theory/` だけのプロパティは無い）。
