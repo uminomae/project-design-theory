@@ -48,11 +48,12 @@
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 <polyline points="846.0,244.0 890,244.0 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<rect x="930" y="120" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1055" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text x="1055" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
-<polyline points="846.0,244.0 890,244.0 890,148 914.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,148 L914.0,156.0 L914.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="898" y="192" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
+<rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<polyline points="846.0,244.0 890,244.0 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="898" y="212" font-size="14" text-anchor="start" fill="#334155">実現</text>
 <polyline points="600,596 600.0,416.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,400.0 L608.0,416.0 L592.0,416.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="612" y="588" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 分野ごとの言い方</text>
 <line x1="12" y1="596" x2="1035.0" y2="596" stroke="#334155" stroke-width="2"/>

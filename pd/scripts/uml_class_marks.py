@@ -14,7 +14,7 @@
   （分類には収まらない所が必ず出る・分けた数を前もって決めない）。
 - <!--UML:instance 名 | 枠=値・枠=値 | 種類-->：InstanceSpecification。この Class の実例。図では下の段に、名に下線を引いて並べる。
 - 部品の印 <!--CP:five-stages--> と <!--CP:stage-reception--> があれば、サイト共通の二つの «interface» を実現する、と描く。
-  印のすぐ下が「🚧」なら工事中、「該当無し」なら該当無しと、箱の下に添える（実現の線は、どちらでも描く）。
+  印のすぐ下が「🚧」なら工事中、「該当無し」なら該当無し、最初の文が保留を言うなら保留と、箱の下に添える（実現の線は、どれでも描く）。
 
 使い方：python3 -I pd/scripts/uml_class_marks.py pd/knowledge/research/<page>/READER-<page>.md <出力の svg>
 """
@@ -71,6 +71,8 @@ def state(md, cid):
             return "工事中"
         if ln.startswith("該当無し"):
             return "該当無し"
+        if "保留" in ln.split("。")[0]:  # 材料を置き、当てはめを保留している（最初の文で言う）
+            return "保留"
         return ""
     return ""
 
