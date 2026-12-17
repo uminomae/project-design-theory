@@ -1,4 +1,4 @@
-<details id="fig-intrinsic-motivation-uml-props" data-peek hidden><summary>七つの誤解の図のプロパティ</summary>
+<details id="fig-intrinsic-motivation-misreadings-uml-props" data-peek hidden><summary>七つの誤解の図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
 - ページの種類（ナレッジタイプ）：アダプタ（interface の印）
@@ -10,9 +10,9 @@
 
 </details>
 
-<p class="fig-title"><b>七つの誤解の図</b> <a class="info-i" href="#fig-intrinsic-motivation-uml-props" aria-label="七つの誤解の図のプロパティ"></a></p>
+<p class="fig-title"><b>七つの誤解の図</b> <a class="info-i" href="#fig-intrinsic-motivation-misreadings-uml-props" aria-label="七つの誤解の図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-intrinsic-motivation-uml" data-zoom data-zoom-title="七つの誤解の図">
+<figure class="glow-card reader-figure concept-figure" id="fig-intrinsic-motivation-misreadings-uml" data-zoom data-zoom-title="七つの誤解の図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 622" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 誤解を、欠けの駆動で解くの図。操作は三つ：足場になる理論の言葉・原典に書かれていること・Love駆動開発の見方では。内発的動機の七つの誤解が、点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <rect x="380" y="20" width="440" height="172" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

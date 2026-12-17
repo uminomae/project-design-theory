@@ -408,7 +408,7 @@ container は、システムが働くために、どこかで動いているか�
 - 一枚に目的が混ざるときは、多い方でページの種類を決め、ほかの目的の所は章にする（Claude の案）。
 - 三つに収まらないものが出たら、ここに足す。今の候補は、主張の限界や外れた例を見せるために引くもの。テストコード（差分テスト・例外）の役目と重なるので、四つ目には立てていない（Claude・2026-12-17）。
 
-見直した結果（pjdhiro・2026-12-17・決めた）：アダプタの印の 13 枚を、引いた目的で見直した。翻訳に当たる 10 枚（mintzberg-schools・business-words・fear-stages-personality・intrinsic-motivation・stages-defense・emotion-sphere・man・site-c4・site-uml・site-dita）はアダプタのまま。翻訳には二つの向きがある：外の論をこのサイトの切り口へ移す（前の七枚）と、このサイトを外の枠の言葉で描く（site の三枚）。三枚は移した：self-stage-circle は自作の語（能動・受動・Falling）の概念の説明なので自作ライブラリ。site-knowledge-type は外の論を引かず、自作の概念を当てた数と当てはまるかが手に残るのでテストコード。talent-management は O*NET の四つの働きでこのサイトを測り、判定が手に残るのでテストコード。約束の表を持つのは mintzberg-schools・business-words・fear-stages-personality の三枚で、ほかの七枚は下の 2・3 が無い。
+見直した結果（pjdhiro・2026-12-17・決めた）：アダプタの印の 13 枚を、引いた目的で見直した。翻訳に当たる 10 枚（mintzberg-schools・business-words・fear-stages-personality・intrinsic-motivation（2026-12-18 に分けた。誤解を解く章はアダプタの intrinsic-motivation-misreadings へ、定義は標準ライブラリの intrinsic-motivation に残した）・stages-defense・emotion-sphere・man・site-c4・site-uml・site-dita）はアダプタのまま。翻訳には二つの向きがある：外の論をこのサイトの切り口へ移す（前の七枚）と、このサイトを外の枠の言葉で描く（site の三枚）。三枚は移した：self-stage-circle は自作の語（能動・受動・Falling）の概念の説明なので自作ライブラリ。site-knowledge-type は外の論を引かず、自作の概念を当てた数と当てはまるかが手に残るのでテストコード。talent-management は O*NET の四つの働きでこのサイトを測り、判定が手に残るのでテストコード。約束の表を持つのは mintzberg-schools・business-words・fear-stages-personality の三枚で、ほかの七枚は下の 2・3 が無い。
 
 ### 翻訳のアダプタに置くもの（案・Claude・2026-12-17）
 
