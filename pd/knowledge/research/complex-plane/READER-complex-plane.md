@@ -2,7 +2,7 @@
 
 <div class="reader-lead glow-card" id="cp-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>複素数が関わる数学の法則を、分野で絞らずに並べた目次です。</p>
-<p>はじめに読むなら、入口に「<a href="euler-unfolded.html">オイラーの等式が、たたんだもの</a>」、おさらいに「<a href="angle-rotation.html">角度とは</a>」と「<a href="rotation-multiplication.html">回転の掛け算とは</a>」があります。関数の説明書は「<a href="man.html">人類の man</a>」に集めています。</p>
+<p>はじめに読むなら、入口に「<a href="euler-unfolded.html">オイラーの等式が、たたんだもの</a>」、おさらいに「<a href="angle-rotation.html">角度とは</a>」と「<a href="rotation-multiplication.html">回転の掛け算とは</a>」があります。関数の説明書は「<a href="man.html">このサイトの man</a>」に集めています。</p>
 <p>数直線と直角に交わるもう一本の軸を扱う道具（虚軸・四元数・時間と空間・交流など）を、素朴な言葉と数学の二段で並べた一覧は「<a href="orthogonal-axis-tools.html">直交する軸とは</a>」にあります。</p>
 </div>
 
