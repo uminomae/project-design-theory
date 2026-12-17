@@ -4,10 +4,11 @@
 元の図（同じ原稿の SVG）の箱の名前を、おまけの章の辞書の表で置き換えるだけ。
 図の形・数・説明の文は変えない。辞書に無い名前は、元の名前のまま残す。
 元の図は四枚（ナレッジタイプ・container・UML・DITA）。図ごとに辞書と印が一組ある。
+ナレッジタイプの図は、ゲームワールドモデルの辞書（key は world）でも、もう一枚に読み替える（2026-12-17）。
 
   python3 -I pd/scripts/build-grimoire-figure.py
 
-原稿の印の間を書き換える（key は空・c4・uml・dita）：
+原稿の印の間を書き換える（key は空・c4・uml・dita・world）：
   <!-- grimoire-dict{-key}:start --> … <!-- grimoire-dict{-key}:end -->      辞書の表（正本。手で直す）
   <!-- grimoire-figure{-key}:start --> … <!-- grimoire-figure{-key}:end -->  図（この道具が書く）
 """
@@ -20,12 +21,13 @@ SRC = ROOT / "knowledge/research/site-about/READER-site-architecture.md"
 SEP = "　"  # 図の箱の題の、名前と数の間の全角の空き
 HEADERS = {"ページの種類", "元の箱"}
 
-# key：(元の図の題, 魔導書の図の題, 元の図の id を分ける後ろの字, 元の種類を [ ] に出すか)
+# key：(元の図の題, 読み替えた図の題, 元の図の id を分ける後ろの字, 元の種類を [ ] に出すか, 読み替えた名前の呼び方)
 FIGURES = {
-    "": ("ナレッジタイプの図", "魔導書の図", "G", True),
-    "c4": ("container の図", "魔導書の container の図", "G", False),
-    "uml": ("UML の図", "魔導書の UML の図", "G", False),
-    "dita": ("DITA の図", "魔導書の DITA の図", "G", False),
+    "": ("ナレッジタイプの図", "魔導書の図", "G", True, "魔導書での名前"),
+    "c4": ("container の図", "魔導書の container の図", "G", False, "魔導書での名前"),
+    "uml": ("UML の図", "魔導書の UML の図", "G", False, "魔導書での名前"),
+    "dita": ("DITA の図", "魔導書の DITA の図", "G", False, "魔導書での名前"),
+    "world": ("ナレッジタイプの図", "ゲームワールドモデルの図", "W", True, "ゲームワールドモデルでの名前"),
 }
 
 
@@ -86,7 +88,7 @@ def convert(svg: str, d: dict, key: str, src_title: str) -> str:
         new = ident + FIGURES[key][2]
         svg = svg.replace(f'id="{ident}"', f'id="{new}"').replace(f"url(#{ident})", f"url(#{new})")
     svg = re.sub(r'aria-label="[^"]*"',
-                 f'aria-label="{src_title}の箱の名前を、魔導書での名前に置き換えた図。'
+                 f'aria-label="{src_title}の箱の名前を、{FIGURES[key][4]}に置き換えた図。'
                  + "・".join(f"{k}は{v}" for k, v in d.items()) + '"', svg, count=1)
     return svg
 
@@ -94,7 +96,7 @@ def convert(svg: str, d: dict, key: str, src_title: str) -> str:
 def main() -> None:
     md = SRC.read_text(encoding="utf-8")
     new = md
-    for key, (src_title, title, _, _) in FIGURES.items():
+    for key, (src_title, title, *_) in FIGURES.items():
         d = read_dict(new, key)
         m = re.search(rf'<figure data-zoom data-zoom-title="{re.escape(src_title)}">(<svg.*?</svg>)</figure>', new, re.S)
         if not m:
