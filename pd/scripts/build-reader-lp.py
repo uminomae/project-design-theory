@@ -22,6 +22,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
+# 頭の注意書きの状態の行の形（docs/rules/writing.md §6-7・§6-8 の 3。DESIGN-page-kinds.md §10.2 の 3）
+STATUS_LINE = {
+    "ja": {"draft": "状態：🚧 <b>工事中</b>です{a}。", "beta": "状態：<b>随時更新中（ベータ版）</b>です{a}。"},
+    "en": {"draft": "Status: 🚧 <b>Under construction</b>{a}.", "beta": "Status: <b>Updated over time (beta)</b>{a}."},
+}
+
 # (正本 MD, テンプレート, 出力 HTML, style)。ページ追加時はここに1行足し、reader/README.md の表も更新する
 # style:
 #   "glow" … three-and-seven 型（透過記事＋要素ごとの glow-card、<!--TOC--> にインライン目次）
@@ -2301,6 +2307,20 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     if "<!--LAST-REVIEW-->" in page:
         import review_log
         page = page.replace("<!--LAST-REVIEW-->", review_log.render_ja(OUT.name))
+    # 頭の注意書きの状態の行は、状態の印 pd-page-status から作る（DESIGN-page-kinds.md §10.2 の 3・段 D・2026-12-18）。
+    # 雛形には <!--STATUS--> を置く。添え書きがあるときは <!--STATUS:添え書き--> で、「です（添え書き）。」の形になる
+    if "<!--STATUS" in page:
+        st = re.findall(r'<meta name="pd-page-status" content="([^"]*)">', page)
+        if len(st) != 1 or st[0] not in STATUS_LINE["ja"]:
+            sys.exit(f"ERROR: 状態の行を作る印 pd-page-status が一つでないか、値が draft・beta でない（{TPL.name}）")
+        lang = "en" if '<html lang="en"' in page else "ja"
+
+        def _status(mm):
+            aside = (mm.group(1) or "").strip()
+            if aside and lang == "en":
+                sys.exit(f"ERROR: 英語の状態の行の添え書きは、まだ形を決めていない（{TPL.name}）")
+            return STATUS_LINE[lang][st[0]].format(a=f"（{aside}）" if aside else "")
+        page = re.sub(r"<!--STATUS(?::([^>]*?))?-->", _status, page)
     # リンクのカードの絵は、行き先の og:image に揃える（scripts/linkcard_thumbs.py・2026-12-11）
     import linkcard_thumbs
     page = linkcard_thumbs.fill(page, OUT)
