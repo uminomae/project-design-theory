@@ -209,6 +209,12 @@ PAGES = [
         "flow",
     ),
     (
+        ROOT / "knowledge/research/witness-and-code/READER-witness-and-code.md",
+        ROOT / "scripts/reader-witness-and-code-template.html",
+        ROOT / "reader/witness-and-code.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/developmental-stages/READER-developmental-stages.md",
         ROOT / "scripts/reader-developmental-stages-template.html",
         ROOT / "reader/developmental-stages.html",

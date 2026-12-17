@@ -181,6 +181,7 @@
     "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability.html",
     "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
     "https://uminomae.github.io/project-design-theory/reader/zen-circle-hs.html",
     "https://uminomae.github.io/project-design-theory/translations/buckle-history-of-civilization-ja.html",
     "https://uminomae.github.io/project-design-theory/translations/carus-onslaught-on-necessity-ja.html",
@@ -4503,6 +4504,7 @@
     "https://uminomae.github.io/project-design-theory/reader/via-vulnerability.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
     "https://uminomae.github.io/project-design-theory/translations/william-james-self-ja.html"
    ]
   },
@@ -5408,6 +5410,22 @@
     "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability.html"
    ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
+   "path": "pd/reader/witness-and-code.html",
+   "title": "自己は計算機科学で記述するとどうなるのか | Project Design",
+   "lang": "ja",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "status": "draft",
+   "version": "1.002",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-self.html"
+   ],
+   "calls": []
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/zen-circle-hs.html",
