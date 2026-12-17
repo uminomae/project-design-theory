@@ -1850,6 +1850,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "pjdhiro のやり方の差分テストの図"
+    },
+    {
+      "id": "breath-filter-uml",
+      "page": "breath-filter",
+      "anchor": "READER-breath-filter.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-breath-filter.md の UML の印（instances と slot）と章の見出し"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-breath-filter.svg",
+      "alt": "呼吸の音の届き方を、章ごとの実例として並べた図。起きがけに呼吸の音が聞こえた（呼吸の音＝乾いて聞こえた・me＝いなかったと感じた）、自分が出す信号は弱められて届く（弱める所＝脳、自分の動きを先に見込む）、体の中の音は耳の中でも遠ざけられている（弱める所＝耳の閉じた耳管）、意識に昇るのは信号をいちばんよく説明する見込み（弱める所＝意識に昇るものの決まり方）、me の芯は体の感じ（me の芯＝体の感じ）、補正が止まった朝に重ねる（補正＝止まっていたとしたら、仮説）。",
+      "caption": "呼吸の音の届き方の実例（章の見出しと、章に置いた枠の値から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "呼吸の音の届き方の図"
     }
   ]
 }
