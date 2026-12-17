@@ -1,1 +1,47 @@
-
+<figure class="glow-card reader-figure concept-figure" id="fig-emotional-processing-definition" data-zoom data-zoom-title="感情処理のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 488" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="感情処理のクラス図。感情処理は、信号を処理する広い意味での情報処理の一部。性質は五つ：入力の前は瞑想で心を 0 にそろえる、入力は情動伝染、処理は感情メタ認知・心理的境界・価値・受容、出力は解釈・慈悲、処理しきれないものは溜まり、漏れる。心の現状分析手法（処理の実装例）・Love駆動開発・心理的安全性につながり、研究での感情処理（流れの一部を指す）とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現し、どちらも工事中。">
+<rect width="1200" height="488" fill="#ffffff"/>
+<rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
+<text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">情報処理</text>
+<rect x="382.5" y="170" width="435" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="192" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ</text>
+<text x="600" y="224" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">感情処理</text>
+<line x1="382.5" y1="238" x2="817.5" y2="238" stroke="#2e3a6e" stroke-width="2"/>
+<text x="400.5" y="268" font-size="19" text-anchor="start" fill="#0f172a">入力の前：瞑想で、心を 0 にそろえる</text>
+<text x="400.5" y="302" font-size="19" text-anchor="start" fill="#0f172a">入力：情動伝染</text>
+<text x="400.5" y="336" font-size="19" text-anchor="start" fill="#0f172a">処理：感情メタ認知・心理的境界・価値・受容</text>
+<text x="400.5" y="370" font-size="19" text-anchor="start" fill="#0f172a">出力：解釈・慈悲</text>
+<text x="400.5" y="404" font-size="19" text-anchor="start" fill="#0f172a">処理しきれないもの：溜まる、漏れる</text>
+<polyline points="600,170 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="616" y="138" font-size="16" text-anchor="start" fill="#334155">信号を処理する広い意味での</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">処理の実装例</text>
+<polyline points="270,73.0 382.5,184" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">中心の読み物</text>
+<polyline points="270,165.0 382.5,184" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">心理的安全性</text>
+<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">思ったことを言えるか</text>
+<polyline points="270,257.0 382.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">研究での感情処理</text>
+<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 流れの一部を指す</text>
+<polyline points="382.5,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<polyline points="817.5,194 890,194 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<polyline points="817.5,194 890,194 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
+</svg>
+<figcaption>感情処理を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>

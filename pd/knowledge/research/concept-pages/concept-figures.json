@@ -47,6 +47,48 @@
       "stale_when": "一旦の定義の創造の段で言う段か、章「創造の5段階にあてはめると」を直したとき"
     },
     {
+      "id": "protected-holes-definition",
+      "page": "protected-holes",
+      "anchor": "READER-protected-holes.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "恐れの種類を一つの Class と見て、何の一種か・性質・つながり・下位の分け方・制約・実現する切り口を一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-protected-holes.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-protected-holes-definition.svg",
+      "inline": true,
+      "from_uml": true,
+      "alt": "恐れの種類のクラス図。恐れの種類は、恐れの一種で、守りたい穴のようなものを恐れと呼ぶ。性質は、型（どの穴を守るか）とレベル（守りの重さ。日ごと刻々と動く）。心理的防衛機制（穴に触れると働く）と性格（どの穴を守るかの違い）につながり、自我の発達段階とは別の並びとして区別する。下位の分け方は、リソのエニアグラムの型・パーソナリティ障害の型・恐れから数え直した穴の種類の三つで、網羅も排他もしない。創造の5段階と段階の受け取られ方の二つの切り口を実現し、型を人の種類と、レベルを人の格付けと、障害の名を診断と読まない、という制約を持つ。",
+      "caption": "恐れの種類を一つのクラスとして見る（ページの印から描いた図）",
+      "zoom_title": "恐れの種類のクラス図",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）"
+    },
+    {
+      "id": "gravity-well-definition",
+      "page": "gravity-well",
+      "anchor": "READER-gravity-well.md の 1 章の終わり（絵を見るときの注意の畳みの後）",
+      "purpose": "重力の井戸を一つの Class と見て、何の一種か・性質とその記述の種類・二つの実例・つながり・区別・制約を一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-gravity-well.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-gravity-well-definition.svg",
+      "inline": true,
+      "from_uml": true,
+      "alt": "重力の井戸のクラス図。重力の井戸は、重力のはたらきをすり鉢のようなくぼみとして描いた模式図の一種。性質は、くぼみの深さ（重力ポテンシャル。教科書の事実）、中心は動かない（模式図の約束）、中心は何もないかに見える、中心は自分から見えない（視点の論理）。実例は二つで、図A 重力（中心は太陽、深さは重力ポテンシャル）と、図B 愛（中心は愛、深さは引き寄せの強さ。たとえ）。Love駆動開発と、愛は重力に似ていないかにつながり、ブラックホールとは、ほかの中心として区別する。空間が下へへこんでいると、太陽が宇宙で静止していると、太陽の中心が空っぽだと読まない。Love と重力が同じ法則に従うとは言わない。",
+      "caption": "重力の井戸を一つのクラスとして見る（ページの印から描いた図）",
+      "zoom_title": "重力の井戸のクラス図",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）"
+    },
+    {
       "id": "protected-holes-three-cuts",
       "page": "protected-holes",
       "anchor": "READER-protected-holes.md の章「恐れの種類の陰に隠れる細かな事柄」の、三つの切り分けの表のすぐ後",
@@ -217,19 +259,21 @@
       "page": "falling",
       "anchor": "READER-falling.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
       "purpose": "同じ一つの動きが、本人には起きていること（Being）のように感じられ、ほかの人からはしていること（Doing）に見えること",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「Falling とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：Falling（引かれてなってしまうこと）は、同じ一つの動きが、本人には起きていること（Being）のように感じられ、ほかの人からはしていること（Doing）に見えること。形：真ん中に、上から何かに引かれるように流れる一本の線を置き、その上に「Falling（引かれてなってしまうこと）」と名を付ける。左に「本人」、右に「ほかの人」と書いた小さな印を置く。本人の側に「起きていること（Being）のように感じられる」、ほかの人の側に「していること（Doing）に見える」と添える。本人とほかの人は、同じ大きさ・同じ明るさで描き、どちらが正しいかを感じさせない。縦横比は 16:9（横 1600px 以上）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にし、語を増やさない。入れる語（このページの「今の答え」と「一旦の定義」の言葉だけ）：Falling（引かれてなってしまうこと）、本人、ほかの人、起きていること（Being）のように感じられる、していること（Doing）に見える。入れてはならない語と形：場・波・縁・渦・束の五つの段（同じページの章「創造の5段階にあてはめると」の別の図が受け持つ）、駆動源の語、中動、Becoming を題にした語、能動と受動を両端に置いた一本の軸、四象限、箱や円を Being・矢印を Doing に当てる描き方（HOME の図の凡例の Being・Doing と取り違えやすいため）、人の顔、出典の無い新しい説明。依る正本：pd/knowledge/research/falling/READER-falling.md の冒頭の「今の答え」と、章「Falling を、一旦どう定義するか」の「一旦の定義」の、Being・Doing との違いで言う段。",
+      "prompt": null,
       "inputs": [
-        "READER-falling.md の冒頭の「今の答え」",
-        "READER-falling.md の章「Falling を、一旦どう定義するか」の、Being・Doing との違いで言う段"
+        "READER-falling.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-falling-definition.svg",
+      "alt": "Falling のクラス図。Falling は見る向きの一つで、Doing・Being と並ぶ三つ目の向き。性質は五つ：本人からは起きていること（Being）に感じられ、周りからはしていること（Doing）に見え、中身はなることと引き寄せられることを併せ、創造の段では場から渦まで、渦の前は私とは関わりなく見える。Love駆動開発（駆動源を Falling の側に見る）と自他と認知の円につながり、Becoming（名に選ばなかった語）・Doing・Being とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は三つ：されるだけの受け身と読まない、思わず行動に出ることと読まない、三つの区切りを厳密な分類と読まない。",
+      "caption": "Falling を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "今の答えか、一旦の定義の Being・Doing との違いで言う段を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "Falling のクラス図"
     },
     {
       "id": "defense-mechanisms-definition",
@@ -490,38 +534,42 @@
       "page": "emotional-processing",
       "anchor": "READER-emotional-processing.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
       "purpose": "このサイトでいう感情処理が、何を受けて、何をして、何を渡すかを、一枚で見せる（対の「情報処理とは」の定義の図と、同じ形にそろえる）",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「感情処理とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：感情処理が、入力（情動伝染）を受け、処理（感情メタ認知・心理的境界・価値・受容）をして、出力（解釈・慈悲）を渡す、の一点。入力の前に、準備として瞑想を置く。処理しきれないものが溜まる・漏れる（投影・行動化など）ことを、出力の脇に小さく添える。対の概念ページ「情報処理とは」の定義の図と、並べて見比べられる同じ形にする。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと、章「感情処理を、一旦どう定義するか：入力から出力まで」の表の語だけ。入れてはならない語：情報処理の側の語（解読・解釈・符号化）、心の層と OSI の語（別の章が受け持つ）、出典の無い新しい説明、pjdhiro が出すと決めていない言葉。依る正本：pd/knowledge/research/emotional-processing/READER-emotional-processing.md の冒頭の「今の答え」と、章「感情処理を、一旦どう定義するか：入力から出力まで」。",
+      "prompt": null,
       "inputs": [
-        "READER-emotional-processing.md の冒頭の「今の答え」",
-        "READER-emotional-processing.md の章「感情処理を、一旦どう定義するか：入力から出力まで」"
+        "READER-emotional-processing.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-emotional-processing-definition.svg",
+      "alt": "感情処理のクラス図。感情処理は、信号を処理する広い意味での情報処理の一部。性質は五つ：入力の前は瞑想で心を 0 にそろえる、入力は情動伝染、処理は感情メタ認知・心理的境界・価値・受容、出力は解釈・慈悲、処理しきれないものは溜まり、漏れる。心の現状分析手法（処理の実装例）・Love駆動開発・心理的安全性につながり、研究での感情処理（流れの一部を指す）とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現し、どちらも工事中。",
+      "caption": "感情処理を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "冒頭の今の答えか、一旦の定義の章の表を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "感情処理のクラス図"
     },
     {
       "id": "trust-definition",
       "page": "trust",
       "anchor": "READER-trust.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
       "purpose": "信頼の輪郭を、一枚で見せる（今の答えと一旦の定義が書けてから、見せる一点をそこに合わせて直す）",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「信頼とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページの「今の答え」と「一旦の定義」が言う、信頼の輪郭の一点（このページはまだ骨組みだけで、二つの文は工事中。文が書けるまで、この頼む文は使わない。書けたら、入れる語と形をその文に合わせて書き直す）。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと一旦の定義の言葉だけ。入れてはならない語：信頼を一つの定義に言い切る語、論どうしの優劣を感じさせる語、出典の無い新しい説明。依る正本：pd/knowledge/research/trust/READER-trust.md の冒頭の「今の答え」と、章「信頼を、一旦どう定義するか」。",
+      "prompt": null,
       "inputs": [
-        "READER-trust.md の冒頭の「今の答え」",
-        "READER-trust.md の章「信頼を、一旦どう定義するか」"
+        "READER-trust.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-trust-definition.svg",
+      "alt": "信頼のクラス図。信頼は一般の語そのもの（抽象）で、このページが形にする。性質は三つ：不確かさ（相手の振る舞いを確かめきれない所で働く）、傷つけられうる立場（受け入れて、相手に預ける）、依存との区別（ただ頼ることとは分けて書かれる）。下位の分け方は、分野ごとの言い方として、古典・哲学・社会学・発達と愛着の心理学・組織論・経済学・知識の研究・脳と体の研究・人と機械の研究・このサイトの一旦の定義が並び、網羅も排他もしない。このサイトの一旦の定義は、その一つ。Love駆動開発・心理的安全性・知への信頼につながり、期待・受容・信仰・理想化・安心と依存・愛着とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現し、仕組みの中の安心を信頼と同じに見ない、という制約を持つ。",
+      "caption": "信頼を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "信頼のクラス図"
     },
     {
       "id": "holding-two",
@@ -583,20 +631,22 @@
       "id": "effectuation-definition",
       "page": "effectuation",
       "anchor": "READER-effectuation.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
-      "purpose": "コーゼーションは結果から手段を選び（多くから一つへ）、エフェクチュエーションは手段から結果を選ぶ（一つから多くへ）、という向きの違い一点を見せる",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「エフェクチュエーションとは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：コーゼーションは、ある結果を与えられたものとし、その結果を作る手段の中から選ぶ（多くの手段から一つの結果へ）。エフェクチュエーションは、手段の組を与えられたものとし、その手段で作れるいくつもの結果の中から選ぶ（一つの手段の組から多くの結果へ）。形：左右に二つの図を並べる。左（コーゼーション）は、小さな丸の手段を四つほど左に置き、右の一つの結果へ線を集める。右（エフェクチュエーション）は、左に手段の組を一つの囲みで置き、右のいくつかの結果へ線を広げる。どちらか一方を優れたものに見せない。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。字は狭い画面でも読めるよう 28px 以上にし、語を増やさない。入れる語（このページの「今の答え」と「一旦の定義」の言葉だけ）：コーゼーション、エフェクチュエーション、手段、結果、選ぶ。入れてはならない語と形：五つの原則の比喩の名と絵（鳥・レモネード・キルト・飛行機）、成功や失敗を感じさせる印、出典の無い新しい説明。依る正本：pd/knowledge/research/effectuation/READER-effectuation.md の冒頭の「今の答え」と、章「エフェクチュエーションを、一旦どう定義するか」。",
+      "purpose": "エフェクチュエーションの輪郭を、一枚で見せる（手段から始め、作れる結果の中から選ぶ決め方の過程として）",
+      "prompt": null,
       "inputs": [
-        "READER-effectuation.md の冒頭の「今の答え」",
-        "READER-effectuation.md の章「エフェクチュエーションを、一旦どう定義するか」"
+        "READER-effectuation.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-effectuation-definition.svg",
+      "alt": "エフェクチュエーションのクラス図。エフェクチュエーションは決め方の過程の一つで、何を与えられたものとし、何の中から選ぶかで見る。性質は四つ：出発点は手元の手段の組、選ぶものはその手段で作れる結果、拠る論理は予測より制御、目標は願いから時間とともに生まれる。やるときの細かな知識・Love駆動開発・起業家の漸化式につながり、コーゼーション（結果を与え、手段から選ぶ）とは区別する。創造の5段階（保留）と段階の受け取られ方（工事中）の二つの切り口を実現する。制約は四つ：コーゼーションと二つに一つと読まない、熟練の起業家にもいつも正しいと読まない、成功の確率を上げる手順と読まない、作られる結果をよいものと読まない。",
+      "caption": "エフェクチュエーションを一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "エフェクチュエーションのクラス図"
     },
     {
       "id": "heart-sutra-definition",

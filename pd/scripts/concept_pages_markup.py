@@ -25,6 +25,8 @@ FIGURES = DIR / "concept-figures.json"
 RENDERED = DIR / "rendered"
 CP = re.compile(r"^[ \t]*<!--CP:[a-z0-9-]+-->[ \t]*\n?|<!--CP:[a-z0-9-]+-->", re.M)
 FIGURE = re.compile(r"<!--FIGURE:([a-z0-9-]+)-->")
+# UML の印（uml_class_marks.py・試し・2026-12-17）。図の正本で、公開の html には出さない
+UML = re.compile(r"^[ \t]*<!--UML:[a-z]+ .*?-->[ \t]*\n?", re.M)
 STATUSES = {"none", "draft", "live", "stale"}
 # 創造の5段階の章（<!--CP:five-stages-->）。<!--OPEN--> が続くときは、章を開く印の後に置く（OPEN の判定を崩さない）
 FIVE = re.compile(r"^[ \t]*<!--CP:five-stages-->[ \t]*\n(?:[ \t]*\n)*([ \t]*<!--OPEN-->[ \t]*\n)?", re.M)
@@ -102,6 +104,16 @@ def expand(md):
     """印を組む。戻り値は (md, 日付を取るファイルの並び)。印が無ければ何もしない。"""
     if "<!--CP:" not in md and "<!--FIGURE:" not in md:
         return md, []
+    figs = None
+    if "<!--UML:class " in md:
+        # from_uml の図は、印からその場で描き直す（印が図の正本。手で頼む図の代わり）
+        import uml_class_marks
+        figs = {f["id"]: f for f in json.loads(FIGURES.read_text(encoding="utf-8"))["figures"]}
+        for fid in FIGURE.findall(md):
+            f = figs.get(fid) or {}
+            if f.get("from_uml"):
+                (ROOT / f["image"].removeprefix("../")).write_text(uml_class_marks.draw(uml_class_marks.parse(md)), encoding="utf-8")
+        md = UML.sub("", md)
     md = FIVE.sub(lambda m: "\n" + (m.group(1) or "") + "\n" + FIVE_TOOLS, md, count=1)
     md = CP.sub("", md)
     used = []
