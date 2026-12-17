@@ -32,8 +32,8 @@ page:
   banner: |-
     <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
     最終レビュー：まだ受けていません。<br>
-    状態：🚧 <b>工事中</b>です。<br>
-    正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/themes/TH-001-wave-vortex-ontology/READER-wave-vortex.md">GitHub の原稿</a><br>
+    <!--STATUS--><br>
+    <!--SOURCE--><br>
     注記：<b>探索中のノートです。</b>原典の調べを進めるたびに書き換えます。
   footer: この読み物は、調べを進めるたびに書き足します。<br>
 ---

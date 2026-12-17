@@ -148,6 +148,12 @@ def status_err(f, s):
     h = re.sub(r"<!--.*?-->", " ", s, flags=re.S)
     if 'http-equiv="refresh"' in h:
         return None
+    if re.search(r"<!--STATUS(?::[^>]*)?-->", s):
+        # 雛形の状態の行は、生成が印から作る（段 D・2026-12-18）。印が一つで、値が決まりのどれかかだけを見る
+        st = re.findall(r'<meta name="pd-page-status" content="([^"]*)">', s)
+        if len(st) != 1 or st[0] not in STATUSES:
+            return f"{f}：状態の行を印から作る雛形なのに、状態の印（pd-page-status）が一つでないか、値が draft・beta でない（{st}）"
+        return None
     line = " ".join(re.sub(r"<[^>]+>", "", x) for x in re.findall(r"(?:状態|Status)\s*[:：].*?(?:<br>|</p>|\n)", h))
     band = [k for k, pat in STATUSES.items() if re.search(pat, line)]
     st = re.findall(r'<meta name="pd-page-status" content="([^"]*)">', s)
