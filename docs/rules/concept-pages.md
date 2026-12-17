@@ -97,7 +97,7 @@ UML の印：部品の印とは別に、ページが形にする概念（Class�
 1. 穴の表にページを足し、様式の JSON の順で見出しを並べる。部品の見出しの直後に `<!--CP:…-->` を置く。
 2. 中身の無い章は「🚧 工事中」で置き、当てはまらない部品は「該当無し」と書く。
 3. 段階の受け取られ方の表は `mind-state-words.json` の `words` に一語を足し、`<!--WORD-TABLE:id-->` を置く。穴の表の `words` にも足す。
-4. 図を入れる所に `<!--FIGURE:id-->` を置き、`concept-figures.json` に頼む文を `none` で足す。
+4. 図を入れる所に `<!--FIGURE:id-->` を置き、`concept-figures.json` に頼む文を `none` で足す。定義の図は、頼む文でなく UML の印を置いて、印から描く（§8）。印の無い既存のページは、中身を書き足すときに一緒に印を置く（2026-12-17）。
 5. UML の印を置いたら、`python3 -I scripts/check-uml-marks.py` で印と図を見る（`check.sh` からも回る）。
 6. `python3 -I pd/scripts/concept-pages-audit.py --write` で `auto` を作り直し、`python3 -I pd/scripts/concept-pages-audit.py` で穴と食い違いを見る。
 7. 生成し直し、公開ページの点検の表（`.claude/skills/public-page-review/SKILL.md`）を通す。
