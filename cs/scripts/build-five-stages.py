@@ -56,6 +56,13 @@ CHROME = {
         "other_lang": '<a href="./five-stages-en.html" hreflang="en" lang="en">English</a>',
         "home": '<a href="../index.html">創造とは</a>',
         "source": "正本 (GitHub)",
+        # 題の上の帯（docs/rules/writing.md §6-8・DESIGN-page-kinds.md §10.2）。{u} に最終更新が入る
+        "banner": (
+            "<b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：{u}<br>\n"
+            "    最終レビュー：まだ受けていません。<br>\n"
+            "    状態：<b>随時更新中（ベータ版）</b>です。<br>\n"
+            '    正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/cs/knowledge/schema/five-stages.md">GitHub の原稿</a>'
+        ),
         "L1-INTRO": "この層は、pjdhiro の体感から書いた暫定の定義です。段ごとに、太字の一文が定義で、その下が補いです。",
         "L2-NOTE": "ここに並べた候補は、各分野の論を原典で照らし直す前の報告を、分野を横断して集計したもの（2026 年 4 月）から拾いました。括弧の中の分野の数と信頼度は、その集計の数をそのまま写したもので、まだ確かめていません。原典で照らし直した分野の記録で数え直してから、一つずつ論じます。「仮説」は、その集計から立てた五つの仮説のことで、数字はその番号です。",
         "footer": '定義は、30 の分野の調べで見つかる特徴を論じ、組み込んで補強していきます。<br><a href="../index.html">創造とは</a> ・ <a href="../sources.html">原典の台帳</a>',
@@ -80,6 +87,12 @@ CHROME = {
         "other_lang": '<a href="./five-stages.html" hreflang="ja" lang="ja">日本語</a>',
         "home": '<a href="../index.html?lang=en">What Is Creation</a>',
         "source": "Source (GitHub, Japanese)",
+        "banner": (
+            "<b>This article is researched, judged and written by an AI (Claude Opus 5.5), and translated from the Japanese original by Claude.</b> Last updated: {u}<br>\n"
+            "    Last review: none yet for this English edition.<br>\n"
+            "    Status: <b>Updated over time (beta)</b>.<br>\n"
+            '    Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/cs/knowledge/schema/five-stages.en.md">the English manuscript on GitHub</a>'
+        ),
         "L1-INTRO": "This layer is the provisional definition written from pjdhiro's felt sense. For each stage, the sentence in bold is the definition, and the text below it adds to it.",
         "L2-NOTE": "The candidates listed here were taken from an aggregate (April 2026) of reports across fields, made before the theories in each field were re-checked against their original sources. The numbers of fields and the confidence levels in parentheses are copied from that aggregate as they are, and have not yet been checked. They will be recounted from the re-checked records of each field, and then discussed one by one. \"Hypothesis\" refers to the five hypotheses drawn from that aggregate; the number is its index.",
         "footer": 'The definition is strengthened by discussing and building in the features found in the survey of 30 fields.<br><a href="../index.html?lang=en">What Is Creation</a> · <a href="../sources.html">Source ledger</a>',
@@ -288,6 +301,9 @@ def build_page(lang: str, body_md: str, updated: str, published: str) -> str:
         "LANG": c["lang"], "PAGE_TITLE": html.escape(c["page_title"]), "TITLE": html.escape(c["title"]),
         "DESCRIPTION": html.escape(c["description"]), "CANONICAL": OUT[lang].name,
         "LEAD": lead, "TOC": toc_html, "BODY": body, "UPDATED_LABEL": c["updated"], "UPDATED": updated,
+        "BANNER": c["banner"].replace("{u}", updated),
+        # 状態の印は帯の「状態」の行と対で出す（雛形は日英で一つなので、帯と印のどちらも生成で埋める）
+        "STATUS_META": '<meta name="pd-page-status" content="beta">',
         "OTHER_LANG": c["other_lang"], "HOME": c["home"], "SOURCE_LABEL": c["source"], "FOOTER": c["footer"],
         "SITE_NAME": html.escape(c["site"]), "OG_LOCALE": c["locale"], "OG_LOCALE_ALT": CHROME["en" if lang == "ja" else "ja"]["locale"],
         "JSON_LD": json_ld(lang, updated, published), "CREDIT": html.escape(c["credit"], quote=False),
