@@ -42,5 +42,5 @@ export function runHeroIntro() {
     notice?.addEventListener('animationend', onEnd);
     SKIP_EVENTS.forEach(type => window.addEventListener(type, finish, { capture: true, passive: true }));
     // アニメが走らない環境（背面のタブなど）でも、印を残さない。
-    fallback = setTimeout(finish, 6000);
+    fallback = setTimeout(finish, 8000);
 }
