@@ -67,22 +67,29 @@ HTML・テキストで読んだ写しは作業用の一時の場所で読み、�
 - 版・確かめ先：*The Concept of Mind*（London: Hutchinson's University Library, 1949）。出版社の版・権利の分かる公開の版は見つからなかった。本文の文は、権利の分からない授業の頁の写し二つで読んだ：
   - (a) MIT のオンライン講座 24.09x「Minds and Machines」の教材 PDF「Gilbert Ryle, "Descartes' myth"」（「Excerpts from Gilbert Ryle, The Concept of Mind (Hutchinson, 1949)」と頭に書く。打ち直した抜粋で、本の頁は無い）https://openlearninglibrary.mit.edu/assets/courseware/v1/3d83552836632df1ce52c6d3d5ee9b13/asset-v1:MITx+24.09x+3T2019+type@asset+block/9_ryle_descartes__myth.pdf （授業の頁・大学のサーバー。権利未確認）。本体 `.cache/raw/W265_Ryle_1949_descartes_myth.pdf`。
   - (b) カリフォルニア州立大学ロングビーチ校の授業の頁の走査 PDF「Pages from Ryle.Concept_of_Mind」54 頁（Hutchinson 版の扉・目次・第 1–2 章。刷は 1949 年 10 月初版、1950・1951 年の重刷の表示）https://home.csulb.edu/~cwallis/382/readings/680/Pages%20from%20Ryle.Concept_of_Mind.pdf （授業・個人の頁。権利未確認。第 1 章の部分は別の本に再録された頁が混じる：柱に「26 Gilbert Ryle」）。本体 `.cache/raw/W265_Ryle_1949_concept_of_mind_pages.pdf`。
-  - 頁：(b) の目次で、第 1 章 (1)「The Official Doctrine」p.11、(2)「The Absurdity of the Official Doctrine」p.15、(3) p.18、(4)「Historical Note」p.23。幽霊の語は (2) の頭の段にある。本文の頁の数字は、走査の文字の層で読めず、1949 年版の頁で確かめていない。第 2 章の後退の段は、Hutchinson 版の柱「KNOWING HOW AND KNOWING THAT 31」「32 THE CONCEPT OF MIND」で頁を読めた。
-- 照合の状態：未照合（書籍）。本文の文は、授業の頁の写し二つ（権利未確認）で読んだ。二つの写しで文は一致した。前の版で控えた二次資料（Dennett & Kinsbourne 1992 §1.1、Deikman 1996）は、ここでは要らなくなった。
+  - 頁：(b) の目次で、第 1 章 (1)「The Official Doctrine」p.11、(2)「The Absurdity of the Official Doctrine」p.15、(3) p.18、(4)「Historical Note」p.23。幽霊の語は (2) の頭の段にある。第 2 章の後退の段は、Hutchinson 版の柱「KNOWING HOW AND KNOWING THAT 31」「32 THE CONCEPT OF MIND」で頁を読めた。
+  - (c) 頁の確かめ（2026-12-18 の二回目）：Hutchinson 版の 1963 年 4 月の重刷の走査（扉の裏に「First published October 1949」と、1950〜1963 年の重刷の表示）。Internet Archive `dli.scoerat.2071theconceptofmind`（もとは西ベンガル州の教育研究訓練評議会の蔵書。上げたのは Servants of Knowledge の集め。権利未確認）。全文の文字 `_djvu.txt` で読み、柱の頁の数字で頁を控えた。重刷は 1949 年の初版と同じ組版で、(b) の柱の頁（pp.31–32）とも合う。本体 `.cache/raw/W265_Ryle_1963_concept_of_mind_dli_djvu.txt`。
+- 照合の状態：未照合（上げた人の分からない写しで読んだ。授業の頁の写し二つと、Internet Archive の 1963 年の重刷の走査。pp.14–16・22・31–32・195–198）。三つの写しで文は一致した。出版社の版・権利の分かる公開の版は、今回も見つからなかった。前の版で控えた二次資料（Dennett & Kinsbourne 1992 §1.1、Deikman 1996）は、ここでは要らなくなった。
 - 何を書いているか：心について、デカルトから来た「公式の教説」を述べる。人は身体と心を持ち、身体は空間の中にあって外の観察者に調べられるが、心は空間に無く、その働きはほかの観察者には目撃できない。人は自分の心で起きていることを、内の知覚・内観によって、身体の感覚器官なしに見ている、とされる。ライルはこの教説を「機械の中の幽霊のドグマ」と呼び、細部でなく原理の誤り、つまりカテゴリー錯誤だとする。第 2 章では、知的な行為の前には必ず規則を考える内の働きがある、という「主知主義の伝説」に後退の議論を向ける。
 - 鍵の文：
-  - 「I shall often speak of it, with deliberate abusiveness, as 'the dogma of the Ghost in the Machine'.」（第 1 章 (2) の頭。目次では p.15）
-  - 「It is one big mistake and a mistake of a special kind. It is, namely, a category-mistake.」（同じ段）
-  - 公式の教説の言い分として：「He can take a (non-optical) 'look' at what is passing in his mind.」（第 1 章 (1)）— 人は自分の心で起きていることを、（光学的でない）「見る」ことができる、とされる。
+  - 「I shall often speak of it, with deliberate abusiveness, as 'the dogma of the Ghost in the Machine'.」（第 1 章 (2) の頭。pp.15–16。(c) で、文が p.15 の終わりから p.16 にまたがると確かめた）
+  - 「It is one big mistake and a mistake of a special kind. It is, namely, a category-mistake.」（同じ段、p.16）
+  - 公式の教説の言い分として：「He can take a (non-optical) 'look' at what is passing in his mind.」（第 1 章 (1)、p.14）— 人は自分の心で起きていることを、（光学的でない）「見る」ことができる、とされる。
   - 「The regress is infinite, and this reduces to absurdity the theory that for an operation to be intelligent it must be steered by a prior intellectual operation.」（第 2 章、Hutchinson 版 p.31–32。走査の文字の層の誤りを直して読んだ。行の切れ目は (b) で確かめた）
-- どこまで言っているか：(1) 呼び名は「deliberate abusiveness」で、わざと悪く言う名だと自分で断る。(2) 否定するのは、身体と心が「両方とも在る」と同じ型で並べる連言で、心の過程が起きることは否定しない：「I am not, for example, denying that there occur mental processes.」（第 1 章の後半、sedan-chair の例の段。(a)・(b) の両方で読んだ）。「exist」の意味が違うのだ、と言う。(3) 第 2 章の後退は、内で観察する者の後退ではなく、行為の前の「内の計画」の後退。心の中の観察者の後退は第 6 章 (7)「The Systematic Elusiveness of 'I'」（目次で p.195）の主題らしいが、そこは読めていない。
-- 見る者の置き場所：**置かない（内で見る者を論理の誤りとする）**。内観による「光学的でない見ること」は、公式の教説の言い分として述べられ、その教説全体をカテゴリー錯誤として退ける。ライル自身が「私」をどこに置くか（第 6 章）は未照合。
-- 読み：Deikman 1996 が「観察者の無限後退はライルが言った」と書いたのは、たぶん第 6 章の所を指す。今回読めた第 2 章の後退とは、別の所。
+  - 第 6 章「Self-Knowledge」の (7)「The Systematic Elusiveness of 'I'」（(c) で読んだ。pp.195–198）：
+    - 「A higher order action cannot be the action upon which it is performed.」（p.195）— 高次の行為は、それが向かう先の行為そのものではありえない。
+    - 「Self-commentary, self-ridicule and self-admonition are logically condemned to eternal penultimacy.」（p.195。走査の文字の層では語の中の「-」が落ちていて、それを補った）— 自分への注釈・嘲り・戒めは、論理の上で、いつまでも最後の一つ手前にとどまるよう定められている。
+    - 「He never succeeds in jumping on to the shadow of his own head, yet he is never more than one jump behind.」（p.196。自分の歌を真似てからかう歌の先生のたとえの段の終わり）
+    - 「His quarry was the hunter.」（p.198）— 追っていた獲物は、狩る者だった。
+    - 「there is nothing mysterious or occult about the range of higher order acts and attitudes, which are apt to be inadequately covered by the umbrella-title 'selfconsciousness'.」（p.198。「selfconsciousness」は走査の文字の層のまま）
+- どこまで言っているか：(1) 呼び名は「deliberate abusiveness」で、わざと悪く言う名だと自分で断る。(2) 否定するのは、身体と心が「両方とも在る」と同じ型で並べる連言で、心の過程が起きることは否定しない：「I am not, for example, denying that there occur mental processes.」（第 1 章の後半、sedan-chair の例の段。p.22。(a)・(b)・(c) で読んだ）。「exist」の意味が違うのだ、と言う。(3) 第 2 章の後退は、内で観察する者の後退ではなく、行為の前の「内の計画」の後退。(4) 第 6 章 (7) では、自分について何かをすることは、他人について何かをするのと同じく「高次の行為」で、その行為は自分自身を対象にできない、と言う。だから「今日の私」はいつもつかみ損ねられる。ただし、取り残された行為も、次の注釈の的にはなりうる、と書く。「私」がつかめないことを神秘とせず、他人とのやりとりの高次の行為と「同じ種類」だと言う（p.198）。「I」は、それを言う人を指す指示語として扱う（p.197）。
+- 見る者の置き場所：**置かない（内で見る者を論理の誤りとする）**。内観による「光学的でない見ること」は、公式の教説の言い分として述べられ、その教説全体をカテゴリー錯誤として退ける。第 6 章 (7) では、「私」を、どの高次の行為にも一つ遅れて追われるもの、自分自身を対象にできない行為として書く。内に見る者を立てて後退を止めるのでなく、後退があっても神秘ではない、とする。
+- 読み：Deikman 1996 が「観察者の無限後退はライルが言った」と書いたのは、たぶん第 6 章 (7) の所を指す。第 2 章の後退とは別の所。ライルの (7) の後退は、内の観察者を一人ずつ足していく後退でなく、注釈がいつも「最後の一つ手前」にとどまるという形で書かれている。
 
 ### 5. サルトル 1936–37「自我の超越 — 現象学的記述の素描」
 
 - 版・確かめ先：
-  - 仏語の原文（*Recherches philosophiques* VI, 1936–37）は読めなかった。Gallica の検索の API は 403、find-source でも置き場は見つからなかった（下の表）。
+  - 仏語の原文（*Recherches philosophiques* VI, 1936–37）は読めなかった。Gallica の検索の API は 403、find-source でも置き場は見つからなかった（下の表）。二回目（2026-12-18）：Internet Archive の題の検索（「transcendance ego」「recherches philosophiques」：18 世紀の同名の本だけ）。現象学の公開の文庫 Open Commons of Phenomenology の記録 https://ophen.org/pub-116951 （英語版の Wikipedia が初出誌の項から結ぶ）は、確認画面で止まった。そこに仏語の本文があるかは確かめていない（下のブラウザでの保存の表 8）。
   - **差し替えた版**：ポルトガル語訳「A transcendência do Ego. Esboço de uma descrição fenomenológica」、Pedro M. S. Alves 訳（訳者の注「N. do T.」と、終わりの署名で確かめた）、*Phainomenon* n.º 20–21, Lisboa, pp.261–294, DOI 10.2478/phainomenon-2010-0014。出版社の版の PDF で、頁の下に「This is an open access article licensed under the Creative Commons Attribution-NonCommercial-NoDerivs License」とある https://reference-global.com/download/article/10.2478/phainomenon-2010-0014.pdf （出版社の版・CC BY-NC-ND 3.0）。本体 `.cache/raw/W265_Sartre_1936_transcendencia_ego_pt.pdf`。仏語の Je と Moi を、訳では「Eu」「Eu [Moi]」と分けて示す。
   - 比べに英訳：Williams & Kirkpatrick 訳注 1957（Noonday Press）、Internet Archive `thetranscendenceoftheego`（Claremont School of Theology の集め。権利未確認）。前の版で読んだもの。文は葡訳と一致した。
 - 照合の状態：本文照合済（訳）。ポルトガル語訳 Pedro M. S. Alves 訳、*Phainomenon* 2010（出版社の版・CC BY-NC-ND）。英訳 Williams & Kirkpatrick 1957 は、未照合（上げた人の分からない写しで読んだ）のまま。仏語原文は未照合（書籍）。
@@ -109,7 +116,7 @@ HTML・テキストで読んだ写しは作業用の一時の場所で読み、�
   - 「If all the tasks Descartes assigned to the immaterial mind have to be taken over by a "conscious" sub system, its own activity will either be systematically mysterious, or decomposed into the activity of further subsystems」（§1.1）
 - どこまで言っているか：「apparently」と言い切りを避けている。退けるのは「力の強すぎる」ホムンクルスで、仕事をさらに下位の系に分けていく道（下位の系の働きへ分解する）は残している。観察者そのものは否定せず、「脳そのものが本部で、究極の観察者のいる所」と書き、脳の中にさらに深い本部を置くことを否定する。
 - 見る者の置き場所：**脳の全体（中心を置かない）**。脳の中の一か所に見る者を置かない。
-- 読み：依頼の例の Attneave 1961「In defense of homunculi」は読めなかった（下の表）。ライル 1949 の後退の議論も本では読めていない。
+- 読み：依頼の例の Attneave 1961「In defense of homunculi」は読めなかった（下の表）。ライル 1949 の後退の議論は、二回目に権利未確認の走査で第 2 章と第 6 章 (7) を読んだ（4）。
 
 ## 心理学
 
@@ -141,11 +148,15 @@ HTML・テキストで読んだ写しは作業用の一時の場所で読み、�
   - 本 *Divided Consciousness*（Wiley 1977・1986 増補）は、Internet Archive で貸出だけ。HathiTrust は 1977 年版（mdp.39015002440058）が「Limited (search-only)」。
   - Kihlstrom の大学のサイトの Wayback の一覧（CDX）に、ヒルガードの文の PDF は無かった（写真だけ）。
   - 前の版で読んだ二次資料：Laurence, Perry & Kihlstrom (1983). "Hidden observer" phenomena in hypnosis: An experimental creation? *JPSP* 44(1), 163–169（共著者のサイトの出版社の版の写し。本体 `.cache/raw/W265_Laurence_1983_hidden_observer.pdf`）。
-- 照合の状態：未照合（有料）。二次資料のみ（Laurence・Perry・Kihlstrom 1983 の記述）。変わらず。ヒルガード本人の OA の文で、隠れた観察者を書いたものは見つからなかった。
+  - 二回目（2026-12-18）に足した経路：ヒルガードの総説 Hypnosis（*Annual Review of Psychology* 26, 19–44, 1975, DOI 10.1146/annurev.ps.26.020175.000315：OpenAlex closed、Wayback に出版社の PDF の写し無し）／1992b「Divided consciousness and dissociation」（*Consciousness and Cognition* 1(1), 16–31, DOI 10.1016/1053-8100(92)90041-8：closed）／Internet Archive で著者 Hilgard の文献の一覧（心理学の本は貸出だけ。隠れた観察者を書いた公開の本は無い）／Kihlstrom の大学のサイトの Wayback の一覧（PDF 593 件。ヒルガードの名の付くものは、Kihlstrom が書いた追悼・評伝・解説だけ）。どれも本人の文は読めなかった。
+  - 二次資料を一つ足した：Kihlstrom, J. F. & Barnier, A. J. (2005). The hidden observer: A straw horse, undeservedly flogged. *Contemporary Hypnosis* 22(3), 144–151, DOI 10.1002/ch.4。著者 Kihlstrom の大学のサイトに置かれた、誌面の組版の PDF https://www.ocf.berkeley.edu/~jfkihlstrom/PDFs/2000s/2005/KihlstromBarnier_hIDDENoBSERVER2005.pdf （著者のサイトの写し・出版社の版）。本体 `.cache/raw/W265_Kihlstrom_Barnier_2005_hidden_observer.pdf`。
+- 照合の状態：未照合（有料と書籍。有料は 1973・1975・1992b、書籍は 1977）。二次資料のみ（Laurence・Perry・Kihlstrom 1983 と、Kihlstrom & Barnier 2005 の記述）。ヒルガード本人の OA の文で、隠れた観察者を書いたものは見つからなかった。
 - 何を書いているか（二次資料による）：ヒルガードの「隠れた観察者」の教示は、催眠による痛みの消失のもとで、被験者の「隠れた部分」が冷水の痛みを実は経験していて、それが現象の気づきには表されていない、と被験者に示すもの。Laurence らは、Spanos & Hewitt 1980 がこの現象を実験の期待の産物だと言ったのに対し、要求特性や社会的な文脈の影響を受けつつも催眠の中で出会う現象でありうる、という第三の見方を出す。
 - 鍵の文（二次資料）：「Hilgard's hidden observer instructions, which suggest to subjects that a "hidden part" of them is actually experiencing cold-pressor pain that is not represented in phenomenal awareness because of hypnotic analgesia」（Laurence ほか 1983, p.163）
-- どこまで言っているか（二次資料による）：Laurence らは、ヒルガードがこの現象の「出方の差（differential incidence）」、つまり全員には出ないことを強調していた、と書く（p.163 要旨）。また、ヒルガードと Spanos らの理論の立場には「no comment」とする（p.163）。ヒルガード本人の留保（隠れた観察者を比喩とするか・別の人格とするか等）は、原典で確かめていない。
-- 見る者の置き場所：（二次資料による）催眠の教示で呼び出される、被験者の「隠れた部分」。ヒルガード本人がどこに置いたかは未照合。
+  - 二次資料（Kihlstrom & Barnier 2005）：「The 'hidden observer' was Hilgard's metaphor for the hypnotic subject's continuous subconscious registration of the actual stimulus state of affairs and descriptive label for the means by which this information can be accessed (Hilgard, 1973, 1977, 1992a, 1992b).」（p.144）— 隠れた観察者は、催眠の被験者が実際の刺激の状態を意識下で途切れずに記録していることの、ヒルガードの比喩で、その情報に近づく手段の説明の名でもあった。
+  - 同じ論文の終わり：「Hilgard's choice of the 'hidden observer' metaphor was perhaps unfortunate, raising the spectre of a homunculus within a homunculus.」（p.149）— 隠れた観察者という比喩を選んだのは不運だったかもしれない。ホムンクルスの中のホムンクルスの影を呼ぶからだ。続けて「The hidden observer is nothing more than a technique for revealing that, despite the subject's phenomenal experience, the 'actual stimulus state of affairs' is processed by the subject – albeit subconsciously.」（p.149）。
+- どこまで言っているか（二次資料による）：Laurence らは、ヒルガードがこの現象の「出方の差（differential incidence）」、つまり全員には出ないことを強調していた、と書く（p.163 要旨）。また、ヒルガードと Spanos らの理論の立場には「no comment」とする（p.163）。Kihlstrom & Barnier 2005 は、隠れた観察者を「ヒルガードの比喩」と書くが、ヒルガード本人のどの頁の言葉かは示さず、1973・1977・1992a・1992b をまとめて挙げる。比喩が不運だったかもしれない、というのは Kihlstrom らの評で、ヒルガードの言葉ではない。ヒルガード本人の留保（比喩とするか・別の人格とするか等）は、原典で確かめていない（二次経由）。
+- 見る者の置き場所：（二次資料による）催眠の教示で呼び出される、被験者の「隠れた部分」。Kihlstrom & Barnier 2005 は、刺激を意識下で記録していることの比喩、と書く。ヒルガード本人がどこに置いたかは未照合。
 - 読み：本人の文は、下の「ブラウザでの保存の表」の 1977 年の本（貸出）で読むのが近道。
 
 ### 9. 余力：ACT の self-as-context（Hayes が共著の総説）
@@ -169,11 +180,11 @@ HTML・テキストで読んだ写しは作業用の一時の場所で読み、�
 | 1 | デカルト 1641 第二省察 | 本文照合済（ラテン語・Buchenau 1913・初版の頁） | 実体（考えるもの）。見る働きの芯は精神の判断 |
 | 2 | ヒューム 1739 1.4.6・付録 | 本文照合済（Selby-Bigge 1888・頁つき） | 置かない（知覚の束）。劇場の場所も無いと自分で断る |
 | 3 | カント 1787 §16・誤謬推理 | 本文照合済（ドイツ語・節で。B 頁は未照合）＋（訳）Meiklejohn | 形式。伴いうる「我考う」は、それ自身は伴われない。中身は空 = x |
-| 4 | ライル 1949 | 未照合（書籍）。本文の文は授業の頁の写し二つ（MIT・CSULB、権利未確認）で読んだ | 置かない。内で「見る」ことを公式の教説の言い分とし、カテゴリー錯誤として退ける（第 6 章は未照合） |
+| 4 | ライル 1949 | 未照合（上げた人の分からない写しで読んだ）。授業の頁の写し二つ（MIT・CSULB）と Internet Archive の 1963 年の重刷の走査。頁つき | 置かない。内で「見る」ことを公式の教説の言い分とし、カテゴリー錯誤として退ける。第 6 章 (7)：「私」は、自分を対象にできない高次の行為で、いつも一つ遅れて追われる |
 | 5 | サルトル 1936–37 | 本文照合済（訳）ポルトガル語訳 Alves、*Phainomenon* 2010（出版社の版・CC BY-NC-ND）。仏語原文は未照合（書籍） | 対象（世界の中）。反省以前の意識に「私」は無い |
 | 6 | Dennett & Kinsbourne 1992（ホムンクルス） | 本文照合済（著者稿・Cogprints の記録） | 脳の全体。中心の本部を置かない |
 | 7 | デイクマン 1996・1982 | 本文照合済（著者稿・Wayback）／1982 は頭の章だけ | 気づきそのもの。対象でなく、それであることで知られる |
-| 8 | ヒルガード 1973 | 未照合（有料）。二次資料のみ（Laurence ほか 1983）。本人の OA の文は見つからない | 教示で呼ばれる「隠れた部分」（二次資料による） |
+| 8 | ヒルガード 1973 | 未照合（有料と書籍）。二次資料のみ（Laurence ほか 1983・Kihlstrom & Barnier 2005）。本人の OA の文は見つからない | 教示で呼ばれる「隠れた部分」。意識下の記録の比喩（二次資料による） |
 | 9 | Zhang…Hayes 2017（ACT） | 本文照合済（Hayes 共著の総説）。Hayes の早い原典は未照合 | 視点（I/HERE/NOW の関係から生じる感覚） |
 
 ## 読めなかったもの・試した経路
@@ -184,12 +195,12 @@ HTML・テキストで読んだ写しは作業用の一時の場所で読み、�
 | ヒューム、SB の頁 | Gutenberg #4705（頁なし・誤植あり）→ Internet Archive の SB 1888 走査 | 走査で頁を確かめた |
 | カント、Akademie 版の公開本文（AA III 108） | korpora.zim.uni-duisburg-essen.de へ curl | 接続が切れた（タイムアウト）。もう叩いていない |
 | カント、B の頁付き本文 | Gutenberg #6343（B 頁なし）。Internet Archive の Adickes 1889 版（`kritikderreinenv00kant`）は検索の結果に出たが開いていない | B131–132 の頁は未照合 |
-| ライル 1949『心の概念』 | Internet Archive の検索（1949・1952・1959・1963・2000 の版：どれも貸出だけ）／HathiTrust（目録の検索の頁は 403。API を ISBN で引いて記録なし）／Google Books の API（その日の割り当てを超えて 429）／出版社（Routledge・Chicago）の試し読み：ウェブ検索で見つからず、Routledge の頁は手引き書だけ／授業の頁：MIT 24.09x の抜粋と CSULB の走査（読めた・権利未確認）／ライル本人の OA の論文：探したが同じ語の物は無し | 未照合（書籍）。文は授業の頁の写しで読んだ。第 6 章は読めていない |
-| サルトル 1936–37 仏語原文 | find-source（Crossref・OpenAlex・Semantic Scholar：OA の PDF なし、Internet Archive：該当なし）／Gallica の SRU 検索（403。もう叩いていない）／ウェブ検索（Gallica・Persée に原文の走査は見つからず。Persée は試していない）／Internet Archive の英訳の版（`transcendenceof00sart` 1957・1972 版は貸出だけ）／*Phainomenon* 2010 のポルトガル語訳（出版社の版・CC BY-NC-ND。読めた） | 仏語は未照合（書籍）。葡訳で本文照合済（訳） |
+| ライル 1949『心の概念』 | Internet Archive の検索（1949・1952・1959・1963・2000 の版：どれも貸出だけ）／HathiTrust（目録の検索の頁は 403。API を ISBN で引いて記録なし）／Google Books の API（その日の割り当てを超えて 429）／出版社（Routledge・Chicago）の試し読み：ウェブ検索で見つからず、Routledge の頁は手引き書だけ／授業の頁：MIT 24.09x の抜粋と CSULB の走査（読めた・権利未確認）／ライル本人の OA の論文：探したが同じ語の物は無し／二回目（2026-12-18）：ウェブ検索で Internet Archive の `dli.scoerat.2071theconceptofmind`（Hutchinson の 1963 年の重刷の走査。Servants of Knowledge の集め・権利未確認）が出て、全文の文字で第 1・2・6 章を頁つきで読めた／Chicago の版の頁は目次だけ | 未照合（上げた人の分からない写しで読んだ）。頁は 1963 年の重刷（初版と同じ組版）で控えた。出版社の版・権利の分かる公開の版は無い |
+| サルトル 1936–37 仏語原文 | find-source（Crossref・OpenAlex・Semantic Scholar：OA の PDF なし、Internet Archive：該当なし）／Gallica の SRU 検索（403。もう叩いていない）／ウェブ検索（Gallica・Persée に原文の走査は見つからず。Persée は試していない）／Internet Archive の英訳の版（`transcendenceof00sart` 1957・1972 版は貸出だけ）／*Phainomenon* 2010 のポルトガル語訳（出版社の版・CC BY-NC-ND。読めた）／二回目（2026-12-18）：Internet Archive の題の検索（仏語の版なし）／ophen.org の記録 pub-116951（確認画面。Wayback の写しは開いていない） | 仏語は未照合（書籍）。葡訳で本文照合済（訳） |
 | Attneave 1961「In defense of homunculi」（Rosenblith 編 *Sensory Communication*） | ウェブ検索（二次資料 Nizami 2018 だけ）／find-source --book --ia（Crossref・OpenAlex は書評だけ、Internet Archive は 1962 版が貸出だけ・もう一件は別の本）／MIT Press の版は試していない | 未照合（書籍） |
 | Deikman 1996 の誌の版（JCS 3(4)） | find-source（Crossref・OpenAlex：近い候補なし／Internet Archive：該当なし／Wayback CDX deikman.com：PDF 0 件）／著者のサイト（今は停止）／Wayback の HTML の記録（読めた） | 著者稿で読んだ。誌の版の頁は未照合 |
 | Deikman 1982『The Observing Self』の本 | Internet Archive（1982・1992 版：貸出だけ）／著者のサイトの頭の章（Wayback で読めた） | 頭の章のほかは未照合（書籍） |
-| Hilgard 1973 Psych Rev とほかの本人の文 | find-source の DOI（Crossref 確定・OpenAlex closed・Semantic Scholar OA なし・Europe PMC 要旨なし・Wayback の `--url` で PsycNET の頁の写しなし）／1977 Annals の論文も find（closed）／OpenAlex で本人の文献を「hidden observer」「dissociation」で（1974・1975・1977・1984・1992 どれも closed。OA は PNAS の 3 本で主題が別）／Kihlstrom のサイトの Wayback CDX（ヒルガードの PDF なし）／HathiTrust の 1977 年の本（search-only）／Internet Archive の 1977・1986 年の本（貸出だけ）／PubMed の頁は前回クッキーの確認画面で、今回は叩いていない | 未照合（有料）。二次資料のみ |
+| Hilgard 1973 Psych Rev とほかの本人の文 | find-source の DOI（Crossref 確定・OpenAlex closed・Semantic Scholar OA なし・Europe PMC 要旨なし・Wayback の `--url` で PsycNET の頁の写しなし）／1977 Annals の論文も find（closed）／OpenAlex で本人の文献を「hidden observer」「dissociation」で（1974・1975・1977・1984・1992 どれも closed。OA は PNAS の 3 本で主題が別）／Kihlstrom のサイトの Wayback CDX（ヒルガードの PDF なし）／HathiTrust の 1977 年の本（search-only）／Internet Archive の 1977・1986 年の本（貸出だけ）／PubMed の頁は前回クッキーの確認画面で、今回は叩いていない／二回目（2026-12-18）：Annual Review 1975（closed・Wayback に PDF なし）／*Consciousness and Cognition* 1992b（closed）／Internet Archive で著者 Hilgard の一覧（心理学の本は貸出だけ）／Kihlstrom のサイトの Wayback CDX を全部（593 件。ヒルガードの名の付く PDF は Kihlstrom の書いたものだけ。Kihlstrom & Barnier 2005 を二次資料として読んだ） | 未照合（有料と書籍）。二次資料のみ |
 | Hayes 1984「Making sense of spirituality」 | find-source（Crossref・OpenAlex・Internet Archive：該当なし）／Europe PMC の検索（Hayes の OA の総説を代わりに読んだ） | 未照合（原典が特定できない） |
 | Assagioli の「観察者」 | 試していない | — |
 
@@ -199,11 +210,11 @@ pjdhiro がブラウザで開いて保存するための表。有料の手段（
 
 | # | 文献 | 開く URL | ページ内で探す語 | 保存先と保存名の案 | それで何を確かめるか |
 |---|---|---|---|---|---|
-| 1 | Ryle 1949『The Concept of Mind』（Hutchinson） | https://archive.org/details/conceptofmin00ryle （貸出） | 「Ghost in the Machine」「category-mistake」「Systematic Elusiveness」「inner perception」 | 本体の `.cache/raw/W265_Ryle_1949_concept_of_mind_p15.pdf`（第 1 章 (2) の頭の頁）と `W265_Ryle_1949_concept_of_mind_ch6-7.pdf`（第 6 章 (7) の頁、目次で p.195 から） | 幽霊の語の 1949 年版の頁。第 6 章 (7) で、ライルが内で見る「私」の後退をどう書き、「私」をどこに置くか（Deikman が引いた所か） |
+| 1 | Ryle 1949『The Concept of Mind』（Hutchinson） | https://archive.org/details/conceptofmin00ryle （貸出） | 「Ghost in the Machine」「category-mistake」「Systematic Elusiveness」「inner perception」 | 本体の `.cache/raw/W265_Ryle_1949_concept_of_mind_p15.pdf`（第 1 章 (2) の頭の頁）と `W265_Ryle_1949_concept_of_mind_ch6-7.pdf`（第 6 章 (7) の頁、目次で p.195 から） | （2026-12-18 の二回目で、1963 年の重刷の走査により頁と第 6 章 (7) は読めた）残るのは、貸出の版が 1949 年の刷そのものか、頁が重刷と同じかを目で見ることだけ。照合の状態は貸出で読んでも書籍のまま |
 | 2 | Ryle 1949（同じ本の目録） | https://catalog.hathitrust.org/Search/Home?lookfor=ryle%20concept%20of%20mind （道具からは 403） | 「Full view」「Limited (search-only)」。search-only なら本の中を「ghost in the machine」「elusiveness」で引く | 保存しない（頁の番号だけを記録に控える） | 公開の版が HathiTrust にあるか。無ければ、語の出る頁の番号 |
 | 3 | Hilgard 1977『Divided Consciousness』（Wiley） | https://archive.org/details/dividedconscious0000hilg （貸出） | 「hidden observer」「metaphor」「automatic writing」「cold pressor」 | 本体の `.cache/raw/W265_Hilgard_1977_divided_consciousness_hidden_observer.pdf`（隠れた観察者を名づけて説明する頁） | ヒルガード本人が隠れた観察者をどう定義し、比喩か・別の人格か等の留保をどう書いたか。8 を二次資料のみから上げる |
 | 4 | Hilgard 1977（同じ本） | https://babel.hathitrust.org/cgi/pt?id=mdp.39015002440058 （search-only） | 本の中を「hidden observer」で引く | 保存しない（頁の番号だけを控える） | 3 で読む頁の番号を先に知る |
 | 5 | Hilgard 1973 Psychological Review 80(5) | https://doi.org/10.1037/h0020073 （APA PsycNET の記録の頁。本文は有料なので、無料で見える要旨だけ） | 「hidden」「dissociation」「abstract」 | 本体の `.cache/raw/W265_Hilgard_1973_neodissociation_abstract.pdf`（記録の頁の印刷） | 1973 年の論文の要旨に、隠れた観察者の語があるか（要旨照合済にできるか） |
 | 6 | Sartre 1936–37 の初出誌 *Recherches philosophiques* VI | https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&query=(gallica%20all%20%22recherches%20philosophiques%22) （道具からは 403） | 「Recherches philosophiques」「1936」「transcendance de l'Ego」 | 公開されていれば 本体の `.cache/raw/W265_Sartre_1936_transcendance_ego_fr.pdf` | 仏語原文が Gallica に公開されているか。あれば住人・反省以前・無限後退の三か所を原文で確かめる |
 | 7 | Sartre 1957 英訳（Noonday） | https://archive.org/details/transcendenceof00sart （貸出） | 「inhabitant」「no infinite regress」「no I on the unreflected level」 | 本体の `.cache/raw/W265_Sartre_1957_transcendence_ego_en_pages.pdf`（その三か所の頁） | 権利未確認の写しで控えた英訳の頁（p.31 前後・p.45・pp.48–49）を、図書館の版で確かめる |
-
+| 8 | Sartre 1936–37 の仏語原文（Open Commons of Phenomenology の記録） | https://ophen.org/pub-116951 （道具からは確認画面） | 「Download」「PDF」「Recherches philosophiques」「transcendance」 | 本文が公開されていれば 本体の `.cache/raw/W265_Sartre_1936_transcendance_ego_fr.pdf` | 仏語原文の PDF が、権利の分かる形（出版社・図書館の公開）で置かれているか。あれば住人（p.261 の葡訳に当たる所）・反省以前に「私」は無い・無限後退は無い、の三か所を原文で確かめる |
