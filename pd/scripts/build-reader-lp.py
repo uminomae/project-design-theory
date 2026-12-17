@@ -1277,11 +1277,11 @@ PAGES = [
         "flow",
     ),
     (
-        # 収束で指すとは（工事中）。互いに遠い三つの見方から照らし、引き合う所として概念を指すやり方を定義する
+        # 三つの軸で照らすとは（工事中）。互いに遠い三つの見方から照らし、引き合う所として概念を指すやり方を定義する
         # 自作ライブラリの概念ページ（#263・2026-12-17）
-        ROOT / "knowledge/research/convergent-pointing/READER-convergent-pointing.md",
-        ROOT / "scripts/reader-convergent-pointing-template.html",
-        ROOT / "reader/convergent-pointing.html",
+        ROOT / "knowledge/research/three-axes/READER-three-axes.md",
+        ROOT / "scripts/reader-three-axes-template.html",
+        ROOT / "reader/three-axes.html",
         "flow",
     ),
     (
