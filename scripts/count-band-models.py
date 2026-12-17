@@ -5,7 +5,10 @@
 （ページのプロパティの決まりの表・移行の段 3。2026-12-17）。
 
 - 数える commit：そのページの正本（帯の「正本」のリンク先）と雛形（pd/scripts/reader-<名>-template.html など）に
-  触れた commit のうち、Co-Authored-By に Claude がある commit。
+  触れた commit のうち、Co-Authored-By に Claude がある commit。名前を変えた前の名は追う。写した元の別のファイルの
+  履歴は数えない（git log --follow は、雛形を写した元の、別のページの commit まで数えてしまう。2026-12-17）。
+- 止める検査にはしない（段 4 で決めた）。いま作る commit の trailer は、その commit の前の検査では数えられないので、
+  照らすと一つ遅れて食い違う。check.sh で数を知らせ、食い違ったら --fix で直す。
 - モデルの名がある trailer（Claude Opus 5.5 など）を数え、いちばん多いモデルを書く。
 - ほかのモデルや、モデルの名が無い trailer（Claude <…>）の commit もあれば「ほか」（英語版は and others）。
 - 一つも無ければ「Claude。モデルの記録はありません」（英語版は Claude; no record of the model）。
@@ -51,11 +54,39 @@ def info():
     return _INFO
 
 
+_TOUCH = None
+
+
+def touched():
+    """パスごとの、触れた commit（名前を変えた前の名も追う）。一度の git log で読む。"""
+    global _TOUCH
+    if _TOUCH is None:
+        _TOUCH = collections.defaultdict(set)
+        alias = {}  # 前の名 → 今の名
+        sha = None
+        for line in git("log", "--format=>%H", "--name-status", "-M", "HEAD").splitlines():
+            if line.startswith(">"):
+                sha = line[1:]
+                continue
+            parts = line.split("\t")
+            if len(parts) < 2:
+                continue
+            if parts[0].startswith("R") and len(parts) == 3:
+                old, new = parts[1], parts[2]
+                cur = alias.get(new, new)
+                _TOUCH[cur].add(sha)
+                alias[old] = cur
+            else:
+                p = parts[-1]
+                _TOUCH[alias.get(p, p)].add(sha)
+    return _TOUCH
+
+
 def tally(paths):
     """paths に触れた commit の trailer を数える。(モデルごとの数, 名の無い commit の数)。"""
     shas = set()
     for p in paths:
-        shas |= set(git("log", "--follow", "--format=%H", "--", p).split())
+        shas |= touched().get(p, set())
     models = collections.Counter()
     unnamed = 0
     for sha in shas:
@@ -123,7 +154,7 @@ def main():
         n += 1
         if now != want:
             bad.append((rel, now, want, models, unnamed, paths))
-    print(f"知らせ（帯の文責のモデル名・§10.1 の段 3。止めない）：{n} ページのうち、数えた名と帯が食い違う {len(bad)}")
+    print(f"知らせ（帯の文責のモデル名・§10.1。止めない。直すときは --fix）：{n} ページのうち、数えた名と帯が食い違う {len(bad)}")
     if "--list" in sys.argv:
         for rel, now, want, models, unnamed, paths in bad:
             print(f"  {rel}：帯「{now}」・数えた名「{want}」（{dict(models)}・名の無い commit {unnamed}・{', '.join(paths)}）")

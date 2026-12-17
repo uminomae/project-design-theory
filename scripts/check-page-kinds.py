@@ -12,8 +12,7 @@
 - 状態の印（§10.1 の段 2。2026-12-17）：帯に「状態」の行があるページと雛形には <meta name="pd-page-status"> が一つあり、
   値は draft（工事中）か beta（随時更新中）で、帯の文と合う。「状態」の行が無いページには付けない。
   noindex・JSON-LD との照らしは check-public-notices.mjs の stage が、この印を基準にして行う。
-- ページのプロパティの照らし（§10 の決まりの表・移行の段 1。2026-12-17）：数を知らせるだけで止めない。--list で当たった所も出す。
-  数が 0 になったものから止める検査に上げる。照らすのは、帯の注記「依頼して作りました」と文責の claude-request、
+- ページのプロパティの照らし（§10.1 の決まりの表・移行の段 1 で数え始め、段 4 で止める検査に上げた。2026-12-17）。照らすのは、帯の注記「依頼して作りました」と文責の claude-request、
   レビューの台帳（pd/content/reviews.json）のしっくり感と文責の claude-*、帯の「正本」のリンク先が repo にあるか。
 - やり方の紹介の目印 <meta name="pd-page-subject" content="pjdhiro-method">（2026-12-13）を持つページは、
   <body> にも data-page-subject="pjdhiro-method" を持つ。
@@ -216,6 +215,9 @@ def main():
         e = status_err(f, open(os.path.join(REPO, f), encoding="utf-8").read())
         if e:
             errs.append(e)
+    pn = property_notices([os.path.relpath(f, REPO) for f in files()] + other_files())
+    for k, v in pn.items():
+        errs += [f"{x}：{k}（§10.1）" for x in v]
     if warns:
         print(f"知らせ：値を決めていないページのナレッジタイプの印（pd-knowledge-type）が無い {len(warns)} 件（ROLE_PENDING。止めない）")
     if errs:
@@ -223,12 +225,7 @@ def main():
         print(f"ERROR: ナレッジタイプの印の食い違い {len(errs)} 件（決まりは pd/knowledge/research/site-about/DESIGN-page-kinds.md の §4・§5）")
         sys.exit(1)
     print(f"OK：{len(files())} ファイル")
-    pn = property_notices([os.path.relpath(f, REPO) for f in files()] + other_files())
-    print("知らせ（ページのプロパティの照らし・§10 の段 1。止めない）：" + "・".join(f"{k} {len(v)}" for k, v in pn.items()))
-    if "--list" in sys.argv:
-        for k, v in pn.items():
-            for x in v:
-                print(f"  {k}：{x}")
+
 
 
 if __name__ == "__main__":

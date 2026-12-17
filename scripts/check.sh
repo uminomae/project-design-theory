@@ -84,6 +84,8 @@ run "llms：工事中（noindex）のページの節" node scripts/llms-drafts.m
 # もう無いページ・最終更新の日付とのずれ・入れるか外すかの決まっていない公開の html を止める（pjdhiro 2026-12-10）。
 run "sitemap：公開する全ページ" node scripts/build-sitemaps.mjs --check
 run "pd・cs・as・ks：公開の HTML のナレッジタイプの印（DESIGN-page-kinds.md §4・§5）" python3 -I scripts/check-page-kinds.py
+# 帯の文責のモデル名を commit の trailer から数え、帯と照らす。数を知らせるだけ（DESIGN-page-kinds.md §10.1）
+run "pd・cs：帯の文責のモデル名（知らせるだけ）" python3 -I scripts/count-band-models.py
 run "pd：概念ページの UML の印と、印から描いた定義の図（DESIGN-page-kinds.md §8.5）" python3 -I scripts/check-uml-marks.py
 run "pd：公開の HTML の JSON-LD（docs/seo-pages.md）" python3 -I scripts/check-jsonld.py
 run "pd：用語集が今の概念ページと合う（build-glossary.py）" python3 -I pd/scripts/build-glossary.py --check
