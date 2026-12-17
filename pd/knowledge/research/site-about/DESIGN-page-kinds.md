@@ -161,7 +161,11 @@ container は、システムが働くために、どこかで動いているか�
 - 印は二つに分ける。層 1 は新しい印 `<meta name="pd-knowledge-place">`、層 2 は今の印 `pd-knowledge-type` のまま。
 - 今の readme 15 枚と app 1 枚の層 1：説明は about・reading-directions の 2 枚。設計の文書は site-architecture・site-knowledge-type・site-c4・site-uml・site-dita・site-evaluation・competency-frameworks・kaken-map・business-design-syllabus・talent-management・wef-2027-skills（英語版も）・material-checklist の 13 枚。道具は stages-screener の 1 枚。ほかのページは、種類の外なら外、それ以外は本体。
 
-まだ決めていないこと：設計の文書の 13 枚の層 2（目次のページのほか。Claude の案は、四つの見方の子 4 枚をアダプタ、外の物差しにサイトを当てた 8 枚をアダプタかテストコードで一枚ずつ）。層 2 の値の `readme` と `app` を残すか（層 1 と重なる）。決まるまで、層 2 の印は今のまま。
+決めた（pjdhiro・2026-12-17・二度目の判断）：
+- 層 2 の値から `readme` と `app` を外し、層 2 は働きだけにする。サイトの説明と道具は、層 1 の説明（`readme`）と道具（`bin`）で表す。§4 の表の README とアプリの行、§5 の問い 1・2 は層 1 へ移す。
+- 設計の文書の 13 枚の層 2：目次は site-architecture。アダプタは site-knowledge-type・site-c4・site-uml・site-dita・talent-management。テストコードは site-evaluation・material-checklist・competency-frameworks・kaken-map・wef-2027-skills（英語版も）・business-design-syllabus。
+
+まだ決めていないこと：層 2 が readme と app だった 3 枚の、新しい層 2（about・reading-directions・stages-screener）。決まるまで、印は今のまま。
 
 概念ページは二種類ある（決めた）：標準ライブラリと自作ライブラリ。決まりも分ける（表の下）。
 
@@ -517,7 +521,7 @@ UML では、このシステムを、文書を作って公開するシステム�
 - DITA の型（§6）と UML の分類（§8.3）を、ページの印にするか。するなら、どの印にどの値を書くか（ナレッジタイプの印は変えない）。
 - 一つの見方の中の食い違いで、判断を待つもの。C4 の中：claude.ai と GitHub が外のシステム（§3.1）と置き先（§9）の両方に出る、「アプリ」が container（ブラウザのアプリ）と component（app）の両方に出る。UML の中：「Deployment の転送」の名。
 - 🚧 の一つ：Activity（§8.4）。
-- ナレッジタイプの二つの層（§4.0）：設計の文書の 13 枚の層 2、層 2 の値の readme と app を残すか。層 1 の印 pd-knowledge-place は、まだ HTML に入れていない。
+- ナレッジタイプの二つの層（§4.0）：about・reading-directions・stages-screener の新しい層 2。層 1 の印 pd-knowledge-place は、まだ HTML に入れていない。§4 の表・§5 の問い・検査・数える道具は、まだ二つの層に直していない。
 - 脆弱性から、全体を知る の三つへの分け方（`ANALYSIS-own-library.md` §4）は決めたが、分ける作業はまだ。
 
 済んだもの（2026-12-17）：正本はこの文書、数は書かない、判断の仕方（§5）、子は親に合わせるの範囲と標準の下の自作の子（§5）、DITA の型と基準（§6）、UML の広げ方と分類（§8）、C4 の広げ方・図・基準（§3）を決めて写した。読み物の手順が無い束は §7.2 で仕分けた。サイトの説明は README、参照は自作ライブラリの依存の一覧、道具はアプリ、原典の訳は外部ライブラリ、用語集は目次に入れた。目次の決まりは §6 にある。転送ページなど種類の外は `outside` にした（§4）。ナレッジタイプの印は、pd・cs・as・ks の公開の HTML の全部に入れ、検査で止める（`PLAN-knowledge-type-rollout.md`）。
