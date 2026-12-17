@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 199,
-  "mapped_pages": 117,
+  "pages": 201,
+  "mapped_pages": 119,
   "sho": 296,
   "touched": 41,
   "chu": 66,
@@ -606,6 +606,7 @@
         "self-other-boundary",
         "stages-defense",
         "via-vulnerability",
+        "vulnerability-questions",
         "knowledge-trust"
        ]
       },
@@ -2240,7 +2241,9 @@
        "id": "60070",
        "name": "情報セキュリティ",
        "pages": [
-        "via-vulnerability"
+        "via-vulnerability",
+        "vulnerability",
+        "vulnerability-questions"
        ]
       },
       {
@@ -2546,6 +2549,8 @@
   "three-and-seven": "なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説（読み物）",
   "to-james": "ジェームズに辿り着くまで",
   "via-vulnerability": "脆弱性から、全体を知る",
+  "vulnerability": "脆弱性とは",
+  "vulnerability-questions": "脆弱性を見つめる問いと、使う先",
   "vibe-to-code": "Vibe to Code と並べて見る、pjdhiro のやり方",
   "weismann-significance-of-sexual-reproduction-ja": "ヴァイスマン「自然選択の理論における有性生殖の意味」（1886）を、日本語で読む",
   "william-james-self-ja": "ウィリアム・ジェームズの「I と Me」を、原典で読む",

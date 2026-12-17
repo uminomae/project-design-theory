@@ -73,7 +73,7 @@
 <rect x="1170" y="360" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="1180" y="383" font-size="15" fill="#0f172a">プロジェクトの現状を、どう分析する</text>
 <rect x="1170" y="400" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
-<text x="1180" y="423" font-size="15" fill="#0f172a">脆弱性から、全体を知る</text>
+<text x="1180" y="423" font-size="15" fill="#0f172a">脆弱性を見つめる問いと、使う先</text>
 <rect x="1170" y="440" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
 <text x="1180" y="463" font-size="15" fill="#0f172a">AI 壁打ちを調査に使う</text>
 <rect x="1170" y="480" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
