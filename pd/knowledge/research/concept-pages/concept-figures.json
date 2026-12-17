@@ -522,19 +522,21 @@
       "page": "information-processing",
       "anchor": "READER-information-processing.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
       "purpose": "このサイトでいう情報処理が、何を受けて、何をして、何を渡すことかを、一枚で見せる（今の答えと一旦の定義が書けてから、見せる一点をそこに合わせて直す）",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「情報処理とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページの「今の答え」と「一旦の定義」が言う、情報処理が何を受けて、何をして、何を渡すか、の一点（このページはまだ骨組みだけで、二つの文は工事中。文が書けるまで、この頼む文は使わない。書けたら、入れる語と形をその文に合わせて書き直す）。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと一旦の定義の言葉だけ。入れてはならない語：感情処理の側の語（対の図は感情処理とはの側が受け持つ）、デザインパターンの型の名（型は読み物「情報処理のデザインパターン」が受け持つ）、出典の無い新しい説明。依る正本：pd/knowledge/research/information-processing/READER-information-processing.md の冒頭の「今の答え」と、章「情報処理を、一旦どう定義するか」。",
+      "prompt": null,
       "inputs": [
-        "READER-information-processing.md の冒頭の「今の答え」",
-        "READER-information-processing.md の章「情報処理を、一旦どう定義するか」"
+        "READER-information-processing.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-information-processing-definition.svg",
+      "alt": "情報処理のクラス図。性質は三つ：信号を受ける。解き、ほかの形に変えて渡す。広い意味では、記号の信号も、身体や心の信号も含む。主に見る面で分けた下位は、記号の処理と感情処理。デザインパターン（情報処理の型を並べる読み物）につながる。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は、二つを切り離して読まない。",
+      "caption": "情報処理を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "情報処理のクラス図"
     },
     {
       "id": "emotional-processing-definition",
