@@ -94,9 +94,10 @@
 
 #### 3b. Metzinger 2008「Empirical perspectives from the self-model theory of subjectivity: a brief summary with examples」
 
-- 書誌：R. Banerjee & B. K. Chakrabarti (eds), *Progress in Brain Research* Vol. 168, Elsevier, 2008, Chapter 18, pp.215–245（写しの頭の頁と各頁の頁番号で確かめた。最終頁の番号は参考文献の頁の通しから）。Crossref・OpenAlex では近い候補が出ず、DOI は確かめていない。
+- 書誌：R. Banerjee & B. K. Chakrabarti (eds), *Progress in Brain Research* Vol. 168（*Models of Brain and Mind: Physical, Computational and Psychological Approaches*）, Elsevier, 2008, Chapter 18, pp.215–245（写しの頭の頁と各頁の頁番号で確かめた。最終頁の番号は参考文献の頁の通しから）。DOI 10.1016/S0079-6123(07)68018-2（2026-12-18 の二回目に、Crossref を書誌の一行で引き直して確定。題で引いた一回目は近い候補が出なかった）。終わりの頁は情報源で食い違う：Crossref は 215–278、PhilArchive の記録は 215–246、写しの頁の通しでは 245。
 - 確かめ先：https://web.archive.org/web/20170814112217/https://philpapers.org/archive/METEPF.pdf（Wayback の記録・元は PhilArchive。中身は Elsevier の組版の PDF）。上げた人を確かめるため PhilPapers の記録の頁を一度開いたが、確認画面（403）で止まった。保存：`W265_Metzinger_2008_empirical-perspectives-SMT.pdf`。読んだ頁：pp.215–216・236–238・243。
-- 照合の状態：未照合（上げた人の分からない写しで読んだ）。権利未確認。下の文は、この写しで読んだものとして控える。
+- 二回目（2026-12-18）に足した経路：DOI で find-source（OpenAlex は green で、置き場は PhilArchive だけ。ScienceDirect の頁の Wayback に PDF の写し無し）／著者の大学のサイトの Wayback の一覧（`philosophie.uni-mainz.de/metzinger/publikationen/` の PDF 46 件と、`blogs.uni-mainz.de/fb05philosophie/files/` の PDF 120 件。2008 年のものは Cortex 2008 とドイツ語の二本だけで、この章は無い）／PhilArchive の記録の頁を Wayback の 2025-04-25 の記録で読んだ（https://web.archive.org/web/20250425070338/https://philarchive.org/rec/METEPF ）：著者のプロフィール（Thomas Metzinger, Johannes Gutenberg University Mainz）に結ばれ、収めた日は 2011-11-27。要旨の欄は「Electronic offprint available upon request.」。誰が上げたかは頁に書かれていない／ウェブ検索で鍵の文「neither a form of knowledge nor an illusion」を引いた（著者・大学・出版社の公開の頁に、同じ文は出なかった）。
+- 照合の状態：未照合（上げた人の分からない写しで読んだ。pp.215–216・236–238・243）。権利未確認。PhilArchive の記録は著者のプロフィールに結ばれているが、上げた人は頁に書かれていないので、著者が上げたとは言えない。下の文は、この写しで読んだものとして控える。
 - 何を書いているか：SMT を経験科学の研究者向けに短くまとめ、幻肢・ラバーハンド錯覚・体外離脱・ロボットの自己模型などの例で示す。
 - 鍵の文（写しで読んだ）：
   - 「No such things as selves exist in the world: selves and subjects are not part of the irreducible constituents of reality. What does exist is the experience of being a self」（p.215）— 自己というものは世界に存在しない。自己と主体は、実在のそれ以上分けられない構成要素ではない。存在するのは、自己であるという経験である。
@@ -212,7 +213,7 @@
 | Sloman & Chrisley 2003 の誌の版 | 誌の版は未照合（著者稿の 2015 年改訂版で読んだ） | Crossref（近い候補なし）・OpenAlex（closed）・Semantic Scholar（OA の PDF なし）・Europe PMC（503）・IA（なし）・Wayback CDX（cs.bham.ac.uk の PDF 57 件の候補）・著者のサイト（取れた） |
 | Dennett 1992 の今の置き場 | Wayback で読んだ | ase.tufts.edu/cogstud/dennett/papers/selfctr.htm（www.tufts.edu へ転送・取れず）→ Wayback の同じ URL（記録なし）→ Wayback CDX で ase.tufts.edu/cogstud/papers/ を引き、2013 年の selfctr.pdf を得た |
 | Dennett 1991『Consciousness Explained』 | 未照合（書籍） | 開いていない。user illusion の語は 2003 年の論文で確かめた |
-| Metzinger 2008（PBR 168） | 未照合（上げた人の分からない写しで読んだ） | Crossref（近い候補なし）・OpenAlex（なし）・Semantic Scholar（PhilArchive の索引）・Europe PMC（timeout）・IA（なし）・Wayback（PhilArchive の PDF の写し・取れた）・PhilPapers の記録の頁（確認画面 403。別の名乗りでは行かず止めた） |
+| Metzinger 2008（PBR 168） | 未照合（上げた人の分からない写しで読んだ） | Crossref（題では近い候補なし。二回目に書誌の一行で DOI 10.1016/S0079-6123(07)68018-2 を確定）・OpenAlex（green。置き場は PhilArchive だけ）・Semantic Scholar（PhilArchive の索引）・Europe PMC（なし）・IA（なし）・Wayback（PhilArchive の PDF の写し・取れた。ScienceDirect の頁の写しに PDF なし）・著者の大学のサイトの Wayback CDX（二つの置き場。この章なし）・PhilPapers の記録の頁（確認画面 403。別の名乗りでは行かず止めた。PhilArchive の記録は Wayback で読めたが、上げた人は書かれていない）・ウェブ検索で鍵の文（公開の版に出ず） |
 | Metzinger 2003『Being No One』 | 未照合（書籍） | 開いていない |
 | Bach 2009（OUP） | 未照合（書籍・有料） | 検索で書店の版だけ |
 | Bach 博士論文（Osnabrück） | 未照合（書誌だけ） | Crossref・OpenAlex（近い候補なし）・Semantic Scholar（429）・IA（なし）・Wayback CDX（repositorium.uni-osnabrueck.de の PDF 87 件に該当なし）・osnadocs の検索（該当なし）・web 検索（無料の写しなし）・bach.ai（TLS の証明書の名が合わず接続できず） |
