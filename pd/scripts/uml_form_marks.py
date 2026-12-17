@@ -86,3 +86,96 @@ def instances(md):
     if not out:
         raise ValueError("instances の印のあとに章が無い")
     return {"name": name, "instances": out}
+
+
+# ── 図（段 6・2026-12-17）。どれも印と表・章から描く。ページに開いて置く（concept-figures.json の from_uml）
+import html as _html
+
+FONT = "Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
+INK, MID, MUTE, WARM = "#0f172a", "#334155", "#64748b", "#c2410c"
+
+
+def _svg(W, H, body):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">\n'
+            '<rect width="100%" height="100%" fill="#ffffff"/>\n' + "\n".join(body) + "\n</svg>\n")
+
+
+def _box(x, y, w, h, fill="#ffffff", sw=2):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="{fill}" stroke="{MID}" stroke-width="{sw}"/>'
+
+
+def _t(x, y, s, size=18, anchor="middle", fill=INK, weight=None, deco=None):
+    w = f' font-weight="{weight}"' if weight else ""
+    d = f' text-decoration="{deco}"' if deco else ""
+    return f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{anchor}" fill="{fill}"{w}{d}>{_html.escape(s)}</text>'
+
+
+def draw_interface(a):
+    """約束（«interface»）と、それを満たす見方（Realization）"""
+    W, ix, iw = 1200, 380, 440
+    top = 84 + 36 * len(a["ops"])
+    b = [_box(ix, 20, iw, top - 20), _t(ix + iw / 2, 46, "«interface»", 15, fill=MUTE),
+         _t(ix + iw / 2, 72, a["name"], 21, weight="bold"),
+         f'<line x1="{ix}" y1="86" x2="{ix + iw}" y2="86" stroke="{MID}" stroke-width="2"/>']
+    b += [_t(ix + 18, 116 + 36 * i, o + "()", 18, "start") for i, o in enumerate(a["ops"])]
+    n, rw = len(a["realizations"]), 250
+    gap, ry = (W - n * rw) / (n + 1), top + 130
+    for i, r in enumerate(a["realizations"]):
+        x = gap + i * (rw + gap)
+        b += [f'<path d="M{x + rw / 2},{ry} L{ix + iw / 2},{top + 16}" fill="none" stroke="{MID}" stroke-width="1.5" stroke-dasharray="7 5"/>',
+              _box(x, ry, rw, 56), _t(x + rw / 2, ry + 35, r, 18)]
+    c = ix + iw / 2
+    b.append(f'<path d="M{c - 10},{top + 16} L{c},{top} L{c + 10},{top + 16} Z" fill="#ffffff" stroke="{MID}" stroke-width="1.5"/>')
+    b.append(_t(W / 2, ry + 100, "点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれ「（見方）では…」の章", 15, fill=MUTE))
+    return _svg(W, ry + 120, b)
+
+
+def draw_tests(t):
+    """使う前の制約・使うときの条件・確かめる場合"""
+    W, cw, cols = 1200, 265, 2
+    b = [_box(20, 20, 560, 70, fill="#fffbea"), _t(300, 50, "{" + t["constraint"] + "}", 17),
+         _t(300, 76, "«constraint»・使う前の制約", 14, fill=MUTE),
+         _box(20, 110, 560, 40 + 30 * len(t["conditions"])), _t(300, 138, "使うときの条件", 16, weight="bold")]
+    b += [_t(36, 172 + 30 * i, "・" + c.rstrip("。"), 15, "start") for i, c in enumerate(t["conditions"])]
+    b += [f'<path d="M580,55 L640,45" fill="none" stroke="{MID}" stroke-width="1.5" stroke-dasharray="4 4"/>',
+          _box(640, 20, 540, 50), _t(910, 52, "«interface» " + t["name"], 18, weight="bold")]
+    for i, c in enumerate(t["cases"]):
+        x, y = 640 + (i % cols) * (cw + 10), 90 + (i // cols) * 44
+        b += [_box(x, y, cw, 36, fill="#f8fafc", sw=1.3), _t(x + cw / 2, y + 24, c, 15)]
+    H = 90 + ((len(t["cases"]) + 1) // cols) * 44 + 50
+    b.append(_t(910, H - 20, f"確かめる場合 {len(t['cases'])}：約束を置いたページの表と同じ並び", 14, fill=MUTE))
+    return _svg(W, max(H, 190 + 30 * len(t["conditions"])), b)
+
+
+def draw_instances(r):
+    """同じ型の、時ごとの姿（左から時の順。手で置いた枠の値を添える）"""
+    W, cols, bw, bh = 1200, 5, 220, 120
+    n = len(r["instances"])
+    rows = (n + cols - 1) // cols
+    b = [_t(W / 2, 34, f"名前に下線：実例（同じ型「{r['name']}」の時ごとの姿）。左から時の順。橙の「=」は枠の値", 15, fill=MUTE)]
+    for i, (h, sl) in enumerate(r["instances"]):
+        x, y = 20 + (i % cols) * (bw + 15), 60 + (i // cols) * (bh + 60)
+        b += [_box(x, y, bw, bh, fill="#ffffff" if sl else "#f8fafc", sw=2 if sl else 1.2),
+              _t(x + bw / 2, y + 26, f"{i + 1} : {r['name']}", 16, weight="bold", deco="underline")]
+        b += [_t(x + bw / 2, y + 50 + k * 20, h[j:j + 13], 13, fill="#475569") for k, j in enumerate(range(0, len(h), 13)) if k < 3]
+        b += [_t(x + 12, y + bh - 12 - k * 20, f"{a} = {v}", 14, "start", fill=WARM) for k, (a, v) in enumerate(sl)]
+        if i % cols != cols - 1 and i < n - 1:
+            b.append(f'<path d="M{x + bw},{y + bh / 2} L{x + bw + 15},{y + bh / 2}" stroke="#94a3b8" stroke-width="2"/>')
+    return _svg(W, 60 + rows * (bh + 60), b)
+
+
+def draw_page(md):
+    """ページの印の種類を見て、そのページの図を描く（概念・やり方・アダプタ・テストコード・記録）"""
+    if "<!--UML:class " in md:
+        import uml_class_marks
+        return uml_class_marks.draw(uml_class_marks.parse(md))
+    if "<!--UML:operations " in md:
+        import uml_practice_marks
+        return uml_practice_marks.draw(uml_practice_marks.parse(md))
+    if "<!--UML:interface " in md:
+        return draw_interface(interface(md))
+    if "<!--UML:tests " in md:
+        return draw_tests(tests(md))
+    if "<!--UML:instances " in md:
+        return draw_instances(instances(md))
+    raise ValueError("UML の印が無い")

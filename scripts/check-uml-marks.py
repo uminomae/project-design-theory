@@ -15,6 +15,7 @@
    クラスを形にする概念ページがあるか。
 6. アダプタ・テストコード・記録（§8.7）：印が一行か、表と章から読めるか。テストコードの確かめる場合が、
    アダプタの表の 1 列目と同じ並びか（二枚をまたぐ点検）。
+7. 段 6：やり方・アダプタ・テストコード・記録のページは、図「（ページ）-uml」を開いて置き、置いた図が今の印と形から描いたものと同じか。
 
 見るのは pd/knowledge/ の下の正本 md（READER-*.md）のうち、git が追うものと、まだ add していない新しいもの。
 """
@@ -52,6 +53,7 @@ def main():
     figs = {f["id"]: f for f in json.loads(FIGURES.read_text(encoding="utf-8"))["figures"]}
     marked = {}
     practice = {}
+    others = {}  # やり方・アダプタ・テストコード・記録のページの md（図を照らす）
     form = {k: {} for k in FORM}
     for p in md_files():
         md = p.read_text(encoding="utf-8")
@@ -86,6 +88,7 @@ def main():
             if re.search(r"<!--UML:(?!operations )", md):
                 errs.append(f"{rel}：operations の印のあるページに、ほかの印がある（やり方のページは表から読む）")
                 continue
+            others[page] = (rel, md)
             try:
                 practice[page] = (rel, uml_practice_marks.parse(md)["class"])
             except ValueError as e:
@@ -101,6 +104,7 @@ def main():
             if len(kinds) != 1 or other:
                 errs.append(f"{rel}：アダプタ・テストコード・記録の印と、ほかの印が混ざっている（{'・'.join(sorted(set(kinds) | other))}）")
                 continue
+            others[page] = (rel, md)
             try:
                 form[kinds[0]][page] = (rel, getattr(uml_form_marks, kinds[0])(md))
             except ValueError as e:
@@ -137,8 +141,26 @@ def main():
         if not img.exists() or img.read_text(encoding="utf-8") != svg:
             errs.append(f"{rel}：{img.relative_to(REPO)} が今の印から描いた図と違う。直し方：python3 pd/scripts/build-reader-lp.py")
 
+    # やり方・アダプタ・テストコード・記録の図（段 6・ページに開いて置く・「（ページ）-uml」）
+    for page, (rel, md) in others.items():
+        fid = f"{page}-uml"
+        f = figs.get(fid)
+        if not f or not f.get("from_uml") or f.get("status") != "live":
+            errs.append(f"{rel}：concept-figures.json に、from_uml で live の {fid} の件が無い（印のあるページは図を開いて置く）")
+            continue
+        if f"<!--FIGURE:{fid}-->" not in md:
+            errs.append(f"{rel}：<!--FIGURE:{fid}--> の印が無い")
+        try:
+            svg = uml_form_marks.draw_page(md)
+        except ValueError as e:
+            errs.append(f"{rel}：印から図を描けない：{e}")
+            continue
+        img = PD / f["image"].removeprefix("../")
+        if not img.exists() or img.read_text(encoding="utf-8") != svg:
+            errs.append(f"{rel}：{img.relative_to(REPO)} が今の印と表・章から描いた図と違う。直し方：python3 pd/scripts/build-reader-lp.py")
+
     for fid, f in figs.items():
-        if f.get("from_uml") and f.get("page") not in marked:
+        if f.get("from_uml") and f.get("page") not in marked and f.get("page") not in others:
             errs.append(f"concept-figures.json：{fid} は from_uml だが、ページ {f.get('page')} に UML の印が無い")
 
     classes = {uml_class_marks.parse(md)["class"] for _, md, bad in marked.values() if not bad}

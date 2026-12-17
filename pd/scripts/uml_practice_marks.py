@@ -67,7 +67,7 @@ def draw(m):
     cx, cw = 570, 360
     bh = 60 + len(m["ops"]) * rh
     cy = top + max(0, (H - top - 40 - bh) / 2)
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}">', '<rect width="100%" height="100%" fill="#ffffff"/>',
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">', '<rect width="100%" height="100%" fill="#ffffff"/>',
          f'<text x="180" y="40" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）{len(ap)} 枚</text>',
          f'<text x="1320" y="40" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）{len(up)} 枚</text>']
 

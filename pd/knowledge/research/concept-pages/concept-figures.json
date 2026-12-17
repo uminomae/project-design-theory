@@ -686,6 +686,90 @@
       "made_with": null,
       "updated": null,
       "stale_when": "図が依る章を直したとき"
+    },
+    {
+      "id": "psyche-effectuation-uml",
+      "page": "psyche-effectuation",
+      "anchor": "READER-psyche-effectuation.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-psyche-effectuation.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-psyche-effectuation.svg",
+      "alt": "エフェクチュエーションのクラス図。操作は6つ：なぜ、それをやるのか・手中の鳥・許容できる損失・クレイジーキルト・レモネード・飛行機のパイロット。右に、操作が頼るやり方のページ 13 枚を «use» の点線で、左に、考え方のページ 27 枚を関連の線で結ぶ。",
+      "caption": "エフェクチュエーションの操作と、頼るやり方・考え方（章と表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "エフェクチュエーションの操作の図"
+    },
+    {
+      "id": "fear-stages-personality-uml",
+      "page": "fear-stages-personality",
+      "anchor": "READER-fear-stages-personality.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-fear-stages-personality.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-fear-stages-personality.svg",
+      "alt": "«interface» 恐れから当てる三つの問いの図。操作は三つ：何を恐れるか・どう守るか・守りが重いと、何が見えるか。発達の段階・エニアグラムの型・パーソナリティ障害の名・心理的防衛機制の四つの見方が、点線と白い三角で、この約束を満たす。",
+      "caption": "三つの問いの約束と、それを満たす四つの見方（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "恐れから当てる三つの問いの図"
+    },
+    {
+      "id": "fear-stages-use-uml",
+      "page": "fear-stages-use",
+      "anchor": "READER-fear-stages-use.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-fear-stages-use.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-fear-stages-use.svg",
+      "alt": "恐れの見取りを使うときの図。使う前の制約は「これは診断ではなく、自分の判断を助ける手がかり」。使うときの条件は五つ：自分に強い反応が湧いた場面で、どの穴に触れたかを仮に置く・前より守りが重くなっていないかを見る・これから起きることが、どの穴に触れそうかを思い描く・言葉がすれ違うときは、段階の違いも候補に入れる・当てた見立ては、仮説のまま持つ。確かめる場合は16：害される・支配される・縛られる・見捨てられる・属せない・望まれない・愛されない・値打ちが無いと見られる・恥・無力・できない・悪い・間違える・制御が崩れる・支えと足場が無い・迷う・呑み込まれる・自分が誰か分からない・自分を実現できない・意味が無い・理解されない・本質的に独り・痛み・苦しみ・受け入れがたい自分の願い。",
+      "caption": "使う前の制約・使うときの条件・確かめる場合（章と表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "恐れの見取りを使うときの図"
+    },
+    {
+      "id": "love-trajectory-uml",
+      "page": "love-trajectory",
+      "anchor": "READER-love-trajectory.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-love-trajectory.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-love-trajectory.svg",
+      "alt": "作業場の、時ごとの10の姿を、左から時の順に並べた図。1：動いているのに、本人にしか読めなかった（読める人＝本人だけ）。2：自分の考え方に名前を付け、AI に話させてみた。3：AI が書き手になり、作業が一気に広がった（書き手＝AI）。4：一つの作業場を、持ち場に分けた（持ち場＝分けた）。5：AI が膨らませたものを、原典に当たって削った。6：普通の言葉で書き、しっくりこないものを落とした。7：公開の記録の外で、畑と裏山に向かっていた。8：自分の見方そのものを、確かめにいった。9：分かれた持ち場が、一本の線に並んだ（持ち場＝一本の線に並んだ）。10：分析のつもりが、書いていた本人が変わっていた（書いた本人＝変わっていた）。",
+      "caption": "同じ作業場の、時ごとの十の姿（章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "作業場の時ごとの姿の図"
     }
   ]
 }

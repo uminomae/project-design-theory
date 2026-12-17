@@ -106,14 +106,14 @@ def expand(md):
         # やり方のページの印（uml_practice_marks.py）も、公開の html には出さない
         return UML.sub("", md), []
     figs = None
-    if "<!--UML:class " in md:
-        # from_uml の図は、印からその場で描き直す（印が図の正本。手で頼む図の代わり）
-        import uml_class_marks
+    if "<!--UML:" in md:
+        # from_uml の図は、印からその場で描き直す（印が図の正本。手で頼む図の代わり）。印の種類ごとの描き方は uml_form_marks.draw_page
+        import uml_form_marks
         figs = {f["id"]: f for f in json.loads(FIGURES.read_text(encoding="utf-8"))["figures"]}
         for fid in FIGURE.findall(md):
             f = figs.get(fid) or {}
             if f.get("from_uml"):
-                (ROOT / f["image"].removeprefix("../")).write_text(uml_class_marks.draw(uml_class_marks.parse(md)), encoding="utf-8")
+                (ROOT / f["image"].removeprefix("../")).write_text(uml_form_marks.draw_page(md), encoding="utf-8")
     md = UML.sub("", md)  # どの種類のページの印も、公開の html には出さない
     md = FIVE.sub(lambda m: "\n" + (m.group(1) or "") + "\n" + FIVE_TOOLS, md, count=1)
     md = CP.sub("", md)
