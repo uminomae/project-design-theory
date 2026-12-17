@@ -2,13 +2,14 @@
 
 形のある所は形から読み、手の印は形から読めない意味だけに使う（§8.6 と同じ見方）。どのページも、印は一行で始まる。
 - アダプタ <!--UML:interface 約束の名-->：印のすぐ後の表を読む。2 列目からの見出し＝«interface» の操作、
-  1 列目の行＝約束を満たす見方（Realization）。見方ごとに「（見方）では…」で始まる章か、見方の名だけの小見出し（###）が、その実現の中身。
+  1 列目の行＝約束を満たす見方（Realization）。見方ごとに「（見方）では…」で始まる章か、見方の名だけの章・小見出し（## か ###）が、その実現の中身。
 - テストコード <!--UML:tests 約束の名-->：何を確かめるページか。印のあとの最初の章の見出し＝使う前の制約（Constraint）、
   太字で始まる箇条（- **…**）＝使うときの条件、ページの表の 1 列目の行＝確かめる場合（テストの件）。
   確かめる場合は、アダプタのページのどれかの表の 1 列目と、同じ並びでなければならない（片方だけ増えたら止める）。
 - 記録 <!--UML:instances 型の名-->：印のあとの章（「このページ」で始まる章の手前まで）＝同じ型の、時ごとの姿
   （InstanceSpecification）。並び＝時の順。枠の値は見出しから読めないので、要る章にだけ <!--UML:slot 枠 = 値--> を手で置く。
 """
+import html
 import re
 
 SEP = re.compile(r"^\|[-| :]+\|?\s*$")
@@ -39,21 +40,41 @@ def one(md, kind):
     return m[0].strip()
 
 
+def html_table(text):
+    """HTML の表（<table>…</table>）を (見出しの列, [行の列]) で返す。セルのタグは外す"""
+    rows = re.findall(r"<tr>(.*?)</tr>", text, re.S)
+    def cs(r):
+        return [html.unescape(re.sub(r"<[^>]+>", "", c)).strip() for c in re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", r, re.S)]
+    return cs(rows[0]), [cs(r) for r in rows[1:]]
+
+
+# 行ごとに、このサイトの側の読みを書いた列。この列があれば、表の行そのものが実現の中身で、見方ごとの章は求めない
+# （外の枠をこのサイトに当てる向きのアダプタ。C4・UML・DITA の三枚・2026-12-17）
+SITE_COLS = ("このサイトで", "元の型")
+
+
 def interface(md):
     name = one(md, "interface")
     rest = md.split(f"<!--UML:interface {name}-->", 1)[1]
     t = tables(rest)
+    # 印のすぐ後が HTML の表なら、それを読む（設計の文書のページは HTML の表で書いてある）
+    hm = re.search(r"<table>(.*?)</table>", rest, re.S)
+    first_pipe = min([rest.find("\n|")] if rest.find("\n|") >= 0 else [len(rest)])
+    if hm and hm.start() < first_pipe:
+        t = [html_table(hm.group(1))]
     if not t:
         raise ValueError("interface の印のあとに表が無い")
     head, rows = t[0]
     # 見方の名は、行の末尾の括弧書き（「（のちの呼び名はパワー）」など）を除いて読む
     real = [re.sub(r"（[^（）]*）$", "", r[0]).strip() for r in rows if r and r[0]]
-    # 中身の章は「## （見方）では…」か、見方の名だけの小見出し「### （見方）」（2026-12-17）
+    # 中身の章は「## （見方）では…」か、見方の名だけの章か小見出し「## （見方）」「### （見方）」（2026-12-17）
     heads = re.findall(r"^## (.+)$", md, re.M)
-    subs = [h.strip() for h in re.findall(r"^### (.+)$", md, re.M)]
+    subs = [h.strip() for h in re.findall(r"^#{2,3} (.+)$", md, re.M)]
+    if any(h in SITE_COLS for h in head[1:]):
+        heads, subs = [r + "では" for r in real], real
     missing = [r for r in real if not any(h.startswith(r + "では") for h in heads) and r not in subs]
     if missing:
-        raise ValueError(f"見方 {'・'.join(missing)} の章（「## （見方）では…」か「### （見方）」）が無い")
+        raise ValueError(f"見方 {'・'.join(missing)} の章（「## （見方）では…」か、名だけの「## （見方）」「### （見方）」）が無い")
     return {"name": name, "ops": head[1:], "realizations": real, "tables": [[r[0] for r in b if r] for _, b in tables(md)]}
 
 
@@ -131,7 +152,7 @@ def draw_interface(a):
               _box(x, ry, rw, 56), _t(x + rw / 2, ry + 35, r, 18)]
     c = ix + iw / 2
     b.append(f'<path d="M{c - 10},{top + 16} L{c},{top} L{c + 10},{top + 16} Z" fill="#ffffff" stroke="{MID}" stroke-width="1.5"/>')
-    b.append(_t(W / 2, ry + 100, "点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれ「（見方）では…」の章", 15, fill=MUTE))
+    b.append(_t(W / 2, ry + 100, "点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの見方の章", 15, fill=MUTE))
     return _svg(W, ry + 120, b)
 
 
