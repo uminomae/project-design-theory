@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""概念ページの UML の印を確かめる（設計書 pd/knowledge/research/site-about/DESIGN-page-kinds.md §8.5・2026-12-17）。
+
+正本 md の <!--UML:…--> の印は、定義の図の正本になる（pd/scripts/uml_class_marks.py が描く）。
+印が崩れても、組み立ては黙って古い図を残すか、図を描けずに止まる。ここで先に止める。
+
+見ること：
+1. 印の書き方：<!--UML: で始まる注が、知っている印の形（小文字の種類・空白・中身）になっているか。
+2. 印の中身：種類が決まりの中か。class の印がページに一つか。| で区切る欄の数が足りているか。
+3. 図の件：印のあるページには、concept-figures.json に「（ページ）-definition」の件があり、from_uml を持ち、
+   status が live で、ページに <!--FIGURE:（ページ）-definition--> の印があるか。
+   逆に、from_uml の件のページに印が無ければ止める。
+4. 図が今の印と合うか：置いてある SVG が、今の印から描いたものと同じか（違えば、組み立てを回し直す）。
+
+見るのは pd/knowledge/ の下の正本 md（READER-*.md）のうち、git が追うものと、まだ add していない新しいもの。
+"""
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+PD = REPO / "pd"
+sys.path.insert(0, str(PD / "scripts"))
+import uml_class_marks  # noqa: E402
+
+FIGURES = PD / "knowledge/research/concept-pages/concept-figures.json"
+ANY = re.compile(r"<!--UML:(.*?)-->", re.S)
+# 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧）
+FIELDS = {"class": (1, 2), "general": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
+          "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3)}
+
+
+def md_files():
+    out = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "pd/knowledge"],
+                         cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
+    return [REPO / p for p in out if Path(p).name.startswith("READER-") and p.endswith(".md")]
+
+
+def main():
+    errs = []
+    figs = {f["id"]: f for f in json.loads(FIGURES.read_text(encoding="utf-8"))["figures"]}
+    marked = {}
+    for p in md_files():
+        md = p.read_text(encoding="utf-8")
+        if "<!--UML:" not in md:
+            continue
+        rel = p.relative_to(REPO)
+        bad = False
+        for body in ANY.findall(md):
+            m = re.fullmatch(r"([a-z]+) (.+)", body, re.S)
+            if not m or "\n" in body:
+                errs.append(f"{rel}：印の形が崩れている：<!--UML:{body[:40]}-->（一行で「<!--UML:種類 中身-->」）")
+                bad = True
+                continue
+            kind, rest = m.groups()
+            if kind not in FIELDS:
+                errs.append(f"{rel}：知らない印の種類 {kind}（決まりは {'・'.join(FIELDS)}）")
+                bad = True
+                continue
+            n = len([x for x in rest.split("|")])
+            lo, hi = FIELDS[kind]
+            if not lo <= n <= hi:
+                errs.append(f"{rel}：{kind} の印の欄の数が {n}（{lo}〜{hi}）：<!--UML:{body[:40]}-->")
+                bad = True
+            if any(not x.strip() for x in rest.split("|")[:lo]):
+                errs.append(f"{rel}：{kind} の印に空の欄がある：<!--UML:{body[:40]}-->")
+                bad = True
+        if md.count("<!--UML:class ") != 1:
+            errs.append(f"{rel}：class の印が {md.count('<!--UML:class ')} 個（ページに一つ）")
+            bad = True
+        page = p.stem.removeprefix("READER-")
+        marked[page] = (rel, md, bad)
+
+    for page, (rel, md, bad) in marked.items():
+        fid = f"{page}-definition"
+        f = figs.get(fid)
+        if not f:
+            errs.append(f"{rel}：印があるのに、concept-figures.json に {fid} の件が無い")
+            continue
+        if not f.get("from_uml"):
+            errs.append(f"{rel}：{fid} の件に from_uml が無い（印のあるページの定義の図は、印から描く）")
+        if f.get("status") != "live":
+            errs.append(f"{rel}：{fid} の件の status が {f.get('status')}（印から描く図は live）")
+        if f"<!--FIGURE:{fid}-->" not in md:
+            errs.append(f"{rel}：<!--FIGURE:{fid}--> の印が無い")
+        if bad or not f.get("from_uml"):
+            continue
+        try:
+            svg = uml_class_marks.draw(uml_class_marks.parse(md))
+        except ValueError as e:
+            errs.append(f"{rel}：印から図を描けない：{e}")
+            continue
+        img = PD / f["image"].removeprefix("../")
+        if not img.exists() or img.read_text(encoding="utf-8") != svg:
+            errs.append(f"{rel}：{img.relative_to(REPO)} が今の印から描いた図と違う。直し方：python3 pd/scripts/build-reader-lp.py")
+
+    for fid, f in figs.items():
+        if f.get("from_uml") and f.get("page") not in marked:
+            errs.append(f"concept-figures.json：{fid} は from_uml だが、ページ {f.get('page')} に UML の印が無い")
+
+    if errs:
+        print("\n".join("NG：" + e for e in errs))
+        return 1
+    print(f"OK：UML の印のあるページ {len(marked)} 枚")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
