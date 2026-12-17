@@ -211,7 +211,7 @@ def draw_tests(t):
         x, y = 640 + (i % cols) * (cw + 10), 90 + (i // cols) * 44
         b += [_box(x, y, cw, 36, fill="#f8fafc", sw=1.3), _t(x + cw / 2, y + 24, c, 15)]
     H = 90 + ((len(t["cases"]) + cols - 1) // cols) * 44 + 50
-    note = "手法の一覧（正本の JSON）から" if t.get("from_json") else "約束を置いたページの表と同じ並び"
+    note = "手法の一覧（正本の JSON）から" if t.get("from_json") else "ページの表から"
     b.append(_t(910, H - 20, f"確かめる場合 {len(t['cases'])}：{note}", 14, fill=MUTE))
     return _svg(W, max(H, 190 + 30 * len(t["conditions"])), b)
 

@@ -949,6 +949,27 @@
       "zoom_title": "進め方の手法を当てる図"
     },
     {
+      "id": "management-drivers-uml",
+      "page": "management-drivers",
+      "anchor": "READER-management-drivers.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-management-drivers.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-management-drivers.svg",
+      "alt": "経営学の考え方を当てるときの図。使う前の制約は「一つの考え方を、どの場面でも効く正解にしない」。使うときの条件は二つ：よく効く場面を見る・正解として広げたときの取り違えを見る。確かめる場合は 21 の考え方。",
+      "caption": "使う前の制約・使うときの条件・確かめる場合（章と表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "経営学の考え方を当てる図"
+    },
+    {
       "id": "love-trajectory-uml",
       "page": "love-trajectory",
       "anchor": "READER-love-trajectory.md の UML の印の近く（段 6・ページに開いて置く）",
