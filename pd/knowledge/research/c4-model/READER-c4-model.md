@@ -14,6 +14,11 @@
 <p>Simon Brown が作った、ソフトウェアの設計（アーキテクチャ）を図にする方法です。作りを software system・container・component・code の段に分け、段ごとに図を描きます。決まった記号は求めず、図ごとに題と凡例を付けることなどを勧めます。</p>
 </div>
 
+<!--UML:class C4 モデル-->
+<!--UML:attr 段の分け方 | system・container・component・code-->
+<!--UML:attr 描き方 | 段ごとに図を描く-->
+<!--UML:attr 記号 | 決まった記号を求めない-->
+<!--UML:general 設計の図の描き方 | ソフトウェアの設計を図にする方法-->
 <!--FIGURE:c4-model-definition-->
 
 <details><summary>要点 — 定義・このページの視点・効く条件</summary>
@@ -42,6 +47,7 @@
 <!--OPEN-->
 
 <div><p>C4 モデルは、ソフトウェア開発のチームが、設計を言い表し、伝えるのを助けるために作られました（<a href="https://c4model.com/introduction">/introduction</a>）。</p><p>公式のサイトの導入のページは、開発者が描く図によくある問題を挙げています。たとえば、記号（色分けや形）が説明されていない、抽象の段が混ざっている、といった問題です。C4 モデルの狙いは、設計の図の成熟の度合いを上げることだ、と書きます。そのやり方を、コードの地図（maps of your code）を細かさの違う段で作ること、と言い表しています（<a href="https://c4model.com/introduction">/introduction</a>）。</p></div>
+<!--UML:attr 狙い | 設計の図の成熟の度合いを上げる-->
 
 ## C4 モデルの陰に隠れる細かな事柄
 
@@ -49,6 +55,8 @@
 <!--OPEN-->
 
 <div><p>C4 モデルは、次の部品を想定しています。</p><div class="tablefit ks-stack"><table><tr><th>部品</th><th>何か</th><th>出典</th></tr><tr><td>段になった抽象</td><td>software system → container → component → code。人（person）が software system を使う</td><td><a href="https://c4model.com/abstractions">/abstractions</a></td></tr><tr><td>段になった図</td><td>四つの段に合わせた四つの図。名の C4 は context・containers・components・code から</td><td><a href="https://c4model.com/diagrams">/diagrams</a></td></tr><tr><td>補う図</td><td>system landscape・dynamic・deployment の三つ</td><td><a href="https://c4model.com/diagrams">/diagrams</a></td></tr><tr><td>記号によらない</td><td>決まった記号を求めない。ただし、図ごとに題と凡例を付け、要素の型を明示し、線は一方向の関係にし、container と component には技術を書く、を勧める</td><td><a href="https://c4model.com/diagrams/notation">/diagrams/notation</a></td></tr><tr><td>抽象を先に置く</td><td>公式のサイトは、C4 モデルを「abstraction-first」の図の描き方と呼ぶ</td><td><a href="https://c4model.com/abstractions">/abstractions</a></td></tr></table></div><p>日本語は Claude の訳です。</p></div>
+<!--UML:attr 補う図 | landscape・dynamic・deployment-->
+<!--UML:attr 勧めること | 題と凡例・要素の型・技術を書く-->
 
 ## C4 モデルを、一旦どう定義するか
 
@@ -70,6 +78,8 @@
 <!--OPEN-->
 
 <div><p>このサイトは、repo 全体を、LLM エージェントという機械にインストールして使うソフトウェアと見て、C4 モデルの図で描いています。コードはすでに自然言語で書かれていて、読み手が自分の LLM に入れることがインストールに当たる、という読みです。描くのは、ファイルがどこにあり、何に入り、どこで動くかで、論の中身は描きません。読み替えの全体と五枚の図、一枚ずつのページへの当てはめは「<a href="site-c4.html">C4 で見る：何が何に入り、どこで動くか</a>」にあります。</p></div>
+<!--UML:assoc C4 で見る | LLM に入れる repo を描く-->
+<!--UML:constraint 論の中身を描く図と読まない-->
 
 ## 発達の段階によって、どう受け取られうるか
 

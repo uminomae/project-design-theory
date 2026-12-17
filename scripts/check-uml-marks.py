@@ -16,6 +16,7 @@
 6. アダプタ・テストコード・記録（§8.7）：印が一行か、表と章から読めるか。テストコードの確かめる場合が、
    アダプタの表の 1 列目と同じ並びか（二枚をまたぐ点検）。
 7. 段 6：やり方・アダプタ・テストコード・記録のページは、図「（ページ）-uml」を開いて置き、置いた図が今の印と形から描いたものと同じか。
+8. 公開の概念ページ（concept-pages.json の type が concept で、html を持つもの）は、どれも印を持つ（2026-12-17。印の無いページを残さない）。
 
 見るのは pd/knowledge/ の下の正本 md（READER-*.md）のうち、git が追うものと、まだ add していない新しいもの。
 """
@@ -33,6 +34,7 @@ import uml_practice_marks  # noqa: E402
 import uml_form_marks  # noqa: E402
 
 FIGURES = PD / "knowledge/research/concept-pages/concept-figures.json"
+PAGES = PD / "knowledge/research/concept-pages/concept-pages.json"
 ANY = re.compile(r"<!--UML:(.*?)-->", re.S)
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧）
 FIELDS = {"class": (1, 2), "general": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
@@ -158,6 +160,10 @@ def main():
         img = PD / f["image"].removeprefix("../")
         if not img.exists() or img.read_text(encoding="utf-8") != svg:
             errs.append(f"{rel}：{img.relative_to(REPO)} が今の印と表・章から描いた図と違う。直し方：python3 pd/scripts/build-reader-lp.py")
+
+    for pg in json.loads(PAGES.read_text(encoding="utf-8"))["pages"]:
+        if pg.get("type") == "concept" and pg.get("html") and Path(pg["src"]).stem.removeprefix("READER-") not in marked:
+            errs.append(f"{pg['src']}：公開の概念ページに UML の印が無い（§8.5 のとおり、class の印と定義の図を置く）")
 
     for fid, f in figs.items():
         if f.get("from_uml") and f.get("page") not in marked and f.get("page") not in others:

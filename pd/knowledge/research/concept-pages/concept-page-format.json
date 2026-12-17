@@ -43,7 +43,7 @@
     },
     {
       "id": "definition-figure", "order": 5, "section": "opening", "ja": "定義の図", "required": "must",
-      "purpose": "概念の定義を一枚で見せる図を、今の答えのすぐ後に置く。図は UML の印（<!--UML:…-->）から描くクラス図で、図の印 <!--FIGURE:（ページの id）-definition--> と、concept-figures.json の件（from_uml を持ち、prompt は null）を置く。印の無い既存のページは、中身を書き足すときに一緒に印を置く（concept-pages.md §4・§9、DESIGN-page-kinds.md §8.5・2026-12-17）",
+      "purpose": "概念の定義を一枚で見せる図を、今の答えのすぐ後に置く。図は UML の印（<!--UML:…-->）から描くクラス図で、図の印 <!--FIGURE:（ページの id）-definition--> と、concept-figures.json の件（from_uml を持ち、prompt は null）を置く。公開の概念ページは、どれも印を持ち、印の無いページは公開前の点検が止める（concept-pages.md §4・§9、DESIGN-page-kinds.md §8.5・2026-12-17）",
       "rule": ["concept-pages.md §3・§8（2026-12-09）"],
       "detect": {"marker": ["<!--FIGURE:[a-z0-9-]+-definition-->"]},
       "example": []

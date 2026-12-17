@@ -325,38 +325,42 @@
       "page": "thinking",
       "anchor": "READER-thinking.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
       "purpose": "このページは思考の芯の候補を、物事を引き比べ、結びつけて、判断や解決へ向かう働きに置き、どこまでを思考と呼ぶかには、意識に起きることのすべて（広い）から、意図して根拠に照らし確かめること（狭い）までの幅がある、と見ること",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「思考とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページは思考の芯の候補を、物事を引き比べ、結びつけて、判断や解決へ向かう働きに置き、どこまでを思考と呼ぶかには幅がある（広く取れば意識に起きることのすべて、狭く取れば根拠に照らして確かめること）と見ている、ということ。形：中央に、左から右へ三つの短い動きを矢印でつなぐ（「引き比べる」→「結びつける」→「判断や解決へ向かう」）。この三つを、一つの細い枠で囲み、枠の上に「一旦の定義（二十のうち十二の定義が重なるところ）」と小さく添える。その下に、横に長い一本の帯を置き、帯の上に「どこまでを思考と呼ぶかの幅」と添える。帯の左の端に「広く取れば：意識に起きることのすべて」、右の端に「狭く取れば：意図して根拠に照らし確かめる」と書く。帯は左から右へ色の濃さが途切れずに移るようにし、目盛りや区切りを入れない。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせる：字は ink（#0f172a）と mid（#334155）、枠と楕円の線は mute（#94a3b8）、三つの動きの矢印は navy（#2e3a6e）。地は透明か白。広い・狭いに善し悪しを感じさせる色分けをしない。字は狭い画面でも読めるよう 28px 以上にし、語を増やさない。入れる語（このページの「今の答え」と「一旦の定義」の言葉だけ）：引き比べる、結びつける、判断や解決へ向かう、一旦の定義（二十のうち十二の定義が重なるところ）、広く取れば：意識に起きることのすべて、狭く取れば：根拠に照らして確かめる、どこまでを思考と呼ぶかの幅。入れてはならない語と形：魂・意識・頭と脳・体と頭の外のような考える場所の語（一旦の定義に入れていない）、七つの群の名前と群の数、人の名前、脳や頭の絵、人の姿や顔、「すべての思考に共通する芯」のように二十の全部に当たると読める語、出典の無い新しい説明。依る正本：pd/knowledge/research/thinking/READER-thinking.md の冒頭の「今の答え」と、章「思考を、一旦どう定義するか」の「一旦の定義」とその下の段。",
+      "prompt": null,
       "inputs": [
-        "READER-thinking.md の冒頭の「今の答え」",
-        "READER-thinking.md の章「思考を、一旦どう定義するか」の「一旦の定義」"
+        "READER-thinking.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-thinking-definition.svg",
+      "alt": "中央に抽象の Class「思考」（定義の群・多く出る働き・場所の言い方・芯の候補・幅）があり、下位の分け方として七つの群とこのサイトの一旦の定義（強めて描く）が並びます。「思う」との区別の線、創造的思考・推論・感情処理とのつながりの線、三つの制約の注があります。",
+      "caption": "思考を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "思考のクラス図"
     },
     {
       "id": "enneagram-definition",
       "page": "enneagram",
       "anchor": "READER-enneagram.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
       "purpose": "このページはエニアグラムを、人の性格を九つの型で描き、型ごとに根の恐れと根の願い、強みと囚われ（防衛の仕組み）、健全さのレベルを置く類型と一旦置く、と見ること",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「エニアグラムとは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページはエニアグラムを、人の性格を九つの型で描き、型ごとに、根の恐れと根の願い、強みと囚われ（防衛の仕組み）、健全さのレベルを置く類型と一旦置く、ということ。形：左に、九つの点を円の上に等しく並べた小さな印を置き、「九つの型」と添える（エニアグラムの線の図形は描かない）。右に、一つの型を取り出した縦の枠を置き、上から「根の恐れと根の願い」「強みと囚われ（防衛の仕組み）」と書き、その下に、健全・通常・不健全の三つの範囲に分けた縦の帯を置いて「健全さの九つのレベル」と添える。帯は上から下へ色の濃さが途切れずに移るようにする。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。不健全を赤にするなど、善し悪しを強く感じさせる色分けをしない。人の姿や顔、型の番号に人を当てる絵を入れない。入れる語（このページの「今の答え」と「一旦の定義」の言葉だけ）：九つの型、根の恐れと根の願い、強みと囚われ（防衛の仕組み）、健全さの九つのレベル、健全・通常・不健全。入れてはならない語と形：型の名前と番号の一覧、パーソナリティ障害の名、型と障害を結ぶ線、診断・病気・正常・異常の語、出典の無い新しい説明。依る正本：pd/knowledge/research/enneagram/READER-enneagram.md の冒頭の「今の答え」と、章「エニアグラムを、一旦どう定義するか」。",
+      "prompt": null,
       "inputs": [
-        "READER-enneagram.md の冒頭の「今の答え」",
-        "READER-enneagram.md の章「エニアグラムを、一旦どう定義するか」"
+        "READER-enneagram.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-enneagram-definition.svg",
+      "alt": "中央にエニアグラムの箱（描くもの・型ごとの中身・囚われ・型の中のレベル・型ごとの根）があり、上に一般の語の性格の類型、横に自我の発達段階とパーソナリティ障害への関連と、三つの制約の注が付きます。",
+      "caption": "エニアグラムを一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "エニアグラムのクラス図"
     },
     {
       "id": "enneagram-9x9",
@@ -447,95 +451,105 @@
       "page": "time",
       "anchor": "READER-time.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
       "purpose": "このサイトでいう時間が何を指すかを、一枚で見せる（今の答えと一旦の定義が書けてから、見せる一点をそこに合わせて直す）",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「時間とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページの「今の答え」と「一旦の定義」が言う、このサイトでいう時間が何を指すか、の一点（このページはまだ骨組みだけで、二つの文は工事中。文が書けるまで、この頼む文は使わない。書けたら、入れる語と形をその文に合わせて書き直す）。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと一旦の定義の言葉だけ。入れてはならない語：時間の向きの二つの基準と木の図（子の読み物「時間とは：時間の向き - 僕の前に道はない」が受け持つ）、出典の無い新しい説明。依る正本：pd/knowledge/research/time/READER-time.md の冒頭の「今の答え」と、章「時間を、一旦どう定義するか」。",
+      "prompt": null,
       "inputs": [
-        "READER-time.md の冒頭の「今の答え」",
-        "READER-time.md の章「時間を、一旦どう定義するか」"
+        "READER-time.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-time-definition.svg",
+      "alt": "「時間」を一つの抽象のクラスとして描き、向きの二つの基準と、一方向に流れる素朴な見方の二つの属性を添えた図。",
+      "caption": "時間を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "時間のクラス図"
     },
     {
       "id": "c4-model-definition",
       "page": "c4-model",
       "anchor": "READER-c4-model.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
       "purpose": "C4 モデルが何かを、一枚で見せる（今の答えと一旦の定義に合わせる）",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「C4 モデルとは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページの「今の答え」と「一旦の定義」が言う、C4 モデルが何か、の一点。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと一旦の定義の言葉と、そこに出る部品の名だけ。入れてはならない語：このサイトへの当てはめの数や結果（当てはめのページが受け持つ）、原典で照らしていない説明。依る正本：pd/knowledge/research/c4-model/READER-c4-model.md の冒頭の「今の答え」と、章「C4 モデルを、一旦どう定義するか」。",
+      "prompt": null,
       "inputs": [
-        "READER-c4-model.md の冒頭の「今の答え」",
-        "READER-c4-model.md の章「C4 モデルを、一旦どう定義するか」"
+        "READER-c4-model.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-c4-model-definition.svg",
+      "alt": "中央に C4 モデルの Class（段の分け方・描き方・記号・狙い・補う図・勧めること）があり、一般の語「設計の図の描き方」の下位に立ちます。このサイトの「C4 で見る」とのつながりの線と、論の中身を描く図と読まないという制約の注があります。",
+      "caption": "C4 モデルを一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "C4 モデルのクラス図"
     },
     {
       "id": "uml-definition",
       "page": "uml",
       "anchor": "READER-uml.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
       "purpose": "UMLが何かを、一枚で見せる（今の答えと一旦の定義に合わせる）",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「UML とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページの「今の答え」と「一旦の定義」が言う、UMLが何か、の一点。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと一旦の定義の言葉と、そこに出る部品の名だけ。入れてはならない語：このサイトへの当てはめの数や結果（当てはめのページが受け持つ）、原典で照らしていない説明。依る正本：pd/knowledge/research/uml/READER-uml.md の冒頭の「今の答え」と、章「UMLを、一旦どう定義するか」。",
+      "prompt": null,
       "inputs": [
-        "READER-uml.md の冒頭の「今の答え」",
-        "READER-uml.md の章「UMLを、一旦どう定義するか」"
+        "READER-uml.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-uml-definition.svg",
+      "alt": "中央に UML の Class（描くもの・三つの部分・目的・出どころ・借りる版・狙い・広げ方）があり、一般の語「モデルの言語」の下位に立ちます。このサイトの「UML で見る」とのつながりの線と、切り出しの経緯を仕様が書いたと読まないという制約の注があります。",
+      "caption": "UMLを一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "UMLのクラス図"
     },
     {
       "id": "dita-definition",
       "page": "dita",
       "anchor": "READER-dita.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
       "purpose": "DITAが何かを、一枚で見せる（今の答えと一旦の定義に合わせる）",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「DITA とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページの「今の答え」と「一旦の定義」が言う、DITAが何か、の一点。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと一旦の定義の言葉と、そこに出る部品の名だけ。入れてはならない語：このサイトへの当てはめの数や結果（当てはめのページが受け持つ）、原典で照らしていない説明。依る正本：pd/knowledge/research/dita/READER-dita.md の冒頭の「今の答え」と、章「DITAを、一旦どう定義するか」。",
+      "prompt": null,
       "inputs": [
-        "READER-dita.md の冒頭の「今の答え」",
-        "READER-dita.md の章「DITAを、一旦どう定義するか」"
+        "READER-dita.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-dita-definition.svg",
+      "alt": "中央に DITA の Class（書く形・単位・束ね方・型の広げ方・出力・作られた目的・部品）があり、一般の語「文書の仕組み」の下位に立ちます。このサイトの「DITA で見る」とのつながりの線と、ページを XML に書き換えると読まないという制約の注があります。",
+      "caption": "DITAを一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "DITAのクラス図"
     },
     {
       "id": "knowledge-type-definition",
       "page": "knowledge-type",
       "anchor": "READER-knowledge-type.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
       "purpose": "ナレッジタイプが何かを、一枚で見せる（今の答えと一旦の定義に合わせる）",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「ナレッジタイプとは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：このページの「今の答え」と「一旦の定義」が言う、ナレッジタイプが何か、の一点。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせ、色数を絞る。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にする。入れる語：今の答えと一旦の定義の言葉と、そこに出る部品の名だけ。入れてはならない語：このサイトへの当てはめの数や結果（当てはめのページが受け持つ）、原典で照らしていない説明。依る正本：pd/knowledge/research/knowledge-type/READER-knowledge-type.md の冒頭の「今の答え」と、章「ナレッジタイプを、一旦どう定義するか」。",
+      "prompt": null,
       "inputs": [
-        "READER-knowledge-type.md の冒頭の「今の答え」",
-        "READER-knowledge-type.md の章「ナレッジタイプを、一旦どう定義するか」"
+        "READER-knowledge-type.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-knowledge-type-definition.svg",
+      "alt": "中央にナレッジタイプの箱（たとえ・層 1・層 2・分ける目・決め方）があり、上に一般の語「ページの分け方」、下に層 2 の働きの下位、横に入れ物の名・UML と C4 モデル・DITA との区別と公開前の検査への関連、二つの制約の注が付きます。",
+      "caption": "ナレッジタイプを一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "冒頭の今の答えか、一旦の定義の文を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "ナレッジタイプのクラス図"
     },
     {
       "id": "information-processing-definition",
@@ -728,20 +742,21 @@
       "page": "empathy",
       "anchor": "READER-empathy.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
       "purpose": "「共感」の語は広くも狭くも定義されてきて、広い共感（相手の状態を見ることで、自分の側に相手に合った状態が生まれる過程の全体）の中に、情動伝染・同情・狭い共感（相手と同じ形の感情を持ち、それが相手から来たと分かっている状態）などが、自分と相手の区別があるか・相手と同じ状態になるかで分かれて並ぶこと",
-      "prompt": "プロジェクトデザイン論のサイト（https://uminomae.github.io/project-design-theory/）の概念ページ「共感とは」の冒頭、「今の答え」のすぐ後に置く定義の図を、一枚だけ作ってください。見せる一点：「共感」の語は、広くも狭くも定義されてきた。広く取ると、相手の状態を見ることで、自分の側に相手の状態に合った状態が生まれる過程の全体で、気持ちがうつること（情動伝染）から相手を思いやること（同情・思いやり）までを包む。狭く取ると、相手と同じ形の感情を持ち、しかもそれが相手から来たと分かっている状態だけを指す。似た言葉は、自分と相手の区別があるかと、相手と同じ状態になるかで分けられてきた。形：大きな角丸の枠を一つ置き、枠の題を「広い共感（過程の全体）」とする。枠の中に、横軸「自分と相手の区別」（左が「区別なし」、右が「区別あり」）と、縦軸「相手と同じ状態か」（上が「同じ」、下が「同じでない」）の二つの軸を薄く引く。左上に「情動伝染」、右上に「狭い共感」、右下に「同情・思いやり」の三つの小さな枠を置く。右上の「狭い共感」の枠だけ線を太くし、下に小さく「同じ形の感情＋相手から来たと分かっている」と添える。左下は空けたままにする。縦横比は 16:9（1600×900 の SVG）。色は pd/src/styles/tokens.css の色の変数に合わせる：字は ink（#0f172a）と mid（#334155）、枠と軸は mute（#94a3b8）、狭い共感の枠は navy（#2e3a6e）。地は透明か白。善し悪しを感じさせる色分けを使わない。字は狭い画面でも読めるよう 28px 以上にし、語を増やさない。入れる語（このページの「今の答え」と要点の表の言葉だけ）：広い共感、過程の全体、自分と相手の区別、区別なし、区別あり、相手と同じ状態か、同じ、同じでない、情動伝染、狭い共感、同じ形の感情、相手から来たと分かっている、同情・思いやり。入れてはならない語と形：一体感・無意識・共鳴・渦・縁・段階の語（本文の第三部・第四部が受け持つ）、研究者の名と年、矢印で善し悪しや進歩を示す形、人の姿や顔・ハートの絵、出典の無い新しい説明。依る正本：pd/knowledge/research/empathy/READER-empathy.md の冒頭の「今の答え」と「要点」の表、章「共感は、広くも狭くも定義されてきた」。",
+      "prompt": null,
       "inputs": [
-        "READER-empathy.md の「今の答え」",
-        "READER-empathy.md の要点の表",
-        "共感は、広くも狭くも定義されてきた"
+        "READER-empathy.md の UML の印（<!--UML:…-->）"
       ],
-      "status": "none",
-      "image": null,
-      "alt": null,
-      "caption": null,
+      "status": "live",
+      "image": "../assets/img/concept-empathy-definition.svg",
+      "alt": "抽象の「共感」の箱に、広さ・狭く取ると・広く取ると・隣に置くものの属性があり、言い方の下位（sympathy・Einfühlung・広い共感・狭い共感・このサイトの一旦の定義）に分かれます。情動伝染・視点取得・思いやり・投影や転移との区別の線、自我の発達段階・自他境界・心の現状分析手法へのつながり、二つの制約の注が付きます。",
+      "caption": "共感を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
-      "made_with": null,
-      "updated": null,
-      "stale_when": "図が依る章を直したとき"
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "共感のクラス図"
     },
     {
       "id": "psyche-effectuation-uml",
@@ -807,6 +822,27 @@
       "zoom_title": "恐れから当てる三つの問いの図"
     },
     {
+      "id": "mintzberg-schools-uml",
+      "page": "mintzberg-schools",
+      "anchor": "READER-mintzberg-schools.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-mintzberg-schools.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-mintzberg-schools.svg",
+      "alt": "«interface» 三つの切り口の図。操作は三つ：どこから、何を見ているか・創造の区間・駆動源。エンバイロメント・ラーニング・ポリティカル・デザイン・アントレプレナー・コグニティブ・プランニング・ポジショニング・カルチャー・コンフィギュレーションの十の学派が、点線と白い三角で、この約束を満たす。",
+      "caption": "三つの切り口の約束と、それを満たす十の学派（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "三つの切り口の図"
+    },
+    {
       "id": "fear-stages-use-uml",
       "page": "fear-stages-use",
       "anchor": "READER-fear-stages-use.md の UML の印の近く（段 6・ページに開いて置く）",
@@ -868,6 +904,615 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "I と me の受け取り方の時ごとの姿の図"
+    },
+    {
+      "id": "anshin-definition",
+      "page": "anshin",
+      "anchor": "READER-anshin.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "安心を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-anshin.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-anshin-definition.svg",
+      "alt": "中央に抽象の Class「安心」（日常の意味・支えるもの・二つの向き）があり、下位の分け方として禅・浄土・日常語・社会の報告・山岸・愛着の研究の言い方が並びます。安堵・安全・信頼との区別の線、不安・心理的安全性・Love駆動開発とのつながりの線、二つの制約の注があります。",
+      "caption": "安心を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "安心のクラス図"
+    },
+    {
+      "id": "anxiety-definition",
+      "page": "anxiety",
+      "anchor": "READER-anxiety.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "不安を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-anxiety.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-anxiety-definition.svg",
+      "alt": "中央に抽象の不安の箱（湧く所・向ける先・書かれ方）があり、下に言い方の下位（新田・フロイト・メイ・キルケゴール・森田・ボウルビィ・脳と行動の研究・このサイトの一旦の定義を強める）、横に恐怖との区別と、解離（新田）・心理的防衛機制・心理的安全性・自我の発達段階への関連、五つの制約の注が付きます。",
+      "caption": "不安を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "不安のクラス図"
+    },
+    {
+      "id": "beauty-definition",
+      "page": "beauty",
+      "anchor": "READER-beauty.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "美を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-beauty.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-beauty-definition.svg",
+      "alt": "中央に抽象の Class「美」（ありか・脳の働き・考えへの働き・基準・語られ方）があり、下位の分け方として、オイラーの等式・『チ。』の理論の美・寂びの三つの美が並びます。理解との区別の線、美駆動思考と Love駆動開発とのつながりの線、三つの共通を原典が言うと読まないという制約の注があります。",
+      "caption": "美を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "美のクラス図"
+    },
+    {
+      "id": "cognitive-surrender-definition",
+      "page": "cognitive-surrender",
+      "anchor": "READER-cognitive-surrender.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "認知の降伏を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-cognitive-surrender.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-cognitive-surrender-definition.svg",
+      "alt": "「認知の降伏」を具体のクラスとして描き、AI への任せ方の帯の下の位置として一般化し、委ねるもの・受け取り方・自信の三つの属性と、認知のオフロードとの区別、メタ認知・心理的防衛機制・理解負債への線、二つの制約を添えた図。",
+      "caption": "認知の降伏を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "認知の降伏のクラス図"
+    },
+    {
+      "id": "comprehension-debt-term-definition",
+      "page": "comprehension-debt-term",
+      "anchor": "READER-comprehension-debt-term.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "理解負債を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-comprehension-debt-term.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-comprehension-debt-term-definition.svg",
+      "alt": "中央に理解負債の箱（差・早い使い方・AI への当て方・時間で言う・量で言う・新しいもの）があり、上に一般の語「負債」、横に認知の負債との区別と、システムの理論・読み物・自我の発達段階への関連、二つの制約の注が付きます。",
+      "caption": "理解負債を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "理解負債のクラス図"
+    },
+    {
+      "id": "convergent-pointing-definition",
+      "page": "convergent-pointing",
+      "anchor": "READER-convergent-pointing.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "収束で指すを一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-convergent-pointing.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-convergent-pointing-definition.svg",
+      "alt": "中央に「収束で指す」の Class（並べるもの・指す所・使う所・保つもの）があり、一般の語「収束の操作主義」の下位に立ちます。因子分析・平均を取ること・直交と無相関との区別の線、このサイトのページの種類とのつながりの線、読み違えを止める三つの制約の注があります。",
+      "caption": "収束で指すを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "収束で指すのクラス図"
+    },
+    {
+      "id": "creative-thinking-definition",
+      "page": "creative-thinking",
+      "anchor": "READER-creative-thinking.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "創造的思考を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-creative-thinking.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-creative-thinking-definition.svg",
+      "alt": "抽象の「創造的思考」の箱に、働き・向かう先・生まれる過程・仕事のスキル・二つの思考・四つの段階・駆動源の面の属性があります。美・仮説思考・Love駆動開発へのつながり、創る人の駆動源との区別の線、思いつく瞬間だけ・いつも実る・押す面と引く面・スキルが身につく、と読まない四つの制約の注が付きます。",
+      "caption": "創造的思考を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "創造的思考のクラス図"
+    },
+    {
+      "id": "decision-making-definition",
+      "page": "decision-making",
+      "anchor": "READER-decision-making.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "意思決定を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-decision-making.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-decision-making-definition.svg",
+      "alt": "中央に抽象の意思決定の箱（辞書の定義・見る範囲・前の論）があり、下に面の下位（選ぶ・探して止める・捉えて見積もる・見分けて試す・体と感情・組織・選ぶ前と外・仮案１を強める）、横に問題解決・意味づけとの区別と、エフェクチュエーション・抱持・Love駆動開発への関連、五つの制約の注が付きます。",
+      "caption": "意思決定を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "意思決定のクラス図"
+    },
+    {
+      "id": "developmental-stages-definition",
+      "page": "developmental-stages",
+      "anchor": "READER-developmental-stages.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "自我の発達段階を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-developmental-stages.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-developmental-stages-definition.svg",
+      "alt": "「自我の発達段階」を一つの抽象のクラスとして描き、意味のつけ方・対象にできる範囲・言葉の受け取りの三つの属性と、言い方と視点の二つの下位の分け方、意味の発達段階・状態・リビドーの発達段階との区別、心理的防衛機制とメタ認知への線、三つの制約を添えた図。",
+      "caption": "自我の発達段階を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "自我の発達段階のクラス図"
+    },
+    {
+      "id": "emotion-definition",
+      "page": "emotion",
+      "anchor": "READER-emotion.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "感情を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-emotion.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-emotion-definition.svg",
+      "alt": "中央に抽象の Class「感情」（関わるもの・種類の起こり・研究の語・意識の外・力動）があり、下位の分け方として、表に並ぶ十五の言い方が並びます。発達の段階・感情処理・メタ認知とのつながりの線と、語の意味の取り違えを止める二つの制約の注があります。",
+      "caption": "感情を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "感情のクラス図"
+    },
+    {
+      "id": "forgiveness-salvation-definition",
+      "page": "forgiveness-salvation",
+      "anchor": "READER-forgiveness-salvation.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "赦しと救いを一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-forgiveness-salvation.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-forgiveness-salvation-definition.svg",
+      "alt": "中央に抽象の Class「赦しと救い」（赦し・救い・病の根・罪の置き方・癒しの時）があり、下位の分け方として、新約からアウグスティヌス・ルター・キェルケゴール・パーリ経典とマイモニデス・『歎異抄』・ホールとフィンチャム・新田信也までの言い方が並びます。和解との区別の線、Love駆動開発とのつながりの線、読み違えを止める四つの制約の注があります。",
+      "caption": "赦しと救いを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "赦しと救いのクラス図"
+    },
+    {
+      "id": "holding-definition",
+      "page": "holding",
+      "anchor": "READER-holding.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "抱持を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-holding.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-holding-definition.svg",
+      "alt": "「抱持」を具体のクラスとして描き、欠損駆動思考の働きの一つとして一般化し、違和感を問いとして保つことと支えの二つの属性と、二軸のまま見る・識別できないまま包む二つの場合の下位、気づくこととの区別、Love駆動開発・不二・自我の発達段階への線、一つの制約を添えた図。",
+      "caption": "抱持を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "抱持のクラス図"
+    },
+    {
+      "id": "intrinsic-motivation-definition",
+      "page": "intrinsic-motivation",
+      "anchor": "READER-intrinsic-motivation.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "内発的動機を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-intrinsic-motivation.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-intrinsic-motivation-definition.svg",
+      "alt": "「内発的動機」を具体のクラスとして描き、欠けに動かされる駆動の下位に置き、する理由・置き場・向きの三つの属性と、躁的防衛・無動機・外発的動機との区別、自我の発達段階への線、四つの制約を添えた図。",
+      "caption": "内発的動機を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "内発的動機のクラス図"
+    },
+    {
+      "id": "knowledge-trust-definition",
+      "page": "knowledge-trust",
+      "anchor": "READER-knowledge-trust.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "知への信頼を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-knowledge-trust.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-knowledge-trust-definition.svg",
+      "alt": "中央に「知への信頼」の Class（受け取る側・伝える側・つなぐもの・二つの面）があり、一般の語「信頼」の下位に立ちます。認識の信頼・頼ることとの区別の線、交換記憶・感情処理・人間関係のスキルとのつながりの線、三つの制約の注があります。",
+      "caption": "知への信頼を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "知への信頼のクラス図"
+    },
+    {
+      "id": "metacognition-definition",
+      "page": "metacognition",
+      "anchor": "READER-metacognition.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "メタ認知を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-metacognition.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-metacognition-definition.svg",
+      "alt": "「メタ認知」を一つの抽象のクラスとして描き、対象として見る芯・対象になる動き・効く範囲の三つの属性と、フラベル・キーガン・止観と一旦の定義を並べた言い方の下位、他者視点取得との区別、自我の発達段階・止観・感情処理への線、三つの制約を添えた図。",
+      "caption": "メタ認知を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "メタ認知のクラス図"
+    },
+    {
+      "id": "middle-voice-definition",
+      "page": "middle-voice",
+      "anchor": "READER-middle-voice.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "中動を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-middle-voice.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-middle-voice-definition.svg",
+      "alt": "「中動」を一つの抽象のクラスとして描き、態であること・一つに定まらないこと・論ごとに目を向ける所が違うことの三つの属性と、古い文法・主語の位置・作用を受ける主語・見分けにくさの四つの定め方の下位、再帰と自発との区別、三つの制約を添えた図。",
+      "caption": "中動を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "中動のクラス図"
+    },
+    {
+      "id": "negative-capability-definition",
+      "page": "negative-capability",
+      "anchor": "READER-negative-capability.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "ネガティブ・ケイパビリティを一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-negative-capability.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-negative-capability-definition.svg",
+      "alt": "中央にネガティブ・ケイパビリティの箱（名づけ・中身・手を伸ばさない・つくるもの）があり、実例のシェイクスピア、内発的動機・変化に適応する力への関連の線と、二つの制約の注が付きます。",
+      "caption": "ネガティブ・ケイパビリティを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "ネガティブ・ケイパビリティのクラス図"
+    },
+    {
+      "id": "nondual-definition",
+      "page": "nondual",
+      "anchor": "READER-nondual.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "不二（非二元）を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-nondual.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-nondual-definition.svg",
+      "alt": "「不二（非二元）」を一つの抽象のクラスとして描き、見分けられるのに切り離せない・区別が残る・間にまとまりが立つの属性と見る側の難しさ、advaya・advaita と一旦の定義を並べた言い方の下位、般若心経と創造の5段階への線、対流・地衣・紙の表と裏の三つの実例、一つの制約を添えた図。",
+      "caption": "不二（非二元）を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "不二（非二元）のクラス図"
+    },
+    {
+      "id": "personality-definition",
+      "page": "personality",
+      "anchor": "READER-personality.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "性格を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-personality.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-personality-definition.svg",
+      "alt": "中央に抽象の性格の箱（中身・働き・形づくるもの）があり、下に言い方の下位（型・特性・恐れと備え・pjdhiro の見方を強める）、横に心理的防衛機制・パーソナリティ障害・エニアグラムへの関連と、二つの制約の注が付きます。",
+      "caption": "性格を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "性格のクラス図"
+    },
+    {
+      "id": "plan-definition",
+      "page": "plan",
+      "anchor": "READER-plan.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "計画を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-plan.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-plan-definition.svg",
+      "alt": "抽象の「計画」の箱に、時・考えるもの・二つの面・外れるわけ・あてにするものの属性があり、言い方の下位（辞書・事典・ミンツバーグの狭い定義・このサイトの一旦の定義）に分かれます。創発的戦略との区別の線、デザイン・設計・変化への対応・自我の発達段階へのつながり、形式化した手続きだけ・従来の方法を捨てる、と読まない二つの制約の注が付きます。",
+      "caption": "計画を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "計画のクラス図"
+    },
+    {
+      "id": "project-management-definition",
+      "page": "project-management",
+      "anchor": "READER-project-management.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "プロジェクトマネジメントを一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-project-management.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-project-management-definition.svg",
+      "alt": "中央に抽象の Class「プロジェクトマネジメント」（対象・当てるもの・届く先・見ていく面・進め方・進め方の型）があり、下位の分け方として PMI・APM・AXELOS・P2M とこのサイトの一旦の定義（強めて描く）が並びます。日々のマネジメントとの区別の線、発達の段階とプロジェクトデザイン概論とのつながりの線、二つの制約の注があります。",
+      "caption": "プロジェクトマネジメントを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "プロジェクトマネジメントのクラス図"
+    },
+    {
+      "id": "project-definition",
+      "page": "project",
+      "anchor": "READER-project.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "プロジェクトを一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-project.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-project-definition.svg",
+      "alt": "「プロジェクト」を一つの抽象のクラスとして描き、独自・一時的・向かう先・不確かさ・成果の幅の属性と、PMI・APM・AXELOS・英国政府・辞書と一旦の定義を並べた言い方の下位、取り組み・組織・計画の見方の下位、日々の業務との区別、自我の発達段階への線、一つの制約を添えた図。",
+      "caption": "プロジェクトを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "プロジェクトのクラス図"
+    },
+    {
+      "id": "psychological-safety-definition",
+      "page": "psychological-safety",
+      "anchor": "READER-psychological-safety.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "心理的安全性を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-psychological-safety.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-psychological-safety-definition.svg",
+      "alt": "中央に心理的安全性の Class（定義・守られるもの・水準・後押しするもの・効く条件）があります。集団のまとまりと信頼との区別の線、自我の発達段階と心理的防衛機制とのつながりの線、恥・身の安全・放任・宣言・四段階の読み違いを止める五つの制約の注があります。",
+      "caption": "心理的安全性を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "心理的安全性のクラス図"
+    },
+    {
+      "id": "psychological-well-being-definition",
+      "page": "psychological-well-being",
+      "anchor": "READER-psychological-well-being.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "心理的ウェルビーイングを一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-psychological-well-being.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-psychological-well-being-definition.svg",
+      "alt": "中央に心理的ウェルビーイングの箱（面・出どころ・哲学の根・調査での形）があり、上に一般の語の心のよい状態、横に自己実現への関連とヘドニックな幸福との区別、三つの制約の注が付きます。",
+      "caption": "心理的ウェルビーイングを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "心理的ウェルビーイングのクラス図"
+    },
+    {
+      "id": "reasoning-definition",
+      "page": "reasoning",
+      "anchor": "READER-reasoning.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "推論を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-reasoning.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-reasoning-definition.svg",
+      "alt": "中央に抽象の推論の箱（働き・第一の切れ目・広げる側の当て・類推の席）があり、下に数え方の下位（アリストテレス・カント・ミル・パース・CHC・このサイトの一旦の定義を強める）と、四つの形（演繹・帰納・仮説・類推）、横に思考・創造的思考への関連、四つの制約の注が付きます。",
+      "caption": "推論を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "推論のクラス図"
+    },
+    {
+      "id": "self-other-boundary-definition",
+      "page": "self-other-boundary",
+      "anchor": "READER-self-other-boundary.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "自他境界を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-self-other-boundary.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-self-other-boundary-definition.svg",
+      "alt": "中央に抽象の自他境界の箱（中身・分けられない状態・置かれる段・育ち・分ける動き）があり、下に言い方の下位（自他の区別・自己の分化・心理的境界を強める）と、境界と相手の安心の四つの組み合わせ、横に感情メタ認知・personal boundaries との区別、情動伝染・共感への関連、三つの制約の注が付きます。",
+      "caption": "自他境界を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "自他境界のクラス図"
+    },
+    {
+      "id": "self-realization-definition",
+      "page": "self-realization",
+      "anchor": "READER-self-realization.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "自己実現を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-self-realization.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-self-realization-definition.svg",
+      "alt": "「自己実現」を一つの抽象のクラスとして描き、いまある自己・受け容れる始まり・守りを外した現れの三つの属性と、倫理学・ゴールドスタイン・ユング・マズローと一旦の定義を並べた言い方の下位、自尊感情との区別、信頼・自我の発達段階・心理的防衛機制・不安への線、四つの制約を添えた図。",
+      "caption": "自己実現を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "自己実現のクラス図"
+    },
+    {
+      "id": "shikan-definition",
+      "page": "shikan",
+      "anchor": "READER-shikan.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "止観を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-shikan.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-shikan-definition.svg",
+      "alt": "中央に抽象の止観の箱（止・観・修め方）があり、下に言い方の下位（経典・天台・禅・pjdhiro の止観を強める）と天台の三つの止観、横に脱中心化との区別、Love駆動開発・般若心経への関連、三つの制約の注が付きます。",
+      "caption": "止観を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "止観のクラス図"
+    },
+    {
+      "id": "soft-skills-definition",
+      "page": "soft-skills",
+      "anchor": "READER-soft-skills.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "ソフトスキル・非認知能力を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-soft-skills.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-soft-skills-definition.svg",
+      "alt": "中央に抽象のソフトスキル・非認知能力の箱（指し方・測り方・混ざり方・変わりうるか・テストとの関係）があり、下に言い方の下位（ソフトスキル・性格の特性・非認知の能力・人格のスキル・社会情動的スキル）、横に能力・頭脳の能力・新しく注目されている能力・ビッグファイブへの関連と、二つの制約の注が付きます。",
+      "caption": "ソフトスキル・非認知能力を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "ソフトスキル・非認知能力のクラス図"
     }
   ]
 }
