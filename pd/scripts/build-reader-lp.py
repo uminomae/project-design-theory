@@ -22,6 +22,20 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
+_CBM = None
+
+
+def band_models():
+    """帯の文責のモデル名を数える道具（scripts/count-band-models.py）。一度だけ読む。"""
+    global _CBM
+    if _CBM is None:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("count_band_models", ROOT.parent / "scripts/count-band-models.py")
+        _CBM = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(_CBM)
+    return _CBM
+
+
 # 頭の注意書きの正本の行のリンクの言葉（docs/rules/writing.md §6-8 の 4）
 SOURCE_LABEL = {
     "ja": {"md": "GitHub の原稿", "JA-TEXT": "GitHub の対訳"},
@@ -2339,6 +2353,11 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
         head = "Source: " if lang == "en" else "正本："
         link = f'{head}<a href="https://github.com/uminomae/project-design-theory/blob/main/{rel}">{label}</a>'
         page = re.sub(r"<!--SOURCE(?::([^>]*?))?-->", lambda mm: link + (mm.group(1) or ""), page)
+    # 頭の注意書きの文責のモデル名は、commit の trailer から数える（DESIGN-page-kinds.md §10.2 の 1・段 E・2026-12-18）。
+    # 雛形には AI（<!--MODEL-->）を置く。数え方は scripts/count-band-models.py と同じ（正本と雛形に触れた commit の trailer で、
+    # いちばん多いモデル。ほかのモデルか名の無い trailer があれば「ほか」）。いま作る commit は数えられないので、一つ遅れることがある
+    if "<!--MODEL-->" in page:
+        page = band_models().fill(page, OUT.resolve().relative_to(ROOT.parent).as_posix())
     # リンクのカードの絵は、行き先の og:image に揃える（scripts/linkcard_thumbs.py・2026-12-11）
     import linkcard_thumbs
     page = linkcard_thumbs.fill(page, OUT)

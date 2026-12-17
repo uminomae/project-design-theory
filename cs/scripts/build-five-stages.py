@@ -30,6 +30,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SRC_JA = ROOT / "knowledge/schema/five-stages.md"
 SRC_EN = ROOT / "knowledge/schema/five-stages.en.md"
+
+
+def _band_models():
+    """帯の文責のモデル名を数える道具（根の scripts/count-band-models.py）。段 E・2026-12-18"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("count_band_models", ROOT.parent / "scripts/count-band-models.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 TPL = ROOT / "scripts/five-stages-template.html"
 OUT = {"ja": ROOT / "reader/five-stages.html", "en": ROOT / "reader/five-stages-en.html"}
 
@@ -58,7 +67,7 @@ CHROME = {
         "source": "正本 (GitHub)",
         # 題の上の帯（docs/rules/writing.md §6-8・DESIGN-page-kinds.md §10.2）。{u} に最終更新が入る
         "banner": (
-            "<b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：{u}<br>\n"
+            "<b>この記事は AI（<!--MODEL-->）が調査し、判断し、執筆しています。</b>最終更新：{u}<br>\n"
             "    最終レビュー：まだ受けていません。<br>\n"
             "    状態：<b>随時更新中（ベータ版）</b>です。<br>\n"
             '    正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/cs/knowledge/schema/five-stages.md">GitHub の原稿</a>'
@@ -88,7 +97,7 @@ CHROME = {
         "home": '<a href="../index.html?lang=en">What Is Creation</a>',
         "source": "Source (GitHub, Japanese)",
         "banner": (
-            "<b>This article is researched, judged and written by an AI (Claude Opus 5.5), and translated from the Japanese original by Claude.</b> Last updated: {u}<br>\n"
+            "<b>This article is researched, judged and written by an AI (<!--MODEL-->), and translated from the Japanese original by Claude.</b> Last updated: {u}<br>\n"
             "    Last review: none yet for this English edition.<br>\n"
             "    Status: <b>Updated over time (beta)</b>.<br>\n"
             '    Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/cs/knowledge/schema/five-stages.en.md">the English manuscript on GitHub</a>'
@@ -357,6 +366,8 @@ def main() -> None:
 
     for lang, page in pages.items():
         out = OUT[lang]
+        # 帯の文責のモデル名は commit の trailer から数える（pd の DESIGN-page-kinds.md §10.2 の 1・段 E）
+        page = _band_models().fill(page, out.resolve().relative_to(ROOT.parent).as_posix())
         now = out.read_text(encoding="utf-8") if out.exists() else None
         if now == page:
             print(f"SAME: {out.relative_to(ROOT)}")

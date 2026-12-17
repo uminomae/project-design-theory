@@ -247,6 +247,12 @@ def build(src: Path, out: Path) -> None:
 
     page = fill_template(TPL.read_text(encoding="utf-8"), fields).replace("<!--BODY-->", html)
     # 中身が日付の所しか違わなければ、今の日付を保って書き換えない（pd の build-reader-lp.py と同じ）。
+    # 帯の文責のモデル名は commit の trailer から数える（pd の DESIGN-page-kinds.md §10.2 の 1・段 E）
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("count_band_models", ROOT.parent / "scripts/count-band-models.py")
+    cbm = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(cbm)
+    page = cbm.fill(page, out.resolve().relative_to(ROOT.parent).as_posix())
     # 日付は正本のコミット日なので、repo の引っ越しのような中身の変わらないコミットでも進んでしまう
     kept = kept_date(out, page)
     if kept:
