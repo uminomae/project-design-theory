@@ -59,6 +59,8 @@ Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowle
 
 </details>
 
+<!--UML:tests pjdhiro のやり方 | どちらが良いかでなく、同じことを違う位置から見た面として並べる-->
+
 ## どこが重なって見えるか
 
 <a id="vc-common"></a>論文の見つけたことを、pjdhiro がこのサイトを作ってきたやり方と並べると、六つの所が重なって見えます。
@@ -146,6 +148,8 @@ pjdhiro のやり方では、書き留めたずれは「Claude が繰り返す�
 <strong>pjdhiro の見方：</strong>私にとっての AI 協働のこの一年は、まさに、私と限りのない AI という世界の頭脳との安心感でした。臍の緒でつながり、安心して論を預ける。
 
 （「[安心・依存と信頼は、どう違うのか](trust.html#ldd-safety)」）
+
+<!--FIGURE:vibe-to-code-uml-->
 
 ## 並べると、何が見えるか
 

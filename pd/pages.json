@@ -5622,7 +5622,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "beta",
-   "version": "1.026",
+   "version": "1.028",
    "parents": [],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
@@ -5785,14 +5785,21 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/witness.html"
-   ]
+   ],
+   "adapts": {
+    "hub": "自己の置き場所",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/witness.html",
+     "計算機科学の、自分を扱うプログラムと自己の模型の論"
+    ]
+   }
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/witness.html",
