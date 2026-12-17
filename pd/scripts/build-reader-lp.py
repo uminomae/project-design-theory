@@ -127,6 +127,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 内発的動機の誤解を、欠けの駆動で解く（工事中・アダプタ）。「内発的動機とは」の誤解の章を、言葉を変えずに移した（2026-12-18）
+        ROOT / "knowledge/research/intrinsic-motivation/READER-intrinsic-motivation-misreadings.md",
+        ROOT / "scripts/reader-intrinsic-motivation-misreadings-template.html",
+        ROOT / "reader/intrinsic-motivation-misreadings.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/psychological-safety/READER-psychological-safety.md",
         ROOT / "scripts/reader-psychological-safety-template.html",
         ROOT / "reader/psychological-safety.html",
