@@ -50,7 +50,7 @@
 - **[知への信頼](knowledge-trust.html)**：一旦の定義は、章「[知への信頼を、一旦どう定義するか](knowledge-trust.html#知への信頼を一旦どう定義するか)」にあります。
 - **[認知の降伏](cognitive-surrender.html)**：一旦の定義は、章「[認知の降伏を、一旦どう定義するか](cognitive-surrender.html#認知の降伏を一旦どう定義するか)」にあります。
 - **[抱持](holding.html)**：一旦の定義は、章「[抱持を、一旦どう定義するか](holding.html#抱持を一旦どう定義するか)」にあります。
-- **[収束で指す](convergent-pointing.html)**：一旦の定義は、章「[収束で指すやり方を、一旦どう定義するか](convergent-pointing.html#収束で指すやり方を一旦どう定義するか)」にあります。
+- **[三つの軸で照らす](three-axes.html)**：一旦の定義は、章「[三つの軸で照らすやり方を、一旦どう定義するか](three-axes.html#三つの軸で照らすやり方を一旦どう定義するか)」にあります。
 - **[シャドー](shadow.html)**：一旦の定義は、章「[シャドーを、一旦どう定義するか](shadow.html#シャドーを一旦どう定義するか)」にあります。
 - **[リーダーシップ](leadership.html)**：一旦の定義は、章「[リーダーシップを、一旦どう定義するか](leadership.html#リーダーシップを一旦どう定義するか)」にあります。
 - **[脆弱性](vulnerability.html)**：一旦の定義は、章「[脆弱性を、一旦どう定義するか](vulnerability.html#脆弱性を一旦どう定義するか)」にあります。

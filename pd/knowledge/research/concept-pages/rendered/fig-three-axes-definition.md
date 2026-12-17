@@ -1,8 +1,8 @@
-<details id="fig-convergent-pointing-definition-props" data-peek hidden><summary>収束で指すのクラス図のプロパティ</summary>
+<details id="fig-three-axes-definition-props" data-peek hidden><summary>三つの軸で照らすのクラス図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：概念ページ（class の印）
-- クラス：「収束で指す」
+- クラス：「三つの軸で照らす」
 - 性質（属性）：「選ぶもの」「指す所」「使う所」「書かないもの」
 - つながり（関連）：「心の現状分析手法」「AI 壁打ち」「このサイトのページの種類」
 - 区別するもの：「収束的妥当性」「平均を取ること」
@@ -13,14 +13,14 @@
 
 </details>
 
-<p class="fig-title"><b>収束で指すのクラス図</b> <a class="info-i" href="#fig-convergent-pointing-definition-props" aria-label="収束で指すのクラス図のプロパティ"></a></p>
+<p class="fig-title"><b>三つの軸で照らすのクラス図</b> <a class="info-i" href="#fig-three-axes-definition-props" aria-label="三つの軸で照らすのクラス図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-convergent-pointing-definition" data-zoom data-zoom-title="収束で指すのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「収束で指す」の Class（選ぶもの・指す所・使う所・書かないもの）があります。収束的妥当性・平均を取ることとの区別の線、心の現状分析手法・AI 壁打ち・このサイトのページの種類とのつながりの線、読み違えを止める三つの制約の注があります。">
+<figure class="glow-card reader-figure concept-figure" id="fig-three-axes-definition" data-zoom data-zoom-title="三つの軸で照らすのクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「三つの軸で照らす」の Class（選ぶもの・指す所・使う所・書かないもの）があります。収束的妥当性・平均を取ることとの区別の線、心の現状分析手法・AI 壁打ち・このサイトのページの種類とのつながりの線、読み違えを止める三つの制約の注があります。">
 <rect width="1200" height="700" fill="#ffffff"/>
 <rect x="410.0" y="30" width="380" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="52" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ</text>
-<text x="600" y="84" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">収束で指す</text>
+<text x="600" y="84" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">三つの軸で照らす</text>
 <line x1="410.0" y1="98" x2="790.0" y2="98" stroke="#2e3a6e" stroke-width="2"/>
 <text x="428.0" y="128" font-size="19" text-anchor="start" fill="#0f172a">選ぶもの：互いに遠い三つの見方</text>
 <text x="428.0" y="162" font-size="19" text-anchor="start" fill="#0f172a">指す所：三つが引き合い、釣り合う所</text>
@@ -63,5 +63,5 @@
 <text x="36" y="658" font-size="17" text-anchor="start" fill="#0f172a">{指す所を言い切ったと読まない}</text>
 <polyline points="790.0,224 1192,224 1192,620.0 1180,620.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
-<figcaption>収束で指すを一つのクラスとして見る（ページの印から描いた図）</figcaption>
+<figcaption>三つの軸で照らすを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

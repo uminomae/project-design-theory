@@ -3,7 +3,7 @@
 <rect width="1200" height="700" fill="#ffffff"/>
 <rect x="410.0" y="30" width="380" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="52" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ</text>
-<text x="600" y="84" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">収束で指す</text>
+<text x="600" y="84" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">三つの軸で照らす</text>
 <line x1="410.0" y1="98" x2="790.0" y2="98" stroke="#2e3a6e" stroke-width="2"/>
 <text x="428.0" y="128" font-size="19" text-anchor="start" fill="#0f172a">選ぶもの：互いに遠い三つの見方</text>
 <text x="428.0" y="162" font-size="19" text-anchor="start" fill="#0f172a">指す所：三つが引き合い、釣り合う所</text>

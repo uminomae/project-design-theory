@@ -1096,25 +1096,25 @@
       "zoom_title": "理解負債のクラス図"
     },
     {
-      "id": "convergent-pointing-definition",
-      "page": "convergent-pointing",
-      "anchor": "READER-convergent-pointing.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
-      "purpose": "収束で指すを一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "id": "three-axes-definition",
+      "page": "three-axes",
+      "anchor": "READER-three-axes.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "三つの軸で照らすを一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
       "prompt": null,
       "inputs": [
-        "READER-convergent-pointing.md の UML の印（<!--UML:…-->）"
+        "READER-three-axes.md の UML の印（<!--UML:…-->）"
       ],
       "status": "live",
-      "image": "../assets/img/concept-convergent-pointing-definition.svg",
-      "alt": "中央に「収束で指す」の Class（選ぶもの・指す所・使う所・書かないもの）があります。収束的妥当性・平均を取ることとの区別の線、心の現状分析手法・AI 壁打ち・このサイトのページの種類とのつながりの線、読み違えを止める三つの制約の注があります。",
-      "caption": "収束で指すを一つのクラスとして見る（ページの印から描いた図）",
+      "image": "../assets/img/concept-three-axes-definition.svg",
+      "alt": "中央に「三つの軸で照らす」の Class（選ぶもの・指す所・使う所・書かないもの）があります。収束的妥当性・平均を取ることとの区別の線、心の現状分析手法・AI 壁打ち・このサイトのページの種類とのつながりの線、読み違えを止める三つの制約の注があります。",
+      "caption": "三つの軸で照らすを一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
       "updated": "2026-12-17",
       "stale_when": "印を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "収束で指すのクラス図"
+      "zoom_title": "三つの軸で照らすのクラス図"
     },
     {
       "id": "creative-thinking-definition",
