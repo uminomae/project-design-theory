@@ -1787,6 +1787,48 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "計算の論の図"
+    },
+    {
+      "id": "nonaka-complement-uml",
+      "page": "nonaka-complement",
+      "anchor": "READER-nonaka-complement.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-nonaka-complement.md の UML の印と表・箇条"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-nonaka-complement.svg",
+      "alt": "野中の言葉を使うときの問いの図。使う前の制約は「悪い所を探すことでなく、言葉の足りない所を見つけて補う」。問いごとに見るものは二つ：何を見るか・物差しにした章。確かめる場合は 8 つの問い：言葉に歯止めがあるか・分ける段があるか・誰の段階で読まれるか・出典と同じ向きか・条件が書かれているか・問題に仕組みで答えているか・分けることに値打ちがあるか・誰に心地よいか。",
+      "caption": "使う前の制約・問いごとに見るもの・確かめる場合（章の表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と箇条から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印・箇条を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "野中の言葉を使うときの問いの図"
+    },
+    {
+      "id": "nonaka-complement-hs-uml",
+      "page": "nonaka-complement-hs",
+      "anchor": "READER-nonaka-complement-hs.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-nonaka-complement-hs.md の UML の印と表・箇条"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-nonaka-complement-hs.svg",
+      "alt": "野中の言葉を使うときの問いの図。使う前の制約は「悪い所を探すことではなく、言葉の足りない所を見つけて補う」。確かめる場合は、番号の箇条の 8 つの問い（長いものは途中で切った）。",
+      "caption": "使う前の制約・確かめる場合（番号の箇条から描いた図。長い問いは切った）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と箇条から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印・箇条を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "野中の言葉を使うときの問いの図"
     }
   ]
 }
