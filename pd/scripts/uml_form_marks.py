@@ -147,6 +147,19 @@ def tests(md):
         if not cases or not conds:
             raise ValueError("tests の印（章の形）のあとに、### の章か、どの章の表にも出る行が無い")
         return {"name": name, "constraint": said, "conditions": conds, "cases": cases, "from_json": False, "from_heads": True}
+    # 箇条の形（2026-12-18）：印のあと、次の章までに太字の箇条「気をつけること」があれば、制約＝その初めの一文、
+    # 条件＝ほかの太字の箇条、確かめる場合＝そのあとの表の 1 列目（表が無ければ「〜：」で始まる太字でない箇条の、「：」の前）。道具のために、ページへ表を足さない
+    ch = re.split(r"^## ", rest, maxsplit=1, flags=re.M)[0]
+    care = re.search(r"^- \*\*気をつけること\*\*：(.+?。)", ch, re.M)
+    if care:
+        conds = [c for c in re.findall(r"^- \*\*(.+?)\*\*", ch, re.M) if c != "気をつけること"]
+        tb = tables(ch[care.end():])
+        cases = ([r[0] for r in tb[0][1] if r] if tb
+                 else re.findall(r"^- (?!\*\*)([^：\n]+)：", ch[care.end():], re.M))
+        if not cases:
+            raise ValueError("tests の印（箇条の形）のあとに、「〜：」で始まる確かめる場合の箇条が無い")
+        return {"name": name, "constraint": care.group(1).rstrip("。"), "conditions": conds, "cases": cases,
+                "from_json": False, "from_items": True}
     h = re.search(r"^## (.+)$", rest, re.M)
     if not h:
         raise ValueError("tests の印のあとに章が無い")
@@ -272,7 +285,7 @@ def draw_tests(t):
         x, y = 640 + (i % cols) * (cw + 10), 90 + (i // cols) * 44
         b += [_box(x, y, cw, 36, fill="#f8fafc", sw=1.3), _t(x + cw / 2, y + 24, c, 15)]
     H = 90 + ((len(t["cases"]) + cols - 1) // cols) * 44 + 50
-    note = "手法の一覧（正本の JSON）から" if t.get("from_json") else ("ページの ### の章から" if t.get("from_heads") else "ページの表から")
+    note = "手法の一覧（正本の JSON）から" if t.get("from_json") else ("ページの ### の章から" if t.get("from_heads") else "ページの箇条の後の表から" if t.get("from_items") else "ページの表から")
     b.append(_t(910, H - 20, f"確かめる場合 {len(t['cases'])}：{note}", 14, fill=MUTE))
     return _svg(W, max(H, 190 + 30 * len(t["conditions"])), b)
 
@@ -364,7 +377,8 @@ def props(md):
                "ページの種類（ナレッジタイプ）：テストコード（tests の印）",
                f"確かめる約束：「{t['name']}」", f"使う前の制約：「{t['constraint']}」",
                f"使うときの条件：{len(t['conditions'])} 件", "確かめる場合：" + _q(t["cases"])]
-        src = "tests の印のあとの最初の章の見出し・太字で始まる箇条・表の 1 列目"
+        src = ("tests の印のあとの「気をつけること」の箇条（制約）・ほかの太字の箇条（条件）・そのあとの表の 1 列目（場合）"
+               if t.get("from_items") else "tests の印のあとの最初の章の見出し・太字で始まる箇条・表の 1 列目")
     elif "<!--UML:instances " in md:
         r = instances(md)
         out = ["図の種類：UML のオブジェクト図（同じ型の、時ごとの姿）",
