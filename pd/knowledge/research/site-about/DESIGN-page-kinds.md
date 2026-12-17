@@ -50,7 +50,7 @@
 |---|---|---|---|
 | ナレッジタイプ（コードのたとえ） | プログラム。ページはライブラリ・関数・ファサード・テスト | 一枚が、全体の中で何の働きをするか | §4〜§7 |
 | DITA 1.3 | 読み手に伝える技術文書の集まり。一枚は topic を束ねた出力 | 一枚の中身の型と骨組み | §6 |
-| UML 2.5.1 | 文書を作って公開するシステム。repo で作り、Pages に置く。LLM と Claude も使う人 | ファイルの関係・使われ方・ページどうしの関係 | §8 |
+| UML 2.5.1 | 論の概念のモデル。一つの概念が一つのクラスで、ページはそれを形にする（2026-12-17・§8.0・§8.4〜§8.7）。ファイルを作って公開する組み立ても描く（2026-12-16・§8.1〜§8.3） | 型と実例・「の一種」と「の部分」・振る舞い。組み立てでは、ファイルの関係・使われ方・ページどうしの関係 | §8 |
 | C4 | LLM エージェントに入れて使うソフトウェア。ページは自然言語のコードで、LLM は動かす機械 | 何が何に入り、どこで動くか | §3・§4・§7・§9 |
 
 C4 の component には、ナレッジタイプで分けた種類を当てる（§4）。
@@ -84,7 +84,12 @@ C4 に厳密に合わせることは目的にしない。収まる所は収め�
 
 C4 の広げ方（決めた・2026-12-16）：段を足さない。語の読み替えは、component を「種類（ナレッジタイプ）」と読む一つだけにする。C4 が許すのは段の語を替えることで、意味まで替えることは書いていない。この読み替えは、それを一歩広げた Claude の読み（c4model.com の /abstractions/faq）。
 
-使う人（person）は、読み手（ブラウザで読む・自分の LLM に入れる）と pjdhiro（書く・判定する）。外のシステムは、GitHub（repo・Actions・Pages）・claude.ai・検索エンジン。claude.ai は「Claude に質問する」で読み手のタブに開くだけで、サイトは何も受け取らない。
+使う人（person）は、読み手（ブラウザで読む・自分の LLM に入れる）と pjdhiro（書く・判定する）。外のシステムは、GitHub（repo・Actions・Pages）・pjdhiro の Claude・読み手の Claude・検索エンジン。
+
+Claude は二つあり、別の外のシステムとして描く（pjdhiro・2026-12-17・決めた）：
+- pjdhiro の Claude：pjdhiro の手元の Claude Code。作業の設定を読み、md を書く。
+- 読み手の Claude：読み手が自分で使う claude.ai など（ChatGPT・Gemini も同じ位置）。読み手がチャットで指示し、知識ベースを読み込ませる。「Claude に質問する」は、これを読み手のタブに開くだけで、サイトは何も受け取らない。
+- 二つは同じ名の Claude でも、持ち主も働きも違う。図では一つの箱にしない。
 
 ### 3.2 container
 
@@ -92,8 +97,8 @@ container は、システムが働くために、どこかで動いているか�
 
 | container | 何か | どこで動くか | 無いと | 中身 |
 |---|---|---|---|---|
-| 知識ベース | ページの本体。自然言語のコードの一式。llms.txt と申し送りも、種類の README としてここに入る | 読み手の LLM エージェントに読み込まれて動く。人はブラウザで読む | 使うものが無い | 正本 READER-*.md・公開の HTML・llms.txt・wiki |
-| 作業の設定 | Claude Code の決まり | pjdhiro の手元の Claude Code | 書く手伝いが、決まりを知らずに動く | CLAUDE.md・docs/rules・.claude/skills・.claude/hooks・.claude/settings.json |
+| 知識ベース | ページの本体。自然言語のコードの一式。llms.txt と申し送りもここに入る（置き場は層 1 の説明。§4.0） | 読み手の LLM エージェントに読み込まれて動く。人はブラウザで読む | 使うものが無い | 正本 READER-*.md・公開の HTML・llms.txt・wiki |
+| 作業の設定 | Claude Code の決まり | pjdhiro の Claude（手元の Claude Code） | 書く手伝いが、決まりを知らずに動く | CLAUDE.md・docs/rules・.claude/skills・.claude/hooks・.claude/settings.json |
 | ブラウザのアプリ | ページの JavaScript（目次・検索・図・スクリーナー） | 読み手のブラウザ | 図や検索が動かない。文は読める | pd/src/*.js・pd/src/ui/*.js |
 | 作る・確かめる script | md から HTML を作り、公開の前に確かめるプログラム | 手元と GitHub Actions | ページを作れず、誤りが止まらない | scripts・pd/scripts |
 
@@ -163,7 +168,7 @@ container は、システムが働くために、どこかで動いているか�
 
 決めた（pjdhiro・2026-12-17・二度目の判断）：
 - 層 2 の値から `readme` と `app` を外し、層 2 は働きだけにする。サイトの説明と道具は、層 1 の説明（`readme`）と道具（`bin`）で表す。§4 の表の README とアプリの行、§5 の問い 1・2 は層 1 へ移す。
-- 設計の文書の 13 枚の層 2：目次は site-architecture。アダプタは site-knowledge-type・site-c4・site-uml・site-dita・talent-management。テストコードは site-evaluation・material-checklist・competency-frameworks・kaken-map・wef-2027-skills（英語版も）・business-design-syllabus。
+- 設計の文書の 13 枚の層 2：目次は site-architecture。アダプタは site-c4・site-uml・site-dita。テストコードは site-evaluation・material-checklist・competency-frameworks・kaken-map・wef-2027-skills（英語版も）・business-design-syllabus・site-knowledge-type・talent-management（この二枚は 2026-12-17 にアダプタから移した。外の論を引く目的で見直した）。
 
 決めた（pjdhiro・2026-12-17・三度目の判断）：
 - 層 2 は、層 1 と独立には決めない。層 1 を先に決め、層 2 は、その置き場の中での働きとして決める。層 2 の値の名は置き場をまたいで共通にし、意味は「層 1 × 層 2」の組で読む。組ごとの意味は、置き場の 5W1H の側に書く。出てこない組は、埋めずに空きのまま置く。
@@ -177,8 +182,8 @@ container は、システムが働くために、どこかで動いているか�
 | 説明 × 目次 | サイト全体の道案内。初めて来た人が、どこから読むかを選ぶ | about |
 | 説明 × テストコード | 読む前に当てる、取り違えの注意 | reading-directions |
 | 設計の文書 × 目次 | 設計の見方の入口。図を並べ、詳しいページへ案内する | site-architecture |
-| 設計の文書 × アダプタ | 外の設計の標準や枠組み（C4・UML・DITA・人材の枠組み）を、このサイトに当てはめて読めるようにする | site-c4・site-uml・site-dita・site-knowledge-type・talent-management |
-| 設計の文書 × テストコード | 外の物差しでサイトを点検する。当たる所・足りない所を並べる | site-evaluation・kaken-map・competency-frameworks・wef-2027-skills・business-design-syllabus・material-checklist |
+| 設計の文書 × アダプタ | 外の設計の標準や枠組み（C4・UML・DITA）を、このサイトに当てはめて読めるようにする | site-c4・site-uml・site-dita |
+| 設計の文書 × テストコード | 外の物差しでサイトを点検する。当たる所・足りない所を並べる | site-evaluation・kaken-map・competency-frameworks・wef-2027-skills・business-design-syllabus・material-checklist・site-knowledge-type・talent-management |
 | 本体 × 目次 | 論のまとまりの入口。下のページを並べて案内する | abilities・design-flow |
 | 本体 × やり方 | 手順を書く | method-stages |
 | 本体 × 標準ライブラリ | 一般の語の意味。このサイトの読みを、いくつもある実装の一つとして置く | empathy |
@@ -403,6 +408,8 @@ container は、システムが働くために、どこかで動いているか�
 - 一枚に目的が混ざるときは、多い方でページの種類を決め、ほかの目的の所は章にする（Claude の案）。
 - 三つに収まらないものが出たら、ここに足す。今の候補は、主張の限界や外れた例を見せるために引くもの。テストコード（差分テスト・例外）の役目と重なるので、四つ目には立てていない（Claude・2026-12-17）。
 
+見直した結果（pjdhiro・2026-12-17・決めた）：アダプタの印の 13 枚を、引いた目的で見直した。翻訳に当たる 10 枚（mintzberg-schools・business-words・fear-stages-personality・intrinsic-motivation・stages-defense・emotion-sphere・man・site-c4・site-uml・site-dita）はアダプタのまま。翻訳には二つの向きがある：外の論をこのサイトの切り口へ移す（前の七枚）と、このサイトを外の枠の言葉で描く（site の三枚）。三枚は移した：self-stage-circle は自作の語（能動・受動・Falling）の概念の説明なので自作ライブラリ。site-knowledge-type は外の論を引かず、自作の概念を当てた数と当てはまるかが手に残るのでテストコード。talent-management は O*NET の四つの働きでこのサイトを測り、判定が手に残るのでテストコード。約束の表を持つのは mintzberg-schools・business-words・fear-stages-personality の三枚で、ほかの七枚は下の 2・3 が無い。
+
 ### 翻訳のアダプタに置くもの（案・Claude・2026-12-17）
 
 ページ（または一つの章）に置く。上の決まりの表（名指し・元の論を書き直さない・書誌）と §8.7 の印を、並びにしたもの。
@@ -525,9 +532,9 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 |---|---|---|
 | 手順書（実装） | 2 | method-stages・method-design |
 | 標準ライブラリ | 21 | analogy・angle-rotation・complex-plane・einstein-rosen-bridge・emerging-abilities・emotion-history・euler-formula・executive-functions・fundamental-theorem-of-algebra・inseparable-abilities・intelligence-structure・interpersonal-abilities・love-history・orthogonal-axis-tools・rotation-multiplication・society-stages・subtraction-kinds・thinking-dispositions・unsupported-ability-models・life-drivers・ldd-unconscious |
-| 自作ライブラリ | 18 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・via-vulnerability・no-road-ahead・information-processing-patterns・ldd-creation・ldd-physics・ldd-viewpoints・looking-closer |
+| 自作ライブラリ | 19 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・via-vulnerability・no-road-ahead・information-processing-patterns・ldd-creation・ldd-physics・ldd-viewpoints・looking-closer・self-stage-circle（2026-12-17 にアダプタから移した） |
 | テストコード | 8 | method-conditions・management-drivers・mind-state-words・nonaka-complement・nonaka-complement-hs・method-frameworks・vibe-to-code・fear-stages-use（2026-12-17 に fear-stages-personality の第三部を分けた） |
-| アダプタ | 7 | mintzberg-schools・business-words（2026-12-17 にテストコードから移した）・fear-stages-personality・stages-defense・self-stage-circle・emotion-sphere・man |
+| アダプタ | 6 | mintzberg-schools・business-words（2026-12-17 にテストコードから移した）・fear-stages-personality・stages-defense・emotion-sphere・man |
 | 目次（ファサード・map） | 7 | susumekata・knowledge-map・interpersonal-skills・abilities・design-flow・cognitive-abilities・situation-analysis |
 | 記録（ログ） | 5 | breath-filter・to-james・love-trajectory・influences-management・influences-psychology |
 
@@ -552,7 +559,7 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 
 ## 8. ファイルと使われ方（UML）（決めた・2026-12-16）
 
-UML では、このシステムを、文書を作って公開するシステムと読む（§1.2）。repo はシステムを作る場所、公開サイトは動いているシステム、置き先（Node）は GitHub Pages。正本の md から生成の script で HTML を作り、Pages に置く（Deployment）。使う人（Actor）は、読み手・LLM・pjdhiro・Claude。ページの中身は DITA（§6）が受け持つので、UML では描かない。
+UML では、このサイトを、論の概念のモデルと読む（2026-12-17・§1.2）。一つの概念が一つのクラスで、ページはそれを形にする（§8.5〜§8.7）。あわせて、サイトの組み立てを、文書を作って公開するシステムとして描く（2026-12-16・§8.1〜§8.3）。組み立てでは、repo はシステムを作る場所、公開サイトは動いているシステム、置き先（Node）は GitHub Pages。正本の md から生成の script で HTML を作り、Pages に置く（Deployment）。使う人（Actor）は、読み手・LLM・pjdhiro・Claude。ページの文の骨組みは DITA（§6）が受け持つ。
 
 ### 8.0 UML で書くわけと、進め方（pjdhiro・2026-12-17・決めた）
 
@@ -562,7 +569,7 @@ UML では、このシステムを、文書を作って公開するシステム�
 - 進め方：ページを一枚ずつ実際に移し、そのたびにクラスに要るものを直す。直しが積もったものが決まりになる（§8.5〜§8.7 はそうして決めた）。逆向きにも見る：クラスの側から見て重なっている章や説を見つけたら、候補として挙げる（直すかは別に決める）。
 - 段の記録：段 1（概念ページのクラス・§8.5）・段 2（やり方の操作と線・§8.6）・段 3（型をまたぐ・§8.7）・段 4（下書きを正本へ）・段 5（概念ページに広げる・§8.5）・段 6（図をページに置く・§8.7）。判断の経緯は、作業の帳（アーティファクト）に積み、決めたものをこの §8 に写した（2026-12-17）。
 
-### 8.1 描く三つの面
+### 8.1 組み立ての三つの面（2026-12-16）
 
 | 面 | 使う語 | 描くこと |
 |---|---|---|
@@ -683,8 +690,8 @@ UML の印：正本 md に一行の注 `<!--UML:…-->` で置く。組み立て
 
 | 置き先 | 入るもの | 例 |
 |---|---|---|
-| 読み手の LLM エージェント | 知識ベース。入れることがインストール（§1.1） | Claude Projects・ChatGPT Projects・Gemini Gems など、「Claude に質問する」で開く claude.ai のチャット |
-| Claude Code | repo の checkout の上で、作業の設定と知識ベース | pjdhiro の手元 |
+| 読み手の LLM エージェント（読み手の Claude など） | 知識ベース。入れることがインストール（§1.1） | Claude Projects・ChatGPT Projects・Gemini Gems など、「Claude に質問する」で開く claude.ai のチャット |
+| pjdhiro の Claude（Claude Code） | repo の checkout の上で、作業の設定と知識ベース | pjdhiro の手元 |
 | 読み手のブラウザ と GitHub Pages | Pages が知識ベースを配り、ブラウザでアプリが動く | — |
 | GitHub Actions と手元 | 作る・確かめる script | pages.yml ほか |
 
@@ -734,11 +741,11 @@ UML の印：正本 md に一行の注 `<!--UML:…-->` で置く。組み立て
 - テストコード・アダプタ・記録の一枚ずつの仕分け（§7.2）：§8.7 の印を置ける 4 枚と、mintzberg-schools・business-words・stages-defense は決めた。残る 13 枚は「形を足す」か「種類を移す」かを一枚ずつ決める（UML の作業の帳の問い 44）。
 - 道具（層 1 の `bin`）の決まりの行は、仮（Claude の案）のまま。アダプタの man の形式は、アイディアのまま（決まりにしない）。
 - DITA の型（§6）と UML の分類（§8.3）を、ページの印にするか。するなら、どの印にどの値を書くか（ナレッジタイプの印は変えない）。
-- 一つの見方の中の食い違いで、判断を待つもの。C4 の中：claude.ai と GitHub が外のシステム（§3.1）と置き先（§9）の両方に出る、「アプリ」が container（ブラウザのアプリ）と component（app）の両方に出る。UML の中：「Deployment の転送」の名。
+- 一つの見方の中の食い違いで、判断を待つもの。C4 の中：Claude（pjdhiro の Claude・読み手の Claude）と GitHub が外のシステム（§3.1）と置き先（§9）の両方に出る。UML の中：「Deployment の転送」の名。
 - 🚧 の一つ：Activity（§8.4）。
 - 公開の概念ページのすべてに、UML の印と定義の図を置いた（§8.5。2026-12-17）。
 - ナレッジタイプの二つの層（§4.0）：§5 の層 1 の問いは Claude の案。
 - 脆弱性から、全体を知る は今は自作ライブラリだが、脆弱性はアダプタにもなりうる（とくに心の弱さを、このサイトのモデルにつなぐ所）。含みとして、脆弱性とはに 🚧 の一行、このページの保持論点に問いを置いた（2026-12-17）。
 - 帯を印と記録から生成するか（§10.1 の移行の段 4 のあと）。
 
-済んだもの（2026-12-17）：脆弱性から、全体を知る を三つ（脆弱性とは・脆弱性を見つめる問いと、使う先・今のページ）に分け、今のページは今は自作ライブラリ（pjdhiro・2026-12-17。アダプタの含みは上の行）。アダプタの決まりの上の三行と、行や節に付けるテストの印を作らないこと（§6・§8.7）。ページのプロパティの決まりの表と移行の段 1〜4（§10.1）。外部と標準で迷ったページの振り分け（止観とは・自我の発達段階とは・能力とはの子の 6 枚は標準、内発的動機とははアダプタ。§5 の問い 7 の手がかりで見た）。文責の印の値と、全部のページへの印（§4.2）。ページのプロパティの決まりの表と移行の段 1・2（§10.1）。ナレッジタイプの二つの層の組ごとの意味と、置き場の印を全部のページに書くこと（§4.0）。正本はこの文書、数は書かない、判断の仕方（§5）、子は親に合わせるの範囲と標準の下の自作の子（§5）、DITA の型と基準（§6）、UML の広げ方と分類（§8）、C4 の広げ方・図・基準（§3）を決めて写した。読み物の手順が無い束は §7.2 で仕分けた。サイトの説明は README、参照は自作ライブラリの依存の一覧、道具はアプリ、原典の訳は外部ライブラリ、用語集は目次に入れた。目次の決まりは §6 にある。転送ページなど種類の外は `outside` にした（§4）。ナレッジタイプの印は、pd・cs・as・ks の公開の HTML の全部に入れ、検査で止める（`PLAN-knowledge-type-rollout.md`）。
+済んだもの（2026-12-17）：Claude を pjdhiro の Claude と読み手の Claude に分けた（§3.1）。「アプリ」が container と component の両方に出る食い違いは、層 2 の app を層 1 の道具（`bin`）へ移して消えた（§4.0）。UML の読みを、論の概念のモデルに改め、組み立ては一部とした（§1.2・§8）。脆弱性から、全体を知る を三つ（脆弱性とは・脆弱性を見つめる問いと、使う先・今のページ）に分け、今のページは今は自作ライブラリ（pjdhiro・2026-12-17。アダプタの含みは上の行）。アダプタの決まりの上の三行と、行や節に付けるテストの印を作らないこと（§6・§8.7）。ページのプロパティの決まりの表と移行の段 1〜4（§10.1）。外部と標準で迷ったページの振り分け（止観とは・自我の発達段階とは・能力とはの子の 6 枚は標準、内発的動機とははアダプタ。§5 の問い 7 の手がかりで見た）。文責の印の値と、全部のページへの印（§4.2）。ページのプロパティの決まりの表と移行の段 1・2（§10.1）。ナレッジタイプの二つの層の組ごとの意味と、置き場の印を全部のページに書くこと（§4.0）。正本はこの文書、数は書かない、判断の仕方（§5）、子は親に合わせるの範囲と標準の下の自作の子（§5）、DITA の型と基準（§6）、UML の広げ方と分類（§8）、C4 の広げ方・図・基準（§3）を決めて写した。読み物の手順が無い束は §7.2 で仕分けた。サイトの説明は README、参照は自作ライブラリの依存の一覧、道具はアプリ、原典の訳は外部ライブラリ、用語集は目次に入れた。目次の決まりは §6 にある。転送ページなど種類の外は `outside` にした（§4）。ナレッジタイプの印は、pd・cs・as・ks の公開の HTML の全部に入れ、検査で止める（`PLAN-knowledge-type-rollout.md`）。
