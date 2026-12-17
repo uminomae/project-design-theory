@@ -2212,11 +2212,12 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     page = mark_llm_handover(page, OUT.name)
     page = mark_trail(page, OUT)
     # 概念ページの創造の5段階の章（concept_pages_markup の図）は、reader-peek.js の図の小窓で開く。
-    # 雛形がまだ読み込んでいなければ、reader-flow.js の後に足す（2026-12-09）
-    if f'id="{concept_pages_markup.FIVE_FIG_ID}"' in page and "reader-peek.js" not in page:
+    # 雛形がまだ読み込んでいなければ、reader-flow.js の後に足す（2026-12-09）。
+    # 拡大できる図（data-zoom。UML の印から描いた定義の図など）も、reader-peek.js が開く（2026-12-17）
+    if (f'id="{concept_pages_markup.FIVE_FIG_ID}"' in page or " data-zoom" in page) and "reader-peek.js" not in page:
         flow = '<script src="../src/reader-flow.js" defer></script>'
         if flow not in page:
-            sys.exit(f"ERROR: 創造の5段階の図を開く reader-peek.js を足す所（reader-flow.js）が雛形に無い（{TPL.name}）")
+            sys.exit(f"ERROR: 図を開く reader-peek.js を足す所（reader-flow.js）が雛形に無い（{TPL.name}）")
         page = page.replace(flow, flow + '\n    <script src="../src/reader-peek.js" defer></script>', 1)
     # 状態は日付とバージョンで示す（pjdhiro 2026-10-24）。バージョンはスクリーナーの正本 JSON から取る
     if "<!--VERSION-->" in page:

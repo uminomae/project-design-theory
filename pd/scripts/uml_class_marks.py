@@ -5,12 +5,13 @@
 
 - <!--UML:class 名前-->：このページが形にする Class（«manifest»）。ページに一つ。
 - <!--UML:general 一般の語 | 読み-->：Generalization。この Class は、何の一種か。
-- <!--UML:attr 名 | 中身-->：属性。
+- <!--UML:attr 名 | 中身 | 種類-->：属性。種類（任意）は «» に入れて添える（たとえば、教科書の事実・模式図の約束・たとえ）。
 - <!--UML:assoc 相手 | 中身-->：Association。サイトの論の、ほかの Class とのつながり。
 - <!--UML:distinct 相手 | 中身-->：取り違えやすい隣の語との区別（«区別» はこのサイトの印の案で、UML の標準の印ではない）。
 - <!--UML:constraint 文-->：Constraint。図では { } に入れて注の箱に並べる。
 - <!--UML:genset 集合の名 | 下位1・下位2・…-->：GeneralizationSet。下位の分け方。既定は {incomplete, overlapping}
   （分類には収まらない所が必ず出る・分けた数を前もって決めない）。
+- <!--UML:instance 名 | 枠=値・枠=値 | 種類-->：InstanceSpecification。この Class の実例。図では下の段に、名に下線を引いて並べる。
 - 部品の印 <!--CP:five-stages--> と <!--CP:stage-reception--> があれば、サイト共通の二つの «interface» を実現する、と描く。
 
 使い方：python3 -I pd/scripts/uml_class_marks.py pd/knowledge/research/<page>/READER-<page>.md <出力の svg>
@@ -31,7 +32,7 @@ FONT = "Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
 
 
 def parse(md):
-    m = {"class": None, "general": [], "attr": [], "assoc": [], "distinct": [], "constraint": [], "genset": []}
+    m = {"class": None, "general": [], "attr": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "instance": []}
     for kind, body in MARK.findall(md):
         if kind not in m:
             raise ValueError(f"<!--UML:{kind} …--> は知らない印")
@@ -42,6 +43,10 @@ def parse(md):
             m["class"] = parts[0]
         elif kind == "constraint":
             m["constraint"].append(parts[0])
+        elif kind == "attr":
+            m["attr"].append((parts[0], parts[1] if len(parts) > 1 else "", parts[2] if len(parts) > 2 else ""))
+        elif kind == "instance":
+            m["instance"].append((parts[0], [x.strip() for x in parts[1].split("・")] if len(parts) > 1 else [], parts[2] if len(parts) > 2 else ""))
         elif kind == "genset":
             m["genset"].append((parts[0], [x.strip() for x in parts[1].split("・")]))
         else:
@@ -106,12 +111,17 @@ def draw(m):
         top += 140
     attrs = m["attr"]
     ch = 66 + 34 * max(1, len(attrs)) + 12
+    longest = max([len(m["class"]) * 26 + 36] + [(len(a) + len(v) + 1) * 19 + 36 + ((len(k) + 2) * 14 + 24 if k else 0) for a, v, k in attrs])
+    cw = min(max(380, longest), 600)
     out.append(box(cx - cw / 2, top, cw, ch, fill="#eef0f7", stroke=NAVY, sw=3))
     out.append(text(cx, top + 22, "«manifest» このページ", 14, fill=MID))
     out.append(text(cx, top + 54, m["class"], 26, weight="700"))
     out.append(f'<line x1="{cx - cw / 2}" y1="{top + 68}" x2="{cx + cw / 2}" y2="{top + 68}" stroke="{NAVY}" stroke-width="2"/>')
-    for i, (a, v) in enumerate(attrs):
-        out.append(text(cx - cw / 2 + 18, top + 98 + 34 * i, f"{a}：{v}", 19, anchor="start"))
+    for i, (a, v, k) in enumerate(attrs):
+        ay = top + 98 + 34 * i
+        out.append(text(cx - cw / 2 + 18, ay, f"{a}：{v}", 19, anchor="start"))
+        if k:
+            out.append(text(cx + cw / 2 - 14, ay, f"«{k}»", 14, anchor="end", fill=MID))
     if m["general"]:
         out.append(line([(cx, top), (cx, gy)], marker="tri"))
     cls_top, cls_bot = top, top + ch
@@ -141,7 +151,8 @@ def draw(m):
         ry += 80
     if m["interfaces"]:
         out.append(text(898, ry - 8, "実現", 14, anchor="start", fill=MID))
-    if m["constraint"]:
+    wide = cx + cw / 2 + 30 > 820  # 中央の箱が広いと、右に注の場所が無い。注は図の下の段に置く
+    if m["constraint"] and not wide:
         ny = ry + 10
         nh = 24 + 32 * len(m["constraint"])
         out.append(box(820, ny, 360, nh, stroke=MUTE))
@@ -170,6 +181,39 @@ def draw(m):
             out.append(box(bx, y, bw, 56))
             out.append(text(bx + bw / 2, y + 35, s, 17))
         y += 80
+    # 下：実例（InstanceSpecification）
+    if m["instance"]:
+        n = len(m["instance"])
+        bw = 330
+        gap = 40
+        total = n * bw + (n - 1) * gap
+        x0 = cx - total / 2
+        y = max(y, cls_bot + 90)
+        out.append(text(cx + (n - 1) / 2 * 40 + 14, y - 40, "«instanceOf» 実例", 16, anchor="start", fill=MID))
+        maxh = 0
+        for i, (name, slots, k) in enumerate(m["instance"]):
+            bx = x0 + i * (bw + gap)
+            bh = 52 + 30 * len(slots) + (22 if k else 0)
+            maxh = max(maxh, bh)
+            out.append(box(bx, y, bw, bh))
+            label = f"{name} : {m['class']}"
+            out.append(text(bx + bw / 2, y + 32, label, 19))
+            tw = len(label) * 17
+            out.append(f'<line x1="{bx + bw / 2 - tw / 2:.0f}" y1="{y + 38}" x2="{bx + bw / 2 + tw / 2:.0f}" y2="{y + 38}" stroke="{INK}" stroke-width="1.5"/>')
+            for j, sl in enumerate(slots):
+                out.append(text(bx + 18, y + 70 + 30 * j, sl.replace("=", " = "), 17, anchor="start"))
+            if k:
+                out.append(text(bx + bw - 14, y + bh - 12, f"«{k}»", 14, anchor="end", fill=MID))
+            out.append(line([(bx + bw / 2, y), (bx + bw / 2, y - 24), (cx + (i - (n - 1) / 2) * 40, y - 24), (cx + (i - (n - 1) / 2) * 40, cls_bot)], marker="open", dash="8 6"))
+        y += maxh + 30
+    if m["constraint"] and wide:
+        nh = 24 + 32 * len(m["constraint"])
+        y += 10
+        out.append(box(20, y, 1160, nh, stroke=MUTE))
+        for i, c in enumerate(m["constraint"]):
+            out.append(text(36, y + 34 + 32 * i, "{" + c + "}", 17, anchor="start"))
+        out.append(line([(cx + cw / 2 - 10, cls_bot), (cx + cw / 2 - 10, y)], dash="3 4", stroke=MUTE))
+        y += nh + 20
     H = int(max(y, bottom + 30, ly + 10))
     head = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">\n'
             '<!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->\n')

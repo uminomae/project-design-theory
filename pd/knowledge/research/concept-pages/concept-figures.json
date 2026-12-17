@@ -68,6 +68,27 @@
       "stale_when": "印を直したとき（組み立てのたびに描き直す）"
     },
     {
+      "id": "gravity-well-definition",
+      "page": "gravity-well",
+      "anchor": "READER-gravity-well.md の 1 章の終わり（絵を見るときの注意の畳みの後）",
+      "purpose": "重力の井戸を一つの Class と見て、何の一種か・性質とその記述の種類・二つの実例・つながり・区別・制約を一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-gravity-well.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-gravity-well-definition.svg",
+      "inline": true,
+      "from_uml": true,
+      "alt": "重力の井戸のクラス図。重力の井戸は、重力のはたらきをすり鉢のようなくぼみとして描いた模式図の一種。性質は、くぼみの深さ（重力ポテンシャル。教科書の事実）、中心は動かない（模式図の約束）、中心は何もないかに見える、中心は自分から見えない（視点の論理）。実例は二つで、図A 重力（中心は太陽、深さは重力ポテンシャル）と、図B 愛（中心は愛、深さは引き寄せの強さ。たとえ）。Love駆動開発と、愛は重力に似ていないかにつながり、ブラックホールとは、ほかの中心として区別する。空間が下へへこんでいると、太陽が宇宙で静止していると、太陽の中心が空っぽだと読まない。Love と重力が同じ法則に従うとは言わない。",
+      "caption": "重力の井戸を一つのクラスとして見る（ページの印から描いた図）",
+      "zoom_title": "重力の井戸のクラス図",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）"
+    },
+    {
       "id": "protected-holes-three-cuts",
       "page": "protected-holes",
       "anchor": "READER-protected-holes.md の章「恐れの種類の陰に隠れる細かな事柄」の、三つの切り分けの表のすぐ後",
