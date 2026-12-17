@@ -36,3 +36,7 @@ cs/resources/
 
 # pjdhiro と Claude の対話の記録（手元の足場。公開しない。pjdhiro 2026-11-08）
 /dialogues/
+
+# Python のキャッシュ
+__pycache__/
+*.pyc
