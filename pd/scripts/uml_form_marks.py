@@ -55,9 +55,27 @@ def html_table(text):
 SITE_COLS = ("このサイトで", "元の型")
 
 
+# 項目のアダプタ（2026-12-18）：アダプタを md のページでなく JSON の一項目に持ち、目次のページが畳んで並べるもの。
+# 印の後にその目次の入れ物があれば、約束を満たすもの（Realization）を JSON の項目から読む。表をページに足さない。
+def _msw_items():
+    import json
+    from pathlib import Path
+    p = Path(__file__).resolve().parent.parent / "knowledge/research/mind-state-words/mind-state-words.json"
+    ws = [w for w in json.loads(p.read_text(encoding="utf-8"))["words"] if w["lang"] == "ja" and w.get("kind") == "adapter"]
+    return {"ops": ["根拠にした原典の記述", "受け取られ方（推測）"],
+            "realizations": [re.sub(r"（[^（）]*）」$", "」", w["title"].removesuffix("の受け取られ方")) for w in ws]}
+
+
+JSON_ITEMS = {'id="msw-body"': _msw_items}
+
+
 def interface(md):
     name = one(md, "interface")
     rest = md.split(f"<!--UML:interface {name}-->", 1)[1]
+    src = next((f for k, f in JSON_ITEMS.items() if k in rest), None)
+    if src:
+        it = src()
+        return {"name": name, "ops": it["ops"], "realizations": it["realizations"], "tables": [], "from_json": True}
     t = tables(rest)
     # 印のすぐ後が HTML の表なら、それを読む（設計の文書のページは HTML の表で書いてある）
     hm = re.search(r"<table>(.*?)</table>", rest, re.S)
@@ -154,9 +172,17 @@ def _t(x, y, s, size=18, anchor="middle", fill=INK, weight=None, deco=None):
     return f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{anchor}" fill="{fill}"{w}{d}>{_html.escape(s)}</text>'
 
 
+def _w(s, size=18):
+    """名の見た目の幅の目安（全角は字の大きさ、半角はその半分強）"""
+    return sum(size + 2 if ord(ch) > 255 else size * 0.6 for ch in s)
+
+
 def draw_interface(a):
     """約束（«interface»）と、それを満たす見方（Realization）"""
     W, ix, iw = 1200, 380, 440
+    if len(a["realizations"]) > 4:  # 二列のとき、いちばん長い名の箱が収まる幅にする
+        W = max(W, 2 * (max(320, max(_w(r) for r in a["realizations"]) + 30) + 80))
+        ix = W // 2 - iw // 2
     top = 84 + 36 * len(a["ops"])
     b = [_box(ix, 20, iw, top - 20), _t(ix + iw / 2, 46, "«interface»", 15, fill=MUTE),
          _t(ix + iw / 2, 72, a["name"], 21, weight="bold"),
@@ -178,8 +204,8 @@ def draw_interface(a):
 
 def _draw_interface_tall(a, W, ix, iw, top, b):
     """見方が五つ以上のとき：中央の点線の幹に、左右二列の見方をつなぐ（線が箱を横切らない）"""
-    c, rw, rh, step = ix + iw / 2, 320, 56, 80
     rs = a["realizations"]
+    c, rw, rh, step = ix + iw / 2, max(320, max(_w(r) for r in rs) + 30), 56, 80
     rows = (len(rs) + 1) // 2
     y0 = top + 70
     last = y0 + (rows - 1) * step + rh / 2
@@ -192,7 +218,8 @@ def _draw_interface_tall(a, W, ix, iw, top, b):
               _box(x, y, rw, rh), _t(x + rw / 2, y + 35, r, 18)]
     b.append(f'<path d="M{c - 10},{top + 16} L{c},{top} L{c + 10},{top + 16} Z" fill="#ffffff" stroke="{MID}" stroke-width="1.5"/>')
     ry = y0 + (rows - 1) * step + rh
-    b.append(_t(W / 2, ry + 44, "点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章", 15, fill=MUTE))
+    note = "左右の箱は、JSON の一項目ずつのアダプタ（目次のページが畳んで並べる）" if a.get("from_json") else "左右の箱は、それぞれの見方の章"
+    b.append(_t(W / 2, ry + 44, "点線と白い三角：約束を満たす（Realization）。" + note, 15, fill=MUTE))
     return _svg(W, ry + 64, b)
 
 
@@ -289,10 +316,12 @@ def props(md):
     elif "<!--UML:interface " in md:
         a = interface(md)
         out = ["図の種類：UML のクラス図（«interface» と、それを満たす Realization）",
-               "ページの種類（ナレッジタイプ）：アダプタ（interface の印）",
+               ("ページの種類（ナレッジタイプ）：目次（項目の一つずつが、JSON に持つアダプタ）" if a.get("from_json")
+                else "ページの種類（ナレッジタイプ）：アダプタ（interface の印）"),
                f"約束（«interface»）の名：「{a['name']}」", "操作：" + _q(a["ops"]),
                "約束を満たすもの：" + _q(a["realizations"])]
-        src = "interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し"
+        src = ("interface の印と、JSON の項目（種類がアダプタのもの）" if a.get("from_json")
+               else "interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し")
     elif "<!--UML:tests " in md:
         t = tests(md)
         out = ["図の種類：UML のクラス図（約束に当てる、使う前の制約・使うときの条件・確かめる場合）",

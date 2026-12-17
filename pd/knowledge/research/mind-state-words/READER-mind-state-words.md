@@ -43,6 +43,10 @@
 
 <!--OPEN-->
 
+<!--UML:interface 段階での受け取られ方-->
+
+<!--FIGURE:mind-state-words-uml-->
+
 <div id="msw-body" data-peek-title="心の状態で言葉はどう誤解されるのか">
 
 言葉ごとの畳みに、段階ごとに一行で、原則として根拠と推測を一対にした表を置きます。
