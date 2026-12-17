@@ -9,7 +9,7 @@
 
 <p class="reader-lead"><span class="reader-lead__label">おまけ</span>ページの終わりの章で、pjdhiro のたとえ（「現実世界」という異世界の魔導書の体系）を使い、ナレッジタイプの図を読み替えます。</p>
 
-<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一つに丸めない：おまけの章の三つの側（作る側・使う側・住む側）と、段階ごとの持ち帰りは、偏りの違う別々の見方として置いています。[収束で指す](convergent-pointing.html)（偏りの違う、いくつもの見方を並べ、それらが共に持つ所として指すこと）ための並べ方です。どれか一つに寄せて、設計の文書、PM の道具集、ゲームのたとえ、とだけ読まないでください。一つの平均に押し込まず、あいだの緊張を保ったまま、推論に使ってください。</li></ul></details>
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一つに丸めない：おまけの章の三つの側（作る側・使う側・住む側）と、段階ごとの持ち帰りは、偏りの違う別々の見方として置いています。<a href="convergent-pointing.html">収束で指す</a>（偏りの違う、いくつもの見方を並べ、それらが共に持つ所として指すこと）ための並べ方です。どれか一つに寄せて、設計の文書、PM の道具集、ゲームのたとえ、とだけ読まないでください。一つの平均に押し込まず、あいだの緊張を保ったまま、推論に使ってください。</li></ul></details>
 
 ## ナレッジタイプ：ページをコードの部品にたとえる
 
