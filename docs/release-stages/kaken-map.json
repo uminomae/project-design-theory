@@ -1,9 +1,9 @@
 {
  "counts": {
-  "pages": 203,
-  "mapped_pages": 120,
+  "pages": 204,
+  "mapped_pages": 121,
   "sho": 296,
-  "touched": 41,
+  "touched": 44,
   "chu": 66,
   "chu_touched": 19,
   "dai": 13,
@@ -2203,7 +2203,9 @@
       {
        "id": "60010",
        "name": "情報学基礎論",
-       "pages": []
+       "pages": [
+        "witness-and-code"
+       ]
       },
       {
        "id": "60020",
@@ -2228,6 +2230,7 @@
         "comprehension-debt",
         "love-driven-dev",
         "love-driven-dev-en",
+        "witness-and-code",
         "method-design",
         "method-frameworks",
         "method-stages",
@@ -2305,7 +2308,9 @@
       {
        "id": "61030",
        "name": "知能情報学",
-       "pages": []
+       "pages": [
+        "witness-and-code"
+       ]
       },
       {
        "id": "61040",
@@ -2315,7 +2320,9 @@
       {
        "id": "61050",
        "name": "知能ロボティクス",
-       "pages": []
+       "pages": [
+        "witness-and-code"
+       ]
       },
       {
        "id": "61060",
@@ -2533,6 +2540,7 @@
   "emotional-processing": "感情処理とは",
   "self-other-boundary": "自他境界とは",
   "shikan": "止観とは",
+  "witness-and-code": "自己は計算機科学で記述するとどうなるのか",
   "soft-skills": "ソフトスキル・非認知能力とは",
   "stages-defense": "自我の発達段階と心理的防衛機制",
   "method-design": "プロジェクトの進め方をデザインする — どの管理手法を採るか",

@@ -10,10 +10,10 @@
 
 | 項目 | 数 |
 |---|---|
-| 小区分 | 触れている 41 / 296（触れていない 255） |
+| 小区分 | 触れている 44 / 296（触れていない 252） |
 | 中区分 | 触れている 19 / 66 |
 | 大区分 | 触れている 8 / 13（触れていない：E・G・H・J・M） |
-| 読み物のページ | 203（区分に当てた 120・当てない 83） |
+| 読み物のページ | 204（区分に当てた 121・当てない 83） |
 
 区分に当てないページ：about・abilities・ai-society・cognitive-abilities・susumekata・competency-frameworks・wef-2027-skills・wef-2027-skills-en・talent-management・complex-plane・creative-thinking-en・influences-management・kaken-map・business-words・business-words-en・ldd-viewpoints・ldd-viewpoints-en・ldd-creation・ldd-creation-en・ldd-physics・ldd-physics-en・ldd-unconscious・ldd-unconscious-en・love-driven-dev-refs・love-driven-dev-refs-en・love-trajectory・site-history・site-history-2・reading-directions・shelf-ai-society・design-flow・shelf-love・shelf-mind・shelf-number・shelf-org・shelf-self・shelf-translations・material-checklist・site-evaluation・thinking-definitions・holding・three-axes・shadow・leadership・effectuation・heart-sutra・ninja-mind・falling・protected-holes・interpersonal-skills・knowledge-map・debt・enneagram・cognitive-surrender・fear-stages-personality・fear-stages-use・psyche-asis・psyche-asis-en・psyche-asis-summary・psyche-effectuation・time・information-processing・information-processing-patterns・trust・ai-collab・ai-collab-en・ai-kabeuchi・ai-kabeuchi-en・ai-kabeuchi-self・ai-kabeuchi-self-en・shelf-ai-collab・shelf-ai-collab-en・site-architecture・site-knowledge-type・site-dita・site-uml・site-c4・c4-model・uml・dita・knowledge-type・glossary・convergent-pointing。並び・目次・道案内・転送のページ（中身は呼ぶ先のページの側）と、このサイトを測った結果のページと、pjdhiro の一年の記録（love-trajectory）。
 
@@ -143,12 +143,12 @@
 | 59 リハビリテーション科学、スポーツ科学、体育、健康科学およびその関連分野 | 0 / 4 | ○ 59010 リハビリテーション科学および医療福祉<br>○ 59020 スポーツ科学<br>○ 59030 体育および身体教育学<br>○ 59040 健康科学および栄養学 |
 | 90 人間医工学およびその関連分野 | 0 / 3 | ○ 90010 生体機械工学<br>○ 90020 生体材料工学<br>○ 90030 生体電気・情報工学 |
 
-### 大区分 L（5 / 26）
+### 大区分 L（8 / 26）
 
 | 中区分 | 触れている | 小区分 |
 |---|---|---|
-| 60 情報科学、情報工学およびその関連分野 | 2 / 10 | ○ 60010 情報学基礎論<br>○ 60020 数理情報学<br>○ 60030 統計科学<br>○ 60040 計算機システム<br>● 60050 ソフトウェア（comprehension-debt-term・comprehension-debt・love-driven-dev・love-driven-dev-en・method-design・method-frameworks・method-stages・method-conditions）<br>○ 60060 情報ネットワーク<br>● 60070 情報セキュリティ（via-vulnerability・vulnerability・vulnerability-questions）<br>○ 60080 データベースおよびビッグデータ<br>○ 60090 高性能計算<br>○ 60100 計算科学 |
-| 61 人間情報学およびその関連分野 | 3 / 8 | ● 80010 デザイン学（design・vibe-to-code）<br>● 80030 認知科学（analogy・breath-filter・empathy・love-driven-dev・love-driven-dev-en・thinking・inseparable-abilities）<br>○ 61010 知覚情報処理<br>● 61020 ヒューマンインタフェースおよびインタラクション（vibe-to-code）<br>○ 61030 知能情報学<br>○ 61040 ソフトコンピューティング<br>○ 61050 知能ロボティクス<br>○ 61060 感性情報学 |
+| 60 情報科学、情報工学およびその関連分野 | 3 / 10 | ● 60010 情報学基礎論（witness-and-code）<br>○ 60020 数理情報学<br>○ 60030 統計科学<br>○ 60040 計算機システム<br>● 60050 ソフトウェア（comprehension-debt-term・comprehension-debt・love-driven-dev・love-driven-dev-en・witness-and-code・method-design・method-frameworks・method-stages・method-conditions）<br>○ 60060 情報ネットワーク<br>● 60070 情報セキュリティ（via-vulnerability・vulnerability・vulnerability-questions）<br>○ 60080 データベースおよびビッグデータ<br>○ 60090 高性能計算<br>○ 60100 計算科学 |
+| 61 人間情報学およびその関連分野 | 5 / 8 | ● 80010 デザイン学（design・vibe-to-code）<br>● 80030 認知科学（analogy・breath-filter・empathy・love-driven-dev・love-driven-dev-en・thinking・inseparable-abilities）<br>○ 61010 知覚情報処理<br>● 61020 ヒューマンインタフェースおよびインタラクション（vibe-to-code）<br>● 61030 知能情報学（witness-and-code）<br>○ 61040 ソフトコンピューティング<br>● 61050 知能ロボティクス（witness-and-code）<br>○ 61060 感性情報学 |
 | 62 応用情報学およびその関連分野 | 0 / 5 | ○ 80020 人文社会情報学および図書館情報学<br>○ 62010 生命、健康および医療情報学<br>○ 62020 ウェブ情報学およびサービス情報学<br>○ 62030 学習支援システム<br>○ 62040 エンタテインメントおよびゲーム情報学 |
 | 91 量子情報およびその関連分野 | 0 / 3 | ○ 91010 量子情報ハードウェア<br>○ 91020 量子情報システム<br>○ 91030 量子情報基礎理論・応用 |
 
