@@ -2,7 +2,7 @@
 
 形のある所は形から読み、手の印は形から読めない意味だけに使う（§8.6 と同じ見方）。どのページも、印は一行で始まる。
 - アダプタ <!--UML:interface 約束の名-->：印のすぐ後の表を読む。2 列目からの見出し＝«interface» の操作、
-  1 列目の行＝約束を満たす見方（Realization）。見方ごとに「（見方）では…」で始まる章が、その実現の中身。
+  1 列目の行＝約束を満たす見方（Realization）。見方ごとに「（見方）では…」で始まる章か、見方の名だけの小見出し（###）が、その実現の中身。
 - テストコード <!--UML:tests 約束の名-->：何を確かめるページか。印のあとの最初の章の見出し＝使う前の制約（Constraint）、
   太字で始まる箇条（- **…**）＝使うときの条件、ページの表の 1 列目の行＝確かめる場合（テストの件）。
   確かめる場合は、アダプタのページのどれかの表の 1 列目と、同じ並びでなければならない（片方だけ増えたら止める）。
@@ -46,11 +46,14 @@ def interface(md):
     if not t:
         raise ValueError("interface の印のあとに表が無い")
     head, rows = t[0]
-    real = [r[0] for r in rows if r and r[0]]
+    # 見方の名は、行の末尾の括弧書き（「（のちの呼び名はパワー）」など）を除いて読む
+    real = [re.sub(r"（[^（）]*）$", "", r[0]).strip() for r in rows if r and r[0]]
+    # 中身の章は「## （見方）では…」か、見方の名だけの小見出し「### （見方）」（2026-12-17）
     heads = re.findall(r"^## (.+)$", md, re.M)
-    missing = [r for r in real if not any(h.startswith(r + "では") for h in heads)]
+    subs = [h.strip() for h in re.findall(r"^### (.+)$", md, re.M)]
+    missing = [r for r in real if not any(h.startswith(r + "では") for h in heads) and r not in subs]
     if missing:
-        raise ValueError(f"見方 {'・'.join(missing)} の章（「（見方）では…」）が無い")
+        raise ValueError(f"見方 {'・'.join(missing)} の章（「## （見方）では…」か「### （見方）」）が無い")
     return {"name": name, "ops": head[1:], "realizations": real, "tables": [[r[0] for r in b if r] for _, b in tables(md)]}
 
 
@@ -119,6 +122,8 @@ def draw_interface(a):
          f'<line x1="{ix}" y1="86" x2="{ix + iw}" y2="86" stroke="{MID}" stroke-width="2"/>']
     b += [_t(ix + 18, 116 + 36 * i, o + "()", 18, "start") for i, o in enumerate(a["ops"])]
     n, rw = len(a["realizations"]), 250
+    if n > 4:
+        return _draw_interface_tall(a, W, ix, iw, top, b)
     gap, ry = (W - n * rw) / (n + 1), top + 130
     for i, r in enumerate(a["realizations"]):
         x = gap + i * (rw + gap)
@@ -128,6 +133,26 @@ def draw_interface(a):
     b.append(f'<path d="M{c - 10},{top + 16} L{c},{top} L{c + 10},{top + 16} Z" fill="#ffffff" stroke="{MID}" stroke-width="1.5"/>')
     b.append(_t(W / 2, ry + 100, "点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれ「（見方）では…」の章", 15, fill=MUTE))
     return _svg(W, ry + 120, b)
+
+
+def _draw_interface_tall(a, W, ix, iw, top, b):
+    """見方が五つ以上のとき：中央の点線の幹に、左右二列の見方をつなぐ（線が箱を横切らない）"""
+    c, rw, rh, step = ix + iw / 2, 320, 56, 80
+    rs = a["realizations"]
+    rows = (len(rs) + 1) // 2
+    y0 = top + 70
+    last = y0 + (rows - 1) * step + rh / 2
+    b.append(f'<path d="M{c},{top + 16} L{c},{last}" fill="none" stroke="{MID}" stroke-width="1.5" stroke-dasharray="7 5"/>')
+    for i, r in enumerate(rs):
+        y = y0 + (i // 2) * step
+        x = c - 60 - rw if i % 2 == 0 else c + 60
+        ex = x + rw if i % 2 == 0 else x
+        b += [f'<path d="M{ex},{y + rh / 2} L{c},{y + rh / 2}" fill="none" stroke="{MID}" stroke-width="1.5" stroke-dasharray="7 5"/>',
+              _box(x, y, rw, rh), _t(x + rw / 2, y + 35, r, 18)]
+    b.append(f'<path d="M{c - 10},{top + 16} L{c},{top} L{c + 10},{top + 16} Z" fill="#ffffff" stroke="{MID}" stroke-width="1.5"/>')
+    ry = y0 + (rows - 1) * step + rh
+    b.append(_t(W / 2, ry + 44, "点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章", 15, fill=MUTE))
+    return _svg(W, ry + 64, b)
 
 
 def draw_tests(t):
