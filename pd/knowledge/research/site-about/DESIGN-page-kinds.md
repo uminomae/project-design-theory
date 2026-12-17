@@ -333,6 +333,16 @@ container は、システムが働くために、どこかで動いているか�
 | 元の論の書誌とリンクを持つ | 外部ライブラリの決まり | 仮 |
 | 一般の語の誤解を解く・足す・補うアダプタは、man の形式（一行目・定義・前提・例・使い所・注意・関連）で書き、見た目もライブラリの説明書のようにしていく | pjdhiro のアイディア（2026-12-16） | アイディア（決まりにはまだしない。全部のページに当てるのは手間が大きいので、当てるなら先を選ぶ） |
 
+### アダプタとテストコードの境界（pjdhiro・2026-12-17・決めた）
+
+- 境界線は「読み終えたとき、読み手の手に何が残るか」。外のものをこのサイトの切り口で使える解釈や見取り図が残ればアダプタ、判定・重なりと違い・足りない所・取り違えが残ればテストコード。誤解を解いた先に使える定義が残ればアダプタ、気をつける所の一覧で終わればテストコード。両方あれば量で決める。
+- ビジネスの言葉（business-words・英語版も）は、アダプタにそろえる。行の形（定義・よくある誤解・解釈・効く条件）がミンツバーグの学派と同じで、解釈が手に残る。
+- アダプタのページの中のテストコードに当たる所：
+  - 章として固まっているものは、独立のページ（サブモジュール）に分け、元のページからリンクする。今は恐れと段階と人格の「これは診断ではなく」「使うときの手がかり」「仮説を確かめる研究」が当たる。
+  - 表の行の中で解釈とまじっているもの（ミンツバーグの学派・ビジネスの言葉）は、ページに残し、その行や節にテストの印を付ける。
+  - man の「前提」と「注意」は、説明書の形の一部として、そのままにする。
+- まだしていないこと：恐れと段階と人格の分離（新しいページを初めて読者に出すかは pjdhiro が判定する）。行や節に付けるテストの印の形。
+
 ### テストコード
 
 | 決まり | 出どころ | 状態 |
@@ -428,8 +438,8 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 | 手順書（実装） | 2 | method-stages・method-design |
 | 標準ライブラリ | 21 | analogy・angle-rotation・complex-plane・einstein-rosen-bridge・emerging-abilities・emotion-history・euler-formula・executive-functions・fundamental-theorem-of-algebra・inseparable-abilities・intelligence-structure・interpersonal-abilities・love-history・orthogonal-axis-tools・rotation-multiplication・society-stages・subtraction-kinds・thinking-dispositions・unsupported-ability-models・life-drivers・ldd-unconscious |
 | 自作ライブラリ | 18 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・via-vulnerability・no-road-ahead・information-processing-patterns・ldd-creation・ldd-physics・ldd-viewpoints・looking-closer |
-| テストコード | 8 | method-conditions・management-drivers・business-words・mind-state-words・nonaka-complement・nonaka-complement-hs・method-frameworks・vibe-to-code |
-| アダプタ | 6 | mintzberg-schools・fear-stages-personality・stages-defense・self-stage-circle・emotion-sphere・man |
+| テストコード | 7 | method-conditions・management-drivers・mind-state-words・nonaka-complement・nonaka-complement-hs・method-frameworks・vibe-to-code |
+| アダプタ | 7 | mintzberg-schools・business-words（2026-12-17 にテストコードから移した）・fear-stages-personality・stages-defense・self-stage-circle・emotion-sphere・man |
 | 目次（ファサード・map） | 7 | susumekata・knowledge-map・interpersonal-skills・abilities・design-flow・cognitive-abilities・situation-analysis |
 | 記録（ログ） | 5 | breath-filter・to-james・love-trajectory・influences-management・influences-psychology |
 
