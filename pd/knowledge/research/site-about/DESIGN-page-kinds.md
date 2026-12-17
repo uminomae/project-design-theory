@@ -163,7 +163,7 @@ container は、システムが働くために、どこかで動いているか�
 
 決めた（pjdhiro・2026-12-17・二度目の判断）：
 - 層 2 の値から `readme` と `app` を外し、層 2 は働きだけにする。サイトの説明と道具は、層 1 の説明（`readme`）と道具（`bin`）で表す。§4 の表の README とアプリの行、§5 の問い 1・2 は層 1 へ移す。
-- 設計の文書の 13 枚の層 2：目次は site-architecture。アダプタは site-knowledge-type・site-c4・site-uml・site-dita・talent-management。テストコードは site-evaluation・material-checklist・competency-frameworks・kaken-map・wef-2027-skills（英語版も）・business-design-syllabus。
+- 設計の文書の 13 枚の層 2：目次は site-architecture。アダプタは site-c4・site-uml・site-dita。テストコードは site-evaluation・material-checklist・competency-frameworks・kaken-map・wef-2027-skills（英語版も）・business-design-syllabus・site-knowledge-type・talent-management（この二枚は 2026-12-17 にアダプタから移した。外の論を引く目的で見直した）。
 
 決めた（pjdhiro・2026-12-17・三度目の判断）：
 - 層 2 は、層 1 と独立には決めない。層 1 を先に決め、層 2 は、その置き場の中での働きとして決める。層 2 の値の名は置き場をまたいで共通にし、意味は「層 1 × 層 2」の組で読む。組ごとの意味は、置き場の 5W1H の側に書く。出てこない組は、埋めずに空きのまま置く。
@@ -177,8 +177,8 @@ container は、システムが働くために、どこかで動いているか�
 | 説明 × 目次 | サイト全体の道案内。初めて来た人が、どこから読むかを選ぶ | about |
 | 説明 × テストコード | 読む前に当てる、取り違えの注意 | reading-directions |
 | 設計の文書 × 目次 | 設計の見方の入口。図を並べ、詳しいページへ案内する | site-architecture |
-| 設計の文書 × アダプタ | 外の設計の標準や枠組み（C4・UML・DITA・人材の枠組み）を、このサイトに当てはめて読めるようにする | site-c4・site-uml・site-dita・site-knowledge-type・talent-management |
-| 設計の文書 × テストコード | 外の物差しでサイトを点検する。当たる所・足りない所を並べる | site-evaluation・kaken-map・competency-frameworks・wef-2027-skills・business-design-syllabus・material-checklist |
+| 設計の文書 × アダプタ | 外の設計の標準や枠組み（C4・UML・DITA）を、このサイトに当てはめて読めるようにする | site-c4・site-uml・site-dita |
+| 設計の文書 × テストコード | 外の物差しでサイトを点検する。当たる所・足りない所を並べる | site-evaluation・kaken-map・competency-frameworks・wef-2027-skills・business-design-syllabus・material-checklist・site-knowledge-type・talent-management |
 | 本体 × 目次 | 論のまとまりの入口。下のページを並べて案内する | abilities・design-flow |
 | 本体 × やり方 | 手順を書く | method-stages |
 | 本体 × 標準ライブラリ | 一般の語の意味。このサイトの読みを、いくつもある実装の一つとして置く | empathy |
@@ -403,6 +403,8 @@ container は、システムが働くために、どこかで動いているか�
 - 一枚に目的が混ざるときは、多い方でページの種類を決め、ほかの目的の所は章にする（Claude の案）。
 - 三つに収まらないものが出たら、ここに足す。今の候補は、主張の限界や外れた例を見せるために引くもの。テストコード（差分テスト・例外）の役目と重なるので、四つ目には立てていない（Claude・2026-12-17）。
 
+見直した結果（pjdhiro・2026-12-17・決めた）：アダプタの印の 13 枚を、引いた目的で見直した。翻訳に当たる 10 枚（mintzberg-schools・business-words・fear-stages-personality・intrinsic-motivation・stages-defense・emotion-sphere・man・site-c4・site-uml・site-dita）はアダプタのまま。翻訳には二つの向きがある：外の論をこのサイトの切り口へ移す（前の七枚）と、このサイトを外の枠の言葉で描く（site の三枚）。三枚は移した：self-stage-circle は自作の語（能動・受動・Falling）の概念の説明なので自作ライブラリ。site-knowledge-type は外の論を引かず、自作の概念を当てた数と当てはまるかが手に残るのでテストコード。talent-management は O*NET の四つの働きでこのサイトを測り、判定が手に残るのでテストコード。約束の表を持つのは mintzberg-schools・business-words・fear-stages-personality の三枚で、ほかの七枚は下の 2・3 が無い。
+
 ### 翻訳のアダプタに置くもの（案・Claude・2026-12-17）
 
 ページ（または一つの章）に置く。上の決まりの表（名指し・元の論を書き直さない・書誌）と §8.7 の印を、並びにしたもの。
@@ -525,9 +527,9 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 |---|---|---|
 | 手順書（実装） | 2 | method-stages・method-design |
 | 標準ライブラリ | 21 | analogy・angle-rotation・complex-plane・einstein-rosen-bridge・emerging-abilities・emotion-history・euler-formula・executive-functions・fundamental-theorem-of-algebra・inseparable-abilities・intelligence-structure・interpersonal-abilities・love-history・orthogonal-axis-tools・rotation-multiplication・society-stages・subtraction-kinds・thinking-dispositions・unsupported-ability-models・life-drivers・ldd-unconscious |
-| 自作ライブラリ | 18 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・via-vulnerability・no-road-ahead・information-processing-patterns・ldd-creation・ldd-physics・ldd-viewpoints・looking-closer |
+| 自作ライブラリ | 19 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・via-vulnerability・no-road-ahead・information-processing-patterns・ldd-creation・ldd-physics・ldd-viewpoints・looking-closer・self-stage-circle（2026-12-17 にアダプタから移した） |
 | テストコード | 8 | method-conditions・management-drivers・mind-state-words・nonaka-complement・nonaka-complement-hs・method-frameworks・vibe-to-code・fear-stages-use（2026-12-17 に fear-stages-personality の第三部を分けた） |
-| アダプタ | 7 | mintzberg-schools・business-words（2026-12-17 にテストコードから移した）・fear-stages-personality・stages-defense・self-stage-circle・emotion-sphere・man |
+| アダプタ | 6 | mintzberg-schools・business-words（2026-12-17 にテストコードから移した）・fear-stages-personality・stages-defense・emotion-sphere・man |
 | 目次（ファサード・map） | 7 | susumekata・knowledge-map・interpersonal-skills・abilities・design-flow・cognitive-abilities・situation-analysis |
 | 記録（ログ） | 5 | breath-filter・to-james・love-trajectory・influences-management・influences-psychology |
 
