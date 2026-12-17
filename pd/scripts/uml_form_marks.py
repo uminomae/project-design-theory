@@ -156,6 +156,15 @@ def tests(md):
                 return x if len(x) <= 30 else x[:29] + "…"
             return {"name": name, "constraint": said, "conditions": [], "cases": [short(x) for x in items],
                     "from_json": False, "from_list": True}
+        if cases and not tables(body):
+            # 差分テストの章の形（2026-12-18）：表が無く、印のあとの章ごとに ### が並ぶ。章の名で組に分け、重なる所と違う所を両方描く
+            groups = []
+            for chap in re.split(r"^## ", "## " + body.lstrip("\n") if not body.lstrip("\n").startswith("## ") else body.lstrip("\n"), flags=re.M):
+                hs = [h.strip() for h in re.findall(r"^### (.+)$", chap, re.M)]
+                if hs:
+                    groups.append((chap.split("\n", 1)[0].strip(), hs))
+            return {"name": name, "constraint": said, "conditions": [], "cases": cases, "groups": groups,
+                    "from_json": False, "from_groups": True}
         firsts = [[r[0] for r in b if r] for _, b in tables(body)]
         conds = [c for c in firsts[0] if all(c in f for f in firsts)] if firsts else []
         if not cases or not conds:
@@ -297,12 +306,25 @@ def draw_tests(t):
         b += [_t(36, 172 + 30 * i, "・" + c.rstrip("。"), 15, "start") for i, c in enumerate(t["conditions"])]
     b += [f'<path d="M580,55 L640,45" fill="none" stroke="{MID}" stroke-width="1.5" stroke-dasharray="4 4"/>',
           _box(640, 20, 540, 50), _t(910, 52, "«interface» " + t["name"], 18, weight="bold")]
-    for i, c in enumerate(t["cases"]):
-        x, y = 640 + (i % cols) * (cw + 10), 90 + (i // cols) * 44
-        b += [_box(x, y, cw, 36, fill="#f8fafc", sw=1.3), _t(x + cw / 2, y + 24, c, 15)]
-    H = 90 + ((len(t["cases"]) + cols - 1) // cols) * 44 + 50
+    if t.get("groups"):
+        # 差分テスト：章ごとの組。組の名を小さく置き、その下に ### を並べる
+        y = 90
+        for g, hs in t["groups"]:
+            b.append(_t(650, y + 18, g + f"（{len(hs)}）", 14, "start", fill=MUTE, weight="bold"))
+            y += 28
+            for c in hs:
+                b += [_box(640, y, 540, 36, fill="#f8fafc", sw=1.3), _t(910, y + 24, c, 15)]
+                y += 44
+            y += 6
+        H = y + 44
+    else:
+        for i, c in enumerate(t["cases"]):
+            x, y = 640 + (i % cols) * (cw + 10), 90 + (i // cols) * 44
+            b += [_box(x, y, cw, 36, fill="#f8fafc", sw=1.3), _t(x + cw / 2, y + 24, c, 15)]
+        H = 90 + ((len(t["cases"]) + cols - 1) // cols) * 44 + 50
     note = "手法の一覧（正本の JSON）から" if t.get("from_json") else ("ページの ### の章から" if t.get("from_heads") else "ページの箇条の後の表から" if t.get("from_items")
-                                                                 else "ページの番号の箇条から（長いものは切った）" if t.get("from_list") else "ページの表から")
+                                                                 else "ページの番号の箇条から（長いものは切った）" if t.get("from_list")
+                                                                 else "ページの章ごとの ### から" if t.get("from_groups") else "ページの表から")
     b.append(_t(910, H - 20, f"確かめる場合 {len(t['cases'])}：{note}", 14, fill=MUTE))
     return _svg(W, max(H, 190 + 30 * len(t["conditions"])), b)
 
@@ -396,6 +418,7 @@ def props(md):
                f"使うときの条件：{len(t['conditions'])} 件", "確かめる場合：" + _q(t["cases"])]
         src = ("tests の印の一文（制約）・印のあとの表の 2 列目からの見出し（条件）・表の 1 列目（場合）" if t.get("from_table")
                else "tests の印の一文（制約）・印のあとの番号付きの箇条（場合）" if t.get("from_list")
+               else "tests の印の一文（制約）・印のあとの章ごとの ### の見出し（場合。章の名で組に分ける）" if t.get("from_groups")
                else "tests の印のあとの「気をつけること」の箇条（制約）・ほかの太字の箇条（条件）・そのあとの表の 1 列目（場合）"
                if t.get("from_items") else "tests の印のあとの最初の章の見出し・太字で始まる箇条・表の 1 列目")
     elif "<!--UML:instances " in md:
