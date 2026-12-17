@@ -242,6 +242,12 @@ What is taken up are the places where the following four hold together. The meas
 
 Whether something surprised Claude was decided by its difference from Claude's first expectation. Claude's expectation is a reading close to the average of what it learned, so what surprised Claude may also be unexpected for many readers.
 
+## How this way of working may be received at different stages
+
+<!--OPEN-->
+
+🚧 Under construction.
+
 ## When an AI uses this page
 
 <!--OPEN-->

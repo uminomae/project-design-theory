@@ -71,6 +71,12 @@ pjdhiro's judgments are written into test cases as the expected output, and what
 
 Of the repeated errors, those a machine can detect are moved into automatic checks.
 
+## How this way of working may be received at different stages
+
+<!--OPEN-->
+
+🚧 Under construction.
+
 ## When an AI uses this page
 
 <!--OPEN-->

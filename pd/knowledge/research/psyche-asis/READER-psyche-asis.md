@@ -43,7 +43,7 @@ SWOT や PESTEL のような、プロジェクトの現状分析のフレーム�
 </details>
 
 <div class="reader-lead" id="pa-aim"><span class="reader-lead__label">広がり</span>
-<p><strong>ほかの分野では：</strong>人と関わる場面の現状分析に使うやり方です。プロジェクトマネジメントでいう人間関係のスキル（PMBOK ガイド第 7 版の 2.2.4.4）に当たり（<a href="interpersonal-skills.html">人間関係のスキル</a>）、<!--出どころ:decisions 2026-12-12-->デザイン思考でいう共感の、pjdhiro のやり方でもあります（<a href="empathy.html">共感とは</a>）。<!--出どころ:decisions 2026-12-12-->起業家の意思決定の論、エフェクチュエーションとは、それを実際にやるときに足りなくなる、心を観る知識としてつながります（<a href="psyche-effectuation.html">エフェクチュエーションを実際にやるときの、細かな知識</a>）。<!--出どころ:decisions 2026-12-14--></p>
+<p><strong>ほかの分野では：</strong>人と関わる場面の現状分析に使うやり方です。プロジェクトマネジメントでいう人間関係のスキル（PMBOK ガイド第 7 版の 2.2.4.4）に当たり（<a href="interpersonal-skills.html">人間関係のスキル</a>）、<!--出どころ:decisions 2026-12-12-->デザイン思考でいう共感の、pjdhiro のやり方でもあります（<a href="empathy.html">共感とは</a>）。<!--出どころ:decisions 2026-12-12-->起業家の意思決定の論、エフェクチュエーションとは、それを実際にやるときに足りなくなる、心を観る知識としてつながります（<a href="psyche-effectuation.html">エフェクチュエーションを実際にやるときの、細かな知識</a>）。<!--出どころ:decisions 2026-12-14-->成人の発達の研究では、キーガンが、親になること・パートナーであること・働くこと・多様になる社会で生きることを、ほとんどの大人が同時に取っている科目にたとえ、大人の生活の隠れたカリキュラムと呼びました。人と関わる場面は、そのどの科目にも出てきます（<a href="comprehension-debt.html#cd-kegan">理解負債の読み物の「キーガンが見た、大人の暮らしの課題」</a>）。<!--出どころ:付箋 i2026121709071619z--></p>
 <p><strong>このサイトの論では：</strong>pjdhiro は、この手法を Love駆動のコミュニケーションと見ています。自己刷新という開発でもあり、他者との組織開発でもあり、創造の縁の段階でもある、と見ています（<a href="love-driven-dev.html">Love駆動開発</a>・<a href="../cs/">創造とは</a>）。<!--出どころ:付箋 i20261212040447hpy-->頭で扱う記号や情報も、信頼という感情に乗って流れているのかもしれません（<a href="knowledge-trust.html">知への信頼とは</a>）。<!--出どころ:decisions 2026-12-11--></p>
 </div>
 
@@ -641,6 +641,13 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 <strong>pjdhiro の実績：</strong>私の実績では、このページの実践が、実際に意思決定に役立つまでに 5 年ほどの期間が必要でした。<!--出どころ:付箋 i20261212031927i3v-->
 
 - 段階によって、言葉の受け止め方が違います。だから、イメージやたとえで言うしかないようです<!--出どころ:decisions 2026-12-11-->
+
+### 段階によって、このやり方はどう受け取られるか
+
+<a id="pa-stages"></a>このやり方そのものも、読む人の発達の段階によって、違うものとして受け取られうるのかもしれません。次の表は、段階ごとの原典の記述を根拠に、「心の現状分析」という名の受け取られ方を推測したものです。
+
+<!--確かめ待ち：推測の列は Claude の下書き。pjdhiro が確かめたら、mind-state-words.json の psyche-asis の summary: false と、注の「下書き」の一文を外す（2026-12-17）-->
+<!--WORD-TABLE:psyche-asis-->
 
 <aside id="pa-listen-5" class="reader-listening glow-card" aria-labelledby="pa-listen-5-title">
   <h3 id="pa-listen-5-title" class="reader-listening__title">あわせて聴きたい</h3>

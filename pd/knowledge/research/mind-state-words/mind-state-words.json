@@ -5041,6 +5041,105 @@
           "ca-seeds"
         ]
       }
+    },
+    {
+      "id": "psyche-asis-self-protective",
+      "word": "psyche-asis",
+      "stage": "self-protective",
+      "text": "「心の現状分析」は、相手の望みを知って思うように動かすための手立てとして受け取られるのかもしれない。自分の心を分けて見ることは、つけこまれる弱みを人に知られる入口に見え、避けられるのかもしれない",
+      "basis": {
+        "items": [
+          "sp-oth-1",
+          "sp-oth-2",
+          "sp-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "psyche-asis-conformist",
+      "word": "psyche-asis",
+      "stage": "conformist",
+      "text": "「心の現状分析」は、相手がいまどう感じているかを気にかけ、その場の期待に応えるための気配りとして受け取られるのかもしれない。自分の否定的な気持ちを分けて見ることは、出してはいけないものを掘り起こすように感じられるのかもしれない",
+      "basis": {
+        "items": [
+          "conf-oth-3",
+          "conf-oth-4",
+          "conf-emo-1"
+        ]
+      }
+    },
+    {
+      "id": "psyche-asis-expert",
+      "word": "psyche-asis",
+      "stage": "expert",
+      "text": "「心の現状分析」は、心を正しく分けるための知識や型として受け取られ、相手を自分の物差しで測る道具になるのかもしれない。分けた結果は、気持ちとしてより、理屈の正しさとして扱われやすいのかもしれない",
+      "basis": {
+        "items": [
+          "exp-emo-3",
+          "ex-oth-3"
+        ]
+      }
+    },
+    {
+      "id": "psyche-asis-achiever",
+      "word": "psyche-asis",
+      "stage": "achiever",
+      "text": "「心の現状分析」は、自分や相手の気持ちと動機を知り、目標に生かすための手がかりとして受け取られるのかもしれない。合わない気持ちも打ち消さずに探る対象になり、分析は成果につなげるものとして見られるのかもしれない",
+      "basis": {
+        "items": [
+          "ach-emo-1",
+          "ach-oth-2"
+        ]
+      }
+    },
+    {
+      "id": "psyche-asis-pluralist",
+      "word": "psyche-asis",
+      "stage": "pluralist",
+      "text": "「心の現状分析」は、自分の見方も解釈の一つと知ったうえで、内省を通して相手の感じに寄り添い、違う考えを受け容れるための営みとして受け取られるのかもしれない。分けて見た結果は、相手に押しつけないものとして扱われるのかもしれない",
+      "basis": {
+        "items": [
+          "pl-oth-4",
+          "pl-oth-5"
+        ]
+      }
+    },
+    {
+      "id": "psyche-asis-strategist",
+      "word": "psyche-asis",
+      "stage": "strategist",
+      "text": "「心の現状分析」は、強い気持ちを、自分と相手の中で起きていることの手がかりとして読む営みとして受け取られるのかもしれない。誰かのせいにせず、自分も相手も加害者にも被害者にもなりうると見るための道具になるのかもしれない",
+      "basis": {
+        "items": [
+          "str-emo-2",
+          "st-oth-2",
+          "st-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "psyche-asis-construct-aware",
+      "word": "psyche-asis",
+      "stage": "construct-aware",
+      "text": "「心の現状分析」は、すぐに裁く癖に気づき、自分を受け容れ、人を包むための営みとして受け取られるのかもしれない。相手の経験を、分けて全部分かるとは思わないまま、通じ合おうとする仕方として見られるのかもしれない",
+      "basis": {
+        "items": [
+          "ca-oth-1",
+          "ca-oth-4"
+        ]
+      }
+    },
+    {
+      "id": "psyche-asis-unitive",
+      "word": "psyche-asis",
+      "stage": "unitive",
+      "text": "「心の現状分析」は、分ける線も人が引いたものと知りながら、自分と相手のいまをそのまま見届ける営みとして受け取られるのかもしれない。相手に今と違う人であることを求めない見方になるのかもしれない",
+      "basis": {
+        "items": [
+          "uni-emo-2",
+          "un-oth-1"
+        ]
+      }
     }
   ],
   "tables": {
@@ -7078,6 +7177,59 @@
           "stage": "construct-aware",
           "reading": "leadership-construct-aware",
           "label": "構成への気づき（Construct-aware／Ego-aware）"
+        }
+      ]
+    },
+    {
+      "id": "psyche-asis",
+      "page": "psyche-asis",
+      "lang": "ja",
+      "term": "心の現状分析",
+      "yomi": "こころのげんじょうぶんせき",
+      "title": "「心の現状分析」の受け取られ方",
+      "summary": false,
+      "heads": {
+        "basis": "根拠にした原典の記述",
+        "reading": "心の現状分析の受け取られ方（推測）"
+      },
+      "notes": [
+        "同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」）。クック＝グロイターも、ほとんどどんな概念との関わり方も発達の道のりに沿って違って見え、ある概念が何を意味するかは、それを使う人とその概念との関わり方による、と書いています（2013 年、pp.10–11）。この表は、その仮説を、このページのやり方の名「心の現状分析」に当てたものです。",
+        "根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、自分の感情の扱いと、他人の見方に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠をこのやり方に当てた Claude の推測です。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。",
+        "この表の推測の列は下書きで、pjdhiro はまだ確かめていません。",
+        "段階の上下は、優劣ではありません（「<a href=\"developmental-stages.html#段階は上下の優劣ではない\" data-peek-remote>発達段階とは</a>」）。表は、人を判定するためのものでもありません。"
+      ],
+      "rows": [
+        {
+          "stage": "self-protective",
+          "reading": "psyche-asis-self-protective"
+        },
+        {
+          "stage": "conformist",
+          "reading": "psyche-asis-conformist"
+        },
+        {
+          "stage": "expert",
+          "reading": "psyche-asis-expert"
+        },
+        {
+          "stage": "achiever",
+          "reading": "psyche-asis-achiever"
+        },
+        {
+          "stage": "pluralist",
+          "reading": "psyche-asis-pluralist"
+        },
+        {
+          "stage": "strategist",
+          "reading": "psyche-asis-strategist"
+        },
+        {
+          "stage": "construct-aware",
+          "reading": "psyche-asis-construct-aware"
+        },
+        {
+          "stage": "unitive",
+          "reading": "psyche-asis-unitive"
         }
       ]
     }
