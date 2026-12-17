@@ -7,7 +7,7 @@
 <p class="reader-lead"><span class="reader-lead__label">読み方</span>どの見方も、ソフトウェアの設計の描き方を借りて、このサイトを別のシステムとして読みます。このページは、四つの見方と、まとめの章の三つの側を並べて、このサイトを<a href="convergent-pointing.html">収束で指す</a>（偏りの違う、いくつもの見方を並べ、それらが共に持つ所として指すこと）ページです。どの見方で読んでも、このサイトの一面です。図の題の横の i を押すと、図の読み方と数えた範囲が開きます。</p>
 
 
-<p class="reader-lead"><span class="reader-lead__label">おまけ</span>おまけの章で、pjdhiro のたとえ（「現実世界」という異世界の、冒険者のジョブ「プロジェクトデザイナー」の魔導書）を使い、四つの見方の図を読み替えます。</p>
+<p class="reader-lead"><span class="reader-lead__label">おまけ</span>おまけの章で、pjdhiro のたとえ（「現実世界」という異世界の、冒険者のジョブ「プロジェクトデザイナー」の魔導書）を使い、四つの見方の図を読み替えます。もう一つのおまけの章で、pjdhiro の言葉「ゲームワールドモデル」（この世界の設定資料）を使い、ナレッジタイプの図を読み替えます。</p>
 
 <p class="reader-lead"><span class="reader-lead__label">まとめ</span>最後の章で、四つの見方とたとえを並べると分かることを、まとめます。</p>
 
@@ -222,9 +222,48 @@ pjdhiro のたとえで言うと、この repo は、pjdhiro が生まれた『�
 </div>
 <!-- grimoire-dict-dita:end -->
 
+## おまけ：ゲームワールドモデルで読む
+
+pjdhiro は、この repo を、ゲームワールドモデルとも読みます。この名前は pjdhiro の言葉で、説明と下の辞書は Claude の読みです。前の世界の記憶なしに生まれた人が、この世界の仕組みを手探りで知っていくための、世界の設定資料として読みます。サイトの題材（心や感情の信号処理）が、その世界の物理法則やステータスの仕様に当たります。
+
+<details id="sa-i-gw" data-peek hidden><summary>ゲームワールドモデルの図の読み方</summary>
+
+上のナレッジタイプの図の箱の名前を、下の表で置き換えただけの図です。形・数・説明の文は、元の図と同じです。[ ] の右は、置き換える前のページの種類です。表に無い本体・外・種類の外は、元の名前のままです。
+
+</details>
+
+<p><b>ゲームワールドモデルの図</b> <a class="info-i" href="#sa-i-gw" aria-label="ゲームワールドモデルの図の読み方について"></a></p>
+
+<!-- grimoire-figure-world:start -->
+<div><figure data-zoom data-zoom-title="ゲームワールドモデルの図"><svg viewBox="0 0 960 665" role="img" aria-label="ナレッジタイプの図の箱の名前を、ゲームワールドモデルでの名前に置き換えた図。説明は世界の案内・設計の文書は設定資料の編集方針・道具はステータス画面・目次は世界地図・やり方は攻略法・ライブラリは世界の仕様・標準は広く知られた仕様・自作は書き手が見つけた仕様・外部はほかの調べ手の仕様書・アダプタは仕様の読み替え表・テストコードは読み違いの確かめ・記録はプレイの記録" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;color:inherit;font-family:inherit"><defs><marker id="ahKW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs><text x="30" y="34" text-anchor="start" font-size="12" fill="currentColor" font-weight="700">層 1　置き場：サイトのどの部分か</text><rect x="30" y="44" width="172" height="48" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="116.0" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">世界の案内　2</text><text x="116.0" y="80" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[readme]　説明</text><rect x="212" y="44" width="172" height="48" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="298.0" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">設定資料の編集方針　12</text><text x="298.0" y="80" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[docs]　設計の文書</text><rect x="394" y="44" width="172" height="48" rx="6" style="fill:var(--gold)" fill-opacity=".14" stroke="currentColor" stroke-width="2.2"/><text x="480.0" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">本体　167</text><text x="480.0" y="80" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[src]　src/</text><rect x="576" y="44" width="172" height="48" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="662.0" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">ステータス画面　1</text><text x="662.0" y="80" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[bin]　道具</text><rect x="758" y="44" width="172" height="48" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4" stroke-dasharray="6 4"/><text x="844.0" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">外　30</text><text x="844.0" y="80" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[outside]　転送</text><text x="30" y="130" text-anchor="start" font-size="12" fill="currentColor" font-weight="700">層 2　働き：その置き場の中で、何をするか（数は、どの置き場のページも入れた計）</text><rect x="355" y="142" width="250" height="66" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="480.0" y="162" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">世界地図　20</text><text x="480.0" y="178" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[map]　目次</text><text x="480.0" y="194" text-anchor="middle" font-size="11" fill="currentColor">中の部品をまとめて見せる窓口</text><rect x="355" y="248" width="250" height="66" rx="6" style="fill:var(--gold)" fill-opacity=".14" stroke="currentColor" stroke-width="2.2"/><text x="480.0" y="268" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">攻略法　9</text><text x="480.0" y="284" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[proc]　やり方</text><text x="480.0" y="300" text-anchor="middle" font-size="11" fill="currentColor">手順が書いてある</text><path d="M480,208 L480,246" fill="none" stroke="currentColor" stroke-width="1.2" marker-end="url(#ahKW)"/><text x="520" y="232" text-anchor="middle" font-size="10" fill="currentColor">案内する</text><path d="M480,314 L480,346" fill="none" stroke="currentColor" stroke-width="1.2" marker-end="url(#ahKW)"/><text x="505" y="334" text-anchor="middle" font-size="10" fill="currentColor">呼ぶ</text><rect x="30" y="350" width="900" height="150" rx="10" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3"/><text x="50" y="370" text-anchor="start" font-size="12" fill="currentColor" font-weight="700">世界の仕様　132（語の意味を書く。手順は書かない）</text><rect x="50" y="385" width="200" height="100" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="150.0" y="405" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">広く知られた仕様　65</text><text x="150.0" y="421" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[std-lib]　標準</text><text x="150.0" y="437" text-anchor="middle" font-size="11" fill="currentColor">一般の語の意味</text><rect x="270" y="385" width="200" height="100" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="370.0" y="405" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">書き手が見つけた仕様　25</text><text x="370.0" y="421" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[own-lib]　自作</text><text x="370.0" y="437" text-anchor="middle" font-size="11" fill="currentColor">このサイトが立てた語・</text><text x="370.0" y="453" text-anchor="middle" font-size="11" fill="currentColor">見立て・仮説</text><rect x="490" y="385" width="200" height="100" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="590.0" y="405" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">ほかの調べ手の仕様書　30</text><text x="590.0" y="421" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[ext-lib]　外部</text><text x="590.0" y="437" text-anchor="middle" font-size="11" fill="currentColor">外の著者の語と論を、</text><text x="590.0" y="453" text-anchor="middle" font-size="11" fill="currentColor">そのまま持ち込む</text><rect x="710" y="385" width="200" height="100" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="810.0" y="405" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">仕様の読み替え表　12</text><text x="810.0" y="421" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[adapter]　アダプタ</text><text x="810.0" y="437" text-anchor="middle" font-size="11" fill="currentColor">外の論や一般の語を、</text><text x="810.0" y="453" text-anchor="middle" font-size="11" fill="currentColor">このサイトの切り口へつなぐ</text><rect x="40" y="535" width="250" height="52" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="165.0" y="555" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">読み違いの確かめ　15</text><text x="165.0" y="571" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[test]　テストコード</text><rect x="355" y="535" width="250" height="52" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4"/><text x="480.0" y="555" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">プレイの記録　5</text><text x="480.0" y="571" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[log]　記録</text><rect x="670" y="535" width="250" height="52" rx="6" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="1.4" stroke-dasharray="6 4"/><text x="795.0" y="555" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">種類の外　30</text><text x="795.0" y="571" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[outside]　転送</text><text x="165" y="603" text-anchor="middle" font-size="10" fill="currentColor">使う前の条件・当てる問い・取り違え</text><text x="480" y="603" text-anchor="middle" font-size="10" fill="currentColor">体験・作業・読書のログ</text><text x="795" y="603" text-anchor="middle" font-size="10" fill="currentColor">転送・404 など（層 1 の外と組）</text><text x="480" y="632" text-anchor="middle" font-size="10" fill="currentColor" opacity=".75">数は 2026-12-17 の、pd の日本語の公開の HTML 212 枚（外を含む）。その他は 1 枚（道具のスクリーナー）</text><text x="480" y="652" text-anchor="middle" font-size="10" fill="currentColor" opacity=".75">[ ] の右は、置き換える前のページの種類</text></svg></figure></div>
+<!-- grimoire-figure-world:end -->
+
+置き換えに使う表です。左がページの種類、中がゲームワールドモデルでの名前です。
+
+<!-- grimoire-dict-world:start -->
+<div class="tablefit cols-3">
+
+| ページの種類 | ゲームワールドモデルでの名前 | 何をするか |
+|---|---|---|
+| 説明 | 世界の案内 | この設定資料が何で、どう読むかを、この世界に来たばかりの人に書く |
+| 設計の文書 | 設定資料の編集方針 | 設定資料がどう組み立てられているかと、外の物差しとの対応を書く |
+| 道具 | ステータス画面 | 入力を受けて、今の状態を返す |
+| 目次 | 世界地図 | どこに何があるかを示し、行き先へ案内する |
+| やり方 | 攻略法 | 世界の仕様を組み合わせて、場面を切り抜ける手順を書く |
+| ライブラリ | 世界の仕様 | 心や感情の信号処理が、この世界でどう働くかと、その限りを書く。手順は書かない |
+| 標準 | 広く知られた仕様 | 一般の語の意味を書く |
+| 自作 | 書き手が見つけた仕様 | このサイトが立てた語・見立て・仮説を書く |
+| 外部 | ほかの調べ手の仕様書 | 外の著者が見つけた仕様を、そのまま持ち込む |
+| アダプタ | 仕様の読み替え表 | ほかの調べ手の仕様を、この設定資料の語に読み替える |
+| テストコード | 読み違いの確かめ | 世界の仕様を読み違えていないかを、使う前に確かめる |
+| 記録 | プレイの記録 | 歩いてきた道と、そこで起きたことを残す |
+
+</div>
+<!-- grimoire-dict-world:end -->
+
 ## まとめ：複眼で読むと分かること
 
-四つの見方の図と魔導書のたとえを並べると、一つの見方だけでは見えないことが分かります。同じ repo が、見る側によって、別のシステムとして働いていることです。
+四つの見方の図と二つのたとえ（魔導書・ゲームワールドモデル）を並べると、一つの見方だけでは見えないことが分かります。同じ repo が、見る側によって、別のシステムとして働いていることです。
 
 このページの読み方：どの読みで持ち帰っても、かまいません。pjdhiro は、どれも正解だと見ています。<!--出どころ:発言 2026-12-17-->
 
@@ -232,7 +271,7 @@ pjdhiro は、この repo を、三つの向きから読みます。三つの名
 
 - 設計図書：作る側（設計者）から見た読みです。このサイトというシステムが、どんな部品でできて、どうつながるかを描きます。上の四つの見方の図が、これに当たります。
 - プロジェクトマネージャーへの武器供給：使う側（プロジェクトマネージャー）から見た読みです。読んだ人が、自分のプロジェクトで手に取れる道具の棚です。
-- ゲームワールドモデル：住む側（全員）から見た読みです。前の世界の記憶なしに生まれた人が、この世界の仕組みを手探りで知っていくための、世界の設定資料です。サイトの題材（心や感情の信号処理）が、その世界の物理法則やステータスの仕様に当たります。
+- ゲームワールドモデル：住む側（全員）から見た読みです。上の「ゲームワールドモデルで読む」の章の図が、これに当たります。
 
 見方によって、この repo は三つのシステムの働きを同時に包んでいます。
 
@@ -244,10 +283,10 @@ pjdhiro は、この repo を、三つの向きから読みます。三つの名
 |---|---|---|
 | 衝動（2） | 図や語が多いので、いま自分に役立つ所があるかで拾い読みする | 目についた図や語を一つ覚えておくと、あとで別のページへの入口になる |
 | 自己保護（2/3） | どのページを使えば得をするか、近道はどこかを探して読む | やり方のページを、すぐ手に取れる道具の棚として使える |
-| 順応（3） | ページの種類の分け方を、決まった型として受け取る。設計の語や魔導書のたとえを、場にそぐわないと感じることもある | 種類の表や辞書の表を、ページを探すときの対応表として、そのまま使える |
+| 順応（3） | ページの種類の分け方を、決まった型として受け取る。設計の語や二つのたとえを、場にそぐわないと感じることもある | 種類の表や辞書の表を、ページを探すときの対応表として、そのまま使える |
 | 専門家（3/4） | C4・UML・DITA の本来の描き方と比べ、このサイトへの当てはめ方の粗さを見る | 図は設計の語のまま描いてあるので、元の描き方と照らして確かめられる |
 | 達成者（4） | このサイトが何の役に立つかで読み、使える道具とその説明書を探す | やり方・ライブラリ・テストコードを、自分のプロジェクトの道具・説明書・点検として使える |
-| 多元（4/5） | 四つの見方と魔導書のたとえを、どれも等しく成り立つ見方として並べて楽しむ | 同じ repo が、見る側によって別のシステムに見えることを確かめる例として使える |
+| 多元（4/5） | 四つの見方と二つのたとえを、どれも等しく成り立つ見方として並べて楽しむ | 同じ repo が、見る側によって別のシステムに見えることを確かめる例として使える |
 | 戦略家（5） | 四つの見方と三つの読みを、一つの設計にどう組み合わせるかで読む | 図どうしの対応をたどり、サイト全体の地図として使える |
 | 構成への気づき（5/6） | たとえも図も、言葉で切った部分の切り口として読む | [収束で指す](convergent-pointing.html)（偏りの違う、いくつもの見方を並べ、それらが共に持つ所として指すこと）ための材料になる。言葉では記述できないものを、切り口のあいだの緊張を保ったまま指せる |
 | ユニティブ（6） | 四つの見方も、たとえも、ほかの段階の読みも、一つの全体の中にあるものとして、見守るように読む。どれか一つを正しいと選ばない | どの読みも、同じ一つの repo の別の顔として、そのまま受け取れる |
