@@ -47,6 +47,27 @@
       "stale_when": "一旦の定義の創造の段で言う段か、章「創造の5段階にあてはめると」を直したとき"
     },
     {
+      "id": "protected-holes-definition",
+      "page": "protected-holes",
+      "anchor": "READER-protected-holes.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "恐れの種類を一つの Class と見て、何の一種か・性質・つながり・下位の分け方・制約・実現する切り口を一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-protected-holes.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-protected-holes-definition.svg",
+      "inline": true,
+      "from_uml": true,
+      "alt": "恐れの種類のクラス図。恐れの種類は、恐れの一種で、守りたい穴のようなものを恐れと呼ぶ。性質は、型（どの穴を守るか）とレベル（守りの重さ。日ごと刻々と動く）。心理的防衛機制（穴に触れると働く）と性格（どの穴を守るかの違い）につながり、自我の発達段階とは別の並びとして区別する。下位の分け方は、リソのエニアグラムの型・パーソナリティ障害の型・恐れから数え直した穴の種類の三つで、網羅も排他もしない。創造の5段階と段階の受け取られ方の二つの切り口を実現し、型を人の種類と、レベルを人の格付けと、障害の名を診断と読まない、という制約を持つ。",
+      "caption": "恐れの種類を一つのクラスとして見る（ページの印から描いた図）",
+      "zoom_title": "恐れの種類のクラス図",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）"
+    },
+    {
       "id": "protected-holes-three-cuts",
       "page": "protected-holes",
       "anchor": "READER-protected-holes.md の章「恐れの種類の陰に隠れる細かな事柄」の、三つの切り分けの表のすぐ後",

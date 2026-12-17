@@ -1,0 +1,189 @@
+"""概念ページの UML の印から、その概念の Class の図（クラス図の SVG）を描く（試し・枝 claude/uml-model・2026-12-17）。
+
+概念ページを一つの Class と見て、正本 md に置いた印から、定義の図を機械で描く。手で図を頼む代わりに、印が図の正本になる。
+印は一行の HTML の注で、組み立て（concept_pages_markup）がページから消す。
+
+- <!--UML:class 名前-->：このページが形にする Class（«manifest»）。ページに一つ。
+- <!--UML:general 一般の語 | 読み-->：Generalization。この Class は、何の一種か。
+- <!--UML:attr 名 | 中身-->：属性。
+- <!--UML:assoc 相手 | 中身-->：Association。サイトの論の、ほかの Class とのつながり。
+- <!--UML:distinct 相手 | 中身-->：取り違えやすい隣の語との区別（«区別» はこのサイトの印の案で、UML の標準の印ではない）。
+- <!--UML:constraint 文-->：Constraint。図では { } に入れて注の箱に並べる。
+- <!--UML:genset 集合の名 | 下位1・下位2・…-->：GeneralizationSet。下位の分け方。既定は {incomplete, overlapping}
+  （分類には収まらない所が必ず出る・分けた数を前もって決めない）。
+- 部品の印 <!--CP:five-stages--> と <!--CP:stage-reception--> があれば、サイト共通の二つの «interface» を実現する、と描く。
+
+使い方：python3 -I pd/scripts/uml_class_marks.py pd/knowledge/research/<page>/READER-<page>.md <出力の svg>
+"""
+import html
+import re
+import sys
+from pathlib import Path
+
+MARK = re.compile(r"<!--UML:([a-z]+) (.*?)-->")
+INTERFACES = [("five-stages", "創造の5段階"), ("stage-reception", "段階の受け取られ方")]
+
+INK = "#0f172a"
+MID = "#334155"
+MUTE = "#94a3b8"
+NAVY = "#2e3a6e"
+FONT = "Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
+
+
+def parse(md):
+    m = {"class": None, "general": [], "attr": [], "assoc": [], "distinct": [], "constraint": [], "genset": []}
+    for kind, body in MARK.findall(md):
+        if kind not in m:
+            raise ValueError(f"<!--UML:{kind} …--> は知らない印")
+        parts = [x.strip() for x in body.split("|")]
+        if kind == "class":
+            if m["class"]:
+                raise ValueError("<!--UML:class …--> がページに二つある")
+            m["class"] = parts[0]
+        elif kind == "constraint":
+            m["constraint"].append(parts[0])
+        elif kind == "genset":
+            m["genset"].append((parts[0], [x.strip() for x in parts[1].split("・")]))
+        else:
+            m[kind].append((parts[0], parts[1] if len(parts) > 1 else ""))
+    m["interfaces"] = [ja for cid, ja in INTERFACES if f"<!--CP:{cid}-->" in md]
+    if not m["class"]:
+        raise ValueError("<!--UML:class …--> が無い")
+    return m
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+def text(x, y, s, size=22, anchor="middle", weight=None, fill=INK):
+    w = f' font-weight="{weight}"' if weight else ""
+    return f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{anchor}" fill="{fill}"{w}>{esc(s)}</text>'
+
+
+def box(x, y, w, h, fill="#ffffff", stroke=MID, sw=2, dash=None):
+    d = f' stroke-dasharray="{dash}"' if dash else ""
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"{d}/>'
+
+
+def line(pts, marker=None, dash=None, stroke=MID):
+    """折れ線。矢印の先は marker でなく path で描く（小窓・拡大は写しから id を外すので、marker は消える）"""
+    import math
+    d = f' stroke-dasharray="{dash}"' if dash else ""
+    (x1, y1), (x2, y2) = pts[-2], pts[-1]
+    a = math.atan2(y2 - y1, x2 - x1)
+    L, Wd = 16, 8
+    bx, by = x2 - L * math.cos(a), y2 - L * math.sin(a)
+    px, py = -math.sin(a) * Wd, math.cos(a) * Wd
+    pts2 = list(pts)
+    if marker == "tri":
+        pts2[-1] = (round(bx, 1), round(by, 1))  # 白抜きの三角の中に線を入れない
+    p = " ".join(f"{x},{y}" for x, y in pts2)
+    out = f'<polyline points="{p}" fill="none" stroke="{stroke}" stroke-width="2"{d}/>'
+    tip = f"{x2},{y2}"
+    l1 = f"{bx + px:.1f},{by + py:.1f}"
+    r1 = f"{bx - px:.1f},{by - py:.1f}"
+    if marker == "tri":
+        out += f'<path d="M{tip} L{l1} L{r1} Z" fill="#ffffff" stroke="{stroke}" stroke-width="2"/>'
+    elif marker == "open":
+        out += f'<path d="M{l1} L{tip} L{r1}" fill="none" stroke="{stroke}" stroke-width="2"/>'
+    return out
+
+
+def draw(m):
+    W = 1200
+    out = []
+    # 中央：一般の語 → Class
+    cx, cw = 600, 380
+    top = 30
+    if m["general"]:
+        g, gread = m["general"][0]
+        out.append(box(cx - 130, top, 260, 60))
+        out.append(text(cx, top + 25, "（一般の語）", 16, fill=MID))
+        out.append(text(cx, top + 48, g, 22))
+        out.append(text(cx + 16, top + 108, gread, 16, anchor="start", fill=MID))
+        gy = top + 60
+        top += 140
+    attrs = m["attr"]
+    ch = 66 + 34 * max(1, len(attrs)) + 12
+    out.append(box(cx - cw / 2, top, cw, ch, fill="#eef0f7", stroke=NAVY, sw=3))
+    out.append(text(cx, top + 22, "«manifest» このページ", 14, fill=MID))
+    out.append(text(cx, top + 54, m["class"], 26, weight="700"))
+    out.append(f'<line x1="{cx - cw / 2}" y1="{top + 68}" x2="{cx + cw / 2}" y2="{top + 68}" stroke="{NAVY}" stroke-width="2"/>')
+    for i, (a, v) in enumerate(attrs):
+        out.append(text(cx - cw / 2 + 18, top + 98 + 34 * i, f"{a}：{v}", 19, anchor="start"))
+    if m["general"]:
+        out.append(line([(cx, top), (cx, gy)], marker="tri"))
+    cls_top, cls_bot = top, top + ch
+    cls_mid = top + ch / 2
+
+    # 左：つながり（assoc）と区別（distinct）
+    ly = 40
+    left = [(n, v, "assoc") for n, v in m["assoc"]] + [(n, v, "distinct") for n, v in m["distinct"]]
+    for n, v, k in left:
+        out.append(box(20, ly, 250, 66))
+        out.append(text(145, ly + 28, n, 20))
+        out.append(text(145, ly + 52, ("«区別» " if k == "distinct" else "") + v, 15, fill=MID))
+        ey = min(max(ly + 33, cls_top + 14), cls_bot - 14)
+        if k == "assoc":
+            out.append(line([(270, ly + 33), (cx - cw / 2, ey)]))
+        else:
+            out.append(line([(cx - cw / 2, ey), (270, ly + 33)], marker="open", dash="8 6"))
+        ly += 92
+
+    # 右：二つの interface と、制約の注
+    ry = 40
+    for ja in m["interfaces"]:
+        out.append(box(930, ry, 250, 56))
+        out.append(text(1055, ry + 22, "«interface»", 14, fill=MID))
+        out.append(text(1055, ry + 45, ja, 19))
+        out.append(line([(cx + cw / 2, cls_top + 24), (890, cls_top + 24), (890, ry + 28), (930, ry + 28)], marker="tri", dash="8 6"))
+        ry += 80
+    if m["interfaces"]:
+        out.append(text(898, ry - 8, "実現", 14, anchor="start", fill=MID))
+    if m["constraint"]:
+        ny = ry + 10
+        nh = 24 + 32 * len(m["constraint"])
+        out.append(box(820, ny, 360, nh, stroke=MUTE))
+        for i, c in enumerate(m["constraint"]):
+            out.append(text(836, ny + 34 + 32 * i, "{" + c + "}", 17, anchor="start"))
+        out.append(line([(cx + cw / 2, cls_bot - 20), (820, ny + nh / 2)], dash="3 4", stroke=MUTE))
+        bottom = ny + nh
+    else:
+        bottom = cls_bot
+
+    # 下：下位の分け方（GeneralizationSet）
+    y = max(cls_bot + 70, ly + 20, bottom + 60)
+    for name, subs in m["genset"]:
+        n = len(subs)
+        bw = 240
+        gap = 30
+        total = n * bw + (n - 1) * gap
+        x0 = cx - total / 2
+        hub = y - 34
+        out.append(line([(cx, hub), (cx, cls_bot)], marker="tri"))
+        out.append(text(cx + 12, hub - 8, "{incomplete, overlapping} " + name, 16, anchor="start", fill=MID))
+        out.append(f'<line x1="{x0 + bw / 2}" y1="{hub}" x2="{x0 + total - bw / 2}" y2="{hub}" stroke="{MID}" stroke-width="2"/>')
+        for i, s in enumerate(subs):
+            bx = x0 + i * (bw + gap)
+            out.append(f'<line x1="{bx + bw / 2}" y1="{hub}" x2="{bx + bw / 2}" y2="{y}" stroke="{MID}" stroke-width="2"/>')
+            out.append(box(bx, y, bw, 56))
+            out.append(text(bx + bw / 2, y + 35, s, 17))
+        y += 80
+    H = int(max(y, bottom + 30, ly + 10))
+    head = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">\n'
+            '<!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->\n')
+    return head + f'<rect width="{W}" height="{H}" fill="#ffffff"/>\n' + "\n".join(out) + "\n</svg>\n"
+
+
+def build(md_path, svg_path):
+    md = Path(md_path).read_text(encoding="utf-8")
+    svg = draw(parse(md))
+    p = Path(svg_path)
+    if not p.exists() or p.read_text(encoding="utf-8") != svg:
+        p.write_text(svg, encoding="utf-8")
+    return svg
+
+
+if __name__ == "__main__":
+    build(sys.argv[1], sys.argv[2])
