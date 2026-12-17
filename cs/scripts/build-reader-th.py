@@ -122,7 +122,9 @@ def page_fields(fm_text: str, src: Path, out: Path) -> dict:
         "ISSUE": str(page["issue"]),
         # 帯の状態の行は、状態の印と同じ noindex から作る（原稿の banner には <!--STATUS--> を置く。pd の DESIGN-page-kinds.md §10.2 の 3・段 D）
         "BANNER": "\n".join("    " + line for line in str(page["banner"]).splitlines()).replace(
-            "<!--STATUS-->", "状態：🚧 <b>工事中</b>です。" if noindex else "状態：<b>随時更新中（ベータ版）</b>です。"),
+            "<!--STATUS-->", "状態：🚧 <b>工事中</b>です。" if noindex else "状態：<b>随時更新中（ベータ版）</b>です。").replace(
+            # 正本の行は、この原稿の md を指す（§10.2 の 4）
+            "<!--SOURCE-->", f'正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/cs/{rel}">GitHub の原稿</a>'),
         "FOOTER": "    " + str(page["footer"]).strip(),
         "JSON_LD": json_ld(page, out.stem, noindex, first_date(src)),
     }
