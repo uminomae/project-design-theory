@@ -12,7 +12,7 @@
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>Unified Modeling Language の略で、OMG（Object Management Group）が仕様を出している、システムをモデルとして描くための言語です。</p>
-<p>🚧 ほかは工事中</p>
+<p>仕様は、この言語を三つの部分で決めています。モデルの語とその組み合わせ方（抽象構文）・一つずつの語の意味（意味論）・人が読む記号と図の描き方（記法）です。目的は、ソフトウェアのシステムの分析・設計・実装や、業務の流れを描く道具を、設計する人と開発する人に渡すことです。</p>
 </div>
 
 <!--FIGURE:uml-definition-->
@@ -35,28 +35,28 @@
 <!--CP:origin-->
 <!--OPEN-->
 
-<div><p>UML は Unified Modeling Language の略です。仕様は OMG（Object Management Group）が出していて、このサイトが借りているのは 2.5.1 版です（<a href="https://www.omg.org/spec/UML/2.5.1/About-UML">OMG の UML 2.5.1 のページ</a>）。</p><p>🚧 版の来歴は工事中</p></div>
+<div><p>UML は Unified Modeling Language の略です。仕様は OMG（Object Management Group）が出していて、このサイトが借りているのは 2.5.1 版です（<a href="https://www.omg.org/spec/UML/2.5.1/About-UML">OMG の UML 2.5.1 のページ</a>）。</p><p>仕様の冒頭によると、最初の版（UML 1）は、三つのオブジェクト指向の方法（Booch・OMT・OOSE）から出ました：<span>"The initial versions of UML (UML 1) originated with three leading object-oriented methods (Booch, OMT, and OOSE)"</span>（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§1（1 頁）</a>）。第 2 版では、抽象構文と意味の定義を精密にし、言語を部品に分け、大きなシステムを描けるようにしました（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§1（1 頁）</a>）。</p><p>2.5 版では、読みやすくするために仕様を大きく書き直し、それまで別の文書だった基盤の部分（UML Infrastructure）を外して、仕様を一つの文書にしました。メタモデルそのものは、いくつかの例外を除いて 2.4.1 版のままです（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§6.1（11 頁）</a>）。</p></div>
 
 ## なぜ、UML という語が切り出されたのか
 
 <!--CP:why-cut-out-->
 <!--OPEN-->
 
-🚧 工事中
+<div><p>仕様は、UML の主な目的の一つに、図を描く道具どうしでモデルをやり取りできるようにすることを挙げています。道具の間でモデルの中身を意味のある形で交わすには、意味と構文の取り決めが要る、という理由です：<span>"to enable meaningful exchange of model information between tools, agreement on semantics and syntax is required."</span>（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§1（1 頁）</a>）</p><p>UML 1 が三つの方法から出たことと合わせると、方法ごとに語と記号が分かれていた場が、一つの取り決めを要したのかもしれません。仕様は、それより前の経緯を書いていません。</p></div>
 
 ## UML の陰に隠れる細かな事柄
 
 <!--CP:shadow-details-->
 <!--OPEN-->
 
-<div><div class="tablefit ks-stack"><table><tr><th>部品</th><th>何か</th><th>出典</th></tr><tr><td>標準の印（Standard Profile）</td><td>仕様が前もって決めた印（stereotype）の組。たとえば、ファイル（Artifact）に付ける印に «Document»・«Executable»・«File»・«Library»・«Script»・«Source» がある</td><td><a href="https://www.omg.org/spec/UML/20161101/StandardProfile.xmi">StandardProfile.xmi</a></td></tr></table></div><p>🚧 ほかの部品（メタモデル・意味・記法・プロファイルの仕組み）は工事中</p></div>
+<div><div class="tablefit ks-stack"><table><tr><th>部品</th><th>何か</th><th>出典</th></tr><tr><td>抽象構文（メタモデル）</td><td>UML の語と、その属性・関係・組み合わせの決まり。MOF に基づくメタモデルで正式に定める。UML は、自分の一部を使って自分を定義している</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§1（1 頁）・§6.2（12 頁）</a></td></tr><tr><td>意味（semantics）</td><td>一つずつの語が計算機の上でどう実現されるかを、技術に依らずに説明したもの</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§1（1 頁）</a></td></tr><tr><td>記法（notation）</td><td>人が読む記号と、それを組み合わせて、システムの面ごとに違う種類の図を描く決まり</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§1（1 頁）</a></td></tr><tr><td>モデルの要素の三つの区分</td><td>分類子（Classifier）・出来事（Event）・振る舞い（Behavior）。描くシステムの中の一つずつのものについて述べるための区分</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§6.3.1（12 頁）</a></td></tr><tr><td>プロファイル（Profile）</td><td>元のメタモデルに限った拡張を加えて、特定の環境や分野に合わせる仕組み</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§12.4.7.1（278 頁）</a></td></tr><tr><td>標準の印（Standard Profile）</td><td>仕様が前もって決めた印（stereotype）の組。たとえば、ファイル（Artifact）に付ける印に «Document»・«Executable»・«File»・«Library»・«Script»・«Source» がある</td><td><a href="https://www.omg.org/spec/UML/20161101/StandardProfile.xmi">StandardProfile.xmi</a>・<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a></td></tr><tr><td>適合の五つの型</td><td>道具が仕様に合っているかを見る五つの見方。抽象構文・具象構文・モデルの交換・図の交換・意味</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§2（3 頁）</a></td></tr></table></div></div>
 
 ## UML を、一旦どう定義するか
 
 <!--CP:definition-->
 <!--OPEN-->
 
-🚧 工事中
+<div><p>このサイトでは、UML を、システムをモデルとして描くために、語・意味・記号を決めた共通の言語と一旦定義します。このサイトが借りるのは、その中の、ファイルとその使われ方を描く要素と、標準の印です。</p></div>
 
 ## 創造の5段階にあてはめると
 
@@ -90,10 +90,10 @@
 
 <!--CP:how-made-->
 
-<div><p>標準の印の組は、OMG が出している機械で読める版（StandardProfile.xmi）で照らしました。文責は Claude です。</p></div>
+<div><p>仕様の本文は、OMG が出している 2.5.1 版の PDF（OMG Document Number: formal/2017-12-05）を手元に置いて照らしました。頁は、仕様に刷られた番号です。標準の印の組は、機械で読める版（StandardProfile.xmi）でも照らしました。文責は Claude です。</p></div>
 
 ## 出典
 
 <!--CP:sources-->
 
-<div><ul><li>Object Management Group. Unified Modeling Language, Version 2.5.1. <a href="https://www.omg.org/spec/UML/2.5.1/About-UML">https://www.omg.org/spec/UML/2.5.1/About-UML</a></li><li>Object Management Group. UML StandardProfile（機械で読める版）. <a href="https://www.omg.org/spec/UML/20161101/StandardProfile.xmi">https://www.omg.org/spec/UML/20161101/StandardProfile.xmi</a></li></ul></div>
+<div><ul><li>Object Management Group. Unified Modeling Language, Version 2.5.1. <a href="https://www.omg.org/spec/UML/2.5.1/About-UML">https://www.omg.org/spec/UML/2.5.1/About-UML</a></li><li>Object Management Group (2017). OMG Unified Modeling Language (OMG UML), Version 2.5.1. OMG Document Number: formal/2017-12-05. <a href="https://www.omg.org/spec/UML/2.5.1/PDF">https://www.omg.org/spec/UML/2.5.1/PDF</a></li><li>Object Management Group. UML StandardProfile（機械で読める版）. <a href="https://www.omg.org/spec/UML/20161101/StandardProfile.xmi">https://www.omg.org/spec/UML/20161101/StandardProfile.xmi</a></li></ul></div>
