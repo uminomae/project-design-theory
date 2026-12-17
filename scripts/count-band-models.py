@@ -7,6 +7,7 @@
 - 数える commit：そのページの正本（帯の「正本」のリンク先）と雛形（pd/scripts/reader-<名>-template.html など）に
   触れた commit のうち、Co-Authored-By に Claude がある commit。名前を変えた前の名は追う。写した元の別のファイルの
   履歴は数えない（git log --follow は、雛形を写した元の、別のページの commit まで数えてしまう。2026-12-17）。
+- 生成（pd・cs の道具）は fill() で帯の <!--MODEL--> を埋める（段 E・2026-12-18）。照らすのは手書きの帯と、生成の遅れ。
 - 止める検査にはしない（段 4 で決めた）。いま作る commit の trailer は、その commit の前の検査では数えられないので、
   照らすと一つ遅れて食い違う。check.sh で数を知らせ、食い違ったら --fix で直す。
 - モデルの名がある trailer（Claude Opus 5.5 など）を数え、いちばん多いモデルを書く。
@@ -110,6 +111,22 @@ def expected(models, unnamed, en):
     if en:
         return f"Claude {top}" + (" and others" if others else "")
     return f"Claude {top}" + (" ほか" if others else "")
+
+
+def fill(page_html, rel_out):
+    """生成の途中の頁の帯にある <!--MODEL--> を、数えた名で埋める（段 E・2026-12-18）。
+
+    正本は帯の正本のリンク先、雛形は templates(rel_out)。照らす rows() と同じ読み方にする。
+    """
+    def one(b):
+        band = b.group(0)
+        if "<!--MODEL-->" not in band:
+            return band
+        en = "AI (<!--MODEL-->)" in band
+        srcs = [x for x in SOURCE_RE.findall(band) if os.path.exists(os.path.join(REPO, x))]
+        models, unnamed = tally(srcs + templates(rel_out))
+        return band.replace("<!--MODEL-->", expected(models, unnamed, en))
+    return BAND_RE.sub(one, page_html)
 
 
 def templates(page):

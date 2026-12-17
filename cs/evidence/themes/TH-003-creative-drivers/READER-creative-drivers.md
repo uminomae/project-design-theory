@@ -31,7 +31,7 @@ page:
   issue: 168
   noindex: true
   banner: |-
-    <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+    <b>この記事は AI（<!--MODEL-->）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
     最終レビュー：まだ受けていません。<br>
     <!--STATUS--><br>
     <!--SOURCE--><br>
