@@ -928,6 +928,13 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトの歩み（記録・工事中・日本語だけ・2026-12-17・付箋 i20261214131453jxb）。短い文だけで組む
+        ROOT / "knowledge/research/site-history/READER-site-history.md",
+        ROOT / "scripts/reader-site-history-template.html",
+        ROOT / "reader/site-history.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/business-design-syllabus/READER-business-design-syllabus.md",
         ROOT / "scripts/reader-business-design-syllabus-template.html",
         ROOT / "reader/business-design-syllabus.html",
@@ -2491,6 +2498,8 @@ GLOSSARY_OUT = ROOT / "reader/glossary.html"
 
 
 def main() -> None:
+    # おまけの魔導書の図は、ナレッジタイプの図を辞書の表で置き換えて作る。図の直しに追うため、先に作り直す（2026-12-17）
+    subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "build-grimoire-figure.py")], check=True)
     for src, tpl, out, style in PAGES:
         if out == GLOSSARY_OUT:
             continue
