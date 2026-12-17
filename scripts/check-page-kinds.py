@@ -291,8 +291,8 @@ def main():
     pn = property_notices([os.path.relpath(f, REPO) for f in files()] + other_files())
     for k, v in pn.items():
         errs += [f"{x}：{k}（§10.1）" for x in v]
-    # 英語版の最終レビューの行は手書きで、台帳（pd/content/reviews.json）に英語版の行が無い（§10.2 の 2・2026-12-18）。
-    # 台帳に無いのに受けたと書く帯を数えるだけにし、0 になったら止める検査に上げる
+    # 英語版の最終レビューの行も台帳（pd/content/reviews.json）から生成する（§10.2 の 2・段 D・2026-12-18）。
+    # 台帳に無いのに受けたと書く帯は止める（生成との一致は pd/scripts/reader_version.py --check が見る）
     try:
         led = set(json.load(open(os.path.join(REPO, "pd", "content", "reviews.json"), encoding="utf-8")).get("pages", {}))
     except (OSError, ValueError):
@@ -304,8 +304,7 @@ def main():
         m = re.search(r"Last review:\s*([^<]*)", open(os.path.join(ROOT, f), encoding="utf-8").read())
         if m and not m.group(1).strip().lower().startswith("none yet") and os.path.basename(f) not in led:
             enr.append(f)
-    if enr:
-        print(f"知らせ：英語版の帯の最終レビューが、台帳 reviews.json に無いのに受けたと書いている {len(enr)} 件（§10.2。止めない）：{', '.join(enr)}")
+    errs += [f"{x}：英語版の帯の最終レビューが、台帳 reviews.json に無いのに受けたと書いている（§10.2 の 2）" for x in enr]
     if warns:
         print(f"知らせ：値を決めていないページのナレッジタイプの印（pd-knowledge-type）が無い {len(warns)} 件（ROLE_PENDING。止めない）")
     if errs:

@@ -2312,7 +2312,8 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # 頭の注意書きの最終レビューの行は、レビューの台帳（content/reviews.json）から作る（scripts/review_log.py・2026-12-10）
     if "<!--LAST-REVIEW-->" in page:
         import review_log
-        page = page.replace("<!--LAST-REVIEW-->", review_log.render_ja(OUT.name))
+        render = review_log.render_en if OUT.name.endswith("-en.html") else review_log.render_ja
+        page = page.replace("<!--LAST-REVIEW-->", render(OUT.name))
     # 頭の注意書きの状態の行は、状態の印 pd-page-status から作る（DESIGN-page-kinds.md §10.2 の 3・段 D・2026-12-18）。
     # 雛形には <!--STATUS--> を置く。添え書きがあるときは <!--STATUS:添え書き--> で、「です（添え書き）。」の形になる
     if "<!--STATUS" in page:

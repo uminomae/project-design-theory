@@ -879,6 +879,15 @@
         "version": "1.003"
       }
     ],
+    "love-driven-dev-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-10",
+        "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "version": "1.312 (ja)",
+        "model": "ChatGPT (GPT-6.2 Astra)"
+      }
+    ],
     "love-driven-dev-refs.html": [
       {
         "kind": "ai",
@@ -1381,6 +1390,15 @@
         "model": "ChatGPT（GPT-6.2 Astra）"
       }
     ],
+    "psychological-safety-en.html": [
+      {
+        "kind": "ai",
+        "date": "2026-12-10",
+        "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "version": "1.000 / 1.013 (ja)",
+        "model": "ChatGPT (GPT-6.2 Astra)"
+      }
+    ],
     "psychological-safety.html": [
       {
         "kind": "ai",
@@ -1796,5 +1814,13 @@
         "base_version": "1.020"
       }
     ]
+  },
+  "en_parts": {
+    "business-words-en.html": "page",
+    "ldd-creation-en.html": "page",
+    "ldd-physics-en.html": "page",
+    "ldd-unconscious-en.html": "page",
+    "ldd-viewpoints-en.html": "page",
+    "love-driven-dev-refs-en.html": "list"
   }
 }
