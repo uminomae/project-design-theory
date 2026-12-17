@@ -327,6 +327,8 @@ body.reader-flow .reader-article .tablewrap tbody tr:last-child td { border-bott
         overflow-wrap: anywhere;
     }
     body.reader-flow .reader-article .tablewrap thead th { white-space: normal; }
+    /* 出典の URL をそのまま字にしたリンクは、切れ目が無く横にはみ出す（2026-12-17・UML とはの出典） */
+    body.reader-flow .reader-article a { overflow-wrap: anywhere; }
 }
 
 /* 横スクロールなしで収める表（正本 MD で <div class="tablefit"> に囲む。DESIGN-RULES B1: 320px 幅で横スクロールなし） */

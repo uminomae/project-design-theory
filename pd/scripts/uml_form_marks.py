@@ -2,7 +2,7 @@
 
 形のある所は形から読み、手の印は形から読めない意味だけに使う（§8.6 と同じ見方）。どのページも、印は一行で始まる。
 - アダプタ <!--UML:interface 約束の名-->：印のすぐ後の表を読む。2 列目からの見出し＝«interface» の操作、
-  1 列目の行＝約束を満たす見方（Realization）。見方ごとに「（見方）では…」で始まる章か、見方の名だけの小見出し（###）が、その実現の中身。
+  1 列目の行＝約束を満たす見方（Realization）。見方ごとに「（見方）では…」で始まる章か、見方の名だけの章・小見出し（## か ###）が、その実現の中身。
 - テストコード <!--UML:tests 約束の名-->：何を確かめるページか。印のあとの最初の章の見出し＝使う前の制約（Constraint）、
   太字で始まる箇条（- **…**）＝使うときの条件、ページの表の 1 列目の行＝確かめる場合（テストの件）。
   確かめる場合は、アダプタのページのどれかの表の 1 列目と、同じ並びでなければならない（片方だけ増えたら止める）。
@@ -67,9 +67,9 @@ def interface(md):
     head, rows = t[0]
     # 見方の名は、行の末尾の括弧書き（「（のちの呼び名はパワー）」など）を除いて読む
     real = [re.sub(r"（[^（）]*）$", "", r[0]).strip() for r in rows if r and r[0]]
-    # 中身の章は「## （見方）では…」か、見方の名だけの小見出し「### （見方）」（2026-12-17）
+    # 中身の章は「## （見方）では…」か、見方の名だけの章か小見出し「## （見方）」「### （見方）」（2026-12-17）
     heads = re.findall(r"^## (.+)$", md, re.M)
-    subs = [h.strip() for h in re.findall(r"^### (.+)$", md, re.M)]
+    subs = [h.strip() for h in re.findall(r"^#{2,3} (.+)$", md, re.M)]
     # 手書きの HTML のページ（emotion-sphere）：<h3>（論）｜（見るところ）</h3> の、｜の前を章の名と読む（2026-12-17）
     for h in re.findall(r"<h3[^>]*>(.*?)</h3>", md, re.S):
         h = re.sub(r"<[^>]+>", "", h).split("｜")[0].strip()
@@ -78,7 +78,7 @@ def interface(md):
         heads, subs = [r + "では" for r in real], real
     missing = [r for r in real if not any(h.startswith(r + "では") for h in heads) and r not in subs]
     if missing:
-        raise ValueError(f"見方 {'・'.join(missing)} の章（「## （見方）では…」か「### （見方）」）が無い")
+        raise ValueError(f"見方 {'・'.join(missing)} の章（「## （見方）では…」か、名だけの「## （見方）」「### （見方）」）が無い")
     return {"name": name, "ops": head[1:], "realizations": real, "tables": [[r[0] for r in b if r] for _, b in tables(md)]}
 
 
@@ -156,7 +156,7 @@ def draw_interface(a):
               _box(x, ry, rw, 56), _t(x + rw / 2, ry + 35, r, 18)]
     c = ix + iw / 2
     b.append(f'<path d="M{c - 10},{top + 16} L{c},{top} L{c + 10},{top + 16} Z" fill="#ffffff" stroke="{MID}" stroke-width="1.5"/>')
-    b.append(_t(W / 2, ry + 100, "点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれ「（見方）では…」の章", 15, fill=MUTE))
+    b.append(_t(W / 2, ry + 100, "点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの見方の章", 15, fill=MUTE))
     return _svg(W, ry + 120, b)
 
 

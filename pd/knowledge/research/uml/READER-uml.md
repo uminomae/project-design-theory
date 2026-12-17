@@ -58,7 +58,7 @@
 <!--CP:shadow-details-->
 <!--OPEN-->
 
-<div><div class="tablefit ks-stack"><table><tr><th>部品</th><th>何か</th><th>出典</th></tr><tr><td>抽象構文（メタモデル）</td><td>UML の語と、その属性・関係・組み合わせの決まり。MOF に基づくメタモデルで正式に定める。UML は、自分の一部を使って自分を定義している</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§1（1 頁）・§6.2（12 頁）</a></td></tr><tr><td>意味（semantics）</td><td>一つずつの語が計算機の上でどう実現されるかを、技術に依らずに説明したもの</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§1（1 頁）</a></td></tr><tr><td>記法（notation）</td><td>人が読む記号と、それを組み合わせて、システムの面ごとに違う種類の図を描く決まり</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§1（1 頁）</a></td></tr><tr><td>モデルの要素の三つの区分</td><td>分類子（Classifier）・出来事（Event）・振る舞い（Behavior）。描くシステムの中の一つずつのものについて述べるための区分</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§6.3.1（12 頁）</a></td></tr><tr><td>プロファイル（Profile）</td><td>元のメタモデルに限った拡張を加えて、特定の環境や分野に合わせる仕組み</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§12.4.7.1（278 頁）</a></td></tr><tr><td>標準の印（Standard Profile）</td><td>仕様が前もって決めた印（stereotype）の組。たとえば、ファイル（Artifact）に付ける印に «Document»・«Executable»・«File»・«Library»・«Script»・«Source» がある</td><td><a href="https://www.omg.org/spec/UML/20161101/StandardProfile.xmi">StandardProfile.xmi</a>・<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a></td></tr><tr><td>適合の五つの型</td><td>道具が仕様に合っているかを見る五つの見方。抽象構文・具象構文・モデルの交換・図の交換・意味</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§2（3 頁）</a></td></tr></table></div></div>
+<div><div class="tablefit ks-stack"><table><tr><th>部品</th><th>何か</th><th>出典</th></tr><tr><td>抽象構文（メタモデル）</td><td>UML の語と、その属性・関係・組み合わせの決まり。MOF に基づくメタモデルで正式に定める。UML は、自分の一部を使って自分を定義している</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§1（1 頁）・§6.2（12 頁）</a></td></tr><tr><td>意味（semantics）</td><td>一つずつの語が計算機の上でどう実現されるかを、技術に依らずに説明したもの</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§1（1 頁）</a></td></tr><tr><td>記法（notation）</td><td>人が読む記号と、それを組み合わせて、システムの面ごとに違う種類の図を描く決まり</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§1（1 頁）</a></td></tr><tr><td>モデルの要素の三つの区分</td><td>分類子（Classifier）・出来事（Event）・振る舞い（Behavior）。描くシステムの中の一つずつのものについて述べるための区分</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§6.3.1（12 頁）</a></td></tr><tr><td>プロファイル（Profile）</td><td>元のメタモデルに限った拡張を加えて、特定の環境や分野に合わせる仕組み</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§12.4.7.1（278 頁）</a></td></tr><tr><td>標準の印（Standard Profile）</td><td>仕様が前もって決めた印（stereotype）の組。たとえば、ファイル（Artifact）に付ける印に «Document»・<wbr>«Executable»・<wbr>«File»・<wbr>«Library»・<wbr>«Script»・<wbr>«Source» がある</td><td><a href="https://www.omg.org/spec/UML/20161101/StandardProfile.xmi">StandardProfile.xmi</a>・<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a></td></tr><tr><td>適合の五つの型</td><td>道具が仕様に合っているかを見る五つの見方。抽象構文・具象構文・モデルの交換・図の交換・意味</td><td><a href="https://www.omg.org/spec/UML/2.5.1/PDF">§2（3 頁）</a></td></tr></table></div></div>
 <!--UML:attr 広げ方 | プロファイルと標準の印-->
 
 ## UML を、一旦どう定義するか
@@ -81,7 +81,7 @@
 <!--OPEN-->
 
 <div><p>このサイトは、論の概念を UML のクラスで描いています。一つの概念が一つのクラスで、概念ページがそれを形にします。あわせて、サイトと repo を、文書を作って公開するシステムと見て、ファイルの関係・使われ方・ページどうしの関係の三つの面も描いています。repo はシステムを作る場所、公開サイトは動いているシステムです。使う人（Actor）は、読み手・LLM・pjdhiro・Claude です。使う要素と印、一枚ずつのページへの当てはめは「<a href="site-uml.html">UML で見る：ファイルと使われ方</a>」にあります。</p></div>
-<!--UML:assoc UML で見る | ファイルと使われ方を描く-->
+<!--UML:assoc UML で見る | 論の概念と、ファイルと使われ方を描く-->
 
 ## 発達の段階によって、どう受け取られうるか
 
