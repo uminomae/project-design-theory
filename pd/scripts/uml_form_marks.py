@@ -83,6 +83,21 @@ def interface(md):
     first_pipe = min([rest.find("\n|")] if rest.find("\n|") >= 0 else [len(rest)])
     if hm and hm.start() < first_pipe:
         t = [html_table(hm.group(1))]
+    # 章の形（2026-12-18）：最初の表より先に ### の章が来るなら、### の見出し＝約束を満たすもの、
+    # ### ごとの表の 1 列目に、どれにも出る行＝操作。道具のために、ページへ一覧の表を足さない
+    fh = re.search(r"^### ", rest, re.M)
+    if fh and fh.start() < min(first_pipe, hm.start() if hm else len(rest)):
+        body = rest[fh.start():]
+        nx = re.search(r"^## ", body, re.M)
+        body = body[:nx.start()] if nx else body
+        chs = re.split(r"^### (.+)$", body, flags=re.M)[1:]
+        real = [h.strip() for h in chs[0::2]]
+        firsts = [[r[0] for r in tables(c)[0][1] if r] for c in chs[1::2] if tables(c)]
+        ops = [c for c in firsts[0] if all(c in f for f in firsts)] if firsts and len(firsts) == len(real) else []
+        if not ops:
+            raise ValueError("interface の印（章の形）のあとの ### の章に、どれにも出る行を持つ表が無い")
+        return {"name": name, "ops": ops, "realizations": real, "tables": [[r[0] for r in b if r] for _, b in tables(md)],
+                "from_heads": True}
     if not t:
         raise ValueError("interface の印のあとに表が無い")
     head, rows = t[0]
@@ -333,6 +348,7 @@ def props(md):
                f"約束（«interface»）の名：「{a['name']}」", "操作：" + _q(a["ops"]),
                "約束を満たすもの：" + _q(a["realizations"])]
         src = ("interface の印と、JSON の項目（種類がアダプタのもの）" if a.get("from_json")
+               else "interface の印のあとの ### の章と、章ごとの表に共通の行" if a.get("from_heads")
                else "interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し")
     elif "<!--UML:tests " in md:
         t = tests(md)
