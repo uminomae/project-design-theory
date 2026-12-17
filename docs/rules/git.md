@@ -11,5 +11,5 @@
 - 公開は GitHub Actions（`.github/workflows/pages.yml`）。出すのはサイトのファイルだけ。
 - サイトのファイルを直したら、commit の前に `bash scripts/check.sh` を走らせる（旧 repo へのリンク・読み物の内部アンカー・wiki・as と ks のテスト・文字化け）。同じものを `.github/workflows/check.yml` が develop と main で走らせる。何を機械で見て、何を画面で見て、何がまだ無いかは `docs/TESTING.md`。
 - commit の文には、何を直したかと、なぜか（決めた見方や決まりを一般にした一行）だけを書く。pjdhiro の発言の原文（pjdhiro「…」）と、それが出た場面は書かない。チャットは Claude との作業で、公開の repo の履歴に残すものとは別（2026-11-28）。`.githooks/commit-msg` が、commit の文に `pjdhiro「` があると止める。
-- commit の末尾：`Co-Authored-By: Claude <noreply@anthropic.com>`
+- commit の末尾：`Co-Authored-By: Claude <モデル名> <noreply@anthropic.com>`（例：`Claude Opus 5.5`。帯の文責のモデル名はこの trailer から数える。名の無い形は `.githooks/commit-msg` が止める・2026-12-18）
 - 初回だけ `git config core.hooksPath .githooks` を実行して、公開前の点検を有効にする。

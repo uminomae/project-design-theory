@@ -45,4 +45,4 @@
 - 編集したら `develop` に最速で統合する。プルリクエストは使わない。
 - 確かめは http://localhost:3001/ をブラウザで見る。
 - 公開は、確かめが済んだら `develop` をそのまま `main` へ送る。送る前に `bash scripts/check.sh` と `bash scripts/publish-main.sh develop`。
-- commit の末尾：`Co-Authored-By: Claude <noreply@anthropic.com>`
+- commit の末尾：`Co-Authored-By: Claude <モデル名> <noreply@anthropic.com>`（例：`Claude Opus 5.5`。書いたモデルの名を入れる。帯の文責のモデル名はこれから数える）
