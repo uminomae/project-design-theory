@@ -212,6 +212,12 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 </details>
 
+## 段階によって、このやり方はどう受け取られるか
+
+<!--OPEN-->
+
+🚧 工事中です。
+
 ## AI がこのページを使うとき
 
 <!--OPEN-->
