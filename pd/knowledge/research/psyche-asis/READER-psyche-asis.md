@@ -349,8 +349,8 @@ ICD-11 のパーソナリティ障害の分類を紹介した論文は、次の�
 三つを重ねて使うときのイメージに近いものとして、次のページもあります。<!--出どころ:発言 2026-12-10-->
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="fear-stages-personality.html#守りたい穴ごとに同じ言葉はどう聞こえるか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、自我の発達段階と性格をつないでみる：守りたい穴ごとに、同じ言葉はどう聞こえるか</span><span class="reader-linkcard__sub">同じ言葉が、穴ごとにどう届くかを試しに組んだ表。強い圧のもとで前の反応に戻るときの仮説も、同じページにあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html#守りたい穴ごとに同じ言葉はどう聞こえるか</span></span>
+<a class="reader-linkcard glow-link" href="fear-stages-use.html#守りたい穴ごとに同じ言葉はどう聞こえるか">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れの見取りを、使うときに確かめること：守りたい穴ごとに、同じ言葉はどう聞こえるか</span><span class="reader-linkcard__sub">同じ言葉が、穴ごとにどう届くかを試しに組んだ表。強い圧のもとで前の反応に戻るときの仮説も、同じページにあります</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-use.html#守りたい穴ごとに同じ言葉はどう聞こえるか</span></span>
 </a>
 </div>
 

@@ -341,7 +341,8 @@ container は、システムが働くために、どこかで動いているか�
   - 章として固まっているものは、独立のページ（サブモジュール）に分け、元のページからリンクする。今は恐れと段階と人格の「これは診断ではなく」「使うときの手がかり」「仮説を確かめる研究」が当たる。
   - 表の行の中で解釈とまじっているもの（ミンツバーグの学派・ビジネスの言葉）は、ページに残し、その行や節にテストの印を付ける。
   - man の「前提」と「注意」は、説明書の形の一部として、そのままにする。
-- まだしていないこと：恐れと段階と人格の分離（新しいページを初めて読者に出すかは pjdhiro が判定する）。行や節に付けるテストの印の形。
+- 恐れと段階と人格の第三部（診断ではない・使うときの手がかり・言葉の聞こえ方・研究）を、テストコードの fear-stages-use に分けた（2026-12-17・develop まで。読者に出すかは pjdhiro が判定する）。
+- まだしていないこと：行や節に付けるテストの印の形。
 
 ### テストコード
 
@@ -438,7 +439,7 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 | 手順書（実装） | 2 | method-stages・method-design |
 | 標準ライブラリ | 21 | analogy・angle-rotation・complex-plane・einstein-rosen-bridge・emerging-abilities・emotion-history・euler-formula・executive-functions・fundamental-theorem-of-algebra・inseparable-abilities・intelligence-structure・interpersonal-abilities・love-history・orthogonal-axis-tools・rotation-multiplication・society-stages・subtraction-kinds・thinking-dispositions・unsupported-ability-models・life-drivers・ldd-unconscious |
 | 自作ライブラリ | 18 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・via-vulnerability・no-road-ahead・information-processing-patterns・ldd-creation・ldd-physics・ldd-viewpoints・looking-closer |
-| テストコード | 7 | method-conditions・management-drivers・mind-state-words・nonaka-complement・nonaka-complement-hs・method-frameworks・vibe-to-code |
+| テストコード | 8 | method-conditions・management-drivers・mind-state-words・nonaka-complement・nonaka-complement-hs・method-frameworks・vibe-to-code・fear-stages-use（2026-12-17 に fear-stages-personality の第三部を分けた） |
 | アダプタ | 7 | mintzberg-schools・business-words（2026-12-17 にテストコードから移した）・fear-stages-personality・stages-defense・self-stage-circle・emotion-sphere・man |
 | 目次（ファサード・map） | 7 | susumekata・knowledge-map・interpersonal-skills・abilities・design-flow・cognitive-abilities・situation-analysis |
 | 記録（ログ） | 5 | breath-filter・to-james・love-trajectory・influences-management・influences-psychology |
@@ -539,6 +540,7 @@ UML では、このシステムを、文書を作って公開するシステム�
 - 一つの見方の中の食い違いで、判断を待つもの。C4 の中：claude.ai と GitHub が外のシステム（§3.1）と置き先（§9）の両方に出る、「アプリ」が container（ブラウザのアプリ）と component（app）の両方に出る。UML の中：「Deployment の転送」の名。
 - 🚧 の一つ：Activity（§8.4）。
 - ナレッジタイプの二つの層（§4.0）：組ごとの意味の表。層 1 の印 pd-knowledge-place は、まだ HTML に入れていない。§4 の表・§5 の問い・検査・数える道具は、まだ二つの層に直していない。
+- 役の印を全部の公開 HTML に入れる作業は済んだ（2026-12-17・計画と決めは PLAN-facet-rollout.md）。残り：std-lib と own-lib の数が §2 より一つずつ多いページを見つける。PLAN-facet-rollout.md に残る論点（§2b の手がかり・記録の扱い・文責の面・via-vulnerability の三分割）。
 - 脆弱性から、全体を知る の三つへの分け方（`ANALYSIS-own-library.md` §4）は決めたが、分ける作業はまだ。
 
 済んだもの（2026-12-17）：正本はこの文書、数は書かない、判断の仕方（§5）、子は親に合わせるの範囲と標準の下の自作の子（§5）、DITA の型と基準（§6）、UML の広げ方と分類（§8）、C4 の広げ方・図・基準（§3）を決めて写した。読み物の手順が無い束は §7.2 で仕分けた。サイトの説明は README、参照は自作ライブラリの依存の一覧、道具はアプリ、原典の訳は外部ライブラリ、用語集は目次に入れた。目次の決まりは §6 にある。転送ページなど種類の外は `outside` にした（§4）。ナレッジタイプの印は、pd・cs・as・ks の公開の HTML の全部に入れ、検査で止める（`PLAN-knowledge-type-rollout.md`）。
