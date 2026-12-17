@@ -11,3 +11,5 @@
 - commit：`TZ=Asia/Tokyo git log --date=format-local:%Y-%m-%d` で日ごとに数えた。11-07〜12-06 が 4,482、12-07〜12-17 が 1,476（merge を含む）。
 - ページ数：各日の終わりの origin/develop で `git ls-tree -r pd/reader/` の html（archive を除く）と、11-30 からは `pd/translations/` の 28 本を足した。
 - 前史の出所：cs の 30 分野の記録（`cs/evidence/investigation/README.md`）のモデル名 claude-opus-4-6、`pd/knowledge/schema/evidence-metadata.md` の claude-opus-4-5、`../two-axis-closure/README.md` の 2026-07-04 の行（文責は Fable5）。
+- トークン：`~/.claude/projects/` の、この repo の作業の記録（jsonl）の assistant の usage を、message の id で重ねずに、日本時間の日ごと・モデルごとに足した（入力・キャッシュの書き込み・読み込み・出力の和）。11-07〜12-06 が約 324.6 億（出力 9,885 万）、12-07〜12-17 が約 88.9 億（出力 3,008 万）。クラウドやほかの計算機の分は入らない。
+- 契約：Claude は Ultra、ChatGPT は Pro 100。トークンは別に買っていない（pjdhiro・2026-12-17）。
