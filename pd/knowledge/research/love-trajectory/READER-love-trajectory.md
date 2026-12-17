@@ -207,6 +207,8 @@ date: 2026-11-10
 
 読めるようにするための作業で、書いていた本人のほうが変わっていきました。意図して進めたことと、意図しないまま育ったことが、同じ一年の中に重なっています。Love駆動開発の読み物は、こうした意図しないまま変わっていくものも開発と呼んでいます（「[開発とは、何を指すか](love-driven-dev.html#ldd-development)」）。この一年は、その一つの例です。
 
+このあとの作業、2026 年 11 月 7 日に四つのサイトを一つにまとめてからのことは、「[このサイトの歩み](site-history.html)」でたどっています。
+
 ## このページの材料
 
 <a id="lt-materials"></a>このページは、pjdhiro のブログの投稿とその記録（GitHub の履歴）、このサイトの規約と、公開していない対話の記録から引いた pjdhiro の言葉で組んでいます。章 7 の言葉は、このページを作るときに pjdhiro が答えたものです。月ごとの作業の量の数え直しは、研究ノート（[一年の git から辿る軌跡](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/TRAJECTORY-git-2025-11-to-2026-11.md)）に置きました。

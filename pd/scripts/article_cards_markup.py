@@ -76,7 +76,7 @@ LABELS = {
     },
 }
 
-H1 = re.compile(r'<header class="reader-hero">\s*<h1[^>]*>(.*?)</h1>', re.S)
+H1 = re.compile(r'<header class="reader-hero"[^>]*>\s*<h1[^>]*>(.*?)</h1>', re.S)
 DESC = re.compile(r'<meta name="description" content="([^"]*)"')
 PUB = re.compile(r'<meta property="article:published_time" content="([^"]*)"')
 MOD = re.compile(r'<meta property="article:modified_time" content="([^"]*)"')
@@ -130,6 +130,8 @@ def article(name: str) -> dict:
 def items(lang: str, data: dict) -> list[dict]:
     out = []
     for a in data["articles"]:
+        if not a.get(lang):  # その言語の版が無い記事は、その言語のガイドに並べない（2026-12-17・このサイトの歩みは日本語だけ）
+            continue
         it = article(a[lang])
         it["cats"] = a["categories"]
         out.append(it)
@@ -197,7 +199,7 @@ def sources(out_name: str) -> list[Path]:
     """最終更新日を取る正本：JSON と、並べた記事の HTML。"""
     data = load()
     lang = SHELVES[out_name]
-    return [DATA] + [READER / a[lang] for a in data["articles"]]
+    return [DATA] + [READER / a[lang] for a in data["articles"] if a.get(lang)]
 
 
 def expand(html_body: str, out_name: str) -> str:

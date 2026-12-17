@@ -1760,6 +1760,15 @@
     }
    ]
   },
+  "reader/site-history.html": {
+   "title": "このサイトの歩み：一つにまとめてからの一か月",
+   "overview": [
+    {
+     "text": "2026 年 11 月 7 日に四つのサイトを一つにまとめてから、12 月 17 日までの 41 日の作業を、出来事と量で短くたどるページ。書き手の主力は Claude Opus 5.5。読み物と原典の訳のページは 13 本から 196 本になった。"
+    }
+   ],
+   "from": "description"
+  },
   "reader/site-knowledge-type.html": {
    "title": "ナレッジタイプ：ページをコードの部品にたとえる",
    "overview": [
