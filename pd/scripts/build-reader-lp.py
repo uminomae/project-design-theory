@@ -30,8 +30,8 @@ SOURCE_LABEL = {
 
 # 頭の注意書きの状態の行の形（docs/rules/writing.md §6-7・§6-8 の 3。DESIGN-page-kinds.md §10.2 の 3）
 STATUS_LINE = {
-    "ja": {"draft": "状態：🚧 <b>工事中</b>です{a}。", "beta": "状態：<b>随時更新中（ベータ版）</b>です{a}。"},
-    "en": {"draft": "Status: 🚧 <b>Under construction</b>{a}.", "beta": "Status: <b>Updated over time (beta)</b>{a}."},
+    "ja": {"draft": "状態：🚧 <b>工事中</b>です。", "beta": "状態：<b>随時更新中（ベータ版）</b>です。"},
+    "en": {"draft": "Status: 🚧 <b>Under construction</b>.", "beta": "Status: <b>Updated over time (beta)</b>."},
 }
 
 # (正本 MD, テンプレート, 出力 HTML, style)。ページ追加時はここに1行足し、reader/README.md の表も更新する
@@ -2315,19 +2315,15 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
         render = review_log.render_en if OUT.name.endswith("-en.html") else review_log.render_ja
         page = page.replace("<!--LAST-REVIEW-->", render(OUT.name))
     # 頭の注意書きの状態の行は、状態の印 pd-page-status から作る（DESIGN-page-kinds.md §10.2 の 3・段 D・2026-12-18）。
-    # 雛形には <!--STATUS--> を置く。添え書きがあるときは <!--STATUS:添え書き--> で、「です（添え書き）。」の形になる
+    # 雛形には <!--STATUS--> を置く。ページ特有の事情は状態の行に添えず、注記の行に書く（writing.md §6-8・2026-12-18）
     if "<!--STATUS" in page:
         st = re.findall(r'<meta name="pd-page-status" content="([^"]*)">', page)
         if len(st) != 1 or st[0] not in STATUS_LINE["ja"]:
             sys.exit(f"ERROR: 状態の行を作る印 pd-page-status が一つでないか、値が draft・beta でない（{TPL.name}）")
+        if re.search(r"<!--STATUS:", page):
+            sys.exit(f"ERROR: 状態の行に添え書きは置かない。事情は注記の行に書く（{TPL.name}）")
         lang = "en" if '<html lang="en"' in page else "ja"
-
-        def _status(mm):
-            aside = (mm.group(1) or "").strip()
-            if aside and lang == "en":
-                sys.exit(f"ERROR: 英語の状態の行の添え書きは、まだ形を決めていない（{TPL.name}）")
-            return STATUS_LINE[lang][st[0]].format(a=f"（{aside}）" if aside else "")
-        page = re.sub(r"<!--STATUS(?::([^>]*?))?-->", _status, page)
+        page = page.replace("<!--STATUS-->", STATUS_LINE[lang][st[0]])
     # 頭の注意書きの正本の行は、原稿の指定から作る（DESIGN-page-kinds.md §10.2 の 4・段 D・2026-12-18）。
     # 指す先は原稿の md。原稿に <!--JA-TEXT:…-->（原典の訳）か <!--正本:…-->（データから作るページ）があれば、その先のファイル。
     # 雛形には <!--SOURCE--> を置く。リンクのあとに添え書きを続けるときは <!--SOURCE:添え書き-->（書いたまま続ける）
