@@ -927,6 +927,28 @@
       "zoom_title": "恐れの見取りを使うときの図"
     },
     {
+      "id": "method-conditions-uml",
+      "page": "method-conditions",
+      "anchor": "READER-method-conditions.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-method-conditions.md の UML の印と章",
+        "method-conditions.json の手法の名（確かめる場合）"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-method-conditions.svg",
+      "alt": "進め方の手法を当てるときの図。使う前の制約は「手法ごとの、合う場と限界」。使うときの条件は二つ：環境の側の条件を見る・人の側の条件を見る。確かめる場合は 17 の手法。",
+      "caption": "使う前の制約・使うときの条件・確かめる場合（章と手法の一覧から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "進め方の手法を当てる図"
+    },
+    {
       "id": "love-trajectory-uml",
       "page": "love-trajectory",
       "anchor": "READER-love-trajectory.md の UML の印の近く（段 6・ページに開いて置く）",
@@ -1084,7 +1106,7 @@
       ],
       "status": "live",
       "image": "../assets/img/concept-convergent-pointing-definition.svg",
-      "alt": "中央に「収束で指す」の Class（並べるもの・指す所・使う所・保つもの）があり、一般の語「収束の操作主義」の下位に立ちます。因子分析・平均を取ること・直交と無相関との区別の線、このサイトのページの種類とのつながりの線、読み違えを止める三つの制約の注があります。",
+      "alt": "中央に「収束で指す」の Class（選ぶもの・指す所・使う所・書かないもの）があります。収束的妥当性・平均を取ることとの区別の線、心の現状分析手法・AI 壁打ち・このサイトのページの種類とのつながりの線、読み違えを止める三つの制約の注があります。",
       "caption": "収束で指すを一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
