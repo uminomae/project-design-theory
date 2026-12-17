@@ -51,7 +51,7 @@
     <meta name="twitter:title" content="内発的動機とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-06">
-    <meta property="article:modified_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "内発的動機", "url": "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-06",
-          "dateModified": "2026-12-17",
+          "dateModified": "2026-12-18",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "内発的動機"}, {"@type": "Thing", "name": "自己決定理論"}, {"@type": "Thing", "name": "自我発達"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -97,13 +97,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-17<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-04・<a href="https://github.com/uminomae/project-design-theory/blob/2a673df73de6ff511de1b8416db57d1fa7ef7c65/pd/knowledge/research/intrinsic-motivation/READER-intrinsic-motivation.md">ver. 1.016</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/intrinsic-motivation/READER-intrinsic-motivation.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>内発的動機とは <span class="reader-version" data-reader-version="1.038" title="版。直すたびに 0.001 上がります">ver. 1.038</span></h1>
+                <h1>内発的動機とは <span class="reader-version" data-reader-version="1.040" title="版。直すたびに 0.001 上がります">ver. 1.040</span></h1>
                 <p class="reader-subtitle">理論が描く人の像と、誤解の源泉</p>
             </header>
             <article class="reader-article prose-block">
@@ -114,63 +114,117 @@
 <p>このページは、内発的動機のよくある誤解を、一つずつ取り上げます。誤解ごとに、なぜそう受け取られるのか（理論の定義のどこが足場になっているか）を原典で見てから、<a href="business-words.html#ldd-intrinsic">Love駆動開発と呼びたいもの</a>の見方で解きます。</p>
 <p>その見方は、次のようなものです。人は、Love と呼びたいものと私とのギャップを、欠けとして体で感じ、その欠けに動かされます。内発的動機と呼ばれるものも、その駆動が生む渦の一つに当てた名前です。同じ駆動が、人によって、時期によって、心を守る働き（防衛）の強さと傾きによって、違う向きへ流れます。</p>
 <p>この見方から読むと、誤解の多くは、流れの中のある時点の一枚を切り取り、成長し学ぶ理想の向きだけを内発的動機と呼ぶところで起きています。そこに善悪の判断が入ることが、誤解の源泉だと pjdhiro は見ています。</p>
-<details id="fig-intrinsic-motivation-definition-props" data-peek hidden><summary>内発的動機のクラス図のプロパティ</summary>
+<p>七つの誤解を、同じ三つの問いで並べます。</p>
+<div class="tablefit cols-4">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>誤解</th>
+<th>足場になる理論の言葉</th>
+<th>原典に書かれていること</th>
+<th>Love駆動開発の見方では</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="誤解">誤解 1　成長に向かう良い動きだけが、内発的動機</td>
+<td data-label="足場になる理論の言葉">新しさや挑戦を求め学ぼうとする生まれつきの傾向、人の本性の前向きな潜在力と書く</td>
+<td data-label="原典に書かれていること">定義の文は、活動に備わる満足のためにすること。満たされない欲求の代わりを求める動きは、防衛の経路として別の側に書く</td>
+<td data-label="Love駆動開発の見方では">成長に向かう動きも、保身の嘘を楽しむ動きも、同じ欠けに動かされた駆動の、違う向き</td>
+</tr>
+<tr>
+<td data-label="誤解">誤解 2　楽しそうに打ち込んでいれば、内発的動機</td>
+<td data-label="足場になる理論の言葉">その時点の満足で、内発的動機を決めている</td>
+<td data-label="原典に書かれていること">クラインは躁的防衛を、ヴァレランらは強迫的な情熱を書く。見分けは、活動の前後と周りを見ないと分からない</td>
+<td data-label="Love駆動開発の見方では">楽しそうに打ち込むことと、心を守るためにのめり込むことは、同じ駆動の中で重なりうる</td>
+</tr>
+<tr>
+<td data-label="誤解">誤解 3　長く続けば本物、すぐ終われば偽物</td>
+<td data-label="足場になる理論の言葉">「生まれつきの傾向」と書く</td>
+<td data-label="原典に書かれていること">定義の文に、期間も気分の状態の条件も無い。期間で線を引くのは、病の診断の約束ごと</td>
+<td data-label="Love駆動開発の見方では">続く時期も、すぐ終わる時期も、同じ流れの中のある時点の渦</td>
+</tr>
+<tr>
+<td data-label="誤解">誤解 4　何もしないのは、動機が無いこと</td>
+<td data-label="足場になる理論の言葉">行為する意図が無い状態を、無動機として別に置く</td>
+<td data-label="原典に書かれていること">無動機は、行為する意図が無い状態。しないことを望む動機を区分として置いた文は、読んだ範囲に無い</td>
+<td data-label="Love駆動開発の見方では">動機が無いのでなく、駆動が、目に見える活動とは違う向きへ流れている</td>
+</tr>
+<tr>
+<td data-label="誤解">誤解 5　内発的動機は、人に備わった性格や資質</td>
+<td data-label="足場になる理論の言葉">人の本性にある生まれつきの傾向と書く</td>
+<td data-label="原典に書かれていること">人の中にあると同時に、人と活動の間にもある。性格に近い個人差は、別の名で置く</td>
+<td data-label="Love駆動開発の見方では">人に備わった量でなく、その人の欠けと、目の前の活動との間で湧く渦</td>
+</tr>
+<tr>
+<td data-label="誤解">誤解 6　内発か外発か、どちらか一方に決まる</td>
+<td data-label="足場になる理論の言葉">外発的動機と対にして定義する</td>
+<td data-label="原典に書かれていること">ライアンとデシは外発の型を連続に並べ、クルグランスキーらは二分である必要は無いと書く</td>
+<td data-label="Love駆動開発の見方では">同じ欠けに動かされた駆動の流れに当てた、二つの名前</td>
+</tr>
+<tr>
+<td data-label="誤解">誤解 7　外から条件を整えれば、引き出せる</td>
+<td data-label="足場になる理論の言葉">意欲を強める条件と弱める条件を、はっきり示す</td>
+<td data-label="原典に書かれていること">条件は、活動と周りの環境に向けたもの。防衛の側は、欲求が満たされてこなかった経緯から来る経路として書く</td>
+<td data-label="Love駆動開発の見方では">条件を整えることは、駆動の流れる向きに触れること。守りが強いと、別の向きへ流れることがある</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>この表は、このページが章ごとの中身を一行に縮めて組んだもので、どの論の分け方でもありません。</p>
+<details id="fig-intrinsic-motivation-uml-props" data-peek hidden><summary>七つの誤解の図のプロパティ</summary>
 
 <ul>
-<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
-<li>ページの種類（ナレッジタイプ）：概念ページ（class の印）</li>
-<li>クラス：「内発的動機」</li>
-<li>何の一種か（汎化）：「欠けに動かされる駆動」</li>
-<li>性質（属性）：「する理由」「置き場」「向き」</li>
-<li>つながり（関連）：「自我の発達段階」</li>
-<li>区別するもの：「躁的防衛」「無動機」「外発的動機」</li>
-<li>制約：「成長に向かう良い動きだけと読まない」「続く長さで、本物と偽物に分けて読まない」「人に備わった性格や資質と読まない」「内発か外発か、二つに一つと読まない」</li>
-<li>読み取り元：ページに置いた class の印</li>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（interface の印）</li>
+<li>約束（«interface»）の名：「誤解を、欠けの駆動で解く」</li>
+<li>操作：「足場になる理論の言葉」「原典に書かれていること」「Love駆動開発の見方では」</li>
+<li>約束を満たすもの：「誤解 1　成長に向かう良い動きだけが、内発的動機」「誤解 2　楽しそうに打ち込んでいれば、内発的動機」「誤解 3　長く続けば本物、すぐ終われば偽物」「誤解 4　何もしないのは、動機が無いこと」「誤解 5　内発的動機は、人に備わった性格や資質」「誤解 6　内発か外発か、どちらか一方に決まる」「誤解 7　外から条件を整えれば、引き出せる」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
 </details>
 
-<p class="fig-title"><b>内発的動機のクラス図</b> <a class="info-i" href="#fig-intrinsic-motivation-definition-props" aria-label="内発的動機のクラス図のプロパティ"></a></p>
+<p class="fig-title"><b>七つの誤解の図</b> <a class="info-i" href="#fig-intrinsic-motivation-uml-props" aria-label="七つの誤解の図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-intrinsic-motivation-definition" data-zoom data-zoom-title="内発的動機のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「内発的動機」を具体のクラスとして描き、欠けに動かされる駆動の下位に置き、する理由・置き場・向きの三つの属性と、躁的防衛・無動機・外発的動機との区別、自我の発達段階への線、四つの制約を添えた図。">
-<rect width="1200" height="640" fill="#ffffff"/>
-<rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
-<text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">欠けに動かされる駆動</text>
-<rect x="410.0" y="170" width="380" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="192" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ</text>
-<text x="600" y="224" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">内発的動機</text>
-<line x1="410.0" y1="238" x2="790.0" y2="238" stroke="#2e3a6e" stroke-width="2"/>
-<text x="428.0" y="268" font-size="19" text-anchor="start" fill="#0f172a">する理由：活動に備わる満足のため</text>
-<text x="428.0" y="302" font-size="19" text-anchor="start" fill="#0f172a">置き場：人の中と、人と活動の間</text>
-<text x="428.0" y="336" font-size="19" text-anchor="start" fill="#0f172a">向き：防衛の強さと傾きで変わる</text>
-<polyline points="600,170 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="616" y="138" font-size="16" text-anchor="start" fill="#334155">その駆動が生む渦の一つ</text>
-<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">防衛の強さと傾きが段階で違う</text>
-<polyline points="270,73.0 410.0,184" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">躁的防衛</text>
-<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">«区別» 外からは同じに見えうる</text>
-<polyline points="410.0,184 270,165.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.9,159.2 L270,165.0 L284.8,175.1" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">無動機</text>
-<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">«区別» 行為する意図が無い状態</text>
-<polyline points="410.0,257.0 270,257.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">外発的動機</text>
-<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 切り離せる結果のため</text>
-<polyline points="410.0,336 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M285.2,339.6 L270,349.0 L286.7,355.5" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="468" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="502" font-size="17" text-anchor="start" fill="#0f172a">{成長に向かう良い動きだけと読まない}</text>
-<text x="36" y="534" font-size="17" text-anchor="start" fill="#0f172a">{続く長さで、本物と偽物に分けて読まない}</text>
-<text x="36" y="566" font-size="17" text-anchor="start" fill="#0f172a">{人に備わった性格や資質と読まない}</text>
-<text x="36" y="598" font-size="17" text-anchor="start" fill="#0f172a">{内発か外発か、二つに一つと読まない}</text>
-<polyline points="790.0,330 1192,330 1192,544.0 1180,544.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<figure class="glow-card reader-figure concept-figure" id="fig-intrinsic-motivation-uml" data-zoom data-zoom-title="七つの誤解の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 622" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 誤解を、欠けの駆動で解くの図。操作は三つ：足場になる理論の言葉・原典に書かれていること・Love駆動開発の見方では。内発的動機の七つの誤解が、点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="380" y="20" width="440" height="172" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">誤解を、欠けの駆動で解く</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">足場になる理論の言葉()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">原典に書かれていること()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">Love駆動開発の見方では()</text>
+<path d="M600.0,208 L600.0,530.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,290.0 L600.0,290.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="262" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="297" font-size="18" text-anchor="middle" fill="#0f172a">誤解 1　成長に向かう良い動きだけが、内発的動機</text>
+<path d="M660.0,290.0 L600.0,290.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="262" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="297" font-size="18" text-anchor="middle" fill="#0f172a">誤解 2　楽しそうに打ち込んでいれば、内発的動機</text>
+<path d="M540.0,370.0 L600.0,370.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="342" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="377" font-size="18" text-anchor="middle" fill="#0f172a">誤解 3　長く続けば本物、すぐ終われば偽物</text>
+<path d="M660.0,370.0 L600.0,370.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="342" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="377" font-size="18" text-anchor="middle" fill="#0f172a">誤解 4　何もしないのは、動機が無いこと</text>
+<path d="M540.0,450.0 L600.0,450.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="422" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="457" font-size="18" text-anchor="middle" fill="#0f172a">誤解 5　内発的動機は、人に備わった性格や資質</text>
+<path d="M660.0,450.0 L600.0,450.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="422" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="457" font-size="18" text-anchor="middle" fill="#0f172a">誤解 6　内発か外発か、どちらか一方に決まる</text>
+<path d="M540.0,530.0 L600.0,530.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="502" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="537" font-size="18" text-anchor="middle" fill="#0f172a">誤解 7　外から条件を整えれば、引き出せる</text>
+<path d="M590.0,208 L600.0,192 L610.0,208 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="602" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
 </svg>
-<figcaption>内発的動機を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+<figcaption>誤解を欠けの駆動で解く約束と、それを満たす七つの誤解（表と章から描いた図）</figcaption>
 </figure>
 
 <blockquote class="reader-callout reader-request">

@@ -163,7 +163,9 @@ def main():
             errs.append(f"{rel}：{img.relative_to(REPO)} が今の印と表・章から描いた図と違う。直し方：python3 pd/scripts/build-reader-lp.py")
 
     for pg in json.loads(PAGES.read_text(encoding="utf-8"))["pages"]:
-        if pg.get("type") == "concept" and pg.get("html") and Path(pg["src"]).stem.removeprefix("READER-") not in marked:
+        stem = Path(pg["src"]).stem.removeprefix("READER-")
+        # 台帳に載る「〜とは」のページでも、種類がアダプタなどで §8.7 の印を置いたものは、class の印を求めない（2026-12-18）
+        if pg.get("type") == "concept" and pg.get("html") and stem not in marked and stem not in others:
             errs.append(f"{pg['src']}：公開の概念ページに UML の印が無い（§8.5 のとおり、class の印と定義の図を置く）")
 
     for fid, f in figs.items():
