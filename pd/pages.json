@@ -1871,7 +1871,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "beta",
-   "version": "1.044",
+   "version": "1.045",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
@@ -1890,9 +1890,9 @@
    "adapts": {
     "from": [
      "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
-     "https://uminomae.github.io/project-design-theory/reader/personality.html",
-     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
-     "パーソナリティ障害"
+     "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
+     "パーソナリティ障害の名",
+     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html"
     ],
     "to": [
      "https://uminomae.github.io/project-design-theory/reader/protected-holes.html"
@@ -5239,7 +5239,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "draft",
-   "version": "1.043",
+   "version": "1.044",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
@@ -5253,6 +5253,9 @@
    ],
    "adapts": {
     "from": [
+     "パーソナリティ障害の記述",
+     "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
+     "カーンバーグたち・新田信也の人格の水準",
      "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
      "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
     ],
