@@ -1,6 +1,8 @@
 """レビューの台帳（pd/content/reviews.json）：どのページの、どの版を、誰がレビューしたか。
 
 読み物の頭の注意書きの「最終レビュー」の行は、この台帳から生成する（テンプレートの <!--LAST-REVIEW-->）。
+英語版（*-en.html）の「Last review」の行も同じ台帳から作る（render_en・2026-12-18）。英語版の行は ai だけで、版は
+レビューした commit の時点で題の横に出していた版の表示（「1.312 (ja)」）。別のページから分けた英語版は、台帳の en_parts に名詞（page・list）を置く。
 レビューは二種類（付箋 i20261210041149jmj・2026-12-10）：
 - ai：AI のモデルのレビュー（ChatGPT の GPT-6.2 Astra など）。その指摘を確かめて直しをページに入れたものだけを書く。
   版は、頼んだときの commit（`.cache/chatgpt-review/box/<話題>/meta` の commit）。
@@ -27,6 +29,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import subprocess
 import sys
 from datetime import date
@@ -101,12 +104,71 @@ def render_ja(name: str, data: dict | None = None) -> str:
     return line
 
 
+_EN_VERSION = re.compile(r'<span class="ldd-version"[^>]*>ver\. ([^<]*)</span>')
+
+
+def en_version(name: str, commit: str) -> str | None:
+    """英語版の、その commit の時点の版の表示（題の横の「ver. … (ja)」の中身）。英語版は自分の版を数えず、英訳した日本語版の版を手で書く（docs/rules/decisions.md）。"""
+    _src, tpl, _out = reader_version.en_pages()[name]
+    try:
+        text = _git("show", f"{commit}:{tpl.relative_to(ROOT.parent).as_posix()}")
+    except subprocess.CalledProcessError:
+        return None
+    m = _EN_VERSION.search(text)
+    return m.group(1) if m else None
+
+
+def render_en(name: str, data: dict | None = None) -> str:
+    """英語版の頭の注意書きの「Last review」の行（<br> の前まで）。日本語の行と同じ形を英語で書く（docs/rules/writing.md §6-8 の 2）。
+
+    英語版の台帳の行は AI のレビュー（ai）だけ。版は、レビューした commit の時点で題の横に出していた版の表示。
+    行が無いページは「まだ受けていません」。別のページから分けたページ（台帳の en_parts）は、元のページを見るよう添える。
+    """
+    data = data or load()
+    entries = data["pages"].get(name, [])
+    if not entries:
+        noun = data.get("en_parts", {}).get(name)
+        if noun:
+            return f"Last review: none yet for this {noun} on its own; see the original page."
+        return "Last review: none yet for this English edition."
+    src, tpl, _out = reader_version.en_pages()[name]
+    e = _latest(entries, "ai")
+    ver = f'<a href="{REPO_URL}/{e["commit"]}/{src.relative_to(ROOT.parent).as_posix()}">ver. {e["version"]}</a>'
+    line = f'Last review: {e["model"]}, {e["date"]}, of this English version {ver}.'
+    paths = [str(src), str(tpl)]
+    if int(_git("rev-list", "--count", f'{e["commit"]}..HEAD', "--", *paths)) or _git("status", "--porcelain", "--", *paths):
+        line += " There have been updates since."
+    return line
+
+
 def check_ledger() -> int:
     """台帳の行が、ページ・commit・版の数え方と合うかを見る。合わなければ 1。"""
     bad = 0
     data = load()
     known = reader_version.pages()
+    en = reader_version.en_pages()
+    for name in data.get("en_parts", {}):
+        if name not in en:
+            print(f"   台帳：en_parts の {name} は英語版のページに無い（pd/content/reviews.json）")
+            bad = 1
     for name, entries in data["pages"].items():
+        if name in en:
+            rel = en[name][0].relative_to(ROOT.parent).as_posix()
+            for e in entries:
+                if e.get("kind") != "ai" or not all(e.get(k) for k in ("date", "commit", "version", "model")):
+                    print(f"   台帳：{name} の行は ai で、date・commit・version・model が要る（英語版）")
+                    bad = 1
+                    continue
+                r = subprocess.run(["git", "cat-file", "-e", f"{e['commit']}:{rel}"], cwd=ROOT, capture_output=True)
+                if r.returncode:
+                    print(f"   台帳：{name} の commit {e['commit'][:8]} に正本 {rel} が無い")
+                    bad = 1
+                    continue
+                want = en_version(name, e["commit"])
+                if e["version"] != want:
+                    print(f"   台帳：{name} の版が {e['version']}、commit {e['commit'][:8]} の時点の題の横は {want}")
+                    bad = 1
+            continue
         if name not in known:
             print(f"   台帳：{name} は版を付けるページに無い（pd/content/reviews.json）")
             bad = 1
