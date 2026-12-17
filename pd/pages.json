@@ -947,10 +947,9 @@
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html"
    ],
    "adapts": {
-    "from": [
-     "Business words about the mind (psychological safety, GRIT, resilience, intrinsic motivation, negative capability, conflict, entrepreneurship)"
-    ],
-    "to": [
+    "hub": "Words about the mind",
+    "members": [
+     "Words about the mind used in business (psychological safety, GRIT, resilience, intrinsic motivation, negative capability, conflict, entrepreneurship)",
      "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html"
     ]
    }
@@ -964,7 +963,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "beta",
-   "version": "1.022",
+   "version": "1.023",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
@@ -982,10 +981,9 @@
     "https://uminomae.github.io/project-design-theory/reader/trust.html"
    ],
    "adapts": {
-    "from": [
-     "事業の心の言葉（心理的安全性・GRIT・レジリエンス・内発的動機・ネガティブ・ケイパビリティ・葛藤・起業家精神）"
-    ],
-    "to": [
+    "hub": "心の言葉",
+    "members": [
+     "経営の現場の心の言葉（心理的安全性・GRIT・レジリエンス・内発的動機・ネガティブ・ケイパビリティ・葛藤・起業家精神）",
      "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
     ]
    }
@@ -1872,7 +1870,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "beta",
-   "version": "1.045",
+   "version": "1.046",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
@@ -1889,13 +1887,12 @@
     "https://uminomae.github.io/project-design-theory/reader/stages-defense.html"
    ],
    "adapts": {
-    "from": [
+    "hub": "恐れから当てる三つの問い",
+    "members": [
      "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
      "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
      "パーソナリティ障害の名",
-     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html"
-    ],
-    "to": [
+     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
      "https://uminomae.github.io/project-design-theory/reader/protected-holes.html"
     ]
    }
@@ -2400,7 +2397,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -2410,10 +2407,9 @@
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html"
    ],
    "adapts": {
-    "from": [
-     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html"
-    ],
-    "to": [
+    "hub": "誤解を、欠けの駆動で解く",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
      "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
     ]
    }
@@ -3250,7 +3246,7 @@
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "status": "draft",
-   "version": "1.030",
+   "version": "1.031",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -3264,10 +3260,9 @@
     "https://uminomae.github.io/project-design-theory/reader/zen-circle-hs.html"
    ],
    "adapts": {
-    "from": [
-     "数学の関数"
-    ],
-    "to": [
+    "hub": "説明書",
+    "members": [
+     "数学の関数",
      "man（コンピュータの命令の説明書）の書き方"
     ]
    }
@@ -3479,310 +3474,279 @@
      {
       "id": "kousou",
       "title": "「構想」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/kousou.html"
       ]
      },
      {
       "id": "susumekata",
       "title": "「プロジェクトデザイン」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
       ]
      },
      {
       "id": "susumekata-minaoshi",
       "title": "「進め方から見直そう」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
       ]
      },
      {
       "id": "susumekata-project",
       "title": "「プロジェクト」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/project.html"
       ]
      },
      {
       "id": "susumekata-outcome",
       "title": "「成果」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/project.html"
       ]
      },
      {
       "id": "susumekata-pm",
       "title": "「プロジェクトマネジメント」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/project-management.html"
       ]
      },
      {
       "id": "susumekata-plan",
       "title": "「計画」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/plan.html"
       ]
      },
      {
       "id": "susumekata-design",
       "title": "「デザイン」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/design.html"
       ]
      },
      {
       "id": "comprehension-debt",
       "title": "「負債」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/debt.html"
       ]
      },
      {
       "id": "comprehension-debt-gap",
       "title": "理解が追いつかない差の扱われ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html"
       ]
      },
      {
       "id": "comprehension-debt-term",
       "title": "「理解負債」の語の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html"
       ]
      },
      {
       "id": "empathy",
       "title": "「共感」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/empathy.html"
       ]
      },
      {
       "id": "psychological-safety",
       "title": "「心理的安全性を高めよう」の聞こえ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html"
       ]
      },
      {
       "id": "psychological-safety-policy",
       "title": "「心理的安全性を高めよう」が、施策やルールになりやすい形",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html"
       ]
      },
      {
       "id": "psychological-safety-en",
       "title": "How \"Let's raise psychological safety\" sounds",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html"
       ]
      },
      {
       "id": "psychological-safety-en-policy",
       "title": "The shapes that \"Let's raise psychological safety\" tends to take as measures and rules",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html"
       ]
      },
      {
       "id": "emotion",
       "title": "「感情」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/emotion.html"
       ]
      },
      {
       "id": "ms-kugiri",
       "title": "区切りの長さの組み方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/method-stages.html"
       ]
      },
      {
       "id": "ms-keikaku",
       "title": "計画の置き方の組み方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/method-stages.html"
       ]
      },
      {
       "id": "ms-kimari",
       "title": "決まりの示し方の組み方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/method-stages.html"
       ]
      },
      {
       "id": "ms-kimekata",
       "title": "決め方の組み方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/method-stages.html"
       ]
      },
      {
       "id": "ms-fuan",
       "title": "不安への手当ての組み方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/method-stages.html"
       ]
      },
      {
       "id": "ms-furikaeri",
       "title": "振り返りの組み方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/method-stages.html"
       ]
      },
      {
       "id": "falling",
       "title": "「Falling（引かれてなってしまうこと）」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/falling.html"
       ]
      },
      {
       "id": "protected-holes",
       "title": "「恐れの種類」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/protected-holes.html"
       ]
      },
      {
       "id": "trust",
       "title": "「信頼」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/trust.html"
       ]
      },
      {
       "id": "love",
       "title": "「Love」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
       ]
      },
      {
       "id": "knowledge-trust",
       "title": "「知への信頼」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html"
       ]
      },
      {
       "id": "thinking",
       "title": "「思考」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/thinking.html"
       ]
      },
      {
       "id": "ku",
       "title": "「空」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html"
       ]
      },
      {
       "id": "leadership",
       "title": "「リーダーシップ」の受け取られ方",
-      "from": [
-       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-      ],
-      "to": [
+      "hub": "段階での受け取られ方",
+      "members": [
+       "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
        "https://uminomae.github.io/project-design-theory/reader/leadership.html"
       ]
      }
@@ -3798,7 +3762,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "draft",
-   "version": "1.032",
+   "version": "1.033",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
@@ -3808,10 +3772,9 @@
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ],
    "adapts": {
-    "from": [
-     "ミンツバーグの十の学派"
-    ],
-    "to": [
+    "hub": "三つの切り口",
+    "members": [
+     "ミンツバーグの十の学派",
      "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
      "https://uminomae.github.io/project-design-theory/cs/"
     ]
@@ -4996,7 +4959,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.016",
+   "version": "1.017",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -5006,10 +4969,9 @@
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
    ],
    "adapts": {
-    "from": [
-     "https://uminomae.github.io/project-design-theory/"
-    ],
-    "to": [
+    "hub": "C4 の段を、このサイトに当てる",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/",
      "https://uminomae.github.io/project-design-theory/reader/c4-model.html"
     ]
    }
@@ -5023,7 +4985,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.012",
+   "version": "1.013",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -5033,10 +4995,9 @@
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
    ],
    "adapts": {
-    "from": [
-     "https://uminomae.github.io/project-design-theory/"
-    ],
-    "to": [
+    "hub": "DITA の型を、このサイトに当てる",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/",
      "https://uminomae.github.io/project-design-theory/reader/dita.html"
     ]
    }
@@ -5129,7 +5090,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.032",
+   "version": "1.033",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -5161,10 +5122,9 @@
     "https://uminomae.github.io/project-design-theory/reader/uml.html"
    ],
    "adapts": {
-    "from": [
-     "https://uminomae.github.io/project-design-theory/"
-    ],
-    "to": [
+    "hub": "UML の標準の印を、このサイトに当てる",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/",
      "https://uminomae.github.io/project-design-theory/reader/uml.html"
     ]
    }
@@ -5241,7 +5201,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "draft",
-   "version": "1.044",
+   "version": "1.045",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
@@ -5254,15 +5214,13 @@
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html"
    ],
    "adapts": {
-    "from": [
+    "hub": "海の像",
+    "members": [
      "パーソナリティ障害の記述",
      "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
      "カーンバーグたち・新田信也の人格の水準",
      "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
      "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
-    ],
-    "to": [
-     "海の像"
     ]
    }
   },

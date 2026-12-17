@@ -184,6 +184,18 @@ def main():
         elif t["cases"] not in faces[t["name"]][1]["tables"]:
             errs.append(f"{rel}：確かめる場合の表の 1 列目が、{faces[t['name']][0]} のどの表の 1 列目とも合わない（片方だけ増えたか、並びが違う）")
 
+    # 束ねる約束（2026-12-18・§8.7）：アダプタの head の pd-adapts-hub（JSON の項目なら JSON の adapts.hub）は、約束の印の名と同じ
+    for page, (rel, a) in form["interface"].items():
+        tp = REPO / "pd" / "scripts" / f"reader-{page}-template.html"
+        if not tp.exists():
+            continue
+        th = tp.read_text(encoding="utf-8")
+        m = re.search(r'<meta name="pd-adapts-hub" content="([^"]*)">', th)
+        j = re.search(r'<meta name="pd-adapts-items" content="([^"]*)">', th)
+        hub = m.group(1) if m else (json.loads((REPO / j.group(1)).read_text(encoding="utf-8"))["adapts"]["hub"] if j else None)
+        if hub is not None and hub != a["name"]:
+            errs.append(f"{rel}：head の束ねる約束「{hub}」が、約束の印の名「{a['name']}」と違う")
+
     if errs:
         print("\n".join("NG：" + e for e in errs))
         return 1
