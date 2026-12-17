@@ -142,6 +142,20 @@ def tests(md):
         # 使うときの条件は ### ごとの表の 1 列目に、どれにも出る行。道具のために、ページへ章や一覧の表を足さない
         body = rest.split("\n## このページ", 1)[0]
         cases = [h.strip() for h in re.findall(r"^### (.+)$", body, re.M)]
+        ch = re.split(r"^## ", rest, maxsplit=1, flags=re.M)[0]
+        if not cases and tables(ch):
+            # 表の形（2026-12-18）：印のあと次の章までの表の 1 列目＝確かめる場合、2 列目からの見出し＝問いごとに見るもの（条件）
+            head, rows = tables(ch)[0]
+            return {"name": name, "constraint": said, "conditions": head[1:], "cases": [r[0] for r in rows if r],
+                    "from_json": False, "from_table": True}
+        items = re.findall(r"^\d+\. (.+)$", ch, re.M)
+        if not cases and items:
+            # 番号の箇条の形（2026-12-18）：番号付きの箇条＝確かめる場合。図には、括弧書きを除き、長ければ切って描く
+            def short(x):
+                x = re.sub(r"（[^（）]*）", "", x).strip().rstrip("。")
+                return x if len(x) <= 30 else x[:29] + "…"
+            return {"name": name, "constraint": said, "conditions": [], "cases": [short(x) for x in items],
+                    "from_json": False, "from_list": True}
         firsts = [[r[0] for r in b if r] for _, b in tables(body)]
         conds = [c for c in firsts[0] if all(c in f for f in firsts)] if firsts else []
         if not cases or not conds:
@@ -276,16 +290,19 @@ def draw_tests(t):
     if max((len(c) for c in t["cases"]), default=0) > 14:  # 長い名は一列に（はみ出さない）
         cw, cols = 540, 1
     b = [_box(20, 20, 560, 70, fill="#fffbea"), _t(300, 50, "{" + t["constraint"] + "}", 17),
-         _t(300, 76, "«constraint»・使う前の制約", 14, fill=MUTE),
-         _box(20, 110, 560, 40 + 30 * len(t["conditions"])), _t(300, 138, "使うときの条件", 16, weight="bold")]
-    b += [_t(36, 172 + 30 * i, "・" + c.rstrip("。"), 15, "start") for i, c in enumerate(t["conditions"])]
+         _t(300, 76, "«constraint»・使う前の制約", 14, fill=MUTE)]
+    if t["conditions"]:  # 番号の箇条の形には条件が無い。空の箱は描かない
+        b += [_box(20, 110, 560, 40 + 30 * len(t["conditions"])),
+              _t(300, 138, "問いごとに見るもの（表の列）" if t.get("from_table") else "使うときの条件", 16, weight="bold")]
+        b += [_t(36, 172 + 30 * i, "・" + c.rstrip("。"), 15, "start") for i, c in enumerate(t["conditions"])]
     b += [f'<path d="M580,55 L640,45" fill="none" stroke="{MID}" stroke-width="1.5" stroke-dasharray="4 4"/>',
           _box(640, 20, 540, 50), _t(910, 52, "«interface» " + t["name"], 18, weight="bold")]
     for i, c in enumerate(t["cases"]):
         x, y = 640 + (i % cols) * (cw + 10), 90 + (i // cols) * 44
         b += [_box(x, y, cw, 36, fill="#f8fafc", sw=1.3), _t(x + cw / 2, y + 24, c, 15)]
     H = 90 + ((len(t["cases"]) + cols - 1) // cols) * 44 + 50
-    note = "手法の一覧（正本の JSON）から" if t.get("from_json") else ("ページの ### の章から" if t.get("from_heads") else "ページの箇条の後の表から" if t.get("from_items") else "ページの表から")
+    note = "手法の一覧（正本の JSON）から" if t.get("from_json") else ("ページの ### の章から" if t.get("from_heads") else "ページの箇条の後の表から" if t.get("from_items")
+                                                                 else "ページの番号の箇条から（長いものは切った）" if t.get("from_list") else "ページの表から")
     b.append(_t(910, H - 20, f"確かめる場合 {len(t['cases'])}：{note}", 14, fill=MUTE))
     return _svg(W, max(H, 190 + 30 * len(t["conditions"])), b)
 
@@ -377,7 +394,9 @@ def props(md):
                "ページの種類（ナレッジタイプ）：テストコード（tests の印）",
                f"確かめる約束：「{t['name']}」", f"使う前の制約：「{t['constraint']}」",
                f"使うときの条件：{len(t['conditions'])} 件", "確かめる場合：" + _q(t["cases"])]
-        src = ("tests の印のあとの「気をつけること」の箇条（制約）・ほかの太字の箇条（条件）・そのあとの表の 1 列目（場合）"
+        src = ("tests の印の一文（制約）・印のあとの表の 2 列目からの見出し（条件）・表の 1 列目（場合）" if t.get("from_table")
+               else "tests の印の一文（制約）・印のあとの番号付きの箇条（場合）" if t.get("from_list")
+               else "tests の印のあとの「気をつけること」の箇条（制約）・ほかの太字の箇条（条件）・そのあとの表の 1 列目（場合）"
                if t.get("from_items") else "tests の印のあとの最初の章の見出し・太字で始まる箇条・表の 1 列目")
     elif "<!--UML:instances " in md:
         r = instances(md)
