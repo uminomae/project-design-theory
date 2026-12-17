@@ -8,7 +8,8 @@
   pd/knowledge/research/site-about/DESIGN-page-kinds.md の §4・§4.0・§4.2・§10.1 の表（値と意味）。
 - 対象は scripts/check-page-kinds.py が印を見る公開の HTML（pd・cs・as・ks）のうち、種類の外（outside）を除いたもの。
 - 版：題の隣の版（data-reader-version。pd/scripts/reader_version.py が生成で書く）。版の無いページは null。
-- 呼ぶ先（calls）：本文（article、無ければ main、無ければ body）から、ほかの公開のページへのリンク。
+- 呼ぶ先（calls）：本文（article、無いかリンクが無ければ main、それも無ければ body）から、ほかの公開のページへのリンク。
+- 一つのファイルに全部のページが載るので、取り込み（merge）で食い違ったら、どちらかを取らずに作り直して取る。
 - 親（parents）：目次（map）のページのうち、このページを呼ぶもの。
 - 元と先（adapts・itemAdapters）：アダプタの head の pd-adapts-from・pd-adapts-to と、目次の pd-adapts-items が指す JSON から（2026-12-18）。
 - ほかの一覧との役の違い：docs/page-ledger.md は作業者向けの状態の台帳、pd/llms.txt は LLM 向けの散文の案内、
@@ -64,10 +65,15 @@ def norm(u):
 
 
 def body_part(s):
+    """本文の範囲。article・main の順に、最初の開きタグから最後の閉じタグまでを取る（入れ子や何枚もあっても切らない）。
+    中にリンクが一つも無ければ（中身を JS で描く入口など）次へ移り、どれも無ければ body、それも無ければ全体。"""
     for tag in ("article", "main", "body"):
-        parts = re.findall(r"<%s\b[^>]*>(.*?)</%s>" % (tag, tag), s, flags=re.S)
-        if parts:
-            return "\n".join(parts)
+        a = re.search(r"<%s\b" % tag, s)
+        b = s.rfind("</%s>" % tag)
+        if a and b > a.start():
+            part = s[a.start():b]
+            if tag == "body" or re.search(r"<a\b[^>]*\bhref=", part):
+                return part
     return s
 
 

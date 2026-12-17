@@ -729,7 +729,7 @@ UML の印：正本 md に一行の注 `<!--UML:…-->` で置く。組み立て
 | 最終更新 | 正本の git の履歴 | 帯の 1 行目の末 | 生成（`pd/scripts/build-reader-lp.py`）なので要らない |
 | 最終レビュー | `pd/content/reviews.json` | 帯の 2 行目・ページの台帳 | 生成なので要らない |
 | 状態（工事中／随時更新中） | head の `pd-page-status`（`draft`・`beta`） | 帯の 3 行目・noindex・JSON-LD の creativeWorkStatus・llms の工事中の節 | 帯の文と印（`check-page-kinds.py`）、noindex と JSON-LD と印（`check-public-notices.mjs` の stage）。どれも止める。llms の工事中の節は noindex から作るので、noindex を通して合う |
-| 正本のリンク | 帯のリンク（印にしない） | 帯の 4 行目 | リンク先のファイルが repo にあるか（止める。段 4） |
+| 正本のリンク | 帯のリンク（印にしない）。指すべきファイルは §10.2 の 4 | 帯の 4 行目 | リンク先が repo にあるかと、§10.2 の決まりどおりのファイルか（どちらも止める。決まりどおりかは 2026-12-18 の段 B） |
 | 注記 | 帯の文（ページ特有の事情） | 帯の 5 行目（あるときだけ） | 文責の印と照らす（止める。段 4） |
 | 種類・置き場 | head の `pd-knowledge-type`・`pd-knowledge-place` | 表示しない | 値と有無（止める） |
 
@@ -753,9 +753,9 @@ UML の印：正本 md に一行の注 `<!--UML:…-->` で置く。組み立て
 | 1 書き手の主語 | ページの形：記事・原典の訳・記事でないページ（棚・道案内・測った結果） | 記事は「この記事は AI（…）が調査し、判断し、執筆しています。」、訳は「この訳は AI（…）によるものです。」、記事でないページは主語だけ変える（「並べ方と一行の説明は AI（…）が書いています。」）（writing.md §6-8 の 1） | This article is researched, judged and written by an AI (…)。英語版は「translated from the Japanese original by Claude」を添える | 雛形に手書き | ページの形を決める印もデータも無い。記事でないページの主語の文は一枚ずつ違う |
 | 1 書き手のモデル名 | 正本と雛形に触れた commit の trailer | いちばん多いモデル。ほかのモデルや名の無い commit があれば「ほか」、記録が無ければ「Claude。モデルの記録はありません」（`scripts/count-band-models.py`） | and others ／ Claude; no record of the model | 雛形に手書き。道具が数えて照らし、`--fix` で雛形を直す | trailer にモデル名を書かない今の決まりとかみ合わない（INBOX・2026-12-17） |
 | 1 最終更新 | 正本・雛形・差し込む部品（要約・概念ページの部品・束ねるカード）の git の履歴。未 commit の直しがあれば今日 | `pd/scripts/build-reader-lp.py` が `<!--UPDATED-->` を埋める | Last updated: | 生成 | ― |
-| 2 最終レビュー | `pd/content/reviews.json` | `pd/scripts/review_log.py`（add で足す）。生成が `<!--LAST-REVIEW-->` を埋める（日本語だけ） | Last review: … | 日本語は生成。英語版は雛形に手書き | 英語版の生成が無い（`review_log.py` は日本語の文だけを作る） |
+| 2 最終レビュー | `pd/content/reviews.json` | `pd/scripts/review_log.py`（add で足す）。生成が `<!--LAST-REVIEW-->` を埋める（日本語だけ） | Last review: … | 日本語は生成。英語版は雛形に手書き | 英語版の生成が無い（`review_log.py` は日本語の文だけを作る）。台帳に英語版の行が無く、受けたと書く英語版 2 枚（love-driven-dev-en・psychological-safety-en）は台帳に裏が無い。検査は数を知らせるだけ（段 B） |
 | 3 状態 | head の印 `pd-page-status`（draft・beta） | draft は「状態：🚧 <b>工事中</b>です。」、beta は「状態：<b>随時更新中（ベータ版）</b>です。」（§6-7） | Status: <b>Updated over time (beta)</b>. | 雛形に手書き。帯の文と印を検査が照らし、止める | 文に添え書きのある 1 枚（工事中の目標の時期）。添え書きは注記へ移すか、決まりに入れるかを決める |
-| 4 正本 | 正本の md。md が無いページはその html。原典の訳のページは対訳の正本（§6-8 の 4・訳の行）。データから作るページは、そのデータのファイル（2026-12-18 に足した） | 生成の道具の、ページごとの原稿の指定から引く。対訳の正本は、訳のページの原稿の指定に無いので、別に持つ | Source: <a>the English manuscript on GitHub</a> | 雛形に手書き。検査（`scripts/check-page-kinds.py`）はリンク先が repo にあるかだけを見る | 検査が決まりを照らしていない（手で照らした 199 枚は全部合う：原稿 171・対訳 27・データ 1）。対訳の正本の置き場が無い |
+| 4 正本 | 正本の md。md が無いページはその html。原典の訳のページは対訳の正本（§6-8 の 4・訳の行）。データから作るページは、そのデータのファイル（2026-12-18 に足した） | 生成の道具の、ページごとの原稿の指定から引く。対訳の正本は、訳のページの原稿の指定に無いので、別に持つ | Source: <a>the English manuscript on GitHub</a> | 雛形に手書き。検査（`scripts/check-page-kinds.py`）が、生成の道具のページの表（pd の `PAGES`・cs の `PAGES`）と原稿の印から指すべきファイルを引いて照らし、止める（段 B・2026-12-18） | 対訳の正本は、訳のページの原稿の `<!--JA-TEXT:…-->` が指すファイル。データから作るページは、原稿に `<!--正本:…-->` を置く（生成は出さない）。段 B で照らして 1 枚（ジェームズの I と Me の訳）が原稿を指していたので、対訳へ直した |
 | 5 注記 | ページ特有の事情の文 | 手書き（§6-8 の 5）。文責の印と照らす（検査が止める） | Note: | 雛形に手書き | 生成しない部品 |
 
 帯の当たる範囲：今、帯があるのは 204 枚（pd の生成 199・cs の生成 3（`cs/scripts/build-reader-th.py`）・手書き 2（gravity-love・archive/energy-flow））。帯の無い公開ページが 12 枚ある（HOME・cs・as・ks の入口と一覧・ks の読み物と記録・cs の五段階・感情の球・原典の写し）。帯をどのページに置くかは決まっていない（段 C で pjdhiro が決める）。

@@ -160,11 +160,55 @@ def status_err(f, s):
     return None
 
 
+def _load(path, name):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(name, path)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+_EXPECTED = None
+
+
+def expected_sources():
+    """帯の「正本」の行が指すべきファイル（設計書 §10.2 の 4。2026-12-18）。出力のページ（REPO からの相対）→ 正本（同）。
+    生成のページは、生成の道具の原稿。原稿に <!--JA-TEXT:…-->（原典の訳）か <!--正本:…-->（データから作るページ）があれば、それが指すファイル。
+    生成の外の手書きのページは、そのページの html。"""
+    global _EXPECTED
+    if _EXPECTED is not None:
+        return _EXPECTED
+    out = {}
+    for sub, mod in (("pd", "build-reader-lp.py"), ("cs", "build-reader-th.py")):
+        root = os.path.join(REPO, sub)
+        if sub == "pd":
+            pairs = [(str(p[2]), str(p[0])) for p in _load(os.path.join(root, "scripts", mod), "_band_pd").PAGES]
+        else:
+            # cs の道具は yaml を読み込むので、読み込まずに PAGES の表だけを引く
+            t = open(os.path.join(root, "scripts", mod), encoding="utf-8").read()
+            blk = re.search(r"^PAGES = \{(.*?)^\}", t, re.S | re.M).group(1)
+            pairs = [(os.path.join(root, "reader", k + ".html"), os.path.join(root, v))
+                     for k, v in re.findall(r'"([^"]+)":\s*"([^"]+)"', blk)]
+        for o, md in pairs:
+            src = md
+            try:
+                body = open(md, encoding="utf-8").read()
+            except OSError:
+                body = ""
+            mk = re.search(r"<!--(?:JA-TEXT|正本):([^>]+?)-->", body)
+            if mk:
+                src = os.path.normpath(os.path.join(os.path.dirname(md), mk.group(1).strip()))
+            out[os.path.relpath(o, REPO)] = os.path.relpath(src, REPO)
+    _EXPECTED = out
+    return out
+
+
 def property_notices(paths):
     """§10 の決まりの表の照らし（段 1）。止めずに、食い違いを種類ごとに返す。paths は REPO からの相対パス。"""
     out = {"注記「依頼して作りました」があるのに claude-request でない": [],
            "しっくり感の記録があるのに claude-* のまま": [],
-           "帯の「正本」のリンク先が repo に無い": []}
+           "帯の「正本」のリンク先が repo に無い": [],
+           "帯の「正本」のリンク先が、決まりの正本と違う": []}
     shikkuri = set()
     try:
         rv = json.load(open(os.path.join(REPO, "pd", "content", "reviews.json"), encoding="utf-8"))
@@ -183,6 +227,10 @@ def property_notices(paths):
         for src in SOURCE_RE.findall(s):
             if not os.path.exists(os.path.join(REPO, src)):
                 out["帯の「正本」のリンク先が repo に無い"].append(f"{rel} → {src}")
+                continue
+            want = expected_sources().get(rel, rel)
+            if src != want:
+                out["帯の「正本」のリンク先が、決まりの正本と違う"].append(f"{rel} → {src}（決まり：{want}）")
     return out
 
 
@@ -218,6 +266,21 @@ def main():
     pn = property_notices([os.path.relpath(f, REPO) for f in files()] + other_files())
     for k, v in pn.items():
         errs += [f"{x}：{k}（§10.1）" for x in v]
+    # 英語版の最終レビューの行は手書きで、台帳（pd/content/reviews.json）に英語版の行が無い（§10.2 の 2・2026-12-18）。
+    # 台帳に無いのに受けたと書く帯を数えるだけにし、0 になったら止める検査に上げる
+    try:
+        led = set(json.load(open(os.path.join(REPO, "pd", "content", "reviews.json"), encoding="utf-8")).get("pages", {}))
+    except (OSError, ValueError):
+        led = set()
+    enr = []
+    for f in files():
+        if not re.search(r"-en\.html$", f):
+            continue
+        m = re.search(r"Last review:\s*([^<]*)", open(os.path.join(ROOT, f), encoding="utf-8").read())
+        if m and not m.group(1).strip().lower().startswith("none yet") and os.path.basename(f) not in led:
+            enr.append(f)
+    if enr:
+        print(f"知らせ：英語版の帯の最終レビューが、台帳 reviews.json に無いのに受けたと書いている {len(enr)} 件（§10.2。止めない）：{', '.join(enr)}")
     if warns:
         print(f"知らせ：値を決めていないページのナレッジタイプの印（pd-knowledge-type）が無い {len(warns)} 件（ROLE_PENDING。止めない）")
     if errs:
