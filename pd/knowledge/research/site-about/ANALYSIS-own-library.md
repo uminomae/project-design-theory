@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | A 語の概念ページ（部品の様式どおり） | 4 | falling（Falling とは）・holding（抱持とは）・protected-holes（恐れの種類とは）・knowledge-trust（知への信頼とは） | 〇〇とは | 標準ライブラリと同じ部品の章立て。これまでどう言われてきたか／どこから来たか／なぜ切り出されたか／陰に隠れる細かな事柄／一旦どう定義するか／創造の5段階にあてはめると／発達の段階によって／保持論点／作り方／出典 |
 | B 語の概念ページ（様式の外） | 1 | gravity-well（重力の井戸とは） | 〇〇とは | たとえの説明の章立て。何を描いた絵か／性質／なぜたとえに使うのか／どこまでが事実で、どこからがたとえか。「ざっくりいうと」が無い |
-| C 語を名乗る読み物 | 4 | production-apparatus（生産装置の変化）・good-self-destruction（良いの自滅）・information-processing-patterns（情報処理のデザインパターン）・man（このサイトの man） | 名詞 | 語の説明のあと、例や型を並べる。良いの自滅は「集めている途中」、man は説明書の形 |
+| C 語を名乗る読み物 | 4 | production-apparatus（生産装置の変化）・good-self-destruction（良いの自滅）・information-processing-patterns（情報処理のデザインパターン）・man（数学の関数の man） | 名詞 | 語の説明のあと、例や型を並べる。良いの自滅は「集めている途中」、man は説明書の形 |
 | D 問いを追う見立て | 6 | comprehension-debt（昔から積もった理解負債は、AI で清算されるのか）・capacity-after-ai（AI の時代に、差になるスキルは何か）・gravity-love（愛は、重力に似ていないか）・three-and-seven（なぜ 3 と 7 だけが特別なのか）・no-road-ahead（時間の向き - 僕の前に道はない）・emotion-sphere（感情は何に駆られて動くのか） | 問い（〜か） | 問いを章ごとに分けて追う。章の題も問いが多い。three-and-seven は番号付きの章 |
 | E 構造の類似の試し | 5 | zen-circle-hs（禅の円を、高校の数学で読む）・euler-unfolded（オイラーの等式が、たたんだもの）・julia-potential（起業家の漸化式と、ジュリア集合）・julia-potential-hs（起業家の進み方と、ジュリア集合の式）・fundamental-theorem-of-algebra-analogy（代数学の基本定理から、構造の類似を考える） | A と B／A から B を | 数学の対象と、このサイトの語を当てて読む。当たらない所の章を持つものと、持たないものがある |
 | F 外の見方を一つの軸でつなぐ | 4 | fear-stages-personality（恐れから、自我の発達段階と性格をつないでみる）・stages-defense（自我の発達段階と心理的防衛機制）・via-vulnerability（脆弱性から、全体を知る）・self-stage-circle（能動・受動と Falling を、自他と認知の円に置く（試し）） | 〜から〜を／A と B | 仮定と仮説を先に置くもの（fear-stages-personality）、図が主のもの（self-stage-circle）がある |
@@ -53,7 +53,7 @@
 | 2 仮説 | 2 | production-apparatus（生産装置の変化）・no-road-ahead（時間の向き - 僕の前に道はない） |
 | 3 仮説（構造類似） | 5 | euler-unfolded（オイラーの等式が、たたんだもの）・julia-potential（起業家の漸化式と、ジュリア集合）・fundamental-theorem-of-algebra-analogy（代数学の基本定理から、構造の類似を考える）・three-and-seven（なぜ 3 と 7 だけが特別なのか）・gravity-love（愛は、重力に似ていないか） |
 | 4 pjdhiro の問いに対して、Claude の責任で調査したもの | 2 | comprehension-debt（昔から積もった理解負債は、AI で清算されるのか）・capacity-after-ai（AI の時代に、差になるスキルは何か） |
-| 5 アダプタ | 5 | fear-stages-personality（恐れから、自我の発達段階と性格をつないでみる）・stages-defense（自我の発達段階と心理的防衛機制）・self-stage-circle（能動・受動と Falling を、自他と認知の円に置く（試し））・emotion-sphere（感情は何に駆られて動くのか）・man（このサイトの man） |
+| 5 アダプタ | 5 | fear-stages-personality（恐れから、自我の発達段階と性格をつないでみる）・stages-defense（自我の発達段階と心理的防衛機制）・self-stage-circle（能動・受動と Falling を、自他と認知の円に置く（試し））・emotion-sphere（感情は何に駆られて動くのか）・man（数学の関数の man） |
 | 6 何かのサブモジュール | 6 | ldd-creation・ldd-physics・ldd-viewpoints（Love駆動開発の章を分けたもの）・zen-circle-hs（オイラーの等式が、たたんだもの のやさしい版）・julia-potential-hs（起業家の漸化式と、ジュリア集合 のやさしい版）・information-processing-patterns（情報処理のデザインパターン。冒頭に「語の定義は概念ページ『情報処理とは』が受け持つ」とある） |
 
 仕分けの理由（Claude）：
@@ -96,7 +96,7 @@
   迷う所：「脆弱性とは」を一般語として書くか、このサイトの読みとして書くか。分けると、ほかの 15 枚から来るリンクと錨（vk-questions など）の行き先を直す。
 
   決めた（2026-12-16）：「脆弱性とは」は一般の語として書き、標準ライブラリにする。その下に、アダプタ的なもの（このサイトの読み・使い方につなぐ子）が派生してよい。今のページは、表の案のとおり三つに分ける（決めた・2026-12-16）：脆弱性とは（標準ライブラリ・新）／脆弱性から、全体を知る（自作ライブラリ）／見つめる問いと使う先（やり方・新）。「脆弱性から、全体を知る」は、分けてみてアダプタ寄り（脆弱性とはから派生し、このサイトの使い方につなぐ子）なら、アダプタにしてもよい（pjdhiro）。分けた（2026-12-17）：新しい二枚は vulnerability（脆弱性とは）と vulnerability-questions（脆弱性を見つめる問いと、使う先）。分けた今のページは、手法の名と論拠が背骨で、外の論は論拠として並ぶので、今は自作ライブラリに置く（pjdhiro・2026-12-17・決めた）。ただし脆弱性はアダプタにもなりうる（とくに心の弱さ）ので、その含みを閉じず、工事中で残す（同）。
-- man（このサイトの man）：アダプタのまま（pjdhiro・2026-12-16）。一般の数学の関数の説明書に、このサイトで開いた前提を書き足す形で、一般の語の誤解を解く・足す・補う。標準ライブラリを、このサイトの自作ライブラリのように使えるようにするもの。これでアダプタの元に、標準ライブラリも入った。
+- man（数学の関数の man）：アダプタのまま（pjdhiro・2026-12-16）。一般の数学の関数の説明書に、このサイトで開いた前提を書き足す形で、一般の語の誤解を解く・足す・補う。標準ライブラリを、このサイトの自作ライブラリのように使えるようにするもの。これでアダプタの元に、標準ライブラリも入った。
 
 迷う例の四つは、これで決まった。
 
