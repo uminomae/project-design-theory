@@ -402,7 +402,9 @@ body.is-scrolled #hero::before {
     font-size: clamp(0.72rem, 1vw, 0.8rem);
 }
 
-.hero-gallery__action:is(:hover, :focus-visible) > span:first-child {
+/* 問いの文字も押す所なので、ポイントしたときは行き先の題と同じく下線を出す（2026-12-17） */
+.hero-gallery__action:is(:hover, :focus-visible) > span:first-child,
+.hero-gallery__title:hover {
     text-decoration: underline;
     text-underline-offset: 0.25em;
 }
