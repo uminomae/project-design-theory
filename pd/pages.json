@@ -3855,7 +3855,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "draft",
-   "version": "1.024",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -3873,7 +3873,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "draft",
-   "version": "1.050",
+   "version": "1.052",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
