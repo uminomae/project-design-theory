@@ -123,7 +123,8 @@ def templates(page):
 
 def pages():
     known = set(git("ls-files").split("\n"))
-    for pat in ("pd/reader/*.html", "pd/translations/*.html", "cs/reader/*.html"):
+    # 生成の外の手書きの帯のページ（感情の球・ks の読み物）も数える（DESIGN-page-kinds.md §10.2・2026-12-18）
+    for pat in ("pd/reader/*.html", "pd/translations/*.html", "cs/reader/*.html", "pd/content/experiments/*.html", "ks/*.html"):
         for p in sorted(glob.glob(os.path.join(REPO, pat))):
             rel = os.path.relpath(p, REPO)
             if rel in known:
@@ -133,18 +134,17 @@ def pages():
 def rows():
     for rel in pages():
         s = open(os.path.join(REPO, rel), encoding="utf-8").read()
-        b = BAND_RE.search(s)
-        if not b:
-            continue
-        band = b.group(1)
-        en = bool(EN.search(band)) and not JA.search(band)
-        m = (EN if en else JA).search(band)
-        if not m:
-            continue
-        srcs = [x for x in SOURCE_RE.findall(band) if os.path.exists(os.path.join(REPO, x))]
-        paths = srcs + templates(rel)
-        models, unnamed = tally(paths)
-        yield rel, m.group(1), expected(models, unnamed, en), models, unnamed, paths
+        # 日英が一枚の html のページ（ks）は、帯が言語ごとに二つある。どれも数える
+        for b in BAND_RE.finditer(s):
+            band = b.group(1)
+            en = bool(EN.search(band)) and not JA.search(band)
+            m = (EN if en else JA).search(band)
+            if not m:
+                continue
+            srcs = [x for x in SOURCE_RE.findall(band) if os.path.exists(os.path.join(REPO, x))]
+            paths = srcs + templates(rel)
+            models, unnamed = tally(paths)
+            yield rel, m.group(1), expected(models, unnamed, en), models, unnamed, paths
 
 
 def main():
@@ -164,13 +164,13 @@ def main():
             for p in tpl or [rel]:
                 f = os.path.join(REPO, p)
                 s = open(f, encoding="utf-8").read()
-                b = BAND_RE.search(s)
-                if not b:
-                    continue
-                old = b.group(0)
-                new = old.replace(f"AI（{now}）", f"AI（{want}）").replace(f"AI ({now})", f"AI ({want})")
-                if new != old:
-                    open(f, "w", encoding="utf-8").write(s.replace(old, new, 1))
+                t = s
+                for b in BAND_RE.finditer(s):
+                    old = b.group(0)
+                    new = old.replace(f"AI（{now}）", f"AI（{want}）").replace(f"AI ({now})", f"AI ({want})")
+                    t = t.replace(old, new, 1)
+                if t != s:
+                    open(f, "w", encoding="utf-8").write(t)
                     print(f"  直した：{p}")
 
 
