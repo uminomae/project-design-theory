@@ -18,6 +18,7 @@ pjdhiro が自分のしっくり感でレビューすべきページを、ここ
 | 2026-12-14 | エフェクチュエーションを実際にやるときの、細かな知識（`pd/reader/psyche-effectuation.html`）。概念ページ「エフェクチュエーションとは」から指すノート | `pd/knowledge/research/psyche-effectuation/READER-psyche-effectuation.md` | ver. 1.009（develop 57e4e2c86。原則ごとに、問い・一般の知識・頼める人・このサイトでは〔やり方と説明に分けた〕の表で、関わる知識の在りかを案内する形に組み直した。成功の正解を示さない）。main は ver. 1.006 まで出ている。日本語だけ・工事中・noindex | 「pjdhiro は…と見ています」の三か所（意思決定の論・駆動源の表に結んだ内面の謎・やっている人の一人として中から書く）の言い方／違う層の章と「このサイトの地図で見ると」の置き方／原則ごとの表の Claude の読みとずれ／表の主旨を先に定め直す（12-15 に、主旨を定めずに作った表と分かった）。最初の印象のカードは置かない（12-15） | |
 | 2026-12-18 | 内発的動機とは（`pd/reader/intrinsic-motivation.html`）。標準ライブラリ | `pd/knowledge/research/intrinsic-motivation/READER-intrinsic-motivation.md` | main 3f2219092。工事中・noindex。12-18 に二枚に分け、誤解の章を下のページへ移した。ChatGPT のレビューは予約帳（`docs/tools/chatgpt-review-queue.md`）で待ち | 定義と、このサイトでの読み（欠けの駆動が生む渦の一つ）。章「よくある誤解」の解説の段とカードが、分けた先へ迷わず渡せるか | |
 | 2026-12-18 | 内発的動機の誤解を、欠けの駆動で解く（`pd/reader/intrinsic-motivation-misreadings.html`）。アダプタ・新しいページ | `pd/knowledge/research/intrinsic-motivation/READER-intrinsic-motivation-misreadings.md` | main 3f2219092。工事中・noindex。ChatGPT のレビューも待ち | 七つの誤解の立て方と、今の答え（理想の向きだけを内発的動機と呼ぶところで誤解が起き、善悪の判断が源泉）。読者に出してよいか | |
+| 2026-12-18 | このサイトのページの種類（`pd/reader/site-architecture.html`） | `pd/knowledge/research/site-about/READER-site-architecture.md` | develop 3294afbb8 の時点で ver. 1.071。工事中・noindex。main には送らない | おまけ「ゲームワールドモデルで読む」の辞書の名前（Claude の案：世界の案内・攻略法・世界の仕様・ステータス画面ほか）。あわせて、魔導書の章と二つのたとえを別々に並べた形と、まとめの章 |  |
 
 ## 低
 
