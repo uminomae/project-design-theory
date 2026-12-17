@@ -4,8 +4,8 @@
 - ナレッジタイプの印 <meta name="pd-knowledge-type">（ソフトウェアのたとえの種類）が一つあり、値が決まりの中にある。
   pd・cs・as・ks の全部で止める。値を決めていないページ（ROLE_PENDING）だけは、知らせるだけ。
 - 値の一覧（ROLES）は、設計図書 §4 の表の「印の値」の列と同じでなければ止める。
-- 置き場の印 <meta name="pd-knowledge-place">（層 1・§4.0。2026-12-17）は、あれば一つで、値が決まりの中にある。
-  無いページは本体（src）と読む。置き場の値の一覧（PLACES）も、設計図書 §4.0 の表と同じでなければ止める。
+- 置き場の印 <meta name="pd-knowledge-place">（層 1・§4.0。2026-12-17）が一つあり、値が決まりの中にある。
+  本体（src）のページにも書く（2026-12-17 に決めた。印が無いページは止める）。置き場の値の一覧（PLACES）も、設計図書 §4.0 の表と同じでなければ止める。
   置き場が外（outside）と、ナレッジタイプが outside とは、必ず組になる。
 - やり方の紹介の目印 <meta name="pd-page-subject" content="pjdhiro-method">（2026-12-13）を持つページは、
   <body> にも data-page-subject="pjdhiro-method" を持つ。
@@ -70,9 +70,9 @@ def places(s):
 
 
 def place(s):
-    """置き場の値。印が無ければ本体（src）。"""
+    """置き場の値。印が一つでなければ ?。"""
     p = places(s)
-    return p[0] if len(p) == 1 else ("src" if not p else "?")
+    return p[0] if len(p) == 1 else "?"
 
 
 def role_err(f, s):
@@ -80,8 +80,8 @@ def role_err(f, s):
     if len(r) != 1 or r[0] not in ROLES:
         return f"{f}：pd-knowledge-type が一つでないか、値が決まりの外（{r}）"
     p = places(s)
-    if len(p) > 1 or (p and p[0] not in PLACES):
-        return f"{f}：pd-knowledge-place が二つ以上か、値が決まりの外（{p}）"
+    if len(p) != 1 or p[0] not in PLACES:
+        return f"{f}：pd-knowledge-place が一つでないか、値が決まりの外（{p}）"
     if (place(s) == "outside") != (r[0] == "outside"):
         return f"{f}：置き場の外（pd-knowledge-place outside）と、ナレッジタイプの outside が組になっていない"
     return None

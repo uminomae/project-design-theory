@@ -64,7 +64,7 @@ def main():
     for pl in PLACE_ORDER:
         n = [pc[(pl, v)] for v in vs]
         print(f"| {pl} | " + " | ".join(str(x) if x else "" for x in n) + f" | {sum(n)} |")
-    print("空きの升は、その組が出てこないもの。印の無いページは本体（src）と数える。")
+    print("空きの升は、その組が出てこないもの。")
 
 
 if __name__ == "__main__":
