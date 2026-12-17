@@ -1,6 +1,6 @@
 # 目撃者とは
 
-<!-- 下書き（2026-12-18）。まだ組み立てにも穴の表にも入れていない。読者に出すかは pjdhiro が決める。種類は標準ライブラリ（std-lib）。材料と照合の状態は同じディレクトリの README.md。 -->
+<!-- 工事中（2026-12-18）。reader/witness.html に組み立てる（noindex）。読者に出すかは pjdhiro が決める。種類は標準ライブラリ（std-lib）。材料と照合の状態は同じディレクトリの README.md。 -->
 
 <div class="reader-lead glow-card" id="wt-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>瞑想や心の本で、「目撃者」という語に出会うことがあります。考えや感じを、少し離れて眺めている何か、という意味で使われます。ケン・ウィルバーは、この語を「the Witness」と書いて、よく使った書き手です。</p>

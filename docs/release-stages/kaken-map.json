@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 204,
-  "mapped_pages": 121,
+  "pages": 205,
+  "mapped_pages": 122,
   "sho": 296,
   "touched": 44,
   "chu": 66,
@@ -61,6 +61,7 @@
         "love-history",
         "nondual",
         "shikan",
+        "witness",
         "zen-circle-hs"
        ]
       },
@@ -2540,6 +2541,7 @@
   "emotional-processing": "感情処理とは",
   "self-other-boundary": "自他境界とは",
   "shikan": "止観とは",
+  "witness": "目撃者とは",
   "witness-and-code": "自己は計算機科学で記述するとどうなるのか",
   "soft-skills": "ソフトスキル・非認知能力とは",
   "stages-defense": "自我の発達段階と心理的防衛機制",

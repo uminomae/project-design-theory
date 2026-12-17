@@ -182,6 +182,7 @@
     "https://uminomae.github.io/project-design-theory/reader/vulnerability.html",
     "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness.html",
     "https://uminomae.github.io/project-design-theory/reader/zen-circle-hs.html",
     "https://uminomae.github.io/project-design-theory/translations/buckle-history-of-civilization-ja.html",
     "https://uminomae.github.io/project-design-theory/translations/carus-onslaught-on-necessity-ja.html",
@@ -2597,6 +2598,8 @@
     "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness.html",
     "https://uminomae.github.io/project-design-theory/reader/zen-circle-hs.html",
     "https://uminomae.github.io/project-design-theory/translations/buckle-history-of-civilization-ja.html",
     "https://uminomae.github.io/project-design-theory/translations/carus-onslaught-on-necessity-ja.html",
@@ -4831,7 +4834,7 @@
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "status": "draft",
-   "version": "1.033",
+   "version": "1.034",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -4872,6 +4875,7 @@
     "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability.html",
     "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness.html",
     "https://uminomae.github.io/project-design-theory/translations/william-james-self-ja.html"
    ]
   },
@@ -5828,7 +5832,30 @@
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html"
    ],
-   "calls": []
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/witness.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/witness.html",
+   "path": "pd/reader/witness.html",
+   "title": "目撃者とは | Project Design",
+   "lang": "ja",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "status": "draft",
+   "version": "1.006",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-self.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan.html"
+   ]
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/zen-circle-hs.html",
