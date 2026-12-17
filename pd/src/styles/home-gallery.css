@@ -153,6 +153,7 @@
 }
 
 /* 開いたときの始まり：大きい題を見せて消し、入れ替わるように図を出す（html.home-intro は <head> のスクリプトが付け、src/ui/hero-intro.js が外す。2026-12-16）。
+   題を見せる時間は 2026-12-17 に 2 秒伸ばした（出る 0.9 秒・消える 1 秒はそのまま）。
    fill は backwards にして、JavaScript が動かなくても、動きが済めば最後の状態に落ちる。 */
 .hero-intro {
     display: none;
@@ -174,21 +175,21 @@
     line-height: 1.05;
     text-align: center;
     pointer-events: none;
-    animation: home-intro-title 3.6s ease both;
+    animation: home-intro-title 5.6s ease both;
 }
 
 .home-intro #hero :is(.hero-masthead, .hero-gallery) {
-    animation: home-intro-in 1.1s ease 2.9s backwards;
+    animation: home-intro-in 1.1s ease 4.9s backwards;
 }
 
 .home-intro #hero .hero-notice {
-    animation: home-intro-in 1.3s ease 3.3s backwards;
+    animation: home-intro-in 1.3s ease 5.3s backwards;
 }
 
 @keyframes home-intro-title {
     0% { opacity: 0; filter: blur(4px); }
-    25% { opacity: 1; filter: blur(0); }
-    72% { opacity: 1; filter: blur(0); }
+    16% { opacity: 1; filter: blur(0); }
+    82% { opacity: 1; filter: blur(0); }
     100% { opacity: 0; filter: blur(6px); visibility: hidden; }
 }
 
