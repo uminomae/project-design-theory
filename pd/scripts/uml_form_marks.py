@@ -200,8 +200,10 @@ def tests(md):
 
 
 def instances(md):
-    name = one(md, "instances")
-    rest = md.split(f"<!--UML:instances {name}-->", 1)[1]
+    raw = one(md, "instances")
+    rest = md.split(f"<!--UML:instances {raw}-->", 1)[1]
+    # 二つ目の欄（2026-12-18）：章が時の順でないときの並びの説明。無ければ時の順
+    name, _, order = (x.strip() for x in raw.partition("|"))
     out = []
     for sec in re.split(r"^## ", rest, flags=re.M)[1:]:
         head = sec.split("\n", 1)[0].strip()
@@ -216,7 +218,7 @@ def instances(md):
         out.append((head, slots))
     if not out:
         raise ValueError("instances の印のあとに章が無い")
-    return {"name": name, "instances": out}
+    return {"name": name, "instances": out, "order": order}
 
 
 # ── 図（段 6・2026-12-17）。どれも印と表・章から描く。ページに開いて置く（concept-figures.json の from_uml）
@@ -330,17 +332,29 @@ def draw_tests(t):
 
 
 def draw_instances(r):
-    """同じ型の、時ごとの姿（左から時の順。手で置いた枠の値を添える）"""
-    W, cols, bw, bh = 1200, 5, 220, 120
+    """同じ型の、時ごとの姿（左から時の順。手で置いた枠の値を添える）。章が時の順でなければ、印の二つ目の欄の並び"""
+    W, cols, bw = 1200, 5, 220
     n = len(r["instances"])
     rows = (n + cols - 1) // cols
-    b = [_t(W / 2, 34, f"名前に下線：実例（同じ型「{r['name']}」の時ごとの姿）。左から時の順。橙の「=」は枠の値", 15, fill=MUTE)]
+    wrap = lambda x, w: [x[j:j + w] for j in range(0, len(x), w)]
+    body = [wrap(h, 13)[:3] for h, _ in r["instances"]]
+    slots = [[ln for a, v in sl for ln in wrap(f"{a} = {v}", 14)] for _, sl in r["instances"]]
+    top = 50 + 20 * max(len(x) for x in body) + 8
+    o = r.get("order")
+    new = bool(o) or any(len(f"{a} = {v}") > 14 for _, sl in r["instances"] for a, v in sl)
+    bh = max(120, top + 20 * max((len(x) for x in slots), default=0) + 4) if new else 120
+    head = (f"名前に下線：実例（同じ型「{r['name']}」の姿）。左から{o}。橙の「=」は枠の値" if o
+            else f"名前に下線：実例（同じ型「{r['name']}」の時ごとの姿）。左から時の順。橙の「=」は枠の値")
+    b = [_t(W / 2, 34, head, 15, fill=MUTE)]
     for i, (h, sl) in enumerate(r["instances"]):
         x, y = 20 + (i % cols) * (bw + 15), 60 + (i // cols) * (bh + 60)
         b += [_box(x, y, bw, bh, fill="#ffffff" if sl else "#f8fafc", sw=2 if sl else 1.2),
               _t(x + bw / 2, y + 26, f"{i + 1} : {r['name']}", 16, weight="bold", deco="underline")]
-        b += [_t(x + bw / 2, y + 50 + k * 20, h[j:j + 13], 13, fill="#475569") for k, j in enumerate(range(0, len(h), 13)) if k < 3]
-        b += [_t(x + 12, y + bh - 12 - k * 20, f"{a} = {v}", 14, "start", fill=WARM) for k, (a, v) in enumerate(sl)]
+        b += [_t(x + bw / 2, y + 50 + k * 20, ln, 13, fill="#475569") for k, ln in enumerate(body[i])]
+        if new:
+            b += [_t(x + 12, y + top + 12 + k * 20, ln, 14, "start", fill=WARM) for k, ln in enumerate(slots[i])]
+        else:  # 今までの図（時の順・短い値）は、今までどおり下から置く
+            b += [_t(x + 12, y + bh - 12 - k * 20, f"{a} = {v}", 14, "start", fill=WARM) for k, (a, v) in enumerate(sl)]
         if i % cols != cols - 1 and i < n - 1:
             b.append(f'<path d="M{x + bw},{y + bh / 2} L{x + bw + 15},{y + bh / 2}" stroke="#94a3b8" stroke-width="2"/>')
     return _svg(W, 60 + rows * (bh + 60), b)
@@ -423,9 +437,10 @@ def props(md):
                if t.get("from_items") else "tests の印のあとの最初の章の見出し・太字で始まる箇条・表の 1 列目")
     elif "<!--UML:instances " in md:
         r = instances(md)
-        out = ["図の種類：UML のオブジェクト図（同じ型の、時ごとの姿）",
+        o = r.get("order") or "時の順"
+        out = ["図の種類：UML のオブジェクト図（同じ型の、" + ("時ごとの姿）" if o == "時の順" else f"姿を{o}に並べる）"),
                "ページの種類（ナレッジタイプ）：記録（instances の印）",
-               f"型：「{r['name']}」", "姿（時の順）：" + _q(i[0] for i in r["instances"])]
+               f"型：「{r['name']}」", f"姿（{o}）：" + _q(i[0] for i in r["instances"])]
         slots = [f"{k} = {v}" for _, s in r["instances"] for k, v in s]
         if slots:
             out.append("枠の値：" + _q(slots))
