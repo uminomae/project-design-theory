@@ -1264,25 +1264,25 @@
       "zoom_title": "抱持のクラス図"
     },
     {
-      "id": "intrinsic-motivation-definition",
+      "id": "intrinsic-motivation-uml",
       "page": "intrinsic-motivation",
-      "anchor": "READER-intrinsic-motivation.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
-      "purpose": "内発的動機を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "anchor": "READER-intrinsic-motivation.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
       "prompt": null,
       "inputs": [
-        "READER-intrinsic-motivation.md の UML の印（<!--UML:…-->）"
+        "READER-intrinsic-motivation.md の UML の印と表・章"
       ],
       "status": "live",
-      "image": "../assets/img/concept-intrinsic-motivation-definition.svg",
-      "alt": "「内発的動機」を具体のクラスとして描き、欠けに動かされる駆動の下位に置き、する理由・置き場・向きの三つの属性と、躁的防衛・無動機・外発的動機との区別、自我の発達段階への線、四つの制約を添えた図。",
-      "caption": "内発的動機を一つのクラスとして見る（ページの印から描いた図）",
+      "image": "../assets/img/uml-intrinsic-motivation.svg",
+      "alt": "«interface» 誤解を、欠けの駆動で解くの図。操作は三つ：足場になる理論の言葉・原典に書かれていること・Love駆動開発の見方では。内発的動機の七つの誤解が、点線と白い三角で、この約束を満たす。",
+      "caption": "誤解を欠けの駆動で解く約束と、それを満たす七つの誤解（表と章から描いた図）",
       "reading": null,
-      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
-      "updated": "2026-12-17",
-      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "内発的動機のクラス図"
+      "zoom_title": "七つの誤解の図"
     },
     {
       "id": "knowledge-trust-definition",
