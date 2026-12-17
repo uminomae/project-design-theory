@@ -9,6 +9,9 @@
   置き場が外（outside）と、ナレッジタイプが outside とは、必ず組になる。
 - 文責の印 <meta name="pd-knowledge-authorship">（§4.1。2026-12-17）が一つあり、値が決まりの中にある。
   人間（pjdhiro）のチェックがどこまで入っているかの物差し。外（outside）のページは outside と組になる。
+- ページのプロパティの照らし（§10 の決まりの表・移行の段 1。2026-12-17）：数を知らせるだけで止めない。--list で当たった所も出す。
+  数が 0 になったものから止める検査に上げる。照らすのは、帯の注記「依頼して作りました」と文責の claude-request、
+  レビューの台帳（pd/content/reviews.json）のしっくり感と文責の claude-*、帯の「正本」のリンク先が repo にあるか。
 - やり方の紹介の目印 <meta name="pd-page-subject" content="pjdhiro-method">（2026-12-13）を持つページは、
   <body> にも data-page-subject="pjdhiro-method" を持つ。
 
@@ -18,6 +21,7 @@
 （cs/knowledge/raw/ の Shift_JIS の HTML など）は公開されないので見ない（2026-12-17）。
 """
 import glob
+import json
 import os
 import re
 import subprocess
@@ -126,6 +130,40 @@ def design_roles(head="| 種類 | 印の値 |"):
     return vs
 
 
+def authorship(s):
+    a = re.findall(r'<meta name="pd-knowledge-authorship" content="([^"]*)">', s)
+    return a[0] if len(a) == 1 else "?"
+
+
+SOURCE_RE = re.compile(r'(?:正本：|Source:\s*)<a href="https://github\.com/uminomae/project-design-theory/blob/[^/"]+/([^"#?]+)"')
+
+
+def property_notices(paths):
+    """§10 の決まりの表の照らし（段 1）。止めずに、食い違いを種類ごとに返す。paths は REPO からの相対パス。"""
+    out = {"注記「依頼して作りました」があるのに claude-request でない": [],
+           "しっくり感の記録があるのに claude-* のまま": [],
+           "帯の「正本」のリンク先が repo に無い": []}
+    shikkuri = set()
+    try:
+        rv = json.load(open(os.path.join(REPO, "pd", "content", "reviews.json"), encoding="utf-8"))
+        for page, es in rv.get("pages", {}).items():
+            if any(e.get("kind") == "shikkuri" for e in es):
+                shikkuri.add(os.path.join("pd", "reader", page))
+    except (OSError, ValueError):
+        pass
+    for rel in paths:
+        s = open(os.path.join(REPO, rel), encoding="utf-8").read()
+        a = authorship(s)
+        if "依頼して作りました" in s and a != "claude-request":
+            out["注記「依頼して作りました」があるのに claude-request でない"].append(f"{rel}（{a}）")
+        if rel in shikkuri and a.startswith("claude-"):
+            out["しっくり感の記録があるのに claude-* のまま"].append(f"{rel}（{a}）")
+        for src in SOURCE_RE.findall(s):
+            if not os.path.exists(os.path.join(REPO, src)):
+                out["帯の「正本」のリンク先が repo に無い"].append(f"{rel} → {src}")
+    return out
+
+
 def main():
     errs = []
     dv = design_roles()
@@ -153,6 +191,12 @@ def main():
         print(f"ERROR: ナレッジタイプの印の食い違い {len(errs)} 件（決まりは pd/knowledge/research/site-about/DESIGN-page-kinds.md の §4・§5）")
         sys.exit(1)
     print(f"OK：{len(files())} ファイル")
+    pn = property_notices([os.path.relpath(f, REPO) for f in files()] + other_files())
+    print("知らせ（ページのプロパティの照らし・§10 の段 1。止めない）：" + "・".join(f"{k} {len(v)}" for k, v in pn.items()))
+    if "--list" in sys.argv:
+        for k, v in pn.items():
+            for x in v:
+                print(f"  {k}：{x}")
 
 
 if __name__ == "__main__":
