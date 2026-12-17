@@ -883,7 +883,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "beta",
-   "version": "1.030",
+   "version": "1.032",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html"
@@ -2193,7 +2193,7 @@
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "status": "draft",
-   "version": "1.025",
+   "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-org.html"
@@ -2211,7 +2211,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "draft",
-   "version": "1.033",
+   "version": "1.035",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
