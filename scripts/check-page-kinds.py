@@ -209,12 +209,23 @@ def expected_sources():
     return out
 
 
+# 帯を生成の外で手書きするページ（DESIGN-page-kinds.md §10.2・段 C・2026-12-18）。帯のあるページは、生成の道具の表か、ここの
+# どちらか一つに入る。ここに足すときは、手書きにするわけを設計書に書く
+BAND_HANDWRITTEN = {
+    "pd/reader/gravity-love.html",                 # 初版から手書きの読み物。図は canvas
+    "pd/content/experiments/emotion-sphere.html",  # 3D の試作。html が原稿
+    "ks/connection-stability.html",                # 日英が一枚の html
+    "ks/signal-layers.html",                       # 同上
+}
+
+
 def property_notices(paths):
     """§10 の決まりの表の照らし（段 1）。止めずに、食い違いを種類ごとに返す。paths は REPO からの相対パス。"""
     out = {"注記「依頼して作りました」があるのに claude-request でない": [],
            "しっくり感の記録があるのに claude-* のまま": [],
            "帯の「正本」のリンク先が repo に無い": [],
-           "帯の「正本」のリンク先が、決まりの正本と違う": []}
+           "帯の「正本」のリンク先が、決まりの正本と違う": [],
+           "帯を作る道具が決まっていない（生成の表にも手書きの表 BAND_HANDWRITTEN にも無いか、両方にある）": []}
     shikkuri = set()
     try:
         rv = json.load(open(os.path.join(REPO, "pd", "content", "reviews.json"), encoding="utf-8"))
@@ -237,6 +248,8 @@ def property_notices(paths):
             want = expected_sources().get(rel, rel)
             if src != want:
                 out["帯の「正本」のリンク先が、決まりの正本と違う"].append(f"{rel} → {src}（決まり：{want}）")
+        if '<div class="draft-banner">' in s and (rel in expected_sources()) == (rel in BAND_HANDWRITTEN):
+            out["帯を作る道具が決まっていない（生成の表にも手書きの表 BAND_HANDWRITTEN にも無いか、両方にある）"].append(rel)
     return out
 
 

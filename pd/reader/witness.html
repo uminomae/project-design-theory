@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/witness.html を直接編集しないでください。
+  正本:   knowledge/research/witness/READER-witness.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「目撃者とは」のページです（工事中）。瞑想や心の本で出会う「目撃者（the Witness）」という語が、サンスクリットの sākṣin から、ウパニシャッド・サーンキヤ・シャンカラ、ラマナ、20 世紀の心理学とケン・ウィルバーまで、どう使われてきたかを原典で並べる概念ページ。ウィルバーが引いた原典と、目撃者を自己と同じとする原典・分ける原典も並べる。
+  原典はサンスクリット・パーリ語の本文（GRETIL・Ambuda・SuttaCentral ほか）と、ウィルバーの本の頁で照合した。Claude の読みには「Claude の読み」と書く。pjdhiro の見方のカードは、止観とは・Love駆動開発に出ているもの。子のアダプタは「自己は計算機科学で記述するとどうなるのか」（witness-and-code.html）。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <title>目撃者とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/witness.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="瞑想や心の本で出会う「目撃者（the Witness）」という語が、サンスクリットの sākṣin から、ウパニシャッド・サーンキヤ・シャンカラ、ラマナ、20 世紀の心理学とケン・ウィルバーまで、どう使われてきたかを原典で並べる概念ページ。ウィルバーが引いた原典と、目撃者を自己と同じとする原典・分ける原典も並べる。">
+    <meta property="og:title" content="目撃者とは">
+    <meta property="og:description" content="瞑想や心の本で出会う「目撃者（the Witness）」という語が、サンスクリットの sākṣin から、ウパニシャッド・サーンキヤ・シャンカラ、ラマナ、20 世紀の心理学とケン・ウィルバーまで、どう使われてきたかを原典で並べる概念ページ。ウィルバーが引いた原典と、目撃者を自己と同じとする原典・分ける原典も並べる。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/witness.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="目撃者とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-18">
+    <meta property="article:modified_time" content="2026-12-18">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "目撃者とは",
+          "description": "瞑想や心の本で出会う「目撃者（the Witness）」という語が、サンスクリットの sākṣin から、ウパニシャッド・サーンキヤ・シャンカラ、ラマナ、20 世紀の心理学とケン・ウィルバーまで、どう使われてきたかを原典で並べる概念ページ。ウィルバーが引いた原典と、目撃者を自己と同じとする原典・分ける原典も並べる。",
+          "keywords": "目撃者, the Witness, sākṣin, 自己, アートマン, サーンキヤ, シャンカラ, ヴィヴェーカ・チューダーマニ, ラマナ・マハルシ, ケン・ウィルバー, デイクマン, 無我, 止観, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/witness.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/witness.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "目撃者", "url": "https://uminomae.github.io/project-design-theory/reader/witness.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-18",
+          "dateModified": "2026-12-18",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "目撃者（the Witness・sākṣin）"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「目撃者とは」のページです（工事中）。瞑想や心の本で出会う「目撃者（the Witness）」という語が、サンスクリットの sākṣin から、ウパニシャッド・サーンキヤ・シャンカラ、ラマナ、20 世紀の心理学とケン・ウィルバーまで、どう使われてきたかを原典で並べる概念ページ。ウィルバーが引いた原典と、目撃者を自己と同じとする原典・分ける原典も並べる。このサイトで近い所（止観とは・Love駆動開発）と、子のアダプタ「自己は計算機科学で記述するとどうなるのか」を並べる。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/witness/READER-witness.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>目撃者とは <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
+                <p class="reader-subtitle">見ている何かは、どう言われてきたか</p>
+            </header>
+            <article class="reader-article prose-block">
+<!-- 工事中（2026-12-18）。reader/witness.html に組み立てる（noindex）。読者に出すかは pjdhiro が決める。種類は標準ライブラリ（std-lib）。材料と照合の状態は同じディレクトリの README.md。 -->
+
+<div class="reader-lead glow-card" id="wt-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>瞑想や心の本で、「目撃者」という語に出会うことがあります。考えや感じを、少し離れて眺めている何か、という意味で使われます。ケン・ウィルバーは、この語を「the Witness」と書いて、よく使った書き手です。</p>
+<p>このページは、目撃者という語が、インドの古い文法の規則から、ウパニシャッド・サーンキヤ・ヴェーダーンタ、20 世紀の心理学とウィルバーまで、どう使われてきたかを原典で並べます。</p>
+<p>🚧 まだ途中のページです。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>目撃者とは、何を指す語で、どう言われてきたのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>目撃者は、もとはサンスクリットの sākṣin の訳語です。sākṣin は、文法家パーニニの規則では「じかに見る者」の名です。ウパニシャッドとサーンキヤでは、行為せずに見る自己の呼び名になりました。英語では 1837 年の訳に、もう「witness」と出ます。</p>
+<p>ウィルバーの目撃者には、二つの動きがあります。一つは、「〜に気づいている、だから〜ではない」と、見えるものから自分を外していき、目撃者に休むことです。もう一つは、休んでいると、目撃者が見るものと別のものでなくなり、すべての中に消えることです。どちらの段も、ウィルバーは、今のふつうの気づきの中でもう起きていることとして書いています。</p>
+</div>
+
+<details id="fig-witness-definition-props" data-peek hidden><summary>目撃者のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：概念ページ（class の印）</li>
+<li>クラス：「目撃者」</li>
+<li>性質（属性）：「見るもの」「見られないこと」</li>
+<li>つながり（関連）：「One Taste」「止観」</li>
+<li>制約：「特別な体験や、到達する状態と読まない」</li>
+<li>下位の組（言い方）：「ウパニシャッド」「サーンキヤ」「シャンカラ」「ウィルバー」「心理学」</li>
+<li>下位の組（見る者と見られるものの関係）：「分けておく形」「二つでない形」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>目撃者のクラス図</b> <a class="info-i" href="#fig-witness-definition-props" aria-label="目撃者のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-witness-definition" data-zoom data-zoom-title="目撃者のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="目撃者のクラス図。性質は二つ：思い・感じ・体・世界を見る。目撃者そのものは対象にならない。言い方の下位は、ウパニシャッド・サーンキヤ・シャンカラ・ウィルバー・心理学。見る者と見られるものの関係は、分けておく形と二つでない形。One Taste・止観につながる。制約：特別な体験や、到達する状態と読まない。">
+<rect width="1200" height="620" fill="#ffffff"/>
+<rect x="363.5" y="30" width="473" height="146" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="52" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ</text>
+<text x="600" y="84" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">目撃者</text>
+<line x1="363.5" y1="98" x2="836.5" y2="98" stroke="#2e3a6e" stroke-width="2"/>
+<text x="381.5" y="128" font-size="19" text-anchor="start" fill="#0f172a">見るもの：思い・感じ・体・世界</text>
+<text x="381.5" y="162" font-size="19" text-anchor="start" fill="#0f172a">見られないこと：目撃者そのものは対象にならない</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">One Taste</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">目撃者が消えて一つになる</text>
+<polyline points="270,73.0 363.5,73.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">止観</text>
+<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">心で指さす作業の、見る側</text>
+<polyline points="270,165.0 363.5,162" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<polyline points="836.5,54 890,54 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
+<rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<polyline points="836.5,54 890,54 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<polyline points="600,240 600.0,192.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,176 L608.0,192.0 L592.0,192.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="232" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="240" x2="1035.0" y2="240" stroke="#334155" stroke-width="2"/>
+<line x1="165.0" y1="240" x2="165.0" y2="274" stroke="#334155" stroke-width="2"/>
+<rect x="35.0" y="274" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="165.0" y="309" font-size="17" text-anchor="middle" fill="#0f172a">ウパニシャッド</text>
+<line x1="455.0" y1="240" x2="455.0" y2="274" stroke="#334155" stroke-width="2"/>
+<rect x="325.0" y="274" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="309" font-size="17" text-anchor="middle" fill="#0f172a">サーンキヤ</text>
+<line x1="745.0" y1="240" x2="745.0" y2="274" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="274" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745.0" y="309" font-size="17" text-anchor="middle" fill="#0f172a">シャンカラ</text>
+<line x1="1035.0" y1="240" x2="1035.0" y2="274" stroke="#334155" stroke-width="2"/>
+<rect x="905.0" y="274" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1035.0" y="309" font-size="17" text-anchor="middle" fill="#0f172a">ウィルバー</text>
+<line x1="12" y1="340" x2="600.0" y2="340" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="240" x2="12" y2="340" stroke="#334155" stroke-width="2"/>
+<line x1="600.0" y1="340" x2="600.0" y2="374" stroke="#334155" stroke-width="2"/>
+<rect x="470.0" y="374" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="409" font-size="17" text-anchor="middle" fill="#0f172a">心理学</text>
+<polyline points="600,420 600.0,192.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,176 L608.0,192.0 L592.0,192.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="412" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 見る者と見られるものの関係</text>
+<line x1="465.0" y1="420" x2="735.0" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="465.0" y1="420" x2="465.0" y2="454" stroke="#334155" stroke-width="2"/>
+<rect x="345.0" y="454" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="465.0" y="489" font-size="17" text-anchor="middle" fill="#0f172a">分けておく形</text>
+<line x1="735.0" y1="420" x2="735.0" y2="454" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="454" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="735.0" y="489" font-size="17" text-anchor="middle" fill="#0f172a">二つでない形</text>
+<rect x="20" y="544" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="578" font-size="17" text-anchor="start" fill="#0f172a">{特別な体験や、到達する状態と読まない}</text>
+<polyline points="836.5,156 1192,156 1192,572.0 1180,572.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>目撃者を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<details class="acc"><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">このページの定義</td>
+<td data-label="中身">思い・感じ・体・世界を見ていて、それ自身は見られるものにならない、とされる見る働き。伝統によって、見られるものと分けておく形と、分けた先で二つでなくなる形がある</td>
+</tr>
+<tr>
+<td data-label="項目">このページの視点</td>
+<td data-label="中身">語の来歴とウィルバーの書き方を、原典の文で並べる。どの伝統の読みが正しいかは決めない</td>
+</tr>
+<tr>
+<td data-label="項目">効く条件</td>
+<td data-label="中身">湧いた思いや感じに飲まれず、一歩引いて眺める手がかりが要るときに、効くのかもしれません</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="目撃者はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">目撃者は、これまでどう言われてきたか</h2></summary><div class="secbody">
+
+
+<p><a id="wt-sayings"></a>目撃者という語は、修行の伝統と、心理学の両方で使われてきました。見る者を、見られるものとどう分けるかが、言い方ごとに違います。</p>
+<ul>
+<li><strong>ウパニシャッド</strong>：『ブリハッド・アーラニヤカ・ウパニシャッド』は、見ることの見る者を見ることはできない、と言います（3.4.2）。『シュヴェーターシュヴァタラ・ウパニシャッド』は、すべての生きものの内に隠れた一つの神を、目撃者（sākṣī）であり、知る者であり、性質を持たない、と呼びます（6.11）。</li>
+<li><strong>サーンキヤ</strong>：『サーンキヤ・カーリカー』は、自己（プルシャ）を、目撃者・ただ独りのもの・中立のもの・見る者・行為しないもの、と並べます（19）。考え・「わたしが」という思い・感じは、すべて見られる側（プラクリティ）の産物に置かれます。</li>
+<li><strong>ヴェーダーンタ（シャンカラ）</strong>：シャンカラの『ウパデーシャ・サーハスリー』は、自己を、すべての内にある目撃者で、性質を持たず、二つでないもの、と言います（18.26）。「私」という思いは見られるものなので、自己の性質ではない、とも言います（15.16）。</li>
+<li><strong>ラマナ・マハルシ</strong>：『私は誰か』は、体・感覚の器官・心を一つずつ「私ではない」と外し、外した後にただ残る気づきを「私」と言います（問 1・2）。この英訳では、目撃者でなく「見る者（seer）」と「気づき（Awareness）」の語です。</li>
+<li><strong>心理学</strong>：デイクマンは、主観の芯の「I」を、観察されるものでなく「目撃するもの（that which witnesses）」だと書きました（1996）。瞑想者の「純粋な気づき」の体験を調べた質問紙の研究では、因子の一つが「Witness Consciousness」と名付けられています（Gamma &amp; Metzinger 2021）。</li>
+<li><strong>ウィルバー</strong>：次の段で並べます。</li>
+</ul>
+<h3 id="ウィルバーの目撃者">ウィルバーの目撃者</h3>
+<p><a id="wt-wilber"></a>ウィルバーは、1998 年の雑誌の連載で、目撃者を、目覚め・夢・深い眠りを通して続きうる気づきとし、今のふつうの気づきの中にもある、と書きました。読者を特別な状態へ導くのでなく、もう起きていることを指さす、と断ってから、雲・体の感じ・思いの順に、気づいていることを確かめさせます。そして、「感じを持っているが、その感じではない」と自分に言わせます。</p>
+<p>目撃者に休んでも、何か特別なものが見えるわけではない、とウィルバーは続けます。見えたものは、また一つの対象だからです。休んでいると、雲が自分の気づきの中に浮かんでいるように感じられ、見る者と見られるものが「One Taste」（一つの味）になる、と結びます。</p>
+<p>『The Eye of Spirit』（1997）の最後の章の抜粋も、同じ順で書かれています。初めは「体に気づいている。だから、ただの体ではない」と外していきます。目撃者は対象でなく、経験でもない、と言います。目撃者を始めることはできず、もう起きていると気づけるだけだ、とも書きます。そして、目撃者に休んでいると、目撃者そのものも、見るものと別のものでなく、すべての中に消える、と書きます。</p>
+<p>ウィルバーの目撃者は、東洋の原典の文を引きながら組み立てられています。1979 年の『No Boundary』は、目撃者を「Inner Witness」「Absolute Subjectivity」などと呼び、まずシャンカラの言葉として、三つの状態（目覚め・夢・眠り）の目撃者である実在の文を引きます（1981 年版 p.54）。この文は、『ヴィヴェーカ・チューダーマニ』125–126 の内容に当たります。この本は、Madhavananda の対訳本ではシャンカラの作として出ています。サンスクリットの本文では、目撃者は「三つの状態の目撃者（avasthātrayasākṣī）」で、「私」という思いの土台（ahaṃpratyayalambana）とされます。</p>
+<p>続けてウィルバーは、ラマナの『私は誰か』から、体・感覚の器官・心を「私ではない」と外す文を引きます（同 pp.56–57）。この否定の並びは、ラマナの本文の語と合います。ラマナの本文に目撃者の語は無く、「知られるものは知る者でない、目撃されるものは目撃者でない」とまとめたのはウィルバーです。その先で、見る者を探しても対象としては見つからず、見る者と世界が二つでなくなる、と続けます。外していく段と、二つでなくなる段を一つの道に並べたのは、引いた原典の文には無い、ウィルバーの組み立てです。1999 年の『One Taste』では、ヴェーダーンタは「I-I」を、仏教は「no I」を強調するが、指すものは同じだ、と書いています（pp.58–59）。</p>
+<details class="acc"><summary>注 — ウィルバーの中の、状態の語と、状態でないという語</summary>
+
+<p>同じ章で、ウィルバーは、目撃が安定し、目覚め・夢・眠りを通して途切れずに続くようになる、とも書きます。目撃者は状態ではないという文と、目撃が育って続くという文が、一つの章に並んでいます。このページでは、どちらかに寄せて読みません。</p>
+</details>
+
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>ブリハッド・アーラニヤカ 3.4.2・シュヴェーターシュヴァタラ 6.11・シャンカラ『ウパデーシャ・サーハスリー』15.16・18.26：GRETIL のサンスクリットの本文（<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_bRhadAraNyakopaniSadkANva-recension-comm.txt">ブリハッド・アーラニヤカ</a>・<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zvetAzvataropaniSad.txt">シュヴェーターシュヴァタラ</a>・<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zaMkara-upadezasAhasrI.txt">ウパデーシャ・サーハスリー</a>）。訳は Claude。</li>
+<li>サーンキヤ・カーリカー 19：<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_IzvarakRSNa-sAMkhyakArikA.txt">GRETIL の本文</a>と、Colebrooke の英訳（1837、<a href="https://archive.org/download/sankhyakrikorme00cgoog/sankhyakrikorme00cgoog_djvu.txt">Internet Archive の文字</a>、p.72 付近）。</li>
+<li>ラマナ・マハルシ『Who am I?（Nan Yar?）』T. M. P. Mahadevan 訳、Sri Ramanasramam、第 8 版 2010（<a href="https://www.gururamana.org/Resources/Books/Who_Am_I_English.pdf">PDF</a>、pp.12–14）。</li>
+<li>デイクマン 1996「'I' = Awareness」（著者のサイトの本文、<a href="https://web.archive.org/web/20010408025042/http://www.deikman.com:80/awareness.html">Wayback の記録</a>）。</li>
+<li>Gamma, A., &amp; Metzinger, T. (2021). <a href="https://doi.org/10.1371/journal.pone.0253694">The Minimal Phenomenal Experience questionnaire (MPE-92M)</a>. <em>PLOS ONE</em> 16(7), e0253694（p.1）。</li>
+<li>ウィルバー 1998：Ken Wilber, "<a href="https://www.lionsroar.com/so-who-are-you/">So Who Are You?</a>", <em>Lion's Roar</em>, 1998-09-01（頁の末に『One Taste』の材料とある）。</li>
+<li>ウィルバー『The Eye of Spirit』の抜粋：Ken Wilber, "<a href="https://integrallife.com/always-already-the-brilliant-clarity-of-ever-present-awareness/">Always Already: The Brilliant Clarity of Ever-Present Awareness</a>", Integral Life, 2016-12-10（節「Ever-Present Awareness」「The Eye of Spirit」「And It Is All Undone」）。</li>
+<li>ウィルバー『No Boundary』：Ken Wilber, <em>No Boundary: Eastern and Western Approaches to Personal Growth</em>, Shambhala, 1981（初版 1979）pp.54–57（<a href="https://archive.org/details/noboundaryeaster0000wilb/page/54/mode/2up">Internet Archive の本の頁</a>）。</li>
+<li>ウィルバー『One Taste』：Ken Wilber, <em>One Taste: The Journals of Ken Wilber</em>, Shambhala, 1999, pp.58–59（<a href="https://archive.org/details/onetastejournals0000wilb/page/58/mode/2up">Internet Archive の本の頁</a>）。</li>
+<li>『ヴィヴェーカ・チューダーマニ』124–127：Swami Madhavananda 訳 <em>Vivekacūḍāmaṇi of Śrī Śaṅkarācārya</em>（Advaita Ashrama）。サンスクリットと英訳は <a href="https://ambuda.org/proofing/vivekcuuddaamnnih-aangglaanuvaadshith/download/text">Ambuda の文字</a>（第 14 刷 1995）で読み、<a href="https://archive.org/details/vivekachudamani-1970">1970 年の第 8 版の走査</a>と照らした。</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="目撃者という語はどこから来たか" open><summary><h2 class="sec-h2">目撃者という語は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p><a id="wt-origin"></a>目撃者は、サンスクリットの sākṣin の訳語として使われてきました。sākṣāt は「じかに・目の前で」という意味の語です。パーニニの文法の規則は、sākṣāt から作った語を、「見る者」の名として立てています（5.2.91）。ここでの意味は、出来事をじかに見た人で、まだ自己の呼び名ではありません。</p>
+<p>ウパニシャッドでは、sākṣin が、すべての内に隠れた見る自己の呼び名になります。サーンキヤでは、行為せずに見るだけの自己の性質の一つとして、目撃者が数えられます。英語の「witness」は、確かめた範囲では、1837 年に出た Colebrooke の『サーンキヤ・カーリカー』の訳に、もう出ています。</p>
+<p>20 世紀には、目撃者の語は、修行の伝統の外にも広がりました。心理学ではデイクマンが観察する自己を「目撃するもの」と書き、瞑想の体験の研究では質問紙の因子の名になりました。ウィルバーの「the Witness」は、その流れの中で、伝統の語と心理学の語を一つの見取り図に入れて使った例の一つです。</p>
+<details class="acc"><summary>注 — 英語の訳の最初の例</summary>
+
+<p>1837 年の訳が、sākṣin を「witness」と英訳した最初の例かどうかは、確かめていません。</p>
+</details>
+
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>パーニニ『アシュターディヤーイー』5.2.91「sākṣād draṣṭari sañjñāyām」：<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pANini-aSTAdhyAyI.txt">GRETIL の本文</a>（カーシカー注の Aryendra Sharma 編から抜いたもの）。規則の読みは Claude。</li>
+<li>ほかは前の章の出典と同じ。</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="なぜ目撃者という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、目撃者という語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p><a id="wt-why"></a>見ることを見ようとすると、見る者がもう一人要る、という問いに、多くの論が行き当たってきました。ヨーガ・スートラは、心を別の心が見るなら、覚の覚の果てしない後退になる、と書きます（4.21）。目撃者という語は、この後退を、見られることのない見る者を一つ置くことで止める言い方として読めます。</p>
+<p>もう一つは、考えや感じと、それを見ている働きとを、分けて言う語が要ったことです。サーンキヤやシャンカラは、「私」という思いも見られる側に置きました。目撃者という語があると、思いと自分を同じものと見なさずにいられる場所を、言葉で指せます。</p>
+<p>ここまでは、原典の書き方からの Claude の読みです。</p>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>ヨーガ・スートラ 4.21：<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra.txt">GRETIL の本文</a>と、Woods の英訳（1914、<a href="https://archive.org/download/yogasystemofpata00wooduoft/yogasystemofpata00wooduoft_djvu.txt">Internet Archive の文字</a>、序のスートラだけの訳 pp.xxx–xli）。</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="目撃者の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">目撃者の陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<p><a id="wt-details"></a></p>
+<ul>
+<li><strong>見る者と見られるものを、分けておくか、二つでないとするか。</strong> サーンキヤは、見る者（プルシャ）と見られるもの（プラクリティ）を最後まで分けておきます。シャンカラの目撃者は「二つでないもの」とされます。ウィルバーは、一つの文章の中で、分ける段から、二つでなくなる段へ進みます。</li>
+<li><strong>「私」の感覚は、どちらの側か。</strong> サーンキヤもシャンカラも、「わたしが」という思いは見られる側に置きます。ラマナは、外していった後に残る気づきを「私」と言います。デイクマンは、主観の芯の「I」を気づきそのものと同じだとし、身体や自己像（self）は観察される側に置きます。</li>
+<li><strong>目撃者を、自己と同じとするか。</strong> 確かめた原典の多くは、目撃者を自己と同じものとして書き、「私」という思いを見られる側に別に置きます。シュヴェーターシュヴァタラは、すべての生きものの内なる自己を目撃者と呼びます（6.11）。『ヴィヴェーカ・チューダーマニ』は、三つの状態の目撃者を「私」という思いの土台とします（125）。シャンカラは、自己を目撃者とし、「私」という思いは見られる側に置きます（『ウパデーシャ・サーハスリー』18.26・15.16）。ラマナは、外した後に残る気づきを「私」と言います。ウィルバーは「the real Self, the pure Witness」と並べ、最後には目撃者も見るものの中に消える、と書きます。一方、『無我相経』は、色・受・想・行・識のどれも「これは私の自己ではない」と見る、と説き、目撃者を自己として立てる文はありません。アヌルッダの『アビダンマッタ・サンガハ』は、心を刹那ごとに生じては滅する列として書き、「見る」を列の中の一つの刹那（眼識）に割り当てます。注『ヴィバーヴィニー』は、心を行為者の形で言うのは仮の言い方で、行為者が無いことを示すためだ、と書きます。ヒュームは、自分の内に入り込むと、いつも何かの知覚に突き当たり、知覚なしの自分を捉えられない、と書きました（『人間本性論』1.4.6）。心は知覚の束で、劇場の喩えも、場所や観客を置くものではない、と自分で断っています。どちらも、見ることの外に見る者を立てていません。</li>
+<li><strong>観察者としての自己の感覚。</strong> 心理療法の ACT は、「I/HERE/NOW」がそろうと、観察者としての自己の感覚が生まれる、と書きます。ここでは、目撃者は実体でなく、言葉の関係から生まれる視点の感覚です。</li>
+<li><strong>取り違えやすいもの。</strong> 目撃者に休むことと、特別な体験をすることは、ウィルバーの文では別です。何かが見えたら、それはまた一つの対象だ、と書かれています。発達段階の研究には、目撃している位置を、非二元の目覚めと取り違える、という型を挙げるものがあります（オファロンの STAGES の 6.5）。</li>
+</ul>
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>『無我相経』（相応部 22.59）：<a href="https://suttacentral.net/sn22.59/pli/ms">SuttaCentral のパーリ語</a>と <a href="https://suttacentral.net/sn22.59/en/sujato">Sujato 訳</a>（10.1）。</li>
+<li>アヌルッダ『アビダンマッタ・サンガハ』2.5・4.10 と注『ヴィバーヴィニー』：Vipassana Research Institute のチャッタ・サンガーヤナ版の XML（<a href="https://github.com/VipassanaTech/tipitaka-xml/blob/master/romn/abh07t.nrf.xml"><code>romn/abh07t.nrf.xml</code></a>）。訳は Claude。</li>
+<li>ヒューム『人間本性論』1.4.6 と付録：L. A. Selby-Bigge 編 <em>A Treatise of Human Nature</em>, Oxford: Clarendon Press, 1888, pp.252–253・633–636（<a href="https://archive.org/details/atreatiseofhuman00humeuoft">Internet Archive の走査</a>）。</li>
+<li>ACT：Zhang, C.-Q., Leeming, E., Smith, P., Chung, P.-K., Hagger, M. S., &amp; Hayes, S. C. (2017). <a href="https://doi.org/10.3389/fpsyg.2017.02350">Acceptance and Commitment Therapy for Health Behavior Change</a>. <em>Frontiers in Psychology</em> 8, 2350（節「Self-as-Context」）。</li>
+<li>オファロンの STAGES：🚧 出典は工事中（照合の記録はこのサイトのスクリーナーの調べにある。公開の文に引けるかを確かめる）。</li>
+<li>ほかは前の章の出典と同じ。</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="目撃者を一旦どう定義するか" open><summary><h2 class="sec-h2">目撃者を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<!-- この定義の文は、子のアダプタ ../witness-and-code/READER-witness-and-code.md の冒頭が引いている。直したら、あちらの冒頭もそろえる。 -->
+
+<p><a id="wt-definition"></a>このページでは、目撃者を、思い・感じ・体・世界を見ていて、それ自身は見られるものにならない、とされる見る働き、と一旦置きます。伝統によって、見られるものと分けておく形と、分けた先で二つでなくなる形があります。目撃者という語には、いろいろな実装があります。このページの読みも、その一つとして置きます。</p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p>保留。目撃者が、場から立ち上がる一つの過程のどこに当たるかは、まだ判断できません。原典の記述は、上の章に並べたとおりです。</p>
+</div></details><details class="sec" id="このサイトの中で目撃者は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、目撃者は何を指すか</h2></summary><div class="secbody">
+
+
+<p><a id="wt-site"></a>このサイトでは、目撃者の語そのものは、まだ使っていません。近い所は、pjdhiro の止観の書き方にあります。止観とはのページで、pjdhiro は、立った 1 を心で指さす作業を、こう書いています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>湧いた思いや感情や思考、認知した音や映像など、キャッチしてはオブジェクトとして対象化していく作業です。認知した音や映像などの感覚的な刺激は対象化というよりは、キャッチした私を眺める感じですね。そのまま感じ、感じてる私がいることを確認する。オブジェクト化するとか難しいことではなく、心で指さしていく。</p>
+</blockquote>
+<p>Love駆動開発では、その先をこう書いています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>メタ認知とは、自分を分けていく作業でもあるはずです。止観して、自分の中を対象として指さすように観ていくと、最後に観察する私が残る。それすらも観ようとするところから、観る私と観られる私が同じになる。分けられなくなる。そこからのプロセスは、古典から量子論に変わるような、違う感覚になる。私がメタ認知を説明するとしたら、比喩として最も近いのは、電子をどこまでも細かく見ていく作業に似ていると思う。</p>
+</blockquote>
+<p>pjdhiro のこの書き方が、目撃者の言い方のどれに近いかは、まだ決めていません（<a href="#wt-open">保持論点</a>）。詳しくは「<a href="shikan.html#sk-pjdhiro">止観とは</a>」と「<a href="love-driven-dev.html#ldd-shikan">Love駆動開発</a>」の章にあります。</p>
+<p>このページから派生するページ：</p>
+<ul>
+<li>🚧 工事中：自己は計算機科学で記述するとどうなるのか（目撃者を自己として、計算機科学の語で書くアダプタ。目撃者と自己を同じとする原典・分ける原典は、<a href="#wt-details">目撃者の陰に隠れる細かな事柄</a>の並びを参照する）</li>
+</ul>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<p><a id="wt-open"></a></p>
+<ul>
+<li>pjdhiro の「感じてる私がいることを確認する」と、「最後に観察する私が残る」は、目撃者に休む段と、目撃者が消える段の、どちらに近いのか。どちらでもないのか。</li>
+<li>ウィルバーの目撃者を、pjdhiro はどう読んできたのか。</li>
+<li>目撃者は状態か、状態でないのか。ウィルバー自身の書き方に、両方がある。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<p>文責は Claude です。原典の本文を読んで確かめた所だけを書きました。サンスクリットの訳は Claude の訳で、人の校閲はしていません。ウィルバーの本（『No Boundary』『The Eye of Spirit』『One Taste』）は、本の頁では読めていません。ウィルバーの文は、雑誌の公開の頁と、Integral Life が共有を勧めて出した章の抜粋で読みました。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<p>各章の終わりの「出典」の畳みにあります。</p>
+</div></details>
+            </article>
+            <nav class="reader-trail" aria-label="この並び"><p class="reader-trail__row"><span class="reader-trail__label">この並び</span><a class="reader-trail__up" href="shelf-self.html">自我を見るページ</a><a class="reader-trail__prev" rel="prev" href="shikan.html">← 前へ：止観とは</a><a class="reader-trail__next" rel="next" href="witness-and-code.html">次へ：自己は計算機科学で記述するとどうなるのか →</a></p></nav>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="shikan.html">止観とは</a> ・
+                <a href="witness-and-code.html">自己は計算機科学で記述するとどうなるのか</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
