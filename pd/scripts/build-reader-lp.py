@@ -935,6 +935,13 @@ PAGES = [
         "flow",
     ),
     (
+        # このサイトの歩みの二つ目（12-07 から・更新中・工事中・日本語だけ・2026-12-17）
+        ROOT / "knowledge/research/site-history/READER-site-history-2.md",
+        ROOT / "scripts/reader-site-history-2-template.html",
+        ROOT / "reader/site-history-2.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/business-design-syllabus/READER-business-design-syllabus.md",
         ROOT / "scripts/reader-business-design-syllabus-template.html",
         ROOT / "reader/business-design-syllabus.html",
