@@ -1850,6 +1850,69 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "pjdhiro のやり方の差分テストの図"
+    },
+    {
+      "id": "breath-filter-uml",
+      "page": "breath-filter",
+      "anchor": "READER-breath-filter.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-breath-filter.md の UML の印（instances と slot）と章の見出し"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-breath-filter.svg",
+      "alt": "呼吸の音の届き方を、章ごとの実例として並べた図。起きがけに呼吸の音が聞こえた（呼吸の音＝乾いて聞こえた・me＝いなかったと感じた）、自分が出す信号は弱められて届く（弱める所＝脳、自分の動きを先に見込む）、体の中の音は耳の中でも遠ざけられている（弱める所＝耳の閉じた耳管）、意識に昇るのは信号をいちばんよく説明する見込み（弱める所＝意識に昇るものの決まり方）、me の芯は体の感じ（me の芯＝体の感じ）、補正が止まった朝に重ねる（補正＝止まっていたとしたら、仮説）。",
+      "caption": "呼吸の音の届き方の実例（章の見出しと、章に置いた枠の値から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "呼吸の音の届き方の図"
+    },
+    {
+      "id": "influences-management-uml",
+      "page": "influences-management",
+      "anchor": "READER-influences-management.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-influences-management.md の UML の印（instances）と章の ### の見出し"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-influences-management.svg",
+      "alt": "影響を受けた経営学の本を、分野ごとの組にして、上から読む順に並べた図。戦略：ヘンリー・ミンツバーグほか —『戦略サファリ』（初版）。ファイナンス：リチャード・ブリーリー、スチュワート・マイヤーズ —『コーポレート・ファイナンス』（第 6 版）。マーケティング：フィリップ・コトラー —『マーケティング・マネジメント 第 7 版』。プロジェクトマネジメント：PMI —『PMBOK ガイド』（第 1 版）／PMI —『PMBOK ガイド』（第 7 版）。イノベーション：クレイトン・クリステンセン —『イノベーションのジレンマ』（増補改訂版）。組織：野中郁次郎、竹内弘高 —『知識創造企業』（1996 年の版）／ジム・コリンズ、ジェリー・ポラス —『ビジョナリー・カンパニー』。",
+      "caption": "影響を受けた経営学の本の、分野ごとの並び（章と見出しから描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "影響を受けた経営学の本の図"
+    },
+    {
+      "id": "influences-psychology-uml",
+      "page": "influences-psychology",
+      "anchor": "READER-influences-psychology.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-influences-psychology.md の UML の印（instances）と章の ### の見出し"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-influences-psychology.svg",
+      "alt": "影響を受けた心理学の論を、分野ごとの組にして、上から読む順に並べた図。精神分析：ジークムント・フロイト — 転移／カール・グスタフ・ユング — 無意識と夢／河合隼雄 — 神話・民話と元型／メラニー・クライン — 対象関係／ドナルド・ウィニコット — ホールディング／ウィルフレッド・ビオン — ベータ要素／新田信也 — 悪さと弱さで分類する視点。発達心理：スザンヌ・クック＝グロイター — 自我の発達段階／ケン・ウィルバー — 四象限／ドン・リチャード・リソ — エニアグラム。幸せになるための心理学 — 踏み台として：エイブラハム・マズロー — 欲求の階層／マーティン・セリグマンとミハイ・チクセントミハイ — ポジティブ心理学。",
+      "caption": "影響を受けた心理学の論の、分野ごとの並び（章と見出しから描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "影響を受けた心理学の論の図"
     }
   ]
 }
