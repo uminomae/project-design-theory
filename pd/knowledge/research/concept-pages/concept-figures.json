@@ -1534,6 +1534,69 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "ソフトスキル・非認知能力のクラス図"
+    },
+    {
+      "id": "site-c4-uml",
+      "page": "site-c4",
+      "anchor": "READER-site-c4.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-site-c4.md の UML の印と表"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-site-c4.svg",
+      "alt": "«interface» C4 の段を、このサイトに当てるの図。操作は三つ：定義（原文）・短く・このサイトで。person・software system・container・component・code の五つの段が、点線と白い三角で、この約束を満たす。",
+      "caption": "C4 の段を、このサイトに当てる約束と、それを満たす五つの段（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "五つの段の図"
+    },
+    {
+      "id": "site-uml-uml",
+      "page": "site-uml",
+      "anchor": "READER-site-uml.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-site-uml.md の UML の印と表"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-site-uml.svg",
+      "alt": "«interface» UML の標準の印を、このサイトに当てるの図。操作は四つ：付く語・定義（原文）・短く・このサイトで。«File»・«Document»・«Script»・«Derive»・«Refine»・«Trace» の六つの印が、点線と白い三角で、この約束を満たす。",
+      "caption": "UML の標準の印を、このサイトに当てる約束と、それを満たす六つの印（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "六つの印の図"
+    },
+    {
+      "id": "site-dita-uml",
+      "page": "site-dita",
+      "anchor": "READER-site-dita.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-site-dita.md の UML の印と表"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-site-dita.svg",
+      "alt": "«interface» DITA の型を、このサイトに当てるの図。操作は四つ：元の型・定義・持つ部分（元の型の中の場所）・見本。pdGuideMap・pdSiteGuide・pdTerm・pdInquiry・pdPractice・pdSelfCheck・pdTranslation・pdRecord・pdInteractiveModel・pdCatalog の十の型が、点線と白い三角で、この約束を満たす。",
+      "caption": "DITA の型を、このサイトに当てる約束と、それを満たす十の型（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "十の型の図"
     }
   ]
 }

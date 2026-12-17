@@ -16,7 +16,10 @@
 
 ## 使う段の定義
 
+<!--UML:interface C4 の段を、このサイトに当てる-->
 <div><div class="tablefit ks-stack"><table><tr><th>段</th><th>定義（原文）</th><th>短く</th><th>このサイトで</th></tr><tr><td><code>person（使う人）</code></td><td>&quot;And people (actors, roles, personas, named individuals, etc) use the software systems that we build.&quot;（<a href="https://c4model.com/abstractions">/abstractions</a>）</td><td>作るシステムを使う人。役・人物像・名指しの人を含む</td><td>読み手（ブラウザで読む・自分の LLM に入れる）と pjdhiro（書く・判定する）</td></tr><tr><td><code>software system</code></td><td>&quot;A software system is the highest level of abstraction and describes something that delivers value to its users&quot;（<a href="https://c4model.com/abstractions/software-system">/abstractions/software-system</a>）</td><td>いちばん上の段。使う人に価値を届けるもの。一つのチームが作り、持つもの</td><td>repo 全体。cs・as・ks も一緒に公開されるので同じシステムに入れる</td></tr><tr><td><code>container</code></td><td>&quot;A container is something that needs to be running in order for the overall software system to work.&quot; / &quot;In C4, a container is an application or a data store.&quot;（<a href="https://c4model.com/abstractions/container">/abstractions/container</a>）</td><td>システムが働くために動いている必要がある、アプリケーションかデータの置き場。Docker のことではない</td><td>知識ベース・作業の設定・ブラウザのアプリ・作る・確かめる script の四つ</td></tr><tr><td><code>component</code></td><td>&quot;a component is a grouping of related functionality encapsulated behind a well-defined interface.&quot;（<a href="https://c4model.com/abstractions/component">/abstractions/component</a>）</td><td>関わり合う働きを、はっきりした窓口の裏にまとめたもの。別々には置けず、置く単位は container</td><td>ページの種類（ナレッジタイプの分類）</td></tr><tr><td><code>code</code></td><td>&quot;components are made up of one or more code elements constructed with the basic building blocks of the programming language&quot;（classes, interfaces, enums, functions, objects, etc.）（<a href="https://c4model.com/abstractions/code">/abstractions/code</a>）</td><td>component をつくる、プログラム言語の基本の部品</td><td>一枚ずつのページ（正本の md）</td></tr></table></div><p>person の定義は、抽象の頁（/abstractions）の一文から引いた。</p></div>
+
+<!--FIGURE:site-c4-uml-->
 
 ### 図の種類
 

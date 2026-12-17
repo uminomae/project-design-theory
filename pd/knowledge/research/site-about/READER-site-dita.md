@@ -26,7 +26,10 @@
 
 ### 型の一覧
 
+<!--UML:interface DITA の型を、このサイトに当てる-->
 <div><div class="tablefit ks-stack"><table><tr><th>型</th><th>元の型</th><th>定義</th><th>持つ部分（元の型の中の場所）</th><th>見本</th></tr><tr><td><code>pdGuideMap</code></td><td>map</td><td>案内の文を持つ目次。ページを並べて、どこへ進むかを案内する</td><td>案内の文（概要の concept を @chunk で一枚に入れる）・棚の見出し（topichead）・ページへの項（topicref）</td><td>HOME</td></tr><tr><td><code>pdSiteGuide</code></td><td>map</td><td>このサイトそのものの説明と案内</td><td>説明の段（concept）・案内の段（topichead と topicref）</td><td>このサイトについて</td></tr><tr><td><code>pdTerm</code></td><td>concept</td><td>一つの語を、このサイトでの意味で説明する概念ページ</td><td>使われ方・語の由来・一旦の定義・照らし合わせ・事実とたとえ・保持論点。一行の定義は glossentry に分け、ほかのページから呼ぶ</td><td>負債とは</td></tr><tr><td><code>pdInquiry</code></td><td>concept</td><td>問いを立て、仮説を組み直しながら探る読み物</td><td>問い・仮説・組み直し・仮説の一覧。部ごとに一つの topic にし、map で並べる</td><td>ジュリア</td></tr><tr><td><code>pdPractice</code></td><td>general task</td><td>やり方のページ。一つの場面で当てうるやり方を、順を決めずに書く</td><td>場面（context）・見方ややり方（steps-informal と節）・次へ（postreq）</td><td>心の現状分析手法</td></tr><tr><td><code>pdSelfCheck</code></td><td>general task</td><td>答えると結果が出る、自分で確かめる仕掛け</td><td>始める前に（prereq）・答える（steps と、動く部分の object）・読み方（result）</td><td>スクリーナー</td></tr><tr><td><code>pdTranslation</code></td><td>reference</td><td>原典の段ごとの原文と訳の対と、訳注</td><td>段ごとの原文と訳の対（@xml:lang で分ける）・脚注。本人の解釈は別の concept にして一枚に入れる</td><td>パースの訳</td></tr><tr><td><code>pdRecord</code></td><td>concept</td><td>起きたことや調べの経緯を、時の順にたどる記録</td><td>時期ごとの節（section）・ふり返り</td><td>私というアプリを、読めるようにした一年</td></tr><tr><td><code>pdInteractiveModel</code></td><td>concept</td><td>動かせる模型が本文の主で、動かし方と読み方を添える</td><td>模型（object）・動かし方・読み方の節</td><td>感情は何に駆られて動くのか</td></tr><tr><td><code>pdCatalog</code></td><td>reference</td><td>同じ欄を持つ項を並べた一覧。授業の案も含む</td><td>一覧の表（table）・並べ方の説明</td><td>創造とは — 原典の台帳</td></tr></table></div></div>
+
+<!--FIGURE:site-dita-uml-->
 
 ### 件数の多い群を切り出した型
 
