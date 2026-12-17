@@ -1,4 +1,4 @@
-# 人類の man
+# このサイトの man
 
 <div class="reader-lead glow-card" id="man-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>数学の関数も、コンピュータの命令のように、説明書で引けたら便利ではないでしょうか。このページは、説明書を人類の man として呼び出せたら、という pjdhiro の話に、Claude が答えて作っています。</p>

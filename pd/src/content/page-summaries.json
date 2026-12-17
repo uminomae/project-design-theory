@@ -1113,7 +1113,7 @@
    "from": "description"
   },
   "reader/man.html": {
-   "title": "人類の man",
+   "title": "このサイトの man",
    "overview": [
     {
      "text": "読み物「オイラーの等式が、たたんだもの」の巻末で、Claude は exp という関数の説明書に、ページで開いたものを書き足しました。その説明書を読んで、pjdhiro はこう言いました。"
