@@ -83,6 +83,12 @@ def interface(md):
     first_pipe = min([rest.find("\n|")] if rest.find("\n|") >= 0 else [len(rest)])
     if hm and hm.start() < first_pipe:
         t = [html_table(hm.group(1))]
+    # 説明書の形（2026-12-18）：印のあとに説明書の部品（<pre class="help-doc">）があれば、印のすぐ後の表は形の約束で、
+    # その 1 列目＝操作（見出し）、説明書の名（最初の <b>）＝約束を満たすもの。道具のために、ページへ一覧の表を足さない
+    docs = re.findall(r'<pre class="help-doc"[^>]*><b>(.*?)</b>', rest)
+    if docs and t:
+        return {"name": name, "ops": [re.sub(r"（[^（）]*）$", "", r[0]).strip() for r in t[0][1] if r],
+                "realizations": [html.unescape(d).strip() for d in docs], "tables": [], "from_docs": True}
     # 章の形（2026-12-18）：最初の表より先に ### の章が来るなら、### の見出し＝約束を満たすもの、
     # ### ごとの表の 1 列目に、どれにも出る行＝操作。道具のために、ページへ一覧の表を足さない
     fh = re.search(r"^### ", rest, re.M)
@@ -225,7 +231,8 @@ def draw_interface(a):
               _box(x, ry, rw, 56), _t(x + rw / 2, ry + 35, r, 18)]
     c = ix + iw / 2
     b.append(f'<path d="M{c - 10},{top + 16} L{c},{top} L{c + 10},{top + 16} Z" fill="#ffffff" stroke="{MID}" stroke-width="1.5"/>')
-    b.append(_t(W / 2, ry + 100, "点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの見方の章", 15, fill=MUTE))
+    b.append(_t(W / 2, ry + 100, "点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの"
+                + ("説明書" if a.get("from_docs") else "見方の章"), 15, fill=MUTE))
     return _svg(W, ry + 120, b)
 
 
@@ -349,6 +356,7 @@ def props(md):
                "約束を満たすもの：" + _q(a["realizations"])]
         src = ("interface の印と、JSON の項目（種類がアダプタのもの）" if a.get("from_json")
                else "interface の印のあとの ### の章と、章ごとの表に共通の行" if a.get("from_heads")
+               else "interface の印のすぐ後の形の約束の表（1 列目）と、説明書（help-doc）の名" if a.get("from_docs")
                else "interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し")
     elif "<!--UML:tests " in md:
         t = tests(md)
