@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """読み物「このサイトのページの種類」の、おまけの章の魔導書の図を作る。
 
-ナレッジタイプの図（同じ原稿の SVG）の箱の名前を、おまけの章の辞書の表
-（ページの種類 → 魔導書の名前）で置き換えるだけ。図の形・数・説明の文は変えない。
-辞書に無い名前（本体・外・種類の外）は、元の名前のまま残す。
+元の図（同じ原稿の SVG）の箱の名前を、おまけの章の辞書の表で置き換えるだけ。
+図の形・数・説明の文は変えない。辞書に無い名前は、元の名前のまま残す。
+元の図は四枚（ナレッジタイプ・container・UML・DITA）。図ごとに辞書と印が一組ある。
 
   python3 -I pd/scripts/build-grimoire-figure.py
 
-原稿の二つの印の間を書き換える：
-  <!-- grimoire-dict:start --> … <!-- grimoire-dict:end -->      辞書の表（正本。手で直す）
-  <!-- grimoire-figure:start --> … <!-- grimoire-figure:end -->  図（この道具が書く）
+原稿の印の間を書き換える（key は空・c4・uml・dita）：
+  <!-- grimoire-dict{-key}:start --> … <!-- grimoire-dict{-key}:end -->      辞書の表（正本。手で直す）
+  <!-- grimoire-figure{-key}:start --> … <!-- grimoire-figure{-key}:end -->  図（この道具が書く）
 """
 import re
 import sys
@@ -18,41 +18,59 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "knowledge/research/site-about/READER-site-architecture.md"
 SEP = "　"  # 図の箱の題の、名前と数の間の全角の空き
+HEADERS = {"ページの種類", "元の箱"}
+
+# key：(元の図の題, 魔導書の図の題, 元の図の id を分ける後ろの字, 元の種類を [ ] に出すか)
+FIGURES = {
+    "": ("ナレッジタイプの図", "魔導書の図", "G", True),
+    "c4": ("container の図", "魔導書の container の図", "G", False),
+    "uml": ("UML の図", "魔導書の UML の図", "G", False),
+    "dita": ("DITA の図", "魔導書の DITA の図", "G", False),
+}
 
 
-def read_dict(md: str) -> dict:
-    m = re.search(r"<!-- grimoire-dict:start -->(.*?)<!-- grimoire-dict:end -->", md, re.S)
+def mark(kind: str, key: str) -> str:
+    return f"grimoire-{kind}" + (f"-{key}" if key else "")
+
+
+def read_dict(md: str, key: str) -> dict:
+    name = mark("dict", key)
+    m = re.search(rf"<!-- {name}:start -->(.*?)<!-- {name}:end -->", md, re.S)
     if not m:
-        sys.exit("ERROR: 辞書の印 grimoire-dict が無い")
+        sys.exit(f"ERROR: 辞書の印 {name} が無い")
     d = {}
     for line in m.group(1).splitlines():
+        if not line.strip().startswith("|"):
+            continue
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if len(cells) < 2 or not cells[0] or cells[0] == "ページの種類" or set(cells[0]) <= set("-: "):
+        if len(cells) < 2 or not cells[0] or cells[0] in HEADERS or set(cells[0]) <= set("-: "):
             continue
         d[cells[0]] = cells[1]
     if not d:
-        sys.exit("ERROR: 辞書の表が空")
+        sys.exit(f"ERROR: 辞書の表 {name} が空")
     return d
 
 
-def convert(svg: str, d: dict) -> str:
+def convert(svg: str, d: dict, key: str, src_title: str) -> str:
     texts = list(re.finditer(r"(<text[^>]*>)([^<]*)(</text>)", svg))
     repl = {}
     used = set()
+    show_kind = FIGURES[key][3]
     for i, t in enumerate(texts):
         s = t.group(2)
-        head, sep, rest = s.partition(SEP)
-        if not sep or head not in d:
+        # 名前だけの行、名前の後に全角の空きと数が続く行、名前の後に [印] が続く行を拾う
+        head = next((k for k in d if s == k or s.startswith(k + SEP) or s.startswith(k + " [")), None)
+        if head is None:
             continue
-        repl[i] = d[head] + SEP + rest
+        repl[i] = d[head] + s[len(head):]
         used.add(head)
         # すぐ後の [印] の行は、右を元の種類の名前にして、何を置き換えたかを見せる
-        if i + 1 < len(texts) and texts[i + 1].group(2).startswith("["):
+        if show_kind and i + 1 < len(texts) and texts[i + 1].group(2).startswith("["):
             tag = texts[i + 1].group(2).partition(SEP)[0]
             repl[i + 1] = tag + SEP + head
     missing = set(d) - used
     if missing:
-        sys.exit("ERROR: 図に無い種類が辞書にある：" + "・".join(sorted(missing)))
+        sys.exit(f"ERROR: {src_title}に無い名前が辞書にある：" + "・".join(sorted(missing)))
     out, pos = [], 0
     for i, t in enumerate(texts):
         if i in repl:
@@ -63,26 +81,31 @@ def convert(svg: str, d: dict) -> str:
     svg = "".join(out)
     svg = svg.replace("[ ] の右は、repo の置き場でいえばどこか（イメージのためのたとえ）",
                       "[ ] の右は、置き換える前のページの種類")
-    # 同じページに二枚あるので、矢の印の id を分ける
-    svg = svg.replace('id="ahK"', 'id="ahG"').replace("url(#ahK)", "url(#ahG)")
+    # 同じページに二枚あるので、id を分ける
+    for ident in set(re.findall(r'id="([^"]+)"', svg)):
+        new = ident + FIGURES[key][2]
+        svg = svg.replace(f'id="{ident}"', f'id="{new}"').replace(f"url(#{ident})", f"url(#{new})")
     svg = re.sub(r'aria-label="[^"]*"',
-                 'aria-label="ナレッジタイプの図の箱の名前を、魔導書の名前に置き換えた図。'
+                 f'aria-label="{src_title}の箱の名前を、魔導書の名前に置き換えた図。'
                  + "・".join(f"{k}は{v}" for k, v in d.items()) + '"', svg, count=1)
     return svg
 
 
 def main() -> None:
     md = SRC.read_text(encoding="utf-8")
-    d = read_dict(md)
-    m = re.search(r'<figure data-zoom data-zoom-title="ナレッジタイプの図">(<svg.*?</svg>)</figure>', md, re.S)
-    if not m:
-        sys.exit("ERROR: ナレッジタイプの図が無い")
-    fig = ('<div><figure data-zoom data-zoom-title="魔導書の図">'
-           + convert(m.group(1), d) + "</figure></div>")
-    new, n = re.subn(r"(<!-- grimoire-figure:start -->\n)(?:.*?\n)?(<!-- grimoire-figure:end -->)",
-                     lambda x: x.group(1) + fig + "\n" + x.group(2), md, flags=re.S)
-    if n != 1:
-        sys.exit("ERROR: 図の印 grimoire-figure が一組でない")
+    new = md
+    for key, (src_title, title, _, _) in FIGURES.items():
+        d = read_dict(new, key)
+        m = re.search(rf'<figure data-zoom data-zoom-title="{re.escape(src_title)}">(<svg.*?</svg>)</figure>', new, re.S)
+        if not m:
+            sys.exit(f"ERROR: {src_title}が無い")
+        fig = (f'<div><figure data-zoom data-zoom-title="{title}">'
+               + convert(m.group(1), d, key, src_title) + "</figure></div>")
+        name = mark("figure", key)
+        new, n = re.subn(rf"(<!-- {name}:start -->\n)(?:.*?\n)?(<!-- {name}:end -->)",
+                         lambda x: x.group(1) + fig + "\n" + x.group(2), new, flags=re.S)
+        if n != 1:
+            sys.exit(f"ERROR: 図の印 {name} が一組でない")
     if new != md:
         SRC.write_text(new, encoding="utf-8")
         print("魔導書の図を書き換えた")
