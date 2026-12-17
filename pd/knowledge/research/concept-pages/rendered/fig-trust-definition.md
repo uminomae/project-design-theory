@@ -1,1 +1,98 @@
-
+<figure class="glow-card reader-figure concept-figure" id="fig-trust-definition" data-zoom data-zoom-title="信頼のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 996" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="信頼のクラス図。信頼は一般の語そのもの（抽象）で、このページが形にする。性質は三つ：不確かさ（相手の振る舞いを確かめきれない所で働く）、傷つけられうる立場（受け入れて、相手に預ける）、依存との区別（ただ頼ることとは分けて書かれる）。下位の分け方は、分野ごとの言い方として、古典・哲学・社会学・発達と愛着の心理学・組織論・経済学・知識の研究・脳と体の研究・人と機械の研究・このサイトの一旦の定義が並び、網羅も排他もしない。このサイトの一旦の定義は、その一つ。Love駆動開発・心理的安全性・知への信頼につながり、期待・受容・信仰・理想化・安心と依存・愛着とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現し、仕組みの中の安心を信頼と同じに見ない、という制約を持つ。">
+<rect width="1200" height="996" fill="#ffffff"/>
+<rect x="354.0" y="220.0" width="492" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="242.0" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
+<text x="600" y="274.0" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">信頼</text>
+<line x1="354.0" y1="288.0" x2="846.0" y2="288.0" stroke="#2e3a6e" stroke-width="2"/>
+<text x="372.0" y="318.0" font-size="19" text-anchor="start" fill="#0f172a">不確かさ：相手の振る舞いを確かめきれない所で働く</text>
+<text x="372.0" y="352.0" font-size="19" text-anchor="start" fill="#0f172a">傷つけられうる立場：受け入れて、相手に預ける</text>
+<text x="372.0" y="386.0" font-size="19" text-anchor="start" fill="#0f172a">依存との区別：ただ頼ることとは分けて書かれる</text>
+<rect x="20" y="40" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="62" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text x="145" y="82" font-size="14" text-anchor="middle" fill="#334155">生存と並ぶ、もう一つの信号</text>
+<polyline points="270,65.0 354.0,234.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="100" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="122" font-size="18" text-anchor="middle" fill="#0f172a">心理的安全性</text>
+<text x="145" y="142" font-size="14" text-anchor="middle" fill="#334155">チームと二人のあいだ</text>
+<polyline points="270,125.0 354.0,234.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="160" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="182" font-size="18" text-anchor="middle" fill="#0f172a">知への信頼</text>
+<text x="145" y="202" font-size="14" text-anchor="middle" fill="#334155">知識が伝わるときの信頼</text>
+<polyline points="270,185.0 354.0,234.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="220" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="242" font-size="18" text-anchor="middle" fill="#0f172a">期待</text>
+<text x="145" y="262" font-size="14" text-anchor="middle" fill="#334155">«区別» 当てにする動き</text>
+<polyline points="354.0,245.0 270,245.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,237.0 L270,245.0 L286.0,253.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="280" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="302" font-size="18" text-anchor="middle" fill="#0f172a">受容</text>
+<text x="145" y="322" font-size="14" text-anchor="middle" fill="#334155">«区別» 自分への信頼とも</text>
+<polyline points="354.0,305.0 270,305.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,297.0 L270,305.0 L286.0,313.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="340" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="362" font-size="18" text-anchor="middle" fill="#0f172a">信仰</text>
+<text x="145" y="382" font-size="14" text-anchor="middle" fill="#334155">«区別» 裏づけを求めない信じ方</text>
+<polyline points="354.0,365.0 270,365.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,357.0 L270,365.0 L286.0,373.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="400" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="422" font-size="18" text-anchor="middle" fill="#0f172a">理想化</text>
+<text x="145" y="442" font-size="14" text-anchor="middle" fill="#334155">«区別» 良い面だけを大きくする</text>
+<polyline points="354.0,386.0 270,425.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M281.1,411.0 L270,425.0 L287.9,425.5" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="460" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="482" font-size="18" text-anchor="middle" fill="#0f172a">安心・依存</text>
+<text x="145" y="502" font-size="14" text-anchor="middle" fill="#334155">«区別» 切り離せない</text>
+<polyline points="354.0,386.0 270,485.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M274.3,467.6 L270,485.0 L286.5,478.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="520" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="542" font-size="18" text-anchor="middle" fill="#0f172a">愛着</text>
+<text x="145" y="562" font-size="14" text-anchor="middle" fill="#334155">«区別» 積み重なった見込み</text>
+<polyline points="354.0,386.0 270,545.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M270.4,527.1 L270,545.0 L284.5,534.6" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<polyline points="846.0,244.0 890,244.0 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="930" y="120" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1055" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1055" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<polyline points="846.0,244.0 890,244.0 890,148 914.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,148 L914.0,156.0 L914.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="898" y="192" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<polyline points="600,596 600.0,416.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,400.0 L608.0,416.0 L592.0,416.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="588" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 分野ごとの言い方</text>
+<line x1="12" y1="596" x2="1035.0" y2="596" stroke="#334155" stroke-width="2"/>
+<line x1="165.0" y1="596" x2="165.0" y2="630" stroke="#334155" stroke-width="2"/>
+<rect x="35.0" y="630" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="165.0" y="665" font-size="17" text-anchor="middle" fill="#0f172a">古典</text>
+<line x1="455.0" y1="596" x2="455.0" y2="630" stroke="#334155" stroke-width="2"/>
+<rect x="325.0" y="630" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="665" font-size="17" text-anchor="middle" fill="#0f172a">哲学</text>
+<line x1="745.0" y1="596" x2="745.0" y2="630" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="630" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745.0" y="665" font-size="17" text-anchor="middle" fill="#0f172a">社会学</text>
+<line x1="1035.0" y1="596" x2="1035.0" y2="630" stroke="#334155" stroke-width="2"/>
+<rect x="905.0" y="630" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1035.0" y="665" font-size="17" text-anchor="middle" fill="#0f172a">発達と愛着の心理学</text>
+<line x1="12" y1="696" x2="1035.0" y2="696" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="596" x2="12" y2="696" stroke="#334155" stroke-width="2"/>
+<line x1="165.0" y1="696" x2="165.0" y2="730" stroke="#334155" stroke-width="2"/>
+<rect x="35.0" y="730" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="165.0" y="765" font-size="17" text-anchor="middle" fill="#0f172a">組織論</text>
+<line x1="455.0" y1="696" x2="455.0" y2="730" stroke="#334155" stroke-width="2"/>
+<rect x="325.0" y="730" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="765" font-size="17" text-anchor="middle" fill="#0f172a">経済学</text>
+<line x1="745.0" y1="696" x2="745.0" y2="730" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="730" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745.0" y="765" font-size="17" text-anchor="middle" fill="#0f172a">知識の研究</text>
+<line x1="1035.0" y1="696" x2="1035.0" y2="730" stroke="#334155" stroke-width="2"/>
+<rect x="905.0" y="730" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1035.0" y="765" font-size="17" text-anchor="middle" fill="#0f172a">脳と体の研究</text>
+<line x1="12" y1="796" x2="745.0" y2="796" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="596" x2="12" y2="796" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="796" x2="455.0" y2="830" stroke="#334155" stroke-width="2"/>
+<rect x="325.0" y="830" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="865" font-size="17" text-anchor="middle" fill="#0f172a">人と機械の研究</text>
+<line x1="745.0" y1="796" x2="745.0" y2="830" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="830" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="745.0" y="865" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="20" y="920" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="954" font-size="17" text-anchor="start" fill="#0f172a">{仕組みの中の安心を、信頼と同じに見ない}</text>
+<polyline points="846.0,380.0 1192,380.0 1192,948.0 1180,948.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>信頼を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>

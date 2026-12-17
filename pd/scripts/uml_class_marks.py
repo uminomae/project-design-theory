@@ -4,12 +4,13 @@
 印は一行の HTML の注で、組み立て（concept_pages_markup）がページから消す。
 
 - <!--UML:class 名前-->：このページが形にする Class（«manifest»）。ページに一つ。
+  <!--UML:class 名前 | abstract-->：一般の語そのものを形にする（標準ライブラリのページ）。名を斜体にし {abstract} を添える。
 - <!--UML:general 一般の語 | 読み-->：Generalization。この Class は、何の一種か。
 - <!--UML:attr 名 | 中身 | 種類-->：属性。種類（任意）は «» に入れて添える（たとえば、教科書の事実・模式図の約束・たとえ）。
 - <!--UML:assoc 相手 | 中身-->：Association。サイトの論の、ほかの Class とのつながり。
 - <!--UML:distinct 相手 | 中身-->：取り違えやすい隣の語との区別（«区別» はこのサイトの印の案で、UML の標準の印ではない）。
 - <!--UML:constraint 文-->：Constraint。図では { } に入れて注の箱に並べる。
-- <!--UML:genset 集合の名 | 下位1・下位2・…-->：GeneralizationSet。下位の分け方。既定は {incomplete, overlapping}
+- <!--UML:genset 集合の名 | 下位1・下位2・… | 強める下位-->：GeneralizationSet。下位の分け方。既定は {incomplete, overlapping}
   （分類には収まらない所が必ず出る・分けた数を前もって決めない）。
 - <!--UML:instance 名 | 枠=値・枠=値 | 種類-->：InstanceSpecification。この Class の実例。図では下の段に、名に下線を引いて並べる。
 - 部品の印 <!--CP:five-stages--> と <!--CP:stage-reception--> があれば、サイト共通の二つの «interface» を実現する、と描く。
@@ -42,6 +43,7 @@ def parse(md):
             if m["class"]:
                 raise ValueError("<!--UML:class …--> がページに二つある")
             m["class"] = parts[0]
+            m["abstract"] = len(parts) > 1 and parts[1] == "abstract"
         elif kind == "constraint":
             m["constraint"].append(parts[0])
         elif kind == "attr":
@@ -49,7 +51,7 @@ def parse(md):
         elif kind == "instance":
             m["instance"].append((parts[0], [x.strip() for x in parts[1].split("・")] if len(parts) > 1 else [], parts[2] if len(parts) > 2 else ""))
         elif kind == "genset":
-            m["genset"].append((parts[0], [x.strip() for x in parts[1].split("・")]))
+            m["genset"].append((parts[0], [x.strip() for x in parts[1].split("・")], parts[2] if len(parts) > 2 else ""))
         else:
             m[kind].append((parts[0], parts[1] if len(parts) > 1 else ""))
     m["interfaces"] = [(ja, state(md, cid)) for cid, ja in INTERFACES if f"<!--CP:{cid}-->" in md]
@@ -128,9 +130,16 @@ def draw(m):
     ch = 66 + 34 * max(1, len(attrs)) + 12
     longest = max([len(m["class"]) * 26 + 36] + [(len(a) + len(v) + 1) * 19 + 36 + ((len(k) + 2) * 14 + 24 if k else 0) for a, v, k in attrs])
     cw = min(max(380, longest), 600)
+    nleft = len(m["assoc"]) + len(m["distinct"])
+    if nleft > 5:  # 左の列が長いときは、クラスの箱を列の中ほどへ下げて、線を広げる
+        top = max(top, 40 + nleft * 60 / 2 - ch / 2)
     out.append(box(cx - cw / 2, top, cw, ch, fill="#eef0f7", stroke=NAVY, sw=3))
-    out.append(text(cx, top + 22, "«manifest» このページ", 14, fill=MID))
-    out.append(text(cx, top + 54, m["class"], 26, weight="700"))
+    if m.get("abstract"):
+        out.append(text(cx, top + 22, "«manifest» このページ　{abstract}", 14, fill=MID))
+        out.append(f'<text x="{cx}" y="{top + 54}" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="{INK}">{esc(m["class"])}</text>')
+    else:
+        out.append(text(cx, top + 22, "«manifest» このページ", 14, fill=MID))
+        out.append(text(cx, top + 54, m["class"], 26, weight="700"))
     out.append(f'<line x1="{cx - cw / 2}" y1="{top + 68}" x2="{cx + cw / 2}" y2="{top + 68}" stroke="{NAVY}" stroke-width="2"/>')
     for i, (a, v, k) in enumerate(attrs):
         ay = top + 98 + 34 * i
@@ -151,16 +160,18 @@ def draw(m):
     # 左：つながり（assoc）と区別（distinct）
     ly = 40
     left = [(n, v, "assoc") for n, v in m["assoc"]] + [(n, v, "distinct") for n, v in m["distinct"]]
+    tight = len(left) > 5  # 多いときは箱を詰める
+    bh, step = (50, 60) if tight else (66, 92)
     for n, v, k in left:
-        out.append(box(20, ly, 250, 66))
-        out.append(text(145, ly + 28, n, 20))
-        out.append(text(145, ly + 52, ("«区別» " if k == "distinct" else "") + v, 15, fill=MID))
-        ey = min(max(ly + 33, cls_top + 14), cls_bot - 14)
+        out.append(box(20, ly, 250, bh))
+        out.append(text(145, ly + (22 if tight else 28), n, 18 if tight else 20))
+        out.append(text(145, ly + (42 if tight else 52), ("«区別» " if k == "distinct" else "") + v, 14 if tight else 15, fill=MID))
+        ey = min(max(ly + bh / 2, cls_top + 14), cls_bot - 14)
         if k == "assoc":
-            out.append(line([(270, ly + 33), (cx - cw / 2, ey)]))
+            out.append(line([(270, ly + bh / 2), (cx - cw / 2, ey)]))
         else:
-            out.append(line([(cx - cw / 2, ey), (270, ly + 33)], marker="open", dash="8 6"))
-        ly += 92
+            out.append(line([(cx - cw / 2, ey), (270, ly + bh / 2)], marker="open", dash="8 6"))
+        ly += step
 
     # 右：二つの interface と、制約の注
     ry = 40
@@ -192,23 +203,36 @@ def draw(m):
         bottom = cls_bot
 
     # 下：下位の分け方（GeneralizationSet）
-    y = max(cls_bot + 70, ly + 20, bottom + 60)
-    for name, subs in m["genset"]:
-        n = len(subs)
-        bw = 240
+    y = max(cls_bot + 70, ly + 50, bottom + 60)
+    for name, subs, strong in m["genset"]:
+        per = 4  # 一段に四つまで。多ければ折り返し、左の背骨でつなぐ
+        rows = [subs[i:i + per] for i in range(0, len(subs), per)]
+        bw = 240 if len(subs) <= 4 else 260
         gap = 30
-        total = n * bw + (n - 1) * gap
-        x0 = cx - total / 2
-        hub = y - 34
-        out.append(line([(cx, hub), (cx, cls_bot)], marker="tri"))
-        out.append(text(cx + 12, hub - 8, "{incomplete, overlapping} " + name, 16, anchor="start", fill=MID))
-        out.append(f'<line x1="{x0 + bw / 2}" y1="{hub}" x2="{x0 + total - bw / 2}" y2="{hub}" stroke="{MID}" stroke-width="2"/>')
-        for i, s in enumerate(subs):
-            bx = x0 + i * (bw + gap)
-            out.append(f'<line x1="{bx + bw / 2}" y1="{hub}" x2="{bx + bw / 2}" y2="{y}" stroke="{MID}" stroke-width="2"/>')
-            out.append(box(bx, y, bw, 56))
-            out.append(text(bx + bw / 2, y + 35, s, 17))
-        y += 80
+        hub0 = y - 34
+        out.append(line([(cx, hub0), (cx, cls_bot)], marker="tri"))
+        out.append(text(cx + 12, hub0 - 8, "{incomplete, overlapping} " + name, 16, anchor="start", fill=MID))
+        spine = 12
+        for r, row in enumerate(rows):
+            n = len(row)
+            total = n * bw + (n - 1) * gap
+            x0 = cx - total / 2
+            hub = y - 34
+            xs = [x0 + i * (bw + gap) + bw / 2 for i in range(n)]
+            a = min(xs + [cx]) if r == 0 else spine
+            if len(rows) > 1 and r == 0:
+                a = spine
+            out.append(f'<line x1="{a}" y1="{hub}" x2="{max(xs + [cx])}" y2="{hub}" stroke="{MID}" stroke-width="2"/>')
+            if r > 0:
+                out.append(f'<line x1="{spine}" y1="{hub0}" x2="{spine}" y2="{hub}" stroke="{MID}" stroke-width="2"/>')
+            for i, sub in enumerate(row):
+                bx = x0 + i * (bw + gap)
+                out.append(f'<line x1="{bx + bw / 2}" y1="{hub}" x2="{bx + bw / 2}" y2="{y}" stroke="{MID}" stroke-width="2"/>')
+                hi = sub == strong
+                out.append(box(bx, y, bw, 56, fill="#eef0f7" if hi else "#ffffff", stroke=NAVY if hi else MID, sw=3 if hi else 2))
+                out.append(text(bx + bw / 2, y + 35, sub, 17, weight="700" if hi else None))
+            y += 100
+        y -= 20
     # 下：実例（InstanceSpecification）
     if m["instance"]:
         n = len(m["instance"])
@@ -240,7 +264,7 @@ def draw(m):
         out.append(box(20, y, 1160, nh, stroke=MUTE))
         for i, c in enumerate(m["constraint"]):
             out.append(text(36, y + 34 + 32 * i, "{" + c + "}", 17, anchor="start"))
-        out.append(line([(cx + cw / 2 - 10, cls_bot), (cx + cw / 2 - 10, y)], dash="3 4", stroke=MUTE))
+        out.append(line([(cx + cw / 2, cls_bot - 20), (1192, cls_bot - 20), (1192, y + nh / 2), (1180, y + nh / 2)], dash="3 4", stroke=MUTE))
         y += nh + 20
     H = int(max(y, bottom + 30, ly + 10))
     head = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img">\n'

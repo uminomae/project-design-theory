@@ -16,15 +16,15 @@
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">穴に触れると働く</text>
-<polyline points="270,73 410.0,184" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 410.0,184" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">性格</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">どの穴を守るかの違い</text>
-<polyline points="270,165 410.0,184" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 410.0,184" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">«区別» 別の並び</text>
-<polyline points="410.0,257 270,257" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257 L286.0,265.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="410.0,257.0 270,257.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
