@@ -13,6 +13,7 @@
   （分類には収まらない所が必ず出る・分けた数を前もって決めない）。
 - <!--UML:instance 名 | 枠=値・枠=値 | 種類-->：InstanceSpecification。この Class の実例。図では下の段に、名に下線を引いて並べる。
 - 部品の印 <!--CP:five-stages--> と <!--CP:stage-reception--> があれば、サイト共通の二つの «interface» を実現する、と描く。
+  印のすぐ下が「🚧」なら工事中、「該当無し」なら該当無しと、箱の下に添える（実現の線は、どちらでも描く）。
 
 使い方：python3 -I pd/scripts/uml_class_marks.py pd/knowledge/research/<page>/READER-<page>.md <出力の svg>
 """
@@ -51,10 +52,25 @@ def parse(md):
             m["genset"].append((parts[0], [x.strip() for x in parts[1].split("・")]))
         else:
             m[kind].append((parts[0], parts[1] if len(parts) > 1 else ""))
-    m["interfaces"] = [ja for cid, ja in INTERFACES if f"<!--CP:{cid}-->" in md]
+    m["interfaces"] = [(ja, state(md, cid)) for cid, ja in INTERFACES if f"<!--CP:{cid}-->" in md]
     if not m["class"]:
         raise ValueError("<!--UML:class …--> が無い")
     return m
+
+
+def state(md, cid):
+    """部品の印のすぐ下の段から、章の状態を読む：工事中（🚧）・該当無し・中身あり（空の文字列）"""
+    rest = md.split(f"<!--CP:{cid}-->", 1)[1]
+    for ln in rest.splitlines():
+        ln = ln.strip()
+        if not ln or ln.startswith("<!--"):
+            continue
+        if ln.startswith("🚧"):
+            return "工事中"
+        if ln.startswith("該当無し"):
+            return "該当無し"
+        return ""
+    return ""
 
 
 def esc(s):
@@ -106,7 +122,6 @@ def draw(m):
         out.append(box(cx - 130, top, 260, 60))
         out.append(text(cx, top + 25, "（一般の語）", 16, fill=MID))
         out.append(text(cx, top + 48, g, 22))
-        out.append(text(cx + 16, top + 108, gread, 16, anchor="start", fill=MID))
         gy = top + 60
         top += 140
     attrs = m["attr"]
@@ -124,6 +139,12 @@ def draw(m):
             out.append(text(cx + cw / 2 - 14, ay, f"«{k}»", 14, anchor="end", fill=MID))
     if m["general"]:
         out.append(line([(cx, top), (cx, gy)], marker="tri"))
+        # 読みの文は矢印の右に置く。右の実現の線に届くなら、その手前で折り返す
+        room = (max(890, cx + cw / 2 + 15) - 12 - (cx + 16)) if m["interfaces"] else (W - 20 - (cx + 16))
+        n = max(8, int(room // 16))
+        rows = [gread[i:i + n] for i in range(0, len(gread), n)]
+        for i, r in enumerate(rows):
+            out.append(text(cx + 16, gy + 48 - 10 * (len(rows) - 1) + 20 * i, r, 16, anchor="start", fill=MID))
     cls_top, cls_bot = top, top + ch
     cls_mid = top + ch / 2
 
@@ -143,14 +164,21 @@ def draw(m):
 
     # 右：二つの interface と、制約の注
     ry = 40
-    for ja in m["interfaces"]:
-        out.append(box(930, ry, 250, 56))
-        out.append(text(1055, ry + 22, "«interface»", 14, fill=MID))
-        out.append(text(1055, ry + 45, ja, 19))
-        out.append(line([(cx + cw / 2, cls_top + 24), (890, cls_top + 24), (890, ry + 28), (930, ry + 28)], marker="tri", dash="8 6"))
+    elbow = max(890, cx + cw / 2 + 15)
+    ix = max(930, elbow + 40)
+    iw = 1180 - ix
+    icx = ix + iw // 2
+    for ja, st in m["interfaces"]:
+        out.append(box(ix, ry, iw, 56, stroke=MUTE if st == "該当無し" else MID))
+        out.append(text(icx, ry + 22, "«interface»", 14, fill=MID))
+        out.append(text(icx, ry + 45, ja, 19, fill=MID if st == "該当無し" else INK))
+        out.append(line([(cx + cw / 2, cls_top + 24), (elbow, cls_top + 24), (elbow, ry + 28), (ix, ry + 28)], marker="tri", dash="8 6"))
+        if st:
+            out.append(text(ix + iw - 8, ry + 76, ("🚧 " if st == "工事中" else "") + st, 14, anchor="end", fill=MID))
+            ry += 20
         ry += 80
     if m["interfaces"]:
-        out.append(text(898, ry - 8, "実現", 14, anchor="start", fill=MID))
+        out.append(text(elbow + 8, ry - 8, "実現", 14, anchor="start", fill=MID))
     wide = cx + cw / 2 + 30 > 820  # 中央の箱が広いと、右に注の場所が無い。注は図の下の段に置く
     if m["constraint"] and not wide:
         ny = ry + 10

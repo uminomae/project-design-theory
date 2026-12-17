@@ -4,7 +4,6 @@
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
 <text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">模式図</text>
-<text x="616" y="138" font-size="16" text-anchor="start" fill="#334155">重力のはたらきを、すり鉢のようなくぼみとして描いた絵</text>
 <rect x="302.5" y="170" width="595" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="192" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ</text>
 <text x="600" y="224" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">重力の井戸</text>
@@ -17,6 +16,8 @@
 <text x="320.5" y="370" font-size="19" text-anchor="start" fill="#0f172a">中心は自分から見えない：見ている点は視野に無い</text>
 <text x="883.5" y="370" font-size="14" text-anchor="end" fill="#334155">«視点の論理»</text>
 <polyline points="600,170 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="616" y="128" font-size="16" text-anchor="start" fill="#334155">重力のはたらきを、すり鉢のようなく</text>
+<text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">ぼみとして描いた絵</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">見えない駆動源を考えるのに借りる</text>
@@ -29,6 +30,17 @@
 <text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">ブラックホール</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">«区別» ほかの中心</text>
 <polyline points="302.5,257 270,257" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257 L286.0,265.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="952.5" y="40" width="227.5" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1065.5" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1065.5" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<polyline points="897.5,194 912.5,194 912.5,68 936.5,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M952.5,68 L936.5,76.0 L936.5,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172.0" y="116" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<rect x="952.5" y="140" width="227.5" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1065.5" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1065.5" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<polyline points="897.5,194 912.5,194 912.5,168 936.5,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M952.5,168 L936.5,176.0 L936.5,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172.0" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<text x="920.5" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
 <text x="634.0" y="434" font-size="16" text-anchor="start" fill="#334155">«instanceOf» 実例</text>
 <rect x="250.0" y="474" width="330" height="112" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="415.0" y="506" font-size="19" text-anchor="middle" fill="#0f172a">図A 重力 : 重力の井戸</text>
