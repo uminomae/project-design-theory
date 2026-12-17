@@ -7,7 +7,7 @@
 <p class="reader-lead"><span class="reader-lead__label">読み方</span>どの見方も、ソフトウェアの設計の描き方を借りて、このサイトを別のシステムとして読みます。このページは、四つの見方と、まとめの章の三つの側を並べて、このサイトを<a href="convergent-pointing.html">収束で指す</a>（偏りの違う、いくつもの見方を並べ、それらが共に持つ所として指すこと）ページです。どの見方で読んでも、このサイトの一面です。図の題の横の i を押すと、図の読み方と数えた範囲が開きます。</p>
 
 
-<p class="reader-lead"><span class="reader-lead__label">おまけ</span>おまけの章で、pjdhiro のたとえ（「現実世界」という異世界の、冒険者のジョブ「プロジェクトデザイナー」の魔導書）を使い、ナレッジタイプの図を読み替えます。</p>
+<p class="reader-lead"><span class="reader-lead__label">おまけ</span>おまけの章で、pjdhiro のたとえ（「現実世界」という異世界の、冒険者のジョブ「プロジェクトデザイナー」の魔導書）を使い、四つの見方の図を読み替えます。</p>
 
 <p class="reader-lead"><span class="reader-lead__label">まとめ</span>最後の章で、四つの見方とたとえを並べると分かることを、まとめます。</p>
 
