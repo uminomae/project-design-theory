@@ -135,7 +135,7 @@
 - 編集したら develop に最速で統合する。プルリクエストは使わない。枝に溜めない。
 - 確かめは http://localhost:3001/ をブラウザで。
 - main へは develop をそのまま送る。送る前に `bash scripts/check.sh` と `bash scripts/publish-main.sh develop`。公開ページを触ったら、commit の前と送る前に点検の表（`.claude/skills/public-page-review/SKILL.md`）を通し、`bash scripts/public-page-review.sh --done`。
-- commit の文には、何を直したかと、決めた見方を一般にした一行だけ。pjdhiro の発言の原文と場面は書かない。末尾は `Co-Authored-By: Claude <noreply@anthropic.com>`。
+- commit の文は、何を直したかと、決めた見方を一般にした一行だけ。pjdhiro の発言の原文と場面は書かない。末尾は `Co-Authored-By: Claude <モデル名> <noreply@anthropic.com>`。
 - 区切るのは、pjdhiro が区切ると言ったときか、話題が変わったとき。終わりは `session.md` の六つの手順（指摘は INBOX へ・`## ずれ`・記録・ページの台帳・役目を終えたアーティファクトを消す・伝える）。
 
 ## 8. 台帳の索引（その作業・題材のときに、当たる節だけを引く）
