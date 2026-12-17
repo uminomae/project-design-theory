@@ -843,6 +843,27 @@
       "zoom_title": "十の学派の図"
     },
     {
+      "id": "stages-defense-uml",
+      "page": "stages-defense",
+      "anchor": "READER-stages-defense.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-stages-defense.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-stages-defense.svg",
+      "alt": "«interface» 海の像の図。操作は一つ：海のどこを触っているか。パーソナリティ障害の記述・リソのエニアグラム・カーンバーグたち・新田信也・ペリー・ヴァイラント・クック＝グロイターの五つの論が、点線と白い三角で、この約束を満たす。",
+      "caption": "海の像の約束と、それを満たす五つの論（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "海の像の図"
+    },
+    {
       "id": "business-words-uml",
       "page": "business-words",
       "anchor": "READER-business-words.md の UML の印の近く（段 6・ページに開いて置く）",

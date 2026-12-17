@@ -3,7 +3,7 @@
 <div class="reader-lead glow-card" id="sd-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>心が自分を守る動き（心理的防衛機制）と、大人になってからの発達の段階を、掛け合わせて見るページです。pjdhiro の見方に、Claude が調べて答える形で書いています。</p>
 <p>同じ守りの動きが、心の育ちの段階によってどう違って現れるかを考える足場になります。</p>
-<p>まだ中途半端なページです。問いへの答えは出ておらず、今あるのは、心の海の像と、確かめる問いまでです。研究を重ねる章と、一つの見取りにまとめる章は工事中です。</p>
+<p>まだ中途半端なページです。問いへの答えは出ておらず、今あるのは、心の海の像と、論ごとに扱っているページへの案内と、確かめる問いまでです。一つの見取りにまとめる章は工事中です。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -36,6 +36,8 @@
 
 <figure class="glow-card reader-figure" id="sd-sea"><svg viewBox="0 20 400 280" role="img" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;max-width:30rem;height:auto;margin:0 auto" aria-label="心を海にたとえた図。海の底に守りたい穴が一つ描いてある。穴の上に防衛の岩が三つ積み重なっている。重さは、心の組み立て全体で決まる。海面には渦がある。穴の数と種類は描いていない。"><rect x="0" y="20" width="400" height="280" rx="10" fill="#ffffff"/><path d="M0 48 Q10 42 20 48 Q30 54 40 48 Q50 42 60 48 Q70 54 80 48 Q90 42 100 48 Q110 54 120 48 Q130 42 140 48 Q150 54 160 48 Q170 42 180 48 Q190 54 200 48 Q210 42 220 48 Q230 54 240 48 Q250 42 260 48 Q270 54 280 48 Q290 42 300 48 Q310 54 320 48 Q330 42 340 48 Q350 54 360 48 Q370 42 380 48 Q390 54 400 48 L400 216 L0 216 Z" fill="#e6f0f5"/><path d="M0 48 Q10 42 20 48 Q30 54 40 48 Q50 42 60 48 Q70 54 80 48 Q90 42 100 48 Q110 54 120 48 Q130 42 140 48 Q150 54 160 48 Q170 42 180 48 Q190 54 200 48 Q210 42 220 48 Q230 54 240 48 Q250 42 260 48 Q270 54 280 48 Q290 42 300 48 Q310 54 320 48 Q330 42 340 48 Q350 54 360 48 Q370 42 380 48 Q390 54 400 48" fill="none" stroke="#4a7fa0" stroke-width="1.4"/><path d="M93,70 A13,13 0 1,1 80,57 A9,9 0 1,1 71,70 A5,5 0 1,1 80,75 A2,2 0 1,1 82,70" fill="none" stroke="#4a7fa0" stroke-width="1.6"/><ellipse cx="80" cy="178" rx="31" ry="15" fill="#6b7684"/><ellipse cx="80" cy="148" rx="26" ry="13" fill="#9aa4b0"/><ellipse cx="80" cy="120" rx="21" ry="11" fill="#c7ced6"/><rect x="0" y="194" width="400" height="44" fill="#ddd3c1"/><ellipse cx="80" cy="204" rx="30" ry="9" fill="#1d2433"/><text x="128" y="75" font-family="Noto Sans JP, sans-serif" font-size="12" fill="#1d2433">渦：現れ。目立つ渦が、障害の名で呼ばれる</text><text x="128" y="146" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#1d2433">岩：防衛</text><text x="128" y="164" font-family="Noto Sans JP, sans-serif" font-size="12" fill="#1d2433">重さは、心の組み立て全体で決まる</text><text x="128" y="226" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#1d2433">穴：守りたい所</text><line x1="40" y1="266" x2="68" y2="266" stroke="#4a7fa0" stroke-width="1.6"/><text x="76" y="270" font-family="Noto Sans JP, sans-serif" font-size="13" fill="#1d2433">岩がゆるむと、渦は静まり、平穏な海面に近づく</text></svg><figcaption>心を海にたとえた図です。海の底に守りたい穴があり、穴を守る防衛の岩が積み重なり、海面に渦が出ます。図は穴を一つだけ描き、穴の数と種類は描いていません。pjdhiro の像を Claude が描いたもので、どの論の図の写しでもありません。</figcaption></figure>
 
+<!--UML:interface 海の像-->
+
 <div class="tablefit">
 
 | 論 | 海のどこを触っているか |
@@ -48,7 +50,9 @@
 
 </div>
 
-それぞれの論は、[心理的防衛機制とは](defense-mechanisms.html#防衛の種類と水準)（カーンバーグたちは「[重さの水準と、その上に並ぶ型](defense-mechanisms.html#重さの水準とその上に並ぶ型)」の章）・エニアグラムとは・[自我の発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)で扱っています。StatPearls の各章は、「[恐れから、自我の発達段階と性格をつないでみる](fear-stages-personality.html#パーソナリティ障害の名では恐れはどう見えるか)」の章の出典に並べています。
+<!--FIGURE:stages-defense-uml-->
+
+それぞれの論が何を書いているかは、第二部の「段階と防衛を結んできた研究を重ねる」の章で、論ごとに扱っているページへ案内しています。
 
 ## 一歩目は、パーソナリティ障害の分類で入る
 
@@ -88,7 +92,27 @@
 
 <!--OPEN-->
 
-🚧 工事中です。
+第一部の表の五つの論が、それぞれ何を書いているかは、このサイトのほかのページで扱っています。
+
+### パーソナリティ障害の記述
+
+医学の教科書 StatPearls の各章が書く恐れと防衛は、「[恐れから、自我の発達段階と性格をつないでみる](fear-stages-personality.html#パーソナリティ障害の名では恐れはどう見えるか)」の「パーソナリティ障害の名では、恐れはどう見えるか」の章に、出典と並べています。
+
+### リソのエニアグラム
+
+九つの型のそれぞれに置いた健全さのレベルの見方は、[エニアグラムとは](enneagram.html#型の中の健全さの九つのレベル)の「型の中の、健全さの九つのレベル」の章にあります。
+
+### カーンバーグたち・新田信也
+
+心の組み立て全体の重さの水準と、その上に並ぶ型は、[心理的防衛機制とは](defense-mechanisms.html#重さの水準とその上に並ぶ型)の「重さの水準と、その上に並ぶ型」の章にあります。
+
+### ペリー・ヴァイラント
+
+防衛の水準は、[心理的防衛機制とは](defense-mechanisms.html#防衛の種類と水準)の「防衛の種類と水準」の章にあります。
+
+### クック＝グロイター
+
+段階ごとに、何が脅威に見え、どう守るかの原典の記述は、[自我の発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)の「何が脅威に見え、どう守るかが、段階で変わる」の章にあります。
 
 <!--PART:第三部|試したものを整理する-->
 
