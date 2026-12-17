@@ -100,7 +100,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-dita.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>DITA で見る：一枚の中身の型 <span class="reader-version" data-reader-version="1.010" title="版。直すたびに 0.001 上がります">ver. 1.010</span></h1>
+                <h1>DITA で見る：一枚の中身の型 <span class="reader-version" data-reader-version="1.011" title="版。直すたびに 0.001 上がります">ver. 1.011</span></h1>
             </header>
             <article class="reader-article prose-block">
 <p class="reader-summary__title" id="overview">概要</p>
@@ -125,6 +125,69 @@
 </div></details><details class="sec" id="足した型の定義"><summary><h2 class="sec-h2">足した型の定義</h2></summary><div class="secbody">
 <h3 id="型の一覧">型の一覧</h3>
 <div><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>型</th><th>元の型</th><th>定義</th><th>持つ部分（元の型の中の場所）</th><th>見本</th></tr><tr><td data-label="型"><code>pdGuideMap</code></td><td data-label="元の型">map</td><td data-label="定義">案内の文を持つ目次。ページを並べて、どこへ進むかを案内する</td><td data-label="持つ部分（元の型の中の場所）">案内の文（概要の concept を @chunk で一枚に入れる）・棚の見出し（topichead）・ページへの項（topicref）</td><td data-label="見本">HOME</td></tr><tr><td data-label="型"><code>pdSiteGuide</code></td><td data-label="元の型">map</td><td data-label="定義">このサイトそのものの説明と案内</td><td data-label="持つ部分（元の型の中の場所）">説明の段（concept）・案内の段（topichead と topicref）</td><td data-label="見本">このサイトについて</td></tr><tr><td data-label="型"><code>pdTerm</code></td><td data-label="元の型">concept</td><td data-label="定義">一つの語を、このサイトでの意味で説明する概念ページ</td><td data-label="持つ部分（元の型の中の場所）">使われ方・語の由来・一旦の定義・照らし合わせ・事実とたとえ・保持論点。一行の定義は glossentry に分け、ほかのページから呼ぶ</td><td data-label="見本">負債とは</td></tr><tr><td data-label="型"><code>pdInquiry</code></td><td data-label="元の型">concept</td><td data-label="定義">問いを立て、仮説を組み直しながら探る読み物</td><td data-label="持つ部分（元の型の中の場所）">問い・仮説・組み直し・仮説の一覧。部ごとに一つの topic にし、map で並べる</td><td data-label="見本">ジュリア</td></tr><tr><td data-label="型"><code>pdPractice</code></td><td data-label="元の型">general task</td><td data-label="定義">やり方のページ。一つの場面で当てうるやり方を、順を決めずに書く</td><td data-label="持つ部分（元の型の中の場所）">場面（context）・見方ややり方（steps-informal と節）・次へ（postreq）</td><td data-label="見本">心の現状分析手法</td></tr><tr><td data-label="型"><code>pdSelfCheck</code></td><td data-label="元の型">general task</td><td data-label="定義">答えると結果が出る、自分で確かめる仕掛け</td><td data-label="持つ部分（元の型の中の場所）">始める前に（prereq）・答える（steps と、動く部分の object）・読み方（result）</td><td data-label="見本">スクリーナー</td></tr><tr><td data-label="型"><code>pdTranslation</code></td><td data-label="元の型">reference</td><td data-label="定義">原典の段ごとの原文と訳の対と、訳注</td><td data-label="持つ部分（元の型の中の場所）">段ごとの原文と訳の対（@xml:lang で分ける）・脚注。本人の解釈は別の concept にして一枚に入れる</td><td data-label="見本">パースの訳</td></tr><tr><td data-label="型"><code>pdRecord</code></td><td data-label="元の型">concept</td><td data-label="定義">起きたことや調べの経緯を、時の順にたどる記録</td><td data-label="持つ部分（元の型の中の場所）">時期ごとの節（section）・ふり返り</td><td data-label="見本">私というアプリを、読めるようにした一年</td></tr><tr><td data-label="型"><code>pdInteractiveModel</code></td><td data-label="元の型">concept</td><td data-label="定義">動かせる模型が本文の主で、動かし方と読み方を添える</td><td data-label="持つ部分（元の型の中の場所）">模型（object）・動かし方・読み方の節</td><td data-label="見本">感情は何に駆られて動くのか</td></tr><tr><td data-label="型"><code>pdCatalog</code></td><td data-label="元の型">reference</td><td data-label="定義">同じ欄を持つ項を並べた一覧。授業の案も含む</td><td data-label="持つ部分（元の型の中の場所）">一覧の表（table）・並べ方の説明</td><td data-label="見本">創造とは — 原典の台帳</td></tr></table></div></div></div>
+
+<details id="fig-site-dita-uml-props" data-peek hidden><summary>十の型の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（interface の印）</li>
+<li>約束（«interface»）の名：「DITA の型を、このサイトに当てる」</li>
+<li>操作：「元の型」「定義」「持つ部分（元の型の中の場所）」「見本」</li>
+<li>約束を満たすもの：「pdGuideMap」「pdSiteGuide」「pdTerm」「pdInquiry」「pdPractice」「pdSelfCheck」「pdTranslation」「pdRecord」「pdInteractiveModel」「pdCatalog」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>十の型の図</b> <a class="info-i" href="#fig-site-dita-uml-props" aria-label="十の型の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-site-dita-uml" data-zoom data-zoom-title="十の型の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 738" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» DITA の型を、このサイトに当てるの図。操作は四つ：元の型・定義・持つ部分（元の型の中の場所）・見本。pdGuideMap・pdSiteGuide・pdTerm・pdInquiry・pdPractice・pdSelfCheck・pdTranslation・pdRecord・pdInteractiveModel・pdCatalog の十の型が、点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="380" y="20" width="440" height="208" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">DITA の型を、このサイトに当てる</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">元の型()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">定義()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">持つ部分（元の型の中の場所）()</text>
+<text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">見本()</text>
+<path d="M600.0,244 L600.0,646.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,326.0 L600.0,326.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="298" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="333" font-size="18" text-anchor="middle" fill="#0f172a">pdGuideMap</text>
+<path d="M660.0,326.0 L600.0,326.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="298" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="333" font-size="18" text-anchor="middle" fill="#0f172a">pdSiteGuide</text>
+<path d="M540.0,406.0 L600.0,406.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="378" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="413" font-size="18" text-anchor="middle" fill="#0f172a">pdTerm</text>
+<path d="M660.0,406.0 L600.0,406.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="378" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="413" font-size="18" text-anchor="middle" fill="#0f172a">pdInquiry</text>
+<path d="M540.0,486.0 L600.0,486.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="458" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="493" font-size="18" text-anchor="middle" fill="#0f172a">pdPractice</text>
+<path d="M660.0,486.0 L600.0,486.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="458" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="493" font-size="18" text-anchor="middle" fill="#0f172a">pdSelfCheck</text>
+<path d="M540.0,566.0 L600.0,566.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="538" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="573" font-size="18" text-anchor="middle" fill="#0f172a">pdTranslation</text>
+<path d="M660.0,566.0 L600.0,566.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="538" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="573" font-size="18" text-anchor="middle" fill="#0f172a">pdRecord</text>
+<path d="M540.0,646.0 L600.0,646.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="618" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="653" font-size="18" text-anchor="middle" fill="#0f172a">pdInteractiveModel</text>
+<path d="M660.0,646.0 L600.0,646.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="618" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="653" font-size="18" text-anchor="middle" fill="#0f172a">pdCatalog</text>
+<path d="M590.0,244 L600.0,228 L610.0,244 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="718" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>DITA の型を、このサイトに当てる約束と、それを満たす十の型（表から描いた図）</figcaption>
+</figure>
 
 <h3 id="件数の多い群を切り出した型">件数の多い群を切り出した型</h3>
 <div><p>concept と reference のページには、同じ部分を持つ群が三つあり、それぞれを型にした。どの足した型にも当たらない concept は 8 枚（analogy・design-flow・good-self-destruction・method-design・method-frameworks・peirce-love-abduction・via-vulnerability・vibe-to-code）。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>型</th><th>元の型</th><th>定義</th><th>共通して持つ部分</th><th>当たるページ</th></tr><tr><td data-label="型"><code>pdSurvey</code></td><td data-label="元の型">concept</td><td data-label="定義">研究の見方を章ごとに並べ、並べて見えることをまとめる調べ</td><td data-label="共通して持つ部分">見方ごとの章（section）・並べて見えること・原典と、読む順</td><td data-label="当たるページ">executive-functions・intelligence-structure・interpersonal-abilities・inseparable-abilities・thinking-dispositions・unsupported-ability-models・emerging-abilities・emotion-history（8）</td></tr><tr><td data-label="型"><code>pdExplainer</code></td><td data-label="元の型">concept</td><td data-label="定義">数学・物理の考えを、段を追って理解のために説明し、このサイトでの使い所を添える</td><td data-label="共通して持つ部分">段ごとの説明（section と例 example）・このサイトで使っているところ</td><td data-label="当たるページ">angle-rotation・euler-formula・fundamental-theorem-of-algebra・einstein-rosen-bridge・looking-closer・subtraction-kinds・zen-circle-hs（7）</td></tr><tr><td data-label="型"><code>pdFrameworkMap</code></td><td data-label="元の型">reference</td><td data-label="定義">外の物差し（能力の枠組み・研究の分類）に、このサイトのページを当てた対応表</td><td data-label="共通して持つ部分">物差しの説明・項目とページの対応表（table）・当て方</td><td data-label="当たるページ">competency-frameworks・talent-management・wef-2027-skills・kaken-map（4）</td></tr></table></div></div></div>
