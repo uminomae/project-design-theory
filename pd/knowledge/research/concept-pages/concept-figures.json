@@ -1682,6 +1682,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "十の型の図"
+    },
+    {
+      "id": "witness-and-code-uml",
+      "page": "witness-and-code",
+      "anchor": "READER-witness-and-code.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-witness-and-code.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-witness-and-code.svg",
+      "alt": "«interface» 自己の置き場所の図。操作は二つ：見る働きをどこに置くか・後退をどこで止めるか。スミス・マース・渡部と米澤・Smalltalk-80・ワンドとフリードマン・不動点定理・フォン・ノイマン・トンプソン・シュミットフーバー・サンドベッド＝スミスほか・イデイほか・カビほか・リマノフスキとブランケンブルク・ボンガードほか・サンほか・谷・リンゼイの十七の論が、点線と白い三角で、この約束を満たす。",
+      "caption": "自己の置き場所の約束と、それを満たす計算の論（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "計算の論の図"
     }
   ]
 }
