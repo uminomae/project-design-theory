@@ -37,6 +37,15 @@ BASES = {
     "psychological-safety.html": 57,
 }
 
+# 名を変えてファイルを移したページの、前の正本とテンプレート（repo の根からのパス）。
+# git rev-list はパスの付け替えを追わないので、前のパスも数えて、版が戻らないようにする（2026-12-18）
+RENAMED = {
+    "three-axes.html": [
+        "pd/knowledge/research/convergent-pointing/READER-convergent-pointing.md",
+        "pd/scripts/reader-convergent-pointing-template.html",
+    ],
+}
+
 ASK_AT = 500  # 1.500 を過ぎたら 2.x にするかを諮る
 
 
@@ -86,6 +95,8 @@ def _paths(name: str) -> list[str]:
             p = str((src.parent / m.group(1).strip()).resolve())
             if p not in found:
                 found.append(p)
+    top = ROOT.parent
+    found += [str(top / q) for q in RENAMED.get(name, [])]
     return found
 
 

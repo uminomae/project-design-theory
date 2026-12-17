@@ -63,6 +63,10 @@
 
 『The Eye of Spirit』（1997）の最後の章の抜粋も、同じ順で書かれています。初めは「体に気づいている。だから、ただの体ではない」と外していきます。目撃者は対象でなく、経験でもない、と言います。目撃者を始めることはできず、もう起きていると気づけるだけだ、とも書きます。そして、目撃者に休んでいると、目撃者そのものも、見るものと別のものでなく、すべての中に消える、と書きます。
 
+ウィルバーの目撃者は、東洋の原典の文を引きながら組み立てられています。1979 年の『No Boundary』は、目撃者を「Inner Witness」「Absolute Subjectivity」などと呼び、まずシャンカラの言葉として、三つの状態（目覚め・夢・眠り）の目撃者である実在の文を引きます（1981 年版 p.54）。この文は、『ヴィヴェーカ・チューダーマニ』125–126 の内容に当たります。この本は、Madhavananda の対訳本ではシャンカラの作として出ています。サンスクリットの本文では、目撃者は「三つの状態の目撃者（avasthātrayasākṣī）」で、「私」という思いの土台（ahaṃpratyayalambana）とされます。
+
+続けてウィルバーは、ラマナの『私は誰か』から、体・感覚の器官・心を「私ではない」と外す文を引きます（同 pp.56–57）。この否定の並びは、ラマナの本文の語と合います。ラマナの本文に目撃者の語は無く、「知られるものは知る者でない、目撃されるものは目撃者でない」とまとめたのはウィルバーです。その先で、見る者を探しても対象としては見つからず、見る者と世界が二つでなくなる、と続けます。外していく段と、二つでなくなる段を一つの道に並べたのは、引いた原典の文には無い、ウィルバーの組み立てです。1999 年の『One Taste』では、ヴェーダーンタは「I-I」を、仏教は「no I」を強調するが、指すものは同じだ、と書いています（pp.58–59）。
+
 <details><summary>注 — ウィルバーの中の、状態の語と、状態でないという語</summary>
 
 同じ章で、ウィルバーは、目撃が安定し、目覚め・夢・眠りを通して途切れずに続くようになる、とも書きます。目撃者は状態ではないという文と、目撃が育って続くという文が、一つの章に並んでいます。このページでは、どちらかに寄せて読みません。
@@ -80,6 +84,9 @@
 - Gamma, A., & Metzinger, T. (2021). [The Minimal Phenomenal Experience questionnaire (MPE-92M)](https://doi.org/10.1371/journal.pone.0253694). *PLOS ONE* 16(7), e0253694（p.1）。
 - ウィルバー 1998：Ken Wilber, "[So Who Are You?](https://www.lionsroar.com/so-who-are-you/)", *Lion's Roar*, 1998-09-01（頁の末に『One Taste』の材料とある）。
 - ウィルバー『The Eye of Spirit』の抜粋：Ken Wilber, "[Always Already: The Brilliant Clarity of Ever-Present Awareness](https://integrallife.com/always-already-the-brilliant-clarity-of-ever-present-awareness/)", Integral Life, 2016-12-10（節「Ever-Present Awareness」「The Eye of Spirit」「And It Is All Undone」）。
+- ウィルバー『No Boundary』：Ken Wilber, *No Boundary: Eastern and Western Approaches to Personal Growth*, Shambhala, 1981（初版 1979）pp.54–57（[Internet Archive の本の頁](https://archive.org/details/noboundaryeaster0000wilb/page/54/mode/2up)）。
+- ウィルバー『One Taste』：Ken Wilber, *One Taste: The Journals of Ken Wilber*, Shambhala, 1999, pp.58–59（[Internet Archive の本の頁](https://archive.org/details/onetastejournals0000wilb/page/58/mode/2up)）。
+- 『ヴィヴェーカ・チューダーマニ』124–127：Swami Madhavananda 訳 *Vivekacūḍāmaṇi of Śrī Śaṅkarācārya*（Advaita Ashrama）。サンスクリットと英訳は [Ambuda の文字](https://ambuda.org/proofing/vivekcuuddaamnnih-aangglaanuvaadshith/download/text)（第 14 刷 1995）で読み、[1970 年の第 8 版の走査](https://archive.org/details/vivekachudamani-1970)と照らした。
 
 </details>
 
@@ -133,11 +140,13 @@
 
 - **見る者と見られるものを、分けておくか、二つでないとするか。** サーンキヤは、見る者（プルシャ）と見られるもの（プラクリティ）を最後まで分けておきます。シャンカラの目撃者は「二つでないもの」とされます。ウィルバーは、一つの文章の中で、分ける段から、二つでなくなる段へ進みます。
 - **「私」の感覚は、どちらの側か。** サーンキヤもシャンカラも、「わたしが」という思いは見られる側に置きます。ラマナは、外していった後に残る気づきを「私」と言います。デイクマンは、主観の芯の「I」を気づきそのものと同じだとし、身体や自己像（self）は観察される側に置きます。
+- **目撃者を、自己と同じとするか。** 確かめた原典の多くは、目撃者を自己と同じものとして書き、「私」という思いを見られる側に別に置きます。シュヴェーターシュヴァタラは、すべての生きものの内なる自己を目撃者と呼びます（6.11）。『ヴィヴェーカ・チューダーマニ』は、三つの状態の目撃者を「私」という思いの土台とします（125）。シャンカラは、自己を目撃者とし、「私」という思いは見られる側に置きます（『ウパデーシャ・サーハスリー』18.26・15.16）。ラマナは、外した後に残る気づきを「私」と言います。ウィルバーは「the real Self, the pure Witness」と並べ、最後には目撃者も見るものの中に消える、と書きます。一方、『無我相経』は、色・受・想・行・識のどれも「これは私の自己ではない」と見る、と説き、目撃者を自己として立てる文はありません。
 - **観察者としての自己の感覚。** 心理療法の ACT は、「I/HERE/NOW」がそろうと、観察者としての自己の感覚が生まれる、と書きます。ここでは、目撃者は実体でなく、言葉の関係から生まれる視点の感覚です。
 - **取り違えやすいもの。** 目撃者に休むことと、特別な体験をすることは、ウィルバーの文では別です。何かが見えたら、それはまた一つの対象だ、と書かれています。発達段階の研究には、目撃している位置を、非二元の目覚めと取り違える、という型を挙げるものがあります（オファロンの STAGES の 6.5）。
 
 <details><summary>出典</summary>
 
+- 『無我相経』（相応部 22.59）：[SuttaCentral のパーリ語](https://suttacentral.net/sn22.59/pli/ms)と [Sujato 訳](https://suttacentral.net/sn22.59/en/sujato)（10.1）。
 - ACT：Zhang, C.-Q., Leeming, E., Smith, P., Chung, P.-K., Hagger, M. S., & Hayes, S. C. (2017). [Acceptance and Commitment Therapy for Health Behavior Change](https://doi.org/10.3389/fpsyg.2017.02350). *Frontiers in Psychology* 8, 2350（節「Self-as-Context」）。
 - オファロンの STAGES：🚧 出典は工事中（照合の記録はこのサイトのスクリーナーの調べにある。公開の文に引けるかを確かめる）。
 - ほかは前の章の出典と同じ。
