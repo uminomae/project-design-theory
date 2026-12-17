@@ -103,7 +103,8 @@ def _keep(name, text, used):
 def expand(md):
     """印を組む。戻り値は (md, 日付を取るファイルの並び)。印が無ければ何もしない。"""
     if "<!--CP:" not in md and "<!--FIGURE:" not in md:
-        return md, []
+        # やり方のページの印（uml_practice_marks.py）も、公開の html には出さない
+        return UML.sub("", md), []
     figs = None
     if "<!--UML:class " in md:
         # from_uml の図は、印からその場で描き直す（印が図の正本。手で頼む図の代わり）

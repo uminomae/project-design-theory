@@ -65,6 +65,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <div class="reader-overview-end"></div>
 
+<!--UML:operations エフェクチュエーション-->
+
 ## なぜ、それをやるのか
 
 <!--OPEN-->

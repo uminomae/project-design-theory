@@ -11,6 +11,8 @@
    status が live で、ページに <!--FIGURE:（ページ）-definition--> の印があるか。
    逆に、from_uml の件のページに印が無ければ止める。
 4. 図が今の印と合うか：置いてある SVG が、今の印から描いたものと同じか（違えば、組み立てを回し直す）。
+5. やり方のページ（<!--UML:operations クラス-->・§8.6）：印がその一行だけか、章の表に決まりの列があるか、
+   クラスを形にする概念ページがあるか。
 
 見るのは pd/knowledge/ の下の正本 md（READER-*.md）のうち、git が追うものと、まだ add していない新しいもの。
 """
@@ -24,12 +26,14 @@ REPO = Path(__file__).resolve().parent.parent
 PD = REPO / "pd"
 sys.path.insert(0, str(PD / "scripts"))
 import uml_class_marks  # noqa: E402
+import uml_practice_marks  # noqa: E402
 
 FIGURES = PD / "knowledge/research/concept-pages/concept-figures.json"
 ANY = re.compile(r"<!--UML:(.*?)-->", re.S)
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧）
 FIELDS = {"class": (1, 2), "general": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
-          "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3)}
+          "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3),
+          "operations": (1, 1)}  # operations はやり方のページの印（§8.6）
 
 
 def md_files():
@@ -42,6 +46,7 @@ def main():
     errs = []
     figs = {f["id"]: f for f in json.loads(FIGURES.read_text(encoding="utf-8"))["figures"]}
     marked = {}
+    practice = {}
     for p in md_files():
         md = p.read_text(encoding="utf-8")
         if "<!--UML:" not in md:
@@ -67,10 +72,22 @@ def main():
             if any(not x.strip() for x in rest.split("|")[:lo]):
                 errs.append(f"{rel}：{kind} の印に空の欄がある：<!--UML:{body[:40]}-->")
                 bad = True
+        page = p.stem.removeprefix("READER-")
+        if "<!--UML:operations " in md:
+            # やり方のページ：印は operations の一行だけ。章と表から操作と線を読む
+            if bad:
+                continue
+            if re.search(r"<!--UML:(?!operations )", md):
+                errs.append(f"{rel}：operations の印のあるページに、ほかの印がある（やり方のページは表から読む）")
+                continue
+            try:
+                practice[page] = (rel, uml_practice_marks.parse(md)["class"])
+            except ValueError as e:
+                errs.append(f"{rel}：章と表から操作を読めない：{e}")
+            continue
         if md.count("<!--UML:class ") != 1:
             errs.append(f"{rel}：class の印が {md.count('<!--UML:class ')} 個（ページに一つ）")
             bad = True
-        page = p.stem.removeprefix("READER-")
         marked[page] = (rel, md, bad)
 
     for page, (rel, md, bad) in marked.items():
@@ -100,10 +117,15 @@ def main():
         if f.get("from_uml") and f.get("page") not in marked:
             errs.append(f"concept-figures.json：{fid} は from_uml だが、ページ {f.get('page')} に UML の印が無い")
 
+    classes = {uml_class_marks.parse(md)["class"] for _, md, bad in marked.values() if not bad}
+    for page, (rel, cls) in practice.items():
+        if cls not in classes:
+            errs.append(f"{rel}：操作の持ち主のクラス「{cls}」を、どの概念ページも <!--UML:class …--> で形にしていない")
+
     if errs:
         print("\n".join("NG：" + e for e in errs))
         return 1
-    print(f"OK：UML の印のあるページ {len(marked)} 枚")
+    print(f"OK：UML の印のあるページ 概念 {len(marked)} 枚・やり方 {len(practice)} 枚")
     return 0
 
 

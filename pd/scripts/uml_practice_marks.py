@@ -1,0 +1,103 @@
+"""やり方のページの章と表から、クラスの操作と、ほかのページへの線を読む（設計書 DESIGN-page-kinds.md §8.6・2026-12-17）。
+
+形のある所は形から読み、手の印は形から読めない意味だけに使う。
+- ページに置く印は一行：<!--UML:operations クラスの名-->。このページの章は、そのクラスの操作（Operation）の中身を書く。
+  クラスの定義は、別の概念ページが <!--UML:class クラスの名--> で形にする。
+- 章（## の見出し）のうち、表を持つものが一つの操作。名は見出しの「 — 」の前。表の行（問い）が操作の中身。
+- 表の列と線の種類の対応は、ここで一度だけ決める（COLUMNS）。ページごとには書かない。
+  やり方を書いたページ → «use»（その操作をするとき頼るやり方）
+  考え方を書いたページ → 関連（Association）
+
+使い方：python3 -I pd/scripts/uml_practice_marks.py pd/knowledge/research/<page>/READER-<page>.md <出力の svg>
+"""
+import html
+import re
+import sys
+from pathlib import Path
+
+MARK = re.compile(r"<!--UML:operations (.+?)-->")
+COLUMNS = {"やり方を書いたページ": "use", "考え方を書いたページ": "assoc"}
+LINK = re.compile(r"\]\(([a-z0-9-]+)\.html")
+FONT = "Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
+
+
+def cells(line):
+    return [re.sub(r"<a class=\"info-i\"[^>]*></a>", "", c).strip() for c in line.strip().strip("|").split(" | ")]
+
+
+def parse(md):
+    """戻り値 {"class": 名, "ops": [(名, 問いの数, {"use": set, "assoc": set})], "titles": {ページ: 題}}"""
+    m = MARK.findall(md)
+    if len(m) != 1:
+        raise ValueError(f"<!--UML:operations …--> が {len(m)} 個（ページに一つ）")
+    titles = {}
+    for t, p in re.findall(r"\[([^\]]+?)\]\(([a-z0-9-]+)\.html", md):
+        titles.setdefault(p, t.split("：")[0])
+    ops = []
+    for sec in re.split(r"\n## ", md)[1:]:
+        head = sec.split("\n", 1)[0]
+        lines = [ln for ln in sec.split("\n") if ln.startswith("| ")]
+        if not lines:
+            continue
+        cols = cells(lines[0])
+        where = {kind: cols.index(name) for name, kind in COLUMNS.items() if name in cols}
+        if len(where) != len(COLUMNS):
+            raise ValueError(f"章「{head}」の表に、列 {'・'.join(n for n in COLUMNS if n not in cols)} が無い")
+        rows = [cells(ln) for ln in lines[1:] if not re.fullmatch(r"\|[-| :]+\|?", ln.strip())]
+        links = {kind: set() for kind in COLUMNS.values()}
+        for r in rows:
+            for kind, i in where.items():
+                if i < len(r):
+                    links[kind] |= set(LINK.findall(r[i]))
+        ops.append((head.split(" — ")[0].strip(), len(rows), links))
+    if not ops:
+        raise ValueError("表を持つ章が無い")
+    return {"class": m[0].strip(), "ops": ops, "titles": titles}
+
+
+def draw(m):
+    """中にクラスと操作、左に関連のページ、右に «use» のページを並べる（試し）"""
+    e = html.escape
+    def order(kind):
+        pages = {p for _, _, ln in m["ops"] for p in ln[kind]}
+        return sorted(pages, key=lambda p: (-sum(p in ln[kind] for _, _, ln in m["ops"]), p))
+    up, ap = order("use"), order("assoc")
+    W, top, ph, gap, rh = 1500, 80, 34, 6, 44
+    H = max(len(up), len(ap), 4) * (ph + gap) + top + 40
+    cx, cw = 570, 360
+    bh = 60 + len(m["ops"]) * rh
+    cy = top + max(0, (H - top - 40 - bh) / 2)
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}">', '<rect width="100%" height="100%" fill="#ffffff"/>',
+         f'<text x="180" y="40" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）{len(ap)} 枚</text>',
+         f'<text x="1320" y="40" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）{len(up)} 枚</text>']
+
+    def col(pages, x, w):
+        pos = {}
+        for j, p in enumerate(pages):
+            y = top + j * (ph + gap)
+            pos[p] = y + ph / 2
+            o.append(f'<rect x="{x}" y="{y}" width="{w}" height="{ph}" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>')
+            o.append(f'<text x="{x + 10}" y="{y + 23}" font-size="15" fill="#0f172a">{e(m["titles"].get(p, p)[:17])}</text>')
+        return pos
+    lp, rp = col(ap, 30, 300), col(up, 1170, 300)
+    oy = {n: cy + 52 + rh * (i + 1) - 20 for i, (n, _, _) in enumerate(m["ops"])}
+    for n, _, ln in m["ops"]:
+        for p in sorted(ln["assoc"]):
+            x1, y1, x2, y2 = cx, oy[n], 330, lp[p]
+            o.append(f'<path d="M{x1},{y1} C{x1 - 140},{y1} {x2 + 140},{y2} {x2},{y2}" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>')
+        for p in sorted(ln["use"]):
+            x1, y1, x2, y2 = cx + cw, oy[n], 1170, rp[p]
+            o.append(f'<path d="M{x1},{y1} C{x1 + 140},{y1} {x2 - 140},{y2} {x2 - 10},{y2}" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/>'
+                     f'<path d="M{x2 - 14},{y2 - 5} L{x2},{y2} L{x2 - 14},{y2 + 5}" fill="none" stroke="#475569" stroke-width="1.3"/>')
+    o.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{bh}" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>')
+    o.append(f'<text x="{cx + cw / 2}" y="{cy + 36}" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["class"])}</text>'
+             f'<line x1="{cx}" y1="{cy + 52}" x2="{cx + cw}" y2="{cy + 52}" stroke="#334155" stroke-width="2"/>')
+    for n, k, _ in m["ops"]:
+        o.append(f'<text x="{cx + 16}" y="{oy[n] + 6}" font-size="19" fill="#0f172a">{e(n)}()  <tspan fill="#94a3b8" font-size="15">問い {k}</tspan></text>')
+    o.append("</svg>")
+    return "\n".join(o) + "\n"
+
+
+if __name__ == "__main__":
+    svg = draw(parse(Path(sys.argv[1]).read_text(encoding="utf-8")))
+    Path(sys.argv[2]).write_text(svg, encoding="utf-8")
