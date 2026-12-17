@@ -738,6 +738,27 @@
       "zoom_title": "般若心経のクラス図"
     },
     {
+      "id": "witness-definition",
+      "page": "witness",
+      "anchor": "READER-witness.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）。下書きで、まだ組み立てに入れていない",
+      "purpose": "目撃者の形を一枚で見せる：思いや感じを見るが、それ自体は対象にならない見る側、という点と、言い方の系譜",
+      "prompt": null,
+      "inputs": [
+        "READER-witness.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-witness-definition.svg",
+      "alt": "目撃者のクラス図。性質は二つ：思い・感じ・体・世界を見る。目撃者そのものは対象にならない。言い方の下位は、ウパニシャッド・サーンキヤ・シャンカラ・ウィルバー・心理学。見る者と見られるものの関係は、分けておく形と二つでない形。One Taste・止観につながる。制約：特別な体験や、到達する状態と読まない。",
+      "caption": "目撃者を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "目撃者のクラス図"
+    },
+    {
       "id": "empathy-definition",
       "page": "empathy",
       "anchor": "READER-empathy.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
@@ -822,6 +843,27 @@
       "zoom_title": "恐れから当てる三つの問いの図"
     },
     {
+      "id": "mind-state-words-uml",
+      "page": "mind-state-words",
+      "anchor": "READER-mind-state-words.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-mind-state-words.md の UML の印と、mind-state-words.json の項目"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-mind-state-words.svg",
+      "alt": "«interface» 段階での受け取られ方の図。操作は二つ：根拠にした原典の記述・受け取られ方（推測）。言葉ごとの表の 29 項目が、点線と白い三角で、この約束を満たす。項目の一つずつが、JSON に持つアダプタ。",
+      "caption": "段階での受け取られ方の約束と、それを満たす言葉ごとの表（印と JSON の項目から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と、JSON の項目から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印・JSON の項目を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "段階での受け取られ方の図"
+    },
+    {
       "id": "mintzberg-schools-uml",
       "page": "mintzberg-schools",
       "anchor": "READER-mintzberg-schools.md の UML の印の近く（段 6・ページに開いて置く）",
@@ -874,11 +916,11 @@
       ],
       "status": "live",
       "image": "../assets/img/uml-man.svg",
-      "alt": "«interface» 説明書の図。操作は二つ：何を受け取り、何を返すか・省略されている既定値。exp(z) が、点線と白い三角で、この約束を満たす。",
-      "caption": "説明書の約束と、それを満たす関数（表と章から描いた図）",
+      "alt": "«interface» 説明書の図。操作は、説明書の見出しの九つ：一行目・定義・何をしているか・前提・例・使い所・注意・関連・詳しく読むページ。exp(z) の説明書が、点線と白い三角で、この約束を満たす。",
+      "caption": "説明書の形の約束と、それを満たす説明書（説明書の読み方の表と、説明書から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
@@ -895,11 +937,11 @@
       ],
       "status": "live",
       "image": "../assets/img/uml-business-words.svg",
-      "alt": "«interface» 心の言葉の図。操作は二つ：現場での受け取られ方・原典が書いていること。心理的安全性・GRIT・レジリエンス・内発的動機・ネガティブ・ケイパビリティ・葛藤・起業家精神の七つの言葉が、点線と白い三角で、この約束を満たす。",
-      "caption": "心の言葉の約束と、それを満たす七つの言葉（表と小見出しから描いた図）",
+      "alt": "«interface» 心の言葉の図。操作は四つ：定義・よくある誤解・Love駆動開発の視点で見た解釈・効く条件。心理的安全性・GRIT・レジリエンス・内発的動機・ネガティブ・ケイパビリティ・葛藤・起業家精神の七つの言葉が、点線と白い三角で、この約束を満たす。",
+      "caption": "心の言葉の約束と、それを満たす七つの言葉（言葉ごとの章と表から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
@@ -947,6 +989,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "進め方の手法を当てる図"
+    },
+    {
+      "id": "management-drivers-uml",
+      "page": "management-drivers",
+      "anchor": "READER-management-drivers.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-management-drivers.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-management-drivers.svg",
+      "alt": "経営学の考え方を当てるときの図。使う前の制約は「一つの考え方を、どの場面でも効く正解にしない」。使うときの条件は二つ：よく効く場面を見る・正解として広げたときの取り違えを見る。確かめる場合は 21 の考え方。",
+      "caption": "使う前の制約・使うときの条件・確かめる場合（章と表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-17",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "経営学の考え方を当てる図"
     },
     {
       "id": "love-trajectory-uml",
@@ -1253,15 +1316,36 @@
       ],
       "status": "live",
       "image": "../assets/img/concept-intrinsic-motivation-definition.svg",
-      "alt": "「内発的動機」を具体のクラスとして描き、欠けに動かされる駆動の下位に置き、する理由・置き場・向きの三つの属性と、躁的防衛・無動機・外発的動機との区別、自我の発達段階への線、四つの制約を添えた図。",
+      "alt": "「内発的動機」を具体のクラスとして描き、欠けに動かされる駆動の下位に置き、する理由・置き場・向きの三つの属性と、無動機・外発的動機との区別、自我の発達段階への線、四つの制約を添えた図。",
       "caption": "内発的動機を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "stale_when": "印を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
       "zoom_title": "内発的動機のクラス図"
+    },
+    {
+      "id": "intrinsic-motivation-misreadings-uml",
+      "page": "intrinsic-motivation-misreadings",
+      "anchor": "READER-intrinsic-motivation-misreadings.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-intrinsic-motivation-misreadings.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-intrinsic-motivation-misreadings.svg",
+      "alt": "«interface» 誤解を、欠けの駆動で解くの図。操作は三つ：足場になる理論の言葉・原典に書かれていること・Love駆動開発の見方では。内発的動機の七つの誤解が、点線と白い三角で、この約束を満たす。",
+      "caption": "誤解を欠けの駆動で解く約束と、それを満たす七つの誤解（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "七つの誤解の図"
     },
     {
       "id": "knowledge-trust-definition",

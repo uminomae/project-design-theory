@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 202,
-  "mapped_pages": 119,
+  "pages": 203,
+  "mapped_pages": 120,
   "sho": 296,
   "touched": 41,
   "chu": 66,
@@ -547,6 +547,7 @@
         "empathy",
         "interpersonal-abilities",
         "intrinsic-motivation",
+        "intrinsic-motivation-misreadings",
         "love-driven-dev",
         "love-driven-dev-en",
         "metacognition",
@@ -575,6 +576,7 @@
         "influences-psychology",
         "interpersonal-abilities",
         "intrinsic-motivation",
+        "intrinsic-motivation-misreadings",
         "metacognition",
         "personality",
         "psychological-safety",
@@ -2494,6 +2496,7 @@
   "influences-psychology": "影響を受けた心理学",
   "interpersonal-abilities": "人と関わる力とは",
   "intrinsic-motivation": "内発的動機とは",
+  "intrinsic-motivation-misreadings": "内発的動機の誤解を、欠けの駆動で解く",
   "james-substance-and-shadow-ja": "ジェイムズ（父）『実体と影』の「創造的な愛」の所を、日本語で読む",
   "julia-potential": "起業家の漸化式と、ジュリア集合",
   "kolliker-darwinsche-schopfungstheorie-ja": "ケリカー「ダーウィンの創造説について」（1864）を、日本語で読む",
