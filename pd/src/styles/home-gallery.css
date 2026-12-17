@@ -356,6 +356,11 @@ body.is-scrolled #hero::before {
     opacity: 0;
 }
 
+/* 図と問いの文字も、下のリンクと同じページへの押す所（src/ui/hero-gallery.js・2026-12-17） */
+[data-gallery-slide]:has(.hero-gallery__action[href]) {
+    cursor: pointer;
+}
+
 .hero-gallery__caption {
     position: relative;
     z-index: 1;
