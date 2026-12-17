@@ -13,6 +13,8 @@
 | 部品（id・並ぶ順・必ず置くか・何のためか・機械で拾う手がかり） | `pd/knowledge/research/concept-pages/concept-page-format.json` |
 | ページごとの部品の有無（穴の表） | `pd/knowledge/research/concept-pages/concept-pages.json`（`auto` は機械、`override` は手） |
 | 図の頼む文と状態 | `pd/knowledge/research/concept-pages/concept-figures.json` |
+| UML の印（書式・意味・部品の状態） | 設計書 `pd/knowledge/research/site-about/DESIGN-page-kinds.md` §8.5 |
+| 印から定義の図を描く・印を点検する | `pd/scripts/uml_class_marks.py`（組み立ての中で呼ぶ）・`scripts/check-uml-marks.py`（`check.sh` から回る） |
 | 段階の受け取られ方の表 | `pd/knowledge/research/mind-state-words/mind-state-words.json` の `words`（穴の表の `words` の鍵で結ぶ） |
 | 印を組む | `pd/scripts/concept_pages_markup.py`（`build-reader-lp.py` の build の中で呼ぶ） |
 | 穴の表の `auto` を作り直す | `python3 -I pd/scripts/concept-pages-audit.py --write`（数だけは `--count`。check.sh は数を知らせるだけで止めない） |
@@ -41,7 +43,7 @@
 
 - 創造の5段階の章は、語が指す現象を、場から立ち上がる一つの過程として当てる。材料を升に振り分ける格子に使わない（`corrections.md` 型 B）。当てられるかを判断できないときは、当てはめを「保留」と書いて残し、原典の記述だけを書く（`stance.md` 2-2）。
 - 創造の5段階の章は、題を「創造の5段階にあてはめると」にそろえる。見出しの直後に `<!--CP:five-stages-->` を置けば、組み立て（`pd/scripts/concept_pages_markup.py`）が、見出しのすぐ下に、創造の五段階の図（`pd/assets/img/creation-five-stages-v1-3.jpg`）を小窓で開くボタン「創造の5段階の図」を置く。創造とは（`cs/`）へのリンクは、ボタンを並べず、小窓の中の図のキャプションに置く。章の id は前の題の「創造の5段階」のまま保つ。ページに手で書き足さない（2026-12-09）。
-- 冒頭に、概念の定義を図で示す画像を置く（定義の図）。図がまだ無いページは、§8 のやり方で、今の答えのすぐ後に `<!--FIGURE:（ページの id）-definition-->` の印を置き、`concept-figures.json` に頼む文を `none` で足す。図そのものは、印を置くときに作らなくてよい（2026-12-09）。
+- 冒頭に、概念の定義を一枚で見せる図を置く（定義の図）。定義の図は、UML の印から描くクラス図にする：今の答えのすぐ後に `<!--FIGURE:（ページの id）-definition-->` の印と UML の印を置き、`concept-figures.json` の件は `from_uml` を持たせて `prompt` は null にする（§8・2026-12-09、印から描くのは 2026-12-17）。
 - 段階の受け取られ方の章は、デザインとはと同じ形（原典の段階の記述と推測を一対にした表。`<!--WORD-TABLE:id-->`）にする（`stance.md` 1-3・#247）。章の終わりの、一覧（心の状態で言葉はどう誤解されるのか）へ飛ぶ一文「他の単語は、…で見られます。」は、組み立て（`pd/scripts/stage_table_markup.py` の `LIST_LINK`）が、章の最後の表の後（表がまだ無ければ `<!--CP:stage-reception-->` の章の終わり）に章ごとに一度置き、一覧に出る言葉ならその言葉の行へ張る。正本に手で書かない（2026-12-10）。
 
 - これまでの言われ方は、標準ライブラリと外部ライブラリのページでは必ず置く。自作ライブラリのページでは、要るときだけ置く（設計書 `DESIGN-page-kinds.md` §8.5・2026-12-17）。
@@ -59,7 +61,7 @@
 
 ## 6. 当てはまらない部品は「該当無し」
 
-必ず置く部品が、そのページに当てはまらないときは、章を外さずに見出しを置き、その下に「該当無し」と書く（理由を一文添えてよい）。空けたままにしない（pjdhiro・2026-12-07）。たとえば、このサイトだけの語（Falling・重力の井戸）には、研究での扱いや語の来歴が無いことがある。
+必ず置く部品が、そのページに当てはまらないときは、章を外さずに見出しを置き、その下に「該当無し。（わけ）」と、わけを一文添えて書く。空けたままにしない（pjdhiro・2026-12-07。わけを添えるのは 2026-12-17）。部品の状態は、中身・🚧 工事中・保留・該当無しの四つ（設計書 `DESIGN-page-kinds.md` §8.5）。たとえば、このサイトだけの語（Falling・重力の井戸）には、研究での扱いや語の来歴が無いことがある。
 
 - 「該当無し」は、部品の印の直後の段の頭に置く。穴の表の機械はそれを `na`（該当無し）として拾い、穴に数えない。
 - 要るときだけの部品は、当てはまらなければ置かない（「該当無し」とも書かない）。
@@ -89,7 +91,7 @@ UML の印：部品の印とは別に、ページが形にする概念（Class�
 - 図が古くなったら、作り直して `live` に戻すか、手間を省くなら `stale` にして隠す。依る章（`inputs`）を直したら、同じ作業で図の状態を見る。
 - 図の読み方・訳は、題の近くの i の小窓に置く（`figures.md` §5・2026-12-16 に置き場の表で決めた）。今の生成は、図の件の `reading` を図のすぐ下の閉じた畳みで組むので、組み方を i に直すまでは、ページを直す作業で合わせる。
 - 図がまだ無くても、所の印と頼む文は先に置く。
-- 定義の図は、ページに UML の印があれば、印から描くクラス図にする。`concept-figures.json` の件は `from_uml` を持ち、`prompt` は null。図は `pd/scripts/uml_class_marks.py` が描き、印を直せば組み立てで描き直される（2026-12-17）。
+- 定義の図は、印から描くクラス図にする（UML の図には、図の読み方の畳みを置かない）。`concept-figures.json` の件は `from_uml` を持ち、`prompt` は null。図は `pd/scripts/uml_class_marks.py` が描き、印を直せば組み立てで描き直される（2026-12-17）。
 
 ## 9. 新しく作るときの手順
 

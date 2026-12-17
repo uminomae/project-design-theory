@@ -11,6 +11,7 @@
 
 食い違いとして見るもの：words の語が mind-state-words.json に無い・その語の page がこのページでない・md の WORD-TABLE の語が
 words に無い・<!--FIGURE:id--> が concept-figures.json に無いか別のページの図・override の部品や値が様式に無い。
+必ず置くかは部品の required で決め、required_by_kind があれば、ページのナレッジタイプ（html の pd-knowledge-type）の値で上書きする（自作ライブラリの「これまでどう言われてきたか」は要るときだけ。設計書 DESIGN-page-kinds.md §8.5・2026-12-17）。
 """
 import json
 import re
@@ -61,6 +62,17 @@ def detect(md, part):
     return "no"
 
 
+def _kind(pg):
+    """ページのナレッジタイプ（公開の html の pd-knowledge-type）。部品の required_by_kind で、必ず置くかを種類ごとに変える"""
+    if not pg.get("html"):
+        return None
+    html = ROOT / pg["html"]
+    if not html.is_file():
+        return None
+    m = re.search(r'<meta name="pd-knowledge-type" content="([^"]+)"', html.read_text(encoding="utf-8"))
+    return m.group(1) if m else None
+
+
 def audit():
     fmt, data, figs, words = _load(FORMAT), _load(PAGES), _load(FIGURES), _load(WORDS)
     parts = sorted(fmt["parts"], key=lambda p: p["order"])
@@ -100,8 +112,12 @@ def audit():
             elif fig_page[f] != pid:
                 problems.append(f"{pid}：md の FIGURE:{f} は {fig_page[f]} のページの図")
         eff = {k: pg.get("override", {}).get(k, {}).get("value", v) for k, v in auto.items()}
-        missing = [p["ja"] for p in parts if p["required"] == "must" and eff[p["id"]] == "no"]
-        partial = [p["ja"] for p in parts if p["required"] == "must" and eff[p["id"]] == "partial"]
+        kind = _kind(pg)
+        if kind is None and pg.get("html"):
+            problems.append(f"{pid}：{pg.get('html')} にナレッジタイプの印が無い")
+        must = [p for p in parts if p.get("required_by_kind", {}).get(kind, p["required"]) == "must"]
+        missing = [p["ja"] for p in must if eff[p["id"]] == "no"]
+        partial = [p["ja"] for p in must if eff[p["id"]] == "partial"]
         rows.append((pg["title"], missing, partial))
     return data, rows, stale, problems
 
