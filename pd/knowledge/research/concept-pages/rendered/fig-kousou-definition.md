@@ -1,1 +1,61 @@
-
+<figure class="glow-card reader-figure concept-figure" id="fig-kousou-definition" data-zoom data-zoom-title="構想のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="構想のクラス図。構想は一般の語そのもの（抽象）。性質は六つ：これからすることに向く。中身と道筋を、先に組み立てて思い描く。始め方は市場の予測からも、手元の手段からも。見積もり方は計画の中身からも、似た事例の分布からも。もたらすものは誤った認識にも、創造的な認識にも。組み立てる働きと、思い描かれた像の二つの側を持つ。下位の言い方は、辞書・事業の研究・哲学・このサイトの一旦の定義（強めて描く）。デザイン・Love駆動開発・自我の発達段階につながり、計画（類語に並ぶ）・構想力（構想する力・想像力）とは区別する。創造の5段階への当てはめは保留。制約は二つ：構想の出どころを一つに決めて読まない、段階の上下を優劣と読まない。">
+<rect width="1200" height="748" fill="#ffffff"/>
+<rect x="344.5" y="30" width="511" height="282" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="52" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
+<text x="600" y="84" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">構想</text>
+<line x1="344.5" y1="98" x2="855.5" y2="98" stroke="#2e3a6e" stroke-width="2"/>
+<text x="362.5" y="128" font-size="19" text-anchor="start" fill="#0f172a">向き：これからすること</text>
+<text x="362.5" y="162" font-size="19" text-anchor="start" fill="#0f172a">中身：中身と道筋を、先に組み立てて思い描く</text>
+<text x="362.5" y="196" font-size="19" text-anchor="start" fill="#0f172a">始め方：市場の予測からも、手元の手段からも</text>
+<text x="362.5" y="230" font-size="19" text-anchor="start" fill="#0f172a">見積もり方：計画の中身からも、似た事例の分布からも</text>
+<text x="362.5" y="264" font-size="19" text-anchor="start" fill="#0f172a">もたらすもの：誤った認識にも、創造的な認識にも</text>
+<text x="362.5" y="298" font-size="19" text-anchor="start" fill="#0f172a">二つの側：組み立てる働きと、思い描かれた像</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">デザイン</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">計画と意匠の結合と重なる</text>
+<polyline points="270,73.0 344.5,73.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">駆動源が分かるまで分からない</text>
+<polyline points="270,165.0 344.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">時間の見え方で届き方が変わる</text>
+<polyline points="270,257.0 344.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">計画</text>
+<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 類語に並ぶ</text>
+<polyline points="344.5,298 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M278.7,333.4 L270,349.0 L287.7,346.6" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">構想力</text>
+<text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 構想する力・想像力</text>
+<polyline points="344.5,298 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M270.3,423.1 L270,441.0 L284.5,430.5" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<polyline points="855.5,54 890,54 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
+<text x="898" y="132" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<polyline points="600,516 600.0,328.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,312 L608.0,328.0 L592.0,328.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="508" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
+<line x1="195.0" y1="516" x2="1005.0" y2="516" stroke="#334155" stroke-width="2"/>
+<line x1="195.0" y1="516" x2="195.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="75.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="195.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
+<line x1="465.0" y1="516" x2="465.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="345.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="465.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">事業の研究</text>
+<line x1="735.0" y1="516" x2="735.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="735.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">哲学</text>
+<line x1="1005.0" y1="516" x2="1005.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="885.0" y="550" width="240" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="1005.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="20" y="640" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{構想の出どころを、一つに決めて読まない}</text>
+<text x="36" y="706" font-size="17" text-anchor="start" fill="#0f172a">{段階の上下を、優劣と読まない}</text>
+<polyline points="855.5,292 1192,292 1192,684.0 1180,684.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>構想を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
