@@ -1,3 +1,20 @@
+<details id="fig-developmental-stages-definition-props" data-peek hidden><summary>自我の発達段階のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「自我の発達段階」（抽象）
+- 性質（属性）：「組み替わるもの」「見分ける所」「受け取り」「視点」
+- つながり（関連）：「心理的防衛機制」「メタ認知」
+- 区別するもの：「意味の発達段階」「状態」「リビドーの発達段階」
+- 制約：「後の段階を、より良い・より幸せと読まない」「人を一つの段階に固定されたものと読まない」「同じ段階なら同じように戻ると読まない」
+- 下位の組（言い方）：「クック＝グロイター」「トーバート」「オファロン」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>自我の発達段階のクラス図</b> <a class="info-i" href="#fig-developmental-stages-definition-props" aria-label="自我の発達段階のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-developmental-stages-definition" data-zoom data-zoom-title="自我の発達段階のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「自我の発達段階」を一つの抽象のクラスとして描き、意味のつけ方・対象にできる範囲・言葉の受け取りの三つの属性と、言い方と視点の二つの下位の分け方、意味の発達段階・状態・リビドーの発達段階との区別、心理的防衛機制とメタ認知への線、三つの制約を添えた図。">
 <rect width="1200" height="780" fill="#ffffff"/>

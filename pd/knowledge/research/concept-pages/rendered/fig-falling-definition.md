@@ -1,3 +1,21 @@
+<details id="fig-falling-definition-props" data-peek hidden><summary>Falling のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「Falling」
+- 何の一種か（汎化）：「見る向き」
+- 性質（属性）：「本人から」「周りから」「中身」「創造の段」「渦の前」
+- つながり（関連）：「Love駆動開発」「自他と認知の円」
+- 区別するもの：「Becoming」「Doing」「Being」
+- 制約：「されるだけの受け身と読まない」「思わず行動に出ることと読まない」「三つの区切りを、厳密な分類と読まない」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>Falling のクラス図</b> <a class="info-i" href="#fig-falling-definition-props" aria-label="Falling のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-falling-definition" data-zoom data-zoom-title="Falling のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="Falling のクラス図。Falling は見る向きの一つで、Doing・Being と並ぶ三つ目の向き。性質は五つ：本人からは起きていること（Being）に感じられ、周りからはしていること（Doing）に見え、中身はなることと引き寄せられることを併せ、創造の段では場から渦まで、渦の前は私とは関わりなく見える。Love駆動開発（駆動源を Falling の側に見る）と自他と認知の円につながり、Becoming（名に選ばなかった語）・Doing・Being とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は三つ：されるだけの受け身と読まない、思わず行動に出ることと読まない、三つの区切りを厳密な分類と読まない。">
 <rect width="1200" height="700" fill="#ffffff"/>

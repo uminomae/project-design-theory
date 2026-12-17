@@ -1,3 +1,20 @@
+<details id="fig-shadow-definition-props" data-peek hidden><summary>シャドーのクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「シャドー」
+- 性質（属性）：「見ている向き」「扱いにくさ」「ほかの人から」「人の本性の一部」「人格の立体」
+- つながり（関連）：「起業家の漸化式」「自己実現」「自我の発達段階」
+- 区別するもの：「ペルソナ」「アニマとアニムス」
+- 制約：「段階の上下を、優劣と読まない」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>シャドーのクラス図</b> <a class="info-i" href="#fig-shadow-definition-props" aria-label="シャドーのクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-shadow-definition" data-zoom data-zoom-title="シャドーのクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 636" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="シャドーのクラス図。性質は五つ：本人の意識が見ていない、心のもう一方の側。本人には扱いにくい。ほかの人の目に見えることがある。人の本性の一部で、光だけでなく影にも満ちている。説明して片づけると、人格は形を失う。起業家の漸化式・自己実現・自我の発達段階につながり、ペルソナ（外に向けた態度）・アニマとアニムス（内に向けた態度）とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は一つ：段階の上下を、優劣と読まない。">
 <rect width="1200" height="636" fill="#ffffff"/>

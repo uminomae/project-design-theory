@@ -1,3 +1,19 @@
+<details id="fig-psychological-safety-definition-props" data-peek hidden><summary>心理的安全性のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「心理的安全性」
+- 性質（属性）：「定義」「守られるもの」「水準」「後押しするもの」「効く条件」
+- つながり（関連）：「自我の発達段階」「心理的防衛機制」
+- 区別するもの：「集団のまとまり」「信頼」
+- 制約：「四段階が順に進むと確かめたと読まない」「定義の語を、恥と読まない」「身の安全のことと読まない」「放任や、厳しさが無いことと読まない」「宣言で作れると読まない」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>心理的安全性のクラス図</b> <a class="info-i" href="#fig-psychological-safety-definition-props" aria-label="心理的安全性のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-psychological-safety-definition" data-zoom data-zoom-title="心理的安全性のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 672" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に心理的安全性の Class（定義・守られるもの・水準・後押しするもの・効く条件）があります。集団のまとまりと信頼との区別の線、自我の発達段階と心理的防衛機制とのつながりの線、恥・身の安全・放任・宣言・四段階の読み違いを止める五つの制約の注があります。">
 <rect width="1200" height="672" fill="#ffffff"/>

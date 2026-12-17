@@ -1,3 +1,19 @@
+<details id="fig-reasoning-definition-props" data-peek hidden><summary>推論のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「推論」（抽象）
+- 性質（属性）：「働き」「第一の切れ目」「広げる側の当て」「形」「類推の席」
+- つながり（関連）：「思考」「創造的思考」
+- 制約：「分け方に、合意があると読まない」「表の四つの形を、ある著者の分け方と読まない」「1883 年の仮説を、のちのアブダクションと読まない」「形を、切り離されて働くものと読まない」
+- 下位の組（数え方）：「アリストテレス」「カント」「ミル」「パース」「CHC」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>推論のクラス図</b> <a class="info-i" href="#fig-reasoning-definition-props" aria-label="推論のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-reasoning-definition" data-zoom data-zoom-title="推論のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 710" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の推論の箱（働き・第一の切れ目・広げる側の当て・類推の席）があり、下に数え方の下位（アリストテレス・カント・ミル・パース・CHC・このサイトの一旦の定義を強める）と、四つの形（演繹・帰納・仮説・類推）、横に思考・創造的思考への関連、四つの制約の注が付きます。">
 <rect width="1200" height="710" fill="#ffffff"/>

@@ -1,3 +1,20 @@
+<details id="fig-metacognition-definition-props" data-peek hidden><summary>メタ認知のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「メタ認知」（抽象）
+- 性質（属性）：「芯」「動き」「効く範囲」
+- つながり（関連）：「自我の発達段階」「止観」「感情処理」
+- 区別するもの：「他者視点取得」
+- 制約：「誰にとっても成長になる力と読まない」「他者の視点を、自分を指さす代わりと読まない」「周りの目に留まることを、メタ認知と読まない」
+- 下位の組（言い方）：「フラベル」「キーガンの主体と客体」「止観の指さし」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>メタ認知のクラス図</b> <a class="info-i" href="#fig-metacognition-definition-props" aria-label="メタ認知のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-metacognition-definition" data-zoom data-zoom-title="メタ認知のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 688" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「メタ認知」を一つの抽象のクラスとして描き、対象として見る芯・対象になる動き・効く範囲の三つの属性と、フラベル・キーガン・止観と一旦の定義を並べた言い方の下位、他者視点取得との区別、自我の発達段階・止観・感情処理への線、三つの制約を添えた図。">
 <rect width="1200" height="688" fill="#ffffff"/>

@@ -1,3 +1,20 @@
+<details id="fig-self-other-boundary-definition-props" data-peek hidden><summary>自他境界のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「自他境界」（抽象）
+- 性質（属性）：「中身」「分けられない状態」「置かれる段」「育ち」「分ける動き」「相手の安心」
+- つながり（関連）：「情動伝染」「共感」
+- 区別するもの：「感情メタ認知」「personal boundaries」
+- 制約：「心理学で一つに決まった用語と読まない」「分けることを、離れることと読まない」「図の相手の安心を、愛着の型と読まない」
+- 下位の組（言い方）：「自他の区別」「自己の分化」「心理的境界（pjdhiro）」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>自他境界のクラス図</b> <a class="info-i" href="#fig-self-other-boundary-definition-props" aria-label="自他境界のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-self-other-boundary-definition" data-zoom data-zoom-title="自他境界のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 688" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の自他境界の箱（中身・分けられない状態・置かれる段・育ち・分ける動き）があり、下に言い方の下位（自他の区別・自己の分化・心理的境界を強める）と、境界と相手の安心の四つの組み合わせ、横に感情メタ認知・personal boundaries との区別、情動伝染・共感への関連、三つの制約の注が付きます。">
 <rect width="1200" height="688" fill="#ffffff"/>

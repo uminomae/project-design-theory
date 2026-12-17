@@ -1,3 +1,16 @@
+<details id="fig-psyche-effectuation-uml-props" data-peek hidden><summary>エフェクチュエーションの操作の図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）
+- ページの種類（ナレッジタイプ）：やり方（operations の印）
+- クラス：「エフェクチュエーション」
+- 操作：「なぜ、それをやるのか」「手中の鳥」「許容できる損失」「クレイジーキルト」「レモネード」「飛行機のパイロット」
+- 読み取り元：operations の印と、章・表
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>エフェクチュエーションの操作の図</b> <a class="info-i" href="#fig-psyche-effectuation-uml-props" aria-label="エフェクチュエーションの操作の図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-psyche-effectuation-uml" data-zoom data-zoom-title="エフェクチュエーションの操作の図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1200" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="エフェクチュエーションのクラス図。操作は6つ：なぜ、それをやるのか・手中の鳥・許容できる損失・クレイジーキルト・レモネード・飛行機のパイロット。右に、操作が頼るやり方のページ 13 枚を «use» の点線で、左に、考え方のページ 27 枚を関連の線で結ぶ。">
 <rect width="100%" height="100%" fill="#ffffff"/>

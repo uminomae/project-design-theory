@@ -1,3 +1,20 @@
+<details id="fig-forgiveness-salvation-definition-props" data-peek hidden><summary>赦しと救いのクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「赦しと救い」（抽象）
+- 性質（属性）：「赦し」「救い」「病の根」「罪の置き方」「癒しの時」
+- つながり（関連）：「Love駆動開発」
+- 区別するもの：「和解」
+- 制約：「赦しと救いの順を決めたと読まない」「謝罪と感謝を、一つの伝統の組と読まない」「恥に何が効くかを、原典が言うと読まない」「列の分け方を、論者の分け方と読まない」
+- 下位の組（言い方）：「新約」「アウグスティヌス」「ルター」「キェルケゴール」「パーリ経典とマイモニデス」「『歎異抄』」「ホールとフィンチャム」「新田信也」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>赦しと救いのクラス図</b> <a class="info-i" href="#fig-forgiveness-salvation-definition-props" aria-label="赦しと救いのクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-forgiveness-salvation-definition" data-zoom data-zoom-title="赦しと救いのクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 710" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「赦しと救い」（赦し・救い・病の根・罪の置き方・癒しの時）があり、下位の分け方として、新約からアウグスティヌス・ルター・キェルケゴール・パーリ経典とマイモニデス・『歎異抄』・ホールとフィンチャム・新田信也までの言い方が並びます。和解との区別の線、Love駆動開発とのつながりの線、読み違えを止める四つの制約の注があります。">
 <rect width="1200" height="710" fill="#ffffff"/>

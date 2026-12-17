@@ -204,3 +204,68 @@ def draw_page(md):
     if "<!--UML:instances " in md:
         return draw_instances(instances(md))
     raise ValueError("UML の印が無い")
+
+
+def _q(xs):
+    return "".join(f"「{x}」" for x in xs)
+
+
+def props(md):
+    """図のプロパティ（図の題の i の小窓に置く。LLM が読むためのもの・2026-12-17）。印と表・章から作る箇条の並び"""
+    if "<!--UML:class " in md:
+        import uml_class_marks
+        c = uml_class_marks.parse(md)
+        out = ["図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）",
+               "ページの種類（ナレッジタイプ）：概念ページ（class の印）",
+               f"クラス：「{c['class']}」" + ("（抽象）" if c.get("abstract") else "")]
+        if c["general"]:
+            out.append("何の一種か（汎化）：" + _q(g if isinstance(g, str) else g[0] for g in c["general"]))
+        if c["attr"]:
+            out.append("性質（属性）：" + _q(a[0] for a in c["attr"]))
+        if c["assoc"]:
+            out.append("つながり（関連）：" + _q(a[0] for a in c["assoc"]))
+        if c["distinct"]:
+            out.append("区別するもの：" + _q(d[0] for d in c["distinct"]))
+        if c["constraint"]:
+            out.append("制約：" + _q(c["constraint"]))
+        for g in c["genset"]:
+            out.append(f"下位の組（{g[0]}）：" + _q(g[1]))
+        if c["instance"]:
+            out.append("実例：" + _q(i if isinstance(i, str) else i[0] for i in c["instance"]))
+        if c.get("interfaces"):
+            out.append("満たす約束（«interface»）：" + _q(i[0] for i in c["interfaces"]))
+        src = "ページに置いた class の印"
+    elif "<!--UML:operations " in md:
+        import uml_practice_marks
+        p = uml_practice_marks.parse(md)
+        out = ["図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）",
+               "ページの種類（ナレッジタイプ）：やり方（operations の印）",
+               f"クラス：「{p['class']}」", "操作：" + _q(o[0] for o in p["ops"])]
+        src = "operations の印と、章・表"
+    elif "<!--UML:interface " in md:
+        a = interface(md)
+        out = ["図の種類：UML のクラス図（«interface» と、それを満たす Realization）",
+               "ページの種類（ナレッジタイプ）：アダプタ（interface の印）",
+               f"約束（«interface»）の名：「{a['name']}」", "操作：" + _q(a["ops"]),
+               "約束を満たすもの：" + _q(a["realizations"])]
+        src = "interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し"
+    elif "<!--UML:tests " in md:
+        t = tests(md)
+        out = ["図の種類：UML のクラス図（約束に当てる、使う前の制約・使うときの条件・確かめる場合）",
+               "ページの種類（ナレッジタイプ）：テストコード（tests の印）",
+               f"確かめる約束：「{t['name']}」", f"使う前の制約：「{t['constraint']}」",
+               f"使うときの条件：{len(t['conditions'])} 件", "確かめる場合：" + _q(t["cases"])]
+        src = "tests の印のあとの最初の章の見出し・太字で始まる箇条・表の 1 列目"
+    elif "<!--UML:instances " in md:
+        r = instances(md)
+        out = ["図の種類：UML のオブジェクト図（同じ型の、時ごとの姿）",
+               "ページの種類（ナレッジタイプ）：記録（instances の印）",
+               f"型：「{r['name']}」", "姿（時の順）：" + _q(i[0] for i in r["instances"])]
+        slots = [f"{k} = {v}" for _, s in r["instances"] for k, v in s]
+        if slots:
+            out.append("枠の値：" + _q(slots))
+        src = "instances の印のあとの章と、slot の印"
+    else:
+        raise ValueError("UML の印が無い")
+    out += [f"読み取り元：{src}", "描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す"]
+    return out

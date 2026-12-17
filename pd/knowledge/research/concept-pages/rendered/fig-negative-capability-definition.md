@@ -1,3 +1,18 @@
+<details id="fig-negative-capability-definition-props" data-peek hidden><summary>ネガティブ・ケイパビリティのクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「ネガティブ・ケイパビリティ」
+- 性質（属性）：「名づけ」「中身」「手を伸ばさない」「つくるもの」「持つ人の例」
+- つながり（関連）：「内発的動機」「変化に適応する力」
+- 制約：「我慢や努力の話と読まない」「満ち足りか抑えるかを決めて読まない」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>ネガティブ・ケイパビリティのクラス図</b> <a class="info-i" href="#fig-negative-capability-definition-props" aria-label="ネガティブ・ケイパビリティのクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-negative-capability-definition" data-zoom data-zoom-title="ネガティブ・ケイパビリティのクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 348" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央にネガティブ・ケイパビリティの箱（名づけ・中身・手を伸ばさない・つくるもの）があり、実例のシェイクスピア、内発的動機・変化に適応する力への関連の線と、二つの制約の注が付きます。">
 <rect width="1200" height="348" fill="#ffffff"/>

@@ -1,3 +1,20 @@
+<details id="fig-beauty-definition-props" data-peek hidden><summary>美のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「美」（抽象）
+- 性質（属性）：「ありか」「脳の働き」「考えへの働き」「基準」「語られ方」
+- つながり（関連）：「美駆動思考」「Love駆動開発」
+- 区別するもの：「理解」
+- 制約：「三つの共通を、原典が言うと読まない」
+- 下位の組（三つの美）：「オイラーの等式」「『チ。』の理論の美」「寂び」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>美のクラス図</b> <a class="info-i" href="#fig-beauty-definition-props" aria-label="美のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-beauty-definition" data-zoom data-zoom-title="美のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 532" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「美」（ありか・脳の働き・考えへの働き・基準・語られ方）があり、下位の分け方として、オイラーの等式・『チ。』の理論の美・寂びの三つの美が並びます。理解との区別の線、美駆動思考と Love駆動開発とのつながりの線、三つの共通を原典が言うと読まないという制約の注があります。">
 <rect width="1200" height="532" fill="#ffffff"/>

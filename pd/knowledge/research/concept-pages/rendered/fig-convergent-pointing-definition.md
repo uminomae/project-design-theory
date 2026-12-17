@@ -1,3 +1,21 @@
+<details id="fig-convergent-pointing-definition-props" data-peek hidden><summary>収束で指すのクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「収束で指す」
+- 何の一種か（汎化）：「収束の操作主義」
+- 性質（属性）：「並べるもの」「指す所」「使う所」「保つもの」
+- つながり（関連）：「このサイトのページの種類」
+- 区別するもの：「直交・無相関」「因子分析」「平均を取ること」
+- 制約：「共に持つ所を、中身の重なりと読まない」「偏りが重ならないと確かめたと読まない」「共に持つ所を言い切ったと読まない」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>収束で指すのクラス図</b> <a class="info-i" href="#fig-convergent-pointing-definition-props" aria-label="収束で指すのクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-convergent-pointing-definition" data-zoom data-zoom-title="収束で指すのクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 608" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「収束で指す」の Class（並べるもの・指す所・使う所・保つもの）があり、一般の語「収束の操作主義」の下位に立ちます。因子分析・平均を取ること・直交と無相関との区別の線、このサイトのページの種類とのつながりの線、読み違えを止める三つの制約の注があります。">
 <rect width="1200" height="608" fill="#ffffff"/>

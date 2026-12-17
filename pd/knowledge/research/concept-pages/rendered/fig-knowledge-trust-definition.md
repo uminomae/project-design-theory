@@ -1,3 +1,21 @@
+<details id="fig-knowledge-trust-definition-props" data-peek hidden><summary>知への信頼のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「知への信頼」
+- 何の一種か（汎化）：「信頼」
+- 性質（属性）：「受け取る側」「伝える側」「つなぐもの」「二つの面」
+- つながり（関連）：「交換記憶」「感情処理」「人間関係のスキル」
+- 区別するもの：「認識の信頼」「頼ること」
+- 制約：「人に頼って知ることを、怠けと読まない」「信頼を心の層のどれかに置くと読まない」「信頼一般との異同を決めたと読まない」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>知への信頼のクラス図</b> <a class="info-i" href="#fig-knowledge-trust-definition-props" aria-label="知への信頼のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-knowledge-trust-definition" data-zoom data-zoom-title="知への信頼のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「知への信頼」の Class（受け取る側・伝える側・つなぐもの・二つの面）があり、一般の語「信頼」の下位に立ちます。認識の信頼・頼ることとの区別の線、交換記憶・感情処理・人間関係のスキルとのつながりの線、三つの制約の注があります。">
 <rect width="1200" height="700" fill="#ffffff"/>

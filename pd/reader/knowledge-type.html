@@ -119,6 +119,26 @@
 <p>一枚のページを、プログラムの部品にたとえて付けた種類です。二つの層で付けます。層 1 は、サイトのどの部分か（説明・設計の文書・本体・道具などの置き場）。層 2 は、その置き場の中で何をするか（目次・やり方・ライブラリ・テストコード などの働き）です。分ける大事な目は手順があるかで、手順を書くやり方のページが、語の意味を書くライブラリのページを呼ぶ、という形を見ます。</p>
 </div>
 
+<details id="fig-knowledge-type-definition-props" data-peek hidden><summary>ナレッジタイプのクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：概念ページ（class の印）</li>
+<li>クラス：「ナレッジタイプ」</li>
+<li>何の一種か（汎化）：「ページの分け方」</li>
+<li>性質（属性）：「たとえ」「層 1」「層 2」「分ける目」「決め方」</li>
+<li>つながり（関連）：「公開前の検査」</li>
+<li>区別するもの：「入れ物の名」「UML・C4 モデル」「DITA」</li>
+<li>制約：「repo の置き場の列を、実際のフォルダと読まない」「ページが機械のように実行されると読まない」</li>
+<li>下位の組（層 2 の働き）：「目次」「やり方」「ライブラリ」「アダプタ」「テストコード」「記録」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>ナレッジタイプのクラス図</b> <a class="info-i" href="#fig-knowledge-type-definition-props" aria-label="ナレッジタイプのクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-knowledge-type-definition" data-zoom data-zoom-title="ナレッジタイプのクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 786" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央にナレッジタイプの箱（たとえ・層 1・層 2・分ける目・決め方）があり、上に一般の語「ページの分け方」、下に層 2 の働きの下位、横に入れ物の名・UML と C4 モデル・DITA との区別と公開前の検査への関連、二つの制約の注が付きます。">
 <rect width="1200" height="786" fill="#ffffff"/>

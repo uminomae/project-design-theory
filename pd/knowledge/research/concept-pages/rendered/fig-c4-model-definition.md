@@ -1,3 +1,20 @@
+<details id="fig-c4-model-definition-props" data-peek hidden><summary>C4 モデルのクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「C4 モデル」
+- 何の一種か（汎化）：「設計の図の描き方」
+- 性質（属性）：「段の分け方」「描き方」「記号」「狙い」「補う図」「勧めること」
+- つながり（関連）：「C4 で見る」
+- 制約：「論の中身を描く図と読まない」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>C4 モデルのクラス図</b> <a class="info-i" href="#fig-c4-model-definition-props" aria-label="C4 モデルのクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-c4-model-definition" data-zoom data-zoom-title="C4 モデルのクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 608" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に C4 モデルの Class（段の分け方・描き方・記号・狙い・補う図・勧めること）があり、一般の語「設計の図の描き方」の下位に立ちます。このサイトの「C4 で見る」とのつながりの線と、論の中身を描く図と読まないという制約の注があります。">
 <rect width="1200" height="608" fill="#ffffff"/>
