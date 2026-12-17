@@ -97,7 +97,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 | 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
-| 自分はどんな人か（何を大事にし、何を怖れるか） | 価値観の書き出し。強みの診断の道具<br>頼める人：キャリアコンサルタント | [恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-personality.html#使うときの手がかり)（強い反応が湧いた場面で、触れた穴を仮に置く） | [心の現状分析手法](psyche-asis.html#pa-axes)の三つの軸<br>[エニアグラムとは](enneagram.html) |
+| 自分はどんな人か（何を大事にし、何を怖れるか） | 価値観の書き出し。強みの診断の道具<br>頼める人：キャリアコンサルタント | [恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-use.html#使うときの手がかり)（強い反応が湧いた場面で、触れた穴を仮に置く） | [心の現状分析手法](psyche-asis.html#pa-axes)の三つの軸<br>[エニアグラムとは](enneagram.html) |
 | 自分の見方に、どんな偏りがあるか | 認知バイアスの一覧 | [AI 壁打ちを調査に使う：同じ問いで一行ずつ並べる](ai-kabeuchi.html#同じ問いで一行ずつ並べる)<br>[ものの見方の広さスクリーナー](stages-screener.html#答える)（16 問に答え、見方の広さの見当をつける） | [メタ認知とは](metacognition.html)<br>[心理的防衛機制とは](defense-mechanisms.html) |
 | 何を知っていて、何ができるか | 経験・技能・資格の書き出し（スキルの棚卸し）<br>頼める人：キャリアコンサルタント | 🚧 工事中 | [考える構えとは：気づくこと・向かうこと・できること](thinking-dispositions.html#気づくこと向かうことできること)<br>[ソフトスキル・非認知能力とは](soft-skills.html)<br>[AI の時代に、差になるスキルは何か](capacity-after-ai.html) |
 | 誰を知っているか | 人脈の書き出し。弱い紐帯 | 🚧 工事中 | [知への信頼とは](knowledge-trust.html) |
@@ -117,8 +117,8 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 |---|---|---|---|
 | お金を、いくらまで失ってよいか | 生活費の何か月分を残すか。自己資金と借入の分け方。資金繰りの表<br>頼める人：FP・税理士・金融機関 | 🚧 工事中 | — |
 | 時間・評判・関係を、どこまで失ってよいか | 機会費用（エフェクチュエーションの原典は、始めのうちは機会費用を考えない、と書きます。Sarasvathy & Dew 2005, pp.552–555） | 🚧 工事中 | — |
-| 心の負荷を、どこまで負えるか | ストレスとその対処<br>頼める人：医師・カウンセラー | [心の現状分析手法：推測する](psyche-asis.html#推測する)（圧が耐性を超えていないかを見る）<br>[恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-personality.html#使うときの手がかり)（大きな変化の前に、どの穴に触れそうかを思い描く）<br>[感情処理とは：感情処理の流れ](emotional-processing.html#ep-flow-table)（段ごとに、受けるもの・すること・渡すものを見る） | [心の現状分析手法：耐性に重なるもの](psyche-asis.html#耐性に重なるもの)<br>[不安とは](anxiety.html) |
-| 失いはじめたとき、心が守りに寄っていないか | — | [恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-personality.html#使うときの手がかり)（同じ場面の反応が、前より防衛的・自動的になっていないかを見る）<br>[感情処理とは：pjdhiro の実践](emotional-processing.html#ep-practice)（心に在るものに気づき、曖昧なものを分ける） | [心理的防衛機制とは](defense-mechanisms.html)<br>[抱持とは](holding.html#ho-definition)<br>[ネガティブ・ケイパビリティとは](negative-capability.html) |
+| 心の負荷を、どこまで負えるか | ストレスとその対処<br>頼める人：医師・カウンセラー | [心の現状分析手法：推測する](psyche-asis.html#推測する)（圧が耐性を超えていないかを見る）<br>[恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-use.html#使うときの手がかり)（大きな変化の前に、どの穴に触れそうかを思い描く）<br>[感情処理とは：感情処理の流れ](emotional-processing.html#ep-flow-table)（段ごとに、受けるもの・すること・渡すものを見る） | [心の現状分析手法：耐性に重なるもの](psyche-asis.html#耐性に重なるもの)<br>[不安とは](anxiety.html) |
+| 失いはじめたとき、心が守りに寄っていないか | — | [恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-use.html#使うときの手がかり)（同じ場面の反応が、前より防衛的・自動的になっていないかを見る）<br>[感情処理とは：pjdhiro の実践](emotional-processing.html#ep-practice)（心に在るものに気づき、曖昧なものを分ける） | [心理的防衛機制とは](defense-mechanisms.html)<br>[抱持とは](holding.html#ho-definition)<br>[ネガティブ・ケイパビリティとは](negative-capability.html) |
 | どこで引くか（撤退の線） | 撤退の基準を先に決める。法人と個人の責任の分け方・個人保証<br>頼める人：弁護士・税理士 | 一部だけ：[良いの自滅：悪い側を切り離す](good-self-destruction.html#gs-cut)の、望む未来と障害を並べて思い描くやり方（心理的対比）<br>一部だけ：[メンバーの自我の発達段階から、進め方をデザインする：不安への手当て](method-stages.html#不安への手当て)の、止まる・戻る・やめる判断も成果として数える物差しを置く所<br>撤退の線を決める手順は🚧 工事中 | [時間とは：時間の向き - 僕の前に道はない：失敗は、している最中と振り返ったときで別の木になる](no-road-ahead.html#失敗はしている最中と振り返ったときで別の木になる) |
 
 </div>
@@ -152,7 +152,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 | 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
 | 外で、何が変わったか | 環境の変化を見る型（PESTEL） | [プロジェクトの進め方をデザインする：状況を見立てる](method-design.html#状況を見立てる)<br>[経営学の分析の枠組みを、いつ・どう使うか](method-frameworks.html#進め方を組むときの使い方)<br>[プロジェクトの現状を、どう分析するか：使うときに気をつけること](situation-analysis.html#使うときに気をつけること)（工事中） | — |
-| 驚いたとき、自分の心はどう動いたか | — | 一部だけ：[止観とは：立った 1 を、心で指さす](shikan.html#立った-1-を心で指さす)（湧いた思いを、一つずつ対象として捉える）<br>[恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-personality.html#使うときの手がかり)<br>[心の現状分析手法：推測する](psyche-asis.html#推測する) | [不安とは](anxiety.html)<br>[心理的防衛機制とは](defense-mechanisms.html) |
+| 驚いたとき、自分の心はどう動いたか | — | 一部だけ：[止観とは：立った 1 を、心で指さす](shikan.html#立った-1-を心で指さす)（湧いた思いを、一つずつ対象として捉える）<br>[恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-use.html#使うときの手がかり)<br>[心の現状分析手法：推測する](psyche-asis.html#推測する) | [不安とは](anxiety.html)<br>[心理的防衛機制とは](defense-mechanisms.html) |
 | 見通しの効かなさを、どう抱えるか | — | 一部だけ：[感情処理とは：pjdhiro の実践](emotional-processing.html#ep-practice)（心に在るものに気づき、そのまま在る）<br>見通しの効かなさを抱える手順としては🚧 工事中 | [抱持とは](holding.html#ho-definition)<br>[ネガティブ・ケイパビリティとは](negative-capability.html)<br>[時間とは：時間の向き - 僕の前に道はない](no-road-ahead.html) |
 | 驚きを、どう機会に変えるか | 方向転換（ピボット）。顧客への聞き取り。小さく作って試す（MVP） | 一部だけ：[脆弱性から、全体を知る：見つめるときの問い](via-vulnerability.html#vk-questions)（違和感や驚きから、全体の形の見当を立てる）<br>一部だけ：[創造的思考とは：仮説は、困ったところから出てくる](creative-thinking.html#仮説は困ったところから出てくる)の、デューイの五つの段（困りごとを感じ、見定め、思いつき、推し進め、確かめる）<br>事業の機会に変える手順は🚧 工事中 | — |
 

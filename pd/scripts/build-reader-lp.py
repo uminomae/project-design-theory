@@ -1180,6 +1180,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 恐れの見取りを、使うときに確かめること。fear-stages-personality の第三部（診断ではない・使うときの手がかり・言葉の聞こえ方・研究）を分けたもの（2026-12-17・ナレッジタイプ test）
+        ROOT / "knowledge/research/fear-stages-personality/READER-fear-stages-use.md",
+        ROOT / "scripts/reader-fear-stages-use-template.html",
+        ROOT / "reader/fear-stages-use.html",
+        "flow",
+    ),
+    (
         # 心の現状分析手法（私の場合） — pjdhiro の実践の一事例（工事中・素朴体験論）。pjdhiro の心の現状分析のやり方（止観・81 の状況・穴と圧・力動の三軸）を並べる（2026-12-10）。
         # HOME・棚・サイトマップに載せない。Love駆動開発の章「段階と性格で、信頼と安心の見え方は、どう変わるか」からリンクする
         ROOT / "knowledge/research/psyche-asis/READER-psyche-asis.md",
