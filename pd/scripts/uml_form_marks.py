@@ -4,6 +4,7 @@
 - アダプタ <!--UML:interface 約束の名-->：印のすぐ後の表を読む。2 列目からの見出し＝«interface» の操作、
   1 列目の行＝約束を満たす見方（Realization）。見方ごとに「（見方）では…」で始まる章か、見方の名だけの章・小見出し（## か ###）が、その実現の中身。
 - テストコード <!--UML:tests 約束の名-->：何を確かめるページか。印のあとの最初の章の見出し＝使う前の制約（Constraint）、
+  （章の形 <!--UML:tests 約束の名 | 制約の一文-->：制約は印の一文、確かめる場合は ### の見出し、条件は ### ごとの表に共通の 1 列目の行）
   太字で始まる箇条（- **…**）＝使うときの条件、ページの表の 1 列目の行＝確かめる場合（テストの件）。
   確かめる場合を JSON の正本から組むページは、その一覧の印（JSON_CASES）から JSON の名を読む。
   約束を置いたアダプタがあれば、確かめる場合は、そのページのどれかの表の 1 列目と同じ並びでなければならない（片方だけ増えたら止める）。
@@ -112,8 +113,19 @@ JSON_CASES = {"<!--METHOD-INDEX-->": _method_names, 'id="mc-index"': _method_nam
 
 
 def tests(md):
-    name = one(md, "tests")
-    rest = md.split(f"<!--UML:tests {name}-->", 1)[1]
+    raw = one(md, "tests")
+    rest = md.split(f"<!--UML:tests {raw}-->", 1)[1]
+    name, _, said = (x.strip() for x in raw.partition("|"))
+    if said:
+        # 章の形（2026-12-18）：制約は印に書いた一文（頭の文にあり、形からは読めない）。確かめる場合は印のあとの ### の見出し、
+        # 使うときの条件は ### ごとの表の 1 列目に、どれにも出る行。道具のために、ページへ章や一覧の表を足さない
+        body = rest.split("\n## このページ", 1)[0]
+        cases = [h.strip() for h in re.findall(r"^### (.+)$", body, re.M)]
+        firsts = [[r[0] for r in b if r] for _, b in tables(body)]
+        conds = [c for c in firsts[0] if all(c in f for f in firsts)] if firsts else []
+        if not cases or not conds:
+            raise ValueError("tests の印（章の形）のあとに、### の章か、どの章の表にも出る行が無い")
+        return {"name": name, "constraint": said, "conditions": conds, "cases": cases, "from_json": False, "from_heads": True}
     h = re.search(r"^## (.+)$", rest, re.M)
     if not h:
         raise ValueError("tests の印のあとに章が無い")
@@ -238,7 +250,7 @@ def draw_tests(t):
         x, y = 640 + (i % cols) * (cw + 10), 90 + (i // cols) * 44
         b += [_box(x, y, cw, 36, fill="#f8fafc", sw=1.3), _t(x + cw / 2, y + 24, c, 15)]
     H = 90 + ((len(t["cases"]) + cols - 1) // cols) * 44 + 50
-    note = "手法の一覧（正本の JSON）から" if t.get("from_json") else "ページの表から"
+    note = "手法の一覧（正本の JSON）から" if t.get("from_json") else ("ページの ### の章から" if t.get("from_heads") else "ページの表から")
     b.append(_t(910, H - 20, f"確かめる場合 {len(t['cases'])}：{note}", 14, fill=MUTE))
     return _svg(W, max(H, 190 + 30 * len(t["conditions"])), b)
 

@@ -40,7 +40,7 @@ ANY = re.compile(r"<!--UML:(.*?)-->", re.S)
 FIELDS = {"class": (1, 2), "general": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3),
           "operations": (1, 1),  # やり方のページの印（§8.6）
-          "interface": (1, 1), "tests": (1, 1), "instances": (1, 1), "slot": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
+          "interface": (1, 1), "tests": (1, 2), "instances": (1, 1), "slot": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
 FORM = ("interface", "tests", "instances")
 
 

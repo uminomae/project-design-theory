@@ -21,8 +21,8 @@
 <text x="300" y="76" font-size="14" text-anchor="middle" fill="#64748b">«constraint»・使う前の制約</text>
 <rect x="20" y="110" width="560" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="300" y="138" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">使うときの条件</text>
-<text x="36" y="172" font-size="15" text-anchor="start" fill="#0f172a">・よく効く場面を見る</text>
-<text x="36" y="202" font-size="15" text-anchor="start" fill="#0f172a">・正解として広げたときの取り違えを見る</text>
+<text x="36" y="172" font-size="15" text-anchor="start" fill="#0f172a">・よく効く場面</text>
+<text x="36" y="202" font-size="15" text-anchor="start" fill="#0f172a">・正解として広げたときの取り違え</text>
 <path d="M580,55 L640,45" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
 <rect x="640" y="20" width="540" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="910" y="52" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">«interface» 経営学の考え方</text>
@@ -68,7 +68,7 @@
 <text x="910.0" y="950" font-size="15" text-anchor="middle" fill="#0f172a">アントレプレナー学派</text>
 <rect x="640" y="970" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
 <text x="910.0" y="994" font-size="15" text-anchor="middle" fill="#0f172a">エフェクチュエーション</text>
-<text x="910" y="1044" font-size="14" text-anchor="middle" fill="#64748b">確かめる場合 21：ページの表から</text>
+<text x="910" y="1044" font-size="14" text-anchor="middle" fill="#64748b">確かめる場合 21：ページの ### の章から</text>
 </svg>
 <figcaption>使う前の制約・使うときの条件・確かめる場合（章と表から描いた図）</figcaption>
 </figure>
