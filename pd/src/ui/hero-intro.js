@@ -21,7 +21,17 @@ export function runHeroIntro() {
         document.dispatchEvent(new Event('home-intro-reveal'));
     }
 
-    function finish() {
+    // 始まりの間に押した一回は、飛ばすための押しとして使い、下の図のリンク（まだ見えていない）には渡さない（2026-12-17）。
+    function swallowClick(event) {
+        event.preventDefault();
+        event.stopPropagation();
+    }
+
+    function finish(event) {
+        if (event && (event.type === 'pointerdown' || event.type === 'touchstart')) {
+            window.addEventListener('click', swallowClick, { capture: true, once: true });
+            setTimeout(() => window.removeEventListener('click', swallowClick, true), 800);
+        }
         reveal();
         clearTimeout(fallback);
         root.classList.remove('home-intro');
@@ -42,5 +52,5 @@ export function runHeroIntro() {
     notice?.addEventListener('animationend', onEnd);
     SKIP_EVENTS.forEach(type => window.addEventListener(type, finish, { capture: true, passive: true }));
     // アニメが走らない環境（背面のタブなど）でも、印を残さない。
-    fallback = setTimeout(finish, 8000);
+    fallback = setTimeout(() => finish(), 8000);
 }
