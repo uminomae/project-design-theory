@@ -1,0 +1,64 @@
+<figure class="glow-card reader-figure concept-figure" id="fig-anshin-definition" data-zoom data-zoom-title="安心のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「安心」（日常の意味・支えるもの・二つの向き）があり、下位の分け方として禅・浄土・日常語・社会の報告・山岸・愛着の研究の言い方が並びます。安堵・安全・信頼との区別の線、不安・心理的安全性・Love駆動開発とのつながりの線、二つの制約の注があります。">
+<rect width="1200" height="748" fill="#ffffff"/>
+<rect x="401.5" y="130.0" width="397" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="152.0" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
+<text x="600" y="184.0" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">安心</text>
+<line x1="401.5" y1="198.0" x2="798.5" y2="198.0" stroke="#2e3a6e" stroke-width="2"/>
+<text x="419.5" y="228.0" font-size="19" text-anchor="start" fill="#0f172a">日常の意味：気がかりが無く落ち着く</text>
+<text x="419.5" y="262.0" font-size="19" text-anchor="start" fill="#0f172a">支えるもの：出典ごとに違う</text>
+<text x="419.5" y="296.0" font-size="19" text-anchor="start" fill="#0f172a">二つの向き：向き合う足場にも、守りにも</text>
+<rect x="20" y="40" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="62" font-size="18" text-anchor="middle" fill="#0f172a">不安</text>
+<text x="145" y="82" font-size="14" text-anchor="middle" fill="#334155">守りの働き</text>
+<polyline points="270,65.0 401.5,144.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="100" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="122" font-size="18" text-anchor="middle" fill="#0f172a">心理的安全性</text>
+<text x="145" y="142" font-size="14" text-anchor="middle" fill="#334155">心を守るしくみ</text>
+<polyline points="270,125.0 401.5,144.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="160" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="182" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text x="145" y="202" font-size="14" text-anchor="middle" fill="#334155">観る私の先の安定の感覚</text>
+<polyline points="270,185.0 401.5,185.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="220" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="242" font-size="18" text-anchor="middle" fill="#0f172a">安堵</text>
+<text x="145" y="262" font-size="14" text-anchor="middle" fill="#334155">«区別» 瞬間でなく、続く落ち着き</text>
+<polyline points="401.5,245.0 270,245.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,237.0 L270,245.0 L286.0,253.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="280" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="302" font-size="18" text-anchor="middle" fill="#0f172a">安全</text>
+<text x="145" y="322" font-size="14" text-anchor="middle" fill="#334155">«区別» 外の状態と、人の側の判断</text>
+<polyline points="401.5,296.0 270,305.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M285.4,295.9 L270,305.0 L286.5,311.9" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="340" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="362" font-size="18" text-anchor="middle" fill="#0f172a">信頼</text>
+<text x="145" y="382" font-size="14" text-anchor="middle" fill="#334155">«区別» つながり方が違う</text>
+<polyline points="401.5,296.0 270,365.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M280.5,350.5 L270,365.0 L287.9,364.6" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="600,416 600.0,326.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,310.0 L608.0,326.0 L592.0,326.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="408" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="416" x2="1035.0" y2="416" stroke="#334155" stroke-width="2"/>
+<line x1="165.0" y1="416" x2="165.0" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="35.0" y="450" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="165.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">禅</text>
+<line x1="455.0" y1="416" x2="455.0" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="325.0" y="450" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">浄土</text>
+<line x1="745.0" y1="416" x2="745.0" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="450" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">日常語</text>
+<line x1="1035.0" y1="416" x2="1035.0" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="905.0" y="450" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1035.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">社会の報告</text>
+<line x1="12" y1="516" x2="745.0" y2="516" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="416" x2="12" y2="516" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="516" x2="455.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="325.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">山岸</text>
+<line x1="745.0" y1="516" x2="745.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">愛着の研究</text>
+<rect x="20" y="640" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{外の脅威が無いことと同じと読まない}</text>
+<text x="36" y="706" font-size="17" text-anchor="start" fill="#0f172a">{安心なら良いことが起きると読まない}</text>
+<polyline points="798.5,290.0 1192,290.0 1192,684.0 1180,684.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>安心を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>

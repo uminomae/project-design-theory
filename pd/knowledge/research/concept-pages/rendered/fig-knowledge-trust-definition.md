@@ -1,0 +1,54 @@
+<figure class="glow-card reader-figure concept-figure" id="fig-knowledge-trust-definition" data-zoom data-zoom-title="知への信頼のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「知への信頼」の Class（受け取る側・伝える側・つなぐもの・二つの面）があり、一般の語「信頼」の下位に立ちます。認識の信頼・頼ることとの区別の線、交換記憶・感情処理・人間関係のスキルとのつながりの線、三つの制約の注があります。">
+<rect width="1200" height="700" fill="#ffffff"/>
+<rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
+<text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">信頼</text>
+<rect x="401.5" y="170" width="397" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="192" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ</text>
+<text x="600" y="224" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">知への信頼</text>
+<line x1="401.5" y1="238" x2="798.5" y2="238" stroke="#2e3a6e" stroke-width="2"/>
+<text x="419.5" y="268" font-size="19" text-anchor="start" fill="#0f172a">受け取る側：伝える人を信じる</text>
+<text x="419.5" y="302" font-size="19" text-anchor="start" fill="#0f172a">伝える側：その信頼に値する</text>
+<text x="419.5" y="336" font-size="19" text-anchor="start" fill="#0f172a">つなぐもの：情報処理と感情処理</text>
+<text x="419.5" y="370" font-size="19" text-anchor="start" fill="#0f172a">二つの面：支えになる面と、見えにくい面</text>
+<polyline points="600,170 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="616" y="138" font-size="16" text-anchor="start" fill="#334155">知識の伝わりに働く信頼</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">交換記憶</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">知識の置き場を覚え合う</text>
+<polyline points="270,73.0 401.5,184" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
+<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">情報処理と感情処理の分け方</text>
+<polyline points="270,165.0 401.5,184" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">人間関係のスキル</text>
+<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">知識の伝わりに要る力</text>
+<polyline points="270,257.0 401.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">認識の信頼</text>
+<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 同じ概念として扱わない</text>
+<polyline points="401.5,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">頼ること</text>
+<text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 量の話と、相手への構え</text>
+<polyline points="401.5,370 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M280.3,426.4 L270,441.0 L287.9,440.4" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<polyline points="798.5,194 890,194 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
+<rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<polyline points="798.5,194 890,194 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="898" y="212" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<rect x="20" y="560" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="594" font-size="17" text-anchor="start" fill="#0f172a">{人に頼って知ることを、怠けと読まない}</text>
+<text x="36" y="626" font-size="17" text-anchor="start" fill="#0f172a">{信頼を心の層のどれかに置くと読まない}</text>
+<text x="36" y="658" font-size="17" text-anchor="start" fill="#0f172a">{信頼一般との異同を決めたと読まない}</text>
+<polyline points="798.5,364 1192,364 1192,620.0 1180,620.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>知への信頼を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>

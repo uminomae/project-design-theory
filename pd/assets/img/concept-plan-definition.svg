@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
+<rect width="1200" height="748" fill="#ffffff"/>
+<rect x="382.5" y="30" width="435" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="52" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
+<text x="600" y="84" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">計画</text>
+<line x1="382.5" y1="98" x2="817.5" y2="98" stroke="#2e3a6e" stroke-width="2"/>
+<text x="400.5" y="128" font-size="19" text-anchor="start" fill="#0f172a">時：行う前に考えておく</text>
+<text x="400.5" y="162" font-size="19" text-anchor="start" fill="#0f172a">考えるもの：目指すものと、手段や順序</text>
+<text x="400.5" y="196" font-size="19" text-anchor="start" fill="#0f172a">二つの面：考えることと、その中身</text>
+<text x="400.5" y="230" font-size="19" text-anchor="start" fill="#0f172a">外れるわけ：変動の予測・合意の欠けなど</text>
+<text x="400.5" y="264" font-size="19" text-anchor="start" fill="#0f172a">あてにするもの：その場で足りない所を埋める</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">デザイン</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">厄介な問題が受け継がれた</text>
+<polyline points="270,73.0 382.5,73.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">設計</text>
+<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">意図が途中で育つ</text>
+<polyline points="270,165.0 382.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">変化への対応</text>
+<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">計画に従うより価値を置く</text>
+<polyline points="270,257.0 382.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">段階で違って聞こえる</text>
+<polyline points="270,349.0 382.5,264" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">創発的戦略</text>
+<text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 行いの型で形になる</text>
+<polyline points="382.5,264 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M271.8,423.2 L270,441.0 L285.3,431.8" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="600,516 600.0,294.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,278 L608.0,294.0 L592.0,294.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="508" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
+<line x1="195.0" y1="516" x2="1005.0" y2="516" stroke="#334155" stroke-width="2"/>
+<line x1="195.0" y1="516" x2="195.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="75.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="195.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">辞書</text>
+<line x1="465.0" y1="516" x2="465.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="345.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="465.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">事典</text>
+<line x1="735.0" y1="516" x2="735.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="735.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">ミンツバーグの狭い定義</text>
+<line x1="1005.0" y1="516" x2="1005.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="885.0" y="550" width="240" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="1005.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="20" y="640" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{形式化した手続きだけを計画と読まない}</text>
+<text x="36" y="706" font-size="17" text-anchor="start" fill="#0f172a">{従来の方法を捨てよと読まない}</text>
+<polyline points="817.5,258 1192,258 1192,684.0 1180,684.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>

@@ -13,6 +13,7 @@
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>🚧 工事中</p>
 </div>
+<!--UML:class 時間 | abstract-->
 
 <!--FIGURE:time-definition-->
 
@@ -70,6 +71,8 @@
 <!--OPEN-->
 
 <a id="tm-direction"></a>時間の向きは、読み物「[時間とは：時間の向き - 僕の前に道はない](no-road-ahead.html)」で見ています。時間を、自分が未来へ向かうと見るか、未来がやってくると見るか、の二つの基準を置き、意思決定の木とジュリア集合の遡りの木を、一方向に流れる素朴な時間の上に置いて見ています。
+<!--UML:attr 向き | 自分が向かうか、未来が来るか-->
+<!--UML:attr 素朴な見方 | 一方向に流れる-->
 
 🚧 ほかは工事中
 
