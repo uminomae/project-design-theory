@@ -1,14 +1,14 @@
 {
  "counts": {
-  "pages": 201,
-  "mapped_pages": 119,
+  "pages": 205,
+  "mapped_pages": 122,
   "sho": 296,
-  "touched": 41,
+  "touched": 44,
   "chu": 66,
   "chu_touched": 19,
   "dai": 13,
   "dai_touched": 8,
-  "unmapped_n": 82
+  "unmapped_n": 83
  },
  "dai": [
   {
@@ -61,6 +61,7 @@
         "love-history",
         "nondual",
         "shikan",
+        "witness",
         "zen-circle-hs"
        ]
       },
@@ -547,6 +548,7 @@
         "empathy",
         "interpersonal-abilities",
         "intrinsic-motivation",
+        "intrinsic-motivation-misreadings",
         "love-driven-dev",
         "love-driven-dev-en",
         "metacognition",
@@ -575,6 +577,7 @@
         "influences-psychology",
         "interpersonal-abilities",
         "intrinsic-motivation",
+        "intrinsic-motivation-misreadings",
         "metacognition",
         "personality",
         "psychological-safety",
@@ -2201,7 +2204,9 @@
       {
        "id": "60010",
        "name": "情報学基礎論",
-       "pages": []
+       "pages": [
+        "witness-and-code"
+       ]
       },
       {
        "id": "60020",
@@ -2226,6 +2231,7 @@
         "comprehension-debt",
         "love-driven-dev",
         "love-driven-dev-en",
+        "witness-and-code",
         "method-design",
         "method-frameworks",
         "method-stages",
@@ -2303,7 +2309,9 @@
       {
        "id": "61030",
        "name": "知能情報学",
-       "pages": []
+       "pages": [
+        "witness-and-code"
+       ]
       },
       {
        "id": "61040",
@@ -2313,7 +2321,9 @@
       {
        "id": "61050",
        "name": "知能ロボティクス",
-       "pages": []
+       "pages": [
+        "witness-and-code"
+       ]
       },
       {
        "id": "61060",
@@ -2494,6 +2504,7 @@
   "influences-psychology": "影響を受けた心理学",
   "interpersonal-abilities": "人と関わる力とは",
   "intrinsic-motivation": "内発的動機とは",
+  "intrinsic-motivation-misreadings": "内発的動機の誤解を、欠けの駆動で解く",
   "james-substance-and-shadow-ja": "ジェイムズ（父）『実体と影』の「創造的な愛」の所を、日本語で読む",
   "julia-potential": "起業家の漸化式と、ジュリア集合",
   "kolliker-darwinsche-schopfungstheorie-ja": "ケリカー「ダーウィンの創造説について」（1864）を、日本語で読む",
@@ -2530,6 +2541,8 @@
   "emotional-processing": "感情処理とは",
   "self-other-boundary": "自他境界とは",
   "shikan": "止観とは",
+  "witness": "目撃者とは",
+  "witness-and-code": "自己は計算機科学で記述するとどうなるのか",
   "soft-skills": "ソフトスキル・非認知能力とは",
   "stages-defense": "自我の発達段階と心理的防衛機制",
   "method-design": "プロジェクトの進め方をデザインする — どの管理手法を採るか",

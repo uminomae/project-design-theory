@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/witness-and-code.html を直接編集しないでください。
+  正本:   knowledge/research/witness-and-code/READER-witness-and-code.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  この文書は「自己は計算機科学で記述するとどうなるのか」のページです（工事中）。思い・感じ・体・世界を見ていて、それ自身は見られない、とされる目撃者を自己と呼び、計算機科学がその自己をどう書いてきたかを原典で並べる。反射の塔（スミスの 3-Lisp・マース・渡部と米澤の ABCL/R）、輪と不動点（Smalltalk-80 のメタクラス・ワンドとフリードマン・不動点定理・フォン・ノイマン）、盲点を残す書き方（トンプソン・ゲーデル・マシン）、瞑想と自己の能動的推論の模型、自己模型のロボット・CLARION・谷淳・言語モデルの内観を、見る働きをどこに置くか・見ることを見るのは何かという後退をどこで止めるか、の二つの問いで並べる。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-adapts-hub" content="自己の置き場所">
+    <meta name="pd-adapts-members" content="reader/witness.html | 計算機科学の、自分を扱うプログラムと自己の模型の論">
+    <meta name="robots" content="noindex">
+    <title>自己は計算機科学で記述するとどうなるのか | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/witness-and-code.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="思い・感じ・体・世界を見ていて、それ自身は見られない、とされる目撃者を自己と呼び、計算機科学がその自己をどう書いてきたかを原典で並べる。反射の塔（スミスの 3-Lisp・マース・渡部と米澤の ABCL/R）、輪と不動点（Smalltalk-80 のメタクラス・ワンドとフリードマン・不動点定理・フォン・ノイマン）、盲点を残す書き方（トンプソン・ゲーデル・マシン）、瞑想と自己の能動的推論の模型、自己模型のロボット・CLARION・谷淳・言語モデルの内観を、見る働きをどこに置くか・見ることを見るのは何かという後退をどこで止めるか、の二つの問いで並べる。">
+    <meta property="og:title" content="自己は計算機科学で記述するとどうなるのか">
+    <meta property="og:description" content="思い・感じ・体・世界を見ていて、それ自身は見られない、とされる目撃者を自己と呼び、計算機科学がその自己をどう書いてきたかを原典で並べる。反射の塔（スミスの 3-Lisp・マース・渡部と米澤の ABCL/R）、輪と不動点（Smalltalk-80 のメタクラス・ワンドとフリードマン・不動点定理・フォン・ノイマン）、盲点を残す書き方（トンプソン・ゲーデル・マシン）、瞑想と自己の能動的推論の模型、自己模型のロボット・CLARION・谷淳・言語モデルの内観を、見る働きをどこに置くか・見ることを見るのは何かという後退をどこで止めるか、の二つの問いで並べる。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/witness-and-code.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="自己は計算機科学で記述するとどうなるのか">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-18">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "自己は計算機科学で記述するとどうなるのか",
+          "description": "思い・感じ・体・世界を見ていて、それ自身は見られない、とされる目撃者を自己と呼び、計算機科学がその自己をどう書いてきたかを原典で並べる。反射の塔（スミスの 3-Lisp・マース・渡部と米澤の ABCL/R）、輪と不動点（Smalltalk-80 のメタクラス・ワンドとフリードマン・不動点定理・フォン・ノイマン）、盲点を残す書き方（トンプソン・ゲーデル・マシン）、瞑想と自己の能動的推論の模型、自己模型のロボット・CLARION・谷淳・言語モデルの内観を、見る働きをどこに置くか・見ることを見るのは何かという後退をどこで止めるか、の二つの問いで並べる。",
+          "keywords": "自己, 目撃者, 計算機科学, 反射, リフレクション, 3-Lisp, メタオブジェクト, 不動点定理, 自己模型, 能動的推論, 無限後退, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-18",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "自己"}, {"@type": "Thing", "name": "計算の反射"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。問いの言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「自己は計算機科学で記述するとどうなるのか」のページです（工事中）。思い・感じ・体・世界を見ていて、それ自身は見られない、とされる目撃者を自己と呼び、計算機科学がその自己をどう書いてきたかを原典で並べる。反射の塔（スミスの 3-Lisp・マース・渡部と米澤の ABCL/R）、輪と不動点（Smalltalk-80 のメタクラス・ワンドとフリードマン・不動点定理・フォン・ノイマン）、盲点を残す書き方（トンプソン・ゲーデル・マシン）、瞑想と自己の能動的推論の模型、自己模型のロボット・CLARION・谷淳・言語モデルの内観を、見る働きをどこに置くか・見ることを見るのは何かという後退をどこで止めるか、の二つの問いで並べる。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE-->
+            </div>
+            <header class="reader-hero">
+                <h1>自己は計算機科学で記述するとどうなるのか</h1>
+                <p class="reader-subtitle">見る働きの置き場所と、見ることを見るのは何かの止め方で、計算の論を並べる</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

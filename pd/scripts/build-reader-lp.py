@@ -22,6 +22,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
+# 頭の注意書きの正本の行のリンクの言葉（docs/rules/writing.md §6-8 の 4）
+SOURCE_LABEL = {
+    "ja": {"md": "GitHub の原稿", "JA-TEXT": "GitHub の対訳"},
+    "en": {"md": "the English manuscript on GitHub", "JA-TEXT": "the parallel text on GitHub"},
+}
+
+# 頭の注意書きの状態の行の形（docs/rules/writing.md §6-7・§6-8 の 3。DESIGN-page-kinds.md §10.2 の 3）
+STATUS_LINE = {
+    "ja": {"draft": "状態：🚧 <b>工事中</b>です{a}。", "beta": "状態：<b>随時更新中（ベータ版）</b>です{a}。"},
+    "en": {"draft": "Status: 🚧 <b>Under construction</b>{a}.", "beta": "Status: <b>Updated over time (beta)</b>{a}."},
+}
+
 # (正本 MD, テンプレート, 出力 HTML, style)。ページ追加時はここに1行足し、reader/README.md の表も更新する
 # style:
 #   "glow" … three-and-seven 型（透過記事＋要素ごとの glow-card、<!--TOC--> にインライン目次）
@@ -127,6 +139,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 内発的動機の誤解を、欠けの駆動で解く（工事中・アダプタ）。「内発的動機とは」の誤解の章を、言葉を変えずに移した（2026-12-18）
+        ROOT / "knowledge/research/intrinsic-motivation/READER-intrinsic-motivation-misreadings.md",
+        ROOT / "scripts/reader-intrinsic-motivation-misreadings-template.html",
+        ROOT / "reader/intrinsic-motivation-misreadings.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/psychological-safety/READER-psychological-safety.md",
         ROOT / "scripts/reader-psychological-safety-template.html",
         ROOT / "reader/psychological-safety.html",
@@ -199,6 +218,19 @@ PAGES = [
         ROOT / "knowledge/research/mintzberg-schools/READER-mintzberg-schools.md",
         ROOT / "scripts/reader-mintzberg-schools-template.html",
         ROOT / "reader/mintzberg-schools.html",
+        "flow",
+    ),
+    (
+        # 目撃者とは（工事中）。sākṣin の語の来歴と、ウィルバーの目撃者・引いた原典・自己と同じとするかを原典で並べる概念ページ（2026-12-18）
+        ROOT / "knowledge/research/witness/READER-witness.md",
+        ROOT / "scripts/reader-witness-template.html",
+        ROOT / "reader/witness.html",
+        "flow",
+    ),
+    (
+        ROOT / "knowledge/research/witness-and-code/READER-witness-and-code.md",
+        ROOT / "scripts/reader-witness-and-code-template.html",
+        ROOT / "reader/witness-and-code.html",
         "flow",
     ),
     (
@@ -1277,11 +1309,11 @@ PAGES = [
         "flow",
     ),
     (
-        # 収束で指すとは（工事中）。互いに遠い三つの見方から照らし、引き合う所として概念を指すやり方を定義する
+        # 三つの軸で照らすとは（工事中）。互いに遠い三つの見方から照らし、引き合う所として概念を指すやり方を定義する
         # 自作ライブラリの概念ページ（#263・2026-12-17）
-        ROOT / "knowledge/research/convergent-pointing/READER-convergent-pointing.md",
-        ROOT / "scripts/reader-convergent-pointing-template.html",
-        ROOT / "reader/convergent-pointing.html",
+        ROOT / "knowledge/research/three-axes/READER-three-axes.md",
+        ROOT / "scripts/reader-three-axes-template.html",
+        ROOT / "reader/three-axes.html",
         "flow",
     ),
     (
@@ -2098,6 +2130,8 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     body_md = re.sub(r"<!--出どころ:.*?-->", "", body_md)
     # 入れ物ごとの文章の決まり（writing-rules.json）を指す印 <!--文章の決まり：…--> も、公開の HTML に出さない（2026-12-10）
     body_md = re.sub(r"<!--文章の決まり：.*?-->\n?", "", body_md)
+    # 帯の「正本」が原稿でなくデータのファイルのとき、原稿に置く印 <!--正本:…-->（DESIGN-page-kinds.md §10.2・scripts/check-page-kinds.py）も出さない
+    body_md = re.sub(r"<!--正本:.*?-->\n?", "", body_md)
     rmap = RELEASE_MAPS.get(OUT.name)
     if rmap:
         date_paths.append(str(rmap[1]))
@@ -2278,7 +2312,37 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # 頭の注意書きの最終レビューの行は、レビューの台帳（content/reviews.json）から作る（scripts/review_log.py・2026-12-10）
     if "<!--LAST-REVIEW-->" in page:
         import review_log
-        page = page.replace("<!--LAST-REVIEW-->", review_log.render_ja(OUT.name))
+        render = review_log.render_en if OUT.name.endswith("-en.html") else review_log.render_ja
+        page = page.replace("<!--LAST-REVIEW-->", render(OUT.name))
+    # 頭の注意書きの状態の行は、状態の印 pd-page-status から作る（DESIGN-page-kinds.md §10.2 の 3・段 D・2026-12-18）。
+    # 雛形には <!--STATUS--> を置く。添え書きがあるときは <!--STATUS:添え書き--> で、「です（添え書き）。」の形になる
+    if "<!--STATUS" in page:
+        st = re.findall(r'<meta name="pd-page-status" content="([^"]*)">', page)
+        if len(st) != 1 or st[0] not in STATUS_LINE["ja"]:
+            sys.exit(f"ERROR: 状態の行を作る印 pd-page-status が一つでないか、値が draft・beta でない（{TPL.name}）")
+        lang = "en" if '<html lang="en"' in page else "ja"
+
+        def _status(mm):
+            aside = (mm.group(1) or "").strip()
+            if aside and lang == "en":
+                sys.exit(f"ERROR: 英語の状態の行の添え書きは、まだ形を決めていない（{TPL.name}）")
+            return STATUS_LINE[lang][st[0]].format(a=f"（{aside}）" if aside else "")
+        page = re.sub(r"<!--STATUS(?::([^>]*?))?-->", _status, page)
+    # 頭の注意書きの正本の行は、原稿の指定から作る（DESIGN-page-kinds.md §10.2 の 4・段 D・2026-12-18）。
+    # 指す先は原稿の md。原稿に <!--JA-TEXT:…-->（原典の訳）か <!--正本:…-->（データから作るページ）があれば、その先のファイル。
+    # 雛形には <!--SOURCE--> を置く。リンクのあとに添え書きを続けるときは <!--SOURCE:添え書き-->（書いたまま続ける）
+    if "<!--SOURCE" in page:
+        raw = SRC.read_text(encoding="utf-8")
+        mk = re.search(r"<!--(JA-TEXT|正本):([^>]+?)-->", raw)
+        target = (SRC.parent / mk.group(2).strip()).resolve() if mk else SRC.resolve()
+        if not target.exists():
+            sys.exit(f"ERROR: 正本の行の行き先が無い（{target}・{TPL.name}）")
+        rel = target.relative_to(ROOT.parent).as_posix()
+        lang = "en" if '<html lang="en"' in page else "ja"
+        label = SOURCE_LABEL[lang]["JA-TEXT" if mk and mk.group(1) == "JA-TEXT" else "md"]
+        head = "Source: " if lang == "en" else "正本："
+        link = f'{head}<a href="https://github.com/uminomae/project-design-theory/blob/main/{rel}">{label}</a>'
+        page = re.sub(r"<!--SOURCE(?::([^>]*?))?-->", lambda mm: link + (mm.group(1) or ""), page)
     # リンクのカードの絵は、行き先の og:image に揃える（scripts/linkcard_thumbs.py・2026-12-11）
     import linkcard_thumbs
     page = linkcard_thumbs.fill(page, OUT)
@@ -2541,6 +2605,8 @@ def main() -> None:
     # 読み物を作り直したら、ページの概要（モーダル）とサイト内検索の索引も作り直す。新しいページはここで自動で入る（2026-12-10）
     for script in ("build-page-summaries.py", "build-search-index.py"):
         subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / script)], check=True)
+    # ページの部品表（pd/pages.json）と印の値の schema も作り直す（2026-12-18）
+    subprocess.run([sys.executable, "-I", str(ROOT.parent / "scripts" / "build-pages-json.py")], check=True)
     update_sitemaps()
 
 

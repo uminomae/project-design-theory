@@ -40,7 +40,7 @@ ANY = re.compile(r"<!--UML:(.*?)-->", re.S)
 FIELDS = {"class": (1, 2), "general": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3),
           "operations": (1, 1),  # やり方のページの印（§8.6）
-          "interface": (1, 1), "tests": (1, 1), "instances": (1, 1), "slot": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
+          "interface": (1, 1), "tests": (1, 2), "instances": (1, 1), "slot": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
 FORM = ("interface", "tests", "instances")
 
 
@@ -163,7 +163,9 @@ def main():
             errs.append(f"{rel}：{img.relative_to(REPO)} が今の印と表・章から描いた図と違う。直し方：python3 pd/scripts/build-reader-lp.py")
 
     for pg in json.loads(PAGES.read_text(encoding="utf-8"))["pages"]:
-        if pg.get("type") == "concept" and pg.get("html") and Path(pg["src"]).stem.removeprefix("READER-") not in marked:
+        stem = Path(pg["src"]).stem.removeprefix("READER-")
+        # 台帳に載る「〜とは」のページでも、種類がアダプタなどで §8.7 の印を置いたものは、class の印を求めない（2026-12-18）
+        if pg.get("type") == "concept" and pg.get("html") and stem not in marked and stem not in others:
             errs.append(f"{pg['src']}：公開の概念ページに UML の印が無い（§8.5 のとおり、class の印と定義の図を置く）")
 
     for fid, f in figs.items():
@@ -181,6 +183,18 @@ def main():
             notes.append(f"{rel}：確かめる約束「{t['name']}」を置いたアダプタは、まだ無い（対の約束は後に置く）")
         elif t["cases"] not in faces[t["name"]][1]["tables"]:
             errs.append(f"{rel}：確かめる場合の表の 1 列目が、{faces[t['name']][0]} のどの表の 1 列目とも合わない（片方だけ増えたか、並びが違う）")
+
+    # 束ねる約束（2026-12-18・§8.7）：アダプタの head の pd-adapts-hub（JSON の項目なら JSON の adapts.hub）は、約束の印の名と同じ
+    for page, (rel, a) in form["interface"].items():
+        tp = REPO / "pd" / "scripts" / f"reader-{page}-template.html"
+        if not tp.exists():
+            continue
+        th = tp.read_text(encoding="utf-8")
+        m = re.search(r'<meta name="pd-adapts-hub" content="([^"]*)">', th)
+        j = re.search(r'<meta name="pd-adapts-items" content="([^"]*)">', th)
+        hub = m.group(1) if m else (json.loads((REPO / j.group(1)).read_text(encoding="utf-8"))["adapts"]["hub"] if j else None)
+        if hub is not None and hub != a["name"]:
+            errs.append(f"{rel}：head の束ねる約束「{hub}」が、約束の印の名「{a['name']}」と違う")
 
     if errs:
         print("\n".join("NG：" + e for e in errs))

@@ -65,6 +65,30 @@ def main():
         n = [pc[(pl, v)] for v in vs]
         print(f"| {pl} | " + " | ".join(str(x) if x else "" for x in n) + f" | {sum(n)} |")
     print("空きの升は、その組が出てこないもの。")
+    print()
+    print("# JSON の項目に持つ種類（2026-12-18。ページでなく、正本の JSON の一項目が種類を持つもの）")
+    print("| JSON | 値 | 項目の数 |")
+    print("|---|---|---|")
+    for j, v, n in json_items():
+        print(f"| {j} | {v} | {n} |")
+
+
+def json_items():
+    """pd/knowledge/research/*/*.json の、kind を持つ項目を数える（項目のアダプタなど。目次のページが畳んで並べる）"""
+    import glob
+    import json
+    out = []
+    for j in sorted(glob.glob(os.path.join(cpk.REPO, "pd/knowledge/research/*/*.json"))):
+        try:
+            d = json.load(open(j, encoding="utf-8"))
+        except ValueError:
+            continue
+        c = Counter()
+        for v in (d.values() if isinstance(d, dict) else []):
+            if isinstance(v, list):
+                c.update(x["kind"] for x in v if isinstance(x, dict) and x.get("kind") in ORDER)
+        out += [(os.path.relpath(j, cpk.REPO), k, n) for k, n in sorted(c.items())]
+    return out
 
 
 if __name__ == "__main__":

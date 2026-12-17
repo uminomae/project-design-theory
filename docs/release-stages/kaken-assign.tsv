@@ -64,6 +64,7 @@ page	influences-management	-	reader/influences-management.html	並びのペー�
 page	influences-psychology	10030 10020	reader/influences-psychology.html	影響を受けた心理学
 page	interpersonal-abilities	10010 10020 07060	reader/interpersonal-abilities.html	社会的知能・情動知能・社会情動的スキル・集団の知能（社会心理学・知能と性格の測定・組織のチーム）
 page	intrinsic-motivation	10020 10010	reader/intrinsic-motivation.html	自己決定理論
+page	intrinsic-motivation-misreadings	10020 10010	reader/intrinsic-motivation-misreadings.html	自己決定理論
 page	james-substance-and-shadow-ja	01030 01040	translations/james-substance-and-shadow-ja.html	対訳
 page	julia-potential	12020 07060 01050	reader/julia-potential.html	複素力学系・起業家
 page	kaken-map	-	reader/kaken-map.html	測った結果（この地図そのもの）
@@ -125,6 +126,8 @@ page	shelf-translations	-	reader/shelf-translations.html	並び
 page	emotional-processing	10010 10030	reader/emotional-processing.html	感情処理の流れ（情動伝染・心理的境界・受容）と、処理しきれないものの防衛（投影・行動化）
 page	self-other-boundary	10010 10030	reader/self-other-boundary.html	自他境界（自他の区別の発達と共感・愛着と自他の似かた・情動伝染）
 page	shikan	01020	reader/shikan.html	止観
+page	witness	01020	reader/witness.html	目撃者（sākṣin）の語の来歴と、ウパニシャッド・サーンキヤ・ヴェーダーンタ・ラマナの言い方（印度哲学）
+page	witness-and-code	60010 60050 61030 61050	reader/witness-and-code.html	反射の塔と不動点（ソフトウェア・情報学基礎論）・自己の模型（知能情報学・知能ロボティクス）
 page	material-checklist	-	reader/material-checklist.html	評価の物差し（教材としての評価チェックシート。測った結果ではない）
 page	site-evaluation	-	reader/site-evaluation.html	測った結果の並び
 page	soft-skills	10020	reader/soft-skills.html	非認知のスキルの呼び名と測り方（性格の測定・労働経済学）
@@ -160,7 +163,7 @@ page	einstein-rosen-bridge	16010	reader/einstein-rosen-bridge.html	アインシ�
 page	looking-closer	13010 16010	reader/looking-closer.html	電子の大きさ・コンプトン波長と対生成・デコヒーレンス（Claude の読み・2026-11-28）
 page	negative-capability	02030	reader/negative-capability.html	キーツの書簡（Claude の読み・2026-11-28）
 page	holding	-	reader/holding.html	違和感を問いとして抱え保つこと（抱持）を定義する概念（工事中のため、区分は中身が入ってから当てる）
-page	convergent-pointing	-	reader/convergent-pointing.html	互いに遠い三つの見方から照らし、引き合う所として概念を指すやり方を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	three-axes	-	reader/three-axes.html	互いに遠い三つの見方から照らし、引き合う所として概念を指すやり方を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	shadow	-	reader/shadow.html	ユングの語、影（シャドー）を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	leadership	-	reader/leadership.html	リーダーシップの語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	effectuation	-	reader/effectuation.html	エフェクチュエーションの語を定義する概念（工事中のため、区分は中身が入ってから当てる）
@@ -204,3 +207,4 @@ page	uml	-	reader/uml.html	UML を定義する概念（工事中。「このサ�
 page	dita	-	reader/dita.html	DITA を定義する概念（工事中。「このサイトのページの種類」の四つの見方の一つ。区分は中身が入ってから当てる）
 page	knowledge-type	-	reader/knowledge-type.html	ナレッジタイプを定義する概念（工事中。「このサイトのページの種類」の四つの見方の一つ。区分は中身が入ってから当てる）
 page	glossary	-	reader/glossary.html	概念ページの語と一旦の定義の並び（中身は呼ぶ先のページの側）
+page	convergent-pointing	-	reader/convergent-pointing.html	転送のページ（三つの軸で照らすとはへ）

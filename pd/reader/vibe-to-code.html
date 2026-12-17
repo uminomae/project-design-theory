@@ -50,7 +50,7 @@
     <meta name="twitter:title" content="Vibe to Code と並べて見る、pjdhiro のやり方">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-25">
-    <meta property="article:modified_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -70,7 +70,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-25",
-          "dateModified": "2026-12-14",
+          "dateModified": "2026-12-18",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI 協働"}, {"@type": "Thing", "name": "暗黙知の表出化"}, {"@type": "Thing", "name": "Love駆動開発"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -95,13 +95,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-14<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-04・<a href="https://github.com/uminomae/project-design-theory/blob/0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0/pd/knowledge/research/vibe-to-code/READER-vibe-to-code.md">ver. 1.003</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/vibe-to-code/READER-vibe-to-code.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>Vibe to Code と並べて見る、pjdhiro のやり方 <span class="reader-version" data-reader-version="1.024" title="版。直すたびに 0.001 上がります">ver. 1.024</span></h1>
+                <h1>Vibe to Code と並べて見る、pjdhiro のやり方 <span class="reader-version" data-reader-version="1.028" title="版。直すたびに 0.001 上がります">ver. 1.028</span></h1>
                 <p class="reader-subtitle">生成 AI との対話で、言葉にならないものを言葉にする</p>
             </header>
             <article class="reader-article prose-block">
@@ -213,6 +213,58 @@
 <p><strong>pjdhiro の見方：</strong>私にとっての AI 協働のこの一年は、まさに、私と限りのない AI という世界の頭脳との安心感でした。臍の緒でつながり、安心して論を預ける。</p>
 </blockquote>
 <p>（「<a href="trust.html#ldd-safety">安心・依存と信頼は、どう違うのか</a>」）</p>
+<details id="fig-vibe-to-code-uml-props" data-peek hidden><summary>pjdhiro のやり方の差分テストの図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（約束に当てる、使う前の制約・使うときの条件・確かめる場合）</li>
+<li>ページの種類（ナレッジタイプ）：テストコード（tests の印）</li>
+<li>確かめる約束：「pjdhiro のやり方」</li>
+<li>使う前の制約：「どちらが良いかでなく、同じことを違う位置から見た面として並べる」</li>
+<li>使うときの条件：0 件</li>
+<li>確かめる場合：「ずれを、直すものでなく手がかりにする」「曖昧な言葉と、具体的な言葉を行き来する」「案は AI に出させ、決めるのは人の側に残す」「話が噛み合わないとき、先に言葉の中身をすり合わせる」「対話の中で、言葉にならないものを言葉にする」「成り立つ条件と、合わない一例を先に書く」「外から 5 人を 30 分、内から一人を一年余り」「鏡が映すもの」「AI の持ち場」「ずれの原因を、どこに置くか」</li>
+<li>読み取り元：tests の印の一文（制約）・印のあとの章ごとの ### の見出し（場合。章の名で組に分ける）</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>pjdhiro のやり方の差分テストの図</b> <a class="info-i" href="#fig-vibe-to-code-uml-props" aria-label="pjdhiro のやり方の差分テストの図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-vibe-to-code-uml" data-zoom data-zoom-title="pjdhiro のやり方の差分テストの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 642" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="pjdhiro のやり方を、Sato の論文の熟練者の作業と並べた差分テストの図。使う前の制約は「どちらが良いかでなく、同じことを違う位置から見た面として並べる」。確かめた場合は二組：重なって見える 6 つ（ずれを手がかりにする・曖昧と具体を行き来する・案は AI に出させ決めるのは人・先に言葉の中身をすり合わせる・対話の中で言葉にする・成り立つ条件と合わない一例を先に書く）と、別の面に見える 4 つ（外から 5 人と内から一人・鏡が映すもの・AI の持ち場・ずれの原因をどこに置くか）。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="20" width="560" height="70" rx="6" fill="#fffbea" stroke="#334155" stroke-width="2"/>
+<text x="300" y="50" font-size="17" text-anchor="middle" fill="#0f172a">{どちらが良いかでなく、同じことを違う位置から見た面として並べる}</text>
+<text x="300" y="76" font-size="14" text-anchor="middle" fill="#64748b">«constraint»・使う前の制約</text>
+<path d="M580,55 L640,45" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="640" y="20" width="540" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="910" y="52" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">«interface» pjdhiro のやり方</text>
+<text x="650" y="108" font-size="14" text-anchor="start" fill="#64748b" font-weight="bold">どこが重なって見えるか（6）</text>
+<rect x="640" y="118" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="910" y="142" font-size="15" text-anchor="middle" fill="#0f172a">ずれを、直すものでなく手がかりにする</text>
+<rect x="640" y="162" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="910" y="186" font-size="15" text-anchor="middle" fill="#0f172a">曖昧な言葉と、具体的な言葉を行き来する</text>
+<rect x="640" y="206" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="910" y="230" font-size="15" text-anchor="middle" fill="#0f172a">案は AI に出させ、決めるのは人の側に残す</text>
+<rect x="640" y="250" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="910" y="274" font-size="15" text-anchor="middle" fill="#0f172a">話が噛み合わないとき、先に言葉の中身をすり合わせる</text>
+<rect x="640" y="294" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="910" y="318" font-size="15" text-anchor="middle" fill="#0f172a">対話の中で、言葉にならないものを言葉にする</text>
+<rect x="640" y="338" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="910" y="362" font-size="15" text-anchor="middle" fill="#0f172a">成り立つ条件と、合わない一例を先に書く</text>
+<text x="650" y="406" font-size="14" text-anchor="start" fill="#64748b" font-weight="bold">同じことの、別の面に見えるところ（4）</text>
+<rect x="640" y="416" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="910" y="440" font-size="15" text-anchor="middle" fill="#0f172a">外から 5 人を 30 分、内から一人を一年余り</text>
+<rect x="640" y="460" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="910" y="484" font-size="15" text-anchor="middle" fill="#0f172a">鏡が映すもの</text>
+<rect x="640" y="504" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="910" y="528" font-size="15" text-anchor="middle" fill="#0f172a">AI の持ち場</text>
+<rect x="640" y="548" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="910" y="572" font-size="15" text-anchor="middle" fill="#0f172a">ずれの原因を、どこに置くか</text>
+<text x="910" y="622" font-size="14" text-anchor="middle" fill="#64748b">確かめる場合 10：ページの章ごとの ### から</text>
+</svg>
+<figcaption>使う前の制約・確かめた場合の二組（章ごとの見出しから描いた図）</figcaption>
+</figure>
+
 </div></details><details class="sec" id="並べると何が見えるか"><summary><h2 class="sec-h2">並べると、何が見えるか</h2></summary><div class="secbody">
 <p><a id="vc-answer"></a>論文の枠組みは、期待する、ずれにぶつかる、振り返る、変わる、という環です（ECRT）。創造の五段階（場・波・縁・渦・束）の見方で読んでみると、ずれにぶつかる所が、異なるものが出会う縁に、変わったあとの言葉が渦に当たるように見えます。気づく前の自分から、気づいた自分へ変わる小さな一回が、30 分のあいだに何度も起きている、と読めるかもしれません。</p>
 <p>論文は、それを、暗黙知を言葉にする「表出化」の名前で書いています。熟練者が相談の形に切り替えた理由は、人ごとに違ったと書かれています。一人は「その方が速い」、別の一人は「AI の方が選択肢を多く持っているかもしれない」と話しました（pp.41–42）。けれども、何が人をそこへ駆っているのかは、論文の問いに入っていません。そこが、Love駆動開発が追っている駆動源の所で、二つのやり方がいちばん離れて見える所です。</p>
@@ -238,6 +290,7 @@
     </div>
     <script type="module" src="../src/reader-app.js"></script>
     <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
     <script type="module" src="../src/reader-menu.js"></script>
 </body>
 </html>

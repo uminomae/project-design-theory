@@ -616,11 +616,11 @@
       }
     },
     {
-      "id": "convergent-pointing",
-      "title": "収束で指すとは",
+      "id": "three-axes",
+      "title": "三つの軸で照らすとは",
       "type": "concept",
-      "src": "pd/knowledge/research/convergent-pointing/READER-convergent-pointing.md",
-      "html": "pd/reader/convergent-pointing.html",
+      "src": "pd/knowledge/research/three-axes/READER-three-axes.md",
+      "html": "pd/reader/three-axes.html",
       "words": [],
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "no", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "no", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},

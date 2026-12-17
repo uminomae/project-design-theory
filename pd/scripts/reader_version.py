@@ -37,6 +37,15 @@ BASES = {
     "psychological-safety.html": 57,
 }
 
+# 名を変えてファイルを移したページの、前の正本とテンプレート（repo の根からのパス）。
+# git rev-list はパスの付け替えを追わないので、前のパスも数えて、版が戻らないようにする（2026-12-18）
+RENAMED = {
+    "three-axes.html": [
+        "pd/knowledge/research/convergent-pointing/READER-convergent-pointing.md",
+        "pd/scripts/reader-convergent-pointing-template.html",
+    ],
+}
+
 ASK_AT = 500  # 1.500 を過ぎたら 2.x にするかを諮る
 
 
@@ -51,6 +60,15 @@ def _all() -> dict[str, tuple[Path, Path, Path]]:
         for src, tpl, html, _style in mod.PAGES
         if not html.name.endswith("-en.html")
     }
+
+
+@lru_cache(maxsize=None)
+def en_pages() -> dict[str, tuple[Path, Path, Path]]:
+    """英語版（版を付けない）：生成物の名前 → (正本, テンプレート, 生成物)。最終レビューの行だけを台帳から作る。"""
+    spec = importlib.util.spec_from_file_location("build_reader_lp_en", ROOT / "scripts/build-reader-lp.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return {html.name: (src, tpl, html) for src, tpl, html, _style in mod.PAGES if html.name.endswith("-en.html")}
 
 
 def pages() -> dict[str, tuple[Path, Path]]:
@@ -86,6 +104,8 @@ def _paths(name: str) -> list[str]:
             p = str((src.parent / m.group(1).strip()).resolve())
             if p not in found:
                 found.append(p)
+    top = ROOT.parent
+    found += [str(top / q) for q in RENAMED.get(name, [])]
     return found
 
 
@@ -138,6 +158,12 @@ def check() -> int:
         msg = notice(name)
         if msg:
             print("   " + msg)
+    for name, (_src, tpl, out) in en_pages().items():
+        if "<!--LAST-REVIEW-->" not in tpl.read_text(encoding="utf-8"):
+            continue
+        if review_log.render_en(name) not in out.read_text(encoding="utf-8"):
+            print(f"   {name}：最終レビューの行が台帳（pd/content/reviews.json）と合わない。生成し直す")
+            bad = 1
     return bad
 
 

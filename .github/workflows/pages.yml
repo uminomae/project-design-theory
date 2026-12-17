@@ -50,7 +50,7 @@ jobs:
           cp redirects/reader/*.html ../_site/reader/
           # 開発用の見本と、しまったページは出さない（git には残す。2026-12-16）
           rm -rf ../_site/reader/archive ../_site/src/backgrounds/*.html ../_site/src/shaders/diag.html
-          cp 404.html robots.txt llms.txt llms-full.txt sitemap.xml favicon.ico ../_site/
+          cp -r 404.html robots.txt llms.txt llms-full.txt sitemap.xml favicon.ico pages.json schema/ ../_site/
           cp -r wiki-out/ ../_site/wiki/
           cd ..
           cp -r as ks cs blog _site/

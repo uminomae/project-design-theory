@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "このリポジトリを引くときは、次の書誌を使ってください。"
+title: "project-design-theory：プロジェクトデザイン論"
+type: software
+authors:
+  - alias: pjdhiro
+license: MIT
+repository-code: "https://github.com/uminomae/project-design-theory"
+url: "https://uminomae.github.io/project-design-theory/"
+abstract: "プロジェクトデザイン論を作り続ける repo。プロジェクトデザインとは、プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営み。"

@@ -49,7 +49,7 @@
     <meta name="twitter:title" content="経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-06">
-    <meta property="article:modified_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -69,7 +69,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/method-frameworks.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-06",
-          "dateModified": "2026-12-14",
+          "dateModified": "2026-12-18",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "経営学の分析の枠組み"}, {"@type": "Thing", "name": "プロジェクトの状況の見立て"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -94,13 +94,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-14<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-10・<a href="https://github.com/uminomae/project-design-theory/blob/88aeca2a8c71ae944f18a1226d2d08724aa1ab99/pd/knowledge/research/flow-patterns/READER-method-frameworks.md">ver. 1.003</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/flow-patterns/READER-method-frameworks.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>経営学の分析の枠組みを、いつ・どう使うか <span class="reader-version" data-reader-version="1.019" title="版。直すたびに 0.001 上がります">ver. 1.019</span></h1>
+                <h1>経営学の分析の枠組みを、いつ・どう使うか <span class="reader-version" data-reader-version="1.022" title="版。直すたびに 0.001 上がります">ver. 1.022</span></h1>
                 <p class="reader-subtitle">進め方を組むときの点検の道具として</p>
             </header>
             <article class="reader-article prose-block">
@@ -215,12 +215,78 @@
 <li><strong>気をつけること</strong>：枠組みの答え（象限の名や、勧める打ち手）をそのまま結論にしない。BCG マトリクスの実験では、示された組のほうが、何も示されなかった組より多く、利益の低い案を選びました。項目を全部埋めることを目的にしない。PESTEL への批判のように、要因を並べただけでは、どれを優先するかは決まりません。PESTEL の総説は、要因ごとに影響の向きと強さを見て、優先を付ける段を足すよう勧めています（アンデルセン、2026 年、p.5）。</li>
 </ul>
 <p>総論の状況の見立ての面に、このページで照らした枠組みを当てるなら、たとえば次のようになります。当て方は、このページが置いたものです。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>点検する面</th>
+<th>当てる枠組み</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="点検する面">組織の中や人の側</td>
+<td data-label="当てる枠組み">7S の七つ</td>
+</tr>
+<tr>
+<td data-label="点検する面">進み具合を何で測るか</td>
+<td data-label="当てる枠組み">バランスト・スコアカードの四つの視点</td>
+</tr>
+<tr>
+<td data-label="点検する面">外の環境や市場</td>
+<td data-label="当てる枠組み">PESTEL の分け方・赤い海と青い海の呼び分け</td>
+</tr>
+<tr>
+<td data-label="点検する面">関わる人（顧客）が何を求めているか</td>
+<td data-label="当てる枠組み">ジョブ理論の、顧客が片づけたい用事</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-method-frameworks-uml-props" data-peek hidden><summary>枠組みの使い方の図のプロパティ</summary>
+
 <ul>
-<li>組織の中や人の側を点検する：7S の七つ。</li>
-<li>進み具合を何で測るかを点検する：バランスト・スコアカードの四つの視点。</li>
-<li>外の環境や市場を点検する：PESTEL の分け方・赤い海と青い海の呼び分け。</li>
-<li>関わる人（顧客）が何を求めているかを点検する：ジョブ理論の、顧客が片づけたい用事。</li>
+<li>図の種類：UML のクラス図（約束に当てる、使う前の制約・使うときの条件・確かめる場合）</li>
+<li>ページの種類（ナレッジタイプ）：テストコード（tests の印）</li>
+<li>確かめる約束：「枠組みの使い方」</li>
+<li>使う前の制約：「枠組みの答え（象限の名や、勧める打ち手）をそのまま結論にしない」</li>
+<li>使うときの条件：2 件</li>
+<li>確かめる場合：「組織の中や人の側」「進み具合を何で測るか」「外の環境や市場」「関わる人（顧客）が何を求めているか」</li>
+<li>読み取り元：tests の印のあとの「気をつけること」の箇条（制約）・ほかの太字の箇条（条件）・そのあとの表の 1 列目（場合）</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
+</details>
+
+<p class="fig-title"><b>枠組みの使い方の図</b> <a class="info-i" href="#fig-method-frameworks-uml-props" aria-label="枠組みの使い方の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-method-frameworks-uml" data-zoom data-zoom-title="枠組みの使い方の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 316" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="経営学の分析の枠組みを使うときの図。使う前の制約は「枠組みの答え（象限の名や、勧める打ち手）をそのまま結論にしない」。使うときの条件は二つ：いつ・どう。確かめる場合は、点検する面の 4 つ：組織の中や人の側・進み具合を何で測るか・外の環境や市場・関わる人（顧客）が何を求めているか。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="20" width="560" height="70" rx="6" fill="#fffbea" stroke="#334155" stroke-width="2"/>
+<text x="300" y="50" font-size="17" text-anchor="middle" fill="#0f172a">{枠組みの答え（象限の名や、勧める打ち手）をそのまま結論にしない}</text>
+<text x="300" y="76" font-size="14" text-anchor="middle" fill="#64748b">«constraint»・使う前の制約</text>
+<rect x="20" y="110" width="560" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="300" y="138" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">使うときの条件</text>
+<text x="36" y="172" font-size="15" text-anchor="start" fill="#0f172a">・いつ</text>
+<text x="36" y="202" font-size="15" text-anchor="start" fill="#0f172a">・どう</text>
+<path d="M580,55 L640,45" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="640" y="20" width="540" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="910" y="52" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">«interface» 枠組みの使い方</text>
+<rect x="640" y="90" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="910.0" y="114" font-size="15" text-anchor="middle" fill="#0f172a">組織の中や人の側</text>
+<rect x="640" y="134" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="910.0" y="158" font-size="15" text-anchor="middle" fill="#0f172a">進み具合を何で測るか</text>
+<rect x="640" y="178" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="910.0" y="202" font-size="15" text-anchor="middle" fill="#0f172a">外の環境や市場</text>
+<rect x="640" y="222" width="540" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="910.0" y="246" font-size="15" text-anchor="middle" fill="#0f172a">関わる人（顧客）が何を求めているか</text>
+<text x="910" y="296" font-size="14" text-anchor="middle" fill="#64748b">確かめる場合 4：ページの箇条の後の表から</text>
+</svg>
+<figcaption>使う前の制約・使うときの条件・確かめる場合（章の箇条と表から描いた図）</figcaption>
+</figure>
+
 </div></details><details class="sec" id="保持論点"><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
 <ul>
 <li>状況の見立てで、どの枠組みを組み合わせると、見落としが最も減るのか。</li>

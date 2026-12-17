@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/business-words.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -125,7 +125,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -160,7 +160,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -200,7 +200,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/about.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -281,11 +281,6 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html</loc>
     <lastmod>2026-12-14</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/convergent-pointing.html</loc>
-    <lastmod>2026-12-17</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -484,8 +479,13 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -500,7 +500,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/kaken-map.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -545,12 +545,12 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/man.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/management-drivers.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -575,7 +575,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/method-frameworks.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -590,7 +590,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/mind-state-words.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -615,12 +615,12 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/nonaka-complement-hs.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/nonaka-complement.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -740,7 +740,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/shelf-self.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -825,7 +825,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/talent-management.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -841,6 +841,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/three-and-seven.html</loc>
     <lastmod>2026-12-16</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/three-axes.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -886,6 +891,16 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html</loc>
     <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/witness-and-code.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/witness.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1065,12 +1080,12 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/llms.txt</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/llms-full.txt</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

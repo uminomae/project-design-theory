@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/three-axes.html を直接編集しないでください。
+  正本:   knowledge/research/three-axes/READER-three-axes.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「三つの軸で照らすとは」のページです（工事中）。言葉や記号にしづらい概念を、互いに遠い三つの見方から照らし、三つが引き合って釣り合う所として指すやり方（三つの軸で照らす）を定義する概念ページ。因子分析で、いくつもの観測の背後の少数の因子から、互いに無相関な三つを選ぶ形を、たとえとして借りる。
+  芯は因子分析の像（2026-12-17 に置き直した）。引いた外の出典は Thurstone (1947)・Harman (1967)・Campbell & Fiske (1959) で、Claude が本文を確かめた。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="own-lib">
+    <title>三つの軸で照らすとは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/three-axes.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="言葉や記号にしづらい概念を、互いに遠い三つの見方から照らし、三つが引き合って釣り合う所として指すやり方（三つの軸で照らす）を定義する概念ページ。因子分析で、いくつもの観測の背後の少数の因子から、互いに無相関な三つを選ぶ形を、たとえとして借りる。">
+    <meta property="og:title" content="三つの軸で照らすとは">
+    <meta property="og:description" content="言葉や記号にしづらい概念を、互いに遠い三つの見方から照らし、三つが引き合って釣り合う所として指すやり方（三つの軸で照らす）を定義する概念ページ。因子分析で、いくつもの観測の背後の少数の因子から、互いに無相関な三つを選ぶ形を、たとえとして借りる。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/three-axes.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="三つの軸で照らすとは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-18">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "三つの軸で照らすとは",
+          "description": "言葉や記号にしづらい概念を、互いに遠い三つの見方から照らし、三つが引き合って釣り合う所として指すやり方（三つの軸で照らす）を定義する概念ページ。因子分析で、いくつもの観測の背後の少数の因子から、互いに無相関な三つを選ぶ形を、たとえとして借りる。",
+          "keywords": "三つの軸で照らす, 因子分析, 直交する三軸, 互いに遠い三つの視点, Thurstone, Harman, 収束的妥当性, Campbell, Fiske, LLM, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "三つの軸で照らす", "url": "https://uminomae.github.io/project-design-theory/reader/three-axes.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-17",
+          "dateModified": "2026-12-18",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "三つの軸で照らす"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「三つの軸で照らすとは」のページです（工事中）。言葉や記号にしづらい概念を、互いに遠い三つの見方から照らし、三つが引き合って釣り合う所として指すやり方（三つの軸で照らす）を定義する概念ページ。因子分析で、いくつもの観測の背後の少数の因子から、互いに無相関な三つを選ぶ形を、たとえとして借りる。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/three-axes/READER-three-axes.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>三つの軸で照らすとは <span class="reader-version" data-reader-version="1.009" title="版。直すたびに 0.001 上がります">ver. 1.009</span></h1>
+                <p class="reader-subtitle">互いに遠い三つの見方から照らし、引き合う所として指すこと</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="cv-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>言葉や記号にしづらい概念を、互いに遠い三つの見方から照らし、三つが別々の向きに引き合って釣り合う所として指すやり方です。このサイトでは、このやり方を「三つの軸で照らす」と呼んでいます。</p>
+<p>思い描いているのは、統計の因子分析です。いくつもの観測の背後に、少数の因子があると見て、その中から、互いに遠い三つを選ぶ、という像です。</p>
+<p>🚧 まだ中途半端なページです。五つの段への当てはめ、段階の受け取られ方、図は工事中です。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>一つの言葉や記号では指しきれないものを、語に引きずられずに指すには、どうすればよいのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>このサイトは、互いに遠い三つの見方を選び、三つが引き合う所として指します。三つの選び方は、因子分析で、いくつもの観測から取り出した少数の因子のうち、互いに無相関な三つを選ぶ形にたとえられます。</p>
+<p>このやり方を、人に説明するときにも、LLM に概念を渡すときにも使います。</p>
+</div>
+
+<details id="fig-three-axes-definition-props" data-peek hidden><summary>三つの軸で照らすのクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：概念ページ（class の印）</li>
+<li>クラス：「三つの軸で照らす」</li>
+<li>性質（属性）：「選ぶもの」「指す所」「使う所」「書かないもの」</li>
+<li>つながり（関連）：「心の現状分析手法」「AI 壁打ち」「このサイトのページの種類」</li>
+<li>区別するもの：「収束的妥当性」「平均を取ること」</li>
+<li>制約：「指す所を、中身の重なりや足し合わせと読まない」「三つが無相関だと確かめたと読まない」「指す所を言い切ったと読まない」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>三つの軸で照らすのクラス図</b> <a class="info-i" href="#fig-three-axes-definition-props" aria-label="三つの軸で照らすのクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-three-axes-definition" data-zoom data-zoom-title="三つの軸で照らすのクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「三つの軸で照らす」の Class（選ぶもの・指す所・使う所・書かないもの）があります。収束的妥当性・平均を取ることとの区別の線、心の現状分析手法・AI 壁打ち・このサイトのページの種類とのつながりの線、読み違えを止める三つの制約の注があります。">
+<rect width="1200" height="700" fill="#ffffff"/>
+<rect x="410.0" y="30" width="380" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="52" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ</text>
+<text x="600" y="84" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">三つの軸で照らす</text>
+<line x1="410.0" y1="98" x2="790.0" y2="98" stroke="#2e3a6e" stroke-width="2"/>
+<text x="428.0" y="128" font-size="19" text-anchor="start" fill="#0f172a">選ぶもの：互いに遠い三つの見方</text>
+<text x="428.0" y="162" font-size="19" text-anchor="start" fill="#0f172a">指す所：三つが引き合い、釣り合う所</text>
+<text x="428.0" y="196" font-size="19" text-anchor="start" fill="#0f172a">使う所：人への説明・LLM への渡し</text>
+<text x="428.0" y="230" font-size="19" text-anchor="start" fill="#0f172a">書かないもの：指す所そのもの</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">遠い三つで照らす</text>
+<polyline points="270,73.0 410.0,73.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">AI 壁打ち</text>
+<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">遠い面を選ぶ</text>
+<polyline points="270,165.0 410.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">このサイトのページの種類</text>
+<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">三つの側を見方として並べる</text>
+<polyline points="270,257.0 410.0,230" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">収束的妥当性</text>
+<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 同じ特性の測りの一致を数で見る。このページは遠い三つを選ぶ</text>
+<polyline points="410.0,230 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M277.0,332.5 L270,349.0 L287.4,344.7" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">平均を取ること</text>
+<text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 足し合わせず、並べたまま</text>
+<polyline points="410.0,230 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M272.2,423.2 L270,441.0 L285.5,432.1" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<polyline points="790.0,54 890,54 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
+<rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<polyline points="790.0,54 890,54 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<rect x="20" y="560" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="594" font-size="17" text-anchor="start" fill="#0f172a">{指す所を、中身の重なりや足し合わせと読まない}</text>
+<text x="36" y="626" font-size="17" text-anchor="start" fill="#0f172a">{三つが無相関だと確かめたと読まない}</text>
+<text x="36" y="658" font-size="17" text-anchor="start" fill="#0f172a">{指す所を言い切ったと読まない}</text>
+<polyline points="790.0,224 1192,224 1192,620.0 1180,620.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>三つの軸で照らすを一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<details class="acc"><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">このページの定義</td>
+<td data-label="中身">言葉や記号にしづらい概念を、互いに遠い三つの見方から照らし、三つが別々の向きに引き合って釣り合う所として指すやり方。指す所そのものは書かない</td>
+</tr>
+<tr>
+<td data-label="項目">このページの視点</td>
+<td data-label="中身">因子分析の像（いくつもの観測の背後の少数の因子から、互いに無相関な三つを選ぶ）を、たとえとして借りる。データを集めて計算することはしない</td>
+</tr>
+<tr>
+<td data-label="項目">効く条件</td>
+<td data-label="中身">三つの見方が、なるべく互いに遠いこと。近い見方ばかりを選ぶと、同じ向きの面が厚くなるだけで、指す所が浮かびにくくなります</td>
+</tr>
+<tr>
+<td data-label="項目">確かめ方</td>
+<td data-label="中身">三つのうち一つを外したとき、指す所が大きく動くなら、その見方は別の向きに引いていた、と見ます。試した例はまだありません</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="三つの軸で照らすやり方はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">三つの軸で照らすやり方は、これまでどう言われてきたか</h2></summary><div class="secbody">
+
+
+<p><a id="cv-sayings"></a>いちばん近い像は、統計の因子分析にあります。Thurstone（1947）は、因子分析の手法が作られた探索の問題では、ねらいは、多くの変数のあいだに隠れた秩序を見つけ、その中身を見分けることだ、と書いています（<a href="https://archive.org/details/dli.ernet.17805">Thurstone, 1947, p. 62</a>）。たくさんの観測を、少数の因子でまとめて捉えるやり方です。中身は、下の章「<a href="#cv-factor">因子分析の像</a>」で詳しく見ます。</p>
+<p>心理学の測定論にも、近い考え方があります。Campbell と Fiske（1959）は、同じ特性を、できるだけ違う方法で測った値の一致で、検査の妥当性を確かめる、と書きました（収束的妥当性）。これは「<a href="#cv-neighbors">近い概念</a>」の章で比べます。</p>
+</div></details><details class="sec" id="三つの軸で照らすという語はどこから来たか" open><summary><h2 class="sec-h2">三つの軸で照らすという語は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p>「三つの軸で照らす」は、このサイトで付けた呼び名です（2026-12-17）。はじめは、Campbell と Fiske の論文の語から取って、「収束で指す」と仮に呼んでいました。このページの芯を因子分析の像に置き直したので、呼び名もそれに合わせて決め直しました。</p>
+<p>「軸」は、このサイトが、視点を指して使ってきた語です。因子分析で因子を描く座標の軸とも重なります。「照らす」は、三つの見方から光を当て、指す所そのものは書かない、という使い方を表します。</p>
+</div></details><details class="sec" id="なぜ三つの軸で照らすという語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、三つの軸で照らすという語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p><a id="cv-why"></a>このサイトは、言葉・記号・概念を、人が認知しやすい大きさで切り取った一面として見ています。分けないと分かりませんが、分けたものは全体ではありません。どの論も、群盲が象のそれぞれの部位を触って語るような一面です。</p>
+<p>言葉で書ききれないもの（心・創造・Love など）を、このサイトは、なるべく互いに遠い三つの視点から照らしてきました。これまで、これを「直交する三軸」とも呼んできました。三つは別々の向きに引き合い、指す一点は、その釣り合う所に止まる、という見立てです。たとえば、心の現状分析手法のページは、東洋の忍術の書・西洋の臨床の研究・幼児の育ちを願うアニメの歌の三つで照らしています（「<a href="psyche-asis.html">心の現状分析手法</a>」）。</p>
+<p>LLM と一緒に書くとき、この見方は、もう一つの役を持ちました。LLM は、語を受け取ると、その語の一般の使われ方に寄せて読みがちです。一つの語や一つのたとえで概念を渡すと、その語の平均的な意味に丸められることがあります。遠い三つを並べて渡すと、どれか一つの語の平均に寄りにくくなります。</p>
+<p>LLM への申し送りでは、この見方を、数学の語を借りて「直交するベクトル」や「相関の少ない別々の向き」と書いていました。直交も無相関も、数を測ったときに言える語です。このサイトは、見方どうしの相関を測っていません。そこで、選ぶときの目当ての言い方（遠い・別々の向き）と、測ったときに言える数学の語とを分けて書くことにしました。</p>
+<p>そのうえで、この見方にいちばん近い像として、このページは因子分析を芯に置き、たとえとして借ります。いくつもの観測の背後に少数の因子があると見て、その中から互いに遠い三つを選ぶ、という像です。</p>
+</div></details><details class="sec" id="因子分析の像" open><summary><h2 class="sec-h2">因子分析の像</h2></summary><div class="secbody">
+
+
+<p><a id="cv-factor"></a>因子分析は、統計の手法です。多くの観測（たとえば、いくつもの検査の点）のあいだの相関から、それらの背後で共に働いている、直には観測できない少数の要因（因子）を推し量ります。</p>
+<p>Thurstone（1947）は、体操の技の例で説明しています。少年たちに二十の技をさせ、どの技とどの技の出来が一緒に動くかを、相関の表にします。技の中には、主に腕の力が要るもの、主に体の釣り合いが要るもの、主に体を動かす速さが要るものがある、としてみます。すると、数百の相関は、釣り合いの感覚・腕の力・体を動かす速さのような、少数のまとまりで捉えられるかもしれません。因子分析は、このまとまりを取り出し、それぞれを、この技の組の主な因子と呼びます（<a href="https://archive.org/details/dli.ernet.17805">Thurstone, 1947, p. 57</a>）。</p>
+<p>Harman（1967）は、因子分析の主な関心を、一組の変数を、ふつうは少数の因子で、一次式に分けて表すことだ、と書いています。ねらいは、記述を倹約することです（<a href="https://archive.org/details/ModernFactorAnalysis">Harman, 1967, p. 4</a>）。同じ所で、一つの相関の表は、無限に多くの仕方で因子に分けられる、とも書いています。どれを選ぶかは、統計の上の簡単さと、心理学の上の意味の分かりやすさという、二つの原則で決める、と続きます。</p>
+<p>選ぶ所は、因子を描く座標の軸の選び方でもあります（Harman, 1967, p. 94）。軸を直角に取る（直交解）か、斜めに取る（斜交解）かも、選びの一つです。直交解では、因子どうしを無相関として表し、斜交解では、相関のあるものとして表します。観測の相関は、どちらでも同じだけよく当てはまります（Harman, 1967, p. 96）。</p>
+<p>このたとえで、このサイトのやり方は、次のように当たります。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>因子分析</th>
+<th>このサイトで当たるもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="因子分析">一つ一つの観測（検査の点）</td>
+<td data-label="このサイトで当たるもの">一つずつの論・体験・語。どれも、群盲が触った象の一部のような一面</td>
+</tr>
+<tr>
+<td data-label="因子分析">背後の少数の因子</td>
+<td data-label="このサイトで当たるもの">いくつもの一面の背後で、共に働いていそうな、少数の向き</td>
+</tr>
+<tr>
+<td data-label="因子分析">無限にある解から、軸を選ぶ</td>
+<td data-label="このサイトで当たるもの">照らす三つの見方を選ぶ</td>
+</tr>
+<tr>
+<td data-label="因子分析">直交解（因子どうしを無相関に取る）</td>
+<td data-label="このサイトで当たるもの">三つを、なるべく互いに遠いものにする</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>似ているのは、観測そのものは互いに似通っていても、選ぶ軸は互いに遠く取る所です。AI 壁打ちのページが、因子分析は相関から因子を取り出すが、このサイトは相関の少ない遠い面を選ぶ、と書いているのも、この所です（「<a href="ai-kabeuchi.html#kb-insight">AI 壁打ち</a>」）。相関しているのは観測のほうで、遠く取るのは選んだ三つのほうです。</p>
+<p><a id="cv-factor-limits"></a>たとえの届かない所もあります。因子分析は、多くの人の点を集め、相関を計算して、因子を取り出します。このサイトは、データを集めず、計算もしません。三つは、計算で取り出した因子ではなく、背後にありそうだと思い描いた向きです。三つが本当に無相関かは、確かめられません。選ぶときの目当てにとどまります。</p>
+</div></details><details class="sec" id="近い概念とどこが違うか" open><summary><h2 class="sec-h2">近い概念と、どこが違うか</h2></summary><div class="secbody">
+
+
+<p><a id="cv-neighbors"></a><strong>収束的妥当性（Campbell と Fiske、1959）</strong>：心理学の検査が、測ろうとした特性を測れているかを確かめる考え方です。二人は、どの検査の点にも、測りたい特性と、測り方そのものへの反応の両方が混ざる、と見ます。二人は、どの検査も特性と方法の組だと書いています（p. 81）。そこで、いくつもの特性を、いくつもの方法で測り、すべての組の相関を一つの表（多特性多方法行列）に並べます。同じ特性を、できるだけ違う方法で測った値が一致することを、妥当性と呼びます（p. 83）。</p>
+<p>二人は、一致（収束）だけでは足りない、とも書いています。ほかの検査と分けたつもりの検査が、それと高く相関すれば、妥当でないとされます（弁別。p. 81）。区別を含まずに定義はできない、とも書いています（p. 84）。新しい特性を立てる人には、それとほかの特性との区別をはっきりさせることを求めます（p. 101）。そのうえで、概念は、独立な測りが、それに固有のものとして共に持つ所で、最もよく表される、と書いています（p. 101）。求めるのは、完全な一致ではなく、ある程度の収束だ、とも書いています（p. 102）。</p>
+<p>このページとは、偏りの違う見方を重ねる所が近いです。違うのは、二つの所です。二人が見るのは、同じ特性を指すはずの測りの一致で、多くの人の点の相関として数で見ます。このページが選ぶ三つは、同じものを測る測りではなく、互いに遠い向きです。</p>
+<p><strong>三角測量・収束の操作主義</strong>：Campbell と Fiske は、自分たちの立場を、多重の操作主義、収束の操作主義、方法の三角測量などと言い換えています。二人は、収束の操作主義を Garner（1954）ほかに、方法の三角測量を Campbell（1953・1956）の先の論に帰しています（<a href="https://doi.org/10.1037/h0046016">Campbell &amp; Fiske, 1959, p. 101</a>）。一つの目で歪んだ部屋（エイムズの部屋）を見ると、形が一つに決まりません。二つめの視点を足すと、決まらなさが大きく減る、というたとえも、同じ所にあります。🚧 Garner と Campbell の先の論は、まだ原典を読んでいません。</p>
+<p><strong>平均を取ること</strong>：いくつもの見方の平均を取ると、偏りの一部は打ち消し合います。ただ、等しい重みの平均は、一般的な見方や通説に寄りやすくなります。三つの軸で照らすときは、三つを一つに足し合わせず、並べたまま、引き合う所を指します。</p>
+</div></details><details class="sec" id="三つの軸で照らすやり方の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">三つの軸で照らすやり方の陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<p><a id="cv-details"></a>取り違えやすい所を、三つ挙げます。</p>
+<ul>
+<li>指す所は、三つの見方の中身が重なる所（共通部分）でも、三つを足し合わせた全体でもありません。三つが別々の向きに引き合い、釣り合う所として見立てています。</li>
+<li>三つが互いに遠いことは、確かめられません。選ぶときの目当てで、仮定にとどまります。</li>
+<li>指す所は、指し示されるだけで、言い切られません。選ぶ三つが変われば、指す所も変わりえます。</li>
+</ul>
+<p>🚧 ほかの細かな事柄は、工事中です。</p>
+</div></details><details class="sec" id="三つの軸で照らすやり方を一旦どう定義するか" open><summary><h2 class="sec-h2">三つの軸で照らすやり方を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="cv-definition"></a>このページは、三つの軸で照らすやり方を、次のように一旦置きます。</p>
+<p><strong>三つの軸で照らすとは、言葉や記号にしづらい概念を、互いに遠い三つの見方から照らし、三つが別々の向きに引き合って釣り合う所として指すやり方です。指す所そのものは書きません。三つの選び方は、因子分析で、いくつもの観測の背後にある少数の因子から、互いに無相関な三つを選ぶ形にたとえられます。</strong></p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p>当てはめは、保留にしています。三つの軸で照らすやり方を、創造の五つの段（場・波・縁・渦・束）の一つの過程として見られるかは、まだ判断がついていません。</p>
+</div></details><details class="sec" id="このサイトの中で三つの軸で照らすやり方は何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、三つの軸で照らすやり方は何を指すか</h2></summary><div class="secbody">
+
+
+<p><a id="cv-in-site"></a>このサイトでは、三つの軸で照らすやり方を、次の所で使っています。</p>
+<ul>
+<li><a href="psyche-asis.html">心の現状分析手法</a>：心の状態を見るやり方を、忍術の書・臨床の研究・アニメの歌という、なるべく遠い三つで照らしています</li>
+<li><a href="ai-kabeuchi.html#kb-insight">AI 壁打ち</a>：論や AI の答えを一面として重ね、相関の少ない遠い面を選ぶことを、因子分析にたとえています</li>
+<li><a href="site-architecture.html#llm-handover">このサイトのページの種類</a>：おまけの章の三つの側（作る側・使う側・住む側）を、互いに遠い見方として並べています</li>
+</ul>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>三つの見方が互いに遠いことを、どこまで確かめられるのか。</li>
+<li>三つでなければならないのか。二つや四つでは、何が変わるのか。</li>
+<li>三つの軸で照らすやり方を、人はどう鍛えられるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<p>因子分析の箇所は、Thurstone（1947）と Harman（1967）を、Claude が本文（Thurstone pp. 57・62、Harman pp. 4・94・96）で読んで確かめました。Campbell と Fiske（1959）は、pp. 81–84・101–102 を読んで確かめました。因子分析とこのサイトのやり方の対応の表は、Claude が並べたたとえです。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Thurstone, L. L. (1947). <em>Multiple-Factor Analysis: A Development and Expansion of The Vectors of Mind</em>. University of Chicago Press. <a href="https://archive.org/details/dli.ernet.17805">Internet Archive</a></li>
+<li>Harman, H. H. (1967). <em>Modern Factor Analysis</em> (2nd ed., rev.). University of Chicago Press. <a href="https://archive.org/details/ModernFactorAnalysis">Internet Archive</a></li>
+<li>Campbell, D. T., &amp; Fiske, D. W. (1959). Convergent and discriminant validation by the multitrait-multimethod matrix. <em>Psychological Bulletin</em>, 56(2), 81–105. <a href="https://doi.org/10.1037/h0046016">doi:10.1037/h0046016</a></li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="site-architecture.html">このサイトのページの種類</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
