@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""読み物「このサイトのページの種類」の、おまけの章の魔導書の図を作る。
+"""読み物「このサイトのページの種類」の、おまけの章のスキルブックの図を作る。
 
 元の図（同じ原稿の SVG）の箱の名前を、おまけの章の辞書の表で置き換えるだけ。
 図の形・数・説明の文は変えない。辞書に無い名前は、元の名前のまま残す。
@@ -20,12 +20,12 @@ SRC = ROOT / "knowledge/research/site-about/READER-site-architecture.md"
 SEP = "　"  # 図の箱の題の、名前と数の間の全角の空き
 HEADERS = {"ページの種類", "元の箱"}
 
-# key：(元の図の題, 魔導書の図の題, 元の図の id を分ける後ろの字, 元の種類を [ ] に出すか)
+# key：(元の図の題, スキルブックの図の題, 元の図の id を分ける後ろの字, 元の種類を [ ] に出すか)
 FIGURES = {
-    "": ("ナレッジタイプの図", "魔導書の図", "G", True),
-    "c4": ("container の図", "魔導書の container の図", "G", False),
-    "uml": ("UML の図", "魔導書の UML の図", "G", False),
-    "dita": ("DITA の図", "魔導書の DITA の図", "G", False),
+    "": ("ナレッジタイプの図", "スキルブックの図", "G", True),
+    "c4": ("container の図", "スキルブックの container の図", "G", False),
+    "uml": ("UML の図", "スキルブックの UML の図", "G", False),
+    "dita": ("DITA の図", "スキルブックの DITA の図", "G", False),
 }
 
 
@@ -86,7 +86,7 @@ def convert(svg: str, d: dict, key: str, src_title: str) -> str:
         new = ident + FIGURES[key][2]
         svg = svg.replace(f'id="{ident}"', f'id="{new}"').replace(f"url(#{ident})", f"url(#{new})")
     svg = re.sub(r'aria-label="[^"]*"',
-                 f'aria-label="{src_title}の箱の名前を、魔導書の名前に置き換えた図。'
+                 f'aria-label="{src_title}の箱の名前を、スキルブックでの名前に置き換えた図。'
                  + "・".join(f"{k}は{v}" for k, v in d.items()) + '"', svg, count=1)
     return svg
 
@@ -108,9 +108,9 @@ def main() -> None:
             sys.exit(f"ERROR: 図の印 {name} が一組でない")
     if new != md:
         SRC.write_text(new, encoding="utf-8")
-        print("魔導書の図を書き換えた")
+        print("スキルブックの図を書き換えた")
     else:
-        print("魔導書の図は変わりなし")
+        print("スキルブックの図は変わりなし")
 
 
 if __name__ == "__main__":
