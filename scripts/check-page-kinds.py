@@ -9,6 +9,9 @@
   置き場が外（outside）と、ナレッジタイプが outside とは、必ず組になる。
 - 文責の印 <meta name="pd-knowledge-authorship">（§4.1。2026-12-17）が一つあり、値が決まりの中にある。
   人間（pjdhiro）のチェックがどこまで入っているかの物差し。外（outside）のページは outside と組になる。
+- 状態の印（§10.1 の段 2。2026-12-17）：帯に「状態」の行があるページと雛形には <meta name="pd-page-status"> が一つあり、
+  値は draft（工事中）か beta（随時更新中）で、帯の文と合う。「状態」の行が無いページには付けない。
+  noindex・JSON-LD との照らしは check-public-notices.mjs の stage が、この印を基準にして行う。
 - ページのプロパティの照らし（§10 の決まりの表・移行の段 1。2026-12-17）：数を知らせるだけで止めない。--list で当たった所も出す。
   数が 0 になったものから止める検査に上げる。照らすのは、帯の注記「依頼して作りました」と文責の claude-request、
   レビューの台帳（pd/content/reviews.json）のしっくり感と文責の claude-*、帯の「正本」のリンク先が repo にあるか。
@@ -138,6 +141,26 @@ def authorship(s):
 SOURCE_RE = re.compile(r'(?:正本：|Source:\s*)<a href="https://github\.com/uminomae/project-design-theory/blob/[^/"]+/([^"#?]+)"')
 
 
+STATUSES = {"draft": r"工事中|[Uu]nder construction", "beta": r"随時更新中|[Uu]pdated over time"}
+
+
+def status_err(f, s):
+    """状態の印と帯の「状態」の行の照らし（§10.1 の段 2）。"""
+    h = re.sub(r"<!--.*?-->", " ", s, flags=re.S)
+    if 'http-equiv="refresh"' in h:
+        return None
+    line = " ".join(re.sub(r"<[^>]+>", "", x) for x in re.findall(r"(?:状態|Status)\s*[:：].*?(?:<br>|</p>|\n)", h))
+    band = [k for k, pat in STATUSES.items() if re.search(pat, line)]
+    st = re.findall(r'<meta name="pd-page-status" content="([^"]*)">', s)
+    if not band and not st:
+        return None
+    if len(band) != 1:
+        return f"{f}：帯の「状態」の行から、工事中か随時更新中かが一つに決まらない（{line[:40]}）"
+    if st != band:
+        return f"{f}：状態の印（pd-page-status）が帯の「状態」と合わないか、一つでない（印 {st}・帯 {band[0]}）"
+    return None
+
+
 def property_notices(paths):
     """§10 の決まりの表の照らし（段 1）。止めずに、食い違いを種類ごとに返す。paths は REPO からの相対パス。"""
     out = {"注記「依頼して作りました」があるのに claude-request でない": [],
@@ -182,8 +205,17 @@ def main():
         e = role_err(f, s)
         if e:
             errs.append(e)
+        e = status_err(f, s)
+        if e:
+            errs.append(e)
         if '<meta name="pd-page-subject" content="pjdhiro-method">' in s and 'data-page-subject="pjdhiro-method"' not in s:
             errs.append(f"{f}：やり方の紹介の目印があるのに、<body> に data-page-subject が無い")
+    for f in other_files() + sorted(os.path.relpath(t, REPO) for t in glob.glob(os.path.join(REPO, "*", "scripts", "*template*.html"))):
+        if f.startswith("pd/") and os.path.relpath(os.path.join(REPO, f), ROOT) in files():
+            continue
+        e = status_err(f, open(os.path.join(REPO, f), encoding="utf-8").read())
+        if e:
+            errs.append(e)
     if warns:
         print(f"知らせ：値を決めていないページのナレッジタイプの印（pd-knowledge-type）が無い {len(warns)} 件（ROLE_PENDING。止めない）")
     if errs:

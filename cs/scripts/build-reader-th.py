@@ -114,7 +114,8 @@ def page_fields(fm_text: str, src: Path, out: Path) -> dict:
         "DESCRIPTION": str(page["description"]),
         # ナレッジタイプの印（DESIGN-page-kinds.md §4・§5）。値は正本の page: の role
         "FACET_ROLE": str(page["role"]),
-        "HEAD_EXTRA": '<meta name="robots" content="noindex">' if noindex else "",
+        "HEAD_EXTRA": ('<meta name="robots" content="noindex">\n' if noindex else "")
+        + f'<meta name="pd-page-status" content="{"draft" if noindex else "beta"}">',  # 状態の印（pd の DESIGN-page-kinds.md §10.1）
         "H1": str(page["h1"]),
         "SUBTITLE": str(page["subtitle"]),
         "SRC": rel,
