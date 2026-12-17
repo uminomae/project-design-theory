@@ -199,6 +199,12 @@ def expected_sources():
             if mk:
                 src = os.path.normpath(os.path.join(os.path.dirname(md), mk.group(1).strip()))
             out[os.path.relpath(o, REPO)] = os.path.relpath(src, REPO)
+    # cs の創造の5段階は別の道具（build-five-stages.py）。日本語は SRC_JA、英語は SRC_EN の写しが正本
+    t = open(os.path.join(REPO, "cs", "scripts", "build-five-stages.py"), encoding="utf-8").read()
+    for lang, key in (("ja", "SRC_JA"), ("en", "SRC_EN")):
+        src = re.search(key + r' = ROOT / "([^"]+)"', t).group(1)
+        o = re.search(r'"' + lang + r'": ROOT / "([^"]+)"', t).group(1)
+        out[os.path.join("cs", o)] = os.path.join("cs", src)
     _EXPECTED = out
     return out
 
