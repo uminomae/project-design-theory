@@ -2105,6 +2105,8 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     body_md = re.sub(r"<!--出どころ:.*?-->", "", body_md)
     # 入れ物ごとの文章の決まり（writing-rules.json）を指す印 <!--文章の決まり：…--> も、公開の HTML に出さない（2026-12-10）
     body_md = re.sub(r"<!--文章の決まり：.*?-->\n?", "", body_md)
+    # 帯の「正本」が原稿でなくデータのファイルのとき、原稿に置く印 <!--正本:…-->（DESIGN-page-kinds.md §10.2・scripts/check-page-kinds.py）も出さない
+    body_md = re.sub(r"<!--正本:.*?-->\n?", "", body_md)
     rmap = RELEASE_MAPS.get(OUT.name)
     if rmap:
         date_paths.append(str(rmap[1]))
