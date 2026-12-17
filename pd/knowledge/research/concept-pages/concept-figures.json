@@ -822,6 +822,27 @@
       "zoom_title": "恐れから当てる三つの問いの図"
     },
     {
+      "id": "mind-state-words-uml",
+      "page": "mind-state-words",
+      "anchor": "READER-mind-state-words.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-mind-state-words.md の UML の印と、mind-state-words.json の項目"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-mind-state-words.svg",
+      "alt": "«interface» 段階での受け取られ方の図。操作は二つ：根拠にした原典の記述・受け取られ方（推測）。言葉ごとの表の 29 項目が、点線と白い三角で、この約束を満たす。項目の一つずつが、JSON に持つアダプタ。",
+      "caption": "段階での受け取られ方の約束と、それを満たす言葉ごとの表（印と JSON の項目から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と、JSON の項目から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印・JSON の項目を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "段階での受け取られ方の図"
+    },
+    {
       "id": "mintzberg-schools-uml",
       "page": "mintzberg-schools",
       "anchor": "READER-mintzberg-schools.md の UML の印の近く（段 6・ページに開いて置く）",
