@@ -91,6 +91,16 @@ def figure_md(f):
     return text
 
 
+def uml_head(f, props):
+    """UML の図の前に置く、図の題と i の小窓（図は前面に出し、プロパティだけを小窓に入れる・2026-12-17）"""
+    title = f.get("zoom_title") or f.get("caption") or f["id"]
+    pid = f"fig-{f['id']}-props"
+    items = "\n".join(f"- {html.escape(x, quote=False)}" for x in props)
+    return (f'<details id="{pid}" data-peek hidden><summary>{html.escape(title)}のプロパティ</summary>\n\n{items}\n\n</details>\n\n'
+            f'<p class="fig-title"><b>{html.escape(title)}</b> <a class="info-i" href="#{pid}" '
+            f'aria-label="{html.escape(title, quote=True)}のプロパティ"></a></p>\n\n')
+
+
 def _keep(name, text, used):
     p = RENDERED / f"{name}.md"
     if not p.exists() or p.read_text(encoding="utf-8") != text + "\n":
@@ -106,6 +116,7 @@ def expand(md):
         # やり方のページの印（uml_practice_marks.py）も、公開の html には出さない
         return UML.sub("", md), []
     figs = None
+    props = None
     if "<!--UML:" in md:
         # from_uml の図は、印からその場で描き直す（印が図の正本。手で頼む図の代わり）。印の種類ごとの描き方は uml_form_marks.draw_page
         import uml_form_marks
@@ -114,6 +125,8 @@ def expand(md):
             f = figs.get(fid) or {}
             if f.get("from_uml"):
                 (ROOT / f["image"].removeprefix("../")).write_text(uml_form_marks.draw_page(md), encoding="utf-8")
+                # 図の題と、題の i の小窓に置くプロパティ（2026-12-17）。プロパティは印から作るので、手で書かない
+                props = uml_form_marks.props(md)
     md = UML.sub("", md)  # どの種類のページの印も、公開の html には出さない
     md = FIVE.sub(lambda m: "\n" + (m.group(1) or "") + "\n" + FIVE_TOOLS, md, count=1)
     md = CP.sub("", md)
@@ -125,7 +138,11 @@ def expand(md):
             fid = m.group(1)
             if fid not in figs:
                 raise KeyError(f"<!--FIGURE:{fid}--> の id が concept-figures.json に無い")
-            return _keep("fig-" + fid, figure_md(figs[fid]), used)
+            f = figs[fid]
+            text = figure_md(f)
+            if text and f.get("from_uml") and props:
+                text = uml_head(f, props) + text
+            return _keep("fig-" + fid, text, used)
 
         md = FIGURE.sub(rep, md)
     return md, used

@@ -1,3 +1,21 @@
+<details id="fig-effectuation-definition-props" data-peek hidden><summary>エフェクチュエーションのクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「エフェクチュエーション」
+- 何の一種か（汎化）：「決め方の過程」
+- 性質（属性）：「出発点」「選ぶもの」「拠る論理」「目標」
+- つながり（関連）：「やるときの細かな知識」「Love駆動開発」「起業家の漸化式」
+- 区別するもの：「コーゼーション」
+- 制約：「コーゼーションと、二つに一つと読まない」「熟練の起業家にも、いつも正しいと読まない」「成功の確率を上げる手順と読まない」「作られる結果を、よいものと読まない」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>エフェクチュエーションのクラス図</b> <a class="info-i" href="#fig-effectuation-definition-props" aria-label="エフェクチュエーションのクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-effectuation-definition" data-zoom data-zoom-title="エフェクチュエーションのクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="エフェクチュエーションのクラス図。エフェクチュエーションは決め方の過程の一つで、何を与えられたものとし、何の中から選ぶかで見る。性質は四つ：出発点は手元の手段の組、選ぶものはその手段で作れる結果、拠る論理は予測より制御、目標は願いから時間とともに生まれる。やるときの細かな知識・Love駆動開発・起業家の漸化式につながり、コーゼーション（結果を与え、手段から選ぶ）とは区別する。創造の5段階（保留）と段階の受け取られ方（工事中）の二つの切り口を実現する。制約は四つ：コーゼーションと二つに一つと読まない、熟練の起業家にもいつも正しいと読まない、成功の確率を上げる手順と読まない、作られる結果をよいものと読まない。">
 <rect width="1200" height="640" fill="#ffffff"/>

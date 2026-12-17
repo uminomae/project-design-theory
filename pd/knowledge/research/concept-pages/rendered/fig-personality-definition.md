@@ -1,3 +1,19 @@
+<details id="fig-personality-definition-props" data-peek hidden><summary>性格のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「性格」（抽象）
+- 性質（属性）：「中身」「働き」「形づくるもの」
+- つながり（関連）：「心理的防衛機制」「パーソナリティ障害」「エニアグラム」
+- 制約：「四つの見方を、同じ組み立てと読まない」「障害の型と一対一に対応すると読まない」
+- 下位の組（言い方）：「型で分ける」「特性で測る」「恐れと備えで分ける」「pjdhiro の見方」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>性格のクラス図</b> <a class="info-i" href="#fig-personality-definition-props" aria-label="性格のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-personality-definition" data-zoom data-zoom-title="性格のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 564" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の性格の箱（中身・働き・形づくるもの）があり、下に言い方の下位（型・特性・恐れと備え・pjdhiro の見方を強める）、横に心理的防衛機制・パーソナリティ障害・エニアグラムへの関連と、二つの制約の注が付きます。">
 <rect width="1200" height="564" fill="#ffffff"/>

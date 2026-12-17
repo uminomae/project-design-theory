@@ -1,3 +1,22 @@
+<details id="fig-protected-holes-definition-props" data-peek hidden><summary>恐れの種類のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「恐れの種類」
+- 何の一種か（汎化）：「恐れ」
+- 性質（属性）：「型」「レベル」
+- つながり（関連）：「心理的防衛機制」「性格」
+- 区別するもの：「自我の発達段階」
+- 制約：「型を、人の種類と読まない」「レベルを、人の格付けと読まない」「障害の名を、診断と読まない」
+- 下位の組（穴の分け方）：「リソのエニアグラムの型」「パーソナリティ障害の型」「恐れから数え直した穴の種類」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>恐れの種類のクラス図</b> <a class="info-i" href="#fig-protected-holes-definition-props" aria-label="恐れの種類のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-protected-holes-definition" data-zoom data-zoom-title="恐れの種類のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 490" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="恐れの種類のクラス図。恐れの種類は、恐れの一種で、守りたい穴のようなものを恐れと呼ぶ。性質は、型（どの穴を守るか）とレベル（守りの重さ。日ごと刻々と動く）。心理的防衛機制（穴に触れると働く）と性格（どの穴を守るかの違い）につながり、自我の発達段階とは別の並びとして区別する。下位の分け方は、リソのエニアグラムの型・パーソナリティ障害の型・恐れから数え直した穴の種類の三つで、網羅も排他もしない。創造の5段階と段階の受け取られ方の二つの切り口を実現し、型を人の種類と、レベルを人の格付けと、障害の名を診断と読まない、という制約を持つ。">
 <rect width="1200" height="490" fill="#ffffff"/>

@@ -1,3 +1,20 @@
+<details id="fig-self-realization-definition-props" data-peek hidden><summary>自己実現のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「自己実現」（抽象）
+- 性質（属性）：「実現するもの」「始まり」「現れ方」
+- つながり（関連）：「信頼」「自我の発達段階」「心理的防衛機制」「不安」
+- 区別するもの：「自尊感情」
+- 制約：「辞書の二つの意味の一方を、誤りと読まない」「良い面だけを受け容れることと読まない」「守りを責めて外すことと読まない」「守りがほどける段を、原典が書いたと読まない」
+- 下位の組（言い方）：「倫理学」「ゴールドスタイン」「ユング」「マズロー」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>自己実現のクラス図</b> <a class="info-i" href="#fig-self-realization-definition-props" aria-label="自己実現のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-self-realization-definition" data-zoom data-zoom-title="自己実現のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 812" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「自己実現」を一つの抽象のクラスとして描き、いまある自己・受け容れる始まり・守りを外した現れの三つの属性と、倫理学・ゴールドスタイン・ユング・マズローと一旦の定義を並べた言い方の下位、自尊感情との区別、信頼・自我の発達段階・心理的防衛機制・不安への線、四つの制約を添えた図。">
 <rect width="1200" height="812" fill="#ffffff"/>

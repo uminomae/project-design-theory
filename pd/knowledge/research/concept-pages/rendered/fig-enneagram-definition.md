@@ -1,3 +1,20 @@
+<details id="fig-enneagram-definition-props" data-peek hidden><summary>エニアグラムのクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「エニアグラム」
+- 何の一種か（汎化）：「性格の類型」
+- 性質（属性）：「描くもの」「型ごとの中身」「囚われ」「型の中」「型ごとの根」
+- つながり（関連）：「自我の発達段階」「パーソナリティ障害」
+- 制約：「型の証拠を、確かめ済みと読まない」「障害の型と一対一に対応すると読まない」「健全さのレベルを、発達段階と読まない」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>エニアグラムのクラス図</b> <a class="info-i" href="#fig-enneagram-definition-props" aria-label="エニアグラムのクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-enneagram-definition" data-zoom data-zoom-title="エニアグラムのクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 638" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央にエニアグラムの箱（描くもの・型ごとの中身・囚われ・型の中のレベル・型ごとの根）があり、上に一般の語の性格の類型、横に自我の発達段階とパーソナリティ障害への関連と、三つの制約の注が付きます。">
 <rect width="1200" height="638" fill="#ffffff"/>

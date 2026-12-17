@@ -1,3 +1,20 @@
+<details id="fig-plan-definition-props" data-peek hidden><summary>計画のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「計画」（抽象）
+- 性質（属性）：「時」「考えるもの」「二つの面」「外れるわけ」「あてにするもの」
+- つながり（関連）：「デザイン」「設計」「変化への対応」「自我の発達段階」
+- 区別するもの：「創発的戦略」
+- 制約：「形式化した手続きだけを計画と読まない」「従来の方法を捨てよと読まない」
+- 下位の組（言い方）：「辞書」「事典」「ミンツバーグの狭い定義」「このサイトの一旦の定義」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>計画のクラス図</b> <a class="info-i" href="#fig-plan-definition-props" aria-label="計画のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-plan-definition" data-zoom data-zoom-title="計画のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="抽象の「計画」の箱に、時・考えるもの・二つの面・外れるわけ・あてにするものの属性があり、言い方の下位（辞書・事典・ミンツバーグの狭い定義・このサイトの一旦の定義）に分かれます。創発的戦略との区別の線、デザイン・設計・変化への対応・自我の発達段階へのつながり、形式化した手続きだけ・従来の方法を捨てる、と読まない二つの制約の注が付きます。">
 <rect width="1200" height="748" fill="#ffffff"/>

@@ -1,3 +1,20 @@
+<details id="fig-shikan-definition-props" data-peek hidden><summary>止観のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「止観」（抽象）
+- 性質（属性）：「止」「観」「修め方」「天台の三つ」
+- つながり（関連）：「Love駆動開発」「般若心経」
+- 区別するもの：「脱中心化」
+- 制約：「pjdhiro の止観を、勧めるやり方と読まない」「0 を、心を完全に無にすることと読まない」「「確かめる」を、原典のどこかに決めて読まない」
+- 下位の組（言い方）：「経典」「天台（智顗）」「禅」「pjdhiro の止観」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>止観のクラス図</b> <a class="info-i" href="#fig-shikan-definition-props" aria-label="止観のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-shikan-definition" data-zoom data-zoom-title="止観のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 596" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の止観の箱（止・観・修め方）があり、下に言い方の下位（経典・天台・禅・pjdhiro の止観を強める）と天台の三つの止観、横に脱中心化との区別、Love駆動開発・般若心経への関連、三つの制約の注が付きます。">
 <rect width="1200" height="596" fill="#ffffff"/>

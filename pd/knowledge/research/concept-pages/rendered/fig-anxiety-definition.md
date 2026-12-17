@@ -1,3 +1,20 @@
+<details id="fig-anxiety-definition-props" data-peek hidden><summary>不安のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「不安」（抽象）
+- 性質（属性）：「湧く所」「向ける先」「書かれ方」
+- つながり（関連）：「解離（新田）」「心理的防衛機制」「心理的安全性」「自我の発達段階」
+- 区別するもの：「恐怖」
+- 制約：「新田の解離を、教科書の解離と読まない」「新田に「現実直視」の語があると読まない」「表の列を、論者の分け方と読まない」「不安の全部を、大事な感情と読まない」「脱中心化や止観を、防衛を止める手と読まない」
+- 下位の組（言い方）：「新田」「フロイト」「メイ」「キルケゴール」「森田」「ボウルビィ」「脳と行動の研究」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>不安のクラス図</b> <a class="info-i" href="#fig-anxiety-definition-props" aria-label="不安のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-anxiety-definition" data-zoom data-zoom-title="不安のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 944" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の不安の箱（湧く所・向ける先・書かれ方）があり、下に言い方の下位（新田・フロイト・メイ・キルケゴール・森田・ボウルビィ・脳と行動の研究・このサイトの一旦の定義を強める）、横に恐怖との区別と、解離（新田）・心理的防衛機制・心理的安全性・自我の発達段階への関連、五つの制約の注が付きます。">
 <rect width="1200" height="944" fill="#ffffff"/>

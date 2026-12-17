@@ -1,3 +1,20 @@
+<details id="fig-intrinsic-motivation-definition-props" data-peek hidden><summary>内発的動機のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「内発的動機」
+- 何の一種か（汎化）：「欠けに動かされる駆動」
+- 性質（属性）：「する理由」「置き場」「向き」
+- つながり（関連）：「自我の発達段階」
+- 区別するもの：「躁的防衛」「無動機」「外発的動機」
+- 制約：「成長に向かう良い動きだけと読まない」「続く長さで、本物と偽物に分けて読まない」「人に備わった性格や資質と読まない」「内発か外発か、二つに一つと読まない」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>内発的動機のクラス図</b> <a class="info-i" href="#fig-intrinsic-motivation-definition-props" aria-label="内発的動機のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-intrinsic-motivation-definition" data-zoom data-zoom-title="内発的動機のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「内発的動機」を具体のクラスとして描き、欠けに動かされる駆動の下位に置き、する理由・置き場・向きの三つの属性と、躁的防衛・無動機・外発的動機との区別、自我の発達段階への線、四つの制約を添えた図。">
 <rect width="1200" height="640" fill="#ffffff"/>

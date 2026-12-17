@@ -1,3 +1,21 @@
+<details id="fig-heart-sutra-definition-props" data-peek hidden><summary>般若心経のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「般若心経」
+- 何の一種か（汎化）：「般若経」
+- 性質（属性）：「説くこと」「空の中」「結び」「形」
+- つながり（関連）：「不二（非二元）」「大品般若」「止観」「Love駆動開発」
+- 制約：「仏教の教えを勧めるものと読まない」「学派の読みのどれかを、正しいと読まない」「空を、何も無いことと読まない」「恐怖が無いを、不安が無いと読まない」「成り立ちの論争の、どちらかに立って読まない」
+- 下位の組（空の読み）：「中観」「唯識」「華厳」「禅」「真言」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>般若心経のクラス図</b> <a class="info-i" href="#fig-heart-sutra-definition-props" aria-label="般若心経のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-heart-sutra-definition" data-zoom data-zoom-title="般若心経のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 852" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="般若心経のクラス図。般若心経は般若経の一つ（教えを短い本文にまとめた経）。性質は四つ：五蘊はみな空と説く。空の中では対が立たない。咒で結ぶ。短い小本と、序と結びの付いた大本の形がある。下位の読みは、中観・唯識・華厳・禅・真言。不二（非二元）・大品般若・止観・Love駆動開発につながる。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は五つ：仏教の教えを勧めるものと読まない、学派の読みのどれかを正しいと読まない、空を何も無いことと読まない、恐怖が無いを不安が無いと読まない、成り立ちの論争のどちらかに立って読まない。">
 <rect width="1200" height="852" fill="#ffffff"/>

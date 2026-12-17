@@ -1,3 +1,22 @@
+<details id="fig-gravity-well-definition-props" data-peek hidden><summary>重力の井戸のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「重力の井戸」
+- 何の一種か（汎化）：「模式図」
+- 性質（属性）：「くぼみの深さ」「中心は動かない」「中心は何もないかに見える」「中心は自分から見えない」
+- つながり（関連）：「Love駆動開発」「愛は、重力に似ていないか」
+- 区別するもの：「ブラックホール」
+- 制約：「空間が下へへこんでいると読まない」「太陽が宇宙で静止していると読まない」「太陽の中心が空っぽだと読まない」「Love と重力が同じ法則に従うとは言わない」
+- 実例：「図A 重力」「図B 愛」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>重力の井戸のクラス図</b> <a class="info-i" href="#fig-gravity-well-definition-props" aria-label="重力の井戸のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-gravity-well-definition" data-zoom data-zoom-title="重力の井戸のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="重力の井戸のクラス図。重力の井戸は、重力のはたらきをすり鉢のようなくぼみとして描いた模式図の一種。性質は、くぼみの深さ（重力ポテンシャル。教科書の事実）、中心は動かない（模式図の約束）、中心は何もないかに見える、中心は自分から見えない（視点の論理）。実例は二つで、図A 重力（中心は太陽、深さは重力ポテンシャル）と、図B 愛（中心は愛、深さは引き寄せの強さ。たとえ）。Love駆動開発と、愛は重力に似ていないかにつながり、ブラックホールとは、ほかの中心として区別する。空間が下へへこんでいると、太陽が宇宙で静止していると、太陽の中心が空っぽだと読まない。Love と重力が同じ法則に従うとは言わない。">
 <rect width="1200" height="820" fill="#ffffff"/>

@@ -1,3 +1,21 @@
+<details id="fig-design-definition-props" data-peek hidden><summary>デザインのクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「デザイン」（抽象）
+- 性質（属性）：「向かう先」「働き」「配慮」「二つの意味」「見た目の形」
+- つながり（関連）：「計画」「構想」「Love駆動開発」「プロジェクトデザイン」
+- 区別するもの：「デザイン思考」
+- 制約：「デザインを、見た目の形だけと読まない」「デザインを、段取りのパッケージだけと読まない」
+- 下位の組（言い方）：「辞書」「語の来歴」「デザインの研究」「このサイトの一旦の定義」
+- 満たす約束（«interface»）：「創造の5段階」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>デザインのクラス図</b> <a class="info-i" href="#fig-design-definition-props" aria-label="デザインのクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-design-definition" data-zoom data-zoom-title="デザインのクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="デザインのクラス図。デザインは一般の語そのもの（抽象）。性質は五つ：まだ無いものに向かう。発想し、姿と道筋を構想する。先々まで、多くの面に配慮して決める。意匠と計画が、一つの語に入る。見た目の形は、決めていく働きが表に現れた一面。下位の言い方は、辞書・語の来歴・デザインの研究・このサイトの一旦の定義（強めて描く）。計画・構想・Love駆動開発・プロジェクトデザインにつながり、デザイン思考（文脈で別のものを指す）とは区別する。創造の5段階への当てはめは保留。制約は二つ：デザインを見た目の形だけと読まない、段取りのパッケージだけと読まない。">
 <rect width="1200" height="748" fill="#ffffff"/>

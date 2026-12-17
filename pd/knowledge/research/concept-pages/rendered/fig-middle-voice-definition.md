@@ -1,3 +1,19 @@
+<details id="fig-middle-voice-definition-props" data-peek hidden><summary>中動のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「中動」（抽象）
+- 性質（属性）：「種類」「定まり方」「目を向ける所」
+- 区別するもの：「再帰」「自発」
+- 制約：「能動と受動を混ぜたものと読まない」「主語が消える態と読まない」「意図しないことの印とだけ読まない」
+- 下位の組（定め方）：「古い文法」「主語の位置」「作用を受ける主語」「見分けにくさ」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>中動のクラス図</b> <a class="info-i" href="#fig-middle-voice-definition-props" aria-label="中動のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-middle-voice-definition" data-zoom data-zoom-title="中動のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「中動」を一つの抽象のクラスとして描き、態であること・一つに定まらないこと・論ごとに目を向ける所が違うことの三つの属性と、古い文法・主語の位置・作用を受ける主語・見分けにくさの四つの定め方の下位、再帰と自発との区別、三つの制約を添えた図。">
 <rect width="1200" height="360" fill="#ffffff"/>

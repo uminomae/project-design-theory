@@ -1,3 +1,19 @@
+<details id="fig-nondual-definition-props" data-peek hidden><summary>不二（非二元）のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「不二（非二元）」（抽象）
+- 性質（属性）：「言い方」「二つ」「区別」「多くの例で」「見る側」
+- つながり（関連）：「般若心経」「創造の5段階」
+- 制約：「すべては一つで区別が無い、と読まない」
+- 実例：「鍋の湯の対流」「地衣」「紙の表と裏」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>不二（非二元）のクラス図</b> <a class="info-i" href="#fig-nondual-definition-props" aria-label="不二（非二元）のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-nondual-definition" data-zoom data-zoom-title="不二（非二元）のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 596" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「不二（非二元）」を一つの抽象のクラスとして描き、見分けられるのに切り離せない・区別が残る・間にまとまりが立つの属性と見る側の難しさ、advaya・advaita と一旦の定義を並べた言い方の下位、般若心経と創造の5段階への線、対流・地衣・紙の表と裏の三つの実例、一つの制約を添えた図。">
 <rect width="1200" height="596" fill="#ffffff"/>

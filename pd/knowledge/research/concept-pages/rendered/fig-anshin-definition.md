@@ -1,3 +1,20 @@
+<details id="fig-anshin-definition-props" data-peek hidden><summary>安心のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「安心」（抽象）
+- 性質（属性）：「日常の意味」「支えるもの」「二つの向き」
+- つながり（関連）：「不安」「心理的安全性」「Love駆動開発」
+- 区別するもの：「安堵」「安全」「信頼」
+- 制約：「外の脅威が無いことと同じと読まない」「安心なら良いことが起きると読まない」
+- 下位の組（言い方）：「禅」「浄土」「日常語」「社会の報告」「山岸」「愛着の研究」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>安心のクラス図</b> <a class="info-i" href="#fig-anshin-definition-props" aria-label="安心のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-anshin-definition" data-zoom data-zoom-title="安心のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「安心」（日常の意味・支えるもの・二つの向き）があり、下位の分け方として禅・浄土・日常語・社会の報告・山岸・愛着の研究の言い方が並びます。安堵・安全・信頼との区別の線、不安・心理的安全性・Love駆動開発とのつながりの線、二つの制約の注があります。">
 <rect width="1200" height="748" fill="#ffffff"/>

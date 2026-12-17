@@ -1,4 +1,18 @@
-<figure class="glow-card reader-figure concept-figure" id="fig-mintzberg-schools-uml" data-zoom data-zoom-title="三つの切り口の図">
+<details id="fig-mintzberg-schools-uml-props" data-peek hidden><summary>十の学派の図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
+- ページの種類（ナレッジタイプ）：アダプタ（interface の印）
+- 約束（«interface»）の名：「三つの切り口」
+- 操作：「どこから、何を見ているか」「創造の区間」「駆動源」
+- 約束を満たすもの：「エンバイロメント」「ラーニング」「ポリティカル」「デザイン」「アントレプレナー」「コグニティブ」「プランニング」「ポジショニング」「カルチャー」「コンフィギュレーション」
+- 読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>十の学派の図</b> <a class="info-i" href="#fig-mintzberg-schools-uml-props" aria-label="十の学派の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-mintzberg-schools-uml" data-zoom data-zoom-title="十の学派の図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 702" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 三つの切り口の図。操作は三つ：どこから、何を見ているか・創造の区間・駆動源。エンバイロメント・ラーニング・ポリティカル・デザイン・アントレプレナー・コグニティブ・プランニング・ポジショニング・カルチャー・コンフィギュレーションの十の学派が、点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <rect x="380" y="20" width="440" height="172" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

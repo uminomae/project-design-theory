@@ -1,3 +1,21 @@
+<details id="fig-comprehension-debt-term-definition-props" data-peek hidden><summary>理解負債のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「理解負債」
+- 何の一種か（汎化）：「負債」
+- 性質（属性）：「差」「早い使い方」「AI への当て方」「時間で言う」「新しいもの」「量で言う」
+- つながり（関連）：「システムの理論」「昔から積もった理解負債」「自我の発達段階」
+- 区別するもの：「認知の負債」
+- 制約：「AI が生んだ新しい差と読まない」「コーと 2025 年の使い方を、つながると読まない」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>理解負債のクラス図</b> <a class="info-i" href="#fig-comprehension-debt-term-definition-props" aria-label="理解負債のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-comprehension-debt-term-definition" data-zoom data-zoom-title="理解負債のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に理解負債の箱（差・早い使い方・AI への当て方・時間で言う・量で言う・新しいもの）があり、上に一般の語「負債」、横に認知の負債との区別と、システムの理論・読み物・自我の発達段階への関連、二つの制約の注が付きます。">
 <rect width="1200" height="640" fill="#ffffff"/>

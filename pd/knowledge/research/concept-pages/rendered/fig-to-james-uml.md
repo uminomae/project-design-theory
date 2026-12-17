@@ -1,3 +1,17 @@
+<details id="fig-to-james-uml-props" data-peek hidden><summary>I と me の受け取り方の時ごとの姿の図のプロパティ</summary>
+
+- 図の種類：UML のオブジェクト図（同じ型の、時ごとの姿）
+- ページの種類（ナレッジタイプ）：記録（instances の印）
+- 型：「I と me の受け取り方」
+- 姿（時の順）：「体験の前に」「文法だと思っていた」「指さすように「ソレ」」「止観で、I が me に分かれていく」「起きがけの、乾いた呼吸音」「I と me の合成で生きている」
+- 枠の値：「ジェームズ = 批判だけ」「I と me = 文法」「I = me に分離」「me = 不在」「I と me = 合成」
+- 読み取り元：instances の印のあとの章と、slot の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>I と me の受け取り方の時ごとの姿の図</b> <a class="info-i" href="#fig-to-james-uml-props" aria-label="I と me の受け取り方の時ごとの姿の図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-to-james-uml" data-zoom data-zoom-title="I と me の受け取り方の時ごとの姿の図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="I と me の受け取り方の、時ごとの6つの姿を、左から時の順に並べた図。1：体験の前に（ジェームズ＝批判だけ）。2：文法だと思っていた（I と me＝文法）。3：指さすように「ソレ」。4：止観で、I が me に分かれていく（I＝me に分離）。5：起きがけの、乾いた呼吸音（me＝不在）。6：I と me の合成で生きている（I と me＝合成）。">
 <rect width="100%" height="100%" fill="#ffffff"/>

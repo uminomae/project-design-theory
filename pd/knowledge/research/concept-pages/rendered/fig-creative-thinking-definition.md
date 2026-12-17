@@ -1,3 +1,19 @@
+<details id="fig-creative-thinking-definition-props" data-peek hidden><summary>創造的思考のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「創造的思考」（抽象）
+- 性質（属性）：「働き」「向かう先」「生まれる過程」「仕事のスキル」「二つの思考」「四つの段階」「駆動源の面」
+- つながり（関連）：「美」「仮説思考」「Love駆動開発」
+- 区別するもの：「創る人の駆動源」
+- 制約：「思いつく瞬間だけを、創造的思考と読まない」「取り組まない段が、いつも実ると読まない」「押す面と引く面を、論者が書いたと読まない」「読めばスキルが身につくと読まない」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>創造的思考のクラス図</b> <a class="info-i" href="#fig-creative-thinking-definition-props" aria-label="創造的思考のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-creative-thinking-definition" data-zoom data-zoom-title="創造的思考のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="抽象の「創造的思考」の箱に、働き・向かう先・生まれる過程・仕事のスキル・二つの思考・四つの段階・駆動源の面の属性があります。美・仮説思考・Love駆動開発へのつながり、創る人の駆動源との区別の線、思いつく瞬間だけ・いつも実る・押す面と引く面・スキルが身につく、と読まない四つの制約の注が付きます。">
 <rect width="1200" height="640" fill="#ffffff"/>

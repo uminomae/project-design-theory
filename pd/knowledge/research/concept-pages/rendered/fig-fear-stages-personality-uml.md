@@ -1,3 +1,17 @@
+<details id="fig-fear-stages-personality-uml-props" data-peek hidden><summary>恐れから当てる三つの問いの図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
+- ページの種類（ナレッジタイプ）：アダプタ（interface の印）
+- 約束（«interface»）の名：「恐れから当てる三つの問い」
+- 操作：「何を恐れるか」「どう守るか」「守りが重いと、何が見えるか」
+- 約束を満たすもの：「発達の段階」「エニアグラムの型」「パーソナリティ障害の名」「心理的防衛機制」
+- 読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>恐れから当てる三つの問いの図</b> <a class="info-i" href="#fig-fear-stages-personality-uml-props" aria-label="恐れから当てる三つの問いの図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-fear-stages-personality-uml" data-zoom data-zoom-title="恐れから当てる三つの問いの図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 442" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 恐れから当てる三つの問いの図。操作は三つ：何を恐れるか・どう守るか・守りが重いと、何が見えるか。発達の段階・エニアグラムの型・パーソナリティ障害の名・心理的防衛機制の四つの見方が、点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>

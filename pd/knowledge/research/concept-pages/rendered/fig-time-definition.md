@@ -1,3 +1,17 @@
+<details id="fig-time-definition-props" data-peek hidden><summary>時間のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「時間」（抽象）
+- 性質（属性）：「向き」「素朴な見方」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>時間のクラス図</b> <a class="info-i" href="#fig-time-definition-props" aria-label="時間のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-time-definition" data-zoom data-zoom-title="時間のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 246" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「時間」を一つの抽象のクラスとして描き、向きの二つの基準と、一方向に流れる素朴な見方の二つの属性を添えた図。">
 <rect width="1200" height="246" fill="#ffffff"/>

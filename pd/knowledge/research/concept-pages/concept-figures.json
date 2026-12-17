@@ -840,7 +840,7 @@
       "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "三つの切り口の図"
+      "zoom_title": "十の学派の図"
     },
     {
       "id": "business-words-uml",
@@ -861,7 +861,7 @@
       "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "心の言葉の図"
+      "zoom_title": "七つの言葉の図"
     },
     {
       "id": "fear-stages-use-uml",

@@ -1,3 +1,21 @@
+<details id="fig-kousou-definition-props" data-peek hidden><summary>構想のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「構想」（抽象）
+- 性質（属性）：「向き」「中身」「始め方」「見積もり方」「もたらすもの」「二つの側」
+- つながり（関連）：「デザイン」「Love駆動開発」「自我の発達段階」
+- 区別するもの：「計画」「構想力」
+- 制約：「構想の出どころを、一つに決めて読まない」「段階の上下を、優劣と読まない」
+- 下位の組（言い方）：「辞書」「事業の研究」「哲学」「このサイトの一旦の定義」
+- 満たす約束（«interface»）：「創造の5段階」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>構想のクラス図</b> <a class="info-i" href="#fig-kousou-definition-props" aria-label="構想のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-kousou-definition" data-zoom data-zoom-title="構想のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="構想のクラス図。構想は一般の語そのもの（抽象）。性質は六つ：これからすることに向く。中身と道筋を、先に組み立てて思い描く。始め方は市場の予測からも、手元の手段からも。見積もり方は計画の中身からも、似た事例の分布からも。もたらすものは誤った認識にも、創造的な認識にも。組み立てる働きと、思い描かれた像の二つの側を持つ。下位の言い方は、辞書・事業の研究・哲学・このサイトの一旦の定義（強めて描く）。デザイン・Love駆動開発・自我の発達段階につながり、計画（類語に並ぶ）・構想力（構想する力・想像力）とは区別する。創造の5段階への当てはめは保留。制約は二つ：構想の出どころを一つに決めて読まない、段階の上下を優劣と読まない。">
 <rect width="1200" height="748" fill="#ffffff"/>

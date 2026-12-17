@@ -1,3 +1,20 @@
+<details id="fig-project-management-definition-props" data-peek hidden><summary>プロジェクトマネジメントのクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「プロジェクトマネジメント」（抽象）
+- 性質（属性）：「対象」「当てるもの」「届く先」「見ていく面」「進め方」「進め方の型」
+- つながり（関連）：「発達の段階」「プロジェクトデザイン概論」
+- 区別するもの：「日々のマネジメント」
+- 制約：「どこにでも通じる最善の型と読まない」「仕立てを、好きな所だけ選ぶと読まない」
+- 下位の組（言い方）：「PMI」「APM」「AXELOS」「P2M」「このサイトの一旦の定義」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>プロジェクトマネジメントのクラス図</b> <a class="info-i" href="#fig-project-management-definition-props" aria-label="プロジェクトマネジメントのクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-project-management-definition" data-zoom data-zoom-title="プロジェクトマネジメントのクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「プロジェクトマネジメント」（対象・当てるもの・届く先・見ていく面・進め方・進め方の型）があり、下位の分け方として PMI・APM・AXELOS・P2M とこのサイトの一旦の定義（強めて描く）が並びます。日々のマネジメントとの区別の線、発達の段階とプロジェクトデザイン概論とのつながりの線、二つの制約の注があります。">
 <rect width="1200" height="680" fill="#ffffff"/>

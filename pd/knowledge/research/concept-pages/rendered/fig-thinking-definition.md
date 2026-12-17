@@ -1,3 +1,21 @@
+<details id="fig-thinking-definition-props" data-peek hidden><summary>思考のクラス図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
+- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- クラス：「思考」（抽象）
+- 性質（属性）：「定義の群」「多く出る働き」「場所の言い方」「芯の候補」「幅」
+- つながり（関連）：「創造的思考」「推論」「感情処理」
+- 区別するもの：「思う」
+- 制約：「二十の全部に共通する芯と読まない」「どれが正しい定義かを決めたと読まない」「統計を、思考の分け方の答えと読まない」
+- 下位の組（言い方）：「魂の中の対話と知」「意識のすべて」「比べて結び、判断する」「頭の中の表象と問題解決」「根拠に照らす」「体と頭の外」「一つずつ意図して進める」「このサイトの一旦の定義」
+- 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
+- 読み取り元：ページに置いた class の印
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>思考のクラス図</b> <a class="info-i" href="#fig-thinking-definition-props" aria-label="思考のクラス図のプロパティ"></a></p>
+
 <figure class="glow-card reader-figure concept-figure" id="fig-thinking-definition" data-zoom data-zoom-title="思考のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 788" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「思考」（定義の群・多く出る働き・場所の言い方・芯の候補・幅）があり、下位の分け方として七つの群とこのサイトの一旦の定義（強めて描く）が並びます。「思う」との区別の線、創造的思考・推論・感情処理とのつながりの線、三つの制約の注があります。">
 <rect width="1200" height="788" fill="#ffffff"/>

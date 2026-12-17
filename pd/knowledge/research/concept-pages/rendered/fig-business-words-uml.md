@@ -1,4 +1,18 @@
-<figure class="glow-card reader-figure concept-figure" id="fig-business-words-uml" data-zoom data-zoom-title="心の言葉の図">
+<details id="fig-business-words-uml-props" data-peek hidden><summary>七つの言葉の図のプロパティ</summary>
+
+- 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
+- ページの種類（ナレッジタイプ）：アダプタ（interface の印）
+- 約束（«interface»）の名：「心の言葉」
+- 操作：「現場での受け取られ方」「原典が書いていること」
+- 約束を満たすもの：「心理的安全性」「GRIT」「レジリエンス」「内発的動機」「ネガティブ・ケイパビリティ」「葛藤」「起業家精神」
+- 読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し
+- 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
+
+</details>
+
+<p class="fig-title"><b>七つの言葉の図</b> <a class="info-i" href="#fig-business-words-uml-props" aria-label="七つの言葉の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-business-words-uml" data-zoom data-zoom-title="七つの言葉の図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 586" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 心の言葉の図。操作は二つ：現場での受け取られ方・原典が書いていること。心理的安全性・GRIT・レジリエンス・内発的動機・ネガティブ・ケイパビリティ・葛藤・起業家精神の七つの言葉が、点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <rect x="380" y="20" width="440" height="136" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
