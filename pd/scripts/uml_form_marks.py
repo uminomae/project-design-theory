@@ -70,10 +70,6 @@ def interface(md):
     # 中身の章は「## （見方）では…」か、見方の名だけの章か小見出し「## （見方）」「### （見方）」（2026-12-17）
     heads = re.findall(r"^## (.+)$", md, re.M)
     subs = [h.strip() for h in re.findall(r"^#{2,3} (.+)$", md, re.M)]
-    # 手書きの HTML のページ（emotion-sphere）：<h3>（論）｜（見るところ）</h3> の、｜の前を章の名と読む（2026-12-17）
-    for h in re.findall(r"<h3[^>]*>(.*?)</h3>", md, re.S):
-        h = re.sub(r"<[^>]+>", "", h).split("｜")[0].strip()
-        subs += [h, re.sub(r"（[^（）]*）$", "", h).strip()]
     if any(h in SITE_COLS for h in head[1:]):
         heads, subs = [r + "では" for r in real], real
     missing = [r for r in real if not any(h.startswith(r + "では") for h in heads) and r not in subs]

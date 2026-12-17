@@ -105,10 +105,8 @@ body.reader-flow.emotion-sphere .reader-wrap {
 .emotion-sphere .reader-article .player-note { padding-left: 0.6rem; border-left: 2px solid var(--gold); }
 .emotion-sphere .reader-article :is(.player-note, .drive-caption, #drive-summary) { font: 400 0.86rem/1.65 var(--sans); margin-bottom: 0.5rem; }
 .emotion-sphere .drive-caption strong { display: block; color: var(--navy); }
-.emotion-sphere .drive-box,
-.emotion-sphere .theory-card { margin-bottom: 0.65rem; padding: 0.75rem; border: 1px solid var(--glass-border-soft); border-radius: 10px; }
-.emotion-sphere .drive-box h3,
-.emotion-sphere .theory-card h3 { margin: 0 0 0.4rem; }
+.emotion-sphere .drive-box { margin-bottom: 0.65rem; padding: 0.75rem; border: 1px solid var(--glass-border-soft); border-radius: 10px; }
+.emotion-sphere .drive-box h3 { margin: 0 0 0.4rem; }
 .emotion-sphere .branch { padding-left: 0.6rem; border-left: 2px solid var(--coral); }
 .emotion-sphere .explore { margin-top: 0.6rem; }
 .emotion-sphere #related-routes { margin-top: 0.65rem; }

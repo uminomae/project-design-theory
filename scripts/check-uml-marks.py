@@ -47,11 +47,7 @@ FORM = ("interface", "tests", "instances")
 def md_files():
     out = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "pd/knowledge"],
                          cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
-    # 手書きの HTML のページで印を持つもの（pd/scripts/uml_handwritten_pages.py が組む・2026-12-17）
-    hand = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "pd/content"],
-                          cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
-    hand = [REPO / p for p in hand if p.endswith(".html") and "<!--UML:" in (REPO / p).read_text(encoding="utf-8")]
-    return [REPO / p for p in out if Path(p).name.startswith("READER-") and p.endswith(".md")] + hand
+    return [REPO / p for p in out if Path(p).name.startswith("READER-") and p.endswith(".md")]
 
 
 def main():
