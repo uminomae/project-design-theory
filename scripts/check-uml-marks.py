@@ -13,6 +13,8 @@
 4. 図が今の印と合うか：置いてある SVG が、今の印から描いたものと同じか（違えば、組み立てを回し直す）。
 5. やり方のページ（<!--UML:operations クラス-->・§8.6）：印がその一行だけか、章の表に決まりの列があるか、
    クラスを形にする概念ページがあるか。
+6. アダプタ・テストコード・記録（§8.7）：印が一行か、表と章から読めるか。テストコードの確かめる場合が、
+   アダプタの表の 1 列目と同じ並びか（二枚をまたぐ点検）。
 
 見るのは pd/knowledge/ の下の正本 md（READER-*.md）のうち、git が追うものと、まだ add していない新しいもの。
 """
@@ -27,13 +29,16 @@ PD = REPO / "pd"
 sys.path.insert(0, str(PD / "scripts"))
 import uml_class_marks  # noqa: E402
 import uml_practice_marks  # noqa: E402
+import uml_form_marks  # noqa: E402
 
 FIGURES = PD / "knowledge/research/concept-pages/concept-figures.json"
 ANY = re.compile(r"<!--UML:(.*?)-->", re.S)
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧）
 FIELDS = {"class": (1, 2), "general": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3),
-          "operations": (1, 1)}  # operations はやり方のページの印（§8.6）
+          "operations": (1, 1),  # やり方のページの印（§8.6）
+          "interface": (1, 1), "tests": (1, 1), "instances": (1, 1), "slot": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
+FORM = ("interface", "tests", "instances")
 
 
 def md_files():
@@ -47,6 +52,7 @@ def main():
     figs = {f["id"]: f for f in json.loads(FIGURES.read_text(encoding="utf-8"))["figures"]}
     marked = {}
     practice = {}
+    form = {k: {} for k in FORM}
     for p in md_files():
         md = p.read_text(encoding="utf-8")
         if "<!--UML:" not in md:
@@ -85,6 +91,24 @@ def main():
             except ValueError as e:
                 errs.append(f"{rel}：章と表から操作を読めない：{e}")
             continue
+        kinds = [k for k in FORM if f"<!--UML:{k} " in md]
+        if kinds:
+            # アダプタ・テストコード・記録：印は一行（記録は slot も）。表と章から読む
+            if bad:
+                continue
+            allowed = set(kinds) | ({"slot"} if "instances" in kinds else set())
+            other = {k for k in re.findall(r"<!--UML:([a-z]+) ", md)} - allowed
+            if len(kinds) != 1 or other:
+                errs.append(f"{rel}：アダプタ・テストコード・記録の印と、ほかの印が混ざっている（{'・'.join(sorted(set(kinds) | other))}）")
+                continue
+            try:
+                form[kinds[0]][page] = (rel, getattr(uml_form_marks, kinds[0])(md))
+            except ValueError as e:
+                errs.append(f"{rel}：{kinds[0]} の印から読めない：{e}")
+            continue
+        if "<!--UML:slot " in md:
+            errs.append(f"{rel}：slot の印は、記録のページ（instances の印）だけに置く")
+            continue
         if md.count("<!--UML:class ") != 1:
             errs.append(f"{rel}：class の印が {md.count('<!--UML:class ')} 個（ページに一つ）")
             bad = True
@@ -122,10 +146,18 @@ def main():
         if cls not in classes:
             errs.append(f"{rel}：操作の持ち主のクラス「{cls}」を、どの概念ページも <!--UML:class …--> で形にしていない")
 
+    faces = {v["name"]: (rel, v) for rel, v in form["interface"].values()}
+    for page, (rel, t) in form["tests"].items():
+        if t["name"] not in faces:
+            errs.append(f"{rel}：確かめる約束「{t['name']}」を、どのアダプタも <!--UML:interface …--> で置いていない")
+        elif t["cases"] not in faces[t["name"]][1]["tables"]:
+            errs.append(f"{rel}：確かめる場合の表の 1 列目が、{faces[t['name']][0]} のどの表の 1 列目とも合わない（片方だけ増えたか、並びが違う）")
+
     if errs:
         print("\n".join("NG：" + e for e in errs))
         return 1
-    print(f"OK：UML の印のあるページ 概念 {len(marked)} 枚・やり方 {len(practice)} 枚")
+    print(f"OK：UML の印のあるページ 概念 {len(marked)} 枚・やり方 {len(practice)} 枚・"
+          f"アダプタ {len(form['interface'])} 枚・テストコード {len(form['tests'])} 枚・記録 {len(form['instances'])} 枚")
     return 0
 
 

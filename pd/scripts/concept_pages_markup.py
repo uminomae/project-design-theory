@@ -114,7 +114,7 @@ def expand(md):
             f = figs.get(fid) or {}
             if f.get("from_uml"):
                 (ROOT / f["image"].removeprefix("../")).write_text(uml_class_marks.draw(uml_class_marks.parse(md)), encoding="utf-8")
-        md = UML.sub("", md)
+    md = UML.sub("", md)  # どの種類のページの印も、公開の html には出さない
     md = FIVE.sub(lambda m: "\n" + (m.group(1) or "") + "\n" + FIVE_TOOLS, md, count=1)
     md = CP.sub("", md)
     used = []
