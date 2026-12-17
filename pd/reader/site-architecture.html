@@ -100,7 +100,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-architecture.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>このサイトのページの種類 <span class="reader-version" data-reader-version="1.035" title="版。直すたびに 0.001 上がります">ver. 1.035</span></h1>
+                <h1>このサイトのページの種類 <span class="reader-version" data-reader-version="1.036" title="版。直すたびに 0.001 上がります">ver. 1.036</span></h1>
             </header>
             <article class="reader-article prose-block">
 <p class="reader-summary__title" id="overview">概要</p>
@@ -184,52 +184,62 @@
 <li>ゲームワールドモデル：住む側（全員）から見た読みです。前の世界の記憶なしに生まれた人が、この世界の仕組みを手探りで知っていくための、世界の設定資料です。サイトの題材（心や感情の信号処理）が、その世界の物理法則やステータスの仕様に当たります。仕様はパッチで更新され、設定資料も追って直します。</li>
 </ul>
 <p>見方によって、この repo は三つのシステムの働きを同時に包んでいます。</p>
-<p>発達の段階ごとに、この章から持ち帰りやすいものです。段階の呼び名は、読み物「<a href="developmental-stages.html">自我の発達段階とは</a>」の表によります。右の列は Claude の推測です。</p>
-<div class="tablefit cols-2">
+<p>発達の段階ごとに、この章がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="developmental-stages.html">自我の発達段階とは</a>」の表によります。中の二列は Claude の推測です。どの段階の読みも、そのまま使えます。</p>
+<div class="tablefit cols-3">
 
 <div class="tablewrap"><table>
 <thead>
 <tr>
 <th>段階</th>
-<th>持ち帰りやすいもの</th>
+<th>どう読みそうか</th>
+<th>その読みで使える所</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td data-label="段階">衝動（2）</td>
-<td data-label="持ち帰りやすいもの">ゲームの語。いまの欲求に合うかどうか</td>
+<td data-label="どう読みそうか">ゲームの語が目に入り、いま欲しいものに役立つかで読む</td>
+<td data-label="その読みで使える所">気になった語を一つ覚えておくと、あとで別のページへの入口になる</td>
 </tr>
 <tr>
 <td data-label="段階">自己保護（2/3）</td>
-<td data-label="持ち帰りやすいもの">手に取れる武器と道具の棚</td>
+<td data-label="どう読みそうか">武器やスキル盗みを、勝つための道具や近道として読む</td>
+<td data-label="その読みで使える所">道具の棚として使える。どの道具が負けにくくするかを選ぶ手がかりになる</td>
 </tr>
 <tr>
 <td data-label="段階">順応（3）</td>
-<td data-label="持ち帰りやすいもの">名前を決まった型に置き換える、辞書の表</td>
+<td data-label="どう読みそうか">ゲームやアニメの語を、場にそぐわないと感じる。または、決まった型の対応表として受け取る</td>
+<td data-label="その読みで使える所">辞書の表を、ページの種類と名前の対応表として、そのまま使える</td>
 </tr>
 <tr>
 <td data-label="段階">専門家（3/4）</td>
-<td data-label="持ち帰りやすいもの">四つの見方（ナレッジタイプ・C4・UML・DITA）の、設計の描き方</td>
+<td data-label="どう読みそうか">C4 や UML の本来の描き方と比べ、たとえを不正確と見る</td>
+<td data-label="その読みで使える所">四つの見方の図は設計の語のまま残っているので、そちらを正として読める</td>
 </tr>
 <tr>
 <td data-label="段階">達成者（4）</td>
-<td data-label="持ち帰りやすいもの">自分のプロジェクトで使える道具と、その説明書</td>
+<td data-label="どう読みそうか">何の役に立つかで読み、使える道具とその説明書を探す</td>
+<td data-label="その読みで使える所">やり方・ライブラリ・テストコードを、自分のプロジェクトの道具・説明書・点検として使える</td>
 </tr>
 <tr>
 <td data-label="段階">多元（4/5）</td>
-<td data-label="持ち帰りやすいもの">三つの読み。見る側で、同じものが違って見えること</td>
+<td data-label="どう読みそうか">三つの読みを、見る人によってどれも等しく正しい見方として楽しむ</td>
+<td data-label="その読みで使える所">同じ repo が、見る側で別のシステムに見えることを確かめる例として使える</td>
 </tr>
 <tr>
 <td data-label="段階">戦略家（5）</td>
-<td data-label="持ち帰りやすいもの">三つの読みを、一つの体系として組む見方</td>
+<td data-label="どう読みそうか">三つの読みを、一つの体系に組み合わせる設計として読む</td>
+<td data-label="その読みで使える所">設計図書・武器供給・ゲームワールドモデルを、つないで使う地図として使える</td>
 </tr>
 <tr>
 <td data-label="段階">構成への気づき（5/6）</td>
-<td data-label="持ち帰りやすいもの">たとえも図も、部分の切り口であること</td>
+<td data-label="どう読みそうか">たとえも図も、言葉で切った部分の切り口として読む</td>
+<td data-label="その読みで使える所">切り口を替えながら、書かれていない一つのものを指す材料になる</td>
 </tr>
 <tr>
 <td data-label="段階">ユニティブ（6）</td>
-<td data-label="持ち帰りやすいもの">たとえそのものの冗談</td>
+<td data-label="どう読みそうか">たとえそのものを、冗談として受け取る</td>
+<td data-label="その読みで使える所">説明を読まずに、たとえだけで足りる</td>
 </tr>
 </tbody>
 </table></div>
