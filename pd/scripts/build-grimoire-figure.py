@@ -86,7 +86,7 @@ def convert(svg: str, d: dict, key: str, src_title: str) -> str:
         new = ident + FIGURES[key][2]
         svg = svg.replace(f'id="{ident}"', f'id="{new}"').replace(f"url(#{ident})", f"url(#{new})")
     svg = re.sub(r'aria-label="[^"]*"',
-                 f'aria-label="{src_title}の箱の名前を、魔導書の名前に置き換えた図。'
+                 f'aria-label="{src_title}の箱の名前を、魔導書での名前に置き換えた図。'
                  + "・".join(f"{k}は{v}" for k, v in d.items()) + '"', svg, count=1)
     return svg
 
