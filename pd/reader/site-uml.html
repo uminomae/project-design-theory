@@ -100,7 +100,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-uml.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>UML で見る：ファイルと使われ方 <span class="reader-version" data-reader-version="1.023" title="版。直すたびに 0.001 上がります">ver. 1.023</span></h1>
+                <h1>UML で見る：ファイルと使われ方 <span class="reader-version" data-reader-version="1.024" title="版。直すたびに 0.001 上がります">ver. 1.024</span></h1>
             </header>
             <article class="reader-article prose-block">
 <p class="reader-summary__title" id="overview">概要</p>
@@ -130,6 +130,57 @@
 
 <h3 id="使う標準の印">使う標準の印</h3>
 <div><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>印</th><th>付く語</th><th>定義（原文）</th><th>短く</th><th>このサイトで</th></tr><tr><td data-label="印"><code>«File»</code></td><td data-label="付く語">Artifact</td><td data-label="定義（原文）">A physical file in the context of the system developed.（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">作るシステムの中の、物理的なファイル</td><td data-label="このサイトで">—（下の四つの元）</td></tr><tr><td data-label="印"><code>«Document»</code></td><td data-label="付く語">Artifact</td><td data-label="定義（原文）">A human-readable file. Subclass of «File».（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">人が読むファイル</td><td data-label="このサイトで">公開の HTML の全部</td></tr><tr><td data-label="印"><code>«Script»</code></td><td data-label="付く語">Artifact</td><td data-label="定義（原文）">A script file that can be interpreted by a computer system. Subclass of «File».（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">計算機が解釈して動かすファイル</td><td data-label="このサイトで">ページが読み込む JavaScript</td></tr><tr><td data-label="印"><code>«Derive»</code></td><td data-label="付く語">Abstraction</td><td data-label="定義（原文）">Specifies a derivation relationship among model elements that are usually, but not necessarily, of the same type. A derived dependency specifies that the client may be computed from the supplier. …（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">相手から計算で作れる、という関係</td><td data-label="このサイトで">正本の md と雛形 → HTML</td></tr><tr><td data-label="印"><code>«Refine»</code></td><td data-label="付く語">Abstraction</td><td data-label="定義（原文）">Specifies a refinement relationship between model elements at different semantic levels, such as analysis and design. … The mapping may or may not be computable…（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">同じものを違う意味の段で書いた関係。計算で作れるとは限らない</td><td data-label="このサイトで">やさしく読む・まとめ、wiki</td></tr><tr><td data-label="印"><code>«Trace»</code></td><td data-label="付く語">Abstraction</td><td data-label="定義（原文）">Specifies a trace relationship between model elements or sets of model elements that represent the same concept in different models. … it is rarely computable and is usually informal.（<a href="https://www.omg.org/spec/UML/2.5.1/PDF">§22.3 表 22.1（680–682 頁）</a>）</td><td data-label="短く">同じ概念を別のモデルで表した関係。計算で作れることはまれ</td><td data-label="このサイトで">英語版・訳</td></tr></table></div></div><p>Usage に付く印（«Call»・«Create»・«Instantiate»・«Responsibility»・«Send»）は、操作や型の生成のためのもので、ページどうしには当てない。</p></div>
+
+<details id="fig-site-uml-uml-props" data-peek hidden><summary>六つの印の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（interface の印）</li>
+<li>約束（«interface»）の名：「UML の標準の印を、このサイトに当てる」</li>
+<li>操作：「付く語」「定義（原文）」「短く」「このサイトで」</li>
+<li>約束を満たすもの：「«File»」「«Document»」「«Script»」「«Derive»」「«Refine»」「«Trace»」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>六つの印の図</b> <a class="info-i" href="#fig-site-uml-uml-props" aria-label="六つの印の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-site-uml-uml" data-zoom data-zoom-title="六つの印の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 578" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» UML の標準の印を、このサイトに当てるの図。操作は四つ：付く語・定義（原文）・短く・このサイトで。«File»・«Document»・«Script»・«Derive»・«Refine»・«Trace» の六つの印が、点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="380" y="20" width="440" height="208" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">UML の標準の印を、このサイトに当てる</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">付く語()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">定義（原文）()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">短く()</text>
+<text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">このサイトで()</text>
+<path d="M600.0,244 L600.0,486.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M540.0,326.0 L600.0,326.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="298" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="333" font-size="18" text-anchor="middle" fill="#0f172a">«File»</text>
+<path d="M660.0,326.0 L600.0,326.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="298" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="333" font-size="18" text-anchor="middle" fill="#0f172a">«Document»</text>
+<path d="M540.0,406.0 L600.0,406.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="378" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="413" font-size="18" text-anchor="middle" fill="#0f172a">«Script»</text>
+<path d="M660.0,406.0 L600.0,406.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="378" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="413" font-size="18" text-anchor="middle" fill="#0f172a">«Derive»</text>
+<path d="M540.0,486.0 L600.0,486.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="458" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="493" font-size="18" text-anchor="middle" fill="#0f172a">«Refine»</text>
+<path d="M660.0,486.0 L600.0,486.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="458" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="493" font-size="18" text-anchor="middle" fill="#0f172a">«Trace»</text>
+<path d="M590.0,244 L600.0,228 L610.0,244 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="558" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>UML の標準の印を、このサイトに当てる約束と、それを満たす六つの印（表から描いた図）</figcaption>
+</figure>
 
 </div></details><details class="sec" id="判断の基準"><summary><h2 class="sec-h2">判断の基準</h2></summary><div class="secbody">
 <div><p>一枚ごとに、下の基準を全部当て、当たる分類をすべて書き出します。UML は面ごとに別の向きから描くので、一枚が面をまたいで重なるのはふつうです。</p></div>
