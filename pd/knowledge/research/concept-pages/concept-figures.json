@@ -1012,6 +1012,27 @@
       "zoom_title": "経営学の考え方を当てる図"
     },
     {
+      "id": "method-frameworks-uml",
+      "page": "method-frameworks",
+      "anchor": "READER-method-frameworks.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-method-frameworks.md の UML の印と箇条・表"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-method-frameworks.svg",
+      "alt": "経営学の分析の枠組みを使うときの図。使う前の制約は「枠組みの答え（象限の名や、勧める打ち手）をそのまま結論にしない」。使うときの条件は二つ：いつ・どう。確かめる場合は、点検する面の 4 つ：組織の中や人の側・進み具合を何で測るか・外の環境や市場・関わる人（顧客）が何を求めているか。",
+      "caption": "使う前の制約・使うときの条件・確かめる場合（章の箇条と表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と箇条から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印・箇条を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "枠組みの使い方の図"
+    },
+    {
       "id": "love-trajectory-uml",
       "page": "love-trajectory",
       "anchor": "READER-love-trajectory.md の UML の印の近く（段 6・ページに開いて置く）",
@@ -1745,6 +1766,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "十の型の図"
+    },
+    {
+      "id": "witness-and-code-uml",
+      "page": "witness-and-code",
+      "anchor": "READER-witness-and-code.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-witness-and-code.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-witness-and-code.svg",
+      "alt": "«interface» 自己の置き場所の図。操作は二つ：見る働きをどこに置くか・後退をどこで止めるか。スミス・マース・渡部と米澤・Smalltalk-80・ワンドとフリードマン・不動点定理・フォン・ノイマン・トンプソン・シュミットフーバー・サンドベッド＝スミスほか・イデイほか・カビほか・リマノフスキとブランケンブルク・ボンガードほか・サンほか・谷・リンゼイの十七の論が、点線と白い三角で、この約束を満たす。",
+      "caption": "自己の置き場所の約束と、それを満たす計算の論（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "計算の論の図"
     }
   ]
 }

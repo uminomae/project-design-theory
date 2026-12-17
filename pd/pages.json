@@ -266,7 +266,13 @@
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
-   "calls": []
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
+    "https://uminomae.github.io/project-design-theory/cs/sources.html",
+    "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+   ]
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/cs/evidence/themes/TH-001-wave-vortex-ontology/sources/ref08_kelvin-1867_on-vortex-atoms_zapatopi.html",
@@ -291,7 +297,9 @@
    "authorship": "pjdhiro-view",
    "status": "draft",
    "version": null,
-   "parents": [],
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/cs/"
+   ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
@@ -316,7 +324,11 @@
    "status": null,
    "version": null,
    "parents": [],
-   "calls": []
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
+    "https://uminomae.github.io/project-design-theory/cs/sources.html"
+   ]
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
@@ -328,8 +340,14 @@
    "authorship": "pjdhiro-view",
    "status": null,
    "version": null,
-   "parents": [],
-   "calls": []
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/cs/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages-en.html",
+    "https://uminomae.github.io/project-design-theory/cs/sources.html"
+   ]
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
@@ -377,7 +395,9 @@
    "authorship": "claude-own",
    "status": null,
    "version": null,
-   "parents": [],
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/cs/"
+   ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/"
    ]
@@ -1258,6 +1278,7 @@
    "version": "1.050",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -3077,6 +3098,7 @@
    "version": "1.394",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -3322,7 +3344,7 @@
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "status": "draft",
-   "version": "1.019",
+   "version": "1.020",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html"

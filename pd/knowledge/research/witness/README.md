@@ -74,18 +74,64 @@
 - 版・確かめ先：大学のサーバー（cyut.edu.tw）の教員の個人の頁に、2001 年版（Shambhala）の序と本文の抜き書きがある。https://www.cyut.edu.tw/~fmlee/To_become_Buddha/No_Boundary/No_Boundary.html （2013-11-09 更新と頁にある）。抜き書きで、「…」で途中を飛ばしている。写しは本体の `.cache/raw/witness/W_wilber_no-boundary_cyut-notes.html`。
 - 照合の状態：未照合（上げた人の分からない写しで読んだ。大学の教員の頁の抜き書きで、権利は未確認。章と頁は分からない）。公開の文には使わない。
 - 読んだ所（未照合のまま控える）：統一意識の章に当たる所で、ラマナを引いて、体・願い・心は知られ、見られ、目撃されるので「the absolute Witness」ではない、と書き、続けて、見るものはどれも見る者ではない、なぜなら見るものすべてが見る者だから、と結ぶ。分離した見る者が見つからないことを、聴く者は聴けない、などの例で書く。
-- 読み：1-1・1-2 と同じ、外していく動きと、見る者が見つからず世界と一つになる動きが、1979 年の本にもうある（写しの範囲で）。外していく否定の並びを、ウィルバーはラマナに帰している。ラマナの側の本文は 2-5 で確かめた。
+- 追記（2026-12-18）：のちに 1981 年版（Shambhala）の頁を Internet Archive のプレビューで読み、ラマナの段は pp.56–57 にあることを確かめた（1-6）。抜き書きの文は版の文と合う。
+- 読み：1-1・1-2 と同じ、外していく動きと、見る者が見つからず世界と一つになる動きが、1979 年の本にもうある。外していく否定の並びを、ウィルバーはラマナに帰している。ラマナの側の本文は 2-5 で確かめた。
 
 ### 1-5. 本で読めていないもの
 
 | 本 | 状態 | 残っていること |
 |---|---|---|
-| *No Boundary*（1979・2001 版） | 未照合（書籍） | 1-4 の抜き書きの文を、版の頁で確かめる |
+| *No Boundary*（1979・2001 版） | pp.54–57 は本文照合済（1981 年版。1-6）。ほかは未照合（書籍。Internet Archive の貸し出し） | 2001 年版の頁との対応 |
 | *The Eye of Spirit*（1997） | 未照合（書籍） | 1-2 の抜粋は本文照合済。本の章の名と頁は未確認 |
-| *One Taste*（1999） | 未照合（書籍） | 1-1 の連載の文が、本のどの日付の項にあるか |
+| *One Taste*（1999） | pp.58–59 は本文照合済（1-6）。ほかは未照合（書籍。Internet Archive の貸し出し） | 1-1 の連載の文が、本のどの日付の項にあるか |
 | *The Simple Feeling of Being*（2004。目撃者の文を集めた本と言われる） | 未照合（書籍） | 中身は確かめていない |
 | *Integral Psychology*（2000）・*Integral Spirituality*（2006） | 未照合（書籍） | 目撃者を、状態・段階のどこに置くか |
 | 著者のサイト（`wilber.shambhala.com`）の Wayback の写し | 未照合（確認画面） | 2026-12-18 は Internet Archive が止まっていた（「Temporarily Offline」）。次に、CDX で `witness` を含む頁を探す |
+
+### 1-6. ウィルバーが目撃者の段で引いている原典と人
+
+ウィルバーは、目撃者の段で、誰の文を引いているか。本の頁で確かめた。Internet Archive の本の頁（貸し出しの本で、検索に当たった頁の前後だけ、ログインなしのプレビューで読める）と、本の中の検索の断片で読んだ（2026-12-18、ブラウザで開いた）。
+
+| 本と頁 | 読めた形 | 引いている先 | ウィルバーの文 |
+|---|---|---|---|
+| *No Boundary*（Shambhala 1981。初版は Center Publications 1979）pp.54–57 | 頁のプレビューで本文を読んだ | シャンカラ（注なし。名だけ） | 「Thus Shankara, master of Vedanta Hinduism, would say, 'There is a self-existent Reality, which is the basis of our consciousness of ego. That Reality is the Witness of the three states of consciousness [waking, dreaming, sleeping], and is distinct from the five bodily coverings. That Reality is the Knower in all states of consciousness. It is aware of the presence or absence of the mind. This is Atman, the Supreme Being, the ancient.'」（p.54） |
+| 同 p.54–55 | 同 | 「Zen Master Shibyama」（頁の綴り。柴山全慶と見込むが確かめていない）・栄西 | 実在は「Absolute Subjectivity」で、対象にも概念にもならない、という引用 |
+| 同 p.56 | 同 | 老子（名だけ）、ラマナ | 「most mystics therefore proceed with something like the following from Sri Ramana Maharshi: 'The gross body which is composed of the seven humors, I am not; the five sense organs which apprehend their respective objects, I am not; even the mind which thinks, I am not.'」。続けて「As Ramana pointed out」として、知られるものは知る者でない、見られるものは見る者でない、目撃されるものは「the absolute Witness」でない、と並べる（pp.56–57） |
+| 同 p.57 | 同 | 楞伽経（名だけ） | 見る者を探す向きが裏返ることを「a turning about in the deepest seat of consciousness」と呼ぶ |
+| 同 p.159（読書の案内） | 本の中の検索の断片だけ | ラマナの英訳の本 | 「For the Hindu approach, one can do no better than the illustrious Sri Ramana Maharshi.」として、Osborne 編 *The Collected Works of Ramana Maharshi*（Rider 1959）と *Teachings of Ramana Maharshi*（Rider 1962）を挙げる |
+| *One Taste*（Shambhala 1999）pp.58–59（3 月 11 日の項） | 頁のプレビューで本文を読んだ | ラマナ・荘子 | 夢の中でラマナの前に座り、自己探究（「Who am I?」）は「the pure and ever-present Witness」を探すもので、努力でなく、もう気づいていると気づくだけ、と言う。「Ramana called this deep witnessing (or constant consciousness) the I-I」（文字に起こした層では「TI」と崩れている）。「Vedanta emphasizes the I-I, Buddhism emphasizes no I, but they are both pointing to pure, nondual, unqualifiable Emptiness」。荘子の鏡の句を英訳で引く |
+| *The Spectrum of Consciousness*（Theosophical Publishing House 1977）pp.82–83 | 頁のプレビューで本文を読んだ | ラマナ（注 8） | 「Absolute Subjectivity or Witness within each of us」と書き、「Sri Ramana Maharshi puts it thus」として、自己は「Ultimate Seer」で、ほかは対象だが、主客の関係は相対の面にだけあり、絶対では消える、という文を引く |
+| 同 p.84 | 本の中の検索の断片だけ | （p.84 の引用の帰属は読めていない） | 「Now I shall tell you the nature of this Absolute Witness. … There is a self-existent Reality, which is the basis of our consciousness of ego. That Reality is the Witness of the states of ego consciousness and the bodily coverings.…」。同じ章の注の頁（p.103）に「After Shankara, Crest-Jewel of Discrimination. Prabhavananda,」の断片がある。どの注番号かは読めていない |
+| *The Eye of Spirit*（Shambhala 1997） | 本の中の検索 | ラマナは p.62 の伝統の並び（と索引）にだけ出る | 目撃者の章（1-2）で引くのは、プロティノス・エックハルト・龍樹・イェシェ・ツォギェル・ゾクチェン・荘子 |
+
+照合の状態：*No Boundary* pp.54–57 と *One Taste* pp.58–59 と *The Spectrum of Consciousness* pp.82–83 は、本文照合済（Internet Archive の本の頁のプレビューで読んだ。検索に当たった頁の前後だけ）。p.159・p.84・p.103 と *The Eye of Spirit* は、未照合（書籍。Internet Archive の貸し出しで、本の中の検索の断片だけ）。
+
+#### 引かれた先の原典
+
+1. シャンカラとされる文の出所：『ヴィヴェーカ・チューダーマニ』（Vivekacūḍāmaṇi、「識別の頂きの宝珠」）124–126
+   - 英訳の出所：Swami Prabhavananda & Christopher Isherwood, *Shankara's Crest-Jewel of Discrimination*（Vedanta Press 1947）p.62。本の中の検索の断片で、ウィルバーの文の前半と同じ文が出る（「There is a self-existent Reality, which is the basis of our consciousness of ego. That Reality is the witness of the three states of our consciousness, and is distinct from the five bodily coverings.」）。未照合（書籍。Internet Archive の貸し出しで、断片だけ）。「This is Atman, the Supreme Being, the ancient」の後半が同じ頁にあるかは読めていない。
+   - サンスクリットの本文：Swami Madhavananda 訳 *Vivekacūḍāmaṇi of Śrī Śaṅkarācārya*（Advaita Ashrama、第 14 刷 1995）を Ambuda（サンスクリットの公開の文庫）が文字に起こしたもの。https://ambuda.org/proofing/vivekcuuddaamnnih-aangglaanuvaadshith/download/text 。同じ訳の第 8 版（1970）を Internet Archive の走査で見て、英訳の文と詩節の番号が同じことを確かめた（https://archive.org/details/vivekachudamani-1970 。上げた人は分からない）。
+     - 125：「asti kaścit svayaṃ nityam ahaṃpratyayalambanaḥ | avasthātrayasākṣī san pañcakośavilakṣaṇaḥ」（アンブダの文字はデーヴァナーガリー。ローマ字は Claude が写した）
+       - Madhavananda：「There is some Absolute Entity, the eternal substratum of the consciousness of egoism, the witness of the three states, and distinct from the five sheaths or coverings」
+     - 126：目覚め・夢・深い眠りで起きることのすべてを知り、知性（buddhi）とその働きの有る無しを知る、「This is That」。Madhavananda の注は、この詩節を、ケーナ 1.6 とブリハッド・アーラニヤカ 3.4.2 の趣旨をまとめたもの、とする。
+     - 127：「yaḥ paśyati svayaṃ sarvaṃ yaṃ na paśyati kaścana」（自らすべてを見て、誰にも見られない）
+   - 照合の状態：本文照合済（Ambuda の文字と、1970 年版の走査。どちらも Madhavananda 訳）。この本の作者をシャンカラとすることには異論がある、と言われるが、その議論は確かめていない。ここでは「ウィルバーがシャンカラの文として引いた本」とだけ書く。
+2. ラマナの否定の並びの出所：『私は誰か（Nan Yar?）』問 1・問 2（2-5 の版）
+   - 問 1：「The gross body which is composed of the seven humours (dhatus), I am not; the five cognitive sense organs, … which apprehend their respective objects, … I am not; … even the mind which thinks, I am not」。ウィルバーの p.56 の引用は、この文から途中を省いた形と同じ語で合う。ウィルバーがどの訳から引いたかは、頁に書かれていない（読書の案内は Osborne 編の本を挙げる）。
+   - 問 2：「not this」「not this」と外したあとに残る気づき（Awareness）が「私」だ、と答える。
+   - 「I-I」：『私は誰か』では、問 9 に「Even if one thinks constantly 'I-I', one will be led to that place」と、「私」の思いが起こる所へ導く唱え方として出る。目撃を「I-I」と呼ぶ、というウィルバーの言い方の出所は、ラマナの別の作（『ウパデーシャ・サーラ』20 など）と見込むが、アーシュラマの版で確かめていない。
+3. 禅の師（Shibyama）・栄西・老子・楞伽経・荘子は、ここでは原典までたどっていない（4 の表）。
+
+#### ウィルバーの言い方と、引いた先の言い方（Claude の整理）
+
+| ウィルバー | 引いた先 | 同じ所 | ウィルバーが足した所 |
+|---|---|---|---|
+| 目撃者は三つの状態の目撃者で、自我の意識の土台（*No Boundary* p.54） | ヴィヴェーカ・チューダーマニ 125（avasthātrayasākṣī・ahaṃpratyayalambana） | 語と順は、Prabhavananda の英訳のまま。[waking, dreaming, sleeping] の補いは、126 の詩節に同じ三つがある | 「Inner Witness」「Absolute Subjectivity」と呼び、禅の師の言い方と同じ並びに置く |
+| 体・感覚・心は私でない（p.56） | 『私は誰か』問 1・問 2 | 否定の並びは同じ語 | 否定の理由を「知られるものは知る者でない、見られるものは見る者でない」と、見る・見られるの言い方にそろえ、「the absolute Witness」の語で結ぶ（ラマナの問 1・問 2 の本文に witness の語は無い） |
+| 見る者は見られない（p.56「As the absolute Seer, it could never be seen」） | ヴィヴェーカ・チューダーマニ 127、ブリハッド・アーラニヤカ 3.4.2 | 見る者は見られない、の形は同じ | ― |
+| 見る者を探しても対象として見つからない。見るものすべてが見る者だから。内と外は二つでない（pp.57 以降） | 楞伽経の「転依」の語（名だけ） | ― | 外していく道を、見る者が世界と一つになる所まで続ける。目撃者の段と統一意識の段を一つの道に並べるのは、引いた先の文には無く、ウィルバーの組み立て |
+| 目撃が、目覚め・夢・眠りを通して途切れずに続く。酒や緊張で途切れる（*One Taste* p.58） | ヴィヴェーカ・チューダーマニ 126（三つの状態を知る） | 三つの状態を通して在る、は同じ | 自分の体験の記録として、続く・途切れる・練習で安定する、と書く |
+| ヴェーダーンタは「I-I」、仏教は「no I」を強調するが、指すものは同じ（*One Taste* p.59） | ― | ― | 二つの伝統を一つの指すものにまとめるのは、ウィルバーの見立て |
 
 ## 2. 語の来歴：sākṣin と witness
 
@@ -153,11 +199,34 @@
 - 読み：止観とはの、観る者が見つからない所（智顗）と、聴いている者を指さす所（臨済）に、ウィルバーの二つの動きを並べると、外していく段は指さす側に、目撃者が消える段は見つからない側に近く見える。当てはめで、原典はこの対応を言っていない。
 - 読み：O'Fallon の 6.5 の取り違え（目撃している位置を非二元の目覚めと取り違える）は、ウィルバーの、目撃者に休む段と、目撃者が消える段を分けて読むときの手がかりになるかもしれない。
 
+### 3-2. 目撃者と自己：同じとする原典と、分ける原典（確かめた文の並び）
+
+目撃者（見る側）を、自己（アートマン・本当の自己・「私」）と同じものとして書くか、分けて書くか。確かめた原典の文を、事実として並べる。「自己」の語は、原典ごとに指すものが違う。そこで、同じとする原典も、多くは「私」の思い（ahaṃ・ahaṃkāra・小さな自我）を、見られる側に別に置いている。
+
+| 原典 | 目撃者と自己 | 確かめた文 |
+|---|---|---|
+| シュヴェーターシュヴァタラ 6.11 | 同じとする | 一つの神を「sarvabhūtāntarātmā」（すべての生きものの内なる自己）で「sākṣī」と書く（`../self-and-anatta/README.md` §5-3） |
+| ヴィヴェーカ・チューダーマニ 125–126 | 同じとする。「私」の思いは別に置く | 三つの状態の目撃者を、自我の意識の土台（ahaṃpratyayalambana）とし、126 で「This is That」と結ぶ（1-6） |
+| シャンカラ『ウパデーシャ・サーハスリー』 | 同じとする。「私」の思いは見られる側 | 18.26 でアートマンを sākṣī と書き、15.16 で「私」の思いはアートマンの性質でないとし、18.94 で ahaṃkartṛ を目撃者に見られる側に置く（同 §5-3） |
+| サーンキヤ・カーリカー 19 | 目撃者はプルシャ。ahaṃkāra は見られる側（プラクリティ） | `../witness-and-code/SURVEY-C-east.md` §1 |
+| ラマナ『私は誰か』問 2 | 同じとする | 外したあとに残る気づき（Awareness）を「that I am」と言う（2-5） |
+| デイクマン | 同じとする。self は見られる側 | 「I」は気づきで、self は見られる側（3 の表・`../witness-and-code/SURVEY-D-west.md` §7） |
+| ACT（Zhang…Hayes 2017） | 観察者としての自己の感覚 | 「a sense of self as an observer」（2-6） |
+| ウィルバー | 同じとする。小さな自我は見られる側。最後は目撃者も消える | 「the true Seer, the real Self, the pure Witness」（1-1）、「the pure Self or transpersonal Witness」（1-2）。目撃者は見るものに溶けて消える（1-2）。仏教は「no I」を強調する、とウィルバー自身が書く（1-6） |
+| 『無我相経』（SN 22.59） | 自己を立てない | 色・受・想・行・識のどれも「これは私の自己ではない」と見る。目撃者を自己として立てる文は、この経には無い（`../self-and-anatta/README.md` §3） |
+
+- この表は、比べる所に事実として置く。どの原典が正しいかは決めない。
+- 無我相経の行は「目撃者を自己でないとする」とは書いていない。この経は目撃者を立てていない。
+
 ## 4. 未確認の一覧
 
 | 対象 | 状態 | 残っていること |
 |---|---|---|
-| ウィルバーの本（*No Boundary*・*The Eye of Spirit*・*One Taste*・*The Simple Feeling of Being*・*Integral Psychology*） | 未照合（書籍） | 1-5 の表 |
+| ウィルバーの本（*No Boundary*・*The Eye of Spirit*・*One Taste*・*The Simple Feeling of Being*・*Integral Psychology*） | 一部だけ本文照合済（1-6） | 1-5 の表 |
+| *The Spectrum of Consciousness* p.84 の引用の帰属と、p.103 の注の番号 | 未照合（書籍。Internet Archive の貸し出し） | p.84 の「Absolute Witness」の文を誰の文として引いたか。p.103 の「After Shankara, Crest-Jewel of Discrimination」がその注か |
+| Prabhavananda & Isherwood 1947 p.62 の後半（「This is Atman, the Supreme Being, the ancient」） | 未照合（書籍。Internet Archive の貸し出し） | ウィルバーの引用の後半が、同じ訳の同じ頁にあるか |
+| ラマナが目撃を「I-I」と呼んだ所 | 確かめていない | 『ウパデーシャ・サーラ』20 などを、アーシュラマの版で読む |
+| ウィルバーが引いた禅の師（Shibyama）・老子・楞伽経・荘子の原典 | 確かめていない | ウィルバーの英訳の出所と、漢文・サンスクリットの本文 |
 | 著者のサイトの Wayback | 未照合（確認画面） | Internet Archive が止まっていた。戻ったら CDX で引く |
 | アサジョーリ 1965 | 二次資料のみ | 本は貸出だけの見込み。脱同一化の練習の原文 |
 | Max Müller 訳 シュヴェーターシュヴァタラ 6.11（*Sacred Books of the East* 15, 1884） | 未照合（確認画面） | sacred-texts.com が Cloudflare で止めた。Internet Archive が戻ったら `_djvu.txt` で読む |
