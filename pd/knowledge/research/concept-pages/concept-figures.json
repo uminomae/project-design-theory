@@ -738,6 +738,27 @@
       "zoom_title": "般若心経のクラス図"
     },
     {
+      "id": "witness-definition",
+      "page": "witness",
+      "anchor": "READER-witness.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）。下書きで、まだ組み立てに入れていない",
+      "purpose": "目撃者の形を一枚で見せる：思いや感じを見るが、それ自体は対象にならない見る側、という点と、言い方の系譜",
+      "prompt": null,
+      "inputs": [
+        "READER-witness.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-witness-definition.svg",
+      "alt": "目撃者のクラス図。性質は二つ：思い・感じ・体・世界を見る。目撃者そのものは対象にならない。言い方の下位は、ウパニシャッド・サーンキヤ・シャンカラ・ウィルバー・心理学。見る者と見られるものの関係は、分けておく形と二つでない形。One Taste・止観につながる。制約：特別な体験や、到達する状態と読まない。",
+      "caption": "目撃者を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "目撃者のクラス図"
+    },
+    {
       "id": "empathy-definition",
       "page": "empathy",
       "anchor": "READER-empathy.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
