@@ -201,6 +201,60 @@
       "format": "uri"
      },
      "description": "本文からリンクで呼ぶ、ほかの公開のページ"
+    },
+    "adapts": {
+     "$ref": "#/$defs/adapts",
+     "description": "<meta name=\"pd-adapts-from\"> と <meta name=\"pd-adapts-to\">。アダプタが何（元）を何（先）へつなぐか。設計図書 §8.7"
+    },
+    "itemAdapters": {
+     "type": "object",
+     "description": "<meta name=\"pd-adapts-items\"> が指す JSON の、種類がアダプタの項目ごとの元と先。設計図書 §8.7",
+     "properties": {
+      "source": {
+       "type": "string"
+      },
+      "items": {
+       "type": "array",
+       "items": {
+        "allOf": [
+         {
+          "$ref": "#/$defs/adapts"
+         }
+        ],
+        "properties": {
+         "id": {
+          "type": "string"
+         },
+         "title": {
+          "type": "string"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "adapts": {
+   "type": "object",
+   "required": [
+    "from",
+    "to"
+   ],
+   "properties": {
+    "from": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "元。公開のページなら URL、ほかは名"
+    },
+    "to": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "先。公開のページなら URL、ほかは名"
     }
    }
   }

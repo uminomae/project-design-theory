@@ -12,6 +12,13 @@
     "まとめのページの並べ替え（2026-12-07）：日本語の言葉（summary が false でないもの）は yomi（ひらがなの読み）を持ち、五十音順に使う。言葉ごとの最終更新の日付は JSON に持たず、組んだ写し rendered/word-<id>.md の git の履歴から取る（未コミットの直しがあれば今日）。載っているページは、正本 md の <!--WORD-TABLE:id--> と、小窓で呼ぶ印 <!--WORD-PEEK:id-->・<!--WORD-PEEKS:id,id-->（Love駆動開発ほか）から拾う。概念ページは concept-pages.json の words から引く。",
     "words の一項目ずつは、アダプタ（kind: adapter・2026-12-18）。一般の語（標準ライブラリ。たとえば「計画」）に、外の論の自我の発達段階（外部ライブラリ）を当てて、このサイト用に訳す。アダプタを md のページでなく JSON の項目に持ち、まとめのページ（目次）が畳んで並べる。図は pd/scripts/uml_form_marks.py が、正本 md の interface の印とこの項目から描く。"
   ],
+  "adapts": {
+    "_about": "words の種類がアダプタの項目ごとの、元と先（2026-12-18）。元は全部の項目で同じ。先は項目の page の概念ページ（無ければ term）。ページの一覧 pd/pages.json が拾う",
+    "from": [
+      "reader/developmental-stages.html"
+    ],
+    "to": "page"
+  },
   "sources": {
     "cg2013": {
       "cite": "Cook-Greuter (2013)",

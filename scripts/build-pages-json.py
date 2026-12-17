@@ -10,6 +10,7 @@
 - 版：題の隣の版（data-reader-version。pd/scripts/reader_version.py が生成で書く）。版の無いページは null。
 - 呼ぶ先（calls）：本文（article、無ければ main、無ければ body）から、ほかの公開のページへのリンク。
 - 親（parents）：目次（map）のページのうち、このページを呼ぶもの。
+- 元と先（adapts・itemAdapters）：アダプタの head の pd-adapts-from・pd-adapts-to と、目次の pd-adapts-items が指す JSON から（2026-12-18）。
 - ほかの一覧との役の違い：docs/page-ledger.md は作業者向けの状態の台帳、pd/llms.txt は LLM 向けの散文の案内、
   pd/src/content/search-index.json はサイト内検索の索引。
 
@@ -130,7 +131,16 @@ def schema():
                     "version": {"type": ["string", "null"], "description": "題の隣の版（ver. 1.xxx の数）。null は版の無いページ"},
                     "parents": {"type": "array", "items": {"type": "string", "format": "uri"}, "description": "このページを呼ぶ目次（map）のページ"},
                     "calls": {"type": "array", "items": {"type": "string", "format": "uri"}, "description": "本文からリンクで呼ぶ、ほかの公開のページ"},
+                    "adapts": {"$ref": "#/$defs/adapts", "description": "<meta name=\"pd-adapts-from\"> と <meta name=\"pd-adapts-to\">。アダプタが何（元）を何（先）へつなぐか。設計図書 §8.7"},
+                    "itemAdapters": {"type": "object", "description": "<meta name=\"pd-adapts-items\"> が指す JSON の、種類がアダプタの項目ごとの元と先。設計図書 §8.7",
+                                     "properties": {"source": {"type": "string"}, "items": {"type": "array", "items": {
+                                         "allOf": [{"$ref": "#/$defs/adapts"}], "properties": {"id": {"type": "string"}, "title": {"type": "string"}}}}}},
                 },
+            },
+            "adapts": {
+                "type": "object", "required": ["from", "to"],
+                "properties": {"from": {"type": "array", "items": {"type": "string"}, "description": "元。公開のページなら URL、ほかは名"},
+                               "to": {"type": "array", "items": {"type": "string"}, "description": "先。公開のページなら URL、ほかは名"}},
             },
         },
         "type": "object",
@@ -162,6 +172,7 @@ def pages():
             "authorship": meta(s, "pd-knowledge-authorship"),
             "status": meta(s, "pd-page-status"),
             "version": ver.group(1) if ver else None,
+            "_from": meta(s, "pd-adapts-from"), "_to": meta(s, "pd-adapts-to"), "_items": meta(s, "pd-adapts-items"),
         })
         raw[u] = body_part(s)
     known = {r["url"] for r in recs}
@@ -178,9 +189,40 @@ def pages():
     maps = [r for r in recs if r["knowledgeType"] == "map"]
     for r in recs:
         r["parents"] = sorted(m["url"] for m in maps if r["url"] in m["calls"])
+    # 元と先（2026-12-18）：アダプタは head の pd-adapts-from・pd-adapts-to（「 | 」で区切る。サイトの道ならその URL、ほかは名）。
+    # JSON の項目のアダプタは、目次のページの pd-adapts-items が指す JSON の adapts（元は共通、先は項目の page）
+    def side(v, who):
+        out = []
+        for x in (y.strip() for y in v.split("|")):
+            if x.endswith((".html", "/")):
+                u = url_of("pd/" + x if not x.startswith(("cs/", "as/", "ks/")) else x)
+                if u not in known:
+                    sys.exit(f"{who}：元と先の道が、公開のページに無い：{x}")
+                out.append(u)
+            elif x:
+                out.append(x)
+        return out
+    for r in recs:
+        f, t, it = r.pop("_from"), r.pop("_to"), r.pop("_items")
+        if r["knowledgeType"] == "adapter" and not (f and t):
+            print(f"知らせ：{r['path']}：アダプタなのに、head に pd-adapts-from・pd-adapts-to が無い", file=sys.stderr)
+        if f or t:
+            r["adapts"] = {"from": side(f or "", r["path"]), "to": side(t or "", r["path"])}
+        if it:
+            d = json.load(open(os.path.join(REPO, it), encoding="utf-8"))
+            a = d["adapts"]
+            fr = side(" | ".join(a["from"]), it)
+            items = []
+            for w in d["words"]:
+                if w.get("kind") != "adapter":
+                    continue
+                pg = "reader/%s.html" % w.get(a["to"], "")
+                items.append({"id": w["id"], "title": w["title"], "from": fr,
+                              "to": side(pg, it) if url_of("pd/" + pg) in known else [w["term"]]})
+            r["itemAdapters"] = {"source": it, "items": items}
     recs.sort(key=lambda r: r["url"])
     keys = ["url", "path", "title", "lang", "knowledgeType", "knowledgePlace", "authorship", "status", "version", "parents", "calls"]
-    return [{k: r[k] for k in keys} for r in recs]
+    return [{**{k: r[k] for k in keys}, **{k: r[k] for k in ("adapts", "itemAdapters") if k in r}} for r in recs]
 
 
 def render():
