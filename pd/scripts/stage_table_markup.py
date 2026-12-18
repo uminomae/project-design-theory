@@ -4,7 +4,7 @@
 - <!--WORD-TABLE:id-->：言葉ごとの表（words[id]）。「段階 | 根拠にした原典の記述 | 受け取られ方（推測）」の三列で、
   行ごとに根拠と推測を一対にする。表を包む div と、特記事項（notes）の畳みも、ここで組む。
 - <!--STAGE-FEATURES-->：段階の特徴（features。段階ごとに面の箇条で並べ、段階ごとに閉じた畳みにする）。本文に置くのはまとめのページの
-  一か所だけで、ほかからは小窓（mind-state-words.html#stage-features）で呼ぶ。段階へは #stage-features-<段階の id> で跳べる。
+  一か所だけで、ほかからは小窓（stage-descriptions.html#stage-features。2026-12-19 に心の状態の言葉から一枚に分けた）で呼ぶ。段階へは #stage-features-<段階の id> で跳べる。
 - <!--MIND-STATE-SUMMARY-->：まとめのページ。日本語の言葉の表を、言葉ごとに畳んで並べる（表と特記事項）。
 - <!--STAGE-TABLE:名前-->：推測の無い段階の表（tables[名前]）。表を包む div は正本 MD の側に書く。
 - <!--WORD-PEEK:id-->・<!--WORD-PEEKS:id,id-->（2026-12-07・Love駆動開発）：まとめのページの言葉の表を小窓で開くリンク。
@@ -143,7 +143,7 @@ def _page_title(page):
 
 FEATURES = "<!--STAGE-FEATURES-->"
 WORD = re.compile(r"<!--WORD-TABLE:([a-z0-9-]+)-->")
-FEATURES_URL = "mind-state-words.html#stage-features"
+FEATURES_URL = "stage-descriptions.html#stage-features"
 COMMON_NOTE = "段階の上下は、優劣ではありません"
 
 TXT = {
@@ -334,7 +334,7 @@ def basis_ref_cell(ids, stage, data, lang):
             continue
         # 小窓には、指した記述の一段上（その段階のその面の記述の全部）を出し、指した記述に印を付ける（data-peek-mark）。
         # 読む人が、前後を見ながら番号で探して読めるように（2026-12-11・pjdhiro）
-        links = "・".join(f'<a href="mind-state-words.html#sf-{stage}-{key}" data-peek-remote data-peek-mark="sf-{i}">'
+        links = "・".join(f'<a href="stage-descriptions.html#sf-{stage}-{key}" data-peek-remote data-peek-mark="sf-{i}">'
                           f'{nums[i]} {items[i]["label"]}</a>' for i in g)
         lis.append(f'<li><span class="cell-list__k">{ja if lang == "ja" else en}</span>{links}</li>')
     return '<ul class="cell-list cell-list--basis">' + "".join(lis) + "</ul>"
