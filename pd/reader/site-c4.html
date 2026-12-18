@@ -52,7 +52,7 @@
     <meta name="twitter:title" content="C4 で見る：何が何に入り、どこで動くか">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-16">
-    <meta property="article:modified_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-16",
-          "dateModified": "2026-12-17",
+          "dateModified": "2026-12-18",
                     "about": [{"@type": "Thing", "name": "C4 で見る：何が何に入り、どこで動くか"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "サイトの作り手。見方を立て、採否を判定する"},
@@ -96,13 +96,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>図と表は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2026-12-17<br>
+                <b>図と表は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2026-12-18<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-c4.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>C4 で見る：何が何に入り、どこで動くか <span class="reader-version" data-reader-version="1.020" title="版。直すたびに 0.001 上がります">ver. 1.020</span></h1>
+                <h1>C4 で見る：何が何に入り、どこで動くか <span class="reader-version" data-reader-version="1.021" title="版。直すたびに 0.001 上がります">ver. 1.021</span></h1>
             </header>
             <article class="reader-article prose-block">
 <p class="reader-summary__title" id="overview">概要</p>
@@ -119,7 +119,7 @@
 <div><p>C4 はソフトウェアの設計を描く方法です。このサイトはふつうのソフトウェアではないので、どう読み替えたかを先に置きます。図はすべてこの読みの上に立ちます。</p> <div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>問い</th><th>この図での読み</th></tr> <tr><td data-label="問い">何のシステムか</td><td data-label="この図での読み">repo 全体を、<b>LLM エージェントという機械にインストールして使うソフトウェア</b>と読む。サイトと repo（pd・cs・as・ks）で一つのシステム</td></tr> <tr><td data-label="問い">コードは何か</td><td data-label="この図での読み">ページの文章。<b>コードはすでに自然言語で書かれている</b>。一枚の md が一つの code に当たる</td></tr> <tr><td data-label="問い">インストールとは</td><td data-label="この図での読み">読み手が、ページや llms.txt を自分の LLM（Claude・ChatGPT など）に入れること。ブラウザで読むのは、もう一つの使い方</td></tr> <tr><td data-label="問い">動くとどうなるか</td><td data-label="この図での読み">入れた機械は、LLM の仕様に従い、<b>確率的に文章を出力する</b>。同じ入力にも、毎回同じ文を返すとは限らない</td></tr> <tr><td data-label="問い">誰が使い、誰が作るか</td><td data-label="この図での読み">使う人は読み手で、読み手は自分の Claude などの LLM に入れて使う。作る人は pjdhiro で、pjdhiro の Claude（Claude Code）が書く手伝いをする。二つの Claude は別のもの。判定は pjdhiro だけがする</td></tr> <tr><td data-label="問い">部品（component）は何か</td><td data-label="この図での読み">ページの<b>種類</b>（目次・やり方・標準ライブラリなど、ナレッジタイプの見方の分類）。C4 の component は「働きのまとまり」。C4 は段の語を替えてよいと書く。ここではそれを一歩広げ、語の意味も「種類」と読み替えた（Claude の読み）</td></tr> <tr><td data-label="問い">描かないもの</td><td data-label="この図での読み">論の中身（概念どうしの関係）。描くのは、ファイルがどこにあり、何に入り、どこで動くかだけ</td></tr> </table></div></div></div>
 
 </div></details><details class="sec" id="使う段の定義"><summary><h2 class="sec-h2">使う段の定義</h2></summary><div class="secbody">
-<div><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>段</th><th>定義（原文）</th><th>短く</th><th>このサイトで</th></tr><tr><td data-label="段"><code>person（使う人）</code></td><td data-label="定義（原文）">&quot;And people (actors, roles, personas, named individuals, etc) use the software systems that we build.&quot;（<a href="https://c4model.com/abstractions">/abstractions</a>）</td><td data-label="短く">作るシステムを使う人。役・人物像・名指しの人を含む</td><td data-label="このサイトで">読み手（ブラウザで読む・自分の LLM に入れる）と pjdhiro（書く・判定する）</td></tr><tr><td data-label="段"><code>software system</code></td><td data-label="定義（原文）">&quot;A software system is the highest level of abstraction and describes something that delivers value to its users&quot;（<a href="https://c4model.com/abstractions/software-system">/abstractions/software-system</a>）</td><td data-label="短く">いちばん上の段。使う人に価値を届けるもの。一つのチームが作り、持つもの</td><td data-label="このサイトで">repo 全体。cs・as・ks も一緒に公開されるので同じシステムに入れる</td></tr><tr><td data-label="段"><code>container</code></td><td data-label="定義（原文）">&quot;A container is something that needs to be running in order for the overall software system to work.&quot; / &quot;In C4, a container is an application or a data store.&quot;（<a href="https://c4model.com/abstractions/container">/abstractions/container</a>）</td><td data-label="短く">システムが働くために動いている必要がある、アプリケーションかデータの置き場。Docker のことではない</td><td data-label="このサイトで">知識ベース・作業の設定・ブラウザのアプリ・作る・確かめる script の四つ</td></tr><tr><td data-label="段"><code>component</code></td><td data-label="定義（原文）">&quot;a component is a grouping of related functionality encapsulated behind a well-defined interface.&quot;（<a href="https://c4model.com/abstractions/component">/abstractions/component</a>）</td><td data-label="短く">関わり合う働きを、はっきりした窓口の裏にまとめたもの。別々には置けず、置く単位は container</td><td data-label="このサイトで">ページの種類（ナレッジタイプの分類）</td></tr><tr><td data-label="段"><code>code</code></td><td data-label="定義（原文）">&quot;components are made up of one or more code elements constructed with the basic building blocks of the programming language&quot;（classes, interfaces, enums, functions, objects, etc.）（<a href="https://c4model.com/abstractions/code">/abstractions/code</a>）</td><td data-label="短く">component をつくる、プログラム言語の基本の部品</td><td data-label="このサイトで">一枚ずつのページ（正本の md）</td></tr></table></div></div><p>person の定義は、抽象の頁（/abstractions）の一文から引いた。</p></div>
+<div><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>段</th><th>定義（原文）</th><th>短く</th><th>このサイトで</th></tr><tr><td data-label="段"><code>person（使う人）</code></td><td data-label="定義（原文）">&quot;And people (actors, roles, personas, named individuals, etc) use the software systems that we build.&quot;（<a href="https://c4model.com/abstractions">/abstractions</a>）</td><td data-label="短く">作るシステムを使う人。役・人物像・名指しの人を含む</td><td data-label="このサイトで">読み手（ブラウザで読む・自分の LLM に入れる）と pjdhiro（書く・判定する）</td></tr><tr><td data-label="段"><code>software system</code></td><td data-label="定義（原文）">&quot;A software system is the highest level of abstraction and describes something that delivers value to its users&quot;（<a href="https://c4model.com/abstractions/software-system">/abstractions/software-system</a>）</td><td data-label="短く">いちばん上の段。使う人に価値を届けるもの。一つのチームが作り、持つもの</td><td data-label="このサイトで">repo 全体。cs・as・ks も一緒に公開されるので同じシステムに入れる</td></tr><tr><td data-label="段"><code>container</code></td><td data-label="定義（原文）">&quot;A container is something that needs to be running in order for the overall software system to work.&quot; / &quot;In C4, a container is an application or a data store.&quot;（<a href="https://c4model.com/diagrams/container">/diagrams/container</a>）</td><td data-label="短く">システムが働くために動いている必要がある、アプリケーションかデータの置き場。Docker のことではない</td><td data-label="このサイトで">知識ベース・作業の設定・ブラウザのアプリ・作る・確かめる script の四つ</td></tr><tr><td data-label="段"><code>component</code></td><td data-label="定義（原文）">&quot;a component is a grouping of related functionality encapsulated behind a well-defined interface.&quot;（<a href="https://c4model.com/abstractions/component">/abstractions/component</a>）</td><td data-label="短く">関わり合う働きを、はっきりした窓口の裏にまとめたもの。別々には置けず、置く単位は container</td><td data-label="このサイトで">ページの種類（ナレッジタイプの分類）</td></tr><tr><td data-label="段"><code>code</code></td><td data-label="定義（原文）">&quot;components are made up of one or more code elements constructed with the basic building blocks of the programming language&quot;（classes, interfaces, enums, functions, objects, etc.）（<a href="https://c4model.com/abstractions/code">/abstractions/code</a>）</td><td data-label="短く">component をつくる、プログラム言語の基本の部品</td><td data-label="このサイトで">一枚ずつのページ（正本の md）</td></tr></table></div></div><p>person の定義は、抽象の頁（/abstractions）の一文から引いた。</p></div>
 
 <details id="fig-site-c4-uml-props" data-peek hidden><summary>五つの段の図のプロパティ</summary>
 
