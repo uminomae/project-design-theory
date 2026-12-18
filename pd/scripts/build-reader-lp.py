@@ -2155,6 +2155,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # 図のプロパティのページの種類の欄は、雛形の head のナレッジタイプの印から出す（2026-12-18）
     body_md, cp_files = concept_pages_markup.expand(body_md, page_marks().meta(TPL.read_text(encoding="utf-8"), "pd-knowledge-type"))
     date_paths += [str(p) for p in cp_files]
+    # DITA の型の表（site-dita）は、各ページの head の印 pd-dita-type・pd-dita-note から組む（2026-12-18）
+    import dita_table_markup
+    body_md, _ = dita_table_markup.expand(body_md)
     # pjdhiro の言葉の出どころの印 <!--出どころ:…--> は、公開の HTML に出さない（scripts/check-voice-source.py・2026-12-10）
     body_md = re.sub(r"<!--出どころ:.*?-->", "", body_md)
     # 入れ物ごとの文章の決まり（writing-rules.json）を指す印 <!--文章の決まり：…--> も、公開の HTML に出さない（2026-12-10）
