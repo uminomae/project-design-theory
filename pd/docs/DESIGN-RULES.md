@@ -464,3 +464,7 @@ HOME の「Claude に質問する」（サイト全体への問い・`src/ui/sit
 cs・as・ks のトップ（2026-12-18）：上の帯（`#kesson-topbar`）のリンクの列・三本線・字の大きさの部品（A- / ↺ / A+）を外し、題と一言だけを HOME の題の欄の形で左上に置く（`.site-masthead`。形は `site-bar.css`）。帯の高さを測って下の部品を置く JS はそのまま使い、欄の高さを頭の部品の下まで取る。言語は今までの `#lang-toggle` を隠して残し、頭の部品の JA/EN が押す（`<html data-site-bar-lang="query">`）。pd の `src/style.css` を読まないページは、頭の部品の CSS（`site-bar-shell.css`・`site-bar.css`）と `site-bar.js` を `<head>` の本体の JS より前に置く（重い 3D の読み込みを待つ間、形の無い頭や古い高さが見えないように）。暗い地のページは `<html data-site-bar-theme="dark">`。
 
 cs・ks の読み物（2026-12-18）：頭の部品と、pd の読み物と同じ右の目次（PC で本文の右に収まれば常設、狭い幅は右下のボタンと右の引き出し）を置く。目次は `<html data-page-toc="本文の選択子">` を付けると `page-toc.js` が本文の h2 から作り、形は `toc.css`、暗い地の色は `page-toc.css`。本文の中の目次カードは置かない。日英を別のファイルに持つページ（cs の五段階）は `data-site-bar-lang="link"` で、`<link rel="alternate" hreflang>` の先へ行く JA/EN を作る。英語版の無いページ（cs の読み物の三枚・原典の台帳）は JA/EN を出さない。サイト内検索の索引にも入れる（`pd/scripts/build-search-index.py`）。
+
+wiki（2026-12-18）：Menu は Quartz の部品 `ProjectDesignTopNav.tsx` の ☰ の丸（46×44・読み上げは「サイトメニュー」）。探す窓は置かない（Quartz に自前の検索がある）。目次は Quartz のまま。
+
+検査：`scripts/check-site-bar.py`（check.sh）が、置くと決めたページに頭の部品があるか、cs・as・ks のトップに外した部品が残っていないかを見る。新しいページは、その中の表に足す。

@@ -92,6 +92,8 @@ run "pd・cs・as・ks・blog：公開の HTML のナレッジタイプの印と
 run "pd・cs：帯の文責のモデル名（知らせるだけ）" python3 -I scripts/count-band-models.py
 # 公開の HTML に、埋まらなかった帯の印（MODEL・STATUS・SOURCE・LAST-REVIEW）と、生の Markdown のリンクが残っていないか（2026-12-18）
 run "公開の HTML に帯の印と生の Markdown のリンクが残っていない" python3 -I scripts/check-html-residue.py
+# 頭の部品（右上の 探す・Claude・☰・JA/EN）が、置くと決めたページに全部あるか（DESIGN-RULES §17a・2026-12-18）
+run "頭の部品が全ページにある" python3 -I scripts/check-site-bar.py
 run "pd：概念ページの UML の印と、印から描いた定義の図（DESIGN-page-kinds.md §8.5・やり方のページは §8.6）" python3 -I scripts/check-uml-marks.py
 run "pd：公開の HTML の JSON-LD（docs/seo-pages.md）" python3 -I scripts/check-jsonld.py
 run "pd：用語集が今の概念ページと合う（build-glossary.py）" python3 -I pd/scripts/build-glossary.py --check
