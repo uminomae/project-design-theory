@@ -18,7 +18,7 @@
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">率いる人の段階と組織の変容</text>
 <polyline points="270,73.0 363.5,124" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">プロジェクトマネジメント</text>
+<text x="145" y="160" font-size="19" text-anchor="middle" fill="#0f172a">プロジェクトマネジメント</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">予測型と適応型</text>
 <polyline points="270,165.0 363.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

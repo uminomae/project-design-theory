@@ -39,7 +39,7 @@
 <polyline points="270,165.0 410.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">試行錯誤</text>
-<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">«区別» 全体の構造から解決が現れる</text>
+<text x="145" y="276" font-size="14" text-anchor="middle" fill="#334155">«区別» 全体の構造から解決が現れる</text>
 <polyline points="410.0,257.0 270,257.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
