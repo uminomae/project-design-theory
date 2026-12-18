@@ -1,9 +1,33 @@
 # 複素平面とは
 
 <div class="reader-lead glow-card" id="cp-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>複素数が関わる数学の法則を、分野で絞らずに並べた目次です。</p>
-<p>はじめに読むなら、入口に「<a href="euler-unfolded.html">オイラーの等式が、たたんだもの</a>」、おさらいに「<a href="angle-rotation.html">角度とは</a>」と「<a href="rotation-multiplication.html">回転の掛け算とは</a>」があります。関数の説明書は「<a href="man.html">数学の関数の man</a>」に集めています。</p>
-<p>数直線と直角に交わるもう一本の軸を扱う道具（虚軸・四元数・時間と空間・交流など）を、素朴な言葉と数学の二段で並べた一覧は「<a href="orthogonal-axis-tools.html">直交する軸とは</a>」にあります。</p>
+<p>このページは、pjdhiro の依頼で Claude が、複素数が関わる数学の法則を分野で絞らずに 17 並べ、法則ごとに、人の意識やプロジェクトの駆動源に仮に当てて考えるページへ案内しています。</p>
+<p>骨格：考え始めた二つの法則から読み、今後考えたい十五の法則へ進み、どの行も、働いているものと数直線だと見えないことで見比べます。</p>
+</div>
+
+はじめに読むなら、入口はオイラーの等式の読み物で、おさらいは角度と回転の掛け算のページです。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="euler-unfolded.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">オイラーの等式が、たたんだもの</span><span class="reader-linkcard__sub">禅の円と単位円は似ていないか、という問いから、オイラーの等式を開く入口。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/euler-unfolded.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="angle-rotation.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">角度とは</span><span class="reader-linkcard__sub">学校で分けて習う角度を、どれだけ回ったかの量として一本の筋で読み直す。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/angle-rotation.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="rotation-multiplication.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">回転の掛け算とは</span><span class="reader-linkcard__sub">−1 を掛けると向きが反対になり、i を掛けると 90 度回る、という前提のおさらい。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/rotation-multiplication.html</span></span>
+</a>
+</div>
+
+関数の説明書と、数直線と直角に交わる軸を扱う道具の一覧は、別のページに集めています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="man.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">数学の関数の man</span><span class="reader-linkcard__sub">数学の関数や式を、プログラムの説明書（man ページ）の形で並べたページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/man.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="orthogonal-axis-tools.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">直交する軸とは</span><span class="reader-linkcard__sub">虚軸・四元数・時間と空間・交流などを、素朴な言葉と数学の二段で並べた一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/orthogonal-axis-tools.html</span></span>
+</a>
 </div>
 
 表の左の列が、その法則を人の意識やプロジェクトの駆動源に仮に当てて考えるページです。右の列は、もとにする法則の名前と短い説明です。
