@@ -150,8 +150,8 @@
 | 既存の理論・東洋思想・五段階の語 | `stance-theories.md` |
 | 型ごとの詳しい確認・代表例 | `corrections.md`・`corrections-examples.md`・`corrections-rg.md`（R・G。手作業を頼むときは R5） |
 | 手を動かす作業（git・生成と検査・画面・調べ） | `corrections-k.md` の K0 と当たる節（worktree は K1） |
-| 公開文を書く・直す | `writing.md` の当たる節。念入りに見るとき `review.md` |
-| 公開ページを作る・直す | 点検の表 `.claude/skills/public-page-review/SKILL.md` の §1・§2 と触ったものの節 |
+| 公開文を書く・直す | `writing.md` の当たる節。冒頭のざっくりは `gist.md`。念入りは `review.md` |
+| 公開ページを作る・直す | 点検の表（skill `public-page-review`）の §1・§2 と触ったものの節 |
 | 調べる・引用する | `sources.md`・skill `find-source` |
 | 読み物の部・章・節・目次・やり方の紹介のページ | `structure.md` |
 | 図・図表の読み方 | `figures.md` |
