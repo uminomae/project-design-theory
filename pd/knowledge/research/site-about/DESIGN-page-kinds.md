@@ -511,25 +511,23 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 | pdTerm | concept | 一つの語を、このサイトでの意味で説明する概念ページ | 使われ方・語の由来・一旦の定義・照らし合わせ・事実とたとえ・保持論点。一行の定義は、「一旦の定義」の節を glossentry と読む |
 | pdInquiry | concept | 問いを立て、仮説を組み直しながら探る読み物 | 問い・仮説・組み直し・仮説の一覧。部ごとに入れ子の topic にする（型は concept のまま） |
 | pdRecord | concept | 起きたことや調べの経緯を、時の順にたどる記録 | 時期ごとの節（section）・ふり返り |
-| pdInteractiveModel | concept | 動かせる模型が本文の主で、動かし方と読み方を添える | 模型（object）・動かし方・読み方の節 |
 | pdSurvey | concept | 研究の見方を二つ以上の章に分けて並べ、並べて見えることをまとめる調べ | 見方ごとの章（section）・並べて見えること・原典と、読む順 |
 | pdExplainer | concept | 数学・物理の考えを、段を追って理解のために説明し、このサイトでの使い所を添える | 段ごとの説明（section と例 example）・このサイトで使っているところ |
 | pdPractice | task（general task） | やり方のページ。一つの場面で当てうるやり方を、順を決めずに書く | 場面（context）・見方ややり方（steps-informal と節）・次へ（postreq） |
-| pdSelfCheck | task（general task） | 答えると結果が出る、自分で確かめる仕掛け | 始める前に（prereq）・答える（steps と、動く部分の object）・読み方（result） |
 | pdTranslation | reference | 原典の段ごとの原文と訳の対と、訳注 | 段ごとの原文と訳の対（@xml:lang で分ける）・脚注。本人の解釈は別の concept にして一枚に入れる |
 | pdCatalog | reference | 同じ欄を持つ項を並べた一覧。授業の案も含む | 一覧の表（table）・並べ方の説明 |
 | pdFrameworkMap | reference | 外の物差し（能力の枠組み・研究の分類）に、このサイトのページを当てた対応表 | 物差しの説明・項目とページの対応表（table）・当て方 |
 
-足さなかった型：授業の案は pdCatalog に、形を集めた読み物は concept にまとめた。原文だけの写しは一枚なので reference に残した。一枚ずつ確かめたあと（2026-12-18）も、その他は concept 10 枚・reference 2 枚で、同じ部分を持つ群が三枚以上そろわないので、型は足さない（pjdhiro・2026-12-18）。値は、上の表の型と元の DITA の型のほかは使わない（表に無い値 pdSourceText を、原文だけの写しの reference に直した）。元の DITA の glossgroup（複数の語を一つずつ定義する並び）と troubleshooting（状態・原因・手当て）は、そのまま使う。元の型として使える値は、map・concept・task・reference と、この二つに限る（`scripts/check-page-kinds.py` が、上の表の元の型の列とあわせて道具と照らす）。map の系の型（pdGuideMap・pdSiteGuide）の根拠に書く「内側の topic」は、その map が指す topic と読む（DITA の map は本文を持たず、topicref で topic を指す）。
+足さなかった型：授業の案は pdCatalog に、形を集めた読み物は concept にまとめた。原文だけの写しは一枚なので reference に残した。答えると結果が出る仕掛け（一枚）と動かす模型が主のページ（二枚）は、12-17 に pdSelfCheck・pdInteractiveModel として足していたが、この決まりに合わせて元の task・concept に戻した（pjdhiro・2026-12-18）。一枚ずつ確かめたあと（2026-12-18）も、その他は concept 10 枚・reference 2 枚で、同じ部分を持つ群が三枚以上そろわないので、型は足さない（pjdhiro・2026-12-18）。値は、上の表の型と元の DITA の型のほかは使わない（表に無い値 pdSourceText を、原文だけの写しの reference に直した）。元の DITA の glossgroup（複数の語を一つずつ定義する並び）と troubleshooting（状態・原因・手当て）は、そのまま使う。元の型として使える値は、map・concept・task・reference と、この二つに限る（`scripts/check-page-kinds.py` が、上の表の元の型の列とあわせて道具と照らす）。map の系の型（pdGuideMap・pdSiteGuide）の根拠に書く「内側の topic」は、その map が指す topic と読む（DITA の map は本文を持たず、topicref で topic を指す）。
 
 当てる基準（一枚ごとに全部を見る）：
 - 対象：ナレッジタイプの印が outside のページは当てない。英語版（-en）は日本語版と同じ型で、言語は @xml:lang で持つ（§2.4.6.1）。
 - 概念ページの台帳（`pd/knowledge/research/concept-pages/concept-pages.json`）で種類が concept の行は pdTerm（機械）。entrance などほかの種類の行は、本文を読んで決める（ai-society は案内の表だけなので pdGuideMap。pjdhiro・2026-12-18）。
 - ページを並べて案内するのが本文の主（map の系）：このサイト自体の説明なら pdSiteGuide、ほかは pdGuideMap。図の札がページへの案内になる、サイト全体の流れの図も pdSiteGuide（design-flow）。
 - 冒頭の問いがこのサイト自身の説明なら、外の物差しの説明・判断の基準・一枚ごとの当てはめ（pdFrameworkMap の部分）がそろっても、pdSiteGuide を主にし、ほかは内側の topic にする（site-c4・site-uml・site-dita。pjdhiro・2026-12-18）。
-- 読み手が何かを行うのが本文の主（task の系）：答えると結果が出るなら pdSelfCheck、やり方なら pdPractice、困りごとを状態・原因・手当てで解くなら troubleshooting。手順を問いの見出しの読み物で書いたページも general task で受け、手順の段は steps-informal と節に置く。問いと答えがやり方を向き、後半が組み方なら pdPractice（method-stages・method-frameworks）。同じ欄の表が主でも、行のそれぞれが実際にやるときの知識で、概念ページを呼んで使う形なら pdPractice（psyche-effectuation。pjdhiro・2026-12-18）。
+- 読み手が何かを行うのが本文の主（task の系）：やり方なら pdPractice、困りごとを状態・原因・手当てで解くなら troubleshooting。手順を問いの見出しの読み物で書いたページも general task で受け、手順の段は steps-informal と節に置く。問いと答えがやり方を向き、後半が組み方なら pdPractice（method-stages・method-frameworks）。同じ欄の表が主でも、行のそれぞれが実際にやるときの知識で、概念ページを呼んで使う形なら pdPractice（psyche-effectuation。pjdhiro・2026-12-18）。
 - 引くためのデータが本文の主（reference の系）：原典の対訳なら pdTranslation（原文だけの写しは reference）、同じ欄の項の一覧なら pdCatalog、外の物差しにページを当てた対応表なら pdFrameworkMap、どれにも当たらなければ reference（その他）。自分を「目次」と名乗っていても、中身が同じ欄の表なら pdCatalog（complex-plane）。
-- 理解のための説明が本文の主（concept の系）：複数の語の定義の並びは glossgroup、問いを立てて仮説で進むなら pdInquiry、時の順にたどるなら pdRecord、研究の見方を章ごとに並べるなら pdSurvey、数学・物理を段を追って説明するなら pdExplainer、動かす模型が主なら pdInteractiveModel、どれにも当たらなければ concept（その他）。
+- 理解のための説明が本文の主（concept の系）：複数の語の定義の並びは glossgroup、問いを立てて仮説で進むなら pdInquiry、時の順にたどるなら pdRecord、研究の見方を章ごとに並べるなら pdSurvey、数学・物理を段を追って説明するなら pdExplainer、どれにも当たらなければ concept（その他）。答えると結果が出る仕掛けは task（その他）、動かす模型が主のページは concept（その他）に置く（一枚・二枚なので型を足さない。2026-12-18）。
   - pdSurvey は、研究の見方を二つ以上の章に分けて並べ、並べて見えることを書く章（題は問わない）でまとめるもの。一章の中で並べるだけは concept（executive-functions・unsupported-ability-models）。同じ欄の表で並べていても、まとめの章があれば pdSurvey（life-drivers・love-history）。
   - 冒頭に問いがあることだけでは pdInquiry にしない。pdInquiry は、仮説を立てて組み直す進み方が本文の主のとき。問いがあっても、並べてまとめるなら pdSurvey（ks の connection-stability・signal-layers）、段を追う説明なら pdExplainer（zen-circle-hs）。
   - 動かす模型があっても、模型が説明の段の一つなら pdExplainer（rotation-multiplication）。

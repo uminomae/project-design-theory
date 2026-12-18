@@ -1,24 +1,24 @@
 {
  "_about": "全ページの UML の印を一つに集めたモデル。pd/scripts/uml_model.py が正本 md の印から作る。手で直さない。線の行き先は印に書いた名のまま。resolved はクラスの名に一字ずつ合うときだけ真。toPagePath は、クラスに合わない名がサイトのページの題（「とは」と副題を除く）に一字ずつ合うときの、そのページ。",
  "counts": {
-  "pages": 82,
+  "pages": 83,
   "classes": 57,
   "byForm": {
    "class": 57,
    "operations": 2,
-   "interface": 11,
+   "interface": 12,
    "tests": 7,
    "instances": 5
   },
   "byEdge": {
-   "adapts": 27,
+   "adapts": 30,
    "assoc": 141,
    "distinct": 66,
    "general": 18,
    "op-assoc": 40,
-   "realize": 168,
+   "realize": 169,
    "tests": 7,
-   "use": 27
+   "use": 26
   }
  },
  "classes": {
@@ -4336,6 +4336,39 @@
    }
   },
   {
+   "slug": "peirce-love-abduction",
+   "md": "pd/knowledge/research/peirce-love-abduction/READER-peirce-love-abduction.md",
+   "live": true,
+   "url": "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html",
+   "title": "パースの創造的な愛と、アブダクション",
+   "knowledgeType": "adapter",
+   "form": [
+    "interface"
+   ],
+   "interface": {
+    "name": "Love と呼びたいもの",
+    "ops": [
+     "力んで育つか",
+     "形になる前に引き寄せるか",
+     "対立するものをどう抱くか",
+     "欠けをどこに置くか"
+    ],
+    "realizations": [
+     "パースの創造的な愛",
+     "パースのアブダクション",
+     "Love駆動開発"
+    ]
+   },
+   "adapts": {
+    "hub": "Love と呼びたいもの",
+    "members": [
+     "パースの創造的な愛",
+     "パースのアブダクション",
+     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+    ]
+   }
+  },
+  {
    "slug": "personality",
    "md": "pd/knowledge/research/personality/READER-personality.md",
    "live": true,
@@ -4732,7 +4765,6 @@
    "operations": {
     "owner": "エフェクチュエーション",
     "titles": {
-     "ai-collab": "AI協働の進め方",
      "julia-potential": "起業家の漸化式と、ジュリア集合",
      "love-driven-dev": "Love駆動開発と呼びたいもの β",
      "intrinsic-motivation": "内発的動機とは",
@@ -4741,7 +4773,6 @@
      "fear-stages-use": "恐れから、自我の発達段階と性格をつないでみる",
      "psyche-asis": "心の現状分析手法",
      "enneagram": "エニアグラムとは",
-     "ai-kabeuchi": "AI 壁打ちを調査に使う",
      "stages-screener": "ものの見方の広さスクリーナー",
      "metacognition": "メタ認知とは",
      "defense-mechanisms": "心理的防衛機制とは",
@@ -4791,7 +4822,6 @@
       "name": "手中の鳥",
       "questions": 5,
       "use": [
-       "ai-kabeuchi",
        "fear-stages-use",
        "stages-screener"
       ],
@@ -5470,10 +5500,8 @@
      "pdTerm",
      "pdInquiry",
      "pdPractice",
-     "pdSelfCheck",
      "pdTranslation",
      "pdRecord",
-     "pdInteractiveModel",
      "pdSurvey",
      "pdExplainer",
      "pdCatalog",
@@ -5501,9 +5529,6 @@
    "interface": {
     "name": "UML の標準の印を、このサイトに当てる",
     "ops": [
-     "付く語",
-     "定義（原文）",
-     "短く",
      "このサイトで"
     ],
     "realizations": [
@@ -8706,6 +8731,54 @@
    "toPagePath": "cs/reader/five-stages.html"
   },
   {
+   "kind": "realize",
+   "from": "パースの創造的な愛",
+   "to": "Love と呼びたいもの",
+   "label": "",
+   "page": "peirce-love-abduction",
+   "resolved": false
+  },
+  {
+   "kind": "realize",
+   "from": "パースのアブダクション",
+   "to": "Love と呼びたいもの",
+   "label": "",
+   "page": "peirce-love-abduction",
+   "resolved": false
+  },
+  {
+   "kind": "realize",
+   "from": "Love駆動開発",
+   "to": "Love と呼びたいもの",
+   "label": "",
+   "page": "peirce-love-abduction",
+   "resolved": false
+  },
+  {
+   "kind": "adapts",
+   "from": "peirce-love-abduction",
+   "to": "パースの創造的な愛",
+   "label": "Love と呼びたいもの",
+   "page": "peirce-love-abduction",
+   "resolved": false
+  },
+  {
+   "kind": "adapts",
+   "from": "peirce-love-abduction",
+   "to": "パースのアブダクション",
+   "label": "Love と呼びたいもの",
+   "page": "peirce-love-abduction",
+   "resolved": false
+  },
+  {
+   "kind": "adapts",
+   "from": "peirce-love-abduction",
+   "to": "Love駆動開発",
+   "label": "Love と呼びたいもの",
+   "page": "peirce-love-abduction",
+   "resolved": true
+  },
+  {
    "kind": "assoc",
    "from": "性格",
    "to": "心理的防衛機制",
@@ -8902,15 +8975,6 @@
    "label": "",
    "page": "psyche-effectuation",
    "resolved": true,
-   "toPage": true
-  },
-  {
-   "kind": "use",
-   "from": "エフェクチュエーション.手中の鳥()",
-   "to": "ai-kabeuchi",
-   "label": "",
-   "page": "psyche-effectuation",
-   "resolved": false,
    "toPage": true
   },
   {
@@ -9732,14 +9796,6 @@
   },
   {
    "kind": "realize",
-   "from": "pdSelfCheck",
-   "to": "DITA の型を、このサイトに当てる",
-   "label": "",
-   "page": "site-dita",
-   "resolved": false
-  },
-  {
-   "kind": "realize",
    "from": "pdTranslation",
    "to": "DITA の型を、このサイトに当てる",
    "label": "",
@@ -9749,14 +9805,6 @@
   {
    "kind": "realize",
    "from": "pdRecord",
-   "to": "DITA の型を、このサイトに当てる",
-   "label": "",
-   "page": "site-dita",
-   "resolved": false
-  },
-  {
-   "kind": "realize",
-   "from": "pdInteractiveModel",
    "to": "DITA の型を、このサイトに当てる",
    "label": "",
    "page": "site-dita",
