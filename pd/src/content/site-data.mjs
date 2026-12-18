@@ -113,18 +113,9 @@ export function getMenuItems({ currentSite = "home", context = "main" } = {}) {
     ...readingMenuItems(),
   ];
 
-  if (context === "main") {
-    // プレゼン資料はメニューから外した（2026-12-18）
-    items.push(...toolMenuItems());
-    return items;
-  }
-
-  // 読み物・ツールのページ（src/reader-menu.js）。サイト・読み物・ツールだけを出す
-  if (context === "reader") {
-    items.push(...toolMenuItems());
-    return items;
-  }
-
+  // トップ・読み物・wiki のどれも、サイト・読み物・ツールの同じ並びを出す（wiki のツールは 2026-12-19 に足した）。
+  // プレゼン資料はメニューから外した（2026-12-18）
+  items.push(...toolMenuItems());
   return items;
 }
 
