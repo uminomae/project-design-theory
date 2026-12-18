@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-site-bar-site="awareness" data-site-bar-lang="query">
 <head>
   <!-- 英語の URL（?lang=en）では、本体の JS を待たずに <html lang> を en にし、読み物の本文を英語にする。
        JS が書き換える見出しや案内は、言葉が替わるまで隠す（lang-pending。外すのは JS。動かなくても 4 秒で外れる）（#70） -->
@@ -145,58 +145,28 @@
     }
   </script>
 
+  <!-- 右上の頭の部品（探す・Claude に質問する・☰・JA/EN。pd/src/site-bar.js・DESIGN-RULES §17a・2026-12-18）。
+       形は最初の描画から当てるので CSS をここに置き（site-bar.js は data-site-bar-style のある link を足し直さない）、
+       JS は本体（main.js）の重い読み込みを待たずに回るよう、本体より前に置く -->
+  <link rel="stylesheet" href="../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
+  <link rel="stylesheet" href="../src/styles/site-bar.css" data-site-bar-style="site-bar">
+  <script type="module" src="../src/site-bar.js"></script>
   <script type="module" src="./src/main.js"></script>
 </head>
 <body class="awareness-page">
   <div id="canvas-container" aria-hidden="true"></div>
 
-  <header id="kesson-topbar" class="navbar navbar-expand-xl navbar-dark" aria-label="Main menu">
-    <div class="container-fluid px-3 px-md-4">
+  <header id="kesson-topbar" class="site-masthead" aria-label="Main menu">
+    <!-- 題と一言だけを HOME の題の欄の形で置く。Menu・Claude・探す・JA/EN は右上の頭の部品（../src/site-bar.js・DESIGN-RULES §17a）。
+         下のボタンは今までの言語の切り替えで、隠したまま頭の部品の JA/EN が押す -->
+    <div class="container-fluid">
       <div class="topbar-brand-wrap">
         <a id="topbar-main-title" data-lang-pending class="navbar-brand topbar-main-title" href="./">
           意識とは
         </a>
         <span id="credit-collab" data-lang-pending class="topbar-collab-note">AIとの協働作業中</span>
       </div>
-      <button
-        class="navbar-toggler topbar-toggler"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#kessonTopbarNav"
-        aria-controls="kessonTopbarNav"
-        aria-expanded="false"
-        aria-label="Toggle menu">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse justify-content-end" id="kessonTopbarNav">
-        <ul class="navbar-nav align-items-md-center gap-md-1">
-          <li class="nav-item">
-            <a id="topbar-project-design-link" class="nav-link topbar-link" href="https://uminomae.github.io/project-design-theory/">PROJECT DESIGN</a>
-          </li>
-          <li class="nav-item">
-            <a id="topbar-wiki-link" class="nav-link topbar-link" href="https://uminomae.github.io/project-design-theory/wiki/" target="_blank" rel="noopener">Wiki</a>
-          </li>
-          <li class="nav-item">
-            <a id="topbar-home-link" class="nav-link topbar-link" href="../ks/">欠損駆動思考</a>
-          </li>
-          <li class="nav-item">
-            <a id="topbar-creation-link" class="nav-link topbar-link" href="../cs/">創造とは</a>
-          </li>
-          <li class="nav-item">
-            <a id="topbar-handover-link" class="nav-link topbar-link" href="../reader/reading-directions.html" aria-label="Claude から LLM への申し送り（読み物）" data-i18n="topbarHandoverLabel" data-i18n-attr-aria-label="topbarHandoverAria">LLMへの申し送り</a>
-          </li>
-          <li class="nav-item">
-            <a id="topbar-love-link" class="nav-link topbar-link" href="../reader/love-driven-dev.html" aria-label="Love駆動開発と呼びたいもの（読み物）" data-i18n="topbarLoveLabel" data-i18n-attr-aria-label="topbarLoveAria">Love駆動開発</a>
-          </li>
-          <li class="nav-item">
-            <div class="btn-group btn-group-sm topbar-font-size-ctrl" role="group" aria-label="文字サイズ調整">
-              <button type="button" class="btn topbar-font-btn" id="font-size-down" aria-label="文字を小さく">A-</button>
-              <button type="button" class="btn topbar-font-btn" id="font-size-reset" aria-label="文字サイズをリセット" disabled>↺</button>
-              <button type="button" class="btn topbar-font-btn" id="font-size-up" aria-label="文字を大きく">A+</button>
-            </div>
-          </li>
-          <li class="nav-item topbar-lang-item">
-            <button
+      <button hidden
               type="button"
               id="lang-toggle" data-lang-pending
               class="nav-link topbar-link topbar-link-btn topbar-lang-btn"
@@ -204,9 +174,6 @@
               aria-label="言語を英語に切り替え">
               English
             </button>
-          </li>
-        </ul>
-      </div>
     </div>
   </header>
 
@@ -558,7 +525,5 @@
   </section>
 </noscript>
   <script type="module" src="../src/page-top.js"></script>
-  <!-- 上の帯の三本線の左（広い幅では帯の右端）に「Claude に質問する」を置く（pd/src/ask-page.js・2026-12-14） -->
-  <script type="module" src="../src/ask-page.js"></script>
 </body>
 </html>

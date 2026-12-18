@@ -460,3 +460,5 @@ HOME の「Claude に質問する」（サイト全体への問い・`src/ui/sit
 | JavaScript の無い画面 | 働かないボタンを出さない | HOME は `<noscript>`、ほかは JS が作る |
 
 どこから入るか：HOME は `index.html` の静的な HTML に `.site-bar` を付ける（動きは `app.js`）。読み物と訳は `reader-menu.js` が `site-bar.js` を読み、雛形の `.top-bar` を整えて使う。`.top-bar` の無いページは `site-bar.js` の `<script type="module">` を置けば作る。
+
+cs・as・ks のトップ（2026-12-18）：上の帯（`#kesson-topbar`）のリンクの列・三本線・字の大きさの部品（A- / ↺ / A+）を外し、題と一言だけを HOME の題の欄の形で左上に置く（`.site-masthead`。形は `site-bar.css`）。帯の高さを測って下の部品を置く JS はそのまま使い、欄の高さを頭の部品の下まで取る。言語は今までの `#lang-toggle` を隠して残し、頭の部品の JA/EN が押す（`<html data-site-bar-lang="query">`）。pd の `src/style.css` を読まないページは、頭の部品の CSS（`site-bar-shell.css`・`site-bar.css`）と `site-bar.js` を `<head>` の本体の JS より前に置く（重い 3D の読み込みを待つ間、形の無い頭や古い高さが見えないように）。暗い地のページは `<html data-site-bar-theme="dark">`。

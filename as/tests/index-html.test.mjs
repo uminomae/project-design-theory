@@ -22,10 +22,14 @@ test('index does not read the old image cards or the other repo', () => {
     assert.doesNotMatch(indexHtml, /uminomae\.github\.io\/pjdhiro/);
 });
 
-test('topbar includes creation (cs) navigation link', () => {
-    assert.match(indexHtml, /id="topbar-creation-link"/);
-    assert.match(indexHtml, /href="\.\.\/cs\/"/);
-    assert.match(indexHtml, />創造とは<\/a>/);
+// 2026-12-18：上の帯のリンクの列を外し、ほかのサイトへの道は右上の頭の部品の Menu（pd/src/site-bar.js・項目は site-data.mjs）に任せた
+test('top of page uses the shared site bar and keeps the title strip', () => {
+    assert.match(indexHtml, /<script type="module" src="\.\.\/src\/site-bar\.js"><\/script>/);
+    assert.match(indexHtml, /data-site-bar-lang="query"/);
+    assert.match(indexHtml, /<header id="kesson-topbar" class="site-masthead"/);
+    assert.match(indexHtml, /id="topbar-main-title"/);
+    assert.match(indexHtml, /id="lang-toggle"/);
+    assert.doesNotMatch(indexHtml, /id="font-size-down"/);
 });
 
 test('hero overlay includes about trigger and modal shell', () => {

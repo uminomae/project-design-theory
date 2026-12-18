@@ -40,6 +40,11 @@ function ensureStyle(name) {
     document.head.append(link);
 }
 
+// ページの中で言語を替えるページ（cs・as・ks のトップ）では、<html lang> が変わったら名前を合わせる
+function onLangChange(fn) {
+    new MutationObserver(fn).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+}
+
 function ensureBar() {
     let bar = document.querySelector('.top-bar');
     if (!bar) {
@@ -49,7 +54,6 @@ function ensureBar() {
         document.body.prepend(bar);
     }
     bar.classList.add('site-bar', 'site-bar--plate');
-    bar.setAttribute('aria-label', t('controls.topBarAria') || 'サイト操作');
 
     let toggle = bar.querySelector('[data-menu-toggle]');
     if (!toggle) {
@@ -62,7 +66,12 @@ function ensureBar() {
         bar.append(toggle);
     }
     toggle.innerHTML = MENU_ICON;
-    toggle.setAttribute('aria-label', t('controls.siteMenu'));
+    const names = () => {
+        bar.setAttribute('aria-label', t('controls.topBarAria') || 'サイト操作');
+        toggle.setAttribute('aria-label', t('controls.siteMenu'));
+    };
+    names();
+    onLangChange(names);
 
     let menu = document.getElementById('site-menu');
     if (!menu) {
@@ -91,6 +100,12 @@ function mountLang(bar) {
         langToggle.addEventListener('click', (event) => {
             const b = event.target.closest('[data-site-bar-lang]');
             if (!b || b.dataset.siteBarLang === lang()) return;
+            // ページが自分の言語の切り替え（#lang-toggle。cs・as・ks のトップ）を持っていれば、それを押す。<html lang> が変わり、上の sync が合わせる
+            const own = document.getElementById('lang-toggle');
+            if (own && !bar.contains(own)) {
+                own.click();
+                return;
+            }
             const url = new URL(location.href);
             if (b.dataset.siteBarLang === 'en') url.searchParams.set('lang', 'en');
             else url.searchParams.delete('lang');
@@ -98,12 +113,14 @@ function mountLang(bar) {
         });
     }
     if (!langToggle) return;
-    langToggle.setAttribute('aria-label', t('controls.languageAria') || '言語切替');
+    const names = () => langToggle.setAttribute('aria-label', t('controls.languageAria') || '言語切替');
+    names();
+    onLangChange(names);
     bar.append(langToggle); // 右端
 }
 
 function mountMenu({ toggle, menu }) {
-    renderSiteMenu({
+    const render = () => renderSiteMenu({
         menuElement: menu,
         items: getMenuItems({ currentSite: document.documentElement.dataset.siteBarSite || 'home', context: 'reader' }),
         knowledgeEntries: {},
@@ -112,6 +129,8 @@ function mountMenu({ toggle, menu }) {
         // src/ の一つ上。深い階層のページから開いても同じサイトの根を指す
         siteRoot: new URL('../', import.meta.url).pathname,
     });
+    render();
+    onLangChange(render);
     const controller = createMenuController({ menuElement: menu, toggleButton: toggle });
     toggle.addEventListener('click', (event) => {
         event.stopPropagation();
@@ -173,8 +192,17 @@ function mountFind(bar) {
     b.type = 'button';
     b.className = 'ask-claude__trigger site-find__trigger';
     b.setAttribute('aria-haspopup', 'dialog');
-    b.innerHTML = `${FIND_ICON}<span class="ask-claude__label">${t('find.open')}</span>`;
-    b.title = t('find.open');
+    const names = () => {
+        b.innerHTML = `${FIND_ICON}<span class="ask-claude__label">${t('find.open')}</span>`;
+        b.title = t('find.open');
+        // 窓は次に開くときに今の言語で作り直す
+        if (findDialog && !findDialog.open) {
+            findDialog.remove();
+            findDialog = null;
+        }
+    };
+    names();
+    onLangChange(names);
     b.addEventListener('click', (event) => {
         event.stopPropagation();
         findOpener = b;
