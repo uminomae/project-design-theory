@@ -47,6 +47,14 @@ AUTHORSHIPS = {"pjdhiro-view", "pjdhiro-question", "claude-request", "claude-own
 # 値を決めていないページ。決めたら外す（2026-12-16：意識の構造はしまい、転送ページと archive の写しを outside にした）。
 # blog の 5 枚は、検査の対象に入れた（2026-12-18・判断 j8）。値は設計書 §5 の問いで一つに決まらない記事があるので、決まるまで知らせだけ
 ROLE_PENDING = set()
+# DITA の型（§6）をまだ当てていないページ。blog は 2026-12-18 にナレッジタイプを付けたが、DITA の型は決めていないので、決まるまで知らせだけ
+DITA_PENDING = {
+    "blog/index.html",
+    "blog/posts/2026-11-28-friday.html",
+    "blog/posts/2026-11-28-kousou-confusion.html",
+    "blog/posts/2026-11-28-opinion-bending.html",
+    "blog/posts/2026-12-13-psyche-asis.html",
+}
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 
@@ -259,6 +267,48 @@ def property_notices(paths):
     return out
 
 
+def dita_errs(paths):
+    """DITA の型の印（§6・§11。2026-12-18）。paths は REPO からの相対パス。
+    - 種類の外（outside）のページは、型の印を持たない。
+    - ほかのページは、型の印 pd-dita-type（§6 の型のどれか）と根拠の印 pd-dita-note（文の頭に決め手：機械・読む・pjdhiro）を一つずつ持つ（DITA_PENDING は知らせだけ）。
+    - 英語版（-en.html）は、日本語版と同じ型。
+    - 概念ページの台帳（concept-pages.json）で type が concept のページは pdTerm。"""
+    sys.path.insert(0, os.path.join(REPO, "pd", "scripts"))
+    from dita_table_markup import TYPE_NAMES
+    errs, warns, val = [], [], {}
+    for rel in paths:
+        s = open(os.path.join(REPO, rel), encoding="utf-8").read()
+        r = roles(s)
+        t, n = metas(s, "pd-dita-type"), metas(s, "pd-dita-note")
+        if r == ["outside"]:
+            if t or n:
+                errs.append(f"{rel}：種類の外（outside）のページに、DITA の型の印がある")
+            continue
+        if not t and rel in DITA_PENDING:
+            warns.append(rel)
+            continue
+        if len(t) != 1 or t[0] not in TYPE_NAMES:
+            errs.append(f"{rel}：DITA の型の印（pd-dita-type）が一つでないか、値が §6 の型の外（{t}）")
+            continue
+        if len(n) != 1 or not re.match(r"(機械|読む|pjdhiro)：.", n[0]):
+            errs.append(f"{rel}：DITA の根拠の印（pd-dita-note）が一つでないか、文の頭に決め手（機械・読む・pjdhiro）が無い")
+        val[rel] = t[0]
+    for rel, v in val.items():
+        if rel.endswith("-en.html"):
+            ja = rel[: -len("-en.html")] + ".html"
+            if ja in val and val[ja] != v:
+                errs.append(f"{rel}：英語版の DITA の型（{v}）が、日本語版（{val[ja]}）と違う")
+    try:
+        cp = json.load(open(os.path.join(REPO, "pd", "knowledge", "research", "concept-pages", "concept-pages.json"), encoding="utf-8"))
+        for p in cp.get("pages", []):
+            h = p.get("html")
+            if p.get("type") == "concept" and h and h in val and val[h] != "pdTerm":
+                errs.append(f"{h}：概念ページの台帳に載るのに、DITA の型が pdTerm でない（{val[h]}）")
+    except (OSError, ValueError):
+        errs.append("概念ページの台帳（concept-pages.json）が読めない")
+    return errs, warns
+
+
 def main():
     errs = []
     dv = design_roles()
@@ -305,6 +355,10 @@ def main():
         if m and not m.group(1).strip().lower().startswith("none yet") and os.path.basename(f) not in led:
             enr.append(f)
     errs += [f"{x}：英語版の帯の最終レビューが、台帳 reviews.json に無いのに受けたと書いている（§10.2 の 2）" for x in enr]
+    de, dw = dita_errs([os.path.relpath(os.path.join(ROOT, f), REPO) for f in files()] + other_files())
+    errs += de
+    if dw:
+        print(f"知らせ：DITA の型を決めていないページの印（pd-dita-type）が無い {len(dw)} 件（DITA_PENDING。止めない）")
     if warns:
         print(f"知らせ：値を決めていないページのナレッジタイプの印（pd-knowledge-type）が無い {len(warns)} 件（ROLE_PENDING。止めない）")
     if errs:
