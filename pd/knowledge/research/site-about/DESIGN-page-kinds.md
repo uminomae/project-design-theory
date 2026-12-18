@@ -326,6 +326,7 @@ container は、アプリケーションかデータの置き場（data store）
 - どれが主な中身か。量だけでなく、ページの冒頭の問いと答えがどれに向いているかで見る。
 - 重なりやすい組：ライブラリとテストコード（ライブラリのページにも当てる問いの章がある）。標準ライブラリとアダプタ（アダプタは一般の語も元にする）。やり方と目次（手順の各段が別のページへの案内になっている）。記録と自作ライブラリ（体験から語を立てている）。
 - 吟味しても一つに決まらないときは、迷う例として pjdhiro に聞く。ページを分ける案（脆弱性から、全体を知る のように）も出してよい。
+- 迷う例：パースの創造的な愛と、アブダクション（peirce-love-abduction）。量はパースの論の説明が主で、冒頭の問いと答えは Love駆動開発との重なりと違い。外の論を、Love と呼びたいものに当てるためのページと読み、アダプタにした。一枚のまま、前半につなぐ部（約束の表）、後半にパースの論と違うところを置く（pjdhiro・2026-12-18・決めた）。章が固まれば、後半をページに分けてよい。
 
 あわせて当てる決まり（決めたもの）：
 - 子（サブモジュール）の種類は、親に合わせる。当てるのは、ライブラリ（標準・自作）の親子だけ（2026-12-17）。やり方から章を外に出したページ（Love駆動開発の ldd-*・依存の一覧・vibe-to-code など）は、中身で種類を決める。
@@ -507,8 +508,8 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 |---|---|---|---|
 | pdGuideMap | map | 案内の文を持つ目次。ページを並べて、どこへ進むかを案内する | 案内の文（概要の concept を @chunk で一枚に入れる）・棚の見出し（topichead）・ページへの項（topicref） |
 | pdSiteGuide | map | このサイトそのものの説明と案内 | 説明の段（concept）・案内の段（topichead と topicref）。外の物差しでこのサイトを説明するページは、物差しの説明（concept）と一枚ごとの当てはめ（reference）を内側の topic に持つ |
-| pdTerm | concept | 一つの語を、このサイトでの意味で説明する概念ページ | 使われ方・語の由来・一旦の定義・照らし合わせ・事実とたとえ・保持論点。一行の定義は glossentry に分け、ほかのページから呼ぶ |
-| pdInquiry | concept | 問いを立て、仮説を組み直しながら探る読み物 | 問い・仮説・組み直し・仮説の一覧。部ごとに一つの topic にし、map で並べる |
+| pdTerm | concept | 一つの語を、このサイトでの意味で説明する概念ページ | 使われ方・語の由来・一旦の定義・照らし合わせ・事実とたとえ・保持論点。一行の定義は、「一旦の定義」の節を glossentry と読む |
+| pdInquiry | concept | 問いを立て、仮説を組み直しながら探る読み物 | 問い・仮説・組み直し・仮説の一覧。部ごとに入れ子の topic にする（型は concept のまま） |
 | pdRecord | concept | 起きたことや調べの経緯を、時の順にたどる記録 | 時期ごとの節（section）・ふり返り |
 | pdInteractiveModel | concept | 動かせる模型が本文の主で、動かし方と読み方を添える | 模型（object）・動かし方・読み方の節 |
 | pdSurvey | concept | 研究の見方を二つ以上の章に分けて並べ、並べて見えることをまとめる調べ | 見方ごとの章（section）・並べて見えること・原典と、読む順 |
@@ -519,7 +520,7 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 | pdCatalog | reference | 同じ欄を持つ項を並べた一覧。授業の案も含む | 一覧の表（table）・並べ方の説明 |
 | pdFrameworkMap | reference | 外の物差し（能力の枠組み・研究の分類）に、このサイトのページを当てた対応表 | 物差しの説明・項目とページの対応表（table）・当て方 |
 
-足さなかった型：授業の案は pdCatalog に、形を集めた読み物は concept にまとめた。原文だけの写しは一枚なので reference に残した。一枚ずつ確かめたあと（2026-12-18）も、その他は concept 10 枚・reference 2 枚で、同じ部分を持つ群が三枚以上そろわないので、型は足さない（pjdhiro・2026-12-18）。値は、上の表の型と元の DITA の型のほかは使わない（表に無い値 pdSourceText を、原文だけの写しの reference に直した）。元の DITA の glossgroup（複数の語を一つずつ定義する並び）と troubleshooting（状態・原因・手当て）は、そのまま使う。
+足さなかった型：授業の案は pdCatalog に、形を集めた読み物は concept にまとめた。原文だけの写しは一枚なので reference に残した。一枚ずつ確かめたあと（2026-12-18）も、その他は concept 10 枚・reference 2 枚で、同じ部分を持つ群が三枚以上そろわないので、型は足さない（pjdhiro・2026-12-18）。値は、上の表の型と元の DITA の型のほかは使わない（表に無い値 pdSourceText を、原文だけの写しの reference に直した）。元の DITA の glossgroup（複数の語を一つずつ定義する並び）と troubleshooting（状態・原因・手当て）は、そのまま使う。元の型として使える値は、map・concept・task・reference と、この二つに限る（`scripts/check-page-kinds.py` が、上の表の元の型の列とあわせて道具と照らす）。map の系の型（pdGuideMap・pdSiteGuide）の根拠に書く「内側の topic」は、その map が指す topic と読む（DITA の map は本文を持たず、topicref で topic を指す）。
 
 当てる基準（一枚ごとに全部を見る）：
 - 対象：ナレッジタイプの印が outside のページは当てない。英語版（-en）は日本語版と同じ型で、言語は @xml:lang で持つ（§2.4.6.1）。
@@ -575,11 +576,11 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 | 標準ライブラリ | 21 | analogy・angle-rotation・complex-plane・einstein-rosen-bridge・emerging-abilities・emotion-history・euler-formula・executive-functions・fundamental-theorem-of-algebra・inseparable-abilities・intelligence-structure・interpersonal-abilities・love-history・orthogonal-axis-tools・rotation-multiplication・society-stages・subtraction-kinds・thinking-dispositions・unsupported-ability-models・life-drivers・ldd-unconscious |
 | 自作ライブラリ | 19 | zen-circle-hs・euler-unfolded・comprehension-debt・capacity-after-ai・production-apparatus・good-self-destruction・gravity-love・julia-potential・julia-potential-hs・fundamental-theorem-of-algebra-analogy・three-and-seven・via-vulnerability・no-road-ahead・information-processing-patterns・ldd-creation・ldd-physics・ldd-viewpoints・looking-closer・self-stage-circle（2026-12-17 にアダプタから移した） |
 | テストコード | 7 | method-conditions・management-drivers・nonaka-complement・nonaka-complement-hs・method-frameworks・vibe-to-code・fear-stages-use（2026-12-17 に fear-stages-personality の第三部を分けた） |
-| アダプタ | 6 | mintzberg-schools・business-words（2026-12-17 にテストコードから移した）・fear-stages-personality・stages-defense・emotion-sphere・man（2026-12-18 に intrinsic-motivation-misreadings を分けて足し、witness-and-code を足した） |
+| アダプタ | 6 | mintzberg-schools・business-words（2026-12-17 にテストコードから移した）・fear-stages-personality・stages-defense・emotion-sphere・man（2026-12-18 に intrinsic-motivation-misreadings を分けて足し、witness-and-code を足した。peirce-love-abduction を外部ライブラリから移した） |
 | 目次（ファサード・map） | 8 | susumekata・knowledge-map・interpersonal-skills・abilities・design-flow・cognitive-abilities・situation-analysis・mind-state-words（2026-12-18 にテストコードから移した） |
 | 記録（ログ） | 5 | breath-filter・to-james・love-trajectory・influences-management・influences-psychology |
 
-- ナレッジタイプを見直した（2026-12-16・決めた）：頭脳の能力とされてきたもの・プロジェクトの現状を、どう分析するか を目次へ、忍術の伝書に書かれた、心の持ち方 を外部ライブラリへ移した。パースの創造的な愛と、アブダクション も外部ライブラリへ移した。無意識とは、何か は標準ライブラリのまま。人生の駆動源は、何として見られてきたか は、まだ無い「駆動源とは」の下に入れる（一旦）。分析は `ANALYSIS-std-readings.md`。
+- ナレッジタイプを見直した（2026-12-16・決めた）：頭脳の能力とされてきたもの・プロジェクトの現状を、どう分析するか を目次へ、忍術の伝書に書かれた、心の持ち方 を外部ライブラリへ移した。パースの創造的な愛と、アブダクション も外部ライブラリへ移した（2026-12-18 にアダプタへ移した）。無意識とは、何か は標準ライブラリのまま。人生の駆動源は、何として見られてきたか は、まだ無い「駆動源とは」の下に入れる（一旦）。分析は `ANALYSIS-std-readings.md`。
 - 手順書は、読み物の中では主な中身とまで言えるものが無く、いちばん近い二枚を置いた。やり方の種類へ移す候補。
 - §8.7 の印を今の形のまま置けるかで確かめた（2026-12-17）。置けて仕分けを決めたのは 4 枚：アダプタ fear-stages-personality・テストコード fear-stages-use・記録 love-trajectory・to-james（pjdhiro・2026-12-17・決めた）。mintzberg-schools は、読み取りの道具を広げ、ページは直さずに印と図を置いた。business-words は、印と図を置いた（足した一覧の表は 2026-12-18 に外し、ページの ### の章から読む。どちらも pjdhiro・決めた）。stages-defense は、アダプタのまま、表に印と図を置き、第二部に論ごとの小見出しを立て、それぞれをその論を扱う既存のページの章へ案内した。受け皿の章は工事中で置かず、既存のページへリンクするか、無ければページを足すか、案内を書いて原典へリンクする（pjdhiro・2026-12-17・決めた）。man は、アダプタのまま印と図を置いた（足した説明書の一覧の表は 2026-12-18 に外し、説明書の読み方の表から読む。pjdhiro・決めた）。method-conditions は、テストコードのまま tests の印と図を置き、使うときの条件の二行（環境の側・人の側。「今の答え」の文から起こす）を足した。確かめる場合は md に表を置かず、読み取りの道具が正本の JSON から手法の名を読む。当てる約束（進め方の手法）を置いたアダプタはまだ無く、点検は止めずに知らせる（pjdhiro・2026-12-17・決めた）。management-drivers は、テストコードのまま tests の印と図を置き、頭の二段の文から使う前の制約の章（一つの考え方を、どの場面でも効く正解にしない）と二行を起こし、確かめる場合として一覧の表（考え方｜駆動源・21 行）を足した。当てる約束（経営学の考え方）を置いたアダプタはまだ無い（pjdhiro・2026-12-17・決めた）。2026-12-18 に、足した章と表を外して元の形に戻し、道具が章の形（制約は印の一文・確かめる場合は ### の見出し・条件は ### ごとの表に共通の行）から読むようにした（pjdhiro・2026-12-18・決めた）。mind-state-words は目次へ移した。言葉ごとの表の一つずつがアダプタで、一般の語（標準ライブラリ。たとえば「計画」）に、外の論の自我の発達段階（外部ライブラリ）を当てて、このサイト用に訳す。ページはその表を並べて引く入口（pjdhiro の見立て・2026-12-18）。言葉ごとの表は、JSON の項目のアダプタとして持つ（§8.7）。残りの 8 枚は、一枚ずつ決めて印と図を置いた（2026-12-18・UML の作業の帳の問い 56〜59。self-stage-circle は §7.1 の見直しで自作ライブラリへ移した）：nonaka-complement・nonaka-complement-hs・method-frameworks・vibe-to-code はテストコード、breath-filter・influences-management・influences-psychology は記録のまま。emotion-sphere（動く模型が主。手書きの HTML）は印が無い。
 - 数学の三枚（角度とは・直交する軸とは・引き算とは）は題を変え、補強の章を工事中で置いた（#260）。
