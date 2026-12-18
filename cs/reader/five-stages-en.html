@@ -5,7 +5,7 @@
   再生成: python3 scripts/build-five-stages.py
   デザイン: cs の VI（src/styles/tokens.css の変数と cosmic ambient）。reader-th-template.html と同じ面と見出し。WebGL は使わない
 -->
-<html lang="en">
+<html lang="en" data-site-bar-site="creation" data-site-bar-theme="dark" data-site-bar-lang="link" data-page-toc="article.reader-article">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -115,7 +115,7 @@
   *{box-sizing:border-box}
   body{margin:0;color:var(--ink);
     font-family:var(--cs-font-sans-ui);
-    line-height:1.85;padding:26px 16px 70px;
+    line-height:1.85;padding:calc(1.5rem + 3.5rem + 14px) 16px 70px;
     background:
       radial-gradient(1100px 760px at 18% -8%, rgba(var(--ds-color-accent),.10), transparent 60%),
       radial-gradient(1000px 720px at 100% 4%, rgba(var(--ds-color-accent),.07), transparent 55%),
@@ -190,7 +190,12 @@
     border-top:1px solid var(--line);padding-top:14px;}
   footer a{color:var(--link);text-decoration:none;}
   footer a:hover{text-decoration:underline;}
+  @media (max-width:768px){body{padding-top:calc(1rem + 3.5rem + 12px);}}
 </style>
+<!-- 右上の頭の部品（探す・Claude に質問する・☰・JA/EN）と右の目次。pd/src/site-bar.js・page-toc.js・DESIGN-RULES §17a・2026-12-18 -->
+<link rel="stylesheet" href="../../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
+<link rel="stylesheet" href="../../src/styles/site-bar.css" data-site-bar-style="site-bar">
+<script type="module" src="../../src/site-bar.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -209,7 +214,7 @@
     <p class="reader-lead">This is the current definition of the Five Stages of Creation (Field, Wave, Edge, Vortex, Bundle). The definition is provisional and is written in two layers.</p><p class="reader-lead">Layer 1 is the definition written from pjdhiro's own felt sense. Layer 2 lists features that other theories sometimes describe, as reported in the survey of 30 fields. Each feature in Layer 2 will be discussed in turn and built into Layer 1 to strengthen it. Each time something is built in, it is added to the version record at the end.</p>
   </header>
 
-  <nav class="reader-toc reader-card" aria-label="Contents"><p class="reader-toc-title">Contents</p><ol><li><a href="#the-five-stages-at-a-glance">The five stages at a glance</a></li><li><a href="#layer-1-pjdhiro-s-felt-sense-provisional-definition">Layer 1: pjdhiro's felt sense (provisional definition)</a></li><li><a href="#layer-2-cases-where-other-theories-describe-it-differently-candidates-to-discuss">Layer 2: Cases where other theories describe it this way too (candidates to discuss)</a></li><li><a href="#version-record">Version record</a></li></ol></nav>
+  
 
   <article class="reader-article">
 <h2 class="reader-heading" id="the-five-stages-at-a-glance">The five stages at a glance</h2>

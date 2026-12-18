@@ -234,20 +234,11 @@ def build(src: Path, out: Path) -> None:
     for text, cls in BADGES:
         html = html.replace(text, f'<span class="{cls}">{text}</span>')
 
-    # 目次: 本文の h2（章）から生成し、正本 MD の <!--TOC--> 位置に挿す
-    toc_items = []
-    for hid, text in re.findall(r'<h2[^>]*\bid="([^"]+)"[^>]*>(.*?)</h2>', html, flags=re.S):
-        label = re.sub(r"<[^>]+>", "", text).strip()
-        toc_items.append(f'<li><a href="#{hid}">{label}</a></li>')
-    toc_html = (
-        '<nav class="reader-toc reader-card" aria-label="目次">'
-        '<p class="reader-toc-title">目次</p>'
-        "<ol>" + "".join(toc_items) + "</ol></nav>"
-    )
+    # 目次の印 <!--TOC--> の位置：本文の中の目次カードは置かず、右の目次（pd/src/page-toc.js が h2 から作る）に替えた（2026-12-18）
     ph = re.compile(r"<p>\s*" + TOC_PLACEHOLDER + r"\s*</p>|" + TOC_PLACEHOLDER)
     if not ph.search(html):
         sys.exit("ERROR: <!--TOC--> marker (placeholder) not found in generated body")
-    html = ph.sub(lambda _: toc_html, html, count=1)
+    html = ph.sub(lambda _: "", html, count=1)
 
     page = fill_template(TPL.read_text(encoding="utf-8"), fields).replace("<!--BODY-->", html)
     # 中身が日付の所しか違わなければ、今の日付を保って書き換えない（pd の build-reader-lp.py と同じ）。

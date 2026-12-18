@@ -6,6 +6,8 @@
 //   - JA/EN：ページが .top-bar の中に .lang-toggle を持っていれば、それを右端に置く。持たないページは出さない（英語版の無いページ）
 //     ページの中で言語を替えるページ（cs・as・ks のトップ・ks の読み物）は、<html data-site-bar-lang="query"> を付けると
 //     JA/EN のボタンを作り、押すと ?lang= を付け替えて読み直す
+//     日英を別のファイルに持つページ（cs の読み物）は、data-site-bar-lang="link" で、<link rel="alternate" hreflang> の先へ行く JA/EN を作る
+//   - 右の目次：<html data-page-toc="本文の選択子"> を付けると page-toc.js が作る（cs・ks の読み物）
 // 項目の正本は site-data.mjs の getMenuItems。描画と開閉は ui/menu.js。
 import { getMenuItems, TRANSLATIONS } from './content/site-data.mjs';
 import { createMenuController, renderSiteMenu } from './ui/menu.js';
@@ -111,6 +113,21 @@ function mountLang(bar) {
             else url.searchParams.delete('lang');
             location.href = url.href;
         });
+    }
+    if (!langToggle && document.documentElement.dataset.siteBarLang === 'link') {
+        // 日英を別のファイルに持つページ（cs の読み物など）：<link rel="alternate" hreflang> の先へ行く。
+        // alternate は公開の URL なので、手元でも動くよう、同じフォルダのファイル名として指す
+        const href = (code) => document.querySelector(`link[rel="alternate"][hreflang="${code}"]`)?.getAttribute('href');
+        if (href('ja') && href('en')) {
+            langToggle = document.createElement('div');
+            langToggle.className = 'lang-toggle';
+            langToggle.innerHTML = ['ja', 'en'].map((code) => {
+                const on = code === lang();
+                return on
+                    ? `<button type="button" class="active" aria-pressed="true" lang="${code}">${code.toUpperCase()}</button>`
+                    : `<a href="./${new URL(href(code), location.href).pathname.split('/').pop()}" hreflang="${code}" lang="${code}">${code.toUpperCase()}</a>`;
+            }).join('');
+        }
     }
     if (!langToggle) return;
     const names = () => langToggle.setAttribute('aria-label', t('controls.languageAria') || '言語切替');
@@ -226,6 +243,8 @@ function mount() {
     if (ask) parts.toggle.before(ask);
     if (!document.documentElement.hasAttribute('data-site-bar-nofind')) mountFind(parts.bar);
     mountLang(parts.bar);
+    // cs・ks の読み物の右の目次（<html data-page-toc="本文の選択子">・page-toc.js）
+    if (document.documentElement.dataset.pageToc) import('./page-toc.js').then((m) => m.mountPageToc());
     if (pendingStyles.length) {
         const hidden = [parts.bar, parts.menu];
         hidden.forEach((el) => { el.style.visibility = 'hidden'; });

@@ -12,7 +12,7 @@
   - カラーは src/styles/tokens.css の CSS 変数経由。生 rgba(数値) 直書き禁止
   - ページ固有 semantic 色（--green/--amber）は dashboard.html の page-local palette を踏襲
 -->
-<html lang="ja">
+<html lang="ja" data-site-bar-site="creation" data-site-bar-theme="dark" data-page-toc="article.reader-article">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,7 +30,7 @@
 <meta property="og:url" content="https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html">
 <meta property="og:site_name" content="創造とは">
 <meta property="og:locale" content="ja_JP">
-<meta property="article:modified_time" content="2026-12-10">
+<meta property="article:modified_time" content="2026-12-18">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="波間の渦 — 宇宙は「モノ」でできているか、「流れ」でできているか">
 <meta name="twitter:description" content="「宇宙は海の渦のような現象でできている」という直観を、物理学と思想史のどこまでが支えるのかを確かめる読み物。実証・解釈・推測を混ぜずに刻む。">
@@ -65,7 +65,7 @@
       "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html",
       "inLanguage": "ja",
       "creativeWorkStatus": "Draft",
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-18",
       "author": {
         "@type": "Person",
         "name": "Claude",
@@ -136,7 +136,7 @@
   *{box-sizing:border-box}
   body{margin:0;color:var(--ink);
     font-family:var(--cs-font-sans-ui);
-    line-height:1.85;padding:26px 18px 70px;
+    line-height:1.85;padding:calc(1.5rem + 3.5rem + 14px) 18px 70px;
     /* cosmic ambient (DESIGN.md §1): radial-gradient は Three.js 背景の
        フォールバック（WebGL 不可・reduced-motion・ロード失敗時）。
        WebGL 成功時は #canvas-container が手前に重なる。 */
@@ -261,7 +261,12 @@
     border-top:1px solid var(--line);padding-top:14px;}
   footer a{color:var(--link);text-decoration:none;}
   footer a:hover{text-decoration:underline;}
+  @media (max-width:768px){body{padding-top:calc(1rem + 3.5rem + 12px);}}
 </style>
+<!-- 右上の頭の部品（探す・Claude に質問する・☰・JA/EN）と右の目次。pd/src/site-bar.js・page-toc.js・DESIGN-RULES §17a・2026-12-18 -->
+<link rel="stylesheet" href="../../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
+<link rel="stylesheet" href="../../src/styles/site-bar.css" data-site-bar-style="site-bar">
+<script type="module" src="../../src/site-bar.js"></script>
 </head>
 <body>
 <div id="canvas-container" aria-hidden="true"></div>
@@ -285,7 +290,7 @@
 <div class="wrap">
   <!-- 頭の注意書き：四行と注記の決まりは docs/rules/writing.md §6-8。中身は正本の front matter の banner -->
   <div class="draft-banner">
-    <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-10<br>
+    <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
     最終レビュー：まだ受けていません。<br>
     状態：🚧 <b>工事中</b>です。<br>
     正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/themes/TH-001-wave-vortex-ontology/READER-wave-vortex.md">GitHub の原稿</a><br>
@@ -323,7 +328,7 @@
 </div>
 </details>
 
-<nav class="reader-toc reader-card" aria-label="目次"><p class="reader-toc-title">目次</p><ol><li><a href="#第1章-モノでなく流れが作る形--台所体素粒子">第1章 「モノ」でなく「流れが作る形」 — 台所・体・素粒子</a></li><li><a href="#第2章-渦で宇宙を作ろうとした人たち--300年の物語">第2章 渦で宇宙を作ろうとした人たち — 300年の物語</a></li><li><a href="#第3章-実験室にブラックホールを作る--中身が器の数学に従う">第3章 実験室にブラックホールを作る — 中身が「器の数学」に従う</a></li><li><a href="#第4章-器そのものは超流体か--いちばん高い段">第4章 器そのものは超流体か — いちばん高い段</a></li><li><a href="#第5章-本体の30領域調査へ持ち帰る--関連領域と五段階モデルとの対応">第5章 本体の30領域調査へ持ち帰る — 関連領域と五段階モデルとの対応</a></li><li><a href="#第6章-で器はどうなのか--いまの答え">第6章 で、器はどうなのか — いまの答え</a></li><li><a href="#調査のいま">調査のいま</a></li><li><a href="#出典脚注">出典（脚注）</a></li></ol></nav>
+
 <h2 class="reader-heading" id="第1章-モノでなく流れが作る形--台所体素粒子">第1章 「モノ」でなく「流れが作る形」 — 台所・体・素粒子</h2>
 <p><strong>この章で学ぶこと</strong>: 「モノではなく、流れが作り続けるパターンこそが実在の単位だ」という見方が、化学・物理・生物学という遠く離れた三つの分野で、それぞれ独自に形になっている——という事実です。冒頭の二段の問いで言えば、まず「<strong>中身</strong>」の側（対流の模様・素粒子・生きもの、つまり器の中に現れるものたち）について、「波間の渦のよう」がどこまで本当かを確かめます。難しく聞こえますが、三つとも芯は同じ一つのことを言っています。いちばん身近なところ——台所——から始めましょう。</p>
 <p><strong>1. 散逸構造（プリゴジン、1977 年ノーベル化学賞）— 流れが作る秩序</strong></p>
