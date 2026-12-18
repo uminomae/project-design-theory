@@ -1,9 +1,18 @@
 # 時間とは
 
 <div class="reader-lead glow-card" id="tm-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>時間という語を定義する概念ページです。</p>
-<p>時間を、自分が未来へ向かって進むと見ることも、未来が向こうからやってくると見ることもできます。この時間の向きは、読み物「<a href="no-road-ahead.html">時間とは：時間の向き - 僕の前に道はない</a>」で見ています。</p>
-<p>このページは、時間がこれまで何として言われてきたかを、Claude が原典を読んで並べています。</p>
+<p>このページは、pjdhiro の依頼で Claude が原典を調べ、時間という概念を解説しています。</p>
+<p>問い：このサイトでいう時間とは、何を指すのでしょうか。</p>
+<p>今ある手がかり：時間は、物や出来事の側からも、受け取る心の側からも言われてきて、一つの定義にはまとまっていません。</p>
+<p>骨格：アリストテレスからエディントンまでの言い方を並べて始め、語の来歴、時点と長さの区別を見て、このサイトでの時間の向きへと進みます。</p>
+</div>
+
+時間の向きは、別の読み物で見ています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="no-road-ahead.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">時間とは：時間の向き - 僕の前に道はない</span><span class="reader-linkcard__sub">時間を、自分が未来へ向かうと見るか、未来がやってくると見るか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/no-road-ahead.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -11,7 +20,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトでいう時間とは、何を指すのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>🚧 工事中</p>
+<p>時間とは何かは古くから問われてきましたが、答えは一つにまとまっていません。原典を並べると、アリストテレスやニュートンのように運動や出来事の側から書く言い方と、アウグスティヌスやカントのように心や意識の側から書く言い方に分かれて見えます。ふだん一語で言う「時間」には、ある時点と、時点のあいだの長さの二つが入っています。このサイトでは、自分が未来へ向かうと見るか、未来がやってくると見るか、という時間の向きを、別の読み物で見ています。</p>
 </div>
 <!--UML:class 時間-->
 

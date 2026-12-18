@@ -1,5 +1,12 @@
 # 知能とは
 
+<div class="reader-lead glow-card" id="ca-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の問いに Claude が出典を調べて答え、知能という概念を、知能検査の点を分けてきた整理から解説しています。</p>
+<p>問い：知能検査の点は、どんな整理で分けられてきたのでしょうか。</p>
+<p>今のところの答え：一般因子から流動性と結晶性の区別を経て、いまは三つの層で並べる CHC の整理が、最も広く認められています。</p>
+<p>骨格：スピアマンの一般因子から始め、流動性知能と結晶性知能の区別を経て、三つの層で並べる CHC の整理へと進みます。</p>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>知能検査の点は、どんな整理で分けられてきたのでしょうか。いま共通の言葉になっている分け方は何でしょうか。</p>

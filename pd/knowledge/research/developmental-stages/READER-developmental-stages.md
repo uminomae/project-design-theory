@@ -1,8 +1,18 @@
 # 自我の発達段階とは
 
 <div class="reader-lead glow-card" id="ds-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>「心理的安全性を高めよう」という呼びかけは、ある人には仲間外れにしないことに、別の人には自分の成果に口を出されないことに聞こえるかもしれません（<a href="psychological-safety.html#ps-stage-table">心理的安全性とは</a>の冒頭の表）。「内発的動機」や「信頼」でも、同じことが起きるかもしれません。</p>
-<p>このページは、pjdhiro の見方を手がかりに、Claude が成人の発達の研究を調べて答えています。読むと、言葉がすれ違ったときに、定義を正すだけでは埋まらない違いがどこから来るのかを考える手がかりが得られます。</p>
+<p>このページは、pjdhiro の問いに Claude が出典を調べて答え、自我の発達段階という概念を、成人の発達の研究から解説しています。</p>
+<p>問い：同じ言葉が、人によってまるで違う意味で受け取られるのは、なぜでしょうか。</p>
+<p>今のところの答え：段階は何を対象として見られるかの違いとして書かれていて、言葉が違って届くわけの一つは、受け取る人の段階の違いにありそうです。</p>
+<p>骨格：段階の分け方と、優劣でないことから始め、感情の言い表し方、対象にできるもの、脅威と守り、固着と退行を経て、言葉の受け取られ方へと進みます。</p>
+</div>
+
+同じ呼びかけが段階によって違って聞こえる例は、心理的安全性とはの冒頭の表にあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="psychological-safety.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">心理的安全性とは</span><span class="reader-linkcard__sub">心理的安全性という言葉が何を指しているのかを、二つの視点で見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psychological-safety.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>

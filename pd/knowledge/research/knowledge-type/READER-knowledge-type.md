@@ -1,9 +1,18 @@
 # ナレッジタイプとは
 
 <div class="reader-lead glow-card" id="kt-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このサイトには、語の意味を書くページ、手順を書くページ、案内だけのページ、記録のページが混ざっています。ナレッジタイプは、一枚のページを、プログラムの部品にたとえて分けた種類です。このサイトが立てた語です。</p>
-<p>種類を分ける大事な目は、手順があるかです。手順でなければ、どれだけ知識を書いても、それだけでは実行できません。</p>
-<p>このサイトの全部のページに、どの種類が何枚あるかは「<a href="site-knowledge-type.html">ナレッジタイプ：ページをコードの部品にたとえる</a>」にあります。ここでは、ナレッジタイプという語と、種類の分け方を見ます。</p>
+<p>このページは、pjdhiro の見方を Claude が出典と照らしてまとめ、このサイトが立てたナレッジタイプという語を解説しています。</p>
+<p>問い：ナレッジタイプとは、ページの何を、どう分けた種類なのでしょうか。</p>
+<p>今のところの答え：ページをプログラムの部品にたとえ、サイトのどの部分かと、その中で何をするかの二つの層で付けた種類で、手順があるかを大事な目にします。</p>
+<p>骨格：これまでの言われ方と語の来歴から始め、切り出された訳、陰に隠れる事柄、隣の見方との違い、一旦の定義、五段階、サイトの中での意味、発達の段階、事実とたとえの境へと進みます。</p>
+</div>
+
+このサイトの全部のページに、どの種類が何枚あるかは、次のページにあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="site-knowledge-type.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">ナレッジタイプ：ページをコードの部品にたとえる</span><span class="reader-linkcard__sub">公開ページを、プログラムの部品にたとえて分けた種類と、その枚数。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-knowledge-type.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>

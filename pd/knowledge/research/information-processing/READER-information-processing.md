@@ -3,7 +3,21 @@
 <!--組み立ての決まり：情報処理とはと感情処理とは（emotional-processing・information-processing）は対の概念ページで、構造を似たものにそろえる。どちらも入力から出力までの総論のガイドで、ファサードの関数のような位置付け：各段から各論の概念ページ（モジュール）を呼び出し、各論はここに書かない。一事例のページ（心の現状分析手法）は、分析する段での実装例として案内する。片方の章立てを変えたら、もう片方も見る（stance.md 1-4・decisions.md の両ページの行。2026-12-12）-->
 
 <div class="reader-lead glow-card" id="ip-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>概念ページ「<a href="emotional-processing.html">感情処理とは</a>」は、コミュニケーションを、情報処理と感情処理の二つに分けて見ています。では、その片方の情報処理とは、何を受けて、何をすることなのか。このページは、その語を定義します。情報処理の型（デザインパターン）は、読み物「<a href="information-processing-patterns.html">情報処理のデザインパターン</a>」に並べています。</p>
+<p>このページは、pjdhiro の依頼で Claude が出典を調べ、感情処理と対になる、情報処理という概念を解説しています。</p>
+<p>問い：このサイトでいう情報処理とは、何を受けて、何をすることでしょうか。</p>
+<p>今のところの答え：情報処理は、信号を受けて解き、ほかの形に変えて渡すことで、心の情報を主に切り取った処理を感情処理と呼びます。</p>
+<p>骨格：これまでの言われ方と語の来歴から始め、語が切り出された訳、陰に隠れる事柄、一旦の定義、五段階への当てはめ、サイトの中での意味、発達の段階へと進みます。</p>
+</div>
+
+対になる感情処理と、情報処理の型は、次のページにあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="emotional-processing.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは</span><span class="reader-linkcard__sub">感情処理が、何を受けて、何をして、何を渡すかを、入力から出力まで通して見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="information-processing-patterns.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">情報処理のデザインパターン</span><span class="reader-linkcard__sub">情報を受けて、変えて、渡すやり方に何度も現れる型を探す。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing-patterns.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>

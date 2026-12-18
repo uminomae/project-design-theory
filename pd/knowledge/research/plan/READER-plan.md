@@ -1,9 +1,18 @@
 # 計画とは
 
 <div class="reader-lead glow-card" id="pl-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>「計画を立てよう」と言うとき、先のことをあらかじめ考えておくことを思う人も、決まった手順の表を思う人もいるかもしれません。それに、計画は、そのとおりに進まないことがあります。計画とは、何なのでしょうか。</p>
-<p>この問いに、Claude が辞書と事典、研究者の書いたものを原典で調べて答えています。何を計画と呼び、なぜ外れるとされ、外れることがどう書かれてきたかが分かると、計画の話がすれ違ったときに確かめる足場になります。</p>
-<p>プロジェクトデザインの全体の中での、この語の置き場は、<a href="susumekata.html#ps-plan">プロジェクトデザイン概論</a>にあります。</p>
+<p>このページは、pjdhiro の依頼で Claude が出典を調べ、計画という概念を解説しています。</p>
+<p>問い：計画とは、何でしょうか。</p>
+<p>今のところの答え：計画は、あらかじめ方法や順序を考えることとされ、予測できない変動や合意の無さで外れることも、分野をまたいで書かれてきました。</p>
+<p>骨格：何を計画と呼ぶかから始め、なぜ外れるとされるか、計画どおりに進まないことの書かれ方を経て、段階による受け取られ方へと進みます。</p>
+</div>
+
+プロジェクトデザインの全体の中での、この語の置き場は、概論にあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="susumekata.html#ps-plan">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の入口 — 概論：計画とは</span><span class="reader-linkcard__sub">計画という語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-plan</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>

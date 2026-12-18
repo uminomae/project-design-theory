@@ -1,9 +1,18 @@
 # プロジェクトとは
 
 <div class="reader-lead glow-card" id="pj-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>「プロジェクト」と言うとき、思い浮かべるものは人によって違うかもしれません。行う作業を思う人も、集まった人の組織を思う人も、先に立てた計画を思う人もいます。同じ語で話しているのに、話がすれ違うのはなぜでしょうか。</p>
-<p>この問いに、Claude が団体と辞書の定義を原典で調べて答えています。どこが共通し、どこで分かれるかが分かると、話がすれ違ったときに、どこで分かれているかを確かめる足場になります。</p>
-<p>プロジェクトデザインの全体の中での、この語の置き場は、<a href="susumekata.html#ps-project">プロジェクトデザイン概論</a>にあります。</p>
+<p>このページは、pjdhiro の依頼で Claude が出典を調べ、プロジェクトという概念を解説しています。</p>
+<p>問い：プロジェクトとは、何でしょうか。</p>
+<p>今のところの答え：団体の定義は、独自・一時的・成果に向かうことの三つで重なり、成果をどこまで先に置くかと、何として見るかで分かれます。</p>
+<p>骨格：団体の定義に共通することから始め、成果をどこまで先に見るか、何として見るか、どこまでをそう呼ぶかへと進み、発達の段階による受け取られ方を見ます。</p>
+</div>
+
+プロジェクトデザインの全体の中での、この語の置き場は、概論にあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="susumekata.html#ps-project">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の入口 — 概論：プロジェクトとは</span><span class="reader-linkcard__sub">プロジェクトという語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-project</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>

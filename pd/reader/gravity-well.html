@@ -54,7 +54,7 @@
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/gravity-love.png">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-08">
-    <meta property="article:modified_time" content="2026-12-18">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -75,7 +75,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "重力の井戸", "url": "https://uminomae.github.io/project-design-theory/reader/gravity-well.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-08",
-          "dateModified": "2026-12-18",
+          "dateModified": "2026-12-19",
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "たとえの発案"},
           "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -98,16 +98,31 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-04・<a href="https://github.com/uminomae/project-design-theory/blob/0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0/pd/knowledge/research/gravity-well/READER-gravity-well.md">ver. 1.016</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/compare/0c8cc06c3bac...13860dd2c62a">ver. 1.016→1.024 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/gravity-well/READER-gravity-well.md">GitHub の原稿</a>
             </div>
-            <header class="reader-hero" id="overview">
-                <h1>重力の井戸とは <span class="reader-version" data-reader-version="1.045" title="版。直すたびに 0.001 上がります">ver. 1.045</span></h1>
+            <header class="reader-hero">
+                <h1>重力の井戸とは <span class="reader-version" data-reader-version="1.046" title="版。直すたびに 0.001 上がります">ver. 1.046</span></h1>
                 <p class="reader-lead">このサイトでは、重力のはたらきを、すり鉢のようなくぼみの絵で表し、「重力の井戸」と呼んでいます。<a href="love-driven-dev.html">Love駆動開発の読み物</a>は、この絵を、見えない駆動源を考えるたとえとして何度も使います。このページは、その絵が何を描いているか、どこまでが物理の事実で、どこからがたとえかをまとめます。</p>
             </header>
             <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="gw-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が出典を調べ、重力の井戸という絵が何を描いているかを解説しています。</p>
+<p>問い：重力の井戸は、何を描いた絵で、どこからがたとえなのでしょうか。</p>
+<p>今のところの答え：重力の井戸は重力場をくぼみの深さとして描いた模式図で、中心に愛を置く読みは、見えない駆動源を考えるためのたとえです。</p>
+<p>骨格：絵が何を描いたかから始め、中心の三つの性質、ブラックホール、たとえに使う訳、事実とたとえの境、五段階と発達の段階への当てはめ、使われる場所へと進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>重力の井戸は、何を描いた絵で、どこまでが物理の事実で、どこからがたとえなのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+重力の井戸は、質量のまわりの重力場を、くぼみの深さ（重力ポテンシャル）として立体に描いた模式図です。実際の空間が、下へへこんでいるわけではありません。井戸の中心には、動かないのに周りを回している、何もないかのように見える、自分からは見えない、という三つの性質があります。重力も、直接は見えないまま、動かされているものの動き方で書かれてきました。Love駆動開発は、この形を借りて、見えない駆動源を考えます。中心に愛を置くのはたとえで、Love と重力が同じ法則に従うかは、確かめる手前に置いています。
+</div>
+
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="重力の井戸は何を描いた絵か" open><summary><h2 class="sec-h2">重力の井戸は、何を描いた絵か</h2></summary><div class="secbody">
 

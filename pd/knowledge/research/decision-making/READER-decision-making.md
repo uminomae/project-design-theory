@@ -1,9 +1,18 @@
 # 意思決定とは
 
 <div class="reader-lead glow-card" id="dm-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの</a>」が意思決定に役立つのではないか、という pjdhiro の見立てから、Claude が原典を調べて書いています。</p>
-<p>自分がふだんどう決めているのか、組織で何かが決まるときに何が起きているのかを見直す足場になります。</p>
-<p>まだ中途半端なページです。研究が意思決定をどう見てきたかは並べ終えましたが、Love駆動開発の見方を当てる終わりの章「円と二つの軸で見る、仮案１」は工事中です。</p>
+<p>このページは、pjdhiro の問いに Claude が出典を調べて答え、意思決定という概念を解説し、終わりに Love駆動開発の見方を当てる仮の案を置きます。</p>
+<p>問い：意思決定とは何をすることで、人や組織は実際にどう決めているのでしょうか。</p>
+<p>今のところの答え：研究は、意思決定を見る範囲を、選ぶ一瞬からその前と後へ、そして体・組織・状況のほうへ広げてきました。</p>
+<p>骨格：語の来歴と合理的な選択から始め、限定合理性、判断のずれ、現場の決め方、感情と体を経て、組織の決め方と選ぶことの前と外へと進みます。</p>
+</div>
+
+終わりの章で当てる見方は、Love駆動開発の読み物から来ています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="love-driven-dev.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの</span><span class="reader-linkcard__sub">人は何に駆られて、プロジェクトを始めるのかを問う読み物。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>

@@ -3,9 +3,18 @@
 <!--組み立ての決まり：情報処理とはと感情処理とは（emotional-processing・information-processing）は対の概念ページで、構造を似たものにそろえる。どちらも入力から出力までの総論のガイドで、ファサードの関数のような位置付け：各段から各論の概念ページ（モジュール）を呼び出し、各論はここに書かない。一事例のページ（心の現状分析手法）は、分析する段での実装例として案内する。片方の章立てを変えたら、もう片方も見る（stance.md 1-4・decisions.md の両ページの行。2026-12-12）-->
 
 <div class="reader-lead glow-card" id="ep-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>話しても通じないとき、足りないのは説明でしょうか。人には、言葉や情報を処理するしくみとは別に、感情を処理するしくみがある、と pjdhiro は見ています。pjdhiro は、この感情処理を、自分を関数とし、環境や人を引数として受け取る計算にもたとえています。</p>
-<p>このページは、対になる「<a href="information-processing.html">情報処理とは</a>」と同じ作りで、感情処理が何を受けて、何をして、何を渡すのかを、入力から出力まで通して案内します。段ごとの詳しい話は、それぞれの概念ページに任せ、このページからはそこへ案内します。</p>
-<p>🚧 工事中です。価値と受容の段は、まだ短い説明だけです。出力の慈悲の段は、まだ説明がありません。</p>
+<p>このページは、pjdhiro の見方を Claude が出典と照らしてまとめ、感情処理という概念を、入力から出力まで通して解説しています。</p>
+<p>問い：感情処理とは、何を受けて、何をして、何を渡すことでしょうか。</p>
+<p>今のところの答え：pjdhiro の見方では、感情処理は、外から受けた感情を観て、人と自分の感情を分け、受け入れて、解釈と慈悲を渡す、くり返しの過程です。</p>
+<p>骨格：これまでの言われ方と語の来歴から始め、入力から出力までの一旦の定義、層に積まれた処理、創造の5段階、このサイトでの意味、発達の段階へと進みます。</p>
+</div>
+
+対になる情報処理も、同じ作りで定義しています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="information-processing.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">情報処理とは</span><span class="reader-linkcard__sub">情報処理が、何を受けて、何をすることかを定義する。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>

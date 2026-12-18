@@ -1,9 +1,18 @@
 # 恐れの種類とは
 
 <div class="reader-lead glow-card" id="ph-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>同じ発達の段階にいても、何に身構え、どう守るかは、人によって違います。発達の段階と、性格や気質は、どこでつながっているのでしょうか。このページは、その結び目を「恐れ」に見ます。</p>
-<p>このページは、pjdhiro の見方に、Claude が原典を調べて答えています。性格の見方の全体は、「<a href="personality.html">性格とは</a>」にあります。</p>
-<p>🚧 まだ叩き台のページです。型と重さを掛けた見取りの中身は、本で確かめてから入れるので、工事中です。</p>
+<p>このページは、pjdhiro の見方を Claude が出典と照らしてまとめ、恐れの種類という見方を解説しています。</p>
+<p>問い：発達の段階と性格の型は、何でつながっているのでしょうか。</p>
+<p>今のところの答え：二つは、心が無意識に守ろうとする弱いところ（守りたい穴）への恐れでつながっているのではないか、と見ています。</p>
+<p>骨格：恐れの種類のこれまでの言われ方と来歴から始め、一旦の定義、二つの発達の物差しの違い、段階と性格のつながりへと進み、型とレベルを掛けた見取りで終えます。</p>
+</div>
+
+性格の見方の全体は、性格とはにあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="personality.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">性格とは</span><span class="reader-linkcard__sub">性格（パーソナリティ）を、心理学がどう言ってきたかで見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/personality.html</span></span>
+</a>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>このページの見方は、診断でも、人を判定するためのものでもありません。自分のいまの状態を見直すための、見立ての道具です。発達の段階で見る見方と同じく、数ある視点の一つです。使うには、自分の心の動きを対象として見る力（メタ認知）や、精神分析で、聞き手が相手に向けて抱く感情（逆転移）を手がかりにするような技能が要ります。</p>

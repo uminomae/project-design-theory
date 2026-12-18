@@ -1,9 +1,18 @@
 # プロジェクトマネジメントとは
 
 <div class="reader-lead glow-card" id="pm-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>「プロジェクトマネジメント」と言うとき、知識や技法の体系を思う人も、人をまとめて動かす力を思う人もいるかもしれません。専門の団体は、この語をどう定義しているのでしょうか。</p>
-<p>この問いに、Claude が団体の定義を原典で調べて答えています。どこがそろい、どこで分かれるか、進め方はどう選ぶとされているかが分かると、話がすれ違ったときに確かめる足場になります。</p>
-<p>プロジェクトデザインの全体の中での、この語の置き場は、<a href="susumekata.html#ps-pm">プロジェクトデザイン概論</a>にあります。</p>
+<p>このページは、pjdhiro の依頼で Claude が出典を調べ、プロジェクトマネジメントという概念を、専門の団体の定義を並べて解説しています。</p>
+<p>問い：プロジェクトマネジメントとは、何でしょうか。</p>
+<p>今のところの答え：団体の定義は、プロジェクトの要求や目的を満たすことを目指す点でそろい、そこへ何を当てるかで分かれます。</p>
+<p>骨格：何に届くことを目指すかから始め、何を当てるか、進め方をどう選ぶかを経て、段階による受け取られ方へと進みます。</p>
+</div>
+
+プロジェクトデザインの全体の中での、この語の置き場は、概論にあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="susumekata.html#ps-pm">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の入口 — 概論：プロジェクトマネジメントとは</span><span class="reader-linkcard__sub">プロジェクトマネジメントという語の、プロジェクトデザインの中での置き場。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#ps-pm</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>

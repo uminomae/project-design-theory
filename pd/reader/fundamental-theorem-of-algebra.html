@@ -104,13 +104,15 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/fundamental-theorem-of-algebra/READER-fundamental-theorem-of-algebra.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>代数学の基本定理とは <span class="reader-version" data-reader-version="1.028" title="版。直すたびに 0.001 上がります">ver. 1.028</span></h1>
+                <h1>代数学の基本定理とは <span class="reader-version" data-reader-version="1.029" title="版。直すたびに 0.001 上がります">ver. 1.029</span></h1>
                 <p class="reader-subtitle">n 次の方程式は、平面に n 個の答えを持つ</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="ft-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p><code>x² + 1 = 0</code> には、数直線の上に答えがありません。2 乗した数は 0 より小さくならないので、1 を足すと 0 に届かないからです。数を平面まで広げると、0 の真上の <code>i</code> と、真下の <code>−i</code> の二つが答えになります。</p>
-<p>数直線の上だけで考えるのを止めたい、という pjdhiro の頼みに、Claude が調べて答えるページです。中学の数学で読める言葉で、一つの方程式の答えが、いくつかに分かれて平面に並ぶ様子を追えます。</p>
+<p>このページは、pjdhiro の依頼で Claude が出典を調べ、代数学の基本定理を、方程式の答えが平面に並ぶ様子として、中学の数学の言葉で解説しています。</p>
+<p>問い：代数学の基本定理は、方程式の答えの数について何を言っているのでしょうか。</p>
+<p>今のところの答え：数を平面まで広げれば、n 次方程式の答えは、重なりも数えて必ず n 個そろいます。</p>
+<p>骨格：x² + 1 = 0 の答えを数直線の上と下に見つけることから始め、答えの数が次数と同じになること、zⁿ = 1 の答えが円を n 等分することへと進みます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -119,7 +121,12 @@
 <blockquote class="reader-callout reader-request">
 <p><strong>pjdhiro の見方：</strong>一次元の数直線的な思考を止めたい。</p>
 </blockquote>
-<p>代数学の基本定理は、数直線だけで考えると答えが足りなくなることを、いちばん素朴な形で見せる数学です。方程式の答えを数直線の上だけで探すと、答えが無いことも、次数より少ないこともあります。x を n 回掛け合わせた項までを持つ方程式（n 次方程式）は、複素数の平面まで広げると、重なりも数えて、ちょうど n 個の答えを持ちます。これを代数学の基本定理と呼びます。答えを探すのに、平面より外の数は要りません。<code>zⁿ = 1</code> では、答えが円の上を同じ角度ずつ回った所に並びます。</p>
+<p class="reader-lead"><span class="reader-lead__label">問い</span>方程式の答えは、数直線の上だけで探すと足りなくなることがあります。代数学の基本定理は、答えの数について何を言っているのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<code>x² + 1 = 0</code> には、数直線の上に答えがありません。2 乗した数は 0 より小さくならないので、1 を足すと 0 に届かないからです。数を平面まで広げると、0 の真上の <code>i</code> と、真下の <code>−i</code> の二つが答えになります。代数学の基本定理は、数直線だけで考えると答えが足りなくなることを、いちばん素朴な形で見せる数学です。方程式の答えを数直線の上だけで探すと、答えが無いことも、次数より少ないこともあります。x を n 回掛け合わせた項までを持つ方程式（n 次方程式）は、複素数の平面まで広げると、重なりも数えて、ちょうど n 個の答えを持ちます。これを代数学の基本定理と呼びます。答えを探すのに、平面より外の数は要りません。<code>zⁿ = 1</code> では、答えが円の上を同じ角度ずつ回った所に並びます。
+</div>
+
 <details id="fig-fundamental-theorem-of-algebra-definition-props" data-peek hidden><summary>代数学の基本定理のクラス図のプロパティ</summary>
 
 <ul>
