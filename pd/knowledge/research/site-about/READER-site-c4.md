@@ -10,7 +10,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトのページは、何が何に入り、どこで動くのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>中身の知識ベースは、手元・GitHub Pages・読み手の LLM の三か所に置かれます。ほとんどの公開ページは、ブラウザで動くアプリも兼ねます（2026-12-16 に数えた公開の HTML 188 枚のうち 187 枚）。C4 の五つの段は、一つずつ、このサイトのものに当てました（章「読み替え：C4 の段を、このサイトに当てる」）。</p>
+<p>中身の知識ベースは、手元・GitHub Pages・読み手の LLM の三か所に置かれます。ほとんどの公開ページは、ブラウザで動くアプリも兼ねます（2026-12-16 に数えた公開の HTML 188 枚のうち 187 枚）。C4 の四つの段と使う人は、一つずつ、このサイトのものに当てました。語の意味まで広げたのは、code をページの文章と読む所と、component をページの種類と読む所の二か所です（章「読み替え：C4 の段を、このサイトに当てる」）。</p>
 </div>
 
 ## 五枚の図
@@ -51,18 +51,18 @@
 
 ### 使う段
 
-<div><p>このサイトに当てた C4 の段は、次の五つです。段ごとの原文の定義は、概念ページ「<a href="c4-model.html#段ごとの定義">C4 モデルとは</a>」の表にあります。</p></div>
+<div><p>このサイトに当てたのは、C4 の四つの段と、使う人（person）です。person は段ではなく、システムを使う側です。原文の定義は、概念ページ「<a href="c4-model.html#段ごとの定義">C4 モデルとは</a>」の表にあります。</p></div>
 
 <!--UML:interface C4 の段を、このサイトに当てる-->
-<div><div class="tablefit ks-stack"><table><tr><th>段</th><th>このサイトで</th></tr><tr><td><code>person（使う人）</code></td><td>読み手（ブラウザで読む・自分の LLM に入れる）と pjdhiro（書く・判定する）</td></tr><tr><td><code>software system</code></td><td>repo 全体。cs・as・ks も一緒に公開されるので同じシステムに入れる</td></tr><tr><td><code>container</code></td><td>知識ベース・作業の設定・ブラウザのアプリ・作る・確かめる script の四つ</td></tr><tr><td><code>component</code></td><td>ページの種類（ナレッジタイプの分類）</td></tr><tr><td><code>code</code></td><td>一枚ずつのページ（正本の md）</td></tr></table></div></div>
+<div><div class="tablefit ks-stack"><table><tr><th>段と使う人</th><th>このサイトで</th></tr><tr><td><code>person（使う人）</code></td><td>読み手（ブラウザで読む・自分の LLM に入れる）と pjdhiro（書く・判定する）</td></tr><tr><td><code>software system</code></td><td>repo 全体。cs・as・ks も一緒に公開されるので同じシステムに入れる</td></tr><tr><td><code>container</code></td><td>知識ベース・作業の設定・ブラウザのアプリ・作る・確かめる script の四つ</td></tr><tr><td><code>component</code></td><td>ページの種類（ナレッジタイプの分類）</td></tr><tr><td><code>code</code></td><td>一枚ずつのページ（正本の md）</td></tr></table></div></div>
 
 <!--FIGURE:site-c4-uml-->
 
 ### 段と語を、どこまで替えたか
 
-<div><p>C4 には、UML のプロファイルのような決まった拡張の仕組みはありません。公式サイトが書く拡張の考えは、概念ページの「<a href="c4-model.html#拡張の考え">拡張の考え</a>」にあります。このサイトでは、段を足しません。語の読み替えは、component を「種類（ナレッジタイプ）」と読む一つだけにします。C4 が許すと書くのは、皆がはっきり分かるようにしたうえで語を替えることで、意味まで替えることは書いていません。ここでの読み替えは、それを一歩広げた Claude の読みです。ページどうしの関係と使われ方は、UML の見方が受け持ちます。</p></div>
+<div><p>読んだ公式サイトのページ（FAQ・記法）には、UML のプロファイルのような決まった拡張の仕組みは見当たりません。公式サイトが書く拡張の考えは、概念ページの「<a href="c4-model.html#拡張の考え">拡張の考え</a>」にあります。このサイトでは、段を足しません。語の意味まで広げるのは、二か所です。一つは code で、C4 ではクラスや関数などのプログラムの部品ですが、ここではページの文章（自然言語）と読みます。もう一つは component で、「種類（ナレッジタイプ）」と読みます。C4 が許すと書くのは、皆がはっきり分かるようにしたうえで語を替えることで、意味まで替えることは書いていません。ここでの二つの読み替えは、それを一歩広げた Claude の読みです。ページどうしの関係と使われ方は、UML の見方が受け持ちます。</p></div>
 
-<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>このサイトを、LLM に入れて使う、自然言語で書いたソフトウェアと読みました。C4 の五つの段は、そのままこのサイトのものに当たります。語の意味まで読み替えたのは、component を「ページの種類」と読んだ一か所だけです。</p>
+<p class="reader-lead"><span class="reader-lead__label">この章の答え</span>このサイトを、LLM に入れて使う、自然言語で書いたソフトウェアと読みました。C4 の段は足さずに、四つの段と使う人を、このサイトのものに当てています。語の意味まで広げたのは、code をページの文章と読み、component をページの種類と読んだ二か所です。</p>
 
 ## 収まらない所
 
