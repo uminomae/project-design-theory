@@ -58,7 +58,7 @@
 
 ## ページのナレッジタイプの印（どの公開の HTML にも）
 
-公開される HTML は、どれもナレッジタイプの印 `<meta name="pd-knowledge-type">` を一つ持つ（2026-12-16）。値・判断の仕方・印の台帳は `pd/knowledge/research/site-about/DESIGN-page-kinds.md`（§4・§5・§10）、付け方は同じ所の `PLAN-knowledge-type-management.md`。雛形に書き、生成物に手で書かない（雛形の無いページだけ、ページに書く）。検査は `scripts/check-page-kinds.py`、種類ごとの数は `scripts/count-page-kinds.py`。四つの見方（ナレッジタイプ・C4・UML・DITA）の決まりの正本も同じ設計書で、公開ページと見本帳は写し。決めたことは同じ commit で設計書へ写し、数は設計書に書かず、原稿は数える道具の出力を日付と範囲つきで写す（2026-12-17）。
+公開される HTML は、どれもナレッジタイプの二つの層の印（層 1 の置き場 `<meta name="pd-knowledge-place">`・層 2 の働き `<meta name="pd-knowledge-type">`）と、文責の印 `<meta name="pd-knowledge-authorship">` を一つずつ持つ（2026-12-16・12-17）。値・判断の仕方・印の台帳は `pd/knowledge/research/site-about/DESIGN-page-kinds.md`（§4・§4.2・§5・§10）、付け方は同じ所の `PLAN-knowledge-type-management.md`。雛形に書き、生成物に手で書かない（雛形の無いページだけ、ページに書く）。検査は `scripts/check-page-kinds.py`、種類ごとの数は `scripts/count-page-kinds.py`。四つの見方（ナレッジタイプ・C4・UML・DITA）の決まりの正本も同じ設計書で、公開ページと見本帳は写し。決めたことは同じ commit で設計書へ写し、数は設計書に書かず、原稿は数える道具の出力を日付と範囲つきで写す（2026-12-17）。
 
 - **公開しないもの**：開発用の見本（`pd/src/` の HTML）と、しまったページ（`pd/reader/archive/`）は `pages.yml` で出さない（2026-12-16）。
 
