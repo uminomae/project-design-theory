@@ -3,7 +3,6 @@
 <div class="reader-lead glow-card" id="en-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>エニアグラムは、人の性格を九つの型で描く類型です。型ごとに、何を恐れ、何を願い、どう自分を守るかが書かれています。</p>
 <p>このページは、エニアグラムがどんな類型で、研究で何が確かめられてきたかを、Claude が原典を調べて並べています。パーソナリティ障害の型と似ているか、という問いと、型の中の健全さのレベルも見ます。</p>
-<p>🚧 まだ中途半端なページで、語が切り出された文脈と、段階による受け取られ方は工事中です。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -43,6 +42,44 @@
 <!--OPEN-->
 
 エニアグラムは、どんな類型として言われてきたのでしょうか。
+
+### 過程の記号から、心の型へ
+
+<a id="en-sayings"></a>下の表は、読んだ原典から、エニアグラムが何として言われてきたかを並べたものです。「何として言ったか」の列は、原典の言葉をこのページが短くしたものです。
+
+<div class="tablefit cols-2">
+
+| 誰が・どこで | エニアグラムを何として言ったか |
+|---|---|
+| グルジエフ（ウスペンスキー『奇蹟を求めて』1949 年、第 14 章の記録） | 九つに分けられ、線で結ばれた円の形の記号。七の法則が三の法則と結びついたところを表す。円は、途切れずに流れる過程を表し、円周の点は過程の段階を表す。普遍的な記号 |
+| イチャーソ（アリカの学校の公式の頁が載せる言葉） | 人の心のあらゆる過程を記述する、108 のエニアグラムの組。図には、中世の書物の「カルデアの印章」で初めて出会った |
+| ナランホ『性格と神経症』（1994 年）の序章 | 九つの性格構造のあいだの関係を地図にする、伝統的な幾何の構造。その型を「エニア・タイプ」と呼び、知られた臨床の症候群と重ねる |
+| パーマー（本人の公式の頁） | 九つの型は、それぞれ独特の、習慣になった注意の焦点（認知と感情の習慣）。内なる観察者が無ければ、また一つの性格類型論にすぎない |
+| エニアグラム研究所（リソとハドソンが開いた研究所の公式の頁） | 九つの人格の型を、三つのセンターに 3×3 に並べたもの。健全さのレベルが無ければ、九つの離れた範疇の「水平の」組に縮む |
+| フックたちのレビュー（2021 年） | どの型も強みと囚われで言い表せる。性格構造と成長の理論に近い（下の「強みと囚われ」） |
+| アレクサンダーとシュニプケ（2020 年） | 九つの型それぞれに、根の恐れと根の願いがある（下の「根の恐れと根の願い」） |
+
+</div>
+
+並べてみると、ウスペンスキーの記録では、エニアグラムは人の性格の型でなく、物や現象を過程として表す記号として言われています。エニアグラム研究所の頁は、この記号と、人格の型の体系とを分けて書き、型の体系を最初に組み上げたのはイチャーソで、グルジエフは記号にかかわる性格理解の体系を何も教えなかった、としています。イチャーソ以後の言い方は、心の過程の地図・性格構造・注意の習慣・型ごとの恐れと願いと、人の心の側に寄っていくように見えます（このページの読み）。このページの一旦の定義は、[エニアグラムを、一旦どう定義するか](#エニアグラムを一旦どう定義するか)にあります。
+<!--UML:genset 言い方 | グルジエフ・イチャーソ・ナランホ・パーマー・エニアグラム研究所・研究のレビュー・このサイトの一旦の定義 | このサイトの一旦の定義-->
+<!--UML:constraint 過程の記号と人格の型の体系を、同じものと読まない-->
+
+<details><summary>詳しく — 原文の鍵の文</summary>
+
+- ウスペンスキー『奇蹟を求めて』p.287：「The symbol which takes the form of a circle divided into nine parts with lines connecting them together expresses the law of seven in its union with the law of three.」p.288：「The circle symbolizes this process.」「The separate points in the division of the circumference symbolize the steps of the process.」p.294：「Speaking in general it must be understood that the enneagram is a universal symbol.」
+- アリカの学校の頁が載せるイチャーソの言葉：「It was in an ancient text (a medieval grimoire) about the Chaldean Seal (enneagram) where I first came across this diagram」「… finally completely developed the set of 108 enneagrams that describe all the processes of the human psyche.」
+- ナランホ『性格と神経症』序章 p.13：「These relations are mapped according to the traditional geometric structure called an 'enneagram.' Correspondingly, I will speak of ennea-types short for 'personality type according to the enneagram.'」p.17：「in the case of each one of the ennea-types we find that it coincides with a known clinical syndrome」
+- パーマーの頁「Focus of Attention」：「Each of the nine Enneagram types is marked by a distinctive habitual focus of attention.」「the Inner Observer, without which the Enneagram is nothing more than another personality typology」
+- エニアグラム研究所「How the Enneagram System Works」：「The Enneagram is a 3 x 3 arrangement of nine personality types in three Centers.」「without the Levels, the Enneagram is reduced to a "horizontal" set of nine discrete categories.」「The Traditional Enneagram」：「the person who originally put the system together was Oscar Ichazo.」「But Gurdjieff never taught anything about a system of understanding character related to the Enneagram symbol.」
+
+</details>
+
+<details><summary>出典</summary>
+
+出典：Ouspensky, P. D. (1950) *In Search of the Miraculous: Fragments of an Unknown Teaching*. London: Routledge & Kegan Paul（初版は 1949 年、New York。[インド電子図書館がデリー大学の蔵書を走査した写し（Internet Archive）](https://archive.org/details/dli.ernet.5892)で本文照合済。第 14 章 pp.285–294）／アリカの学校「[The Enneagram](https://www.arica.org/the-enneagram)」（イチャーソの財団の公式の頁。頁の本文で照合済。頁はイチャーソの本から引いているが、本の頁は示していない）／Naranjo, C. (1994) *Character and Neurosis: An Integrative View*. Gateways/IDHHB の序章「By Way of Introduction」（[ナランホの公式サイトの PDF](https://www.claudionaranjo.net/pdf_files/personality/character_neurosis_intro_english.pdf)で本文照合済。pp.13・17）／Helen Palmer「[Focus of Attention](https://helenpalmer.com/focus-of-attention/)」（本人の公式の頁。本文照合済）／The Enneagram Institute「[How the Enneagram System Works](https://www.enneagraminstitute.com/how-the-enneagram-system-works/)」「[The Traditional Enneagram](https://www.enneagraminstitute.com/the-traditional-enneagram/)」（研究所の公式の頁。本文照合済）。フックたちとアレクサンダーとシュニプケの出典は、この章の終わりの出典の畳みにあります。訳は Claude。
+
+</details>
 
 ### 強みと囚われ
 
@@ -90,7 +127,17 @@
 - **1969〜1970 年**：チリの精神科医クラウディオ・ナランホがそれを学んだ。その後の数年で、型を西洋の心理学の言葉に訳し、現代の診断の基準や、精神分析の性格構造の理論と結びつけた。
 - **1980 年代から**：リソ（1987 年）たちが本として出し、リソとハドソンも、型と現代の心理学の理論をつなぐ仕事を続けた。
 
-「エニアグラム」という語そのものの来歴は、🚧 工事中です。
+「エニアグラム」という語そのものは、図形の名として先にありました。英語の辞書『メリアム＝ウェブスター』は、enneagram の意味を二つに分けています。一つは、九つの点をもつ正則な幾何の図形で、もう一つは、円の中の九つの点の星形にもとづいて人格の型を分ける体系です。最も早い用例は 1851 年で、図形の意味だとしています。辞書『Dictionary.com』は、語を ennea-（九）と -gram に分けています。
+
+グルジエフの記号の名としては、ウスペンスキーの『奇蹟を求めて』第 14 章が、このページが読めた中で早いものです。そこでは、グルジエフの講義を引いた部分（pp.285–293）では、図は「記号」や「九つに分けられた円」と呼ばれ、enneagram の語は出てきません。語が初めて出るのは p.293 の、ウスペンスキー自身の地の文です。そのあとに引かれたグルジエフの言葉では、この語が使われています。この記号をエニアグラムと名付ける、という一文は本にありません。
+
+性格の型の語は、そのあとに作られました。ナランホは 1994 年の序章で、「エニアグラムによる人格の型」を縮めて「エニア・タイプ」と言う、と書いています。エニアグラム研究所の頁は、イチャーソ自身の用語では、108 の図は「エネアゴン」だった、と書いています。
+
+<details><summary>出典</summary>
+
+出典：「[enneagram](https://web.archive.org/web/20260520024812/https://www.merriam-webster.com/dictionary/enneagram)」、*Merriam-Webster Dictionary*（Internet Archive に残る 2026 年 5 月の写しで本文照合済。語源の詳しい欄は有料の版にだけあり、開いていない）／「[enneagram](https://web.archive.org/web/20240915203415/https://www.dictionary.com/browse/enneagram)」、*Dictionary.com*（Internet Archive に残る 2024 年 9 月の写しで本文照合済）／ウスペンスキー・ナランホ・エニアグラム研究所の出典は、[過程の記号から、心の型へ](#en-sayings)の出典の畳みにあります。1851 年の用例が誰の文献かは、無料の辞書の頁に無く、確かめていません。
+
+</details>
 
 <details><summary>出典</summary>
 
@@ -103,7 +150,21 @@
 <!--CP:why-cut-out-->
 <!--OPEN-->
 
-🚧 工事中です。
+エニアグラムの図と語は、言い手ごとに、何かをまとめて見るために持ち出されてきました。
+
+- **グルジエフ**：ウスペンスキーの記録では、オクターヴの構造の法則にかかわる知識を、一つの全体にまとめるための記号として出てきます（p.285）。物や現象を、閉じて流れつづける過程として見るためのものです（p.288）。
+- **イチャーソ**：アリカの学校の頁では、人の心のあらゆる過程を記述するために、108 の図の組を作り上げた、と言っています。
+- **ナランホ**：九つの性格のあいだの隣り合い・対比・両極などの関係を、地図にするために、この図を使います（序章 p.13）。そこから「エニア・タイプ」の語を切り出しました。
+
+並べると、図は、ばらばらに見えるものの関係を一つの形にまとめて見るために持ち出され、イチャーソとナランホで、その対象が人の心と性格になった、と読めます（このページの読み）。
+
+🚧 ほかは工事中です。
+
+<details><summary>出典</summary>
+
+出典は、[過程の記号から、心の型へ](#en-sayings)の出典の畳みにあります。
+
+</details>
 
 ## エニアグラムの研究は、何を確かめてきたか
 
