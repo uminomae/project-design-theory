@@ -28,8 +28,8 @@
 | ページ | 題 | 版 | main | 状態 | 検索 | AI 全体 | AI 差分 | しっくり感 | SEO |
 |---|---|---|---|---|---|---|---|---|---|
 | `ai-collab.html` | AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方 | 1.030 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.016（+14） |
-| `ai-kabeuchi-self.html` | AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする | 1.027 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-14・1.007（+20） |
-| `ai-kabeuchi.html` | AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | 1.047 | 1.046 | 随時更新中（ベータ版） | ○ | - | - | - | 12-14・1.016（+31） |
+| `ai-kabeuchi-self.html` | AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする | 1.028 | 1.027 | 随時更新中（ベータ版） | ○ | - | - | - | 12-14・1.007（+21） |
+| `ai-kabeuchi.html` | AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | 1.048 | 1.046 | 随時更新中（ベータ版） | ○ | - | - | - | 12-14・1.016（+32） |
 | `business-words.html` | 事業の言葉は、どこで誤解されるか | 1.028 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.010（+18） |
 | `ldd-creation.html` | 創造は、どんな形をしているのか — Love駆動開発 | 1.019 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.008（+11） |
 | `ldd-physics.html` | 物理と、構造はどこまで似ているか — Love駆動開発 | 1.021 | = | 随時更新中（ベータ版） | ○ | 1.002・12-14（+19） | - | - | 12-16・1.010（+11） |
@@ -40,7 +40,7 @@
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.034 | = | 随時更新中（ベータ版） | ○ | 1.006・12-03（+28） | 1.006→1.015・12-14（+19） | - | 12-13・1.015（+19） |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.031 | = | 随時更新中（ベータ版） | ○ | 1.013・12-14（+18） | - | 1.009・12-13（+22） | 12-16・1.017（+15） |
 | `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.255 | = | 随時更新中（ベータ版） | ○ | 1.218・12-14（+37） | - | 1.214・12-13（+41） | 12-16・1.234（+22） |
-| `psyche-effectuation.html` | エフェクチュエーションを実際にやるときの、細かな知識 | 1.064 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.038（+27） |
+| `psyche-effectuation.html` | エフェクチュエーションを実際にやるときの、細かな知識 | 1.065 | 1.064 | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.038（+28） |
 | `reading-directions.html` | Claude から LLM への申し送り | 1.062 | = | 随時更新中（ベータ版） | ○ | 1.028・12-02（+34） | - | - | 12-13・1.045（+17） |
 | `shelf-ai-collab.html` | AI協働のやり方 ノート集：AI 壁打ちほか、具体的なやり方を一本ずつ書いたノートの目次 | 1.019 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-14・1.007（+12） |
 | `susumekata.html` | プロジェクトデザイン論の入口 — 概論 | 1.153 | = | 随時更新中（ベータ版） | ○ | 1.076・12-04（+77） | - | - | 12-13・1.134（+19） |
@@ -64,7 +64,7 @@
 | `capacity-after-ai.html` | AI の時代に、差になるスキルは何か | 1.034 | = | 工事中 | × | 1.009・12-02（+25） | - | - | - |
 | `cognitive-abilities.html` | 頭脳の能力とされてきたもの | 1.039 | = | 工事中 | × | 1.013・12-02（+26） | - | - | - |
 | `cognitive-surrender.html` | 認知の降伏とは | 1.034 | = | 工事中 | × | 1.010・12-13（+24） | - | - | - |
-| `competency-frameworks.html` | 公的な能力の枠組みで測った、このサイトの範囲 | 1.063 | 1.064 | 工事中 | × | 1.013・12-02（+50） | - | - | - |
+| `competency-frameworks.html` | 公的な能力の枠組みで測った、このサイトの範囲 | 1.064 | = | 工事中 | × | 1.013・12-02（+51） | - | - | - |
 | `complex-plane.html` | 複素平面とは | 1.055 | = | 工事中 | × | 1.026・12-01（+29） | 1.026→1.037・12-14（+18） | - | - |
 | `comprehension-debt-term.html` | 理解負債とは | 1.049 | = | 工事中 | × | 1.004・12-03（+45） | - | - | - |
 | `comprehension-debt.html` | 昔から積もった理解負債は、AI で清算されるのか | 1.240 | = | 工事中 | × | 1.014・12-02（+226） | - | - | - |
@@ -93,7 +93,7 @@
 | `forgiveness-salvation.html` | 赦しと救いとは | 1.037 | = | 工事中 | × | 1.004・12-02（+33） | 1.004→1.014・12-14（+23） | - | - |
 | `fundamental-theorem-of-algebra-analogy.html` | 代数学の基本定理から、構造の類似を考える | 1.029 | = | 工事中 | × | 1.006・12-02（+23） | 1.006→1.014・12-14（+15） | - | - |
 | `fundamental-theorem-of-algebra.html` | 代数学の基本定理とは | 1.026 | = | 工事中 | × | 1.005・12-02（+21） | - | - | - |
-| `glossary.html` | 用語集 | 1.025 | 1.024 | 工事中 | × | - | - | - | - |
+| `glossary.html` | 用語集 | 1.026 | 1.024 | 工事中 | × | - | - | - | - |
 | `good-self-destruction.html` | 良いの自滅 | 1.028 | = | 工事中 | × | 1.004・12-02（+24） | 1.004→1.013・12-14（+15） | - | - |
 | `gravity-well.html` | 重力の井戸とは | 1.045 | = | 工事中 | × | 1.016・12-04（+29） | 1.016→1.024・12-14（+21） | - | - |
 | `heart-sutra.html` | 般若心経とは | 1.030 | = | 工事中 | × | 1.006・12-14（+24） | - | - | - |
@@ -234,8 +234,8 @@
 | ページ | 題 | main | 状態 | 検索 | SEO |
 |---|---|---|---|---|---|
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |
-| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 |
-| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 |
+| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `business-words-en.html` | Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | 12-16 |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 |
 | `ldd-creation-en.html` | What shape does creation take? — Love-Driven Development | = | Updated over time (beta) | ○ | 12-16 |
@@ -246,5 +246,5 @@
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
 | `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): a current-state analysis framework, one case from pjdhiro&#x27;s practice | = | Updated over time (beta) | ○ | 12-16 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
-| `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes on concrete practices, AI as a sounding board and more | = | Updated over time (beta) | ○ | 12-14 |
+| `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes on concrete practices, AI as a sounding board and more | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |

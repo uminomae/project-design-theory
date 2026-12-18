@@ -23,7 +23,7 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>pjdhiro は、AI と多くの分野の論を集め、一つずつを象の一面として並べます。どれも間違えてはいないが、どれもどこか間違えている、という見方です。<!--出どころ:decisions 2026-12-14--></p>
-<p>並べた面を重ねると、全体の形の芯はここではないか、と指せる所が出てきます。このページでは、それを洞察と呼びます。</p>
+<p>並べた面を重ねると、全体の形の芯はここではないか、と指せる所が出てきます。このページでいう洞察は、言葉にし得ない所を、そうして指し示すやり方、というくらいの意味です。</p>
 <p>一つずつの面の外れた所は、そのままにせず、二つの手を打ちます。</p>
 <ol class="reader-lead__list">
 <li>原典に当たって削る。</li>
@@ -42,12 +42,12 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 
 ### 作っている会社も、間違えると書いている
 
-- Anthropic のヘルプ：Claude は、正しく見えても大きく間違ったことを書く場合があり、唯一の情報源として頼らないように、と書いています。
-- OpenAI のヘルプ：ChatGPT は、間違っているときにも自信ありげに聞こえることがあり、自信は信頼できることの印にならない、と書いています。
+- Anthropic のヘルプ：Claude は、正しく見えても大きく間違ったことを書く場合があり、唯一の情報源として頼らないように、と書いています<sup class="reader-ref"><a href="#kb-ref-1">[1]</a></sup>。
+- OpenAI のヘルプ：ChatGPT は、間違っているときにも自信ありげに聞こえることがあり、自信は信頼できることの印にならない、と書いています<sup class="reader-ref"><a href="#kb-ref-2">[2]</a></sup>。
 
 ### なぜ間違えるのか
 
-OpenAI などの研究者の論文（Kalai ほか 2025）は、言語モデルのもっともらしい誤りを、ハルシネーションと呼んでいます。言語モデルを、試験の難しい問題に向かう学生にたとえ、次のように書いています。
+OpenAI などの研究者の論文（Kalai ほか 2025）<sup class="reader-ref"><a href="#kb-ref-3">[3]</a></sup>は、言語モデルのもっともらしい誤りを、ハルシネーションと呼んでいます。言語モデルを、試験の難しい問題に向かう学生にたとえ、次のように書いています。
 
 - **当て推量のほうが、点が高い**：分からないときに「分かりません」と言うより、もっともらしい答えで当て推量をしたほうが、学習と評価の仕組みのうえで点が高くなります。そうした当て推量は、自信ありげで具体的になりやすくなります。
 - **ハルシネーションを出さない AI なら、簡単に作れる**：決まった問いにだけ答え、ほかには「分かりません」と返す AI です。
@@ -73,36 +73,13 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <a id="kb-face"></a>AI と壁打ちすると、一つの問いに、いくつもの分野の論が返ってきます。このサイトは、そのどれか一つを選ばず、どれも象の一面として並べます。
 
-たとえば「創造とは」では、物事が生まれるときの五段階と似た形が、数学・物理学・心理学・経営学・宗教学など 30 の分野にどれだけあるかを調べてきました。
-
-似ているかを測る出発点に、pjdhiro は正反合を置きました。正反合は、二つのものが対立し、ぶつかり、その両方を含んだ新しいものになる、という考え方の型です。
-
-<strong>pjdhiro の見方：</strong>例えば出発点を正反合としましょう。それに似ているものを探すと、電子の誕生も似ているとなる。では、どんな対立、衝突、統合だったか、を並べていくと、5段階の構造とプロセスを、群盲象を評すようにわかってくると思うのです。どれも一面でどれも間違えてはいない。<!--出どころ:decisions 2026-12-14-->
-
-（創造とは「[調査の経緯](../cs/reader/research-history.html#出発点に置いた正反合くらいの対立と統合)」）
-
-### 同じ問いで、一行ずつ並べる
-
-並べるときは、どの論にも同じ問いを当てて、表に一行ずつ書きます。創造とはでは、問いは次の四つです。
-
-- 何と何が対立したか
-- どう衝突したか
-- どう統合されたか
-- 何が新たな安定になったか
-
-統合に至らなかった例も、外に置かずに同じ表に並べます。
-
-並べた一面を重ねると、どの論にも直には書かれていない共通の形が、見えてくることがあります。創造とはでは、体験から先に置いた五段階の仮説を、並べた面に照らして確かめ直しています（「[創造の5段階](../cs/reader/five-stages.html)」）。
-
 ### 一つの論から、結論を導かない
 
 群盲象を評すの一人ひとりは、自分が触った所については間違えていません。それでも、象の全体をその形だと言った所で、どこか間違えています。論も AI の答えも、同じように見ます。
 
-集めた論の型は、知識として全部持ち、何でないかを切り取る視点として使います。この型ではない、と言える所を外していき、残る輪郭を見る使い方です（「[pjdhiro の見方と判断の仕方](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)」の 1-1）。
+こう見ると、AI の答えに外れた所があっても、それだけで捨てる理由にはなりません。一つの答えで決めず、ほかの面と並べて見ればよいからです。
 
-### AI は、並べる作業の相手
-
-創造とはでは、一つの分野に 10 前後、30 の分野で約 300 の論を AI が選びました。はじめ AI の報告だけで並べたときは、一致が強く見えすぎました。そのあと、論を一つずつ原典で照合し直しています（「[調査の経緯](../cs/reader/research-history.html#rh-recheck)」）。
+この見方で、実際に多くの分野の論を並べてみた例は、創造とはの「[調査の経緯](../cs/reader/research-history.html)」にあります。
 
 ### 論文も、視点の足場として置く
 
@@ -114,11 +91,11 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 一本ずつの論文も、象の一面です。読む人に委ねるために、出典には原典へのリンクを付け、AI の答えを原典まで辿って確かめられるようにしています。
 
-## 重ねて見えるものは、洞察
+## 重ねて、言葉にし得ない所を指し示す
 
 <!--OPEN-->
 
-<a id="kb-insight"></a>一面を重ねて全体の形を見る、というのは、何をしていることなのか。重ねると、形の芯はここではないか、と指せる所が出てきます。このページでは、そうして一点を指し示すことを、洞察と呼びます。洞察の語がこれまでどう言われてきたかと、このサイトの仮の定義は、「[洞察とは](insight.html)」にまとめています。
+<a id="kb-insight"></a>一面を重ねて全体の形を見る、というのは、何をしていることなのか。重ねると、形の芯はここではないか、と指せる所が出てきます。言葉にし得ない所を、そうして指し示すやり方を、このページでは洞察と言っています。洞察の語がこれまでどう言われてきたかと、このサイトの仮の定義は、「[洞察とは](insight.html)」にまとめています。
 
 重ねる面は、なるべく互いに遠いものを選びます。近い分野や同じ時代の論ばかりを重ねても、同じ向きの面が厚くなるだけで、形は浮かびにくいからです。
 
@@ -195,16 +172,16 @@ LLM の言葉で言うと、人の判断を正解とした評価セット（eval
 
 ### すっきりしても、問題が解けたとは限らない
 
-<a id="kb-closure"></a>それでも、正しい答えが欲しくなることはあります。答えが分からないままでいるのは、落ち着かないものです。心理学では、問題にはっきりした答えを求め、曖昧さを嫌う欲求を、認知的完結欲求と呼びます（鈴木・桜井 2003）。
+<a id="kb-closure"></a>それでも、正しい答えが欲しくなることはあります。答えが分からないままでいるのは、落ち着かないものです。心理学では、問題にはっきりした答えを求め、曖昧さを嫌う欲求を、認知的完結欲求と呼びます（鈴木・桜井 2003）<sup class="reader-ref"><a href="#kb-ref-4">[4]</a></sup>。
 
-この欲求には、二つの向きがあると説明されています（Roets と Van Hiel 2011）。どちらも、答えの無い落ち着かなさを避ける働きとされます。
+この欲求には、二つの向きがあると説明されています（Roets と Van Hiel 2011）<sup class="reader-ref"><a href="#kb-ref-5">[5]</a></sup>。どちらも、答えの無い落ち着かなさを避ける働きとされます。
 
 - 答えを早くつかみたい向き
 - 一度つかんだ答えを持ち続けたい向き
 
 強さには人ごとの違いがあり、時間に追われる場面などでは、一時的に強まることもあります。
 
-AI を使った学びの研究に、次の結果があります。Bastani ほか 2025 は、トルコの一つの高校で、9〜11 年生の約 1,000 人の数学の練習を調べました。教室ごとに、次の三つの組に分けています。
+AI を使った学びの研究に、次の結果があります。Bastani ほか 2025<sup class="reader-ref"><a href="#kb-ref-6">[6]</a></sup> は、トルコの一つの高校で、9〜11 年生の約 1,000 人の数学の練習を調べました。教室ごとに、次の三つの組に分けています。
 
 - 普通の AI の組
 - 答えを出さないように作った、家庭教師の AI の組
@@ -240,7 +217,7 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 
 <!--OPEN-->
 
-<a id="kb-cue"></a>壁打ちで返ってきた答えが期待とずれたとき、それは AI の誤りとは限りません。Sato 2026「Vibe to Code」は、熟練のデザイナーが、生成 AI に日本語で指示しながら作業する過程を調べた論文です。この論文は、ずれは必ずしも失敗ではなく、手がかりとして働きうる、と書いています。雰囲気やトーンがずれたとき、人は「自分は何を言いたかったのか」と自分の言葉を見直すことが多かった、という観察です。
+<a id="kb-cue"></a>壁打ちで返ってきた答えが期待とずれたとき、それは AI の誤りとは限りません。Sato 2026「Vibe to Code」<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup>は、熟練のデザイナーが、生成 AI に日本語で指示しながら作業する過程を調べた論文です。この論文は、ずれは必ずしも失敗ではなく、手がかりとして働きうる、と書いています。雰囲気やトーンがずれたとき、人は「自分は何を言いたかったのか」と自分の言葉を見直すことが多かった、という観察です。
 
 論文がほかに書いていること（AI を「確率の鏡」と呼ぶ見方と、熟練者のふるまい）は、次の畳みに置いています。
 
@@ -270,12 +247,11 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 
 ここからは、このサイトの材料から Claude が読んだ、この構えが働く条件です。
 
-- **同じ問いで並べる**：重ねる面は、同じ問いで並べたときに比べられます。似ているかの物差しがゆるいと、何にでも似て見えます。創造とはでは、対立や衝突が欠かせないことを、似ているかの芯に置いて、何にでも似て見えることに備えようとしています（「[反証と盲検を試みた](../cs/reader/research-history.html#rh-falsify)」）。
 - **広げる段で使う**：外れた所があっても足場になるのは、考えを広げる段です。採るか落とすか、公開するかを決めるのは、このサイトでは pjdhiro です（[CLAUDE.md](https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md) の絶対原則）。決める段まで、当たり外れの混じったままで済ませる、という構えではありません。
-- **写して済ませない**：Bastani ほか 2025 では、半分ほどしか正しく解けない AI でも、答えを写して済ませた組は、AI を外した試験の点が下がりました。外れを含む答えが足場になるのは、自分で考え直す材料として使うときです。
+- **写して済ませない**：Bastani ほか 2025<sup class="reader-ref"><a href="#kb-ref-6">[6]</a></sup> では、半分ほどしか正しく解けない AI でも、答えを写して済ませた組は、AI を外した試験の点が下がりました。外れを含む答えが足場になるのは、自分で考え直す材料として使うときです。
 - **指した一点も一面**：重ねて指し示した一点も、象の一面です。反する論が見つかれば、揺れます。
 - **原典へ辿れるようにしておく**：外れた所を読む人が見分けられるのは、出典から原典へ辿れるときです。
-- **言葉の中身がそろっている**：Sato 2026 では、課題の基本の概念が AI とそろっていなかった一人には、鏡の働きが起きませんでした。話が噛み合わないときは、先に言葉の中身をすり合わせる必要がありそうです（「[話が噛み合わないとき、先に言葉の中身をすり合わせる](vibe-to-code.html#vc-align)」）。
+- **言葉の中身がそろっている**：Sato 2026<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup> では、課題の基本の概念が AI とそろっていなかった一人には、鏡の働きが起きませんでした。話が噛み合わないときは、先に言葉の中身をすり合わせる必要がありそうです（「[話が噛み合わないとき、先に言葉の中身をすり合わせる](vibe-to-code.html#vc-align)」）。
 
 ## 段階によって、このやり方はどう読まれるか
 
@@ -299,7 +275,7 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 
 #### 一つに丸めない
 
-- 一つの論や一つの答えから、結論を導かないでください。いくつもの面を、同じ問いで並べてください
+- 一つの論や一つの答えから、結論を導かないでください。いくつもの面を並べてください
 - 違う文脈の論を、一つの平均に押し込まないでください。面どうしの違いと、引き合う向きを保ったまま見てください
 - 重ねて指した一点は、計算した結果や統計の正解ではありません。そう読まないでください
 - 6 割は、それくらいしか当たっていなくても考えを広げる段では使える、という下限のたとえです。決まった割合や、決める段の正しさの基準として読まないでください
@@ -354,12 +330,12 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <details><summary>出典</summary>
 
-- Anthropic. Claude is providing incorrect or misleading responses. What's going on? Claude ヘルプセンター（[英語の本文](https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on)・[日本語の本文](https://support.claude.com/ja/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on)。2026-12-14 に本文を確認。「Claude can write things that might look correct but are very mistaken」「Users should not rely on Claude as a singular source of truth」）
-- OpenAI. Does ChatGPT tell the truth? OpenAI Help Center（[本文](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth)。2026-12-14 に本文を確認。「Sometimes, it might sound confident—even when it’s wrong」「Confidence isn’t reliability」）
-- Kalai, A. T., Nachum, O., Vempala, S. S., & Zhang, E. (2025). Why Language Models Hallucinate. [arXiv:2509.04664](https://arxiv.org/abs/2509.04664)（第 1 版で本文を確認。要旨の「Like students facing hard exam questions, large language models sometimes guess when uncertain, producing plausible yet incorrect statements instead of admitting uncertainty. Such “hallucinations” persist even in state-of-the-art systems」、p.4 の「Bluffs are often overconfident and specific」、p.8 の「a non-hallucinating model could be easily created, using a question-answer database and a calculator, which answers a fixed set of questions … and otherwise outputs IDK」、§4.2（pp.13–14）の「we propose evaluations explicitly state confidence targets in their instructions」「mistakes are penalized t/(1 − t) points」「the expected score of offering an answer beats IDK (score 0) iff its confidence (i.e., probability of being correct) is > t」）
-- 鈴木公基・桜井茂男 (2003). 認知的完結欲求尺度の作成と信頼性・妥当性の検討. 心理学研究, 74(3), 270–275（[DOI](https://doi.org/10.4992/jjpsy.74.270)・[J-STAGE の全文](https://www.jstage.jst.go.jp/article/jjpsy1926/74/3/74_3_270/_pdf)。p.270 の定義「問題に対して確固たる答を求め，曖昧さを嫌う欲求」。この定義は Kruglanski と Webster（1996）を引いたもの）
-- Roets, A., & Van Hiel, A. (2011). Item selection and validation of a brief, 15-item version of the Need for Closure Scale. Personality and Individual Differences, 50(1), 90–94（[DOI](https://doi.org/10.1016/j.paid.2010.09.004)。ゲント大学の機関リポジトリに置かれた著者稿の [Wayback Machine の写し](https://web.archive.org/web/20170922094220/https://biblio.ugent.be/publication/1255265/file/6753166.pdf)で本文を確認。著者稿の p.4 の「the urgency tendency refers to the inclination to ‘seize’ on closure quickly whereas the permanence tendency refers to the desire to maintain or ‘freeze’ on closure. Both tendencies serve to avoid the aversive lack of closure」「NFC may be temporarily increased by situational manipulations (e.g., noise or time pressure)」）
-- Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122（[DOI](https://doi.org/10.1073/pnas.2422633122)・[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/)で本文を確認。序論の「students often use GPT Base as a “crutch” by asking for and copying solutions」、要旨の「students actually perform worse than those who never had access (17% reduction in grades for GPT Base)」、結果の「Student Perception」の段の「they did not perceive that they performed worse or learned less」、「Experimental Design」の段の「The study took place at a large high school in Turkey」「We conducted four 90-min sessions for about fifty 9th, 10th, and 11th-grade classes, comprising nearly 1,000 students」「We assigned each classroom to one of three treatment arms—control, GPT Base, and GPT Tutor」、「Potential Mechanism: Asking for Solutions」の段の「GPT Base gives a correct answer only 51% of the time on average」）
-- Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（[DOI](https://doi.org/10.51094/jxiv.5731)。頁と照合は「[Vibe to Code と並べて見る、pjdhiro のやり方](vibe-to-code.html#vc-paper)」）
+- <a id="kb-ref-1"></a>[1] Anthropic. Claude is providing incorrect or misleading responses. What's going on? Claude ヘルプセンター（[英語の本文](https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on)・[日本語の本文](https://support.claude.com/ja/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on)。2026-12-14 に本文を確認。「Claude can write things that might look correct but are very mistaken」「Users should not rely on Claude as a singular source of truth」）
+- <a id="kb-ref-2"></a>[2] OpenAI. Does ChatGPT tell the truth? OpenAI Help Center（[本文](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth)。2026-12-14 に本文を確認。「Sometimes, it might sound confident—even when it’s wrong」「Confidence isn’t reliability」）
+- <a id="kb-ref-3"></a>[3] Kalai, A. T., Nachum, O., Vempala, S. S., & Zhang, E. (2025). Why Language Models Hallucinate. [arXiv:2509.04664](https://arxiv.org/abs/2509.04664)（第 1 版で本文を確認。要旨の「Like students facing hard exam questions, large language models sometimes guess when uncertain, producing plausible yet incorrect statements instead of admitting uncertainty. Such “hallucinations” persist even in state-of-the-art systems」、p.4 の「Bluffs are often overconfident and specific」、p.8 の「a non-hallucinating model could be easily created, using a question-answer database and a calculator, which answers a fixed set of questions … and otherwise outputs IDK」、§4.2（pp.13–14）の「we propose evaluations explicitly state confidence targets in their instructions」「mistakes are penalized t/(1 − t) points」「the expected score of offering an answer beats IDK (score 0) iff its confidence (i.e., probability of being correct) is > t」）
+- <a id="kb-ref-4"></a>[4] 鈴木公基・桜井茂男 (2003). 認知的完結欲求尺度の作成と信頼性・妥当性の検討. 心理学研究, 74(3), 270–275（[DOI](https://doi.org/10.4992/jjpsy.74.270)・[J-STAGE の全文](https://www.jstage.jst.go.jp/article/jjpsy1926/74/3/74_3_270/_pdf)。p.270 の定義「問題に対して確固たる答を求め，曖昧さを嫌う欲求」。この定義は Kruglanski と Webster（1996）を引いたもの）
+- <a id="kb-ref-5"></a>[5] Roets, A., & Van Hiel, A. (2011). Item selection and validation of a brief, 15-item version of the Need for Closure Scale. Personality and Individual Differences, 50(1), 90–94（[DOI](https://doi.org/10.1016/j.paid.2010.09.004)。ゲント大学の機関リポジトリに置かれた著者稿の [Wayback Machine の写し](https://web.archive.org/web/20170922094220/https://biblio.ugent.be/publication/1255265/file/6753166.pdf)で本文を確認。著者稿の p.4 の「the urgency tendency refers to the inclination to ‘seize’ on closure quickly whereas the permanence tendency refers to the desire to maintain or ‘freeze’ on closure. Both tendencies serve to avoid the aversive lack of closure」「NFC may be temporarily increased by situational manipulations (e.g., noise or time pressure)」）
+- <a id="kb-ref-6"></a>[6] Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122（[DOI](https://doi.org/10.1073/pnas.2422633122)・[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/)で本文を確認。序論の「students often use GPT Base as a “crutch” by asking for and copying solutions」、要旨の「students actually perform worse than those who never had access (17% reduction in grades for GPT Base)」、結果の「Student Perception」の段の「they did not perceive that they performed worse or learned less」、「Experimental Design」の段の「The study took place at a large high school in Turkey」「We conducted four 90-min sessions for about fifty 9th, 10th, and 11th-grade classes, comprising nearly 1,000 students」「We assigned each classroom to one of three treatment arms—control, GPT Base, and GPT Tutor」、「Potential Mechanism: Asking for Solutions」の段の「GPT Base gives a correct answer only 51% of the time on average」）
+- <a id="kb-ref-7"></a>[7] Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（[DOI](https://doi.org/10.51094/jxiv.5731)。頁と照合は「[Vibe to Code と並べて見る、pjdhiro のやり方](vibe-to-code.html#vc-paper)」）
 
 </details>

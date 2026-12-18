@@ -102,7 +102,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 | 問い <a class="info-i" href="#pe-i-ask" aria-label="問いの列について"></a> | 本や専門家に聞くこと <a class="info-i" href="#pe-i-gen" aria-label="本や専門家に聞くことの列について"></a> | やり方を書いたページ <a class="info-i" href="#pe-i-how" aria-label="やり方を書いたページの列について"></a> | 考え方を書いたページ <a class="info-i" href="#pe-i-exp" aria-label="考え方を書いたページの列について"></a> |
 |---|---|---|---|
 | 自分はどんな人か（何を大事にし、何を怖れるか） | 価値観の書き出し。強みの診断の道具<br>頼める人：キャリアコンサルタント | [恐れから、自我の発達段階と性格をつないでみる：使うときの手がかり](fear-stages-use.html#使うときの手がかり)（強い反応が湧いた場面で、触れた穴を仮に置く） | [心の現状分析手法](psyche-asis.html#pa-axes)の三つの軸<br>[エニアグラムとは](enneagram.html) |
-| 自分の見方に、どんな偏りがあるか | 認知バイアスの一覧 | [AI 壁打ちを調査に使う：同じ問いで一行ずつ並べる](ai-kabeuchi.html#同じ問いで一行ずつ並べる)<br>[ものの見方の広さスクリーナー](stages-screener.html#答える)（16 問に答え、見方の広さの見当をつける） | [メタ認知とは](metacognition.html)<br>[心理的防衛機制とは](defense-mechanisms.html) |
+| 自分の見方に、どんな偏りがあるか | 認知バイアスの一覧 | [AI 壁打ちを調査に使う：どの論も、象の一面として並べる](ai-kabeuchi.html#kb-face)<br>[ものの見方の広さスクリーナー](stages-screener.html#答える)（16 問に答え、見方の広さの見当をつける） | [メタ認知とは](metacognition.html)<br>[心理的防衛機制とは](defense-mechanisms.html) |
 | 何を知っていて、何ができるか | 経験・技能・資格の書き出し（スキルの棚卸し）<br>頼める人：キャリアコンサルタント | 🚧 工事中 | [考える構えとは：気づくこと・向かうこと・できること](thinking-dispositions.html#気づくこと向かうことできること)<br>[ソフトスキル・非認知能力とは](soft-skills.html)<br>[AI の時代に、差になるスキルは何か](capacity-after-ai.html) |
 | 誰を知っているか | 人脈の書き出し。弱い紐帯 | 🚧 工事中 | [知への信頼とは](knowledge-trust.html) |
 | 手元にお金・時間・場所・道具がどれだけあるか | 個人の資産と負債の一覧。家計の収支<br>頼める人：ファイナンシャルプランナー（FP） | 🚧 工事中 | — |
