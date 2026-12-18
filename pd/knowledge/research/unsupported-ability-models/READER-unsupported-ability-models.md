@@ -11,7 +11,7 @@
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>教室や本でよく聞く頭の能力の分け方のうち、測る研究で支えられなかったものは何で、なぜ残らなかったのでしょうか。</p>
 
-このページは、「[頭脳の能力とされてきたもの](cognitive-abilities.html)」から呼ばれるページの一つです。pjdhiro の問いに、Claude が原典を読んで答える形で書いています。
+このページは、「[頭脳の能力とされてきたもの](cognitive-abilities.html)」から呼ばれるページの一つです。
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 多重知能や右脳・左脳の分け方は、広く知られましたが、測る研究では支えられませんでした。学習スタイルも、確かめた研究ではほとんど支えられず、多くの型は、まだ確かめられてもいません。
