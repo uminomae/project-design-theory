@@ -11,6 +11,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdGuideMap",
    "status": null,
    "version": null,
    "parents": [
@@ -225,6 +226,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": null,
    "version": null,
    "parents": [
@@ -248,6 +250,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdGuideMap",
    "status": null,
    "version": null,
    "parents": [],
@@ -266,6 +269,7 @@
    "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdRecord",
    "status": null,
    "version": null,
    "parents": [
@@ -284,6 +288,7 @@
    "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdRecord",
    "status": null,
    "version": null,
    "parents": [
@@ -304,6 +309,7 @@
    "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdRecord",
    "status": null,
    "version": null,
    "parents": [
@@ -324,6 +330,7 @@
    "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdRecord",
    "status": null,
    "version": null,
    "parents": [
@@ -342,6 +349,7 @@
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdInteractiveModel",
    "status": "draft",
    "version": null,
    "parents": [],
@@ -355,6 +363,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdGuideMap",
    "status": null,
    "version": null,
    "parents": [
@@ -381,6 +390,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "reference",
    "status": null,
    "version": null,
    "parents": [],
@@ -394,6 +404,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": null,
    "parents": [
@@ -421,6 +432,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "glossgroup",
    "status": "beta",
    "version": null,
    "parents": [],
@@ -438,6 +450,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "glossgroup",
    "status": "beta",
    "version": null,
    "parents": [
@@ -457,6 +470,7 @@
    "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdRecord",
    "status": "beta",
    "version": null,
    "parents": [],
@@ -476,6 +490,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": null,
    "parents": [
@@ -493,6 +508,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-own",
+   "ditaType": "pdCatalog",
    "status": null,
    "version": null,
    "parents": [
@@ -510,6 +526,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": null,
    "version": null,
    "parents": [
@@ -540,6 +557,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdSurvey",
    "status": "beta",
    "version": null,
    "parents": [
@@ -559,6 +577,7 @@
    "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdRecord",
    "status": null,
    "version": null,
    "parents": [],
@@ -574,6 +593,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdSurvey",
    "status": "beta",
    "version": null,
    "parents": [
@@ -594,6 +614,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
    "status": "draft",
    "version": "1.046",
    "parents": [
@@ -655,6 +676,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "readme",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdSiteGuide",
    "status": "draft",
    "version": "1.044",
    "parents": [
@@ -686,6 +708,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.002",
    "parents": [
@@ -711,6 +734,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
    "status": "beta",
    "version": null,
    "parents": [
@@ -730,6 +754,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
    "status": "beta",
    "version": "1.033",
    "parents": [
@@ -753,6 +778,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
    "status": "beta",
    "version": null,
    "parents": [
@@ -781,6 +807,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
    "status": "beta",
    "version": null,
    "parents": [
@@ -807,6 +834,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
    "status": "beta",
    "version": "1.028",
    "parents": [
@@ -834,6 +862,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
    "status": "beta",
    "version": "1.050",
    "parents": [
@@ -863,6 +892,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdGuideMap",
    "status": "draft",
    "version": "1.030",
    "parents": [
@@ -884,6 +914,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdSurvey",
    "status": "draft",
    "version": "1.027",
    "parents": [
@@ -909,6 +940,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdExplainer",
    "status": "draft",
    "version": "1.029",
    "parents": [
@@ -931,6 +963,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.038",
    "parents": [
@@ -956,6 +989,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.052",
    "parents": [
@@ -988,6 +1022,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.040",
    "parents": [
@@ -1011,6 +1046,7 @@
    "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "beta",
    "version": "1.034",
    "parents": [
@@ -1031,6 +1067,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "docs",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdCatalog",
    "status": "draft",
    "version": "1.057",
    "parents": [
@@ -1062,6 +1099,7 @@
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "glossgroup",
    "status": "beta",
    "version": null,
    "parents": [],
@@ -1092,6 +1130,7 @@
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "glossgroup",
    "status": "beta",
    "version": "1.028",
    "parents": [
@@ -1126,6 +1165,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.017",
    "parents": [
@@ -1147,6 +1187,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": "1.034",
    "parents": [
@@ -1176,6 +1217,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdGuideMap",
    "status": "draft",
    "version": "1.040",
    "parents": [
@@ -1208,6 +1250,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.034",
    "parents": [
@@ -1233,6 +1276,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
+   "ditaType": "pdFrameworkMap",
    "status": "draft",
    "version": "1.064",
    "parents": [
@@ -1312,6 +1356,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdCatalog",
    "status": "draft",
    "version": "1.055",
    "parents": [
@@ -1338,6 +1383,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.049",
    "parents": [
@@ -1365,6 +1411,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": "1.240",
    "parents": [
@@ -1397,6 +1444,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "beta",
    "version": null,
    "parents": [],
@@ -1420,6 +1468,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.060",
    "parents": [
@@ -1450,6 +1499,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.041",
    "parents": [
@@ -1477,6 +1527,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.045",
    "parents": [
@@ -1502,6 +1553,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.049",
    "parents": [
@@ -1538,6 +1590,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdSiteGuide",
    "status": "draft",
    "version": "1.041",
    "parents": [
@@ -1586,6 +1639,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.040",
    "parents": [
@@ -1616,6 +1670,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.088",
    "parents": [
@@ -1659,6 +1714,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.017",
    "parents": [
@@ -1680,6 +1736,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.027",
    "parents": [
@@ -1710,6 +1767,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdExplainer",
    "status": "draft",
    "version": "1.028",
    "parents": [
@@ -1729,6 +1787,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdSurvey",
    "status": "draft",
    "version": "1.045",
    "parents": [
@@ -1756,6 +1815,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdSurvey",
    "status": "draft",
    "version": "1.021",
    "parents": [
@@ -1775,6 +1835,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.042",
    "parents": [
@@ -1802,6 +1863,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.048",
    "parents": [
@@ -1845,6 +1907,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.060",
    "parents": [
@@ -1878,6 +1941,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.038",
    "parents": [
@@ -1904,6 +1968,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdExplainer",
    "status": "draft",
    "version": "1.035",
    "parents": [
@@ -1927,6 +1992,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": "1.072",
    "parents": [
@@ -1952,6 +2018,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "concept",
    "status": "draft",
    "version": "1.023",
    "parents": [
@@ -1972,6 +2039,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.055",
    "parents": [
@@ -2000,6 +2068,7 @@
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "beta",
    "version": "1.051",
    "parents": [
@@ -2036,6 +2105,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
    "status": "beta",
    "version": "1.013",
    "parents": [
@@ -2059,6 +2129,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.037",
    "parents": [
@@ -2077,6 +2148,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": "1.029",
    "parents": [
@@ -2096,6 +2168,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdExplainer",
    "status": "draft",
    "version": "1.026",
    "parents": [
@@ -2117,6 +2190,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "glossgroup",
    "status": "draft",
    "version": "1.027",
    "parents": [
@@ -2189,6 +2263,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "concept",
    "status": "draft",
    "version": "1.028",
    "parents": [
@@ -2210,6 +2285,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": null,
    "parents": [
@@ -2244,6 +2320,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.045",
    "parents": [
@@ -2268,6 +2345,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.030",
    "parents": [
@@ -2295,6 +2373,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.025",
    "parents": [
@@ -2326,6 +2405,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.001",
    "parents": [
@@ -2352,6 +2432,7 @@
    "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdCatalog",
    "status": "draft",
    "version": "1.029",
    "parents": [
@@ -2370,6 +2451,7 @@
    "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdCatalog",
    "status": "draft",
    "version": "1.037",
    "parents": [
@@ -2389,6 +2471,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdCatalog",
    "status": "draft",
    "version": "1.016",
    "parents": [
@@ -2409,6 +2492,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.023",
    "parents": [
@@ -2433,6 +2517,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdSurvey",
    "status": "draft",
    "version": "1.032",
    "parents": [
@@ -2460,6 +2545,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": null,
    "parents": [],
@@ -2478,6 +2564,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.004",
    "parents": [
@@ -2502,6 +2589,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdSurvey",
    "status": "draft",
    "version": "1.023",
    "parents": [
@@ -2523,6 +2611,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdSurvey",
    "status": "draft",
    "version": "1.026",
    "parents": [
@@ -2550,6 +2639,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdGuideMap",
    "status": "draft",
    "version": "1.041",
    "parents": [
@@ -2599,6 +2689,7 @@
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "concept",
    "status": "draft",
    "version": "1.009",
    "parents": [
@@ -2625,6 +2716,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.051",
    "parents": [
@@ -2649,6 +2741,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": "1.025",
    "parents": [
@@ -2667,6 +2760,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": "1.197",
    "parents": [
@@ -2698,6 +2792,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
+   "ditaType": "pdFrameworkMap",
    "status": "draft",
    "version": "1.024",
    "parents": [
@@ -2840,6 +2935,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
    "status": "draft",
    "version": "1.037",
    "parents": [
@@ -2893,6 +2989,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.036",
    "parents": [
@@ -2919,6 +3016,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.017",
    "parents": [
@@ -2944,6 +3042,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.065",
    "parents": [
@@ -2973,6 +3072,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "concept",
    "status": "beta",
    "version": null,
    "parents": [],
@@ -2991,6 +3091,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "concept",
    "status": "beta",
    "version": "1.019",
    "parents": [
@@ -3012,6 +3113,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "beta",
    "version": null,
    "parents": [],
@@ -3029,6 +3131,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "beta",
    "version": "1.021",
    "parents": [
@@ -3048,6 +3151,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "concept",
    "status": "beta",
    "version": null,
    "parents": [],
@@ -3066,6 +3170,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "concept",
    "status": "beta",
    "version": "1.021",
    "parents": [
@@ -3087,6 +3192,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "beta",
    "version": null,
    "parents": [],
@@ -3108,6 +3214,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "beta",
    "version": "1.026",
    "parents": [
@@ -3132,6 +3239,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.023",
    "parents": [
@@ -3169,6 +3277,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdSurvey",
    "status": "draft",
    "version": "1.074",
    "parents": [
@@ -3196,6 +3305,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdExplainer",
    "status": "draft",
    "version": "1.024",
    "parents": [
@@ -3214,6 +3324,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "beta",
    "version": null,
    "parents": [],
@@ -3279,6 +3390,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdCatalog",
    "status": "beta",
    "version": null,
    "parents": [],
@@ -3306,6 +3418,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdCatalog",
    "status": "beta",
    "version": "1.019",
    "parents": [
@@ -3335,6 +3448,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "beta",
    "version": "1.401",
    "parents": [
@@ -3410,6 +3524,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdSurvey",
    "status": "draft",
    "version": "1.049",
    "parents": [
@@ -3429,6 +3544,7 @@
    "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdRecord",
    "status": "beta",
    "version": "1.034",
    "parents": [
@@ -3455,6 +3571,7 @@
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdCatalog",
    "status": "draft",
    "version": "1.036",
    "parents": [
@@ -3485,6 +3602,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdCatalog",
    "status": "draft",
    "version": "1.035",
    "parents": [
@@ -3504,6 +3622,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
+   "ditaType": "reference",
    "status": "draft",
    "version": "1.024",
    "parents": [
@@ -3522,6 +3641,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "beta",
    "version": "1.040",
    "parents": [
@@ -3553,6 +3673,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdCatalog",
    "status": "draft",
    "version": "1.034",
    "parents": [
@@ -3572,6 +3693,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "concept",
    "status": "draft",
    "version": "1.034",
    "parents": [
@@ -3594,6 +3716,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdPractice",
    "status": "draft",
    "version": "1.025",
    "parents": [
@@ -3612,6 +3735,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdPractice",
    "status": "draft",
    "version": "1.046",
    "parents": [
@@ -3633,6 +3757,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.036",
    "parents": [
@@ -3653,6 +3778,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdCatalog",
    "status": "draft",
    "version": "1.047",
    "parents": [
@@ -3974,6 +4100,7 @@
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdCatalog",
    "status": "draft",
    "version": "1.038",
    "parents": [
@@ -4001,6 +4128,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.032",
    "parents": [
@@ -4025,6 +4153,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "draft",
    "version": "1.023",
    "parents": [
@@ -4043,6 +4172,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": "1.051",
    "parents": [
@@ -4064,6 +4194,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": "1.030",
    "parents": [
@@ -4082,6 +4213,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": "1.056",
    "parents": [
@@ -4110,6 +4242,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.056",
    "parents": [
@@ -4138,6 +4271,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": "1.031",
    "parents": [
@@ -4160,6 +4294,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "concept",
    "status": "draft",
    "version": "1.055",
    "parents": [
@@ -4182,6 +4317,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.047",
    "parents": [
@@ -4204,6 +4340,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.023",
    "parents": [
@@ -4230,6 +4367,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": "1.036",
    "parents": [
@@ -4253,6 +4391,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.026",
    "parents": [
@@ -4279,6 +4418,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.025",
    "parents": [
@@ -4303,6 +4443,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.043",
    "parents": [
@@ -4333,6 +4474,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
    "status": "beta",
    "version": null,
    "parents": [],
@@ -4364,6 +4506,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
    "status": "beta",
    "version": "1.031",
    "parents": [
@@ -4384,6 +4527,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
    "status": "beta",
    "version": "1.255",
    "parents": [
@@ -4430,6 +4574,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdPractice",
    "status": "beta",
    "version": "1.066",
    "parents": [
@@ -4486,6 +4631,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "beta",
    "version": null,
    "parents": [
@@ -4507,6 +4653,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "beta",
    "version": "1.058",
    "parents": [
@@ -4536,6 +4683,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.035",
    "parents": [
@@ -4556,6 +4704,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "readme",
    "authorship": "claude-own",
+   "ditaType": "pdCatalog",
    "status": "beta",
    "version": "1.062",
    "parents": [
@@ -4594,6 +4743,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.049",
    "parents": [
@@ -4621,6 +4771,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdExplainer",
    "status": "draft",
    "version": "1.035",
    "parents": [
@@ -4642,6 +4793,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.029",
    "parents": [
@@ -4666,6 +4818,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "beta",
    "version": "1.047",
    "parents": [
@@ -4693,6 +4846,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInteractiveModel",
    "status": "draft",
    "version": "1.064",
    "parents": [
@@ -4719,6 +4873,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.025",
    "parents": [
@@ -4742,6 +4897,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
    "status": "beta",
    "version": null,
    "parents": [],
@@ -4759,6 +4915,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
    "status": "beta",
    "version": "1.019",
    "parents": [
@@ -4781,6 +4938,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
    "status": "draft",
    "version": "1.020",
    "parents": [
@@ -4819,6 +4977,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
    "status": "draft",
    "version": "1.051",
    "parents": [
@@ -4861,6 +5020,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
    "status": "draft",
    "version": "1.062",
    "parents": [
@@ -4913,6 +5073,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
    "status": "draft",
    "version": "1.032",
    "parents": [
@@ -4962,6 +5123,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
    "status": "draft",
    "version": "1.034",
    "parents": [
@@ -5008,6 +5170,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
    "status": "draft",
    "version": "1.039",
    "parents": [
@@ -5062,6 +5225,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
    "status": "draft",
    "version": "1.049",
    "parents": [
@@ -5121,6 +5285,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.033",
    "parents": [
@@ -5147,6 +5312,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
    "status": "draft",
    "version": "1.079",
    "parents": [
@@ -5174,6 +5340,7 @@
    "knowledgeType": "adapter",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
    "status": "draft",
    "version": "1.031",
    "parents": [
@@ -5200,8 +5367,9 @@
    "knowledgeType": "adapter",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.026",
+   "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -5416,6 +5584,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
+   "ditaType": "pdGuideMap",
    "status": "draft",
    "version": "1.035",
    "parents": [
@@ -5438,6 +5607,7 @@
    "knowledgeType": "log",
    "knowledgePlace": "docs",
    "authorship": "claude-request",
+   "ditaType": "pdRecord",
    "status": "draft",
    "version": "1.007",
    "parents": [
@@ -5456,6 +5626,7 @@
    "knowledgeType": "log",
    "knowledgePlace": "docs",
    "authorship": "claude-request",
+   "ditaType": "pdRecord",
    "status": "draft",
    "version": "1.008",
    "parents": [
@@ -5476,6 +5647,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
    "status": "draft",
    "version": "1.021",
    "parents": [
@@ -5495,6 +5667,7 @@
    "knowledgeType": "adapter",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
    "status": "draft",
    "version": "1.040",
    "parents": [
@@ -5559,6 +5732,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdCatalog",
    "status": "draft",
    "version": "1.027",
    "parents": [
@@ -5579,6 +5753,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": "1.029",
    "parents": [
@@ -5598,6 +5773,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.031",
    "parents": [
@@ -5622,6 +5798,7 @@
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": "1.051",
    "parents": [
@@ -5654,6 +5831,7 @@
    "knowledgeType": "other",
    "knowledgePlace": "bin",
    "authorship": "claude-request",
+   "ditaType": "pdSelfCheck",
    "status": "draft",
    "version": "1.035",
    "parents": [
@@ -5674,6 +5852,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdExplainer",
    "status": "draft",
    "version": "1.032",
    "parents": [
@@ -5694,6 +5873,7 @@
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "glossgroup",
    "status": "beta",
    "version": "1.153",
    "parents": [
@@ -5754,6 +5934,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
+   "ditaType": "pdFrameworkMap",
    "status": "draft",
    "version": "1.017",
    "parents": [
@@ -5782,6 +5963,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdSurvey",
    "status": "draft",
    "version": "1.030",
    "parents": [
@@ -5812,6 +5994,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.070",
    "parents": [
@@ -5850,6 +6033,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdInquiry",
    "status": "draft",
    "version": "1.050",
    "parents": [],
@@ -5868,6 +6052,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.014",
    "parents": [
@@ -5891,6 +6076,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.018",
    "parents": [
@@ -5911,6 +6097,7 @@
    "knowledgeType": "log",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "pdRecord",
    "status": "beta",
    "version": "1.043",
    "parents": [
@@ -5934,6 +6121,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.036",
    "parents": [
@@ -5975,6 +6163,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.020",
    "parents": [
@@ -5996,6 +6185,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "concept",
    "status": "draft",
    "version": "1.024",
    "parents": [
@@ -6015,6 +6205,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "concept",
    "status": "draft",
    "version": "1.031",
    "parents": [
@@ -6040,6 +6231,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
+   "ditaType": "concept",
    "status": "beta",
    "version": "1.031",
    "parents": [],
@@ -6058,6 +6250,7 @@
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdPractice",
    "status": "draft",
    "version": "1.008",
    "parents": [
@@ -6079,6 +6272,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.009",
    "parents": [
@@ -6101,6 +6295,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
+   "ditaType": "pdFrameworkMap",
    "status": "beta",
    "version": null,
    "parents": [],
@@ -6151,6 +6346,7 @@
    "knowledgeType": "test",
    "knowledgePlace": "docs",
    "authorship": "claude-own",
+   "ditaType": "pdFrameworkMap",
    "status": "draft",
    "version": "1.033",
    "parents": [
@@ -6203,6 +6399,7 @@
    "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdSurvey",
    "status": "draft",
    "version": "1.009",
    "parents": [
@@ -6228,6 +6425,7 @@
    "knowledgeType": "std-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
+   "ditaType": "pdTerm",
    "status": "draft",
    "version": "1.013",
    "parents": [
@@ -6250,6 +6448,7 @@
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "claude-request",
+   "ditaType": "pdExplainer",
    "status": "draft",
    "version": "1.048",
    "parents": [
@@ -6268,6 +6467,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.025",
    "parents": [
@@ -6287,6 +6487,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.025",
    "parents": [
@@ -6307,6 +6508,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.025",
    "parents": [
@@ -6327,6 +6529,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.025",
    "parents": [
@@ -6346,6 +6549,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.025",
    "parents": [
@@ -6364,6 +6568,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.025",
    "parents": [
@@ -6383,6 +6588,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.025",
    "parents": [
@@ -6401,6 +6607,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.026",
    "parents": [
@@ -6421,6 +6628,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.025",
    "parents": [
@@ -6439,6 +6647,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.027",
    "parents": [
@@ -6460,6 +6669,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.028",
    "parents": [
@@ -6479,6 +6689,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.025",
    "parents": [
@@ -6497,6 +6708,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.026",
    "parents": [
@@ -6515,6 +6727,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.028",
    "parents": [
@@ -6536,6 +6749,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.027",
    "parents": [
@@ -6554,6 +6768,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.026",
    "parents": [
@@ -6573,6 +6788,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.025",
    "parents": [
@@ -6593,6 +6809,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.025",
    "parents": [
@@ -6612,6 +6829,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.025",
    "parents": [
@@ -6631,6 +6849,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.025",
    "parents": [
@@ -6649,6 +6868,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.057",
    "parents": [
@@ -6694,6 +6914,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.025",
    "parents": [
@@ -6714,6 +6935,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.027",
    "parents": [
@@ -6733,6 +6955,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.026",
    "parents": [
@@ -6753,6 +6976,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.028",
    "parents": [
@@ -6772,6 +6996,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.027",
    "parents": [
@@ -6790,6 +7015,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.029",
    "parents": [
@@ -6808,6 +7034,7 @@
    "knowledgeType": "ext-lib",
    "knowledgePlace": "vendor",
    "authorship": "external",
+   "ditaType": "pdTranslation",
    "status": "beta",
    "version": "1.026",
    "parents": [

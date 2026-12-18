@@ -280,6 +280,27 @@ def dita_errs(paths):
     mine = {t for t in TYPE_NAMES if t.startswith("pd")}
     if design != mine or not (TYPE_NAMES - mine) <= {"map", "concept", "task", "reference", "glossgroup", "troubleshooting"}:
         errs.append(f"DITA の型の一覧（pd/scripts/dita_table_markup.py）が、設計書 §6 の型の表と食い違う（設計書だけ：{sorted(design - mine)}・道具だけ：{sorted(mine - design)}）")
+    # 元の型の列も照らす。設計書の「task（general task）」は括弧の中を道具の値と見る。元の DITA の型の元は仕様のとおり（§6・2026-12-18）
+    import dita_table_markup
+    base = {"glossgroup": "concept", "troubleshooting": "topic"}
+    if m:
+        for t, b in re.findall(r"^\| (pd[A-Za-z]+) \| ([^|]+?) \|", m.group(1), re.M):
+            mb = re.search(r"（(.+?)）", b)
+            base[t] = mb.group(1) if mb else b
+    tool = {t: b for t, b in dita_table_markup.TYPES if not b.startswith("—")}
+    if tool != base:
+        diff = sorted(t for t in set(tool) | set(base) if tool.get(t) != base.get(t))
+        errs.append(f"DITA の元の型が、道具（dita_table_markup.py の TYPES）と設計書 §6 の表で食い違う（{diff}）")
+    # 生成した数と図が、今の印に合うか。印を足して site-dita と親ページを作り直さないと止める（2026-12-18）
+    ps = dita_table_markup.pages()
+    fig, lead = dita_table_markup.figure(ps), dita_table_markup.lead(ps)
+    for rel, need in (("pd/reader/site-dita.html", (fig, lead)), ("pd/reader/site-architecture.html", (fig,))):
+        try:
+            got = open(os.path.join(REPO, rel), encoding="utf-8").read()
+        except OSError:
+            continue
+        if not all(x in got for x in need):
+            errs.append(f"{rel}：DITA の図か概要の数が、今の印（{len(ps)} 枚）と合わない。python3 pd/scripts/build-reader-lp.py で作り直す")
     for rel in paths:
         s = open(os.path.join(REPO, rel), encoding="utf-8").read()
         r = roles(s)

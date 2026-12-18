@@ -138,6 +138,87 @@
     }
    ]
   },
+  "ditaType": {
+   "description": "<meta name=\"pd-dita-type\">。一枚の中身の主の DITA の型（DITA 1.3 の型と、このサイト向けに特殊化した型）。設計図書 §6",
+   "oneOf": [
+    {
+     "const": "pdGuideMap",
+     "description": "元の型：map"
+    },
+    {
+     "const": "pdSiteGuide",
+     "description": "元の型：map"
+    },
+    {
+     "const": "map",
+     "description": "DITA 1.3 の元の型（どの足した型にも当たらない残り）"
+    },
+    {
+     "const": "pdTerm",
+     "description": "元の型：concept"
+    },
+    {
+     "const": "pdInquiry",
+     "description": "元の型：concept"
+    },
+    {
+     "const": "pdRecord",
+     "description": "元の型：concept"
+    },
+    {
+     "const": "pdInteractiveModel",
+     "description": "元の型：concept"
+    },
+    {
+     "const": "pdSurvey",
+     "description": "元の型：concept"
+    },
+    {
+     "const": "pdExplainer",
+     "description": "元の型：concept"
+    },
+    {
+     "const": "glossgroup",
+     "description": "元の型：concept"
+    },
+    {
+     "const": "concept",
+     "description": "DITA 1.3 の元の型（どの足した型にも当たらない残り）"
+    },
+    {
+     "const": "pdPractice",
+     "description": "元の型：general task"
+    },
+    {
+     "const": "pdSelfCheck",
+     "description": "元の型：general task"
+    },
+    {
+     "const": "task",
+     "description": "DITA 1.3 の元の型（どの足した型にも当たらない残り）"
+    },
+    {
+     "const": "troubleshooting",
+     "description": "元の型：topic"
+    },
+    {
+     "const": "pdTranslation",
+     "description": "元の型：reference"
+    },
+    {
+     "const": "pdCatalog",
+     "description": "元の型：reference"
+    },
+    {
+     "const": "pdFrameworkMap",
+     "description": "元の型：reference"
+    },
+    {
+     "const": "reference",
+     "description": "DITA 1.3 の元の型（どの足した型にも当たらない残り）"
+    }
+   ]
+  },
   "page": {
    "type": "object",
    "required": [
@@ -147,7 +228,8 @@
     "lang",
     "knowledgeType",
     "knowledgePlace",
-    "authorship"
+    "authorship",
+    "ditaType"
    ],
    "properties": {
     "url": {
@@ -172,6 +254,9 @@
     },
     "authorship": {
      "$ref": "#/$defs/authorship"
+    },
+    "ditaType": {
+     "$ref": "#/$defs/ditaType"
     },
     "status": {
      "anyOf": [
