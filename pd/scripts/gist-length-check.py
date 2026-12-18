@@ -15,7 +15,8 @@
 - 工事中：枠の中に「工事中」か 🚧 がある。工事中の断りは帯の注記に置く（core.md 6）。
 
 さらに gist.md §2・§3 の二つを当てる（2026-12-19）。
-- 四つの要素：メタ情報（札なし）・「問い：」・答えの札・「骨格：」の段がそろっているか。棚（map）は問いと答えを置かないので、骨格だけを見る。
+- 四つの要素：メタ情報（札なし）・「問い：」・答えの札・「骨格：」の段がそろっているか。
+  メタ情報には、ページのプロパティから決まる種類の名と含むもの（gist_meta.py）が入っているか。棚（map）は問いと答えを置かないので、骨格だけを見る。
 - 概要よりコンパクト：ざっくりの問い・答え（札を除く）が、概要の「問い」「今の答え」より短いか。概要にその欄が無いページは見ない。
   答えは同じ長さも詰めていないと見て、短いときだけ通す。問いは同じ文でよいので、同じ長さまでを通す。
 """
@@ -25,6 +26,9 @@ import os
 import re
 import subprocess
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gist_meta import kind_of  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "reader")
 
@@ -80,11 +84,18 @@ def summary_field(text, label):
     return re.sub(r"\s", "", html.unescape(re.sub(r"<[^>]+>", "", m.group(2))))
 
 
-def four_elements(paras, kind):
-    """欠けている要素の名の並び。"""
+def four_elements(paras, kind, text=""):
+    """欠けている要素の名の並び。メタ情報には、プロパティから決まる種類の名（gist_meta.py）が入っているかも見る。"""
     missing = []
     if not paras or any(paras[0].startswith(l) for l in (Q_LABEL, SKELETON) + LABELS):
         missing.append("メタ情報")
+    else:
+        main, also = kind_of(text)
+        if main and main not in paras[0]:
+            missing.append(f"メタ情報の種類「{main}」")
+        lack_also = [a for a in also if a not in paras[0]]
+        if lack_also:
+            missing.append(f"メタ情報の含むもの「{'・'.join(lack_also)}」")
     if kind != "map":
         if not any(p.startswith(Q_LABEL) for p in paras):
             missing.append("問い")
@@ -132,7 +143,7 @@ def main():
         if knowledge_type(text) != "map" and not any(l in g for l in LABELS):
             no_label.append(os.path.basename(f))
         paras = gist_paras(text)
-        miss = four_elements(paras, knowledge_type(text))
+        miss = four_elements(paras, knowledge_type(text), text)
         if miss:
             lack.append((os.path.basename(f), miss))
         nc = not_compact(text, paras)
