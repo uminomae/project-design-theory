@@ -1,7 +1,7 @@
 <details id="fig-site-uml-uml-props" data-peek hidden><summary>六つの印の図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
-- ページの種類（ナレッジタイプ）：アダプタ（interface の印）
+- ページの種類（ナレッジタイプ）：アダプタ（adapter）
 - 約束（«interface»）の名：「UML の標準の印を、このサイトに当てる」
 - 操作：「付く語」「定義（原文）」「短く」「このサイトで」
 - 約束を満たすもの：「«File»」「«Document»」「«Script»」「«Derive»」「«Refine»」「«Trace»」

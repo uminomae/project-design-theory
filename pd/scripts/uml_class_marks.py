@@ -24,6 +24,15 @@ import sys
 from pathlib import Path
 
 MARK = re.compile(r"<!--UML:([a-z]+) (.*?)-->")
+# 印の近い形（2026-12-18）：<!-- と UML のあいだの空白・小文字の uml・全角のコロン・種類の大文字・種類のあとの空白の欠け。
+# 決まりの形（MARK）に合わないと、組み立ては黙って印を捨てるので、見つけたら止める
+NEAR = re.compile(r"<!--\s*uml\s*[:：]\s*[^\s>]*", re.I)
+STRICT_HEAD = re.compile(r"<!--UML:[a-z]+ ")
+# 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧。scripts/check-uml-marks.py もここを引く）
+FIELDS = {"class": (1, 2), "general": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
+          "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3),
+          "operations": (1, 1),  # やり方のページの印（§8.6）
+          "interface": (1, 1), "tests": (1, 2), "instances": (1, 2), "slot": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
 INTERFACES = [("five-stages", "創造の5段階"), ("stage-reception", "段階の受け取られ方")]
 
 INK = "#0f172a"
@@ -33,12 +42,34 @@ NAVY = "#2e3a6e"
 FONT = "Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
 
 
+def near_marks(md):
+    """決まりの形に合わない、近い形の印を返す（見本の文字の並び）。全角の ｜ で区切った欄も、一つの欄にまとまってしまうので返す。"""
+    out = []
+    for x in NEAR.finditer(md):
+        if not STRICT_HEAD.match(md, x.start()):
+            out.append(md[x.start():x.start() + 40].split("\n")[0])
+    for body in re.findall(r"<!--UML:(.*?)-->", md, re.S):
+        if "｜" in body:
+            out.append(f"<!--UML:{body[:40]}-->（全角の ｜ で区切っている）")
+    return out
+
+
+def check_near(md):
+    near = near_marks(md)
+    if near:
+        raise ValueError("UML の印の形が決まりと違う（<!--UML:種類 中身-->・種類は小文字・欄は半角の | で区切る）：" + "・".join(near))
+
+
 def parse(md):
+    check_near(md)
     m = {"class": None, "general": [], "attr": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "instance": []}
     for kind, body in MARK.findall(md):
         if kind not in m:
             raise ValueError(f"<!--UML:{kind} …--> は知らない印")
         parts = [x.strip() for x in body.split("|")]
+        lo = FIELDS[kind][0]
+        if len(parts) < lo or not all(parts[:lo]):
+            raise ValueError(f"<!--UML:{kind} {body.strip()[:40]}--> の欄が足りない（| で区切る欄が {lo} つは要る）")
         if kind == "class":
             if m["class"]:
                 raise ValueError("<!--UML:class …--> がページに二つある")
@@ -127,7 +158,9 @@ def draw(m):
         out.append(text(cx, top + 25, "（一般の語）", 16, fill=MID))
         out.append(text(cx, top + 48, g, 22))
         gy = top + 60
-        top += 140
+        top += 160  # 一般の語の箱と Class の箱のあいだに、「このページ」の箱を置く間（判断 j6・2026-12-18）
+    else:
+        top += 80  # Class の箱の上に「このページ」の箱を置く間（判断 j6・2026-12-18）
     attrs = m["attr"]
     ch = 66 + 34 * max(1, len(attrs)) + 12
     longest = max([len(m["class"]) * 26 + 36] + [(len(a) + len(v) + 1) * 19 + 36 + ((len(k) + 2) * 14 + 24 if k else 0) for a, v, k in attrs])
@@ -136,12 +169,19 @@ def draw(m):
     if nleft > 5:  # 左の列が長いときは、クラスの箱を列の中ほどへ下げて、線を広げる
         top = max(top, 40 + nleft * 60 / 2 - ch / 2)
     out.append(box(cx - cw / 2, top, cw, ch, fill="#eef0f7", stroke=NAVY, sw=3))
+    # «manifest» は箱の頭に書かず、「このページ」から Class への点線の矢に付ける（判断 j6・2026-12-18。下の右の列で描く）
     if m.get("abstract"):
-        out.append(text(cx, top + 22, "«manifest» このページ　{abstract}", 14, fill=MID))
+        out.append(text(cx, top + 22, "{abstract}", 14, fill=MID))
         out.append(f'<text x="{cx}" y="{top + 54}" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="{INK}">{esc(m["class"])}</text>')
     else:
-        out.append(text(cx, top + 22, "«manifest» このページ", 14, fill=MID))
-        out.append(text(cx, top + 54, m["class"], 26, weight="700"))
+        out.append(text(cx, top + 44, m["class"], 26, weight="700"))
+    # このページ（成果物）が Class を形にする：「このページ」の箱から、箱の上の辺へ «manifest» の点線の矢（判断 j6・2026-12-18）。
+    # 置くのは Class の箱の左上。上の一般の語の箱と汎化の矢より左、左の列からの線より右で、どの図でも空いている
+    px = cx - cw / 2
+    out.append(box(px, top - 78, 150, 38, stroke=MID))
+    out.append(text(px + 75, top - 53, "このページ", 16))
+    out.append(line([(px + 75, top - 40), (px + 75, top)], marker="open", dash="6 5"))
+    out.append(text(px + 85, top - 16, "«manifest»", 14, anchor="start", fill=MID))
     out.append(f'<line x1="{cx - cw / 2}" y1="{top + 68}" x2="{cx + cw / 2}" y2="{top + 68}" stroke="{NAVY}" stroke-width="2"/>')
     for i, (a, v, k) in enumerate(attrs):
         ay = top + 98 + 34 * i
@@ -155,7 +195,7 @@ def draw(m):
         n = max(8, int(room // 16))
         rows = [gread[i:i + n] for i in range(0, len(gread), n)]
         for i, r in enumerate(rows):
-            out.append(text(cx + 16, gy + 48 - 10 * (len(rows) - 1) + 20 * i, r, 16, anchor="start", fill=MID))
+            out.append(text(cx + 16, gy + 58 - 10 * (len(rows) - 1) + 20 * i, r, 16, anchor="start", fill=MID))
     cls_top, cls_bot = top, top + ch
     cls_mid = top + ch / 2
 
@@ -243,8 +283,9 @@ def draw(m):
         gap = 40
         total = n * bw + (n - 1) * gap
         x0 = cx - total / 2
-        y = max(y, cls_bot + 90)
-        out.append(text(cx + (n - 1) / 2 * 40 + 14, y - 40, "«instanceOf» 実例", 16, anchor="start", fill=MID))
+        y = max(y, cls_bot + 60)  # 実例の線は描かないので、間は字の一行ぶん
+        # 実例の名は「名 : Class」に下線を引いて書く。«instanceOf» の印と線は描かない（判断 j2・2026-12-18。下線の記法で足りる）
+        out.append(text(x0, y - 14, "実例", 16, anchor="start", fill=MID))
         maxh = 0
         for i, (name, slots, k) in enumerate(m["instance"]):
             bx = x0 + i * (bw + gap)
@@ -259,7 +300,6 @@ def draw(m):
                 out.append(text(bx + 18, y + 70 + 30 * j, sl.replace("=", " = "), 17, anchor="start"))
             if k:
                 out.append(text(bx + bw - 14, y + bh - 12, f"«{k}»", 14, anchor="end", fill=MID))
-            out.append(line([(bx + bw / 2, y), (bx + bw / 2, y - 24), (cx + (i - (n - 1) / 2) * 40, y - 24), (cx + (i - (n - 1) / 2) * 40, cls_bot)], marker="open", dash="8 6"))
         y += maxh + 30
     if m["constraint"] and wide:
         nh = 24 + 32 * len(m["constraint"])

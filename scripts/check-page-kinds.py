@@ -9,6 +9,7 @@
   置き場が外（outside）と、ナレッジタイプが outside とは、必ず組になる。
 - 文責の印 <meta name="pd-knowledge-authorship">（§4.1。2026-12-17）が一つあり、値が決まりの中にある。
   人間（pjdhiro）のチェックがどこまで入っているかの物差し。外（outside）のページは outside と組になる。
+- 帯の行（§10.2 の 3・4。2026-12-18）：帯のあるページは「状態」と「正本」の行を持つ。欠けたら止める。
 - 状態の印（§10.1 の段 2。2026-12-17）：帯に「状態」の行があるページと雛形には <meta name="pd-page-status"> が一つあり、
   値は draft（工事中）か beta（随時更新中）で、帯の文と合う。「状態」の行が無いページには付けない。
   noindex・JSON-LD との照らしは check-public-notices.mjs の stage が、この印を基準にして行う。
@@ -17,7 +18,7 @@
 - やり方の紹介の目印 <meta name="pd-page-subject" content="pjdhiro-method">（2026-12-13）を持つページは、
   <body> にも data-page-subject="pjdhiro-method" を持つ。
 
-対象は .github/workflows/pages.yml が本体として写す HTML（index・404・reader・translations・redirects/reader・src・content）。
+対象は .github/workflows/pages.yml が本体として写す HTML（index・404・reader・translations・redirects/reader・src・content）と、cs・as・ks・blog（blog は 2026-12-18 から）。
 開発用の見本（src/backgrounds/・src/shaders/diag.html）としまったページ（reader/archive/）は除く。
 見るのは git が追うファイル（と、まだ add していない新しいファイル）だけ。.gitignore で外した原典の写し
 （cs/knowledge/raw/ の Shift_JIS の HTML など）は公開されないので見ない（2026-12-17）。
@@ -29,17 +30,29 @@ import re
 import subprocess
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from page_marks import BAND_HANDWRITTEN, SOURCE_RE, band_rows_missing, metas  # noqa: E402
+
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pd")
 # ナレッジタイプの値（DESIGN-page-kinds.md §4。outside は種類の外：転送・404・しまったもの・開発用の見本）
 ROLES = {"map", "proc", "std-lib", "own-lib", "ext-lib", "adapter", "test", "log", "other", "outside"}
 # 置き場の値（DESIGN-page-kinds.md §4.0 の層 1。2026-12-17 に readme と app を層 2 から外し、層 1 の説明と道具にした）
 PLACES = {"readme", "docs", "src", "bin", "outside"}
-# ナレッジタイプの印を見る束（pd のほかに。pages.yml はディレクトリごと出す）
-ROLE_OTHER_ROOTS = ("cs", "as", "ks")
+# ナレッジタイプの印を見る束（pd のほかに。pages.yml はディレクトリごと出す）。blog も公開されるので見る（2026-12-18・判断 j8）
+ROLE_OTHER_ROOTS = ("cs", "as", "ks", "blog")
+# 束の中で、pages.yml が公開から外すもの（REPO からの相対の道の頭）
+OTHER_HIDDEN = ("blog/_template/", "blog/_thumbs-src/")
 # 文責の値（DESIGN-page-kinds.md §4.1。2026-12-17。確かめられないものは Claude の側に置き、pjdhiro の判断が入るたびに書き換える）
 AUTHORSHIPS = {"pjdhiro-view", "pjdhiro-question", "claude-request", "claude-own", "external", "outside"}
-# 値を決めていないページ。決めたら外す（2026-12-16：意識の構造はしまい、転送ページと archive の写しを outside にした）
-ROLE_PENDING = set()
+# 値を決めていないページ。決めたら外す（2026-12-16：意識の構造はしまい、転送ページと archive の写しを outside にした）。
+# blog の 5 枚は、検査の対象に入れた（2026-12-18・判断 j8）。値は設計書 §5 の問いで一つに決まらない記事があるので、決まるまで知らせだけ
+ROLE_PENDING = {
+    "blog/index.html",
+    "blog/posts/2026-11-28-friday.html",
+    "blog/posts/2026-11-28-kousou-confusion.html",
+    "blog/posts/2026-11-28-opinion-bending.html",
+    "blog/posts/2026-12-13-psyche-asis.html",
+}
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 
@@ -72,11 +85,11 @@ def files():
 
 
 def roles(s):
-    return re.findall(r'<meta name="pd-knowledge-type" content="([^"]*)">', s)
+    return metas(s, "pd-knowledge-type")
 
 
 def places(s):
-    return re.findall(r'<meta name="pd-knowledge-place" content="([^"]*)">', s)
+    return metas(s, "pd-knowledge-place")
 
 
 def place(s):
@@ -94,7 +107,7 @@ def role_err(f, s):
         return f"{f}：pd-knowledge-place が一つでないか、値が決まりの外（{p}）"
     if (place(s) == "outside") != (r[0] == "outside"):
         return f"{f}：置き場の外（pd-knowledge-place outside）と、ナレッジタイプの outside が組になっていない"
-    a = re.findall(r'<meta name="pd-knowledge-authorship" content="([^"]*)">', s)
+    a = metas(s, "pd-knowledge-authorship")
     if len(a) != 1 or a[0] not in AUTHORSHIPS:
         return f"{f}：pd-knowledge-authorship が一つでないか、値が決まりの外（{a}）"
     if (a[0] == "outside") != (r[0] == "outside"):
@@ -103,12 +116,12 @@ def role_err(f, s):
 
 
 def other_files():
-    """cs・as・ks の公開の HTML（pages.yml はディレクトリごと出す）。雛形（scripts/）は除く。"""
+    """cs・as・ks・blog の公開の HTML（pages.yml はディレクトリごと出す）。雛形（scripts/）と、pages.yml が外すものは除く。"""
     out = []
     for d in ROLE_OTHER_ROOTS:
         for f in sorted(glob.glob(os.path.join(REPO, d, "**", "*.html"), recursive=True)):
             rel = os.path.relpath(f, REPO)
-            if "/node_modules/" in rel or "/scripts/" in rel or not is_tracked(rel):
+            if "/node_modules/" in rel or "/scripts/" in rel or rel.startswith(OTHER_HIDDEN) or not is_tracked(rel):
                 continue
             out.append(rel)
     return out
@@ -133,11 +146,8 @@ def design_roles(head="| 種類 | 印の値 |"):
 
 
 def authorship(s):
-    a = re.findall(r'<meta name="pd-knowledge-authorship" content="([^"]*)">', s)
+    a = metas(s, "pd-knowledge-authorship")
     return a[0] if len(a) == 1 else "?"
-
-
-SOURCE_RE = re.compile(r'(?:正本：|Source:\s*)<a href="https://github\.com/uminomae/project-design-theory/blob/[^/"]+/([^"#?]+)"')
 
 
 STATUSES = {"draft": r"工事中|[Uu]nder construction", "beta": r"随時更新中|[Uu]pdated over time"}
@@ -150,13 +160,13 @@ def status_err(f, s):
         return None
     if re.search(r"<!--STATUS(?::[^>]*)?-->", s):
         # 雛形の状態の行は、生成が印から作る（段 D・2026-12-18）。印が一つで、値が決まりのどれかかだけを見る
-        st = re.findall(r'<meta name="pd-page-status" content="([^"]*)">', s)
+        st = metas(s, "pd-page-status")
         if len(st) != 1 or st[0] not in STATUSES:
             return f"{f}：状態の行を印から作る雛形なのに、状態の印（pd-page-status）が一つでないか、値が draft・beta でない（{st}）"
         return None
     line = " ".join(re.sub(r"<[^>]+>", "", x) for x in re.findall(r"(?:状態|Status)\s*[:：].*?(?:<br>|</p>|\n)", h))
     band = [k for k, pat in STATUSES.items() if re.search(pat, line)]
-    st = re.findall(r'<meta name="pd-page-status" content="([^"]*)">', s)
+    st = metas(s, "pd-page-status")
     if not band and not st:
         return None
     if len(band) != 1:
@@ -215,14 +225,7 @@ def expected_sources():
     return out
 
 
-# 帯を生成の外で手書きするページ（DESIGN-page-kinds.md §10.2・段 C・2026-12-18）。帯のあるページは、生成の道具の表か、ここの
-# どちらか一つに入る。ここに足すときは、手書きにするわけを設計書に書く
-BAND_HANDWRITTEN = {
-    "pd/reader/gravity-love.html",                 # 初版から手書きの読み物。図は canvas
-    "pd/content/experiments/emotion-sphere.html",  # 3D の試作。html が原稿
-    "ks/connection-stability.html",                # 日英が一枚の html
-    "ks/signal-layers.html",                       # 同上
-}
+# 帯を生成の外で手書きするページ（DESIGN-page-kinds.md §10.2・段 C）の表 BAND_HANDWRITTEN は scripts/page_marks.py に置く
 
 
 def property_notices(paths):
@@ -231,7 +234,8 @@ def property_notices(paths):
            "しっくり感の記録があるのに claude-* のまま": [],
            "帯の「正本」のリンク先が repo に無い": [],
            "帯の「正本」のリンク先が、決まりの正本と違う": [],
-           "帯を作る道具が決まっていない（生成の表にも手書きの表 BAND_HANDWRITTEN にも無いか、両方にある）": []}
+           "帯を作る道具が決まっていない（生成の表にも手書きの表 BAND_HANDWRITTEN にも無いか、両方にある）": [],
+           "帯に「状態」か「正本」の行が無い（§10.2 の 3・4）": []}
     shikkuri = set()
     try:
         rv = json.load(open(os.path.join(REPO, "pd", "content", "reviews.json"), encoding="utf-8"))
@@ -256,6 +260,8 @@ def property_notices(paths):
                 out["帯の「正本」のリンク先が、決まりの正本と違う"].append(f"{rel} → {src}（決まり：{want}）")
         if '<div class="draft-banner">' in s and (rel in expected_sources()) == (rel in BAND_HANDWRITTEN):
             out["帯を作る道具が決まっていない（生成の表にも手書きの表 BAND_HANDWRITTEN にも無いか、両方にある）"].append(rel)
+        for miss in band_rows_missing(s):
+            out["帯に「状態」か「正本」の行が無い（§10.2 の 3・4）"].append(f"{rel}（無い行：{'・'.join(miss)}）")
     return out
 
 

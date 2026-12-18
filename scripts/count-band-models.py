@@ -10,14 +10,17 @@
 - 生成（pd・cs の道具）は fill() で帯の <!--MODEL--> を埋める（段 E・2026-12-18）。照らすのは手書きの帯と、生成の遅れ。
 - 止める検査にはしない（段 4 で決めた）。いま作る commit の trailer は、その commit の前の検査では数えられないので、
   照らすと一つ遅れて食い違う。check.sh で数を知らせ、食い違ったら --fix で直す。
-- モデルの名がある trailer（Claude Opus 5.5 など）を数え、いちばん多いモデルを書く。
+- モデルの名がある trailer（Claude Opus 5.5 など）を数え、いちばん多いモデルを書く。名は、括弧書き（(1M context) など）を外し、
+  語の頭の大小をそろえて数える（claude opus 5.5 も Opus 5.5）。モデルの名でない語（Claude Code など）は名の無い trailer と同じに扱う。
+- git が失敗したら止める。数えたページが 0 なら、照らしも生成の fill() も止める（黙って「記録はありません」で埋めない。2026-12-18）。
 - ほかのモデルや、モデルの名が無い trailer（Claude <…>）の commit もあれば「ほか」（英語版は and others）。
 - 一つも無ければ「Claude。モデルの記録はありません」（英語版は Claude; no record of the model）。
 
 使い方：
   python3 scripts/count-band-models.py          食い違いの数だけ知らせる（止めない）
   python3 scripts/count-band-models.py --list   食い違うページと、数えた内訳も出す
-  python3 scripts/count-band-models.py --fix    食い違うページの正本の側（雛形）を直す（帯は生成し直す）
+  python3 scripts/count-band-models.py --fix    手書きの帯のページ（page_marks.BAND_HANDWRITTEN）を直す。
+                                                 生成のページは、帯を作る道具を回し直すよう案内する（雛形には <!--MODEL--> しか無い）
 """
 import collections
 import glob
@@ -27,15 +30,28 @@ import subprocess
 import sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(REPO, "scripts"))
+from page_marks import BAND_HANDWRITTEN, BAND_RE, SOURCE_RE, band_is_en  # noqa: E402
+
 TRAILER = re.compile(r"^Co-Authored-By:\s*Claude(?:\s+([^<]+?))?\s*<", re.I | re.M)
-SOURCE_RE = re.compile(r'(?:正本：|Source:\s*)<a href="https://github\.com/uminomae/project-design-theory/blob/[^/"]+/([^"#?]+)"')
-BAND_RE = re.compile(r'<div class="draft-banner">(.*?)</div>', re.S)
+# モデルの名の形（.githooks/commit-msg と同じ）：系列の名と版。括弧書きは normalize() が外す
+MODEL_NAME = re.compile(r"^(Fable|Opus|Sonnet|Haiku)(?: \d+(?:\.\d+)*)?$")
 JA = re.compile(r"AI（([^）]*)）")
 EN = re.compile(r"AI \(([^)]*)\)")
 
 
 def git(*a):
-    return subprocess.run(["git", *a], cwd=REPO, capture_output=True, text=True).stdout
+    r = subprocess.run(["git", *a], cwd=REPO, capture_output=True, text=True)
+    if r.returncode:
+        sys.exit(f"ERROR: git {' '.join(a[:2])} が失敗した（{r.stderr.strip()[:200]}）。数えずに止める")
+    return r.stdout
+
+
+def normalize(name):
+    """trailer の名をそろえる。括弧書きを外し、空白を一つにし、語の頭を大文字に。モデルの名の形でなければ ""（名の無い trailer と同じ）。"""
+    n = re.sub(r"\([^)]*\)", " ", name or "")
+    n = " ".join(w[:1].upper() + w[1:].lower() if w[:1].isalpha() else w for w in n.split())
+    return n if MODEL_NAME.match(n) else ""
 
 
 _INFO = None
@@ -51,7 +67,7 @@ def info():
                 continue
             sha, body = rec.strip("\n").split("\x00", 1)
             if TRAILER.search(body):
-                _INFO[sha] = [(m or "").strip() for m in TRAILER.findall(body)]
+                _INFO[sha] = [normalize(m) for m in TRAILER.findall(body)]
     return _INFO
 
 
@@ -126,6 +142,8 @@ def fill(page_html, rel_out):
         srcs = [x for x in SOURCE_RE.findall(band) if os.path.exists(os.path.join(REPO, x))]
         models, unnamed = tally(srcs + templates(rel_out))
         return band.replace("<!--MODEL-->", expected(models, unnamed, en))
+    if not touched():
+        sys.exit("ERROR: commit の履歴から、触れたファイルが一つも読めない。帯のモデル名を埋めずに止める（count-band-models.py）")
     return BAND_RE.sub(one, page_html)
 
 
@@ -154,7 +172,7 @@ def rows():
         # 日英が一枚の html のページ（ks）は、帯が言語ごとに二つある。どれも数える
         for b in BAND_RE.finditer(s):
             band = b.group(1)
-            en = bool(EN.search(band)) and not JA.search(band)
+            en = band_is_en(band)
             m = (EN if en else JA).search(band)
             if not m:
                 continue
@@ -164,6 +182,13 @@ def rows():
             yield rel, m.group(1), expected(models, unnamed, en), models, unnamed, paths
 
 
+# 生成のページの帯を作る道具（DESIGN-page-kinds.md §10.2 の「帯を作る道具」の表）
+GENERATOR = {
+    "pd": "python3 pd/scripts/build-reader-lp.py",
+    "cs": "python3 cs/scripts/build-reader-th.py と python3 cs/scripts/build-five-stages.py",
+}
+
+
 def main():
     bad = []
     n = 0
@@ -171,24 +196,31 @@ def main():
         n += 1
         if now != want:
             bad.append((rel, now, want, models, unnamed, paths))
-    print(f"知らせ（帯の文責のモデル名・§10.1。止めない。直すときは --fix）：{n} ページのうち、数えた名と帯が食い違う {len(bad)}")
+    if n == 0:
+        sys.exit("ERROR: 帯のある公開のページが一つも数えられない。照らさずに止める（count-band-models.py）")
+    print(f"知らせ（帯の文責のモデル名・§10.1。止めない。生成のページは帯を作る道具を回し直す・手書きの帯は --fix）：{n} ページのうち、数えた名と帯が食い違う {len(bad)}")
     if "--list" in sys.argv:
         for rel, now, want, models, unnamed, paths in bad:
             print(f"  {rel}：帯「{now}」・数えた名「{want}」（{dict(models)}・名の無い commit {unnamed}・{', '.join(paths)}）")
     if "--fix" in sys.argv:
+        tools = set()
         for rel, now, want, models, unnamed, paths in bad:
-            tpl = [p for p in paths if "template" in p]
-            for p in tpl or [rel]:
-                f = os.path.join(REPO, p)
-                s = open(f, encoding="utf-8").read()
-                t = s
-                for b in BAND_RE.finditer(s):
-                    old = b.group(0)
-                    new = old.replace(f"AI（{now}）", f"AI（{want}）").replace(f"AI ({now})", f"AI ({want})")
-                    t = t.replace(old, new, 1)
-                if t != s:
-                    open(f, "w", encoding="utf-8").write(t)
-                    print(f"  直した：{p}")
+            if rel not in BAND_HANDWRITTEN:
+                # 生成のページの雛形・原稿には <!--MODEL--> しか無い。帯を作る道具を回せば、数えた名で埋まる
+                tools.add(GENERATOR.get(rel.split("/")[0], "帯を作る道具"))
+                continue
+            f = os.path.join(REPO, rel)
+            s = open(f, encoding="utf-8").read()
+            t = s
+            for b in BAND_RE.finditer(s):
+                old = b.group(0)
+                new = old.replace(f"AI（{now}）", f"AI（{want}）").replace(f"AI ({now})", f"AI ({want})")
+                t = t.replace(old, new, 1)
+            if t != s:
+                open(f, "w", encoding="utf-8").write(t)
+                print(f"  直した：{rel}")
+        for t in sorted(tools):
+            print(f"  生成のページは手で直さない。回し直す：{t}")
 
 
 if __name__ == "__main__":

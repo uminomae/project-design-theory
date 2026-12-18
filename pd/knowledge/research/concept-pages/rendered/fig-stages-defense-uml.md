@@ -1,7 +1,7 @@
 <details id="fig-stages-defense-uml-props" data-peek hidden><summary>海の像の図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
-- ページの種類（ナレッジタイプ）：アダプタ（interface の印）
+- ページの種類（ナレッジタイプ）：アダプタ（adapter）
 - 約束（«interface»）の名：「海の像」
 - 操作：「海のどこを触っているか」
 - 約束を満たすもの：「パーソナリティ障害の記述」「リソのエニアグラム」「カーンバーグたち・新田信也」「ペリー・ヴァイラント」「クック＝グロイター」
