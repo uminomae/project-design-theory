@@ -2,7 +2,7 @@
 
 
 
-<!--分類「AI 協働のやり方」のノート（カテゴリ 事例・42 日の事例 2／3・2026-12-18）。下書きは .cache/note-design（git に入らない）。本人の言葉は decisions.md の「出すと決めた本人の言葉」の note の記事の行。新しい事実は足さない。初めて読者に出すかは pjdhiro が決める-->
+<!--分類「AI 協働のやり方」のノート（カテゴリ 事例・42 日の事例 2／3・2026-12-18）。下書きは .cache/note-design（git に入らない）。本人の言葉は decisions.md の「出すと決めた本人の言葉」の「AI と 42 日の事例のノート」の行。新しい事実は足さない。初めて読者に出すかは pjdhiro が決める-->
 
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>AI の弱点を、どう使い道に変えればよいのでしょうか。このページは、pjdhiro が AI（Claude）と 42 日でプロジェクトデザイン論のサイトを作ったときの、AI との組み方を、Claude（AI）が書いたものです。</p>
@@ -60,7 +60,7 @@ AI に任せた所と、pjdhiro が判断した所の分かれ方は、セッシ
 
 <!--OPEN-->
 
-Claude は、作業ごとのセッションの記録を、git に入らない手元の置き場に書いてきました。その記録のうち、11 月 8 日から 12 月 18 日までの 1,048 本を、フローの図の所に当てました。「プロジェクトデザインのフロー」は、サイトに 12 月 9 日に載った図です。自分から作業を通って、環境へ出る流れを描いています。作業は、現状を分析する・構想する・設計する・実行する、の四つです。図は、前のノート「AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例」に載せています。
+Claude は、作業ごとのセッションの記録を、git に入らない手元の置き場に書いてきました。その記録のうち、11 月 8 日から 12 月 18 日までの 1,048 本を、フローの図の所に当てました。「プロジェクトデザインのフロー」は、サイトに 12 月 9 日に載った図です。自分から作業を通って、環境へ出る流れを描いています。作業は、現状を分析する・構想する・設計する・実行する、の四つです。図は、前のノート「<a href="ai-42days-1.html">AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例</a>」に載せています。
 
 記録ごとに、その回がフローのどの所の作業だったかを当てました。メタは、設計の仕方を設計する所です。一回の作業は、ふつう二つか三つの所にまたがるので、当たる所は全部数えています。記録の「ずれ」の節も数えました。ずれは、Claude の推奨や予想と、pjdhiro の判断が違った所です。
 
@@ -138,7 +138,7 @@ AI と組む形は、コアを pjdhiro が書き、周辺とレビューとく�
 AI協働のやり方を書いたほかのノートは、ガイドのページに並べています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="shelf-ai-collab.html?cat=case">
+<a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、AI を使って調べたり考えたりするやり方のノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html</span></span>
 </a>
 </div>
@@ -147,7 +147,15 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <!--OPEN-->
 
-このページが引いた、サイトのページと記録です。
+このページが引いた、サイトのページと記録です。数は、repo の git の記録と、規約・台帳から数えました。
 
-- [理解負債とは](comprehension-debt-term.html)
+- [プロジェクトデザインのフロー — 自分から、作業を通って環境へ出る流れ](design-flow.html)
+- [Love駆動開発と呼びたいもの β](love-driven-dev.html)
+- [AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方](ai-collab.html)
 - [昔から積もった理解負債は、AI で清算されるのか](comprehension-debt.html)
+- [AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする](ai-kabeuchi-self.html)
+- [Claude から LLM への申し送り](reading-directions.html)
+- [AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る](ai-kabeuchi.html)
+- [Vibe to Code と並べて見る、pjdhiro のやり方](vibe-to-code.html)
+- [理解負債とは](comprehension-debt-term.html)
+- [プロジェクトデザイン論の repo（git の記録・規約・台帳）](https://github.com/uminomae/project-design-theory)
