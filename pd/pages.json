@@ -1140,6 +1140,7 @@
    "version": "1.032",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
    ],
    "calls": [
@@ -1548,12 +1549,12 @@
    "path": "pd/reader/complex-plane.html",
    "title": "複素平面とは | Project Design",
    "lang": "ja",
-   "knowledgeType": "std-lib",
+   "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.055",
+   "version": "1.056",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
@@ -2168,6 +2169,7 @@
    "version": "1.038",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
    ],
    "calls": [
@@ -2192,6 +2194,7 @@
    "version": "1.074",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
    ],
    "calls": [
@@ -2347,7 +2350,8 @@
    "status": "draft",
    "version": "1.031",
    "parents": [
-    "https://uminomae.github.io/project-design-theory/"
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
@@ -2368,6 +2372,7 @@
    "version": "1.029",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
    ],
    "calls": [
@@ -2960,6 +2965,7 @@
    "version": "1.199",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
    ],
    "calls": [
@@ -3772,6 +3778,7 @@
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
    ],
    "calls": [
@@ -4471,6 +4478,7 @@
    "version": "1.034",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
    ],
    "calls": [
@@ -4980,6 +4988,7 @@
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/reader/complex-plane.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-number.html"
    ],
    "calls": [
