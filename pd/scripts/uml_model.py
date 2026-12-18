@@ -99,7 +99,7 @@ def main(out=OUT):
             if "<!--UML:instances " in md:
                 r = uml_form_marks.instances(md)
                 rec["form"].append("instances")
-                rec["instances"] = {"type": r["name"], "order": r.get("order") or "時の順",
+                rec["instances"] = {"type": r["name"], "order": r.get("order") or "時の順", "kind": r.get("kind") or None, "via": r.get("via") or None,
                                     "items": [{"name": n, "slots": [list(x) for x in sl]} for n, sl in r["instances"]]}
         except ValueError as e:
             errs.append(f"{rec['md']}：{e}")

@@ -48,7 +48,7 @@ STRICT_HEAD = re.compile(r"<!--UML:[a-z]+ ")
 FIELDS = {"class": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3),
           "operations": (1, 1),  # やり方のページの印（§8.6）
-          "interface": (1, 1), "tests": (1, 2), "instances": (1, 2), "slot": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
+          "interface": (1, 1), "tests": (1, 2), "instances": (1, 4), "slot": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
 INTERFACES = [("five-stages", "創造の5段階"), ("stage-reception", "段階の受け取られ方")]
 
 INK = "#0f172a"
