@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 656" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 968" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1200" height="656" fill="#ffffff"/>
+<rect width="1200" height="968" fill="#ffffff"/>
 <rect x="300.0" y="110" width="600" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">不二（非二元）</text>
 <rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -21,23 +21,58 @@
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">創造の5段階</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">縁と渦を読む</text>
 <polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="65.0" y="414" font-size="16" text-anchor="start" fill="#334155">実例</text>
-<rect x="65.0" y="428" width="330" height="112" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="230.0" y="460" font-size="19" text-anchor="middle" fill="#0f172a">鍋の湯の対流 : 不二（非二元）</text>
-<line x1="94" y1="466" x2="366" y2="466" stroke="#0f172a" stroke-width="1.5"/>
-<text x="83.0" y="498" font-size="17" text-anchor="start" fill="#0f172a">縁 = 温かい底と冷たい上</text>
-<text x="83.0" y="528" font-size="17" text-anchor="start" fill="#0f172a">渦 = 対流の模様</text>
-<rect x="435.0" y="428" width="330" height="112" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="600.0" y="460" font-size="19" text-anchor="middle" fill="#0f172a">地衣 : 不二（非二元）</text>
-<line x1="498" y1="466" x2="702" y2="466" stroke="#0f172a" stroke-width="1.5"/>
-<text x="453.0" y="498" font-size="17" text-anchor="start" fill="#0f172a">縁 = 藻と菌</text>
-<text x="453.0" y="528" font-size="17" text-anchor="start" fill="#0f172a">渦 = 地衣の共同の体</text>
-<rect x="805.0" y="428" width="330" height="112" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="970.0" y="460" font-size="19" text-anchor="middle" fill="#0f172a">紙の表と裏 : 不二（非二元）</text>
-<line x1="842" y1="466" x2="1098" y2="466" stroke="#0f172a" stroke-width="1.5"/>
-<text x="823.0" y="498" font-size="17" text-anchor="start" fill="#0f172a">縁 = 形の無い考えと音</text>
-<text x="823.0" y="528" font-size="17" text-anchor="start" fill="#0f172a">渦 = 区切られた一つの語</text>
-<rect x="20" y="580" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="614" font-size="17" text-anchor="start" fill="#0f172a">{すべては一つで区別が無い、と読まない}</text>
-<polyline points="900.0,338 1192,338 1192,608.0 1180,608.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="600,394 600.0,374.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,358 L608.0,374.0 L592.0,374.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="386" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 何が二つでないか</text>
+<line x1="12" y1="394" x2="1035.0" y2="394" stroke="#334155" stroke-width="2"/>
+<line x1="165.0" y1="394" x2="165.0" y2="428" stroke="#334155" stroke-width="2"/>
+<rect x="35.0" y="428" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="165.0" y="463" font-size="17" text-anchor="middle" fill="#0f172a">ガウダパーダ</text>
+<line x1="455.0" y1="394" x2="455.0" y2="428" stroke="#334155" stroke-width="2"/>
+<rect x="325.0" y="428" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="463" font-size="17" text-anchor="middle" fill="#0f172a">シャンカラ</text>
+<line x1="745.0" y1="394" x2="745.0" y2="428" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="428" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745.0" y="463" font-size="17" text-anchor="middle" fill="#0f172a">中論</text>
+<line x1="1035.0" y1="394" x2="1035.0" y2="428" stroke="#334155" stroke-width="2"/>
+<rect x="905.0" y="428" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1035.0" y="463" font-size="17" text-anchor="middle" fill="#0f172a">唯識</text>
+<line x1="12" y1="494" x2="1035.0" y2="494" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="394" x2="12" y2="494" stroke="#334155" stroke-width="2"/>
+<line x1="165.0" y1="494" x2="165.0" y2="528" stroke="#334155" stroke-width="2"/>
+<rect x="35.0" y="528" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="165.0" y="563" font-size="17" text-anchor="middle" fill="#0f172a">信心銘</text>
+<line x1="455.0" y1="494" x2="455.0" y2="528" stroke="#334155" stroke-width="2"/>
+<rect x="325.0" y="528" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="563" font-size="17" text-anchor="middle" fill="#0f172a">六祖壇経</text>
+<line x1="745.0" y1="494" x2="745.0" y2="528" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="528" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745.0" y="563" font-size="17" text-anchor="middle" fill="#0f172a">ジョシポヴィッチ</text>
+<line x1="1035.0" y1="494" x2="1035.0" y2="528" stroke="#334155" stroke-width="2"/>
+<rect x="905.0" y="528" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1035.0" y="563" font-size="17" text-anchor="middle" fill="#0f172a">ロイ</text>
+<line x1="12" y1="594" x2="600.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="394" x2="12" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="600.0" y1="594" x2="600.0" y2="628" stroke="#334155" stroke-width="2"/>
+<rect x="470.0" y="628" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="663" font-size="17" text-anchor="middle" fill="#0f172a">西田</text>
+<text x="65.0" y="694" font-size="16" text-anchor="start" fill="#334155">実例</text>
+<rect x="65.0" y="708" width="330" height="112" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="230.0" y="740" font-size="19" text-anchor="middle" fill="#0f172a">鍋の湯の対流 : 不二（非二元）</text>
+<line x1="94" y1="746" x2="366" y2="746" stroke="#0f172a" stroke-width="1.5"/>
+<text x="83.0" y="778" font-size="17" text-anchor="start" fill="#0f172a">縁 = 温かい底と冷たい上</text>
+<text x="83.0" y="808" font-size="17" text-anchor="start" fill="#0f172a">渦 = 対流の模様</text>
+<rect x="435.0" y="708" width="330" height="112" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="740" font-size="19" text-anchor="middle" fill="#0f172a">地衣 : 不二（非二元）</text>
+<line x1="498" y1="746" x2="702" y2="746" stroke="#0f172a" stroke-width="1.5"/>
+<text x="453.0" y="778" font-size="17" text-anchor="start" fill="#0f172a">縁 = 藻と菌</text>
+<text x="453.0" y="808" font-size="17" text-anchor="start" fill="#0f172a">渦 = 地衣の共同の体</text>
+<rect x="805.0" y="708" width="330" height="112" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="970.0" y="740" font-size="19" text-anchor="middle" fill="#0f172a">紙の表と裏 : 不二（非二元）</text>
+<line x1="842" y1="746" x2="1098" y2="746" stroke="#0f172a" stroke-width="1.5"/>
+<text x="823.0" y="778" font-size="17" text-anchor="start" fill="#0f172a">縁 = 形の無い考えと音</text>
+<text x="823.0" y="808" font-size="17" text-anchor="start" fill="#0f172a">渦 = 区切られた一つの語</text>
+<rect x="20" y="860" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="894" font-size="17" text-anchor="start" fill="#0f172a">{すべては一つで区別が無い、と読まない}</text>
+<text x="36" y="926" font-size="17" text-anchor="start" fill="#0f172a">{二つでないとされる対が、伝統をまたいで同じだと読まない}</text>
+<polyline points="900.0,338 1192,338 1192,904.0 1180,904.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
