@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/loss-first.html を直接編集しないでください。
+  正本:   knowledge/research/loss-first/READER-loss-first.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  話しても通じないとき、言い直す前に、何が失われないかを先に伝えるやり方。相手のおそれに気づく手がかりとして、防衛の出方から逆に読む・段階の特徴からありがちなおそれを推測する・安心できる関係をつくる（ロジャーズ・シャイン）・自分を鍛える（止観）・人と関わる力を並べ、ほかの言葉の受け取られ方へつなぐページ。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：言い直す前に何が失われないかを先に伝えるため、相手のおそれに気づく手がかり（防衛の出方・段階の特徴・安心できる関係・自分を鍛える・人と関わる力）を並べる">
+    <title>何が失われないかを先に伝える | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/loss-first.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="話しても通じないとき、言い直す前に、何が失われないかを先に伝えるやり方。相手のおそれに気づく手がかりとして、防衛の出方から逆に読む・段階の特徴からありがちなおそれを推測する・安心できる関係をつくる（ロジャーズ・シャイン）・自分を鍛える（止観）・人と関わる力を並べ、ほかの言葉の受け取られ方へつなぐページ。">
+    <meta property="og:title" content="何が失われないかを先に伝える">
+    <meta property="og:description" content="話しても通じないとき、言い直す前に、何が失われないかを先に伝えるやり方。相手のおそれに気づく手がかりとして、防衛の出方から逆に読む・段階の特徴からありがちなおそれを推測する・安心できる関係をつくる（ロジャーズ・シャイン）・自分を鍛える（止観）・人と関わる力を並べ、ほかの言葉の受け取られ方へつなぐページ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/loss-first.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="何が失われないかを先に伝える">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-19">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "何が失われないかを先に伝える",
+          "description": "話しても通じないとき、言い直す前に、何が失われないかを先に伝えるやり方。相手のおそれに気づく手がかりとして、防衛の出方から逆に読む・段階の特徴からありがちなおそれを推測する・安心できる関係をつくる（ロジャーズ・シャイン）・自分を鍛える（止観）・人と関わる力を並べ、ほかの言葉の受け取られ方へつなぐページ。",
+          "keywords": "感情処理, おそれ, 防衛, 自我の発達段階, 心理的安全性, 安心, 止観, 人と関わる力, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/loss-first.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/loss-first.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-19",
+          "dateModified": "2026-12-19",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "感情処理"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「何が失われないかを先に伝える」のページです（工事中）。話しても通じないとき、言い直す前に、何が失われないかを先に伝えるやり方。相手のおそれに気づく手がかりとして、防衛の出方から逆に読む・段階の特徴からありがちなおそれを推測する・安心できる関係をつくる（ロジャーズ・シャイン）・自分を鍛える（止観）・人と関わる力を並べ、ほかの言葉の受け取られ方へつなぐページ。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/loss-first/READER-loss-first.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。
+            </div>
+            <header class="reader-hero" id="overview">
+                <h1>何が失われないかを先に伝える <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">相手のおそれに気づく手がかり</p>
+            </header>
+            <article class="reader-article prose-block">
+<!-- 工事中（2026-12-19）。reader/loss-first.html に組み立てる（noindex）。種類はやり方（proc）。概論（susumekata）の「何が失われないかを先に伝える」と「感情処理の側：では、どうやって」を言葉を変えずに移した。 -->
+
+<div class="reader-lead glow-card" id="lf-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>話しても通じないとき、言い直す前に、何が失われないかを先に伝える。このページは、そのために、相手のおそれに気づく手がかりを並べます。</p>
+</div>
+
+<details id="fig-loss-first-uml-props" data-peek hidden><summary>何が失われないかを先に伝えるときの図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「感情処理」</li>
+<li>操作：「相手のおそれに気づく」</li>
+<li>読み取り元：operations の印と、章・表</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>何が失われないかを先に伝えるときの図</b> <a class="info-i" href="#fig-loss-first-uml-props" aria-label="何が失われないかを先に伝えるときの図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-loss-first-uml" data-zoom data-zoom-title="何が失われないかを先に伝えるときの図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 480" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="感情処理の操作「相手のおそれに気づく」の図。手がかりは五つ：防衛の出方から逆に読む・段階の特徴からありがちなおそれを推測する・安心できる関係をつくる・自分を鍛える・人と関わる力。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="180" y="40" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）9 枚</text>
+<text x="1320" y="40" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）1 枚</text>
+<rect x="30" y="80" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="103" font-size="15" fill="#0f172a">安心とは</text>
+<rect x="30" y="120" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="143" font-size="15" fill="#0f172a">不安とは</text>
+<rect x="30" y="160" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="183" font-size="15" fill="#0f172a">心理的防衛機制とは</text>
+<rect x="30" y="200" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="223" font-size="15" fill="#0f172a">自我の発達段階とは</text>
+<rect x="30" y="240" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="263" font-size="15" fill="#0f172a">人と関わる力とは</text>
+<rect x="30" y="280" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="303" font-size="15" fill="#0f172a">メタ認知とは</text>
+<rect x="30" y="320" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="343" font-size="15" fill="#0f172a">心理的安全性とは</text>
+<rect x="30" y="360" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="383" font-size="15" fill="#0f172a">止観とは</text>
+<rect x="30" y="400" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="423" font-size="15" fill="#0f172a">ソフトスキル・非認知能力とは</text>
+<rect x="1170" y="80" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="103" font-size="15" fill="#0f172a">ものの見方の広さスクリーナー</text>
+<path d="M570,284.0 C430,284.0 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,284.0 C430,284.0 470,137.0 330,137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,284.0 C430,284.0 470,177.0 330,177.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,284.0 C430,284.0 470,217.0 330,217.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,284.0 C430,284.0 470,257.0 330,257.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,284.0 C430,284.0 470,297.0 330,297.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,284.0 C430,284.0 470,337.0 330,337.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,284.0 C430,284.0 470,377.0 330,377.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,284.0 C430,284.0 470,417.0 330,417.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M930,284.0 C1070,284.0 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<rect x="570" y="208.0" width="360" height="104" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750.0" y="244.0" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">感情処理</text><line x1="570" y1="260.0" x2="930" y2="260.0" stroke="#334155" stroke-width="2"/>
+<text x="586" y="290.0" font-size="19" fill="#0f172a">相手のおそれに気づく()  <tspan fill="#94a3b8" font-size="15">問い 5</tspan></text>
+</svg>
+<figcaption>操作と、頼るやり方・考え方のページ（表から描いた図）</figcaption>
+</figure>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="なぜ先に伝えるのか" open><summary><h2 class="sec-h2">なぜ、先に伝えるのか</h2></summary><div class="secbody">
+
+
+<details class="ps-sub" id="何が失われないかを先に伝える" open><summary>何が失われないかを先に伝える</summary>
+
+<p><strong>言葉が違う</strong><br>教科書どおりにならないのは、言葉が違うからだ、と pjdhiro は見ています。話しても通じないときは、相手のおそれを取り除くことが要る、とも見ています。言葉が違うのは、定義が違うからだけではなく、同じ語に、それぞれが守りたいものを重ねて聞くからだ、とこのページは読みました。だから、言い直す前に、何が失われないかを先に伝えます。</p>
+<p>では、どうやって。そこが、このサイトの扱っている所です。次の章が、その手がかりです。</p>
+</details>
+
+</div></details><details class="sec" id="相手のおそれに気づく--手がかり" open><summary><h2 class="sec-h2">相手のおそれに気づく — 手がかり</h2></summary><div class="secbody">
+
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>手がかり</th>
+<th>やり方を書いたページ</th>
+<th>考え方を書いたページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="手がかり">防衛の出方から、逆に読む</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="defense-mechanisms.html">心理的防衛機制とは</a></td>
+</tr>
+<tr>
+<td data-label="手がかり">段階の特徴から、ありがちなおそれを推測する</td>
+<td data-label="やり方を書いたページ"><a href="stages-screener.html">ものの見方の広さスクリーナー</a></td>
+<td data-label="考え方を書いたページ"><a href="developmental-stages.html">自我の発達段階とは</a></td>
+</tr>
+<tr>
+<td data-label="手がかり">安心できる関係をつくる</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="psychological-safety.html">心理的安全性とは</a>・<a href="anxiety.html">不安とは</a>・<a href="anshin.html">安心とは</a></td>
+</tr>
+<tr>
+<td data-label="手がかり">自分を鍛える</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="shikan.html">止観とは</a></td>
+</tr>
+<tr>
+<td data-label="手がかり">人と関わる力</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="interpersonal-abilities.html">人と関わる力とは</a>・<a href="soft-skills.html">ソフトスキル・非認知能力とは</a>・<a href="metacognition.html">メタ認知とは</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>表は、下の段のリンクを手がかりごとにまとめたものです。</p>
+<details class="ps-sub" id="感情処理の側どうやって" open><summary>感情処理の側：では、どうやって</summary>
+
+<p>相手のおそれに気づき、何が失われないかを伝えるための手がかりです。感情処理そのものは、「<a href="emotional-processing.html">感情処理とは</a>」にあります。</p>
+<p><strong>防衛の出方から、逆に読む</strong><br>否認や合理化、人のせいにすることのような守りは、外から見えます。見えた守りは、相手が何を守っているのかを考える手がかりになります。ただ、守りの種類を見分けるにも、守っているものを読むにも、その人についての十分な材料が要ります。防衛の種類は「<a href="defense-mechanisms.html#防衛の種類と水準">心理的防衛機制とは</a>」に、周りの人にどう現れるかは、同じページの「<a href="defense-mechanisms.html#未熟な防衛は周りの人にどう現れるか">未熟な防衛は、周りの人にどう現れるか</a>」にあります。</p>
+<p><strong>段階の特徴から、ありがちなおそれを推測する</strong><br>段階ごとの主な不安と防衛は、「自我の発達段階とは」の「<a href="developmental-stages.html#何が脅威に見えどう守るかが段階で変わる">何が脅威に見え、どう守るかが、段階で変わる</a>」に並べてあります。自分のものの見方の広さは、「<a href="stages-screener.html">ものの見方の広さスクリーナー</a>」で確かめられます。</p>
+<p><strong>安心できる関係をつくる</strong><br>ロジャーズは、人を無条件に受け入れること、外から評価しないこと、共感して理解することを、創造が育つ条件に置きました（「心理的安全性とは」の「<a href="psychological-safety.html#1954-年-ロジャーズの創造の条件">1954 年 ロジャーズの創造の条件</a>」）。シャインは、1995 年のワーキングペーパーで、学ぶ不安を下げる八つの条件の第一に、新しいことを学んでも、自分が誰であるかや、できるという感覚を失わずにいられると感じられること（心理的な安全）を置いています（「不安とは」の「<a href="anxiety.html#守りに戻るか向き合い続けるか">守りに戻るか、向き合い続けるか</a>」）。安心が、向き合う足場にも、向き合わずに済む守りにもなりうることは、「安心とは」の「<a href="anshin.html#安心は守りをほどくのか固めるのか">安心は、守りをほどくのか、固めるのか</a>」にあります。</p>
+<p><strong>自分を鍛える</strong><br>相手のおそれに向き合うには、自分の心を静めて観ることも手がかりになります。「<a href="shikan.html">止観とは</a>」にあります。</p>
+<p><strong>人と関わる力</strong><br>コミュニケーションの力やソフトスキルと括られてきたものが何を指すかは、「<a href="interpersonal-abilities.html">人と関わる力とは</a>」「<a href="soft-skills.html">ソフトスキル・非認知能力とは</a>」に、自分の心を外から見る働きは「<a href="metacognition.html">メタ認知とは</a>」にあります。</p>
+<details id="ps-word-misreadings"><summary>ほかの言葉では、どう受け取られうるか</summary>
+
+<p>自我の発達段階や心の状態によって、言葉がどう違って受け取られるかは、次の三か所にあります。どれも、押すと小窓で開きます。</p>
+<ul>
+<li>この概論の語（プロジェクト・成果・プロジェクトマネジメント・計画・デザイン）・構想・負債・心理的安全性・共感の段階の表を、言葉ごとに並べたもの：「<a href="mind-state-words.html#msw-body" data-peek-remote>心の状態で言葉はどう誤解されるのか</a>」</li>
+<li>真理・フィードバックの、段階ごとの意味：「<a href="developmental-stages.html#同じ言葉が段階で違って受け取られる" data-peek-remote data-peek-title="同じ言葉が、段階で違って受け取られる（自我の発達段階とは）">同じ言葉が、段階で違って受け取られる</a>」（自我の発達段階とは）</li>
+<li>信頼・安心：「<a href="trust.html#段階と性格で信頼と安心の見え方はどう変わるか" data-peek-remote data-peek-title="段階と性格で、信頼と安心の見え方は、どう変わるか（信頼とは）">段階と性格で、信頼と安心の見え方は、どう変わるか</a>」（信頼とは）</li>
+</ul>
+</details>
+
+</details>
+
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページは、プロジェクトデザイン概論から言葉を変えずに移した段でできています（2026-12-19）。並びと章の頭の文は、まだ整えていません。どこに何があるかは「<a href="susumekata.html#ps-matome">プロジェクトデザイン概論</a>」にあります。文責は Claude です。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="susumekata.html">プロジェクトデザイン概論</a> ・
+                <a href="emotional-processing.html">感情処理とは</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

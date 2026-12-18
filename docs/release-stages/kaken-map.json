@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 212,
-  "mapped_pages": 123,
+  "pages": 217,
+  "mapped_pages": 128,
   "sho": 296,
   "touched": 44,
   "chu": 66,
@@ -156,7 +156,9 @@
        "name": "デザイン学",
        "pages": [
         "design",
-        "vibe-to-code"
+        "vibe-to-code",
+        "what-is-project-design",
+        "boundary-objects"
        ]
       }
      ]
@@ -418,7 +420,11 @@
         "plan",
         "three-and-seven",
         "julia-potential-hs",
-        "nonaka-complement-hs"
+        "nonaka-complement-hs",
+        "what-is-project-design",
+        "project-word-misreadings",
+        "knowledge-boundaries",
+        "boundary-objects"
        ]
       },
       {
@@ -630,7 +636,8 @@
         "thinking-dispositions",
         "inseparable-abilities",
         "emotion",
-        "emotion-history"
+        "emotion-history",
+        "loss-first"
        ]
       },
       {
@@ -1009,7 +1016,9 @@
        "name": "デザイン学",
        "pages": [
         "design",
-        "vibe-to-code"
+        "vibe-to-code",
+        "what-is-project-design",
+        "boundary-objects"
        ]
       },
       {
@@ -2280,7 +2289,9 @@
        "name": "デザイン学",
        "pages": [
         "design",
-        "vibe-to-code"
+        "vibe-to-code",
+        "what-is-project-design",
+        "boundary-objects"
        ]
       },
       {
@@ -2579,6 +2590,11 @@
   "negative-capability": "ネガティブ・ケイパビリティとは",
   "emotion": "感情とは",
   "emotion-history": "感情とは：感情は、どう言われてきたか",
-  "knowledge-trust": "知への信頼とは"
+  "knowledge-trust": "知への信頼とは",
+  "what-is-project-design": "プロジェクトデザインとは",
+  "project-word-misreadings": "プロジェクトの語は、どこで取り違えられるか",
+  "loss-first": "何が失われないかを先に伝える",
+  "knowledge-boundaries": "知識の境目とは",
+  "boundary-objects": "境界物とは"
  }
 }
