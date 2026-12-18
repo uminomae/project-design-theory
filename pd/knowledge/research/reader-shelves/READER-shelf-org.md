@@ -1,5 +1,10 @@
 # 経営学と金融を見るページ
 
+<div class="reader-lead glow-card" id="sorg-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、プロジェクトの語の定義と、経営学と金融の見方を扱うページを集めて並べ、どこから読むかを案内しています。</p>
+<p>骨格：プロジェクトとはなどの語の定義から始め、経営学を駆動源で見るページと Love駆動開発につなぐページを経て、会計の負債とはへと進みます。</p>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>プロジェクトの語は、どう定められてきたのでしょうか。経営の考え方を駆動源の見方で見ると、何が見えるでしょうか。</p>

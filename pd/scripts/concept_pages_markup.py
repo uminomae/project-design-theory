@@ -111,9 +111,10 @@ def _keep(name, text, used):
     return text
 
 
-def expand(md, ktype=None):
+def expand(md, ktype=None, here=None):
     """印を組む。戻り値は (md, 日付を取るファイルの並び)。印が無ければ何もしない。
-    ktype はページの head のナレッジタイプの印の値（図のプロパティのページの種類の欄に出す・2026-12-18）。"""
+    ktype はページの head のナレッジタイプの印の値（図のプロパティのページの種類の欄に出す・2026-12-18）。
+    here は組み立てるページのサイトの根からのパス（reader/falling.html）。図の箱のリンクの起点にする（2026-12-19）。"""
     if "<!--CP:" not in md and "<!--FIGURE:" not in md:
         # やり方のページの印（uml_practice_marks.py）も、公開の html には出さない
         return UML.sub("", md), []
@@ -126,7 +127,7 @@ def expand(md, ktype=None):
         for fid in FIGURE.findall(md):
             f = figs.get(fid) or {}
             if f.get("from_uml"):
-                (ROOT / f["image"].removeprefix("../")).write_text(uml_form_marks.draw_page(md, f.get("page")), encoding="utf-8")
+                (ROOT / f["image"].removeprefix("../")).write_text(uml_form_marks.draw_page(md, here or f.get("page")), encoding="utf-8")
                 # 図の題と、題の i の小窓に置くプロパティ（2026-12-17）。プロパティは印から作るので、手で書かない
                 props = uml_form_marks.props(md, ktype)
     md = UML.sub("", md)  # どの種類のページの印も、公開の html には出さない

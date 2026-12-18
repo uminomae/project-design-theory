@@ -128,6 +128,9 @@ def knowledge_type(text):
     """問い・答えを置かないページ（目次と原典の訳。gist.md §6）は "map" として返す。"""
     if re.search(r'<meta name="pd-dita-type" content="pdTranslation"', text):
         return "map"
+    # 記録（log）のうち、並べるだけの棚の形と決めたページ（gist.md §6。サイトの歩み・影響を受けた論の一覧・一年の歩み）
+    if re.search(r'<link rel="canonical" href="[^"]*/reader/(site-history|influences-management|influences-psychology|love-trajectory)\.html"', text):
+        return "map"
     m = re.search(r'<meta name="pd-knowledge-type" content="([^"]*)"', text)
     return m.group(1) if m else ""
 

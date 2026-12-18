@@ -1,5 +1,10 @@
 # Love と駆動源を見るページ
 
+<div class="reader-lead glow-card" id="slv-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、Love と呼ばれてきたもの、人生の駆動源、美を一つずつ見るページを集めて並べ、どこから読むかを案内しています。</p>
+<p>骨格：Love とはから始め、人生の駆動源と良いの自滅と美を見て、Falling を自他と認知の円に置く図へと進みます。</p>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>人を駆り立てるものは、Love や美、人生の駆動源として、どう言われてきたのでしょうか。</p>

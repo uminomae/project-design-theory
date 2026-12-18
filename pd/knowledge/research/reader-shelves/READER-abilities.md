@@ -1,5 +1,10 @@
 # 能力とは
 
+<div class="reader-lead glow-card" id="abl-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、能力にまつわるページを集めて並べ、どこから読むかを案内しています。</p>
+<p>骨格：頭脳の能力とされてきたものから始め、テストで測られてきた能力の外にある創造や意思決定や人と関わる力を見て、能力を見るメタ認知へと進みます。</p>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>人が「できる」ことは、頭のほかに、心や身体のどこまでを含むのでしょうか。テストで測られてきたのは、そのうちのどれだけなのでしょうか。</p>

@@ -1,5 +1,10 @@
 # このサイトについて
 
+<div class="reader-lead glow-card" id="abt-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の見方を Claude がまとめ、このサイトが何を書いているか、どこから読むとよいかを案内しています。</p>
+<p>骨格：このサイトは何かから始め、途中での使い方・作り方・読む前の注意を見て、外の物差しで測った結果と、AI に読ませて使う入口へと進みます。</p>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">このページ</span>このサイトが何を書いているサイトか、どこから読むとよいかの道案内です。このサイトが何か・途中でどう使えるか・どう作っているかと、読む前の注意、このサイトを外の物差しで測った結果、AI に読ませて使う入口と、お問い合わせの入口を、ここにまとめています。</p>
