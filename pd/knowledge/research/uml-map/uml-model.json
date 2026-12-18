@@ -1,10 +1,10 @@
 {
  "_about": "全ページの UML の印を一つに集めたモデル。pd/scripts/uml_model.py が正本 md の印から作る。手で直さない。線の行き先は印に書いた名のまま。resolved はクラスの名に一字ずつ合うときだけ真。toPagePath は、クラスに合わない名がサイトのページの題（「とは」と副題を除く）に一字ずつ合うときの、そのページ。",
  "counts": {
-  "pages": 81,
-  "classes": 56,
+  "pages": 82,
+  "classes": 57,
   "byForm": {
-   "class": 56,
+   "class": 57,
    "operations": 2,
    "interface": 11,
    "tests": 7,
@@ -12,7 +12,7 @@
   },
   "byEdge": {
    "adapts": 27,
-   "assoc": 133,
+   "assoc": 137,
    "distinct": 66,
    "general": 18,
    "op-assoc": 40,
@@ -180,6 +180,11 @@
   "リーダーシップ": {
    "slug": "leadership",
    "knowledgeType": "std-lib",
+   "live": true
+  },
+  "Love駆動開発": {
+   "slug": "love-driven-dev",
+   "knowledgeType": "proc",
    "live": true
   },
   "メタ認知": {
@@ -3352,6 +3357,63 @@
    }
   },
   {
+   "slug": "love-driven-dev",
+   "md": "pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md",
+   "live": true,
+   "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
+   "title": "Love駆動開発と呼びたいもの β",
+   "knowledgeType": "proc",
+   "form": [
+    "class"
+   ],
+   "class": {
+    "name": "Love駆動開発",
+    "general": [],
+    "attr": [
+     {
+      "name": "問い",
+      "body": "何に駆られてプロジェクトを行うのか",
+      "stereo": ""
+     },
+     {
+      "name": "駆動源",
+      "body": "欠け。Love と呼びたいものと自分とのギャップ",
+      "stereo": ""
+     },
+     {
+      "name": "入力を整える",
+      "body": "言葉や数字を、理論や指示を当てる前に確かめる",
+      "stereo": ""
+     }
+    ],
+    "assoc": [
+     {
+      "to": "信頼",
+      "label": "生存と並ぶ、もう一つの信号"
+     },
+     {
+      "to": "心理的防衛機制",
+      "label": "心が自分を守るしくみ"
+     },
+     {
+      "to": "自我の発達段階",
+      "label": "何が脅威に見えるかが変わる"
+     },
+     {
+      "to": "心理的安全性",
+      "label": "崩れなさが場に提供する"
+     }
+    ],
+    "distinct": [],
+    "constraint": [
+     "Love と呼びたいものを、恋愛や好意の感情に限ると読まない"
+    ],
+    "genset": [],
+    "instance": [],
+    "interfaces": []
+   }
+  },
+  {
    "slug": "love-trajectory",
    "md": "pd/knowledge/research/love-trajectory/READER-love-trajectory.md",
    "live": true,
@@ -6353,7 +6415,7 @@
    "to": "Love駆動開発",
    "label": "観る私の先の安定の感覚",
    "page": "anshin",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "distinct",
@@ -6433,7 +6495,7 @@
    "to": "Love駆動開発",
    "label": "何でないかで語る・引き寄せる力",
    "page": "beauty",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "distinct",
@@ -6615,7 +6677,7 @@
    "to": "Love駆動開発",
    "label": "駆動源を Love と見る見立て",
    "page": "creative-thinking",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -6682,7 +6744,7 @@
    "to": "Love駆動開発",
    "label": "違和感と問いが向きの手がかり",
    "page": "decision-making",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "distinct",
@@ -6868,7 +6930,7 @@
    "to": "Love駆動開発",
    "label": "起きうることまで構想する",
    "page": "design",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -6992,7 +7054,7 @@
    "to": "Love駆動開発",
    "label": "駆動源を起業家の心に置く行",
    "page": "effectuation",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -7074,7 +7136,7 @@
    "to": "Love駆動開発",
    "label": "中心の読み物",
    "page": "emotional-processing",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -7240,7 +7302,7 @@
    "to": "Love駆動開発",
    "label": "駆動源を Falling の側に見る",
    "page": "falling",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -7386,7 +7448,7 @@
    "to": "Love駆動開発",
    "label": "弱さの防衛と悪さの防衛",
    "page": "forgiveness-salvation",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "distinct",
@@ -7410,7 +7472,7 @@
    "to": "Love駆動開発",
    "label": "見えない駆動源を考えるのに借りる",
    "page": "gravity-well",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -7485,7 +7547,7 @@
    "to": "Love駆動開発",
    "label": "この論と最も近いと見る",
    "page": "heart-sutra",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "realize",
@@ -7519,7 +7581,7 @@
    "to": "Love駆動開発",
    "label": "欠けから構想が始まる所",
    "page": "holding",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -7577,7 +7639,7 @@
    "to": "Love駆動開発",
    "label": "駆動源を Love と見る見立て",
    "page": "hypothesis-thinking",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "distinct",
@@ -7740,10 +7802,10 @@
   {
    "kind": "adapts",
    "from": "intrinsic-motivation-misreadings",
-   "to": "page:love-driven-dev",
+   "to": "Love駆動開発",
    "label": "誤解を、欠けの駆動で解く",
    "page": "intrinsic-motivation-misreadings",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "general",
@@ -7942,7 +8004,7 @@
    "to": "Love駆動開発",
    "label": "駆動源が分かるまで分からない",
    "page": "kousou",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -8102,10 +8164,42 @@
   {
    "kind": "adapts",
    "from": "business-words",
-   "to": "page:love-driven-dev",
+   "to": "Love駆動開発",
    "label": "心の言葉",
    "page": "business-words",
-   "resolved": false
+   "resolved": true
+  },
+  {
+   "kind": "assoc",
+   "from": "Love駆動開発",
+   "to": "信頼",
+   "label": "生存と並ぶ、もう一つの信号",
+   "page": "love-driven-dev",
+   "resolved": true
+  },
+  {
+   "kind": "assoc",
+   "from": "Love駆動開発",
+   "to": "心理的防衛機制",
+   "label": "心が自分を守るしくみ",
+   "page": "love-driven-dev",
+   "resolved": true
+  },
+  {
+   "kind": "assoc",
+   "from": "Love駆動開発",
+   "to": "自我の発達段階",
+   "label": "何が脅威に見えるかが変わる",
+   "page": "love-driven-dev",
+   "resolved": true
+  },
+  {
+   "kind": "assoc",
+   "from": "Love駆動開発",
+   "to": "心理的安全性",
+   "label": "崩れなさが場に提供する",
+   "page": "love-driven-dev",
+   "resolved": true
   },
   {
    "kind": "realize",
@@ -8518,10 +8612,10 @@
   {
    "kind": "adapts",
    "from": "mintzberg-schools",
-   "to": "page:love-driven-dev",
+   "to": "Love駆動開発",
    "label": "三つの切り口",
    "page": "mintzberg-schools",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "adapts",
@@ -8776,7 +8870,7 @@
    "to": "love-driven-dev",
    "label": "",
    "page": "psyche-effectuation",
-   "resolved": false,
+   "resolved": true,
    "toPage": true
   },
   {
@@ -9491,7 +9585,7 @@
    "to": "Love駆動開発",
    "label": "修行の一つめの側に置く",
    "page": "shikan",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -9915,7 +10009,7 @@
    "to": "Love駆動開発",
    "label": "生存と並ぶ、もう一つの信号",
    "page": "trust",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -10331,24 +10425,6 @@
   ],
   "Doing": [
    "distinct:Falling"
-  ],
-  "Love駆動開発": [
-   "assoc:安心",
-   "assoc:美",
-   "assoc:創造的思考",
-   "assoc:意思決定",
-   "assoc:デザイン",
-   "assoc:エフェクチュエーション",
-   "assoc:感情処理",
-   "assoc:Falling",
-   "assoc:赦しと救い",
-   "assoc:重力の井戸",
-   "assoc:般若心経",
-   "assoc:抱持",
-   "assoc:仮説思考",
-   "assoc:構想",
-   "assoc:止観",
-   "assoc:信頼"
   ],
   "One Taste": [
    "assoc:目撃者"
