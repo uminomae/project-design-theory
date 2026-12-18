@@ -1672,7 +1672,7 @@
     ],
     "assoc": [
      {
-      "to": "発達の段階",
+      "to": "自我の発達段階",
       "label": "感情を対象として見られるか"
      },
      {
@@ -2898,7 +2898,7 @@
     ],
     "assoc": [
      {
-      "to": "心理防衛機制",
+      "to": "心理的防衛機制",
       "label": "駆動がどの向きへ流れるかに関わる"
      }
     ],
@@ -4539,7 +4539,7 @@
     ],
     "assoc": [
      {
-      "to": "発達の段階",
+      "to": "自我の発達段階",
       "label": "語の受け取られ方が違う"
      },
      {
@@ -7031,10 +7031,10 @@
   {
    "kind": "assoc",
    "from": "感情",
-   "to": "発達の段階",
+   "to": "自我の発達段階",
    "label": "感情を対象として見られるか",
    "page": "emotion",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -7756,10 +7756,10 @@
   {
    "kind": "assoc",
    "from": "内発的動機",
-   "to": "心理防衛機制",
+   "to": "心理的防衛機制",
    "label": "駆動がどの向きへ流れるかに関わる",
    "page": "intrinsic-motivation",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "distinct",
@@ -8663,10 +8663,10 @@
   {
    "kind": "assoc",
    "from": "プロジェクトマネジメント",
-   "to": "発達の段階",
+   "to": "自我の発達段階",
    "label": "語の受け取られ方が違う",
    "page": "project-management",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -10500,9 +10500,6 @@
    "assoc:共感",
    "assoc:三つの軸で照らす"
   ],
-  "心理防衛機制": [
-   "assoc:内発的動機"
-  ],
   "思いやり": [
    "distinct:共感"
   ],
@@ -10593,10 +10590,6 @@
   ],
   "理解": [
    "distinct:美"
-  ],
-  "発達の段階": [
-   "assoc:感情",
-   "assoc:プロジェクトマネジメント"
   ],
   "研究での感情処理": [
    "distinct:感情処理"
