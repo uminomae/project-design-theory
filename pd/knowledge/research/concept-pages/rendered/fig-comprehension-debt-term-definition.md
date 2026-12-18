@@ -1,7 +1,7 @@
 <details id="fig-comprehension-debt-term-definition-props" data-peek hidden><summary>理解負債のクラス図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
-- ページの種類（ナレッジタイプ）：外部ライブラリ（ext-lib）
+- ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「理解負債」
 - 何の一種か（汎化）：「負債」
 - 性質（属性）：「差」「早い使い方」「AI への当て方」「時間で言う」「新しいもの」「量で言う」
