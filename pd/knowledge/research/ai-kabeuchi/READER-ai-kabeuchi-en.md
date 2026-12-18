@@ -11,7 +11,7 @@ If you were looking for how to use an AI sounding board for self-analysis, there
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-kabeuchi-self-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample</span><span class="reader-linkcard__sub">One case of using the AI as a reading of the average person: the AI predicts one's way of judging first, and where it misses is written down as the outline of oneself.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample</span><span class="reader-linkcard__sub">One case of using the AI as a reading of the average person: the AI predicts one's way of judging first, and where it misses is written down as the outline of oneself.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html</span></span>
 </a>
 </div>
 
@@ -95,7 +95,7 @@ Each paper, too, is one side of the elephant. So that this can be left to the re
 
 <!--OPEN-->
 
-<a id="kb-insight"></a>What is one doing when one layers sides to see the shape of the whole? Layering sometimes brings out places one can point to, asking whether the core of the shape might be here. It is the current way of working out, by trial and error, whether AI can be prompted toward insight, which points to a place that cannot be put into words. How the word insight has been described, and this site's provisional definition, are gathered on "[What Is Insight?](insight-en.html)".
+<a id="kb-insight"></a>What is one doing when one layers sides to see the shape of the whole? Layering sometimes brings out places one can point to, asking whether the core of the shape might be here. It is the current way of working out, by trial and error, whether AI can be prompted toward insight, which points to a place that cannot be put into words. How the word insight has been described, and this site's provisional definition, are gathered on "[What Is Insight?](../reader/insight-en.html)".
 
 The sides to layer are chosen to be as far from one another as possible. Layering only theories from nearby fields or the same era just thickens sides that face the same way, and the shape is slow to appear.
 
@@ -103,7 +103,7 @@ The same view is used to split checks. This site's reviews of its readers keep t
 
 Because several sides are layered, the point indicated is taken not to move much even when one side misses.
 
-The way of choosing distant sides and pointing to one point between them, likened to factor analysis in statistics, is set out on another page: "[What is shedding light from three axes?](three-axes.html)" (in Japanese).
+The way of choosing distant sides and pointing to one point between them, likened to factor analysis in statistics, is set out on another page: "[What is shedding light from three axes?](../reader/three-axes.html)" (in Japanese).
 
 ## What to do with what misses
 
@@ -123,7 +123,7 @@ Put in other terms, it corresponds to the following two.
 On this site too, there is a case of removing frameworks with plausible names.
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="love-trajectory.html#lt-cut" hreflang="ja">
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory.html#lt-cut" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable: cutting back what AI had inflated against the originals (in Japanese)</span><span class="reader-linkcard__sub">How frameworks such as "five pillars" and "a four-layer model" were checked against the originals and removed.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html#lt-cut</span></span>
 </a>
 </div>
@@ -185,11 +185,11 @@ Students in the plain-AI arm often used it by asking for answers and copying the
 
 Even so, the students in that arm did not perceive that they had done worse or learned less.
 
-In the tutor-AI arm, this drop largely disappeared (a table that sets this beside other studies is in "[Is the comprehension debt piled up since long ago settled by AI?](comprehension-debt.html#cd-ai-evidence)", in Japanese).
+In the tutor-AI arm, this drop largely disappeared (a table that sets this beside other studies is in "[Is the comprehension debt piled up since long ago settled by AI?](../reader/comprehension-debt.html#cd-ai-evidence)", in Japanese).
 
 This paragraph is Claude's reading. A confident, specific answer may satisfy the wish to seize an answer quickly, before the problem is solved. Taking the feeling of being settled for having solved the problem may stop you short of checking what missed.
 
-The tendency to accept an AI's answer without checking it is also looked at in the concept page "[What is cognitive surrender](cognitive-surrender.html)" (under construction, in Japanese).
+The tendency to accept an AI's answer without checking it is also looked at in the concept page "[What is cognitive surrender](../reader/cognitive-surrender.html)" (under construction, in Japanese).
 
 ### How to take it that AI makes mistakes
 
@@ -202,7 +202,7 @@ One difference remains, though: an AI's misses tend to take a confident, specifi
 People do not check all the knowledge they use by themselves; they take it in by trusting those who pass it on. This is looked at, together with how research has put it, in a concept page (under construction, in Japanese).
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="knowledge-trust.html" hreflang="ja">
+<a class="reader-linkcard glow-link" href="../reader/knowledge-trust.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">What Is Trust in Knowledge (in Japanese)</span><span class="reader-linkcard__sub">For when you look again at whom what you have understood rests on trusting.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/knowledge-trust.html</span></span>
 </a>
 </div>
@@ -228,7 +228,7 @@ In research too, when an answer comes back differing from what you expected, it 
 A reading that sets this beside how this site is made is on another page (in Japanese).
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="vibe-to-code.html" hreflang="ja">
+<a class="reader-linkcard glow-link" href="../reader/vibe-to-code.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">pjdhiro's way, set beside Vibe to Code (in Japanese)</span><span class="reader-linkcard__sub">Six overlaps, such as using gaps as cues, moving between vague and concrete words, and keeping the decision on the human side.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/vibe-to-code.html</span></span>
 </a>
 </div>
@@ -298,12 +298,12 @@ What follows is Claude's reading of this site's material: the conditions for thi
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Research History: Where the Five Stages of Creation Came From, and How They Have Been Examined (in Japanese)</span><span class="reader-linkcard__sub">How theories from 30 fields were gathered with AI, lined up as sides, and checked again against the original sources.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs/reader/research-history.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-collab-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The 60 percent scaffolding, how papers are placed, and making gaps in judgment into an evaluation set.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-collab-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The 60 percent scaffolding, how papers are placed, and making gaps in judgment into an evaluation set.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="love-trajectory.html" hreflang="ja">
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable (in Japanese)</span><span class="reader-linkcard__sub">The record of a year of cutting back what AI had inflated against the originals, and rewriting it in plain words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="about.html" hreflang="ja">
+<a class="reader-linkcard glow-link" href="../reader/about.html" hreflang="ja">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">About this site (in Japanese)</span><span class="reader-linkcard__sub">How to load the site's manuscripts into an AI as a knowledge base.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html</span></span>
 </a>
 </div>
@@ -312,7 +312,7 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html?cat=ai-kabeuchi">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">Notes on using AI as a sounding board and more, to research and to come to know things. Filter them by category, search them, and sort them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">Notes on using AI as a sounding board and more, to research and to come to know things. Filter them by category, search them, and sort them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
 </a>
 </div>
 
@@ -330,6 +330,6 @@ Other notes on ways of collaborating with AI are listed on the guide page.
 - <a id="kb-ref-4"></a>[4] Suzuki, K., & Sakurai, S. (2003). The construction, reliability and validity of a Japanese Need for Closure Scale. The Japanese Journal of Psychology, 74(3), 270–275, in Japanese ([DOI](https://doi.org/10.4992/jjpsy.74.270); [full text on J-STAGE](https://www.jstage.jst.go.jp/article/jjpsy1926/74/3/74_3_270/_pdf); the definition on p.270, translated by Claude: "the desire for a firm answer to a problem, and a dislike of ambiguity"; this definition cites Kruglanski and Webster 1996)
 - <a id="kb-ref-5"></a>[5] Roets, A., & Van Hiel, A. (2011). Item selection and validation of a brief, 15-item version of the Need for Closure Scale. Personality and Individual Differences, 50(1), 90–94 ([DOI](https://doi.org/10.1016/j.paid.2010.09.004); text checked in the [Wayback Machine copy](https://web.archive.org/web/20170922094220/https://biblio.ugent.be/publication/1255265/file/6753166.pdf) of the author's version held in Ghent University's repository: p.4 of the author's version,  "the urgency tendency refers to the inclination to ‘seize’ on closure quickly whereas the permanence tendency refers to the desire to maintain or ‘freeze’ on closure. Both tendencies serve to avoid the aversive lack of closure", "NFC may be temporarily increased by situational manipulations (e.g., noise or time pressure)")
 - <a id="kb-ref-6"></a>[6] Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122 ([DOI](https://doi.org/10.1073/pnas.2422633122); text checked in the [full text on PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/): the introduction's "students often use GPT Base as a “crutch” by asking for and copying solutions", the abstract's "students actually perform worse than those who never had access (17% reduction in grades for GPT Base)", and, in the results' "Student Perception" paragraph, "they did not perceive that they performed worse or learned less"; in the "Experimental Design" paragraphs, "The study took place at a large high school in Turkey", "We conducted four 90-min sessions for about fifty 9th, 10th, and 11th-grade classes, comprising nearly 1,000 students", "We assigned each classroom to one of three treatment arms—control, GPT Base, and GPT Tutor"; and in "Potential Mechanism: Asking for Solutions", "GPT Base gives a correct answer only 51% of the time on average")
-- <a id="kb-ref-7"></a>[7] Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv ([DOI](https://doi.org/10.51094/jxiv.5731); pages and checking in "[pjdhiro's way, set beside Vibe to Code](vibe-to-code.html#vc-paper)", in Japanese)
+- <a id="kb-ref-7"></a>[7] Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv ([DOI](https://doi.org/10.51094/jxiv.5731); pages and checking in "[pjdhiro's way, set beside Vibe to Code](../reader/vibe-to-code.html#vc-paper)", in Japanese)
 
 </details>

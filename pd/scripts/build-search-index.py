@@ -235,11 +235,12 @@ def item(key: str, path: Path, lang: str) -> dict:
 
 def sources() -> list[tuple[str, Path, str]]:
     found: list[tuple[str, Path, str]] = []
-    for path in sorted((PD / "reader").glob("*.html")):
+    # AI協働のノートは ai-collab/ にある（2026-12-18）
+    for path in sorted((PD / "reader").glob("*.html")) + sorted((PD / "ai-collab").glob("*.html")):
         if 'http-equiv="refresh"' in path.read_text(encoding="utf-8")[:4000]:
             continue  # 転送だけのページは入れない
         lang = "en" if path.name.endswith("-en.html") else "ja"
-        found.append((f"reader/{path.name}", path, lang))
+        found.append((f"{path.parent.name}/{path.name}", path, lang))
     for key, path in bps.SIBLINGS.items():
         if path.exists():
             found.append((key, path, "ja"))

@@ -22,10 +22,12 @@ D = os.path.join(ROOT, "docs", "release-stages")
 READER = os.path.join(ROOT, "pd", "reader")
 # 訳のページは pd/translations にある（2026-11-30）。page の行は二つを合わせたものと合わせる
 TRANSLATIONS = os.path.join(ROOT, "pd", "translations")
+# AI協働のノートは pd/ai-collab にある（2026-12-18）
+NOTES = os.path.join(ROOT, "pd", "ai-collab")
 
 
 def page_title(ident):
-    d = TRANSLATIONS if os.path.exists(os.path.join(TRANSLATIONS, ident + ".html")) else READER
+    d = next((x for x in (TRANSLATIONS, NOTES) if os.path.exists(os.path.join(x, ident + ".html"))), READER)
     with open(os.path.join(d, ident + ".html"), encoding="utf-8") as f:
         m = re.search(r"<title>(.*?)</title>", f.read(), re.S)
     return re.sub(r"\s*\|\s*(?:Project Design|プロジェクトデザイン論?|pjdhiro)\s*$", "", m.group(1).strip()) if m else ident
@@ -58,7 +60,7 @@ def kaken():
                 sys.exit(f"区分表に無い番号：{c}（{ident}）")
             hits[c].append(ident)
     pages = [a for a in assign if a[0] == "page"]
-    have = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(READER, "*.html")) + glob.glob(os.path.join(TRANSLATIONS, "*.html"))}
+    have = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(READER, "*.html")) + glob.glob(os.path.join(NOTES, "*.html")) + glob.glob(os.path.join(TRANSLATIONS, "*.html"))}
     listed = {a[1] for a in pages}
     if have != listed:
         sys.exit(f"kaken-assign.tsv の page の行が pd/reader と合わない。行が無いページ：{sorted(have - listed)}・ページが無い行：{sorted(listed - have)}")

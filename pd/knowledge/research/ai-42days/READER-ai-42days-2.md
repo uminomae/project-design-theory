@@ -13,10 +13,10 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-1.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例</span><span class="reader-linkcard__sub">42 日の歩みを、時期ごとにフローの図に当ててたどる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-42days-1.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例</span><span class="reader-linkcard__sub">42 日の歩みを、時期ごとにフローの図に当ててたどる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-3.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す — AI と 42 日の事例から</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-42days-3.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す — AI と 42 日の事例から</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
 </a>
 </div>
 
@@ -38,13 +38,13 @@ AI と組んで作るとき、AI の弱点と、作る速さに理解が追い�
 
 <!--OPEN-->
 
-論の「プロジェクトデザインのフロー」の図（2 章で見ます）には、AI の部品がありません。その AI とどう組んだかを、理解負債から見ます。「<a href="comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a>」のページは、AI の時代に新しいのは、差が積もる速さと見つけにくさだ、という見方を紹介しています。この差への手当てを、pjdhiro はこう振り返っています。引用の中の LDD は、中心の読み物「Love駆動開発と呼びたいもの」（以下、Love駆動開発）の英語の頭文字です。
+論の「プロジェクトデザインのフロー」の図（2 章で見ます）には、AI の部品がありません。その AI とどう組んだかを、理解負債から見ます。「<a href="../reader/comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a>」のページは、AI の時代に新しいのは、差が積もる速さと見つけにくさだ、という見方を紹介しています。この差への手当てを、pjdhiro はこう振り返っています。引用の中の LDD は、中心の読み物「Love駆動開発と呼びたいもの」（以下、Love駆動開発）の英語の頭文字です。
 
 <strong>pjdhiro の言葉：</strong>理解負債の恐怖に対して、LDD・心の現状分析などコアをしっかりと自身で文章を作るように構築し、論の周辺は AI に任せて、雲のように輪郭・外周は浅く・曖昧にした。<!--出どころ:decisions 2026-12-18-->
 
 サイトの AI 協働のノートには、AI の弱点を使い道に変えたやり方が、六つ書かれています。表の真ん中の欄が、そのやり方です。
 
-<table><tr><th>AI の弱点</th><th>使い道</th><th>ページと節</th></tr><tr><td>平凡さ：人の平均的な読みをする</td><td>書いた文を Claude に読ませ、その読みを、人の平均的な読みの見本にする。Claude が読み違えた所は、読者も読み違える所と見る</td><td><a href="ai-kabeuchi-self.html">AI 壁打ちで自己分析</a>「AI を、人の平均的な読みとして使う」</td></tr><tr><td>予想が外れる</td><td>Claude は、pjdhiro に判断を仰ぐ前に、答えの予想を記録に書いておく。外れた所を集める。外れは、本人が平均的な読みから離れている所を示す</td><td><a href="ai-kabeuchi-self.html">AI 壁打ちで自己分析</a>「聞く前に予想を書き、外れた所を残す」</td></tr><tr><td>一般論に丸める</td><td>AI が最初に取りやすい一般的な読みと、自分の論がそこに足す見方を、話題ごとに対にして書き、AI への申し送りにする（このサイトでは 32 の所）</td><td><a href="reading-directions.html">Claude から LLM への申し送り</a></td></tr><tr><td>当たるのは 6 割ほど</td><td>AI の答えを、考えを広げる先の手がかり（発散思考の足場）として使う。ほかの材料と重ねて見るので、外れがあっても役に立つ</td><td><a href="ai-kabeuchi.html">AI 壁打ちを調査に使う</a>「6 割ほどしか当たらなくても、足場になる」</td></tr><tr><td>言葉をそのまま受け取る（確率の鏡）</td><td>期待とずれた答えを、自分の言葉の曖昧さを見直す手がかりにする</td><td><a href="ai-kabeuchi.html">AI 壁打ちを調査に使う</a>・<a href="vibe-to-code.html">Vibe to Code と並べて見る、pjdhiro のやり方</a>「ずれは、自分の言葉を見直す手がかりにもなる」</td></tr><tr><td>同じ誤りをくり返す</td><td>判断のずれを、その理由と一緒に書き留め、毎回読む指示に入れる。くり返した誤りのうち、機械で見分けられるものは自動の検査に移す（誤りの型の台帳を 125 回直した）</td><td><a href="ai-collab.html">AI協働の進め方</a>「判断のずれを、評価セットとして集める」</td></tr></table>
+<table><tr><th>AI の弱点</th><th>使い道</th><th>ページと節</th></tr><tr><td>平凡さ：人の平均的な読みをする</td><td>書いた文を Claude に読ませ、その読みを、人の平均的な読みの見本にする。Claude が読み違えた所は、読者も読み違える所と見る</td><td><a href="ai-kabeuchi-self.html">AI 壁打ちで自己分析</a>「AI を、人の平均的な読みとして使う」</td></tr><tr><td>予想が外れる</td><td>Claude は、pjdhiro に判断を仰ぐ前に、答えの予想を記録に書いておく。外れた所を集める。外れは、本人が平均的な読みから離れている所を示す</td><td><a href="ai-kabeuchi-self.html">AI 壁打ちで自己分析</a>「聞く前に予想を書き、外れた所を残す」</td></tr><tr><td>一般論に丸める</td><td>AI が最初に取りやすい一般的な読みと、自分の論がそこに足す見方を、話題ごとに対にして書き、AI への申し送りにする（このサイトでは 32 の所）</td><td><a href="../reader/reading-directions.html">Claude から LLM への申し送り</a></td></tr><tr><td>当たるのは 6 割ほど</td><td>AI の答えを、考えを広げる先の手がかり（発散思考の足場）として使う。ほかの材料と重ねて見るので、外れがあっても役に立つ</td><td><a href="ai-kabeuchi.html">AI 壁打ちを調査に使う</a>「6 割ほどしか当たらなくても、足場になる」</td></tr><tr><td>言葉をそのまま受け取る（確率の鏡）</td><td>期待とずれた答えを、自分の言葉の曖昧さを見直す手がかりにする</td><td><a href="ai-kabeuchi.html">AI 壁打ちを調査に使う</a>・<a href="../reader/vibe-to-code.html">Vibe to Code と並べて見る、pjdhiro のやり方</a>「ずれは、自分の言葉を見直す手がかりにもなる」</td></tr><tr><td>同じ誤りをくり返す</td><td>判断のずれを、その理由と一緒に書き留め、毎回読む指示に入れる。くり返した誤りのうち、機械で見分けられるものは自動の検査に移す（誤りの型の台帳を 125 回直した）</td><td><a href="ai-collab.html">AI協働の進め方</a>「判断のずれを、評価セットとして集める」</td></tr></table>
 
 外の AI のレビューは、三つの時期に固まっています。別の AI（Fable）には、11 月 17〜18 日に頼みました。ChatGPT（GPT-6.2 Astra）には、12 月 2〜4 日と 13〜14 日に頼んでいます。指摘は、原典で確かめてから直しました。そのあいだは、ページを足し、書き直す日が続いています。レビューについて、pjdhiro はこう見ています。<!--出どころ:decisions 2026-12-18-->
 
@@ -128,10 +128,10 @@ AI と組む形は、コアを pjdhiro が書き、周辺とレビューとく�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-1.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例</span><span class="reader-linkcard__sub">42 日の歩みを、時期ごとにフローの図に当ててたどる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-42days-1.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例</span><span class="reader-linkcard__sub">42 日の歩みを、時期ごとにフローの図に当ててたどる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-3.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す — AI と 42 日の事例から</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-42days-3.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す — AI と 42 日の事例から</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
 </a>
 </div>
 
@@ -139,7 +139,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、AI を使って調べたり考えたりするやり方のノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、AI を使って調べたり考えたりするやり方のノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
 </a>
 </div>
 
@@ -149,13 +149,13 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 このページが引いた、サイトのページと記録です。数は、repo の git の記録と、規約・台帳から数えました。
 
-- [プロジェクトデザインのフロー — 自分から、作業を通って環境へ出る流れ](design-flow.html)
-- [Love駆動開発と呼びたいもの β](love-driven-dev.html)
+- [プロジェクトデザインのフロー — 自分から、作業を通って環境へ出る流れ](../reader/design-flow.html)
+- [Love駆動開発と呼びたいもの β](../reader/love-driven-dev.html)
 - [AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方](ai-collab.html)
-- [昔から積もった理解負債は、AI で清算されるのか](comprehension-debt.html)
+- [昔から積もった理解負債は、AI で清算されるのか](../reader/comprehension-debt.html)
 - [AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする](ai-kabeuchi-self.html)
-- [Claude から LLM への申し送り](reading-directions.html)
+- [Claude から LLM への申し送り](../reader/reading-directions.html)
 - [AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る](ai-kabeuchi.html)
-- [Vibe to Code と並べて見る、pjdhiro のやり方](vibe-to-code.html)
-- [理解負債とは](comprehension-debt-term.html)
+- [Vibe to Code と並べて見る、pjdhiro のやり方](../reader/vibe-to-code.html)
+- [理解負債とは](../reader/comprehension-debt-term.html)
 - [プロジェクトデザイン論の repo（git の記録・規約・台帳）](https://github.com/uminomae/project-design-theory)

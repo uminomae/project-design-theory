@@ -42,7 +42,7 @@ def top_items(data):
 def main():
     concept = {p["html"] for p in json.load(open(ROOT / "pd/knowledge/research/concept-pages/concept-pages.json", encoding="utf-8"))["pages"] if p.get("type") == "concept"}
     known = git_known(ROOT, "pd/*.html")
-    files = sorted(glob.glob(str(ROOT / "pd/reader/*.html")) + glob.glob(str(ROOT / "pd/translations/*.html")) + [str(ROOT / "pd/index.html")])
+    files = sorted(glob.glob(str(ROOT / "pd/reader/*.html")) + glob.glob(str(ROOT / "pd/ai-collab/*.html")) + glob.glob(str(ROOT / "pd/translations/*.html")) + [str(ROOT / "pd/index.html")])
     files = [f for f in files if os.path.normpath(f) in known]
     errs = []
     for f in files:

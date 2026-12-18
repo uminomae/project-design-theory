@@ -23,7 +23,8 @@ import { fileURLToPath } from 'node:url';
 const pdRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
 // 訳のページは translations/ にある（2026-11-30）。reader/ と translations/ を一緒に見る。
 // ページの鍵は「ディレクトリ/名前.html」。
-const DIRS = ['reader', 'translations'].filter((d) => existsSync(join(pdRoot, d)));
+// AI協働のノートは ai-collab/ にある（2026-12-18）
+const DIRS = ['reader', 'ai-collab', 'translations'].filter((d) => existsSync(join(pdRoot, d)));
 
 if (!DIRS.includes('reader')) {
   console.log('SKIP — reader/ なし');
@@ -65,7 +66,7 @@ for (const f of files) {
   const missing = hrefs.filter((h) => !ids.has(h)).map((h) => `#${h}`);
   // ページをまたぐリンク（同じディレクトリの <名前>.html#id と、../reader/・../translations/ の <名前>.html#id。URL は見ない）。
   const here = f.split('/')[0];
-  const cross = [...html.matchAll(/\bhref\s*=\s*(["'])(?:\.\/|\.\.\/(reader|translations)\/)?([^"'\/:#?]+\.html)#(.*?)\1/gi)]
+  const cross = [...html.matchAll(/\bhref\s*=\s*(["'])(?:\.\/|\.\.\/(reader|ai-collab|translations)\/)?([^"'\/:#?]+\.html)#(.*?)\1/gi)]
     .map((m) => [`${m[2] || here}/${decode(m[3])}`, decode(m[4])])
     .filter(([, h]) => h);
   totalCross += cross.length;

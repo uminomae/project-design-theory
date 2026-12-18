@@ -24,6 +24,15 @@
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
     "https://uminomae.github.io/project-design-theory/as/",
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html",
@@ -31,12 +40,6 @@
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/agile.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-2.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-3.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
     "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
     "https://uminomae.github.io/project-design-theory/reader/analogy.html",
     "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
@@ -151,7 +154,6 @@
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
     "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
     "https://uminomae.github.io/project-design-theory/reader/shadow.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-ai-society.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
@@ -164,8 +166,6 @@
     "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
     "https://uminomae.github.io/project-design-theory/reader/site-dita.html",
     "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-history-2.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-history.html",
     "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
     "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
@@ -219,6 +219,356 @@
     "https://uminomae.github.io/project-design-theory/translations/thomson-heat-ja.html",
     "https://uminomae.github.io/project-design-theory/translations/weismann-significance-of-sexual-reproduction-ja.html",
     "https://uminomae.github.io/project-design-theory/translations/william-james-self-ja.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
+   "path": "pd/ai-collab/ai-42days-1.html",
+   "title": "AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例 | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": "1.003",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
+    "https://uminomae.github.io/project-design-theory/as/",
+    "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-13-psyche-asis.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
+    "https://uminomae.github.io/project-design-theory/reader/business-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/design.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-type.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
+    "https://uminomae.github.io/project-design-theory/reader/management-drivers.html",
+    "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
+    "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
+    "https://uminomae.github.io/project-design-theory/reader/stages-defense.html",
+    "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
+   "path": "pd/ai-collab/ai-42days-2.html",
+   "title": "AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": "1.003",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
+    "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
+    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+   "path": "pd/ai-collab/ai-42days-3.html",
+   "title": "42 日の跡を、フローと視点で見直す — AI と 42 日の事例から | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": "1.003",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
+   "path": "pd/ai-collab/ai-collab-en.html",
+   "title": "How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "beta",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/insight-en.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+   "path": "pd/ai-collab/ai-collab.html",
+   "title": "AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方 | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "beta",
+   "version": "1.034",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/reader/about.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/reader/insight.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
+    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
+   "path": "pd/ai-collab/ai-kabeuchi-en.html",
+   "title": "An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "beta",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
+    "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
+    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html",
+   "path": "pd/ai-collab/ai-kabeuchi-self-en.html",
+   "title": "An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | Project Design",
+   "lang": "en",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "beta",
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
+    "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
+    "https://uminomae.github.io/project-design-theory/reader/via-vulnerability.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
+   "path": "pd/ai-collab/ai-kabeuchi-self.html",
+   "title": "AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "beta",
+   "version": "1.029",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
+    "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
+    "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
+    "https://uminomae.github.io/project-design-theory/reader/via-vulnerability.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
+   "path": "pd/ai-collab/ai-kabeuchi.html",
+   "title": "AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "beta",
+   "version": "1.051",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/insight.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
+    "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
+    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html",
+   "path": "pd/ai-collab/shelf-ai-collab-en.html",
+   "title": "Ways of Collaborating with AI: A Collection of Notes on concrete practices, AI as a sounding board and more | Project Design",
+   "lang": "en",
+   "knowledgeType": "map",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
+   "status": "beta",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+   "path": "pd/ai-collab/shelf-ai-collab.html",
+   "title": "AI協働のやり方 ノート集：AI 壁打ちほか、具体的なやり方を一本ずつ書いたノートの目次 | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "map",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdGuideMap",
+   "status": "beta",
+   "version": "1.020",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/about.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
+   "path": "pd/ai-collab/site-history-2.html",
+   "title": "このサイトの歩み：12 月 7 日から | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "log",
+   "knowledgePlace": "docs",
+   "authorship": "claude-request",
+   "ditaType": "pdRecord",
+   "status": "draft",
+   "version": "1.008",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
+   "path": "pd/ai-collab/site-history.html",
+   "title": "このサイトの歩み：一つにまとめてからの一か月 | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "log",
+   "knowledgePlace": "docs",
+   "authorship": "claude-request",
+   "ditaType": "pdRecord",
+   "status": "draft",
+   "version": "1.009",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/reader/about.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html"
    ]
   },
   {
@@ -681,14 +1031,16 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.044",
+   "version": "1.045",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
     "https://uminomae.github.io/project-design-theory/reader/competency-frameworks.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
     "https://uminomae.github.io/project-design-theory/reader/kaken-map.html",
@@ -697,10 +1049,8 @@
     "https://uminomae.github.io/project-design-theory/reader/man.html",
     "https://uminomae.github.io/project-design-theory/reader/material-checklist.html",
     "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-history.html"
+    "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html"
    ]
   },
   {
@@ -727,272 +1077,6 @@
     "https://uminomae.github.io/project-design-theory/reader/nonaka-complement.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
     "https://uminomae.github.io/project-design-theory/reader/project-management.html"
-   ]
-  },
-  {
-   "url": "https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html",
-   "path": "pd/reader/ai-42days-1.html",
-   "title": "AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例 | プロジェクトデザイン",
-   "lang": "ja",
-   "knowledgeType": "proc",
-   "knowledgePlace": "src",
-   "authorship": "pjdhiro-view",
-   "ditaType": "pdPractice",
-   "status": "draft",
-   "version": "1.002",
-   "parents": [
-    "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html"
-   ],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/as/",
-    "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-13-psyche-asis.html",
-    "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-2.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-3.html",
-    "https://uminomae.github.io/project-design-theory/reader/business-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
-    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
-    "https://uminomae.github.io/project-design-theory/reader/design.html",
-    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
-    "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
-    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html",
-    "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
-    "https://uminomae.github.io/project-design-theory/reader/knowledge-type.html",
-    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
-    "https://uminomae.github.io/project-design-theory/reader/management-drivers.html",
-    "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
-    "https://uminomae.github.io/project-design-theory/reader/method-design.html",
-    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-history-2.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-history.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
-    "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
-    "https://uminomae.github.io/project-design-theory/reader/stages-defense.html",
-    "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
-    "https://uminomae.github.io/project-design-theory/reader/trust.html",
-    "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html"
-   ]
-  },
-  {
-   "url": "https://uminomae.github.io/project-design-theory/reader/ai-42days-2.html",
-   "path": "pd/reader/ai-42days-2.html",
-   "title": "AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から | プロジェクトデザイン",
-   "lang": "ja",
-   "knowledgeType": "proc",
-   "knowledgePlace": "src",
-   "authorship": "pjdhiro-view",
-   "ditaType": "pdPractice",
-   "status": "draft",
-   "version": "1.002",
-   "parents": [
-    "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html"
-   ],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-3.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
-    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
-    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
-    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
-    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
-    "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html"
-   ]
-  },
-  {
-   "url": "https://uminomae.github.io/project-design-theory/reader/ai-42days-3.html",
-   "path": "pd/reader/ai-42days-3.html",
-   "title": "42 日の跡を、フローと視点で見直す — AI と 42 日の事例から | プロジェクトデザイン",
-   "lang": "ja",
-   "knowledgeType": "proc",
-   "knowledgePlace": "src",
-   "authorship": "pjdhiro-view",
-   "ditaType": "pdPractice",
-   "status": "draft",
-   "version": "1.002",
-   "parents": [
-    "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html"
-   ],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-2.html",
-    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
-    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
-    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
-    "https://uminomae.github.io/project-design-theory/reader/witness.html"
-   ]
-  },
-  {
-   "url": "https://uminomae.github.io/project-design-theory/reader/ai-collab-en.html",
-   "path": "pd/reader/ai-collab-en.html",
-   "title": "How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | Project Design",
-   "lang": "en",
-   "knowledgeType": "proc",
-   "knowledgePlace": "src",
-   "authorship": "pjdhiro-view",
-   "ditaType": "pdPractice",
-   "status": "beta",
-   "version": null,
-   "parents": [
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html"
-   ],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html"
-   ]
-  },
-  {
-   "url": "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
-   "path": "pd/reader/ai-collab.html",
-   "title": "AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方 | プロジェクトデザイン",
-   "lang": "ja",
-   "knowledgeType": "proc",
-   "knowledgePlace": "src",
-   "authorship": "pjdhiro-view",
-   "ditaType": "pdPractice",
-   "status": "beta",
-   "version": "1.033",
-   "parents": [
-    "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/about.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html"
-   ],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
-    "https://uminomae.github.io/project-design-theory/reader/insight.html",
-    "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html"
-   ]
-  },
-  {
-   "url": "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html",
-   "path": "pd/reader/ai-kabeuchi-en.html",
-   "title": "An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | Project Design",
-   "lang": "en",
-   "knowledgeType": "proc",
-   "knowledgePlace": "src",
-   "authorship": "pjdhiro-view",
-   "ditaType": "pdPractice",
-   "status": "beta",
-   "version": null,
-   "parents": [
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html"
-   ],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
-    "https://uminomae.github.io/project-design-theory/reader/about.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
-    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
-    "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
-    "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
-    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html"
-   ]
-  },
-  {
-   "url": "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self-en.html",
-   "path": "pd/reader/ai-kabeuchi-self-en.html",
-   "title": "An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | Project Design",
-   "lang": "en",
-   "knowledgeType": "proc",
-   "knowledgePlace": "src",
-   "authorship": "pjdhiro-view",
-   "ditaType": "pdPractice",
-   "status": "beta",
-   "version": null,
-   "parents": [
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html"
-   ],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/ks/",
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
-    "https://uminomae.github.io/project-design-theory/reader/via-vulnerability.html"
-   ]
-  },
-  {
-   "url": "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html",
-   "path": "pd/reader/ai-kabeuchi-self.html",
-   "title": "AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする | プロジェクトデザイン",
-   "lang": "ja",
-   "knowledgeType": "proc",
-   "knowledgePlace": "src",
-   "authorship": "pjdhiro-view",
-   "ditaType": "pdPractice",
-   "status": "beta",
-   "version": "1.028",
-   "parents": [
-    "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html"
-   ],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/ks/",
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
-    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
-    "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
-    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
-    "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
-    "https://uminomae.github.io/project-design-theory/reader/via-vulnerability.html"
-   ]
-  },
-  {
-   "url": "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
-   "path": "pd/reader/ai-kabeuchi.html",
-   "title": "AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | プロジェクトデザイン",
-   "lang": "ja",
-   "knowledgeType": "proc",
-   "knowledgePlace": "src",
-   "authorship": "pjdhiro-view",
-   "ditaType": "pdPractice",
-   "status": "beta",
-   "version": "1.050",
-   "parents": [
-    "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html"
-   ],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
-    "https://uminomae.github.io/project-design-theory/reader/about.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html",
-    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
-    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
-    "https://uminomae.github.io/project-design-theory/reader/insight.html",
-    "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
-    "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
-    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html"
    ]
   },
   {
@@ -1389,7 +1473,7 @@
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
    "status": "draft",
-   "version": "1.064",
+   "version": "1.065",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -1397,11 +1481,11 @@
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
     "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html",
     "https://uminomae.github.io/project-design-theory/cs/reader/wave-vortex.html",
     "https://uminomae.github.io/project-design-theory/ks/",
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
     "https://uminomae.github.io/project-design-theory/reader/analogy.html",
     "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
@@ -2661,7 +2745,7 @@
    "version": null,
    "parents": [],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/three-axes.html"
@@ -2677,15 +2761,15 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
     "https://uminomae.github.io/project-design-theory/cs/",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
@@ -3657,19 +3741,19 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdRecord",
    "status": "beta",
-   "version": "1.034",
+   "version": "1.035",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
     "https://uminomae.github.io/project-design-theory/as/",
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-history.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-screener.html",
     "https://uminomae.github.io/project-design-theory/reader/three-and-seven.html"
    ]
@@ -4695,13 +4779,13 @@
    "authorship": "claude-request",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.066",
+   "version": "1.067",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
@@ -4825,14 +4909,14 @@
    "authorship": "claude-own",
    "ditaType": "pdCatalog",
    "status": "beta",
-   "version": "1.062",
+   "version": "1.063",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words.html",
@@ -5006,50 +5090,6 @@
     "https://uminomae.github.io/project-design-theory/reader/julia-potential.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html"
-   ]
-  },
-  {
-   "url": "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html",
-   "path": "pd/reader/shelf-ai-collab-en.html",
-   "title": "Ways of Collaborating with AI: A Collection of Notes on concrete practices, AI as a sounding board and more | Project Design",
-   "lang": "en",
-   "knowledgeType": "map",
-   "knowledgePlace": "src",
-   "authorship": "claude-request",
-   "ditaType": "pdGuideMap",
-   "status": "beta",
-   "version": null,
-   "parents": [],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self-en.html"
-   ]
-  },
-  {
-   "url": "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
-   "path": "pd/reader/shelf-ai-collab.html",
-   "title": "AI協働のやり方 ノート集：AI 壁打ちほか、具体的なやり方を一本ずつ書いたノートの目次 | プロジェクトデザイン",
-   "lang": "ja",
-   "knowledgeType": "map",
-   "knowledgePlace": "src",
-   "authorship": "claude-request",
-   "ditaType": "pdGuideMap",
-   "status": "beta",
-   "version": "1.019",
-   "parents": [
-    "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/about.html"
-   ],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-2.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-3.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-history-2.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-history.html"
    ]
   },
   {
@@ -5464,7 +5504,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.031",
+   "version": "1.032",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -5498,16 +5538,19 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
     "https://uminomae.github.io/project-design-theory/content/experiments/emotion-sphere.html",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/agile.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-2.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-42days-3.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
     "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
     "https://uminomae.github.io/project-design-theory/reader/analogy.html",
     "https://uminomae.github.io/project-design-theory/reader/angle-rotation.html",
@@ -5623,7 +5666,6 @@
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
     "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html",
     "https://uminomae.github.io/project-design-theory/reader/shadow.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-ai-society.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html",
@@ -5635,8 +5677,6 @@
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
     "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
     "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-history-2.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-history.html",
     "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
     "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
@@ -5725,46 +5765,6 @@
    ]
   },
   {
-   "url": "https://uminomae.github.io/project-design-theory/reader/site-history-2.html",
-   "path": "pd/reader/site-history-2.html",
-   "title": "このサイトの歩み：12 月 7 日から | プロジェクトデザイン",
-   "lang": "ja",
-   "knowledgeType": "log",
-   "knowledgePlace": "docs",
-   "authorship": "claude-request",
-   "ditaType": "pdRecord",
-   "status": "draft",
-   "version": "1.007",
-   "parents": [
-    "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html"
-   ],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/site-history.html"
-   ]
-  },
-  {
-   "url": "https://uminomae.github.io/project-design-theory/reader/site-history.html",
-   "path": "pd/reader/site-history.html",
-   "title": "このサイトの歩み：一つにまとめてからの一か月 | プロジェクトデザイン",
-   "lang": "ja",
-   "knowledgeType": "log",
-   "knowledgePlace": "docs",
-   "authorship": "claude-request",
-   "ditaType": "pdRecord",
-   "status": "draft",
-   "version": "1.008",
-   "parents": [
-    "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/reader/about.html",
-    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html"
-   ],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-history-2.html"
-   ]
-  },
-  {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
    "path": "pd/reader/site-knowledge-type.html",
    "title": "ナレッジタイプ：ページをコードの部品にたとえる | Project Design",
@@ -5794,7 +5794,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.041",
+   "version": "1.042",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -6179,15 +6179,15 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.014",
+   "version": "1.015",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
     "https://uminomae.github.io/project-design-theory/cs/",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -6358,10 +6358,10 @@
    "authorship": "pjdhiro-view",
    "ditaType": "concept",
    "status": "beta",
-   "version": "1.031",
+   "version": "1.032",
    "parents": [],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
     "https://uminomae.github.io/project-design-theory/reader/trust.html"
@@ -6425,8 +6425,8 @@
    "version": null,
    "parents": [],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab-en.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
     "https://uminomae.github.io/project-design-theory/reader/analogy.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words-en.html",
@@ -6473,14 +6473,14 @@
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
    "status": "draft",
-   "version": "1.033",
+   "version": "1.034",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html"
    ],
    "calls": [
-    "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
     "https://uminomae.github.io/project-design-theory/reader/analogy.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words.html",

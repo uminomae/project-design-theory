@@ -47,7 +47,7 @@ Claude は間違えることがあります。それでも今は、考えを広�
 
 <strong>pjdhiro の見方：</strong>私は Claude が正しいかどうかを確かめることはできない。広すぎて。とはいえ、Claude の記述することが 6 割当たっていれば、発散思考の足場として機能すると期待している。少なくとも、読者自身の視点について気づきがあると思っている。どんな主体がどんな対象を見るのかというのは、このページに流れる基礎のようなもので、そのことに資するだけでも一定の意味があると思う。全ての理解を一足飛びに行うことは難しいだろうから。私も長い年月がかかった。
 
-こうして置いた論や AI の答えは、一つずつでは一面です。いくつかを重ねて見るのは、AI に[洞察](insight.html)を促せないかと試行錯誤している、今のやり方です。
+こうして置いた論や AI の答えは、一つずつでは一面です。いくつかを重ねて見るのは、AI に[洞察](../reader/insight.html)を促せないかと試行錯誤している、今のやり方です。
 
 ## 判断のずれを、評価セットとして集める
 
@@ -111,9 +111,9 @@ pjdhiro の判断を、期待する出力としてテストケースに書き、
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-kabeuchi.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る</span><span class="reader-linkcard__sub">どの論も一面と見て重ねる構え・6 割の足場・論文の置き方・外れた所を原典で削り、ずれを書き留めること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る</span><span class="reader-linkcard__sub">どの論も一面と見て重ねる構え・6 割の足場・論文の置き方・外れた所を原典で削り、ずれを書き留めること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="love-trajectory.html">
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年</span><span class="reader-linkcard__sub">AI が膨らませたものを原典で削り、普通の言葉に直していった一年の軌跡。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
 </a>
 </div>
@@ -121,7 +121,7 @@ pjdhiro の判断を、期待する出力としてテストケースに書き、
 pjdhiro のやり方を、視点の一つとして、ほかの人の研究と並べて見たページもあります。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="vibe-to-code.html">
+<a class="reader-linkcard glow-link" href="../reader/vibe-to-code.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Vibe to Code と並べて見る、pjdhiro のやり方</span><span class="reader-linkcard__sub">生成 AI との対話で言葉にならないものを言葉にしていく、ほかの人の作業と並べて、pjdhiro のやり方を見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/vibe-to-code.html</span></span>
 </a>
 </div>
@@ -130,6 +130,6 @@ AI協働のやり方を書いたほかの記事は、ガイドのページに並
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、調べること・知ることに AI を使う記事の一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、調べること・知ることに AI を使う記事の一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
 </a>
 </div>

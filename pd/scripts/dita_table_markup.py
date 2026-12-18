@@ -101,7 +101,7 @@ def pages():
 
 def name(rel):
     f = rel[:-5]
-    for p in ("pd/reader/", "pd/"):
+    for p in ("pd/reader/", "pd/ai-collab/", "pd/"):
         if f.startswith(p):
             return f[len(p):]
     return f

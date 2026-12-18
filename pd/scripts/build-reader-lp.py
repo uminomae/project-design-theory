@@ -568,14 +568,14 @@ PAGES = [
         # Love駆動開発の巻末の節 #ldd-collab から、サイト全体に当たる所を分けた
         ROOT / "knowledge/research/ai-collab/READER-ai-collab.md",
         ROOT / "scripts/reader-ai-collab-template.html",
-        ROOT / "reader/ai-collab.html",
+        ROOT / "ai-collab/ai-collab.html",
         "flow",
     ),
     (
         # 英語版（Claude の訳・2026-12-14）。日本語版を直したら、同じ作業で合わせる
         ROOT / "knowledge/research/ai-collab/READER-ai-collab-en.md",
         ROOT / "scripts/reader-ai-collab-en-template.html",
-        ROOT / "reader/ai-collab-en.html",
+        ROOT / "ai-collab/ai-collab-en.html",
         "flow",
     ),
     (
@@ -583,14 +583,14 @@ PAGES = [
         # 検索の語と読む人の興味に合わせた視点で repo を切り取る。repo にあるものと引いた出典だけで組む
         ROOT / "knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md",
         ROOT / "scripts/reader-ai-kabeuchi-template.html",
-        ROOT / "reader/ai-kabeuchi.html",
+        ROOT / "ai-collab/ai-kabeuchi.html",
         "flow",
     ),
     (
         # 英語版（Claude の訳・2026-12-13）。日本語版を直したら、同じ作業で合わせる
         ROOT / "knowledge/research/ai-kabeuchi/READER-ai-kabeuchi-en.md",
         ROOT / "scripts/reader-ai-kabeuchi-en-template.html",
-        ROOT / "reader/ai-kabeuchi-en.html",
+        ROOT / "ai-collab/ai-kabeuchi-en.html",
         "flow",
     ),
     (
@@ -598,35 +598,35 @@ PAGES = [
         # 検索の語（ai 壁打ち 自己分析）に合わせた視点で、私というアプリを、読めるようにした一年・心の現状分析手法から切り取る
         ROOT / "knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self.md",
         ROOT / "scripts/reader-ai-kabeuchi-self-template.html",
-        ROOT / "reader/ai-kabeuchi-self.html",
+        ROOT / "ai-collab/ai-kabeuchi-self.html",
         "flow",
     ),
     (
         # 英語版（Claude の訳・2026-12-14）。日本語版を直したら、同じ作業で合わせる
         ROOT / "knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self-en.md",
         ROOT / "scripts/reader-ai-kabeuchi-self-en-template.html",
-        ROOT / "reader/ai-kabeuchi-self-en.html",
+        ROOT / "ai-collab/ai-kabeuchi-self-en.html",
         "flow",
     ),
     (
         # AI と 42 日の事例 1／3（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-18）。日本語だけ
         ROOT / "knowledge/research/ai-42days/READER-ai-42days-1.md",
         ROOT / "scripts/reader-ai-42days-1-template.html",
-        ROOT / "reader/ai-42days-1.html",
+        ROOT / "ai-collab/ai-42days-1.html",
         "flow",
     ),
     (
         # AI と 42 日の事例 2／3（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-18）。日本語だけ
         ROOT / "knowledge/research/ai-42days/READER-ai-42days-2.md",
         ROOT / "scripts/reader-ai-42days-2-template.html",
-        ROOT / "reader/ai-42days-2.html",
+        ROOT / "ai-collab/ai-42days-2.html",
         "flow",
     ),
     (
         # AI と 42 日の事例 3／3（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-18）。日本語だけ
         ROOT / "knowledge/research/ai-42days/READER-ai-42days-3.md",
         ROOT / "scripts/reader-ai-42days-3-template.html",
-        ROOT / "reader/ai-42days-3.html",
+        ROOT / "ai-collab/ai-42days-3.html",
         "flow",
     ),
     (
@@ -1033,14 +1033,14 @@ PAGES = [
         # このサイトの歩み（記録・工事中・日本語だけ・2026-12-17・付箋 i20261214131453jxb）。短い文だけで組む
         ROOT / "knowledge/research/site-history/READER-site-history.md",
         ROOT / "scripts/reader-site-history-template.html",
-        ROOT / "reader/site-history.html",
+        ROOT / "ai-collab/site-history.html",
         "flow",
     ),
     (
         # このサイトの歩みの二つ目（12-07 から・更新中・工事中・日本語だけ・2026-12-17）
         ROOT / "knowledge/research/site-history/READER-site-history-2.md",
         ROOT / "scripts/reader-site-history-2-template.html",
-        ROOT / "reader/site-history-2.html",
+        ROOT / "ai-collab/site-history-2.html",
         "flow",
     ),
     (
@@ -1096,13 +1096,13 @@ PAGES = [
         # カードは記事の HTML から組むので、記事（ai-kabeuchi ほか）より後に作る（scripts/article_cards_markup.py）
         ROOT / "knowledge/research/reader-shelves/READER-shelf-ai-collab.md",
         ROOT / "scripts/reader-shelf-ai-collab-template.html",
-        ROOT / "reader/shelf-ai-collab.html",
+        ROOT / "ai-collab/shelf-ai-collab.html",
         "flow",
     ),
     (
         ROOT / "knowledge/research/reader-shelves/READER-shelf-ai-collab-en.md",
         ROOT / "scripts/reader-shelf-ai-collab-en-template.html",
-        ROOT / "reader/shelf-ai-collab-en.html",
+        ROOT / "ai-collab/shelf-ai-collab-en.html",
         "flow",
     ),
     (
@@ -2557,10 +2557,12 @@ def shelves() -> list:
             head = re.search(r"^# (.+)$", text, re.M)
             if not head:
                 sys.exit(f"ERROR: 棚の正本に題（# ）が無い（{md.name}）")
-            shelf_html = (ROOT / "reader" / (md.stem.removeprefix("READER-") + ".html")).resolve()
+            # 棚の置き場は PAGES の出力から引く。AI協働のノート集は ai-collab/ にある（2026-12-18）
+            outs = {Path(s).resolve(): Path(o) for s, _, o, _ in PAGES}
+            shelf_html = outs.get(md.resolve(), ROOT / "reader" / (md.stem.removeprefix("READER-") + ".html")).resolve()
             items, seen = [], set()
             for m in re.finditer(r"^[ \t]*- \[([^\]]+)\]\(([^)#\s:]+\.html)\)", text, re.M):
-                path = (ROOT / "reader" / m.group(2)).resolve()
+                path = (shelf_html.parent / m.group(2)).resolve()
                 if path in seen or path == shelf_html or not path.exists():
                     continue
                 seen.add(path)

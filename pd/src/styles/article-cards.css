@@ -1,4 +1,4 @@
-/* article-cards.css — 記事を束ねるガイドページ（reader/shelf-ai-collab.html・-en.html）のカードの一覧と、絞り込みの操作（2026-12-13）。
+/* article-cards.css — 記事を束ねるガイドページ（ai-collab/shelf-ai-collab.html・-en.html）のカードの一覧と、絞り込みの操作（2026-12-13）。
    形は note のような記事のカード（pjdhiro 2026-12-13）。色と字は tokens.css の変数だけを使う（DESIGN-RULES §0a）。
    部品は pd/scripts/article_cards_markup.py が組み、動きは pd/src/article-cards.js。reader-flow.css の上に載せる。 */
 

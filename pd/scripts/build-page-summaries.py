@@ -167,12 +167,13 @@ def entry(path: Path) -> dict:
 
 def main() -> None:
     pages: dict[str, dict] = {}
-    for path in sorted((PD / "reader").glob("*.html")):
+    # AI協働のノートは ai-collab/ にある（2026-12-18）
+    for path in sorted((PD / "reader").glob("*.html")) + sorted((PD / "ai-collab").glob("*.html")):
         if path.name.endswith("-en.html"):
             continue
         if 'http-equiv="refresh"' in path.read_text(encoding="utf-8")[:4000]:
             continue  # 転送だけのページは概要を持たない
-        pages[f"reader/{path.name}"] = entry(path)
+        pages[f"{path.parent.name}/{path.name}"] = entry(path)
     for key, path in SIBLINGS.items():
         if path.exists():
             pages[key] = entry(path)

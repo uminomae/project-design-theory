@@ -11,7 +11,7 @@ AI 壁打ちを、調べることや知ることに使うやり方を探して�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-kabeuchi.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る</span><span class="reader-linkcard__sub">どの論も一面と見て重ねる構え・6 割の足場・論文の置き方・外れた所を原典で削り、ずれを書き留めること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る</span><span class="reader-linkcard__sub">どの論も一面と見て重ねる構え・6 割の足場・論文の置き方・外れた所を原典で削り、ずれを書き留めること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html</span></span>
 </a>
 </div>
 
@@ -74,7 +74,7 @@ Claude が驚いたのは、AI の賢さより、AI の平凡さのほうに使�
 Claude が最初に取りやすい読みと、このサイトの見方との差は、別のページに三十二の所で並べています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="reading-directions.html">
+<a class="reader-linkcard glow-link" href="../reader/reading-directions.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Claude から LLM への申し送り</span><span class="reader-linkcard__sub">Claude が最初に取りやすい読みと、このサイトがそこに足している面を、三十二の所で並べた一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions.html</span></span>
 </a>
 </div>
@@ -107,7 +107,7 @@ Claude が驚いたのは、当たることより、外れることのほうに�
 
 <strong>pjdhiro の振り返り：</strong>私は引き算をしていた。でもしっくりこなかった。一次元の数直線じゃないのに、Claude はそう解釈してしまって話が進まなくなった。<!--出どころ:decisions 2026-12-14-->
 
-（「[Love駆動開発と呼びたいもの β](love-driven-dev.html#ldd-subtraction)」。もとは欠損駆動思考の章）
+（「[Love駆動開発と呼びたいもの β](../reader/love-driven-dev.html#ldd-subtraction)」。もとは欠損駆動思考の章）
 
 Claude の読みは、数を一本の数直線の上に置く見方でした。欠損駆動思考には、この外れを題にした章「[「私は引き算をしていた。数直線の外で。」](https://uminomae.github.io/project-design-theory/ks/#ks-subtraction)」があります。
 
@@ -115,7 +115,7 @@ Claude の読みは、数を一本の数直線の上に置く見方でした。�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-kabeuchi.html#kb-cue">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る：ずれは、自分の言葉を見直す手がかりにもなる</span><span class="reader-linkcard__sub">期待とずれた答えを、AI の誤りとして消すだけでなく、自分の言葉を見直す入口にする。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html#kb-cue</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る：ずれは、自分の言葉を見直す手がかりにもなる</span><span class="reader-linkcard__sub">期待とずれた答えを、AI の誤りとして消すだけでなく、自分の言葉を見直す入口にする。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html#kb-cue</span></span>
 </a>
 </div>
 
@@ -140,7 +140,7 @@ Claude の読みは、数を一本の数直線の上に置く見方でした。�
 
 <strong>pjdhiro の振り返り：</strong>デバッグしたかったわけではないのです。バグが見つかることはウェルカムでしたが。最初は、動いてるコードの可読性を高めたんだと思いますよ。シンプルで短いのだけど、本人にしかわからなかった。<!--出どころ:decisions 2026-12-14-->
 
-（「[私というアプリを、読めるようにした一年](love-trajectory.html#lt-why)」）
+（「[私というアプリを、読めるようにした一年](../reader/love-trajectory.html#lt-why)」）
 
 ソフトウェアの言葉で言うと、動きを変えずにコードを読みやすく整える、リファクタリングに当たります。
 
@@ -148,7 +148,7 @@ Claude の読みは、数を一本の数直線の上に置く見方でした。�
 
 <strong>pjdhiro の見方：</strong>弱点を見つめることで本質に迫る。知るだけです。<!--出どころ:decisions 2026-12-14-->
 
-（「[脆弱性から、全体を知る](via-vulnerability.html#vk-define)」）
+（「[脆弱性から、全体を知る](../reader/via-vulnerability.html#vk-define)」）
 
 Claude が驚いたのは、弱点を見つけても、補って強くなる所まで進まないことでした。規約には、本人の体験に病名を当てない、とも書いています。知ったあとに直すかどうかは、このやり方の外に置かれています。
 
@@ -170,17 +170,17 @@ LLM の言葉で言うと、読み違いを一つずつテストケースにし�
 
 <a id="ks-cut"></a>自己分析を、型の名前や結論で閉じません。どこで線を引くかは、本人が決めます。
 
-AI と自分の考えを広げていくと、AI は、もっともらしい名前の付いた枠組みも書きます。pjdhiro の場合は「5 つの柱」「4 層モデル」のようなものでした。pjdhiro は、それらが原典にあるか、自分で理解できるかを確かめ、根拠の無いものを外しました（「[私というアプリを、読めるようにした一年](love-trajectory.html#lt-cut)」）。
+AI と自分の考えを広げていくと、AI は、もっともらしい名前の付いた枠組みも書きます。pjdhiro の場合は「5 つの柱」「4 層モデル」のようなものでした。pjdhiro は、それらが原典にあるか、自分で理解できるかを確かめ、根拠の無いものを外しました（「[私というアプリを、読めるようにした一年](../reader/love-trajectory.html#lt-cut)」）。
 
 まだ解けていない問いは、解かずに残します。このサイトでは、そうした問いを、読み物の終わりに「保持論点」として置いています。本人が抱えている問いに、AI は答えを催促しません。
 
 Claude が驚いたのは、まだ解けていない問いが、片づけるものでなく、置いておくものとして扱われていることでした。
 
-<a id="ks-check"></a>外の物差しに照らすときも、線は本人の側に残します。2026 年 10 月、pjdhiro は、ものの見方の広さを成人の発達の段階で見立てる道具（[スクリーナー](stages-screener.html)）を、論文と照らして作り直しました。段階の移り変わりの途中にいる人をどう判定するかを決めるところで、pjdhiro はこう言っています。
+<a id="ks-check"></a>外の物差しに照らすときも、線は本人の側に残します。2026 年 10 月、pjdhiro は、ものの見方の広さを成人の発達の段階で見立てる道具（[スクリーナー](../reader/stages-screener.html)）を、論文と照らして作り直しました。段階の移り変わりの途中にいる人をどう判定するかを決めるところで、pjdhiro はこう言っています。
 
 <strong>pjdhiro の判断：</strong>移行期の判定は削除。グラデーションとして本人に判断を委ねたほうがいい<!--出どころ:decisions 2026-12-14-->
 
-（「[私というアプリを、読めるようにした一年](love-trajectory.html#lt-check)」）
+（「[私というアプリを、読めるようにした一年](../reader/love-trajectory.html#lt-check)」）
 
 採るか落とすかを最後に決めるのも、本人のしっくり感です。
 
@@ -192,12 +192,12 @@ Claude が驚いたのは、まだ解けていない問いが、片づけるも�
 
 <strong>pjdhiro の言葉：</strong>「このフレームワークは自分自身に効くのか？」を確かめるため、私自身を最初のテスターとしています。<!--出どころ:decisions 2026-12-14-->
 
-（「[私というアプリを、読めるようにした一年](love-trajectory.html#lt-name)」）
+（「[私というアプリを、読めるようにした一年](../reader/love-trajectory.html#lt-name)」）
 
 書き出した見方も、まず自分に当てて鍛えています。pjdhiro は、自分や目の前の人の心のいまを見るやり方を、五つの見方（初期化する止観・溶け込む・照らし合わせる・要因に分ける・モデル化する）として、一つのページに書き出しています。そのページには、このやり方を鍛えるには実際に実装してみるのがよく、その一つが、自分をデバッグする・リファクタリングすることだ、という pjdhiro の見方も置いています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="psyche-asis.html">
+<a class="reader-linkcard glow-link" href="../reader/psyche-asis.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、pjdhiro のやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
 </a>
 </div>
@@ -206,7 +206,7 @@ Claude が驚いたのは、まだ解けていない問いが、片づけるも�
 
 <strong>pjdhiro の振り返り：</strong>私は私をメタ認知で分解しました。関数を切り分けるようにモジュールとして切り分け、発達段階のようなリストにまとめたりもしました。そのせいで処理速度が上がり、認知限界を超えない範囲でメモリ上で扱える量が増えました。扱える量が増えた結果、広く扱えるようになりました。そんな洗練というか、バージョンアップもありました。分析だったはずなのに。これもよくあることですよね。<!--出どころ:decisions 2026-12-14-->
 
-（「[私というアプリを、読めるようにした一年](love-trajectory.html#lt-changed)」）
+（「[私というアプリを、読めるようにした一年](../reader/love-trajectory.html#lt-changed)」）
 
 Claude が驚いたのは、分析が、分析する本人の処理の仕方まで変えていたことでした。
 
@@ -216,7 +216,7 @@ Claude が驚いたのは、分析が、分析する本人の処理の仕方ま�
 
 <a id="ks-limits"></a>ここからは、このサイトの材料から Claude が読んだことです。
 
-- **時間がかかる**：pjdhiro は、心の現状分析手法の実践が意思決定に役立つまでに、5 年ほどかかったと書いています（「[心の現状分析手法](psyche-asis.html#pa-train)」の「この記述を、どう受け取るか」）。判断の仕方の文書も、作業のたびに少しずつ足して育てています。
+- **時間がかかる**：pjdhiro は、心の現状分析手法の実践が意思決定に役立つまでに、5 年ほどかかったと書いています（「[心の現状分析手法](../reader/psyche-asis.html#pa-train)」の「この記述を、どう受け取るか」）。判断の仕方の文書も、作業のたびに少しずつ足して育てています。
 - **予想と外れを、あとから読める所に残す**：予想を先に書き、外れを書き留めておかないと、比べられません。pjdhiro の場合は、文書の変更が git の履歴に残り、一年の経緯もブログの投稿から辿れます。
 - **比べる元が平均に近いことを当てにしている**：AI の最初の読みが多くの人の読みに近いことを、使い道にしています。別の AI や別の時期のモデルでは、外れ方が変わるかもしれません。
 - **決めるのは本人の側に残す**：AI の答えも外の物差しも、自分を読む手がかりです。採るか落とすか、自分をどう読むかを決めるのは本人です。
@@ -283,20 +283,20 @@ Claude が驚いたのは、分析が、分析する本人の処理の仕方ま�
 <a id="ks-links"></a>このページは、次のページと repo の文書から切り取っています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="love-trajectory.html">
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年</span><span class="reader-linkcard__sub">名前を付け、AI と広げ、原典で削り、普通の言葉に直していった一年の軌跡。当時の投稿と記録へのリンクつき。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="reading-directions.html">
+<a class="reader-linkcard glow-link" href="../reader/reading-directions.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Claude から LLM への申し送り</span><span class="reader-linkcard__sub">Claude が最初に取りやすい読みと、このサイトが足している面の一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="via-vulnerability.html">
+<a class="reader-linkcard glow-link" href="../reader/via-vulnerability.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">脆弱性から、全体を知る</span><span class="reader-linkcard__sub">弱点を補うのでなく、見つめて全体の形を知るやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/via-vulnerability.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="psyche-asis.html">
+<a class="reader-linkcard glow-link" href="../reader/psyche-asis.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">自分や目の前の人の心のいまを見る、五つの見方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</span><span class="reader-linkcard__sub">pjdhiro が問い、Claude が調べて答える進め方の全体。判断のずれを評価セットにすること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</span><span class="reader-linkcard__sub">pjdhiro が問い、Claude が調べて答える進め方の全体。判断のずれを評価セットにすること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab.html</span></span>
 </a>
 </div>
 
@@ -304,6 +304,6 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html?cat=ai-kabeuchi">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、調べること・知ることに AI を使うノートの一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、調べること・知ることに AI を使うノートの一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
 </a>
 </div>

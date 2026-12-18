@@ -116,7 +116,7 @@ Applying it is on hold. Whether insight can be seen as a process in one of the f
 
 <a id="is-in-site"></a>This site uses the word insight in the following places.
 
-- [An AI sounding board for research](ai-kabeuchi-en.html#kb-insight): when theories and AI answers are layered as sides, places sometimes come out where one can point and ask whether the core of the shape might be here. It is the current way of working out, by trial and error, whether AI can be prompted toward insight.
+- [An AI sounding board for research](../ai-collab/ai-kabeuchi-en.html#kb-insight): when theories and AI answers are layered as sides, places sometimes come out where one can point and ask whether the core of the shape might be here. It is the current way of working out, by trial and error, whether AI can be prompted toward insight.
 - [三つの軸で照らすとは](three-axes.html) (What is illuminating with three axes; in Japanese): a way of choosing the sides to layer as three that are as far from one another as possible, and pointing to where the three pull on one another. It is one way of choosing sides when trying whether insight can be prompted.
 
 ## How it may be received at different stages of development

@@ -149,7 +149,7 @@ def main(out=OUT):
         # アダプタの束ねる約束と、つなぐもの（head の印）。公開のページはその名に、クラスを形にするページならクラスの名に寄せる
         for ad in [r["adapts"]] if r.get("adapts") else []:
             for mem in ad["members"]:
-                ms = re.fullmatch(re.escape(BASE) + r"reader/([a-z0-9-]+)\.html", mem)
+                ms = re.fullmatch(re.escape(BASE) + r"(?:reader|ai-collab)/([a-z0-9-]+)\.html", mem)
                 to = mem
                 if ms and ms.group(1) in by_slug and "class" in by_slug[ms.group(1)]:
                     to = by_slug[ms.group(1)]["class"]["name"]

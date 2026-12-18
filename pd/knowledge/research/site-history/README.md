@@ -1,6 +1,6 @@
 # このサイトの歩み
 
-正本は二つ。`READER-site-history.md`（11-07〜12-06 の一か月・ひな形 `pd/scripts/reader-site-history-template.html` → `pd/reader/site-history.html`）と `READER-site-history-2.md`（12-07 から・更新中・ひな形 `pd/scripts/reader-site-history-2-template.html` → `pd/reader/site-history-2.html`）。生成は `pd/scripts/build-reader-lp.py`。工事中（noindex・`creativeWorkStatus: Draft`）・日本語だけ。
+正本は二つ。`READER-site-history.md`（11-07〜12-06 の一か月・ひな形 `pd/scripts/reader-site-history-template.html` → `pd/ai-collab/site-history.html`）と `READER-site-history-2.md`（12-07 から・更新中・ひな形 `pd/scripts/reader-site-history-2-template.html` → `pd/ai-collab/site-history-2.html`）。生成は `pd/scripts/build-reader-lp.py`。工事中（noindex・`creativeWorkStatus: Draft`）・日本語だけ。
 
 ## 起点
 

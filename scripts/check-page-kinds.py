@@ -74,7 +74,8 @@ def is_tracked(rel):
 def files():
     os.chdir(ROOT)
     out = ["index.html", "404.html"]
-    for pat in ("reader/**/*.html", "translations/*.html", "redirects/reader/*.html", "src/**/*.html", "content/**/*.html"):
+    # AI協働のノートは ai-collab/ にある（2026-12-18）
+    for pat in ("reader/**/*.html", "ai-collab/*.html", "translations/*.html", "redirects/reader/*.html", "src/**/*.html", "content/**/*.html"):
         out += sorted(glob.glob(pat, recursive=True))
     hidden = ("reader/archive/", "src/backgrounds/", "src/shaders/diag.html")
     return [f for f in out if not f.startswith(hidden) and is_tracked(os.path.join("pd", f))]
@@ -241,6 +242,7 @@ def property_notices(paths):
         for page, es in rv.get("pages", {}).items():
             if any(e.get("kind") == "shikkuri" for e in es):
                 shikkuri.add(os.path.join("pd", "reader", page))
+                shikkuri.add(os.path.join("pd", "ai-collab", page))  # AI協働のノートの置き場（2026-12-18）
     except (OSError, ValueError):
         pass
     for rel in paths:

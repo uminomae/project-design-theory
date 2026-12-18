@@ -159,7 +159,7 @@ def templates(page):
 def pages():
     known = set(git("ls-files").split("\n"))
     # 生成の外の手書きの帯のページ（感情の球・ks の読み物）も数える（DESIGN-page-kinds.md §10.2・2026-12-18）
-    for pat in ("pd/reader/*.html", "pd/translations/*.html", "cs/reader/*.html", "pd/content/experiments/*.html", "ks/*.html"):
+    for pat in ("pd/reader/*.html", "pd/ai-collab/*.html", "pd/translations/*.html", "cs/reader/*.html", "pd/content/experiments/*.html", "ks/*.html"):
         for p in sorted(glob.glob(os.path.join(REPO, pat))):
             rel = os.path.relpath(p, REPO)
             if rel in known:

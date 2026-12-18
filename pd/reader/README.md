@@ -4,6 +4,8 @@
 
 訳のページ（名前が `-ja.html` で終わるもの）は、2026-11-30 に `pd/translations/`（URL は `/translations/`）へ移した。表には生成の元をまとめるために残す。古い `/reader/…-ja.html` は `pd/redirects/reader/` の転送のページが送る。
 
+AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-history`・`site-history-2`・`ai-42days-1`〜`3` とノート集 `shelf-ai-collab`）は、2026-12-18 に `pd/ai-collab/`（URL は `/ai-collab/`）へ移した。表の行は生成の元をまとめるために残す。古い URL は同じく `pd/redirects/reader/` の転送のページが送る。
+
 | ページ | 正本（編集はこちら） | style |
 |---|---|---|
 | `three-and-seven.html` | `knowledge/research/two-axis-closure/READER-division-algebra-consciousness-organization.md` | glow（透過記事＋glow-card） |

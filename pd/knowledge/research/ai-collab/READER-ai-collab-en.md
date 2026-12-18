@@ -47,7 +47,7 @@ At present, the writing and research are asked of Claude Opus 5.5. Until April 2
 
 <strong>pjdhiro's view (translated by Claude):</strong> I can't check whether Claude is right. It's too broad. Still, if what Claude writes is 60 percent right, I expect it to work as scaffolding for divergent thinking. At least, I think readers will notice something about their own viewpoint. What subject sees what object is something like a foundation running through this page, and I think there is a certain meaning even in just contributing to that. Because it would be hard to make every understanding in one leap. It took me many years too.
 
-Each paper or AI answer placed this way is one face. Layering several of them is the current way of working out, by trial and error, whether AI can be prompted toward [insight](insight-en.html).
+Each paper or AI answer placed this way is one face. Layering several of them is the current way of working out, by trial and error, whether AI can be prompted toward [insight](../reader/insight-en.html).
 
 ## Collecting the gaps in judgment as an evaluation set
 
@@ -111,7 +111,7 @@ Of the repeated errors, those a machine can detect are moved into automatic chec
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-kabeuchi-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole</span><span class="reader-linkcard__sub">Layering every theory as one side, the 60 percent scaffolding, how papers are placed, cutting back against the originals, and writing down the gaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole</span><span class="reader-linkcard__sub">Layering every theory as one side, the 60 percent scaffolding, how papers are placed, cutting back against the originals, and writing down the gaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html</span></span>
 </a>
 </div>
 
@@ -119,6 +119,6 @@ The other articles on how to collaborate with AI are listed on the guide page.
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">Articles on using AI to research and come to know things, including AI as a sounding board.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">Articles on using AI to research and come to know things, including AI as a sounding board.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html</span></span>
 </a>
 </div>

@@ -13,10 +13,10 @@
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</span><span class="reader-linkcard__sub">理解負債への手当てと、AI の弱点を使い道に変えた六つのやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-42days-2.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</span><span class="reader-linkcard__sub">理解負債への手当てと、AI の弱点を使い道に変えた六つのやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-3.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す — AI と 42 日の事例から</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-42days-3.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す — AI と 42 日の事例から</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
 </a>
 </div>
 
@@ -88,7 +88,7 @@ AI と 42 日、プロジェクトをデザインする方法そのものをデ�
 
 引用の三つの前提（創造・意識・Love）の跡は、サイトの次のページに残っています。
 
-<table><tr><th>前提</th><th>サイトの跡</th></tr><tr><td>創造（物質の側）</td><td>「<a href="https://uminomae.github.io/project-design-theory/cs/reader/research-history.html">創造の五段階の調査の経緯</a>」は、五段階の発想のもとに量子の場がある、と書く</td></tr><tr><td>意識（精神の側）</td><td>「<a href="https://uminomae.github.io/project-design-theory/as/">意識とは</a>」は、人は生存と信頼の信号で世界を切り取る、と書く。Love駆動開発の読み物は、心を解釈装置と呼ぶ</td></tr><tr><td>Love（駆動源）</td><td>「<a href="love-driven-dev.html">Love駆動開発</a>」は、Love と呼びたいものを重力と並べ、一般相対性理論の時空の曲がりと、重力の井戸の絵で描く</td></tr></table>
+<table><tr><th>前提</th><th>サイトの跡</th></tr><tr><td>創造（物質の側）</td><td>「<a href="https://uminomae.github.io/project-design-theory/cs/reader/research-history.html">創造の五段階の調査の経緯</a>」は、五段階の発想のもとに量子の場がある、と書く</td></tr><tr><td>意識（精神の側）</td><td>「<a href="https://uminomae.github.io/project-design-theory/as/">意識とは</a>」は、人は生存と信頼の信号で世界を切り取る、と書く。Love駆動開発の読み物は、心を解釈装置と呼ぶ</td></tr><tr><td>Love（駆動源）</td><td>「<a href="../reader/love-driven-dev.html">Love駆動開発</a>」は、Love と呼びたいものを重力と並べ、一般相対性理論の時空の曲がりと、重力の井戸の絵で描く</td></tr></table>
 
 創造とは の 30 の分野の調べは、まず AI が広く行いました。記録の日付は 2026 年 2〜4 月に集まります。原典を読まずに書いた報告だったので、11 月から一つずつ原典で照合し直しました。
 
@@ -120,7 +120,7 @@ Love駆動開発の読み物で何を書いたかを、pjdhiro は、こう振�
 
 <strong>pjdhiro の言葉：</strong>まずは私のやり方の記述で、ワールドの仕様のようなものを記述した。LDD で。物質や心など。<br>それに紐づく、さまざまなワード・概念を、ライブラリのように定義しなければならなかった。<!--出どころ:decisions 2026-12-18-->
 
-<a href="love-driven-dev.html">読み物</a>の見出しを、何の記述かで分けると、次のようになります。
+<a href="../reader/love-driven-dev.html">読み物</a>の見出しを、何の記述かで分けると、次のようになります。
 
 <table><tr><th>何の記述か</th><th>読み物の見出し（抜き出し）</th></tr><tr><td>物質の側</td><td>創造は、どんな形をしているのか／Love を重力に重ねると、何が見えてくるのか／物理と、構造はどこまで似ているか</td></tr><tr><td>心の側</td><td>人は、生存と信頼の信号で世界を切り取る／信号は、体の内側から湧く／無意識とは、何か／心は、自分を守るしくみを持っている／発達の段階で、何が脅威に見えるかが変わる</td></tr><tr><td>駆動源</td><td>Love と呼びたいものとは／それが、プロジェクトの駆動源である</td></tr><tr><td>やり方</td><td>開発とは、何を指すか／デザインは、どこに関わるか／入力を整えると、何が変わるか／どう鍛えるのか、どう修行するのか</td></tr></table>
 
@@ -138,7 +138,7 @@ Love駆動開発の読み物で何を書いたかを、pjdhiro は、こう振�
 
 <details><summary>表：誤解を解く説明のページが生まれた日</summary>
 
-<table><tr><th>日</th><th>ページ・節</th></tr><tr><td>11-07</td><td><a href="developmental-stages.html">自我の発達段階とは</a>（前の repo から）</td></tr><tr><td>11-09</td><td>Love駆動開発の節「発達の段階で、何が脅威に見えるかが変わる」</td></tr><tr><td>11-22</td><td><a href="stages-defense.html">自我の発達段階と心理的防衛機制</a>・<a href="metacognition.html">メタ認知とは</a></td></tr><tr><td>12-02</td><td><a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a></td></tr><tr><td>12-08</td><td><a href="knowledge-trust.html">知への信頼とは</a>・<a href="cognitive-surrender.html">認知の降伏とは</a></td></tr><tr><td>12-11</td><td><a href="trust.html">信頼とは</a></td></tr><tr><td>12-13</td><td><a href="business-words.html">事業の言葉は、どこで誤解されるか</a></td></tr><tr><td>12-17</td><td>Love駆動開発の節「段階によって、このやり方はどう読まれるか」</td></tr><tr><td>12-18</td><td><a href="intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a></td></tr></table>
+<table><tr><th>日</th><th>ページ・節</th></tr><tr><td>11-07</td><td><a href="../reader/developmental-stages.html">自我の発達段階とは</a>（前の repo から）</td></tr><tr><td>11-09</td><td>Love駆動開発の節「発達の段階で、何が脅威に見えるかが変わる」</td></tr><tr><td>11-22</td><td><a href="../reader/stages-defense.html">自我の発達段階と心理的防衛機制</a>・<a href="../reader/metacognition.html">メタ認知とは</a></td></tr><tr><td>12-02</td><td><a href="../reader/mind-state-words.html">心の状態で言葉はどう誤解されるのか</a></td></tr><tr><td>12-08</td><td><a href="../reader/knowledge-trust.html">知への信頼とは</a>・<a href="../reader/cognitive-surrender.html">認知の降伏とは</a></td></tr><tr><td>12-11</td><td><a href="../reader/trust.html">信頼とは</a></td></tr><tr><td>12-13</td><td><a href="../reader/business-words.html">事業の言葉は、どこで誤解されるか</a></td></tr><tr><td>12-17</td><td>Love駆動開発の節「段階によって、このやり方はどう読まれるか」</td></tr><tr><td>12-18</td><td><a href="../reader/intrinsic-motivation-misreadings.html">内発的動機の誤解を、欠けの駆動で解く</a></td></tr></table>
 
 </details>
 
@@ -166,7 +166,7 @@ Love駆動開発を書くことから、中心の読み物と、そこで使う�
 
 12 月 2〜4 日には、外の目で照らし直しました。ChatGPT（GPT-6.2 Astra）に古いページから順にレビューを頼み、指摘を原典で確かめてから直しています。2 章の Fable のレビューと同じく、「フィードバック・改善」に当たります。
 
-12 月 6〜8 日には、HOME の「経営学と金融」に並ぶ、進め方のページが入りました。6 日には、進め方をデザインする 4 枚が入りました。7 日にはプロジェクトとは・計画とは が、8 日には負債とは・知への信頼とは・認知の降伏とは が続きます。「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」のページは、「進め方を選ぶことと、進めながら直すことを、どちらもデザインに含めます」と書いています。
+12 月 6〜8 日には、HOME の「経営学と金融」に並ぶ、進め方のページが入りました。6 日には、進め方をデザインする 4 枚が入りました。7 日にはプロジェクトとは・計画とは が、8 日には負債とは・知への信頼とは・認知の降伏とは が続きます。「<a href="../reader/method-design.html">プロジェクトの進め方をデザインする</a>」のページは、「進め方を選ぶことと、進めながら直すことを、どちらもデザインに含めます」と書いています。
 
 12 月 7 日に、概念ページの様式を決めました。12 月 18 日までに、題に「概念ページ」を含む commit（git に直しを一回分ずつ記録したもの）が 100 件ありました。
 
@@ -182,9 +182,9 @@ Love駆動開発を書くことから、中心の読み物と、そこで使う�
 
 12 月 9 日に、冒頭で見た「プロジェクトデザインのフロー」の図を描きました。
 
-翌日の 12 月 10 日には、「<a href="situation-analysis.html">プロジェクトの現状を、どう分析するか</a>」のページを、図の語で書き直しました。今の姿（As-Is）を見ることを「現状を分析する」に、目指す姿（To-Be）を描くことを「構想する」に、差を埋めることを「設計する」に当てています。
+翌日の 12 月 10 日には、「<a href="../reader/situation-analysis.html">プロジェクトの現状を、どう分析するか</a>」のページを、図の語で書き直しました。今の姿（As-Is）を見ることを「現状を分析する」に、目指す姿（To-Be）を描くことを「構想する」に、差を埋めることを「設計する」に当てています。
 
-12 月 10〜13 日の 4 日には、「<a href="psyche-asis.html">心の現状分析手法（私の場合）</a>」のページを 238 回直しました。フローの図で言えば、このページは、「自分」の心の側について「現状を分析する」所に当たります。このページは、2 章で引いた「頭脳による記号処理だけではないことも説明しなければならなかった」の続きでもあります。pjdhiro は、こう話しています。
+12 月 10〜13 日の 4 日には、「<a href="../reader/psyche-asis.html">心の現状分析手法（私の場合）</a>」のページを 238 回直しました。フローの図で言えば、このページは、「自分」の心の側について「現状を分析する」所に当たります。このページは、2 章で引いた「頭脳による記号処理だけではないことも説明しなければならなかった」の続きでもあります。pjdhiro は、こう話しています。
 
 <strong>pjdhiro の言葉：</strong>そのために、私のやり方を、心の現状分析という形で、Love駆動コミュニケーションのようなものを記述した。LDD の情報処理の認知・心理面。<!--出どころ:decisions 2026-12-18-->
 
@@ -212,19 +212,19 @@ UML の語は、git の記録では 12 月 14 日に初めて出ます。けれ�
 
 12 月 15〜18 日の commit には、多くのページの印や様式を一度にそろえるものが増えました。フローに当てると、書く「実行」から、様式と検査の仕組みを作る「メタ」（設計の仕方を設計する所）へ、重心が移ったと読めます。
 
-12 月 17 日には、「<a href="management-drivers.html">経営学の考え方は、どこまで効くか</a>」のページに、道具のための章と一覧の表を足しました。18 日には、それを外して元の形に戻しました。このページは、一つの考え方をどの場面でも効く正解として扱うと、効かない場面で取り違えが起きる、と書いています。道具の章を外したのは、この見方に沿った直しとも読めます。
+12 月 17 日には、「<a href="../reader/management-drivers.html">経営学の考え方は、どこまで効くか</a>」のページに、道具のための章と一覧の表を足しました。18 日には、それを外して元の形に戻しました。このページは、一つの考え方をどの場面でも効く正解として扱うと、効かない場面で取り違えが起きる、と書いています。道具の章を外したのは、この見方に沿った直しとも読めます。
 
 心の現状分析が書けたあと、pjdhiro は、それを UML で書けるかを試しました。
 
 <strong>pjdhiro の言葉：</strong>それができたので、環境適応も含む総論としての LDD、そのうちのコミュニケーション部分である感情処理も含む信号処理としての情報処理系を、UML で記述できないかと試した。<!--出どころ:decisions 2026-12-18-->
 
-その試みの記録は「このサイトを、クラスの集まりで書けるか」という題で、12 月 17 日の三つの試みが残っています。最初の試みの題材は、「<a href="emotional-processing.html">感情処理とは</a>」と「心の現状分析手法」です。感情処理を、情報処理の一種とする線（汎化）を引いています。
+その試みの記録は「このサイトを、クラスの集まりで書けるか」という題で、12 月 17 日の三つの試みが残っています。最初の試みの題材は、「<a href="../reader/emotional-processing.html">感情処理とは</a>」と「心の現状分析手法」です。感情処理を、情報処理の一種とする線（汎化）を引いています。
 
 書けたのは、クラスの名・汎化・性質の名・操作の名と、返すものの形まででした。書けなかった三つも、記録に残っています。
 
 <ul><li>心の現状分析手法の五つの見方は、順に呼ぶ手順でなく、重ねて使う</li><li>止観（心を静め、ありのままに観ること）のように、同じものが性質にも手順にも出る</li><li>返すのは一つの値でなく、問い・仮説・一歩の三つで、一つに丸めない</li></ul>
 
-翌日の 12 月 18 日には、「<a href="witness-and-code.html">自己は計算機科学で記述するとどうなるのか</a>」の調べが始まりました。
+翌日の 12 月 18 日には、「<a href="../reader/witness-and-code.html">自己は計算機科学で記述するとどうなるのか</a>」の調べが始まりました。
 
 ここで、42 日の全体を見返します。サイトの読み物と原典の訳は、11 月 7 日の 13 本から、12 月 17 日の 198 本になりました。
 
@@ -320,10 +320,10 @@ UML の語は、git の記録では 12 月 14 日に初めて出ます。けれ�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</span><span class="reader-linkcard__sub">理解負債への手当てと、AI の弱点を使い道に変えた六つのやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-42days-2.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</span><span class="reader-linkcard__sub">理解負債への手当てと、AI の弱点を使い道に変えた六つのやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-3.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す — AI と 42 日の事例から</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-42days-3.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す — AI と 42 日の事例から</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
 </a>
 </div>
 
@@ -331,7 +331,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、AI を使って調べたり考えたりするやり方のノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、AI を使って調べたり考えたりするやり方のノートの一覧。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
 </a>
 </div>
 
@@ -341,29 +341,29 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 このページが引いた、サイトのページと記録です。数は、repo の git の記録と、規約・台帳から数えました。
 
-- [プロジェクトデザイン論の入口 — 概論](susumekata.html)
-- [プロジェクトデザインのフロー — 自分から、作業を通って環境へ出る流れ](design-flow.html)
-- [Love駆動開発と呼びたいもの β](love-driven-dev.html)
-- [ナレッジタイプとは](knowledge-type.html)
-- [UML で見る：論の概念と、ファイルと使われ方](site-uml.html)
-- [C4 で見る：何が何に入り、どこで動くか](site-c4.html)
+- [プロジェクトデザイン論の入口 — 概論](../reader/susumekata.html)
+- [プロジェクトデザインのフロー — 自分から、作業を通って環境へ出る流れ](../reader/design-flow.html)
+- [Love駆動開発と呼びたいもの β](../reader/love-driven-dev.html)
+- [ナレッジタイプとは](../reader/knowledge-type.html)
+- [UML で見る：論の概念と、ファイルと使われ方](../reader/site-uml.html)
+- [C4 で見る：何が何に入り、どこで動くか](../reader/site-c4.html)
 - [このサイトの歩み：一つにまとめてからの一か月](site-history.html)
 - [このサイトの歩み：12 月 7 日から](site-history-2.html)
-- [自我の発達段階とは](developmental-stages.html)
-- [自我の発達段階と心理的防衛機制](stages-defense.html)
-- [メタ認知とは](metacognition.html)
-- [心の状態で言葉はどう誤解されるのか](mind-state-words.html)
-- [知への信頼とは](knowledge-trust.html)
-- [認知の降伏とは](cognitive-surrender.html)
-- [信頼とは](trust.html)
-- [事業の言葉は、どこで誤解されるか](business-words.html)
-- [内発的動機の誤解を、欠けの駆動で解く](intrinsic-motivation-misreadings.html)
-- [プロジェクトの進め方をデザインする — どの管理手法を採るか](method-design.html)
-- [プロジェクトの現状を、どう分析するか — 現状分析の手法の案内](situation-analysis.html)
-- [心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例](psyche-asis.html)
-- [経営学の考え方は、どこまで効くか](management-drivers.html)
-- [感情処理とは](emotional-processing.html)
-- [自己は計算機科学で記述するとどうなるのか](witness-and-code.html)
-- [デザインとは](design.html)
-- [エフェクチュエーションを実際にやるときの、細かな知識](psyche-effectuation.html)
+- [自我の発達段階とは](../reader/developmental-stages.html)
+- [自我の発達段階と心理的防衛機制](../reader/stages-defense.html)
+- [メタ認知とは](../reader/metacognition.html)
+- [心の状態で言葉はどう誤解されるのか](../reader/mind-state-words.html)
+- [知への信頼とは](../reader/knowledge-trust.html)
+- [認知の降伏とは](../reader/cognitive-surrender.html)
+- [信頼とは](../reader/trust.html)
+- [事業の言葉は、どこで誤解されるか](../reader/business-words.html)
+- [内発的動機の誤解を、欠けの駆動で解く](../reader/intrinsic-motivation-misreadings.html)
+- [プロジェクトの進め方をデザインする — どの管理手法を採るか](../reader/method-design.html)
+- [プロジェクトの現状を、どう分析するか — 現状分析の手法の案内](../reader/situation-analysis.html)
+- [心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例](../reader/psyche-asis.html)
+- [経営学の考え方は、どこまで効くか](../reader/management-drivers.html)
+- [感情処理とは](../reader/emotional-processing.html)
+- [自己は計算機科学で記述するとどうなるのか](../reader/witness-and-code.html)
+- [デザインとは](../reader/design.html)
+- [エフェクチュエーションを実際にやるときの、細かな知識](../reader/psyche-effectuation.html)
 - [プロジェクトデザイン論の repo（git の記録・規約・台帳）](https://github.com/uminomae/project-design-theory)

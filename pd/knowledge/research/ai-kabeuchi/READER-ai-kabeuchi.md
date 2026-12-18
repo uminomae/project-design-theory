@@ -11,7 +11,7 @@ AI 壁打ちを、自己分析に使うやり方を探していた方には、�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-kabeuchi-self.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする</span><span class="reader-linkcard__sub">AI を人の平均的な読みとして使い、自分の判断の仕方を AI に先に予想させ、外れた所を自分の輪郭として書き留める一例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする</span><span class="reader-linkcard__sub">AI を人の平均的な読みとして使い、自分の判断の仕方を AI に先に予想させ、外れた所を自分の輪郭として書き留める一例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html</span></span>
 </a>
 </div>
 
@@ -95,7 +95,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 
 <!--OPEN-->
 
-<a id="kb-insight"></a>一面を重ねて全体の形を見る、というのは、何をしていることなのか。重ねると、形の芯はここではないか、と指せる所が出てくることがあります。言葉にし得ない所を指し示す洞察を、AI に促せないかと試行錯誤している、今のやり方です。洞察の語がこれまでどう言われてきたかと、このサイトの仮の定義は、「[洞察とは](insight.html)」にまとめています。
+<a id="kb-insight"></a>一面を重ねて全体の形を見る、というのは、何をしていることなのか。重ねると、形の芯はここではないか、と指せる所が出てくることがあります。言葉にし得ない所を指し示す洞察を、AI に促せないかと試行錯誤している、今のやり方です。洞察の語がこれまでどう言われてきたかと、このサイトの仮の定義は、「[洞察とは](../reader/insight.html)」にまとめています。
 
 重ねる面は、なるべく互いに遠いものを選びます。近い分野や同じ時代の論ばかりを重ねても、同じ向きの面が厚くなるだけで、形は浮かびにくいからです。
 
@@ -106,7 +106,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 遠い面を選んで、そのあいだの一点を指すやり方は、別のページにまとめています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="three-axes.html">
+<a class="reader-linkcard glow-link" href="../reader/three-axes.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">三つの軸で照らすとは</span><span class="reader-linkcard__sub">互いに遠い三つの見方から照らし、引き合う所として指すやり方。統計の因子分析をたとえにしています。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/three-axes.html</span></span>
 </a>
 </div>
@@ -129,7 +129,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 このサイトでも、もっともらしい名前の付いた枠組みを外した例があります。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="love-trajectory.html#lt-cut">
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory.html#lt-cut">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする：AI が膨らませたものを、原典に当たって削った</span><span class="reader-linkcard__sub">「5 つの柱」「4 層モデル」のような枠組みを、原典に当たって外した経緯。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html#lt-cut</span></span>
 </a>
 </div>
@@ -191,11 +191,11 @@ AI を使った学びの研究に、次の結果があります。Bastani ほか
 
 それでも、その組の生徒たちは、点が下がったとも、学びが減ったとも感じていませんでした。
 
-家庭教師の AI の組では、この下がりはほぼ消えています（ほかの研究と並べた表は「[昔から積もった理解負債は、AI で清算されるのか](comprehension-debt.html#cd-ai-evidence)」）。
+家庭教師の AI の組では、この下がりはほぼ消えています（ほかの研究と並べた表は「[昔から積もった理解負債は、AI で清算されるのか](../reader/comprehension-debt.html#cd-ai-evidence)」）。
 
 この段は Claude の読みです。自信ありげで具体的な答えは、問題が解ける前に、答えを早くつかみたい気持ちを満たしてしまうことがあるのではないか。すっきりしたことを、解けたことと取り違えると、外れた所を確かめる手前で止まってしまうかもしれません。
 
-AI の答えを確かめないまま受け取ってしまう傾向は、概念ページ「[認知の降伏とは](cognitive-surrender.html)」（工事中）でも見ています。
+AI の答えを確かめないまま受け取ってしまう傾向は、概念ページ「[認知の降伏とは](../reader/cognitive-surrender.html)」（工事中）でも見ています。
 
 ### AI が間違うことを、どう受け止めるか
 
@@ -208,7 +208,7 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 人は、使う知識の全部を自分で確かめているわけではなく、伝えてくれる人を信じて受け取っています。このことは、概念ページ（工事中）で、研究での言われ方と並べて見ています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="knowledge-trust.html">
+<a class="reader-linkcard glow-link" href="../reader/knowledge-trust.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">知への信頼とは</span><span class="reader-linkcard__sub">分かったことが、誰を信じて成り立っているかを見直すときに。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/knowledge-trust.html</span></span>
 </a>
 </div>
@@ -234,7 +234,7 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 このサイトの作り方と並べた読みは、別のページにまとめています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="vibe-to-code.html">
+<a class="reader-linkcard glow-link" href="../reader/vibe-to-code.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">Vibe to Code と並べて見る、pjdhiro のやり方</span><span class="reader-linkcard__sub">ずれを手がかりにする・曖昧と具体を行き来する・決めは人の側に残す、など六つの重なり。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/vibe-to-code.html</span></span>
 </a>
 </div>
@@ -251,7 +251,7 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 - **写して済ませない**：Bastani ほか 2025<sup class="reader-ref"><a href="#kb-ref-6">[6]</a></sup> では、半分ほどしか正しく解けない AI でも、答えを写して済ませた組は、AI を外した試験の点が下がりました。外れを含む答えが足場になるのは、自分で考え直す材料として使うときです。
 - **指した一点も一面**：重ねて指し示した一点も、象の一面です。反する論が見つかれば、揺れます。
 - **原典へ辿れるようにしておく**：外れた所を読む人が見分けられるのは、出典から原典へ辿れるときです。
-- **言葉の中身がそろっている**：Sato 2026<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup> では、課題の基本の概念が AI とそろっていなかった一人には、鏡の働きが起きませんでした。話が噛み合わないときは、先に言葉の中身をすり合わせる必要がありそうです（「[話が噛み合わないとき、先に言葉の中身をすり合わせる](vibe-to-code.html#vc-align)」）。
+- **言葉の中身がそろっている**：Sato 2026<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup> では、課題の基本の概念が AI とそろっていなかった一人には、鏡の働きが起きませんでした。話が噛み合わないときは、先に言葉の中身をすり合わせる必要がありそうです（「[話が噛み合わないとき、先に言葉の中身をすり合わせる](../reader/vibe-to-code.html#vc-align)」）。
 
 ## 段階によって、このやり方はどう読まれるか
 
@@ -304,12 +304,12 @@ AI の答えを確かめないまま受け取ってしまう傾向は、概念�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">調査の経緯：創造の五段階は、どこから来て、どう調べられてきたか</span><span class="reader-linkcard__sub">30 の分野の論を AI と集め、一面として並べ、原典で照合し直してきた歩み。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs/reader/research-history.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</span><span class="reader-linkcard__sub">6 割の足場・論文の置き方・判断のずれを評価セットにすること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</span><span class="reader-linkcard__sub">6 割の足場・論文の置き方・判断のずれを評価セットにすること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="love-trajectory.html">
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年</span><span class="reader-linkcard__sub">AI が膨らませたものを原典で削り、普通の言葉に直していった一年の軌跡。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
 </a>
-<a class="reader-linkcard glow-link" href="about.html">
+<a class="reader-linkcard glow-link" href="../reader/about.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトについて</span><span class="reader-linkcard__sub">サイトの原稿を、AI の知識ベースとして読み込ませて使う方法。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html</span></span>
 </a>
 </div>
@@ -318,7 +318,7 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="shelf-ai-collab.html?cat=ai-kabeuchi">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、調べること・知ることに AI を使うノートの一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、調べること・知ることに AI を使うノートの一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html?cat=ai-kabeuchi</span></span>
 </a>
 </div>
 
@@ -336,6 +336,6 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 - <a id="kb-ref-4"></a>[4] 鈴木公基・桜井茂男 (2003). 認知的完結欲求尺度の作成と信頼性・妥当性の検討. 心理学研究, 74(3), 270–275（[DOI](https://doi.org/10.4992/jjpsy.74.270)・[J-STAGE の全文](https://www.jstage.jst.go.jp/article/jjpsy1926/74/3/74_3_270/_pdf)。p.270 の定義「問題に対して確固たる答を求め，曖昧さを嫌う欲求」。この定義は Kruglanski と Webster（1996）を引いたもの）
 - <a id="kb-ref-5"></a>[5] Roets, A., & Van Hiel, A. (2011). Item selection and validation of a brief, 15-item version of the Need for Closure Scale. Personality and Individual Differences, 50(1), 90–94（[DOI](https://doi.org/10.1016/j.paid.2010.09.004)。ゲント大学の機関リポジトリに置かれた著者稿の [Wayback Machine の写し](https://web.archive.org/web/20170922094220/https://biblio.ugent.be/publication/1255265/file/6753166.pdf)で本文を確認。著者稿の p.4 の「the urgency tendency refers to the inclination to ‘seize’ on closure quickly whereas the permanence tendency refers to the desire to maintain or ‘freeze’ on closure. Both tendencies serve to avoid the aversive lack of closure」「NFC may be temporarily increased by situational manipulations (e.g., noise or time pressure)」）
 - <a id="kb-ref-6"></a>[6] Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122（[DOI](https://doi.org/10.1073/pnas.2422633122)・[PMC の全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/)で本文を確認。序論の「students often use GPT Base as a “crutch” by asking for and copying solutions」、要旨の「students actually perform worse than those who never had access (17% reduction in grades for GPT Base)」、結果の「Student Perception」の段の「they did not perceive that they performed worse or learned less」、「Experimental Design」の段の「The study took place at a large high school in Turkey」「We conducted four 90-min sessions for about fifty 9th, 10th, and 11th-grade classes, comprising nearly 1,000 students」「We assigned each classroom to one of three treatment arms—control, GPT Base, and GPT Tutor」、「Potential Mechanism: Asking for Solutions」の段の「GPT Base gives a correct answer only 51% of the time on average」）
-- <a id="kb-ref-7"></a>[7] Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（[DOI](https://doi.org/10.51094/jxiv.5731)。頁と照合は「[Vibe to Code と並べて見る、pjdhiro のやり方](vibe-to-code.html#vc-paper)」）
+- <a id="kb-ref-7"></a>[7] Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（[DOI](https://doi.org/10.51094/jxiv.5731)。頁と照合は「[Vibe to Code と並べて見る、pjdhiro のやり方](../reader/vibe-to-code.html#vc-paper)」）
 
 </details>

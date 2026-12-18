@@ -22,7 +22,7 @@ import sys
 from pathlib import Path
 
 PD = Path(__file__).resolve().parents[1]
-READER = PD / "reader"
+READER = PD / "ai-collab"  # ノート集とノートの置き場（2026-12-18 に reader/ から移した）
 DATA = PD / "knowledge/research/reader-shelves/ai-collab-articles.json"
 SITE = "https://uminomae.github.io/project-design-theory/"
 

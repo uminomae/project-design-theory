@@ -59,7 +59,7 @@ run "pd：心の現状分析手法を自他と認知の円に重ねた図が正�
 # サイト内検索の索引（pd/src/content/search-index.json と本文の索引 pd/src/content/search-body/*.json）が今の読み物と合うか。
 # 無くなったページの本文の索引が残っていても止める。作るのは build-reader-lp.py の終わり（2026-12-10）
 run "pd：サイト内検索の索引（題・見出し・本文）が今のページと合う" python3 -I pd/scripts/build-search-index.py --check
-# 記事を束ねるガイドページ（reader/shelf-ai-collab.html・-en）のカードが、記事の HTML と正本 JSON（ai-collab-articles.json）から組んだものと合うか。
+# 記事を束ねるガイドページ（ai-collab/shelf-ai-collab.html・-en）のカードが、記事の HTML と正本 JSON（ai-collab-articles.json）から組んだものと合うか。
 # 記事を直してガイドページを作り直し忘れると止める（2026-12-13）
 # ページの部品表（pd/pages.json）と印の値の schema（pd/schema/page-marks.json）が、今のページと設計図書の表から作ったものと合うか。
 # 読み物は build-reader-lp.py の終わりで作り直す。手書きのページ（cs・as・ks・HOME）を直したら手で回す（2026-12-18）
@@ -129,7 +129,7 @@ run "pd：読み物の出典に原典へのリンク" node scripts/check-source-
 # 頼む文が「未照合は状態と理由を添えて」と書いていて、読み物に三冊を載せた（2026-12-05・society-stages）。
 unverified_in_reader() {
   local hits
-  hits=$(git grep -n -I -E '未照合|上げた人の分からない写し' -- 'pd/knowledge/research/*/READER-*.md' 'pd/reader/*.html')
+  hits=$(git grep -n -I -E '未照合|上げた人の分からない写し' -- 'pd/knowledge/research/*/READER-*.md' 'pd/reader/*.html' 'pd/ai-collab/*.html')
   [ -z "$hits" ] || { echo "$hits" | cut -c1-200; echo "   本文を確かめていない出典は読み物に載せない。その論を外すか、正規の写しで読んでから載せる（sources.md §3-3）"; return 1; }
 }
 run "pd：読み物に本文を確かめていない出典が無い" unverified_in_reader
@@ -139,7 +139,7 @@ run "pd：読み物に本文を確かめていない出典が無い" unverified_
 # （2026-12-14・AI 壁打ちを調査に使う。docs/rules/records/corrections-repeats.md）。見立てとして書くなら「〜ことはあります」などにする。
 natural_assertion() {
   local hits
-  hits=$(git grep -n -I -E 'のは、?(自然|当然)(なこと|のこと)?です' -- 'pd/knowledge/research/*/READER-*.md' 'pd/reader/*.html' 'cs/reader/*.html' 'pd/index.html')
+  hits=$(git grep -n -I -E 'のは、?(自然|当然)(なこと|のこと)?です' -- 'pd/knowledge/research/*/READER-*.md' 'pd/reader/*.html' 'pd/ai-collab/*.html' 'cs/reader/*.html' 'pd/index.html')
   [ -z "$hits" ] || { echo "$hits" | cut -c1-200; echo "   人の気持ちや傾向を「自然」「当然」と言い切らない。見立ての形で書く（corrections.md の型 E）"; return 1; }
 }
 run "pd：読み物の地の文で、人の気持ちを「〜のは、自然なことです」と言い切っていない" natural_assertion

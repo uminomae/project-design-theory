@@ -9,32 +9,42 @@
     </image:image>
   </url>
   <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/ai-collab-en.html</loc>
+    <loc>https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/ai-collab.html</loc>
+    <loc>https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html</loc>
+    <loc>https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self-en.html</loc>
+    <loc>https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html</loc>
+    <loc>https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html</loc>
+    <loc>https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
@@ -144,16 +154,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/susumekata.html</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
@@ -194,6 +194,31 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/ai-collab/site-history.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/abilities.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
@@ -205,21 +230,6 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/agile.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/ai-42days-2.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/ai-42days-3.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.5</priority>
   </url>
@@ -806,16 +816,6 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/site-evaluation.html</loc>
     <lastmod>2026-12-15</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/site-history-2.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/site-history.html</loc>
-    <lastmod>2026-12-17</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

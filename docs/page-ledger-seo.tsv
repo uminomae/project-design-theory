@@ -46,33 +46,33 @@ pd/reader/psyche-asis.html	2026-12-12	1.158	8a519564ac5e305d007a492ebc8a23c76ec7
 pd/index.html	2026-12-13	-	3378dd9f9197d6f1f5c22e7871fef72d383366b2	commit から拾った：fix(pd): HOME を「プロジェクトデザイン」と、とは・やり方・例・スキルの語の入口にする
 pd/index.html	2026-12-13	-	5f4cc2e71f9ff2bebfa3e10d07d1618f22dd035f	commit から拾った：docs(pd): サイトの URL と GitHub の原稿を AI の知識ベースに読み込んで使えることを、HOME・about・llms・README・入口の要約に一つの言い方で書き、心の現状分析手法に「AI がこのページを使うとき」の節を日英で足す
 pd/reader/about.html	2026-12-13	1.017	5f4cc2e71f9ff2bebfa3e10d07d1618f22dd035f	commit から拾った：docs(pd): サイトの URL と GitHub の原稿を AI の知識ベースに読み込んで使えることを、HOME・about・llms・README・入口の要約に一つの言い方で書き、心の現状分析手法に「AI がこのページを使うとき」の節を日英で足す
-pd/reader/ai-kabeuchi-en.html	2026-12-13	-	11dd68ab1661211e0145693c6c0917296ab21566	commit から拾った：fix(pd): AI 壁打ちの記事に twitter:description を足す（日英）
-pd/reader/ai-kabeuchi-en.html	2026-12-13	-	a7239467d52e12bf392d0710a04aa46eceb8bf4c	commit から拾った：feat(pd): AI 協働のやり方の単発の記事「AI 壁打ちのやり方の一例」を日英で足し、検索に出す
-pd/reader/ai-kabeuchi.html	2026-12-13	1.003	11dd68ab1661211e0145693c6c0917296ab21566	commit から拾った：fix(pd): AI 壁打ちの記事に twitter:description を足す（日英）
-pd/reader/ai-kabeuchi.html	2026-12-13	1.001	a7239467d52e12bf392d0710a04aa46eceb8bf4c	commit から拾った：feat(pd): AI 協働のやり方の単発の記事「AI 壁打ちのやり方の一例」を日英で足し、検索に出す
+pd/ai-collab/ai-kabeuchi-en.html	2026-12-13	-	11dd68ab1661211e0145693c6c0917296ab21566	commit から拾った：fix(pd): AI 壁打ちの記事に twitter:description を足す（日英）
+pd/ai-collab/ai-kabeuchi-en.html	2026-12-13	-	a7239467d52e12bf392d0710a04aa46eceb8bf4c	commit から拾った：feat(pd): AI 協働のやり方の単発の記事「AI 壁打ちのやり方の一例」を日英で足し、検索に出す
+pd/ai-collab/ai-kabeuchi.html	2026-12-13	1.003	11dd68ab1661211e0145693c6c0917296ab21566	commit から拾った：fix(pd): AI 壁打ちの記事に twitter:description を足す（日英）
+pd/ai-collab/ai-kabeuchi.html	2026-12-13	1.001	a7239467d52e12bf392d0710a04aa46eceb8bf4c	commit から拾った：feat(pd): AI 協働のやり方の単発の記事「AI 壁打ちのやり方の一例」を日英で足し、検索に出す
 pd/reader/love-driven-dev-en.html	2026-12-13	-	3e3b7ba7aad2cb2705ff1cebdd3a7c3a7a82eeef	commit から拾った：fix(pd): AI 協働を書いた読み物三つを随時更新中にして検索に出し、Love駆動開発の説明文に協働の一文を足す
 pd/reader/love-driven-dev.html	2026-12-13	1.353	3e3b7ba7aad2cb2705ff1cebdd3a7c3a7a82eeef	commit から拾った：fix(pd): AI 協働を書いた読み物三つを随時更新中にして検索に出し、Love駆動開発の説明文に協働の一文を足す
 pd/reader/love-trajectory.html	2026-12-13	1.015	3e3b7ba7aad2cb2705ff1cebdd3a7c3a7a82eeef	commit から拾った：fix(pd): AI 協働を書いた読み物三つを随時更新中にして検索に出し、Love駆動開発の説明文に協働の一文を足す
 pd/reader/reading-directions.html	2026-12-13	1.045	3e3b7ba7aad2cb2705ff1cebdd3a7c3a7a82eeef	commit から拾った：fix(pd): AI 協働を書いた読み物三つを随時更新中にして検索に出し、Love駆動開発の説明文に協働の一文を足す
-pd/reader/shelf-ai-collab-en.html	2026-12-13	-	23e0df9970c6de3aec2e8e28294a5f0c8bac1fda	commit から拾った：feat(pd): 「AI 協働のやり方」のガイドページを、記事のカード・カテゴリの絞り込み・並べ替え・語の検索で仕上げる（日英）
-pd/reader/shelf-ai-collab.html	2026-12-13	1.001	23e0df9970c6de3aec2e8e28294a5f0c8bac1fda	commit から拾った：feat(pd): 「AI 協働のやり方」のガイドページを、記事のカード・カテゴリの絞り込み・並べ替え・語の検索で仕上げる（日英）
+pd/ai-collab/shelf-ai-collab-en.html	2026-12-13	-	23e0df9970c6de3aec2e8e28294a5f0c8bac1fda	commit から拾った：feat(pd): 「AI 協働のやり方」のガイドページを、記事のカード・カテゴリの絞り込み・並べ替え・語の検索で仕上げる（日英）
+pd/ai-collab/shelf-ai-collab.html	2026-12-13	1.001	23e0df9970c6de3aec2e8e28294a5f0c8bac1fda	commit から拾った：feat(pd): 「AI 協働のやり方」のガイドページを、記事のカード・カテゴリの絞り込み・並べ替え・語の検索で仕上げる（日英）
 pd/reader/shelf-ai-kabeuchi.html	2026-12-13	-	23e0df9970c6de3aec2e8e28294a5f0c8bac1fda	commit から拾った：feat(pd): 「AI 協働のやり方」のガイドページを、記事のカード・カテゴリの絞り込み・並べ替え・語の検索で仕上げる（日英）
 pd/reader/vibe-to-code.html	2026-12-13	1.015	3e3b7ba7aad2cb2705ff1cebdd3a7c3a7a82eeef	commit から拾った：fix(pd): AI 協働を書いた読み物三つを随時更新中にして検索に出し、Love駆動開発の説明文に協働の一文を足す
 pd/reader/susumekata.html	2026-12-13	1.134	dbfa267b6149bcd6afa905ddb46317d45345868d	commit から拾った：fix(pd): 検索の一覧と機械向けの名で「プロジェクトデザイン」を前に出し、概論を検索に出す（サイト全体の直しの中で、概論は随時更新中にして noindex を外した）
-pd/reader/ai-kabeuchi-en.html	2026-12-14	-	49737bd7ef845cdf15b4f9f799a13e83e44ff14f	commit から拾った：fix(pd): 調べもののノートの題の頭を使い道にし、「AI 壁打ちを調査に使う — 群盲象を評す：…」にする
-pd/reader/ai-kabeuchi-en.html	2026-12-14	-	4b37f816778cc0cdfd1987b3b61be5d7e653e3df	commit から拾った：fix(pd): AI 壁打ちの調べもののノートを群盲象を評すで組み直し、二本の題を AI 壁打ち＋概念の形にする
-pd/reader/ai-kabeuchi-self-en.html	2026-12-14	-	2bbe118774637edded4671192f7a3ec58436ffe5	commit から拾った：feat(pd): ノート「AI 壁打ちで自己分析する一例」を日英で足し、検索に出す
-pd/reader/ai-kabeuchi-self-en.html	2026-12-14	-	4b37f816778cc0cdfd1987b3b61be5d7e653e3df	commit から拾った：fix(pd): AI 壁打ちの調べもののノートを群盲象を評すで組み直し、二本の題を AI 壁打ち＋概念の形にする
-pd/reader/ai-kabeuchi-self.html	2026-12-14	1.001	2bbe118774637edded4671192f7a3ec58436ffe5	commit から拾った：feat(pd): ノート「AI 壁打ちで自己分析する一例」を日英で足し、検索に出す
-pd/reader/ai-kabeuchi-self.html	2026-12-14	1.007	4b37f816778cc0cdfd1987b3b61be5d7e653e3df	commit から拾った：fix(pd): AI 壁打ちの調べもののノートを群盲象を評すで組み直し、二本の題を AI 壁打ち＋概念の形にする
-pd/reader/ai-kabeuchi.html	2026-12-14	1.018	49737bd7ef845cdf15b4f9f799a13e83e44ff14f	commit から拾った：fix(pd): 調べもののノートの題の頭を使い道にし、「AI 壁打ちを調査に使う — 群盲象を評す：…」にする
-pd/reader/ai-kabeuchi.html	2026-12-14	1.016	4b37f816778cc0cdfd1987b3b61be5d7e653e3df	commit から拾った：fix(pd): AI 壁打ちの調べもののノートを群盲象を評すで組み直し、二本の題を AI 壁打ち＋概念の形にする
+pd/ai-collab/ai-kabeuchi-en.html	2026-12-14	-	49737bd7ef845cdf15b4f9f799a13e83e44ff14f	commit から拾った：fix(pd): 調べもののノートの題の頭を使い道にし、「AI 壁打ちを調査に使う — 群盲象を評す：…」にする
+pd/ai-collab/ai-kabeuchi-en.html	2026-12-14	-	4b37f816778cc0cdfd1987b3b61be5d7e653e3df	commit から拾った：fix(pd): AI 壁打ちの調べもののノートを群盲象を評すで組み直し、二本の題を AI 壁打ち＋概念の形にする
+pd/ai-collab/ai-kabeuchi-self-en.html	2026-12-14	-	2bbe118774637edded4671192f7a3ec58436ffe5	commit から拾った：feat(pd): ノート「AI 壁打ちで自己分析する一例」を日英で足し、検索に出す
+pd/ai-collab/ai-kabeuchi-self-en.html	2026-12-14	-	4b37f816778cc0cdfd1987b3b61be5d7e653e3df	commit から拾った：fix(pd): AI 壁打ちの調べもののノートを群盲象を評すで組み直し、二本の題を AI 壁打ち＋概念の形にする
+pd/ai-collab/ai-kabeuchi-self.html	2026-12-14	1.001	2bbe118774637edded4671192f7a3ec58436ffe5	commit から拾った：feat(pd): ノート「AI 壁打ちで自己分析する一例」を日英で足し、検索に出す
+pd/ai-collab/ai-kabeuchi-self.html	2026-12-14	1.007	4b37f816778cc0cdfd1987b3b61be5d7e653e3df	commit から拾った：fix(pd): AI 壁打ちの調べもののノートを群盲象を評すで組み直し、二本の題を AI 壁打ち＋概念の形にする
+pd/ai-collab/ai-kabeuchi.html	2026-12-14	1.018	49737bd7ef845cdf15b4f9f799a13e83e44ff14f	commit から拾った：fix(pd): 調べもののノートの題の頭を使い道にし、「AI 壁打ちを調査に使う — 群盲象を評す：…」にする
+pd/ai-collab/ai-kabeuchi.html	2026-12-14	1.016	4b37f816778cc0cdfd1987b3b61be5d7e653e3df	commit から拾った：fix(pd): AI 壁打ちの調べもののノートを群盲象を評すで組み直し、二本の題を AI 壁打ち＋概念の形にする
 pd/reader/creative-thinking-en.html	2026-12-14	-	95746b5bc3ec99c3da748355682a8ac645723c61	commit から拾った：feat(reader): 創造的思考とはと 2032 年に求められるスキルの案内の英語版を、随時更新中にして検索に出す
 pd/reader/creative-thinking.html	2026-12-14	1.037	f2dad77585b02a1e8054762df12cd967a5ba5ca2	commit から拾った：feat(reader): 2032 年に求められるスキルの案内と創造的思考とはに英語版を置き、日英を hreflang・HOME の英語の棚・Love駆動開発の英語版から結ぶ
 pd/reader/love-driven-dev-en.html	2026-12-14	-	b8ba6a6ab7f1a0f1da38e0a642a1e7cfe217ba53	commit から拾った：feat(pd): Love駆動開発に、本文にある WEF の中核スキルとソフトスキルの語を、検索と機械の読む所にも出す
 pd/reader/love-driven-dev.html	2026-12-14	1.372	b8ba6a6ab7f1a0f1da38e0a642a1e7cfe217ba53	commit から拾った：feat(pd): Love駆動開発に、本文にある WEF の中核スキルとソフトスキルの語を、検索と機械の読む所にも出す
-pd/reader/shelf-ai-collab-en.html	2026-12-14	-	24f613106fb8151d6fae8d30e8f40fda5a7b6cb9	commit から拾った：feat(pd): ガイドの題を「AI協働のやり方 ノート集」にし、HOME の棚・リンクのカード・llms をそろえる（日英）
-pd/reader/shelf-ai-collab.html	2026-12-14	1.007	24f613106fb8151d6fae8d30e8f40fda5a7b6cb9	commit から拾った：feat(pd): ガイドの題を「AI協働のやり方 ノート集」にし、HOME の棚・リンクのカード・llms をそろえる（日英）
+pd/ai-collab/shelf-ai-collab-en.html	2026-12-14	-	24f613106fb8151d6fae8d30e8f40fda5a7b6cb9	commit から拾った：feat(pd): ガイドの題を「AI協働のやり方 ノート集」にし、HOME の棚・リンクのカード・llms をそろえる（日英）
+pd/ai-collab/shelf-ai-collab.html	2026-12-14	1.007	24f613106fb8151d6fae8d30e8f40fda5a7b6cb9	commit から拾った：feat(pd): ガイドの題を「AI協働のやり方 ノート集」にし、HOME の棚・リンクのカード・llms をそろえる（日英）
 pd/reader/wef-2027-skills-en.html	2026-12-14	-	95746b5bc3ec99c3da748355682a8ac645723c61	commit から拾った：feat(reader): 創造的思考とはと 2032 年に求められるスキルの案内の英語版を、随時更新中にして検索に出す
 pd/reader/wef-2027-skills.html	2026-12-14	1.003	f2dad77585b02a1e8054762df12cd967a5ba5ca2	commit から拾った：feat(reader): 2032 年に求められるスキルの案内と創造的思考とはに英語版を置き、日英を hreflang・HOME の英語の棚・Love駆動開発の英語版から結ぶ
 pd/reader/love-driven-dev.html	2026-12-14	1.378	b33828a301a666ce3ef7271d2b25a6489377c842	付箋 i20261214055848txu の語・章の h2・twitter:description。seo-pages.md の物差しを満たした（隠した要約は変えない決め）
@@ -102,7 +102,7 @@ pd/reader/love-driven-dev-refs.html	2026-12-16	1.008	ade33b84351393a23646d362b40
 pd/reader/love-driven-dev-refs-en.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	パンくず（サイト › Love駆動開発 › このページ）・isPartOf をメインの Article に・説明文の終わりにどの部分を分けたページかを足し・頭をメインへのリンクカードにした。題はそのまま
 pd/reader/business-words.html	2026-12-16	1.010	ade33b84351393a23646d362b40c5b715daadd00	独立のページとして、パンくず（サイト › このページ）を足した。題と説明文はそのまま
 pd/reader/business-words-en.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	独立のページとして、パンくず（サイト › このページ）を足した。題と説明文はそのまま
-pd/reader/ai-collab.html	2026-12-16	1.016	ade33b84351393a23646d362b40c5b715daadd00	物差しで照らし、題・説明文・og・twitter・JSON-LD に食い違いが無かったので記録だけ
-pd/reader/ai-collab-en.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	物差しで照らし、題・説明文・og・twitter・JSON-LD に食い違いが無かったので記録だけ
+pd/ai-collab/ai-collab.html	2026-12-16	1.016	ade33b84351393a23646d362b40c5b715daadd00	物差しで照らし、題・説明文・og・twitter・JSON-LD に食い違いが無かったので記録だけ
+pd/ai-collab/ai-collab-en.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	物差しで照らし、題・説明文・og・twitter・JSON-LD に食い違いが無かったので記録だけ
 ks/index.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	題・og:title・twitter:title に副題「記号の上では 0 と出るところで、人は何を感じているのか」を足し、転送の雛形と表の題もそろえた
 as/index.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	題・og:title・twitter:title に副題「人は、何で世界を切り取っているのか」を足し、転送の雛形と表の題もそろえた

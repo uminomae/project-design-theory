@@ -88,11 +88,11 @@ page	love-driven-dev-refs	-	reader/love-driven-dev-refs.html	Love駆動開発の
 page	love-driven-dev-refs-en	-	reader/love-driven-dev-refs-en.html	英語版
 page	love-history	01020 01010 01040 01030	reader/love-history.html	仏教と西洋哲学の愛
 page	love-trajectory	-	reader/love-trajectory.html	pjdhiro の一年の記録。区分に入らない
-page	site-history	-	reader/site-history.html	このサイトの 11-07 からの作業の記録。区分に入らない
-page	site-history-2	-	reader/site-history-2.html	このサイトの 12-07 からの作業の記録（更新中）。区分に入らない
-page	ai-42days-1	-	reader/ai-42days-1.html	AI 協働のやり方のノート（カテゴリ 事例・42 日の事例 1／3）。区分に入らない
-page	ai-42days-2	-	reader/ai-42days-2.html	AI 協働のやり方のノート（カテゴリ 事例・42 日の事例 2／3）。区分に入らない
-page	ai-42days-3	-	reader/ai-42days-3.html	AI 協働のやり方のノート（カテゴリ 事例・42 日の事例 3／3）。区分に入らない
+page	site-history	-	ai-collab/site-history.html	このサイトの 11-07 からの作業の記録。区分に入らない
+page	site-history-2	-	ai-collab/site-history-2.html	このサイトの 12-07 からの作業の記録（更新中）。区分に入らない
+page	ai-42days-1	-	ai-collab/ai-42days-1.html	AI 協働のやり方のノート（カテゴリ 事例・42 日の事例 1／3）。区分に入らない
+page	ai-42days-2	-	ai-collab/ai-42days-2.html	AI 協働のやり方のノート（カテゴリ 事例・42 日の事例 2／3）。区分に入らない
+page	ai-42days-3	-	ai-collab/ai-42days-3.html	AI 協働のやり方のノート（カテゴリ 事例・42 日の事例 3／3）。区分に入らない
 page	man	12010	reader/man.html	目次（説明書を集めるガイド）。exp(z) の説明書を自分の中身として持つ
 page	management-drivers	07060	reader/management-drivers.html	経営学
 page	mandeville-grumbling-hive-ja	07010 02020 01040	translations/mandeville-grumbling-hive-ja.html	対訳・経済学史
@@ -196,14 +196,14 @@ page	time	-	reader/time.html	時間を定義する概念（工事中・骨組み
 page	information-processing	-	reader/information-processing.html	情報処理を定義する概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）
 page	information-processing-patterns	-	reader/information-processing-patterns.html	情報処理の型を記号の面から解説する読み物（工事中・骨組みだけのため、区分は中身が入ってから当てる）
 page	trust	-	reader/trust.html	信頼を分野ごとの言われ方で並べる概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）
-page	ai-collab	-	reader/ai-collab.html	AI 協働のやり方の正本（このサイトの書き方。pjdhiro の実践の一事例）。Love駆動開発の巻末から分けた。章は区分の「内容の例」の語を主題にしない（2026-12-14）
-page	ai-collab-en	-	reader/ai-collab-en.html	英語版
-page	ai-kabeuchi	-	reader/ai-kabeuchi.html	AI 協働のやり方の単発の記事（pjdhiro の実践の一事例）。章は区分の「内容の例」の語を主題にしない（2026-12-13）
-page	ai-kabeuchi-en	-	reader/ai-kabeuchi-en.html	英語版
-page	ai-kabeuchi-self	-	reader/ai-kabeuchi-self.html	AI 協働のやり方のノート（pjdhiro の実践の一事例）。章は区分の「内容の例」の語を主題にしない（2026-12-14）
-page	ai-kabeuchi-self-en	-	reader/ai-kabeuchi-self-en.html	英語版
-page	shelf-ai-collab	-	reader/shelf-ai-collab.html	「AI 協働のやり方」の記事を束ねるガイド（記事のカードの一覧・カテゴリで絞る）
-page	shelf-ai-collab-en	-	reader/shelf-ai-collab-en.html	英語版
+page	ai-collab	-	ai-collab/ai-collab.html	AI 協働のやり方の正本（このサイトの書き方。pjdhiro の実践の一事例）。Love駆動開発の巻末から分けた。章は区分の「内容の例」の語を主題にしない（2026-12-14）
+page	ai-collab-en	-	ai-collab/ai-collab-en.html	英語版
+page	ai-kabeuchi	-	ai-collab/ai-kabeuchi.html	AI 協働のやり方の単発の記事（pjdhiro の実践の一事例）。章は区分の「内容の例」の語を主題にしない（2026-12-13）
+page	ai-kabeuchi-en	-	ai-collab/ai-kabeuchi-en.html	英語版
+page	ai-kabeuchi-self	-	ai-collab/ai-kabeuchi-self.html	AI 協働のやり方のノート（pjdhiro の実践の一事例）。章は区分の「内容の例」の語を主題にしない（2026-12-14）
+page	ai-kabeuchi-self-en	-	ai-collab/ai-kabeuchi-self-en.html	英語版
+page	shelf-ai-collab	-	ai-collab/shelf-ai-collab.html	「AI 協働のやり方」の記事を束ねるガイド（記事のカードの一覧・カテゴリで絞る）
+page	shelf-ai-collab-en	-	ai-collab/shelf-ai-collab-en.html	英語版
 page	site-architecture	-	reader/site-architecture.html	公開ページの種類と関係の図と表（中身は呼ぶ先のページの側）
 page	site-knowledge-type	-	reader/site-knowledge-type.html	ナレッジタイプ：ページをコードの部品にたとえる（「このサイトのページの種類」の子）
 page	site-dita	-	reader/site-dita.html	DITA で見る：一枚の中身の型（「このサイトのページの種類」の子）

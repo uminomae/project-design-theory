@@ -1,4 +1,4 @@
-/* article-cards.js — ノートを束ねるガイドページ（reader/shelf-ai-collab.html・-en.html）の、カードの絞り込み・並べ替え・語の検索。
+/* article-cards.js — ノートを束ねるガイドページ（ai-collab/shelf-ai-collab.html・-en.html）の、カードの絞り込み・並べ替え・語の検索。
    カードと操作の部品は pd/scripts/article_cards_markup.py が静的な HTML に組む。JS が無くても、カードは静的なリンクとして読める。
    状態は URL のクエリに載せ、その状態のままリンクを貼れるようにする（pjdhiro 2026-12-13）：
      cat  … カテゴリの id（例 ai-kabeuchi）。無ければすべて
