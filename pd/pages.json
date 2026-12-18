@@ -379,7 +379,7 @@
    "title": "Lord Kelvin | On Vortex Atoms",
    "lang": "en",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": null,
    "version": null,
@@ -2919,7 +2919,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "draft",
-   "version": "1.016",
+   "version": "1.017",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -4022,10 +4022,10 @@
    "title": "忍術の伝書に書かれた、心の持ち方 | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "draft",
-   "version": "1.022",
+   "version": "1.023",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -4253,7 +4253,7 @@
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "status": "draft",
-   "version": "1.024",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -5147,7 +5147,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.077",
+   "version": "1.078",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -5476,7 +5476,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.020",
+   "version": "1.021",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -6265,10 +6265,10 @@
    "title": "バックル『イギリス文明史』（1857）の、統計が示す規則性の所を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6284,10 +6284,10 @@
    "title": "ケーラス「パース氏の必然論への猛攻」を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6304,10 +6304,10 @@
    "title": "クラウジウス「熱と呼ぶ運動の種類について」（1857）を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6324,10 +6324,10 @@
    "title": "クラウジウス「熱の動力について」（1850）を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6343,10 +6343,10 @@
    "title": "ダーウィン「歴史的概略」（『種の起源』第 3 版の巻頭）を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6361,10 +6361,10 @@
    "title": "ダーウィンとウォレスのリンネ協会の論文（1858）を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6380,10 +6380,10 @@
    "title": "ドレイパー『ヨーロッパの知的発展の歴史』（1863）の第 10 章「東方の信仰の時代」を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6398,10 +6398,10 @@
    "title": "ハミルトン「無条件者の哲学について」（1829）を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.025",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6418,10 +6418,10 @@
    "title": "ヘルムホルツ『力の保存について』（1847）を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6436,10 +6436,10 @@
    "title": "ヘラパス『数理物理学』（1847）の、気体の運動論の所を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.026",
+   "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6457,10 +6457,10 @@
    "title": "ハーシェル「ケトレーの確率論」（1850）を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6476,10 +6476,10 @@
    "title": "ジェイムズ（父）『実体と影』の「創造的な愛」の所を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6494,10 +6494,10 @@
    "title": "ケリカー「ダーウィンの創造説について」（1864）を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.025",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6512,10 +6512,10 @@
    "title": "クレーニッヒ「気体の理論の大要」（1856）を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6533,10 +6533,10 @@
    "title": "マンデヴィル『蜂の寓話』（1714）の詩「ぶつぶつ言う蜂の巣」を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.026",
+   "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6551,10 +6551,10 @@
    "title": "マンセル『宗教的思考の限界』（1858）の序文を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.025",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6570,10 +6570,10 @@
    "title": "マクスウェル「気体の動力学的理論の例解」（1860）を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6590,10 +6590,10 @@
    "title": "ミル『ハミルトン哲学の検討』（1865）の第 VII 章を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6609,10 +6609,10 @@
    "title": "ネーゲリ『由来論の機械論的・生理学的理論』（1884）の、序論と内的な原因の所を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6628,10 +6628,10 @@
    "title": "ニューカム『政治経済学原理』の利己心と慈善の所を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6646,10 +6646,10 @@
    "title": "パース「進化的な愛」を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.056",
+   "version": "1.057",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6691,10 +6691,10 @@
    "title": "パース「人間のガラスのような本質」を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6711,10 +6711,10 @@
    "title": "パース「心の法則」を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.026",
+   "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6730,10 +6730,10 @@
    "title": "ケトレー『確率論についての書簡』（1846）の、平均と誤差の所を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.025",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6750,10 +6750,10 @@
    "title": "ランキン「熱の力学的作用について」（1850）を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6769,10 +6769,10 @@
    "title": "トムソン「熱」（『ブリタニカ百科事典』第 9 版・1880）を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.026",
+   "version": "1.027",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6787,10 +6787,10 @@
    "title": "ヴァイスマン「自然選択の理論における有性生殖の意味」（1886）を、日本語で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.028",
+   "version": "1.029",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html"
@@ -6805,10 +6805,10 @@
    "title": "ウィリアム・ジェームズの「I と Me」を、原典で読む | Project Design",
    "lang": "ja",
    "knowledgeType": "ext-lib",
-   "knowledgePlace": "src",
+   "knowledgePlace": "vendor",
    "authorship": "external",
    "status": "beta",
-   "version": "1.025",
+   "version": "1.026",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
