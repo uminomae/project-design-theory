@@ -16,7 +16,7 @@
    "distinct": 67,
    "general": 18,
    "op-assoc": 40,
-   "realize": 171,
+   "realize": 169,
    "tests": 7,
    "use": 26
   }
@@ -5512,10 +5512,8 @@
      "pdTerm",
      "pdInquiry",
      "pdPractice",
-     "pdSelfCheck",
      "pdTranslation",
      "pdRecord",
-     "pdInteractiveModel",
      "pdSurvey",
      "pdExplainer",
      "pdCatalog",
@@ -9834,14 +9832,6 @@
   },
   {
    "kind": "realize",
-   "from": "pdSelfCheck",
-   "to": "DITA の型を、このサイトに当てる",
-   "label": "",
-   "page": "site-dita",
-   "resolved": false
-  },
-  {
-   "kind": "realize",
    "from": "pdTranslation",
    "to": "DITA の型を、このサイトに当てる",
    "label": "",
@@ -9851,14 +9841,6 @@
   {
    "kind": "realize",
    "from": "pdRecord",
-   "to": "DITA の型を、このサイトに当てる",
-   "label": "",
-   "page": "site-dita",
-   "resolved": false
-  },
-  {
-   "kind": "realize",
-   "from": "pdInteractiveModel",
    "to": "DITA の型を、このサイトに当てる",
    "label": "",
    "page": "site-dita",
