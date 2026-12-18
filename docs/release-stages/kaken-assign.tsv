@@ -215,3 +215,8 @@ page	dita	-	reader/dita.html	DITA を定義する概念（工事中。「この�
 page	knowledge-type	-	reader/knowledge-type.html	ナレッジタイプを定義する概念（工事中。「このサイトのページの種類」の四つの見方の一つ。区分は中身が入ってから当てる）
 page	glossary	-	reader/glossary.html	概念ページの語と一旦の定義の並び（中身は呼ぶ先のページの側）
 page	convergent-pointing	-	reader/convergent-pointing.html	転送のページ（三つの軸で照らすとはへ）
+page	what-is-project-design	07060 80010	reader/what-is-project-design.html	プロジェクトデザインとは（定義・語の使われ方・このサイトの見方）
+page	project-word-misreadings	07060	reader/project-word-misreadings.html	プロジェクトの語の取り違え（テストコード）
+page	loss-first	10040	reader/loss-first.html	何が失われないかを先に伝える（やり方）
+page	knowledge-boundaries	07060	reader/knowledge-boundaries.html	知識の境目（カーライル）
+page	boundary-objects	07060 80010	reader/boundary-objects.html	境界物（スターとグリーズマー）
