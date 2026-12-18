@@ -19,7 +19,7 @@ cpk = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(cpk)
 
 ORDER = ["map", "proc", "std-lib", "own-lib", "ext-lib", "adapter", "test", "log", "other", "outside"]
-PLACE_ORDER = ["readme", "docs", "src", "bin", "outside"]
+PLACE_ORDER = ["readme", "docs", "src", "vendor", "bin", "outside"]
 
 
 def value(path):

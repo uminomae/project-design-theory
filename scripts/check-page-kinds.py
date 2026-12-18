@@ -37,7 +37,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pd")
 # ナレッジタイプの値（DESIGN-page-kinds.md §4。outside は種類の外：転送・404・しまったもの・開発用の見本）
 ROLES = {"map", "proc", "std-lib", "own-lib", "ext-lib", "adapter", "test", "log", "other", "outside"}
 # 置き場の値（DESIGN-page-kinds.md §4.0 の層 1。2026-12-17 に readme と app を層 2 から外し、層 1 の説明と道具にした）
-PLACES = {"readme", "docs", "src", "bin", "outside"}
+PLACES = {"readme", "docs", "src", "vendor", "bin", "outside"}
 # ナレッジタイプの印を見る束（pd のほかに。pages.yml はディレクトリごと出す）。blog も公開されるので見る（2026-12-18・判断 j8）
 ROLE_OTHER_ROOTS = ("cs", "as", "ks", "blog")
 # 束の中で、pages.yml が公開から外すもの（REPO からの相対の道の頭）
@@ -108,6 +108,9 @@ def role_err(f, s):
         return f"{f}：pd-knowledge-authorship が一つでないか、値が決まりの外（{a}）"
     if (a[0] == "outside") != (r[0] == "outside"):
         return f"{f}：文責の outside と、ナレッジタイプの outside が組になっていない"
+    # 原典（vendor）は、外の著者の文そのもの（訳・写し）の置き場。外部ライブラリで文責が external のページと一致する（§4.0・§6。2026-12-18）
+    if (place(s) == "vendor") != (r[0] == "ext-lib" and a[0] == "external"):
+        return f"{f}：原典の置き場（vendor）と、外部ライブラリ × 文責 external が組になっていない（置き場 {place(s)}・種類 {r[0]}・文責 {a[0]}）"
     return None
 
 
