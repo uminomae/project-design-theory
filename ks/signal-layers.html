@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-site-bar-site="kesson" data-site-bar-theme="dark" data-site-bar-lang="query" data-page-toc=".reading-body">
 <head>
   <!-- 英語の URL（?lang=en）では、本体を待たずに <html lang> を en にし、英語の本文を見せる（ks/index.html と同じ形） -->
   <script>
@@ -58,7 +58,8 @@
     .cs-top {
       max-width: 46rem;
       margin: 0 auto;
-      padding: 1rem clamp(1rem, 4vw, 2.25rem) 0;
+      /* 上は右上の頭の部品（fixed）の下から */
+      padding: calc(1.5rem + 3.5rem + 14px) clamp(1rem, 4vw, 2.25rem) 0;
       display: flex;
       justify-content: space-between;
       gap: 1rem;
@@ -73,8 +74,6 @@
       margin-top: 1rem;
       margin-bottom: 3rem;
     }
-    .reading-toc { margin: 0; padding-left: 1.2rem; font-size: .92rem; }
-    .reading-toc li { margin: .15rem 0; }
     .reading-details h4 {
       font-family: 'Noto Serif JP', Georgia, serif;
       font-weight: 400;
@@ -138,15 +137,16 @@
     }
     .draft-banner b { color: var(--reading-text); }
   </style>
+  <!-- 右上の頭の部品（探す・Claude に質問する・☰・JA/EN）と右の目次。pd/src/site-bar.js・page-toc.js・DESIGN-RULES §17a・2026-12-18。
+       JA/EN は ?lang= を付け替えて読み直す（data-site-bar-lang="query"） -->
+  <link rel="stylesheet" href="../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
+  <link rel="stylesheet" href="../src/styles/site-bar.css" data-site-bar-style="site-bar">
+  <script type="module" src="../src/site-bar.js"></script>
 </head>
 <body>
   <nav class="cs-top" aria-label="ページの移動">
     <a href="./" data-reading-lang="ja">← 欠損駆動思考</a>
     <a href="./?lang=en" data-reading-lang="en">← Kesson-Driven Thinking</a>
-    <span>
-      <a href="?lang=en" data-reading-lang="ja" lang="en">English</a>
-      <a href="?" data-reading-lang="en" lang="ja">日本語</a>
-    </span>
   </nav>
 
   <main id="reading-section">
@@ -162,15 +162,6 @@
           <h1 class="reading-title">違和感は、どこで立ち、どこで気づかれるのか</h1>
           <p class="reading-lead">何も無いはずのところに、なぜか「何か変だ」と感じることがあります。そのとき、何が起き、どこで気づかれているのでしょうか。</p>
           <p class="reading-lead">このページは、欠損駆動思考の探究の一つです。違和感のような感じを扱う研究を、信号が立つところと、それが自覚されるところに分けて五つの系に並べ、そこに pjdhiro の八つの見方を当てました。当たるところ、当たらないところ、研究の並べの外にこぼれるものを、見方ごとに書いています。当てたのは、このページを書いた Claude です。pjdhiro は研究の原典を読んでいません。どこが近いかは、pjdhiro がこのページを読んで決めます。</p>
-          <ol class="reading-toc">
-            <li><a href="#sl-origin">この問いが出てきたところ</a></li>
-            <li><a href="#sl-frame">二つの層と、二つの時間の尺度</a></li>
-            <li><a href="#sl-types">研究を、五つの系に並べる</a></li>
-            <li><a href="#sl-each">八つの見方を、五つの系に当てる</a></li>
-            <li><a href="#sl-seen">当てて見えたこと</a></li>
-            <li><a href="#sl-open">まだ分からないこと</a></li>
-            <li><a href="#sl-method">この整理の作り方と出典</a></li>
-          </ol>
         </header>
 
         <section class="reading-chapter" id="sl-origin">

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-site-bar-site="creation" data-site-bar-lang="query" data-site-bar-theme="dark">
 <head>
   <!-- Early startup diagnostics -->
   <script>
@@ -160,65 +160,29 @@
   </script>
 
   <!-- App bootstrap -->
+  <!-- 右上の頭の部品（探す・Claude に質問する・☰・JA/EN。pd/src/site-bar.js・DESIGN-RULES §17a・2026-12-18）。
+       形は最初の描画から当てるので CSS をここに置き（site-bar.js は data-site-bar-style のある link を足し直さない）、
+       JS は本体（main.js）の重い読み込みを待たずに回るよう、本体より前に置く -->
+  <link rel="stylesheet" href="../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
+  <link rel="stylesheet" href="../src/styles/site-bar.css" data-site-bar-style="site-bar">
+  <script type="module" src="../src/site-bar.js"></script>
   <script type="module" src="./src/main.js"></script>
 </head>
 <body class="creation-page">
   <div id="canvas-container" aria-hidden="true"></div>
   <!-- Runtime page shell: localized via data-i18n. 五段階の一文の定義と定義のページへのリンクは、静的な文で本文に置く（#model-static）。JS の要る行き先の代わりは <noscript>。隠した要約（#seo-content-summary）は 2026-12-03 に外した（#229） -->
 
-  <header id="kesson-topbar" class="navbar navbar-expand-xl navbar-dark" aria-label="Main menu" data-i18n-attr-aria-label="mainMenuAria">
-    <div class="container-fluid px-3 px-md-4">
+  <header id="kesson-topbar" class="site-masthead" aria-label="Main menu" data-i18n-attr-aria-label="mainMenuAria">
+    <!-- 題と一言だけを HOME の題の欄の形で置く。Menu・Claude・探す・JA/EN は右上の頭の部品（../src/site-bar.js・DESIGN-RULES §17a）。
+         下のボタンは今までの言語の切り替えで、隠したまま頭の部品の JA/EN が押す -->
+    <div class="container-fluid">
       <div class="topbar-brand-wrap">
         <a id="topbar-main-title" class="navbar-brand topbar-main-title" href="./" data-i18n="topbarMainTitle">
           創造とは
         </a>
         <span id="credit-collab" class="topbar-collab-note" data-i18n="topbarCollab">AIとの協働作業中</span>
       </div>
-      <button
-        class="navbar-toggler topbar-toggler"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#kessonTopbarNav"
-        aria-controls="kessonTopbarNav"
-        aria-expanded="false"
-        aria-label="Toggle menu"
-        data-i18n-attr-aria-label="toggleMenuAria">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse justify-content-end" id="kessonTopbarNav">
-        <ul class="navbar-nav align-items-md-center gap-md-1">
-          <li class="nav-item">
-            <a id="topbar-project-design-link" class="nav-link topbar-link" href="../">PROJECT DESIGN</a>
-          </li>
-          <li class="nav-item">
-            <a id="topbar-home-link" class="nav-link topbar-link" href="../ks/" data-i18n="topbarKesson">欠損駆動思考</a>
-          </li>
-          <li class="nav-item">
-            <a
-              id="topbar-awareness-link"
-              class="nav-link topbar-link"
-              href="../as/"
-              aria-label="意識とは / What Is Consciousness"
-              data-i18n="topbarAwareness"
-              data-i18n-attr-aria-label="topbarAwarenessAria">
-              意識とは
-            </a>
-          </li>
-          <li class="nav-item">
-            <a id="topbar-handover-link" class="nav-link topbar-link" href="../reader/reading-directions.html" aria-label="Claude から LLM への申し送り" data-i18n="topbarHandover" data-i18n-attr-aria-label="topbarHandoverAria">LLMへの申し送り</a>
-          </li>
-          <li class="nav-item">
-            <a id="topbar-love-link" class="nav-link topbar-link" href="../reader/love-driven-dev.html" aria-label="Love駆動開発と呼びたいもの（読み物）" data-i18n="topbarLove" data-i18n-attr-aria-label="topbarLoveAria">Love駆動開発</a>
-          </li>
-          <li class="nav-item">
-            <div class="btn-group btn-group-sm topbar-font-size-ctrl" role="group" aria-label="文字サイズ調整" data-i18n-attr-aria-label="fontSizeControlsAria">
-              <button type="button" class="btn topbar-font-btn" id="font-size-down" aria-label="文字を小さく">A-</button>
-              <button type="button" class="btn topbar-font-btn" id="font-size-reset" aria-label="文字サイズをリセット" disabled>↺</button>
-              <button type="button" class="btn topbar-font-btn" id="font-size-up" aria-label="文字を大きく">A+</button>
-            </div>
-          </li>
-          <li class="nav-item topbar-lang-item">
-            <button
+      <button hidden
               type="button"
               id="lang-toggle"
               class="nav-link topbar-link topbar-link-btn topbar-lang-btn"
@@ -227,9 +191,6 @@
               data-i18n-attr-aria-label="langToggleAria">
               English
             </button>
-          </li>
-        </ul>
-      </div>
     </div>
   </header>
 
@@ -441,7 +402,5 @@
     </div>
   </div>
   <script type="module" src="../src/page-top.js"></script>
-  <!-- 上の帯の三本線の左（広い幅では帯の右端）に「Claude に質問する」を置く（pd/src/ask-page.js・2026-12-14） -->
-  <script type="module" src="../src/ask-page.js"></script>
 </body>
 </html>

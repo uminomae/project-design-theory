@@ -308,17 +308,13 @@ def json_ld(lang: str, updated: str, published: str) -> str:
 def build_page(lang: str, body_md: str, updated: str, published: str) -> str:
     c = CHROME[lang]
     body, toc = render(body_md, c)
-    toc_html = (
-        f'<nav class="reader-toc reader-card" aria-label="{c["toc"]}"><p class="reader-toc-title">{c["toc"]}</p><ol>'
-        + "".join(f'<li><a href="#{sid}">{inline(t)}</a></li>' for sid, t in toc)
-        + "</ol></nav>"
-    )
     lead = "".join(f'<p class="reader-lead">{html.escape(p, quote=False)}</p>' for p in c["lead"])
     page = TPL.read_text(encoding="utf-8")
     for key, val in {
         "LANG": c["lang"], "PAGE_TITLE": html.escape(c["page_title"]), "TITLE": html.escape(c["title"]),
         "DESCRIPTION": html.escape(c["description"]), "CANONICAL": OUT[lang].name,
-        "LEAD": lead, "TOC": toc_html, "BODY": body, "UPDATED_LABEL": c["updated"], "UPDATED": updated,
+        # 2026-12-18：本文の中の目次カードは置かず、右の目次（pd/src/page-toc.js が h2 から作る）に替えた
+        "LEAD": lead, "TOC": "", "BODY": body, "UPDATED_LABEL": c["updated"], "UPDATED": updated,
         "BANNER": c["banner"].replace("{u}", updated),
         # 状態の印は帯の「状態」の行と対で出す（雛形は日英で一つなので、帯と印のどちらも生成で埋める）
         "STATUS_META": '<meta name="pd-page-status" content="beta">',

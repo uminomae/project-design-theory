@@ -33,23 +33,12 @@
     align-items: center;
     gap: clamp(0.75rem, 2.4vw, 2rem);
     /* 右上の欄（サイト内を探す・Claude に質問する・Menu・JA/EN）の幅だけ空ける。広い幅は下の 1101px 以上で広げる */
-    padding-inline-end: 20.25rem;
-}
-
-/* 中くらいの幅では、サイト内を探すは虫眼鏡だけにする（名前は読み上げで読める。2026-12-10） */
-@media (min-width: 741px) and (max-width: 1100px) {
-    .home-top-bar .site-find__trigger .ask-claude__label {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        clip-path: inset(50%);
-        overflow: hidden;
-    }
+    padding-inline-end: 23rem;
 }
 
 @media (min-width: 1101px) {
     .hero-masthead {
-        padding-inline-end: 25.5rem;
+        padding-inline-end: 28.25rem;
     }
 }
 
@@ -99,52 +88,6 @@
     color: inherit;
     text-decoration: underline;
     text-underline-offset: 0.18em;
-}
-
-.home-top-bar .lang-toggle {
-    padding: 2px;
-}
-
-.home-top-bar .lang-toggle button {
-    justify-content: center;
-    min-width: 2rem;
-    min-height: 1.9rem;
-    padding: 0 0.25rem;
-    font-size: 0.78rem;
-}
-
-.home-top-bar .ask-claude__trigger {
-    gap: 0.26rem;
-    justify-content: center;
-    min-width: 44px;
-    padding-inline: 0.25rem;
-    border: 0;
-    border-radius: 4px;
-    background: transparent;
-    color: var(--mid);
-    font-size: 0.73rem;
-    white-space: nowrap;
-    transition: color 0.2s ease;
-}
-
-.home-top-bar .ask-claude__trigger:is(:hover, :focus-visible) {
-    color: var(--ink);
-    background: transparent;
-}
-
-.home-top-bar .ask-claude__trigger:focus-visible {
-    outline: 1px solid currentColor;
-    outline-offset: -5px;
-}
-
-.home-top-bar .ask-claude__trigger svg {
-    width: 1rem;
-    height: 1rem;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.25;
-    stroke-linecap: round;
-    stroke-linejoin: round;
 }
 
 .hero-gallery {
@@ -483,14 +426,6 @@ body.is-scrolled #hero::before {
     pointer-events: none;
 }
 
-.home-menu-toggle {
-    width: 46px;
-    justify-content: center;
-    padding-inline: 0;
-    color: var(--ink);
-}
-
-.home-menu-toggle svg,
 .hero-gallery__motion svg {
     width: 19px;
     fill: none;
@@ -512,11 +447,6 @@ body.is-scrolled #hero::before {
 #hero .about-trigger:focus-visible {
     outline: 2px solid var(--navy);
     outline-offset: -3px;
-}
-
-.home-menu-toggle:focus-visible {
-    outline: 2px solid var(--navy);
-    outline-offset: 2px;
 }
 
 /* 頭の文は、cs・ks の TOP の左下の文（#overlay・.tagline）と同じ置き方と書体にする（2026-12-16） */
@@ -577,18 +507,6 @@ html[lang="en"] #hero .hero-notice p {
 }
 
 @media (max-width: 740px) {
-    .home-top-bar {
-        gap: 0.25rem;
-    }
-
-    .home-top-bar .ask-claude__label {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        clip-path: inset(50%);
-        overflow: hidden;
-    }
-
     .hero-masthead {
         flex-direction: column;
         align-items: flex-start;
@@ -597,7 +515,7 @@ html[lang="en"] #hero .hero-notice p {
     }
 
     .hero-brand {
-        max-width: calc(100% - 10.75rem);
+        max-width: calc(100% - 13.5rem);
     }
 
     .hero-utility {
@@ -635,14 +553,6 @@ html[lang="en"] #hero .hero-notice p {
     }
 
     /* 狭い幅では、虫眼鏡と吹き出しのボタンを細くして、題の i に重ねない（2026-12-10・サイト内を探すを足した） */
-    .home-top-bar {
-        gap: 2px;
-    }
-
-    .home-top-bar .ask-claude__trigger {
-        min-width: 32px;
-    }
-
     .hero-gallery__slide--overview .hero-gallery__caption {
         justify-items: center;
         width: 100%;
@@ -656,10 +566,6 @@ html[lang="en"] #hero .hero-notice p {
 }
 
 @media (max-width: 360px) {
-    .home-top-bar {
-        right: 10px;
-    }
-
     #hero .about-trigger {
         width: 30px;
     }

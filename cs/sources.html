@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-site-bar-site="creation" data-site-bar-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -44,7 +44,7 @@
   }
   *{box-sizing:border-box}
   body{margin:0;color:var(--ink);
-    font-family:var(--cs-font-sans-ui);line-height:1.6;padding:26px 18px 70px;
+    font-family:var(--cs-font-sans-ui);line-height:1.6;padding:calc(1.5rem + 3.5rem + 14px) 18px 70px;
     /* cosmic ambient (DESIGN.md §1): faint indigo spreading over deep dark. */
     background:
       radial-gradient(1100px 760px at 18% -8%, rgba(var(--ds-color-accent),.10), transparent 60%),
@@ -76,7 +76,12 @@
   @media (max-width:600px){.ti{min-width:0;overflow-wrap:anywhere;}.lk{flex:0 1 auto;}}
   .muted{color:var(--faint);} .hint{color:var(--faint);font-size:12px;margin:4px 0 0;}
   #status{color:var(--muted);font-size:13px;}
+  @media (max-width:768px){body{padding-top:calc(1rem + 3.5rem + 12px);}}
 </style>
+<!-- 右上の頭の部品（探す・Claude に質問する・☰）。pd/src/site-bar.js・DESIGN-RULES §17a・2026-12-18。英語版は無いので JA/EN は出さない -->
+<link rel="stylesheet" href="../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
+<link rel="stylesheet" href="../src/styles/site-bar.css" data-site-bar-style="site-bar">
+<script type="module" src="../src/site-bar.js"></script>
 </head>
 <body>
 <div class="wrap">
