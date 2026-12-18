@@ -1,5 +1,10 @@
 # 数と回転を見るページ
 
+<div class="reader-lead glow-card" id="snb-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、数の見方と、重力のような物理の描き方を扱うページを集めて並べ、どこから読むかを案内しています。</p>
+<p>骨格：複素平面と直交する軸から始め、数直線の上の引き算と重力の井戸を見て、高校の数学の言葉で読むページへと進みます。</p>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>数を、一本の数直線の上だけでなく平面の上で見ると、何が見えるでしょうか。</p>

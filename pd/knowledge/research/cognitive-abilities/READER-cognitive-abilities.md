@@ -1,5 +1,10 @@
 # 頭脳の能力とされてきたもの
 
+<div class="reader-lead glow-card" id="cab-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、「能力とは」の中で、頭の能力とされてきたものを見るページを、Claude が集めて並べ、どこから読むかを案内しています。</p>
+<p>骨格：思考とはと情報処理とはから始め、知能・実行機能と作業記憶・測定で残らなかった分け方を見て、まだ測られていない所へと進みます。</p>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>頭の能力とされてきたものは、これまでどう分けられてきたのでしょうか。時の試練を超えて、いま信頼されている分け方は何で、まだ測られていない所はどこでしょうか。</p>

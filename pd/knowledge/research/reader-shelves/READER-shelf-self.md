@@ -1,5 +1,10 @@
 # 自我を見るページ
 
+<div class="reader-lead glow-card" id="sslf-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、自我に関わるページを集めて並べ、どこから読むかを案内しています。</p>
+<p>骨格：自我の発達段階とはから始め、見る私と見られる私、自分と自分でないものを見て、止観や不二や脆弱性から観る見方へと進みます。</p>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>私が私と感じているもの（自我）は、どう育ち、どこから、どう見ることができるでしょうか。</p>

@@ -1,5 +1,10 @@
 # 原典を日本語で読む
 
+<div class="reader-lead glow-card" id="str-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、原典の全文や一部を段ごとに日本語に訳したページを集めて並べ、どこから読むかを案内しています。</p>
+<p>骨格：パースの三つの論文、なかでも「進化的な愛」から始め、その訳が引く原典を年の順にたどり、ジェームズと忍術の伝書へと進みます。</p>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>読み物が引く原典は、もとの文で何を言っているのでしょうか。</p>
