@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-site-bar-site="kesson" data-site-bar-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -23,6 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../src/styles/link-mark.css">
+  <link rel="stylesheet" href="../src/styles/page-top.css">
 
   <style>
     /* CHANGED(2026-03-24): #151 — Devlog feature hidden */
@@ -241,6 +242,10 @@
       </div>
     </div>
   </div>
+
+  <!-- 右上の頭の部品（探す・Claude に質問する・☰・DESIGN-RULES §17a）と、右下の「ページの先頭へ」（§15） -->
+  <script type="module" src="../src/site-bar.js"></script>
+  <script type="module" src="../src/page-top.js"></script>
 
   <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

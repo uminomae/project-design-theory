@@ -150,3 +150,45 @@
         top: calc(1rem + 3.75rem);
     }
 }
+
+/* 暗い地のページ（ks の devlog・cs・as・ks のトップと読み物）：<html data-site-bar-theme="dark">。
+   Love駆動開発の暗い画面（reader-ldd-dark.css）と同じ暗いすりガラスにする。探すと Claude の窓は白いまま */
+:root[data-site-bar-theme="dark"] :is(.site-bar, .site-menu) {
+    --ink: #e6ebf5;
+    --mid: #c3cbdc;
+    --mute: #8e98b2;
+    --white: #0b1020;
+    --glass-border-soft: rgba(150, 170, 255, 0.14);
+    --glass-border-faint: rgba(150, 170, 255, 0.24);
+    --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+    color-scheme: dark;
+}
+
+:root[data-site-bar-theme="dark"] .site-bar--plate {
+    background: rgba(14, 18, 34, 0.85);
+    border-color: var(--glass-border-faint);
+    color: var(--mid);
+}
+
+:root[data-site-bar-theme="dark"] .site-bar :is(.menu-toggle, .lang-toggle) {
+    background: rgba(14, 18, 34, 0.85);
+    color: var(--mid);
+}
+
+:root[data-site-bar-theme="dark"] .site-bar .menu-toggle:hover {
+    color: var(--ink);
+}
+
+:root[data-site-bar-theme="dark"] .site-bar .lang-toggle :is(a, button).active {
+    background: var(--ink);
+    color: #0b1020;
+}
+
+:root[data-site-bar-theme="dark"] .site-menu {
+    background: rgba(10, 13, 26, 0.96);
+    border-color: var(--glass-border-faint);
+}
+
+:root[data-site-bar-theme="dark"] .site-menu a:hover {
+    background: rgba(255, 255, 255, 0.05);
+}

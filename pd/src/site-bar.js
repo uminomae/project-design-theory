@@ -19,14 +19,24 @@ const MENU_ICON = '<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"
 const FIND_ICON = '<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="5"/><path d="m12.3 12.3 4.2 4.2"/></svg>';
 const CLOSE_ICON = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>';
 
+// 足した link の読み込みを待つ約束。読み終えるまで頭を隠し、形の無い Menu の欄が一瞬見えるのを防ぐ
+const pendingStyles = [];
+
 function ensureStyle(name) {
     if (document.querySelector(`link[data-site-bar-style="${name}"]`)) return;
-    // pd の読み物は src/style.css が site-bar.css を読む。読まないページ（cs・as・ks）だけ足す
-    if (name === 'site-bar' && getComputedStyle(document.documentElement).getPropertyValue('--glass-border-soft').trim()) return;
+    // pd の読み物は src/style.css が site-bar.css を読む。読まないページ（cs・as・ks・404）だけ、土台の site-bar-shell.css と一緒に足す
+    if (name === 'site-bar') {
+        if (getComputedStyle(document.documentElement).getPropertyValue('--glass-border-soft').trim()) return;
+        ensureStyle('site-bar-shell');
+    }
     const link = document.createElement('link');
     link.rel = 'stylesheet';
     link.href = new URL(`./styles/${name}.css`, import.meta.url).href;
     link.dataset.siteBarStyle = name;
+    pendingStyles.push(new Promise((resolve) => {
+        link.addEventListener('load', resolve, { once: true });
+        link.addEventListener('error', resolve, { once: true });
+    }));
     document.head.append(link);
 }
 
@@ -188,6 +198,11 @@ function mount() {
     if (ask) parts.toggle.before(ask);
     if (!document.documentElement.hasAttribute('data-site-bar-nofind')) mountFind(parts.bar);
     mountLang(parts.bar);
+    if (pendingStyles.length) {
+        const hidden = [parts.bar, parts.menu];
+        hidden.forEach((el) => { el.style.visibility = 'hidden'; });
+        Promise.all(pendingStyles).then(() => hidden.forEach((el) => { el.style.visibility = ''; }));
+    }
 }
 
 if (document.readyState === 'loading') {
