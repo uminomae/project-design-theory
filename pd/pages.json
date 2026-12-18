@@ -407,6 +407,7 @@
     "https://uminomae.github.io/project-design-theory/reader/beauty.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html",
     "https://uminomae.github.io/project-design-theory/translations/peirce-evolutionary-love-ja.html"
@@ -5147,7 +5148,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.078",
+   "version": "1.079",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -5200,7 +5201,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -5868,7 +5869,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "draft",
-   "version": "1.013",
+   "version": "1.014",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",

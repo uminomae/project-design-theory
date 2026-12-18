@@ -4,6 +4,7 @@
 元の図（同じ原稿の SVG）の箱の名前を、おまけの章の辞書の表で置き換えるだけ。
 図の形・数・説明の文は変えない。辞書に無い名前は、元の名前のまま残す。
 元の図は四枚（ナレッジタイプ・container・UML・DITA）。図ごとに辞書と印が一組ある。
+DITA の元の図は、手で書かず、各ページの head の印からこの道具が作り直す（2026-12-18）。
 ナレッジタイプの図は、ゲームワールドモデルの辞書（key は world）でも、もう一枚に読み替える（2026-12-17）。
 
   python3 -I pd/scripts/build-grimoire-figure.py
@@ -93,9 +94,22 @@ def convert(svg: str, d: dict, key: str, src_title: str) -> str:
     return svg
 
 
+def refresh_dita(md: str) -> str:
+    """元の DITA の図を、各ページの head の印から作り直す（site-dita と同じ道具。DESIGN-page-kinds.md §6・2026-12-18）。
+    手で写した図は、ページが増えると数がずれるため。魔導書の DITA の図は、この図から作る。"""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import dita_table_markup
+    svg = dita_table_markup.figure(dita_table_markup.pages())
+    md, n = re.subn(r'(<figure data-zoom data-zoom-title="DITA の図">)<svg.*?</svg>(</figure>)',
+                    lambda x: x.group(1) + svg + x.group(2), md, flags=re.S)
+    if n != 1:
+        sys.exit("ERROR: DITA の図が一枚でない")
+    return md
+
+
 def main() -> None:
     md = SRC.read_text(encoding="utf-8")
-    new = md
+    new = refresh_dita(md)
     for key, (src_title, title, *_) in FIGURES.items():
         d = read_dict(new, key)
         m = re.search(rf'<figure data-zoom data-zoom-title="{re.escape(src_title)}">(<svg.*?</svg>)</figure>', new, re.S)
