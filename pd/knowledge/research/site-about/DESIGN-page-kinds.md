@@ -779,6 +779,7 @@ UML 2.5.1（OMG formal/2017-12-05）では、要素はみな、ちょうど一�
 |---|---|
 | `class 名` | このページが形にする Class（«manifest»）。抽象（`\| abstract`）は付けない |
 | `general 一般の語 \| 読み` | Generalization。相手は外の一般の語でもよい |
+| `individual 型 \| 読み`（🚧 試し・2026-12-19） | このページの物は、型の一つ（InstanceSpecification・モデルの層）。一つの経典・一つの本のように、個体がはっきりしたものに置き、general とは並べない。図は真ん中の箱を「名 : 型」に下線を引いて描き、genset は下位クラスでなく網の層の読みの並びとして描く。網とモデルの二つの層の試しで、今は般若心経の一枚だけ（調べの記録 `uml-conceptual-modeling/README.md` §9） |
 | `attr 名 \| 中身`（種類を添えるなら `\| 種類`） | 属性。種類は記述の種類の stereotype（«教科書の事実»・«模式図の約束»・«視点の論理»・«たとえ»）の四つだけ |
 | `assoc 相手 \| 中身` | Association。相手は、どれかのページの class の名 |
 | `distinct 相手 \| 中身` | Dependency «区別»（このサイトで足した印）。相手は、どれかのページの class の名 |

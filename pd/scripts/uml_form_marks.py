@@ -447,6 +447,9 @@ def props(md, ktype=None):
                f"クラス：「{c['class']}」"]
         if c["general"]:
             out.append("何の一種か（汎化）：" + _q(g if isinstance(g, str) else g[0] for g in c["general"]))
+        if c.get("individual"):
+            out.append("何の一つか（実例・モデルの層）：" + _q(g[0] for g in c["individual"]))
+            out.append("二つの層（試し）：真ん中の箱は一つの物（実例）。つながり・区別・読みの並びは、語と概念の網の層で、下位クラスではない")
         if c["attr"]:
             out.append("性質（属性）：" + _q(a[0] for a in c["attr"]))
         if c["assoc"]:

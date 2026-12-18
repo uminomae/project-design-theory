@@ -6,6 +6,10 @@
 - <!--UML:class 名前-->：このページが形にする Class（«manifest»）。ページに一つ。
   抽象（| abstract）は付けない（設計書 §8.5 の「種類と形」・2026-12-18）。
 - <!--UML:general 一般の語 | 読み-->：Generalization。この Class は、何の一種か。
+- <!--UML:individual 型 | 読み-->：このページの物は、型の一つ（実例）（試し・網とモデルの二つの層・2026-12-19）。
+  一つの経典・一つの本のように、個体がはっきりしたものに置く。general とは並べない。
+  図では、真ん中の箱を「名 : 型」に下線を引いた実例（モデルの層）にし、属性を「枠 = 値」で書く。
+  下位の組（genset）は、実例の下位クラスにはできないので、網の層の「読みの並び」として、三角の無い点線でつなぐ。
 - <!--UML:attr 名 | 中身 | 種類-->：属性。種類（任意）は «» に入れて添える（たとえば、教科書の事実・模式図の約束・たとえ）。
 - <!--UML:assoc 相手 | 中身-->：Association。サイトの論の、ほかの Class とのつながり。
 - <!--UML:distinct 相手 | 中身-->：取り違えやすい隣の語との区別（«区別» はこのサイトの印の案で、UML の標準の印ではない）。
@@ -41,7 +45,7 @@ MARK = re.compile(r"<!--UML:([a-z]+) (.*?)-->")
 NEAR = re.compile(r"<!--\s*uml\s*[:：]\s*[^\s>]*", re.I)
 STRICT_HEAD = re.compile(r"<!--UML:[a-z]+ ")
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧。scripts/check-uml-marks.py もここを引く）
-FIELDS = {"class": (1, 1), "general": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
+FIELDS = {"class": (1, 1), "general": (1, 2), "individual": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3),
           "operations": (1, 1),  # やり方のページの印（§8.6）
           "interface": (1, 1), "tests": (1, 2), "instances": (1, 2), "slot": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
@@ -74,7 +78,7 @@ def check_near(md):
 
 def parse(md):
     check_near(md)
-    m = {"class": None, "general": [], "attr": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "instance": []}
+    m = {"class": None, "general": [], "individual": [], "attr": [], "assoc": [], "distinct": [], "constraint": [], "genset": [], "instance": []}
     for kind, body in MARK.findall(md):
         if kind not in m:
             raise ValueError(f"<!--UML:{kind} …--> は知らない印")
@@ -99,6 +103,10 @@ def parse(md):
     m["interfaces"] = [(ja, state(md, cid)) for cid, ja in INTERFACES if f"<!--CP:{cid}-->" in md]
     if not m["class"]:
         raise ValueError("<!--UML:class …--> が無い")
+    if len(m["individual"]) > 1:
+        raise ValueError("<!--UML:individual …--> がページに二つある")
+    if m["individual"] and m["general"]:
+        raise ValueError("individual と general の印を、同じページに並べない（一つの物は、何かの一種でなく、何かの一つ）")
     return m
 
 
@@ -317,7 +325,18 @@ def draw(m, L=None):
         top = max(top, 40 + nleft * 60 / 2 - ch / 2)
     out.append(box(cx - cw / 2, top, cw, ch, fill="#eef0f7", stroke=NAVY, sw=3))
     # «manifest» は箱の頭に書かず、「このページ」から Class への点線の矢に付ける（判断 j6・2026-12-18。下の右の列で描く）
-    out.append(text(cx, top + 44, m["class"], 26, weight="700"))
+    ind = m["individual"][0] if m["individual"] else None
+    if ind:
+        # モデルの層：このページの物は、型の一つ（実例）。名に下線を引く（UML §9.8.4 の記法）
+        lab = f"{m['class']} : {ind[0]}"
+        out.append(text(cx, top + 44, lab, 26, weight="700"))
+        tw = sum(0.55 if ord(c) < 0x2E80 else 1.0 for c in lab) * 26
+        out.append(f'<line x1="{cx - tw / 2:.0f}" y1="{top + 52}" x2="{cx + tw / 2:.0f}" y2="{top + 52}" stroke="{INK}" stroke-width="2"/>')
+        out.append(text(cx + cw / 2, top - 10, "モデルの層：一つの物（実例）", 15, anchor="end", fill=NAVY))
+        if ind[1]:
+            out.append(text(cx + 12, top + ch + 24, ind[1], 15, anchor="start", fill=MID))
+    else:
+        out.append(text(cx, top + 44, m["class"], 26, weight="700"))
     # このページ（成果物）が Class を形にする：「このページ」の箱から、箱の上の辺へ «manifest» の点線の矢（判断 j6・2026-12-18）。
     # 置くのは Class の箱の左上。上の一般の語の箱と汎化の矢より左、左の列からの線より右で、どの図でも空いている
     px = cx - cw / 2
@@ -329,7 +348,7 @@ def draw(m, L=None):
     for i, (a, v, k) in enumerate(attrs):
         ay = top + 98 + 34 * i
         ah = L["attr"].get(a)
-        row = [text(cx - cw / 2 + 18, ay, f"{a}：{v}", 19, anchor="start")]
+        row = [text(cx - cw / 2 + 18, ay, f"{a} = {v}" if ind else f"{a}：{v}", 19, anchor="start")]
         if k:
             row.append(text(cx + cw / 2 - 14, ay, f"«{k}»", 14, anchor="end", fill=MID))
         if ah:  # 性質は箱でなく行なので、押せる広さの透明な帯を敷く
@@ -348,6 +367,8 @@ def draw(m, L=None):
 
     # 左：つながり（assoc）と区別（distinct）
     ly = 40
+    if ind and (m["assoc"] or m["distinct"]):
+        out.append(text(20, 26, "網の層：語と概念のつながり", 15, anchor="start", fill=MID))
     left = [(n, v, "assoc") for n, v in m["assoc"]] + [(n, v, "distinct") for n, v in m["distinct"]]
     tight = len(left) > 5  # 多いときは箱を詰める
     bh, step = (50, 60) if tight else (66, 92)
@@ -403,8 +424,13 @@ def draw(m, L=None):
         bw = 240 if len(subs) <= 4 else 260
         gap = 30
         hub0 = y - 34
-        out.append(line([(cx, hub0), (cx, cls_bot)], marker="tri"))
-        out.append(text(cx + 12, hub0 - 8, "{incomplete, overlapping} " + name, 16, anchor="start", fill=MID))
+        if ind:
+            # 網の層：実例は下位クラスを持てないので、読みの並びとして三角の無い点線でつなぐ
+            out.append(f'<line x1="{cx}" y1="{hub0}" x2="{cx}" y2="{cls_bot + (34 if ind[1] else 0)}" stroke="{MID}" stroke-width="2" stroke-dasharray="6 5"/>')
+            out.append(text(cx + 12, hub0 - 8, "網の層：" + name + "（読みの並び。下位クラスではない）", 16, anchor="start", fill=MID))
+        else:
+            out.append(line([(cx, hub0), (cx, cls_bot)], marker="tri"))
+            out.append(text(cx + 12, hub0 - 8, "{incomplete, overlapping} " + name, 16, anchor="start", fill=MID))
         spine = 12
         for r, row in enumerate(rows):
             n = len(row)

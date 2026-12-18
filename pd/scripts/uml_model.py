@@ -73,6 +73,7 @@ def main(out=OUT):
                 rec["class"] = {
                     "name": c["class"],
                     "general": [{"to": a, "label": b} for a, b in c["general"]],
+                    "individual": [{"to": a, "label": b} for a, b in c["individual"]],
                     "attr": [{"name": a, "body": b, "stereo": t} for a, b, t in c["attr"]],
                     "assoc": [{"to": a, "label": b} for a, b in c["assoc"]],
                     "distinct": [{"to": a, "label": b} for a, b in c["distinct"]],
