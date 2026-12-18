@@ -488,6 +488,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 仮説思考とは（工事中）。創造的思考とはの第二部・第三部（デューイ・パース・駆動源）を移して立てた概念ページ（2026-12-18・#270）
+        ROOT / "knowledge/research/hypothesis-thinking/READER-hypothesis-thinking.md",
+        ROOT / "scripts/reader-hypothesis-thinking-template.html",
+        ROOT / "reader/hypothesis-thinking.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/creative-thinking/READER-creative-thinking.md",
         ROOT / "scripts/reader-creative-thinking-template.html",
         ROOT / "reader/creative-thinking.html",
@@ -1342,6 +1349,14 @@ PAGES = [
         ROOT / "knowledge/research/three-axes/READER-three-axes.md",
         ROOT / "scripts/reader-three-axes-template.html",
         ROOT / "reader/three-axes.html",
+        "flow",
+    ),
+    (
+        # 洞察とは（工事中）。洞察という語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、
+        # このサイトの使い方（言葉にし得ない所を指し示すやり方）を仮の定義として置く（#271・2026-12-18）
+        ROOT / "knowledge/research/insight/READER-insight.md",
+        ROOT / "scripts/reader-insight-template.html",
+        ROOT / "reader/insight.html",
         "flow",
     ),
     (
