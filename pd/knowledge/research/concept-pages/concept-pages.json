@@ -292,6 +292,17 @@
       }
     },
     {
+      "id": "hypothesis-thinking",
+      "title": "仮説思考とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/hypothesis-thinking/READER-hypothesis-thinking.md",
+      "html": "pd/reader/hypothesis-thinking.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "yes", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {}
+    },
+    {
       "id": "anshin",
       "title": "安心とは",
       "type": "concept",
