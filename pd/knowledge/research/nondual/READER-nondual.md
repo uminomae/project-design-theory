@@ -484,7 +484,7 @@ Love駆動開発の読み物に置いた五段階の図も、題を「創造の�
 
 <a id="nd-seeing"></a>目の前にあるものは、見ればそのまま全部見えている、とよく思われます。けれど、一枚の絵の中にあるのに、ふつうは一度に片方しか見えないものがあります。白い盃にも、黒い二つの横顔にも見える絵です。
 
-<figure class="glow-card reader-figure"><img src="../assets/img/rubin-vase.svg" alt="ルビンの盃。白い部分を見ると、真ん中に盃が立っている。黒い部分を見ると、左右から向き合う二つの横顔になる。盃の輪郭の線と、横顔の線は、同じ一本の線。" width="640" height="480" loading="lazy"><figcaption>ルビンの盃（Ian Remsen 作、2023。<a href="https://commons.wikimedia.org/wiki/File:Two_silhouette_profile_or_a_white_vase.svg">ウィキメディア・コモンズ</a>・CC0）</figcaption></figure>
+<figure class="glow-card reader-figure" data-zoom data-zoom-title="ルビンの盃"><img src="../assets/img/rubin-vase.svg" alt="ルビンの盃。白い部分を見ると、真ん中に盃が立っている。黒い部分を見ると、左右から向き合う二つの横顔になる。盃の輪郭の線と、横顔の線は、同じ一本の線。" width="640" height="480" loading="lazy"><figcaption>ルビンの盃（Ian Remsen 作、2023。<a href="https://commons.wikimedia.org/wiki/File:Two_silhouette_profile_or_a_white_vase.svg">ウィキメディア・コモンズ</a>・CC0）</figcaption></figure>
 
 心理学者のルビンは、1921 年の本で、この形の絵を人に見せた様子を書いています。人はふつう、何も変わったところは無いと言います。黒い所を図として見るように頼むと、うまく見えたときには、小さく驚いて笑い、向き合った二つの顔だ、と答えます。ルビンは、見方が変わっても、目の前にあるのは同じ一つの物だ、と書きます。そのうえで、同じ一つの面を、図と地の両方として同時に経験することはできない、とも書いています。同時には経験できないのなら、この絵は、二つで一つであるかのよう、という形には当たらない、とも読めます。この読みに、pjdhiro は次のように見ています。
 

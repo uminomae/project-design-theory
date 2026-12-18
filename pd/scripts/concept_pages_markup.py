@@ -66,8 +66,9 @@ def figure_md(f):
     for k in ("image", "alt"):
         if not f.get(k):
             raise ValueError(f"図 {f['id']} は live なのに {k} が無い")
-    # zoom_title があれば、図に「拡大する」ボタンを置く（reader-peek.js の 3。2026-12-12）
-    zoom = f' data-zoom data-zoom-title="{html.escape(f["zoom_title"], quote=True)}"' if f.get("zoom_title") else ""
+    # 図にはいつも「拡大する」ボタンを置く（reader-peek.js の 3。DESIGN-RULES §16・2026-12-19）。題は zoom_title、無ければ caption
+    zt = f.get("zoom_title") or f.get("caption") or ""
+    zoom = f' data-zoom data-zoom-title="{html.escape(zt, quote=True)}"' if zt else " data-zoom"
     if f.get("inline"):
         # inline：図の中のリンクが押せるよう、SVG をページに直に置く（心の現状分析手法の関係の図・2026-12-12）。拡大は SVG を写して開く
         svg = (ROOT / f["image"].removeprefix("../")).read_text(encoding="utf-8")

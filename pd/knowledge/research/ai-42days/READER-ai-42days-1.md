@@ -60,7 +60,7 @@ AI と 42 日、プロジェクトをデザインする方法そのものをデ�
 
 ノートの章を、フローの図に乗せました。
 
-<figure class="glow-card reader-figure reader-figure--zoom"><a href="../assets/img/ai-42days-flow-chapters-1.svg"><img src="../assets/img/ai-42days-flow-chapters-1.svg" alt="プロジェクトデザインのフローの図を薄く敷き、ノートの 0〜8 章の短い題を当たる所に置いた図" loading="lazy"></a><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）。丸の数字はノートの章。置き場は Claude の読み。</figcaption></figure>
+<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）"><img src="../assets/img/ai-42days-flow-chapters-1.svg" alt="プロジェクトデザインのフローの図を薄く敷き、ノートの 0〜8 章の短い題を当たる所に置いた図" loading="lazy"><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）。丸の数字はノートの章。置き場は Claude の読み。</figcaption></figure>
 
 サイトの入口のページ（HOME）は、節をフローの順に並べています。素朴体験・駆動源・起きていること（Being）・やること（Doing）・どう作っているか、の順です。git の記録で各ページが初めて入った日を見ると、書き始めた所も、ほぼこの順に、フローの左から右へ動いていました。次の表は、ページが多く入った四つの期間を抜き出したものです。章の六つの時期とは、別の分け方です。
 
@@ -76,7 +76,7 @@ AI と 42 日、プロジェクトをデザインする方法そのものをデ�
 
 フローの図に、この 42 日を赤で書き込みました。自分の枠の書き込みは、pjdhiro の言葉から取っています。論のコアは自分で書き、周辺を AI に任せる、という言葉です。言葉の全文は、続きのノート「AI の弱点を使い、コアは自分で書く」で引きます。論のフローの図そのものには、AI（Claude）の部品はありません。
 
-<figure class="glow-card reader-figure reader-figure--zoom"><a href="../assets/img/ai-42days-flow-main.svg"><img src="../assets/img/ai-42days-flow-main.svg" alt="プロジェクトデザインのフローの図を薄く敷き、この 42 日で当たるものを赤で書き込んだ図" loading="lazy"></a><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）。赤の書き込みは Claude の読み。</figcaption></figure>
+<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）"><img src="../assets/img/ai-42days-flow-main.svg" alt="プロジェクトデザインのフローの図を薄く敷き、この 42 日で当たるものを赤で書き込んだ図" loading="lazy"><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）。赤の書き込みは Claude の読み。</figcaption></figure>
 
 ## 0　前史：前提を定めた半年
 
@@ -102,7 +102,7 @@ AI と 42 日、プロジェクトをデザインする方法そのものをデ�
 
 エフェクチュエーションは、熟練の起業家がどう決めているかを調べてまとめた論で、五つの原則を持ちます。手元の四つのサイトから始めた形は、手元にある手段から始める「手中の鳥」の原則に当てはめて読めます。元の四つのサイトの repo を消さずに非公開で残したのは、失ってよい以上を賭けない「許容できる損失」に近い形です。
 
-<figure class="glow-card reader-figure reader-figure--zoom"><a href="../assets/img/ai-42days-flow-p1.svg"><img src="../assets/img/ai-42days-flow-p1.svg" alt="作り方の部品図。時期 1 までに入った部品を濃く描き、この時期に入った部品を赤い枠で示す" loading="lazy"></a><figcaption>時期 1 までの部品。赤い枠はこの時期に入った部品（pjdhiro・Claude・規約・計画と仕様・検査）。薄い部品はまだ無い。仕分けは Claude の案。</figcaption></figure>
+<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="時期 1 までの部品"><img src="../assets/img/ai-42days-flow-p1.svg" alt="作り方の部品図。時期 1 までに入った部品を濃く描き、この時期に入った部品を赤い枠で示す" loading="lazy"><figcaption>時期 1 までの部品。赤い枠はこの時期に入った部品（pjdhiro・Claude・規約・計画と仕様・検査）。薄い部品はまだ無い。仕分けは Claude の案。</figcaption></figure>
 
 初日に置かれたのは、作るものの四つのサイトと、作り方の計画・二つの台帳・公開前の点検でした。
 
@@ -142,7 +142,7 @@ Love駆動開発の読み物で何を書いたかを、pjdhiro は、こう振�
 
 </details>
 
-<figure class="glow-card reader-figure reader-figure--zoom"><a href="../assets/img/ai-42days-flow-p2.svg"><img src="../assets/img/ai-42days-flow-p2.svg" alt="作り方の部品図。時期 2 までに入った部品を濃く描き、この時期に入った部品を赤い枠で示す" loading="lazy"></a><figcaption>時期 2 までの部品。赤い枠はこの時期に入った部品（ページ）。薄い部品はまだ無い。仕分けは Claude の案。</figcaption></figure>
+<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="時期 2 までの部品"><img src="../assets/img/ai-42days-flow-p2.svg" alt="作り方の部品図。時期 2 までに入った部品を濃く描き、この時期に入った部品を赤い枠で示す" loading="lazy"><figcaption>時期 2 までの部品。赤い枠はこの時期に入った部品（ページ）。薄い部品はまだ無い。仕分けは Claude の案。</figcaption></figure>
 
 Love駆動開発を書くことから、中心の読み物と、そこで使う語の定義という、作るものの土台ができ始めました。
 
@@ -156,7 +156,7 @@ Love駆動開発を書くことから、中心の読み物と、そこで使う�
 
 同じ週には、頭と心の側の語も、束で入りました。能力とは の下のページは 15 枚のうち 10 枚が 11 月 25〜27 日に、数と回転のページは 13 枚のうち 10 枚が 11 月 25〜28 日に入っています。HOME では、能力は「やること - Doing」、数と回転は「起きていること - Being」の節に並びます。
 
-<figure class="glow-card reader-figure reader-figure--zoom"><a href="../assets/img/ai-42days-flow-p3.svg"><img src="../assets/img/ai-42days-flow-p3.svg" alt="作り方の部品図。時期 3 までに入った部品を濃く描き、この時期に入った部品を赤い枠で示す" loading="lazy"></a><figcaption>時期 3 までの部品。赤い枠はこの時期に入った部品（概念の定義）。薄い部品はまだ無い。仕分けは Claude の案。</figcaption></figure>
+<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="時期 3 までの部品"><img src="../assets/img/ai-42days-flow-p3.svg" alt="作り方の部品図。時期 3 までに入った部品を濃く描き、この時期に入った部品を赤い枠で示す" loading="lazy"><figcaption>時期 3 までの部品。赤い枠はこの時期に入った部品（概念の定義）。薄い部品はまだ無い。仕分けは Claude の案。</figcaption></figure>
 
 11 月の終わりの一週間に、設計の文書と、設計に使う語のページが書かれました。どちらも、作業が始まってから書かれたものです。
 
@@ -172,7 +172,7 @@ Love駆動開発を書くことから、中心の読み物と、そこで使う�
 
 様式を書いた規約も、12 月 18 日までの 12 日間に 16 回直されました。書きながら様式を直し、直した様式でまた書く、という往復でした。
 
-<figure class="glow-card reader-figure reader-figure--zoom"><a href="../assets/img/ai-42days-flow-p4.svg"><img src="../assets/img/ai-42days-flow-p4.svg" alt="作り方の部品図。時期 4 までに入った部品を濃く描き、この時期に入った部品を赤い枠で示す" loading="lazy"></a><figcaption>時期 4 までの部品。この時期に新しい部品は無く、ページの中身が増えた。薄い部品はまだ無い。仕分けは Claude の案。</figcaption></figure>
+<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="時期 4 までの部品"><img src="../assets/img/ai-42days-flow-p4.svg" alt="作り方の部品図。時期 4 までに入った部品を濃く描き、この時期に入った部品を赤い枠で示す" loading="lazy"><figcaption>時期 4 までの部品。この時期に新しい部品は無く、ページの中身が増えた。薄い部品はまだ無い。仕分けは Claude の案。</figcaption></figure>
 
 外の目で照らし直しながら、進め方を書く語と、概念ページの様式が、この時期にそろい始めたように見えます。
 
@@ -200,7 +200,7 @@ UML の語は、git の記録では 12 月 14 日に初めて出ます。けれ�
 
 見方の台帳には、11 月 26 日に、Doing と Being は分類というより xy 平面（存在と行動）だ、という行が入りました。12 月 9 日には、Being と Doing はクラスの変数（状態）と関数（入出力・処理）のようなもの、という行が入りました。UML の印と、その検査が入った 12 月 17 日の 8 日前です。
 
-<figure class="glow-card reader-figure reader-figure--zoom"><a href="../assets/img/ai-42days-flow-p5.svg"><img src="../assets/img/ai-42days-flow-p5.svg" alt="作り方の部品図。時期 5 までに入った部品を濃く描き、この時期に入った部品を赤い枠で示す" loading="lazy"></a><figcaption>時期 5 までの部品。赤い枠はこの時期に入った部品（ページの種類と印・フローの図）。薄い部品はまだ無い。仕分けは Claude の案。</figcaption></figure>
+<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="時期 5 までの部品"><img src="../assets/img/ai-42days-flow-p5.svg" alt="作り方の部品図。時期 5 までに入った部品を濃く描き、この時期に入った部品を赤い枠で示す" loading="lazy"><figcaption>時期 5 までの部品。赤い枠はこの時期に入った部品（ページの種類と印・フローの図）。薄い部品はまだ無い。仕分けは Claude の案。</figcaption></figure>
 
 この時期に、論の流れはフローの図に、サイトの組み立ては UML と C4 の図になりました。
 
@@ -246,11 +246,11 @@ UML の語は、git の記録では 12 月 14 日に初めて出ます。けれ�
 
 12 月 18 日には、各ページに置いた印を機械で集め、一枚の図に重ねました。78 ページから、53 の概念（2 章で見たライブラリの 53 枚）と、471 本の線が集まりました。
 
-<figure class="glow-card reader-figure reader-figure--zoom"><a href="../assets/img/ai-42days-flow-p6.svg"><img src="../assets/img/ai-42days-flow-p6.svg" alt="作り方の部品図。時期 6 までに入った部品を濃く描き、この時期に入った部品を赤い枠で示す" loading="lazy"></a><figcaption>時期 6 までの部品。赤い枠はこの時期に入った部品（重ねた図）。薄い部品はまだ無い。仕分けは Claude の案。</figcaption></figure>
+<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="時期 6 までの部品"><img src="../assets/img/ai-42days-flow-p6.svg" alt="作り方の部品図。時期 6 までに入った部品を濃く描き、この時期に入った部品を赤い枠で示す" loading="lazy"><figcaption>時期 6 までの部品。赤い枠はこの時期に入った部品（重ねた図）。薄い部品はまだ無い。仕分けは Claude の案。</figcaption></figure>
 
 42 日目にそろった部品を、フローの図に重ねました。
 
-<figure class="glow-card reader-figure reader-figure--zoom"><a href="../assets/img/ai-42days-flow-parts.svg"><img src="../assets/img/ai-42days-flow-parts.svg" alt="プロジェクトデザインのフローの図を薄く敷き、作り方の部品を当たる作業の横に置いた図" loading="lazy"></a><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）。部品の置き場は Claude の読み。Claude «AI» は、フローの図に無い部品なので、実行するの横に置いた。</figcaption></figure>
+<figure class="glow-card reader-figure reader-figure--zoom" data-zoom data-zoom-title="下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）"><img src="../assets/img/ai-42days-flow-parts.svg" alt="プロジェクトデザインのフローの図を薄く敷き、作り方の部品を当たる作業の横に置いた図" loading="lazy"><figcaption>下地は「プロジェクトデザインのフロー」（2026-12-18 の版を写した）。部品の置き場は Claude の読み。Claude «AI» は、フローの図に無い部品なので、実行するの横に置いた。</figcaption></figure>
 
 42 日目に、作り方の部品は一枚の図に重なりました。
 

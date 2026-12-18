@@ -159,7 +159,7 @@ pjdhiro がここで書いているのは、人の感情を感じなくなった
 
 <a id="sb-combination"></a>境界が硬いか融けているかだけでは、そこで何が起きるかは決まりません。pjdhiro は、自分の感情のメタ認知を図にした「私の感情メタ認知（v1.4）」の中で、境界を、相手との関係と組み合わせて描いています。
 
-<figure class="glow-card reader-figure" id="sb-fig"><img src="../assets/img/self-other-boundary-emometacog-v1-4.jpg" alt="pjdhiro の図「私の感情メタ認知（v1.4）」。左に意識の座の二つの核（闘争と逃避の幅、間主観性）、中央に予測・誤差・精度・意識のゲートから気づき・名づけ・記憶へ進む流れ、右に自分で使う手順が描かれている。左下の間主観性の枠には、境界の融け具合（0 は硬い、10 は溶ける）と、相手の安全性（安心できる、できない）があり、その組み合わせが四つ書かれている。" style="width:100%;height:auto"><figcaption>pjdhiro の図「私の感情メタ認知（v1.4）」。境界の組み合わせは、左下の「間主観性」の枠にあります。</figcaption></figure>
+<figure class="glow-card reader-figure" id="sb-fig" data-zoom data-zoom-title="pjdhiro の図「私の感情メタ認知（v1.4）」"><img src="../assets/img/self-other-boundary-emometacog-v1-4.jpg" alt="pjdhiro の図「私の感情メタ認知（v1.4）」。左に意識の座の二つの核（闘争と逃避の幅、間主観性）、中央に予測・誤差・精度・意識のゲートから気づき・名づけ・記憶へ進む流れ、右に自分で使う手順が描かれている。左下の間主観性の枠には、境界の融け具合（0 は硬い、10 は溶ける）と、相手の安全性（安心できる、できない）があり、その組み合わせが四つ書かれている。" style="width:100%;height:auto"><figcaption>pjdhiro の図「私の感情メタ認知（v1.4）」。境界の組み合わせは、左下の「間主観性」の枠にあります。</figcaption></figure>
 
 図の左下の枠は、二人の人のあいだを描いています。境界の融け具合（Bnd）は、0 の「硬い」から 10 の「溶ける」までの目盛りです。相手の安全性（O_attach）は、その相手といて自分が安心できるか（secure）、そうでないか（insecure）です。その組み合わせで、図は次の四つを書いています。
 

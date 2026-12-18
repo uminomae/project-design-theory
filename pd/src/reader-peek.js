@@ -407,7 +407,8 @@
 })();
 
 /* ---------- 3. 図の拡大（2026-12-12・心の現状分析手法の見方の図） ----------
- * data-zoom の付いた図（<figure data-zoom><img …> か、リンクを持つ図をページに直に置いた <svg>）に「拡大する」ボタンを置き、押すとウィンドウいっぱいの
+ * 図は右上に拡大のボタンを置き、図そのものを押しても拡大しない（DESIGN-RULES §16・2026-12-19）。
+ * data-zoom の付いた図（<figure data-zoom><img …> か、ページに直に置いた <svg>。div などに包まれた SVG も、並んだ複数の SVG も開く）に「拡大する」ボタンを置き、押すとウィンドウいっぱいの
  * モーダルで画像を開く。見た目は HOME のデザインフローの図の「拡大する」（src/ui/design-flow.js の df-zoom）にそろえる。
  * 題は data-zoom-title。JS の無い画面にはボタンを出さない。小窓に写された図には置き直さない。
  * 図の中のリンク（概念ページのクラス図の箱 a.uml-link ほか・2026-12-19）：拡大は図を押すのでなくボタンで開くので、箱を押すとリンクへ行く。
@@ -439,7 +440,7 @@
     dlg.addEventListener('click', function (e) {
       var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
       if (!a || !shown || e.metaKey || e.ctrlKey || e.shiftKey) return;
-      var orig = shown.querySelector(':scope > svg a[href="' + a.getAttribute('href').replace(/"/g, '\\"') + '"]');
+      var orig = shown.querySelector('svg a[href="' + a.getAttribute('href').replace(/"/g, '\\"') + '"]');
       if (!orig) return;
       e.preventDefault();
       e.stopPropagation();
@@ -452,24 +453,38 @@
   }
   function open(fig, btn) {
     var src = fig.querySelector('img');
-    var svg = src ? null : fig.querySelector(':scope > svg');
+    /* 図の SVG：ボタンの中の印と、SVG の中の SVG は除く */
+    var svgs = src ? [] : Array.prototype.filter.call(fig.querySelectorAll('svg'), function (x) {
+      return !x.closest('button') && !(x.parentElement && x.parentElement.closest('svg'));
+    });
+    var svg = svgs[0] || null;
     if (!src && !svg) return;
     var d = ensure();
     var img = d.querySelector('.fig-zoom-modal__body img');
-    var old = d.querySelector('.fig-zoom-modal__body > svg');
+    var old = d.querySelector('.fig-zoom-modal__body > svg, .fig-zoom-modal__body > .fig-zoom-modal__many');
     if (old) old.remove();
     img.hidden = !src;
     if (svg) {
-      /* 直に置いた SVG は写して開く（中のリンクも押せる）。縦横の比は viewBox から取る */
-      var copy = svg.cloneNode(true);
-      copy.removeAttribute('id');
-      if (ZOOM_LINKS === 'off') {
-        Array.prototype.forEach.call(copy.querySelectorAll('a[href]'), function (x) { x.removeAttribute('href'); x.removeAttribute('aria-label'); });
+      /* ページに置いた SVG は写して開く（中のリンクも押せる）。縦横の比は viewBox から取る。並んだ SVG は並べたまま開く */
+      var copies = svgs.map(function (x) {
+        var c = x.cloneNode(true);
+        c.removeAttribute('id');
+        c.removeAttribute('style');
+        if (ZOOM_LINKS === 'off') {
+          Array.prototype.forEach.call(c.querySelectorAll('a[href]'), function (y) { y.removeAttribute('href'); y.removeAttribute('aria-label'); });
+        }
+        return c;
+      });
+      var copy = copies[0];
+      if (copies.length > 1) {
+        copy = document.createElement('div');
+        copy.className = 'fig-zoom-modal__many';
+        copies.forEach(function (c) { copy.appendChild(c); });
       }
       shown = fig;
       d.querySelector('.fig-zoom-modal__body').appendChild(copy);
-      var vb = svg.viewBox && svg.viewBox.baseVal;
-      if (vb && vb.width && vb.height) d.querySelector('.fig-zoom-modal__body').style.setProperty('--fz-ar', String(vb.width / vb.height));
+      var vb = copies.length === 1 && svg.viewBox && svg.viewBox.baseVal;
+      d.querySelector('.fig-zoom-modal__body').style.setProperty('--fz-ar', vb && vb.width && vb.height ? String(vb.width / vb.height) : '1.24');
       d.querySelector('.fig-zoom-modal__title').textContent = fig.getAttribute('data-zoom-title') || '';
       opener = btn;
       d.showModal();

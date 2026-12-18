@@ -427,7 +427,7 @@ A が有限の量で、<i>i</i> が無限小であるなら、ある意味では
 第三に、観念（idea）の迫る強さ（insistency）を考えてみよう。現在に対する過去の観念の迫る強さは、その過去の観念が遠く過去にあるほど小さくなり、過去の観念が
 訳注：この段は原文の文の途中で終わり、次の ¶65 の頭に続く。訳も ¶65 の頭「現在と重なるところまで持ち上げられるにつれて、無限大へと上がる量である」に続けて読む。
 
-<figure class="ja-figure"><img src="../assets/img/peirce-law-of-mind-1892-p550.png" alt="パースの図。横軸の左が Past（過去）、右が Future（未来）、縦軸が上に + Insistency、下に − Insistency。過去の側の曲線は、現在に近づくほど上へ立ち上がり、未来の側の曲線は、現在の近くで下へ落ち、遠ざかるほど横軸に近づく。直角双曲線のような形" width="460" loading="lazy"><figcaption>誌面 p.550 の図（初出の誌面の走査から切り出したもの）。迫る強さ（insistency）の曲線。¶65 の「図を見よ」はこの図</figcaption></figure>
+<figure class="ja-figure" data-zoom data-zoom-title="誌面 p.550 の図（初出の誌面の走査から切り出したもの）"><img src="../assets/img/peirce-law-of-mind-1892-p550.png" alt="パースの図。横軸の左が Past（過去）、右が Future（未来）、縦軸が上に + Insistency、下に − Insistency。過去の側の曲線は、現在に近づくほど上へ立ち上がり、未来の側の曲線は、現在の近くで下へ落ち、遠ざかるほど横軸に近づく。直角双曲線のような形" width="460" loading="lazy"><figcaption>誌面 p.550 の図（初出の誌面の走査から切り出したもの）。迫る強さ（insistency）の曲線。¶65 の「図を見よ」はこの図</figcaption></figure>
 
 ### ¶65　p.550–551
 

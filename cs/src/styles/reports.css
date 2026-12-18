@@ -1058,3 +1058,8 @@
     font-size: 1.2rem;
   }
 }
+
+/* 記録の窓の画像の拡大のボタン（pd の .fig-zoom と同じ形・pd/docs/DESIGN-RULES.md §16・2026-12-19） */
+.md-img-zoom { display: block; margin: 0 0 .5rem auto; min-height: 44px; padding: 0 1.1rem; border: 1px solid #cbd5e1; border-radius: 999px; background: #fff; color: #1e293b; font: inherit; font-size: .9rem; cursor: pointer; }
+.md-img-zoom:hover { background: #f1f5f9; }
+.md-img-zoom:focus-visible { outline: 3px solid #2563b8; outline-offset: 2px; }

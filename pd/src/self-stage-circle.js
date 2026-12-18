@@ -76,7 +76,7 @@
       '<div class="ssc__bar"><div class="ssc__bar-actions">' + (has3D ?
         '<button type="button" class="ssc__3d-toggle" aria-pressed="false">3Dで見る</button>' +
         '<button type="button" class="ssc__3d-front" hidden>正面に戻す</button>' : '') +
-      '<button type="button" class="ssc__zoom" aria-expanded="false">拡大して見る</button></div>' +
+      '<button type="button" class="ssc__zoom" aria-expanded="false">拡大する</button></div>' +
       (has3D ?
         '<div class="ssc__time" role="group" aria-label="時間と点群" hidden>' +
         '<button type="button" class="ssc__time-play">再生</button>' +
@@ -238,7 +238,7 @@
       if (back) { back.remove(); back = null; }
       if (place) { place.parentNode.insertBefore(root, place); place.remove(); place = null; }
       document.documentElement.style.overflow = '';
-      zoom.textContent = '拡大して見る'; zoom.setAttribute('aria-expanded', 'false');
+      zoom.textContent = '拡大する'; zoom.setAttribute('aria-expanded', 'false');
       document.removeEventListener('keydown', onKey);
       zoom.focus();
     }
