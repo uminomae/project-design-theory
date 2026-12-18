@@ -1,10 +1,15 @@
 # 心の動きを見るページ
 
+<div class="reader-lead glow-card" id="sm-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、心の働きを一つずつ見るページを集めて並べ、どこから読むかを案内しています。</p>
+<p>骨格：不安と安心と心の守りから始め、人による違いと育ち、人とのあいだと動くこと、考えることと能力へと進みます。</p>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>心は、何に反応し、どう自分を守り、どう動くのでしょうか。</p>
 
-このページは、心の働きを一つずつ見るモジュールの並びです。多くは、[Love駆動開発と呼びたいもの](love-driven-dev.html)の章から呼んでいます。一つずつ、単独で読めます。
+並べたページの多くは、[Love駆動開発と呼びたいもの](love-driven-dev.html)の章から呼んでいます。一つずつ、単独で読めます。
 
 ほかの並びは、[自我を見るページ](shelf-self.html)・[能力とは](abilities.html)・[Love と駆動源を見るページ](shelf-love.html)・[数と回転を見るページ](shelf-number.html)・[経営学と金融を見るページ](shelf-org.html)・[AI 社会の諸問題](shelf-ai-society.html)・[原典を日本語で読む](shelf-translations.html)です。
 
