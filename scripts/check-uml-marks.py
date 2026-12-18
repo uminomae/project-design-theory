@@ -29,7 +29,8 @@
 11. 知らせ（§8.2・2026-12-19）：class の印のページに、サイトの二つの «interface» の部品の印
    （<!--CP:five-stages-->・<!--CP:stage-reception-->）が無い。assoc・distinct の相手が、どのページの class の名でもない。
 12. 目次（§8.3「目次の読み方」・2026-12-19）：ナレッジタイプが目次（map）のページを Package と読み、本文（main。nav・header・
-   footer・aside を除く）からサイトのページへのリンクを中身とする。中身が 0 の目次と、どの目次にも出ないページを知らせる。
+   footer・aside を除く）からサイトのページへのリンクを中身とする（仮の読み方）。どの目次にも出ないページを知らせる。
+   リンクの無い項目は欠けでないので、中身が 0 の目次は知らせない（2026-12-19）。
 
 見るのは pd/knowledge/ の下の正本 md（READER-*.md）のうち、git が追うものと、まだ add していない新しいもの。
 """
@@ -354,17 +355,12 @@ def map_notes():
         return out
 
     maps = [x for x, (k, pl, h) in pages.items() if k == "map" and pl != "outside" and own(x)]
-    listed, empty = set(), []
+    listed = set()
     for m in maps:
-        got = members(m, pages[m][2])
-        listed |= got
-        if not got:
-            empty.append(m)
+        listed |= members(m, pages[m][2])
     orphan = [x for x, (k, pl, h) in pages.items()
               if pl not in ("outside", "vendor") and own(x) and x != "pd/index.html" and x not in listed]
     out = []
-    if empty:
-        out.append(f"§8.3：中身（本文のページへのリンク）が 0 の目次 {len(empty)} 枚：{short(empty)}")
     if orphan:
         out.append(f"§8.3：どの目次の中身にも出ないページ {len(orphan)} 枚：{short(orphan)}")
     return out
