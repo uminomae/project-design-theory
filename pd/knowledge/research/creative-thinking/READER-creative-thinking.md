@@ -40,6 +40,50 @@
 
 <!--PART:第一部|創造的思考の定義と研究-->
 
+## 創造的思考は、どう定義されてきたか
+
+<!--OPEN-->
+
+<a id="ct-sayings"></a>創造的思考や創造性は、心理学・教育の調査・事典・経済の報告で、それぞれに定義されてきました。下の表は、読んだ原典から、何として言われてきたかを並べたものです。「何として言ったか」の列は、原典の言葉をこのページが短くしたものです。
+
+<div class="tablefit cols-2">
+
+| 誰が・どこで | 何として言ったか |
+|---|---|
+| ギルフォード、アメリカ心理学会の会長講演「創造性」（1950 年） | 創造性は、狭い意味では、創造的な人に最も特徴的な能力。問題への感受性や、新しい考えを持つことなどを、測るべき能力の仮説に立てた |
+| トーランス『教室の創造性』（1977 年） | 問題や情報の欠け目を感じ取り、考えや仮説を立て、それを試して直し、結果を伝える過程 |
+| アマビール、創造性の構成要素の理論の解説（2012 年） | 開かれた課題に対して、新しく、しかも適切な反応・産物・解決を生み出すこと。いまの学術の理論はみな、新しさと適切さの組み合わせという定義に拠る |
+| ボーデン「創造性の計算機モデル」（2009 年） | 新しく、しかも価値のある考えを生み出す能力。新しさには、生み出した本人にとって新しいものと、歴史上初めてのものがある |
+| アメリカ心理学会『心理学辞典』の項「創造的思考」 | どの領域でも、新しい発明・解決・総合に至る心の過程。すでにある要素を使っても、そのあいだに新しい関係を作る |
+| 『日本大百科全書』の項「創造的思考」（梅本尭夫） | 問題に直面したときに、新しくて有意義な着想を生み出す思考。過去の着想をふたたび想起する再生的思考と対にする |
+| 『ブリタニカ国際大百科事典 小項目事典』の項「創造的思考」 | 創作や発明・発見に典型的にみられる、質の高い課題解決の過程。課題そのものを設定し規定する過程も含めて考える |
+| 世界経済フォーラム、スキルの分類の白書（2021 年） | 想像によって新しい考えや概念を生み出す力。存在しないものを思い描く力 |
+| OECD、PISA 2022 の枠組み（2023 年） | 考えを生み、評価し、よりよくすることに、実りある形で取り組む力。より広い創造性と深く関わりながら、創造的な仕事に要る認知の過程を指す |
+
+</div>
+
+並べてみると、言い方は、人の能力として言うもの（ギルフォード・ボーデン・世界経済フォーラム）、過程として言うもの（トーランス・心理学辞典・二つの事典）、産物を生み出すこととして言うもの（アマビール）に分かれるように見えます（このページの読み）。トーランスは、創造性がふつう、過程か産物のどちらかで定義され、ときには人格や環境の条件で定義されてきた、と書いています。分かれ方はあっても、多くの言い方は、新しさと、役に立つ・価値がある・適切だという、もう一つの条件を組みにしています。PISA は、創造的思考を、創造性より狭く、日常の「小さな c」の創造性にそろえた、と書いています。
+<!--UML:genset 言い方 | ギルフォード・トーランス・アマビール・ボーデン・心理学辞典・日本の事典・世界経済フォーラム・PISA-->
+<!--UML:constraint 能力・過程・産物のどれか一つに定義が決まっていると読まない-->
+
+<details><summary>詳しく — 原文の鍵の文</summary>
+
+- ギルフォード（1950）p.444：「In its narrow sense, creativity refers to the abilities that are most characteristic of creative people.」p.451：「there are probably individual differences in a variable that may be called sensitivity to problems.」p.452：「The creative person has novel ideas.」
+- トーランス（1977）p.6：「The author has chosen to define creativity as the process of sensing problems or gaps in information, forming ideas or hypotheses, testing and modifying these hypotheses, and communicating the results.」同じ段：「Creativity has usually been defined in terms of either a process or a product and at times has also been defined in terms of a certain kind of personality or environmental condition.」
+- アマビール（2012）PDF の p.3：「Creativity is the production of a novel and appropriate response, product, or solution to an open-ended task.」PDF の p.7：「all contemporary scholarly theories of creativity rely on the definition of creativity as a combination of novelty and appropriateness.」
+- ボーデン（2009）p.24：「Creativity can be defined as the ability to generate novel, and valuable, ideas.」「A psychological novelty, or P-creative idea, is one that's new to the person who generated it.」
+- アメリカ心理学会『心理学辞典』「creative thinking」：「the mental processes leading to a new invention, solution, or synthesis in any area. A creative solution may use preexisting elements (e.g., objects, ideas) but creates a new relationship between them.」
+- 世界経済フォーラム（2021）p.19：「Creative Thinking: Capacity to bring a new idea or concept into existence through imagination and to imagine something that does not exist.」
+- PISA 2022 の枠組み p.144：「While closely related to the broader construct of creativity, creative thinking refers to the cognitive processes required to engage in creative work.」「PISA defines creative thinking as "the competence to engage productively in the generation, evaluation and improvement of ideas that can result in original and effective solutions, advances in knowledge and impactful expressions of imagination".」
+
+</details>
+
+<details><summary>出典</summary>
+
+出典：Guilford, J. P. (1950) "[Creativity](https://doi.org/10.1037/h0063487)", *American Psychologist* 5(9):444–454（図書館の雑誌の走査で本文照合済。写しは出版社のものでないので、リンクは DOI だけにした。pp.444・451・452）／Torrance, E. P. (1977) *Creativity in the Classroom: What Research Says to the Teacher*. National Education Association（[米国教育省の文献データベース ERIC の ED132593](https://files.eric.ed.gov/fulltext/ED132593.pdf) で本文照合済。p.6）／Amabile, T. M. (2012) "[Componential Theory of Creativity](https://www.hbs.edu/ris/Publication%20Files/12-096.pdf)", Harvard Business School Working Paper 12-096（ハーバード・ビジネス・スクールの公開の版で本文照合済。PDF の pp.3・7）／Boden, M. A. (2009) "Computer Models of Creativity", *AI Magazine* 30(3):23–34（[Internet Archive に残る出版社の版](http://web.archive.org/web/20220520135524/https://ojs.aaai.org/index.php/aimagazine/article/download/2254/2100)で本文照合済。p.24）／"[creative thinking](https://dictionary.apa.org/creative-thinking)", *APA Dictionary of Psychology*（アメリカ心理学会の公開の頁。本文照合済）／梅本尭夫「[創造的思考](https://kotobank.jp/word/創造的思考-89527)」、『日本大百科全書』と、同じ頁の『ブリタニカ国際大百科事典 小項目事典』（コトバンク。本文照合済）／World Economic Forum (2021) *Building a Common Language for Skills at Work: A Global Taxonomy*（[Internet Archive に残る世界経済フォーラムの PDF](http://web.archive.org/web/20220508100156/https://www3.weforum.org/docs/WEF_Skills_Taxonomy_2021.pdf) で本文照合済。p.19）／OECD (2023) *PISA 2022 Assessment and Analytical Framework*, 第 4 章（[OECD の公開の PDF](https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/08/pisa-2022-assessment-and-analytical-framework_a124aec8/dfe0bf9c-en.pdf) で本文照合済。p.144）。訳は Claude。
+
+</details>
+
 ## 仕事のスキルとしての、創造的思考
 
 <!--OPEN-->
