@@ -169,7 +169,10 @@
     "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
     "https://uminomae.github.io/project-design-theory/reader/site-dita.html",
     "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-game-world.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-grimoire.html",
     "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
     "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/society-stages.html",
@@ -1907,7 +1910,6 @@
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-love.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
    "calls": [
@@ -5615,19 +5617,21 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.083",
+   "version": "1.084",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/c4-model.html",
-    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/dita.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-type.html",
     "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
     "https://uminomae.github.io/project-design-theory/reader/site-dita.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-game-world.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-grimoire.html",
     "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
     "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
     "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
     "https://uminomae.github.io/project-design-theory/reader/uml.html"
@@ -5821,7 +5825,10 @@
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
     "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
     "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-game-world.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-grimoire.html",
     "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
     "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/society-stages.html",
@@ -5911,6 +5918,58 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/site-game-world.html",
+   "path": "pd/reader/site-game-world.html",
+   "title": "このサイトをゲームワールドモデルで読む | Project Design",
+   "lang": "ja",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "docs",
+   "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
+   ],
+   "adapts": {
+    "hub": "ゲームワールドモデルの名前で読む",
+    "members": [
+     "ゲームワールドモデル",
+     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
+    ]
+   }
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/site-grimoire.html",
+   "path": "pd/reader/site-grimoire.html",
+   "title": "このサイトを魔導書で読む | Project Design",
+   "lang": "ja",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "docs",
+   "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
+   ],
+   "adapts": {
+    "hub": "魔導書の名前で読む",
+    "members": [
+     "魔導書のたとえ",
+     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
+    ]
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-knowledge-type.html",
    "path": "pd/reader/site-knowledge-type.html",
    "title": "ナレッジタイプ：ページをコードの部品にたとえる | Project Design",
@@ -5929,6 +5988,37 @@
     "https://uminomae.github.io/project-design-theory/reader/knowledge-type.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
    ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
+   "path": "pd/reader/site-multiview.html",
+   "title": "このサイトを複眼で読む | Project Design",
+   "lang": "ja",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "docs",
+   "authorship": "claude-own",
+   "ditaType": "pdSiteGuide",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-game-world.html",
+    "https://uminomae.github.io/project-design-theory/reader/three-axes.html"
+   ],
+   "adapts": {
+    "hub": "このサイトを複眼で読む",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
+     "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
+     "https://uminomae.github.io/project-design-theory/reader/site-uml.html",
+     "https://uminomae.github.io/project-design-theory/reader/site-dita.html"
+    ]
+   }
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-uml.html",

@@ -667,45 +667,66 @@ PAGES = [
         "flow",
     ),
     (
-        # プロジェクトデザインとは（工事中・noindex）。概論から分けた部品（2026-12-19）
+        # プロジェクトデザインとは（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/what-is-project-design/READER-what-is-project-design.md",
         ROOT / "scripts/reader-what-is-project-design-template.html",
         ROOT / "reader/what-is-project-design.html",
         "flow",
     ),
     (
-        # プロジェクトの語は、どこで取り違えられるか（工事中・noindex）。概論から分けた部品（2026-12-19）
+        # プロジェクトの語は、どこで取り違えられるか（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/project-word-misreadings/READER-project-word-misreadings.md",
         ROOT / "scripts/reader-project-word-misreadings-template.html",
         ROOT / "reader/project-word-misreadings.html",
         "flow",
     ),
     (
-        # 知識の境目とは（工事中・noindex）。概論から分けた部品（2026-12-19）
+        # 知識の境目とは（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/knowledge-boundaries/READER-knowledge-boundaries.md",
         ROOT / "scripts/reader-knowledge-boundaries-template.html",
         ROOT / "reader/knowledge-boundaries.html",
         "flow",
     ),
     (
-        # 境界物とは（工事中・noindex）。概論から分けた部品（2026-12-19）
+        # 境界物とは（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/boundary-objects/READER-boundary-objects.md",
         ROOT / "scripts/reader-boundary-objects-template.html",
         ROOT / "reader/boundary-objects.html",
         "flow",
     ),
     (
-        # 何が失われないかを先に伝える（工事中・noindex）。概論から分けた部品（2026-12-19）
+        # 何が失われないかを先に伝える（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/loss-first/READER-loss-first.md",
         ROOT / "scripts/reader-loss-first-template.html",
         ROOT / "reader/loss-first.html",
         "flow",
     ),
     (
-        # クック＝グロイターの段階の記述（工事中・noindex）。概論から分けた部品（2026-12-19）
+        # クック＝グロイターの段階の記述（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/stage-descriptions/READER-stage-descriptions.md",
         ROOT / "scripts/reader-stage-descriptions-template.html",
         ROOT / "reader/stage-descriptions.html",
+        "flow",
+    ),
+    (
+        # このサイトを魔導書で読む（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
+        ROOT / "knowledge/research/site-about/READER-site-grimoire.md",
+        ROOT / "scripts/reader-site-grimoire-template.html",
+        ROOT / "reader/site-grimoire.html",
+        "flow",
+    ),
+    (
+        # このサイトをゲームワールドモデルで読む（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
+        ROOT / "knowledge/research/site-about/READER-site-game-world.md",
+        ROOT / "scripts/reader-site-game-world-template.html",
+        ROOT / "reader/site-game-world.html",
+        "flow",
+    ),
+    (
+        # このサイトを複眼で読む（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
+        ROOT / "knowledge/research/site-about/READER-site-multiview.md",
+        ROOT / "scripts/reader-site-multiview-template.html",
+        ROOT / "reader/site-multiview.html",
         "flow",
     ),
     (

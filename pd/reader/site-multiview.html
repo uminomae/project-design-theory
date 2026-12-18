@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/site-multiview.html を直接編集しないでください。
+  正本:   knowledge/research/site-about/READER-site-multiview.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="docs">
+    <meta name="pd-knowledge-authorship" content="claude-own">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="pdSiteGuide">
+    <meta name="pd-dita-note" content="読む：pdSiteGuide：四つの見方（ナレッジタイプ・C4・UML・DITA）の答えと、並べて分かること二つ、pjdhiro の三つの読み（設計図書・PM への武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方の表">
+    <meta name="pd-adapts-hub" content="このサイトを複眼で読む">
+    <meta name="pd-adapts-members" content="reader/site-architecture.html | reader/site-c4.html | reader/site-uml.html | reader/site-dita.html">
+    <title>このサイトを複眼で読む | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/site-multiview.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。">
+    <meta property="og:title" content="このサイトを複眼で読む">
+    <meta property="og:description" content="このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/site-multiview.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="このサイトを複眼で読む">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-19">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "このサイトを複眼で読む",
+          "description": "このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。",
+          "keywords": "複眼, 四つの見方, ナレッジタイプ, C4, UML, DITA, 設計図書, ゲームワールドモデル, 自我の発達段階, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-multiview.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-19",
+          "dateModified": "2026-12-19",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "このサイトのページの種類"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「このサイトを複眼で読む」のページです（工事中）。このサイトを四つの見方（ナレッジタイプ・C4・UML・DITA）で描いた答えを並べると分かること（種類の偏りの重なりと、一枚に一つの種類を当てる分け方の限り）と、pjdhiro の三つの読み（設計図書・プロジェクトマネージャーへの武器供給・ゲームワールドモデル）、発達の段階ごとの読まれ方と使える所をまとめるページ。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-multiview.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。
+            </div>
+            <header class="reader-hero" id="overview">
+                <h1>このサイトを複眼で読む <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">四つの見方と三つの読みを並べて分かること</p>
+            </header>
+            <article class="reader-article prose-block">
+<!-- 工事中（2026-12-19）。reader/site-multiview.html に組み立てる（noindex）。種類はアダプタ（adapter）。「このサイトのページの種類」の章を、言葉を変えずに移した（設計書 §8.3 の組み直しの手順・三枚目）。図の向きの語（「上の」）だけ、元のページの名に替えた。 -->
+
+<div class="reader-lead glow-card" id="site-multiview-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>「<a href="site-architecture.html">このサイトのページの種類</a>」の四つの見方（ナレッジタイプ・C4・UML・DITA）と、pjdhiro の三つの読みを並べると、一つの見方だけでは見えないことが分かります。このページは、その並びと、発達の段階ごとの読まれ方をまとめます。</p>
+</div>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一つに丸めない：まとめの章の三つの側（作る側・使う側・住む側）と、段階ごとの持ち帰りは、偏りの違う別々の見方として置いています。<a href="three-axes.html">三つの軸で照らす</a>（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ための並べ方です。どれか一つに寄せて、設計の文書、PM の道具集、ゲームのたとえ、とだけ読まないでください。一つの平均に押し込まず、あいだの緊張を保ったまま、推論に使ってください。</li></ul></details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="複眼で読むと分かること"><summary><h2 class="sec-h2">複眼で読むと分かること</h2></summary><div class="secbody">
+<p>四つの見方は、それぞれ次のように答えました。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>見方</th>
+<th>このサイトで</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="見方">ナレッジタイプ</td>
+<td data-label="このサイトで">ページの多くは語の意味を書くライブラリで、手順を書くやり方は少ない。</td>
+</tr>
+<tr>
+<td data-label="見方">C4</td>
+<td data-label="このサイトで">中身の知識ベースは、手元・GitHub Pages・読み手の LLM の三か所に置かれる。</td>
+</tr>
+<tr>
+<td data-label="見方">UML</td>
+<td data-label="このサイトで">原稿から作るページの半分を超えるページが、二つ以上の面（概念・やり方・アダプタなど）にまたがって働く。</td>
+</tr>
+<tr>
+<td data-label="見方">DITA</td>
+<td data-label="このサイトで">一枚の中身は、語の説明・原典の訳・問いを立てて探る型が多い。</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-site-multiview-uml-props" data-peek hidden><summary>四つの見方の約束の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
+<li>約束（«interface»）の名：「このサイトを複眼で読む」</li>
+<li>操作：「このサイトで」</li>
+<li>約束を満たすもの：「ナレッジタイプ」「C4」「UML」「DITA」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>四つの見方の約束の図</b> <a class="info-i" href="#fig-site-multiview-uml-props" aria-label="四つの見方の約束の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-site-multiview-uml" data-zoom data-zoom-title="四つの見方の約束の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="このサイトを複眼で読む約束と、それを満たす四つの見方の図。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="380" y="20" width="440" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">このサイトを複眼で読む</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">このサイトで()</text>
+<path d="M165.0,250 L600.0,136" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="40.0" y="250" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="165.0" y="285" font-size="18" text-anchor="middle" fill="#0f172a">ナレッジタイプ</text>
+<path d="M455.0,250 L600.0,136" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="330.0" y="250" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="285" font-size="18" text-anchor="middle" fill="#0f172a">C4</text>
+<path d="M745.0,250 L600.0,136" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="620.0" y="250" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745.0" y="285" font-size="18" text-anchor="middle" fill="#0f172a">UML</text>
+<path d="M1035.0,250 L600.0,136" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="910.0" y="250" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1035.0" y="285" font-size="18" text-anchor="middle" fill="#0f172a">DITA</text>
+<path d="M590.0,136 L600.0,120 L610.0,136 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="350" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>このサイトを複眼で読む約束と、それを満たす四つの見方（表から描いた図）</figcaption>
+</figure>
+
+<p>並べると、一つの見方だけでは見えないことが二つ分かります。</p>
+<p>一つは、偏りの重なりです。DITA の語の説明と原典の訳が多いことは、ナレッジタイプのライブラリが多いことを、中身の形の側から見たものかもしれません。</p>
+<p>もう一つは、分け方の限りです。ナレッジタイプと DITA は、一枚に一つの種類や型を当てます。UML で見ると、半分を超えるページが二つ以上の面で働いています。一枚に当てた一つの種類は、そのページの主な働きです。ほかの働きは、その数には出てきません。</p>
+<p>読み方：どの読みで持ち帰っても、かまいません。pjdhiro は、どれも正解だと見ています。</p>
+<p>pjdhiro は、この repo を、三つの向きから読みます。三つの名前は pjdhiro の言葉で、説明は Claude の読みです。</p>
+<ul>
+<li>設計図書：作る側（設計者）から見た読みです。このサイトというシステムが、どんな部品でできて、どうつながるかを描きます。「<a href="site-architecture.html">このサイトのページの種類</a>」の四つの見方の図が、これに当たります。</li>
+<li>プロジェクトマネージャーへの武器供給：使う側（プロジェクトマネージャー）から見た読みです。読んだ人が、自分のプロジェクトで手に取れる道具の棚です。</li>
+<li>ゲームワールドモデル：住む側（全員）から見た読みです。「<a href="site-game-world.html">このサイトをゲームワールドモデルで読む</a>」の図が、これに当たります。</li>
+</ul>
+<p>見方によって、この repo は三つのシステムの働きを同時に包んでいます。</p>
+<p>発達の段階ごとに、四つの見方とたとえがどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="developmental-stages.html">自我の発達段階とは</a>」の表によります。中の二列は Claude の推測です。どの段階の読みも、そのまま使えます。</p>
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>どう読みそうか</th>
+<th>その読みで使える所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">衝動（2）</td>
+<td data-label="どう読みそうか">図や語が多いので、いま自分に役立つ所があるかで拾い読みする</td>
+<td data-label="その読みで使える所">目についた図や語を一つ覚えておくと、あとで別のページへの入口になる</td>
+</tr>
+<tr>
+<td data-label="段階">自己保護（2/3）</td>
+<td data-label="どう読みそうか">どのページを使えば得をするか、近道はどこかを探して読む</td>
+<td data-label="その読みで使える所">やり方のページを、すぐ手に取れる道具の棚として使える</td>
+</tr>
+<tr>
+<td data-label="段階">順応（3）</td>
+<td data-label="どう読みそうか">ページの種類の分け方を、決まった型として受け取る。設計の語や二つのたとえを、場にそぐわないと感じることもある</td>
+<td data-label="その読みで使える所">種類の表や辞書の表を、ページを探すときの対応表として、そのまま使える</td>
+</tr>
+<tr>
+<td data-label="段階">専門家（3/4）</td>
+<td data-label="どう読みそうか">C4・UML・DITA の本来の描き方と比べ、このサイトへの当てはめ方の粗さを見る</td>
+<td data-label="その読みで使える所">図は設計の語のまま描いてあるので、元の描き方と照らして確かめられる</td>
+</tr>
+<tr>
+<td data-label="段階">達成者（4）</td>
+<td data-label="どう読みそうか">このサイトが何の役に立つかで読み、使える道具とその説明書を探す</td>
+<td data-label="その読みで使える所">やり方・ライブラリ・テストコードを、自分のプロジェクトの道具・説明書・点検として使える</td>
+</tr>
+<tr>
+<td data-label="段階">多元（4/5）</td>
+<td data-label="どう読みそうか">四つの見方と二つのたとえを、どれも等しく成り立つ見方として並べて楽しむ</td>
+<td data-label="その読みで使える所">同じ repo が、見る側によって別のシステムに見えることを確かめる例として使える</td>
+</tr>
+<tr>
+<td data-label="段階">戦略家（5）</td>
+<td data-label="どう読みそうか">四つの見方と三つの読みを、一つの設計にどう組み合わせるかで読む</td>
+<td data-label="その読みで使える所">図どうしの対応をたどり、サイト全体の地図として使える</td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（5/6）</td>
+<td data-label="どう読みそうか">たとえも図も、言葉で切った部分の切り口として読む</td>
+<td data-label="その読みで使える所"><a href="three-axes.html">三つの軸で照らす</a>（互いに遠い三つの見方から照らし、三つが引き合う所として指すこと）ための材料になる。言葉では記述できないものを、切り口のあいだの緊張を保ったまま指せる</td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ（6）</td>
+<td data-label="どう読みそうか">四つの見方も、たとえも、ほかの段階の読みも、一つの全体の中にあるものとして、見守るように読む。どれか一つを正しいと選ばない</td>
+<td data-label="その読みで使える所">どの読みも、同じ一つの repo の別の顔として、そのまま受け取れる</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページは、「<a href="site-architecture.html">このサイトのページの種類</a>」から、章「まとめ：複眼で読むと分かること」を言葉を変えずに移したものです（2026-12-19）。文責は Claude です。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="site-architecture.html">このサイトのページの種類</a> ・
+                <a href="site-grimoire.html">このサイトを魔導書で読む</a> ・
+                <a href="site-game-world.html">このサイトをゲームワールドモデルで読む</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
