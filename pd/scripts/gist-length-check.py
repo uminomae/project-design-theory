@@ -16,7 +16,7 @@
 
 さらに gist.md §2・§3 の二つを当てる（2026-12-19）。
 - 四つの要素：メタ情報（札なし）・「問い：」・答えの札・「骨格：」の段がそろっているか。
-  メタ情報には、ページのプロパティから決まる種類の名と含むもの（gist_meta.py）が入っているか。棚（map）は問いと答えを置かないので、骨格だけを見る。
+  あわせて、ざっくりに種類の名だけの言い方（テストのページ・アダプタのページ・標準ライブラリ など）が無いかも見る。棚（map）は問いと答えを置かないので、骨格だけを見る。
 - 概要よりコンパクト：ざっくりの問い・答え（札を除く）が、概要の「問い」「今の答え」より短いか。概要にその欄が無いページは見ない。
   答えは同じ長さも詰めていないと見て、短いときだけ通す。問いは同じ文でよいので、同じ長さまでを通す。
 """
@@ -28,7 +28,9 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gist_meta import kind_of  # noqa: E402
+
+# 読者が誤解する、種類の名だけの言い方。ざっくりには書かない（gist.md §5・2026-12-19）
+JARGON = ("テストのページ", "テストコード", "アダプタのページ", "標準ライブラリ", "自作ライブラリ", "外部ライブラリ", "ナレッジタイプ", "概念ページ")
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "reader")
 
@@ -90,12 +92,9 @@ def four_elements(paras, kind, text=""):
     if not paras or any(paras[0].startswith(l) for l in (Q_LABEL, SKELETON) + LABELS):
         missing.append("メタ情報")
     else:
-        main, also = kind_of(text)
-        if main and main not in paras[0]:
-            missing.append(f"メタ情報の種類「{main}」")
-        lack_also = [a for a in also if a not in paras[0]]
-        if lack_also:
-            missing.append(f"メタ情報の含むもの「{'・'.join(lack_also)}」")
+        bad = [j for j in JARGON if j in "".join(paras)]
+        if bad:
+            missing.append(f"種類の名だけの言い方「{'・'.join(bad)}」")
     if kind != "map":
         if not any(p.startswith(Q_LABEL) for p in paras):
             missing.append("問い")

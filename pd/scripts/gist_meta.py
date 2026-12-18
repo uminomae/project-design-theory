@@ -1,5 +1,8 @@
 # -*- coding: utf-8 -*-
-"""「ざっくりいうと」のメタ情報の一文に入れる、ページの種類の名を、ページのプロパティ（head の meta の印）から決める。
+"""「ざっくりいうと」のメタ情報の一文を書くための手がかりを、ページのプロパティ（head の meta の印）から出す。
+
+出すのは種類の名でなく、そのページが何をしているかの言い方の手がかり。一文は、題材とページの中身に合わせて、
+地の文で書く（「テストのページ」「アダプタのページ」のような名を書かない。名だけでは読者が誤解するため・2026-12-19）。
 
 docs/rules/gist.md §5 の表を、ここで機械にする（2026-12-19）。
 - 主な種類：ナレッジタイプ（pd-knowledge-type）と DITA の型（pd-dita-type）から、読者の言葉の名を一つ決める。
@@ -7,7 +10,7 @@ docs/rules/gist.md §5 の表を、ここで機械にする（2026-12-19）。
   種類が一つに決まらないページ（概念の説明に、やり方や記録やテストを含むなど）を、日本語で「〜も含みます」と書けるようにする。
 表の小さなもの（reference・pdGuideMap のリンク集）は、ページの種類を変えないので含むものに数えない。
 
-  python3 -I pd/scripts/gist_meta.py            # ページごとに、主な種類と含むもの
+  python3 -I pd/scripts/gist_meta.py            # ページごとに、主な働きと、ほかに含む働きの手がかり
   python3 -I pd/scripts/gist_meta.py anshin     # 一枚だけ
 """
 import glob
@@ -17,33 +20,34 @@ import sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "reader")
 
-# ナレッジタイプの読者向けの名。std-lib と、DITA が用語・概念の own-lib・ext-lib は「概念ページ」
+# ナレッジタイプごとの、何をしているページかの手がかり。std-lib と、DITA が用語・概念の own-lib・ext-lib は語の定義
 KIND = {
-    "std-lib": "概念ページ",
-    "own-lib": "読み物",
-    "ext-lib": "外の論を紹介するページ",
-    "adapter": "アダプタのページ",
-    "test": "テストのページ",
-    "proc": "やり方のページ",
-    "map": "目次",
-    "log": "記録",
+    "std-lib": "〇〇という語が何を指すかを、出典から定義する",
+    "own-lib": "問いを立てて、このサイトの見方で答える",
+    "ext-lib": "外の論（誰の、何の論か）を紹介する",
+    "adapter": "二つのもの（元と先）を掛け合わせて読み替える",
+    "test": "ある物差しを、何かに当てて確かめた結果を示す",
+    "proc": "誰が・何を・どのようにするかのやり方を書く",
+    "map": "〜を並べて、どこから読むかを案内する",
+    "log": "〜の出来事を、順にたどって記録する",
 }
+DEFINE = "〇〇という語が何を指すかを、出典から定義する"
 CONCEPT_DITA = {"pdTerm", "concept"}
 
 # 含むものに数える DITA の型と、その名
 INNER = {
-    "concept": "概念の説明",
-    "pdTerm": "概念の説明",
-    "pdInquiry": "問いを立てて答える読み物",
-    "pdPractice": "やり方",
-    "task": "やり方",
-    "pdRecord": "記録",
-    "glossgroup": "用語の説明",
-    "pdCatalog": "一覧",
-    "pdTranslation": "原典の訳",
-    "pdSurvey": "調べて当てたテストの結果",
-    "pdSiteGuide": "サイトの案内",
-    "pdFrameworkMap": "枠組みとの対応",
+    "concept": "語の意味を説明する",
+    "pdTerm": "語の意味を説明する",
+    "pdInquiry": "問いを立てて答える",
+    "pdPractice": "どうするかのやり方を書く",
+    "task": "どうするかのやり方を書く",
+    "pdRecord": "出来事を順に記録する",
+    "glossgroup": "このページの言葉を一つずつ定義する",
+    "pdCatalog": "〜を一覧に並べる",
+    "pdTranslation": "原典を訳す",
+    "pdSurvey": "物差しを当てて調べた結果を示す",
+    "pdSiteGuide": "このサイトを案内する",
+    "pdFrameworkMap": "外の枠組みの項目に、このサイトのページを当てる",
 }
 
 
@@ -56,7 +60,7 @@ def kind_of(text):
     """(主な種類の名, 含むものの名の並び)。種類の外のページは (None, [])。"""
     kt, dt, note = meta(text, "pd-knowledge-type"), meta(text, "pd-dita-type"), meta(text, "pd-dita-note")
     if kt in ("ext-lib", "own-lib") and dt in CONCEPT_DITA:
-        main = "概念ページ"
+        main = DEFINE
     else:
         main = KIND.get(kt)
     if main is None:
@@ -68,7 +72,7 @@ def kind_of(text):
         tokens.insert(0, dt)
     for t in tokens:
         n = INNER.get(t)
-        if n and n not in also and not (n == "概念の説明" and main == "概念ページ") and n not in main and not (n.startswith("調べて当てたテスト") and main == "テストのページ"):
+        if n and n not in also and not (n == "語の意味を説明する" and main == DEFINE) and n != main and not (t == "pdSurvey" and main == KIND["test"]) and not (t in ("pdPractice", "task") and main == KIND["proc"]):
             also.append(n)
     return main, also
 
@@ -77,7 +81,7 @@ def phrase(text):
     main, also = kind_of(text)
     if main is None:
         return ""
-    return main + (f"（{'・'.join(also)}も含みます）" if also else "")
+    return main + (f" ／ ほかに：{'・'.join(also)}" if also else "")
 
 
 def main():
