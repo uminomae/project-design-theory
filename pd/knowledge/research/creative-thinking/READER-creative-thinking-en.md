@@ -1,5 +1,5 @@
 # What Is Creative Thinking?
-<!--English edition of READER-creative-thinking.md, translated by Claude (2026-12-14). pjdhiro's words are those already published on the Japanese page, translated by Claude. Links to pages without an English edition point to the Japanese page and say (in Japanese).-->
+<!--English edition of READER-creative-thinking.md, translated by Claude (2026-12-14; the chapter on how creative thinking has been defined added 2026-12-18). pjdhiro's words are those already published on the Japanese page, translated by Claude. Links to pages without an English edition point to the Japanese page and say (in Japanese).-->
 
 <div class="reader-lead glow-card" id="ct-gist"><span class="reader-lead__label">In short</span>
 <p>The World Economic Forum names "creative thinking" as one of the skills that will be core in 2032. pjdhiro said they wanted to set the general definition and the research on it side by side with what Love-Driven Development may relate to.</p>
@@ -31,6 +31,48 @@ PISA 2022, an international assessment of students, defines creative thinking as
 A guide to the separate pages that look at thinking, reasoning and the abilities of the mind one at a time is in "[What has been counted as the abilities of the brain](cognitive-abilities.html)" (in Japanese). The list of pages on abilities is in "[What Are Abilities?](abilities.html)" (in Japanese).
 
 <!--PART:Part 1|The definition of creative thinking, and the research on it-->
+
+## How creative thinking has been defined
+
+<!--OPEN-->
+
+<a id="ct-sayings"></a>Creative thinking and creativity have each been defined in psychology, in international student assessments, in encyclopaedias and in economic reports. The table below sets out what they have been said to be, from the original sources that were read. The column "What it was said to be" is the original wording shortened by this page.
+
+<div class="tablefit cols-2">
+
+| Who, and where | What it was said to be |
+|---|---|
+| Guilford, "Creativity", an address as APA president (1950) | In its narrow sense, creativity is the abilities most characteristic of creative people. He set up sensitivity to problems and having novel ideas, among others, as hypotheses about abilities to be measured |
+| Torrance, *Creativity in the Classroom* (1977) | The process of sensing problems or gaps in information, forming ideas or hypotheses, testing and modifying them, and communicating the results |
+| Amabile, "Componential Theory of Creativity" (2012) | The production of a response, product or solution to an open-ended task that is novel and also appropriate. All contemporary scholarly theories rely on the definition as a combination of novelty and appropriateness |
+| Boden, "Computer Models of Creativity" (2009) | The ability to generate ideas that are novel and also valuable. Novelty includes what is new to the person who generated it, and what is new for the first time in history |
+| *APA Dictionary of Psychology*, the entry "creative thinking" | The mental processes leading to a new invention, solution or synthesis in any area. Even when it uses existing elements, it creates a new relationship between them |
+| *Nihon Daihyakka Zensho* (Encyclopedia Nipponica), the entry "creative thinking" (Umemoto Takao) | Thinking that produces new and meaningful ideas when faced with a problem. It is paired with reproductive thinking, which recalls past ideas again |
+| *Britannica International Encyclopaedia, Micropaedia* (Japanese), the entry "creative thinking" | A high-quality process of solving tasks, typically seen in creation, invention and discovery. It is considered to include the process of setting and defining the task itself |
+| World Economic Forum, white paper on a skills taxonomy (2021) | The capacity to bring a new idea or concept into existence through imagination, and to imagine something that does not exist |
+| OECD, framework for PISA 2022 (2023) | The competence to engage productively in generating, evaluating and improving ideas. While closely related to the broader construct of creativity, it refers to the cognitive processes required for creative work |
+
+</div>
+
+Set side by side, the definitions seem to divide into those that speak of an ability of a person (Guilford, Boden, the World Economic Forum), those that speak of a process (Torrance, the APA dictionary, the two encyclopaedias), and one that speaks of producing something (Amabile) (Claude's reading). Torrance writes that creativity has usually been defined in terms of either a process or a product, and at times in terms of a kind of personality or environmental condition. Though they divide in this way, many of the definitions pair novelty with a second condition: being useful, valuable or appropriate. PISA writes that it set creative thinking narrower than creativity, aligned with the everyday "little c" creativity.
+
+<details><summary>More — key sentences of the original</summary>
+
+- Guilford (1950) p.444: "In its narrow sense, creativity refers to the abilities that are most characteristic of creative people." p.451: "there are probably individual differences in a variable that may be called sensitivity to problems." p.452: "The creative person has novel ideas."
+- Torrance (1977) p.6: "The author has chosen to define creativity as the process of sensing problems or gaps in information, forming ideas or hypotheses, testing and modifying these hypotheses, and communicating the results." In the same paragraph: "Creativity has usually been defined in terms of either a process or a product and at times has also been defined in terms of a certain kind of personality or environmental condition."
+- Amabile (2012) p.3 of the PDF: "Creativity is the production of a novel and appropriate response, product, or solution to an open-ended task." p.7 of the PDF: "all contemporary scholarly theories of creativity rely on the definition of creativity as a combination of novelty and appropriateness."
+- Boden (2009) p.24: "Creativity can be defined as the ability to generate novel, and valuable, ideas." "A psychological novelty, or P-creative idea, is one that's new to the person who generated it."
+- *APA Dictionary of Psychology*, "creative thinking": "the mental processes leading to a new invention, solution, or synthesis in any area. A creative solution may use preexisting elements (e.g., objects, ideas) but creates a new relationship between them."
+- World Economic Forum (2021) p.19: "Creative Thinking: Capacity to bring a new idea or concept into existence through imagination and to imagine something that does not exist."
+- PISA 2022 framework p.144: "While closely related to the broader construct of creativity, creative thinking refers to the cognitive processes required to engage in creative work." "PISA defines creative thinking as "the competence to engage productively in the generation, evaluation and improvement of ideas that can result in original and effective solutions, advances in knowledge and impactful expressions of imagination"."
+
+</details>
+
+<details><summary>Sources</summary>
+
+Sources: Guilford, J. P. (1950) "[Creativity](https://doi.org/10.1037/h0063487)", *American Psychologist* 5(9):444–454 (full text checked against a library scan of the journal; as that copy is not the publisher's, only the DOI is linked. pp.444, 451, 452) / Torrance, E. P. (1977) *Creativity in the Classroom: What Research Says to the Teacher*. National Education Association (full text checked against [ED132593 in ERIC, the US Department of Education's literature database](https://files.eric.ed.gov/fulltext/ED132593.pdf). p.6) / Amabile, T. M. (2012) "[Componential Theory of Creativity](https://www.hbs.edu/ris/Publication%20Files/12-096.pdf)", Harvard Business School Working Paper 12-096 (full text checked against the version made public by Harvard Business School. pp.3, 7 of the PDF) / Boden, M. A. (2009) "Computer Models of Creativity", *AI Magazine* 30(3):23–34 (full text checked against [the publisher's version kept on the Internet Archive](http://web.archive.org/web/20220520135524/https://ojs.aaai.org/index.php/aimagazine/article/download/2254/2100). p.24) / "[creative thinking](https://dictionary.apa.org/creative-thinking)", *APA Dictionary of Psychology* (the American Psychological Association's public page; full text checked) / Umemoto Takao, "[創造的思考](https://kotobank.jp/word/創造的思考-89527)" (creative thinking), *Nihon Daihyakka Zensho*, and the *Britannica International Encyclopaedia, Micropaedia* entry on the same page (Kotobank, in Japanese; full text checked) / World Economic Forum (2021) *Building a Common Language for Skills at Work: A Global Taxonomy* (full text checked against [the World Economic Forum's PDF kept on the Internet Archive](http://web.archive.org/web/20220508100156/https://www3.weforum.org/docs/WEF_Skills_Taxonomy_2021.pdf). p.19) / OECD (2023) *PISA 2022 Assessment and Analytical Framework*, chapter 4 (full text checked against [the OECD's public PDF](https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/08/pisa-2022-assessment-and-analytical-framework_a124aec8/dfe0bf9c-en.pdf). p.144). Translations of the two Japanese encyclopaedias are by Claude.
+
+</details>
 
 ## Creative thinking as a work skill
 

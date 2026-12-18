@@ -617,3 +617,4 @@ pjdhiro が公開ページに出すと決めた本人の言葉（カード・本
 | ページの台帳（`docs/page-ledger.md`） | 公開のページごとに、版・main の版・状態・検索・AI のレビュー・しっくり感・SEO を済ませた日と版を一つに並べ、ドキュメントの状態を管理する。台帳は `scripts/page-ledger.py` が材料（版の数え方・`pd/content/reviews.json`・生成したページ・origin/main・`docs/page-ledger-seo.tsv`）から作る生成物で、手で直さない。SEO の記録は直した commit で足す（`docs/seo-pages.md` の頭の決まり）。作り直しはセッションの終わり（`docs/rules/session.md` の手順 4）。12-14 より前の SEO の行は git の履歴から拾ったもので、そこを出発点にする | 2026-12-14 台帳は、Astra のレビューを記録したとき・pjdhiro のしっくり感を確かめたとき・SEO を済ませたときに、同じ commit で作り直す。しっくり感を待つページの一覧は、手元の `.cache/` でなく git に入る `docs/page-ledger-shikkuri.md` に置く（2026-12-14）。 |
 | note の記事（repo の外。下書きは `.cache/note-design/`。冒頭の一文） | 42日、「プロジェクトをデザインする方法を…（冒頭の一文） | 発言 2026-12-18 | 2026-12-18 |
 | note の記事（repo の外。下書きは `.cache/note-design/`。問いへの今の答え） | まだ途中ですが、ある程度デザインしたと言える状態まで…（句点を足した） | 発言 2026-12-18 | 2026-12-18 |
+| note の記事（repo の外。下書きは `.cache/note-design/`。フローの図の自分の枠） | 理解負債の恐怖に対して、LDD・心の現状分析などコアを…（読点を中黒に、AI の前後に空き） | 発言 2026-12-18 | 2026-12-18 |
