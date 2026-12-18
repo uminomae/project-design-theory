@@ -507,8 +507,8 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 |---|---|---|---|
 | pdGuideMap | map | 案内の文を持つ目次。ページを並べて、どこへ進むかを案内する | 案内の文（概要の concept を @chunk で一枚に入れる）・棚の見出し（topichead）・ページへの項（topicref） |
 | pdSiteGuide | map | このサイトそのものの説明と案内 | 説明の段（concept）・案内の段（topichead と topicref）。外の物差しでこのサイトを説明するページは、物差しの説明（concept）と一枚ごとの当てはめ（reference）を内側の topic に持つ |
-| pdTerm | concept | 一つの語を、このサイトでの意味で説明する概念ページ | 使われ方・語の由来・一旦の定義・照らし合わせ・事実とたとえ・保持論点。一行の定義は glossentry に分け、ほかのページから呼ぶ |
-| pdInquiry | concept | 問いを立て、仮説を組み直しながら探る読み物 | 問い・仮説・組み直し・仮説の一覧。部ごとに一つの topic にし、map で並べる |
+| pdTerm | concept | 一つの語を、このサイトでの意味で説明する概念ページ | 使われ方・語の由来・一旦の定義・照らし合わせ・事実とたとえ・保持論点。一行の定義は、「一旦の定義」の節を glossentry と読む |
+| pdInquiry | concept | 問いを立て、仮説を組み直しながら探る読み物 | 問い・仮説・組み直し・仮説の一覧。部ごとに入れ子の topic にする（型は concept のまま） |
 | pdRecord | concept | 起きたことや調べの経緯を、時の順にたどる記録 | 時期ごとの節（section）・ふり返り |
 | pdInteractiveModel | concept | 動かせる模型が本文の主で、動かし方と読み方を添える | 模型（object）・動かし方・読み方の節 |
 | pdSurvey | concept | 研究の見方を二つ以上の章に分けて並べ、並べて見えることをまとめる調べ | 見方ごとの章（section）・並べて見えること・原典と、読む順 |
@@ -519,7 +519,7 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 | pdCatalog | reference | 同じ欄を持つ項を並べた一覧。授業の案も含む | 一覧の表（table）・並べ方の説明 |
 | pdFrameworkMap | reference | 外の物差し（能力の枠組み・研究の分類）に、このサイトのページを当てた対応表 | 物差しの説明・項目とページの対応表（table）・当て方 |
 
-足さなかった型：授業の案は pdCatalog に、形を集めた読み物は concept にまとめた。原文だけの写しは一枚なので reference に残した。一枚ずつ確かめたあと（2026-12-18）も、その他は concept 10 枚・reference 2 枚で、同じ部分を持つ群が三枚以上そろわないので、型は足さない（pjdhiro・2026-12-18）。値は、上の表の型と元の DITA の型のほかは使わない（表に無い値 pdSourceText を、原文だけの写しの reference に直した）。元の DITA の glossgroup（複数の語を一つずつ定義する並び）と troubleshooting（状態・原因・手当て）は、そのまま使う。
+足さなかった型：授業の案は pdCatalog に、形を集めた読み物は concept にまとめた。原文だけの写しは一枚なので reference に残した。一枚ずつ確かめたあと（2026-12-18）も、その他は concept 10 枚・reference 2 枚で、同じ部分を持つ群が三枚以上そろわないので、型は足さない（pjdhiro・2026-12-18）。値は、上の表の型と元の DITA の型のほかは使わない（表に無い値 pdSourceText を、原文だけの写しの reference に直した）。元の DITA の glossgroup（複数の語を一つずつ定義する並び）と troubleshooting（状態・原因・手当て）は、そのまま使う。元の型として使える値は、map・concept・task・reference と、この二つに限る（`scripts/check-page-kinds.py` が、上の表の元の型の列とあわせて道具と照らす）。map の系の型（pdGuideMap・pdSiteGuide）の根拠に書く「内側の topic」は、その map が指す topic と読む（DITA の map は本文を持たず、topicref で topic を指す）。
 
 当てる基準（一枚ごとに全部を見る）：
 - 対象：ナレッジタイプの印が outside のページは当てない。英語版（-en）は日本語版と同じ型で、言語は @xml:lang で持つ（§2.4.6.1）。
