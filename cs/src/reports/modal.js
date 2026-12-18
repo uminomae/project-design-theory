@@ -284,7 +284,8 @@ export function createReportsModalController({
                             overlay.addEventListener('click', (e) => { if (e.target === overlay) removeOverlay(); });
                             const onEsc = (e) => { if (e.key === 'Escape') { removeOverlay(); e.stopImmediatePropagation(); } };
                             document.addEventListener('keydown', onEsc, true);
-                            document.body.appendChild(overlay);
+                            // 幕は記録の窓（.modal・z-index 100002）の中に置く。body に置くと窓の下に描かれて見えず、窓のフォーカスの囲いにも引き戻される（2026-12-19）
+                            (zoomBtn.closest('.modal') || document.body).appendChild(overlay);
                             closeBtn.focus();
                             return;
                         }
