@@ -82,4 +82,4 @@ pjdhiro の見方と判断の基準を、思考のフレーム（設定と辞書
 
 <!--OPEN-->
 
-取材・講演・協業などのご相談は、[お問い合わせのフォーム](https://forms.gle/fC9a6KpPMYc7GUn39)からどうぞ。Google フォームが開きます。
+[お問い合わせのフォーム](https://forms.gle/fC9a6KpPMYc7GUn39)からどうぞ。Google フォームが開きます。
