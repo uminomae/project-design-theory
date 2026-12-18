@@ -57,7 +57,7 @@
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/peirce-love-abduction.png">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-19">
-    <meta property="article:modified_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +77,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/translations/clausius-bewegende-kraft-der-warme-ja.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-19",
-          "dateModified": "2026-12-14",
+          "dateModified": "2026-12-19",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Person", "name": "Rudolf Clausius"}, {"@type": "Thing", "name": "熱の力学的理論"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。訳と解説の文責"},
@@ -103,16 +103,21 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この訳は AI（Claude Opus 5.5 ほか）によるものです。</b>最終更新：2026-12-14<br>
+                <b>この訳は AI（Claude Opus 5.5 ほか）によるものです。</b>最終更新：2026-12-19<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/translation-pages/READER-clausius-bewegende-kraft-der-warme-ja.md">ver. 1.009</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/translations/clausius-1850-bewegende-kraft-der-warme.md">GitHub の対訳</a><br>
                 注記：人の校閲はまだです。引用や論拠には、各段の「原文」を使ってください。
             </div>
             <header class="reader-hero">
-                <h1><span style="display:inline-block">クラウジウス</span><span style="display:inline-block">「熱の動力について」</span><span style="display:inline-block">（1850）を、</span><span style="display:inline-block">日本語で読む</span> <span class="reader-version" data-reader-version="1.025" title="版。直すたびに 0.001 上がります">ver. 1.025</span></h1>
+                <h1><span style="display:inline-block">クラウジウス</span><span style="display:inline-block">「熱の動力について」</span><span style="display:inline-block">（1850）を、</span><span style="display:inline-block">日本語で読む</span> <span class="reader-version" data-reader-version="1.026" title="版。直すたびに 0.001 上がります">ver. 1.026</span></h1>
             </header>
             <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="clb-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、熱が仕事を生むときには、仕事に比例する熱が消費される、という考えを、クラウジウスが 1850 年に『物理学・化学年報』に出した論文を、Claude が段ごとに日本語に訳しています。</p>
+<p>骨格：カルノーの考えを疑う序から読み始め、I 節で熱と仕事の等価を気体と蒸気に当て、II 節でカルノーの原則を第二の原則として使い、仕事の当量の見積もりへ進みます。</p>
+</div>
+
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">これは何か</span>ドイツの物理学者ルドルフ・クラウジウス（Rudolf Clausius・1822–1888）が、1850 年に『物理学・化学年報』（<i>Annalen der Physik und Chemie</i>）第 79 巻に二回に分けて載せた論文「Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen（熱の動力について、またそこから熱学そのものについて導かれる法則について）」の全文を、段ごとに日本語に訳したページです。カルノーは、熱が仕事をするとき、熱は失われずに温かい物体から冷たい物体へ移るだけだ、と考えました。クラウジウスは序で、摩擦で熱が生まれることなどを挙げてこれを疑い、I 節で、熱が仕事を生むときには仕事に比例する熱が消費され、逆に仕事から同じ熱が生まれる、という原則を立てて、永久気体と飽和蒸気に当てはめます。II 節では、カルノーの考えのうち、熱が温かい物体から冷たい物体へ移ること、の部分だけを残し、それを第一の原則と並ぶ第二の原則として使えることを示します。そのさい、移る熱の量に対して得られる仕事の最大値は、二つの物体の温度だけで決まり、なかだちをする物質の性質にはよらない、と置きます。二つの原則から、比熱・潜熱・蒸気の密度の関係を導き、ルニョーの測定と比べ、終わりに、熱の単位に対する仕事の当量を見積もって、ジュールの測定と比べます。パースは「進化的な愛」（1893）の ¶20 と ¶58 で、1850 年にクラウジウスとランキンがそれぞれ独立に熱の力学的理論を示したことに触れます。パースは題を挙げていないので、その 1850 年のクラウジウスの論文として、この論文を当てました。</p>

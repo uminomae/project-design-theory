@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 848" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 916" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1200" height="848" fill="#ffffff"/>
+<rect width="1200" height="916" fill="#ffffff"/>
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
 <text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">ページの分け方</text>
-<rect x="410.0" y="190" width="380" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="410.0" y="190" width="380" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="234" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ナレッジタイプ</text>
 <rect x="410.0" y="112" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="485.0" y="137" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
@@ -12,24 +12,24 @@
 <text x="495.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="410.0" y1="258" x2="790.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#ナレッジタイプを一旦どう定義するか" aria-label="性質「たとえ」の章へ"><title>性質「たとえ」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="264" width="368" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="288" font-size="19" text-anchor="start" fill="#0f172a">たとえ：プログラムの部品</text>
+<rect class="uml-link__hit" x="416.0" y="265" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="428.0" y="299" font-size="19" text-anchor="start" fill="#0f172a">たとえ：プログラムの部品</text>
 </a>
 <a class="uml-link" href="#ナレッジタイプを一旦どう定義するか" aria-label="性質「層 1」の章へ"><title>性質「層 1」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="298" width="368" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="322" font-size="19" text-anchor="start" fill="#0f172a">層 1：置き場（説明・本体など）</text>
+<rect class="uml-link__hit" x="416.0" y="321" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="428.0" y="355" font-size="19" text-anchor="start" fill="#0f172a">層 1：置き場（説明・本体など）</text>
 </a>
 <a class="uml-link" href="#ナレッジタイプを一旦どう定義するか" aria-label="性質「層 2」の章へ"><title>性質「層 2」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="332" width="368" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="356" font-size="19" text-anchor="start" fill="#0f172a">層 2：働き（目次・やり方など）</text>
+<rect class="uml-link__hit" x="416.0" y="377" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="428.0" y="411" font-size="19" text-anchor="start" fill="#0f172a">層 2：働き（目次・やり方など）</text>
 </a>
 <a class="uml-link" href="#ナレッジタイプを一旦どう定義するか" aria-label="性質「分ける目」の章へ"><title>性質「分ける目」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="366" width="368" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="390" font-size="19" text-anchor="start" fill="#0f172a">分ける目：手順があるか</text>
+<rect class="uml-link__hit" x="416.0" y="433" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="428.0" y="467" font-size="19" text-anchor="start" fill="#0f172a">分ける目：手順があるか</text>
 </a>
 <a class="uml-link" href="#ナレッジタイプの陰に隠れる細かな事柄" aria-label="性質「決め方」の章へ"><title>性質「決め方」の章へ</title>
-<rect class="uml-link__hit" x="416.0" y="400" width="368" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="428.0" y="424" font-size="19" text-anchor="start" fill="#0f172a">決め方：層 1 を先に、次に層 2</text>
+<rect class="uml-link__hit" x="416.0" y="489" width="368" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="428.0" y="523" font-size="19" text-anchor="start" fill="#0f172a">決め方：層 1 を先に、次に層 2</text>
 </a>
 <polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">管理のための一つのフィルター</text>
@@ -61,7 +61,7 @@
 <text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 一枚の中身の型と骨組み</text>
 <path transform="translate(250 412) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="410.0,424 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M284.9,431.1 L270,441.0 L286.8,447.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="410.0,441.0 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,433.0 L270,441.0 L286.0,449.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
@@ -77,43 +77,43 @@
 <polyline points="790.0,214 890,214 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<polyline points="600,516 600.0,454.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,438 L608.0,454.0 L592.0,454.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="508" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 層 2 の働き</text>
-<line x1="12" y1="516" x2="1035.0" y2="516" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="516" x2="165.0" y2="550" stroke="#334155" stroke-width="2"/>
+<polyline points="600,584 600.0,564.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,548 L608.0,564.0 L592.0,564.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="576" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 層 2 の働き</text>
+<line x1="12" y1="584" x2="1035.0" y2="584" stroke="#334155" stroke-width="2"/>
+<line x1="165.0" y1="584" x2="165.0" y2="618" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#ナレッジタイプを一旦どう定義するか" aria-label="「目次」の章へ"><title>「目次」の章へ</title>
-<rect x="35.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">目次</text>
+<rect x="35.0" y="618" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="165.0" y="653" font-size="17" text-anchor="middle" fill="#0f172a">目次</text>
 </a>
-<line x1="455.0" y1="516" x2="455.0" y2="550" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="584" x2="455.0" y2="618" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#ナレッジタイプを一旦どう定義するか" aria-label="「やり方」の章へ"><title>「やり方」の章へ</title>
-<rect x="325.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">やり方</text>
+<rect x="325.0" y="618" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="455.0" y="653" font-size="17" text-anchor="middle" fill="#0f172a">やり方</text>
 </a>
-<line x1="745.0" y1="516" x2="745.0" y2="550" stroke="#334155" stroke-width="2"/>
+<line x1="745.0" y1="584" x2="745.0" y2="618" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#ナレッジタイプを一旦どう定義するか" aria-label="「ライブラリ」の章へ"><title>「ライブラリ」の章へ</title>
-<rect x="615.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">ライブラリ</text>
+<rect x="615.0" y="618" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="745.0" y="653" font-size="17" text-anchor="middle" fill="#0f172a">ライブラリ</text>
 </a>
-<line x1="1035.0" y1="516" x2="1035.0" y2="550" stroke="#334155" stroke-width="2"/>
+<line x1="1035.0" y1="584" x2="1035.0" y2="618" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#ナレッジタイプを一旦どう定義するか" aria-label="「アダプタ」の章へ"><title>「アダプタ」の章へ</title>
-<rect x="905.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">アダプタ</text>
+<rect x="905.0" y="618" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1035.0" y="653" font-size="17" text-anchor="middle" fill="#0f172a">アダプタ</text>
 </a>
-<line x1="12" y1="616" x2="745.0" y2="616" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="516" x2="12" y2="616" stroke="#334155" stroke-width="2"/>
-<line x1="455.0" y1="616" x2="455.0" y2="650" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="684" x2="745.0" y2="684" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="584" x2="12" y2="684" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="684" x2="455.0" y2="718" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#ナレッジタイプを一旦どう定義するか" aria-label="「テストコード」の章へ"><title>「テストコード」の章へ</title>
-<rect x="325.0" y="650" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">テストコード</text>
+<rect x="325.0" y="718" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="455.0" y="753" font-size="17" text-anchor="middle" fill="#0f172a">テストコード</text>
 </a>
-<line x1="745.0" y1="616" x2="745.0" y2="650" stroke="#334155" stroke-width="2"/>
+<line x1="745.0" y1="684" x2="745.0" y2="718" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#ナレッジタイプを一旦どう定義するか" aria-label="「記録」の章へ"><title>「記録」の章へ</title>
-<rect x="615.0" y="650" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">記録</text>
+<rect x="615.0" y="718" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="745.0" y="753" font-size="17" text-anchor="middle" fill="#0f172a">記録</text>
 </a>
-<rect x="20" y="740" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="774" font-size="17" text-anchor="start" fill="#0f172a">{置き場を、repo の実際のフォルダと読まない}</text>
-<text x="36" y="806" font-size="17" text-anchor="start" fill="#0f172a">{ページが機械のように実行されると読まない}</text>
-<polyline points="790.0,418 1192,418 1192,784.0 1180,784.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="20" y="808" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="842" font-size="17" text-anchor="start" fill="#0f172a">{置き場を、repo の実際のフォルダと読まない}</text>
+<text x="36" y="874" font-size="17" text-anchor="start" fill="#0f172a">{ページが機械のように実行されると読まない}</text>
+<polyline points="790.0,528 1192,528 1192,852.0 1180,852.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

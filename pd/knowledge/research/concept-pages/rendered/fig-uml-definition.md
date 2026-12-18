@@ -15,12 +15,12 @@
 <p class="fig-title"><b>UMLのクラス図</b> <a class="info-i" href="#fig-uml-definition-props" aria-label="UMLのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-uml-definition" data-zoom data-zoom-title="UMLのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 576" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に UML の Class（描くもの・三つの部分・目的・出どころ・借りる版・狙い・広げ方）があり、一般の語「モデルの言語」の下位に立ちます。このサイトの「UML で見る」とのつながりの線と、切り出しの経緯を仕様が書いたと読まないという制約の注があります。">
-<rect width="1200" height="576" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 730" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に UML の Class（描くもの・三つの部分・目的・出どころ・借りる版・狙い・広げ方）があり、一般の語「モデルの言語」の下位に立ちます。このサイトの「UML で見る」とのつながりの線と、切り出しの経緯を仕様が書いたと読まないという制約の注があります。">
+<rect width="1200" height="730" fill="#ffffff"/>
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
 <text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">モデルの言語</text>
-<rect x="401.5" y="190" width="397" height="316" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="401.5" y="190" width="397" height="470" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="234" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">UML</text>
 <rect x="401.5" y="112" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="476.5" y="137" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
@@ -28,32 +28,32 @@
 <text x="486.5" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="401.5" y1="258" x2="798.5" y2="258" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#uml-を一旦どう定義するか" aria-label="性質「描くもの」の章へ"><title>性質「描くもの」の章へ</title>
-<rect class="uml-link__hit" x="407.5" y="264" width="385" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="419.5" y="288" font-size="19" text-anchor="start" fill="#0f172a">描くもの：システムのモデル</text>
+<rect class="uml-link__hit" x="407.5" y="265" width="385" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="419.5" y="299" font-size="19" text-anchor="start" fill="#0f172a">描くもの：システムのモデル</text>
 </a>
 <a class="uml-link" href="#uml-を一旦どう定義するか" aria-label="性質「三つの部分」の章へ"><title>性質「三つの部分」の章へ</title>
-<rect class="uml-link__hit" x="407.5" y="298" width="385" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="419.5" y="322" font-size="19" text-anchor="start" fill="#0f172a">三つの部分：抽象構文・意味論・記法</text>
+<rect class="uml-link__hit" x="407.5" y="321" width="385" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="419.5" y="355" font-size="19" text-anchor="start" fill="#0f172a">三つの部分：抽象構文・意味論・記法</text>
 </a>
 <a class="uml-link" href="#uml-を一旦どう定義するか" aria-label="性質「目的」の章へ"><title>性質「目的」の章へ</title>
-<rect class="uml-link__hit" x="407.5" y="332" width="385" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="419.5" y="356" font-size="19" text-anchor="start" fill="#0f172a">目的：分析・設計・実装の道具</text>
+<rect class="uml-link__hit" x="407.5" y="377" width="385" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="419.5" y="411" font-size="19" text-anchor="start" fill="#0f172a">目的：分析・設計・実装の道具</text>
 </a>
 <a class="uml-link" href="#uml-という語はどこから来たか" aria-label="性質「出どころ」の章へ"><title>性質「出どころ」の章へ</title>
-<rect class="uml-link__hit" x="407.5" y="366" width="385" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="419.5" y="390" font-size="19" text-anchor="start" fill="#0f172a">出どころ：Booch・OMT・OOSE</text>
+<rect class="uml-link__hit" x="407.5" y="433" width="385" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="419.5" y="467" font-size="19" text-anchor="start" fill="#0f172a">出どころ：Booch・OMT・OOSE</text>
 </a>
 <a class="uml-link" href="#uml-という語はどこから来たか" aria-label="性質「借りる版」の章へ"><title>性質「借りる版」の章へ</title>
-<rect class="uml-link__hit" x="407.5" y="400" width="385" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="419.5" y="424" font-size="19" text-anchor="start" fill="#0f172a">借りる版：2.5.1 版</text>
+<rect class="uml-link__hit" x="407.5" y="489" width="385" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="419.5" y="523" font-size="19" text-anchor="start" fill="#0f172a">借りる版：2.5.1 版</text>
 </a>
 <a class="uml-link" href="#なぜuml-という語が切り出されたのか" aria-label="性質「狙い」の章へ"><title>性質「狙い」の章へ</title>
-<rect class="uml-link__hit" x="407.5" y="434" width="385" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="419.5" y="458" font-size="19" text-anchor="start" fill="#0f172a">狙い：道具どうしのモデルの交換</text>
+<rect class="uml-link__hit" x="407.5" y="545" width="385" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="419.5" y="579" font-size="19" text-anchor="start" fill="#0f172a">狙い：道具どうしのモデルの交換</text>
 </a>
 <a class="uml-link" href="#uml-の陰に隠れる細かな事柄" aria-label="性質「広げ方」の章へ"><title>性質「広げ方」の章へ</title>
-<rect class="uml-link__hit" x="407.5" y="468" width="385" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="419.5" y="492" font-size="19" text-anchor="start" fill="#0f172a">広げ方：プロファイルと標準の印</text>
+<rect class="uml-link__hit" x="407.5" y="601" width="385" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="419.5" y="635" font-size="19" text-anchor="start" fill="#0f172a">広げ方：プロファイルと標準の印</text>
 </a>
 <polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">システムをモデルとして描く</text>

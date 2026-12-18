@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 744" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 920" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1200" height="744" fill="#ffffff"/>
-<rect x="354.0" y="110" width="492" height="350" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1200" height="920" fill="#ffffff"/>
+<rect x="354.0" y="110" width="492" height="526" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心と物理の構造の重なり</text>
 <rect x="354.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="429.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
@@ -9,36 +9,36 @@
 <text x="439.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="354.0" y1="178" x2="846.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#物理と構造はどこまで似ているか" aria-label="性質「問い」の章へ"><title>性質「問い」の章へ</title>
-<rect class="uml-link__hit" x="360.0" y="184" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="372.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">問い：心と物理はどこまで同じ構造か</text>
+<rect class="uml-link__hit" x="360.0" y="185" width="480" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">問い：心と物理はどこまで同じ構造か</text>
 </a>
 <a class="uml-link" href="#一つの感じの下に見えない層がある" aria-label="性質「見えない層」の章へ"><title>性質「見えない層」の章へ</title>
-<rect class="uml-link__hit" x="360.0" y="218" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="372.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">見えない層：感じの下に見えない層があるかも</text>
+<rect class="uml-link__hit" x="360.0" y="241" width="480" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">見えない層：感じの下に見えない層があるかも</text>
 </a>
 <a class="uml-link" href="#四つの探究は物理のどの形と重なるか" aria-label="性質「駆動源」の章へ"><title>性質「駆動源」の章へ</title>
-<rect class="uml-link__hit" x="360.0" y="252" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="372.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">駆動源：重力の井戸の中心</text>
+<rect class="uml-link__hit" x="360.0" y="297" width="480" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">駆動源：重力の井戸の中心</text>
 </a>
 <a class="uml-link" href="#四つの探究は物理のどの形と重なるか" aria-label="性質「欠損」の章へ"><title>性質「欠損」の章へ</title>
-<rect class="uml-link__hit" x="360.0" y="286" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="372.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">欠損：波の向き（位相）</text>
+<rect class="uml-link__hit" x="360.0" y="353" width="480" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">欠損：波の向き（位相）</text>
 </a>
 <a class="uml-link" href="#四つの探究は物理のどの形と重なるか" aria-label="性質「意識」の章へ"><title>性質「意識」の章へ</title>
-<rect class="uml-link__hit" x="360.0" y="320" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="372.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">意識：測ること</text>
+<rect class="uml-link__hit" x="360.0" y="409" width="480" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">意識：測ること</text>
 </a>
 <a class="uml-link" href="#四つの探究は物理のどの形と重なるか" aria-label="性質「創造」の章へ"><title>性質「創造」の章へ</title>
-<rect class="uml-link__hit" x="360.0" y="354" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="372.0" y="378" font-size="19" text-anchor="start" fill="#0f172a">創造：場の揺らぎ</text>
+<rect class="uml-link__hit" x="360.0" y="465" width="480" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="499" font-size="19" text-anchor="start" fill="#0f172a">創造：場の揺らぎ</text>
 </a>
 <a class="uml-link" href="#四つの探究は物理のどの形と重なるか" aria-label="性質「共通の形」の章へ"><title>性質「共通の形」の章へ</title>
-<rect class="uml-link__hit" x="360.0" y="388" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="372.0" y="412" font-size="19" text-anchor="start" fill="#0f172a">共通の形：見えないものが、見える動きを決めている</text>
+<rect class="uml-link__hit" x="360.0" y="521" width="480" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="555" font-size="19" text-anchor="start" fill="#0f172a">共通の形：見えないものが、見える動きを決めている</text>
 </a>
 <a class="uml-link" href="#物質の波動と愛は同じ法則に従うのか" aria-label="性質「見立て」の章へ"><title>性質「見立て」の章へ</title>
-<rect class="uml-link__hit" x="360.0" y="422" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="372.0" y="446" font-size="19" text-anchor="start" fill="#0f172a">見立て：波動と愛は同じ法則に従うのでは</text>
+<rect class="uml-link__hit" x="360.0" y="577" width="480" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="611" font-size="19" text-anchor="start" fill="#0f172a">見立て：波動と愛は同じ法則に従うのでは</text>
 </a>
 <a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -61,11 +61,11 @@
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,257.0 354.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="540" width="1160" height="184" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="574" font-size="17" text-anchor="start" fill="#0f172a">{心は分子の動きにすぎないと読まない}</text>
-<text x="36" y="606" font-size="17" text-anchor="start" fill="#0f172a">{どれか一つの物理の形が Love の答えと読まない}</text>
-<text x="36" y="638" font-size="17" text-anchor="start" fill="#0f172a">{測定の模型が、観る側と観られる側が分けられなくなると書いていると読まない}</text>
-<text x="36" y="670" font-size="17" text-anchor="start" fill="#0f172a">{同じ法則に従うと確かめたと読まない}</text>
-<text x="36" y="702" font-size="17" text-anchor="start" fill="#0f172a">{量子の効果が神経の信号の処理に効いていると確かめられたと読まない}</text>
-<polyline points="846.0,440 1192,440 1192,632.0 1180,632.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="20" y="716" width="1160" height="184" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="750" font-size="17" text-anchor="start" fill="#0f172a">{心は分子の動きにすぎないと読まない}</text>
+<text x="36" y="782" font-size="17" text-anchor="start" fill="#0f172a">{どれか一つの物理の形が Love の答えと読まない}</text>
+<text x="36" y="814" font-size="17" text-anchor="start" fill="#0f172a">{測定の模型が、観る側と観られる側が分けられなくなると書いていると読まない}</text>
+<text x="36" y="846" font-size="17" text-anchor="start" fill="#0f172a">{同じ法則に従うと確かめたと読まない}</text>
+<text x="36" y="878" font-size="17" text-anchor="start" fill="#0f172a">{量子の効果が神経の信号の処理に効いていると確かめられたと読まない}</text>
+<polyline points="846.0,616 1192,616 1192,808.0 1180,808.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

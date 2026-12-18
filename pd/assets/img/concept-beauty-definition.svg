@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 508" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 618" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1200" height="508" fill="#ffffff"/>
-<rect x="382.5" y="110" width="435" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1200" height="618" fill="#ffffff"/>
+<rect x="382.5" y="110" width="435" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">美</text>
 <rect x="382.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="457.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="457.5,70 457.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M449.5,94.0 L457.5,110 L465.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="467.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="382.5" y1="178" x2="817.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="400.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">ありか：物か、見る人か（古い問い）</text>
-<text x="400.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">脳の働き：絵や音楽の美と同じ所</text>
-<text x="400.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">考えへの働き：新しい考えを選び、引き寄せる</text>
+<text x="400.5" y="219" font-size="19" text-anchor="start" fill="#0f172a">ありか：物か、見る人か（古い問い）</text>
+<text x="400.5" y="275" font-size="19" text-anchor="start" fill="#0f172a">脳の働き：絵や音楽の美と同じ所</text>
+<text x="400.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">考えへの働き：新しい考えを選び、引き寄せる</text>
 <a class="uml-link" href="#美は物にあるのか見る人にあるのか" aria-label="性質「基準」の章へ"><title>性質「基準」の章へ</title>
-<rect class="uml-link__hit" x="388.5" y="286" width="423" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="400.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">基準：批評家たちの一致した評決</text>
+<rect class="uml-link__hit" x="388.5" y="353" width="423" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="400.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">基準：批評家たちの一致した評決</text>
 </a>
 <a class="uml-link" href="#愛を何でないかで語る詩" aria-label="性質「語られ方」の章へ"><title>性質「語られ方」の章へ</title>
-<rect class="uml-link__hit" x="388.5" y="320" width="423" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="400.5" y="344" font-size="19" text-anchor="start" fill="#0f172a">語られ方：言い当てられない所を指す</text>
+<rect class="uml-link__hit" x="388.5" y="409" width="423" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="400.5" y="443" font-size="19" text-anchor="start" fill="#0f172a">語られ方：言い当てられない所を指す</text>
 </a>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">美駆動思考</text>
@@ -34,22 +34,22 @@
 <text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">理解</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">«区別» 理解の度合いと別</text>
 <polyline points="382.5,257.0 270,257.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,394 600.0,374.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,358 L608.0,374.0 L592.0,374.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="386" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 三つの美</text>
-<line x1="330.0" y1="394" x2="870.0" y2="394" stroke="#334155" stroke-width="2"/>
-<line x1="330.0" y1="394" x2="330.0" y2="428" stroke="#334155" stroke-width="2"/>
+<polyline points="600,504 600.0,484.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,468 L608.0,484.0 L592.0,484.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="496" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 三つの美</text>
+<line x1="330.0" y1="504" x2="870.0" y2="504" stroke="#334155" stroke-width="2"/>
+<line x1="330.0" y1="504" x2="330.0" y2="538" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#三つの美を一つの語で括れるか" aria-label="「数式の美」の章へ"><title>「数式の美」の章へ</title>
-<rect x="210.0" y="428" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="330.0" y="463" font-size="17" text-anchor="middle" fill="#0f172a">数式の美</text>
+<rect x="210.0" y="538" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="330.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">数式の美</text>
 </a>
-<line x1="600.0" y1="394" x2="600.0" y2="428" stroke="#334155" stroke-width="2"/>
+<line x1="600.0" y1="504" x2="600.0" y2="538" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#三つの美を一つの語で括れるか" aria-label="「理論の美」の章へ"><title>「理論の美」の章へ</title>
-<rect x="480.0" y="428" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="600.0" y="463" font-size="17" text-anchor="middle" fill="#0f172a">理論の美</text>
+<rect x="480.0" y="538" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="600.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">理論の美</text>
 </a>
-<line x1="870.0" y1="394" x2="870.0" y2="428" stroke="#334155" stroke-width="2"/>
+<line x1="870.0" y1="504" x2="870.0" y2="538" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#寂びは古さのことではない" aria-label="「寂び」の章へ"><title>「寂び」の章へ</title>
-<rect x="750.0" y="428" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="870.0" y="463" font-size="17" text-anchor="middle" fill="#0f172a">寂び</text>
+<rect x="750.0" y="538" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="870.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">寂び</text>
 </a>
 </svg>
