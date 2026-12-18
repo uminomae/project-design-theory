@@ -92,7 +92,9 @@ def four_elements(paras, kind, text=""):
     if not paras or any(paras[0].startswith(l) for l in (Q_LABEL, SKELETON) + LABELS):
         missing.append("メタ情報")
     else:
-        bad = [j for j in JARGON if j in "".join(paras)]
+        m = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)
+        title = m.group(1) if m else ""
+        bad = [j for j in JARGON if j in "".join(paras) and j not in title]  # 題そのものの語は種類の名と見ない
         if bad:
             missing.append(f"種類の名だけの言い方「{'・'.join(bad)}」")
     if kind != "map":
