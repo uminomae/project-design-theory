@@ -38,7 +38,7 @@
 <text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">システムをモデルとして描く</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">UML で見る</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">論の概念と、ファイルと使われ方を描く</text>
+<text x="145" y="92" font-size="13" text-anchor="middle" fill="#334155">論の概念と、ファイルと使われ方を描く</text>
 <polyline points="270,73.0 401.5,204" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
