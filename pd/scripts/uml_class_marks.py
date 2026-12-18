@@ -190,15 +190,36 @@ def rel_url(frm, to):
 
 
 # 題の中で名が一つの語として立つか：前は題の頭・区切り・「と」「や」、後は題の終わり・区切り・助詞（2026-12-19）。
-# 一字ずつ含むだけでは当てない（「差」が「新しい差なのか」に、「視点」が「教育の視点で見る」に当たらないように）
-NAME_PRE = r"(?:^|(?<=[\s「『（(・、，,：:—–\-／/])|(?<=[とや]))"
-NAME_POST = r"(?=$|[\s」』）)・、，,。：:—–\-／/？?！!]|として|から|まで|[はがをのとにでもへやなか])"
+# 一字ずつ含むだけでは当てない（「差」が「新しい差なのか」に、「視点」が「教育の視点で見る」に当たらないように）。
+# 「の」の後の名は、題の終わりか「は」「が」の前に立つとき（その章の主題）だけ当てる（「オイラーの式」「六つの面は」）。
+# 括弧の中では、名の後に字が続いてもよい（「（森田正馬）」の「森田」）
+OPEN = re.escape("「『（(〈《【［[“")
+CLOSE = re.escape("」』）)〉》】］]”")
+SEP = r"\s・、，,。：:—–\-／/？?！!"
+NAME_PRE = rf"(?:^|(?<=[{OPEN}{SEP}])|(?<=[とや]))"
+NAME_POST = rf"(?=$|[{CLOSE}{SEP}]|として|から|まで|[はがをのとにでもへやなか])"
+AFTER_NO = rf"(?<=の)"
+AFTER_NO_POST = rf"(?=$|[{CLOSE}]|[はが])"
+
+
+def plain_title(title):
+    """題からインラインの書式（HTML のタグ・リンク・コード・強調）と文字参照を外す。gfm_id と同じ外し方"""
+    t = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", title)
+    t = re.sub(r"<[^>]+>", "", t).replace("`", "").replace("*", "")
+    return html.unescape(t).strip()
 
 
 def names_in(n, title):
-    """題（インラインの書式を外す）の中に、名が一つの語として立っていれば真"""
-    t = re.sub(r"<[^>]+>", "", title).strip()
-    return bool(n) and re.search(NAME_PRE + re.escape(n) + NAME_POST, t) is not None
+    """題の中に、名が一つの語として立っていれば真"""
+    if not n:
+        return False
+    t, e = plain_title(title), re.escape(n)
+    pats = (
+        NAME_PRE + e + NAME_POST,
+        AFTER_NO + e + AFTER_NO_POST,
+        rf"[（(]{e}[^）)]*[）)]",
+    )
+    return any(re.search(x, t) for x in pats)
 
 
 def links(md, page):
