@@ -2,7 +2,7 @@
 
 - 正本はページの head の印 <meta name="pd-dita-type">（主の型）と <meta name="pd-dita-note">（当たった根拠。従の型・内側の topic もこの文で持つ）。
   公開ページ site-dita の表は、ここで印から作り、手で書かない（DESIGN-page-kinds.md §6・§11）。
-- <!--DITA-COUNT-->：型ごとの数の表。<!--DITA-TABLE-->：全ページの当てはめ（型ごとに畳む）。<!--DITA-FIGURE-->：元の型ごとに数を棒で並べた図。
+- <!--DITA-LEAD-->：概要の今の答えの数。<!--DITA-COUNT-->：型ごとの数の表。<!--DITA-TABLE-->：全ページの当てはめ（型ごとに畳む）。<!--DITA-FIGURE-->：元の型ごとに数を棒で並べた図。
 - 数えるのは、git が追う公開の HTML のうち、印を持つ日本語のページ。英語版（-en.html）は日本語版と同じ型なので数えない（英語の原文だけの写しは数える）。雛形（*/scripts/）は数えない。
 """
 import html
@@ -32,17 +32,40 @@ TYPES = (
     ("pdPractice", "general task"),
     ("pdSelfCheck", "general task"),
     ("task", "—（その他）"),
-    ("troubleshooting", "task"),
+    ("troubleshooting", "topic"),
     ("pdTranslation", "reference"),
     ("pdCatalog", "reference"),
     ("pdFrameworkMap", "reference"),
     ("reference", "—（その他）"),
 )
 TYPE_NAMES = {t for t, _ in TYPES}
+# 概要の「今の答え」に出す呼び名（地の文の呼び名, 数の括弧の短い呼び名）。§6 の定義を短くしたもの
+LABELS = {
+    "pdGuideMap": ("案内の目次", "案内の目次"),
+    "pdSiteGuide": ("このサイトの説明と案内", "サイトの案内"),
+    "pdTerm": ("語を説明するページ", "語の説明"),
+    "pdInquiry": ("問いを立てて探るページ", "問い"),
+    "pdRecord": ("時の順にたどる記録", "記録"),
+    "pdInteractiveModel": ("動かす模型のページ", "模型"),
+    "pdSurvey": ("研究の見方を並べる調べ", "調べ"),
+    "pdExplainer": ("段を追う説明", "段を追う説明"),
+    "glossgroup": ("語の定義の並び", "定義の並び"),
+    "pdPractice": ("やり方のページ", "やり方"),
+    "pdSelfCheck": ("自分で確かめる仕掛け", "仕掛け"),
+    "troubleshooting": ("困りごとを解くページ", "困りごと"),
+    "pdTranslation": ("原典の訳", "原典の訳"),
+    "pdCatalog": ("同じ欄の一覧", "一覧"),
+    "pdFrameworkMap": ("外の物差しへの対応表", "対応表"),
+}
+OTHERS = ("map", "concept", "task", "reference")
+LEAD = "<!--DITA-LEAD-->"
+if set(LABELS) != TYPE_NAMES - set(OTHERS):
+    sys.exit("ERROR: 概要の呼び名 LABELS が、型の一覧 TYPES と食い違う（dita_table_markup.py）")
 COUNT = "<!--DITA-COUNT-->"
 TABLE = "<!--DITA-TABLE-->"
 FIGURE = "<!--DITA-FIGURE-->"
 # 図の四つの列：元の型・説明・その列に並べる型（元の型そのものは「その他」として最後に置く）
+# troubleshooting の元の型は topic（DITA 1.3 §2.7.1.6）。列は §6 の当てる基準の系（task の系）に置く
 GROUPS = (
     ("map", "並べて束ねる", ("pdGuideMap", "pdSiteGuide")),
     ("concept", "語や考えを説明する", ("pdTerm", "pdInquiry", "pdSurvey", "pdExplainer", "pdRecord", "glossgroup", "pdInteractiveModel")),
@@ -149,10 +172,25 @@ def figure(ps):
     return "".join(out)
 
 
+def lead(ps):
+    """概要の「今の答え」の文。多い三つの型と、その他（元の型のまま）の数を、印から数えて書く。"""
+    n = {}
+    for _, t, _ in ps:
+        n[t] = n.get(t, 0) + 1
+    top = sorted((t for t in n if t not in OTHERS), key=lambda t: -n[t])[:3]
+    rest = [t for t, _ in TYPES if t in OTHERS and n.get(t)]
+    return (
+        "今の答えは、" + "・".join(LABELS[t][0] for t in top)
+        + "が多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ない、です（各ページの印で数えた "
+        + f"{len(ps)} 枚のうち、" + "・".join(f"{LABELS[t][1]}の {t} {n[t]} 枚" for t in top)
+        + ("、その他は " + "・".join(f"{t} {n[t]} 枚" for t in rest) if rest else "") + "）。"
+    )
+
+
 def expand(body_md):
     """印を表に置き換える。印が無ければそのまま返す。"""
-    if COUNT not in body_md and TABLE not in body_md and FIGURE not in body_md:
+    if not any(m in body_md for m in (COUNT, TABLE, FIGURE, LEAD)):
         return body_md, []
     ps = pages()
-    body_md = body_md.replace(COUNT, count_table(ps)).replace(TABLE, all_table(ps)).replace(FIGURE, figure(ps))
+    body_md = body_md.replace(LEAD, lead(ps)).replace(COUNT, count_table(ps)).replace(TABLE, all_table(ps)).replace(FIGURE, figure(ps))
     return body_md, []

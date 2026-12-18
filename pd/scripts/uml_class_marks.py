@@ -116,6 +116,12 @@ def text(x, y, s, size=22, anchor="middle", weight=None, fill=INK):
     return f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{anchor}" fill="{fill}"{w}>{esc(s)}</text>'
 
 
+def fit_size(s, size, room):
+    """箱の幅 room に収まるよう、字の大きさを下げる（全角を 1、半角を 0.55 字と見積もる）"""
+    em = sum(0.55 if ord(c) < 0x2E80 else 1.0 for c in s)
+    return size if em * size <= room else max(11, int(room / em))
+
+
 def box(x, y, w, h, fill="#ffffff", stroke=MID, sw=2, dash=None):
     d = f' stroke-dasharray="{dash}"' if dash else ""
     return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"{d}/>'
@@ -201,8 +207,9 @@ def draw(m):
     bh, step = (50, 60) if tight else (66, 92)
     for n, v, k in left:
         out.append(box(20, ly, 250, bh))
-        out.append(text(145, ly + (22 if tight else 28), n, 18 if tight else 20))
-        out.append(text(145, ly + (42 if tight else 52), ("«区別» " if k == "distinct" else "") + v, 14 if tight else 15, fill=MID))
+        sub = ("«区別» " if k == "distinct" else "") + v
+        out.append(text(145, ly + (22 if tight else 28), n, fit_size(n, 18 if tight else 20, 236)))
+        out.append(text(145, ly + (42 if tight else 52), sub, fit_size(sub, 14 if tight else 15, 240), fill=MID))
         ey = min(max(ly + bh / 2, cls_top + 14), cls_bot - 14)
         if k == "assoc":
             out.append(line([(270, ly + bh / 2), (cx - cw / 2, ey)]))

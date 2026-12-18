@@ -38,12 +38,12 @@
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">遠い面を選ぶ</text>
 <polyline points="270,165.0 410.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">このサイトのページの種類</text>
+<text x="145" y="252" font-size="19" text-anchor="middle" fill="#0f172a">このサイトのページの種類</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">三つの側を見方として並べる</text>
 <polyline points="270,257.0 410.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">収束的妥当性</text>
-<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 同じ特性の測りの一致を数で見る。このページは遠い三つを選ぶ</text>
+<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 測りの一致か、遠い三つか</text>
 <polyline points="410.0,310 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M283.3,337.0 L270,349.0 L287.6,352.4" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">平均を取ること</text>

@@ -36,7 +36,7 @@
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">語の受け取られ方が違う</text>
 <polyline points="270,73.0 373.0,124" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">プロジェクトデザイン概論</text>
+<text x="145" y="160" font-size="19" text-anchor="middle" fill="#0f172a">プロジェクトデザイン概論</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">全体の中の語の置き場</text>
 <polyline points="270,165.0 373.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

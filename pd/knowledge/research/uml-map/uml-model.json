@@ -12,7 +12,7 @@
   },
   "byEdge": {
    "adapts": 27,
-   "assoc": 137,
+   "assoc": 141,
    "distinct": 66,
    "general": 18,
    "op-assoc": 40,
@@ -342,7 +342,7 @@
     "assoc": [
      {
       "to": "竹内と野中の 1986 年の論文",
-      "label": "スクラムの名と、チームの組み方の着想のもと"
+      "label": "スクラムの名と組み方の着想のもと"
      },
      {
       "to": "プロジェクトの進め方をデザインする",
@@ -351,6 +351,14 @@
      {
       "to": "プロジェクト手法の適用条件",
       "label": "手法ごとの合う場を並べる"
+     },
+     {
+      "to": "計画",
+      "label": "計画より変化への対応を（宣言）"
+     },
+     {
+      "to": "プロジェクトマネジメント",
+      "label": "流れの型に反復型を挙げる（APM）"
      }
     ],
     "distinct": [
@@ -5420,8 +5428,6 @@
    "interface": {
     "name": "C4 の段を、このサイトに当てる",
     "ops": [
-     "定義（原文）",
-     "短く",
      "このサイトで"
     ],
     "realizations": [
@@ -5561,6 +5567,10 @@
      {
       "to": "新しく注目されている能力",
       "label": "名前の付け直し"
+     },
+     {
+      "to": "性格",
+      "label": "性格の特性は、言い方の一つ"
      },
      {
       "to": "頭脳の能力",
@@ -5741,7 +5751,7 @@
     "distinct": [
      {
       "to": "収束的妥当性",
-      "label": "同じ特性の測りの一致を数で見る。このページは遠い三つを選ぶ"
+      "label": "測りの一致か、遠い三つか"
      },
      {
       "to": "平均を取ること",
@@ -5802,7 +5812,12 @@
       "stereo": ""
      }
     ],
-    "assoc": [],
+    "assoc": [
+     {
+      "to": "意思決定",
+      "label": "時間の向きの上に決め方の木を置く"
+     }
+    ],
     "distinct": [],
     "constraint": [
      "定義が一つにまとまっていると読まない"
@@ -6345,7 +6360,7 @@
    "kind": "assoc",
    "from": "アジャイル",
    "to": "竹内と野中の 1986 年の論文",
-   "label": "スクラムの名と、チームの組み方の着想のもと",
+   "label": "スクラムの名と組み方の着想のもと",
    "page": "agile",
    "resolved": false
   },
@@ -6366,6 +6381,22 @@
    "page": "agile",
    "resolved": false,
    "toPagePath": "pd/reader/method-conditions.html"
+  },
+  {
+   "kind": "assoc",
+   "from": "アジャイル",
+   "to": "計画",
+   "label": "計画より変化への対応を（宣言）",
+   "page": "agile",
+   "resolved": true
+  },
+  {
+   "kind": "assoc",
+   "from": "アジャイル",
+   "to": "プロジェクトマネジメント",
+   "label": "流れの型に反復型を挙げる（APM）",
+   "page": "agile",
+   "resolved": true
   },
   {
    "kind": "distinct",
@@ -9854,6 +9885,14 @@
   {
    "kind": "assoc",
    "from": "ソフトスキル・非認知能力",
+   "to": "性格",
+   "label": "性格の特性は、言い方の一つ",
+   "page": "soft-skills",
+   "resolved": true
+  },
+  {
+   "kind": "assoc",
+   "from": "ソフトスキル・非認知能力",
    "to": "頭脳の能力",
    "label": "認知と無関係なふるまいは稀",
    "page": "soft-skills",
@@ -9955,7 +9994,7 @@
    "kind": "distinct",
    "from": "三つの軸で照らす",
    "to": "収束的妥当性",
-   "label": "同じ特性の測りの一致を数で見る。このページは遠い三つを選ぶ",
+   "label": "測りの一致か、遠い三つか",
    "page": "three-axes",
    "resolved": false
   },
@@ -9984,6 +10023,14 @@
    "page": "three-axes",
    "resolved": false,
    "siteInterface": true
+  },
+  {
+   "kind": "assoc",
+   "from": "時間",
+   "to": "意思決定",
+   "label": "時間の向きの上に決め方の木を置く",
+   "page": "time",
+   "resolved": true
   },
   {
    "kind": "realize",
