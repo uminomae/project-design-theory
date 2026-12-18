@@ -24,13 +24,11 @@ TYPES = (
     ("pdTerm", "concept"),
     ("pdInquiry", "concept"),
     ("pdRecord", "concept"),
-    ("pdInteractiveModel", "concept"),
     ("pdSurvey", "concept"),
     ("pdExplainer", "concept"),
     ("glossgroup", "concept"),
     ("concept", "—（その他）"),
     ("pdPractice", "general task"),
-    ("pdSelfCheck", "general task"),
     ("task", "—（その他）"),
     ("troubleshooting", "topic"),
     ("pdTranslation", "reference"),
@@ -46,12 +44,10 @@ LABELS = {
     "pdTerm": ("語を説明するページ", "語の説明"),
     "pdInquiry": ("問いを立てて探るページ", "問い"),
     "pdRecord": ("時の順にたどる記録", "記録"),
-    "pdInteractiveModel": ("動かす模型のページ", "模型"),
     "pdSurvey": ("研究の見方を並べる調べ", "調べ"),
     "pdExplainer": ("段を追う説明", "段を追う説明"),
     "glossgroup": ("語の定義の並び", "定義の並び"),
     "pdPractice": ("やり方のページ", "やり方"),
-    "pdSelfCheck": ("自分で確かめる仕掛け", "仕掛け"),
     "troubleshooting": ("困りごとを解くページ", "困りごと"),
     "pdTranslation": ("原典の訳", "原典の訳"),
     "pdCatalog": ("同じ欄の一覧", "一覧"),
@@ -68,8 +64,8 @@ FIGURE = "<!--DITA-FIGURE-->"
 # troubleshooting の元の型は topic（DITA 1.3 §2.7.1.6）。列は §6 の当てる基準の系（task の系）に置く
 GROUPS = (
     ("map", "並べて束ねる", ("pdGuideMap", "pdSiteGuide")),
-    ("concept", "語や考えを説明する", ("pdTerm", "pdInquiry", "pdSurvey", "pdExplainer", "pdRecord", "glossgroup", "pdInteractiveModel")),
-    ("task", "手順", ("pdPractice", "pdSelfCheck", "troubleshooting")),
+    ("concept", "語や考えを説明する", ("pdTerm", "pdInquiry", "pdSurvey", "pdExplainer", "pdRecord", "glossgroup")),
+    ("task", "手順", ("pdPractice", "troubleshooting")),
     ("reference", "調べる表や一覧", ("pdTranslation", "pdCatalog", "pdFrameworkMap")),
 )
 # 表を載せるページ（pd/reader/site-dita.html）から見たリンクの頭

@@ -166,10 +166,6 @@
      "description": "元の型：concept"
     },
     {
-     "const": "pdInteractiveModel",
-     "description": "元の型：concept"
-    },
-    {
      "const": "pdSurvey",
      "description": "元の型：concept"
     },
@@ -187,10 +183,6 @@
     },
     {
      "const": "pdPractice",
-     "description": "元の型：general task"
-    },
-    {
-     "const": "pdSelfCheck",
      "description": "元の型：general task"
     },
     {
