@@ -236,11 +236,22 @@ export function createReportsModalController({
                 `;
                 prepareStackedTables(state.dom.mdModalContent);
 
-                // モーダル内リンク・画像クリック処理（重複登録防止）
+                // 図は右上に拡大のボタンを置き、図そのものを押しても拡大しない（pd/docs/DESIGN-RULES.md §16・2026-12-19）
+                state.dom.mdModalContent.querySelectorAll('.md-body img').forEach((img) => {
+                    if (img.closest('a')) return;
+                    const zb = document.createElement('button');
+                    zb.type = 'button';
+                    zb.className = 'md-img-zoom';
+                    zb.textContent = '拡大する';
+                    img.insertAdjacentElement('beforebegin', zb);
+                });
+
+                // モーダル内リンク・画像の拡大のボタンの処理（重複登録防止）
                 if (!state.dom.mdModalContent._contentClickBound) {
                     state.dom.mdModalContent._contentClickBound = true;
                     state.dom.mdModalContent.addEventListener('click', (event) => {
-                        const img = event.target.closest('.md-body img');
+                        const zoomBtn = event.target.closest('.md-img-zoom');
+                        const img = zoomBtn && zoomBtn.nextElementSibling && zoomBtn.nextElementSibling.tagName === 'IMG' ? zoomBtn.nextElementSibling : null;
                         if (img) {
                             event.preventDefault();
                             event.stopPropagation();
@@ -249,8 +260,10 @@ export function createReportsModalController({
                             overlay.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);display:flex;align-items:center;justify-content:center;z-index:2000;';
                             const closeBtn = document.createElement('button');
                             closeBtn.textContent = '✕';
+                            closeBtn.type = 'button';
+                            closeBtn.setAttribute('aria-label', '閉じる');
                             closeBtn.style.cssText = 'position:absolute;top:16px;right:24px;background:none;border:none;color:#fff;font-size:32px;cursor:pointer;z-index:2001;line-height:1;padding:8px;';
-                            const removeOverlay = () => { overlay.remove(); document.removeEventListener('keydown', onEsc, true); };
+                            const removeOverlay = () => { overlay.remove(); document.removeEventListener('keydown', onEsc, true); zoomBtn.focus({ preventScroll: true }); };
                             closeBtn.addEventListener('click', (e) => { e.stopPropagation(); removeOverlay(); });
                             const fullImg = document.createElement('img');
                             fullImg.src = img.src;
@@ -262,6 +275,7 @@ export function createReportsModalController({
                             const onEsc = (e) => { if (e.key === 'Escape') { removeOverlay(); e.stopImmediatePropagation(); } };
                             document.addEventListener('keydown', onEsc, true);
                             document.body.appendChild(overlay);
+                            closeBtn.focus();
                             return;
                         }
 

@@ -210,3 +210,49 @@
 | Guizzardi ほか 2015 UFO story | OA の写しが無い | 同じ |
 | Evermann & Wand 2005 の二本 | 有料 | 博士論文で代えた |
 | Fowler *Analysis Patterns*（1997）・*UML Distilled* 本文・Larman 第 9 章・Eriksson & Penker・Evans（2003） | 書籍 | 手元に本があれば頁を照らす |
+
+---
+
+## §9 網からモデルへ、段階的に移れるか（不二の点検・2026-12-19）
+
+向き：語と概念の網（SKOS に近い）から、世界の現象のモデル（OntoUML に近い）へ、順に移る。気がかりは、不二（二つが見分けられるのに切り離せない）の扱いで、網とモデルのあいだに断絶が起きないか。
+
+### 点検の物差し
+
+不二のページ（`nondual/READER-nondual.md`）が置いた形を、三つの言い方にした。
+
+1. 二つは見分けられる（区別は残る）。
+2. 二つは切り離せない。片方だけを取り出せない（「それぞれはそれぞれの構成要素として一つ」）。
+3. 二つと、間に立つ一つのまとまり（渦）は、ほとんど同時で、順に起きる段とは限らない。
+
+### 移る先の構文ごとの結果
+
+| 構文 | 出典 | 不二と | わけ |
+|---|---|---|---|
+| UML の汎化の組 | UML §9.7.3 p.119–120 | 合う | 既定は {incomplete, overlapping}。一つの物が両方の下位に入ってよい |
+| SKOS の related・broader | SKOS Ref §8.1・§8.6.6 | 合う | related は対称で、どちらも他方より一般でない。形式の意味を持たない |
+| 一つの物は、ちょうど一つの種類に属す | Guizzardi p.100 Postulate 4.2："must instantiate exactly one CM-Type representing an ultimate Substance Sortal." | ぶつかる | 地衣（藻と菌の共同の体）、紙の表と裏を、どの一つの種類に入れるかを迫る |
+| 物（substantial）は、ほかに依存せずにある | OntoUML「Substantials」："does not depend on any other entity in order to exist." | ぶつかる | 2 の「切り離せない」を、物どうしの間で書く構文が無い |
+| 依存・部分は一方向 | OntoUML の «mediation»・«characterization»（asymmetric）、Parthood（irreflexivity, asymmetry） | ぶつかる | 互いが互いの形をつくる（盃と顔）を、片向きの線でしか書けない |
+| phase は、互いに素で漏れの無い組に置く | OntoUML «phase» の Constraints："must be defined in a partition, i.e., a disjoint and complete generalization set"・Guizzardi p.109 | ぶつかる | 縁と渦、動と静を phase にすると、時の前後で切り分ける読みになる。3 に逆らう |
+| relator（関係を仲立ちする物） | OntoUML «relator»・Guizzardi p.236 | 半分合う | 間に立つ一つのまとまりを物として持てる。ただし relator が二つに依存するだけで、二つは relator に依存しない |
+| 関係を物にしない | Wand ほか p.510・Evermann p.46 | ぶつかる | 渦（間に立つまとまり）を物として持てない |
+
+### 判定
+
+段階的に移れる。条件は一つ：モデルは網の上に足す層にして、網を置き換えない。
+
+- 網の層（今の印と SKOS に近い読み）は、どのページにも残す。不二の対は、この層にだけ置く。
+- モデルの層は、個体がはっきりした物（本・人・ページ・記録）から足す。種類の一意・一方向の依存・互いに素な phase を求める構文は、不二の対に当てない。
+- 断絶が起きるのは、不二の対にモデルの層の構文を当てた所。そこは網に戻す、と決めておけば、移る途中で止まっても、網のままで読める。
+
+### LLM にとっての気がかり（Claude の見立て。確かめていない）
+
+モデルの層の構文（種類・互いに素・phase）は、「A ではなく B」の排他の読みを誘うかもしれない。網の層を残し、モデルの層の印に「一つの視点」の断り（記述の種類 «視点の論理» など）を添えると、その読みを抑えられるかもしれない。確かめるには、印を読ませた LLM の要約を、移る前と後で比べる。
+
+### 小さく始める試しの候補
+
+- 試し 1：般若心経のページ。経典は一つの物（本文）なので、モデルの層で「般若経の一つ」（実例）と書ける。中身の「色と空」は不二の対なので、網の層に残す。二つの層が一枚で並ぶかを見る。
+- 試し 2：影響を受けた本のページ（influences-management・influences-psychology）。本は一つの物で、「影響を与えた本」は役（role）。不二の対を含まない。
+
+どちらも、設計書 §8 の印の決まり（class・general・instance）に手を入れることになる。uml-2 が §8.3 を直している最中なので、§8 を触る時期は uml-2 と合わせる。
