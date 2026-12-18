@@ -22,16 +22,16 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "reader")
 
 # ナレッジタイプごとの、何をしているページかの手がかり。std-lib と、DITA が用語・概念の own-lib・ext-lib は語の定義
 KIND = {
-    "std-lib": "〇〇という語が何を指すかを、出典から定義する",
-    "own-lib": "問いを立てて、このサイトの見方で答える",
-    "ext-lib": "外の論（誰の、何の論か）を紹介する",
-    "adapter": "二つのもの（元と先）を掛け合わせて読み替える",
-    "test": "ある物差しを、何かに当てて確かめた結果を示す",
-    "proc": "誰が・何を・どのようにするかのやり方を書く",
-    "map": "〜を並べて、どこから読むかを案内する",
-    "log": "〜の出来事を、順にたどって記録する",
+    "std-lib": "〇〇という概念を解説しています",
+    "own-lib": "問いを立てて、このサイトの見方で答えています",
+    "ext-lib": "（誰の、何の）論を紹介しています",
+    "adapter": "〇〇と△△の二つをつなぎ、読み替えています（二つの名を必ず入れる）",
+    "test": "〇〇（物差し）を△△に当てて、確かめた結果を示しています",
+    "proc": "誰が・何を・どのようにするかのやり方を書いています",
+    "map": "〜を並べて、どこから読むかを案内しています",
+    "log": "〜の出来事を、順にたどって記録しています",
 }
-DEFINE = "〇〇という語が何を指すかを、出典から定義する"
+DEFINE = "〇〇という概念を解説しています"
 CONCEPT_DITA = {"pdTerm", "concept"}
 
 # 含むものに数える DITA の型と、その名
@@ -81,7 +81,7 @@ def phrase(text):
     main, also = kind_of(text)
     if main is None:
         return ""
-    return main + (f" ／ ほかに：{'・'.join(also)}" if also else "")
+    return "このページは、" + main + (f" ／ ほかに：{'・'.join(also)}" if also else "")
 
 
 def main():
