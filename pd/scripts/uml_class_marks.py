@@ -16,12 +16,24 @@
 - 部品の印 <!--CP:five-stages--> と <!--CP:stage-reception--> があれば、サイト共通の二つの «interface» を実現する、と描く。
   印のすぐ下が「🚧」なら工事中、「該当無し」なら該当無し、最初の文が保留を言うなら保留と、箱の下に添える（実現の線は、どれでも描く）。
 
-使い方：python3 -I pd/scripts/uml_class_marks.py pd/knowledge/research/<page>/READER-<page>.md <出力の svg>
+箱のリンク（2026-12-19）：page（ページの名）を渡すと、箱を SVG の <a> で包む（links()）。
+- 一般の語・関連・区別の相手：相手の概念ページへ。名は、クラスの名か、公開ページの題の頭（「とは」を除く）に一字ずつ合うものだけを引く。
+  近い名を寄せない（uml_model.py と同じ）。二つに当たる名と、当たらない名は包まない。
+- 性質（attr）：印を置いた章へ（印は、それを言う本文がある所に置く・concept-pages.md）。冒頭（章の前）の印は、題に名を含む章へ。
+  それも無ければ、定義の章（部品の印 definition の章）へ。
+- 下位の組の一つずつ：題に名を含む章へ。無ければ genset の印を置いた章へ。
+- 二つの «interface»：その部品の章へ。「このページ」の箱は包まない。
+
+使い方：python3 -I pd/scripts/uml_class_marks.py pd/knowledge/research/<page>/READER-<page>.md <出力の svg> [ページの名]
 """
+import functools
 import html
+import json
+import posixpath
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlparse
 
 MARK = re.compile(r"<!--UML:([a-z]+) (.*?)-->")
 # 印の近い形（2026-12-18）：<!-- と UML のあいだの空白・小文字の uml・全角のコロン・種類の大文字・種類のあとの空白の欠け。
@@ -107,6 +119,134 @@ def state(md, cid):
     return ""
 
 
+ROOT = Path(__file__).resolve().parents[2]
+FIVE_SEC_ID = "創造の5段階"  # concept_pages_markup.FIVE_SEC_ID（章の題を変える前の id を保つ）
+HEAD = re.compile(r"^(#{2,6})[ \t]+(.+?)[ \t]*#*[ \t]*$")
+
+
+def gfm_id(t):
+    """pandoc の gfm の見出しの id（小文字・字と数と空白と - _ だけを残し、空白を - に）。インラインの書式は外す"""
+    t = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", t)
+    t = re.sub(r"<[^>]+>", "", t).replace("`", "").replace("*", "")
+    t = re.sub(r"\s", " ", t.strip().lower())  # 全角の空白も - になる
+    t = re.sub(r"[^\w\- ]", "", t)
+    return t.replace(" ", "-")
+
+
+def sections(md):
+    """見出し（## 以下）の並び：(行の番号, 題, id)。同じ id は pandoc のとおり -1・-2 を付ける。コードの囲みの中は見ない"""
+    out, seen, fence = [], {}, False
+    for i, ln in enumerate(md.splitlines()):
+        if ln.lstrip().startswith("```"):
+            fence = not fence
+            continue
+        m = None if fence else HEAD.match(ln)
+        if not m:
+            continue
+        base = gfm_id(m.group(2))
+        n = seen.get(base, 0)
+        seen[base] = n + 1
+        out.append((i, m.group(2), base if n == 0 else f"{base}-{n}"))
+    return out
+
+
+@functools.lru_cache(maxsize=1)
+def page_index():
+    """名 → 公開の URL。クラスの名（正本 md の class の印）を先に、次に公開ページの題の頭。二つに当たる名は None"""
+    pages = json.loads((ROOT / "pd/pages.json").read_text(encoding="utf-8"))["pages"]
+    url_of = {}
+    full, head = {}, {}  # 題の全体（副題の無い題）と、題の頭（「：」「 — 」の前）
+    for p in pages:
+        if p.get("lang") != "ja" or p.get("path", "").startswith("blog/") or not p.get("url"):
+            continue
+        url_of[Path(p["path"]).stem] = url_of.get(Path(p["path"]).stem) or p["url"]
+        main = (p.get("title") or "").split(" | ")[0].strip()
+        for d, k in ((full, main), (head, re.split(r"：| — ", main)[0].strip())):
+            for k2 in {k, re.sub(r"とは$", "", k)} - {""}:
+                d.setdefault(k2, set()).add(p["url"])
+    idx = {k: (next(iter(v)) if len(v) == 1 else None) for k, v in head.items()}
+    idx.update({k: next(iter(v)) for k, v in full.items() if len(v) == 1})
+    for md in (ROOT / "pd/knowledge").rglob("READER-*.md"):
+        m = re.search(r"<!--UML:class (.*?)-->", md.read_text(encoding="utf-8"))
+        slug = md.stem.removeprefix("READER-")
+        if m and slug in url_of:
+            idx[m.group(1).strip()] = url_of[slug]
+    return idx, url_of
+
+
+def rel_url(frm, to):
+    """公開の URL から、ページから見た相対のリンクを作る"""
+    a, b = urlparse(frm).path, urlparse(to).path
+    r = posixpath.relpath(b if not b.endswith("/") else b + "index.html", posixpath.dirname(a))
+    return r.removesuffix("index.html") or "./"
+
+
+def links(md, page):
+    """箱ごとの行き先。{"page": {名: href}, "attr": {名: #id}, "sub": {名: #id}, "iface": {名: #id}, "miss": [名…]}"""
+    idx, url_of = page_index()
+    here = url_of.get(page)
+    secs = sections(md)
+    lines = md.splitlines()
+
+    def sec_at(i):
+        h = [s for s in secs if s[0] < i]
+        return h[-1][2] if h else None
+
+    def sec_named(n):
+        h = [s for s in secs if n and n in s[1]]
+        return h[0][2] if h else None
+
+    # 冒頭の性質の印で、題に名を含む章も無いものは、定義の章（部品の印 definition の章）へ
+    defn = next((sec_at(i) for i, ln in enumerate(lines) if "<!--CP:definition-->" in ln), None)
+    out = {"page": {}, "attr": {}, "sub": {}, "iface": {}, "miss": []}
+    for i, ln in enumerate(lines):
+        for kind, body in MARK.findall(ln):
+            parts = [x.strip() for x in body.split("|")]
+            if kind in ("general", "assoc", "distinct"):
+                u = idx.get(parts[0])
+                if u and here and u != here:
+                    out["page"][parts[0]] = rel_url(here, u)
+                elif u != here or not here:
+                    out["miss"].append(parts[0])
+            elif kind == "attr":
+                t = sec_at(i) or sec_named(parts[0]) or defn
+                if t:
+                    out["attr"][parts[0]] = "#" + t
+                else:
+                    out["miss"].append(parts[0])
+            elif kind == "genset":
+                for sub in (x.strip() for x in parts[1].split("・")):
+                    t = sec_named(sub) or sec_at(i)
+                    if t:
+                        out["sub"][sub] = "#" + t
+                    else:
+                        out["miss"].append(sub)
+    for cid, ja in INTERFACES:
+        if f"<!--CP:{cid}-->" in md:
+            if cid == "five-stages":
+                out["iface"][ja] = "#" + FIVE_SEC_ID
+            else:
+                t = sec_at(next(i for i, ln in enumerate(lines) if f"<!--CP:{cid}-->" in ln))
+                if t:
+                    out["iface"][ja] = "#" + t
+    return out
+
+
+def wrap(href, label, parts, name=1):
+    """箱を <a> で包む。label は読み上げと hover の題（<title>）。parts の name 番目の text（名の行）に下線の印を付ける"""
+    if not href:
+        return parts
+    parts = list(parts)
+    parts[name] = parts[name].replace("<text ", '<text class="uml-link__name" ', 1)
+    return [f'<a class="uml-link" href="{esc(href)}" aria-label="{esc(label)}"><title>{esc(label)}</title>'] + parts + ["</a>"]
+
+
+def page_mark(x, y):
+    """別のページへ飛ぶ箱の右上に置く、紙の印（link-mark.css の --link-mark-page と同じ線画・DESIGN-RULES §13）"""
+    return (f'<path transform="translate({x} {y}) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" '
+            f'fill="none" stroke="{MID}" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
 def esc(s):
     return html.escape(s, quote=True)
 
@@ -151,7 +291,9 @@ def line(pts, marker=None, dash=None, stroke=MID):
     return out
 
 
-def draw(m):
+def draw(m, L=None):
+    """L は links() の行き先（無ければ、箱を包まない）"""
+    L = L or {"page": {}, "attr": {}, "sub": {}, "iface": {}}
     W = 1200
     out = []
     # 中央：一般の語 → Class
@@ -159,9 +301,9 @@ def draw(m):
     top = 30
     if m["general"]:
         g, gread = m["general"][0]
-        out.append(box(cx - 130, top, 260, 60))
-        out.append(text(cx, top + 25, "（一般の語）", 16, fill=MID))
-        out.append(text(cx, top + 48, g, 22))
+        gh = L["page"].get(g)
+        out += wrap(gh, f"{g}のページへ", [box(cx - 130, top, 260, 60), text(cx, top + 25, "（一般の語）", 16, fill=MID),
+                                       text(cx, top + 48, g, 22)] + ([page_mark(cx + 112, top + 4)] if gh else []), name=2)
         gy = top + 60
         top += 160  # 一般の語の箱と Class の箱のあいだに、「このページ」の箱を置く間（判断 j6・2026-12-18）
     else:
@@ -186,9 +328,13 @@ def draw(m):
     out.append(f'<line x1="{cx - cw / 2}" y1="{top + 68}" x2="{cx + cw / 2}" y2="{top + 68}" stroke="{NAVY}" stroke-width="2"/>')
     for i, (a, v, k) in enumerate(attrs):
         ay = top + 98 + 34 * i
-        out.append(text(cx - cw / 2 + 18, ay, f"{a}：{v}", 19, anchor="start"))
+        ah = L["attr"].get(a)
+        row = [text(cx - cw / 2 + 18, ay, f"{a}：{v}", 19, anchor="start")]
         if k:
-            out.append(text(cx + cw / 2 - 14, ay, f"«{k}»", 14, anchor="end", fill=MID))
+            row.append(text(cx + cw / 2 - 14, ay, f"«{k}»", 14, anchor="end", fill=MID))
+        if ah:  # 性質は箱でなく行なので、押せる広さの透明な帯を敷く
+            row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{ay - 24}" width="{cw - 12}" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>')
+        out += wrap(ah, f"性質「{a}」の章へ", row, name=1 if ah else 0)
     if m["general"]:
         out.append(line([(cx, top), (cx, gy)], marker="tri"))
         # 読みの文は矢印の右に置く。右の実現の線に届くなら、その手前で折り返す
@@ -206,10 +352,12 @@ def draw(m):
     tight = len(left) > 5  # 多いときは箱を詰める
     bh, step = (50, 60) if tight else (66, 92)
     for n, v, k in left:
-        out.append(box(20, ly, 250, bh))
         sub = ("«区別» " if k == "distinct" else "") + v
-        out.append(text(145, ly + (22 if tight else 28), n, fit_size(n, 18 if tight else 20, 236)))
-        out.append(text(145, ly + (42 if tight else 52), sub, fit_size(sub, 14 if tight else 15, 240), fill=MID))
+        nh = L["page"].get(n)
+        out += wrap(nh, f"{n}のページへ", [box(20, ly, 250, bh),
+                                        text(145, ly + (22 if tight else 28), n, fit_size(n, 18 if tight else 20, 236 - (28 if nh else 0))),
+                                        text(145, ly + (42 if tight else 52), sub, fit_size(sub, 14 if tight else 15, 240), fill=MID)]
+                    + ([page_mark(250, ly + 4)] if nh else []))
         ey = min(max(ly + bh / 2, cls_top + 14), cls_bot - 14)
         if k == "assoc":
             out.append(line([(270, ly + bh / 2), (cx - cw / 2, ey)]))
@@ -224,9 +372,9 @@ def draw(m):
     iw = 1180 - ix
     icx = ix + iw // 2
     for ja, st in m["interfaces"]:
-        out.append(box(ix, ry, iw, 56, stroke=MUTE if st == "該当無し" else MID))
-        out.append(text(icx, ry + 22, "«interface»", 14, fill=MID))
-        out.append(text(icx, ry + 45, ja, 19, fill=MID if st == "該当無し" else INK))
+        out += wrap(L["iface"].get(ja), f"「{ja}」の章へ", [box(ix, ry, iw, 56, stroke=MUTE if st == "該当無し" else MID),
+                                                          text(icx, ry + 22, "«interface»", 14, fill=MID),
+                                                          text(icx, ry + 45, ja, 19, fill=MID if st == "該当無し" else INK)], name=2)
         out.append(line([(cx + cw / 2, cls_top + 24), (elbow, cls_top + 24), (elbow, ry + 28), (ix, ry + 28)], marker="tri", dash="8 6"))
         if st:
             out.append(text(ix + iw - 8, ry + 76, ("🚧 " if st == "工事中" else "") + st, 14, anchor="end", fill=MID))
@@ -274,8 +422,9 @@ def draw(m):
                 bx = x0 + i * (bw + gap)
                 out.append(f'<line x1="{bx + bw / 2}" y1="{hub}" x2="{bx + bw / 2}" y2="{y}" stroke="{MID}" stroke-width="2"/>')
                 hi = sub == strong
-                out.append(box(bx, y, bw, 56, fill="#eef0f7" if hi else "#ffffff", stroke=NAVY if hi else MID, sw=3 if hi else 2))
-                out.append(text(bx + bw / 2, y + 35, sub, 17, weight="700" if hi else None))
+                out += wrap(L["sub"].get(sub), f"「{sub}」の章へ",
+                            [box(bx, y, bw, 56, fill="#eef0f7" if hi else "#ffffff", stroke=NAVY if hi else MID, sw=3 if hi else 2),
+                             text(bx + bw / 2, y + 35, sub, 17, weight="700" if hi else None)])
             y += 100
         y -= 20
     # 下：実例（InstanceSpecification）
@@ -317,9 +466,14 @@ def draw(m):
     return head + f'<rect width="{W}" height="{H}" fill="#ffffff"/>\n' + "\n".join(out) + "\n</svg>\n"
 
 
-def build(md_path, svg_path):
+def render(md, page=None):
+    """印から図を描く。page（ページの名）があれば、箱をリンクで包む"""
+    return draw(parse(md), links(md, page) if page else None)
+
+
+def build(md_path, svg_path, page=None):
     md = Path(md_path).read_text(encoding="utf-8")
-    svg = draw(parse(md))
+    svg = render(md, page)
     p = Path(svg_path)
     if not p.exists() or p.read_text(encoding="utf-8") != svg:
         p.write_text(svg, encoding="utf-8")
@@ -327,4 +481,4 @@ def build(md_path, svg_path):
 
 
 if __name__ == "__main__":
-    build(sys.argv[1], sys.argv[2])
+    build(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)

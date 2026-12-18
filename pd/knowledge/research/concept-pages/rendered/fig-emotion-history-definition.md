@@ -25,70 +25,106 @@
 <text x="391.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="306.5" y1="178" x2="893.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <text x="324.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">範囲：心理学と神経科学を中心に 15 の見方</text>
-<text x="324.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">一語が指すもの：体と脳の状態・感じられる気持ち・言葉の概念</text>
-<text x="324.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">日本語の呼び名：A 感情・E 感情・F 感情</text>
+<a class="uml-link" href="#感情という一語が指すもの--状態感じ概念" aria-label="性質「一語が指すもの」の章へ"><title>性質「一語が指すもの」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="218" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">一語が指すもの：体と脳の状態・感じられる気持ち・言葉の概念</text>
+</a>
+<a class="uml-link" href="#日本語の感情を定める難しさ--武藤と白井" aria-label="性質「日本語の呼び名」の章へ"><title>性質「日本語の呼び名」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="252" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">日本語の呼び名：A 感情・E 感情・F 感情</text>
+</a>
+<a class="uml-link" href="emotion.html" aria-label="感情のページへ"><title>感情のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">感情</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">感情</text>
 <text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">「感情とは」の一覧表の、一つずつの見方を開く</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,73.0 306.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="decision-making.html" aria-label="意思決定のページへ"><title>意思決定のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">意思決定</text>
+<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">意思決定</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">選ぶことと感情のつながり</text>
+<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,165.0 306.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
 <polyline points="600,326 600.0,306.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,290 L608.0,306.0 L592.0,306.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="612" y="318" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="326" x2="1035.0" y2="326" stroke="#334155" stroke-width="2"/>
 <line x1="165.0" y1="326" x2="165.0" y2="360" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#魂の動きとしての情念--デカルト" aria-label="「デカルト」の章へ"><title>「デカルト」の章へ</title>
 <rect x="35.0" y="360" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="165.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">デカルト</text>
+<text class="uml-link__name" x="165.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">デカルト</text>
+</a>
 <line x1="455.0" y1="326" x2="455.0" y2="360" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#感情の表し方を進化から説明する--ダーウィン" aria-label="「ダーウィン」の章へ"><title>「ダーウィン」の章へ</title>
 <rect x="325.0" y="360" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="455.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">ダーウィン</text>
+<text class="uml-link__name" x="455.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">ダーウィン</text>
+</a>
 <line x1="745.0" y1="326" x2="745.0" y2="360" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#体の変化を感じることが感情である--ジェームズとランゲ" aria-label="「ジェームズとランゲ」の章へ"><title>「ジェームズとランゲ」の章へ</title>
 <rect x="615.0" y="360" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="745.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">ジェームズとランゲ</text>
+<text class="uml-link__name" x="745.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">ジェームズとランゲ</text>
+</a>
 <line x1="1035.0" y1="326" x2="1035.0" y2="360" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#感じの三つの向きと感じの流れとしての情動--ヴント" aria-label="「ヴント」の章へ"><title>「ヴント」の章へ</title>
 <rect x="905.0" y="360" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1035.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">ヴント</text>
+<text class="uml-link__name" x="1035.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">ヴント</text>
+</a>
 <line x1="12" y1="426" x2="1035.0" y2="426" stroke="#334155" stroke-width="2"/>
 <line x1="12" y1="326" x2="12" y2="426" stroke="#334155" stroke-width="2"/>
 <line x1="165.0" y1="426" x2="165.0" y2="460" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#内臓の変化だけでは感情は分けられない--キャノン" aria-label="「キャノン」の章へ"><title>「キャノン」の章へ</title>
 <rect x="35.0" y="460" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="165.0" y="495" font-size="17" text-anchor="middle" fill="#0f172a">キャノン</text>
+<text class="uml-link__name" x="165.0" y="495" font-size="17" text-anchor="middle" fill="#0f172a">キャノン</text>
+</a>
 <line x1="455.0" y1="426" x2="455.0" y2="460" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#体の興奮とその解釈--シャクターとシンガー" aria-label="「シャクターとシンガー」の章へ"><title>「シャクターとシンガー」の章へ</title>
 <rect x="325.0" y="460" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="455.0" y="495" font-size="17" text-anchor="middle" fill="#0f172a">シャクターとシンガー</text>
+<text class="uml-link__name" x="455.0" y="495" font-size="17" text-anchor="middle" fill="#0f172a">シャクターとシンガー</text>
+</a>
 <line x1="745.0" y1="426" x2="745.0" y2="460" stroke="#334155" stroke-width="2"/>
 <rect x="615.0" y="460" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="745.0" y="495" font-size="17" text-anchor="middle" fill="#0f172a">基本の感情</text>
 <line x1="1035.0" y1="426" x2="1035.0" y2="460" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#出来事の評価から生まれる--評価理論" aria-label="「評価理論」の章へ"><title>「評価理論」の章へ</title>
 <rect x="905.0" y="460" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1035.0" y="495" font-size="17" text-anchor="middle" fill="#0f172a">評価理論</text>
+<text class="uml-link__name" x="1035.0" y="495" font-size="17" text-anchor="middle" fill="#0f172a">評価理論</text>
+</a>
 <line x1="12" y1="526" x2="1035.0" y2="526" stroke="#334155" stroke-width="2"/>
 <line x1="12" y1="326" x2="12" y2="526" stroke="#334155" stroke-width="2"/>
 <line x1="165.0" y1="526" x2="165.0" y2="560" stroke="#334155" stroke-width="2"/>
 <rect x="35.0" y="560" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="165.0" y="595" font-size="17" text-anchor="middle" fill="#0f172a">文化と感情</text>
 <line x1="455.0" y1="526" x2="455.0" y2="560" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#二つの軸の上に並べる--ラッセルの円環" aria-label="「ラッセル」の章へ"><title>「ラッセル」の章へ</title>
 <rect x="325.0" y="560" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="455.0" y="595" font-size="17" text-anchor="middle" fill="#0f172a">ラッセル</text>
+<text class="uml-link__name" x="455.0" y="595" font-size="17" text-anchor="middle" fill="#0f172a">ラッセル</text>
+</a>
 <line x1="745.0" y1="526" x2="745.0" y2="560" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#脳が組み立てる--バレットの構成" aria-label="「バレット」の章へ"><title>「バレット」の章へ</title>
 <rect x="615.0" y="560" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="745.0" y="595" font-size="17" text-anchor="middle" fill="#0f172a">バレット</text>
+<text class="uml-link__name" x="745.0" y="595" font-size="17" text-anchor="middle" fill="#0f172a">バレット</text>
+</a>
 <line x1="1035.0" y1="526" x2="1035.0" y2="560" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#体の印が選ぶことを助ける--ダマシオ" aria-label="「ダマシオ」の章へ"><title>「ダマシオ」の章へ</title>
 <rect x="905.0" y="560" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1035.0" y="595" font-size="17" text-anchor="middle" fill="#0f172a">ダマシオ</text>
+<text class="uml-link__name" x="1035.0" y="595" font-size="17" text-anchor="middle" fill="#0f172a">ダマシオ</text>
+</a>
 <line x1="12" y1="626" x2="890.0" y2="626" stroke="#334155" stroke-width="2"/>
 <line x1="12" y1="326" x2="12" y2="626" stroke="#334155" stroke-width="2"/>
 <line x1="310.0" y1="626" x2="310.0" y2="660" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#体の内側の信号から推し量る--セス" aria-label="「セス」の章へ"><title>「セス」の章へ</title>
 <rect x="180.0" y="660" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="310.0" y="695" font-size="17" text-anchor="middle" fill="#0f172a">セス</text>
+<text class="uml-link__name" x="310.0" y="695" font-size="17" text-anchor="middle" fill="#0f172a">セス</text>
+</a>
 <line x1="600.0" y1="626" x2="600.0" y2="660" stroke="#334155" stroke-width="2"/>
 <rect x="470.0" y="660" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="695" font-size="17" text-anchor="middle" fill="#0f172a">アドルフスとルドゥー</text>
 <line x1="890.0" y1="626" x2="890.0" y2="660" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#日本語の感情を定める難しさ--武藤と白井" aria-label="「武藤と白井」の章へ"><title>「武藤と白井」の章へ</title>
 <rect x="760.0" y="660" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="890.0" y="695" font-size="17" text-anchor="middle" fill="#0f172a">武藤と白井</text>
+<text class="uml-link__name" x="890.0" y="695" font-size="17" text-anchor="middle" fill="#0f172a">武藤と白井</text>
+</a>
 <rect x="20" y="750" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="784" font-size="17" text-anchor="start" fill="#0f172a">{デカルト以外の哲学者や東洋思想の見方まで並べたと読まない}</text>
 <text x="36" y="816" font-size="17" text-anchor="start" fill="#0f172a">{「基本」の感情を、三人が同じ所に置いていると読まない}</text>

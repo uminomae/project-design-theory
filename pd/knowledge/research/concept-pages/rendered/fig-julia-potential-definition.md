@@ -23,20 +23,35 @@
 <polyline points="429.0,70 429.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M421.0,94.0 L429.0,110 L437.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="439.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="354.0" y1="178" x2="846.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="372.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">z：起業家の脳内の自己（仮に置く）</text>
+<a class="uml-link" href="#z-は起業家の脳内の自己" aria-label="性質「z」の章へ"><title>性質「z」の章へ</title>
+<rect class="uml-link__hit" x="360.0" y="184" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">z：起業家の脳内の自己（仮に置く）</text>
+</a>
 <text x="372.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">z²：脳内で起きる自己と自己の掛け算（仮に置く）</text>
-<text x="372.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">c：Love と呼びたいものの重力（仮に置く）</text>
+<a class="uml-link" href="#c-は一歩ごとに同じだけ引き寄せる" aria-label="性質「c」の章へ"><title>性質「c」の章へ</title>
+<rect class="uml-link__hit" x="360.0" y="252" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">c：Love と呼びたいものの重力（仮に置く）</text>
+</a>
+<a class="uml-link" href="holding.html" aria-label="抱持のページへ"><title>抱持のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">抱持</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">抱持</text>
 <text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">意味を決めずに抱えたまま進むところが重なって見える</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,73.0 354.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <text x="145" y="184" font-size="11" text-anchor="middle" fill="#334155">その Love と呼びたいものを、漸化式の c に置いた</text>
+<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,165.0 354.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="decision-making.html" aria-label="意思決定のページへ"><title>意思決定のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">意思決定</text>
+<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">意思決定</text>
 <text x="145" y="276" font-size="14" text-anchor="middle" fill="#334155">この置き方を意思決定に当てた仮の案</text>
+<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,257.0 354.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="376" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="410" font-size="17" text-anchor="start" fill="#0f172a">{c の値に、良い値と悪い値があると読まない}</text>

@@ -27,15 +27,27 @@
 <text x="400.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">指し方：テストで測らないもの（残りの側）</text>
 <text x="400.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">測り方：質問紙・評定・ふるまいの記録</text>
 <text x="400.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">混ざり方：課題ごとに頭の力・やる気と混ざる</text>
-<text x="400.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">変わりうるか：一生のあいだに変わりうる</text>
-<text x="400.5" y="344" font-size="19" text-anchor="start" fill="#0f172a">テストとの関係：点数の中にも入り込む</text>
+<a class="uml-link" href="#非認知はテストで測らないものという呼び名" aria-label="性質「変わりうるか」の章へ"><title>性質「変わりうるか」の章へ</title>
+<rect class="uml-link__hit" x="388.5" y="286" width="423" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="400.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">変わりうるか：一生のあいだに変わりうる</text>
+</a>
+<a class="uml-link" href="#サブセットの見方へ" aria-label="性質「テストとの関係」の章へ"><title>性質「テストとの関係」の章へ</title>
+<rect class="uml-link__hit" x="388.5" y="320" width="423" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="400.5" y="344" font-size="19" text-anchor="start" fill="#0f172a">テストとの関係：点数の中にも入り込む</text>
+</a>
+<a class="uml-link" href="emerging-abilities.html" aria-label="新しく注目されている能力のページへ"><title>新しく注目されている能力のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="19" text-anchor="middle" fill="#0f172a">新しく注目されている能力</text>
+<text class="uml-link__name" x="145" y="68" font-size="17" text-anchor="middle" fill="#0f172a">新しく注目されている能力</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">名前の付け直し</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,73.0 382.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="personality.html" aria-label="性格のページへ"><title>性格のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">性格</text>
+<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">性格</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">性格の特性は、言い方の一つ</text>
+<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,165.0 382.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">頭脳の能力</text>
@@ -45,30 +57,43 @@
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">ビッグファイブ</text>
 <text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">質問紙で測る主な分け方</text>
 <polyline points="270,349.0 382.5,344" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="abilities.html" aria-label="能力のページへ"><title>能力のページへ</title>
 <rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">能力</text>
+<text class="uml-link__name" x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">能力</text>
 <text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">テストで測る力はその一部</text>
+<path transform="translate(250 412) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,441.0 382.5,344" fill="none" stroke="#334155" stroke-width="2"/>
 <polyline points="600,516 600.0,374.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,358 L608.0,374.0 L592.0,374.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="612" y="508" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="516" x2="1035.0" y2="516" stroke="#334155" stroke-width="2"/>
 <line x1="165.0" y1="516" x2="165.0" y2="550" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#非認知はテストで測らないものという呼び名" aria-label="「ソフトスキル」の章へ"><title>「ソフトスキル」の章へ</title>
 <rect x="35.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="165.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">ソフトスキル</text>
+<text class="uml-link__name" x="165.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">ソフトスキル</text>
+</a>
 <line x1="455.0" y1="516" x2="455.0" y2="550" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#非認知はテストで測らないものという呼び名" aria-label="「性格の特性」の章へ"><title>「性格の特性」の章へ</title>
 <rect x="325.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="455.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">性格の特性</text>
+<text class="uml-link__name" x="455.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">性格の特性</text>
+</a>
 <line x1="745.0" y1="516" x2="745.0" y2="550" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#非認知はテストで測らないものという呼び名" aria-label="「非認知の能力」の章へ"><title>「非認知の能力」の章へ</title>
 <rect x="615.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="745.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">非認知の能力</text>
+<text class="uml-link__name" x="745.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">非認知の能力</text>
+</a>
 <line x1="1035.0" y1="516" x2="1035.0" y2="550" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#非認知はテストで測らないものという呼び名" aria-label="「人格のスキル」の章へ"><title>「人格のスキル」の章へ</title>
 <rect x="905.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1035.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">人格のスキル</text>
+<text class="uml-link__name" x="1035.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">人格のスキル</text>
+</a>
 <line x1="12" y1="616" x2="600.0" y2="616" stroke="#334155" stroke-width="2"/>
 <line x1="12" y1="516" x2="12" y2="616" stroke="#334155" stroke-width="2"/>
 <line x1="600.0" y1="616" x2="600.0" y2="650" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#非認知はテストで測らないものという呼び名" aria-label="「社会情動的スキル」の章へ"><title>「社会情動的スキル」の章へ</title>
 <rect x="470.0" y="650" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="600.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">社会情動的スキル</text>
+<text class="uml-link__name" x="600.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">社会情動的スキル</text>
+</a>
 <rect x="20" y="740" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="774" font-size="17" text-anchor="start" fill="#0f172a">{質問紙の答えを、ふるまいより確かと読まない}</text>
 <text x="36" y="806" font-size="17" text-anchor="start" fill="#0f172a">{ご褒美で上がった出来が続くと読まない}</text>

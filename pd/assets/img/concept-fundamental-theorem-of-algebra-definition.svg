@@ -12,19 +12,34 @@
 <text x="852.5" y="208" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
 <text x="351.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">平面で足りる：外の数は要らない</text>
 <text x="852.5" y="242" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
-<text x="351.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">数え方：重なった答えも数える</text>
-<text x="351.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">zⁿ = 1 の答え：円を n 等分する n 個の点</text>
+<a class="uml-link" href="#答えの数は次数と同じ" aria-label="性質「数え方」の章へ"><title>性質「数え方」の章へ</title>
+<rect class="uml-link__hit" x="339.5" y="252" width="521" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="351.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">数え方：重なった答えも数える</text>
+</a>
+<a class="uml-link" href="#zⁿ--1-の答えは円を-n-等分する" aria-label="性質「zⁿ = 1 の答え」の章へ"><title>性質「zⁿ = 1 の答え」の章へ</title>
+<rect class="uml-link__hit" x="339.5" y="286" width="521" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="351.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">zⁿ = 1 の答え：円を n 等分する n 個の点</text>
+</a>
+<a class="uml-link" href="rotation-multiplication.html" aria-label="回転の掛け算のページへ"><title>回転の掛け算のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
 <text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">i を掛けると 90 度回ることを、数直線から一歩ずつ説明する</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,73.0 333.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="fundamental-theorem-of-algebra-analogy.html" aria-label="代数学の基本定理の当てはめのページへ"><title>代数学の基本定理の当てはめのページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="160" font-size="18" text-anchor="middle" fill="#0f172a">代数学の基本定理の当てはめ</text>
+<text class="uml-link__name" x="145" y="160" font-size="16" text-anchor="middle" fill="#0f172a">代数学の基本定理の当てはめ</text>
 <text x="145" y="184" font-size="11" text-anchor="middle" fill="#334155">登場人物を、人の意識やプロジェクトの駆動源に仮に当てて考える</text>
+<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,165.0 333.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="euler-formula.html" aria-label="オイラーの式のページへ"><title>オイラーの式のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">オイラーの式</text>
+<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">オイラーの式</text>
 <text x="145" y="276" font-size="11" text-anchor="middle" fill="#334155">円の上を同じ角度ずつ回る点を、指数の形で書く式</text>
+<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,257.0 333.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="65.0" y="380" font-size="16" text-anchor="start" fill="#334155">実例</text>
 <rect x="65.0" y="394" width="330" height="112" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

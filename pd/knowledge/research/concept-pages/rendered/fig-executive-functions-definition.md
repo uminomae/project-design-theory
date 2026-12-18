@@ -24,18 +24,31 @@
 <text x="420.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="335.0" y1="178" x2="865.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <text x="353.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">筋：知能検査の因子とは別の筋で分けられてきた頭の働き</text>
-<text x="353.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">実行機能の向き：目当てに沿って動かす</text>
-<text x="353.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">三つの働き：切り替え・更新・抑え</text>
-<text x="353.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">作業記憶の量：まとまりが 3 から 5 ほど</text>
+<a class="uml-link" href="#知能検査の外で分けられてきた頭の働き" aria-label="性質「実行機能の向き」の章へ"><title>性質「実行機能の向き」の章へ</title>
+<rect class="uml-link__hit" x="341.0" y="218" width="518" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="353.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">実行機能の向き：目当てに沿って動かす</text>
+</a>
+<a class="uml-link" href="#知能検査の外で分けられてきた頭の働き" aria-label="性質「三つの働き」の章へ"><title>性質「三つの働き」の章へ</title>
+<rect class="uml-link__hit" x="341.0" y="252" width="518" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="353.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">三つの働き：切り替え・更新・抑え</text>
+</a>
+<a class="uml-link" href="#知能検査の外で分けられてきた頭の働き" aria-label="性質「作業記憶の量」の章へ"><title>性質「作業記憶の量」の章へ</title>
+<rect class="uml-link__hit" x="341.0" y="286" width="518" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="353.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">作業記憶の量：まとまりが 3 から 5 ほど</text>
+</a>
 <polyline points="600,360 600.0,340.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,324 L608.0,340.0 L592.0,340.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="612" y="352" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 頭の働きの分け方</text>
 <line x1="465.0" y1="360" x2="735.0" y2="360" stroke="#334155" stroke-width="2"/>
 <line x1="465.0" y1="360" x2="465.0" y2="394" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#知能検査の外で分けられてきた頭の働き" aria-label="「実行機能」の章へ"><title>「実行機能」の章へ</title>
 <rect x="345.0" y="394" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="465.0" y="429" font-size="17" text-anchor="middle" fill="#0f172a">実行機能</text>
+<text class="uml-link__name" x="465.0" y="429" font-size="17" text-anchor="middle" fill="#0f172a">実行機能</text>
+</a>
 <line x1="735.0" y1="360" x2="735.0" y2="394" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#知能検査の外で分けられてきた頭の働き" aria-label="「作業記憶」の章へ"><title>「作業記憶」の章へ</title>
 <rect x="615.0" y="394" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="735.0" y="429" font-size="17" text-anchor="middle" fill="#0f172a">作業記憶</text>
+<text class="uml-link__name" x="735.0" y="429" font-size="17" text-anchor="middle" fill="#0f172a">作業記憶</text>
+</a>
 <rect x="20" y="484" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="518" font-size="17" text-anchor="start" fill="#0f172a">{実行機能を知能と同じと読まない}</text>
 <text x="36" y="550" font-size="17" text-anchor="start" fill="#0f172a">{作業記憶の容量を g と同じと読まない}</text>

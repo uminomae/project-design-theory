@@ -26,41 +26,66 @@
 <polyline points="391.0,90.0 391.0,130.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M383.0,114.0 L391.0,130.0 L399.0,114.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="401.0" y="114.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="316.0" y1="198.0" x2="884.0" y2="198.0" stroke="#2e3a6e" stroke-width="2"/>
-<text x="334.0" y="228.0" font-size="19" text-anchor="start" fill="#0f172a">何の名か：いくつもの開発手法をまとめて呼ぶ名</text>
-<text x="334.0" y="262.0" font-size="19" text-anchor="start" fill="#0f172a">価値の置き方：計画に従うことより、変化への対応に重く置く</text>
-<text x="334.0" y="296.0" font-size="19" text-anchor="start" fill="#0f172a">根：くり返して少しずつ作るやり方（反復と増分の開発）</text>
+<a class="uml-link" href="#アジャイルを一旦どう定義するか" aria-label="性質「何の名か」の章へ"><title>性質「何の名か」の章へ</title>
+<rect class="uml-link__hit" x="322.0" y="204.0" width="556" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="334.0" y="228.0" font-size="19" text-anchor="start" fill="#0f172a">何の名か：いくつもの開発手法をまとめて呼ぶ名</text>
+</a>
+<a class="uml-link" href="#アジャイルを一旦どう定義するか" aria-label="性質「価値の置き方」の章へ"><title>性質「価値の置き方」の章へ</title>
+<rect class="uml-link__hit" x="322.0" y="238.0" width="556" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="334.0" y="262.0" font-size="19" text-anchor="start" fill="#0f172a">価値の置き方：計画に従うことより、変化への対応に重く置く</text>
+</a>
+<a class="uml-link" href="#アジャイルの陰に隠れる細かな事柄" aria-label="性質「根」の章へ"><title>性質「根」の章へ</title>
+<rect class="uml-link__hit" x="322.0" y="272.0" width="556" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="334.0" y="296.0" font-size="19" text-anchor="start" fill="#0f172a">根：くり返して少しずつ作るやり方（反復と増分の開発）</text>
+</a>
 <rect x="20" y="40" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="62" font-size="17" text-anchor="middle" fill="#0f172a">竹内と野中の 1986 年の論文</text>
 <text x="145" y="82" font-size="14" text-anchor="middle" fill="#334155">スクラムの名と組み方の着想のもと</text>
 <polyline points="270,65.0 316.0,144.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="method-design.html" aria-label="プロジェクトの進め方をデザインするのページへ"><title>プロジェクトの進め方をデザインするのページへ</title>
 <rect x="20" y="100" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="122" font-size="13" text-anchor="middle" fill="#0f172a">プロジェクトの進め方をデザインする</text>
+<text class="uml-link__name" x="145" y="122" font-size="12" text-anchor="middle" fill="#0f172a">プロジェクトの進め方をデザインする</text>
 <text x="145" y="142" font-size="14" text-anchor="middle" fill="#334155">くり返して少しずつ作る側に置く</text>
+<path transform="translate(250 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,125.0 316.0,144.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="method-conditions.html" aria-label="プロジェクト手法の適用条件のページへ"><title>プロジェクト手法の適用条件のページへ</title>
 <rect x="20" y="160" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="182" font-size="18" text-anchor="middle" fill="#0f172a">プロジェクト手法の適用条件</text>
+<text class="uml-link__name" x="145" y="182" font-size="16" text-anchor="middle" fill="#0f172a">プロジェクト手法の適用条件</text>
 <text x="145" y="202" font-size="14" text-anchor="middle" fill="#334155">手法ごとの合う場を並べる</text>
+<path transform="translate(250 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,185.0 316.0,185.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="plan.html" aria-label="計画のページへ"><title>計画のページへ</title>
 <rect x="20" y="220" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="242" font-size="18" text-anchor="middle" fill="#0f172a">計画</text>
+<text class="uml-link__name" x="145" y="242" font-size="18" text-anchor="middle" fill="#0f172a">計画</text>
 <text x="145" y="262" font-size="14" text-anchor="middle" fill="#334155">計画より変化への対応を（宣言）</text>
+<path transform="translate(250 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,245.0 316.0,245.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="project-management.html" aria-label="プロジェクトマネジメントのページへ"><title>プロジェクトマネジメントのページへ</title>
 <rect x="20" y="280" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="302" font-size="18" text-anchor="middle" fill="#0f172a">プロジェクトマネジメント</text>
+<text class="uml-link__name" x="145" y="302" font-size="17" text-anchor="middle" fill="#0f172a">プロジェクトマネジメント</text>
 <text x="145" y="322" font-size="14" text-anchor="middle" fill="#334155">流れの型に反復型を挙げる（APM）</text>
+<path transform="translate(250 284) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,305.0 316.0,296.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="340" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="362" font-size="18" text-anchor="middle" fill="#0f172a">一つの手法</text>
 <text x="145" y="382" font-size="14" text-anchor="middle" fill="#334155">«区別» いくつもの手法をまとめた名</text>
 <polyline points="316.0,296.0 270,365.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M272.2,347.2 L270,365.0 L285.5,356.1" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="939.0" y="40" width="241.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1059.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text x="1059.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<text class="uml-link__name" x="1059.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+</a>
 <polyline points="884.0,154.0 899.0,154.0 899.0,68 923.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M939.0,68 L923.0,76.0 L923.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172.0" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="939.0" y="140" width="241.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1059.0" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text x="1059.0" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<text class="uml-link__name" x="1059.0" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
 <polyline points="884.0,154.0 899.0,154.0 899.0,168 923.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M939.0,168 L923.0,176.0 L923.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172.0" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="907.0" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
@@ -68,25 +93,37 @@
 <text x="612" y="408" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="416" x2="1035.0" y2="416" stroke="#334155" stroke-width="2"/>
 <line x1="165.0" y1="416" x2="165.0" y2="450" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#アジャイルはこれまでどう言われてきたか" aria-label="「辞典の一般の語」の章へ"><title>「辞典の一般の語」の章へ</title>
 <rect x="35.0" y="450" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="165.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">辞典の一般の語</text>
+<text class="uml-link__name" x="165.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">辞典の一般の語</text>
+</a>
 <line x1="455.0" y1="416" x2="455.0" y2="450" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#アジャイルはこれまでどう言われてきたか" aria-label="「百科事典の手法の総称」の章へ"><title>「百科事典の手法の総称」の章へ</title>
 <rect x="325.0" y="450" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="455.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">百科事典の手法の総称</text>
+<text class="uml-link__name" x="455.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">百科事典の手法の総称</text>
+</a>
 <line x1="745.0" y1="416" x2="745.0" y2="450" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#アジャイルはこれまでどう言われてきたか" aria-label="「宣言の価値」の章へ"><title>「宣言の価値」の章へ</title>
 <rect x="615.0" y="450" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="745.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">宣言の価値</text>
+<text class="uml-link__name" x="745.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">宣言の価値</text>
+</a>
 <line x1="1035.0" y1="416" x2="1035.0" y2="450" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#アジャイルはこれまでどう言われてきたか" aria-label="「反復と増分の開発の一つ」の章へ"><title>「反復と増分の開発の一つ」の章へ</title>
 <rect x="905.0" y="450" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1035.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">反復と増分の開発の一つ</text>
+<text class="uml-link__name" x="1035.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">反復と増分の開発の一つ</text>
+</a>
 <line x1="12" y1="516" x2="745.0" y2="516" stroke="#334155" stroke-width="2"/>
 <line x1="12" y1="416" x2="12" y2="516" stroke="#334155" stroke-width="2"/>
 <line x1="455.0" y1="516" x2="455.0" y2="550" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#アジャイルはこれまでどう言われてきたか" aria-label="「協働の文化」の章へ"><title>「協働の文化」の章へ</title>
 <rect x="325.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="455.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">協働の文化</text>
+<text class="uml-link__name" x="455.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">協働の文化</text>
+</a>
 <line x1="745.0" y1="516" x2="745.0" y2="550" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#アジャイルはこれまでどう言われてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
 <rect x="615.0" y="550" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="745.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<text class="uml-link__name" x="745.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+</a>
 <rect x="20" y="640" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{言い方が一つにまとまっていると読まない}</text>
 <text x="36" y="706" font-size="17" text-anchor="start" fill="#0f172a">{計画を捨てる進め方と読まない}</text>
