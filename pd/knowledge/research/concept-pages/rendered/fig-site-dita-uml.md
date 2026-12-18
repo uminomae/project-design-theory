@@ -1,7 +1,7 @@
 <details id="fig-site-dita-uml-props" data-peek hidden><summary>十の型の図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
-- ページの種類（ナレッジタイプ）：アダプタ（interface の印）
+- ページの種類（ナレッジタイプ）：アダプタ（adapter）
 - 約束（«interface»）の名：「DITA の型を、このサイトに当てる」
 - 操作：「元の型」「定義」「持つ部分（元の型の中の場所）」「見本」
 - 約束を満たすもの：「pdGuideMap」「pdSiteGuide」「pdTerm」「pdInquiry」「pdPractice」「pdSelfCheck」「pdTranslation」「pdRecord」「pdInteractiveModel」「pdCatalog」

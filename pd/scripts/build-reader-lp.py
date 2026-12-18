@@ -36,6 +36,20 @@ def band_models():
     return _CBM
 
 
+_PM = None
+
+
+def page_marks():
+    """公開の HTML の印と帯を読む決まり（scripts/page_marks.py）。一度だけ読む。"""
+    global _PM
+    if _PM is None:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("page_marks", ROOT.parent / "scripts/page_marks.py")
+        _PM = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(_PM)
+    return _PM
+
+
 # 頭の注意書きの正本の行のリンクの言葉（docs/rules/writing.md §6-8 の 4）
 SOURCE_LABEL = {
     "ja": {"md": "GitHub の原稿", "JA-TEXT": "GitHub の対訳"},
@@ -2138,7 +2152,8 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     date_paths += [str(p) for p in sm_files]
     # 概念ページ（#248）：部品の印 <!--CP:…--> は消し、図の印 <!--FIGURE:id--> は concept-figures.json の live の図だけを差し込む
     import concept_pages_markup
-    body_md, cp_files = concept_pages_markup.expand(body_md)
+    # 図のプロパティのページの種類の欄は、雛形の head のナレッジタイプの印から出す（2026-12-18）
+    body_md, cp_files = concept_pages_markup.expand(body_md, page_marks().meta(TPL.read_text(encoding="utf-8"), "pd-knowledge-type"))
     date_paths += [str(p) for p in cp_files]
     # pjdhiro の言葉の出どころの印 <!--出どころ:…--> は、公開の HTML に出さない（scripts/check-voice-source.py・2026-12-10）
     body_md = re.sub(r"<!--出どころ:.*?-->", "", body_md)
@@ -2380,6 +2395,11 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
                 + json.dumps(table, ensure_ascii=False) + "</script>")
     page = re.sub(r"(?:<p>)?<!--MOVED-ANCHORS:([^>]+?)-->(?:</p>)?", _moved, page)
     PAGE_IDS[OUT.name] = set(re.findall(r'\bid="([^"]+)"', page))
+    # 書き出す前に、埋まらなかった帯の印と、リンクにならなかった Markdown のリンクを止める（scripts/page_marks.py・2026-12-18。
+    # check.sh の scripts/check-html-residue.py も、公開の HTML の全部で同じものを見る）
+    left = page_marks().residue(page)
+    if left:
+        sys.exit(f"ERROR: 公開の HTML に残ってはいけないもの（{OUT.name}）：" + "・".join(f"{w} {x}" for w, x in left[:5]))
 
     kept = kept_date(OUT, page)
     if kept:

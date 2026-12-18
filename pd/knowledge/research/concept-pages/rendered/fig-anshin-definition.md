@@ -1,7 +1,7 @@
 <details id="fig-anshin-definition-props" data-peek hidden><summary>安心のクラス図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
-- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「安心」（抽象）
 - 性質（属性）：「日常の意味」「支えるもの」「二つの向き」
 - つながり（関連）：「不安」「心理的安全性」「Love駆動開発」
@@ -19,8 +19,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「安心」（日常の意味・支えるもの・二つの向き）があり、下位の分け方として禅・浄土・日常語・社会の報告・山岸・愛着の研究の言い方が並びます。安堵・安全・信頼との区別の線、不安・心理的安全性・Love駆動開発とのつながりの線、二つの制約の注があります。">
 <rect width="1200" height="748" fill="#ffffff"/>
 <rect x="401.5" y="130.0" width="397" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="152.0" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
+<text x="600" y="152.0" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
 <text x="600" y="184.0" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">安心</text>
+<rect x="401.5" y="52.0" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="476.5" y="77.0" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="476.5,90.0 476.5,130.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M468.5,114.0 L476.5,130.0 L484.5,114.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="486.5" y="114.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="401.5" y1="198.0" x2="798.5" y2="198.0" stroke="#2e3a6e" stroke-width="2"/>
 <text x="419.5" y="228.0" font-size="19" text-anchor="start" fill="#0f172a">日常の意味：気がかりが無く落ち着く</text>
 <text x="419.5" y="262.0" font-size="19" text-anchor="start" fill="#0f172a">支えるもの：出典ごとに違う</text>

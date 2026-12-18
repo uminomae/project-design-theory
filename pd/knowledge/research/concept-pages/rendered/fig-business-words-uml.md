@@ -1,7 +1,7 @@
 <details id="fig-business-words-uml-props" data-peek hidden><summary>七つの言葉の図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
-- ページの種類（ナレッジタイプ）：アダプタ（interface の印）
+- ページの種類（ナレッジタイプ）：アダプタ（adapter）
 - 約束（«interface»）の名：「心の言葉」
 - 操作：「定義」「よくある誤解」「Love駆動開発の視点で見た解釈」「効く条件」
 - 約束を満たすもの：「心理的安全性」「GRIT」「レジリエンス」「内発的動機」「ネガティブ・ケイパビリティ」「葛藤」「起業家精神」

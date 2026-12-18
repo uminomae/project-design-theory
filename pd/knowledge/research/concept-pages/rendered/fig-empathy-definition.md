@@ -1,7 +1,7 @@
 <details id="fig-empathy-definition-props" data-peek hidden><summary>共感のクラス図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
-- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「共感」（抽象）
 - 性質（属性）：「広さ」「狭く取ると」「広く取ると」「隣に置くもの」
 - つながり（関連）：「自我の発達段階」「自他境界」「心の現状分析手法」
@@ -20,8 +20,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 808" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="抽象の「共感」の箱に、広さ・狭く取ると・広く取ると・隣に置くものの属性があり、言い方の下位（sympathy・Einfühlung・広い共感・狭い共感・このサイトの一旦の定義）に分かれます。情動伝染・視点取得・思いやり・投影や転移との区別の線、自我の発達段階・自他境界・心の現状分析手法へのつながり、二つの制約の注が付きます。">
 <rect width="1200" height="808" fill="#ffffff"/>
 <rect x="363.5" y="143.0" width="473" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="165.0" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
+<text x="600" y="165.0" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
 <text x="600" y="197.0" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">共感</text>
+<rect x="363.5" y="65.0" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="438.5" y="90.0" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="438.5,103.0 438.5,143.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M430.5,127.0 L438.5,143.0 L446.5,127.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="448.5" y="127.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="363.5" y1="211.0" x2="836.5" y2="211.0" stroke="#2e3a6e" stroke-width="2"/>
 <text x="381.5" y="241.0" font-size="19" text-anchor="start" fill="#0f172a">広さ：広くも狭くも定義されてきた</text>
 <text x="381.5" y="275.0" font-size="19" text-anchor="start" fill="#0f172a">狭く取ると：同じ形の気持ちで、源を知る</text>

@@ -86,9 +86,12 @@ run "llms：工事中（noindex）のページの節" node scripts/llms-drafts.m
 # sitemap（pd・cs・ks・as）が公開する全ページを持つか（noindex のページも前準備として入れる）。新しいページの漏れ・
 # もう無いページ・最終更新の日付とのずれ・入れるか外すかの決まっていない公開の html を止める（pjdhiro 2026-12-10）。
 run "sitemap：公開する全ページ" node scripts/build-sitemaps.mjs --check
-run "pd・cs・as・ks：公開の HTML のナレッジタイプの印（DESIGN-page-kinds.md §4・§5）" python3 -I scripts/check-page-kinds.py
-# 帯の文責のモデル名を commit の trailer から数え、帯と照らす。数を知らせるだけ（DESIGN-page-kinds.md §10.1）
+run "pd・cs・as・ks・blog：公開の HTML のナレッジタイプの印と帯の行（DESIGN-page-kinds.md §4・§5・§10.2）" python3 -I scripts/check-page-kinds.py
+# 帯の文責のモデル名を commit の trailer から数え、帯と照らす。数を知らせるだけ（DESIGN-page-kinds.md §10.1）。
+# 食い違ったら、生成のページは帯を作る道具（build-reader-lp.py など）を回し直し、手書きの帯の四枚だけ --fix で直す
 run "pd・cs：帯の文責のモデル名（知らせるだけ）" python3 -I scripts/count-band-models.py
+# 公開の HTML に、埋まらなかった帯の印（MODEL・STATUS・SOURCE・LAST-REVIEW）と、生の Markdown のリンクが残っていないか（2026-12-18）
+run "公開の HTML に帯の印と生の Markdown のリンクが残っていない" python3 -I scripts/check-html-residue.py
 run "pd：概念ページの UML の印と、印から描いた定義の図（DESIGN-page-kinds.md §8.5・やり方のページは §8.6）" python3 -I scripts/check-uml-marks.py
 run "pd：公開の HTML の JSON-LD（docs/seo-pages.md）" python3 -I scripts/check-jsonld.py
 run "pd：用語集が今の概念ページと合う（build-glossary.py）" python3 -I pd/scripts/build-glossary.py --check
