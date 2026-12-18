@@ -18,7 +18,7 @@
 
 | ページ | 状態 | 検索 | main | SEO |
 |---|---|---|---|---|
-| HOME `pd/index.html` | - | ○ | ≠ | 12-13 |
+| HOME `pd/index.html` | - | ○ | = | 12-13 |
 | 創造とは `cs/index.html` | - | ○ | = | 12-03 |
 | 欠損駆動思考 `ks/index.html` | - | ○ | = | 12-16 |
 | 意識とは `as/index.html` | - | ○ | = | 12-16 |
@@ -52,7 +52,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | `abilities.html` | 能力とは | 1.046 | = | 工事中 | × | 1.025・12-13（+21） | - | - | - |
 | `about.html` | このサイトについて | 1.044 | = | 工事中 | × | - | - | - | 12-13・1.017（+27） |
-| `agile.html` | アジャイルとは | 1.001 | - | 工事中 | × | - | - | - | - |
+| `agile.html` | アジャイルとは | 1.001 | = | 工事中 | × | - | - | - | - |
 | `ai-society.html` | AI 社会への変わり目 | 1.030 | = | 工事中 | × | 1.006・12-03（+24） | 1.006→1.018・12-14（+12） | - | - |
 | `analogy.html` | 類推とは | 1.027 | = | 工事中 | × | 1.004・12-02（+23） | - | - | - |
 | `angle-rotation.html` | 角度とは | 1.029 | = | 工事中 | × | 1.007・12-02（+22） | - | - | - |
@@ -94,7 +94,7 @@
 | `forgiveness-salvation.html` | 赦しと救いとは | 1.037 | = | 工事中 | × | 1.004・12-02（+33） | 1.004→1.014・12-14（+23） | - | - |
 | `fundamental-theorem-of-algebra-analogy.html` | 代数学の基本定理から、構造の類似を考える | 1.029 | = | 工事中 | × | 1.006・12-02（+23） | 1.006→1.014・12-14（+15） | - | - |
 | `fundamental-theorem-of-algebra.html` | 代数学の基本定理とは | 1.026 | = | 工事中 | × | 1.005・12-02（+21） | - | - | - |
-| `glossary.html` | 用語集 | 1.027 | 1.026 | 工事中 | × | - | - | - | - |
+| `glossary.html` | 用語集 | 1.027 | = | 工事中 | × | - | - | - | - |
 | `good-self-destruction.html` | 良いの自滅 | 1.028 | = | 工事中 | × | 1.004・12-02（+24） | 1.004→1.013・12-14（+15） | - | - |
 | `gravity-well.html` | 重力の井戸とは | 1.045 | = | 工事中 | × | 1.016・12-04（+29） | 1.016→1.024・12-14（+21） | - | - |
 | `heart-sutra.html` | 般若心経とは | 1.030 | = | 工事中 | × | 1.006・12-14（+24） | - | - | - |
@@ -105,7 +105,7 @@
 | `information-processing-patterns.html` | 情報処理のデザインパターン | 1.016 | = | 工事中 | × | 1.002・12-13（+14） | - | - | - |
 | `information-processing.html` | 情報処理とは | 1.023 | = | 工事中 | × | 1.004・12-14（+19） | - | - | - |
 | `inseparable-abilities.html` | 能力とは：思考・心理・身体知が分けられないところ | 1.032 | = | 工事中 | × | 1.014・12-12（+18） | - | - | - |
-| `insight.html` | 洞察とは | 1.003 | 1.002 | 工事中 | × | - | - | - | - |
+| `insight.html` | 洞察とは | 1.003 | = | 工事中 | × | - | - | - | - |
 | `intelligence-structure.html` | 知能とは | 1.023 | = | 工事中 | × | 1.002・12-02（+21） | - | - | - |
 | `interpersonal-abilities.html` | 人と関わる力とは | 1.026 | = | 工事中 | × | 1.004・12-02（+22） | - | - | - |
 | `interpersonal-skills.html` | 人間関係のスキル | 1.041 | = | 工事中 | × | 1.012・12-10（+29） | 1.012→1.024・12-14（+17） | - | - |
@@ -127,7 +127,7 @@
 | `material-checklist.html` | 教材としての評価チェックシート | 1.024 | = | 工事中 | × | 1.003・12-04（+21） | - | - | - |
 | `metacognition.html` | メタ認知とは | 1.040 | = | 随時更新中（ベータ版） | × | 1.010・12-03（+30） | - | - | 11-22・1.004（+36） |
 | `method-conditions.html` | プロジェクト手法の適用条件 | 1.034 | = | 工事中 | × | 1.014・12-10（+20） | - | - | - |
-| `method-design.html` | プロジェクトの進め方をデザインする — どの管理手法を採るか | 1.034 | 1.033 | 工事中 | × | 1.008・12-10（+26） | - | - | - |
+| `method-design.html` | プロジェクトの進め方をデザインする — どの管理手法を採るか | 1.034 | = | 工事中 | × | 1.008・12-10（+26） | - | - | - |
 | `method-frameworks.html` | 経営学の分析の枠組みを、いつ・どう使うか — 進め方を組むときの点検の道具として | 1.025 | = | 工事中 | × | 1.003・12-10（+22） | - | - | - |
 | `method-stages.html` | メンバーの自我の発達段階から、進め方をデザインする | 1.045 | = | 工事中 | × | 1.023・12-12（+22） | - | - | - |
 | `middle-voice.html` | 中動とは | 1.036 | = | 工事中 | × | 1.018・12-13（+18） | - | - | 12-01・1.006（+30） |
@@ -142,7 +142,7 @@
 | `orthogonal-axis-tools.html` | 直交する軸とは | 1.031 | = | 工事中 | × | 1.005・12-01（+26） | - | - | - |
 | `peirce-love-abduction.html` | パースの創造的な愛と、アブダクション | 1.055 | = | 工事中 | × | 1.023・12-03（+32） | 1.023→1.036・12-14（+19） | - | 11-14・1.003（+52） |
 | `personality.html` | 性格とは | 1.047 | = | 工事中 | × | 1.027・12-14（+20） | - | - | - |
-| `plan.html` | 計画とは | 1.023 | 1.022 | 工事中 | × | 1.001・12-10（+22） | - | - | - |
+| `plan.html` | 計画とは | 1.023 | = | 工事中 | × | 1.001・12-10（+22） | - | - | - |
 | `production-apparatus.html` | 生産装置の変化 | 1.036 | = | 工事中 | × | 1.008・12-04（+28） | 1.008→1.019・12-14（+17） | - | - |
 | `project-management.html` | プロジェクトマネジメントとは | 1.023 | = | 工事中 | × | 1.003・12-12（+20） | - | - | - |
 | `project.html` | プロジェクトとは | 1.025 | = | 工事中 | × | 1.005・12-12（+20） | - | - | - |
@@ -235,11 +235,11 @@
 | ページ | 題 | main | 状態 | 検索 | SEO |
 |---|---|---|---|---|---|
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |
-| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 |
 | `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 |
 | `business-words-en.html` | Where are the words of business misunderstood? | = | Updated over time (beta) | ○ | 12-16 |
 | `creative-thinking-en.html` | What Is Creative Thinking? | = | Updated over time (beta) | ○ | 12-14 |
-| `insight-en.html` | What Is Insight? | - | Under construction | × | - |
+| `insight-en.html` | What Is Insight? | = | Under construction | × | - |
 | `ldd-creation-en.html` | What shape does creation take? — Love-Driven Development | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-physics-en.html` | How far does it resemble physics in structure? — Love-Driven Development | = | Updated over time (beta) | ○ | 12-16 |
 | `ldd-unconscious-en.html` | What is the unconscious? — Love-Driven Development | = | Updated over time (beta) | ○ | 12-16 |
