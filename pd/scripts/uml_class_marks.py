@@ -23,9 +23,9 @@
 箱のリンク（2026-12-19）：page（ページの名）を渡すと、箱を SVG の <a> で包む（links()）。
 - 一般の語・関連・区別の相手：相手の概念ページへ。名は、クラスの名か、公開ページの題の頭（「とは」を除く）に一字ずつ合うものだけを引く。
   近い名を寄せない（uml_model.py と同じ）。二つに当たる名と、当たらない名は包まない。
-- 性質（attr）：印を置いた章へ（印は、それを言う本文がある所に置く・concept-pages.md）。冒頭（章の前）の印は、題に名を含む章へ。
+- 性質（attr）：印を置いた章へ（印は、それを言う本文がある所に置く・concept-pages.md）。冒頭（章の前）の印は、題に名を一つの語として含む章へ（names_in）。
   それも無ければ、定義の章（部品の印 definition の章）へ。
-- 下位の組の一つずつ：題に名を含む章へ。無ければ genset の印を置いた章へ。
+- 下位の組の一つずつ：題に名を一つの語として含む章へ。無ければ genset の印を置いた章へ。
 - 二つの «interface»：その部品の章へ。「このページ」の箱は包まない。
 
 使い方：python3 -I pd/scripts/uml_class_marks.py pd/knowledge/research/<page>/READER-<page>.md <出力の svg> [ページの名]
@@ -189,6 +189,18 @@ def rel_url(frm, to):
     return r.removesuffix("index.html") or "./"
 
 
+# 題の中で名が一つの語として立つか：前は題の頭・区切り・「と」「や」、後は題の終わり・区切り・助詞（2026-12-19）。
+# 一字ずつ含むだけでは当てない（「差」が「新しい差なのか」に、「視点」が「教育の視点で見る」に当たらないように）
+NAME_PRE = r"(?:^|(?<=[\s「『（(・、，,：:—–\-／/])|(?<=[とや]))"
+NAME_POST = r"(?=$|[\s」』）)・、，,。：:—–\-／/？?！!]|として|から|まで|[はがをのとにでもへやなか])"
+
+
+def names_in(n, title):
+    """題（インラインの書式を外す）の中に、名が一つの語として立っていれば真"""
+    t = re.sub(r"<[^>]+>", "", title).strip()
+    return bool(n) and re.search(NAME_PRE + re.escape(n) + NAME_POST, t) is not None
+
+
 def links(md, page):
     """箱ごとの行き先。{"page": {名: href}, "attr": {名: #id}, "sub": {名: #id}, "iface": {名: #id}, "miss": [名…]}"""
     idx, url_of = page_index()
@@ -201,7 +213,7 @@ def links(md, page):
         return h[-1][2] if h else None
 
     def sec_named(n):
-        h = [s for s in secs if n and n in s[1]]
+        h = [s for s in secs if names_in(n, s[1])]
         return h[0][2] if h else None
 
     # 冒頭の性質の印で、題に名を含む章も無いものは、定義の章（部品の印 definition の章）へ

@@ -8,10 +8,7 @@
 <polyline points="410.0,70 410.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M402.0,94.0 L410.0,110 L418.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="420.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="335.0" y1="178" x2="865.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#角度を指数に置くオイラーの式" aria-label="性質「式」の章へ"><title>性質「式」の章へ</title>
-<rect class="uml-link__hit" x="341.0" y="184" width="518" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="353.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">式：e^iθ = cos θ + i sin θ</text>
-</a>
+<text x="353.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">式：e^iθ = cos θ + i sin θ</text>
 <text x="353.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">指すもの：円の上を θ 回った点</text>
 <text x="851.0" y="242" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
 <a class="uml-link" href="#同じ数を掛け続けると回り続けることがある" aria-label="性質「大きさ 1 の数を掛け続ける」の章へ"><title>性質「大きさ 1 の数を掛け続ける」の章へ</title>
