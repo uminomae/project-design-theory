@@ -45,7 +45,7 @@
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">見えない駆動源を考えるのに借りる</text>
 <polyline points="270,73.0 302.5,204" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">愛は、重力に似ていないか</text>
+<text x="145" y="160" font-size="19" text-anchor="middle" fill="#0f172a">愛は、重力に似ていないか</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">中心の三つの性質を愛に当てる</text>
 <polyline points="270,165.0 302.5,204" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

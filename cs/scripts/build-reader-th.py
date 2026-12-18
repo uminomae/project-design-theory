@@ -18,6 +18,7 @@ pd の scripts/build-reader-lp.py の cs 移植（cs#259）。
 - 色・面はテンプレート側で token 変数経由で定義する（本スクリプトは構造フックのみ付与）
 """
 import argparse
+import html
 import json
 import re
 import subprocess
@@ -35,7 +36,7 @@ PAGES = {
     "research-history": "evidence/themes/TH-002-research-history/READER-research-history.md",
     "creative-drivers": "evidence/themes/TH-003-creative-drivers/READER-creative-drivers.md",
 }
-PAGE_KEYS = ["title", "description", "h1", "subtitle", "issue", "banner", "footer", "role"]
+PAGE_KEYS = ["title", "description", "h1", "subtitle", "issue", "banner", "footer", "role", "dita_type", "dita_note"]
 
 # 信頼度バッジ: 正本 MD 内の表記をテンプレート定義のバッジ span に変換する
 # 目次挿入位置マーカー（正本 MD 側に置く）と、pandoc 変換を生き延びる placeholder
@@ -114,6 +115,9 @@ def page_fields(fm_text: str, src: Path, out: Path) -> dict:
         "DESCRIPTION": str(page["description"]),
         # ナレッジタイプの印（DESIGN-page-kinds.md §4・§5）。値は正本の page: の role
         "FACET_ROLE": str(page["role"]),
+        # DITA の型の印（DESIGN-page-kinds.md §6・§10）。値は正本の page: の dita_type・dita_note
+        "DITA_TYPE": html.escape(str(page["dita_type"])),
+        "DITA_NOTE": html.escape(str(page["dita_note"])),
         "HEAD_EXTRA": ('<meta name="robots" content="noindex">\n' if noindex else "")
         + f'<meta name="pd-page-status" content="{"draft" if noindex else "beta"}">',  # 状態の印（pd の DESIGN-page-kinds.md §10.1）
         "H1": str(page["h1"]),

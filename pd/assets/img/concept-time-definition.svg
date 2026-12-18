@@ -12,6 +12,10 @@
 <text x="428.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">今：幅のある見かけの現在</text>
 <text x="428.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">向き：自分が向かうか、未来が来るか</text>
 <text x="428.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">素朴な見方：一方向に流れる</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">意思決定</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">時間の向きの上に決め方の木を置く</text>
+<polyline points="270,73.0 410.0,124" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>

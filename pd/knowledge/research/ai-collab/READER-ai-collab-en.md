@@ -47,6 +47,8 @@ At present, the writing and research are asked of Claude Opus 5.5. Until April 2
 
 <strong>pjdhiro's view (translated by Claude):</strong> I can't check whether Claude is right. It's too broad. Still, if what Claude writes is 60 percent right, I expect it to work as scaffolding for divergent thinking. At least, I think readers will notice something about their own viewpoint. What subject sees what object is something like a foundation running through this page, and I think there is a certain meaning even in just contributing to that. Because it would be hard to make every understanding in one leap. It took me many years too.
 
+Each paper or AI answer placed this way is one face. Layering several of them is the current way of working out, by trial and error, whether AI can be prompted toward [insight](insight-en.html).
+
 ## Collecting the gaps in judgment as an evaluation set
 
 <!--OPEN-->

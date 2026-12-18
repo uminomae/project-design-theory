@@ -171,7 +171,7 @@
 
 ### 決め方
 
-決め方では、スクラムの効き目のモデルが<a href="method-conditions.html#md-scrum-model" data-peek-remote>チームの自律</a>を要因に挙げ、事例研究は、<a href="method-conditions.html#md-scrum-autonomy" data-peek-remote>個人の自律とチームの自律がぶつかる所</a>を書いています。カネヴィンの<a href="method-conditions.html#md-cynefin-complex" data-peek-remote>混沌の領域</a>では、まず素早く動いて乱れを抑えます。関わる人とのあいだで、誰と・いつ・どんな形で合意を作り直すかは、総論の「<a href="method-design.html#関わる人とどう合意するか">関わる人と、どう合意するか</a>」で見ています。
+決め方では、<a href="agile.html">スクラム</a>の効き目のモデルが<a href="method-conditions.html#md-scrum-model" data-peek-remote>チームの自律</a>を要因に挙げ、事例研究は、<a href="method-conditions.html#md-scrum-autonomy" data-peek-remote>個人の自律とチームの自律がぶつかる所</a>を書いています。カネヴィンの<a href="method-conditions.html#md-cynefin-complex" data-peek-remote>混沌の領域</a>では、まず素早く動いて乱れを抑えます。関わる人とのあいだで、誰と・いつ・どんな形で合意を作り直すかは、総論の「<a href="method-design.html#関わる人とどう合意するか">関わる人と、どう合意するか</a>」で見ています。
 
 <!--WORD-TABLE:ms-kimekata-->
 
