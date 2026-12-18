@@ -52,7 +52,7 @@
     <meta name="twitter:title" content="オイラーの等式が、たたんだもの">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-26">
-    <meta property="article:modified_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/euler-unfolded.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-26",
-          "dateModified": "2026-12-17",
+          "dateModified": "2026-12-19",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "オイラーの等式"}, {"@type": "Thing", "name": "単位円"}, {"@type": "Thing", "name": "禅"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -97,14 +97,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-17<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-04・<a href="https://github.com/uminomae/project-design-theory/blob/0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0/pd/knowledge/research/euler-unfolded/READER-euler-unfolded.md">ver. 1.044</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/compare/0c8cc06c3bac...13860dd2c62a">ver. 1.044→1.053 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/euler-unfolded/READER-euler-unfolded.md">GitHub の原稿</a><br>
                 注記：<b>探索中のノートです。</b>
             </div>
             <header class="reader-hero">
-                <h1>オイラーの等式が、たたんだもの <span class="reader-version" data-reader-version="1.072" title="版。直すたびに 0.001 上がります">ver. 1.072</span></h1>
+                <h1>オイラーの等式が、たたんだもの <span class="reader-version" data-reader-version="1.073" title="版。直すたびに 0.001 上がります">ver. 1.073</span></h1>
                 <p class="reader-subtitle">禅の円と、単位円は似ていないか</p>
             </header>
             <article class="reader-article prose-block">
@@ -118,6 +118,63 @@
 
 <p>このページは、pjdhiro の問いと見方に、Claude が数学で確かめて答える形で作っています。始まりは、禅の円とオイラーの等式が似て見える、という pjdhiro の感じです。その円に e が出てくることに驚いたところから、なぜ e が単位円の世界でこれほど働くのかを探していきます。探す足場は、四元数の側を基本に置き、平面と数直線をその下の段と見る、という pjdhiro の見方です。</p>
 <p>題の「たたんだもの」は、オイラーの等式の一行が書かずに済ませているもの（このページでは「省かれているもの」と言います）を指します。本文では「たたむ」という語を使わず、数学の働きごとに一つの語を当てます。数学の正式な語は、この表と、本文で初めて出る所にだけ並べ、あとはこのページの語で書きます。</p>
+<details id="fig-euler-unfolded-definition-props" data-peek hidden><summary>オイラーの等式がたたんだもののクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
+<li>クラス：「オイラーの等式がたたんだもの」</li>
+<li>性質（属性）：「何か」「式の読み方」「等式の見方」「省かれているもの」「e の働き」</li>
+<li>つながり（関連）：「美」「オイラーの式」「回転の掛け算」「起業家の漸化式」</li>
+<li>制約：「「回ることが先にある」を、対数と e の歴史の順と読まない」「e を、地球儀の両極そのものや、ステレオ投影そのものと読まない」「0 と ∞ を、同じ場所と読まない」「e を、∞ の逆数と読まない」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>オイラーの等式がたたんだもののクラス図</b> <a class="info-i" href="#fig-euler-unfolded-definition-props" aria-label="オイラーの等式がたたんだもののクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-euler-unfolded-definition" data-zoom data-zoom-title="オイラーの等式がたたんだもののクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="オイラーの等式がたたんだもののクラス。性質は、何か（等式の一行が書かずに済ませているもの）・式の読み方・等式の見方（回る世界と数直線の世界の、二つの輪が重なる一点を名指す）・省かれているもの・e の働き（船の地図と平面のあいだを訳す数）。美・オイラーの式・回転の掛け算・起業家の漸化式へ関連の線。制約は、e を ∞ の逆数と読まない・0 と ∞ を同じ場所と読まない、など四つ。">
+<rect width="1200" height="640" fill="#ffffff"/>
+<rect x="300.0" y="110" width="600" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">オイラーの等式がたたんだもの</text>
+<rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="375.0,70 375.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M367.0,94.0 L375.0,110 L383.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="318.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">何か：等式の一行が書かずに済ませているもの（省かれているもの）</text>
+<text x="318.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">式の読み方：e の iθ 乗を掛けることは、平面ごと角度 θ だけ回すこと</text>
+<text x="318.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">等式の見方：回る世界と数直線の世界の、二つの輪が重なる一点を名指す</text>
+<text x="318.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">省かれているもの：一点の後ろにある球と、ステレオ投影・巻きつけるのつながり・一つ上の段で別々に見える四つの部品</text>
+<text x="318.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">e の働き：船の地図と平面のあいだを訳す数</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">美</text>
+<text x="145" y="92" font-size="12" text-anchor="middle" fill="#334155">数学者が、いちばん美しいと呼んできた式</text>
+<polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">オイラーの式</text>
+<text x="145" y="184" font-size="11" text-anchor="middle" fill="#334155">円の上を回る点と、等式の五つの数を説明する独立ページ</text>
+<polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
+<text x="145" y="276" font-size="11" text-anchor="middle" fill="#334155">回る掛け算を、数直線から一歩ずつ見る読み物</text>
+<polyline points="270,257.0 300.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
+<text x="145" y="368" font-size="11" text-anchor="middle" fill="#334155">円が真理のように扱われる話（円の雲）につながる</text>
+<polyline points="270,349.0 300.0,344" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="468" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="502" font-size="17" text-anchor="start" fill="#0f172a">{「回ることが先にある」を、対数と e の歴史の順と読まない}</text>
+<text x="36" y="534" font-size="17" text-anchor="start" fill="#0f172a">{e を、地球儀の両極そのものや、ステレオ投影そのものと読まない}</text>
+<text x="36" y="566" font-size="17" text-anchor="start" fill="#0f172a">{0 と ∞ を、同じ場所と読まない}</text>
+<text x="36" y="598" font-size="17" text-anchor="start" fill="#0f172a">{e を、∞ の逆数と読まない}</text>
+<polyline points="900.0,338 1192,338 1192,544.0 1180,544.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>オイラーの等式がたたんだものを一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
 <div class="tablefit">
 
 <div class="tablewrap"><table>
@@ -927,6 +984,7 @@ print(&quot;四元数の側の実の部分と k：&quot;, round(r[0], 4), round(
     </div>
     <script type="module" src="../src/reader-app.js"></script>
     <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
     <script src="../src/reader-run.js" defer></script>
     <script src="../src/reader-import.js" defer></script>
     <script type="module" src="../src/reader-menu.js"></script>

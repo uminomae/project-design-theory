@@ -57,7 +57,7 @@
     <meta name="twitter:description" content="創造の五段階（場・波・縁・渦・束）の概要と海のたとえ、30 の学問領域で似た形が報告されている五つの事例（物理の散逸構造・生化学の有性生殖と化学振動・心理学・恋愛・経営学のイノベーションと組織の進化）を五段階に並べたもの、芸術の事例（『古事記』の国生み）。「Love駆動開発と呼びたいもの β」の第二部の章を分けたページ。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-13">
-    <meta property="article:modified_time" content="2026-12-16">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -85,7 +85,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ldd-creation.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-13",
-          "dateModified": "2026-12-16",
+          "dateModified": "2026-12-19",
           "creativeWorkStatus": "Published",
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "isPartOf": {"@type": "Article", "headline": "Love駆動開発と呼びたいもの β", "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"},
@@ -114,13 +114,13 @@
         <div class="reader-wrap">
             <div class="draft-banner">
                 <!-- 頭の注意書き：四行の決まりは docs/rules/writing.md §6-8（2026-12-04） -->
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-16<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-19<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/love-driven-dev/READER-ldd-creation.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero" id="overview">
-                <h1>創造は、どんな形をしているのか <span class="reader-version" data-reader-version="1.019" title="版。直すたびに 0.001 上がります">ver. 1.019</span></h1>
+                <h1>創造は、どんな形をしているのか <span class="reader-version" data-reader-version="1.020" title="版。直すたびに 0.001 上がります">ver. 1.020</span></h1>
                 <p class="reader-subtitle">Love駆動開発と呼びたいもの β の第二部から</p>
             </header>
             <article class="reader-article prose-block">
@@ -139,6 +139,56 @@
 <p>pjdhiro は、デザインや構想の成果について「私が作ろうとしているようで、場が渦を巻くように生まれてくる」と話しています。できあがったものだけを見ていると、それを生んだまわりの動きは見えません。では、物事は、どんな流れを通って生まれてくるのでしょうか。その流れを書いているのが、探究の一つ「創造とは」です。この読み物は、このページの後半まで、創造の形を見るための基礎として使います。</p>
 <h3 id="創造は場波縁渦束と進む"><span class="toc-sec"></span>創造は、場・波・縁・渦・束と進む</h3>
 <p>「創造とは」は、創造が、場 → 波 → 縁 → 渦 → 束 と進むと置いています。「創造とは」のトップページの五段階の説明を短くまとめると、場は、波が立つ前の、安定した海のような状態です。波は、状況が変わり、差が分かれて向かい合うこと。縁は、異質なものが出会い、ぶつかる境目。渦は、二つが見分けられるのに一つであるかのようにまとまること。束は、新しい形として残る集まりで、それがまた次の場になります。この定義は暫定で、調べで見つかる特徴を組み込んで補強していく、とも書いています。</p>
+<details id="fig-ldd-creation-definition-props" data-peek hidden><summary>創造の形のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
+<li>クラス：「創造の形」</li>
+<li>性質（属性）：「段」「定義の置き方」「海のたとえ」「問わないこと」「言葉の位置」</li>
+<li>つながり（関連）：「Love駆動開発」「自我の発達段階」</li>
+<li>制約：「創造の五段階の場と物理の場を、同じものと読まない」「原典が五段階で書いていると読まない」「どの論も当てはまると読まない」「電子が渦の形をしていると読まない」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>創造の形のクラス図</b> <a class="info-i" href="#fig-ldd-creation-definition-props" aria-label="創造の形のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-ldd-creation-definition" data-zoom data-zoom-title="創造の形のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 610" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="創造の形のクラス。性質は、段（場 → 波 → 縁 → 渦 → 束）・定義の置き方（暫定。補強していく）・海のたとえ（«たとえ»）・問わないこと（駆動源）・言葉の位置（場の渦を指す一面の切り取り）。Love駆動開発（元の読み物）と自我の発達段階（同じ言葉が段階で違って受け取られる）への関連があり、制約は、五段階の場と物理の場を同じものと読まない・原典が五段階で書いていると読まない・どの論も当てはまると読まない・電子が渦の形をしていると読まない。">
+<rect width="1200" height="610" fill="#ffffff"/>
+<rect x="300.0" y="110" width="600" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">創造の形</text>
+<rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="375.0,70 375.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M367.0,94.0 L375.0,110 L383.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="318.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">段：場 → 波 → 縁 → 渦 → 束</text>
+<text x="318.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">定義の置き方：暫定。調べで見つかる特徴を組み込んで補強していく</text>
+<text x="318.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">海のたとえ：海 → 波 → 波間 → 渦 → 海流</text>
+<text x="886.0" y="276" font-size="14" text-anchor="end" fill="#334155">«たとえ»</text>
+<text x="318.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">問わないこと：何が渦を巻くまでの波を生み出しているのか（駆動源）</text>
+<text x="318.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">言葉の位置：言葉や記号は、場の渦を指す一面の切り取り</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text x="145" y="92" font-size="13" text-anchor="middle" fill="#334155">元の読み物。第二部の章を分けたページ</text>
+<polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<text x="145" y="184" font-size="13" text-anchor="middle" fill="#334155">同じ言葉が、段階で違って受け取られる</text>
+<polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="438" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="472" font-size="17" text-anchor="start" fill="#0f172a">{創造の五段階の場と物理の場を、同じものと読まない}</text>
+<text x="36" y="504" font-size="17" text-anchor="start" fill="#0f172a">{原典が五段階で書いていると読まない}</text>
+<text x="36" y="536" font-size="17" text-anchor="start" fill="#0f172a">{どの論も当てはまると読まない}</text>
+<text x="36" y="568" font-size="17" text-anchor="start" fill="#0f172a">{電子が渦の形をしていると読まない}</text>
+<polyline points="900.0,338 1192,338 1192,514.0 1180,514.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>創造の形を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
 <p>pjdhiro は、五段階を海のたとえでも言い換えています。海 → 波 → 波間 → 渦 → 海流 の並びで、場は海、波は波、縁は波間、渦は渦、束は海流にあたります（「創造とは」の<a href="https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html">五段階の表</a>の「海のたとえ」の列）。</p>
 <h3 id="似た形は多くの領域で報告されている"><span class="toc-sec"></span>似た形は、多くの領域で報告されている</h3>
 <p>この形と似たものが、<a href="https://uminomae.github.io/project-design-theory/cs/?modal=domains">30 の学問領域</a>で報告されています。</p>
@@ -276,6 +326,7 @@
     </div>
     <script type="module" src="../src/reader-app.js"></script>
     <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
     <script type="module" src="../src/reader-menu.js"></script>
 </body>
 </html>

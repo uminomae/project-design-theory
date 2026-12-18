@@ -53,7 +53,7 @@
     <meta name="twitter:title" content="オイラーの式とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-25">
-    <meta property="article:modified_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -73,7 +73,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/euler-formula.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-25",
-          "dateModified": "2026-12-17",
+          "dateModified": "2026-12-19",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "オイラーの式"}, {"@type": "Thing", "name": "複素数"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -98,13 +98,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-17<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-02・<a href="https://github.com/uminomae/project-design-theory/blob/2361ba5afb82ee17688acdd35d8fe2501c215d55/pd/knowledge/research/euler-formula/READER-euler-formula.md">ver. 1.012</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/euler-formula/READER-euler-formula.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>オイラーの式とは <span class="reader-version" data-reader-version="1.035" title="版。直すたびに 0.001 上がります">ver. 1.035</span></h1>
+                <h1>オイラーの式とは <span class="reader-version" data-reader-version="1.036" title="版。直すたびに 0.001 上がります">ver. 1.036</span></h1>
                 <p class="reader-subtitle">掛け続けると回る数と、その影がつくる波</p>
             </header>
             <article class="reader-article prose-block">
@@ -121,6 +121,69 @@
 <p><strong>pjdhiro の見方：</strong>一次元の数直線的な思考を止めたい。</p>
 </blockquote>
 <p>オイラーの式は、数直線の上の掛け算では起きないこと（大きさを変えずに回り続けること）を、一つの式で見せる数学です。回る点の影を横と縦の軸に落とした二つの長さが cos θ と sin θ で、オイラーの式 e<sup>iθ</sup> = cos θ + i sin θ は、半径 1 の円の上を道のり θ だけ回った点を指数の形で書いたものです。</p>
+<details id="fig-euler-formula-definition-props" data-peek hidden><summary>オイラーの式のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
+<li>クラス：「オイラーの式」</li>
+<li>性質（属性）：「式」「指すもの」「大きさ 1 の数を掛け続ける」「回る点の影」「e のときだけ」</li>
+<li>つながり（関連）：「回転の掛け算」「代数学の基本定理」「オイラーの等式がたたんだもの」「美」</li>
+<li>制約：「e の iθ 乗を「e を iθ 回掛ける」と読まない」</li>
+<li>実例：「オイラーの等式」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>オイラーの式のクラス図</b> <a class="info-i" href="#fig-euler-formula-definition-props" aria-label="オイラーの式のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-euler-formula-definition" data-zoom data-zoom-title="オイラーの式のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 716" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「オイラーの式」。性質は、式（e^iθ = cos θ + i sin θ）・指すもの（半径 1 の円の上を、道のり θ だけ回った点を、指数の形で書いたもの、«教科書の事実»）・大きさ 1 の数を掛け続ける・回る点の影・e のときだけ。実例「オイラーの等式」（θ = π・着く点 = −1・1 を足すと = 0）を置き、回転の掛け算・代数学の基本定理・オイラーの等式がたたんだもの・美と線で結び、制約は「e の iθ 乗を「e を iθ 回掛ける」と読まない」。">
+<rect width="1200" height="716" fill="#ffffff"/>
+<rect x="300.0" y="110" width="600" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">オイラーの式</text>
+<rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="375.0,70 375.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M367.0,94.0 L375.0,110 L383.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="318.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">式：e^iθ = cos θ + i sin θ</text>
+<text x="318.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">指すもの：半径 1 の円の上を、道のり θ だけ回った点を、指数の形で書いたもの</text>
+<text x="886.0" y="242" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
+<text x="318.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">大きさ 1 の数を掛け続ける：大きくならずに回り続ける（数直線の上では起きない）</text>
+<text x="318.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">回る点の影：横の影が cos θ、縦の影が sin θ で、二つの波になる</text>
+<text x="318.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">e のときだけ：回る角度が道のり θ とちょうど合う</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">回転の掛け算</text>
+<text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">i を掛けると 90 度回ることを、数直線から一歩ずつ説明する</text>
+<polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">代数学の基本定理</text>
+<text x="145" y="184" font-size="12" text-anchor="middle" fill="#334155">zⁿ = 1 の答えを、オイラーの式で書ける</text>
+<polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="252" font-size="16" text-anchor="middle" fill="#0f172a">オイラーの等式がたたんだもの</text>
+<text x="145" y="276" font-size="11" text-anchor="middle" fill="#334155">単位円を基本に並べ直して、等式がたたんでいたものを開く</text>
+<polyline points="270,257.0 300.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">美</text>
+<text x="145" y="368" font-size="11" text-anchor="middle" fill="#334155">数学者たちが、オイラーの等式を美しいと呼んできた</text>
+<polyline points="270,349.0 300.0,344" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="435.0" y="444" font-size="16" text-anchor="start" fill="#334155">実例</text>
+<rect x="435.0" y="458" width="330" height="142" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="490" font-size="19" text-anchor="middle" fill="#0f172a">オイラーの等式 : オイラーの式</text>
+<line x1="464" y1="496" x2="736" y2="496" stroke="#0f172a" stroke-width="1.5"/>
+<text x="453.0" y="528" font-size="17" text-anchor="start" fill="#0f172a">θ = π（半周）</text>
+<text x="453.0" y="558" font-size="17" text-anchor="start" fill="#0f172a">着く点 = −1</text>
+<text x="453.0" y="588" font-size="17" text-anchor="start" fill="#0f172a">1 を足すと = 0</text>
+<rect x="20" y="640" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{e の iθ 乗を「e を iθ 回掛ける」と読まない}</text>
+<polyline points="900.0,338 1192,338 1192,668.0 1180,668.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>オイラーの式を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="同じ数を掛け続けると回り続けることがある" open><summary><h2 class="sec-h2">同じ数を掛け続けると、回り続けることがある</h2></summary><div class="secbody">
 
@@ -239,6 +302,7 @@
     </div>
     <script type="module" src="../src/reader-app.js"></script>
     <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
     <script type="module" src="../src/reader-microworlds.js"></script>
     <script type="module" src="../src/reader-menu.js"></script>
 </body>

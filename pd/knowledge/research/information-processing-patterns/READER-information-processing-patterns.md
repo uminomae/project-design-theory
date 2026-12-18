@@ -13,6 +13,11 @@
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>🚧 工事中</p>
 </div>
+<!--UML:class 情報処理のデザインパターン-->
+<!--UML:attr 何か | 情報を受けて、変えて、渡すやり方に、何度も現れる型-->
+<!--UML:distinct 情報処理 | 語の定義は、概念ページ「情報処理とは」が受け持つ-->
+
+<!--FIGURE:information-processing-patterns-definition-->
 
 ## 型とは何か
 
@@ -29,6 +34,8 @@
 - このサイトの情報処理：解読・解釈・符号化（概念ページ「[感情処理とは](emotional-processing.html#ep-two)」に引いた流れ図）
 - ソフトウェアのデザインパターン
 - 認知科学の記号処理
+<!--UML:attr 記号の面からの読み方 | このサイトの情報処理・ソフトウェアのデザインパターン・認知科学の記号処理（同じ重さ）-->
+<!--UML:assoc 感情処理 | 解読・解釈・符号化の流れ図を引いたページ-->
 
 🚧 ほかは工事中
 
