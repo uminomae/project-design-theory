@@ -164,7 +164,7 @@ def main():
         if bad or not f.get("from_uml"):
             continue
         try:
-            svg = uml_class_marks.draw(uml_class_marks.parse(md))
+            svg = uml_class_marks.render(md, f.get("page"))
         except ValueError as e:
             errs.append(f"{rel}：印から図を描けない：{e}")
             continue

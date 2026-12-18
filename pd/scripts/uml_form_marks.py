@@ -405,13 +405,13 @@ def draw_instances(r):
     return _svg(W, 60 + rows * (bh + 60), b)
 
 
-def draw_page(md):
-    """ページの印の種類を見て、そのページの図を描く（概念・やり方・アダプタ・テストコード・記録）"""
+def draw_page(md, page=None):
+    """ページの印の種類を見て、そのページの図を描く（概念・やり方・アダプタ・テストコード・記録）。
+    page（ページの名）を渡すと、概念ページの図の箱をリンクで包む（uml_class_marks.links・2026-12-19）"""
     import uml_class_marks
     uml_class_marks.check_near(md)
     if "<!--UML:class " in md:
-        import uml_class_marks
-        return uml_class_marks.draw(uml_class_marks.parse(md))
+        return uml_class_marks.render(md, page)
     if "<!--UML:operations " in md:
         import uml_practice_marks
         return uml_practice_marks.draw(uml_practice_marks.parse(md))

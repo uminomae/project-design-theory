@@ -25,19 +25,34 @@
 <line x1="306.5" y1="178" x2="893.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <text x="324.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">二つの基準：未来に向かう・未来がやってくる。どちらも正しい</text>
 <text x="324.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">二つの見方：一本の線と木の形。両方を持つ</text>
-<text x="324.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">意思決定の木：先の側で枝が分かれる</text>
-<text x="324.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">遡りの木：過去の側で枝が分かれる。枝は誰も選んでいない</text>
+<a class="uml-link" href="#意思決定の木は先の側で枝が分かれる" aria-label="性質「意思決定の木」の章へ"><title>性質「意思決定の木」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="252" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">意思決定の木：先の側で枝が分かれる</text>
+</a>
+<a class="uml-link" href="#遡りの木は過去の側で枝が分かれる" aria-label="性質「遡りの木」の章へ"><title>性質「遡りの木」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="286" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">遡りの木：過去の側で枝が分かれる。枝は誰も選んでいない</text>
+</a>
+<a class="uml-link" href="time.html" aria-label="時間のページへ"><title>時間のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">時間</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">時間</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">時間の向きを見る読み物</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,73.0 306.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
 <text x="145" y="184" font-size="14" text-anchor="middle" fill="#334155">木がどう見えるかと、心の育ちの段階</text>
+<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,165.0 306.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="julia-potential.html" aria-label="起業家の漸化式のページへ"><title>起業家の漸化式のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
+<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">二種類の木の出どころ</text>
+<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,257.0 306.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="404" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="438" font-size="17" text-anchor="start" fill="#0f172a">{深さ優先探索の「戻る」を、時間が戻ることと読まない}</text>

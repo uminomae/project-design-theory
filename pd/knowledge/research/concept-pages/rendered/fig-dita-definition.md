@@ -27,27 +27,55 @@
 <polyline points="457.5,150 457.5,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M449.5,174.0 L457.5,190 L465.5,174.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="467.5" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="382.5" y1="258" x2="817.5" y2="258" stroke="#2e3a6e" stroke-width="2"/>
-<text x="400.5" y="288" font-size="19" text-anchor="start" fill="#0f172a">書く形：XML で書く</text>
-<text x="400.5" y="322" font-size="19" text-anchor="start" fill="#0f172a">単位：型を持つ topic</text>
-<text x="400.5" y="356" font-size="19" text-anchor="start" fill="#0f172a">束ね方：map で束ねて使い回す</text>
-<text x="400.5" y="390" font-size="19" text-anchor="start" fill="#0f172a">型の広げ方：既にある型から派生させる</text>
-<text x="400.5" y="424" font-size="19" text-anchor="start" fill="#0f172a">出力：一つの原稿から多くの出力</text>
-<text x="400.5" y="458" font-size="19" text-anchor="start" fill="#0f172a">作られた目的：型分け・部品化・使い回し</text>
-<text x="400.5" y="492" font-size="19" text-anchor="start" fill="#0f172a">部品：topic・情報の型・map・特殊化</text>
+<a class="uml-link" href="#dita-を一旦どう定義するか" aria-label="性質「書く形」の章へ"><title>性質「書く形」の章へ</title>
+<rect class="uml-link__hit" x="388.5" y="264" width="423" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="400.5" y="288" font-size="19" text-anchor="start" fill="#0f172a">書く形：XML で書く</text>
+</a>
+<a class="uml-link" href="#dita-を一旦どう定義するか" aria-label="性質「単位」の章へ"><title>性質「単位」の章へ</title>
+<rect class="uml-link__hit" x="388.5" y="298" width="423" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="400.5" y="322" font-size="19" text-anchor="start" fill="#0f172a">単位：型を持つ topic</text>
+</a>
+<a class="uml-link" href="#dita-を一旦どう定義するか" aria-label="性質「束ね方」の章へ"><title>性質「束ね方」の章へ</title>
+<rect class="uml-link__hit" x="388.5" y="332" width="423" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="400.5" y="356" font-size="19" text-anchor="start" fill="#0f172a">束ね方：map で束ねて使い回す</text>
+</a>
+<a class="uml-link" href="#dita-を一旦どう定義するか" aria-label="性質「型の広げ方」の章へ"><title>性質「型の広げ方」の章へ</title>
+<rect class="uml-link__hit" x="388.5" y="366" width="423" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="400.5" y="390" font-size="19" text-anchor="start" fill="#0f172a">型の広げ方：既にある型から派生させる</text>
+</a>
+<a class="uml-link" href="#dita-はどう言われてきたか" aria-label="性質「出力」の章へ"><title>性質「出力」の章へ</title>
+<rect class="uml-link__hit" x="388.5" y="400" width="423" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="400.5" y="424" font-size="19" text-anchor="start" fill="#0f172a">出力：一つの原稿から多くの出力</text>
+</a>
+<a class="uml-link" href="#なぜdita-という語が切り出されたのか" aria-label="性質「作られた目的」の章へ"><title>性質「作られた目的」の章へ</title>
+<rect class="uml-link__hit" x="388.5" y="434" width="423" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="400.5" y="458" font-size="19" text-anchor="start" fill="#0f172a">作られた目的：型分け・部品化・使い回し</text>
+</a>
+<a class="uml-link" href="#dita-の陰に隠れる細かな事柄" aria-label="性質「部品」の章へ"><title>性質「部品」の章へ</title>
+<rect class="uml-link__hit" x="388.5" y="468" width="423" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="400.5" y="492" font-size="19" text-anchor="start" fill="#0f172a">部品：topic・情報の型・map・特殊化</text>
+</a>
 <polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">XML で技術文書を書く</text>
+<a class="uml-link" href="site-dita.html" aria-label="DITA で見るのページへ"><title>DITA で見るのページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">DITA で見る</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">DITA で見る</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">一枚の中身の型を当てる</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,73.0 382.5,204" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+</a>
 <polyline points="817.5,214 890,214 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<text class="uml-link__name" x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
 <polyline points="817.5,214 890,214 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>

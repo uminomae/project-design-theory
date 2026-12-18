@@ -9,17 +9,35 @@
 <text x="439.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="354.0" y1="178" x2="846.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <text x="372.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">置くもの：能動・受動・Falling</text>
-<text x="372.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">能動と受動：自己の帯のまわりで向きが逆になる一対</text>
-<text x="372.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">Falling の線：円の上から自己へ向かう</text>
-<text x="372.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">横の軸：左が自分、右が自分以外</text>
-<text x="372.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">縦の軸：上が認知しづらく、下がしやすい</text>
+<a class="uml-link" href="#能動受動とfalling" aria-label="性質「能動と受動」の章へ"><title>性質「能動と受動」の章へ</title>
+<rect class="uml-link__hit" x="360.0" y="218" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">能動と受動：自己の帯のまわりで向きが逆になる一対</text>
+</a>
+<a class="uml-link" href="#能動受動とfalling" aria-label="性質「Falling の線」の章へ"><title>性質「Falling の線」の章へ</title>
+<rect class="uml-link__hit" x="360.0" y="252" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">Falling の線：円の上から自己へ向かう</text>
+</a>
+<a class="uml-link" href="#図の読み方" aria-label="性質「横の軸」の章へ"><title>性質「横の軸」の章へ</title>
+<rect class="uml-link__hit" x="360.0" y="286" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">横の軸：左が自分、右が自分以外</text>
+</a>
+<a class="uml-link" href="#図の読み方" aria-label="性質「縦の軸」の章へ"><title>性質「縦の軸」の章へ</title>
+<rect class="uml-link__hit" x="360.0" y="320" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">縦の軸：上が認知しづらく、下がしやすい</text>
+</a>
+<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
 <text x="145" y="92" font-size="12" text-anchor="middle" fill="#334155">段階ごとの見え方を、ボタンで切り替える</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,73.0 354.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="falling.html" aria-label="Fallingのページへ"><title>Fallingのページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Falling</text>
+<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Falling</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">円の上から自己へ向かう線</text>
+<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,165.0 354.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="438" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="472" font-size="17" text-anchor="start" fill="#0f172a">{3D の点群を、実際の一人を測ったものと読まない}</text>

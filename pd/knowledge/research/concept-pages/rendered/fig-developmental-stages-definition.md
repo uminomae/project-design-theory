@@ -28,14 +28,23 @@
 <text x="362.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">組み替わるもの：自分と世界への意味のつけ方</text>
 <text x="362.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">見分ける所：何を対象にでき、何の中から見るか</text>
 <text x="362.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">受け取り：同じ言葉が段階で違って届く</text>
-<text x="362.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">視点：自我の発達・意味づけの構造・防衛・固着と退行</text>
+<a class="uml-link" href="#段階は上下の優劣ではない" aria-label="性質「視点」の章へ"><title>性質「視点」の章へ</title>
+<rect class="uml-link__hit" x="350.5" y="286" width="499" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="362.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">視点：自我の発達・意味づけの構造・防衛・固着と退行</text>
+</a>
+<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">守り方が段階で違う</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,73.0 344.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="metacognition.html" aria-label="メタ認知のページへ"><title>メタ認知のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">メタ認知</text>
+<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">メタ認知</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">自己の対象化が同じ所を指す</text>
+<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,165.0 344.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">意味の発達段階</text>
@@ -53,14 +62,20 @@
 <text x="612" y="508" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
 <line x1="330.0" y1="516" x2="870.0" y2="516" stroke="#334155" stroke-width="2"/>
 <line x1="330.0" y1="516" x2="330.0" y2="550" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#呼び名とほかの研究者の分け方" aria-label="「クック＝グロイター」の章へ"><title>「クック＝グロイター」の章へ</title>
 <rect x="210.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="330.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">クック＝グロイター</text>
+<text class="uml-link__name" x="330.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">クック＝グロイター</text>
+</a>
 <line x1="600.0" y1="516" x2="600.0" y2="550" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#呼び名とほかの研究者の分け方" aria-label="「トーバート」の章へ"><title>「トーバート」の章へ</title>
 <rect x="480.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="600.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">トーバート</text>
+<text class="uml-link__name" x="600.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">トーバート</text>
+</a>
 <line x1="870.0" y1="516" x2="870.0" y2="550" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#呼び名とほかの研究者の分け方" aria-label="「オファロン」の章へ"><title>「オファロン」の章へ</title>
 <rect x="750.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="870.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">オファロン</text>
+<text class="uml-link__name" x="870.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">オファロン</text>
+</a>
 <rect x="20" y="640" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{後の段階を、より良い・より幸せと読まない}</text>
 <text x="36" y="706" font-size="17" text-anchor="start" fill="#0f172a">{人を一つの段階に固定されたものと読まない}</text>

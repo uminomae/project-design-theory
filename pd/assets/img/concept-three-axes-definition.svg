@@ -8,10 +8,22 @@
 <polyline points="485.0,70 485.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,94.0 L485.0,110 L493.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="495.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="410.0" y1="178" x2="790.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="428.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">選ぶもの：互いに遠い三つの見方</text>
-<text x="428.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">指す所：三つが引き合い、釣り合う所</text>
-<text x="428.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">使う所：人への説明・LLM への渡し</text>
-<text x="428.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">書かないもの：指す所そのもの</text>
+<a class="uml-link" href="#三つの軸で照らすやり方を一旦どう定義するか" aria-label="性質「選ぶもの」の章へ"><title>性質「選ぶもの」の章へ</title>
+<rect class="uml-link__hit" x="416.0" y="184" width="368" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="428.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">選ぶもの：互いに遠い三つの見方</text>
+</a>
+<a class="uml-link" href="#三つの軸で照らすやり方を一旦どう定義するか" aria-label="性質「指す所」の章へ"><title>性質「指す所」の章へ</title>
+<rect class="uml-link__hit" x="416.0" y="218" width="368" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="428.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">指す所：三つが引き合い、釣り合う所</text>
+</a>
+<a class="uml-link" href="#三つの軸で照らすやり方を一旦どう定義するか" aria-label="性質「使う所」の章へ"><title>性質「使う所」の章へ</title>
+<rect class="uml-link__hit" x="416.0" y="252" width="368" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="428.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">使う所：人への説明・LLM への渡し</text>
+</a>
+<a class="uml-link" href="#三つの軸で照らすやり方を一旦どう定義するか" aria-label="性質「書かないもの」の章へ"><title>性質「書かないもの」の章へ</title>
+<rect class="uml-link__hit" x="416.0" y="286" width="368" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="428.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">書かないもの：指す所そのもの</text>
+</a>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">遠い三つで照らす</text>
@@ -20,9 +32,12 @@
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">AI 壁打ち</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">遠い面を選ぶ</text>
 <polyline points="270,165.0 410.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="site-architecture.html" aria-label="このサイトのページの種類のページへ"><title>このサイトのページの種類のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="252" font-size="19" text-anchor="middle" fill="#0f172a">このサイトのページの種類</text>
+<text class="uml-link__name" x="145" y="252" font-size="17" text-anchor="middle" fill="#0f172a">このサイトのページの種類</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">三つの側を見方として並べる</text>
+<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,257.0 410.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">収束的妥当性</text>
@@ -32,14 +47,18 @@
 <text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">平均を取ること</text>
 <text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 足し合わせず、並べたまま</text>
 <polyline points="410.0,310 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M276.2,424.2 L270,441.0 L287.1,435.9" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<text class="uml-link__name" x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+</a>
 <polyline points="790.0,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<text class="uml-link__name" x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
 <polyline points="790.0,134 890,134 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>

@@ -10,40 +10,82 @@
 <line x1="306.5" y1="178" x2="893.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <text x="324.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">見る単位：身体・思考・心の量</text>
 <text x="324.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">差になる量：照らされたものを受け止める量</text>
-<text x="324.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">道具が変わると：道具が量を引き受け、差は何を選ぶかへ移る</text>
-<text x="324.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">AI が照らすもの：確かめないまま正解として通っていたもの</text>
-<text x="324.5" y="344" font-size="19" text-anchor="start" fill="#0f172a">身体の量：その場に身を置く量</text>
-<text x="324.5" y="378" font-size="19" text-anchor="start" fill="#0f172a">思考の量：確かめる量・捨てる量・問う量</text>
-<text x="324.5" y="412" font-size="19" text-anchor="start" fill="#0f172a">注意：考える働きと向く働きにまたがる（仮説）</text>
-<text x="324.5" y="446" font-size="19" text-anchor="start" fill="#0f172a">心の量：耐える量・誤りを受け止める量・戻る回数</text>
-<text x="324.5" y="480" font-size="19" text-anchor="start" fill="#0f172a">鍵：自分の誤りを受け容れる量（受容）</text>
+<a class="uml-link" href="#道具はどの量を引き受けてきたか" aria-label="性質「道具が変わると」の章へ"><title>性質「道具が変わると」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="252" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">道具が変わると：道具が量を引き受け、差は何を選ぶかへ移る</text>
+</a>
+<a class="uml-link" href="#ai-は何を照らすのか" aria-label="性質「AI が照らすもの」の章へ"><title>性質「AI が照らすもの」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="286" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">AI が照らすもの：確かめないまま正解として通っていたもの</text>
+</a>
+<a class="uml-link" href="#身体の量" aria-label="性質「身体の量」の章へ"><title>性質「身体の量」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="320" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="344" font-size="19" text-anchor="start" fill="#0f172a">身体の量：その場に身を置く量</text>
+</a>
+<a class="uml-link" href="#思考の量" aria-label="性質「思考の量」の章へ"><title>性質「思考の量」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="354" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="378" font-size="19" text-anchor="start" fill="#0f172a">思考の量：確かめる量・捨てる量・問う量</text>
+</a>
+<a class="uml-link" href="#注意は思考の手前にあるのかもしれない" aria-label="性質「注意」の章へ"><title>性質「注意」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="388" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="412" font-size="19" text-anchor="start" fill="#0f172a">注意：考える働きと向く働きにまたがる（仮説）</text>
+</a>
+<a class="uml-link" href="#心の量" aria-label="性質「心の量」の章へ"><title>性質「心の量」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="422" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="446" font-size="19" text-anchor="start" fill="#0f172a">心の量：耐える量・誤りを受け止める量・戻る回数</text>
+</a>
+<a class="uml-link" href="#鍵は受容か" aria-label="性質「鍵」の章へ"><title>性質「鍵」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="456" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="480" font-size="19" text-anchor="start" fill="#0f172a">鍵：自分の誤りを受け容れる量（受容）</text>
+</a>
+<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="40" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="62" font-size="18" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
+<text class="uml-link__name" x="145" y="62" font-size="18" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
 <text x="145" y="82" font-size="11" text-anchor="middle" fill="#334155">守りが固いほど、照らされた穴を受け容れにくい</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,65.0 306.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="100" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="122" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text class="uml-link__name" x="145" y="122" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <text x="145" y="142" font-size="11" text-anchor="middle" fill="#334155">プロジェクトを駆動するものを、pjdhiro が自分を観察して書いた中心の読み物</text>
+<path transform="translate(250 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,125.0 306.5,125.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="via-vulnerability.html" aria-label="脆弱性から全体を知る手法のページへ"><title>脆弱性から全体を知る手法のページへ</title>
 <rect x="20" y="160" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="182" font-size="18" text-anchor="middle" fill="#0f172a">脆弱性から全体を知る手法</text>
+<text class="uml-link__name" x="145" y="182" font-size="17" text-anchor="middle" fill="#0f172a">脆弱性から全体を知る手法</text>
 <text x="145" y="202" font-size="14" text-anchor="middle" fill="#334155">穴を見つける（問う量・確かめる量）</text>
+<path transform="translate(250 164) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,185.0 306.5,185.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="220" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="242" font-size="18" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<text class="uml-link__name" x="145" y="242" font-size="18" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
 <text x="145" y="262" font-size="11" text-anchor="middle" fill="#334155">同じ言葉が、人によって違う意味で受け取られる</text>
+<path transform="translate(250 224) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,245.0 306.5,245.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="anxiety.html" aria-label="不安のページへ"><title>不安のページへ</title>
 <rect x="20" y="280" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="302" font-size="18" text-anchor="middle" fill="#0f172a">不安</text>
+<text class="uml-link__name" x="145" y="302" font-size="18" text-anchor="middle" fill="#0f172a">不安</text>
 <text x="145" y="322" font-size="14" text-anchor="middle" fill="#334155">守りがはがれるところに湧く感情</text>
+<path transform="translate(250 284) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,305.0 306.5,305.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="shikan.html" aria-label="止観のページへ"><title>止観のページへ</title>
 <rect x="20" y="340" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="362" font-size="18" text-anchor="middle" fill="#0f172a">止観</text>
+<text class="uml-link__name" x="145" y="362" font-size="18" text-anchor="middle" fill="#0f172a">止観</text>
 <text x="145" y="382" font-size="12" text-anchor="middle" fill="#334155">心を静めて、小さな変化に気づく（注意）</text>
+<path transform="translate(250 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,365.0 306.5,365.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="production-apparatus.html" aria-label="生産装置の変化のページへ"><title>生産装置の変化のページへ</title>
 <rect x="20" y="400" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="422" font-size="18" text-anchor="middle" fill="#0f172a">生産装置の変化</text>
+<text class="uml-link__name" x="145" y="422" font-size="18" text-anchor="middle" fill="#0f172a">生産装置の変化</text>
 <text x="145" y="442" font-size="12" text-anchor="middle" fill="#334155">同じ変わり目を、作る仕組みの側から見る</text>
+<path transform="translate(250 404) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,425.0 306.5,425.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="574" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="608" font-size="17" text-anchor="start" fill="#0f172a">{道具の表の行を、歴史の事実と読まない}</text>

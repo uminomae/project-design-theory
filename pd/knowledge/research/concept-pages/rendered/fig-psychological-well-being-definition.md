@@ -28,15 +28,27 @@
 <polyline points="467.0,150 467.0,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M459.0,174.0 L467.0,190 L475.0,174.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="477.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="392.0" y1="258" x2="808.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
-<text x="410.0" y="288" font-size="19" text-anchor="start" fill="#0f172a">面：自己受容から成長までの六つ</text>
+<a class="uml-link" href="#六つの面はどの理論の重なりから取り出されたのか" aria-label="性質「面」の章へ"><title>性質「面」の章へ</title>
+<rect class="uml-link__hit" x="398.0" y="264" width="404" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="410.0" y="288" font-size="19" text-anchor="start" fill="#0f172a">面：自己受容から成長までの六つ</text>
+</a>
 <text x="410.0" y="322" font-size="19" text-anchor="start" fill="#0f172a">出どころ：心理学の理論の重なり</text>
-<text x="410.0" y="356" font-size="19" text-anchor="start" fill="#0f172a">哲学の根：アリストテレスのエウダイモニア</text>
-<text x="410.0" y="390" font-size="19" text-anchor="start" fill="#0f172a">調査での形：六つの面の上に一つの因子</text>
+<a class="uml-link" href="#六つの面はどの理論の重なりから取り出されたのか" aria-label="性質「哲学の根」の章へ"><title>性質「哲学の根」の章へ</title>
+<rect class="uml-link__hit" x="398.0" y="332" width="404" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="410.0" y="356" font-size="19" text-anchor="start" fill="#0f172a">哲学の根：アリストテレスのエウダイモニア</text>
+</a>
+<a class="uml-link" href="#電話の全国調査では六つの面の上に一つの因子がある形がよく合った" aria-label="性質「調査での形」の章へ"><title>性質「調査での形」の章へ</title>
+<rect class="uml-link__hit" x="398.0" y="366" width="404" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="410.0" y="390" font-size="19" text-anchor="start" fill="#0f172a">調査での形：六つの面の上に一つの因子</text>
+</a>
 <polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">六つの面で描く</text>
+<a class="uml-link" href="self-realization.html" aria-label="自己実現のページへ"><title>自己実現のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">自己実現</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">自己実現</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">自己受容を手がかりにした</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,73.0 392.0,204" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">ヘドニックな幸福</text>

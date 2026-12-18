@@ -125,7 +125,7 @@ def expand(md, ktype=None):
         for fid in FIGURE.findall(md):
             f = figs.get(fid) or {}
             if f.get("from_uml"):
-                (ROOT / f["image"].removeprefix("../")).write_text(uml_form_marks.draw_page(md), encoding="utf-8")
+                (ROOT / f["image"].removeprefix("../")).write_text(uml_form_marks.draw_page(md, f.get("page")), encoding="utf-8")
                 # 図の題と、題の i の小窓に置くプロパティ（2026-12-17）。プロパティは印から作るので、手で書かない
                 props = uml_form_marks.props(md, ktype)
     md = UML.sub("", md)  # どの種類のページの印も、公開の html には出さない

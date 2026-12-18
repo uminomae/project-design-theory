@@ -410,6 +410,9 @@
  * data-zoom の付いた図（<figure data-zoom><img …> か、リンクを持つ図をページに直に置いた <svg>）に「拡大する」ボタンを置き、押すとウィンドウいっぱいの
  * モーダルで画像を開く。見た目は HOME のデザインフローの図の「拡大する」（src/ui/design-flow.js の df-zoom）にそろえる。
  * 題は data-zoom-title。JS の無い画面にはボタンを出さない。小窓に写された図には置き直さない。
+ * 図の中のリンク（概念ページのクラス図の箱 a.uml-link ほか・2026-12-19）：拡大は図を押すのでなくボタンで開くので、箱を押すとリンクへ行く。
+ * 拡大の中では ZOOM_LINKS で決める。'follow'：押せる。ページの中へのリンク（#…）は、拡大を閉じてから、ページに置いた元の図の同じリンクで跳ぶ
+ * （戻るボタンの戻り先が、閉じた拡大の中の写しにならないよう）。'off'：拡大は見るだけにし、写しのリンクを外す。
  */
 (function () {
   'use strict';
@@ -418,8 +421,10 @@
   var T = EN ? { zoom: 'Enlarge', close: 'Close' } : { zoom: '拡大する', close: '閉じる' };
   var figs = document.querySelectorAll('figure[data-zoom]');
   if (!figs.length) return;
+  var ZOOM_LINKS = 'follow';
   var dlg = null;
   var opener = null;
+  var shown = null;
   function ensure() {
     if (dlg) return dlg;
     dlg = document.createElement('dialog');
@@ -429,7 +434,19 @@
       '<button type="button" class="fig-zoom-modal__x" aria-label="' + T.close + '">×</button></div>' +
       '<div class="fig-zoom-modal__body"><img alt=""></div>';
     dlg.querySelector('.fig-zoom-modal__x').addEventListener('click', function () { dlg.close(); });
-    dlg.addEventListener('close', function () { if (opener) opener.focus(); });
+    dlg.addEventListener('close', function () { if (opener) opener.focus({ preventScroll: !!dlg.leaving }); dlg.leaving = false; });
+    /* 拡大の中のページ内リンク：拡大を閉じ、元の図の同じリンクを押し直す（ZOOM_LINKS が 'follow' のとき） */
+    dlg.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+      if (!a || !shown || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      var orig = shown.querySelector(':scope > svg a[href="' + a.getAttribute('href').replace(/"/g, '\\"') + '"]');
+      if (!orig) return;
+      e.preventDefault();
+      e.stopPropagation();
+      dlg.leaving = true;
+      dlg.close();
+      orig.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, view: window }));
+    });
     document.body.appendChild(dlg);
     return dlg;
   }
@@ -446,6 +463,10 @@
       /* 直に置いた SVG は写して開く（中のリンクも押せる）。縦横の比は viewBox から取る */
       var copy = svg.cloneNode(true);
       copy.removeAttribute('id');
+      if (ZOOM_LINKS === 'off') {
+        Array.prototype.forEach.call(copy.querySelectorAll('a[href]'), function (x) { x.removeAttribute('href'); x.removeAttribute('aria-label'); });
+      }
+      shown = fig;
       d.querySelector('.fig-zoom-modal__body').appendChild(copy);
       var vb = svg.viewBox && svg.viewBox.baseVal;
       if (vb && vb.width && vb.height) d.querySelector('.fig-zoom-modal__body').style.setProperty('--fz-ar', String(vb.width / vb.height));
