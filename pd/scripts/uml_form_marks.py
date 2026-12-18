@@ -208,7 +208,10 @@ def instances(md):
     raw = one(md, "instances")
     rest = after(md, "instances")
     # 二つ目の欄（2026-12-18）：章が時の順でないときの並びの説明。無ければ時の順
-    name, _, order = (x.strip() for x in raw.partition("|"))
+    # 三つ目・四つ目の欄（試し・網とモデルの二つの層・2026-12-19）：型が、ある種類（kind）の役（role）であるとき、
+    # その種類と、役を決める関わり。たとえば「影響を受けた本 | 上から読む順 | 本 | pjdhiro が影響を受けてきた」
+    parts = [x.strip() for x in raw.split("|")] + ["", "", ""]
+    name, order, kind, via = parts[:4]
     out = []
     for sec in re.split(r"^## ", rest, flags=re.M)[1:]:
         head = sec.split("\n", 1)[0].strip()
@@ -236,8 +239,9 @@ def instances(md):
                                    [tuple(y.strip() for y in z.split("=", 1)) for z in re.findall(r"<!--UML:slot (.+?)-->", x)])
                                   for x in parts]))
     if groups and every:  # どの章にも ### があるときだけ（章の終わりの「まだ分からないこと」の ### では組にしない）
-        return {"name": name, "instances": [i for _, g in groups for i in g], "groups": groups, "order": order}
-    return {"name": name, "instances": out, "order": order}
+        return {"name": name, "instances": [i for _, g in groups for i in g], "groups": groups, "order": order,
+                "kind": kind, "via": via}
+    return {"name": name, "instances": out, "order": order, "kind": kind, "via": via}
 
 
 # ── 図（段 6・2026-12-17）。どれも印と表・章から描く。ページに開いて置く（concept-figures.json の from_uml）
@@ -350,11 +354,32 @@ def draw_tests(t):
     return _svg(W, max(H, 190 + 30 * len(t["conditions"])), b)
 
 
+def _role_head(r, W=1200):
+    """モデルの層の頭（試し・2026-12-19）：型「役」が、種類「本」などの役であることを、«role» から «kind» への汎化で描く。
+    役は、関わり（via）があるあいだ就くもので、本そのものは変わらない（OntoUML の role）。返すのは描く要素と高さ"""
+    b = [_t(20, 26, "モデルの層：一つずつは一つの" + r["kind"] + "（実例）で、役「" + r["name"] + "」に就く", 15, "start", fill=MID)]
+    kx, rx, y, bw, bh = 20, 330, 44, 230, 60
+    b += [_box(rx, y, bw + 40, bh, sw=2), _t(rx + (bw + 40) / 2, y + 22, "«role»", 13, fill=MID),
+          _t(rx + (bw + 40) / 2, y + 46, r["name"], 17, weight="bold")]
+    b += [_box(kx, y, bw, bh, sw=2), _t(kx + bw / 2, y + 22, "«kind»", 13, fill=MID),
+          _t(kx + bw / 2, y + 46, r["kind"], 17, weight="bold")]
+    # 汎化：役 → 種類（白抜きの三角）
+    tx = kx + bw
+    b.append(f'<line x1="{rx}" y1="{y + bh / 2}" x2="{tx + 16}" y2="{y + bh / 2}" stroke="{MID}" stroke-width="2"/>')
+    b.append(f'<path d="M{tx},{y + bh / 2} L{tx + 16},{y + bh / 2 - 8} L{tx + 16},{y + bh / 2 + 8} Z" fill="#ffffff" stroke="{MID}" stroke-width="2"/>')
+    if r.get("via"):
+        b.append(_t(rx + bw + 60, y + 26, "役は関わりで決まる：", 14, "start", fill=MID))
+        b.append(_t(rx + bw + 60, y + 48, r["via"], 15, "start"))
+    b.append(_t(20, y + bh + 40, "網の層：分野の組（読む人の手がかり。下位クラスではない）", 15, "start", fill=MID))
+    return b, y + bh + 44
+
+
 def draw_instance_groups(r):
     """分野ごとの組：組を左から詰めて並べ（入らなければ次の段）、組の名をその上に置く。組の中は左から読む順"""
     W, cols, bw, bh, gap = 1200, 5, 220, 124, 15
     wrap = lambda x, w: [x[j:j + w] for j in range(0, len(x), w)]
     b = [_t(W / 2, 34, f"名前に下線：実例（同じ型「{r['name']}」の姿）。分野ごとに組にし、左から{r.get('order') or '読む順'}", 15, fill=MUTE)]
+    head, dy = _role_head(r, W) if r.get("kind") else ([], 0)
     y, col, k = 56, 0, 0
     for g, items in r["groups"]:
         n = len(items)
@@ -373,7 +398,9 @@ def draw_instance_groups(r):
             if i < n - 1 and c != cols - 1:
                 b.append(f'<path d="M{x + bw},{yy + bh / 2} L{x + bw + gap},{yy + bh / 2}" stroke="#94a3b8" stroke-width="2"/>')
         col = cols if n > cols else col + n  # 折り返した組のあとは、次の段から（組の名の場所を空ける）
-    return _svg(W, y + 30 + bh + 20, b)
+    if dy:
+        b = head + [f'<g transform="translate(0,{dy})">'] + b + ["</g>"]
+    return _svg(W, y + 30 + bh + 20 + dy, b)
 
 
 def draw_instances(r):
@@ -500,6 +527,10 @@ def props(md, ktype=None):
         out = ["図の種類：UML のオブジェクト図（同じ型の、" + ("時ごとの姿）" if o == "時の順" else f"姿を{o}に並べる）"),
                check_kind or "ページの種類（ナレッジタイプ）：記録（instances の印）",
                f"型：「{r['name']}」", f"姿（{o}）：" + _q(i[0] for i in r["instances"])]
+        if r.get("kind"):
+            out.append(f"二つの層（試し）：型「{r['name']}」は、種類「{r['kind']}」の役（role）。一つずつは一つの{r['kind']}（実例・モデルの層）"
+                       + (f"で、役は関わり「{r['via']}」で決まる" if r.get("via") else "")
+                       + "。分野の組は網の層で、下位クラスではない")
         slots = [f"{k} = {v}" for _, s in r["instances"] for k, v in s]
         if slots:
             out.append("枠の値：" + _q(slots))
