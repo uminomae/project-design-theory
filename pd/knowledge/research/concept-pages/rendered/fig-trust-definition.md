@@ -1,8 +1,8 @@
 <details id="fig-trust-definition-props" data-peek hidden><summary>信頼のクラス図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
-- ページの種類（ナレッジタイプ）：概念ページ（class の印）
-- クラス：「信頼」（抽象）
+- ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
+- クラス：「信頼」
 - 性質（属性）：「不確かさ」「傷つけられうる立場」「依存との区別」
 - つながり（関連）：「Love駆動開発」「心理的安全性」「知への信頼」
 - 区別するもの：「期待」「受容」「信仰」「理想化」「安心・依存」「愛着」
@@ -17,11 +17,14 @@
 <p class="fig-title"><b>信頼のクラス図</b> <a class="info-i" href="#fig-trust-definition-props" aria-label="信頼のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-trust-definition" data-zoom data-zoom-title="信頼のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 996" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="信頼のクラス図。信頼は一般の語そのもの（抽象）で、このページが形にする。性質は三つ：不確かさ（相手の振る舞いを確かめきれない所で働く）、傷つけられうる立場（受け入れて、相手に預ける）、依存との区別（ただ頼ることとは分けて書かれる）。下位の分け方は、分野ごとの言い方として、古典・哲学・社会学・発達と愛着の心理学・組織論・経済学・知識の研究・脳と体の研究・人と機械の研究・このサイトの一旦の定義が並び、網羅も排他もしない。このサイトの一旦の定義は、その一つ。Love駆動開発・心理的安全性・知への信頼につながり、期待・受容・信仰・理想化・安心と依存・愛着とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現し、仕組みの中の安心を信頼と同じに見ない、という制約を持つ。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 996" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="信頼のクラス図。信頼は一般の語そのもので、このページが形にする。性質は三つ：不確かさ（相手の振る舞いを確かめきれない所で働く）、傷つけられうる立場（受け入れて、相手に預ける）、依存との区別（ただ頼ることとは分けて書かれる）。下位の分け方は、分野ごとの言い方として、古典・哲学・社会学・発達と愛着の心理学・組織論・経済学・知識の研究・脳と体の研究・人と機械の研究・このサイトの一旦の定義が並び、網羅も排他もしない。このサイトの一旦の定義は、その一つ。Love駆動開発・心理的安全性・知への信頼につながり、期待・受容・信仰・理想化・安心と依存・愛着とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現し、仕組みの中の安心を信頼と同じに見ない、という制約を持つ。">
 <rect width="1200" height="996" fill="#ffffff"/>
 <rect x="354.0" y="220.0" width="492" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="242.0" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
-<text x="600" y="274.0" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">信頼</text>
+<text x="600" y="264.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">信頼</text>
+<rect x="354.0" y="142.0" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="429.0" y="167.0" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="429.0,180.0 429.0,220.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M421.0,204.0 L429.0,220.0 L437.0,204.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="439.0" y="204.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="354.0" y1="288.0" x2="846.0" y2="288.0" stroke="#2e3a6e" stroke-width="2"/>
 <text x="372.0" y="318.0" font-size="19" text-anchor="start" fill="#0f172a">不確かさ：相手の振る舞いを確かめきれない所で働く</text>
 <text x="372.0" y="352.0" font-size="19" text-anchor="start" fill="#0f172a">傷つけられうる立場：受け入れて、相手に預ける</text>

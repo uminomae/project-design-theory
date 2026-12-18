@@ -23,6 +23,8 @@ build_recipe:
 # ページの題・説明・見出し（scripts/build-reader-th.py がテンプレートの PAGE_ の差し込み口に入れる）
 page:
   role: own-lib
+  dita_type: pdInquiry
+  dita_note: "読む：pdInquiry：第1章〜第6章が「波間の渦のよう」という直観を問いとして段を登って確かめ、第6章で今の答えを出す。pdRecord：「調査のいま」が調べの進み具合を書く。reference：「出典（脚注）」の一覧。内側の topic：「調査のいま」を内側の pdRecord、「出典（脚注）」を内側の reference"
   title: 波間の渦 — 宇宙は「モノ」でできているか、「流れ」でできているか
   description: 「宇宙は海の渦のような現象でできている」という直観を、物理学と思想史のどこまでが支えるのかを確かめる読み物。実証・解釈・推測を混ぜずに刻む。
   h1: 波間の渦 — 宇宙は「モノ」でできているか、「流れ」でできているか

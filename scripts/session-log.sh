@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # セッションの記録を、worktree の .cache/session/ から本体の checkout の .cache/session/ へ写す。
-# worktree の .cache/ は worktree と一緒に消えるので、記録は本体の側に置く（CLAUDE.md「セッションの記録」）。
+# worktree の .cache/ は worktree と一緒に消えるので、記録は本体の側に置く（docs/rules/session.md「セッションの記録」）。
 # worktree のセッションの Write は、アプリの守りで本体の側に書けない。worktree の .cache/session/ に書いてから、これを回す
 # （#130・2026-11-11）。
 #

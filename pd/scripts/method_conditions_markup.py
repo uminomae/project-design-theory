@@ -85,6 +85,9 @@ def entry(m, data):
         out.append(f'<p class="mc-origin">原典：{_e(o["who"])}、{_e(year)} 年（{_ref_link(r)}）。{_e(o.get("note", ""))}</p>')
     else:
         out.append(f'<p class="mc-origin">{_e(o["note"])}</p>')
+    # 語の由来と歴史を書いた概念ページがあれば、注の後に一行で呼ぶ（see: {"href", "label"}・2026-12-18）
+    if m.get("see"):
+        out.append(f'<p class="mc-origin">語の由来と歴史は、<a href="{_e(m["see"]["href"])}">{_e(m["see"]["label"])}</a>で見ています。</p>')
     if m.get("terms"):
         out.append(f'<p class="mc-h">{src}の呼び名と分け方</p>\n<p class="mc-terms" id="md-{m["id"]}-terms"'
                    f' data-peek-title="{_e(_title(m))}">{_e(m["terms"])}</p>')

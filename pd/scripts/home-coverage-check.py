@@ -50,11 +50,11 @@ def home_tree_text() -> str:
 
 
 def main() -> int:
-    tree = set(re.findall(r'href="\./reader/([\w\-]+\.html)', home_tree_text()))
+    tree = set(re.findall(r'href="\./(?:reader|ai-collab)/([\w\-]+\.html)', home_tree_text()))  # AI協働のノートは ai-collab/（2026-12-18）
     site_data = (PD / "src/content/site-data.mjs").read_text(encoding="utf-8")
     missing = []
-    known = git_known(ROOT, "pd/reader/*.html")
-    for path in sorted(p for p in (PD / "reader").glob("*.html") if os.path.normpath(str(p)) in known):
+    known = git_known(ROOT, "pd/reader/*.html", "pd/ai-collab/*.html")
+    for path in sorted(p for p in [*(PD / "reader").glob("*.html"), *(PD / "ai-collab").glob("*.html")] if os.path.normpath(str(p)) in known):
         name = path.name
         text = path.read_text(encoding="utf-8")
         if re.search(r'http-equiv="refresh"', text, flags=re.I):
@@ -63,7 +63,7 @@ def main() -> int:
             continue
         if name.endswith("-en.html"):
             base = name[: -len("-en.html")] + ".html"
-            if base in tree and f"reader/{name}" in site_data:
+            if base in tree and f"{path.parent.name}/{name}" in site_data:
                 continue
         missing.append(name)
     if missing:

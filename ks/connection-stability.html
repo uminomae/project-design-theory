@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-site-bar-site="kesson" data-site-bar-theme="dark" data-site-bar-lang="query" data-page-toc=".reading-body">
 <head>
   <!-- 英語の URL（?lang=en）では、本体を待たずに <html lang> を en にし、英語の本文を見せる（ks/index.html と同じ形） -->
   <script>
@@ -14,6 +14,8 @@
 <meta name="pd-knowledge-place" content="src">
 <meta name="pd-knowledge-authorship" content="pjdhiro-view">
 <meta name="pd-knowledge-type" content="own-lib">
+<meta name="pd-dita-type" content="pdSurvey">
+<meta name="pd-dita-note" content="pjdhiro：論を集めて九つの段に並べ、段ごとに何が書かれているかを見て、六つの特徴と照らし、「照らして見えたこと」でまとめる。冒頭の問いは内側の pdInquiry">
 <meta name="pd-page-status" content="beta">
   <title>つながりの安定は、何とつながっているのか — 欠損駆動思考 — pjdhiro</title>
   <meta name="description" content="確かめなくても、何かとつながっていて落ち着いている。そのつながりの先は何かを、愛着の研究の外まで論を集め、つながりの先で九つの段に並べて見ます。どの段の論も一部を触っていて、全部を持つ論は、ここに並べた範囲にはありませんでした。">
@@ -56,7 +58,8 @@
     .cs-top {
       max-width: 46rem;
       margin: 0 auto;
-      padding: 1rem clamp(1rem, 4vw, 2.25rem) 0;
+      /* 上は右上の頭の部品（fixed）の下から */
+      padding: calc(1.5rem + 3.5rem + 14px) clamp(1rem, 4vw, 2.25rem) 0;
       display: flex;
       justify-content: space-between;
       gap: 1rem;
@@ -71,8 +74,6 @@
       margin-top: 1rem;
       margin-bottom: 3rem;
     }
-    .reading-toc { margin: 0; padding-left: 1.2rem; font-size: .92rem; }
-    .reading-toc li { margin: .15rem 0; }
     .reading-details h4 {
       font-family: 'Noto Serif JP', Georgia, serif;
       font-weight: 400;
@@ -136,15 +137,16 @@
     }
     .draft-banner b { color: var(--reading-text); }
   </style>
+  <!-- 右上の頭の部品（探す・Claude に質問する・☰・JA/EN）と右の目次。pd/src/site-bar.js・page-toc.js・DESIGN-RULES §17a・2026-12-18。
+       JA/EN は ?lang= を付け替えて読み直す（data-site-bar-lang="query"） -->
+  <link rel="stylesheet" href="../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
+  <link rel="stylesheet" href="../src/styles/site-bar.css" data-site-bar-style="site-bar">
+  <script type="module" src="../src/site-bar.js"></script>
 </head>
 <body>
   <nav class="cs-top" aria-label="ページの移動">
     <a href="./" data-reading-lang="ja">← 欠損駆動思考</a>
     <a href="./?lang=en" data-reading-lang="en">← Kesson-Driven Thinking</a>
-    <span>
-      <a href="?lang=en" data-reading-lang="ja" lang="en">English</a>
-      <a href="?" data-reading-lang="en" lang="ja">日本語</a>
-    </span>
   </nav>
 
   <main id="reading-section">
@@ -160,17 +162,6 @@
           <h1 class="reading-title">つながりの安定は、何とつながっているのか</h1>
           <p class="reading-lead">確かめなくても、何かとつながっていて、落ち着いている。そう感じられるとき、そのつながりの先は何なのでしょうか。</p>
           <p class="reading-lead">このページは、欠損駆動思考の探究の一つです。つながりの安定を扱う論を、愛着の研究の外まで集め、つながりの先（何とのつながりか）で九つの段に並べました。触れている体のような具体の先から、名を当てにくい先までです。そのうえで、pjdhiro がメタ認知の先で感じたという「確かめずにつながっている安定」の特徴と、段ごとに照らしました。どの段の論も、その特徴の一部を持っていました。全部を持つ論は、ここに並べた範囲にはありませんでした。</p>
-          <ol class="reading-toc">
-            <li><a href="#cs-origin">この問いが出てきたところ</a></li>
-            <li><a href="#cs-scales">二つの時間の尺度を、分けて読む</a></li>
-            <li><a href="#cs-tiers">つながりの先で、九つの段に並べる</a></li>
-            <li><a href="#cs-each">段ごとに、何とつながり、何が書かれているか</a></li>
-            <li><a href="#cs-features">確かめずにつながっている安定の、六つの特徴と照らす</a></li>
-            <li><a href="#cs-seen">照らして見えたこと</a></li>
-            <li><a href="#cs-love">Love と呼ばれてきたものも、同じ幅に並ぶ</a></li>
-            <li><a href="#cs-open">まだ分からないこと</a></li>
-            <li><a href="#cs-method">この整理の作り方と出典</a></li>
-          </ol>
         </header>
 
         <section class="reading-chapter" id="cs-origin">

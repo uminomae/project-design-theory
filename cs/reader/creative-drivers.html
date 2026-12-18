@@ -12,13 +12,15 @@
   - カラーは src/styles/tokens.css の CSS 変数経由。生 rgba(数値) 直書き禁止
   - ページ固有 semantic 色（--green/--amber）は dashboard.html の page-local palette を踏襲
 -->
-<html lang="ja">
+<html lang="ja" data-site-bar-site="creation" data-site-bar-theme="dark" data-page-toc="article.reader-article">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="pd-knowledge-place" content="src">
 <meta name="pd-knowledge-authorship" content="pjdhiro-view">
 <meta name="pd-knowledge-type" content="own-lib">
+<meta name="pd-dita-type" content="pdInquiry">
+<meta name="pd-dita-note" content="読む：pdInquiry：「一 問いと、今の見方」で問いを立て、「二 心理・思考・感覚の面」で面ごとに論を見て、「三 まだ論じていないこと」で開いた問いを置く。reference：二章の中の論を並べる表。内側の topic：二章の論を並べる表を内側の reference">
 <title>創造の駆動源は何？（工事中） | 創造とは</title>
 <link rel="canonical" href="https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html">
 <meta name="description" content="創造は、何に動かされて起きるのか。「創造とは」の五段階が書く形の次に、創造の駆動源を、心理・思考・感覚という人の内面の面から見る読み物です。工事中です。">
@@ -28,7 +30,7 @@
 <meta property="og:url" content="https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html">
 <meta property="og:site_name" content="創造とは">
 <meta property="og:locale" content="ja_JP">
-<meta property="article:modified_time" content="2026-12-13">
+<meta property="article:modified_time" content="2026-12-18">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="創造の駆動源は何？（工事中）">
 <meta name="twitter:description" content="創造は、何に動かされて起きるのか。「創造とは」の五段階が書く形の次に、創造の駆動源を、心理・思考・感覚という人の内面の面から見る読み物です。工事中です。">
@@ -63,7 +65,7 @@
       "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html",
       "inLanguage": "ja",
       "creativeWorkStatus": "Draft",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-18",
       "author": {
         "@type": "Person",
         "name": "Claude",
@@ -134,7 +136,7 @@
   *{box-sizing:border-box}
   body{margin:0;color:var(--ink);
     font-family:var(--cs-font-sans-ui);
-    line-height:1.85;padding:26px 18px 70px;
+    line-height:1.85;padding:calc(1.5rem + 3.5rem + 14px) 18px 70px;
     /* cosmic ambient (DESIGN.md §1): radial-gradient は Three.js 背景の
        フォールバック（WebGL 不可・reduced-motion・ロード失敗時）。
        WebGL 成功時は #canvas-container が手前に重なる。 */
@@ -259,7 +261,12 @@
     border-top:1px solid var(--line);padding-top:14px;}
   footer a{color:var(--link);text-decoration:none;}
   footer a:hover{text-decoration:underline;}
+  @media (max-width:768px){body{padding-top:calc(1rem + 3.5rem + 12px);}}
 </style>
+<!-- 右上の頭の部品（探す・Claude に質問する・☰・JA/EN）と右の目次。pd/src/site-bar.js・page-toc.js・DESIGN-RULES §17a・2026-12-18 -->
+<link rel="stylesheet" href="../../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
+<link rel="stylesheet" href="../../src/styles/site-bar.css" data-site-bar-style="site-bar">
+<script type="module" src="../../src/site-bar.js"></script>
 </head>
 <body>
 <div id="canvas-container" aria-hidden="true"></div>
@@ -283,7 +290,7 @@
 <div class="wrap">
   <!-- 頭の注意書き：四行と注記の決まりは docs/rules/writing.md §6-8。中身は正本の front matter の banner -->
   <div class="draft-banner">
-    <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-13<br>
+    <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
     最終レビュー：まだ受けていません。<br>
     状態：🚧 <b>工事中</b>です。<br>
     正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/cs/evidence/themes/TH-003-creative-drivers/READER-creative-drivers.md">GitHub の原稿</a><br>
@@ -306,7 +313,7 @@
 <li><strong>今の見方</strong>：今は、駆動源のうち、心理・思考・感覚という、人の内面の非物質的な面だけを見ています。三つは、陰陽のように分けづらい一組として見ています。</li>
 <li><strong>今のところ</strong>：思考の面では、新しい考えを何が動かすかが、論ごとに違う面で書かれてきました。疑い・困りごと・驚き・目的の無い遊び・美の感覚・考えへの引き寄せです。感覚の面は、欠損駆動思考が、違和感から見ています。心理の面には、伝えたい要求と見つけられたくない要求の同居を書いた、ウィニコットの論文と、同じ二つの動機を自分を見つけたい思いの中に置いた、エニアグラムの型の記述を置いています。</li>
 </ul>
-<nav class="reader-toc reader-card" aria-label="目次"><p class="reader-toc-title">目次</p><ol><li><a href="#一-問いと今の見方">一　問いと、今の見方</a></li><li><a href="#二-心理思考感覚の面">二　心理・思考・感覚の面</a></li><li><a href="#三-まだ論じていないこと">三　まだ論じていないこと</a></li></ol></nav>
+
 <h2 class="reader-heading" id="一-問いと今の見方">一　問いと、今の見方</h2>
 <p><a id="cd-question"></a>この章では、なぜ駆動源を問うのかと、今どこまでを見ているのかを置きます。</p>
 <h3 class="reader-heading" id="形の次に駆動源を問う">形の次に、駆動源を問う</h3>
@@ -324,7 +331,7 @@
 <p>分けて書くのは、読みやすくするためです。三つの面は、一つの動きを違う側から見たものとして並べます。たとえば、困りごとは、そのどれにも入ります。パースは、疑いを、落ち着かない、満たされない状態だと書き、その苛立ちが探究を起こす、と書きました。デューイは、考えの一続きの最初の段を、感じられた困りごと（a felt difficulty）と書いています。そう読むと、一つの困りごとが、感じられ、心を落ち着かなくさせ、考えを起こします。この読みは Claude のもので、二人がそう書いているわけではありません。</p>
 <details><summary>出典</summary>
 
-<p>出典：Peirce (1877) "The Fixation of Belief", <em>Popular Science Monthly</em> 12:1–15（<a href="https://archive.org/details/chanceloveandlog00peiruoft">Cohen 編『Chance, Love, and Logic』（1923）の再録（Internet Archive）</a>で本文照合済。pp.15–16）。Dewey (1910) <em>How We Think</em>. D.C. Heath（<a href="https://archive.org/details/howwethink00deweiala">カリフォルニア大学図書館の本の走査（Internet Archive）</a>で本文照合済。p.72）。どちらも、読み物「<a href="https://uminomae.github.io/project-design-theory/reader/creative-thinking.html#ct-dewey">創造的思考とは</a>」で本文照合したものを引き継いで使っています。訳は Claude。</p>
+<p>出典：Peirce (1877) "The Fixation of Belief", <em>Popular Science Monthly</em> 12:1–15（<a href="https://archive.org/details/chanceloveandlog00peiruoft">Cohen 編『Chance, Love, and Logic』（1923）の再録（Internet Archive）</a>で本文照合済。pp.15–16）。Dewey (1910) <em>How We Think</em>. D.C. Heath（<a href="https://archive.org/details/howwethink00deweiala">カリフォルニア大学図書館の本の走査（Internet Archive）</a>で本文照合済。p.72）。どちらも、読み物「<a href="https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html#ht-dewey">仮説思考とは</a>」で本文照合したものを引き継いで使っています。訳は Claude。</p>
 </details>
 
 <h2 class="reader-heading" id="二-心理思考感覚の面">二　心理・思考・感覚の面</h2>
@@ -442,7 +449,7 @@
 </details>
 
 <h3 class="reader-heading" id="思考の面考えを何が動かすか">思考の面：考えを、何が動かすか</h3>
-<p><a id="cd-thinking"></a>新しい考えは、どこから来るのか。考えることを何が動かすかは、論ごとに違う面で書かれてきました。読み物「<a href="https://uminomae.github.io/project-design-theory/reader/creative-thinking.html#ct-drivers">創造的思考とは</a>」で読んだ論から、駆動源にあたる記述を並べます。</p>
+<p><a id="cd-thinking"></a>新しい考えは、どこから来るのか。考えることを何が動かすかは、論ごとに違う面で書かれてきました。読み物「<a href="https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html#ht-drivers">仮説思考とは</a>」で読んだ論から、駆動源にあたる記述を並べます。</p>
 <div class="tablefit cols-2">
 
 <div class="reader-card reader-table"><table>
@@ -486,7 +493,7 @@
 <p>疑いや困りごとは、何かが欠けているところから押す面に見えます。引き寄せや美の感覚は、まだ持っていない何かが引く面に見えます。同じ一つの動きを、押す側から書いたか、引く側から書いたか、の違いかもしれません。この読みは Claude の見立てで、論者たちがそう書いているわけではありません。</p>
 <details><summary>出典</summary>
 
-<p>どれも、読み物「<a href="https://uminomae.github.io/project-design-theory/reader/creative-thinking.html">創造的思考とは</a>」と「<a href="https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html">パースの創造的な愛と、アブダクション</a>」で本文照合したものを引き継いで使っています。訳は Claude。</p>
+<p>どれも、読み物「<a href="https://uminomae.github.io/project-design-theory/reader/creative-thinking.html">創造的思考とは</a>」「<a href="https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html">仮説思考とは</a>」と「<a href="https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html">パースの創造的な愛と、アブダクション</a>」で本文照合したものを引き継いで使っています。訳は Claude。</p>
 <ul>
 <li>Peirce (1877) "The Fixation of Belief"（<a href="https://archive.org/details/chanceloveandlog00peiruoft">『Chance, Love, and Logic』の再録（Internet Archive）</a>。pp.15–16）</li>
 <li>Dewey (1910) <em>How We Think</em>（<a href="https://archive.org/details/howwethink00deweiala">カリフォルニア大学図書館の本の走査（Internet Archive）</a>。p.12）</li>

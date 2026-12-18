@@ -1,7 +1,7 @@
 <details id="fig-nonaka-complement-uml-props" data-peek hidden><summary>野中の言葉を使うときの問いの図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（約束に当てる、使う前の制約・使うときの条件・確かめる場合）
-- ページの種類（ナレッジタイプ）：テストコード（tests の印）
+- ページの種類（ナレッジタイプ）：テストコード（test）
 - 確かめる約束：「野中の言葉を使うときの問い」
 - 使う前の制約：「悪い所を探すことでなく、言葉の足りない所を見つけて補う」
 - 使うときの条件：2 件
@@ -18,7 +18,7 @@
 <rect width="100%" height="100%" fill="#ffffff"/>
 <rect x="20" y="20" width="560" height="70" rx="6" fill="#fffbea" stroke="#334155" stroke-width="2"/>
 <text x="300" y="50" font-size="17" text-anchor="middle" fill="#0f172a">{悪い所を探すことでなく、言葉の足りない所を見つけて補う}</text>
-<text x="300" y="76" font-size="14" text-anchor="middle" fill="#64748b">«constraint»・使う前の制約</text>
+<text x="300" y="76" font-size="14" text-anchor="middle" fill="#64748b">使う前の制約</text>
 <rect x="20" y="110" width="560" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="300" y="138" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">問いごとに見るもの（表の列）</text>
 <text x="36" y="172" font-size="15" text-anchor="start" fill="#0f172a">・何を見るか</text>

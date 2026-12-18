@@ -35,6 +35,8 @@
     <meta name="pd-knowledge-authorship" content="pjdhiro-question">
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：pdTerm：台帳に載る。「信頼は、これまでどう言われてきたか」で分野ごとの定義、「信頼を、一旦どう定義するか」で定義を置く。glossgroup：「信頼の陰に隠れる細かな事柄」から「期待と信頼は」「受容と信頼は」「不安とは」「信仰と信頼は」「理想化と信頼は」「安心・依存と信頼は」「愛着と信頼は」と、隣の語を一つずつ定めていく。reference：「発達の段階によって、どう受け取られうるか」の表。内側の topic：glossgroup（隣の語の章）・reference（段階の表）">
     <title>信頼とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/trust.html">
     <link rel="icon" href="../favicon.ico">
@@ -49,7 +51,7 @@
     <meta name="twitter:title" content="信頼とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-11">
-    <meta property="article:modified_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -70,7 +72,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "信頼", "url": "https://uminomae.github.io/project-design-theory/reader/trust.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-11",
-          "dateModified": "2026-12-17",
+          "dateModified": "2026-12-18",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "信頼"}],
           "author": {"@type": "Person", "name": "Claude", "description": "信頼が、哲学・社会学・発達と愛着・組織・経済・人と自動化・神経の各分野で、どう定義されてきたかを原典で並べ、期待・信仰・理想化・安心・依存・愛着のような似た感じとの違いを見て、輪郭を見る概念ページ（工事中）。"},
@@ -94,13 +96,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-17<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/trust/READER-trust.md">ver. 1.011</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/trust/READER-trust.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>信頼とは <span class="reader-version" data-reader-version="1.033" title="版。直すたびに 0.001 上がります">ver. 1.033</span></h1>
+                <h1>信頼とは <span class="reader-version" data-reader-version="1.036" title="版。直すたびに 0.001 上がります">ver. 1.036</span></h1>
                 <p class="reader-subtitle">分野ごとの言われ方を、並べて見る</p>
             </header>
             <article class="reader-article prose-block">
@@ -124,8 +126,8 @@
 
 <ul>
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
-<li>ページの種類（ナレッジタイプ）：概念ページ（class の印）</li>
-<li>クラス：「信頼」（抽象）</li>
+<li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
+<li>クラス：「信頼」</li>
 <li>性質（属性）：「不確かさ」「傷つけられうる立場」「依存との区別」</li>
 <li>つながり（関連）：「Love駆動開発」「心理的安全性」「知への信頼」</li>
 <li>区別するもの：「期待」「受容」「信仰」「理想化」「安心・依存」「愛着」</li>
@@ -140,11 +142,14 @@
 <p class="fig-title"><b>信頼のクラス図</b> <a class="info-i" href="#fig-trust-definition-props" aria-label="信頼のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-trust-definition" data-zoom data-zoom-title="信頼のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 996" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="信頼のクラス図。信頼は一般の語そのもの（抽象）で、このページが形にする。性質は三つ：不確かさ（相手の振る舞いを確かめきれない所で働く）、傷つけられうる立場（受け入れて、相手に預ける）、依存との区別（ただ頼ることとは分けて書かれる）。下位の分け方は、分野ごとの言い方として、古典・哲学・社会学・発達と愛着の心理学・組織論・経済学・知識の研究・脳と体の研究・人と機械の研究・このサイトの一旦の定義が並び、網羅も排他もしない。このサイトの一旦の定義は、その一つ。Love駆動開発・心理的安全性・知への信頼につながり、期待・受容・信仰・理想化・安心と依存・愛着とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現し、仕組みの中の安心を信頼と同じに見ない、という制約を持つ。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 996" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="信頼のクラス図。信頼は一般の語そのもので、このページが形にする。性質は三つ：不確かさ（相手の振る舞いを確かめきれない所で働く）、傷つけられうる立場（受け入れて、相手に預ける）、依存との区別（ただ頼ることとは分けて書かれる）。下位の分け方は、分野ごとの言い方として、古典・哲学・社会学・発達と愛着の心理学・組織論・経済学・知識の研究・脳と体の研究・人と機械の研究・このサイトの一旦の定義が並び、網羅も排他もしない。このサイトの一旦の定義は、その一つ。Love駆動開発・心理的安全性・知への信頼につながり、期待・受容・信仰・理想化・安心と依存・愛着とは区別する。創造の5段階と段階の受け取られ方の二つの切り口を実現し、仕組みの中の安心を信頼と同じに見ない、という制約を持つ。">
 <rect width="1200" height="996" fill="#ffffff"/>
 <rect x="354.0" y="220.0" width="492" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="242.0" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
-<text x="600" y="274.0" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">信頼</text>
+<text x="600" y="264.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">信頼</text>
+<rect x="354.0" y="142.0" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="429.0" y="167.0" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="429.0,180.0 429.0,220.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M421.0,204.0 L429.0,220.0 L437.0,204.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="439.0" y="204.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="354.0" y1="288.0" x2="846.0" y2="288.0" stroke="#2e3a6e" stroke-width="2"/>
 <text x="372.0" y="318.0" font-size="19" text-anchor="start" fill="#0f172a">不確かさ：相手の振る舞いを確かめきれない所で働く</text>
 <text x="372.0" y="352.0" font-size="19" text-anchor="start" fill="#0f172a">傷つけられうる立場：受け入れて、相手に預ける</text>

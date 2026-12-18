@@ -28,8 +28,12 @@ export const KNOWLEDGE_ENTRIES = {
 
 const SITE_MENU_LINKS = [
   { siteId: "home", href: "/project-design-theory/", labelKey: "menu.home" },
-  { siteId: "wiki", href: "/project-design-theory/wiki/", labelKey: "menu.wiki" },
-  { siteId: "kesson", href: "/project-design-theory/ks/", labelKey: "menu.kesson" },
+  // 2026-12-18：WIKI・欠損駆動思考を外し、概論と AI協働のやり方を足した（pjdhiro の判断）
+  {
+    siteId: "gairon",
+    href: "/project-design-theory/reader/susumekata.html",
+    labelKey: "menu.gairon",
+  },
   { siteId: "creation", href: "/project-design-theory/cs/", labelKey: "menu.creation" },
   {
     siteId: "awareness",
@@ -48,6 +52,11 @@ const SITE_MENU_LINKS = [
     siteId: "love-driven-dev",
     href: "/project-design-theory/reader/love-driven-dev.html",
     labelKey: "menu.loveDrivenDev",
+  },
+  {
+    siteId: "ai-collab",
+    href: "/project-design-theory/ai-collab/shelf-ai-collab.html",
+    labelKey: "menu.aiCollab",
   },
 ];
 
@@ -104,21 +113,9 @@ export function getMenuItems({ currentSite = "home", context = "main" } = {}) {
     ...readingMenuItems(),
   ];
 
-  if (context === "main") {
-    items.push(
-      ...toolMenuItems(),
-      { type: "separator" },
-      { type: "action", labelKey: "slides.trigger", modalOpen: "slides" },
-    );
-    return items;
-  }
-
-  // 読み物・ツールのページ（src/reader-menu.js）。サイト・読み物・ツールだけを出す
-  if (context === "reader") {
-    items.push(...toolMenuItems());
-    return items;
-  }
-
+  // トップ・読み物・wiki のどれも、サイト・読み物・ツールの同じ並びを出す（wiki のツールは 2026-12-19 に足した）。
+  // プレゼン資料はメニューから外した（2026-12-18）
+  items.push(...toolMenuItems());
   return items;
 }
 
@@ -140,6 +137,8 @@ export const TRANSLATIONS = {
     "menu.readings": "読み物",
     "menu.loveDrivenDev": "Love駆動開発と呼びたいもの β",
     "menu.about": "このサイトについて",
+    "menu.gairon": "プロジェクトデザイン概論",
+    "menu.aiCollab": "AI協働のやり方",
     "menu.tools": "ツール",
     "menu.toolScreener": "ものの見方の広さスクリーナー",
     "controls.topBarAria": "サイト操作",
@@ -299,6 +298,7 @@ export const TRANSLATIONS = {
     "shelfItem.executiveFunctions": "能力とは：実行機能と作業記憶",
     "shelfItem.unsupportedAbilityModels": "能力とは：広く知られたが、測定で残らなかった分け方",
     "shelfItem.creativeThinking": "<a href=\"./reader/creative-thinking.html\">創造的思考とは</a>",
+    "shelfItem.hypothesisThinking": "仮説思考とは",
     "shelfItem.decisionMaking": "意思決定とは",
     "shelfItem.softSkills": "ソフトスキル・非認知能力とは",
     "shelfItem.interpersonalAbilities": "人と関わる力とは",
@@ -392,12 +392,15 @@ export const TRANSLATIONS = {
     "shelfItem.lookingAtAbilities": "能力を見る",
     "shelf.others": "その他のページ",
     "shelf.howMade": "<a href=\"./reader/about.html#ab-how\">どう作っているか</a>",
-    "shelf.aiCollab": "<a href=\"./reader/shelf-ai-collab.html\">AI協働のやり方 ノート集</a>",
-    "shelfItem.aiCollab": "<a href=\"./reader/ai-collab.html\">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</a>",
-    "shelfItem.aiKabeuchi": "<a href=\"./reader/ai-kabeuchi.html\">AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る</a>",
-    "shelfItem.aiKabeuchiSelf": "<a href=\"./reader/ai-kabeuchi-self.html\">AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする</a>",
-    "shelfItem.siteHistory": "<a href=\"./reader/site-history.html\">このサイトの歩み：一つにまとめてからの一か月</a>",
-    "shelfItem.siteHistory2": "<a href=\"./reader/site-history-2.html\">このサイトの歩み：12 月 7 日から</a>",
+    "shelf.aiCollab": "<a href=\"./ai-collab/shelf-ai-collab.html\">AI協働のやり方 ノート集</a>",
+    "shelfItem.aiCollab": "<a href=\"./ai-collab/ai-collab.html\">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</a>",
+    "shelfItem.aiKabeuchi": "<a href=\"./ai-collab/ai-kabeuchi.html\">AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る</a>",
+    "shelfItem.aiKabeuchiSelf": "<a href=\"./ai-collab/ai-kabeuchi-self.html\">AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする</a>",
+    "shelfItem.siteHistory": "<a href=\"./ai-collab/site-history.html\">このサイトの歩み：一つにまとめてからの一か月</a>",
+    "shelfItem.siteHistory2": "<a href=\"./ai-collab/site-history-2.html\">このサイトの歩み：12 月 7 日から</a>",
+    "shelfItem.ai42days1": "<a href=\"./ai-collab/ai-42days-1.html\">AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例</a>",
+    "shelfItem.ai42days2": "<a href=\"./ai-collab/ai-42days-2.html\">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</a>",
+    "shelfItem.ai42days3": "<a href=\"./ai-collab/ai-42days-3.html\">42 日の跡を、フローと視点で見直す — AI と 42 日の事例から</a>",
     "shelfItem.loveTrajectory": "私というアプリを、読めるようにした一年",
     "shelfItem.businessWords": "<a href=\"./reader/business-words.html\">事業の言葉は、どこで誤解されるか</a>",
     "shelfItem.lddViewpoints": "<a href=\"./reader/ldd-viewpoints.html\">Love駆動開発を、五つの視点で見る</a>",
@@ -452,6 +455,8 @@ export const TRANSLATIONS = {
     "shelfItem.siteUml": "UML で見る：論の概念と、ファイルと使われ方",
     "shelfItem.siteC4": "C4 で見る：何が何に入り、どこで動くか",
     "shelfItem.threeAxes": "三つの軸で照らすとは",
+    "shelfItem.insight": "<a href=\"./reader/insight.html\">洞察とは</a>",
+    "shelfItem.agile": "アジャイルとは",
     "shelfItem.c4Model": "C4 モデルとは",
     "shelfItem.uml": "UML とは",
     "shelfItem.dita": "DITA とは",
@@ -467,7 +472,7 @@ export const TRANSLATIONS = {
     "section.aboutSite.toc": "<p>このサイトの最終の目的は、プロジェクトデザイン論を作ることです。HOME は、その論の教科書のようなものの目次です。論はまだできあがる途中ですが、今も二つの使い方ができます。一つは、出典から原典へと辿って読む参考書としての使い方です。もう一つは、pjdhiro の見方と判断の基準を書いた設定と辞書として、AI に読み込ませる使い方です。サイトの URL や GitHub の Markdown の原稿を、Claude の Projects・ChatGPT のプロジェクト・Gemini の Gems・AI エージェントに読み込ませ、知識ベース（コンテキスト・AI ハーネス）として対話や推論に使えます。</p><p>文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。一般的な見方に別の面を足している所もあります。</p>",
     "section.aboutSite.link": 'このサイトについて',
     "section.aboutSite.contact": 'お問い合わせ',
-    "section.aboutSite.contactDesc": '取材・講演・協業などのご相談は、お問い合わせのフォームからどうぞ。Google フォームが開きます',
+    "section.aboutSite.contactDesc": 'お問い合わせのフォームからどうぞ。Google フォームが開きます',
     "section.references.title": "影響を受けた論",
     "section.references.body":
       "pjdhiro が影響を受けてきた論です。原典の一部は、日本語で読めます。",
@@ -514,7 +519,7 @@ export const TRANSLATIONS = {
       "https://github.com/uminomae/project-design-theory\n\nこのrepoを読んで、中にある理論構造\n（Falling/Being/Doing の三つの基底、創造の5段階モデル、\n生存と信頼の信号、三角測量など）を参考に、\n「○○」というテーマを多角的に分析してください。",
     "howto.harness.heading": "B. LLM協働環境を自分のプロジェクトに導入する",
     "howto.harness.desc":
-      "CLAUDE.md と docs/rules/（判断の仕方・誤りの型・書き方・調べ方）の設計を参考にできます。pjdhiro と Claude の進め方は「<a href=\"./reader/ai-collab.html\">AI協働の進め方</a>」にまとめています。",
+      "CLAUDE.md と docs/rules/（判断の仕方・誤りの型・書き方・調べ方）の設計を参考にできます。pjdhiro と Claude の進め方は「<a href=\"./ai-collab/ai-collab.html\">AI協働の進め方</a>」にまとめています。",
     "howto.harness.ex1":
       "「CLAUDE.mdと規約の設計を参考に、LLM協働環境を構築したい」",
     "howto.harness.ex2":
@@ -567,6 +572,8 @@ export const TRANSLATIONS = {
     "menu.readings": "Readings",
     "menu.loveDrivenDev": "What I Want to Call Love-Driven Development β",
     "menu.about": "ABOUT THIS SITE (JA)",
+    "menu.gairon": "INTRODUCTION TO PROJECT DESIGN (JA)",
+    "menu.aiCollab": "WAYS OF COLLABORATING WITH AI (JA)",
     "menu.tools": "Tools",
     "menu.toolScreener": "Breadth-of-View Screener",
     "controls.topBarAria": "Site controls",
@@ -728,6 +735,7 @@ export const TRANSLATIONS = {
     "shelfItem.executiveFunctions": "Executive functions and working memory",
     "shelfItem.unsupportedAbilityModels": "Well-known ways of dividing abilities that did not survive measurement",
     "shelfItem.creativeThinking": "<a href=\"./reader/creative-thinking-en.html\" hreflang=\"en\">What Is Creative Thinking?</a>",
+    "shelfItem.hypothesisThinking": "What Is Hypothesis Thinking (in Japanese)",
     "shelfItem.decisionMaking": "What Is Decision-Making",
     "shelfItem.softSkills": "What Are Soft Skills and Non-Cognitive Skills",
     "shelfItem.interpersonalAbilities": "Abilities for relating to people",
@@ -821,12 +829,15 @@ export const TRANSLATIONS = {
     "shelfItem.lookingAtAbilities": "Looking at abilities",
     "shelf.others": "Other pages",
     "shelf.howMade": "<a href=\"./reader/about.html#ab-how\">How this site is made (in Japanese)</a>",
-    "shelf.aiCollab": "<a href=\"./reader/shelf-ai-collab-en.html\" hreflang=\"en\">Ways of Collaborating with AI: A Collection of Notes</a>",
-    "shelfItem.aiCollab": "<a href=\"./reader/ai-collab-en.html\" hreflang=\"en\">How the collaboration with AI proceeds: how pjdhiro and Claude write this site</a>",
-    "shelfItem.aiKabeuchi": "<a href=\"./reader/ai-kabeuchi-en.html\" hreflang=\"en\">An AI sounding board for research — the blind men and the elephant: layer one-sided theories to see the whole</a>",
-    "shelfItem.aiKabeuchiSelf": "<a href=\"./reader/ai-kabeuchi-self-en.html\" hreflang=\"en\">An AI sounding board for self-analysis: use the AI's ordinary reading as a sample</a>",
-    "shelfItem.siteHistory": "<a href=\"./reader/site-history.html\">The history of this site: the first month after merging into one (in Japanese)</a>",
-    "shelfItem.siteHistory2": "<a href=\"./reader/site-history-2.html\">The history of this site: from December 7 (in Japanese)</a>",
+    "shelf.aiCollab": "<a href=\"./ai-collab/shelf-ai-collab-en.html\" hreflang=\"en\">Ways of Collaborating with AI: A Collection of Notes</a>",
+    "shelfItem.aiCollab": "<a href=\"./ai-collab/ai-collab-en.html\" hreflang=\"en\">How the collaboration with AI proceeds: how pjdhiro and Claude write this site</a>",
+    "shelfItem.aiKabeuchi": "<a href=\"./ai-collab/ai-kabeuchi-en.html\" hreflang=\"en\">An AI sounding board for research — the blind men and the elephant: layer one-sided theories to see the whole</a>",
+    "shelfItem.aiKabeuchiSelf": "<a href=\"./ai-collab/ai-kabeuchi-self-en.html\" hreflang=\"en\">An AI sounding board for self-analysis: use the AI's ordinary reading as a sample</a>",
+    "shelfItem.siteHistory": "<a href=\"./ai-collab/site-history.html\">The history of this site: the first month after merging into one (in Japanese)</a>",
+    "shelfItem.siteHistory2": "<a href=\"./ai-collab/site-history-2.html\">The history of this site: from December 7 (in Japanese)</a>",
+    "shelfItem.ai42days1": "<a href=\"./ai-collab/ai-42days-1.html\">A case study: 42 days with AI, designing the way to design a project (in Japanese)</a>",
+    "shelfItem.ai42days2": "<a href=\"./ai-collab/ai-42days-2.html\">Use AI's weak points and write the core yourself — from the 42-day case (in Japanese)</a>",
+    "shelfItem.ai42days3": "<a href=\"./ai-collab/ai-42days-3.html\">Reviewing the 42 days through the flow and other viewpoints — from the 42-day case (in Japanese)</a>",
     "shelfItem.loveTrajectory": "A Year of Making the App Called Me Readable",
     "shelfItem.businessWords": "<a href=\"./reader/business-words-en.html\" hreflang=\"en\">Where Are the Words of Business Misunderstood?</a>",
     "shelfItem.lddViewpoints": "<a href=\"./reader/ldd-viewpoints-en.html\" hreflang=\"en\">Love-Driven Development seen from five viewpoints</a>",
@@ -881,6 +892,8 @@ export const TRANSLATIONS = {
     "shelfItem.siteUml": "Seen with UML: concepts of the theory, files and use (in Japanese)",
     "shelfItem.siteC4": "Seen with C4: what holds what, and where it runs (in Japanese)",
     "shelfItem.threeAxes": "What Is Illuminating with Three Axes (in Japanese)",
+    "shelfItem.insight": "<a href=\"./reader/insight-en.html\" hreflang=\"en\">What Is Insight?</a>",
+    "shelfItem.agile": "What Is Agile (in Japanese)",
     "shelfItem.c4Model": "What is the C4 model? (in Japanese)",
     "shelfItem.uml": "What is UML? (in Japanese)",
     "shelfItem.dita": "What is DITA? (in Japanese)",
@@ -896,7 +909,7 @@ export const TRANSLATIONS = {
     "section.aboutSite.toc": "<p>The final aim of this site is to build a theory of project design. HOME is the table of contents of something like a textbook of that theory. The theory is still being made, but the site can already be used in two ways. One is as a reference, following the citations back to the original sources. The other is to load into your own AI the settings and dictionary that write down pjdhiro's way of seeing and judging. The site's URLs and the Markdown manuscripts on GitHub can be loaded into Claude Projects, ChatGPT Projects, Gemini Gems, or any AI agent as a knowledge base (context / AI harness) for dialogue and reasoning.</p><p>Most of the text was written by Claude (an AI by Anthropic), which researched the questions pjdhiro asked. In places the text adds another face to the usual view.</p>",
     "section.aboutSite.link": 'About this site (in Japanese)',
     "section.aboutSite.contact": 'Contact',
-    "section.aboutSite.contactDesc": "For interviews, talks, collaborations, or other inquiries, please use the contact form. It opens in Google Forms",
+    "section.aboutSite.contactDesc": "Please use the contact form. It opens in Google Forms",
     "section.references.title": "Influences",
     "section.references.body":
       "The theories that have influenced pjdhiro. Some of the source texts can be read in Japanese translation.",
@@ -943,7 +956,7 @@ export const TRANSLATIONS = {
       "https://github.com/uminomae/project-design-theory\n\nPlease read this repo, and using the\ntheoretical structures within (the three foundations of Falling/Being/Doing,\nFive-Stage Model of Creation, the signals of\nsurvival and trust, triangulation, etc.), analyze the topic\n\"○○\" from multiple perspectives.",
     "howto.harness.heading": "B. Set Up LLM Collaboration in Your Project",
     "howto.harness.desc":
-      "Reference the design of CLAUDE.md and docs/rules/ (how to judge, recurring error types, how to write, how to research). How pjdhiro and Claude work together is summarized in \"<a href=\"./reader/ai-collab-en.html\" hreflang=\"en\">How the collaboration with AI proceeds</a>\".",
+      "Reference the design of CLAUDE.md and docs/rules/ (how to judge, recurring error types, how to write, how to research). How pjdhiro and Claude work together is summarized in \"<a href=\"./ai-collab/ai-collab-en.html\" hreflang=\"en\">How the collaboration with AI proceeds</a>\".",
     "howto.harness.ex1":
       "\"I want to build an LLM collaboration environment based on the CLAUDE.md and rules design\"",
     "howto.harness.ex2":

@@ -85,6 +85,7 @@ html.ldd-dark body.reader-flow a.page-top {
 
 /* 右下に目次のボタンが出ているときは、その上に置く（目次を持たない読み物では右下のまま） */
 body.home-toc:not(.toc-fits) .page-top,
+body.page-toc:not(.toc-fits) .page-top,
 body.reader-flow:has(#toc-btn):not(.toc-fits) .page-top {
     bottom: 72px;
 }

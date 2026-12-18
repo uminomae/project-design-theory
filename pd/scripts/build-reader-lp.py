@@ -36,6 +36,20 @@ def band_models():
     return _CBM
 
 
+_PM = None
+
+
+def page_marks():
+    """公開の HTML の印と帯を読む決まり（scripts/page_marks.py）。一度だけ読む。"""
+    global _PM
+    if _PM is None:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("page_marks", ROOT.parent / "scripts/page_marks.py")
+        _PM = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(_PM)
+    return _PM
+
+
 # 頭の注意書きの正本の行のリンクの言葉（docs/rules/writing.md §6-8 の 4）
 SOURCE_LABEL = {
     "ja": {"md": "GitHub の原稿", "JA-TEXT": "GitHub の対訳"},
@@ -50,7 +64,7 @@ STATUS_LINE = {
 
 # (正本 MD, テンプレート, 出力 HTML, style)。ページ追加時はここに1行足し、reader/README.md の表も更新する
 # style:
-#   "glow" … three-and-seven 型（透過記事＋要素ごとの glow-card、<!--TOC--> にインライン目次）
+#   "glow" … 透過記事＋要素ごとの glow-card、<!--TOC--> にインライン目次（three-and-seven は 2026-12-18 に flow 型へ替え、今は使うページが無い）
 #   "flow" … energy-flow 型（cs wave-vortex 参考の一枚ガラスカラム＋garage 型の章 details.sec、
 #            目次は src/reader-flow.js がクライアント側で生成。pjdhiro 指示 2026-07-14）
 PAGES = [
@@ -58,7 +72,7 @@ PAGES = [
         ROOT / "knowledge/research/two-axis-closure/READER-division-algebra-consciousness-organization.md",
         ROOT / "scripts/reader-lp-template.html",
         ROOT / "reader/three-and-seven.html",
-        "glow",
+        "flow",  # glow 型から替えた（2026-12-18・頭の部品と右の目次をほかの読み物にそろえる）
     ),
     # energy-flow（エネルギーの流れ）は 2026-11-10 に reader/archive/ へしまい、生成の対象から外した（Issue #111）。
     (
@@ -474,6 +488,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 仮説思考とは（工事中）。創造的思考とはの第二部・第三部（デューイ・パース・駆動源）を移して立てた概念ページ（2026-12-18・#270）
+        ROOT / "knowledge/research/hypothesis-thinking/READER-hypothesis-thinking.md",
+        ROOT / "scripts/reader-hypothesis-thinking-template.html",
+        ROOT / "reader/hypothesis-thinking.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/creative-thinking/READER-creative-thinking.md",
         ROOT / "scripts/reader-creative-thinking-template.html",
         ROOT / "reader/creative-thinking.html",
@@ -547,14 +568,14 @@ PAGES = [
         # Love駆動開発の巻末の節 #ldd-collab から、サイト全体に当たる所を分けた
         ROOT / "knowledge/research/ai-collab/READER-ai-collab.md",
         ROOT / "scripts/reader-ai-collab-template.html",
-        ROOT / "reader/ai-collab.html",
+        ROOT / "ai-collab/ai-collab.html",
         "flow",
     ),
     (
         # 英語版（Claude の訳・2026-12-14）。日本語版を直したら、同じ作業で合わせる
         ROOT / "knowledge/research/ai-collab/READER-ai-collab-en.md",
         ROOT / "scripts/reader-ai-collab-en-template.html",
-        ROOT / "reader/ai-collab-en.html",
+        ROOT / "ai-collab/ai-collab-en.html",
         "flow",
     ),
     (
@@ -562,14 +583,14 @@ PAGES = [
         # 検索の語と読む人の興味に合わせた視点で repo を切り取る。repo にあるものと引いた出典だけで組む
         ROOT / "knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md",
         ROOT / "scripts/reader-ai-kabeuchi-template.html",
-        ROOT / "reader/ai-kabeuchi.html",
+        ROOT / "ai-collab/ai-kabeuchi.html",
         "flow",
     ),
     (
         # 英語版（Claude の訳・2026-12-13）。日本語版を直したら、同じ作業で合わせる
         ROOT / "knowledge/research/ai-kabeuchi/READER-ai-kabeuchi-en.md",
         ROOT / "scripts/reader-ai-kabeuchi-en-template.html",
-        ROOT / "reader/ai-kabeuchi-en.html",
+        ROOT / "ai-collab/ai-kabeuchi-en.html",
         "flow",
     ),
     (
@@ -577,14 +598,35 @@ PAGES = [
         # 検索の語（ai 壁打ち 自己分析）に合わせた視点で、私というアプリを、読めるようにした一年・心の現状分析手法から切り取る
         ROOT / "knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self.md",
         ROOT / "scripts/reader-ai-kabeuchi-self-template.html",
-        ROOT / "reader/ai-kabeuchi-self.html",
+        ROOT / "ai-collab/ai-kabeuchi-self.html",
         "flow",
     ),
     (
         # 英語版（Claude の訳・2026-12-14）。日本語版を直したら、同じ作業で合わせる
         ROOT / "knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self-en.md",
         ROOT / "scripts/reader-ai-kabeuchi-self-en-template.html",
-        ROOT / "reader/ai-kabeuchi-self-en.html",
+        ROOT / "ai-collab/ai-kabeuchi-self-en.html",
+        "flow",
+    ),
+    (
+        # AI と 42 日の事例 1／3（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-18）。日本語だけ
+        ROOT / "knowledge/research/ai-42days/READER-ai-42days-1.md",
+        ROOT / "scripts/reader-ai-42days-1-template.html",
+        ROOT / "ai-collab/ai-42days-1.html",
+        "flow",
+    ),
+    (
+        # AI と 42 日の事例 2／3（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-18）。日本語だけ
+        ROOT / "knowledge/research/ai-42days/READER-ai-42days-2.md",
+        ROOT / "scripts/reader-ai-42days-2-template.html",
+        ROOT / "ai-collab/ai-42days-2.html",
+        "flow",
+    ),
+    (
+        # AI と 42 日の事例 3／3（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-18）。日本語だけ
+        ROOT / "knowledge/research/ai-42days/READER-ai-42days-3.md",
+        ROOT / "scripts/reader-ai-42days-3-template.html",
+        ROOT / "ai-collab/ai-42days-3.html",
         "flow",
     ),
     (
@@ -991,14 +1033,14 @@ PAGES = [
         # このサイトの歩み（記録・工事中・日本語だけ・2026-12-17・付箋 i20261214131453jxb）。短い文だけで組む
         ROOT / "knowledge/research/site-history/READER-site-history.md",
         ROOT / "scripts/reader-site-history-template.html",
-        ROOT / "reader/site-history.html",
+        ROOT / "ai-collab/site-history.html",
         "flow",
     ),
     (
         # このサイトの歩みの二つ目（12-07 から・更新中・工事中・日本語だけ・2026-12-17）
         ROOT / "knowledge/research/site-history/READER-site-history-2.md",
         ROOT / "scripts/reader-site-history-2-template.html",
-        ROOT / "reader/site-history-2.html",
+        ROOT / "ai-collab/site-history-2.html",
         "flow",
     ),
     (
@@ -1054,13 +1096,13 @@ PAGES = [
         # カードは記事の HTML から組むので、記事（ai-kabeuchi ほか）より後に作る（scripts/article_cards_markup.py）
         ROOT / "knowledge/research/reader-shelves/READER-shelf-ai-collab.md",
         ROOT / "scripts/reader-shelf-ai-collab-template.html",
-        ROOT / "reader/shelf-ai-collab.html",
+        ROOT / "ai-collab/shelf-ai-collab.html",
         "flow",
     ),
     (
         ROOT / "knowledge/research/reader-shelves/READER-shelf-ai-collab-en.md",
         ROOT / "scripts/reader-shelf-ai-collab-en-template.html",
-        ROOT / "reader/shelf-ai-collab-en.html",
+        ROOT / "ai-collab/shelf-ai-collab-en.html",
         "flow",
     ),
     (
@@ -1328,6 +1370,29 @@ PAGES = [
         ROOT / "knowledge/research/three-axes/READER-three-axes.md",
         ROOT / "scripts/reader-three-axes-template.html",
         ROOT / "reader/three-axes.html",
+        "flow",
+    ),
+    (
+        # 洞察とは（工事中）。洞察という語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、
+        # このサイトの使い方（言葉にし得ない所を指し示すやり方）を仮の定義として置く（#271・2026-12-18）
+        ROOT / "knowledge/research/insight/READER-insight.md",
+        ROOT / "scripts/reader-insight-template.html",
+        ROOT / "reader/insight.html",
+        "flow",
+    ),
+    (
+        # 洞察とはの英語版（Claude の訳・2026-12-18）。日本語版と同じく工事中で noindex。日本語版を直したら、同じ作業で合わせる
+        ROOT / "knowledge/research/insight/READER-insight-en.md",
+        ROOT / "scripts/reader-insight-en-template.html",
+        ROOT / "reader/insight-en.html",
+        "flow",
+    ),
+    (
+        # アジャイルとは（工事中）。アジャイルという語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、
+        # スクラムの名が竹内・野中 1986 の論文から受け継がれた経緯を原典でたどる（2026-12-18）
+        ROOT / "knowledge/research/agile/READER-agile.md",
+        ROOT / "scripts/reader-agile-template.html",
+        ROOT / "reader/agile.html",
         "flow",
     ),
     (
@@ -2138,8 +2203,12 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     date_paths += [str(p) for p in sm_files]
     # 概念ページ（#248）：部品の印 <!--CP:…--> は消し、図の印 <!--FIGURE:id--> は concept-figures.json の live の図だけを差し込む
     import concept_pages_markup
-    body_md, cp_files = concept_pages_markup.expand(body_md)
+    # 図のプロパティのページの種類の欄は、雛形の head のナレッジタイプの印から出す（2026-12-18）
+    body_md, cp_files = concept_pages_markup.expand(body_md, page_marks().meta(TPL.read_text(encoding="utf-8"), "pd-knowledge-type"))
     date_paths += [str(p) for p in cp_files]
+    # DITA の型の表（site-dita）は、各ページの head の印 pd-dita-type・pd-dita-note から組む（2026-12-18）
+    import dita_table_markup
+    body_md, _ = dita_table_markup.expand(body_md)
     # pjdhiro の言葉の出どころの印 <!--出どころ:…--> は、公開の HTML に出さない（scripts/check-voice-source.py・2026-12-10）
     body_md = re.sub(r"<!--出どころ:.*?-->", "", body_md)
     # 入れ物ごとの文章の決まり（writing-rules.json）を指す印 <!--文章の決まり：…--> も、公開の HTML に出さない（2026-12-10）
@@ -2380,6 +2449,11 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
                 + json.dumps(table, ensure_ascii=False) + "</script>")
     page = re.sub(r"(?:<p>)?<!--MOVED-ANCHORS:([^>]+?)-->(?:</p>)?", _moved, page)
     PAGE_IDS[OUT.name] = set(re.findall(r'\bid="([^"]+)"', page))
+    # 書き出す前に、埋まらなかった帯の印と、リンクにならなかった Markdown のリンクを止める（scripts/page_marks.py・2026-12-18。
+    # check.sh の scripts/check-html-residue.py も、公開の HTML の全部で同じものを見る）
+    left = page_marks().residue(page)
+    if left:
+        sys.exit(f"ERROR: 公開の HTML に残ってはいけないもの（{OUT.name}）：" + "・".join(f"{w} {x}" for w, x in left[:5]))
 
     kept = kept_date(OUT, page)
     if kept:
@@ -2483,10 +2557,12 @@ def shelves() -> list:
             head = re.search(r"^# (.+)$", text, re.M)
             if not head:
                 sys.exit(f"ERROR: 棚の正本に題（# ）が無い（{md.name}）")
-            shelf_html = (ROOT / "reader" / (md.stem.removeprefix("READER-") + ".html")).resolve()
+            # 棚の置き場は PAGES の出力から引く。AI協働のノート集は ai-collab/ にある（2026-12-18）
+            outs = {Path(s).resolve(): Path(o) for s, _, o, _ in PAGES}
+            shelf_html = outs.get(md.resolve(), ROOT / "reader" / (md.stem.removeprefix("READER-") + ".html")).resolve()
             items, seen = [], set()
             for m in re.finditer(r"^[ \t]*- \[([^\]]+)\]\(([^)#\s:]+\.html)\)", text, re.M):
-                path = (ROOT / "reader" / m.group(2)).resolve()
+                path = (shelf_html.parent / m.group(2)).resolve()
                 if path in seen or path == shelf_html or not path.exists():
                     continue
                 seen.add(path)

@@ -39,6 +39,15 @@ def _band_models():
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
+
+
+def _page_marks():
+    """公開の HTML の印と帯を読む決まり（根の scripts/page_marks.py）。2026-12-18"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("page_marks", ROOT.parent / "scripts/page_marks.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 TPL = ROOT / "scripts/five-stages-template.html"
 OUT = {"ja": ROOT / "reader/five-stages.html", "en": ROOT / "reader/five-stages-en.html"}
 
@@ -299,17 +308,13 @@ def json_ld(lang: str, updated: str, published: str) -> str:
 def build_page(lang: str, body_md: str, updated: str, published: str) -> str:
     c = CHROME[lang]
     body, toc = render(body_md, c)
-    toc_html = (
-        f'<nav class="reader-toc reader-card" aria-label="{c["toc"]}"><p class="reader-toc-title">{c["toc"]}</p><ol>'
-        + "".join(f'<li><a href="#{sid}">{inline(t)}</a></li>' for sid, t in toc)
-        + "</ol></nav>"
-    )
     lead = "".join(f'<p class="reader-lead">{html.escape(p, quote=False)}</p>' for p in c["lead"])
     page = TPL.read_text(encoding="utf-8")
     for key, val in {
         "LANG": c["lang"], "PAGE_TITLE": html.escape(c["page_title"]), "TITLE": html.escape(c["title"]),
         "DESCRIPTION": html.escape(c["description"]), "CANONICAL": OUT[lang].name,
-        "LEAD": lead, "TOC": toc_html, "BODY": body, "UPDATED_LABEL": c["updated"], "UPDATED": updated,
+        # 2026-12-18：本文の中の目次カードは置かず、右の目次（pd/src/page-toc.js が h2 から作る）に替えた
+        "LEAD": lead, "TOC": "", "BODY": body, "UPDATED_LABEL": c["updated"], "UPDATED": updated,
         "BANNER": c["banner"].replace("{u}", updated),
         # 状態の印は帯の「状態」の行と対で出す（雛形は日英で一つなので、帯と印のどちらも生成で埋める）
         "STATUS_META": '<meta name="pd-page-status" content="beta">',
@@ -368,6 +373,10 @@ def main() -> None:
         out = OUT[lang]
         # 帯の文責のモデル名は commit の trailer から数える（pd の DESIGN-page-kinds.md §10.2 の 1・段 E）
         page = _band_models().fill(page, out.resolve().relative_to(ROOT.parent).as_posix())
+        # 書き出す前に、埋まらなかった帯の印と、リンクにならなかった Markdown のリンクを止める（pd の build-reader-lp.py と同じ・2026-12-18）
+        left = _page_marks().residue(page)
+        if left:
+            sys.exit(f"ERROR: 公開の HTML に残ってはいけないもの（{out.name}）：" + "・".join(f"{w} {x}" for w, x in left[:5]))
         now = out.read_text(encoding="utf-8") if out.exists() else None
         if now == page:
             print(f"SAME: {out.relative_to(ROOT)}")

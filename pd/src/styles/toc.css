@@ -1,7 +1,8 @@
 /* toc.css — 目次（garage 型: PC=右の常設サイドバー / モバイル=右下ボタン＋右のドロワー）
-   読み物（body.reader-flow・reader-flow.js が作る）と HOME（body.home-toc・ui/home-toc.js が作る）で共用。
+   読み物（body.reader-flow・reader-flow.js が作る）と HOME（body.home-toc・ui/home-toc.js が作る）と、
+   cs・ks の読み物（body.page-toc・page-toc.js が作る。色は page-toc.css・2026-12-18）で共用。
    reader-flow.css から移した（2026-11-08・HOME に目次を付けるため）。 */
-:is(body.reader-flow, body.home-toc) #toc-btn {
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc-btn {
     position: fixed;
     right: 16px;
     bottom: 16px;
@@ -17,8 +18,8 @@
     box-shadow: var(--glass-shadow-modal);
     cursor: pointer;
 }
-:is(body.reader-flow, body.home-toc) #toc-btn:active { transform: scale(0.96); }
-:is(body.reader-flow, body.home-toc) #toc-bd {
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc-btn:active { transform: scale(0.96); }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc-bd {
     position: fixed;
     inset: 0;
     background: rgba(15, 23, 42, 0.35);
@@ -29,8 +30,8 @@
     visibility: hidden;
     transition: opacity 0.2s;
 }
-:is(body.reader-flow, body.home-toc).toc-open #toc-bd { opacity: 1; visibility: visible; }
-:is(body.reader-flow, body.home-toc) #toc {
+:is(body.reader-flow, body.home-toc, body.page-toc).toc-open #toc-bd { opacity: 1; visibility: visible; }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc {
     position: fixed;
     top: 0;
     right: 0;
@@ -49,13 +50,13 @@
     transition: transform 0.26s ease, visibility 0.26s;
     box-shadow: var(--glass-shadow-modal);
 }
-:is(body.reader-flow, body.home-toc).toc-open #toc {
+:is(body.reader-flow, body.home-toc, body.page-toc).toc-open #toc {
     transform: translateX(0);
     visibility: visible;
     /* 開くときは visibility をすぐ切り替える。遅れると、開いた直後にフォーカスを中へ移せない */
     transition: transform 0.26s ease, visibility 0s;
 }
-:is(body.reader-flow, body.home-toc) #toc .toc-h {
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc .toc-h {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -66,7 +67,7 @@
     margin: 0 0 10px;
     padding: 0 8px;
 }
-:is(body.reader-flow, body.home-toc) #toc .toc-x {
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc .toc-x {
     background: none;
     border: none;
     color: var(--mute);
@@ -75,17 +76,17 @@
     cursor: pointer;
     padding: 0 4px;
 }
-:is(body.reader-flow, body.home-toc) #toc ol {
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc ol {
     list-style: none;
     margin: 0;
     padding: 0;
     counter-reset: toc;
 }
-:is(body.reader-flow, body.home-toc) #toc li { counter-increment: toc; }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc li { counter-increment: toc; }
 /* 部の行（章をまとめる区切り・番号を数えない・#20） */
-:is(body.reader-flow, body.home-toc) #toc li.toc-part { counter-increment: none; margin-top: 10px; }
-:is(body.reader-flow, body.home-toc) #toc li.toc-part:first-child { margin-top: 0; }
-:is(body.reader-flow, body.home-toc) #toc li.toc-part a {
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc li.toc-part { counter-increment: none; margin-top: 10px; }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc li.toc-part:first-child { margin-top: 0; }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc li.toc-part a {
     font-family: var(--serif-jp);
     font-size: 0.78rem;
     font-weight: 600;
@@ -93,17 +94,17 @@
     padding: 6px 10px 2px;
     letter-spacing: 0.04em;
 }
-:is(body.reader-flow, body.home-toc) #toc li.toc-part a::before { content: none; }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc li.toc-part a::before { content: none; }
 /* 部の中の章の束の行（.reader-lens）は、部の行より一段下げて細く */
-:is(body.reader-flow, body.home-toc) #toc li.toc-lens { margin-top: 4px; }
-:is(body.reader-flow, body.home-toc) #toc li.toc-lens a { font-weight: 400; padding-left: 18px; }
-:is(body.reader-flow, body.home-toc) #toc li.toc-part a:hover { background: none; color: var(--navy); }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc li.toc-lens { margin-top: 4px; }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc li.toc-lens a { font-weight: 400; padding-left: 18px; }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc li.toc-part a:hover { background: none; color: var(--navy); }
 /* 章の中の節の行（3-1 のような行・reader-flow.js が正本の .toc-sec の印から作る）。章の番号を数えず、一段下げて細く */
-:is(body.reader-flow, body.home-toc) #toc li.toc-subsec { counter-increment: none; }
-:is(body.reader-flow, body.home-toc) #toc li.toc-subsec a { font-size: 0.78rem; padding: 4px 10px 4px 26px; color: var(--mute); }
-:is(body.reader-flow, body.home-toc) #toc li.toc-subsec a::before { content: none; }
-:is(body.reader-flow, body.home-toc) #toc li.toc-subsec a:hover { color: var(--ink); }
-:is(body.reader-flow, body.home-toc) #toc a {
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc li.toc-subsec { counter-increment: none; }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc li.toc-subsec a { font-size: 0.78rem; padding: 4px 10px 4px 26px; color: var(--mute); }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc li.toc-subsec a::before { content: none; }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc li.toc-subsec a:hover { color: var(--ink); }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc a {
     display: block;
     padding: 10px;
     border-radius: 8px;
@@ -112,21 +113,21 @@
     font-size: 0.875rem;
     line-height: 1.45;
 }
-:is(body.reader-flow, body.home-toc) #toc a::before {
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc a::before {
     content: counter(toc) ".";
     color: var(--mute);
     font-weight: 700;
     margin-right: 8px;
 }
-:is(body.reader-flow, body.home-toc) #toc a:hover { background: var(--glass-bg-medium); }
-:is(body.reader-flow, body.home-toc) #toc a.active {
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc a:hover { background: var(--glass-bg-medium); }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc a.active {
     background: var(--glass-bg-medium);
     color: var(--navy);
     box-shadow: inset 3px 0 0 var(--gold);
 }
-:is(body.reader-flow, body.home-toc) #toc a.active::before { color: var(--gold); }
-:is(body.reader-flow, body.home-toc) #toc .toc-main { display: inline; }
-:is(body.reader-flow, body.home-toc) #toc .toc-sub2 {
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc a.active::before { color: var(--gold); }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc .toc-main { display: inline; }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc .toc-sub2 {
     display: block;
     font-size: 0.7rem;
     font-weight: 400;
@@ -134,13 +135,13 @@
     margin: 1px 0 0 1.4em;
     line-height: 1.35;
 }
-:is(body.reader-flow, body.home-toc) #toc a.active .toc-sub2 { color: var(--navy); }
+:is(body.reader-flow, body.home-toc, body.page-toc) #toc a.active .toc-sub2 { color: var(--navy); }
 /* PC: 右の余白に常設 TOC。本文の右端が目次の左端より左にあるとき（.toc-fits）だけにする。
    幅だけで決めると、本文の幅しだいで目次が本文に重なる（2026-11-08・pjdhiro）。
    右に置く（2026-11-26・付箋 i202611261132104un「目次を右に配置したい」）。モバイルのドロワーも右から出るので、PC と同じ側にそろう。
    上は Menu（.top-bar・右上）の下から。Love駆動開発の右端の dev ボタンと重ならないよう、そのページは reader-ldd-dark.css で内へ寄せる。
    .toc-fits は reader-flow.js / ui/home-toc.js が本文の位置を測って付け外しする（右 20px ＋ 幅 206px ＋ 間 16px = 242px。Love駆動開発は 262px） */
-:is(body.reader-flow, body.home-toc:where(.is-scrolled, :not(.toc-open))).toc-fits #toc {
+:is(body.reader-flow, body.page-toc, body.home-toc:where(.is-scrolled, :not(.toc-open))).toc-fits #toc {
     right: 20px;
     left: auto;
     top: 92px;
@@ -171,9 +172,9 @@ body.home-toc.toc-fits.is-scrolled #toc {
     pointer-events: auto;
     transition: opacity 0.65s ease, transform 0.65s ease, visibility 0s;
 }
-:is(body.reader-flow, body.home-toc:where(.is-scrolled, :not(.toc-open))).toc-fits #toc .toc-x { display: none; }
-:is(body.reader-flow, body.home-toc:where(.is-scrolled)).toc-fits #toc-btn,
-:is(body.reader-flow, body.home-toc:where(.is-scrolled)).toc-fits #toc-bd { display: none; }
+:is(body.reader-flow, body.page-toc, body.home-toc:where(.is-scrolled, :not(.toc-open))).toc-fits #toc .toc-x { display: none; }
+:is(body.reader-flow, body.page-toc, body.home-toc:where(.is-scrolled)).toc-fits #toc-btn,
+:is(body.reader-flow, body.page-toc, body.home-toc:where(.is-scrolled)).toc-fits #toc-bd { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
     body.home-toc.toc-fits:not(.toc-open) #toc,

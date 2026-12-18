@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/agile.html を直接編集しないでください。
+  正本:   knowledge/research/agile/READER-agile.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「アジャイルとは」のページです（工事中）。アジャイルという語を定義する概念ページ（工事中）。辞典・アジャイルソフトウェア開発宣言（2001）・くり返しのやり方の歴史から、アジャイルがこれまで何として言われてきたかを原典で並べる。スクラムの名が、竹内弘高と野中郁次郎の 1986 年の論文（The New New Product Development Game）のラグビーのたとえから、シュエイバーとサザーランドのスクラムへ受け継がれた経緯を、原典の本文でたどる。
+  標準ライブラリの概念ページ（2026-12-18）。引いた外の出典は Takeuchi & Nonaka (1986)・Schwaber (1995)・Sutherland (2004)・The Scrum Guide (2020)・Agile Manifesto と原則・Highsmith (2001)・Larman & Basili (2003)・コトバンク・Online Etymology Dictionary で、Claude が本文を確かめた。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>アジャイルとは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/agile.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="アジャイルという語を定義する概念ページ（工事中）。辞典・アジャイルソフトウェア開発宣言（2001）・くり返しのやり方の歴史から、アジャイルがこれまで何として言われてきたかを原典で並べる。スクラムの名が、竹内弘高と野中郁次郎の 1986 年の論文（The New New Product Development Game）のラグビーのたとえから、シュエイバーとサザーランドのスクラムへ受け継がれた経緯を、原典の本文でたどる。">
+    <meta property="og:title" content="アジャイルとは">
+    <meta property="og:description" content="アジャイルという語を定義する概念ページ（工事中）。辞典・アジャイルソフトウェア開発宣言（2001）・くり返しのやり方の歴史から、アジャイルがこれまで何として言われてきたかを原典で並べる。スクラムの名が、竹内弘高と野中郁次郎の 1986 年の論文（The New New Product Development Game）のラグビーのたとえから、シュエイバーとサザーランドのスクラムへ受け継がれた経緯を、原典の本文でたどる。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/agile.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="アジャイルとは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-18">
+    <meta property="article:modified_time" content="2026-12-18">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "アジャイルとは",
+          "description": "アジャイルという語を定義する概念ページ（工事中）。辞典・アジャイルソフトウェア開発宣言（2001）・くり返しのやり方の歴史から、アジャイルがこれまで何として言われてきたかを原典で並べる。スクラムの名が、竹内弘高と野中郁次郎の 1986 年の論文（The New New Product Development Game）のラグビーのたとえから、シュエイバーとサザーランドのスクラムへ受け継がれた経緯を、原典の本文でたどる。",
+          "keywords": "アジャイル, agile, アジャイルソフトウェア開発宣言, スクラム, Scrum, 竹内弘高, 野中郁次郎, The New New Product Development Game, ラグビー, 反復と増分の開発, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/agile.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/agile.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "アジャイル", "url": "https://uminomae.github.io/project-design-theory/reader/agile.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-18",
+          "dateModified": "2026-12-18",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "アジャイル"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「アジャイルとは」のページです（工事中）。アジャイルという語を定義する概念ページ（工事中）。辞典・アジャイルソフトウェア開発宣言（2001）・くり返しのやり方の歴史から、アジャイルがこれまで何として言われてきたかを原典で並べる。スクラムの名が、竹内弘高と野中郁次郎の 1986 年の論文（The New New Product Development Game）のラグビーのたとえから、シュエイバーとサザーランドのスクラムへ受け継がれた経緯を、原典の本文でたどる。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/agile/READER-agile.md">GitHub の原稿</a><br>
+                注記：まだ部品の多くが工事中のページです。
+            </div>
+            <header class="reader-hero">
+                <h1>アジャイルとは <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <p class="reader-subtitle">アジャイルとスクラムは、どこから来たか</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ag-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>アジャイルという語を定義する概念ページです。アジャイルは、ソフトウェアの開発で、短い区切りごとに動くものを作って確かめ、変化に合わせて直していく手法を、まとめて呼ぶ名です。</p>
+<p>このページは、この語がこれまでどう言われてきたかを、Claude が原典を読んで並べています。代表の手法のスクラムの名が、竹内弘高と野中郁次郎の 1986 年の論文から来た経緯も、原典の本文でたどります。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>アジャイルとは何を指し、どこから来た語なのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>アジャイルは、一つの手法の名ではありません。2001 年に、XP・スクラムなどの軽量の開発手法の提唱者たちが集まり、共通の価値を「アジャイルソフトウェア開発宣言」にまとめたときに、まとめて名乗った名です。宣言は、計画に従うことにも価値を認めながら、変化への対応により価値を置く、と書きました。</p>
+<p>代表の手法のスクラムの名は、ラグビーのスクラムから来ています。スクラムを作ったケン・シュエイバー（Ken Schwaber）は、1995 年に発表した論文で、竹内と野中の 1986 年の論文を挙げ、ラグビーのスクラムにちなんで自分たちの進め方をスクラムと呼ぶ、と書いています。竹内と野中の論文は、ソフトウェアでなく、日米の会社の新しい製品の開発を、ラグビーのたとえで書いたものでした。</p>
+</div>
+
+<details id="fig-agile-definition-props" data-peek hidden><summary>アジャイルのクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
+<li>クラス：「アジャイル」</li>
+<li>性質（属性）：「何の名か」「価値の置き方」「根」</li>
+<li>つながり（関連）：「竹内と野中の 1986 年の論文」「プロジェクトの進め方をデザインする」「プロジェクト手法の適用条件」「計画」「プロジェクトマネジメント」</li>
+<li>区別するもの：「一つの手法」</li>
+<li>制約：「言い方が一つにまとまっていると読まない」「計画を捨てる進め方と読まない」「竹内と野中の論文がソフトウェアの手法を書いたと読まない」「どの案件にも合うと読まない」</li>
+<li>下位の組（言い方）：「辞典の一般の語」「百科事典の手法の総称」「宣言の価値」「反復と増分の開発の一つ」「協働の文化」「このサイトの一旦の定義」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>アジャイルのクラス図</b> <a class="info-i" href="#fig-agile-definition-props" aria-label="アジャイルのクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-agile-definition" data-zoom data-zoom-title="アジャイルのクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 812" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「アジャイル」の Class（何の名か・価値の置き方・根）があります。言い方の下位の組（辞典の一般の語・百科事典の手法の総称・宣言の価値・反復と増分の開発の一つ・協働の文化・このサイトの一旦の定義）、一つの手法との区別の線、竹内と野中の 1986 年の論文・プロジェクトの進め方をデザインする・プロジェクト手法の適用条件・計画・プロジェクトマネジメントとのつながりの線、読み違えを止める制約の注があります。">
+<rect width="1200" height="812" fill="#ffffff"/>
+<rect x="316.0" y="130.0" width="568" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="174.0" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">アジャイル</text>
+<rect x="316.0" y="52.0" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="391.0" y="77.0" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="391.0,90.0 391.0,130.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M383.0,114.0 L391.0,130.0 L399.0,114.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="401.0" y="114.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="316.0" y1="198.0" x2="884.0" y2="198.0" stroke="#2e3a6e" stroke-width="2"/>
+<text x="334.0" y="228.0" font-size="19" text-anchor="start" fill="#0f172a">何の名か：いくつもの開発手法をまとめて呼ぶ名</text>
+<text x="334.0" y="262.0" font-size="19" text-anchor="start" fill="#0f172a">価値の置き方：計画に従うことより、変化への対応に重く置く</text>
+<text x="334.0" y="296.0" font-size="19" text-anchor="start" fill="#0f172a">根：くり返して少しずつ作るやり方（反復と増分の開発）</text>
+<rect x="20" y="40" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="62" font-size="17" text-anchor="middle" fill="#0f172a">竹内と野中の 1986 年の論文</text>
+<text x="145" y="82" font-size="14" text-anchor="middle" fill="#334155">スクラムの名と組み方の着想のもと</text>
+<polyline points="270,65.0 316.0,144.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="100" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="122" font-size="13" text-anchor="middle" fill="#0f172a">プロジェクトの進め方をデザインする</text>
+<text x="145" y="142" font-size="14" text-anchor="middle" fill="#334155">くり返して少しずつ作る側に置く</text>
+<polyline points="270,125.0 316.0,144.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="160" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="182" font-size="18" text-anchor="middle" fill="#0f172a">プロジェクト手法の適用条件</text>
+<text x="145" y="202" font-size="14" text-anchor="middle" fill="#334155">手法ごとの合う場を並べる</text>
+<polyline points="270,185.0 316.0,185.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="220" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="242" font-size="18" text-anchor="middle" fill="#0f172a">計画</text>
+<text x="145" y="262" font-size="14" text-anchor="middle" fill="#334155">計画より変化への対応を（宣言）</text>
+<polyline points="270,245.0 316.0,245.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="280" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="302" font-size="18" text-anchor="middle" fill="#0f172a">プロジェクトマネジメント</text>
+<text x="145" y="322" font-size="14" text-anchor="middle" fill="#334155">流れの型に反復型を挙げる（APM）</text>
+<polyline points="270,305.0 316.0,296.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="340" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="362" font-size="18" text-anchor="middle" fill="#0f172a">一つの手法</text>
+<text x="145" y="382" font-size="14" text-anchor="middle" fill="#334155">«区別» いくつもの手法をまとめた名</text>
+<polyline points="316.0,296.0 270,365.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M272.2,347.2 L270,365.0 L285.5,356.1" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="939.0" y="40" width="241.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1059.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1059.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<polyline points="884.0,154.0 899.0,154.0 899.0,68 923.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M939.0,68 L923.0,76.0 L923.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172.0" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
+<rect x="939.0" y="140" width="241.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1059.0" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1059.0" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<polyline points="884.0,154.0 899.0,154.0 899.0,168 923.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M939.0,168 L923.0,176.0 L923.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172.0" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<text x="907.0" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<polyline points="600,416 600.0,326.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,310.0 L608.0,326.0 L592.0,326.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="408" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="416" x2="1035.0" y2="416" stroke="#334155" stroke-width="2"/>
+<line x1="165.0" y1="416" x2="165.0" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="35.0" y="450" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="165.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">辞典の一般の語</text>
+<line x1="455.0" y1="416" x2="455.0" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="325.0" y="450" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">百科事典の手法の総称</text>
+<line x1="745.0" y1="416" x2="745.0" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="450" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">宣言の価値</text>
+<line x1="1035.0" y1="416" x2="1035.0" y2="450" stroke="#334155" stroke-width="2"/>
+<rect x="905.0" y="450" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1035.0" y="485" font-size="17" text-anchor="middle" fill="#0f172a">反復と増分の開発の一つ</text>
+<line x1="12" y1="516" x2="745.0" y2="516" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="416" x2="12" y2="516" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="516" x2="455.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="325.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">協働の文化</text>
+<line x1="745.0" y1="516" x2="745.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="550" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="745.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="20" y="640" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{言い方が一つにまとまっていると読まない}</text>
+<text x="36" y="706" font-size="17" text-anchor="start" fill="#0f172a">{計画を捨てる進め方と読まない}</text>
+<text x="36" y="738" font-size="17" text-anchor="start" fill="#0f172a">{竹内と野中の論文がソフトウェアの手法を書いたと読まない}</text>
+<text x="36" y="770" font-size="17" text-anchor="start" fill="#0f172a">{どの案件にも合うと読まない}</text>
+<polyline points="884.0,290.0 1192,290.0 1192,716.0 1180,716.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>アジャイルを一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<details class="acc"><summary>要点 — 定義・これまでの言われ方・スクラムの名の来歴</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">このページの一旦の定義</td>
+<td data-label="中身">先を見通しきれない開発で、短い区切りごとに動くものを作って確かめ、その結果と変化に合わせて直していく進め方を、まとめて呼ぶ名</td>
+</tr>
+<tr>
+<td data-label="項目">これまでの言われ方</td>
+<td data-label="中身">辞典では、俊敏であるさま。開発の手法としては、迅速なシステム提供を目ざす手法の総称。宣言では、個人と対話・動くソフトウェア・顧客との協調・変化への対応に、より価値を置く立場</td>
+</tr>
+<tr>
+<td data-label="項目">スクラムの名の来歴</td>
+<td data-label="中身">竹内と野中の 1986 年の論文が、製品開発を、チームが一つになってボールを運ぶラグビーにたとえた。シュエイバーの 1995 年の論文は、その論文を挙げ、自分たちのソフトウェア開発の進め方をスクラムと呼ぶと書いた</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="アジャイルはこれまでどう言われてきたか" open><summary><h2 class="sec-h2">アジャイルは、これまでどう言われてきたか</h2></summary><div class="secbody">
+
+
+<p><a id="ag-sayings"></a>下の表は、読んだ原典から、アジャイルが何として言われてきたかを並べたものです。「何として言ったか」の列は、原典の言葉をこのページが短くしたものです。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>誰が・どこで</th>
+<th>アジャイルを何として言ったか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="誰が・どこで">『デジタル大辞泉』</td>
+<td data-label="アジャイルを何として言ったか">俊敏であるさま。機敏な。敏捷な</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">『日本大百科全書（ニッポニカ）』</td>
+<td data-label="アジャイルを何として言ったか">柔軟で効率的なシステム開発によって、迅速なシステム提供を目ざすソフトウェア開発手法の総称。途中の成果を早い段階から続けて顧客に渡し、仕様書だけに頼らず、顧客や開発チームの中の対話を重く見る</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">「アジャイルソフトウェア開発宣言」（2001 年）</td>
+<td data-label="アジャイルを何として言ったか">プロセスやツールより個人と対話を、包括的なドキュメントより動くソフトウェアを、契約交渉より顧客との協調を、計画に従うことより変化への対応を、価値とする。左のことがらにも価値があると認めたうえで、右により価値を置く</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">宣言の背後にある原則（2001 年）</td>
+<td data-label="アジャイルを何として言ったか">開発の後期でも要求の変更を歓迎する。動くソフトウェアを、2〜3 週間から 2〜3 か月の短い間隔で出す。最良の設計は自己組織的なチームから生まれる。チームは定期的に振り返り、やり方を調整する</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">ハイスミス「History: The Agile Manifesto」（2001 年）</td>
+<td data-label="アジャイルを何として言ったか">アジャイルの動きは、方法論に反対するものでなく、つり合いを取り戻すもの。計画はするが、荒れた環境では計画に限りがあると認める</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">ラーマンとバシリ（2003 年）</td>
+<td data-label="アジャイルを何として言ったか">「アジャイルな手法」は、どれも反復と増分の開発（くり返して少しずつ作るやり方）を使っている</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">クールマンたち（2022 年）</td>
+<td data-label="アジャイルを何として言ったか">アジャイルさは見る人しだいの主観的なもので、協働の組み立て方という文化の話として見るべきだ</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>並べてみると、辞典の一つめは、身のこなしの速さを言う一般の語です。開発の言い方は、どれも、先に全部を決めずに、短い区切りで作って確かめ、変化を受け入れて直す、という進め方を指しています。宣言と原則は、それを価値と原則の形で書き、ラーマンとバシリは、くり返しのやり方の歴史の上に置いています（このページの読み）。</p>
+<details class="acc"><summary>詳しく — 原文の鍵の文</summary>
+
+<ul>
+<li>宣言（日本語訳）：「すなわち、左記のことがらに価値があることを認めながらも、私たちは右記のことがらにより価値をおく。」</li>
+<li>ハイスミス：「The Agile movement is not anti-methodology」「We plan, but recognize the limits of planning in a turbulent environment.」<br>訳：アジャイルの動きは、方法論に反対するものではない。私たちは計画する。ただ、荒れた環境では、計画に限りがあると認める。</li>
+<li>ラーマンとバシリ（刷られた頁 9–10）：「the now popular catch phrase "agile methods," all of which apply IID」<br>訳：今ではよく使われる言い回しの「アジャイルな手法」。そのどれもが、反復と増分の開発を使っている。</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="アジャイルという語はどこから来たか" open><summary><h2 class="sec-h2">アジャイルという語は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p><a id="ag-origin"></a>英語の agile は、身のこなしの速さを言う形容詞です。Online Etymology Dictionary は、1580 年代の語で、フランス語の agile と、ラテン語の agilis（すばやい）から来た、と書いています。agilis は、agere（動かす、動かし続ける）から来た語です。</p>
+<p>開発の手法の名としての「アジャイル」は、2001 年 2 月の集まりから広まりました。ハイスミスの記録によると、2000 年のあいだ、XP・アダプティブソフトウェア開発・クリスタル・スクラムなどは、「軽量（Light）」の手法と呼ばれていました。ただ、この呼び名を好む人はいませんでした。2001 年 2 月、米国ユタ州のスノーバードに 17 人が集まり、宣言をまとめ、自分たちを「アジャイル・アライアンス」と名付けました。agile の語への懸念は、多くの米国人はこの語の発音を知らない、というファウラーの一つだけだった、とハイスミスは書いています。ラーマンとバシリは、この集まりから、アジャイル・アライアンスと、今ではよく使われる「アジャイルな手法」の言い回しが生まれた、と書いています（刷られた頁 9–10）。</p>
+<p>日本語の「アジャイル」は、英語をカタカナにした語です。宣言の公式の日本語訳は、平鍋健児の訳です。</p>
+<h3 id="スクラムという名はどこから来たか">スクラムという名は、どこから来たか</h3>
+<p><a id="ag-scrum"></a>宣言に名を連ねた 17 人には、スクラムを作ったシュエイバーとジェフ・サザーランド（Jeff Sutherland）が入っています。スクラムの名は、ラグビーのスクラムから来ています。その間には、竹内弘高と野中郁次郎の論文があります。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>年</th>
+<th>出来事</th>
+<th>原典</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="年">1986</td>
+<td data-label="出来事">竹内と野中が、論文「The New New Product Development Game」を Harvard Business Review に書く。製品開発の進め方を、ラグビーにたとえる</td>
+<td data-label="原典">竹内・野中 1986</td>
+</tr>
+<tr>
+<td data-label="年">1993</td>
+<td data-label="出来事">サザーランドが、イーゼル社のソフトウェアの開発チームで、初めてスクラムの進め方を使う</td>
+<td data-label="原典">サザーランド 2004</td>
+</tr>
+<tr>
+<td data-label="年">1995</td>
+<td data-label="出来事">シュエイバーとサザーランドが、OOPSLA の会議で、スクラムを共同で初めて発表する</td>
+<td data-label="原典">スクラムガイド 2020</td>
+</tr>
+<tr>
+<td data-label="年">1995</td>
+<td data-label="出来事">シュエイバーの論文「SCRUM Development Process」が、竹内と野中の 1986 年の論文を挙げて、ラグビーのスクラムから名を付けたと書く</td>
+<td data-label="原典">シュエイバー 1995</td>
+</tr>
+<tr>
+<td data-label="年">2001</td>
+<td data-label="出来事">シュエイバーとサザーランドが、アジャイルソフトウェア開発宣言に名を連ねる</td>
+<td data-label="原典">宣言</td>
+</tr>
+<tr>
+<td data-label="年">2010</td>
+<td data-label="出来事">シュエイバーとサザーランドが、スクラムガイドの最初の版を書く</td>
+<td data-label="原典">スクラムガイド 2020</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>竹内と野中の論文は、新しい製品の開発の進め方を、二つにたとえました。一つは、機能ごとの専門の集まりが、段から段へバトンを渡していくリレーです。もう一つは、選ばれた分野の違う人たちのチームが、初めから終わりまで一緒に働き、ボールを回しながら一つになって進むラグビーです。論文は、速さと柔軟さが要るこれからの競争には、ラグビーのやり方のほうが合うかもしれない、と書きました。調べた会社は、富士ゼロックス・キヤノン・ホンダ・NEC・エプソン・ブラザー・3M・ゼロックス・ヒューレット・パッカードです。スクラムの語は、六つの特徴を並べる節の題「Moving the Scrum Downfield」（スクラムを前へ運ぶ）に出てきます。</p>
+<p>論文が並べた六つの特徴は、組み込まれた不安定さ・自己組織化するプロジェクトチーム・重なり合う開発の段・多層の学び（multilearning）・目立たない管理・学びの組織への移転です。自己組織化について、論文は、前の知識が通じない「情報ゼロ」の状態に置かれたチームが、自分で動きを生み、自分たちの考えを作り始める、と書いています。重なり合う段の例には、富士ゼロックスの「刺身」の進め方を挙げています。刺身を皿に並べるように、開発の段を一枚ずつ重ねる進め方です。</p>
+<p>シュエイバーの論文は、竹内と野中が、富士ゼロックス・キヤノン・ホンダなどで、少人数の高い成果のチームによる、スクラムのやり方の変種を最初に見た、と書いています。そのうえで、自分たちの進め方を「スクラムの方法論」と呼ぶのは、ラグビーのスクラムにちなむ、と書きました。論文の参考文献には、野中と竹内の 1995 年の本『The Knowledge-Creating Company』も挙がっています。</p>
+<p>サザーランドは、2004 年の文で、イーゼル社で最初のスクラムを始めたときを振り返っています。すでにくり返して少しずつ作るやり方を使っていたところに、竹内と野中が書いた、チームを組んで動かす進め方が目にとまった、と書いています。毎日、皆が製品の全体を見渡せる、自分たちで力を持つチームを作る考えが、合っていると思えた、とも書いています。</p>
+<p>ラーマンとバシリの歴史の論文も、スクラムが、1980 年代の日本の、ソフトウェアでない製品の開発のくり返しのやり方と、刺身と、1986 年に書かれたスクラムから着想を得た、と書いています。</p>
+<p>野中と竹内の側からの関わりとしては、平鍋健児の 2012 年の記録があります。野中が 2010 年に Agile Japan で基調講演をし、2011 年に Innovation Sprint でサザーランドと対談した、と書いています。</p>
+<details class="acc"><summary>注 — 会社の名の食い違い</summary>
+
+<p>サザーランド（2004 年）とラーマンとバシリ（2003 年）は、着想のもとの会社に、ホンダ・キヤノンと並べて富士通を挙げています。竹内と野中の 1986 年の論文が調べた会社に挙げているのは富士ゼロックスで、富士通の名は、このページが読んだ論文の本文には見当たりません。</p>
+</details>
+
+<details class="acc"><summary>詳しく — 原文の鍵の文</summary>
+
+<ul>
+<li>竹内・野中 1986（冒頭）：「a holistic or "rugby" approach—where a team tries to go the distance as a unit, passing the ball back and forth—may better serve today's competitive requirements.」<br>訳：チームが一つになって、ボールを回しながら最後まで進もうとする、全体で動く「ラグビー」のやり方のほうが、今の競争の求めに合うかもしれない。</li>
+<li>シュエイバー 1995（§2・写しの p. 2）：「We call the approach the SCRUM methodology (see Takeuchi and Nonaka, 1986), after the SCRUM in rugby」<br>訳：私たちは、この進め方をスクラムの方法論と呼ぶ（竹内と野中、1986 年を見よ）。ラグビーのスクラムにちなむ。</li>
+<li>サザーランド 2004：「What intrigued us was Hirotaka Takeuchi and Ikujiro Nonaka's description of the team-building process for setting up and managing a SCRUM」<br>訳：私たちの気を引いたのは、竹内弘高と野中郁次郎が書いた、スクラムを組み、動かすための、チームづくりの進め方だった。</li>
+<li>スクラムガイド 2020（歴史）：「Ken Schwaber and Jeff Sutherland first co-presented Scrum at the OOPSLA Conference in 1995.」</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="なぜアジャイルという語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、アジャイルという語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p><a id="ag-why"></a>アジャイルの語が要ったのは、ソフトウェアの開発を、前もって計画し、見積もり、その通りに進められるものとして扱う見方が、うまくいかなかったからです。</p>
+<p>シュエイバーの 1995 年の論文は、冒頭で、開発の進め方はよく分かっていて、計画し、見積もり、うまく終えられる、という受け入れられてきた考えは、実際には正しくなかった、と書いています。スクラムは、開発を、全体の進みとしておおまかにしか書けない、予測できない複雑な過程とみなします。論文は、工業の工程の管理の、定義された工程と、経験で確かめながら進める工程（中身の見えない箱）の区別を借りて、開発の大きな部分を、管理された見えない箱として扱う、と書きました。</p>
+<p>サザーランドの 2004 年の文は、最初のスクラムを始めたわけを、会社の存亡がかかった期日でした、と書いています。経営者は何年もガントチャートで計画を受け取ってきたが、どの計画も要る機能を期日に届けたことはなかった、と経営者自身も認めた、と書いています。</p>
+<p>ハイスミスは、スノーバードに集まったのは、文書に動かされる重い開発の進め方に代わるものが要る、と考える人たちだった、と書いています。</p>
+<p>竹内と野中の 1986 年の論文も、ソフトウェアとは別の所で、同じ形の問いを立てていました。段を一つずつ終えてから次に渡すリレーのやり方は、危うさを抑えるが、一つの段の詰まりで全体が止まりうる、と書いています（節「Overlapping Development Phases」）。</p>
+</div></details><details class="sec" id="アジャイルの陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">アジャイルの陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<p><a id="ag-details"></a>アジャイルの語の下には、取り違えやすい所がいくつかあります。</p>
+<ul>
+<li><strong>一つの手法の名ではない</strong>：辞典は手法の総称と書き、宣言は XP・スクラム・DSDM などの代表が集まってまとめたものです。クールマンたちの調査は、どの手法・実践も、その案件が従来型かアジャイルかを決めず、どれも両方の側で見られた、と書いています（<a href="method-conditions.html#md-agile">プロジェクト手法の適用条件</a>）。</li>
+<li><strong>計画を捨てることではない</strong>：宣言は、左のことがら（計画に従うことなど）にも価値があると認めています。ハイスミスも、計画はするが、その限りを認める、と書いています。</li>
+<li><strong>くり返しのやり方は、2001 年より古い</strong>：ラーマンとバシリは、くり返して少しずつ作るやり方の根を 1930 年代にたどっています（<a href="method-conditions.html#md-iid">反復と増分の開発</a>）。アジャイルの名は、そのやり方を使う手法が、2001 年にまとまって名乗った名です。</li>
+<li><strong>竹内と野中の論文は、ソフトウェアの論文ではない</strong>：論文が調べたのは、複写機・車・パソコン・カメラの開発です。論文は、自分たちのやり方の限界も書いています。プロジェクトの皆に並外れた力を求める（山場では月に 100 時間の残業もあった）。革命的な発明を要する開発、宇宙産業のような巨大な案件、一人の天才が仕様を決めて下に渡す組織には、合わないかもしれない。調べた会社は少なく、多くは日本での観察なので、一般の結論には注意が要る、と書いています（節「Some Limitations」）。</li>
+<li><strong>合う場の条件と、証拠の強さ</strong>：アジャイルの手法を調べた研究の総説は、大きな案件より小さなチームに向く、という知見と合う、と書き、証拠の強さはとても低い、と断っています（<a href="method-conditions.html#md-agile">プロジェクト手法の適用条件</a>）。</li>
+</ul>
+<p>🚧 ほかの細かな事柄は、工事中です。</p>
+</div></details><details class="sec" id="アジャイルを一旦どう定義するか" open><summary><h2 class="sec-h2">アジャイルを、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p><a id="ag-definition"></a>このページは、アジャイルを、次のように一旦置きます。</p>
+<p><strong>アジャイルとは、先を見通しきれない開発で、短い区切りごとに動くものを作って確かめ、その結果と変化に合わせて直していく進め方を、まとめて呼ぶ名です。</strong></p>
+<p>この定義は、言われ方の表の重なる所から取った足場です。宣言の価値と、くり返しのやり方の歴史と、シュエイバーの言う予測できない過程の見方が重なる所に置きました。手法ごとの決まり（スクラムのスプリントや役割など）は、この定義には入れていません。</p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p>当てはめは、保留にしています。アジャイルを、創造の五つの段（場・波・縁・渦・束）の一つの過程として見られるかは、まだ判断がついていません。</p>
+</div></details><details class="sec" id="このサイトの中でアジャイルは何を指すか" open><summary><h2 class="sec-h2">このサイトの中で、アジャイルは何を指すか</h2></summary><div class="secbody">
+
+
+<p><a id="ag-in-site"></a>このサイトでは、アジャイルの語を、次の所で使っています。</p>
+<ul>
+<li><a href="method-design.html">プロジェクトの進め方をデザインする</a>：進め方を選ぶ見取り図で、アジャイルの手法を「くり返して少しずつ作る」側に置いています。</li>
+<li><a href="method-conditions.html#md-agile">プロジェクト手法の適用条件</a>：アジャイルの手法・XP・スクラムが、どんな場で合うと調べられてきたかを、手法ごとに並べています。</li>
+<li><a href="method-stages.html">メンバーの自我の発達段階から、進め方をデザインする</a>：決め方と振り返りの段で、スクラムの効き目のモデルの要因（チームの自律・続く改善）を引いています。</li>
+<li><a href="plan.html">計画とは</a>：宣言の「計画に従うことよりも、変化への対応を」を、計画の見方の一つとして置いています。</li>
+<li><a href="project-management.html">プロジェクトマネジメントとは</a>：英国の APM が、プロジェクトの流れの型の一つに、反復型（アジャイル）を挙げています。</li>
+<li>竹内と野中の 1986 年の論文のあと、野中は組織の知の創造の論を書きました。その論は「<a href="nonaka-complement.html">野中郁次郎の理想を目指すとき、どこに気をつけるか</a>」で読んでいます。</li>
+</ul>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>竹内と野中が見た製品開発のチームと、ソフトウェアのスクラムのチームは、どこまで同じものを指しているのか。</li>
+<li>アジャイルの名で呼ばれる進め方は、ソフトウェアの外の仕事に、どこまで移せるのか。</li>
+<li>見る人しだいだと言われるアジャイルさを、何で確かめられるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<p>このページは、アジャイルという語を定義する概念ページに、これまでの言われ方・語の来歴・スクラムの名の経緯・細かな事柄を、Claude が原典を読んで書き入れたものです。竹内と野中の 1986 年の論文は、Harvard Business Review の再刷りを、大学の授業の頁に置かれた写しで読みました。シュエイバーの 1995 年の論文、サザーランドの 2004 年の文、スクラムガイド 2020、宣言と原則とハイスミスの記録、ラーマンとバシリの論文、辞典と語源の頁も、本文で確かめました。クールマンたちの調査と、アジャイルの手法の総説は、「プロジェクト手法の適用条件」で本文を照らしたものを引いています。訳と、言われ方の並べ方は Claude のもので、そう分かるように「このページの読み」と添えています。一旦の定義は、言われ方の重なる所から取った足場です。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<details class="acc"><summary>出典</summary>
+
+<ul>
+<li>Takeuchi, H., &amp; Nonaka, I. (1986). The New New Product Development Game. <em>Harvard Business Review</em>, January–February 1986, pp. 137–146（頁はラーマンとバシリの参考文献による。<a href="https://hbr.org/1986/01/the-new-new-product-development-game">HBR の頁</a>。本文は有料。読んだのは、HBR の再刷り（Reprint 86116）を<a href="https://www.se.rit.edu/~swen-356/resources/TheNewProductDevelopmentGame.pdf">ロチェスター工科大学のソフトウェア工学の授業の頁に置いた写し</a>。引いた所は、頁でなく節の名で示した）。本文照合済（大学の授業の写しで）。</li>
+<li>Schwaber, K. (1995). SCRUM Development Process. OOPSLA '95 Business Object Design and Implementation Workshop（会議録は <em>Business Object Design and Implementation</em>、Springer、1997 年、pp. 117–134。<a href="https://doi.org/10.1007/978-1-4471-0947-1_11">doi:10.1007/978-1-4471-0947-1_11</a>）。読んだのは<a href="https://www.cse.chalmers.se/~feldt/courses/agile/schwaber_1995_scrum_dev_process.pdf">チャルマース工科大学の授業の頁に置かれた写し</a>で、参考文献に 1996 年の文献があるので、発表のあとに直した版。授業用の写しで、権利は未確認。本文照合済（写しの pp. 1–2・参考文献）。</li>
+<li>Sutherland, J. (2004). Agile Development: Lessons Learned from the First Scrum（2004 年 10 月の日付の版。<a href="https://web.archive.org/web/20261209095455/http://jeffsutherland.com/scrum/FirstScrum2004.pdf">Wayback の 2026-12-09 の記録（元は著者のサイト）</a>）。本文照合済。</li>
+<li>Schwaber, K., &amp; Sutherland, J. (2020). <a href="https://scrumguides.org/scrum-guide.html"><em>The Scrum Guide</em></a>（2020 年 11 月版。<a href="https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Japanese.pdf">日本語訳</a>）。本文照合済（目的・スクラムの定義・スクラムの理論・スクラムガイドの歴史）。</li>
+<li>Beck, K., et al. (2001). <a href="https://agilemanifesto.org/">Manifesto for Agile Software Development</a>（<a href="https://agilemanifesto.org/iso/ja/manifesto.html">公式の日本語訳</a>・<a href="https://agilemanifesto.org/iso/ja/principles.html">原則の日本語訳</a>）。本文照合済。</li>
+<li>Highsmith, J. (2001). <a href="https://agilemanifesto.org/history.html">History: The Agile Manifesto</a>。本文照合済。</li>
+<li>Larman, C., &amp; Basili, V. R. (2003). Iterative and incremental development: A brief history. <em>Computer</em>, 36(6), 47–56. <a href="https://doi.org/10.1109/MC.2003.1204375">doi:10.1109/MC.2003.1204375</a>（<a href="https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf">著者のサイトの写し</a>。頁は写しに刷られた頁）。本文照合済（刷られた頁 9–10）。</li>
+<li>Kuhrmann, M., et al. (2022). What makes agile software development agile? <em>IEEE Transactions on Software Engineering</em>, 48(9), 3523–3539. <a href="https://doi.org/10.1109/TSE.2021.3099532">doi:10.1109/TSE.2021.3099532</a>（照合は「<a href="method-conditions.html#md-agile">プロジェクト手法の適用条件</a>」の出典にある）。</li>
+<li>Dybå, T., &amp; Dingsøyr, T. (2008). Empirical studies of agile software development: A systematic review. <em>Information and Software Technology</em>, 50(9–10), 833–859. <a href="https://doi.org/10.1016/j.infsof.2008.01.006">doi:10.1016/j.infsof.2008.01.006</a>（照合は「<a href="method-conditions.html#md-agile">プロジェクト手法の適用条件</a>」の出典にある）。</li>
+<li>「<a href="https://kotobank.jp/word/%E3%81%82%E3%81%98%E3%82%84%E3%81%84%E3%82%8B-3140915">アジャイル</a>」、コトバンク。『デジタル大辞泉』『日本大百科全書（ニッポニカ）』の項。本文照合済。</li>
+<li>Online Etymology Dictionary. "agile (adj.)"（<a href="https://web.archive.org/web/20261119014312/https://www.etymonline.com/word/agile">Wayback の 2026-11-19 の記録</a>）。本文照合済。</li>
+<li>平鍋健児「<a href="https://blogs.itmedia.co.jp/hiranabe/2012/02/talking-with-ikurijo-nonaka-about-scrum-and-agile.html">野中郁次郎先生と、スクラム、アジャイル、パタン言語、知識創造についてお話しました。</a>」、オルタナティブ・ブログ（ITmedia）、2012-02-14。書き手が見聞きしたことの記録。本文照合済（引いたのは、2010 年の基調講演と 2011 年の対談の事実だけ）。</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="method-design.html">プロジェクトの進め方をデザインする</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

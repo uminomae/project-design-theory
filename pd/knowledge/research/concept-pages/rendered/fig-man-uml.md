@@ -1,7 +1,7 @@
 <details id="fig-man-uml-props" data-peek hidden><summary>説明書の図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
-- ページの種類（ナレッジタイプ）：アダプタ（interface の印）
+- ページの種類（ナレッジタイプ）：アダプタ（adapter）
 - 約束（«interface»）の名：「説明書」
 - 操作：「一行目」「定義」「何をしているか」「前提」「例」「使い所」「注意」「関連」「詳しく読むページ」
 - 約束を満たすもの：「exp(z)」

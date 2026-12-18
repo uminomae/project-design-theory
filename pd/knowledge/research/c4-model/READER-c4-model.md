@@ -3,7 +3,6 @@
 <div class="reader-lead glow-card" id="c4m-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>ソフトウェアの作りを図にすると、箱と線が並ぶだけの、読み方の分からない図になりがちです。C4 モデルは、それを避けるために、作りを細かさの違う段に分けて、段ごとに図を描く方法です。</p>
 <p>このサイトも、ページがどこに置かれ、何に入り、どこで動くかを描くのに、この方法を借りています。その当てはめは「<a href="site-c4.html">C4 で見る：何が何に入り、どこで動くか</a>」にあります。ここでは、C4 モデルという語そのものを見ます。</p>
-<p>🚧 まだ部品の多くが工事中のページです。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -54,8 +53,20 @@
 <!--CP:shadow-details-->
 <!--OPEN-->
 
-<div><p>C4 モデルは、次の部品を想定しています。</p><div class="tablefit ks-stack"><table><tr><th>部品</th><th>何か</th><th>出典</th></tr><tr><td>段になった抽象</td><td>software system → container → component → code。人（person）が software system を使う</td><td><a href="https://c4model.com/abstractions">/abstractions</a></td></tr><tr><td>段になった図</td><td>四つの段に合わせた四つの図。名の C4 は context・containers・components・code から</td><td><a href="https://c4model.com/diagrams">/diagrams</a></td></tr><tr><td>補う図</td><td>system landscape・dynamic・deployment の三つ</td><td><a href="https://c4model.com/diagrams">/diagrams</a></td></tr><tr><td>記号によらない</td><td>決まった記号を求めない。ただし、図ごとに題と凡例を付け、要素の型を明示し、線は一方向の関係にし、container と component には技術を書く、を勧める</td><td><a href="https://c4model.com/diagrams/notation">/diagrams/notation</a></td></tr><tr><td>抽象を先に置く</td><td>公式のサイトは、C4 モデルを「abstraction-first」の図の描き方と呼ぶ</td><td><a href="https://c4model.com/abstractions">/abstractions</a></td></tr></table></div><p>日本語は Claude の訳です。</p></div>
+<div><p>C4 モデルは、次の部品を想定しています。</p><div class="tablefit ks-stack"><table><tr><th>部品</th><th>何か</th><th>出典</th></tr><tr><td>段になった抽象</td><td>software system → container → component → code。人（person）が software system を使う</td><td><a href="https://c4model.com/abstractions">/abstractions</a></td></tr><tr><td>段になった図</td><td>四つの段に合わせた四つの図。名の C4 は context・containers・components・code から（下の「図の種類と、すすめ」）</td><td><a href="https://c4model.com/diagrams">/diagrams</a></td></tr><tr><td>補う図</td><td>system landscape・dynamic・deployment の三つ（下の「図の種類と、すすめ」）</td><td><a href="https://c4model.com/diagrams">/diagrams</a></td></tr><tr><td>記号によらない</td><td>決まった記号を求めない（下の「拡張の考え」）</td><td><a href="https://c4model.com/diagrams/notation">/diagrams/notation</a></td></tr><tr><td>抽象を先に置く</td><td>公式のサイトは、C4 モデルを「abstraction-first」の図の描き方と呼ぶ</td><td><a href="https://c4model.com/abstractions">/abstractions</a></td></tr></table></div><p>段ごとの定義と、図の種類、公式のサイトが書く広げ方を、下に置きます。日本語は Claude の訳です。</p></div>
 <!--UML:attr 補う図 | landscape・dynamic・deployment-->
+
+### 段ごとの定義
+
+<div><p>公式のサイトは、抽象（abstraction）ごとに定義を置いています。段は software system・container・component・code の四つで、person は段ではなく、システムを使う側です。下の表の「短く」は、Claude の訳と要約です。</p><div class="tablefit ks-stack"><table><tr><th>抽象</th><th>定義（原文）</th><th>短く</th></tr><tr><td><code>person（使う人）</code></td><td>&quot;And people (actors, roles, personas, named individuals, etc) use the software systems that we build.&quot;（<a href="https://c4model.com/abstractions">/abstractions</a>）</td><td>段ではなく、作るシステムを使う側。役・人物像・名指しの人を含む</td></tr><tr><td><code>software system</code></td><td>&quot;A software system is the highest level of abstraction and describes something that delivers value to its users&quot;（<a href="https://c4model.com/abstractions/software-system">/abstractions/software-system</a>）</td><td>いちばん上の段。使う人に価値を届けるもの。一つの見方として、一つの開発チームが作り、持ち、責任を負うもの</td></tr><tr><td><code>container</code></td><td>&quot;A container is something that needs to be running in order for the overall software system to work.&quot;（<a href="https://c4model.com/abstractions/container">/abstractions/container</a>）/ &quot;In C4, a container is an application or a data store.&quot;（<a href="https://c4model.com/diagrams/container">/diagrams/container</a>）</td><td>システムが働くために動いている必要がある、アプリケーションかデータの置き場。Docker のことではない（<a href="https://c4model.com/abstractions/container">/abstractions/container</a>）</td></tr><tr><td><code>component</code></td><td>&quot;a component is a grouping of related functionality encapsulated behind a well-defined interface.&quot;（<a href="https://c4model.com/abstractions/component">/abstractions/component</a>）</td><td>関わり合う働きを、はっきりした窓口の裏にまとめたもの。別々には置けず、置く単位は container</td></tr><tr><td><code>code</code></td><td>&quot;components are made up of one or more code elements constructed with the basic building blocks of the programming language that you're using - classes, interfaces, enums, functions, objects, etc.&quot;（<a href="https://c4model.com/abstractions/code">/abstractions/code</a>）</td><td>component をつくる、プログラム言語の基本の部品</td></tr></table></div><p>person の定義は、抽象の頁（/abstractions）の一文から引きました。</p></div>
+
+### 図の種類と、すすめ
+
+<div><p>中心の四つの図と、補う三つの図に、公式のサイトは、範囲・描くこと・読み手と、どのチームにもすすめるかを書いています。表は Claude の訳と要約です。</p><div class="tablefit ks-stack"><table><tr><th>図</th><th>範囲</th><th>描くこと</th><th>読み手</th><th>C4 のすすめ</th></tr><tr><td>system context</td><td>一つのシステム</td><td>システムを真ん中の箱にし、使う人とつながるシステムで囲む</td><td>技術の人もそうでない人も、全員</td><td>すすめる</td></tr><tr><td>container</td><td>一つのシステム</td><td>システムの境の中へ寄り、container を描く</td><td>技術の人</td><td>すすめる</td></tr><tr><td>component</td><td>一つの container</td><td>container の中の component を描く</td><td>設計者と開発者</td><td>役に立つときだけ</td></tr><tr><td>code</td><td>一つの component</td><td>component がコードでどう作られているか</td><td>設計者と開発者</td><td>すすめない（道具で出せる）</td></tr><tr><td>system landscape</td><td>組織など</td><td>組織の中の使う人とシステム</td><td>全員</td><td>すすめる。とくに大きな組織に</td></tr><tr><td>dynamic</td><td>一つの機能や流れ</td><td>動くときのやり取り</td><td>全員</td><td>すすめない。込み入ったやり取りや、目立つ・繰り返す型を見せるときに限って、控えめに</td></tr><tr><td>deployment</td><td>一つの置き先の環境</td><td>システムと container の実体が、どの置き先で動くか</td><td>技術の人</td><td>すすめる</td></tr></table></div><p>出典：<a href="https://c4model.com/diagrams">/diagrams</a> と、各図の頁（<a href="https://c4model.com/diagrams/system-context">system-context</a>・<a href="https://c4model.com/diagrams/container">container</a>・<a href="https://c4model.com/diagrams/component">component</a>・<a href="https://c4model.com/diagrams/code">code</a>・<a href="https://c4model.com/diagrams/system-landscape">system-landscape</a>・<a href="https://c4model.com/diagrams/dynamic">dynamic</a>・<a href="https://c4model.com/diagrams/deployment">deployment</a>）。C4 は、たいていのチームには system context と container の図で足りる、と書きます（原文："the system context and container diagrams are sufficient for most software development teams."・<a href="https://c4model.com/diagrams">/diagrams</a>）。</p></div>
+
+### 拡張の考え
+
+<div><p>読んだ公式のページ（下の四つの出典）には、UML のプロファイルのような決まった拡張の仕組みは見当たりません。それらのページが書くのは次の四つです。</p><ul><li>段の語は替えてよい。ただし皆がはっきり分かるようにする："Feel free to modify the terminology that you use to describe software architecture at different levels of abstraction. Just make sure that everybody explicitly understands it."（<a href="https://c4model.com/abstractions/faq">/abstractions/faq</a>）</li><li>本当に要るなら、段を足してよい。ただし上級の手として扱い、足した段を正確に定義しないと、語の不正確さから場当たりの段を描いた図に戻る（<a href="https://c4model.com/abstractions/faq">/abstractions/faq</a>）。</li><li>C4 が描くのは、システムをつくる静的な構造。ほかの面は、UML・ER 図などで補う（<a href="https://c4model.com/faq">/faq</a>）。ライブラリや枠組みを文書にするなら UML のようなもののほうがよいかもしれない、とも書く。</li><li>記号は決まっていない。色も自由。ただし、どの図にも凡例を付け、要素の型を明示する（<a href="https://c4model.com/diagrams/notation">/diagrams/notation</a>）。</li></ul><p>日本語は Claude の訳です。</p></div>
 <!--UML:attr 勧めること | 題と凡例・要素の型・技術を書く-->
 
 ## C4 モデルを、一旦どう定義するか
@@ -79,7 +90,6 @@
 
 <div><p>このサイトは、repo 全体を、LLM エージェントという機械にインストールして使うソフトウェアと見て、C4 モデルの図で描いています。コードはすでに自然言語で書かれていて、読み手が自分の LLM に入れることがインストールに当たる、という読みです。描くのは、ファイルがどこにあり、何に入り、どこで動くかで、論の中身は描きません。読み替えの全体と五枚の図、一枚ずつのページへの当てはめは「<a href="site-c4.html">C4 で見る：何が何に入り、どこで動くか</a>」にあります。</p></div>
 <!--UML:assoc C4 で見る | LLM に入れる repo を描く-->
-<!--UML:constraint 論の中身を描く図と読まない-->
 
 ## 発達の段階によって、どう受け取られうるか
 
@@ -99,10 +109,10 @@
 
 <!--CP:how-made-->
 
-<div><p>名・作られた目的・部品は、公式のサイト c4model.com の六つのページ（トップ・問いと答え・導入・抽象・図・記号）の本文を開いて照らしました（2026-12-17）。日本語は Claude の訳です。文責は Claude です。</p></div>
+<div><p>名・作られた目的・部品は、公式のサイト c4model.com の六つのページ（トップ・問いと答え・導入・抽象・図・記号）の本文を開いて照らしました（2026-12-17）。段ごとの定義・図の種類・拡張の考えは、当てはめのページ「C4 で見る」から移し、段ごとの抽象の頁・図ごとの頁・抽象の問いと答えの頁を開いて照らし直しました（2026-12-18）。日本語は Claude の訳です。文責は Claude です。</p></div>
 
 ## 出典
 
 <!--CP:sources-->
 
-<div><ul><li>Simon Brown. C4 model（公式のサイト）. <a href="https://c4model.com/">https://c4model.com/</a>（トップ）・<a href="https://c4model.com/faq">/faq</a>・<a href="https://c4model.com/introduction">/introduction</a>・<a href="https://c4model.com/abstractions">/abstractions</a>・<a href="https://c4model.com/diagrams">/diagrams</a>・<a href="https://c4model.com/diagrams/notation">/diagrams/notation</a>（2026-12-17 に読んだ）</li></ul></div>
+<div><ul><li>Simon Brown. C4 model（公式のサイト）. <a href="https://c4model.com/">https://c4model.com/</a>（トップ）・<a href="https://c4model.com/faq">/faq</a>・<a href="https://c4model.com/introduction">/introduction</a>・<a href="https://c4model.com/abstractions">/abstractions</a>・<a href="https://c4model.com/diagrams">/diagrams</a>・<a href="https://c4model.com/diagrams/notation">/diagrams/notation</a>（2026-12-17 に読んだ）。段ごとの頁 <a href="https://c4model.com/abstractions/software-system">/abstractions/software-system</a>・<a href="https://c4model.com/abstractions/container">/abstractions/container</a>・<a href="https://c4model.com/abstractions/component">/abstractions/component</a>・<a href="https://c4model.com/abstractions/code">/abstractions/code</a>・<a href="https://c4model.com/abstractions/faq">/abstractions/faq</a>、図ごとの頁 <a href="https://c4model.com/diagrams/system-context">system-context</a>・<a href="https://c4model.com/diagrams/container">container</a>・<a href="https://c4model.com/diagrams/component">component</a>・<a href="https://c4model.com/diagrams/code">code</a>・<a href="https://c4model.com/diagrams/system-landscape">system-landscape</a>・<a href="https://c4model.com/diagrams/dynamic">dynamic</a>・<a href="https://c4model.com/diagrams/deployment">deployment</a>（2026-12-18 に読んだ）</li></ul></div>

@@ -18,6 +18,7 @@ pd の scripts/build-reader-lp.py の cs 移植（cs#259）。
 - 色・面はテンプレート側で token 変数経由で定義する（本スクリプトは構造フックのみ付与）
 """
 import argparse
+import html
 import json
 import re
 import subprocess
@@ -35,7 +36,7 @@ PAGES = {
     "research-history": "evidence/themes/TH-002-research-history/READER-research-history.md",
     "creative-drivers": "evidence/themes/TH-003-creative-drivers/READER-creative-drivers.md",
 }
-PAGE_KEYS = ["title", "description", "h1", "subtitle", "issue", "banner", "footer", "role"]
+PAGE_KEYS = ["title", "description", "h1", "subtitle", "issue", "banner", "footer", "role", "dita_type", "dita_note"]
 
 # 信頼度バッジ: 正本 MD 内の表記をテンプレート定義のバッジ span に変換する
 # 目次挿入位置マーカー（正本 MD 側に置く）と、pandoc 変換を生き延びる placeholder
@@ -114,6 +115,9 @@ def page_fields(fm_text: str, src: Path, out: Path) -> dict:
         "DESCRIPTION": str(page["description"]),
         # ナレッジタイプの印（DESIGN-page-kinds.md §4・§5）。値は正本の page: の role
         "FACET_ROLE": str(page["role"]),
+        # DITA の型の印（DESIGN-page-kinds.md §6・§10）。値は正本の page: の dita_type・dita_note
+        "DITA_TYPE": html.escape(str(page["dita_type"])),
+        "DITA_NOTE": html.escape(str(page["dita_note"])),
         "HEAD_EXTRA": ('<meta name="robots" content="noindex">\n' if noindex else "")
         + f'<meta name="pd-page-status" content="{"draft" if noindex else "beta"}">',  # 状態の印（pd の DESIGN-page-kinds.md §10.1）
         "H1": str(page["h1"]),
@@ -230,20 +234,11 @@ def build(src: Path, out: Path) -> None:
     for text, cls in BADGES:
         html = html.replace(text, f'<span class="{cls}">{text}</span>')
 
-    # 目次: 本文の h2（章）から生成し、正本 MD の <!--TOC--> 位置に挿す
-    toc_items = []
-    for hid, text in re.findall(r'<h2[^>]*\bid="([^"]+)"[^>]*>(.*?)</h2>', html, flags=re.S):
-        label = re.sub(r"<[^>]+>", "", text).strip()
-        toc_items.append(f'<li><a href="#{hid}">{label}</a></li>')
-    toc_html = (
-        '<nav class="reader-toc reader-card" aria-label="目次">'
-        '<p class="reader-toc-title">目次</p>'
-        "<ol>" + "".join(toc_items) + "</ol></nav>"
-    )
+    # 目次の印 <!--TOC--> の位置：本文の中の目次カードは置かず、右の目次（pd/src/page-toc.js が h2 から作る）に替えた（2026-12-18）
     ph = re.compile(r"<p>\s*" + TOC_PLACEHOLDER + r"\s*</p>|" + TOC_PLACEHOLDER)
     if not ph.search(html):
         sys.exit("ERROR: <!--TOC--> marker (placeholder) not found in generated body")
-    html = ph.sub(lambda _: toc_html, html, count=1)
+    html = ph.sub(lambda _: "", html, count=1)
 
     page = fill_template(TPL.read_text(encoding="utf-8"), fields).replace("<!--BODY-->", html)
     # 中身が日付の所しか違わなければ、今の日付を保って書き換えない（pd の build-reader-lp.py と同じ）。
@@ -253,6 +248,14 @@ def build(src: Path, out: Path) -> None:
     cbm = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(cbm)
     page = cbm.fill(page, out.resolve().relative_to(ROOT.parent).as_posix())
+    # 書き出す前に、埋まらなかった帯の印と、リンクにならなかった Markdown のリンクを止める（根の scripts/page_marks.py・2026-12-18。
+    # pd の build-reader-lp.py と、check.sh の scripts/check-html-residue.py と同じもの）
+    spec = importlib.util.spec_from_file_location("page_marks", ROOT.parent / "scripts/page_marks.py")
+    pm = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(pm)
+    left = pm.residue(page)
+    if left:
+        sys.exit(f"ERROR: 公開の HTML に残ってはいけないもの（{out.name}）：" + "・".join(f"{w} {x}" for w, x in left[:5]))
     # 日付は正本のコミット日なので、repo の引っ越しのような中身の変わらないコミットでも進んでしまう
     kept = kept_date(out, page)
     if kept:

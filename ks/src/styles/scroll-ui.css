@@ -32,7 +32,7 @@
     /* --- 上部 scroll hint --- */
     #scroll-hint-top {
       position: fixed;
-      top: calc(var(--ks-topbar-height) + 6px);
+      top: calc(var(--ks-topbar-actual-height, var(--ks-topbar-height)) + 6px);
       left: 50%;
       transform: translateX(-50%);
       z-index: var(--ks-z-ui-mid-2);
@@ -77,7 +77,7 @@
        ============================ */
     #control-guide {
       position: fixed;
-      top: calc(var(--ks-topbar-height) + 0.7rem);
+      top: calc(var(--ks-topbar-actual-height, var(--ks-topbar-height)) + 0.7rem);
       right: 1rem;
       z-index: var(--ks-z-ui-low);
       pointer-events: none;

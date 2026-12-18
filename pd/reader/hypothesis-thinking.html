@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/hypothesis-thinking.html を直接編集しないでください。
+  正本:   knowledge/research/hypothesis-thinking/READER-hypothesis-thinking.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「仮説思考とは」のページです（工事中）。仮説思考とは何か。まだ確かめられていない説明を先に立て、それを手がかりに考え進める思考が、どう言われてきたか（ヒューウェル・パース・デューイ・哲学百科事典・心理学辞典・日本の事典・内田和成の言い方の並び）。デューイ 1910 の五つの段と思いつき、パースのアブダクションと探究の第一段階。その思考を動かすものとして、パース 1893「進化的な愛」の考えへの引き寄せを先に置き、疑い・困りごと・驚き・遊び・失敗の続き・美の感覚と並べる概念ページ。
+  研究の説明は Claude が原典から書いた要約。Dewey 1910 はパブリックドメインの本の走査、Peirce 1877・1878・1893 は『Chance, Love, and Logic』1923 の再録、Peirce 1908 は The Hibbert Journal の原誌で、パースの文献は別の読み物での照合。Winnicott 1965 は貸出の形の本を本の中の検索で段ごとに読んだもの。第三部の Love駆動開発の段と「Claude の読み」「Claude の見立て」と書いた文は Claude の読み。親のページは「創造的思考とは」（creative-thinking.html）で、デューイ・パース・駆動源の章はそこから移した。
+  pjdhiro 本人の言葉は「pjdhiro の問い：」「pjdhiro の見方：」で引用。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>仮説思考とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="仮説思考とは何か。まだ確かめられていない説明を先に立て、それを手がかりに考え進める思考が、どう言われてきたか（ヒューウェル・パース・デューイ・哲学百科事典・心理学辞典・日本の事典・内田和成の言い方の並び）。デューイ 1910 の五つの段と思いつき、パースのアブダクションと探究の第一段階。その思考を動かすものとして、パース 1893「進化的な愛」の考えへの引き寄せを先に置き、疑い・困りごと・驚き・遊び・失敗の続き・美の感覚と並べる概念ページ。">
+    <meta property="og:title" content="仮説思考とは">
+    <meta property="og:description" content="仮説思考とは何か。まだ確かめられていない説明を先に立て、それを手がかりに考え進める思考が、どう言われてきたか（ヒューウェル・パース・デューイ・哲学百科事典・心理学辞典・日本の事典・内田和成の言い方の並び）。デューイ 1910 の五つの段と思いつき、パースのアブダクションと探究の第一段階。その思考を動かすものとして、パース 1893「進化的な愛」の考えへの引き寄せを先に置き、疑い・困りごと・驚き・遊び・失敗の続き・美の感覚と並べる概念ページ。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="仮説思考とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-18">
+    <meta property="article:modified_time" content="2026-12-18">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "仮説思考とは",
+          "description": "仮説思考とは何か。まだ確かめられていない説明を先に立て、それを手がかりに考え進める思考が、どう言われてきたか（ヒューウェル・パース・デューイ・哲学百科事典・心理学辞典・日本の事典・内田和成の言い方の並び）。デューイ 1910 の五つの段と思いつき、パースのアブダクションと探究の第一段階。その思考を動かすものとして、パース 1893「進化的な愛」の考えへの引き寄せを先に置き、疑い・困りごと・驚き・遊び・失敗の続き・美の感覚と並べる概念ページ。",
+          "keywords": "仮説思考, 仮説, アブダクション, リトロダクション, パース, デューイ, 思考の方法, 進化的な愛, 駆動源, 創造的思考, 概念ページ, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "仮説思考", "url": "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-18",
+          "dateModified": "2026-12-18",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "仮説思考"}, {"@type": "Thing", "name": "アブダクション"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「仮説思考とは」のページです（工事中）。仮説思考とは何か。まだ確かめられていない説明を先に立て、それを手がかりに考え進める思考が、どう言われてきたか（ヒューウェル・パース・デューイ・哲学百科事典・心理学辞典・日本の事典・内田和成の言い方の並び）。デューイ 1910 の五つの段と思いつき、パースのアブダクションと探究の第一段階。その思考を動かすものとして、パース 1893「進化的な愛」の考えへの引き寄せを先に置き、疑い・困りごと・驚き・遊び・失敗の続き・美の感覚と並べる概念ページ。親のページ「創造的思考とは」と、パースの論を詳しく読む「パースの創造的な愛と、アブダクション」に結ぶ。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/hypothesis-thinking/READER-hypothesis-thinking.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。
+            </div>
+            <header class="reader-hero">
+                <h1>仮説思考とは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">確かめる前の説明を立てる思考と、それを動かすもの</p>
+            </header>
+            <article class="reader-article prose-block">
+<!-- 工事中（2026-12-18）。reader/hypothesis-thinking.html に組み立てる（noindex）。読者に出すかは pjdhiro が決める。種類は標準ライブラリ（std-lib）。デューイ・パース・駆動源の章と、Love駆動開発の段の三つは「創造的思考とは」から言葉を変えずに移した（#270）。調べの控えは README.md。 -->
+
+<div class="reader-lead glow-card" id="ht-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>「仮説思考」は、まだ確かめられていない説明を先に立て、それを手がかりに考え進める思考を指して使われる語です。創造的思考の定義と研究を調べたとき、pjdhiro は次のように問いました。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の問い：</strong>創造的思考に、仮説思考が関わるかどうかも調べて。パースはアブダクションで関わりそう。だとすると、仮説思考の駆動源という問いも生まれる。</p>
+</blockquote>
+<p>この問いに、Claude が原典を調べて答えています。仮説を立てる思考が、何に動かされて働くのかを考える足場になります。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>仮説思考とは、何を指す言葉なのでしょうか。創造的思考とどう関わり、その思考を動かしているのは何なのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+「仮説思考」という語は、経営の書き手が、情報が少ない段階から結論の見当を先に立てて仕事を進めるやり方を指して使ってきた語で、哲学・心理学では、仮説・アブダクション・仮説演繹法の語で言われてきました。仮説を立てる思考は、創造的思考の過程の中で、考えを思いつく段に当たる、と読めます。パースは、仮説を立てる推論を、探究の第一段階に置きました。その思考を何が動かすかは、論ごとに違う面が書かれています。疑い、困りごと、驚き、目的の無い遊び、失敗の続き、美の感覚、考えそのものへの引き寄せです。パースは、考えそのものへの引き寄せによって考えが育つ様式を、愛による発展と呼びました。
+</div>
+
+<details id="fig-hypothesis-thinking-definition-props" data-peek hidden><summary>仮説思考のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
+<li>クラス：「仮説思考」</li>
+<li>性質（属性）：「働き」「駆動源の面」</li>
+<li>つながり（関連）：「創造的思考」「Love駆動開発」</li>
+<li>区別するもの：「創る人の駆動源」</li>
+<li>制約：「生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない」</li>
+<li>下位の組（言い方）：「ヒューウェル」「パース」「デューイ」「哲学百科事典」「心理学辞典」「日本の事典」「内田和成」「人事の用語集」</li>
+<li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>仮説思考のクラス図</b> <a class="info-i" href="#fig-hypothesis-thinking-definition-props" aria-label="仮説思考のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-hypothesis-thinking-definition" data-zoom data-zoom-title="仮説思考のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 632" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「仮説思考」の箱に、働きと駆動源の面の属性があります。創造的思考・Love駆動開発へのつながりの線と、創る人の駆動源との区別の線、生み出す推論・確かめる方法・仕事の進め方のどれか一つに決まっている、と読まない制約の注が付きます。下には、ヒューウェル・パース・デューイ・哲学百科事典・心理学辞典・日本の事典・内田和成・人事の用語集の言い方が並ぶ下位の組があります。">
+<rect width="1200" height="632" fill="#ffffff"/>
+<rect x="300.0" y="110" width="600" height="146" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">仮説思考</text>
+<rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="375.0,70 375.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M367.0,94.0 L375.0,110 L383.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="318.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">働き：まだ確かめていない説明を先に立て、手がかりにして考え進める</text>
+<text x="318.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">駆動源の面：論ごとに違う七つの面</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">創造的思考</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">「生む」段に当たる</text>
+<polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">駆動源を Love と見る見立て</text>
+<polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">創る人の駆動源</text>
+<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">«区別» 創る人を動かす</text>
+<polyline points="300.0,242 270,257.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M280.7,242.7 L270,257.0 L287.9,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="955.0" y="40" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1067.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1067.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<polyline points="900.0,134 915.0,134 915.0,68 939.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,68 L939.0,76.0 L939.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172.0" y="116" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<rect x="955.0" y="140" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1067.0" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
+<text x="1067.0" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<polyline points="900.0,134 915.0,134 915.0,168 939.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,168 L939.0,176.0 L939.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1172.0" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
+<text x="923.0" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
+<polyline points="600,332 600.0,272.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,256 L608.0,272.0 L592.0,272.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="324" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="332" x2="1035.0" y2="332" stroke="#334155" stroke-width="2"/>
+<line x1="165.0" y1="332" x2="165.0" y2="366" stroke="#334155" stroke-width="2"/>
+<rect x="35.0" y="366" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="165.0" y="401" font-size="17" text-anchor="middle" fill="#0f172a">ヒューウェル</text>
+<line x1="455.0" y1="332" x2="455.0" y2="366" stroke="#334155" stroke-width="2"/>
+<rect x="325.0" y="366" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="401" font-size="17" text-anchor="middle" fill="#0f172a">パース</text>
+<line x1="745.0" y1="332" x2="745.0" y2="366" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="366" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745.0" y="401" font-size="17" text-anchor="middle" fill="#0f172a">デューイ</text>
+<line x1="1035.0" y1="332" x2="1035.0" y2="366" stroke="#334155" stroke-width="2"/>
+<rect x="905.0" y="366" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1035.0" y="401" font-size="17" text-anchor="middle" fill="#0f172a">哲学百科事典</text>
+<line x1="12" y1="432" x2="1035.0" y2="432" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="332" x2="12" y2="432" stroke="#334155" stroke-width="2"/>
+<line x1="165.0" y1="432" x2="165.0" y2="466" stroke="#334155" stroke-width="2"/>
+<rect x="35.0" y="466" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="165.0" y="501" font-size="17" text-anchor="middle" fill="#0f172a">心理学辞典</text>
+<line x1="455.0" y1="432" x2="455.0" y2="466" stroke="#334155" stroke-width="2"/>
+<rect x="325.0" y="466" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="501" font-size="17" text-anchor="middle" fill="#0f172a">日本の事典</text>
+<line x1="745.0" y1="432" x2="745.0" y2="466" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="466" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745.0" y="501" font-size="17" text-anchor="middle" fill="#0f172a">内田和成</text>
+<line x1="1035.0" y1="432" x2="1035.0" y2="466" stroke="#334155" stroke-width="2"/>
+<rect x="905.0" y="466" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1035.0" y="501" font-size="17" text-anchor="middle" fill="#0f172a">人事の用語集</text>
+<rect x="20" y="556" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="590" font-size="17" text-anchor="start" fill="#0f172a">{生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない}</text>
+<polyline points="900.0,236 1192,236 1192,584.0 1180,584.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>仮説思考を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<details class="acc"><summary>要点 — 定義・視点・効く条件</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">言われ方</td>
+<td data-label="中身">仮説を生み出す推論、立てた仮説を確かめる方法、仕事の進め方の三つの言い方が並ぶ（このページの読み）</td>
+</tr>
+<tr>
+<td data-label="項目">仮説を立てる思考</td>
+<td data-label="中身">まだ確かめられていない説明を先に立て、それを手がかりに考え進める思考。パースは、この推論を、探究の第一段階に置いた</td>
+</tr>
+<tr>
+<td data-label="項目">創造的思考との関わり</td>
+<td data-label="中身">創造的思考の「生む」段に当たる、と読める（デューイの五つの段・パースの探究の三つの段階と、PISA の定義・ウォーラスの四つの段階を並べた Claude の読み）</td>
+</tr>
+<tr>
+<td data-label="項目">駆動源の面</td>
+<td data-label="中身">疑いの苛立ち、困りごと、驚き、目的の無い遊び、失敗の続き、美の感覚、考えそのものへの引き寄せ</td>
+</tr>
+<tr>
+<td data-label="項目">共通するところ</td>
+<td data-label="中身">並べて読むと、どの論も、考えが意志の力だけでは出てこないことを書き、それでも取り組むことは捨てていない（Claude の読み）</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<p>新しい考えを生み、確かめ、よくしていく力の全体は「<a href="creative-thinking.html">創造的思考とは</a>」に、推論の形の分け方は「<a href="reasoning.html">推論とは</a>」に、パースの論は「<a href="peirce-love-abduction.html">パースの創造的な愛と、アブダクション</a>」にあります。</p>
+
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<div class="reader-part" id="part-1"><p class="reader-part__no">第一部</p><p class="reader-part__title">仮説思考の言われ方と置き場</p></div><details class="sec" id="仮説思考はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">仮説思考は、これまでどう言われてきたか</h2></summary><div class="secbody">
+
+
+<p><a id="ht-sayings"></a>「仮説思考」という語そのものは、経営の書き手と人事の用語集で使われてきました。哲学・心理学・事典では、仮説・アブダクション・発想・仮説演繹法の語で言われてきました。下の表は、読んだ原典から、何として言われてきたかを並べたものです。「何として言ったか」の列は、原典の言葉をこのページが短くしたものです。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>誰が・どこで</th>
+<th>何として言ったか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="誰が・どこで">ヒューウェル『新オルガノン改訂』（1858 年）</td>
+<td data-label="何として言ったか">科学の発見は、いくつかの試しの仮説を立てて正しいものを選ぶ推量で進む。厳密さは、仮説を控えることでなく、仮説を事実と比べて、確かめられないものを退けることにある</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">パース「演繹、帰納、仮説」（1878 年）</td>
+<td data-label="何として言ったか">推論の三つの型の一つ。決まりと目の前の結果から、それを説明する事例を推し量る</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">デューイ『思考の方法』（1910 年）</td>
+<td data-label="何として言ったか">思いつくことが推論の芯。思いついて、まだ受け入れていない結論の言い換えが、推測・当て推量・仮説</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">スタンフォード哲学百科事典の項「アブダクション」（ダウヴェン、2025 年改訂）</td>
+<td data-label="何として言ったか">説明の推論の二つの意味。仮説を生み出す推論（パースの、歴史の上で最初の意味）と、仮説を正当化する推論（今の文献の主流で、最善の説明への推論とも呼ぶ）</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">アメリカ心理学会『心理学辞典』の項「アブダクション」</td>
+<td data-label="何として言ったか">出来事や現象を調べて、ありうる説明の仮説を生み出す過程。どの仮説を正しいと採るかでなく、どれを試すべきかを決めるためのもの</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">同じ辞典の項「仮説演繹法」</td>
+<td data-label="何として言ったか">反証できる仮説から予測を立て、予測が観察と合うかで、その仮説を試す科学の方法</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">日本の事典の項「仮説」（『デジタル大辞泉』・『日本大百科全書』の牧二郎・『世界大百科事典』の黒崎宏）</td>
+<td data-label="何として言ったか">現象を説明するために仮に立てる説。検証を通じて事実と合えば定説になる。牧は、仮説の提起を、科学の研究で最も創造的な営みの一つと書く</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">『世界大百科事典』の項「発見法」（伊東俊太郎）</td>
+<td data-label="何として言ったか">発見に関わる推論は、仮説を提起する〈発想〉。パースは、これをアブダクションと呼んだ</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">内田和成、ダイヤモンド・オンラインの対談（2021 年）</td>
+<td data-label="何として言ったか">仮説は、情報収集の途中や分析の前にもつ「仮の答え」。仮説思考は、情報が少ない段階から、常に問題の全体像や結論を考えること</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">内田和成の講演の報告、慶應丸の内シティキャンパス（2006 年）</td>
+<td data-label="何として言ったか">結果から先に考えること。情報を網羅して集めてから結論を考える「網羅思考」と対にする</td>
+</tr>
+<tr>
+<td data-label="誰が・どこで">『人材マネジメント用語集』の項「仮説思考」</td>
+<td data-label="何として言ったか">情報収集の途中や分析の前に仮の結論を出し、それを検証して真の結論を導く手法</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>並べてみると、言い方は、仮説を生み出す推論として言うもの（パース・デューイ・心理学辞典のアブダクション・伊東）、立てた仮説を事実と照らして確かめる方法として言うもの（ヒューウェル・心理学辞典の仮説演繹法・日本の事典の仮説）、仕事の進め方として言うもの（内田・人事の用語集）に分かれるように見えます（このページの読み）。スタンフォード哲学百科事典は、同じ「アブダクション」の語が、仮説を生み出す意味と、正当化する意味の二つで使われている、と整理しています。分かれ方はあっても、多くの言い方は、先に立てることと、あとで確かめて退けるか採るかを組にしています。コトバンクで引ける大きな事典（『デジタル大辞泉』・『日本国語大辞典』・『日本大百科全書』・『世界大百科事典』・『ブリタニカ国際大百科事典 小項目事典』）には、2026 年 12 月に見た範囲で、「仮説思考」の項はありませんでした。</p>
+<details class="acc"><summary>詳しく — 原文の鍵の文</summary>
+
+<ul>
+<li>ヒューウェル（1858）p.59：「It commonly succeeds by guessing; and this success seems to consist in framing several tentative hypotheses and selecting the right one.」p.69：「The process of scientific discovery is cautious and rigorous, not by abstaining from hypotheses, but by rigorously comparing hypotheses with facts」</li>
+<li>スタンフォード哲学百科事典「Abduction」の冒頭：「in the historically first sense, it refers to the place of explanatory reasoning in generating hypotheses, while in the sense in which it is used most frequently in the modern literature it refers to the place of explanatory reasoning in justifying hypotheses.」同じ項の補遺「Peirce on Abduction」：「for Peirce abduction had its proper place in the context of discovery」</li>
+<li>アメリカ心理学会『心理学辞典』「abduction」の第 3 義：「the process of studying an event or phenomenon in order to generate possible explanatory hypotheses. The object is to determine which hypotheses should be tested, rather than which should be adopted as correct.」</li>
+<li>同じ辞典「hypothetico-deductive method」：「a method of scientific inquiry in which the credibility or explanatory power of a falsifiable hypothesis is tested by making predictions on the basis of this hypothesis」</li>
+<li>『日本大百科全書』「仮説」（牧二郎）：「仮説の提起は科学的研究のなかで、もっとも創造的な営みの一つであるといえよう。」</li>
+<li>『世界大百科事典』「発見法」（伊東俊太郎）：「発見に関係する推論は，仮説を提起する〈発想〉であり」</li>
+<li>内田和成の発言（ダイヤモンド・オンライン、2021）：「仮説思考とは、情報が少ない段階から、常に問題の全体像や結論を考えることです。」</li>
+</ul>
+</details>
+
+<details class="acc"><summary>出典</summary>
+
+<p>出典：Whewell, W. (1858) <em>Novum Organon Renovatum</em>, 3rd ed. London: John W. Parker and Son（<a href="https://archive.org/details/novumorganonren01whewgoog">Internet Archive の大学図書館の本の走査</a>で本文照合済。Book II, Chapter IV。pp.59・64・69。p.59 は走査で頁の印が落ちていたので、前後の頁から数えた）／Peirce, C. S. (1878) "Deduction, Induction, and Hypothesis"（<a href="https://archive.org/details/chanceloveandlog00peiruoft">『Chance, Love, and Logic』の再録</a>で本文照合済。pp.131–136）／Dewey, J. (1910) <em>How We Think</em>（<a href="https://archive.org/details/howwethink00deweiala">Internet Archive</a> で本文照合済。p.75）／Douven, I. "<a href="https://plato.stanford.edu/entries/abduction/">Abduction</a>", <em>The Stanford Encyclopedia of Philosophy</em>（2011 年初出、2025 年 6 月改訂）と補遺「<a href="https://plato.stanford.edu/entries/abduction/peirce.html">Peirce on Abduction</a>」（本文照合済）／"<a href="https://dictionary.apa.org/abduction">abduction</a>"・"<a href="https://dictionary.apa.org/hypothetico-deductive-method">hypothetico-deductive method</a>", <em>APA Dictionary of Psychology</em>（アメリカ心理学会の公開の頁。本文照合済）／「<a href="https://kotobank.jp/word/仮説-44765">仮説</a>」の『デジタル大辞泉』、『日本大百科全書』（牧二郎）、『改訂新版 世界大百科事典』（黒崎宏）（コトバンク。本文照合済）／伊東俊太郎「<a href="https://kotobank.jp/word/発見法-1195833">発見法</a>」、『改訂新版 世界大百科事典』（コトバンク。本文照合済）／「<a href="https://diamond.jp/articles/-/260025">ワークマン式「仮説思考」はあなたの会社でも使える！</a>」、ダイヤモンド・オンライン、2021 年 2 月 6 日（内田和成と土屋哲雄の対談。構成・橋本淳司。1 頁目の内田の発言を本文照合済）／「<a href="https://www.keiomcc.com/magazine/sekigaku45/">内田 和成「20の引き出しと仮説思考」</a>」、慶應丸の内シティキャンパス『MCCマガジン』、2006 年 11 月 14 日（講演の報告。報告者の地の文で、内田の直接の言葉ではない。本文照合済）／「<a href="https://kotobank.jp/word/仮説思考-1125528">仮説思考</a>」、『人材マネジメント用語集』（コトバンク。本文照合済）。訳は Claude。</p>
+</details>
+
+</div></details><details class="sec" id="仮説は困ったところから出てくる"><summary><h2 class="sec-h2">仮説は、困ったところから出てくる</h2></summary><div class="secbody">
+<p><a id="ht-dewey"></a>このページでは、「仮説思考」を、まだ確かめられていない説明（仮説）を先に立て、それを手がかりに考え進める思考、の意味で使います。</p>
+<p>アメリカの哲学者ジョン・デューイは、1910 年の本『思考の方法（How We Think）』で、考えること（根拠を探して確かめる、反省的な思考）の起こりは、何かに困ること、迷うこと、疑うことだ、と書いています。考えることは、ひとりでに燃え出すものではない、という言い方です。自分の困りごとが無いところで、子どもや大人に「考えなさい」と言っても、自分のブーツのつまみを引いて自分を持ち上げろと言うのと同じくらい役に立たない、とも書いています。</p>
+<p>デューイは、考えの一続きの例を調べると、論理の上で区別できる五つの段が見える、と書きました。困りごとを感じる、その困りごとがどこにあるかを見定める、解き方を思いつく、思いついたことから何が言えるかを推し進める、さらに観察や実験をして受け入れるか捨てるかを決める、の五つです。はじめの二つは、しばしば一つに溶け合う、とも書いています。</p>
+<p>たとえば、街で時計を見ると 12 時 20 分で、1 時に離れた場所で約束があったことを思い出します。来るときの路面電車では 1 時間かかったので、同じ道で戻れば 20 分遅れそうです。地下鉄の急行なら 20 分縮められるかもしれない。けれど、駅は近くにあるだろうか。高架の電車なら近くに線がある。けれど、駅はどこだろうか。そうして思いつきを並べて比べ、地下鉄のほうが速く、行き先の近くまで行くことを思い出して、地下鉄に決め、1 時までに着きます。デューイが、学生の書いたものから取って本に載せた例の一つです。</p>
+<p>デューイは、三つめの「思いつく」を、推論の芯と呼びます。目の前にあるものから、目の前に無いものへ行くことで、どれだけ用心しても前もって保証できない飛躍を含む、と書きます。思いついて、まだ受け入れていない結論が考え（idea）で、言い換えれば、推測・当て推量・仮説だ、とします。そして、別の思いつきをいくつも育てておくことが、よい考え方の大事な部分だ、と書いています。</p>
+<p>デューイの五つの段は、ウォーラスの四つの段階（「<a href="creative-thinking.html#ct-incubation">創造的思考とは</a>」）と同じではありません。それでも、思いつく段の前に困りごとと準備があり、あとに確かめる段がある、という並びは重なって見えます。仮説を立てる思考は、創造的思考の「生む」段に当たる、と読めます。</p>
+<details class="acc"><summary>詳しく — 原文の鍵の文</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>書かれていること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">考えることの起こり</td>
+<td data-label="書かれていること">「the origin of thinking is some perplexity, confusion, or doubt. Thinking is not a case of spontaneous combustion」（p.12）<br>訳：考えることの起こりは、何かに困ること、迷うこと、疑うことである。考えることは、ひとりでに燃え出すものではない。</td>
+</tr>
+<tr>
+<td data-label="項目">五つの段</td>
+<td data-label="書かれていること">「(i) a felt difficulty ; (ii) its location and definition; (iii) suggestion of possible solution ; (iv) development by reasoning of the bearings of the suggestion ; (v) further observation and experiment leading to its acceptance or rejection」（p.72）</td>
+</tr>
+<tr>
+<td data-label="項目">推論の芯</td>
+<td data-label="書かれていること">「Suggestion is the very heart of inference ; it involves going from what is present to something absent.」（p.75）<br>訳：思いつくことは、推論のまさに芯である。それは、目の前にあるものから、目の前に無いものへ行くことを含む。</td>
+</tr>
+<tr>
+<td data-label="項目">仮説</td>
+<td data-label="書かれていること">「Synonyms for this are supposition, conjecture, guess, hypothesis, and (in elaborate cases) theory.」（p.75）<br>訳：これの言い換えは、想定・推測・当て推量・仮説、そして（手の込んだ場合には）理論である。</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>同じ考えの一続きを、パースは 1877 年の論文「信念の固め方（The Fixation of Belief）」で、疑いと信念の言葉で書いていました。疑いは落ち着かない、満たされない状態で、人はそこから抜け出して信念の状態へ移ろうともがく。疑いの苛立ちが、信念へ至ろうとするもがきを起こし、パースはこのもがきを探究と呼ぶ、と書いています（再録 pp.15–16）。</p>
+</details>
+
+<details class="acc"><summary>出典</summary>
+
+<p>出典：Dewey (1910) <em>How We Think</em>. D.C. Heath（<a href="https://archive.org/details/howwethink00deweiala">カリフォルニア大学図書館の本の走査（Internet Archive）</a>で本文照合済。pp.12・72・75。約束に間に合わせる例は pp.68–69 の第六章）。訳は Claude。</p>
+<p>Peirce (1877) "The Fixation of Belief", <em>Popular Science Monthly</em> 12:1–15（<a href="https://archive.org/details/chanceloveandlog00peiruoft">Cohen 編『Chance, Love, and Logic』（1923）の再録（Internet Archive）</a>で本文照合済。pp.15–16）。訳は Claude。</p>
+</details>
+
+</div></details><details class="sec" id="パースは仮説を探究の第一段階に置いた"><summary><h2 class="sec-h2">パースは、仮説を、探究の第一段階に置いた</h2></summary><div class="secbody">
+<p><a id="ht-abduction"></a>パースの論は、独立したページ「<a href="peirce-love-abduction.html">パースの創造的な愛と、アブダクション</a>」で詳しく読んでいるので、ここでは創造的思考とつながるところだけを置きます。</p>
+<p>アメリカの哲学者チャールズ・サンダース・パースは、1878 年の論文で、推論を、演繹・帰納・仮説の三つに分けました。演繹は、決まりと事例から結果を引き出します。帰納は、事例とその結果から決まりを見つけます。仮説は、決まりと目の前の結果から、それを説明する事例を推し量ります。たとえば、机の上に白い豆がひと握りあり、部屋の中に白い豆だけが入った袋が一つあるのを見て、このひと握りはあの袋から出したのだろう、と考えるのが仮説です。</p>
+<p>1908 年の論文では、探究を三つの段階に分けます。第一段階は、不思議な現象に気づいてから、それを説明する仮説を、もっともらしいものとして仮に受け入れるまでの、心のはたらきの全体です。この段階に特有の推論の形を、パースはリトロダクションと呼びます。第二段階が演繹、第三段階が帰納で、仮説は試されなければならない、とも書いています。</p>
+<p>ここから、仮説思考は創造的思考に関わる、と読めます。PISA の定義（「<a href="creative-thinking.html#ct-pisa">創造的思考とは</a>」）の「生む」に当たるのが、パースのアブダクション（リトロダクション）で、「確かめる」「よくする」に当たるのが、そのあとの演繹と帰納です。デューイの五つの段とも、並びが重なります。パースとデューイを、Claude がこの形で並べました。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：パースの二つの文献の書誌・頁・原文は、「<a href="peirce-love-abduction.html">パースの創造的な愛と、アブダクション</a>」の「<a href="peirce-love-abduction.html#pa-three">三つの推論</a>」「<a href="peirce-love-abduction.html#pa-musement">遊びの中で、仮説が生まれる</a>」の出典の畳みにあります。Peirce (1878) "Deduction, Induction, and Hypothesis"（<a href="https://archive.org/details/chanceloveandlog00peiruoft">『Chance, Love, and Logic』の再録</a>で本文照合済。pp.131–136）。Peirce (1908) "A Neglected Argument for the Reality of God"（<a href="https://archive.org/details/sim_the-hibbert-journal-a-quarterly-review-of-religion_1908-1909_7_1">The Hibbert Journal 第 7 巻第 1 号の原誌（Internet Archive）</a>で本文照合済。pp.100–104）。</p>
+</details>
+
+</div></details><details class="sec" id="仮説思考という語はどこから来たか" open><summary><h2 class="sec-h2">仮説思考という語は、どこから来たか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="なぜ仮説思考という語が切り出されたのか" open><summary><h2 class="sec-h2">なぜ、仮説思考という語が切り出されたのか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="仮説思考の陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">仮説思考の陰に隠れる細かな事柄</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+
+
+</div></details><div class="reader-part" id="part-2"><p class="reader-part__no">第二部</p><p class="reader-part__title">仮説思考の駆動源</p></div><details class="sec" id="パースは考えへの引き寄せを愛と呼んだ"><summary><h2 class="sec-h2">パースは、考えへの引き寄せを、愛と呼んだ</h2></summary><div class="secbody">
+<p><a id="ht-agapasm"></a>パースは、仮説思考を何が動かすのかに当たることを、1893 年の論文「進化的な愛」で、推論の形でなく、考えを引き寄せる力として書いています。パースの論の中で、この論文を先に置くのは、そのためです。</p>
+<p>パースの関わる論を書かれた順に並べると、次のようになります。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>年</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="年">1877–1878 年</td>
+<td data-label="中身">「信念の固め方」と「演繹、帰納、仮説」を含む連作。疑いの苛立ちと、仮説の推論</td>
+</tr>
+<tr>
+<td data-label="年">1893 年</td>
+<td data-label="中身">「進化的な愛」。創造的な愛による進化（agapasm）と、考えへの引き寄せ</td>
+</tr>
+<tr>
+<td data-label="年">1908 年</td>
+<td data-label="中身">「神の実在についての、見過ごされた論証」。目的の無い遊びの一つの形（ミュージング）と、探究の第一段階</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>1893 年の論文は、仮説の推論を書いた 1878 年の論文より新しく、探究の第一段階として仮説を書き直した 1908 年の論文より古い、という位置にあります。</p>
+<p>この論文で、パースは、考えの発展に三つの様式を置きます。偶然による発展では、習慣になった考えから、目的もなく少しずつ外れていきます。必然による発展では、周りの事情の変化や、すでに受け入れた考えの論理の帰結によって、新しい考えを採ります。愛による発展では、考えそのものへの直接の引き寄せによって、心が動きます。その考えの性質は、心がそれを持つ前に、共感（sympathy）の力によって察せられている、とパースは書きます。</p>
+<p>その一つの通り道として、パースは、一人の人の心に、その人が理解する前から考えが引き寄せをはたらかせる場合を挙げ、天才の予見と呼ばれてきた現象だ、と書いています。</p>
+<p>同じ論文で、パースは、ラマルク的な進化が意識の中ではどんな姿をとるかを問い、直接の努力ではほとんど何もできない、と書きます。考えを無理に絞り出しても、来る準備ができる前には出てこない。心の深いはたらきは、自分の遅さで、私たちの関与なしに進む。その合図が鳴ったら、そこで努力すればよい、という書き方です。この心の内のはたらきとは別に、周りの事情が習慣を壊すはたらきもあり、驚きが続くと考えは驚くほど明るくなる、とも書いています。</p>
+<p>パースは、この論文で、考えへの引き寄せを、仮説の推論と結んで書いてはいません。それでも、仮説思考の駆動源という問いをこの論文に当てるなら、考えそのものへの引き寄せ、と読めます。ポアンカレの、何日も実らなかった努力のあとに馬車のステップで来た考え（「<a href="creative-thinking.html#ct-incubation">創造的思考とは</a>」）とも、並べて読めます。この読みと並べ方は Claude のものです。</p>
+<details class="acc"><summary>詳しく — 原文の鍵の文</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>書かれていること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">考えの agapasm</td>
+<td data-label="書かれていること">「by an immediate attraction for the idea itself, whose nature is divined before the mind possesses it, by the power of sympathy」（p.287）<br>訳：考えそのものへの直接の引き寄せによって。その考えの性質は、心がそれを持つ前に、共感の力によって察せられる。</td>
+</tr>
+<tr>
+<td data-label="項目">天才の予見</td>
+<td data-label="書かれていること">「by virtue of an attraction it exercises upon his mind, even before he has comprehended it. This is the phenomenon which has been well called the divination of genius」（p.288）<br>訳：その人が理解する前から、考えがその人の心にはたらかせる引き寄せによって。これは、天才の予見とうまく呼ばれてきた現象である。</td>
+</tr>
+<tr>
+<td data-label="項目">直接の努力</td>
+<td data-label="書かれていること">「Direct endeavor can achieve almost nothing」（p.282）<br>訳：直接の努力では、ほとんど何もできない。</td>
+</tr>
+<tr>
+<td data-label="項目">驚き</td>
+<td data-label="書かれていること">「a succession of surprises wonderfully brightens the ideas」（p.282）<br>訳：驚きが続くと、考えは驚くほど明るくなる。</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<details class="acc"><summary>出典</summary>
+
+<p>出典：Peirce (1893) "Evolutionary Love", <em>The Monist</em> 3(2):176–200（<a href="https://archive.org/details/sim_monist_1893-01_3_2">The Monist の原誌（Internet Archive）</a>）。頁は再録の <a href="https://archive.org/details/chanceloveandlog00peiruoft">Cohen 編『Chance, Love, and Logic』（1923）</a>の頁で、pp.282–288 を本文照合済。照合と訳は「<a href="peirce-love-abduction.html#pa-attraction">パースの創造的な愛と、アブダクション</a>」のときのもの。年は、それぞれの原誌と再録の書誌で確かめました。全文の日本語訳を原文と並べたページは「<a href="../translations/peirce-evolutionary-love-ja.html">パース「進化的な愛」を、日本語で読む</a>」です（訳は Claude によるもので、人の校閲はまだです）。</p>
+</details>
+
+</div></details><details class="sec" id="駆動源は論ごとに違う面で書かれている"><summary><h2 class="sec-h2">駆動源は、論ごとに違う面で書かれている</h2></summary><div class="secbody">
+<p><a id="ht-drivers"></a><div class="tablefit cols-2"></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">疑いの苛立ち</td>
+<td data-label="中身">パース 1877：疑いは落ち着かない状態で、その苛立ちが、信念へ至ろうとするもがき（探究）を起こす</td>
+</tr>
+<tr>
+<td data-label="項目">困りごと</td>
+<td data-label="中身">デューイ 1910：反省的な思考の起こりは、困ること・迷うこと・疑うこと。ひとりでに燃え出すものではない</td>
+</tr>
+<tr>
+<td data-label="項目">驚き</td>
+<td data-label="中身">パース 1908：探究は、不思議な現象の観察から起こる</td>
+</tr>
+<tr>
+<td data-label="項目">目的の無い遊び</td>
+<td data-label="中身">パース 1908：目的を持たない心の遊びのうち、不思議や結びつきの原因を思いめぐらす形（ミュージング）。はじめは受け身に印象を飲み込み、やがて観察と思いめぐらしへ移っていく</td>
+</tr>
+<tr>
+<td data-label="項目">失敗の続き</td>
+<td data-label="中身">洞察の研究 1999：解の制約を緩めて選択肢を広げることは、失敗が続くことへの心の応えの一つだ、と提案している</td>
+</tr>
+<tr>
+<td data-label="項目">美の感覚</td>
+<td data-label="中身">ポアンカレ 1908：無意識の組み合わせのうち、美の感覚に触れるものだけが意識に上がる、という仮説</td>
+</tr>
+<tr>
+<td data-label="項目">考えへの引き寄せ</td>
+<td data-label="中身">パース 1893：心が持つ前から、考えそのものが心を引き寄せる</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>ポアンカレと洞察の研究の原典の文と出典は、「<a href="creative-thinking.html#ct-incubation">創造的思考とは</a>」の「考えは、取り組んでいないあいだに生まれる」の章にあります。パースとデューイの出典は、このページの前の章にあります。</p>
+<h3 id="並べて読むと共通するところ">並べて読むと、共通するところ</h3>
+<p>並べると違って見えますが、Claude が並べて読むと、共通するところがあります。どの論も、新しい考えが、意志の力だけで出てくるものではないことを書いています。疑いも、困りごとも、驚きも、外から来るか、気づいたときにはもう起きています。ポアンカレの無意識の仕事も、パースの引き寄せも、自分の関与の外で進みます。</p>
+<p>もう一つの共通は、それでも取り組むことを捨てていないことです。ポアンカレは、実らない努力が無意識の機械を動かしたと書き、パースは、合図が鳴ったら努力すればよいと書き、デューイは、思いつきが前もって保証できない飛躍を含むと書き、そのあとに、推し進める段と確かめる段を置きました。</p>
+<p>疑いや困りごとは、何かが欠けているところから押す面に見えます。引き寄せや美の感覚は、まだ持っていない何かが引く面に見えます。同じ一つの動きを、押す側から書いたか、引く側から書いたか、の違いかもしれません。この読みは Claude の見立てで、論者たちがそう書いているわけではありません。</p>
+<h3 id="考えを動かすものと創る人を動かすもの">考えを動かすものと、創る人を動かすもの</h3>
+<p>表は、考えを動かすものを並べています。創る人を、心の側から何が創ることへ向かわせるかは、読み物「<a href="https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-psychology">創造の駆動源は何？</a>」の心理の面に置いています。たとえば、精神分析家のウィニコットは、どんな種類の芸術家にも、伝えたいという切迫した要求と、それよりさらに切迫した見つけられたくない要求とが同居するジレンマを読み取れると思う、と書きました。芸術家が、その人のすべてを傾けている仕事を終えるところを思い描けないのは、そのためかもしれない、とも書いています。リソとハドソンは、エニアグラムの 1996 年の本で、芸術や美に向かって生きる型（タイプ 4）について、その生き方で自分が誰かを見つけたいと望む、と書きました。創る動機として、自分を伝えることと隠すことの二つを挙げ、どちらもこの型に特に当てはまる、と書いています。この二つの動機の対立を、創造の五段階の渦と並べて見る見方は、「<a href="https://uminomae.github.io/project-design-theory/cs/reader/creative-drivers.html#cd-self-search">創造の駆動源は何？</a>」の心理の面に置いています。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：Winnicott (1965) "Communicating and Not Communicating Leading to a Study of Certain Opposites", in <em>The Maturational Processes and the Facilitating Environment</em>, pp.179–192（<a href="https://archive.org/details/maturationalproc0000dwwi">International Universities Press 版の Internet Archive の走査</a>。貸出の形の本で、本の中の検索で段ごとに読みました。論文を頭から通しては読んでいません）。二つの傾きの文は p.185。訳は Claude。</p>
+<p>Riso with Hudson (1996) <em>Personality Types: Using the Enneagram for Self-Discovery</em>, revised edition. Houghton Mifflin（第 6 章 Type Four。電子書籍で本文照合済。無料では <a href="https://archive.org/details/personalitytypes0000riso">Internet Archive の貸し出し</a>で読める。頁は、電子書籍に埋められた印刷版の頁の印で書いた。p.135）。</p>
+</details>
+
+
+
+</div></details><div class="reader-part" id="part-3"><p class="reader-part__no">第三部</p><p class="reader-part__title">定義と、このサイトの中で</p></div><details class="sec" id="仮説思考を一旦どう定義するか" open><summary><h2 class="sec-h2">仮説思考を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
+
+
+<div class="cp-stage-tools">
+<a class="cp-stage-tools__btn" href="#cp-five-stages-fig">創造の5段階の図</a>
+</div>
+
+<figure class="glow-card reader-figure" id="cp-five-stages-fig" data-peek data-peek-title="創造の5段階" hidden><img src="../assets/img/creation-five-stages-v1-3.jpg" alt="創造の五段階：構造とプロセス（Five Stages of Creation）。場（Field：波が立つ前の、安定した海のような状態。理屈の上での出発点）、波（Wave：場の中に差が生まれ、揺れとして立ち上がる。状況が変わり、差が分かれて向かい合う）、縁（Edge：異質なものが出会い、ぶつかる境目。そこで新しい関係や法則が生まれる）、渦（Vortex：ひとつのまとまりとして立ち上がる。二つが見分けられるのに、一つであるかのよう）、束（Bundle：渦どうしが影響し合い、新しい形として残る集まり。それがまた次の場になる）。下の表は、構造とプロセスを、場＝無（認知しづらい）と漂う、波＝ゆれ・対立と分離、縁＝境界・関係と出会い・衝突、渦＝個・立ち上がりと包摂、束＝方向と集合、と対応させている。五つの段は、順に進むとは限らず、同時に走り、入り込み合う。" width="2048" height="1152" loading="lazy"><figcaption>創造の五段階 — 構造とプロセス（Ver.1.3）<br><a href="../cs/">創造とは</a></figcaption></figure>
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="love駆動開発が関わりそうなこと" open><summary><h2 class="sec-h2">Love駆動開発が、関わりそうなこと</h2></summary><div class="secbody">
+
+
+<p><a id="ht-ldd"></a>ここから置く、Love駆動開発が関わりそうなことは、どれも Claude の見立てで、確かめたことではありません。</p>
+<p>Love駆動開発は、プロジェクトを動かしているものを「Love と呼びたいもの」と見る、pjdhiro の素朴体験論です。パースの創造的な愛について、Claude がまとめた要約を読んで、pjdhiro は次のように答えています。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>パースの創造的愛は近い。Loveと呼びたいものに。</p>
+</blockquote>
+<p>この見方を手がかりに、関わりそうなことを三つ置きます。</p>
+<p><b>一つめ：駆動源の面の一つとして。</b>「駆動源は、論ごとに違う面で書かれている」の表の七つは、仮説思考を動かすものの、違う面に見えます。Love駆動開発は、プロジェクトの駆動源を Love と呼びたいものと見て、恋愛や好意の感情に限らず、権力欲や支配欲のようなものも、その一面ではないか、と pjdhiro は予想しています（「<a href="love-driven-dev.html#ldd-love-not">Love と呼びたいものは、何でないか</a>」）。仮説思考の駆動源の表も、同じように一つに決めずに並べて読めるかもしれません。</p>
+<p><b>二つめ：欠けと引き寄せ。</b>Love駆動開発は、人を動かす欠けを、pjdhiro の言葉で「Loveと私とのギャップ」と言っています（「<a href="love-driven-dev.html#ldd-conclusion">それが、プロジェクトの駆動源である</a>」）。疑いや困りごとの押す面と、引き寄せの引く面を、一つの隔たりの両側として読むなら、近いかもしれません。</p>
+<p><b>三つめ：まだ確かめていないことへ向く思考。</b>仮説は、確かめられる前に置かれ、デューイの言う、前もって保証できない飛躍を含みます。仮説思考は、すでに起きたことの説明に向くときも、まだ起きていないことに向くときも、まだ確かめていないことへ向く思考です。Love駆動開発が構想と設計に求める、不確実なものに対処する構えと、向きが重なるかもしれません。</p>
+<p>考えが取り組んでいないあいだに生まれることと、創造の五段階との重なりは、「<a href="creative-thinking.html#ct-ldd">創造的思考とは</a>」に置いています。</p>
+</div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+<p>他の単語は、<a href="mind-state-words.html">心の状態で言葉はどう誤解されるのか</a>で見られます。</p>
+
+
+</div></details><div class="reader-part" id="part-4"><p class="reader-part__no">巻末</p></div><details class="sec" id="原典と読む順"><summary><h2 class="sec-h2">原典と、読む順</h2></summary><div class="secbody">
+<p><a id="ht-reading"></a>どれも、無料で読める写しがあります。</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中身</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="項目">1. 仮説の置き場を読む</td>
+<td data-label="中身">デューイ『思考の方法』（1910、<a href="https://archive.org/details/howwethink00deweiala">Internet Archive</a>）の第六章「思考の完全な一続きの分析」。五つの段は p.72 です</td>
+</tr>
+<tr>
+<td data-label="項目">2. パースを読む</td>
+<td data-label="中身">「<a href="peirce-love-abduction.html">パースの創造的な愛と、アブダクション</a>」の「<a href="peirce-love-abduction.html#pa-reading">原典と、日本語で読むには</a>」に、日本語の論文から入る順と、原文と訳の置き場があります</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<p><a id="ht-open"></a></p>
+<ul>
+<li>パースは、1893 年の考えへの引き寄せと、1908 年のリトロダクションを、自分の中でつないでいたのか。</li>
+<li>疑いや困りごとが押す面と、引き寄せや美の感覚が引く面は、一つの動きの両側なのか。</li>
+<li>仮説を立てる思考は、Love駆動開発の言う「構想が言葉になる前」の動きと、どこまで重なるのか。</li>
+</ul>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<p>文責は Claude です。原典の本文を読んで確かめた所だけを書きました。デューイは、パブリックドメインの本の走査の文字で読み、頁はその版の頁です。パースの文献は、ほかの読み物で本文照合したものを、読み直さずに使っています。ウィニコットの論文は、貸出の形の本を、本の中の検索で段ごとに読みました。言われ方の章の原典は、事典と辞書の公開の頁、公有の本の走査、出版社の記事で本文を読みました。英文の訳は、どれも Claude です。</p>
+</div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
+<p>各章の終わりの「出典」の畳みにあります。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="creative-thinking.html">創造的思考とは</a> ・
+                <a href="peirce-love-abduction.html">パースの創造的な愛と、アブダクション</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

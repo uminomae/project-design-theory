@@ -35,6 +35,8 @@
     <meta name="pd-knowledge-authorship" content="claude-request">
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="ext-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>C4 モデルとは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/c4-model.html">
     <link rel="icon" href="../favicon.ico">
@@ -49,7 +51,7 @@
     <meta name="twitter:title" content="C4 モデルとは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-17">
-    <meta property="article:modified_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -70,7 +72,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "C4 モデル", "url": "https://uminomae.github.io/project-design-theory/reader/c4-model.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-17",
-          "dateModified": "2026-12-17",
+          "dateModified": "2026-12-18",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "C4 モデル"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -94,20 +96,20 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-17<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
-                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/c4-model/READER-c4-model.md">GitHub の原稿</a>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/c4-model/READER-c4-model.md">GitHub の原稿</a><br>
+                注記：まだ部品の多くが工事中のページです。
             </div>
             <header class="reader-hero">
-                <h1>C4 モデルとは <span class="reader-version" data-reader-version="1.013" title="版。直すたびに 0.001 上がります">ver. 1.013</span></h1>
+                <h1>C4 モデルとは <span class="reader-version" data-reader-version="1.019" title="版。直すたびに 0.001 上がります">ver. 1.019</span></h1>
                 <p class="reader-subtitle">ソフトウェアの作りを、段に分けて図にする方法</p>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="c4m-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>ソフトウェアの作りを図にすると、箱と線が並ぶだけの、読み方の分からない図になりがちです。C4 モデルは、それを避けるために、作りを細かさの違う段に分けて、段ごとに図を描く方法です。</p>
 <p>このサイトも、ページがどこに置かれ、何に入り、どこで動くかを描くのに、この方法を借りています。その当てはめは「<a href="site-c4.html">C4 で見る：何が何に入り、どこで動くか</a>」にあります。ここでは、C4 モデルという語そのものを見ます。</p>
-<p>🚧 まだ部品の多くが工事中のページです。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -122,12 +124,11 @@
 
 <ul>
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
-<li>ページの種類（ナレッジタイプ）：概念ページ（class の印）</li>
+<li>ページの種類（ナレッジタイプ）：外部ライブラリ（ext-lib）</li>
 <li>クラス：「C4 モデル」</li>
 <li>何の一種か（汎化）：「設計の図の描き方」</li>
 <li>性質（属性）：「段の分け方」「描き方」「記号」「狙い」「補う図」「勧めること」</li>
 <li>つながり（関連）：「C4 で見る」</li>
-<li>制約：「論の中身を描く図と読まない」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
@@ -137,41 +138,41 @@
 <p class="fig-title"><b>C4 モデルのクラス図</b> <a class="info-i" href="#fig-c4-model-definition-props" aria-label="C4 モデルのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-c4-model-definition" data-zoom data-zoom-title="C4 モデルのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 608" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に C4 モデルの Class（段の分け方・描き方・記号・狙い・補う図・勧めること）があり、一般の語「設計の図の描き方」の下位に立ちます。このサイトの「C4 で見る」とのつながりの線と、論の中身を描く図と読まないという制約の注があります。">
-<rect width="1200" height="608" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 542" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に C4 モデルの Class（段の分け方・描き方・記号・狙い・補う図・勧めること）があり、一般の語「設計の図の描き方」の下位に立ちます。このサイトの「C4 で見る」とのつながりの線と、論の中身を描く図と読まないという制約の注があります。">
+<rect width="1200" height="542" fill="#ffffff"/>
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
 <text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">設計の図の描き方</text>
-<rect x="300.0" y="170" width="600" height="282" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="192" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ</text>
-<text x="600" y="224" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">C4 モデル</text>
-<line x1="300.0" y1="238" x2="900.0" y2="238" stroke="#2e3a6e" stroke-width="2"/>
-<text x="318.0" y="268" font-size="19" text-anchor="start" fill="#0f172a">段の分け方：system・container・component・code</text>
-<text x="318.0" y="302" font-size="19" text-anchor="start" fill="#0f172a">描き方：段ごとに図を描く</text>
-<text x="318.0" y="336" font-size="19" text-anchor="start" fill="#0f172a">記号：決まった記号を求めない</text>
-<text x="318.0" y="370" font-size="19" text-anchor="start" fill="#0f172a">狙い：設計の図の成熟の度合いを上げる</text>
-<text x="318.0" y="404" font-size="19" text-anchor="start" fill="#0f172a">補う図：landscape・dynamic・deployment</text>
-<text x="318.0" y="438" font-size="19" text-anchor="start" fill="#0f172a">勧めること：題と凡例・要素の型・技術を書く</text>
-<polyline points="600,170 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="616" y="138" font-size="16" text-anchor="start" fill="#334155">ソフトウェアの設計を図にする方法</text>
+<rect x="300.0" y="190" width="600" height="282" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="234" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">C4 モデル</text>
+<rect x="300.0" y="112" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="137" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="375.0,150 375.0,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M367.0,174.0 L375.0,190 L383.0,174.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="385.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="300.0" y1="258" x2="900.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
+<text x="318.0" y="288" font-size="19" text-anchor="start" fill="#0f172a">段の分け方：system・container・component・code</text>
+<text x="318.0" y="322" font-size="19" text-anchor="start" fill="#0f172a">描き方：段ごとに図を描く</text>
+<text x="318.0" y="356" font-size="19" text-anchor="start" fill="#0f172a">記号：決まった記号を求めない</text>
+<text x="318.0" y="390" font-size="19" text-anchor="start" fill="#0f172a">狙い：設計の図の成熟の度合いを上げる</text>
+<text x="318.0" y="424" font-size="19" text-anchor="start" fill="#0f172a">補う図：landscape・dynamic・deployment</text>
+<text x="318.0" y="458" font-size="19" text-anchor="start" fill="#0f172a">勧めること：題と凡例・要素の型・技術を書く</text>
+<polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">ソフトウェアの設計を図にする方法</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">C4 で見る</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">LLM に入れる repo を描く</text>
-<polyline points="270,73.0 300.0,184" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 300.0,204" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="955.0" y="40" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1067.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1067.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
-<polyline points="900.0,194 915.0,194 915.0,68 939.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,68 L939.0,76.0 L939.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="900.0,214 915.0,214 915.0,68 939.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,68 L939.0,76.0 L939.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172.0" y="116" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <rect x="955.0" y="140" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1067.0" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1067.0" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
-<polyline points="900.0,194 915.0,194 915.0,168 939.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,168 L939.0,176.0 L939.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="900.0,214 915.0,214 915.0,168 939.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,168 L939.0,176.0 L939.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172.0" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="923.0" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<rect x="20" y="532" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="566" font-size="17" text-anchor="start" fill="#0f172a">{論の中身を描く図と読まない}</text>
-<polyline points="900.0,432 1192,432 1192,560.0 1180,560.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>C4 モデルを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -200,7 +201,16 @@
 </div></details><details class="sec" id="c4-モデルの陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">C4 モデルの陰に隠れる細かな事柄</h2></summary><div class="secbody">
 
 
-<div><p>C4 モデルは、次の部品を想定しています。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>部品</th><th>何か</th><th>出典</th></tr><tr><td data-label="部品">段になった抽象</td><td data-label="何か">software system → container → component → code。人（person）が software system を使う</td><td data-label="出典"><a href="https://c4model.com/abstractions">/abstractions</a></td></tr><tr><td data-label="部品">段になった図</td><td data-label="何か">四つの段に合わせた四つの図。名の C4 は context・containers・components・code から</td><td data-label="出典"><a href="https://c4model.com/diagrams">/diagrams</a></td></tr><tr><td data-label="部品">補う図</td><td data-label="何か">system landscape・dynamic・deployment の三つ</td><td data-label="出典"><a href="https://c4model.com/diagrams">/diagrams</a></td></tr><tr><td data-label="部品">記号によらない</td><td data-label="何か">決まった記号を求めない。ただし、図ごとに題と凡例を付け、要素の型を明示し、線は一方向の関係にし、container と component には技術を書く、を勧める</td><td data-label="出典"><a href="https://c4model.com/diagrams/notation">/diagrams/notation</a></td></tr><tr><td data-label="部品">抽象を先に置く</td><td data-label="何か">公式のサイトは、C4 モデルを「abstraction-first」の図の描き方と呼ぶ</td><td data-label="出典"><a href="https://c4model.com/abstractions">/abstractions</a></td></tr></table></div></div><p>日本語は Claude の訳です。</p></div>
+<div><p>C4 モデルは、次の部品を想定しています。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>部品</th><th>何か</th><th>出典</th></tr><tr><td data-label="部品">段になった抽象</td><td data-label="何か">software system → container → component → code。人（person）が software system を使う</td><td data-label="出典"><a href="https://c4model.com/abstractions">/abstractions</a></td></tr><tr><td data-label="部品">段になった図</td><td data-label="何か">四つの段に合わせた四つの図。名の C4 は context・containers・components・code から（下の「図の種類と、すすめ」）</td><td data-label="出典"><a href="https://c4model.com/diagrams">/diagrams</a></td></tr><tr><td data-label="部品">補う図</td><td data-label="何か">system landscape・dynamic・deployment の三つ（下の「図の種類と、すすめ」）</td><td data-label="出典"><a href="https://c4model.com/diagrams">/diagrams</a></td></tr><tr><td data-label="部品">記号によらない</td><td data-label="何か">決まった記号を求めない（下の「拡張の考え」）</td><td data-label="出典"><a href="https://c4model.com/diagrams/notation">/diagrams/notation</a></td></tr><tr><td data-label="部品">抽象を先に置く</td><td data-label="何か">公式のサイトは、C4 モデルを「abstraction-first」の図の描き方と呼ぶ</td><td data-label="出典"><a href="https://c4model.com/abstractions">/abstractions</a></td></tr></table></div></div><p>段ごとの定義と、図の種類、公式のサイトが書く広げ方を、下に置きます。日本語は Claude の訳です。</p></div>
+
+<h3 id="段ごとの定義">段ごとの定義</h3>
+<div><p>公式のサイトは、抽象（abstraction）ごとに定義を置いています。段は software system・container・component・code の四つで、person は段ではなく、システムを使う側です。下の表の「短く」は、Claude の訳と要約です。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>抽象</th><th>定義（原文）</th><th>短く</th></tr><tr><td data-label="抽象"><code>person（使う人）</code></td><td data-label="定義（原文）">&quot;And people (actors, roles, personas, named individuals, etc) use the software systems that we build.&quot;（<a href="https://c4model.com/abstractions">/abstractions</a>）</td><td data-label="短く">段ではなく、作るシステムを使う側。役・人物像・名指しの人を含む</td></tr><tr><td data-label="抽象"><code>software system</code></td><td data-label="定義（原文）">&quot;A software system is the highest level of abstraction and describes something that delivers value to its users&quot;（<a href="https://c4model.com/abstractions/software-system">/abstractions/software-system</a>）</td><td data-label="短く">いちばん上の段。使う人に価値を届けるもの。一つの見方として、一つの開発チームが作り、持ち、責任を負うもの</td></tr><tr><td data-label="抽象"><code>container</code></td><td data-label="定義（原文）">&quot;A container is something that needs to be running in order for the overall software system to work.&quot;（<a href="https://c4model.com/abstractions/container">/abstractions/container</a>）/ &quot;In C4, a container is an application or a data store.&quot;（<a href="https://c4model.com/diagrams/container">/diagrams/container</a>）</td><td data-label="短く">システムが働くために動いている必要がある、アプリケーションかデータの置き場。Docker のことではない（<a href="https://c4model.com/abstractions/container">/abstractions/container</a>）</td></tr><tr><td data-label="抽象"><code>component</code></td><td data-label="定義（原文）">&quot;a component is a grouping of related functionality encapsulated behind a well-defined interface.&quot;（<a href="https://c4model.com/abstractions/component">/abstractions/component</a>）</td><td data-label="短く">関わり合う働きを、はっきりした窓口の裏にまとめたもの。別々には置けず、置く単位は container</td></tr><tr><td data-label="抽象"><code>code</code></td><td data-label="定義（原文）">&quot;components are made up of one or more code elements constructed with the basic building blocks of the programming language that you're using - classes, interfaces, enums, functions, objects, etc.&quot;（<a href="https://c4model.com/abstractions/code">/abstractions/code</a>）</td><td data-label="短く">component をつくる、プログラム言語の基本の部品</td></tr></table></div></div><p>person の定義は、抽象の頁（/abstractions）の一文から引きました。</p></div>
+
+<h3 id="図の種類とすすめ">図の種類と、すすめ</h3>
+<div><p>中心の四つの図と、補う三つの図に、公式のサイトは、範囲・描くこと・読み手と、どのチームにもすすめるかを書いています。表は Claude の訳と要約です。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>図</th><th>範囲</th><th>描くこと</th><th>読み手</th><th>C4 のすすめ</th></tr><tr><td data-label="図">system context</td><td data-label="範囲">一つのシステム</td><td data-label="描くこと">システムを真ん中の箱にし、使う人とつながるシステムで囲む</td><td data-label="読み手">技術の人もそうでない人も、全員</td><td data-label="C4 のすすめ">すすめる</td></tr><tr><td data-label="図">container</td><td data-label="範囲">一つのシステム</td><td data-label="描くこと">システムの境の中へ寄り、container を描く</td><td data-label="読み手">技術の人</td><td data-label="C4 のすすめ">すすめる</td></tr><tr><td data-label="図">component</td><td data-label="範囲">一つの container</td><td data-label="描くこと">container の中の component を描く</td><td data-label="読み手">設計者と開発者</td><td data-label="C4 のすすめ">役に立つときだけ</td></tr><tr><td data-label="図">code</td><td data-label="範囲">一つの component</td><td data-label="描くこと">component がコードでどう作られているか</td><td data-label="読み手">設計者と開発者</td><td data-label="C4 のすすめ">すすめない（道具で出せる）</td></tr><tr><td data-label="図">system landscape</td><td data-label="範囲">組織など</td><td data-label="描くこと">組織の中の使う人とシステム</td><td data-label="読み手">全員</td><td data-label="C4 のすすめ">すすめる。とくに大きな組織に</td></tr><tr><td data-label="図">dynamic</td><td data-label="範囲">一つの機能や流れ</td><td data-label="描くこと">動くときのやり取り</td><td data-label="読み手">全員</td><td data-label="C4 のすすめ">すすめない。込み入ったやり取りや、目立つ・繰り返す型を見せるときに限って、控えめに</td></tr><tr><td data-label="図">deployment</td><td data-label="範囲">一つの置き先の環境</td><td data-label="描くこと">システムと container の実体が、どの置き先で動くか</td><td data-label="読み手">技術の人</td><td data-label="C4 のすすめ">すすめる</td></tr></table></div></div><p>出典：<a href="https://c4model.com/diagrams">/diagrams</a> と、各図の頁（<a href="https://c4model.com/diagrams/system-context">system-context</a>・<a href="https://c4model.com/diagrams/container">container</a>・<a href="https://c4model.com/diagrams/component">component</a>・<a href="https://c4model.com/diagrams/code">code</a>・<a href="https://c4model.com/diagrams/system-landscape">system-landscape</a>・<a href="https://c4model.com/diagrams/dynamic">dynamic</a>・<a href="https://c4model.com/diagrams/deployment">deployment</a>）。C4 は、たいていのチームには system context と container の図で足りる、と書きます（原文："the system context and container diagrams are sufficient for most software development teams."・<a href="https://c4model.com/diagrams">/diagrams</a>）。</p></div>
+
+<h3 id="拡張の考え">拡張の考え</h3>
+<div><p>読んだ公式のページ（下の四つの出典）には、UML のプロファイルのような決まった拡張の仕組みは見当たりません。それらのページが書くのは次の四つです。</p><ul><li>段の語は替えてよい。ただし皆がはっきり分かるようにする："Feel free to modify the terminology that you use to describe software architecture at different levels of abstraction. Just make sure that everybody explicitly understands it."（<a href="https://c4model.com/abstractions/faq">/abstractions/faq</a>）</li><li>本当に要るなら、段を足してよい。ただし上級の手として扱い、足した段を正確に定義しないと、語の不正確さから場当たりの段を描いた図に戻る（<a href="https://c4model.com/abstractions/faq">/abstractions/faq</a>）。</li><li>C4 が描くのは、システムをつくる静的な構造。ほかの面は、UML・ER 図などで補う（<a href="https://c4model.com/faq">/faq</a>）。ライブラリや枠組みを文書にするなら UML のようなもののほうがよいかもしれない、とも書く。</li><li>記号は決まっていない。色も自由。ただし、どの図にも凡例を付け、要素の型を明示する（<a href="https://c4model.com/diagrams/notation">/diagrams/notation</a>）。</li></ul><p>日本語は Claude の訳です。</p></div>
 
 </div></details><details class="sec" id="c4-モデルを一旦どう定義するか" open><summary><h2 class="sec-h2">C4 モデルを、一旦どう定義するか</h2></summary><div class="secbody">
 
@@ -232,10 +242,10 @@
 
 <p>🚧 工事中</p>
 </div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
-<div><p>名・作られた目的・部品は、公式のサイト c4model.com の六つのページ（トップ・問いと答え・導入・抽象・図・記号）の本文を開いて照らしました（2026-12-17）。日本語は Claude の訳です。文責は Claude です。</p></div>
+<div><p>名・作られた目的・部品は、公式のサイト c4model.com の六つのページ（トップ・問いと答え・導入・抽象・図・記号）の本文を開いて照らしました（2026-12-17）。段ごとの定義・図の種類・拡張の考えは、当てはめのページ「C4 で見る」から移し、段ごとの抽象の頁・図ごとの頁・抽象の問いと答えの頁を開いて照らし直しました（2026-12-18）。日本語は Claude の訳です。文責は Claude です。</p></div>
 
 </div></details><details class="sec" id="出典"><summary><h2 class="sec-h2">出典</h2></summary><div class="secbody">
-<div><ul><li>Simon Brown. C4 model（公式のサイト）. <a href="https://c4model.com/">https://c4model.com/</a>（トップ）・<a href="https://c4model.com/faq">/faq</a>・<a href="https://c4model.com/introduction">/introduction</a>・<a href="https://c4model.com/abstractions">/abstractions</a>・<a href="https://c4model.com/diagrams">/diagrams</a>・<a href="https://c4model.com/diagrams/notation">/diagrams/notation</a>（2026-12-17 に読んだ）</li></ul></div>
+<div><ul><li>Simon Brown. C4 model（公式のサイト）. <a href="https://c4model.com/">https://c4model.com/</a>（トップ）・<a href="https://c4model.com/faq">/faq</a>・<a href="https://c4model.com/introduction">/introduction</a>・<a href="https://c4model.com/abstractions">/abstractions</a>・<a href="https://c4model.com/diagrams">/diagrams</a>・<a href="https://c4model.com/diagrams/notation">/diagrams/notation</a>（2026-12-17 に読んだ）。段ごとの頁 <a href="https://c4model.com/abstractions/software-system">/abstractions/software-system</a>・<a href="https://c4model.com/abstractions/container">/abstractions/container</a>・<a href="https://c4model.com/abstractions/component">/abstractions/component</a>・<a href="https://c4model.com/abstractions/code">/abstractions/code</a>・<a href="https://c4model.com/abstractions/faq">/abstractions/faq</a>、図ごとの頁 <a href="https://c4model.com/diagrams/system-context">system-context</a>・<a href="https://c4model.com/diagrams/container">container</a>・<a href="https://c4model.com/diagrams/component">component</a>・<a href="https://c4model.com/diagrams/code">code</a>・<a href="https://c4model.com/diagrams/system-landscape">system-landscape</a>・<a href="https://c4model.com/diagrams/dynamic">dynamic</a>・<a href="https://c4model.com/diagrams/deployment">deployment</a>（2026-12-18 に読んだ）</li></ul></div>
 </div></details>
             </article>
             <footer class="reader-footer">

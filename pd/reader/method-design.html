@@ -36,6 +36,8 @@
     <meta name="pd-knowledge-authorship" content="claude-request">
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="pjdhiro：「プロジェクトデザインの中の、進め方のデザイン」「手法は、どんな流れで出てきたか」「一つの型で選ばず、組み合わせる」が理解のための説明。「状況を見立てる」の環境の側・人の側・合意・進み具合の測り方が、読み手が見立てるときに見る所のやり方。内側の topic：pdPractice（状況を見立てる）">
     <meta name="robots" content="noindex">
     <title>プロジェクトの進め方をデザインする — どの管理手法を採るか | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/method-design.html">
@@ -50,7 +52,7 @@
     <meta name="twitter:title" content="プロジェクトの進め方をデザインする — どの管理手法を採るか">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-06">
-    <meta property="article:modified_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -70,7 +72,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/method-design.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-06",
-          "dateModified": "2026-12-14",
+          "dateModified": "2026-12-18",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "プロジェクトマネジメントの手法"}, {"@type": "Thing", "name": "状況に合わせた進め方の選び方"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -95,13 +97,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-14<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-10・<a href="https://github.com/uminomae/project-design-theory/blob/88aeca2a8c71ae944f18a1226d2d08724aa1ab99/pd/knowledge/research/flow-patterns/READER-method-design.md">ver. 1.008</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/flow-patterns/READER-method-design.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトの進め方をデザインする <span class="reader-version" data-reader-version="1.031" title="版。直すたびに 0.001 上がります">ver. 1.031</span></h1>
+                <h1>プロジェクトの進め方をデザインする <span class="reader-version" data-reader-version="1.034" title="版。直すたびに 0.001 上がります">ver. 1.034</span></h1>
                 <p class="reader-subtitle">どの管理手法を採るか</p>
             </header>
             <article class="reader-article prose-block">
@@ -167,7 +169,7 @@
 <p>プロジェクトの手法の論文は、大まかに三つの括りで眺めると見通しやすくなります。括りは、このページと「<a href="method-conditions.html">プロジェクト手法の適用条件</a>」のページが探しやすくするために置いたもので、論文の分け方ではありません。手法の名をクリックすると、その手法の一件が小窓で開きます。</p>
 <ul>
 <li><strong>計画を先に立てる</strong>：作業の順と日程を先に決め、計画から外れたときに手を打つ側です。<a href="method-conditions.html#md-cpm" data-peek-remote>CPM</a>（1959 年）や、ウォーターフォールの元と言われる<a href="method-conditions.html#md-royce" data-peek-remote>ロイスの論文</a>（1970 年）、<a href="method-conditions.html#md-ccpm" data-peek-remote>クリティカルチェーン</a>があります。</li>
-<li><strong>くり返して少しずつ作る</strong>：短い反復ごとに、または作業を少しずつ流しながら、作り、確かめ、直す側です。<a href="method-conditions.html#md-iid" data-peek-remote>反復と増分の開発</a>、<a href="method-conditions.html#md-agile" data-peek-remote>アジャイルの手法</a>（<a href="method-conditions.html#md-xp" data-peek-remote>XP</a>・<a href="method-conditions.html#md-scrum" data-peek-remote>スクラム</a>）や、<a href="method-conditions.html#md-kanban" data-peek-remote>カンバン</a>・<a href="method-conditions.html#md-lean" data-peek-remote>リーン</a>があります。</li>
+<li><strong>くり返して少しずつ作る</strong>：短い反復ごとに、または作業を少しずつ流しながら、作り、確かめ、直す側です。<a href="method-conditions.html#md-iid" data-peek-remote>反復と増分の開発</a>、<a href="method-conditions.html#md-agile" data-peek-remote>アジャイルの手法</a>（<a href="method-conditions.html#md-xp" data-peek-remote>XP</a>・<a href="method-conditions.html#md-scrum" data-peek-remote>スクラム</a>）や、<a href="method-conditions.html#md-kanban" data-peek-remote>カンバン</a>・<a href="method-conditions.html#md-lean" data-peek-remote>リーン</a>があります。アジャイルの語とスクラムの名の来歴は、概念ページ「<a href="agile.html">アジャイルとは</a>」で見ています。</li>
 <li><strong>環境に合わせて選び、組み合わせる</strong>：どの型にも合う場があると見て、状況から選び、混ぜる側です。<a href="method-conditions.html#md-wicked" data-peek-remote>厄介な問題</a>（1973 年）、<a href="method-conditions.html#md-homeground" data-peek-remote>合う場で選ぶ見方</a>（2002 年）、<a href="method-conditions.html#md-cynefin" data-peek-remote>カネヴィン</a>（2003 年）、<a href="method-conditions.html#md-hybrid" data-peek-remote>ハイブリッド</a>があります。</li>
 </ul>
 <p>三つの括りは、古い順に入れ替わってきたものではありません。くり返しの工夫の<a href="method-conditions.html#md-iid-root" data-peek-remote>根は 1930 年代</a>にあり、ロイスも、要の所を<a href="method-conditions.html#md-royce-twice" data-peek-remote>二度作ること</a>を勧めていました。カーツとスノーデンは、状況の領域のどれも<a href="method-conditions.html#md-cynefin-none" data-peek-remote>ほかより望ましくはない</a>と書いています。後から出た手法ほど良い、とは読めません。</p>

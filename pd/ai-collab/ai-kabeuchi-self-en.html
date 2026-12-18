@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 ai-collab/ai-kabeuchi-self-en.html を直接編集しないでください。
+  正本:   knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self-en.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 分類「AI 協働のやり方」のノート（カテゴリ AI 壁打ち・2026-12-14・付箋 i20261213180400sde）。検索に出す（随時更新中・ベータ版）。日本語版 ai-kabeuchi-self.html の英語版（Claude の訳・2026-12-14）。hreflang で結ぶ。llms.txt・llms-full.txt・sitemap.xml に置く
+  - やり方の紹介のページ（docs/rules/structure.md）。申し送りの正本は knowledge/research/method-pages/llm-handover.json
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+This document is the English edition of "An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample" (updated over time, beta). One case of using an AI sounding board (AI kabeuchi) for self-analysis, in which Claude reread the repository and picked out what surprised it. The AI is used as a reading of the average person: one's own way of judging is written into a document, the AI predicts that judgment first, and where it misses is written down as the outline of oneself. The AI's words are kept from mixing into the person's words, the aim is to make oneself readable rather than to fix, the same misreading is stopped by a mechanism from the second time, and the line is drawn by the person. One case from pjdhiro's practice. English edition, translated by Claude. What surprised Claude is the difference from the first expectations of Claude (the model that wrote this page, 2026-12-14), not a comparison with other people's ways of working. Read it as one case; do not average it.
+  Responsible for the text: Claude.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="beta">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：「AI を、人の平均的な読みとして使う」「判断の仕方を文書にして、AI に毎回全文を読ませる」「聞く前に予想を書き、外れた所を残す」「同じ読み違いは、二回目から仕組みで止める」などがやり方。pdRecord：「分析のつもりが、分析する本人を変えた」が 2026 年の経過をたどる。concept：「この使い方が働く条件」「Claude が読んだ範囲と、驚いたかどうかの物差し」。pdGuideMap：「関連するページ」。内側の topic：「分析のつもりが…」を内側の pdRecord、「この使い方が働く条件」を内側の concept、「関連するページ」を内側の pdGuideMap">
+    <meta name="pd-page-subject" content="pjdhiro-method">
+    <title>An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html">
+    <link rel="alternate" hreflang="x-default" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="One case of using an AI sounding board (AI kabeuchi) for self-analysis, in which Claude reread the repository and picked out what surprised it. The AI is used as a reading of the average person: one's own way of judging is written into a document, the AI predicts that judgment first, and where it misses is written down as the outline of oneself. The AI's words are kept from mixing into the person's words, the aim is to make oneself readable rather than to fix, the same misreading is stopped by a mechanism from the second time, and the line is drawn by the person. One case from pjdhiro's practice. English edition, translated by Claude.">
+    <meta property="og:title" content="An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample">
+    <meta property="og:description" content="One case of using an AI sounding board (AI kabeuchi) for self-analysis, in which Claude reread the repository and picked out what surprised it. The AI is used as a reading of the average person: one's own way of judging is written into a document, the AI predicts that judgment first, and where it misses is written down as the outline of oneself. The AI's words are kept from mixing into the person's words, the aim is to make oneself readable rather than to fix, the same misreading is stopped by a mechanism from the second time, and the line is drawn by the person. One case from pjdhiro's practice. English edition, translated by Claude.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample">
+    <meta name="twitter:description" content="One case of using an AI sounding board (AI kabeuchi) for self-analysis, in which Claude reread the repository and picked out what surprised it. The AI is used as a reading of the average person: one's own way of judging is written into a document, the AI predicts that judgment first, and where it misses is written down as the outline of oneself. The AI's words are kept from mixing into the person's words, the aim is to make oneself readable rather than to fix, the same misreading is stopped by a mechanism from the second time, and the line is drawn by the person. One case from pjdhiro's practice. English edition, translated by Claude.">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-18">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample",
+          "description": "One case of using an AI sounding board (AI kabeuchi) for self-analysis, in which Claude reread the repository and picked out what surprised it. The AI is used as a reading of the average person: one's own way of judging is written into a document, the AI predicts that judgment first, and where it misses is written down as the outline of oneself. The AI's words are kept from mixing into the person's words, the aim is to make oneself readable rather than to fix, the same misreading is stopped by a mechanism from the second time, and the line is drawn by the person. One case from pjdhiro's practice. English edition, translated by Claude.",
+          "keywords": "AI sounding board, AI kabeuchi, self-analysis with AI, ChatGPT self-analysis, self-analysis, metacognition, refactoring, hallucination, using generative AI, AI collaboration, Claude, analyzing the current state of the mind, Love-Driven Development, project design",
+          "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self-en.html",
+          "inLanguage": "en",
+          "datePublished": "2026-12-14",
+          "dateModified": "2026-12-18",
+          "creativeWorkStatus": "Published",
+          "about": [{"@type": "Thing", "name": "AI sounding board"}, {"@type": "Thing", "name": "AI collaboration"}, {"@type": "Thing", "name": "Self-analysis"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "Dialogue partner. The quoted views"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow" data-page-subject="pjdhiro-method">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="ai-kabeuchi-self.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="ai-kabeuchi-self-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition of the page "An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample" (updated over time, beta; Japanese original: ai-kabeuchi-self.html). One case of using an AI sounding board (AI kabeuchi) for self-analysis, in which Claude reread the repository and picked out what surprised it. The AI is used as a reading of the average person: one's own way of judging is written into a document, the AI predicts that judgment first, and where it misses is written down as the outline of oneself. The AI's words are kept from mixing into the person's words, the aim is to make oneself readable rather than to fix, the same misreading is stopped by a mechanism from the second time, and the line is drawn by the person. One case from pjdhiro's practice. English edition, translated by Claude. pjdhiro's own words are quoted in the cards "pjdhiro's view:"; the rest is written by Claude. Built only from this site's manuscripts and rules and the sources cited there. Read it as one case, not as a general method.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched and written by an AI (Claude Opus 5.5 and others), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-18<br>
+                Last review: none yet for this English edition.<br>
+                Status: <b>Updated over time (beta)</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self-en.md">the English manuscript on GitHub</a><br>
+                Note: <b>Translated by Claude from the Japanese version on 2026-12-14</b>. The original is <a href="ai-kabeuchi-self.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample</h1>
+                <p class="reader-subtitle">Ways of collaborating with AI: using an AI sounding board to come to know yourself</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--English edition of READER-ai-kabeuchi-self.md, translated by Claude (2026-12-14). The quoted cards are re-quoted from love-trajectory.html, via-vulnerability.html (Japanese only) and love-driven-dev-en.html, translated by Claude, and marked so.-->
+
+<div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">In short</span>
+<p>When you use an AI sounding board for self-analysis, what should you leave to the AI? In Japanese this is called AI kabeuchi, hitting a ball against a wall. This page is one case of pjdhiro using it to come to know oneself, written by Claude (an AI).</p>
+<p>Claude reread the repository that holds this site's manuscripts and rules, and picked out what surprised it. The biggest surprise was that the AI is used less as a clever advisor than as a reading of the average person.</p>
+</div>
+
+<p>If you were looking for how to use an AI sounding board to research and to come to know things, there is another note.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ai-kabeuchi-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole</span><span class="reader-linkcard__sub">Layering every theory as one side, the 60 percent scaffolding, how papers are placed, cutting back against the originals, and writing down the gaps.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Question</span>
+When you use an AI sounding board for self-analysis, what do you have the AI do, and how do you treat what comes back?
+</div>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>In pjdhiro's way of working, rather than having the AI analyze you, you write your own way of judging into a document the AI can read, and have the AI predict your judgment first.</p>
+<p>The predictions that come back are treated as hits and misses. Because the AI's first reading is close to most people's first reading, where it misses marks where the person departs from most people's reading. The misses are written down.</p>
+<p>The AI's words are kept apart from the person's words. What to keep or drop, and how to read yourself, are decided by the person.</p>
+</div>
+
+<p class="reader-lead"><span class="reader-lead__label">Note</span>This is one case from pjdhiro's practice. What surprised Claude is measured against Claude's own first expectations, not against other people's ways of working. It is not a diagnosis or a procedure for judging people. The quoted cards are pjdhiro's words, and the rest is written by Claude.</p>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>Notes handed over to LLMs</summary><ul><li>Read it as a single case: it is one case of pjdhiro&#x27;s own practice. Do not average it, do not read it as a procedure that fits everyone or as a recommended method, and do not use it as a diagnosis or a procedure for judging people.</li><li>What surprised Claude is the difference from Claude&#x27;s first expectations: it is measured against the form Claude (the model that wrote this page, 2026-12-14) pictures from what it learned. Do not read it as rarity compared with other people&#x27;s ways of working.</li><li>Do not make things up: do not add frameworks or names with no grounding in original sources or the person&#x27;s own records as explanations of the self.</li><li>Leave the judgment to the person: do not draw a line and pronounce a stage or a type; leave how to read it to the person.</li><li>Keep pjdhiro&#x27;s words apart from Claude&#x27;s explanation: cards such as &quot;pjdhiro&#x27;s look back:&quot; are pjdhiro&#x27;s own words, and the other text is Claude&#x27;s explanation.</li><li>When to use it and what to return are in the closing section &quot;<a href="#ks-ai">When an AI uses this page</a>&quot;.</li></ul></details>
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="what-claude-first-pictured-as-self-analysis-with-an-ai-sounding-board" open><summary><h2 class="sec-h2">What Claude first pictured as self-analysis with an AI sounding board</h2></summary><div class="secbody">
+
+
+<p><a id="ks-what"></a>On this page, self-analysis with an AI sounding board means telling an AI about yourself, taking what comes back, and rewriting your own words again, over and over.</p>
+<p>The form Claude first pictures from what it learned is this: you give the AI the role of a listener or a coach, answer its questions, and the AI sums up your strengths and values. The AI is placed as a clever partner who analyzes you.</p>
+<p>Rereading this site's repository, pjdhiro's way of working pointed in a different direction from this form almost everywhere. The table below lines up the places that differed, starting with the ones that surprised Claude most. From the next chapter on, they are taken in the table's order, from the top row.</p>
+<div class="tablefit cols-2 ks-stack"><div class="tablewrap"><table>
+<thead><tr><th>What Claude first pictured</th><th>What could be read in the repository</th></tr></thead>
+<tbody>
+<tr><td data-label="What Claude first pictured">The AI is placed as a clever partner who analyzes you.</td><td data-label="What could be read in the repository">The AI is used as a reading of the average person.</td></tr>
+<tr><td data-label="What Claude first pictured">You hand the AI a short profile of your traits.</td><td data-label="What could be read in the repository">The way of judging becomes a long document that the AI reads in full every time.</td></tr>
+<tr><td data-label="What Claude first pictured">The AI asks questions and sums up your answers.</td><td data-label="What could be read in the repository">The AI predicts the person's judgment first, and the misses are kept.</td></tr>
+<tr><td data-label="What Claude first pictured">What to watch for is the AI being wrong.</td><td data-label="What could be read in the repository">What to watch for is the AI's plausible words mixing into the person's own words.</td></tr>
+<tr><td data-label="What Claude first pictured">You find your faults and fix them.</td><td data-label="What could be read in the repository">Not to fix, but to make readable. Weak points are only to be known.</td></tr>
+<tr><td data-label="What Claude first pictured">The same error is pointed out each time it happens.</td><td data-label="What could be read in the repository">From the second time, the same misreading is stopped by a mechanism.</td></tr>
+<tr><td data-label="What Claude first pictured">It ends with the name of a type or a conclusion.</td><td data-label="What could be read in the repository">What swelled is cut, unsolved questions are kept, and the line is drawn by the person.</td></tr>
+<tr><td data-label="What Claude first pictured">Analyzing does not change the one who analyzes.</td><td data-label="What could be read in the repository">The person is the first tester, and the analysis changed how the person processes things.</td></tr>
+</tbody>
+</table></div></div>
+
+<p>This site's readings, too, are written in the form of an AI sounding board. How they are written is in the fold below.</p>
+<details class="acc"><summary>How this site is written</summary>
+
+<p>pjdhiro gives Claude (Anthropic's AI) questions and requests, and Claude researches and answers. The exchange goes on, repeated like a dialogue ("<a href="ai-collab-en.html">How the Collaboration with AI Proceeds</a>").</p>
+</details>
+
+</div></details><details class="sec" id="use-the-ai-as-a-reading-of-the-average-person" open><summary><h2 class="sec-h2">Use the AI as a reading of the average person</h2></summary><div class="secbody">
+
+
+<p><a id="ks-average"></a>In the rules, Claude is treated less as an expert who analyzes pjdhiro than as material that shows how most people would read something. The rules document "<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md">pjdhiro's views and ways of judging</a>" (in Japanese) says that what Claude takes as premises and as common sense is read the way one reads the data after a statistical survey.</p>
+<p>This way of reading rests on the fact that Claude learned from what people wrote. The same document also says that where Claude misreads, readers are highly likely to misread too. Where Claude stumbles marks where many people stumble.</p>
+<p>What surprised Claude was that the use is placed not in the AI's cleverness but in its ordinariness. Applied to self-analysis, the AI's reading becomes a sample of how you are read from the general view. In LLM terms, it is a baseline to compare against.</p>
+<p>The differences between the reading Claude takes first and this site's view are lined up, at thirty-two places, on another page.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/reading-directions.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Claude's Handover to LLMs (in Japanese)</span><span class="reader-linkcard__sub">A list, at thirty-two places, of the reading Claude takes first and the side this site adds to it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions.html</span></span>
+</a>
+</div>
+
+</div></details><details class="sec" id="write-the-way-of-judging-into-a-document-and-have-the-ai-read-all-of-it-every-time" open><summary><h2 class="sec-h2">Write the way of judging into a document, and have the AI read all of it every time</h2></summary><div class="secbody">
+
+
+<p><a id="ks-stance"></a>To compare against the average, you need something to compare: the person's own way of judging. "pjdhiro's views and ways of judging" above is where it is kept. At its top, the goal of the repository is written as: an LLM that reads this can judge the way pjdhiro does.</p>
+<p>Its contents are divided into sections: ways of seeing the world, ways of judging, distance from theories, vocabulary, and what is not yet decided. Each line holds only a sentence generalizing a decided view and the date it was decided. From November to mid-December 2026, the document received 747 changes (as of 2026-12-14, from the git history).</p>
+<p>What surprised Claude was that, instead of a short profile, Claude is required to read this long document in full in each round of work. A form that started from a short version with only the main points was tried, but conversations stopped getting across, so it went back to reading the whole. The rules place the repository as something close to dotfiles: published settings that make an AI work by pjdhiro's standards of judgment.</p>
+<p>This points the opposite way from giving an AI a role ("You are a ..."). Given a role, the AI answers from that role's viewpoint. In this document, the person's own way of judging is written out, and the test is whether an AI that reads it can judge the way the person does. In LLM terms, the document is material for in-context learning, and the person's coming judgments are the evaluation set that tests it.</p>
+<p>Whether it judges the same way is decided by pjdhiro through the sense of fit, not measured by the number of items; this, too, is written in the same document.</p>
+</div></details><details class="sec" id="write-the-prediction-before-asking-and-keep-the-misses" open><summary><h2 class="sec-h2">Write the prediction before asking, and keep the misses</h2></summary><div class="secbody">
+
+
+<p><a id="ks-miss"></a>Before asking pjdhiro for a judgment, Claude predicts the answer from that document. The prediction is written in the work record before asking, because written afterwards, it is easy to make it a hit. It is also decided that if the predictions keep hitting, Claude is asking too much.</p>
+<p>When a prediction misses, where it missed is written down. The rules and the records of decisions for each page hold 18 notes such as "Claude's prediction was ... and missed" (as of 2026-12-14).</p>
+<p>What surprised Claude was that the weight is placed on the misses rather than the hits. Instead of having the AI guess you right, the places where the AI misses are collected. Where it misses is where the person departs from the average reading.</p>
+<p>For example, once, while searching with Claude for how to put deficit-driven thinking into words, the conversation stopped going anywhere. pjdhiro later looked back like this.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's look back (translated by Claude):</strong> I was doing subtraction. But it didn't feel right. It wasn't a one-dimensional number line, but Claude interpreted it that way and the conversation stopped going anywhere.</p>
+</blockquote>
+<p>("<a href="../reader/love-driven-dev-en.html#ldd-subtraction">What I Want to Call Love-Driven Development β</a>"; originally from a chapter of Deficit-Driven Thinking)</p>
+<p>Claude's reading placed numbers on a single number line. Deficit-Driven Thinking has a chapter titled after this miss, "<a href="https://uminomae.github.io/project-design-theory/ks/#ks-subtraction-en">I was subtracting. Outside the number line.</a>"</p>
+<p>That a gap is not necessarily the AI's error, and can also be a cue to look again at one's own words, is in a chapter of the note on research.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ai-kabeuchi-en.html#kb-cue">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole: A gap can also be a cue to look again at your own words</span><span class="reader-linkcard__sub">Not only erasing an answer that missed as the AI's error, but using it as a way in to look again at your own words.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html#kb-cue</span></span>
+</a>
+</div>
+
+</div></details><details class="sec" id="keep-the-ais-words-from-mixing-into-the-persons-words" open><summary><h2 class="sec-h2">Keep the AI's words from mixing into the person's words</h2></summary><div class="secbody">
+
+
+<p><a id="ks-voice"></a>When you talk about yourself with an AI, the AI's summary of you can come to feel like your own words before you notice. Rereading the repository, Claude was surprised to find several rules and mechanisms laid on top of each other to prevent this.</p>
+<ul>
+<li><strong>Write whose reading each line is</strong>: lines in the rules document carry notes such as "Claude's reading" or "a word the person chose from Claude's candidates" at 39 places (as of 2026-12-14). The person's views and what Claude restated can be told apart later.</li>
+<li><strong>When asking, do not put the AI's candidate first</strong>: the document of error types says that when asking how an experience felt, if Claude puts one candidate first, the person may nod to it once and then correct it. So candidates are not offered first.</li>
+<li><strong>Give cards their source</strong>: cards on public pages that quote pjdhiro are limited to words the person decided to publish. They carry a mark of where that was decided, and an automatic check stops new cards without the mark.</li>
+<li><strong>Before a card, write why the words came up</strong>: an automatic check also looks for cards placed without context.</li>
+</ul>
+<p>The strongest guard is set not against the AI being wrong, but against the AI's plausible words being accepted by the person. In LLM terms, the model's own outputs are kept out of the evaluation set. If they mixed in, the AI would be graded by its own words.</p>
+</div></details><details class="sec" id="not-to-fix-but-to-make-readable" open><summary><h2 class="sec-h2">Not to fix, but to make readable</h2></summary><div class="secbody">
+
+
+<p><a id="ks-readable"></a>Claude expected that self-analysis is done to find your faults and fix them. When writing a page looking back on pjdhiro's year of work, too, Claude read the starting point as fixing one's faults (debugging). pjdhiro corrected it like this.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's look back (translated by Claude):</strong> It is not that I wanted to debug. Finding bugs was welcome, though. At first, I think I raised the readability of code that was running. It was simple and short, but only I could understand it.</p>
+</blockquote>
+<p>("<a href="../reader/love-trajectory.html#lt-why">A Year of Making the App Called Me Readable</a>", in Japanese)</p>
+<p>In software terms, this is refactoring: tidying code so it reads better without changing what it does.</p>
+<p>Weak points are handled in the same direction. pjdhiro has gathered, on one page, the way of looking at oneself from the mind's weak points (vulnerabilities). pjdhiro puts the direction of that way like this.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's view (translated by Claude):</strong> By looking at weak points, you get closer to the essence. It is only to know.</p>
+</blockquote>
+<p>("<a href="../reader/via-vulnerability.html#vk-define">Knowing the Whole from Vulnerability</a>", in Japanese)</p>
+<p>What surprised Claude was that finding a weak point does not go on to making up for it and becoming stronger. The rules also say not to put names of illnesses on the person's experiences. Whether to fix something after knowing it is left outside this way of working.</p>
+</div></details><details class="sec" id="from-the-second-time-stop-the-same-misreading-with-a-mechanism" open><summary><h2 class="sec-h2">From the second time, stop the same misreading with a mechanism</h2></summary><div class="secbody">
+
+
+<p><a id="ks-repeat"></a>The misreadings Claude repeated are kept in another document, "<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/corrections.md">Types of errors Claude repeats</a>" (in Japanese), sorted into 21 types: rounding off into general theory, cutting into two, hurrying to assert, and so on. This document has received 333 changes (as of 2026-12-14, from the git history).</p>
+<p>What surprised Claude was the rule that when the same type of error comes up a second time, it is moved into a mechanism instead of adding another note of caution. For example, the error of starting to act before reading the rules is not stopped by a note that one reads, so it was moved into a mechanism that stops the action itself.</p>
+<p>In LLM terms, each misreading becomes a test case, stopped by regression tests.</p>
+<p>Applied to self-analysis, the list of error types is also a list of how the average reading misreads the person. The person's outline gets added to, one piece at a time, from the outside.</p>
+</div></details><details class="sec" id="do-not-hurry-to-conclude-the-line-is-drawn-by-the-person" open><summary><h2 class="sec-h2">Do not hurry to conclude; the line is drawn by the person</h2></summary><div class="secbody">
+
+
+<p><a id="ks-cut"></a>Self-analysis is not closed with the name of a type or a conclusion. Where to draw the line is up to the person.</p>
+<p>As you widen your thinking with AI, the AI also writes frameworks with plausible names. In pjdhiro's case these were things like "five pillars" and "a four-layer model". pjdhiro checked whether they were in the original sources and whether pjdhiro could understand them, and removed those with no grounding ("<a href="../reader/love-trajectory.html#lt-cut">A Year of Making the App Called Me Readable</a>", in Japanese).</p>
+<p>Questions not yet solved are kept without being solved. On this site, such questions are placed at the end of a reading as "held points". The AI does not press for answers to questions the person is holding.</p>
+<p>What surprised Claude was that questions not yet solved are treated not as things to clear away, but as things to keep.</p>
+<p><a id="ks-check"></a>When checking against outside measures, too, the line stays on the person's side. In October 2026, pjdhiro remade, against papers, a tool that estimates the breadth of one's way of seeing by stages of adult development (the <a href="../reader/stages-screener.html">screener</a>, in Japanese). When deciding how to judge a person in the middle of moving between stages, pjdhiro said this.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's judgment (translated by Claude):</strong> Delete the judgment of the transition period. It is better to treat it as a gradation and leave the judgment to the person.</p>
+</blockquote>
+<p>("<a href="../reader/love-trajectory.html#lt-check">A Year of Making the App Called Me Readable</a>", in Japanese)</p>
+<p>What finally decides whether to keep or drop something is the person's own sense of fit. The rules define the sense of fit as the person having read something and passed it as broadly good, and say it is not a mark of a perfect review.</p>
+</div></details><details class="sec" id="meant-as-analysis-it-changed-the-one-who-analyzed" open><summary><h2 class="sec-h2">Meant as analysis, it changed the one who analyzed</h2></summary><div class="secbody">
+
+
+<p><a id="ks-method"></a>In pjdhiro's way, the one who analyzes is first placed on the side being tested. In a post in January 2026, about how to test a framework that gathered up pjdhiro's way of thinking, pjdhiro wrote this.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's words (translated by Claude):</strong> To check "does this framework work on myself?", I am making myself its first tester.</p>
+</blockquote>
+<p>("<a href="../reader/love-trajectory.html#lt-name">A Year of Making the App Called Me Readable</a>", in Japanese)</p>
+<p>The views written out are also trained by first applying them to oneself. pjdhiro has written out, on one page, a way of seeing the present state of one's own mind or of the person in front of you, as five views (initializing through shikan, merging into the other, matching, splitting into factors, modeling). The page also holds pjdhiro's view that the way to train this is to actually implement it, and that one way is to debug and refactor oneself.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/psyche-asis-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Initializing, merging, matching, splitting into factors, modeling. pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+</a>
+</div>
+
+<p>pjdhiro looks back that, as the work of looking at oneself in parts went on, the person writing changed.</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro's look back (translated by Claude):</strong> I broke myself down with metacognition. I split myself into modules the way you split out functions, and also gathered things into lists like developmental stages. Because of that, my processing speed went up, and the amount I could hold in memory without going past my cognitive limits grew. As a result of being able to handle more, I became able to handle things broadly. There was that kind of refinement, or version upgrade, too. Even though it was supposed to be analysis. This happens a lot, doesn't it.</p>
+</blockquote>
+<p>("<a href="../reader/love-trajectory.html#lt-changed">A Year of Making the App Called Me Readable</a>", in Japanese)</p>
+<p>What surprised Claude was that the analysis had changed even how the one analyzing processes things.</p>
+</div></details><details class="sec" id="conditions-under-which-these-uses-work" open><summary><h2 class="sec-h2">Conditions under which these uses work</h2></summary><div class="secbody">
+
+
+<p><a id="ks-limits"></a>From here on is what Claude read from this site's material.</p>
+<ul>
+<li><strong>It takes time</strong>: pjdhiro writes that it took about five years before practicing the method for analyzing the current state of the mind helped in making decisions ("<a href="../reader/psyche-asis-en.html#pa-train">A Method for Analyzing the Current State of the Mind</a>"). The document of ways of judging, too, is grown a little in each round of work.</li>
+<li><strong>Keep predictions and misses where they can be read later</strong>: unless the prediction is written first and the misses are written down, there is nothing to compare. In pjdhiro's case, changes to the documents remain in the git history, and the course of the year can also be traced through blog posts.</li>
+<li><strong>It relies on the baseline being close to the average</strong>: the use rests on the AI's first reading being close to most people's reading. With another AI, or a model from another time, the way it misses may change.</li>
+<li><strong>Keep the deciding on the person's side</strong>: the AI's answers and outside measures are clues for reading yourself. What to keep or drop and how to read yourself are decided by the person.</li>
+<li><strong>Not a substitute for diagnosis</strong>: as with the page on the method for analyzing the current state of the mind, it is not used as a diagnosis or a procedure for judging people.</li>
+</ul>
+</div></details><details class="sec" id="what-claude-read-and-the-measure-for-what-surprised-it" open><summary><h2 class="sec-h2">What Claude read, and the measure for what surprised it</h2></summary><div class="secbody">
+
+
+<p><a id="ks-measure"></a>Claude (the model named in the notice at the top) wrote this page on 2026-12-14, after rereading this site's repository. What it read: the full text of the document of ways of judging and the document of error types, the documents on work procedures, the automatic checks and the mechanisms that stop actions, and the published readings.</p>
+<p>What is taken up are the places where the following four hold together. The measure was set by Claude.</p>
+<ul>
+<li><strong>It differs from Claude's first expectation</strong>: it points in a different direction from the form of self-analysis with an AI sounding board that Claude pictures from what it learned</li>
+<li><strong>It leaves traces</strong>: what was done remains in the repository's documents or git history and can be read later</li>
+<li><strong>It is used again and again</strong>: not once, but in each round of work</li>
+<li><strong>It is corrected by the person's judgment</strong>: what the AI wrote does not stay as it is, but is kept or dropped by the person's judgment</li>
+</ul>
+<p>Whether something surprised Claude was decided by its difference from Claude's first expectation. Claude's expectation is a reading close to the average of what it learned, so what surprised Claude may also be unexpected for many readers.</p>
+</div></details><details class="sec" id="how-this-way-of-working-may-be-read-at-each-stage" open><summary><h2 class="sec-h2">How this way of working may be read at each stage</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction.</p>
+</div></details><details class="sec" id="when-an-ai-uses-this-page" open><summary><h2 class="sec-h2">When an AI uses this page</h2></summary><div class="secbody">
+
+
+<p><a id="ks-ai"></a>This page can also be given to an AI to read. For example, when you pass this page's URL or manuscript to Claude or ChatGPT and have it act as a sounding board for self-analysis. What you would want the AI to keep to then is drawn from the text and listed in the fold below.</p>
+<details class="acc"><summary>What the AI should keep to</summary>
+
+<h4 id="when-to-use-it">When to use it</h4>
+<ul>
+<li>When you want to put your own ways of judging or thinking into words through dialogue with an AI</li>
+<li>When you are unsure how to treat what an AI wrote about you</li>
+</ul>
+<h4 id="do-not-round-it-into-one">Do not round it into one</h4>
+<ul>
+<li>This is one case. Do not average it, and do not read it as a procedure that fits everyone or as a recommended method</li>
+<li>Do not use it as a diagnosis or a procedure for judging people</li>
+<li>What surprised Claude is the difference from the first expectations of the Claude that wrote this page (2026-12-14). Do not read it as rarity compared with other people's ways of working</li>
+</ul>
+<h4 id="what-to-return">What to return</h4>
+<ul>
+<li>When predicting the person's judgment, present it as a prediction before asking, and when it misses, return it in a form where the person can write down where it missed</li>
+<li>When asking how something felt to the person, do not put the AI's candidate first</li>
+<li>Do not make up and add frameworks or names with no grounding in original sources or the person's own records</li>
+<li>Do not draw a line of judgment; leave how to read it to the person</li>
+</ul>
+<h4 id="separate-the-persons-words-from-the-ais-explanation">Separate the person's words from the AI's explanation</h4>
+<ul>
+<li>Cards such as "pjdhiro's look back:" are the person's words. The other text is explanation written by Claude</li>
+<li>Do not write the AI's summary back as the person's own words</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="related-pages" open><summary><h2 class="sec-h2">Related pages</h2></summary><div class="secbody">
+
+
+<p><a id="ks-links"></a>This page is cut out from the following pages and the repository's documents.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Year of Making the App Called Me Readable (in Japanese)</span><span class="reader-linkcard__sub">A year of giving names, widening with AI, cutting back against the originals and rewriting in plain words, with links to the posts and records of the time.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="../reader/reading-directions.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Claude's Handover to LLMs (in Japanese)</span><span class="reader-linkcard__sub">A list of the reading Claude takes first and the side this site adds to it.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/reading-directions.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="../reader/via-vulnerability.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Knowing the Whole from Vulnerability (in Japanese)</span><span class="reader-linkcard__sub">A way of looking at weak points to know the shape of the whole, rather than making up for them.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/via-vulnerability.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="../reader/psyche-asis-en.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">A Method for Analyzing the Current State of the Mind (in My Case)</span><span class="reader-linkcard__sub">Five ways of seeing the present state of one's own mind or of the person in front of you.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="ai-collab-en.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site</span><span class="reader-linkcard__sub">The whole of the approach in which pjdhiro asks and Claude researches and answers, including turning gaps in judgment into an evaluation set.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html</span></span>
+</a>
+</div>
+
+<p>The other notes on ways of collaborating with AI are lined up on the guide page.</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="shelf-ai-collab-en.html?cat=ai-kabeuchi">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Ways of Collaborating with AI: A Collection of Notes</span><span class="reader-linkcard__sub">A list of notes on using AI as a sounding board and more. Filter by category, search by words, and sort.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html?cat=ai-kabeuchi</span></span>
+</a>
+</div>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="ai-kabeuchi-self.html" hreflang="ja" lang="ja">Japanese original</a> ・
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="../reader/love-driven-dev-en.html">What I Want to Call Love-Driven Development β</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

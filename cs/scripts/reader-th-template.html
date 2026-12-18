@@ -12,13 +12,15 @@
   - カラーは src/styles/tokens.css の CSS 変数経由。生 rgba(数値) 直書き禁止
   - ページ固有 semantic 色（--green/--amber）は dashboard.html の page-local palette を踏襲
 -->
-<html lang="ja">
+<html lang="ja" data-site-bar-site="creation" data-site-bar-theme="dark" data-page-toc="article.reader-article">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="pd-knowledge-place" content="src">
 <meta name="pd-knowledge-authorship" content="pjdhiro-view">
 <meta name="pd-knowledge-type" content="<!--PAGE_FACET_ROLE-->">
+<meta name="pd-dita-type" content="<!--PAGE_DITA_TYPE-->">
+<meta name="pd-dita-note" content="<!--PAGE_DITA_NOTE-->">
 <title><!--PAGE_TITLE--> | 創造とは</title>
 <link rel="canonical" href="https://uminomae.github.io/project-design-theory/cs/reader/<!--PAGE_SLUG-->.html">
 <meta name="description" content="<!--PAGE_DESCRIPTION-->">
@@ -86,7 +88,7 @@
   *{box-sizing:border-box}
   body{margin:0;color:var(--ink);
     font-family:var(--cs-font-sans-ui);
-    line-height:1.85;padding:26px 18px 70px;
+    line-height:1.85;padding:calc(1.5rem + 3.5rem + 14px) 18px 70px;
     /* cosmic ambient (DESIGN.md §1): radial-gradient は Three.js 背景の
        フォールバック（WebGL 不可・reduced-motion・ロード失敗時）。
        WebGL 成功時は #canvas-container が手前に重なる。 */
@@ -211,7 +213,12 @@
     border-top:1px solid var(--line);padding-top:14px;}
   footer a{color:var(--link);text-decoration:none;}
   footer a:hover{text-decoration:underline;}
+  @media (max-width:768px){body{padding-top:calc(1rem + 3.5rem + 12px);}}
 </style>
+<!-- 右上の頭の部品（探す・Claude に質問する・☰・JA/EN）と右の目次。pd/src/site-bar.js・page-toc.js・DESIGN-RULES §17a・2026-12-18 -->
+<link rel="stylesheet" href="../../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
+<link rel="stylesheet" href="../../src/styles/site-bar.css" data-site-bar-style="site-bar">
+<script type="module" src="../../src/site-bar.js"></script>
 </head>
 <body>
 <div id="canvas-container" aria-hidden="true"></div>

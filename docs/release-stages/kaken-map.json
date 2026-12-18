@@ -1,14 +1,14 @@
 {
  "counts": {
-  "pages": 205,
-  "mapped_pages": 122,
+  "pages": 212,
+  "mapped_pages": 123,
   "sho": 296,
   "touched": 44,
   "chu": 66,
   "chu_touched": 19,
   "dai": 13,
   "dai_touched": 8,
-  "unmapped_n": 83
+  "unmapped_n": 89
  },
  "dai": [
   {
@@ -26,6 +26,7 @@
         "self-realization",
         "carus-onslaught-on-necessity-ja",
         "creative-thinking",
+        "hypothesis-thinking",
         "empathy",
         "gravity-love",
         "hamilton-philosophy-of-the-unconditioned-ja",
@@ -129,6 +130,7 @@
         "carus-onslaught-on-necessity-ja",
         "clausius-art-der-bewegung-ja",
         "clausius-bewegende-kraft-der-warme-ja",
+        "hypothesis-thinking",
         "darwin-historical-sketch-ja",
         "darwin-wallace-1858-ja",
         "draper-intellectual-development-ja",
@@ -2481,6 +2483,7 @@
   "intelligence-structure": "知能とは",
   "unsupported-ability-models": "能力とは：広く知られたが、測定で残らなかった分け方",
   "creative-thinking": "創造的思考とは",
+  "hypothesis-thinking": "仮説思考とは",
   "darwin-historical-sketch-ja": "ダーウィン「歴史的概略」（『種の起源』第 3 版の巻頭）を、日本語で読む",
   "darwin-wallace-1858-ja": "ダーウィンとウォレスのリンネ協会の論文（1858）を、日本語で読む",
   "decision-making": "意思決定とは",

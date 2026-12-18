@@ -59,7 +59,7 @@ run "pd：心の現状分析手法を自他と認知の円に重ねた図が正�
 # サイト内検索の索引（pd/src/content/search-index.json と本文の索引 pd/src/content/search-body/*.json）が今の読み物と合うか。
 # 無くなったページの本文の索引が残っていても止める。作るのは build-reader-lp.py の終わり（2026-12-10）
 run "pd：サイト内検索の索引（題・見出し・本文）が今のページと合う" python3 -I pd/scripts/build-search-index.py --check
-# 記事を束ねるガイドページ（reader/shelf-ai-collab.html・-en）のカードが、記事の HTML と正本 JSON（ai-collab-articles.json）から組んだものと合うか。
+# 記事を束ねるガイドページ（ai-collab/shelf-ai-collab.html・-en）のカードが、記事の HTML と正本 JSON（ai-collab-articles.json）から組んだものと合うか。
 # 記事を直してガイドページを作り直し忘れると止める（2026-12-13）
 # ページの部品表（pd/pages.json）と印の値の schema（pd/schema/page-marks.json）が、今のページと設計図書の表から作ったものと合うか。
 # 読み物は build-reader-lp.py の終わりで作り直す。手書きのページ（cs・as・ks・HOME）を直したら手で回す（2026-12-18）
@@ -86,9 +86,14 @@ run "llms：工事中（noindex）のページの節" node scripts/llms-drafts.m
 # sitemap（pd・cs・ks・as）が公開する全ページを持つか（noindex のページも前準備として入れる）。新しいページの漏れ・
 # もう無いページ・最終更新の日付とのずれ・入れるか外すかの決まっていない公開の html を止める（pjdhiro 2026-12-10）。
 run "sitemap：公開する全ページ" node scripts/build-sitemaps.mjs --check
-run "pd・cs・as・ks：公開の HTML のナレッジタイプの印（DESIGN-page-kinds.md §4・§5）" python3 -I scripts/check-page-kinds.py
-# 帯の文責のモデル名を commit の trailer から数え、帯と照らす。数を知らせるだけ（DESIGN-page-kinds.md §10.1）
+run "pd・cs・as・ks・blog：公開の HTML のナレッジタイプの印と帯の行（DESIGN-page-kinds.md §4・§5・§10.2）" python3 -I scripts/check-page-kinds.py
+# 帯の文責のモデル名を commit の trailer から数え、帯と照らす。数を知らせるだけ（DESIGN-page-kinds.md §10.1）。
+# 食い違ったら、生成のページは帯を作る道具（build-reader-lp.py など）を回し直し、手書きの帯の四枚だけ --fix で直す
 run "pd・cs：帯の文責のモデル名（知らせるだけ）" python3 -I scripts/count-band-models.py
+# 公開の HTML に、埋まらなかった帯の印（MODEL・STATUS・SOURCE・LAST-REVIEW）と、生の Markdown のリンクが残っていないか（2026-12-18）
+run "公開の HTML に帯の印と生の Markdown のリンクが残っていない" python3 -I scripts/check-html-residue.py
+# 頭の部品（右上の 探す・Claude・☰・JA/EN）が、置くと決めたページに全部あるか（DESIGN-RULES §17a・2026-12-18）
+run "頭の部品が全ページにある" python3 -I scripts/check-site-bar.py
 run "pd：概念ページの UML の印と、印から描いた定義の図（DESIGN-page-kinds.md §8.5・やり方のページは §8.6）" python3 -I scripts/check-uml-marks.py
 run "pd：公開の HTML の JSON-LD（docs/seo-pages.md）" python3 -I scripts/check-jsonld.py
 run "pd：用語集が今の概念ページと合う（build-glossary.py）" python3 -I pd/scripts/build-glossary.py --check
@@ -126,7 +131,7 @@ run "pd：読み物の出典に原典へのリンク" node scripts/check-source-
 # 頼む文が「未照合は状態と理由を添えて」と書いていて、読み物に三冊を載せた（2026-12-05・society-stages）。
 unverified_in_reader() {
   local hits
-  hits=$(git grep -n -I -E '未照合|上げた人の分からない写し' -- 'pd/knowledge/research/*/READER-*.md' 'pd/reader/*.html')
+  hits=$(git grep -n -I -E '未照合|上げた人の分からない写し' -- 'pd/knowledge/research/*/READER-*.md' 'pd/reader/*.html' 'pd/ai-collab/*.html')
   [ -z "$hits" ] || { echo "$hits" | cut -c1-200; echo "   本文を確かめていない出典は読み物に載せない。その論を外すか、正規の写しで読んでから載せる（sources.md §3-3）"; return 1; }
 }
 run "pd：読み物に本文を確かめていない出典が無い" unverified_in_reader
@@ -136,7 +141,7 @@ run "pd：読み物に本文を確かめていない出典が無い" unverified_
 # （2026-12-14・AI 壁打ちを調査に使う。docs/rules/records/corrections-repeats.md）。見立てとして書くなら「〜ことはあります」などにする。
 natural_assertion() {
   local hits
-  hits=$(git grep -n -I -E 'のは、?(自然|当然)(なこと|のこと)?です' -- 'pd/knowledge/research/*/READER-*.md' 'pd/reader/*.html' 'cs/reader/*.html' 'pd/index.html')
+  hits=$(git grep -n -I -E 'のは、?(自然|当然)(なこと|のこと)?です' -- 'pd/knowledge/research/*/READER-*.md' 'pd/reader/*.html' 'pd/ai-collab/*.html' 'cs/reader/*.html' 'pd/index.html')
   [ -z "$hits" ] || { echo "$hits" | cut -c1-200; echo "   人の気持ちや傾向を「自然」「当然」と言い切らない。見立ての形で書く（corrections.md の型 E）"; return 1; }
 }
 run "pd：読み物の地の文で、人の気持ちを「〜のは、自然なことです」と言い切っていない" natural_assertion

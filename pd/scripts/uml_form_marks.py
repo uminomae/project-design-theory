@@ -43,6 +43,11 @@ def one(md, kind):
     return m[0].strip()
 
 
+def after(md, kind):
+    """印のあとの本文。印の中の末尾の空白があっても切れるように、印を探し直さずに、見つけた所の後ろを返す（2026-12-18）"""
+    return md[re.search(rf"<!--UML:{kind} .+?-->", md).end():]
+
+
 def html_table(text):
     """HTML の表（<table>…</table>）を (見出しの列, [行の列]) で返す。セルのタグは外す"""
     rows = re.findall(r"<tr>(.*?)</tr>", text, re.S)
@@ -72,7 +77,7 @@ JSON_ITEMS = {'id="msw-body"': _msw_items}
 
 def interface(md):
     name = one(md, "interface")
-    rest = md.split(f"<!--UML:interface {name}-->", 1)[1]
+    rest = after(md, "interface")
     src = next((f for k, f in JSON_ITEMS.items() if k in rest), None)
     if src:
         it = src()
@@ -135,7 +140,7 @@ JSON_CASES = {"<!--METHOD-INDEX-->": _method_names, 'id="mc-index"': _method_nam
 
 def tests(md):
     raw = one(md, "tests")
-    rest = md.split(f"<!--UML:tests {raw}-->", 1)[1]
+    rest = after(md, "tests")
     name, _, said = (x.strip() for x in raw.partition("|"))
     if said:
         # 章の形（2026-12-18）：制約は印に書いた一文（頭の文にあり、形からは読めない）。確かめる場合は印のあとの ### の見出し、
@@ -201,7 +206,7 @@ def tests(md):
 
 def instances(md):
     raw = one(md, "instances")
-    rest = md.split(f"<!--UML:instances {raw}-->", 1)[1]
+    rest = after(md, "instances")
     # 二つ目の欄（2026-12-18）：章が時の順でないときの並びの説明。無ければ時の順
     name, _, order = (x.strip() for x in raw.partition("|"))
     out = []
@@ -315,7 +320,7 @@ def draw_tests(t):
     if max((len(c) for c in t["cases"]), default=0) > 14:  # 長い名は一列に（はみ出さない）
         cw, cols = 540, 1
     b = [_box(20, 20, 560, 70, fill="#fffbea"), _t(300, 50, "{" + t["constraint"] + "}", 17),
-         _t(300, 76, "«constraint»・使う前の制約", 14, fill=MUTE)]
+         _t(300, 76, "使う前の制約", 14, fill=MUTE)]  # 制約は { } だけで示す（判断 j2・2026-12-18）
     if t["conditions"]:  # 番号の箇条の形には条件が無い。空の箱は描かない
         b += [_box(20, 110, 560, 40 + 30 * len(t["conditions"])),
               _t(300, 138, "問いごとに見るもの（表の列）" if t.get("from_table") else "使うときの条件", 16, weight="bold")]
@@ -402,6 +407,8 @@ def draw_instances(r):
 
 def draw_page(md):
     """ページの印の種類を見て、そのページの図を描く（概念・やり方・アダプタ・テストコード・記録）"""
+    import uml_class_marks
+    uml_class_marks.check_near(md)
     if "<!--UML:class " in md:
         import uml_class_marks
         return uml_class_marks.draw(uml_class_marks.parse(md))
@@ -422,14 +429,22 @@ def _q(xs):
     return "".join(f"「{x}」" for x in xs)
 
 
-def props(md):
-    """図のプロパティ（図の題の i の小窓に置く。LLM が読むためのもの・2026-12-17）。印と表・章から作る箇条の並び"""
+# ナレッジタイプの印の値の名（DESIGN-page-kinds.md §4 の表。値の一覧は scripts/check-page-kinds.py が表と照らす）
+KIND_NAMES = {"map": "目次", "proc": "やり方", "std-lib": "標準ライブラリ", "own-lib": "自作ライブラリ", "ext-lib": "外部ライブラリ",
+              "adapter": "アダプタ", "test": "テストコード", "log": "記録", "other": "その他", "outside": "種類の外"}
+
+
+def props(md, ktype=None):
+    """図のプロパティ（図の題の i の小窓に置く。LLM が読むためのもの・2026-12-17）。印と表・章から作る箇条の並び。
+    ktype はページの head のナレッジタイプの印 pd-knowledge-type の値。渡されれば、ページの種類の欄はその値を出す（2026-12-18）"""
+    check_kind = f"ページの種類（ナレッジタイプ）：{KIND_NAMES.get(ktype, ktype)}（{ktype}）" if ktype else None
+    import uml_class_marks
+    uml_class_marks.check_near(md)
     if "<!--UML:class " in md:
-        import uml_class_marks
         c = uml_class_marks.parse(md)
         out = ["図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）",
-               "ページの種類（ナレッジタイプ）：概念ページ（class の印）",
-               f"クラス：「{c['class']}」" + ("（抽象）" if c.get("abstract") else "")]
+               check_kind or "ページの種類（ナレッジタイプ）：概念ページ（class の印）",
+               f"クラス：「{c['class']}」"]
         if c["general"]:
             out.append("何の一種か（汎化）：" + _q(g if isinstance(g, str) else g[0] for g in c["general"]))
         if c["attr"]:
@@ -451,14 +466,14 @@ def props(md):
         import uml_practice_marks
         p = uml_practice_marks.parse(md)
         out = ["図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）",
-               "ページの種類（ナレッジタイプ）：やり方（operations の印）",
+               check_kind or "ページの種類（ナレッジタイプ）：やり方（operations の印）",
                f"クラス：「{p['class']}」", "操作：" + _q(o[0] for o in p["ops"])]
         src = "operations の印と、章・表"
     elif "<!--UML:interface " in md:
         a = interface(md)
         out = ["図の種類：UML のクラス図（«interface» と、それを満たす Realization）",
-               ("ページの種類（ナレッジタイプ）：目次（項目の一つずつが、JSON に持つアダプタ）" if a.get("from_json")
-                else "ページの種類（ナレッジタイプ）：アダプタ（interface の印）"),
+               check_kind or ("ページの種類（ナレッジタイプ）：目次（項目の一つずつが、JSON に持つアダプタ）" if a.get("from_json")
+                              else "ページの種類（ナレッジタイプ）：アダプタ（interface の印）"),
                f"約束（«interface»）の名：「{a['name']}」", "操作：" + _q(a["ops"]),
                "約束を満たすもの：" + _q(a["realizations"])]
         src = ("interface の印と、JSON の項目（種類がアダプタのもの）" if a.get("from_json")
@@ -468,7 +483,7 @@ def props(md):
     elif "<!--UML:tests " in md:
         t = tests(md)
         out = ["図の種類：UML のクラス図（約束に当てる、使う前の制約・使うときの条件・確かめる場合）",
-               "ページの種類（ナレッジタイプ）：テストコード（tests の印）",
+               check_kind or "ページの種類（ナレッジタイプ）：テストコード（tests の印）",
                f"確かめる約束：「{t['name']}」", f"使う前の制約：「{t['constraint']}」",
                f"使うときの条件：{len(t['conditions'])} 件", "確かめる場合：" + _q(t["cases"])]
         src = ("tests の印の一文（制約）・印のあとの表の 2 列目からの見出し（条件）・表の 1 列目（場合）" if t.get("from_table")
@@ -480,7 +495,7 @@ def props(md):
         r = instances(md)
         o = r.get("order") or ("読む順" if r.get("groups") else "時の順")
         out = ["図の種類：UML のオブジェクト図（同じ型の、" + ("時ごとの姿）" if o == "時の順" else f"姿を{o}に並べる）"),
-               "ページの種類（ナレッジタイプ）：記録（instances の印）",
+               check_kind or "ページの種類（ナレッジタイプ）：記録（instances の印）",
                f"型：「{r['name']}」", f"姿（{o}）：" + _q(i[0] for i in r["instances"])]
         slots = [f"{k} = {v}" for _, s in r["instances"] for k, v in s]
         if slots:

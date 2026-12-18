@@ -36,7 +36,9 @@
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-question">
     <meta name="pd-page-status" content="beta">
-    <meta name="pd-knowledge-type" content="ext-lib">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：台帳に載る。段階・防衛・脅威と合図・信頼との違い・よくある誤解の章が語の説明。「言葉の来歴」が 1947 年から 1999 年への年の順の記録。「施策を推進する人の段階」と「五つの出典の、脅威の側と合図の側」の表。「では、どうすればよいのか」が手立て。内側の topic：pdRecord（言葉の来歴）・reference（段階と出典の表）・pdPractice（では、どうすればよいのか）">
     <meta name="robots" content="noindex" data-scope="search-out">
     <title>心理的安全性とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/psychological-safety.html">
@@ -56,7 +58,7 @@
     <meta property="og:locale" content="ja_JP">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="article:published_time" content="2026-11-06">
-    <meta property="article:modified_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +80,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "心理的安全性", "url": "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-06",
-          "dateModified": "2026-12-17",
+          "dateModified": "2026-12-18",
           "creativeWorkStatus": "Published",
           "workTranslation": {"@type": "Article", "headline": "What Is Psychological Safety", "inLanguage": "en", "url": "https://uminomae.github.io/project-design-theory/reader/psychological-safety-en.html"},
           "about": [{"@type": "Thing", "name": "心理的安全性"}, {"@type": "Thing", "name": "心理防衛機制"}, {"@type": "Thing", "name": "自我発達"}, {"@type": "Thing", "name": "ポリヴェーガル理論"}],
@@ -108,13 +110,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-17<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-12・<a href="https://github.com/uminomae/project-design-theory/blob/43ad83d8ea0eb3c371c361b7c9a29fb2802d677a/pd/knowledge/research/psychological-safety/READER-psychological-safety.md">ver. 1.028</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/psychological-safety/READER-psychological-safety.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>心理的安全性とは <span class="ldd-version" data-reader-version="1.054" title="版。直すたびに 0.001 上がります">ver. 1.054</span></h1>
+                <h1>心理的安全性とは <span class="ldd-version" data-reader-version="1.058" title="版。直すたびに 0.001 上がります">ver. 1.058</span></h1>
                 <p class="reader-subtitle">不安の防衛と、発達の段階から見る</p>
             </header>
             <article class="reader-article prose-block">
@@ -209,12 +211,13 @@
 
 <ul>
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
-<li>ページの種類（ナレッジタイプ）：概念ページ（class の印）</li>
+<li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「心理的安全性」</li>
 <li>性質（属性）：「定義」「守られるもの」「水準」「後押しするもの」「効く条件」</li>
 <li>つながり（関連）：「自我の発達段階」「心理的防衛機制」</li>
 <li>区別するもの：「集団のまとまり」「信頼」</li>
 <li>制約：「四段階が順に進むと確かめたと読まない」「定義の語を、恥と読まない」「身の安全のことと読まない」「放任や、厳しさが無いことと読まない」「宣言で作れると読まない」</li>
+<li>下位の組（使われた場）：「創造の条件の論」「集団で学ぶ訓練」「組織の変化」「チームの研究」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
@@ -223,21 +226,24 @@
 <p class="fig-title"><b>心理的安全性のクラス図</b> <a class="info-i" href="#fig-psychological-safety-definition-props" aria-label="心理的安全性のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psychological-safety-definition" data-zoom data-zoom-title="心理的安全性のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 672" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に心理的安全性の Class（定義・守られるもの・水準・後押しするもの・効く条件）があります。集団のまとまりと信頼との区別の線、自我の発達段階と心理的防衛機制とのつながりの線、恥・身の安全・放任・宣言・四段階の読み違いを止める五つの制約の注があります。">
-<rect width="1200" height="672" fill="#ffffff"/>
-<rect x="392.0" y="30" width="416" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="52" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ</text>
-<text x="600" y="84" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心理的安全性</text>
-<line x1="392.0" y1="98" x2="808.0" y2="98" stroke="#2e3a6e" stroke-width="2"/>
-<text x="410.0" y="128" font-size="19" text-anchor="start" fill="#0f172a">定義：対人のリスクに安全という信念</text>
-<text x="410.0" y="162" font-size="19" text-anchor="start" fill="#0f172a">守られるもの：気まずさ・拒絶・罰から</text>
-<text x="410.0" y="196" font-size="19" text-anchor="start" fill="#0f172a">水準：チームで共有された信念</text>
-<text x="410.0" y="230" font-size="19" text-anchor="start" fill="#0f172a">後押しするもの：チームの学習行動</text>
-<text x="410.0" y="264" font-size="19" text-anchor="start" fill="#0f172a">効く条件：不確かさ・創造や協働が要る仕事</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に心理的安全性の Class（定義・守られるもの・水準・後押しするもの・効く条件）があります。集団のまとまりと信頼との区別の線、自我の発達段階と心理的防衛機制とのつながりの線、恥・身の安全・放任・宣言・四段階の読み違いを止める五つの制約の注があります。下には、語が使われた場（創造の条件の論・集団で学ぶ訓練・組織の変化・チームの研究）が並ぶ下位の組があります。">
+<rect width="1200" height="752" fill="#ffffff"/>
+<rect x="392.0" y="110" width="416" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心理的安全性</text>
+<rect x="392.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="467.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="467.0,70 467.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M459.0,94.0 L467.0,110 L475.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="477.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="392.0" y1="178" x2="808.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="410.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">定義：対人のリスクに安全という信念</text>
+<text x="410.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">守られるもの：気まずさ・拒絶・罰から</text>
+<text x="410.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">水準：チームで共有された信念</text>
+<text x="410.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">後押しするもの：チームの学習行動</text>
+<text x="410.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">効く条件：不確かさ・創造や協働が要る仕事</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">段階で違う守りの求めに届く</text>
-<polyline points="270,73.0 392.0,73.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 392.0,124" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">防衛の成熟の度合い</text>
@@ -249,14 +255,29 @@
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">信頼</text>
 <text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 幅・焦点・水準が違う</text>
-<polyline points="392.0,264 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M278.6,333.3 L270,349.0 L287.7,346.4" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="468" width="1160" height="184" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="502" font-size="17" text-anchor="start" fill="#0f172a">{四段階が順に進むと確かめたと読まない}</text>
-<text x="36" y="534" font-size="17" text-anchor="start" fill="#0f172a">{定義の語を、恥と読まない}</text>
-<text x="36" y="566" font-size="17" text-anchor="start" fill="#0f172a">{身の安全のことと読まない}</text>
-<text x="36" y="598" font-size="17" text-anchor="start" fill="#0f172a">{放任や、厳しさが無いことと読まない}</text>
-<text x="36" y="630" font-size="17" text-anchor="start" fill="#0f172a">{宣言で作れると読まない}</text>
-<polyline points="808.0,258 1192,258 1192,560.0 1180,560.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="392.0,344 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M285.7,340.4 L270,349.0 L286.3,356.3" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="600,424 600.0,374.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,358 L608.0,374.0 L592.0,374.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="416" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 使われた場</text>
+<line x1="195.0" y1="424" x2="1005.0" y2="424" stroke="#334155" stroke-width="2"/>
+<line x1="195.0" y1="424" x2="195.0" y2="458" stroke="#334155" stroke-width="2"/>
+<rect x="75.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="195.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">創造の条件の論</text>
+<line x1="465.0" y1="424" x2="465.0" y2="458" stroke="#334155" stroke-width="2"/>
+<rect x="345.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="465.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">集団で学ぶ訓練</text>
+<line x1="735.0" y1="424" x2="735.0" y2="458" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="735.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">組織の変化</text>
+<line x1="1005.0" y1="424" x2="1005.0" y2="458" stroke="#334155" stroke-width="2"/>
+<rect x="885.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1005.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">チームの研究</text>
+<rect x="20" y="548" width="1160" height="184" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="582" font-size="17" text-anchor="start" fill="#0f172a">{四段階が順に進むと確かめたと読まない}</text>
+<text x="36" y="614" font-size="17" text-anchor="start" fill="#0f172a">{定義の語を、恥と読まない}</text>
+<text x="36" y="646" font-size="17" text-anchor="start" fill="#0f172a">{身の安全のことと読まない}</text>
+<text x="36" y="678" font-size="17" text-anchor="start" fill="#0f172a">{放任や、厳しさが無いことと読まない}</text>
+<text x="36" y="710" font-size="17" text-anchor="start" fill="#0f172a">{宣言で作れると読まない}</text>
+<polyline points="808.0,338 1192,338 1192,640.0 1180,640.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>心理的安全性を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

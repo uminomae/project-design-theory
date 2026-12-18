@@ -36,6 +36,8 @@
     <meta name="pd-knowledge-authorship" content="claude-request">
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="test">
+    <meta name="pd-dita-type" content="pdCatalog">
+    <meta name="pd-dita-note" content="読む：「手法ごとの、合う場と限界」の各手法（CPM〜アジャイル・ステージゲート）が、原典・呼び名と分け方・合う場と条件・利点・限界・事例を同じ欄で並べ、括りと種類で絞り込める。C2・C3・C5 は「このページの作り方」程度で当たらない">
     <meta name="robots" content="noindex">
     <title>プロジェクト手法の適用条件 | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/method-conditions.html">
@@ -50,7 +52,7 @@
     <meta name="twitter:title" content="プロジェクト手法の適用条件">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-06">
-    <meta property="article:modified_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -70,7 +72,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/method-conditions.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-06",
-          "dateModified": "2026-12-17",
+          "dateModified": "2026-12-18",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "プロジェクトマネジメントの手法"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -95,13 +97,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-17<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-10・<a href="https://github.com/uminomae/project-design-theory/blob/88aeca2a8c71ae944f18a1226d2d08724aa1ab99/pd/knowledge/research/method-conditions/READER-method-conditions.md">ver. 1.014</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/method-conditions/READER-method-conditions.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>プロジェクト手法の適用条件 <span class="reader-version" data-reader-version="1.032" title="版。直すたびに 0.001 上がります">ver. 1.032</span></h1>
+                <h1>プロジェクト手法の適用条件 <span class="reader-version" data-reader-version="1.034" title="版。直すたびに 0.001 上がります">ver. 1.034</span></h1>
                 <p class="reader-subtitle">手法の論文が書いた、合う場と限界</p>
             </header>
             <article class="reader-article prose-block">
@@ -123,7 +125,7 @@
 
 <ul>
 <li>図の種類：UML のクラス図（約束に当てる、使う前の制約・使うときの条件・確かめる場合）</li>
-<li>ページの種類（ナレッジタイプ）：テストコード（tests の印）</li>
+<li>ページの種類（ナレッジタイプ）：テストコード（test）</li>
 <li>確かめる約束：「進め方の手法」</li>
 <li>使う前の制約：「手法ごとの、合う場と限界」</li>
 <li>使うときの条件：2 件</li>
@@ -140,7 +142,7 @@
 <rect width="100%" height="100%" fill="#ffffff"/>
 <rect x="20" y="20" width="560" height="70" rx="6" fill="#fffbea" stroke="#334155" stroke-width="2"/>
 <text x="300" y="50" font-size="17" text-anchor="middle" fill="#0f172a">{手法ごとの、合う場と限界}</text>
-<text x="300" y="76" font-size="14" text-anchor="middle" fill="#64748b">«constraint»・使う前の制約</text>
+<text x="300" y="76" font-size="14" text-anchor="middle" fill="#64748b">使う前の制約</text>
 <rect x="20" y="110" width="560" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="300" y="138" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">使うときの条件</text>
 <text x="36" y="172" font-size="15" text-anchor="start" fill="#0f172a">・環境の側の条件を見る</text>
@@ -371,6 +373,7 @@
 <h3 class="mc-name">アジャイルの手法（総称） <span class="mc-en">Agile software development</span></h3>
 <p class="mc-gist">ディベーとディングソイル（2008 年）の総説は、アジャイルの手法は大きな案件より小さなチームに向く、という先行の知見と合う、と書き、証拠の強さはとても低い、と断ります。</p>
 <p class="mc-origin">いくつもの手法をまとめて呼ぶ名なので、一つの提唱の論文を置かず、アジャイルの手法を調べた論文で示します。</p>
+<p class="mc-origin">語の由来と歴史は、<a href="agile.html">「アジャイルとは」</a>で見ています。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
 <li id="md-agile-small" data-peek-title="アジャイルの手法（総称）">アジャイルの手法は、大きな案件より小さなチームに向く、と先行の知見と合わせて書きます。<span class="mc-page">（ディベーとディングソイル、p.850）</span></li>
@@ -426,6 +429,7 @@
 <h3 class="mc-name">スクラム <span class="mc-en">Scrum</span></h3>
 <p class="mc-gist">フェルヴァイスとルッソ（2023 年）は、13 の事例から、スクラムのチームの効き目が五つの要因（応える速さ・関係者への関心・続く改善・チームの自律・経営の支え）に左右される、というモデルを組みました。1,978 チーム・4,940 人の回答で確かめると、モデルはデータによく合いました。</p>
 <p class="mc-origin">提唱の論文は置かず、スクラムのチームを調べた論文で示します。</p>
+<p class="mc-origin">語の由来と歴史は、<a href="agile.html#ag-scrum">「アジャイルとは」の「スクラムという名は、どこから来たか」</a>で見ています。</p>
 <p class="mc-h">論文が書く、合う場と条件</p>
 <ul class="mc-list">
 <li id="md-scrum-model" data-peek-title="スクラム">13 の事例の調査から、効き目が五つの要因（応える速さ・関係者への関心・続く改善・チームの自律・経営の支え）に左右される、というモデルを組みました。1,978 チームの 4,940 人の回答をチームごとにまとめて確かめると、モデルはデータによく合いました。効き目は、関係者の満足とチームの士気の二つで見ています。<span class="mc-page">（フェルヴァイスとルッソ、p.74:1・p.74:3・pp.74:20–21・p.74:24）</span></li>

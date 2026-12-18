@@ -37,6 +37,8 @@
     <meta name="pd-knowledge-authorship" content="pjdhiro-question">
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：pdTerm：台帳に載る。哲学と心理学の二十の定義を章ごとに並べ、「思考を、一旦どう定義するか」で定義を置く。reference：「二十の定義を、七つの群に分けてみる」「場所・道具・働き・場面・性格の五つの視点で並べる」の表と、「発達の段階によって」の表、「原典と、読む順」。内側の topic：reference（群と視点の表・段階の表・原典）">
     <title>思考とは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/thinking.html">
     <link rel="icon" href="../favicon.ico">
@@ -51,7 +53,7 @@
     <meta name="twitter:title" content="思考とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-25">
-    <meta property="article:modified_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +74,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "思考", "url": "https://uminomae.github.io/project-design-theory/reader/thinking.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-25",
-          "dateModified": "2026-12-17",
+          "dateModified": "2026-12-18",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "思考"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -97,14 +99,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-17<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/thinking/READER-thinking.md">ver. 1.047</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/thinking/READER-thinking.md">GitHub の原稿</a><br>
                 注記：引用の訳は Claude によるもので、人の校閲はしていません。
             </div>
             <header class="reader-hero">
-                <h1>思考とは <span class="reader-version" data-reader-version="1.065" title="版。直すたびに 0.001 上がります">ver. 1.065</span></h1>
+                <h1>思考とは <span class="reader-version" data-reader-version="1.070" title="版。直すたびに 0.001 上がります">ver. 1.070</span></h1>
                 <p class="reader-subtitle">「考える」の語は、何を指してきたか。哲学の歴史と心理学の、二十の定義を並べる</p>
             </header>
             <article class="reader-article prose-block">
@@ -126,12 +128,12 @@
 
 <ul>
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
-<li>ページの種類（ナレッジタイプ）：概念ページ（class の印）</li>
-<li>クラス：「思考」（抽象）</li>
+<li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
+<li>クラス：「思考」</li>
 <li>性質（属性）：「定義の群」「多く出る働き」「場所の言い方」「芯の候補」「幅」</li>
 <li>つながり（関連）：「創造的思考」「推論」「感情処理」</li>
 <li>区別するもの：「思う」</li>
-<li>制約：「二十の全部に共通する芯と読まない」「どれが正しい定義かを決めたと読まない」「統計を、思考の分け方の答えと読まない」</li>
+<li>制約：「二十の全部に共通する芯と読まない」</li>
 <li>下位の組（言い方）：「魂の中の対話と知」「意識のすべて」「比べて結び、判断する」「頭の中の表象と問題解決」「根拠に照らす」「体と頭の外」「一つずつ意図して進める」「このサイトの一旦の定義」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
@@ -142,21 +144,24 @@
 <p class="fig-title"><b>思考のクラス図</b> <a class="info-i" href="#fig-thinking-definition-props" aria-label="思考のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-thinking-definition" data-zoom data-zoom-title="思考のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 788" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「思考」（定義の群・多く出る働き・場所の言い方・芯の候補・幅）があり、下位の分け方として七つの群とこのサイトの一旦の定義（強めて描く）が並びます。「思う」との区別の線、創造的思考・推論・感情処理とのつながりの線、三つの制約の注があります。">
-<rect width="1200" height="788" fill="#ffffff"/>
-<rect x="382.5" y="30" width="435" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="52" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
-<text x="600" y="84" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">思考</text>
-<line x1="382.5" y1="98" x2="817.5" y2="98" stroke="#2e3a6e" stroke-width="2"/>
-<text x="400.5" y="128" font-size="19" text-anchor="start" fill="#0f172a">定義の群：二十の定義を七つの群に</text>
-<text x="400.5" y="162" font-size="19" text-anchor="start" fill="#0f172a">多く出る働き：判断すること</text>
-<text x="400.5" y="196" font-size="19" text-anchor="start" fill="#0f172a">場所の言い方：魂・意識・頭と脳・体と頭の外</text>
-<text x="400.5" y="230" font-size="19" text-anchor="start" fill="#0f172a">芯の候補：引き比べ、結び、判断へ向かう</text>
-<text x="400.5" y="264" font-size="19" text-anchor="start" fill="#0f172a">幅：意識のすべてから、根拠で確かめるまで</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 724" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に Class「思考」（定義の群・多く出る働き・場所の言い方・芯の候補・幅）があり、下位の分け方として七つの群とこのサイトの一旦の定義（強めて描く）が並びます。「思う」との区別の線、創造的思考・推論・感情処理とのつながりの線、三つの制約の注があります。">
+<rect width="1200" height="724" fill="#ffffff"/>
+<rect x="382.5" y="110" width="435" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">思考</text>
+<rect x="382.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="457.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="457.5,70 457.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M449.5,94.0 L457.5,110 L465.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="467.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="382.5" y1="178" x2="817.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="400.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">定義の群：二十の定義を七つの群に</text>
+<text x="400.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">多く出る働き：判断すること</text>
+<text x="400.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">場所の言い方：魂・意識・頭と脳・体と頭の外</text>
+<text x="400.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">芯の候補：引き比べ、結び、判断へ向かう</text>
+<text x="400.5" y="344" font-size="19" text-anchor="start" fill="#0f172a">幅：意識のすべてから、根拠で確かめるまで</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">創造的思考</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">考えが新しいものを生む</text>
-<polyline points="270,73.0 382.5,73.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 382.5,124" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">推論</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">思考の一つの形</text>
@@ -168,18 +173,18 @@
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">思う</text>
 <text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 情や感覚・瞬間の判断</text>
-<polyline points="382.5,264 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M277.9,333.0 L270,349.0 L287.6,345.7" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="382.5,344 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M285.6,340.3 L270,349.0 L286.3,356.3" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
-<polyline points="817.5,54 890,54 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="817.5,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
 <rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
-<polyline points="817.5,54 890,54 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="817.5,134 890,134 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="898" y="212" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<polyline points="600,424 600.0,294.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,278 L608.0,294.0 L592.0,294.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="600,424 600.0,374.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,358 L608.0,374.0 L592.0,374.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="612" y="416" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="424" x2="1035.0" y2="424" stroke="#334155" stroke-width="2"/>
 <line x1="165.0" y1="424" x2="165.0" y2="458" stroke="#334155" stroke-width="2"/>
@@ -208,11 +213,9 @@
 <line x1="1035.0" y1="524" x2="1035.0" y2="558" stroke="#334155" stroke-width="2"/>
 <rect x="905.0" y="558" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="1035.0" y="593" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
-<rect x="20" y="648" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="20" y="648" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="682" font-size="17" text-anchor="start" fill="#0f172a">{二十の全部に共通する芯と読まない}</text>
-<text x="36" y="714" font-size="17" text-anchor="start" fill="#0f172a">{どれが正しい定義かを決めたと読まない}</text>
-<text x="36" y="746" font-size="17" text-anchor="start" fill="#0f172a">{統計を、思考の分け方の答えと読まない}</text>
-<polyline points="817.5,258 1192,258 1192,708.0 1180,708.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="817.5,338 1192,338 1192,676.0 1180,676.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>思考を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -444,7 +447,7 @@
 
 <p>デューイは四つを分けたうえで、これらの働きのあいだに、はっきりした境目は無い、と書きます。考えることのいろいろな形は、気づかないうちに互いに溶け合っている、と。そのうえで、この本では、考えることを、今ある事実が別の事実を示し、前のものを根拠に後のものを信じるように導く働き、と定めます。</p>
 <p>その例に、デューイは、注意深く根拠を調べることと、気ままな空想の流れのあいだにある、考えることの初歩の場面を挙げます。暖かい日に歩いていて、空気が涼しくなったのに気づき、雨が降りそうだと思い、見上げると日を遮る黒い雲が見えたので、足を速める人です。空気の涼しさは、雨を示すものとして扱われています。雲の形に人の顔を思い浮かべるのも、何かが別の何かを思い出させる点では同じですが、その顔が本当にあるかどうかは考えもしません。見たものと思い浮かんだものとのつながりを考え、見たものを信じる根拠として扱うかどうかで、二つは分かれます。</p>
-<p>デューイが、「考える」ことの起こりを困りごとに置き、解決の見込みを思いつくことを推論の芯と呼んだ段は、「<a href="creative-thinking.html#仮説は困ったところから出てくる">創造的思考とは</a>」で見ています。</p>
+<p>デューイが、「考える」ことの起こりを困りごとに置き、解決の見込みを思いつくことを推論の芯と呼んだ段は、「<a href="hypothesis-thinking.html#仮説は困ったところから出てくる">仮説思考とは</a>」で見ています。</p>
 <details class="acc"><summary>出典</summary>
 
 <p>出典：デューイ『How We Think』1910 第 1 章「What Is Thought?」（D. C. Heath。<a href="https://archive.org/details/howwethink03dewegoog">Internet Archive の Google の走査</a>で本文照合済。p.1 の「No words are oftener on our lips than thinking and thought.」、pp.2–6 の四つの意味、p.6 の「Active, persistent, and careful consideration of any belief or supposed form of knowledge in the light of the grounds that support it, and the further conclusions to which it tends」「There are, however, no sharp lines of demarcation between the various operations just outlined」「the different modes of thinking blend insensibly into one another」、pp.6–8 の涼しさと雨・雲と顔の例、pp.8–9 の「Thinking, for the purposes of this inquiry, is defined accordingly as that operation in which present facts suggest other facts (or truths)」）。</p>

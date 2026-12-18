@@ -6,6 +6,7 @@
 
 見ること：
 1. 印の書き方：<!--UML: で始まる注が、知っている印の形（小文字の種類・空白・中身）になっているか。
+   近い形（<!-- uml：…・<!--UML: class…・全角の ｜ で区切った欄）も止める（印の無いページも見る。2026-12-18）。
 2. 印の中身：種類が決まりの中か。class の印がページに一つか。| で区切る欄の数が足りているか。
 3. 図の件：印のあるページには、concept-figures.json に「（ページ）-definition」の件があり、from_uml を持ち、
    status が live で、ページに <!--FIGURE:（ページ）-definition--> の印があるか。
@@ -17,6 +18,16 @@
    アダプタの表の 1 列目と同じ並びか（二枚をまたぐ点検）。
 7. 段 6：やり方・アダプタ・テストコード・記録のページは、図「（ページ）-uml」を開いて置き、置いた図が今の印と形から描いたものと同じか。
 8. 公開の概念ページ（concept-pages.json の type が concept で、html を持つもの）は、どれも印を持つ（2026-12-17。印の無いページを残さない）。
+9. 種類と形（§8.5・2026-12-18）：class の印に抽象（| abstract）を付けない。標準ライブラリ（std-lib）に
+   下位の組（genset）が無ければ知らせる（該当無しの書き方を決めてから止める）。自作ライブラリの一般化・«区別» は
+   要るときだけなので見ない（2026-12-19・設計書に合わせた）。
+   種類はページの雛形（pd/scripts/reader-（ページ）-template.html）の head の pd-knowledge-type から読む。
+10. 範囲（§8.1・§8.2・2026-12-19）：pd・cs・as・ks・blog の公開の HTML のうち、置き場が本体・設計の文書・説明（src・docs・readme）のページは、
+   種類ごとの印（ライブラリ→class・やり方→operations・アダプタ→interface・テストコード→tests・記録→instances）を持つ。
+   版のページ（-en・-hs・-summary・translations/）は元のページから受け、自分では持たない。
+   今は知らせるだけ（種類ごとに 0 になったら止める）。正本が HTML だけのページは、印の置き方がまだ決まっていないので別に数える。
+11. 知らせ（§8.2・2026-12-19）：class の印のページに、サイトの二つの «interface» の部品の印
+   （<!--CP:five-stages-->・<!--CP:stage-reception-->）が無い。assoc・distinct の相手が、どのページの class の名でもない。
 
 見るのは pd/knowledge/ の下の正本 md（READER-*.md）のうち、git が追うものと、まだ add していない新しいもの。
 """
@@ -36,11 +47,9 @@ import uml_form_marks  # noqa: E402
 FIGURES = PD / "knowledge/research/concept-pages/concept-figures.json"
 PAGES = PD / "knowledge/research/concept-pages/concept-pages.json"
 ANY = re.compile(r"<!--UML:(.*?)-->", re.S)
-# 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧）
-FIELDS = {"class": (1, 2), "general": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
-          "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3),
-          "operations": (1, 1),  # やり方のページの印（§8.6）
-          "interface": (1, 1), "tests": (1, 2), "instances": (1, 2), "slot": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
+KTYPE = re.compile(r'<meta name="pd-knowledge-type" content="([^"]+)"')
+# 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧）。描く道具と同じ表を引く
+FIELDS = uml_class_marks.FIELDS
 FORM = ("interface", "tests", "instances")
 
 
@@ -60,9 +69,14 @@ def main():
     form = {k: {} for k in FORM}
     for p in md_files():
         md = p.read_text(encoding="utf-8")
+        rel = p.relative_to(REPO)
+        # 近い形（空白・小文字・全角のコロン・全角の ｜）は、組み立てが黙って捨てるか欄をまとめるので止める（2026-12-18）
+        near = uml_class_marks.near_marks(md)
+        if near:
+            errs += [f"{rel}：印の形が決まりと違う：{x}（<!--UML:種類 中身-->・欄は半角の |）" for x in near]
+            continue
         if "<!--UML:" not in md:
             continue
-        rel = p.relative_to(REPO)
         bad = False
         for body in ANY.findall(md):
             m = re.fullmatch(r"([a-z]+) (.+)", body, re.S)
@@ -71,6 +85,10 @@ def main():
                 bad = True
                 continue
             kind, rest = m.groups()
+            if kind == "class" and [x.strip() for x in rest.split("|")][1:] == ["abstract"]:
+                errs.append(f"{rel}：class の印に抽象（| abstract）がある。抽象は使わない（設計書 §8.5 の「種類と形」）")
+                bad = True
+                continue
             if kind not in FIELDS:
                 errs.append(f"{rel}：知らない印の種類 {kind}（決まりは {'・'.join(FIELDS)}）")
                 bad = True
@@ -120,6 +138,12 @@ def main():
             errs.append(f"{rel}：class の印が {md.count('<!--UML:class ')} 個（ページに一つ）")
             bad = True
         marked[page] = (rel, md, bad)
+        # 種類と形（§8.5・2026-12-18）：種類から引く形は、§6 の書き方の決まりの写しだけ
+        tp = REPO / "pd" / "scripts" / f"reader-{page}-template.html"
+        km = KTYPE.search(tp.read_text(encoding="utf-8")) if tp.exists() else None
+        kt = km.group(1) if km else None
+        if kt == "std-lib" and "<!--UML:genset " not in md:
+            notes.append(f"{rel}：標準ライブラリのページに、ほかの言い方と並べる下位の組（genset）がまだ無い")
 
     for page, (rel, md, bad) in marked.items():
         fid = f"{page}-definition"
@@ -196,6 +220,8 @@ def main():
         if hub is not None and hub != a["name"]:
             errs.append(f"{rel}：head の束ねる約束「{hub}」が、約束の印の名「{a['name']}」と違う")
 
+    notes += scope_notes(classes, marked)
+
     if errs:
         print("\n".join("NG：" + e for e in errs))
         return 1
@@ -204,6 +230,71 @@ def main():
     for n in notes:
         print("知らせ：" + n)
     return 0
+
+
+NEED = {"std-lib": "class", "own-lib": "class", "ext-lib": "class", "proc": "operations",
+        "adapter": "interface", "test": "tests", "log": "instances"}
+KPLACE = re.compile(r'<meta name="pd-knowledge-place" content="([^"]+)"')
+COPY = re.compile(r"-(en|hs|summary)$")
+
+
+def short(names, n=8):
+    names = sorted(names)
+    return "・".join(names[:n]) + (f" ほか {len(names) - n}" if len(names) > n else "")
+
+
+def scope_notes(classes, marked):
+    """§8.1・§8.2 の知らせ。止めない（種類ごとに 0 になったら止める検査に上げる）。"""
+    out = []
+    ls = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard"],
+                        cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
+    reader = {Path(x).stem.removeprefix("READER-"): REPO / x for x in ls
+              if Path(x).name.startswith("READER-") and x.endswith(".md")}
+    missing, htmlonly, copies = {}, {}, []
+    for x in ls:
+        if not x.endswith(".html") or x.split("/")[0] not in ("pd", "cs", "as", "ks", "blog"):
+            continue
+        if x.endswith("-template.html") or "/_template/" in x:
+            continue
+        try:
+            h = (REPO / x).read_text(encoding="utf-8")
+        except (OSError, UnicodeDecodeError):
+            continue
+        km, pm = KTYPE.search(h), KPLACE.search(h)
+        if not km or not pm or pm.group(1) not in ("src", "docs", "readme") or km.group(1) not in NEED:
+            continue
+        slug, kind = Path(x).stem, NEED[km.group(1)]
+        src = reader.get(slug)
+        if "/translations/" in x or COPY.search(slug):
+            if src and "<!--UML:" in src.read_text(encoding="utf-8"):
+                copies.append(slug)
+            continue
+        if not src:
+            htmlonly.setdefault(km.group(1), []).append(slug)
+            continue
+        if f"<!--UML:{kind} " not in src.read_text(encoding="utf-8"):
+            missing.setdefault(km.group(1), []).append(slug)
+    for kt in NEED:
+        if missing.get(kt):
+            out.append(f"§8.1：{kt} のページに {NEED[kt]} の印が無い {len(missing[kt])} 枚：{short(missing[kt])}")
+    if htmlonly:
+        n = sum(len(v) for v in htmlonly.values())
+        out.append(f"§8.1：正本が HTML だけで、印の置き方がまだ決まっていないページ {n} 枚：" +
+                   "・".join(f"{k} {len(v)}" for k, v in htmlonly.items()))
+    if copies:
+        out.append(f"§8.1：版のページが自分で印を持つ（元から受ける決まり）：{short(copies)}")
+    noface = [p for p, (rel, md, bad) in marked.items()
+              if "<!--CP:five-stages-->" not in md or "<!--CP:stage-reception-->" not in md]
+    if noface:
+        out.append(f"§8.5：サイトの二つの «interface» を実現する部品の印が無い class のページ {len(noface)} 枚：{short(noface)}")
+    stray = set()
+    for p, (rel, md, bad) in marked.items():
+        for k, who in re.findall(r"<!--UML:(assoc|distinct) ([^|]+?)\s*\|", md):
+            if who.strip() not in classes:
+                stray.add(f"{p}→{who.strip()}")
+    if stray:
+        out.append(f"§8.5：assoc・distinct の相手が、どのページの class の名でもない {len(stray)} 本：{short(stray)}")
+    return out
 
 
 if __name__ == "__main__":

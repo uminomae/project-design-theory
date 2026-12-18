@@ -1,0 +1,28 @@
+/* page-toc.css — cs・ks の読み物の右の目次の色（2026-12-18）。形は toc.css（pd の読み物・HOME と共用）。
+   cs・ks の読み物は暗い地で、pd の変数（tokens.css）を読まない。toc.css が使う名前に、暗い地の値を目次の中だけで当てる。
+   印の色は、ページの変数（ks：--reading-link・cs：--ds-color-link）を使う。 */
+body.page-toc :is(#toc, #toc-btn, #toc-bd) {
+    --ink: #e6ebf5;
+    --mute: rgba(195, 203, 220, 0.7);
+    --navy: #ffffff;
+    --white: #e6ebf5;
+    --gold: var(--reading-link, rgb(var(--ds-color-link, 130, 170, 255)));
+    --glass-bg-strong: rgba(10, 13, 26, 0.96);
+    --glass-bg-medium: rgba(120, 160, 255, 0.12);
+    --glass-border-soft: rgba(255, 255, 255, 0.12);
+    --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+    --glass-shadow-modal: 0 12px 40px rgba(0, 0, 0, 0.5);
+    --serif-jp: "Noto Serif JP", "Hiragino Mincho ProN", serif;
+    --sans: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+}
+
+/* 右下のボタンは、頭の部品と同じ暗いすりガラス */
+body.page-toc #toc-btn {
+    background: rgba(14, 18, 34, 0.85);
+    color: var(--ink);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+body.page-toc #toc-bd { background: rgba(0, 0, 0, 0.45); }

@@ -6,6 +6,7 @@
 - 見出しは、読み物の章（details.sec の summary）と、id の付いた h2・h3。id があれば、結果からその見出しへ飛べる。
   機械向けの要約（#llm-summary）と、出典・詳しくの畳み（details.acc）は入れない。
 - 日本語のページ（reader/*.html）と兄弟の探究の頭（as/・cs/・ks/）は lang "ja"、英語のページ（reader/*-en.html）は lang "en"。
+- 兄弟の探究の読み物（cs/reader/*.html・ks の読み物 2 枚。2026-12-18）も入れる。-en.html は lang "en"。
 - 字だけを取り、HTML は持ち込まない。手で直さない。
 
 本文の索引（2026-12-10。pjdhiro の決め：本文にだけ出る言葉〔人名・論の名・たとえ〕も引けるようにする。外のサービスは使わない）：
@@ -235,14 +236,20 @@ def item(key: str, path: Path, lang: str) -> dict:
 
 def sources() -> list[tuple[str, Path, str]]:
     found: list[tuple[str, Path, str]] = []
-    for path in sorted((PD / "reader").glob("*.html")):
+    # AI協働のノートは ai-collab/ にある（2026-12-18）
+    for path in sorted((PD / "reader").glob("*.html")) + sorted((PD / "ai-collab").glob("*.html")):
         if 'http-equiv="refresh"' in path.read_text(encoding="utf-8")[:4000]:
             continue  # 転送だけのページは入れない
         lang = "en" if path.name.endswith("-en.html") else "ja"
-        found.append((f"reader/{path.name}", path, lang))
+        found.append((f"{path.parent.name}/{path.name}", path, lang))
     for key, path in bps.SIBLINGS.items():
         if path.exists():
             found.append((key, path, "ja"))
+    # 兄弟の探究の読み物（cs の読み物・ks の読み物。2026-12-18・頭の部品をそろえたときに足した）
+    repo = PD.parent
+    for path in sorted((repo / "cs/reader").glob("*.html")) + [repo / "ks/connection-stability.html", repo / "ks/signal-layers.html"]:
+        if path.exists():
+            found.append((path.relative_to(repo).as_posix(), path, "en" if path.name.endswith("-en.html") else "ja"))
     return found
 
 

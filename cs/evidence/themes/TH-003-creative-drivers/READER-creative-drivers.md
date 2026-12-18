@@ -24,6 +24,8 @@ build_recipe:
 # ページの題・説明・見出し（scripts/build-reader-th.py がテンプレートの PAGE_ の差し込み口に入れる）
 page:
   role: own-lib
+  dita_type: pdInquiry
+  dita_note: "読む：pdInquiry：「一 問いと、今の見方」で問いを立て、「二 心理・思考・感覚の面」で面ごとに論を見て、「三 まだ論じていないこと」で開いた問いを置く。reference：二章の中の論を並べる表。内側の topic：二章の論を並べる表を内側の reference"
   title: 創造の駆動源は何？（工事中）
   description: 創造は、何に動かされて起きるのか。「創造とは」の五段階が書く形の次に、創造の駆動源を、心理・思考・感覚という人の内面の面から見る読み物です。工事中です。
   h1: 創造の駆動源は何？
@@ -75,7 +77,7 @@ page:
 
 <details><summary>出典</summary>
 
-出典：Peirce (1877) "The Fixation of Belief", *Popular Science Monthly* 12:1–15（[Cohen 編『Chance, Love, and Logic』（1923）の再録（Internet Archive）](https://archive.org/details/chanceloveandlog00peiruoft)で本文照合済。pp.15–16）。Dewey (1910) *How We Think*. D.C. Heath（[カリフォルニア大学図書館の本の走査（Internet Archive）](https://archive.org/details/howwethink00deweiala)で本文照合済。p.72）。どちらも、読み物「[創造的思考とは](https://uminomae.github.io/project-design-theory/reader/creative-thinking.html#ct-dewey)」で本文照合したものを引き継いで使っています。訳は Claude。
+出典：Peirce (1877) "The Fixation of Belief", *Popular Science Monthly* 12:1–15（[Cohen 編『Chance, Love, and Logic』（1923）の再録（Internet Archive）](https://archive.org/details/chanceloveandlog00peiruoft)で本文照合済。pp.15–16）。Dewey (1910) *How We Think*. D.C. Heath（[カリフォルニア大学図書館の本の走査（Internet Archive）](https://archive.org/details/howwethink00deweiala)で本文照合済。p.72）。どちらも、読み物「[仮説思考とは](https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html#ht-dewey)」で本文照合したものを引き継いで使っています。訳は Claude。
 
 </details>
 
@@ -186,7 +188,7 @@ page:
 
 ### 思考の面：考えを、何が動かすか
 
-<a id="cd-thinking"></a>新しい考えは、どこから来るのか。考えることを何が動かすかは、論ごとに違う面で書かれてきました。読み物「[創造的思考とは](https://uminomae.github.io/project-design-theory/reader/creative-thinking.html#ct-drivers)」で読んだ論から、駆動源にあたる記述を並べます。
+<a id="cd-thinking"></a>新しい考えは、どこから来るのか。考えることを何が動かすかは、論ごとに違う面で書かれてきました。読み物「[仮説思考とは](https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html#ht-drivers)」で読んだ論から、駆動源にあたる記述を並べます。
 
 <div class="tablefit cols-2">
 
@@ -209,7 +211,7 @@ page:
 
 <details><summary>出典</summary>
 
-どれも、読み物「[創造的思考とは](https://uminomae.github.io/project-design-theory/reader/creative-thinking.html)」と「[パースの創造的な愛と、アブダクション](https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html)」で本文照合したものを引き継いで使っています。訳は Claude。
+どれも、読み物「[創造的思考とは](https://uminomae.github.io/project-design-theory/reader/creative-thinking.html)」「[仮説思考とは](https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html)」と「[パースの創造的な愛と、アブダクション](https://uminomae.github.io/project-design-theory/reader/peirce-love-abduction.html)」で本文照合したものを引き継いで使っています。訳は Claude。
 
 - Peirce (1877) "The Fixation of Belief"（[『Chance, Love, and Logic』の再録（Internet Archive）](https://archive.org/details/chanceloveandlog00peiruoft)。pp.15–16）
 - Dewey (1910) *How We Think*（[カリフォルニア大学図書館の本の走査（Internet Archive）](https://archive.org/details/howwethink00deweiala)。p.12）

@@ -107,6 +107,11 @@ def schema():
         {"const": "draft", "title": "工事中", "description": "帯の状態の行が「工事中」のページ"},
         {"const": "beta", "title": "随時更新中（ベータ版）", "description": "帯の状態の行が「随時更新中（ベータ版）」のページ"},
     ]
+    # DITA の型は、道具（pd/scripts/dita_table_markup.py の TYPES・検査が設計書 §6 の表と照らす）から。元の型を説明に書く
+    sys.path.insert(0, os.path.join(REPO, "pd", "scripts"))
+    import dita_table_markup
+    dita = [{"const": t, "description": ("元の型：" + b) if not b.startswith("—") else "DITA 1.3 の元の型（どの足した型にも当たらない残り）"}
+            for t, b in dita_table_markup.TYPES]
     # 値の一覧は、検査（check-page-kinds.py）と同じでなければ止める
     for name, got, want in (("ナレッジタイプ", types, cpk.ROLES), ("置き場", places, cpk.PLACES),
                             ("文責", auth, cpk.AUTHORSHIPS), ("状態", status, set(cpk.STATUSES))):
@@ -122,9 +127,10 @@ def schema():
             "knowledgePlace": {"description": "<meta name=\"pd-knowledge-place\">。置き場（層 1）。設計図書 §4.0", "oneOf": places},
             "authorship": {"description": "<meta name=\"pd-knowledge-authorship\">。文責＝人間のチェックの程度。設計図書 §4.2", "oneOf": auth},
             "status": {"description": "<meta name=\"pd-page-status\">。ページの状態。設計図書 §10.1", "oneOf": status},
+            "ditaType": {"description": "<meta name=\"pd-dita-type\">。一枚の中身の主の DITA の型（DITA 1.3 の型と、このサイト向けに特殊化した型）。設計図書 §6", "oneOf": dita},
             "page": {
                 "type": "object",
-                "required": ["url", "path", "title", "lang", "knowledgeType", "knowledgePlace", "authorship"],
+                "required": ["url", "path", "title", "lang", "knowledgeType", "knowledgePlace", "authorship", "ditaType"],
                 "properties": {
                     "url": {"type": "string", "format": "uri"},
                     "path": {"type": "string", "description": "repo の中の道"},
@@ -133,6 +139,7 @@ def schema():
                     "knowledgeType": {"$ref": "#/$defs/knowledgeType"},
                     "knowledgePlace": {"$ref": "#/$defs/knowledgePlace"},
                     "authorship": {"$ref": "#/$defs/authorship"},
+                    "ditaType": {"$ref": "#/$defs/ditaType"},
                     "status": {"anyOf": [{"$ref": "#/$defs/status"}, {"type": "null"}], "description": "null は帯に状態の行が無いページ"},
                     "version": {"type": ["string", "null"], "description": "題の隣の版（ver. 1.xxx の数）。null は版の無いページ"},
                     "parents": {"type": "array", "items": {"type": "string", "format": "uri"}, "description": "このページを呼ぶ目次（map）のページ"},
@@ -165,7 +172,7 @@ def pages():
         if kt in (None, "outside"):
             continue
         t = re.search(r"<title>(.*?)</title>", s, flags=re.S)
-        lang = re.search(r'<html[^>]*\blang="([^"]+)"', s)
+        lang = re.search(r'<html[^>]*(?<![\w-])lang="([^"]+)"', s)
         ver = re.search(r'data-reader-version="([^"]+)"', s)
         u = url_of(rel)
         recs.append({
@@ -177,6 +184,7 @@ def pages():
             "knowledgePlace": meta(s, "pd-knowledge-place"),
             "authorship": meta(s, "pd-knowledge-authorship"),
             "status": meta(s, "pd-page-status"),
+            "ditaType": meta(s, "pd-dita-type"),
             "version": ver.group(1) if ver else None,
             "_hub": meta(s, "pd-adapts-hub"), "_members": meta(s, "pd-adapts-members"), "_items": meta(s, "pd-adapts-items"),
         })
@@ -228,7 +236,7 @@ def pages():
                               "members": base + (side(pg, it) if url_of("pd/" + pg) in known else [w["term"]])})
             r["itemAdapters"] = {"source": it, "items": items}
     recs.sort(key=lambda r: r["url"])
-    keys = ["url", "path", "title", "lang", "knowledgeType", "knowledgePlace", "authorship", "status", "version", "parents", "calls"]
+    keys = ["url", "path", "title", "lang", "knowledgeType", "knowledgePlace", "authorship", "ditaType", "status", "version", "parents", "calls"]
     return [{**{k: r[k] for k in keys}, **{k: r[k] for k in ("adapts", "itemAdapters") if k in r}} for r in recs]
 
 

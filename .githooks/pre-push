@@ -7,6 +7,30 @@
 #   - 印の commit の番号が、push する commit と同じ
 #   - 印を置いてから 30 分以内
 # このフックで止まらないもの：git push --no-verify、GitHub の上での操作（docs/PUBLISH-CHECK.md）。
+# 送る commit の文を、commit-msg と同じ決まりで照らす（2026-12-18）。
+# commit-msg は git cherry-pick・git rebase（reword を除く）では動かないので、そこを通った commit もここで止める。
+# 照らすのは、送り先にまだ無い commit だけ（送り先の枝にあるもの・ほかの枝で origin に送ってあるものは照らさない）。
+hookdir="$(cd "$(dirname "$0")" && pwd)"
+zero="0000000000000000000000000000000000000000"
+refs="$(cat)"
+msgfile="$(mktemp "${TMPDIR:-/tmp}/pre-push-msg.XXXXXX")"
+trap 'rm -f "$msgfile"' EXIT
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ -n "$local_sha" ] && [ "$local_sha" != "$zero" ] || continue
+  if [ "$remote_sha" = "$zero" ] || ! git cat-file -e "$remote_sha" 2>/dev/null; then
+    commits="$(git rev-list "$local_sha" --not --remotes=origin)"
+  else
+    commits="$(git rev-list "$remote_sha..$local_sha")"
+  fi
+  for c in $commits; do
+    git log -1 --format=%B "$c" > "$msgfile"
+    if ! "$hookdir/commit-msg" "$msgfile"; then
+      echo "pre-push: 上は commit ${c:0:9}（$(git log -1 --format=%s "$c" | cut -c1-40)…）の文。git commit --amend か git rebase -i の reword で直してから送る（docs/rules/git.md）。" >&2
+      exit 1
+    fi
+  done
+done <<< "$refs"
+
 gitdir="$(cd "$(git rev-parse --git-dir)" && pwd)"
 stamp="$gitdir/PUBLISH_MAIN_CHECKED"
 limit=1800
@@ -36,5 +60,5 @@ while read -r local_ref local_sha remote_ref remote_sha; do
     } >&2
     exit 1
   fi
-done
+done <<< "$refs"
 exit 0

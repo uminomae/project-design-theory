@@ -35,6 +35,8 @@
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>ナレッジタイプとは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/knowledge-type.html">
     <link rel="icon" href="../favicon.ico">
@@ -49,7 +51,7 @@
     <meta name="twitter:title" content="ナレッジタイプとは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-17">
-    <meta property="article:modified_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -70,7 +72,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "ナレッジタイプ", "url": "https://uminomae.github.io/project-design-theory/reader/knowledge-type.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-17",
-          "dateModified": "2026-12-17",
+          "dateModified": "2026-12-18",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "ナレッジタイプ"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -94,13 +96,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-17<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
-                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/knowledge-type/READER-knowledge-type.md">GitHub の原稿</a>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/knowledge-type/READER-knowledge-type.md">GitHub の原稿</a><br>
+                注記：まだ部品の一部が工事中のページです。
             </div>
             <header class="reader-hero">
-                <h1>ナレッジタイプとは <span class="reader-version" data-reader-version="1.013" title="版。直すたびに 0.001 上がります">ver. 1.013</span></h1>
+                <h1>ナレッジタイプとは <span class="reader-version" data-reader-version="1.018" title="版。直すたびに 0.001 上がります">ver. 1.018</span></h1>
                 <p class="reader-subtitle">ページを、プログラムの部品にたとえて分けた種類</p>
             </header>
             <article class="reader-article prose-block">
@@ -108,7 +111,6 @@
 <p>このサイトには、語の意味を書くページ、手順を書くページ、案内だけのページ、記録のページが混ざっています。ナレッジタイプは、一枚のページを、プログラムの部品にたとえて分けた種類です。このサイトが立てた語です。</p>
 <p>種類を分ける大事な目は、手順があるかです。手順でなければ、どれだけ知識を書いても、それだけでは実行できません。</p>
 <p>このサイトの全部のページに、どの種類が何枚あるかは「<a href="site-knowledge-type.html">ナレッジタイプ：ページをコードの部品にたとえる</a>」にあります。ここでは、ナレッジタイプという語と、種類の分け方を見ます。</p>
-<p>🚧 まだ部品の一部が工事中のページです。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -123,13 +125,13 @@
 
 <ul>
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
-<li>ページの種類（ナレッジタイプ）：概念ページ（class の印）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「ナレッジタイプ」</li>
 <li>何の一種か（汎化）：「ページの分け方」</li>
 <li>性質（属性）：「たとえ」「層 1」「層 2」「分ける目」「決め方」</li>
 <li>つながり（関連）：「公開前の検査」</li>
-<li>区別するもの：「入れ物の名」「UML・C4 モデル」「DITA」</li>
-<li>制約：「repo の置き場の列を、実際のフォルダと読まない」「ページが機械のように実行されると読まない」</li>
+<li>区別するもの：「入れ物の名」「UML」「C4 モデル」「DITA」</li>
+<li>制約：「置き場を、repo の実際のフォルダと読まない」「ページが機械のように実行されると読まない」</li>
 <li>下位の組（層 2 の働き）：「目次」「やり方」「ライブラリ」「アダプタ」「テストコード」「記録」</li>
 <li>満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」</li>
 <li>読み取り元：ページに置いた class の印</li>
@@ -140,76 +142,83 @@
 <p class="fig-title"><b>ナレッジタイプのクラス図</b> <a class="info-i" href="#fig-knowledge-type-definition-props" aria-label="ナレッジタイプのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-knowledge-type-definition" data-zoom data-zoom-title="ナレッジタイプのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 786" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央にナレッジタイプの箱（たとえ・層 1・層 2・分ける目・決め方）があり、上に一般の語「ページの分け方」、下に層 2 の働きの下位、横に入れ物の名・UML と C4 モデル・DITA との区別と公開前の検査への関連、二つの制約の注が付きます。">
-<rect width="1200" height="786" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 848" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央にナレッジタイプの箱（たとえ・層 1・層 2・分ける目・決め方）があり、上に一般の語「ページの分け方」、下に層 2 の働きの下位、横に入れ物の名・UML と C4 モデル・DITA との区別と公開前の検査への関連、二つの制約の注が付きます。">
+<rect width="1200" height="848" fill="#ffffff"/>
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
 <text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">ページの分け方</text>
-<rect x="410.0" y="170" width="380" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="192" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ</text>
-<text x="600" y="224" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ナレッジタイプ</text>
-<line x1="410.0" y1="238" x2="790.0" y2="238" stroke="#2e3a6e" stroke-width="2"/>
-<text x="428.0" y="268" font-size="19" text-anchor="start" fill="#0f172a">たとえ：プログラムの部品</text>
-<text x="428.0" y="302" font-size="19" text-anchor="start" fill="#0f172a">層 1：置き場（説明・本体など）</text>
-<text x="428.0" y="336" font-size="19" text-anchor="start" fill="#0f172a">層 2：働き（目次・やり方など）</text>
-<text x="428.0" y="370" font-size="19" text-anchor="start" fill="#0f172a">分ける目：手順があるか</text>
-<text x="428.0" y="404" font-size="19" text-anchor="start" fill="#0f172a">決め方：層 1 を先に、次に層 2</text>
-<polyline points="600,170 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="616" y="138" font-size="16" text-anchor="start" fill="#334155">管理のための一つのフィルター</text>
+<rect x="410.0" y="190" width="380" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="234" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ナレッジタイプ</text>
+<rect x="410.0" y="112" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="485.0" y="137" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="485.0,150 485.0,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,174.0 L485.0,190 L493.0,174.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="495.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="410.0" y1="258" x2="790.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
+<text x="428.0" y="288" font-size="19" text-anchor="start" fill="#0f172a">たとえ：プログラムの部品</text>
+<text x="428.0" y="322" font-size="19" text-anchor="start" fill="#0f172a">層 1：置き場（説明・本体など）</text>
+<text x="428.0" y="356" font-size="19" text-anchor="start" fill="#0f172a">層 2：働き（目次・やり方など）</text>
+<text x="428.0" y="390" font-size="19" text-anchor="start" fill="#0f172a">分ける目：手順があるか</text>
+<text x="428.0" y="424" font-size="19" text-anchor="start" fill="#0f172a">決め方：層 1 を先に、次に層 2</text>
+<polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">管理のための一つのフィルター</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">公開前の検査</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">印の無いページを止める</text>
-<polyline points="270,73.0 410.0,184" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 410.0,204" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">入れ物の名</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">«区別» 概念ページ・読み物</text>
-<polyline points="410.0,184 270,165.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.9,159.2 L270,165.0 L284.8,175.1" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="410.0,204 270,165.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M287.6,161.6 L270,165.0 L283.3,177.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">UML・C4 モデル</text>
+<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">UML</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">«区別» ファイルを置く所</text>
 <polyline points="410.0,257.0 270,257.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">DITA</text>
-<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 一枚の中身の型と骨組み</text>
+<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">C4 モデル</text>
+<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» ファイルを置く所</text>
 <polyline points="410.0,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">DITA</text>
+<text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 一枚の中身の型と骨組み</text>
+<polyline points="410.0,424 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M284.9,431.1 L270,441.0 L286.8,447.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
-<polyline points="790.0,194 890,194 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="790.0,214 890,214 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
-<polyline points="790.0,194 890,194 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="790.0,214 890,214 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<polyline points="600,454 600.0,434.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,418 L608.0,434.0 L592.0,434.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="446" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 層 2 の働き</text>
-<line x1="12" y1="454" x2="1035.0" y2="454" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="454" x2="165.0" y2="488" stroke="#334155" stroke-width="2"/>
-<rect x="35.0" y="488" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="165.0" y="523" font-size="17" text-anchor="middle" fill="#0f172a">目次</text>
-<line x1="455.0" y1="454" x2="455.0" y2="488" stroke="#334155" stroke-width="2"/>
-<rect x="325.0" y="488" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="455.0" y="523" font-size="17" text-anchor="middle" fill="#0f172a">やり方</text>
-<line x1="745.0" y1="454" x2="745.0" y2="488" stroke="#334155" stroke-width="2"/>
-<rect x="615.0" y="488" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="745.0" y="523" font-size="17" text-anchor="middle" fill="#0f172a">ライブラリ</text>
-<line x1="1035.0" y1="454" x2="1035.0" y2="488" stroke="#334155" stroke-width="2"/>
-<rect x="905.0" y="488" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1035.0" y="523" font-size="17" text-anchor="middle" fill="#0f172a">アダプタ</text>
-<line x1="12" y1="554" x2="745.0" y2="554" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="454" x2="12" y2="554" stroke="#334155" stroke-width="2"/>
-<line x1="455.0" y1="554" x2="455.0" y2="588" stroke="#334155" stroke-width="2"/>
-<rect x="325.0" y="588" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="455.0" y="623" font-size="17" text-anchor="middle" fill="#0f172a">テストコード</text>
-<line x1="745.0" y1="554" x2="745.0" y2="588" stroke="#334155" stroke-width="2"/>
-<rect x="615.0" y="588" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="745.0" y="623" font-size="17" text-anchor="middle" fill="#0f172a">記録</text>
-<rect x="20" y="678" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="712" font-size="17" text-anchor="start" fill="#0f172a">{repo の置き場の列を、実際のフォルダと読まない}</text>
-<text x="36" y="744" font-size="17" text-anchor="start" fill="#0f172a">{ページが機械のように実行されると読まない}</text>
-<polyline points="790.0,398 1192,398 1192,722.0 1180,722.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="600,516 600.0,454.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,438 L608.0,454.0 L592.0,454.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="508" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 層 2 の働き</text>
+<line x1="12" y1="516" x2="1035.0" y2="516" stroke="#334155" stroke-width="2"/>
+<line x1="165.0" y1="516" x2="165.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="35.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="165.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">目次</text>
+<line x1="455.0" y1="516" x2="455.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="325.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">やり方</text>
+<line x1="745.0" y1="516" x2="745.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">ライブラリ</text>
+<line x1="1035.0" y1="516" x2="1035.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="905.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1035.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">アダプタ</text>
+<line x1="12" y1="616" x2="745.0" y2="616" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="516" x2="12" y2="616" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="616" x2="455.0" y2="650" stroke="#334155" stroke-width="2"/>
+<rect x="325.0" y="650" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="455.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">テストコード</text>
+<line x1="745.0" y1="616" x2="745.0" y2="650" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="650" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="745.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">記録</text>
+<rect x="20" y="740" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="774" font-size="17" text-anchor="start" fill="#0f172a">{置き場を、repo の実際のフォルダと読まない}</text>
+<text x="36" y="806" font-size="17" text-anchor="start" fill="#0f172a">{ページが機械のように実行されると読まない}</text>
+<polyline points="790.0,418 1192,418 1192,784.0 1180,784.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>ナレッジタイプを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -237,7 +246,7 @@
 </div></details><details class="sec" id="ナレッジタイプの陰に隠れる細かな事柄" open><summary><h2 class="sec-h2">ナレッジタイプの陰に隠れる細かな事柄</h2></summary><div class="secbody">
 
 
-<div><p><b>判断の仕方：</b>先に層 1 の置き場を決めます。転送するだけか公開しないなら外、初めて来た人にサイトが何でどう読むかを書くなら説明、サイトそのものの設計や外の物差しとの対応を書くなら設計の文書、入力を受けて結果を返すなら道具、どれでもなければ本体です。次に層 2 を、その置き場の中での働きとして決めます。一枚の主な中身に、次の問いを全部当てます。「はい」が一つなら、そのナレッジタイプです。二つ以上なら、量だけで決めず、ページの冒頭の問いと答えがどれに向いているかで吟味して一つにします。決まらないものは、迷う例として pjdhiro が決めます。子のページを親に合わせるのは、ライブラリ（標準・自作）の親子だけです。やり方から章を外に出したページは、中身で種類を決めます。標準ライブラリの下に、このサイトが立てた見立ての子を置くときは、その子は自作ライブラリのままです（たとえば、<a href="no-road-ahead.html">時間とは：時間の向き - 僕の前に道はない</a>）。親は目次でもよい、とします。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>番</th><th>問い</th><th>はいなら</th></tr> <tr><td data-label="番">0</td><td data-label="問い">層 1 が外か</td><td data-label="はいなら">種類の外</td></tr> <tr><td data-label="番">3</td><td data-label="問い">行う動作の並び（手順）が主な中身か</td><td data-label="はいなら">やり方</td></tr> <tr><td data-label="番">4</td><td data-label="問い">自分では論じず、案内と並びだけか</td><td data-label="はいなら">目次</td></tr> <tr><td data-label="番">5</td><td data-label="問い">起きたことを、日付を持って書くか</td><td data-label="はいなら">記録</td></tr> <tr><td data-label="番">6</td><td data-label="問い">使う前の条件・当てる問い・取り違えが主か</td><td data-label="はいなら">テストコード</td></tr> <tr><td data-label="番">7</td><td data-label="問い">外の著者の語と論を、書き換えずに持ち込むか</td><td data-label="はいなら">外部ライブラリ</td></tr> <tr><td data-label="番">8</td><td data-label="問い">他者の論や一般の語を、このサイトの切り口でつなぐか</td><td data-label="はいなら">アダプタ</td></tr> <tr><td data-label="番">9</td><td data-label="問い">語・見立て・仮説の意味を書くか</td><td data-label="はいなら">一般の語なら標準、このサイトが立てたものなら自作</td></tr> <tr><td data-label="番">10</td><td data-label="問い">どれにも当たらない</td><td data-label="はいなら">その他</td></tr></table></div></div><p><b>標準と自作の違い：</b>標準ライブラリと自作ライブラリは、書き方の決まりが違います。標準の語には「これまでどう言われてきたか」があり、このサイトの読みを、その語のいくつもある実装の一つとして置きます。自作の語にはそれが無いので、どこから立てたかと、近い標準の語のどこを使い、どこが違うかを書きます。</p></div>
+<div><p><b>判断の仕方：</b>先に層 1 の置き場を決めます。転送するだけか公開しないなら外、初めて来た人にサイトが何でどう読むかを書くなら説明、サイトそのものの設計や外の物差しとの対応を書くなら設計の文書、入力を受けて結果を返すなら道具、外の著者の文そのものを訳すか写すなら原典、どれでもなければ本体です。次に層 2 を、その置き場の中での働きとして決めます。一枚の主な中身に、次の問いを全部当てます。「はい」が一つなら、そのナレッジタイプです。二つ以上なら、量だけで決めず、ページの冒頭の問いと答えがどれに向いているかで吟味して一つにします。決まらないものは、迷う例として pjdhiro が決めます。子のページを親に合わせるのは、ライブラリ（標準・自作）の親子だけです。やり方から章を外に出したページは、中身で種類を決めます。標準ライブラリの下に、このサイトが立てた見立ての子を置くときは、その子は自作ライブラリのままです（たとえば、<a href="no-road-ahead.html">時間とは：時間の向き - 僕の前に道はない</a>）。親は目次でもよい、とします。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>番</th><th>問い</th><th>はいなら</th></tr> <tr><td data-label="番">1</td><td data-label="問い">層 1 が外か</td><td data-label="はいなら">種類の外</td></tr> <tr><td data-label="番">2</td><td data-label="問い">行う動作の並び（手順）が主な中身か</td><td data-label="はいなら">やり方</td></tr> <tr><td data-label="番">3</td><td data-label="問い">自分では論じず、案内と並びだけか</td><td data-label="はいなら">目次</td></tr> <tr><td data-label="番">4</td><td data-label="問い">起きたことを、日付を持って書くか</td><td data-label="はいなら">記録</td></tr> <tr><td data-label="番">5</td><td data-label="問い">使う前の条件・当てる問い・取り違えが主か</td><td data-label="はいなら">テストコード</td></tr> <tr><td data-label="番">6</td><td data-label="問い">外の著者の語と論を持ち込むか（書き換えずに訳す・写す、または一つの論の語として概念ページに書く）</td><td data-label="はいなら">外部ライブラリ</td></tr> <tr><td data-label="番">7</td><td data-label="問い">他者の論や一般の語を、このサイトの切り口でつなぐか</td><td data-label="はいなら">アダプタ</td></tr> <tr><td data-label="番">8</td><td data-label="問い">語・見立て・仮説の意味を書くか</td><td data-label="はいなら">一般の語なら標準、このサイトが立てたものなら自作</td></tr> <tr><td data-label="番">9</td><td data-label="問い">どれにも当たらない</td><td data-label="はいなら">その他</td></tr></table></div></div><p><b>標準と自作の違い：</b>標準ライブラリと自作ライブラリは、書き方の決まりが違います。標準の語には「これまでどう言われてきたか」があり、このサイトの読みを、その語のいくつもある実装の一つとして置きます。自作の語にはそれが無いので、どこから立てたかと、近い標準の語のどこを使い、どこが違うかを書きます。</p></div>
 
 </div></details><details class="sec" id="隣の見方とどこが違うか" open><summary><h2 class="sec-h2">隣の見方と、どこが違うか</h2></summary><div class="secbody">
 
@@ -247,7 +256,7 @@
 </div></details><details class="sec" id="ナレッジタイプを一旦どう定義するか" open><summary><h2 class="sec-h2">ナレッジタイプを、一旦どう定義するか</h2></summary><div class="secbody">
 
 
-<div><p>このページでは、ナレッジタイプを、一枚のページを、プログラムの部品にたとえて二つの層で付けた種類、と一旦置きます。層 1 は置き場で、次の五つです。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>置き場</th><th>印の値</th><th>何を書くか</th><th>repo の置き場でいえば</th></tr> <tr><td data-label="置き場">説明</td><td data-label="印の値"><code>readme</code></td><td data-label="何を書くか">このサイトが何で、どう読み、どこに何があるか</td><td data-label="repo の置き場でいえば">根の <code>README.md</code></td></tr> <tr><td data-label="置き場">設計の文書</td><td data-label="印の値"><code>docs</code></td><td data-label="何を書くか">サイトそのものの設計・構造・外の枠組みとの対応</td><td data-label="repo の置き場でいえば"><code>docs/</code></td></tr> <tr><td data-label="置き場">本体</td><td data-label="印の値"><code>src</code></td><td data-label="何を書くか">論・語・手順・記録</td><td data-label="repo の置き場でいえば"><code>src/</code></td></tr> <tr><td data-label="置き場">道具</td><td data-label="印の値"><code>bin</code></td><td data-label="何を書くか">入力を受けて結果を返すもの</td><td data-label="repo の置き場でいえば"><code>bin/</code>（動かせるもの）</td></tr> <tr><td data-label="置き場">外</td><td data-label="印の値"><code>outside</code></td><td data-label="何を書くか">古い URL からの転送など</td><td data-label="repo の置き場でいえば">本体の外</td></tr></table></div></div><p>層 2 は働きで、次の十です。意味は層 1 との組で読みます。たとえば同じテストコードでも、設計の文書の中では外の物差しでサイトを点検するページ、説明の中では読む前に当てる取り違えの注意です。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>ナレッジタイプ</th><th>印の値</th><th>コードのたとえ</th><th>repo の置き場でいえば</th></tr> <tr><td data-label="ナレッジタイプ">目次</td><td data-label="印の値"><code>map</code></td><td data-label="コードのたとえ">ファサード（中の部品をまとめて見せる窓口）。ライブラリの索引（用語集）も含む</td><td data-label="repo の置き場でいえば">入口の <code>index</code>（中身を持たず、下を並べる）</td></tr> <tr><td data-label="ナレッジタイプ">やり方</td><td data-label="印の値"><code>proc</code></td><td data-label="コードのたとえ">実装（関数本体）。手順が書いてある</td><td data-label="repo の置き場でいえば"><code>src/</code> の関数本体</td></tr> <tr><td data-label="ナレッジタイプ">標準ライブラリ</td><td data-label="印の値"><code>std-lib</code></td><td data-label="コードのたとえ">一般の語の意味。名前だけで実装は無い</td><td data-label="repo の置き場でいえば">言語に付いてくる標準ライブラリ</td></tr> <tr><td data-label="ナレッジタイプ">自作ライブラリ</td><td data-label="印の値"><code>own-lib</code></td><td data-label="コードのたとえ">このサイトが立てた語・見立て・仮説</td><td data-label="repo の置き場でいえば">自分で書いた <code>lib/</code></td></tr> <tr><td data-label="ナレッジタイプ">外部ライブラリ</td><td data-label="印の値"><code>ext-lib</code></td><td data-label="コードのたとえ">外の著者の語と論を、そのまま持ち込んだもの（原典の訳）</td><td data-label="repo の置き場でいえば"><code>vendor/</code>（外から入れたもの）</td></tr> <tr><td data-label="ナレッジタイプ">アダプタ</td><td data-label="印の値"><code>adapter</code></td><td data-label="コードのたとえ">外の論や一般の語を、このサイトの切り口で使えるようにつなぐ</td><td data-label="repo の置き場でいえば"><code>adapters/</code>（外のものをつなぐ層）</td></tr> <tr><td data-label="ナレッジタイプ">テストコード</td><td data-label="印の値"><code>test</code></td><td data-label="コードのたとえ">使う前の条件・当てる問い・取り違え</td><td data-label="repo の置き場でいえば"><code>tests/</code></td></tr> <tr><td data-label="ナレッジタイプ">記録</td><td data-label="印の値"><code>log</code></td><td data-label="コードのたとえ">体験・作業・読書のログ</td><td data-label="repo の置き場でいえば"><code>logs/</code>・<code>CHANGELOG</code></td></tr> <tr><td data-label="ナレッジタイプ">その他</td><td data-label="印の値"><code>other</code></td><td data-label="コードのたとえ">どれにも当たらない</td><td data-label="repo の置き場でいえば">―</td></tr> <tr><td data-label="ナレッジタイプ">種類の外</td><td data-label="印の値"><code>outside</code></td><td data-label="コードのたとえ">転送・404・しまったもの・開発用の見本・生成の記録。層 1 の外と組になる</td><td data-label="repo の置き場でいえば">古い置き場からの転送など、本体の外</td></tr></table></div></div><p>「repo の置き場でいえば」の列は、ソフトウェアの repo でよく見るフォルダやファイルの名を借りて、どこに置く情報かをイメージしやすくしたものです。たとえで、実際のフォルダの名ではありません。</p><p>種類を分ける大事な目は、手順があるかです。手順でなければ、どれだけ知識を書いても実行できません。ライブラリのページはやり方を書かず、やり方のページから呼ばれます。一方で、すでに実行している人にとっては、していることに付く共通の名前として役に立ちます。</p></div>
+<div><p>このページでは、ナレッジタイプを、一枚のページを、プログラムの部品にたとえて二つの層で付けた種類、と一旦置きます。層 1 は置き場で、次の六つです。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>置き場</th><th>印の値</th><th>何を書くか</th><th>repo の置き場でいえば</th></tr> <tr><td data-label="置き場">説明</td><td data-label="印の値"><code>readme</code></td><td data-label="何を書くか">このサイトが何で、どう読み、どこに何があるか</td><td data-label="repo の置き場でいえば">根の <code>README.md</code></td></tr> <tr><td data-label="置き場">設計の文書</td><td data-label="印の値"><code>docs</code></td><td data-label="何を書くか">サイトそのものの設計・構造・外の枠組みとの対応</td><td data-label="repo の置き場でいえば"><code>docs/</code></td></tr> <tr><td data-label="置き場">本体</td><td data-label="印の値"><code>src</code></td><td data-label="何を書くか">論・語・手順・記録</td><td data-label="repo の置き場でいえば"><code>src/</code></td></tr> <tr><td data-label="置き場">原典</td><td data-label="印の値"><code>vendor</code></td><td data-label="何を書くか">外の著者の文そのもの（原典の訳・写し）。このサイトの読みは注で分ける</td><td data-label="repo の置き場でいえば"><code>vendor/</code>（外から取り込んだソース）</td></tr> <tr><td data-label="置き場">道具</td><td data-label="印の値"><code>bin</code></td><td data-label="何を書くか">入力を受けて結果を返すもの</td><td data-label="repo の置き場でいえば"><code>bin/</code>（動かせるもの）</td></tr> <tr><td data-label="置き場">外</td><td data-label="印の値"><code>outside</code></td><td data-label="何を書くか">古い URL からの転送など</td><td data-label="repo の置き場でいえば">本体の外</td></tr></table></div></div><p>層 2 は働きで、次の十です。意味は層 1 との組で読みます。たとえば同じテストコードでも、設計の文書の中では外の物差しでサイトを点検するページ、説明の中では読む前に当てる取り違えの注意です。</p><div class="tablefit ks-stack"><div class="tablewrap"><table><tr><th>ナレッジタイプ</th><th>印の値</th><th>コードのたとえ</th><th>repo の置き場でいえば</th></tr> <tr><td data-label="ナレッジタイプ">目次</td><td data-label="印の値"><code>map</code></td><td data-label="コードのたとえ">ファサード（中の部品をまとめて見せる窓口）。ライブラリの索引（用語集）も含む</td><td data-label="repo の置き場でいえば">入口の <code>index</code>（中身を持たず、下を並べる）</td></tr> <tr><td data-label="ナレッジタイプ">やり方</td><td data-label="印の値"><code>proc</code></td><td data-label="コードのたとえ">実装（関数本体）。手順が書いてある</td><td data-label="repo の置き場でいえば"><code>src/</code> の関数本体</td></tr> <tr><td data-label="ナレッジタイプ">標準ライブラリ</td><td data-label="印の値"><code>std-lib</code></td><td data-label="コードのたとえ">一般の語の意味。名前だけで実装は無い</td><td data-label="repo の置き場でいえば">言語に付いてくる標準ライブラリ</td></tr> <tr><td data-label="ナレッジタイプ">自作ライブラリ</td><td data-label="印の値"><code>own-lib</code></td><td data-label="コードのたとえ">このサイトが立てた語・見立て・仮説</td><td data-label="repo の置き場でいえば">自分で書いた <code>lib/</code></td></tr> <tr><td data-label="ナレッジタイプ">外部ライブラリ</td><td data-label="印の値"><code>ext-lib</code></td><td data-label="コードのたとえ">外の著者の語と論を持ち込んだもの。原典の置き場では訳・写し、本体では一つの論の語を書いた概念ページ</td><td data-label="repo の置き場でいえば">外から入れたライブラリ（サードパーティ）</td></tr> <tr><td data-label="ナレッジタイプ">アダプタ</td><td data-label="印の値"><code>adapter</code></td><td data-label="コードのたとえ">外の論や一般の語を、このサイトの切り口で使えるようにつなぐ</td><td data-label="repo の置き場でいえば"><code>adapters/</code>（外のものをつなぐ層）</td></tr> <tr><td data-label="ナレッジタイプ">テストコード</td><td data-label="印の値"><code>test</code></td><td data-label="コードのたとえ">使う前の条件・当てる問い・取り違え</td><td data-label="repo の置き場でいえば"><code>tests/</code></td></tr> <tr><td data-label="ナレッジタイプ">記録</td><td data-label="印の値"><code>log</code></td><td data-label="コードのたとえ">体験・作業・読書のログ</td><td data-label="repo の置き場でいえば"><code>logs/</code>・<code>CHANGELOG</code></td></tr> <tr><td data-label="ナレッジタイプ">その他</td><td data-label="印の値"><code>other</code></td><td data-label="コードのたとえ">どれにも当たらない</td><td data-label="repo の置き場でいえば">―</td></tr> <tr><td data-label="ナレッジタイプ">種類の外</td><td data-label="印の値"><code>outside</code></td><td data-label="コードのたとえ">転送・404・しまったもの・開発用の見本・生成の記録。層 1 の外と組になる</td><td data-label="repo の置き場でいえば">古い置き場からの転送など、本体の外</td></tr></table></div></div><p>「repo の置き場でいえば」の列は、ソフトウェアの repo でよく見るフォルダやファイルの名を借りて、どこに置く情報かをイメージしやすくしたものです。たとえで、実際のフォルダの名ではありません。</p><p>種類を分ける大事な目は、手順があるかです。手順でなければ、どれだけ知識を書いても実行できません。ライブラリのページはやり方を書かず、やり方のページから呼ばれます。一方で、すでに実行している人にとっては、していることに付く共通の名前として役に立ちます。</p></div>
 
 </div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
 

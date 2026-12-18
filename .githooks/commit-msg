@@ -7,9 +7,14 @@ if printf '%s' "$body" | grep -qE 'pjdhiro ?「'; then
   echo "commit-msg: commit の文に pjdhiro「…」（発言の原文）があります。何を直したかと、決めた見方や決まりを一般にした一行に書き直してください（docs/rules/git.md）。" >&2
   exit 1
 fi
-# trailer にはモデルの名を書く（帯の文責のモデル名を trailer から数える・docs/rules/git.md・2026-12-18）
-if printf '%s' "$body" | grep -qiE '^Co-Authored-By:[[:space:]]*Claude[[:space:]]*<'; then
-  echo "commit-msg: Co-Authored-By にモデルの名がありません。Co-Authored-By: Claude <モデル名> <noreply@anthropic.com>（例：Claude Opus 5.5）と書いてください（docs/rules/git.md）。" >&2
+# trailer にはモデルの名を書く（帯の文責のモデル名を trailer から数える・docs/rules/git.md・2026-12-18）。
+# 名は「系列 版」（Opus 5.5 など）。名の無い形と、モデルの名でない語（Claude Code など）を止める。
+# 数える側（scripts/count-band-models.py の MODEL_NAME）と同じ形。括弧書き（(1M context) など）は数える側が外すので、通す
+bad="$(printf '%s\n' "$body" | grep -iE '^Co-Authored-By:[[:space:]]*Claude([[:space:]<]|$)' \
+  | grep -vE '^Co-Authored-By: Claude (Fable|Opus|Sonnet|Haiku) [0-9]+(\.[0-9]+)*( \([^)]*\))? <[^>]+>[[:space:]]*$')"
+if [ -n "$bad" ]; then
+  echo "commit-msg: Co-Authored-By のモデルの名の形が違います：$bad" >&2
+  echo "  Co-Authored-By: Claude <モデル名> <noreply@anthropic.com>（例：Claude Opus 5.5）と書いてください（docs/rules/git.md）。" >&2
   exit 1
 fi
 exit 0

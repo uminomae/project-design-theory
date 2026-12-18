@@ -58,7 +58,7 @@
 
 ## ページのナレッジタイプの印（どの公開の HTML にも）
 
-公開される HTML は、どれもナレッジタイプの印 `<meta name="pd-knowledge-type">` を一つ持つ（2026-12-16）。値・判断の仕方・印の台帳は `pd/knowledge/research/site-about/DESIGN-page-kinds.md`（§4・§5・§10）、付け方は同じ所の `PLAN-knowledge-type-management.md`。雛形に書き、生成物に手で書かない（雛形の無いページだけ、ページに書く）。検査は `scripts/check-page-kinds.py`、種類ごとの数は `scripts/count-page-kinds.py`。四つの見方（ナレッジタイプ・C4・UML・DITA）の決まりの正本も同じ設計書で、公開ページと見本帳は写し。決めたことは同じ commit で設計書へ写し、数は設計書に書かず、原稿は数える道具の出力を日付と範囲つきで写す（2026-12-17）。
+公開される HTML は、どれもナレッジタイプの二つの層の印（層 1 の置き場 `<meta name="pd-knowledge-place">`・層 2 の働き `<meta name="pd-knowledge-type">`）と、文責の印 `<meta name="pd-knowledge-authorship">` を一つずつ持つ（2026-12-16・12-17）。種類の外（outside）でないページは、DITA の型の印 `<meta name="pd-dita-type">` と根拠の印 `<meta name="pd-dita-note">` も一つずつ持つ（設計書 §6・2026-12-18）。値・判断の仕方・印の台帳は `pd/knowledge/research/site-about/DESIGN-page-kinds.md`（§4・§4.2・§5・§10）、付け方は同じ所の `PLAN-knowledge-type-management.md`。雛形に書き、生成物に手で書かない（雛形の無いページだけ、ページに書く）。検査は `scripts/check-page-kinds.py`、種類ごとの数は `scripts/count-page-kinds.py`。四つの見方（ナレッジタイプ・C4・UML・DITA）の決まりの正本も同じ設計書で、公開ページと見本帳は写し。決めたことは同じ commit で設計書へ写し、数は設計書に書かず、原稿は数える道具の出力を日付と範囲つきで写す（2026-12-17）。
 
 - **公開しないもの**：開発用の見本（`pd/src/` の HTML）と、しまったページ（`pd/reader/archive/`）は `pages.yml` で出さない（2026-12-16）。
 
@@ -83,7 +83,12 @@ pjdhiro のやり方を一事例として紹介するページ（やり方の紹
 
 ## ノート（ノート集に並べるページ）
 
-ノート集（`shelf-*` のガイド。今は「AI協働のやり方 ノート集」）に並べ、そのつど書き直し続けるページの決まり（2026-12-14）。今は AI協働の進め方（`ai-collab.html`・`-en.html`）と AI 壁打ちを調査に使う（`ai-kabeuchi.html`・`-en.html`）と AI 壁打ちで自己分析（`ai-kabeuchi-self.html`・`-en.html`）。上の「やり方の紹介のページ」の決まりも、あわせて当てる。
+ノート集（`shelf-*` のガイド。今は「AI協働のやり方 ノート集」）に並べ、そのつど書き直し続けるページの決まり（2026-12-14）。
+
+- **ジャンル**：ノートは、AI協働の実践と具体的なやり方を、平易に説明するページの、特別なジャンル（pjdhiro 2026-12-18）。論を立てる読み物・語を定義する概念ページとは分けて置き、AI と仕事をしている読者が、まねできる形で書く。「AI協働のカテゴリ」「ノート集に入れる」と言われた記事は、このジャンルに入れる。
+- **置き場**：ノートのディレクトリは、ほかの読み物と分けてよい（pjdhiro 2026-12-18）。分けるときは、今の URL からの転送（`redirects/`）と、ノート集・sitemap・llms のリンクを同じ commit で直す。2026-12-18 に `pd/ai-collab/`（URL は `/ai-collab/`）へ分けた。古い `/reader/…` は `pd/redirects/reader/` の転送のページが送る。正本 md とひな形は今の所（`pd/knowledge/research/<題>/`・`pd/scripts/`）のままで、`build-reader-lp.py` の PAGES の出力だけを `ai-collab/` に向ける。新しいノートは、はじめから `ai-collab/` に作る。
+
+今は AI協働の進め方（`ai-collab.html`・`-en.html`）と AI 壁打ちを調査に使う（`ai-kabeuchi.html`・`-en.html`）と AI 壁打ちで自己分析（`ai-kabeuchi-self.html`・`-en.html`）。上の「やり方の紹介のページ」の決まりも、あわせて当てる。
 
 - **章は開いて置く**：どの章にも `<!--OPEN-->` を置き、章ごと畳まない。上の「開くか閉じるか」のページごとの決めは、ノートではこれに代える。
 - **一段落に一つの主旨**：主旨を段落の頭に置き、二つめの主旨が出たら段落を分ける。概要の「今の答え」のような枠の中も、主旨ごとに段落を分ける。

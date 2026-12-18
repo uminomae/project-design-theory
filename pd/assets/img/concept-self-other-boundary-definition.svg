@@ -1,20 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 688" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 692" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1200" height="688" fill="#ffffff"/>
-<rect x="335.0" y="30" width="530" height="282" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="52" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
-<text x="600" y="84" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">自他境界</text>
-<line x1="335.0" y1="98" x2="865.0" y2="98" stroke="#2e3a6e" stroke-width="2"/>
-<text x="353.0" y="128" font-size="19" text-anchor="start" fill="#0f172a">中身：自分と人の感情を区別する</text>
-<text x="353.0" y="162" font-size="19" text-anchor="start" fill="#0f172a">分けられない状態：自他未分離</text>
-<text x="353.0" y="196" font-size="19" text-anchor="start" fill="#0f172a">置かれる段：感情処理の「処理」の段</text>
-<text x="353.0" y="230" font-size="19" text-anchor="start" fill="#0f172a">育ち：子どものあいだに育つ</text>
-<text x="353.0" y="264" font-size="19" text-anchor="start" fill="#0f172a">分ける動き：内と外を分け、分け合う</text>
-<text x="353.0" y="298" font-size="19" text-anchor="start" fill="#0f172a">相手の安心：安心溶解・侵入溶解・分離不安・自立的安心</text>
+<rect width="1200" height="692" fill="#ffffff"/>
+<rect x="335.0" y="110" width="530" height="282" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自他境界</text>
+<rect x="335.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="410.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="410.0,70 410.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M402.0,94.0 L410.0,110 L418.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="420.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="335.0" y1="178" x2="865.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="353.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">中身：自分と人の感情を区別する</text>
+<text x="353.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">分けられない状態：自他未分離</text>
+<text x="353.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">置かれる段：感情処理の「処理」の段</text>
+<text x="353.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">育ち：子どものあいだに育つ</text>
+<text x="353.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">分ける動き：内と外を分け、分け合う</text>
+<text x="353.0" y="378" font-size="19" text-anchor="start" fill="#0f172a">相手の安心：安心溶解・侵入溶解・分離不安・自立的安心</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">情動伝染</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">重なると共感や価値判断が起きる</text>
-<polyline points="270,73.0 335.0,73.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 335.0,124" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">共感</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">自他の区別が条件の一つ</text>
@@ -26,22 +29,22 @@
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">personal boundaries</text>
 <text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 人と引く線を広く指す</text>
-<polyline points="335.0,298 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M277.6,332.8 L270,349.0 L287.5,345.4" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,424 600.0,328.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,312 L608.0,328.0 L592.0,328.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="416" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
-<line x1="330.0" y1="424" x2="870.0" y2="424" stroke="#334155" stroke-width="2"/>
-<line x1="330.0" y1="424" x2="330.0" y2="458" stroke="#334155" stroke-width="2"/>
-<rect x="210.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="330.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">自他の区別</text>
-<line x1="600.0" y1="424" x2="600.0" y2="458" stroke="#334155" stroke-width="2"/>
-<rect x="480.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="600.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">自己の分化</text>
-<line x1="870.0" y1="424" x2="870.0" y2="458" stroke="#334155" stroke-width="2"/>
-<rect x="750.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="870.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">心理的境界（pjdhiro）</text>
-<rect x="20" y="548" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="582" font-size="17" text-anchor="start" fill="#0f172a">{心理学で一つに決まった用語と読まない}</text>
-<text x="36" y="614" font-size="17" text-anchor="start" fill="#0f172a">{分けることを、離れることと読まない}</text>
-<text x="36" y="646" font-size="17" text-anchor="start" fill="#0f172a">{図の相手の安心を、愛着の型と読まない}</text>
-<polyline points="865.0,292 1192,292 1192,608.0 1180,608.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="335.0,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="600,428 600.0,408.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,392 L608.0,408.0 L592.0,408.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="420" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
+<line x1="330.0" y1="428" x2="870.0" y2="428" stroke="#334155" stroke-width="2"/>
+<line x1="330.0" y1="428" x2="330.0" y2="462" stroke="#334155" stroke-width="2"/>
+<rect x="210.0" y="462" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="330.0" y="497" font-size="17" text-anchor="middle" fill="#0f172a">自他の区別</text>
+<line x1="600.0" y1="428" x2="600.0" y2="462" stroke="#334155" stroke-width="2"/>
+<rect x="480.0" y="462" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="497" font-size="17" text-anchor="middle" fill="#0f172a">自己の分化</text>
+<line x1="870.0" y1="428" x2="870.0" y2="462" stroke="#334155" stroke-width="2"/>
+<rect x="750.0" y="462" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="870.0" y="497" font-size="17" text-anchor="middle" fill="#0f172a">心理的境界（pjdhiro）</text>
+<rect x="20" y="552" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="586" font-size="17" text-anchor="start" fill="#0f172a">{心理学で一つに決まった用語と読まない}</text>
+<text x="36" y="618" font-size="17" text-anchor="start" fill="#0f172a">{分けることを、離れることと読まない}</text>
+<text x="36" y="650" font-size="17" text-anchor="start" fill="#0f172a">{図の相手の安心を、愛着の型と読まない}</text>
+<polyline points="865.0,372 1192,372 1192,612.0 1180,612.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

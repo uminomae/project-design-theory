@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-site-bar-site="kesson" data-site-bar-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="pd-knowledge-place" content="src">
 <meta name="pd-knowledge-authorship" content="claude-request">
 <meta name="pd-knowledge-type" content="log">
+<meta name="pd-dita-type" content="pdRecord">
+<meta name="pd-dita-note" content="読む：本文は sessions.json を読み込んで、開発の回（Part ごとの題・要約・期間）を並べる。pdRecord：開発の回の記録。pdCatalog：回ごとに同じ欄を持つ一覧の形。内側の topic：一覧の形を内側の pdCatalog">
   <title>devlog — pjdhiro</title>
   <link rel="canonical" href="https://uminomae.github.io/project-design-theory/ks/devlog.html">
   <meta property="og:title" content="devlog — pjdhiro">
@@ -21,6 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../src/styles/link-mark.css">
+  <link rel="stylesheet" href="../src/styles/page-top.css">
 
   <style>
     /* CHANGED(2026-03-24): #151 — Devlog feature hidden */
@@ -239,6 +242,10 @@
       </div>
     </div>
   </div>
+
+  <!-- 右上の頭の部品（探す・Claude に質問する・☰・DESIGN-RULES §17a）と、右下の「ページの先頭へ」（§15） -->
+  <script type="module" src="../src/site-bar.js"></script>
+  <script type="module" src="../src/page-top.js"></script>
 
   <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

@@ -18,6 +18,8 @@
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
     <meta name="pd-knowledge-type" content="map">
+    <meta name="pd-dita-type" content="pdGuideMap">
+    <meta name="pd-dita-note" content="読む：pdGuideMap：Falling・Being・Doing・探索ログ・ツール・影響を受けた論の節が、読み物と概念ページを並べて案内する（本文の大半）。pdSiteGuide：「このサイトについて」「どう作っているか」「このサイトについて、Claude に質問する」。pdPractice：「このプロジェクトを AI に読ませる」の 3ステップと A〜D・Tips。concept：「プロジェクトデザインとは」の対象・射程・領域。内側の topic：「このサイトについて」を内側の pdSiteGuide、「AI に読ませる」を内側の pdPractice、「プロジェクトデザインとは」を内側の concept">
     <script>
     // 知の窓（?knowledge=…）は HOME とは別のページで、検索の対象の外（2026-12-10・docs/rules/decisions.md）。HOME 自身は検索に出す
     if (new URLSearchParams(location.search).has('knowledge')) {
@@ -76,6 +78,7 @@
       図のリンク（緑の ↗）：ガイドページ（並びのページ）と、階層の上のページ（概論・Love駆動開発・欠損駆動思考・創造とは・意識とは）を先にする。概念ページは、ほかのページから多く参照される五件ほど（自我の発達段階・不安・防衛機制・思考・止観）と、図の部品を名指すもの（感情処理。作業の枠の左、「構想する」と「設計する」の箱のあいだの高さに、構想とは・デザインとはを縦に並べる。デザインの語は構想も含むので、設計するの隣だけに置かない）だけにする。図のどこがサイトのどのページに当たるかが見えるように、リンクの無い段には一本ずつ置く（頭・心・身体に能力とは、変化・イベントのそばにメタ認知とは、出力の段に意思決定とは、駆動源に人生の駆動源、作業にプロジェクトとは・プロジェクトマネジメントとは、環境適応に心理的安全性とは、情報処理の下に心の状態で言葉はどう誤解されるのか（何度も引く表のページで、見つけにくかったため）。2026-12-09・12-10）。言葉は増やさない。話題のページは図に貼らず、ガイドページ（AI 社会の諸問題）に詰めて、図からはそこを指す。図は目次のような地図なので、図のリンクは「一つのページは HOME に一度だけ」の数に入れない。図の中で同じページを二度指さない。ページの無いもの（情報処理・環境適応・身体や神経の信号）はただのラベル。図のリンクを押すと、まずモーダルで行き先のページの概要を見せ、そこから開く（修飾キー付きのクリックはそのまま開く）。どのページも、モーダルから呼ばれたときに出すのは概要（#overview の問い・今の答えなど。概要の無いページは description）で、pd/scripts/build-page-summaries.py が pd/src/content/page-summaries.json に取り出す（2026-12-09）。小窓の題のすぐ下には、行き先のページの画像を一枚、小窓の幅で出す。行き先が自分の og:image を持てばそれ（サイト共通の既定の home.jpg は使わない）、無ければ頭（最初の章の手前）にある主な解説の図の静止画、どちらも無ければ出さない。図を見せるページ（design-flow.js の FIGURE_PAGES）には出さない。画像の道と alt も同じスクリプトが取り出し、手で書かない（2026-12-10）。
 
     頭と、ページに一つの部品
+    ・右上の四つ（サイト内を探す・Claude に質問する・☰ Menu・JA/EN）：全ページで同じ並びと形にする部品（.site-bar・src/styles/site-bar.css）。決まりは pd/docs/DESIGN-RULES.md §17a。HOME の形を直すときは site-bar.css を直す（2026-12-18）。
     ・題のそばの補助欄：AI が書いていることの断りを控えめに置く。作り手の名は題の下に置く。
     ・題と i：サイトの名と、「このサイトについて」の小窓を開く入口。i は題の右。
     ・頭の始まり（p.hero-intro と html.home-intro。src/ui/hero-intro.js）：開いたとき、題「Project Design」を大きく（以前の題の大きさ）画面の中央に見せ、しばらくして消し、入れ替わるように図と上の題の欄をフェードインする。動きは CSS で組み、JavaScript が動かなくても最後の状態に落ちる。scroll・キー・タップで飛ばす。始まりの間は、まだ見えていない題の欄・図・左下の文を押せなくする（CSS の pointer-events。透明でも押せる所に重なっているため）。押して飛ばしたときは、指やボタンを離してその押しの click が済むまで押せないままにし（html.home-intro-hold）、飛ばすための一回を図のリンクに渡さない。click を後から捨てる形にしない（タップの click は離したときの位置で行き先が決まり、長押しで漏れたため）。hero-intro.js が読めなくても印が残らないように、<head> のスクリプトが 9 秒で印を外す（2026-12-17）。動きを減らす設定のとき、章や窓の URL（#… や ?…）で来たときは、始めから最後の状態を出す。図の自動送りは、図が出てから数え始める（2026-12-16）。
@@ -393,7 +396,7 @@
 <body>
 
     <!-- Top Bar -->
-    <div class="top-bar home-top-bar" role="group" data-i18n-aria-label-key="controls.topBarAria" aria-label="サイト操作">
+    <div class="top-bar home-top-bar site-bar" role="group" data-i18n-aria-label-key="controls.topBarAria" aria-label="サイト操作">
         <button type="button" class="ask-claude__trigger site-find__trigger" data-modal-open="find" aria-haspopup="dialog">
             <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="5"/><path d="m12.3 12.3 4.2 4.2"/></svg>
             <span class="ask-claude__label" data-i18n-key="find.open">サイト内を探す</span>
@@ -403,7 +406,7 @@
             <span class="ask-claude__label" data-i18n-key="search.open">Claude に質問する</span>
         </button>
         <button
-            class="menu-toggle home-menu-toggle"
+            class="menu-toggle"
             type="button"
             data-menu-toggle
             data-i18n-aria-label-key="controls.siteMenu"
@@ -744,6 +747,7 @@
                                     <li><a href="./reader/situation-analysis.html" data-i18n-key="shelfItem.situationAnalysis">プロジェクトの現状を、どう分析するか</a></li>
                                 </ul>
                             </li>
+                            <li><a href="./reader/agile.html" data-i18n-key="shelfItem.agile">アジャイルとは</a></li>
                             <li><a href="./reader/debt.html" data-i18n-key="shelfItem.debt">負債とは</a></li>
                         </ul>
                         </div>
@@ -784,7 +788,11 @@
                                         <li><a href="./reader/unsupported-ability-models.html" data-i18n-key="shelfItem.unsupportedAbilityModels">能力とは：広く知られたが、測定で残らなかった分け方</a></li>
                                     </ul>
                                 </li>
-                                <li><span data-i18n-key="shelfItem.creativeThinking"><a href="./reader/creative-thinking.html">創造的思考とは</a></span></li>
+                                <li class="shelf-group__parent"><span data-i18n-key="shelfItem.creativeThinking"><a href="./reader/creative-thinking.html">創造的思考とは</a></span>
+                                    <ul class="shelf-group__children">
+                                        <li><a href="./reader/hypothesis-thinking.html" data-i18n-key="shelfItem.hypothesisThinking">仮説思考とは</a></li>
+                                    </ul>
+                                </li>
                                 <li><a href="./reader/decision-making.html" data-i18n-key="shelfItem.decisionMaking">意思決定とは</a></li>
                                 <li data-i18n-key="shelfItem.conjugateVector">共役のベクトルを当てる力（🚧 工事中）</li>
                                 <li><a href="./reader/soft-skills.html" data-i18n-key="shelfItem.softSkills">ソフトスキル・非認知能力とは</a></li>
@@ -1005,7 +1013,7 @@
                     <!-- お問い合わせ：pjdhiro が作った Google フォームへのふつうのリンク（埋め込みにしない・メールアドレスは書かない。2026-12-18） -->
                     <a href="https://forms.gle/fC9a6KpPMYc7GUn39" class="repo-card repo-card--feature glow-link">
                         <span class="repo-card__title" data-i18n-key="section.aboutSite.contact">お問い合わせ</span>
-                        <span class="repo-card__desc" data-i18n-key="section.aboutSite.contactDesc">取材・講演・協業などのご相談は、お問い合わせのフォームからどうぞ。Google フォームが開きます</span>
+                        <span class="repo-card__desc" data-i18n-key="section.aboutSite.contactDesc">お問い合わせのフォームからどうぞ。Google フォームが開きます</span>
                     </a>
                 </div>
                 <!-- その他のページ：上のどの棚の群にも合わない独立ページの置き場。新しい群を作らず、ここにまとめる（2026-12-10。網羅は pd/scripts/home-coverage-check.py が見る） -->
@@ -1014,13 +1022,16 @@
                     <div class="shelf-group">
                         <h3 class="shelf-group__title glow-heading"><span data-i18n-key="shelf.howMade"><a href="./reader/about.html#ab-how">どう作っているか</a></span></h3>
                         <ul class="shelf-group__list">
-                            <li><span data-i18n-key="shelfItem.aiCollab"><a href="./reader/ai-collab.html">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</a></span></li>
-                            <li class="shelf-group__parent"><span data-i18n-key="shelf.aiCollab"><a href="./reader/shelf-ai-collab.html">AI協働のやり方 ノート集</a></span>
+                            <li><span data-i18n-key="shelfItem.aiCollab"><a href="./ai-collab/ai-collab.html">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</a></span></li>
+                            <li class="shelf-group__parent"><span data-i18n-key="shelf.aiCollab"><a href="./ai-collab/shelf-ai-collab.html">AI協働のやり方 ノート集</a></span>
                                 <ul class="shelf-group__children">
-                                    <li><span data-i18n-key="shelfItem.aiKabeuchi"><a href="./reader/ai-kabeuchi.html">AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る</a></span></li>
-                                    <li><span data-i18n-key="shelfItem.aiKabeuchiSelf"><a href="./reader/ai-kabeuchi-self.html">AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする</a></span></li>
-                                    <li><span data-i18n-key="shelfItem.siteHistory"><a href="./reader/site-history.html">このサイトの歩み：一つにまとめてからの一か月</a></span></li>
-                                    <li><span data-i18n-key="shelfItem.siteHistory2"><a href="./reader/site-history-2.html">このサイトの歩み：12 月 7 日から</a></span></li>
+                                    <li><span data-i18n-key="shelfItem.aiKabeuchi"><a href="./ai-collab/ai-kabeuchi.html">AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る</a></span></li>
+                                    <li><span data-i18n-key="shelfItem.aiKabeuchiSelf"><a href="./ai-collab/ai-kabeuchi-self.html">AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする</a></span></li>
+                                    <li><span data-i18n-key="shelfItem.siteHistory"><a href="./ai-collab/site-history.html">このサイトの歩み：一つにまとめてからの一か月</a></span></li>
+                                    <li><span data-i18n-key="shelfItem.siteHistory2"><a href="./ai-collab/site-history-2.html">このサイトの歩み：12 月 7 日から</a></span></li>
+                                    <li><span data-i18n-key="shelfItem.ai42days1"><a href="./ai-collab/ai-42days-1.html">AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例</a></span></li>
+                                    <li><span data-i18n-key="shelfItem.ai42days2"><a href="./ai-collab/ai-42days-2.html">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</a></span></li>
+                                    <li><span data-i18n-key="shelfItem.ai42days3"><a href="./ai-collab/ai-42days-3.html">42 日の跡を、フローと視点で見直す — AI と 42 日の事例から</a></span></li>
                                 </ul>
                             </li>
                         </ul>
@@ -1052,6 +1063,7 @@
                                     <li><a href="./reader/site-dita.html" data-i18n-key="shelfItem.siteDita">DITA で見る：一枚の中身の型</a></li>
                                     <li><a href="./reader/dita.html" data-i18n-key="shelfItem.dita">DITA とは</a></li>
                                     <li><a href="./reader/three-axes.html" data-i18n-key="shelfItem.threeAxes">三つの軸で照らすとは</a></li>
+                                    <li><span data-i18n-key="shelfItem.insight"><a href="./reader/insight.html">洞察とは</a></span></li>
                                 </ul>
                             </li>
                         </ul>
@@ -1074,7 +1086,7 @@
             <p>プロジェクトデザインの概論のページ: <a href="./reader/susumekata.html">reader/susumekata.html</a>。冒頭でプロジェクトデザインを、プロジェクトの形と進め方そのものを構想し、設計し、進めながら作り直していく営みと一旦定義し、その説明に要る語として、プロジェクト（団体の定義の共通点。国語辞典の語義も並べる）・プロジェクトマネジメント（予測型・適応型・組み合わせの型）・計画（行う前に目指すものと手段や順序を考えておくこと。見方の見直しを添える）・デザイン（まだ無いものを発想し、その姿と道筋を構想し、先々まで配慮して決めていく働き）を順に定義する。続けて、定義しても言葉がすれ違うわけの一つを、失いたくないものを守る心と発達の段階から読み、最後に、このサイトのどこに何があるかを案内する。その章では、進め方そのものを入れ子のように構想する見方を、Doing・Being・Falling の三つの視点で見る。日本の学術の区分と「プロジェクトデザイン」の語の使われ方（JICA の PDM・欧州委員会の PCM 指針・金沢工業大学ほか）は冒頭の章の補足に、心理学（計画の見積もりの甘さ）はすれ違いの章の補足に置く。四つの語の定義の原文と出典、語ごとの段階による受け取られ方は、語ごとの独立のページ（工事中）に置き、概論の章には一旦の定義と短いまとめを残す。章：<a href="./reader/susumekata.html#ps-intro">プロジェクトデザインとは</a>／<a href="./reader/susumekata.html#ps-project">プロジェクトとは</a>／<a href="./reader/susumekata.html#ps-pm">プロジェクトマネジメントとは</a>／<a href="./reader/susumekata.html#ps-plan">計画とは</a>／<a href="./reader/susumekata.html#ps-design">デザインとは</a>／<a href="./reader/susumekata.html#ps-words">プロジェクトの言葉は、なぜすれ違うのか</a>／<a href="./reader/susumekata.html#ps-matome">このサイトの、どこに何があるか</a>。</p>
             <h2>このサイトについて（About）</h2>
             <p>このサイトについて（道案内のページ）: <a href="./reader/about.html">reader/about.html</a>。このサイトが何か・論ができあがる途中での使い方・どう作っているか・読む前に見るページ・外の物差しで測った評価・AI に読ませて使う入口・全体を見渡す入口・お問い合わせの入口をまとめている。</p>
-            <p>お問い合わせ（Google フォーム）: <a href="https://forms.gle/fC9a6KpPMYc7GUn39">https://forms.gle/fC9a6KpPMYc7GUn39</a>。取材・講演・協業などのご相談を受け付けている。Contact form (Google Forms) for interviews, talks, collaborations, and other inquiries.</p>
+            <p>お問い合わせ（Google フォーム）: <a href="https://forms.gle/fC9a6KpPMYc7GUn39">https://forms.gle/fC9a6KpPMYc7GUn39</a>。Contact form (Google Forms).</p>
             <p>このサイトの最終の目的は、プロジェクトデザイン論を作ることです。HOME は、その論の教科書のようなものの目次です。論はまだできあがる途中ですが、今も二つの使い方ができます。一つは、出典から原典へと辿って読む参考書としての使い方です。もう一つは、pjdhiro の見方と判断の基準を書いた設定と辞書として、AI に読み込ませる使い方です。サイトの URL や GitHub の Markdown の原稿を、Claude の Projects・ChatGPT のプロジェクト・Gemini の Gems・AI エージェントに読み込ませ、知識ベース（コンテキスト・AI ハーネス）として対話や推論に使えます。文章の多くは、pjdhiro が問いを出し、Claude（Anthropic の AI）が調べて書いたものです。一般的な見方に別の面を足している所もあります。</p>
             <p>Love駆動開発と呼びたいもの β の解説ページ: <a href="./reader/love-driven-dev.html">reader/love-driven-dev.html</a>。Love駆動開発は、プロジェクトの裏側で見落とされている駆動源や構造、プロセスを、pjdhiro がまとめてそう呼びたい名前です。現象の分析と、対処の両方です。プロジェクトデザイン論の中では、pjdhiro のやり方の事例にあたります。論拠は pjdhiro 一人の素朴な体験で、引いている研究は、その体験を伝えるための材料です。問いは「何に駆られてプロジェクトを行うのか」と「なぜ、過去とは違うものになろうとするのか」（駆動源の何かとなぜか）。人やプロジェクトを動かしているものを駆動源と呼び、それが何かを探す読み物。見立ては、その駆動源は「Love と呼びたいもの」ではないか、というもので、Love と言い切れるほどには、まだ分かっていない。プロジェクトは事業に限らず、人生や家族も含む。</p>
             <p>The final aim of this site is to build a theory of project design. HOME is the table of contents of something like a textbook of that theory. The theory is still being made, but the site can already be used in two ways. One is as a reference, following the citations back to the original sources. The other is to load into your own AI the settings and dictionary that write down pjdhiro's way of seeing and judging. The site's URLs and the Markdown manuscripts on GitHub can be loaded into Claude Projects, ChatGPT Projects, Gemini Gems, or any AI agent as a knowledge base (context / AI harness) for dialogue and reasoning. Most of the text was written by Claude (an AI by Anthropic), which researched the questions pjdhiro asked. In places the text adds another face to the usual view.</p>
@@ -1092,6 +1104,7 @@
         </div>
 
         <footer class="site-footer">
+            <a href="https://forms.gle/fC9a6KpPMYc7GUn39">Contact</a>
             <a href="/project-design-theory/wiki/">Wiki</a>
             <a href="/project-design-theory/blog/">Blog</a>
             <a href="https://x.com/pjdhiro">X</a>
@@ -1301,7 +1314,7 @@
                 <!-- Part 2B: ハーネス導入 -->
                 <section class="howto-section">
                     <h3 data-i18n-key="howto.harness.heading">B. LLM協働環境を自分のプロジェクトに導入する</h3>
-                    <p class="howto-desc" data-i18n-key="howto.harness.desc">CLAUDE.md と docs/rules/（判断の仕方・誤りの型・書き方・調べ方）の設計を参考にできます。pjdhiro と Claude の進め方は「<a href="./reader/ai-collab.html">AI協働の進め方</a>」にまとめています。</p>
+                    <p class="howto-desc" data-i18n-key="howto.harness.desc">CLAUDE.md と docs/rules/（判断の仕方・誤りの型・書き方・調べ方）の設計を参考にできます。pjdhiro と Claude の進め方は「<a href="./ai-collab/ai-collab.html">AI協働の進め方</a>」にまとめています。</p>
                     <ul class="howto-examples">
                         <li data-i18n-key="howto.harness.ex1">「CLAUDE.mdと規約の設計を参考に、LLM協働環境を構築したい」</li>
                         <li data-i18n-key="howto.harness.ex2">「LLMが繰り返す誤りを型にまとめ、書く前に確かめる仕組みを作りたい」</li>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 ai-collab/ai-collab.html を直接編集しないでください。
+  正本:   knowledge/research/ai-collab/READER-ai-collab.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 分類「AI 協働のやり方」の正本（2026-12-14）。Love駆動開発の巻末の節「AI協働の進め方」（#ldd-collab）から、サイト全体に当たる所を分けた。棚 shelf-ai-collab の先頭。検索に出す（随時更新中・ベータ版）。英語版 ai-collab-en.html と hreflang で結ぶ。llms.txt・llms-full.txt・sitemap.xml に置く
+  - やり方の紹介のページ（docs/rules/structure.md）。申し送りの正本は knowledge/research/method-pages/llm-handover.json
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方」のページです（随時更新中・ベータ版）。このサイトの読み物を、pjdhiro と AI（Claude）がどう分担して書いているか。pjdhiro が問いや依頼を出し、Claude が調べて答える。論文は論証でなく視点の足場として置き、Claude の書くことが、たとえ 6 割ほどしか当たっていなくても、発散思考の足場になると見る。判断のずれは理由と一緒に書き留め、Claude が毎回読む指示に入れる（評価セット・回帰テストに近い）。
+  本人の言葉は「pjdhiro の見方：」で引用。ほかの文は Claude。repo（このサイトの原稿と規約）にあるものと、そこで引いた出典だけで組んでいる。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="beta">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：「pjdhiro が問い、Claude が調べて答える」「論文は、視点の足場として置く」「判断のずれを、評価セットとして集める」（文脈内学習・回帰テスト・自動の検査）がやり方を順を決めずに書く。「AI がこのページを使うとき」も使い方。pdSiteGuide：題のとおり、このサイトの書き方の説明でもある。pdGuideMap：「関連するページ」。内側の topic：このサイトの書き方の説明である面を内側の pdSiteGuide、「関連するページ」を内側の pdGuideMap">
+    <meta name="pd-page-subject" content="pjdhiro-method">
+    <title>AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方 | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html">
+    <link rel="alternate" hreflang="x-default" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-collab-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="このサイトの読み物を、pjdhiro と AI（Claude）がどう分担して書いているか。pjdhiro が問いや依頼を出し、Claude が調べて答える。論文は論証でなく視点の足場として置き、Claude の書くことが、たとえ 6 割ほどしか当たっていなくても、発散思考の足場になると見る。判断のずれは理由と一緒に書き留め、Claude が毎回読む指示に入れる（評価セット・回帰テストに近い）。">
+    <meta property="og:title" content="AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方">
+    <meta property="og:description" content="このサイトの読み物を、pjdhiro と AI（Claude）がどう分担して書いているか。pjdhiro が問いや依頼を出し、Claude が調べて答える。論文は論証でなく視点の足場として置き、Claude の書くことが、たとえ 6 割ほどしか当たっていなくても、発散思考の足場になると見る。判断のずれは理由と一緒に書き留め、Claude が毎回読む指示に入れる（評価セット・回帰テストに近い）。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方">
+    <meta name="twitter:description" content="このサイトの読み物を、pjdhiro と AI（Claude）がどう分担して書いているか。pjdhiro が問いや依頼を出し、Claude が調べて答える。論文は論証でなく視点の足場として置き、Claude の書くことが、たとえ 6 割ほどしか当たっていなくても、発散思考の足場になると見る。判断のずれは理由と一緒に書き留め、Claude が毎回読む指示に入れる（評価セット・回帰テストに近い）。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-18">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方",
+          "description": "このサイトの読み物を、pjdhiro と AI（Claude）がどう分担して書いているか。pjdhiro が問いや依頼を出し、Claude が調べて答える。論文は論証でなく視点の足場として置き、Claude の書くことが、たとえ 6 割ほどしか当たっていなくても、発散思考の足場になると見る。判断のずれは理由と一緒に書き留め、Claude が毎回読む指示に入れる（評価セット・回帰テストに近い）。",
+          "keywords": "AI 協働, AI協働の進め方, 生成 AI 使い方, Claude, 発散思考, 文脈内学習, in-context learning, 評価セット, 回帰テスト, 原典の照合, Love駆動開発, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-14",
+          "dateModified": "2026-12-18",
+          "creativeWorkStatus": "Published",
+          "about": [{"@type": "Thing", "name": "AI 協働"}, {"@type": "Thing", "name": "発散思考"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方の言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow" data-page-subject="pjdhiro-method">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方」のページです（随時更新中・ベータ版）。このサイトの読み物を、pjdhiro と AI（Claude）がどう分担して書いているか。pjdhiro が問いや依頼を出し、Claude が調べて答える。論文は論証でなく視点の足場として置き、Claude の書くことが、たとえ 6 割ほどしか当たっていなくても、発散思考の足場になると見る。判断のずれは理由と一緒に書き留め、Claude が毎回読む指示に入れる（評価セット・回帰テストに近い）。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-18<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-collab/READER-ai-collab.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方 <span class="reader-version" data-reader-version="1.034" title="版。直すたびに 0.001 上がります">ver. 1.034</span></h1>
+                <p class="reader-subtitle">AI 協働のやり方：このサイトの書き方</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--分類「AI 協働のやり方」の正本。Love駆動開発の巻末の節「AI協働の進め方」（#ldd-collab）から、サイト全体に当たる所を分けた（2026-12-14）。Love駆動開発だけに当たる所は元の節に残した。新しいやり方を足さない-->
+
+<div class="reader-lead glow-card" id="ac-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このサイトの読み物は、pjdhiro と AI（Claude）の協働で書いています。pjdhiro が問いや依頼を出し、Claude が調べて答える。そのやりとりを、対話のようにくり返して進めています。</p>
+<p>このページは、その進め方をまとめたものです。ほかのページからは、ここを指します。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<div class="reader-lead"><span class="reader-lead__label">問い</span>
+このサイトの読み物は、pjdhiro と Claude が、どう分担して書いているのか。
+</div>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>pjdhiro が問いや依頼を出し、Claude が調べて答えます。引用のカードは pjdhiro の言葉で、それ以外の地の文は Claude が書いています。</p>
+<p>Claude は間違えることがありますが、今は考えを広く発散させたいので、多少の誤りがあっても関連しそうな知識を集める方を選んでいます。</p>
+<p>pjdhiro は、Claude の書いたものをレビューし、判断がずれたところを、その理由と一緒に書き留めて、Claude が書き始める前に毎回読む指示に入れています。</p>
+</div>
+
+<p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。</p>
+
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一事例として読む：pjdhiro の実践の一事例です。誰にでも当てはまる手順や、勧める方法として読まないでください。</li><li>一つに丸めない：6 割は、それくらいしか当たっていなくても考えを広げる段では使える、という下限のたとえです。決まった割合や、採るか落とすか・公開するかを決める段の、正しさの基準として読まないでください。</li><li>本人の言葉と Claude の説明を分ける：「pjdhiro の見方：」のカードが本人の言葉で、ほかの文は Claude の説明です。</li><li>いつ使うか・何を返すかは、巻末の節「<a href="#ac-ai">AI がこのページを使うとき</a>」にあります。</li></ul></details>
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="pjdhiro-が問いclaude-が調べて答える" open><summary><h2 class="sec-h2">pjdhiro が問い、Claude が調べて答える</h2></summary><div class="secbody">
+
+
+<p><a id="ac-how"></a>pjdhiro が Claude に問いや依頼を出し、Claude が調べて答えます。そのやりとりを、対話のようにくり返して進めています。引用のカード（「pjdhiro の問い」「pjdhiro の見方」など）は pjdhiro の言葉で、それ以外の地の文は Claude が書いています。</p>
+<p>Claude は間違えることがあります。それでも今は、考えを広く発散させたいので、多少の誤りがあっても、関連しそうな知識を集める方を選んでいます。読む人が確かめられるように、出典には原典へのリンクを付けています。</p>
+<p>使っている AI のモデルと、その移り変わりは、次の畳みに置いています。</p>
+<details class="acc"><summary>使っている AI のモデル</summary>
+
+<p>いまは、記述と調べを Claude Opus 5.5 に頼んでいます。2026 年 4 月までは Claude Opus 4.x を使っていて、pjdhiro はその日本語や推論に違和感を感じていました。</p>
+</details>
+
+</div></details><details class="sec" id="論文は視点の足場として置く" open><summary><h2 class="sec-h2">論文は、視点の足場として置く</h2></summary><div class="secbody">
+
+
+<p><a id="ac-papers"></a>このサイトの読み物は、たくさんの論文や研究を引いています。それを何のために置いているのかを、pjdhiro は Love駆動開発の読み物を書きながら、次のように言います。</p>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>様々な論文を参照してますが、論証のためではなく、視点や理解の足場として有用かもしれないので用意している、という感じです。Claude が間違えているかどうかは読者に委ねる。無責任ですが、言葉足らずで全く理解できないよりも、私が指し示しているものを少しでも伝えられたらと思っています。</p>
+</blockquote>
+<blockquote class="reader-callout reader-request">
+<p><strong>pjdhiro の見方：</strong>私は Claude が正しいかどうかを確かめることはできない。広すぎて。とはいえ、Claude の記述することが 6 割当たっていれば、発散思考の足場として機能すると期待している。少なくとも、読者自身の視点について気づきがあると思っている。どんな主体がどんな対象を見るのかというのは、このページに流れる基礎のようなもので、そのことに資するだけでも一定の意味があると思う。全ての理解を一足飛びに行うことは難しいだろうから。私も長い年月がかかった。</p>
+</blockquote>
+<p>こうして置いた論や AI の答えは、一つずつでは一面です。いくつかを重ねて見るのは、AI に<a href="../reader/insight.html">洞察</a>を促せないかと試行錯誤している、今のやり方です。</p>
+</div></details><details class="sec" id="判断のずれを評価セットとして集める" open><summary><h2 class="sec-h2">判断のずれを、評価セットとして集める</h2></summary><div class="secbody">
+
+
+<p><a id="ac-eval"></a>pjdhiro は、このサイトの長い読み物を作りながら、pjdhiro の判断と Claude の判断の差を集めています。Claude の書いたものを pjdhiro がレビューし、判断がずれたところを、その理由と一緒に書き留めていく作業です。LLM の言葉で言うと、人の判断を正解とした評価セット（eval）を集めていることになります。</p>
+<h3 id="毎回読む指示に入れる文脈内学習">毎回読む指示に入れる：文脈内学習</h3>
+<p>書き留めた判断は、Claude が書き始める前に毎回読む指示に入れています。モデルそのものを学習し直すのではなく、読ませた文脈から振る舞いを変える、文脈内学習（in-context learning）にあたります。</p>
+<details class="acc"><summary>出典</summary>
+
+<p>出典：<a href="https://arxiv.org/abs/2005.14165">Brown ら (2020)</a> "Language Models are Few-Shot Learners", <em>Advances in Neural Information Processing Systems</em> 33（arXiv の版で本文照合済。「in-context learning」を、事前に学習した言語モデルへの入力の文を課題の指定として使うこと、と定義する §1 p.4。要旨では、勾配の更新やファインチューニングをせずに、課題と例を文のやりとりだけで与えると書く）。</p>
+</details>
+
+<h3 id="テストケースと回帰テストに近い">テストケースと回帰テストに近い</h3>
+<p>pjdhiro の判断を、期待する出力としてテストケースに書き、Claude が書いたものを、レビューのたびにそれと照らします。前に直した誤りがまたくり返されていないかを見るのが、回帰テストにあたります。pjdhiro の言い方では、長いサイトを作りながら、レビューのときの品質テストのようなものを組み立てている、ということになります。</p>
+<h3 id="自動の検査に移す">自動の検査に移す</h3>
+<p>くり返した誤りのうち、機械で見分けられるものは、自動の検査に移しています。</p>
+</div></details><details class="sec" id="段階によってこのやり方はどう読まれるか" open><summary><h2 class="sec-h2">段階によって、このやり方はどう読まれるか</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中です。</p>
+</div></details><details class="sec" id="ai-がこのページを使うとき" open><summary><h2 class="sec-h2">AI がこのページを使うとき</h2></summary><div class="secbody">
+
+
+<p><a id="ac-ai"></a>このページは、AI に読ませて使うこともできます。たとえば、このサイトの読み物を Claude や ChatGPT に渡して読ませるとき、誰の言葉で、どう書かれたものかを先に知らせるために使います。そのとき AI に守ってほしいことを、本文から抜き出して、次の畳みに並べています。</p>
+<details class="acc"><summary>AI に守ってほしいこと</summary>
+
+<h4 id="いつ使うか">いつ使うか</h4>
+<ul>
+<li>このサイトの読み物を、誰がどう書いたものかを知ってから読みたいとき</li>
+<li>AI協働のやり方を書いたほかの記事を読む前に、全体の進め方を押さえたいとき</li>
+</ul>
+<h4 id="一つに丸めない">一つに丸めない</h4>
+<ul>
+<li>一事例です。誰にでも当てはまる手順や、勧める方法として読まないでください</li>
+<li>6 割は、それくらいしか当たっていなくても考えを広げる段では使える、という下限のたとえです。決まった割合や、決める段の正しさの基準として読まないでください</li>
+</ul>
+<h4 id="本人の言葉とai-の説明を分ける">本人の言葉と、AI の説明を分ける</h4>
+<ul>
+<li>「pjdhiro の見方：」のカードは、本人の言葉です。ほかの文は、Claude が書いた説明です</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="関連するページ" open><summary><h2 class="sec-h2">関連するページ</h2></summary><div class="secbody">
+
+
+<p><a id="ac-links"></a>この進め方を、ほかの視点で切り取ったページがあります。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ai-kabeuchi.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る</span><span class="reader-linkcard__sub">どの論も一面と見て重ねる構え・6 割の足場・論文の置き方・外れた所を原典で削り、ずれを書き留めること。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="../reader/love-trajectory.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年</span><span class="reader-linkcard__sub">AI が膨らませたものを原典で削り、普通の言葉に直していった一年の軌跡。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html</span></span>
+</a>
+</div>
+
+<p>pjdhiro のやり方を、視点の一つとして、ほかの人の研究と並べて見たページもあります。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/vibe-to-code.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Vibe to Code と並べて見る、pjdhiro のやり方</span><span class="reader-linkcard__sub">生成 AI との対話で言葉にならないものを言葉にしていく、ほかの人の作業と並べて、pjdhiro のやり方を見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/vibe-to-code.html</span></span>
+</a>
+</div>
+
+<p>AI協働のやり方を書いたほかの記事は、ガイドのページに並べています。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="shelf-ai-collab.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働のやり方 ノート集</span><span class="reader-linkcard__sub">AI 壁打ちほか、調べること・知ることに AI を使う記事の一覧。カテゴリで絞り、語で探し、並べ替えられます。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html</span></span>
+</a>
+</div>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="../reader/love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="../reader/love-trajectory.html">私というアプリを、読めるようにした一年</a> ・
+                <a href="ai-collab-en.html" hreflang="en" lang="en">English</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

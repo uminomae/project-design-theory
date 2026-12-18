@@ -1,7 +1,7 @@
 <details id="fig-mintzberg-schools-uml-props" data-peek hidden><summary>十の学派の図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
-- ページの種類（ナレッジタイプ）：アダプタ（interface の印）
+- ページの種類（ナレッジタイプ）：アダプタ（adapter）
 - 約束（«interface»）の名：「三つの切り口」
 - 操作：「どこから、何を見ているか」「創造の区間」「駆動源」
 - 約束を満たすもの：「エンバイロメント」「ラーニング」「ポリティカル」「デザイン」「アントレプレナー」「コグニティブ」「プランニング」「ポジショニング」「カルチャー」「コンフィギュレーション」

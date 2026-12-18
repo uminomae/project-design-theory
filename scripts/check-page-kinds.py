@@ -9,6 +9,7 @@
   置き場が外（outside）と、ナレッジタイプが outside とは、必ず組になる。
 - 文責の印 <meta name="pd-knowledge-authorship">（§4.1。2026-12-17）が一つあり、値が決まりの中にある。
   人間（pjdhiro）のチェックがどこまで入っているかの物差し。外（outside）のページは outside と組になる。
+- 帯の行（§10.2 の 3・4。2026-12-18）：帯のあるページは「状態」と「正本」の行を持つ。欠けたら止める。
 - 状態の印（§10.1 の段 2。2026-12-17）：帯に「状態」の行があるページと雛形には <meta name="pd-page-status"> が一つあり、
   値は draft（工事中）か beta（随時更新中）で、帯の文と合う。「状態」の行が無いページには付けない。
   noindex・JSON-LD との照らしは check-public-notices.mjs の stage が、この印を基準にして行う。
@@ -17,7 +18,7 @@
 - やり方の紹介の目印 <meta name="pd-page-subject" content="pjdhiro-method">（2026-12-13）を持つページは、
   <body> にも data-page-subject="pjdhiro-method" を持つ。
 
-対象は .github/workflows/pages.yml が本体として写す HTML（index・404・reader・translations・redirects/reader・src・content）。
+対象は .github/workflows/pages.yml が本体として写す HTML（index・404・reader・translations・redirects/reader・src・content）と、cs・as・ks・blog（blog は 2026-12-18 から）。
 開発用の見本（src/backgrounds/・src/shaders/diag.html）としまったページ（reader/archive/）は除く。
 見るのは git が追うファイル（と、まだ add していない新しいファイル）だけ。.gitignore で外した原典の写し
 （cs/knowledge/raw/ の Shift_JIS の HTML など）は公開されないので見ない（2026-12-17）。
@@ -29,17 +30,25 @@ import re
 import subprocess
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from page_marks import BAND_HANDWRITTEN, SOURCE_RE, band_rows_missing, metas  # noqa: E402
+
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pd")
 # ナレッジタイプの値（DESIGN-page-kinds.md §4。outside は種類の外：転送・404・しまったもの・開発用の見本）
 ROLES = {"map", "proc", "std-lib", "own-lib", "ext-lib", "adapter", "test", "log", "other", "outside"}
 # 置き場の値（DESIGN-page-kinds.md §4.0 の層 1。2026-12-17 に readme と app を層 2 から外し、層 1 の説明と道具にした）
-PLACES = {"readme", "docs", "src", "bin", "outside"}
-# ナレッジタイプの印を見る束（pd のほかに。pages.yml はディレクトリごと出す）
-ROLE_OTHER_ROOTS = ("cs", "as", "ks")
+PLACES = {"readme", "docs", "src", "vendor", "bin", "outside"}
+# ナレッジタイプの印を見る束（pd のほかに。pages.yml はディレクトリごと出す）。blog も公開されるので見る（2026-12-18・判断 j8）
+ROLE_OTHER_ROOTS = ("cs", "as", "ks", "blog")
+# 束の中で、pages.yml が公開から外すもの（REPO からの相対の道の頭）
+OTHER_HIDDEN = ("blog/_template/", "blog/_thumbs-src/")
 # 文責の値（DESIGN-page-kinds.md §4.1。2026-12-17。確かめられないものは Claude の側に置き、pjdhiro の判断が入るたびに書き換える）
 AUTHORSHIPS = {"pjdhiro-view", "pjdhiro-question", "claude-request", "claude-own", "external", "outside"}
-# 値を決めていないページ。決めたら外す（2026-12-16：意識の構造はしまい、転送ページと archive の写しを outside にした）
+# 値を決めていないページ。決めたら外す（2026-12-16：意識の構造はしまい、転送ページと archive の写しを outside にした）。
+# blog の 5 枚は、検査の対象に入れた（2026-12-18・判断 j8）。値は設計書 §5 の問いで一つに決まらない記事があるので、決まるまで知らせだけ
 ROLE_PENDING = set()
+# DITA の型（§6）をまだ当てていないページ。決まるまで知らせだけ（blog の 5 枚は 2026-12-18 に当てた）
+DITA_PENDING = set()
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 
@@ -65,18 +74,19 @@ def is_tracked(rel):
 def files():
     os.chdir(ROOT)
     out = ["index.html", "404.html"]
-    for pat in ("reader/**/*.html", "translations/*.html", "redirects/reader/*.html", "src/**/*.html", "content/**/*.html"):
+    # AI協働のノートは ai-collab/ にある（2026-12-18）
+    for pat in ("reader/**/*.html", "ai-collab/*.html", "translations/*.html", "redirects/reader/*.html", "src/**/*.html", "content/**/*.html"):
         out += sorted(glob.glob(pat, recursive=True))
     hidden = ("reader/archive/", "src/backgrounds/", "src/shaders/diag.html")
     return [f for f in out if not f.startswith(hidden) and is_tracked(os.path.join("pd", f))]
 
 
 def roles(s):
-    return re.findall(r'<meta name="pd-knowledge-type" content="([^"]*)">', s)
+    return metas(s, "pd-knowledge-type")
 
 
 def places(s):
-    return re.findall(r'<meta name="pd-knowledge-place" content="([^"]*)">', s)
+    return metas(s, "pd-knowledge-place")
 
 
 def place(s):
@@ -94,21 +104,24 @@ def role_err(f, s):
         return f"{f}：pd-knowledge-place が一つでないか、値が決まりの外（{p}）"
     if (place(s) == "outside") != (r[0] == "outside"):
         return f"{f}：置き場の外（pd-knowledge-place outside）と、ナレッジタイプの outside が組になっていない"
-    a = re.findall(r'<meta name="pd-knowledge-authorship" content="([^"]*)">', s)
+    a = metas(s, "pd-knowledge-authorship")
     if len(a) != 1 or a[0] not in AUTHORSHIPS:
         return f"{f}：pd-knowledge-authorship が一つでないか、値が決まりの外（{a}）"
     if (a[0] == "outside") != (r[0] == "outside"):
         return f"{f}：文責の outside と、ナレッジタイプの outside が組になっていない"
+    # 原典（vendor）は、外の著者の文そのもの（訳・写し）の置き場。外部ライブラリで文責が external のページと一致する（§4.0・§6。2026-12-18）
+    if (place(s) == "vendor") != (r[0] == "ext-lib" and a[0] == "external"):
+        return f"{f}：原典の置き場（vendor）と、外部ライブラリ × 文責 external が組になっていない（置き場 {place(s)}・種類 {r[0]}・文責 {a[0]}）"
     return None
 
 
 def other_files():
-    """cs・as・ks の公開の HTML（pages.yml はディレクトリごと出す）。雛形（scripts/）は除く。"""
+    """cs・as・ks・blog の公開の HTML（pages.yml はディレクトリごと出す）。雛形（scripts/）と、pages.yml が外すものは除く。"""
     out = []
     for d in ROLE_OTHER_ROOTS:
         for f in sorted(glob.glob(os.path.join(REPO, d, "**", "*.html"), recursive=True)):
             rel = os.path.relpath(f, REPO)
-            if "/node_modules/" in rel or "/scripts/" in rel or not is_tracked(rel):
+            if "/node_modules/" in rel or "/scripts/" in rel or rel.startswith(OTHER_HIDDEN) or not is_tracked(rel):
                 continue
             out.append(rel)
     return out
@@ -133,11 +146,8 @@ def design_roles(head="| 種類 | 印の値 |"):
 
 
 def authorship(s):
-    a = re.findall(r'<meta name="pd-knowledge-authorship" content="([^"]*)">', s)
+    a = metas(s, "pd-knowledge-authorship")
     return a[0] if len(a) == 1 else "?"
-
-
-SOURCE_RE = re.compile(r'(?:正本：|Source:\s*)<a href="https://github\.com/uminomae/project-design-theory/blob/[^/"]+/([^"#?]+)"')
 
 
 STATUSES = {"draft": r"工事中|[Uu]nder construction", "beta": r"随時更新中|[Uu]pdated over time"}
@@ -150,13 +160,13 @@ def status_err(f, s):
         return None
     if re.search(r"<!--STATUS(?::[^>]*)?-->", s):
         # 雛形の状態の行は、生成が印から作る（段 D・2026-12-18）。印が一つで、値が決まりのどれかかだけを見る
-        st = re.findall(r'<meta name="pd-page-status" content="([^"]*)">', s)
+        st = metas(s, "pd-page-status")
         if len(st) != 1 or st[0] not in STATUSES:
             return f"{f}：状態の行を印から作る雛形なのに、状態の印（pd-page-status）が一つでないか、値が draft・beta でない（{st}）"
         return None
     line = " ".join(re.sub(r"<[^>]+>", "", x) for x in re.findall(r"(?:状態|Status)\s*[:：].*?(?:<br>|</p>|\n)", h))
     band = [k for k, pat in STATUSES.items() if re.search(pat, line)]
-    st = re.findall(r'<meta name="pd-page-status" content="([^"]*)">', s)
+    st = metas(s, "pd-page-status")
     if not band and not st:
         return None
     if len(band) != 1:
@@ -215,14 +225,7 @@ def expected_sources():
     return out
 
 
-# 帯を生成の外で手書きするページ（DESIGN-page-kinds.md §10.2・段 C・2026-12-18）。帯のあるページは、生成の道具の表か、ここの
-# どちらか一つに入る。ここに足すときは、手書きにするわけを設計書に書く
-BAND_HANDWRITTEN = {
-    "pd/reader/gravity-love.html",                 # 初版から手書きの読み物。図は canvas
-    "pd/content/experiments/emotion-sphere.html",  # 3D の試作。html が原稿
-    "ks/connection-stability.html",                # 日英が一枚の html
-    "ks/signal-layers.html",                       # 同上
-}
+# 帯を生成の外で手書きするページ（DESIGN-page-kinds.md §10.2・段 C）の表 BAND_HANDWRITTEN は scripts/page_marks.py に置く
 
 
 def property_notices(paths):
@@ -231,13 +234,15 @@ def property_notices(paths):
            "しっくり感の記録があるのに claude-* のまま": [],
            "帯の「正本」のリンク先が repo に無い": [],
            "帯の「正本」のリンク先が、決まりの正本と違う": [],
-           "帯を作る道具が決まっていない（生成の表にも手書きの表 BAND_HANDWRITTEN にも無いか、両方にある）": []}
+           "帯を作る道具が決まっていない（生成の表にも手書きの表 BAND_HANDWRITTEN にも無いか、両方にある）": [],
+           "帯に「状態」か「正本」の行が無い（§10.2 の 3・4）": []}
     shikkuri = set()
     try:
         rv = json.load(open(os.path.join(REPO, "pd", "content", "reviews.json"), encoding="utf-8"))
         for page, es in rv.get("pages", {}).items():
             if any(e.get("kind") == "shikkuri" for e in es):
                 shikkuri.add(os.path.join("pd", "reader", page))
+                shikkuri.add(os.path.join("pd", "ai-collab", page))  # AI協働のノートの置き場（2026-12-18）
     except (OSError, ValueError):
         pass
     for rel in paths:
@@ -256,7 +261,79 @@ def property_notices(paths):
                 out["帯の「正本」のリンク先が、決まりの正本と違う"].append(f"{rel} → {src}（決まり：{want}）")
         if '<div class="draft-banner">' in s and (rel in expected_sources()) == (rel in BAND_HANDWRITTEN):
             out["帯を作る道具が決まっていない（生成の表にも手書きの表 BAND_HANDWRITTEN にも無いか、両方にある）"].append(rel)
+        for miss in band_rows_missing(s):
+            out["帯に「状態」か「正本」の行が無い（§10.2 の 3・4）"].append(f"{rel}（無い行：{'・'.join(miss)}）")
     return out
+
+
+def dita_errs(paths):
+    """DITA の型の印（§6・§11。2026-12-18）。paths は REPO からの相対パス。
+    - 種類の外（outside）のページは、型の印を持たない。
+    - ほかのページは、型の印 pd-dita-type（§6 の型のどれか）と根拠の印 pd-dita-note（文の頭に決め手：機械・読む・pjdhiro）を一つずつ持つ（DITA_PENDING は知らせだけ）。
+    - 英語版（-en.html）は、日本語版と同じ型。
+    - 概念ページの台帳（concept-pages.json）で type が concept のページは pdTerm。"""
+    sys.path.insert(0, os.path.join(REPO, "pd", "scripts"))
+    from dita_table_markup import TYPE_NAMES
+    errs, warns, val = [], [], {}
+    # 足した型の一覧は、設計書 §6 の型の表（| 型 | 元の型 | 定義 | …）の一列目と同じでなければ止める。元の型は DITA の型だけ
+    d = open(os.path.join(REPO, "pd", "knowledge", "research", "site-about", "DESIGN-page-kinds.md"), encoding="utf-8").read()
+    m = re.search(r"^\| 型 \| 元の型 \| 定義 \|.*?\n((?:\|.*\n)+)", d, re.M)
+    design = set(re.findall(r"^\| (pd[A-Za-z]+) \|", m.group(1), re.M)) if m else set()
+    mine = {t for t in TYPE_NAMES if t.startswith("pd")}
+    if design != mine or not (TYPE_NAMES - mine) <= {"map", "concept", "task", "reference", "glossgroup", "troubleshooting"}:
+        errs.append(f"DITA の型の一覧（pd/scripts/dita_table_markup.py）が、設計書 §6 の型の表と食い違う（設計書だけ：{sorted(design - mine)}・道具だけ：{sorted(mine - design)}）")
+    # 元の型の列も照らす。設計書の「task（general task）」は括弧の中を道具の値と見る。元の DITA の型の元は仕様のとおり（§6・2026-12-18）
+    import dita_table_markup
+    base = {"glossgroup": "concept", "troubleshooting": "topic"}
+    if m:
+        for t, b in re.findall(r"^\| (pd[A-Za-z]+) \| ([^|]+?) \|", m.group(1), re.M):
+            mb = re.search(r"（(.+?)）", b)
+            base[t] = mb.group(1) if mb else b
+    tool = {t: b for t, b in dita_table_markup.TYPES if not b.startswith("—")}
+    if tool != base:
+        diff = sorted(t for t in set(tool) | set(base) if tool.get(t) != base.get(t))
+        errs.append(f"DITA の元の型が、道具（dita_table_markup.py の TYPES）と設計書 §6 の表で食い違う（{diff}）")
+    # 生成した数と図が、今の印に合うか。印を足して site-dita と親ページを作り直さないと止める（2026-12-18）
+    ps = dita_table_markup.pages()
+    fig, lead = dita_table_markup.figure(ps), dita_table_markup.lead(ps)
+    for rel, need in (("pd/reader/site-dita.html", (fig, lead)), ("pd/reader/site-architecture.html", (fig,))):
+        try:
+            got = open(os.path.join(REPO, rel), encoding="utf-8").read()
+        except OSError:
+            continue
+        if not all(x in got for x in need):
+            errs.append(f"{rel}：DITA の図か概要の数が、今の印（{len(ps)} 枚）と合わない。python3 pd/scripts/build-reader-lp.py で作り直す")
+    for rel in paths:
+        s = open(os.path.join(REPO, rel), encoding="utf-8").read()
+        r = roles(s)
+        t, n = metas(s, "pd-dita-type"), metas(s, "pd-dita-note")
+        if r == ["outside"]:
+            if t or n:
+                errs.append(f"{rel}：種類の外（outside）のページに、DITA の型の印がある")
+            continue
+        if not t and rel in DITA_PENDING:
+            warns.append(rel)
+            continue
+        if len(t) != 1 or t[0] not in TYPE_NAMES:
+            errs.append(f"{rel}：DITA の型の印（pd-dita-type）が一つでないか、値が §6 の型の外（{t}）")
+            continue
+        if len(n) != 1 or not re.match(r"(機械|読む|pjdhiro)：.", n[0]):
+            errs.append(f"{rel}：DITA の根拠の印（pd-dita-note）が一つでないか、文の頭に決め手（機械・読む・pjdhiro）が無い")
+        val[rel] = t[0]
+    for rel, v in val.items():
+        if rel.endswith("-en.html"):
+            ja = rel[: -len("-en.html")] + ".html"
+            if ja in val and val[ja] != v:
+                errs.append(f"{rel}：英語版の DITA の型（{v}）が、日本語版（{val[ja]}）と違う")
+    try:
+        cp = json.load(open(os.path.join(REPO, "pd", "knowledge", "research", "concept-pages", "concept-pages.json"), encoding="utf-8"))
+        for p in cp.get("pages", []):
+            h = p.get("html")
+            if p.get("type") == "concept" and h and h in val and val[h] != "pdTerm":
+                errs.append(f"{h}：概念ページの台帳に載るのに、DITA の型が pdTerm でない（{val[h]}）")
+    except (OSError, ValueError):
+        errs.append("概念ページの台帳（concept-pages.json）が読めない")
+    return errs, warns
 
 
 def main():
@@ -305,6 +382,10 @@ def main():
         if m and not m.group(1).strip().lower().startswith("none yet") and os.path.basename(f) not in led:
             enr.append(f)
     errs += [f"{x}：英語版の帯の最終レビューが、台帳 reviews.json に無いのに受けたと書いている（§10.2 の 2）" for x in enr]
+    de, dw = dita_errs([os.path.relpath(os.path.join(ROOT, f), REPO) for f in files()] + other_files())
+    errs += de
+    if dw:
+        print(f"知らせ：DITA の型を決めていないページの印（pd-dita-type）が無い {len(dw)} 件（DITA_PENDING。止めない）")
     if warns:
         print(f"知らせ：値を決めていないページのナレッジタイプの印（pd-knowledge-type）が無い {len(warns)} 件（ROLE_PENDING。止めない）")
     if errs:

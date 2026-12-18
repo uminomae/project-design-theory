@@ -8,7 +8,8 @@
   デザイン必須制約: docs/DESIGN-RULES.md §0a
   - 全公開ページは index.html の VI を継承する（シェーダー背景 + グロークラス体系 + 確立パレット）
   - カラー/タイポは src/styles/tokens.css の CSS 変数のみ。独自テーマ・埋め込み standalone CSS の新造は禁止
-  - ページ固有スタイルは src/styles/reader.css（tokens + glow の上に載せる）
+  - ページ固有スタイルは src/styles/reader.css ＋ src/styles/reader-flow.css（flow 型・DESIGN-RULES §13。章は details.sec、目次は src/reader-flow.js）
+  - glow 型から flow 型に替えた（2026-12-18・ほかの読み物と同じ頭の部品と右の目次にそろえる）
 -->
 <html lang="ja">
 <head>
@@ -30,6 +31,8 @@
     <meta name="pd-knowledge-authorship" content="claude-request">
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdInquiry">
+    <meta name="pd-dita-note" content="読む：pdInquiry：「1. pjdhiro の問い」から §3〜§6 で仮説を立て、「7. 実証と突き合わせる」で外れと残りを分け「仮説 v2」に組み直す。concept：「2. 回る数 — 虚数、そして四元数」の数学の準備と「4b. 割り算を深掘りする」。reference：「現在のスコアボード」の表。pdRecord：「0. pjdhiro の体験」と「9. この読み物の作り方」。内側の topic：concept（回る数）・reference（スコアボード）・pdRecord（体験と作り方）">
     <meta name="robots" content="noindex">
     <title>なぜ 3 と 7 だけが特別なのか — 可除代数‑意識/組織仮説（読み物） | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/three-and-seven.html">
@@ -48,12 +51,13 @@
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/three-and-seven.png">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-07-03">
-    <meta property="article:modified_time" content="2026-12-16">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../src/style.css">
     <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -66,7 +70,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/three-and-seven.html",
           "inLanguage": "ja",
           "datePublished": "2026-07-03",
-          "dateModified": "2026-12-16",
+          "dateModified": "2026-12-18",
           "creativeWorkStatus": "Draft",
           "about": [
             {"@type": "Thing", "name": "可除代数（ℝ・ℂ・ℍ・𝕆）"},
@@ -104,29 +108,35 @@
     }
     </script>
 </head>
-<body>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
+        <div class="reader-wrap">
         <div class="draft-banner">
-            <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-16<br>
+            <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
             最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-01・<a href="https://github.com/uminomae/project-design-theory/blob/f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1/pd/knowledge/research/two-axis-closure/READER-division-algebra-consciousness-organization.md">ver. 1.019</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/compare/f85f986ae9d1...13860dd2c62a">ver. 1.019→1.033 の変わった所</a>。そのあとに更新があります。<br>
             状態：🚧 <b>工事中</b>です。<br>
             正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/two-axis-closure/READER-division-algebra-consciousness-organization.md">GitHub の原稿</a><br>
             注記：<b>探索中のノートです。</b>このページは、pjdhiro が Claude に依頼して作りました。<b>pjdhiro のチェックは入っていません。</b>プロンプト一つで一度に出した文章と、品質は変わりません。
         </div>
-        <header class="reader-hero">
-            <h1 class="glow-heading">なぜ 3 と 7 だけが特別なのか <span class="reader-version" data-reader-version="1.048" title="版。直すたびに 0.001 上がります">ver. 1.048</span></h1>
-            <p class="reader-subtitle glow-text">足し算ではなく、回転の掛け算の経営 — チームの 3 と 7 を数学で考える読み物</p>
-            <p class="reader-meta glow-text">検証の現在地は §7・§9<br><a href="../index.html">プロジェクトデザイン</a></p>
+        <header class="reader-hero" id="overview">
+            <h1>なぜ 3 と 7 だけが特別なのか <span class="reader-version" data-reader-version="1.051" title="版。直すたびに 0.001 上がります">ver. 1.051</span></h1>
+            <p class="reader-subtitle">足し算ではなく、回転の掛け算の経営 — チームの 3 と 7 を数学で考える読み物</p>
+            <p class="reader-meta">検証の現在地は 7 章・9 章<br>各章は見出しをタップで開閉できます</p>
         </header>
-        <article class="reader-article prose-block glow-text">
-<blockquote class="glow-card reader-callout" id="overview">
-<h3 class="glow-heading" id="ひとことでまずこれだけ">ひとことで（まず、これだけ）</h3>
+        <article class="reader-article prose-block">
+<blockquote class="reader-callout">
+<h3 id="ひとことでまずこれだけ">ひとことで（まず、これだけ）</h3>
 <p>「<strong>チームは何人がいい？</strong>」を、「<strong>回転</strong>」という数学のメガネで眺めてみた読み物です（数学が苦手でも大丈夫。たとえで進みます）。</p>
 <p><strong>このページから持ち帰れること</strong>：ベストな人数は言えません。でも、人数ごとに"効き方"が違うことは見えてきます。3人は素早くまとまり膠着しにくい。5人は速さと多様さの折衷。7人は多様な専門をハブなしで束ねられる。<strong>人数を選ぶとは、この"効き方"を選ぶこと</strong>、という見方を持ち帰れます。「なぜ3人と7人が特別に見えるのか」は、たとえと数学でゆっくり追いかけます。</p>
 </blockquote>
-<blockquote class="glow-card reader-callout">
-<h3 class="glow-heading" id="サマリー先に全体像">サマリー（先に全体像）</h3>
+<blockquote class="reader-callout">
+<h3 id="サマリー先に全体像">サマリー（先に全体像）</h3>
 <p><strong>答え①：チームの「回転の掛け算」とは何か。</strong> チームにおける「回転の掛け算」とは、一人ひとりの力を足して大きくすることではなく、各人の動きのタイミング（位相）をそろえて、全体を大きくすることです。会場の拍手が、一人ひとりが強く叩くからではなく、みんなのタイミングがそろうから大きくなるのと同じです。海の波も同じで、ばらばらの波は打ち消し合いますが、タイミングがそろうと一つの大きなうねりや渦になります。同じ人数、同じ力でも、そろっているかどうかで結果は変わります。「足し算ではなく掛け算」とは、この意味だと考えられます。一人ひとりを、それぞれのずれの分だけ回して、タイミングをそろえる操作が「回転」です。</p>
 <p><strong>答え②：なぜ3人と7人なのか。</strong> これは一つの前提を置いたうえでの話です。前提とは、<strong>人を、それぞれ一本の虚の方向（虚部）に対応させる</strong>という読み方（場を実軸・人を虚軸とみる）で、これはこの読み物が置いた仮定であって、証明された事実ではありません。</p>
 <p>その前提のもとでなら、「掛け算も割り算もきれいに閉じる（実数の上の、有限次元の）数の体系は、次元 1・2・4・8 しかない」という確定した定理から、閉じたまま成立する人数が3人と7人に絞られます。3人は、二人のやりとりの結果がちょうど三人目に収まる、いちばん小さい人数です（掛け算が成立する）。7人は、結果からいつでも元に戻せる、いちばん大きい人数です（割り算まで成立する）。</p>
@@ -135,15 +145,13 @@
 <p><strong>この読み物の本筋は、「場と人」で3と7を問う調査です。</strong> 場を実軸・人を虚軸とみる読み方で、上の答え①〜③がその結果です（検証の詳細は <a href="#7-実証と突き合わせる--何が外れ何が残ったか">§7</a>）。<a href="#3-なぜ-3-は特別か--掛け算ができる最小の人数">§3</a> 以降がその本体です。</p>
 <p>加えて、末尾の <a href="#第ii部-偶数か奇数か--行列の見方から">「もう一つの見方 — 偶数か奇数か」</a>では、「3か7か」ではなく「偶数か奇数か」を、二部性という別の角度から見ます（本筋とは別のレンズです）。</p>
 </blockquote>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>読む経路（お急ぎ度で3本）</strong> — ①<strong>5分</strong>: すぐ上の「ひとことで」「サマリー」→ <a href="#6-帰結--なぜ3と7に落ち着くか">§6 帰結</a> → <a href="#7-実証と突き合わせる--何が外れ何が残ったか">§7</a> の「現在のスコアボード」。②<strong>30分</strong>: 畳みを開かずに、本文だけを §0 から順に（本文は一本道で完結します）。③<strong>全部</strong>: 「詳しく」「コラム」の畳みも開きながら、<a href="#9-この読み物の作り方--方法の公開真似できるように">§9 作り方</a>まで。</p>
 </blockquote>
-<nav class="reader-toc glow-card" aria-label="目次"><p class="reader-toc-title">目次</p><ol><li class="reader-toc-part"><a href="#overview">概要</a></li><li><a href="#0-pjdhiro-の体験ここから全部が始まった">0. pjdhiro の体験（ここから全部が始まった）</a></li><li><a href="#1-pjdhiro-の問い">1. pjdhiro の問い</a></li><li><a href="#2-回る数--虚数そして四元数">2. 回る数 — 虚数、そして四元数</a></li><li class="reader-toc-part"><a href="#第i部-なぜ3と7--場と人本筋">第I部 なぜ3と7 — 場と人（本筋）</a></li><li><a href="#3-なぜ-3-は特別か--掛け算ができる最小の人数">3. なぜ 3 は特別か — 掛け算ができる最小の人数</a></li><li><a href="#4-なぜ-7-は特別か--割り算までできる最大の人数">4. なぜ 7 は特別か — 割り算までできる最大の人数</a></li><li><a href="#4b-割り算を深掘りする--割り算ができるの四つの層">4b. 割り算を深掘りする — 「割り算ができる」の四つの層</a></li><li><a href="#5-なぜ実部を人数に数えないのか--場と人">5. なぜ、実部を人数に数えないのか — 場と人</a></li><li><a href="#6-帰結--なぜ3と7に落ち着くか">6. 帰結 — なぜ3と7に落ち着くか</a></li><li><a href="#7-実証と突き合わせる--何が外れ何が残ったか">7. 実証と突き合わせる — 何が外れ、何が残ったか</a></li><li><a href="#8-よくある誤解">8. よくある誤解</a></li><li class="reader-toc-part"><a href="#第ii部-偶数か奇数か--行列の見方から">第II部 偶数か奇数か — 行列の見方から</a></li><li class="reader-toc-part"><a href="#末尾共通">末尾（共通）</a></li><li><a href="#9-この読み物の作り方--方法の公開真似できるように">9. この読み物の作り方 — 方法の公開（真似できるように）</a></li><li><a href="#この読み物はまだ終わっていません">この読み物は、まだ終わっていません</a></li><li><a href="#参照">参照</a></li></ol></nav>
-
 <p><strong>この読み物は、pjdhiro が Claude に聞いてみたことと、Claude の答えの記録です。</strong> 文は Claude が書いています。pjdhiro 本人の言葉（体験・問い・見方・感想）は「pjdhiro …：」の形で引用します。</p>
 <p>以下では、このまとめを一つずつ確かめていきます。経営でいう「足し算ではなく、掛け算」を<strong>回転の掛け算</strong>として受け取り、数の段階（ℝ→ℂ→ℍ→𝕆）を順にたどります。中心の問いは「なぜ 3 と 7 だけなのか」です。</p>
 <p>もう一つの狙いは、「回転」という一つの見方で、チーム・意識・関係という別々の対象をまとめて眺めてみることです。途中で数学の説明が続きますが、知識そのものが目的ではなく、この見方を使うための準備です。準備が済むと、同じ対象が少し違って見えてきます。</p>
-<details>
+<details class="acc">
 <summary><strong>先回りFAQ — 「6人はダメ？」「3か7が正解？」「何人で組めばいい？」</strong></summary>
 
 <p><strong>Q1. 「うちは今6人。この読み物だと、6人はダメで、3人か7人に組み替えるべき？」</strong> A. いいえ。「6人はダメ」とは言っていません。5人・6人のチームも普通に存在し、普通に機能します（実証でも確認されています）。3人と7人に数学的な特別さがあるだけで、それは「最適」という意味ではありません。（<a href="#7-実証と突き合わせる--何が外れ何が残ったか">§7</a>）</p>
@@ -151,11 +159,11 @@
 <p><strong>Q3. 「じゃあ、新しいチームは何人で組むのが正解？」</strong> A. この読み物は「正解の人数」を出しません。ちょうど3・ちょうど7という一点は主張できません。3や7は「性質を保ったまま人を増やせる設計上の目安」です。（<a href="#7-実証と突き合わせる--何が外れ何が残ったか">§7</a>）</p>
 </details>
 
-<details>
+<details class="acc">
 <summary><strong>この読み物の読み方（二つの声・ことばの使い方・詳しい構成）</strong></summary>
 
 <p><strong>この読み物の文責は Claudeにあります</strong>。数学や物理の解説・文献調査・読みの候補・機械での検証は、すべて Claude が書いています。<strong>pjdhiro 本人の言葉（背景・体験・問い・見方・感想）は、「pjdhiro …：」の形で引用します</strong>。役割分担は最初から最後まで同じで、pjdhiro が問い、Claude が調べて答えます。</p>
-<div class="glow-card reader-table"><table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
 <th>声</th>
@@ -164,12 +172,12 @@
 </thead>
 <tbody>
 <tr>
-<td>本文（文責＝Claude）</td>
-<td>ページ全体の書き手。数学や物理の解説、文献調査、読みの候補、機械での検証</td>
+<td data-label="声">本文（文責＝Claude）</td>
+<td data-label="語ること">ページ全体の書き手。数学や物理の解説、文献調査、読みの候補、機械での検証</td>
 </tr>
 <tr>
-<td>引用「pjdhiro …：」</td>
-<td>pjdhiro 本人の背景・体験・問い・見方・感想</td>
+<td data-label="声">引用「pjdhiro …：」</td>
+<td data-label="語ること">pjdhiro 本人の背景・体験・問い・見方・感想</td>
 </tr>
 </tbody>
 </table></div>
@@ -180,20 +188,21 @@
 </details>
 
 <hr />
-<h2 class="glow-heading" id="0-pjdhiro-の体験ここから全部が始まった">0. pjdhiro の体験（ここから全部が始まった）</h2>
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="0-pjdhiro-の体験ここから全部が始まった"><summary><h2 class="sec-h2">0. pjdhiro の体験（ここから全部が始まった）</h2></summary><div class="secbody">
 <p><strong>体験A：体を流れる二つの信号。</strong> pjdhiro は、こう語ります。</p>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>pjdhiro の体験：</strong> 何かを作っているとき、体の中に二種類の手ごたえが流れているのを感じます。ひとつは「量」の感じです。どれだけ広がるか、どれだけあるか、という手ごたえで、これを<strong>物質</strong>の感じと呼びます。もうひとつは「まとまり」の感じです。一つの意味を保っているか、バラバラにならないか、という手ごたえで、これを<strong>精神</strong>の感じと呼びます。この二つは、いつも同時に流れていて、逆向きに引っぱり合っています。</p>
 </blockquote>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p>📎 <strong>参照</strong>: この二軸の感じは、姉妹探索 <a href="https://uminomae.github.io/project-design-theory/as/">意識とは</a> では、人は、生き延びられるか（生存）と、つながっていられるか（信頼）の二つの値を見込んで、世界を切り取っているのかもしれない、と見立てています（生存と信頼の信号。二つは分けて書きますが、切り離されてはいません）。この読み物では、それに近い二つの感じを、出発点の体験として受け取ります。</p>
 </blockquote>
 <p><strong>体験B：チームの人数。</strong></p>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>pjdhiro の体験：</strong> 何度もチームを組むうちに、体でわかったことがあります。<strong>3人がいちばん速くて良い。そして7人が限界</strong>、ということです。8人になると、とたんに重くなります。理屈で考える前に、そう感じていました。</p>
 </blockquote>
 <p><strong>組織論に数学を使う理由。</strong> pjdhiro は、二つのものを、こう整理できるかもしれないと考えています（本人の仮説であり、価値観）。</p>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>pjdhiro の見方：</strong></p>
 <ul>
 <li><strong>意識</strong>は、物質（生存）と精神（信頼）の二方向を持つ<strong>ベクトル</strong>のようなもの。</li>
@@ -201,22 +210,22 @@
 </ul>
 </blockquote>
 <p>ベクトルやエネルギーなら、その動きは回転で書けるかもしれない。そこでこの読み物は、経営でいう「掛け算」を<strong>回転の掛け算</strong>として扱います（回転を表す数が複素数・四元数。<a href="#2-回る数--虚数そして四元数">§2</a>）。</p>
-<h2 class="glow-heading" id="1-pjdhiro-の問い">1. pjdhiro の問い</h2>
+</div></details><details class="sec" id="1-pjdhiro-の問い"><summary><h2 class="sec-h2">1. pjdhiro の問い</h2></summary><div class="secbody">
 <p>この二つは、まったく別の話に見えます。ですが pjdhiro は、こう考えました。</p>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>pjdhiro の問い：</strong> 同じ「形」が、その下に隠れているのではないか。体の中の二軸の感じと、チームの3と7。もし同じ構造なら、片方（数学でわかっているチームの数）から、もう片方（意識の仕組み）が見えるかもしれない。</p>
 </blockquote>
 <p>この二軸の見方は、姉妹サイト <a href="https://uminomae.github.io/project-design-theory/as/">意識とは</a> の、生存と信頼の信号の見立てとして、神経現象学の知見とも矛盾しないように整理してきたものに近いところにあります。意識をベクトルのようにみれば、その動きは回転で書けます（回転を表す数が複素数、それを立体へ広げた数が四元数。<a href="#2-回る数--虚数そして四元数">§2</a>）。</p>
 <p>この問いを、この読み物は「場と人」の見方で追います。場を実軸・人を虚軸とみて、なぜ3人と7人かを問う話です（<a href="#3-なぜ-3-は特別か--掛け算ができる最小の人数">§3</a> 以降が本体）。意識の二軸（体験A）は、回転という見方を思いついたきっかけであって、ここから先で数に対応させるのは、人（虚軸）と場（実軸）のほうです。</p>
-<h3 class="glow-heading" id="足し算ではなく掛け算の掛け算とは">「足し算ではなく、掛け算」の掛け算とは</h3>
+<h3 id="足し算ではなく掛け算の掛け算とは">「足し算ではなく、掛け算」の掛け算とは</h3>
 <p>経営の世界には「<strong>足し算ではなく、掛け算</strong>」という言い回しがあります。人を足すのではなく、掛け合わせる、という意味です。pjdhiro は、これをダジャレとしてではなく、まじめに問い直したい、と言います。<strong>その「掛け算」とは、どんな掛け算なのか。もし「回転の掛け算」のことだとしたら、チームには何が見えるのか。そして、そもそも人は、掛け算で「増える」ものなのか。</strong> 三つ目の問いには、回転という見方で考えると意外な答えが出てきます（<a href="#3-なぜ-3-は特別か--掛け算ができる最小の人数">§3</a> の終わりで説明します）。</p>
 <p>こうして、問いははっきりした形になりました。</p>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>四元数の本質と、3人の関係の本質は、同じ形をしているのではないか。</strong> <strong>だとすれば、それはどんな関係のことか。</strong></p>
 </blockquote>
-<h3 class="glow-heading" id="この読み物の地図">この読み物の地図</h3>
+<h3 id="この読み物の地図">この読み物の地図</h3>
 <p><strong>ここから先は、この問い「なぜ3人と7人なのか」に何度も戻ってくる話です。</strong> 流れは下の図のとおりです。中心になるのは2点です。「回転の掛け算と割り算で考える」（<a href="#2-回る数--虚数そして四元数">§2</a>〜<a href="#4-なぜ-7-は特別か--割り算までできる最大の人数">§4</a>）と、「実部は人数に数えない」（<a href="#5-なぜ実部を人数に数えないのか--場と人">§5</a>）です。この2点がそろうと、3と7が出てきます（結論は <a href="#6-帰結--なぜ3と7に落ち着くか">§6</a>）。</p>
-<figure class="glow-card reader-figure"><svg width="100%" viewBox="0 0 680 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="二つの素朴体験から問いが生まれ、数学が3と7を答える地図">
+<svg width="100%" viewBox="0 0 680 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="二つの素朴体験から問いが生まれ、数学が3と7を答える地図">
 <defs><marker id="arA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <line x1="195" y1="116" x2="300" y2="168" stroke="#888780" stroke-width="1.5" marker-end="url(#arA)"/>
 <line x1="485" y1="116" x2="380" y2="168" stroke="#888780" stroke-width="1.5" marker-end="url(#arA)"/>
@@ -242,10 +251,10 @@
 <text x="430" y="440" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#633806">7</text>
 <text x="430" y="462" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#854F0B">割り算ができる最大</text>
 </svg>
-<figcaption>二つの体験から問いが立ち、数の定理が 3 と 7 を指す——この読み物の地図</figcaption></figure>
+<figcaption>二つの体験から問いが立ち、数の定理が 3 と 7 を指す——この読み物の地図</figcaption>
 
 <p>（図の中の「掛け算ができる／割り算ができる」は、<a href="#3-なぜ-3-は特別か--掛け算ができる最小の人数">§3</a>・<a href="#4-なぜ-7-は特別か--割り算までできる最大の人数">§4</a> で定義する意味の略記です。「掛け算ができる」は<strong>答えが人の軸に着地する</strong>こと、「割り算ができる」は<strong>結果から巻き戻せる</strong>ことを指します。「2人以下では掛け算そのものが計算できない」という意味ではありません。）</p>
-<details>
+<details class="acc">
 <summary><strong>📖 補足 — 「3人・7人」は、これまで何と言われてきたか（そして、この探究はどの角度か）</strong></summary>
 
 <p>チームの人数については、これまでたくさんの学説と経験則が語られてきました。そのうちの二つを並べておきます。</p>
@@ -260,11 +269,11 @@
 </details>
 
 <hr />
-<h2 class="glow-heading" id="2-回る数--虚数そして四元数">2. 回る数 — 虚数、そして四元数</h2>
-<blockquote class="glow-card reader-callout">
+</div></details><details class="sec" id="2-回る数--虚数そして四元数"><summary><h2 class="sec-h2">2. 回る数 — 虚数、そして四元数</h2></summary><div class="secbody">
+<blockquote class="reader-callout">
 <p><strong>この節の内容</strong>: 数学の道具の準備です。ここで説明する「回る数」の三段階は、あとの節で一つずつ、身近な場面を別の角度から見るために使います。</p>
 </blockquote>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>pjdhiro の問い</strong>: 「足し算ではなく、掛け算」——その掛け算とは、どんな掛け算なのか。「回転の掛け算」のことだとしたら、何が見えるのか。（<a href="#1-pjdhiro-の問い">§1</a>／原点セッション 2026-07-02）</p>
 <p><strong>ここから <a href="#4-なぜ-7-は特別か--割り算までできる最大の人数">§4</a> までは、この問いへの Claude の回答です</strong>。数学の説明・たとえ・読みの候補は、Claude が作っています。</p>
 </blockquote>
@@ -284,21 +293,21 @@
 <p>一つ正直に断っておくと、この梯子の段（数の世界の大きさ＝次元）は 1 → 2 → 4 → 8 と倍々に増え、8 でぴたりと終わりますが、<strong>なぜ倍々で、なぜ 8 で止まるのか</strong>の理由は高校数学の外にあります。数学者たちがトポロジー（あとで出てくる「つむじ」の数学）で決着させた深い結果で、ここは「そういう定理がある」とだけ受け取って先へ進んで大丈夫です。この読み物で体を使って掴めるのは、各段の性質（掛けられる・割れる・順序が効く…）を一つずつ確かめる感触までで、「なぜ 1・2・4・8 だけなのか」の証明そのものは数学者にまかせます。</p>
 <hr />
 <h1 id="第i部-なぜ3と7--場と人本筋">第I部 なぜ3と7 — 場と人（本筋）</h1>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>第I部は、この読み物の本筋です。</strong> 場を実軸・人を虚軸とみて、「なぜ3人と7人か」を追い、実証と突き合わせます。</p>
 </blockquote>
-<h2 class="glow-heading" id="3-なぜ-3-は特別か--掛け算ができる最小の人数">3. なぜ 3 は特別か — 掛け算ができる最小の人数</h2>
-<blockquote class="glow-card reader-callout">
+</div></details><details class="sec" id="3-なぜ-3-は特別か--掛け算ができる最小の人数"><summary><h2 class="sec-h2">3. なぜ 3 は特別か — 掛け算ができる最小の人数</h2></summary><div class="secbody">
+<blockquote class="reader-callout">
 <p><strong>この節の内容</strong>: 「3人になると、なぜ掛け算が成立するのか」を説明します。回転という見方で考えると、三人目の位置づけが変わって見えます。あとから加わった仲裁役ではなく、二人のやりとりの結果が最初から向かっていた先、という見方です。これも一つの解釈です。ここからしばらくは、検証ではなく「こう考えるとどう見えるか」というアイデアを出す部分です（検証は <a href="#7-実証と突き合わせる--何が外れ何が残ったか">§7</a> でまとめて行います）。</p>
 </blockquote>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>pjdhiro の問い・仮説</strong>: 昔からチームは3名がベストだと思う。四元数の本質と、3人の関係の本質は、同じ形をしているのではないか。だとすれば、それはどんな関係のことか。（対話ログ 2026-07-03）</p>
 <p><strong>Claude の回答</strong>:</p>
 </blockquote>
 <p>四元数の中心には、たった一つの掛け算の規則があります。</p>
 <pre><code>i·j = k,   j·k = i,   k·i = j</code></pre>
 <p>この規則が言っているのは、「二つが出会うと、ちょうど次の一人に着地する」ということです。答えは、三人の中からはみ出しません。</p>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p>📖 <strong>「掛け算ができる」とは</strong> — 答えが、同じ世界の中に収まることです。</p>
 <p>3×4＝12。整数と整数を掛けると、答えは必ず整数になります。はみ出しません。当たり前すぎて意識しませんが、これが「掛け算ができる」ということの中身です。</p>
 <p>チームにも、同じことを求めてみます。つまり「メンバー×メンバー ＝ メンバー」です。二人の組み合わせの結果が、チームの外にはみ出さないことを求めます。2人チームでは、A×B は A でも B でもない何かになります。だから、必ずはみ出します。3人になって初めて、<code>i·j = k</code> のように、どの二人を掛けても、答えが三人の中に収まります。じゃんけんでいえば、「勝負の結果がいつもグー・チョキ・パーの中で決まる」ということです。ここで C は、答えを受け取る係ではありません。答えが、たまたま仲間だった、というだけです。</p>
@@ -308,10 +317,10 @@
 <p>例外はひとつだけあります。「×0」は戻せません。6×0＝0、4×0＝0。結果のゼロを見ても、元が6だったか4だったか、もう誰にもわかりません。ふつうの数で、こういう「戻せない事故」が起きるのは、0を掛けたときだけです。だから普段は安心して掛け算ができて、必要なら割り算で戻れます。「割り算ができる世界」とは、この事故が構造的に起きないと保証されている世界のことです（この「割り算ができる」を、もっと細かく層に分けた説明は <a href="#4b-割り算を深掘りする--割り算ができるの四つの層">§4b</a> で行います。零因子についても <a href="#4b-割り算を深掘りする--割り算ができるの四つの層">§4b</a> のコラム「つむじと零因子」で説明します）。</p>
 </blockquote>
 <p>なお、「人を、回る数の軸1本に対応させる」という読み方そのものは、数学の事実ではなく、この読み物の中心的な仮定（まだ検証中の解釈）です。仮定の中身は、少し下の畳み「人間関係の『掛け算』とは何か」で説明します。</p>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>数え方の早見</strong>: このあと「次元」と「人数」が、いつも1つずれます。人数は「虚の方向の本数」で数え、実軸の1本は「場」とみなして人数に入れないからです。つまり <strong>人数 ＝ 次元 − 1</strong>。目安は、2次元＝1人／4次元＝3人／8次元＝7人です（なぜ実軸を人数に入れないのか、その理由は <a href="#5-なぜ実部を人数に数えないのか--場と人">§5</a> で説明します。ここでは数え方だけ先に押さえてください）。</p>
 </blockquote>
-<h3 class="glow-heading" id="逆回りだとマイナス順序が効く">逆回りだとマイナス：順序が効く</h3>
+<h3 id="逆回りだとマイナス順序が効く">逆回りだとマイナス：順序が効く</h3>
 <p><code>i·j = k</code> ですが <code>j·i = −k</code> です。逆回りだとマイナスになります。これは、向きを持った輪だ、ということです。つまり、順序が効きます。</p>
 <p><strong>手元で試せます。</strong> スマホ（か本）を1冊持って、机に伏せるように「前へ90度」倒し、続けて「右へ90度」回してみてください。今度は順番だけ入れ替えて、先に「右へ90度」→そのあと「前へ90度」。最後のスマホの向きが、さっきと違うはずです。同じ二つの回転でも、<strong>順番を変えると行き先が変わる</strong>——三次元の回転に、順序が効くことの例です（<code>i·j = k</code> と <code>j·i = −k</code> は 180 度の回転どうしの話で、<code>k</code> と <code>−k</code> は立体の同じ回転を表すので、この実験とは別の例になります）。「順序が効く」は、頭の中の話ではなく、手で確かめられる本物の現象です。</p>
 <div class="microworld glow-card" data-microworld="quaternion-order" role="group" aria-label="対話：四元数の非可換回転（順序が効く）">
@@ -319,9 +328,9 @@
 <p class="mw-fallback">（この対話図は JavaScript で動きます。動かない環境では: 左は「前へ90度→右へ90度」、右は「右へ90度→前へ90度」。同じ2つの回転でも、順序を変えると最後に手前へ来る面が違います。三次元の回転に、順序が効くことの例です。）</p>
 </div>
 
-<h3 class="glow-heading" id="2人ははみ出し3人で収まる">2人ははみ出し、3人で収まる</h3>
+<h3 id="2人ははみ出し3人で収まる">2人ははみ出し、3人で収まる</h3>
 <p>左が「2人＝はみ出す」、右が「3人＝収まる（四元数の三つ組）」です。同じ三角形を、人／じゃんけん／四元数の三通りで読むことができます。</p>
-<figure class="glow-card reader-figure"><svg width="100%" viewBox="0 0 680 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2人でははみ出し、3人で答えが中に収まる（四元数の三つ組）">
+<svg width="100%" viewBox="0 0 680 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2人でははみ出し、3人で答えが中に収まる（四元数の三つ組）">
 <defs><marker id="arC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <line x1="272" y1="70" x2="272" y2="360" stroke="#B4B2A9" stroke-width="0.5" stroke-dasharray="4 4"/>
 <text x="155" y="60" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">2人：はみ出す</text>
@@ -347,7 +356,7 @@
 <text x="330" y="342" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">C ・ パー</text>
 <text x="400" y="410" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">矢印は「勝つ／積が次に着地する」向き　逆回りは符号が反転（順序が効く）</text>
 </svg>
-<figcaption>2人でははみ出し、3人で答えが輪の中に収まる——同じ三角形を、人／じゃんけん／四元数の三通りで読める</figcaption></figure>
+<figcaption>2人でははみ出し、3人で答えが輪の中に収まる——同じ三角形を、人／じゃんけん／四元数の三通りで読める</figcaption>
 
 <p><strong>点と線でいえば</strong>、2人はただの1本の線です。矢印が押し合うだけで、決着の落ちる先がありません。つまり、はみ出したままです。3人目の点が入って初めて、答えが輪の中に収まります。</p>
 <p><strong>現実のたとえでいえば</strong>、じゃんけんです。グーはチョキに、チョキはパーに、パーはグーに勝ちます。三すくみになって初めて、「勝ち負けの仕組み」が、それ自体で完結します。</p>
@@ -355,19 +364,19 @@
 <p><strong>もしも人間関係でいうなら</strong>、こうです。二人の言い合いは、押し合いのまま終わりません。三人目がいて初めて、「じゃあ、こうしよう」が着地する場所ができます。四元数の言葉で言えば、違う軸どうしの掛け算の答えは、二人のどちらでもない「第三の直角」を指します。3人になって初めて、その席に人が立ちます（<code>i·j = k</code>）。つまり、三人目は仲裁係として雇われたのではありません。二人の積が最初から指していた空席に、人が立った、ということです。だから、掛け算ができる最小の人数が 3 になります。</p>
 <p>これも、回転という見方から出てくる一つの見え方です。</p>
 <p><strong>pjdhiro の感想</strong>: 「一人が動くと、あいだが回る」——その言い方が、高校生にわかりやすい。回転という掛け算で、順序によって<strong>向きが変わる</strong>ことも重要。（2026-07-03）</p>
-<h3 class="glow-heading" id="回転の掛け算では人は増えない">回転の掛け算では、人は「増えない」</h3>
-<blockquote class="glow-card reader-callout">
+<h3 id="回転の掛け算では人は増えない">回転の掛け算では、人は「増えない」</h3>
+<blockquote class="reader-callout">
 <p><strong>この小節の内容</strong>: <a href="#1-pjdhiro-の問い">§1</a> の三つ目の問い（そもそも人は掛け算で「増える」のか）への答えです。</p>
 </blockquote>
 <p>「足し算ではなく掛け算」と聞くと、掛け合わせれば足し算以上にどんどん増える、というイメージを持ちます。しかし回転の掛け算は、各人の「大きさ」を変えません（<code>|x·y| ＝ |x|·|y|</code>。掛けても大きくも小さくもならない。これは機械検証済み——つまりプログラムで数値的に確かめた——数学の事実です。以下「機械検証済み」はこの意味で、スクリプトは公開してあります）。回転は、量を増やす操作ではありません。</p>
-<h3 class="glow-heading" id="増えるのは波の重ね合わせのほう">増えるのは、波の重ね合わせのほう</h3>
+<h3 id="増えるのは波の重ね合わせのほう">増えるのは、波の重ね合わせのほう</h3>
 <p>「掛け合わせた瞬間に大きく増える」という手応えは、思い違いではありません。増える現象は実際にあります。ただし、それが起きる場所が違います。増えるのは、掛け算（回転）のほうではなく、波の重ね合わせ（足し算）のほうです。回転がいくつもの波の位相（タイミング）をそろえると、重ね合わせが一気に大きくなります。</p>
 <p>会場の拍手が、一人ひとりの手が強くなったからではなく、タイミングがそろったから大きくなるのと同じです。</p>
 <p>同じことは、もっと身近な場面にもあります。ブランコを思い出してください。子どもを高く飛ばすのに、力いっぱい強く押す必要はありません。ブランコが戻ってくるタイミングに合わせて軽く押すだけで、少しずつ大きく振れていきます。逆に、タイミングを外して押すと、いくら力を込めても、ブランコはかえって止まってしまいます。強さではなく、タイミングが効いています。</p>
 <p>海の波も同じです。ばらばらの波は打ち消し合いますが、タイミングがそろうと、一つの大きなうねりや渦になります。</p>
 <p>拍手も、ブランコも、海の波も、言っていることは一つです。全体が大きくなるかどうかは、一つひとつの力の強さではなく、タイミング（位相）がそろっているかで決まります。回転は、力そのものを大きくする操作ではなく、一人ひとりを、それぞれのずれの分だけ回して、タイミングをそろえる操作です（全員を同じだけ回しても、ずれは変わりません）。冒頭で「チームにおける回転の掛け算とは、各人のタイミングをそろえて全体を大きくすること」と書いたのは、この意味です。</p>
 <p>つまり「掛け算は増幅だ」ではなく、「掛け算（回転）は位相をそろえる操作で、増幅は波のほうで起きる」という見方になります（これも一つの解釈です）。詳しくは <a href="#8-よくある誤解">§8</a>「掛け合わせれば成果が何倍にも増えるって話でしょ？」にあります。</p>
-<details>
+<details class="acc">
 <summary><strong>詳しく — 人間関係の「掛け算」とは何か（この読み物いちばんの仮定・まだ検証中）</strong></summary>
 
 <p>ここがこの読み物のいちばん踏み込んだ仮定です。まだ言葉が完成していません（保持論点）。問いの形は、こうです。四元数の本質と、3人の関係の本質は、同じ形をしているのではないか。だとすれば、それはどんな関係のことか。いまの見当を、出発点の二軸に忠実なかたちで、Claude が書いておきます。</p>
@@ -432,16 +441,16 @@
 </div>
 
 <hr />
-<h2 class="glow-heading" id="4-なぜ-7-は特別か--割り算までできる最大の人数">4. なぜ 7 は特別か — 割り算までできる最大の人数</h2>
-<blockquote class="glow-card reader-callout">
+</div></details><details class="sec" id="4-なぜ-7-は特別か--割り算までできる最大の人数"><summary><h2 class="sec-h2">4. なぜ 7 は特別か — 割り算までできる最大の人数</h2></summary><div class="secbody">
+<blockquote class="reader-callout">
 <p><strong>この節の内容</strong>: 3人の「あいだが回る」しくみを、そのまま7人に広げます。回転という見方で7人を考えると、いくつか意外な見え方が出てきます。根回しの順番が結果を変えること、一人の動きが三つの関係に同時に影響すること、人数は連続では増やせず3の次が7になること、リーダーの役割が「まとめ役」ではなく「向きの取り決め」に見えること、です。いずれも一つの見方で、確かな結論ではありません。</p>
 </blockquote>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>pjdhiro の問い・仮説</strong>: 議論は7名までだと思う。3人の構造を7人へ広げるのは、八元数の特徴で拡張するだけではないか。（対話ログ 2026-07-03）</p>
 <p><strong>Claude の回答</strong>:</p>
 </blockquote>
 <p>7つの虚単位 e₁…e₇ を点、7つの三つ組を線とします。すると、掛け算の規則そのものが「点と線」の図になります（最小の射影平面 PG(2,2) と呼ばれる図です）。</p>
-<figure class="glow-card reader-figure"><svg width="100%" viewBox="0 0 680 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ファノ平面による八元数の掛け算規則">
+<svg width="100%" viewBox="0 0 680 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ファノ平面による八元数の掛け算規則">
 <defs><marker id="arD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <line x1="340" y1="70" x2="530" y2="400" stroke="#888780" stroke-width="1.2"/>
 <line x1="150" y1="400" x2="530" y2="400" stroke="#888780" stroke-width="1.2"/>
@@ -462,7 +471,7 @@
 <text x="340" y="482" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">各点はちょうど3本の線上／どの2点も1本を共有 ＝ 7つの三つ組</text>
 <text x="340" y="500" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">中心 e₇ を通るのは色分けした3本だけ（交点なので6本に見えますが、線としては3本）</text>
 </svg>
-<figcaption>八元数の掛け算規則の配線図（ファノ平面）——7つの点と7本の線、どの2点も1本だけを共有する</figcaption></figure>
+<figcaption>八元数の掛け算規則の配線図（ファノ平面）——7つの点と7本の線、どの2点も1本だけを共有する</figcaption>
 
 <p><strong>日常のたとえでいうと</strong>、7人が、3人ずつの「グループLINE」を作っている状態です。グループは全部で7つ。どの一人も、ちょうど3つのグループに入っています。そして、<strong>どの2人を選んでも、その二人がそろって入っているグループが、ちょうど1つだけ</strong>あります。この「どの2人にも共通のグループがちょうど1つ」という、すきまのない重なり方が、ファノ平面の正体です。図の点が人、線がグループLINE にあたります。</p>
 <div class="microworld glow-card" data-microworld="fano-home" role="group" aria-label="対話：ファノ平面 — 一人を選ぶと、その人が入る3つの三つ組が光る">
@@ -471,7 +480,7 @@
 </div>
 
 <p>中心の e₇ も、特別扱いではありません。他の6点とまったく同じで、ちょうど3つの組に入っています（対話図で e₇ を選ぶと確かめられます）。</p>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p>📖 <strong>この図での掛け算のやり方</strong> — <a href="#3-なぜ-3-は特別か--掛け算ができる最小の人数">§3</a> のじゃんけんの輪が、7人に増えただけです。</p>
 <ol type="1">
 <li>たとえば e₁ × e₂ を知りたいとします。図の中で、e₁ と e₂ の両方を通る線を探します。どの2点にも、そういう線が必ずちょうど1本あります。</li>
@@ -490,8 +499,8 @@
 <p>これは、この読み物の背骨とも響きます。<a href="#8-よくある誤解">§8</a> で「数字が合うだけの数秘術ではないか」という疑問に答えていますが、ファノ平面の構造は、現実の通信機の中で本当に仕事をしています。数学の形が現実で働いている、たしかな一例です。</p>
 </details>
 
-<h3 class="glow-heading" id="線に乗らない三人では結合が破れる">線に乗らない三人では、結合が破れる</h3>
-<blockquote class="glow-card reader-callout">
+<h3 id="線に乗らない三人では結合が破れる">線に乗らない三人では、結合が破れる</h3>
+<blockquote class="reader-callout">
 <p>📖 <strong>「結合しない」とは</strong> — これも数学の言葉なので、先に説明しておきます。</p>
 <p>ふつうの数では (2×3)×4 ＝ 2×(3×4) です。カッコをどこに置いても答えが同じ、この性質を「結合法則」といいます。私たちはふだん、カッコの位置を気にせずに計算しています。</p>
 <p>八元数では、これが選ぶ3人によって成り立ったり破れたりします。</p>
@@ -505,7 +514,7 @@
 <p><strong>点と線でいえば</strong>、7つの点は、どの2点をとっても、ちょうど1本の線（三つ組）を共有します。そして各点は、3本の線の上に立ちます。</p>
 <p><strong>現実のたとえでいえば</strong>、7 は「三角形の布を7枚、すきまなく編み込んだ織物」です。3は、それが1枚です。7は、それが破綻なく織り上がる最大です。</p>
 <p><strong>もしも人間関係でいうなら</strong>、7人のチームでは、どの二人にも「ホームの三人組」がちょうど一つあります（この「ホーム」の意味は、すぐ下の「三角形が2枚や3枚では、だめなのか」で定義します）。そして誰もが3つの三人組をかけ持ちして、重なり合う網になります。</p>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p>📖 <strong>7人への拡張 — 一人が動くと、3つの「あいだ」が同時に回る</strong></p>
 <p><a href="#3-なぜ-3-は特別か--掛け算ができる最小の人数">§3</a> の急所（A が動くと、B と C の「あいだ」も回る）を、そのまま7人に広げたものが八元数です。これも計算で確かめられます。</p>
 <p>e₁ を掛けると、残り6人が (e₂, e₃)・(e₄, e₅)・(e₆, e₇) という3つのペア平面に組まれて、同時に回ります（e₁·e₂ ＝ e₃、e₁·e₄ ＝ e₅、e₁·e₆ ＝ −e₇。本プログラムの検証スクリプトで確認済み）。</p>
@@ -517,10 +526,10 @@
 </ul>
 <p>四元数の本質（回転の合成・あいだも回る・順序で向きが変わる）のうち、一人ひとりの回し方があいだも回ることと、順序で向きが変わることは、7人に拡張されています。ただし、二人の回し方を続けたものが、いつも誰か一人の回し方の形に書けるとは限らなくなります（結合法則が無いため）。増えたのは「あいだ」の数と、段取り依存だけです。</p>
 </blockquote>
-<h3 class="glow-heading" id="三角形が2枚や3枚ではだめなのか">三角形が2枚や3枚では、だめなのか</h3>
+<h3 id="三角形が2枚や3枚ではだめなのか">三角形が2枚や3枚では、だめなのか</h3>
 <p>1枚（3人）で掛け算ができるなら、2枚や3枚を貼り合わせた「中くらいの織物」は、なぜないのでしょうか。</p>
 <p>理由は、貼り合わせの条件が、見た目よりずっと厳しいからです。その条件とは、「どの2人も、ちょうど1つの三角形を共有する」というものです。</p>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p>📖 <strong>「ホームの三角形」とは</strong> — あるペア（2人）にとって、その2人が両方入っている三角形のことです。さっきの掛け算のやり方で「e₁ と e₂ の両方を通る線」と呼んだものと同じです。</p>
 <p>なぜ「ちょうど1つ」でなければいけないのでしょうか。ペアの掛け算の答えは、ホームの残りの1点で決まるからです。</p>
 <ul>
@@ -530,7 +539,7 @@
 <p>どちらでも、「掛け算の配線図」としては壊れます。だから条件は「ちょうど1つ」です。</p>
 <p><strong>もしも人間関係でいうなら</strong>、ホームとは、その二人の関わりの帰結が着地する、第三の軸の在りかです（<a href="#3-なぜ-3-は特別か--掛け算ができる最小の人数">§3</a> の掛け算の読み）。ホームがないとは、二人の間に生まれたものを受けて回す軸が、チームの中にない、ということです。ホームが2つとは、着地先が割れて、どちらの軸で回すのか決まらない、ということです。観測するときの粗い代理は「その二人の件の持ち込み先が一意か」です（<a href="#7-実証と突き合わせる--何が外れ何が残ったか">§7</a>）。</p>
 </blockquote>
-<figure class="glow-card reader-figure"><svg width="100%" viewBox="0 0 680 370" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="三角形1枚・2枚・7枚の比較 — 2枚では家のないペアが残り、7枚で全ペアに家がちょうど一つ">
+<svg width="100%" viewBox="0 0 680 370" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="三角形1枚・2枚・7枚の比較 — 2枚では家のないペアが残り、7枚で全ペアに家がちょうど一つ">
 <text x="110" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">1枚 ＝ 3人</text>
 <text x="340" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">2枚 ＝ 5人</text>
 <text x="570" y="42" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">7枚 ＝ 7人</text>
@@ -572,7 +581,7 @@
 <text x="340" y="300" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">継ぎ足しの織物には、穴（ホームなし）か重複（ホーム2つ）が必ず残る</text>
 <text x="340" y="330" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">完全に編める人数は、3人（1枚）の次は、いきなり7人（7枚）</text>
 </svg>
-<figcaption>三角形の貼り合わせには穴か重複が必ず残る——3 人の次に完全に編めるのは 7 人（7枚）で、その次は 9 人（12枚）。割れる掛け算まで載るのは、1枚と7枚だけ</figcaption></figure>
+<figcaption>三角形の貼り合わせには穴か重複が必ず残る——3 人の次に完全に編めるのは 7 人（7枚）で、その次は 9 人（12枚）。割れる掛け算まで載るのは、1枚と7枚だけ</figcaption>
 
 <ul>
 <li><strong>2枚</strong>（図の中央）: 1点でつなぐと5人です。またぐペア（B と D）に、ホームがありません。</li>
@@ -582,14 +591,14 @@
 <li>では9人（12枚）はどうでしょうか。織物としては編めます。ですが今度は、その上の掛け算が「割れる」を保てません（すぐ下のコラム「つむじと零因子」の壁です）。「完全な織物」と「割れる掛け算」の両方が立つ交点は、1枚と7枚しかありません。</li>
 </ul>
 <hr />
-<h3 class="glow-heading" id="応用--7人チームにリーダーは要るか">応用 — 7人チームに、リーダーは要るか</h3>
-<blockquote class="glow-card reader-callout">
+<h3 id="応用--7人チームにリーダーは要るか">応用 — 7人チームに、リーダーは要るか</h3>
+<blockquote class="reader-callout">
 <p><strong>この小節の内容</strong>: 回転という見方で7人を考えると、リーダーの役割が「みんなをまとめる中心」ではなく「回転の向きをそろえる取り決め」に見えてきます。これも一つの見方です。</p>
 </blockquote>
 <p>7人を三つ組で編んだ網（ファノ平面）には、対称変換（自己同型）がちょうど168通りあります（この数は総当たりの機械検証で確認済み。群として PGL(3,2) であり、PSL(2,7) と同じ群であることが知られています）。そして、どの人も構造的に同格で、区別された中心がありません。だから、この見方では、接続のためにはリーダーは要りません。構造そのものが、自分自身のリーダーになります。</p>
 <p>要るのは、「向き付け」です。ファノ平面は静止画にすぎません。これを動く積（八元数）にするには、各三つ組の線に、一貫した向き（符号の規約）を与える必要があります。つまり、リーダーの数学的な正体は「ハブ」ではなく「符号の規約」です。そして非結合性のせいで、どこから先にまとめるかで結果が変わるので、括弧の取り決めが要ります。この見方では、一人のハブが要らず、7人チームは分散して動くことができます。</p>
 <p>もし1人を区別すると（外から見た非対称。希少なスキルを持つ人など）、その1人を通る3本の線が、残る6人を「その人と組む3組のペア」に割ってしまいます。区別が、構造の分割を連れてくるのです（<a href="#4-なぜ-7-は特別か--割り算までできる最大の人数">§4</a> の📖「7人への拡張——一人が動くと、3つの『あいだ』が同時に回る」と同じ配線の裏表です。機械検証済み）。</p>
-<figure class="glow-card reader-figure"><svg width="100%" viewBox="0 0 680 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="リーダーを1人立てた7者：3つのリーダー三つ組と4つのピア三つ組">
+<svg width="100%" viewBox="0 0 680 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="リーダーを1人立てた7者：3つのリーダー三つ組と4つのピア三つ組">
 <line x1="340" y1="70" x2="150" y2="400" stroke="#1D9E75" stroke-width="1.5"/>
 <line x1="340" y1="70" x2="530" y2="400" stroke="#1D9E75" stroke-width="1.5"/>
 <line x1="150" y1="400" x2="530" y2="400" stroke="#1D9E75" stroke-width="1.5"/>
@@ -607,7 +616,7 @@
 <circle cx="150" cy="462" r="7" fill="#D85A30"/><text x="164" y="467" text-anchor="start" font-family="sans-serif" font-size="12" fill="#5F5E5A">リーダー三つ組 3本（全員に届く）</text>
 <circle cx="420" cy="462" r="7" fill="#1D9E75"/><text x="434" y="467" text-anchor="start" font-family="sans-serif" font-size="12" fill="#5F5E5A">ピア三つ組 4本（自走）</text>
 </svg>
-<figcaption>1人を区別すると、その人を通る3本が残り6人を3組のペアに割る——残る4本は自走のまま</figcaption></figure>
+<figcaption>1人を区別すると、その人を通る3本が残り6人を3組のペアに割る——残る4本は自走のまま</figcaption>
 
 <p>区別された1人を通る三つ組は、ちょうど3本です。この3本が、残り6人を3つの二人組に完全に仕分けて、全員に直接届きます。残りの4本は、その人を通らず、ピアだけで自走します。各フォロワーは「縦1本＋横2本」を持ちます。だから、この見方では、1人のリーダーが全体を統べることは、構造上できないことになります（7本のうち4本は、分散のままです）。</p>
 <div class="reader-quiz glow-card" data-quiz role="group" aria-label="理解度テスト（任意）">
@@ -627,8 +636,8 @@
 </div>
 
 <hr />
-<h2 class="glow-heading" id="4b-割り算を深掘りする--割り算ができるの四つの層">4b. 割り算を深掘りする — 「割り算ができる」の四つの層</h2>
-<blockquote class="glow-card reader-callout">
+</div></details><details class="sec" id="4b-割り算を深掘りする--割り算ができるの四つの層"><summary><h2 class="sec-h2">4b. 割り算を深掘りする — 「割り算ができる」の四つの層</h2></summary><div class="secbody">
+<blockquote class="reader-callout">
 <p><strong>いまの位置</strong>: 「7人は割り算までできる最大の人数」の「割り算」を、もう少し詳しく分解します。中心の問いには「回転がちゃんと戻せる関係かどうか」という形で効いてきます。</p>
 </blockquote>
 <p><a href="#3-なぜ-3-は特別か--掛け算ができる最小の人数">§3</a> で「割り算ができる」を、ざっくり「結果から巻き戻せること」と説明しました。じつは、この言葉には四つの層があります（以下は Claude の整理です。機械検証済み）。性質・ノルム・過程・場所の四つです。</p>
@@ -638,20 +647,20 @@
 <li><strong>C. 過程</strong>：0 でない値に同じ数の掛け算を繰り返したとき、掛ける数の大きさで、三つに分かれます。大きさ 1 なら、いつまでも持続します。1より小さいと、だんだん衰えます。1より大きいと、発散します（割り算を繰り返すときは、衰えると発散が入れ替わります）。</li>
 <li><strong>D. 場所</strong>：数の世界には、意味の違う「場所」があります。0 は無です。実軸は中心です。純虚（虚方向だけ）は、状態の家です。そして大きさ1のところ（単位球）は、回し手の家です。</li>
 </ul>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p>📖 <strong>ノルム保存を、二段で読む</strong> — 上の B（ノルム保存 <code>|x·y| ＝ |x|·|y|</code>）を人間関係の言葉で読むと、「回転そのものは各人の大きさを増やさない／増えるのは位相が揃ったときの波の高まりのほう」という二段に読めます。この読み替えは <a href="#3-なぜ-3-は特別か--掛け算ができる最小の人数">§3</a> 本文の小節「回転の掛け算では、人は『増えない』」で本筋として扱い、拍手のたとえの全部は <a href="#8-よくある誤解">§8</a>「掛け合わせれば成果が何倍にも増えるって話でしょ？」に置きました。</p>
 </blockquote>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p>📖 <strong>単位球は、条件ではなく舞台です</strong> — 上の D で「大きさ1のところ＝回し手の家」と書きました。これは「割り算ができる条件」ではありません。<strong>舞台</strong>です。この読み物が「回転の掛け算」と言った時点で、暗黙のうちに、大きさ1の世界（痩せも膨れもしない帯）を舞台に選んでいました。</p>
 </blockquote>
-<details>
+<details class="acc">
 <summary><strong>詳しく — なぜ4人や5人の「数の世界」は無いのか: つむじと零因子</strong>（本筋の深掘り）</summary>
 
 <p>「者」の数 p は、虚方向の数です。全体の次元は d = p+1 です。掛け算も割り算もできる関係構造を持てるのは、d ∈ {1,2,4,8}、すなわち p ∈ {0,1,3,7} のときだけです。</p>
-<details>
+<details class="acc">
 <summary><strong>もっと詳しく — 数の世界ごとの壊れ方の一覧表</strong>（読み飛ばしても本筋は追える）</summary>
 
-<div class="glow-card reader-table"><table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
 <th>者 p / 次元 d</th>
@@ -662,46 +671,46 @@
 </thead>
 <tbody>
 <tr>
-<td>0 / 1</td>
-<td>実数 ℝ</td>
-<td>可換・結合・割れる・順序あり</td>
-<td>虚方向ゼロ＝関係が無い</td>
+<td data-label="者 p / 次元 d">0 / 1</td>
+<td data-label="数の世界">実数 ℝ</td>
+<td data-label="乗除のルール">可換・結合・割れる・順序あり</td>
+<td data-label="何が壊れるか（支配定理）">虚方向ゼロ＝関係が無い</td>
 </tr>
 <tr>
-<td>1 / 2</td>
-<td>複素数 ℂ</td>
-<td>可換・結合・割れる</td>
-<td>可換で向きが消え第三者が作れない</td>
+<td data-label="者 p / 次元 d">1 / 2</td>
+<td data-label="数の世界">複素数 ℂ</td>
+<td data-label="乗除のルール">可換・結合・割れる</td>
+<td data-label="何が壊れるか（支配定理）">可換で向きが消え第三者が作れない</td>
 </tr>
 <tr>
-<td><strong>2 / 3</strong></td>
-<td><strong>存在しない</strong></td>
-<td>—</td>
-<td>3次元の可除代数は無い。<strong>零因子必発</strong>（Frobenius / Bott–Milnor–Kervaire）</td>
+<td data-label="者 p / 次元 d"><strong>2 / 3</strong></td>
+<td data-label="数の世界"><strong>存在しない</strong></td>
+<td data-label="乗除のルール">—</td>
+<td data-label="何が壊れるか（支配定理）">3次元の可除代数は無い。<strong>零因子必発</strong>（Frobenius / Bott–Milnor–Kervaire）</td>
 </tr>
 <tr>
-<td><strong>3 / 4</strong></td>
-<td>四元数 ℍ ✓</td>
-<td>非可換・結合・割れる</td>
-<td>代償＝可換性を失う。3D外積の答えが三つ組に収まる</td>
+<td data-label="者 p / 次元 d"><strong>3 / 4</strong></td>
+<td data-label="数の世界">四元数 ℍ ✓</td>
+<td data-label="乗除のルール">非可換・結合・割れる</td>
+<td data-label="何が壊れるか（支配定理）">代償＝可換性を失う。3D外積の答えが三つ組に収まる</td>
 </tr>
 <tr>
-<td><strong>4,5,6 / 5,6,7</strong></td>
-<td><strong>存在しない</strong></td>
-<td>—</td>
-<td>可除代数なし。<strong>必ず零因子</strong></td>
+<td data-label="者 p / 次元 d"><strong>4,5,6 / 5,6,7</strong></td>
+<td data-label="数の世界"><strong>存在しない</strong></td>
+<td data-label="乗除のルール">—</td>
+<td data-label="何が壊れるか（支配定理）">可除代数なし。<strong>必ず零因子</strong></td>
 </tr>
 <tr>
-<td><strong>7 / 8</strong></td>
-<td>八元数 𝕆 ✓</td>
-<td>非可換・非結合（交代）・割れる・ノルム保存</td>
-<td>代償＝結合性を失う。7D外積で答えが収まる最後</td>
+<td data-label="者 p / 次元 d"><strong>7 / 8</strong></td>
+<td data-label="数の世界">八元数 𝕆 ✓</td>
+<td data-label="乗除のルール">非可換・非結合（交代）・割れる・ノルム保存</td>
+<td data-label="何が壊れるか（支配定理）">代償＝結合性を失う。7D外積で答えが収まる最後</td>
 </tr>
 <tr>
-<td>15 / 16</td>
-<td>十六元数 𝕊</td>
-<td>非可換・非結合・非交代・<strong>割れない</strong></td>
-<td>ノルム保存が崩れ<strong>零因子出現</strong>。掛けられるが割れない</td>
+<td data-label="者 p / 次元 d">15 / 16</td>
+<td data-label="数の世界">十六元数 𝕊</td>
+<td data-label="乗除のルール">非可換・非結合・非交代・<strong>割れない</strong></td>
+<td data-label="何が壊れるか（支配定理）">ノルム保存が崩れ<strong>零因子出現</strong>。掛けられるが割れない</td>
 </tr>
 </tbody>
 </table></div>
@@ -726,11 +735,11 @@
 </details>
 
 <p><strong>ハゲ球の定理 — つむじとは何か</strong></p>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>但し書き</strong>：この「つむじ」の絵は、入口のイメージです。日常版のハゲ球は「向きを1本、消えないように敷けるか」という話で、偶数次元の球がこれに失敗します。ただし、数の世界（割り算）に本当に効くのは、もう一段強い条件です。「独立な向きのフルセット（枠）を、球全体に矛盾なく敷けるか」（これを平行化可能といいます）。この条件を満たす球が、S⁰・S¹・S³・S⁷ です。つむじの絵は、その手前のやさしいイメージだと思ってください。</p>
 </blockquote>
 <p>壁の一番わかりやすい姿が、これです。つむじとは、方向を敷きつめようとしたとき、どうしても向きが決まらない一点のことです。</p>
-<figure class="glow-card reader-figure"><svg width="100%" viewBox="0 0 680 445" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="つむじ（cowlick）とハゲ球の定理">
+<svg width="100%" viewBox="0 0 680 445" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="つむじ（cowlick）とハゲ球の定理">
 <defs><marker id="arE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <circle cx="140" cy="122" r="42" fill="none" stroke="#888780" stroke-width="1"/>
 <line x1="162" y1="118" x2="162" y2="133" stroke="#D85A30" stroke-width="1.5" marker-end="url(#arE)"/>
@@ -779,7 +788,7 @@
 <text x="340" y="392" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">つむじゼロで梳ける ＝ 矛盾ない向きを全体に敷ける</text>
 <text x="340" y="424" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">球面 Sⁿ で完全に梳けるのは n＝0・1・3・7 だけ ＝ 掛けて割れる世界（3と7）</text>
 </svg>
-<figcaption>完全に梳ける球は S⁰・S¹・S³・S⁷ だけ——「掛けて割れる数の世界」と同じ並び</figcaption></figure>
+<figcaption>完全に梳ける球は S⁰・S¹・S³・S⁷ だけ——「掛けて割れる数の世界」と同じ並び</figcaption>
 
 <p>頭の毛を全部なでつけても、必ず一箇所は渦になります。地球の風は球面に沿う向きの場なので、地上には必ず無風点があります。「完全に梳ける」とは、空間全体に、次元の数だけの向きの組（枠）を矛盾なく敷ける、ということです。向きが一本だけなら S⁵ などでも敷けます。掛け算・割り算が成立すれば枠が敷けるので、枠を敷けない球は候補から落ちます。枠を敷ける球は、S⁰・S¹・S³・S⁷ の四つだけです（次元 1,2,4,8 の数の世界、つまり 3 と 7 にあたります）。数え方には注意が必要です。数の世界の次元は 1,2,4,8 ですが、球面の添字 n（＝虚方向の数）は 0,1,3,7 です。実軸の分だけ、いつも1つずれます。</p>
 </details>
@@ -794,27 +803,27 @@
 </details>
 
 <hr />
-<h2 class="glow-heading" id="5-なぜ実部を人数に数えないのか--場と人">5. なぜ、実部を人数に数えないのか — 場と人</h2>
-<blockquote class="glow-card reader-callout">
+</div></details><details class="sec" id="5-なぜ実部を人数に数えないのか--場と人"><summary><h2 class="sec-h2">5. なぜ、実部を人数に数えないのか — 場と人</h2></summary><div class="secbody">
+<blockquote class="reader-callout">
 <p><strong>この節の内容</strong>: 中心になる2点のうちの2点目です。§3〜§4 では人を「虚方向の軸1本」として数えました。ただし、どの数の体系にも実数の軸が1本あります。なぜ、その実軸だけは人に数えないのか、を説明します。理由を見ていくと、実軸は「もう一人のメンバー」ではなく「全員が共有する場」と読めます。だから人数は「次元 − 1」で数えます。</p>
 </blockquote>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>pjdhiro の問い</strong>: なぜ実部を人数から外したのか。なぜ虚部だけを人数としてカウントするのか。（対話ログ 2026-07-04）</p>
 <p><strong>Claude の回答</strong>:</p>
 </blockquote>
 <p>まず、なぜ「虚の方向を人、実部は人数に数えない」と置いたのか、その出発点から。</p>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>pjdhiro の問い：</strong> 四元数は3次元の回転を表す道具だから、その虚の3方向（i, j, k）を、3人の回転として考えてほしい（3次元の回転＝3者）。そして回転として扱いたいのだから、大きさ1の世界（単位球）で見るのが適していますよね？</p>
 </blockquote>
 <p>回転は大きさを変えない操作なので、単位球（大きさ1の世界）を舞台にするのは、3次元回転を相手にする以上、はじめから含まれた前提です。ここまでで「虚の3方向＝3人」という見当が立ちます。</p>
-<h3 class="glow-heading" id="実軸だけが特別扱いを受ける三つの理由">実軸だけが特別扱いを受ける、三つの理由</h3>
+<h3 id="実軸だけが特別扱いを受ける三つの理由">実軸だけが特別扱いを受ける、三つの理由</h3>
 <p>残るのは「実部は人数に数えない」という一点です。当然、こう反論できます。「実部だって、i・j・k と直交する基底の一本ではないか。なぜ、それだけ人に数えないのか」。この問いには、数学の側から答えられます。実軸だけが、他のすべての軸と違う特別扱いを受けているからです。理由は三つあります。</p>
 <ol type="1">
 <li><strong>四元数と八元数では、実数だけが、誰と掛けても順序が効きません</strong>（可換です。複素数では、どの数どうしでも順序が効きません）。虚方向どうしは、掛ける順序で答えの向きが変わりました（<code>i·j = k</code> だが <code>j·i = −k</code>）。順序が効くとは、「立場」があるということです。実数には立場がありません。誰から掛けても同じです。</li>
 <li><strong>立場を入れ替えても、動きません</strong>。メンバーの立場をそっくり入れ替える操作（数学では自己同型と呼びます）をどう選んでも、虚方向の軸はぐるぐる入れ替わりますが、実軸だけは必ずそのまま残ります（機械検証済み）。</li>
 <li><strong>「共有される量」は、実部の側に現れます</strong>。大きさ（ノルム）のように、どの立場から測っても変わらない量は、実部の側に記録されます（「共有されるのは不変量」。<a href="#6-帰結--なぜ3と7に落ち着くか">§6</a> の畳み「『共有する』の正確さ」で説明します）。</li>
 </ol>
-<h3 class="glow-heading" id="実軸は全員が共有する場">実軸は、全員が共有する場</h3>
+<h3 id="実軸は全員が共有する場">実軸は、全員が共有する場</h3>
 <p>「立場がない」「入れ替えても動かない」「共有量の置き場所になる」を人間の言葉に直すと、実軸は「メンバーの一人」ではなく、<strong>全員が共有している場</strong>（出来事や現実そのもの）と読めます。だからこの読み物では、実軸を場、虚方向を人と読み、人数を「次元 − 1」で数えます。</p>
 <ul>
 <li>1次元（実数）＝ 場だけ。誰もいません</li>
@@ -822,7 +831,7 @@
 <li>4次元（四元数）＝ 場と、3人</li>
 <li>8次元（八元数）＝ 場と、7人</li>
 </ul>
-<figure class="glow-card reader-figure"><svg width="100%" viewBox="0 0 680 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="場（実軸）は1本のまま、人（虚方向）だけが1本・3本・7本と増える">
+<svg width="100%" viewBox="0 0 680 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="場（実軸）は1本のまま、人（虚方向）だけが1本・3本・7本と増える">
 <text x="130" y="52" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">複素数 ℂ（2次元）</text>
 <text x="130" y="74" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">場と、ひとり</text>
 <text x="340" y="52" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">四元数 ℍ（4次元）</text>
@@ -859,7 +868,7 @@
 <circle cx="550" cy="170" r="4" fill="#888780"/>
 <text x="340" y="276" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">横の太い線＝場（実軸）。緑の線＝人（虚方向）。場は1本のまま、人だけが 1 → 3 → 7 と増える</text>
 </svg>
-<figcaption>人数は「次元 − 1」——実軸1本は、メンバーではなく全員が共有する場として数える</figcaption></figure>
+<figcaption>人数は「次元 − 1」——実軸1本は、メンバーではなく全員が共有する場として数える</figcaption>
 
 <p>場は増えず、いつも1本のままです。増えるのは、場を取り巻く虚方向のほうです。これは揺らぎや振幅のような、もう一つの回転です（これを「場を取り巻くエネルギー」と呼ぶ読み方は、まだ言葉を決めずに探している途中です。ここでは比喩として受け取ってください）。そして §4 で見たとおり、5人ぶんの数も6人ぶんの数も、だれにも作れません。</p>
 <p>なお、「実軸が数学的に特別扱いになる」こと自体は定理と機械検証で確かめられていますが、それを「場」と呼ぶ読み方はこの読み物の解釈です。実部が本当は何なのか（場なのか、進みなのか、別の何かなのか）は、まだ一つに決めず、探している途中です。</p>
@@ -908,14 +917,14 @@
 </div>
 
 <hr />
-<h2 class="glow-heading" id="6-帰結--なぜ3と7に落ち着くか">6. 帰結 — なぜ3と7に落ち着くか</h2>
-<blockquote class="glow-card reader-callout">
+</div></details><details class="sec" id="6-帰結--なぜ3と7に落ち着くか"><summary><h2 class="sec-h2">6. 帰結 — なぜ3と7に落ち着くか</h2></summary><div class="secbody">
+<blockquote class="reader-callout">
 <p><strong>この節の内容</strong>: この読み物の中心の2点、「回転の掛け算と割り算で考える」（<a href="#2-回る数--虚数そして四元数">§2</a>〜<a href="#4-なぜ-7-は特別か--割り算までできる最大の人数">§4</a>）と「実部は人数に数えない」（<a href="#5-なぜ実部を人数に数えないのか--場と人">§5</a>）がそろいました。この2点を合わせると、体験B（チームの3人・7人）が「なぜ3と7か」という形で説明できます。ただし、そう見えるという帰結であって、証明ではありません。</p>
 </blockquote>
 <p>ここでまとめるのは、<strong>「場と人 → 3と7」の帰結</strong>です。</p>
 <p><strong>大きさを掛け合わせの形で保ったまま（|x·y| ＝ |x|·|y|）、掛け算と割り算ができる数の体系は、4つしかありません。</strong>（実数の上の、有限次元で 1 を持つ体系の中で。） 実数（1次元）・複素数（2次元）・四元数（4次元）・八元数（8次元）です（フルヴィッツの定理）。掛け算と割り算ができる数の体系を、数学では可除代数と呼びます（この後の仮説名にある語です。大きさの条件を外すと、ほかの可除代数もありますが、次元はやはり 1・2・4・8 に限られます）。そして、どの体系も「実軸1本（＝全員が共有する場）＋虚方向（＝人）」でできていて、人数は次元 − 1 で数えるのでした（数え方の理由は <a href="#5-なぜ実部を人数に数えないのか--場と人">§5</a>で説明しました）。</p>
 <p>だからこの見方では、場（実軸）のまわりに人（虚方向）を増やしていくと、掛け算も割り算も保ったまま到達できるのは、3人（四元数）と7人（八元数）だけになります。体験B（3人でよく回り、7人で重くなる）は、この「場と人」の見方の中で、3と7という数にきれいに対応します。</p>
-<details>
+<details class="acc">
 <summary><strong>詳しく — 「者」の数の一覧（p=0〜8）と、「共有する」の正確さ</strong></summary>
 
 <p>整理すると、三つの壁を重ねたとき、「者」の数 p に許されるのは p ∈ {0,1,3,7} だけです（各 p の「場と人」の対応は <a href="#5-なぜ実部を人数に数えないのか--場と人">§5</a> の一覧を参照。p=1 は可換で第三者が生まれず三つ組が作れない「一つの意識」、p=3 は可換性を代償に二人の積が第三の仲間に収まる最小の集団、p=7 は結合性を代償に意味が保存される最大の集団です）。それ以外の p には、そのような数の体系がありません。<strong>p=2,4,5,6</strong> は可除代数が存在せず零因子で崩れ、<strong>p≥8</strong> は割り算が死にます（零因子）。</p>
@@ -931,14 +940,14 @@
 <p>出典：<a href="https://doi.org/10.1038/nphys1202">Zurek (2009)</a> "Quantum Darwinism", <em>Nature Physics</em> 5(3):181–188（arXiv:0903.5082 の著者稿の本文で確認。環境に何重にも残った記録を、大勢の観測者が互いに独立に、系を乱さずに読めることが、状態の客観性になる、という段）</p>
 </details>
 
-<h3 class="glow-heading" id="4人のときは">4人のときは？</h3>
-<blockquote class="glow-card reader-callout">
+<h3 id="4人のときは">4人のときは？</h3>
+<blockquote class="reader-callout">
 <p><strong>いまの位置</strong>: ここまでで「なぜ3人と7人なのか」を見てきました。ここでは、よくある疑問「じゃあ4人はどうなの」に答えます。</p>
 </blockquote>
 <p><strong>4人が「ダメ」ということではありません。</strong> 4人のチームは、現実にたくさんあり、普通に機能しています。ここで言えるのは、もっと控えめなことです。<strong>4人になると、掛け算・割り算の理屈が、そのままの形では通じなくなる</strong>、ということです。3人・7人のときに成り立っていた「答えが必ず仲間の中に収まる」「結果から必ず元に戻せる」という保証が、4人という人数には数学的に存在しません（4という人数に対応する可除代数がないからです。詳しくは <a href="#4b-割り算を深掘りする--割り算ができるの四つの層">§4b</a> のコラムで説明しています）。</p>
 <p><strong>ただし、それがチームの働きに実際どれくらい影響するかは、分かりません。</strong> 3人・7人が「数学的に特別な保証を持つ」ことと、4人・5人・6人のチームが「現実にうまく機能するかどうか」は、別の問いです。この二つを混同しないことが、この読み物では大事です（この点は <a href="#7-実証と突き合わせる--何が外れ何が残ったか">§7</a> で詳しく検証しています）。</p>
-<h3 class="glow-heading" id="仮説前提と定理を分離">仮説（前提と定理を分離）</h3>
-<blockquote class="glow-card reader-callout">
+<h3 id="仮説前提と定理を分離">仮説（前提と定理を分離）</h3>
+<blockquote class="reader-callout">
 <p><strong>可除代数‑組織仮説（現状）。</strong> 場を実軸・人を虚軸とみると、掛け算も割り算も保つ集団は 3人（四元数）と 7人（八元数）だけ。組織設計とは、この性質を保ったまま人数を選ぶことです。</p>
 </blockquote>
 <ul>
@@ -946,7 +955,7 @@
 <li><strong>解釈上の仮定</strong>: 人を虚軸・場を実軸に対応させて読むこと（未証明の読み）。</li>
 </ul>
 <p>この仮説がその後の検証でどうなったか、何が残り、何が外れたか、は <a href="#7-実証と突き合わせる--何が外れ何が残ったか">§7</a> に正直に記しました。検証一巡を受けた改訂版（仮説 v2・仮）も、<a href="#7-実証と突き合わせる--何が外れ何が残ったか">§7</a> の末尾にあります。</p>
-<h3 class="glow-heading" id="関連する探究この読み物の土壌">関連する探究（この読み物の土壌）</h3>
+<h3 id="関連する探究この読み物の土壌">関連する探究（この読み物の土壌）</h3>
 <p>この読み物は、続けてきた探究たちの交差点に立っています。</p>
 <ul>
 <li><strong><a href="https://uminomae.github.io/project-design-theory/as/">意識とは</a></strong>: 生存と信頼の信号の見立てから「意識とは何か」を深掘りする場所です。本読み物の出発点（体験A の二軸）と、<a href="#1-pjdhiro-の問い">§1</a> の「意識の側の橋」は、ここにつながります。</li>
@@ -954,14 +963,14 @@
 <li><strong><a href="https://uminomae.github.io/project-design-theory/cs/">創造とは</a></strong>: 創造のプロセスを30の学問領域を横断して調べている探究です。本読み物は、その成果を参照素材として引いています。</li>
 </ul>
 <hr />
-<h2 class="glow-heading" id="7-実証と突き合わせる--何が外れ何が残ったか">7. 実証と突き合わせる — 何が外れ、何が残ったか</h2>
-<blockquote class="glow-card reader-callout">
+</div></details><details class="sec" id="7-実証と突き合わせる--何が外れ何が残ったか"><summary><h2 class="sec-h2">7. 実証と突き合わせる — 何が外れ、何が残ったか</h2></summary><div class="secbody">
+<blockquote class="reader-callout">
 <p><strong>この節の内容</strong>: ここまで（<a href="#2-回る数--虚数そして四元数">§2</a>〜<a href="#6-帰結--なぜ3と7に落ち着くか">§6</a>）は、「回転という見方で考えると、こう見える」というアイデアを出す部分でした。この節からは内容が変わります。出したアイデアを、実際のチーム研究のデータにぶつけて、何が外れ、何が残ったかを記録します。先に言うと、いちばん強い読み方（「3と7でなければ成立しない」）は外れました。それでかまいません。これは仮説を通すための調査ではなく、確かめるための調査だからです。（調査・検証・文献の読みは Claude。検証が進むたびに、この節を書き足します。最終更新 2026-07-04）</p>
 </blockquote>
 <p>検査の基準は、先に立ててあります。主張を三層に分けます。<strong>定理</strong>（証明がある部分。数の梯子が 1,2,4,8 で止まること、ファノ平面の性質）は硬い。<strong>対応の仮定</strong>（人＝虚方向、価値＝割り算、という現実への写像）は、まだ仮定のまま。そして、数学の構造が現実の側で仕事をしていない対応は、<strong>数秘</strong>——「数が合う」だけの装飾——に転落します。以下の検証は、この基準で行っています。</p>
-<h3 class="glow-heading" id="何が外れたか--3と7しかないという強い読み">何が外れたか — 「3と7しかない」という強い読み</h3>
+<h3 id="何が外れたか--3と7しかないという強い読み">何が外れたか — 「3と7しかない」という強い読み</h3>
 <p>この仮説は、強さの違う三つの読み方の積み重ねでできています。数学が外れたわけではありません。外れたのは、いちばん強い読みの一枚だけです。</p>
-<div class="glow-card reader-table"><table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
 <th>読み方</th>
@@ -971,19 +980,19 @@
 </thead>
 <tbody>
 <tr>
-<td>数学（定理）</td>
-<td>掛け算も割り算もできる数の体系は次元 1,2,4,8 のみ。虚方向の数は 0・1・3・7</td>
-<td><strong>無傷</strong>（証明がある）</td>
+<td data-label="読み方">数学（定理）</td>
+<td data-label="主張">掛け算も割り算もできる数の体系は次元 1,2,4,8 のみ。虚方向の数は 0・1・3・7</td>
+<td data-label="状態"><strong>無傷</strong>（証明がある）</td>
 </tr>
 <tr>
-<td>強い読み（自然法則）</td>
-<td>だから現実でも 4,5,6 人のチームは構造的に成立<strong>しない</strong></td>
-<td><strong>外れた</strong>（5・6人のチームは普通に存在し、機能している）</td>
+<td data-label="読み方">強い読み（自然法則）</td>
+<td data-label="主張">だから現実でも 4,5,6 人のチームは構造的に成立<strong>しない</strong></td>
+<td data-label="状態"><strong>外れた</strong>（5・6人のチームは普通に存在し、機能している）</td>
 </tr>
 <tr>
-<td>弱い読み（設計原理）</td>
-<td>3 と 7 を<strong>選べば</strong>、掛け算と割り算を保ったまま拡張できる</td>
-<td><strong>残る</strong>（人を虚方向に対応させる仮定のもとでの、現在の形）</td>
+<td data-label="読み方">弱い読み（設計原理）</td>
+<td data-label="主張">3 と 7 を<strong>選べば</strong>、掛け算と割り算を保ったまま拡張できる</td>
+<td data-label="状態"><strong>残る</strong>（人を虚方向に対応させる仮定のもとでの、現在の形）</td>
 </tr>
 </tbody>
 </table></div>
@@ -994,7 +1003,7 @@
 <li>ちょうど3・ちょうど7という一点は、主張できません。</li>
 </ul>
 <p>出発点の素朴体験のうち、「8で急に重くなる」の「急に」は、崖を示す研究に当たらなかったので、研究からは言えません。</p>
-<h3 class="glow-heading" id="何が残ったか--設計原理としての3と7">何が残ったか — 設計原理としての3と7</h3>
+<h3 id="何が残ったか--設計原理としての3と7">何が残ったか — 設計原理としての3と7</h3>
 <p>外れたものと残ったものの違いは、アーチ橋で考えるとわかりやすいです。</p>
 <p>アーチには、自重だけで完全に釣り合う理想の曲線（カテナリー）があります。数学は「厚みがなく、長さあたりの重さがどこも同じ線のアーチなら、この形だけが釣り合う」と証明します。それは真です。ですが、厚みのある石のアーチは、力の通り道が石の厚みの中に収まれば、理想形でなくても立ちます。このたとえでは、収まりにくい形を、モルタルのような補いで立たせている、と見ます。</p>
 <ul>
@@ -1003,11 +1012,11 @@
 </ul>
 <p>このたとえでは、5〜6人チームは「モルタル（余分な調整コスト）で立っているアーチ」、3 と 7 は「構造だけで掛け算と割り算が立つ形」に当たります。5 人チームが普通に働いている光景は、数学への反証ではありません。現実のチームはモルタルを使って立っている、と読めます。問いは、「立つか崩れるか」から、「どれだけのモルタルで立っているか」に変わります。</p>
 <p>なお、「3がベスト・7が上限」には、可除代数を使わない、もっと地味な説明も昔からあります（コストの法則）。本仮説は、この対抗馬に勝たなければなりません。中身は下の畳みに正直に併記しました。</p>
-<details>
+<details class="acc">
 <summary><strong>詳しく — 対抗馬「コストの法則」（可除代数を使わない、地味な説明）</strong></summary>
 
 <p><strong>コストの法則</strong>: チーム内の関係（経路）数は <code>n(n−1)/2</code> で、n の2乗で増えます。一方、仕事量は人数 n に比例（1乗）でしか増えません。</p>
-<figure class="glow-card reader-figure"><svg width="100%" viewBox="0 0 680 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="チーム人数と調整経路数の増加">
+<svg width="100%" viewBox="0 0 680 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="チーム人数と調整経路数の増加">
 <line x1="70" y1="360" x2="630" y2="360" stroke="#888780" stroke-width="1"/>
 <rect x="94" y="349" width="50" height="11" rx="2" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
 <text x="119" y="341" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">1</text><text x="119" y="380" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">n=2</text>
@@ -1027,17 +1036,17 @@
 <circle cx="240" cy="402" r="6" fill="#BA7517"/><text x="252" y="407" text-anchor="start" font-family="sans-serif" font-size="12" fill="#5F5E5A">上限</text>
 <circle cx="330" cy="402" r="6" fill="#E24B4A"/><text x="342" y="407" text-anchor="start" font-family="sans-serif" font-size="12" fill="#5F5E5A">崩壊（頭で追えない）</text>
 </svg>
-<figcaption>調整経路 n(n−1)/2 はなめらかに増える——コスト法則の絵には、8人の崖は出てこない</figcaption></figure>
+<figcaption>調整経路 n(n−1)/2 はなめらかに増える——コスト法則の絵には、8人の崖は出てこない</figcaption>
 
 <p>正味の効果 <code>Net(n) = a·n − c·n(n−1)/2</code> を最大化すると、最適人数は <code>n* = a/c + 1/2</code> になります。「スピード感」を重視するとは、調整コスト c を重く見る、ということです。c が大きいほど <code>n*</code> は小さくなります。人数を 3 人以上に限って考えると、3 に張り付きます。</p>
 <p>ただし、注意が二つあります。この説明では、8 に崖は出ません。コストは 21→28 と滑らかに増えるだけで、上限がどこに来るかは「頭がいくつまで追えるか」という外部パラメタ次第です。また、よく引かれる「Miller の 7±2」は、短期記憶の項目数の話であって、チーム人数の話ではありません（Miller 自身が、7 の頻出は偶然かもしれないと、数秘への警戒を論文に書いています）。</p>
 <p>つまり、ここまでで説明は二つあります。前章までの可除代数（3 と 7 だけが構造的に特別）と、この畳みのコストの法則（どの人数も特別ではなく、コストが滑らかに増えるだけ）です。面白いことに、3人ではこの二つは同じ答えを出します（ペア数 3 ＝ 四元数の虚単位 3）。分かれるのは 7 です。その話は、すぐ下の「残った予測」で説明します。</p>
 </details>
 
-<h3 class="glow-heading" id="残った予測--7人は三つ組の網まだ検証途中">残った予測 — 7人は「三つ組の網」（まだ検証途中）</h3>
+<h3 id="残った予測--7人は三つ組の網まだ検証途中">残った予測 — 7人は「三つ組の網」（まだ検証途中）</h3>
 <p>外れた読みを切り分けるなかで、仮説のうち検証できる部分がはっきりしました。</p>
 <p>可除代数の読みとコスト法則の読みは、7人のところで初めて違う絵を描きます。コスト法則にとって、7人チームの実体は「21本のペア」です。八元数にとっては、「7つの重なり合う三人組」です。ファノ平面の掛け算則そのものです。</p>
-<figure class="glow-card reader-figure"><svg width="100%" viewBox="0 0 680 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="同じ7人21本の関係が、ペアの網と7つの三つ組という二つの読みに分かれる">
+<svg width="100%" viewBox="0 0 680 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="同じ7人21本の関係が、ペアの網と7つの三つ組という二つの読みに分かれる">
 <text x="170" y="50" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">コスト法則の読み：21本のペア</text>
 <text x="510" y="50" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">八元数の読み：7つの三つ組</text>
 <line x1="340" y1="60" x2="340" y2="400" stroke="#B4B2A9" stroke-width="0.5" stroke-dasharray="4 4"/>
@@ -1078,7 +1087,7 @@
 <text x="340" y="424" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">どのペアもちょうど1つの三角形に属し、どの人もちょうど3つの三角形に属す（ファノの掛け算則）</text>
 <text x="340" y="456" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">どちらの読みが現実のよく回るチームに近いかは、観測で決められる</text>
 </svg>
-<figcaption>同じ7人・同じ21本の関係が、『21本のペア』と『7つの三つ組』という二つの読みに分かれる</figcaption></figure>
+<figcaption>同じ7人・同じ21本の関係が、『21本のペア』と『7つの三つ組』という二つの読みに分かれる</figcaption>
 
 <p>八元数の読みが正しければ、よく機能する7人のチームは、こう見えるはずです（どのペアにもホームの三人組が一つだけあることと、各メンバーがちょうど3つの三人組に属することを両方とも満たすのは、ちょうど7人のときだけです。近い人数では、どこが欠け、どこが重なるかを見ます）。</p>
 <ul>
@@ -1089,15 +1098,15 @@
 </ul>
 <p>この予測を直接調べた研究は、まだありません。ただし、周辺の証拠は面白い方向を向いています。研究開発の技術者 276 人を調べた研究では、部門をまたぐつながりは、それだけでは革新の成果と結びつかず、そのつながりが三人組に埋め込まれているとき（ジンメル的なつながりと呼ばれます）に限って結びついていました（Tortoriello &amp; Krackhardt 2010）。ペアそのものではなく、三人組が仕事の単位だという手がかりです。既存のネットワーク分析手法で検証できるところまで、問いは具体化されました。</p>
 <p><strong>正直な補足を一つ</strong>。この「7人＝三つ組の網」という読みへの実務からの支持は、調査が進むにつれて、最初に思っていたよりも後退しています。周辺証拠は上に書いたとおり面白い方向を向いていますが、どれも「三人組の網そのもの」を直接測った研究ではありません。予測はまだ、検証可能なところまで絞り込んだ段階にとどまっています。</p>
-<details>
+<details class="acc">
 <summary><strong>詳しく — 周辺証拠と「合格ライン」の詳細</strong>（2026-07-03 更新）</summary>
 
 <p>ただし、合格ラインも上がりました。ネットワーク科学には、手厳しい事実があります。三人組の現れ方は、もっと小さな単位の性質から、ほぼ決まってしまうのです（82 の社会ネットワークを比べた研究では、三つ組の構造の 9 割以上が、つながりの密度、一人ひとりが持つつながりの数の分布、二人組の内訳で説明できました。Faust 2007）。つまり「よいチームには三角形が多い」を見つけただけでは、「よいチームは仲が良い（密度が高い）」と区別がつきません。夜空にたとえると、こうなります。星の多い空では、三角形はいくらでも見つかります。星座を主張したいなら、偶然できる分より多く、しかも決まった形で並んでいることを示さなければなりません。八元数の読みが生き残る観測は、ただ一つです。密度から予想される以上に三人組へ編まれ、かつ、どのペアにも「ホームの三人組」がただ一つ定まっていること。ここまで、検証の的は絞られました。</p>
 </details>
 
-<h3 class="glow-heading" id="現在のスコアボード">現在のスコアボード</h3>
+<h3 id="現在のスコアボード">現在のスコアボード</h3>
 <p>この表は、これまでの主張と、その現在の状態をまとめたものです。</p>
-<div class="glow-card reader-table"><table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
 <th>主張</th>
@@ -1106,34 +1115,34 @@
 </thead>
 <tbody>
 <tr>
-<td>数の梯子は 1,2,4,8 で止まる／虚方向の数は 0・1・3・7</td>
-<td><strong>定理</strong>（確定）</td>
+<td data-label="主張">数の梯子は 1,2,4,8 で止まる／虚方向の数は 0・1・3・7</td>
+<td data-label="状態"><strong>定理</strong>（確定）</td>
 </tr>
 <tr>
-<td>「3と7の人数しか成立しない」</td>
-<td><strong>外れた</strong>（5,6人チームは存在し機能する）</td>
+<td data-label="主張">「3と7の人数しか成立しない」</td>
+<td data-label="状態"><strong>外れた</strong>（5,6人チームは存在し機能する）</td>
 </tr>
 <tr>
-<td>「8人目で急に重くなる」＝零因子（非ゼロ同士の積がゼロになる事故）</td>
-<td>実証なし（崖は見つからず、逓減は滑らか）</td>
+<td data-label="主張">「8人目で急に重くなる」＝零因子（非ゼロ同士の積がゼロになる事故）</td>
+<td data-label="状態">実証なし（崖は見つからず、逓減は滑らか）</td>
 </tr>
 <tr>
-<td>「3と7を<strong>選べば</strong>、掛け算と割り算を保ったまま拡張できる」</td>
-<td><strong>設計原理として残る</strong>（人を虚方向に対応させる仮定のもとで。本仮説の現在の形）</td>
+<td data-label="主張">「3と7を<strong>選べば</strong>、掛け算と割り算を保ったまま拡張できる」</td>
+<td data-label="状態"><strong>設計原理として残る</strong>（人を虚方向に対応させる仮定のもとで。本仮説の現在の形）</td>
 </tr>
 <tr>
-<td>7人組織＝重なり合う7つの三人組</td>
-<td><strong>未検証・検証可能</strong>（上図。周辺証拠は、量の感じ（どれだけあるか）の側に厚く、合格ラインは「密度を超える編み込み＋ホーム三人組の一意性」に置いた）</td>
+<td data-label="主張">7人組織＝重なり合う7つの三人組</td>
+<td data-label="状態"><strong>未検証・検証可能</strong>（上図。周辺証拠は、量の感じ（どれだけあるか）の側に厚く、合格ラインは「密度を超える編み込み＋ホーム三人組の一意性」に置いた）</td>
 </tr>
 <tr>
-<td>「解決できない組み合わせ」＝零因子</td>
-<td><strong>測れる形の定義候補が立った</strong>（どちらも単独では健全なのに、組むと「こじれの吸い込み状態」に入って戻れない対。夫婦研究・紛争研究の道具で見分けられる形にした。この対応の実証は、まだない）</td>
+<td data-label="主張">「解決できない組み合わせ」＝零因子</td>
+<td data-label="状態"><strong>測れる形の定義候補が立った</strong>（どちらも単独では健全なのに、組むと「こじれの吸い込み状態」に入って戻れない対。夫婦研究・紛争研究の道具で見分けられる形にした。この対応の実証は、まだない）</td>
 </tr>
 </tbody>
 </table></div>
-<h3 class="glow-heading" id="仮説-v2--検証一巡を受けた書き直し最終ではない">仮説 v2 — 検証一巡を受けた書き直し（最終ではない）</h3>
+<h3 id="仮説-v2--検証一巡を受けた書き直し最終ではない">仮説 v2 — 検証一巡を受けた書き直し（最終ではない）</h3>
 <p>外れた部分を切り、生き残った部分を締め直して、仮説を書き直しました（2026-07-04）。これも途中の版で、最終の形ではありません。</p>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>仮説 v2</strong>（検証一巡を受けた、場と人の側のまとめ）</p>
 <ol type="1">
 <li>価値＝解決（割り算ができること）は、後づけを禁じます。「どちらも単独では健全なのに、組むと吸い込み状態に入り、解体以外に出口がない」対（解決不能アトラクタ対）を先に定義しておき、それを零因子の対応物として使います。</li>
@@ -1159,11 +1168,11 @@
 </div>
 
 <hr />
-<h2 class="glow-heading" id="8-よくある誤解">8. よくある誤解</h2>
-<blockquote class="glow-card reader-callout">
+</div></details><details class="sec" id="8-よくある誤解"><summary><h2 class="sec-h2">8. よくある誤解</h2></summary><div class="secbody">
+<blockquote class="reader-callout">
 <p>問いは、読者から予想されるものです。回答は Claude が書いています。</p>
 </blockquote>
-<details>
+<details class="acc">
 <summary><strong>「3人か7人でないと、チームは失敗するってこと？」</strong></summary>
 
 <p><strong>誤解</strong>: この読み物は、「チームは3人か7人でなければ成立しない」という法則を主張している。</p>
@@ -1171,7 +1180,7 @@
 <p><strong>正しい捉え方</strong>: 残っている主張は、設計原理です。「3と7なら、掛け算と割り算を保つ配置を設計できる」という主張です。調整のコスト（モルタル）が下がるかは、まだ確かめていません。5人チームは、モルタルで立っているアーチであって、崩れてはいません（§7 アーチとモルタル）。</p>
 </details>
 
-<details>
+<details class="acc">
 <summary><strong>「掛け算の経営って、掛け合わせれば成果が何倍にも増えるって話でしょ？」</strong></summary>
 
 <p><strong>誤解</strong>: 「足し算ではなく掛け算」とは、人を掛け合わせると足し算以上に成果が増える（1＋1 が 3 にも 4 にもなる）という主張だ。</p>
@@ -1179,7 +1188,7 @@
 <p><strong>正しい捉え方</strong>: 三つに分けて考えます。掛け算（回転）は各人の大きさを保ちます。増幅と打ち消しを起こすのは、足し算（重ね合わせ）のほうです。そして、そのそろい方を決めるのが回転です。会場の拍手にたとえられます。会場が大きく鳴るのは、一人ひとりが強く叩いたから（大きさ）ではなく、タイミングがそろったから（位相）です。「回転の掛け算の経営」とは、成果を大きくする操作ではなく、向きと位相を合わせる操作です。「掛け算」と呼んできたあの跳ね上がりは、回転が位相をそろえたときに、重ね合わせが大きく鳴った結果です（§3 の正直な注意）。</p>
 </details>
 
-<details>
+<details class="acc">
 <summary><strong>「それって Miller の 7±2 の話でしょ？」</strong></summary>
 
 <p><strong>誤解</strong>: 「7が上限」の根拠は、有名な「マジカルナンバー 7±2」だ。</p>
@@ -1187,7 +1196,7 @@
 <p><strong>正しい捉え方</strong>: この読み物の「7」は、記憶容量からではありません。「掛けて割れる数の世界が 8 次元（虚方向 7 本）で終わる」という、数学の分類定理から来ています。だからこそ、「記憶の限界なら道具で動くはず、構造の限界なら動かないはず」という、区別可能な予測が立ちます（§7）。</p>
 </details>
 
-<details>
+<details class="acc">
 <summary><strong>「数字が合うだけの数秘術では？」</strong></summary>
 
 <p><strong>誤解</strong>: 「体感の3と7」と「数学の3と7」が一致した、というだけの後づけのこじつけだ。</p>
@@ -1195,7 +1204,7 @@
 <p><strong>正しい捉え方</strong>: 数秘術との違いは、「外れうる形にしてあるか」です。この仮説は外れうる形にしてあり、実際に外れた部分を公開しています。生き残っている部分（7人＝重なり合う三人組）も、外れうる観測（合格ライン付き）にまで絞り込んであります。</p>
 </details>
 
-<details>
+<details class="acc">
 <summary><strong>「虚数は実在しない数なんだから、全部ただの比喩でしょ？」</strong></summary>
 
 <p><strong>誤解</strong>: 虚数 i は「実在しない数」と教わった。それを人間に当てはめる話は、はじめから比喩にすぎない。</p>
@@ -1203,7 +1212,7 @@
 <p><strong>正しい捉え方</strong>: この読み物が検証しているのは、「掛けて割れるという構造が、人間の関係の側でも仕事をするか」です。仕事をする場所（3人の輪・三人組の網）と、しなかった場所（「感情と感情を掛け合わせて次の感情を出す」という読み。調べた感情研究の標準的なモデルに、掛け算に当たる演算が見つからず、取り下げました）を、実証で選り分けています。比喩で終わらせないための検証プログラムが、§7 です。</p>
 </details>
 
-<details>
+<details class="acc">
 <summary><strong>「量子だの複素数だの、それって疑似科学じゃないですか?」</strong></summary>
 
 <p><strong>誤解</strong>: 量子力学の言葉を人間関係やチームに使うのは、よくある疑似科学のパターンだ。</p>
@@ -1211,7 +1220,7 @@
 <p><strong>正しい捉え方</strong>: 「量子っぽい言葉を使っている」ことと、「量子力学そのものだと主張している」ことは、別のことです。この読み物は後者を主張していません。あくまで、構造の類似（型が似ている）としての比較です。</p>
 </details>
 
-<details>
+<details class="acc">
 <summary><strong>「8人のチームで回っています。この読み物への反証ですか?」</strong></summary>
 
 <p><strong>誤解</strong>: 8人チームがうまく機能しているなら、この読み物の仮説は間違っている。</p>
@@ -1221,16 +1230,16 @@
 
 <hr />
 <h1 id="第ii部-偶数か奇数か--行列の見方から">第II部 偶数か奇数か — 行列の見方から</h1>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>この部の問い</strong>: 第I部は「なぜ3と7か」を、掛け算と割り算が閉じる数（可除代数）で見ました。ここでは問いを変えます。<strong>そもそも人数の偶奇は、チームの何を変えるのか。「奇数がよい」というのは、多数決の話だけなのか。</strong> これを、第I部とは別の道具——<strong>人を行列（回転）で置く見方</strong>——から見直します。（数学と調査は Claude）</p>
 </blockquote>
-<h3 class="glow-heading" id="三者を行列回転で置いてみる">三者を、行列（回転）で置いてみる</h3>
+<h3 id="三者を行列回転で置いてみる">三者を、行列（回転）で置いてみる</h3>
 <p>第I部の可除代数（掛け算も割り算も閉じる数の体系）は、3人・7人という特別な人数（次元でいえば 4 と 8）でしか使えませんでした。では、5人や6人のような「特別でない人数」は、回転の見方から外れるのでしょうか。外れません。<strong>回転は、可除代数がなくても、行列で書けます。</strong> n人を「2軸の平面をn枚、直交させた 2n 次元の空間」とみて、互いの影響し合いを、その空間の回転（数学の記号で SO(2n)）として書けば、どんな人数でも同じ土俵に乗ります。</p>
 <p>三人なら、6次元の回転（SO(6)）です。ここで、一つ確かめられたことがあります（機械検証済み）。<strong>この置き方では、三人の影響に、二人にはない項が現れることがあります。</strong> 「A が B に影響し、B が C に影響する」——この二つを、順番を変えて重ねると、ズレが出ます（回転は順番で結果が変わるからです）。そのズレが、直接はいじっていないはずの <strong>A と C のあいだに、実体のある結び付きを生みます</strong>。二人だけの世界には、この項がありません（相手がいないからです）。三人目がいて初めて現れる構造で、だから三者は、二人の関係を足し合わせたものには戻せない、一つのまとまりになります。</p>
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>ここで、大事な確認を一つ。</strong> この行列の見方では、三者は素直に「6次元」です。<strong>八元数（8次元）は、三者ではなく、四人目の層に対応します。</strong> つまり「三者＝八元数」という読みは、この見方からは出てきません。以前はそう読もうとしたこともありましたが、行列で通すとそうはならないので、その読みは取り下げました。第I部の「7人＝八元数（8次元＝場＋7人）」とは、数の当て方がまったく別なので、混同しないでください。</p>
 </blockquote>
-<h3 class="glow-heading" id="その同じ見方から偶奇の違いが出てくる">その同じ見方から、偶奇の違いが出てくる</h3>
+<h3 id="その同じ見方から偶奇の違いが出てくる">その同じ見方から、偶奇の違いが出てくる</h3>
 <p>人を行列（正確には、好意と敵意の符号がついた関係図）で置くと、もう一つ、別のことが出てきます。それが<strong>偶数と奇数の違い</strong>です。そして、これは多数決の同点回避とは<strong>別の</strong>、構造そのものの理由です。</p>
 <p><strong>「奇数がよい」は、たいてい多数決の話です。</strong> 委員会や取締役会、審査の合議体を奇数の人数にするのは、票が割れて同点になるのを防ぐためです。これはこれで正しい理由です。ただし、それは「多数決で同点にならない」という、投票の算術の便利さの話です。</p>
 <p><strong>けれど、偶奇にはもう一段深い、別の構造があります。</strong> さきほどの行列（対立の関係図）の見方で、全員が「隣とは反対の立場を取りたい」ような、対立の輪を考えてみます。</p>
@@ -1238,7 +1247,7 @@
 <li><strong>偶数のとき</strong>は、一人おきに立場を振り分けると、すべての隣どうしを反対にできます。チームがちょうど二つの陣営にきれいに割れます。そして、二つの陣営がにらみ合うと、動かなくなります（膠着）。</li>
 <li><strong>奇数のとき</strong>は、同じことを輪の一周でやろうとすると、最後でどうしても辻褄が合いません。全員が少しずつ妥協した配置に落ち着くしかなく、二つの陣営には固まりきれません（膠着しにくい）。</li>
 </ul>
-<figure class="glow-card reader-figure"><svg width="100%" viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="偶数の輪は二陣営にきれいに割れるが、奇数の輪は一周すると必ず矛盾が残る">
+<svg width="100%" viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="偶数の輪は二陣営にきれいに割れるが、奇数の輪は一周すると必ず矛盾が残る">
 <line x1="340" y1="55" x2="340" y2="330" stroke="#B4B2A9" stroke-width="0.5" stroke-dasharray="4 4"/>
 <text x="170" y="48" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">偶数（6人）の輪</text>
 <text x="510" y="48" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">奇数（5人）の輪</text>
@@ -1267,10 +1276,10 @@
 <text x="510" y="372" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">＝ 二陣営に固まりきれない（膠着しにくい）</text>
 <text x="340" y="394" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#888780">点線＝対立（隣と反対を向きたい関係）　色＝振り分けた陣営</text>
 </svg>
-<figcaption>全部が対立の輪では、偶数は二陣営にきれいに割れ、奇数は一周すると必ず矛盾が残る——奇数が膠着しにくい構造上の理由</figcaption></figure>
+<figcaption>全部が対立の輪では、偶数は二陣営にきれいに割れ、奇数は一周すると必ず矛盾が残る——奇数が膠着しにくい構造上の理由</figcaption>
 
 <p>三すくみに近い形です。3人が互いに反対を向きたいと思っても、二つの側にきれいには分かれられず、少なくとも一組は同じ側に残ります（向きで思い描くなら、正三角形のように120度ずつ開いた形です。角度のほうは、たとえです）。二つの側に分かれられるかどうかは、好意と敵意の符号がついた関係図についての数学の定理として確かめられています（Cartwright &amp; Harary 1956、機械検証済み）。「二つの陣営にきれいに割れる」ことと、「対立の輪に奇数の巡回がない」ことは、同じことです。だから偶奇の違いは、多数決の算術ではなく、<strong>関係図の形そのもの</strong>から出てきます。</p>
-<h3 class="glow-heading" id="膠着の相手は人数ではなく分断線">膠着の相手は、人数ではなく「分断線」</h3>
+<h3 id="膠着の相手は人数ではなく分断線">膠着の相手は、人数ではなく「分断線」</h3>
 <p>「偶数はもめて、奇数は決まる」には、多数決の算術だけでなく、二部性という構造の裏づけもあります。すると、膠着の本当の相手が入れ替わります。それは人数の偶奇そのものではなく、<strong>分断線</strong>——チームを二手に割る、一本の対立の軸——のほうです。</p>
 <p>分断線とは、たとえばこういうものです。ある一つの争点をめぐる賛成派と反対派。経営陣と現場。部門Aと部門B。古い世代と新しい世代。<strong>全員がどちらか一方に並んでしまう、単一の線</strong>です。この線が一本くっきり通っていると、チームは二つの陣営に割れます。そして対立が一つの輪につながっていて、人数が偶数だと、その二陣営がちょうど同じ大きさ（50:50）で向かい合い、対称な睨み合いに固まりやすくなります。これが膠着です。</p>
 <p>逆に、<strong>分断線が一本に揃わなければ、二陣営そのものができません</strong>。役割の線、専門の線、世代の線が、それぞれ別の方向に走っていて重ならない——このとき、ある線で敵でも、別の線では味方になります。誰も「完全な向こう側」に固定されないので、二派に割れません。</p>
@@ -1281,14 +1290,14 @@
 <li>分断線を交差させる（役割や結びつきを、単一の線に沿わせない）。</li>
 </ul>
 <p>人数をいじるのは、三つのうちの一つにすぎません。<strong>膠着の本当の相手は、頭数ではなく、単一の・重なり合った・敵対的な分断線のほうだ</strong>、というのがこの部の見方です。</p>
-<h3 class="glow-heading" id="奇数の中でも3579-は同じでない">奇数の中でも、3・5・7・9 は同じでない</h3>
+<h3 id="奇数の中でも3579-は同じでない">奇数の中でも、3・5・7・9 は同じでない</h3>
 <p>ここで、第I部（3と7）と、この部（偶奇）が交わります。二つのレンズを混ぜずに重ねると、奇数の中の違いが見えてきます。<strong>奇数といっても、3・5・7・9 は同じではありません。</strong></p>
 <ul>
 <li><strong>二部性の側の違い</strong>: 奇数はどれも「きれいな二分」ができませんが、その度合いは人数で変わります。対立が一つの輪なら、満たされない関係は奇数でも最低一つで、その割合（1/n）は3人でいちばん大きくなります。奇数でも人数が増えるほど、その割り切れなさは弱まって、ふるまいは偶数の「きれいな二分」に近づいていきます（3人・5人・7人・9人と、少しずつ。機械検証済み）。実際に膠着するかは、決め方にもよります。</li>
 <li><strong>可除代数の側の違い（第I部）</strong>: 奇数の中でも 3 と 7 だけは、掛け算も割り算も閉じる特別な人数で、二人の関わりの帰結が、ちょうど三人目の席に構造で収まります（<a href="#3-なぜ-3-は特別か--掛け算ができる最小の人数">§3</a>・<a href="#4-なぜ-7-は特別か--割り算までできる最大の人数">§4</a>）。5 や 9 には、この性質がありません。そして 3 と 7 のあいだにも違いがあります（3 は段取りを問わない一つの輪、7 は段取りの効く七つの輪の網。<a href="#4-なぜ-7-は特別か--割り算までできる最大の人数">§4</a>）。</li>
 </ul>
 <p><strong>この二つを重ねると、3 と 7 の立ち位置が、もう一段はっきりします。</strong> 3 と 7 は、奇数であること（膠着しにくい）と、可除代数であること（構造で席が決まる）の、両方を同時に持ちます。5 は、奇数ではありますが、可除代数ではありません。だから 5 は「膠着しにくい」までは同じでも、「二人の帰結が第三の席に構造で収まる」という納得感は持ちません。<strong>3 と 7 の優位は、二つの別々の理由が重なったところに立っている</strong>、ということです。</p>
-<h3 class="glow-heading" id="整理--3人5人7人をいつ選ぶか">整理 — 3人・5人・7人を、いつ選ぶか</h3>
+<h3 id="整理--3人5人7人をいつ選ぶか">整理 — 3人・5人・7人を、いつ選ぶか</h3>
 <p>ここまでで、「なぜ3と7か」に、<strong>三つの別々の理由</strong>が集まりました。混ぜずに並べます。</p>
 <ol type="1">
 <li><strong>掛け算・割り算が閉じる（可除代数）</strong>——二人の帰結がちょうど三人目の席に構造で収まる。これに当たるのは 3 と 7 だけです（第I部）。</li>
@@ -1296,7 +1305,7 @@
 <li><strong>フラストレーションで二派に固まらない（奇数・二部性）</strong>——同じく奇数すべて。対立が一つの輪なら、満たされない関係の最小の割合は 3 でいちばん大きい（この部）。</li>
 </ol>
 <p>3 と 7 は①②③のすべてを得ます。5 は②③だけ（①は持ちません）。偶数は②③を欠き、単一の敵対的な分断があると膠着しやすくなります。これを使うと、人数の選び方が、少し見通せます。</p>
-<div class="glow-card reader-table"><table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
 <th>人数</th>
@@ -1307,34 +1316,34 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>3人</strong></td>
-<td>可除代数（納得感）＋奇数（膠着しにくさが最大）</td>
-<td>素早く決めたい／全員が密に関わる／膠着や対立を避けたい／協調が難しい相手と組む</td>
-<td>三人目に負荷が寄りやすい・視点の多様性は限られる</td>
+<td data-label="人数"><strong>3人</strong></td>
+<td data-label="得られる強み">可除代数（納得感）＋奇数（膠着しにくさが最大）</td>
+<td data-label="向いていそうな状況">素早く決めたい／全員が密に関わる／膠着や対立を避けたい／協調が難しい相手と組む</td>
+<td data-label="注意">三人目に負荷が寄りやすい・視点の多様性は限られる</td>
 </tr>
 <tr>
-<td><strong>5人</strong></td>
-<td>奇数（多数決で割れない・膠着しにくい）。ただし可除代数の納得感は無い</td>
-<td>3人では手が足りず、7人ほどは要らない中間。速さと多様性の折衷</td>
-<td>席は多数決で決まりがち（構造で決まる納得感は弱い）</td>
+<td data-label="人数"><strong>5人</strong></td>
+<td data-label="得られる強み">奇数（多数決で割れない・膠着しにくい）。ただし可除代数の納得感は無い</td>
+<td data-label="向いていそうな状況">3人では手が足りず、7人ほどは要らない中間。速さと多様性の折衷</td>
+<td data-label="注意">席は多数決で決まりがち（構造で決まる納得感は弱い）</td>
 </tr>
 <tr>
-<td><strong>7人</strong></td>
-<td>可除代数（割り算まで閉じる最大・分散して回る）＋奇数</td>
-<td>多様な専門を束ねる／ハブなしで分散して自律的に動きたい</td>
-<td>段取り（順序）のコスト・抱えるペアが21本に増える</td>
+<td data-label="人数"><strong>7人</strong></td>
+<td data-label="得られる強み">可除代数（割り算まで閉じる最大・分散して回る）＋奇数</td>
+<td data-label="向いていそうな状況">多様な専門を束ねる／ハブなしで分散して自律的に動きたい</td>
+<td data-label="注意">段取り（順序）のコスト・抱えるペアが21本に増える</td>
 </tr>
 <tr>
-<td><strong>偶数（4,6,8…）</strong></td>
-<td>——（この二つの理由からは強みが出ない）</td>
-<td>関係が協調的なとき／分断線が交差しているときは問題になりにくい</td>
-<td>敵対が一つの輪につながると、二派 50:50 で膠着しやすい</td>
+<td data-label="人数"><strong>偶数（4,6,8…）</strong></td>
+<td data-label="得られる強み">——（この二つの理由からは強みが出ない）</td>
+<td data-label="向いていそうな状況">関係が協調的なとき／分断線が交差しているときは問題になりにくい</td>
+<td data-label="注意">敵対が一つの輪につながると、二派 50:50 で膠着しやすい</td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>なお、①の「構造で席が決まる」を、心理の側の言葉に訳せるかもしれません。</strong> 二人の関わりの帰結が、投票ではなく構造で第三の席に収まる、という形は、「押し付けられた」のではなく「自然に収まった」という受け入れやすさ・納得感に対応する、と<strong>提案</strong>できそうです。ただしこれは構造の類似としての見立てであって、確かめられた心理学の事実ではありません。</p>
 <p><strong>一つ、正直な段差があります。</strong> ①（可除代数）は第I部で見たとおり、確定した数学の上に立つ設計原理です。②③（偶奇）は、機構としての数学は堅いのですが、「人間のチームが、実際に人数の偶奇で膠着する」という直接の証拠は、まだ薄いままです。世の中で見つかる「奇数がよい」という実証（取締役会など）は、①や②の多数決の話であって、③の二部性の機構が人のチームで確かめられたわけではありません。だから、上の表は「こうしなさい」という命令ではなく、<strong>選ぶときに見ておくとよい目安</strong>です。膠着を避けたい、協調が難しい、といった目的を決めてはじめて、手立てになります。</p>
-<details>
+<details class="acc">
 <summary><strong>詳しく — 二部性の定理と、価値が逆さになること</strong></summary>
 
 <p>数学の芯は、Cartwright &amp; Harary の構造均衡定理です（1956、Psychological Review）。好意（＋）と敵意（−）で結ばれた関係図が「均衡している」ことと、全員をちょうど二つのグループに分けられて、グループの中はすべて＋・グループのあいだはすべて−になること（＝二部に割れること）は、同じである、という定理です。ここから、「全員が隣と反対を向きたい」全部が−の輪では、偶数の輪は二部に割れ、奇数の輪は二部にできないこと（フラストレーション）が従います。輪を反対・反対…と塗っていくと、奇数では一周して矛盾するからです。2人から8人まで、プログラムで確かめました。なお、この「偶数＝二部・奇数＝非二部」は、Cartwright-Harary の一般の定理を、リング（隣どうしの対立）という形に特殊化したときの姿です。</p>
@@ -1342,13 +1351,13 @@
 <p>もう一つ。偶奇の効果が出るのは、二つの条件がそろったときだけです。関係が競争的であること（協調的なら、偶奇に関係なく全員一致へ向かいます。この「競争 対 協調」の区別は Deutsch 1949 に由来しますが、「協調なら偶奇が消える」という部分は、Deutsch の主張ではなく、こちらの数式の対称性からの推測です）。そして、対立が単一の分断線に沿っていること（分断線が交差していれば、偶数でも二派には固まりません）。</p>
 </details>
 
-<blockquote class="glow-card reader-callout">
+<blockquote class="reader-callout">
 <p><strong>出典メモ</strong>（本文とは別枠）。この部は、三者の行列モデル SO(6) の調べと、そのレビューと一次資料への接地に基づきます。一次資料の照合＝Cartwright &amp; Harary 1956（Psychological Review 63(5) p.286）／Deutsch 1949／Antal-Krapivsky-Redner 2006／Facchetti ら 2011（PNAS）／Altafini 2012（PLOS ONE）。三者の行列モデルは、プログラムで数値を確かめました。</p>
 </blockquote>
 <hr />
 <h1 id="末尾共通">末尾（共通）</h1>
-<h2 class="glow-heading" id="9-この読み物の作り方--方法の公開真似できるように">9. この読み物の作り方 — 方法の公開（真似できるように）</h2>
-<blockquote class="glow-card reader-callout">
+</div></details><details class="sec" id="9-この読み物の作り方--方法の公開真似できるように"><summary><h2 class="sec-h2">9. この読み物の作り方 — 方法の公開（真似できるように）</h2></summary><div class="secbody">
+<blockquote class="reader-callout">
 <p><strong>pjdhiro の問い</strong>: この調査はどうやって行われているのか。使っている手法を公開したい——他の人が真似したり、再現したりできるように。（対話ログ 2026-07-04）</p>
 <p><strong>Claude の回答</strong>:</p>
 </blockquote>
@@ -1362,7 +1371,7 @@
 <li><strong>別の AI に、「批判役」をやらせます</strong>。調査役とは別に批判役を立て、4つの検査をかけます。最強の反論は何か。都合の良い証拠だけ拾っていないか。証拠の範囲を超えて一般化していないか。論理の飛躍はないか。重要な判断では、批判役を2体、独立に走らせて突き合わせます。</li>
 <li><strong>外れたことも公開します</strong>。検証で仮説の一部が外れたら、外れたことを目立つ場所に書きます（<a href="#7-実証と突き合わせる--何が外れ何が残ったか">§7</a>）。誤解されそうな言い回しには、読者が誤解する前に、先回りの注記を置きます（<a href="#8-よくある誤解">§8</a>）。</li>
 </ol>
-<details>
+<details class="acc">
 <summary><strong>もっと詳しく — 実際の道具立て（Claude Code / agent-team-workflow）</strong></summary>
 
 <ul>
@@ -1380,7 +1389,7 @@
 <li>✅ <strong>触って確かめられる図（対話的な小世界）</strong>: 読むだけでなく、その場で触って挙動を直感できる図を置きました。<a href="#2-回る数--虚数そして四元数">§2</a> の「掛けると回る（大きさは変わらない）」と「同じ2回転でも順序で行き先が変わる」、<a href="#4-なぜ-7-は特別か--割り算までできる最大の人数">§4</a> の「一人を選ぶと、その人の3つの三つ組が光る」（ファノ平面）、<a href="#4b-割り算を深掘りする--割り算ができるの四つの層">§4b</a> の「非ゼロ×非ゼロ＝ゼロ（零因子）は 8 を超えてから」です（JavaScript が動かない環境では、同じ内容を短い文で読めるようにしてあります）。</li>
 <li>✅ <strong>読者と作り手が見方を重ねる共有の場</strong>: 問いと答えを重ねていく途中の状態（いま何が残り・何が外れ・何がまだ分からないか）を、この読み物の中に書いてあります。その「共有の作業台」の現在地と、あなたがそこに入る入口を、次の <a href="#共有の場--この読み物は公開の作業台の上にある">共有の場</a> にまとめました。ただしリアルタイムの共同編集ではなく、公開された非同期の作業台という形です。</li>
 </ul>
-<h3 class="glow-heading" id="共有の場--この読み物は公開の作業台の上にある">共有の場 — この読み物は、公開の作業台の上にある</h3>
+<h3 id="共有の場--この読み物は公開の作業台の上にある">共有の場 — この読み物は、公開の作業台の上にある</h3>
 <p>この読み物は、できあがった結論を配っているのではありません。<strong>一人の人間（pjdhiro）が問い、AI が調べて答えていく、その作業台そのものを公開しています</strong>。調べてどの読みが残り、どの読みが外れ、何がまだ分からないかは、この読み物の中に書いてあります。</p>
 <p>「共有された心の地図」というのは、大げさな言葉ではありません。pjdhiro と AI のあいだで「いま何が分かっていて、何がまだ宙に浮いているか」がずれていると、次の一手を一緒には打てません。だから、その"いまの状態"を一枚の面にして、外からも見えるようにしてあります。</p>
 <p><strong>いま、この面の上で起きていること</strong>（詳しい中身は <a href="#7-実証と突き合わせる--何が外れ何が残ったか">§7 のスコアボード</a>）:</p>
@@ -1392,7 +1401,7 @@
 <p><strong>あなたも、同じ面に入れます。</strong> この読み物は公開されているので、中を読んで確かめることも、見方を寄せることもできます。いちばん軽い入口は、この後の問い返し——「あなたのチームで『3人になったら急に回った／7人を超えて急に重くなった』と感じた経験はあるか」——に、あなたの手応えを重ねてみることです。それは、上の「まだ分からない問い」を考える、次の手がかりになります。</p>
 <hr />
 <hr />
-<h2 class="glow-heading" id="この読み物はまだ終わっていません">この読み物は、まだ終わっていません</h2>
+</div></details><details class="sec" id="この読み物はまだ終わっていません"><summary><h2 class="sec-h2">この読み物は、まだ終わっていません</h2></summary><div class="secbody">
 <p>この読み物は、完成品ではありません。<strong>探索は今も続いていて、進捗があるたびに、このページ自体を書き直します</strong>。今日読んだ内容が、明日には更新されているかもしれません。<a href="#7-実証と突き合わせる--何が外れ何が残ったか">§7</a>・<a href="#9-この読み物の作り方--方法の公開真似できるように">§9</a> の日付が、その時々の到達点です。</p>
 <p>この読み物は、独立した二つの探究とつながっています。</p>
 <ul>
@@ -1400,7 +1409,7 @@
 <li><strong><a href="https://uminomae.github.io/project-design-theory/cs/">創造とは</a></strong>: 創造のプロセスを、30の学問領域を横断して調べています。</li>
 </ul>
 <p>最後に、読んでくれたあなたへ、問いを返します。<strong>あなたのチームや関係の中で、「3人になったら急にうまく回った」「7人を超えたら急に重くなった」と感じた経験はありますか。</strong>その手応えは、この読み物が探している構造と同じものかもしれませんし、まったく別の理由かもしれません。どちらだとしても、それはこの探索にとって、次の手がかりです。</p>
-<h2 class="glow-heading" id="参照">参照</h2>
+</div></details><details class="sec" id="参照"><summary><h2 class="sec-h2">参照</h2></summary><div class="secbody">
 <ul>
 <li>本文の「機械検証済み」のスクリプトは、この読み物の原稿と同じ置き場（<code>knowledge/research/two-axis-closure/</code>）にあり、誰でも再実行できます</li>
 <li>関連: 創造5段階(cs), 波と渦/縁</li>
@@ -1409,14 +1418,17 @@
 <li>感情研究: Russell (1980) circumplex; Posner, Russell &amp; Peterson (2005); Kuppens, Tuerlinckx, Russell &amp; Barrett (2013); Barrett (2017) 構成主義的情動理論</li>
 <li>方法論: Geoffrey Litt "Understanding is the new bottleneck for AI-assisted coding" (2026) — 本読み物のテスト方針の下敷き（<a href="https://www.geoffreylitt.com/2026/07/02/understanding-is-the-new-bottleneck.html">geoffreylitt.com</a>）</li>
 </ul>
-
+</div></details>
         </article>
-        <footer class="reader-footer glow-text">
+        <footer class="reader-footer">
             <a href="../index.html">プロジェクトデザイン</a> ・
             <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
         </footer>
+        </div>
     </div>
     <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
     <script type="module" src="../src/reader-microworlds.js"></script>
     <script type="module" src="../src/reader-quiz.js"></script>
 </body>

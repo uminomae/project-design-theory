@@ -31,7 +31,7 @@ const SITES = [
   {
     sitemap: 'pd/sitemap.xml',
     head: 'pd/index.html',
-    pages: ['pd/reader/*.html', 'pd/translations/*.html', 'blog/index.html', 'blog/posts/*.html'],
+    pages: ['pd/reader/*.html', 'pd/ai-collab/*.html', 'pd/translations/*.html', 'blog/index.html', 'blog/posts/*.html'],
     knowledge: 'pd/content/knowledge',
     text: [['pd/llms.txt', '0.8'], ['pd/llms-full.txt', '0.7']],
     images: { 'pd/index.html': ['assets/ogp/design-flow.png'] },
@@ -63,7 +63,7 @@ const EXCLUDE = [
   ['cs/clear-storage.html', '手元の保存を消す道具'],
 ];
 // 公開に出るディレクトリ（pages.yml の Assemble site）。ここの html は、入れるか外すかのどちらかに当たる。
-const DEPLOYED = ['pd/index.html', 'pd/404.html', 'pd/src/', 'pd/content/', 'pd/assets/', 'pd/reader/', 'pd/translations/', 'as/', 'ks/', 'cs/', 'blog/'];
+const DEPLOYED = ['pd/index.html', 'pd/404.html', 'pd/src/', 'pd/content/', 'pd/assets/', 'pd/reader/', 'pd/ai-collab/', 'pd/translations/', 'as/', 'ks/', 'cs/', 'blog/'];
 
 const args = process.argv.slice(2);
 const CHECK = args.includes('--check');

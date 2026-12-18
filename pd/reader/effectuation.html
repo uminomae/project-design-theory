@@ -36,6 +36,8 @@
     <meta name="pd-knowledge-authorship" content="claude-request">
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="ext-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：pdTerm：台帳に載り、語の言われ方・来歴・研究・一旦の定義・プロジェクトデザインの中で指すものを説明する。reference：「エフェクチュエーションと、隣の語」の対比表と「原典と、読む順」「出典」。内側の topic：対比表と「原典と、読む順」を内側の reference">
     <title>エフェクチュエーションとは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/effectuation.html">
     <link rel="icon" href="../favicon.ico">
@@ -50,7 +52,7 @@
     <meta name="twitter:title" content="エフェクチュエーションとは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-14">
-    <meta property="article:modified_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -71,7 +73,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "エフェクチュエーション", "url": "https://uminomae.github.io/project-design-theory/reader/effectuation.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-14",
-          "dateModified": "2026-12-17",
+          "dateModified": "2026-12-18",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "エフェクチュエーション（effectuation）"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -95,13 +97,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-17<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/effectuation/READER-effectuation.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>エフェクチュエーションとは <span class="reader-version" data-reader-version="1.025" title="版。直すたびに 0.001 上がります">ver. 1.025</span></h1>
+                <h1>エフェクチュエーションとは <span class="reader-version" data-reader-version="1.027" title="版。直すたびに 0.001 上がります">ver. 1.027</span></h1>
                 <p class="reader-subtitle">手元の手段から始めて、作れる結果を選ぶこと</p>
             </header>
             <article class="reader-article prose-block">
@@ -124,7 +126,7 @@
 
 <ul>
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
-<li>ページの種類（ナレッジタイプ）：概念ページ（class の印）</li>
+<li>ページの種類（ナレッジタイプ）：外部ライブラリ（ext-lib）</li>
 <li>クラス：「エフェクチュエーション」</li>
 <li>何の一種か（汎化）：「決め方の過程」</li>
 <li>性質（属性）：「出発点」「選ぶもの」「拠る論理」「目標」</li>
@@ -140,30 +142,33 @@
 <p class="fig-title"><b>エフェクチュエーションのクラス図</b> <a class="info-i" href="#fig-effectuation-definition-props" aria-label="エフェクチュエーションのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-effectuation-definition" data-zoom data-zoom-title="エフェクチュエーションのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="エフェクチュエーションのクラス図。エフェクチュエーションは決め方の過程の一つで、何を与えられたものとし、何の中から選ぶかで見る。性質は四つ：出発点は手元の手段の組、選ぶものはその手段で作れる結果、拠る論理は予測より制御、目標は願いから時間とともに生まれる。やるときの細かな知識・Love駆動開発・起業家の漸化式につながり、コーゼーション（結果を与え、手段から選ぶ）とは区別する。創造の5段階（保留）と段階の受け取られ方（工事中）の二つの切り口を実現する。制約は四つ：コーゼーションと二つに一つと読まない、熟練の起業家にもいつも正しいと読まない、成功の確率を上げる手順と読まない、作られる結果をよいものと読まない。">
-<rect width="1200" height="640" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 656" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="エフェクチュエーションのクラス図。エフェクチュエーションは決め方の過程の一つで、何を与えられたものとし、何の中から選ぶかで見る。性質は四つ：出発点は手元の手段の組、選ぶものはその手段で作れる結果、拠る論理は予測より制御、目標は願いから時間とともに生まれる。やるときの細かな知識・Love駆動開発・起業家の漸化式につながり、コーゼーション（結果を与え、手段から選ぶ）とは区別する。創造の5段階（保留）と段階の受け取られ方（工事中）の二つの切り口を実現する。制約は四つ：コーゼーションと二つに一つと読まない、熟練の起業家にもいつも正しいと読まない、成功の確率を上げる手順と読まない、作られる結果をよいものと読まない。">
+<rect width="1200" height="656" fill="#ffffff"/>
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
 <text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">決め方の過程</text>
-<rect x="410.0" y="170" width="380" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="192" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ</text>
-<text x="600" y="224" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">エフェクチュエーション</text>
-<line x1="410.0" y1="238" x2="790.0" y2="238" stroke="#2e3a6e" stroke-width="2"/>
-<text x="428.0" y="268" font-size="19" text-anchor="start" fill="#0f172a">出発点：手元の手段の組</text>
-<text x="428.0" y="302" font-size="19" text-anchor="start" fill="#0f172a">選ぶもの：その手段で作れる結果</text>
-<text x="428.0" y="336" font-size="19" text-anchor="start" fill="#0f172a">拠る論理：予測より、制御</text>
-<text x="428.0" y="370" font-size="19" text-anchor="start" fill="#0f172a">目標：願いから、時間とともに生まれる</text>
-<polyline points="600,170 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="616" y="128" font-size="16" text-anchor="start" fill="#334155">何を与えられたものとし、何の中か</text>
-<text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">ら選ぶか</text>
+<rect x="410.0" y="190" width="380" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="234" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">エフェクチュエーション</text>
+<rect x="410.0" y="112" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="485.0" y="137" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="485.0,150 485.0,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,174.0 L485.0,190 L493.0,174.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="495.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="410.0" y1="258" x2="790.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
+<text x="428.0" y="288" font-size="19" text-anchor="start" fill="#0f172a">出発点：手元の手段の組</text>
+<text x="428.0" y="322" font-size="19" text-anchor="start" fill="#0f172a">選ぶもの：その手段で作れる結果</text>
+<text x="428.0" y="356" font-size="19" text-anchor="start" fill="#0f172a">拠る論理：予測より、制御</text>
+<text x="428.0" y="390" font-size="19" text-anchor="start" fill="#0f172a">目標：願いから、時間とともに生まれる</text>
+<polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="616" y="138" font-size="16" text-anchor="start" fill="#334155">何を与えられたものとし、何の中か</text>
+<text x="616" y="158" font-size="16" text-anchor="start" fill="#334155">ら選ぶか</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">やるときの細かな知識</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">足りなくなる知識の置き場</text>
-<polyline points="270,73.0 410.0,184" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 410.0,204" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">駆動源を起業家の心に置く行</text>
-<polyline points="270,165.0 410.0,184" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 410.0,204" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">入れ子の深さ優先探索</text>
@@ -175,20 +180,20 @@
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
-<polyline points="790.0,194 890,194 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="790.0,214 890,214 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
 <rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
-<polyline points="790.0,194 890,194 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="790.0,214 890,214 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<rect x="20" y="468" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="502" font-size="17" text-anchor="start" fill="#0f172a">{コーゼーションと、二つに一つと読まない}</text>
-<text x="36" y="534" font-size="17" text-anchor="start" fill="#0f172a">{熟練の起業家にも、いつも正しいと読まない}</text>
-<text x="36" y="566" font-size="17" text-anchor="start" fill="#0f172a">{成功の確率を上げる手順と読まない}</text>
-<text x="36" y="598" font-size="17" text-anchor="start" fill="#0f172a">{作られる結果を、よいものと読まない}</text>
-<polyline points="790.0,364 1192,364 1192,544.0 1180,544.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="20" y="484" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="518" font-size="17" text-anchor="start" fill="#0f172a">{コーゼーションと、二つに一つと読まない}</text>
+<text x="36" y="550" font-size="17" text-anchor="start" fill="#0f172a">{熟練の起業家にも、いつも正しいと読まない}</text>
+<text x="36" y="582" font-size="17" text-anchor="start" fill="#0f172a">{成功の確率を上げる手順と読まない}</text>
+<text x="36" y="614" font-size="17" text-anchor="start" fill="#0f172a">{作られる結果を、よいものと読まない}</text>
+<polyline points="790.0,384 1192,384 1192,560.0 1180,560.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>エフェクチュエーションを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

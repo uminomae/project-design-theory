@@ -131,12 +131,13 @@
 
 ## 7. 作業の芯
 
-- 始め：`bash scripts/session-digest.sh` でその日と前の日の要点を読む。worktree なら、続けて `bash scripts/sync-develop.sh` だけを一つの呼び出しで回す（パイプ・`&&` と組まない）。
-- 編集したら develop に最速で統合する。プルリクエストは使わない。枝に溜めない。
-- 確かめは http://localhost:3001/ をブラウザで。
-- main へは develop をそのまま送る。送る前に `bash scripts/check.sh` と `bash scripts/publish-main.sh develop`。公開ページを触ったら、commit の前と送る前に点検の表（`.claude/skills/public-page-review/SKILL.md`）を通し、`bash scripts/public-page-review.sh --done`。
-- commit の文は、何を直したかと、決めた見方を一般にした一行だけ。pjdhiro の発言の原文と場面は書かない。末尾は `Co-Authored-By: Claude <モデル名> <noreply@anthropic.com>`。
-- 区切るのは、pjdhiro が区切ると言ったときか、話題が変わったとき。終わりは `session.md` の六つの手順（指摘は INBOX へ・`## ずれ`・記録・ページの台帳・役目を終えたアーティファクトを消す・伝える）。
+- 始め：セッションを始めると、hook（`.claude/hooks/session-start.sh`）が `session-digest.sh` の要点を出し、worktree なら `sync-develop.sh` で develop に揃える。その出力を読んでから始める。出力が無いか、揃わなかったと出たら、それぞれを単独の呼び出しで回す（パイプ・`&&` と組まない）。
+- 編集したら develop に最速で統合する。プルリクエストは使わない。枝に溜めない。個人の文章管理で、git は履歴のため（`git.md`）。
+- 確かめは http://localhost:3001/ をブラウザで見る。最速で目視できるため。手順は skill `verify`（PC と 375px・壊れるはずの所を一つ試す）。
+- main へは develop をそのまま送る。手順は skill `publish`（`check.sh`・`publish-main.sh develop`・点検の表・送る）。`publish-main.sh` の印が無い main への push は pre-push が止める。公開ページを触ったら、commit の前にも点検の表（`.claude/skills/public-page-review/SKILL.md`）を通し、`bash scripts/public-page-review.sh --done`（無ければ pre-commit が止める）。
+- commit の文は、何を直したかと、決めた見方を一般にした一行だけ。pjdhiro の発言の原文と場面は書かない。末尾の trailer は書いたモデルの名を入れ、形は `git.md`。どちらも commit-msg が止める。
+- 終わる前に、Stop の hook（`stop-quick-check.sh`）が、触ったファイルがあるときだけ速い検査を回す。落ちたら直してから終わる。
+- 区切るのは、pjdhiro が区切ると言ったときか、話題が変わったとき。終わりは skill `session-close`（`session.md` の六つの手順：指摘は INBOX へ・`## ずれ`・記録・ページの台帳・役目を終えたアーティファクトを消す・伝える）。
 
 ## 8. 台帳の索引（その作業・題材のときに、当たる節だけを引く）
 

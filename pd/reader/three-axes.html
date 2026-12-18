@@ -36,6 +36,8 @@
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
     <meta name="pd-page-status" content="draft">
     <meta name="pd-knowledge-type" content="own-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>三つの軸で照らすとは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/three-axes.html">
     <link rel="icon" href="../favicon.ico">
@@ -101,7 +103,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/three-axes/READER-three-axes.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>三つの軸で照らすとは <span class="reader-version" data-reader-version="1.010" title="版。直すたびに 0.001 上がります">ver. 1.010</span></h1>
+                <h1>三つの軸で照らすとは <span class="reader-version" data-reader-version="1.015" title="版。直すたびに 0.001 上がります">ver. 1.015</span></h1>
                 <p class="reader-subtitle">互いに遠い三つの見方から照らし、引き合う所として指すこと</p>
             </header>
             <article class="reader-article prose-block">
@@ -124,7 +126,7 @@
 
 <ul>
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
-<li>ページの種類（ナレッジタイプ）：概念ページ（class の印）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
 <li>クラス：「三つの軸で照らす」</li>
 <li>性質（属性）：「選ぶもの」「指す所」「使う所」「書かないもの」</li>
 <li>つながり（関連）：「心の現状分析手法」「AI 壁打ち」「このサイトのページの種類」</li>
@@ -141,50 +143,53 @@
 <figure class="glow-card reader-figure concept-figure" id="fig-three-axes-definition" data-zoom data-zoom-title="三つの軸で照らすのクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「三つの軸で照らす」の Class（選ぶもの・指す所・使う所・書かないもの）があります。収束的妥当性・平均を取ることとの区別の線、心の現状分析手法・AI 壁打ち・このサイトのページの種類とのつながりの線、読み違えを止める三つの制約の注があります。">
 <rect width="1200" height="700" fill="#ffffff"/>
-<rect x="410.0" y="30" width="380" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="52" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ</text>
-<text x="600" y="84" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">三つの軸で照らす</text>
-<line x1="410.0" y1="98" x2="790.0" y2="98" stroke="#2e3a6e" stroke-width="2"/>
-<text x="428.0" y="128" font-size="19" text-anchor="start" fill="#0f172a">選ぶもの：互いに遠い三つの見方</text>
-<text x="428.0" y="162" font-size="19" text-anchor="start" fill="#0f172a">指す所：三つが引き合い、釣り合う所</text>
-<text x="428.0" y="196" font-size="19" text-anchor="start" fill="#0f172a">使う所：人への説明・LLM への渡し</text>
-<text x="428.0" y="230" font-size="19" text-anchor="start" fill="#0f172a">書かないもの：指す所そのもの</text>
+<rect x="410.0" y="110" width="380" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">三つの軸で照らす</text>
+<rect x="410.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="485.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="485.0,70 485.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,94.0 L485.0,110 L493.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="495.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="410.0" y1="178" x2="790.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="428.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">選ぶもの：互いに遠い三つの見方</text>
+<text x="428.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">指す所：三つが引き合い、釣り合う所</text>
+<text x="428.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">使う所：人への説明・LLM への渡し</text>
+<text x="428.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">書かないもの：指す所そのもの</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心の現状分析手法</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">遠い三つで照らす</text>
-<polyline points="270,73.0 410.0,73.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 410.0,124" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">AI 壁打ち</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">遠い面を選ぶ</text>
 <polyline points="270,165.0 410.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">このサイトのページの種類</text>
+<text x="145" y="252" font-size="19" text-anchor="middle" fill="#0f172a">このサイトのページの種類</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">三つの側を見方として並べる</text>
-<polyline points="270,257.0 410.0,230" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,257.0 410.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">収束的妥当性</text>
-<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 同じ特性の測りの一致を数で見る。このページは遠い三つを選ぶ</text>
-<polyline points="410.0,230 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M277.0,332.5 L270,349.0 L287.4,344.7" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 測りの一致か、遠い三つか</text>
+<polyline points="410.0,310 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M283.3,337.0 L270,349.0 L287.6,352.4" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">平均を取ること</text>
 <text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 足し合わせず、並べたまま</text>
-<polyline points="410.0,230 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M272.2,423.2 L270,441.0 L285.5,432.1" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="410.0,310 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M276.2,424.2 L270,441.0 L287.1,435.9" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
-<polyline points="790.0,54 890,54 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="790.0,134 890,134 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
 <rect x="930" y="140" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
-<polyline points="790.0,54 890,54 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="790.0,134 890,134 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
 <rect x="20" y="560" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="594" font-size="17" text-anchor="start" fill="#0f172a">{指す所を、中身の重なりや足し合わせと読まない}</text>
 <text x="36" y="626" font-size="17" text-anchor="start" fill="#0f172a">{三つが無相関だと確かめたと読まない}</text>
 <text x="36" y="658" font-size="17" text-anchor="start" fill="#0f172a">{指す所を言い切ったと読まない}</text>
-<polyline points="790.0,224 1192,224 1192,620.0 1180,620.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="790.0,304 1192,304 1192,620.0 1180,620.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>三つの軸で照らすを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -269,6 +274,10 @@
 <td data-label="このサイトで当たるもの">いくつもの一面の背後で、共に働いていそうな、少数の向き</td>
 </tr>
 <tr>
+<td data-label="因子分析">一つ一つの観測だけに固有の部分</td>
+<td data-label="このサイトで当たるもの">その論だけの事情や、AI の答えの外れた所。いくつもの面を重ねて見るので、一つの面の外れでは、指す所は大きくは動かない、と見立てています</td>
+</tr>
+<tr>
 <td data-label="因子分析">無限にある解から、軸を選ぶ</td>
 <td data-label="このサイトで当たるもの">照らす三つの見方を選ぶ</td>
 </tr>
@@ -280,7 +289,7 @@
 </table></div>
 </div>
 
-<p>似ているのは、観測そのものは互いに似通っていても、選ぶ軸は互いに遠く取る所です。AI 壁打ちのページが、因子分析は相関から因子を取り出すが、このサイトは相関の少ない遠い面を選ぶ、と書いているのも、この所です（「<a href="ai-kabeuchi.html#kb-insight">AI 壁打ち</a>」）。相関しているのは観測のほうで、遠く取るのは選んだ三つのほうです。</p>
+<p>似ているのは、観測そのものは互いに似通っていても、選ぶ軸は互いに遠く取る所です。因子分析は観測どうしの相関から因子を取り出しますが、このサイトは相関の少ない遠い見方を選びます。相関しているのは観測のほうで、遠く取るのは選んだ三つのほうです。</p>
 <p><a id="cv-factor-limits"></a>たとえの届かない所もあります。因子分析は、多くの人の点を集め、相関を計算して、因子を取り出します。このサイトは、データを集めず、計算もしません。三つは、計算で取り出した因子ではなく、背後にありそうだと思い描いた向きです。三つが本当に無相関かは、確かめられません。選ぶときの目当てにとどまります。</p>
 </div></details><details class="sec" id="近い概念とどこが違うか" open><summary><h2 class="sec-h2">近い概念と、どこが違うか</h2></summary><div class="secbody">
 
@@ -321,7 +330,7 @@
 <p><a id="cv-in-site"></a>このサイトでは、三つの軸で照らすやり方を、次の所で使っています。</p>
 <ul>
 <li><a href="psyche-asis.html">心の現状分析手法</a>：心の状態を見るやり方を、忍術の書・臨床の研究・アニメの歌という、なるべく遠い三つで照らしています</li>
-<li><a href="ai-kabeuchi.html#kb-insight">AI 壁打ち</a>：論や AI の答えを一面として重ね、相関の少ない遠い面を選ぶことを、因子分析にたとえています</li>
+<li><a href="../ai-collab/ai-kabeuchi.html#kb-insight">AI 壁打ち</a>：論や AI の答えを一面として重ね、なるべく遠い面を選んで、そのあいだの一点を指しています</li>
 <li><a href="site-architecture.html#llm-handover">このサイトのページの種類</a>：おまけの章の三つの側（作る側・使う側・住む側）を、互いに遠い見方として並べています</li>
 </ul>
 </div></details><details class="sec" id="発達の段階によってどう受け取られうるか" open><summary><h2 class="sec-h2">発達の段階によって、どう受け取られうるか</h2></summary><div class="secbody">

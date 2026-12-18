@@ -182,8 +182,9 @@ def build() -> str:
                 f"{review_cell(name, ents, 'shikkuri', now)} | {seo_cell(seo.get(rel(out)), now, name)} |"
             )
 
-    reader = sorted(n for n in pages if pages[n][2].parent.name == "reader")
-    trans = sorted(n for n in pages if pages[n][2].parent.name != "reader")
+    # AI協働のノート（ai-collab/・2026-12-18）は読み物と一緒に並べる
+    reader = sorted(n for n in pages if pages[n][2].parent.name in ("reader", "ai-collab"))
+    trans = sorted(n for n in pages if pages[n][2].parent.name not in ("reader", "ai-collab"))
     # 検索に出すページを先に
     def searched(n: str) -> bool:
         return page_facts(pages[n][2].read_text(encoding="utf-8"))[2]
@@ -194,7 +195,7 @@ def build() -> str:
     # 英語版
     lines.extend(["", "## 英語版", "", "版は数えない（訳した日本語版の版はページに手で書く）。main：= 同じ・≠ 違う・- 無い。", "",
                   "| ページ | 題 | main | 状態 | 検索 | SEO |", "|---|---|---|---|---|---|"])
-    for out in sorted((PD / "reader").glob("*-en.html")) + sorted((PD / "translations").glob("*-en.html")):
+    for out in sorted((PD / "reader").glob("*-en.html")) + sorted((PD / "ai-collab").glob("*-en.html")) + sorted((PD / "translations").glob("*-en.html")):
         path = rel(out)
         text = out.read_text(encoding="utf-8")
         title, status, search = page_facts(text)
@@ -208,7 +209,7 @@ def resolve(page: str) -> str:
     p = ROOT / page
     if p.exists():
         return rel(p)
-    for d in ("pd/reader", "pd/translations"):
+    for d in ("pd/reader", "pd/ai-collab", "pd/translations"):
         if (ROOT / d / page).exists():
             return f"{d}/{page}"
     sys.exit(f"ERROR: {page} が見つからない")

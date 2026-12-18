@@ -41,7 +41,7 @@ const PATTERNS = [
 
 const files = process.argv.slice(2).length
   ? process.argv.slice(2)
-  : ['reader', 'translations'].filter(d => existsSync(d)).flatMap(d => readdirSync(d).filter(f => f.endsWith('.html')).map(f => join(d, f)));
+  : ['reader', 'ai-collab', 'translations'].filter(d => existsSync(d)).flatMap(d => readdirSync(d).filter(f => f.endsWith('.html')).map(f => join(d, f)));
 
 let hits = 0;
 for (const f of files) {

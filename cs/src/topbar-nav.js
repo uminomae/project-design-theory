@@ -13,6 +13,11 @@ function syncTopbarHeight() {
  * Auto-close nav when a link is tapped (collapsed state).
  */
 export function initMobileNavAutoCollapse() {
+    // 上の帯は 2026-12-18 に題の欄だけになった（三本線とリンクの列は無い。pd/docs/DESIGN-RULES.md §17a）。
+    // 高さは列が無くても測り、題の字の読み込みや折り返しで変わったら合わせる
+    syncTopbarHeight();
+    const topbarEl = document.getElementById('kesson-topbar');
+    if (topbarEl && 'ResizeObserver' in window) new ResizeObserver(syncTopbarHeight).observe(topbarEl);
     const nav = document.getElementById('kessonTopbarNav');
     if (!nav) return;
 

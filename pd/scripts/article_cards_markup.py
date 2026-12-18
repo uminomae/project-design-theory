@@ -22,7 +22,7 @@ import sys
 from pathlib import Path
 
 PD = Path(__file__).resolve().parents[1]
-READER = PD / "reader"
+READER = PD / "ai-collab"  # ノート集とノートの置き場（2026-12-18 に reader/ から移した）
 DATA = PD / "knowledge/research/reader-shelves/ai-collab-articles.json"
 SITE = "https://uminomae.github.io/project-design-theory/"
 
@@ -153,6 +153,8 @@ def cards_html(lang: str) -> str:
     cat_buttons = "".join(
         f'<button type="button" class="ac-chip" data-ac-cat="{e(c["id"])}" aria-pressed="false">{e(c[lang])}</button>'
         for c in data["categories"]
+        # その言語の棚に記事の無いカテゴリは、ボタンを出さない（英語版の無い記事だけのカテゴリ・2026-12-18）
+        if any(c["id"] in it["cats"] for it in its)
     )
     controls = (
         f'<form class="ac-controls" role="search" aria-label="{e(L["controls"])}" data-ac-controls hidden>'
