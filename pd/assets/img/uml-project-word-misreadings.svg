@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="20" width="560" height="70" rx="6" fill="#fffbea" stroke="#334155" stroke-width="2"/>
+<text x="300" y="50" font-size="17" text-anchor="middle" fill="#0f172a">{定義をそろえても、同じ語を違うものとして受け取ることがある}</text>
+<text x="300" y="76" font-size="14" text-anchor="middle" fill="#64748b">使う前の制約</text>
+<rect x="20" y="110" width="560" height="130" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="300" y="138" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">問いごとに見るもの（表の列）</text>
+<text x="36" y="172" font-size="15" text-anchor="start" fill="#0f172a">・こう受け取ることもあれば</text>
+<text x="36" y="202" font-size="15" text-anchor="start" fill="#0f172a">・こう受け取ることもある</text>
+<text x="36" y="232" font-size="15" text-anchor="start" fill="#0f172a">・ずれる所</text>
+<path d="M580,55 L640,45" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="640" y="20" width="540" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="910" y="52" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">«interface» プロジェクトの語の定義</text>
+<rect x="640" y="90" width="265" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="772.5" y="114" font-size="15" text-anchor="middle" fill="#0f172a">プロジェクト</text>
+<rect x="915" y="90" width="265" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="1047.5" y="114" font-size="15" text-anchor="middle" fill="#0f172a">プロジェクトの成果</text>
+<rect x="640" y="134" width="265" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="772.5" y="158" font-size="15" text-anchor="middle" fill="#0f172a">プロジェクトマネジメント</text>
+<rect x="915" y="134" width="265" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="1047.5" y="158" font-size="15" text-anchor="middle" fill="#0f172a">進め方</text>
+<rect x="640" y="178" width="265" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="772.5" y="202" font-size="15" text-anchor="middle" fill="#0f172a">計画</text>
+<rect x="915" y="178" width="265" height="36" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+<text x="1047.5" y="202" font-size="15" text-anchor="middle" fill="#0f172a">デザイン（構想を含む）</text>
+<text x="910" y="252" font-size="14" text-anchor="middle" fill="#64748b">確かめる場合 6：ページの表から</text>
+</svg>

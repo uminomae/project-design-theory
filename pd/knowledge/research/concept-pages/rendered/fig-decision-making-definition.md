@@ -61,7 +61,7 @@
 <text x="612" y="508" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 面</text>
 <line x1="12" y1="516" x2="1035.0" y2="516" stroke="#334155" stroke-width="2"/>
 <line x1="165.0" y1="516" x2="165.0" y2="550" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="#合理的に選ぶとはどういうことか" aria-label="「選ぶ」の章へ"><title>「選ぶ」の章へ</title>
+<a class="uml-link" href="#言い表し方で選ぶものが変わる" aria-label="「選ぶ」の章へ"><title>「選ぶ」の章へ</title>
 <rect x="35.0" y="550" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="165.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">選ぶ</text>
 </a>

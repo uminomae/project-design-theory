@@ -1,0 +1,26 @@
+# 知識の境目とは
+
+<!-- 工事中（2026-12-19）。reader/knowledge-boundaries.html に組み立てる（noindex）。種類は外部ライブラリ（ext-lib）。概論（susumekata）の畳み「ほかの論者は、すれ違いをどう書いてきたか」から、この論の段を言葉を変えずに移した。 -->
+
+<div class="reader-lead glow-card" id="knowledge-boundaries-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>経営学者のカーライルは、組織の中で知識が受け渡される境目を、込み入り方の違う三つに分けました。このページは、その分け方と、境目ごとの当たり方を、原典から短く並べます。</p>
+</div>
+<!--UML:class 知識の境目-->
+
+<!--FIGURE:knowledge-boundaries-definition-->
+
+## カーライルは、知識の境目をどう分けたか
+
+<!--OPEN-->
+
+**カーライル**<br>組織の知識の境目を、込み入り方の違う三つに分けています（統語の境目、意味の境目、実用の境目）。込み入るにつれて、要る共通の知識も、共通の言葉、共通の意味、共通の利害と重くなり、知識を移す、訳す、作り変える、という当たり方を対応させます。条件が安定している境目なら、共通の言葉で、関わる人どうしの違いと依存を扱えます。新しさが出ると、共通の言葉はなお要るが、今の言葉ではもう足りない、と書き、境目にあるのは意味の違いだけでなく利害の違いでもある、とも書いています。利害が違う境目に、知識を移すやり方で当たると、食い違いと硬直が起きる、としています（2004 年、pp.5–7）。
+
+出典：Carlile, P. R. (2004). [The Dynamics of Firm Knowledge and Competitive Advantage: A Framework and Case Example](https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/oklc6/papers/carlile.pdf)（学会の発表原稿。原稿の日付は 2004 年 12 月 16 日で、2005 年 3 月 17〜19 日の第 6 回 OKLC〔[会議の記録](https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/oklc6/)〕で発表。本文で確認。pp.5–7）。
+
+原文：「a common language is still required, but the current one is no longer sufficient」「not simply differences in meaning, but differences in interests as well」（Carlile 2004）
+
+## このページについて
+
+<!--OPEN-->
+
+このページは、プロジェクトデザイン概論から言葉を変えずに移した段でできています（2026-12-19）。並びと章の頭の文は、まだ整えていません。立場の違う人のあいだのすれ違いが、プロジェクトの話にどう関わるかは「[プロジェクトデザイン概論](susumekata.html#ps-words)」にあります。文責は Claude です。

@@ -66,7 +66,7 @@
 <line x1="12" y1="616" x2="890.0" y2="616" stroke="#334155" stroke-width="2"/>
 <line x1="12" y1="516" x2="12" y2="616" stroke="#334155" stroke-width="2"/>
 <line x1="310.0" y1="616" x2="310.0" y2="650" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="#よりよく生きたいという欲望の裏森田正馬" aria-label="「森田」の章へ"><title>「森田」の章へ</title>
+<a class="uml-link" href="#並べて見ると" aria-label="「森田」の章へ"><title>「森田」の章へ</title>
 <rect x="180.0" y="650" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="310.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">森田</text>
 </a>

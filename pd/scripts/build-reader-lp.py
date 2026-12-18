@@ -667,6 +667,41 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトデザインとは（工事中・noindex）。概論から分けた部品（2026-12-19）
+        ROOT / "knowledge/research/what-is-project-design/READER-what-is-project-design.md",
+        ROOT / "scripts/reader-what-is-project-design-template.html",
+        ROOT / "reader/what-is-project-design.html",
+        "flow",
+    ),
+    (
+        # プロジェクトの語は、どこで取り違えられるか（工事中・noindex）。概論から分けた部品（2026-12-19）
+        ROOT / "knowledge/research/project-word-misreadings/READER-project-word-misreadings.md",
+        ROOT / "scripts/reader-project-word-misreadings-template.html",
+        ROOT / "reader/project-word-misreadings.html",
+        "flow",
+    ),
+    (
+        # 知識の境目とは（工事中・noindex）。概論から分けた部品（2026-12-19）
+        ROOT / "knowledge/research/knowledge-boundaries/READER-knowledge-boundaries.md",
+        ROOT / "scripts/reader-knowledge-boundaries-template.html",
+        ROOT / "reader/knowledge-boundaries.html",
+        "flow",
+    ),
+    (
+        # 境界物とは（工事中・noindex）。概論から分けた部品（2026-12-19）
+        ROOT / "knowledge/research/boundary-objects/READER-boundary-objects.md",
+        ROOT / "scripts/reader-boundary-objects-template.html",
+        ROOT / "reader/boundary-objects.html",
+        "flow",
+    ),
+    (
+        # 何が失われないかを先に伝える（工事中・noindex）。概論から分けた部品（2026-12-19）
+        ROOT / "knowledge/research/loss-first/READER-loss-first.md",
+        ROOT / "scripts/reader-loss-first-template.html",
+        ROOT / "reader/loss-first.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/susumekata/READER-susumekata.md",
         ROOT / "scripts/reader-susumekata-template.html",
         ROOT / "reader/susumekata.html",

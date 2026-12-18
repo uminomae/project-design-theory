@@ -34,7 +34,7 @@
 <rect class="uml-link__hit" x="398.0" y="264" width="404" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="410.0" y="288" font-size="19" text-anchor="start" fill="#0f172a">違和感：反射的に処理せず、問いとして保つ</text>
 </a>
-<a class="uml-link" href="#抱えておくことを支えるもの" aria-label="性質「支え」の章へ"><title>性質「支え」の章へ</title>
+<a class="uml-link" href="#抱持を一旦どう定義するか" aria-label="性質「支え」の章へ"><title>性質「支え」の章へ</title>
 <rect class="uml-link__hit" x="398.0" y="298" width="404" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="410.0" y="322" font-size="19" text-anchor="start" fill="#0f172a">支え：環境や関係と精神性</text>
 </a>
