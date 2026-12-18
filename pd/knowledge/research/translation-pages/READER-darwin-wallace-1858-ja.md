@@ -1,5 +1,10 @@
 # ダーウィンとウォレスのリンネ協会の論文（1858）を、日本語で読む
 
+<div class="reader-lead glow-card" id="dw-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、変種と種は自然の選択によって続いていく、という考えを、ダーウィンとウォレスが別々に書いて 1858 年にリンネ協会で読まれた論文を、Claude が段ごとに日本語に訳しています。</p>
+<p>骨格：ライエルとフッカーの送り状から読み始め、ダーウィンの 1844 年の原稿の抜き、グレイへの手紙の要約、ウォレスの論文へと、訳と原文を段ごとに並べて進みます。</p>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">これは何か</span>チャールズ・ダーウィン（Charles Darwin・1809–1882）とアルフレッド・ラッセル・ウォレス（Alfred Russel Wallace・1823–1913）の論文「On the Tendency of Species to form Varieties; and on the Perpetuation of Varieties and Species by Natural Means of Selection（種が変種をつくる傾向について、また自然の選択の手段による変種と種の存続について）」の全文を、段ごとに日本語に訳したページです。1858 年 7 月 1 日にリンネ協会で読まれ、同じ年に協会の雑誌に載りました。ライエルとフッカーの送り状、ダーウィンの 1844 年の未刊の原稿からの抜き、ダーウィンがエイサ・グレイに宛てた 1857 年の手紙の要約、ウォレスの論文（末尾に「テルナテにて、1858 年 2 月」とある）の四つから成ります。二人が互いに知らずに同じ考えに至ったことを、送り状が述べています。パースは「進化的な愛」（1893）の ¶58 で、大きな発見が独立に、ほぼ同時に起こる例として、この発表を挙げました。</p>
