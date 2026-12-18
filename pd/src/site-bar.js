@@ -1,0 +1,197 @@
+// site-bar.js — 頭の部品（右上の サイト内を探す・Claude に質問する・☰ Menu・JA/EN）を、HOME と同じ並びと形で置く（2026-12-18）。
+// 決まりは docs/DESIGN-RULES.md §17a「頭の部品」。形は styles/site-bar.css。HOME は index.html の静的な HTML と app.js が受け持ち、このファイルは読まない。
+// ページの側：
+//   - 読み物・訳（雛形の .top-bar を持つ）：reader-menu.js がこのファイルを読む。雛形の .top-bar を整えて使う
+//   - .top-bar の無いページ：<script type="module" src="…/src/site-bar.js"> を置けば、ここで作る
+//   - JA/EN：ページが .top-bar の中に .lang-toggle を持っていれば、それを右端に置く。持たないページは出さない（英語版の無いページ）
+//     ページの中で言語を替えるページ（cs・as・ks のトップ・ks の読み物）は、<html data-site-bar-lang="query"> を付けると
+//     JA/EN のボタンを作り、押すと ?lang= を付け替えて読み直す
+// 項目の正本は site-data.mjs の getMenuItems。描画と開閉は ui/menu.js。
+import { getMenuItems, TRANSLATIONS } from './content/site-data.mjs';
+import { createMenuController, renderSiteMenu } from './ui/menu.js';
+import { mountAskPage } from './ask-page.js';
+import { createSiteFind } from './ui/site-find.js';
+
+const lang = () => (document.documentElement.lang || 'ja').slice(0, 2) === 'en' ? 'en' : 'ja';
+const t = (key) => (TRANSLATIONS[lang()] ?? TRANSLATIONS.ja)[key] ?? TRANSLATIONS.ja[key] ?? '';
+
+const MENU_ICON = '<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 5h14M3 10h14M3 15h14"/></svg>';
+const FIND_ICON = '<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="5"/><path d="m12.3 12.3 4.2 4.2"/></svg>';
+const CLOSE_ICON = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>';
+
+function ensureStyle(name) {
+    if (document.querySelector(`link[data-site-bar-style="${name}"]`)) return;
+    // pd の読み物は src/style.css が site-bar.css を読む。読まないページ（cs・as・ks）だけ足す
+    if (name === 'site-bar' && getComputedStyle(document.documentElement).getPropertyValue('--glass-border-soft').trim()) return;
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = new URL(`./styles/${name}.css`, import.meta.url).href;
+    link.dataset.siteBarStyle = name;
+    document.head.append(link);
+}
+
+function ensureBar() {
+    let bar = document.querySelector('.top-bar');
+    if (!bar) {
+        bar = document.createElement('div');
+        bar.className = 'top-bar';
+        bar.setAttribute('role', 'group');
+        document.body.prepend(bar);
+    }
+    bar.classList.add('site-bar', 'site-bar--plate');
+    bar.setAttribute('aria-label', t('controls.topBarAria') || 'サイト操作');
+
+    let toggle = bar.querySelector('[data-menu-toggle]');
+    if (!toggle) {
+        toggle = document.createElement('button');
+        toggle.type = 'button';
+        toggle.className = 'menu-toggle';
+        toggle.setAttribute('data-menu-toggle', '');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-controls', 'site-menu');
+        bar.append(toggle);
+    }
+    toggle.innerHTML = MENU_ICON;
+    toggle.setAttribute('aria-label', t('controls.siteMenu'));
+
+    let menu = document.getElementById('site-menu');
+    if (!menu) {
+        menu = document.createElement('nav');
+        menu.className = 'site-menu';
+        menu.id = 'site-menu';
+        menu.setAttribute('aria-label', 'Site menu');
+        bar.after(menu);
+    }
+    return { bar, toggle, menu };
+}
+
+function mountLang(bar) {
+    let langToggle = bar.querySelector('.lang-toggle');
+    if (!langToggle && document.documentElement.dataset.siteBarLang === 'query') {
+        langToggle = document.createElement('div');
+        langToggle.className = 'lang-toggle';
+        langToggle.innerHTML = ['ja', 'en'].map((code) => `<button type="button" data-site-bar-lang="${code}" lang="${code}">${code.toUpperCase()}</button>`).join('');
+        const sync = () => langToggle.querySelectorAll('button').forEach((b) => {
+            const on = b.dataset.siteBarLang === lang();
+            b.classList.toggle('active', on);
+            b.setAttribute('aria-pressed', String(on));
+        });
+        sync();
+        new MutationObserver(sync).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+        langToggle.addEventListener('click', (event) => {
+            const b = event.target.closest('[data-site-bar-lang]');
+            if (!b || b.dataset.siteBarLang === lang()) return;
+            const url = new URL(location.href);
+            if (b.dataset.siteBarLang === 'en') url.searchParams.set('lang', 'en');
+            else url.searchParams.delete('lang');
+            location.href = url.href;
+        });
+    }
+    if (!langToggle) return;
+    langToggle.setAttribute('aria-label', t('controls.languageAria') || '言語切替');
+    bar.append(langToggle); // 右端
+}
+
+function mountMenu({ toggle, menu }) {
+    renderSiteMenu({
+        menuElement: menu,
+        items: getMenuItems({ currentSite: document.documentElement.dataset.siteBarSite || 'home', context: 'reader' }),
+        knowledgeEntries: {},
+        translate: t,
+        lang: lang(),
+        // src/ の一つ上。深い階層のページから開いても同じサイトの根を指す
+        siteRoot: new URL('../', import.meta.url).pathname,
+    });
+    const controller = createMenuController({ menuElement: menu, toggleButton: toggle });
+    toggle.addEventListener('click', (event) => {
+        event.stopPropagation();
+        controller.toggle();
+    });
+    document.addEventListener('click', (event) => {
+        if (controller.isOpen() && !event.target.closest('#site-menu')) controller.close();
+    });
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && controller.isOpen()) {
+            controller.close();
+            toggle.focus();
+        }
+    });
+}
+
+// サイト内を探す。窓は <dialog>（Esc で閉じ、開いている間は外を押せない）。中の欄と結果は HOME と同じ（ui/site-find.js）
+let findDialog = null;
+let findApi = null;
+let findOpener = null;
+
+function buildFindDialog() {
+    const d = document.createElement('dialog');
+    d.className = 'ask-page site-find-dialog';
+    d.setAttribute('aria-labelledby', 'site-find-title');
+    d.innerHTML = `
+        <div class="ask-page__form">
+            <div class="ask-page__head">
+                <h2 id="site-find-title" class="ask-page__title">${t('find.label')}</h2>
+                <button type="button" class="ask-page__close" data-find-close aria-label="${t('modal.close')}">${CLOSE_ICON}</button>
+            </div>
+            <div class="site-find" data-site-find role="search">
+                <div class="ask-page__row">
+                    <input id="site-find-q" class="ask-page__input" data-site-find-input type="search" autocomplete="off" spellcheck="false" aria-label="${t('find.input')}" aria-describedby="site-find-note site-find-status" aria-controls="site-find-results">
+                </div>
+                <p id="site-find-note" class="ask-page__account">${t('find.note')}</p>
+                <p id="site-find-status" class="site-find__status" data-site-find-status role="status" aria-live="polite"></p>
+                <ul id="site-find-results" class="site-find__results" data-site-find-results aria-label="${t('find.results')}" hidden></ul>
+            </div>
+        </div>`;
+    document.body.append(d);
+    d.querySelector('[data-find-close]').addEventListener('click', () => d.close());
+    // Esc で閉じる（探す欄は type="search" で、ブラウザが一回目の Esc を字の消去に使うため、窓の側で受ける）
+    d.addEventListener('keydown', (event) => {
+        if (event.key !== 'Escape') return;
+        event.preventDefault();
+        event.stopPropagation();
+        d.close();
+    });
+    d.addEventListener('click', (event) => { if (event.target === d) d.close(); });
+    d.addEventListener('close', () => { if (findOpener && findOpener.isConnected) findOpener.focus(); });
+    findApi = createSiteFind({ root: d });
+    return d;
+}
+
+function mountFind(bar) {
+    if (bar.querySelector('.site-find__trigger')) return;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'ask-claude__trigger site-find__trigger';
+    b.setAttribute('aria-haspopup', 'dialog');
+    b.innerHTML = `${FIND_ICON}<span class="ask-claude__label">${t('find.open')}</span>`;
+    b.title = t('find.open');
+    b.addEventListener('click', (event) => {
+        event.stopPropagation();
+        findOpener = b;
+        if (!findDialog || !findDialog.isConnected) findDialog = buildFindDialog();
+        findDialog.showModal();
+        findApi?.refresh?.();
+        findDialog.querySelector('[data-site-find-input]').focus();
+    });
+    bar.prepend(b);
+}
+
+function mount() {
+    if (document.documentElement.dataset.siteBarMounted) return;
+    document.documentElement.dataset.siteBarMounted = '1';
+    ensureStyle('site-bar');
+    const parts = ensureBar();
+    mountMenu(parts);
+    mountAskPage(); // Menu の左に「Claude に質問する」（もう置いてあれば何もしない）
+    // 並び：探す・Claude・☰・JA/EN
+    const ask = parts.bar.querySelector('.ask-page__trigger');
+    if (ask) parts.toggle.before(ask);
+    if (!document.documentElement.hasAttribute('data-site-bar-nofind')) mountFind(parts.bar);
+    mountLang(parts.bar);
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mount, { once: true });
+} else {
+    mount();
+}

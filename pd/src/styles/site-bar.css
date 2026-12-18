@@ -1,0 +1,152 @@
+/* 頭の部品（右上の サイト内を探す・Claude に質問する・☰ Menu・JA/EN）。HOME と全ページで同じ形にする（2026-12-18）。
+   正本は HOME の頭。部品の置き方は src/site-bar.js（HOME は index.html の静的な HTML に .site-bar を付ける）。
+   決まりは docs/DESIGN-RULES.md §17a「頭の部品」。
+   - 大きさ：JA/EN は layout.css の .lang-toggle のまま（押せる高さ 44px・字 1rem）。☰ は 46×44 の丸。
+   - 探す・Claude：地の無い字（狭い幅は虫眼鏡・吹き出しだけ。名前は読み上げに残す）。押せる高さは 44px。
+   - 本文の上に重なるページ（HOME 以外）：四つの後ろに淡い地を一枚敷く（.site-bar--plate）。
+   .top-bar の置き場（右上・fixed）・.menu-toggle・.lang-toggle・.site-menu の形は layout.css と responsive.css。 */
+
+.site-bar .ask-claude__trigger {
+    gap: 0.26rem;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding-inline: 0.25rem;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: var(--mid);
+    font-family: var(--sans);
+    font-size: 0.73rem;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.site-bar .ask-claude__trigger:is(:hover, :focus-visible) {
+    color: var(--ink);
+    background: transparent;
+}
+
+.site-bar .ask-claude__trigger:focus-visible {
+    outline: 1px solid currentColor;
+    outline-offset: -5px;
+}
+
+.site-bar .ask-claude__trigger svg {
+    width: 1rem;
+    height: 1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.25;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* ☰ の丸（Menu）。読み上げの名は「サイトメニュー」（controls.siteMenu） */
+.site-bar [data-menu-toggle] {
+    width: 46px;
+    min-height: 44px;
+    justify-content: center;
+    padding-inline: 0;
+    color: var(--ink);
+}
+
+.site-bar [data-menu-toggle] svg {
+    width: 19px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.25;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    pointer-events: none;
+}
+
+.site-bar [data-menu-toggle]:focus-visible {
+    outline: 2px solid var(--navy);
+    outline-offset: 2px;
+}
+
+/* 本文の上に重なるページの、四つの後ろの淡い地 */
+.site-bar--plate {
+    padding: 0 0 0 0.5rem;
+    border: 1px solid var(--glass-border-soft);
+    border-radius: 2rem;
+    background: rgba(255, 255, 255, 0.82);
+    box-shadow: var(--glass-shadow);
+}
+
+.site-bar--plate .menu-toggle,
+.site-bar--plate .lang-toggle {
+    border-color: transparent;
+    box-shadow: none;
+}
+
+/* 中くらいの幅では、サイト内を探すは虫眼鏡だけ */
+@media (min-width: 741px) and (max-width: 1100px) {
+    .site-bar .site-find__trigger .ask-claude__label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        clip-path: inset(50%);
+        overflow: hidden;
+    }
+}
+
+/* 狭い幅では、探す・Claude は虫眼鏡・吹き出しだけ（名前は読み上げに残す） */
+@media (max-width: 740px) {
+    .site-bar {
+        gap: 0.25rem;
+    }
+
+    .site-bar .ask-claude__label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        clip-path: inset(50%);
+        overflow: hidden;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-bar {
+        gap: 2px;
+    }
+
+    .site-bar .ask-claude__trigger {
+        min-width: 32px;
+    }
+
+    /* 題の i と重ならないよう、JA/EN は左右の余白だけ詰める（高さ 44px・字 1rem は変えない） */
+    .site-bar .lang-toggle a,
+    .site-bar .lang-toggle button {
+        padding-inline: 0.7rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .site-bar {
+        right: 10px;
+    }
+
+    .site-bar .ask-claude__trigger {
+        min-width: 30px;
+    }
+
+}
+
+/* サイト内を探すの窓（HOME 以外。<dialog>。窓の形は ask-page.css の .ask-page を受ける） */
+.site-find-dialog .site-find__results {
+    max-height: min(60vh, 32rem);
+    overflow-y: auto;
+}
+
+/* Menu の欄は頭（JA/EN の高さ 54px と地の枠）の下から出す */
+.site-bar ~ .site-menu {
+    top: calc(1.5rem + 3.75rem);
+}
+
+@media (max-width: 768px) {
+    .site-bar ~ .site-menu {
+        top: calc(1rem + 3.75rem);
+    }
+}

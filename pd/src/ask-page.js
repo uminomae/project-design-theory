@@ -135,7 +135,7 @@ function makeTrigger(extraClass) {
     b.type = 'button';
     b.className = `ask-page__trigger ${extraClass}`.trim();
     b.setAttribute('aria-haspopup', 'dialog');
-    b.innerHTML = `${ICON}<span class="ask-page__label"></span>`;
+    b.innerHTML = `${ICON}<span class="ask-page__label ask-claude__label"></span>`;
     const label = () => {
         b.querySelector('.ask-page__label').textContent = t('search.open');
         b.title = t('askPage.label');
@@ -156,7 +156,8 @@ export function mountAskPage() {
     const navToggler = document.querySelector('#kesson-topbar .navbar-toggler');
     const wikiNav = document.querySelector('.pd-top-nav');
     if (readerMenu) {
-        readerMenu.before(makeTrigger('menu-toggle ask-page__trigger--reader'));
+        // 頭の部品（site-bar.js）の中では、HOME と同じ地の無い字（.ask-claude__trigger）にする（2026-12-18）
+        readerMenu.before(makeTrigger('ask-claude__trigger ask-page__trigger--bar'));
     } else if (navToggler) {
         navToggler.before(makeTrigger('ask-page__trigger--navbar'));
     } else if (wikiNav) {

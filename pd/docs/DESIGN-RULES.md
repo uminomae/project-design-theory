@@ -429,7 +429,7 @@ HOME の「Claude に質問する」（サイト全体への問い・`src/ui/sit
 | 要素 | 決まり | 実装 |
 |------|--------|------|
 | ボタン | 吹き出しと「Claude に質問する」。狭い幅（600px 以下）は吹き出しだけにし、名前は読み上げと title で伝える。窓を開くだけなので ↗ を付けない | `src/ask-page.js`・`src/styles/ask-page.css` |
-| 見た目 | 隣の Menu と同じ形を受ける。読み物と訳は `.menu-toggle`（Love駆動開発の暗い札も同じ）、cs・as・ks は上の帯の字の色（`--cs`・`--as`・`--ks-topbar-link-color`）の細い枠の丸、wiki は Quartz の Menu の丸 | `ask-page.css` |
+| 見た目 | HOME と同じ地の無い字（§17a。2026-12-18 に「隣の Menu と同じ形」から「Menu と同じ並びに置く」へ改めた）。wiki だけは Quartz の Menu の丸 | `site-bar.css`・`ask-page.css` |
 | 置き場 | 読み物と訳：右上の Menu の左。cs・as・ks のトップ：狭い幅（1199px 以下）は三本線の左、広い幅は帯の右端。wiki：Menu の右（Quartz は Menu を左に置くため）。狭い幅の cs・as・ks は題の欄を縮めて帯を一段に保つ | `mountAskPage()` |
 | 窓 | `<dialog>`。題「このページについて、Claude に質問する」・このページの題・入力欄・「Claude で聞く ↗」・アカウントの一文・仕組みの ?・claude.ai の欄に入る文の見本（打つたびに変わる）。色と字は窓の中で決め、どのページでも白い地に濃い字 | 同上 |
 | 渡す文 | このページの題と公開の URL（手元で開いても公開の URL。章の `#` と窓のクエリは落とし、`?lang=` だけ残す）を主にし、足りなければ `llms.txt` からほかのページも読んでよい、とする。空のまま押すと、要点と読む前に知っておくとよいことを聞く。入力欄の薄い字は、その空のときの問いを短く示す（「このページの要点は？」。前置きを付けず、320px で切れない長さ）。問いは 400 字で切る | `buildPagePrompt()` |
@@ -443,3 +443,20 @@ HOME の「Claude に質問する」（サイト全体への問い・`src/ui/sit
 - cs・as・ks のトップ：ページの html に `ask-page.js` の `<script type="module">` を置く。CSS は JS が読み込む。
 - wiki：Quartz の部品 `ProjectDesignTopNav.tsx` が、wiki の一つ上の根から `src/ask-page.js` を読み、頁を移るたびに置く。
 - Menu の無いページ（cs の読み物・原典の台帳、ks の読み物）には、まだ置いていない。置くなら、先に Menu をどう置くかを決める。
+
+## 17a. 頭の部品（`.site-bar`・2026-12-18）
+
+右上の四つ（サイト内を探す・Claude に質問する・☰ Menu・JA/EN）を、HOME と全ページで同じ並びと形にした。形は pjdhiro が判断のページで選んだ（大きさは読み物の大きい形、Menu は ☰ の丸、探すと Claude は HOME の地の無い字）。
+
+| 要素 | 決まり | 実装 |
+|------|--------|------|
+| 並び | 左から 探す・Claude・☰・JA/EN。wiki だけは Quartz が Menu を左に置くので Menu・Claude（§17） | `src/site-bar.js` |
+| 大きさ | JA/EN は `.lang-toggle` のまま（押せる高さ 44px・字 1rem・PC で 112×54）。600px 以下は左右の余白だけ詰める。☰ は 46×44 の丸。探す・Claude は押せる高さ 44px | `src/styles/site-bar.css`・`layout.css` |
+| 探す・Claude | 地の無い字と印。740px 以下は印だけにし、名前は読み上げに残す。探すは 741〜1100px も印だけ | 同上 |
+| 地 | 本文の上に重なるページ（HOME 以外）は、四つの後ろに淡い地を一枚敷く（`.site-bar--plate`） | 同上 |
+| Menu の中身 | `site-data.mjs` の `getMenuItems` の一つ。スライドの項目は HOME だけ（窓が HOME にしか無い） | 同上 |
+| JA/EN | 英語版のあるページだけ。別のファイルの対は雛形の `.lang-toggle` のリンク、ページの中で言語を替えるページは `<html data-site-bar-lang="query">`（`?lang=en` を付け替える） | 同上 |
+| サイト内を探す | wiki を除く全ページ（wiki は Quartz の検索）。HOME は `#find-modal`、ほかは `<dialog>`。中は `ui/site-find.js` | 同上 |
+| JavaScript の無い画面 | 働かないボタンを出さない | HOME は `<noscript>`、ほかは JS が作る |
+
+どこから入るか：HOME は `index.html` の静的な HTML に `.site-bar` を付ける（動きは `app.js`）。読み物と訳は `reader-menu.js` が `site-bar.js` を読み、雛形の `.top-bar` を整えて使う。`.top-bar` の無いページは `site-bar.js` の `<script type="module">` を置けば作る。
