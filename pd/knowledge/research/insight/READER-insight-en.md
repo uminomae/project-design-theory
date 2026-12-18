@@ -2,7 +2,7 @@
 <!--English edition of READER-insight.md, translated by Claude (2026-12-18). The UML marks and the definition figure stay on the Japanese page only. Links to pages without an English edition point to the Japanese page and say (in Japanese). When the Japanese page changes, change this page in the same piece of work.-->
 
 <div class="reader-lead glow-card" id="is-gist"><span class="reader-lead__label">In short</span>
-<p>This is a concept page that defines the word insight. This site layers many theories and AI answers, and points to where the core of the shape might be. It calls that pointing insight.</p>
+<p>This is a concept page that defines the word insight. This site layers many theories and AI answers, and tries to see whether AI can be prompted toward insight. It is the current way, still being worked out by trial and error.</p>
 <p>This page sets out, from the original sources Claude read, what insight has been said to be. It then places this site's use of the word as a provisional definition.</p>
 </div>
 
@@ -23,7 +23,7 @@
 |---|---|
 | This page's provisional definition | A way of pointing to a place that cannot be put into words. It is not stated as final, and is placed provisionally |
 | How it has been described | In Japanese dictionaries, seeing through to the essence of things or to what lies deep within them. In psychology, a solution that appears when the structure of the whole situation is grasped, without trial and error. In psychotherapy, becoming aware of the sources underlying one's own or others' reactions |
-| This page's viewpoint | This site uses the word when it layers many theories and AI answers as sides, and points to the core of the shape |
+| This page's viewpoint | This site layers many theories and AI answers as sides, and is working out by trial and error whether AI can be prompted toward insight |
 
 </div>
 
@@ -116,8 +116,8 @@ Applying it is on hold. Whether insight can be seen as a process in one of the f
 
 <a id="is-in-site"></a>This site uses the word insight in the following places.
 
-- [An AI sounding board for research](ai-kabeuchi-en.html#kb-insight): when theories and AI answers are layered as sides, places come out where one can point and ask whether the core of the shape might be here. Pointing to one place in that way is called insight.
-- [三つの軸で照らすとは](three-axes.html) (What is illuminating with three axes; in Japanese): a way of choosing the sides to layer as three that are as far from one another as possible, and pointing to where the three pull on one another. It is one way of choosing sides when the word insight is used.
+- [An AI sounding board for research](ai-kabeuchi-en.html#kb-insight): when theories and AI answers are layered as sides, places sometimes come out where one can point and ask whether the core of the shape might be here. It is the current way of working out, by trial and error, whether AI can be prompted toward insight.
+- [三つの軸で照らすとは](three-axes.html) (What is illuminating with three axes; in Japanese): a way of choosing the sides to layer as three that are as far from one another as possible, and pointing to where the three pull on one another. It is one way of choosing sides when trying whether insight can be prompted.
 
 ## How it may be received at different stages of development
 

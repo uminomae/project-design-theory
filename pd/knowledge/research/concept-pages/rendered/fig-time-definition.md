@@ -4,6 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「時間」
 - 性質（属性）：「時刻と時間」「今」「向き」「素朴な見方」
+- つながり（関連）：「意思決定」
 - 制約：「定義が一つにまとまっていると読まない」
 - 下位の組（言い方）：「アリストテレス」「アウグスティヌス」「道元」「ニュートン」「ライプニッツ」「カント」「ベルクソン」「ジェームズ」「アインシュタイン」「マクタガート」「エディントン」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -15,7 +16,7 @@
 <p class="fig-title"><b>時間のクラス図</b> <a class="info-i" href="#fig-time-definition-props" aria-label="時間のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-time-definition" data-zoom data-zoom-title="時間のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「時間」を一つのクラスとして描き、向きの二つの基準・一方向に流れる素朴な見方・時刻と時間の区別・幅のある今の四つの属性と、定義が一つにまとまっていると読まない制約の注を添えた図。下には、アリストテレスからエディントンまでの十一の言い方が並ぶ下位の組があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「時間」を一つのクラスとして描き、向きの二つの基準・一方向に流れる素朴な見方・時刻と時間の区別・幅のある今の四つの属性と、意思決定とのつながりの線と、定義が一つにまとまっていると読まない制約の注を添えた図。下には、アリストテレスからエディントンまでの十一の言い方が並ぶ下位の組があります。">
 <rect width="1200" height="760" fill="#ffffff"/>
 <rect x="410.0" y="110" width="380" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">時間</text>
@@ -28,6 +29,10 @@
 <text x="428.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">今：幅のある見かけの現在</text>
 <text x="428.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">向き：自分が向かうか、未来が来るか</text>
 <text x="428.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">素朴な見方：一方向に流れる</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">意思決定</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">時間の向きの上に決め方の木を置く</text>
+<polyline points="270,73.0 410.0,124" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>

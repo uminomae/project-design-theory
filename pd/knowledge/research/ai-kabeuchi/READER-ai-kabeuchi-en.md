@@ -23,7 +23,7 @@ AI can make mistakes, so why can an AI sounding board still be used to research 
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>pjdhiro gathers theories from many fields with AI and lines each one up as one side of the elephant. The view is that none of them is wrong, yet each is wrong somewhere.</p>
-<p>When the sides that have been lined up are layered, places come out where one can point and ask whether the core of the whole shape might be here. Insight, as this page uses the word, means roughly a way of pointing, like this, to a place that cannot be put into words.</p>
+<p>When the sides that have been lined up are layered, places sometimes come out where one can point and ask whether the core of the whole shape might be here. It is the current way of working out, by trial and error, whether AI can be prompted toward insight.</p>
 <p>Where each side misses is not left as it is. Two moves are made.</p>
 <ol class="reader-lead__list">
 <li>Cut it back against the original sources.</li>
@@ -95,7 +95,7 @@ Each paper, too, is one side of the elephant. So that this can be left to the re
 
 <!--OPEN-->
 
-<a id="kb-insight"></a>What is one doing when one layers sides to see the shape of the whole? Layering brings out places one can point to, asking whether the core of the shape might be here. This page speaks of insight as that way of pointing to a place that cannot be put into words. How the word insight has been described, and this site's provisional definition, are gathered on "[What Is Insight?](insight-en.html)".
+<a id="kb-insight"></a>What is one doing when one layers sides to see the shape of the whole? Layering sometimes brings out places one can point to, asking whether the core of the shape might be here. It is the current way of working out, by trial and error, whether AI can be prompted toward insight, which points to a place that cannot be put into words. How the word insight has been described, and this site's provisional definition, are gathered on "[What Is Insight?](insight-en.html)".
 
 The sides to layer are chosen to be as far from one another as possible. Layering only theories from nearby fields or the same era just thickens sides that face the same way, and the shape is slow to appear.
 
