@@ -17,20 +17,20 @@
 <figure class="glow-card reader-figure concept-figure" id="fig-good-self-destruction-definition" data-zoom data-zoom-title="良いの自滅のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="良いの自滅のクラス。性質は、何か（良いものを求める動きそのものが、逆の結果を招く）・多くに共通・止まりにくいわけ。下位の組「くり返される形」に、悪い側を切り離す・揺らぎや小さな衝突を取り除く・良さを的や数にして直に追う・今の良さを守り続ける・一人ひとりの良さが全体では逆に出る・規範として見張るほど逆が働く。信頼へ関連の線。制約は、形の分け方を閉じた分類と読まない、など三つ。">
 <rect width="1200" height="690" fill="#ffffff"/>
-<rect x="300.0" y="110" width="600" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="335.0" y="110" width="530" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">良いの自滅</text>
-<rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="375.0,70 375.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M367.0,94.0 L375.0,110 L383.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="318.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">何か：良いものを求める動きそのものが、逆の結果を招く</text>
-<text x="318.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">多くに共通：良い側だけを手もとに置こうとして、悪い側・揺らぎ・つながりを切り離す（考え）</text>
-<text x="318.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">止まりにくいわけ：良いを追うことが、追う本人には幸福に感じられる（かもしれない）</text>
+<rect x="335.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="410.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="410.0,70 410.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M402.0,94.0 L410.0,110 L418.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="420.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="335.0" y1="178" x2="865.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="353.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">何か：良いものを求める動きそのものが、逆の結果を招く</text>
+<text x="353.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">多くに共通：悪い側・揺らぎ・つながりを切る</text>
+<text x="353.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">止まりにくいわけ：追う本人には幸福に感じられる</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">信頼</text>
 <text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">理想化と信頼は、どう違うのか（本人の見方を置いた章）</text>
-<polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 335.0,124" fill="none" stroke="#334155" stroke-width="2"/>
 <polyline points="600,326 600.0,306.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,290 L608.0,306.0 L592.0,306.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="612" y="318" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} くり返される形</text>
 <line x1="12" y1="326" x2="1035.0" y2="326" stroke="#334155" stroke-width="2"/>
@@ -58,7 +58,7 @@
 <text x="36" y="584" font-size="17" text-anchor="start" fill="#0f172a">{良いものを求める動きと関わりなく起きた失敗を、良いの自滅と読まない}</text>
 <text x="36" y="616" font-size="17" text-anchor="start" fill="#0f172a">{形の分け方を、閉じた分類と読まない}</text>
 <text x="36" y="648" font-size="17" text-anchor="start" fill="#0f172a">{空想を捨てて、現実だけを見る話と読まない}</text>
-<polyline points="900.0,270 1192,270 1192,610.0 1180,610.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="865.0,270 1192,270 1192,610.0 1180,610.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>良いの自滅を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

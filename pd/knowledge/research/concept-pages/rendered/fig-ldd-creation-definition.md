@@ -24,10 +24,10 @@
 <text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <text x="318.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">段：場 → 波 → 縁 → 渦 → 束</text>
-<text x="318.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">定義の置き方：暫定。調べで見つかる特徴を組み込んで補強していく</text>
+<text x="318.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">定義の置き方：暫定。補強していく</text>
 <text x="318.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">海のたとえ：海 → 波 → 波間 → 渦 → 海流</text>
 <text x="886.0" y="276" font-size="14" text-anchor="end" fill="#334155">«たとえ»</text>
-<text x="318.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">問わないこと：何が渦を巻くまでの波を生み出しているのか（駆動源）</text>
+<text x="318.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">問わないこと：波を生むもの（駆動源）</text>
 <text x="318.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">言葉の位置：言葉や記号は、場の渦を指す一面の切り取り</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>

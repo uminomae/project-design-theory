@@ -15,7 +15,7 @@
 </ul>
 </div>
 <!--UML:class 知能-->
-<!--UML:attr いまの整理 | 狭い能力・広い能力・一般の能力の三つの層で並べる（CHC） | 教科書の事実-->
+<!--UML:attr いまの整理 | 三つの層（CHC） | 教科書の事実-->
 <!--UML:genset 分け方 | スピアマンの一般因子・流動性知能と結晶性知能・CHC の三つの層-->
 
 <!--FIGURE:intelligence-structure-definition-->

@@ -16,31 +16,31 @@
 <figure class="glow-card reader-figure concept-figure" id="fig-self-stage-circle-definition" data-zoom data-zoom-title="自他と認知の円のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 578" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="自他と認知の円のクラス。性質は、置くもの（能動・受動・Falling）・能動と受動（自己の帯のまわりで向きが逆になる一対）・Falling の線（どの段階でも円の上から自己へ向かう）・横の軸・縦の軸。自我の発達段階（段階ごとの見え方をボタンで切り替える）と Falling（円の上から自己へ向かう線）への関連があり、制約は、3D の点群を実際の一人を測ったものと読まない・「自分で眺められるもの」を他者から見られる自分と読まない・段階を上下の優劣と読まない。">
 <rect width="1200" height="578" fill="#ffffff"/>
-<rect x="300.0" y="110" width="600" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="354.0" y="110" width="492" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自他と認知の円</text>
-<rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="375.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="375.0,70 375.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M367.0,94.0 L375.0,110 L383.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="318.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">置くもの：能動（すること）・受動（されること）・Falling（引かれてなってしまうこと）</text>
-<text x="318.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">能動と受動：自己の帯のまわりで向きが逆になる一対</text>
-<text x="318.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">Falling の線：対に入らず、どの段階でも円の上から自己へ向かう</text>
-<text x="318.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">横の軸：左が自分、右が自分以外</text>
-<text x="318.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">縦の軸：上が認知しづらい・内側・小さい、下が認知しやすい・外側・大きい</text>
+<rect x="354.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="429.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="429.0,70 429.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M421.0,94.0 L429.0,110 L437.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="439.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="354.0" y1="178" x2="846.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="372.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">置くもの：能動・受動・Falling</text>
+<text x="372.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">能動と受動：自己の帯のまわりで向きが逆になる一対</text>
+<text x="372.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">Falling の線：円の上から自己へ向かう</text>
+<text x="372.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">横の軸：左が自分、右が自分以外</text>
+<text x="372.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">縦の軸：上が認知しづらく、下がしやすい</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
 <text x="145" y="92" font-size="12" text-anchor="middle" fill="#334155">段階ごとの見え方を、ボタンで切り替える</text>
-<polyline points="270,73.0 300.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 354.0,124" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Falling</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">円の上から自己へ向かう線</text>
-<polyline points="270,165.0 300.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 354.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="438" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="472" font-size="17" text-anchor="start" fill="#0f172a">{3D の点群を、実際の一人を測ったものと読まない}</text>
 <text x="36" y="504" font-size="17" text-anchor="start" fill="#0f172a">{「自分で眺められるもの」を、他者から見られる自分と読まない}</text>
 <text x="36" y="536" font-size="17" text-anchor="start" fill="#0f172a">{段階を、上下の優劣と読まない}</text>
-<polyline points="900.0,338 1192,338 1192,498.0 1180,498.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="846.0,338 1192,338 1192,498.0 1180,498.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>自他と認知の円を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

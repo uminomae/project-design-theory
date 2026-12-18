@@ -27,7 +27,7 @@
 <text x="318.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">読み方：どれだけ回ったかの量</text>
 <text x="318.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">外角の和：一周すると一回転（360 度）</text>
 <text x="318.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">cos と sin：長さ 1 の棒を回した先の、横と縦の位置</text>
-<text x="318.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">一般角：360 度を超える角やマイナスの角も、回った量として扱う</text>
+<text x="318.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">一般角：360 度を超える角も回った量</text>
 <text x="318.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">弧度法：回った量を、半径 1 の円の上を進んだ道のりで測る</text>
 <text x="318.0" y="378" font-size="19" text-anchor="start" fill="#0f172a">加法定理：回して、また回すと、回った量が足される</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
