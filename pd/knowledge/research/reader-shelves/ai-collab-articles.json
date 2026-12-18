@@ -10,6 +10,11 @@
       "id": "ai-kabeuchi",
       "ja": "AI 壁打ち",
       "en": "AI as a sounding board"
+    },
+    {
+      "id": "log",
+      "ja": "ログ",
+      "en": "Log"
     }
   ],
   "articles": [
@@ -37,13 +42,13 @@
     {
       "ja": "site-history.html",
       "categories": [
-        "ai-collab"
+        "log"
       ]
     },
     {
       "ja": "site-history-2.html",
       "categories": [
-        "ai-collab"
+        "log"
       ]
     }
   ]

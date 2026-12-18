@@ -39,7 +39,7 @@
     <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="proc">
     <meta name="pd-dita-type" content="pdPractice">
-    <meta name="pd-dita-note" content="読む：pdPractice：「どの論も、象の一面として並べる」「外れた所を、どう扱うか」（原典に当たって削る・ずれを書き留める・自動の検査に移す）「AI がこのページを使うとき」がやり方。concept：「AI は、どんなふうに間違えるのか」「重ねて見えるものは、洞察」（因子分析のたとえ）「AI に、100% の正解を求めるとき」が理解のための説明。reference：「出典」。内側の topic：「AI は、どんなふうに間違えるのか」「重ねて見えるものは、洞察」を内側の concept、「出典」を内側の reference">
+    <meta name="pd-dita-note" content="読む：pdPractice：「どの論も、象の一面として並べる」「外れた所を、どう扱うか」（原典に当たって削る・ずれを書き留める・自動の検査に移す）「AI がこのページを使うとき」がやり方。concept：「AI は、どんなふうに間違えるのか」「重ねて見えるものは、洞察」（遠い面を重ねる。たとえは三つの軸で照らすとはへ）「AI に、100% の正解を求めるとき」が理解のための説明。reference：「出典」。内側の topic：「AI は、どんなふうに間違えるのか」「重ねて見えるものは、洞察」を内側の concept、「出典」を内側の reference">
     <meta name="pd-page-subject" content="pjdhiro-method">
     <title>AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る | プロジェクトデザイン</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html">
@@ -58,7 +58,7 @@
     <meta name="twitter:description" content="AI 壁打ちを、調べることや知ることに使う一例。どの論も AI の答えも、群盲象を評すように一面と見て、遠い面を重ね、そのあいだに全体の形を指し示す。たとえ 6 割ほどしか当たっていなくても、足場になる。外れた所は原典に当たって削り、判断のずれを書き留めて AI が毎回読む指示に入れる。pjdhiro のやり方を、一事例として切り取ったページ。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-13">
-    <meta property="article:modified_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +78,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-13",
-          "dateModified": "2026-12-17",
+          "dateModified": "2026-12-18",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI 壁打ち"}, {"@type": "Thing", "name": "群盲象を評す"}, {"@type": "Thing", "name": "AI 協働"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -103,17 +103,17 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-17<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-18<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る <span class="reader-version" data-reader-version="1.045" title="版。直すたびに 0.001 上がります">ver. 1.045</span></h1>
+                <h1>AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る <span class="reader-version" data-reader-version="1.046" title="版。直すたびに 0.001 上がります">ver. 1.046</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：調べること・知ることに、AI を使う</p>
             </header>
             <article class="reader-article prose-block">
-<!--分類「AI 協働のやり方」の単発の記事。検索の語（ai 壁打ち）の枠の中で、調べること・知ることに使う向きを狙う。題の頭は使い道（調査に使う）、そのあとに群盲象を評す（概念の語はボタンで pjdhiro が選び、題の形も pjdhiro が示した・2026-12-14）。repo にあるものと、そこで引いた出典だけから組む（stance.md 2-7・2026-12-13）。新しいやり方を足さない。因子分析は洞察のたとえで、計算をしたと読ませない（stance.md 1-1・2026-12-14）-->
+<!--分類「AI 協働のやり方」の単発の記事。検索の語（ai 壁打ち）の枠の中で、調べること・知ることに使う向きを狙う。題の頭は使い道（調査に使う）、そのあとに群盲象を評す（概念の語はボタンで pjdhiro が選び、題の形も pjdhiro が示した・2026-12-14）。repo にあるものと、そこで引いた出典だけから組む（stance.md 2-7・2026-12-13）。新しいやり方を足さない。因子分析のたとえと遠い面の選び方は「三つの軸で照らすとは」（three-axes.html）に任せ、このページは平易な所だけを置いてリンクで振る（2026-12-18）-->
 
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>AI は、分からないときにも、もっともらしく答えることがあります。それなのに、調べものに使いこなしているように見える人がいるのは、なぜでしょうか。このサイトを作ってきた pjdhiro のやり方から、AI 壁打ちを調べることに使う一例を切り取りました。</p>
@@ -135,7 +135,7 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>pjdhiro は、AI と多くの分野の論を集め、一つずつを象の一面として並べます。どれも間違えてはいないが、どれもどこか間違えている、という見方です。</p>
-<p>並べた面を重ねて、洞察を得ます。ここでいう洞察は、いくつもの面が別々の向きに引き合う、そのあいだの一点を指し示すことです。統計の因子分析に、たとえられます。因子分析は、多くの測った値の重なりから、直には測れない共通の因子を見ようとする手法です。</p>
+<p>並べた面を重ねると、全体の形の芯はここではないか、と指せる所が出てきます。このページでは、それを洞察と呼びます。</p>
 <p>一つずつの面の外れた所は、そのままにせず、二つの手を打ちます。</p>
 <ol class="reader-lead__list">
 <li>原典に当たって削る。</li>
@@ -208,67 +208,17 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 </div></details><details class="sec" id="重ねて見えるものは洞察" open><summary><h2 class="sec-h2">重ねて見えるものは、洞察</h2></summary><div class="secbody">
 
 
-<p><a id="kb-insight"></a>一面を重ねて全体の形を見る、というのは、何をしていることなのか。重ねると、形の芯はここではないか、と指せる所が出てきます。このページでは、いくつもの面が別々の向きに引き合う、そのあいだの一点を指し示すことを、洞察と呼びます。</p>
-<h3 id="因子分析にたとえると">因子分析にたとえると</h3>
-<p>因子分析は、統計の手法です。多くの測った値（たとえば、いくつもの科目のテストの点）のあいだの関わりから、それらに共通して働く、直には測れない要因（因子）を推し量ります。一つ一つの値は、共通の因子で説明される部分と、その値だけに固有の部分とが合わさったもの、と考えます。</p>
-<p>このたとえで、AI 壁打ちの部品は次のように当たります。</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>たとえ（因子分析）</th>
-<th>AI 壁打ちで当たるもの</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="たとえ（因子分析）">測った一つ一つの値</td>
-<td data-label="AI 壁打ちで当たるもの">一つずつの論や、AI の一つの答え</td>
-</tr>
-<tr>
-<td data-label="たとえ（因子分析）">共通の因子</td>
-<td data-label="AI 壁打ちで当たるもの">目の見えない人たちが触っている象。どの面にも直には書かれていない共通の形</td>
-</tr>
-<tr>
-<td data-label="たとえ（因子分析）">その値だけに固有の部分</td>
-<td data-label="AI 壁打ちで当たるもの">その論だけの事情や、AI の答えの外れた所</td>
-</tr>
-</tbody>
-</table></div>
-<p>似ているのは、共通の形が一つの面には直に書かれておらず、いくつもの面を重ねて初めて見える所です。</p>
-<p>このたとえで言うと、AI の答えの外れた所は、その面に固有の部分に当たります。共通の形は面を重ねて見るので、一つの面の外れでは大きく動かない、という見立てです。</p>
-<h3 id="たとえの届かない所">たとえの届かない所</h3>
-<p>因子分析と、このサイトのやり方は、次の所で違います。</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>違い</th>
-<th>因子分析</th>
-<th>このサイト</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="違い">材料</td>
-<td data-label="因子分析">数を集める</td>
-<td data-label="このサイト">数を集めない</td>
-</tr>
-<tr>
-<td data-label="違い">計算</td>
-<td data-label="因子分析">値どうしの関わりから、計算で因子を推し量る</td>
-<td data-label="このサイト">計算しない。統計の正解も求めず、重ねた面のあいだに、ここではないか、と一点を指し示すところまで</td>
-</tr>
-<tr>
-<td data-label="違い">相関</td>
-<td data-label="因子分析">値どうしの相関から、共通の因子を取り出す</td>
-<td data-label="このサイト">逆に、相関の少ない遠い面を選ぶ</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="遠い面を選ぶ">遠い面を選ぶ</h3>
-<p>近い分野・同じ時代・同じ語彙の論ばかりを重ねると、同じ向きの面が厚くなるだけで、形は浮かびにくくなります。</p>
-<p>このサイトでは、言葉で書ききれないもの（心・創造・Love など）を、なるべく互いに遠い三つの視点から照らすことを目当てにしています。三つは別々の向きに引き合い、指す一点はその釣り合う所に止まる、と見立てています。</p>
+<p><a id="kb-insight"></a>一面を重ねて全体の形を見る、というのは、何をしていることなのか。重ねると、形の芯はここではないか、と指せる所が出てきます。このページでは、そうして一点を指し示すことを、洞察と呼びます。</p>
+<p>重ねる面は、なるべく互いに遠いものを選びます。近い分野や同じ時代の論ばかりを重ねても、同じ向きの面が厚くなるだけで、形は浮かびにくいからです。</p>
 <p>同じ見方を、点検の分け方にも使います。このサイトの読み物のレビューでは、事実の照合・文脈を知らない読み・崩れる条件の三つを、向きの重ならない点検として分けています（「<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/review.md">読み物の念入りなレビュー</a>」）。</p>
-<p>一つの視点を外したときに、その一点が大きく動くなら、その視点は別の向きに引いていた、と見ます。この確かめ方は目当てとして置いていて、試した例はまだありません（「<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md">pjdhiro の見方と判断の仕方</a>」の 1-1）。</p>
+<p>いくつもの面を重ねて見るので、一つの面が外れていても、指す一点は大きくは動かない、と見ています。</p>
+<p>遠い面を選んで、そのあいだの一点を指すやり方は、別のページにまとめています。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="three-axes.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">三つの軸で照らすとは</span><span class="reader-linkcard__sub">互いに遠い三つの見方から照らし、引き合う所として指すやり方。統計の因子分析をたとえにしています。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/three-axes.html</span></span>
+</a>
+</div>
+
 </div></details><details class="sec" id="外れた所をどう扱うか" open><summary><h2 class="sec-h2">外れた所を、どう扱うか</h2></summary><div class="secbody">
 
 
@@ -395,7 +345,7 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 <ul>
 <li>一つの論や一つの答えから、結論を導かないでください。いくつもの面を、同じ問いで並べてください</li>
 <li>違う文脈の論を、一つの平均に押し込まないでください。面どうしの違いと、引き合う向きを保ったまま見てください</li>
-<li>因子分析は、洞察のたとえです。計算した結果や、統計の正解として読まないでください</li>
+<li>重ねて指した一点は、計算した結果や統計の正解ではありません。そう読まないでください</li>
 <li>6 割は、それくらいしか当たっていなくても考えを広げる段では使える、という下限のたとえです。決まった割合や、決める段の正しさの基準として読まないでください</li>
 <li>一事例です。誰にでも当てはまる手順や、勧める方法として読まないでください</li>
 </ul>

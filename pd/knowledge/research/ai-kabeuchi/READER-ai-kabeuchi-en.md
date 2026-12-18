@@ -1,6 +1,6 @@
 # An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole
 
-<!--English edition of READER-ai-kabeuchi.md, translated by Claude (2026-12-13; rebuilt around the blind men and the elephant on 2026-12-14). The quoted cards reuse the English already published on love-driven-dev-en.html where it exists; the others are translated by Claude and marked so. Factor analysis is a figure for insight; do not let it read as a computation.-->
+<!--English edition of READER-ai-kabeuchi.md, translated by Claude (2026-12-13; rebuilt around the blind men and the elephant on 2026-12-14). The quoted cards reuse the English already published on love-driven-dev-en.html where it exists; the others are translated by Claude and marked so. The factor-analysis figure and how distant sides are chosen are left to the Japanese page three-axes.html; this page keeps only the plain parts and links there (2026-12-18).-->
 
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">In short</span>
 <p>An AI can answer plausibly even when it does not know. So why do some people seem to make good use of it for research? This page cuts out, from how pjdhiro has been building this site, one example of using an AI sounding board to research. In Japanese this is called AI kabeuchi, hitting a ball against a wall.</p>
@@ -23,7 +23,7 @@ AI can make mistakes, so why can an AI sounding board still be used to research 
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>pjdhiro gathers theories from many fields with AI and lines each one up as one side of the elephant. The view is that none of them is wrong, yet each is wrong somewhere.</p>
-<p>Layering the sides that have been lined up yields insight. Insight, as this page uses the word, means pointing to one point between several sides that pull in different directions. It can be likened to factor analysis in statistics. Factor analysis is a method that looks, through the overlap of many measured values, for common factors that cannot be measured directly.</p>
+<p>When the sides that have been lined up are layered, places come out where one can point and ask whether the core of the whole shape might be here. This page calls that insight.</p>
 <p>Where each side misses is not left as it is. Two moves are made.</p>
 <ol class="reader-lead__list">
 <li>Cut it back against the original sources.</li>
@@ -118,43 +118,15 @@ Each paper, too, is one side of the elephant. So that this can be left to the re
 
 <!--OPEN-->
 
-<a id="kb-insight"></a>What is one doing when one layers sides to see the shape of the whole? Layering brings out places one can point to, asking whether the core of the shape might be here. This page calls insight the act of pointing to one point between several sides that pull in different directions.
+<a id="kb-insight"></a>What is one doing when one layers sides to see the shape of the whole? Layering brings out places one can point to, asking whether the core of the shape might be here. This page calls that act of pointing to one point insight.
 
-### Likened to factor analysis
-
-Factor analysis is a statistical method. It looks at how many measured values (for example, test scores in several subjects) go together, and estimates factors that work in common behind them but cannot be measured directly. Each value is taken as the sum of a part explained by the common factors and a part unique to that value.
-
-In this figure, the parts of an AI sounding board correspond as follows.
-
-| The figure (factor analysis) | What it corresponds to in an AI sounding board |
-|---|---|
-| Each measured value | Each theory, or one answer from an AI |
-| A common factor | The elephant the blind men are touching: a common shape that no side states directly |
-| The part unique to that value | What belongs to that theory alone, or where the AI's answer misses |
-
-What is alike is that the common shape is not written directly on any one side, and comes into view only once several sides are layered.
-
-In these terms, where an AI's answer misses is the part unique to that side. Since the common shape is seen by layering sides, it is not moved much by what one side gets wrong. That is the reading here.
-
-### Where the figure does not reach
-
-Factor analysis and this site's way differ in the following points.
-
-| Difference | Factor analysis | This site |
-|---|---|---|
-| Material | Gathers numbers | Gathers no numbers |
-| Computation | Estimates the factors by computation from how the values go together | Computes nothing. Seeks no statistically right answer either; it goes only as far as pointing, between the layered sides, to one point, asking whether it might be here |
-| Correlation | Draws common factors out of the correlations between values | The other way around, chooses distant sides with little correlation |
-
-### Choose distant sides
-
-Layering only theories from nearby fields, the same era, or the same vocabulary just thickens sides that face the same way, and the shape is slow to appear.
-
-For what words cannot fully describe (the mind, creation, Love and the like), this site aims to shed light from three viewpoints that are as far from one another as it can manage. The three pull in different directions, and the point they indicate is seen as settling where they balance.
+The sides to layer are chosen to be as far from one another as possible. Layering only theories from nearby fields or the same era just thickens sides that face the same way, and the shape is slow to appear.
 
 The same view is used to split checks. This site's reviews of its readers keep three checks apart as checks that do not face the same way: matching against facts, reading without context, and the conditions under which things break down ("[A careful review of the readers](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/review.md)", in Japanese).
 
-If removing one viewpoint moves that point a great deal, that viewpoint is taken to have been pulling in a different direction. This way of checking is set as an aim; there is no case yet of it having been tried ("[pjdhiro's views and ways of judging](https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md)", section 1-1, in Japanese).
+Because several sides are layered, the point indicated is taken not to move much even when one side misses.
+
+The way of choosing distant sides and pointing to one point between them, likened to factor analysis in statistics, is set out on another page: "[What is shedding light from three axes?](three-axes.html)" (in Japanese).
 
 ## What to do with what misses
 
@@ -323,7 +295,7 @@ What follows is Claude's reading of this site's material: the conditions for thi
 
 - Do not derive a conclusion from one theory or one answer. Line up several sides with the same question
 - Do not push theories from different contexts into one average. Keep the differences between sides, and the directions in which they pull, as they are
-- Factor analysis is a figure for insight. Do not read it as the result of a computation, or as a statistically right answer
+- The point indicated by layering is not the result of a computation or a statistically right answer. Do not read it that way
 - 60 percent is a figure for a lower bound, meaning that even with only about that much right, it can be used at the stage of widening one's thinking. Do not read it as a fixed ratio, or as a standard of correctness for the deciding stage
 - This is one case. Do not read it as a procedure that fits everyone or as a recommended method
 

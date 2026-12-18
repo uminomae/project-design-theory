@@ -38,7 +38,7 @@ This document is the English edition of "An AI Sounding Board for Research — T
     <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="proc">
     <meta name="pd-dita-type" content="pdPractice">
-    <meta name="pd-dita-note" content="読む：pdPractice：「どの論も、象の一面として並べる」「外れた所を、どう扱うか」（原典に当たって削る・ずれを書き留める・自動の検査に移す）「AI がこのページを使うとき」がやり方。concept：「AI は、どんなふうに間違えるのか」「重ねて見えるものは、洞察」（因子分析のたとえ）「AI に、100% の正解を求めるとき」が理解のための説明。reference：「出典」。内側の topic：「AI は、どんなふうに間違えるのか」「重ねて見えるものは、洞察」を内側の concept、「出典」を内側の reference">
+    <meta name="pd-dita-note" content="読む：pdPractice：「どの論も、象の一面として並べる」「外れた所を、どう扱うか」（原典に当たって削る・ずれを書き留める・自動の検査に移す）「AI がこのページを使うとき」がやり方。concept：「AI は、どんなふうに間違えるのか」「重ねて見えるものは、洞察」（遠い面を重ねる。たとえは三つの軸で照らすとはへ）「AI に、100% の正解を求めるとき」が理解のための説明。reference：「出典」。内側の topic：「AI は、どんなふうに間違えるのか」「重ねて見えるものは、洞察」を内側の concept、「出典」を内側の reference">
     <meta name="pd-page-subject" content="pjdhiro-method">
     <title>An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html">
@@ -57,7 +57,7 @@ This document is the English edition of "An AI Sounding Board for Research — T
     <meta name="twitter:description" content="One case of using AI as a sounding board (AI kabeuchi) to research and to come to know things. Like the blind men and the elephant, every theory and every AI answer is taken as one side; distant sides are layered, and the shape of the whole is pointed to between them. Even if only about 60 percent right, it can serve as scaffolding. What misses is cut back against the original sources, and gaps in judgment are written down and put into the instructions the AI reads every time. English edition, translated by Claude.">
     <meta property="og:locale" content="en_US">
     <meta property="article:published_time" content="2026-12-13">
-    <meta property="article:modified_time" content="2026-12-17">
+    <meta property="article:modified_time" content="2026-12-18">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +77,7 @@ This document is the English edition of "An AI Sounding Board for Research — T
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html",
           "inLanguage": "en",
           "datePublished": "2026-12-13",
-          "dateModified": "2026-12-17",
+          "dateModified": "2026-12-18",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI sounding board"}, {"@type": "Thing", "name": "AI collaboration"}, {"@type": "Thing", "name": "Divergent thinking"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
@@ -106,7 +106,7 @@ This document is the English edition of "An AI Sounding Board for Research — T
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>This article is researched and written by an AI (Claude Opus 5.5 and others), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-17<br>
+                <b>This article is researched and written by an AI (Claude Opus 5.5 and others), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-18<br>
                 Last review: none yet for this English edition.<br>
                 Status: <b>Updated over time (beta)</b>.<br>
                 Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi-en.md">the English manuscript on GitHub</a><br>
@@ -117,7 +117,7 @@ This document is the English edition of "An AI Sounding Board for Research — T
                 <p class="reader-subtitle">Ways of collaborating with AI: using AI to research and to come to know things</p>
             </header>
             <article class="reader-article prose-block">
-<!--English edition of READER-ai-kabeuchi.md, translated by Claude (2026-12-13; rebuilt around the blind men and the elephant on 2026-12-14). The quoted cards reuse the English already published on love-driven-dev-en.html where it exists; the others are translated by Claude and marked so. Factor analysis is a figure for insight; do not let it read as a computation.-->
+<!--English edition of READER-ai-kabeuchi.md, translated by Claude (2026-12-13; rebuilt around the blind men and the elephant on 2026-12-14). The quoted cards reuse the English already published on love-driven-dev-en.html where it exists; the others are translated by Claude and marked so. The factor-analysis figure and how distant sides are chosen are left to the Japanese page three-axes.html; this page keeps only the plain parts and links there (2026-12-18).-->
 
 <div class="reader-lead glow-card" id="kb-gist"><span class="reader-lead__label">In short</span>
 <p>An AI can answer plausibly even when it does not know. So why do some people seem to make good use of it for research? This page cuts out, from how pjdhiro has been building this site, one example of using an AI sounding board to research. In Japanese this is called AI kabeuchi, hitting a ball against a wall.</p>
@@ -139,7 +139,7 @@ AI can make mistakes, so why can an AI sounding board still be used to research 
 
 <div class="reader-lead"><span class="reader-lead__label">Current answer</span>
 <p>pjdhiro gathers theories from many fields with AI and lines each one up as one side of the elephant. The view is that none of them is wrong, yet each is wrong somewhere.</p>
-<p>Layering the sides that have been lined up yields insight. Insight, as this page uses the word, means pointing to one point between several sides that pull in different directions. It can be likened to factor analysis in statistics. Factor analysis is a method that looks, through the overlap of many measured values, for common factors that cannot be measured directly.</p>
+<p>When the sides that have been lined up are layered, places come out where one can point and ask whether the core of the whole shape might be here. This page calls that insight.</p>
 <p>Where each side misses is not left as it is. Two moves are made.</p>
 <ol class="reader-lead__list">
 <li>Cut it back against the original sources.</li>
@@ -212,67 +212,11 @@ AI can make mistakes, so why can an AI sounding board still be used to research 
 </div></details><details class="sec" id="what-layering-shows-is-insight" open><summary><h2 class="sec-h2">What layering shows is insight</h2></summary><div class="secbody">
 
 
-<p><a id="kb-insight"></a>What is one doing when one layers sides to see the shape of the whole? Layering brings out places one can point to, asking whether the core of the shape might be here. This page calls insight the act of pointing to one point between several sides that pull in different directions.</p>
-<h3 id="likened-to-factor-analysis">Likened to factor analysis</h3>
-<p>Factor analysis is a statistical method. It looks at how many measured values (for example, test scores in several subjects) go together, and estimates factors that work in common behind them but cannot be measured directly. Each value is taken as the sum of a part explained by the common factors and a part unique to that value.</p>
-<p>In this figure, the parts of an AI sounding board correspond as follows.</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>The figure (factor analysis)</th>
-<th>What it corresponds to in an AI sounding board</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="The figure (factor analysis)">Each measured value</td>
-<td data-label="What it corresponds to in an AI sounding board">Each theory, or one answer from an AI</td>
-</tr>
-<tr>
-<td data-label="The figure (factor analysis)">A common factor</td>
-<td data-label="What it corresponds to in an AI sounding board">The elephant the blind men are touching: a common shape that no side states directly</td>
-</tr>
-<tr>
-<td data-label="The figure (factor analysis)">The part unique to that value</td>
-<td data-label="What it corresponds to in an AI sounding board">What belongs to that theory alone, or where the AI's answer misses</td>
-</tr>
-</tbody>
-</table></div>
-<p>What is alike is that the common shape is not written directly on any one side, and comes into view only once several sides are layered.</p>
-<p>In these terms, where an AI's answer misses is the part unique to that side. Since the common shape is seen by layering sides, it is not moved much by what one side gets wrong. That is the reading here.</p>
-<h3 id="where-the-figure-does-not-reach">Where the figure does not reach</h3>
-<p>Factor analysis and this site's way differ in the following points.</p>
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>Difference</th>
-<th>Factor analysis</th>
-<th>This site</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="Difference">Material</td>
-<td data-label="Factor analysis">Gathers numbers</td>
-<td data-label="This site">Gathers no numbers</td>
-</tr>
-<tr>
-<td data-label="Difference">Computation</td>
-<td data-label="Factor analysis">Estimates the factors by computation from how the values go together</td>
-<td data-label="This site">Computes nothing. Seeks no statistically right answer either; it goes only as far as pointing, between the layered sides, to one point, asking whether it might be here</td>
-</tr>
-<tr>
-<td data-label="Difference">Correlation</td>
-<td data-label="Factor analysis">Draws common factors out of the correlations between values</td>
-<td data-label="This site">The other way around, chooses distant sides with little correlation</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="choose-distant-sides">Choose distant sides</h3>
-<p>Layering only theories from nearby fields, the same era, or the same vocabulary just thickens sides that face the same way, and the shape is slow to appear.</p>
-<p>For what words cannot fully describe (the mind, creation, Love and the like), this site aims to shed light from three viewpoints that are as far from one another as it can manage. The three pull in different directions, and the point they indicate is seen as settling where they balance.</p>
+<p><a id="kb-insight"></a>What is one doing when one layers sides to see the shape of the whole? Layering brings out places one can point to, asking whether the core of the shape might be here. This page calls that act of pointing to one point insight.</p>
+<p>The sides to layer are chosen to be as far from one another as possible. Layering only theories from nearby fields or the same era just thickens sides that face the same way, and the shape is slow to appear.</p>
 <p>The same view is used to split checks. This site's reviews of its readers keep three checks apart as checks that do not face the same way: matching against facts, reading without context, and the conditions under which things break down ("<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/review.md">A careful review of the readers</a>", in Japanese).</p>
-<p>If removing one viewpoint moves that point a great deal, that viewpoint is taken to have been pulling in a different direction. This way of checking is set as an aim; there is no case yet of it having been tried ("<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md">pjdhiro's views and ways of judging</a>", section 1-1, in Japanese).</p>
+<p>Because several sides are layered, the point indicated is taken not to move much even when one side misses.</p>
+<p>The way of choosing distant sides and pointing to one point between them, likened to factor analysis in statistics, is set out on another page: "<a href="three-axes.html">What is shedding light from three axes?</a>" (in Japanese).</p>
 </div></details><details class="sec" id="what-to-do-with-what-misses" open><summary><h2 class="sec-h2">What to do with what misses</h2></summary><div class="secbody">
 
 
@@ -399,7 +343,7 @@ AI can make mistakes, so why can an AI sounding board still be used to research 
 <ul>
 <li>Do not derive a conclusion from one theory or one answer. Line up several sides with the same question</li>
 <li>Do not push theories from different contexts into one average. Keep the differences between sides, and the directions in which they pull, as they are</li>
-<li>Factor analysis is a figure for insight. Do not read it as the result of a computation, or as a statistically right answer</li>
+<li>The point indicated by layering is not the result of a computation or a statistically right answer. Do not read it that way</li>
 <li>60 percent is a figure for a lower bound, meaning that even with only about that much right, it can be used at the stage of widening one's thinking. Do not read it as a fixed ratio, or as a standard of correctness for the deciding stage</li>
 <li>This is one case. Do not read it as a procedure that fits everyone or as a recommended method</li>
 </ul>
