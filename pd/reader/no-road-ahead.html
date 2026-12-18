@@ -53,7 +53,7 @@
     <meta name="twitter:title" content="時間とは：時間の向き - 僕の前に道はない">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-22">
-    <meta property="article:modified_time" content="2026-12-18">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -73,7 +73,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/no-road-ahead.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-22",
-          "dateModified": "2026-12-18",
+          "dateModified": "2026-12-19",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "時間"}, {"@type": "Thing", "name": "意思決定"}, {"@type": "Thing", "name": "ジュリア集合"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -159,14 +159,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-04・<a href="https://github.com/uminomae/project-design-theory/blob/0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0/pd/knowledge/research/no-road-ahead/READER-no-road-ahead.md">ver. 1.021</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/compare/0c8cc06c3bac...13860dd2c62a">ver. 1.021→1.031 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/no-road-ahead/READER-no-road-ahead.md">GitHub の原稿</a><br>
                 注記：<b>探索中のノートです。</b>木と時間の当てはめは、どれも仮に置いたもので、論証ではありません。
             </div>
             <header class="reader-hero">
-                <h1>時間とは：時間の向き - 僕の前に道はない <span class="reader-version" data-reader-version="1.052" title="版。直すたびに 0.001 上がります">ver. 1.052</span></h1>
+                <h1>時間とは：時間の向き - 僕の前に道はない <span class="reader-version" data-reader-version="1.054" title="版。直すたびに 0.001 上がります">ver. 1.054</span></h1>
                 <p class="reader-subtitle">3つのツリーと自我の発達段階</p>
             </header>
             <article class="reader-article prose-block">
@@ -192,6 +192,58 @@
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 時間を見る基準は二つあり、どちらも正しいと私は見ています。それなのに、どちらで見ているかが曖昧なまま話したり決めたりすることが、取り違えを生みやすいのではないか、と見ます。さらに、時間を一本の線として素朴に感じる見方と、木の形で構造を見る見方も、どちらも要るのではないか。木で見ると素朴な感覚の思い込みが外れ、木だけで見ると今度は素朴な感覚のほうが崩れます。だから両方を持つ、というのが今の答えです。
 </div>
+
+<details id="fig-no-road-ahead-definition-props" data-peek hidden><summary>時間の向きのクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
+<li>クラス：「時間の向き」</li>
+<li>性質（属性）：「二つの基準」「二つの見方」「意思決定の木」「遡りの木」</li>
+<li>つながり（関連）：「時間」「自我の発達段階」「起業家の漸化式」</li>
+<li>制約：「深さ優先探索の「戻る」を、時間が戻ることと読まない」「「過去は一本で、未来は枝分かれする」を、必ずそうなるものと読まない」「計画を要らないものと読まない」「取り違えを、学びの失敗と読まない」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>時間の向きのクラス図</b> <a class="info-i" href="#fig-no-road-ahead-definition-props" aria-label="時間の向きのクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-no-road-ahead-definition" data-zoom data-zoom-title="時間の向きのクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 576" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="時間の向きのクラス。性質は、二つの基準（未来に向かう・未来がやってくる。どちらも正しい）・二つの見方（素朴な一本の線・木の形の構造。両方を持つ）・意思決定の木（先の側で枝が分かれる）・遡りの木（過去の側で枝が分かれる。枝は誰も選んでいない）。時間（時間の向きを見る読み物）・自我の発達段階・起業家の漸化式（二種類の木の出どころ）への関連があり、制約は、深さ優先探索の「戻る」を時間が戻ることと読まない・「過去は一本で、未来は枝分かれする」を必ずそうなるものと読まない・計画を要らないものと読まない・取り違えを学びの失敗と読まない。">
+<rect width="1200" height="576" fill="#ffffff"/>
+<rect x="306.5" y="110" width="587" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">時間の向き</text>
+<rect x="306.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="381.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="381.5,70 381.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M373.5,94.0 L381.5,110 L389.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="391.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="306.5" y1="178" x2="893.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="324.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">二つの基準：未来に向かう・未来がやってくる。どちらも正しい</text>
+<text x="324.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">二つの見方：一本の線と木の形。両方を持つ</text>
+<text x="324.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">意思決定の木：先の側で枝が分かれる</text>
+<text x="324.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">遡りの木：過去の側で枝が分かれる。枝は誰も選んでいない</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">時間</text>
+<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">時間の向きを見る読み物</text>
+<polyline points="270,73.0 306.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<text x="145" y="184" font-size="14" text-anchor="middle" fill="#334155">木がどう見えるかと、心の育ちの段階</text>
+<polyline points="270,165.0 306.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">起業家の漸化式</text>
+<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">二種類の木の出どころ</text>
+<polyline points="270,257.0 306.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="404" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="438" font-size="17" text-anchor="start" fill="#0f172a">{深さ優先探索の「戻る」を、時間が戻ることと読まない}</text>
+<text x="36" y="470" font-size="17" text-anchor="start" fill="#0f172a">{「過去は一本で、未来は枝分かれする」を、必ずそうなるものと読まない}</text>
+<text x="36" y="502" font-size="17" text-anchor="start" fill="#0f172a">{計画を要らないものと読まない}</text>
+<text x="36" y="534" font-size="17" text-anchor="start" fill="#0f172a">{取り違えを、学びの失敗と読まない}</text>
+<polyline points="893.5,304 1192,304 1192,480.0 1180,480.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>時間の向きを一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
 
 
 
@@ -617,6 +669,7 @@ function 試す(いまの所):
     </div>
     <script type="module" src="../src/reader-app.js"></script>
     <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
     <script src="../src/julia-potential-figs.js" defer></script>
     <script type="module" src="../src/reader-menu.js"></script>
 </body>

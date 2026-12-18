@@ -52,7 +52,7 @@
     <meta name="twitter:title" content="類推とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-26">
-    <meta property="article:modified_time" content="2026-12-18">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/analogy.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-26",
-          "dateModified": "2026-12-18",
+          "dateModified": "2026-12-19",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "類推"}, {"@type": "Thing", "name": "構造写像"}, {"@type": "Thing", "name": "関係の推論"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -97,13 +97,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-18<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-02・<a href="https://github.com/uminomae/project-design-theory/blob/2361ba5afb82ee17688acdd35d8fe2501c215d55/pd/knowledge/research/analogy/READER-analogy.md">ver. 1.004</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/analogy/READER-analogy.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>類推とは <span class="reader-version" data-reader-version="1.027" title="版。直すたびに 0.001 上がります">ver. 1.027</span></h1>
+                <h1>類推とは <span class="reader-version" data-reader-version="1.029" title="版。直すたびに 0.001 上がります">ver. 1.029</span></h1>
                 <p class="reader-subtitle">関係を重ねる仕組みと、仮説が生まれるところ</p>
             </header>
             <article class="reader-article prose-block">
@@ -123,6 +123,77 @@
 <li><b><a href="#an-wrap">重ねる働きは、考えることのどこにでも入り込む</a></b>：問いへの答えと、ほかのページへのつながりです。</li>
 </ul>
 </div>
+
+<details id="fig-analogy-definition-props" data-peek hidden><summary>類推のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
+<li>クラス：「類推」</li>
+<li>性質（属性）：「重ねるもの」「系統性」「比べ方の中の位置」「過程」「思い出しにくさ」「二つの例を比べる」「育ち」「仮説が生まれる所」</li>
+<li>つながり（関連）：「知能」「推論」「仮説思考」「創造的思考」</li>
+<li>制約：「類推と文字どおりの似かたを、二つに分かれるものと読まない」「候補の推論を、確かめる前から正しいと読まない」</li>
+<li>下位の組（見方）：「構造写像の論」「多重の制約の論」「知覚の側からの見方」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>類推のクラス図</b> <a class="info-i" href="#fig-analogy-definition-props" aria-label="類推のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-analogy-definition" data-zoom data-zoom-title="類推のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 728" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「類推」。性質は、重ねるもの（ものの見た目でなく、ものどうしの関係）・系統性・比べ方の中の位置・過程（思い出す・対応づける・推測する・一般化する）・思い出しにくさ・二つの例を比べる・育ち・仮説が生まれる所。下位の組「見方」に構造写像の論・多重の制約の論・知覚の側からの見方を並べ、知能・推論・仮説思考・創造的思考と線で結び、制約は「類推と文字どおりの似かたを、二つに分かれるものと読まない」「候補の推論を、確かめる前から正しいと読まない」。">
+<rect width="1200" height="728" fill="#ffffff"/>
+<rect x="344.5" y="110" width="511" height="350" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">類推</text>
+<rect x="344.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="419.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="419.5,70 419.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M411.5,94.0 L419.5,110 L427.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="429.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="344.5" y1="178" x2="855.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="362.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">重ねるもの：ものの見た目でなく、ものどうしの関係</text>
+<text x="362.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">系統性：高い次元の関係の系ほど写される</text>
+<text x="362.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">比べ方の中の位置：主に関係が重なる</text>
+<text x="362.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">過程：思い出す・対応づける・推測する・一般化する</text>
+<text x="362.5" y="344" font-size="19" text-anchor="start" fill="#0f172a">思い出しにくさ：離れた領域の例は自分から出にくい</text>
+<text x="362.5" y="378" font-size="19" text-anchor="start" fill="#0f172a">二つの例を比べる：共通の構造が取り出される</text>
+<text x="362.5" y="412" font-size="19" text-anchor="start" fill="#0f172a">育ち：関係の似かたを見ることが、年齢とともに強まる</text>
+<text x="362.5" y="446" font-size="19" text-anchor="start" fill="#0f172a">仮説が生まれる所：重ねて出た推測が候補になる所</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">知能</text>
+<text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">知能検査の類推の問題と、流動性知能への結びつき</text>
+<polyline points="270,73.0 344.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">推論</text>
+<text x="145" y="184" font-size="12" text-anchor="middle" fill="#334155">類推を、推論の形の一つとしてその下に置く</text>
+<polyline points="270,165.0 344.5,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">仮説思考</text>
+<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">仮説を立てる思考</text>
+<polyline points="270,257.0 344.5,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">創造的思考</text>
+<text x="145" y="368" font-size="11" text-anchor="middle" fill="#334155">新しい考えを生み、確かめ、よくしていく力の全体</text>
+<polyline points="270,349.0 344.5,349.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="600,496 600.0,476.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,460 L608.0,476.0 L592.0,476.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="488" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 見方</text>
+<line x1="330.0" y1="496" x2="870.0" y2="496" stroke="#334155" stroke-width="2"/>
+<line x1="330.0" y1="496" x2="330.0" y2="530" stroke="#334155" stroke-width="2"/>
+<rect x="210.0" y="530" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="330.0" y="565" font-size="17" text-anchor="middle" fill="#0f172a">構造写像の論</text>
+<line x1="600.0" y1="496" x2="600.0" y2="530" stroke="#334155" stroke-width="2"/>
+<rect x="480.0" y="530" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="565" font-size="17" text-anchor="middle" fill="#0f172a">多重の制約の論</text>
+<line x1="870.0" y1="496" x2="870.0" y2="530" stroke="#334155" stroke-width="2"/>
+<rect x="750.0" y="530" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="870.0" y="565" font-size="17" text-anchor="middle" fill="#0f172a">知覚の側からの見方</text>
+<rect x="20" y="620" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="654" font-size="17" text-anchor="start" fill="#0f172a">{類推と文字どおりの似かたを、二つに分かれるものと読まない}</text>
+<text x="36" y="686" font-size="17" text-anchor="start" fill="#0f172a">{候補の推論を、確かめる前から正しいと読まない}</text>
+<polyline points="855.5,440 1192,440 1192,664.0 1180,664.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>類推を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>このページは、類推の研究を並べるもので、誰かの類推の力を測ったり比べたりするものではありません。英文の訳は Claude です。</p>
 
@@ -282,6 +353,7 @@
     </div>
     <script type="module" src="../src/reader-app.js"></script>
     <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
     <script type="module" src="../src/reader-menu.js"></script>
 </body>
 </html>

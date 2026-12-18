@@ -53,7 +53,7 @@
     <meta name="twitter:title" content="重力の井戸とは：細かく見ていくと、何が起きるか">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-28">
-    <meta property="article:modified_time" content="2026-12-16">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -73,7 +73,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/looking-closer.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-28",
-          "dateModified": "2026-12-16",
+          "dateModified": "2026-12-19",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "電子"}, {"@type": "Thing", "name": "量子力学"}, {"@type": "Thing", "name": "デコヒーレンス"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -98,13 +98,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-16<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-03・<a href="https://github.com/uminomae/project-design-theory/blob/793557989180cf30ca0a80af15d0ae80d4716678/pd/knowledge/research/looking-closer/READER-looking-closer.md">ver. 1.003</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/looking-closer/READER-looking-closer.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>重力の井戸とは：細かく見ていくと、何が起きるか <span class="reader-version" data-reader-version="1.024" title="版。直すたびに 0.001 上がります">ver. 1.024</span></h1>
+                <h1>重力の井戸とは：細かく見ていくと、何が起きるか <span class="reader-version" data-reader-version="1.026" title="版。直すたびに 0.001 上がります">ver. 1.026</span></h1>
                 <p class="reader-subtitle">電子を細かく見ていった先の、古典と量子の境目</p>
             </header>
             <article class="reader-article prose-block">
@@ -123,6 +123,46 @@
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 光の顕微鏡で細かく見るには波長の短い光を当てる必要があり、波長が短いほど相手は強く弾かれて変わります。電子には、どれだけ細かく調べても内部の構造が見つかっていません。電子を換算コンプトン波長ほどの範囲に閉じ込めようとすると、電子と陽電子の対が生まれうるようになり、電荷も近づくほど大きく見えます。古典と量子の境目は大きさだけでは決まらず、まわりとの関わり合いで、量子のふるまいが少しずつ薄れていくところに現れます。
 </div>
+
+<details id="fig-looking-closer-definition-props" data-peek hidden><summary>細かく見ていくことのクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）</li>
+<li>クラス：「細かく見ていくこと」</li>
+<li>性質（属性）：「見ることの働き」「底」「古典と量子の境目」「使われ方」</li>
+<li>制約：「顕微鏡の例を、不確定性の関係の一般の形の証明と読まない」「原子を、小さな太陽系と読まない」「量子か古典かを、物の種類で決まる二択と読まない」「物理の結果を、心の側の論拠と読まない」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>細かく見ていくことのクラス図</b> <a class="info-i" href="#fig-looking-closer-definition-props" aria-label="細かく見ていくことのクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-looking-closer-definition" data-zoom data-zoom-title="細かく見ていくことのクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 576" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="細かく見ていくことのクラス。性質は、見ることの働き（細かく見るほど、当てる光で相手を強く変える）・底（電子には内部の構造が見つかっていない）・古典と量子の境目（大きさだけでは決まらず、まわりとの関わり合いで現れる）・使われ方（メタ認知を説明するたとえ。«たとえ»）。制約は、顕微鏡の例を不確定性の関係の一般の形の証明と読まない・原子を小さな太陽系と読まない・量子か古典かを物の種類で決まる二択と読まない・物理の結果を心の側の論拠と読まない。">
+<rect width="1200" height="576" fill="#ffffff"/>
+<rect x="306.5" y="110" width="587" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">細かく見ていくこと</text>
+<rect x="306.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="381.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="381.5,70 381.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M373.5,94.0 L381.5,110 L389.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="391.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="306.5" y1="178" x2="893.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="324.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">見ることの働き：細かく見るほど、当てる光で相手を強く変える</text>
+<text x="324.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">底：電子に内部の構造が見つかっていない</text>
+<text x="324.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">古典と量子の境目：まわりとの関わりで現れる</text>
+<text x="324.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">使われ方：メタ認知を説明するたとえ</text>
+<text x="879.5" y="310" font-size="14" text-anchor="end" fill="#334155">«たとえ»</text>
+<rect x="20" y="404" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="438" font-size="17" text-anchor="start" fill="#0f172a">{顕微鏡の例を、不確定性の関係の一般の形の証明と読まない}</text>
+<text x="36" y="470" font-size="17" text-anchor="start" fill="#0f172a">{原子を、小さな太陽系と読まない}</text>
+<text x="36" y="502" font-size="17" text-anchor="start" fill="#0f172a">{量子か古典かを、物の種類で決まる二択と読まない}</text>
+<text x="36" y="534" font-size="17" text-anchor="start" fill="#0f172a">{物理の結果を、心の側の論拠と読まない}</text>
+<polyline points="893.5,304 1192,304 1192,480.0 1180,480.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>細かく見ていくことを一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="見ること自体が相手を変え始める"><summary><h2 class="sec-h2">見ること自体が、相手を変え始める</h2></summary><div class="secbody">
@@ -200,6 +240,7 @@
     </div>
     <script type="module" src="../src/reader-app.js"></script>
     <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
     <script type="module" src="../src/reader-menu.js"></script>
 </body>
 </html>

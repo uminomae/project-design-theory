@@ -52,7 +52,7 @@
     <meta name="twitter:title" content="能力とは：思考を動かす構えと体力">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-26">
-    <meta property="article:modified_time" content="2026-12-16">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/thinking-dispositions.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-26",
-          "dateModified": "2026-12-16",
+          "dateModified": "2026-12-19",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "思考の気質"}, {"@type": "Thing", "name": "認知欲求"}, {"@type": "Thing", "name": "認知の疲れ"}],
           "author": {"@type": "Person", "name": "Claude", "description": "考える力があっても、それが働かないことがあるのはなぜか（能力とはのモジュールの一つ）。力を働かせる側の面を原典で並べる：「できる」と「する」は別（デューイ 1910・米国哲学会の批判的思考の専門家の合意 1990・ファシオネ 2000 の技能と気質の弱い相関）、気づくこと・向かうこと・できること（パーキンスほか 1993・2000。調べた課題では、気づきが一番のボトルネックに見える）、頭の良さと別に測れる考える構え（スタノヴィッチとウェスト 1997 の開かれた心で考える構え・カシオッポとペティ 1982 の認知欲求）、続ける構え（ダックワースほか 2007 のやり抜く力・ブラックウェルほか 2007 と、シスクほか 2018 のメタ分析）、疲れ・眠り・追い込まれ（カーネマン 1973 の努力と容量・リムとディンゲス 2010 の睡眠不足・アーンステン 2009 のストレスと前頭前野・ヴィーラーほか 2022・自我消耗の追試 2016）。現場では、気づき・向かう気持ち・続けること・体の状態が同時に効いている、というのがこのページの仮説。"},
@@ -97,13 +97,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-16<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-02・<a href="https://github.com/uminomae/project-design-theory/blob/eb09e8883b663b24918d9227b1d7adc98f429294/pd/knowledge/research/thinking-dispositions/READER-thinking-dispositions.md">ver. 1.004</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/thinking-dispositions/READER-thinking-dispositions.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>能力とは：思考を動かす構えと体力 <span class="reader-version" data-reader-version="1.030" title="版。直すたびに 0.001 上がります">ver. 1.030</span></h1>
+                <h1>能力とは：思考を動かす構えと体力 <span class="reader-version" data-reader-version="1.031" title="版。直すたびに 0.001 上がります">ver. 1.031</span></h1>
                 <p class="reader-subtitle">考える力が働くかを左右する、気づき・向かう気持ち・続けること・体の状態</p>
             </header>
             <article class="reader-article prose-block">
@@ -125,6 +125,76 @@
 <li><b><a href="#td-field">並べて見えること</a></b>：pjdhiro の言う「現場力のような曖昧な形」への答えです。</li>
 </ul>
 </div>
+
+<details id="fig-thinking-dispositions-definition-props" data-peek hidden><summary>思考を動かす構えと体力のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
+<li>クラス：「思考を動かす構えと体力」</li>
+<li>性質（属性）：「何か」</li>
+<li>つながり（関連）：「ソフトスキル・非認知能力」「心理的防衛機制」「自我の発達段階」「メタ認知」「内発的動機」</li>
+<li>制約：「技能があれば、使う気質もあると読まない」</li>
+<li>下位の組（面）：「考えるべき場面に気づくこと」「考えに向かい楽しむこと」「長く続けること」「それを支える体の状態」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>思考を動かす構えと体力のクラス図</b> <a class="info-i" href="#fig-thinking-dispositions-definition-props" aria-label="思考を動かす構えと体力のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-thinking-dispositions-definition" data-zoom data-zoom-title="思考を動かす構えと体力のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 716" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="思考を動かす構えと体力のクラス。性質は 何か：能力が、ある場面で実際に働くかどうかを左右するもの。下位の組 {incomplete, overlapping}「面」に、考えるべき場面に気づくこと・考えに向かい楽しむこと・長く続けること・それを支える体の状態。ソフトスキル・非認知能力・心理的防衛機制・自我の発達段階・メタ認知・内発的動機への関連の線と、制約 {技能があれば、使う気質もあると読まない}。">
+<rect width="1200" height="716" fill="#ffffff"/>
+<rect x="316.0" y="110" width="568" height="112" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">思考を動かす構えと体力</text>
+<rect x="316.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="391.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="391.0,70 391.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M383.0,94.0 L391.0,110 L399.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="401.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="316.0" y1="178" x2="884.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="334.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">何か：能力が、ある場面で実際に働くかどうかを左右するもの</text>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="68" font-size="19" text-anchor="middle" fill="#0f172a">ソフトスキル・非認知能力</text>
+<text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">構えや気質に付けた名前と、測ろうとしてきたこと</text>
+<polyline points="270,73.0 316.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
+<text x="145" y="184" font-size="11" text-anchor="middle" fill="#334155">心が自分を守る仕方が、考えの受け取り方に入り込む</text>
+<polyline points="270,165.0 316.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
+<text x="145" y="276" font-size="11" text-anchor="middle" fill="#334155">心の育ちの段階が、考えの受け取り方に入り込む</text>
+<polyline points="270,257.0 316.0,208" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">メタ認知</text>
+<text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">自分の考えを自分で見る働き</text>
+<polyline points="270,349.0 316.0,208" fill="none" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">内発的動機</text>
+<text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">取り組む気持ちの源の一つ</text>
+<polyline points="270,441.0 316.0,208" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="600,516 600.0,238.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,222 L608.0,238.0 L592.0,238.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="508" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 面</text>
+<line x1="195.0" y1="516" x2="1005.0" y2="516" stroke="#334155" stroke-width="2"/>
+<line x1="195.0" y1="516" x2="195.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="75.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="195.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">考えるべき場面に気づくこと</text>
+<line x1="465.0" y1="516" x2="465.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="345.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="465.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">考えに向かい楽しむこと</text>
+<line x1="735.0" y1="516" x2="735.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="735.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">長く続けること</text>
+<line x1="1005.0" y1="516" x2="1005.0" y2="550" stroke="#334155" stroke-width="2"/>
+<rect x="885.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1005.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">それを支える体の状態</text>
+<rect x="20" y="640" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{技能があれば、使う気質もあると読まない}</text>
+<polyline points="884.0,202 1192,202 1192,668.0 1180,668.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+</svg>
+<figcaption>思考を動かす構えと体力を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>このページは、研究者が何を言い、何を測ったかを並べるものです。誰かの構えや体力を測ったり、どうすれば力が働くかを勧めたりするものではありません。英文の訳は Claude によるものです。</p>
 
@@ -229,6 +299,7 @@
     </div>
     <script type="module" src="../src/reader-app.js"></script>
     <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
     <script type="module" src="../src/reader-menu.js"></script>
 </body>
 </html>
