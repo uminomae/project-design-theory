@@ -72,7 +72,7 @@ def kind_of(text):
         tokens.insert(0, dt)
     for t in tokens:
         n = INNER.get(t)
-        if n and n not in also and not (n == "語の意味を説明する" and main == DEFINE) and n != main and not (t == "pdSurvey" and main == KIND["test"]) and not (t in ("pdPractice", "task") and main == KIND["proc"]):
+        if n and n not in also and not (n == "語の意味を説明する" and main == DEFINE) and n != main and not (t == "pdSurvey" and main == KIND["test"]) and not (t in ("pdPractice", "task") and main == KIND["proc"]) and not (t == "pdInquiry" and main == KIND["own-lib"]):
             also.append(n)
     return main, also
 
