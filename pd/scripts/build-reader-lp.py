@@ -1360,6 +1360,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 洞察とはの英語版（Claude の訳・2026-12-18）。日本語版と同じく工事中で noindex。日本語版を直したら、同じ作業で合わせる
+        ROOT / "knowledge/research/insight/READER-insight-en.md",
+        ROOT / "scripts/reader-insight-en-template.html",
+        ROOT / "reader/insight-en.html",
+        "flow",
+    ),
+    (
         # アジャイルとは（工事中）。アジャイルという語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、
         # スクラムの名が竹内・野中 1986 の論文から受け継がれた経緯を原典でたどる（2026-12-18）
         ROOT / "knowledge/research/agile/READER-agile.md",

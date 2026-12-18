@@ -762,6 +762,7 @@
     "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self-en.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html",
@@ -2445,6 +2446,24 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
+   "path": "pd/reader/insight-en.html",
+   "title": "What Is Insight? | Project Design",
+   "lang": "en",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "status": "draft",
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/creative-thinking-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/three-axes.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/insight.html",
    "path": "pd/reader/insight.html",
    "title": "洞察とは | Project Design",
@@ -2453,7 +2472,7 @@
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html"

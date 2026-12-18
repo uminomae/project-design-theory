@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/insight-en.html を直接編集しないでください。
+  正本:   knowledge/research/insight/READER-insight-en.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 日本語版 insight.html の英語版（Claude の訳・2026-12-18）。日本語版と同じく工事中で noindex。日本語版を直したら、同じ作業で合わせる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+This document is the English edition of "What Is Insight?" (under construction; Japanese original: insight.html, "洞察とは"). A concept page that defines the word insight (under construction). From Japanese dictionaries, psychology (Köhler's experiments with apes; the APA Dictionary of Psychology) and the Pali word vipassanā, it sets out from the original sources what insight has been said to be, and places this site's use of the word (a way of pointing to a place that cannot be put into words) as a provisional definition.
+  Responsible for the text and the translation: Claude.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="claude-request">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
+    <title>What Is Insight? | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/insight-en.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/insight-en.html">
+    <link rel="alternate" hreflang="en" href="https://uminomae.github.io/project-design-theory/reader/insight-en.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="A concept page that defines the word insight (under construction). From Japanese dictionaries, psychology (Köhler's experiments with apes; the APA Dictionary of Psychology) and the Pali word vipassanā, it sets out from the original sources what insight has been said to be, and places this site's use of the word (a way of pointing to a place that cannot be put into words) as a provisional definition. English edition, translated by Claude.">
+    <meta property="og:title" content="What Is Insight?">
+    <meta property="og:description" content="A concept page that defines the word insight (under construction). From Japanese dictionaries, psychology (Köhler's experiments with apes; the APA Dictionary of Psychology) and the Pali word vipassanā, it sets out from the original sources what insight has been said to be, and places this site's use of the word (a way of pointing to a place that cannot be put into words) as a provisional definition. English edition, translated by Claude.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/insight-en.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="What Is Insight?">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-12-18">
+    <meta property="article:modified_time" content="2026-12-18">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "What Is Insight?",
+          "description": "A concept page that defines the word insight (under construction). From Japanese dictionaries, psychology (Köhler's experiments with apes; the APA Dictionary of Psychology) and the Pali word vipassanā, it sets out from the original sources what insight has been said to be, and places this site's use of the word (a way of pointing to a place that cannot be put into words) as a provisional definition. English edition, translated by Claude.",
+          "keywords": "insight, what is insight, Einsicht, Köhler, Gestalt psychology, trial and error, vipassanā, concept page, project design",
+          "url": "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "Insight", "url": "https://uminomae.github.io/project-design-theory/reader/insight-en.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "en",
+          "datePublished": "2026-12-18",
+          "dateModified": "2026-12-18",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "Insight"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic's AI. Responsible for the text and the translation"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- Same Menu as the top page (items: src/content/site-data.mjs getMenuItems; drawn by src/reader-menu.js, which follows <html lang>) -->
+    <div class="top-bar" role="group" aria-label="Site controls">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="Language switcher">
+            <a href="insight.html" hreflang="ja" lang="ja">JA</a>
+            <a class="active" href="insight-en.html" hreflang="en" lang="en" aria-current="page">EN</a>
+        </div>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>Machine-readable summary of this page (for an LLM with no context; hidden from human readers)</h2>
+        <p>This is the English edition of the page "What Is Insight?" (under construction; Japanese original: insight.html). A concept page that defines the word insight (under construction). From Japanese dictionaries, psychology (Köhler's experiments with apes; the APA Dictionary of Psychology) and the Pali word vipassanā, it sets out from the original sources what insight has been said to be, and places this site's use of the word (a way of pointing to a place that cannot be put into words) as a provisional definition. English edition, translated by Claude.</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>This article is researched, judged and written by an AI (Claude; no record of the model), and translated from the Japanese original by Claude.</b> Last updated: 2026-12-18<br>
+                Last review: none yet for this English edition.<br>
+                Status: 🚧 <b>Under construction</b>.<br>
+                Source: <a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/insight/READER-insight-en.md">the English manuscript on GitHub</a><br>
+                Note: many parts of this page are still under construction. <b>Translated by Claude from the Japanese version on 2026-12-18</b>. The original is <a href="insight.html" hreflang="ja" lang="ja">in Japanese</a>.
+            </div>
+            <header class="reader-hero">
+                <h1>What Is Insight?</h1>
+                <p class="reader-subtitle">How insight has been described</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--English edition of READER-insight.md, translated by Claude (2026-12-18). The UML marks and the definition figure stay on the Japanese page only. Links to pages without an English edition point to the Japanese page and say (in Japanese). When the Japanese page changes, change this page in the same piece of work.-->
+
+<div class="reader-lead glow-card" id="is-gist"><span class="reader-lead__label">In short</span>
+<p>This is a concept page that defines the word insight. This site layers many theories and AI answers, and points to where the core of the shape might be. It calls that pointing insight.</p>
+<p>This page sets out, from the original sources Claude read, what insight has been said to be. It then places this site's use of the word as a provisional definition.</p>
+</div>
+
+<p class="reader-summary__title" id="overview">Overview</p>
+
+<p class="reader-lead"><span class="reader-lead__label">Question</span>What does insight point to, as this site uses the word?</p>
+
+<div class="reader-lead"><span class="reader-lead__label">Current answer</span>
+<p>This site uses insight to mean, roughly, a way of pointing to a place that cannot be put into words. It does not state this as final, and places it as a provisional definition.</p>
+<p>In psychology, from Köhler's experiments with apes, insight has been used for a solution that appears when the structure of the whole situation is grasped, without trial and error. Japanese dictionaries describe it as seeing through to the essence of things, or to what lies deep within them.</p>
+</div>
+
+<details class="acc"><summary>Key points — definition, how it has been described, this page's viewpoint</summary>
+
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Item">This page's provisional definition</td>
+<td data-label="Content">A way of pointing to a place that cannot be put into words. It is not stated as final, and is placed provisionally</td>
+</tr>
+<tr>
+<td data-label="Item">How it has been described</td>
+<td data-label="Content">In Japanese dictionaries, seeing through to the essence of things or to what lies deep within them. In psychology, a solution that appears when the structure of the whole situation is grasped, without trial and error. In psychotherapy, becoming aware of the sources underlying one's own or others' reactions</td>
+</tr>
+<tr>
+<td data-label="Item">This page's viewpoint</td>
+<td data-label="Content">This site uses the word when it layers many theories and AI answers as sides, and points to the core of the shape</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+</details>
+
+<div class="reader-overview-end" role="separator" aria-label="Main text"><span>Main text</span></div>
+<details class="sec" id="how-insight-has-been-described" open><summary><h2 class="sec-h2">How insight has been described</h2></summary><div class="secbody">
+
+
+<p><a id="is-sayings"></a>The table below sets out, from the original sources read, what insight has been said to be. The column "What insight was said to be" is this page's shortening of the words of each source.</p>
+<div class="tablefit cols-2">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Who, and where</th>
+<th>What insight was said to be</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Who, and where">Köhler, <em>The Mentality of Apes</em> (English translation, 2nd ed., 1927)</td>
+<td data-label="What insight was said to be">Insight is spoken of only for behaviour that arises with the structure of the situation taken into account from the start. The criterion of insight is the appearance of a complete solution with reference to the whole lay-out of the field (p. 190)</td>
+</tr>
+<tr>
+<td data-label="Who, and where"><em>Seisen-ban Nihon Kokugo Daijiten</em> (a large Japanese dictionary)</td>
+<td data-label="What insight was said to be">Seeing through things; seeing ahead. In psychology, an important working of intelligence that solves a problem, when facing a new situation, without the method of trial and error. Foresight</td>
+</tr>
+<tr>
+<td data-label="Who, and where"><em>Digital Daijisen</em> (a Japanese dictionary)</td>
+<td data-label="What insight was said to be">Observing things and seeing through to their essence, or to what lies deep within them. Seeing ahead</td>
+</tr>
+<tr>
+<td data-label="Who, and where"><em>Sekai Daihyakka Jiten</em>, revised edition (a Japanese encyclopedia; entry by Okui Kazumitsu)</td>
+<td data-label="What insight was said to be">A term of animal psychology, from Gestalt psychology. Grasping the connection of the whole from the elements of each situation. A kind of leaping process of understanding that presupposes memories of past trial and error</td>
+</tr>
+<tr>
+<td data-label="Who, and where"><em>Nihon Daihyakka Zensho (Nipponica)</em> (a Japanese encyclopedia; entry by Ogawa Takashi)</td>
+<td data-label="What insight was said to be">In a problem-solving situation, seeing ahead to the action that is the key to the solution. The reconstruction of experience, or a change of structure, is the point</td>
+</tr>
+<tr>
+<td data-label="Who, and where">American Psychological Association, <em>APA Dictionary of Psychology</em></td>
+<td data-label="What insight was said to be">Discerning the solution to a problem clearly, and often suddenly. The means are not obvious, and may stay so even when one thinks hard about how one got there. In psychotherapy, becoming aware of the sources underlying one's own or others' emotional, cognitive or behavioural responses</td>
+</tr>
+<tr>
+<td data-label="Who, and where">The Pali word vipassanā (Pali Text Society, <em>Pali-English Dictionary</em>)</td>
+<td data-label="What insight was said to be">A word made of vi and passati (to see). Rendered as inward vision, insight, intuition, introspection. Among the uses the dictionary gives are ones that stand beside samatha (calming the mind)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<p>Set side by side, the first sense in the Japanese dictionaries describes a power of the one who sees: seeing through what is hard to see. Psychology's description is of an event: by grasping the structure of the whole, a solution appears as one whole, not as scattered attempts. The APA dictionary adds that how one got there may stay unclear (this page's reading).</p>
+<details class="acc"><summary>More — key sentences of the originals</summary>
+
+<ul>
+<li>Köhler, p. 190: "Only in the former case do we speak of insight" "Hence follows this criterion of insight : the appearance of a complete solution with reference to the whole lay-out of the field." (The former case is behaviour that arises with the structure of the situation taken into account from the start.)</li>
+<li><em>APA Dictionary of Psychology</em>, "insight": "the clear and often sudden discernment of a solution to a problem by means that are not obvious and may never become so"</li>
+<li><em>Pali-English Dictionary</em>, "Vipassanā" (p. 627): "inward vision, insight, intuition, introspection"</li>
+</ul>
+</details>
+
+</div></details><details class="sec" id="where-the-word-insight-came-from" open><summary><h2 class="sec-h2">Where the word insight came from</h2></summary><div class="secbody">
+
+
+<p><a id="is-origin"></a>The Japanese word for insight, 洞察 (dōsatsu), was in use by the late Edo period. The <em>Nihon Kokugo Daijiten</em> gives, as the oldest use in the sense of seeing through things, a letter by Takizawa Bakin of 1836. For the psychological sense (solving a problem without the method of trial and error), it gives a book of 1964.</p>
+<p>The English insight is made of in and sight. The Online Etymology Dictionary gives innsihht of about 1200 first, and describes it as seeing with the mind's eye, understanding from within. It says that the word later came to be taken as "a looking into something else", and that by the 1580s it had moved to the sense of an understanding that sees into character or hidden nature. It adds that Dutch inzigt and German Einsicht are made the same way.</p>
+<p>Insight as a term of psychology translates the German Einsicht. The translator's note in the English edition of Köhler states that in this book Einsicht has been rendered both as intelligence and as insight (p. 219). The Japanese encyclopedia also gives insight and Einsicht side by side under its entry (<em>Nihon Daihyakka Zensho</em>).</p>
+</div></details><details class="sec" id="why-the-word-insight-was-cut-out" open><summary><h2 class="sec-h2">Why the word insight was cut out</h2></summary><div class="secbody">
+
+
+<p><a id="is-why"></a>Psychology needed the word insight because there was a view that explained animals' problem solving only as the piling up of chance attempts.</p>
+<p>Köhler writes of the theory that explains solutions by chance combinations and of insight as opposed to each other. In the chance theory, each part of the solution has no unity with the structure of the situation, and the parts have none with one another. For insight, he writes, the course of the solution itself must be a whole, and a whole with the situation as seen (pp. 190–191). He also writes that to accept the chance theory is to admit that animals have no insight at all (p. 218).</p>
+<p>The <em>Nihon Daihyakka Zensho</em> explains the same contrast with Köhler's detour experiments with chimpanzees and Thorndike's puzzle-box experiments. The course by which a cat, repeating attempts and failures, comes out of the box by what looks like chance, is called trial-and-error learning. It adds, however, that this distinction is descriptive: depending on the structure and difficulty of the problem situation, one or the other stands out.</p>
+<p>The first sense in the Japanese dictionaries (seeing through) was in use before the psychological term. Psychology can be seen as giving that word the content of grasping the structure of the whole field (this page's reading).</p>
+</div></details><details class="sec" id="fine-points-in-the-shadow-of-insight" open><summary><h2 class="sec-h2">Fine points in the shadow of insight</h2></summary><div class="secbody">
+
+
+<p><a id="is-details"></a>Under the word insight there are some places that are easy to mistake.</p>
+<ul>
+<li><strong>Learning and insight are different</strong>: The <em>Sekai Daihyakka Jiten</em> writes that complex learning cannot do without the process of insight, but that learning itself differs from insight. It also writes that insight is a kind of leaping process of understanding that presupposes memories of past trial and error. It does not say that insight alone appears where there has been no trial and error.</li>
+<li><strong>How one got there may stay unsaid</strong>: The APA dictionary writes that the means by which a solution is discerned in insight may not become clear, even when one thinks hard about it afterwards. Being able to say where one pointed and being able to say how one could point there are different.</li>
+<li><strong>Impasse, and the turn of a way of seeing</strong>: Experimental research on problems that need insight proposes that an impasse is broken when the way of seeing the problem changes. The content is on "<a href="creative-thinking-en.html">What Is Creative Thinking?</a>".</li>
+<li><strong>Piled-up insight still stays within words</strong>: Cook-Greuter writes of the view at one stage of ego development (Construct-aware) that, within the meaning-making of reasoning through words and symbols, however much abstraction and insight one piles up, one is always cut off from the nondual (p. 76). She goes on that people at this stage see truth through understanding by representation as always partial and bound to a viewpoint. The content is on "<a href="developmental-stages.html">自我の発達段階とは</a>" (in Japanese).</li>
+</ul>
+<p>🚧 Other fine points are under construction.</p>
+</div></details><details class="sec" id="how-insight-is-provisionally-defined" open><summary><h2 class="sec-h2">How insight is provisionally defined</h2></summary><div class="secbody">
+
+
+<p><a id="is-definition"></a>This page places insight, for now, as follows.</p>
+<p><strong>Insight is a way of pointing to a place that cannot be put into words. Where it points is not stated as final, and is placed provisionally.</strong></p>
+<p>This definition is not a rewording of any row of the table of descriptions. It has sides close to Köhler's solution that appears when the structure of the whole is grasped, and to the APA dictionary's note that how one got there may stay unclear. Neither of them, though, goes as far as saying that where it points cannot be put into words.</p>
+</div></details><details class="sec" id="applied-to-the-five-stages-of-creation" open><summary><h2 class="sec-h2">Applied to the five stages of creation</h2></summary><div class="secbody">
+
+
+<p>Applying it is on hold. Whether insight can be seen as a process in one of the five stages of creation (field, wave, edge, vortex, bundle) has not yet been judged.</p>
+</div></details><details class="sec" id="what-insight-points-to-within-this-site" open><summary><h2 class="sec-h2">What insight points to within this site</h2></summary><div class="secbody">
+
+
+<p><a id="is-in-site"></a>This site uses the word insight in the following places.</p>
+<ul>
+<li><a href="ai-kabeuchi-en.html#kb-insight">An AI sounding board for research</a>: when theories and AI answers are layered as sides, places come out where one can point and ask whether the core of the shape might be here. Pointing to one place in that way is called insight.</li>
+<li><a href="three-axes.html">三つの軸で照らすとは</a> (What is illuminating with three axes; in Japanese): a way of choosing the sides to layer as three that are as far from one another as possible, and pointing to where the three pull on one another. It is one way of choosing sides when the word insight is used.</li>
+</ul>
+</div></details><details class="sec" id="how-it-may-be-received-at-different-stages-of-development" open><summary><h2 class="sec-h2">How it may be received at different stages of development</h2></summary><div class="secbody">
+
+
+<p>🚧 Under construction</p>
+</div></details><details class="sec" id="open-questions" open><summary><h2 class="sec-h2">Open questions</h2></summary><div class="secbody">
+
+
+<ul>
+<li>How can one check whether the place pointed to was right?</li>
+<li>Where do insight and a mere idea, or a snap judgment, part?</li>
+<li>Does a place that cannot be put into words stay so forever, or can it simply not be put into words yet?</li>
+</ul>
+</div></details><details class="sec" id="how-this-page-was-made"><summary><h2 class="sec-h2">How this page was made</h2></summary><div class="secbody">
+<p>This page is a concept page that defines the word insight, into which Claude wrote the descriptions so far, the origin of the word and the fine points after reading the original sources. Köhler was checked in the text of the second English edition (pp. 190–191, 218–219), and the dictionaries in the text of their public pages. The research on problems that need insight and Cook-Greuter's description of the stage are cited as checked against the text on "What Is Creative Thinking?" and "自我の発達段階とは". The translations and the arrangement of the descriptions are Claude's, and are marked "this page's reading" where that applies. The provisional definition places this site's use of the word for now. The English edition was translated by Claude from the Japanese page; the paraphrases of the Japanese dictionaries are Claude's translations.</p>
+</div></details><details class="sec" id="sources"><summary><h2 class="sec-h2">Sources</h2></summary><div class="secbody">
+<details class="acc"><summary>Sources</summary>
+
+<ul>
+<li>Köhler, W. (1927). <em>The Mentality of Apes</em> (E. Winter, Trans.; 2nd ed., revised). Kegan Paul, Trench, Trubner / Harcourt, Brace. <a href="https://archive.org/details/in.ernet.dli.2015.187610">Internet Archive (scan by the Digital Library of India; 1931 printing)</a>. Checked against the text (pp. 190–191, 218–219; read in the OCR text).</li>
+<li>"<a href="https://kotobank.jp/word/%E6%B4%9E%E5%AF%9F">洞察</a>", Kotobank. The entries in <em>Digital Daijisen</em>, <em>Seisen-ban Nihon Kokugo Daijiten</em>, <em>Kaitei Shinpan Sekai Daihyakka Jiten</em> (Okui Kazumitsu) and <em>Nihon Daihyakka Zensho (Nipponica)</em> (Ogawa Takashi). In Japanese. Checked against the text (the letter and book the dictionary cites were not opened).</li>
+<li>American Psychological Association. "<a href="https://dictionary.apa.org/insight">insight</a>". <em>APA Dictionary of Psychology</em> (updated 2018-04-19). Checked against the text.</li>
+<li>Online Etymology Dictionary. "insight (n.)" (<a href="https://web.archive.org/web/20250120174730/https://www.etymonline.com/word/insight">Wayback record of 2025-01-20</a>). Checked against the text.</li>
+<li>Rhys Davids, T. W., &amp; Stede, W. (Eds.). <em>The Pali Text Society's Pali-English Dictionary</em>. "Vipassanā", p. 627 (<a href="https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=vipassan%C4%81&amp;searchhws=yes&amp;matchtype=exact">Digital Dictionaries of South Asia edition, University of Chicago</a>). Checked against the text.</li>
+<li>Knoblich, G., Ohlsson, S., Haider, H., &amp; Rhenius, D. (1999). Constraint relaxation and chunk decomposition in insight problem solving. <em>Journal of Experimental Psychology: Learning, Memory, and Cognition</em>, 25(6), 1534–1555. <a href="https://doi.org/10.1037/0278-7393.25.6.1534">doi:10.1037/0278-7393.25.6.1534</a> (the check is in the sources of "<a href="creative-thinking-en.html">What Is Creative Thinking?</a>").</li>
+<li>Cook-Greuter, S. R. (2013). <a href="https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf"><em>Nine Levels of Increasing Embrace in Ego Development</em></a> (prepublication version; a copy of the version once on the author's site). Checked against the text (p. 76; page numbers are those of the paper's print).</li>
+</ul>
+</details>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="insight.html" hreflang="ja" lang="ja">Japanese original</a> ・
+                <a href="../index.html?lang=en">Project Design Theory</a> ・
+                <a href="ai-kabeuchi-en.html">An AI Sounding Board for Research</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

@@ -95,7 +95,7 @@ Each paper, too, is one side of the elephant. So that this can be left to the re
 
 <!--OPEN-->
 
-<a id="kb-insight"></a>What is one doing when one layers sides to see the shape of the whole? Layering brings out places one can point to, asking whether the core of the shape might be here. This page speaks of insight as that way of pointing to a place that cannot be put into words.
+<a id="kb-insight"></a>What is one doing when one layers sides to see the shape of the whole? Layering brings out places one can point to, asking whether the core of the shape might be here. This page speaks of insight as that way of pointing to a place that cannot be put into words. How the word insight has been described, and this site's provisional definition, are gathered on "[What Is Insight?](insight-en.html)".
 
 The sides to layer are chosen to be as far from one another as possible. Layering only theories from nearby fields or the same era just thickens sides that face the same way, and the shape is slow to appear.
 
