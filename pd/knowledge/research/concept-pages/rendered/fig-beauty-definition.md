@@ -2,7 +2,7 @@
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
-- クラス：「美」（抽象）
+- クラス：「美」
 - 性質（属性）：「ありか」「脳の働き」「考えへの働き」「基準」「語られ方」
 - つながり（関連）：「美駆動思考」「Love駆動開発」
 - 区別するもの：「理解」
@@ -15,11 +15,10 @@
 <p class="fig-title"><b>美のクラス図</b> <a class="info-i" href="#fig-beauty-definition-props" aria-label="美のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-beauty-definition" data-zoom data-zoom-title="美のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 508" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「美」（ありか・脳の働き・考えへの働き・基準・語られ方）があり、下位の分け方として、オイラーの等式・『チ。』の理論の美・寂びの三つの美が並びます。理解との区別の線、美駆動思考と Love駆動開発とのつながりの線、三つの共通を原典が言うと読まないという制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 508" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に Class「美」（ありか・脳の働き・考えへの働き・基準・語られ方）があり、下位の分け方として、オイラーの等式・『チ。』の理論の美・寂びの三つの美が並びます。理解との区別の線、美駆動思考と Love駆動開発とのつながりの線、三つの共通を原典が言うと読まないという制約の注があります。">
 <rect width="1200" height="508" fill="#ffffff"/>
 <rect x="382.5" y="110" width="435" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="132" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
-<text x="600" y="164" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">美</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">美</text>
 <rect x="382.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="457.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="457.5,70 457.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M449.5,94.0 L457.5,110 L465.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>

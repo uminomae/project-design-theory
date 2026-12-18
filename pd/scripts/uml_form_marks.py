@@ -444,7 +444,7 @@ def props(md, ktype=None):
         c = uml_class_marks.parse(md)
         out = ["図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）",
                check_kind or "ページの種類（ナレッジタイプ）：概念ページ（class の印）",
-               f"クラス：「{c['class']}」" + ("（抽象）" if c.get("abstract") else "")]
+               f"クラス：「{c['class']}」"]
         if c["general"]:
             out.append("何の一種か（汎化）：" + _q(g if isinstance(g, str) else g[0] for g in c["general"]))
         if c["attr"]:

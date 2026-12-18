@@ -2,8 +2,7 @@
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
 <rect width="1200" height="728" fill="#ffffff"/>
 <rect x="325.5" y="110" width="549" height="282" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="132" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
-<text x="600" y="164" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">プロジェクト</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">プロジェクト</text>
 <rect x="325.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="400.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="400.5,70 400.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M392.5,94.0 L400.5,110 L408.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>

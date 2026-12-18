@@ -2,7 +2,7 @@
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
-- クラス：「リーダーシップ」（抽象）
+- クラス：「リーダーシップ」
 - 性質（属性）：「向かう先」「働きかけ方」「まとめるもの」「二つの働き」「働く所」
 - つながり（関連）：「自我の発達段階」「プロジェクトマネジメント」「計画」
 - 区別するもの：「社会的影響力」「権力・支配」
@@ -17,11 +17,10 @@
 <p class="fig-title"><b>リーダーシップのクラス図</b> <a class="info-i" href="#fig-leadership-definition-props" aria-label="リーダーシップのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-leadership-definition" data-zoom data-zoom-title="リーダーシップのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="リーダーシップのクラス図。リーダーシップは一般の語そのもの（抽象）。性質は五つ：集団が目指すものへ向かう。集団の内から人に働きかける。人の動きと関わりをまとめる。目標の達成（P）と集団の維持（M）の二つの働きがある。率いる人と集団のあいだで働く。下位の言い方は、フォレット・三隅・グリーンリーフ・このサイトの一旦の定義（強めて描く）。プロジェクトマネジメント・計画・自我の発達段階につながり、社会的影響力（一つの項目に並ぶ）・権力と支配（支配せず、表して導く）とは区別する。創造の5段階への当てはめは保留。制約は二つ：率いる人ひとりの性質と読まない、段階と変容の結びつきを統計で確かめたと読まない。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="リーダーシップのクラス図。リーダーシップは一般の語そのもの。性質は五つ：集団が目指すものへ向かう。集団の内から人に働きかける。人の動きと関わりをまとめる。目標の達成（P）と集団の維持（M）の二つの働きがある。率いる人と集団のあいだで働く。下位の言い方は、フォレット・三隅・グリーンリーフ・このサイトの一旦の定義（強めて描く）。プロジェクトマネジメント・計画・自我の発達段階につながり、社会的影響力（一つの項目に並ぶ）・権力と支配（支配せず、表して導く）とは区別する。創造の5段階への当てはめは保留。制約は二つ：率いる人ひとりの性質と読まない、段階と変容の結びつきを統計で確かめたと読まない。">
 <rect width="1200" height="748" fill="#ffffff"/>
 <rect x="363.5" y="110" width="473" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="132" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
-<text x="600" y="164" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">リーダーシップ</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">リーダーシップ</text>
 <rect x="363.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="438.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="438.5,70 438.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M430.5,94.0 L438.5,110 L446.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>

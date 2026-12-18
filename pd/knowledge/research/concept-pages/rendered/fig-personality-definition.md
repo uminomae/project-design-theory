@@ -2,7 +2,7 @@
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
-- クラス：「性格」（抽象）
+- クラス：「性格」
 - 性質（属性）：「中身」「働き」「形づくるもの」
 - つながり（関連）：「心理的防衛機制」「パーソナリティ障害」「エニアグラム」
 - 制約：「四つの見方を、同じ組み立てと読まない」「障害の型と一対一に対応すると読まない」
@@ -15,11 +15,10 @@
 <p class="fig-title"><b>性格のクラス図</b> <a class="info-i" href="#fig-personality-definition-props" aria-label="性格のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-personality-definition" data-zoom data-zoom-title="性格のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 564" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の性格の箱（中身・働き・形づくるもの）があり、下に言い方の下位（型・特性・恐れと備え・pjdhiro の見方を強める）、横に心理的防衛機制・パーソナリティ障害・エニアグラムへの関連と、二つの制約の注が付きます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 564" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に性格の箱（中身・働き・形づくるもの）があり、下に言い方の下位（型・特性・恐れと備え・pjdhiro の見方を強める）、横に心理的防衛機制・パーソナリティ障害・エニアグラムへの関連と、二つの制約の注が付きます。">
 <rect width="1200" height="564" fill="#ffffff"/>
 <rect x="410.0" y="110" width="380" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="132" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
-<text x="600" y="164" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">性格</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">性格</text>
 <rect x="410.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="485.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="485.0,70 485.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,94.0 L485.0,110 L493.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>

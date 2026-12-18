@@ -24,319 +24,266 @@
  "classes": {
   "安心": {
    "slug": "anshin",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "不安": {
    "slug": "anxiety",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "美": {
    "slug": "beauty",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "C4 モデル": {
    "slug": "c4-model",
-   "abstract": false,
    "knowledgeType": "ext-lib",
    "live": true
   },
   "認知の降伏": {
    "slug": "cognitive-surrender",
-   "abstract": false,
    "knowledgeType": "ext-lib",
    "live": true
   },
   "理解負債": {
    "slug": "comprehension-debt-term",
-   "abstract": false,
    "knowledgeType": "std-lib",
    "live": true
   },
   "創造的思考": {
    "slug": "creative-thinking",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "負債": {
    "slug": "debt",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "意思決定": {
    "slug": "decision-making",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "心理的防衛機制": {
    "slug": "defense-mechanisms",
-   "abstract": false,
    "knowledgeType": "std-lib",
    "live": true
   },
   "デザイン": {
    "slug": "design",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "自我の発達段階": {
    "slug": "developmental-stages",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "DITA": {
    "slug": "dita",
-   "abstract": false,
    "knowledgeType": "ext-lib",
    "live": true
   },
   "エフェクチュエーション": {
    "slug": "effectuation",
-   "abstract": false,
    "knowledgeType": "ext-lib",
    "live": true
   },
   "感情": {
    "slug": "emotion",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "感情処理": {
    "slug": "emotional-processing",
-   "abstract": false,
    "knowledgeType": "own-lib",
    "live": true
   },
   "共感": {
    "slug": "empathy",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "エニアグラム": {
    "slug": "enneagram",
-   "abstract": false,
    "knowledgeType": "std-lib",
    "live": true
   },
   "Falling": {
    "slug": "falling",
-   "abstract": false,
    "knowledgeType": "own-lib",
    "live": true
   },
   "赦しと救い": {
    "slug": "forgiveness-salvation",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "重力の井戸": {
    "slug": "gravity-well",
-   "abstract": false,
    "knowledgeType": "own-lib",
    "live": true
   },
   "般若心経": {
    "slug": "heart-sutra",
-   "abstract": false,
    "knowledgeType": "ext-lib",
    "live": true
   },
   "抱持": {
    "slug": "holding",
-   "abstract": false,
    "knowledgeType": "own-lib",
    "live": true
   },
   "情報処理": {
    "slug": "information-processing",
-   "abstract": false,
    "knowledgeType": "std-lib",
    "live": true
   },
   "内発的動機": {
    "slug": "intrinsic-motivation",
-   "abstract": false,
    "knowledgeType": "std-lib",
    "live": true
   },
   "知への信頼": {
    "slug": "knowledge-trust",
-   "abstract": false,
    "knowledgeType": "own-lib",
    "live": true
   },
   "ナレッジタイプ": {
    "slug": "knowledge-type",
-   "abstract": false,
    "knowledgeType": "own-lib",
    "live": true
   },
   "構想": {
    "slug": "kousou",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "リーダーシップ": {
    "slug": "leadership",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "メタ認知": {
    "slug": "metacognition",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "中動": {
    "slug": "middle-voice",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "ネガティブ・ケイパビリティ": {
    "slug": "negative-capability",
-   "abstract": false,
    "knowledgeType": "ext-lib",
    "live": true
   },
   "不二（非二元）": {
    "slug": "nondual",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "性格": {
    "slug": "personality",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "計画": {
    "slug": "plan",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "プロジェクト": {
    "slug": "project",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "プロジェクトマネジメント": {
    "slug": "project-management",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "恐れの種類": {
    "slug": "protected-holes",
-   "abstract": false,
    "knowledgeType": "own-lib",
    "live": true
   },
   "心理的安全性": {
    "slug": "psychological-safety",
-   "abstract": false,
    "knowledgeType": "std-lib",
    "live": true
   },
   "心理的ウェルビーイング": {
    "slug": "psychological-well-being",
-   "abstract": false,
    "knowledgeType": "ext-lib",
    "live": true
   },
   "推論": {
    "slug": "reasoning",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "自他境界": {
    "slug": "self-other-boundary",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "自己実現": {
    "slug": "self-realization",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "シャドー": {
    "slug": "shadow",
-   "abstract": false,
    "knowledgeType": "ext-lib",
    "live": true
   },
   "止観": {
    "slug": "shikan",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "ソフトスキル・非認知能力": {
    "slug": "soft-skills",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "思考": {
    "slug": "thinking",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "三つの軸で照らす": {
    "slug": "three-axes",
-   "abstract": false,
    "knowledgeType": "own-lib",
    "live": true
   },
   "時間": {
    "slug": "time",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "信頼": {
    "slug": "trust",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "UML": {
    "slug": "uml",
-   "abstract": false,
    "knowledgeType": "ext-lib",
    "live": true
   },
   "脆弱性": {
    "slug": "vulnerability",
-   "abstract": true,
    "knowledgeType": "std-lib",
    "live": true
   },
   "目撃者": {
    "slug": "witness",
-   "abstract": false,
    "knowledgeType": "std-lib",
    "live": true
   }
@@ -354,7 +301,6 @@
    ],
    "class": {
     "name": "安心",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -435,7 +381,6 @@
    ],
    "class": {
     "name": "不安",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -514,7 +459,6 @@
    ],
    "class": {
     "name": "美",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -662,7 +606,6 @@
    ],
    "class": {
     "name": "C4 モデル",
-    "abstract": false,
     "general": [
      {
       "to": "設計の図の描き方",
@@ -735,7 +678,6 @@
    ],
    "class": {
     "name": "認知の降伏",
-    "abstract": false,
     "general": [
      {
       "to": "AI への任せ方",
@@ -808,7 +750,6 @@
    ],
    "class": {
     "name": "理解負債",
-    "abstract": false,
     "general": [
      {
       "to": "負債",
@@ -897,7 +838,6 @@
    ],
    "class": {
     "name": "創造的思考",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -977,7 +917,6 @@
    ],
    "class": {
     "name": "負債",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -1058,7 +997,6 @@
    ],
    "class": {
     "name": "意思決定",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -1139,7 +1077,6 @@
    ],
    "class": {
     "name": "心理的防衛機制",
-    "abstract": false,
     "general": [
      {
       "to": "対処の仕組み",
@@ -1266,7 +1203,6 @@
    ],
    "class": {
     "name": "デザイン",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -1356,7 +1292,6 @@
    ],
    "class": {
     "name": "自我の発達段階",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -1436,7 +1371,6 @@
    ],
    "class": {
     "name": "DITA",
-    "abstract": false,
     "general": [
      {
       "to": "文書の仕組み",
@@ -1514,7 +1448,6 @@
    ],
    "class": {
     "name": "エフェクチュエーション",
-    "abstract": false,
     "general": [
      {
       "to": "決め方の過程",
@@ -1595,7 +1528,6 @@
    ],
    "class": {
     "name": "感情",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -1682,7 +1614,6 @@
    ],
    "class": {
     "name": "感情処理",
-    "abstract": false,
     "general": [
      {
       "to": "情報処理",
@@ -1763,7 +1694,6 @@
    ],
    "class": {
     "name": "共感",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -1858,7 +1788,6 @@
    ],
    "class": {
     "name": "エニアグラム",
-    "abstract": false,
     "general": [
      {
       "to": "性格の類型",
@@ -1934,7 +1863,6 @@
    ],
    "class": {
     "name": "Falling",
-    "abstract": false,
     "general": [
      {
       "to": "見る向き",
@@ -2123,7 +2051,6 @@
    ],
    "class": {
     "name": "赦しと救い",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -2199,7 +2126,6 @@
    ],
    "class": {
     "name": "重力の井戸",
-    "abstract": false,
     "general": [
      {
       "to": "模式図",
@@ -2293,7 +2219,6 @@
    ],
    "class": {
     "name": "般若心経",
-    "abstract": false,
     "general": [
      {
       "to": "般若経",
@@ -2384,7 +2309,6 @@
    ],
    "class": {
     "name": "抱持",
-    "abstract": false,
     "general": [
      {
       "to": "欠損駆動思考の働き",
@@ -2575,7 +2499,6 @@
    ],
    "class": {
     "name": "情報処理",
-    "abstract": false,
     "general": [],
     "attr": [
      {
@@ -2674,7 +2597,6 @@
    ],
    "class": {
     "name": "内発的動機",
-    "abstract": false,
     "general": [
      {
       "to": "欠けに動かされる駆動",
@@ -2759,7 +2681,6 @@
    ],
    "class": {
     "name": "知への信頼",
-    "abstract": false,
     "general": [
      {
       "to": "信頼",
@@ -2842,7 +2763,6 @@
    ],
    "class": {
     "name": "ナレッジタイプ",
-    "abstract": false,
     "general": [
      {
       "to": "ページの分け方",
@@ -2939,7 +2859,6 @@
    ],
    "class": {
     "name": "構想",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -3034,7 +2953,6 @@
    ],
    "class": {
     "name": "リーダーシップ",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -3323,7 +3241,6 @@
    ],
    "class": {
     "name": "メタ認知",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -3432,7 +3349,6 @@
    ],
    "class": {
     "name": "中動",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -3864,7 +3780,6 @@
    ],
    "class": {
     "name": "ネガティブ・ケイパビリティ",
-    "abstract": false,
     "general": [],
     "attr": [
      {
@@ -3980,7 +3895,6 @@
    ],
    "class": {
     "name": "不二（非二元）",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -4065,7 +3979,6 @@
    ],
    "class": {
     "name": "性格",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -4131,7 +4044,6 @@
    ],
    "class": {
     "name": "計画",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -4216,7 +4128,6 @@
    ],
    "class": {
     "name": "プロジェクト",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -4295,7 +4206,6 @@
    ],
    "class": {
     "name": "プロジェクトマネジメント",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -4378,7 +4288,6 @@
    ],
    "class": {
     "name": "恐れの種類",
-    "abstract": false,
     "general": [
      {
       "to": "恐れ",
@@ -4621,7 +4530,6 @@
    ],
    "class": {
     "name": "心理的安全性",
-    "abstract": false,
     "general": [],
     "attr": [
      {
@@ -4694,7 +4602,6 @@
    ],
    "class": {
     "name": "心理的ウェルビーイング",
-    "abstract": false,
     "general": [
      {
       "to": "心のよい状態",
@@ -4757,7 +4664,6 @@
    ],
    "class": {
     "name": "推論",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -4831,7 +4737,6 @@
    ],
    "class": {
     "name": "自他境界",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -4917,7 +4822,6 @@
    ],
    "class": {
     "name": "自己実現",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -4993,7 +4897,6 @@
    ],
    "class": {
     "name": "シャドー",
-    "abstract": false,
     "general": [],
     "attr": [
      {
@@ -5075,7 +4978,6 @@
    ],
    "class": {
     "name": "止観",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -5256,7 +5158,6 @@
    ],
    "class": {
     "name": "ソフトスキル・非認知能力",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -5337,7 +5238,6 @@
    ],
    "class": {
     "name": "思考",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -5430,7 +5330,6 @@
    ],
    "class": {
     "name": "三つの軸で照らす",
-    "abstract": false,
     "general": [],
     "attr": [
      {
@@ -5509,7 +5408,6 @@
    ],
    "class": {
     "name": "時間",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -5618,7 +5516,6 @@
    ],
    "class": {
     "name": "信頼",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -5723,7 +5620,6 @@
    ],
    "class": {
     "name": "UML",
-    "abstract": false,
     "general": [
      {
       "to": "モデルの言語",
@@ -5878,7 +5774,6 @@
    ],
    "class": {
     "name": "脆弱性",
-    "abstract": true,
     "general": [],
     "attr": [
      {
@@ -5938,7 +5833,6 @@
    ],
    "class": {
     "name": "目撃者",
-    "abstract": false,
     "general": [],
     "attr": [
      {

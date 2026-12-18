@@ -18,6 +18,9 @@
    アダプタの表の 1 列目と同じ並びか（二枚をまたぐ点検）。
 7. 段 6：やり方・アダプタ・テストコード・記録のページは、図「（ページ）-uml」を開いて置き、置いた図が今の印と形から描いたものと同じか。
 8. 公開の概念ページ（concept-pages.json の type が concept で、html を持つもの）は、どれも印を持つ（2026-12-17。印の無いページを残さない）。
+9. 種類と形（§8.5・2026-12-18）：class の印に抽象（| abstract）を付けない。自作ライブラリ（own-lib）のページは、
+   一般化（general）か «区別»（distinct）を一つは持つ。標準ライブラリ（std-lib）に下位の組（genset）が無ければ知らせる。
+   種類はページの雛形（pd/scripts/reader-（ページ）-template.html）の head の pd-knowledge-type から読む。
 
 見るのは pd/knowledge/ の下の正本 md（READER-*.md）のうち、git が追うものと、まだ add していない新しいもの。
 """
@@ -37,6 +40,7 @@ import uml_form_marks  # noqa: E402
 FIGURES = PD / "knowledge/research/concept-pages/concept-figures.json"
 PAGES = PD / "knowledge/research/concept-pages/concept-pages.json"
 ANY = re.compile(r"<!--UML:(.*?)-->", re.S)
+KTYPE = re.compile(r'<meta name="pd-knowledge-type" content="([^"]+)"')
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧）。描く道具と同じ表を引く
 FIELDS = uml_class_marks.FIELDS
 FORM = ("interface", "tests", "instances")
@@ -74,6 +78,10 @@ def main():
                 bad = True
                 continue
             kind, rest = m.groups()
+            if kind == "class" and [x.strip() for x in rest.split("|")][1:] == ["abstract"]:
+                errs.append(f"{rel}：class の印に抽象（| abstract）がある。抽象は使わない（設計書 §8.5 の「種類と形」）")
+                bad = True
+                continue
             if kind not in FIELDS:
                 errs.append(f"{rel}：知らない印の種類 {kind}（決まりは {'・'.join(FIELDS)}）")
                 bad = True
@@ -123,6 +131,14 @@ def main():
             errs.append(f"{rel}：class の印が {md.count('<!--UML:class ')} 個（ページに一つ）")
             bad = True
         marked[page] = (rel, md, bad)
+        # 種類と形（§8.5・2026-12-18）：種類から引く形は、§6 の書き方の決まりの写しだけ
+        tp = REPO / "pd" / "scripts" / f"reader-{page}-template.html"
+        km = KTYPE.search(tp.read_text(encoding="utf-8")) if tp.exists() else None
+        kt = km.group(1) if km else None
+        if kt == "own-lib" and "<!--UML:general " not in md and "<!--UML:distinct " not in md:
+            errs.append(f"{rel}：自作ライブラリのページに、近い標準の語との一般化（general）も «区別»（distinct）も無い")
+        if kt == "std-lib" and "<!--UML:genset " not in md:
+            notes.append(f"{rel}：標準ライブラリのページに、ほかの言い方と並べる下位の組（genset）がまだ無い")
 
     for page, (rel, md, bad) in marked.items():
         fid = f"{page}-definition"

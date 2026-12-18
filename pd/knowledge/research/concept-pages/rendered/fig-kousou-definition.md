@@ -2,7 +2,7 @@
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
-- クラス：「構想」（抽象）
+- クラス：「構想」
 - 性質（属性）：「向き」「中身」「始め方」「見積もり方」「もたらすもの」「二つの側」
 - つながり（関連）：「デザイン」「Love駆動開発」「自我の発達段階」
 - 区別するもの：「計画」「構想力」
@@ -17,11 +17,10 @@
 <p class="fig-title"><b>構想のクラス図</b> <a class="info-i" href="#fig-kousou-definition-props" aria-label="構想のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-kousou-definition" data-zoom data-zoom-title="構想のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="構想のクラス図。構想は一般の語そのもの（抽象）。性質は六つ：これからすることに向く。中身と道筋を、先に組み立てて思い描く。始め方は市場の予測からも、手元の手段からも。見積もり方は計画の中身からも、似た事例の分布からも。もたらすものは誤った認識にも、創造的な認識にも。組み立てる働きと、思い描かれた像の二つの側を持つ。下位の言い方は、辞書・事業の研究・哲学・このサイトの一旦の定義（強めて描く）。デザイン・Love駆動開発・自我の発達段階につながり、計画（類語に並ぶ）・構想力（構想する力・想像力）とは区別する。創造の5段階への当てはめは保留。制約は二つ：構想の出どころを一つに決めて読まない、段階の上下を優劣と読まない。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="構想のクラス図。構想は一般の語そのもの。性質は六つ：これからすることに向く。中身と道筋を、先に組み立てて思い描く。始め方は市場の予測からも、手元の手段からも。見積もり方は計画の中身からも、似た事例の分布からも。もたらすものは誤った認識にも、創造的な認識にも。組み立てる働きと、思い描かれた像の二つの側を持つ。下位の言い方は、辞書・事業の研究・哲学・このサイトの一旦の定義（強めて描く）。デザイン・Love駆動開発・自我の発達段階につながり、計画（類語に並ぶ）・構想力（構想する力・想像力）とは区別する。創造の5段階への当てはめは保留。制約は二つ：構想の出どころを一つに決めて読まない、段階の上下を優劣と読まない。">
 <rect width="1200" height="748" fill="#ffffff"/>
 <rect x="344.5" y="110" width="511" height="282" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="132" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
-<text x="600" y="164" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">構想</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">構想</text>
 <rect x="344.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="419.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="419.5,70 419.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M411.5,94.0 L419.5,110 L427.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>

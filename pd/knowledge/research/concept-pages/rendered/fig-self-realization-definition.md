@@ -2,7 +2,7 @@
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
-- クラス：「自己実現」（抽象）
+- クラス：「自己実現」
 - 性質（属性）：「実現するもの」「始まり」「現れ方」
 - つながり（関連）：「信頼」「自我の発達段階」「心理的防衛機制」「不安」
 - 区別するもの：「自尊感情」
@@ -16,11 +16,10 @@
 <p class="fig-title"><b>自己実現のクラス図</b> <a class="info-i" href="#fig-self-realization-definition-props" aria-label="自己実現のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-self-realization-definition" data-zoom data-zoom-title="自己実現のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「自己実現」を一つの抽象のクラスとして描き、いまある自己・受け容れる始まり・守りを外した現れの三つの属性と、倫理学・ゴールドスタイン・ユング・マズローと一旦の定義を並べた言い方の下位、自尊感情との区別、信頼・自我の発達段階・心理的防衛機制・不安への線、四つの制約を添えた図。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「自己実現」を一つのクラスとして描き、いまある自己・受け容れる始まり・守りを外した現れの三つの属性と、倫理学・ゴールドスタイン・ユング・マズローと一旦の定義を並べた言い方の下位、自尊感情との区別、信頼・自我の発達段階・心理的防衛機制・不安への線、四つの制約を添えた図。">
 <rect width="1200" height="780" fill="#ffffff"/>
 <rect x="410.0" y="110" width="380" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="132" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
-<text x="600" y="164" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">自己実現</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自己実現</text>
 <rect x="410.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="485.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="485.0,70 485.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,94.0 L485.0,110 L493.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>

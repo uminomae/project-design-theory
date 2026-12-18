@@ -2,7 +2,7 @@
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
-- クラス：「自他境界」（抽象）
+- クラス：「自他境界」
 - 性質（属性）：「中身」「分けられない状態」「置かれる段」「育ち」「分ける動き」「相手の安心」
 - つながり（関連）：「情動伝染」「共感」
 - 区別するもの：「感情メタ認知」「personal boundaries」
@@ -16,11 +16,10 @@
 <p class="fig-title"><b>自他境界のクラス図</b> <a class="info-i" href="#fig-self-other-boundary-definition-props" aria-label="自他境界のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-self-other-boundary-definition" data-zoom data-zoom-title="自他境界のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 692" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の自他境界の箱（中身・分けられない状態・置かれる段・育ち・分ける動き）があり、下に言い方の下位（自他の区別・自己の分化・心理的境界を強める）と、境界と相手の安心の四つの組み合わせ、横に感情メタ認知・personal boundaries との区別、情動伝染・共感への関連、三つの制約の注が付きます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 692" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に自他境界の箱（中身・分けられない状態・置かれる段・育ち・分ける動き）があり、下に言い方の下位（自他の区別・自己の分化・心理的境界を強める）と、境界と相手の安心の四つの組み合わせ、横に感情メタ認知・personal boundaries との区別、情動伝染・共感への関連、三つの制約の注が付きます。">
 <rect width="1200" height="692" fill="#ffffff"/>
 <rect x="335.0" y="110" width="530" height="282" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="132" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
-<text x="600" y="164" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">自他境界</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自他境界</text>
 <rect x="335.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="410.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="410.0,70 410.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M402.0,94.0 L410.0,110 L418.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>

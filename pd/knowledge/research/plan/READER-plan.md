@@ -15,7 +15,7 @@
 </div>
 
 <p class="reader-lead" id="pl-definition"><span class="reader-lead__label">一旦の定義</span>計画とは、行う前に、目指すものと、そこへ向かう手段や順序を考えておくこと、またその考えの中身です。段階に分けて形式化した手続きは、計画の一つの形と見ます。</p>
-<!--UML:class 計画 | abstract-->
+<!--UML:class 計画-->
 <!--UML:attr 時 | 行う前に考えておく-->
 <!--UML:attr 考えるもの | 目指すものと、手段や順序-->
 <!--UML:attr 二つの面 | 考えることと、その中身-->
