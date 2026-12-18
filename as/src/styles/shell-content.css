@@ -2,7 +2,7 @@
 
 #graphic-switcher {
   position: fixed;
-  top: calc(var(--as-topbar-height) + 0.7rem);
+  top: calc(var(--as-topbar-actual-height, var(--as-topbar-height)) + 0.7rem);
   left: 1rem;
   z-index: var(--as-z-ui-high);
   display: flex;
@@ -596,7 +596,7 @@ html[lang="en"] #taglines {
 
 @media (max-width: 767.98px) {
   #graphic-switcher {
-    top: calc(var(--as-topbar-height) + 0.5rem);
+    top: calc(var(--as-topbar-actual-height, var(--as-topbar-height)) + 0.5rem);
     left: 0.6rem;
   }
 

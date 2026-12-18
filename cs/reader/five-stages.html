@@ -5,7 +5,7 @@
   再生成: python3 scripts/build-five-stages.py
   デザイン: cs の VI（src/styles/tokens.css の変数と cosmic ambient）。reader-th-template.html と同じ面と見出し。WebGL は使わない
 -->
-<html lang="ja">
+<html lang="ja" data-site-bar-site="creation" data-site-bar-theme="dark" data-site-bar-lang="link" data-page-toc="article.reader-article">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -115,7 +115,7 @@
   *{box-sizing:border-box}
   body{margin:0;color:var(--ink);
     font-family:var(--cs-font-sans-ui);
-    line-height:1.85;padding:26px 16px 70px;
+    line-height:1.85;padding:calc(1.5rem + 3.5rem + 14px) 16px 70px;
     background:
       radial-gradient(1100px 760px at 18% -8%, rgba(var(--ds-color-accent),.10), transparent 60%),
       radial-gradient(1000px 720px at 100% 4%, rgba(var(--ds-color-accent),.07), transparent 55%),
@@ -190,7 +190,12 @@
     border-top:1px solid var(--line);padding-top:14px;}
   footer a{color:var(--link);text-decoration:none;}
   footer a:hover{text-decoration:underline;}
+  @media (max-width:768px){body{padding-top:calc(1rem + 3.5rem + 12px);}}
 </style>
+<!-- 右上の頭の部品（探す・Claude に質問する・☰・JA/EN）と右の目次。pd/src/site-bar.js・page-toc.js・DESIGN-RULES §17a・2026-12-18 -->
+<link rel="stylesheet" href="../../src/styles/site-bar-shell.css" data-site-bar-style="site-bar-shell">
+<link rel="stylesheet" href="../../src/styles/site-bar.css" data-site-bar-style="site-bar">
+<script type="module" src="../../src/site-bar.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -209,7 +214,7 @@
     <p class="reader-lead">創造の5段階（場・波・縁・渦・束）の、今の定義です。定義は暫定で、二つの層で書いています。</p><p class="reader-lead">第 1 層は、pjdhiro の体感から書いた定義です。第 2 層は、ほかの論ではこう言うケースもある、という特徴で、30 の分野の調べで報告されたものです。第 2 層の特徴を一つずつ論じ、第 1 層に組み込んで補強していきます。組み込んだときは、末尾の版の記録に書き足します。</p>
   </header>
 
-  <nav class="reader-toc reader-card" aria-label="目次"><p class="reader-toc-title">目次</p><ol><li><a href="#五つの段の一覧">五つの段の一覧</a></li><li><a href="#第-1-層-pjdhiro-の体感-暫定の定義">第 1 層：pjdhiro の体感（暫定の定義）</a></li><li><a href="#第-2-層-ほかの論ではこう言うケースもある-論じる候補">第 2 層：ほかの論ではこう言うケースもある（論じる候補）</a></li><li><a href="#版の記録">版の記録</a></li></ol></nav>
+  
 
   <article class="reader-article">
 <h2 class="reader-heading" id="五つの段の一覧">五つの段の一覧</h2>

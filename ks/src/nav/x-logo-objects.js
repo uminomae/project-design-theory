@@ -225,9 +225,13 @@ function getXLogoViewportTopPercent() {
     if (typeof window === 'undefined' || !Number.isFinite(window.innerWidth)) {
         return XLOGO_TARGET_VIEWPORT_Y_TOP_PERCENT;
     }
-    return window.innerWidth <= XLOGO_MOBILE_BREAKPOINT
+    const base = window.innerWidth <= XLOGO_MOBILE_BREAKPOINT
         ? XLOGO_MOBILE_TOP_PERCENT
         : XLOGO_TARGET_VIEWPORT_Y_TOP_PERCENT;
+    // 上の題の欄（2026-12-18 に HOME の形にして高くなった）の下に置く。印の上に出る名前（X）の分の余白を足す
+    const topbar = typeof document !== 'undefined' ? document.getElementById('kesson-topbar') : null;
+    if (!topbar || !(window.innerHeight > 0)) return base;
+    return Math.max(base, (topbar.offsetHeight + 72) / window.innerHeight);
 }
 
 function estimateXLogoHalfExtentWorld() {

@@ -172,7 +172,7 @@ def pages():
         if kt in (None, "outside"):
             continue
         t = re.search(r"<title>(.*?)</title>", s, flags=re.S)
-        lang = re.search(r'<html[^>]*\blang="([^"]+)"', s)
+        lang = re.search(r'<html[^>]*(?<![\w-])lang="([^"]+)"', s)
         ver = re.search(r'data-reader-version="([^"]+)"', s)
         u = url_of(rel)
         recs.append({

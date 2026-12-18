@@ -57,7 +57,8 @@ html.ldd-dark .screener-btn.is-primary {
 
 /* 白い面を直に書いている部品（Menu・メニュー・言語の切り替え）を、暗いすりガラスへ */
 html.ldd-dark .menu-toggle,
-html.ldd-dark .lang-toggle {
+html.ldd-dark .lang-toggle,
+html.ldd-dark .site-bar--plate {
     background: rgba(14, 18, 34, 0.85);
     border-color: var(--glass-border-faint);
     color: var(--mid);

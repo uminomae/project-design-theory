@@ -25,7 +25,12 @@ export default (() => {
     return (
       <div class="pd-top-nav">
         <details class="pd-top-nav__details">
-          <summary class="pd-top-nav__summary">{translate("menu.toggle", lang)}</summary>
+          {/* ☰ の丸。読み上げは「サイトメニュー」（サイトの頭の部品と同じ・DESIGN-RULES §17a・2026-12-18） */}
+          <summary class="pd-top-nav__summary" aria-label={translate("controls.siteMenu", lang)}>
+            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path d="M3 5h14M3 10h14M3 15h14" />
+            </svg>
+          </summary>
           <nav class="pd-top-nav__menu" aria-label="Site menu">
             {items.map((item) => {
               if (item.type === "separator") {
@@ -79,8 +84,11 @@ export default (() => {
   list-style: none;
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
-  padding: 0.45rem 0.95rem;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 46px;
+  height: 44px;
+  padding: 0;
   border: 1px solid color-mix(in srgb, var(--secondary) 18%, var(--lightgray));
   border-radius: 999px;
   background: color-mix(in srgb, var(--light) 92%, white 8%);
@@ -96,14 +104,18 @@ export default (() => {
   display: none;
 }
 
-.pd-top-nav__summary::after {
-  content: "▾";
-  font-size: 0.8rem;
-  color: var(--secondary);
+.pd-top-nav__summary svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
 }
 
-.pd-top-nav__details[open] .pd-top-nav__summary::after {
-  content: "▴";
+.pd-top-nav__summary:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 2px;
 }
 
 .pd-top-nav__menu {
@@ -156,18 +168,8 @@ export default (() => {
 }
 
 @media all and (max-width: 800px) {
-  .pd-top-nav__details {
-    display: block;
-  }
-
-  .pd-top-nav__summary {
-    width: 100%;
-    box-sizing: border-box;
-    justify-content: space-between;
-  }
-
   .pd-top-nav__menu {
-    min-width: 100%;
+    min-width: min(19rem, calc(100vw - 2rem));
   }
 }
 `

@@ -98,6 +98,12 @@ function emitStepChange(step, values) {
 }
 
 export function initFontSizeCtrl() {
+  // 字の大きさの部品（A- / ↺ / A+）は 2026-12-18 に上の帯ごと外した（pd/docs/DESIGN-RULES.md §17a）。
+  // 部品の無いページでは、前に保存した大きさを当てず、既定の大きさにする（読者が戻せないため）
+  if (!document.getElementById('font-size-down')) {
+    applyStep(DEFAULT_STEP);
+    return;
+  }
   // CHANGED(2026-03-07): #116 Bug #11 — 旧デフォルト(0)→新デフォルト(3)の一度きり移行
   if (!localStorage.getItem(MIGRATION_KEY)) {
     const old = localStorage.getItem(STORAGE_KEY);

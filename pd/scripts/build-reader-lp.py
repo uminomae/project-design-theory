@@ -64,7 +64,7 @@ STATUS_LINE = {
 
 # (正本 MD, テンプレート, 出力 HTML, style)。ページ追加時はここに1行足し、reader/README.md の表も更新する
 # style:
-#   "glow" … three-and-seven 型（透過記事＋要素ごとの glow-card、<!--TOC--> にインライン目次）
+#   "glow" … 透過記事＋要素ごとの glow-card、<!--TOC--> にインライン目次（three-and-seven は 2026-12-18 に flow 型へ替え、今は使うページが無い）
 #   "flow" … energy-flow 型（cs wave-vortex 参考の一枚ガラスカラム＋garage 型の章 details.sec、
 #            目次は src/reader-flow.js がクライアント側で生成。pjdhiro 指示 2026-07-14）
 PAGES = [
@@ -72,7 +72,7 @@ PAGES = [
         ROOT / "knowledge/research/two-axis-closure/READER-division-algebra-consciousness-organization.md",
         ROOT / "scripts/reader-lp-template.html",
         ROOT / "reader/three-and-seven.html",
-        "glow",
+        "flow",  # glow 型から替えた（2026-12-18・頭の部品と右の目次をほかの読み物にそろえる）
     ),
     # energy-flow（エネルギーの流れ）は 2026-11-10 に reader/archive/ へしまい、生成の対象から外した（Issue #111）。
     (
