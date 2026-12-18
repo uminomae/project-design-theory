@@ -1,9 +1,26 @@
 # 起業家の進み方と、ジュリア集合の式
 
 <div class="reader-lead glow-card" id="jh-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>起業家は、試して外れたら戻り、見つけたら条件を変えてまた試す、をくり返して進むように見えます。その一歩が、ジュリア集合を描く式 <code>z → z² + c</code> に似ているのではないか、と pjdhiro は見立てました。</p>
-<p>この式をくり返すと、図の <code>c</code> では、点は散るもの・一点へ寄るもの・縁に残るものに分かれます。いろいろな <code>c</code> の縁に残る点の重なりを「私」、<code>c</code> を Love と呼びたいものと見ると、神・愛・美のポテンシャルも、その縁にあるのかもしれません。</p>
-<p>読み物「<a href="julia-potential.html">起業家の漸化式と、ジュリア集合</a>」の筋を、図を一つ動かしながら、数学の言葉をできるだけ使わずに追います。</p>
+<p>このページは、pjdhiro の依頼で Claude が、読み物「起業家の漸化式と、ジュリア集合」の筋を、図を一つ動かしながら、数学の言葉をできるだけ使わずに追っています。</p>
+<p>問い：起業家の一歩がジュリア集合を描く式に似ているなら、神・愛・美のポテンシャルはどこにあるのでしょうか。</p>
+<p>今のところの答え：いろいろな c の縁に残る点の重なりを「私」と見ると、神・愛・美のポテンシャルも、その縁にあるのかもしれません。</p>
+<p>骨格：起業家の進み方と漸化式から始め、式の文字に意味を当て、前へ進めると渦・遡ると縁になる形を見て、神・愛・美の場と、縁に保たれる「私」へと進みます。</p>
+</div>
+
+元の読み物は、次のページです。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="julia-potential.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">起業家の漸化式と、ジュリア集合</span><span class="reader-linkcard__sub">起業家の一歩をくり返す形を、ジュリア集合の漸化式 z → z² + c に当てる読み物。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/julia-potential.html</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>起業家は、試して外れたら戻り、見つけたら条件を変えてまた試す、をくり返して進むように見えます。その一歩が、ジュリア集合を描く式 <code>z → z² + c</code> に似ているなら、神・愛・美のポテンシャルは、どこにあるのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>その一歩が式 <code>z → z² + c</code> に似ている、と pjdhiro は見立てました。この式をくり返すと、図の <code>c</code> では、点は散るもの・一点へ寄るもの・縁に残るものに分かれます。いろいろな <code>c</code> の縁に残る点の重なりを「私」、<code>c</code> を Love と呼びたいものと見ると、神・愛・美のポテンシャルも、その縁にあるのかもしれません。</p>
 </div>
 
 ## 起業家は、どう進んでいるように見えるか

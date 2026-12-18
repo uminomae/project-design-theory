@@ -1,8 +1,18 @@
 # C4 モデルとは
 
 <div class="reader-lead glow-card" id="c4m-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>ソフトウェアの作りを図にすると、箱と線が並ぶだけの、読み方の分からない図になりがちです。C4 モデルは、それを避けるために、作りを細かさの違う段に分けて、段ごとに図を描く方法です。</p>
-<p>このサイトも、ページがどこに置かれ、何に入り、どこで動くかを描くのに、この方法を借りています。その当てはめは「<a href="site-c4.html">C4 で見る：何が何に入り、どこで動くか</a>」にあります。ここでは、C4 モデルという語そのものを見ます。</p>
+<p>このページは、pjdhiro の依頼で Claude が原典を調べ、Simon Brown が作った C4 モデルという、ソフトウェアの設計を図にする方法を解説しています。</p>
+<p>問い：C4 モデルとは、何を描く、どんな方法なのでしょうか。</p>
+<p>今のところの答え：ソフトウェアの作りを細かさの違う段に分け、段ごとに図を描く方法です。</p>
+<p>骨格：言われ方と語の来歴から始め、切り出されたわけと陰に隠れる事柄を見て、一旦の定義を置き、五段階、このサイトの中で何を描くか、発達の段階へと進みます。</p>
+</div>
+
+このサイトに当てはめた図は、次のページにあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="site-c4.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">C4 で見る：何が何に入り、どこで動くか</span><span class="reader-linkcard__sub">このサイトを、LLM エージェントに入れて使うソフトウェアと読み、C4 モデルの図を当てたもの。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-c4.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>
