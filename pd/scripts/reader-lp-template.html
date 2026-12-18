@@ -8,7 +8,8 @@
   デザイン必須制約: docs/DESIGN-RULES.md §0a
   - 全公開ページは index.html の VI を継承する（シェーダー背景 + グロークラス体系 + 確立パレット）
   - カラー/タイポは src/styles/tokens.css の CSS 変数のみ。独自テーマ・埋め込み standalone CSS の新造は禁止
-  - ページ固有スタイルは src/styles/reader.css（tokens + glow の上に載せる）
+  - ページ固有スタイルは src/styles/reader.css ＋ src/styles/reader-flow.css（flow 型・DESIGN-RULES §13。章は details.sec、目次は src/reader-flow.js）
+  - glow 型から flow 型に替えた（2026-12-18・ほかの読み物と同じ頭の部品と右の目次にそろえる）
 -->
 <html lang="ja">
 <head>
@@ -56,6 +57,7 @@
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../src/style.css">
     <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -106,9 +108,15 @@
     }
     </script>
 </head>
-<body>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
+        <div class="reader-wrap">
         <div class="draft-banner">
             <b>この記事は AI（<!--MODEL-->）が調査し、判断し、執筆しています。</b>最終更新：<!--UPDATED--><br>
             <!--LAST-REVIEW--><br>
@@ -117,19 +125,22 @@
             注記：<b>探索中のノートです。</b>このページは、pjdhiro が Claude に依頼して作りました。<b>pjdhiro のチェックは入っていません。</b>プロンプト一つで一度に出した文章と、品質は変わりません。
         </div>
         <header class="reader-hero">
-            <h1 class="glow-heading">なぜ 3 と 7 だけが特別なのか</h1>
-            <p class="reader-subtitle glow-text">足し算ではなく、回転の掛け算の経営 — チームの 3 と 7 を数学で考える読み物</p>
-            <p class="reader-meta glow-text">検証の現在地は §7・§9<br><a href="../index.html">プロジェクトデザイン</a></p>
+            <h1>なぜ 3 と 7 だけが特別なのか</h1>
+            <p class="reader-subtitle">足し算ではなく、回転の掛け算の経営 — チームの 3 と 7 を数学で考える読み物</p>
+            <p class="reader-meta">検証の現在地は 7 章・9 章<br>各章は見出しをタップで開閉できます</p>
         </header>
-        <article class="reader-article prose-block glow-text">
+        <article class="reader-article prose-block">
 <!--BODY-->
         </article>
-        <footer class="reader-footer glow-text">
+        <footer class="reader-footer">
             <a href="../index.html">プロジェクトデザイン</a> ・
             <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
         </footer>
+        </div>
     </div>
     <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
     <script type="module" src="../src/reader-microworlds.js"></script>
     <script type="module" src="../src/reader-quiz.js"></script>
 </body>
