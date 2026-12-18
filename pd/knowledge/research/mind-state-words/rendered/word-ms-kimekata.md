@@ -15,6 +15,6 @@
 
 <details><summary>詳しく — 決め方の組み方の表について</summary>
 
-段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。
+段階ごとの特徴（自分と他人・感情・先の時間・規則や正しさ・統制と不確かさ・不安・おそれ・防衛・組織）は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の表にまとめています。
 
 </details>

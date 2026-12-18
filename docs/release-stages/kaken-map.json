@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 217,
-  "mapped_pages": 128,
+  "pages": 218,
+  "mapped_pages": 129,
   "sho": 296,
   "touched": 44,
   "chu": 66,
@@ -595,7 +595,8 @@
         "method-stages",
         "society-stages",
         "stages-screener",
-        "thinking-dispositions"
+        "thinking-dispositions",
+        "stage-descriptions"
        ]
       },
       {
@@ -2595,6 +2596,7 @@
   "project-word-misreadings": "プロジェクトの語は、どこで取り違えられるか",
   "loss-first": "何が失われないかを先に伝える",
   "knowledge-boundaries": "知識の境目とは",
-  "boundary-objects": "境界物とは"
+  "boundary-objects": "境界物とは",
+  "stage-descriptions": "クック＝グロイターの段階の記述"
  }
 }

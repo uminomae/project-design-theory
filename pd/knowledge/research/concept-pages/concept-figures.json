@@ -2816,6 +2816,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "何が失われないかを先に伝えるときの図"
+    },
+    {
+      "id": "stage-descriptions-definition",
+      "page": "stage-descriptions",
+      "anchor": "READER-stage-descriptions.md の冒頭の UML の印のすぐ後",
+      "purpose": "クック＝グロイターの段階の記述を一つのクラスとして見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-stage-descriptions.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-stage-descriptions-definition.svg",
+      "alt": "「クック＝グロイターの段階の記述」の箱を一つ置いた図です。",
+      "caption": "クック＝グロイターの段階の記述を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-19",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "クック＝グロイターの段階の記述のクラス図"
     }
   ]
 }

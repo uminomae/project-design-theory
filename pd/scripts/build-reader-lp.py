@@ -702,6 +702,13 @@ PAGES = [
         "flow",
     ),
     (
+        # クック＝グロイターの段階の記述（工事中・noindex）。概論から分けた部品（2026-12-19）
+        ROOT / "knowledge/research/stage-descriptions/READER-stage-descriptions.md",
+        ROOT / "scripts/reader-stage-descriptions-template.html",
+        ROOT / "reader/stage-descriptions.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/susumekata/READER-susumekata.md",
         ROOT / "scripts/reader-susumekata-template.html",
         ROOT / "reader/susumekata.html",
