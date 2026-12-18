@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
 <rect width="1200" height="780" fill="#ffffff"/>
-<rect x="344.5" y="110" width="511" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="344.5" y="110" width="511" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自我の発達段階</text>
 <rect x="344.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="419.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="419.5,70 419.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M411.5,94.0 L419.5,110 L427.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="429.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="344.5" y1="178" x2="855.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="362.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">組み替わるもの：自分と世界への意味のつけ方</text>
-<text x="362.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">見分ける所：何を対象にでき、何の中から見るか</text>
-<text x="362.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">受け取り：同じ言葉が段階で違って届く</text>
+<text x="362.5" y="219" font-size="19" text-anchor="start" fill="#0f172a">組み替わるもの：自分と世界への意味のつけ方</text>
+<text x="362.5" y="275" font-size="19" text-anchor="start" fill="#0f172a">見分ける所：何を対象にでき、何の中から見るか</text>
+<text x="362.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">受け取り：同じ言葉が段階で違って届く</text>
 <a class="uml-link" href="#段階は上下の優劣ではない" aria-label="性質「視点」の章へ"><title>性質「視点」の章へ</title>
-<rect class="uml-link__hit" x="350.5" y="286" width="499" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">視点：自我の発達・意味づけの構造・防衛・固着と退行</text>
+<rect class="uml-link__hit" x="350.5" y="353" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="362.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">視点：自我の発達・意味づけの構造・防衛・固着と退行</text>
 </a>
 <a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -36,12 +36,12 @@
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">状態</text>
 <text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 一時的に移る見る位置</text>
-<polyline points="344.5,310 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M280.5,334.5 L270,349.0 L287.9,348.7" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="344.5,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">リビドーの発達段階</text>
 <text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 物差しが違う</text>
-<polyline points="344.5,310 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M271.0,423.1 L270,441.0 L284.9,431.0" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,516 600.0,340.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,324 L608.0,340.0 L592.0,340.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="344.5,398 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M279.9,426.1 L270,441.0 L287.9,439.9" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="600,516 600.0,428.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,412 L608.0,428.0 L592.0,428.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="612" y="508" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
 <line x1="330.0" y1="516" x2="870.0" y2="516" stroke="#334155" stroke-width="2"/>
 <line x1="330.0" y1="516" x2="330.0" y2="550" stroke="#334155" stroke-width="2"/>
@@ -63,5 +63,5 @@
 <text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{後の段階を、より良い・より幸せと読まない}</text>
 <text x="36" y="706" font-size="17" text-anchor="start" fill="#0f172a">{人を一つの段階に固定されたものと読まない}</text>
 <text x="36" y="738" font-size="17" text-anchor="start" fill="#0f172a">{同じ段階なら同じように戻ると読まない}</text>
-<polyline points="855.5,304 1192,304 1192,700.0 1180,700.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="855.5,392 1192,392 1192,700.0 1180,700.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
