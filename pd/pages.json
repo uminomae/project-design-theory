@@ -4157,11 +4157,11 @@
    "path": "pd/reader/peirce-love-abduction.html",
    "title": "パースの創造的な愛と、アブダクション | Project Design",
    "lang": "ja",
-   "knowledgeType": "ext-lib",
+   "knowledgeType": "adapter",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "status": "draft",
-   "version": "1.055",
+   "version": "1.056",
    "parents": [
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html"
@@ -4172,7 +4172,15 @@
     "https://uminomae.github.io/project-design-theory/reader/love-history.html",
     "https://uminomae.github.io/project-design-theory/translations/peirce-evolutionary-love-ja.html",
     "https://uminomae.github.io/project-design-theory/translations/peirce-law-of-mind-ja.html"
-   ]
+   ],
+   "adapts": {
+    "hub": "Love と呼びたいもの",
+    "members": [
+     "パースの創造的な愛",
+     "パースのアブダクション",
+     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+    ]
+   }
   },
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/personality.html",
