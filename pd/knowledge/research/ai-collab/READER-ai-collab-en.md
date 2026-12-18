@@ -47,7 +47,7 @@ At present, the writing and research are asked of Claude Opus 5.5. Until April 2
 
 <strong>pjdhiro's view (translated by Claude):</strong> I can't check whether Claude is right. It's too broad. Still, if what Claude writes is 60 percent right, I expect it to work as scaffolding for divergent thinking. At least, I think readers will notice something about their own viewpoint. What subject sees what object is something like a foundation running through this page, and I think there is a certain meaning even in just contributing to that. Because it would be hard to make every understanding in one leap. It took me many years too.
 
-Each paper or AI answer placed this way is one face. Laid over one another, several of them can point to a place that cannot be put into words. This site calls that insight ("[What Is Insight?](insight-en.html)").
+Each paper or AI answer placed this way is one face. Laid over one another, several of them can point to a place that cannot be put into words.
 
 ## Collecting the gaps in judgment as an evaluation set
 
