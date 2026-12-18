@@ -1201,6 +1201,27 @@
       "zoom_title": "三つの軸で照らすのクラス図"
     },
     {
+      "id": "insight-definition",
+      "page": "insight",
+      "anchor": "READER-insight.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "洞察を一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-insight.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-insight-definition.svg",
+      "alt": "中央に「洞察」の Class（指すもの・置き方・前提）があります。言い方の下位の組（ケーラー・国語辞典・百科事典・APA の心理学辞典・パーリ語の vipassanā・このサイトの一旦の定義）、試行錯誤との区別の線、AI 壁打ち・三つの軸で照らすとのつながりの線、読み違えを止める制約の注があります。",
+      "caption": "洞察を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "洞察のクラス図"
+    },
+    {
       "id": "creative-thinking-definition",
       "page": "creative-thinking",
       "anchor": "READER-creative-thinking.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

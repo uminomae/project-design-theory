@@ -1345,6 +1345,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 洞察とは（工事中）。洞察という語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、
+        # このサイトの使い方（言葉にし得ない所を指し示すやり方）を仮の定義として置く（#271・2026-12-18）
+        ROOT / "knowledge/research/insight/READER-insight.md",
+        ROOT / "scripts/reader-insight-template.html",
+        ROOT / "reader/insight.html",
+        "flow",
+    ),
+    (
         # 抱持とは（工事中）。違和感を問いとして抱え保つこと（欠損駆動思考の言葉）を定義する概念ページ。
         # 欠損駆動思考の入口・信号の層と Love駆動開発に散っていた説明を一つにまとめた（2026-12-11）
         ROOT / "knowledge/research/holding/READER-holding.md",
