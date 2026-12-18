@@ -1,5 +1,10 @@
 # パース「進化的な愛」を、日本語で読む
 
+<div class="reader-lead glow-card" id="pel-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、進化には偶然・必然・愛の三つの様式があり、前の二つは愛の退化した形だ、という考えを、パースが 1893 年に『モニスト』に出した論文を、Claude が段ごとに日本語に訳しています。</p>
+<p>骨格：最初の節「一見したところ、反対の福音」から読み始め、「再考、和解の論」「第三の側面、見分け方」の三つの節を順に進みます。</p>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">これは何か</span>アメリカの哲学者チャールズ・サンダース・パース（Charles Sanders Peirce・1839–1914）の論文「Evolutionary Love（進化的な愛）」（1893）の全文を、段ごとに日本語に訳したページです。進化を、偶然（tychasm）・必然（anancasm）・愛（agapasm）の三つの様式に分け、前の二つを愛による進化の退化した形と見た論文です。解説は、読み物「<a href="../reader/peirce-love-abduction.html">パースの創造的な愛と、アブダクション</a>」の第一部にあります。</p>

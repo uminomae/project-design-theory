@@ -57,7 +57,7 @@
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/peirce-love-abduction.png">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-23">
-    <meta property="article:modified_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +77,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/translations/kronig-theorie-der-gase-ja.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-23",
-          "dateModified": "2026-12-14",
+          "dateModified": "2026-12-19",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Person", "name": "August Krönig"}, {"@type": "Thing", "name": "気体の運動論"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。訳と解説の文責"},
@@ -103,16 +103,21 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この訳は AI（Claude Opus 5.5 ほか）によるものです。</b>最終更新：2026-12-14<br>
+                <b>この訳は AI（Claude Opus 5.5 ほか）によるものです。</b>最終更新：2026-12-19<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/translation-pages/READER-kronig-theorie-der-gase-ja.md">ver. 1.012</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/translations/kronig-1856-theorie-der-gase.md">GitHub の対訳</a><br>
                 注記：人の校閲はまだです。引用や論拠には、各段の「原文」を使ってください。
             </div>
             <header class="reader-hero">
-                <h1><span style="display:inline-block">クレーニッヒ</span><span style="display:inline-block">「気体の理論の大要」</span><span style="display:inline-block">（1856）を、</span><span style="display:inline-block">日本語で読む</span> <span class="reader-version" data-reader-version="1.028" title="版。直すたびに 0.001 上がります">ver. 1.028</span></h1>
+                <h1><span style="display:inline-block">クレーニッヒ</span><span style="display:inline-block">「気体の理論の大要」</span><span style="display:inline-block">（1856）を、</span><span style="display:inline-block">日本語で読む</span> <span class="reader-version" data-reader-version="1.029" title="版。直すたびに 0.001 上がります">ver. 1.029</span></h1>
             </header>
             <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="kr-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、気体はまっすぐ飛んではね返る弾性の球の集まりだ、という考えを、クレーニッヒが 1856 年に『物理学・化学年報』に出した八頁の論文を、Claude が段ごとに日本語に訳しています。</p>
+<p>骨格：気体の仮説から読み始め、壁にかかる圧力、温度と気体の法則を導き、原子の重さ・拡散・比熱、膨張と圧縮のときの温度へと当てはめて進みます。</p>
+</div>
+
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">これは何か</span>ドイツの物理学者・化学者アウグスト・クレーニッヒ（August Krönig・1822–1879）が、1856 年に『物理学・化学年報』（<i>Annalen der Physik und Chemie</i>）第 99 巻に載せた八頁の論文「Grundzüge einer Theorie der Gase（気体の理論の大要）」の全文を、段ごとに日本語に訳したページです。熱は物体のいちばん小さな部分の運動だ、と熱の力学的理論は言いますが、その運動がどんなものかは、はっきりしていませんでした。クレーニッヒは、気体を、空っぽの空間をまっすぐ一定の速さで飛び、壁や互いにぶつかってはね返る、完全に弾性のある球（原子）の集まりと見ます。壁はでこぼこしているので、一つひとつの原子の道筋は計算できないほど不規則になります。それでも確率の計算に従えば、原子が六つの向きに同じ速さで動いていると単純化してよい、とします。そこから、壁にかかる圧力が原子の数・質量・速さの二乗に比例し体積に反比例することを導き、原子の活力 <i>mc</i><sup>2</sup> を温度と置いて、マリオットの法則・ゲイ＝リュサックの法則・圧力と温度が等しければ同じ体積の気体には同じ数の原子があること、を出します。続けて、原子の重さ、気体の浮き沈み、拡散の速さ、比熱、そして膨張と圧縮のときの温度に当てはめます。パースは「進化的な愛」（1893）の ¶20 で、気体の運動論への関心が「1856 年にクラウジウスとクレーニッヒの注目すべき論文によって新たにされていた」と書きます。パースは題を挙げていないので、その 1856 年のクレーニッヒの論文として、この論文を当てました。</p>

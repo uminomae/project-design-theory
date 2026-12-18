@@ -57,7 +57,7 @@
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/peirce-love-abduction.png">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-24">
-    <meta property="article:modified_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -77,7 +77,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/translations/maxwell-dynamical-theory-of-gases-ja.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-24",
-          "dateModified": "2026-12-14",
+          "dateModified": "2026-12-19",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Person", "name": "James Clerk Maxwell"}, {"@type": "Thing", "name": "気体の運動論"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。訳と解説の文責"},
@@ -103,16 +103,21 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この訳は AI（Claude Opus 5.5 ほか）によるものです。</b>最終更新：2026-12-14<br>
+                <b>この訳は AI（Claude Opus 5.5 ほか）によるものです。</b>最終更新：2026-12-19<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/translation-pages/READER-maxwell-dynamical-theory-of-gases-ja.md">ver. 1.009</a>。そのあとに更新があります。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/translations/maxwell-1860-dynamical-theory-of-gases.md">GitHub の対訳</a><br>
                 注記：人の校閲はまだです。引用や論拠には、各段の「原文」を使ってください。
             </div>
             <header class="reader-hero">
-                <h1><span style="display:inline-block">マクスウェル</span><span style="display:inline-block">「気体の動力学的理論の例解」</span><span style="display:inline-block">（1860）を、</span><span style="display:inline-block">日本語で読む</span> <span class="reader-version" data-reader-version="1.025" title="版。直すたびに 0.001 上がります">ver. 1.025</span></h1>
+                <h1><span style="display:inline-block">マクスウェル</span><span style="display:inline-block">「気体の動力学的理論の例解」</span><span style="display:inline-block">（1860）を、</span><span style="display:inline-block">日本語で読む</span> <span class="reader-version" data-reader-version="1.026" title="版。直すたびに 0.001 上がります">ver. 1.026</span></h1>
             </header>
             <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="mx-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、ぶつかり合う気体の粒子の速さは、誤差と同じ法則で散らばる、という考えを、マクスウェルが 1860 年に『フィロソフィカル・マガジン』に出した論文を、Claude が段ごとに日本語に訳しています。</p>
+<p>骨格：第 I 部の球の衝突と速度の分布から読み始め、道のりの平均の長さと圧力、第 II 部の拡散と熱の伝導を経て、第 III 部の回転の活力と比熱の比へ進みます。</p>
+</div>
+
 <p class="reader-summary__title" id="overview">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">これは何か</span>スコットランドの物理学者ジェームズ・クラーク・マクスウェル（James Clerk Maxwell・1831–1879）が、1860 年に『フィロソフィカル・マガジン』（<i>Philosophical Magazine</i>）の第 19 巻と第 20 巻に二回に分けて載せた論文「Illustrations of the Dynamical Theory of Gases（気体の動力学的理論の例解）」の全文を、段ごとに日本語に訳したページです。第 I 部の題の脚注によると、もとは 1859 年 9 月 21 日に、アバディーンでの英国学術協会の会合で読まれました。ベルヌーイ・ヘラパス・ジュール・クレーニッヒ・クラウジウスは、気体の粒子が一定の速さでまっすぐ飛び、壁に当たって圧力を生む、と考えて気体の法則を説きました。マクスウェルは、粒子どうしがたえずぶつかり合うなら、速さは一つにそろわず、ある法則に従って散らばるはずだ、と考えます。第 I 部では、たくさんの衝突のあとで、粒子の速度が「最小二乗法の理論で誤差が観測のあいだに分布するのと同じ法則」に従って分布することを示します（命題 IV。今は「マクスウェル分布」と呼ばれます）。そこから、二種類の粒子の活力が平均で等しくなること、粒子がぶつかるまでに進む道のりの平均の長さ、壁にかかる圧力、気体の内部摩擦を求め、ストークスの空気の実験から、道のりの平均の長さを 1 インチの 447000 分の 1 ほどと見積もります。第 II 部では、同じ考えで二種類の気体の拡散と熱の伝導を扱い、グレアムの拡散の実験から道のりの長さを出し直して、摩擦から出した値とあまり違わないことを確かめます。第 III 部では、球でない粒子がぶつかると、並進の運動と回転の運動の活力が等しくなることを示し、それが知られた比熱の比（1.408）と合わないことから、気体が硬い弾性の粒子の系だという仮説を、そのまま受け入れることはできない、と結びます。パースは「進化的な愛」（1893）の ¶20 で、「ダーウィンの出版の直前の夏には、マクスウェルが英国学術協会で、この主題についての彼の研究のうち最初の、そして最も重要なものを読み上げていた」と書きます。パースは題を挙げていませんが、協会で読まれたこの研究の本論が、この論文です。</p>
