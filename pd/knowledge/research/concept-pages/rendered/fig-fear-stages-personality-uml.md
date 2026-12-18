@@ -1,7 +1,7 @@
 <details id="fig-fear-stages-personality-uml-props" data-peek hidden><summary>恐れから当てる三つの問いの図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
-- ページの種類（ナレッジタイプ）：アダプタ（interface の印）
+- ページの種類（ナレッジタイプ）：アダプタ（adapter）
 - 約束（«interface»）の名：「恐れから当てる三つの問い」
 - 操作：「何を恐れるか」「どう守るか」「守りが重いと、何が見えるか」
 - 約束を満たすもの：「発達の段階」「エニアグラムの型」「パーソナリティ障害の名」「心理的防衛機制」

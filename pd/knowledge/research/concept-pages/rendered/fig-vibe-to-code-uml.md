@@ -1,7 +1,7 @@
 <details id="fig-vibe-to-code-uml-props" data-peek hidden><summary>pjdhiro のやり方の差分テストの図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（約束に当てる、使う前の制約・使うときの条件・確かめる場合）
-- ページの種類（ナレッジタイプ）：テストコード（tests の印）
+- ページの種類（ナレッジタイプ）：テストコード（test）
 - 確かめる約束：「pjdhiro のやり方」
 - 使う前の制約：「どちらが良いかでなく、同じことを違う位置から見た面として並べる」
 - 使うときの条件：0 件
@@ -18,7 +18,7 @@
 <rect width="100%" height="100%" fill="#ffffff"/>
 <rect x="20" y="20" width="560" height="70" rx="6" fill="#fffbea" stroke="#334155" stroke-width="2"/>
 <text x="300" y="50" font-size="17" text-anchor="middle" fill="#0f172a">{どちらが良いかでなく、同じことを違う位置から見た面として並べる}</text>
-<text x="300" y="76" font-size="14" text-anchor="middle" fill="#64748b">«constraint»・使う前の制約</text>
+<text x="300" y="76" font-size="14" text-anchor="middle" fill="#64748b">使う前の制約</text>
 <path d="M580,55 L640,45" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
 <rect x="640" y="20" width="540" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="910" y="52" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">«interface» pjdhiro のやり方</text>

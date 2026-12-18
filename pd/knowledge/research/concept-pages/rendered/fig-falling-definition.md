@@ -1,7 +1,7 @@
 <details id="fig-falling-definition-props" data-peek hidden><summary>Falling のクラス図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
-- ページの種類（ナレッジタイプ）：概念ページ（class の印）
+- ページの種類（ナレッジタイプ）：自作ライブラリ（own-lib）
 - クラス：「Falling」
 - 何の一種か（汎化）：「見る向き」
 - 性質（属性）：「本人から」「周りから」「中身」「創造の段」「渦の前」
@@ -22,26 +22,29 @@
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
 <text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">見る向き</text>
-<rect x="344.5" y="170" width="511" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="192" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ</text>
-<text x="600" y="224" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Falling</text>
-<line x1="344.5" y1="238" x2="855.5" y2="238" stroke="#2e3a6e" stroke-width="2"/>
-<text x="362.5" y="268" font-size="19" text-anchor="start" fill="#0f172a">本人から：起きていること（Being）に感じられる</text>
-<text x="362.5" y="302" font-size="19" text-anchor="start" fill="#0f172a">周りから：していること（Doing）に見える</text>
-<text x="362.5" y="336" font-size="19" text-anchor="start" fill="#0f172a">中身：なることと、引き寄せられることを併せる</text>
-<text x="362.5" y="370" font-size="19" text-anchor="start" fill="#0f172a">創造の段：場から渦まで</text>
-<text x="362.5" y="404" font-size="19" text-anchor="start" fill="#0f172a">渦の前：私とは関わりなく見える</text>
-<polyline points="600,170 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="616" y="128" font-size="16" text-anchor="start" fill="#334155">Doing・Being と並ぶ、</text>
-<text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">三つ目の向き</text>
+<rect x="344.5" y="190" width="511" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="234" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">Falling</text>
+<rect x="344.5" y="112" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="419.5" y="137" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="419.5,150 419.5,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M411.5,174.0 L419.5,190 L427.5,174.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="429.5" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="344.5" y1="258" x2="855.5" y2="258" stroke="#2e3a6e" stroke-width="2"/>
+<text x="362.5" y="288" font-size="19" text-anchor="start" fill="#0f172a">本人から：起きていること（Being）に感じられる</text>
+<text x="362.5" y="322" font-size="19" text-anchor="start" fill="#0f172a">周りから：していること（Doing）に見える</text>
+<text x="362.5" y="356" font-size="19" text-anchor="start" fill="#0f172a">中身：なることと、引き寄せられることを併せる</text>
+<text x="362.5" y="390" font-size="19" text-anchor="start" fill="#0f172a">創造の段：場から渦まで</text>
+<text x="362.5" y="424" font-size="19" text-anchor="start" fill="#0f172a">渦の前：私とは関わりなく見える</text>
+<polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="616" y="138" font-size="16" text-anchor="start" fill="#334155">Doing・Being と並ぶ、</text>
+<text x="616" y="158" font-size="16" text-anchor="start" fill="#334155">三つ目の向き</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">駆動源を Falling の側に見る</text>
-<polyline points="270,73.0 344.5,184" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 344.5,204" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">自他と認知の円</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">段階で見え方が動く</text>
-<polyline points="270,165.0 344.5,184" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 344.5,204" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">Becoming</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">«区別» 名に選ばなかった語</text>
@@ -53,21 +56,21 @@
 <rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">Being</text>
 <text x="145" y="460" font-size="15" text-anchor="middle" fill="#334155">«区別» 起きていること</text>
-<polyline points="344.5,404 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M280.8,426.7 L270,441.0 L287.9,441.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="344.5,424 270,441.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M283.8,429.6 L270,441.0 L287.4,445.2" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="930" y="40" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1055" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
-<polyline points="855.5,194 890,194 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="855.5,214 890,214 890,68 914.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,68 L914.0,76.0 L914.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <rect x="930" y="120" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1055" y="142" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
 <text x="1055" y="165" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
-<polyline points="855.5,194 890,194 890,148 914.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,148 L914.0,156.0 L914.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="855.5,214 890,214 890,148 914.0,148.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,148 L914.0,156.0 L914.0,140.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="898" y="192" font-size="14" text-anchor="start" fill="#334155">実現</text>
 <rect x="20" y="560" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="594" font-size="17" text-anchor="start" fill="#0f172a">{されるだけの受け身と読まない}</text>
 <text x="36" y="626" font-size="17" text-anchor="start" fill="#0f172a">{思わず行動に出ることと読まない}</text>
 <text x="36" y="658" font-size="17" text-anchor="start" fill="#0f172a">{三つの区切りを、厳密な分類と読まない}</text>
-<polyline points="855.5,398 1192,398 1192,620.0 1180,620.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="855.5,418 1192,418 1192,620.0 1180,620.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>Falling を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

@@ -6,6 +6,7 @@
 
 見ること：
 1. 印の書き方：<!--UML: で始まる注が、知っている印の形（小文字の種類・空白・中身）になっているか。
+   近い形（<!-- uml：…・<!--UML: class…・全角の ｜ で区切った欄）も止める（印の無いページも見る。2026-12-18）。
 2. 印の中身：種類が決まりの中か。class の印がページに一つか。| で区切る欄の数が足りているか。
 3. 図の件：印のあるページには、concept-figures.json に「（ページ）-definition」の件があり、from_uml を持ち、
    status が live で、ページに <!--FIGURE:（ページ）-definition--> の印があるか。
@@ -36,11 +37,8 @@ import uml_form_marks  # noqa: E402
 FIGURES = PD / "knowledge/research/concept-pages/concept-figures.json"
 PAGES = PD / "knowledge/research/concept-pages/concept-pages.json"
 ANY = re.compile(r"<!--UML:(.*?)-->", re.S)
-# 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧）
-FIELDS = {"class": (1, 2), "general": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
-          "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3),
-          "operations": (1, 1),  # やり方のページの印（§8.6）
-          "interface": (1, 1), "tests": (1, 2), "instances": (1, 2), "slot": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
+# 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧）。描く道具と同じ表を引く
+FIELDS = uml_class_marks.FIELDS
 FORM = ("interface", "tests", "instances")
 
 
@@ -60,9 +58,14 @@ def main():
     form = {k: {} for k in FORM}
     for p in md_files():
         md = p.read_text(encoding="utf-8")
+        rel = p.relative_to(REPO)
+        # 近い形（空白・小文字・全角のコロン・全角の ｜）は、組み立てが黙って捨てるか欄をまとめるので止める（2026-12-18）
+        near = uml_class_marks.near_marks(md)
+        if near:
+            errs += [f"{rel}：印の形が決まりと違う：{x}（<!--UML:種類 中身-->・欄は半角の |）" for x in near]
+            continue
         if "<!--UML:" not in md:
             continue
-        rel = p.relative_to(REPO)
         bad = False
         for body in ANY.findall(md):
             m = re.fullmatch(r"([a-z]+) (.+)", body, re.S)
