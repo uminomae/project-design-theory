@@ -1198,7 +1198,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.059",
+   "version": "1.060",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -2082,7 +2082,7 @@
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "status": "draft",
-   "version": "1.019",
+   "version": "1.020",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -2518,7 +2518,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "status": "draft",
-   "version": "1.048",
+   "version": "1.049",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -2526,9 +2526,11 @@
     "https://uminomae.github.io/project-design-theory/reader/shelf-mind.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/business-words.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html",
-    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
    ]
   },
   {
@@ -3886,7 +3888,7 @@
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "status": "draft",
-   "version": "1.030",
+   "version": "1.031",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -4313,7 +4315,7 @@
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "status": "beta",
-   "version": "1.061",
+   "version": "1.062",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -5083,7 +5085,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.021",
+   "version": "1.022",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -6030,7 +6032,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.031",
+   "version": "1.032",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html"
