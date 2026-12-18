@@ -843,6 +843,27 @@
       "zoom_title": "恐れから当てる三つの問いの図"
     },
     {
+      "id": "peirce-love-abduction-uml",
+      "page": "peirce-love-abduction",
+      "anchor": "READER-peirce-love-abduction.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-peirce-love-abduction.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-peirce-love-abduction.svg",
+      "alt": "«interface» Love と呼びたいものの図。操作は四つ：力んで育つか・形になる前に引き寄せるか・対立するものをどう抱くか・欠けをどこに置くか。パースの創造的な愛・パースのアブダクション・Love駆動開発の三つの見方が、点線と白い三角で、この約束を満たす。",
+      "caption": "Love と呼びたいものの約束と、それを満たす三つの見方（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "Love と呼びたいものの図"
+    },
+    {
       "id": "mind-state-words-uml",
       "page": "mind-state-words",
       "anchor": "READER-mind-state-words.md の UML の印の近く（段 6・ページに開いて置く）",
