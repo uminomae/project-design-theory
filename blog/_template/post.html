@@ -16,6 +16,10 @@ if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex" data-scope="search-out">
+<!-- ナレッジタイプの印（pd/knowledge/research/site-about/DESIGN-page-kinds.md §4）。記事は日記なので、中身がどうであっても記録（log）。文責は §4.2：本人の言葉なら pjdhiro-view、本人の問いに Claude が組んだなら pjdhiro-question -->
+<meta name="pd-knowledge-place" content="src">
+<meta name="pd-knowledge-authorship" content="{{文責：pjdhiro-view か pjdhiro-question}}">
+<meta name="pd-knowledge-type" content="log">
 <!-- 雛形。blog/posts/YYYY-MM-DD-<名前>.html に写し、{{…}} を全部埋める。手順は blog/README.md -->
 <title>{{題}} | pjdhiro blog | Project Design</title>
 <meta name="description" content="{{概要}}">

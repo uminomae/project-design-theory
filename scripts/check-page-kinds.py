@@ -46,13 +46,7 @@ OTHER_HIDDEN = ("blog/_template/", "blog/_thumbs-src/")
 AUTHORSHIPS = {"pjdhiro-view", "pjdhiro-question", "claude-request", "claude-own", "external", "outside"}
 # 値を決めていないページ。決めたら外す（2026-12-16：意識の構造はしまい、転送ページと archive の写しを outside にした）。
 # blog の 5 枚は、検査の対象に入れた（2026-12-18・判断 j8）。値は設計書 §5 の問いで一つに決まらない記事があるので、決まるまで知らせだけ
-ROLE_PENDING = {
-    "blog/index.html",
-    "blog/posts/2026-11-28-friday.html",
-    "blog/posts/2026-11-28-kousou-confusion.html",
-    "blog/posts/2026-11-28-opinion-bending.html",
-    "blog/posts/2026-12-13-psyche-asis.html",
-}
+ROLE_PENDING = set()
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 
