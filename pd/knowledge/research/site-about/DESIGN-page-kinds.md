@@ -526,13 +526,14 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
   - 冒頭に問いがあることだけでは pdInquiry にしない。pdInquiry は、仮説を立てて組み直す進み方が本文の主のとき。問いがあっても、並べてまとめるなら pdSurvey（ks の connection-stability・signal-layers）、段を追う説明なら pdExplainer（zen-circle-hs）。
   - 動かす模型があっても、模型が説明の段の一つなら pdExplainer（rotation-multiplication）。
 - 二つ以上に当たれば、ナレッジタイプと同じく吟味して主の型を一つにし（§5）、ほかの形は内側の topic として書く。
+- blog の記事は日記なので、中に仮説や論の中身を含んでいても pdRecord にする。重要な中身は、別に公開の HTML のページを作る（pjdhiro・2026-12-18）。blog の一覧は pdGuideMap。
 - 切り出した子ページも中身で決める。ナレッジタイプの「子は親に合わせる」（§5）は DITA の型には当てない（ldd-unconscious・ldd-creation は、親が pdInquiry でも concept。pjdhiro・2026-12-18）。
 - 根拠のメタの文の頭に、決め手を書く：機械（印や台帳で分かる）・読む（本文を読んで決めた）・pjdhiro（迷う例として pjdhiro が決めた）。印は増やさない。pjdhiro が決めたページは、見直しで Claude が読み直して覆さない（pjdhiro・2026-12-18）。
 
 ページごとの型は、ページの head の印に書く（2026-12-18）。`<meta name="pd-dita-type">` に主の型を一つ、`<meta name="pd-dita-note">` に当たった根拠を文で書く。従の型・内側の topic は、根拠の文の中で持つ。生成のページは雛形にも同じ印を書く。英語版は日本語版と同じ型。公開ページ `site-dita` の型ごとの数と全ページの表は、`pd/scripts/dita_table_markup.py` がこの印から作る。`scripts/check-page-kinds.py` は、次の場合に止める。
 
 - 種類の外のページに印がある。
-- ほかのページに型の印か根拠の印が無い。DITA の型を決めていないページ（DITA_PENDING。今は blog の 5 枚）は知らせだけ。
+- ほかのページに型の印か根拠の印が無い。DITA の型を決めていないページ（DITA_PENDING）は知らせだけ。
 - 値が上の型の外にある。
 - 英語版の型が日本語版と違う。
 - 概念ページの台帳で type が concept のページが pdTerm でない。
