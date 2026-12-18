@@ -274,7 +274,7 @@ pjdhiro は、この処理を、関数のようなものとしても書いてい
 
 pjdhiro は、プロジェクトの実務を、物の条件に合わせる環境適応と、物でない条件を扱うコミュニケーションに分け、コミュニケーションを、さらに情報処理と感情処理に分けています。二つは、並行して処理しながら、たがいに依存している、と pjdhiro は見ています。対になる情報処理は「[情報処理とは](information-processing.html)」が受け持ちます。
 
-<figure class="glow-card reader-figure reader-figure--zoom" id="ep-flow"><a href="../assets/img/emotional-processing-comflow.png"><img src="../assets/img/emotional-processing-comflow.png" alt="pjdhiro のコミュニケーションの流れ図。左に情報処理、右に感情処理の列があり、どちらも入力・処理・出力の三段に分かれる。中央の上に瞑想とフィードバック、その下に二重拘束がある。処理の段の中ほどを、多様な価値を認める、の枠が囲み、情報処理の側に解読・解釈・符号化、感情処理の側に感情メタ認知・心理的境界・感情のありのままの分析・価値・ジレンマ・受容が並ぶ。出力は、情報処理がメッセージ、感情処理が情動伝染で、どちらもフィードバックへ戻る。" style="width:100%;height:auto"></a><figcaption>pjdhiro が作った、コミュニケーションの流れ図（英語）。図をクリックすると、元の大きさの画像が開きます。読み方は下の畳みにあります。</figcaption></figure>
+<figure class="glow-card reader-figure reader-figure--zoom" id="ep-flow" data-zoom data-zoom-title="pjdhiro が作った、コミュニケーションの流れ図（英語）"><img src="../assets/img/emotional-processing-comflow.png" alt="pjdhiro のコミュニケーションの流れ図。左に情報処理、右に感情処理の列があり、どちらも入力・処理・出力の三段に分かれる。中央の上に瞑想とフィードバック、その下に二重拘束がある。処理の段の中ほどを、多様な価値を認める、の枠が囲み、情報処理の側に解読・解釈・符号化、感情処理の側に感情メタ認知・心理的境界・感情のありのままの分析・価値・ジレンマ・受容が並ぶ。出力は、情報処理がメッセージ、感情処理が情動伝染で、どちらもフィードバックへ戻る。" style="width:100%;height:auto"><figcaption>pjdhiro が作った、コミュニケーションの流れ図（英語）。図をクリックすると、元の大きさの画像が開きます。読み方は下の畳みにあります。</figcaption></figure>
 
 <details><summary>図の読み方（Claude の訳と読み）</summary>
 

@@ -272,7 +272,7 @@
 </div>
 <!--UML:genset 言い方 | 魂の中の対話と知・意識のすべて・比べて結び、判断する・頭の中の表象と問題解決・根拠に照らす・体と頭の外・一つずつ意図して進める・このサイトの一旦の定義 | このサイトの一旦の定義-->
 
-<figure class="reader-figure">
+<figure class="reader-figure" data-zoom data-zoom-title="二十の定義の樹形図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 490" role="img" aria-label="思考の定義の樹形図（コサイン距離・群平均法）" style="max-width:100%;height:auto;font-family:sans-serif">
 <text x="192" y="35.0" font-size="12" text-anchor="end" fill="#c05621">ホリオークとモリソン</text>
 <text x="192" y="57.0" font-size="12" text-anchor="end" fill="#c05621">APA 心理学辞典</text>
