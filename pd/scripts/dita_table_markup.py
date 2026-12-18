@@ -180,8 +180,8 @@ def lead(ps):
     top = sorted((t for t in n if t not in OTHERS), key=lambda t: -n[t])[:3]
     rest = [t for t, _ in TYPES if t in OTHERS and n.get(t)]
     return (
-        "今の答えは、" + "・".join(LABELS[t][0] for t in top)
-        + "が多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ない、です（各ページの印で数えた "
+        "・".join(LABELS[t][0] for t in top)
+        + "が多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ないです（各ページの印で数えた "
         + f"{len(ps)} 枚のうち、" + "・".join(f"{LABELS[t][1]}の {t} {n[t]} 枚" for t in top)
         + ("、その他は " + "・".join(f"{t} {n[t]} 枚" for t in rest) if rest else "") + "）。"
     )
