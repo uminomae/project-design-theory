@@ -717,6 +717,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-en.html",
+    "https://uminomae.github.io/project-design-theory/reader/insight-en.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab-en.html"
    ]
   },
@@ -729,7 +730,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "beta",
-   "version": "1.030",
+   "version": "1.031",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
@@ -737,6 +738,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
+    "https://uminomae.github.io/project-design-theory/reader/insight.html",
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
     "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html"
