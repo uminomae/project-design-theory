@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 672" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1200" height="672" fill="#ffffff"/>
+<rect width="1200" height="752" fill="#ffffff"/>
 <rect x="392.0" y="110" width="416" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心理的安全性</text>
 <rect x="392.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -29,11 +29,26 @@
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">信頼</text>
 <text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 幅・焦点・水準が違う</text>
 <polyline points="392.0,344 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M285.7,340.4 L270,349.0 L286.3,356.3" fill="none" stroke="#334155" stroke-width="2"/>
-<rect x="20" y="468" width="1160" height="184" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="502" font-size="17" text-anchor="start" fill="#0f172a">{四段階が順に進むと確かめたと読まない}</text>
-<text x="36" y="534" font-size="17" text-anchor="start" fill="#0f172a">{定義の語を、恥と読まない}</text>
-<text x="36" y="566" font-size="17" text-anchor="start" fill="#0f172a">{身の安全のことと読まない}</text>
-<text x="36" y="598" font-size="17" text-anchor="start" fill="#0f172a">{放任や、厳しさが無いことと読まない}</text>
-<text x="36" y="630" font-size="17" text-anchor="start" fill="#0f172a">{宣言で作れると読まない}</text>
-<polyline points="808.0,338 1192,338 1192,560.0 1180,560.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="600,424 600.0,374.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,358 L608.0,374.0 L592.0,374.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="416" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 使われた場</text>
+<line x1="195.0" y1="424" x2="1005.0" y2="424" stroke="#334155" stroke-width="2"/>
+<line x1="195.0" y1="424" x2="195.0" y2="458" stroke="#334155" stroke-width="2"/>
+<rect x="75.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="195.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">創造の条件の論</text>
+<line x1="465.0" y1="424" x2="465.0" y2="458" stroke="#334155" stroke-width="2"/>
+<rect x="345.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="465.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">集団で学ぶ訓練</text>
+<line x1="735.0" y1="424" x2="735.0" y2="458" stroke="#334155" stroke-width="2"/>
+<rect x="615.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="735.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">組織の変化</text>
+<line x1="1005.0" y1="424" x2="1005.0" y2="458" stroke="#334155" stroke-width="2"/>
+<rect x="885.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="1005.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">チームの研究</text>
+<rect x="20" y="548" width="1160" height="184" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="582" font-size="17" text-anchor="start" fill="#0f172a">{四段階が順に進むと確かめたと読まない}</text>
+<text x="36" y="614" font-size="17" text-anchor="start" fill="#0f172a">{定義の語を、恥と読まない}</text>
+<text x="36" y="646" font-size="17" text-anchor="start" fill="#0f172a">{身の安全のことと読まない}</text>
+<text x="36" y="678" font-size="17" text-anchor="start" fill="#0f172a">{放任や、厳しさが無いことと読まない}</text>
+<text x="36" y="710" font-size="17" text-anchor="start" fill="#0f172a">{宣言で作れると読まない}</text>
+<polyline points="808.0,338 1192,338 1192,640.0 1180,640.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

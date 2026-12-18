@@ -15,7 +15,7 @@
 </div>
 
 <p class="reader-lead" id="pm-definition"><span class="reader-lead__label">一旦の定義</span>プロジェクトマネジメントとは、期限のある取り組みに、知識と技法と人の力を当てて、合意した目的と条件のもとで成果を得る営みです。</p>
-<!--UML:class プロジェクトマネジメント | abstract-->
+<!--UML:class プロジェクトマネジメント-->
 <!--UML:attr 対象 | 期限のある取り組み-->
 <!--UML:attr 当てるもの | 知識と技法と人の力-->
 <!--UML:attr 届く先 | 合意した目的と条件のもとの成果-->

@@ -71,7 +71,7 @@ def main(out=OUT):
                 c = uml_class_marks.parse(md)
                 rec["form"].append("class")
                 rec["class"] = {
-                    "name": c["class"], "abstract": bool(c.get("abstract")),
+                    "name": c["class"],
                     "general": [{"to": a, "label": b} for a, b in c["general"]],
                     "attr": [{"name": a, "body": b, "stereo": t} for a, b, t in c["attr"]],
                     "assoc": [{"to": a, "label": b} for a, b in c["assoc"]],
@@ -113,7 +113,7 @@ def main(out=OUT):
     classes = {}
     for r in pages:
         if "class" in r:
-            classes[r["class"]["name"]] = {"slug": r["slug"], "abstract": r["class"]["abstract"], "knowledgeType": r["knowledgeType"],
+            classes[r["class"]["name"]] = {"slug": r["slug"], "knowledgeType": r["knowledgeType"],
                                            "live": r["live"]}
     edges = []
 

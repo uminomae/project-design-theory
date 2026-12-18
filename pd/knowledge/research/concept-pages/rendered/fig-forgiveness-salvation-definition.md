@@ -2,7 +2,7 @@
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
-- クラス：「赦しと救い」（抽象）
+- クラス：「赦しと救い」
 - 性質（属性）：「赦し」「救い」「病の根」「罪の置き方」「癒しの時」
 - つながり（関連）：「Love駆動開発」
 - 区別するもの：「和解」
@@ -16,11 +16,10 @@
 <p class="fig-title"><b>赦しと救いのクラス図</b> <a class="info-i" href="#fig-forgiveness-salvation-definition-props" aria-label="赦しと救いのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-forgiveness-salvation-definition" data-zoom data-zoom-title="赦しと救いのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 694" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「赦しと救い」（赦し・救い・病の根・罪の置き方・癒しの時）があり、下位の分け方として、新約からアウグスティヌス・ルター・キェルケゴール・パーリ経典とマイモニデス・『歎異抄』・ホールとフィンチャム・新田信也までの言い方が並びます。和解との区別の線、Love駆動開発とのつながりの線、読み違えを止める四つの制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 694" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に Class「赦しと救い」（赦し・救い・病の根・罪の置き方・癒しの時）があり、下位の分け方として、新約からアウグスティヌス・ルター・キェルケゴール・パーリ経典とマイモニデス・『歎異抄』・ホールとフィンチャム・新田信也までの言い方が並びます。和解との区別の線、Love駆動開発とのつながりの線、読み違えを止める四つの制約の注があります。">
 <rect width="1200" height="694" fill="#ffffff"/>
 <rect x="392.0" y="110" width="416" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="132" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
-<text x="600" y="164" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">赦しと救い</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">赦しと救い</text>
 <rect x="392.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="467.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="467.0,70 467.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M459.0,94.0 L467.0,110 L475.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>

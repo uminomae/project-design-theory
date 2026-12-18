@@ -15,7 +15,7 @@
 </div>
 
 <p class="reader-lead" id="pj-definition"><span class="reader-lead__label">一旦の定義</span>プロジェクトとは、独自の成果とその先の価値に向けて、始まりと終わりを区切って行う取り組みです。そのために人が一時的に集まる組み方として見ることも、先に立てる計画として見ることもあります。</p>
-<!--UML:class プロジェクト | abstract-->
+<!--UML:class プロジェクト-->
 <!--UML:attr 独自 | 取り組みや生み出すものが違う-->
 <!--UML:attr 一時的 | 始まりと終わりを区切る-->
 <!--UML:attr 向かう先 | 独自の成果とその先の価値-->

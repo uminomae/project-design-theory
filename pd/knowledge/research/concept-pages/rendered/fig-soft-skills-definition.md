@@ -2,7 +2,7 @@
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
-- クラス：「ソフトスキル・非認知能力」（抽象）
+- クラス：「ソフトスキル・非認知能力」
 - 性質（属性）：「指し方」「測り方」「混ざり方」「変わりうるか」「テストとの関係」
 - つながり（関連）：「新しく注目されている能力」「頭脳の能力」「ビッグファイブ」「能力」
 - 制約：「質問紙の答えを、ふるまいより確かと読まない」「ご褒美で上がった出来が続くと読まない」
@@ -15,11 +15,10 @@
 <p class="fig-title"><b>ソフトスキル・非認知能力のクラス図</b> <a class="info-i" href="#fig-soft-skills-definition-props" aria-label="ソフトスキル・非認知能力のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-soft-skills-definition" data-zoom data-zoom-title="ソフトスキル・非認知能力のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 756" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象のソフトスキル・非認知能力の箱（指し方・測り方・混ざり方・変わりうるか・テストとの関係）があり、下に言い方の下位（ソフトスキル・性格の特性・非認知の能力・人格のスキル・社会情動的スキル）、横に能力・頭脳の能力・新しく注目されている能力・ビッグファイブへの関連と、二つの制約の注が付きます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 756" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央にソフトスキル・非認知能力の箱（指し方・測り方・混ざり方・変わりうるか・テストとの関係）があり、下に言い方の下位（ソフトスキル・性格の特性・非認知の能力・人格のスキル・社会情動的スキル）、横に能力・頭脳の能力・新しく注目されている能力・ビッグファイブへの関連と、二つの制約の注が付きます。">
 <rect width="1200" height="756" fill="#ffffff"/>
 <rect x="382.5" y="110" width="435" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="132" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
-<text x="600" y="164" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">ソフトスキル・非認知能力</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">ソフトスキル・非認知能力</text>
 <rect x="382.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="457.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="457.5,70 457.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M449.5,94.0 L457.5,110 L465.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>

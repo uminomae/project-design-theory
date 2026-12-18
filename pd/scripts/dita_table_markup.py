@@ -145,7 +145,7 @@ def figure(ps):
                        f'<text x="{x + 10}" y="{y - 4}" text-anchor="start" font-size="11" fill="currentColor">{t}　{c}</text>')
         out.append(f'<path d="M{cx},86 L{cx},104" stroke="currentColor" stroke-width="1.2" marker-end="url(#ahD)"/>')
     out.append('<text x="480" y="500" text-anchor="middle" font-size="11" fill="currentColor">棒の長さはページの数。元の型の下に、このサイト向けに特殊化した pd の型を並べた。その他は、どの足した型にも当たらない残り</text>'
-               f'<text x="480" y="516" text-anchor="middle" font-size="10" fill="currentColor" opacity=".75">数は各ページの head の印から数えた、pd・cs・as・ks の日本語の公開ページ {len(ps)} 枚</text></svg>')
+               f'<text x="480" y="516" text-anchor="middle" font-size="10" fill="currentColor" opacity=".75">数は各ページの head の印から数えた、pd・cs・as・ks・blog の日本語の公開ページ {len(ps)} 枚</text></svg>')
     return "".join(out)
 
 
