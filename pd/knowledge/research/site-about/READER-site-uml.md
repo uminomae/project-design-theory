@@ -43,7 +43,7 @@
 ### 使う標準の印
 
 <!--UML:interface UML の標準の印を、このサイトに当てる-->
-<div><div class="tablefit ks-stack"><table><tr><th>印</th><th>このサイトで</th></tr><tr><td><code>«File»</code>（Artifact）</td><td>—（下の四つの元）</td></tr><tr><td><code>«Document»</code>（Artifact）</td><td>公開の HTML の全部</td></tr><tr><td><code>«Script»</code>（Artifact）</td><td>ページが読み込む JavaScript</td></tr><tr><td><code>«Derive»</code>（Abstraction）</td><td>正本の md と雛形 → HTML</td></tr><tr><td><code>«Refine»</code>（Abstraction）</td><td>やさしく読む・まとめ、wiki</td></tr><tr><td><code>«Trace»</code>（Abstraction）</td><td>英語版・訳</td></tr></table></div><p>印の定義と原文は、概念ページの「<a href="uml.html#標準の印">標準の印</a>」にあります。Usage に付く標準の印（«Call»・«Send»・«Create»・«Instantiate»・«Responsibility»）は、ページどうしには当てていません。ページどうしの頼り（中身を呼ぶ・語を頼る）は、操作の呼び出しや実例の生成ではなく、約束や務めとまでも書いていないからです。</p></div>
+<div><div class="tablefit ks-stack"><table><tr><th>印</th><th>このサイトで</th></tr><tr><td><code>«File»</code>（Artifact）</td><td>—（下の四つの元）</td></tr><tr><td><code>«Document»</code>（Artifact）</td><td>公開の HTML の全部</td></tr><tr><td><code>«Script»</code>（Artifact）</td><td>ページが読み込む JavaScript</td></tr><tr><td><code>«Derive»</code>（Abstraction）</td><td>正本の md と雛形 → HTML</td></tr><tr><td><code>«Refine»</code>（Abstraction）</td><td>やさしく読む・まとめ、wiki</td></tr><tr><td><code>«Trace»</code>（Abstraction）</td><td>英語版・訳</td></tr></table></div><p>印の定義と原文は、概念ページの「<a href="uml.html#標準の印">標準の印</a>」にあります。Usage に付く標準の印（«Call»・<wbr>«Send»・<wbr>«Create»・<wbr>«Instantiate»・<wbr>«Responsibility»）は、ページどうしには当てていません。ページどうしの頼り（中身を呼ぶ・語を頼る）は、操作の呼び出しや実例の生成ではなく、約束や務めとまでも書いていないからです。</p></div>
 
 <!--FIGURE:site-uml-uml-->
 
