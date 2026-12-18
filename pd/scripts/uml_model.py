@@ -162,13 +162,25 @@ def main(out=OUT):
             edges.append({"kind": "tests", "from": r["slug"], "to": t["name"], "label": t["constraint"], "page": r["slug"],
                           "resolved": any(x.get("interface", {}).get("name") == t["name"] for x in pages)})
 
+    # クラスに合わない名のうち、サイトのページの題（「とは」と副題を除く）に一字ずつ合うものは、そのページを添える
+    site = json.loads((PD / "pages.json").read_text(encoding="utf-8"))["pages"]
+    titles = {}
+    for sp in site:
+        tt = re.split(r" \| | — ", sp.get("title") or "")[0].strip()
+        tt = re.sub(r"とは$", "", tt).strip()
+        if tt:
+            titles.setdefault(tt, sp.get("path"))
+    for e in edges:
+        if e["kind"] in ("general", "assoc", "distinct") and not e["resolved"] and e["to"] in titles:
+            e["toPagePath"] = titles[e["to"]]
     unresolved = {}
     for e in edges:
         if e["kind"] in ("general", "assoc", "distinct") and not e["resolved"]:
             unresolved.setdefault(e["to"], []).append(f'{e["kind"]}:{e["from"]}')
     model = {
         "_about": "全ページの UML の印を一つに集めたモデル。pd/scripts/uml_model.py が正本 md の印から作る。手で直さない。"
-                  "線の行き先は印に書いた名のまま。resolved はクラスの名に一字ずつ合うときだけ真。",
+                  "線の行き先は印に書いた名のまま。resolved はクラスの名に一字ずつ合うときだけ真。"
+                  "toPagePath は、クラスに合わない名がサイトのページの題（「とは」と副題を除く）に一字ずつ合うときの、そのページ。",
         "counts": {"pages": len(pages), "classes": len(classes),
                    "byForm": {f: sum(f in r["form"] for r in pages) for f in ("class", "operations", "interface", "tests", "instances")},
                    "byEdge": {k: sum(e["kind"] == k for e in edges) for k in sorted({e["kind"] for e in edges})}},

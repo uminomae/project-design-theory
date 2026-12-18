@@ -16,7 +16,7 @@
 <polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">その駆動が生む渦の一つ</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心理防衛機制</text>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">駆動がどの向きへ流れるかに関わる</text>
 <polyline points="270,73.0 300.0,204" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

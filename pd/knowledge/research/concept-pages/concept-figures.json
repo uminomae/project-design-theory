@@ -1976,6 +1976,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "影響を受けた心理学の論の図"
+    },
+    {
+      "id": "love-driven-dev-definition",
+      "page": "love-driven-dev",
+      "anchor": "READER-love-driven-dev.md の章「Love駆動開発と呼びたいものとは」の、前半と後半の答えの置き場を書いた段のすぐ後",
+      "purpose": "Love駆動開発を一つのクラスとして、駆動源・問い・入力を整えることの性質と、信頼・心の防衛・発達段階・心理的安全性へのつながりで見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-love-driven-dev.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-love-driven-dev-definition.svg",
+      "alt": "「Love駆動開発」をクラスとして描き、駆動源（欠け。Love と呼びたいものと自分とのギャップ）・問い・入力を整えることの三つの属性と、信頼・心理的防衛機制・自我の発達段階・心理的安全性への線、一つの制約を添えた図。",
+      "caption": "Love駆動開発を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "Love駆動開発のクラス図"
     }
   ]
 }

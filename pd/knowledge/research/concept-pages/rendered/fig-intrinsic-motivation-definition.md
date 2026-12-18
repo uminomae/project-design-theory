@@ -5,7 +5,7 @@
 - クラス：「内発的動機」
 - 何の一種か（汎化）：「欠けに動かされる駆動」
 - 性質（属性）：「活動と目的」「置き場」
-- つながり（関連）：「心理防衛機制」
+- つながり（関連）：「心理的防衛機制」
 - 区別するもの：「外発的動機」「無動機」「情熱」
 - 制約：「成長に向かう良い動きだけと読まない」「続く長さで、本物と偽物に分けて読まない」「人に備わった性格や資質と読まない」「内発か外発か、二つに一つと読まない」
 - 下位の組（何を単位に言うか）：「課題の面白さ」「活動に備わる満足」「生まれつきの傾向」「人と課題の結び目」「手段と目的の結びつき」「内発にも外発にもなる駆動」「このサイトの一旦の定義」
@@ -35,7 +35,7 @@
 <polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">その駆動が生む渦の一つ</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心理防衛機制</text>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">駆動がどの向きへ流れるかに関わる</text>
 <polyline points="270,73.0 300.0,204" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
