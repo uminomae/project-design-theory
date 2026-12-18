@@ -1,4 +1,4 @@
-<details id="fig-site-c4-uml-props" data-peek hidden><summary>五つの段の図のプロパティ</summary>
+<details id="fig-site-c4-uml-props" data-peek hidden><summary>四つの段と使う人の図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（«interface» と、それを満たす Realization）
 - ページの種類（ナレッジタイプ）：アダプタ（adapter）
@@ -10,10 +10,10 @@
 
 </details>
 
-<p class="fig-title"><b>五つの段の図</b> <a class="info-i" href="#fig-site-c4-uml-props" aria-label="五つの段の図のプロパティ"></a></p>
+<p class="fig-title"><b>四つの段と使う人の図</b> <a class="info-i" href="#fig-site-c4-uml-props" aria-label="四つの段と使う人の図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-site-c4-uml" data-zoom data-zoom-title="五つの段の図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» C4 の段を、このサイトに当てるの図。操作は一つ：このサイトで。person・software system・container・component・code の五つの段が、点線と白い三角で、この約束を満たす。">
+<figure class="glow-card reader-figure concept-figure" id="fig-site-c4-uml" data-zoom data-zoom-title="四つの段と使う人の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» C4 の段を、このサイトに当てるの図。操作は一つ：このサイトで。person・software system・container・component・code の四つの段と使う人が、点線と白い三角で、この約束を満たす。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <rect x="380" y="20" width="440" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
@@ -39,5 +39,5 @@
 <path d="M590.0,136 L600.0,120 L610.0,136 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
 <text x="600.0" y="450" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
 </svg>
-<figcaption>C4 の段を、このサイトに当てる約束と、それを満たす五つの段（表から描いた図）</figcaption>
+<figcaption>C4 の段を、このサイトに当てる約束と、それを満たす四つの段と使う人（表から描いた図）</figcaption>
 </figure>

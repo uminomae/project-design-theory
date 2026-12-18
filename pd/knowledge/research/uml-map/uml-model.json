@@ -12,8 +12,8 @@
   },
   "byEdge": {
    "adapts": 30,
-   "assoc": 141,
-   "distinct": 66,
+   "assoc": 143,
+   "distinct": 67,
    "general": 18,
    "op-assoc": 40,
    "realize": 169,
@@ -2797,6 +2797,14 @@
     ],
     "assoc": [
      {
+      "to": "創造的思考",
+      "label": "行き詰まりが、見方の変わり目で破られる"
+     },
+     {
+      "to": "自我の発達段階",
+      "label": "洞察を重ねても、言葉の中に残る"
+     },
+     {
       "to": "AI 壁打ち",
       "label": "重ねた面から一点を指す"
      },
@@ -3102,7 +3110,11 @@
       "label": "概念ページ・読み物"
      },
      {
-      "to": "UML・C4 モデル",
+      "to": "UML",
+      "label": "ファイルを置く所"
+     },
+     {
+      "to": "C4 モデル",
       "label": "ファイルを置く所"
      },
      {
@@ -7752,6 +7764,22 @@
   {
    "kind": "assoc",
    "from": "洞察",
+   "to": "創造的思考",
+   "label": "行き詰まりが、見方の変わり目で破られる",
+   "page": "insight",
+   "resolved": true
+  },
+  {
+   "kind": "assoc",
+   "from": "洞察",
+   "to": "自我の発達段階",
+   "label": "洞察を重ねても、言葉の中に残る",
+   "page": "insight",
+   "resolved": true
+  },
+  {
+   "kind": "assoc",
+   "from": "洞察",
    "to": "AI 壁打ち",
    "label": "重ねた面から一点を指す",
    "page": "insight",
@@ -8015,10 +8043,18 @@
   {
    "kind": "distinct",
    "from": "ナレッジタイプ",
-   "to": "UML・C4 モデル",
+   "to": "UML",
    "label": "ファイルを置く所",
    "page": "knowledge-type",
-   "resolved": false
+   "resolved": true
+  },
+  {
+   "kind": "distinct",
+   "from": "ナレッジタイプ",
+   "to": "C4 モデル",
+   "label": "ファイルを置く所",
+   "page": "knowledge-type",
+   "resolved": true
   },
   {
    "kind": "distinct",
@@ -10526,9 +10562,6 @@
   ],
   "UML で見る": [
    "assoc:UML"
-  ],
-  "UML・C4 モデル": [
-   "distinct:ナレッジタイプ"
   ],
   "personal boundaries": [
    "distinct:自他境界"
