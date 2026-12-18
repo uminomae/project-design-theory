@@ -1360,6 +1360,14 @@ PAGES = [
         "flow",
     ),
     (
+        # アジャイルとは（工事中）。アジャイルという語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、
+        # スクラムの名が竹内・野中 1986 の論文から受け継がれた経緯を原典でたどる（2026-12-18）
+        ROOT / "knowledge/research/agile/READER-agile.md",
+        ROOT / "scripts/reader-agile-template.html",
+        ROOT / "reader/agile.html",
+        "flow",
+    ),
+    (
         # 抱持とは（工事中）。違和感を問いとして抱え保つこと（欠損駆動思考の言葉）を定義する概念ページ。
         # 欠損駆動思考の入口・信号の層と Love駆動開発に散っていた説明を一つにまとめた（2026-12-11）
         ROOT / "knowledge/research/holding/READER-holding.md",

@@ -1222,6 +1222,27 @@
       "zoom_title": "洞察のクラス図"
     },
     {
+      "id": "agile-definition",
+      "page": "agile",
+      "anchor": "READER-agile.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "アジャイルを一つのクラスとして、性質・下位・つながり・区別・制約で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-agile.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-agile-definition.svg",
+      "alt": "中央に「アジャイル」の Class（何の名か・価値の置き方・根）があります。言い方の下位の組（辞典の一般の語・百科事典の手法の総称・宣言の価値・反復と増分の開発の一つ・協働の文化・このサイトの一旦の定義）、一つの手法との区別の線、竹内と野中の 1986 年の論文・プロジェクトの進め方をデザインする・プロジェクト手法の適用条件とのつながりの線、読み違えを止める制約の注があります。",
+      "caption": "アジャイルを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "アジャイルのクラス図"
+    },
+    {
       "id": "creative-thinking-definition",
       "page": "creative-thinking",
       "anchor": "READER-creative-thinking.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
