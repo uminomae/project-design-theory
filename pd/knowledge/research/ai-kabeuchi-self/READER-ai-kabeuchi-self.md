@@ -168,20 +168,11 @@ LLM の言葉で言うと、読み違いを一つずつテストケースにし�
 
 <!--OPEN-->
 
-<a id="ks-cut"></a>repo では、AI が膨らませた枠組みは削り、まだ解けていない問いは、解かずに残しています。自己分析を、型の名前や結論で閉じません。
+<a id="ks-cut"></a>自己分析を、型の名前や結論で閉じません。どこで線を引くかは、本人が決めます。
 
-AI と自分の考えを広げていくと、AI は、もっともらしい名前の付いた枠組みも書きます。pjdhiro の場合は「5 つの柱」「4 層モデル」のようなものでした。それらは、原典にあるか、自分が理解できるかで確かめ、根拠の無いものは外しました。LLM の言葉で言うと、もっともらしいのに裏付けの無い出力、いわゆるハルシネーションです。
+AI と自分の考えを広げていくと、AI は、もっともらしい名前の付いた枠組みも書きます。pjdhiro の場合は「5 つの柱」「4 層モデル」のようなものでした。pjdhiro は、それらが原典にあるか、自分で理解できるかを確かめ、根拠の無いものを外しました（「[私というアプリを、読めるようにした一年](love-trajectory.html#lt-cut)」）。
 
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="love-trajectory.html#lt-cut">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする：AI が膨らませたものを、原典に当たって削った</span><span class="reader-linkcard__sub">原典に根拠の無い枠組みを外し、言葉の定義を一つずつ守った時期。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html#lt-cut</span></span>
-</a>
-<a class="reader-linkcard glow-link" href="love-trajectory.html#lt-plain">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする：普通の言葉で書き、しっくりこないものを落とした</span><span class="reader-linkcard__sub">主張を見立てにとどめ、教科書のような普通の文に直していった時期。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-trajectory.html#lt-plain</span></span>
-</a>
-</div>
-
-まだ解けていない問いや、不快・混乱は、保持論点として残します。このサイトの読み物のうち 45 のページに、保持論点が置かれています（2026-12-14 時点）。本人が抱えている問いには、AI が答えを催促しない、とも決めています。
+まだ解けていない問いは、解かずに残します。このサイトでは、そうした問いを、読み物の終わりに「保持論点」として置いています。本人が抱えている問いに、AI は答えを催促しません。
 
 Claude が驚いたのは、まだ解けていない問いが、片づけるものでなく、置いておくものとして扱われていることでした。
 
@@ -191,7 +182,7 @@ Claude が驚いたのは、まだ解けていない問いが、片づけるも�
 
 （「[私というアプリを、読めるようにした一年](love-trajectory.html#lt-check)」）
 
-採るか落とすかを最後に決めるのは、本人のしっくり感です。規約では、しっくり感を、本人が読んでおおむね良いと通したこととし、完璧なレビューの印ではない、と書いています。
+採るか落とすかを最後に決めるのも、本人のしっくり感です。
 
 ## 分析のつもりが、分析する本人を変えた
 

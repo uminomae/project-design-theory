@@ -168,16 +168,11 @@ Applied to self-analysis, the list of error types is also a list of how the aver
 
 <!--OPEN-->
 
-<a id="ks-cut"></a>In the repository, frameworks the AI inflated are cut, and questions not yet solved are kept without being solved. Self-analysis is not closed with the name of a type or a conclusion.
+<a id="ks-cut"></a>Self-analysis is not closed with the name of a type or a conclusion. Where to draw the line is up to the person.
 
-As you widen your thinking with AI, the AI also writes frameworks with plausible names. In pjdhiro's case these were things like "five pillars" and "a four-layer model". They were checked by whether they are in the original sources and whether pjdhiro could understand them, and those with no grounding were removed. In LLM terms, these are outputs that sound plausible but have no support, so-called hallucinations.
+As you widen your thinking with AI, the AI also writes frameworks with plausible names. In pjdhiro's case these were things like "five pillars" and "a four-layer model". pjdhiro checked whether they were in the original sources and whether pjdhiro could understand them, and removed those with no grounding ("[A Year of Making the App Called Me Readable](love-trajectory.html#lt-cut)", in Japanese).
 
-Both periods are described on the page about that year:
-
-- When frameworks with no grounding in the originals were removed and the definition of each word was kept ("[A Year of Making the App Called Me Readable](love-trajectory.html#lt-cut)", in Japanese)
-- When claims were kept to estimates and the pages were rewritten in plain, textbook-like sentences ("[A Year of Making the App Called Me Readable](love-trajectory.html#lt-plain)", in Japanese)
-
-Questions not yet solved, and discomfort and confusion, are kept as held points. Of this site's readings, 45 pages have held points (as of 2026-12-14). It is also decided that the AI does not press for answers to questions the person is holding.
+Questions not yet solved are kept without being solved. On this site, such questions are placed at the end of a reading as "held points". The AI does not press for answers to questions the person is holding.
 
 What surprised Claude was that questions not yet solved are treated not as things to clear away, but as things to keep.
 

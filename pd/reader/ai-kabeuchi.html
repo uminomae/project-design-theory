@@ -109,7 +109,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る <span class="reader-version" data-reader-version="1.046" title="版。直すたびに 0.001 上がります">ver. 1.046</span></h1>
+                <h1>AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る <span class="reader-version" data-reader-version="1.047" title="版。直すたびに 0.001 上がります">ver. 1.047</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：調べること・知ることに、AI を使う</p>
             </header>
             <article class="reader-article prose-block">
@@ -135,7 +135,7 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>pjdhiro は、AI と多くの分野の論を集め、一つずつを象の一面として並べます。どれも間違えてはいないが、どれもどこか間違えている、という見方です。</p>
-<p>並べた面を重ねると、全体の形の芯はここではないか、と指せる所が出てきます。このページでは、それを洞察と呼びます。</p>
+<p>並べた面を重ねると、全体の形の芯はここではないか、と指せる所が出てきます。このページでいう洞察は、言葉にし得ない所を、そうして指し示すやり方、というくらいの意味です。</p>
 <p>一つずつの面の外れた所は、そのままにせず、二つの手を打ちます。</p>
 <ol class="reader-lead__list">
 <li>原典に当たって削る。</li>
@@ -154,11 +154,11 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 <p><a id="kb-plausible"></a>AI に問いを投げると、すぐに整った答えが返ってきます。その答えは、どれくらい当てになるのでしょうか。</p>
 <h3 id="作っている会社も間違えると書いている">作っている会社も、間違えると書いている</h3>
 <ul>
-<li>Anthropic のヘルプ：Claude は、正しく見えても大きく間違ったことを書く場合があり、唯一の情報源として頼らないように、と書いています。</li>
-<li>OpenAI のヘルプ：ChatGPT は、間違っているときにも自信ありげに聞こえることがあり、自信は信頼できることの印にならない、と書いています。</li>
+<li>Anthropic のヘルプ：Claude は、正しく見えても大きく間違ったことを書く場合があり、唯一の情報源として頼らないように、と書いています<sup class="reader-ref"><a href="#kb-ref-1">[1]</a></sup>。</li>
+<li>OpenAI のヘルプ：ChatGPT は、間違っているときにも自信ありげに聞こえることがあり、自信は信頼できることの印にならない、と書いています<sup class="reader-ref"><a href="#kb-ref-2">[2]</a></sup>。</li>
 </ul>
 <h3 id="なぜ間違えるのか">なぜ間違えるのか</h3>
-<p>OpenAI などの研究者の論文（Kalai ほか 2025）は、言語モデルのもっともらしい誤りを、ハルシネーションと呼んでいます。言語モデルを、試験の難しい問題に向かう学生にたとえ、次のように書いています。</p>
+<p>OpenAI などの研究者の論文（Kalai ほか 2025）<sup class="reader-ref"><a href="#kb-ref-3">[3]</a></sup>は、言語モデルのもっともらしい誤りを、ハルシネーションと呼んでいます。言語モデルを、試験の難しい問題に向かう学生にたとえ、次のように書いています。</p>
 <ul>
 <li><strong>当て推量のほうが、点が高い</strong>：分からないときに「分かりません」と言うより、もっともらしい答えで当て推量をしたほうが、学習と評価の仕組みのうえで点が高くなります。そうした当て推量は、自信ありげで具体的になりやすくなります。</li>
 <li><strong>ハルシネーションを出さない AI なら、簡単に作れる</strong>：決まった問いにだけ答え、ほかには「分かりません」と返す AI です。</li>
@@ -177,27 +177,10 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 
 
 <p><a id="kb-face"></a>AI と壁打ちすると、一つの問いに、いくつもの分野の論が返ってきます。このサイトは、そのどれか一つを選ばず、どれも象の一面として並べます。</p>
-<p>たとえば「創造とは」では、物事が生まれるときの五段階と似た形が、数学・物理学・心理学・経営学・宗教学など 30 の分野にどれだけあるかを調べてきました。</p>
-<p>似ているかを測る出発点に、pjdhiro は正反合を置きました。正反合は、二つのものが対立し、ぶつかり、その両方を含んだ新しいものになる、という考え方の型です。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の見方：</strong>例えば出発点を正反合としましょう。それに似ているものを探すと、電子の誕生も似ているとなる。では、どんな対立、衝突、統合だったか、を並べていくと、5段階の構造とプロセスを、群盲象を評すようにわかってくると思うのです。どれも一面でどれも間違えてはいない。</p>
-</blockquote>
-<p>（創造とは「<a href="../cs/reader/research-history.html#出発点に置いた正反合くらいの対立と統合">調査の経緯</a>」）</p>
-<h3 id="同じ問いで一行ずつ並べる">同じ問いで、一行ずつ並べる</h3>
-<p>並べるときは、どの論にも同じ問いを当てて、表に一行ずつ書きます。創造とはでは、問いは次の四つです。</p>
-<ul>
-<li>何と何が対立したか</li>
-<li>どう衝突したか</li>
-<li>どう統合されたか</li>
-<li>何が新たな安定になったか</li>
-</ul>
-<p>統合に至らなかった例も、外に置かずに同じ表に並べます。</p>
-<p>並べた一面を重ねると、どの論にも直には書かれていない共通の形が、見えてくることがあります。創造とはでは、体験から先に置いた五段階の仮説を、並べた面に照らして確かめ直しています（「<a href="../cs/reader/five-stages.html">創造の5段階</a>」）。</p>
 <h3 id="一つの論から結論を導かない">一つの論から、結論を導かない</h3>
 <p>群盲象を評すの一人ひとりは、自分が触った所については間違えていません。それでも、象の全体をその形だと言った所で、どこか間違えています。論も AI の答えも、同じように見ます。</p>
-<p>集めた論の型は、知識として全部持ち、何でないかを切り取る視点として使います。この型ではない、と言える所を外していき、残る輪郭を見る使い方です（「<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/stance.md">pjdhiro の見方と判断の仕方</a>」の 1-1）。</p>
-<h3 id="ai-は並べる作業の相手">AI は、並べる作業の相手</h3>
-<p>創造とはでは、一つの分野に 10 前後、30 の分野で約 300 の論を AI が選びました。はじめ AI の報告だけで並べたときは、一致が強く見えすぎました。そのあと、論を一つずつ原典で照合し直しています（「<a href="../cs/reader/research-history.html#rh-recheck">調査の経緯</a>」）。</p>
+<p>こう見ると、AI の答えに外れた所があっても、それだけで捨てる理由にはなりません。一つの答えで決めず、ほかの面と並べて見ればよいからです。</p>
+<p>この見方で、実際に多くの分野の論を並べてみた例は、創造とはの「<a href="../cs/reader/research-history.html">調査の経緯</a>」にあります。</p>
 <h3 id="論文も視点の足場として置く">論文も、視点の足場として置く</h3>
 <p><a id="kb-papers"></a>AI と壁打ちしていると、関連する論文や研究がいくつも返ってきます。このサイトの読み物は、それをたくさん引いています。何のために置いているのかを、pjdhiro は次のように言います。</p>
 <blockquote class="reader-callout reader-request">
@@ -205,10 +188,10 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 </blockquote>
 <p>（「<a href="ai-collab.html">AI協働の進め方</a>」）</p>
 <p>一本ずつの論文も、象の一面です。読む人に委ねるために、出典には原典へのリンクを付け、AI の答えを原典まで辿って確かめられるようにしています。</p>
-</div></details><details class="sec" id="重ねて見えるものは洞察" open><summary><h2 class="sec-h2">重ねて見えるものは、洞察</h2></summary><div class="secbody">
+</div></details><details class="sec" id="重ねて言葉にし得ない所を指し示す" open><summary><h2 class="sec-h2">重ねて、言葉にし得ない所を指し示す</h2></summary><div class="secbody">
 
 
-<p><a id="kb-insight"></a>一面を重ねて全体の形を見る、というのは、何をしていることなのか。重ねると、形の芯はここではないか、と指せる所が出てきます。このページでは、そうして一点を指し示すことを、洞察と呼びます。</p>
+<p><a id="kb-insight"></a>一面を重ねて全体の形を見る、というのは、何をしていることなのか。重ねると、形の芯はここではないか、と指せる所が出てきます。言葉にし得ない所を、そうして指し示すやり方を、このページでは洞察と言っています。</p>
 <p>重ねる面は、なるべく互いに遠いものを選びます。近い分野や同じ時代の論ばかりを重ねても、同じ向きの面が厚くなるだけで、形は浮かびにくいからです。</p>
 <p>同じ見方を、点検の分け方にも使います。このサイトの読み物のレビューでは、事実の照合・文脈を知らない読み・崩れる条件の三つを、向きの重ならない点検として分けています（「<a href="https://github.com/uminomae/project-design-theory/blob/main/docs/rules/review.md">読み物の念入りなレビュー</a>」）。</p>
 <p>いくつもの面を重ねて見るので、一つの面が外れていても、指す一点は大きくは動かない、と見ています。</p>
@@ -262,14 +245,14 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 <p>6 割は、測った割合でも、決まった目安でもありません。たとえ 6 割ほどしか当たっていなくても使える、という下限を、わざと低めに置いたたとえです。</p>
 <p>ほかの面と重ねて見るので、外れた所があっても足場にできる、と pjdhiro は見ています。ここで求めているのは、正しい答えそのものより、考えを広げる先の手がかりです。</p>
 <h3 id="すっきりしても問題が解けたとは限らない">すっきりしても、問題が解けたとは限らない</h3>
-<p><a id="kb-closure"></a>それでも、正しい答えが欲しくなることはあります。答えが分からないままでいるのは、落ち着かないものです。心理学では、問題にはっきりした答えを求め、曖昧さを嫌う欲求を、認知的完結欲求と呼びます（鈴木・桜井 2003）。</p>
-<p>この欲求には、二つの向きがあると説明されています（Roets と Van Hiel 2011）。どちらも、答えの無い落ち着かなさを避ける働きとされます。</p>
+<p><a id="kb-closure"></a>それでも、正しい答えが欲しくなることはあります。答えが分からないままでいるのは、落ち着かないものです。心理学では、問題にはっきりした答えを求め、曖昧さを嫌う欲求を、認知的完結欲求と呼びます（鈴木・桜井 2003）<sup class="reader-ref"><a href="#kb-ref-4">[4]</a></sup>。</p>
+<p>この欲求には、二つの向きがあると説明されています（Roets と Van Hiel 2011）<sup class="reader-ref"><a href="#kb-ref-5">[5]</a></sup>。どちらも、答えの無い落ち着かなさを避ける働きとされます。</p>
 <ul>
 <li>答えを早くつかみたい向き</li>
 <li>一度つかんだ答えを持ち続けたい向き</li>
 </ul>
 <p>強さには人ごとの違いがあり、時間に追われる場面などでは、一時的に強まることもあります。</p>
-<p>AI を使った学びの研究に、次の結果があります。Bastani ほか 2025 は、トルコの一つの高校で、9〜11 年生の約 1,000 人の数学の練習を調べました。教室ごとに、次の三つの組に分けています。</p>
+<p>AI を使った学びの研究に、次の結果があります。Bastani ほか 2025<sup class="reader-ref"><a href="#kb-ref-6">[6]</a></sup> は、トルコの一つの高校で、9〜11 年生の約 1,000 人の数学の練習を調べました。教室ごとに、次の三つの組に分けています。</p>
 <ul>
 <li>普通の AI の組</li>
 <li>答えを出さないように作った、家庭教師の AI の組</li>
@@ -296,7 +279,7 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 </div></details><details class="sec" id="ずれは自分の言葉を見直す手がかりにもなる" open><summary><h2 class="sec-h2">ずれは、自分の言葉を見直す手がかりにもなる</h2></summary><div class="secbody">
 
 
-<p><a id="kb-cue"></a>壁打ちで返ってきた答えが期待とずれたとき、それは AI の誤りとは限りません。Sato 2026「Vibe to Code」は、熟練のデザイナーが、生成 AI に日本語で指示しながら作業する過程を調べた論文です。この論文は、ずれは必ずしも失敗ではなく、手がかりとして働きうる、と書いています。雰囲気やトーンがずれたとき、人は「自分は何を言いたかったのか」と自分の言葉を見直すことが多かった、という観察です。</p>
+<p><a id="kb-cue"></a>壁打ちで返ってきた答えが期待とずれたとき、それは AI の誤りとは限りません。Sato 2026「Vibe to Code」<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup>は、熟練のデザイナーが、生成 AI に日本語で指示しながら作業する過程を調べた論文です。この論文は、ずれは必ずしも失敗ではなく、手がかりとして働きうる、と書いています。雰囲気やトーンがずれたとき、人は「自分は何を言いたかったのか」と自分の言葉を見直すことが多かった、という観察です。</p>
 <p>論文がほかに書いていること（AI を「確率の鏡」と呼ぶ見方と、熟練者のふるまい）は、次の畳みに置いています。</p>
 <details class="acc"><summary>論文がほかに書いていること</summary>
 
@@ -318,12 +301,11 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 <p><a id="kb-limits"></a>AI は間違えることがあるのに、なぜ調べものに使えるのか。このサイトの一例では、AI の答えを正解として受け取らず、外れを含んだ一面として重ね、そのあいだに一点を指し示してきました。外れた所は原典に当たって削り、判断のずれは書き留めて次から AI に読ませ、決めるのは人の側に残しています。</p>
 <p>ここからは、このサイトの材料から Claude が読んだ、この構えが働く条件です。</p>
 <ul>
-<li><strong>同じ問いで並べる</strong>：重ねる面は、同じ問いで並べたときに比べられます。似ているかの物差しがゆるいと、何にでも似て見えます。創造とはでは、対立や衝突が欠かせないことを、似ているかの芯に置いて、何にでも似て見えることに備えようとしています（「<a href="../cs/reader/research-history.html#rh-falsify">反証と盲検を試みた</a>」）。</li>
 <li><strong>広げる段で使う</strong>：外れた所があっても足場になるのは、考えを広げる段です。採るか落とすか、公開するかを決めるのは、このサイトでは pjdhiro です（<a href="https://github.com/uminomae/project-design-theory/blob/main/CLAUDE.md">CLAUDE.md</a> の絶対原則）。決める段まで、当たり外れの混じったままで済ませる、という構えではありません。</li>
-<li><strong>写して済ませない</strong>：Bastani ほか 2025 では、半分ほどしか正しく解けない AI でも、答えを写して済ませた組は、AI を外した試験の点が下がりました。外れを含む答えが足場になるのは、自分で考え直す材料として使うときです。</li>
+<li><strong>写して済ませない</strong>：Bastani ほか 2025<sup class="reader-ref"><a href="#kb-ref-6">[6]</a></sup> では、半分ほどしか正しく解けない AI でも、答えを写して済ませた組は、AI を外した試験の点が下がりました。外れを含む答えが足場になるのは、自分で考え直す材料として使うときです。</li>
 <li><strong>指した一点も一面</strong>：重ねて指し示した一点も、象の一面です。反する論が見つかれば、揺れます。</li>
 <li><strong>原典へ辿れるようにしておく</strong>：外れた所を読む人が見分けられるのは、出典から原典へ辿れるときです。</li>
-<li><strong>言葉の中身がそろっている</strong>：Sato 2026 では、課題の基本の概念が AI とそろっていなかった一人には、鏡の働きが起きませんでした。話が噛み合わないときは、先に言葉の中身をすり合わせる必要がありそうです（「<a href="vibe-to-code.html#vc-align">話が噛み合わないとき、先に言葉の中身をすり合わせる</a>」）。</li>
+<li><strong>言葉の中身がそろっている</strong>：Sato 2026<sup class="reader-ref"><a href="#kb-ref-7">[7]</a></sup> では、課題の基本の概念が AI とそろっていなかった一人には、鏡の働きが起きませんでした。話が噛み合わないときは、先に言葉の中身をすり合わせる必要がありそうです（「<a href="vibe-to-code.html#vc-align">話が噛み合わないとき、先に言葉の中身をすり合わせる</a>」）。</li>
 </ul>
 </div></details><details class="sec" id="段階によってこのやり方はどう読まれるか" open><summary><h2 class="sec-h2">段階によって、このやり方はどう読まれるか</h2></summary><div class="secbody">
 
@@ -343,7 +325,7 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 </ul>
 <h4 id="一つに丸めない">一つに丸めない</h4>
 <ul>
-<li>一つの論や一つの答えから、結論を導かないでください。いくつもの面を、同じ問いで並べてください</li>
+<li>一つの論や一つの答えから、結論を導かないでください。いくつもの面を並べてください</li>
 <li>違う文脈の論を、一つの平均に押し込まないでください。面どうしの違いと、引き合う向きを保ったまま見てください</li>
 <li>重ねて指した一点は、計算した結果や統計の正解ではありません。そう読まないでください</li>
 <li>6 割は、それくらいしか当たっていなくても考えを広げる段では使える、という下限のたとえです。決まった割合や、決める段の正しさの基準として読まないでください</li>
@@ -394,13 +376,13 @@ AI は間違えることがあるのに、なぜ AI 壁打ちを、調べるこ�
 <details class="acc"><summary>出典</summary>
 
 <ul>
-<li>Anthropic. Claude is providing incorrect or misleading responses. What's going on? Claude ヘルプセンター（<a href="https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on">英語の本文</a>・<a href="https://support.claude.com/ja/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on">日本語の本文</a>。2026-12-14 に本文を確認。「Claude can write things that might look correct but are very mistaken」「Users should not rely on Claude as a singular source of truth」）</li>
-<li>OpenAI. Does ChatGPT tell the truth? OpenAI Help Center（<a href="https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth">本文</a>。2026-12-14 に本文を確認。「Sometimes, it might sound confident—even when it’s wrong」「Confidence isn’t reliability」）</li>
-<li>Kalai, A. T., Nachum, O., Vempala, S. S., &amp; Zhang, E. (2025). Why Language Models Hallucinate. <a href="https://arxiv.org/abs/2509.04664">arXiv:2509.04664</a>（第 1 版で本文を確認。要旨の「Like students facing hard exam questions, large language models sometimes guess when uncertain, producing plausible yet incorrect statements instead of admitting uncertainty. Such “hallucinations” persist even in state-of-the-art systems」、p.4 の「Bluffs are often overconfident and specific」、p.8 の「a non-hallucinating model could be easily created, using a question-answer database and a calculator, which answers a fixed set of questions … and otherwise outputs IDK」、§4.2（pp.13–14）の「we propose evaluations explicitly state confidence targets in their instructions」「mistakes are penalized t/(1 − t) points」「the expected score of offering an answer beats IDK (score 0) iff its confidence (i.e., probability of being correct) is &gt; t」）</li>
-<li>鈴木公基・桜井茂男 (2003). 認知的完結欲求尺度の作成と信頼性・妥当性の検討. 心理学研究, 74(3), 270–275（<a href="https://doi.org/10.4992/jjpsy.74.270">DOI</a>・<a href="https://www.jstage.jst.go.jp/article/jjpsy1926/74/3/74_3_270/_pdf">J-STAGE の全文</a>。p.270 の定義「問題に対して確固たる答を求め，曖昧さを嫌う欲求」。この定義は Kruglanski と Webster（1996）を引いたもの）</li>
-<li>Roets, A., &amp; Van Hiel, A. (2011). Item selection and validation of a brief, 15-item version of the Need for Closure Scale. Personality and Individual Differences, 50(1), 90–94（<a href="https://doi.org/10.1016/j.paid.2010.09.004">DOI</a>。ゲント大学の機関リポジトリに置かれた著者稿の <a href="https://web.archive.org/web/20170922094220/https://biblio.ugent.be/publication/1255265/file/6753166.pdf">Wayback Machine の写し</a>で本文を確認。著者稿の p.4 の「the urgency tendency refers to the inclination to ‘seize’ on closure quickly whereas the permanence tendency refers to the desire to maintain or ‘freeze’ on closure. Both tendencies serve to avoid the aversive lack of closure」「NFC may be temporarily increased by situational manipulations (e.g., noise or time pressure)」）</li>
-<li>Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., &amp; Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122（<a href="https://doi.org/10.1073/pnas.2422633122">DOI</a>・<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/">PMC の全文</a>で本文を確認。序論の「students often use GPT Base as a “crutch” by asking for and copying solutions」、要旨の「students actually perform worse than those who never had access (17% reduction in grades for GPT Base)」、結果の「Student Perception」の段の「they did not perceive that they performed worse or learned less」、「Experimental Design」の段の「The study took place at a large high school in Turkey」「We conducted four 90-min sessions for about fifty 9th, 10th, and 11th-grade classes, comprising nearly 1,000 students」「We assigned each classroom to one of three treatment arms—control, GPT Base, and GPT Tutor」、「Potential Mechanism: Asking for Solutions」の段の「GPT Base gives a correct answer only 51% of the time on average」）</li>
-<li>Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（<a href="https://doi.org/10.51094/jxiv.5731">DOI</a>。頁と照合は「<a href="vibe-to-code.html#vc-paper">Vibe to Code と並べて見る、pjdhiro のやり方</a>」）</li>
+<li><a id="kb-ref-1"></a>[1] Anthropic. Claude is providing incorrect or misleading responses. What's going on? Claude ヘルプセンター（<a href="https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on">英語の本文</a>・<a href="https://support.claude.com/ja/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on">日本語の本文</a>。2026-12-14 に本文を確認。「Claude can write things that might look correct but are very mistaken」「Users should not rely on Claude as a singular source of truth」）</li>
+<li><a id="kb-ref-2"></a>[2] OpenAI. Does ChatGPT tell the truth? OpenAI Help Center（<a href="https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth">本文</a>。2026-12-14 に本文を確認。「Sometimes, it might sound confident—even when it’s wrong」「Confidence isn’t reliability」）</li>
+<li><a id="kb-ref-3"></a>[3] Kalai, A. T., Nachum, O., Vempala, S. S., &amp; Zhang, E. (2025). Why Language Models Hallucinate. <a href="https://arxiv.org/abs/2509.04664">arXiv:2509.04664</a>（第 1 版で本文を確認。要旨の「Like students facing hard exam questions, large language models sometimes guess when uncertain, producing plausible yet incorrect statements instead of admitting uncertainty. Such “hallucinations” persist even in state-of-the-art systems」、p.4 の「Bluffs are often overconfident and specific」、p.8 の「a non-hallucinating model could be easily created, using a question-answer database and a calculator, which answers a fixed set of questions … and otherwise outputs IDK」、§4.2（pp.13–14）の「we propose evaluations explicitly state confidence targets in their instructions」「mistakes are penalized t/(1 − t) points」「the expected score of offering an answer beats IDK (score 0) iff its confidence (i.e., probability of being correct) is &gt; t」）</li>
+<li><a id="kb-ref-4"></a>[4] 鈴木公基・桜井茂男 (2003). 認知的完結欲求尺度の作成と信頼性・妥当性の検討. 心理学研究, 74(3), 270–275（<a href="https://doi.org/10.4992/jjpsy.74.270">DOI</a>・<a href="https://www.jstage.jst.go.jp/article/jjpsy1926/74/3/74_3_270/_pdf">J-STAGE の全文</a>。p.270 の定義「問題に対して確固たる答を求め，曖昧さを嫌う欲求」。この定義は Kruglanski と Webster（1996）を引いたもの）</li>
+<li><a id="kb-ref-5"></a>[5] Roets, A., &amp; Van Hiel, A. (2011). Item selection and validation of a brief, 15-item version of the Need for Closure Scale. Personality and Individual Differences, 50(1), 90–94（<a href="https://doi.org/10.1016/j.paid.2010.09.004">DOI</a>。ゲント大学の機関リポジトリに置かれた著者稿の <a href="https://web.archive.org/web/20170922094220/https://biblio.ugent.be/publication/1255265/file/6753166.pdf">Wayback Machine の写し</a>で本文を確認。著者稿の p.4 の「the urgency tendency refers to the inclination to ‘seize’ on closure quickly whereas the permanence tendency refers to the desire to maintain or ‘freeze’ on closure. Both tendencies serve to avoid the aversive lack of closure」「NFC may be temporarily increased by situational manipulations (e.g., noise or time pressure)」）</li>
+<li><a id="kb-ref-6"></a>[6] Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., &amp; Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS, 122(26), e2422633122（<a href="https://doi.org/10.1073/pnas.2422633122">DOI</a>・<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/">PMC の全文</a>で本文を確認。序論の「students often use GPT Base as a “crutch” by asking for and copying solutions」、要旨の「students actually perform worse than those who never had access (17% reduction in grades for GPT Base)」、結果の「Student Perception」の段の「they did not perceive that they performed worse or learned less」、「Experimental Design」の段の「The study took place at a large high school in Turkey」「We conducted four 90-min sessions for about fifty 9th, 10th, and 11th-grade classes, comprising nearly 1,000 students」「We assigned each classroom to one of three treatment arms—control, GPT Base, and GPT Tutor」、「Potential Mechanism: Asking for Solutions」の段の「GPT Base gives a correct answer only 51% of the time on average」）</li>
+<li><a id="kb-ref-7"></a>[7] Sato, D. (2026). Vibe to Code: Elucidating Strategic Oscillation of Tacit Knowledge in Generative AI Design Workflows — An Exploratory Qualitative Study. Jxiv（<a href="https://doi.org/10.51094/jxiv.5731">DOI</a>。頁と照合は「<a href="vibe-to-code.html#vc-paper">Vibe to Code と並べて見る、pjdhiro のやり方</a>」）</li>
 </ul>
 </details>
 </div></details>
