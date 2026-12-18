@@ -357,7 +357,10 @@ def draw(m, L=None):
     else:
         top += 80  # Class の箱の上に「このページ」の箱を置く間（判断 j6・2026-12-18）
     attrs = m["attr"]
-    ch = 66 + 34 * max(1, len(attrs)) + 12
+    # 性質の行の間。行が章へのリンクなら 56 に広げ、押せる帯を行の間いっぱいに敷く。スマホの拡大は 1 単位 0.9px 以上で
+    # 出す（reader-flow.css）ので、帯は 44px を超える（DESIGN-RULES のタッチターゲット・2026-12-19）
+    ap = 56 if any(L["attr"].get(a) for a, _, _ in attrs) else 34
+    ch = 78 + ap * max(1, len(attrs))
     longest = max([len(m["class"]) * 26 + 36] + [(len(a) + len(v) + 1) * 19 + 36 + ((len(k) + 2) * 14 + 24 if k else 0) for a, v, k in attrs])
     cw = min(max(380, longest), 600)
     nleft = len(m["assoc"]) + len(m["distinct"])
@@ -386,13 +389,13 @@ def draw(m, L=None):
     out.append(text(px + 85, top - 16, "«manifest»", 14, anchor="start", fill=MID))
     out.append(f'<line x1="{cx - cw / 2}" y1="{top + 68}" x2="{cx + cw / 2}" y2="{top + 68}" stroke="{NAVY}" stroke-width="2"/>')
     for i, (a, v, k) in enumerate(attrs):
-        ay = top + 98 + 34 * i
+        ay = top + 81 + ap // 2 + ap * i
         ah = L["attr"].get(a)
         row = [text(cx - cw / 2 + 18, ay, f"{a} = {v}" if ind else f"{a}：{v}", 19, anchor="start")]
         if k:
             row.append(text(cx + cw / 2 - 14, ay, f"«{k}»", 14, anchor="end", fill=MID))
         if ah:  # 性質は箱でなく行なので、押せる広さの透明な帯を敷く
-            row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{ay - 24}" width="{cw - 12}" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>')
+            row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{ay - ap // 2 - 6}" width="{cw - 12}" height="{ap - 2}" rx="4" fill="#ffffff" fill-opacity="0"/>')
         out += wrap(ah, f"性質「{a}」の章へ", row, name=1 if ah else 0)
     if m["general"]:
         out.append(line([(cx, top), (cx, gy)], marker="tri"))
