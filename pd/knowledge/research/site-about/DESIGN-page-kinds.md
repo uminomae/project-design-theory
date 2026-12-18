@@ -198,7 +198,7 @@ container は、アプリケーションかデータの置き場（data store）
 
 組ごとの数は `scripts/count-page-kinds.py` の二つめの表で出す。
 
-対象のページ：pd・cs・as・ks と blog/ の公開の HTML の全部（blog/ は `pages.yml` が公開するので対象に入れる。pjdhiro・2026-12-18・決めた）。blog/ への印と検査は、まだ入っていない。
+対象のページ：pd・cs・as・ks と blog/ の公開の HTML の全部（blog/ は `pages.yml` が公開するので対象に入れる。pjdhiro・2026-12-18・決めた）。blog/ は日記の置き場で、記事は中身がどうであっても、その日の記録（本体 × 記録）。中身を内容として使うときは、別のページに写して作る（pjdhiro・2026-12-18・決めた）。一覧（blog/index.html）は本体 × 目次。文責は記事ごとに §4.2 で付ける。
 
 概念ページは二種類ある（決めた）：標準ライブラリと自作ライブラリ。決まりも分ける（表の下）。
 
@@ -499,12 +499,12 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 | 型 | 元の型 | 定義 | 持つ部分（元の型の中の場所） |
 |---|---|---|---|
 | pdGuideMap | map | 案内の文を持つ目次。ページを並べて、どこへ進むかを案内する | 案内の文（概要の concept を @chunk で一枚に入れる）・棚の見出し（topichead）・ページへの項（topicref） |
-| pdSiteGuide | map | このサイトそのものの説明と案内 | 説明の段（concept）・案内の段（topichead と topicref） |
+| pdSiteGuide | map | このサイトそのものの説明と案内 | 説明の段（concept）・案内の段（topichead と topicref）。外の物差しでこのサイトを説明するページは、物差しの説明（concept）と一枚ごとの当てはめ（reference）を内側の topic に持つ |
 | pdTerm | concept | 一つの語を、このサイトでの意味で説明する概念ページ | 使われ方・語の由来・一旦の定義・照らし合わせ・事実とたとえ・保持論点。一行の定義は glossentry に分け、ほかのページから呼ぶ |
 | pdInquiry | concept | 問いを立て、仮説を組み直しながら探る読み物 | 問い・仮説・組み直し・仮説の一覧。部ごとに一つの topic にし、map で並べる |
 | pdRecord | concept | 起きたことや調べの経緯を、時の順にたどる記録 | 時期ごとの節（section）・ふり返り |
 | pdInteractiveModel | concept | 動かせる模型が本文の主で、動かし方と読み方を添える | 模型（object）・動かし方・読み方の節 |
-| pdSurvey | concept | 研究の見方を章ごとに並べ、並べて見えることをまとめる調べ | 見方ごとの章（section）・並べて見えること・原典と、読む順 |
+| pdSurvey | concept | 研究の見方を二つ以上の章に分けて並べ、並べて見えることをまとめる調べ | 見方ごとの章（section）・並べて見えること・原典と、読む順 |
 | pdExplainer | concept | 数学・物理の考えを、段を追って理解のために説明し、このサイトでの使い所を添える | 段ごとの説明（section と例 example）・このサイトで使っているところ |
 | pdPractice | task（general task） | やり方のページ。一つの場面で当てうるやり方を、順を決めずに書く | 場面（context）・見方ややり方（steps-informal と節）・次へ（postreq） |
 | pdSelfCheck | task（general task） | 答えると結果が出る、自分で確かめる仕掛け | 始める前に（prereq）・答える（steps と、動く部分の object）・読み方（result） |
@@ -512,16 +512,22 @@ DITA の見方では、サイトの公開ページを技術文書の集まりと
 | pdCatalog | reference | 同じ欄を持つ項を並べた一覧。授業の案も含む | 一覧の表（table）・並べ方の説明 |
 | pdFrameworkMap | reference | 外の物差し（能力の枠組み・研究の分類）に、このサイトのページを当てた対応表 | 物差しの説明・項目とページの対応表（table）・当て方 |
 
-足さなかった型：授業の案は pdCatalog に、形を集めた読み物は concept にまとめた。原文だけの写しは一枚なので reference に残した。元の DITA の glossgroup（複数の語を一つずつ定義する並び）と troubleshooting（状態・原因・手当て）は、そのまま使う。
+足さなかった型：授業の案は pdCatalog に、形を集めた読み物は concept にまとめた。原文だけの写しは一枚なので reference に残した。一枚ずつ確かめたあと（2026-12-18）も、その他は concept 10 枚・reference 2 枚で、同じ部分を持つ群が三枚以上そろわないので、型は足さない（pjdhiro・2026-12-18）。値は、上の表の型と元の DITA の型のほかは使わない（表に無い値 pdSourceText を、原文だけの写しの reference に直した）。元の DITA の glossgroup（複数の語を一つずつ定義する並び）と troubleshooting（状態・原因・手当て）は、そのまま使う。
 
 当てる基準（一枚ごとに全部を見る）：
 - 対象：ナレッジタイプの印が outside のページは当てない。英語版（-en）は日本語版と同じ型で、言語は @xml:lang で持つ（§2.4.6.1）。
-- 概念ページの台帳に載るページは pdTerm（機械）。
-- ページを並べて案内するのが本文の主（map の系）：このサイト自体の説明なら pdSiteGuide、ほかは pdGuideMap。
-- 読み手が何かを行うのが本文の主（task の系）：答えると結果が出るなら pdSelfCheck、やり方なら pdPractice、困りごとを状態・原因・手当てで解くなら troubleshooting。手順を問いの見出しの読み物で書いたページも general task で受け、手順の段は steps-informal と節に置く。
-- 引くためのデータが本文の主（reference の系）：原典の対訳なら pdTranslation（原文だけの写しは reference）、同じ欄の項の一覧なら pdCatalog、外の物差しにページを当てた対応表なら pdFrameworkMap、どれにも当たらなければ reference（その他）。
+- 概念ページの台帳（`pd/knowledge/research/concept-pages/concept-pages.json`）で種類が concept の行は pdTerm（機械）。entrance などほかの種類の行は、本文を読んで決める（ai-society は案内の表だけなので pdGuideMap。pjdhiro・2026-12-18）。
+- ページを並べて案内するのが本文の主（map の系）：このサイト自体の説明なら pdSiteGuide、ほかは pdGuideMap。図の札がページへの案内になる、サイト全体の流れの図も pdSiteGuide（design-flow）。
+- 冒頭の問いがこのサイト自身の説明なら、外の物差しの説明・判断の基準・一枚ごとの当てはめ（pdFrameworkMap の部分）がそろっても、pdSiteGuide を主にし、ほかは内側の topic にする（site-c4・site-uml・site-dita。pjdhiro・2026-12-18）。
+- 読み手が何かを行うのが本文の主（task の系）：答えると結果が出るなら pdSelfCheck、やり方なら pdPractice、困りごとを状態・原因・手当てで解くなら troubleshooting。手順を問いの見出しの読み物で書いたページも general task で受け、手順の段は steps-informal と節に置く。問いと答えがやり方を向き、後半が組み方なら pdPractice（method-stages・method-frameworks）。同じ欄の表が主でも、行のそれぞれが実際にやるときの知識で、概念ページを呼んで使う形なら pdPractice（psyche-effectuation。pjdhiro・2026-12-18）。
+- 引くためのデータが本文の主（reference の系）：原典の対訳なら pdTranslation（原文だけの写しは reference）、同じ欄の項の一覧なら pdCatalog、外の物差しにページを当てた対応表なら pdFrameworkMap、どれにも当たらなければ reference（その他）。自分を「目次」と名乗っていても、中身が同じ欄の表なら pdCatalog（complex-plane）。
 - 理解のための説明が本文の主（concept の系）：複数の語の定義の並びは glossgroup、問いを立てて仮説で進むなら pdInquiry、時の順にたどるなら pdRecord、研究の見方を章ごとに並べるなら pdSurvey、数学・物理を段を追って説明するなら pdExplainer、動かす模型が主なら pdInteractiveModel、どれにも当たらなければ concept（その他）。
+  - pdSurvey は、研究の見方を二つ以上の章に分けて並べ、並べて見えることを書く章（題は問わない）でまとめるもの。一章の中で並べるだけは concept（executive-functions・unsupported-ability-models）。同じ欄の表で並べていても、まとめの章があれば pdSurvey（life-drivers・love-history）。
+  - 冒頭に問いがあることだけでは pdInquiry にしない。pdInquiry は、仮説を立てて組み直す進み方が本文の主のとき。問いがあっても、並べてまとめるなら pdSurvey（ks の connection-stability・signal-layers）、段を追う説明なら pdExplainer（zen-circle-hs）。
+  - 動かす模型があっても、模型が説明の段の一つなら pdExplainer（rotation-multiplication）。
 - 二つ以上に当たれば、ナレッジタイプと同じく吟味して主の型を一つにし（§5）、ほかの形は内側の topic として書く。
+- 切り出した子ページも中身で決める。ナレッジタイプの「子は親に合わせる」（§5）は DITA の型には当てない（ldd-unconscious・ldd-creation は、親が pdInquiry でも concept。pjdhiro・2026-12-18）。
+- 根拠のメタの文の頭に、決め手を書く：機械（印や台帳で分かる）・読む（本文を読んで決めた）・pjdhiro（迷う例として pjdhiro が決めた）。印は増やさない。pjdhiro が決めたページは、見直しで Claude が読み直して覆さない（pjdhiro・2026-12-18）。
 
 ページごとの型は、まだ印にしていない（今は公開ページ `site-dita` の表だけ）。
 
@@ -754,7 +760,7 @@ UML の印：正本 md に一行の注 `<!--UML:…-->` で置く。組み立て
 
 | 項目 | 拾う所（正本） | 表示 | 確かめ方 |
 |---|---|---|---|
-| 書き手（AI・モデル名） | 決まった一文。モデル名は正本と雛形の commit の trailer で数える | 帯の 1 行目 | 数えた名と帯を照らす（`scripts/count-band-models.py`。check.sh で数を知らせるだけ。止める検査にはしない：いま作る commit の trailer は、その commit の前の検査では数えられず、照らしが一つ遅れるため。食い違ったら `--fix`） |
+| 書き手（AI・モデル名） | 決まった一文。モデル名は正本と雛形の commit の trailer で数える | 帯の 1 行目 | 数えた名と帯を照らす（`scripts/count-band-models.py`。check.sh で数を知らせるだけ。止める検査にはしない：いま作る commit の trailer は、その commit の前の検査では数えられず、照らしが一つ遅れるため。食い違ったら、手書きの 4 枚は `--fix` で直し、生成するページは生成し直す。`--fix` は生成するページを書き換えず、生成の道具の名を出す） |
 | 人間のチェックの程度 | head の `pd-knowledge-authorship`（§4.2） | 今は表示しない | 印の有無と値（止める）。帯の注記「依頼して作りました」・しっくり感の記録と照らす（止める。段 4） |
 | 最終更新 | 正本の git の履歴 | 帯の 1 行目の末 | 生成（`pd/scripts/build-reader-lp.py`）なので要らない |
 | 最終レビュー | `pd/content/reviews.json` | 帯の 2 行目・ページの台帳 | 生成なので要らない |

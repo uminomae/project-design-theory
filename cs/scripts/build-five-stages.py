@@ -39,6 +39,15 @@ def _band_models():
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
+
+
+def _page_marks():
+    """公開の HTML の印と帯を読む決まり（根の scripts/page_marks.py）。2026-12-18"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("page_marks", ROOT.parent / "scripts/page_marks.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 TPL = ROOT / "scripts/five-stages-template.html"
 OUT = {"ja": ROOT / "reader/five-stages.html", "en": ROOT / "reader/five-stages-en.html"}
 
@@ -368,6 +377,10 @@ def main() -> None:
         out = OUT[lang]
         # 帯の文責のモデル名は commit の trailer から数える（pd の DESIGN-page-kinds.md §10.2 の 1・段 E）
         page = _band_models().fill(page, out.resolve().relative_to(ROOT.parent).as_posix())
+        # 書き出す前に、埋まらなかった帯の印と、リンクにならなかった Markdown のリンクを止める（pd の build-reader-lp.py と同じ・2026-12-18）
+        left = _page_marks().residue(page)
+        if left:
+            sys.exit(f"ERROR: 公開の HTML に残ってはいけないもの（{out.name}）：" + "・".join(f"{w} {x}" for w, x in left[:5]))
         now = out.read_text(encoding="utf-8") if out.exists() else None
         if now == page:
             print(f"SAME: {out.relative_to(ROOT)}")

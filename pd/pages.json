@@ -238,6 +238,100 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/blog/",
+   "path": "blog/index.html",
+   "title": "pjdhiro blog | Project Design",
+   "lang": "ja",
+   "knowledgeType": "map",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "status": null,
+   "version": null,
+   "parents": [],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/blog/posts/2026-11-28-friday.html",
+    "https://uminomae.github.io/project-design-theory/blog/posts/2026-11-28-kousou-confusion.html",
+    "https://uminomae.github.io/project-design-theory/blog/posts/2026-11-28-opinion-bending.html",
+    "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-13-psyche-asis.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/blog/posts/2026-11-28-friday.html",
+   "path": "blog/posts/2026-11-28-friday.html",
+   "title": "金曜日が好きな理由 | pjdhiro blog | Project Design",
+   "lang": "ja",
+   "knowledgeType": "log",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "status": null,
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/blog/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/blog/",
+    "https://uminomae.github.io/project-design-theory/reader/reading-directions.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/blog/posts/2026-11-28-kousou-confusion.html",
+   "path": "blog/posts/2026-11-28-kousou-confusion.html",
+   "title": "構想という言葉は、なぜかみ合わないのか | pjdhiro blog | Project Design",
+   "lang": "ja",
+   "knowledgeType": "log",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "status": null,
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/blog/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/blog/",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/kousou.html",
+    "https://uminomae.github.io/project-design-theory/reader/no-road-ahead.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/blog/posts/2026-11-28-opinion-bending.html",
+   "path": "blog/posts/2026-11-28-opinion-bending.html",
+   "title": "「どっちがいい？」を直角に曲げる | pjdhiro blog | Project Design",
+   "lang": "ja",
+   "knowledgeType": "log",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "status": null,
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/blog/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/as/",
+    "https://uminomae.github.io/project-design-theory/blog/",
+    "https://uminomae.github.io/project-design-theory/ks/",
+    "https://uminomae.github.io/project-design-theory/reader/euler-unfolded.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-13-psyche-asis.html",
+   "path": "blog/posts/2026-12-13-psyche-asis.html",
+   "title": "心の現状分析手法（私の場合）をまとめました | pjdhiro blog | Project Design",
+   "lang": "ja",
+   "knowledgeType": "log",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "status": null,
+   "version": null,
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/blog/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/blog/",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/content/experiments/emotion-sphere.html",
    "path": "pd/content/experiments/emotion-sphere.html",
    "title": "感情は何に駆られて動くのか｜3Dで考えてみる",
@@ -2967,7 +3061,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "status": "draft",
-   "version": "1.070",
+   "version": "1.071",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -3836,7 +3930,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "draft",
-   "version": "1.047",
+   "version": "1.048",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -4938,7 +5032,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.073",
+   "version": "1.074",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -4965,7 +5059,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -4991,7 +5085,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.017",
+   "version": "1.019",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"

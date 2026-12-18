@@ -1757,15 +1757,15 @@
       ],
       "status": "live",
       "image": "../assets/img/uml-site-dita.svg",
-      "alt": "«interface» DITA の型を、このサイトに当てるの図。操作は四つ：元の型・定義・持つ部分（元の型の中の場所）・見本。pdGuideMap・pdSiteGuide・pdTerm・pdInquiry・pdPractice・pdSelfCheck・pdTranslation・pdRecord・pdInteractiveModel・pdCatalog の十の型が、点線と白い三角で、この約束を満たす。",
-      "caption": "DITA の型を、このサイトに当てる約束と、それを満たす十の型（表から描いた図）",
+      "alt": "«interface» DITA の型を、このサイトに当てるの図。操作は四つ：元の型・定義・持つ部分（元の型の中の場所）・見本。pdGuideMap・pdSiteGuide・pdTerm・pdInquiry・pdPractice・pdSelfCheck・pdTranslation・pdRecord・pdInteractiveModel・pdSurvey・pdExplainer・pdCatalog・pdFrameworkMap の十三の型が、点線と白い三角で、この約束を満たす。",
+      "caption": "DITA の型を、このサイトに当てる約束と、それを満たす十三の型（表から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "十の型の図"
+      "zoom_title": "十三の型の図"
     },
     {
       "id": "witness-and-code-uml",
