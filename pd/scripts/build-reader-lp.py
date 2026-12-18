@@ -609,6 +609,27 @@ PAGES = [
         "flow",
     ),
     (
+        # AI と 42 日の事例 1／3（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-18）。日本語だけ
+        ROOT / "knowledge/research/ai-42days/READER-ai-42days-1.md",
+        ROOT / "scripts/reader-ai-42days-1-template.html",
+        ROOT / "reader/ai-42days-1.html",
+        "flow",
+    ),
+    (
+        # AI と 42 日の事例 2／3（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-18）。日本語だけ
+        ROOT / "knowledge/research/ai-42days/READER-ai-42days-2.md",
+        ROOT / "scripts/reader-ai-42days-2-template.html",
+        ROOT / "reader/ai-42days-2.html",
+        "flow",
+    ),
+    (
+        # AI と 42 日の事例 3／3（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-18）。日本語だけ
+        ROOT / "knowledge/research/ai-42days/READER-ai-42days-3.md",
+        ROOT / "scripts/reader-ai-42days-3-template.html",
+        ROOT / "reader/ai-42days-3.html",
+        "flow",
+    ),
+    (
         # エフェクチュエーションを実際にやるときの、細かな知識（ガイド・旧題「何をつくるかと、何を観るか」・日本語だけ・2026-12-14・付箋 i20261214081022ew4）
         ROOT / "knowledge/research/psyche-effectuation/READER-psyche-effectuation.md",
         ROOT / "scripts/reader-psyche-effectuation-template.html",

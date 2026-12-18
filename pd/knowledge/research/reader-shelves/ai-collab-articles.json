@@ -15,6 +15,11 @@
       "id": "log",
       "ja": "ログ",
       "en": "Log"
+    },
+    {
+      "id": "case",
+      "ja": "事例",
+      "en": "Case study"
     }
   ],
   "articles": [
@@ -49,6 +54,24 @@
       "ja": "site-history-2.html",
       "categories": [
         "log"
+      ]
+    },
+    {
+      "ja": "ai-42days-1.html",
+      "categories": [
+        "case"
+      ]
+    },
+    {
+      "ja": "ai-42days-2.html",
+      "categories": [
+        "case"
+      ]
+    },
+    {
+      "ja": "ai-42days-3.html",
+      "categories": [
+        "case"
       ]
     }
   ]

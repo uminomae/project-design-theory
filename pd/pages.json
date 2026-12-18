@@ -30,6 +30,9 @@
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/agile.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-3.html",
     "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html",
     "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
@@ -701,6 +704,100 @@
     "https://uminomae.github.io/project-design-theory/reader/nonaka-complement.html",
     "https://uminomae.github.io/project-design-theory/reader/plan.html",
     "https://uminomae.github.io/project-design-theory/reader/project-management.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html",
+   "path": "pd/reader/ai-42days-1.html",
+   "title": "AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例 | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/as/",
+    "https://uminomae.github.io/project-design-theory/blog/posts/2026-12-13-psyche-asis.html",
+    "https://uminomae.github.io/project-design-theory/cs/reader/research-history.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/reader/business-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/design.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation-misreadings.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/management-drivers.html",
+    "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
+    "https://uminomae.github.io/project-design-theory/reader/method-design.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
+    "https://uminomae.github.io/project-design-theory/reader/stages-defense.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/ai-42days-2.html",
+   "path": "pd/reader/ai-42days-2.html",
+   "title": "AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-3.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/ai-42days-3.html",
+   "path": "pd/reader/ai-42days-3.html",
+   "title": "42 日の跡を、フローと視点で見直す — AI と 42 日の事例から | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/empathy.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-effectuation.html",
+    "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/witness.html"
    ]
   },
   {
@@ -4766,6 +4863,9 @@
     "https://uminomae.github.io/project-design-theory/reader/about.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-3.html",
     "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html",
     "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",
@@ -5148,7 +5248,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.079",
+   "version": "1.080",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -5212,6 +5312,9 @@
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/agile.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/reader/ai-42days-3.html",
     "https://uminomae.github.io/project-design-theory/reader/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi-self.html",
     "https://uminomae.github.io/project-design-theory/reader/ai-kabeuchi.html",

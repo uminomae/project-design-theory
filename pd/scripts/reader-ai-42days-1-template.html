@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/ai-42days-1.html を直接編集しないでください。
+  正本:   knowledge/research/ai-42days-1/READER-ai-42days-1.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 分類「AI 協働のやり方」のノート（カテゴリ 事例・42 日の事例 1／3・2026-12-18）。工事中のあいだは noindex で、sitemap・llms に置かない。英語版は無い。初めて読者に出すかは pjdhiro が決める
+  - やり方の紹介のページ（docs/rules/structure.md）。申し送りの正本は knowledge/research/method-pages/llm-handover.json
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例」のページです（工事中）。pjdhiro が AI（Claude）と 42 日でプロジェクトデザイン論のサイトを作った一例。直しの履歴を論の「プロジェクトデザインのフロー」の図に当てると、作業の跡の多くが沿っていた。作るものと作り方を同時に直し、作り方は規約・検査・ページの種類という部品に分かれ、UML で描ける所まで組み上がった。
+  本人の言葉は「pjdhiro の言葉：」のカードで引用（決めの台帳で出すと決めた言葉）。ほかの文は Claude。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-view">
+    <meta name="pd-page-status" content="draft">
+    <meta name="robots" content="noindex">
+    <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-dita-type" content="pdPractice">
+    <meta name="pd-dita-note" content="読む：pdPractice：本文の章が、42 日のやり方の事例。pdRecord：時期ごとの章。concept：「この使い方が働く条件」。pdGuideMap：「関連するページ」">
+    <meta name="pd-page-subject" content="pjdhiro-method">
+    <title>AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例 | プロジェクトデザイン</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html">
+    <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html">
+    <link rel="alternate" hreflang="x-default" href="https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="description" content="pjdhiro が AI（Claude）と 42 日でプロジェクトデザイン論のサイトを作った一例。直しの履歴を論の「プロジェクトデザインのフロー」の図に当てると、作業の跡の多くが沿っていた。作るものと作り方を同時に直し、作り方は規約・検査・ページの種類という部品に分かれ、UML で描ける所まで組み上がった。">
+    <meta property="og:title" content="AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例">
+    <meta property="og:description" content="pjdhiro が AI（Claude）と 42 日でプロジェクトデザイン論のサイトを作った一例。直しの履歴を論の「プロジェクトデザインのフロー」の図に当てると、作業の跡の多くが沿っていた。作るものと作り方を同時に直し、作り方は規約・検査・ページの種類という部品に分かれ、UML で描ける所まで組み上がった。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例">
+    <meta name="twitter:description" content="pjdhiro が AI（Claude）と 42 日でプロジェクトデザイン論のサイトを作った一例。直しの履歴を論の「プロジェクトデザインのフロー」の図に当てると、作業の跡の多くが沿っていた。作るものと作り方を同時に直し、作り方は規約・検査・ページの種類という部品に分かれ、UML で描ける所まで組み上がった。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-18">
+    <meta property="article:modified_time" content="<!--UPDATED-->">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例",
+          "description": "pjdhiro が AI（Claude）と 42 日でプロジェクトデザイン論のサイトを作った一例。直しの履歴を論の「プロジェクトデザインのフロー」の図に当てると、作業の跡の多くが沿っていた。作るものと作り方を同時に直し、作り方は規約・検査・ページの種類という部品に分かれ、UML で描ける所まで組み上がった。",
+          "keywords": "AI 協働, AI 活用 事例, 生成 AI 使い方, Claude, プロジェクトデザイン, 設計, UML, 規約",
+          "url": "https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/ai-42days-1.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-18",
+          "dateModified": "<!--UPDATED-->",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "AI 協働"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方の言葉"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow" data-page-subject="pjdhiro-method">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例」のページです（工事中）。pjdhiro が AI（Claude）と 42 日でプロジェクトデザイン論のサイトを作った一例。直しの履歴を論の「プロジェクトデザインのフロー」の図に当てると、作業の跡の多くが沿っていた。作るものと作り方を同時に直し、作り方は規約・検査・ページの種類という部品に分かれ、UML で描ける所まで組み上がった。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（<!--MODEL-->）が調査し、執筆しています。</b>最終更新：<!--UPDATED--><br>
+                <!--LAST-REVIEW--><br>
+                <!--STATUS--><br>
+                <!--SOURCE-->
+            </div>
+            <header class="reader-hero">
+                <h1>AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例</h1>
+                <p class="reader-subtitle">AI 協働のやり方：42 日の事例 1／3</p>
+            </header>
+            <article class="reader-article prose-block">
+<!--BODY-->
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a> ・
+                <a href="shelf-ai-collab.html">AI協働のやり方 ノート集</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
