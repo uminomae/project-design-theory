@@ -46,7 +46,9 @@ OTHER_HIDDEN = ("blog/_template/", "blog/_thumbs-src/")
 AUTHORSHIPS = {"pjdhiro-view", "pjdhiro-question", "claude-request", "claude-own", "external", "outside"}
 # 値を決めていないページ。決めたら外す（2026-12-16：意識の構造はしまい、転送ページと archive の写しを outside にした）。
 # blog の 5 枚は、検査の対象に入れた（2026-12-18・判断 j8）。値は設計書 §5 の問いで一つに決まらない記事があるので、決まるまで知らせだけ
-ROLE_PENDING = {
+ROLE_PENDING = set()
+# DITA の型（§6）をまだ当てていないページ。blog は 2026-12-18 にナレッジタイプを付けたが、DITA の型は決めていないので、決まるまで知らせだけ
+DITA_PENDING = {
     "blog/index.html",
     "blog/posts/2026-11-28-friday.html",
     "blog/posts/2026-11-28-kousou-confusion.html",
@@ -268,7 +270,7 @@ def property_notices(paths):
 def dita_errs(paths):
     """DITA の型の印（§6・§11。2026-12-18）。paths は REPO からの相対パス。
     - 種類の外（outside）のページは、型の印を持たない。
-    - ほかのページは、型の印 pd-dita-type（§6 の型のどれか）と根拠の印 pd-dita-note を一つずつ持つ（ROLE_PENDING は知らせだけ）。
+    - ほかのページは、型の印 pd-dita-type（§6 の型のどれか）と根拠の印 pd-dita-note を一つずつ持つ（DITA_PENDING は知らせだけ）。
     - 英語版（-en.html）は、日本語版と同じ型。
     - 概念ページの台帳（concept-pages.json）で type が concept のページは pdTerm。"""
     sys.path.insert(0, os.path.join(REPO, "pd", "scripts"))
@@ -282,7 +284,7 @@ def dita_errs(paths):
             if t or n:
                 errs.append(f"{rel}：種類の外（outside）のページに、DITA の型の印がある")
             continue
-        if not t and rel in ROLE_PENDING:
+        if not t and rel in DITA_PENDING:
             warns.append(rel)
             continue
         if len(t) != 1 or t[0] not in TYPE_NAMES:
@@ -356,7 +358,7 @@ def main():
     de, dw = dita_errs([os.path.relpath(os.path.join(ROOT, f), REPO) for f in files()] + other_files())
     errs += de
     if dw:
-        print(f"知らせ：値を決めていないページの DITA の型の印（pd-dita-type）が無い {len(dw)} 件（ROLE_PENDING。止めない）")
+        print(f"知らせ：DITA の型を決めていないページの印（pd-dita-type）が無い {len(dw)} 件（DITA_PENDING。止めない）")
     if warns:
         print(f"知らせ：値を決めていないページのナレッジタイプの印（pd-knowledge-type）が無い {len(warns)} 件（ROLE_PENDING。止めない）")
     if errs:

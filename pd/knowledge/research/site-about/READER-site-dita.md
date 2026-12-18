@@ -2,7 +2,7 @@
 
 <p class="reader-summary__title">概要</p>
 
-<p class="reader-lead"><span class="reader-lead__label">このページ</span>DITA は、技術文書を部品に分けて書くための文書の型の組です。このサイトの公開ページを DITA 1.3 の型で読み、一枚ずつに主の型を当てました。問いは、一枚の中身がどんな形で書かれているか、です。今の答えは、2026-12-18 に当てた 202 枚では、語を説明する pdTerm（53 枚）、原典の訳の pdTranslation（29 枚）、問いを立てて探る pdInquiry（24 枚）が多く、どの足した型にも当たらない残りは concept 10 枚・reference 2 枚です。親は<a href="site-architecture.html">このサイトのページの種類</a>です。</p>
+<p class="reader-lead"><span class="reader-lead__label">このページ</span>DITA は、技術文書を部品に分けて書くための文書の型の組です。このサイトの公開ページを DITA 1.3 の型で読み、一枚ずつに主の型を当てました。問いは、一枚の中身がどんな形で書かれているか、です。今の答えは、語を説明するページ・原典の訳・問いを立てて探るページが多く、このサイト向けに足した型のどれにも当たらない残り（その他）は少ない、です（2026-12-18 に当てた 202 枚のうち、語の説明の pdTerm 53 枚・原典の訳の pdTranslation 29 枚・問いの pdInquiry 24 枚、その他は concept 10 枚・reference 2 枚）。親は<a href="site-architecture.html">このサイトのページの種類</a>です。</p>
 
 ## DITA とは
 

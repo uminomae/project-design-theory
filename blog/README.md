@@ -34,6 +34,7 @@ pd/ のサイトの見た目（`pd/design-system/`・`pd/src/`）は読み込ま
    - `bl:status`：状態（思いつき・推敲中・まとめ）。本文の頭の印（`bl-status`）も同じ語で書く。日記など状態を持たない記事は、どちらも書かない。下の「記事の状態と改稿」
    - `article:modified_time`：直したときだけ、更新日を書く。本文の頭の更新日（`bl-post__updated`）も同じ日付に
    - `<head>` の頭の `<script>`（アクセス解析のタグ。サイトのほかのページと同じ id で、手元〔localhost〕では読み込まない）は、雛形のまま消さない。無ければ `scripts/blog-index.py` が止める（2026-11-29・blog に無かった）
+   - ナレッジタイプの印（`pd-knowledge-place`・`pd-knowledge-authorship`・`pd-knowledge-type`）：blog は日記なので、記事は中身がどうであっても記録（`log`）。中身を内容として使うときは、別のページに写して作る。文責は本人の言葉なら `pjdhiro-view`、本人の問いに Claude が組んだなら `pjdhiro-question`（`pd/knowledge/research/site-about/DESIGN-page-kinds.md` §4・§4.2。無ければ check.sh が止める・2026-12-18）
    - `<meta name="robots" content="noindex" data-scope="search-out">` は雛形のまま消さない。blog は検索の対象の外（2026-12-10。検索の対象は HOME・Love駆動開発・cs・ks・as だけ。`docs/rules/decisions.md`）。`pd/sitemap.xml` には noindex のまま前準備として入る。手で足さず `node scripts/build-sitemaps.mjs` で作り直す（無ければ `scripts/blog-index.py` と check.sh が止める）
 3. サムネイルを、下の「サムネイル」の①か②の道で `assets/thumbs/<名前>.png`（か `.jpg`）に置き、og:image をそのファイル名にする。雛形のコメントに、どちらの道かを書く。
 4. `python3 -I scripts/blog-index.py` を回す。一覧の `<!-- BLOG-CARDS:START -->` と `END` のあいだが、新しい順に作り直される。頭の meta の欠け・記事の中の食い違い（`<title>`・h1・本文の日付とタグ）があれば、直す所を出して止まる。
