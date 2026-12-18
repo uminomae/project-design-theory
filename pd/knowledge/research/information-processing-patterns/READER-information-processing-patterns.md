@@ -1,9 +1,18 @@
 # 情報処理のデザインパターン
 
 <div class="reader-lead glow-card" id="ipp-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>情報を受けて、変えて、渡すやり方に、何度も現れる型を探し、記号の面から解説するページです。</p>
-<p>記号の面からの読み方は、三つを同じ重さで並べます。このサイトの情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理です。語の定義は、概念ページ「<a href="information-processing.html">情報処理とは</a>」が受け持ちます。</p>
-<p>🚧 まだ骨組みだけのページです。章立ては仮で、中身は工事中です。</p>
+<p>このページは、pjdhiro の依頼で Claude が、情報を受けて、変えて、渡すやり方に何度も現れる型を探し、記号の面から並べて解説しています。</p>
+<p>問い：情報処理にはどんな型があり、記号の面から見ると、それぞれは何をしているのでしょうか。</p>
+<p>今ある手がかり：このサイトの情報処理、ソフトウェアのデザインパターン、認知科学の記号処理の三つを、同じ重さで並べて読みます。</p>
+<p>骨格：型とは何かと記号の面から見るとは何かから始め、受けて解く・変える・選ぶ・まとめる・照らす・分けてつなぐ・くり返す型を並べ、プロジェクトの情報処理に組み、型で扱えないものへと進みます。</p>
+</div>
+
+語の定義は、次のページが受け持ちます。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="information-processing.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">情報処理とは</span><span class="reader-linkcard__sub">情報処理が、何を受けて、何をすることかを定義する。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -11,7 +20,7 @@
 <p class="reader-lead"><span class="reader-lead__label">問い</span>情報処理には、どんな型があり、記号の面から見ると、それぞれは何をしているのでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>🚧 工事中</p>
+<p>今は、記号の面からの読み方を三つ、同じ重さで並べています。このサイトの情報処理（解読・解釈・符号化）、ソフトウェアのデザインパターン、認知科学の記号処理です。</p>
 </div>
 <!--UML:class 情報処理のデザインパターン-->
 <!--UML:attr 何か | 情報を受けて、変えて、渡すやり方に、何度も現れる型-->

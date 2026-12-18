@@ -419,7 +419,7 @@
 
 <div id="msw-word-susumekata" data-peek-title="「プロジェクトデザイン」の受け取られ方">
 
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="susumekata.html">プロジェクトデザイン概論</a>」｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="susumekata.html">プロジェクトデザイン概論</a>」・「<a href="what-is-project-design.html">プロジェクトデザインとは</a>」｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
 
 <div class="tablefit ks-stack">
 

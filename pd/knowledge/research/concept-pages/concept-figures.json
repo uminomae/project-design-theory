@@ -727,8 +727,8 @@
       ],
       "status": "live",
       "image": "../assets/img/concept-heart-sutra-definition.svg",
-      "alt": "般若心経のクラス図。般若心経は般若経の一つ（教えを短い本文にまとめた経）。性質は四つ：五蘊はみな空と説く。空の中では対が立たない。咒で結ぶ。短い小本と、序と結びの付いた大本の形がある。下位の読みは、中観・唯識・華厳・禅・真言。不二（非二元）・大品般若・止観・Love駆動開発につながる。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は五つ：仏教の教えを勧めるものと読まない、学派の読みのどれかを正しいと読まない、空を何も無いことと読まない、恐怖が無いを不安が無いと読まない、成り立ちの論争のどちらかに立って読まない。",
-      "caption": "般若心経を一つのクラスとして見る（ページの印から描いた図）",
+      "alt": "般若心経のクラス図。真ん中の箱は、般若心経という一つの経典を、般若経の一つ（実例）として描く（モデルの層。教えを短い本文にまとめた経の一つ）。性質は四つ：五蘊はみな空と説く。空の中では対が立たない。咒で結ぶ。短い小本と、序と結びの付いた大本の形がある。空の読みの並びは、中観・唯識・華厳・禅・真言（網の層。下位クラスではない）。網の層で、不二（非二元）・大品般若・止観・Love駆動開発につながる。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は五つ：仏教の教えを勧めるものと読まない、学派の読みのどれかを正しいと読まない、空を何も無いことと読まない、恐怖が無いを不安が無いと読まない、成り立ちの論争のどちらかに立って読まない。",
+      "caption": "般若心経を、般若経の一つの経典（実例）として見て、語と概念の網を添える（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
       "updated": "2026-12-17",
@@ -2711,6 +2711,111 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "脆弱性から全体を知る手法のクラス図"
+    },
+    {
+      "id": "what-is-project-design-definition",
+      "page": "what-is-project-design",
+      "anchor": "READER-what-is-project-design.md の冒頭の UML の印のすぐ後",
+      "purpose": "プロジェクトデザインを一つのクラスとして見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-what-is-project-design.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-what-is-project-design-definition.svg",
+      "alt": "「プロジェクトデザイン」の箱に、対象（プロジェクト自体と、プロジェクトの進め方）の属性があります。プロジェクトマネジメントとの区別の線、このサイトの実例、「プロジェクトデザイン」の語の使われ方を並べた下位の組が付きます。",
+      "caption": "プロジェクトデザインを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-19",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "プロジェクトデザインのクラス図"
+    },
+    {
+      "id": "knowledge-boundaries-definition",
+      "page": "knowledge-boundaries",
+      "anchor": "READER-knowledge-boundaries.md の冒頭の UML の印のすぐ後",
+      "purpose": "知識の境目を一つのクラスとして見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-knowledge-boundaries.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-knowledge-boundaries-definition.svg",
+      "alt": "「知識の境目」の箱を一つ置いた図です。",
+      "caption": "知識の境目を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-19",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "知識の境目のクラス図"
+    },
+    {
+      "id": "boundary-objects-definition",
+      "page": "boundary-objects",
+      "anchor": "READER-boundary-objects.md の冒頭の UML の印のすぐ後",
+      "purpose": "境界物を一つのクラスとして見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-boundary-objects.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-boundary-objects-definition.svg",
+      "alt": "「境界物」の箱を一つ置いた図です。",
+      "caption": "境界物を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-19",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "境界物のクラス図"
+    },
+    {
+      "id": "project-word-misreadings-uml",
+      "page": "project-word-misreadings",
+      "anchor": "READER-project-word-misreadings.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-project-word-misreadings.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-project-word-misreadings.svg",
+      "alt": "プロジェクトの語の定義を確かめる図。使う前の制約は「定義をそろえても、同じ語を違うものとして受け取ることがある」。確かめる場合は、表の語：プロジェクト・プロジェクトの成果・プロジェクトマネジメント・進め方・計画・デザイン。",
+      "caption": "使う前の制約と確かめる場合（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-19",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "プロジェクトの語の取り違えの図"
+    },
+    {
+      "id": "loss-first-uml",
+      "page": "loss-first",
+      "anchor": "READER-loss-first.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-loss-first.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-loss-first.svg",
+      "alt": "感情処理の操作「相手のおそれに気づく」の図。手がかりは五つ：防衛の出方から逆に読む・段階の特徴からありがちなおそれを推測する・安心できる関係をつくる・自分を鍛える・人と関わる力。",
+      "caption": "操作と、頼るやり方・考え方のページ（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と表から作る）",
+      "updated": "2026-12-19",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "何が失われないかを先に伝えるときの図"
     }
   ]
 }

@@ -1,8 +1,18 @@
 # 代数学の基本定理から、構造の類似を考える
 
 <div class="reader-lead glow-card" id="fa-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>代数学の基本定理は、多項式の方程式の答えを数直線の上だけで探すと足りないことがあるが、平面まで広げると、答えの数がちょうど次数とそろう、と言います。数学そのものの説明は、独立ページ「<a href="fundamental-theorem-of-algebra.html">代数学の基本定理とは</a>」にあります。</p>
-<p>人の意識の中で、認知できる側だけを探して「答えが無い」と出る問いにも、同じことが起きていないでしょうか。このページは、複素数をヒントに構造の類似を見抜きたい、という pjdhiro の話に、Claude がこの式の登場人物を人の意識やプロジェクトの駆動源に仮に当てて答えます。</p>
+<p>このページは、pjdhiro の見方を Claude がまとめ、代数学の基本定理の登場人物を、人の意識やプロジェクトの駆動源に仮に当てて、構造の類似を考えています。</p>
+<p>問い：認知できる側だけで探して「答えが無い」と出る問いにも、この定理と同じことが起きていないでしょうか。</p>
+<p>今のところの答え：探す軸が一本足りないのではないか、など三つの仮説を置いていて、どれもこれから確かめるものです。</p>
+<p>骨格：式の登場人物を仮に当てるところから始め、当てた先で式のふるまいを読み、三つの物差しで見て、当たらない所を挙げ、駆動源に返すものと抱えたままの問いへと進みます。</p>
+</div>
+
+数学そのものの説明は、次のページにあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="fundamental-theorem-of-algebra.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">代数学の基本定理とは</span><span class="reader-linkcard__sub">n 次方程式は、複素数の平面まで広げると、重なりも数えてちょうど n 個の答えを持つ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fundamental-theorem-of-algebra.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -10,6 +20,8 @@
 複素数が関わる数学を一つずつ解説するページを作り始めたあと、pjdhiro は、その作業のねらいをこう話しました。
 
 <strong>pjdhiro の見方：</strong>複素数をヒントにして、構造類似を見抜くためにやっています。
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>代数学の基本定理は、多項式の方程式の答えを数直線の上だけで探すと足りないことがあるが、平面まで広げると、答えの数がちょうど次数とそろう、と言います。人の意識の中で、認知できる側だけを探して「答えが無い」と出る問いにも、同じことが起きていないでしょうか。</p>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 今の仮説は三つで、どれも Claude が置いた、これから確かめるものです。認知できる側だけで探して「答えが無い」と出る問いは、探す軸が一本足りないのではないか。自己はいくつかが同じ資格で並び、いま認知できているのはその一つではないか。今の自分から一段遡ると、真逆の向きの二つが残り、どちらだったかは決まらないのではないか。

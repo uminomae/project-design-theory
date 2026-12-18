@@ -3,8 +3,10 @@
 <figure class="jp-hero" data-zoom data-zoom-title="pjdhiro が生成 AI（Google の Gemini）で作った絵です"><img src="../assets/img/julia-post-order.webp" alt="生成 AI（Google の Gemini）で作った絵。紺色の宇宙を背景に、金色に光るフラクタルの枝が渦を巻いて広がり、中心へ寄っていく点の並びと、曲がった格子が重なる。左上に、z → z² + c を後置再帰でくり返す疑似コード「function walk(z, c, n)」の四行が英語で書かれ、終わりの行に「gather on the way back」（戻りながらまとめる）とある。数式どおりに計算した図ではない" width="1024" height="572"><figcaption>pjdhiro が生成 AI（Google の Gemini）で作った絵です。数式どおりに計算した図ではありません。</figcaption></figure>
 
 <div class="reader-lead glow-card" id="jp-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>起業家は、試して外れたら次の枝へ、見つけたら条件を変えて次の木へと、飽きずにくり返して進むように見えます。その一歩が、ジュリア集合を描く式 <code>z → z² + c</code> に似ているのではないか、と pjdhiro は見立てました。</p>
-<p>この見立てに、Claude が式を一歩ずつ打って答えていきます。打った点が散るか残るかを、図を動かしながら確かめられます。</p>
+<p>このページは、pjdhiro の依頼で Claude が式を一歩ずつ打って確かめ、起業家の歩みをジュリア集合を描く式に当てる pjdhiro の見立てを考えています。</p>
+<p>問い：起業家の一歩がジュリア集合の式に似ているなら、神・愛・美のポテンシャルは、その式のどこにあるのでしょうか。</p>
+<p>今のところの答え：自己と自己の掛け算のような一歩を、Love と呼びたいものが一定の力でずらすと見ると、可能性の場は、ジュリア集合の縁のようなものかもしれません。</p>
+<p>骨格：起業家の行動を入れ子の深さ優先探索と見るところから始め、ジュリア集合の漸化式に当て、式を逆にたどって見えるポテンシャル、美と起業家のエネルギーを経て、当初の直感から読み直します。</p>
 <p>図を一つ動かしながら読む、<a href="julia-potential-hs.html">高校生向けのやさしい解説</a>もあります。</p>
 </div>
 
