@@ -276,6 +276,13 @@ def dita_errs(paths):
     sys.path.insert(0, os.path.join(REPO, "pd", "scripts"))
     from dita_table_markup import TYPE_NAMES
     errs, warns, val = [], [], {}
+    # 足した型の一覧は、設計書 §6 の型の表（| 型 | 元の型 | 定義 | …）の一列目と同じでなければ止める。元の型は DITA の型だけ
+    d = open(os.path.join(REPO, "pd", "knowledge", "research", "site-about", "DESIGN-page-kinds.md"), encoding="utf-8").read()
+    m = re.search(r"^\| 型 \| 元の型 \| 定義 \|.*?\n((?:\|.*\n)+)", d, re.M)
+    design = set(re.findall(r"^\| (pd[A-Za-z]+) \|", m.group(1), re.M)) if m else set()
+    mine = {t for t in TYPE_NAMES if t.startswith("pd")}
+    if design != mine or not (TYPE_NAMES - mine) <= {"map", "concept", "task", "reference", "glossgroup", "troubleshooting"}:
+        errs.append(f"DITA の型の一覧（pd/scripts/dita_table_markup.py）が、設計書 §6 の型の表と食い違う（設計書だけ：{sorted(design - mine)}・道具だけ：{sorted(mine - design)}）")
     for rel in paths:
         s = open(os.path.join(REPO, rel), encoding="utf-8").read()
         r = roles(s)

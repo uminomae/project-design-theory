@@ -2,7 +2,7 @@
 
 - 正本はページの head の印 <meta name="pd-dita-type">（主の型）と <meta name="pd-dita-note">（当たった根拠。従の型・内側の topic もこの文で持つ）。
   公開ページ site-dita の表は、ここで印から作り、手で書かない（DESIGN-page-kinds.md §6・§11）。
-- <!--DITA-COUNT-->：型ごとの数の表。<!--DITA-TABLE-->：全ページの当てはめ（型ごとに畳む）。
+- <!--DITA-COUNT-->：型ごとの数の表。<!--DITA-TABLE-->：全ページの当てはめ（型ごとに畳む）。<!--DITA-FIGURE-->：元の型ごとに数を棒で並べた図。
 - 数えるのは、git が追う公開の HTML のうち、印を持つ日本語のページ。英語版（-en.html）は日本語版と同じ型なので数えない（英語の原文だけの写しは数える）。雛形（*/scripts/）は数えない。
 """
 import html
@@ -41,6 +41,14 @@ TYPES = (
 TYPE_NAMES = {t for t, _ in TYPES}
 COUNT = "<!--DITA-COUNT-->"
 TABLE = "<!--DITA-TABLE-->"
+FIGURE = "<!--DITA-FIGURE-->"
+# 図の四つの列：元の型・説明・その列に並べる型（元の型そのものは「その他」として最後に置く）
+GROUPS = (
+    ("map", "並べて束ねる", ("pdGuideMap", "pdSiteGuide")),
+    ("concept", "語や考えを説明する", ("pdTerm", "pdInquiry", "pdSurvey", "pdExplainer", "pdRecord", "glossgroup", "pdInteractiveModel")),
+    ("task", "手順", ("pdPractice", "pdSelfCheck", "troubleshooting")),
+    ("reference", "調べる表や一覧", ("pdTranslation", "pdCatalog", "pdFrameworkMap")),
+)
 # 表を載せるページ（pd/reader/site-dita.html）から見たリンクの頭
 HERE = "pd/reader"
 
@@ -111,10 +119,40 @@ def all_table(ps):
     return "".join(out)
 
 
+def figure(ps):
+    n = {}
+    for _, t, _ in ps:
+        n[t] = n.get(t, 0) + 1
+    out = ['<svg viewBox="0 0 960 530" role="img" aria-label="DITA の四つの元の型（map・concept・task・reference）の下に、'
+           '特殊化した pd の型とページの数を棒で並べた図" xmlns="http://www.w3.org/2000/svg" '
+           'style="max-width:100%;height:auto;color:inherit;font-family:inherit">'
+           '<defs><marker id="ahD" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" '
+           'orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>']
+    for i, (base, desc, subs) in enumerate(GROUPS):
+        x = 20 + 234 * i
+        cx = x + 111
+        rows = sorted(((t, n.get(t, 0)) for t in subs if n.get(t)), key=lambda r: -r[1])
+        if n.get(base):
+            rows.append(("その他", n[base]))
+        total = sum(c for _, c in rows)
+        out.append(f'<rect x="{x}" y="20" width="222" height="66" rx="6" style="fill:var(--gold)" fill-opacity=".14" stroke="currentColor" stroke-width="2.2"/>'
+                   f'<text x="{cx}" y="40" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">{base}　{total}</text>'
+                   f'<text x="{cx}" y="56" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">[元の型]</text>'
+                   f'<text x="{cx}" y="72" text-anchor="middle" font-size="11" fill="currentColor">{desc}</text>')
+        for j, (t, c) in enumerate(rows):
+            y = 120 + 44 * j
+            out.append(f'<rect x="{x + 10}" y="{y}" width="{max(3, round(c * 4.4))}" height="22" rx="3" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="1"/>'
+                       f'<text x="{x + 10}" y="{y - 4}" text-anchor="start" font-size="11" fill="currentColor">{t}　{c}</text>')
+        out.append(f'<path d="M{cx},86 L{cx},104" stroke="currentColor" stroke-width="1.2" marker-end="url(#ahD)"/>')
+    out.append('<text x="480" y="500" text-anchor="middle" font-size="11" fill="currentColor">棒の長さはページの数。元の型の下に、このサイト向けに特殊化した pd の型を並べた。その他は、どの足した型にも当たらない残り</text>'
+               f'<text x="480" y="516" text-anchor="middle" font-size="10" fill="currentColor" opacity=".75">数は各ページの head の印から数えた、pd・cs・as・ks の日本語の公開ページ {len(ps)} 枚</text></svg>')
+    return "".join(out)
+
+
 def expand(body_md):
     """印を表に置き換える。印が無ければそのまま返す。"""
-    if COUNT not in body_md and TABLE not in body_md:
+    if COUNT not in body_md and TABLE not in body_md and FIGURE not in body_md:
         return body_md, []
     ps = pages()
-    body_md = body_md.replace(COUNT, count_table(ps)).replace(TABLE, all_table(ps))
+    body_md = body_md.replace(COUNT, count_table(ps)).replace(TABLE, all_table(ps)).replace(FIGURE, figure(ps))
     return body_md, []
