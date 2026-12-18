@@ -23,25 +23,58 @@
 <polyline points="429.0,70 429.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M421.0,94.0 L429.0,110 L437.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="439.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="354.0" y1="178" x2="846.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="372.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">問い：心と物理はどこまで同じ構造か</text>
-<text x="372.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">見えない層：感じの下に見えない層があるかも</text>
-<text x="372.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">駆動源：重力の井戸の中心</text>
-<text x="372.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">欠損：波の向き（位相）</text>
-<text x="372.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">意識：測ること</text>
-<text x="372.0" y="378" font-size="19" text-anchor="start" fill="#0f172a">創造：場の揺らぎ</text>
-<text x="372.0" y="412" font-size="19" text-anchor="start" fill="#0f172a">共通の形：見えないものが、見える動きを決めている</text>
-<text x="372.0" y="446" font-size="19" text-anchor="start" fill="#0f172a">見立て：波動と愛は同じ法則に従うのでは</text>
+<a class="uml-link" href="#物理と構造はどこまで似ているか" aria-label="性質「問い」の章へ"><title>性質「問い」の章へ</title>
+<rect class="uml-link__hit" x="360.0" y="184" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">問い：心と物理はどこまで同じ構造か</text>
+</a>
+<a class="uml-link" href="#一つの感じの下に見えない層がある" aria-label="性質「見えない層」の章へ"><title>性質「見えない層」の章へ</title>
+<rect class="uml-link__hit" x="360.0" y="218" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">見えない層：感じの下に見えない層があるかも</text>
+</a>
+<a class="uml-link" href="#四つの探究は物理のどの形と重なるか" aria-label="性質「駆動源」の章へ"><title>性質「駆動源」の章へ</title>
+<rect class="uml-link__hit" x="360.0" y="252" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">駆動源：重力の井戸の中心</text>
+</a>
+<a class="uml-link" href="#四つの探究は物理のどの形と重なるか" aria-label="性質「欠損」の章へ"><title>性質「欠損」の章へ</title>
+<rect class="uml-link__hit" x="360.0" y="286" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">欠損：波の向き（位相）</text>
+</a>
+<a class="uml-link" href="#四つの探究は物理のどの形と重なるか" aria-label="性質「意識」の章へ"><title>性質「意識」の章へ</title>
+<rect class="uml-link__hit" x="360.0" y="320" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">意識：測ること</text>
+</a>
+<a class="uml-link" href="#四つの探究は物理のどの形と重なるか" aria-label="性質「創造」の章へ"><title>性質「創造」の章へ</title>
+<rect class="uml-link__hit" x="360.0" y="354" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="378" font-size="19" text-anchor="start" fill="#0f172a">創造：場の揺らぎ</text>
+</a>
+<a class="uml-link" href="#四つの探究は物理のどの形と重なるか" aria-label="性質「共通の形」の章へ"><title>性質「共通の形」の章へ</title>
+<rect class="uml-link__hit" x="360.0" y="388" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="412" font-size="19" text-anchor="start" fill="#0f172a">共通の形：見えないものが、見える動きを決めている</text>
+</a>
+<a class="uml-link" href="#物質の波動と愛は同じ法則に従うのか" aria-label="性質「見立て」の章へ"><title>性質「見立て」の章へ</title>
+<rect class="uml-link__hit" x="360.0" y="422" width="480" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="372.0" y="446" font-size="19" text-anchor="start" fill="#0f172a">見立て：波動と愛は同じ法則に従うのでは</text>
+</a>
+<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <text x="145" y="92" font-size="13" text-anchor="middle" fill="#334155">元の読み物。第二部の章を分けたページ</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,73.0 354.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="gravity-well.html" aria-label="重力の井戸のページへ"><title>重力の井戸のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">重力の井戸</text>
+<text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">重力の井戸</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">駆動源と重なる形として借りる</text>
+<path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,165.0 354.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="emotion.html" aria-label="感情のページへ"><title>感情のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">感情</text>
+<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">感情</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">感じられる気持ちの意味で使う</text>
+<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,257.0 354.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="540" width="1160" height="184" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="574" font-size="17" text-anchor="start" fill="#0f172a">{心は分子の動きにすぎないと読まない}</text>

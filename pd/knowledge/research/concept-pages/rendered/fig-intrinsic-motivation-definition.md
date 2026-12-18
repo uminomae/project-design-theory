@@ -30,13 +30,22 @@
 <polyline points="375.0,150 375.0,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M367.0,174.0 L375.0,190 L383.0,174.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="385.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="300.0" y1="258" x2="900.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
-<text x="318.0" y="288" font-size="19" text-anchor="start" fill="#0f172a">活動と目的：切り離せる結果のためでなく、活動そのものに向かう</text>
-<text x="318.0" y="322" font-size="19" text-anchor="start" fill="#0f172a">置き場：人の中と、人と活動の間</text>
+<a class="uml-link" href="#内発的動機を一旦どう定義するか" aria-label="性質「活動と目的」の章へ"><title>性質「活動と目的」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="264" width="588" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="288" font-size="19" text-anchor="start" fill="#0f172a">活動と目的：切り離せる結果のためでなく、活動そのものに向かう</text>
+</a>
+<a class="uml-link" href="#内発的動機を一旦どう定義するか" aria-label="性質「置き場」の章へ"><title>性質「置き場」の章へ</title>
+<rect class="uml-link__hit" x="306.0" y="298" width="588" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="318.0" y="322" font-size="19" text-anchor="start" fill="#0f172a">置き場：人の中と、人と活動の間</text>
+</a>
 <polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="616" y="148" font-size="16" text-anchor="start" fill="#334155">その駆動が生む渦の一つ</text>
+<a class="uml-link" href="defense-mechanisms.html" aria-label="心理的防衛機制のページへ"><title>心理的防衛機制のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">心理的防衛機制</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">駆動がどの向きへ流れるかに関わる</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,73.0 300.0,204" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">外発的動機</text>
@@ -50,14 +59,18 @@
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">情熱</text>
 <text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 同一性に取り込まれた好き</text>
 <polyline points="300.0,322 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M276.5,332.4 L270,349.0 L287.2,344.2" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#創造の5段階" aria-label="「創造の5段階」の章へ"><title>「創造の5段階」の章へ</title>
 <rect x="955.0" y="40" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1067.0" y="62" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text x="1067.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+<text class="uml-link__name" x="1067.0" y="85" font-size="19" text-anchor="middle" fill="#0f172a">創造の5段階</text>
+</a>
 <polyline points="900.0,214 915.0,214 915.0,68 939.0,68.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,68 L939.0,76.0 L939.0,60.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172.0" y="116" font-size="14" text-anchor="end" fill="#334155">保留</text>
+<a class="uml-link" href="#発達の段階によってどう受け取られうるか" aria-label="「段階の受け取られ方」の章へ"><title>「段階の受け取られ方」の章へ</title>
 <rect x="955.0" y="140" width="225.0" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1067.0" y="162" font-size="14" text-anchor="middle" fill="#334155">«interface»</text>
-<text x="1067.0" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+<text class="uml-link__name" x="1067.0" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
+</a>
 <polyline points="900.0,214 915.0,214 915.0,168 939.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,168 L939.0,176.0 L939.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172.0" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="923.0" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
@@ -65,28 +78,42 @@
 <text x="612" y="416" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 何を単位に言うか</text>
 <line x1="12" y1="424" x2="1035.0" y2="424" stroke="#334155" stroke-width="2"/>
 <line x1="165.0" y1="424" x2="165.0" y2="458" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#課題の面白さで言うか人が得る満足で言うか" aria-label="「課題の面白さ」の章へ"><title>「課題の面白さ」の章へ</title>
 <rect x="35.0" y="458" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="165.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">課題の面白さ</text>
+<text class="uml-link__name" x="165.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">課題の面白さ</text>
+</a>
 <line x1="455.0" y1="424" x2="455.0" y2="458" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#自己決定理論は活動に備わる満足のためにすることと定義した" aria-label="「活動に備わる満足」の章へ"><title>「活動に備わる満足」の章へ</title>
 <rect x="325.0" y="458" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="455.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">活動に備わる満足</text>
+<text class="uml-link__name" x="455.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">活動に備わる満足</text>
+</a>
 <line x1="745.0" y1="424" x2="745.0" y2="458" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#内発的動機はこれまでどう言われてきたか" aria-label="「生まれつきの傾向」の章へ"><title>「生まれつきの傾向」の章へ</title>
 <rect x="615.0" y="458" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="745.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">生まれつきの傾向</text>
+<text class="uml-link__name" x="745.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">生まれつきの傾向</text>
+</a>
 <line x1="1035.0" y1="424" x2="1035.0" y2="458" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#内発的動機はこれまでどう言われてきたか" aria-label="「人と課題の結び目」の章へ"><title>「人と課題の結び目」の章へ</title>
 <rect x="905.0" y="458" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="1035.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">人と課題の結び目</text>
+<text class="uml-link__name" x="1035.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">人と課題の結び目</text>
+</a>
 <line x1="12" y1="524" x2="890.0" y2="524" stroke="#334155" stroke-width="2"/>
 <line x1="12" y1="424" x2="12" y2="524" stroke="#334155" stroke-width="2"/>
 <line x1="310.0" y1="524" x2="310.0" y2="558" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#内発的動機はこれまでどう言われてきたか" aria-label="「手段と目的の結びつき」の章へ"><title>「手段と目的の結びつき」の章へ</title>
 <rect x="180.0" y="558" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="310.0" y="593" font-size="17" text-anchor="middle" fill="#0f172a">手段と目的の結びつき</text>
+<text class="uml-link__name" x="310.0" y="593" font-size="17" text-anchor="middle" fill="#0f172a">手段と目的の結びつき</text>
+</a>
 <line x1="600.0" y1="524" x2="600.0" y2="558" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#内発的動機はこれまでどう言われてきたか" aria-label="「内発にも外発にもなる駆動」の章へ"><title>「内発にも外発にもなる駆動」の章へ</title>
 <rect x="470.0" y="558" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="600.0" y="593" font-size="17" text-anchor="middle" fill="#0f172a">内発にも外発にもなる駆動</text>
+<text class="uml-link__name" x="600.0" y="593" font-size="17" text-anchor="middle" fill="#0f172a">内発にも外発にもなる駆動</text>
+</a>
 <line x1="890.0" y1="524" x2="890.0" y2="558" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#このサイトの一旦の定義" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
 <rect x="760.0" y="558" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="890.0" y="593" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<text class="uml-link__name" x="890.0" y="593" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+</a>
 <rect x="20" y="648" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="682" font-size="17" text-anchor="start" fill="#0f172a">{成長に向かう良い動きだけと読まない}</text>
 <text x="36" y="714" font-size="17" text-anchor="start" fill="#0f172a">{続く長さで、本物と偽物に分けて読まない}</text>

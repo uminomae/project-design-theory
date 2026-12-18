@@ -28,10 +28,14 @@
    今は知らせるだけ（種類ごとに 0 になったら止める）。正本が HTML だけのページは、印の置き方がまだ決まっていないので別に数える。
 11. 知らせ（§8.2・2026-12-19）：class の印のページに、サイトの二つの «interface» の部品の印
    （<!--CP:five-stages-->・<!--CP:stage-reception-->）が無い。assoc・distinct の相手が、どのページの class の名でもない。
+12. 目次（§8.3「目次の読み方」・2026-12-19）：ナレッジタイプが目次（map）のページを Package と読み、本文（main。nav・header・
+   footer・aside を除く）からサイトのページへのリンクを中身とする（仮の読み方）。どの目次にも出ないページを知らせる。
+   リンクの無い項目は欠けでないので、中身が 0 の目次は知らせない（2026-12-19）。
 
 見るのは pd/knowledge/ の下の正本 md（READER-*.md）のうち、git が追うものと、まだ add していない新しいもの。
 """
 import json
+import posixpath
 import re
 import subprocess
 import sys
@@ -160,7 +164,7 @@ def main():
         if bad or not f.get("from_uml"):
             continue
         try:
-            svg = uml_class_marks.draw(uml_class_marks.parse(md))
+            svg = uml_class_marks.render(md, f.get("page"))
         except ValueError as e:
             errs.append(f"{rel}：印から図を描けない：{e}")
             continue
@@ -221,6 +225,7 @@ def main():
             errs.append(f"{rel}：head の束ねる約束「{hub}」が、約束の印の名「{a['name']}」と違う")
 
     notes += scope_notes(classes, marked)
+    notes += map_notes()
 
     if errs:
         print("\n".join("NG：" + e for e in errs))
@@ -294,6 +299,70 @@ def scope_notes(classes, marked):
                 stray.add(f"{p}→{who.strip()}")
     if stray:
         out.append(f"§8.5：assoc・distinct の相手が、どのページの class の名でもない {len(stray)} 本：{short(stray)}")
+    return out
+
+
+SITE = "https://uminomae.github.io/project-design-theory/"
+TOPS = ("cs", "as", "ks", "blog")
+
+
+def _repo_path(sp):
+    """サイトの道（pd/ が根・cs・as・ks・blog はそのまま）を repo の道にする。"""
+    sp = sp.lstrip("/")
+    if sp == "" or sp.endswith("/"):
+        sp += "index.html"
+    return sp if sp.split("/")[0] in TOPS else "pd/" + sp
+
+
+def map_notes():
+    """§8.3 の目次の読み方の知らせ。目次は中身を取り込む Package（持ち主はサイト全体の Model）。"""
+    ls = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard"],
+                        cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
+    pages = {}
+    for x in ls:
+        if not x.endswith(".html") or x.split("/")[0] not in ("pd",) + TOPS:
+            continue
+        if x.endswith("-template.html") or "/_template/" in x:
+            continue
+        try:
+            h = (REPO / x).read_text(encoding="utf-8")
+        except (OSError, UnicodeDecodeError):
+            continue
+        km, pm = KTYPE.search(h), KPLACE.search(h)
+        if km and pm:
+            pages[x] = (km.group(1), pm.group(1), h)
+
+    def own(x):  # 版のページでない
+        return not COPY.search(Path(x).stem) and "/translations/" not in x
+
+    def members(x, h):
+        m = re.search(r"<main\b.*?</main>", h, re.S)
+        b = m.group(0) if m else h
+        for t in ("nav", "footer", "header", "aside"):
+            b = re.sub(rf"<{t}\b.*?</{t}>", "", b, flags=re.S)
+        base = posixpath.dirname(x[3:] if x.startswith("pd/") else x)
+        out = set()
+        for href in re.findall(r'href="([^"#?]*)', b):
+            if href.startswith(SITE):
+                sp = href[len(SITE):]
+            elif not href or href.startswith("//") or re.match(r"^[a-z]+:", href):
+                continue
+            else:
+                sp = posixpath.normpath(posixpath.join(base, href)) + ("/" if href.endswith("/") else "")
+            rp = _repo_path(sp)
+            if rp in pages and rp != x:
+                out.add(rp)
+        return out
+
+    maps = [x for x, (k, pl, h) in pages.items() if k == "map" and pl != "outside" and own(x)]
+    listed = set()
+    for m in maps:
+        listed |= members(m, pages[m][2])
+    orphan = [x for x, (k, pl, h) in pages.items()
+              if pl not in ("outside", "vendor") and own(x) and x != "pd/index.html" and x not in listed]
+    out = []
+    if orphan:
+        out.append(f"§8.3：どの目次の中身にも出ないページ {len(orphan)} 枚：{short(orphan)}")
     return out
 
 

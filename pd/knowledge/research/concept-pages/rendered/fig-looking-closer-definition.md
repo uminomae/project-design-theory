@@ -23,10 +23,19 @@
 <text x="391.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="306.5" y1="178" x2="893.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <text x="324.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">見ることの働き：細かく見るほど、当てる光で相手を強く変える</text>
-<text x="324.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">底：電子に内部の構造が見つかっていない</text>
-<text x="324.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">古典と量子の境目：まわりとの関わりで現れる</text>
-<text x="324.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">使われ方：メタ認知を説明するたとえ</text>
+<a class="uml-link" href="#分けても底が見つからない" aria-label="性質「底」の章へ"><title>性質「底」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="218" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">底：電子に内部の構造が見つかっていない</text>
+</a>
+<a class="uml-link" href="#古典と量子の境目はくっきりした線ではない" aria-label="性質「古典と量子の境目」の章へ"><title>性質「古典と量子の境目」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="252" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">古典と量子の境目：まわりとの関わりで現れる</text>
+</a>
+<a class="uml-link" href="#このサイトでこの話を使っているところ" aria-label="性質「使われ方」の章へ"><title>性質「使われ方」の章へ</title>
+<rect class="uml-link__hit" x="312.5" y="286" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="324.5" y="310" font-size="19" text-anchor="start" fill="#0f172a">使われ方：メタ認知を説明するたとえ</text>
 <text x="879.5" y="310" font-size="14" text-anchor="end" fill="#334155">«たとえ»</text>
+</a>
 <rect x="20" y="404" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="438" font-size="17" text-anchor="start" fill="#0f172a">{顕微鏡の例を、不確定性の関係の一般の形の証明と読まない}</text>
 <text x="36" y="470" font-size="17" text-anchor="start" fill="#0f172a">{原子を、小さな太陽系と読まない}</text>

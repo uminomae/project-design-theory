@@ -24,11 +24,17 @@
 <polyline points="446.5,70 446.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M438.5,94.0 L446.5,110 L454.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="456.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="371.5" y1="178" x2="828.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="389.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">いまの整理：三つの層（CHC）</text>
+<a class="uml-link" href="#いまの整理は三つの層で並べる" aria-label="性質「いまの整理」の章へ"><title>性質「いまの整理」の章へ</title>
+<rect class="uml-link__hit" x="377.5" y="184" width="445" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="389.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">いまの整理：三つの層（CHC）</text>
 <text x="814.5" y="208" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
+</a>
+<a class="uml-link" href="reasoning.html" aria-label="推論のページへ"><title>推論のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">推論</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">推論</text>
 <text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">流動性知能の下の狭い能力（帰納・一般的な系列推論・量的推論）が推論の形に当たる</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,73.0 371.5,124" fill="none" stroke="#334155" stroke-width="2"/>
 <polyline points="600,258 600.0,238.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,222 L608.0,238.0 L592.0,238.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="612" y="250" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 分け方</text>

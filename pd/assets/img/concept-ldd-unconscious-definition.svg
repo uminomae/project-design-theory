@@ -8,21 +8,34 @@
 <polyline points="389.5,70 389.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M381.5,94.0 L389.5,110 L397.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="399.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="314.5" y1="178" x2="885.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="332.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">何か：意識に上らずに動く側</text>
+<a class="uml-link" href="#精神分析が無意識と呼んできたもの" aria-label="性質「何か」の章へ"><title>性質「何か」の章へ</title>
+<rect class="uml-link__hit" x="320.5" y="184" width="559" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="332.5" y="208" font-size="19" text-anchor="start" fill="#0f172a">何か：意識に上らずに動く側</text>
 <text x="871.5" y="208" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
-<text x="332.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">中身：上っていないものと抑圧</text>
+</a>
+<a class="uml-link" href="#精神分析が無意識と呼んできたもの" aria-label="性質「中身」の章へ"><title>性質「中身」の章へ</title>
+<rect class="uml-link__hit" x="320.5" y="218" width="559" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="332.5" y="242" font-size="19" text-anchor="start" fill="#0f172a">中身：上っていないものと抑圧</text>
 <text x="871.5" y="242" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
-<text x="332.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">ユングの分け方：個人的無意識と集合的無意識</text>
+</a>
+<a class="uml-link" href="#精神分析が無意識と呼んできたもの" aria-label="性質「ユングの分け方」の章へ"><title>性質「ユングの分け方」の章へ</title>
+<rect class="uml-link__hit" x="320.5" y="252" width="559" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="332.5" y="276" font-size="19" text-anchor="start" fill="#0f172a">ユングの分け方：個人的無意識と集合的無意識</text>
 <text x="871.5" y="276" font-size="14" text-anchor="end" fill="#334155">«教科書の事実»</text>
+</a>
 <polyline points="600,326 600.0,306.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,290 L608.0,306.0 L592.0,306.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="612" y="318" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
 <line x1="465.0" y1="326" x2="735.0" y2="326" stroke="#334155" stroke-width="2"/>
 <line x1="465.0" y1="326" x2="465.0" y2="360" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#精神分析が無意識と呼んできたもの" aria-label="「フロイト」の章へ"><title>「フロイト」の章へ</title>
 <rect x="345.0" y="360" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="465.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">フロイト</text>
+<text class="uml-link__name" x="465.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">フロイト</text>
+</a>
 <line x1="735.0" y1="326" x2="735.0" y2="360" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#精神分析が無意識と呼んできたもの" aria-label="「ユング」の章へ"><title>「ユング」の章へ</title>
 <rect x="615.0" y="360" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="735.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">ユング</text>
+<text class="uml-link__name" x="735.0" y="395" font-size="17" text-anchor="middle" fill="#0f172a">ユング</text>
+</a>
 <rect x="20" y="450" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="484" font-size="17" text-anchor="start" fill="#0f172a">{体の理由で認知できないものを、フロイトがこの論文で扱った無意識と読まない}</text>
 <polyline points="885.5,270 1192,270 1192,478.0 1180,478.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
