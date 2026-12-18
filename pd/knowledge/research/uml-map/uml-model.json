@@ -1,10 +1,10 @@
 {
- "_about": "全ページの UML の印を一つに集めたモデル。pd/scripts/uml_model.py が正本 md の印から作る。手で直さない。線の行き先は印に書いた名のまま。resolved はクラスの名に一字ずつ合うときだけ真。",
+ "_about": "全ページの UML の印を一つに集めたモデル。pd/scripts/uml_model.py が正本 md の印から作る。手で直さない。線の行き先は印に書いた名のまま。resolved はクラスの名に一字ずつ合うときだけ真。toPagePath は、クラスに合わない名がサイトのページの題（「とは」と副題を除く）に一字ずつ合うときの、そのページ。",
  "counts": {
-  "pages": 78,
-  "classes": 53,
+  "pages": 82,
+  "classes": 57,
   "byForm": {
-   "class": 53,
+   "class": 57,
    "operations": 2,
    "interface": 11,
    "tests": 7,
@@ -12,16 +12,21 @@
   },
   "byEdge": {
    "adapts": 27,
-   "assoc": 126,
-   "distinct": 64,
+   "assoc": 137,
+   "distinct": 66,
    "general": 18,
    "op-assoc": 40,
-   "realize": 162,
+   "realize": 168,
    "tests": 7,
    "use": 27
   }
  },
  "classes": {
+  "アジャイル": {
+   "slug": "agile",
+   "knowledgeType": "std-lib",
+   "live": true
+  },
   "安心": {
    "slug": "anshin",
    "knowledgeType": "std-lib",
@@ -137,8 +142,18 @@
    "knowledgeType": "own-lib",
    "live": true
   },
+  "仮説思考": {
+   "slug": "hypothesis-thinking",
+   "knowledgeType": "std-lib",
+   "live": true
+  },
   "情報処理": {
    "slug": "information-processing",
+   "knowledgeType": "std-lib",
+   "live": true
+  },
+  "洞察": {
+   "slug": "insight",
    "knowledgeType": "std-lib",
    "live": true
   },
@@ -165,6 +180,11 @@
   "リーダーシップ": {
    "slug": "leadership",
    "knowledgeType": "std-lib",
+   "live": true
+  },
+  "Love駆動開発": {
+   "slug": "love-driven-dev",
+   "knowledgeType": "proc",
    "live": true
   },
   "メタ認知": {
@@ -289,6 +309,89 @@
   }
  },
  "pages": [
+  {
+   "slug": "agile",
+   "md": "pd/knowledge/research/agile/READER-agile.md",
+   "live": true,
+   "url": "https://uminomae.github.io/project-design-theory/reader/agile.html",
+   "title": "アジャイルとは",
+   "knowledgeType": "std-lib",
+   "form": [
+    "class"
+   ],
+   "class": {
+    "name": "アジャイル",
+    "general": [],
+    "attr": [
+     {
+      "name": "何の名か",
+      "body": "いくつもの開発手法をまとめて呼ぶ名",
+      "stereo": ""
+     },
+     {
+      "name": "価値の置き方",
+      "body": "計画に従うことより、変化への対応に重く置く",
+      "stereo": ""
+     },
+     {
+      "name": "根",
+      "body": "くり返して少しずつ作るやり方（反復と増分の開発）",
+      "stereo": ""
+     }
+    ],
+    "assoc": [
+     {
+      "to": "竹内と野中の 1986 年の論文",
+      "label": "スクラムの名と、チームの組み方の着想のもと"
+     },
+     {
+      "to": "プロジェクトの進め方をデザインする",
+      "label": "くり返して少しずつ作る側に置く"
+     },
+     {
+      "to": "プロジェクト手法の適用条件",
+      "label": "手法ごとの合う場を並べる"
+     }
+    ],
+    "distinct": [
+     {
+      "to": "一つの手法",
+      "label": "いくつもの手法をまとめた名"
+     }
+    ],
+    "constraint": [
+     "言い方が一つにまとまっていると読まない",
+     "計画を捨てる進め方と読まない",
+     "竹内と野中の論文がソフトウェアの手法を書いたと読まない",
+     "どの案件にも合うと読まない"
+    ],
+    "genset": [
+     {
+      "name": "言い方",
+      "subs": [
+       "辞典の一般の語",
+       "百科事典の手法の総称",
+       "宣言の価値",
+       "反復と増分の開発の一つ",
+       "協働の文化",
+       "このサイトの一旦の定義"
+      ],
+      "strong": "このサイトの一旦の定義"
+     }
+    ],
+    "instance": [],
+    "interfaces": [
+     {
+      "name": "創造の5段階",
+      "state": "保留"
+     },
+     {
+      "name": "段階の受け取られ方",
+      "state": "工事中"
+     }
+    ]
+   }
+  },
   {
    "slug": "anshin",
    "md": "pd/knowledge/research/anshin/READER-anshin.md",
@@ -879,38 +982,44 @@
       "name": "四つの段階",
       "body": "準備・孵化・ひらめき・検証",
       "stereo": ""
-     },
-     {
-      "name": "駆動源の面",
-      "body": "論ごとに違う七つの面",
-      "stereo": ""
      }
     ],
     "assoc": [
      {
-      "to": "美",
-      "label": "組み合わせをふるう感覚"
-     },
-     {
       "to": "仮説思考",
       "label": "「生む」段に当たる"
+     },
+     {
+      "to": "美",
+      "label": "組み合わせをふるう感覚"
      },
      {
       "to": "Love駆動開発",
       "label": "駆動源を Love と見る見立て"
      }
     ],
-    "distinct": [
-     {
-      "to": "創る人の駆動源",
-      "label": "創る人を動かす"
-     }
-    ],
+    "distinct": [],
     "constraint": [
+     "能力・過程・産物のどれか一つに定義が決まっていると読まない",
      "思いつく瞬間だけを、創造的思考と読まない",
      "取り組まない段が、いつも実ると読まない"
     ],
-    "genset": [],
+    "genset": [
+     {
+      "name": "言い方",
+      "subs": [
+       "ギルフォード",
+       "トーランス",
+       "アマビール",
+       "ボーデン",
+       "心理学辞典",
+       "日本の事典",
+       "世界経済フォーラム",
+       "PISA"
+      ],
+      "strong": ""
+     }
+    ],
     "instance": [],
     "interfaces": []
    }
@@ -1568,7 +1677,7 @@
     ],
     "assoc": [
      {
-      "to": "発達の段階",
+      "to": "自我の発達段階",
       "label": "感情を対象として見られるか"
      },
      {
@@ -1843,11 +1952,26 @@
     ],
     "distinct": [],
     "constraint": [
+     "過程の記号と人格の型の体系を、同じものと読まない",
      "型の証拠を、確かめ済みと読まない",
      "障害の型と一対一に対応すると読まない",
      "健全さのレベルを、発達段階と読まない"
     ],
-    "genset": [],
+    "genset": [
+     {
+      "name": "言い方",
+      "subs": [
+       "グルジエフ",
+       "イチャーソ",
+       "ナランホ",
+       "パーマー",
+       "エニアグラム研究所",
+       "研究のレビュー",
+       "このサイトの一旦の定義"
+      ],
+      "strong": "このサイトの一旦の定義"
+     }
+    ],
     "instance": [],
     "interfaces": [
      {
@@ -2384,6 +2508,79 @@
    }
   },
   {
+   "slug": "hypothesis-thinking",
+   "md": "pd/knowledge/research/hypothesis-thinking/READER-hypothesis-thinking.md",
+   "live": true,
+   "url": "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
+   "title": "仮説思考とは",
+   "knowledgeType": "std-lib",
+   "form": [
+    "class"
+   ],
+   "class": {
+    "name": "仮説思考",
+    "general": [],
+    "attr": [
+     {
+      "name": "働き",
+      "body": "まだ確かめていない説明を先に立て、手がかりにして考え進める",
+      "stereo": ""
+     },
+     {
+      "name": "駆動源の面",
+      "body": "論ごとに違う七つの面",
+      "stereo": ""
+     }
+    ],
+    "assoc": [
+     {
+      "to": "創造的思考",
+      "label": "「生む」段に当たる"
+     },
+     {
+      "to": "Love駆動開発",
+      "label": "駆動源を Love と見る見立て"
+     }
+    ],
+    "distinct": [
+     {
+      "to": "創る人の駆動源",
+      "label": "創る人を動かす"
+     }
+    ],
+    "constraint": [
+     "生み出す推論か、確かめる方法か、仕事の進め方かの、どれか一つに決まっていると読まない"
+    ],
+    "genset": [
+     {
+      "name": "言い方",
+      "subs": [
+       "ヒューウェル",
+       "パース",
+       "デューイ",
+       "哲学百科事典",
+       "心理学辞典",
+       "日本の事典",
+       "内田和成",
+       "人事の用語集"
+      ],
+      "strong": ""
+     }
+    ],
+    "instance": [],
+    "interfaces": [
+     {
+      "name": "創造の5段階",
+      "state": "工事中"
+     },
+     {
+      "name": "段階の受け取られ方",
+      "state": "工事中"
+     }
+    ]
+   }
+  },
+  {
    "slug": "influences-management",
    "md": "pd/knowledge/research/influences-management/READER-influences-management.md",
    "live": true,
@@ -2561,6 +2758,85 @@
    }
   },
   {
+   "slug": "insight",
+   "md": "pd/knowledge/research/insight/READER-insight.md",
+   "live": true,
+   "url": "https://uminomae.github.io/project-design-theory/reader/insight.html",
+   "title": "洞察とは",
+   "knowledgeType": "std-lib",
+   "form": [
+    "class"
+   ],
+   "class": {
+    "name": "洞察",
+    "general": [],
+    "attr": [
+     {
+      "name": "指すもの",
+      "body": "言葉にし得ない所",
+      "stereo": ""
+     },
+     {
+      "name": "置き方",
+      "body": "言い切らず、仮に置く",
+      "stereo": ""
+     },
+     {
+      "name": "前提",
+      "body": "試行錯誤の記憶",
+      "stereo": ""
+     }
+    ],
+    "assoc": [
+     {
+      "to": "AI 壁打ち",
+      "label": "重ねた面から一点を指す"
+     },
+     {
+      "to": "三つの軸で照らす",
+      "label": "遠い三つの面を選んで指す"
+     }
+    ],
+    "distinct": [
+     {
+      "to": "試行錯誤",
+      "label": "全体の構造から解決が現れる"
+     }
+    ],
+    "constraint": [
+     "言い方が一つにまとまっていると読まない",
+     "試行錯誤の無い所から、洞察だけが現れると読まない",
+     "どうして指せたかまで言えると読まない",
+     "洞察を重ねれば、言葉の外まで届くと読まない"
+    ],
+    "genset": [
+     {
+      "name": "言い方",
+      "subs": [
+       "ケーラー",
+       "国語辞典",
+       "百科事典",
+       "APA の心理学辞典",
+       "パーリ語の vipassanā",
+       "このサイトの一旦の定義"
+      ],
+      "strong": "このサイトの一旦の定義"
+     }
+    ],
+    "instance": [],
+    "interfaces": [
+     {
+      "name": "創造の5段階",
+      "state": "保留"
+     },
+     {
+      "name": "段階の受け取られ方",
+      "state": "工事中"
+     }
+    ]
+   }
+  },
+  {
    "slug": "intrinsic-motivation-misreadings",
    "md": "pd/knowledge/research/intrinsic-motivation/READER-intrinsic-motivation-misreadings.md",
    "live": true,
@@ -2627,7 +2903,7 @@
     ],
     "assoc": [
      {
-      "to": "心理防衛機制",
+      "to": "心理的防衛機制",
       "label": "駆動がどの向きへ流れるかに関わる"
      }
     ],
@@ -3078,6 +3354,63 @@
      "経営の現場の心の言葉（心理的安全性・GRIT・レジリエンス・内発的動機・ネガティブ・ケイパビリティ・葛藤・起業家精神）",
      "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
     ]
+   }
+  },
+  {
+   "slug": "love-driven-dev",
+   "md": "pd/knowledge/research/love-driven-dev/READER-love-driven-dev.md",
+   "live": true,
+   "url": "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
+   "title": "Love駆動開発と呼びたいもの β",
+   "knowledgeType": "proc",
+   "form": [
+    "class"
+   ],
+   "class": {
+    "name": "Love駆動開発",
+    "general": [],
+    "attr": [
+     {
+      "name": "問い",
+      "body": "何に駆られてプロジェクトを行うのか",
+      "stereo": ""
+     },
+     {
+      "name": "駆動源",
+      "body": "欠け。Love と呼びたいものと自分とのギャップ",
+      "stereo": ""
+     },
+     {
+      "name": "入力を整える",
+      "body": "言葉や数字を、理論や指示を当てる前に確かめる",
+      "stereo": ""
+     }
+    ],
+    "assoc": [
+     {
+      "to": "信頼",
+      "label": "生存と並ぶ、もう一つの信号"
+     },
+     {
+      "to": "心理的防衛機制",
+      "label": "心が自分を守るしくみ"
+     },
+     {
+      "to": "自我の発達段階",
+      "label": "何が脅威に見えるかが変わる"
+     },
+     {
+      "to": "心理的安全性",
+      "label": "崩れなさが場に提供する"
+     }
+    ],
+    "distinct": [],
+    "constraint": [
+     "Love と呼びたいものを、恋愛や好意の感情に限ると読まない"
+    ],
+    "genset": [],
+    "instance": [],
+    "interfaces": []
    }
   },
   {
@@ -3945,9 +4278,26 @@
     ],
     "distinct": [],
     "constraint": [
-     "すべては一つで区別が無い、と読まない"
+     "すべては一つで区別が無い、と読まない",
+     "二つでないとされる対が、伝統をまたいで同じだと読まない"
     ],
-    "genset": [],
+    "genset": [
+     {
+      "name": "何が二つでないか",
+      "subs": [
+       "ガウダパーダ",
+       "シャンカラ",
+       "中論",
+       "唯識",
+       "信心銘",
+       "六祖壇経",
+       "ジョシポヴィッチ",
+       "ロイ",
+       "西田"
+      ],
+      "strong": ""
+     }
+    ],
     "instance": [
      {
       "name": "鍋の湯の対流",
@@ -4251,7 +4601,7 @@
     ],
     "assoc": [
      {
-      "to": "発達の段階",
+      "to": "自我の発達段階",
       "label": "語の受け取られ方が違う"
      },
      {
@@ -4408,7 +4758,7 @@
      "interpersonal-abilities": "人と関わる力とは",
      "method-frameworks": "経営学の分析の枠組みを、いつ・どう使うか",
      "situation-analysis": "プロジェクトの現状を、どう分析するか",
-     "creative-thinking": "創造的思考とは",
+     "hypothesis-thinking": "仮説思考とは",
      "susumekata": "プロジェクトデザイン論の入口 — 概論",
      "plan": "計画とは",
      "project-management": "プロジェクトマネジメントとは",
@@ -4489,9 +4839,9 @@
       "name": "レモネード",
       "questions": 4,
       "use": [
-       "creative-thinking",
        "emotional-processing",
        "fear-stages-use",
+       "hypothesis-thinking",
        "method-design",
        "method-frameworks",
        "psyche-asis",
@@ -5432,6 +5782,16 @@
     "general": [],
     "attr": [
      {
+      "name": "時刻と時間",
+      "body": "順序の点と、経過の長さ",
+      "stereo": ""
+     },
+     {
+      "name": "今",
+      "body": "幅のある見かけの現在",
+      "stereo": ""
+     },
+     {
       "name": "向き",
       "body": "自分が向かうか、未来が来るか",
       "stereo": ""
@@ -5444,8 +5804,28 @@
     ],
     "assoc": [],
     "distinct": [],
-    "constraint": [],
-    "genset": [],
+    "constraint": [
+     "定義が一つにまとまっていると読まない"
+    ],
+    "genset": [
+     {
+      "name": "言い方",
+      "subs": [
+       "アリストテレス",
+       "アウグスティヌス",
+       "道元",
+       "ニュートン",
+       "ライプニッツ",
+       "カント",
+       "ベルクソン",
+       "ジェームズ",
+       "アインシュタイン",
+       "マクタガート",
+       "エディントン"
+      ],
+      "strong": ""
+     }
+    ],
     "instance": [],
     "interfaces": [
      {
@@ -5963,6 +6343,58 @@
  "edges": [
   {
    "kind": "assoc",
+   "from": "アジャイル",
+   "to": "竹内と野中の 1986 年の論文",
+   "label": "スクラムの名と、チームの組み方の着想のもと",
+   "page": "agile",
+   "resolved": false
+  },
+  {
+   "kind": "assoc",
+   "from": "アジャイル",
+   "to": "プロジェクトの進め方をデザインする",
+   "label": "くり返して少しずつ作る側に置く",
+   "page": "agile",
+   "resolved": false,
+   "toPagePath": "pd/reader/method-design.html"
+  },
+  {
+   "kind": "assoc",
+   "from": "アジャイル",
+   "to": "プロジェクト手法の適用条件",
+   "label": "手法ごとの合う場を並べる",
+   "page": "agile",
+   "resolved": false,
+   "toPagePath": "pd/reader/method-conditions.html"
+  },
+  {
+   "kind": "distinct",
+   "from": "アジャイル",
+   "to": "一つの手法",
+   "label": "いくつもの手法をまとめた名",
+   "page": "agile",
+   "resolved": false
+  },
+  {
+   "kind": "realize",
+   "from": "アジャイル",
+   "to": "創造の5段階",
+   "label": "保留",
+   "page": "agile",
+   "resolved": false,
+   "siteInterface": true
+  },
+  {
+   "kind": "realize",
+   "from": "アジャイル",
+   "to": "段階の受け取られ方",
+   "label": "工事中",
+   "page": "agile",
+   "resolved": false,
+   "siteInterface": true
+  },
+  {
+   "kind": "assoc",
    "from": "安心",
    "to": "不安",
    "label": "守りの働き",
@@ -5983,7 +6415,7 @@
    "to": "Love駆動開発",
    "label": "観る私の先の安定の感覚",
    "page": "anshin",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "distinct",
@@ -6063,7 +6495,7 @@
    "to": "Love駆動開発",
    "label": "何でないかで語る・引き寄せる力",
    "page": "beauty",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "distinct",
@@ -6226,6 +6658,14 @@
   {
    "kind": "assoc",
    "from": "創造的思考",
+   "to": "仮説思考",
+   "label": "「生む」段に当たる",
+   "page": "creative-thinking",
+   "resolved": true
+  },
+  {
+   "kind": "assoc",
+   "from": "創造的思考",
    "to": "美",
    "label": "組み合わせをふるう感覚",
    "page": "creative-thinking",
@@ -6234,26 +6674,10 @@
   {
    "kind": "assoc",
    "from": "創造的思考",
-   "to": "仮説思考",
-   "label": "「生む」段に当たる",
-   "page": "creative-thinking",
-   "resolved": false
-  },
-  {
-   "kind": "assoc",
-   "from": "創造的思考",
    "to": "Love駆動開発",
    "label": "駆動源を Love と見る見立て",
    "page": "creative-thinking",
-   "resolved": false
-  },
-  {
-   "kind": "distinct",
-   "from": "創造的思考",
-   "to": "創る人の駆動源",
-   "label": "創る人を動かす",
-   "page": "creative-thinking",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -6269,7 +6693,8 @@
    "to": "間にある概念",
    "label": "会計と金融の間に立つ",
    "page": "debt",
-   "resolved": false
+   "resolved": false,
+   "toPagePath": "pd/reader/knowledge-map.html"
   },
   {
    "kind": "distinct",
@@ -6319,7 +6744,7 @@
    "to": "Love駆動開発",
    "label": "違和感と問いが向きの手がかり",
    "page": "decision-making",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "distinct",
@@ -6505,7 +6930,7 @@
    "to": "Love駆動開発",
    "label": "起きうることまで構想する",
    "page": "design",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -6513,7 +6938,8 @@
    "to": "プロジェクトデザイン",
    "label": "進め方そのものに及ぶ",
    "page": "design",
-   "resolved": false
+   "resolved": false,
+   "toPagePath": "pd/index.html"
   },
   {
    "kind": "distinct",
@@ -6628,7 +7054,7 @@
    "to": "Love駆動開発",
    "label": "駆動源を起業家の心に置く行",
    "page": "effectuation",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -6667,10 +7093,10 @@
   {
    "kind": "assoc",
    "from": "感情",
-   "to": "発達の段階",
+   "to": "自我の発達段階",
    "label": "感情を対象として見られるか",
    "page": "emotion",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -6710,7 +7136,7 @@
    "to": "Love駆動開発",
    "label": "中心の読み物",
    "page": "emotional-processing",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -6876,7 +7302,7 @@
    "to": "Love駆動開発",
    "label": "駆動源を Falling の側に見る",
    "page": "falling",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -7022,7 +7448,7 @@
    "to": "Love駆動開発",
    "label": "弱さの防衛と悪さの防衛",
    "page": "forgiveness-salvation",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "distinct",
@@ -7046,7 +7472,7 @@
    "to": "Love駆動開発",
    "label": "見えない駆動源を考えるのに借りる",
    "page": "gravity-well",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -7054,7 +7480,8 @@
    "to": "愛は、重力に似ていないか",
    "label": "中心の三つの性質を愛に当てる",
    "page": "gravity-well",
-   "resolved": false
+   "resolved": false,
+   "toPagePath": "pd/reader/gravity-love.html"
   },
   {
    "kind": "distinct",
@@ -7120,7 +7547,7 @@
    "to": "Love駆動開発",
    "label": "この論と最も近いと見る",
    "page": "heart-sutra",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "realize",
@@ -7154,7 +7581,7 @@
    "to": "Love駆動開発",
    "label": "欠けから構想が始まる所",
    "page": "holding",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -7200,6 +7627,48 @@
   },
   {
    "kind": "assoc",
+   "from": "仮説思考",
+   "to": "創造的思考",
+   "label": "「生む」段に当たる",
+   "page": "hypothesis-thinking",
+   "resolved": true
+  },
+  {
+   "kind": "assoc",
+   "from": "仮説思考",
+   "to": "Love駆動開発",
+   "label": "駆動源を Love と見る見立て",
+   "page": "hypothesis-thinking",
+   "resolved": true
+  },
+  {
+   "kind": "distinct",
+   "from": "仮説思考",
+   "to": "創る人の駆動源",
+   "label": "創る人を動かす",
+   "page": "hypothesis-thinking",
+   "resolved": false
+  },
+  {
+   "kind": "realize",
+   "from": "仮説思考",
+   "to": "創造の5段階",
+   "label": "工事中",
+   "page": "hypothesis-thinking",
+   "resolved": false,
+   "siteInterface": true
+  },
+  {
+   "kind": "realize",
+   "from": "仮説思考",
+   "to": "段階の受け取られ方",
+   "label": "工事中",
+   "page": "hypothesis-thinking",
+   "resolved": false,
+   "siteInterface": true
+  },
+  {
+   "kind": "assoc",
    "from": "情報処理",
    "to": "デザインパターン",
    "label": "情報処理の型を並べる",
@@ -7221,6 +7690,48 @@
    "to": "段階の受け取られ方",
    "label": "工事中",
    "page": "information-processing",
+   "resolved": false,
+   "siteInterface": true
+  },
+  {
+   "kind": "assoc",
+   "from": "洞察",
+   "to": "AI 壁打ち",
+   "label": "重ねた面から一点を指す",
+   "page": "insight",
+   "resolved": false
+  },
+  {
+   "kind": "assoc",
+   "from": "洞察",
+   "to": "三つの軸で照らす",
+   "label": "遠い三つの面を選んで指す",
+   "page": "insight",
+   "resolved": true
+  },
+  {
+   "kind": "distinct",
+   "from": "洞察",
+   "to": "試行錯誤",
+   "label": "全体の構造から解決が現れる",
+   "page": "insight",
+   "resolved": false
+  },
+  {
+   "kind": "realize",
+   "from": "洞察",
+   "to": "創造の5段階",
+   "label": "保留",
+   "page": "insight",
+   "resolved": false,
+   "siteInterface": true
+  },
+  {
+   "kind": "realize",
+   "from": "洞察",
+   "to": "段階の受け取られ方",
+   "label": "工事中",
+   "page": "insight",
    "resolved": false,
    "siteInterface": true
   },
@@ -7291,10 +7802,10 @@
   {
    "kind": "adapts",
    "from": "intrinsic-motivation-misreadings",
-   "to": "page:love-driven-dev",
+   "to": "Love駆動開発",
    "label": "誤解を、欠けの駆動で解く",
    "page": "intrinsic-motivation-misreadings",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "general",
@@ -7307,10 +7818,10 @@
   {
    "kind": "assoc",
    "from": "内発的動機",
-   "to": "心理防衛機制",
+   "to": "心理的防衛機制",
    "label": "駆動がどの向きへ流れるかに関わる",
    "page": "intrinsic-motivation",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "distinct",
@@ -7384,7 +7895,8 @@
    "to": "人間関係のスキル",
    "label": "知識の伝わりに要る力",
    "page": "knowledge-trust",
-   "resolved": false
+   "resolved": false,
+   "toPagePath": "pd/reader/interpersonal-skills.html"
   },
   {
    "kind": "distinct",
@@ -7492,7 +8004,7 @@
    "to": "Love駆動開発",
    "label": "駆動源が分かるまで分からない",
    "page": "kousou",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -7652,10 +8164,42 @@
   {
    "kind": "adapts",
    "from": "business-words",
-   "to": "page:love-driven-dev",
+   "to": "Love駆動開発",
    "label": "心の言葉",
    "page": "business-words",
-   "resolved": false
+   "resolved": true
+  },
+  {
+   "kind": "assoc",
+   "from": "Love駆動開発",
+   "to": "信頼",
+   "label": "生存と並ぶ、もう一つの信号",
+   "page": "love-driven-dev",
+   "resolved": true
+  },
+  {
+   "kind": "assoc",
+   "from": "Love駆動開発",
+   "to": "心理的防衛機制",
+   "label": "心が自分を守るしくみ",
+   "page": "love-driven-dev",
+   "resolved": true
+  },
+  {
+   "kind": "assoc",
+   "from": "Love駆動開発",
+   "to": "自我の発達段階",
+   "label": "何が脅威に見えるかが変わる",
+   "page": "love-driven-dev",
+   "resolved": true
+  },
+  {
+   "kind": "assoc",
+   "from": "Love駆動開発",
+   "to": "心理的安全性",
+   "label": "崩れなさが場に提供する",
+   "page": "love-driven-dev",
+   "resolved": true
   },
   {
    "kind": "realize",
@@ -8068,10 +8612,10 @@
   {
    "kind": "adapts",
    "from": "mintzberg-schools",
-   "to": "page:love-driven-dev",
+   "to": "Love駆動開発",
    "label": "三つの切り口",
    "page": "mintzberg-schools",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "adapts",
@@ -8127,7 +8671,8 @@
    "to": "創造の5段階",
    "label": "縁と渦を読む",
    "page": "nondual",
-   "resolved": false
+   "resolved": false,
+   "toPagePath": "cs/reader/five-stages.html"
   },
   {
    "kind": "assoc",
@@ -8212,10 +8757,10 @@
   {
    "kind": "assoc",
    "from": "プロジェクトマネジメント",
-   "to": "発達の段階",
+   "to": "自我の発達段階",
    "label": "語の受け取られ方が違う",
    "page": "project-management",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -8325,7 +8870,7 @@
    "to": "love-driven-dev",
    "label": "",
    "page": "psyche-effectuation",
-   "resolved": false,
+   "resolved": true,
    "toPage": true
   },
   {
@@ -8619,15 +9164,6 @@
   {
    "kind": "use",
    "from": "エフェクチュエーション.レモネード()",
-   "to": "creative-thinking",
-   "label": "",
-   "page": "psyche-effectuation",
-   "resolved": true,
-   "toPage": true
-  },
-  {
-   "kind": "use",
-   "from": "エフェクチュエーション.レモネード()",
    "to": "emotional-processing",
    "label": "",
    "page": "psyche-effectuation",
@@ -8638,6 +9174,15 @@
    "kind": "use",
    "from": "エフェクチュエーション.レモネード()",
    "to": "fear-stages-use",
+   "label": "",
+   "page": "psyche-effectuation",
+   "resolved": true,
+   "toPage": true
+  },
+  {
+   "kind": "use",
+   "from": "エフェクチュエーション.レモネード()",
+   "to": "hypothesis-thinking",
    "label": "",
    "page": "psyche-effectuation",
    "resolved": true,
@@ -9040,7 +9585,7 @@
    "to": "Love駆動開発",
    "label": "修行の一つめの側に置く",
    "page": "shikan",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -9328,7 +9873,8 @@
    "to": "能力",
    "label": "テストで測る力はその一部",
    "page": "soft-skills",
-   "resolved": false
+   "resolved": false,
+   "toPagePath": "pd/reader/abilities.html"
   },
   {
    "kind": "assoc",
@@ -9402,7 +9948,8 @@
    "to": "このサイトのページの種類",
    "label": "三つの側を見方として並べる",
    "page": "three-axes",
-   "resolved": false
+   "resolved": false,
+   "toPagePath": "pd/reader/site-architecture.html"
   },
   {
    "kind": "distinct",
@@ -9462,7 +10009,7 @@
    "to": "Love駆動開発",
    "label": "生存と並ぶ、もう一つの信号",
    "page": "trust",
-   "resolved": false
+   "resolved": true
   },
   {
    "kind": "assoc",
@@ -9648,7 +10195,8 @@
    "to": "脆弱性から、全体を知る",
    "label": "壊れやすい所から全体の形を知る",
    "page": "vulnerability",
-   "resolved": false
+   "resolved": false,
+   "toPagePath": "pd/reader/via-vulnerability.html"
   },
   {
    "kind": "realize",
@@ -9860,6 +10408,7 @@
    "general:認知の降伏"
   ],
   "AI 壁打ち": [
+   "assoc:洞察",
    "assoc:三つの軸で照らす"
   ],
   "Becoming": [
@@ -9876,23 +10425,6 @@
   ],
   "Doing": [
    "distinct:Falling"
-  ],
-  "Love駆動開発": [
-   "assoc:安心",
-   "assoc:美",
-   "assoc:創造的思考",
-   "assoc:意思決定",
-   "assoc:デザイン",
-   "assoc:エフェクチュエーション",
-   "assoc:感情処理",
-   "assoc:Falling",
-   "assoc:赦しと救い",
-   "assoc:重力の井戸",
-   "assoc:般若心経",
-   "assoc:抱持",
-   "assoc:構想",
-   "assoc:止観",
-   "assoc:信頼"
   ],
   "One Taste": [
    "assoc:目撃者"
@@ -9937,11 +10469,17 @@
   "ブラックホール": [
    "distinct:重力の井戸"
   ],
+  "プロジェクトの進め方をデザインする": [
+   "assoc:アジャイル"
+  ],
   "プロジェクトデザイン": [
    "assoc:デザイン"
   ],
   "プロジェクトデザイン概論": [
    "assoc:プロジェクトマネジメント"
+  ],
+  "プロジェクト手法の適用条件": [
+   "assoc:アジャイル"
   ],
   "ヘドニックな幸福": [
    "distinct:心理的ウェルビーイング"
@@ -9958,6 +10496,9 @@
   "リビドーの発達段階": [
    "distinct:自我の発達段階"
   ],
+  "一つの手法": [
+   "distinct:アジャイル"
+  ],
   "交換記憶": [
    "assoc:知への信頼"
   ],
@@ -9966,9 +10507,6 @@
   ],
   "他者視点取得": [
    "distinct:メタ認知"
-  ],
-  "仮説思考": [
-   "assoc:創造的思考"
   ],
   "信仰": [
    "distinct:信頼"
@@ -9983,7 +10521,7 @@
    "distinct:中動"
   ],
   "創る人の駆動源": [
-   "distinct:創造的思考"
+   "distinct:仮説思考"
   ],
   "創発的戦略": [
    "distinct:計画"
@@ -10037,9 +10575,6 @@
    "assoc:感情処理",
    "assoc:共感",
    "assoc:三つの軸で照らす"
-  ],
-  "心理防衛機制": [
-   "assoc:内発的動機"
   ],
   "思いやり": [
    "distinct:共感"
@@ -10132,15 +10667,14 @@
   "理解": [
    "distinct:美"
   ],
-  "発達の段階": [
-   "assoc:感情",
-   "assoc:プロジェクトマネジメント"
-  ],
   "研究での感情処理": [
    "distinct:感情処理"
   ],
   "社会的影響力": [
    "distinct:リーダーシップ"
+  ],
+  "竹内と野中の 1986 年の論文": [
+   "assoc:アジャイル"
   ],
   "美駆動思考": [
    "assoc:美"
@@ -10183,6 +10717,9 @@
   ],
   "証拠金の借り入れ": [
    "distinct:負債"
+  ],
+  "試行錯誤": [
+   "distinct:洞察"
   ],
   "認知のオフロード": [
    "distinct:認知の降伏"

@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「感情」
 - 性質（属性）：「関わるもの」「種類の起こり」「研究の語」「意識の外」「力動」
-- つながり（関連）：「発達の段階」「感情処理」「メタ認知」
+- つながり（関連）：「自我の発達段階」「感情処理」「メタ認知」
 - 制約：「日常の語と研究の語を同じと読まない」「見方どうしが同じ意味を説くと読まない」
 - 下位の組（言い方）：「デカルト」「ダーウィン」「ジェームズとランゲ」「ヴント」「キャノン」「シャクターとシンガー」「基本の感情」「評価理論」「文化と感情」「ラッセル」「バレット」「ダマシオ」「セス」「アドルフスとルドゥー」「武藤と白井」
 - 読み取り元：ページに置いた class の印
@@ -30,7 +30,7 @@
 <text x="410.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">意識の外：過程の一部は意識されずに進む</text>
 <text x="410.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">力動：何に押されて次の動きに移るか</text>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">発達の段階</text>
+<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">感情を対象として見られるか</text>
 <polyline points="270,73.0 392.0,124" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
