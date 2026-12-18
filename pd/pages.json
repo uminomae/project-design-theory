@@ -805,7 +805,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "beta",
-   "version": "1.048",
+   "version": "1.049",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/shelf-ai-collab.html"
@@ -2426,7 +2426,7 @@
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html"
@@ -4372,7 +4372,7 @@
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "status": "beta",
-   "version": "1.065",
+   "version": "1.066",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
