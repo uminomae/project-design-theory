@@ -1211,7 +1211,7 @@
       ],
       "status": "live",
       "image": "../assets/img/concept-creative-thinking-definition.svg",
-      "alt": "「創造的思考」の箱に、働き・向かう先・生まれる過程・仕事のスキル・二つの思考・四つの段階・駆動源の面の属性があります。美・仮説思考・Love駆動開発へのつながり、創る人の駆動源との区別の線、思いつく瞬間だけ・いつも実る・押す面と引く面・スキルが身につく・定義が一つに決まっている、と読まない五つの制約の注が付きます。下には、ギルフォード・トーランス・アマビール・ボーデン・心理学辞典・日本の事典・世界経済フォーラム・PISA の言い方が並ぶ下位の組があります。",
+      "alt": "「創造的思考」の箱に、働き・向かう先・生まれる過程・仕事のスキル・二つの思考・四つの段階の属性があります。仮説思考・美・Love駆動開発へのつながりの線と、思いつく瞬間だけ・取り組まない段がいつも実る・定義が一つに決まっている、と読まない三つの制約の注が付きます。下には、ギルフォード・トーランス・アマビール・ボーデン・心理学辞典・日本の事典・世界経済フォーラム・PISA の言い方が並ぶ下位の組があります。",
       "caption": "創造的思考を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
@@ -1220,6 +1220,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "創造的思考のクラス図"
+    },
+    {
+      "id": "hypothesis-thinking-definition",
+      "page": "hypothesis-thinking",
+      "anchor": "READER-hypothesis-thinking.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "仮説思考を一つのクラスとして、性質・下位の言い方・つながり・区別で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-hypothesis-thinking.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-hypothesis-thinking-definition.svg",
+      "alt": "「仮説思考」の箱に、働きと駆動源の面の属性があります。創造的思考・Love駆動開発へのつながりの線と、創る人の駆動源との区別の線、生み出す推論・確かめる方法・仕事の進め方のどれか一つに決まっている、と読まない制約の注が付きます。下には、ヒューウェル・パース・デューイ・哲学百科事典・心理学辞典・日本の事典・内田和成・人事の用語集の言い方が並ぶ下位の組があります。",
+      "caption": "仮説思考を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-18",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "仮説思考のクラス図"
     },
     {
       "id": "decision-making-definition",
