@@ -13,7 +13,7 @@
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>🚧 工事中</p>
 </div>
-<!--UML:class 時間 | abstract-->
+<!--UML:class 時間-->
 
 <!--FIGURE:time-definition-->
 

@@ -2,7 +2,7 @@
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
-- クラス：「デザイン」（抽象）
+- クラス：「デザイン」
 - 性質（属性）：「向かう先」「働き」「配慮」「二つの意味」「見た目の形」
 - つながり（関連）：「計画」「構想」「Love駆動開発」「プロジェクトデザイン」
 - 区別するもの：「デザイン思考」
@@ -17,11 +17,10 @@
 <p class="fig-title"><b>デザインのクラス図</b> <a class="info-i" href="#fig-design-definition-props" aria-label="デザインのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-design-definition" data-zoom data-zoom-title="デザインのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="デザインのクラス図。デザインは一般の語そのもの（抽象）。性質は五つ：まだ無いものに向かう。発想し、姿と道筋を構想する。先々まで、多くの面に配慮して決める。意匠と計画が、一つの語に入る。見た目の形は、決めていく働きが表に現れた一面。下位の言い方は、辞書・語の来歴・デザインの研究・このサイトの一旦の定義（強めて描く）。計画・構想・Love駆動開発・プロジェクトデザインにつながり、デザイン思考（文脈で別のものを指す）とは区別する。創造の5段階への当てはめは保留。制約は二つ：デザインを見た目の形だけと読まない、段取りのパッケージだけと読まない。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 748" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="デザインのクラス図。デザインは一般の語そのもの。性質は五つ：まだ無いものに向かう。発想し、姿と道筋を構想する。先々まで、多くの面に配慮して決める。意匠と計画が、一つの語に入る。見た目の形は、決めていく働きが表に現れた一面。下位の言い方は、辞書・語の来歴・デザインの研究・このサイトの一旦の定義（強めて描く）。計画・構想・Love駆動開発・プロジェクトデザインにつながり、デザイン思考（文脈で別のものを指す）とは区別する。創造の5段階への当てはめは保留。制約は二つ：デザインを見た目の形だけと読まない、段取りのパッケージだけと読まない。">
 <rect width="1200" height="748" fill="#ffffff"/>
 <rect x="373.0" y="110" width="454" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="132" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
-<text x="600" y="164" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">デザイン</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">デザイン</text>
 <rect x="373.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="448.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="448.0,70 448.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M440.0,94.0 L448.0,110 L456.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>

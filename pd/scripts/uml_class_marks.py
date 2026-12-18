@@ -4,7 +4,7 @@
 印は一行の HTML の注で、組み立て（concept_pages_markup）がページから消す。
 
 - <!--UML:class 名前-->：このページが形にする Class（«manifest»）。ページに一つ。
-  <!--UML:class 名前 | abstract-->：一般の語そのものを形にする（標準ライブラリのページ）。名を斜体にし {abstract} を添える。
+  抽象（| abstract）は付けない（設計書 §8.5 の「種類と形」・2026-12-18）。
 - <!--UML:general 一般の語 | 読み-->：Generalization。この Class は、何の一種か。
 - <!--UML:attr 名 | 中身 | 種類-->：属性。種類（任意）は «» に入れて添える（たとえば、教科書の事実・模式図の約束・たとえ）。
 - <!--UML:assoc 相手 | 中身-->：Association。サイトの論の、ほかの Class とのつながり。
@@ -29,7 +29,7 @@ MARK = re.compile(r"<!--UML:([a-z]+) (.*?)-->")
 NEAR = re.compile(r"<!--\s*uml\s*[:：]\s*[^\s>]*", re.I)
 STRICT_HEAD = re.compile(r"<!--UML:[a-z]+ ")
 # 種類ごとの、| で区切る欄の数の最小と最大（設計書 §8.5 の印の一覧。scripts/check-uml-marks.py もここを引く）
-FIELDS = {"class": (1, 2), "general": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
+FIELDS = {"class": (1, 1), "general": (1, 2), "attr": (2, 3), "assoc": (1, 2), "distinct": (1, 2),
           "constraint": (1, 1), "genset": (2, 3), "instance": (2, 3),
           "operations": (1, 1),  # やり方のページの印（§8.6）
           "interface": (1, 1), "tests": (1, 2), "instances": (1, 2), "slot": (1, 1)}  # アダプタ・テストコード・記録（§8.7）
@@ -74,7 +74,6 @@ def parse(md):
             if m["class"]:
                 raise ValueError("<!--UML:class …--> がページに二つある")
             m["class"] = parts[0]
-            m["abstract"] = len(parts) > 1 and parts[1] == "abstract"
         elif kind == "constraint":
             m["constraint"].append(parts[0])
         elif kind == "attr":
@@ -170,11 +169,7 @@ def draw(m):
         top = max(top, 40 + nleft * 60 / 2 - ch / 2)
     out.append(box(cx - cw / 2, top, cw, ch, fill="#eef0f7", stroke=NAVY, sw=3))
     # «manifest» は箱の頭に書かず、「このページ」から Class への点線の矢に付ける（判断 j6・2026-12-18。下の右の列で描く）
-    if m.get("abstract"):
-        out.append(text(cx, top + 22, "{abstract}", 14, fill=MID))
-        out.append(f'<text x="{cx}" y="{top + 54}" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="{INK}">{esc(m["class"])}</text>')
-    else:
-        out.append(text(cx, top + 44, m["class"], 26, weight="700"))
+    out.append(text(cx, top + 44, m["class"], 26, weight="700"))
     # このページ（成果物）が Class を形にする：「このページ」の箱から、箱の上の辺へ «manifest» の点線の矢（判断 j6・2026-12-18）。
     # 置くのは Class の箱の左上。上の一般の語の箱と汎化の矢より左、左の列からの線より右で、どの図でも空いている
     px = cx - cw / 2

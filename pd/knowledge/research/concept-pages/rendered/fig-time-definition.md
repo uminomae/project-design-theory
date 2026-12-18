@@ -2,7 +2,7 @@
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
-- クラス：「時間」（抽象）
+- クラス：「時間」
 - 性質（属性）：「向き」「素朴な見方」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
@@ -13,11 +13,10 @@
 <p class="fig-title"><b>時間のクラス図</b> <a class="info-i" href="#fig-time-definition-props" aria-label="時間のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-time-definition" data-zoom data-zoom-title="時間のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「時間」を一つの抽象のクラスとして描き、向きの二つの基準と、一方向に流れる素朴な見方の二つの属性を添えた図。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「時間」を一つのクラスとして描き、向きの二つの基準と、一方向に流れる素朴な見方の二つの属性を添えた図。">
 <rect width="1200" height="326" fill="#ffffff"/>
 <rect x="410.0" y="110" width="380" height="146" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="132" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
-<text x="600" y="164" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">時間</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">時間</text>
 <rect x="410.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="485.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="485.0,70 485.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,94.0 L485.0,110 L493.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>

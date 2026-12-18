@@ -2,7 +2,7 @@
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
-- クラス：「不安」（抽象）
+- クラス：「不安」
 - 性質（属性）：「湧く所」「向ける先」「書かれ方」
 - つながり（関連）：「解離（新田）」「心理的防衛機制」「心理的安全性」「自我の発達段階」
 - 区別するもの：「恐怖」
@@ -16,11 +16,10 @@
 <p class="fig-title"><b>不安のクラス図</b> <a class="info-i" href="#fig-anxiety-definition-props" aria-label="不安のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-anxiety-definition" data-zoom data-zoom-title="不安のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の不安の箱（湧く所・向ける先・書かれ方）があり、下に言い方の下位（新田・フロイト・メイ・キルケゴール・森田・ボウルビィ・脳と行動の研究・このサイトの一旦の定義を強める）、横に恐怖との区別と、解離（新田）・心理的防衛機制・心理的安全性・自我の発達段階への関連、五つの制約の注が付きます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に不安の箱（湧く所・向ける先・書かれ方）があり、下に言い方の下位（新田・フロイト・メイ・キルケゴール・森田・ボウルビィ・脳と行動の研究・このサイトの一旦の定義を強める）、横に恐怖との区別と、解離（新田）・心理的防衛機制・心理的安全性・自我の発達段階への関連、五つの制約の注が付きます。">
 <rect width="1200" height="880" fill="#ffffff"/>
 <rect x="410.0" y="110" width="380" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="132" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
-<text x="600" y="164" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">不安</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">不安</text>
 <rect x="410.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="485.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="485.0,70 485.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,94.0 L485.0,110 L493.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>

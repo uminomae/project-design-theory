@@ -2,7 +2,7 @@
 
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
-- クラス：「プロジェクトマネジメント」（抽象）
+- クラス：「プロジェクトマネジメント」
 - 性質（属性）：「対象」「当てるもの」「届く先」「見ていく面」「進め方」「進め方の型」
 - つながり（関連）：「発達の段階」「プロジェクトデザイン概論」
 - 区別するもの：「日々のマネジメント」
@@ -16,11 +16,10 @@
 <p class="fig-title"><b>プロジェクトマネジメントのクラス図</b> <a class="info-i" href="#fig-project-management-definition-props" aria-label="プロジェクトマネジメントのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-project-management-definition" data-zoom data-zoom-title="プロジェクトマネジメントのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「プロジェクトマネジメント」（対象・当てるもの・届く先・見ていく面・進め方・進め方の型）があり、下位の分け方として PMI・APM・AXELOS・P2M とこのサイトの一旦の定義（強めて描く）が並びます。日々のマネジメントとの区別の線、発達の段階とプロジェクトデザイン概論とのつながりの線、二つの制約の注があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に Class「プロジェクトマネジメント」（対象・当てるもの・届く先・見ていく面・進め方・進め方の型）があり、下位の分け方として PMI・APM・AXELOS・P2M とこのサイトの一旦の定義（強めて描く）が並びます。日々のマネジメントとの区別の線、発達の段階とプロジェクトデザイン概論とのつながりの線、二つの制約の注があります。">
 <rect width="1200" height="760" fill="#ffffff"/>
 <rect x="373.0" y="110" width="454" height="282" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text x="600" y="132" font-size="14" text-anchor="middle" fill="#334155">{abstract}</text>
-<text x="600" y="164" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">プロジェクトマネジメント</text>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">プロジェクトマネジメント</text>
 <rect x="373.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="448.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="448.0,70 448.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M440.0,94.0 L448.0,110 L456.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
