@@ -20,11 +20,28 @@
       "Bash(git commit --no-verify*)",
       "Bash(git commit * --no-verify*)",
       "Bash(git commit -n *)",
-      "Bash(gh pr merge*)"
+      "Bash(gh pr merge*)",
+      "Bash(git stash drop *)",
+      "Bash(git restore *)",
+      "Bash(gh api *merge*)",
+      "Edit(/.claude/hooks/**)",
+      "Edit(/.claude/settings*.json)",
+      "Edit(/scripts/check.sh)"
     ]
   },
   "hooks": {
     "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/session-start.sh\"",
+            "timeout": 60,
+            "statusMessage": "Session digest and develop sync..."
+          }
+        ]
+      },
       {
         "hooks": [
           {
@@ -90,6 +107,11 @@
             "type": "command",
             "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard-reply-language.sh\"",
             "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/stop-quick-check.sh\"",
+            "timeout": 60
           }
         ]
       }
@@ -139,8 +161,9 @@
       "bash scripts/sync-develop.sh",
       "bash scripts/publish-main.sh",
       "bash scripts/publish-main.sh *",
-      "gh",
-      "gh *"
+      "gh issue *",
+      "gh api *",
+      "gh auth status"
     ]
   }
 }

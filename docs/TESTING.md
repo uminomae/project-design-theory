@@ -10,7 +10,7 @@
 
 1. 白黒がつくものは機械で見て、develop と main に入れるたびに回す。今までの `ci.yml`・`test.yml`・config の整合のテストがこれに当たる。
 2. 判断が要るものは、機械は候補を挙げるだけにして、一つずつ見る。言い訳の地の文や帰属の形の監査がこれに当たる。判定は、Claude が見て、迷うものを pjdhiro に聞く。
-3. 見た目と動きは画面で確かめる。今までは E2E のランナーや Claude in Chrome で見ていた。今は、本体の checkout を常駐させた http://localhost:3001/ を、アプリのブラウザで開いて見る（CLAUDE.md の「Git」）。
+3. 見た目と動きは画面で確かめる。今までは E2E のランナーや Claude in Chrome で見ていた。今は、本体の checkout を常駐させた http://localhost:3001/ を、アプリのブラウザで開いて見る（芯 `docs/rules/core.md` の 7）。
 4. 道具立ては小さくする。エージェントの種類・段階の名前・通知の仕組みは、今の進め方（セッションと、セッションの記録）で足りるなら作らない。
 
 ## 今あるもの
@@ -93,6 +93,9 @@ const { run } = await import('../src/page-check.js'); await run();
 - `.claude/hooks/guard-large-output.sh`（大きな出力・型 K の K4・2026-12-16）：Bash の出力が 30,000 字を超えると、道具の返事は頭の約 2KB の見本だけになる。PreToolUse で、パイプ・リダイレクトに続かない `cat` が合わせて 30,000 バイトを超えるファイルを読むなら止め、Read の offset・limit で分けて読むよう返す。PostToolUse で、出力が 30,000 字を超えたら、見えているのは見本だけと知らせる（止めない）。試し：`bash scripts/test-guard-large-output.sh`。
 - `.claude/hooks/core-after-compact.sh`（2026-12-16）：自動の要約から再開したとき（SessionStart の compact）、毎回読む芯 `docs/rules/core.md` を文脈に入れ直す。読んだ規約が要約で落ち、再開した直後に再発した例があった（規約の見直しの手順 1）。芯が知らせの大きさ（約 10,000 字）を超えるときは、Read で読み直すよう知らせる。試し：`bash scripts/test-core-after-compact.sh`。
 - hook は、セッションを始めたときの `.claude/settings.json` で動く。足した hook は、足したあとに始めたセッションから効く（2026-12-16 に、足したセッションの中で 80KB の規約を `cat` しても止まらなかった）。
+- `.claude/hooks/session-start.sh`（始めの手順・2026-12-18）：セッションを始めたとき（SessionStart の startup）、`session-digest.sh` の要点（7,000 字まで）を出し、worktree なら `sync-develop.sh` で develop に揃える。hook はサンドボックスの外で動くので fetch も通る。揃わなければそう書き、手で回すよう添える。いつも 0 で終わる。試し：`bash scripts/test-session-start.sh`。
+- `.claude/hooks/stop-quick-check.sh`（終わる前の速い検査・2026-12-18）：Stop で、作業ツリーの変更か origin/develop に無い commit があるときだけ、数秒で済む検査（芯の字数・公開の HTML の残り・JSON-LD・ナレッジタイプの印と帯・発言の出どころの印・今までの repo への参照・公開の注記）と、触った *.sh・*.js・*.json・*.py の構文を見る。落ちたら 2 で終わらせず直させる。二度目は止めない。check.sh の全部（手元で一分ほど。大半は読み物の版番号）は CI と skill `publish` が回す。試し：`bash scripts/test-stop-quick-check.sh`。
+- hook・settings・`scripts/check.sh` は、Claude が Edit で書き換えられない（settings の deny・2026-12-18）。直すときは pjdhiro が deny を外す。
 - `.claude/hooks/content-compile.sh`：公開ページが読む Markdown を書き換えたら、wiki のリンク入りの版を作り直す。pd・cs・ks・as の正本を直したら、それを出典にする wiki のページを Claude に知らせる（`pd/scripts/wiki-stale-check.mjs`・2026-11-10）。知らされたページは、その作業では作り直さず、週に一度まとめて作り直す（`.claude/skills/wiki-compile/SKILL.md`「週の作り直し」・2026-11-24）。hook は本体の checkout（`~/dev/pd/project-design-theory`）の版が動く。worktree で hook を直したときは、develop に取り込んでから効く（2026-11-10 に確かめた）。
 - wiki の週の作り直し：週に一度、週のまとめのレビューの司令塔が `node pd/scripts/wiki-stale-check.mjs --weekly --log <記録の名前>` を走らせ（並べた分に、本体の `.cache/wiki-order.json` で出した印を付け、24 時間のうちにほかのセッションが同じものを出さない。#130）、古いページと、出典ノートがあるのに出典ページが無い原典があれば、別のセッションに作り直しを出す（`.claude/skills/wiki-compile/SKILL.md`「週の作り直し」）。古いページは、出典が `compiled` 日より後に変わったものと、同じ日にページの最後の commit より後に変わったもの（2026-11-11 から。`compiled` が日付だけで、作り直したあとの同じ日の直しを拾えなかった）。週のあいだは、`.claude/hooks/wiki-session-start.sh`（SessionStart）と `scripts/session-digest.sh` の終わりが古いページの数を一行で出す（2026-11-24 に決めた。2026-11-10 から 11-24 までは、区切るたびに出していた）。
 - launchd（`com.uminomae.project-design-theory`）：本体の checkout を `scripts/serve.sh` で 3001 に常駐させる。fswatch があれば、`pd/wiki/` が変わると wiki を組み直す（今までの `wiki-build.sh` の役目）。

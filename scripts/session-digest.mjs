@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // セッションの記録（本体の .cache/session/log-YYYYMMDD-*.md）の要点を出す。
-// 呼び出しは scripts/session-digest.sh から（CLAUDE.md「セッションの記録」）。
+// 呼び出しは scripts/session-digest.sh から（docs/rules/session.md「セッションの記録」）。
 //
 // 既定（引数なし）：その日と前の日の記録を、一つにつき「ファイル名・題・## 要点 の頭の数行」だけ出す。
 //   - 選び方は、名前の日付か、更新した日のどちらかがその二日に当たるもの
