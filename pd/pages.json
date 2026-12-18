@@ -3059,7 +3059,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "status": "draft",
-   "version": "1.070",
+   "version": "1.071",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -3928,7 +3928,7 @@
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "status": "draft",
-   "version": "1.047",
+   "version": "1.048",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -5030,7 +5030,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.073",
+   "version": "1.074",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -5057,7 +5057,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -5083,7 +5083,7 @@
    "knowledgePlace": "docs",
    "authorship": "claude-own",
    "status": "draft",
-   "version": "1.017",
+   "version": "1.018",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
