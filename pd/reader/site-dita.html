@@ -54,7 +54,7 @@
     <meta name="twitter:title" content="DITA で見る：一枚の中身の型">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-16">
-    <meta property="article:modified_time" content="2026-12-18">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -74,7 +74,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/site-dita.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-16",
-          "dateModified": "2026-12-18",
+          "dateModified": "2026-12-19",
                     "about": [{"@type": "Thing", "name": "DITA で見る：一枚の中身の型"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "サイトの作り手。見方を立て、採否を判定する"},
@@ -98,13 +98,13 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>図と表は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2026-12-18<br>
+                <b>図と表は AI（Claude Opus 5.5 ほか）が書いています。</b>最終更新：2026-12-19<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/READER-site-dita.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>DITA で見る：一枚の中身の型 <span class="reader-version" data-reader-version="1.032" title="版。直すたびに 0.001 上がります">ver. 1.032</span></h1>
+                <h1>DITA で見る：一枚の中身の型 <span class="reader-version" data-reader-version="1.033" title="版。直すたびに 0.001 上がります">ver. 1.033</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="sdita-gist"><span class="reader-lead__label">ざっくりいうと</span>
@@ -219,6 +219,11 @@
 <div><p>仕様の足し方（概念ページの「<a href="dita.html#型を足す決まり">型を足す決まり</a>」）に従い、このサイトでは次の二つを決めました。</p><ul><li>このサイトで足す型は、頭に <code>pd</code> を付け、名は英語にします。</li><li>切り出すのは、同じ部分を持つページが何枚もある群です。一、二枚の群は元の型に残し、concept・reference などの元の型は、どの足した型にも当たらない残り（その他）として使います。動く部分（object）が本文の主になるページも、同じに数えます。答えると結果が出る仕掛け（1 枚）は task、動かせる模型が主のページ（2 枚）は concept のまま残しています。</li></ul></div>
 
 <p class="reader-lead"><span class="reader-lead__label">この章の答え</span>このサイトの一枚を、型を持つ topic をいくつか束ねて出したものと読みました。DITA の元の型から、このサイト向けの型を十一、特殊化で足しました。どれにも当たらないページは、元の concept と reference のまま残しています。</p>
+
+</div></details><details class="sec" id="収まらない所" open><summary><h2 class="sec-h2">収まらない所</h2></summary><div class="secbody">
+
+
+<div><p>DITA の語のままでは、このサイトの次の所が収まりません。</p><ul><li>DITA の topic は XML の文書で、どこに何を書くかを要素の決まりで縛ります。このサイトのページは HTML のままで、DITA の XML には書き換えていません。型は head の印に書いた名で、要素の決まりで確かめたものではありません。</li><li>一枚のページは、語の説明と問いの探りのように、いくつもの形を持つことがよくあります。主の型を一つ選び、ほかは内側の topic として書いています。主の型だけで、一枚の全部を言えたことにはしません。</li><li>troubleshooting のように、基準に置いても当たるページが無い型があります。逆に、どの足した型にも当たらないページは、元の型のまま「その他」に残ります。</li></ul></div>
 
 </div></details><details class="sec" id="判断の基準"><summary><h2 class="sec-h2">判断の基準</h2></summary><div class="secbody">
 <div><p>一枚ごとに、下の基準を全部当て、当たる型をすべて書き出します。二つ以上に当たれば、量だけで決めず、ページの冒頭の問いと答えがどの形に向いているかで吟味して主の型を一つにし、ほかの形は内側の topic として書きます。吟味しても決まらないものは、迷う例として pjdhiro が決めます。</p></div>
