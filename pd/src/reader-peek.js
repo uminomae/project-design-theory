@@ -451,14 +451,51 @@
     document.body.appendChild(dlg);
     return dlg;
   }
-  function open(fig, btn) {
-    var src = fig.querySelector('img');
-    /* 図の SVG：ボタンの中の印と、SVG の中の SVG は除く */
-    var svgs = src ? [] : Array.prototype.filter.call(fig.querySelectorAll('svg'), function (x) {
-      return !x.closest('button') && !(x.parentElement && x.parentElement.closest('svg'));
+  /* 写しの中の id に接頭を付け、写しの中を指す参照（url(#…)・aria-labelledby などの id の並び・#… の href）も合わせる。
+   * ページに置いた元の図と、拡大の写しとで、id が二重にならないように（2026-12-19）。ページの章への #… は写しの外を指すので、そのまま */
+  var seq = 0;
+  var IDREFS = ['aria-labelledby', 'aria-describedby', 'aria-controls', 'aria-owns', 'aria-flowto', 'aria-details'];
+  function prefixIds(root) {
+    var pre = 'fz' + (++seq) + '-';
+    var map = {};
+    Array.prototype.forEach.call(root.querySelectorAll('[id]'), function (x) {
+      map[x.id] = pre + x.id;
+      x.id = pre + x.id;
     });
+    if (!Object.keys(map).length) return;
+    var url = function (v) {
+      return v.replace(/url\(\s*(['"]?)#([^'")\s]+)\1\s*\)/g, function (m, q, id) { return map[id] ? 'url(#' + map[id] + ')' : m; });
+    };
+    Array.prototype.forEach.call(root.querySelectorAll('*'), function (x) {
+      Array.prototype.forEach.call(x.attributes, function (a) {
+        var v = a.value;
+        var w = v;
+        if (IDREFS.indexOf(a.name) >= 0) {
+          w = v.split(/\s+/).map(function (t) { return map[t] || t; }).join(' ');
+        } else if ((a.localName === 'href') && v.charAt(0) === '#') {
+          if (map[v.slice(1)]) w = '#' + map[v.slice(1)];
+        } else if (v.indexOf('url(') >= 0) {
+          w = url(v);
+        }
+        if (w !== v) x.setAttributeNS(a.namespaceURI, a.name, w);
+      });
+      if (x.localName === 'style' && x.textContent.indexOf('url(') >= 0) x.textContent = url(x.textContent);
+    });
+  }
+  /* 図そのものの img か SVG だけを拾う：題（figcaption）とボタンの中の小さな印、SVG の中の SVG は除く */
+  function own(x) {
+    return !x.closest('button') && !x.closest('figcaption') && !(x.parentElement && x.parentElement.closest('svg'));
+  }
+  function open(fig, btn) {
+    var src = Array.prototype.filter.call(fig.querySelectorAll('img'), function (x) { return own(x); })[0] || null;
+    var svgs = Array.prototype.filter.call(fig.querySelectorAll('svg'), function (x) { return own(x); });
     var svg = svgs[0] || null;
     if (!src && !svg) return;
+    /* img と SVG の両方があれば、先に置かれたほうを開く */
+    if (src && svg) {
+      if (svg.compareDocumentPosition(src) & Node.DOCUMENT_POSITION_FOLLOWING) src = null;
+      else { svgs = []; svg = null; }
+    }
     var d = ensure();
     var img = d.querySelector('.fig-zoom-modal__body img');
     var old = d.querySelector('.fig-zoom-modal__body > svg, .fig-zoom-modal__body > .fig-zoom-modal__many');
@@ -470,6 +507,7 @@
         var c = x.cloneNode(true);
         c.removeAttribute('id');
         c.removeAttribute('style');
+        prefixIds(c);
         if (ZOOM_LINKS === 'off') {
           Array.prototype.forEach.call(c.querySelectorAll('a[href]'), function (y) { y.removeAttribute('href'); y.removeAttribute('aria-label'); });
         }
