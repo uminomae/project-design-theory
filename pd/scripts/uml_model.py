@@ -1,0 +1,190 @@
+"""全ページの UML の印を、一つのモデル（JSON）に集める（試み・2026-12-18・Issue #264 と概念の全体地図）。
+
+設計書 DESIGN-page-kinds.md §8.0 の「一つのモデルを多くの図で見る」の、モデルの側を作る。
+一枚ずつの図は、今の道具（uml_class_marks・uml_practice_marks・uml_form_marks）が描く。ここは、その読み方を
+そのまま使い回し、ページをまたいで重ねるだけで、印の読み方を新しく決めない。
+
+集めるもの：
+- 概念ページ（§8.5）：class・general・attr・assoc・distinct・constraint・genset・instance と、二つの «interface» の実現（CP の印）
+- やり方のページ（§8.6）：operations の持ち主のクラス・操作・«use» と関連の行き先のページ
+- アダプタ・テストコード・記録（§8.7）：interface（約束・操作・満たす見方）・tests（約束・制約・条件・場合）・instances（型・姿）
+- 公開の HTML の head（pd/pages.json）：ナレッジタイプ・アダプタの束ねる約束とつなぐもの
+
+線の行き先は、印に書いた名のまま持つ。クラスの名に一字ずつ合うものだけを「resolved」にし、近い名を寄せない
+（「発達の段階」と「自我の発達段階」を同じとしない）。合わない名は、外の名（このサイトにクラスの無い語）として残す。
+
+使い方：python3 -I pd/scripts/uml_model.py [出力の json]
+  既定の出力は pd/knowledge/research/uml-map/uml-model.json
+"""
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent.parent
+PD = REPO / "pd"
+sys.path.insert(0, str(PD / "scripts"))
+import uml_class_marks  # noqa: E402
+import uml_form_marks  # noqa: E402
+import uml_practice_marks  # noqa: E402
+
+OUT = PD / "knowledge/research/uml-map/uml-model.json"
+BASE = "https://uminomae.github.io/project-design-theory/"
+
+
+def md_files():
+    out = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "pd/knowledge"],
+                         cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
+    return sorted(REPO / p for p in out if Path(p).name.startswith("READER-") and p.endswith(".md"))
+
+
+def page_meta():
+    """pd/pages.json から、reader のページの名 → ナレッジタイプ・題・アダプタの束"""
+    d = json.loads((PD / "pages.json").read_text(encoding="utf-8"))
+    out = {}
+    for p in d["pages"]:
+        m = re.fullmatch(r"pd/reader/([a-z0-9-]+)\.html", p.get("path", ""))
+        if m:
+            out[m.group(1)] = p
+    return out
+
+
+def slug(p):
+    return p.name.removeprefix("READER-").removesuffix(".md")
+
+
+def main(out=OUT):
+    meta = page_meta()
+    pages, errs = [], []
+    for p in md_files():
+        md = p.read_text(encoding="utf-8")
+        if "<!--UML:" not in md:
+            continue
+        s = slug(p)
+        mp = meta.get(s, {})
+        rec = {"slug": s, "md": str(p.relative_to(REPO)), "live": bool(mp),
+               "url": mp.get("url"), "title": (mp.get("title") or "").split(" | ")[0] or None,
+               "knowledgeType": mp.get("knowledgeType"), "form": []}
+        try:
+            if "<!--UML:class " in md:
+                c = uml_class_marks.parse(md)
+                rec["form"].append("class")
+                rec["class"] = {
+                    "name": c["class"], "abstract": bool(c.get("abstract")),
+                    "general": [{"to": a, "label": b} for a, b in c["general"]],
+                    "attr": [{"name": a, "body": b, "stereo": t} for a, b, t in c["attr"]],
+                    "assoc": [{"to": a, "label": b} for a, b in c["assoc"]],
+                    "distinct": [{"to": a, "label": b} for a, b in c["distinct"]],
+                    "constraint": c["constraint"],
+                    "genset": [{"name": a, "subs": b, "strong": t} for a, b, t in c["genset"]],
+                    "instance": [{"name": a, "slots": b, "stereo": t} for a, b, t in c["instance"]],
+                    "interfaces": [{"name": a, "state": b} for a, b in c["interfaces"]],
+                }
+            if "<!--UML:operations " in md:
+                o = uml_practice_marks.parse(md)
+                rec["form"].append("operations")
+                rec["operations"] = {"owner": o["class"], "titles": o["titles"],
+                                     "ops": [{"name": n, "questions": k, "use": sorted(ln["use"]), "assoc": sorted(ln["assoc"])}
+                                             for n, k, ln in o["ops"]]}
+            if "<!--UML:interface " in md:
+                a = uml_form_marks.interface(md)
+                rec["form"].append("interface")
+                rec["interface"] = {"name": a["name"], "ops": a["ops"], "realizations": a["realizations"]}
+            if "<!--UML:tests " in md:
+                t = uml_form_marks.tests(md)
+                rec["form"].append("tests")
+                rec["tests"] = {"name": t["name"], "constraint": t["constraint"], "conditions": t["conditions"], "cases": t["cases"]}
+            if "<!--UML:instances " in md:
+                r = uml_form_marks.instances(md)
+                rec["form"].append("instances")
+                rec["instances"] = {"type": r["name"], "order": r.get("order") or "時の順",
+                                    "items": [{"name": n, "slots": [list(x) for x in sl]} for n, sl in r["instances"]]}
+        except ValueError as e:
+            errs.append(f"{rec['md']}：{e}")
+            continue
+        if isinstance(mp.get("adapts"), dict):
+            rec["adapts"] = mp["adapts"]
+        if isinstance(mp.get("itemAdapters"), dict):
+            rec["itemAdapters"] = [{"id": i["id"], "title": i["title"], "hub": i["hub"], "members": i["members"]}
+                                   for i in mp["itemAdapters"].get("items", [])]
+        pages.append(rec)
+
+    classes = {}
+    for r in pages:
+        if "class" in r:
+            classes[r["class"]["name"]] = {"slug": r["slug"], "abstract": r["class"]["abstract"], "knowledgeType": r["knowledgeType"],
+                                           "live": r["live"]}
+    edges = []
+
+    def add(kind, frm, to, label, page):
+        edges.append({"kind": kind, "from": frm, "to": to, "label": label, "page": page, "resolved": to in classes})
+
+    by_slug = {r["slug"]: r for r in pages}
+    for r in pages:
+        c = r.get("class")
+        if c:
+            for g in c["general"]:
+                add("general", c["name"], g["to"], g["label"], r["slug"])
+            for a in c["assoc"]:
+                add("assoc", c["name"], a["to"], a["label"], r["slug"])
+            for d in c["distinct"]:
+                add("distinct", c["name"], d["to"], d["label"], r["slug"])
+            for i in c["interfaces"]:
+                edges.append({"kind": "realize", "from": c["name"], "to": i["name"], "label": i["state"] or "中身", "page": r["slug"],
+                              "resolved": False, "siteInterface": True})
+        o = r.get("operations")
+        if o:
+            for op in o["ops"]:
+                for q in op["use"]:
+                    edges.append({"kind": "use", "from": f'{o["owner"]}.{op["name"]}()', "to": q, "label": "", "page": r["slug"],
+                                  "resolved": q in by_slug, "toPage": True})
+                for q in op["assoc"]:
+                    edges.append({"kind": "op-assoc", "from": f'{o["owner"]}.{op["name"]}()', "to": q, "label": "", "page": r["slug"],
+                                  "resolved": q in by_slug, "toPage": True})
+        a = r.get("interface")
+        if a:
+            for v in a["realizations"]:
+                edges.append({"kind": "realize", "from": v, "to": a["name"], "label": "", "page": r["slug"], "resolved": False})
+        # アダプタの束ねる約束と、つなぐもの（head の印）。公開のページはその名に、クラスを形にするページならクラスの名に寄せる
+        for ad in [r["adapts"]] if r.get("adapts") else []:
+            for mem in ad["members"]:
+                ms = re.fullmatch(re.escape(BASE) + r"reader/([a-z0-9-]+)\.html", mem)
+                to = mem
+                if ms and ms.group(1) in by_slug and "class" in by_slug[ms.group(1)]:
+                    to = by_slug[ms.group(1)]["class"]["name"]
+                elif ms:
+                    to = "page:" + ms.group(1)
+                edges.append({"kind": "adapts", "from": r["slug"], "to": to, "label": ad["hub"], "page": r["slug"],
+                              "resolved": to in classes})
+        t = r.get("tests")
+        if t:
+            edges.append({"kind": "tests", "from": r["slug"], "to": t["name"], "label": t["constraint"], "page": r["slug"],
+                          "resolved": any(x.get("interface", {}).get("name") == t["name"] for x in pages)})
+
+    unresolved = {}
+    for e in edges:
+        if e["kind"] in ("general", "assoc", "distinct") and not e["resolved"]:
+            unresolved.setdefault(e["to"], []).append(f'{e["kind"]}:{e["from"]}')
+    model = {
+        "_about": "全ページの UML の印を一つに集めたモデル。pd/scripts/uml_model.py が正本 md の印から作る。手で直さない。"
+                  "線の行き先は印に書いた名のまま。resolved はクラスの名に一字ずつ合うときだけ真。",
+        "counts": {"pages": len(pages), "classes": len(classes),
+                   "byForm": {f: sum(f in r["form"] for r in pages) for f in ("class", "operations", "interface", "tests", "instances")},
+                   "byEdge": {k: sum(e["kind"] == k for e in edges) for k in sorted({e["kind"] for e in edges})}},
+        "classes": classes,
+        "pages": pages,
+        "edges": edges,
+        "unresolvedNames": dict(sorted(unresolved.items())),
+        "errors": errs,
+    }
+    Path(out).parent.mkdir(parents=True, exist_ok=True)
+    Path(out).write_text(json.dumps(model, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(model["counts"], ensure_ascii=False))
+    for e in errs:
+        print("読めない：", e, file=sys.stderr)
+    return 1 if errs else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else OUT))
