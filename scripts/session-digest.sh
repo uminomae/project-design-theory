@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # セッションの記録（本体の .cache/session/log-YYYYMMDD-*.md）の要点を出す。
-# 作業を始める前に読む（CLAUDE.md「セッションの記録」）。全文は、関わる記録だけを開く。
+# 作業を始める前に読む（docs/rules/session.md「セッションの記録」）。全文は、関わる記録だけを開く。
 #
 # 使い方:
 #   bash scripts/session-digest.sh                 その日と前の日の記録の、題と「## 要点」の頭の数行だけ

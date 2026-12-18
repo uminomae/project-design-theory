@@ -1,0 +1,23 @@
+---
+name: publish
+description: develop を main へ送ってサイトに公開する手順。check.sh・publish-main.sh・公開ページの点検の表・判断待ちのページの名指し・push までを順に回す。「main へ送って」「公開して」「出して」のとき、また作業が済んで確かめも済み、流れで公開が明らかなときに使う。
+---
+
+# main へ送る（公開）
+
+決まりの正本は `docs/rules/git.md`。ここは順番だけを置く。芯の分かれ道 2・3：流れで明らかなら聞かずに送る。聞くのは、判断待ちのページが混ざっているときだけ。
+
+## 手順
+
+1. 自分の直しが develop に入っているかを見る。worktree なら、枝を本体の checkout の develop へ取り込み、push してある（`git.md`）。
+2. `bash scripts/check.sh` を回す。一つでも落ちていたら送らない。落ちたのが自分の直しと関わらない検査でも、送らずに pjdhiro に伝える。時間がかかる（手元で一分ほど）ので、裏で回してよい。
+3. `bash scripts/publish-main.sh develop` を単独の呼び出しで回し、一緒に main へ出る commit を見る。この印が無いと、pre-push が main への push を止める（印は 30 分で切れる）。
+4. 出る commit が触った公開ページを、点検の表（`.claude/skills/public-page-review/SKILL.md`）で通す。
+5. 出る commit に、pjdhiro の判断を待っているページ（新しいページを初めて読者に出すか、を聞いているもの）が混ざっていれば、そのページを名指しで聞く。「出さない」と答えがあったときだけ、`bash scripts/pick-to-main.sh` で自分の commit だけを送る（あとで develop に戻し入れる。`git.md`）。
+6. 混ざっていなければ、`git push origin develop:main` を単独の呼び出しで、サンドボックスの外で回す。終了コードを隠さない。
+7. 送った commit の番号と、出たページを、URL を添えて伝える。
+
+## しないこと
+
+- `--no-verify` で pre-push を飛ばさない（deny が止める）。
+- 送る commit を、手で数えた番号で書かない。直前に `git log -1 --format=%h origin/main` で確かめた番号で書く。
