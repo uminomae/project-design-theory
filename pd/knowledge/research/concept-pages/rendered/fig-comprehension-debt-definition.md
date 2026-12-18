@@ -24,10 +24,7 @@
 <polyline points="381.5,129.0 381.5,169.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M373.5,153.0 L381.5,169.0 L389.5,153.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="391.5" y="153.0" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="306.5" y1="237.0" x2="893.5" y2="237.0" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#二つの負債を同じ問いで並べる" aria-label="性質「問い」の章へ"><title>性質「問い」の章へ</title>
-<rect class="uml-link__hit" x="312.5" y="243.0" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="324.5" y="267.0" font-size="19" text-anchor="start" fill="#0f172a">問い：積もった理解負債は AI で清算されるか</text>
-</a>
+<text x="324.5" y="267.0" font-size="19" text-anchor="start" fill="#0f172a">問い：積もった理解負債は AI で清算されるか</text>
 <text x="324.5" y="301.0" font-size="19" text-anchor="start" fill="#0f172a">今の答え：AI で起きるかもしれない</text>
 <a class="uml-link" href="#理解負債はai-が生んだ新しい差なのか" aria-label="性質「当てる範囲」の章へ"><title>性質「当てる範囲」の章へ</title>
 <rect class="uml-link__hit" x="312.5" y="311.0" width="575" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>

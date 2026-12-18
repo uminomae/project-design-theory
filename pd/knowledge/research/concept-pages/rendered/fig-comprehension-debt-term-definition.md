@@ -33,7 +33,7 @@
 <polyline points="467.0,150 467.0,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M459.0,174.0 L467.0,190 L475.0,174.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="477.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="392.0" y1="258" x2="808.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#理解負債は新しい差なのか" aria-label="性質「差」の章へ"><title>性質「差」の章へ</title>
+<a class="uml-link" href="#理解負債を一旦どう定義するか" aria-label="性質「差」の章へ"><title>性質「差」の章へ</title>
 <rect class="uml-link__hit" x="398.0" y="264" width="404" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="410.0" y="288" font-size="19" text-anchor="start" fill="#0f172a">差：作る速さと理解する速さ</text>
 </a>
