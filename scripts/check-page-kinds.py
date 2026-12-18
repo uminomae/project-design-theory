@@ -270,7 +270,7 @@ def property_notices(paths):
 def dita_errs(paths):
     """DITA の型の印（§6・§11。2026-12-18）。paths は REPO からの相対パス。
     - 種類の外（outside）のページは、型の印を持たない。
-    - ほかのページは、型の印 pd-dita-type（§6 の型のどれか）と根拠の印 pd-dita-note を一つずつ持つ（DITA_PENDING は知らせだけ）。
+    - ほかのページは、型の印 pd-dita-type（§6 の型のどれか）と根拠の印 pd-dita-note（文の頭に決め手：機械・読む・pjdhiro）を一つずつ持つ（DITA_PENDING は知らせだけ）。
     - 英語版（-en.html）は、日本語版と同じ型。
     - 概念ページの台帳（concept-pages.json）で type が concept のページは pdTerm。"""
     sys.path.insert(0, os.path.join(REPO, "pd", "scripts"))
@@ -290,8 +290,8 @@ def dita_errs(paths):
         if len(t) != 1 or t[0] not in TYPE_NAMES:
             errs.append(f"{rel}：DITA の型の印（pd-dita-type）が一つでないか、値が §6 の型の外（{t}）")
             continue
-        if len(n) != 1 or not n[0].strip():
-            errs.append(f"{rel}：DITA の根拠の印（pd-dita-note）が一つでないか、空")
+        if len(n) != 1 or not re.match(r"(機械|読む|pjdhiro)：.", n[0]):
+            errs.append(f"{rel}：DITA の根拠の印（pd-dita-note）が一つでないか、文の頭に決め手（機械・読む・pjdhiro）が無い")
         val[rel] = t[0]
     for rel, v in val.items():
         if rel.endswith("-en.html"):

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 738" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 898" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <rect x="380" y="20" width="440" height="208" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
@@ -8,7 +8,7 @@
 <text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">定義()</text>
 <text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">持つ部分（元の型の中の場所）()</text>
 <text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">見本()</text>
-<path d="M600.0,244 L600.0,646.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M600.0,244 L600.0,806.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <path d="M540.0,326.0 L600.0,326.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="220.0" y="298" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="380.0" y="333" font-size="18" text-anchor="middle" fill="#0f172a">pdGuideMap</text>
@@ -38,7 +38,16 @@
 <text x="380.0" y="653" font-size="18" text-anchor="middle" fill="#0f172a">pdInteractiveModel</text>
 <path d="M660.0,646.0 L600.0,646.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
 <rect x="660.0" y="618" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="820.0" y="653" font-size="18" text-anchor="middle" fill="#0f172a">pdCatalog</text>
+<text x="820.0" y="653" font-size="18" text-anchor="middle" fill="#0f172a">pdSurvey</text>
+<path d="M540.0,726.0 L600.0,726.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="698" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="733" font-size="18" text-anchor="middle" fill="#0f172a">pdExplainer</text>
+<path d="M660.0,726.0 L600.0,726.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="660.0" y="698" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="733" font-size="18" text-anchor="middle" fill="#0f172a">pdCatalog</text>
+<path d="M540.0,806.0 L600.0,806.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="220.0" y="778" width="320" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380.0" y="813" font-size="18" text-anchor="middle" fill="#0f172a">pdFrameworkMap</text>
 <path d="M590.0,244 L600.0,228 L610.0,244 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
-<text x="600.0" y="718" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
+<text x="600.0" y="878" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。左右の箱は、それぞれの見方の章</text>
 </svg>

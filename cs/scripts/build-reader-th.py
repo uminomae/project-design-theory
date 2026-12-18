@@ -253,6 +253,14 @@ def build(src: Path, out: Path) -> None:
     cbm = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(cbm)
     page = cbm.fill(page, out.resolve().relative_to(ROOT.parent).as_posix())
+    # 書き出す前に、埋まらなかった帯の印と、リンクにならなかった Markdown のリンクを止める（根の scripts/page_marks.py・2026-12-18。
+    # pd の build-reader-lp.py と、check.sh の scripts/check-html-residue.py と同じもの）
+    spec = importlib.util.spec_from_file_location("page_marks", ROOT.parent / "scripts/page_marks.py")
+    pm = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(pm)
+    left = pm.residue(page)
+    if left:
+        sys.exit(f"ERROR: 公開の HTML に残ってはいけないもの（{out.name}）：" + "・".join(f"{w} {x}" for w, x in left[:5]))
     # 日付は正本のコミット日なので、repo の引っ越しのような中身の変わらないコミットでも進んでしまう
     kept = kept_date(out, page)
     if kept:
