@@ -30,7 +30,7 @@
 <polyline points="485.0,150 485.0,190" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,174.0 L485.0,190 L493.0,174.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="495.0" y="174" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="410.0" y1="258" x2="790.0" y2="258" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#どこまでが事実でどこからがたとえか" aria-label="性質「たとえ」の章へ"><title>性質「たとえ」の章へ</title>
+<a class="uml-link" href="#ナレッジタイプを一旦どう定義するか" aria-label="性質「たとえ」の章へ"><title>性質「たとえ」の章へ</title>
 <rect class="uml-link__hit" x="416.0" y="264" width="368" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="428.0" y="288" font-size="19" text-anchor="start" fill="#0f172a">たとえ：プログラムの部品</text>
 </a>
