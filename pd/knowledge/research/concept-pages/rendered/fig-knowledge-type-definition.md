@@ -7,7 +7,7 @@
 - 性質（属性）：「たとえ」「層 1」「層 2」「分ける目」「決め方」
 - つながり（関連）：「公開前の検査」
 - 区別するもの：「入れ物の名」「UML・C4 モデル」「DITA」
-- 制約：「repo の置き場の列を、実際のフォルダと読まない」「ページが機械のように実行されると読まない」
+- 制約：「置き場を、repo の実際のフォルダと読まない」「ページが機械のように実行されると読まない」
 - 下位の組（層 2 の働き）：「目次」「やり方」「ライブラリ」「アダプタ」「テストコード」「記録」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
@@ -85,7 +85,7 @@
 <rect x="615.0" y="588" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="745.0" y="623" font-size="17" text-anchor="middle" fill="#0f172a">記録</text>
 <rect x="20" y="678" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="712" font-size="17" text-anchor="start" fill="#0f172a">{repo の置き場の列を、実際のフォルダと読まない}</text>
+<text x="36" y="712" font-size="17" text-anchor="start" fill="#0f172a">{置き場を、repo の実際のフォルダと読まない}</text>
 <text x="36" y="744" font-size="17" text-anchor="start" fill="#0f172a">{ページが機械のように実行されると読まない}</text>
 <polyline points="790.0,398 1192,398 1192,722.0 1180,722.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

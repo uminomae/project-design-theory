@@ -6,7 +6,7 @@
 - 性質（属性）：「実現するもの」「始まり」「現れ方」
 - つながり（関連）：「信頼」「自我の発達段階」「心理的防衛機制」「不安」
 - 区別するもの：「自尊感情」
-- 制約：「辞書の二つの意味の一方を、誤りと読まない」「良い面だけを受け容れることと読まない」「守りを責めて外すことと読まない」「守りがほどける段を、原典が書いたと読まない」
+- 制約：「辞書の二つの意味の一方を、誤りと読まない」「良い面だけを受け容れることと読まない」「守りを責めて外すことと読まない」
 - 下位の組（言い方）：「倫理学」「ゴールドスタイン」「ユング」「マズロー」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -16,8 +16,8 @@
 <p class="fig-title"><b>自己実現のクラス図</b> <a class="info-i" href="#fig-self-realization-definition-props" aria-label="自己実現のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-self-realization-definition" data-zoom data-zoom-title="自己実現のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 812" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「自己実現」を一つの抽象のクラスとして描き、いまある自己・受け容れる始まり・守りを外した現れの三つの属性と、倫理学・ゴールドスタイン・ユング・マズローと一旦の定義を並べた言い方の下位、自尊感情との区別、信頼・自我の発達段階・心理的防衛機制・不安への線、四つの制約を添えた図。">
-<rect width="1200" height="812" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「自己実現」を一つの抽象のクラスとして描き、いまある自己・受け容れる始まり・守りを外した現れの三つの属性と、倫理学・ゴールドスタイン・ユング・マズローと一旦の定義を並べた言い方の下位、自尊感情との区別、信頼・自我の発達段階・心理的防衛機制・不安への線、四つの制約を添えた図。">
+<rect width="1200" height="780" fill="#ffffff"/>
 <rect x="410.0" y="30" width="380" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="52" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
 <text x="600" y="84" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">自己実現</text>
@@ -60,12 +60,11 @@
 <line x1="1005.0" y1="516" x2="1005.0" y2="550" stroke="#334155" stroke-width="2"/>
 <rect x="885.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1005.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">マズロー</text>
-<rect x="20" y="640" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="20" y="640" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{辞書の二つの意味の一方を、誤りと読まない}</text>
 <text x="36" y="706" font-size="17" text-anchor="start" fill="#0f172a">{良い面だけを受け容れることと読まない}</text>
 <text x="36" y="738" font-size="17" text-anchor="start" fill="#0f172a">{守りを責めて外すことと読まない}</text>
-<text x="36" y="770" font-size="17" text-anchor="start" fill="#0f172a">{守りがほどける段を、原典が書いたと読まない}</text>
-<polyline points="790.0,190 1192,190 1192,716.0 1180,716.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="790.0,190 1192,190 1192,700.0 1180,700.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>自己実現を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

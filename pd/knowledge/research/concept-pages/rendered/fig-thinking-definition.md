@@ -6,7 +6,7 @@
 - 性質（属性）：「定義の群」「多く出る働き」「場所の言い方」「芯の候補」「幅」
 - つながり（関連）：「創造的思考」「推論」「感情処理」
 - 区別するもの：「思う」
-- 制約：「二十の全部に共通する芯と読まない」「どれが正しい定義かを決めたと読まない」「統計を、思考の分け方の答えと読まない」
+- 制約：「二十の全部に共通する芯と読まない」
 - 下位の組（言い方）：「魂の中の対話と知」「意識のすべて」「比べて結び、判断する」「頭の中の表象と問題解決」「根拠に照らす」「体と頭の外」「一つずつ意図して進める」「このサイトの一旦の定義」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
@@ -17,8 +17,8 @@
 <p class="fig-title"><b>思考のクラス図</b> <a class="info-i" href="#fig-thinking-definition-props" aria-label="思考のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-thinking-definition" data-zoom data-zoom-title="思考のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 788" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「思考」（定義の群・多く出る働き・場所の言い方・芯の候補・幅）があり、下位の分け方として七つの群とこのサイトの一旦の定義（強めて描く）が並びます。「思う」との区別の線、創造的思考・推論・感情処理とのつながりの線、三つの制約の注があります。">
-<rect width="1200" height="788" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 724" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「思考」（定義の群・多く出る働き・場所の言い方・芯の候補・幅）があり、下位の分け方として七つの群とこのサイトの一旦の定義（強めて描く）が並びます。「思う」との区別の線、創造的思考・推論・感情処理とのつながりの線、三つの制約の注があります。">
+<rect width="1200" height="724" fill="#ffffff"/>
 <rect x="382.5" y="30" width="435" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="52" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
 <text x="600" y="84" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">思考</text>
@@ -83,11 +83,9 @@
 <line x1="1035.0" y1="524" x2="1035.0" y2="558" stroke="#334155" stroke-width="2"/>
 <rect x="905.0" y="558" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="1035.0" y="593" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
-<rect x="20" y="648" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="20" y="648" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="682" font-size="17" text-anchor="start" fill="#0f172a">{二十の全部に共通する芯と読まない}</text>
-<text x="36" y="714" font-size="17" text-anchor="start" fill="#0f172a">{どれが正しい定義かを決めたと読まない}</text>
-<text x="36" y="746" font-size="17" text-anchor="start" fill="#0f172a">{統計を、思考の分け方の答えと読まない}</text>
-<polyline points="817.5,258 1192,258 1192,708.0 1180,708.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="817.5,258 1192,258 1192,676.0 1180,676.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>思考を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

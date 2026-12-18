@@ -6,7 +6,6 @@
 - 何の一種か（汎化）：「モデルの言語」
 - 性質（属性）：「描くもの」「三つの部分」「目的」「出どころ」「借りる版」「狙い」「広げ方」
 - つながり（関連）：「UML で見る」
-- 制約：「切り出しの経緯を仕様が書いたと読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -16,8 +15,8 @@
 <p class="fig-title"><b>UMLのクラス図</b> <a class="info-i" href="#fig-uml-definition-props" aria-label="UMLのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-uml-definition" data-zoom data-zoom-title="UMLのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 642" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に UML の Class（描くもの・三つの部分・目的・出どころ・借りる版・狙い・広げ方）があり、一般の語「モデルの言語」の下位に立ちます。このサイトの「UML で見る」とのつながりの線と、切り出しの経緯を仕様が書いたと読まないという制約の注があります。">
-<rect width="1200" height="642" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 556" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に UML の Class（描くもの・三つの部分・目的・出どころ・借りる版・狙い・広げ方）があり、一般の語「モデルの言語」の下位に立ちます。このサイトの「UML で見る」とのつながりの線と、切り出しの経緯を仕様が書いたと読まないという制約の注があります。">
+<rect width="1200" height="556" fill="#ffffff"/>
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
 <text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">モデルの言語</text>
@@ -49,9 +48,6 @@
 <polyline points="798.5,194 890,194 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<rect x="20" y="566" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="600" font-size="17" text-anchor="start" fill="#0f172a">{切り出しの経緯を仕様が書いたと読まない}</text>
-<polyline points="798.5,466 1192,466 1192,594.0 1180,594.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>UMLを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

@@ -7,7 +7,7 @@
 - 性質（属性）：「受け取る側」「伝える側」「つなぐもの」「二つの面」
 - つながり（関連）：「交換記憶」「感情処理」「人間関係のスキル」
 - 区別するもの：「認識の信頼」「頼ること」
-- 制約：「人に頼って知ることを、怠けと読まない」「信頼を心の層のどれかに置くと読まない」「信頼一般との異同を決めたと読まない」
+- 制約：「人に頼って知ることを、怠けと読まない」「信頼を心の層のどれかに置くと読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -17,8 +17,8 @@
 <p class="fig-title"><b>知への信頼のクラス図</b> <a class="info-i" href="#fig-knowledge-trust-definition-props" aria-label="知への信頼のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-knowledge-trust-definition" data-zoom data-zoom-title="知への信頼のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「知への信頼」の Class（受け取る側・伝える側・つなぐもの・二つの面）があり、一般の語「信頼」の下位に立ちます。認識の信頼・頼ることとの区別の線、交換記憶・感情処理・人間関係のスキルとのつながりの線、三つの制約の注があります。">
-<rect width="1200" height="700" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 668" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に「知への信頼」の Class（受け取る側・伝える側・つなぐもの・二つの面）があり、一般の語「信頼」の下位に立ちます。認識の信頼・頼ることとの区別の線、交換記憶・感情処理・人間関係のスキルとのつながりの線、三つの制約の注があります。">
+<rect width="1200" height="668" fill="#ffffff"/>
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
 <text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">信頼</text>
@@ -62,11 +62,10 @@
 <text x="1055" y="185" font-size="19" text-anchor="middle" fill="#0f172a">段階の受け取られ方</text>
 <polyline points="798.5,194 890,194 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="898" y="212" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<rect x="20" y="560" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="20" y="560" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="594" font-size="17" text-anchor="start" fill="#0f172a">{人に頼って知ることを、怠けと読まない}</text>
 <text x="36" y="626" font-size="17" text-anchor="start" fill="#0f172a">{信頼を心の層のどれかに置くと読まない}</text>
-<text x="36" y="658" font-size="17" text-anchor="start" fill="#0f172a">{信頼一般との異同を決めたと読まない}</text>
-<polyline points="798.5,364 1192,364 1192,620.0 1180,620.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="798.5,364 1192,364 1192,604.0 1180,604.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>知への信頼を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

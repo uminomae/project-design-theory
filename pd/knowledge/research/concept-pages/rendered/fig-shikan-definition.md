@@ -6,7 +6,7 @@
 - 性質（属性）：「止」「観」「修め方」「天台の三つ」
 - つながり（関連）：「Love駆動開発」「般若心経」
 - 区別するもの：「脱中心化」
-- 制約：「pjdhiro の止観を、勧めるやり方と読まない」「0 を、心を完全に無にすることと読まない」「「確かめる」を、原典のどこかに決めて読まない」
+- 制約：「0 を、心を完全に無にすることと読まない」
 - 下位の組（言い方）：「経典」「天台（智顗）」「禅」「pjdhiro の止観」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -16,8 +16,8 @@
 <p class="fig-title"><b>止観のクラス図</b> <a class="info-i" href="#fig-shikan-definition-props" aria-label="止観のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-shikan-definition" data-zoom data-zoom-title="止観のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 596" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の止観の箱（止・観・修め方）があり、下に言い方の下位（経典・天台・禅・pjdhiro の止観を強める）と天台の三つの止観、横に脱中心化との区別、Love駆動開発・般若心経への関連、三つの制約の注が付きます。">
-<rect width="1200" height="596" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 532" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の止観の箱（止・観・修め方）があり、下に言い方の下位（経典・天台・禅・pjdhiro の止観を強める）と天台の三つの止観、横に脱中心化との区別、Love駆動開発・般若心経への関連、三つの制約の注が付きます。">
+<rect width="1200" height="532" fill="#ffffff"/>
 <rect x="392.0" y="30" width="416" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="52" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
 <text x="600" y="84" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">止観</text>
@@ -53,11 +53,9 @@
 <line x1="1005.0" y1="332" x2="1005.0" y2="366" stroke="#334155" stroke-width="2"/>
 <rect x="885.0" y="366" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1005.0" y="401" font-size="17" text-anchor="middle" fill="#0f172a">pjdhiro の止観</text>
-<rect x="20" y="456" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="490" font-size="17" text-anchor="start" fill="#0f172a">{pjdhiro の止観を、勧めるやり方と読まない}</text>
-<text x="36" y="522" font-size="17" text-anchor="start" fill="#0f172a">{0 を、心を完全に無にすることと読まない}</text>
-<text x="36" y="554" font-size="17" text-anchor="start" fill="#0f172a">{「確かめる」を、原典のどこかに決めて読まない}</text>
-<polyline points="808.0,224 1192,224 1192,516.0 1180,516.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="20" y="456" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="490" font-size="17" text-anchor="start" fill="#0f172a">{0 を、心を完全に無にすることと読まない}</text>
+<polyline points="808.0,224 1192,224 1192,484.0 1180,484.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>止観を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

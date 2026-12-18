@@ -40,8 +40,7 @@
 <polyline points="790.0,194 890,194 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<rect x="820" y="250" width="360" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="820" y="250" width="360" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="836" y="284" font-size="17" text-anchor="start" fill="#0f172a">{人の良し悪しの判定と読まない}</text>
-<text x="836" y="316" font-size="17" text-anchor="start" fill="#0f172a">{原典が防衛の語で書いたと読まない}</text>
-<polyline points="790.0,330 820,294.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="790.0,330 820,278.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

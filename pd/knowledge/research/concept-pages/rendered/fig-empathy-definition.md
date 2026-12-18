@@ -6,7 +6,6 @@
 - 性質（属性）：「広さ」「狭く取ると」「広く取ると」「隣に置くもの」
 - つながり（関連）：「自我の発達段階」「自他境界」「心の現状分析手法」
 - 区別するもの：「情動伝染」「視点取得」「思いやり」「投影・転移・逆転移」
-- 制約：「どちらの広さが正しいかを決めたと読まない」「境の持ち方で誤解が生まれると、原典が言い切ったと読まない」
 - 下位の組（言い方）：「sympathy」「Einfühlung」「広い共感」「狭い共感」「このサイトの一旦の定義」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
@@ -17,8 +16,8 @@
 <p class="fig-title"><b>共感のクラス図</b> <a class="info-i" href="#fig-empathy-definition-props" aria-label="共感のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-empathy-definition" data-zoom data-zoom-title="共感のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 808" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="抽象の「共感」の箱に、広さ・狭く取ると・広く取ると・隣に置くものの属性があり、言い方の下位（sympathy・Einfühlung・広い共感・狭い共感・このサイトの一旦の定義）に分かれます。情動伝染・視点取得・思いやり・投影や転移との区別の線、自我の発達段階・自他境界・心の現状分析手法へのつながり、二つの制約の注が付きます。">
-<rect width="1200" height="808" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="抽象の「共感」の箱に、広さ・狭く取ると・広く取ると・隣に置くものの属性があり、言い方の下位（sympathy・Einfühlung・広い共感・狭い共感・このサイトの一旦の定義）に分かれます。情動伝染・視点取得・思いやり・投影や転移との区別の線、自我の発達段階・自他境界・心の現状分析手法へのつながり、二つの制約の注が付きます。">
+<rect width="1200" height="690" fill="#ffffff"/>
 <rect x="363.5" y="143.0" width="473" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="165.0" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
 <text x="600" y="197.0" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">共感</text>
@@ -84,10 +83,6 @@
 <line x1="600.0" y1="576" x2="600.0" y2="610" stroke="#334155" stroke-width="2"/>
 <rect x="470.0" y="610" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600.0" y="645" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
-<rect x="20" y="700" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="734" font-size="17" text-anchor="start" fill="#0f172a">{どちらの広さが正しいかを決めたと読まない}</text>
-<text x="36" y="766" font-size="17" text-anchor="start" fill="#0f172a">{境の持ち方で誤解が生まれると、原典が言い切ったと読まない}</text>
-<polyline points="836.5,337.0 1192,337.0 1192,744.0 1180,744.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>共感を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

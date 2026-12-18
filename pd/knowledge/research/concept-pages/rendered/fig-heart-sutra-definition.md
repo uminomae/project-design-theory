@@ -6,7 +6,7 @@
 - 何の一種か（汎化）：「般若経」
 - 性質（属性）：「説くこと」「空の中」「結び」「形」
 - つながり（関連）：「不二（非二元）」「大品般若」「止観」「Love駆動開発」
-- 制約：「仏教の教えを勧めるものと読まない」「学派の読みのどれかを、正しいと読まない」「空を、何も無いことと読まない」「恐怖が無いを、不安が無いと読まない」「成り立ちの論争の、どちらかに立って読まない」
+- 制約：「学派の読みのどれかを、正しいと読まない」「空を、何も無いことと読まない」「恐怖が無いを、不安が無いと読まない」
 - 下位の組（空の読み）：「中観」「唯識」「華厳」「禅」「真言」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
@@ -17,8 +17,8 @@
 <p class="fig-title"><b>般若心経のクラス図</b> <a class="info-i" href="#fig-heart-sutra-definition-props" aria-label="般若心経のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-heart-sutra-definition" data-zoom data-zoom-title="般若心経のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 852" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="般若心経のクラス図。般若心経は般若経の一つ（教えを短い本文にまとめた経）。性質は四つ：五蘊はみな空と説く。空の中では対が立たない。咒で結ぶ。短い小本と、序と結びの付いた大本の形がある。下位の読みは、中観・唯識・華厳・禅・真言。不二（非二元）・大品般若・止観・Love駆動開発につながる。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は五つ：仏教の教えを勧めるものと読まない、学派の読みのどれかを正しいと読まない、空を何も無いことと読まない、恐怖が無いを不安が無いと読まない、成り立ちの論争のどちらかに立って読まない。">
-<rect width="1200" height="852" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 788" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="般若心経のクラス図。般若心経は般若経の一つ（教えを短い本文にまとめた経）。性質は四つ：五蘊はみな空と説く。空の中では対が立たない。咒で結ぶ。短い小本と、序と結びの付いた大本の形がある。下位の読みは、中観・唯識・華厳・禅・真言。不二（非二元）・大品般若・止観・Love駆動開発につながる。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は五つ：仏教の教えを勧めるものと読まない、学派の読みのどれかを正しいと読まない、空を何も無いことと読まない、恐怖が無いを不安が無いと読まない、成り立ちの論争のどちらかに立って読まない。">
+<rect width="1200" height="788" fill="#ffffff"/>
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
 <text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">般若経</text>
@@ -77,13 +77,11 @@
 <line x1="600.0" y1="524" x2="600.0" y2="558" stroke="#334155" stroke-width="2"/>
 <rect x="470.0" y="558" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600.0" y="593" font-size="17" text-anchor="middle" fill="#0f172a">真言</text>
-<rect x="20" y="648" width="1160" height="184" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="682" font-size="17" text-anchor="start" fill="#0f172a">{仏教の教えを勧めるものと読まない}</text>
-<text x="36" y="714" font-size="17" text-anchor="start" fill="#0f172a">{学派の読みのどれかを、正しいと読まない}</text>
-<text x="36" y="746" font-size="17" text-anchor="start" fill="#0f172a">{空を、何も無いことと読まない}</text>
-<text x="36" y="778" font-size="17" text-anchor="start" fill="#0f172a">{恐怖が無いを、不安が無いと読まない}</text>
-<text x="36" y="810" font-size="17" text-anchor="start" fill="#0f172a">{成り立ちの論争の、どちらかに立って読まない}</text>
-<polyline points="790.0,364 1192,364 1192,740.0 1180,740.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="20" y="648" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="682" font-size="17" text-anchor="start" fill="#0f172a">{学派の読みのどれかを、正しいと読まない}</text>
+<text x="36" y="714" font-size="17" text-anchor="start" fill="#0f172a">{空を、何も無いことと読まない}</text>
+<text x="36" y="746" font-size="17" text-anchor="start" fill="#0f172a">{恐怖が無いを、不安が無いと読まない}</text>
+<polyline points="790.0,364 1192,364 1192,708.0 1180,708.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>般若心経を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

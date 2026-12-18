@@ -6,7 +6,6 @@
 - 何の一種か（汎化）：「設計の図の描き方」
 - 性質（属性）：「段の分け方」「描き方」「記号」「狙い」「補う図」「勧めること」
 - つながり（関連）：「C4 で見る」
-- 制約：「論の中身を描く図と読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -16,8 +15,8 @@
 <p class="fig-title"><b>C4 モデルのクラス図</b> <a class="info-i" href="#fig-c4-model-definition-props" aria-label="C4 モデルのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-c4-model-definition" data-zoom data-zoom-title="C4 モデルのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 608" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に C4 モデルの Class（段の分け方・描き方・記号・狙い・補う図・勧めること）があり、一般の語「設計の図の描き方」の下位に立ちます。このサイトの「C4 で見る」とのつながりの線と、論の中身を描く図と読まないという制約の注があります。">
-<rect width="1200" height="608" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 522" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に C4 モデルの Class（段の分け方・描き方・記号・狙い・補う図・勧めること）があり、一般の語「設計の図の描き方」の下位に立ちます。このサイトの「C4 で見る」とのつながりの線と、論の中身を描く図と読まないという制約の注があります。">
+<rect width="1200" height="522" fill="#ffffff"/>
 <rect x="470" y="30" width="260" height="60" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="600" y="55" font-size="16" text-anchor="middle" fill="#334155">（一般の語）</text>
 <text x="600" y="78" font-size="22" text-anchor="middle" fill="#0f172a">設計の図の描き方</text>
@@ -48,9 +47,6 @@
 <polyline points="900.0,194 915.0,194 915.0,168 939.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M955.0,168 L939.0,176.0 L939.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172.0" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="923.0" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<rect x="20" y="532" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="566" font-size="17" text-anchor="start" fill="#0f172a">{論の中身を描く図と読まない}</text>
-<polyline points="900.0,432 1192,432 1192,560.0 1180,560.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>C4 モデルを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

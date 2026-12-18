@@ -6,7 +6,7 @@
 - 性質（属性）：「赦し」「救い」「病の根」「罪の置き方」「癒しの時」
 - つながり（関連）：「Love駆動開発」
 - 区別するもの：「和解」
-- 制約：「赦しと救いの順を決めたと読まない」「謝罪と感謝を、一つの伝統の組と読まない」「恥に何が効くかを、原典が言うと読まない」「列の分け方を、論者の分け方と読まない」
+- 制約：「謝罪と感謝を、一つの伝統の組と読まない」
 - 下位の組（言い方）：「新約」「アウグスティヌス」「ルター」「キェルケゴール」「パーリ経典とマイモニデス」「『歎異抄』」「ホールとフィンチャム」「新田信也」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -16,8 +16,8 @@
 <p class="fig-title"><b>赦しと救いのクラス図</b> <a class="info-i" href="#fig-forgiveness-salvation-definition-props" aria-label="赦しと救いのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-forgiveness-salvation-definition" data-zoom data-zoom-title="赦しと救いのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 710" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「赦しと救い」（赦し・救い・病の根・罪の置き方・癒しの時）があり、下位の分け方として、新約からアウグスティヌス・ルター・キェルケゴール・パーリ経典とマイモニデス・『歎異抄』・ホールとフィンチャム・新田信也までの言い方が並びます。和解との区別の線、Love駆動開発とのつながりの線、読み違えを止める四つの制約の注があります。">
-<rect width="1200" height="710" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 614" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に抽象の Class「赦しと救い」（赦し・救い・病の根・罪の置き方・癒しの時）があり、下位の分け方として、新約からアウグスティヌス・ルター・キェルケゴール・パーリ経典とマイモニデス・『歎異抄』・ホールとフィンチャム・新田信也までの言い方が並びます。和解との区別の線、Love駆動開発とのつながりの線、読み違えを止める四つの制約の注があります。">
+<rect width="1200" height="614" fill="#ffffff"/>
 <rect x="392.0" y="30" width="416" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="52" font-size="14" text-anchor="middle" fill="#334155">«manifest» このページ　{abstract}</text>
 <text x="600" y="84" font-size="26" text-anchor="middle" font-weight="700" font-style="italic" fill="#0f172a">赦しと救い</text>
@@ -64,12 +64,9 @@
 <line x1="1035.0" y1="414" x2="1035.0" y2="448" stroke="#334155" stroke-width="2"/>
 <rect x="905.0" y="448" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1035.0" y="483" font-size="17" text-anchor="middle" fill="#0f172a">新田信也</text>
-<rect x="20" y="538" width="1160" height="152" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="572" font-size="17" text-anchor="start" fill="#0f172a">{赦しと救いの順を決めたと読まない}</text>
-<text x="36" y="604" font-size="17" text-anchor="start" fill="#0f172a">{謝罪と感謝を、一つの伝統の組と読まない}</text>
-<text x="36" y="636" font-size="17" text-anchor="start" fill="#0f172a">{恥に何が効くかを、原典が言うと読まない}</text>
-<text x="36" y="668" font-size="17" text-anchor="start" fill="#0f172a">{列の分け方を、論者の分け方と読まない}</text>
-<polyline points="808.0,258 1192,258 1192,614.0 1180,614.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="20" y="538" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="572" font-size="17" text-anchor="start" fill="#0f172a">{謝罪と感謝を、一つの伝統の組と読まない}</text>
+<polyline points="808.0,258 1192,258 1192,566.0 1180,566.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>赦しと救いを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

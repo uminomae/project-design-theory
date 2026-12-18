@@ -7,7 +7,7 @@
 - 性質（属性）：「委ねるもの」「受け取り方」「自信」
 - つながり（関連）：「メタ認知」「心理的防衛機制」「理解負債」
 - 区別するもの：「認知のオフロード」
-- 制約：「人の良し悪しの判定と読まない」「原典が防衛の語で書いたと読まない」
+- 制約：「人の良し悪しの判定と読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
@@ -58,10 +58,9 @@
 <polyline points="790.0,194 890,194 890,168 914.0,168.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M930,168 L914.0,176.0 L914.0,160.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="1172" y="216" font-size="14" text-anchor="end" fill="#334155">🚧 工事中</text>
 <text x="898" y="232" font-size="14" text-anchor="start" fill="#334155">実現</text>
-<rect x="820" y="250" width="360" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<rect x="820" y="250" width="360" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="836" y="284" font-size="17" text-anchor="start" fill="#0f172a">{人の良し悪しの判定と読まない}</text>
-<text x="836" y="316" font-size="17" text-anchor="start" fill="#0f172a">{原典が防衛の語で書いたと読まない}</text>
-<polyline points="790.0,330 820,294.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="790.0,330 820,278.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>認知の降伏を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
