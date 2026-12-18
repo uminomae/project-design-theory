@@ -167,7 +167,7 @@ pjdhiro matches events against the 81 situations of Riso's Enneagram. The close 
 
 Trying Riso's Enneagram in detail takes the book. So, as a simpler version, this page introduces Cook-Greuter's stages of adult development.<!--出どころ:decisions 2026-12-14--> pjdhiro sees that the features of cognition at each stage of development can also look like personality, as ways in which fear appears, so a view that sorts fears by stage is also useful.<!--出どころ:発言 2026-12-10-->
 
-More: [What Are Developmental Stages: anxiety and defense at each stage](developmental-stages.html#ds-threat) and [How Are Words Misunderstood Depending on the State of Mind: features of each stage](mind-state-words.html#段階の特徴) (both in Japanese).
+More: [What Are Developmental Stages: anxiety and defense at each stage](developmental-stages.html#ds-threat) and [Cook-Greuter's stage descriptions: features of each stage](stage-descriptions.html#段階の特徴) (both in Japanese).
 
 ### Matching stops at clues
 

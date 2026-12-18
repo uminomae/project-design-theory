@@ -702,6 +702,13 @@ PAGES = [
         "flow",
     ),
     (
+        # クック＝グロイターの段階の記述（工事中・noindex）。概論から分けた部品（2026-12-19）
+        ROOT / "knowledge/research/stage-descriptions/READER-stage-descriptions.md",
+        ROOT / "scripts/reader-stage-descriptions-template.html",
+        ROOT / "reader/stage-descriptions.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/susumekata/READER-susumekata.md",
         ROOT / "scripts/reader-susumekata-template.html",
         ROOT / "reader/susumekata.html",
@@ -2239,7 +2246,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # 概念ページ（#248）：部品の印 <!--CP:…--> は消し、図の印 <!--FIGURE:id--> は concept-figures.json の live の図だけを差し込む
     import concept_pages_markup
     # 図のプロパティのページの種類の欄は、雛形の head のナレッジタイプの印から出す（2026-12-18）
-    body_md, cp_files = concept_pages_markup.expand(body_md, page_marks().meta(TPL.read_text(encoding="utf-8"), "pd-knowledge-type"))
+    # 図の箱のリンクは、このページのサイトの根からのパスを起点にする（2026-12-19）
+    body_md, cp_files = concept_pages_markup.expand(body_md, page_marks().meta(TPL.read_text(encoding="utf-8"), "pd-knowledge-type"),
+                                                    OUT.relative_to(ROOT).as_posix())
     date_paths += [str(p) for p in cp_files]
     # DITA の型の表（site-dita）は、各ページの head の印 pd-dita-type・pd-dita-note から組む（2026-12-18）
     import dita_table_markup

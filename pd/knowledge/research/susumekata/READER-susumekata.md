@@ -171,7 +171,7 @@
 - <a href="plan.html#pl-stages" data-peek-remote>計画</a>（「[計画とは](plan.html#段階によってどう受け取られうるか)」）
 - <a href="design.html#ds-stages" data-peek-remote>デザイン</a>（「[デザインとは](design.html#段階によってどう受け取られうるか)」）
 
-段階ごとの特徴の全体は、「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。段階ごとの主な不安と防衛は「[自我の発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」に、構想の語の受け取られ方と先の時間の見え方は「[構想とは](kousou.html#自我の発達段階ごとに構想はどう受け取られうるか)」にあります。
+段階ごとの特徴の全体は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。段階ごとの主な不安と防衛は「[自我の発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」に、構想の語の受け取られ方と先の時間の見え方は「[構想とは](kousou.html#自我の発達段階ごとに構想はどう受け取られうるか)」にあります。
 
 </details>
 
