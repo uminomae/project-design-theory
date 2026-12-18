@@ -488,6 +488,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 仮説思考とは（工事中）。創造的思考とはの第二部・第三部（デューイ・パース・駆動源）を移して立てた概念ページ（2026-12-18・#270）
+        ROOT / "knowledge/research/hypothesis-thinking/READER-hypothesis-thinking.md",
+        ROOT / "scripts/reader-hypothesis-thinking-template.html",
+        ROOT / "reader/hypothesis-thinking.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/creative-thinking/READER-creative-thinking.md",
         ROOT / "scripts/reader-creative-thinking-template.html",
         ROOT / "reader/creative-thinking.html",

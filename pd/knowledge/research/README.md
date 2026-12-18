@@ -28,6 +28,7 @@
 | `anshin/` | 「安心とは」。正本 `READER-anshin.md`、安心の語が指してきたものの照合の記録は `SURVEY-01-what-anshin-points-to.md` |
 | `peirce-love-abduction/` | 「パースの創造的な愛と、アブダクション」。正本 `READER-peirce-love-abduction.md`、読んだ原典と照合の状態・残したことは `README.md` |
 | `creative-thinking/` | 「創造的思考とは」。正本 `READER-creative-thinking.md`、読んだ原典と照合の状態・残したことは `README.md` |
+| `hypothesis-thinking/` | 「仮説思考とは」（工事中・#270）。創造的思考とはの第二部・第三部を移して立てた概念ページ。正本 `READER-hypothesis-thinking.md`、移した経緯と照合の状態は `README.md` |
 | `beauty/` | 「美とは」。探索して追記していくページ。正本 `READER-beauty.md`、読んだ原典と照合の状態・追記の決まり・残したことは `README.md` |
 | `julia-potential/` | 「起業家の漸化式と、ジュリア集合」（副題は「起業家を駆るものは、ジュリア集合のような、神・愛・美のポテンシャルか」）。漸化式のたとえの対話から立った問いと、問いが立った視点（漸化式は起業家のよう・Love は重力のようにドリフトする・それはジュリア集合の漸化式のよう）を解説する工事中の独立ページ。正本 `READER-julia-potential.md`、読んだ原典と照合の状態・残したことは `README.md` |
 | `life-drivers/` | 「人生というプロジェクト」の駆動源の先行研究（2026-11-23 に始めた）。読み物の正本は `READER-life-drivers.md`（`pd/reader/life-drivers.html`・工事中・noindex）で、原典の本文で照らしたもの（プラトン『饗宴』・ショーペンハウアー §56–57 と第 44 章・ヘーゲル『精神哲学』§§430–436）だけを書き、ほかの視点は名だけを置く。材料の `STOCK-candidates-20261123.md` は、駆動源を何として見たかの 24 視点の第一巡で（視点どうしの含みと階層も仮に置く）、多くは未照合の検証の候補。場・揺らぎ・渦と、julia-potential の第五部の所で当てた |
