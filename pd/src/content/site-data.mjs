@@ -28,8 +28,12 @@ export const KNOWLEDGE_ENTRIES = {
 
 const SITE_MENU_LINKS = [
   { siteId: "home", href: "/project-design-theory/", labelKey: "menu.home" },
-  { siteId: "wiki", href: "/project-design-theory/wiki/", labelKey: "menu.wiki" },
-  { siteId: "kesson", href: "/project-design-theory/ks/", labelKey: "menu.kesson" },
+  // 2026-12-18：WIKI・欠損駆動思考を外し、概論と AI協働のやり方を足した（pjdhiro の判断）
+  {
+    siteId: "gairon",
+    href: "/project-design-theory/reader/susumekata.html",
+    labelKey: "menu.gairon",
+  },
   { siteId: "creation", href: "/project-design-theory/cs/", labelKey: "menu.creation" },
   {
     siteId: "awareness",
@@ -48,6 +52,11 @@ const SITE_MENU_LINKS = [
     siteId: "love-driven-dev",
     href: "/project-design-theory/reader/love-driven-dev.html",
     labelKey: "menu.loveDrivenDev",
+  },
+  {
+    siteId: "ai-collab",
+    href: "/project-design-theory/ai-collab/shelf-ai-collab.html",
+    labelKey: "menu.aiCollab",
   },
 ];
 
@@ -105,11 +114,8 @@ export function getMenuItems({ currentSite = "home", context = "main" } = {}) {
   ];
 
   if (context === "main") {
-    items.push(
-      ...toolMenuItems(),
-      { type: "separator" },
-      { type: "action", labelKey: "slides.trigger", modalOpen: "slides" },
-    );
+    // プレゼン資料はメニューから外した（2026-12-18）
+    items.push(...toolMenuItems());
     return items;
   }
 
@@ -140,6 +146,8 @@ export const TRANSLATIONS = {
     "menu.readings": "読み物",
     "menu.loveDrivenDev": "Love駆動開発と呼びたいもの β",
     "menu.about": "このサイトについて",
+    "menu.gairon": "プロジェクトデザイン概論",
+    "menu.aiCollab": "AI協働のやり方",
     "menu.tools": "ツール",
     "menu.toolScreener": "ものの見方の広さスクリーナー",
     "controls.topBarAria": "サイト操作",
@@ -573,6 +581,8 @@ export const TRANSLATIONS = {
     "menu.readings": "Readings",
     "menu.loveDrivenDev": "What I Want to Call Love-Driven Development β",
     "menu.about": "ABOUT THIS SITE (JA)",
+    "menu.gairon": "INTRODUCTION TO PROJECT DESIGN (JA)",
+    "menu.aiCollab": "WAYS OF COLLABORATING WITH AI (JA)",
     "menu.tools": "Tools",
     "menu.toolScreener": "Breadth-of-View Screener",
     "controls.topBarAria": "Site controls",
