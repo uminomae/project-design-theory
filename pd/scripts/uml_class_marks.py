@@ -23,7 +23,7 @@
 箱のリンク（2026-12-19）：page（ページの名）を渡すと、箱を SVG の <a> で包む（links()）。
 - 一般の語・関連・区別の相手：相手の概念ページへ。名は、クラスの名か、公開ページの題の頭（「とは」を除く）に一字ずつ合うものだけを引く。
   近い名を寄せない（uml_model.py と同じ）。二つに当たる名と、当たらない名は包まない。
-- 性質（attr）：印を置いた章へ（印は、それを言う本文がある所に置く・concept-pages.md）。冒頭（章の前）の印は、題に名を一つの語として含む章へ（names_in）。
+- 性質（attr）：印を置いた章へ（印は、それを言う本文がある所に置く・concept-pages.md）。冒頭（章の前）の印は、題に名を一つの語として含む章へ（name_rank の順位の上から。「の」の後と括弧の中の決まりもそこ）。
   それも無ければ、定義の章（部品の印 definition の章）へ。
 - 下位の組の一つずつ：題に名を一つの語として含む章へ。無ければ genset の印を置いた章へ。
 - 二つの «interface»：その部品の章へ。「このページ」の箱は包まない。
@@ -134,9 +134,7 @@ HEAD = re.compile(r"^(#{2,6})[ \t]+(.+?)[ \t]*#*[ \t]*$")
 
 def gfm_id(t):
     """pandoc の gfm の見出しの id（小文字・字と数と空白と - _ だけを残し、空白を - に）。インラインの書式は外す"""
-    t = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", t)
-    t = re.sub(r"<[^>]+>", "", t).replace("`", "").replace("*", "")
-    t = re.sub(r"\s", " ", t.strip().lower())  # 全角の空白も - になる
+    t = re.sub(r"\s", " ", plain_title(t).lower())  # 全角の空白も - になる
     t = re.sub(r"[^\w\- ]", "", t)
     return t.replace(" ", "-")
 
@@ -189,37 +187,46 @@ def rel_url(frm, to):
     return r.removesuffix("index.html") or "./"
 
 
-# 題の中で名が一つの語として立つか：前は題の頭・区切り・「と」「や」、後は題の終わり・区切り・助詞（2026-12-19）。
-# 一字ずつ含むだけでは当てない（「差」が「新しい差なのか」に、「視点」が「教育の視点で見る」に当たらないように）。
-# 「の」の後の名は、題の終わりか「は」「が」の前に立つとき（その章の主題）だけ当てる（「オイラーの式」「六つの面は」）。
-# 括弧の中では、名の後に字が続いてもよい（「（森田正馬）」の「森田」）
+# 題の中で名が一つの語として立つか（2026-12-19）。一字ずつ含むだけでは当てない
+# （「差」が「新しい差なのか」に、「視点」が「教育の視点で見る」に当たらないように）。当たり方に順位を付け、
+# 上の順位の章を先に取る（同じ順位ならページの先の章）：
+# 0 題が名そのもの／1 題が名で始まる／2 前が区切り・「と」「や」、後が題の終わり・区切り・助詞
+# ／3 「の」の後で、題の終わりか「は」の前（その章の主題。「オイラーの式」「六つの面は」）
+# ／4 括弧の頭の二字以上の名で、すぐ後が助詞でない（「（森田正馬）」の「森田」。「（型の中の…）」の「型」は当てない）
 OPEN = re.escape("「『（(〈《【［[“")
 CLOSE = re.escape("」』）)〉》】］]”")
 SEP = r"\s・、，,。：:—–\-／/？?！!"
+PARTICLE = "はがをのとにでもへやなか"
 NAME_PRE = rf"(?:^|(?<=[{OPEN}{SEP}])|(?<=[とや]))"
-NAME_POST = rf"(?=$|[{CLOSE}{SEP}]|として|から|まで|[はがをのとにでもへやなか])"
-AFTER_NO = rf"(?<=の)"
-AFTER_NO_POST = rf"(?=$|[{CLOSE}]|[はが])"
+NAME_POST = rf"(?=$|[{CLOSE}{SEP}]|として|から|まで|[{PARTICLE}])"
 
 
 def plain_title(title):
-    """題からインラインの書式（HTML のタグ・リンク・コード・強調）と文字参照を外す。gfm_id と同じ外し方"""
+    """題からインラインの書式（HTML のタグ・リンク・コード・強調）と文字参照を外す。gfm_id もこれで外す"""
     t = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", title)
     t = re.sub(r"<[^>]+>", "", t).replace("`", "").replace("*", "")
     return html.unescape(t).strip()
 
 
-def names_in(n, title):
-    """題の中に、名が一つの語として立っていれば真"""
+def name_rank(n, title):
+    """題の中で名がどう立つかの順位（上の決まりの 0〜4）。立たなければ None"""
+    n = (n or "").replace("`", "").replace("*", "").strip()
     if not n:
-        return False
+        return None
     t, e = plain_title(title), re.escape(n)
     pats = (
+        rf"^{e}$",
+        rf"^{e}{NAME_POST}",
         NAME_PRE + e + NAME_POST,
-        AFTER_NO + e + AFTER_NO_POST,
-        rf"[（(]{e}[^）)]*[）)]",
+        rf"(?<=の){e}(?=$|[{CLOSE}]|は)",
+        rf"[（(]{e}(?![{PARTICLE}])[^（()）]*[）)]" if len(n) >= 2 else None,
     )
-    return any(re.search(x, t) for x in pats)
+    return next((r for r, x in enumerate(pats) if x and re.search(x, t)), None)
+
+
+def names_in(n, title):
+    """題の中に、名が一つの語として立っていれば真"""
+    return name_rank(n, title) is not None
 
 
 def links(md, page):
@@ -234,8 +241,8 @@ def links(md, page):
         return h[-1][2] if h else None
 
     def sec_named(n):
-        h = [s for s in secs if names_in(n, s[1])]
-        return h[0][2] if h else None
+        h = [(r, k, s[2]) for k, s in enumerate(secs) if (r := name_rank(n, s[1])) is not None]
+        return min(h)[2] if h else None
 
     # 冒頭の性質の印で、題に名を含む章も無いものは、定義の章（部品の印 definition の章）へ
     defn = next((sec_at(i) for i, ln in enumerate(lines) if "<!--CP:definition-->" in ln), None)

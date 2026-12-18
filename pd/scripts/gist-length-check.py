@@ -33,6 +33,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 JARGON = ("テストのページ", "テストコード", "アダプタのページ", "標準ライブラリ", "自作ライブラリ", "外部ライブラリ", "ナレッジタイプ", "概念ページ")
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "reader")
+# 原典の訳は pd/translations/ にある（束③・2026-12-19）
+ROOTS = (ROOT, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "translations"))
 
 
 def git_known(root, *specs):
@@ -123,6 +125,9 @@ def not_compact(text, paras):
 
 
 def knowledge_type(text):
+    """問い・答えを置かないページ（目次と原典の訳。gist.md §6）は "map" として返す。"""
+    if re.search(r'<meta name="pd-dita-type" content="pdTranslation"', text):
+        return "map"
     m = re.search(r'<meta name="pd-knowledge-type" content="([^"]*)"', text)
     return m.group(1) if m else ""
 
@@ -134,8 +139,11 @@ def main():
     wip = []
     lack = []
     loose = []
-    known = git_known(ROOT, "*.html")
-    for f in sorted(f for f in glob.glob(os.path.join(ROOT, "*.html")) if os.path.normpath(f) in known):
+    files = []
+    for r in ROOTS:
+        known = git_known(r, "*.html")
+        files += sorted(f for f in glob.glob(os.path.join(r, "*.html")) if os.path.normpath(f) in known)
+    for f in files:
         text = open(f, encoding="utf-8").read()
         lens = gist_lengths(text)
         if lens is None:

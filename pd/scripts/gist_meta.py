@@ -59,6 +59,8 @@ def meta(text, name):
 def kind_of(text):
     """(主な種類の名, 含むものの名の並び)。種類の外のページは (None, [])。"""
     kt, dt, note = meta(text, "pd-knowledge-type"), meta(text, "pd-dita-type"), meta(text, "pd-dita-note")
+    if dt == "pdTranslation":
+        return "（誰の、いつの、何という論か）を、段ごとに日本語に訳しています", []
     if kt in ("ext-lib", "own-lib") and dt in CONCEPT_DITA:
         main = DEFINE
     else:
@@ -86,7 +88,9 @@ def phrase(text):
 
 def main():
     names = sys.argv[1:]
-    files = [os.path.join(ROOT, n + ".html") for n in names] if names else sorted(glob.glob(os.path.join(ROOT, "*.html")))
+    tr = os.path.join(ROOT, "..", "translations")  # 原典の訳の置き場
+    pick = lambda n: next((p for p in (os.path.join(ROOT, n + ".html"), os.path.join(tr, n + ".html")) if os.path.exists(p)), os.path.join(ROOT, n + ".html"))
+    files = [pick(n) for n in names] if names else sorted(glob.glob(os.path.join(ROOT, "*.html")) + glob.glob(os.path.join(tr, "*.html")))
     for f in files:
         if os.path.basename(f).endswith("-en.html"):
             continue

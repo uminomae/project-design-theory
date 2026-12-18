@@ -257,3 +257,17 @@
 - 試し 2：影響を受けた本のページ（influences-management・influences-psychology）。本は一つの物で、「影響を与えた本」は役（role）。不二の対を含まない。
 
 どちらも、設計書 §8 の印の決まり（class・general・instance）に手を入れることになる。uml-2 が §8.3 を直している最中なので、§8 を触る時期は uml-2 と合わせる。
+
+### 戻せる形に保つ（2026-12-19 に決めた進め方）
+
+試しは develop で進め、いつでも試しの前に戻せる形に保つ。
+
+- 試しは一枚ずつ、一つの commit にする。仕組み（印・描き方）と、そのページの直しを同じ commit に入れる。
+- 試しの commit は、下の表に一行ずつ足す。戻すときは、表の下から順に `git revert <commit>` を回し、`python3 pd/scripts/build-reader-lp.py` で図とページを作り直す。表の commit は、ほかの直しを含まないので、戻してもほかのページは変わらない。
+- 試しの印 `individual` を使うページは、表に載ったページだけにする。広げる前に、表と判定を見る。
+- 試し 1 は、develop の cc34d8dc6 の上で `git revert --no-commit ce2b3c75e` を当て、ぶつかりなく戻り、作り直しと check-uml-marks.py が通ることを確かめた（2026-12-19。確かめたあと取り消した）。
+- main には、ほかの直しと一緒に出ることがある。出たあとでも、develop で revert して送り直せば戻る。
+
+| 試し | commit | 触ったもの | 判定 |
+|---|---|---|---|
+| 1 般若心経 | ce2b3c75e | 印 `individual`（uml_class_marks.py・uml_form_marks.py・uml_model.py）・設計書 §8.5 の一行・般若心経の正本・図・図の説明 | しっくりくる（pjdhiro・2026-12-19） |
