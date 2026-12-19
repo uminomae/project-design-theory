@@ -86,11 +86,11 @@ AI は矛と盾の両方だ、と pjdhiro は見ています。AI は負債を�
 
 ただ、盾が守れるのは、機械が判定できる所だけだと、Claude は見ています。しっくりくるか、公開するかは、pjdhiro が決めます。
 
-返す力の中身は、ノート「AI ハーネス」が、六つの仕組みとして並べています。
+返す力の中身の一つ、決まりを仕組みに変える流れは、ノート「AI ハーネス」が、Gil の見立ての統治の節に照らして書いています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="ai-10x-2027.html#ks-harness">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI ハーネス：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る：返す力の中身：AI を導くハーネス</span><span class="reader-linkcard__sub">判断の台帳・ずれの集め方・決まりを仕組みに変える流れほか、六つの仕組み。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html#ks-harness</span></span>
+<a class="reader-linkcard glow-link" href="ai-10x-2027.html#ch7">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI ハーネス：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る：統治：Governance of agents a big thing</span><span class="reader-linkcard__sub">決まりを文から確かめ・作業を止める仕組みへ変える流れと、見方と誤りの型の二つの台帳。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html#ch7</span></span>
 </a>
 </div>
 

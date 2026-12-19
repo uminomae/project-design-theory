@@ -5,70 +5,54 @@
 <!--分類「AI 協働のやり方」のノート（カテゴリ 事例・2026-12-19）。材料帳と下書きは .cache/note-eladgil-2027（git に入らない）。本人の言葉のカードは decisions.md の「出すと決めた本人の言葉」の「AI と 42 日の事例のノート」の行。地の文の「と pjdhiro は見ています」の見方は、2026-12-19 の対話で本人が記事に入れるよう頼んだもので、初めて読者に出す前に本人が確かめる。初めて読者に出すかは pjdhiro が決める--><!--出どころ:発言 2026-12-19-->
 
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の見方を、Claude がまとめ、AI と作るこのサイトの repo（ファイルと履歴の置き場）を導く決まりと仕組み（ハーネス）を、投資家の Elad Gil の 2027 年の見立てに照らして紹介しています。</p>
-<p>問い：AI が広げる理解の差（理解負債）を返す力は、この repo では何でできているのでしょうか。</p>
-<p>今のところの答え：返す力は、AI を導く六つの仕組み（ハーネス）です。Gil が 2027 年に来ると書いたものの一部は、もう小さな形で動いているのかもしれません。</p>
-<p>骨格：Gil の見立てから問いを立て、診断で返す力がどこにあるかに気づき、ハーネスの六つの仕組みを見てから、答えと残る問いに戻ります。</p>
+<p>このページは、pjdhiro の見方を、Claude がまとめ、投資家の Elad Gil の 2027 年の AI の見立てを、投稿の節の順に、AI と作るこのサイトの repo（ファイルと履歴の置き場）に当てて紹介しています。</p>
+<p>問い：Gil が 2027 年に来ると書いたことは、一人と AI の repo で、どこまでもう動いているのでしょうか。</p>
+<p>今のところの答え：評価・群れ・統治・AI が読む形は、小さな形でもう動いているのかもしれません。返す力が理解の差に追いつくかは、まだ測れていません。</p>
+<p>骨格：投稿の節の順に、理解の差・1%・組み直し・群れ・計画とシステム思考・統治・見切り・透明さ・AI の好みを当て、時間のずれと楽観の節で結果をまとめます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
 
 <div class="reader-lead"><span class="reader-lead__label">問い</span>
-AI の使い方が 10 倍になる年に、AI と作る場で、理解の差（理解負債）を返す力は何でできているか。
+Gil が 2027 年に来ると書いたことを、一人と AI の repo に節ごとに当てると、何が見えるか。
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>この repo では、AI を導く決まりと仕組み（ハーネス）が、返す力にあたります。判断の台帳・ずれの集め方・決まりを仕組みに変える流れ・ページの種類・群れの回し方・公開の扱いの六つです。</p>
-<p>どこで借りて進み、どこで返すかは、全体のつり合いで見ます。どこまで借りるかは、人とプロジェクトによって違います。</p>
+<p>評価・群れ・統治・AI が読む形は、この repo では、AI を導く決まりと仕組み（ハーネス）として、小さな形で動いています。</p>
+<p>計画の所ほど、AI と人の判断は離れます。返す力が理解の差に追いつくかは、まだ測れていません。</p>
 </div>
 
-<p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。先の見立ては当てるためでなく、構えを置くために読んでいます。負債の形での読み直しと、この先の空想は、Claude の読みです。本人の見方は、文末で本人の見方だと分かるように書き、ほかの文は Claude が書いています。</p>
+<p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。先の見立ては当てるためでなく、構えを置くために読んでいます。見立てを当てた読みと、この先の空想は、Claude の読みです。本人の見方は、文末で本人の見方だと分かるように書き、ほかの文は Claude が書いています。</p>
 
-## 1　Gil の見立てと、この記事の問い
+## 1　元記事：Gil の「AI 10X acceleration in 2027」
 
 <!--OPEN-->
 
-投資家の Elad Gil が、2027 年の AI の見立てを X に書きました（「AI 10X acceleration in 2027」）。Gil は、見立ての多くは外れるだろう、と先に断っています。
+投資家の Elad Gil が、2026 年 12 月 18 日に、2027 年の AI の見立てを X に書きました。題は「AI 10X acceleration in 2027」です。Gil は、見立ての多くは外れるだろう、と先に断っています。
 
-pjdhiro がいちばん気になったのは、計画やプロセス管理のように、システム思考の要る分野で、AI の使い方が 10 倍になる、という見立てです。
+元記事：[Elad Gil「AI 10X acceleration in 2027」（X）](https://x.com/eladgil/status/2133665154470683001)
 
-概念ページ「計画とは」が並べるように、計画は、先が読めないことや、合意が無いことで外れる、と言われてきました。計画に AI が 10 倍使われるなら、人の理解が追いつかない計画も、速く増えるのかもしれません。
+投稿は 25 の節でできています。節ごとの項目は次のとおりです。
 
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/plan.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">計画とは</span><span class="reader-linkcard__sub">計画が外れる理由と、計画の立て方を並べた概念ページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/plan.html</span></span>
-</a>
-</div>
+<div class="tablewrap"><table><tr><th>節</th><th>書いていること</th><th>照らす章</th></tr><tr><td data-label="節">This is a special time.</td><td data-label="書いていること">今は特別な時で、見立ての多くは外れるだろう、という前置き</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Ramp into the singularity</td><td data-label="書いていること">AI の力は指数で伸び、伝わり方と広まり方は線形なので、理解の差と導入の差が開く</td><td data-label="照らす章"><a href="#ch2">2 章</a></td></tr><tr><td data-label="節">Exponential Companies vs Linear Companies</td><td data-label="書いていること">技術の大きな波では、指数で伸びる会社と線形の会社が分かれ、値付けも分かれる</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">The 99%, 1%, 0.0001% of AI</td><td data-label="書いていること">AI をふつうに使う 99%、道具を急いで取り込み加速する 1%、先端の研究所の内側の 0.0001% に分かれる</td><td data-label="照らす章"><a href="#ch3">3 章</a></td></tr><tr><td data-label="節">Reworking companies for the Agentic Age</td><td data-label="書いていること">工場が電力線に合わせて組み直されたように、会社も AI に合わせて流れと手順とチームを組み直す。ロードマップから評価（evals）へ移るのか</td><td data-label="照らす章"><a href="#ch4">4 章</a></td></tr><tr><td data-label="節">Agentic Swarms</td><td data-label="書いていること">一つのエージェントから、並んで動く群れ（swarm）が当たり前になる</td><td data-label="照らす章"><a href="#ch5">5 章</a></td></tr><tr><td data-label="節">Cyber - paying for 30+ years of security debt</td><td data-label="書いていること">30 年分の安全の負債を、AI による攻撃が突く</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Suddenly everything works - Stacking S Curves</td><td data-label="書いていること">分野が急に動くようになる。建築・計画・プロセス管理のようにシステム思考の要る分野で AI の使い方が強まり、2027 年に 10 倍になる</td><td data-label="照らす章"><a href="#ch6">6 章</a></td></tr><tr><td data-label="節">Agentic swarms and systems thinking</td><td data-label="書いていること">群れを手順やシステムの問いに当てる所から、面白い進みが出る</td><td data-label="照らす章"><a href="#ch6">6 章</a></td></tr><tr><td data-label="節">Weak & Strong RSI</td><td data-label="書いていること">モデルが次のモデルを作る再帰的な自己改善の、弱い形と強い形</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Governance of agents a big thing</td><td data-label="書いていること">会社の中でエージェントのための柵（ガードレール）を作ることが、新しい分野になる</td><td data-label="照らす章"><a href="#ch7">7 章</a></td></tr><tr><td data-label="節">The great convergence</td><td data-label="書いていること">関係なさそうな会社が、同じ所へ向かってぶつかる</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Give up faster in AI era</td><td data-label="書いていること">伸びなければ粘らず、早く次へ移る</td><td data-label="照らす章"><a href="#ch8">8 章</a></td></tr><tr><td data-label="節">Hardware design will accelerate & HW/SW co-design</td><td data-label="書いていること">ハードとソフトを一緒に設計するようになる</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Cool stuff is happening in robotics</td><td data-label="書いていること">ロボットの分野でも動きがある</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Vertically integrated biopharma</td><td data-label="書いていること">AI で縦につながった製薬会社が大きくなる</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Claude Conjectures</td><td data-label="書いていること">書いている途中に出た話題への言及</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Advanced biohacking</td><td data-label="書いていること">個人が AI で薬を設計して取り寄せる動きが出る</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Increasing transparency</td><td data-label="書いていること">世の中がより透明になり、情報を守ることは難しく、大事になる</td><td data-label="照らす章"><a href="#ch9">9 章</a></td></tr><tr><td data-label="節">Physics</td><td data-label="書いていること">物理の分野で AI が何をするかが楽しみ</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">AI Taste</td><td data-label="書いていること">AI が人に代わって道具を選ぶときの好みが三つある。AI が問いを解くやり方にも好みがある</td><td data-label="照らす章"><a href="#ch10">10 章</a></td></tr><tr><td data-label="節">Open Source & Open Weights</td><td data-label="書いていること">公開のモデルは先端から 2、3 四半期遅れるが、欠かせない</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Per country AI participation</td><td data-label="書いていること">国ごとに、AI にどう関わるかを考える</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">AI hedgefunds</td><td data-label="書いていること">AI で取引するヘッジファンドが来る</td><td data-label="照らす章">—</td></tr><tr><td data-label="節">Time displacement & optimism</td><td data-label="書いていること">人によって生きている時が違い、そのずれが表に出る。未来に楽観的になってよい</td><td data-label="照らす章"><a href="#ch11">11 章</a></td></tr></table></div>
 
-では、AI が広げる理解の差（理解負債）を返す力は、何でできているのか。Gil の見立てに照らすと、どこまで届いているのか。これがこの記事の問いです。
+この記事は、この順に、項目をこのサイトの repo に照らしていきます。照らす章の欄が空の節は、この repo に当たる事例がありません。<a class="info-i" href="#ks-material" aria-label="照らす repo について"></a>
+
+<details id="ks-material" data-peek hidden><summary>照らす repo</summary>
 
 材料は、pjdhiro が Claude と作っている、このサイトの公開の repo です。読み物と原典の訳のページは、11 月 7 日から 12 月 17 日までに、13 本から 198 本になりました。書き手の主力は Claude です。
 
-## 2　診断してみる：返す力は、どこにあるか
+</details>
+
+## 2　理解の差：Ramp into the singularity
+
+<a id="ch2"></a>
 
 <!--OPEN-->
 
-Gil は、AI の力は指数で伸びるのに、伝わり方は線形だ、と書きます。だから、AI に何ができるかの理解の差が開きます。
+Gil は、AI の力は指数で伸びるのに、伝わり方と広まり方は線形だ、と書きます。だから、AI に何ができるかの理解の差と、入れる差の二つが開きます。
 
-読み物「昔から積もった理解負債は、AI で清算されるのか」は、この差は昔からあり、AI で変わったのは規模と速さだ、と見ています。
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/comprehension-debt.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">昔から積もった理解負債は、AI で清算されるのか</span><span class="reader-linkcard__sub">負債の二つの面と、全体で見る視点。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html</span></span>
-</a>
-</div>
-
-このサイトでは、論のコアは pjdhiro が自分で書いて理解を返し、周辺は AI に任せて借りたまま進んでいます。どこまで借りるかに正解の比率は無く、人とプロジェクトによって違う、と pjdhiro は見ています。<!--出どころ:発言 2026-12-19-->
-
-pjdhiro は、Gil の三つの基準で、自分の働き方を Claude に診断させました。AI の使い方で 99% と 1% のどちらの側か、何を早く見切るか、2027 年に何に賭けるか、です。
-
-使い方は 1% の側でした。本流の commit は、12 月 19 日までに 5,000 件を超えています。12 月 7 日から 17 日の 11 日で、Claude が使ったトークンは約 89 億でした。
-
-Claude は最初、「早く見切る」を、続けるかやめるかで当てました。規約や、ページの分類と設計図を、やめる側に置いたのです。
-
-pjdhiro の見方は違いました。それらは、Claude が自分で判断して動くための決まりで、いちばん大事です。repo そのものが、Claude を導く文脈（ハーネス）になっています。
-
-そこで、お金の形で組み直しました。元手は、pjdhiro 一人が判定できる量です。借りは、AI が書いたのに、まだ判定していない分です。返す力はハーネスで、人の判定を、決まりや検査に移して増やします。
+この差を、このサイトでは理解負債として見ています。ノート「AI と理解負債」は、返すか抱えるかで決めずに、どこで借りて進み、どこで返すかを全体で見る、と書いています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-comprehension-debt.html">
@@ -76,15 +60,35 @@ pjdhiro の見方は違いました。それらは、Claude が自分で判断�
 </a>
 </div>
 
-## 3　返す力の中身：AI を導くハーネス
+このサイトでは、論のコアは pjdhiro が自分で書いて理解を返し、周辺は AI に任せて借りたまま進んでいます。どこまで借りるかに正解の比率は無く、人とプロジェクトによって違う、と pjdhiro は見ています。<!--出どころ:発言 2026-12-19-->
+
+## 3　1% の側：The 99%, 1%, 0.0001% of AI
+
+<a id="ch3"></a>
 
 <!--OPEN-->
 
-<a id="ks-harness"></a>前の章で返す力と呼んだハーネスは、この repo では六つの仕組みでできています。どれも、Claude が自分で判断して動けるようにするためのものです。Gil が挙げた、評価・群れ・統治・透明さも、小さな形でこの中で動いています。
+Gil は、この先二年で、AI をふつうに使う 99% と、道具を急いで取り込んで加速する 1% に分かれる、と書きます。
 
-一つ目は、二つの台帳です。見方の台帳には、Claude が pjdhiro と同じように判断できるように、判断の基準を書きます。誤りの型の台帳には、Claude がくり返す誤りを、型に分けて書きます。どちらも作業の初日に置きました。見方の台帳は 42 日で 769 回直され、12 月 16 日には、毎回読む短い「芯」を切り出しました。
+pjdhiro は、この基準で自分の働き方を Claude に診断させました。使い方は 1% の側でした。
 
-二つ目は、ずれの集め方です。pjdhiro は、Claude の書いたものを読み、判断がずれた所を、理由と一緒に書き留めます。それを、Claude が書き始める前に毎回読む指示に入れます。モデルを学習し直すのでなく、読ませた文脈で振る舞いを変えるやり方です。
+<details><summary>注 — 数の出どころ</summary>
+
+本流の commit は、12 月 19 日までに 5,000 件を超えています。12 月 7 日から 17 日の 11 日で、Claude が使ったトークンは約 89 億でした。どちらも repo の記録から数えました。
+
+</details>
+
+## 4　組み直しと評価：Reworking companies for the Agentic Age
+
+<a id="ch4"></a>
+
+<!--OPEN-->
+
+Gil は、工場が電力線に合わせて組み直されたように、会社も AI に合わせて流れと手順とチームを組み直す、と書きます。ロードマップから評価（evals）へ移るのか、とも問いかけます。
+
+この repo では、pjdhiro が Claude の書いたものを読み、判断がずれた所を、理由と一緒に書き留めます。それを、Claude が書き始める前に毎回読む指示に入れます。モデルを学習し直すのでなく、読ませた文脈で振る舞いを変えるやり方です。
+
+書き留めたずれは、人の判断を正解にした評価のセットとして働きます。先に道筋を決めるより、ずれと確かめを先に置いています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-collab.html">
@@ -92,27 +96,103 @@ pjdhiro の見方は違いました。それらは、Claude が自分で判断�
 </a>
 </div>
 
-三つ目は、決まりを仕組みに変える流れです。決まりは、まず文で書き、次に確かめの文を足し、最後に Claude の作業を止める仕組み（hook）にします。同じ型の誤りが 3 回を超えたら、文で注意するのをやめ、検査か作業の順番に変えます。人が毎回見張る代わりに、機械が止めます。
+## 5　群れ：Agentic Swarms
 
-四つ目は、ページの種類と設計図です。ページには、プログラムの部品にたとえた種類を付けています。たとえば、概念を説明するページは「ライブラリ」、手順を書くページは「やり方」です。各ページに、UML（プログラムの組み立てを図で描く書き方）のどこに当たるかの印を置き、サイト全体を図にしました。Claude は、この印を手がかりに、何をどこに置くかを判断します。
-
-五つ目は、群れの回し方です。多くの Claude のセッションが、作業ごとの写し（worktree）で同時に書いています。pjdhiro は指示を、付箋を並べたようなページ（アーティファクト）に書き、指揮役のセッションがそれを読んで作業をほかのセッションに出し、進み具合を返します。
-
-六つ目は、公開の扱いです。repo は履歴ごと公開しているので、本人が出すと決めていない言葉は、仕組みで止めます。原典の PDF は載せず、書誌と取得先を書きます。AI が読むための入口も置いています。
-
-この六つは、初めから設計したものではありません。作るページと、作り方を並べて直すうちに、あとから形になりました。作り方は、規約・検査・ページの種類という部品に分かれ、UML で描ける所まで組み上がっています。Gil が 2027 年に来ると書いたものの一部は、一人と AI の小さな規模で、もう試されているのかもしれません。
-
-## 4　この先は、まだ分からない
+<a id="ch5"></a>
 
 <!--OPEN-->
 
-返す力は何でできているか。この repo では、六つの仕組みのハーネスが返す力にあたり、コアで理解を返し、周辺で借りたまま進んでいます。どこまで借りるかは、この先も組み直します。
+Gil は、一つのエージェントから、並んで動く群れが当たり前になる、と書きます。swarm（群れ）という呼び名は怖く聞こえるので、言い方を選び直そう、とも書いています。
 
-まだ分からないことも残っています。一つは、返す力が、負債の増える速さに追いついているかで、まだ測れていません。もう一つは、群れがもっと増えたとき、指揮役を重ねるのか、人はどこで判断するのかです。
+この repo でも、多くの Claude のセッションが同時に書いています。作業ごとに写し（worktree）を分けて並べて動かしますが、管理が大変なので、pjdhiro は UI を、アーティファクト（Claude が作るページ）で独自に設けました。
 
-Gil は、未来に楽観的になってよい、と結んでいます。読み物「昔から積もった理解負債は、AI で清算されるのか」は、今を、AI という波が既存のものとぶつかっている最中だ、と見ています。その先に何が来るかは、まだ分かりません。
+それは、作業の画面の横に置いた、付箋を並べたような指示のページで、バックログや TODO リストのようなものです。pjdhiro は、指示を付箋に書きます。
 
-波がぶつかる、という見方は、このサイトの仮説「創造の 5 段階」（場・波・縁・渦・束）から来ています。
+指揮役のセッションが付箋を読み、作業をほかのセッションに出し、進み具合と返事を付箋に返します。
+
+## 6　計画とシステム思考：Suddenly everything works
+
+<a id="ch6"></a>
+
+<!--OPEN-->
+
+Gil は、2027 年には、建築・計画・プロセス管理のように、システム思考の要る分野で AI の使い方が強まり、10 倍になる、と書きます。続く節「Agentic swarms and systems thinking」では、群れを手順やシステムの問いに当てる所から、面白い進みが出る、と書きます。pjdhiro がいちばん気になったのは、この節です。
+
+このサイトは、プロジェクトの組み立て方（プロジェクトデザイン）を扱っています。概念ページ「計画とは」は、計画が、先が読めないことや、合意が無いことで外れる、と言われてきたことを並べています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/plan.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">計画とは</span><span class="reader-linkcard__sub">計画が外れる理由と、計画の立て方を並べた概念ページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/plan.html</span></span>
+</a>
+</div>
+
+この repo で書き留めたずれは、構想の作業では 71%、実行の作業では 15% でした。先の形を描く所ほど、AI と人の判断は離れます。計画に AI が 10 倍使われるなら、人の理解が追いつかない計画も、速く増えるのかもしれません。
+
+## 7　統治：Governance of agents a big thing
+
+<a id="ch7"></a>
+
+<!--OPEN-->
+
+Gil は、会社の中でエージェントのための柵（ガードレール）を作ることが、セキュリティの新しい分野になる、と書きます。
+
+この repo では、決まりを、まず文で書き、次に確かめの文を足し、最後に Claude の作業を止める仕組み（hook）にします。同じ型の誤りが 3 回を超えたら、文で注意するのをやめ、検査か作業の順番に変えます。
+
+決まりの元は、二つの台帳です。見方の台帳には、Claude が pjdhiro と同じように判断できるように、判断の基準を書きます。誤りの型の台帳には、Claude がくり返す誤りを、型に分けて書きます。
+
+<details><summary>注 — 台帳の数</summary>
+
+どちらも作業の初日に置きました。見方の台帳は 42 日で 769 回直され、12 月 16 日には、毎回読む短い「芯」を切り出しました。
+
+</details>
+
+## 8　早く見切る：Give up faster in AI era
+
+<a id="ch8"></a>
+
+<!--OPEN-->
+
+Gil は、AI の時代には、伸びなければ粘らず、早く次へ移るべきだ、と書きます。
+
+Claude は最初、この基準を、続けるかやめるかで当てました。規約や、ページの分類と設計図を、やめる側に置いたのです。
+
+pjdhiro の見方は違いました。それらは、Claude が自分で判断して動くための決まりで、いちばん大事です。repo そのものが、Claude を導く文脈（ハーネス）になっています。
+
+## 9　透明さ：Increasing transparency
+
+<a id="ch9"></a>
+
+<!--OPEN-->
+
+Gil は、AI で世の中がより透明になり、個人の情報を守ることは、難しく、大事になる、と書きます。
+
+この repo は履歴ごと公開しているので、本人が出すと決めていない言葉は、仕組みで止めます。原典の PDF は載せず、書誌と取得先を書きます。
+
+## 10　AI の好み：AI Taste
+
+<a id="ch10"></a>
+
+<!--OPEN-->
+
+Gil は、AI が人に代わって道具や行き先を選ぶようになる、と書きます。人に易しいもの、人に良く AI に易しいもの、エージェントがエージェントのために作ったもの、の三つの好みがある、と言います。
+
+この repo のページには、プログラムの部品にたとえた種類を付けています。たとえば、概念を説明するページは「ライブラリ」、手順を書くページは「やり方」です。
+
+各ページに、UML（プログラムの組み立てを図で描く書き方）のどこに当たるかの印を置き、サイト全体を図にしました。Claude は、この印を手がかりに、何をどこに置くかを判断します。AI が読むための入口も置いています。
+
+## 11　時間のずれと楽観：Time displacement & optimism
+
+<a id="ch11"></a>
+
+<!--OPEN-->
+
+Gil は、99% は一、二年前の世界に、1% は今に、ごく少数は未来に生きている、と書き、未来に楽観的になってよい、と結びます。
+
+当ててみると、評価・群れ・統治・AI が読む形は、一人と AI の小さな規模で、もう動いていました。どれも初めから設計したものではなく、作るページと作り方を並べて直すうちに、あとから形になりました。
+
+まだ分からないことも残っています。一つは、返す力が、理解の差の開く速さに追いついているかで、まだ測れていません。もう一つは、群れがもっと増えたとき、指揮役を重ねるのか、人はどこで判断するのかです。
+
+読み物「昔から積もった理解負債は、AI で清算されるのか」は、今を、AI という波が既存のものとぶつかっている最中だ、と見ています。波がぶつかる、という見方は、このサイトの仮説「創造の 5 段階」（場・波・縁・渦・束）から来ています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../cs/">
@@ -187,7 +267,7 @@ Gil は、未来に楽観的になってよい、と結んでいます。読み�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">昔から積もった理解負債は、AI で清算されるのか</span><span class="reader-linkcard__sub">負債の二つの面と、全体で見る視点。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-comprehension-debt.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と理解負債：どこで借りて、どこで返すかを、全体で見る</span><span class="reader-linkcard__sub">このページの 2 章を分けて詳しくした、理解負債の持ち方のノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と理解負債：どこで借りて、どこで返すかを、全体で見る</span><span class="reader-linkcard__sub">理解の差をどこで借りてどこで返すかを、詳しく書いたノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</span><span class="reader-linkcard__sub">コアを自分で書き、周辺を AI に任せた手当て。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
