@@ -444,7 +444,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.029",
+   "version": "1.030",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -5048,7 +5048,7 @@
    "authorship": "claude-own",
    "ditaType": "pdCatalog",
    "status": "beta",
-   "version": "1.064",
+   "version": "1.065",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
