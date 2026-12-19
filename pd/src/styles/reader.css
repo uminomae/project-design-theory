@@ -235,6 +235,21 @@ img.fig-compact {
     margin: 0 auto;
 }
 
+/* 図の幅の段：26rem でない大きさの図に付ける。中央に置く一枚の図は fig-compact と一緒に付ける（fig-compact fig-w24）。横に並べた図では一枚ずつに付け、並びは親の flex が決める（2026-12-20） */
+svg.fig-w12, img.fig-w12 { max-width: 12rem; }
+svg.fig-w12-5, img.fig-w12-5 { max-width: 12.5rem; }
+svg.fig-w13-5, img.fig-w13-5 { max-width: 13.5rem; }
+svg.fig-w15, img.fig-w15 { max-width: 15rem; }
+svg.fig-w16, img.fig-w16 { max-width: 16rem; }
+svg.fig-w17, img.fig-w17 { max-width: 17rem; }
+svg.fig-w18, img.fig-w18 { max-width: 18rem; }
+svg.fig-w24, img.fig-w24 { max-width: 24rem; }
+svg.fig-w30, img.fig-w30 { max-width: 30rem; }
+
+/* 大きさの違う二枚を横に並べ、狭い幅では縦に積む。小さいほう（fig-pair-sub）と大きいほう（fig-pair-main）（負債の読み物・2026-12-20） */
+svg.fig-pair-sub { flex: 1 1 13rem; max-width: 17rem; }
+svg.fig-pair-main { flex: 2 1 20rem; max-width: 26rem; }
+
 /* 横に並べた小さな図の下の添え書き：小さな字で、26rem までにして真ん中に置く（オイラーの等式の読み物・2026-12-20） */
 .reader-figure .fig-note {
     font-size: 0.8rem;
