@@ -3,7 +3,7 @@
 - 正本：knowledge/research/<page>/<page>.json（解説のページの側に置く。まとめはそれを借りる）
 - 印 <!--SUMMARY:<page>:page--> ：まとめのページの本文。一枚ずつのカード（section.sm-slide）を縦に並べる
   （スライドで一枚ずつ見せる切り替えは、ページを送るのと変わらないので置かない）。中ほどは story の図を
-  見方どうしの関係 → フローの上の位置 の順につなぐ。冒頭の一枚に、何のページかと詳しくは解説のページにあることの短い文と解説へのリンクカード（more）を置く。
+  見方どうしの関係 → フローの上の位置 の順につなぐ。table があれば、after の図の次に表の一枚（表の中身は別の JSON を JS が描く）と解説の章へのリンクを置く。冒頭の一枚に、何のページかと詳しくは解説のページにあることの短い文と解説へのリンクカード（more）を置く。
   部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・図の拡大の fig-zoom と fig-zoom-modal）を使う。
 - 印 <!--SUMMARY:<page>:embed--> ：解説のページの冒頭。図（説明と章へのリンクは図の中）・要点の畳み（着眼点・注意・対処）を、
   同じ JSON から組む。解説のページに同じ中身を手で書かない。対処は、解説の章の一文目の抜粋と章へのリンクだけ（リンクと抜粋は章が正本）。まとめには置かない。
@@ -71,6 +71,21 @@ def _lead(label, text, head=None):
     return f'<{tag} class="reader-lead">{lb}{h}{text}</{tag}>'
 
 
+def _table(t, ex):
+    """図のあとに置く表の一枚（2026-12-19・心の現状分析手法のエニアグラムの 81 升）。
+    表の中身は data-ennea-grid の JSON（src/content/enneagram-81.json）を src/enneagram-grid.js が描く。解説のページと同じ正本で、ここに写さない。
+    表のあとに、解説の当たる章へのリンクカードを一つ置く"""
+    k = t["link"]
+    return (f'<section class="sm-slide glow-card" id="{t["id"]}" aria-label="{t["title"]}">'
+            + _lead(t["label"], t["lead"], t["title"]) + "\n\n"
+            + f'<div class="ennea-grid" data-ennea-grid="{t["grid"]}"><noscript><p><a href="{t["fallback"]}">'
+            f'81 升の表は、エニアグラムとはのページにもあります。</a></p></noscript></div>\n\n'
+            f'<div class="reader-linkcards"><a class="reader-linkcard glow-link" href="{ex}#{k["anchor"]}">'
+            f'<span class="reader-linkcard__body"><span class="reader-linkcard__title">{k["label"]}</span>'
+            f'<span class="reader-linkcard__sub">{k["sub"]}</span>'
+            f'<span class="reader-linkcard__url">{k["url"]}</span></span></a></div>\n</section>')
+
+
 def _page(d):
     """部品は読み物の共通のもの（reader-lead・glow-card・reader-linkcard・fig-zoom）を使い、並べ方だけを summary-slides.css が足す"""
     ex = d["explain"]
@@ -87,6 +102,9 @@ def _page(d):
         out += [f'<section class="sm-slide sm-slide--fig glow-card" aria-label="{st["title"]}">'
                 + _lead(f'図 {i} / {len(d["story"])}', st["lead"], st["title"]),
                 "", f'<!--FIGURE:{st["figure"]}-->', "", "</section>", ""]
+        t = d.get("table")
+        if t and t["after"] == st["figure"]:
+            out += [_table(t, ex), ""]
     care = "".join(f"<li>{c}</li>" for c in d["care"]["items"])
     out += [f'<section class="sm-slide glow-card" aria-label="{d["care"]["title"]}">'
             + _lead("注意", f'<ul class="reader-lead__list">{care}</ul>', d["care"]["title"]) + "</section>", ""]

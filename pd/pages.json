@@ -2179,6 +2179,7 @@
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/psyche-asis-summary.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html"
    ],
    "calls": [
@@ -4851,12 +4852,13 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdGuideMap",
    "status": "beta",
-   "version": "1.033",
+   "version": "1.034",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html",
     "https://uminomae.github.io/project-design-theory/reader/self-stage-circle.html"

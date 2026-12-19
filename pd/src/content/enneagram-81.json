@@ -2,7 +2,8 @@
   "about": "エニアグラムの 81 升の表のデータ。型の名前・根の恐れ・根の願いはアレクサンダーとシュニプケの表の訳、レベルの名前はエニアグラムとはの章の本文。升の題（titles）と升の説明（notes）は、このページが型の根の恐れ・根の願いとレベルの名前から作った見本で、本の題や文の訳ではない。titles・notes は [型-1][レベル-1]。英語のページ（心の現状分析手法の英語の短い版）は、これを訳した enneagram-81-en.json を使う。ここを直したら、英語のデータも合わせて直す。",
   "pages": [
     "reader/enneagram.html#型の中の健全さの九つのレベル",
-    "reader/psyche-asis.html#pa-81"
+    "reader/psyche-asis.html#pa-81",
+    "reader/psyche-asis-summary.html#pas-81"
   ],
   "updated": "2026-12-14",
   "types": [
