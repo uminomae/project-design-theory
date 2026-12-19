@@ -2,7 +2,7 @@
 
 
 
-<!--分類「AI 協働のやり方」のノート（カテゴリ 全体の進め方・事例・2026-12-19）。AI 10X のノートの 2・3 章から、理解負債の持ち方を分けて詳しくした。事実は、公開のノート「AI の弱点を使い、コアは自分で書く」と「来年を当てずに、来年に構える」と、読み物「昔から積もった理解負債は、AI で清算されるのか」から取り、新しい事実は足さない。本人の言葉のカードは decisions.md の「出すと決めた本人の言葉」の「AI と 42 日の事例のノート」の行。地の文の「と pjdhiro は見ています」の見方は、2026-12-19 の対話で本人が記事に入れるよう頼んだもので、初めて読者に出す前に本人が確かめる。初めて読者に出すかは pjdhiro が決める--><!--出どころ:発言 2026-12-19-->
+<!--分類「AI 協働のやり方」のノート（カテゴリ 全体の進め方・事例・2026-12-19）。AI 10X のノートの 2・3 章から、理解負債の持ち方を分けて詳しくした。事実は、公開のノート「AI の弱点を使い、コアは自分で書く」と「AI ハーネス」と、読み物「昔から積もった理解負債は、AI で清算されるのか」から取り、新しい事実は足さない。本人の言葉のカードは decisions.md の「出すと決めた本人の言葉」の「AI と 42 日の事例のノート」の行。地の文の「と pjdhiro は見ています」の見方は、2026-12-19 の対話で本人が記事に入れるよう頼んだもので、初めて読者に出す前に本人が確かめる。初めて読者に出すかは pjdhiro が決める--><!--出どころ:発言 2026-12-19-->
 
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方を、Claude がまとめ、AI と作るこのサイトで、作る速さに理解が追いつかない差（理解負債）をどう持っているかを紹介しています。</p>
@@ -62,7 +62,7 @@ AI と組むと、書く量が人の読める量を超えます。このサイ�
 
 どこまで借りるかに、正解の比率はありません。人とプロジェクトによって違う、と pjdhiro は見ています。白か黒かで決めずに、外れる確率と、外れたら誰が払うかを見積もって、配分を先に決めておきます。<!--出どころ:発言 2026-12-19-->
 
-<details><summary>注 — 数の出どころ</summary><p>外の AI のレビューの時期と、直した回数は、ノート「AI の弱点を使い、コアは自分で書く」が repo の履歴から数えたものです。ページの数は、ノート「来年を当てずに、来年に構える」が数えたものです。</p></details>
+<details><summary>注 — 数の出どころ</summary><p>外の AI のレビューの時期と、直した回数は、ノート「AI の弱点を使い、コアは自分で書く」が repo の履歴から数えたものです。ページの数は、ノート「AI ハーネス」が数えたものです。</p></details>
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
@@ -86,11 +86,11 @@ pjdhiro の見方は違いました。それらは、Claude が自分で判断�
 
 AI は矛と盾の両方だ、と pjdhiro は見ています。AI は負債を生み、返す力も生みます。ただ、盾が守れるのは、機械が判定できる所だけです。しっくりくるか、公開するかは、pjdhiro が決めます。<!--出どころ:発言 2026-12-19-->
 
-返す力の中身は、ノート「来年を当てずに、来年に構える」が、六つの仕組みとして並べています。
+返す力の中身は、ノート「AI ハーネス」が、六つの仕組みとして並べています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-10x-2027.html#ks-harness">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">来年を当てずに、来年に構える — AI 10X の予想を読んで、この repo の先を空想する：返す力の中身：AI を導くハーネス</span><span class="reader-linkcard__sub">判断の台帳・ずれの集め方・決まりを仕組みに変える流れほか、六つの仕組み。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html#ks-harness</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI ハーネス：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る：返す力の中身：AI を導くハーネス</span><span class="reader-linkcard__sub">判断の台帳・ずれの集め方・決まりを仕組みに変える流れほか、六つの仕組み。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html#ks-harness</span></span>
 </a>
 </div>
 
@@ -181,7 +181,7 @@ AI と速く作るほど広がる理解の差を、どう持つか。このサ�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">昔から積もった理解負債は、AI で清算されるのか</span><span class="reader-linkcard__sub">理解負債の語と形を、歴史と心からたどる読み物。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-10x-2027.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">来年を当てずに、来年に構える — AI 10X の予想を読んで、この repo の先を空想する</span><span class="reader-linkcard__sub">AI を導く決まりと仕組みを、理解負債を返す力として見た事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI ハーネス：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る</span><span class="reader-linkcard__sub">AI を導く決まりと仕組みを、理解負債を返す力として見た事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</span><span class="reader-linkcard__sub">コアと周辺の分け方と、記録の数で見た AI と人の分かれ方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
@@ -207,4 +207,4 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 - [昔から積もった理解負債は、AI で清算されるのか](../reader/comprehension-debt.html)
 - [AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から](ai-42days-2.html)
-- [来年を当てずに、来年に構える — AI 10X の予想を読んで、この repo の先を空想する](ai-10x-2027.html)
+- [AI ハーネス：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る](ai-10x-2027.html)

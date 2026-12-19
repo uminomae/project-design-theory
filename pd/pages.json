@@ -235,14 +235,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html",
    "path": "pd/ai-collab/ai-10x-2027.html",
-   "title": "来年を当てずに、来年に構える — AI 10X の予想を読んで、この repo の先を空想する | プロジェクトデザイン",
+   "title": "AI ハーネス：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.005",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -422,7 +422,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
