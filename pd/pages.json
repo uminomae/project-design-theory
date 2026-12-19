@@ -28,6 +28,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-governance.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
@@ -242,7 +243,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.004",
+   "version": "1.005",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -252,6 +253,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -409,6 +411,29 @@
     "https://uminomae.github.io/project-design-theory/reader/insight.html",
     "https://uminomae.github.io/project-design-theory/reader/love-trajectory.html",
     "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
+   "path": "pd/ai-collab/ai-comprehension-debt.html",
+   "title": "AI と理解負債：どこで借りて、どこで返すかを、全体で見る | プロジェクトデザイン",
+   "lang": "ja",
+   "knowledgeType": "proc",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-view",
+   "ditaType": "pdPractice",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html"
    ]
   },
   {
@@ -586,6 +611,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-governance.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
@@ -5676,7 +5702,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.091",
+   "version": "1.092",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -5746,6 +5772,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-governance.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
@@ -6015,7 +6042,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.007",
+   "version": "1.008",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"

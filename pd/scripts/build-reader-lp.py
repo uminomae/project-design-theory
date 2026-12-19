@@ -644,6 +644,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI と理解負債（AI協働のやり方のノート・AI 10X のノートの 2・3 章から分けた・工事中・2026-12-19）
+        ROOT / "knowledge/research/ai-comprehension-debt/READER-ai-comprehension-debt.md",
+        ROOT / "scripts/reader-ai-comprehension-debt-template.html",
+        ROOT / "ai-collab/ai-comprehension-debt.html",
+        "flow",
+    ),
+    (
         # エフェクチュエーションを実際にやるときの、細かな知識（ガイド・旧題「何をつくるかと、何を観るか」・日本語だけ・2026-12-14・付箋 i20261214081022ew4）
         ROOT / "knowledge/research/psyche-effectuation/READER-psyche-effectuation.md",
         ROOT / "scripts/reader-psyche-effectuation-template.html",

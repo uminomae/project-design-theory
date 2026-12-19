@@ -115,7 +115,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-10x-2027/READER-ai-10x-2027.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>来年を当てずに、来年に構える — AI 10X の予想を読んで、この repo の先を空想する <span class="reader-version" data-reader-version="1.004" title="版。直すたびに 0.001 上がります">ver. 1.004</span></h1>
+                <h1>来年を当てずに、来年に構える — AI 10X の予想を読んで、この repo の先を空想する <span class="reader-version" data-reader-version="1.005" title="版。直すたびに 0.001 上がります">ver. 1.005</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：事例</p>
             </header>
             <article class="reader-article prose-block">
@@ -168,13 +168,14 @@ AI の使い方が 10 倍になる年に、AI と作る場は、理解の差（�
 </a>
 </div>
 
-<p>同じ読み物で、pjdhiro は、どの負債で進み、どれを返すかを、全体で見る視点が要る、と見ています。挙げているのは、ボストン・コンサルティング・グループのポートフォリオ・マネジメントです。育つ製品と稼ぐ製品を組み合わせて持つ、という考え方です。</p>
-<p>サイトを作るときの手当てを、pjdhiro はこう振り返っています。引用の中の LDD は、中心の読み物「Love駆動開発と呼びたいもの」の英語の頭文字です。</p>
-<blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の言葉：</strong>理解負債の恐怖に対して、LDD・心の現状分析などコアをしっかりと自身で文章を作るように構築し、論の周辺は AI に任せて、雲のように輪郭・外周は浅く・曖昧にした。</p>
-</blockquote>
-<p>これも配分の一つと読めます。コアでは理解を返しながら進み、周辺では理解を借りたまま進んでいます。</p>
-<p>どこまで借りるかに、正解の比率はありません。人とプロジェクトによって違う、と pjdhiro は見ています。白か黒かで決めずに、外れる確率と、外れたら誰が払うかを見積もって、配分を先に決めておきます。</p>
+<p>このサイトでは、論のコアは pjdhiro が自分で書いて理解を返し、周辺は AI に任せて借りたまま進んでいます。どこまで借りるかに正解の比率は無く、人とプロジェクトによって違う、と pjdhiro は見ています。</p>
+<p>どこで借りてどこで返すかの持ち方は、ノート「AI と理解負債」に分けて詳しく書いています。</p>
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ai-comprehension-debt.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と理解負債：どこで借りて、どこで返すかを、全体で見る</span><span class="reader-linkcard__sub">コアで返し周辺で借りる配分と、元手・借り・返す力の形。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html</span></span>
+</a>
+</div>
+
 </div></details><details class="sec" id="3-診断してみる白か黒かから配分へ" open><summary><h2 class="sec-h2">3　診断してみる：白か黒かから、配分へ</h2></summary><div class="secbody">
 
 
@@ -182,12 +183,11 @@ AI の使い方が 10 倍になる年に、AI と作る場は、理解の差（�
 <p>使い方は 1% の側でした。本流の commit は、12 月 19 日までに 5,000 件を超えています。12 月 7 日から 17 日の 11 日で、Claude が使ったトークンは約 89 億でした。</p>
 <p>Claude は最初、「早く見切る」を、続けるかやめるかで当てました。規約や、ページの分類と設計図を、やめる側に置いたのです。</p>
 <p>pjdhiro の見方は違いました。それらは、Claude が自分で判断して動くための決まりで、いちばん大事です。repo そのものが、Claude を導く文脈（ハーネス）になっています。ただ、一度に読める量には限りがあります。</p>
-<p>そこで、お金の形で組み直しました。元手は、pjdhiro 一人が判定できる量です。借りは、AI が書いたのに、まだ判定していない分です。返す力はハーネスで、人の判定を、決まりや検査に移して増やします。返せない分は、工事中にしたり、AI だけが読む層に置いたりします。</p>
-<p>AI は矛と盾の両方だ、と pjdhiro は見ています。AI は負債を生み、返す力も生みます。ただ、盾が守れるのは、機械が判定できる所だけです。しっくりくるか、公開するかは、pjdhiro が決めます。</p>
+<p>そこで、お金の形で組み直しました。元手は、pjdhiro 一人が判定できる量です。借りは、AI が書いたのに、まだ判定していない分です。返す力はハーネスで、人の判定を、決まりや検査に移して増やします。この形と、返せない分の置き方は、ノート「AI と理解負債」の 3 章に書いています。</p>
 </div></details><details class="sec" id="4-返す力の中身ai-を導くハーネス" open><summary><h2 class="sec-h2">4　返す力の中身：AI を導くハーネス</h2></summary><div class="secbody">
 
 
-<p>前の章で返す力と呼んだハーネスは、この repo では六つの仕組みでできています。どれも、Claude が自分で判断して動けるようにするためのものです。Gil が挙げた、評価・群れ・統治・透明さも、小さな形でこの中で動いています。</p>
+<p><a id="ks-harness"></a>前の章で返す力と呼んだハーネスは、この repo では六つの仕組みでできています。どれも、Claude が自分で判断して動けるようにするためのものです。Gil が挙げた、評価・群れ・統治・透明さも、小さな形でこの中で動いています。</p>
 <p>一つ目は、二つの台帳です。見方の台帳には、Claude が pjdhiro と同じように判断できるように、判断の基準を書きます。誤りの型の台帳には、Claude がくり返す誤りを、型に分けて書きます。どちらも作業の初日に置きました。見方の台帳は 42 日で 769 回直され、12 月 16 日には、毎回読む短い「芯」を切り出しました。</p>
 <p>二つ目は、ずれの集め方です。pjdhiro は、Claude の書いたものを読み、判断がずれた所を、理由と一緒に書き留めます。それを、Claude が書き始める前に毎回読む指示に入れます。モデルを学習し直すのでなく、読ませた文脈で振る舞いを変えるやり方です。人の判断を正解にした評価のセットであり、前の誤りがまた出ていないかを見る、回帰テストにも近い、とノート「AI協働の進め方」は書いています。</p>
 <div class="reader-linkcards">
@@ -269,6 +269,9 @@ AI の使い方が 10 倍になる年に、AI と作る場は、理解の差（�
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/comprehension-debt.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">昔から積もった理解負債は、AI で清算されるのか</span><span class="reader-linkcard__sub">負債の二つの面と、全体で見る視点。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="ai-comprehension-debt.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と理解負債：どこで借りて、どこで返すかを、全体で見る</span><span class="reader-linkcard__sub">このページの 2・3 章を分けて詳しくした、理解負債の持ち方のノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
 <img class="reader-linkcard__thumb" src="../assets/ogp/ai-42days-2.png" alt="" width="1200" height="630" loading="lazy">
