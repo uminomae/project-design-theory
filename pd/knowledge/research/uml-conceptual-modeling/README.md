@@ -274,3 +274,4 @@
 |---|---|---|---|
 | 1 般若心経 | ce2b3c75e | 印 `individual`（uml_class_marks.py・uml_form_marks.py・uml_model.py）・設計書 §8.5 の一行・般若心経の正本・図・図の説明 | しっくりくる（pjdhiro・2026-12-19） |
 | 2 影響を受けた経営学 | 9e74f9371 | instances の印の三つ目・四つ目の欄（種類・関わり。uml_form_marks.py・uml_class_marks.py の欄の数・uml_model.py）・設計書 §8.7 の一行・influences-management の正本・図・図の説明。頭の段は 737a30ff0 で外した（戻すときは 737a30ff0、9e74f9371 の順） | 頭の段を外した形で、しっくりくる（pjdhiro・2026-12-19） |
+| 3 UML | 475f4db6c | 印 `individual`（一般の語「モデルの言語」を、UML が属す種類として描く）・設計書 §8.5 の一行の数・UML の正本・図・図の説明（図に無い制約の注の句も外した） | まだ |

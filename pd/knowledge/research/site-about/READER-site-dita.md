@@ -1,8 +1,21 @@
 # DITA で見る：一枚の中身の型
 
 <div class="reader-lead glow-card" id="sdita-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>技術文書を部品に分けて書くための型の組「<a href="dita.html">DITA</a>」を当てると、このサイトの一枚の中身が、語の説明か、問いの探りか、やり方か、引くための表かが、型の名で分かります。読む前に、そのページがどんな形で書かれているかが見えます。</p>
-<p>このページは、<a href="site-architecture.html">このサイトのページの種類</a>を、外の物差しで見るページの一つです。</p>
+<p>このページは、Claude が自分で、DITA とこのサイトをつなぎ、DITA の型の言葉で、このサイトの一枚ごとの中身の形を読み替えています。</p>
+<p>問い：このサイトの一枚の中身は、どんな形で書かれているのでしょうか。</p>
+<p>今のところの答え：語の説明・原典の訳・問いの探りの型が多く、どれも DITA の元の型からこのサイト向けに足した型です。</p>
+<p>骨格：型ごとの数から始め、DITA の型をこのサイトに当てる読み替えと収まらない所を置き、判断の基準と一枚ごとの当てはめへ進みます。</p>
+</div>
+
+このページは、このサイトのページの種類を、外の物差しで見るページの一つです。DITA そのものの説明と、ページの種類の全体は、別のページにあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="dita.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">DITA とは</span><span class="reader-linkcard__sub">OASIS が仕様を出している、技術文書を型を持つ topic に分けて書く仕組みを、DITA 1.3 の本文で定義します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/dita.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="site-architecture.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトのページの種類</span><span class="reader-linkcard__sub">ページの種類と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-architecture.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>

@@ -1,8 +1,21 @@
 # UML で見る：論の概念と、ファイルと使われ方
 
 <div class="reader-lead glow-card" id="suml-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>ソフトウェアの設計を描く言語「<a href="uml.html">UML</a>」でこのサイトを描くと、ページは原稿から作られるファイルになり、読み手と LLM に使われる仕組みになり、ほかのページの語を頼る部品になります。論の概念も、一つの概念を一つのクラスとして描けます。</p>
-<p>このページは、<a href="site-architecture.html">このサイトのページの種類</a>を、外の物差しで見るページの一つです。</p>
+<p>このページは、Claude が自分で、UML とこのサイトをつなぎ、UML の要素と印で、論の概念とファイルと使われ方を読み替えています。</p>
+<p>問い：このサイトを UML で描くと、論の概念と、文書を作って公開する仕組みは、どんな形になるのでしょうか。</p>
+<p>今のところの答え：論の概念は一つの概念を一つのクラスとして描け、組み立てはファイル・使われ方・ページどうしの三つの面に分かれます。</p>
+<p>骨格：UML の図とページの中身の図から始め、要素と印の読み替えと収まらない所を置き、判断の基準と、分類ごとの数・ページ・当てはめへ進みます。</p>
+</div>
+
+このページは、このサイトのページの種類を、外の物差しで見るページの一つです。UML そのものの説明と、ページの種類の全体は、別のページにあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="uml.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">UML とは</span><span class="reader-linkcard__sub">OMG が仕様を出している、システムをモデルとして描く言語を、仕様の本文で定義します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/uml.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="site-architecture.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトのページの種類</span><span class="reader-linkcard__sub">ページの種類と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-architecture.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>

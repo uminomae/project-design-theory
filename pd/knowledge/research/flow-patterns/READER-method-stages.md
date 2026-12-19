@@ -1,9 +1,18 @@
 # メンバーの自我の発達段階から、進め方をデザインする
 
 <div class="reader-lead glow-card" id="ms-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>プロジェクトを設計すると、どの管理手法を採るか、という問いに必ず出会います。計画を先に立てるか、くり返して少しずつ作るか。けれども、手法の論文を並べると、手法が向く場の条件には、外の環境と並んで、人の側の条件も入っていました。</p>
-<p>そこで、進め方を一つの型で選ばず、区切りの長さや決め方のような部品に分けて、メンバーの様子に合わせて組む案を置きます。成人の発達の研究が書いてきた段階の記述は、その様子を読む手がかりの一つになるかもしれません。</p>
-<p>Claude が論文を調べて組んだページです。🚧 まだ中途半端なページです。どの管理手法を採るかの全体は、総論の「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」で見渡しています。</p>
+<p>このページは、pjdhiro の依頼で Claude が手法の論文と自我の発達段階の研究を調べ、メンバーの様子に合わせて、進め方を部品ごとに組むやり方を書いています。</p>
+<p>問い：プロジェクトの進め方は、何に合わせて選び、どう組めばよいのでしょうか。</p>
+<p>今のところの答え：進め方を六つの部品に分け、段階の記述を手がかりに、メンバーの様子に合わせて部品ごとに組みます。</p>
+<p>骨格：手法の論文から人の条件を取り出して段階の記述に重ね、段階の目安を置いてから、部品を組み、面ごとに混ぜ、環境の見立てと合わせます。</p>
+</div>
+
+どの管理手法を採るかの全体を探していた方には、総論のページがあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="method-design.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの進め方をデザインする</span><span class="reader-linkcard__sub">手法の系譜と組み合わせる見方を見て、状況を環境と人の両方から見立てる面を並べる総論</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>
