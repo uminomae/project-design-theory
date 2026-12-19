@@ -1,28 +1,28 @@
-# 来年を当てずに、来年に構える — AI 10X の予想を読んで、この repo の先を空想する
+# AI ハーネス：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る
 
 
 
 <!--分類「AI 協働のやり方」のノート（カテゴリ 事例・2026-12-19）。材料帳と下書きは .cache/note-eladgil-2027（git に入らない）。本人の言葉のカードは decisions.md の「出すと決めた本人の言葉」の「AI と 42 日の事例のノート」の行。地の文の「と pjdhiro は見ています」の見方は、2026-12-19 の対話で本人が記事に入れるよう頼んだもので、初めて読者に出す前に本人が確かめる。初めて読者に出すかは pjdhiro が決める--><!--出どころ:発言 2026-12-19-->
 
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の見方を、Claude がまとめ、AI と作るこのサイトの repo（ファイルと履歴の置き場）が理解負債をどう持つかを、投資家の Elad Gil の 2027 年の見立てに照らして紹介しています。</p>
-<p>問い：AI が広げる理解の差（理解負債）を、どうするのでしょうか。</p>
-<p>今のところの答え：返すか抱えるかで決めずに、どこで借りてどこで返すかを、全体で見ます。返す力は、AI を導く決まりと仕組み（ハーネス）です。</p>
-<p>骨格：Gil の見立てから問いを立て、理解負債を借りとして見て、診断で返す力に気づき、その中身の六つの仕組みを見てから、答えと残る問いに戻ります。</p>
+<p>このページは、pjdhiro の見方を、Claude がまとめ、AI と作るこのサイトの repo（ファイルと履歴の置き場）を導く決まりと仕組み（ハーネス）を、投資家の Elad Gil の 2027 年の見立てに照らして紹介しています。</p>
+<p>問い：AI が広げる理解の差（理解負債）を返す力は、この repo では何でできているのでしょうか。</p>
+<p>今のところの答え：返す力は、AI を導く六つの仕組み（ハーネス）です。Gil が 2027 年に来ると書いたものの一部は、もう小さな形で動いているのかもしれません。</p>
+<p>骨格：Gil の見立てから問いを立て、診断で返す力がどこにあるかに気づき、ハーネスの六つの仕組みを見てから、答えと残る問いに戻ります。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
 
 <div class="reader-lead"><span class="reader-lead__label">問い</span>
-AI の使い方が 10 倍になる年に、AI と作る場は、理解の差（理解負債）をどう持てばよいか。
+AI の使い方が 10 倍になる年に、AI と作る場で、理解の差（理解負債）を返す力は何でできているか。
 </div>
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-<p>理解負債は、返すか抱えるかの二つで決めずに、どこで借りて進み、どこで返すかを、全体のつり合いで見ます。どこまで借りるかは、人とプロジェクトによって違います。</p>
-<p>AI は負債を生み、返す力も生みます。この repo では、AI を導く決まりと仕組み（ハーネス）が、返す力にあたります。判断の台帳・ずれの集め方・決まりを仕組みに変える流れ・ページの種類・群れの回し方・公開の扱いの六つです。</p>
+<p>この repo では、AI を導く決まりと仕組み（ハーネス）が、返す力にあたります。判断の台帳・ずれの集め方・決まりを仕組みに変える流れ・ページの種類・群れの回し方・公開の扱いの六つです。</p>
+<p>どこで借りて進み、どこで返すかは、全体のつり合いで見ます。どこまで借りるかは、人とプロジェクトによって違います。</p>
 </div>
 
-<p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。先の見立ては当てるためでなく、構えを置くために読んでいます。負債の形での読み直しと、この先の空想は、Claude の読みです。引用のカードが pjdhiro の言葉で、ほかの文は Claude が書いています。</p>
+<p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。先の見立ては当てるためでなく、構えを置くために読んでいます。負債の形での読み直しと、この先の空想は、Claude の読みです。本人の見方は、文末で本人の見方だと分かるように書き、ほかの文は Claude が書いています。</p>
 
 ## 1　Gil の見立てと、この記事の問い
 
@@ -32,7 +32,7 @@ AI の使い方が 10 倍になる年に、AI と作る場は、理解の差（�
 
 pjdhiro がいちばん気になったのは、計画やプロセス管理のように、システム思考の要る分野で、AI の使い方が 10 倍になる、という見立てです。
 
-このサイトは、プロジェクトの組み立て方（プロジェクトデザイン）を扱っています。概念ページ「計画とは」が並べるように、計画は、先が読めないことや、合意が無いことで外れる、と言われてきました。計画に AI が 10 倍使われるなら、人の理解が追いつかない計画も、速く増えるのかもしれません。
+概念ページ「計画とは」が並べるように、計画は、先が読めないことや、合意が無いことで外れる、と言われてきました。計画に AI が 10 倍使われるなら、人の理解が追いつかない計画も、速く増えるのかもしれません。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/plan.html">
@@ -40,17 +40,17 @@ pjdhiro がいちばん気になったのは、計画やプロセス管理のよ
 </a>
 </div>
 
-では、AI が広げる理解の差（理解負債）を、どうするのか。この記事の答えは、返すか抱えるかで決めずに、どこで借りてどこで返すかを、全体で見る、です。
+では、AI が広げる理解の差（理解負債）を返す力は、何でできているのか。Gil の見立てに照らすと、どこまで届いているのか。これがこの記事の問いです。
 
 材料は、pjdhiro が Claude と作っている、このサイトの公開の repo です。読み物と原典の訳のページは、11 月 7 日から 12 月 17 日までに、13 本から 198 本になりました。書き手の主力は Claude です。
 
-## 2　理解負債を、借りとして見る
+## 2　診断してみる：返す力は、どこにあるか
 
 <!--OPEN-->
 
 Gil は、AI の力は指数で伸びるのに、伝わり方は線形だ、と書きます。だから、AI に何ができるかの理解の差が開きます。
 
-読み物「昔から積もった理解負債は、AI で清算されるのか」は、この差は昔からあり、AI で変わったのは規模と速さだ、と見ています。負債には、返す面と、先へ進む面があります。借りれば、元手より大きく動けます。その代わりに、返す約束が残ります。
+読み物「昔から積もった理解負債は、AI で清算されるのか」は、この差は昔からあり、AI で変わったのは規模と速さだ、と見ています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/comprehension-debt.html">
@@ -60,29 +60,23 @@ Gil は、AI の力は指数で伸びるのに、伝わり方は線形だ、と�
 
 このサイトでは、論のコアは pjdhiro が自分で書いて理解を返し、周辺は AI に任せて借りたまま進んでいます。どこまで借りるかに正解の比率は無く、人とプロジェクトによって違う、と pjdhiro は見ています。<!--出どころ:発言 2026-12-19-->
 
-どこで借りてどこで返すかの持ち方は、ノート「AI と理解負債」に分けて詳しく書いています。
-
-<div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="ai-comprehension-debt.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と理解負債：どこで借りて、どこで返すかを、全体で見る</span><span class="reader-linkcard__sub">コアで返し周辺で借りる配分と、元手・借り・返す力の形。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html</span></span>
-</a>
-</div>
-
-## 3　診断してみる：白か黒かから、配分へ
-
-<!--OPEN-->
-
 pjdhiro は、Gil の三つの基準で、自分の働き方を Claude に診断させました。AI の使い方で 99% と 1% のどちらの側か、何を早く見切るか、2027 年に何に賭けるか、です。
 
 使い方は 1% の側でした。本流の commit は、12 月 19 日までに 5,000 件を超えています。12 月 7 日から 17 日の 11 日で、Claude が使ったトークンは約 89 億でした。
 
 Claude は最初、「早く見切る」を、続けるかやめるかで当てました。規約や、ページの分類と設計図を、やめる側に置いたのです。
 
-pjdhiro の見方は違いました。それらは、Claude が自分で判断して動くための決まりで、いちばん大事です。repo そのものが、Claude を導く文脈（ハーネス）になっています。ただ、一度に読める量には限りがあります。
+pjdhiro の見方は違いました。それらは、Claude が自分で判断して動くための決まりで、いちばん大事です。repo そのものが、Claude を導く文脈（ハーネス）になっています。
 
-そこで、お金の形で組み直しました。元手は、pjdhiro 一人が判定できる量です。借りは、AI が書いたのに、まだ判定していない分です。返す力はハーネスで、人の判定を、決まりや検査に移して増やします。この形と、返せない分の置き方は、ノート「AI と理解負債」の 3 章に書いています。
+そこで、お金の形で組み直しました。元手は、pjdhiro 一人が判定できる量です。借りは、AI が書いたのに、まだ判定していない分です。返す力はハーネスで、人の判定を、決まりや検査に移して増やします。
 
-## 4　返す力の中身：AI を導くハーネス
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ai-comprehension-debt.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と理解負債：どこで借りて、どこで返すかを、全体で見る</span><span class="reader-linkcard__sub">元手・借り・返す力の形と、返せない分の置き方を詳しく書いたノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html</span></span>
+</a>
+</div>
+
+## 3　返す力の中身：AI を導くハーネス
 
 <!--OPEN-->
 
@@ -90,37 +84,35 @@ pjdhiro の見方は違いました。それらは、Claude が自分で判断�
 
 一つ目は、二つの台帳です。見方の台帳には、Claude が pjdhiro と同じように判断できるように、判断の基準を書きます。誤りの型の台帳には、Claude がくり返す誤りを、型に分けて書きます。どちらも作業の初日に置きました。見方の台帳は 42 日で 769 回直され、12 月 16 日には、毎回読む短い「芯」を切り出しました。
 
-二つ目は、ずれの集め方です。pjdhiro は、Claude の書いたものを読み、判断がずれた所を、理由と一緒に書き留めます。それを、Claude が書き始める前に毎回読む指示に入れます。モデルを学習し直すのでなく、読ませた文脈で振る舞いを変えるやり方です。人の判断を正解にした評価のセットであり、前の誤りがまた出ていないかを見る、回帰テストにも近い、とノート「AI協働の進め方」は書いています。
+二つ目は、ずれの集め方です。pjdhiro は、Claude の書いたものを読み、判断がずれた所を、理由と一緒に書き留めます。それを、Claude が書き始める前に毎回読む指示に入れます。モデルを学習し直すのでなく、読ませた文脈で振る舞いを変えるやり方です。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-collab.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</span><span class="reader-linkcard__sub">ずれを書き留め、毎回読む指示に入れて、評価のセットのように使う進め方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</span><span class="reader-linkcard__sub">ずれを書き留めて毎回読む指示に入れ、人の判断を正解にした評価のセットや回帰テストのように使う進め方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab.html</span></span>
 </a>
 </div>
-
-ずれは、どの作業でも同じではありませんでした。構想の作業では 71%、実行の作業では 15% です。先の形を描く所ほど、AI と人の判断は離れます。
 
 三つ目は、決まりを仕組みに変える流れです。決まりは、まず文で書き、次に確かめの文を足し、最後に Claude の作業を止める仕組み（hook）にします。同じ型の誤りが 3 回を超えたら、文で注意するのをやめ、検査か作業の順番に変えます。人が毎回見張る代わりに、機械が止めます。
 
 四つ目は、ページの種類と設計図です。ページには、プログラムの部品にたとえた種類を付けています。たとえば、概念を説明するページは「ライブラリ」、手順を書くページは「やり方」です。各ページに、UML（プログラムの組み立てを図で描く書き方）のどこに当たるかの印を置き、サイト全体を図にしました。Claude は、この印を手がかりに、何をどこに置くかを判断します。
 
-五つ目は、群れの回し方です。この repo でも、多くの Claude のセッションが同時に書いています。作業ごとに写し（worktree）を分けて並べて動かしますが、管理が大変なので、pjdhiro は UI を、アーティファクト（Claude が作るページ）で独自に設けました。作業の画面の横に置いた、付箋を並べたような指示のページで、バックログや TODO リストのようなものです。pjdhiro は、指示を付箋に書きます。指揮役のセッションが付箋を読み、作業をほかのセッションに出し、進み具合と返事を付箋に返します。
+五つ目は、群れの回し方です。多くの Claude のセッションが、作業ごとの写し（worktree）で同時に書いています。pjdhiro は指示を、付箋を並べたようなページ（アーティファクト）に書き、指揮役のセッションがそれを読んで作業をほかのセッションに出し、進み具合を返します。
 
 六つ目は、公開の扱いです。repo は履歴ごと公開しているので、本人が出すと決めていない言葉は、仕組みで止めます。原典の PDF は載せず、書誌と取得先を書きます。AI が読むための入口も置いています。
 
 この六つは、初めから設計したものではありません。作るページと、作り方を並べて直すうちに、あとから形になりました。作り方は、規約・検査・ページの種類という部品に分かれ、UML で描ける所まで組み上がっています。Gil が 2027 年に来ると書いたものの一部は、一人と AI の小さな規模で、もう試されているのかもしれません。
 
-## 5　この先は、まだ分からない
+## 4　この先は、まだ分からない
 
 <!--OPEN-->
 
-理解負債をどうするか。この repo では、コアで理解を返し、周辺で借りたまま進み、返す力をハーネスで増やしています。どこまで借りるかは、この先も組み直します。
+返す力は何でできているか。この repo では、六つの仕組みのハーネスが返す力にあたり、コアで理解を返し、周辺で借りたまま進んでいます。どこまで借りるかは、この先も組み直します。
 
 まだ分からないことも残っています。一つは、返す力が、負債の増える速さに追いついているかで、まだ測れていません。もう一つは、群れがもっと増えたとき、指揮役を重ねるのか、人はどこで判断するのかです。
 
 Gil は、未来に楽観的になってよい、と結んでいます。読み物「昔から積もった理解負債は、AI で清算されるのか」は、今を、AI という波が既存のものとぶつかっている最中だ、と見ています。その先に何が来るかは、まだ分かりません。
 
-波がぶつかる、という見方は、このサイトの「創造の 5 段階」から来ています。物事が生まれるとき、場・波・縁・渦・束の段をたどる、という仮説です。同じ読み物は、今の AI を、波が既存のものとぶつかって縁を作っている所に置いています。
+波がぶつかる、という見方は、このサイトの仮説「創造の 5 段階」（場・波・縁・渦・束）から来ています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../cs/">
@@ -128,7 +120,7 @@ Gil は、未来に楽観的になってよい、と結んでいます。読み�
 </a>
 </div>
 
-だから、当てるより構えます。どこで借りてどこで返すかを、来た未来に合わせて組み直していきます。理解負債の読み物から順にたどると、この repo が何を大事にしているかが見えてきます。
+だから、当てるより構えます。どこで借りてどこで返すかを、来た未来に合わせて組み直していきます。
 
 ## この使い方が働く条件
 
@@ -179,7 +171,7 @@ Gil は、未来に楽観的になってよい、と結んでいます。読み�
 
 #### 本人の言葉と、AI の説明を分ける
 
-- 「pjdhiro の言葉：」のカードは、本人の言葉です。ほかの文は、Claude が書いた説明です
+- 本人の見方は、文末で本人の見方だと分かるように書いています。ほかの文は、Claude が書いた説明です
 - AI のまとめを、本人の言葉として書き戻しません
 
 </details>
@@ -195,7 +187,7 @@ Gil は、未来に楽観的になってよい、と結んでいます。読み�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">昔から積もった理解負債は、AI で清算されるのか</span><span class="reader-linkcard__sub">負債の二つの面と、全体で見る視点。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-comprehension-debt.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と理解負債：どこで借りて、どこで返すかを、全体で見る</span><span class="reader-linkcard__sub">このページの 2・3 章を分けて詳しくした、理解負債の持ち方のノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と理解負債：どこで借りて、どこで返すかを、全体で見る</span><span class="reader-linkcard__sub">このページの 2 章を分けて詳しくした、理解負債の持ち方のノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</span><span class="reader-linkcard__sub">コアを自分で書き、周辺を AI に任せた手当て。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
