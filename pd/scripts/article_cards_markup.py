@@ -152,8 +152,10 @@ def items(lang: str, data: dict) -> list[dict]:
         it = article(a[lang])
         it["cats"] = a["categories"]
         out.append(it)
-    # 静的な並びは「更新の新しい順」（JS の既定と同じ。ノートは書き直し続けるため）。同じ日なら題の順
+    # 静的な並びは「更新の新しい順」（JS の既定と同じ。ノートは書き直し続けるため）。
+    # 更新は日付だけなので、同じ日なら公開の新しい順、それも同じなら題の順（2026-12-19・同じ日の中が題の順で、新しい順に見えなかった）
     out.sort(key=lambda it: it["title"])
+    out.sort(key=lambda it: it["published"], reverse=True)
     out.sort(key=lambda it: it["modified"], reverse=True)
     return out
 
