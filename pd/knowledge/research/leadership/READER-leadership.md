@@ -197,7 +197,7 @@
 - [ミンツバーグの学派を、駆動源と創造の流れで見る](mintzberg-schools.html)：戦略の形成を、環境・リーダーシップ・組織の三つの力の絡み合いとして追う論文
 - [野中郁次郎の理想を目指すとき、どこに気をつけるか](nonaka-complement.html)：SECI と場とリーダーシップの論文
 - [心理的安全性とは](psychological-safety.html)：率いる人の発達の段階と組織の変容（ルークとトーバート）
-- [人間関係のスキル](interpersonal-skills.html#is-leadership)：人と関わる力の一つとして
+- [人間関係のスキルのガイド](interpersonal-skills.html#is-leadership)：人と関わる力の一つとして
 - [2032 年に求められるスキルと、このサイトの読み物](wef-2027-skills.html)：「リーダーシップと社会的影響力」の行
 
 <a id="ld-site-people"></a>人を理解し、働きかける見方は、次のページにあります。

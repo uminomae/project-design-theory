@@ -195,6 +195,7 @@
     "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability.html",
     "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html",
     "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
     "https://uminomae.github.io/project-design-theory/reader/witness.html",
@@ -1502,7 +1503,7 @@
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
    "status": "draft",
-   "version": "1.066",
+   "version": "1.067",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -1535,7 +1536,6 @@
     "https://uminomae.github.io/project-design-theory/reader/hypothesis-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/inseparable-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/intelligence-structure.html",
-    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/intrinsic-motivation.html",
     "https://uminomae.github.io/project-design-theory/reader/julia-potential.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
@@ -1569,7 +1569,8 @@
     "https://uminomae.github.io/project-design-theory/reader/trust.html",
     "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html",
-    "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html"
+    "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
    ]
   },
   {
@@ -1614,7 +1615,6 @@
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
-    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-ai-society.html"
@@ -2739,8 +2739,7 @@
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
-    "https://uminomae.github.io/project-design-theory/reader/glossary.html",
-    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
+    "https://uminomae.github.io/project-design-theory/reader/glossary.html"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
@@ -2874,14 +2873,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
    "path": "pd/reader/interpersonal-skills.html",
-   "title": "人間関係のスキル | Project Design",
+   "title": "人間関係のスキルのガイド | Project Design",
    "lang": "ja",
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-question",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.043",
+   "version": "1.044",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
@@ -2892,7 +2891,6 @@
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/business-words.html",
     "https://uminomae.github.io/project-design-theory/reader/competency-frameworks.html",
-    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
@@ -2902,7 +2900,6 @@
     "https://uminomae.github.io/project-design-theory/reader/enneagram.html",
     "https://uminomae.github.io/project-design-theory/reader/fear-stages-personality.html",
     "https://uminomae.github.io/project-design-theory/reader/holding.html",
-    "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
     "https://uminomae.github.io/project-design-theory/reader/leadership.html",
@@ -2918,7 +2915,8 @@
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/soft-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/stages-defense.html",
-    "https://uminomae.github.io/project-design-theory/reader/trust.html"
+    "https://uminomae.github.io/project-design-theory/reader/trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
    ]
   },
   {
@@ -3141,6 +3139,7 @@
     "https://uminomae.github.io/project-design-theory/reader/vibe-to-code.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html",
     "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
     "https://uminomae.github.io/project-design-theory/reader/witness.html",
@@ -3258,7 +3257,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.038",
+   "version": "1.039",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -3269,11 +3268,11 @@
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
-    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
-    "https://uminomae.github.io/project-design-theory/reader/trust.html"
+    "https://uminomae.github.io/project-design-theory/reader/trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
    ]
   },
   {
@@ -3511,7 +3510,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -4083,7 +4082,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdCatalog",
    "status": "draft",
-   "version": "1.049",
+   "version": "1.050",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -4871,7 +4870,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.257",
+   "version": "1.258",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
@@ -4906,7 +4905,8 @@
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
     "https://uminomae.github.io/project-design-theory/reader/situation-analysis.html",
     "https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html",
-    "https://uminomae.github.io/project-design-theory/reader/trust.html"
+    "https://uminomae.github.io/project-design-theory/reader/trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
    ]
   },
   {
@@ -5617,7 +5617,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.085",
+   "version": "1.088",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -5853,6 +5853,7 @@
     "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability.html",
     "https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html",
     "https://uminomae.github.io/project-design-theory/reader/witness-and-code.html",
     "https://uminomae.github.io/project-design-theory/reader/witness.html",
@@ -5953,7 +5954,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -6258,7 +6259,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "glossgroup",
    "status": "beta",
-   "version": "1.156",
+   "version": "1.158",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
@@ -6508,7 +6509,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.038",
+   "version": "1.039",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -6775,6 +6776,35 @@
     "https://uminomae.github.io/project-design-theory/reader/via-vulnerability.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability-questions.html",
     "https://uminomae.github.io/project-design-theory/reader/vulnerability.html"
+   ]
+  },
+  {
+   "url": "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html",
+   "path": "pd/reader/what-is-interpersonal-skills.html",
+   "title": "人間関係のスキルとは | Project Design",
+   "lang": "ja",
+   "knowledgeType": "own-lib",
+   "knowledgePlace": "src",
+   "authorship": "pjdhiro-question",
+   "ditaType": "pdInquiry",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
+    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust.html"
    ]
   },
   {

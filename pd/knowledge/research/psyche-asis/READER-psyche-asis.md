@@ -717,8 +717,8 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 <p>上記のほかにも、対処に役立つページがあります。ガイド「人間関係のスキル」から、たどれます。</p>
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="interpersonal-skills.html#is-why">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">人間関係のスキル：人間関係は、なぜ重要なのか</span><span class="reader-linkcard__sub">話が通じないと感じたときに。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/interpersonal-skills.html#is-why</span></span>
+<a class="reader-linkcard glow-link" href="what-is-interpersonal-skills.html#is-why">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">人間関係のスキルとは：人間関係は、なぜ重要なのか</span><span class="reader-linkcard__sub">話が通じないと感じたときに。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html#is-why</span></span>
 </a>
 </div>
 
@@ -768,7 +768,7 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 | 見る側の心を初期化する技そのもの | [止観とは](shikan.html) |
 | 湧いた感情を受け止め、整理し、消化すること | [感情処理とは](emotional-processing.html) |
 | 体で湧く欠けや違和感を駆動源にする考え方 | [欠損駆動思考](../ks/) |
-| あいだを埋める、ほかのページ | ガイド「[人間関係のスキル](interpersonal-skills.html)」 |
+| あいだを埋める、ほかのページ | ガイド「[人間関係のスキルのガイド](interpersonal-skills.html)」 |
 
 ## 保持論点
 

@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 221,
-  "mapped_pages": 129,
+  "pages": 222,
+  "mapped_pages": 130,
   "sho": 296,
   "touched": 44,
   "chu": 66,
@@ -567,6 +567,7 @@
         "william-james-self-ja",
         "emotion",
         "emotion-history",
+        "what-is-interpersonal-skills",
         "knowledge-trust"
        ]
       },
@@ -596,6 +597,7 @@
         "society-stages",
         "stages-screener",
         "thinking-dispositions",
+        "what-is-interpersonal-skills",
         "stage-descriptions"
        ]
       },
@@ -2591,6 +2593,7 @@
   "negative-capability": "ネガティブ・ケイパビリティとは",
   "emotion": "感情とは",
   "emotion-history": "感情とは：感情は、どう言われてきたか",
+  "what-is-interpersonal-skills": "人間関係のスキルとは",
   "knowledge-trust": "知への信頼とは",
   "what-is-project-design": "プロジェクトデザインとは",
   "project-word-misreadings": "プロジェクトの語は、どこで取り違えられるか",
