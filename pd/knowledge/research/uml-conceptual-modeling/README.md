@@ -256,6 +256,7 @@
   - 作った（2026-12-19）：印 `individual 般若経 | …` を足し、真ん中の箱を実例「般若心経 : 般若経」に、つながりと空の読みの並びを網の層に描いた（設計書 §8.5 に 🚧 試しの一行）。pjdhiro の判定はしっくりくる。
 - 試し 2：影響を受けた本のページ（influences-management・influences-psychology）。本は一つの物で、「影響を与えた本」は役（role）。不二の対を含まない。
   - 作った（2026-12-19）：influences-management の一枚だけ。印を `instances 影響を受けた本 | 上から読む順 | 本 | pjdhiro が影響を受けてきた` にし、図の頭に «role» 影響を受けた本 → «kind» 本 の汎化と、役を決める関わりを描いた。一冊ずつは本の実例。分野の組は網の層（下位クラスではない）。関わりの文はページの冒頭の文から取った。influences-psychology の「論」は、一つと数えられる物かが分からないので入れていない。
+  - 直した（2026-12-19）：頭の段（«role» → «kind»）は、本の一種であることが題から明らかで、人が読むものにならない（pjdhiro）。図からは外し、印の欄・図のプロパティ（LLM が読む）・uml-model.json にだけ残した。図は試しの前と同じに戻った。
 
 どちらも、設計書 §8 の印の決まり（class・general・instance）に手を入れることになる。uml-2 が §8.3 を直している最中なので、§8 を触る時期は uml-2 と合わせる。
 
@@ -272,4 +273,4 @@
 | 試し | commit | 触ったもの | 判定 |
 |---|---|---|---|
 | 1 般若心経 | ce2b3c75e | 印 `individual`（uml_class_marks.py・uml_form_marks.py・uml_model.py）・設計書 §8.5 の一行・般若心経の正本・図・図の説明 | しっくりくる（pjdhiro・2026-12-19） |
-| 2 影響を受けた経営学 | 9e74f9371 | instances の印の三つ目・四つ目の欄（種類・関わり。uml_form_marks.py・uml_class_marks.py の欄の数・uml_model.py）・設計書 §8.7 の一行・influences-management の正本・図・図の説明 | まだ |
+| 2 影響を受けた経営学 | 9e74f9371 | instances の印の三つ目・四つ目の欄（種類・関わり。uml_form_marks.py・uml_class_marks.py の欄の数・uml_model.py）・設計書 §8.7 の一行・influences-management の正本・図・図の説明。頭の段は 737a30ff0 で外した（戻すときは 737a30ff0、9e74f9371 の順） | 頭の段を外した形で、しっくりくる（pjdhiro・2026-12-19） |

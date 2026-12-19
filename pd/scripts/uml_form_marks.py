@@ -210,7 +210,8 @@ def instances(md):
     rest = after(md, "instances")
     # 二つ目の欄（2026-12-18）：章が時の順でないときの並びの説明。無ければ時の順
     # 三つ目・四つ目の欄（試し・網とモデルの二つの層・2026-12-19）：型が、ある種類（kind）の役（role）であるとき、
-    # その種類と、役を決める関わり。たとえば「影響を受けた本 | 上から読む順 | 本 | pjdhiro が影響を受けてきた」
+    # その種類と、役を決める関わり。図には描かず、図のプロパティ（LLM が読む）と uml-model.json にだけ出す
+    # （題から明らかなことを図に描くと、人が読むものにならない。pjdhiro・2026-12-19）。たとえば「影響を受けた本 | 上から読む順 | 本 | pjdhiro が影響を受けてきた」
     parts = [x.strip() for x in raw.split("|")] + ["", "", ""]
     name, order, kind, via = parts[:4]
     out = []
@@ -355,32 +356,11 @@ def draw_tests(t):
     return _svg(W, max(H, 190 + 30 * len(t["conditions"])), b)
 
 
-def _role_head(r, W=1200):
-    """モデルの層の頭（試し・2026-12-19）：型「役」が、種類「本」などの役であることを、«role» から «kind» への汎化で描く。
-    役は、関わり（via）があるあいだ就くもので、本そのものは変わらない（OntoUML の role）。返すのは描く要素と高さ"""
-    b = [_t(20, 26, "モデルの層：一つずつは一つの" + r["kind"] + "（実例）で、役「" + r["name"] + "」に就く", 15, "start", fill=MID)]
-    kx, rx, y, bw, bh = 20, 330, 44, 230, 60
-    b += [_box(rx, y, bw + 40, bh, sw=2), _t(rx + (bw + 40) / 2, y + 22, "«role»", 13, fill=MID),
-          _t(rx + (bw + 40) / 2, y + 46, r["name"], 17, weight="bold")]
-    b += [_box(kx, y, bw, bh, sw=2), _t(kx + bw / 2, y + 22, "«kind»", 13, fill=MID),
-          _t(kx + bw / 2, y + 46, r["kind"], 17, weight="bold")]
-    # 汎化：役 → 種類（白抜きの三角）
-    tx = kx + bw
-    b.append(f'<line x1="{rx}" y1="{y + bh / 2}" x2="{tx + 16}" y2="{y + bh / 2}" stroke="{MID}" stroke-width="2"/>')
-    b.append(f'<path d="M{tx},{y + bh / 2} L{tx + 16},{y + bh / 2 - 8} L{tx + 16},{y + bh / 2 + 8} Z" fill="#ffffff" stroke="{MID}" stroke-width="2"/>')
-    if r.get("via"):
-        b.append(_t(rx + bw + 60, y + 26, "役は関わりで決まる：", 14, "start", fill=MID))
-        b.append(_t(rx + bw + 60, y + 48, r["via"], 15, "start"))
-    b.append(_t(20, y + bh + 40, "網の層：分野の組（読む人の手がかり。下位クラスではない）", 15, "start", fill=MID))
-    return b, y + bh + 44
-
-
 def draw_instance_groups(r):
     """分野ごとの組：組を左から詰めて並べ（入らなければ次の段）、組の名をその上に置く。組の中は左から読む順"""
     W, cols, bw, bh, gap = 1200, 5, 220, 124, 15
     wrap = lambda x, w: [x[j:j + w] for j in range(0, len(x), w)]
     b = [_t(W / 2, 34, f"名前に下線：実例（同じ型「{r['name']}」の姿）。分野ごとに組にし、左から{r.get('order') or '読む順'}", 15, fill=MUTE)]
-    head, dy = _role_head(r, W) if r.get("kind") else ([], 0)
     y, col, k = 56, 0, 0
     for g, items in r["groups"]:
         n = len(items)
@@ -399,9 +379,7 @@ def draw_instance_groups(r):
             if i < n - 1 and c != cols - 1:
                 b.append(f'<path d="M{x + bw},{yy + bh / 2} L{x + bw + gap},{yy + bh / 2}" stroke="#94a3b8" stroke-width="2"/>')
         col = cols if n > cols else col + n  # 折り返した組のあとは、次の段から（組の名の場所を空ける）
-    if dy:
-        b = head + [f'<g transform="translate(0,{dy})">'] + b + ["</g>"]
-    return _svg(W, y + 30 + bh + 20 + dy, b)
+    return _svg(W, y + 30 + bh + 20, b)
 
 
 def draw_instances(r):
