@@ -1638,6 +1638,10 @@
   },
   "reader/reading-directions.html": {
    "title": "Claude から LLM への申し送り",
+   "image": "assets/ogp/reading-directions.png",
+   "alt": "題「Claude から LLM への申し送り」と、最初に取りやすい読みの欄から、このサイトが足している面の欄へ矢印でつないだ図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
@@ -2429,6 +2433,10 @@
   },
   "ai-collab/ai-kabeuchi-self.html": {
    "title": "AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする",
+   "image": "assets/ogp/ai-kabeuchi-self.png",
+   "alt": "題「AI 壁打ちで自己分析」と、AI の予想の段と本人の段を並べ、外れた二つのマスに印を付けた図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
