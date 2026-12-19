@@ -2584,20 +2584,21 @@ def mark_overview(page: str, style: str) -> str:
 
 
 # 概要の終わりの区切り（DESIGN-RULES §16 の「概要と本文の区切り」・2026-12-12）。
-# 冒頭の概要のあと、最初の部（.reader-part）か章（details.sec）の前に一つだけ置く。
+# 冒頭の概要のあと、最初の部（.reader-part）か章（details.sec）かまとめのカードの束（.sm-deck）の前に一つだけ置く。
 # 見た目は reader-flow.css の .reader-overview-end が持ち、ページごとに手で足さない
 OVERVIEW_END_CLASS = "reader-overview-end"
 OVERVIEW_END_LABEL = {"ja": "本文", "en": "Main text"}
 
 
 def mark_overview_end(page: str) -> str:
-    """概要のあと、最初の部か章の前に区切りを一つ置く。部も章も無いページ（glow 型ほか）は何もしない。"""
+    """概要のあと、最初の部か章かまとめのカードの束の前に区切りを一つ置く。どれも無いページ（glow 型ほか）は何もしない。"""
     if f'class="{OVERVIEW_END_CLASS}"' in page:
         return page
     start = page.find(f'id="{OVERVIEW_ID}"')
     if start < 0:
         return page
-    hits = [i for i in (page.find('<div class="reader-part', start), page.find('<details class="sec', start)) if i >= 0]
+    hits = [i for i in (page.find('<div class="reader-part', start), page.find('<details class="sec', start),
+                        page.find('<div class="sm-deck"', start)) if i >= 0]
     if not hits:
         return page
     at = min(hits)
