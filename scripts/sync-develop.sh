@@ -128,3 +128,5 @@ if [ "$old" != "$now" ]; then
   fi
 fi
 say "揃った。"
+say "決まり（2026-12-19・docs/rules/git.md）：確かめはこの worktree の確かめ用サーバー（preview_start の site・空き番号）で見て、報告にその URL を付ける。"
+say "  develop へは、確かめた一件だけを「取り込みの手順」で一度に入れる（commit のたびに早送りしない）。"
