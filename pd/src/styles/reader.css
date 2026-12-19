@@ -228,11 +228,20 @@ body:not(.reader-flow) .draft-banner a { color: var(--navy); text-decoration: un
     height: auto;
 }
 
-/* 小さな図（棒や数の少ないグラフ）：幅いっぱいに広げず、26rem までにして真ん中に置く。図の svg・img に付ける（このサイトの歩み・2026-12-20） */
+/* 小さな図（棒や数の少ないグラフ）：幅いっぱいに広げず、26rem までにして真ん中に置く。図の svg・img に付ける（このサイトの歩み・2026-12-20。意思決定・負債・理解負債・野中の図も） */
 svg.fig-compact,
 img.fig-compact {
     max-width: 26rem;
     margin: 0 auto;
+}
+
+/* 横に並べた小さな図の下の添え書き：小さな字で、26rem までにして真ん中に置く（オイラーの等式の読み物・2026-12-20） */
+.reader-figure .fig-note {
+    font-size: 0.8rem;
+    line-height: 1.7;
+    text-align: left;
+    max-width: 26rem;
+    margin: 0.4rem auto 0;
 }
 
 /* 同じ図の、広い幅の版と狭い幅の版。600px 以下では縦長の版に替える（Love駆動開発の as-is/to-be の図・2026-11-17） */
