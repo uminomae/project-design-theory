@@ -637,13 +637,6 @@ PAGES = [
         "flow",
     ),
     (
-        # AI セキュリティを一人で組む（AI 協働のやり方のノート・全体の進め方・工事中・2026-12-19）
-        ROOT / "knowledge/research/ai-governance/READER-ai-governance.md",
-        ROOT / "scripts/reader-ai-governance-template.html",
-        ROOT / "ai-collab/ai-governance.html",
-        "flow",
-    ),
-    (
         # AI と理解負債（AI協働のやり方のノート・AI 10X のノートの 2・3 章から分けた・工事中・2026-12-19）
         ROOT / "knowledge/research/ai-comprehension-debt/READER-ai-comprehension-debt.md",
         ROOT / "scripts/reader-ai-comprehension-debt-template.html",

@@ -29,7 +29,6 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
-    "https://uminomae.github.io/project-design-theory/ai-collab/ai-governance.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
@@ -437,28 +436,6 @@
    ]
   },
   {
-   "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-governance.html",
-   "path": "pd/ai-collab/ai-governance.html",
-   "title": "AI セキュリティを一人で組む：公開・非公開・手元を分け、出さないものは仕組みで止める | プロジェクトデザイン",
-   "lang": "ja",
-   "knowledgeType": "proc",
-   "knowledgePlace": "src",
-   "authorship": "pjdhiro-view",
-   "ditaType": "pdPractice",
-   "status": "draft",
-   "version": "1.001",
-   "parents": [
-    "https://uminomae.github.io/project-design-theory/",
-    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
-   ],
-   "calls": [
-    "https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html",
-    "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/reading-directions.html"
-   ]
-  },
-  {
    "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-en.html",
    "path": "pd/ai-collab/ai-kabeuchi-en.html",
    "title": "An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | Project Design",
@@ -612,7 +589,6 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
-    "https://uminomae.github.io/project-design-theory/ai-collab/ai-governance.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html",
@@ -5702,7 +5678,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.092",
+   "version": "1.093",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -5773,7 +5749,6 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
-    "https://uminomae.github.io/project-design-theory/ai-collab/ai-governance.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
@@ -6042,7 +6017,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.008",
+   "version": "1.009",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"

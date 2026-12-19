@@ -499,7 +499,6 @@ These pages are public drafts under construction. They carry noindex so that sea
 - [AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から](https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html) — pjdhiro が AI（Claude）と 42 日でサイトを作ったときの、AI との組み方。理解負債には、論のコアを自分で書き、周辺を AI に任せて手当てした。AI の弱点を使い道に変えた六つのやり方と、セッションの記録 1,048 本に見る、AI が回した所と人が判断した所。
 - [42 日の跡を、フローと視点で見直す — AI と 42 日の事例から](https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html) — pjdhiro が AI（Claude）と 42 日でサイトを作った跡を、論の主張のテスト・フローの図・ほかの視点（エフェクチュエーション・デザイン思考ほか）から見直す。落ちた主張は無かったが、落ちにくいテストだった。
 - [AI と理解負債：どこで借りて、どこで返すかを、全体で見る](https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html) — AI と速く作るとき、作る速さに理解が追いつかない差（理解負債）をどう持つかの事例。返すか抱えるかで決めず、論のコアは自分で書いて返し、周辺は AI に任せて借りたまま進む。返す力は AI を導く決まりと仕組み（ハーネス）で増やし、返せない分は工事中にする。
-- [AI セキュリティを一人で組む：公開・非公開・手元を分け、出さないものは仕組みで止める](https://uminomae.github.io/project-design-theory/ai-collab/ai-governance.html) — AI と作るサイトの元の文書を、履歴ごと公開しながら守るやり方の事例。置き場を公開・非公開・ログインの要る非公開のサイト・手元の四つに分け、出さないものは Claude の作業の前・commit・push・取り込んだあとの四か所で仕組みが止める。止まらない所は書き出し、公開の判断は人に残す。
 - [このサイトの歩み：12 月 7 日から](https://uminomae.github.io/project-design-theory/ai-collab/site-history-2.html) — 2026 年 12 月 7 日からのこのサイトの作業を、出来事と量で短くたどるページ（区切りごとに書き足す）。12 月 17 日までの 11 日で、読み物と原典の訳のページは 133 本から 198 本になった。
 - [このサイトの歩み：一つにまとめてからの一か月](https://uminomae.github.io/project-design-theory/ai-collab/site-history.html) — 2026 年 11 月 7 日に四つのサイトを一つにまとめてから、12 月 6 日までの最初の一か月の作業を、出来事と量で短くたどるページ。書き手の主力は Claude Opus 5.5。読み物と原典の訳のページは 13 本から 133 本になった。
 <!-- draft-pages:end -->
