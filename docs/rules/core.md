@@ -89,7 +89,7 @@
 - P 確かめすぎる：その問いは、取り消せない・価値判断・新しいページを初めて出すか・しっくり感、に当たるか。当たらなければ決めて進めたか。「次は〜します」と書いたら、そのターンで始めたか。
 - Q 言葉を取り違える：返事は一行目から日本語か。`.claude/hooks/guard-reply-language.sh` が締めの返事と、記録に残った途中経過を止める。記録に書かれない途中経過は見えないので、英語の材料を読んだ直後こそ見る。
 - R 継ぎはぎで組む：冒頭だけで何の話で答えは何かが分かるか。論・語・リンクを置く所ごとに、なぜここかの一文が先に出るか。
-- S git を共同開発の作法で使う：編集を develop へ取り込んだか。段取りの説明で pjdhiro の手を止めていないか。
+- S git を共同開発の作法で使う：確かめた一件を develop へ取り込んだか。段取りの説明で pjdhiro の手を止めていないか。
 - T 話題の外に手を出す：届いたものは今の話題か。外なら手を付けず、担当に回すと返したか。
 - U 不確実性を避ける：起きたことの側だけで書いていないか。まだ起きていないことへの構えを、本人の言葉の範囲で置いたか。
 
@@ -131,12 +131,12 @@
 
 ## 7. 作業の芯
 
-- 始め：セッションを始めると、hook（`.claude/hooks/session-start.sh`）が `session-digest.sh` の要点を出し、worktree なら `sync-develop.sh` で develop に揃える。その出力を読んでから始める。出力が無いか、揃わなかったと出たら、それぞれを単独の呼び出しで回す（パイプ・`&&` と組まない）。
-- 編集したら develop に最速で統合する。プルリクエストは使わない。枝に溜めない。個人の文章管理で、git は履歴のため（`git.md`）。
-- 確かめは http://localhost:3001/ をブラウザで見る。最速で目視できるため。手順は skill `verify`（PC と 375px・壊れるはずの所を一つ試す）。
+- 始め：セッションを始めると、hook（`session-start.sh`）が `session-digest.sh` の要点を出し、worktree なら `sync-develop.sh` で develop に揃える。その出力を読んでから始める。出力が無いか揃わなかったら、それぞれを単独の呼び出しで回す（パイプ・`&&` と組まない）。
+- 作業は worktree ごとに進め、確かめた一件だけを develop へ一度で取り込む（途中の commit は入れず、一件は小さく）。PR は使わない。手順は `git.md`「取り込みの手順」。
+- 確かめは、その worktree の確かめ用サーバーで見て、報告にその URL を付ける。3001 は取り込み済みの全体を見る。手順は skill `verify`。
 - main へは develop をそのまま送る。手順は skill `publish`（`check.sh`・`publish-main.sh develop`・点検の表・送る）。`publish-main.sh` の印が無い main への push は pre-push が止める。公開ページを触ったら、commit の前にも点検の表（`.claude/skills/public-page-review/SKILL.md`）を通し、`bash scripts/public-page-review.sh --done`（無ければ pre-commit が止める）。
 - commit の文は、何を直したかと、決めた見方を一般にした一行だけ。pjdhiro の発言の原文と場面は書かない。末尾の trailer は書いたモデルの名を入れ、形は `git.md`。どちらも commit-msg が止める。
-- 終わる前に、Stop の hook（`stop-quick-check.sh`）が、触ったファイルがあるときだけ速い検査を回す。落ちたら直してから終わる。
+- 終わる前に、Stop の hook（`stop-quick-check.sh`）が触ったファイルの速い検査を回す。落ちたら直してから終わる。
 - 区切るのは、pjdhiro が区切ると言ったときか、話題が変わったとき。終わりは skill `session-close`（`session.md` の六つの手順：指摘は INBOX へ・`## ずれ`・記録・ページの台帳・役目を終えたアーティファクトを消す・伝える）。
 
 ## 8. 台帳の索引（その作業・題材のときに、当たる節だけを引く）

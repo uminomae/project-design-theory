@@ -69,7 +69,7 @@ echo "  §1 機械・§2 載せてはいけないもの：毎回"
 has() { printf '%s\n' "$files" | grep -q -E "$1"; }
 if has '^pd/(reader|ai-collab|translations)/|READER-.*\.md$|^pd/wiki/|\.md$|\.html$'; then echo "  §3 中身：文を書いた・直したとき"; fi
 if has '\.html$|\.md$|\.pdf$'; then echo "  §4 リンクと行き先"; fi
-if has '\.(html|css|js|mjs|glsl|frag|vert)$|/src/'; then echo "  §5 画面（3001 を PC とスマートフォンの幅で開く）"; fi
+if has '\.(html|css|js|mjs|glsl|frag|vert)$|/src/'; then echo "  §5 画面（その worktree の確かめ用サーバーを PC とスマートフォンの幅で開く）"; fi
 if has '^pd/(index\.html|reader/|ai-collab/|translations/|llms|sitemap)|index\.html$'; then echo "  §6 ページの外側（meta・要約・noindex・日付）"; fi
 echo
 echo "表を通し、当たったものを直してから：bash scripts/public-page-review.sh --done"

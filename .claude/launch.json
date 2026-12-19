@@ -4,8 +4,9 @@
     {
       "name": "site",
       "runtimeExecutable": "bash",
-      "runtimeArgs": ["-c", "bash scripts/serve.sh ${PORT:-3010}"],
-      "port": 3010
+      "runtimeArgs": ["-c", "bash scripts/serve.sh ${PORT:-auto}"],
+      "port": 3010,
+      "autoPort": true
     }
   ]
 }
