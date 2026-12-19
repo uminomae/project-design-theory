@@ -139,7 +139,13 @@ repo の文書（計画・規約・道具・調べの記録）を日付で読む
 
 <!--OPEN-->
 
-<a id="ks-ai"></a>このページは、AI に読ませて使うこともできます。たとえば、このページの URL や原稿を Claude や ChatGPT に渡して、自分のプロジェクトの進め方を AI と組み立てる相手をさせるときです。そのとき AI に守ってほしいことを、本文から抜き出して、次の畳みに並べています。
+<a id="ks-ai"></a>このページは、AI に読ませて使うこともできます。<a class="info-i" href="#ks-ai-howto" aria-label="AI に読ませる使い方について"></a>
+
+<details id="ks-ai-howto" data-peek hidden><summary>AI に読ませる使い方</summary>
+
+たとえば、このページの URL や原稿を Claude や ChatGPT に渡して、自分のプロジェクトの進め方を AI と組み立てる相手をさせるときです。そのとき AI に守ってほしいことを、本文から抜き出して、次の畳みに並べています。
+
+</details>
 
 <details><summary>AI に守ってほしいこと</summary>
 

@@ -32,7 +32,13 @@ AI の使い方が 10 倍になる年に、AI と作る場は、理解の差（�
 
 pjdhiro がいちばん気になったのは、計画やプロセス管理のように、システム思考の要る分野で、AI の使い方が 10 倍になる、という見立てです。
 
-このサイトは、プロジェクトの組み立て方（プロジェクトデザイン）を扱っています。概念ページ「<a href="../reader/plan.html">計画とは</a>」が並べるように、計画は、先が読めないことや、合意が無いことで外れる、と言われてきました。計画に AI が 10 倍使われるなら、人の理解が追いつかない計画も、速く増えるのかもしれません。
+このサイトは、プロジェクトの組み立て方（プロジェクトデザイン）を扱っています。概念ページ「計画とは」が並べるように、計画は、先が読めないことや、合意が無いことで外れる、と言われてきました。計画に AI が 10 倍使われるなら、人の理解が追いつかない計画も、速く増えるのかもしれません。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/plan.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">計画とは</span><span class="reader-linkcard__sub">計画が外れる理由と、計画の立て方を並べた概念ページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/plan.html</span></span>
+</a>
+</div>
 
 では、AI が広げる理解の差（理解負債）を、どうするのか。この記事の答えは、返すか抱えるかで決めずに、どこで借りてどこで返すかを、全体で見る、です。
 
@@ -44,7 +50,13 @@ pjdhiro がいちばん気になったのは、計画やプロセス管理のよ
 
 Gil は、AI の力は指数で伸びるのに、伝わり方は線形だ、と書きます。だから、AI に何ができるかの理解の差が開きます。
 
-読み物「<a href="../reader/comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a>」は、この差は昔からあり、AI で変わったのは規模と速さだ、と見ています。負債には、返す面と、先へ進む面があります。借りれば、元手より大きく動けます。その代わりに、返す約束が残ります。
+読み物「昔から積もった理解負債は、AI で清算されるのか」は、この差は昔からあり、AI で変わったのは規模と速さだ、と見ています。負債には、返す面と、先へ進む面があります。借りれば、元手より大きく動けます。その代わりに、返す約束が残ります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/comprehension-debt.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">昔から積もった理解負債は、AI で清算されるのか</span><span class="reader-linkcard__sub">負債の二つの面と、全体で見る視点。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html</span></span>
+</a>
+</div>
 
 同じ読み物で、pjdhiro は、どの負債で進み、どれを返すかを、全体で見る視点が要る、と見ています。挙げているのは、ボストン・コンサルティング・グループのポートフォリオ・マネジメントです。育つ製品と稼ぐ製品を組み合わせて持つ、という考え方です。<!--出どころ:発言 2026-12-05-->
 
@@ -80,7 +92,13 @@ AI は矛と盾の両方だ、と pjdhiro は見ています。AI は負債を�
 
 一つ目は、二つの台帳です。見方の台帳には、Claude が pjdhiro と同じように判断できるように、判断の基準を書きます。誤りの型の台帳には、Claude がくり返す誤りを、型に分けて書きます。どちらも作業の初日に置きました。見方の台帳は 42 日で 769 回直され、12 月 16 日には、毎回読む短い「芯」を切り出しました。
 
-二つ目は、ずれの集め方です。pjdhiro は、Claude の書いたものを読み、判断がずれた所を、理由と一緒に書き留めます。それを、Claude が書き始める前に毎回読む指示に入れます。モデルを学習し直すのでなく、読ませた文脈で振る舞いを変えるやり方です。人の判断を正解にした評価のセットであり、前の誤りがまた出ていないかを見る、回帰テストにも近い、とノート「<a href="ai-collab.html">AI協働の進め方</a>」は書いています。
+二つ目は、ずれの集め方です。pjdhiro は、Claude の書いたものを読み、判断がずれた所を、理由と一緒に書き留めます。それを、Claude が書き始める前に毎回読む指示に入れます。モデルを学習し直すのでなく、読ませた文脈で振る舞いを変えるやり方です。人の判断を正解にした評価のセットであり、前の誤りがまた出ていないかを見る、回帰テストにも近い、とノート「AI協働の進め方」は書いています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ai-collab.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方</span><span class="reader-linkcard__sub">ずれを書き留め、毎回読む指示に入れて、評価のセットのように使う進め方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-collab.html</span></span>
+</a>
+</div>
 
 ずれは、どの作業でも同じではありませんでした。構想の作業では 71%、実行の作業では 15% です。先の形を描く所ほど、AI と人の判断は離れます。
 
@@ -104,13 +122,27 @@ AI は矛と盾の両方だ、と pjdhiro は見ています。AI は負債を�
 
 Gil は、未来に楽観的になってよい、と結んでいます。読み物「昔から積もった理解負債は、AI で清算されるのか」は、今を、AI という波が既存のものとぶつかっている最中だ、と見ています。その先に何が来るかは、まだ分かりません。
 
+波がぶつかる、という見方は、このサイトの「創造の 5 段階」から来ています。物事が生まれるとき、場・波・縁・渦・束の段をたどる、という仮説です。同じ読み物は、今の AI を、波が既存のものとぶつかって縁を作っている所に置いています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../cs/">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">創造とは — 物事が生まれるとき、どんな構造と過程をたどるのか</span><span class="reader-linkcard__sub">場・波・縁・渦・束の五つの段で、物事が生まれる過程を書く仮説。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/cs/</span></span>
+</a>
+</div>
+
 だから、当てるより構えます。どこで借りてどこで返すかを、来た未来に合わせて組み直していきます。理解負債の読み物から順にたどると、この repo が何を大事にしているかが見えてきます。
 
 ## この使い方が働く条件
 
 <!--OPEN-->
 
-🚧 工事中です。
+このやり方は、次の道具の上で動いています。同じ道具が無ければ、ハーネスは別の形で組むことになります。
+
+<div class="tablewrap"><table><tr><th>道具</th><th>このやり方での役</th></tr><tr><td data-label="道具">Claude Code</td><td data-label="このやり方での役">Claude が手元で作業する道具。毎回読む指示・禁じる操作の設定・Claude の動きの前後に走る hook を持ち、多くのセッションを並べて動かす</td></tr><tr><td data-label="道具">git</td><td data-label="このやり方での役">履歴の置き場。作業ごとの写し（worktree）と、commit の前に走る検査を持つ</td></tr><tr><td data-label="道具">GitHub</td><td data-label="このやり方での役">公開の repo の置き場。GitHub Actions が検査を回し、GitHub Pages がサイトを出す</td></tr><tr><td data-label="道具">Claude のアーティファクト</td><td data-label="このやり方での役">付箋を並べたような指示のページ。pjdhiro が指示を書き、指揮役のセッションが読んで返す</td></tr></table></div>
+
+状況の条件もあります。このサイトは個人の repo で、読者もまだ少なく、再現性が求められるルーチン業務でもない、と pjdhiro は見ています。だから、理解負債を恐れず、理解のレバレッジ（借りて元手より大きく動くこと）をいっぱいにかける使い方ができます。<!--出どころ:発言 2026-12-19-->
+
+読者が多い場や、ほかの人と一緒に持つ repo、毎回同じ結果が要る業務では、外れたときに払う人が増えます。そこでは、借りる量を減らし、返す所を増やすことになるのかもしれません。どこまで当てはまるかは、まだ確かめていません。
 
 ## 段階によって、このやり方はどう読まれるか
 
@@ -122,7 +154,13 @@ Gil は、未来に楽観的になってよい、と結んでいます。読み�
 
 <!--OPEN-->
 
-<a id="ks-ai"></a>このページは、AI に読ませて使うこともできます。たとえば、このページの URL や原稿を Claude や ChatGPT に渡して、自分のプロジェクトで AI に任せる所と自分で持つ所を、AI と組み立てる相手をさせるときです。そのとき AI に守ってほしいことを、本文から抜き出して、次の畳みに並べています。
+<a id="ks-ai"></a>このページは、AI に読ませて使うこともできます。<a class="info-i" href="#ks-ai-howto" aria-label="AI に読ませる使い方について"></a>
+
+<details id="ks-ai-howto" data-peek hidden><summary>AI に読ませる使い方</summary>
+
+たとえば、このページの URL や原稿を Claude や ChatGPT に渡して、自分のプロジェクトで AI に任せる所と自分で持つ所を、AI と組み立てる相手をさせるときです。そのとき AI に守ってほしいことを、本文から抜き出して、次の畳みに並べています。
+
+</details>
 
 <details><summary>AI に守ってほしいこと</summary>
 
