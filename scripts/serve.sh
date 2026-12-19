@@ -1,11 +1,19 @@
 #!/bin/bash
 # 手元の確認用サーバーを起動する。並びは scripts/serve.py を見る。
-#   bash scripts/serve.sh [port]    既定は 3001
-# 本体の checkout は launchd（com.uminomae.project-design-theory）が 3001 で常駐させている。
-# worktree で確かめるときは別のポート（.claude/launch.json は 3010）で起動する。
+#   bash scripts/serve.sh [port|auto]
+# 番号の決め方：引数 → 環境変数 PORT（アプリの preview_start が空き番号を入れる）→
+#   本体の checkout なら 3001、worktree なら auto（3010 から空いている番号を取る）。
+# 本体の checkout は launchd（com.uminomae.project-design-theory）が 3001 で常駐させ、取り込み済みの全体を見る所にしている。
+# 作業は worktree ごとに、その worktree のサーバーで確かめる（docs/rules/git.md・2026-12-19）。
+# 立ったら「確かめ用 URL：…」の行が出る。報告にはその URL を付ける。
 set -u
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-PORT="${1:-${PORT:-3001}}"
+if [ "$(git -C "$ROOT" rev-parse --git-dir 2>/dev/null)" = "$(git -C "$ROOT" rev-parse --git-common-dir 2>/dev/null)" ]; then
+  default_port=3001
+else
+  default_port=auto
+fi
+PORT="${1:-${PORT:-$default_port}}"
 QUARTZ="$ROOT/pd/quartz"
 
 build_wiki() {
