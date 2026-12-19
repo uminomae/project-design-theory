@@ -520,10 +520,6 @@ body.reader-flow .reader-article a[href]:not([href^="#"]):not(.reader-linkcard):
     -webkit-mask: var(--link-mark) right 55% / 0.72em 0.72em no-repeat;
     mask: var(--link-mark) right 55% / 0.72em 0.72em no-repeat;
 }
-/* 図そのものを元の大きさの画像へのリンクにしたもの（.reader-figure--zoom）は、印を付けない。図の下に印だけが一行余る */
-body.reader-flow .reader-article .reader-figure--zoom > a[href]:not(.reader-linkcard)::after {
-    content: none;
-}
 
 /* ===== 小窓と戻るボタン（src/reader-peek.js・2026-11-20・pjdhiro「ページ内は戻ってこれないリンクが多いので読み続けるのがしんどい」） =====
    小窓：跳び先に data-peek が付いた説明を、跳ばずにその場で開く。<dialog> を .reader-article の中に置くので、本文の字・畳み・コードの形がそのまま効く。
@@ -903,6 +899,8 @@ ul.cell-list li { margin: 0 0 .2em; }
 .fig-zoom-modal__many { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 1rem 2rem; }
 .fig-zoom-modal__many > svg { display: block; flex: 1 1 22rem; max-width: 40rem; height: auto; }
 @media (max-width: 700px) { .fig-zoom-modal__body > img, .fig-zoom-modal__body > svg { width: max(600px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
+/* クラス図の箱と性質の行は押せるリンク。スマホの拡大では 1 単位 0.9px 以上（幅 1200 の 1080px）で出し、いちばん低い箱（高さ 50）も 44px を超える（DESIGN-RULES のタッチターゲット・2026-12-19） */
+@media (max-width: 700px) { .fig-zoom-modal__body > svg:has(a.uml-link) { width: max(1080px, calc((100dvh - 5rem) * var(--fz-ar, 1.24))); } }
 
 /* 箇条書きにした図の添え書きは左にそろえる（真ん中寄せの箇条は読みにくい・2026-12-12） */
 .reader-figure figcaption:has(ul) { text-align: left; }

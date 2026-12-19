@@ -1,5 +1,12 @@
 # 影響を受けた経営学
 
+<div class="reader-lead glow-card" id="imn-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、pjdhiro が影響を受けてきた経営学の本を、読んだ版と pjdhiro の印象とともに並べています。</p>
+<p>骨格：戦略の『戦略サファリ』から上から順に、ファイナンス・マーケティング・プロジェクトマネジメント・イノベーション・組織の本へと進みます。</p>
+</div>
+
+<p class="reader-summary__title">概要</p>
+
 pjdhiro が影響を受けてきた経営学の本を、一冊ずつ紹介します。読んだ版と、pjdhiro の印象を並べます。同じ道をなぞるように学びたい人は、上から順に読んでいくことができます。🚧 本の短い説明と印象は工事中です。
 
 <!--UML:instances 影響を受けた本 | 上から読む順 | 本 | pjdhiro が影響を受けてきた-->

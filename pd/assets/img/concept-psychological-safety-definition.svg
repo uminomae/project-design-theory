@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 752" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 832" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1200" height="752" fill="#ffffff"/>
-<rect x="392.0" y="110" width="416" height="248" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1200" height="832" fill="#ffffff"/>
+<rect x="392.0" y="110" width="416" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心理的安全性</text>
 <rect x="392.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="467.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
@@ -9,21 +9,21 @@
 <text x="477.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="392.0" y1="178" x2="808.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <a class="uml-link" href="#1999-年-エドモンドソンのチームの定義" aria-label="性質「定義」の章へ"><title>性質「定義」の章へ</title>
-<rect class="uml-link__hit" x="398.0" y="184" width="404" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="410.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">定義：対人のリスクに安全という信念</text>
+<rect class="uml-link__hit" x="398.0" y="185" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="410.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">定義：対人のリスクに安全という信念</text>
 </a>
-<text x="410.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">守られるもの：気まずさ・拒絶・罰から</text>
+<text x="410.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">守られるもの：気まずさ・拒絶・罰から</text>
 <a class="uml-link" href="#防衛の種類と水準" aria-label="性質「水準」の章へ"><title>性質「水準」の章へ</title>
-<rect class="uml-link__hit" x="398.0" y="252" width="404" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="410.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">水準：チームで共有された信念</text>
+<rect class="uml-link__hit" x="398.0" y="297" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="410.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">水準：チームで共有された信念</text>
 </a>
 <a class="uml-link" href="#エドモンドソン1999-年のチームの定義" aria-label="性質「後押しするもの」の章へ"><title>性質「後押しするもの」の章へ</title>
-<rect class="uml-link__hit" x="398.0" y="286" width="404" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="410.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">後押しするもの：チームの学習行動</text>
+<rect class="uml-link__hit" x="398.0" y="353" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="410.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">後押しするもの：チームの学習行動</text>
 </a>
 <a class="uml-link" href="#高いほど良くどこでも要るという受け取り方" aria-label="性質「効く条件」の章へ"><title>性質「効く条件」の章へ</title>
-<rect class="uml-link__hit" x="398.0" y="320" width="404" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="410.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">効く条件：不確かさ・創造や協働が要る仕事</text>
+<rect class="uml-link__hit" x="398.0" y="409" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="410.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">効く条件：不確かさ・創造や協働が要る仕事</text>
 </a>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -49,35 +49,35 @@
 <text x="145" y="368" font-size="15" text-anchor="middle" fill="#334155">«区別» 幅・焦点・水準が違う</text>
 <path transform="translate(250 320) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="392.0,344 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M285.7,340.4 L270,349.0 L286.3,356.3" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,424 600.0,374.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,358 L608.0,374.0 L592.0,374.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="416" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 使われた場</text>
-<line x1="195.0" y1="424" x2="1005.0" y2="424" stroke="#334155" stroke-width="2"/>
-<line x1="195.0" y1="424" x2="195.0" y2="458" stroke="#334155" stroke-width="2"/>
+<polyline points="392.0,349.0 270,349.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,341.0 L270,349.0 L286.0,357.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="600,504 600.0,484.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,468 L608.0,484.0 L592.0,484.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="496" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 使われた場</text>
+<line x1="195.0" y1="504" x2="1005.0" y2="504" stroke="#334155" stroke-width="2"/>
+<line x1="195.0" y1="504" x2="195.0" y2="538" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#来歴から言えること" aria-label="「創造の条件の論」の章へ"><title>「創造の条件の論」の章へ</title>
-<rect x="75.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="195.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">創造の条件の論</text>
+<rect x="75.0" y="538" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="195.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">創造の条件の論</text>
 </a>
-<line x1="465.0" y1="424" x2="465.0" y2="458" stroke="#334155" stroke-width="2"/>
+<line x1="465.0" y1="504" x2="465.0" y2="538" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#来歴から言えること" aria-label="「集団で学ぶ訓練」の章へ"><title>「集団で学ぶ訓練」の章へ</title>
-<rect x="345.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="465.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">集団で学ぶ訓練</text>
+<rect x="345.0" y="538" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="465.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">集団で学ぶ訓練</text>
 </a>
-<line x1="735.0" y1="424" x2="735.0" y2="458" stroke="#334155" stroke-width="2"/>
+<line x1="735.0" y1="504" x2="735.0" y2="538" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#来歴から言えること" aria-label="「組織の変化」の章へ"><title>「組織の変化」の章へ</title>
-<rect x="615.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="735.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">組織の変化</text>
+<rect x="615.0" y="538" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="735.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">組織の変化</text>
 </a>
-<line x1="1005.0" y1="424" x2="1005.0" y2="458" stroke="#334155" stroke-width="2"/>
+<line x1="1005.0" y1="504" x2="1005.0" y2="538" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#来歴から言えること" aria-label="「チームの研究」の章へ"><title>「チームの研究」の章へ</title>
-<rect x="885.0" y="458" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1005.0" y="493" font-size="17" text-anchor="middle" fill="#0f172a">チームの研究</text>
+<rect x="885.0" y="538" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1005.0" y="573" font-size="17" text-anchor="middle" fill="#0f172a">チームの研究</text>
 </a>
-<rect x="20" y="548" width="1160" height="184" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="582" font-size="17" text-anchor="start" fill="#0f172a">{四段階が順に進むと確かめたと読まない}</text>
-<text x="36" y="614" font-size="17" text-anchor="start" fill="#0f172a">{定義の語を、恥と読まない}</text>
-<text x="36" y="646" font-size="17" text-anchor="start" fill="#0f172a">{身の安全のことと読まない}</text>
-<text x="36" y="678" font-size="17" text-anchor="start" fill="#0f172a">{放任や、厳しさが無いことと読まない}</text>
-<text x="36" y="710" font-size="17" text-anchor="start" fill="#0f172a">{宣言で作れると読まない}</text>
-<polyline points="808.0,338 1192,338 1192,640.0 1180,640.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="20" y="628" width="1160" height="184" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="662" font-size="17" text-anchor="start" fill="#0f172a">{四段階が順に進むと確かめたと読まない}</text>
+<text x="36" y="694" font-size="17" text-anchor="start" fill="#0f172a">{定義の語を、恥と読まない}</text>
+<text x="36" y="726" font-size="17" text-anchor="start" fill="#0f172a">{身の安全のことと読まない}</text>
+<text x="36" y="758" font-size="17" text-anchor="start" fill="#0f172a">{放任や、厳しさが無いことと読まない}</text>
+<text x="36" y="790" font-size="17" text-anchor="start" fill="#0f172a">{宣言で作れると読まない}</text>
+<polyline points="808.0,448 1192,448 1192,720.0 1180,720.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

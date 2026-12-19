@@ -209,6 +209,9 @@ page	site-knowledge-type	-	reader/site-knowledge-type.html	ナレッジタイプ
 page	site-dita	-	reader/site-dita.html	DITA で見る：一枚の中身の型（「このサイトのページの種類」の子）
 page	site-uml	-	reader/site-uml.html	UML で見る：論の概念と、ファイルと使われ方（「このサイトのページの種類」の子）
 page	site-c4	-	reader/site-c4.html	C4 で見る：何が何に入り、どこで動くか（「このサイトのページの種類」の子）
+page	site-grimoire	-	reader/site-grimoire.html	このサイトを魔導書で読む（「このサイトのページの種類」の子）
+page	site-game-world	-	reader/site-game-world.html	このサイトをゲームワールドモデルで読む（「このサイトのページの種類」の子）
+page	site-multiview	-	reader/site-multiview.html	このサイトを複眼で読む（「このサイトのページの種類」の子）
 page	c4-model	-	reader/c4-model.html	C4 モデルを定義する概念（工事中。「このサイトのページの種類」の四つの見方の一つ。区分は中身が入ってから当てる）
 page	uml	-	reader/uml.html	UML を定義する概念（工事中。「このサイトのページの種類」の四つの見方の一つ。区分は中身が入ってから当てる）
 page	dita	-	reader/dita.html	DITA を定義する概念（工事中。「このサイトのページの種類」の四つの見方の一つ。区分は中身が入ってから当てる）
@@ -220,3 +223,4 @@ page	project-word-misreadings	07060	reader/project-word-misreadings.html	プロ�
 page	loss-first	10040	reader/loss-first.html	何が失われないかを先に伝える（やり方）
 page	knowledge-boundaries	07060	reader/knowledge-boundaries.html	知識の境目（カーライル）
 page	boundary-objects	07060 80010	reader/boundary-objects.html	境界物（スターとグリーズマー）
+page	stage-descriptions	10020	reader/stage-descriptions.html	成人の自我発達（クック＝グロイターの段階ごとの記述の一覧）

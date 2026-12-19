@@ -1,9 +1,10 @@
 # プロジェクトの現状を、どう分析するか
 
 <div class="reader-lead glow-card" id="sa-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>プロジェクトの現状を分析するとき、SWOT や PESTEL のような手法が思い浮かびます。どれか一つを使えば、現状の全体が見えるのでしょうか。</p>
-<p>手法の原典を開くと、どれも見る所を絞っていました。このページは、手法を、環境・入力・組織・人の心・作業・出力を見るもの、自分の側と環境を突き合わせるもの、の七つに分けて並べます。分け方の語は、HOME の流れの図から取りました。</p>
-<p>Claude が原典を調べて組んだページです。🚧 工事中です。どの管理手法を採るかの全体は、総論の「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」で見渡しています。</p>
+<p>このページは、pjdhiro の問いに Claude が手法の原典を調べて答え、現状分析の手法を、何を見るかで分けて並べています。</p>
+<p>問い：現状を分析するとき、どの手法で、どこを見ればよいのでしょうか。</p>
+<p>今のところの答え：どの手法も現状の一部を見るもので、人の心の状態はどれも見ないため、見る所で分けて並べ、見ていない所を確かめます。</p>
+<p>骨格：手法を、環境・入力・組織・人の心・作業・出力を見るものと突き合わせるものに分けて並べ、今の姿とありたい姿を並べる使い方へと進みます。</p>
 </div>
 
 人の心の、いまの状態を見るやり方を探していた方には、別のページがあります。
@@ -11,6 +12,14 @@
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="psyche-asis.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例</span><span class="reader-linkcard__sub">止観で見る側の心を初期化し、五つの見方を重ねて、人の心のいまを見る</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+</a>
+</div>
+
+どの管理手法を採るかの全体は、総論で見渡しています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="method-design.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの進め方をデザインする — どの管理手法を採るか</span><span class="reader-linkcard__sub">進め方（管理手法）は、どう選び、どう組めばよいのかを、総論として見渡す</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design.html</span></span>
 </a>
 </div>
 

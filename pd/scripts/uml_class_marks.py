@@ -20,7 +20,7 @@
 - 部品の印 <!--CP:five-stages--> と <!--CP:stage-reception--> があれば、サイト共通の二つの «interface» を実現する、と描く。
   印のすぐ下が「🚧」なら工事中、「該当無し」なら該当無し、最初の文が保留を言うなら保留と、箱の下に添える（実現の線は、どれでも描く）。
 
-箱のリンク（2026-12-19）：page（ページの名）を渡すと、箱を SVG の <a> で包む（links()）。
+箱のリンク（2026-12-19）：page（サイトの根からのパス reader/falling.html、または reader/ の名 falling）を渡すと、箱を SVG の <a> で包む（links()）。
 - 一般の語・関連・区別の相手：相手の概念ページへ。名は、クラスの名か、公開ページの題の頭（「とは」を除く）に一字ずつ合うものだけを引く。
   近い名を寄せない（uml_model.py と同じ）。二つに当たる名と、当たらない名は包まない。
 - 性質（attr）：印を置いた章へ（印は、それを言う本文がある所に置く・concept-pages.md）。冒頭（章の前）の印は、題に名を一つの語として含む章へ（name_rank の順位の上から。「の」の後と括弧の中の決まりもそこ）。
@@ -28,7 +28,7 @@
 - 下位の組の一つずつ：題に名を一つの語として含む章へ。無ければ genset の印を置いた章へ。
 - 二つの «interface»：その部品の章へ。「このページ」の箱は包まない。
 
-使い方：python3 -I pd/scripts/uml_class_marks.py pd/knowledge/research/<page>/READER-<page>.md <出力の svg> [ページの名]
+使い方：python3 -I pd/scripts/uml_class_marks.py pd/knowledge/research/<page>/READER-<page>.md <出力の svg> [サイトの根からのパスかページの名]
 """
 import functools
 import html
@@ -156,27 +156,56 @@ def sections(md):
     return out
 
 
+BASE = "https://uminomae.github.io/project-design-theory/"
+
+
+def site_path(page):
+    """ページの指し方を、サイトの根からのパス（reader/falling.html・cs/index.html）にそろえる。
+    / を含まない名（concept-figures.json の page）は、概念ページの置き場 reader/ の名と読む"""
+    page = str(page).removeprefix("pd/")
+    return page if "/" in page else f"reader/{page}.html"
+
+
+def _title(path):
+    m = re.search(r"<title>(.*?)</title>", Path(path).read_text(encoding="utf-8"), re.S)
+    return html.unescape(m.group(1)).strip() if m else ""
+
+
 @functools.lru_cache(maxsize=1)
 def page_index():
-    """名 → 公開の URL。クラスの名（正本 md の class の印）を先に、次に公開ページの題の頭。二つに当たる名は None"""
-    pages = json.loads((ROOT / "pd/pages.json").read_text(encoding="utf-8"))["pages"]
+    """名 → 公開の URL と、サイトの根からのパス → 公開の URL。
+    クラスの名（正本 md の class の印）を先に、次に公開ページの題の頭。二つに当たる名は None。
+    索引は、生成済みの pd/pages.json と、組み立ての表（build-reader-lp.py の PAGES）の両方から作る。
+    表のページは雛形の題を使うので、まだ一度も組み立てていない新しい概念ページも 1 回目からリンクになる（2026-12-19）。
+    鍵はファイル名の幹でなく、サイトの根からのパス（pd・cs・as・ks の index を一つにつぶさないため）"""
+    import importlib.util
+    pages = [(p["path"].removeprefix("pd/"), p["url"], p.get("title") or "")
+             for p in json.loads((ROOT / "pd/pages.json").read_text(encoding="utf-8"))["pages"]
+             if p.get("lang") == "ja" and not p.get("path", "").startswith("blog/") and p.get("url")]
+    spec = importlib.util.spec_from_file_location("_build_reader_lp", ROOT / "pd/scripts/build-reader-lp.py")
+    blp = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(blp)
+    marks = {}  # サイトの根からのパス → クラスの名
+    for src, tpl, out, _ in blp.PAGES:
+        sp = out.relative_to(ROOT / "pd").as_posix()
+        if not any(x[0] == sp for x in pages):
+            t = tpl if not out.exists() else out
+            if re.search(r'<html lang="ja"', Path(t).read_text(encoding="utf-8")):
+                pages.append((sp, BASE + sp, _title(t)))
+        m = src.exists() and re.search(r"<!--UML:class (.*?)-->", src.read_text(encoding="utf-8"))
+        if m:
+            marks[sp] = m.group(1).strip()
     url_of = {}
     full, head = {}, {}  # 題の全体（副題の無い題）と、題の頭（「：」「 — 」の前）
-    for p in pages:
-        if p.get("lang") != "ja" or p.get("path", "").startswith("blog/") or not p.get("url"):
-            continue
-        url_of[Path(p["path"]).stem] = url_of.get(Path(p["path"]).stem) or p["url"]
-        main = (p.get("title") or "").split(" | ")[0].strip()
+    for sp, url, title in pages:
+        url_of.setdefault(sp, url)
+        main = title.split(" | ")[0].strip()
         for d, k in ((full, main), (head, re.split(r"：| — ", main)[0].strip())):
             for k2 in {k, re.sub(r"とは$", "", k)} - {""}:
-                d.setdefault(k2, set()).add(p["url"])
+                d.setdefault(k2, set()).add(url)
     idx = {k: (next(iter(v)) if len(v) == 1 else None) for k, v in head.items()}
     idx.update({k: next(iter(v)) for k, v in full.items() if len(v) == 1})
-    for md in (ROOT / "pd/knowledge").rglob("READER-*.md"):
-        m = re.search(r"<!--UML:class (.*?)-->", md.read_text(encoding="utf-8"))
-        slug = md.stem.removeprefix("READER-")
-        if m and slug in url_of:
-            idx[m.group(1).strip()] = url_of[slug]
+    idx.update({n: url_of[sp] for sp, n in marks.items() if sp in url_of})
     return idx, url_of
 
 
@@ -232,7 +261,7 @@ def names_in(n, title):
 def links(md, page):
     """箱ごとの行き先。{"page": {名: href}, "attr": {名: #id}, "sub": {名: #id}, "iface": {名: #id}, "miss": [名…]}"""
     idx, url_of = page_index()
-    here = url_of.get(page)
+    here = url_of.get(site_path(page))
     secs = sections(md)
     lines = md.splitlines()
 
@@ -357,7 +386,10 @@ def draw(m, L=None):
     else:
         top += 80  # Class の箱の上に「このページ」の箱を置く間（判断 j6・2026-12-18）
     attrs = m["attr"]
-    ch = 66 + 34 * max(1, len(attrs)) + 12
+    # 性質の行の間。行が章へのリンクなら 56 に広げ、押せる帯を行の間いっぱいに敷く。スマホの拡大は 1 単位 0.9px 以上で
+    # 出す（reader-flow.css）ので、帯は 44px を超える（DESIGN-RULES のタッチターゲット・2026-12-19）
+    ap = 56 if any(L["attr"].get(a) for a, _, _ in attrs) else 34
+    ch = 78 + ap * max(1, len(attrs))
     longest = max([len(m["class"]) * 26 + 36] + [(len(a) + len(v) + 1) * 19 + 36 + ((len(k) + 2) * 14 + 24 if k else 0) for a, v, k in attrs])
     cw = min(max(380, longest), 600)
     nleft = len(m["assoc"]) + len(m["distinct"])
@@ -386,13 +418,13 @@ def draw(m, L=None):
     out.append(text(px + 85, top - 16, "«manifest»", 14, anchor="start", fill=MID))
     out.append(f'<line x1="{cx - cw / 2}" y1="{top + 68}" x2="{cx + cw / 2}" y2="{top + 68}" stroke="{NAVY}" stroke-width="2"/>')
     for i, (a, v, k) in enumerate(attrs):
-        ay = top + 98 + 34 * i
+        ay = top + 81 + ap // 2 + ap * i
         ah = L["attr"].get(a)
         row = [text(cx - cw / 2 + 18, ay, f"{a} = {v}" if ind else f"{a}：{v}", 19, anchor="start")]
         if k:
             row.append(text(cx + cw / 2 - 14, ay, f"«{k}»", 14, anchor="end", fill=MID))
         if ah:  # 性質は箱でなく行なので、押せる広さの透明な帯を敷く
-            row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{ay - 24}" width="{cw - 12}" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>')
+            row.insert(0, f'<rect class="uml-link__hit" x="{cx - cw / 2 + 6}" y="{ay - ap // 2 - 6}" width="{cw - 12}" height="{ap - 2}" rx="4" fill="#ffffff" fill-opacity="0"/>')
         out += wrap(ah, f"性質「{a}」の章へ", row, name=1 if ah else 0)
     if m["general"]:
         out.append(line([(cx, top), (cx, gy)], marker="tri"))
@@ -533,7 +565,7 @@ def draw(m, L=None):
 
 
 def render(md, page=None):
-    """印から図を描く。page（ページの名）があれば、箱をリンクで包む"""
+    """印から図を描く。page（サイトの根からのパスかページの名）があれば、箱をリンクで包む"""
     return draw(parse(md), links(md, page) if page else None)
 
 

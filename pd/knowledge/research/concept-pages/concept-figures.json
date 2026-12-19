@@ -1831,6 +1831,69 @@
       "zoom_title": "六つの印の図"
     },
     {
+      "id": "site-grimoire-uml",
+      "page": "site-grimoire",
+      "anchor": "READER-site-grimoire.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-site-grimoire.md の UML の印と表"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-site-grimoire.svg",
+      "alt": "魔導書の名前で読む約束と、それを満たすページの種類の図。",
+      "caption": "魔導書の名前で読む約束と、それを満たすページの種類（辞書の表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-19",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "魔導書の名前で読む約束の図"
+    },
+    {
+      "id": "site-game-world-uml",
+      "page": "site-game-world",
+      "anchor": "READER-site-game-world.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-site-game-world.md の UML の印と表"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-site-game-world.svg",
+      "alt": "ゲームワールドモデルの名前で読む約束と、それを満たすページの種類の図。",
+      "caption": "ゲームワールドモデルの名前で読む約束と、それを満たすページの種類（辞書の表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-19",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "ゲームワールドモデルの名前で読む約束の図"
+    },
+    {
+      "id": "site-multiview-uml",
+      "page": "site-multiview",
+      "anchor": "READER-site-multiview.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-site-multiview.md の UML の印と表"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-site-multiview.svg",
+      "alt": "このサイトを複眼で読む約束と、それを満たす四つの見方の図。",
+      "caption": "このサイトを複眼で読む約束と、それを満たす四つの見方（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-19",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "四つの見方の約束の図"
+    },
+    {
       "id": "site-dita-uml",
       "page": "site-dita",
       "anchor": "READER-site-dita.md の UML の印の近く（段 6・ページに開いて置く）",
@@ -2816,6 +2879,27 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "何が失われないかを先に伝えるときの図"
+    },
+    {
+      "id": "stage-descriptions-definition",
+      "page": "stage-descriptions",
+      "anchor": "READER-stage-descriptions.md の冒頭の UML の印のすぐ後",
+      "purpose": "クック＝グロイターの段階の記述を一つのクラスとして見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-stage-descriptions.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-stage-descriptions-definition.svg",
+      "alt": "「クック＝グロイターの段階の記述」の箱を一つ置いた図です。",
+      "caption": "クック＝グロイターの段階の記述を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-19",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "クック＝グロイターの段階の記述のクラス図"
     }
   ]
 }

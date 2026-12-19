@@ -17,19 +17,19 @@
 <figure class="glow-card reader-figure concept-figure" id="fig-life-drivers-definition" data-zoom data-zoom-title="人生の駆動源は、何として見られてきたかのクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1148" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="クラス「人生の駆動源は、何として見られてきたか」。性質は、北極星の所（多くの視点が、届かない一点を置く）・駆動源の名（善いものの側にだけでなく、散って残らない側にも付く）・愛の名（一人の論者の中でも一つの所に収まらない）・二つの見方（五つの所と、場・揺らぎ・渦）。下位の組「視点」に、愛として・意志として・承認として・死として、から自由として・遊びとしてまでの十八を並べ、起業家の漸化式・Love・愛は、重力に似ていないか・Love駆動開発・自己実現と線で結び、制約は「どれか一つの視点を、正しいと読まない」「五つの所への当てはめを、論者たちがこの五つで書いたと読まない」。">
 <rect width="1200" height="1148" fill="#ffffff"/>
-<rect x="335.0" y="110" width="530" height="214" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="335.0" y="110" width="530" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">人生の駆動源は、何として見られてきたか</text>
 <rect x="335.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="410.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="410.0,70 410.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M402.0,94.0 L410.0,110 L418.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="420.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="335.0" y1="178" x2="865.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="353.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">北極星の所：多くの視点が届かない一点を置く</text>
-<text x="353.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">駆動源の名：散って残らない側にも付く</text>
-<text x="353.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">愛の名：一人の論者の中でも一つの所に収まらない</text>
+<text x="353.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">北極星の所：多くの視点が届かない一点を置く</text>
+<text x="353.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">駆動源の名：散って残らない側にも付く</text>
+<text x="353.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">愛の名：一人の論者の中でも一つの所に収まらない</text>
 <a class="uml-link" href="#並べた論を二つの見方で見る五つの所と場揺らぎ渦" aria-label="性質「二つの見方」の章へ"><title>性質「二つの見方」の章へ</title>
-<rect class="uml-link__hit" x="341.0" y="286" width="518" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="353.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">二つの見方：五つの所と、場・揺らぎ・渦</text>
+<rect class="uml-link__hit" x="341.0" y="353" width="518" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="353.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">二つの見方：五つの所と、場・揺らぎ・渦</text>
 </a>
 <a class="uml-link" href="julia-potential.html" aria-label="起業家の漸化式のページへ"><title>起業家の漸化式のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -58,15 +58,15 @@
 <text x="145" y="368" font-size="11" text-anchor="middle" fill="#334155">全てをコントロールできないところで、何もしないのでなく対処する</text>
 <path transform="translate(250 320) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,349.0 335.0,310" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,349.0 335.0,349.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="self-realization.html" aria-label="自己実現のページへ"><title>自己実現のページへ</title>
 <rect x="20" y="408" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="436" font-size="20" text-anchor="middle" fill="#0f172a">自己実現</text>
 <text x="145" y="460" font-size="11" text-anchor="middle" fill="#334155">並べる予定の視点（自己実現・成ることとして）</text>
 <path transform="translate(250 412) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,441.0 335.0,310" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,516 600.0,340.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,324 L608.0,340.0 L592.0,340.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<polyline points="270,441.0 335.0,398" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="600,516 600.0,428.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,412 L608.0,428.0 L592.0,428.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="612" y="508" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 視点</text>
 <line x1="12" y1="516" x2="1035.0" y2="516" stroke="#334155" stroke-width="2"/>
 <line x1="165.0" y1="516" x2="165.0" y2="550" stroke="#334155" stroke-width="2"/>
@@ -170,7 +170,7 @@
 <rect x="20" y="1040" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="1074" font-size="17" text-anchor="start" fill="#0f172a">{どれか一つの視点を、正しいと読まない}</text>
 <text x="36" y="1106" font-size="17" text-anchor="start" fill="#0f172a">{五つの所への当てはめを、論者たちがこの五つで書いたと読まない}</text>
-<polyline points="865.0,304 1192,304 1192,1084.0 1180,1084.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="865.0,392 1192,392 1192,1084.0 1180,1084.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>人生の駆動源は、何として見られてきたかを一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

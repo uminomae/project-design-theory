@@ -667,38 +667,66 @@ PAGES = [
         "flow",
     ),
     (
-        # プロジェクトデザインとは（工事中・noindex）。概論から分けた部品（2026-12-19）
+        # プロジェクトデザインとは（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/what-is-project-design/READER-what-is-project-design.md",
         ROOT / "scripts/reader-what-is-project-design-template.html",
         ROOT / "reader/what-is-project-design.html",
         "flow",
     ),
     (
-        # プロジェクトの語は、どこで取り違えられるか（工事中・noindex）。概論から分けた部品（2026-12-19）
+        # プロジェクトの語は、どこで取り違えられるか（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/project-word-misreadings/READER-project-word-misreadings.md",
         ROOT / "scripts/reader-project-word-misreadings-template.html",
         ROOT / "reader/project-word-misreadings.html",
         "flow",
     ),
     (
-        # 知識の境目とは（工事中・noindex）。概論から分けた部品（2026-12-19）
+        # 知識の境目とは（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/knowledge-boundaries/READER-knowledge-boundaries.md",
         ROOT / "scripts/reader-knowledge-boundaries-template.html",
         ROOT / "reader/knowledge-boundaries.html",
         "flow",
     ),
     (
-        # 境界物とは（工事中・noindex）。概論から分けた部品（2026-12-19）
+        # 境界物とは（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/boundary-objects/READER-boundary-objects.md",
         ROOT / "scripts/reader-boundary-objects-template.html",
         ROOT / "reader/boundary-objects.html",
         "flow",
     ),
     (
-        # 何が失われないかを先に伝える（工事中・noindex）。概論から分けた部品（2026-12-19）
+        # 何が失われないかを先に伝える（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/loss-first/READER-loss-first.md",
         ROOT / "scripts/reader-loss-first-template.html",
         ROOT / "reader/loss-first.html",
+        "flow",
+    ),
+    (
+        # クック＝グロイターの段階の記述（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
+        ROOT / "knowledge/research/stage-descriptions/READER-stage-descriptions.md",
+        ROOT / "scripts/reader-stage-descriptions-template.html",
+        ROOT / "reader/stage-descriptions.html",
+        "flow",
+    ),
+    (
+        # このサイトを魔導書で読む（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
+        ROOT / "knowledge/research/site-about/READER-site-grimoire.md",
+        ROOT / "scripts/reader-site-grimoire-template.html",
+        ROOT / "reader/site-grimoire.html",
+        "flow",
+    ),
+    (
+        # このサイトをゲームワールドモデルで読む（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
+        ROOT / "knowledge/research/site-about/READER-site-game-world.md",
+        ROOT / "scripts/reader-site-game-world-template.html",
+        ROOT / "reader/site-game-world.html",
+        "flow",
+    ),
+    (
+        # このサイトを複眼で読む（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
+        ROOT / "knowledge/research/site-about/READER-site-multiview.md",
+        ROOT / "scripts/reader-site-multiview-template.html",
+        ROOT / "reader/site-multiview.html",
         "flow",
     ),
     (
@@ -2239,7 +2267,9 @@ def build(SRC: Path, TPL: Path, OUT: Path, STYLE: str) -> None:
     # 概念ページ（#248）：部品の印 <!--CP:…--> は消し、図の印 <!--FIGURE:id--> は concept-figures.json の live の図だけを差し込む
     import concept_pages_markup
     # 図のプロパティのページの種類の欄は、雛形の head のナレッジタイプの印から出す（2026-12-18）
-    body_md, cp_files = concept_pages_markup.expand(body_md, page_marks().meta(TPL.read_text(encoding="utf-8"), "pd-knowledge-type"))
+    # 図の箱のリンクは、このページのサイトの根からのパスを起点にする（2026-12-19）
+    body_md, cp_files = concept_pages_markup.expand(body_md, page_marks().meta(TPL.read_text(encoding="utf-8"), "pd-knowledge-type"),
+                                                    OUT.relative_to(ROOT).as_posix())
     date_paths += [str(p) for p in cp_files]
     # DITA の型の表（site-dita）は、各ページの head の印 pd-dita-type・pd-dita-note から組む（2026-12-18）
     import dita_table_markup

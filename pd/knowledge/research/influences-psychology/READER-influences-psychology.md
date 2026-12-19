@@ -1,5 +1,12 @@
 # 影響を受けた心理学
 
+<div class="reader-lead glow-card" id="ips-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の見方を Claude がまとめ、pjdhiro が影響を受けてきた心理学の論を、学者の名と pjdhiro の印象とともに並べています。</p>
+<p>骨格：精神分析のフロイトの転移から上から順に、発達心理を経て、踏み台としての幸せになるための心理学へと進みます。</p>
+</div>
+
+<p class="reader-summary__title">概要</p>
+
 pjdhiro が影響を受けてきた心理学の論を、一人ずつ紹介します。学者の名前と、pjdhiro の印象を並べます。同じ道をなぞるように学びたい人は、上から順に読んでいくことができます。🚧 論の短い説明は工事中です。
 
 <!--UML:instances 影響を受けた論 | 上から読む順-->

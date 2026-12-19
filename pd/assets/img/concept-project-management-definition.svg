@@ -1,27 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 892" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="img">
 <!-- pd/scripts/uml_class_marks.py が、正本 md の UML の印から作る。手で直さない。 -->
-<rect width="1200" height="760" fill="#ffffff"/>
-<rect x="373.0" y="110" width="454" height="282" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect width="1200" height="892" fill="#ffffff"/>
+<rect x="373.0" y="110" width="454" height="414" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">プロジェクトマネジメント</text>
 <rect x="373.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="448.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="448.0,70 448.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M440.0,94.0 L448.0,110 L456.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="458.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="373.0" y1="178" x2="827.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="391.0" y="208" font-size="19" text-anchor="start" fill="#0f172a">対象：期限のある取り組み</text>
-<text x="391.0" y="242" font-size="19" text-anchor="start" fill="#0f172a">当てるもの：知識と技法と人の力</text>
-<text x="391.0" y="276" font-size="19" text-anchor="start" fill="#0f172a">届く先：合意した目的と条件のもとの成果</text>
+<text x="391.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">対象：期限のある取り組み</text>
+<text x="391.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">当てるもの：知識と技法と人の力</text>
+<text x="391.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">届く先：合意した目的と条件のもとの成果</text>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="性質「見ていく面」の章へ"><title>性質「見ていく面」の章へ</title>
-<rect class="uml-link__hit" x="379.0" y="286" width="442" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="391.0" y="310" font-size="19" text-anchor="start" fill="#0f172a">見ていく面：時間・費用・範囲・品質など</text>
+<rect class="uml-link__hit" x="379.0" y="353" width="442" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="391.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">見ていく面：時間・費用・範囲・品質など</text>
 </a>
 <a class="uml-link" href="#進め方はどう選ぶとされているか" aria-label="性質「進め方」の章へ"><title>性質「進め方」の章へ</title>
-<rect class="uml-link__hit" x="379.0" y="320" width="442" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="391.0" y="344" font-size="19" text-anchor="start" fill="#0f172a">進め方：プロジェクトに合わせて選び、仕立てる</text>
+<rect class="uml-link__hit" x="379.0" y="409" width="442" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="391.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">進め方：プロジェクトに合わせて選び、仕立てる</text>
 </a>
 <a class="uml-link" href="#進め方はどう選ぶとされているか" aria-label="性質「進め方の型」の章へ"><title>性質「進め方の型」の章へ</title>
-<rect class="uml-link__hit" x="379.0" y="354" width="442" height="32" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="391.0" y="378" font-size="19" text-anchor="start" fill="#0f172a">進め方の型：予測型・適応型・組み合わせ</text>
+<rect class="uml-link__hit" x="379.0" y="465" width="442" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="391.0" y="499" font-size="19" text-anchor="start" fill="#0f172a">進め方の型：予測型・適応型・組み合わせ</text>
 </a>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -38,38 +38,38 @@
 <text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">日々のマネジメント</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">«区別» 成果物と期間が限られる</text>
 <polyline points="373.0,257.0 270,257.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#334155" stroke-width="2"/>
-<polyline points="600,428 600.0,408.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,392 L608.0,408.0 L592.0,408.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="420" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
-<line x1="12" y1="428" x2="1035.0" y2="428" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="428" x2="165.0" y2="462" stroke="#334155" stroke-width="2"/>
+<polyline points="600,560 600.0,540.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,524 L608.0,540.0 L592.0,540.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="552" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
+<line x1="12" y1="560" x2="1035.0" y2="560" stroke="#334155" stroke-width="2"/>
+<line x1="165.0" y1="560" x2="165.0" y2="594" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「PMI」の章へ"><title>「PMI」の章へ</title>
-<rect x="35.0" y="462" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="497" font-size="17" text-anchor="middle" fill="#0f172a">PMI</text>
+<rect x="35.0" y="594" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="165.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">PMI</text>
 </a>
-<line x1="455.0" y1="428" x2="455.0" y2="462" stroke="#334155" stroke-width="2"/>
+<line x1="455.0" y1="560" x2="455.0" y2="594" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「APM」の章へ"><title>「APM」の章へ</title>
-<rect x="325.0" y="462" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="497" font-size="17" text-anchor="middle" fill="#0f172a">APM</text>
+<rect x="325.0" y="594" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="455.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">APM</text>
 </a>
-<line x1="745.0" y1="428" x2="745.0" y2="462" stroke="#334155" stroke-width="2"/>
+<line x1="745.0" y1="560" x2="745.0" y2="594" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「AXELOS」の章へ"><title>「AXELOS」の章へ</title>
-<rect x="615.0" y="462" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="497" font-size="17" text-anchor="middle" fill="#0f172a">AXELOS</text>
+<rect x="615.0" y="594" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="745.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">AXELOS</text>
 </a>
-<line x1="1035.0" y1="428" x2="1035.0" y2="462" stroke="#334155" stroke-width="2"/>
+<line x1="1035.0" y1="560" x2="1035.0" y2="594" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「P2M」の章へ"><title>「P2M」の章へ</title>
-<rect x="905.0" y="462" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1035.0" y="497" font-size="17" text-anchor="middle" fill="#0f172a">P2M</text>
+<rect x="905.0" y="594" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1035.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">P2M</text>
 </a>
-<line x1="12" y1="528" x2="600.0" y2="528" stroke="#334155" stroke-width="2"/>
-<line x1="12" y1="428" x2="12" y2="528" stroke="#334155" stroke-width="2"/>
-<line x1="600.0" y1="528" x2="600.0" y2="562" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="660" x2="600.0" y2="660" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="560" x2="12" y2="660" stroke="#334155" stroke-width="2"/>
+<line x1="600.0" y1="660" x2="600.0" y2="694" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#何に届くことを目指すのか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="470.0" y="562" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="600.0" y="597" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="470.0" y="694" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="600.0" y="729" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
-<rect x="20" y="652" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="686" font-size="17" text-anchor="start" fill="#0f172a">{どこにでも通じる最善の型と読まない}</text>
-<text x="36" y="718" font-size="17" text-anchor="start" fill="#0f172a">{仕立てを、好きな所だけ選ぶと読まない}</text>
-<polyline points="827.0,372 1192,372 1192,696.0 1180,696.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="20" y="784" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="818" font-size="17" text-anchor="start" fill="#0f172a">{どこにでも通じる最善の型と読まない}</text>
+<text x="36" y="850" font-size="17" text-anchor="start" fill="#0f172a">{仕立てを、好きな所だけ選ぶと読まない}</text>
+<polyline points="827.0,504 1192,504 1192,828.0 1180,828.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

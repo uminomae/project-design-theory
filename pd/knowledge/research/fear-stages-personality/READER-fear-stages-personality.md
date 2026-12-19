@@ -186,7 +186,7 @@
 
 一つめの見方は、発達の段階です。成人の発達の研究者クック＝グロイターは、段階ごとに、何が脅威に見え、どう守るかを書いています。
 
-- **何を恐れるか**：クック＝グロイターは、段階ごとに、何がいちばん脅威に見えるか（主な不安）を書き分けています。たとえば、自己保護の段階では「滅ぼされること、隷属させられること」、順応の段階では「属せないこと、追い出されること」、戦略家の段階では「自分の可能性を果たせないこと」が挙がっています。段階ごとの記述の全体は、「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。このページは、段階が変えるのは、穴があるかないかより、穴のまわりで何が脅威に見えるかではないか、と仮に置いています。どの段階にも同じ種類の穴がある、というのも、Claude の調べからの仮の見立てです。
+- **何を恐れるか**：クック＝グロイターは、段階ごとに、何がいちばん脅威に見えるか（主な不安）を書き分けています。たとえば、自己保護の段階では「滅ぼされること、隷属させられること」、順応の段階では「属せないこと、追い出されること」、戦略家の段階では「自分の可能性を果たせないこと」が挙がっています。段階ごとの記述の全体は、「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」にあります。このページは、段階が変えるのは、穴があるかないかより、穴のまわりで何が脅威に見えるかではないか、と仮に置いています。どの段階にも同じ種類の穴がある、というのも、Claude の調べからの仮の見立てです。
 - **どう守るか**：同じ論文は、段階ごとに、よく使われる防衛も書いています。たとえば、自己保護の段階では空想・行動化・投影、専門家の段階では知性化・合理化・言い逃れ、戦略家の段階では抑制・肯定的な捉え直し・利他・敵意のないユーモアです。全体として、段階が後になるほど、防衛的な動きの必要は減る、と書いています。段階ごとの不安と防衛は、「[自我の発達段階とは](developmental-stages.html#何が脅威に見えどう守るかが段階で変わる)」の章「何が脅威に見え、どう守るかが、段階で変わる」で見ています。
 - **守りが重いと、何が見えるか**：クック＝グロイターは、脅威が大きく感じられるほど、人は今の見方を固めることがある、と書いています。まだ知らないものへの恐れが人を引き留め、人生の難題から身を守ることが、人を動けなくすることもある、とも書いています。ストレスや病気やひどい苦境のときには、前の段階へ戻ることもあります（「[自我の発達段階とは](developmental-stages.html#固着と退行段階が進んでも前のところへ戻ることがある)」の章「固着と退行」）。自我の発達が進むにつれて、より成熟した防衛が使われるのが見られるが、不適応や病理はどの段階でも起こりうる、とも書いています。
 
@@ -196,7 +196,7 @@
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（著者が公開した刊行前の稿。本文で確認。脅威が大きいほど今の見方を固めること・防衛的な動きの必要は段階とともに減ること p.9・まだ知らないものへの恐れと、守ることで動けなくなること・成熟した防衛と、どの段階でも起こりうる病理 p.10・前の段階へ戻ること pp.5, 7, 20・自己保護の主な不安と防衛 p.27・順応の主な不安 p.34・専門家の防衛 p.39・戦略家の主な不安と防衛 p.72。訳は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」と同じ）
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（著者が公開した刊行前の稿。本文で確認。脅威が大きいほど今の見方を固めること・防衛的な動きの必要は段階とともに減ること p.9・まだ知らないものへの恐れと、守ることで動けなくなること・成熟した防衛と、どの段階でも起こりうる病理 p.10・前の段階へ戻ること pp.5, 7, 20・自己保護の主な不安と防衛 p.27・順応の主な不安 p.34・専門家の防衛 p.39・戦略家の主な不安と防衛 p.72。訳は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」と同じ）
 
 </details>
 
@@ -317,7 +317,7 @@ pjdhiro は、状態は発達の段階によらず前後し、その戻り方の
 
 </div>
 
-出どころの括弧の中は、原典の記述を縮めた言い方です。段階は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」の主な不安・おそれ・抑うつの行、型は「エニアグラムとは」の根の恐れの表、障害の名は StatPearls の各章（出典は章「パーソナリティ障害の名では、恐れはどう見えるか」の畳み）、防衛は「[心理的防衛機制とは](defense-mechanisms.html#防衛は心のどんな弱点を守っているのか)」の章「防衛は、心のどんな弱点を守っているのか」と「[防衛の種類と水準](defense-mechanisms.html#防衛の種類と水準)」の表から取りました。同じ言葉でも、章の文脈で失うものが違うと読んだものは、別の種類に置いています。たとえば「拒絶」は、依存性の章では見捨てられるほうに、回避性の章では値打ちのほうに入れました。
+出どころの括弧の中は、原典の記述を縮めた言い方です。段階は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」の主な不安・おそれ・抑うつの行、型は「エニアグラムとは」の根の恐れの表、障害の名は StatPearls の各章（出典は章「パーソナリティ障害の名では、恐れはどう見えるか」の畳み）、防衛は「[心理的防衛機制とは](defense-mechanisms.html#防衛は心のどんな弱点を守っているのか)」の章「防衛は、心のどんな弱点を守っているのか」と「[防衛の種類と水準](defense-mechanisms.html#防衛の種類と水準)」の表から取りました。同じ言葉でも、章の文脈で失うものが違うと読んだものは、別の種類に置いています。たとえば「拒絶」は、依存性の章では見捨てられるほうに、回避性の章では値打ちのほうに入れました。
 
 ### <span class="toc-sec"></span>種類として立てなかったもの
 
@@ -361,7 +361,7 @@ pjdhiro は、状態は発達の段階によらず前後し、その戻り方の
 
 <details><summary>出典</summary>
 
-出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（著者が公開した刊行前の稿。本文で確認。主な不安・おそれ・抑うつの記述 衝動 p.23・自己保護 p.27・順応 p.34・専門家 p.40・達成者 p.50・多元 pp.53, 58–59・戦略家 pp.71–72・構成への気づき p.85。訳は「<a href="mind-state-words.html#stage-features" data-peek-remote>段階の特徴</a>」と同じ）／[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301)（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。根の恐れ Table 1 p.3。訳は「エニアグラムとは」と同じ）／StatPearls（StatPearls Publishing・NCBI Bookshelf）の各障害の章（[妄想性](https://www.ncbi.nlm.nih.gov/books/NBK606107/)・[スキゾイド](https://www.ncbi.nlm.nih.gov/books/NBK559234/)・[統合失調型](https://www.ncbi.nlm.nih.gov/books/NBK603720/)・[反社会性](https://www.ncbi.nlm.nih.gov/books/NBK546673/)・[境界性](https://www.ncbi.nlm.nih.gov/books/NBK430883/)・[演技性](https://www.ncbi.nlm.nih.gov/books/NBK542325/)・[自己愛性](https://www.ncbi.nlm.nih.gov/books/NBK556001/)・[回避性](https://www.ncbi.nlm.nih.gov/books/NBK559325/)・[依存性](https://www.ncbi.nlm.nih.gov/books/NBK606086/)・[強迫性](https://www.ncbi.nlm.nih.gov/books/NBK597372/)。本文で確認）／[Di Giuseppe & Perry (2021)](https://doi.org/10.3389/fpsyg.2021.718440) *Frontiers in Psychology* 12:718440（本文で確認。七つの水準の機能 p.4 の Table 1。恥と罪悪感の研究は「[心理的防衛機制とは](defense-mechanisms.html#防衛は心のどんな弱点を守っているのか)」の同じ章の出典）
+出典：[Cook-Greuter (2013)](https://web.archive.org/web/20140928135208/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1%2714%2097p%5B1%5D.pdf)（著者が公開した刊行前の稿。本文で確認。主な不安・おそれ・抑うつの記述 衝動 p.23・自己保護 p.27・順応 p.34・専門家 p.40・達成者 p.50・多元 pp.53, 58–59・戦略家 pp.71–72・構成への気づき p.85。訳は「<a href="stage-descriptions.html#stage-features" data-peek-remote>段階の特徴</a>」と同じ）／[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301)（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。根の恐れ Table 1 p.3。訳は「エニアグラムとは」と同じ）／StatPearls（StatPearls Publishing・NCBI Bookshelf）の各障害の章（[妄想性](https://www.ncbi.nlm.nih.gov/books/NBK606107/)・[スキゾイド](https://www.ncbi.nlm.nih.gov/books/NBK559234/)・[統合失調型](https://www.ncbi.nlm.nih.gov/books/NBK603720/)・[反社会性](https://www.ncbi.nlm.nih.gov/books/NBK546673/)・[境界性](https://www.ncbi.nlm.nih.gov/books/NBK430883/)・[演技性](https://www.ncbi.nlm.nih.gov/books/NBK542325/)・[自己愛性](https://www.ncbi.nlm.nih.gov/books/NBK556001/)・[回避性](https://www.ncbi.nlm.nih.gov/books/NBK559325/)・[依存性](https://www.ncbi.nlm.nih.gov/books/NBK606086/)・[強迫性](https://www.ncbi.nlm.nih.gov/books/NBK597372/)。本文で確認）／[Di Giuseppe & Perry (2021)](https://doi.org/10.3389/fpsyg.2021.718440) *Frontiers in Psychology* 12:718440（本文で確認。七つの水準の機能 p.4 の Table 1。恥と罪悪感の研究は「[心理的防衛機制とは](defense-mechanisms.html#防衛は心のどんな弱点を守っているのか)」の同じ章の出典）
 
 </details>
 

@@ -1,5 +1,10 @@
 # AI 社会の諸問題
 
+<div class="reader-lead glow-card" id="sas-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude が、AI 社会で起きている問題と、これから起きるかもしれない問題を扱うページを集めて並べ、どこから読むかを案内しています。</p>
+<p>骨格：AI 社会への変わり目と生産装置の変化から始め、理解負債と認知の降伏を見て、AI の時代に差になるスキルへと進みます。</p>
+</div>
+
 <p class="reader-summary__title">概要</p>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>AI が文章を書き、読み、確かめるようになると、社会と人には、どんな問題が起きるのでしょうか。</p>

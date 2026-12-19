@@ -237,13 +237,23 @@ export function createReportsModalController({
                 prepareStackedTables(state.dom.mdModalContent);
 
                 // 図は右上に拡大のボタンを置き、図そのものを押しても拡大しない（pd/docs/DESIGN-RULES.md §16・2026-12-19）
+                // リンクの中の画像にも付ける（ボタンはリンクの前に置き、画像を押せばリンク先へ飛ぶ）。
+                // 縦か横が 64px に満たない画像（アイコン・バッジ）は図でないので付けない。読めなかった画像にも付けない
                 state.dom.mdModalContent.querySelectorAll('.md-body img').forEach((img) => {
-                    if (img.closest('a')) return;
                     const zb = document.createElement('button');
                     zb.type = 'button';
                     zb.className = 'md-img-zoom';
                     zb.textContent = '拡大する';
-                    img.insertAdjacentElement('beforebegin', zb);
+                    zb._img = img;
+                    (img.closest('.md-body a') || img).insertAdjacentElement('beforebegin', zb);
+                    const decide = () => {
+                        if (!img.naturalWidth || img.naturalWidth < 64 || img.naturalHeight < 64) zb.remove();
+                    };
+                    if (img.complete) decide();
+                    else {
+                        img.addEventListener('load', decide, { once: true });
+                        img.addEventListener('error', () => zb.remove(), { once: true });
+                    }
                 });
 
                 // モーダル内リンク・画像の拡大のボタンの処理（重複登録防止）
@@ -251,7 +261,7 @@ export function createReportsModalController({
                     state.dom.mdModalContent._contentClickBound = true;
                     state.dom.mdModalContent.addEventListener('click', (event) => {
                         const zoomBtn = event.target.closest('.md-img-zoom');
-                        const img = zoomBtn && zoomBtn.nextElementSibling && zoomBtn.nextElementSibling.tagName === 'IMG' ? zoomBtn.nextElementSibling : null;
+                        const img = zoomBtn ? zoomBtn._img : null;
                         if (img) {
                             event.preventDefault();
                             event.stopPropagation();
@@ -274,7 +284,8 @@ export function createReportsModalController({
                             overlay.addEventListener('click', (e) => { if (e.target === overlay) removeOverlay(); });
                             const onEsc = (e) => { if (e.key === 'Escape') { removeOverlay(); e.stopImmediatePropagation(); } };
                             document.addEventListener('keydown', onEsc, true);
-                            document.body.appendChild(overlay);
+                            // 幕は記録の窓（.modal・z-index 100002）の中に置く。body に置くと窓の下に描かれて見えず、窓のフォーカスの囲いにも引き戻される（2026-12-19）
+                            (zoomBtn.closest('.modal') || document.body).appendChild(overlay);
                             closeBtn.focus();
                             return;
                         }

@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""読み物「このサイトのページの種類」の、おまけの章の魔導書の図を作る。
+"""読み物「このサイトのページの種類」の図を、魔導書とゲームワールドモデルの名前に読み替えた図を作る。
+
+読み替えた図と辞書は、2026-12-19 に二枚のアダプタ（site-grimoire・site-game-world）へ分けた。元の図は
+「このサイトのページの種類」（SRC）に残り、辞書と読み替えた図は、それぞれのページ（TARGETS）にある。
 
 元の図（同じ原稿の SVG）の箱の名前を、おまけの章の辞書の表で置き換えるだけ。
 図の形・数・説明の文は変えない。辞書に無い名前は、元の名前のまま残す。
@@ -19,6 +22,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "knowledge/research/site-about/READER-site-architecture.md"
+TARGETS = [ROOT / "knowledge/research/site-about/READER-site-grimoire.md",
+           ROOT / "knowledge/research/site-about/READER-site-game-world.md"]
 SEP = "　"  # 図の箱の題の、名前と数の間の全角の空き
 HEADERS = {"ページの種類", "元の箱"}
 
@@ -109,24 +114,32 @@ def refresh_dita(md: str) -> str:
 
 def main() -> None:
     md = SRC.read_text(encoding="utf-8")
-    new = refresh_dita(md)
+    src = refresh_dita(md)
+    if src != md:
+        SRC.write_text(src, encoding="utf-8")
+        print("元の DITA の図を書き換えた")
+    pages = {t: t.read_text(encoding="utf-8") for t in TARGETS}
+    out = dict(pages)
     for key, (src_title, title, *_) in FIGURES.items():
-        d = read_dict(new, key)
-        m = re.search(rf'<figure data-zoom data-zoom-title="{re.escape(src_title)}">(<svg.*?</svg>)</figure>', new, re.S)
+        hit = [t for t, txt in out.items() if f"<!-- {mark('dict', key)}:start -->" in txt]
+        if len(hit) != 1:
+            sys.exit(f"ERROR: 辞書の印 {mark('dict', key)} が {len(hit)} 枚のページにある（一枚に一組）")
+        t = hit[0]
+        d = read_dict(out[t], key)
+        m = re.search(rf'<figure data-zoom data-zoom-title="{re.escape(src_title)}">(<svg.*?</svg>)</figure>', src, re.S)
         if not m:
             sys.exit(f"ERROR: {src_title}が無い")
         fig = (f'<div><figure data-zoom data-zoom-title="{title}">'
                + convert(m.group(1), d, key, src_title) + "</figure></div>")
         name = mark("figure", key)
-        new, n = re.subn(rf"(<!-- {name}:start -->\n)(?:.*?\n)?(<!-- {name}:end -->)",
-                         lambda x: x.group(1) + fig + "\n" + x.group(2), new, flags=re.S)
+        out[t], n = re.subn(rf"(<!-- {name}:start -->\n)(?:.*?\n)?(<!-- {name}:end -->)",
+                            lambda x: x.group(1) + fig + "\n" + x.group(2), out[t], flags=re.S)
         if n != 1:
             sys.exit(f"ERROR: 図の印 {name} が一組でない")
-    if new != md:
-        SRC.write_text(new, encoding="utf-8")
-        print("魔導書の図を書き換えた")
-    else:
-        print("魔導書の図は変わりなし")
+    for t in TARGETS:
+        if out[t] != pages[t]:
+            t.write_text(out[t], encoding="utf-8")
+            print(f"{t.name} の図を書き換えた")
 
 
 if __name__ == "__main__":
