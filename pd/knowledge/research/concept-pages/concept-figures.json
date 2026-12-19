@@ -2900,6 +2900,111 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "クック＝グロイターの段階の記述のクラス図"
+    },
+    {
+      "id": "what-is-interpersonal-skills-definition",
+      "page": "what-is-interpersonal-skills",
+      "anchor": "READER-what-is-interpersonal-skills.md の冒頭の UML の印のすぐ後",
+      "purpose": "人間関係のスキルを一つのクラスとして、ほかの言い方とこのサイトの一旦の定義を並べて見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-what-is-interpersonal-skills.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-what-is-interpersonal-skills-definition.svg",
+      "alt": "人間関係のスキルのクラス図。言い方の下位は、社会的知能・情動知能・関係のスキル・ソフトスキル・このサイトの一旦の定義（強めて描く）。",
+      "caption": "人間関係のスキルを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "人間関係のスキルのクラス図"
+    },
+    {
+      "id": "meeting-definition",
+      "page": "meeting",
+      "anchor": "READER-meeting.md の冒頭の UML の印のすぐ後",
+      "purpose": "会議を一つのクラスとして見せる（工事中の枠）",
+      "prompt": null,
+      "inputs": [
+        "READER-meeting.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-meeting-definition.svg",
+      "alt": "「会議」の箱を一つ置いた図です。",
+      "caption": "会議を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "会議のクラス図"
+    },
+    {
+      "id": "nemawashi-definition",
+      "page": "nemawashi",
+      "anchor": "READER-nemawashi.md の冒頭の UML の印のすぐ後",
+      "purpose": "根回しを一つのクラスとして見せる（工事中の枠）",
+      "prompt": null,
+      "inputs": [
+        "READER-nemawashi.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-nemawashi-definition.svg",
+      "alt": "「根回し」の箱を一つ置いた図です。",
+      "caption": "根回しを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "根回しのクラス図"
+    },
+    {
+      "id": "negotiation-definition",
+      "page": "negotiation",
+      "anchor": "READER-negotiation.md の冒頭の UML の印のすぐ後",
+      "purpose": "交渉を一つのクラスとして見せる（工事中の枠）",
+      "prompt": null,
+      "inputs": [
+        "READER-negotiation.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-negotiation-definition.svg",
+      "alt": "「交渉」の箱を一つ置いた図です。",
+      "caption": "交渉を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "交渉のクラス図"
+    },
+    {
+      "id": "conflict-definition",
+      "page": "conflict",
+      "anchor": "READER-conflict.md の冒頭の UML の印のすぐ後",
+      "purpose": "葛藤を一つのクラスとして見せる（工事中の枠）",
+      "prompt": null,
+      "inputs": [
+        "READER-conflict.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-conflict-definition.svg",
+      "alt": "「葛藤」の箱を一つ置いた図です。",
+      "caption": "葛藤を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "葛藤のクラス図"
     }
   ]
 }

@@ -744,6 +744,41 @@ PAGES = [
         "flow",
     ),
     (
+        # 人間関係のスキルとは（工事中・noindex・標準ライブラリ）。目次「人間関係のスキルのガイド」から呼ばれる語の解説（2026-12-20 に組み直した）
+        ROOT / "knowledge/research/what-is-interpersonal-skills/READER-what-is-interpersonal-skills.md",
+        ROOT / "scripts/reader-what-is-interpersonal-skills-template.html",
+        ROOT / "reader/what-is-interpersonal-skills.html",
+        "flow",
+    ),
+    (
+        # 会議とは（工事中の枠・noindex・標準ライブラリ）。人間関係のスキルのガイドから呼ばれる（2026-12-20）
+        ROOT / "knowledge/research/meeting/READER-meeting.md",
+        ROOT / "scripts/reader-meeting-template.html",
+        ROOT / "reader/meeting.html",
+        "flow",
+    ),
+    (
+        # 根回しとは（工事中の枠・noindex・標準ライブラリ）。人間関係のスキルのガイドから呼ばれる（2026-12-20）
+        ROOT / "knowledge/research/nemawashi/READER-nemawashi.md",
+        ROOT / "scripts/reader-nemawashi-template.html",
+        ROOT / "reader/nemawashi.html",
+        "flow",
+    ),
+    (
+        # 交渉とは（工事中の枠・noindex・標準ライブラリ）。人間関係のスキルのガイドから呼ばれる（2026-12-20）
+        ROOT / "knowledge/research/negotiation/READER-negotiation.md",
+        ROOT / "scripts/reader-negotiation-template.html",
+        ROOT / "reader/negotiation.html",
+        "flow",
+    ),
+    (
+        # 葛藤とは（工事中の枠・noindex・標準ライブラリ）。人間関係のスキルのガイドから呼ばれる（2026-12-20）
+        ROOT / "knowledge/research/conflict/READER-conflict.md",
+        ROOT / "scripts/reader-conflict-template.html",
+        ROOT / "reader/conflict.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/susumekata/READER-susumekata.md",
         ROOT / "scripts/reader-susumekata-template.html",
         ROOT / "reader/susumekata.html",

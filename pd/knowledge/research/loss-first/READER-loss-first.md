@@ -42,7 +42,7 @@
 | 段階の特徴から、ありがちなおそれを推測する | [ものの見方の広さスクリーナー](stages-screener.html) | [自我の発達段階とは](developmental-stages.html) |
 | 安心できる関係をつくる | — | [心理的安全性とは](psychological-safety.html)・[不安とは](anxiety.html)・[安心とは](anshin.html) |
 | 自分を鍛える | — | [止観とは](shikan.html) |
-| 人と関わる力 | — | [人と関わる力とは](interpersonal-abilities.html)・[ソフトスキル・非認知能力とは](soft-skills.html)・[メタ認知とは](metacognition.html) |
+| 人と関わる力 | — | [人と関わる力は、どう研究されてきたか](interpersonal-abilities.html)・[ソフトスキル・非認知能力とは](soft-skills.html)・[メタ認知とは](metacognition.html) |
 
 表は、下の段のリンクを手がかりごとにまとめたものです。
 
@@ -58,7 +58,7 @@
 
 **自分を鍛える**<br>相手のおそれに向き合うには、自分の心を静めて観ることも手がかりになります。「[止観とは](shikan.html)」にあります。
 
-**人と関わる力**<br>コミュニケーションの力やソフトスキルと括られてきたものが何を指すかは、「[人と関わる力とは](interpersonal-abilities.html)」「[ソフトスキル・非認知能力とは](soft-skills.html)」に、自分の心を外から見る働きは「[メタ認知とは](metacognition.html)」にあります。
+**人と関わる力**<br>コミュニケーションの力やソフトスキルと括られてきたものが何を指すかは、「[人と関わる力は、どう研究されてきたか](interpersonal-abilities.html)」「[ソフトスキル・非認知能力とは](soft-skills.html)」に、自分の心を外から見る働きは「[メタ認知とは](metacognition.html)」にあります。
 
 <details id="ps-word-misreadings"><summary>ほかの言葉では、どう受け取られうるか</summary>
 

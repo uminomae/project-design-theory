@@ -1,14 +1,14 @@
 {
  "counts": {
-  "pages": 223,
-  "mapped_pages": 129,
+  "pages": 228,
+  "mapped_pages": 130,
   "sho": 296,
   "touched": 44,
   "chu": 66,
   "chu_touched": 19,
   "dai": 13,
   "dai_touched": 8,
-  "unmapped_n": 94
+  "unmapped_n": 98
  },
  "dai": [
   {
@@ -567,6 +567,7 @@
         "william-james-self-ja",
         "emotion",
         "emotion-history",
+        "what-is-interpersonal-skills",
         "knowledge-trust"
        ]
       },
@@ -596,6 +597,7 @@
         "society-stages",
         "stages-screener",
         "thinking-dispositions",
+        "what-is-interpersonal-skills",
         "stage-descriptions"
        ]
       },
@@ -2517,7 +2519,7 @@
   "herapath-mathematical-physics-ja": "ヘラパス『数理物理学』（1847）の、気体の運動論の所を、日本語で読む",
   "herschel-quetelet-probabilities-ja": "ハーシェル「ケトレーの確率論」（1850）を、日本語で読む",
   "influences-psychology": "影響を受けた心理学",
-  "interpersonal-abilities": "人と関わる力とは",
+  "interpersonal-abilities": "人と関わる力は、どう研究されてきたか",
   "intrinsic-motivation": "内発的動機とは",
   "intrinsic-motivation-misreadings": "内発的動機の誤解を、欠けの駆動で解く",
   "james-substance-and-shadow-ja": "ジェイムズ（父）『実体と影』の「創造的な愛」の所を、日本語で読む",
@@ -2591,6 +2593,7 @@
   "negative-capability": "ネガティブ・ケイパビリティとは",
   "emotion": "感情とは",
   "emotion-history": "感情とは：感情は、どう言われてきたか",
+  "what-is-interpersonal-skills": "人間関係のスキルとは",
   "knowledge-trust": "知への信頼とは",
   "what-is-project-design": "プロジェクトデザインとは",
   "project-word-misreadings": "プロジェクトの語は、どこで取り違えられるか",
