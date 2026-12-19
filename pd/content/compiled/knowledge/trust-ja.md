@@ -155,7 +155,7 @@ N1-N5 + S1 + S2 が揃えば多くの領域で信頼が成立していると言�
 
 ## 調査の概要
 
-<img src="content/knowledge/trust-research-map.svg" alt="信頼調査リサーチマップ" style="width:100%; max-width:700px;">
+<img src="content/knowledge/trust-research-map.svg" alt="信頼調査リサーチマップ" class="modal-fig">
 
 ### 5W1H
 

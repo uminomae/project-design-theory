@@ -5,7 +5,7 @@
 - クラス：「知への信頼」
 - 何の一種か（汎化）：「信頼」
 - 性質（属性）：「受け取る側」「伝える側」「つなぐもの」「二つの面」
-- つながり（関連）：「交換記憶」「感情処理」「人間関係のスキル」
+- つながり（関連）：「交換記憶」「感情処理」「人と関わる力」
 - 区別するもの：「認識の信頼」「頼ること」
 - 制約：「人に頼って知ることを、怠けと読まない」「信頼を心の層のどれかに置くと読まない」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
@@ -61,9 +61,9 @@
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,165.0 401.5,204" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="what-is-interpersonal-skills.html" aria-label="人間関係のスキルのページへ"><title>人間関係のスキルのページへ</title>
+<a class="uml-link" href="interpersonal-abilities.html" aria-label="人と関わる力のページへ"><title>人と関わる力のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">人間関係のスキル</text>
+<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">人と関わる力</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">知識の伝わりに要る力</text>
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>

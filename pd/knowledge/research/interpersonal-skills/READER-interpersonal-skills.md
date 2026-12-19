@@ -23,13 +23,13 @@
 
 <!--OPEN-->
 
-<a id="is-why"></a>人間関係が重要なのは、情報も、知識も、言葉も、人の感情と信頼と心の状態を通って運ばれるからではないか、と読みます。五つの理由と、それぞれを詳しく読めるページは、「[人間関係のスキルとは](what-is-interpersonal-skills.html)」の章「[人間関係は、なぜ重要なのか](what-is-interpersonal-skills.html#人間関係はなぜ重要なのか)」にあります。
+<a id="is-why"></a>人間関係が重要なのは、情報も、知識も、言葉も、人の感情と信頼と心の状態を通って運ばれるからではないか、と読みます。五つの理由と、それぞれを詳しく読めるページは、「[人と関わる力とは](interpersonal-abilities.html)」の章「[人間関係は、なぜ重要なのか](interpersonal-abilities.html#人間関係はなぜ重要なのか)」にあります。
 
-- [話しても通じないとき、足りないのは説明だけとは限らない](what-is-interpersonal-skills.html#話しても通じないとき足りないのは説明だけとは限らない)
-- [心の守りの動きが、情報の受け取り方を変える](what-is-interpersonal-skills.html#心の守りの動きが情報の受け取り方を変える)
-- [知識は、人への信頼に乗って運ばれる](what-is-interpersonal-skills.html#知識は人への信頼に乗って運ばれる)
-- [同じ言葉が、受け取る人によって違って届く](what-is-interpersonal-skills.html#同じ言葉が受け取る人によって違って届く)
-- [信頼と安心は、分けて書けるが、切り離せないのかもしれない](what-is-interpersonal-skills.html#信頼と安心は分けて書けるが切り離せないのかもしれない)
+- [話しても通じないとき、足りないのは説明だけとは限らない](interpersonal-abilities.html#話しても通じないとき足りないのは説明だけとは限らない)
+- [心の守りの動きが、情報の受け取り方を変える](interpersonal-abilities.html#心の守りの動きが情報の受け取り方を変える)
+- [知識は、人への信頼に乗って運ばれる](interpersonal-abilities.html#知識は人への信頼に乗って運ばれる)
+- [同じ言葉が、受け取る人によって違って届く](interpersonal-abilities.html#同じ言葉が受け取る人によって違って届く)
+- [信頼と安心は、分けて書けるが、切り離せないのかもしれない](interpersonal-abilities.html#信頼と安心は分けて書けるが切り離せないのかもしれない)
 
 ## 答えから、どう括るか
 
