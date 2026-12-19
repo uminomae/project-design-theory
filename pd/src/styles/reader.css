@@ -228,6 +228,13 @@ body:not(.reader-flow) .draft-banner a { color: var(--navy); text-decoration: un
     height: auto;
 }
 
+/* 小さな図（棒や数の少ないグラフ）：幅いっぱいに広げず、26rem までにして真ん中に置く。図の svg・img に付ける（このサイトの歩み・2026-12-20） */
+svg.fig-compact,
+img.fig-compact {
+    max-width: 26rem;
+    margin: 0 auto;
+}
+
 /* 同じ図の、広い幅の版と狭い幅の版。600px 以下では縦長の版に替える（Love駆動開発の as-is/to-be の図・2026-11-17） */
 .reader-figure .fig-narrow { display: none; }
 @media (max-width: 600px) {
