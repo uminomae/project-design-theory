@@ -413,6 +413,13 @@ HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の
 | 図の箱のリンク | SVG の `a.uml-link`（名の行 `.uml-link__name`・性質の行の帯 `.uml-link__hit`） | `reader-flow.css`（描くのは `scripts/uml_class_marks.py`） | 概念ページのクラス図の箱を、相手のページか同じページの章へのリンクで包む。名の下線はいつも出し、hover と focus で縁を青く太くする。別のページへ飛ぶ箱は右上に紙の印（§13 の印と同じ線画）、ページの中へ飛ぶ箱は印なし。拡大の中でも押せ、ページの中へのリンクは拡大を閉じてから跳ぶ（`reader-peek.js` の 3）。「このページ」と、行き先の無い名は包まない（2026-12-19） |
 | まとめのカード | `.sm-deck` ＞ `section.sm-slide.glow-card` | `summary-slides.css` | まとめのページ（`summary_markup.py`）。カードの中は `reader-lead`・`reader-lead__question`・`reader-lead__list`・`reader-linkcard` を使い、縦に並べる。スライドで一枚ずつ見せる切り替えは置かない（ページを送るのと変わらない）。図の説明は図の下の畳み「図の解説」に置く。並べ方だけを持ち、色・字・枠を足さない（2026-12-12） |
 | 並びの案内（棚へ戻る・前へ・次へ） | `nav.reader-trail` ＞ `p.reader-trail__row`（`.reader-trail__label`・`a.reader-trail__up`・`a.reader-trail__prev`・`a.reader-trail__next`） | `reader.css` | 棚（`READER-shelf-*.md`）の箇条に載るページの、本文の後・footer の前に、build（`build-reader-lp.py` の `mark_trail`）が棚ごとに一行置く。DITA の map が作る parent・previous・next のリンクに当たる（2026-12-16）。並びの順は棚の箇条の順。正本 MD と雛形に手で書かない。中身でないので、変わっても最終更新の日付を進めない |
+| 記事のカードの一覧と絞り込み（ノート集） | `div.ac-shelf` ＞ `form.ac-controls`（`.ac-search`・`.ac-cats` の `.ac-chip`・`.ac-sort`・`.ac-status`）・`ul.ac-cards` ＞ `li.ac-item` ＞ `a.ac-card`（`.ac-card__thumb`・`.ac-card__cats`・`.ac-card__title`・`.ac-card__desc`・`.ac-card__date`）・`.ac-empty` | `article-cards.css` | AI協働のやり方 ノート集（`ai-collab/shelf-ai-collab.html`・`-en.html`）だけが読む。組むのは `scripts/article_cards_markup.py`（記事の head の題・説明・og:image・日付とカテゴリの印から）、動き（語・カテゴリ・並べ替え・状態の URL）は `src/article-cards.js`。カードの絵は記事の og:image。並べ替えの既定は更新の新しい順で、更新は日付だけなので、同じ日の中は公開の新しい順、その次に題の順（生成と JS で揃える・2026-12-19）。正本 MD と雛形に手で書かない。JavaScript の無い画面では、操作を隠してカードだけを更新の新しい順で出す。色と字は変数だけを使う（§5） |
+
+ディレクトリだけが読む CSS（2026-12-19）：共通の三つ（`style.css`・`reader.css`・`reader-flow.css`）の上に、そのディレクトリのページだけが雛形の `<link>` で読む CSS を載せる。ここに置くのは、そのディレクトリにしか出ない部品だけで、共通の部品の見た目を上書きしない。二つめのディレクトリで使うときは、共通の CSS へ移す。今あるのは次の一つ。
+
+| ディレクトリ | CSS | 受け持つもの | 読むページ |
+|---|---|---|---|
+| `pd/ai-collab/` | `src/styles/article-cards.css` | 上の表の「記事のカードの一覧と絞り込み」 | ノート集の日英（`shelf-ai-collab.html`・`shelf-ai-collab-en.html`）。ノートの各ページは読まない（共通の三つだけ） |
 
 ページの埋め込みに残っているもの（2026-12-04 に見た）：
 
