@@ -162,17 +162,31 @@ AI は矛と盾の両方だ、と pjdhiro は見ています。AI は負債を�
 
 <!--OPEN-->
 
-Gil は、2027 年には、建築・計画・プロセス管理のように、システム思考の要る分野で AI の使い方が強まり、10 倍になる、と書きます。続く節「Agentic swarms and systems thinking」では、群れを手順やシステムの問いに当てる所から、面白い進みが出る、と書きます。pjdhiro がいちばん気になったのは、この節です。
+Gil は、二つの節で、計画とシステム思考の話をしています。
 
-このサイトは、プロジェクトの組み立て方（プロジェクトデザイン）を扱っています。概念ページ「計画とは」は、計画が、先が読めないことや、合意が無いことで外れる、と言われてきたことを並べています。
+一つ目の節「Suddenly everything works - Stacking S Curves」は、ここ数週間、生物学から物理世界のものづくりまで、いろいろな問題で「急にモデルが動くようになった」と繰り返し聞いた、と書き出します。能力が伸びると、一つの分野が丸ごと急に切り替わることがある、と書き、例に数学を挙げます。この 5 年の AI は、市場ごとの S 字の進みを積み重ねてきた、とも書きます。そのうえで、2027 年には、もっと多くの分野が急に切り替わる、と見ています。
+
+切り替わる先として、Gil は、科学と、現実のものづくりを分けて挙げます。科学は、生物学・物理・材料・ロボットなどです。ものづくりの側には、建築・計画・プロセス管理のように、システム思考の要る分野が並びます。この分野での AI の採り入れは、能力と弱い RSI が加速するにつれて、2027 年に 10 倍になる、と書きます。RSI は recursive self-improvement の略で、AI が自分の改良を重ねていくことです。何の 10 倍かは、書いていません。
+
+二つ目の節「Agentic swarms and systems thinking」の本文は、一文です。2027 年の AI の面白い進みの一部は、AI をプロセスやシステム思考の問題に当てることから出てくる、と書きます。本文の主語は AI で、群れの語は見出しにだけ出てきます。
+
+二つの節は、システム思考とは何か、AI をどう当てるか、人が何を受け持つか、計画が外れることをどう扱うか、どう測るか、を書いていません。
+
+pjdhiro は、元記事の中で、この二つの節をいちばん重要と見ています。<!--出どころ:発言 2026-12-20--> この repo は、そもそも、計画やシステム思考のやり方を書いている、とも見ています。<!--出どころ:発言 2026-12-20-->
+
+そこで、二つの節の項目を一つずつ、この repo の事例に当てます。結果は、事例がある・当たらない・測っていない、で書きます。
+
+<div class="tablewrap"><table><tr><th>元記事の項目</th><th>この repo の事例</th><th>結果</th></tr><tr><td data-label="元記事の項目">急にモデルが動くようになった</td><td data-label="この repo の事例">いつから動くようになったかを記録した跡はありません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">分野が丸ごと切り替わる・S 字の積み重ね</td><td data-label="この repo の事例">分野や市場の単位で数えた記録はありません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">早く採り入れる 1% が勝つ</td><td data-label="この repo の事例">3 章で照らしました。</td><td data-label="結果">3 章</td></tr><tr><td data-label="元記事の項目">科学（生物学・物理・材料・ロボット）</td><td data-label="この repo の事例">扱っていません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">建築</td><td data-label="この repo の事例">物の建築は扱っていません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">計画</td><td data-label="この repo の事例">計画とは何か、なぜ外れるとされているかを、概念ページにまとめています。AI と進めた 42 日の記録 1,048 本では、Claude の推奨と pjdhiro の判断がずれた割合は、構想の作業で 71%、設計で 60%、実行で 15% でした。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">プロセス管理</td><td data-label="この repo の事例">進め方は、状況を見立て、手法を部品ごとに組み合わせ、進めながら直す、と書いています。どの状況ならどの組み合わせ、という確かな規則は、まだ立っていません。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">システム思考</td><td data-label="この repo の事例">部分どうしの関係と全体を見る考え方、という定義があります。フローの図では、下の端に全体（システム）を置いています。はね返りを描くような道具や、鍛え方の節はありません。</td><td data-label="結果">定義はある。道具は無い</td></tr><tr><td data-label="元記事の項目">AI をプロセスやシステムの問題に当てる</td><td data-label="この repo の事例">42 日の commit 5,007 件のうち 1,721 件は、一つの変更で、作るものと作り方を同時に直しています。「進め方を、実行の中の気づきで直す」という論の主張は、42 日の跡で通りました。落ちにくいテストです。Gil の言う当て方と同じものかは、元記事に定義が無いので決まりません。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">10 倍になる</td><td data-label="この repo の事例">比べる前の数を持っていません。</td><td data-label="結果">測っていない</td></tr><tr><td data-label="元記事の項目">群れ</td><td data-label="この repo の事例">5 章で見たとおり、群れと呼ぶほどには自動化していません。</td><td data-label="結果">当たらない</td></tr></table></div>
+
+計画の行の概念ページは、計画が外れる理由として言われてきたことを並べています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/plan.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">計画とは</span><span class="reader-linkcard__sub">計画が外れる理由と、計画の立て方を並べた概念ページ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/plan.html</span></span>
+<a class="reader-linkcard glow-link" href="../reader/plan.html#計画はなぜ外れるとされているか">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">計画とは：計画は、なぜ外れるとされているか</span><span class="reader-linkcard__sub">厄介な問題・計画錯誤・参照クラス予測など、計画が外れる理由を並べた節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/plan.html#計画はなぜ外れるとされているか</span></span>
 </a>
 </div>
 
-この repo でも、計画に当たる作業に AI を使っています。サイトの組み立ての方針や、規約の見直しの計画は、Claude と書いています。ただ、書き留めたずれは、構想の作業では 71%、実行の作業では 15% でした。先の形を描く所ほど、AI と人の判断は離れます。
+ずれの割合は、構想・設計で高く、実行・分析・フィードバックで低くなっています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-2.html#2-ai-が回した所と人が判断した所">
@@ -180,7 +194,41 @@ Gil は、2027 年には、建築・計画・プロセス管理のように、�
 </a>
 </div>
 
-当たらない項目もあります。分野が急に動くようになったかは、この repo の記録では測っていません。群れを手順やシステムの問いに当てることも、していません。生物・物理・材料・ロボットの分野は、この repo には当たりません。
+プロセス管理の行のページは、一つの型を選ぶ代わりに、区切りの長さ・計画の置き方・振り返りのような部品ごとに組む案を置いています。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/method-design.html#一つの型で選ばず組み合わせる">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの進め方をデザインする：一つの型で選ばず、組み合わせる</span><span class="reader-linkcard__sub">進め方を部品に分け、状況に合うものを選び、進めながら直す案。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design.html#一つの型で選ばず組み合わせる</span></span>
+</a>
+</div>
+
+システム思考の定義は、Love駆動開発の読み物の「デザインは、どこに関わるか」の節の、思考の類型の欄にあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/love-driven-dev.html#デザインはどこに関わるか">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β：デザインは、どこに関わるか</span><span class="reader-linkcard__sub">思考の類型の欄で、システム思考を、部分どうしの関係と全体を見る考え方として置いた節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html#デザインはどこに関わるか</span></span>
+</a>
+</div>
+
+フローの図は、構想の仕方を構想し、設計の仕方を設計する、という入れ子を描いています。作り方を作る、という AI の当て方は、この入れ子に当たります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/design-flow.html#作業の中の入れ子メタ">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインのフロー：作業の中の入れ子（メタ）</span><span class="reader-linkcard__sub">やり方そのものにもフィードバックする入れ子と、下の端の全体（システム）。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/design-flow.html#作業の中の入れ子メタ</span></span>
+</a>
+</div>
+
+論の主張を 42 日の跡に当てたテストでは、落ちた主張はありませんでした。ただ、落ちにくいテストでした。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ai-42days-3.html#1-論の主張を42-日の跡でテストする">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す：論の主張を、42 日の跡でテストする</span><span class="reader-linkcard__sub">論の主張を書いた日より後の跡で、通るか・決まらないかを見た表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html#1-論の主張を42-日の跡でテストする</span></span>
+</a>
+</div>
+
+表の外に、Claude の読みを一つ置きます。S 字の積み重ねは、この repo の仕組みの育ち方に似ているかもしれません。42 日の跡では、12 月 9 日から、前の仕組みの直しが 8 割に届く前後に、次の仕組みが生まれています。似ているのは、一つの伸びが落ち着く前後に次の伸びが始まる形だけです。市場や分野の切り替わりのことまでは言っていません。
+
+二つの節が挙げる分野のうち、計画とプロセス管理には、この repo に、AI と進めた事例と、ずれの数があります。システム思考は、定義と図の中の位置まではありますが、道具はありません。急に動くようになったか、10 倍になったかは、この repo の記録からは言えません。
 
 ## 8　統治：Governance of agents a big thing
 
