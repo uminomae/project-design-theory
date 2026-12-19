@@ -3,10 +3,11 @@
 // ページの側：
 //   - 読み物・訳（雛形の .top-bar を持つ）：reader-menu.js がこのファイルを読む。雛形の .top-bar を整えて使う
 //   - .top-bar の無いページ：<script type="module" src="…/src/site-bar.js"> を置けば、ここで作る
-//   - JA/EN：ページが .top-bar の中に .lang-toggle を持っていれば、それを右端に置く。持たないページは出さない（英語版の無いページ）
+//   - JA/EN：英語版があるかは、ページの head のメタデータ <link rel="alternate" hreflang="ja|en"> が持つ（正本。2026-12-19）。
+//     ページが .top-bar の中に .lang-toggle を持っていれば、それを右端に置く。持たないページは、ja と en の alternate が
+//     両方あれば、その先へ行く JA/EN をここで作る。どちらかが無いページ（英語版の無いページ）は出さない
 //     ページの中で言語を替えるページ（cs・as・ks のトップ・ks の読み物）は、<html data-site-bar-lang="query"> を付けると
 //     JA/EN のボタンを作り、押すと ?lang= を付け替えて読み直す
-//     日英を別のファイルに持つページ（cs の読み物）は、data-site-bar-lang="link" で、<link rel="alternate" hreflang> の先へ行く JA/EN を作る
 //   - 右の目次：<html data-page-toc="本文の選択子"> を付けると page-toc.js が作る（cs・ks の読み物）
 // 項目の正本は site-data.mjs の getMenuItems。描画と開閉は ui/menu.js。
 import { getMenuItems, TRANSLATIONS } from './content/site-data.mjs';
@@ -114,11 +115,12 @@ function mountLang(bar) {
             location.href = url.href;
         });
     }
-    if (!langToggle && document.documentElement.dataset.siteBarLang === 'link') {
-        // 日英を別のファイルに持つページ（cs の読み物など）：<link rel="alternate" hreflang> の先へ行く。
+    if (!langToggle && document.documentElement.dataset.siteBarLang !== 'query') {
+        // 日英を別のファイルに持つページ：head のメタデータ <link rel="alternate" hreflang> の先へ行く（data-site-bar-lang="link" は無くてもよい）。
         // alternate は公開の URL なので、手元でも動くよう、同じフォルダのファイル名として指す
         const href = (code) => document.querySelector(`link[rel="alternate"][hreflang="${code}"]`)?.getAttribute('href');
-        if (href('ja') && href('en')) {
+        // ?lang= で替えるページと、自分の切り替え（#lang-toggle）を持つページは、ここで作らない
+        if (href('ja') && href('en') && !href('en').includes('?lang=') && !document.getElementById('lang-toggle')) {
             langToggle = document.createElement('div');
             langToggle.className = 'lang-toggle';
             langToggle.innerHTML = ['ja', 'en'].map((code) => {

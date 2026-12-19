@@ -2466,6 +2466,10 @@
   },
   "ai-collab/ai-comprehension-debt.html": {
    "title": "AI と理解負債：どこで借りて、どこで返すかを、全体で見る",
+   "image": "assets/ogp/ai-comprehension-debt.png",
+   "alt": "題「AI と理解負債」と、自分で書いて返すコアの円を、借りたままの周辺の点線の小さな円が雲のように囲む図",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
