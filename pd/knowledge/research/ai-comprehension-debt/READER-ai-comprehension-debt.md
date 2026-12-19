@@ -89,8 +89,8 @@ AI は矛と盾の両方だ、と pjdhiro は見ています。AI は負債を�
 返す力の中身の一つ、決まりを仕組みに変える流れは、ノート「AI ハーネス」が、Gil の見立ての統治の節に照らして書いています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="ai-10x-2027.html#ch7">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI ハーネス：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る：統治：Governance of agents a big thing</span><span class="reader-linkcard__sub">決まりを文から確かめ・作業を止める仕組みへ変える流れと、見方と誤りの型の二つの台帳。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html#ch7</span></span>
+<a class="reader-linkcard glow-link" href="ai-10x-2027.html#ch-gov">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI ハーネス：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る：統治：Governance of agents a big thing</span><span class="reader-linkcard__sub">決まりを文から確かめ・作業を止める仕組みへ変える流れと、見方と誤りの型の二つの台帳。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html#ch-gov</span></span>
 </a>
 </div>
 
