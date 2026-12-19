@@ -1,9 +1,26 @@
 # やさしく読む 野中の知識創造
 
 <div class="reader-lead glow-card" id="nh-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>経営学者の野中郁次郎は、新しい知識は人の内側の思いから生まれ、人と人のあいだを回って広がる、と考えました。その理想を目指すとき、どこに気をつければよいのか。読み物「<a href="nonaka-complement.html">野中郁次郎の理想を目指すとき、どこに気をつけるか</a>」を、短くやさしく言い直します。</p>
-<p>野中の使う共感・愛・ケア・信頼・共通善の五つの言葉には、ぶつかり合いと、心が自分を守る動きの話が抜けているように見えます。だから同じ言葉が、使う人の心の育ち方しだいで、逆の向きにも働くのかもしれません。</p>
-<p>注意点は、野中を否定することでなく、言葉の足りない所を見つけて補うことにある、というのが答えです。</p>
+<p>このページは、pjdhiro の見方（Love駆動開発と呼びたいもの）を物差しに、Claude が野中郁次郎の論文を読んでまとめた読み物を、高校生向けにやさしく言い直しています。</p>
+<p>問い：新しい知識が生まれるという野中郁次郎の理想を目指すとき、どこに気をつければよいのでしょうか。</p>
+<p>今のところの答え：気をつけるのは、野中の使う五つの言葉の足りない所を見つけて補うことです。</p>
+<p>骨格：知識の二つの分け方とらせんから始め、五つの言葉に抜けた所を見て、二つの問いに答え、理想を目指すときの注意点へ進みます。</p>
+</div>
+
+もっとくわしく読みたい方には、元の読み物があります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="nonaka-complement.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">野中郁次郎の理想を目指すとき、どこに気をつけるか</span><span class="reader-linkcard__sub">野中郁次郎の知識創造の論文 8 本を、Love駆動開発の見方でレビューした元の読み物</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/nonaka-complement.html</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>経営学者の野中郁次郎は、新しい知識は人の内側の思いから生まれ、人と人のあいだを回って広がる、と考えました。その理想を目指すとき、どこに気をつければよいのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+野中の使う共感・愛・ケア・信頼・共通善の五つの言葉には、ぶつかり合いと、心が自分を守る動きの話が抜けているように見えます。だから同じ言葉が、使う人の心の育ち方しだいで、逆の向きにも働くのかもしれません。注意点は、野中を否定することでなく、言葉の足りない所を見つけて補うことにある、というのが答えです。
 </div>
 
 ## 野中郁次郎は、知識を二つに分けた

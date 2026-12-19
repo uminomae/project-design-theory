@@ -1,8 +1,21 @@
 # C4 で見る：何が何に入り、どこで動くか
 
 <div class="reader-lead glow-card" id="sc4-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>ページの文章をコードと見て、読み手が自分の LLM に入れることをインストールと見ると、このサイトは一つのソフトウェアになります。ソフトウェアの設計を描く方法「<a href="c4-model.html">C4 モデル</a>」で描くと、ページがどこに置かれ、何に入り、どこで動くかが、図で見えます。</p>
-<p>このページは、<a href="site-architecture.html">このサイトのページの種類</a>を、外の物差しで見るページの一つです。</p>
+<p>このページは、Claude が自分で、C4 モデルとこのサイトをつなぎ、C4 の段の言葉で、このサイトのページの置き場と動き方を読み替えています。</p>
+<p>問い：このサイトのページは、何が何に入り、どこで動くのでしょうか。</p>
+<p>今のところの答え：ページの本体は手元・GitHub Pages・読み手の LLM の三か所に置かれ、中身はページの種類ごとのまとまりに分かれます。</p>
+<p>骨格：五枚の図から始め、C4 の段をこのサイトに当てる読み替えと収まらない所を置き、判断の基準と一枚ごとの当てはめへ進みます。</p>
+</div>
+
+このページは、このサイトのページの種類を、外の物差しで見るページの一つです。C4 モデルそのものの説明と、ページの種類の全体は、別のページにあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="c4-model.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">C4 モデルとは</span><span class="reader-linkcard__sub">Simon Brown が作った、ソフトウェアの設計を段に分けて図にする方法を、公式サイトの本文で定義します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/c4-model.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="site-architecture.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトのページの種類</span><span class="reader-linkcard__sub">ページの種類と、C4・UML・DITA で描いた構造を、四つの見方のページへ案内します</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/site-architecture.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>

@@ -51,7 +51,7 @@
     <meta name="twitter:title" content="Love駆動開発は、事業構想の授業になるか">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-10">
-    <meta property="article:modified_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -71,7 +71,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/business-design-syllabus.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-10",
-          "dateModified": "2026-12-14",
+          "dateModified": "2026-12-19",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "事業構想"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -96,24 +96,34 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-14<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
                 最終レビュー：全体：ChatGPT（GPT-6.2 Astra）・2026-12-04・<a href="https://github.com/uminomae/project-design-theory/blob/0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0/pd/knowledge/research/business-design-syllabus/READER-business-design-syllabus.md">ver. 1.027</a>／差分だけ：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/compare/0c8cc06c3bac...13860dd2c62a">ver. 1.027→1.041 の変わった所</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/business-design-syllabus/READER-business-design-syllabus.md">GitHub の原稿</a><br>
                 注記：これは pjdhiro の考えのたたき台で、本当に開かれている授業ではありません。2027 年末の完成を目標に、考えている途中です。
             </div>
-            <header class="reader-hero" id="overview">
-                <h1>Love駆動開発は、事業構想の授業になるか <span class="reader-version" data-reader-version="1.057" title="版。直すたびに 0.001 上がります">ver. 1.057</span></h1>
+            <header class="reader-hero">
+                <h1>Love駆動開発は、事業構想の授業になるか <span class="reader-version" data-reader-version="1.058" title="版。直すたびに 0.001 上がります">ver. 1.058</span></h1>
                 <p class="reader-subtitle">事業構想の試案 — 総論と特論、それぞれ 15 回</p>
             </header>
             <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="bs-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の見方を、Claude がまとめ、Love駆動開発を事業構想という学の授業に当てて、総論と特論の二つの授業の案を組んでいます。</p>
+<p>問い：事業構想の学部の授業に、Love駆動開発は役立つのでしょうか。</p>
+<p>今のところの答え：pjdhiro の見方では、Love駆動開発は事業構想学の特論にあたり、総論は学の範囲を一周する授業として別に組みます。</p>
+<p>骨格：総論と特論のそれぞれに、ねらい・授業の説明・15 回の表を置き、なぜこう組んだかを四つの章で述べます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
 <p>これはたたき台です。本当に開かれている授業ではなく、大学・学部・今ある科目とも関係がありません。事業構想（英語では Project Design）という授業を、プロジェクトデザイン論のトップページと読み物「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの</a>」をもとに組むとしたらどうなるか、という pjdhiro の考えを Claude が書き起こしました。読むのは、高校を出たばかりの大学一年生を考えています。完成の目標は、2027 年末です。</p>
-<h3 id="問い">問い</h3>
-<p>事業構想の英訳をプロジェクトデザインとしている学部の授業に、Love駆動開発は資するか？</p>
-<h3 id="今のところの答え">今のところの答え</h3>
+<p class="reader-lead"><span class="reader-lead__label">問い</span>事業構想の英訳をプロジェクトデザインとしている学部の授業に、Love駆動開発は資するか？</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>Love駆動開発は、事業構想学の特論にあたる。総論と呼ぶなら、学の範囲と周辺領域の紹介も必要だろう。理解するための土壌となるような、広い視野を提供するもの。</p>
 <p>言いかえると、こうです。総論は、ある学問の全体を広く見わたす授業。特論は、一つのテーマを深く見る授業。そこで、授業を二つに分けました。総論「事業構想総論」は、事業構想という学がどこまでを見ているかを、旅のように一周する授業です。特論「Love駆動開発」は、その中の一つの見方を、読み物の順に最後までたどる授業です。</p>
-<h3 id="このページの並び">このページの並び</h3>
+</div>
+
 <p>総論、特論の順に、ねらい・授業の説明・15 回の表を置きます。なぜそう組んだかは、あとの章に置きます。</p>
 
 

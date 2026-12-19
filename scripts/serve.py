@@ -9,6 +9,7 @@
 公開の URL の頭（/project-design-theory/）が付いていても同じものを返す。
 キャッシュはさせない。拡張子の無い URL は .html を補う（GitHub Pages と同じ）。
 """
+import errno
 import http.server
 import os
 import sys
@@ -82,11 +83,35 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         super().end_headers()
 
 
+AUTO_PORTS = range(3010, 3100)  # 3001 は本体の develop（launchd）が持つので取らない
+
+
+def bind(port_arg):
+    """port_arg が "auto" なら 3010 から空いている番号を取る。数ならその番号だけ。"""
+    if port_arg != "auto":
+        return http.server.ThreadingHTTPServer(("", int(port_arg)), Handler)
+    for port in AUTO_PORTS:
+        try:
+            return http.server.ThreadingHTTPServer(("", port), Handler)
+        except OSError as e:
+            if e.errno != errno.EADDRINUSE:  # サンドボックスの中の EPERM などは、探し続けずに知らせる
+                raise
+            continue
+    sys.exit(f"serve: {AUTO_PORTS.start}〜{AUTO_PORTS.stop - 1} に空きが無い")
+
+
 def main():
-    port = int(sys.argv[1]) if len(sys.argv) > 1 else int(os.environ.get("PORT", "3001"))
+    port_arg = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("PORT", "3001")
     print(f"repo: {REPO}", flush=True)
-    server = http.server.ThreadingHTTPServer(("", port), Handler)
+    try:
+        server = bind(port_arg)
+    except OSError as e:
+        if e.errno == errno.EADDRINUSE:
+            sys.exit(f"serve: {port_arg} は使われている。空き番号で立てるなら bash scripts/serve.sh auto")
+        sys.exit(f"serve: ポートを開けない（{e.strerror}）。サンドボックスの中なら、アプリの preview_start（.claude/launch.json の site）で立てる")
+    port = server.server_address[1]
     print(f"http://localhost:{port}/  （/as/ /ks/ /cs/ /blog/ /wiki/）", flush=True)
+    print(f"確かめ用 URL：http://localhost:{port}/  （{REPO.name}）", flush=True)
     try:
         server.serve_forever()
     except KeyboardInterrupt:

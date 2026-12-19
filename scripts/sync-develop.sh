@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# セッションの始めに、worktree の枝を develop に揃える。fetch・早送り・結果の確かめを一つにまとめる。
+# worktree の枝を develop に揃える。セッションの始めと、確かめ済みの一件を develop へ取り込む直前に回す。
+# fetch・早送り（または枝の commit を develop の先へ載せ直す）・結果の確かめを一つにまとめる。
 #
 #   bash scripts/sync-develop.sh
 #
@@ -14,9 +15,10 @@
 #   4. worktree の枝を develop に揃える：
 #      - develop の祖先なら早送り。
 #      - develop に無い commit が、どれも同じ中身で develop に入っているなら（git cherry で全部 -）、枝を develop に付け直す。
-#      - develop に無い commit があるなら、揃えずに止まる（先にその枝を develop へ取り込む）。
+#      - develop に無い commit（確かめ中の一件）があるなら、develop の先へ載せ直す（git rebase develop）。
+#        ぶつかったら rebase を戻し、ぶつかったファイルを出して止まる（docs/rules/git.md「取り込みの手順」・2026-12-19）。
 #      - 作業ツリーに書きかけがあるなら、揃えずに止まる。
-#   5. 確かめ：枝と develop が同じか、作業ツリーが枝と食い違っていないか、取り込んだ .claude/ の差分。
+#   5. 確かめ：枝が develop の上にあるか、作業ツリーが枝と食い違っていないか、取り込んだ .claude/ の差分。
 # 終了コード：0 揃った／1 止まった（理由を出す）。
 set -u
 
@@ -72,7 +74,7 @@ fi
 [ "$branch" != develop ] || fail "worktree で develop を出している。揃えずに止まる"
 if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
   git status --short --untracked-files=no >&2
-  fail "作業ツリーに書きかけがある。揃えずに止まった（先に commit するか、develop へ取り込む）"
+  fail "作業ツリーに書きかけがある。揃えずに止まった（先に枝へ commit する）"
 fi
 
 old="$(git rev-parse HEAD)"
@@ -86,21 +88,36 @@ else
   if [ "$ahead" -eq 0 ]; then
     git reset -q --keep develop || fail "枝を develop に付け直せない"
     say "枝の commit $(git rev-list --count "develop..$old") 本は、どれも同じ中身で develop に入っていたので、枝を develop に付け直した（${old:0:7} → ${dev:0:7}）"
+  elif git merge-base --is-ancestor "$dev" "$old"; then
+    say "枝は develop の上にあり、develop に無い commit が ${ahead} 本ある（確かめ中の一件）"
   else
-    git cherry -v develop HEAD | grep '^+' >&2
-    fail "develop に無い commit が ${ahead} 本ある。揃えずに止まった（先にこの枝を本体の develop へ取り込む）"
+    if git rebase -q develop >/dev/null 2>&1; then
+      say "枝の commit ${ahead} 本を develop の先へ載せ直した（${old:0:7} → $(git rev-parse --short HEAD)）"
+    else
+      conflicts="$(git diff --name-only --diff-filter=U)"
+      git rebase --abort >/dev/null 2>&1
+      printf '%s\n' "$conflicts" >&2
+      fail "枝の commit を develop の先へ載せ直すと、上のファイルでぶつかった。戻して止まった（枝は ${old:0:7} のまま）。
+  生成物（pd/pages.json・読み物の HTML の版など）だけなら、枝からその生成の直しを外し、develop の上で作り直す（docs/rules/git.md「取り込みの手順」）。
+  正本どうしなら、ほかのセッションの直しと重なっている。中身を見てから、手で合わせる"
+    fi
   fi
 fi
 
 # 5. 確かめ
 say "## 確かめ"
 now="$(git rev-parse HEAD)"
-[ "$now" = "$dev" ] || fail "枝（${now:0:7}）が develop（${dev:0:7}）と違う"
+git merge-base --is-ancestor "$dev" "$now" || fail "枝（${now:0:7}）が develop（${dev:0:7}）の上に無い"
 if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
   git status --short --untracked-files=no >&2
   fail "作業ツリーが枝と食い違っている（上の差分）。サンドボックスで止まった取り込みの形"
 fi
-say "枝と develop は同じ（${now:0:7}）。作業ツリーは枝と食い違っていない"
+if [ "$now" = "$dev" ]; then
+  say "枝と develop は同じ（${now:0:7}）。作業ツリーは枝と食い違っていない"
+else
+  say "枝は develop（${dev:0:7}）の先に $(git rev-list --count "$dev..$now") commit。作業ツリーは枝と食い違っていない"
+  say "取り込むときは、生成物を作り直し、check.sh を通してから、本体の develop を早送りする（docs/rules/git.md「取り込みの手順」）"
+fi
 if [ "$old" != "$now" ]; then
   claude_diff="$(git diff --stat "$old" "$now" -- .claude/)"
   if [ -n "$claude_diff" ]; then

@@ -61,7 +61,7 @@ related_concepts: [...]                        # 任意
 5. `cd pd && node scripts/wiki-lint.mjs` で `pd/wiki/health/` の報告を書き直す。`index.md` に載せる新しいページがあれば `node scripts/generate-wiki-index.mjs`。
 6. `bash scripts/check.sh` を通す（孤立ページ・不在の出典・旧用語・読めない原典・文字化けを止める。古いページの数は知らせるだけ）。
 7. commit し、芯（`docs/rules/core.md`）の 7 のとおり develop に取り込む。
-8. 3001 の `/wiki/` で、直したページが組み直されて出ていることを見る（`scripts/serve.sh` が `pd/wiki/` の変化で Quartz を組み直す。本体の checkout の develop が 3001）。公開（main）のあとは、Pages の `/project-design-theory/wiki/` でも見る。
+8. 確かめ用サーバー（skill `verify`）の `/wiki/` で、直したページが組み直されて出ていることを見る（`scripts/serve.sh` が `pd/wiki/` の変化で Quartz を組み直す）。worktree に `pd/quartz/node_modules` が無ければ /wiki/ は組まれないので、取り込んだあとに 3001（本体の develop）で見る。公開（main）のあとは、Pages の `/project-design-theory/wiki/` でも見る。
 
 ## log.md の形
 

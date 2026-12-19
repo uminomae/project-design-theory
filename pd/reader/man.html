@@ -55,7 +55,7 @@
     <meta name="twitter:title" content="数学の関数の man">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-26">
-    <meta property="article:modified_time" content="2026-12-18">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -75,7 +75,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/man.html",
           "inLanguage": "ja",
           "datePublished": "2026-11-26",
-          "dateModified": "2026-12-18",
+          "dateModified": "2026-12-19",
                     "about": [{"@type": "Thing", "name": "指数関数"}, {"@type": "Thing", "name": "複素数"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方と問いの言葉"},
@@ -99,19 +99,20 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>説明書の文は AI（Claude Opus 5.5 ほか）が書き、数は計算で確かめています。</b>最終更新：2026-12-18<br>
+                <b>説明書の文は AI（Claude Opus 5.5 ほか）が書き、数は計算で確かめています。</b>最終更新：2026-12-19<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-04・<a href="https://github.com/uminomae/project-design-theory/blob/0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0/pd/knowledge/research/man/READER-man.md">ver. 1.009</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/man/READER-man.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>数学の関数の man <span class="reader-version" data-reader-version="1.036" title="版。直すたびに 0.001 上がります">ver. 1.036</span></h1>
+                <h1>数学の関数の man <span class="reader-version" data-reader-version="1.037" title="版。直すたびに 0.001 上がります">ver. 1.037</span></h1>
             </header>
             <article class="reader-article prose-block">
 <div class="reader-lead glow-card" id="man-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>数学の関数も、コンピュータの命令のように、説明書で引けたら便利ではないでしょうか。このページは、説明書を人類の man として呼び出せたら、という pjdhiro の話に、Claude が答えて作っています。</p>
-<p>説明書の形で書いてみると、式に書かれずに置かれている既定値が見えてきます。exp(z) なら、回す軸と掛ける順番です。平面の上だけで使う限り書かなくても困らないので、ふつうの説明書には書かれにくいものです。</p>
-<p>説明書は文字だけで書き、一件ずつで意味が通るようにしているので、人でも AI（LLM）でも引けます。</p>
+<p>このページは、pjdhiro の依頼で、Claude が数学の関数を、man（コンピュータの命令の説明書）の書き方につないで、関数ごとの説明書を作っています。</p>
+<p>問い：数学の関数を、コンピュータの命令のように説明書の形で書くと、何が見えるのでしょうか。</p>
+<p>今のところの答え：exp(z) では、回す軸と掛ける順番のような、式に書かれずに置かれている既定値が見えてきます。</p>
+<p>骨格：説明書の見出しの並びを決め、その形で exp(z) を書き、まだ書いていない説明書を並べます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -121,6 +122,12 @@
 <p><strong>pjdhiro の見方：</strong>このような記述をまとめて、人類の man として呼び出せるようなネタがいいな。ユーモアだけど、LLM には良いのじゃ？</p>
 </blockquote>
 <p>man は、コンピュータで「man exp」のように打つと、その命令や関数の説明書が出てくる仕組みです。このページは、数学の関数を、その形で引けるように並べます。いま書いてあるのは exp(z) の一件です。</p>
+<p class="reader-lead"><span class="reader-lead__label">問い</span>数学の関数も、コンピュータの命令のように、説明書で引けたら便利ではないでしょうか。その説明書の形で書くと、何が見えるのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+説明書の形で書いてみると、式に書かれずに置かれている既定値が見えてきます。exp(z) なら、回す軸と掛ける順番です。平面の上だけで使う限り書かなくても困らないので、ふつうの説明書には書かれにくいものです。説明書は文字だけで書き、一件ずつで意味が通るようにしているので、人でも AI（LLM）でも引けます。
+</div>
+
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="説明書の読み方" open><summary><h2 class="sec-h2">説明書の読み方</h2></summary><div class="secbody">
 

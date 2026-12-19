@@ -10,7 +10,7 @@
 
 1. 白黒がつくものは機械で見て、develop と main に入れるたびに回す。今までの `ci.yml`・`test.yml`・config の整合のテストがこれに当たる。
 2. 判断が要るものは、機械は候補を挙げるだけにして、一つずつ見る。言い訳の地の文や帰属の形の監査がこれに当たる。判定は、Claude が見て、迷うものを pjdhiro に聞く。
-3. 見た目と動きは画面で確かめる。今までは E2E のランナーや Claude in Chrome で見ていた。今は、本体の checkout を常駐させた http://localhost:3001/ を、アプリのブラウザで開いて見る（芯 `docs/rules/core.md` の 7）。
+3. 見た目と動きは画面で確かめる。今までは E2E のランナーや Claude in Chrome で見ていた。今は、その worktree の確かめ用サーバー（アプリの preview_start で `.claude/launch.json` の `site`。空き番号を取る）を、アプリのブラウザで開いて見る。取り込み済みの全体は、本体の checkout を常駐させた http://localhost:3001/ で見る（芯 `docs/rules/core.md` の 7・`docs/rules/git.md`・2026-12-19）。
 4. 道具立ては小さくする。エージェントの種類・段階の名前・通知の仕組みは、今の進め方（セッションと、セッションの記録）で足りるなら作らない。
 
 ## 今あるもの
@@ -51,11 +51,11 @@
 
 公開してよいかの点検（`docs/PUBLISH-CHECK.md`・`scripts/publish-check.sh`）は、commit のときに `.githooks/pre-commit` が、commit しようとしている分だけを回す。repo の全部（`--all`）は、`.github/workflows/check.yml` が develop と main で回す。手元だけの語の一覧は git に無いので、そこで回るのは形の点検だけ（手元のパス・鍵・メール・共有のリンク・書庫の中のファイルの名前）。語の点検を全部に回すのは、手元で `scripts/publish-check.sh --all`（8 秒ほど）。形のうち `~/` のパス・一時置き場のパスは、通す一覧（`.publish-check-allow`）で、確かめて通したもの（ok）と判断待ち（wait）を持つ。共有のリンクは、公開の repo に置いてよいかを pjdhiro が決めるまで、止めずに数とファイルを知らせる（2026-11-10・#111）。手元の `--all` は、書庫 1 本（中に非公開の repo の発言の置き場の名前）が判断待ちで、いまは落ちる。
 
-### 画面で確かめる：3001 と `pd/src/page-check.js`
+### 画面で確かめる：確かめ用サーバー・3001 と `pd/src/page-check.js`
 
-直したら、3001 をアプリのブラウザで開いて見る。日英は `?lang=en` を付けて、スマートフォンは幅を変えて、開き直す。コンソールのエラーも見る。
+直したら、その worktree の確かめ用サーバーをアプリのブラウザで開いて見る。日英は `?lang=en` を付けて、スマートフォンは幅を変えて、開き直す。コンソールのエラーも見る。
 
-wiki（Quartz）を手元で組むと、サンドボックスの中では画像の生成（フォントの取得）で止まる。wiki の確かめも 3001 で行う（launchd が `pd/wiki/` の変化で組み直す）（2026-11-10・#111 の wiki の直しのセッション）。
+wiki（Quartz）を手元で組むと、サンドボックスの中では画像の生成（フォントの取得）で止まる。worktree に `pd/quartz/node_modules` が無ければ、確かめ用サーバーは /wiki/ を組まない。wiki の確かめは、取り込んだあとに 3001 で行う（launchd が `pd/wiki/` の変化で組み直す）（2026-11-10・#111 の wiki の直しのセッション）。
 
 欠損駆動思考（`/ks/`）と意識とは（`/as/`）のトップページは、開いたまま次を回すと、部品・言葉・リンク・横のはみ出しを機械で見られる。見た目の良し悪しは見ない。
 
@@ -98,7 +98,7 @@ const { run } = await import('../src/page-check.js'); await run();
 - hook・settings・`scripts/check.sh` は、Claude が Edit で書き換えられない（settings の deny・2026-12-18）。直すときは pjdhiro が deny を外す。
 - `.claude/hooks/content-compile.sh`：公開ページが読む Markdown を書き換えたら、wiki のリンク入りの版を作り直す。pd・cs・ks・as の正本を直したら、それを出典にする wiki のページを Claude に知らせる（`pd/scripts/wiki-stale-check.mjs`・2026-11-10）。知らされたページは、その作業では作り直さず、週に一度まとめて作り直す（`.claude/skills/wiki-compile/SKILL.md`「週の作り直し」・2026-11-24）。hook は本体の checkout（`~/dev/pd/project-design-theory`）の版が動く。worktree で hook を直したときは、develop に取り込んでから効く（2026-11-10 に確かめた）。
 - wiki の週の作り直し：週に一度、週のまとめのレビューの司令塔が `node pd/scripts/wiki-stale-check.mjs --weekly --log <記録の名前>` を走らせ（並べた分に、本体の `.cache/wiki-order.json` で出した印を付け、24 時間のうちにほかのセッションが同じものを出さない。#130）、古いページと、出典ノートがあるのに出典ページが無い原典があれば、別のセッションに作り直しを出す（`.claude/skills/wiki-compile/SKILL.md`「週の作り直し」）。古いページは、出典が `compiled` 日より後に変わったものと、同じ日にページの最後の commit より後に変わったもの（2026-11-11 から。`compiled` が日付だけで、作り直したあとの同じ日の直しを拾えなかった）。週のあいだは、`.claude/hooks/wiki-session-start.sh`（SessionStart）と `scripts/session-digest.sh` の終わりが古いページの数を一行で出す（2026-11-24 に決めた。2026-11-10 から 11-24 までは、区切るたびに出していた）。
-- launchd（`com.uminomae.project-design-theory`）：本体の checkout を `scripts/serve.sh` で 3001 に常駐させる。fswatch があれば、`pd/wiki/` が変わると wiki を組み直す（今までの `wiki-build.sh` の役目）。
+- launchd（`com.uminomae.project-design-theory`）：本体の checkout を `scripts/serve.sh` で 3001 に常駐させる（取り込み済みの全体を見る所）。worktree の確かめ用サーバーは `.claude/launch.json` の `site` で、3010 から空き番号を取る。fswatch があれば、`pd/wiki/` が変わると wiki を組み直す（今までの `wiki-build.sh` の役目）。
 - GitHub Actions：`check.yml`（上の検査）と `pages.yml`（公開）。
 - 定期実行（launchd の定期・routine・scheduled task）は置いていない。
 

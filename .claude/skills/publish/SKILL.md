@@ -9,7 +9,7 @@ description: develop を main へ送ってサイトに公開する手順。check
 
 ## 手順
 
-1. 自分の直しが develop に入っているかを見る。worktree なら、枝を本体の checkout の develop へ取り込み、push してある（`git.md`）。
+1. 自分の直しが develop に入っているかを見る。worktree なら、確かめ済みの一件を `git.md` の「取り込みの手順」で本体の checkout の develop へ取り込み、push してある。
 2. `bash scripts/check.sh` を回す。一つでも落ちていたら送らない。落ちたのが自分の直しと関わらない検査でも、送らずに pjdhiro に伝える。時間がかかる（手元で一分ほど）ので、裏で回してよい。
 3. `bash scripts/publish-main.sh develop` を単独の呼び出しで回し、一緒に main へ出る commit を見る。この印が無いと、pre-push が main への push を止める（印は 30 分で切れる）。
 4. 出る commit が触った公開ページを、点検の表（`.claude/skills/public-page-review/SKILL.md`）で通す。
