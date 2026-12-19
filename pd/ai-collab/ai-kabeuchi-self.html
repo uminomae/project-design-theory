@@ -58,7 +58,7 @@
     <meta name="twitter:description" content="AI 壁打ちを自己分析に使う一例。Claude が repo を読み直して驚いた所を取り出したページ。AI を人の平均的な読みとして使い、自分の判断の仕方を文書にして AI に先に予想させ、外れた所を自分の輪郭として書き留める。AI の言葉を本人の言葉に混ぜない・直すためでなく読めるようにする・同じ読み違いは仕組みで止める・線を引くのは本人。pjdhiro の一事例。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-14">
-    <meta property="article:modified_time" content="2026-12-18">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -78,7 +78,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-14",
-          "dateModified": "2026-12-18",
+          "dateModified": "2026-12-19",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI 壁打ち"}, {"@type": "Thing", "name": "AI 協働"}, {"@type": "Thing", "name": "自己分析"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -103,21 +103,23 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-18<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-19<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-kabeuchi-self/READER-ai-kabeuchi-self.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする <span class="reader-version" data-reader-version="1.029" title="版。直すたびに 0.001 上がります">ver. 1.029</span></h1>
+                <h1>AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする <span class="reader-version" data-reader-version="1.030" title="版。直すたびに 0.001 上がります">ver. 1.030</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：自分を知ることに、AI 壁打ちを使う</p>
             </header>
             <article class="reader-article prose-block">
 <!--分類「AI 協働のやり方」のノート（カテゴリ AI 壁打ち）。検索の語（ai 壁打ち 自己分析・chatgpt 壁打ち 自己分析）に合わせた視点で、Claude が repo を読み直して驚いた所（Claude が学習から最初に思い浮かべる形との差）を中心に、pjdhiro の使い方を紹介する（pjdhiro 2026-12-14・付箋 i20261213180400sde）。材料は repo にあるもの（規約の stance.md・corrections.md・session.md と git の履歴・hooks と検査・公開の読み物）だけ。新しいやり方を足さない。ほかの人のやり方とは比べない。カードは、それぞれのページで出すと決めた言葉の再掲。数は 2026-12-14 に git log --no-merges と grep で数えた-->
 
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>AI 壁打ちで自己分析をするとき、AI に何を任せればよいのでしょうか。このページは、自分を知ることに AI 壁打ちを使う pjdhiro の一例を、Claude（AI）が書いたものです。</p>
-<p>Claude は、このサイトの原稿と規約を置いた repo を読み直し、驚いた所を取り出しました。いちばんの驚きは、AI を賢い相談相手としてより、人の平均的な読みとして使っていたことです。</p>
+<p>このページは、pjdhiro の見方を、Claude が repo を読み直してまとめ、自分を知ることに AI 壁打ちを使う pjdhiro のやり方を、Claude が驚いた所を中心に紹介しています。</p>
+<p>問い：AI 壁打ちの自己分析で、AI に何をさせ、答えをどう扱えばよいのでしょうか。</p>
+<p>今のところの答え：AI に自分の判断を先に予想させ、外れた所を、多くの人の読みから離れている所の目印として書き留めます。</p>
+<p>骨格：Claude が最初に思い浮かべた形から始め、AI を平均的な読みとして使う・予想を書いて外れを残す・言葉を分ける・誤りを仕組みで止めるを経て、本人が変わった経過へ進みます。</p>
 </div>
 
 <p>AI 壁打ちを、調べることや知ることに使うやり方を探していた方には、別のノートがあります。</p>

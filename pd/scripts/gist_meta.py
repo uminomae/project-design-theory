@@ -89,8 +89,9 @@ def phrase(text):
 def main():
     names = sys.argv[1:]
     tr = os.path.join(ROOT, "..", "translations")  # 原典の訳の置き場
-    pick = lambda n: next((p for p in (os.path.join(ROOT, n + ".html"), os.path.join(tr, n + ".html")) if os.path.exists(p)), os.path.join(ROOT, n + ".html"))
-    files = [pick(n) for n in names] if names else sorted(glob.glob(os.path.join(ROOT, "*.html")) + glob.glob(os.path.join(tr, "*.html")))
+    ac = os.path.join(ROOT, "..", "ai-collab")  # AI協働のノートの置き場（束⑤）
+    pick = lambda n: next((p for p in (os.path.join(d, n + ".html") for d in (ROOT, tr, ac)) if os.path.exists(p)), os.path.join(ROOT, n + ".html"))
+    files = [pick(n) for n in names] if names else sorted(glob.glob(os.path.join(ROOT, "*.html")) + glob.glob(os.path.join(tr, "*.html")) + glob.glob(os.path.join(ac, "*.html")))
     for f in files:
         if os.path.basename(f).endswith("-en.html"):
             continue

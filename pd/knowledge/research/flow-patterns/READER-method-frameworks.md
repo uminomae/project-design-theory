@@ -1,9 +1,18 @@
 # 経営学の分析の枠組みを、いつ・どう使うか
 
 <div class="reader-lead glow-card" id="mf-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>プロジェクトの状況を見立てるとき、7S や BCG マトリクスのような経営学の枠組みが思い浮かびます。枠組みに当てはめれば、進め方の答えは出るのでしょうか。</p>
-<p>枠組みの原典を開くと、多くは、状況のどこを見るかを定め、その使い方を示すものでした。使ったときの効き目を比べた実験は、照らした中では一本で、BCG マトリクスを使って分析した人の多くが、はっきり利益の低い案を選んでいました。</p>
-<p>このページは、枠組みを、見落としを点検する道具として使う案を置きます。Claude が論文を調べて組んだページです。🚧 まだ中途半端なページです。どの管理手法を採るかの全体は、総論の「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」で見渡しています。</p>
+<p>このページは、pjdhiro の依頼で Claude が論文を調べ、経営学の分析の枠組みに、原典と効き目を確かめた論文を当てて、進め方を組むときの使い方の案を置いています。</p>
+<p>問い：プロジェクトの状況を見立てるとき、経営学の分析の枠組みは、いつ・どう使えばよいのでしょうか。</p>
+<p>今のところの答え：効き目を実験で確かめたのは一本で、BCG マトリクスを示された組の 64% が利益の低い案を選んだため、枠組みは見落としの点検に使う案を置きます。</p>
+<p>骨格：枠組みが何を見るかを原典で確かめ、使うと良くなるのかを論文で見て、進め方を組むときの使い方を置き、保持論点へ進みます。</p>
+</div>
+
+どの管理手法を採るかの全体を探していた方には、別のページがあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="method-design.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの進め方をデザインする — どの管理手法を採るか</span><span class="reader-linkcard__sub">進め方（管理手法）は、どう選び、どう組めばよいのかを、総論として見渡す</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>

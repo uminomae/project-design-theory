@@ -1,9 +1,21 @@
 # プロジェクト手法の適用条件
 
 <div class="reader-lead glow-card" id="mc-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>プロジェクトの進め方の手法は、どんな場に向くのでしょうか。手法を作った人や調べた人は、論文の中で、合う場と限界を書いてきました。このページは、それを手法ごとに一件ずつ、論文の言葉と頁で並べます。</p>
-<p>論文の分け方と呼び名は、そのまま残します。人の側から手法を組む見方は、「<a href="method-stages.html">メンバーの自我の発達段階から、進め方をデザインする</a>」にあります。</p>
-<p>Claude が論文を調べて組んだページです。どの管理手法を採るかの全体は、総論の「<a href="method-design.html">プロジェクトの進め方をデザインする</a>」で見渡しています。</p>
+<p>このページは、pjdhiro の依頼で Claude が論文を調べ、17 の進め方の手法に、原典や調べた論文が書いた合う場と限界を当てて、論文の言葉と頁で並べています。</p>
+<p>問い：プロジェクトの進め方の手法は、論文の上で、どんな場に合うと書かれてきたのでしょうか。</p>
+<p>今のところの答え：論文は手法ごとに環境の側と人の側の条件を書いており、実務家の調査では 732 件中 562 件がやり方を組み合わせていました。</p>
+<p>骨格：17 の手法の合う場と限界を三つの括りで並べ、絞り込める一覧にして、このページの作り方へ進みます。</p>
+</div>
+
+どの管理手法を採るかの全体や、人の側から手法を組む見方を探していた方には、別のページがあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="method-design.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの進め方をデザインする — どの管理手法を採るか</span><span class="reader-linkcard__sub">進め方（管理手法）は、どう選び、どう組めばよいのかを、総論として見渡す</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="method-stages.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">メンバーの自我の発達段階から、進め方をデザインする</span><span class="reader-linkcard__sub">手法が前提にした人の像を自我の発達段階と並べ、進め方の部品をメンバーの様子に合わせて組む案を示す</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-stages.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>

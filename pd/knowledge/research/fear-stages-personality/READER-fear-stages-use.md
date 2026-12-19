@@ -1,7 +1,18 @@
 # 恐れの見取りを、使うときに確かめること
 
 <div class="reader-lead glow-card" id="fsu-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>「<a href="fear-stages-personality.html">恐れから、自我の発達段階と性格をつないでみる</a>」は、発達の段階・性格の型・パーソナリティ障害・心理的防衛機制を、恐れでつなぐ暫定の見取りを組んでいます。このページは、その見取りを現場で使うときに、使う前と使いながら確かめることを並べます。</p>
+<p>このページは、pjdhiro の見方を Claude がまとめ、恐れの見取りを使うときの手がかりを並べ、後半で守りたい穴の 16 の種類を三つの言葉に当てて、聞こえ方を推測しています。</p>
+<p>問い：恐れの見取りを自分の判断で使うとき、何を確かめればよいのでしょうか。</p>
+<p>今のところの答え：見立ては仮説のまま持ち、言葉がすれ違うときは、16 の穴ごとに推測した三つの言葉の聞こえ方を手がかりにします。</p>
+<p>骨格：診断ではないと置くことから始め、使うときの五つの手がかりを並べ、守りたい穴ごとの聞こえ方の表を組み、仮説を確かめる研究へ進みます。</p>
+</div>
+
+見取りそのものを組んだページは、別にあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="fear-stages-personality.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">恐れから、自我の発達段階と性格をつないでみる</span><span class="reader-linkcard__sub">発達の段階・性格の型・パーソナリティ障害・心理的防衛機制を、恐れでつなぐ暫定の見取りを組んでいます</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/fear-stages-personality.html</span></span>
+</a>
 </div>
 
 <p class="reader-summary__title">概要</p>

@@ -63,7 +63,7 @@
     <meta name="twitter:description" content="このサイトの読み物を、pjdhiro と AI（Claude）がどう分担して書いているか。pjdhiro が問いや依頼を出し、Claude が調べて答える。論文は論証でなく視点の足場として置き、Claude の書くことが、たとえ 6 割ほどしか当たっていなくても、発散思考の足場になると見る。判断のずれは理由と一緒に書き留め、Claude が毎回読む指示に入れる（評価セット・回帰テストに近い）。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-14">
-    <meta property="article:modified_time" content="2026-12-18">
+    <meta property="article:modified_time" content="2026-12-19">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -83,7 +83,7 @@
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-14",
-          "dateModified": "2026-12-18",
+          "dateModified": "2026-12-19",
           "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI 協働"}, {"@type": "Thing", "name": "発散思考"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -108,21 +108,23 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-18<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、執筆しています。</b>最終更新：2026-12-19<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-collab/READER-ai-collab.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方 <span class="reader-version" data-reader-version="1.035" title="版。直すたびに 0.001 上がります">ver. 1.035</span></h1>
+                <h1>AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方 <span class="reader-version" data-reader-version="1.036" title="版。直すたびに 0.001 上がります">ver. 1.036</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：このサイトの書き方</p>
             </header>
             <article class="reader-article prose-block">
 <!--分類「AI 協働のやり方」の正本。Love駆動開発の巻末の節「AI協働の進め方」（#ldd-collab）から、サイト全体に当たる所を分けた（2026-12-14）。Love駆動開発だけに当たる所は元の節に残した。新しいやり方を足さない-->
 
 <div class="reader-lead glow-card" id="ac-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このサイトの読み物は、pjdhiro と AI（Claude）の協働で書いています。pjdhiro が問いや依頼を出し、Claude が調べて答える。そのやりとりを、対話のようにくり返して進めています。</p>
-<p>このページは、その進め方をまとめたものです。ほかのページからは、ここを指します。</p>
+<p>このページは、pjdhiro の見方を、Claude がまとめ、pjdhiro と Claude がこのサイトを書く進め方を紹介し、最後に AI 協働のほかのノートへ案内しています。</p>
+<p>問い：このサイトの読み物は、pjdhiro と Claude がどう分担して書いていますか。</p>
+<p>今のところの答え：pjdhiro が問いを出してずれた判断を書き留め、Claude が調べて答えと地の文を書く形で分担しています。</p>
+<p>骨格：問いと答えのやりとりから始め、論文を視点の足場として置くこと、判断のずれを評価セットとして集め、毎回読む指示と自動の検査に移すことへ進みます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>

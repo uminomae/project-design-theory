@@ -34,7 +34,9 @@ JARGON = ("テストのページ", "テストコード", "アダプタのペー�
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "reader")
 # 原典の訳は pd/translations/ にある（束③・2026-12-19）
-ROOTS = (ROOT, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "translations"))
+# AI協働のノートは pd/ai-collab/ にある（束⑤・2026-12-19）
+ROOTS = (ROOT, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "translations"),
+         os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ai-collab"))
 
 
 def git_known(root, *specs):
@@ -129,7 +131,8 @@ def knowledge_type(text):
     if re.search(r'<meta name="pd-dita-type" content="pdTranslation"', text):
         return "map"
     # 記録（log）のうち、並べるだけの棚の形と決めたページ（gist.md §6。サイトの歩み・影響を受けた論の一覧・一年の歩み）
-    if re.search(r'<link rel="canonical" href="[^"]*/reader/(site-history|influences-management|influences-psychology|love-trajectory)\.html"', text):
+    # と、測った結果のページを並べて案内するだけのページ（このサイトの評価・束⑤）
+    if re.search(r'<link rel="canonical" href="[^"]*/(reader|ai-collab)/(site-history|site-history-2|influences-management|influences-psychology|love-trajectory|site-evaluation)\.html"', text):
         return "map"
     m = re.search(r'<meta name="pd-knowledge-type" content="([^"]*)"', text)
     return m.group(1) if m else ""
