@@ -28,7 +28,7 @@
 <!--UML:attr 単位 | 型を持つ topic-->
 <!--UML:attr 束ね方 | map で束ねて使い回す-->
 <!--UML:attr 型の広げ方 | 既にある型から派生させる-->
-<!--UML:general 文書の仕組み | XML で技術文書を書く-->
+<!--UML:individual 文書の仕組み | XML で技術文書を書く仕組みの一つ-->
 <!--FIGURE:dita-definition-->
 
 <details><summary>要点 — 定義・このページの視点・効く条件</summary>
