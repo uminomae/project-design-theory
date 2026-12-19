@@ -53,10 +53,10 @@
 | `abilities.html` | 能力とは | 1.047 | = | 工事中 | × | 1.025・12-13（+22） | - | - | - |
 | `about.html` | このサイトについて | 1.047 | = | 工事中 | × | - | - | - | 12-13・1.017（+30） |
 | `agile.html` | アジャイルとは | 1.002 | = | 工事中 | × | - | - | - | - |
-| `ai-10x-2027.html` | 来年を当てずに、来年に構える — AI 10X の予想を読んで、この repo の先を空想する | 1.003 | - | 工事中 | × | - | - | - | - |
-| `ai-42days-1.html` | AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例 | 1.007 | 1.004 | 工事中 | × | - | - | - | - |
-| `ai-42days-2.html` | AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から | 1.006 | 1.003 | 工事中 | × | - | - | - | - |
-| `ai-42days-3.html` | 42 日の跡を、フローと視点で見直す — AI と 42 日の事例から | 1.007 | 1.004 | 工事中 | × | - | - | - | - |
+| `ai-10x-2027.html` | 来年を当てずに、来年に構える — AI 10X の予想を読んで、この repo の先を空想する | 1.004 | - | 工事中 | × | - | - | - | - |
+| `ai-42days-1.html` | AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例 | 1.008 | 1.004 | 工事中 | × | - | - | - | - |
+| `ai-42days-2.html` | AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から | 1.007 | 1.003 | 工事中 | × | - | - | - | - |
+| `ai-42days-3.html` | 42 日の跡を、フローと視点で見直す — AI と 42 日の事例から | 1.008 | 1.004 | 工事中 | × | - | - | - | - |
 | `ai-governance.html` | AI セキュリティを一人で組む：公開・非公開・手元を分け、出さないものは仕組みで止める | 1.001 | - | 工事中 | × | - | - | - | - |
 | `ai-society.html` | AI 社会への変わり目 | 1.031 | = | 工事中 | × | 1.006・12-03（+25） | 1.006→1.018・12-14（+13） | - | - |
 | `analogy.html` | 類推とは | 1.030 | = | 工事中 | × | 1.004・12-02（+26） | - | - | - |
@@ -178,8 +178,8 @@
 | `site-evaluation.html` | このサイトの評価 | 1.036 | 1.035 | 工事中 | × | 1.016・12-13（+20） | - | - | - |
 | `site-game-world.html` | このサイトをゲームワールドモデルで読む | 1.002 | - | 工事中 | × | - | - | - | - |
 | `site-grimoire.html` | このサイトを魔導書で読む | 1.007 | - | 工事中 | × | - | - | - | - |
-| `site-history-2.html` | このサイトの歩み：12 月 7 日から | 1.010 | 1.009 | 工事中 | × | - | - | - | - |
-| `site-history.html` | このサイトの歩み：一つにまとめてからの一か月 | 1.011 | 1.010 | 工事中 | × | - | - | - | - |
+| `site-history-2.html` | このサイトの歩み：12 月 7 日から | 1.011 | 1.009 | 工事中 | × | - | - | - | - |
+| `site-history.html` | このサイトの歩み：一つにまとめてからの一か月 | 1.012 | 1.010 | 工事中 | × | - | - | - | - |
 | `site-knowledge-type.html` | ナレッジタイプ：ページをコードの部品にたとえる | 1.022 | 1.021 | 工事中 | × | - | - | - | - |
 | `site-multiview.html` | このサイトを複眼で読む | 1.002 | - | 工事中 | × | - | - | - | - |
 | `site-uml.html` | UML で見る：論の概念と、ファイルと使われ方 | 1.046 | 1.044 | 工事中 | × | - | - | - | - |
@@ -261,7 +261,7 @@
 | `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): a current-state analysis framework, one case from pjdhiro&#x27;s practice | = | Updated over time (beta) | ○ | 12-16 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
-| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |
-| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 |
+| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | ≠ | Updated over time (beta) | ○ | 12-14 |
 | `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes on concrete practices, AI as a sounding board and more | ≠ | Updated over time (beta) | ○ | 12-14 |
