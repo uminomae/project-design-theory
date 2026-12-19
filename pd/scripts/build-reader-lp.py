@@ -744,13 +744,6 @@ PAGES = [
         "flow",
     ),
     (
-        # 人間関係のスキルとは（工事中・noindex）。目次「人間関係のスキルのガイド」から分けた部品（2026-12-19）
-        ROOT / "knowledge/research/what-is-interpersonal-skills/READER-what-is-interpersonal-skills.md",
-        ROOT / "scripts/reader-what-is-interpersonal-skills-template.html",
-        ROOT / "reader/what-is-interpersonal-skills.html",
-        "flow",
-    ),
-    (
         ROOT / "knowledge/research/susumekata/READER-susumekata.md",
         ROOT / "scripts/reader-susumekata-template.html",
         ROOT / "reader/susumekata.html",

@@ -2900,27 +2900,6 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "クック＝グロイターの段階の記述のクラス図"
-    },
-    {
-      "id": "what-is-interpersonal-skills-definition",
-      "page": "what-is-interpersonal-skills",
-      "anchor": "READER-what-is-interpersonal-skills.md の冒頭の UML の印のすぐ後",
-      "purpose": "人間関係のスキルを一つのクラスとして見せる",
-      "prompt": null,
-      "inputs": [
-        "READER-what-is-interpersonal-skills.md の UML の印（<!--UML:…-->）"
-      ],
-      "status": "live",
-      "image": "../assets/img/concept-what-is-interpersonal-skills-definition.svg",
-      "alt": "「人間関係のスキル」の箱を一つ置いた図です。",
-      "caption": "人間関係のスキルを一つのクラスとして見る（ページの印から描いた図）",
-      "reading": null,
-      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
-      "updated": "2026-12-19",
-      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
-      "inline": true,
-      "from_uml": true,
-      "zoom_title": "人間関係のスキルのクラス図"
     }
   ]
 }
