@@ -2,7 +2,7 @@
 """題の上の帯の 1 行目（文責）に書くモデル名を、commit の trailer から数え、帯と照らす。
 
 決まり：docs/rules/writing.md §6-8 の 1 と、pd/knowledge/research/site-about/DESIGN-page-kinds.md §10.1
-（ページのプロパティの決まりの表・移行の段 3。2026-12-17）。
+（ページのメタデータの決まりの表・移行の段 3。2026-12-17）。
 
 - 数える commit：そのページの正本（帯の「正本」のリンク先）と雛形（pd/scripts/reader-<名>-template.html など）に
   触れた commit のうち、Co-Authored-By に Claude がある commit。名前を変えた前の名は追う。写した元の別のファイルの

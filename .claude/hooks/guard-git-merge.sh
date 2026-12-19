@@ -41,9 +41,9 @@ if re.search(r'(?:^|[\s;&|(])git' + C + r'\s+rebase(?=\s|$)', head_unquoted):
     print(
         "止めました：git rebase は作業ツリーを書き換えるので、サンドボックスの中で回すと .claude/ で止まり、"
         "作業ツリーが develop の版に半分だけ書き換わります（2026-11-11 に三回）。"
-        "worktree の枝の commit を develop に載せるなら、rebase でなく、本体の develop へ cherry-pick してください"
-        "（`git -C <本体> cherry-pick <commit>` を単独で、.claude/ が入るならサンドボックスの外で）。"
-        "worktree を develop に揃えるなら `bash scripts/sync-develop.sh` だけを回し、止まったらその案内に従ってください。"
+        "枝の commit を develop の先へ載せ直すのも、worktree を develop に揃えるのも、`bash scripts/sync-develop.sh` だけを回し、"
+        "止まったらその案内に従ってください。確かめ済みの一件を develop へ入れるのは docs/rules/git.md の「取り込みの手順」"
+        "（揃える → 生成物を develop の上で作り直す → check.sh → 本体の develop を早送り）。"
         "どうしても rebase が要るなら、rebase だけを一つの呼び出しにして、サンドボックスの外で回してください"
         "（docs/rules/corrections-k.md の K1）。",
         file=sys.stderr,
