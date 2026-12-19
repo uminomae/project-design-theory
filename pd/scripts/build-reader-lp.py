@@ -630,6 +630,13 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 10X の予想を読んで、この repo の先を空想する（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-19）。日本語だけ
+        ROOT / "knowledge/research/ai-10x-2027/READER-ai-10x-2027.md",
+        ROOT / "scripts/reader-ai-10x-2027-template.html",
+        ROOT / "ai-collab/ai-10x-2027.html",
+        "flow",
+    ),
+    (
         # エフェクチュエーションを実際にやるときの、細かな知識（ガイド・旧題「何をつくるかと、何を観るか」・日本語だけ・2026-12-14・付箋 i20261214081022ew4）
         ROOT / "knowledge/research/psyche-effectuation/READER-psyche-effectuation.md",
         ROOT / "scripts/reader-psyche-effectuation-template.html",
