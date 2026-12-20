@@ -138,7 +138,7 @@ Gil は、この 30 年余り、安全をあまり気にせずに膨大なコー
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/comprehension-debt.html#cd-shape">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">昔から積もった理解負債は、AI で清算されるのか：負債の形で見ると、何が見えるのか</span><span class="reader-linkcard__sub">技術的負債・経営の負債・心の負債と理解負債を、原典の文で並べて比べた章。読み物は、ここから知識の負債の清算まで探る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html#cd-shape</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">昔から積もった理解負債は、AI で清算されるのか：負債の形で見ると、何が見えるのか</span><span class="reader-linkcard__sub">技術的負債・経営の負債・心の負債と理解負債が、同じ形に見えるかを考える章。五つの負債を同じ欄で並べた表は、別のページに置いている。読み物は、ここから知識の負債の清算まで探る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html#cd-shape</span></span>
 </a>
 </div>
 
