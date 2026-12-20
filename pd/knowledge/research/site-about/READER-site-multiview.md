@@ -77,6 +77,12 @@ pjdhiro は、この repo を、三つの向きから読みます。三つの名
 
 </div>
 
+<details><summary>出典</summary>
+
+出典：OMG「[Unified Modeling Language 2.5.1](https://www.omg.org/spec/UML/2.5.1/PDF)」（formal/17-12-05、2017）。Property が属性と関連の端を表すことは §9.5.3（111 頁。「A Property may represent an attribute of a Classifier, a memberEnd of an Association, or in some cases both simultaneously.」）で本文照合済。
+
+</details>
+
 ## このページについて
 
 <!--OPEN-->

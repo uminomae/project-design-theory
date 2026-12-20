@@ -5,7 +5,7 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 2026-12-20 に noindex を外し、読者に出した（pjdhiro の判定）
 -->
 <!--
   ============================================================================
@@ -33,14 +33,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-question">
-    <meta name="pd-page-status" content="draft">
+    <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="std-lib">
     <meta name="pd-dita-type" content="pdTerm">
     <meta name="pd-dita-note" content="読む：pdTerm：人間関係のスキルという一般の語について、ほかの言い方（社会的知能・対人的知能・情動知能・関係のスキル・協働）と、より広い名（ソフトスキル・非認知能力）を並べ、このサイトの一旦の定義（情報も知識も言葉も、人の感情と信頼と心の状態を通って運ばれる、その通り道で働く力）を置いて外の定義と比べ、なぜ重要かを五つの理由に分けて説明する。理由ごとのページの並びは目次に置く。目次「人間関係のスキルのガイド」から呼ばれる語の解説">
     <title>人間関係のスキルとは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="robots" content="noindex">
     <meta name="description" content="人間関係のスキル（人と付き合い、関わり合うときに要る力）は、何と呼ばれてきて、なぜ重要なのか。社会的知能・情動知能・関係のスキルなどのほかの言い方と、より広い名のソフトスキル・非認知能力を並べ、情報も、知識も、言葉も、人の感情と信頼と心の状態を通って運ばれるからではないか、と読んで、その通り道で働く力として一旦定義する概念ページ">
     <meta property="og:title" content="人間関係のスキルとは">
     <meta property="og:description" content="人間関係のスキル（人と付き合い、関わり合うときに要る力）は、何と呼ばれてきて、なぜ重要なのか。社会的知能・情動知能・関係のスキルなどのほかの言い方と、より広い名のソフトスキル・非認知能力を並べ、情報も、知識も、言葉も、人の感情と信頼と心の状態を通って運ばれるからではないか、と読んで、その通り道で働く力として一旦定義する概念ページ">
@@ -73,7 +72,7 @@
           "inLanguage": "ja",
           "datePublished": "2026-12-19",
           "dateModified": "2026-12-20",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "人間関係のスキル"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
                     "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -90,7 +89,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「人間関係のスキルとは」のページです（工事中）。人間関係のスキル（人と付き合い、関わり合うときに要る力）は、何と呼ばれてきて、なぜ重要なのか。社会的知能・情動知能・関係のスキルなどのほかの言い方と、より広い名のソフトスキル・非認知能力を並べ、情報も、知識も、言葉も、人の感情と信頼と心の状態を通って運ばれるからではないか、と読んで、その通り道で働く力として一旦定義する概念ページです。外の研究が別々の名で測ってきたものをまとめて指すときは、このサイトでは人と関わる力と呼びます。人間関係のスキルと同じ所を指しますが、中身は全部は一致しません。どこが一致しないかは interpersonal-abilities.html の表にあります。</p>
+        <p>これは「人間関係のスキルとは」のページです（随時更新中・ベータ版）。人間関係のスキル（人と付き合い、関わり合うときに要る力）は、何と呼ばれてきて、なぜ重要なのか。社会的知能・情動知能・関係のスキルなどのほかの言い方と、より広い名のソフトスキル・非認知能力を並べ、情報も、知識も、言葉も、人の感情と信頼と心の状態を通って運ばれるからではないか、と読んで、その通り道で働く力として一旦定義する概念ページです。外の研究が別々の名で測ってきたものをまとめて指すときは、このサイトでは人と関わる力と呼びます。人間関係のスキルと同じ所を指しますが、中身は全部は一致しません。どこが一致しないかは interpersonal-abilities.html の表にあります。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -98,16 +97,16 @@
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-20<br>
                 最終レビュー：まだ受けていません。<br>
-                状態：🚧 <b>工事中</b>です。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/what-is-interpersonal-skills/READER-what-is-interpersonal-skills.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>人間関係のスキルとは <span class="reader-version" data-reader-version="1.010" title="版。直すたびに 0.001 上がります">ver. 1.010</span></h1>
+                <h1>人間関係のスキルとは <span class="reader-version" data-reader-version="1.011" title="版。直すたびに 0.001 上がります">ver. 1.011</span></h1>
                 <p class="reader-subtitle">情報も知識も言葉も、感情と信頼と心の状態を通って運ばれるのではないか</p>
             </header>
             <article class="reader-article prose-block">
-<!-- 工事中（2026-12-20 に組み直した）。reader/what-is-interpersonal-skills.html に組み立てる（noindex）。種類は標準ライブラリ（std-lib）。目次「人間関係のスキルのガイド」から呼ばれる語の解説。研究の並びは interpersonal-abilities（アダプタ。外の定義を人間関係のスキルにつなぐ「人と関わる力は、どう研究されてきたか」）に置き、ここからはほかの言い方として一行とリンクで呼ぶ。 -->
+<!-- 工事中（2026-12-20 に組み直した）。reader/what-is-interpersonal-skills.html に組み立てる（2026-12-20 に noindex を外した）。種類は標準ライブラリ（std-lib）。目次「人間関係のスキルのガイド」から呼ばれる語の解説。研究の並びは interpersonal-abilities（アダプタ。外の定義を人間関係のスキルにつなぐ「人と関わる力は、どう研究されてきたか」）に置き、ここからはほかの言い方として一行とリンクで呼ぶ。 -->
 
 <div class="reader-lead glow-card" id="iw-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude がほかのページと出典をたどって答え、人間関係のスキルという概念を解説しています。</p>

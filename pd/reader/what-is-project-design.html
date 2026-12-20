@@ -5,7 +5,7 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 2026-12-20 に noindex を外し、読者に出した（pjdhiro の判定）
 -->
 <!--
   ============================================================================
@@ -33,14 +33,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
-    <meta name="pd-page-status" content="draft">
+    <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="own-lib">
     <meta name="pd-dita-type" content="pdTerm">
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>プロジェクトデザインとは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="robots" content="noindex">
     <meta name="description" content="プロジェクトデザインとは何か。プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みとして、何をデザインするのか、なぜ進め方までデザインするのか、プロジェクトマネジメント（PMI のテーラリング）とどこが違うのか、学問の区分の中の位置と、「プロジェクトデザイン」の語の使われ方（JICA の PDM・欧州委員会・金沢工業大学・P2M・ISO 21502）、このサイトの見方（入れ子・三つの視点・キーガン）と事例、発達の段階ごとの受け取られ方を並べる概念ページ。">
     <meta property="og:title" content="プロジェクトデザインとは">
     <meta property="og:description" content="プロジェクトデザインとは何か。プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みとして、何をデザインするのか、なぜ進め方までデザインするのか、プロジェクトマネジメント（PMI のテーラリング）とどこが違うのか、学問の区分の中の位置と、「プロジェクトデザイン」の語の使われ方（JICA の PDM・欧州委員会・金沢工業大学・P2M・ISO 21502）、このサイトの見方（入れ子・三つの視点・キーガン）と事例、発達の段階ごとの受け取られ方を並べる概念ページ。">
@@ -73,7 +72,7 @@
           "inLanguage": "ja",
           "datePublished": "2026-12-19",
           "dateModified": "2026-12-20",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "プロジェクトデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
                     "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -90,7 +89,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「プロジェクトデザインとは」のページです（工事中）。プロジェクトデザインとは何か。プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みとして、何をデザインするのか、なぜ進め方までデザインするのか、プロジェクトマネジメント（PMI のテーラリング）とどこが違うのか、学問の区分の中の位置と、「プロジェクトデザイン」の語の使われ方（JICA の PDM・欧州委員会・金沢工業大学・P2M・ISO 21502）、このサイトの見方（入れ子・三つの視点・キーガン）と事例、発達の段階ごとの受け取られ方を並べる概念ページ。</p>
+        <p>これは「プロジェクトデザインとは」のページです（随時更新中・ベータ版）。プロジェクトデザインとは何か。プロジェクトの形と、その進め方そのものを、構想し、設計し、進めながら作り直していく営みとして、何をデザインするのか、なぜ進め方までデザインするのか、プロジェクトマネジメント（PMI のテーラリング）とどこが違うのか、学問の区分の中の位置と、「プロジェクトデザイン」の語の使われ方（JICA の PDM・欧州委員会・金沢工業大学・P2M・ISO 21502）、このサイトの見方（入れ子・三つの視点・キーガン）と事例、発達の段階ごとの受け取られ方を並べる概念ページ。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -98,16 +97,16 @@
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-20<br>
                 最終レビュー：まだ受けていません。<br>
-                状態：🚧 <b>工事中</b>です。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/what-is-project-design/READER-what-is-project-design.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero">
-                <h1>プロジェクトデザインとは <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <h1>プロジェクトデザインとは <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
                 <p class="reader-subtitle">プロジェクトの形と、その進め方そのものをデザインする営み</p>
             </header>
             <article class="reader-article prose-block">
-<!-- 工事中（2026-12-19）。reader/what-is-project-design.html に組み立てる（noindex）。読者に出すかは pjdhiro が決める。種類は自作ライブラリ（own-lib）。概論（susumekata）の「プロジェクトデザインとは」の章・補足・段階の表と、「このサイトの、どこに何があるか」の見方と事例を、言葉を変えずに移した（設計書 §8.3 の組み直しの手順・初めの例）。 -->
+<!-- 工事中（2026-12-19）。reader/what-is-project-design.html に組み立てる（2026-12-20 に noindex を外した）。読者に出すかは pjdhiro が決める。種類は自作ライブラリ（own-lib）。概論（susumekata）の「プロジェクトデザインとは」の章・補足・段階の表と、「このサイトの、どこに何があるか」の見方と事例を、言葉を変えずに移した（設計書 §8.3 の組み直しの手順・初めの例）。 -->
 
 <div class="reader-lead glow-card" id="pjd-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方を、Claude がまとめ、プロジェクトデザインという営みを解説しています。</p>
