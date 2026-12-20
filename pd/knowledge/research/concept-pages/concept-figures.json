@@ -615,25 +615,25 @@
       "zoom_title": "記号情報処理のクラス図"
     },
     {
-      "id": "human-information-processing-definition",
+      "id": "human-information-processing-uml",
       "page": "human-information-processing",
-      "anchor": "READER-human-information-processing.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
-      "purpose": "人の情報処理（仮の名）のページが、何を、何の側から見るかを、一枚で見せる",
+      "anchor": "READER-human-information-processing.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
       "prompt": null,
       "inputs": [
-        "READER-human-information-processing.md の UML の印（<!--UML:…-->）"
+        "READER-human-information-processing.md の UML の印と表・章"
       ],
       "status": "live",
-      "image": "../assets/img/concept-human-information-processing-definition.svg",
-      "alt": "人の情報処理（仮の名）のクラス図。性質は二つ：人の側の情報処理を、外で語られてきた別々の語から見る。外の語は認知・情動と感情・神経の信号・内受容感覚。情報処理（外の語の側から見る）と信号（外の語を読み替える）につながる。制約は、外の語と同じ所を指すかで比べないことと、収まらない語は空きとして残すこと。",
-      "caption": "人の情報処理（仮の名）を一つのクラスとして見る（ページの印から描いた図）",
+      "image": "../assets/img/uml-human-information-processing.svg",
+      "alt": "«interface» 信号と情報処理の切り口の図。操作は四つ：信号・記号情報処理・感情処理・収まらない所。外の五つの語（認知、情動と感情、神経伝達・内分泌、神経の符号化、内受容感覚）が、点線と白い三角で、この約束を満たす。",
+      "caption": "信号と情報処理の切り口の約束と、それを満たす外の五つの語（表と章から描いた図）",
       "reading": null,
-      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
-      "updated": "2026-12-20",
-      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-21",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
-      "zoom_title": "人の情報処理（仮の名）のクラス図"
+      "zoom_title": "外の語を読み替える約束の図"
     },
     {
       "id": "emotional-processing-definition",

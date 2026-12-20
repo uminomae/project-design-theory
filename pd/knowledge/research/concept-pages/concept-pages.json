@@ -929,24 +929,6 @@
       }
     },
     {
-      "id": "human-information-processing",
-      "title": "人の情報処理とは（仮の名）",
-      "type": "concept",
-      "src": "pd/knowledge/research/human-information-processing/READER-human-information-processing.md",
-      "html": "pd/reader/human-information-processing.html",
-      "words": [],
-      "figure_now": "no",
-      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
-      "override": {
-        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
-        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
-        "definition": {"value": "no", "note": "名前と役割の分け方が決まるまで「🚧 工事中」（2026-12-20・#278）"},
-        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
-        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"},
-        "how-made": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-20）"}
-      }
-    },
-    {
       "id": "trust",
       "title": "信頼とは",
       "type": "concept",

@@ -1674,8 +1674,8 @@ PAGES = [
         "flow",
     ),
     (
-        # 人の情報処理とは（仮の名・工事中）。外の語（認知・情動と感情・神経の信号・内受容感覚）を、信号と情報処理の概念に読み替える概念ページ（2026-12-20・#278）。
-        # 名前が決まるまで HOME・llms.txt に入れない（sitemap.xml と用語集には、組み立てが noindex のページも入れる）
+        # 人の情報処理とは（アダプタ・工事中）。外の語（認知・情動と感情・神経の信号・内受容感覚）を、信号と情報処理の概念に読み替える概念ページ（2026-12-20・#278）。
+        # 名と、情報処理とはと別のページに立てることは pjdhiro が決めた（2026-12-21）。HOME の棚は情報処理とはの子
         ROOT / "knowledge/research/human-information-processing/READER-human-information-processing.md",
         ROOT / "scripts/reader-human-information-processing-template.html",
         ROOT / "reader/human-information-processing.html",
