@@ -172,21 +172,35 @@ Gil は、二つの節で、計画とシステム思考の話をしています�
 
 二つの節は、システム思考とは何か、AI をどう当てるか、人が何を受け持つか、計画が外れることをどう扱うか、どう測るか、を書いていません。
 
-pjdhiro は、元記事の中で、この二つの節をいちばん重要と見ています。<!--出どころ:発言 2026-12-20--> この repo は、そもそも、計画やシステム思考のやり方を書いている、とも見ています。<!--出どころ:発言 2026-12-20-->
+pjdhiro は、元記事の中で、この二つの節をいちばん重要と見ています。<!--出どころ:発言 2026-12-20--> この repo は、建築・計画・プロセス管理のような、システム思考の要る分野のやり方を書くつもりで作っている、とも見ています。<!--出どころ:発言 2026-12-20-->
 
-そこで、二つの節の項目を一つずつ、この repo の事例に当てます。結果は、事例がある・当たらない・測っていない、で書きます。
+では、そうした分野に、この repo はどう役立つのか。repo が書いている役立て方は、三つあります。
 
-<div class="tablewrap"><table><tr><th>元記事の項目</th><th>この repo の事例</th><th>結果</th></tr><tr><td data-label="元記事の項目">急にモデルが動くようになった</td><td data-label="この repo の事例">いつから動くようになったかを記録した跡はありません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">分野が丸ごと切り替わる・S 字の積み重ね</td><td data-label="この repo の事例">分野や市場の単位で数えた記録はありません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">早く採り入れる 1% が勝つ</td><td data-label="この repo の事例">3 章で照らしました。</td><td data-label="結果">3 章</td></tr><tr><td data-label="元記事の項目">科学（生物学・物理・材料・ロボット）</td><td data-label="この repo の事例">扱っていません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">建築</td><td data-label="この repo の事例">物の建築は扱っていません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">計画</td><td data-label="この repo の事例">計画とは何か、なぜ外れるとされているかを、概念ページにまとめています。AI と進めた 42 日の記録 1,048 本では、Claude の推奨と pjdhiro の判断がずれた割合は、構想の作業で 71%、設計で 60%、実行で 15% でした。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">プロセス管理</td><td data-label="この repo の事例">進め方は、状況を見立て、手法を部品ごとに組み合わせ、進めながら直す、と書いています。どの状況ならどの組み合わせ、という確かな規則は、まだ立っていません。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">システム思考</td><td data-label="この repo の事例">部分どうしの関係と全体を見る考え方、という定義があります。フローの図では、下の端に全体（システム）を置いています。はね返りを描くような道具や、鍛え方の節はありません。</td><td data-label="結果">定義はある。道具は無い</td></tr><tr><td data-label="元記事の項目">AI をプロセスやシステムの問題に当てる</td><td data-label="この repo の事例">42 日の commit 5,007 件のうち 1,721 件は、一つの変更で、作るものと作り方を同時に直しています。「進め方を、実行の中の気づきで直す」という論の主張は、42 日の跡で通りました。落ちにくいテストです。Gil の言う当て方と同じものかは、元記事に定義が無いので決まりません。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">10 倍になる</td><td data-label="この repo の事例">比べる前の数を持っていません。</td><td data-label="結果">測っていない</td></tr><tr><td data-label="元記事の項目">群れ</td><td data-label="この repo の事例">5 章で見たとおり、群れと呼ぶほどには自動化していません。</td><td data-label="結果">当たらない</td></tr></table></div>
-
-計画の行の概念ページは、計画が外れる理由として言われてきたことを並べています。
+一つめは、進め方そのものを構想することです。概念ページ「プロジェクトデザインとは」は、計画は、外れたことに気づく物差しになるときには助けになる、と書いています。計画に合わせることが目的になるときや、書き換えてよい人がいないときには、縛りになる、とも書いています。そこで、何をするかだけでなく、いつ、何を見て、誰が進め方を書き換えるかも、先に構想しておく、という見方を置いています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/plan.html#計画はなぜ外れるとされているか">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">計画とは：計画は、なぜ外れるとされているか</span><span class="reader-linkcard__sub">厄介な問題・計画錯誤・参照クラス予測など、計画が外れる理由を並べた節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/plan.html#計画はなぜ外れるとされているか</span></span>
+<a class="reader-linkcard glow-link" href="../reader/what-is-project-design.html#なぜ進め方までデザインするのか">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザインとは：なぜ、進め方までデザインするのか</span><span class="reader-linkcard__sub">計画が助けにも縛りにもなることと、進め方を誰がいつ書き換えるかまで構想する見方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/what-is-project-design.html#なぜ進め方までデザインするのか</span></span>
 </a>
 </div>
 
-ずれの割合は、構想・設計で高く、実行・分析・フィードバックで低くなっています。
+進め方は、状況を見立て、区切りの長さ・計画の置き方・振り返りのような部品ごとに組み合わせ、進めながら直します。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/method-design.html#一つの型で選ばず組み合わせる">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの進め方をデザインする：一つの型で選ばず、組み合わせる</span><span class="reader-linkcard__sub">進め方を部品に分け、状況に合うものを選び、進めながら直す案。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design.html#一つの型で選ばず組み合わせる</span></span>
+</a>
+</div>
+
+二つめは、AI に読み込ませて、推論のレンズにすることです。このサイトの URL と GitHub の原稿は、Claude の Projects や AI エージェントに読み込ませて、知識ベースとして使えます。pjdhiro の見方と判断の基準を、思考のフレームとして読み込み、推論のレンズ（前提の置き方）に使うものです。読み込んだ AI には、異なる文脈や制約を一つの平均に押し込まず、軸どうしの関係と緊張を保ったまま推論に使うよう、頼んでいます。Claude の読みでは、Gil の言う「AI をプロセスやシステム思考の問題に当てる」使い方の、一つの形になるかもしれません。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/about.html#ai-に読ませて使う">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">このサイトについて：AI に読ませて使う</span><span class="reader-linkcard__sub">サイトと原稿を AI に読み込ませ、見方と判断の基準を推論の前提に使う入口。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/about.html#ai-に読ませて使う</span></span>
+</a>
+</div>
+
+三つめは、AI と組むとき、人の判断をどこに残すかを見ることです。AI と進めた 42 日の記録 1,048 本では、Claude の推奨と pjdhiro の判断のずれは、構想で 71%、設計で 60% と高く、実行で 15%、現状の分析で 13%、フィードバックと改善で 3% と低くなりました。何を範囲にし、どう組み、どこに置くかを決める所で、判断が分かれました。計画に AI を使うとき、どこを人が決めるかを見る手がかりになるかもしれません。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-2.html#2-ai-が回した所と人が判断した所">
@@ -194,11 +208,17 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 </a>
 </div>
 
-プロセス管理の行のページは、一つの型を選ぶ代わりに、区切りの長さ・計画の置き方・振り返りのような部品ごとに組む案を置いています。
+ただ、外の人がこれらを使って計画を立て、うまくいったかの記録は、まだありません。役立つかは、この repo の中の一事例でしか確かめていません。
+
+元記事の項目を一つずつ、この repo の事例に当てると、次のようになります。結果は、事例がある・当たらない・測っていない、で書きます。
+
+<div class="tablewrap"><table><tr><th>元記事の項目</th><th>この repo の事例</th><th>結果</th></tr><tr><td data-label="元記事の項目">急にモデルが動くようになった</td><td data-label="この repo の事例">いつから動くようになったかを記録した跡はありません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">分野が丸ごと切り替わる・S 字の積み重ね</td><td data-label="この repo の事例">分野や市場の単位で数えた記録はありません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">早く採り入れる 1% が勝つ</td><td data-label="この repo の事例">3 章で照らしました。</td><td data-label="結果">3 章</td></tr><tr><td data-label="元記事の項目">科学（生物学・物理・材料・ロボット）</td><td data-label="この repo の事例">扱っていません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">建築</td><td data-label="この repo の事例">物の建築は扱っていません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">計画</td><td data-label="この repo の事例">計画とは何か、なぜ外れるとされているかを、概念ページにまとめています。AI と進めたときのずれの数は、上の三つめのとおりです。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">プロセス管理</td><td data-label="この repo の事例">上の一つめのとおりです。どの状況ならどの組み合わせ、という確かな規則は、まだ立っていません。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">システム思考</td><td data-label="この repo の事例">部分どうしの関係と全体を見る考え方、という定義があります。フローの図では、下の端に全体（システム）を置いています。はね返りを描くような道具や、鍛え方の節はありません。</td><td data-label="結果">定義はある。道具は無い</td></tr><tr><td data-label="元記事の項目">AI をプロセスやシステムの問題に当てる</td><td data-label="この repo の事例">42 日の commit 5,007 件のうち 1,721 件は、一つの変更で、作るものと作り方を同時に直しています。「進め方を、実行の中の気づきで直す」という論の主張は、42 日の跡で通りました。落ちにくいテストです。Gil の言う当て方と同じものかは、元記事に定義が無いので決まりません。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">10 倍になる</td><td data-label="この repo の事例">比べる前の数を持っていません。</td><td data-label="結果">測っていない</td></tr><tr><td data-label="元記事の項目">群れ</td><td data-label="この repo の事例">5 章で見たとおり、群れと呼ぶほどには自動化していません。</td><td data-label="結果">当たらない</td></tr></table></div>
+
+計画の行の概念ページは、計画が外れる理由として言われてきたことを並べています。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="../reader/method-design.html#一つの型で選ばず組み合わせる">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトの進め方をデザインする：一つの型で選ばず、組み合わせる</span><span class="reader-linkcard__sub">進め方を部品に分け、状況に合うものを選び、進めながら直す案。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/method-design.html#一つの型で選ばず組み合わせる</span></span>
+<a class="reader-linkcard glow-link" href="../reader/plan.html#計画はなぜ外れるとされているか">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">計画とは：計画は、なぜ外れるとされているか</span><span class="reader-linkcard__sub">厄介な問題・計画錯誤・参照クラス予測など、計画が外れる理由を並べた節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/plan.html#計画はなぜ外れるとされているか</span></span>
 </a>
 </div>
 
@@ -228,7 +248,7 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 
 表の外に、Claude の読みを一つ置きます。S 字の積み重ねは、この repo の仕組みの育ち方に似ているかもしれません。42 日の跡では、12 月 9 日から、前の仕組みの直しが 8 割に届く前後に、次の仕組みが生まれています。似ているのは、一つの伸びが落ち着く前後に次の伸びが始まる形だけです。市場や分野の切り替わりのことまでは言っていません。
 
-二つの節が挙げる分野のうち、計画とプロセス管理には、この repo に、AI と進めた事例と、ずれの数があります。システム思考は、定義と図の中の位置まではありますが、道具はありません。急に動くようになったか、10 倍になったかは、この repo の記録からは言えません。
+この repo は、計画・プロセス管理・システム思考の要る分野に、進め方を構想する見方、AI に読ませる知識ベース、人の判断を残す所の数、の三つで役立てようとしています。役立ったかは、外の事例ではまだ確かめていません。急に動くようになったか、10 倍になったかは、この repo の記録からは言えません。
 
 ## 8　統治：Governance of agents a big thing
 
