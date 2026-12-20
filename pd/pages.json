@@ -1053,7 +1053,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.048",
+   "version": "1.049",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
@@ -1126,6 +1126,7 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/site-history.html",
     "https://uminomae.github.io/project-design-theory/reader/competency-frameworks.html",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
+    "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/kaken-map.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
@@ -1133,7 +1134,8 @@
     "https://uminomae.github.io/project-design-theory/reader/material-checklist.html",
     "https://uminomae.github.io/project-design-theory/reader/reading-directions.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
-    "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html"
+    "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html",
+    "https://uminomae.github.io/project-design-theory/reader/site-uml.html"
    ]
   },
   {
@@ -2898,10 +2900,11 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.027",
+   "version": "1.028",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-abilities.html",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html"
    ],
@@ -5569,7 +5572,7 @@
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.063",
+   "version": "1.064",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -6312,6 +6315,7 @@
    "version": "1.046",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/about.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
    ],
    "calls": [
@@ -6538,7 +6542,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "glossgroup",
    "status": "beta",
-   "version": "1.159",
+   "version": "1.160",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/design-flow.html",
