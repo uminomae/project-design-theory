@@ -82,6 +82,7 @@ files = subprocess.run(["git", "diff", "--name-only", "origin/main", sha, "--",
                         "pd/reader/*.html", "pd/ai-collab/*.html", "pd/index.html"],
                        capture_output=True, text=True).stdout.split()
 def head(t):
+    t = t.split("</head>", 1)[0]  # 図（SVG）の中の <title> を拾わない
     return re.findall(r'<title>.*?</title>|<meta (?:name="description"|property="og:(?:title|description)")[^>]*>', t, re.S)
 def block(t, pat):
     m = re.search(pat, t, re.S)
