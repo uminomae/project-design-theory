@@ -723,7 +723,7 @@ pjdhiro は、次のように見ています。<!--出どころ:発言 2026-12-1
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="what-is-interpersonal-skills.html#is-why">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">人間関係のスキルとは：人間関係は、なぜ重要なのか</span><span class="reader-linkcard__sub">話が通じないと感じたときに。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html#is-why</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">人間関係のスキルとは：人間関係のスキルは、なぜ重要なのか</span><span class="reader-linkcard__sub">話が通じないと感じたときに。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html#is-why</span></span>
 </a>
 </div>
 

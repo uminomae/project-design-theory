@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「人間関係のスキル」
-- 下位の組（言い方）：「社会的知能」「対人的知能」「情動知能」「関係のスキル」「協働」「ソフトスキル」「非認知能力」「このサイトの一旦の定義」
+- 下位の組（言い方）：「社会的知能」「対人的知能」「情動知能」「関係のスキル」「協働」「このサイトの一旦の定義」
 - 読み取り元：ページに置いた class の印
 - 描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す
 
@@ -44,27 +44,17 @@
 <rect x="905.0" y="292" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="1035.0" y="327" font-size="17" text-anchor="middle" fill="#0f172a">関係のスキル</text>
 </a>
-<line x1="12" y1="358" x2="1035.0" y2="358" stroke="#334155" stroke-width="2"/>
+<line x1="12" y1="358" x2="745.0" y2="358" stroke="#334155" stroke-width="2"/>
 <line x1="12" y1="258" x2="12" y2="358" stroke="#334155" stroke-width="2"/>
-<line x1="165.0" y1="358" x2="165.0" y2="392" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="#人間関係のスキルはどう呼ばれてきたか" aria-label="「協働」の章へ"><title>「協働」の章へ</title>
-<rect x="35.0" y="392" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="165.0" y="427" font-size="17" text-anchor="middle" fill="#0f172a">協働</text>
-</a>
 <line x1="455.0" y1="358" x2="455.0" y2="392" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="#人間関係のスキルはどう呼ばれてきたか" aria-label="「ソフトスキル」の章へ"><title>「ソフトスキル」の章へ</title>
+<a class="uml-link" href="#人間関係のスキルはどう呼ばれてきたか" aria-label="「協働」の章へ"><title>「協働」の章へ</title>
 <rect x="325.0" y="392" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="455.0" y="427" font-size="17" text-anchor="middle" fill="#0f172a">ソフトスキル</text>
+<text class="uml-link__name" x="455.0" y="427" font-size="17" text-anchor="middle" fill="#0f172a">協働</text>
 </a>
 <line x1="745.0" y1="358" x2="745.0" y2="392" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="#人間関係のスキルはどう呼ばれてきたか" aria-label="「非認知能力」の章へ"><title>「非認知能力」の章へ</title>
-<rect x="615.0" y="392" width="260" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="745.0" y="427" font-size="17" text-anchor="middle" fill="#0f172a">非認知能力</text>
-</a>
-<line x1="1035.0" y1="358" x2="1035.0" y2="392" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#人間関係のスキルはどう呼ばれてきたか" aria-label="「このサイトの一旦の定義」の章へ"><title>「このサイトの一旦の定義」の章へ</title>
-<rect x="905.0" y="392" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
-<text class="uml-link__name" x="1035.0" y="427" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
+<rect x="615.0" y="392" width="260" height="56" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text class="uml-link__name" x="745.0" y="427" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
 </svg>
 <figcaption>人間関係のスキルを一つのクラスとして見る（ページの印から描いた図）</figcaption>
