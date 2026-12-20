@@ -115,7 +115,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-10x-2027/READER-ai-10x-2027.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI ハーネス：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る <span class="reader-version" data-reader-version="1.013" title="版。直すたびに 0.001 上がります">ver. 1.013</span></h1>
+                <h1>AI ハーネス：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る <span class="reader-version" data-reader-version="1.014" title="版。直すたびに 0.001 上がります">ver. 1.014</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：Elad Gil の 2027 年の見立てを物差しにした事例</p>
             </header>
             <article class="reader-article prose-block">
@@ -296,7 +296,8 @@ Gil が 2027 年に来ると書いたことを、一人と AI の repo に節ご
 <p><a id="ch-gov"></a></p>
 <!--OPEN-->
 
-<p>Gil は、会社の中でエージェントのための柵（ガードレール）を作ることが、セキュリティの新しい分野になる、と書きます。</p>
+<p>Gil は、会社の中でエージェントのための柵（ガードレール）を作ることが、セキュリティの中の新しい分野になる、と書きます。多くの会社がこれに取り組んでいて、2027 年には初めの製品と進みが見える、という見立てです。</p>
+<p>この repo にも、Claude の作業の柵があります。柵の一つは、公開してはいけないものを守る柵です。非公開の repo を読むこと、取り消せない git の操作、公開の repo に非公開の材料や pjdhiro の発言の原文を入れることを、設定と git の仕掛けが止めます。もう一つは、決まりの誤りを止める柵です。返事を日本語で書くことや、pjdhiro の見方の文に出どころの印を付けることを、作業を止めて確かめます。</p>
 <p>この repo では、決まりを、まず文で書き、次に確かめの文を足し、最後に Claude の作業を止める仕組み（hook）にします。同じ型の誤りが 3 回を超えたら、文で注意するのをやめ、検査か作業の順番に変えます。</p>
 <p>決まりの元は、二つの台帳です。見方の台帳には、Claude が pjdhiro と同じように判断できるように、判断の基準を書きます。誤りの型の台帳には、Claude がくり返す誤りを、型に分けて書きます。</p>
 <details class="acc"><summary>注 — 台帳の数</summary>
@@ -304,6 +305,14 @@ Gil が 2027 年に来ると書いたことを、一人と AI の repo に節ご
 <p>どちらも作業の初日に置きました。見方の台帳は 42 日で 769 回直され、12 月 16 日には、毎回読む短い「芯」を切り出しました。</p>
 </details>
 
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="ai-42days-3.html#3-ほかの視点で見る">
+<img class="reader-linkcard__thumb" src="../assets/ogp/ai-42days-3.png" alt="" width="1200" height="630" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す：ほかの視点で見る</span><span class="reader-linkcard__sub">決まりが文から確かめの文へ、作業を止める仕組みへと固くなった跡を、日付で並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html#3-ほかの視点で見る</span></span>
+</a>
+</div>
+
+<p>当たらない項目もあります。この repo の柵は、会社の中の多くのエージェントを治めるものではありません。一人と、少ないセッションのための柵です。柵は、Claude Code の hook と許可の設定の上に、自分で書いています。エージェントの統治のための製品は使っておらず、多くの会社の取り組みや製品の進みも、この repo では追っていません。柵が何回 Claude を止めたかも、数えていません。</p>
 </div></details><details class="sec" id="9-早く見切るgive-up-faster-in-ai-era"><summary><h2 class="sec-h2">9　早く見切る：Give up faster in AI era</h2></summary><div class="secbody">
 <p><a id="ch-giveup"></a></p>
 <!--OPEN-->
