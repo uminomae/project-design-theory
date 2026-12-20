@@ -1325,11 +1325,12 @@
    "authorship": "claude-request",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
@@ -1357,7 +1358,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.006",
+   "version": "1.007",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
@@ -1746,7 +1747,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.248",
+   "version": "1.249",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
@@ -1854,7 +1855,7 @@
    "authorship": "claude-request",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.002",
+   "version": "1.003",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
