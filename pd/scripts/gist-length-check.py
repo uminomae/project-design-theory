@@ -61,7 +61,7 @@ def gist_lengths(text):
     return out
 
 
-LABELS = ("今のところの答え：", "今ある手がかり：")
+LABELS = ("今のところの答え：", "今ある手がかり：", "結果の限り：")  # 結果の限り：道具の札（gist.md §6）
 WIP = ("工事中", "🚧")
 
 
@@ -72,6 +72,20 @@ def gist_text(text):
 
 Q_LABEL = "問い："
 SKELETON = "骨格："
+# 道具のページの札（gist.md §6・2026-12-20）：問い→分かること、答え→結果の限り、骨格→使い方
+TOOL_Q, TOOL_SKELETON = "分かること：", "使い方："
+
+
+def norm_tool(paras):
+    """道具の札を、問い・骨格の札に読み替えた段の並び。"""
+    out = []
+    for p in paras:
+        if p.startswith(TOOL_Q):
+            p = Q_LABEL + p[len(TOOL_Q):]
+        elif p.startswith(TOOL_SKELETON):
+            p = SKELETON + p[len(TOOL_SKELETON):]
+        out.append(p)
+    return out
 
 
 def gist_paras(text):
@@ -157,7 +171,7 @@ def main():
         g = gist_text(text) or ""
         if knowledge_type(text) != "map" and not any(l in g for l in LABELS):
             no_label.append(os.path.basename(f))
-        paras = gist_paras(text)
+        paras = norm_tool(gist_paras(text))
         miss = four_elements(paras, knowledge_type(text), text)
         if miss:
             lack.append((os.path.basename(f), miss))
@@ -179,7 +193,7 @@ def main():
         print("どのページも収まっている")
     for name, lens in exceptions:
         print(f"五段落：{name}: {len(lens)} 段落 {lens}")
-    print(f"札（今のところの答え：・今ある手がかり：）の無い枠：{len(no_label)} ページ（docs/rules/gist.md §2）")
+    print(f"札（今のところの答え：・今ある手がかり：・道具は結果の限り：）の無い枠：{len(no_label)} ページ（docs/rules/gist.md §2）")
     for name in no_label:
         print(f"  {name}")
     print(f"工事中の語のある枠：{len(wip)} ページ（帯の注記へ移す。core.md 6）")
