@@ -42,16 +42,18 @@ package ProjectDesignTheorySystem {
     }
 
     // ---- 要求 ----
-    requirement def <'G0'> BuildTheory {
+    // G0 は要求でなく、pjdhiro の目的（懸念）として置く（2026-12-20 決め・P1）。
+    // 論ができたかは、要求の確かめ方では測らず、pjdhiro が判断する。G1〜R2 はこの目的に答える要求として並べる。
+    concern def <'G0'> BuildTheory {
         doc /* プロジェクトデザイン論を作る。HOME は、その論の教科書のようなものの目次。
              * 目次の背骨は、Doing・Being・Falling の三つの基底 */
         subject theory : Theory;
         stakeholder owner : pjdhiro;
-        // 論点：G0 は repo への要求か、pjdhiro の目的（concern）か。主語が Repo でないのはこの行だけ。
     }
 
     requirement def AiImportRequirements {
         subject aiImport : AiImportPackage;
+        frame concern goal : BuildTheory;
         stakeholder user : User;
         requirement <'G1'> formalizeTacitKnowledge {
             doc /* 暗黙知を形式化する。LLM が pjdhiro と同じように判断できる状態を目標にする */
@@ -75,6 +77,7 @@ package ProjectDesignTheorySystem {
 
     requirement def ReferenceRequirements {
         subject reference : ReaderReference;
+        frame concern goal : BuildTheory;
         stakeholder user : User;
         frame concern use : UseConcern;
         requirement <'R1'> readablePages {
