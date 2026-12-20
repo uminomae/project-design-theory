@@ -390,6 +390,9 @@
   "reader/shikan.html": [
    "class"
   ],
+  "reader/signal.html": [
+   "class"
+  ],
   "reader/site-c4.html": [
    "interface"
   ],
@@ -421,6 +424,9 @@
    "interface"
   ],
   "reader/subtraction-kinds.html": [
+   "class"
+  ],
+  "reader/symbolic-processing.html": [
    "class"
   ],
   "reader/thinking-dispositions.html": [
