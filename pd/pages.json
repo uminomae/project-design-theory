@@ -1321,13 +1321,14 @@
    "authorship": "claude-request",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.001",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html"
    ],
@@ -1337,6 +1338,7 @@
      "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
      "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
      "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
+     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
      "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html"
     ]
    }
@@ -1711,7 +1713,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.050",
+   "version": "1.051",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
@@ -1722,6 +1724,7 @@
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/reader/debt.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
