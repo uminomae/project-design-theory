@@ -44,7 +44,7 @@
 | `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.266 | = | 随時更新中（ベータ版） | ○ | 1.218・12-14（+48） | - | 1.214・12-13（+52） | 12-20・1.263（+4） |
 | `psyche-effectuation.html` | エフェクチュエーションを実際にやるときの、細かな知識 | 1.069 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.038（+32） |
 | `reading-directions.html` | Claude から LLM への申し送り | 1.066 | = | 随時更新中（ベータ版） | ○ | 1.028・12-02（+38） | - | - | 12-13・1.045（+21） |
-| `shelf-ai-collab.html` | AI協働のやり方 ノート集：AI 壁打ちほか、具体的なやり方を一本ずつ書いたノートの目次 | 1.022 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-14・1.007（+15） |
+| `shelf-ai-collab.html` | AI協働のやり方 ノート集：プロジェクトデザイン論を作るプロジェクトで、AI と協働した記録 | 1.023 | 1.022 | 随時更新中（ベータ版） | ○ | - | - | - | 12-20・1.023（+1） |
 | `susumekata.html` | プロジェクトデザイン論の入口 — 概論 | 1.159 | = | 随時更新中（ベータ版） | ○ | 1.076・12-04（+83） | - | - | 12-13・1.134（+25） |
 | `vibe-to-code.html` | Vibe to Code と並べて見る、pjdhiro のやり方 | 1.033 | = | 随時更新中（ベータ版） | ○ | 1.003・12-04（+30） | - | - | 12-13・1.015（+18） |
 
@@ -267,7 +267,7 @@
 | `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): a current-state analysis framework, one case from pjdhiro&#x27;s practice | = | Updated over time (beta) | ○ | 12-20 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
-| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |
-| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | = | Updated over time (beta) | ○ | 12-14 |
-| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | = | Updated over time (beta) | ○ | 12-14 |
-| `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes on concrete practices, AI as a sounding board and more | = | Updated over time (beta) | ○ | 12-14 |
+| `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | ≠ | Updated over time (beta) | ○ | 12-16 |
+| `ai-kabeuchi-en.html` | An AI Sounding Board for Research — The Blind Men and the Elephant: Layer One-Sided Theories to See the Whole | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `ai-kabeuchi-self-en.html` | An AI Sounding Board for Self-Analysis: Use the AI's Ordinary Reading as a Sample | ≠ | Updated over time (beta) | ○ | 12-14 |
+| `shelf-ai-collab-en.html` | Ways of Collaborating with AI: A Collection of Notes from the project of building a theory of project design | ≠ | Updated over time (beta) | ○ | 12-20 |

@@ -414,7 +414,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.038",
+   "version": "1.039",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
@@ -521,7 +521,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.034",
+   "version": "1.035",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -549,7 +549,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.055",
+   "version": "1.056",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -572,7 +572,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab-en.html",
    "path": "pd/ai-collab/shelf-ai-collab-en.html",
-   "title": "Ways of Collaborating with AI: A Collection of Notes on concrete practices, AI as a sounding board and more | Project Design",
+   "title": "Ways of Collaborating with AI: A Collection of Notes from the project of building a theory of project design | Project Design",
    "lang": "en",
    "knowledgeType": "map",
    "knowledgePlace": "src",
@@ -590,14 +590,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
    "path": "pd/ai-collab/shelf-ai-collab.html",
-   "title": "AI協働のやり方 ノート集：AI 壁打ちほか、具体的なやり方を一本ずつ書いたノートの目次 | プロジェクトデザイン",
+   "title": "AI協働のやり方 ノート集：プロジェクトデザイン論を作るプロジェクトで、AI と協働した記録 | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "map",
    "knowledgePlace": "src",
    "authorship": "claude-request",
    "ditaType": "pdGuideMap",
    "status": "beta",
-   "version": "1.022",
+   "version": "1.023",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -1115,7 +1115,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.047",
+   "version": "1.048",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],

@@ -108,3 +108,5 @@ ks/index.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	題・og:tit
 as/index.html	2026-12-16	-	ade33b84351393a23646d362b40c5b715daadd00	題・og:title・twitter:title に副題「人は、何で世界を切り取っているのか」を足し、転送の雛形と表の題もそろえた
 pd/reader/psyche-asis.html	2026-12-20	1.263	b039af24a1fb12f12ccadbc3aa21d8c87ad41535	読み手をフレームワークに一つ足したい人に絞り、説明文の頭と広がりの一文・keywords・llms を直した
 pd/reader/psyche-asis-en.html	2026-12-20	-	b039af24a1fb12f12ccadbc3aa21d8c87ad41535	日本語版と同じ向きに、説明文の頭と広がりの一文・keywords を直した
+pd/ai-collab/shelf-ai-collab.html	2026-12-20	1.023	c8a509779243b3b49ea29563e04f6240b1ecb4aa	題の副題・説明文・og・JSON-LD・機械向けの要約・llms を、プロジェクトデザイン論を作る一つのプロジェクトでの AI 協働の記録として読める形に直した
+pd/ai-collab/shelf-ai-collab-en.html	2026-12-20	-	c8a509779243b3b49ea29563e04f6240b1ecb4aa	Same as the Japanese page: title subtitle, description, og, JSON-LD, machine summary and llms now present the notes as records of one project
