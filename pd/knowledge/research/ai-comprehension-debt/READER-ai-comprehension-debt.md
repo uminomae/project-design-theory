@@ -2,7 +2,7 @@
 
 
 
-<!--分類「AI 協働のやり方」のノート（カテゴリ 全体の進め方・事例・2026-12-19）。AI 10X のノートの 2・3 章から、理解負債の持ち方を分けて詳しくした。事実は、公開のノート「AI の弱点を使い、コアは自分で書く」と「AI ハーネス」と、読み物「昔から積もった理解負債は、AI で清算されるのか」から取り、新しい事実は足さない。3 章の頭の診断の話は、2026-12-19 の対話から AI 10X のノートの元の 2・3 章に書いたものを移した。本人の言葉のカードは decisions.md の「出すと決めた本人の言葉」の「AI と 42 日の事例のノート」の行。地の文の「と pjdhiro は見ています」の見方は、2026-12-19 の対話で本人が記事に入れるよう頼んだもので、本人がこの文のまま読者に出してよいとした（2026-12-20）。初めて読者に出すかは pjdhiro が決める--><!--出どころ:発言 2026-12-19-->
+<!--分類「AI 協働のやり方」のノート（カテゴリ 全体の進め方・2026-12-19。12-20 に事例を外した）。AI 10X のノートの 2・3 章から、理解負債の持ち方を分けて詳しくした。事実は、公開のノート「AI の弱点を使い、コアは自分で書く」と「AI ハーネス」と、読み物「昔から積もった理解負債は、AI で清算されるのか」から取り、新しい事実は足さない。3 章の頭の診断の話は、2026-12-19 の対話から AI 10X のノートの元の 2・3 章に書いたものを移した。本人の言葉のカードは decisions.md の「出すと決めた本人の言葉」の「AI と 42 日の事例のノート」の行。地の文の「と pjdhiro は見ています」の見方は、2026-12-19 の対話で本人が記事に入れるよう頼んだもので、本人がこの文のまま読者に出してよいとした（2026-12-20）。初めて読者に出すかは pjdhiro が決める--><!--出どころ:発言 2026-12-19-->
 
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方を、Claude がまとめ、AI と作るこのサイトで、作る速さに理解が追いつかない差（理解負債）をどう持っているかを紹介しています。</p>
@@ -201,7 +201,7 @@ AI は矛と盾の両方だ、と pjdhiro は見ています。AI は負債を�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">昔から積もった理解負債は、AI で清算されるのか</span><span class="reader-linkcard__sub">理解負債の語と形を、歴史と心からたどる読み物。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-10x-2027.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI ハーネス：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る</span><span class="reader-linkcard__sub">AI を導く決まりと仕組みを、理解負債を返す力として見た事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働状況のテスト：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る</span><span class="reader-linkcard__sub">AI を導く決まりと仕組みを、理解負債を返す力として見た事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</span><span class="reader-linkcard__sub">コアと周辺の分け方と、記録の数で見た AI と人の分かれ方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
@@ -227,4 +227,4 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 - [昔から積もった理解負債は、AI で清算されるのか](../reader/comprehension-debt.html)
 - [AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から](ai-42days-2.html)
-- [AI ハーネス：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る](ai-10x-2027.html)
+- [AI 協働状況のテスト：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る](ai-10x-2027.html)

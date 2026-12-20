@@ -609,28 +609,28 @@ PAGES = [
         "flow",
     ),
     (
-        # AI と 42 日の事例 1／3（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-18）。日本語だけ
+        # AI と 42 日の事例 1／3（分類「AI 協働のやり方」のノート・カテゴリ ログ・工事中・2026-12-18）。日本語だけ
         ROOT / "knowledge/research/ai-42days/READER-ai-42days-1.md",
         ROOT / "scripts/reader-ai-42days-1-template.html",
         ROOT / "ai-collab/ai-42days-1.html",
         "flow",
     ),
     (
-        # AI と 42 日の事例 2／3（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-18）。日本語だけ
+        # AI と 42 日の事例 2／3（分類「AI 協働のやり方」のノート・カテゴリ 全体の進め方・工事中・2026-12-18）。日本語だけ
         ROOT / "knowledge/research/ai-42days/READER-ai-42days-2.md",
         ROOT / "scripts/reader-ai-42days-2-template.html",
         ROOT / "ai-collab/ai-42days-2.html",
         "flow",
     ),
     (
-        # AI と 42 日の事例 3／3（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-18）。日本語だけ
+        # AI と 42 日の事例 3／3（分類「AI 協働のやり方」のノート・カテゴリ テスト・工事中・2026-12-18）。日本語だけ
         ROOT / "knowledge/research/ai-42days/READER-ai-42days-3.md",
         ROOT / "scripts/reader-ai-42days-3-template.html",
         ROOT / "ai-collab/ai-42days-3.html",
         "flow",
     ),
     (
-        # AI 10X の予想を読んで、この repo の先を空想する（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-19）。日本語だけ
+        # AI 10X の予想を読んで、この repo の先を空想する（分類「AI 協働のやり方」のノート・カテゴリ テスト・工事中・2026-12-19）。日本語だけ
         ROOT / "knowledge/research/ai-10x-2027/READER-ai-10x-2027.md",
         ROOT / "scripts/reader-ai-10x-2027-template.html",
         ROOT / "ai-collab/ai-10x-2027.html",

@@ -17,9 +17,9 @@
       "en": "Log"
     },
     {
-      "id": "case",
-      "ja": "事例",
-      "en": "Case study"
+      "id": "test",
+      "ja": "テスト",
+      "en": "Test"
     }
   ],
   "articles": [
