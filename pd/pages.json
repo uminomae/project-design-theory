@@ -3016,7 +3016,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.035",
+   "version": "1.036",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -3039,11 +3039,11 @@
    "adapts": {
     "hub": "人間関係のスキル",
     "members": [
-     "社会的知能・情動知能の研究",
+     "社会的知能の研究",
+     "情動知能の研究",
      "CASEL・OECD の技能の枠組み",
      "集団の知能の研究",
-     "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html",
-     "https://uminomae.github.io/project-design-theory/reader/soft-skills.html"
+     "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
     ]
    }
   },
@@ -3057,7 +3057,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.049",
+   "version": "1.050",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
@@ -7040,7 +7040,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"
