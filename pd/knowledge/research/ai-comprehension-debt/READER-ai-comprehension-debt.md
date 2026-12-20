@@ -201,7 +201,7 @@ AI は矛と盾の両方だ、と pjdhiro は見ています。AI は負債を�
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">昔から積もった理解負債は、AI で清算されるのか</span><span class="reader-linkcard__sub">理解負債の語と形を、歴史と心からたどる読み物。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-10x-2027.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働状況のテスト：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る</span><span class="reader-linkcard__sub">AI を導く決まりと仕組みを、理解負債を返す力として見た事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす</span><span class="reader-linkcard__sub">AI を導く決まりと仕組みを、理解負債を返す力として見た事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く</span><span class="reader-linkcard__sub">コアと周辺の分け方と、記録の数で見た AI と人の分かれ方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
@@ -227,4 +227,4 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 
 - [昔から積もった理解負債は、AI で清算されるのか](../reader/comprehension-debt.html)
 - [AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く](ai-42days-2.html)
-- [AI 協働状況のテスト：Gil の 2027 年の見立てに照らして、一人と AI の repo を見る](ai-10x-2027.html)
+- [AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす](ai-10x-2027.html)
