@@ -1600,6 +1600,20 @@ PAGES = [
         "flow",
     ),
     (
+        # 信号とは（工事中・骨組みだけ）。情報処理とはが受けるもの（身体の中を流れ、信号のように扱えるもの全部）を定義する概念ページ（2026-12-20）
+        ROOT / "knowledge/research/signal/READER-signal.md",
+        ROOT / "scripts/reader-signal-template.html",
+        ROOT / "reader/signal.html",
+        "flow",
+    ),
+    (
+        # 記号情報処理とは（工事中・骨組みだけ）。広い意味の情報処理のうち、記号の面を主に見た側面を定義する概念ページ。感情処理とはと対（2026-12-20）
+        ROOT / "knowledge/research/symbolic-processing/READER-symbolic-processing.md",
+        ROOT / "scripts/reader-symbolic-processing-template.html",
+        ROOT / "reader/symbolic-processing.html",
+        "flow",
+    ),
+    (
         # 情報処理のデザインパターン（工事中・骨組みだけ）。情報処理の型を、記号の面から三つの読み方を同じ重さで並べて解説する読み物（2026-12-10）。
         # 章は型ごと（仮）。HOME は能力とはの棚の思考とはの隣に置く（能力とはの並びにも）
         ROOT / "knowledge/research/information-processing-patterns/READER-information-processing-patterns.md",
