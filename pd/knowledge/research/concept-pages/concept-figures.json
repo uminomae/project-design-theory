@@ -2272,6 +2272,27 @@
       "zoom_title": "思考・心理・身体知が分けられないところのクラス図"
     },
     {
+      "id": "interpersonal-abilities-uml",
+      "page": "interpersonal-abilities",
+      "anchor": "READER-interpersonal-abilities.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-interpersonal-abilities.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-interpersonal-abilities.svg",
+      "alt": "«interface» 人間関係のスキルの図。操作は三つ：何として見たか・主な名前・測り方で残った問い。頭の知能の一つとして：社会的知能・感情を読んで使う知能として：情動知能・学校と職場で、技能として名付けられた・一人の力から、集まりの性質への四つの見方が、点線と白い三角で、この約束を満たす。",
+      "caption": "人間関係のスキルの約束と、それを満たす四つの見方（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "四つの見方の図"
+    },
+    {
       "id": "julia-potential-definition",
       "page": "julia-potential",
       "anchor": "READER-julia-potential.md の冒頭の「今の答え」のすぐ後（第一部の PART の前）",
@@ -2354,27 +2375,6 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "知能のクラス図"
-    },
-    {
-      "id": "interpersonal-abilities-definition",
-      "page": "interpersonal-abilities",
-      "anchor": "READER-interpersonal-abilities.md の冒頭の「今の答え」のすぐ後（注意の段の前）",
-      "purpose": "人と関わる力を一つのクラスとして、研究の見方の並びを一枚で見せる",
-      "prompt": null,
-      "inputs": [
-        "READER-interpersonal-abilities.md の UML の印（<!--UML:…-->）"
-      ],
-      "status": "live",
-      "image": "../assets/img/concept-interpersonal-abilities-definition.svg",
-      "alt": "人と関わる力のクラス。性質は 研究のされ方：少なくとも四つの見方で研究されてきた・掴み方：一人の中に閉じた量としては掴みきれずに残っているように見える «視点の論理»。下位の組 {incomplete, overlapping}「見方」に、頭の知能の一つ・感情を読む知能・技能や性格の特性・集まりの性質。ソフトスキル・非認知能力・心理的安全性・共感・メタ認知への関連の線と、制約 {四つの見方を、研究者が立てた分け方と読まない}。",
-      "caption": "人と関わる力を一つのクラスとして見る（ページの印から描いた図）",
-      "reading": null,
-      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
-      "updated": "2026-12-19",
-      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
-      "inline": true,
-      "from_uml": true,
-      "zoom_title": "人と関わる力のクラス図"
     },
     {
       "id": "ldd-unconscious-definition",
