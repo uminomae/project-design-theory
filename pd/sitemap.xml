@@ -139,6 +139,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/project-word-misreadings.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/psyche-asis-en.html</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
@@ -164,6 +169,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/susumekata.html</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
@@ -176,6 +186,16 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/wef-2027-skills-en.html</loc>
     <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html</loc>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -759,11 +779,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/project-word-misreadings.html</loc>
-    <lastmod>2026-12-19</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/project.html</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.5</priority>
@@ -919,11 +934,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/stages-defense.html</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.5</priority>
@@ -1015,16 +1025,6 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/wef-2027-skills.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.5</priority>
   </url>

@@ -1,6 +1,6 @@
 # プロジェクトデザインとは
 
-<!-- 工事中（2026-12-19）。reader/what-is-project-design.html に組み立てる（noindex）。読者に出すかは pjdhiro が決める。種類は自作ライブラリ（own-lib）。概論（susumekata）の「プロジェクトデザインとは」の章・補足・段階の表と、「このサイトの、どこに何があるか」の見方と事例を、言葉を変えずに移した（設計書 §8.3 の組み直しの手順・初めの例）。 -->
+<!-- 工事中（2026-12-19）。reader/what-is-project-design.html に組み立てる（2026-12-20 に noindex を外した）。読者に出すかは pjdhiro が決める。種類は自作ライブラリ（own-lib）。概論（susumekata）の「プロジェクトデザインとは」の章・補足・段階の表と、「このサイトの、どこに何があるか」の見方と事例を、言葉を変えずに移した（設計書 §8.3 の組み直しの手順・初めの例）。 -->
 
 <div class="reader-lead glow-card" id="pjd-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方を、Claude がまとめ、プロジェクトデザインという営みを解説しています。</p>

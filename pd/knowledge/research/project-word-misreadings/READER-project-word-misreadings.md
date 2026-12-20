@@ -1,6 +1,6 @@
 # プロジェクトの語は、どこで取り違えられるか
 
-<!-- 工事中（2026-12-19）。reader/project-word-misreadings.html に組み立てる（noindex）。種類はテストコード（test）。概論（susumekata）の畳み「定義の違いは、語ごとにどこにあるか」を言葉を変えずに移した。 -->
+<!-- 工事中（2026-12-19）。reader/project-word-misreadings.html に組み立てる（2026-12-20 に noindex を外した）。種類はテストコード（test）。概論（susumekata）の畳み「定義の違いは、語ごとにどこにあるか」を言葉を変えずに移した。 -->
 
 <div class="reader-lead glow-card" id="pwm-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が定義を調べ、プロジェクトに関わる六つの語に論者ごとの定義を当てて、二つの受け取り方とずれる所を並べています。</p>

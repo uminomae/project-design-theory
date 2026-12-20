@@ -1,6 +1,6 @@
 # クック＝グロイターの段階の記述
 
-<!-- 工事中（2026-12-19）。reader/stage-descriptions.html に組み立てる（noindex）。種類は外部ライブラリ（ext-lib）。「心の状態で言葉はどう誤解されるのか」の章「段階の特徴」を、言葉を変えずに移した（設計書 §8.3 の組み直しの手順・二枚目）。正本は mind-state-words.json の items と features で、<!--STAGE-FEATURES--> が組む。 -->
+<!-- 工事中（2026-12-19）。reader/stage-descriptions.html に組み立てる（2026-12-20 に noindex を外した）。種類は外部ライブラリ（ext-lib）。「心の状態で言葉はどう誤解されるのか」の章「段階の特徴」を、言葉を変えずに移した（設計書 §8.3 の組み直しの手順・二枚目）。正本は mind-state-words.json の items と features で、<!--STAGE-FEATURES--> が組む。 -->
 
 <div class="reader-lead glow-card" id="sd-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の依頼で Claude が、クック＝グロイターの 2013 年の論文から段階の記述を選び、段階ごと・面ごとに番号と見出しを付けて並べています。</p>

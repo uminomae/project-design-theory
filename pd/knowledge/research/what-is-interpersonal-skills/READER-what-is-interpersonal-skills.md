@@ -1,6 +1,6 @@
 # 人間関係のスキルとは
 
-<!-- 工事中（2026-12-20 に組み直した）。reader/what-is-interpersonal-skills.html に組み立てる（noindex）。種類は標準ライブラリ（std-lib）。目次「人間関係のスキルのガイド」から呼ばれる語の解説。研究の並びは interpersonal-abilities（アダプタ。外の定義を人間関係のスキルにつなぐ「人と関わる力は、どう研究されてきたか」）に置き、ここからはほかの言い方として一行とリンクで呼ぶ。 -->
+<!-- 工事中（2026-12-20 に組み直した）。reader/what-is-interpersonal-skills.html に組み立てる（2026-12-20 に noindex を外した）。種類は標準ライブラリ（std-lib）。目次「人間関係のスキルのガイド」から呼ばれる語の解説。研究の並びは interpersonal-abilities（アダプタ。外の定義を人間関係のスキルにつなぐ「人と関わる力は、どう研究されてきたか」）に置き、ここからはほかの言い方として一行とリンクで呼ぶ。 -->
 
 <div class="reader-lead glow-card" id="iw-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude がほかのページと出典をたどって答え、人間関係のスキルという概念を解説しています。</p>
