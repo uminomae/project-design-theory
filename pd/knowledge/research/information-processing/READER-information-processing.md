@@ -114,7 +114,7 @@
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-<a id="ip-site"></a>概念ページ「[感情処理とは](emotional-processing.html#ep-two)」の節「記号情報処理と、並んで動く」は、コミュニケーションを記号情報処理と感情処理に分けています。そこに引いた流れ図の左の列や、HOME の概要でいう情報処理は、このページの二つの側面で見ると、記号情報処理の側面に当たります。図の語は、描かれたときのままにしています。左の列の流れは「[記号情報処理とは](symbolic-processing.html#sp-definition)」にあります。
+<a id="ip-site"></a>概念ページ「[感情処理とは](emotional-processing.html#ep-two)」の節「記号情報処理と、並んで動く」は、コミュニケーションを記号情報処理と感情処理に分けています。そこに引いた流れ図の左の列と、HOME の概要でいう記号情報処理は、このページの二つの側面のうち、記号情報処理の側面に当たります。左の列の流れは「[記号情報処理とは](symbolic-processing.html#sp-definition)」にあります。
 
 情報処理の型は、読み物「[情報処理のデザインパターン](information-processing-patterns.html)」で並べます。
 
