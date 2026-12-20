@@ -173,6 +173,7 @@
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/signal.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
     "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
     "https://uminomae.github.io/project-design-theory/reader/site-dita.html",
@@ -2588,7 +2589,7 @@
    "authorship": "claude-request",
    "ditaType": "glossgroup",
    "status": "draft",
-   "version": "1.028",
+   "version": "1.029",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -2641,6 +2642,7 @@
     "https://uminomae.github.io/project-design-theory/reader/self-realization.html",
     "https://uminomae.github.io/project-design-theory/reader/shadow.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/signal.html",
     "https://uminomae.github.io/project-design-theory/reader/soft-skills.html",
     "https://uminomae.github.io/project-design-theory/reader/thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/three-axes.html",
@@ -2893,7 +2895,7 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -2904,7 +2906,8 @@
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
     "https://uminomae.github.io/project-design-theory/reader/information-processing-patterns.html",
-    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/signal.html"
    ]
   },
   {
@@ -5845,6 +5848,28 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/signal.html",
+   "path": "pd/reader/signal.html",
+   "title": "信号とは | Project Design",
+   "lang": "ja",
+   "knowledgeType": "std-lib",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "pdTerm",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/",
+    "https://uminomae.github.io/project-design-theory/reader/glossary.html"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/cs/",
+    "https://uminomae.github.io/project-design-theory/reader/emotional-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/information-processing.html",
+    "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html"
+   ]
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
    "path": "pd/reader/site-architecture.html",
    "title": "このサイトのページの種類 | Project Design",
@@ -6067,6 +6092,7 @@
     "https://uminomae.github.io/project-design-theory/reader/shelf-self.html",
     "https://uminomae.github.io/project-design-theory/reader/shelf-translations.html",
     "https://uminomae.github.io/project-design-theory/reader/shikan.html",
+    "https://uminomae.github.io/project-design-theory/reader/signal.html",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html",
     "https://uminomae.github.io/project-design-theory/reader/site-c4.html",
     "https://uminomae.github.io/project-design-theory/reader/site-evaluation.html",

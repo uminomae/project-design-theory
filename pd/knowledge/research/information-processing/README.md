@@ -1,6 +1,6 @@
 # 情報処理とは
 
-正本は `READER-information-processing.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-information-processing-template.html`）→ `pd/reader/information-processing.html`。工事中（noindex・`creativeWorkStatus: Draft`）で、骨組みだけ。副題は「感情処理と並んで動く、記号の処理系」。HOME は能力とはの棚の思考とはの隣に置く（能力とはの並びにも）。
+正本は `READER-information-processing.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-information-processing-template.html`）→ `pd/reader/information-processing.html`。工事中（noindex・`creativeWorkStatus: Draft`）で、骨組みだけ。副題は「記号情報処理と感情処理を側面に持つ、信号の処理」（2026-12-20 に、信号を広い意味で使い、記号情報処理と感情処理を二つの側面の枠とする向きに合わせて改めた）。HOME は能力とはの棚の思考とはの隣に置く（能力とはの並びにも）。
 
 ## 起点
 
