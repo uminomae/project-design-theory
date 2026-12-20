@@ -793,6 +793,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 頭の能力の、まだ測られていない所（工事中・noindex）。目次「頭脳の能力とされてきたもの」から分けた部品（2026-12-20）
+        ROOT / "knowledge/research/unmeasured-abilities/READER-unmeasured-abilities.md",
+        ROOT / "scripts/reader-unmeasured-abilities-template.html",
+        ROOT / "reader/unmeasured-abilities.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/susumekata/READER-susumekata.md",
         ROOT / "scripts/reader-susumekata-template.html",
         ROOT / "reader/susumekata.html",

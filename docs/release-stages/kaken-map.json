@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 230,
-  "mapped_pages": 132,
+  "pages": 231,
+  "mapped_pages": 133,
   "sho": 296,
   "touched": 44,
   "chu": 66,
@@ -583,6 +583,7 @@
         "mind-state-words",
         "self-stage-circle",
         "intelligence-structure",
+        "unmeasured-abilities",
         "unsupported-ability-models",
         "creative-thinking",
         "developmental-stages",
@@ -636,6 +637,7 @@
         "breath-filter",
         "executive-functions",
         "intelligence-structure",
+        "unmeasured-abilities",
         "unsupported-ability-models",
         "decision-making",
         "no-road-ahead",
@@ -2502,6 +2504,7 @@
   "clausius-bewegende-kraft-der-warme-ja": "クラウジウス「熱の動力について」（1850）を、日本語で読む",
   "executive-functions": "能力とは：実行機能と作業記憶",
   "intelligence-structure": "知能とは",
+  "unmeasured-abilities": "頭の能力の、まだ測られていない所",
   "unsupported-ability-models": "能力とは：広く知られたが、測定で残らなかった分け方",
   "creative-thinking": "創造的思考とは",
   "hypothesis-thinking": "仮説思考とは",
