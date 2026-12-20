@@ -3110,6 +3110,111 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "葛藤のクラス図"
+    },
+    {
+      "id": "emotional-contagion-definition",
+      "page": "emotional-contagion",
+      "anchor": "READER-emotional-contagion.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "感情処理の段の語「情動伝染」が何を指すかを、一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-emotional-contagion.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-emotional-contagion-definition.svg",
+      "alt": "情動伝染のクラス図（ページの印から描いた図）。感情処理（入力の段）につながる。",
+      "caption": "情動伝染を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-21",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "情動伝染のクラス図"
+    },
+    {
+      "id": "value-definition",
+      "page": "value",
+      "anchor": "READER-value.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "感情処理の段の語「価値」が何を指すかを、一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-value.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-value-definition.svg",
+      "alt": "価値のクラス図（ページの印から描いた図）。感情処理（処理の段）につながる。",
+      "caption": "価値を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-21",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "価値のクラス図"
+    },
+    {
+      "id": "acceptance-definition",
+      "page": "acceptance",
+      "anchor": "READER-acceptance.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "感情処理の段の語「受容」が何を指すかを、一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-acceptance.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-acceptance-definition.svg",
+      "alt": "受容のクラス図（ページの印から描いた図）。感情処理（処理の段）につながる。",
+      "caption": "受容を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-21",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "受容のクラス図"
+    },
+    {
+      "id": "interpretation-definition",
+      "page": "interpretation",
+      "anchor": "READER-interpretation.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "感情処理の段の語「解釈」が何を指すかを、一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-interpretation.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-interpretation-definition.svg",
+      "alt": "解釈のクラス図（ページの印から描いた図）。感情処理（出力の段）につながる。",
+      "caption": "解釈を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-21",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "解釈のクラス図"
+    },
+    {
+      "id": "compassion-definition",
+      "page": "compassion",
+      "anchor": "READER-compassion.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "感情処理の段の語「慈悲」が何を指すかを、一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-compassion.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-compassion-definition.svg",
+      "alt": "慈悲のクラス図（ページの印から描いた図）。感情処理（出力の段）につながる。",
+      "caption": "慈悲を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-21",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "慈悲のクラス図"
     }
   ]
 }

@@ -260,7 +260,12 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/about.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/acceptance.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -336,6 +341,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html</loc>
     <lastmod>2026-12-19</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/compassion.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -434,13 +444,18 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/emotional-contagion.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/emotional-processing.html</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/empathy.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -495,7 +510,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/glossary.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -575,7 +590,12 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/interpretation.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -820,7 +840,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/self-other-boundary.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -850,7 +870,7 @@
   </url>
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/shelf-mind.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1021,6 +1041,11 @@
   <url>
     <loc>https://uminomae.github.io/project-design-theory/reader/unsupported-ability-models.html</loc>
     <lastmod>2026-12-19</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://uminomae.github.io/project-design-theory/reader/value.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

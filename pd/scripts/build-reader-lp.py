@@ -1615,6 +1615,41 @@ PAGES = [
         "flow",
     ),
     (
+        # 情動伝染とは（工事中）。感情処理とはの入力の段の語を定義する概念ページ（2026-12-21）
+        ROOT / "knowledge/research/emotional-contagion/READER-emotional-contagion.md",
+        ROOT / "scripts/reader-emotional-contagion-template.html",
+        ROOT / "reader/emotional-contagion.html",
+        "flow",
+    ),
+    (
+        # 価値とは（工事中）。感情処理とはの処理の段の語を定義する概念ページ（2026-12-21）
+        ROOT / "knowledge/research/value/READER-value.md",
+        ROOT / "scripts/reader-value-template.html",
+        ROOT / "reader/value.html",
+        "flow",
+    ),
+    (
+        # 受容とは（工事中）。感情処理とはの処理の段の語を定義する概念ページ（2026-12-21）
+        ROOT / "knowledge/research/acceptance/READER-acceptance.md",
+        ROOT / "scripts/reader-acceptance-template.html",
+        ROOT / "reader/acceptance.html",
+        "flow",
+    ),
+    (
+        # 解釈とは（工事中）。感情処理とはの出力の段の語を定義する概念ページ（2026-12-21）
+        ROOT / "knowledge/research/interpretation/READER-interpretation.md",
+        ROOT / "scripts/reader-interpretation-template.html",
+        ROOT / "reader/interpretation.html",
+        "flow",
+    ),
+    (
+        # 慈悲とは（工事中）。感情処理とはの出力の段の語を定義する概念ページ（2026-12-21）
+        ROOT / "knowledge/research/compassion/READER-compassion.md",
+        ROOT / "scripts/reader-compassion-template.html",
+        ROOT / "reader/compassion.html",
+        "flow",
+    ),
+    (
         # 記号情報処理とは（工事中・骨組みだけ）。広い意味の情報処理のうち、記号の面を主に見た側面を定義する概念ページ。感情処理とはと対（2026-12-20）
         ROOT / "knowledge/research/symbolic-processing/READER-symbolic-processing.md",
         ROOT / "scripts/reader-symbolic-processing-template.html",

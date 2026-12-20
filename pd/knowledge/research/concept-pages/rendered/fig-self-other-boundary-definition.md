@@ -5,7 +5,7 @@
 - クラス：「自他境界」
 - 性質（属性）：「中身」「分けられない状態」「置かれる段」「育ち」「分ける動き」「相手の安心」
 - つながり（関連）：「情動伝染」「共感」
-- 区別するもの：「感情メタ認知」「personal boundaries」
+- 区別するもの：「メタ認知」「personal boundaries」
 - 制約：「心理学で一つに決まった用語と読まない」「分けることを、離れることと読まない」「図の相手の安心を、愛着の型と読まない」
 - 下位の組（言い方）：「自他の区別」「自己の分化」「心理的境界（pjdhiro）」
 - 読み取り元：ページに置いた class の印
@@ -40,9 +40,12 @@
 <rect class="uml-link__hit" x="341.0" y="465" width="518" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="353.0" y="499" font-size="19" text-anchor="start" fill="#0f172a">相手の安心：安心溶解・侵入溶解・分離不安・自立的安心</text>
 </a>
+<a class="uml-link" href="emotional-contagion.html" aria-label="情動伝染のページへ"><title>情動伝染のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">情動伝染</text>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">情動伝染</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">重なると共感や価値判断が起きる</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="270,73.0 335.0,124" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="empathy.html" aria-label="共感のページへ"><title>共感のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -51,9 +54,12 @@
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,165.0 335.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="metacognition.html" aria-label="メタ認知のページへ"><title>メタ認知のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">感情メタ認知</text>
-<text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">«区別» 自分の心の中を見分ける</text>
+<text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">メタ認知</text>
+<text x="145" y="276" font-size="11" text-anchor="middle" fill="#334155">«区別» 感情に向けたメタ認知の段。自分の心の中を見分ける</text>
+<path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
 <polyline points="335.0,257.0 270,257.0" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="8 6"/><path d="M286.0,249.0 L270,257.0 L286.0,265.0" fill="none" stroke="#334155" stroke-width="2"/>
 <rect x="20" y="316" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="145" y="344" font-size="20" text-anchor="middle" fill="#0f172a">personal boundaries</text>

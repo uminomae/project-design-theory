@@ -42,6 +42,9 @@
   "ai-collab/ai-comprehension-debt.html": [
    "operations"
   ],
+  "reader/acceptance.html": [
+   "class"
+  ],
   "reader/agile.html": [
    "class"
   ],
@@ -82,6 +85,9 @@
    "class"
   ],
   "reader/cognitive-surrender.html": [
+   "class"
+  ],
+  "reader/compassion.html": [
    "class"
   ],
   "reader/comprehension-debt-term.html": [
@@ -133,6 +139,9 @@
    "class"
   ],
   "reader/emotion.html": [
+   "class"
+  ],
+  "reader/emotional-contagion.html": [
    "class"
   ],
   "reader/emotional-processing.html": [
@@ -212,6 +221,9 @@
   ],
   "reader/interpersonal-abilities.html": [
    "interface"
+  ],
+  "reader/interpretation.html": [
+   "class"
   ],
   "reader/intrinsic-motivation-misreadings.html": [
    "interface"
@@ -445,6 +457,9 @@
    "class"
   ],
   "reader/uml.html": [
+   "class"
+  ],
+  "reader/value.html": [
    "class"
   ],
   "reader/via-vulnerability.html": [
