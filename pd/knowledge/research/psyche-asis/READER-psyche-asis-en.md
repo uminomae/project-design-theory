@@ -79,7 +79,7 @@ Laying the five views from the figure above on the circle of <a href="self-stage
 </details>
 
 <div class="reader-lead" id="pa-aim"><span class="reader-lead__label">Scope</span>
-<p><strong>In other fields:</strong> this is a way of analyzing the current state where people are involved. It can be added to the frameworks consultants use, such as SWOT and 3C, which look at the business and the market, as one more that looks at the current state of the minds of the people involved.<!--出どころ:付箋 i20261220051644582--> It corresponds to what project management calls interpersonal skills (PMBOK Guide, 7th edition, 2.2.4.4) (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese),<!--出どころ:decisions 2026-12-12--> and it is pjdhiro's way of empathizing, in the sense of empathy in design thinking (<a href="empathy.html">What Is Empathy</a>, in Japanese).<!--出どころ:decisions 2026-12-12--></p>
+<p><strong>In other fields:</strong> this is a way of analyzing the current state where people are involved. It can be added to the frameworks consultants use, such as SWOT and 3C (company, customers, competitors), which look at the business and the market, as one more that looks at the current state of the minds of the people involved.<!--出どころ:付箋 i20261220051644582--> It corresponds to what project management calls interpersonal skills (PMBOK Guide, 7th edition, 2.2.4.4) (<a href="interpersonal-skills.html">Interpersonal Skills</a>, in Japanese),<!--出どころ:decisions 2026-12-12--> and it is pjdhiro's way of empathizing, in the sense of empathy in design thinking (<a href="empathy.html">What Is Empathy</a>, in Japanese).<!--出どころ:decisions 2026-12-12--></p>
 <p><strong>In this site's theory:</strong> pjdhiro sees this method as Love-driven communication. pjdhiro also sees it as development in the sense of self-renewal, as organizational development with others, and as the Edge stage of creation (<a href="love-driven-dev-en.html">What I Want to Call Love-Driven Development</a>; <a href="../cs/">What Is Creation</a>, in Japanese).<!--出どころ:付箋 i20261212040447hpy--> Even the symbols and information we think we handle with our heads may be flowing on an emotion called trust (<a href="knowledge-trust.html">What Is Trust in Knowledge</a>, in Japanese).<!--出どころ:decisions 2026-12-11--></p>
 </div>
 
@@ -343,6 +343,7 @@ The full version of this page, with more on the ninja books and clinical researc
 - In dealings with people, when you cannot yet tell what state the other person's mind or your own is in, while it is already being felt and already happening (the caution at the top)
 - When you want to look closely, without diagnosing or judging, at what is happening between the observer and the other, rather than to decide what is right
 - When it works like stepping on the brake against going too far. It does not suit being used as a tool to quickly satisfy status or honor (the chapter on aim and cautions)
+- When you analyze the current state with frameworks that look at the business and the market, such as SWOT and 3C, and want to add one that looks at the current state of the minds of the people involved (the scope at the top). Even then, do not fill in the people involved with personality types; answer in the three forms under "What to return"<!--出どころ:付箋 i20261220051644582-->
 
 ### Do not fold it into one
 
