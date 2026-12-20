@@ -5,7 +5,7 @@
 - クラス：「情報処理」
 - 性質（属性）：「受けるもの」「すること」「信号の例」「別の呼び名」
 - つながり（関連）：「信号」「情報処理のデザインパターン」
-- 制約：「二つを、切り離して読まない」「二つは大まかな枠で、収まらない所が出る」
+- 制約：「情報の量を、意味の量と読まない」「二つを、切り離して読まない」「二つは大まかな枠で、収まらない所が出る」
 - 下位の組（主に見る面）：「記号情報処理」「感情処理」
 - 満たす約束（«interface»）：「創造の5段階」「段階の受け取られ方」
 - 読み取り元：ページに置いた class の印
@@ -16,8 +16,8 @@
 <p class="fig-title"><b>情報処理のクラス図</b> <a class="info-i" href="#fig-information-processing-definition-props" aria-label="情報処理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-information-processing-definition" data-zoom data-zoom-title="情報処理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="情報処理のクラス図。性質は四つ：信号（身体の中を流れ、信号のように扱えるもの全部）を受ける。解き、ほかの形に変えて渡す。信号の例は神経伝達物質・ホルモン・神経の働き・視覚や聴覚の信号。別の呼び名は信号処理。主に見る面で分けた下位は、記号情報処理と感情処理。信号（受けるもの）と、情報処理のデザインパターン（情報処理の型を並べる読み物）につながる。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は、二つを切り離して読まないことと、二つは大まかな枠で、収まらない所が出ること。">
-<rect width="1200" height="680" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 712" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="情報処理のクラス図。性質は四つ：信号（身体の中を流れ、信号のように扱えるもの全部）を受ける。解き、ほかの形に変えて渡す。信号の例は神経伝達物質・ホルモン・神経の働き・視覚や聴覚の信号。別の呼び名は信号処理。主に見る面で分けた下位は、記号情報処理と感情処理。信号（受けるもの）と、情報処理のデザインパターン（情報処理の型を並べる読み物）につながる。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は、二つを切り離して読まないことと、二つは大まかな枠で、収まらない所が出ること。">
+<rect width="1200" height="712" fill="#ffffff"/>
 <rect x="300.0" y="110" width="600" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">情報処理</text>
 <rect x="300.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -83,10 +83,11 @@
 <rect x="615.0" y="482" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="735.0" y="517" font-size="17" text-anchor="middle" fill="#0f172a">感情処理</text>
 </a>
-<rect x="20" y="572" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="606" font-size="17" text-anchor="start" fill="#0f172a">{二つを、切り離して読まない}</text>
-<text x="36" y="638" font-size="17" text-anchor="start" fill="#0f172a">{二つは大まかな枠で、収まらない所が出る}</text>
-<polyline points="900.0,392 1192,392 1192,616.0 1180,616.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="20" y="572" width="1160" height="120" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="606" font-size="17" text-anchor="start" fill="#0f172a">{情報の量を、意味の量と読まない}</text>
+<text x="36" y="638" font-size="17" text-anchor="start" fill="#0f172a">{二つを、切り離して読まない}</text>
+<text x="36" y="670" font-size="17" text-anchor="start" fill="#0f172a">{二つは大まかな枠で、収まらない所が出る}</text>
+<polyline points="900.0,392 1192,392 1192,632.0 1180,632.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>情報処理を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
