@@ -126,6 +126,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 同じ設計の §5 の順 2、やり方のページ「入力を整える」（2026-12-21）。
+        # 章を 1 章ずつ移す。元のページの前に作る（<!--MOVED-ANCHORS--> の表）
+        ROOT / "knowledge/research/love-driven-dev/READER-ldd-input.md",
+        ROOT / "scripts/reader-ldd-input-template.html",
+        ROOT / "reader/ldd-input.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/love-driven-dev/READER-love-driven-dev.md",
         ROOT / "scripts/reader-love-driven-dev-template.html",
         ROOT / "reader/love-driven-dev.html",
