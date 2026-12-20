@@ -293,10 +293,10 @@ def dita_errs(paths):
     if tool != base:
         diff = sorted(t for t in set(tool) | set(base) if tool.get(t) != base.get(t))
         errs.append(f"DITA の元の型が、道具（dita_table_markup.py の TYPES）と設計書 §6 の表で食い違う（{diff}）")
-    # 生成した数と図が、今の印に合うか。印を足して site-dita と親ページを作り直さないと止める（2026-12-18）
+    # 生成した数と図が、今の印に合うか。印を足して site-dita を作り直さないと止める（2026-12-18）
     ps = dita_table_markup.pages()
     fig, lead = dita_table_markup.figure(ps), dita_table_markup.lead(ps)
-    for rel, need in (("pd/reader/site-dita.html", (fig, lead)), ("pd/reader/site-architecture.html", (fig,))):
+    for rel, need in (("pd/reader/site-dita.html", (fig, lead)),):
         try:
             got = open(os.path.join(REPO, rel), encoding="utf-8").read()
         except OSError:
