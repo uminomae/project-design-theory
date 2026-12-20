@@ -92,7 +92,7 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 
 ### プロジェクトデザインとは
 - URL: https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html
-- One-line: What is project design? A concept page that sets project design as envisioning, designing and, while proceeding, reworking both the shape of a project and its way of proceeding. It lays out what is designed, why the way of proceeding is designed too, how it differs from project management (PMI's tailoring), where it sits among academic fields, how the term 「プロジェクトデザイン」 is used (JICA's PDM, the European Commission, Kanazawa Institute of Technology, P2M, ISO 21502), this site's view (nesting, three viewpoints, Kegan) with cases, and how it tends to be received at each developmental stage.
+- One-line: What is project design? The term 「プロジェクトデザイン」 (project design) is used in international cooperation (JICA's Project Design Matrix), university courses (Kanazawa Institute of Technology), and project management standards (P2M, ISO 21502). This concept page lays these uses out with sources and places pjdhiro's provisional definition among them: the work of envisioning, designing and, while proceeding, remaking both the shape of a project and its way of proceeding itself.
 - Status: updated over time (beta). Written by Claude; pjdhiro's views are quoted and marked.
 
 ### プロジェクトの語は、どこで取り違えられるか

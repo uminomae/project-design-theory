@@ -6,7 +6,7 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/",
    "path": "pd/index.html",
-   "title": "プロジェクトデザインとは — 進め方そのものを構想し、設計する探索ノートと素朴体験論 | pjdhiro",
+   "title": "プロジェクトデザイン — 進め方そのものを構想し、設計する探索ノートと素朴体験論 | pjdhiro",
    "lang": "ja",
    "knowledgeType": "map",
    "knowledgePlace": "src",
@@ -7163,14 +7163,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html",
    "path": "pd/reader/what-is-project-design.html",
-   "title": "プロジェクトデザインとは | Project Design",
+   "title": "プロジェクトデザインとは — 語の使われ方と、一つの定義 | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
