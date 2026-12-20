@@ -3544,14 +3544,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
    "path": "pd/reader/ldd-concept.html",
-   "title": "Love駆動開発とは | プロジェクトデザイン",
+   "title": "Love駆動開発とは — 何を駆動源と見て、何を指す名前か | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "own-lib",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
-   "status": "draft",
-   "version": "1.001",
+   "status": "beta",
+   "version": "1.002",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
@@ -3560,16 +3560,13 @@
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/ks/",
     "https://uminomae.github.io/project-design-theory/reader/business-words.html",
-    "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
-    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/gravity-love.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-creation.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html",
     "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
-    "https://uminomae.github.io/project-design-theory/reader/susumekata.html",
-    "https://uminomae.github.io/project-design-theory/reader/trust.html"
+    "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ]
   },
   {
@@ -3996,7 +3993,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdInquiry",
    "status": "beta",
-   "version": "1.403",
+   "version": "1.404",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/cs/",

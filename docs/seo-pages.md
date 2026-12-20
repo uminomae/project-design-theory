@@ -66,6 +66,7 @@
 | 事業の言葉は、どこで誤解されるか `pd/reader/business-words.html`（英語版 `business-words-en.html`） | 検索に出す。12-16 に独立のページとして扱うと決めた（pjdhiro が判断のページで選んだ。主題が独り立ちするページ）。パンくずはサイト › このページ。題と、説明文の「第七部の章を分けたページ」の言い方はそのまま |
 | 欠損駆動思考 `ks/index.html`・意識とは `as/index.html` | 検索に出す。12-16 に題へ副題を足した（pjdhiro が判断のページで選んだ）：「欠損駆動思考 — 記号の上では 0 と出るところで、人は何を感じているのか \| pjdhiro」「意識とは — 人は、何で世界を切り取っているのか \| pjdhiro」。og:title・twitter:title・`redirects/redirect-map.tsv` と転送の雛形もそろえた |
 | プロジェクトデザインとは `pd/reader/what-is-project-design.html` | 検索に出す。12-20 に「プロジェクトデザインとは」で着く先にした（pjdhiro が判断のページで選んだ。HOME の題の頭から「とは」を外し、HOME の FAQ の二つの答えからこのページを指す）。題は「プロジェクトデザインとは — 語の使われ方と、一つの定義 \| プロジェクトデザイン」（見える h1 は「プロジェクトデザインとは」のまま）。説明文は、問い → 語の使われ方（PDM・大学の科目・PM の標準）→ pjdhiro の今のところの定義を一つとして置く、の順。og・twitter（description を足した）・JSON-LD・機械向けの要約・llms の一行を同じ文にそろえた。DefinedTerm に description（定義の文と帰属）と alternateName「Project Design」、Article に contributor（pjdhiro・定義を立てた人）。sameAs は、外に同じ語の項目が無いので置かない（Wikipedia の日英にも記事が無い。12-20） |
+| Love駆動開発とは `pd/reader/ldd-concept.html` | 検索に出す。12-21 に工事中から随時更新中にした（pjdhiro が決めた。狙う語は「Love駆動開発」）。読み物「Love駆動開発と呼びたいもの β」から語の定義に関わる章を移して作った概念ページで、「Love駆動開発とは」で着く先。題は「Love駆動開発とは — 何を駆動源と見て、何を指す名前か \| プロジェクトデザイン」（見える h1 は「Love駆動開発とは」のまま）。説明文は、問い → 今のところの答え（駆動源を Love と呼びたいものと置く・手順の形をとらない）→ ページが見ること、の順で、og・twitter・JSON-LD・機械向けの要約・llms の二つをそろえた。DefinedTerm に description（一旦の定義の文）と alternateName「Love-Driven Development」、Article に contributor（pjdhiro）。パンくずは読み物の子のまま。読み物の DefinedTerm の url をこのページにし、読み物の hasPart に足した。英語版はまだ無い |
 | このサイトについて `pd/reader/about.html` | 工事中で noindex のまま（12-13。道案内で、検索から着く先としては中身が薄いため。上の三つから辿れる） |
 | 原典の台帳 `cs/sources.html` | noindex。入口から素のリンクがある。canonical・description は無い |
 
@@ -118,3 +119,4 @@
 | 2026-12-20 | AI 協働のノート `pd/ai-collab/ai-10x-2027.html` の題を「AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす」にした（工事中・noindex のまま）。Google トレンド（日本・過去 12 か月）で、Claude Code が大きく、AI 2027 は中ほどで関連語は学会と決算、AI ハーネス・ハーネスエンジニアリング・AI 協働・Elad Gil はほぼ 0。本文に出る Claude Code を題に入れると pjdhiro が選んだ。 |
 | 2026-12-20 | 題を直した AI 協働のノート 4 本（AI 協働状況のテスト・AI 協働 42 日の三本）の og:image の題の字を、新しい題に描き直した。図は前のまま。alt も新しい題にした |
 | 2026-12-20 | AI 協働のノート「AI 協働状況のテスト」`pd/ai-collab/ai-10x-2027.html` を随時更新中（ベータ版）にして検索に出した（pjdhiro が決めた）。noindex を外し、帯の状態・JSON-LD・llms の二つ・雛形のコメントをそろえ、説明文を冒頭に問いの形にして本文の今の答えに合わせた |
+| 2026-12-21 | Love駆動開発とは（`pd/reader/ldd-concept.html`）を随時更新中（ベータ版）にして検索に出した（pjdhiro が決めた。狙う語は「Love駆動開発」）。noindex を外し、題に副題を足し、説明文を冒頭に問いの形にして、帯の状態・JSON-LD（Published・DefinedTerm の定義と別名）・llms の二つをそろえた。読み物の DefinedTerm の url と hasPart からこのページを指す。§3 に行を足した |

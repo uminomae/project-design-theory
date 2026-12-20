@@ -112,3 +112,4 @@ pd/ai-collab/shelf-ai-collab.html	2026-12-20	1.023	c8a509779243b3b49ea29563e04f6
 pd/ai-collab/shelf-ai-collab-en.html	2026-12-20	-	c8a509779243b3b49ea29563e04f6240b1ecb4aa	Same as the Japanese page: title subtitle, description, og, JSON-LD, machine summary and llms now present the notes as records of one project
 pd/reader/what-is-project-design.html	2026-12-20	1.004	a206e2f75694b965ce5040f5c36be53ed269447f	題に副題「語の使われ方と、一つの定義」、説明文を問い・使われ方・pjdhiro の今のところの定義の順に、DefinedTerm に description と alternateName、contributor、twitter:description を足した
 pd/index.html	2026-12-20	-	a206e2f75694b965ce5040f5c36be53ed269447f	題の頭から「とは」を外し（着地は概念ページ）、FAQ の二つの答えから概念ページを指した
+pd/reader/ldd-concept.html	2026-12-21	1.002	b43079b363e1ea7e575402068de72563769f59cc	noindex を外して検索に出し、題・説明文・og・twitter・JSON-LD・llms を「Love駆動開発」で着く概念ページとしてそろえた
