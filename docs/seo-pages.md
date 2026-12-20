@@ -116,3 +116,4 @@
 | 2026-12-19 | AI 協働のノート「AI と理解負債」に、題と小さな図（自分で書いて返すコアの円を、借りたままの周辺の点線の円が雲のように囲む）の og:image `pd/assets/ogp/ai-comprehension-debt.png` を置き、twitter:card を summary_large_image にした（工事中・noindex のまま） |
 | 2026-12-20 | AI 協働のノート `pd/ai-collab/ai-10x-2027.html` の題を「AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす」にした（工事中・noindex のまま）。Google トレンド（日本・過去 12 か月）で、Claude Code が大きく、AI 2027 は中ほどで関連語は学会と決算、AI ハーネス・ハーネスエンジニアリング・AI 協働・Elad Gil はほぼ 0。本文に出る Claude Code を題に入れると pjdhiro が選んだ。 |
 | 2026-12-20 | 題を直した AI 協働のノート 4 本（AI 協働状況のテスト・AI 協働 42 日の三本）の og:image の題の字を、新しい題に描き直した。図は前のまま。alt も新しい題にした |
+| 2026-12-20 | AI 協働のノート「AI 協働状況のテスト」`pd/ai-collab/ai-10x-2027.html` を随時更新中（ベータ版）にして検索に出した（pjdhiro が決めた）。noindex を外し、帯の状態・JSON-LD・llms の二つ・雛形のコメントをそろえ、説明文を冒頭に問いの形にして本文の今の答えに合わせた |

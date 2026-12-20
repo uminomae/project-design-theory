@@ -5,14 +5,14 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 分類「AI 協働のやり方」のノート（カテゴリ テスト・2026-12-19。12-20 に事例から移した）。工事中のあいだは noindex で、sitemap・llms に置かない。英語版は無い。初めて読者に出すかは pjdhiro が決める
+  - 分類「AI 協働のやり方」のノート（カテゴリ テスト・2026-12-19。12-20 に事例から移した）。検索に出す（随時更新中・ベータ版・2026-12-20 に pjdhiro が出すと決めた）。英語版は無い。llms.txt・llms-full.txt・sitemap に入れる
   - やり方の紹介のページ（docs/rules/structure.md）。申し送りの正本は knowledge/research/method-pages/llm-handover.json
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす」のページです（工事中）。AI と作るこのサイトの repo を導く決まりと仕組み（ハーネス）を、Elad Gil の 2027 年の AI の見立てに照らしたテスト。理解負債を返す力は、判断の台帳・ずれの集め方・決まりを仕組みに変える流れなど、六つの仕組みでできている。
+この文書は「AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす」のページです（随時更新中・ベータ版）。Elad Gil が 2027 年に来ると書いたことは、Claude Code と組む一人の repo で、どこまでもう動いているか。投稿の節の順に照らしたテスト。評価・作業の柵・AI が読む入口は小さな形で動いているが、群れと呼ぶほどの自動化はまだ無い。
   本人の言葉は「pjdhiro の言葉：」のカードで引用（決めの台帳で出すと決めた言葉）。ほかの文は Claude。
   文責は Claude。
   ============================================================================
@@ -36,8 +36,7 @@
     <!-- やり方の紹介のページの目印（docs/rules/structure.md の「やり方の紹介のページ」）。概要のすぐ後に「LLM への申し送り事項」の入れ物が組まれる。中身は knowledge/research/method-pages/llm-handover.json -->
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
-    <meta name="pd-page-status" content="draft">
-    <meta name="robots" content="noindex">
+    <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="proc">
     <meta name="pd-ai-collab-categories" content="test">
     <meta name="pd-dita-type" content="pdPractice">
@@ -48,9 +47,9 @@
     <link rel="alternate" hreflang="ja" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html">
     <link rel="alternate" hreflang="x-default" href="https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="description" content="AI と作るこのサイトの repo を導く決まりと仕組み（ハーネス）を、Elad Gil の 2027 年の AI の見立てに照らしたテスト。理解負債を返す力は、判断の台帳・ずれの集め方・決まりを仕組みに変える流れなど、六つの仕組みでできている。">
+    <meta name="description" content="Elad Gil が 2027 年に来ると書いたことは、Claude Code と組む一人の repo で、どこまでもう動いているか。投稿の節の順に照らしたテスト。評価・作業の柵・AI が読む入口は小さな形で動いているが、群れと呼ぶほどの自動化はまだ無い。">
     <meta property="og:title" content="AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす">
-    <meta property="og:description" content="AI と作るこのサイトの repo を導く決まりと仕組み（ハーネス）を、Elad Gil の 2027 年の AI の見立てに照らしたテスト。理解負債を返す力は、判断の台帳・ずれの集め方・決まりを仕組みに変える流れなど、六つの仕組みでできている。">
+    <meta property="og:description" content="Elad Gil が 2027 年に来ると書いたことは、Claude Code と組む一人の repo で、どこまでもう動いているか。投稿の節の順に照らしたテスト。評価・作業の柵・AI が読む入口は小さな形で動いているが、群れと呼ぶほどの自動化はまだ無い。">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html">
     <meta property="og:site_name" content="Project Design - pjdhiro">
@@ -61,7 +60,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす">
     <meta name="twitter:image" content="https://uminomae.github.io/project-design-theory/assets/ogp/ai-10x-2027.png">
-    <meta name="twitter:description" content="AI と作るこのサイトの repo を導く決まりと仕組み（ハーネス）を、Elad Gil の 2027 年の AI の見立てに照らしたテスト。理解負債を返す力は、判断の台帳・ずれの集め方・決まりを仕組みに変える流れなど、六つの仕組みでできている。">
+    <meta name="twitter:description" content="Elad Gil が 2027 年に来ると書いたことは、Claude Code と組む一人の repo で、どこまでもう動いているか。投稿の節の順に照らしたテスト。評価・作業の柵・AI が読む入口は小さな形で動いているが、群れと呼ぶほどの自動化はまだ無い。">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-19">
     <meta property="article:modified_time" content="<!--UPDATED-->">
@@ -78,14 +77,14 @@
         {
           "@type": "Article",
           "headline": "AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす",
-          "description": "AI と作るこのサイトの repo を導く決まりと仕組み（ハーネス）を、Elad Gil の 2027 年の AI の見立てに照らしたテスト。理解負債を返す力は、判断の台帳・ずれの集め方・決まりを仕組みに変える流れなど、六つの仕組みでできている。",
+          "description": "Elad Gil が 2027 年に来ると書いたことは、Claude Code と組む一人の repo で、どこまでもう動いているか。投稿の節の順に照らしたテスト。評価・作業の柵・AI が読む入口は小さな形で動いているが、群れと呼ぶほどの自動化はまだ無い。",
           "keywords": "AI 協働, 理解負債, Elad Gil, AI 10X, ハーネス, エージェントの統治, Claude, プロジェクトデザイン",
           "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html",
           "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/ai-collab/ai-10x-2027.html",
           "inLanguage": "ja",
           "datePublished": "2026-12-19",
           "dateModified": "<!--UPDATED-->",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "AI 協働"}, {"@type": "Thing", "name": "プロジェクトデザイン"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
           "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。引用した見方の言葉"},
@@ -103,7 +102,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす」のページです（工事中）。AI と作るこのサイトの repo を導く決まりと仕組み（ハーネス）を、Elad Gil の 2027 年の AI の見立てに照らしたテスト。理解負債を返す力は、判断の台帳・ずれの集め方・決まりを仕組みに変える流れなど、六つの仕組みでできている。</p>
+        <p>これは「AI 協働状況のテスト：Claude Code と一人の repo を、Gil の 2027 年の見立てに照らす」のページです（随時更新中・ベータ版）。Elad Gil が 2027 年に来ると書いたことは、Claude Code と組む一人の repo で、どこまでもう動いているか。投稿の節の順に照らしたテスト。評価・作業の柵・AI が読む入口は小さな形で動いているが、群れと呼ぶほどの自動化はまだ無い。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">

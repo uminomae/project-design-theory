@@ -630,7 +630,7 @@ PAGES = [
         "flow",
     ),
     (
-        # AI 10X の予想を読んで、この repo の先を空想する（分類「AI 協働のやり方」のノート・カテゴリ テスト・工事中・2026-12-19）。日本語だけ
+        # AI 協働状況のテスト（分類「AI 協働のやり方」のノート・カテゴリ テスト・随時更新中・2026-12-19。12-20 に検索に出した）。日本語だけ
         ROOT / "knowledge/research/ai-10x-2027/READER-ai-10x-2027.md",
         ROOT / "scripts/reader-ai-10x-2027-template.html",
         ROOT / "ai-collab/ai-10x-2027.html",
