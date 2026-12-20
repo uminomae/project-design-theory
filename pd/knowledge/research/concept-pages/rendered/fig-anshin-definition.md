@@ -42,7 +42,7 @@
 <path transform="translate(250 104) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,125.0 401.5,144.0" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="160" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="182" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <text x="145" y="202" font-size="14" text-anchor="middle" fill="#334155">観る私の先の安定の感覚</text>

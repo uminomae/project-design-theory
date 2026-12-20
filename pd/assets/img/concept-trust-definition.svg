@@ -20,7 +20,7 @@
 <rect class="uml-link__hit" x="360.0" y="374.0" width="480" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="372.0" y="408.0" font-size="19" text-anchor="start" fill="#0f172a">依存との区別：ただ頼ることとは分けて書かれる</text>
 </a>
-<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="40" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="62" font-size="18" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <text x="145" y="82" font-size="14" text-anchor="middle" fill="#334155">生存と並ぶ、もう一つの信号</text>

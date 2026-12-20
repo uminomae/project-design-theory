@@ -44,7 +44,7 @@
 <rect class="uml-link__hit" x="306.0" y="409" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="318.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">言葉の位置：言葉や記号は、場の渦を指す一面の切り取り</text>
 </a>
-<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <text x="145" y="92" font-size="13" text-anchor="middle" fill="#334155">元の読み物。第二部の章を分けたページ</text>

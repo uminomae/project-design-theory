@@ -39,7 +39,7 @@
 <text x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">美駆動思考</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">美の感覚が向かう先を決める</text>
 <polyline points="270,73.0 382.5,124" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">何でないかで語る・引き寄せる力</text>

@@ -33,7 +33,7 @@
 <polyline points="600,190 600.0,106.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,90 L608.0,106.0 L592.0,106.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="616" y="138" font-size="16" text-anchor="start" fill="#334155">重力のはたらきを、すり鉢のようなく</text>
 <text x="616" y="158" font-size="16" text-anchor="start" fill="#334155">ぼみとして描いた絵</text>
-<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">見えない駆動源を考えるのに借りる</text>

@@ -38,7 +38,7 @@
 <rect class="uml-link__hit" x="398.0" y="353" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="410.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">天台の三つ：漸次止観・不定止観・円頓止観</text>
 </a>
-<a class="uml-link" href="love-driven-dev.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
+<a class="uml-link" href="ldd-concept.html" aria-label="Love駆動開発のページへ"><title>Love駆動開発のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">Love駆動開発</text>
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">修行の一つめの側に置く</text>

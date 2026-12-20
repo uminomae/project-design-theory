@@ -237,6 +237,9 @@
   "reader/kousou.html": [
    "class"
   ],
+  "reader/ldd-concept.html": [
+   "class"
+  ],
   "reader/ldd-creation-en.html": [
    "class"
   ],
@@ -272,12 +275,6 @@
   ],
   "reader/loss-first.html": [
    "operations"
-  ],
-  "reader/love-driven-dev-en.html": [
-   "class"
-  ],
-  "reader/love-driven-dev.html": [
-   "class"
   ],
   "reader/love-history.html": [
    "class"
