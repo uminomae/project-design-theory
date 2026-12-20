@@ -1674,6 +1674,14 @@ PAGES = [
         "flow",
     ),
     (
+        # 人の情報処理とは（仮の名・工事中）。外の語（認知・情動と感情・神経の信号・内受容感覚）を、信号と情報処理の概念に読み替える概念ページ（2026-12-20・#278）。
+        # 名前が決まるまで HOME・llms.txt に入れない（sitemap.xml と用語集には、組み立てが noindex のページも入れる）
+        ROOT / "knowledge/research/human-information-processing/READER-human-information-processing.md",
+        ROOT / "scripts/reader-human-information-processing-template.html",
+        ROOT / "reader/human-information-processing.html",
+        "flow",
+    ),
+    (
         # 記号情報処理とは（工事中・骨組みだけ）。広い意味の情報処理のうち、記号の面を主に見た側面を定義する概念ページ。感情処理とはと対（2026-12-20）
         ROOT / "knowledge/research/symbolic-processing/READER-symbolic-processing.md",
         ROOT / "scripts/reader-symbolic-processing-template.html",

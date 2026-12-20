@@ -615,6 +615,27 @@
       "zoom_title": "記号情報処理のクラス図"
     },
     {
+      "id": "human-information-processing-definition",
+      "page": "human-information-processing",
+      "anchor": "READER-human-information-processing.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "人の情報処理（仮の名）のページが、何を、何の側から見るかを、一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-human-information-processing.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-human-information-processing-definition.svg",
+      "alt": "人の情報処理（仮の名）のクラス図。性質は二つ：人の側の情報処理を、外で語られてきた別々の語から見る。外の語は認知・情動と感情・神経の信号・内受容感覚。情報処理（外の語の側から見る）と信号（外の語を読み替える）につながる。制約は、外の語と同じ所を指すかで比べないことと、収まらない語は空きとして残すこと。",
+      "caption": "人の情報処理（仮の名）を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "人の情報処理（仮の名）のクラス図"
+    },
+    {
       "id": "emotional-processing-definition",
       "page": "emotional-processing",
       "anchor": "READER-emotional-processing.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
