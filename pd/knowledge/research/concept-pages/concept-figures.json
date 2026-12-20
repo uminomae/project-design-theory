@@ -2923,6 +2923,27 @@
       "zoom_title": "何が失われないかを先に伝えるときの図"
     },
     {
+      "id": "ai-comprehension-debt-uml",
+      "page": "ai-comprehension-debt",
+      "anchor": "READER-ai-comprehension-debt.md の UML の印の近く（ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-ai-comprehension-debt.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-ai-comprehension-debt.svg",
+      "alt": "理解負債の操作四つの図：借りとして見る・コアで返し周辺で借りる・元手と借りと返す力に組み直す・どこで借りが返されているか。右に頼るやり方のページ（AI の弱点を使いコアは自分で書く・AI ハーネス）、左に考え方のページ（理解負債とは・負債とは・昔から積もった理解負債・Love駆動開発）。",
+      "caption": "操作と、頼るやり方・考え方のページ（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_practice_marks.py（正本 md の印と表から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "理解負債の持ち方の図"
+    },
+    {
       "id": "stage-descriptions-definition",
       "page": "stage-descriptions",
       "anchor": "READER-stage-descriptions.md の冒頭の UML の印のすぐ後",

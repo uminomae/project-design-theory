@@ -114,7 +114,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-comprehension-debt/READER-ai-comprehension-debt.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI と理解負債：どこで借りて、どこで返すかを、全体で見る <span class="reader-version" data-reader-version="1.021" title="版。直すたびに 0.001 上がります">ver. 1.021</span></h1>
+                <h1>AI と理解負債：どこで借りて、どこで返すかを、全体で見る <span class="reader-version" data-reader-version="1.022" title="版。直すたびに 0.001 上がります">ver. 1.022</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：作る速さに理解が追いつかない差の持ち方</p>
             </header>
             <article class="reader-article prose-block">
@@ -141,6 +141,56 @@ AI と組んで速く作るとき、作る速さに理解が追いつかない�
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。負債の形での読み直しは、Claude の読みです。引用のカードが pjdhiro の言葉で、ほかの文は Claude が書いています。</p>
 
+<details id="fig-ai-comprehension-debt-uml-props" data-peek hidden><summary>理解負債の持ち方の図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）</li>
+<li>ページの種類（ナレッジタイプ）：やり方（proc）</li>
+<li>クラス：「理解負債」</li>
+<li>操作：「理解負債を、借りとして見る」「コアで返し、周辺で借りる」「元手・借り・返す力に、組み直す」「どこで、借りが返されているか」</li>
+<li>読み取り元：operations の印と、章・表</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>理解負債の持ち方の図</b> <a class="info-i" href="#fig-ai-comprehension-debt-uml-props" aria-label="理解負債の持ち方の図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-ai-comprehension-debt-uml" data-zoom data-zoom-title="理解負債の持ち方の図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 280" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="理解負債の操作四つの図：借りとして見る・コアで返し周辺で借りる・元手と借りと返す力に組み直す・どこで借りが返されているか。右に頼るやり方のページ（AI の弱点を使いコアは自分で書く・AI ハーネス）、左に考え方のページ（理解負債とは・負債とは・昔から積もった理解負債・Love駆動開発）。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="180" y="40" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）4 枚</text>
+<text x="1320" y="40" font-size="17" text-anchor="middle" fill="#64748b">«use»（やり方を書いたページ）2 枚</text>
+<rect x="30" y="80" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="103" font-size="15" fill="#0f172a">昔から積もった理解負債は、AI で</text>
+<rect x="30" y="120" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="143" font-size="15" fill="#0f172a">負債とは</text>
+<rect x="30" y="160" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="183" font-size="15" fill="#0f172a">理解負債とは</text>
+<rect x="30" y="200" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="40" y="223" font-size="15" fill="#0f172a">Love駆動開発と呼びたいもの</text>
+<rect x="1170" y="80" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="103" font-size="15" fill="#0f172a">AI の弱点を使い、コアは自分で書</text>
+<rect x="1170" y="120" width="300" height="34" rx="6" fill="#f8fafc" stroke="#2e3a6e" stroke-width="1.3"/>
+<text x="1180" y="143" font-size="15" fill="#0f172a">AI ハーネス</text>
+<path d="M570,156 C430,156 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,156 C430,156 470,177.0 330,177.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,156 C430,156 470,137.0 330,137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,200 C430,200 470,97.0 330,97.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M570,200 C430,200 470,217.0 330,217.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M930,200 C1070,200 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M570,244 C430,244 470,137.0 330,137.0" fill="none" stroke="#c2410c" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M930,244 C1070,244 1030,137.0 1160,137.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,132.0 L1170,137.0 L1156,142.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M930,288 C1070,288 1030,97.0 1160,97.0" fill="none" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 4"/><path d="M1156,92.0 L1170,97.0 L1156,102.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<rect x="570" y="80" width="360" height="236" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750.0" y="116" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">理解負債</text><line x1="570" y1="132" x2="930" y2="132" stroke="#334155" stroke-width="2"/>
+<text x="586" y="162" font-size="19" fill="#0f172a">理解負債を、借りとして見る()  <tspan fill="#94a3b8" font-size="15">問い 2</tspan></text>
+<text x="586" y="206" font-size="19" fill="#0f172a">コアで返し、周辺で借りる()  <tspan fill="#94a3b8" font-size="15">問い 3</tspan></text>
+<text x="586" y="250" font-size="16" fill="#0f172a">元手・借り・返す力に、組み直す()  <tspan fill="#94a3b8" font-size="15">問い 3</tspan></text>
+<text x="586" y="294" font-size="16" fill="#0f172a">どこで、借りが返されているか()  <tspan fill="#94a3b8" font-size="15">問い 2</tspan></text>
+</svg>
+<figcaption>操作と、頼るやり方・考え方のページ（表から描いた図）</figcaption>
+</figure>
+
 <details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一事例として読む：個人の repo と、少ない読者の場の一事例です。読者が多い場や、毎回同じ結果が要る業務にそのまま当てないでください。</li><li>比率に正解を置かない：どこまで借りるかは、人とプロジェクトごとの配分として扱ってください。</li><li>負債の形は読みとして読む：元手・借り・返す力の形での組み直しは、Claude の読みです。</li><li>本人の見方と Claude の説明を分ける：「と pjdhiro は見ています」の文が本人の見方で、ほかの文は Claude の説明です。</li><li>段階ごとの読みを一つに丸めない：節「<a href="#cd-stages">段階によって、このやり方はどう読まれるか</a>」の表は、発達の段階ごとの読まれ方と、その読みのまま使える所を並べています。どの読みも、そのまま使えるものとして置いています。一つの読みに寄せたり、正しい読みと誤りに分けたりしないでください。</li><li>いつ使うか・何を返すかは、巻末の節「<a href="#ks-ai">AI がこのページを使うとき</a>」にあります。</li></ul></details>
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="1-理解負債を借りとして見る" open><summary><h2 class="sec-h2">1　理解負債を、借りとして見る</h2></summary><div class="secbody">
@@ -157,6 +207,28 @@ AI と組んで速く作るとき、作る速さに理解が追いつかない�
 </div>
 
 <p>このノートでは、理解負債を借りとして見ます。問うのは、どこで借りて、どこで返すかです。</p>
+<p>この章ですることと、そのとき頼るページです。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>すること</th>
+<th>やり方を書いたページ</th>
+<th>考え方を書いたページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="すること">作ったものと理解の差に、理解負債と名を付ける</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="../reader/comprehension-debt-term.html">理解負債とは</a></td>
+</tr>
+<tr>
+<td data-label="すること">負債の二つの面（いつか返す・先へ進む）で見る</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="../reader/comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a>・<a href="../reader/debt.html">負債とは</a></td>
+</tr>
+</tbody>
+</table></div>
 </div></details><details class="sec" id="2-コアで返し周辺で借りる" open><summary><h2 class="sec-h2">2　コアで返し、周辺で借りる</h2></summary><div class="secbody">
 
 
@@ -183,6 +255,33 @@ AI と組んで速く作るとき、作る速さに理解が追いつかない�
 </a>
 </div>
 
+<p>この章ですることと、そのとき頼るページです。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>すること</th>
+<th>やり方を書いたページ</th>
+<th>考え方を書いたページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="すること">どの負債を負い、どれを返すかを全体で見る</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="../reader/comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a></td>
+</tr>
+<tr>
+<td data-label="すること">コアは自分で書いて返し、周辺は AI に任せて借りる</td>
+<td data-label="やり方を書いたページ"><a href="ai-42days-2.html">AI の弱点を使い、コアは自分で書く</a></td>
+<td data-label="考え方を書いたページ"><a href="../reader/love-driven-dev.html">Love駆動開発と呼びたいもの</a></td>
+</tr>
+<tr>
+<td data-label="すること">周辺は、ときどきのレビューでまとめて返す</td>
+<td data-label="やり方を書いたページ"><a href="ai-42days-2.html">AI の弱点を使い、コアは自分で書く</a></td>
+<td data-label="考え方を書いたページ">—</td>
+</tr>
+</tbody>
+</table></div>
 </div></details><details class="sec" id="3-元手借り返す力に組み直す" open><summary><h2 class="sec-h2">3　元手・借り・返す力に、組み直す</h2></summary><div class="secbody">
 
 
@@ -202,6 +301,33 @@ AI と組んで速く作るとき、作る速さに理解が追いつかない�
 </a>
 </div>
 
+<p>この章ですることと、そのとき頼るページです。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>すること</th>
+<th>やり方を書いたページ</th>
+<th>考え方を書いたページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="すること">元手・借り・返す力・返せない分に分けて見る</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ"><a href="../reader/debt.html">負債とは</a></td>
+</tr>
+<tr>
+<td data-label="すること">決まりと検査に移して、返す力を増やす</td>
+<td data-label="やり方を書いたページ"><a href="ai-10x-2027.html#ch-gov">AI ハーネス：統治の章</a></td>
+<td data-label="考え方を書いたページ">—</td>
+</tr>
+<tr>
+<td data-label="すること">返せない分は、工事中にするか、AI だけが読む層に置く</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ">—</td>
+</tr>
+</tbody>
+</table></div>
 </div></details><details class="sec" id="4-どこで借りが返されているか" open><summary><h2 class="sec-h2">4　どこで、借りが返されているか</h2></summary><div class="secbody">
 
 
@@ -212,6 +338,28 @@ AI と組んで速く作るとき、作る速さに理解が追いつかない�
 <details class="acc"><summary>注 — 表の読み方</summary><p>表は、元のノートの表から、ずれの割合が高い所と低い所を抜き出して並べ替えたものです。当たった記録とずれの数、ほかの所（駆動源・メタ・外部・環境）は、元のノートにあります。所の当て方とずれの数え方は Claude の読みで、数はおおよその形です。</p></details>
 
 <p>人が判定して返す所と、借りたまま進む所は、フローの所でも分かれている、と Claude は読んでいます。</p>
+<p>この章ですることと、そのとき頼るページです。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>すること</th>
+<th>やり方を書いたページ</th>
+<th>考え方を書いたページ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="すること">記録のずれを、フローの所に当てて数える</td>
+<td data-label="やり方を書いたページ"><a href="ai-42days-2.html">AI の弱点を使い、コアは自分で書く</a></td>
+<td data-label="考え方を書いたページ">—</td>
+</tr>
+<tr>
+<td data-label="すること">人が判定して返す所と、借りたまま進む所を分ける</td>
+<td data-label="やり方を書いたページ">—</td>
+<td data-label="考え方を書いたページ">—</td>
+</tr>
+</tbody>
+</table></div>
 </div></details><details class="sec" id="5-返す力は追いついているか" open><summary><h2 class="sec-h2">5　返す力は、追いついているか</h2></summary><div class="secbody">
 
 
@@ -233,62 +381,8 @@ AI と組んで速く作るとき、作る速さに理解が追いつかない�
 
 <div class="tablefit cols-3">
 
-<div class="tablewrap"><table>
-<thead>
-<tr>
-<th>段階</th>
-<th>どう読みそうか</th>
-<th>その読みで使える所</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-label="段階">衝動（2）</td>
-<td data-label="どう読みそうか">理解負債の語より、AI に任せれば速く作れる、という所を拾って読む</td>
-<td data-label="その読みで使える所">自分で書く所を一つだけ決めておくと、どこで借りているかに気づく入口になる</td>
-</tr>
-<tr>
-<td data-label="段階">自己保護（2/3）</td>
-<td data-label="どう読みそうか">分からない所を、人に見せずに済ませる工夫として読む</td>
-<td data-label="その読みで使える所">返せない分の置き場（3 章の表）を、自分の分からない所を自分で把握しておく台帳として使える</td>
-</tr>
-<tr>
-<td data-label="段階">順応（3）</td>
-<td data-label="どう読みそうか">決まりと検査に任せておけば安心できる型として読む</td>
-<td data-label="その読みで使える所">3 章の表の返す力を、チームの決まりや検査を見直す手がかりとして使える</td>
-</tr>
-<tr>
-<td data-label="段階">専門家（3/4）</td>
-<td data-label="どう読みそうか">負債やポートフォリオの語の当てはめ方と、4 章の数の数え方の粗さを見る</td>
-<td data-label="その読みで使える所">注の畳みから元のノートへたどれるので、数え方を自分の記録で確かめ直せる</td>
-</tr>
-<tr>
-<td data-label="段階">達成者（4）</td>
-<td data-label="どう読みそうか">速く作り続けるための、借りの配分の手順として読む</td>
-<td data-label="その読みで使える所">コアと周辺の分け方を、どこまで AI に任せるかを決める前の点検として使える</td>
-</tr>
-<tr>
-<td data-label="段階">多元（4/5）</td>
-<td data-label="どう読みそうか">どこまで借りるかに正解は無い、という所を、人ごとに違う配分の例として読む</td>
-<td data-label="その読みで使える所">このサイトの配分を、自分の場の配分と並べて見る一例として使える</td>
-</tr>
-<tr>
-<td data-label="段階">戦略家（5）</td>
-<td data-label="どう読みそうか">借り・返す力・ハーネスを、人と AI の仕組み全体を組む枠として読む</td>
-<td data-label="その読みで使える所">4 章の表のように、記録から人の判定が要る所を見つけ、決まりと検査に移す所を選ぶ地図として使える</td>
-</tr>
-<tr>
-<td data-label="段階">構成への気づき（5/6）</td>
-<td data-label="どう読みそうか">元手・借り・返す力も、お金の語で切った一つの切り口として読む</td>
-<td data-label="その読みで使える所">5 章の残る問いを、閉じずに抱えておく問いとして使える</td>
-</tr>
-<tr>
-<td data-label="段階">ユニティブ（6）</td>
-<td data-label="どう読みそうか">借りも返しも、人と AI が作る流れの一部として、そのまま受け取る</td>
-<td data-label="その読みで使える所">配分の良し悪しを決めずに、今どこで借りて、どこで返しているかを見守る見方として使える</td>
-</tr>
-</tbody>
-</table></div>
+<div class="tablewrap"><div class="tablewrap"><table><thead><tr><th>段階</th><th>どう読みそうか</th><th>その読みで使える所</th></tr></thead><tbody><tr><td data-label="段階">衝動（2）</td><td data-label="どう読みそうか">理解負債の語より、AI に任せれば速く作れる、という所を拾って読む</td><td data-label="その読みで使える所">自分で書く所を一つだけ決めておくと、どこで借りているかに気づく入口になる</td></tr><tr><td data-label="段階">自己保護（2/3）</td><td data-label="どう読みそうか">分からない所を、人に見せずに済ませる工夫として読む</td><td data-label="その読みで使える所">返せない分の置き場（3 章の表）を、自分の分からない所を自分で把握しておく台帳として使える</td></tr><tr><td data-label="段階">順応（3）</td><td data-label="どう読みそうか">決まりと検査に任せておけば安心できる型として読む</td><td data-label="その読みで使える所">3 章の表の返す力を、チームの決まりや検査を見直す手がかりとして使える</td></tr><tr><td data-label="段階">専門家（3/4）</td><td data-label="どう読みそうか">負債やポートフォリオの語の当てはめ方と、4 章の数の数え方の粗さを見る</td><td data-label="その読みで使える所">注の畳みから元のノートへたどれるので、数え方を自分の記録で確かめ直せる</td></tr><tr><td data-label="段階">達成者（4）</td><td data-label="どう読みそうか">速く作り続けるための、借りの配分の手順として読む</td><td data-label="その読みで使える所">コアと周辺の分け方を、どこまで AI に任せるかを決める前の点検として使える</td></tr><tr><td data-label="段階">多元（4/5）</td><td data-label="どう読みそうか">どこまで借りるかに正解は無い、という所を、人ごとに違う配分の例として読む</td><td data-label="その読みで使える所">このサイトの配分を、自分の場の配分と並べて見る一例として使える</td></tr><tr><td data-label="段階">戦略家（5）</td><td data-label="どう読みそうか">借り・返す力・ハーネスを、人と AI の仕組み全体を組む枠として読む</td><td data-label="その読みで使える所">4 章の表のように、記録から人の判定が要る所を見つけ、決まりと検査に移す所を選ぶ地図として使える</td></tr><tr><td data-label="段階">構成への気づき（5/6）</td><td data-label="どう読みそうか">元手・借り・返す力も、お金の語で切った一つの切り口として読む</td><td data-label="その読みで使える所">5 章の残る問いを、閉じずに抱えておく問いとして使える</td></tr><tr><td data-label="段階">ユニティブ（6）</td><td data-label="どう読みそうか">借りも返しも、人と AI が作る流れの一部として、そのまま受け取る</td><td data-label="その読みで使える所">配分の良し悪しを決めずに、今どこで借りて、どこで返しているかを見守る見方として使える</td></tr></tbody></table></div></div>
+
 </div>
 
 </div></details><details class="sec" id="ai-がこのページを使うとき" open><summary><h2 class="sec-h2">AI がこのページを使うとき</h2></summary><div class="secbody">
