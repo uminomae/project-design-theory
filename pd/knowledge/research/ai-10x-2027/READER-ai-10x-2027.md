@@ -188,11 +188,11 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 
 では、AI がシステム思考で推論するようになったら、人の側には何が残るのか。この repo は、二つの見方を置いています。
 
-一つは、情報処理と感情処理の分け方です。概論は、ガントチャートや WBS のような作業のつなぎ方を、情報処理の側に置いています。感情を受け止め、整理し、消化するくり返しは、感情処理の側に置き、二つは依存し合うと書いています。Claude の読みでは、AI の推論は、まず情報処理の側を引き受けるのかもしれません。
+一つは、記号情報処理と感情処理の分け方です。記号情報処理は、概論が情報処理と呼ぶ側で、入力・処理・出力をつなぎ、作業をプロセス図のようにつなぐ働きです。概論は、ガントチャートや WBS を、こちらの側に置いています。感情を受け止め、整理し、消化するくり返しは、感情処理の側に置き、二つは依存し合うと書いています。Claude の読みでは、AI の推論は、まず記号情報処理の側を引き受けるのかもしれません。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="../reader/susumekata.html#コミュニケーションという分からない概念">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の入口 — 概論：一方で、コミュニケーションという、よく分からない概念がある</span><span class="reader-linkcard__sub">教科書どおりにはいかない所に、情報処理と並ぶ感情処理を置く節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#コミュニケーションという分からない概念</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の入口 — 概論：一方で、コミュニケーションという、よく分からない概念がある</span><span class="reader-linkcard__sub">教科書どおりにはいかない所に、情報処理（記号情報処理）と並ぶ感情処理を置く節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#コミュニケーションという分からない概念</span></span>
 </a>
 </div>
 
