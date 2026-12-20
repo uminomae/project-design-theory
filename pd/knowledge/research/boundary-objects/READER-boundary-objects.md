@@ -14,6 +14,10 @@
 <!--OPEN-->
 
 **スターとグリーズマー**<br>立場の違う人どうしが一緒に働くとき、合意は、協働にも仕事をやり遂げることにも、欠かせないものではない、と書いています（1989 年、p.388）。いくつもの社会的な世界にまたがって住み、それぞれの世界が求める情報を満たすもので、使う側それぞれの事情と制約に合わせて変わるほど柔らかく、それでいて場所をまたいで同じものと分かるほど丈夫なものを、境界物と呼びました（p.393）。
+<!--UML:attr 合意 | 協働に欠かせないものではない-->
+<!--UML:attr 住む所 | いくつもの社会的な世界にまたがる-->
+<!--UML:attr 柔らかさ | 使う側の事情と制約に合わせて変わる-->
+<!--UML:attr 丈夫さ | 場所をまたいで同じものと分かる-->
 
 出典：Star, S. L., & Griesemer, J. R. (1989). [Institutional Ecology, ‘Translations’ and Boundary Objects: Amateurs and Professionals in Berkeley’s Museum of Vertebrate Zoology, 1907–39](https://doi.org/10.1177/030631289019003001). *Social Studies of Science*, 19(3), 387–420（本文で確認。pp.388, 393）。
 
