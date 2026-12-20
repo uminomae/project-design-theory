@@ -172,7 +172,7 @@ Gil は、二つの節で、計画とシステム思考の話をしています�
 
 二つの節は、システム思考とは何か、AI をどう当てるか、人が何を受け持つか、計画が外れることをどう扱うか、どう測るか、を書いていません。
 
-pjdhiro は、元記事の中で、この二つの節をいちばん重要と見ています。<!--出どころ:発言 2026-12-20--> この repo は、建築・計画・プロセス管理のような、システム思考の要る分野のやり方を書くつもりで作っている、とも見ています。<!--出どころ:発言 2026-12-20-->
+pjdhiro は、元記事の中で、この二つの節をいちばん重要と見ています。<!--出どころ:発言 2026-12-20--> この repo は、建築・計画・プロセス管理のような、システム思考の要る分野のやり方を書くつもりで作っている、とも見ています。<!--出どころ:発言 2026-12-20--> AI がシステム思考で推論できるようになったとき、人の側が何をするかを、この repo に書いているつもりだ、とも見ています。<!--出どころ:発言 2026-12-20-->
 
 では、そうした分野に、この repo はどう役立つのか。repo が書いている役立て方は、三つあります。
 
@@ -208,7 +208,33 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 </a>
 </div>
 
-ただ、外の人がこれらを使って計画を立て、うまくいったかの記録は、まだありません。役立つかは、この repo の中の一事例でしか確かめていません。
+では、AI がシステム思考で推論するようになったら、人の側には何が残るのか。repo が書いていることは、次のとおりです。
+
+一つは、情報処理と感情処理の分け方です。概論は、プロジェクトのコミュニケーションを、情報処理と感情処理に分けて書いています。作業をプロセス図のようにつなぐことや、ガントチャートや WBS は、情報処理の側に置いています。教科書が詳しく扱ってきたのもこちらだ、とも書いています。概念ページ「感情処理とは」は、感情処理を、感情を受け止め、整理し、消化する、くり返しの過程と書いています。二つは並んで動き、たがいに依存している、とも書いています。Claude の読みでは、Gil の言うシステム思考の推論は、まず情報処理の側を引き受けるのかもしれません。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/susumekata.html#コミュニケーションという分からない概念">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">プロジェクトデザイン論の入口 — 概論：一方で、コミュニケーションという、よく分からない概念がある</span><span class="reader-linkcard__sub">教科書どおりにはいかない所に、情報処理と並ぶ感情処理を置く節。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/susumekata.html#コミュニケーションという分からない概念</span></span>
+</a>
+</div>
+
+もう一つは、照らされたものを受け止める量です。概念ページ「AI の時代に、差になるスキルは何か」は、AI が、もっともらしい答えを作る量を引き受けると見ています。そのうえで、何を確かめに回すか、どこを問うか、崩れたものを手放して組み直すかは、人に残るかもしれない、と書いています。鍵になりそうなのは、自分の誤りを見なかったことにせず受け容れる量だ、という仮説です。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/capacity-after-ai.html#鍵は受容か">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の時代に、差になるスキルは何か：鍵は受容か</span><span class="reader-linkcard__sub">照らされた自分の誤りを受け容れる量が、人の差になるかもしれないという仮説。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/capacity-after-ai.html#鍵は受容か</span></span>
+</a>
+</div>
+
+Love駆動開発の読み物も、創造と、問いを立てることと、価値判断・意思決定を、AI の時代にとくに要ることと見ています。42 日の記録で判断が分かれた所が構想と設計だったことは、上の三つめのとおりです。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="../reader/love-driven-dev.html#overview">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発と呼びたいもの β：概要</span><span class="reader-linkcard__sub">創造・問いを立てること・価値判断と意思決定に資すると考えて追う、中心の読み物。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/love-driven-dev.html#overview</span></span>
+</a>
+</div>
+
+どれも、AI がシステム思考で推論できるようになった後を確かめたものではありません。今の AI と組んだ記録と、仮説です。ただ、外の人がこれらを使って計画を立て、うまくいったかの記録は、まだありません。役立つかは、この repo の中の一事例でしか確かめていません。
 
 元記事の項目を一つずつ、この repo の事例に当てると、次のようになります。結果は、事例がある・当たらない・測っていない、で書きます。
 
