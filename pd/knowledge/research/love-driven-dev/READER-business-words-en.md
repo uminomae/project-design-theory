@@ -1,5 +1,5 @@
 ---
-title: Where are the words of business misunderstood? — from What I Want to Call Love-Driven Development β
+title: Love-Driven Development: Where are the words of business misunderstood?
 issue: 付箋帳 i20261212192438z2i
 status: A chapter of Part 7 of the English Love-Driven Development page, split off without changing its content because the page was too long to load (2026-12-13). The three sections of the chapter (vision, the words of the mind, value creation) are the chapters of this page
 date: 2026-12-13

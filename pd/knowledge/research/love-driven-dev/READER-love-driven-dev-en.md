@@ -2444,7 +2444,7 @@ The body of this chapter has been moved to a separate page.
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-viewpoints-en.html#seen-from-education">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development seen from five viewpoints: Seen from education</span><span class="reader-linkcard__sub">Seen from education, computer science, philosophy, Zen and mathematics.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html#seen-from-education</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Seen from five viewpoints: Seen from education</span><span class="reader-linkcard__sub">Seen from education, computer science, philosophy, Zen and mathematics.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html#seen-from-education</span></span>
 </a>
 </div>
 
@@ -2461,7 +2461,7 @@ The body of this chapter has been moved to a separate page.
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-viewpoints-en.html#seen-from-computer-science">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development seen from five viewpoints: Seen from computer science</span><span class="reader-linkcard__sub">Seen from education, computer science, philosophy, Zen and mathematics.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html#seen-from-computer-science</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Seen from five viewpoints: Seen from computer science</span><span class="reader-linkcard__sub">Seen from education, computer science, philosophy, Zen and mathematics.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html#seen-from-computer-science</span></span>
 </a>
 </div>
 
@@ -2476,7 +2476,7 @@ The body of this chapter has been moved to a separate page.
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-viewpoints-en.html#seen-from-philosophy">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development seen from five viewpoints: Seen from philosophy</span><span class="reader-linkcard__sub">Seen from education, computer science, philosophy, Zen and mathematics.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html#seen-from-philosophy</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Seen from five viewpoints: Seen from philosophy</span><span class="reader-linkcard__sub">Seen from education, computer science, philosophy, Zen and mathematics.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html#seen-from-philosophy</span></span>
 </a>
 </div>
 
@@ -2491,7 +2491,7 @@ The body of this chapter has been moved to a separate page.
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-viewpoints-en.html#seen-from-zen">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development seen from five viewpoints: Seen from Zen</span><span class="reader-linkcard__sub">Seen from education, computer science, philosophy, Zen and mathematics.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html#seen-from-zen</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Seen from five viewpoints: Seen from Zen</span><span class="reader-linkcard__sub">Seen from education, computer science, philosophy, Zen and mathematics.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html#seen-from-zen</span></span>
 </a>
 </div>
 
@@ -2506,7 +2506,7 @@ The body of this chapter has been moved to a separate page.
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-viewpoints-en.html#seen-from-mathematics">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love-Driven Development seen from five viewpoints: Seen from mathematics</span><span class="reader-linkcard__sub">Seen from education, computer science, philosophy, Zen and mathematics.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html#seen-from-mathematics</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">Seen from five viewpoints: Seen from mathematics</span><span class="reader-linkcard__sub">Seen from education, computer science, philosophy, Zen and mathematics.</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints-en.html#seen-from-mathematics</span></span>
 </a>
 </div>
 

@@ -194,6 +194,8 @@ def check_titles() -> int:
             sep = ": " if p.name.endswith("-en.html") else "："
             # 題に副題（「 — 」の後ろ）を足したページは、副題の前の短い名でもよい（2026-12-16・ks・as の題）
             names = {name, re.split(r"\s+—\s+", name)[0]}
+            # Love駆動開発から分けたページは「Love駆動開発：〜」の題で、カードは「〜」の短い名でもよい（2026-12-21）
+            names |= {re.sub(r"^(Love駆動開発：|Love-Driven Development: )", "", n) for n in names}
             if not any(title.startswith(n + sep) and len(title) > len(n + sep) for n in names):
                 bad.append(f"{where}：題「{title}」→「{name}{sep}{head or '章名'}」の形に")
             if not url.endswith("#" + href.split("#", 1)[1]) and not url.endswith("#" + aid):

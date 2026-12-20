@@ -1,5 +1,5 @@
 ---
-title: What shape does creation take? — from What I Want to Call Love-Driven Development β
+title: Love-Driven Development: What shape does creation take?
 issue: 付箋帳 i20261212192438z2i
 status: chapter of Part 2 of the English Love-Driven Development page, moved without changing its content because the page was too long to load (2026-12-13)
 date: 2026-12-13

@@ -1625,7 +1625,7 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-viewpoints.html#教育の視点で見る">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発を、五つの視点で見る：教育の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#教育の視点で見る</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">五つの視点で見る：教育の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#教育の視点で見る</span></span>
 </a>
 </div>
 
@@ -1642,7 +1642,7 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-viewpoints.html#計算機科学の視点で見る">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発を、五つの視点で見る：計算機科学の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#計算機科学の視点で見る</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">五つの視点で見る：計算機科学の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#計算機科学の視点で見る</span></span>
 </a>
 </div>
 
@@ -1657,7 +1657,7 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-viewpoints.html#哲学の視点で見る">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発を、五つの視点で見る：哲学の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#哲学の視点で見る</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">五つの視点で見る：哲学の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#哲学の視点で見る</span></span>
 </a>
 </div>
 
@@ -1672,7 +1672,7 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-viewpoints.html#禅の視点で見る">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発を、五つの視点で見る：禅の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#禅の視点で見る</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">五つの視点で見る：禅の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#禅の視点で見る</span></span>
 </a>
 </div>
 
@@ -1687,7 +1687,7 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ldd-viewpoints.html#数学の視点で見る">
 <img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">Love駆動開発を、五つの視点で見る：数学の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#数学の視点で見る</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">五つの視点で見る：数学の視点で見る</span><span class="reader-linkcard__sub">教育・計算機科学・哲学・禅・数学の五つの視点から見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-viewpoints.html#数学の視点で見る</span></span>
 </a>
 </div>
 

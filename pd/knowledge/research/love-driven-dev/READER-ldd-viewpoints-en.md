@@ -1,5 +1,5 @@
 ---
-title: Love-Driven Development seen from five viewpoints — from What I Want to Call Love-Driven Development β
+title: Love-Driven Development: Seen from five viewpoints
 issue: 付箋帳 i20261212192438z2i
 status: chapters of Part 8 of the English Love-Driven Development page, moved without changing its content because the page was too long to load (2026-12-13)
 date: 2026-12-13
