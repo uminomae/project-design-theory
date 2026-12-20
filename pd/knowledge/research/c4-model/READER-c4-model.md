@@ -27,7 +27,7 @@
 <!--UML:attr 段の分け方 | system・container・component・code-->
 <!--UML:attr 描き方 | 段ごとに図を描く-->
 <!--UML:attr 記号 | 決まった記号を求めない-->
-<!--UML:general 設計の図の描き方 | ソフトウェアの設計を図にする方法-->
+<!--UML:individual 設計の図の描き方 | ソフトウェアの設計を図にする方法の一つ-->
 <!--FIGURE:c4-model-definition-->
 
 <details><summary>要点 — 定義・このページの視点・効く条件</summary>

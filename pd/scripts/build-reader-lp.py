@@ -716,6 +716,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 負債の形を、技術・経営・心・理解に当てる（アダプタ・工事中・noindex・2026-12-20）。清算のページの比べる表を移した
+        ROOT / "knowledge/research/debt-shapes/READER-debt-shapes.md",
+        ROOT / "scripts/reader-debt-shapes-template.html",
+        ROOT / "reader/debt-shapes.html",
+        "flow",
+    ),
+    (
         # 何が失われないかを先に伝える（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/loss-first/READER-loss-first.md",
         ROOT / "scripts/reader-loss-first-template.html",
