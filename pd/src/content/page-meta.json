@@ -465,6 +465,9 @@
   "reader/to-james.html": [
    "instances"
   ],
+  "reader/trust-interpersonal.html": [
+   "interface"
+  ],
   "reader/trust.html": [
    "class"
   ],

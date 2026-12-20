@@ -2440,6 +2440,27 @@
       "zoom_title": "四つの見方の図"
     },
     {
+      "id": "trust-interpersonal-uml",
+      "page": "trust-interpersonal",
+      "anchor": "READER-trust-interpersonal.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-trust-interpersonal.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-trust-interpersonal.svg",
+      "alt": "«interface» 人間関係のスキルの図。操作は四つ：関係と感情の通り道をどう扱うか・相手の読み方をどう知るか・相手と場の判定をどう受け止めるか・信頼をどう育てるか。「信頼とは」（概念ページ）が、点線と白い三角で、この約束を満たす。",
+      "caption": "人間関係のスキルの約束と、それを満たす「信頼とは」（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-21",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "信頼とはをつなぐ図"
+    },
+    {
       "id": "julia-potential-definition",
       "page": "julia-potential",
       "anchor": "READER-julia-potential.md の冒頭の「今の答え」のすぐ後（第一部の PART の前）",

@@ -1148,6 +1148,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 信頼を、人間関係のスキルの四つの段で読む（工事中・アダプタ）。概念ページ「信頼とは」と人間関係のスキルの定義をつなぐ（2026-12-21）
+        ROOT / "knowledge/research/trust/READER-trust-interpersonal.md",
+        ROOT / "scripts/reader-trust-interpersonal-template.html",
+        ROOT / "reader/trust-interpersonal.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/defense-mechanisms/READER-stages-defense.md",
         ROOT / "scripts/reader-stages-defense-template.html",
         ROOT / "reader/stages-defense.html",

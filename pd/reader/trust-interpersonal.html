@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/trust-interpersonal.html を直接編集しないでください。
+  正本:   knowledge/research/trust/READER-trust-interpersonal.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+この文書は「信頼を、人間関係のスキルの四つの段で読む」のページです（工事中）。概念ページ「信頼とは」（trust.html）と、人間関係のスキルの一旦の定義（what-is-interpersonal-skills.html）の通り道の四つの段をつなぐ。原典は新しく読んでいない。欄の中身は「信頼とは」とそこから指されたページ（love-driven-dev.html）に書かれたことだけで、出典はそれぞれのページにある。二つのページが信頼をどちらの側から見ているか（「信頼とは」は信頼する側＝受け取る相手、人間関係のスキルは届ける側）の読みと、四つの段への当て方は Claude のもの。信頼に値する側の条件はこのページに書き足さず、「信頼とは」の側で育てる問いとして置いた。人と関わる力の研究を同じ四つの段で読んだページは interpersonal-abilities.html。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="adapter">
+    <meta name="pd-dita-type" content="concept">
+    <meta name="pd-dita-note" content="読む：概念ページ「信頼とは」の章を、人間関係のスキルの四つの段に当てた表で読み替える説明。読み手が何かを行う形ではない">
+    <meta name="pd-adapts-hub" content="人間関係のスキル">
+    <meta name="pd-adapts-members" content="reader/trust.html | reader/what-is-interpersonal-skills.html">
+    <title>信頼を、人間関係のスキルの四つの段で読む | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/trust-interpersonal.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="概念ページ「信頼とは」を、人間関係のスキルの一旦の定義の、通り道の四つの段（関係が内容を枠づける・受け取る人が読む・相手と場が判定する・信頼が生まれる）につなぐページ。「信頼とは」は信頼を信頼する側の心の構えとして書いているので、受け取る人の側から四つの段に当たる。はじめの段には Love駆動開発の生存と並ぶ信頼の信号、受け取る人が読む段には同じ「信頼しています」が人ごとに違うものを指すこと、相手と場が判定する段には仕組みの中の安心と人柄の判断に基づく信頼の区別、信頼が生まれる段には一旦の定義と残した問いが当たる。信頼に値する側の条件は、まだ「信頼とは」に章が無い。">
+    <meta property="og:title" content="信頼を、人間関係のスキルの四つの段で読む">
+    <meta property="og:description" content="概念ページ「信頼とは」を、人間関係のスキルの一旦の定義の、通り道の四つの段（関係が内容を枠づける・受け取る人が読む・相手と場が判定する・信頼が生まれる）につなぐページ。「信頼とは」は信頼を信頼する側の心の構えとして書いているので、受け取る人の側から四つの段に当たる。はじめの段には Love駆動開発の生存と並ぶ信頼の信号、受け取る人が読む段には同じ「信頼しています」が人ごとに違うものを指すこと、相手と場が判定する段には仕組みの中の安心と人柄の判断に基づく信頼の区別、信頼が生まれる段には一旦の定義と残した問いが当たる。信頼に値する側の条件は、まだ「信頼とは」に章が無い。">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/trust-interpersonal.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="信頼を、人間関係のスキルの四つの段で読む">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-21">
+    <meta property="article:modified_time" content="2026-12-21">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "信頼を、人間関係のスキルの四つの段で読む",
+          "description": "概念ページ「信頼とは」を、人間関係のスキルの一旦の定義の、通り道の四つの段（関係が内容を枠づける・受け取る人が読む・相手と場が判定する・信頼が生まれる）につなぐページ。「信頼とは」は信頼を信頼する側の心の構えとして書いているので、受け取る人の側から四つの段に当たる。はじめの段には Love駆動開発の生存と並ぶ信頼の信号、受け取る人が読む段には同じ「信頼しています」が人ごとに違うものを指すこと、相手と場が判定する段には仕組みの中の安心と人柄の判断に基づく信頼の区別、信頼が生まれる段には一旦の定義と残した問いが当たる。信頼に値する側の条件は、まだ「信頼とは」に章が無い。",
+          "keywords": "信頼, trust, 信頼に値する, trustworthiness, 人間関係のスキル, interpersonal skills, 安心, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/trust-interpersonal.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/trust-interpersonal.html",
+          "inLanguage": "ja",
+          "datePublished": "2026-12-21",
+          "dateModified": "2026-12-21",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "信頼"}, {"@type": "Thing", "name": "人間関係のスキル"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+          "contributor": {"@type": "Person", "name": "pjdhiro", "description": "対話の相手。問いを出した"},
+          "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「信頼を、人間関係のスキルの四つの段で読む」のページです（工事中）。概念ページ「信頼とは」を、人間関係のスキルの一旦の定義の、通り道の四つの段（関係が内容を枠づける・受け取る人が読む・相手と場が判定する・信頼が生まれる）につなぐページ。「信頼とは」は信頼を信頼する側の心の構えとして書いているので、受け取る人の側から四つの段に当たる。はじめの段には Love駆動開発の生存と並ぶ信頼の信号、受け取る人が読む段には同じ「信頼しています」が人ごとに違うものを指すこと、相手と場が判定する段には仕組みの中の安心と人柄の判断に基づく信頼の区別、信頼が生まれる段には一旦の定義と残した問いが当たる。信頼に値する側の条件は、まだ「信頼とは」に章が無い。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude。モデルの記録はありません）が調査し、判断し、執筆しています。</b>最終更新：2026-12-21<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/trust/READER-trust-interpersonal.md">GitHub の原稿</a>
+            </div>
+            <header class="reader-hero">
+                <h1>信頼を、人間関係のスキルの四つの段で読む <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <p class="reader-subtitle">概念ページ「信頼とは」を、通り道の四つの段につなぐ</p>
+            </header>
+            <article class="reader-article prose-block">
+<div class="reader-lead glow-card" id="ti-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の問いに Claude が答え、信頼を解説した「信頼とは」と人間関係のスキルの四つの段をつなぎ、信頼の言葉で人と関わる力を読み替えています。</p>
+<p>問い：「信頼とは」に書かれたことは、人間関係のスキルの、どの段で使えるのでしょうか。</p>
+<p>今のところの答え：「信頼とは」は信頼する側の構えを書いているので、受け取る人の側から四つの段に当たりますが、信頼に値する側の条件はまだ書かれていません。</p>
+<p>骨格：「信頼とは」が信頼をどちらの側から見ているかを確かめ、四つの段に当たる章を表に並べ、空いている所を問いとして残します。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>概念ページ「信頼とは」に書かれたことは、人間関係のスキルの、どの段で使えるのでしょうか。</p>
+
+<p>「<a href="what-is-interpersonal-skills.html#iw-definition">人間関係のスキルとは</a>」は、人間関係のスキルを一旦、言葉と情報が関係と感情の通り道を通って相手に届き、相手から適切で信頼に値すると受け取られるようにする力と置いています。通り道には四つの段があります。関係が内容を枠づける・受け取る人が読む・相手と場が判定する・信頼が生まれる、の四つです。信頼の語は、この定義の終わりの段に出てきます。けれども、信頼とは何かは、この定義の中では解説していません。信頼は「<a href="trust.html">信頼とは</a>」が解説しています。このページは、二つをつなぎます。</p>
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>「信頼とは」は、信頼を、信頼する側の心の構えとして書いています。人間関係のスキルの定義では、信頼するのは言葉を受け取る相手です。そのため、「信頼とは」は、受け取る人の側から四つの段に当たります。</p>
+<p>当たり方は、段によって違います。はじめの段には、Love駆動開発の、生存と並ぶ信頼の信号の見方が当たります。受け取る人が読む段には、同じ「信頼しています」が人によって違うものを指す、という章が当たります。相手と場が判定する段には、仕組みの中の安心と、相手の人柄の判断に基づく信頼の区別が当たります。信頼が生まれる段には、一旦の定義と、定義に入れずに残した問いが当たります。</p>
+<p>空いているのは、信頼に値する側です。相手から信頼に値すると判定されるには何が要るのかは、「信頼とは」にはまだ章がありません。この問いは、このページでなく「信頼とは」の側で育てます。</p>
+</div>
+
+<p>人と関わる力の研究を同じ四つの段で読んだページは「<a href="interpersonal-abilities.html#ia-across">人と関わる力は、どう研究されてきたか</a>」です。二枚を並べると、どの段が研究で埋まり、どの段が概念の側で埋まるかが見えます。</p>
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="信頼とはでは信頼を信頼する側から見ている" open><summary><h2 class="sec-h2">「信頼とは」では、信頼を、信頼する側から見ている</h2></summary><div class="secbody">
+
+
+<p><a id="ti-sides"></a>「信頼とは」は、信頼を一旦、次のように置いています。</p>
+<blockquote class="reader-callout">信頼は、不確かさの中で、相手に傷つけられうる所を預け、それでも相手がこちらのためになるように、少なくとも害さないように振る舞うと見込む、心の構えです。（「<a href="trust.html#tr-definition">信頼とは</a>」の一旦の定義）</blockquote>
+
+<p>この定義の主語は、信頼する側です。傷つけられうる所を預け、相手の振る舞いを見込むのは、信頼する人です。</p>
+<p>人間関係のスキルの定義では、力を使うのは、言葉と情報を届ける側です。信頼が生まれるのは、受け取る相手の中です。届ける側から見ると、「信頼とは」が書いているのは、相手の中で起きることです。</p>
+<p>二つを重ねると、人間関係のスキルの信頼の段は、二つの側に分かれます。受け取る相手が信頼する側で、届ける側は信頼に値すると判定される側です。「信頼とは」は前の側を書いています。後の側は、まだ書いていません。</p>
+</div></details><details class="sec" id="四つの段に信頼とはのどこが当たるか" open><summary><h2 class="sec-h2">四つの段に、「信頼とは」のどこが当たるか</h2></summary><div class="secbody">
+
+
+<p><a id="ti-across"></a>下の表は、人間関係のスキルの四つの段を、それぞれの段で働く力への問いにして、「信頼とは」の当たる章を並べたものです。列の問いは、「<a href="interpersonal-abilities.html#ia-across">人と関わる力は、どう研究されてきたか</a>」の表と同じです。欄は、「信頼とは」とそこから指されたページに書かれていることだけで埋めました。</p>
+<div class="tablefit ks-stack">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>つなぐもの</th>
+<th>関係と感情の通り道をどう扱うか</th>
+<th>相手の読み方をどう知るか</th>
+<th>相手と場の判定をどう受け止めるか</th>
+<th>信頼をどう育てるか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="つなぐもの">「信頼とは」（概念ページ）</td>
+<td data-label="関係と感情の通り道をどう扱うか">章「<a href="trust.html#tr-site">このサイトの中で、信頼は何を指すか</a>」から、読み物「Love駆動開発」の、生存と並ぶもう一つの信号としての信頼へつながります。言葉や数値のような記号で受け取ると、生存の値は分かっても、信頼の値は未知のまま残ることがある、と書かれています（「<a href="love-driven-dev.html#ldd-signals">Love駆動開発</a>」）</td>
+<td data-label="相手の読み方をどう知るか">章「<a href="trust.html#段階と性格で信頼と安心の見え方はどう変わるか">段階と性格で、信頼と安心の見え方は、どう変わるか</a>」は、同じ「あの人を信頼しています」でも、言葉の後ろにあるものが人ごとに違うと書いています。信頼と似た感じを本人がどこまで見分けられるかも、人と段階で違うと書いています（章「<a href="trust.html#ldd-discern">信頼と似た感じは、なぜ見分けにくいのか</a>」）</td>
+<td data-label="相手と場の判定をどう受け止めるか">一旦の定義の章が残した問いのうち、安心との境が当たります。裏切らない誘因の仕組みを知っていることに基づく安心と、相手の人柄の判断に基づく信頼を、分けて書く論があります（「<a href="trust.html#tr-definition">信頼とは</a>」）。計算で言えるものか、計算を越えて跳ぶものか、という問いも、相手をどう判定するかの問いです</td>
+<td data-label="信頼をどう育てるか">一旦の定義が当たります。信頼は、不確かさの中で、傷つけられうる所を預けて、相手が害さないと見込む構えです。信頼が要るのは、損をしうることと、相手を頼らなければならないことがある所だと書かれています。どこから育つかは、育ちの中で身につくのか、特定の相手との試しの場面から育つのか、場面ごとに合わせていくのか、論で分かれる問いとして残されています</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
+<details id="fig-trust-interpersonal-uml-props" data-peek hidden><summary>信頼とはをつなぐ図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（«interface» と、それを満たす Realization）</li>
+<li>ページの種類（ナレッジタイプ）：アダプタ（adapter）</li>
+<li>約束（«interface»）の名：「人間関係のスキル」</li>
+<li>操作：「関係と感情の通り道をどう扱うか」「相手の読み方をどう知るか」「相手と場の判定をどう受け止めるか」「信頼をどう育てるか」</li>
+<li>約束を満たすもの：「「信頼とは」」</li>
+<li>読み取り元：interface の印のすぐ後の表（列と行）と、見方ごとの章か小見出し</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>信頼とはをつなぐ図</b> <a class="info-i" href="#fig-trust-interpersonal-uml-props" aria-label="信頼とはをつなぐ図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-trust-interpersonal-uml" data-zoom data-zoom-title="信頼とはをつなぐ図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 478" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="«interface» 人間関係のスキルの図。操作は四つ：関係と感情の通り道をどう扱うか・相手の読み方をどう知るか・相手と場の判定をどう受け止めるか・信頼をどう育てるか。「信頼とは」（概念ページ）が、点線と白い三角で、この約束を満たす。">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="380" y="20" width="440" height="208" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="46" font-size="15" text-anchor="middle" fill="#64748b">«interface»</text>
+<text x="600.0" y="72" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">人間関係のスキル</text>
+<line x1="380" y1="86" x2="820" y2="86" stroke="#334155" stroke-width="2"/>
+<text x="398" y="116" font-size="18" text-anchor="start" fill="#0f172a">関係と感情の通り道をどう扱うか()</text>
+<text x="398" y="152" font-size="18" text-anchor="start" fill="#0f172a">相手の読み方をどう知るか()</text>
+<text x="398" y="188" font-size="18" text-anchor="start" fill="#0f172a">相手と場の判定をどう受け止めるか()</text>
+<text x="398" y="224" font-size="18" text-anchor="start" fill="#0f172a">信頼をどう育てるか()</text>
+<path d="M600.0,358 L600.0,244" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="475.0" y="358" width="250" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="600.0" y="393" font-size="18" text-anchor="middle" fill="#0f172a">「信頼とは」</text>
+<path d="M590.0,244 L600.0,228 L610.0,244 Z" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="600.0" y="458" font-size="15" text-anchor="middle" fill="#64748b">点線と白い三角：約束を満たす（Realization）。下の箱は、それぞれの見方の章</text>
+</svg>
+<figcaption>人間関係のスキルの約束と、それを満たす「信頼とは」（表から描いた図）</figcaption>
+</figure>
+
+<p>表を横に読むと、四つの欄は、どれも信頼する側、つまり受け取る相手の中で起きることを書いています。はじめの段の欄だけは、「信頼とは」の本文でなく、そこから指された読み物の見方です。</p>
+</div></details><details class="sec" id="空いている所信頼に値する側" open><summary><h2 class="sec-h2">空いている所：信頼に値する側</h2></summary><div class="secbody">
+
+
+<p><a id="ti-gap"></a>人間関係のスキルの定義は、相手から信頼に値すると受け取られるようにする力を問います。届ける側の何が、相手の判定に効くのか。この問いに当たる章は、「信頼とは」にはまだありません。</p>
+<p>「<a href="interpersonal-abilities.html#ia-across">人と関わる力は、どう研究されてきたか</a>」でも、信頼に値する側の力は、読んだ能力の研究の中に、その語では見当たりませんでした。研究の側でも概念の側でも、同じ所が空いています。</p>
+<p>この問いは、このページに答えを書き足さず、「信頼とは」の側で育てる問いとして置きます。「信頼とは」に章が増えれば、この表の欄もそこを指します。</p>
+</div></details><details class="sec" id="このページの作り方"><summary><h2 class="sec-h2">このページの作り方</h2></summary><div class="secbody">
+<p><a id="ti-method"></a>このページは、pjdhiro の問いに、Claude が「信頼とは」と「人間関係のスキルとは」を読んで書いたものです。原典を新しく読んではいません。欄の中身は、「信頼とは」とそこから指されたページに書かれたことだけで、出典はそれぞれのページの出典の畳みにあります。四つの段への当て方と、二つのページが信頼をどちらの側から見ているかの読みは、Claude のものです。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="trust.html">信頼とは</a> ・
+                <a href="what-is-interpersonal-skills.html">人間関係のスキルとは</a> ・
+                <a href="interpersonal-abilities.html">人と関わる力は、どう研究されてきたか</a> ・
+                <a href="interpersonal-skills.html">人間関係のスキルのガイド</a> ・
+                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>
