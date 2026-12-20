@@ -16,7 +16,7 @@
 <p class="fig-title"><b>情報処理のクラス図</b> <a class="info-i" href="#fig-information-processing-definition-props" aria-label="情報処理のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-information-processing-definition" data-zoom data-zoom-title="情報処理のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="情報処理のクラス図。性質は四つ：信号（身体の中を流れ、信号のように扱えるもの全部）を受ける。解き、ほかの形に変えて渡す。信号の例は神経伝達物質・ホルモン・神経の働き・記号。別の呼び名は信号処理。主に見る面で分けた下位は、記号情報処理と感情処理。信号（受けるもの）と、情報処理のデザインパターン（情報処理の型を並べる読み物）につながる。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は、二つを切り離して読まないことと、二つは大まかな枠で、収まらない所が出ること。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="情報処理のクラス図。性質は四つ：信号（身体の中を流れ、信号のように扱えるもの全部）を受ける。解き、ほかの形に変えて渡す。信号の例は神経伝達物質・ホルモン・神経の働き・視覚や聴覚の信号。別の呼び名は信号処理。主に見る面で分けた下位は、記号情報処理と感情処理。信号（受けるもの）と、情報処理のデザインパターン（情報処理の型を並べる読み物）につながる。創造の5段階と段階の受け取られ方の二つの切り口を実現する。制約は、二つを切り離して読まないことと、二つは大まかな枠で、収まらない所が出ること。">
 <rect width="1200" height="680" fill="#ffffff"/>
 <rect x="300.0" y="110" width="600" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">情報処理</text>
@@ -35,7 +35,7 @@
 </a>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「信号の例」の章へ"><title>性質「信号の例」の章へ</title>
 <rect class="uml-link__hit" x="306.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="318.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">信号の例：神経伝達物質・ホルモン・神経の働き・記号</text>
+<text class="uml-link__name" x="318.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">信号の例：神経伝達物質・ホルモン・神経の働き・視覚や聴覚の信号</text>
 </a>
 <a class="uml-link" href="#情報処理を一旦どう定義するか" aria-label="性質「別の呼び名」の章へ"><title>性質「別の呼び名」の章へ</title>
 <rect class="uml-link__hit" x="306.0" y="353" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
