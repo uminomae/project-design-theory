@@ -800,6 +800,13 @@ PAGES = [
         "flow",
     ),
     (
+        # プロジェクトデザイン論の枠（工事中・noindex）。HOME の白いカードから分けた部品（2026-12-20）
+        ROOT / "knowledge/research/theory-frame/READER-theory-frame.md",
+        ROOT / "scripts/reader-theory-frame-template.html",
+        ROOT / "reader/theory-frame.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/susumekata/READER-susumekata.md",
         ROOT / "scripts/reader-susumekata-template.html",
         ROOT / "reader/susumekata.html",

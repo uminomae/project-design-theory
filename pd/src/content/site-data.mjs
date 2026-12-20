@@ -205,27 +205,10 @@ export const TRANSLATIONS = {
     "repo.gairon": "プロジェクトデザイン概論",
     "repo.gaironDesc":
       "プロジェクト・プロジェクトマネジメント・計画・デザインの語を一旦定義し、言葉がすれ違うわけを考えたあと、進め方そのものをデザインする見方を詳しく見る概論",
-    "overview.definition.title": "対象",
-    "overview.definition.item1": "プロジェクトの構想・設計・実行",
-    "overview.definition.item2": "実行・管理方法の構想・設計",
-    "overview.scope.title": "射程",
-    "overview.scope.body":
-      "営利・非営利の事業を主たる適用対象とします（論証の射程）。研究、人生など、主体が目的を持って行為する営み一般へは、構造の類似を手がかりに広げて考えます（論証ではなく試み）。",
-    "overview.domain.title": "領域",
-    "overview.domain.body":
-      "コミュニケーション（情報処理＋感情処理）と環境適応（経営学など）",
+    "repo.frame": "プロジェクトデザイン論の枠",
+    "repo.frameDesc": "対象・射程・領域と、やることを見る行動原理・環境適応・コミュニケーション。この論がどこまでを扱うかの枠",
     "section.doing.title": "やること - Doing",
     "section.doing.body": "私には、やることが、こう見えています。経営学は、解くべき問題が見えたあとの進め方に、多くの知見を積んできました。私が足せるのは、その手前かもしれません。生存と信頼の見込み（意識とはで見る二つの信号）と経験がずれたときに湧く欠けや違和感を、すぐに解かずに問いのまま持っておくと（欠損駆動思考）、そこから構想や計画が始まります。進め方そのものも、そうして進めながら構想し直せるのではないか、と思います。",
-    "doing.principles.title": "行動原理",
-    "doing.principles.item1": "多様な価値観を受容れる",
-    "doing.principles.item2": "バランスを達成する",
-    "doing.principles.item3": "状況に常に適応する",
-    "doing.environment.title": "環境適応",
-    "doing.environment.body":
-      "「PMBOK第7版」などに基づいて、物質的条件を整理します。このサイトでは、非物質的条件へ焦点を当てます。",
-    "doing.communication.title": "コミュニケーション",
-    "doing.communication.body":
-      "情報処理と感情処理。心の反応を通じて感じ取る感情の側面を中心に扱います。",
     "doing.communication.caseDesc":
       "初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、pjdhiro のやり方の事例",
     "repo.kesson": "欠損駆動思考",
@@ -659,29 +642,10 @@ export const TRANSLATIONS = {
     "repo.gairon": "Introduction to Project Design",
     "repo.gaironDesc":
       "Gives working definitions of the terms project, project management, plan and design, considers why these words are taken differently, then looks closely at designing the way of proceeding itself (in Japanese)",
-    "overview.definition.title": "Objects",
-    "overview.definition.item1":
-      "Envisioning, designing, and executing projects",
-    "overview.definition.item2":
-      "Envisioning and designing execution and management methods",
-    "overview.scope.title": "Scope",
-    "overview.scope.body":
-      "It applies primarily to profit and non-profit enterprises (the scope of demonstration). To purposeful endeavors in general, such as research or life itself, it extends by structural analogy (an attempt, not a proof).",
-    "overview.domain.title": "Domain",
-    "overview.domain.body":
-      "Communication (information processing + emotional processing) and environmental adaptation (management studies, etc.)",
+    "repo.frame": "The frame of the project design theory (in Japanese)",
+    "repo.frameDesc": "Objects, scope and domain, and the principles of action, environmental adaptation and communication for looking at what we do: the frame of what this theory covers",
     "section.doing.title": "What We Do - Doing",
     "section.doing.body": "To me, doing looks like this. Management studies have built up much knowledge on how to proceed once the problem to solve is in view. What I can add may lie before that. When the outlook for survival and trust (the two signals explored in What Is Consciousness) drifts from what I actually experience, a sense of lack or unease arises. If I hold it as a question instead of resolving it at once (Kesson-Driven Thinking), envisioning and planning begin from there. I think the way of proceeding itself can also be re-envisioned in this way, while proceeding.",
-    "doing.principles.title": "Principles of Action",
-    "doing.principles.item1": "Embrace diverse values",
-    "doing.principles.item2": "Achieve balance",
-    "doing.principles.item3": "Continuously adapt to the situation",
-    "doing.environment.title": "Environmental Adaptation",
-    "doing.environment.body":
-      "We organize material conditions based on PMBOK 7th Edition and others. This site focuses on non-material conditions.",
-    "doing.communication.title": "Communication",
-    "doing.communication.body":
-      "Information processing and emotional processing. We focus on the emotional aspects perceived through our inner responses.",
     "doing.communication.caseDesc":
       "Initializing, merging, matching, splitting into factors, modeling. pjdhiro's way of seeing the present state of one's own mind or of the person in front of you.",
     "repo.kesson": "Kesson-Driven Thinking",
