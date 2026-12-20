@@ -40,7 +40,7 @@
 | `love-driven-dev.html` | Love駆動開発と呼びたいもの β | 1.402 | = | 随時更新中（ベータ版） | ○ | 1.289・12-04（+113） | - | - | 12-14・1.378（+24） |
 | `love-trajectory.html` | 私というアプリを、読めるようにした一年 — AI と、自分のやり方を言葉にする | 1.037 | = | 随時更新中（ベータ版） | ○ | 1.006・12-03（+31） | 1.006→1.015・12-14（+22） | - | 12-13・1.015（+22） |
 | `psyche-asis-summary.html` | 心の現状分析手法（まとめ） | 1.036 | = | 随時更新中（ベータ版） | ○ | 1.013・12-14（+23） | - | 1.009・12-13（+27） | 12-16・1.017（+20） |
-| `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.262 | = | 随時更新中（ベータ版） | ○ | 1.218・12-14（+44） | - | 1.214・12-13（+48） | 12-16・1.234（+29） |
+| `psyche-asis.html` | 心の現状分析手法（私の場合） — 現状分析のフレームワーク、pjdhiro の実践の一事例 | 1.263 | 1.262 | 随時更新中（ベータ版） | ○ | 1.218・12-14（+45） | - | 1.214・12-13（+49） | 12-20・1.263（+1） |
 | `psyche-effectuation.html` | エフェクチュエーションを実際にやるときの、細かな知識 | 1.069 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-16・1.038（+32） |
 | `reading-directions.html` | Claude から LLM への申し送り | 1.066 | = | 随時更新中（ベータ版） | ○ | 1.028・12-02（+38） | - | - | 12-13・1.045（+21） |
 | `shelf-ai-collab.html` | AI協働のやり方 ノート集：AI 壁打ちほか、具体的なやり方を一本ずつ書いたノートの目次 | 1.022 | = | 随時更新中（ベータ版） | ○ | - | - | - | 12-14・1.007（+15） |
@@ -111,11 +111,11 @@
 | `influences-psychology.html` | 影響を受けた心理学 | 1.038 | = | 工事中 | × | 1.011・12-02（+27） | 1.011→1.021・12-14（+17） | - | - |
 | `information-processing-patterns.html` | 情報処理のデザインパターン | 1.019 | = | 工事中 | × | 1.002・12-13（+17） | - | - | - |
 | `information-processing.html` | 情報処理とは | 1.024 | = | 工事中 | × | 1.004・12-14（+20） | - | - | - |
-| `inseparable-abilities.html` | 能力とは：思考・心理・身体知が分けられないところ | 1.037 | = | 工事中 | × | 1.014・12-12（+23） | - | - | - |
+| `inseparable-abilities.html` | 能力とは：思考・心理・身体知が分けられないところ | 1.038 | 1.037 | 工事中 | × | 1.014・12-12（+24） | - | - | - |
 | `insight.html` | 洞察とは | 1.006 | = | 工事中 | × | - | - | - | - |
 | `intelligence-structure.html` | 知能とは | 1.027 | = | 工事中 | × | 1.002・12-02（+25） | - | - | - |
-| `interpersonal-abilities.html` | 人と関わる力は、どう研究されてきたか | 1.032 | = | 工事中 | × | 1.004・12-02（+28） | - | - | - |
-| `interpersonal-skills.html` | 人間関係のスキルのガイド | 1.046 | = | 工事中 | × | 1.012・12-10（+34） | 1.012→1.024・12-14（+22） | - | - |
+| `interpersonal-abilities.html` | 人と関わる力は、どう研究されてきたか | 1.033 | 1.032 | 工事中 | × | 1.004・12-02（+29） | - | - | - |
+| `interpersonal-skills.html` | 人間関係のスキルのガイド | 1.047 | 1.046 | 工事中 | × | 1.012・12-10（+35） | 1.012→1.024・12-14（+23） | - | - |
 | `intrinsic-motivation-misreadings.html` | 内発的動機の誤解を、欠けの駆動で解く | 1.010 | = | 工事中 | × | - | - | - | - |
 | `intrinsic-motivation.html` | 内発的動機とは | 1.053 | = | 工事中 | × | 1.016・12-04（+37） | - | - | - |
 | `julia-potential-hs.html` | 起業家の進み方と、ジュリア集合の式 | 1.027 | = | 工事中 | × | 1.004・12-02（+23） | - | - | - |
@@ -208,7 +208,7 @@
 | `vulnerability-questions.html` | 脆弱性を見つめる問いと、使う先 | 1.009 | = | 工事中 | × | - | - | - | - |
 | `vulnerability.html` | 脆弱性とは | 1.010 | = | 工事中 | × | - | - | - | - |
 | `wef-2027-skills.html` | 2032 年に求められるスキルと、このサイトの読み物 | 1.036 | = | 工事中 | × | - | - | - | 12-14・1.003（+33） |
-| `what-is-interpersonal-skills.html` | 人間関係のスキルとは | 1.005 | = | 工事中 | × | - | - | - | - |
+| `what-is-interpersonal-skills.html` | 人間関係のスキルとは | 1.006 | 1.005 | 工事中 | × | - | - | - | - |
 | `what-is-project-design.html` | プロジェクトデザインとは | 1.001 | = | 工事中 | × | - | - | - | - |
 | `witness-and-code.html` | 自己は計算機科学で記述するとどうなるのか | 1.010 | = | 工事中 | × | - | - | - | - |
 | `witness.html` | 目撃者とは | 1.014 | = | 工事中 | × | - | - | - | - |
@@ -262,7 +262,7 @@
 | `ldd-viewpoints-en.html` | Love-Driven Development seen from five viewpoints | = | Updated over time (beta) | ○ | 12-16 |
 | `love-driven-dev-en.html` | What I Want to Call Love-Driven Development β | = | Updated over time (beta) | ○ | 12-14 |
 | `love-driven-dev-refs-en.html` | What I Want to Call Love-Driven Development: Sources and references | = | Updated over time (beta) | ○ | 12-16 |
-| `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): a current-state analysis framework, one case from pjdhiro&#x27;s practice | = | Updated over time (beta) | ○ | 12-16 |
+| `psyche-asis-en.html` | A Method for Analyzing the Current State of the Mind (in My Case): a current-state analysis framework, one case from pjdhiro&#x27;s practice | ≠ | Updated over time (beta) | ○ | 12-20 |
 | `psychological-safety-en.html` | What Is Psychological Safety | = | Updated over time (beta) | × | 11-14 |
 | `wef-2027-skills-en.html` | Skills Required in 2032, and the Readers of This Site | = | Updated over time (beta) | ○ | 12-14 |
 | `ai-collab-en.html` | How the Collaboration with AI Proceeds: How pjdhiro and Claude Write This Site | = | Updated over time (beta) | ○ | 12-16 |

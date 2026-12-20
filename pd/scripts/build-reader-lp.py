@@ -709,6 +709,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 境界物の論を、AI と働く場に当てる（アダプタ・工事中・noindex・2026-12-20）
+        ROOT / "knowledge/research/boundary-objects-ai/READER-boundary-objects-ai.md",
+        ROOT / "scripts/reader-boundary-objects-ai-template.html",
+        ROOT / "reader/boundary-objects-ai.html",
+        "flow",
+    ),
+    (
         # 何が失われないかを先に伝える（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/loss-first/READER-loss-first.md",
         ROOT / "scripts/reader-loss-first-template.html",

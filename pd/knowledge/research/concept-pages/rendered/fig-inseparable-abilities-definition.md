@@ -4,7 +4,7 @@
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「思考・心理・身体知が分けられないところ」
 - 性質（属性）：「見方」「暗黙知」「測定の側の暗黙知」「現場力」
-- つながり（関連）：「思考」「意思決定」「止観」「思考を動かす構えと体力」「ソフトスキル・非認知能力」「人と関わる力」「新しく注目されている能力」
+- つながり（関連）：「思考」「意思決定」「止観」「思考を動かす構えと体力」「ソフトスキル・非認知能力」「人間関係のスキル」「新しく注目されている能力」
 - 制約：「六つの面の分け方を、論の側が決めた分け方と読まない」「現場力を、一義的に定まった語と読まない」「どれか一つの論を、本当のつなぎ目と読まない」
 - 下位の組（面）：「言葉にできない知」「経験で育つ技能と知恵」「身体と世界の中の心」「感じから考える」「感情と身体の内側の感覚」「修行で心と身体を一緒に鍛える」
 - 読み取り元：ページに置いた class の印
@@ -72,9 +72,9 @@
 <path transform="translate(250 284) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,305.0 335.0,305.0" fill="none" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="interpersonal-abilities.html" aria-label="人と関わる力のページへ"><title>人と関わる力のページへ</title>
+<a class="uml-link" href="what-is-interpersonal-skills.html" aria-label="人間関係のスキルのページへ"><title>人間関係のスキルのページへ</title>
 <rect x="20" y="340" width="250" height="50" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="145" y="362" font-size="18" text-anchor="middle" fill="#0f172a">人と関わる力</text>
+<text class="uml-link__name" x="145" y="362" font-size="18" text-anchor="middle" fill="#0f172a">人間関係のスキル</text>
 <text x="145" y="382" font-size="14" text-anchor="middle" fill="#334155">人と関わる力の面</text>
 <path transform="translate(250 344) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>

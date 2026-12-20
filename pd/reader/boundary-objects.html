@@ -102,15 +102,27 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/boundary-objects/READER-boundary-objects.md">GitHub の原稿</a><br>
                 注記：まだ途中のページです。
             </div>
-            <header class="reader-hero" id="overview">
-                <h1>境界物とは <span class="reader-version" data-reader-version="1.004" title="版。直すたびに 0.001 上がります">ver. 1.004</span></h1>
+            <header class="reader-hero">
+                <h1>境界物とは <span class="reader-version" data-reader-version="1.006" title="版。直すたびに 0.001 上がります">ver. 1.006</span></h1>
                 <p class="reader-subtitle">合意の無いまま、協働を支えるもの</p>
             </header>
             <article class="reader-article prose-block">
-<!-- 工事中（2026-12-19）。reader/boundary-objects.html に組み立てる（noindex）。種類は外部ライブラリ（ext-lib）。概論（susumekata）の畳み「ほかの論者は、すれ違いをどう書いてきたか」から、この論の段を言葉を変えずに移した。 -->
+<!-- 工事中（2026-12-19）。reader/boundary-objects.html に組み立てる（noindex）。種類は外部ライブラリ（ext-lib）。概論（susumekata）の畳み「ほかの論者は、すれ違いをどう書いてきたか」から引かれる。2026-12-20 に、原典の一通りの解説に広げた。経営学（チーム・起業家・協働）の論として読む。 -->
 
 <div class="reader-lead glow-card" id="boundary-objects-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>スターとグリーズマーは、立場の違う人どうしが合意の無いまま一緒に働くのを支えるものを、境界物と呼びました。このページは、その呼び方と、二人が分けた四つの型を、原典から短く並べます。</p>
+<p>このページは、pjdhiro の依頼で Claude が原典を読み、スターとグリーズマーが 1989 年の論文で名づけた境界物を解説しています。</p>
+<p>問い：立場も目的も違う人たちが、合意の無いまま一つの事業を回せるのは、なぜでしょうか。</p>
+<p>今のところの答え：二人は、ある博物館を立ち上げた起業家の仕事を調べ、二つの手立てを見つけました。一つは、やり方をそろえることです。もう一つは、どの立場にも住み、立場ごとに違う意味で使われながら、同じものと分かる物、つまり境界物です。</p>
+<p>骨格：論文の問いから始め、合意と協働、翻訳の見方、やり方をそろえること、境界物の定義と四つの型、周縁の人との違いと進み、最後に、チームや AI エージェントとの協働への手がかりを見ます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>立場も目的も違う人たちが、合意の無いまま一つの事業を回せるのは、なぜでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>スターとグリーズマーは、カリフォルニア大学バークレー校の脊椎動物学博物館の立ち上げ（1907〜39 年）を調べました。館長、資金を出した後援者、素人の採集家、罠師、大学の管理者は、それぞれ違うものを求めていました。それでも事業が回ったわけを、二人は、やり方をそろえることと、境界物を作ることの二つで説明しています（1989 年、p.392）。</p>
+<p>境界物は、いくつもの立場にまたがって住み、それぞれの求める情報を満たします。使う側の事情に合わせて変わるほど柔らかく、場所をまたいで同じものと分かるほど丈夫です（p.393）。</p>
 </div>
 
 <details id="fig-boundary-objects-definition-props" data-peek hidden><summary>境界物のクラス図のプロパティ</summary>
@@ -119,8 +131,9 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：外部ライブラリ（ext-lib）</li>
 <li>クラス：「境界物」</li>
-<li>性質（属性）：「住む所」「満たすもの」「柔らかさ」「丈夫さ」「形」「訳す手立て」</li>
-<li>制約：「境界物が支える協働を、合意の上に立つものと読まない」</li>
+<li>性質（属性）：「住む所」「満たすもの」「柔らかさ」「丈夫さ」「形」「訳す手立て」「生まれ方」</li>
+<li>つながり（関連）：「知識の境目」</li>
+<li>制約：「境界物が支える協働を、合意の上に立つものと読まない」「境界物を、意図してそろえるやり方と同じものと読まない」</li>
 <li>下位の組（型）：「保管庫」「理想型」「境界の一致」「標準の様式」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
@@ -130,77 +143,116 @@
 <p class="fig-title"><b>境界物のクラス図</b> <a class="info-i" href="#fig-boundary-objects-definition-props" aria-label="境界物のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-boundary-objects-definition" data-zoom data-zoom-title="境界物のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に境界物の箱（住む所・満たすもの・柔らかさ・丈夫さ・形・訳す手立て）があり、下に型の下位（保管庫・理想型・境界の一致・標準の様式）、境界物が支える協働を合意の上に立つものと読まない制約の注が付きます。">
-<rect width="1200" height="760" fill="#ffffff"/>
-<rect x="344.5" y="110" width="511" height="414" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 848" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に境界物の箱（住む所・満たすもの・柔らかさ・丈夫さ・形・訳す手立て・生まれ方）があり、左上に知識の境目への関連、下に型の下位（保管庫・理想型・境界の一致・標準の様式）、合意の上に立つものと読まない・意図してそろえるやり方と同じものと読まない、の二つの制約の注が付きます。">
+<rect width="1200" height="848" fill="#ffffff"/>
+<rect x="344.5" y="110" width="511" height="470" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">境界物</text>
 <rect x="344.5" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="419.5" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
 <polyline points="419.5,70 419.5,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M411.5,94.0 L419.5,110 L427.5,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="429.5" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="344.5" y1="178" x2="855.5" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#スターとグリーズマーは境界物を何と呼んだか" aria-label="性質「住む所」の章へ"><title>性質「住む所」の章へ</title>
+<a class="uml-link" href="#境界物とはどんな物か" aria-label="性質「住む所」の章へ"><title>性質「住む所」の章へ</title>
 <rect class="uml-link__hit" x="350.5" y="185" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="362.5" y="219" font-size="19" text-anchor="start" fill="#0f172a">住む所：いくつもの社会的な世界にまたがる</text>
 </a>
-<a class="uml-link" href="#スターとグリーズマーは境界物を何と呼んだか" aria-label="性質「満たすもの」の章へ"><title>性質「満たすもの」の章へ</title>
+<a class="uml-link" href="#境界物とはどんな物か" aria-label="性質「満たすもの」の章へ"><title>性質「満たすもの」の章へ</title>
 <rect class="uml-link__hit" x="350.5" y="241" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="362.5" y="275" font-size="19" text-anchor="start" fill="#0f172a">満たすもの：それぞれの世界が求める情報</text>
 </a>
-<a class="uml-link" href="#スターとグリーズマーは境界物を何と呼んだか" aria-label="性質「柔らかさ」の章へ"><title>性質「柔らかさ」の章へ</title>
+<a class="uml-link" href="#境界物とはどんな物か" aria-label="性質「柔らかさ」の章へ"><title>性質「柔らかさ」の章へ</title>
 <rect class="uml-link__hit" x="350.5" y="297" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="362.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">柔らかさ：使う側の事情と制約に合わせて変わる</text>
 </a>
-<a class="uml-link" href="#スターとグリーズマーは境界物を何と呼んだか" aria-label="性質「丈夫さ」の章へ"><title>性質「丈夫さ」の章へ</title>
+<a class="uml-link" href="#境界物とはどんな物か" aria-label="性質「丈夫さ」の章へ"><title>性質「丈夫さ」の章へ</title>
 <rect class="uml-link__hit" x="350.5" y="353" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="362.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">丈夫さ：場所をまたいで同じものと分かる</text>
 </a>
-<a class="uml-link" href="#スターとグリーズマーは境界物を何と呼んだか" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
+<a class="uml-link" href="#境界物とはどんな物か" aria-label="性質「形」の章へ"><title>性質「形」の章へ</title>
 <rect class="uml-link__hit" x="350.5" y="409" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="362.5" y="443" font-size="19" text-anchor="start" fill="#0f172a">形：共通ではゆるく、個々の場では強い</text>
 </a>
-<a class="uml-link" href="#スターとグリーズマーは境界物を何と呼んだか" aria-label="性質「訳す手立て」の章へ"><title>性質「訳す手立て」の章へ</title>
+<a class="uml-link" href="#境界物とはどんな物か" aria-label="性質「訳す手立て」の章へ"><title>性質「訳す手立て」の章へ</title>
 <rect class="uml-link__hit" x="350.5" y="465" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="362.5" y="499" font-size="19" text-anchor="start" fill="#0f172a">訳す手立て：意味は違っても、形が共通で見分けられる</text>
 </a>
-<polyline points="600,560 600.0,540.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,524 L608.0,540.0 L592.0,540.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="612" y="552" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 型</text>
-<line x1="195.0" y1="560" x2="1005.0" y2="560" stroke="#334155" stroke-width="2"/>
-<line x1="195.0" y1="560" x2="195.0" y2="594" stroke="#334155" stroke-width="2"/>
+<a class="uml-link" href="#境界物とはどんな物か" aria-label="性質「生まれ方」の章へ"><title>性質「生まれ方」の章へ</title>
+<rect class="uml-link__hit" x="350.5" y="521" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="362.5" y="555" font-size="19" text-anchor="start" fill="#0f172a">生まれ方：誰かが設計せず、一緒に働くうちに生まれる</text>
+</a>
+<a class="uml-link" href="knowledge-boundaries.html" aria-label="知識の境目のページへ"><title>知識の境目のページへ</title>
+<rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">知識の境目</text>
+<text x="145" y="92" font-size="14" text-anchor="middle" fill="#334155">境目の扱い方の一つとして挙げられる</text>
+<path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</a>
+<polyline points="270,73.0 344.5,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="600,616 600.0,596.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,580 L608.0,596.0 L592.0,596.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="612" y="608" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 型</text>
+<line x1="195.0" y1="616" x2="1005.0" y2="616" stroke="#334155" stroke-width="2"/>
+<line x1="195.0" y1="616" x2="195.0" y2="650" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#境界物にはどんな型があるか" aria-label="「保管庫」の章へ"><title>「保管庫」の章へ</title>
-<rect x="75.0" y="594" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="195.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">保管庫</text>
+<rect x="75.0" y="650" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="195.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">保管庫</text>
 </a>
-<line x1="465.0" y1="560" x2="465.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="465.0" y1="616" x2="465.0" y2="650" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#境界物にはどんな型があるか" aria-label="「理想型」の章へ"><title>「理想型」の章へ</title>
-<rect x="345.0" y="594" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="465.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">理想型</text>
+<rect x="345.0" y="650" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="465.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">理想型</text>
 </a>
-<line x1="735.0" y1="560" x2="735.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="735.0" y1="616" x2="735.0" y2="650" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#境界物にはどんな型があるか" aria-label="「境界の一致」の章へ"><title>「境界の一致」の章へ</title>
-<rect x="615.0" y="594" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="735.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">境界の一致</text>
+<rect x="615.0" y="650" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="735.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">境界の一致</text>
 </a>
-<line x1="1005.0" y1="560" x2="1005.0" y2="594" stroke="#334155" stroke-width="2"/>
+<line x1="1005.0" y1="616" x2="1005.0" y2="650" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="#境界物にはどんな型があるか" aria-label="「標準の様式」の章へ"><title>「標準の様式」の章へ</title>
-<rect x="885.0" y="594" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text class="uml-link__name" x="1005.0" y="629" font-size="17" text-anchor="middle" fill="#0f172a">標準の様式</text>
+<rect x="885.0" y="650" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text class="uml-link__name" x="1005.0" y="685" font-size="17" text-anchor="middle" fill="#0f172a">標準の様式</text>
 </a>
-<rect x="20" y="684" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="718" font-size="17" text-anchor="start" fill="#0f172a">{境界物が支える協働を、合意の上に立つものと読まない}</text>
-<polyline points="855.5,504 1192,504 1192,712.0 1180,712.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="20" y="740" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="774" font-size="17" text-anchor="start" fill="#0f172a">{境界物が支える協働を、合意の上に立つものと読まない}</text>
+<text x="36" y="806" font-size="17" text-anchor="start" fill="#0f172a">{境界物を、意図してそろえるやり方と同じものと読まない}</text>
+<polyline points="855.5,560 1192,560 1192,784.0 1180,784.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>境界物を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="スターとグリーズマーは境界物を何と呼んだか" open><summary><h2 class="sec-h2">スターとグリーズマーは、境界物を何と呼んだか</h2></summary><div class="secbody">
+<details class="sec" id="この論文は何に答えようとしたか" open><summary><h2 class="sec-h2">この論文は、何に答えようとしたか</h2></summary><div class="secbody">
 
 
-<p><strong>スターとグリーズマー</strong><br>立場の違う人どうしが一緒に働くとき、合意は、協働にも仕事をやり遂げることにも、欠かせないものではない、と書いています（1989 年、p.388）。いくつもの社会的な世界にまたがって住み、それぞれの世界が求める情報を満たすもので、使う側それぞれの事情と制約に合わせて変わるほど柔らかく、それでいて場所をまたいで同じものと分かるほど丈夫なものを、境界物と呼びました（p.393）。</p>
-<p>境界物は、共通の使い方ではゆるく形づくられ、それぞれの場で使うときに強く形づくられる、とも書いています。抽象のものでも具体のものでもよい、としています。世界ごとに意味は違っても、形は二つ以上の世界で見分けられるほど共通していて、それが訳す手立てになる、と書いています（p.393）。</p>
-<p>出典：Star, S. L., &amp; Griesemer, J. R. (1989). <a href="https://doi.org/10.1177/030631289019003001">Institutional Ecology, ‘Translations’ and Boundary Objects: Amateurs and Professionals in Berkeley’s Museum of Vertebrate Zoology, 1907–39</a>. <em>Social Studies of Science</em>, 19(3), 387–420（本文で確認。pp.388, 393。読んだ写しは<a href="https://courses.dubberly.com/design_theory/09._Star_Griesemer_1989.pdf">授業の頁に置かれた出版社の版の PDF</a>で、上げた人の権利は未確認）。</p>
+<p><strong>スターとグリーズマー</strong><br>科学の仕事は、分野の違う研究者、素人と専門家、役人と夢を語る人が混ざってできている、と書いています。一方で、場所や時間をまたいで確かな情報を残すには、協働が要ります。二人は、この二つのあいだの緊張を、論文の出発点に置いています（1989 年、p.387）。</p>
+<p>調べた事例は、一つの博物館を立ち上げた起業家たちの仕事です。館長のグリネルは研究者で、後援者のアレクサンダーは財産を継いだ素人の博物学者でした。二人は、採集家、罠師、大学の管理者を味方に付けながら、研究のための博物館を作りました（pp.391–395）。</p>
+<p>この論文は科学社会学の雑誌に載りましたが、問いの形は、立場の違う人を集めて事業を回す、という経営の問いと同じ形をしています。二人自身も、事業を「起業家」の仕事として描き、立場をまたぐ管理を、事業を形づくること、外交、相手と人を選ぶこととして書いています（pp.389–390）。</p>
+</div></details><details class="sec" id="合意が無くても協働は成り立つ" open><summary><h2 class="sec-h2">合意が無くても、協働は成り立つ</h2></summary><div class="secbody">
+
+
+<p><strong>スターとグリーズマー</strong><br>科学の協働は自然が課す合意から生まれる、という通念を、二人は退けます。実際の仕事の組み立てを見ると、合意は無く、合意が無くても仕事は進む、と書いています。合意は、協働にも、仕事をやり遂げることにも、欠かせないものではない、としています（1989 年、p.388）。</p>
+<p>この文は、科学の仕事一般についての社会学の知見として置かれています。境界物そのものの性質を言った文ではありません。</p>
+<p>二人は、論文の後ろでもう一度この点に戻ります。立場の違う人が一緒に表し方（記録・地図・標本）を作ると、違う思いと見え方が、顕微鏡でぼやけた像がはっきりするように、一つの表し方へと絞られる、と書いています。ただし、それは合意を意味しない、とも書いています。表し方には、いくつもの視点と、決着のつかない争いの跡が残る、としています（p.413）。</p>
 <p>原文：「Consensus is not necessary for cooperation nor for the successful conduct of work.」（Star &amp; Griesemer 1989, p.388）</p>
+</div></details><details class="sec" id="翻訳を一人の側からでなく多対多で見る" open><summary><h2 class="sec-h2">翻訳を、一人の側からでなく、多対多で見る</h2></summary><div class="secbody">
+
+
+<p><strong>スターとグリーズマー</strong><br>二人は、ラトゥール、カロン、ローの「翻訳」の論から出発します。その論では、起業家が味方を集め、味方の関心を自分の目標に合うように読み替え、自分を、誰もが必ず通る点にしていきます（1989 年、p.389）。</p>
+<p>二人は、この論に手を入れます。読み替えをしているのは一人ではなく、いくつもの立場の起業家が同時にしている、と書いています。強いて従わせるのでなければ、読み替える側は、ほかの立場の関心を損なわずに保たなければ、味方を失います（p.389）。</p>
+<p>ラトゥールらの型は、多くの味方の関心を一つの通り道へ絞る「漏斗」で、話は一人の管理者の側から語られます。二人の型は、いくつもの通り道と、いくつもの味方を結ぶ、多対多の型です。どの立場の見方にも、ほかより正しいという特権を置きません。素人の見方が専門家の見方より劣るとはしない、と書いています（pp.389–390）。</p>
+<p>翻訳は一通りに決まらない、とも書いています。だから、どの立場の人にとっても課題は、味方を失わずに、自分の手元の不確かさを、ひとまず減らすことになります（pp.390–391）。</p>
+<p>二人は、自分たちの分析も、館長と後援者の側に偏っていると断っています。記録が残っているのが、その側だからです（pp.390, 396）。</p>
+</div></details><details class="sec" id="やり方をそろえる" open><summary><h2 class="sec-h2">やり方をそろえる</h2></summary><div class="secbody">
+
+
+<p><strong>スターとグリーズマー</strong><br>館長のグリネルは、標本の集め方、保ち方、札の書き方、野外の記録の付け方を、細かく決めました。そのやり方は厳しいけれど単純で、生物学の理論を知らない素人でも覚えられました。それでいて、素人が集めた情報を、専門家が分析に使えるものにしました（1989 年、p.406）。</p>
+<p>二人は、味方には「しつけ」が要るが、しつけすぎてはいけない、と書いています。採集の決まりが面倒すぎれば、野営や獲物との知恵比べを楽しむ素人は離れていきます（p.407）。</p>
+<p>やり方をそろえることは、理論をそろえることと違う、と二人は書いています。そろえたのは「何を」「なぜ」でなく「どうやって」です。それで、進化についての考えの違いは脇に置かれたまま、手を動かす仕事に共通の足場ができました。やり方は、素人と専門家の共通語になった、としています（p.407）。</p>
+<p>一つ一つの決まりは、立場どうしの擦り合わせの記録でもある、と書いています（p.407）。ただ、やり方を管理するだけでは足りなかった、とも書いています。立場の違う人を協働させるには、ほかの手立てが要りました。それが境界物です（p.408）。</p>
+</div></details><details class="sec" id="境界物とはどんな物か" open><summary><h2 class="sec-h2">境界物とは、どんな物か</h2></summary><div class="secbody">
+
+
+<p><strong>スターとグリーズマー</strong><br>いくつもの社会的な世界にまたがって住み、それぞれの世界が求める情報を満たすもので、使う側それぞれの事情と制約に合わせて変わるほど柔らかく、それでいて場所をまたいで同じものと分かるほど丈夫なものを、境界物と呼びました（1989 年、p.393）。</p>
+<p>境界物は、共通の使い方ではゆるく形づくられ、それぞれの場で使うときに強く形づくられる、とも書いています。抽象のものでも具体のものでもよい、としています。世界ごとに意味は違っても、形は二つ以上の世界で見分けられるほど共通していて、それが訳す手立てになる、と書いています（p.393）。</p>
+<p>博物館の例では、標本、野外の記録、博物館そのもの、地域の地図が境界物です。二人は、こうした物は、誰かが設計したのでなく、立場の違う人が一緒に働くうちに生まれた、と書いています（p.408）。</p>
 </div></details><details class="sec" id="境界物にはどんな型があるか" open><summary><h2 class="sec-h2">境界物には、どんな型があるか</h2></summary><div class="secbody">
 
 
@@ -211,12 +263,40 @@
 <li>境界の一致：境目は同じで、中身の違う共通の物です。例はカリフォルニア州です。集める人の地図と生物学者の地図は、同じ州の輪郭の中に違う中身を描いていた、としています（pp.410–411）。</li>
 <li>標準の様式：散らばった働き手のあいだで、共通に伝え合うための決まった形です。例は、集める人が動物を得たときに書き込む用紙です（p.411）。</li>
 </ul>
-<p>出典：上と同じ <a href="https://doi.org/10.1177/030631289019003001">Star &amp; Griesemer (1989)</a>（本文で確認。pp.410–411。読んだ写しは上と同じ<a href="https://courses.dubberly.com/design_theory/09._Star_Griesemer_1989.pdf">授業の頁の PDF</a>）。</p>
+<p>四つの型のうち、境界の一致の例は、起業家の動き方をよく見せています。グリネルとアレクサンダーは、州に線を引いて自然を残す、という、大学の学長、自然好きの人、後援者と共にできる目標から事業を始めました。グリネルにとって州は野外の実験室で、大学にとっては州の人々に仕える務めで、素人にとっては保全の場でした。二人は、この弱い取り決めには利点が多い、と書いています。グリネルは、それを資金と保全団体との同盟に変え、自分の理論の土台にしていきました（pp.409–410）。</p>
 <p>原文：「This is not an exhaustive list by any means.」（Star &amp; Griesemer 1989, p.410）</p>
+</div></details><details class="sec" id="周縁の人と境界物の違い" open><summary><h2 class="sec-h2">周縁の人と、境界物の違い</h2></summary><div class="secbody">
+
+
+<p><strong>スターとグリーズマー</strong><br>いくつもの世界に属する人を、社会学では周縁の人と呼んできました。周縁の人は、片方の世界の人として振る舞う、一つの世界へ移ろうとする、二つのあいだを行き来する、といったやり方で、自分を保ちます。二人は、これを、いくつもの世界に属する物を考えるための比喩の源にしています（1989 年、p.411）。</p>
+<p>ただし、物は人と違って、自分の所属を省みて扱うことをしない、と書いています。境界物を扱うのは、仕事が重なる所での科学者、採集家、管理者です。そのやり方は、周縁の人のやり方と、ゆるくしか比べられない、としています（p.412）。</p>
+<p>境界物は、ぶつかりうる関心を満たす手立ての一つです。ほかの手立てとして、二人は、表し方の押しつけ、強制、黙らせること、分断を挙げています（p.413）。</p>
+<p>論文は、博物館を情報を扱う仕組みの一つのモデルとして読めると結びます。そして、これからは進化論の歴史と、込み入った計算機システムの設計で、同じ問いを調べる、と書いています（p.414）。</p>
+<p>出典：Star, S. L., &amp; Griesemer, J. R. (1989). <a href="https://doi.org/10.1177/030631289019003001">Institutional Ecology, ‘Translations’ and Boundary Objects: Amateurs and Professionals in Berkeley’s Museum of Vertebrate Zoology, 1907–39</a>. <em>Social Studies of Science</em>, 19(3), 387–420（本文で確認。pp.387–414。読んだ写しは<a href="https://courses.dubberly.com/design_theory/09._Star_Griesemer_1989.pdf">授業の頁に置かれた出版社の版の PDF</a>で、上げた人の権利は未確認）。</p>
+</div></details><details class="sec" id="チームと-ai-エージェントとの協働への手がかり" open><summary><h2 class="sec-h2">チームと AI エージェントとの協働への手がかり</h2></summary><div class="secbody">
+
+
+<p>境界物は、のちに経営学の知識の論に取り込まれました。経営学者のカーライルは、組織の知識の境目を三つに分けた論で、新しく市場に入る会社は、新しい知識と、分野の境目の新しい扱い方を持ち込む、と書いています。その扱い方の例として、組織の新しい組み立て、共通のやり方と並べて、境界物を挙げています（2004 年、p.15）。カーライルの論は「<a href="knowledge-boundaries.html">知識の境目とは</a>」にあります。</p>
+<p>AI エージェントとの協働に、この見方を当てる論文も出ています。リウは、査読前の論文で、計画する役、調べる役、確かめる役などに分かれた AI エージェントの集まりを、組織の行動として読みました。その中で、境界物が世界をまたげるのは丈夫で柔らかいからだ、というスターとグリーズマーの見方を引いています。仕事の文脈が、エージェントのあいだ、記憶の仕組み、道具、確かめる人のあいだを動くたびに、境目の問題が起きる、と書いています。その境目は社会のものだけでなく、作りのものでもある、としています（Liu 2026, p.4）。</p>
+<p>協働の背後にある気持ちについても、手がかりがあります。原典は、信頼という語を使っていません。ただ、気持ちの語は何度も出てきます。後援者にとって自然史は、情熱を注ぐ趣味であり、市民の務めでもありました（Star &amp; Griesemer 1989, p.401）。グリネルは、採集家の楽しみを損なわないように、やり方を決めました（p.407）。二人は、立場の重なりを扱う論として、時間・金・技能・感情への関与からなるガーソンのモデルを引き（p.412）、いくつもの世界に属する人の、所属と忠誠の悩みにも触れています（p.411）。一方でリウは、AI エージェントの集まりの動き方は、動機、自分が誰かという感覚、信頼、道徳上の責任には支えられておらず、文脈の作り（指示、記憶、記録、型、道具、確かめ、権限）に支えられている、と書いています（Liu 2026, p.1）。</p>
+<p>ここからは、このサイトの読みです。原典は AI を論じていません。人と AI エージェントのチームでも、合意を先に作らずに、同じ記録・同じ図・同じ様式を、立場ごとに違う意味で使いながら仕事を進める場面があるかもしれません。そのとき、どの物が境界物として働いているかを見ることは、チームの作り方を考える手がかりになるかもしれません。また、人どうしのチームでは、境界物が知を運ぶ背後で、信頼のような心の側の関係が働いているのかもしれません。知識が人から人へ伝わるときの信頼は「<a href="knowledge-trust.html">知への信頼とは</a>」にあります。博物館を、研究機関と企業・Wikipedia・AI エージェントのチームに置き換えて並べた表は「<a href="boundary-objects-ai.html">境界物の論を、AI と働く場に当てる</a>」にあります。</p>
+<p>出典：</p>
+<ul>
+<li>Carlile, P. R. (2004). <a href="https://warwick.ac.uk/fac/soc/wbs/conf/olkc/archive/oklc6/papers/carlile.pdf">The Dynamics of Firm Knowledge and Competitive Advantage: A Framework and Case Example</a>（学会の発表原稿。本文で確認。p.15）。</li>
+<li>Liu, C. (2026). <a href="https://arxiv.org/abs/2606.30986">The Organizational Behavior of Agentic AI: Context, Boundaries, and Collective Intelligence in Human-Agent Workflows</a>. arXiv:2606.30986（査読前。本文で確認。pp.1, 4）。</li>
+</ul>
+</div></details><details class="sec" id="保持論点" open><summary><h2 class="sec-h2">保持論点</h2></summary><div class="secbody">
+
+
+<ul>
+<li>人と AI エージェントのチームで、境界物として働く物は何でしょうか。</li>
+<li>境界物が知を運ぶ背後で、信頼や気持ちは、どう働いているのでしょうか。人と AI エージェントのチームでは、それは何に置き換わるのでしょうか。</li>
+<li>境界物が、誰かが設計せずに仕事の中から生まれるものなら、チームを作る側は、何をすればよいのでしょうか。</li>
+</ul>
 </div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 
 
-<p>最初の章の一段目は、プロジェクトデザイン概論から言葉を変えずに移した段です（2026-12-19）。そのあとの段と四つの型の章は、原典の本文から足しました（2026-12-20）。並びと章の頭の文は、まだ整えていません。立場の違う人のあいだのすれ違いが、プロジェクトの話にどう関わるかは「<a href="susumekata.html#ps-words">プロジェクトデザイン概論</a>」にあります。文責は Claude です。</p>
+<p>このページは、pjdhiro の依頼で、Claude がスターとグリーズマーの論文の本文を読んで書きました。最初は、プロジェクトデザイン概論から移した一段と、四つの型だけのページでした（2026-12-19）。2026-12-20 に、原典の筋を一通り追う形に広げ、チーム・起業家・協働という経営の問いとして読む章立てにしました。立場の違う人のあいだのすれ違いが、プロジェクトの話にどう関わるかは「<a href="susumekata.html#ps-words">プロジェクトデザイン概論</a>」にあります。文責は Claude です。</p>
 </div></details>
             </article>
             <footer class="reader-footer">

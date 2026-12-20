@@ -276,7 +276,8 @@ def _w(s, size=18):
 def draw_interface(a):
     """約束（«interface»）と、それを満たす見方（Realization）"""
     W, ix, iw = 1200, 380, 440
-    if len(a["realizations"]) > 4:  # 二列のとき、いちばん長い名の箱が収まる幅にする
+    tall = len(a["realizations"]) > 4 or max(_w(r) for r in a["realizations"]) + 30 > 250  # 一段の箱（幅 250）に収まらない名があるときも二列
+    if tall:  # 二列のとき、いちばん長い名の箱が収まる幅にする
         W = max(W, 2 * (max(320, max(_w(r) for r in a["realizations"]) + 30) + 80))
         ix = W // 2 - iw // 2
     top = 84 + 36 * len(a["ops"])
@@ -285,7 +286,7 @@ def draw_interface(a):
          f'<line x1="{ix}" y1="86" x2="{ix + iw}" y2="86" stroke="{MID}" stroke-width="2"/>']
     b += [_t(ix + 18, 116 + 36 * i, o + "()", 18, "start") for i, o in enumerate(a["ops"])]
     n, rw = len(a["realizations"]), 250
-    if n > 4:
+    if tall:
         return _draw_interface_tall(a, W, ix, iw, top, b)
     gap, ry = (W - n * rw) / (n + 1), top + 130
     for i, r in enumerate(a["realizations"]):
