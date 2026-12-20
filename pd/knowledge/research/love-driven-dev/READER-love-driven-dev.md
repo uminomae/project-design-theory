@@ -581,7 +581,7 @@ pjdhiro は、この探究で、少なくとも「価値創造とは何か」に
 
 <details><summary>詳しく — 五つの段を、ここまでの章から</summary>
 
-顧客が何を知り、何を当たり前と感じているかは、場の中で育ちます。社会の側が何を認識しているかで、同じ製品に感じられる価値も変わります（[儲けることと、価値を認識できること](#ldd-profit-aware)）。
+顧客が何を知り、何を当たり前と感じているかは、場の中で育ちます。社会の側が何を認識しているかで、同じ製品に感じられる価値も変わります（[儲けることと、価値を認識できること](ldd-input.html#ldd-profit-aware)）。
 
 波は、分かれることです。同じ場の中に差が生まれることで、顧客と製品が、求める側と差し出す側として向かい合います。
 
@@ -1477,181 +1477,18 @@ Love駆動開発は、手順の形をとりません。pjdhiro は、Love駆動�
 
 <!--OPEN-->
 
-では、入力を整えると、何が変わるのでしょうか。
+<a id="ldd-effects"></a>では、入力を整えると、何が変わるのでしょうか。
 
-### <span class="toc-sec"></span>入力を整えると、見る向きが一つ加わる
+受け取った言葉や数字に、渦を渦として扱っていないかと問うと、名前の付いた形だけを見ていたところに、その形を生んでいる場の側から見る向きが、一つ加わります。
 
-分析というと、一つの見方をじっと突き詰める姿が浮かびます。身の回りには、見方を足す分析もあります。健康診断の胸の写真に影が見つかると、精密検査では、CT で体の周りをぐるりと回りながら、いくつもの向きから測ったデータから断面の像を組み立て、一枚の写真では分からなかった影の大きさや深さを確かめます。道を選ぶナビも、平らな道の地図に、渋滞や工事、時間帯の混み方を重ねて、いちばん早い道を出します。地図の上でいちばん近く見える道が、重ねた情報で見ると、いちばん遅いこともあります。3D の眼鏡が、わずかにずれた二枚の絵から奥行きを生むのも、同じ形です。分析は、一つの見方を深く掘ることだけでなく、見方の軸を足して、平らに見えていたものを奥行きのある形で見ることでもあります。
-
-入力を整えることも、この形をしています。受け取った言葉や数字に、渦を渦として扱っていないかと問うと、名前の付いた形だけを見ていたところに、その形を生んでいる場の側から見る向きが、一つ加わります。
-
-<a id="ldd-effects"></a><strong>pjdhiro の見方：</strong>視点が多いと数直線が平面になるくらいの理解度と表現力になる。……渦のように認知しやすいものに惑わされることが減る。
-
-pjdhiro は、入力を整えることの効き目を、軽く考えても二種類と見ています。分析が鋭くなることと、バイアスが減ることです。ほかに、適用条件がわかる、定性的なことへの配慮ができる、変化に強くなる、なども挙げています。視点や次元が増えると、一列の数で見ていたものが面で見えるようになり、名前の付いた渦を、場から切り離された物として扱う誤りも起きにくくなります。理論や常識がどこまで効くかが見え、数に出ないものや、計画の外で起きること、これから起きるかもしれないことも、取りこぼしにくくなります。ただし、Love駆動開発を知っても、成功が約束されるわけではありません。その利点は、成功の確率を下げないようにすることにあるのかもしれません。使う人の認知レベルや性格によって、効き方も変わります。
-
-### <span class="toc-sec"></span>分析が鋭くなり、バイアスが減る
-
-<details><summary>詳しく — ① 分析が鋭くなる（二つの軸で見る、いくつもの見方を使う）</summary>
-
-<a id="ldd-use-1"></a>視点や次元が増えると、一列の数で見ていたものが、面で見えるようになります。pjdhiro は、理解度と表現力が、数直線が平面になるくらい変わると見ています。このページでは、[生存と信頼の二つの信号](#ldd-signals)と、直角に立つもう一本の軸である[虚軸](#ldd-kesson)が、その増えた軸にあたります。
-
-経営の実務にも、軸を増やして見る道具があります。1970 年、ボストン・コンサルティング・グループの創業者ヘンダーソンは、製品を市場の成長率と（相対的な）市場占有率の二つの軸で四つに分け、それぞれを「金のなる木」「花形」「問題児」「負け犬」（原文は cash cows・stars・question marks・pets）と呼びました。成長だけ、利益だけ、という一つの物差しでは見えない、事業の組み合わせの釣り合いが見えるようになります。
-
-<details><summary>注 — この二つの軸の、その後</summary>
-
-この二つの軸は、今もそのまま当てはまるわけではありません。同じ会社は 2014 年の振り返りで、市場占有率がもう、続く業績を直接には予測しないこと、米国の上場企業を事業の単位に見立てて比べると、調べた業界の 75% で、事業が区分のあいだを移る速さが上がり、それらの業界では一つの区分にとどまる平均の期間が、1992 年の約 4 年から 2012 年の 2 年足らずに縮んだことを書いています。
-
-</details>
-
-研究の側では、一人の中でも、最初の答えとは少し違う知識に戻って二つ目の答えを出し、二つを平均すると、誤りが減るという研究があります（ヘルツォークとヘルトヴィヒ、2009 年）。
-
-<details><summary>出典</summary>
-
-<!--REF:意思決定とバイアス-->
-
-出典：Henderson (1970) "[The Product Portfolio](https://www.bcg.com/publications/1970/strategy-the-product-portfolio)", BCG（BCG が公開している頁で本文照合済）／Reeves, Moose & Venema (2014) "[BCG Classics Revisited: The Growth Share Matrix](https://www.bcg.com/en-gb/publications/2014/growth-share-matrix-bcg-classics-revisited)", BCG（BCG が公開している頁で本文照合済）／Herzog & Hertwig (2009) "[The wisdom of many in one mind](https://doi.org/10.1111/j.1467-9280.2009.02271.x)", *Psychological Science* 20(2):231（マックス・プランク人間発達研究所の図書館にあった誌面の PDF の Wayback の記録（2017 年 8 月 9 日）で本文照合済。p.231 の要旨）。
-
-</details>
-
-</details>
-
-<details><summary>詳しく — ② バイアスが減る（抽象を具体と取り違える誤りと、それを減らす方法）</summary>
-
-<a id="ldd-use-2"></a>渦のように認知しやすいものに、惑わされることが減ります。pjdhiro は、認知の歪みや限界への対処になると見ています。このページでは、「創造は、どんな形をしているのか」の章の畳み「[言葉は、波間に見えた渦の名前](ldd-creation.html#ldd-vortex)」で、人が名前を当てたのは認知しやすい形だった、と見ました。名前の付いた渦を、場から切り離された物として扱うところで、誤りが起きやすくなります。
-
-哲学者のホワイトヘッドは、1925 年の『科学と近代世界』の第 3 章で、抽象を具体と取り違える誤りを「置き違えられた具体性の誤り」と名付けました。同じ箇所で、知性がこの罠に落ちる必要はない、とも書いています。抽象を捨てるのでなく、抽象だと分かったうえで使う、という向きです。渦に名前を当てることと、名前の付いた渦を物として扱うことの違いは、この区別と同じ形をしています。
-
-心理学では、偏りを減らす方法が調べられてきました。モアウェッジらは 2015 年、二つの実験で三つずつのバイアス（確証バイアスやアンカリングなど）を扱い、ゲームか動画で一度訓練するだけで、偏りが中程度から大きな幅で減り、8 週後または 12 週後も効果が残ったと報告しています。
-
-投資の実務でも、同じことが語られてきました。バーバーとオディーンは 2000 年、米国の一つの証券会社の 6 万 6 千あまりの家計の売買（1991〜1996 年）を調べ、いちばんよく売買した家計の、取引の費用を引いた年の成績が 11.4% で、市場の 17.9% を大きく下回ったことを示し、その売買の多さを自信過剰で説明できる、と論じました。投資家のチャーリー・マンガーは 1994 年の講演で、「ハンマーしか持たない人には、どの問題も釘に見える」という言い回しを引き、いくつもの分野の考え方を格子のように組み合わせて持つよう勧めました。視点を増やすことと、偏りを減らすことを、一つの手立てとして語っている例です。
-
-<details><summary>出典</summary>
-
-<!--REF:意思決定とバイアス-->
-
-出典：Whitehead (1925) *[Science and the Modern World](https://www.gutenberg.org/ebooks/68611)*, Chapter III（Project Gutenberg にあるパブリックドメインの Macmillan 1925 年の版で本文照合済。第 III 章、本の索引で p.72）／Morewedge, Yoon, Scopelliti, Symborski, Korris & Kassam (2015) "[Debiasing decisions](https://openaccess.city.ac.uk/id/eprint/12324/)", *Policy Insights from the Behavioral and Brain Sciences* 2(1):129（City, University of London の機関リポジトリにある著者稿で本文照合済。著者稿 pp.2–3）／Barber & Odean (2000) "[Trading is hazardous to your wealth](https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/Individual_Investor_Performance_Final.pdf)", *Journal of Finance* 55(2):773（著者 Odean のカリフォルニア大学バークレー校の頁にある誌面の PDF の Wayback の記録（2026 年 10 月 6 日）で本文照合済。p.773 の要旨）／Munger (1994) "[A Lesson on Elementary, Worldly Wisdom](https://www.stripe.press/poor-charlies-almanack/book)", 南カリフォルニア大学での講演（出版社 Stripe Press が公開している *Poor Charlie's Almanack* のウェブ版の Talk Two で本文照合済）。
-
-</details>
-
-</details>
-
-人の心のいまを分析するときに、いくつもの見方を重ねて使う pjdhiro のやり方の事例は、「心の現状分析手法」にまとめています。
+この章の本文は、別のページに分けました。
 
 <div class="reader-linkcards">
-<a class="reader-linkcard glow-link" href="psyche-asis.html">
-<img class="reader-linkcard__thumb" src="../assets/ogp/psyche-asis.png" alt="" width="1200" height="630" loading="lazy">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">心の現状分析手法（私の場合）</span><span class="reader-linkcard__sub">初期化する・溶け込む・照らし合わせる・要因に分ける・モデル化する。自分や目の前の人の心のいまを見る、pjdhiro のやり方の事例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/psyche-asis.html</span></span>
+<a class="reader-linkcard glow-link" href="ldd-input.html#ldd-effects">
+<img class="reader-linkcard__thumb" src="../assets/ogp/love-driven-dev-dark.jpg" alt="" width="720" height="378" loading="lazy">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">入力を整える：入力を整えると、何が変わるか</span><span class="reader-linkcard__sub">見る向きが一つ加わると、分析・偏り・適用条件・数に出ないもの・計画の外のことの受け取り方が変わる。効き方は、使う人と立場で変わる。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/ldd-input.html#ldd-effects</span></span>
 </a>
 </div>
-
-### <span class="toc-sec"></span>ほかに、何が変わるのか
-
-<details><summary>詳しく — ほかに：適用条件がわかる</summary>
-
-<a id="ldd-use-3"></a>理論や常識が、どこまで効くかが見えるようになります。pjdhiro は、これをこの読み物の大きな貢献と見ています。
-
-<strong>pjdhiro の見方：</strong>既存のカルチャーや価値観・視点のメジャーなものを並べ、それが何で駆動しているのかを言葉にし、それらでは説明できない、または、うまくいかない、そういうものに対応するために Loveと呼びたいもの　を知ることで、善とされたものが条件付きであったことに気づくのではないか？
-
-その条件が見えてくる例として、pjdhiro は、メタ認知と、他者の視点を取ることを挙げています。
-
-<strong>pjdhiro の見方：</strong>例えば　メタ認知は自己の対象化であり他者視点取得はとある自我の発達段階にとって成長を意味するが、その段階に到達している人は停滞を意味する。などの既存理論の効く範囲を特定していけますね。
-
-他者の視点を取ることが良いことかどうかは、pjdhiro の見方では、その人が発達のどの段階にいるかで変わります。[利益と長期の問い](business-words.html#ldd-profit)も、pjdhiro が、善いとされることが条件付きの正解である例として挙げたものです。このページの表では、[経営学の表](#ldd-management)の「効果的な状況」の列と、[心の言葉の表](business-words.html#ldd-words)の「効く条件」の行に、それぞれの条件を書いています。
-
-<details><summary>詳しく — 自己の対象化、他者の視点、段階ごとに対象にできるもの</summary>
-
-メタ認知は、意識の研究では、認知を対象とする高次の過程と書かれます（Overgaard と Sandberg、2012 年）。自分が考えていることを、考えの対象として見る働きです。
-
-成人の発達の研究では、ある段階でその中から見ていて対象にできないものが、次の段階では対象として見えるようになる、と書かれます。オファロンは、一つの段階を一つの視点として定義し、何人称の視点を取れるかで数えています（2020 年、p.18。「[発達の段階で、何が脅威に見えるかが変わる](#ldd-stages)」の章）。自分の考えや価値観も、その中から見ているあいだは見えず、対象になったときに見えるようになります。自分自身も、この移り変わりの中で、少しずつ対象として見えるようになります。
-
-段階ごとに何が対象として見えるようになるかは、[自我の発達段階とは](developmental-stages.html#何を対象にできるかできないか)の「何を対象にできるか、できないか」の表に、オファロンとバルタの記述から要約して並べています。他者の視点と自分の見え方に関わるところを拾うと、2.0 で相手から自分がどう見えるか、2.5 で相手の気持ち、3.0 で少し離れて見た自分、4.0 で考えている自分と、自分の価値観が育ちや文化で作られたこと、4.5 で相手が自分をどう見ているかと、自分の意味づけの仕組みが、対象として見えるようになります。
-
-クック＝グロイターの段階の記述にも、他者の見方の扱いが段階ごとに出てきます。専門家の段階では、他人の見方に開くと今の確かさを失うことが、怖れになります（2013 年、pp.39–40）。多元の段階では、いくつもの視点が見えていて、公平さと声の尊重が強すぎると、一方的と見られる恐れから決められなくなる、と書かれています（pp.53・58–59）。前の段階の人にとって、他者の視点を取ることは、怖れを越えて、まだ対象にできなかったものを見えるようにすることにあたり、すでにいくつもの視点が見えている人にとっては、今いるところにとどまることにもなりえます。
-
-🚧 pjdhiro の言う成長と停滞を、この二つの段階の記述にこう当てるのは Claude の読みで、pjdhiro にはまだ確かめていません。主体と客体の考えを、キーガン（1982 年）の原典の本文で確かめることも、工事中です。
-
-<details><summary>出典</summary>
-
-<!--REF:心理学-->
-
-出典：[Overgaard & Sandberg (2012)](https://doi.org/10.1098/rstb.2011.0425) "Kinds of access: different methods for report reveal different kinds of metacognitive access", *Philosophical Transactions of the Royal Society B* 367(1594):1287（出版社の PDF の Wayback の記録（2019 年 10 月 27 日）で本文照合済。p.1287。照合の記録は「[意識とは](https://uminomae.github.io/project-design-theory/as/)」の文献の記録（意識と気づき）にある）／O'Fallon (2020) "[States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf)", *Integral Review* 16(1)（本文照合済。段階を視点として定義する p.18）／Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version（本文照合済。専門家 pp.39–40、多元 pp.53・58–59）。
-
-</details>
-
-</details>
-
-</details>
-
-<details><summary>詳しく — ほかに：定性的なことへの配慮ができる（測りやすいものだけを測ると）</summary>
-
-<a id="ldd-use-4"></a>数に出ないものを、取りこぼしにくくなります。このページでは、[虚軸](#ldd-kesson)の値が、記号の上では 0 に読まれることを見ました。信頼に関わる価値や、形容詞の数ほどの軸でできている価値も、数に載せると抜け落ちやすいものです。
-
-社会心理学者のキャンベルは、1976 年の論文で、少なくとも米国で見た傾向として、量的な社会指標を社会の意思決定に使えば使うほど、その指標は歪められる圧力を受けやすくなり、見張るはずの社会の動きを歪めやすくなる、と書きました。数に載せた時点で、数に載らないものは見張りの外に出ます。
-
-<details><summary>出典</summary>
-
-<!--REF:意思決定とバイアス-->
-
-出典：Campbell (1976) "[Assessing the Impact of Planned Social Change](https://jmde.journals.publicknowledgeproject.org/index.php/jmde_1/article/view/297)", Western Michigan University の Evaluation Center の Occasional Paper Series 8（*Evaluation and Program Planning* 2(1):67, 1979 にも所収。リンク先の *Journal of MultiDisciplinary Evaluation* 7(15), 2011 の再掲（オープンアクセス誌の出版社の版）で本文照合済。p.34）。
-
-</details>
-
-</details>
-
-<details><summary>詳しく — ほかに：変化に強くなる（点と点は、振り返ってつながる）</summary>
-
-<a id="ldd-use-5"></a>計画の外で起きることを、取りこぼさずに受け取れるようになります。これから起きるかもしれない変化にも、起きる前から構えていられます。このページでは、[一人の中で点がつながること、場が揺らいでいること](#ldd-question)、[期待は裏切られてからがキックオフ](trust.html#ldd-expect)という pjdhiro の見方、レジリエンスを新たな自分が創られていく過程と見る pjdhiro の見方（[心の言葉の表](business-words.html#ldd-words)）が、ここにつながります。
-
-スティーブ・ジョブズは、2005 年 6 月 12 日、スタンフォード大学の卒業式のスピーチで、大学をやめたあとにもぐり込んだカリグラフィーの授業が、10 年後に最初のマッキントッシュの美しい文字につながった話をしました。そして、点と点は先を見てつなぐことはできず、振り返ってつなぐしかない、だから、点はいつか何らかの形でつながると信じるしかない、と話しました。pjdhiro は、一人の中で準備が始まっていたかのように感じることを、この話に近いと見ています。
-
-<details><summary>出典</summary>
-
-<!--REF:意思決定とバイアス-->
-
-出典：Jobs (2005) "[You've got to find what you love](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)", スタンフォード大学の卒業式のスピーチ（Stanford Report, 2005 年 6 月 14 日に全文。リンク先と元の頁の Wayback の記録（2024 年 5 月 15 日・2005 年 6 月 17 日）で本文照合済）。
-
-</details>
-
-</details>
-
-### <span class="toc-sec"></span>効き方は、使う人と立場で変わる
-
-<details><summary>詳しく — 効く範囲と相性</summary>
-
-pjdhiro は、Love駆動開発をテストコードにたとえています。
-
-<strong>pjdhiro の見方：</strong>たくさんあるテストコードの一つですよ。私の論で分解できるものがある。誤解を解くように。それは使用者の認知レベルや性格によっても違う。相性はありますね。
-
-引用のとおり、使う人の認知レベルや性格によって、効き方が変わります。「[事業の言葉は、どこで誤解されるか](business-words.html#ldd-creation)」の章の価値創造の段で作る人について書いたように、使う人もまた、一つの渦と見ることができます。使うのは、経営者や指示を出す側とは限りません。
-
-</details>
-
-<details><summary>詳しく — 指示を受ける側にとって</summary>
-
-pjdhiro は、「そんな調査をせずとも作るのがプロでしょう」とべき論を押し付けてくるクライアントもいる、と言います。創造は人の能力でなんとかするもの、という見方が、べき論として出た形と読めます。
-
-<strong>pjdhiro の見方：</strong>そういうクライアントに巻き込まれないために生きる術かもしれませんね
-
-指示の出どころが、価値を記号の側だけで、創造を能力の側だけで見ているところにあると分かれば、べき論を自分の足りなさとして受け取らずに済むのかもしれません。
-
-</details>
-
-<details><summary>詳しく — 儲けることと、価値を認識できること</summary>
-
-<a id="ldd-profit-aware"></a>
-pjdhiro は、価値は顧客の意識で生まれ、顧客の知識や意識で変わるものと見ています。社会の側が公害や副作用を認識していなければ、悪い製品にも価値があることになり、取り繕いと副作用だらけの製品を販売するほうが儲かり、それを知っている人は倫理観で儲からない、と見ています。
-
-<strong>pjdhiro の見方：</strong>ビジネスで儲けることと、価値を認識できることは別。知らない方が儲かることも多い。顧客との相性で決まるということへの気づきでもあります
-
-善悪で裁かずに、何が価値として認識されているかを、構造として見ることができます。
-
-</details>
-
-<aside id="ldd-go-listening" class="reader-listening glow-card" aria-labelledby="ldd-go-listening-title">
-  <h3 id="ldd-go-listening-title" class="reader-listening__title">あわせて聴きたい</h3>
-  <p>おっくせんまん。一点へ収束しそうな瞬間に、数字を剥がす。裁かず、固定せず、出来事を模様として見る。</p>
-  <iframe class="reader-listening__audio" src="https://open.spotify.com/embed/track/4JK0mde40oht6yuwDS2qYE" title="Spotifyで聴く 郷ひろみ「2億4千万の瞳 -エキゾチック・ジャパン-」" width="100%" height="152" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
-</aside>
 
 ## 後半の答え
 
