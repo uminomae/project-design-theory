@@ -2912,7 +2912,7 @@
       ],
       "status": "live",
       "image": "../assets/img/concept-what-is-interpersonal-skills-definition.svg",
-      "alt": "人間関係のスキルのクラス図。言い方の下位は、社会的知能・情動知能・関係のスキル・ソフトスキル・このサイトの一旦の定義（強めて描く）。",
+      "alt": "人間関係のスキルのクラス図。言い方の下位は、社会的知能・対人的知能・情動知能・関係のスキル・協働・ソフトスキル・非認知能力・このサイトの一旦の定義（強めて描く）。",
       "caption": "人間関係のスキルを一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
