@@ -18,6 +18,8 @@
    アダプタの表の 1 列目と同じ並びか（二枚をまたぐ点検）。
 7. 段 6：やり方・アダプタ・テストコード・記録のページは、図「（ページ）-uml」を開いて置き、置いた図が今の印と形から描いたものと同じか。
 8. 公開の概念ページ（concept-pages.json の type が concept で、html を持つもの）は、どれも印を持つ（2026-12-17。印の無いページを残さない）。
+   class の印のページは、class のほかの印（性質・下位・関連・制約など）を一つは持つ（2026-12-20。class だけは空の図）。
+   noindex で章の見出しが 🚧 工事中のページは、止めずに知らせる。
 9. 種類と形（§8.5・2026-12-18）：class の印に抽象（| abstract）を付けない。標準ライブラリ（std-lib）に
    下位の組（genset）が無ければ知らせる（該当無しの書き方を決めてから止める）。自作ライブラリの一般化・«区別» は
    要るときだけなので見ない（2026-12-19・設計書に合わせた）。
@@ -142,6 +144,14 @@ def main():
             errs.append(f"{rel}：class の印が {md.count('<!--UML:class ')} 個（ページに一つ）")
             bad = True
         marked[page] = (rel, md, bad)
+        # 中身の印（§8.5・2026-12-20）：class の一行だけでは、箱一つと «manifest» の矢の空の図になる。
+        # 工事中のページ（noindex で、章の見出しが 🚧 工事中）は知らせるだけ
+        if not set(re.findall(r"<!--UML:([a-z]+) ", md)) - {"class"}:
+            html = PD / "reader" / f"{page}.html"
+            wip = (re.search(r"^#+ 🚧", md, re.M) and html.exists()
+                   and '<meta name="robots" content="noindex">' in html.read_text(encoding="utf-8"))
+            msg = f"{rel}：class の印だけで、性質・下位・関連・制約の印が無い（図が空になる。設計書 §8.5「中身の印」）"
+            (notes if wip else errs).append(msg + ("。工事中なので止めない" if wip else ""))
         # 種類と形（§8.5・2026-12-18）：種類から引く形は、§6 の書き方の決まりの写しだけ
         tp = REPO / "pd" / "scripts" / f"reader-{page}-template.html"
         km = KTYPE.search(tp.read_text(encoding="utf-8")) if tp.exists() else None
