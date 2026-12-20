@@ -60,7 +60,7 @@ related_concepts: [...]                        # 任意
 4. `pd/wiki/log.md` の末尾に一行の記録を足す（形は下）。
 5. `cd pd && node scripts/wiki-lint.mjs` で `pd/wiki/health/` の報告を書き直す。`index.md` に載せる新しいページがあれば `node scripts/generate-wiki-index.mjs`。
 6. `bash scripts/check.sh` を通す（孤立ページ・不在の出典・旧用語・読めない原典・文字化けを止める。古いページの数は知らせるだけ）。
-7. commit し、芯（`docs/rules/core.md`）の 7 のとおり develop に取り込む。
+7. commit し、取り込む commit と確かめ用の URL を示して pjdhiro の許可を得てから、芯（`docs/rules/core.md`）の 7 のとおり develop に取り込む。
 8. 確かめ用サーバー（skill `verify`）の `/wiki/` で、直したページが組み直されて出ていることを見る（`scripts/serve.sh` が `pd/wiki/` の変化で Quartz を組み直す）。worktree に `pd/quartz/node_modules` が無ければ /wiki/ は組まれないので、取り込んだあとに 3001（本体の develop）で見る。公開（main）のあとは、Pages の `/project-design-theory/wiki/` でも見る。
 
 ## log.md の形
@@ -92,7 +92,7 @@ wiki の週の作り直し（<セッションの記録の名前> から）。
 <node pd/scripts/wiki-stale-check.mjs --weekly --log … の一覧をそのまま>
 - 正本に無いことは足さない。引用は正本の文のまま。直す必要が無いと確かめたページは compiled を今日にする（compiled がもう今日なら checked に今の時刻を書く）。
 - 終わったら pd/wiki/log.md に一行足し、node pd/scripts/wiki-stale-check.mjs --list で、渡した一覧が出なくなったこと（--weekly は印を付けるので、確かめには使わない）、bash scripts/check.sh が通ることを見る。
-- 本体の checkout の develop に取り込んで push する。main へは送らない（公開は pjdhiro が決める）。
+- 取り込む commit と確かめ用の URL を示して pjdhiro の許可を得てから、本体の checkout の develop に取り込んで push する。main へは送らない（公開は pjdhiro が決める）。
 - 済んだら、直したページと残したことを短く報告する。
 ```
 
