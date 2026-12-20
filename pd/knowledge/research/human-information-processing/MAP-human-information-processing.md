@@ -146,7 +146,37 @@ A 解剖
 
 - 見えること（Claude の整理）：二つの語彙とも、認知と情動を別の枝に置き、信号の伝達は心の語とは別の木（GO は biological regulation、MeSH は G の木）に置く。内受容は MeSH では知覚の下にある。「人の処理だけを指し、身体の信号まで包む」一語は、二つの語彙の中に見つからなかった（引いた語の範囲で）。
 
-## 3. 地図（四つの概念 × 外の語）
+### 2-7. 免疫の働き（2026-12-21 に足した）
+
+| 出典 | 定義・書き方 | 照合の状態 |
+|---|---|---|
+| GO:0002376 immune system process | "Any process involved in the development or functioning of the immune system, an organismal system for calibrated responses to potential internal or invasive threats." | 本文照合済（QuickGO、GO の版 2026-12-16） |
+| GO:0019221 cytokine-mediated signaling pathway | is_a cell surface receptor signaling pathway → signal transduction → part_of signaling。免疫の枝の下には無い | 本文照合済（QuickGO） |
+| MeSH D055633・D015213・D055809 | 免疫系の現象・神経と免疫の関わり・病気のときの行動（Behavior の下） | 本文照合済（id.nlm.nih.gov、2026-12-21） |
+| OpenStax *Psychology 2e* 14.3 | "the immune system is the body’s surveillance system"。精神神経免疫学は心の要因が免疫に働く向き | 本文照合済 |
+| Dantzer ら 2008 *Nat Rev Neurosci* 9(1)（10.1038/nrn2297） | p.1 "Sickness is a normal response to infection, just as fear is normal in the face of a predator." p.2 動機の状態・迷走神経などの求心性の道 | 本文照合済（PMC2919277 の著者稿の頁） |
+| Harrison ら 2009 *Biol Psychiatry* 66(5)（10.1016/j.biopsych.2009.03.007） | 要旨：健康な男性 16 人・チフスの予防接種。難しい課題の最中に体の内側の状態を表す領域が働き、疲れと混乱の個人差を予測。結びは示唆。"reorient basic motivational states" | 本文照合済（Europe PMC の全文 XML） |
+
+### 2-8. 情動調整（emotion regulation。2026-12-21 に足した）
+
+| 出典 | 定義・書き方 | 照合の状態 |
+|---|---|---|
+| Gross 1998 *Rev Gen Psychol* 2(3)（10.1037/1089-2680.2.3.271） | p.275 定義、p.276 coping との区別、p.281 五つの過程、p.282 認知の変化 | 本文照合済（研究室の公開の版の写し） |
+| MeSH D000080103 Emotional Regulation | Emotions と Self-Control の下。coping とは別の語 | 本文照合済（2026-12-21） |
+| GO | 当たる語は無い（近いのは GO:0050894 determination of affect） | 本文照合済（QuickGO） |
+
+- 語の選び：coping は負の情動を減らすことに重きがあり（Gross p.276）、affect regulation はそれらを包む上の語なので、情動調整を行の名にした。
+- 当たらない所：感情処理とはの処理の段の受容と、自他の感情を分ける所は、Gross の五つの中に語が無い。
+
+### 2-9. 機械の情報処理（2026-12-21 に足した）
+
+| 出典 | 書き方 | 照合の状態 |
+|---|---|---|
+| Newell & Simon 1976 *Commun ACM* 19(3)（10.1145/360018.360022） | p.116 物理記号系の仮説。p.119 人の記号的なふるまいは物理記号系だから。p.120 計算機と人の両方を直列の系として見る。p.124 目と耳の並列の処理が人と機械を分ける。p.125 記号系の二大分類は人と計算機 | 本文照合済（出版社の PDF の Wayback の写し） |
+
+- 置き場：語が人に限らないので、ページの表の行には置かず、「並べて分かること」の段に、記号情報処理の面の重なりとして書いた。
+
+## 3. 地図（2026-12-20 の版。12-21 に、意識とはを根にした表へ組み直した。今の表は公開ページの正本にある）
 
 縦が外の語、横がこのサイトの概念。升の印は「その外の語が描くものの中に、このサイトの概念の面が見える」こと。○ は原典の言葉から読める、△ は Claude の読み（原典は言っていない）、空欄は見えない。升の印は、同じ所を指すという意味ではない。
 
@@ -163,11 +193,11 @@ A 解剖
 ## 4. 空き（どれにも収まらない・まだ照らしていない）
 
 - 人の処理だけを指し、身体の信号まで包む一語：教科書（OpenStax）・GO・MeSH・読めた論文の中には、一語では見つからなかった。Issue の「まだ見つかっていない」は、引いた範囲ではそのまま残る。
-- 免疫の信号：as の記録に、生体の免疫の信号を扱う原典で本文照合済のものは無い（Dickerson, Gruenewald & Kemeny 2004 は要旨まで）。信号とはの例にも無い。
-- 感情を受け止め、整理する処理に当たる外の語：情動の調整（emotion regulation）などが候補だが、原典を読んでいない。
-- 意識の外の処理：内受容・感情の状態・評価の多くが意識の外で進む、と外の論は書く。このサイトの二つの側面のどちらに置くか、どちらでもないかは、決まっていない。
+- 免疫の信号：2026-12-21 に 2-7 で照らし、公開ページの表に行を足した。
+- 感情を受け止め、整理する処理に当たる外の語：2026-12-21 に情動調整を 2-8 で照らした。受容と、自他の感情を分ける所は、まだ語が無い。
+- 意識の外の処理：2026-12-21 に、根の意識とはの「体に湧いて意識に上る信号」へ読み替える形に組み直した（公開ページの表）。
 - 記号として解釈する所と、しない所の境：信号とはの保持論点のまま。Brette の異論は、この境の問いを外から照らす一つの視点。
-- 人の外の情報処理（機械）：このサイトの情報処理とはは、信号を身体の中のものに置く。機械の情報処理を、記号情報処理と同じ所と読むかは、情報処理とはの「曖昧な語」の段のまま。
+- 人の外の情報処理（機械）：2026-12-21 に 2-9 で照らし、公開ページの「並べて分かること」に記号情報処理の面の重なりとして書いた。
 
 ## 5. 読めなかったもの（公開ページには載せない）
 
@@ -176,7 +206,7 @@ A 解剖
 | Neisser (1967) *Cognitive Psychology* | 未照合（書籍。Internet Archive の貸し出しだけ） |
 | Zajonc (1980) *American Psychologist* 35(2), 151–175（10.1037/0003-066X.35.2.151） | 未照合（有料） |
 | Pessoa (2008) *Nat. Rev. Neurosci.* 9, 148–158（10.1038/nrn2317） | 未照合（有料） |
-| Newell & Simon (1976) Computer science as empirical inquiry: symbols and search. *Commun. ACM* 19(3), 113–126（10.1145/360018.360022） | 未照合（有料）。記号情報処理の外の語（物理記号系）として探した |
+| Newell & Simon (1976) Computer science as empirical inquiry: symbols and search. *Commun. ACM* 19(3), 113–126（10.1145/360018.360022） | 2026-12-21 に本文照合済（2-9）。以前の記：未照合（有料）。記号情報処理の外の語（物理記号系）として探した |
 | Miller (1956) *Psychological Review* 63(2), 81–97（10.1037/h0043158） | 未照合（書誌だけ）。Semantic Scholar の示す写しは授業の頁で、上げた人を確かめていない |
 | Brette *Behav. Brain Sci.* 42, e215（10.1017/S0140525X19000049）の雑誌の版 | 未照合（有料）。著者稿（2017 のプレプリント）は本文照合済 |
 
