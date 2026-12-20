@@ -88,3 +88,4 @@
 | `summary-robustness/` | 公開ページを文脈の無い LLM に要約させ、要点が残るかを確かめた記録（#191）。README が入口 |
 | `developmental-stages/` | 「発達段階とは」の調査ノート（pd#152）。段階ごとの不安・防衛・組織。pd#151 の足場 |
 | `intrinsic-motivation/` | 内発的動機が前提にしている人の像（pd#154）。調べの一巡目＝`SURVEY-00-first-pass.md`（Ryan & Deci 2000・Cook-Greuter 2013 の自己保護の段は本文照合） |
+| `boundary-objects-ai/` | 「境界物の論を、AI と働く場に当てる」（2026-12-20・アダプタ・工事中・noindex）。正本は `READER-boundary-objects-ai.md`（`pd/reader/boundary-objects-ai.html`） |

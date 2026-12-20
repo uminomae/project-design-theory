@@ -47,6 +47,7 @@
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty.html",
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
     "https://uminomae.github.io/project-design-theory/reader/breath-filter.html",
     "https://uminomae.github.io/project-design-theory/reader/business-design-syllabus.html",
@@ -1311,6 +1312,36 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
+   "path": "pd/reader/boundary-objects-ai.html",
+   "title": "境界物の論を、AI と働く場に当てる | Project Design",
+   "lang": "ja",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "reference",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html"
+   ],
+   "adapts": {
+    "hub": "境界物の論を、AI と働く場に当てる",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
+     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
+     "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
+     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html"
+    ]
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
    "path": "pd/reader/boundary-objects.html",
    "title": "境界物とは | Project Design",
@@ -1320,12 +1351,13 @@
    "authorship": "claude-request",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.005",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
    ],
    "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-boundaries.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-trust.html",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
@@ -3155,6 +3187,7 @@
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty.html",
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
     "https://uminomae.github.io/project-design-theory/reader/breath-filter.html",
     "https://uminomae.github.io/project-design-theory/reader/business-design-syllabus.html",
@@ -5786,7 +5819,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.095",
+   "version": "1.096",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -5872,6 +5905,7 @@
     "https://uminomae.github.io/project-design-theory/reader/anshin.html",
     "https://uminomae.github.io/project-design-theory/reader/anxiety.html",
     "https://uminomae.github.io/project-design-theory/reader/beauty.html",
+    "https://uminomae.github.io/project-design-theory/reader/boundary-objects-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/boundary-objects.html",
     "https://uminomae.github.io/project-design-theory/reader/breath-filter.html",
     "https://uminomae.github.io/project-design-theory/reader/business-design-syllabus.html",
@@ -6129,7 +6163,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.012",
+   "version": "1.013",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"

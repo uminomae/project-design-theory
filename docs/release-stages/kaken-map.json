@@ -1,7 +1,7 @@
 {
  "counts": {
-  "pages": 228,
-  "mapped_pages": 130,
+  "pages": 229,
+  "mapped_pages": 131,
   "sho": 296,
   "touched": 44,
   "chu": 66,
@@ -158,7 +158,8 @@
         "design",
         "vibe-to-code",
         "what-is-project-design",
-        "boundary-objects"
+        "boundary-objects",
+        "boundary-objects-ai"
        ]
       }
      ]
@@ -424,7 +425,8 @@
         "what-is-project-design",
         "project-word-misreadings",
         "knowledge-boundaries",
-        "boundary-objects"
+        "boundary-objects",
+        "boundary-objects-ai"
        ]
       },
       {
@@ -1021,7 +1023,8 @@
         "design",
         "vibe-to-code",
         "what-is-project-design",
-        "boundary-objects"
+        "boundary-objects",
+        "boundary-objects-ai"
        ]
       },
       {
@@ -2294,7 +2297,8 @@
         "design",
         "vibe-to-code",
         "what-is-project-design",
-        "boundary-objects"
+        "boundary-objects",
+        "boundary-objects-ai"
        ]
       },
       {
@@ -2600,6 +2604,7 @@
   "loss-first": "何が失われないかを先に伝える",
   "knowledge-boundaries": "知識の境目とは",
   "boundary-objects": "境界物とは",
+  "boundary-objects-ai": "境界物の論を、AI と働く場に当てる",
   "stage-descriptions": "クック＝グロイターの段階の記述"
  }
 }
