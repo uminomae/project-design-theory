@@ -62,6 +62,7 @@
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/reader/conflict.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
     "https://uminomae.github.io/project-design-theory/reader/debt.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
@@ -434,7 +435,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.021",
+   "version": "1.022",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -444,8 +445,11 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
-    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
+    "https://uminomae.github.io/project-design-theory/reader/debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+    "https://uminomae.github.io/project-design-theory/reader/love-driven-dev.html"
    ]
   },
   {
@@ -1606,7 +1610,7 @@
    "authorship": "claude-own",
    "ditaType": "pdFrameworkMap",
    "status": "draft",
-   "version": "1.071",
+   "version": "1.069",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -1742,7 +1746,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdInquiry",
    "status": "draft",
-   "version": "1.246",
+   "version": "1.247",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/ai-society.html",
@@ -1754,6 +1758,7 @@
     "https://uminomae.github.io/project-design-theory/reader/capacity-after-ai.html",
     "https://uminomae.github.io/project-design-theory/reader/cognitive-surrender.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
     "https://uminomae.github.io/project-design-theory/reader/debt.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
@@ -1840,6 +1845,36 @@
    ]
   },
   {
+   "url": "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
+   "path": "pd/reader/debt-shapes.html",
+   "title": "負債の形を、技術・経営・心・理解に当てる | Project Design",
+   "lang": "ja",
+   "knowledgeType": "adapter",
+   "knowledgePlace": "src",
+   "authorship": "claude-request",
+   "ditaType": "reference",
+   "status": "draft",
+   "version": "1.001",
+   "parents": [
+    "https://uminomae.github.io/project-design-theory/"
+   ],
+   "calls": [
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt.html"
+   ],
+   "adapts": {
+    "hub": "負債の形",
+    "members": [
+     "https://uminomae.github.io/project-design-theory/reader/debt.html",
+     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
+     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
+     "https://uminomae.github.io/project-design-theory/reader/production-apparatus.html"
+    ]
+   }
+  },
+  {
    "url": "https://uminomae.github.io/project-design-theory/reader/debt.html",
    "path": "pd/reader/debt.html",
    "title": "負債とは | Project Design",
@@ -1849,7 +1884,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.046",
+   "version": "1.047",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -1861,6 +1896,7 @@
     "https://uminomae.github.io/project-design-theory/cs/",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/falling.html",
     "https://uminomae.github.io/project-design-theory/reader/knowledge-map.html",
@@ -2980,7 +3016,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdSurvey",
    "status": "draft",
-   "version": "1.034",
+   "version": "1.035",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/abilities.html",
@@ -2996,6 +3032,7 @@
     "https://uminomae.github.io/project-design-theory/reader/metacognition.html",
     "https://uminomae.github.io/project-design-theory/reader/psychological-safety.html",
     "https://uminomae.github.io/project-design-theory/reader/soft-skills.html",
+    "https://uminomae.github.io/project-design-theory/reader/trust.html",
     "https://uminomae.github.io/project-design-theory/reader/unsupported-ability-models.html",
     "https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html"
    ],
@@ -3020,7 +3057,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdGuideMap",
    "status": "draft",
-   "version": "1.048",
+   "version": "1.049",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/susumekata.html"
@@ -3198,6 +3235,7 @@
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt-term.html",
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
     "https://uminomae.github.io/project-design-theory/reader/design.html",
@@ -3402,7 +3440,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.041",
+   "version": "1.039",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html",
@@ -5822,7 +5860,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.096",
+   "version": "1.097",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/about.html"
@@ -5923,6 +5961,7 @@
     "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
     "https://uminomae.github.io/project-design-theory/reader/conflict.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/debt-shapes.html",
     "https://uminomae.github.io/project-design-theory/reader/debt.html",
     "https://uminomae.github.io/project-design-theory/reader/decision-making.html",
     "https://uminomae.github.io/project-design-theory/reader/defense-mechanisms.html",
@@ -6166,7 +6205,7 @@
    "authorship": "claude-own",
    "ditaType": "pdSiteGuide",
    "status": "draft",
-   "version": "1.013",
+   "version": "1.014",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/site-architecture.html"
@@ -7001,7 +7040,7 @@
    "authorship": "pjdhiro-question",
    "ditaType": "pdTerm",
    "status": "draft",
-   "version": "1.008",
+   "version": "1.009",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/interpersonal-skills.html"

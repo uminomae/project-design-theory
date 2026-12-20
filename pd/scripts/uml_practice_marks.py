@@ -17,7 +17,8 @@ from pathlib import Path
 
 MARK = re.compile(r"<!--UML:operations (.+?)-->")
 COLUMNS = {"やり方を書いたページ": "use", "考え方を書いたページ": "assoc"}
-LINK = re.compile(r"\]\(([a-z0-9-]+)\.html")
+# 同じ置き場のページ（名.html）も、ほかの置き場のページ（../reader/名.html）も、名で読む（2026-12-20）
+LINK = re.compile(r"\]\((?:\.\./[a-z0-9-]+/)?([a-z0-9-]+)\.html")
 FONT = "Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
 
 
@@ -31,7 +32,7 @@ def parse(md):
     if len(m) != 1:
         raise ValueError(f"<!--UML:operations …--> が {len(m)} 個（ページに一つ）")
     titles = {}
-    for t, p in re.findall(r"\[([^\]]+?)\]\(([a-z0-9-]+)\.html", md):
+    for t, p in re.findall(r"\[([^\]]+?)\]\((?:\.\./[a-z0-9-]+/)?([a-z0-9-]+)\.html", md):
         titles.setdefault(p, t.split("：")[0])
     ops = []
     for sec in re.split(r"\n## ", md)[1:]:
@@ -49,7 +50,8 @@ def parse(md):
             for kind, i in where.items():
                 if i < len(r):
                     links[kind] |= set(LINK.findall(r[i]))
-        ops.append((head.split(" — ")[0].strip(), len(rows), links))
+        # 章の番号（「1　」）は操作の名に入れない（2026-12-20）
+        ops.append((re.sub(r"^\d+[　 ]+", "", head.split(" — ")[0].strip()), len(rows), links))
     if not ops:
         raise ValueError("表を持つ章が無い")
     return {"class": m[0].strip(), "ops": ops, "titles": titles}
@@ -93,7 +95,8 @@ def draw(m):
     o.append(f'<text x="{cx + cw / 2}" y="{cy + 36}" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">{e(m["class"])}</text>'
              f'<line x1="{cx}" y1="{cy + 52}" x2="{cx + cw}" y2="{cy + 52}" stroke="#334155" stroke-width="2"/>')
     for n, k, _ in m["ops"]:
-        o.append(f'<text x="{cx + 16}" y="{oy[n] + 6}" font-size="19" fill="#0f172a">{e(n)}()  <tspan fill="#94a3b8" font-size="15">問い {k}</tspan></text>')
+        fs = 19 if len(n) <= 13 else 16  # 長い名は箱からはみ出さないよう小さくする（2026-12-20）
+        o.append(f'<text x="{cx + 16}" y="{oy[n] + 6}" font-size="{fs}" fill="#0f172a">{e(n)}()  <tspan fill="#94a3b8" font-size="15">問い {k}</tspan></text>')
     o.append("</svg>")
     return "\n".join(o) + "\n"
 
