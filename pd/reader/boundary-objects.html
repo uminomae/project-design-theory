@@ -103,7 +103,7 @@
                 注記：まだ途中のページです。
             </div>
             <header class="reader-hero" id="overview">
-                <h1>境界物とは <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
+                <h1>境界物とは <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
                 <p class="reader-subtitle">合意の無いまま、協働を支えるもの</p>
             </header>
             <article class="reader-article prose-block">
@@ -119,7 +119,8 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：外部ライブラリ（ext-lib）</li>
 <li>クラス：「境界物」</li>
-<li>性質（属性）：「合意」「住む所」「柔らかさ」「丈夫さ」</li>
+<li>性質（属性）：「住む所」「満たすもの」「柔らかさ」「丈夫さ」</li>
+<li>制約：「境界物が支える協働を、合意の上に立つものと読まない」</li>
 <li>読み取り元：ページに置いた class の印</li>
 <li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
 </ul>
@@ -128,8 +129,8 @@
 <p class="fig-title"><b>境界物のクラス図</b> <a class="info-i" href="#fig-boundary-objects-definition-props" aria-label="境界物のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-boundary-objects-definition" data-zoom data-zoom-title="境界物のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 482" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に境界物の箱（合意・住む所・柔らかさ・丈夫さ）を置いた図です。">
-<rect width="1200" height="482" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 568" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に境界物の箱（住む所・満たすもの・柔らかさ・丈夫さ）があり、境界物が支える協働を合意の上に立つものと読まない制約の注が付きます。">
+<rect width="1200" height="568" fill="#ffffff"/>
 <rect x="373.0" y="110" width="454" height="302" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">境界物</text>
 <rect x="373.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -137,13 +138,13 @@
 <polyline points="448.0,70 448.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M440.0,94.0 L448.0,110 L456.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
 <text x="458.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="373.0" y1="178" x2="827.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<a class="uml-link" href="#スターとグリーズマーは境界物を何と呼んだか" aria-label="性質「合意」の章へ"><title>性質「合意」の章へ</title>
-<rect class="uml-link__hit" x="379.0" y="185" width="442" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="391.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">合意：協働に欠かせないものではない</text>
-</a>
 <a class="uml-link" href="#スターとグリーズマーは境界物を何と呼んだか" aria-label="性質「住む所」の章へ"><title>性質「住む所」の章へ</title>
+<rect class="uml-link__hit" x="379.0" y="185" width="442" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="391.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">住む所：いくつもの社会的な世界にまたがる</text>
+</a>
+<a class="uml-link" href="#スターとグリーズマーは境界物を何と呼んだか" aria-label="性質「満たすもの」の章へ"><title>性質「満たすもの」の章へ</title>
 <rect class="uml-link__hit" x="379.0" y="241" width="442" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="391.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">住む所：いくつもの社会的な世界にまたがる</text>
+<text class="uml-link__name" x="391.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">満たすもの：それぞれの世界が求める情報</text>
 </a>
 <a class="uml-link" href="#スターとグリーズマーは境界物を何と呼んだか" aria-label="性質「柔らかさ」の章へ"><title>性質「柔らかさ」の章へ</title>
 <rect class="uml-link__hit" x="379.0" y="297" width="442" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -153,6 +154,9 @@
 <rect class="uml-link__hit" x="379.0" y="353" width="442" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="391.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">丈夫さ：場所をまたいで同じものと分かる</text>
 </a>
+<rect x="20" y="492" width="1160" height="56" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="36" y="526" font-size="17" text-anchor="start" fill="#0f172a">{境界物が支える協働を、合意の上に立つものと読まない}</text>
+<polyline points="827.0,392 1192,392 1192,520.0 1180,520.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>境界物を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>
@@ -162,7 +166,7 @@
 
 
 <p><strong>スターとグリーズマー</strong><br>立場の違う人どうしが一緒に働くとき、合意は、協働にも仕事をやり遂げることにも、欠かせないものではない、と書いています（1989 年、p.388）。いくつもの社会的な世界にまたがって住み、それぞれの世界が求める情報を満たすもので、使う側それぞれの事情と制約に合わせて変わるほど柔らかく、それでいて場所をまたいで同じものと分かるほど丈夫なものを、境界物と呼びました（p.393）。</p>
-<p>出典：Star, S. L., &amp; Griesemer, J. R. (1989). <a href="https://doi.org/10.1177/030631289019003001">Institutional Ecology, ‘Translations’ and Boundary Objects: Amateurs and Professionals in Berkeley’s Museum of Vertebrate Zoology, 1907–39</a>. <em>Social Studies of Science</em>, 19(3), 387–420（本文で確認。pp.388, 393）。</p>
+<p>出典：Star, S. L., &amp; Griesemer, J. R. (1989). <a href="https://doi.org/10.1177/030631289019003001">Institutional Ecology, ‘Translations’ and Boundary Objects: Amateurs and Professionals in Berkeley’s Museum of Vertebrate Zoology, 1907–39</a>. <em>Social Studies of Science</em>, 19(3), 387–420（本文で確認。pp.388, 393。読んだ写しは<a href="https://courses.dubberly.com/design_theory/09._Star_Griesemer_1989.pdf">授業の頁に置かれた出版社の版の PDF</a>で、上げた人の権利は未確認）。</p>
 <p>原文：「Consensus is not necessary for cooperation nor for the successful conduct of work.」（Star &amp; Griesemer 1989, p.388）</p>
 </div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
 
