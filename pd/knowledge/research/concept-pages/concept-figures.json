@@ -594,6 +594,27 @@
       "zoom_title": "信号のクラス図"
     },
     {
+      "id": "symbolic-processing-definition",
+      "page": "symbolic-processing",
+      "anchor": "READER-symbolic-processing.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",
+      "purpose": "このサイトでいう記号情報処理が、何を受けて、何をして、何を渡すかを、一枚で見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-symbolic-processing.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-symbolic-processing-definition.svg",
+      "alt": "記号情報処理のクラス図。情報処理の一般化で、記号の面を主に見た側面。性質は四つ：主に見る面は記号（言葉・数・図）。入力はメッセージ。処理は解読・解釈・符号化。出力はメッセージ。感情処理（並んで動き、互いに頼り合う）と、情報処理のデザインパターン（型を並べる）につながる。創造の5段階と段階の受け取られ方の二つの切り口を実現する。",
+      "caption": "記号情報処理を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "記号情報処理のクラス図"
+    },
+    {
       "id": "emotional-processing-definition",
       "page": "emotional-processing",
       "anchor": "READER-emotional-processing.md の冒頭の「今の答え」のすぐ後（要点の畳みの前）",

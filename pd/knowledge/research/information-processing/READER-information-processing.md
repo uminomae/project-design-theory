@@ -1,22 +1,25 @@
 # 情報処理とは
 
-<!--組み立ての決まり：情報処理とはと感情処理とは（emotional-processing・information-processing）は対の概念ページで、構造を似たものにそろえる。どちらも入力から出力までの総論のガイドで、ファサードの関数のような位置付け：各段から各論の概念ページ（モジュール）を呼び出し、各論はここに書かない。一事例のページ（心の現状分析手法）は、分析する段での実装例として案内する。片方の章立てを変えたら、もう片方も見る（stance.md 1-4・decisions.md の両ページの行。2026-12-12）-->
+<!--組み立ての決まり：情報処理とはは、記号情報処理と感情処理の二つの側面を包む、広い意味の情報処理の総論。受けるものの信号は信号とは（signal）が、二つの側面は記号情報処理とは（symbolic-processing）と感情処理とは（emotional-processing）が受け持ち、その二つが対の概念ページで、作りをそろえる。ここは包む側として、定義・二つの側面の枠・語の曖昧さだけを持ち、各段の流れは書かない（2026-12-20 に、対を記号情報処理とはへ組み替えた。それまでは情報処理とはと感情処理とはが対だった・decisions.md の行）-->
 
 <div class="reader-lead glow-card" id="ip-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro の依頼で Claude が出典を調べ、感情処理と対になる、情報処理という概念を解説しています。</p>
+<p>このページは、pjdhiro の依頼で Claude がまとめた、記号情報処理と感情処理の二つの側面を包む、広い意味の情報処理の概念ページです。</p>
 <p>問い：このサイトでいう情報処理とは、何を受けて、何をすることでしょうか。</p>
 <p>今のところの答え：情報処理は、信号を受けて解き、ほかの形に変えて渡すことです。信号は、身体の中を流れ、信号のように扱えるもの全部を指します。情報処理には、記号情報処理と感情処理の二つの側面があります。</p>
-<p>骨格：これまでの言われ方と語の来歴から始め、語が切り出された訳、陰に隠れる事柄、一旦の定義、五段階への当てはめ、サイトの中での意味、発達の段階へと進みます。</p>
+<p>骨格：一旦の定義と、二つの側面の枠、語の曖昧さから始めます。ほかの章は工事中です。</p>
 </div>
 
-対になる感情処理と、情報処理の型は、次のページにあります。
+受けるものの信号と、二つの側面は、次のページにあります。
 
 <div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="signal.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">信号とは</span><span class="reader-linkcard__sub">身体の中を流れ、信号のように扱えるもの全部を、このサイトでは信号と呼ぶ。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/signal.html</span></span>
+</a>
+<a class="reader-linkcard glow-link" href="symbolic-processing.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">記号情報処理とは</span><span class="reader-linkcard__sub">記号の面を主に見た側面を、入力から出力まで通して見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/symbolic-processing.html</span></span>
+</a>
 <a class="reader-linkcard glow-link" href="emotional-processing.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは</span><span class="reader-linkcard__sub">感情処理が、何を受けて、何をして、何を渡すかを、入力から出力まで通して見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
-</a>
-<a class="reader-linkcard glow-link" href="information-processing-patterns.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">情報処理のデザインパターン</span><span class="reader-linkcard__sub">情報を受けて、変えて、渡すやり方に何度も現れる型を探す。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing-patterns.html</span></span>
 </a>
 </div>
 
@@ -43,7 +46,7 @@
 | 項目 | 中身 |
 |---|---|
 | このページの定義 | 信号を受けて、解き、ほかの形に変えて渡すこと。信号は、身体の中を流れ、信号のように扱えるもの全部を指す。記号情報処理と感情処理の二つの側面がある |
-| このページの視点 | 入力から出力までの総論として、対の「感情処理とは」と同じ作りで見る |
+| このページの視点 | 記号情報処理と感情処理の二つの側面を包む総論として見る。各段の流れは、二つの側面のページで見る |
 | 効く条件 | 🚧 工事中 |
 
 </div>
@@ -93,7 +96,7 @@
 
 ただ、情報処理は曖昧な語です。通信や IT の文脈をはじめ、多くの場面では、下の記号情報処理を指して使われます。このサイトでも、情報処理の語に出会ったら、広い意味の情報処理か、記号情報処理か、感情処理かのどれに当たるかを、一旦立ち止まって見ます。<!--出どころ:発言 2026-12-20-->
 
-広い意味の情報処理には、二つの側面があります。記号（言葉・数・図）の面を主に見たものを記号情報処理、心の情報を主に見たものを感情処理と呼びます（定義の図の「主に見る面」）。どの信号の処理がどちらに当たるかを細かく見分けられるほどには、まだ分かっていません。このサイトでは、二つを大まかな分類の枠として使い、枠に収まらない所や重なる所が出ると置きます。人の中では、この二つが並んで動き、互いに頼り合っています。感情処理を切り出したわけは、概念ページ「[感情処理とは](emotional-processing.html#ep-why)」の「なぜ、感情処理という語が切り出されたのか」にあります。<!--出どころ:発言 2026-12-20-->
+広い意味の情報処理には、二つの側面があります。記号（言葉・数・図）の面を主に見たものを記号情報処理、心の情報を主に見たものを感情処理と呼びます（定義の図の「主に見る面」）。それぞれ、概念ページ「[記号情報処理とは](symbolic-processing.html)」と「[感情処理とは](emotional-processing.html)」で、入力から出力まで通して見ます。どの信号の処理がどちらに当たるかを細かく見分けられるほどには、まだ分かっていません。このサイトでは、二つを大まかな分類の枠として使い、枠に収まらない所や重なる所が出ると置きます。人の中では、この二つが並んで動き、互いに頼り合っています。感情処理を切り出したわけは、概念ページ「[感情処理とは](emotional-processing.html#ep-why)」の「なぜ、感情処理という語が切り出されたのか」にあります。<!--出どころ:発言 2026-12-20-->
 
 <!--UML:genset 主に見る面 | 記号情報処理・感情処理-->
 <!--UML:constraint 二つを、切り離して読まない-->
@@ -111,7 +114,7 @@
 <!--CP:in-this-site-->
 <!--OPEN-->
 
-<a id="ip-site"></a>概念ページ「[感情処理とは](emotional-processing.html#ep-two)」の節「情報処理と、並んで動く」は、コミュニケーションを情報処理と感情処理に分けています。そこに引いた流れ図では、情報処理の側の処理の段に、解読・解釈・符号化が並んでいます。この流れ図の左の列や、HOME の概要でいう情報処理は、このページの二つの側面で見ると、記号情報処理の側面に当たります。図の語は、描かれたときのままにしています。
+<a id="ip-site"></a>概念ページ「[感情処理とは](emotional-processing.html#ep-two)」の節「情報処理と、並んで動く」は、コミュニケーションを情報処理と感情処理に分けています。そこに引いた流れ図の左の列や、HOME の概要でいう情報処理は、このページの二つの側面で見ると、記号情報処理の側面に当たります。図の語は、描かれたときのままにしています。左の列の流れは「[記号情報処理とは](symbolic-processing.html#sp-definition)」にあります。
 
 情報処理の型は、読み物「[情報処理のデザインパターン](information-processing-patterns.html)」で並べます。
 
@@ -131,7 +134,6 @@
 <!--CP:open-questions-->
 <!--OPEN-->
 
-- 思考とはを、情報処理とはの大きな括りに入れられるのか。
 - 情報処理と感情処理は、どこで分けられ、どこで分けられないのか。
 
 ## このページの作り方

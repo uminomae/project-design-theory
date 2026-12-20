@@ -1,6 +1,6 @@
 # 感情処理とは
 
-<!--組み立ての決まり：情報処理とはと感情処理とは（emotional-processing・information-processing）は対の概念ページで、構造を似たものにそろえる。どちらも入力から出力までの総論のガイドで、ファサードの関数のような位置付け：各段から各論の概念ページ（モジュール）を呼び出し、各論はここに書かない。一事例のページ（心の現状分析手法）は、分析する段での実装例として案内する。片方の章立てを変えたら、もう片方も見る（stance.md 1-4・decisions.md の両ページの行。2026-12-12）-->
+<!--組み立ての決まり：記号情報処理とはと感情処理とは（symbolic-processing・emotional-processing）は対の概念ページで、構造を似たものにそろえる。どちらも入力から出力までの総論のガイドで、ファサードの関数のような位置付け：各段から各論の概念ページ（モジュール）を呼び出し、各論はここに書かない。一事例のページ（心の現状分析手法）は、分析する段での実装例として案内する。片方の章立てを変えたら、もう片方も見る（stance.md 1-4・decisions.md の両ページの行。2026-12-12。2026-12-20 に、対を情報処理とはから記号情報処理とはへ組み替えた。二つを包む広い意味の情報処理は情報処理とはが受け持つ）-->
 
 <div class="reader-lead glow-card" id="ep-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方を Claude が出典と照らしてまとめ、感情処理という概念を、入力から出力まで通して解説しています。</p>
@@ -9,11 +9,14 @@
 <p>骨格：これまでの言われ方と語の来歴から始め、入力から出力までの一旦の定義、層に積まれた処理、創造の5段階、このサイトでの意味、発達の段階へと進みます。</p>
 </div>
 
-対になる情報処理も、同じ作りで定義しています。
+対になる記号情報処理も、同じ作りで定義しています。二つを包む広い意味の情報処理は、別のページにあります。
 
 <div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="symbolic-processing.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">記号情報処理とは</span><span class="reader-linkcard__sub">記号の面を主に見た側面を、入力から出力まで通して見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/symbolic-processing.html</span></span>
+</a>
 <a class="reader-linkcard glow-link" href="information-processing.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">情報処理とは</span><span class="reader-linkcard__sub">情報処理が、何を受けて、何をすることかを定義する。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">情報処理とは</span><span class="reader-linkcard__sub">信号を受けて、解き、ほかの形に変えて渡す処理を、二つの側面を包んで見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/information-processing.html</span></span>
 </a>
 </div>
 
@@ -43,7 +46,7 @@ pjdhiro は、感情処理を、感情を受け止め、整理し、消化する
 |---|---|
 | 定義 | 感情を受け止め、整理し、消化する、くり返しの過程（pjdhiro の見方）。入力は情動伝染、処理は感情メタ認知・心理的境界・価値・受容、出力は解釈と慈悲 |
 | このページの視点 | 入力から出力までを通して見る総論。段ごとの詳しい話は、それぞれの概念ページに任せる |
-| 対になるもの | 言葉や記号を扱う情報処理（「[情報処理とは](information-processing.html)」）。二つは並んで動く |
+| 対になるもの | 言葉や記号の面を主に見た記号情報処理（「[記号情報処理とは](symbolic-processing.html)」）。二つは並んで動く。二つを包む広い意味の情報処理は「[情報処理とは](information-processing.html)」 |
 | 効く条件 | 🚧 工事中 |
 
 </div>
@@ -107,7 +110,7 @@ pjdhiro は、この過程を探ることが、自分を深く理解し成長さ
 頭脳の働きと心の働きを、別のものと見る人もいます。コミュニケーションを語るときも、情報と感情は分けて語られることがあり、コンピュータの通信には感情がありません。一方で、信号を処理するという広い見方に立つと、人は、記号と感情を同時に、互いに頼り合いながら処理している、と pjdhiro は見ています。感情処理は、その見方から、信号を処理する広い意味での情報処理の一部として切り出した語です。<!--出どころ:発言 2026-12-17-->
 <!--UML:general 情報処理 | 信号を処理する広い意味での-->
 
-情報処理の側から見た一旦の定義は、概念ページ「[情報処理とは](information-processing.html#ip-definition)」にあります。
+広い意味の情報処理の一旦の定義は、概念ページ「[情報処理とは](information-processing.html#ip-definition)」にあります。対になる記号情報処理は、「[記号情報処理とは](symbolic-processing.html)」にあります。
 
 ## 感情処理の陰に隠れる細かな事柄
 
@@ -272,7 +275,7 @@ pjdhiro は、この処理を、関数のようなものとしても書いてい
 
 <details class="ps-sub" id="ep-two" open data-peek-title="情報処理と、並んで動く（感情処理とは）"><summary>情報処理と、並んで動く</summary>
 
-pjdhiro は、プロジェクトの実務を、物の条件に合わせる環境適応と、物でない条件を扱うコミュニケーションに分け、コミュニケーションを、さらに情報処理と感情処理に分けています。二つは、並行して処理しながら、たがいに依存している、と pjdhiro は見ています。対になる情報処理は「[情報処理とは](information-processing.html)」が受け持ちます。
+pjdhiro は、プロジェクトの実務を、物の条件に合わせる環境適応と、物でない条件を扱うコミュニケーションに分け、コミュニケーションを、さらに情報処理と感情処理に分けています。二つは、並行して処理しながら、たがいに依存している、と pjdhiro は見ています。対になる記号情報処理は「[記号情報処理とは](symbolic-processing.html)」が、二つを包む広い意味の情報処理は「[情報処理とは](information-processing.html)」が受け持ちます。
 
 <figure class="glow-card reader-figure reader-figure--zoom" id="ep-flow" data-zoom data-zoom-title="pjdhiro が作った、コミュニケーションの流れ図（英語）"><img src="../assets/img/emotional-processing-comflow.png" alt="pjdhiro のコミュニケーションの流れ図。左に情報処理、右に感情処理の列があり、どちらも入力・処理・出力の三段に分かれる。中央の上に瞑想とフィードバック、その下に二重拘束がある。処理の段の中ほどを、多様な価値を認める、の枠が囲み、情報処理の側に解読・解釈・符号化、感情処理の側に感情メタ認知・心理的境界・感情のありのままの分析・価値・ジレンマ・受容が並ぶ。出力は、情報処理がメッセージ、感情処理が情動伝染で、どちらもフィードバックへ戻る。" style="width:100%;height:auto"><figcaption>pjdhiro が作った、コミュニケーションの流れ図（英語）。右上の「拡大する」で、大きく開けます。読み方は下の畳みにあります。</figcaption></figure>
 
