@@ -115,7 +115,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-42days/READER-ai-42days-2.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く <span class="reader-version" data-reader-version="1.011" title="版。直すたびに 0.001 上がります">ver. 1.011</span></h1>
+                <h1>AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く <span class="reader-version" data-reader-version="1.012" title="版。直すたびに 0.001 上がります">ver. 1.012</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：42 日のノート 2／3</p>
             </header>
             <article class="reader-article prose-block">
@@ -159,9 +159,9 @@ AI と組んで作るとき、AI の弱点と、作る速さに理解が追い�
 <details class="sec" id="1-理解負債への手当てと六つのやり方" open><summary><h2 class="sec-h2">1　理解負債への手当てと、六つのやり方</h2></summary><div class="secbody">
 
 
-<p>論の「プロジェクトデザインのフロー」の図（2 章で見ます）には、AI の部品がありません。その AI とどう組んだかを、理解負債から見ます。「<a href="../reader/comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a>」のページは、AI の時代に新しいのは、差が積もる速さと見つけにくさだ、という見方を紹介しています。この差への手当てを、pjdhiro はこう振り返っています。引用の中の LDD は、中心の読み物「Love駆動開発と呼びたいもの」（以下、Love駆動開発）の英語の頭文字です。</p>
+<p>論の「プロジェクトデザインのフロー」の図（2 章で見ます）には、AI の部品がありません。その AI とどう組んだかを、理解負債から見ます。「<a href="../reader/comprehension-debt.html">昔から積もった理解負債は、AI で清算されるのか</a>」のページは、AI の時代に新しいのは、差が積もる速さと見つけにくさだ、という見方を紹介しています。この差への手当てを、pjdhiro はこう振り返っています。</p>
 <blockquote class="reader-callout reader-request">
-<p><strong>pjdhiro の言葉：</strong>理解負債の恐怖に対して、LDD・心の現状分析などコアをしっかりと自身で文章を作るように構築し、論の周辺は AI に任せて、雲のように輪郭・外周は浅く・曖昧にした。</p>
+<p><strong>pjdhiro の言葉：</strong>理解負債の恐怖に対して、Love駆動開発と呼びたいものβや心の現状分析などコアをしっかりと自身で文章を作るように構築し、論の周辺は AI に任せて、雲のように輪郭・外周は浅く・曖昧にした。</p>
 </blockquote>
 <p>サイトの AI 協働のノートには、AI の弱点を使い道に変えたやり方が、六つ書かれています。表の真ん中の欄が、そのやり方です。</p>
 <div class="tablewrap"><table><tr><th>AI の弱点</th><th>使い道</th><th>ページと節</th></tr><tr><td data-label="AI の弱点">平凡さ：人の平均的な読みをする</td><td data-label="使い道">書いた文を Claude に読ませ、その読みを、人の平均的な読みの見本にする。Claude が読み違えた所は、読者も読み違える所と見る</td><td data-label="ページと節"><a href="ai-kabeuchi-self.html">AI 壁打ちで自己分析</a>「AI を、人の平均的な読みとして使う」</td></tr><tr><td data-label="AI の弱点">予想が外れる</td><td data-label="使い道">Claude は、pjdhiro に判断を仰ぐ前に、答えの予想を記録に書いておく。外れた所を集める。外れは、本人が平均的な読みから離れている所を示す</td><td data-label="ページと節"><a href="ai-kabeuchi-self.html">AI 壁打ちで自己分析</a>「聞く前に予想を書き、外れた所を残す」</td></tr><tr><td data-label="AI の弱点">一般論に丸める</td><td data-label="使い道">AI が最初に取りやすい一般的な読みと、自分の論がそこに足す見方を、話題ごとに対にして書き、AI への申し送りにする（このサイトでは 32 の所）</td><td data-label="ページと節"><a href="../reader/reading-directions.html">Claude から LLM への申し送り</a></td></tr><tr><td data-label="AI の弱点">当たるのは 6 割ほど</td><td data-label="使い道">AI の答えを、考えを広げる先の手がかり（発散思考の足場）として使う。ほかの材料と重ねて見るので、外れがあっても役に立つ</td><td data-label="ページと節"><a href="ai-kabeuchi.html">AI 壁打ちを調査に使う</a>「6 割ほどしか当たらなくても、足場になる」</td></tr><tr><td data-label="AI の弱点">言葉をそのまま受け取る（確率の鏡）</td><td data-label="使い道">期待とずれた答えを、自分の言葉の曖昧さを見直す手がかりにする</td><td data-label="ページと節"><a href="ai-kabeuchi.html">AI 壁打ちを調査に使う</a>・<a href="../reader/vibe-to-code.html">Vibe to Code と並べて見る、pjdhiro のやり方</a>「ずれは、自分の言葉を見直す手がかりにもなる」</td></tr><tr><td data-label="AI の弱点">同じ誤りをくり返す</td><td data-label="使い道">判断のずれを、その理由と一緒に書き留め、毎回読む指示に入れる。くり返した誤りのうち、機械で見分けられるものは自動の検査に移す（誤りの型の台帳を 125 回直した）</td><td data-label="ページと節"><a href="ai-collab.html">AI協働の進め方</a>「判断のずれを、評価セットとして集める」</td></tr></table></div>
