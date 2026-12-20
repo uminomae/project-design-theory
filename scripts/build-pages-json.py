@@ -250,7 +250,7 @@ def pages():
 def uml_forms():
     """正本 md（pd/knowledge の READER-*.md）の UML の印から、ページの名 → 形の並び（uml_model.py と同じ見分け方）。"""
     import subprocess
-    ls = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "pd/knowledge"],
+    ls = subprocess.run(["git", "ls-files", "--cached", "pd/knowledge"],
                         cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
     out = {}
     for x in ls:

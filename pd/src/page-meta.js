@@ -34,10 +34,11 @@ function meta(name) {
     return m.length === 1 ? m[0].getAttribute('content') : null;
 }
 
-// このページの道（サイトの根から）。末が / のときは index.html を足す
+// このページの道（サイトの根から）。末が / のときは index.html を、拡張子が無いときは .html を足す
 function sitePath() {
     let p = decodeURIComponent(location.pathname).slice(decodeURIComponent(ROOT.pathname).length);
     if (p === '' || p.endsWith('/')) p += 'index.html';
+    else if (!/\.[a-z0-9]+$/i.test(p)) p += '.html'; // GitHub Pages は .html を省いた URL でも開く
     return p;
 }
 
