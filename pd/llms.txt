@@ -90,6 +90,26 @@ Public explainer pages, written to be uniquely readable by LLMs without external
 - One-line: What is project design? Tracing, from primary sources, what project management, design research and psychology have seen and how the term 「プロジェクトデザイン」 is used, the page places the view of envisioning the way of proceeding itself as nested, through three viewpoints (Doing, Being, Falling). The entrance overview of project design.
 - Status: updated over time (beta). Written by Claude from primary sources; pjdhiro's views are marked.
 
+### プロジェクトデザインとは
+- URL: https://uminomae.github.io/project-design-theory/reader/what-is-project-design.html
+- One-line: What is project design? A concept page that sets project design as envisioning, designing and, while proceeding, reworking both the shape of a project and its way of proceeding. It lays out what is designed, why the way of proceeding is designed too, how it differs from project management (PMI's tailoring), where it sits among academic fields, how the term 「プロジェクトデザイン」 is used (JICA's PDM, the European Commission, Kanazawa Institute of Technology, P2M, ISO 21502), this site's view (nesting, three viewpoints, Kegan) with cases, and how it tends to be received at each developmental stage.
+- Status: updated over time (beta). Written by Claude; pjdhiro's views are quoted and marked.
+
+### プロジェクトの語は、どこで取り違えられるか
+- URL: https://uminomae.github.io/project-design-theory/reader/project-word-misreadings.html
+- One-line: For each of the words project, project outcome, project management, way of proceeding, plan and design, the page sets two ways the word can be received, drawn from definitions by PMI, APM, AXELOS, P2M, dictionaries, Mintzberg, Simon, Buchanan and others, and shows where they diverge, so that a reader can check in which word, and where in it, a conversation is talking past itself.
+- Status: updated over time (beta). Written by Claude; pjdhiro's views are quoted and marked.
+
+### クック＝グロイターの段階の記述
+- URL: https://uminomae.github.io/project-design-theory/reader/stage-descriptions.html
+- One-line: A numbered list of selected descriptions that the adult-development researcher Cook-Greuter (2013) wrote for each stage of ego development, arranged by stage (from Impulsive to Unitive) and by facet (self and others, feelings, time horizon, rules and rightness, control and uncertainty, anxiety, fear, defense, organizations). The grounds of the site's table of words for states of mind point to descriptions by these numbers.
+- Status: updated over time (beta). Written by Claude; pjdhiro's views are quoted and marked.
+
+### 人間関係のスキルとは
+- URL: https://uminomae.github.io/project-design-theory/reader/what-is-interpersonal-skills.html
+- One-line: What have interpersonal skills (the abilities needed to get along and engage with people) been called, and why do they matter? A concept page that sets other names (social intelligence, emotional intelligence, relationship skills) beside the broader soft skills and non-cognitive skills, reads them as mattering because information, knowledge and words are carried through people's feelings, trust and states of mind, and provisionally defines them as the abilities that work along that path.
+- Status: updated over time (beta). Written by Claude; pjdhiro's views are quoted and marked.
+
 ### 心理的安全性とは
 - URL: https://uminomae.github.io/project-design-theory/reader/psychological-safety.html
 - One-line: What does the term psychological safety point to? The page sets pjdhiro's view — a state without psychological safety is defense against anxiety (psychological defense mechanisms), and what we call high psychological safety is a state of mature defense — against the maturity levels of defense (Vaillant, Perry) and the defenses of each stage of ego development (Cook-Greuter). It opens with a table of how "Let's raise psychological safety" tends to sound at each stage, traces the term from Lewin (1947) to Edmondson (1999), places shame anxiety within that literature, sets out absence of threat and cues of safety and the difference from trust, and looks at why workplace measures miss the mark, one common misunderstanding at a time.
