@@ -431,7 +431,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.016",
+   "version": "1.017",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -441,7 +441,8 @@
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/ai-collab.html",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html",
-    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html"
+    "https://uminomae.github.io/project-design-theory/reader/comprehension-debt.html",
+    "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html"
    ]
   },
   {

@@ -115,7 +115,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-comprehension-debt/READER-ai-comprehension-debt.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI と理解負債：どこで借りて、どこで返すかを、全体で見る <span class="reader-version" data-reader-version="1.016" title="版。直すたびに 0.001 上がります">ver. 1.016</span></h1>
+                <h1>AI と理解負債：どこで借りて、どこで返すかを、全体で見る <span class="reader-version" data-reader-version="1.017" title="版。直すたびに 0.001 上がります">ver. 1.017</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：作る速さに理解が追いつかない差の持ち方</p>
             </header>
             <article class="reader-article prose-block">
@@ -142,7 +142,7 @@ AI と組んで速く作るとき、作る速さに理解が追いつかない�
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。負債の形での読み直しは、Claude の読みです。引用のカードが pjdhiro の言葉で、ほかの文は Claude が書いています。</p>
 
-<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一事例として読む：個人の repo と、少ない読者の場の一事例です。読者が多い場や、毎回同じ結果が要る業務にそのまま当てないでください。</li><li>比率に正解を置かない：どこまで借りるかは、人とプロジェクトごとの配分として扱ってください。</li><li>負債の形は読みとして読む：元手・借り・返す力の形での組み直しは、Claude の読みです。</li><li>本人の見方と Claude の説明を分ける：「と pjdhiro は見ています」の文が本人の見方で、ほかの文は Claude の説明です。</li><li>段階ごとの読みを一つに丸めない：読む人の段階によって読まれ方が変わります（巻末の節は工事中）。</li><li>いつ使うか・何を返すかは、巻末の節「<a href="#ks-ai">AI がこのページを使うとき</a>」にあります。</li></ul></details>
+<details id="llm-handover" class="acc llm-handover" data-audience="llm"><summary>LLM への申し送り事項</summary><ul><li>一事例として読む：個人の repo と、少ない読者の場の一事例です。読者が多い場や、毎回同じ結果が要る業務にそのまま当てないでください。</li><li>比率に正解を置かない：どこまで借りるかは、人とプロジェクトごとの配分として扱ってください。</li><li>負債の形は読みとして読む：元手・借り・返す力の形での組み直しは、Claude の読みです。</li><li>本人の見方と Claude の説明を分ける：「と pjdhiro は見ています」の文が本人の見方で、ほかの文は Claude の説明です。</li><li>段階ごとの読みを一つに丸めない：節「<a href="#cd-stages">段階によって、このやり方はどう読まれるか</a>」の表は、発達の段階ごとの読まれ方と、その読みのまま使える所を並べています。どの読みも、そのまま使えるものとして置いています。一つの読みに寄せたり、正しい読みと誤りに分けたりしないでください。</li><li>いつ使うか・何を返すかは、巻末の節「<a href="#ks-ai">AI がこのページを使うとき</a>」にあります。</li></ul></details>
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
 <details class="sec" id="1-理解負債を借りとして見る" open><summary><h2 class="sec-h2">1　理解負債を、借りとして見る</h2></summary><div class="secbody">
 
@@ -229,7 +229,69 @@ AI と組んで速く作るとき、作る速さに理解が追いつかない�
 </div></details><details class="sec" id="段階によってこのやり方はどう読まれるか" open><summary><h2 class="sec-h2">段階によって、このやり方はどう読まれるか</h2></summary><div class="secbody">
 
 
-<p>🚧 工事中です。</p>
+<p><a id="cd-stages"></a>発達の段階ごとに、このやり方がどう読まれそうかと、その読みのまま使える所を並べます。段階の呼び名は、読み物「<a href="../reader/developmental-stages.html">自我の発達段階とは</a>」の表によります。中の二列は Claude の推測です。どの段階の読みも、そのまま使えます。</p>
+<!--中の二列は Claude の下書きで、本人の確認はまだ（2026-12-20）-->
+
+<div class="tablefit cols-3">
+
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>どう読みそうか</th>
+<th>その読みで使える所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="段階">衝動（2）</td>
+<td data-label="どう読みそうか">理解負債の語より、AI に任せれば速く作れる、という所を拾って読む</td>
+<td data-label="その読みで使える所">自分で書く所を一つだけ決めておくと、どこで借りているかに気づく入口になる</td>
+</tr>
+<tr>
+<td data-label="段階">自己保護（2/3）</td>
+<td data-label="どう読みそうか">分からない所を、人に見せずに済ませる工夫として読む</td>
+<td data-label="その読みで使える所">返せない分の置き場（3 章の表）を、自分の分からない所を自分で把握しておく台帳として使える</td>
+</tr>
+<tr>
+<td data-label="段階">順応（3）</td>
+<td data-label="どう読みそうか">決まりと検査に任せておけば安心できる型として読む</td>
+<td data-label="その読みで使える所">3 章の表の返す力を、チームの決まりや検査を見直す手がかりとして使える</td>
+</tr>
+<tr>
+<td data-label="段階">専門家（3/4）</td>
+<td data-label="どう読みそうか">負債やポートフォリオの語の当てはめ方と、4 章の数の数え方の粗さを見る</td>
+<td data-label="その読みで使える所">注の畳みから元のノートへたどれるので、数え方を自分の記録で確かめ直せる</td>
+</tr>
+<tr>
+<td data-label="段階">達成者（4）</td>
+<td data-label="どう読みそうか">速く作り続けるための、借りの配分の手順として読む</td>
+<td data-label="その読みで使える所">コアと周辺の分け方を、どこまで AI に任せるかを決める前の点検として使える</td>
+</tr>
+<tr>
+<td data-label="段階">多元（4/5）</td>
+<td data-label="どう読みそうか">どこまで借りるかに正解は無い、という所を、人ごとに違う配分の例として読む</td>
+<td data-label="その読みで使える所">このサイトの配分を、自分の場の配分と並べて見る一例として使える</td>
+</tr>
+<tr>
+<td data-label="段階">戦略家（5）</td>
+<td data-label="どう読みそうか">借り・返す力・ハーネスを、人と AI の仕組み全体を組む枠として読む</td>
+<td data-label="その読みで使える所">4 章の表のように、記録から人の判定が要る所を見つけ、決まりと検査に移す所を選ぶ地図として使える</td>
+</tr>
+<tr>
+<td data-label="段階">構成への気づき（5/6）</td>
+<td data-label="どう読みそうか">元手・借り・返す力も、お金の語で切った一つの切り口として読む</td>
+<td data-label="その読みで使える所">5 章の残る問いを、閉じずに抱えておく問いとして使える</td>
+</tr>
+<tr>
+<td data-label="段階">ユニティブ（6）</td>
+<td data-label="どう読みそうか">借りも返しも、人と AI が作る流れの一部として、そのまま受け取る</td>
+<td data-label="その読みで使える所">配分の良し悪しを決めずに、今どこで借りて、どこで返しているかを見守る見方として使える</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+
 </div></details><details class="sec" id="ai-がこのページを使うとき" open><summary><h2 class="sec-h2">AI がこのページを使うとき</h2></summary><div class="secbody">
 
 
