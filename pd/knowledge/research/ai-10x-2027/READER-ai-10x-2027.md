@@ -2,7 +2,7 @@
 
 
 
-<!--分類「AI 協働のやり方」のノート（カテゴリ テスト・2026-12-19。12-20 に事例から移した）。材料帳と下書きは .cache/note-eladgil-2027（git に入らない）。本人の言葉のカードは decisions.md の「出すと決めた本人の言葉」の「AI と 42 日の事例のノート」の行。地の文の「と pjdhiro は見ています」の見方は、2026-12-19 の対話で本人が記事に入れるよう頼んだもので、初めて読者に出す前に本人が確かめる。初めて読者に出すかは pjdhiro が決める--><!--出どころ:発言 2026-12-19-->
+<!--分類「AI 協働のやり方」のノート（カテゴリ テスト・2026-12-19。12-20 に事例から移した）。材料帳と下書きは .cache/note-eladgil-2027（git に入らない）。本人の言葉のカードは decisions.md の「出すと決めた本人の言葉」の「AI と 42 日の記録のノート」の行。地の文の「と pjdhiro は見ています」の見方は、2026-12-19 の対話で本人が記事に入れるよう頼んだもので、初めて読者に出す前に本人が確かめる。初めて読者に出すかは pjdhiro が決める--><!--出どころ:発言 2026-12-19-->
 
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方を、Claude がまとめ、投資家の Elad Gil の 2027 年の AI の見立てを、投稿の節の順に、AI と作るこのサイトの repo（ファイルと履歴の置き場）に当てて紹介しています。</p>
@@ -72,7 +72,7 @@ Gil が 1% の印に挙げる、AI を前提に働き方を組むことに照ら
 
 <details><summary>注 — 数の出どころ</summary>
 
-本流の commit は、12 月 17 日までの 42 日で 5,007 件でした（枝を合わせるだけの記録は除く）。数は、ノート「[AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例](ai-42days-1.html#7-ふつうの設計とどこが違ったか)」にあります。Claude が使ったトークンは、12 月 7 日から 17 日の 11 日で約 89 億でした。この数は「[このサイトの歩み：12 月 7 日から](site-history-2.html#sh2-volume)」に、使ったモデルは「[このサイトの歩み：一つにまとめてからの一か月](site-history.html#sh-volume)」にあります。
+本流の commit は、12 月 17 日までの 42 日で 5,007 件でした（枝を合わせるだけの記録は除く）。数は、ノート「[AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする](ai-42days-1.html#7-ふつうの設計とどこが違ったか)」にあります。Claude が使ったトークンは、12 月 7 日から 17 日の 11 日で約 89 億でした。この数は「[このサイトの歩み：12 月 7 日から](site-history-2.html#sh2-volume)」に、使ったモデルは「[このサイトの歩み：一つにまとめてからの一か月](site-history.html#sh-volume)」にあります。
 
 </details>
 
@@ -208,7 +208,7 @@ pjdhiro は、元記事の中で、この二つの節をいちばん重要と見
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-2.html#2-ai-が回した所と人が判断した所">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く：AI が回した所と、人が判断した所</span><span class="reader-linkcard__sub">セッションの記録をフローの段に当て、Claude の推奨と pjdhiro の判断のずれを数えた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html#2-ai-が回した所と人が判断した所</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く：2　AI が回した所と、人が判断した所</span><span class="reader-linkcard__sub">セッションの記録をフローの段に当て、Claude の推奨と pjdhiro の判断のずれを数えた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html#2-ai-が回した所と人が判断した所</span></span>
 </a>
 </div>
 
@@ -242,7 +242,7 @@ Love駆動開発の読み物も、創造と、問いを立てることと、価�
 
 元記事の項目を一つずつ、この repo の事例に当てると、次のようになります。結果は、事例がある・当たらない・測っていない、で書きます。
 
-<div class="tablewrap"><table><tr><th>元記事の項目</th><th>この repo の事例</th><th>結果</th></tr><tr><td data-label="元記事の項目">急にモデルが動くようになった</td><td data-label="この repo の事例">いつから動くようになったかを記録した跡はありません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">分野が丸ごと切り替わる・S 字の積み重ね</td><td data-label="この repo の事例">分野や市場の単位で数えた記録はありません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">早く採り入れる 1% が勝つ</td><td data-label="この repo の事例">3 章で照らしました。</td><td data-label="結果">3 章</td></tr><tr><td data-label="元記事の項目">科学（生物学・物理・材料・ロボット）</td><td data-label="この repo の事例">扱っていません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">建築</td><td data-label="この repo の事例">物の建築は扱っていません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">計画</td><td data-label="この repo の事例">計画とは何か、なぜ外れるとされているかを、概念ページにまとめています。AI と進めたときのずれの数は、上の三つめのとおりです。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">プロセス管理</td><td data-label="この repo の事例">上の一つめのとおりです。どの状況ならどの組み合わせ、という確かな規則は、まだ立っていません。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">システム思考</td><td data-label="この repo の事例">部分どうしの関係と全体を見る考え方、という定義があります。フローの図では、下の端に全体（システム）を置いています。はね返りを描くような道具や、鍛え方の節はありません。</td><td data-label="結果">定義はある。道具は無い</td></tr><tr><td data-label="元記事の項目">AI をプロセスやシステムの問題に当てる</td><td data-label="この repo の事例">42 日の commit 5,007 件のうち 1,721 件は、一つの変更で、作るものと作り方を同時に直しています（<a href="ai-42days-1.html#7-ふつうの設計とどこが違ったか">42 日の事例のノート</a>）。「進め方を、実行の中の気づきで直す」という論の主張は、42 日の跡で通りました。落ちにくいテストです。Gil の言う当て方と同じものかは、元記事に定義が無いので決まりません。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">10 倍になる</td><td data-label="この repo の事例">比べる前の数を持っていません。</td><td data-label="結果">測っていない</td></tr><tr><td data-label="元記事の項目">群れ</td><td data-label="この repo の事例">5 章で見たとおり、群れと呼ぶほどには自動化していません。</td><td data-label="結果">当たらない</td></tr></table></div>
+<div class="tablewrap"><table><tr><th>元記事の項目</th><th>この repo の事例</th><th>結果</th></tr><tr><td data-label="元記事の項目">急にモデルが動くようになった</td><td data-label="この repo の事例">いつから動くようになったかを記録した跡はありません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">分野が丸ごと切り替わる・S 字の積み重ね</td><td data-label="この repo の事例">分野や市場の単位で数えた記録はありません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">早く採り入れる 1% が勝つ</td><td data-label="この repo の事例">3 章で照らしました。</td><td data-label="結果">3 章</td></tr><tr><td data-label="元記事の項目">科学（生物学・物理・材料・ロボット）</td><td data-label="この repo の事例">扱っていません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">建築</td><td data-label="この repo の事例">物の建築は扱っていません。</td><td data-label="結果">当たらない</td></tr><tr><td data-label="元記事の項目">計画</td><td data-label="この repo の事例">計画とは何か、なぜ外れるとされているかを、概念ページにまとめています。AI と進めたときのずれの数は、上の三つめのとおりです。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">プロセス管理</td><td data-label="この repo の事例">上の一つめのとおりです。どの状況ならどの組み合わせ、という確かな規則は、まだ立っていません。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">システム思考</td><td data-label="この repo の事例">部分どうしの関係と全体を見る考え方、という定義があります。フローの図では、下の端に全体（システム）を置いています。はね返りを描くような道具や、鍛え方の節はありません。</td><td data-label="結果">定義はある。道具は無い</td></tr><tr><td data-label="元記事の項目">AI をプロセスやシステムの問題に当てる</td><td data-label="この repo の事例">42 日の commit 5,007 件のうち 1,721 件は、一つの変更で、作るものと作り方を同時に直しています（<a href="ai-42days-1.html#7-ふつうの設計とどこが違ったか">42 日の記録のノート</a>）。「進め方を、実行の中の気づきで直す」という論の主張は、42 日の跡で通りました。落ちにくいテストです。Gil の言う当て方と同じものかは、元記事に定義が無いので決まりません。</td><td data-label="結果">事例がある</td></tr><tr><td data-label="元記事の項目">10 倍になる</td><td data-label="この repo の事例">比べる前の数を持っていません。</td><td data-label="結果">測っていない</td></tr><tr><td data-label="元記事の項目">群れ</td><td data-label="この repo の事例">5 章で見たとおり、群れと呼ぶほどには自動化していません。</td><td data-label="結果">当たらない</td></tr></table></div>
 
 計画の行の概念ページは、計画が外れる理由として言われてきたことを並べています。
 
@@ -272,11 +272,11 @@ Love駆動開発の読み物も、創造と、問いを立てることと、価�
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-3.html#1-論の主張を42-日の跡でテストする">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す：論の主張を、42 日の跡でテストする</span><span class="reader-linkcard__sub">論の主張を書いた日より後の跡で、通るか・決まらないかを見た表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html#1-論の主張を42-日の跡でテストする</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す：1　論の主張を、42 日の跡でテストする</span><span class="reader-linkcard__sub">論の主張を書いた日より後の跡で、通るか・決まらないかを見た表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html#1-論の主張を42-日の跡でテストする</span></span>
 </a>
 </div>
 
-表の外に、Claude の読みを一つ置きます。S 字の積み重ねは、この repo の仕組みの育ち方に似ているかもしれません。42 日の跡では、12 月 9 日から、前の仕組みの直しが 8 割に届く前後に、次の仕組みが生まれています（[42 日の事例のノート](ai-42days-1.html#6-12-月-1518-日作り方を直し全体を重ねる)）。似ているのは、一つの伸びが落ち着く前後に次の伸びが始まる形だけです。市場や分野の切り替わりのことまでは言っていません。
+表の外に、Claude の読みを一つ置きます。S 字の積み重ねは、この repo の仕組みの育ち方に似ているかもしれません。42 日の跡では、12 月 9 日から、前の仕組みの直しが 8 割に届く前後に、次の仕組みが生まれています（[42 日の記録のノート](ai-42days-1.html#6-12-月-1518-日作り方を直し全体を重ねる)）。似ているのは、一つの伸びが落ち着く前後に次の伸びが始まる形だけです。市場や分野の切り替わりのことまでは言っていません。
 
 この repo は、計画・プロセス管理・システム思考の要る分野に、進め方を構想する見方、AI に読ませる知識ベース、人の判断を残す所の数、の三つで役立てようとしています。役立ったかは、外の事例ではまだ確かめていません。急に動くようになったか、10 倍になったかは、この repo の記録からは言えません。
 
@@ -296,13 +296,13 @@ Gil は、会社の中でエージェントのための柵（ガードレール�
 
 <details><summary>注 — 台帳の数</summary>
 
-どちらも作業の初日に置きました。見方の台帳は 42 日で 769 回直されました（[42 日の事例のノート](ai-42days-1.html#7-ふつうの設計とどこが違ったか)）。12 月 16 日には、毎回読む短い「芯」を切り出しました。
+どちらも作業の初日に置きました。見方の台帳は 42 日で 769 回直されました（[42 日の記録のノート](ai-42days-1.html#7-ふつうの設計とどこが違ったか)）。12 月 16 日には、毎回読む短い「芯」を切り出しました。
 
 </details>
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-3.html#3-ほかの視点で見る">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す：ほかの視点で見る</span><span class="reader-linkcard__sub">決まりが文から確かめの文へ、作業を止める仕組みへと固くなった跡を、日付で並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html#3-ほかの視点で見る</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す：3　ほかの視点で見る</span><span class="reader-linkcard__sub">決まりが文から確かめの文へ、作業を止める仕組みへと固くなった跡を、日付で並べた表。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html#3-ほかの視点で見る</span></span>
 </a>
 </div>
 
@@ -458,10 +458,10 @@ Gil は、今の AI のまわりもこれに近い、と見ます。同じ日を
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と理解負債：どこで借りて、どこで返すかを、全体で見る</span><span class="reader-linkcard__sub">理解負債をどこで借りてどこで返すかを、詳しく書いたノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</span><span class="reader-linkcard__sub">コアを自分で書き、周辺を AI に任せた手当て。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く</span><span class="reader-linkcard__sub">コアを自分で書き、周辺を AI に任せた手当て。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-1.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例</span><span class="reader-linkcard__sub">規約・検査・ページの種類という部品が、どう育ったか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする</span><span class="reader-linkcard__sub">規約・検査・ページの種類という部品が、どう育ったか。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html</span></span>
 </a>
 </div>
 
@@ -482,9 +482,9 @@ AI協働のやり方を書いたほかのノートは、ガイドのページに
 - [Elad Gil「AI 10X acceleration in 2027」（X）](https://x.com/eladgil/status/2133665154470683001)
 - [昔から積もった理解負債は、AI で清算されるのか](../reader/comprehension-debt.html)
 - [計画とは](../reader/plan.html)
-- [AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から](ai-42days-2.html)
-- [AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例](ai-42days-1.html)
-- [42 日の跡を、フローと視点で見直す — AI と 42 日の事例から](ai-42days-3.html)
+- [AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く](ai-42days-2.html)
+- [AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする](ai-42days-1.html)
+- [AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す](ai-42days-3.html)
 - [AI協働の進め方：pjdhiro と Claude が、このサイトを書くやり方](ai-collab.html)
 - [このサイトの歩み：12 月 7 日から](site-history-2.html)
 - [プロジェクトデザイン論の repo（git の記録・規約・台帳）](https://github.com/uminomae/project-design-theory)

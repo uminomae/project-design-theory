@@ -248,7 +248,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -277,14 +277,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-1.html",
    "path": "pd/ai-collab/ai-42days-1.html",
-   "title": "AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例 | プロジェクトデザイン",
+   "title": "AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.009",
+   "version": "1.010",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -326,14 +326,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html",
    "path": "pd/ai-collab/ai-42days-2.html",
-   "title": "AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から | プロジェクトデザイン",
+   "title": "AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.008",
+   "version": "1.009",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -356,14 +356,14 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html",
    "path": "pd/ai-collab/ai-42days-3.html",
-   "title": "42 日の跡を、フローと視点で見直す — AI と 42 日の事例から | プロジェクトデザイン",
+   "title": "AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す | プロジェクトデザイン",
    "lang": "ja",
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "draft",
-   "version": "1.010",
+   "version": "1.011",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"
@@ -436,7 +436,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.024",
+   "version": "1.025",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/ai-collab/shelf-ai-collab.html"

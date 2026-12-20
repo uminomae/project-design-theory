@@ -1,8 +1,8 @@
-# AI と 42 日、「プロジェクトをデザインする方法」をデザインした事例
+# AI 協働 42 日の記録：「プロジェクトをデザインする方法」をデザインする
 
 
 
-<!--分類「AI 協働のやり方」のノート（カテゴリ ログ・42 日の事例 1／3・2026-12-18。12-20 に事例から移した）。下書きは .cache/note-design（git に入らない）。本人の言葉は decisions.md の「出すと決めた本人の言葉」の「AI と 42 日の事例のノート」の行。新しい事実は足さない。初めて読者に出すかは pjdhiro が決める-->
+<!--分類「AI 協働のやり方」のノート（カテゴリ ログ・42 日 1／3・2026-12-18。12-20 に事例から移した）。下書きは .cache/note-design（git に入らない）。本人の言葉は decisions.md の「出すと決めた本人の言葉」の「AI と 42 日の記録のノート」の行。新しい事実は足さない。初めて読者に出すかは pjdhiro が決める-->
 
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方を、Claude がまとめ、pjdhiro が AI と 42 日でプロジェクトの進め方そのものを作った一例を、時期を追って紹介しています。</p>
@@ -11,14 +11,14 @@
 <p>骨格：前の半年の前提から始め、42 日を六つの時期に分けてフローの図に当て、ふつうの設計との違いと、論の言葉になっていない部品へ進みます。</p>
 </div>
 
-42 日の事例は、三つのノートに分けています。ほかの二つは、次のとおりです。
+AI 協働 42 日は、三つのノートに分けています。ほかの二つは、次のとおりです。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</span><span class="reader-linkcard__sub">理解負債への手当てと、AI の弱点を使い道に変えた六つのやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く</span><span class="reader-linkcard__sub">理解負債への手当てと、AI の弱点を使い道に変えた六つのやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-3.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す — AI と 42 日の事例から</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
 </a>
 </div>
 
@@ -324,14 +324,14 @@ UML の語は、git の記録では 12 月 14 日に初めて出ます。けれ�
 
 <!--OPEN-->
 
-<a id="ks-links"></a>42 日の事例は、三つのノートに分けています。
+<a id="ks-links"></a>AI 協働 42 日は、三つのノートに分けています。
 
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</span><span class="reader-linkcard__sub">理解負債への手当てと、AI の弱点を使い道に変えた六つのやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日の進め方：AI の弱点を使い、コアは自分で書く</span><span class="reader-linkcard__sub">理解負債への手当てと、AI の弱点を使い道に変えた六つのやり方。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-3.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">42 日の跡を、フローと視点で見直す — AI と 42 日の事例から</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 協働 42 日をデザインフローに照らす：論の主張を跡でテストし、ほかの視点で見直す</span><span class="reader-linkcard__sub">論の主張のテストと、フローの図・ほかの視点からの見直し。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-3.html</span></span>
 </a>
 </div>
 
