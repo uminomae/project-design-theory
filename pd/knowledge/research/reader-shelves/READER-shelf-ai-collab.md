@@ -1,11 +1,11 @@
 # AI協働のやり方 ノート集
 
 <div class="reader-lead glow-card" id="sac-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>このページは、pjdhiro と AI（Claude）がプロジェクトデザイン論のサイトを作るプロジェクトでどう協働してきたかを書いたノートを、pjdhiro の依頼で Claude が並べ、どこから読むかを案内しています。</p>
-<p>骨格：全体の進め方から読み始め、やり方（AI 壁打ち）・事例（AI と 42 日ほか）・ログ（サイトの歩み）へ、関心で選んで進めます。</p>
+<p>pjdhiro と AI（Claude）が、プロジェクトデザイン論のサイトを作るプロジェクトで協働した記録のノートを、Claude が並べています。</p>
+<p>骨格：全体の進め方から読み始め、やり方・事例・ログへ進めます。</p>
 </div>
 
-<p class="reader-summary__title">概要</p>
+<details><summary>概要</summary>
 
 <p class="reader-lead"><span class="reader-lead__label">問い</span>一つのプロジェクトを進めるとき、AI とどう協働すればよいのでしょうか。</p>
 
@@ -17,10 +17,14 @@
 
 ノートは、そのつど最新の状態に書き直していきます。全体の進め方は、「[AI協働の進め方](ai-collab.html)」にまとめています。
 
-カテゴリで絞り込んだり、言葉で探したり、並べ替えたりできます。絞り込んだ状態のまま、このページのリンクを共有できます。
+</details>
 
 ## ノート
 
 <!--OPEN-->
+
+<details class="pd-info"><summary>カードと絞り込みについて</summary>
+<p>カードの題と説明は、各ノートの題と冒頭の説明をそのまま並べています。カテゴリで絞り込んだり、言葉で探したり、並べ替えたりでき、絞り込んだ状態のまま、このページのリンクを共有できます。</p>
+</details>
 
 <!--ARTICLE-CARDS-->

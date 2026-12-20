@@ -3,11 +3,11 @@
 <!--English edition of READER-shelf-ai-collab.md, translated by Claude (2026-12-13; the opening revised 2026-12-20). The cards are built from the English notes themselves.-->
 
 <div class="reader-lead glow-card" id="sac-gist"><span class="reader-lead__label">In short</span>
-<p>This page gathers the notes on how pjdhiro and an AI (Claude) have worked together in the project of building the site for the theory of project design; Claude arranged them at pjdhiro's request and suggests where to start.</p>
-<p>Outline: start from the overall approach, then go where your interest leads: practices (AI as a sounding board), case studies (42 days with AI and more) and logs (the history of the site).</p>
+<p>Notes recording how pjdhiro and an AI (Claude) worked together in the project of building the site for the theory of project design, arranged by Claude.</p>
+<p>Outline: start from the overall approach, then go on to practices, case studies and logs.</p>
 </div>
 
-<p class="reader-summary__title">Overview</p>
+<details><summary>Overview</summary>
 
 <p class="reader-lead"><span class="reader-lead__label">Question</span>When we carry out a project, how should we work together with AI?</p>
 
@@ -19,10 +19,14 @@ The theory is written by reading papers from management, psychology, sociology a
 
 Each note is kept up to date. The overall approach is in "[How the collaboration with AI proceeds](ai-collab-en.html)".
 
-You can filter by category, search, and sort. The link to this page keeps what you chose, so you can share that view.
+</details>
 
 ## Notes
 
 <!--OPEN-->
+
+<details class="pd-info"><summary>About the cards and filters</summary>
+<p>The card titles and descriptions are each note's own title and opening description. You can filter by category, search, and sort; the link to this page keeps what you chose, so you can share that view.</p>
+</details>
 
 <!--ARTICLE-CARDS-->
