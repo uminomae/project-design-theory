@@ -7,7 +7,7 @@ date_start: 2026-12-20
 
 # 人の情報処理— つながりの地図
 
-調べの記録。公開ページの本文ではない。読者に指さない（芯の 6）。概念ページの正本は `READER-human-information-processing.md`。
+調べの記録。公開ページの本文ではない。読者に指さない（芯の 6）。公開ページ（アダプタ）の正本は `READER-human-information-processing.md`。
 
 ## 0. 問いと、このページの使い方
 
