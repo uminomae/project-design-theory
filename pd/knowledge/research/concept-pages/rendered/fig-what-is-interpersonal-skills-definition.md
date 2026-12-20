@@ -12,7 +12,7 @@
 <p class="fig-title"><b>人間関係のスキルのクラス図</b> <a class="info-i" href="#fig-what-is-interpersonal-skills-definition-props" aria-label="人間関係のスキルのクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-what-is-interpersonal-skills-definition" data-zoom data-zoom-title="人間関係のスキルのクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 472" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="人間関係のスキルのクラス図。言い方の下位は、社会的知能・対人的知能・情動知能・関係のスキル・協働・ソフトスキル・非認知能力・このサイトの一旦の定義（強めて描く）。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 472" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="人間関係のスキルのクラス図。言い方の下位は、社会的知能・対人的知能・情動知能・関係のスキル・協働・このサイトの一旦の定義（強めて描く）。">
 <rect width="1200" height="472" fill="#ffffff"/>
 <rect x="410.0" y="110" width="380" height="112" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">人間関係のスキル</text>
