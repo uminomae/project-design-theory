@@ -170,6 +170,7 @@ AI協働のノート（`ai-collab`・`ai-kabeuchi`・`ai-kabeuchi-self`・`site-
 | `abilities.html` | `knowledge/research/reader-shelves/READER-abilities.md`（能力とは。能力のジャンルの入口。思考とは・頭脳の能力は、どう分けられてきたか〔テストで測る能力＝一部〕・新しく注目されている能力・#206 の M5・M6〔工事中の名前と問い〕・メタ認知とは・AI の時代に、差になるスキルは何かを、題と答える問い一行で並べる。HOME の「モジュール」の小見出し「能力とは」から張る・pjdhiro 2026-11-26「能力という上位概念の下に思考がありますね」） | flow（トップと同じ Menu。章は最初から開く。工事中のあいだは noindex） |
 | `man.html` | `knowledge/research/man/READER-man.md`（数学の関数の man。数学の関数を man ページの形の説明書で並べるガイド。最初の一件は exp(z)。各 man から定義と解説のページへ、そのページからここへ戻す。HOME の「数と回転」と、数と回転を見るページから張る・DESIGN-INTENT G4・pjdhiro 2026-11-26「ガイドのような独立ページを作って、そこからリンクさせるのがいいと思うけど」） | flow（トップと同じ Menu。章は最初から開く。工事中のあいだは noindex） |
 | `boundary-objects-ai.html` | `knowledge/research/boundary-objects-ai/READER-boundary-objects-ai.md`（境界物の論を、AI と働く場に当てる・アダプタ・2026-12-20・工事中・noindex。博物館・研究機関と企業〔Hummel ほか 2024〕・Wikipedia〔Gauthier & Sawchuk 2018〕・人と AI エージェントのチーム〔Liu 2026〕・このサイトを同じ欄で並べる） |
+| `debt-shapes.html` | `knowledge/research/debt-shapes/READER-debt-shapes.md`（負債の形を、技術・経営・心・理解に当てる・アダプタ・2026-12-20・工事中・noindex。技術的負債・マネジメントと組織の負債・自我の発達・理解負債・イノベーションのジレンマを同じ七つの欄で並べる。清算のページの比べる表を移した） |
 
 `archive/` には、入口と機械向けの案内から外した古い版をしまってある（`archive/README.md`。2026-11-10・Issue #111 で `energy-flow.html`＝「エネルギーの流れ」と、その比較用の実験版 `energy-flow-rhythm.html` を移した。`energy-flow.html` は生成の対象から外してある）。
 
