@@ -913,7 +913,8 @@ UML 2.5.1（OMG formal/2017-12-05）では、要素はみな、ちょうど一�
 | 状態（工事中／随時更新中） | head の `pd-page-status`（`draft`・`beta`） | 帯の 3 行目・noindex・JSON-LD の creativeWorkStatus・llms の工事中の節 | 帯の文と印（`check-page-kinds.py`）、noindex と JSON-LD と印（`check-public-notices.mjs` の stage）。どれも止める。llms の工事中の節は noindex から作るので、noindex を通して合う |
 | 正本のリンク | 帯のリンク（印にしない）。指すべきファイルは §10.2 の 4 | 帯の 4 行目 | リンク先が repo にあるかと、§10.2 の決まりどおりのファイルか（どちらも止める。決まりどおりかは 2026-12-18 の段 B） |
 | 注記 | 帯の文（ページ特有の事情） | 帯の 5 行目（あるときだけ） | 文責の印と照らす（止める。段 4） |
-| 種類・置き場 | head の `pd-knowledge-type`・`pd-knowledge-place` | 表示しない | 値と有無（止める） |
+| 種類・置き場 | head の `pd-knowledge-type`・`pd-knowledge-place` | 帯には出さない。種類は下の行の小窓に出す。置き場は出さない | 値と有無（止める） |
+| 題の隣の i の小窓（ナレッジタイプ・DITA の型・UML の形・noindex） | ナレッジタイプ・DITA の型・noindex は head の `pd-knowledge-type`・`pd-dita-type`・`robots` を、UML の形は正本 md の `<!--UML:…-->` の印（版のページは元のページ・§8.1） | 題の版の隣の小さな i を押すと開く小窓に、細い字で（`pd/src/page-meta.js`・DESIGN-RULES §17b。形は pjdhiro・2026-12-20）。置き場は出さない | head の三つは、表示の部品が読み込みのときに head を読むので食い違わない。UML の形は `scripts/build-pages-json.py` が `pd/src/content/page-meta.json` に生成し、`--check`（check.sh）が正本 md と照らして止める |
 
 移行（段を順に進める）。移行の間に食い違ったら、拾う所（正本）の側を正しいとして直す。新しい照らしは、初めは数を知らせるだけにし、0 になったものから止める検査に上げる（`check-public-notices.mjs` と同じやり方）。
 

@@ -32,6 +32,13 @@ BASE = "https://uminomae.github.io/project-design-theory/"
 OUT = os.path.join(REPO, "pd", "pages.json")
 SCHEMA_OUT = os.path.join(REPO, "pd", "schema", "page-marks.json")
 SCHEMA_URL = BASE + "schema/page-marks.json"
+# 題の上に出すページのメタデータ（src/page-meta.js）が読む小さな表（2026-12-20）。印の名と、head に無い UML の形だけを持つ
+META_OUT = os.path.join(REPO, "pd", "src", "content", "page-meta.json")
+# ナレッジタイプの英語の名。日本語の名は設計図書 §4 の表から引く
+TYPE_EN = {"map": "Map", "proc": "Procedure", "std-lib": "Standard library", "own-lib": "Own library",
+           "ext-lib": "External library", "adapter": "Adapter", "test": "Test code", "log": "Log", "other": "Other"}
+UML_FORMS = ("class", "operations", "interface", "tests", "instances")
+COPY = re.compile(r"-(en|hs|summary)$")
 DESIGN = os.path.join(REPO, "pd", "knowledge", "research", "site-about", "DESIGN-page-kinds.md")
 DESIGN_GH = "https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/site-about/DESIGN-page-kinds.md"
 
@@ -240,20 +247,60 @@ def pages():
     return [{**{k: r[k] for k in keys}, **{k: r[k] for k in ("adapts", "itemAdapters") if k in r}} for r in recs]
 
 
+def uml_forms():
+    """正本 md（pd/knowledge の READER-*.md）の UML の印から、ページの名 → 形の並び（uml_model.py と同じ見分け方）。"""
+    import subprocess
+    ls = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "pd/knowledge"],
+                        cwd=REPO, capture_output=True, text=True, check=True).stdout.split()
+    out = {}
+    for x in ls:
+        name = os.path.basename(x)
+        if not (name.startswith("READER-") and name.endswith(".md")):
+            continue
+        md = open(os.path.join(REPO, x), encoding="utf-8").read()
+        forms = [f for f in UML_FORMS if f"<!--UML:{f} " in md]
+        if forms:
+            out[name[len("READER-"):-3]] = forms
+    return out
+
+
+def page_meta(pages_list):
+    """題の上のメタデータの表。ナレッジタイプの名（日英）と、pd のページの UML の形。
+    版のページ（-en・-hs・-summary・translations/）は、設計図書 §8.1 のとおり元のページの形を受ける。"""
+    names = {plain(r[1]): r[0] for r in design_table("| 種類 | 印の値 |")}
+    forms = uml_forms()
+    uml = {}
+    for p in pages_list:
+        m = re.fullmatch(r"pd/(?:reader|translations|ai-collab)/([a-z0-9-]+)\.html", p["path"])
+        if not m:
+            continue
+        f = forms.get(COPY.sub("", m.group(1)))
+        if f:
+            uml[p["path"][3:]] = f
+    return {
+        "_about": "題の上に出すページのメタデータ（src/page-meta.js）が読む表。生成物（scripts/build-pages-json.py）で、手で直さない。"
+                  "ナレッジタイプ・DITA の型・noindex はページの head の印を読み、UML の形だけをここに持つ（正本 md の <!--UML:…--> の印から）。",
+        "types": {k: {"ja": names[k], "en": TYPE_EN[k]} for k in TYPE_EN},
+        "uml": dict(sorted(uml.items())),
+    }
+
+
 def render():
+    plist = pages()
     doc = {
         "$schema": SCHEMA_URL,
         "_about": "ページの部品表。生成物で、手で直さない（scripts/build-pages-json.py）。公開ページごとに、印・版・親（呼ぶ目次）・呼ぶ先（本文のリンク）を並べる。印の値の意味は $schema。",
         "site": BASE,
-        "pages": pages(),
+        "pages": plist,
     }
     return (json.dumps(doc, ensure_ascii=False, indent=1) + "\n",
-            json.dumps(schema(), ensure_ascii=False, indent=1) + "\n")
+            json.dumps(schema(), ensure_ascii=False, indent=1) + "\n",
+            json.dumps(page_meta(plist), ensure_ascii=False, indent=1) + "\n")
 
 
 def main():
     check = "--check" in sys.argv[1:]
-    out = dict(zip((OUT, SCHEMA_OUT), render()))
+    out = dict(zip((OUT, SCHEMA_OUT, META_OUT), render()))
     bad = []
     for path, text in out.items():
         cur = open(path, encoding="utf-8").read() if os.path.exists(path) else None
