@@ -7,7 +7,7 @@
 <div class="reader-lead glow-card" id="ks-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の見方を、Claude がまとめ、投資家の Elad Gil の 2027 年の AI の見立てを、投稿の節の順に、AI と作るこのサイトの repo（ファイルと履歴の置き場）に当てて紹介しています。</p>
 <p>問い：Gil が 2027 年に来ると書いたことは、一人と AI の repo で、どこまでもう動いているのでしょうか。</p>
-<p>今のところの答え：評価・群れ・統治・AI が読む形は、小さな形でもう動いているのかもしれません。返す力が理解の差に追いつくかは、まだ測れていません。</p>
+<p>今のところの答え：評価・群れ・統治・AI が読む形は、小さな形でもう動いているのかもしれません。返す力が、理解負債の増える速さに追いついているかは、まだ測れていません。</p>
 <p>骨格：投稿の節の順に、理解の差・1%・組み直し・群れ・計画とシステム思考・統治・透明さ・AI の好みを当て、時間のずれと楽観の節で結果をまとめます。</p>
 </div>
 
@@ -19,7 +19,7 @@ Gil が 2027 年に来ると書いたことを、一人と AI の repo に節ご
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
 <p>評価・群れ・統治・AI が読む形は、この repo では、AI を導く決まりと仕組み（ハーネス）として、小さな形で動いています。</p>
-<p>計画の所ほど、AI と人の判断は離れます。返す力が理解の差に追いつくかは、まだ測れていません。</p>
+<p>計画の所ほど、AI と人の判断は離れます。返す力が、理解負債の増える速さに追いついているかは、まだ測れていません。</p>
 </div>
 
 <p class="reader-lead"><span class="reader-lead__label">注意</span>pjdhiro の実践の一事例です。先の見立ては当てるためでなく、構えを置くために読んでいます。見立てを当てた読みと、この先の空想は、Claude の読みです。本人の見方は、文末で本人の見方だと分かるように書き、ほかの文は Claude が書いています。</p>
@@ -50,7 +50,11 @@ Gil が 2027 年に来ると書いたことを、一人と AI の repo に節ご
 
 <!--OPEN-->
 
-Gil は、AI の力は指数で伸びるのに、伝わり方と広まり方は線形だ、と書きます。だから、差が二つ開きます。一つは理解の差で、先端の研究所は、ベイエリアの AI の世界より半年先にいて、そこはほかの技術の世界より半年先、そこはほかの世の中より一年以上先にいる、と書きます。もう一つは導入の差で、世の中で実際に AI を入れることは、理解よりさらに遅れる、と書きます。
+Gil は、2025 年 11 月を、技術の歴史で最も大事な時の一つだったかもしれない、と書きます。Anthropic が Claude Opus 4.5 を出し、そのコードを書く力によって、エージェントの時代や、AI が自分を改善していくこと（RSI）が、多くの人の優先になったからです。広まりきるには数年から十年かかるが、この時を軽く見てはいけない、とも書きます。その前の大きな出来事には、OpenAI の ChatGPT と、推論するモデル o1 を挙げます。2027 年も同じように、もっと大きな年になるはずだ、と書きます。
+
+そのうえで Gil は、AI の力は指数で伸びるのに、伝わり方と広まり方は線形だ、と書きます。伝わるのは、昔ながらのメディアと口コミによるからです。だから、差が二つ開きます。一つは理解の差で、AI に何ができ、それが何を意味するかの理解に、世の中はますます遅れていく、と書きます。先端の研究所は、ベイエリアのほかの AI の世界より半年先にいて、そこはほかの技術の世界より半年先、そこはほかの世の中より一年以上先にいる、という見立てです。もう一つは導入の差で、世の中で実際に AI を入れることは、伝わることよりさらに遅れる、と書きます。だから、今の先端の研究所とその近くの会社の売り上げは、3〜5 年後から見ると、とても小さく見えるだろう、と書きます。
+
+当たらない項目もあります。研究所・ベイエリア・ほかの技術の世界・ほかの世の中のあいだの理解の差は、この repo では測っていません。導入の差と、会社の売り上げも、この repo では扱っていません。
 
 ## 3　AI を前提に：The 99%, 1%, 0.0001% of AI
 
@@ -451,7 +455,7 @@ Gil は、今の AI のまわりもこれに近い、と見ます。同じ日を
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">昔から積もった理解負債は、AI で清算されるのか</span><span class="reader-linkcard__sub">負債の二つの面と、全体で見る視点。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/comprehension-debt.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-comprehension-debt.html">
-<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と理解負債：どこで借りて、どこで返すかを、全体で見る</span><span class="reader-linkcard__sub">理解の差をどこで借りてどこで返すかを、詳しく書いたノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html</span></span>
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">AI と理解負債：どこで借りて、どこで返すかを、全体で見る</span><span class="reader-linkcard__sub">理解負債をどこで借りてどこで返すかを、詳しく書いたノート。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-comprehension-debt.html</span></span>
 </a>
 <a class="reader-linkcard glow-link" href="ai-42days-2.html">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI の弱点を使い、コアは自分で書く — AI と 42 日の事例から</span><span class="reader-linkcard__sub">コアを自分で書き、周辺を AI に任せた手当て。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-42days-2.html</span></span>
