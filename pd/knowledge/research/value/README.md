@@ -11,6 +11,7 @@ Issue: #33 (親), #36 (LLM比較)
 | ファイル | 内容 | 段階 |
 |---------|------|------|
 | README.md | 本ファイル。ディレクトリの目次と読み方 | — |
+| READER-value.md | 概念ページ「価値とは」の正本（工事中）。感情処理の処理の段の語として定義する | — |
 | research.md | 調査設計・方法論・到達点・次のステップ | — |
 | PROCESS-LOG.md | 調査プロセスの全軌跡（使用モデル・操作・時系列） | — |
 | value-chatgpt-20260326.md | GPT-5.2 Thinking による概観レポート | Phase A（一次調査） |
@@ -27,6 +28,12 @@ Issue: #33 (親), #36 (LLM比較)
 3. **比較結果を見る** → `value-llm-comparison.md`（9軸評価 + 使い分け推奨）
 4. **調査過程を追う** → `PROCESS-LOG.md`（時系列の操作記録）
 5. **統合成果を読む** → `value-integrated.md`
+
+## 概念ページ「価値とは」（2026-12-21）
+
+正本は `READER-value.md`。生成は `pd/scripts/build-reader-lp.py`（ひな形 `pd/scripts/reader-value-template.html`）→ `pd/reader/value.html`。工事中（noindex・`creativeWorkStatus: Draft`）。
+
+感情の軸を UML で整理した、と言い切るための作業で、感情処理とはの処理の段の名をクラスにするために作った。一旦の定義は、pjdhiro のブログの「感情処理」のページの価値の段から取った。このディレクトリの LLM の調査レポートは、まだページに使っていない（原典で照らしてから使う）。
 
 ## 関連
 

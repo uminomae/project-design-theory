@@ -1,0 +1,127 @@
+# 解釈とは
+
+<!--組み立ての決まり：解釈とはは、感情処理とは（emotional-processing）の出力の段の語を定義する概念ページ（2026-12-21）。段の名をクラスにして、感情処理とはや、ほかの概念ページからの線の相手にするために作った。感情処理の流れの中の置き所は感情処理とはが持ち、このページは語の中身を持つ。pjdhiro の言葉は、ブログに公開した文から取る-->
+
+<div class="reader-lead glow-card" id="in-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の依頼で Claude がまとめた、感情処理の出力の段の語「解釈」の概念ページです。</p>
+<p>問い：このサイトで、感情処理の出力として解釈と呼ぶものは、何を指すのでしょうか。</p>
+<p>今のところの答え：pjdhiro は、感情処理の出力を、解釈と慈悲の二つの語で書いています。解釈はその一つです。何を渡すかの一旦の定義は、工事中です。</p>
+<p>骨格：感情処理の流れの中の置き所だけを置いています。一旦の定義とほかの章は工事中です。</p>
+</div>
+
+この語を段として持つ流れは、次のページにあります。
+
+<div class="reader-linkcards">
+<a class="reader-linkcard glow-link" href="emotional-processing.html">
+<span class="reader-linkcard__body"><span class="reader-linkcard__title">感情処理とは</span><span class="reader-linkcard__sub">感情処理が、何を受けて、何をして、何を渡すかを、入力から出力まで通して見る。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/reader/emotional-processing.html</span></span>
+</a>
+</div>
+
+<p class="reader-summary__title">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>このサイトで、感情処理の出力として解釈と呼ぶものは、何を指すのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>pjdhiro は、感情処理の出力を、解釈と慈悲の二つの語で書いています。解釈はその一つです。何を渡すかの一旦の定義は、工事中です。（<a href="#in-definition">一旦の定義</a>）</p>
+</div>
+
+<!--UML:class 解釈-->
+<!--UML:attr 置き所 | 感情処理の出力の段-->
+
+<!--FIGURE:interpretation-definition-->
+
+<details><summary>要点 — 定義・このページの視点・効く条件</summary>
+
+<div class="tablefit cols-2">
+
+| 項目 | 中身 |
+|---|---|
+| このページの定義 | 🚧 工事中 |
+| このページの視点 | 感情処理の出力の段として見る |
+| 効く条件 | 🚧 工事中 |
+
+</div>
+
+</details>
+
+## 解釈は、これまでどう言われてきたか
+
+<!--CP:sayings-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## 解釈という語は、どこから来たか
+
+<!--CP:origin-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## なぜ、解釈という語が切り出されたのか
+
+<!--CP:why-cut-out-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## 解釈の陰に隠れる細かな事柄
+
+<!--CP:shadow-details-->
+<!--OPEN-->
+
+記号情報処理の側にも、解読・解釈・符号化の段に、解釈の語があります（「[記号情報処理とは](symbolic-processing.html)」）。二つの解釈が同じものかは、まだ決めていません。
+
+<!--UML:assoc 記号情報処理 | 記号の側にも解釈の段がある-->
+
+🚧 ほかは工事中です。
+
+## 解釈を、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+<a id="in-definition"></a>🚧 一旦の定義は工事中です。今あるのは、pjdhiro が、感情処理の出力を、解釈と慈悲の二つの語で書いている、ということだけです。
+
+## 創造の5段階にあてはめると
+
+<!--CP:five-stages-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## このサイトの中で、解釈は何を指すか
+
+<!--CP:in-this-site-->
+<!--OPEN-->
+
+<a id="in-site"></a>このサイトでは、解釈を、感情処理の出力の段に置きます。感情処理の流れの中での置き所は、「感情処理とは」の段「[出力と、処理しきれないもの](emotional-processing.html#処理しきれないもの)」にあります。
+
+<!--UML:assoc 感情処理 | 出力の段-->
+
+## 発達の段階によって、どう受け取られうるか
+
+<!--CP:stage-reception-->
+<!--OPEN-->
+
+🚧 工事中です。
+
+## 保持論点
+
+<!--CP:open-questions-->
+<!--OPEN-->
+
+- 感情処理の出力としての解釈は、何を渡すのか。
+- 記号情報処理の解釈と、感情処理の解釈は、同じものか。
+
+## このページの作り方
+
+<!--CP:how-made-->
+
+このページは、pjdhiro のブログの「感情処理」のページ（2025-01-14）の入力・処理・出力の表から、置き所だけを Claude がまとめました。
+
+## 出典
+
+<!--CP:sources-->
+
+- pjdhiro「感情処理」（2025-01-14）。[uminomae.github.io/pjdhiro/emotional-processing/](https://uminomae.github.io/pjdhiro/emotional-processing/)

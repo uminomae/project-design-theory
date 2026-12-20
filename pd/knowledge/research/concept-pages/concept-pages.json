@@ -928,6 +928,92 @@
         "five-stages": {"value": "no", "note": "章はあるが、当てはめは保留（2026-12-18）"},
         "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-18）"}
       }
+    },
+    {
+      "id": "emotional-contagion",
+      "title": "情動伝染とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/emotional-contagion/READER-emotional-contagion.md",
+      "html": "pd/reader/emotional-contagion.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"}
+      }
+    },
+    {
+      "id": "value",
+      "title": "価値とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/value/READER-value.md",
+      "html": "pd/reader/value.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"}
+      }
+    },
+    {
+      "id": "acceptance",
+      "title": "受容とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/acceptance/READER-acceptance.md",
+      "html": "pd/reader/acceptance.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"}
+      }
+    },
+    {
+      "id": "interpretation",
+      "title": "解釈とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/interpretation/READER-interpretation.md",
+      "html": "pd/reader/interpretation.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"}
+      }
+    },
+    {
+      "id": "compassion",
+      "title": "慈悲とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/compassion/READER-compassion.md",
+      "html": "pd/reader/compassion.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "origin": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "five-stages": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "sayings": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "why-cut-out": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "shadow-details": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"},
+        "definition": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"}
+      }
     }
   ]
 }
