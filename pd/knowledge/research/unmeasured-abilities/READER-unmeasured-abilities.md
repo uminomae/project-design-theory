@@ -25,13 +25,13 @@
 
 <a id="um-thinking-intelligence"></a>目次「[頭脳の能力とされてきたもの](cognitive-abilities.html#ca-thinking-intelligence)」は、思考と知能を、重なり合うが同じではないものとして置いています。この章は、二つがどう並べて扱われてきたかを見ます。
 
-大学の入門の教科書の一つ『Psychology 2e』（OpenStax）の第 7 章は、思考と知能を一つの章で並べて扱います。章の始めは、知能とは何か、人によってどう違うのか、と問い、この章で思考と知能を学ぶ、と書きます。章の節は、認知とは・言語・問題解決・知能と創造性・知能の測り方・知能の源、の六つです。
+大学の入門の教科書の一つ『Psychology 2e』（OpenStax）の第 7 章は、思考と知能を一つの章で並べて扱います。章の始めは、知能とは何か、人によってどう違うのか、と問い、この章で思考と知能を学ぶ、と書きます。章の六つの節の並びは、「思考とは」の[心理学の章](thinking.html#th-psychology)で見ています。
 
 心理学者のスタノヴィッチとウェストは、2014 年の記事で、ふつうに測られる知能は、大事な認知の領域、つまり思考そのものの領域を取りこぼしている、と書きました。確率の推論や科学の推論の課題と知能との相関の大きさ（絶対値）は、およそ .20 から .35 の範囲だった、と紹介し、この大きさの相関では、知能と合理性のあいだに大きな食い違いが起こりうる、と書いています。
 
 <details><summary>出典</summary>
 
-出典：Spielman, Jenkins & Lovett (2020) *Psychology 2e*, OpenStax（CC BY-NC-SA）。第 7 章の[始め](https://openstax.org/books/psychology-2e/pages/7-introduction)（「What is intelligence, and how does it vary from person to person?」「These questions and more will be explored in this chapter as you study thinking and intelligence.」と、六つの節の題）で本文照合済。／Stanovich, K. E., & West, R. F. (2014) "[What intelligence tests miss](https://www.bps.org.uk/psychologist/what-intelligence-tests-miss)", *The Psychologist*（英国心理学会。2014 年 2 月 15 日。記事の頁で本文照合済。「intelligence, as conventionally measured, leaves out critical cognitive domains – domains of thinking itself」と、相関の「roughly (in absolute magnitude) in the range of .20 to .35 for probabilistic reasoning tasks and scientific reasoning tasks」と、「a magnitude of correlation that allows for substantial discrepancies between intelligence and rationality」）。
+出典：Spielman, Jenkins & Lovett (2020) *Psychology 2e*, OpenStax（CC BY-NC-SA）。第 7 章の[始め](https://openstax.org/books/psychology-2e/pages/7-introduction)（「What is intelligence, and how does it vary from person to person?」「These questions and more will be explored in this chapter as you study thinking and intelligence.」）で本文照合済。／Stanovich, K. E., & West, R. F. (2014) "[What intelligence tests miss](https://www.bps.org.uk/psychologist/what-intelligence-tests-miss)", *The Psychologist*（英国心理学会。2014 年 2 月 15 日。記事の頁で本文照合済。「intelligence, as conventionally measured, leaves out critical cognitive domains – domains of thinking itself」と、相関の「roughly (in absolute magnitude) in the range of .20 to .35 for probabilistic reasoning tasks and scientific reasoning tasks」と、「a magnitude of correlation that allows for substantial discrepancies between intelligence and rationality」）。
 
 </details>
 
