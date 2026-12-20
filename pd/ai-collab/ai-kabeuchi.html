@@ -38,6 +38,7 @@
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
     <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="proc">
+    <meta name="pd-ai-collab-categories" content="ai-kabeuchi">
     <meta name="pd-dita-type" content="pdPractice">
     <meta name="pd-dita-note" content="読む：pdPractice：「どの論も、象の一面として並べる」「外れた所を、どう扱うか」（原典に当たって削る・ずれを書き留める・自動の検査に移す）「AI がこのページを使うとき」がやり方。concept：「AI は、どんなふうに間違えるのか」「重ねて見えるものは、洞察」（遠い面を重ねる。たとえは三つの軸で照らすとはへ）「AI に、100% の正解を求めるとき」が理解のための説明。reference：「出典」。内側の topic：「AI は、どんなふうに間違えるのか」「重ねて見えるものは、洞察」を内側の concept、「出典」を内側の reference">
     <meta name="pd-page-subject" content="pjdhiro-method">
@@ -98,6 +99,10 @@
     <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
     <div class="top-bar" role="group" aria-label="サイト操作">
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="lang-toggle" aria-label="言語切替">
+            <a class="active" href="ai-kabeuchi.html" hreflang="ja" lang="ja" aria-current="page">JA</a>
+            <a href="ai-kabeuchi-en.html" hreflang="en" lang="en">EN</a>
+        </div>
     </div>
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
@@ -114,7 +119,7 @@
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/ai-kabeuchi/READER-ai-kabeuchi.md">GitHub の原稿</a>
             </div>
             <header class="reader-hero">
-                <h1>AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る <span class="reader-version" data-reader-version="1.053" title="版。直すたびに 0.001 上がります">ver. 1.053</span></h1>
+                <h1>AI 壁打ちを調査に使う — 群盲象を評す：一面ずつの論を重ねて、全体の形を見る <span class="reader-version" data-reader-version="1.055" title="版。直すたびに 0.001 上がります">ver. 1.055</span></h1>
                 <p class="reader-subtitle">AI 協働のやり方：調べること・知ることに、AI を使う</p>
             </header>
             <article class="reader-article prose-block">
@@ -130,6 +135,7 @@
 <p>AI 壁打ちを、自己分析に使うやり方を探していた方には、別のノートがあります。</p>
 <div class="reader-linkcards">
 <a class="reader-linkcard glow-link" href="ai-kabeuchi-self.html">
+<img class="reader-linkcard__thumb" src="../assets/ogp/ai-kabeuchi-self.png" alt="" width="1200" height="630" loading="lazy">
 <span class="reader-linkcard__body"><span class="reader-linkcard__title">AI 壁打ちで自己分析：AI の平凡な読みを、自分を読む見本にする</span><span class="reader-linkcard__sub">AI を人の平均的な読みとして使い、自分の判断の仕方を AI に先に予想させ、外れた所を自分の輪郭として書き留める一例。</span><span class="reader-linkcard__url">uminomae.github.io/project-design-theory/ai-collab/ai-kabeuchi-self.html</span></span>
 </a>
 </div>

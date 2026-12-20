@@ -68,6 +68,65 @@ if [ -n "$old" ]; then
   echo
 fi
 
+# LLM に伝えること（pjdhiro 2026-12-20・main へ送る前のレビューで毎回見る）。
+# 出る差で、読み物の題・説明文が変わったのに、LLM 向けの所（機械可読要約・申し送りの畳み・llms）が一緒に変わっていないものを出す。
+# 機械で見られるのは「一緒に変わったか」だけ。中身が伝わるかは、下の問いで読んで確かめる。
+echo "## LLM に伝えること（出る差で変わる読み物ごと。○ 一緒に変わる・— 変わらない）"
+llm_out="$(python3 - "$sha" <<'PY'
+import re, subprocess, sys
+sha = sys.argv[1]
+def show(ref, path):
+    r = subprocess.run(["git", "show", f"{ref}:{path}"], capture_output=True, text=True)
+    return r.stdout if r.returncode == 0 else ""
+files = subprocess.run(["git", "diff", "--name-only", "origin/main", sha, "--",
+                        "pd/reader/*.html", "pd/ai-collab/*.html", "pd/index.html"],
+                       capture_output=True, text=True).stdout.split()
+def head(t):
+    t = t.split("</head>", 1)[0]  # 図（SVG）の中の <title> を拾わない
+    return re.findall(r'<title>.*?</title>|<meta (?:name="description"|property="og:(?:title|description)")[^>]*>', t, re.S)
+def block(t, pat):
+    m = re.search(pat, t, re.S)
+    return m.group(0) if m else ""
+SUM = r'id="llm-summary".*?</div>|LLM READER ORIENTATION.*?-->'
+HO = r'<details id="llm-handover".*?</details>'
+AI = r'<details[^>]*>\s*<summary[^>]*>(?:(?!</summary>).)*(?:AI がこのページを使うとき|When an AI uses this page).*?</details>'
+llms_old = show("origin/main", "pd/llms.txt") + show("origin/main", "pd/llms-full.txt")
+llms_new = show(sha, "pd/llms.txt") + show(sha, "pd/llms-full.txt")
+def llms_block(t, name):
+    # ページの項（### か #### の見出しから次の見出しまで）と、問いの節の行（- **…）のうち、そのページを指すもの
+    secs = re.split(r"\n(?=#)", t)
+    items = [x for x in secs if re.match(r"#{3,4} ", x) and "/" + name in x]
+    faq = [l for l in t.split("\n") if l.startswith("- **") and "/" + name in l]
+    return items + faq
+flag = 0
+for f in files:
+    o, n = show("origin/main", f), show(sha, f)
+    if o == n:
+        continue
+    mk = lambda c: "○" if c else "—"
+    h = head(o) != head(n)
+    sm = block(o, SUM) != block(n, SUM)
+    ho = block(o, HO) != block(n, HO)
+    ai = block(o, AI) != block(n, AI)
+    name = f.split("/")[-1]
+    ll = llms_block(llms_old, name) != llms_block(llms_new, name)
+    warn = ""
+    if h and not (sm or ll):
+        warn = "  ← 題・説明文が変わるのに、LLM 向けが変わらない"
+        flag = 1
+    print(f"  {f}  題と説明文 {mk(h)}・要約 {mk(sm)}・申し送り {mk(ho)}・AI の節 {mk(ai)}・llms {mk(ll)}{warn}")
+if not files:
+    print("  （読み物の変わる差は無し）")
+print("FLAG" if flag else "")
+PY
+)"
+printf '%s\n' "$llm_out" | grep -v '^FLAG$' | grep -v '^$'
+echo "  問い：直しで変わった見方・読み手・位置づけ・使い方が、LLM 向けの所（頭の LLM 向けの案内・機械可読要約・"
+echo "  「LLM への申し送り事項」の畳み・巻末の「AI がこのページを使うとき」・llms の行と問いの節）に入っているか。"
+echo "  いつ使うか・してはいけない使い方・何を返すかまで、文脈ゼロの LLM が読んで分かるか。開いて読む（docs/rules/structure.md「やり方の紹介のページ」）。"
+printf '%s\n' "$llm_out" | grep -q '^FLAG$' && echo "  ← の付いたページは、送る前に LLM 向けの所を直すか、直さなくてよい理由を報告に書く。" >&2
+echo
+
 echo "公開の判断を待っている別のセッションの変更が入っていれば、そのまま送らない。自分の commit だけを origin/main に載せた枝を"
 echo "bash scripts/pick-to-main.sh <枝> <commit>... で作り（worktree で枝を切り替えない）、その枝でもう一度これを走らせる"
 echo "（docs/rules/decisions.md・2026-11-09）。迷えば pjdhiro に聞く。"

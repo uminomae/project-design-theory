@@ -163,7 +163,7 @@ This note is based primarily on secondary literature. Tracing back to primary so
 
 ## Survey Overview
 
-<img src="content/knowledge/trust-research-map.svg" alt="Trust Research Map" style="width:100%; max-width:700px;">
+<img src="content/knowledge/trust-research-map.svg" alt="Trust Research Map" class="modal-fig">
 
 ### 5W1H
 

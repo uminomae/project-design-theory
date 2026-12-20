@@ -72,7 +72,8 @@
             var byTitle = collator.compare(a._title, b._title);
             if (state.sort === "title") return byTitle;
             if (state.sort === "old") return pa < pb ? -1 : pa > pb ? 1 : byTitle;
-            if (state.sort === "updated") return ma < mb ? 1 : ma > mb ? -1 : byTitle;
+            // 更新は日付だけなので、同じ日なら公開の新しい順、それも同じなら題の順（2026-12-19）
+            if (state.sort === "updated") return ma < mb ? 1 : ma > mb ? -1 : pa < pb ? 1 : pa > pb ? -1 : byTitle;
             return pa < pb ? 1 : pa > pb ? -1 : byTitle;
         });
         sorted.forEach(function (li) { list.appendChild(li); });

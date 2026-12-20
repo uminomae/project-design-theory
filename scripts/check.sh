@@ -65,6 +65,7 @@ run "pd：サイト内検索の索引（題・見出し・本文）が今のペ�
 # 読み物は build-reader-lp.py の終わりで作り直す。手書きのページ（cs・as・ks・HOME）を直したら手で回す（2026-12-18）
 run "pd：ページの部品表と印の値の schema が今のページと合う" python3 -I scripts/build-pages-json.py --check
 run "pd：AI 協働のやり方のガイドページのカードが、記事と合う" python3 -I pd/scripts/article_cards_markup.py --check
+run "英語版のあるページに JA/EN があり、head の hreflang の alternate と合う（DESIGN-RULES §17a）" python3 -I scripts/check-lang-toggle.py
 run "pd：HOME の木が独立ページを網羅" python3 -I pd/scripts/home-coverage-check.py
 run "pd：src の JavaScript の構文" bash -c 'git ls-files -z "pd/src/*.js" "pd/src/*.mjs" | xargs -0 -n1 node --check'
 run "pd：wiki の孤立ページ・不在の出典・旧用語" bash -c 'cd pd && node scripts/wiki-lint.mjs --check --quiet'

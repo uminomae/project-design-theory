@@ -31,7 +31,7 @@ repo `project-design-theory`（公開。編集者は pjdhiro 一人）。{日付
 ## 手順
 
 - 始めに `bash scripts/sync-develop.sh` を単独で回す。
-- 正本 → 生成 → `bash scripts/check.sh`（終了コードはパイプに通さず見る）→ commit → develop に取り込み → push。生成で、頼んだ以外の差分が出ていないかを見る。
+- 正本 → 生成 → 確かめ用サーバーで目視 → commit → `docs/rules/git.md` の「取り込みの手順」（揃える → 生成物を develop の上で作り直す → `bash scripts/check.sh`〔終了コードはパイプに通さず見る〕→ 早送り）→ push。commit のたびに develop へ入れない。生成で、頼んだ以外の差分が出ていないかを見る。
 - サイトのファイルを直したら、その worktree の確かめ用サーバー（skill `verify`）で開いて確かめ、確かめ済みの一件を develop へ取り込む（`docs/rules/git.md` の「取り込みの手順」）。報告には確かめ用サーバーの URL を付ける。
 - main へは送らない。送りは、司令塔が一つのセッションにまとめて頼む（同時に走るセッションの記録に「main には送っていない」があると、送る前の確かめで止まる。2026-11-10）。{送りを受け持つセッションにだけ、ここを「`CLAUDE.md` の Git の節のとおりに送る。check.sh が落ちている状態・途中の状態では送らない」に替える}
 - 作業・報告・途中の一行まで日本語。

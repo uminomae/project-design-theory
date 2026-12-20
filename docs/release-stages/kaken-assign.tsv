@@ -93,6 +93,8 @@ page	site-history-2	-	ai-collab/site-history-2.html	このサイトの 12-07 か
 page	ai-42days-1	-	ai-collab/ai-42days-1.html	AI 協働のやり方のノート（カテゴリ 事例・42 日の事例 1／3）。区分に入らない
 page	ai-42days-2	-	ai-collab/ai-42days-2.html	AI 協働のやり方のノート（カテゴリ 事例・42 日の事例 2／3）。区分に入らない
 page	ai-42days-3	-	ai-collab/ai-42days-3.html	AI 協働のやり方のノート（カテゴリ 事例・42 日の事例 3／3）。区分に入らない
+page	ai-10x-2027	-	ai-collab/ai-10x-2027.html	AI 協働のやり方のノート（カテゴリ 事例）。区分に入らない
+page	ai-comprehension-debt	-	ai-collab/ai-comprehension-debt.html	AI 協働のやり方のノート（カテゴリ 全体の進め方・事例）。区分に入らない
 page	man	12010	reader/man.html	目次（説明書を集めるガイド）。exp(z) の説明書を自分の中身として持つ
 page	management-drivers	07060	reader/management-drivers.html	経営学
 page	mandeville-grumbling-hive-ja	07010 02020 01040	translations/mandeville-grumbling-hive-ja.html	対訳・経済学史
@@ -181,7 +183,11 @@ page	emotion-history	10040 10010	reader/emotion-history.html	感情の理論の�
 page	falling	-	reader/falling.html	Falling に関わるページの道案内（中身は呼ぶ先のページの側）
 page	protected-holes	-	reader/protected-holes.html	守りたい穴（脆弱性）・エニアグラムの型と発達のレベル（叩き台・工事中のため、区分は中身が入ってから当てる）
 page	interpersonal-skills	-	reader/interpersonal-skills.html	人間関係のスキルのガイド（目次。中身は呼ぶ先のページの側）
-page	what-is-interpersonal-skills	10010 10020	reader/what-is-interpersonal-skills.html	人間関係が重要な理由（感情処理・防衛・知への信頼・発達段階による言葉の届き方・信頼と安心）
+page	what-is-interpersonal-skills	10010 10020	reader/what-is-interpersonal-skills.html	人間関係のスキルの言い方と一旦の定義、重要な理由（感情処理・防衛・知への信頼・発達段階による言葉の届き方・信頼と安心）
+page	meeting	-	reader/meeting.html	会議とは（工事中の枠）
+page	nemawashi	-	reader/nemawashi.html	根回しとは（工事中の枠）
+page	negotiation	-	reader/negotiation.html	交渉とは（工事中の枠）
+page	conflict	-	reader/conflict.html	葛藤とは（工事中の枠）
 page	knowledge-map	-	reader/knowledge-map.html	重要な概念を集めて分類しながら考える見取り（工事中。中身は呼ぶ先のページの側）
 page	debt	-	reader/debt.html	負債を貸し手と借り手の間の約束として見る概念（叩き台・工事中のため、区分は中身が入ってから当てる。候補は 07040 金融およびファイナンス・07080 会計学。図と詳しい読み方は理解負債の読み物の側）
 page	knowledge-trust	01010 10010 10030	reader/knowledge-trust.html	知識における依存と信頼（ハードウィグの認識論）・交換記憶と知識の共同体・認識の信頼（臨床心理）
@@ -224,4 +230,5 @@ page	project-word-misreadings	07060	reader/project-word-misreadings.html	プロ�
 page	loss-first	10040	reader/loss-first.html	何が失われないかを先に伝える（やり方）
 page	knowledge-boundaries	07060	reader/knowledge-boundaries.html	知識の境目（カーライル）
 page	boundary-objects	07060 80010	reader/boundary-objects.html	境界物（スターとグリーズマー）
+page	boundary-objects-ai	07060 80010	reader/boundary-objects-ai.html	境界物の論を、研究機関・Wikipedia・AI エージェントのチームに当てる
 page	stage-descriptions	10020	reader/stage-descriptions.html	成人の自我発達（クック＝グロイターの段階ごとの記述の一覧）

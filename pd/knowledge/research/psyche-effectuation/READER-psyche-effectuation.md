@@ -143,7 +143,7 @@ pjdhiro が Claude（Anthropic の AI）に問いや依頼を出し、Claude が
 | 相手は何を望み、何を怖れているか | 顧客や取引先への聞き取り | [心の現状分析手法：溶け込み、戻って、分けて見る](psyche-asis.html#溶け込み戻って分けて見る)<br>[推測する](psyche-asis.html#推測する)<br>[脆弱性を見つめる問いと、使う先：見つめるときの問い](vulnerability-questions.html#vk-questions) | [共感とは](empathy.html) |
 | 相手と自分の境目をどう保つか | — | [心の現状分析手法：溶け込み、戻って、分けて見る](psyche-asis.html#溶け込み戻って分けて見る) | [自他境界とは](self-other-boundary.html#sb-divide)の、巻き込まれたら距離を意識して分ける所 |
 | どう約束をとりつけるか | 交渉（合意できないときの代わりの案を先に持っておく）。出資や業務提携の契約<br>頼める人：弁護士・中小企業診断士 | 一部だけ：[プロジェクトの進め方をデザインする：関わる人とどう合意するか](method-design.html#関わる人とどう合意するか)（誰が関わり、どこまで任され、合意をいつ作り直すかを見る）<br>交渉と会議は🚧 工事中 | — |
-| 組んだあと、どう一緒に進めるか | 役割と決め方の取り決め | [メンバーの自我の発達段階から、進め方をデザインする：面ごとに混ぜて組む](method-stages.html#面ごとに混ぜて組む)<br>[不安への手当て](method-stages.html#不安への手当て) | [心理的安全性とは](psychological-safety.html)<br>[リーダーシップとは](leadership.html)<br>[人と関わる力とは](interpersonal-abilities.html) |
+| 組んだあと、どう一緒に進めるか | 役割と決め方の取り決め | [メンバーの自我の発達段階から、進め方をデザインする：面ごとに混ぜて組む](method-stages.html#面ごとに混ぜて組む)<br>[不安への手当て](method-stages.html#不安への手当て) | [心理的安全性とは](psychological-safety.html)<br>[リーダーシップとは](leadership.html)<br>[人と関わる力は、どう研究されてきたか](interpersonal-abilities.html) |
 
 </div>
 

@@ -1915,6 +1915,27 @@
       "zoom_title": "十一の型の図"
     },
     {
+      "id": "boundary-objects-ai-uml",
+      "page": "boundary-objects-ai",
+      "anchor": "READER-boundary-objects-ai.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-boundary-objects-ai.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-boundary-objects-ai.svg",
+      "alt": "«interface» 境界物の論を、AI と働く場に当てる、の図。操作は六つ：集まる立場・境界物にあたる物・形をそろえるもの・権威の置き所・気持ちと信頼・残る理解の差。博物館・研究機関と企業・Wikipedia・人と AI エージェントのチーム・このサイトの五つの場が、点線と白い三角で、この約束を満たす。",
+      "caption": "境界物の論の約束と、それを満たす五つの場（表と章から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "五つの場の図"
+    },
+    {
       "id": "witness-and-code-uml",
       "page": "witness-and-code",
       "anchor": "READER-witness-and-code.md の UML の印の近く（段 6・ページに開いて置く）",
@@ -2272,6 +2293,27 @@
       "zoom_title": "思考・心理・身体知が分けられないところのクラス図"
     },
     {
+      "id": "interpersonal-abilities-uml",
+      "page": "interpersonal-abilities",
+      "anchor": "READER-interpersonal-abilities.md の UML の印の近く（段 6・ページに開いて置く）",
+      "purpose": "ページの印と表・章から、ページの中身を UML の図で一枚に見せる",
+      "prompt": null,
+      "inputs": [
+        "READER-interpersonal-abilities.md の UML の印と表・章"
+      ],
+      "status": "live",
+      "image": "../assets/img/uml-interpersonal-abilities.svg",
+      "alt": "«interface» 人間関係のスキルの図。操作は三つ：何として見たか・主な名前・測り方で残った問い。頭の知能の一つとして：社会的知能・感情を読んで使う知能として：情動知能・学校と職場で、技能として名付けられた・一人の力から、集まりの性質への四つの見方が、点線と白い三角で、この約束を満たす。",
+      "caption": "人間関係のスキルの約束と、それを満たす四つの見方（表から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_form_marks.py の draw_page（正本 md の印と表・章から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印・表・章を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "四つの見方の図"
+    },
+    {
       "id": "julia-potential-definition",
       "page": "julia-potential",
       "anchor": "READER-julia-potential.md の冒頭の「今の答え」のすぐ後（第一部の PART の前）",
@@ -2354,27 +2396,6 @@
       "inline": true,
       "from_uml": true,
       "zoom_title": "知能のクラス図"
-    },
-    {
-      "id": "interpersonal-abilities-definition",
-      "page": "interpersonal-abilities",
-      "anchor": "READER-interpersonal-abilities.md の冒頭の「今の答え」のすぐ後（注意の段の前）",
-      "purpose": "人と関わる力を一つのクラスとして、研究の見方の並びを一枚で見せる",
-      "prompt": null,
-      "inputs": [
-        "READER-interpersonal-abilities.md の UML の印（<!--UML:…-->）"
-      ],
-      "status": "live",
-      "image": "../assets/img/concept-interpersonal-abilities-definition.svg",
-      "alt": "人と関わる力のクラス。性質は 研究のされ方：少なくとも四つの見方で研究されてきた・掴み方：一人の中に閉じた量としては掴みきれずに残っているように見える «視点の論理»。下位の組 {incomplete, overlapping}「見方」に、頭の知能の一つ・感情を読む知能・技能や性格の特性・集まりの性質。ソフトスキル・非認知能力・心理的安全性・共感・メタ認知への関連の線と、制約 {四つの見方を、研究者が立てた分け方と読まない}。",
-      "caption": "人と関わる力を一つのクラスとして見る（ページの印から描いた図）",
-      "reading": null,
-      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
-      "updated": "2026-12-19",
-      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
-      "inline": true,
-      "from_uml": true,
-      "zoom_title": "人と関わる力のクラス図"
     },
     {
       "id": "ldd-unconscious-definition",
@@ -2807,7 +2828,7 @@
       ],
       "status": "live",
       "image": "../assets/img/concept-knowledge-boundaries-definition.svg",
-      "alt": "「知識の境目」の箱を一つ置いた図です。",
+      "alt": "中央に知識の境目の箱（要る共通の知識・当たり方・境目にある違い・合わない当たり方）があり、下に込み入り方の下位（統語の境目・意味の境目・実用の境目）が付きます。",
       "caption": "知識の境目を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
@@ -2828,7 +2849,7 @@
       ],
       "status": "live",
       "image": "../assets/img/concept-boundary-objects-definition.svg",
-      "alt": "「境界物」の箱を一つ置いた図です。",
+      "alt": "中央に境界物の箱（住む所・満たすもの・柔らかさ・丈夫さ・形・訳す手立て・生まれ方）があり、左上に知識の境目への関連、下に型の下位（保管庫・理想型・境界の一致・標準の様式）、合意の上に立つものと読まない・意図してそろえるやり方と同じものと読まない、の二つの制約の注が付きます。",
       "caption": "境界物を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
@@ -2891,7 +2912,7 @@
       ],
       "status": "live",
       "image": "../assets/img/concept-stage-descriptions-definition.svg",
-      "alt": "「クック＝グロイターの段階の記述」の箱を一つ置いた図です。",
+      "alt": "中央にクック＝グロイターの段階の記述の箱（並べ方・出所・暫定の段階）があり、自我の発達段階と自他と認知の円への関連と、番号・見出し・面の分け方を原典のものと読まない制約の注が付きます。",
       "caption": "クック＝グロイターの段階の記述を一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
@@ -2905,22 +2926,106 @@
       "id": "what-is-interpersonal-skills-definition",
       "page": "what-is-interpersonal-skills",
       "anchor": "READER-what-is-interpersonal-skills.md の冒頭の UML の印のすぐ後",
-      "purpose": "人間関係のスキルを一つのクラスとして見せる",
+      "purpose": "人間関係のスキルを一つのクラスとして、ほかの言い方とこのサイトの一旦の定義を並べて見せる",
       "prompt": null,
       "inputs": [
         "READER-what-is-interpersonal-skills.md の UML の印（<!--UML:…-->）"
       ],
       "status": "live",
       "image": "../assets/img/concept-what-is-interpersonal-skills-definition.svg",
-      "alt": "「人間関係のスキル」の箱を一つ置いた図です。",
+      "alt": "人間関係のスキルのクラス図。言い方の下位は、社会的知能・対人的知能・情動知能・関係のスキル・協働・ソフトスキル・非認知能力・このサイトの一旦の定義（強めて描く）。",
       "caption": "人間関係のスキルを一つのクラスとして見る（ページの印から描いた図）",
       "reading": null,
       "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "stale_when": "印を直したとき（組み立てのたびに描き直す）",
       "inline": true,
       "from_uml": true,
       "zoom_title": "人間関係のスキルのクラス図"
+    },
+    {
+      "id": "meeting-definition",
+      "page": "meeting",
+      "anchor": "READER-meeting.md の冒頭の UML の印のすぐ後",
+      "purpose": "会議を一つのクラスとして見せる（工事中の枠）",
+      "prompt": null,
+      "inputs": [
+        "READER-meeting.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-meeting-definition.svg",
+      "alt": "「会議」の箱を一つ置いた図です。",
+      "caption": "会議を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "会議のクラス図"
+    },
+    {
+      "id": "nemawashi-definition",
+      "page": "nemawashi",
+      "anchor": "READER-nemawashi.md の冒頭の UML の印のすぐ後",
+      "purpose": "根回しを一つのクラスとして見せる（工事中の枠）",
+      "prompt": null,
+      "inputs": [
+        "READER-nemawashi.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-nemawashi-definition.svg",
+      "alt": "「根回し」の箱を一つ置いた図です。",
+      "caption": "根回しを一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "根回しのクラス図"
+    },
+    {
+      "id": "negotiation-definition",
+      "page": "negotiation",
+      "anchor": "READER-negotiation.md の冒頭の UML の印のすぐ後",
+      "purpose": "交渉を一つのクラスとして見せる（工事中の枠）",
+      "prompt": null,
+      "inputs": [
+        "READER-negotiation.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-negotiation-definition.svg",
+      "alt": "「交渉」の箱を一つ置いた図です。",
+      "caption": "交渉を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "交渉のクラス図"
+    },
+    {
+      "id": "conflict-definition",
+      "page": "conflict",
+      "anchor": "READER-conflict.md の冒頭の UML の印のすぐ後",
+      "purpose": "葛藤を一つのクラスとして見せる（工事中の枠）",
+      "prompt": null,
+      "inputs": [
+        "READER-conflict.md の UML の印（<!--UML:…-->）"
+      ],
+      "status": "live",
+      "image": "../assets/img/concept-conflict-definition.svg",
+      "alt": "「葛藤」の箱を一つ置いた図です。",
+      "caption": "葛藤を一つのクラスとして見る（ページの印から描いた図）",
+      "reading": null,
+      "made_with": "pd/scripts/uml_class_marks.py（正本 md の UML の印から作る）",
+      "updated": "2026-12-20",
+      "stale_when": "印を直したとき（組み立てのたびに描き直す）",
+      "inline": true,
+      "from_uml": true,
+      "zoom_title": "葛藤のクラス図"
     }
   ]
 }

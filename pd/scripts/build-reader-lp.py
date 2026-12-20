@@ -630,6 +630,20 @@ PAGES = [
         "flow",
     ),
     (
+        # AI 10X の予想を読んで、この repo の先を空想する（分類「AI 協働のやり方」のノート・カテゴリ 事例・工事中・2026-12-19）。日本語だけ
+        ROOT / "knowledge/research/ai-10x-2027/READER-ai-10x-2027.md",
+        ROOT / "scripts/reader-ai-10x-2027-template.html",
+        ROOT / "ai-collab/ai-10x-2027.html",
+        "flow",
+    ),
+    (
+        # AI と理解負債（AI協働のやり方のノート・AI 10X のノートの 2・3 章から分けた・工事中・2026-12-19）
+        ROOT / "knowledge/research/ai-comprehension-debt/READER-ai-comprehension-debt.md",
+        ROOT / "scripts/reader-ai-comprehension-debt-template.html",
+        ROOT / "ai-collab/ai-comprehension-debt.html",
+        "flow",
+    ),
+    (
         # エフェクチュエーションを実際にやるときの、細かな知識（ガイド・旧題「何をつくるかと、何を観るか」・日本語だけ・2026-12-14・付箋 i20261214081022ew4）
         ROOT / "knowledge/research/psyche-effectuation/READER-psyche-effectuation.md",
         ROOT / "scripts/reader-psyche-effectuation-template.html",
@@ -695,6 +709,13 @@ PAGES = [
         "flow",
     ),
     (
+        # 境界物の論を、AI と働く場に当てる（アダプタ・工事中・noindex・2026-12-20）
+        ROOT / "knowledge/research/boundary-objects-ai/READER-boundary-objects-ai.md",
+        ROOT / "scripts/reader-boundary-objects-ai-template.html",
+        ROOT / "reader/boundary-objects-ai.html",
+        "flow",
+    ),
+    (
         # 何が失われないかを先に伝える（工事中・noindex）。「このサイトのページの種類」から分けた部品（2026-12-19）
         ROOT / "knowledge/research/loss-first/READER-loss-first.md",
         ROOT / "scripts/reader-loss-first-template.html",
@@ -730,10 +751,38 @@ PAGES = [
         "flow",
     ),
     (
-        # 人間関係のスキルとは（工事中・noindex）。目次「人間関係のスキルのガイド」から分けた部品（2026-12-19）
+        # 人間関係のスキルとは（工事中・noindex・標準ライブラリ）。目次「人間関係のスキルのガイド」から呼ばれる語の解説（2026-12-20 に組み直した）
         ROOT / "knowledge/research/what-is-interpersonal-skills/READER-what-is-interpersonal-skills.md",
         ROOT / "scripts/reader-what-is-interpersonal-skills-template.html",
         ROOT / "reader/what-is-interpersonal-skills.html",
+        "flow",
+    ),
+    (
+        # 会議とは（工事中の枠・noindex・標準ライブラリ）。人間関係のスキルのガイドから呼ばれる（2026-12-20）
+        ROOT / "knowledge/research/meeting/READER-meeting.md",
+        ROOT / "scripts/reader-meeting-template.html",
+        ROOT / "reader/meeting.html",
+        "flow",
+    ),
+    (
+        # 根回しとは（工事中の枠・noindex・標準ライブラリ）。人間関係のスキルのガイドから呼ばれる（2026-12-20）
+        ROOT / "knowledge/research/nemawashi/READER-nemawashi.md",
+        ROOT / "scripts/reader-nemawashi-template.html",
+        ROOT / "reader/nemawashi.html",
+        "flow",
+    ),
+    (
+        # 交渉とは（工事中の枠・noindex・標準ライブラリ）。人間関係のスキルのガイドから呼ばれる（2026-12-20）
+        ROOT / "knowledge/research/negotiation/READER-negotiation.md",
+        ROOT / "scripts/reader-negotiation-template.html",
+        ROOT / "reader/negotiation.html",
+        "flow",
+    ),
+    (
+        # 葛藤とは（工事中の枠・noindex・標準ライブラリ）。人間関係のスキルのガイドから呼ばれる（2026-12-20）
+        ROOT / "knowledge/research/conflict/READER-conflict.md",
+        ROOT / "scripts/reader-conflict-template.html",
+        ROOT / "reader/conflict.html",
         "flow",
     ),
     (
@@ -2570,20 +2619,21 @@ def mark_overview(page: str, style: str) -> str:
 
 
 # 概要の終わりの区切り（DESIGN-RULES §16 の「概要と本文の区切り」・2026-12-12）。
-# 冒頭の概要のあと、最初の部（.reader-part）か章（details.sec）の前に一つだけ置く。
+# 冒頭の概要のあと、最初の部（.reader-part）か章（details.sec）かまとめのカードの束（.sm-deck）の前に一つだけ置く。
 # 見た目は reader-flow.css の .reader-overview-end が持ち、ページごとに手で足さない
 OVERVIEW_END_CLASS = "reader-overview-end"
 OVERVIEW_END_LABEL = {"ja": "本文", "en": "Main text"}
 
 
 def mark_overview_end(page: str) -> str:
-    """概要のあと、最初の部か章の前に区切りを一つ置く。部も章も無いページ（glow 型ほか）は何もしない。"""
+    """概要のあと、最初の部か章かまとめのカードの束の前に区切りを一つ置く。どれも無いページ（glow 型ほか）は何もしない。"""
     if f'class="{OVERVIEW_END_CLASS}"' in page:
         return page
     start = page.find(f'id="{OVERVIEW_ID}"')
     if start < 0:
         return page
-    hits = [i for i in (page.find('<div class="reader-part', start), page.find('<details class="sec', start)) if i >= 0]
+    hits = [i for i in (page.find('<div class="reader-part', start), page.find('<details class="sec', start),
+                        page.find('<div class="sm-deck"', start)) if i >= 0]
     if not hits:
         return page
     at = min(hits)

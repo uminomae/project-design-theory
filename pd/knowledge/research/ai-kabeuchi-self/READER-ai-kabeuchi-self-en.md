@@ -247,7 +247,13 @@ Whether something surprised Claude was decided by its difference from Claude's f
 
 <!--OPEN-->
 
-<a id="ks-ai"></a>This page can also be given to an AI to read. For example, when you pass this page's URL or manuscript to Claude or ChatGPT and have it act as a sounding board for self-analysis. What you would want the AI to keep to then is drawn from the text and listed in the fold below.
+<a id="ks-ai"></a>This page can also be given to an AI to read. <a class="info-i" href="#ks-ai-howto" aria-label="About having an AI read this page"></a>
+
+<details id="ks-ai-howto" data-peek hidden><summary>Having an AI read this page</summary>
+
+For example, when you pass this page's URL or manuscript to Claude or ChatGPT and have it act as a sounding board for self-analysis. What you would want the AI to keep to then is drawn from the text and listed in the fold below.
+
+</details>
 
 <details><summary>What the AI should keep to</summary>
 

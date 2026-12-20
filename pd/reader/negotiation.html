@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<!--
+  ⚠️ このファイルは生成物のテンプレートです。生成物 reader/negotiation.html を直接編集しないでください。
+  正本:   knowledge/research/negotiation/READER-negotiation.md
+  再生成: python3 scripts/build-reader-lp.py
+  手順:   reader/README.md
+  デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
+  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+-->
+<!--
+  ============================================================================
+  LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
+  ============================================================================
+  交渉とは、何をすることなのでしょうか。工事中の枠で、人間関係のスキルのガイドの括り「集まりの中で、感情を処理するしくみ」から呼ばれる概念ページ。
+  文責は Claude。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+    <script>
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-X5WQCB3JYT';
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X5WQCB3JYT');
+    }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="pd-knowledge-place" content="src">
+    <meta name="pd-knowledge-authorship" content="pjdhiro-question">
+    <meta name="pd-page-status" content="draft">
+    <meta name="pd-knowledge-type" content="std-lib">
+    <meta name="pd-dita-type" content="pdTerm">
+    <meta name="pd-dita-note" content="読む：pdTerm：交渉という一般の語の概念ページ。工事中の枠で、中身はまだ無い">
+    <title>交渉とは | Project Design</title>
+    <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/negotiation.html">
+    <link rel="icon" href="../favicon.ico">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="交渉とは、何をすることなのでしょうか。工事中の枠で、人間関係のスキルのガイドの括り「集まりの中で、感情を処理するしくみ」から呼ばれる概念ページ">
+    <meta property="og:title" content="交渉とは">
+    <meta property="og:description" content="交渉とは、何をすることなのでしょうか。工事中の枠で、人間関係のスキルのガイドの括り「集まりの中で、感情を処理するしくみ」から呼ばれる概念ページ">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://uminomae.github.io/project-design-theory/reader/negotiation.html">
+    <meta property="og:site_name" content="Project Design - pjdhiro">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="交渉とは">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="article:published_time" content="2026-12-20">
+    <meta property="article:modified_time" content="2026-12-20">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../src/style.css">
+    <link rel="stylesheet" href="../src/styles/reader.css">
+    <link rel="stylesheet" href="../src/styles/reader-flow.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "交渉とは",
+          "description": "交渉とは、何をすることなのでしょうか。工事中の枠で、人間関係のスキルのガイドの括り「集まりの中で、感情を処理するしくみ」から呼ばれる概念ページ",
+          "keywords": "交渉, 人間関係のスキル, プロジェクトデザイン論",
+          "url": "https://uminomae.github.io/project-design-theory/reader/negotiation.html",
+          "mainEntityOfPage": "https://uminomae.github.io/project-design-theory/reader/negotiation.html",
+          "mainEntity": {"@type": "DefinedTerm", "name": "交渉", "url": "https://uminomae.github.io/project-design-theory/reader/negotiation.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
+          "inLanguage": "ja",
+          "datePublished": "2026-12-20",
+          "dateModified": "2026-12-20",
+          "creativeWorkStatus": "Draft",
+          "about": [{"@type": "Thing", "name": "交渉"}],
+          "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
+                    "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="reader-flow">
+    <!-- トップと同じ Menu（項目は src/content/site-data.mjs の getMenuItems・描画は src/reader-menu.js） -->
+    <div class="top-bar" role="group" aria-label="サイト操作">
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">Menu</button>
+    </div>
+    <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
+    <div id="llm-summary" class="visually-hidden" aria-hidden="true">
+        <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
+        <p>これは「交渉とは」のページです（工事中）。交渉とは、何をすることなのでしょうか。工事中の枠で、人間関係のスキルのガイドの括り「集まりの中で、感情を処理するしくみ」から呼ばれる概念ページです。</p>
+    </div>
+    <div id="webgl-container" aria-hidden="true"></div>
+    <div id="content">
+        <div class="reader-wrap">
+            <div class="draft-banner">
+                <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-20<br>
+                最終レビュー：まだ受けていません。<br>
+                状態：🚧 <b>工事中</b>です。<br>
+                正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/negotiation/READER-negotiation.md">GitHub の原稿</a><br>
+                注記：まだ途中のページです。
+            </div>
+            <header class="reader-hero">
+                <h1>交渉とは <span class="reader-version" data-reader-version="1.003" title="版。直すたびに 0.001 上がります">ver. 1.003</span></h1>
+                <p class="reader-subtitle">交渉とは、何をすることなのか</p>
+            </header>
+            <article class="reader-article prose-block">
+<!-- 工事中の枠（2026-12-20）。reader/negotiation.html に組み立てる（noindex）。種類は標準ライブラリ（std-lib）。目次「人間関係のスキルのガイド」の括り「集まりの中で、感情を処理するしくみ」から呼ばれる。中身は原典を調べてから書く。 -->
+
+<div class="reader-lead glow-card" id="negotiation-gist"><span class="reader-lead__label">ざっくりいうと</span>
+<p>このページは、pjdhiro の問いを受けて Claude が置いた、交渉という概念を解説するページです。</p>
+<p>問い：交渉とは、何をすることなのでしょうか。</p>
+<p>今ある手がかり：このページは、見立てとして、交渉を、会議・根回し・対立と並べて、集まりの中で感情を処理するしくみの一つに括れないかと見ています。</p>
+<p>骨格：目次での置き場から始め、まだ書いていない章へ進みます。</p>
+</div>
+
+<p class="reader-summary__title" id="overview">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>交渉とは、何をすることなのでしょうか。</p>
+
+<div class="reader-lead"><span class="reader-lead__label">今の答え</span>
+<p>まだ答えていません。目次「<a href="interpersonal-skills.html">人間関係のスキルのガイド</a>」は、会議・根回し・交渉・対立を、組織が感情を処理するしくみとして読めないか、という見立てで並べています。この読みは、原典で確かめていません。</p>
+</div>
+
+<details id="fig-negotiation-definition-props" data-peek hidden><summary>交渉のクラス図のプロパティ</summary>
+
+<ul>
+<li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
+<li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
+<li>クラス：「交渉」</li>
+<li>読み取り元：ページに置いた class の印</li>
+<li>描き方：ページの印と表・章から機械で描く。ページを直すと、組み立てのたびに描き直す</li>
+</ul>
+</details>
+
+<p class="fig-title"><b>交渉のクラス図</b> <a class="info-i" href="#fig-negotiation-definition-props" aria-label="交渉のクラス図のプロパティ"></a></p>
+
+<figure class="glow-card reader-figure concept-figure" id="fig-negotiation-definition" data-zoom data-zoom-title="交渉のクラス図">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 292" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「交渉」の箱を一つ置いた図です。">
+<rect width="1200" height="292" fill="#ffffff"/>
+<rect x="410.0" y="110" width="380" height="112" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">交渉</text>
+<rect x="410.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="485.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="485.0,70 485.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M477.0,94.0 L485.0,110 L493.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="495.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="410.0" y1="178" x2="790.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+</svg>
+<figcaption>交渉を一つのクラスとして見る（ページの印から描いた図）</figcaption>
+</figure>
+
+<div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
+<details class="sec" id="construction-工事中" open><summary><h2 class="sec-h2">🚧 工事中</h2></summary><div class="secbody">
+
+
+<p>🚧 工事中</p>
+</div></details><details class="sec" id="このページについて" open><summary><h2 class="sec-h2">このページについて</h2></summary><div class="secbody">
+
+
+<p>このページは、目次「<a href="interpersonal-skills.html">人間関係のスキルのガイド</a>」からつながるように置いた、工事中の枠です（2026-12-20）。中身は、原典を調べてから書きます。文責は Claude です。</p>
+</div></details>
+            </article>
+            <footer class="reader-footer">
+                <a href="../index.html">プロジェクトデザイン</a> ・
+                <a href="interpersonal-skills.html">人間関係のスキルのガイド</a> ・
+                <a href="interpersonal-abilities.html">人と関わる力は、どう研究されてきたか</a> ・
+                                <a href="https://github.com/uminomae/project-design-theory">GitHub</a>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="../src/reader-app.js"></script>
+    <script src="../src/reader-flow.js" defer></script>
+    <script src="../src/reader-peek.js" defer></script>
+    <script type="module" src="../src/reader-menu.js"></script>
+</body>
+</html>

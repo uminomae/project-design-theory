@@ -2,7 +2,8 @@
 """記事を束ねるガイドページの、カードの一覧を組む（「AI 協働のやり方」・2026-12-13）。
 
 正本は二つに分ける。手で二重に書かない。
-- どの記事を並べるかと、カテゴリ：pd/knowledge/research/reader-shelves/ai-collab-articles.json
+- どの記事を並べるかと、カテゴリの名の一覧：pd/knowledge/research/reader-shelves/ai-collab-articles.json
+- 記事ごとのカテゴリ：日本語版の記事の HTML の <meta name="pd-ai-collab-categories">（空白で区切り、いくつでも。2026-12-19）
 - 記事の題・説明・日付・絵：記事の HTML そのもの（h1・meta description・article:published_time・
   article:modified_time・og:image）。記事を作り直せば、ガイドページを作り直したときにカードも揃う。
 
@@ -90,10 +91,26 @@ def load() -> dict:
     if len(ids) != len(set(ids)):
         sys.exit(f"ERROR: カテゴリの id が重なっている（{DATA.name}）")
     for a in data["articles"]:
+        a["categories"] = page_categories(a["ja"])
         for c in a["categories"]:
             if c not in ids:
                 sys.exit(f"ERROR: 記事 {a['ja']} のカテゴリ {c} が categories に無い（{DATA.name}）")
     return data
+
+
+CATS = re.compile(r'<meta name="pd-ai-collab-categories" content="([^"]*)"')
+
+
+def page_categories(name: str) -> list[str]:
+    """記事のカテゴリは、日本語版の記事の head の印から読む（タグのように複数持てる・2026-12-19）。"""
+    path = READER / name
+    m = CATS.search(path.read_text(encoding="utf-8")) if path.exists() else None
+    cats = m.group(1).split() if m else []
+    if not cats:
+        sys.exit(f"ERROR: 記事 {name} に <meta name=\"pd-ai-collab-categories\"> が無いか空")
+    if len(cats) != len(set(cats)):
+        sys.exit(f"ERROR: 記事 {name} のカテゴリが重なっている")
+    return cats
 
 
 def article(name: str) -> dict:
@@ -135,8 +152,10 @@ def items(lang: str, data: dict) -> list[dict]:
         it = article(a[lang])
         it["cats"] = a["categories"]
         out.append(it)
-    # 静的な並びは「更新の新しい順」（JS の既定と同じ。ノートは書き直し続けるため）。同じ日なら題の順
+    # 静的な並びは「更新の新しい順」（JS の既定と同じ。ノートは書き直し続けるため）。
+    # 更新は日付だけなので、同じ日なら公開の新しい順、それも同じなら題の順（2026-12-19・同じ日の中が題の順で、新しい順に見えなかった）
     out.sort(key=lambda it: it["title"])
+    out.sort(key=lambda it: it["published"], reverse=True)
     out.sort(key=lambda it: it["modified"], reverse=True)
     return out
 

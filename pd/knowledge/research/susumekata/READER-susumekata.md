@@ -37,7 +37,7 @@
 | 起：これまで、こう言われてきた | [プロジェクトデザインとは](#ps-intro)・[プロジェクトとは](#ps-project)・[プロジェクトマネジメントとは](#ps-pm)・[計画とは](#ps-plan)・[デザインとは](#ps-design) | [プロジェクトとは](project.html)・[プロジェクトマネジメントとは](project-management.html)・[計画とは](plan.html)・[デザインとは](design.html)・[構想とは](kousou.html) |
 | 承：教科書は、充実している | [教科書は、充実している](#教科書は充実している) | [意思決定とは](decision-making.html)・[思考とは](thinking.html)・[経営学と金融を見るページ](shelf-org.html) |
 | 転：一方で、コミュニケーションという、よく分からない概念がある | [一方で、コミュニケーションという、よく分からない概念がある](#コミュニケーションという分からない概念)・[教科書どおりに「進め方から見直そう」と言うと](#教科書どおりに進め方から見直そうと言うと) | [自我の発達段階とは](developmental-stages.html)・[心理的防衛機制とは](defense-mechanisms.html)・[不安とは](anxiety.html) |
-| 結：このサイトでは、それも扱っている | [このサイトの、どこに何があるか](#ps-matome) | [感情処理とは](emotional-processing.html)・[心理的安全性とは](psychological-safety.html)・[安心とは](anshin.html)・[共感とは](empathy.html)・[止観とは](shikan.html)・[人と関わる力とは](interpersonal-abilities.html)・[Love駆動開発と呼びたいもの β](love-driven-dev.html) |
+| 結：このサイトでは、それも扱っている | [このサイトの、どこに何があるか](#ps-matome) | [感情処理とは](emotional-processing.html)・[心理的安全性とは](psychological-safety.html)・[安心とは](anshin.html)・[共感とは](empathy.html)・[止観とは](shikan.html)・[人と関わる力は、どう研究されてきたか](interpersonal-abilities.html)・[Love駆動開発と呼びたいもの β](love-driven-dev.html) |
 
 </div>
 

@@ -161,6 +161,12 @@
     margin-bottom: 1rem;
 }
 
+/* 小窓の中の図：小窓の幅いっぱいまで広げ、700px までにする。図の img に付け、style で手で書かない（信頼の調査の地図・2026-12-20） */
+.knowledge-modal__body img.modal-fig {
+    width: 100%;
+    max-width: 700px;
+}
+
 .knowledge-modal__body table {
     width: 100%;
     border-collapse: collapse;

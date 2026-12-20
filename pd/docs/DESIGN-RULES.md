@@ -409,10 +409,21 @@ HOME で試した控えめな書式（2026-11-29〜30）を、サイト全体の
 | 行を積む表（段階の表ほか） | `div.tablefit.ks-stack`（`td[data-label]`） | `reader-flow.css` | 狭い幅で一行を一枚に積み、列の名を `attr(data-label)` で出す。列の名を CSS に書かない |
 | 概要と本文の区切り | `.reader-overview-end` | `reader-flow.css` | 冒頭の概要が終わってすぐ本文が始まると、どこまでが概要か分からないので、概要と第1章（部があれば第一部）のあいだを、余白と、中央の短い金の線に挟んだ小さな「本文」（英語版は Main text）で区切る。build（`build-reader-lp.py` の `mark_overview_end`）が最初の部か章の前に一つだけ置き、正本 MD とページに手で足さない。手で作ったページ（gravity-love）だけは同じ要素を手で置く。検索の索引と概要のモーダルには入れない（2026-12-12・判断のページで余白だけ・余白と細い線・短い線と札の三案から選んだ） |
 | 転回点 | `.reader-turn` | `reader-flow.css` | §13。部と部のあいだに一つずつ |
+| 小さな図の幅 | `figure.reader-figure` の中の `svg.fig-compact`・`img.fig-compact` | `reader.css` | 棒や数の少ない小さな図は、幅いっぱいに広げず 26rem までにして真ん中に置く。図の要素に `style="max-width:…"` を手で書かず、このクラスを付ける（2026-12-20・このサイトの歩みの二本） |
+| 図の幅の段 | `svg`・`img` の `fig-w12`・`fig-w12-5`・`fig-w13-5`・`fig-w15`・`fig-w16`・`fig-w17`・`fig-w18`・`fig-w24`・`fig-w30`、二枚並びの `fig-pair-sub`・`fig-pair-main` | `reader.css` | 26rem でない大きさの図の幅。中央に置く一枚は `fig-compact` と一緒に付ける。横に並べた図では一枚ずつに付ける。要る幅が無ければ段を足し、`style` で手で書かない（2026-12-20） |
+| HOME の小窓の図 | `.knowledge-modal__body` の中の `img.modal-fig` | `modals.css` | 小窓（`pd/content/knowledge/*.md`）の図。小窓の幅いっぱいまで広げ、700px までにする。`style` で手で書かず、このクラスを付ける（2026-12-20・信頼の調査の地図） |
+| 小さな図の添え書き | `figure.reader-figure` の中の `div.fig-note` | `reader.css` | 横に並べた小さな図の下に置く添え書き。0.8rem の字で、26rem までにして真ん中に置く。字の大きさと幅を `style` で手で書かず、このクラスを付ける（2026-12-20・オイラーの等式の読み物） |
 | 図の拡大 | `figure[data-zoom]` ＞ `.fig-zoom`・`dialog.fig-zoom-modal` | `reader-flow.css`・`reader-peek.js` の 3 | 図は右上に拡大のボタンを置き、図そのものを押しても拡大しない。図の中のリンクは、押せばそのリンク先へ飛ぶ（2026-12-19）。画像の図も、ページに置いた SVG（包まれたもの・並んだものも）も同じボタンとモーダルで開く（2026-12-12）。ボタンの文字は「拡大する」。HOME の流れの図（`df-zoom`）・エニアグラムの升（`eg-open`）・自他と認知の円（`ssc__zoom`）・cs の記録の窓の画像（`.md-img-zoom`）も同じ形のボタン。リンクの中の図にもボタンを置き（ボタンはリンクの外）、縦か横が 64px に満たない画像（アイコン・バッジ）は図でないので置かない。操作を持つ動く図（canvas・再生のボタン）と動画は写せないので除く。写真（ks の開発記録の表紙）は図でないので、この決まりの外に置く |
 | 図の箱のリンク | SVG の `a.uml-link`（名の行 `.uml-link__name`・性質の行の帯 `.uml-link__hit`） | `reader-flow.css`（描くのは `scripts/uml_class_marks.py`） | 概念ページのクラス図の箱を、相手のページか同じページの章へのリンクで包む。名の下線はいつも出し、hover と focus で縁を青く太くする。別のページへ飛ぶ箱は右上に紙の印（§13 の印と同じ線画）、ページの中へ飛ぶ箱は印なし。拡大の中でも押せ、ページの中へのリンクは拡大を閉じてから跳ぶ（`reader-peek.js` の 3）。「このページ」と、行き先の無い名は包まない（2026-12-19） |
 | まとめのカード | `.sm-deck` ＞ `section.sm-slide.glow-card` | `summary-slides.css` | まとめのページ（`summary_markup.py`）。カードの中は `reader-lead`・`reader-lead__question`・`reader-lead__list`・`reader-linkcard` を使い、縦に並べる。スライドで一枚ずつ見せる切り替えは置かない（ページを送るのと変わらない）。図の説明は図の下の畳み「図の解説」に置く。並べ方だけを持ち、色・字・枠を足さない（2026-12-12） |
 | 並びの案内（棚へ戻る・前へ・次へ） | `nav.reader-trail` ＞ `p.reader-trail__row`（`.reader-trail__label`・`a.reader-trail__up`・`a.reader-trail__prev`・`a.reader-trail__next`） | `reader.css` | 棚（`READER-shelf-*.md`）の箇条に載るページの、本文の後・footer の前に、build（`build-reader-lp.py` の `mark_trail`）が棚ごとに一行置く。DITA の map が作る parent・previous・next のリンクに当たる（2026-12-16）。並びの順は棚の箇条の順。正本 MD と雛形に手で書かない。中身でないので、変わっても最終更新の日付を進めない |
+| 記事のカードの一覧と絞り込み（ノート集） | `div.ac-shelf` ＞ `form.ac-controls`（`.ac-search`・`.ac-cats` の `.ac-chip`・`.ac-sort`・`.ac-status`）・`ul.ac-cards` ＞ `li.ac-item` ＞ `a.ac-card`（`.ac-card__thumb`・`.ac-card__cats`・`.ac-card__title`・`.ac-card__desc`・`.ac-card__date`）・`.ac-empty` | `article-cards.css` | AI協働のやり方 ノート集（`ai-collab/shelf-ai-collab.html`・`-en.html`）だけが読む。組むのは `scripts/article_cards_markup.py`（記事の head の題・説明・og:image・日付とカテゴリの印から）、動き（語・カテゴリ・並べ替え・状態の URL）は `src/article-cards.js`。カードの絵は記事の og:image。並べ替えの既定は更新の新しい順で、更新は日付だけなので、同じ日の中は公開の新しい順、その次に題の順（生成と JS で揃える・2026-12-19）。正本 MD と雛形に手で書かない。JavaScript の無い画面では、操作を隠してカードだけを更新の新しい順で出す。色と字は変数だけを使う（§5） |
+
+ディレクトリだけが読む CSS（2026-12-19）：共通の三つ（`style.css`・`reader.css`・`reader-flow.css`）の上に、そのディレクトリのページだけが雛形の `<link>` で読む CSS を載せる。ここに置くのは、そのディレクトリにしか出ない部品だけで、共通の部品の見た目を上書きしない。二つめのディレクトリで使うときは、共通の CSS へ移す。今あるのは次の一つ。
+
+| ディレクトリ | CSS | 受け持つもの | 読むページ |
+|---|---|---|---|
+| `pd/ai-collab/` | `src/styles/article-cards.css` | 上の表の「記事のカードの一覧と絞り込み」 | ノート集の日英（`shelf-ai-collab.html`・`shelf-ai-collab-en.html`）。ノートの各ページは読まない（共通の三つだけ） |
 
 ページの埋め込みに残っているもの（2026-12-04 に見た）：
 
@@ -456,7 +467,7 @@ HOME の「Claude に質問する」（サイト全体への問い・`src/ui/sit
 | 探す・Claude | 地の無い字と印。740px 以下は印だけにし、名前は読み上げに残す。探すは 741〜1100px も印だけ | 同上 |
 | 地 | 本文の上に重なるページ（HOME 以外）は、四つの後ろに淡い地を一枚敷く（`.site-bar--plate`） | 同上 |
 | Menu の中身 | `site-data.mjs` の `getMenuItems` の一つ。スライドの項目は HOME だけ（窓が HOME にしか無い） | 同上 |
-| JA/EN | 英語版のあるページだけ。別のファイルの対は雛形の `.lang-toggle` のリンク、ページの中で言語を替えるページは `<html data-site-bar-lang="query">`（`?lang=en` を付け替える） | 同上 |
+| JA/EN | repo の全ページで同じ決まり（2026-12-19）。英語版があるかは、日本語のページの head のメタデータ `<link rel="alternate" hreflang="ja">`・`hreflang="en"` の対が持つ（正本）。英語版のページにも同じ対を置く。対があるページには必ず JA/EN を出し、無いページには出さない。別のファイルの対は、雛形の `.lang-toggle` のリンクがあればそれを、無ければ頭の部品がメタデータから作る（`data-site-bar-lang="link"` は要らない）。ページの中で言語を替えるページは `<html data-site-bar-lang="query">`（`?lang=en` を付け替える）。英語版のファイルと alternate の対・JA/EN の行き先の食い違いは `scripts/check-lang-toggle.py` が見る | 同上・`scripts/check-lang-toggle.py` |
 | サイト内を探す | wiki を除く全ページ（wiki は Quartz の検索）。HOME は `#find-modal`、ほかは `<dialog>`。中は `ui/site-find.js` | 同上 |
 | JavaScript の無い画面 | 働かないボタンを出さない | HOME は `<noscript>`、ほかは JS が作る |
 
@@ -464,7 +475,7 @@ HOME の「Claude に質問する」（サイト全体への問い・`src/ui/sit
 
 cs・as・ks のトップ（2026-12-18）：上の帯（`#kesson-topbar`）のリンクの列・三本線・字の大きさの部品（A- / ↺ / A+）を外し、題と一言だけを HOME の題の欄の形で左上に置く（`.site-masthead`。形は `site-bar.css`）。帯の高さを測って下の部品を置く JS はそのまま使い、欄の高さを頭の部品の下まで取る。言語は今までの `#lang-toggle` を隠して残し、頭の部品の JA/EN が押す（`<html data-site-bar-lang="query">`）。pd の `src/style.css` を読まないページは、頭の部品の CSS（`site-bar-shell.css`・`site-bar.css`）と `site-bar.js` を `<head>` の本体の JS より前に置く（重い 3D の読み込みを待つ間、形の無い頭や古い高さが見えないように）。暗い地のページは `<html data-site-bar-theme="dark">`。
 
-cs・ks の読み物（2026-12-18）：頭の部品と、pd の読み物と同じ右の目次（PC で本文の右に収まれば常設、狭い幅は右下のボタンと右の引き出し）を置く。目次は `<html data-page-toc="本文の選択子">` を付けると `page-toc.js` が本文の h2 から作り、形は `toc.css`、暗い地の色は `page-toc.css`。本文の中の目次カードは置かない。日英を別のファイルに持つページ（cs の五段階）は `data-site-bar-lang="link"` で、`<link rel="alternate" hreflang>` の先へ行く JA/EN を作る。英語版の無いページ（cs の読み物の三枚・原典の台帳）は JA/EN を出さない。サイト内検索の索引にも入れる（`pd/scripts/build-search-index.py`）。
+cs・ks の読み物（2026-12-18）：頭の部品と、pd の読み物と同じ右の目次（PC で本文の右に収まれば常設、狭い幅は右下のボタンと右の引き出し）を置く。目次は `<html data-page-toc="本文の選択子">` を付けると `page-toc.js` が本文の h2 から作り、形は `toc.css`、暗い地の色は `page-toc.css`。本文の中の目次カードは置かない。日英を別のファイルに持つページ（cs の五段階）は、`<link rel="alternate" hreflang>` の先へ行く JA/EN を頭の部品が作る（上の表の JA/EN）。英語版の無いページ（cs の読み物の三枚・原典の台帳）は JA/EN を出さない。サイト内検索の索引にも入れる（`pd/scripts/build-search-index.py`）。
 
 wiki（2026-12-18）：Menu は Quartz の部品 `ProjectDesignTopNav.tsx` の ☰ の丸（46×44・読み上げは「サイトメニュー」）。探す窓は置かない（Quartz に自前の検索がある）。目次は Quartz のまま。
 
