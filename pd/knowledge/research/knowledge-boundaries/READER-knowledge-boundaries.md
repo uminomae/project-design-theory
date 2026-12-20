@@ -3,8 +3,18 @@
 <!-- 工事中（2026-12-19）。reader/knowledge-boundaries.html に組み立てる（noindex）。種類は外部ライブラリ（ext-lib）。概論（susumekata）の畳み「ほかの論者は、すれ違いをどう書いてきたか」から、この論の段を言葉を変えずに移した。 -->
 
 <div class="reader-lead glow-card" id="knowledge-boundaries-gist"><span class="reader-lead__label">ざっくりいうと</span>
-<p>経営学者のカーライルは、組織の中で知識が受け渡される境目を、込み入り方の違う三つに分けました。このページは、その分け方と、境目ごとの当たり方を、原典から短く並べます。</p>
+<p>このページは、pjdhiro の問いに Claude が原典を調べて答え、経営学者カーライルの、知識の境目という考えを解説しています。</p>
+<p>問い：知識の境目とは、何でしょうか。</p>
+<p>今のところの答え：組織の中で知識が受け渡される境目で、カーライルは統語・意味・実用の三つに分け、知識を移す・訳す・作り変えるという当たり方を対応させました。</p>
+<p>骨格：カーライルが境目をどう分けたかを、要る共通の知識と当たり方とともに見て、このページの成り立ちで終わります。</p>
 </div>
+
+<p class="reader-summary__title">概要</p>
+
+<p class="reader-lead"><span class="reader-lead__label">問い</span>知識の境目とは、何でしょうか。</p>
+
+経営学者のカーライルは、組織の中で知識が受け渡される境目を、込み入り方の違う三つに分けました。このページは、その分け方と、境目ごとの当たり方を、原典から短く並べます。
+
 <!--UML:class 知識の境目-->
 
 <!--FIGURE:knowledge-boundaries-definition-->
