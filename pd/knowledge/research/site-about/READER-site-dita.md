@@ -33,6 +33,14 @@
 
 <div><p>公開ページの一枚ずつに主の型を一つ当て、元の型ごとに、足した型の数を棒で並べました。型は各ページの head（画面に出ない、ページの頭の部分）の印に書いてあり、図と表はその印から作っています。</p></div>
 
+<details id="sdita-i-fig" data-peek hidden><summary>DITA の図の読み方</summary>
+
+上の四つが DITA の元の型で、下に並べたのが、そこから特殊化して足した型です。棒の長さがページの数です。glossgroup は、DITA にもとからある型を、そのまま使っています。その他は、どの足した型にも当たらない残りです。数は、各ページの head に書いた型の印から、作り直すたびに数えています。数える範囲は pd・cs・as・ks・blog の日本語の公開ページで、枚数は図の下の一行にあります。種類の外のページは入れず、英語版は日本語版と同じ型なので数えていません。
+
+</details>
+
+<p><b>DITA の図</b> <a class="info-i" href="#sdita-i-fig" aria-label="DITA の図の読み方について"></a></p>
+
 <div><figure data-zoom data-zoom-title="DITA の図"><!--DITA-FIGURE--></figure></div>
 
 <div><!--DITA-COUNT--><p>語の説明（pdTerm）・原典の訳（pdTranslation）・問いの探り（pdInquiry）が多く、どの足した型にも当たらないその他（元の型のまま）は少数です。</p></div>
