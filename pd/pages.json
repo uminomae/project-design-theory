@@ -1860,7 +1860,7 @@
    "authorship": "claude-request",
    "ditaType": "reference",
    "status": "draft",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
