@@ -16,19 +16,18 @@ package ProjectDesignTheorySystem {
         part reference : ReaderReference;
     }
 
-    // ---- ステークホルダー（C4 の使う人と、DESIGN-INTENT §6.1 の利用者から） ----
-    part def Person;
-    part def LLM;
-    part def pjdhiro :> Person;       // 作る・判定する
-    part def Reader :> Person;        // 公開ページの読み手
-    part def ReaderLLM :> LLM;        // 読み手が入れる LLM（AI にインポートするものの第一の利用者）
-    part def PjdhiroClaude :> LLM;    // 書く手伝い。読み手の LLM とは別のもの
+    // ---- ステークホルダー ----
+    // 決め（2026-12-20・判断のページ q8）：使う側は分けない。読んで活用したい人の全員を一つに置き、AI エージェントも含める。
+    // C4 の見方では読み手と読み手の LLM を描き分けるが、要求の見方では一つ（見方ごとに読み替える・設計書 §1.2）。
+    part def User;                    // 読んで活用したい人。人と AI エージェントを含む
+    part def pjdhiro;                 // 作る・判定する
+    part def PjdhiroClaude;           // 書く手伝い。使う側には数えない
 
     // ---- 懸念 ----
-    concern def UsefulnessConcern {
-        // 出所：DESIGN-INTENT §2.3「読者は、それで何の役に立つのかと問う」
-        subject reference : ReaderReference;
-        stakeholder reader : Reader;
+    concern def UseConcern {
+        // 読んで活用できるか。出所：DESIGN-INTENT §2.3「読者は、それで何の役に立つのかと問う」と、q8 の決め
+        subject repo : Repo;
+        stakeholder user : User;
     }
     concern def JudgeLikePjdhiroConcern {
         // 出所：DESIGN-INTENT G1「LLM が pjdhiro と同じように判断できる状態を目標にする」
@@ -38,7 +37,7 @@ package ProjectDesignTheorySystem {
     concern def SummaryLossConcern {
         // 出所：DESIGN-INTENT §6.3「要約は、検出の要になる衝突（二面性・逆説）を落としやすい」
         subject repo : Repo;
-        stakeholder readerLlm : ReaderLLM;
+        stakeholder user : User;
         stakeholder owner : pjdhiro;
     }
 
@@ -53,6 +52,7 @@ package ProjectDesignTheorySystem {
 
     requirement def AiImportRequirements {
         subject aiImport : AiImportPackage;
+        stakeholder user : User;
         requirement <'G1'> formalizeTacitKnowledge {
             doc /* 暗黙知を形式化する。LLM が pjdhiro と同じように判断できる状態を目標にする */
             frame concern judgeLike : JudgeLikePjdhiroConcern;
@@ -60,20 +60,23 @@ package ProjectDesignTheorySystem {
         requirement <'G2'> detectBugs {
             doc /* 文章・論・施策に含まれる誤解（バグ）の発生源と症状を検出する。
                  * 一つの対象に複数のルールを、テストスイートのように多面的に当てる */
+            frame concern use : UseConcern;
         }
         requirement <'G3'> supportTransition {
             doc /* 検出の結果を通じて、読者の発達段階の移行を支え、誤解そのものを減らす */
+            frame concern use : UseConcern;
         }
         requirement <'G4'> organizeMan {
             doc /* 人類の man（説明書）のようなものを整理していく */
+            frame concern use : UseConcern;
             // 論点 D4：設計書 §11（2026-12-17）は、人類の man は別の切り口で整理するとしている。
         }
     }
 
     requirement def ReferenceRequirements {
         subject reference : ReaderReference;
-        stakeholder reader : Reader;
-        frame concern useful : UsefulnessConcern;
+        stakeholder user : User;
+        frame concern use : UseConcern;
         requirement <'R1'> readablePages {
             doc /* 公開ページを、AI 用の md から作る読み物として置く。論を知らない読者も、
                  * 概説から独立ページへ、出典から原典へ辿れるようにする */
