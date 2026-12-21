@@ -1849,27 +1849,21 @@
   {
    "url": "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
    "path": "pd/reader/creation-framework-use.html",
-   "title": "創造の現状分析フレームワーク（私の場合） — クリエイティブなことに限らない、pjdhiro の実践の一事例 | Project Design",
+   "title": "創造の現状分析フレームワーク（やり方） | Project Design",
    "lang": "ja",
    "knowledgeType": "proc",
    "knowledgePlace": "src",
    "authorship": "pjdhiro-view",
    "ditaType": "pdPractice",
    "status": "beta",
-   "version": "1.005",
+   "version": "1.006",
    "parents": [
     "https://uminomae.github.io/project-design-theory/"
    ],
    "calls": [
     "https://uminomae.github.io/project-design-theory/cs/",
-    "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework.html",
-    "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
     "https://uminomae.github.io/project-design-theory/reader/developmental-stages.html",
-    "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
-    "https://uminomae.github.io/project-design-theory/reader/julia-potential.html",
-    "https://uminomae.github.io/project-design-theory/reader/ldd-creation.html",
-    "https://uminomae.github.io/project-design-theory/reader/ninja-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/three-axes.html"
    ]
   },
@@ -1883,7 +1877,7 @@
    "authorship": "pjdhiro-view",
    "ditaType": "pdTerm",
    "status": "beta",
-   "version": "1.003",
+   "version": "1.004",
    "parents": [
     "https://uminomae.github.io/project-design-theory/",
     "https://uminomae.github.io/project-design-theory/reader/glossary.html"
@@ -1893,9 +1887,12 @@
     "https://uminomae.github.io/project-design-theory/cs/reader/five-stages.html",
     "https://uminomae.github.io/project-design-theory/reader/creation-framework-use.html",
     "https://uminomae.github.io/project-design-theory/reader/creative-thinking.html",
+    "https://uminomae.github.io/project-design-theory/reader/heart-sutra.html",
+    "https://uminomae.github.io/project-design-theory/reader/julia-potential.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-concept.html",
     "https://uminomae.github.io/project-design-theory/reader/ldd-creation.html",
     "https://uminomae.github.io/project-design-theory/reader/mind-state-words.html",
+    "https://uminomae.github.io/project-design-theory/reader/ninja-mind.html",
     "https://uminomae.github.io/project-design-theory/reader/psyche-asis.html"
    ]
   },

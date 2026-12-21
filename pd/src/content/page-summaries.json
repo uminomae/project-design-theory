@@ -357,9 +357,9 @@
    ]
   },
   "reader/creation-framework-use.html": {
-   "title": "創造の現状分析フレームワーク（私の場合） — クリエイティブなことに限らない、pjdhiro の実践の一事例",
-   "image": "assets/ogp/creation-framework.jpg",
-   "alt": "創造の五段階の図。場・波・縁・渦・束の五つの段が、構造とプロセスとして描かれている",
+   "title": "創造の現状分析フレームワーク（やり方）",
+   "image": "assets/ogp/creation-framework-use.jpg",
+   "alt": "三つの手順の図。スケールを決めて枠を置き、枠の中で場・波・縁・渦・束の五つの語に当て、気づきを次の揺らぎとして置く",
    "w": 1200,
    "h": 630,
    "overview": [
@@ -375,6 +375,10 @@
   },
   "reader/creation-framework.html": {
    "title": "創造の現状分析フレームワークとは",
+   "image": "assets/ogp/creation-framework.jpg",
+   "alt": "創造の五段階の図。場・波・縁・渦・束の五つの段が、構造とプロセスとして描かれている",
+   "w": 1200,
+   "h": 630,
    "overview": [
     {
      "label": "問い",
