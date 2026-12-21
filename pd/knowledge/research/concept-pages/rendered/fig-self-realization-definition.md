@@ -16,7 +16,7 @@
 <p class="fig-title"><b>自己実現のクラス図</b> <a class="info-i" href="#fig-self-realization-definition-props" aria-label="自己実現のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-self-realization-definition" data-zoom data-zoom-title="自己実現のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「自己実現」を一つのクラスとして描き、いまある自己・受け容れる始まり・守りを外した現れの三つの属性と、倫理学・ゴールドスタイン・ユング・マズローと一旦の定義を並べた言い方の下位、自尊感情との区別、信頼・自我の発達段階・心理的防衛機制・不安への線、四つの制約を添えた図。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="「自己実現」を一つのクラスとして描き、いまある自己・受け容れる始まり・守りを外した現れの三つの属性と、倫理学・ゴールドスタイン・ユング・マズローを並べた言い方の下位、自尊感情との区別、信頼・自我の発達段階・心理的防衛機制・不安への線、三つの制約を添えた図。">
 <rect width="1200" height="780" fill="#ffffff"/>
 <rect x="410.0" y="110" width="380" height="180" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">自己実現</text>
@@ -69,7 +69,7 @@
 <text class="uml-link__name" x="195.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">倫理学</text>
 </a>
 <line x1="465.0" y1="516" x2="465.0" y2="550" stroke="#334155" stroke-width="2"/>
-<a class="uml-link" href="#不安に耐える力が勇気であるゴールドスタイン" aria-label="「ゴールドスタイン」の章へ"><title>「ゴールドスタイン」の章へ</title>
+<a class="uml-link" href="#不安に耐える力は勇気の現れであるゴールドスタイン" aria-label="「ゴールドスタイン」の章へ"><title>「ゴールドスタイン」の章へ</title>
 <rect x="345.0" y="550" width="240" height="56" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="465.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a">ゴールドスタイン</text>
 </a>

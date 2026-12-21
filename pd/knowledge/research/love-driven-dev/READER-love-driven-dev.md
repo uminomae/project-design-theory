@@ -658,7 +658,7 @@ pjdhiro は、この探究で、少なくとも「価値創造とは何か」に
 
 <a id="ldd-source"></a><strong>pjdhiro の印象：</strong>転移という現象が、情動伝染全般について、経験から考えるきっかけになった。
 
-精神分析は、信頼や愛の感じのいくらかが、目の前の相手からだけでなく、本人の中にすでにある型からも来る、と書いてきました。フロイトは 1912 年に、人は生まれ持ったものと子どもの頃の影響から、どんな条件で、どのように人を愛するかの型を身につけ、それを生涯くり返す、と書いています。型の一部は、本人に知られないまま残ります。愛を求める気持ちが現実で満たされきっていないと、その型は、新しく出会う人に向けられます。治療の場でそれが医師に向くことを、フロイトは転移と呼びました。同じ論文でフロイトは、共感（Sympathie）や友情や信頼のような感情の結びつきも、本人にはどれほど純粋に感じられていても、たどると性の欲動につながっている、と書いています。
+精神分析は、信頼や愛の感じのいくらかが、目の前の相手からだけでなく、本人の中にすでにある型からも来る、と書いてきました。フロイトは 1912 年に、人は生まれ持ったものと子どもの頃の影響から、どんな条件で、どのように人を愛するかの型を身につけ、それを生涯くり返す、と書いています。型の一部は、本人に知られないまま残ります。愛を求める気持ちが現実で満たされきっていないと、その型は、新しく出会う人に向けられます。治療の場でそれが医師に向くことを、フロイトは転移と呼びました。同じ論文でフロイトは、好意（Sympathie）や友情や信頼のような感情の結びつきも、本人にはどれほど純粋に感じられていても、たどると性の欲動につながっている、と書いています。
 
 クラインは 1946 年に、乳児は最初の対象を、満たしてくれる良いものと、満たしてくれない悪いものに分けて受け取り、それが愛と憎しみの分かれ目になる、と書きました。ユングは 1917 年に、転移の中には、本人の記憶では説明のつかない、人に共通する原初の像も映し出される、と書きました（「[無意識とは、何か](ldd-unconscious.html#ldd-unconscious)」の章）。同じ論文でユングは、そうした像が周りの人に映し出されると、度を越えた持ち上げや見下しになり、のぼせ上がりや衝突を生む、と書いています。1919 年の論文では、受け継がれた心の型を、元型の語で呼んでいます。
 
@@ -674,7 +674,7 @@ pjdhiro は、この探究で、少なくとも「価値創造とは何か」に
 
 <!--REF:心理学-->
 
-出典：Freud (1912) "Zur Dynamik der Übertragung", *Zentralblatt für Psychoanalyse* [2(4):167–173](https://archive.org/details/zb219124)（本文照合済。型と刷り直し p.167、期待を帯びた思い描きと父の像 p.168、共感（Sympathie）・友情・信頼の結びつき p.171、陽性と陰性・両価性 pp.171–172）／Freud (1915) "Bemerkungen über die Übertragungsliebe", *Internationale Zeitschrift für ärztliche Psychoanalyse* [3(1):1–11](https://archive.org/details/z319151)（本文照合済。子どもの頃の手本をくり返さない恋は無い p.8、本物の恋ではないとは言えない p.9）。どちらも、Internet Archive にある国際精神分析大学ベルリンのコレクションの写し（パブリックドメインの表示）の文字で読んだ。
+出典：Freud (1912) "Zur Dynamik der Übertragung", *Zentralblatt für Psychoanalyse* [2(4):167–173](https://archive.org/details/zb219124)（本文照合済。型と刷り直し p.167、期待を帯びた思い描きと父の像 p.168、好意（Sympathie）・友情・信頼の結びつき p.171、陽性と陰性・両価性 pp.171–172）／Freud (1915) "Weitere Ratschläge zur Technik der Psychoanalyse. III. Bemerkungen über die Übertragungsliebe", *Internationale Zeitschrift für ärztliche Psychoanalyse* [3(1):1–11](https://archive.org/details/z319151)（本文照合済。子どもの頃の手本をくり返さない恋は無い p.8、本物の恋ではないとは言えない p.9）。どちらも、Internet Archive にある国際精神分析大学ベルリンのコレクションの写し（パブリックドメインの表示）の文字で読んだ。
 
 <!--REF:心理学-->
 
@@ -717,7 +717,7 @@ pjdhiro は、こうした動きの出方と性格の関係を、自分の用語
 
 <!--REF:心理学-->
 
-出典：章の頭の寓話＝イソップ「狐と葡萄（Ἀλώπηξ καὶ βότρυς）」、Chambry 校訂 *Ésope, Fables*, Paris: Les Belles Lettres, 1927, 第 32 話（本文照合済。腹をすかせた狐・届かない・去りぎわに自分に向かって「熟れていない（ὄμφακές εἰσιν）」と言う・結びの、力が足りずに果たせない人が時のせいにする、は pp.17–18。写しは [Wikisource のギリシア語版](https://el.wikisource.org/wiki/Αισώπου_Μύθοι/Αλώπηξ_και_βότρυς)）／英訳 Townsend, *Three Hundred Æsop's Fables*, London: George Routledge and Sons, 1887, p.128（本文照合済（訳）。「beguiling herself of her disappointment」。写しは [Wikisource の英語版](https://en.wikisource.org/wiki/Three_Hundred_Æsop%27s_Fables/The_Fox_and_the_Grapes)）。
+出典：章の頭の寓話＝イソップ「狐と葡萄（Ἀλώπηξ καὶ βότρυς）」、Chambry 校訂 *Ésope, Fables*, Paris: Les Belles Lettres, 1927, 第 32 話（本文照合済。腹をすかせた狐・届かない・去りぎわに自分に向かって「熟れていない（ὄμφακές εἰσιν）」と言う・結びの、力が足りずに果たせない人が巡り合わせ（καιρούς）のせいにする、は pp.17–18。写しは [Wikisource のギリシア語版](https://el.wikisource.org/wiki/Αισώπου_Μύθοι/Αλώπηξ_και_βότρυς)）／英訳 Townsend, *Three Hundred Æsop's Fables*, London: George Routledge and Sons, 1887, p.128（本文照合済（訳）。「beguiling herself of her disappointment」。写しは [Wikisource の英語版](https://en.wikisource.org/wiki/Three_Hundred_Æsop%27s_Fables/The_Fox_and_the_Grapes)）。
 
 <!--REF:心理学-->
 
@@ -735,7 +735,7 @@ pjdhiro は、こうした動きの出方と性格の関係を、自分の用語
 
 ### 聞き返す聞き方は、抵抗を呼びにくい
 
-頑なな人を前にすると、守りはその人の性格で、筋の通った理屈で突き崩すしかない、と考えがちです。一言で言えば、北風より太陽、を確かめた研究があります。心理学者のミラーらは 1993 年に、飲酒に問題を抱える人に飲み方の調べの結果を返すとき、変わる必要を説いて抵抗に立ち向かう型と、本人の見方を聞き返す型に、くじで分けました。聞く型の組では、面談の中で本人が見せた抵抗の言葉が、およそ半分でした。抵抗は、カウンセラーの型によく応じて変わる、とミラーは書いています。ただ、調べた結果を返して現実を示すことは、どちらの組にもありました。違ったのは返し方です。
+頑なな人を前にすると、守りはその人の性格で、筋の通った理屈で突き崩すしかない、と考えがちです。一言で言えば、北風より太陽、を確かめた研究があります。心理学者のミラーらは 1993 年に、飲酒に問題を抱える人に飲み方の調べの結果を返すとき、くじで三つの組に分けました。二つの組にはすぐ結果を返し、一方は変わる必要を説いて抵抗に立ち向かう型、もう一方は本人の見方を聞き返す型で面接しました。残りの一つの組は、待ってから結果を返す比べ役の組です。聞く型の組では、面談の中で本人が見せた抵抗の言葉が、およそ半分でした。抵抗は、カウンセラーの型によく応じて変わる、とミラーは書いています。ただ、調べた結果を返して現実を示すことは、どちらの組にもありました。違ったのは返し方です。
 
 聞く型の芯にあるのは、来談者中心療法のカール・ロジャーズが共感と呼んだ聞き方で、相手の言うことを注意深く聞き、少し言い換えて返します（積極的傾聴）。ミラーは、ロジャーズの共感を、この聞き返しとして説明し、この返し方は抵抗を呼びにくい、と書いています。ロジャーズが挙げた六つの条件は、独立ページ「[不安とは](anxiety.html#守りに戻るか向き合い続けるか)」にあります。
 
@@ -778,7 +778,7 @@ pjdhiro は、守りをゆるめる、包み込むようなことの例として
 
 <!--REF:心理学-->
 
-出典：Winnicott (1960) "The theory of the parent-infant relationship", *International Journal of Psycho-Analysis* 41:585–595（本文照合済。分析者のあてにできる感じは p.585、「赤ん坊というものはいない」・乳児と世話のまとまり・依存の語の意味は p.586、絶対的な依存から相対的な依存を経て独立へ、は p.588、抱えることの定義は p.589、依存の三つは pp.589–590、抱える環境の働きは p.590、あてにできるが機械のようにではない・愛を示す形・指導だけではほどよい世話にならない、は p.591、乳児の自我の強さは p.594 の要約。写しは、西ベンガル州政府の教育研究訓練評議会が走査した[同じ巻](https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960)を、公開資料の団体 Servants of Knowledge が Internet Archive に上げたもの。権利は確かめていない）。
+出典：Winnicott (1960) "The theory of the parent-infant relationship", *International Journal of Psycho-Analysis* 41:585–595（本文照合済。分析者のあてにできる感じは p.585、「赤ん坊というものはいない」・乳児と世話のまとまり・依存の語の意味は p.586、絶対的な依存から相対的な依存を経て独立へ、は p.588、抱えることの定義は p.588、依存の三つは pp.589–590、抱える環境の働きは p.590、あてにできるが機械のようにではない・愛を示す形・ほどよい世話をする力が備わっていない母親は指導だけではほどよくならない、は p.591、乳児の自我の強さは p.594 の要約。写しは、西ベンガル州政府の教育研究訓練評議会が走査した[同じ巻](https://archive.org/details/dli.scoerat.1853theinternationaljournalofpsychoanalysisvolxll1960)を、公開資料の団体 Servants of Knowledge が Internet Archive に上げたもの。権利は確かめていない）。
 
 原典を読むなら：ウィニコットの論文は、日本語訳が『情緒発達の精神分析理論』（牛島定信訳、岩崎学術出版社、1977）に「親と幼児の関係に関する理論」の題で入っています（[CiNii Books](https://ci.nii.ac.jp/ncid/BN01366138)）。
 
@@ -799,7 +799,7 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 成人の発達の研究は、人が自分と世界に意味をつける仕組みが、生涯のあいだに何度か組み替わると書き、その一つ一つを段階と呼んできました（参考：[自我の発達段階とは](developmental-stages.html)。段階で自己の範囲がどう動くかを円に置いた試しの図は「[能動・受動と Falling を、自他と認知の円に置く（試し）](self-stage-circle.html)」）。クック＝グロイターは、段階ごとに、主な不安と、よく使われる防衛が変わると書いています。
 
-クック＝グロイターは、総論として、防衛には体の脅威に対する逃げる・闘う・固まるの反射から来るものと、否認や投影や合理化のような心のものがあり、どちらも生き延びることとストレスへの対処に欠かせない、と書いています。意味づけの仕組みが乱されると、人は知っていることの中に安全にとどまるために、否認したり注意を向けなかったりし、脅威が大きく感じられるほど、今の見方を固めることがあります。段階が後になるほど防衛的な動きの必要は減る、とも書かれていますが、不適応や病理はどの時期にも起きうるとも書かれています。
+クック＝グロイターは、総論として、防衛には体の脅威に対する逃げる・闘う・固まるの反射から来るものと、否認や投影や合理化のような心のものがあり、どちらも生き延びることとストレスへの対処に欠かせない、と書いています。意味づけの仕組みが乱されると、人は知っていることの中に安全にとどまるために、否認したり注意を向けなかったりし、脅威が大きく感じられるほど、今の見方を固めることがあります。一般には、段階が後になるほど防衛的な動きの必要は減る、とも書かれていますが、不適応や病理はどの時期にも起きうるとも書かれています。
 
 次の表は、その記述を段階ごとにまとめたものです。段階の呼び名はクック＝グロイターのものです。防衛の水準の呼び名（「未熟な」「成熟した」）は、前の章で見たヴァイラントの水準の分け方のものです。
 
@@ -825,7 +825,7 @@ Love駆動開発を、入力と出力を持つ仕組みの図として描けな�
 
 <!--REF:心理学-->
 
-出典：Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version, revised Dec. 2013（本文照合済。頁は刷りの頁。防衛の総論（逃げる・闘う・固まる反射と心の防衛、意味づけが乱されたときの否認、脅威が大きいほど今の見方を固めること、段階が後になるほど防衛的な動きの必要が減ることは p.9。不適応や病理がどの時期にも起きうることは p.10）、自己保護 p.27、順応 p.34、専門家 pp.39–40、達成者 pp.49–50、多元 pp.53・58–59、戦略家 pp.71–72、構成への気づき pp.84–85、概念との関係が段階で違う p.10、文章完成法 p.10。読んだ写しは、著者のサイト cook-greuter.com が公開していた PDF の、[Wayback Machine による 2021 年 10 月 28 日の保存](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)）／O'Fallon (2020) "[States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf)", *Integral Review* 16(1)（本文照合済。段階を視点として定義する三つの問い p.18、一時的な状態と段階の区別 p.22、各段階の定義 pp.28–29）。
+出典：Cook-Greuter (2013) "[Nine Levels of Increasing Embrace in Ego Development: A Full-Spectrum Theory of Vertical Growth and Meaning Making](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)", prepublication version, revised Dec. 2013（本文照合済。頁は刷りの頁。防衛の総論（逃げる・闘う・固まる反射と心の防衛、意味づけが乱されたときの否認、脅威が大きいほど今の見方を固めること、一般には段階が後になるほど防衛的な動きの必要が減ることは p.9。不適応や病理がどの時期にも起きうることは p.10）、自己保護 p.27、順応 p.34、専門家 pp.39–40、達成者 pp.49–50、多元 pp.53・58–59、戦略家 pp.71–72、構成への気づき pp.84–85、概念との関係が段階で違う p.10、文章完成法 p.10。読んだ写しは、著者のサイト cook-greuter.com が公開していた PDF の、[Wayback Machine による 2021 年 10 月 28 日の保存](https://web.archive.org/web/20211028144039/http://www.cook-greuter.com/Cook-Greuter%209%20levels%20paper%20new%201.1'14%2097p%5B1%5D.pdf)）／O'Fallon (2020) "[States and STAGES: Waking up Developmentally](https://integral-review.org/issues/vol_16_no_1_ofallon_states_and_stages.pdf)", *Integral Review* 16(1)（本文照合済。段階を視点として定義する三つの問い p.18、一時的な状態と段階の区別 p.22、各段階で、次の段階へ移るのに要るがそれだけでは足りない状態 pp.28–29）。
 
 <!--REF:心理学-->
 
@@ -903,7 +903,7 @@ Love という言葉そのものも、読む人の心の状態によって、違
 
 経営学の戦略の学派を、何を駆動源と見ているかで一つずつ見ていたとき、力と駆け引きから戦略が生まれると見る学派（[ミンツバーグがポリティカル学派と呼んだもの](mintzberg-schools.html)。のちの共著『戦略サファリ』では、パワー学派と呼んでいます）で、問いが立ちました。権力欲や支配欲でプロジェクトを動かしている人は、Love と呼びたいものに動かされているのでしょうか。
 
-1932 年の夏、物理学者のアインシュタインは、国際連盟の研究所の企画で、精神分析を始めたフロイトに手紙で問いました。人間を戦争の災いから解き放つ道はあるのか、という問いです。その年の九月、フロイトはウィーンから返事を書きました。人の欲動を、結びつけようとするものと、壊そうとするものの二つに分けたうえで、どちらか一方だけが働くことは、ほとんど無いと書いています。相手に向かう愛の欲動も、その相手を手に入れるには、支配しようとする欲動を借りなければならない、とも書いています。フロイトは、この手紙で、二つを別の欲動として書いています。
+1932 年の夏、物理学者のアインシュタインは、国際連盟の研究所の企画で、精神分析を始めたフロイトに手紙で問いました。人間を戦争の災いから解き放つ道はあるのか、という問いです。その年の九月、フロイトはウィーンから返事を書きました。人の欲動を、結びつけようとするものと、壊そうとするものの二つに分けたうえで、どちらか一方だけが働くことは、ほとんど無いようだ、と書いています。相手に向かう愛の欲動も、その相手を手に入れるには、支配しようとする欲動を借りなければならない、とも書いています。フロイトは、この手紙で、二つを別の欲動として書いています。
 
 <a id="ldd-love-not"></a><strong>pjdhiro の見方：</strong>おそらく権力欲や支配欲のようなものが駆動源にある。それはLoveなのか？というのはかなり重要な問いで、私の予想ではそれはLoveの一面です。戦争のような悲しいことが起きるのはLoveと呼びたい何かのせいなんだと思います。
 
@@ -914,7 +914,7 @@ Love と呼びたいものは、恋愛や好意の感情に限らず、感情は
 
 <!--REF:心理学-->
 
-アインシュタインとフロイトの手紙：Albert Einstein & Sigmund Freud, *Warum Krieg?*, Internationales Institut für geistige Zusammenarbeit, Völkerbund, 1933（[Internet Archive にある刊本の写し](https://archive.org/details/freud_1933_warum)で本文照合済）。アインシュタインの手紙（Caputh, 30. Juli 1932）の問い「Gibt es einen Weg, die Menschen von dem Verhängnis des Krieges zu befreien?」と、フロイトの返事（Wien, im September 1932）の、二つの欲動は一方だけで働くことはほとんど無く、互いに混ざっている（legiert）という箇所、対象に向かう愛の欲動（Liebestrieb）は、対象を手に入れるのに支配の欲動（Bemächtigungstrieb）を加えなければならない、という箇所を照らしました。日本語は Claude の訳です。
+アインシュタインとフロイトの手紙：Albert Einstein & Sigmund Freud, *Warum Krieg?*, Internationales Institut für geistige Zusammenarbeit, Völkerbund, 1933（[Internet Archive にある刊本の写し](https://archive.org/details/freud_1933_warum)で本文照合済）。アインシュタインの手紙（Caputh, 30. Juli 1932）の問い「Gibt es einen Weg, die Menschen von dem Verhängnis des Krieges zu befreien?」と、フロイトの返事（Wien, im September 1932）の、二つの欲動は一方だけで働くことはほとんど無いようで（Nun scheint es, daß kaum jemals）、互いに混ざっている（legiert）という箇所、対象に向かう愛の欲動（Liebestrieb）は、対象を手に入れるのに支配の欲動（Bemächtigungstrieb）を加えなければならない、という箇所を照らしました。日本語は Claude の訳です。
 
 </details>
 
@@ -1023,7 +1023,7 @@ pjdhiro は、この感覚と、それが「実体ではなく、自然を包む
 
 Inzlicht と Tullett（2010 年）は、文を並べ替える課題の中に spirit・divine・sacred などの語を混ぜ（それが仕掛けだとは気づかれていなかったことを、あとの聞き取りで確かめています）、そのあとの課題で誤りをしたときの脳波の成分（誤り関連陰性電位）を測りました。神を信じる人ではこの反応が小さくなり、信じない人では逆に大きくなりました。相手を見せず、名も当てず、本人も仕掛けに気づいていないのに、脳の側の反応が変わった実験です。ただし、反応が和らいだのは神を信じる人の側で、信じない人の側では逆向きでした。
 
-Zilcha-Mano、Mikulincer、Shaver（2012 年）は、犬か猫の飼い主に難しい課題をさせ、ペットが部屋にいる、部屋にいないがペットについて書いて思い浮かべる、部屋にいないで親しくない知人について書く、の三つの条件で血圧を比べました。課題のあいだの血圧は、ペットがいる組も、思い浮かべた組も、知人について書いた組より低く、二つの組のあいだに差は見られませんでした。ただし、ペットに距離を置く傾向（回避）の強い人では、この差は見られませんでした。見えない相手でも体の反応が変わることを示していますが、相手は自分のペットで、名指せる、日々の応答で確かめてきた相手です。Mikulincer と Shaver（2020 年）の総説は、神・仏陀・聖母のような象徴的な人物も、安全な避難所と安全基地になりうる、と書いています。ただし、不安定な人にとって、その人物は本人の関係の型の映しにすぎず、応答で型を覆してくれる相手ではない、とも書いています。
+Zilcha-Mano、Mikulincer、Shaver（2012 年）は、犬か猫の飼い主に難しい課題をさせ、ペットが部屋にいる、部屋にいないがペットについて書いて思い浮かべる、部屋にいないで親しくない知人について書く、の三つの条件で血圧を比べました。課題の前の血圧をそろえて比べると、課題のあいだの血圧は、ペットがいる組も、思い浮かべた組も、知人について書いた組より低く、二つの組のあいだに差は見られませんでした。ただし、ペットに距離を置く傾向（回避）の強い人では、この差は見られませんでした。見えない相手でも体の反応が変わることを示していますが、相手は自分のペットで、名指せる、日々の応答で確かめてきた相手です。Mikulincer と Shaver（2020 年）の総説は、神・仏陀・聖母のような象徴的な人物も、安全な避難所と安全基地になりうる、と書いています。ただし、不安定な人にとって、その人物は本人の関係の型の映しにすぎず、応答で型を覆してくれる相手ではない、とも書いています。
 
 瞑想の研究では、自分を中心に置かずに今を経験するよう熟練者に求め、脳の活動と一人称の報告を突き合わせたものがあります（Dor-Ziderman ら 2013 年）。報告には、別々の人の言葉として、「経験はあったが、宛先が無く、中心や主体に結びついていなかった」「経験と存在の中で休んでいる。楽で心地よい」がありました。ただし、求められ、報告されたのは、中心や主体の感じが抜けていく方向で、区別が残ったまま見えない先へつながる、という像の側ではありません。
 
@@ -1031,7 +1031,7 @@ Zilcha-Mano、Mikulincer、Shaver（2012 年）は、犬か猫の飼い主に難
 
 <!--REF:心理学-->
 
-出典：[Takano & Nomura (2023)](https://doi.org/10.1038/s41598-023-49681-2) "A closer look at the time course of bodily responses to awe experiences", *Scientific Reports* 13:22506（オープンアクセスの本文を照合。方法と評定の項目 p.3、結果 pp.4–5、考察 p.7）／[Inzlicht & Tullett (2010)](https://doi.org/10.1177/0956797610375451) "Reflecting on God: Religious primes can reduce neurophysiological response to errors", *Psychological Science* 21(8):1184（著者のサイトの PDF で本文を照合。いま開けるのは[そのサイトにあった PDF の Wayback の記録（2014 年 11 月 7 日）](https://web.archive.org/web/20141107121436/http://michaelinzlicht.com:80/research/publications/Inzlicht%20&%20Tullett,%202010.pdf)。要旨 p.1184、実験 2 pp.1186–1187）／[Zilcha-Mano, Mikulincer & Shaver (2012)](https://doi.org/10.1016/j.jrp.2012.06.005) "Pets as safe havens and secure bases: The moderating role of pet attachment orientations", *Journal of Research in Personality* 46(5):571（[著者の大学の研究室のサイトの PDF](https://psychotherapy.haifa.ac.il/wp-content/uploads/2022/01/3.pdf) で本文を照合。条件 p.573、結果 p.577）／[Mikulincer & Shaver (2020)](https://doi.org/10.3390/ijerph17062054) "Enhancing the 'Broaden and Build' cycle of attachment security in adulthood: From the laboratory to relational contexts and societal systems", *International Journal of Environmental Research and Public Health* 17(6):2054（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7143531/)を照合。第 11 節）／[Dor-Ziderman, Berkovich-Ohana, Glicksohn & Goldstein (2013)](https://doi.org/10.3389/fnhum.2013.00582) "Mindfulness-induced selflessness: A MEG neurophenomenological study", *Frontiers in Human Neuroscience* 7:582（オープンアクセスの本文を照合。教示 p.4、参加者の記述 p.6）。
+出典：[Takano & Nomura (2023)](https://doi.org/10.1038/s41598-023-49681-2) "A closer look at the time course of bodily responses to awe experiences", *Scientific Reports* 13:22506（オープンアクセスの本文を照合。方法と評定の項目 p.3、結果 pp.4–5、考察 p.7）／[Inzlicht & Tullett (2010)](https://doi.org/10.1177/0956797610375451) "Reflecting on God: Religious primes can reduce neurophysiological response to errors", *Psychological Science* 21(8):1184（著者のサイトの PDF で本文を照合。今の著者のサイトの[論文の一覧](https://michaelinzlicht.com/publications/articles-chapters/?category=2010)から誌面の PDF が開ける。前の置き場の PDF は[Wayback の記録（2014 年 11 月 7 日）](https://web.archive.org/web/20141107121436/http://michaelinzlicht.com:80/research/publications/Inzlicht%20&%20Tullett,%202010.pdf)。要旨 p.1184、実験 2 pp.1186–1187）／[Zilcha-Mano, Mikulincer & Shaver (2012)](https://doi.org/10.1016/j.jrp.2012.06.005) "Pets as safe havens and secure bases: The moderating role of pet attachment orientations", *Journal of Research in Personality* 46(5):571（[著者の大学の研究室のサイトの PDF](https://psychotherapy.haifa.ac.il/wp-content/uploads/2022/01/3.pdf) で本文を照合。条件 p.573、研究 2 が同じ三つの条件を使う p.575、課題の前の血圧をそろえた結果 p.577）／[Mikulincer & Shaver (2020)](https://doi.org/10.3390/ijerph17062054) "Enhancing the 'Broaden and Build' cycle of attachment security in adulthood: From the laboratory to relational contexts and societal systems", *International Journal of Environmental Research and Public Health* 17(6):2054（[PMC の本文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7143531/)を照合。第 11 節）／[Dor-Ziderman, Berkovich-Ohana, Glicksohn & Goldstein (2013)](https://doi.org/10.3389/fnhum.2013.00582) "Mindfulness-induced selflessness: A MEG neurophenomenological study", *Frontiers in Human Neuroscience* 7:582（オープンアクセスの本文を照合。教示 p.4、参加者の記述 p.6）。
 
 出典（風神についての pjdhiro の言葉）：救いと赦し＝pjdhiro「[対話：「森の木」 Wood Wide Webと陰陽なフラクタルの青山常運歩](https://uminomae.github.io/pjdhiro/20250612WoodWideWeb/)」／知能と叡智＝pjdhiro の投稿の控え「[正規分布の丸さと回転](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/notes/2026-06-26-gaussian-rotation-fujin-raijin.md)」の原文／体の微細な信号＝pjdhiro の投稿の控え「[止揚 — 分離と包摂的統合](https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/notes/2026-06-26-aufheben-body-signal.md)」の原文。
 
@@ -2029,7 +2029,7 @@ Claude は、二つの体験を次のように読んでいます。どちらも�
 
 <!--REF:組織論-->
 
-出典：Laloux, F. (2014) *Reinventing Organizations*（邦訳『ティール組織』英治出版、2018 年）。著者は、自分のサイトの[配布の頁](https://www.reinventingorganizations.com/pay-what-feels-right.html)で、読んだあとに払う額を決める形で本を配っている（本文照合済。2014 年 1 月 31 日に作られた著者の電子版の Wayback の記録で読んだ。著者が写しを人に回さず配布の頁を紹介するよう求めているので、写しには張らない。頁はその版のもの：後の段階はより良いのでなくより複雑・どの段階にも合う状況 pp.37–38、前の段階を含んで超える p.38、仕組みと慣行の重心 pp.40–41、指導者の段階 p.41、エゴから距離をとる・恐れと欠乏から／信頼と豊かさから pp.43–44、三つの突破 p.56、逸話の証拠と 12 の組織 pp.287・290）／Laloux, F. (2015) "[The future of management is teal](https://www.strategy-business.com/article/00344)", *strategy+business*, 2015 年 7 月 6 日（同誌 2015 年秋号に載った記事の版。記事のページで本文照合済。五つの色と、色はウィルバーから借りたこと）／Wyrzykowska, B. (2019) "Teal Organizations: Literature Review and Future Research Directions", *Central European Management Journal* 27(4), 124–141（[DOI 10.7206/cemj.2658-0845.12](https://doi.org/10.7206/cemj.2658-0845.12)。DOI の行き先は今は開けず、[Wayback の記録（元は出版社の PDF、CC BY）](https://web.archive.org/web/20250724075025/https://journals.kozminski.edu.pl/system/files/Wyrzykowska.pdf)で本文照合済。実証研究が乏しい pp.124・134）
+出典：Laloux, F. (2014) *Reinventing Organizations*（邦訳『ティール組織』英治出版、2018 年）。著者は、自分のサイトの[配布の頁](https://www.reinventingorganizations.com/pay-what-feels-right.html)で、読んだあとに払う額を決める形で本を配っている（本文照合済。2014 年 1 月 31 日に作られた著者の電子版の Wayback の記録で読んだ。著者が写しを人に回さず配布の頁を紹介するよう求めているので、写しには張らない。頁はその版のもの：後の段階はより良いのでなくより複雑・どの段階にも合う状況 pp.37–38、前の段階を含んで超える p.38、仕組みと慣行の重心 pp.40–41、指導者の段階 p.41、エゴから距離をとる・恐れと欠乏から／信頼と豊かさから pp.43–44、三つの突破 p.56、逸話の証拠と 12 の組織 pp.287・290）／Laloux, F. (2015) "[The future of management is teal](https://www.strategy-business.com/article/00344)", *strategy+business*, 2015 年 7 月 6 日（同誌 2015 年秋号に載った記事の版。記事のページで本文照合済。五つの色と、色はウィルバーから借りたこと）／Wyrzykowska, B. (2019) "Teal Organizations: Literature Review and Future Research Directions", *Central European Management Journal* 27(4), 124–141（[DOI 10.7206/cemj.2658-0845.12](https://doi.org/10.7206/cemj.2658-0845.12)。DOI の行き先は今は開けず、[Wayback の記録（元は出版社の PDF、CC BY-NC-ND 3.0）](https://web.archive.org/web/20250724075025/https://journals.kozminski.edu.pl/system/files/Wyrzykowska.pdf)で本文照合済。実証研究が乏しい pp.124・134）
 
 </details>
 

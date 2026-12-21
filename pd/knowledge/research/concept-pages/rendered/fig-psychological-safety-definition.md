@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「心理的安全性」
-- 性質（属性）：「定義」「守られるもの」「水準」「後押しするもの」「効く条件」
+- 性質（属性）：「定義」「守られるもの」「水準」「正の関連が示されたもの」「効く条件」
 - つながり（関連）：「自我の発達段階」「心理的防衛機制」
 - 区別するもの：「集団のまとまり」「信頼」
 - 制約：「四段階が順に進むと確かめたと読まない」「定義の語を、恥と読まない」「身の安全のことと読まない」「放任や、厳しさが無いことと読まない」「宣言で作れると読まない」
@@ -16,7 +16,7 @@
 <p class="fig-title"><b>心理的安全性のクラス図</b> <a class="info-i" href="#fig-psychological-safety-definition-props" aria-label="心理的安全性のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-psychological-safety-definition" data-zoom data-zoom-title="心理的安全性のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 832" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に心理的安全性の Class（定義・守られるもの・水準・後押しするもの・効く条件）があります。集団のまとまりと信頼との区別の線、自我の発達段階と心理的防衛機制とのつながりの線、恥・身の安全・放任・宣言・四段階の読み違いを止める五つの制約の注があります。下には、語が使われた場（創造の条件の論・集団で学ぶ訓練・組織の変化・チームの研究）が並ぶ下位の組があります。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 832" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に心理的安全性の Class（定義・守られるもの・水準・正の関連が示されたもの・効く条件）があります。集団のまとまりと信頼との区別の線、自我の発達段階と心理的防衛機制とのつながりの線、恥・身の安全・放任・宣言・四段階の読み違いを止める五つの制約の注があります。下には、語が使われた場（創造の条件の論・集団で学ぶ訓練・組織の変化・チームの研究）が並ぶ下位の組があります。">
 <rect width="1200" height="832" fill="#ffffff"/>
 <rect x="392.0" y="110" width="416" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">心理的安全性</text>
@@ -34,9 +34,9 @@
 <rect class="uml-link__hit" x="398.0" y="297" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="410.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">水準：チームで共有された信念</text>
 </a>
-<a class="uml-link" href="#エドモンドソン1999-年のチームの定義" aria-label="性質「後押しするもの」の章へ"><title>性質「後押しするもの」の章へ</title>
+<a class="uml-link" href="#エドモンドソン1999-年のチームの定義" aria-label="性質「正の関連が示されたもの」の章へ"><title>性質「正の関連が示されたもの」の章へ</title>
 <rect class="uml-link__hit" x="398.0" y="353" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="410.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">後押しするもの：チームの学習行動</text>
+<text class="uml-link__name" x="410.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">正の関連が示されたもの：チームの学習行動</text>
 </a>
 <a class="uml-link" href="#高いほど良くどこでも要るという受け取り方" aria-label="性質「効く条件」の章へ"><title>性質「効く条件」の章へ</title>
 <rect class="uml-link__hit" x="398.0" y="409" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
@@ -45,7 +45,7 @@
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="68" font-size="20" text-anchor="middle" fill="#0f172a">自我の発達段階</text>
-<text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">段階で違う守りの求めに届く</text>
+<text x="145" y="92" font-size="11" text-anchor="middle" fill="#334155">段階で聞こえ方が変わりうる（このページの推測）</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,73.0 392.0,124" fill="none" stroke="#334155" stroke-width="2"/>

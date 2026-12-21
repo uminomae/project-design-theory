@@ -345,7 +345,7 @@
     - <span class="sf-item" id="sf-pl-oth-2"><span class="sf-no">1</span><b>場面によって違うふるまい</b>　（個人主義の形）人が場面によって違ってふるまうことを見る（p.57）</span>
     - <span class="sf-item" id="sf-pl-process"><span class="sf-no">2</span><b>成果から過程と関係へ</b>　この段階の個人主義の現れ方では、関心は、成果から、過程と関係へ移る（p.57）</span>
     - <span class="sf-item" id="sf-pl-oth-3"><span class="sf-no">3</span><b>裁くことが少なくなる</b>　（個人主義の形）人を裁くことが少なくなる（p.58）</span>
-    - <span class="sf-item" id="sf-pl-oth-4"><span class="sf-no">4</span><b>自分の見方も解釈の一つ</b>　自分の見方も解釈の一つと知り、人に押しつけたくない。多元が多い集団では、どの声にも場を作ることが多い。一方で、近しい人にも自分のようになってほしいと願う（p.59）</span>
+    - <span class="sf-item" id="sf-pl-oth-4"><span class="sf-no">4</span><b>自分の見方も解釈の一つ</b>　自分の見方も解釈の一つと知り、人に押しつけたくない。多元が多い集団では、どの声にも場を作ることが多い。一方で、初期のポスト慣習的な段階への移りの中では、長く付き合う近しい相手にも、自分のようになってほしいと願うことが多い（p.59）</span>
     - <span class="sf-item" id="sf-pl-diff"><span class="sf-no">5</span><b>違いそのものが関心の中心</b>　多元主義の現れ方では、違いそのものが関心の中心になり、合意した目標に届くために違いを「まとめる」ことで脇へ置く、ということをしなくなる（p.59）</span>
     - <span class="sf-item" id="sf-pl-oth-5"><span class="sf-no">6</span><b>共感し、受け容れる力が増す</b>　自分に触れ、内省する力が大きく高まることで、人に共感する力と、違う考えやふるまいを受け容れる力が増す（p.60）</span>
     - <span class="sf-item" id="sf-pl-dreamer"><span class="sf-no">7</span><b>夢を見るだけの人と見られる</b>　とくに達成を急ぐ達成者の場では、先の読めない人としておそれられたり、夢を見るだけで実行しない人として退けられたりすることがある。仕事で人を率いる立場では、一方的か、風変わりすぎて、つかみどころがない、と周りに見られることがある（p.61）</span>
@@ -538,7 +538,7 @@
 <div class="sf-aspect" id="sf-construct-aware-rules" data-peek-title="構成への気づき（Construct-aware／Ego-aware） › 規則や正しさ">
 
 - **規則や正しさ**
-    - <span class="sf-item" id="sf-ca-rules"><span class="sf-no">12</span><b>良い・悪いを判断する癖</b>　良い・悪いを自動で判断する癖そのものに気づく（pp.80–81）</span>
+    - <span class="sf-item" id="sf-ca-rules"><span class="sf-no">12</span><b>良い・悪いを判断する癖</b>　一部の人は、良い・悪いを自動で判断する癖そのものに気づくようになる（pp.80–81）</span>
 
 </div>
 

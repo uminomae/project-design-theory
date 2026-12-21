@@ -17,26 +17,26 @@
 <figure class="glow-card reader-figure concept-figure" id="fig-emotion-definition" data-zoom data-zoom-title="感情のクラス図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1036" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に Class「感情」（関わるもの・種類の起こり・研究の語・意識の外・力動）があり、下位の分け方として、表に並ぶ十五の言い方が並びます。発達の段階・感情処理・メタ認知とのつながりの線と、語の意味の取り違えを止める二つの制約の注があります。">
 <rect width="1200" height="1036" fill="#ffffff"/>
-<rect x="392.0" y="110" width="416" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
+<rect x="335.0" y="110" width="530" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">感情</text>
-<rect x="392.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
-<text x="467.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
-<polyline points="467.0,70 467.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M459.0,94.0 L467.0,110 L475.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
-<text x="477.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
-<line x1="392.0" y1="178" x2="808.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
-<text x="410.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">関わるもの：体の変化・受け取り方・気持ち</text>
-<text x="410.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">種類の起こり：生まれつきか、組み立てか</text>
+<rect x="335.0" y="32" width="150" height="38" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="410.0" y="57" font-size="16" text-anchor="middle" fill="#0f172a">このページ</text>
+<polyline points="410.0,70 410.0,110" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/><path d="M402.0,94.0 L410.0,110 L418.0,94.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="420.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
+<line x1="335.0" y1="178" x2="865.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
+<text x="353.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">関わるもの：体の変化・受け取り方・気持ち</text>
+<text x="353.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">種類の起こり：生まれつきか、組み立てか</text>
 <a class="uml-link" href="#感情という語のいくつもの受け止め方" aria-label="性質「研究の語」の章へ"><title>性質「研究の語」の章へ</title>
-<rect class="uml-link__hit" x="398.0" y="297" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="410.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">研究の語：A・E・F 感情と呼び分ける</text>
+<rect class="uml-link__hit" x="341.0" y="297" width="518" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="353.0" y="331" font-size="19" text-anchor="start" fill="#0f172a">研究の語：武藤と白井は A・E・F 感情と呼び分ける</text>
 </a>
 <a class="uml-link" href="#見方どうしに共通していること" aria-label="性質「意識の外」の章へ"><title>性質「意識の外」の章へ</title>
-<rect class="uml-link__hit" x="398.0" y="353" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="410.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">意識の外：過程の一部は意識されずに進む</text>
+<rect class="uml-link__hit" x="341.0" y="353" width="518" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="353.0" y="387" font-size="19" text-anchor="start" fill="#0f172a">意識の外：過程の一部は意識されずに進む</text>
 </a>
 <a class="uml-link" href="#感情は何に駆られて動くのか" aria-label="性質「力動」の章へ"><title>性質「力動」の章へ</title>
-<rect class="uml-link__hit" x="398.0" y="409" width="404" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="410.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">力動：何に押されて次の動きに移るか</text>
+<rect class="uml-link__hit" x="341.0" y="409" width="518" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="353.0" y="443" font-size="19" text-anchor="start" fill="#0f172a">力動：何に押されて次の動きに移るか</text>
 </a>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -44,21 +44,21 @@
 <text x="145" y="92" font-size="15" text-anchor="middle" fill="#334155">感情を対象として見られるか</text>
 <path transform="translate(250 44) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,73.0 392.0,124" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,73.0 335.0,124" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="emotional-processing.html" aria-label="感情処理のページへ"><title>感情処理のページへ</title>
 <rect x="20" y="132" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="160" font-size="20" text-anchor="middle" fill="#0f172a">感情処理</text>
 <text x="145" y="184" font-size="15" text-anchor="middle" fill="#334155">感情を扱うこと</text>
 <path transform="translate(250 136) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,165.0 392.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,165.0 335.0,165.0" fill="none" stroke="#334155" stroke-width="2"/>
 <a class="uml-link" href="metacognition.html" aria-label="メタ認知のページへ"><title>メタ認知のページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="252" font-size="20" text-anchor="middle" fill="#0f172a">メタ認知</text>
 <text x="145" y="276" font-size="15" text-anchor="middle" fill="#334155">感情を一つずつ見分ける</text>
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
-<polyline points="270,257.0 392.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="270,257.0 335.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>
 <polyline points="600,504 600.0,484.0" fill="none" stroke="#334155" stroke-width="2"/><path d="M600,468 L608.0,484.0 L592.0,484.0 Z" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text x="612" y="496" font-size="16" text-anchor="start" fill="#334155">{incomplete, overlapping} 言い方</text>
 <line x1="12" y1="504" x2="1035.0" y2="504" stroke="#334155" stroke-width="2"/>
@@ -146,7 +146,7 @@
 <rect x="20" y="928" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
 <text x="36" y="962" font-size="17" text-anchor="start" fill="#0f172a">{日常の語と研究の語を同じと読まない}</text>
 <text x="36" y="994" font-size="17" text-anchor="start" fill="#0f172a">{見方どうしが同じ意味を説くと読まない}</text>
-<polyline points="808.0,448 1192,448 1192,972.0 1180,972.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
+<polyline points="865.0,448 1192,448 1192,972.0 1180,972.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>
 <figcaption>感情を一つのクラスとして見る（ページの印から描いた図）</figcaption>
 </figure>

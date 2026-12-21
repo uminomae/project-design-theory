@@ -15,7 +15,7 @@
 <p class="fig-title"><b>推論のクラス図</b> <a class="info-i" href="#fig-reasoning-definition-props" aria-label="推論のクラス図のプロパティ"></a></p>
 
 <figure class="glow-card reader-figure concept-figure" id="fig-reasoning-definition" data-zoom data-zoom-title="推論のクラス図">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 868" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に推論の箱（働き・第一の切れ目・広げる側の当て・類推の席）があり、下に数え方の下位（アリストテレス・カント・ミル・パース・CHC・このサイトの一旦の定義を強める）と、四つの形（演繹・帰納・仮説・類推）、横に思考・創造的思考への関連、四つの制約の注が付きます。">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 868" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="中央に推論の箱（働き・第一の切れ目・広げる側の当て・形〔演繹・帰納・仮説・類推〕・類推の席）があり、下に数え方の下位（アリストテレス・カント・ミル・パース・CHC）、横に思考・創造的思考への関連、三つの制約の注が付きます。">
 <rect width="1200" height="868" fill="#ffffff"/>
 <rect x="392.0" y="110" width="416" height="358" rx="6" fill="#eef0f7" stroke="#2e3a6e" stroke-width="3"/>
 <text x="600" y="154" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="700">推論</text>

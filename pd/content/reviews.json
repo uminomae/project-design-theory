@@ -35,6 +35,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.004"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.030",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "base_version": "1.004"
       }
     ],
     "angle-rotation.html": [
@@ -44,6 +53,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.007"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.032",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "base_version": "1.007"
       }
     ],
     "anshin.html": [
@@ -105,6 +123,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.011"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.035",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "base_version": "1.011"
       }
     ],
     "buckle-history-of-civilization-ja.html": [
@@ -423,6 +450,15 @@
         "date": "2026-12-10",
         "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
         "version": "1.012"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.044",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "base_version": "1.012"
       }
     ],
     "emotional-processing.html": [
@@ -466,6 +502,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.012"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.038",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "base_version": "1.012"
       }
     ],
     "euler-unfolded.html": [
@@ -493,6 +538,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.002"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.027",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "base_version": "1.002"
       }
     ],
     "falling.html": [
@@ -556,6 +610,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.005"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.029",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "base_version": "1.005"
       }
     ],
     "good-self-destruction.html": [
@@ -655,6 +718,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.006"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.031",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "base_version": "1.006"
       }
     ],
     "influences-psychology.html": [
@@ -716,6 +788,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.002"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.027",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "base_version": "1.002"
       }
     ],
     "interpersonal-abilities.html": [
@@ -725,6 +806,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.004"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.036",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "base_version": "1.004"
       }
     ],
     "interpersonal-skills.html": [
@@ -752,6 +842,15 @@
         "date": "2026-12-04",
         "commit": "2a673df73de6ff511de1b8416db57d1fa7ef7c65",
         "version": "1.016"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.053",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "2a673df73de6ff511de1b8416db57d1fa7ef7c65",
+        "base_version": "1.016"
       }
     ],
     "james-substance-and-shadow-ja.html": [
@@ -770,6 +869,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.004"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.027",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "base_version": "1.004"
       }
     ],
     "julia-potential.html": [
@@ -886,6 +994,14 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.055",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.077",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "ページの後半（前半は 12-14 の GPT-6.2 Astra）"
       }
     ],
     "looking-closer.html": [
@@ -895,6 +1011,15 @@
         "date": "2026-12-03",
         "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
         "version": "1.003"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.027",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "base_version": "1.003"
       }
     ],
     "love-driven-dev-en.html": [
@@ -913,6 +1038,14 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.004",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.019",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "ページの後半（前半は 12-14 の GPT-6.2 Astra）"
       }
     ],
     "love-driven-dev.html": [
@@ -972,6 +1105,15 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.009"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.037",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "base_version": "1.009"
       }
     ],
     "management-drivers.html": [
@@ -981,6 +1123,15 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.012"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.036",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "base_version": "1.012"
       }
     ],
     "mandeville-grumbling-hive-ja.html": [
@@ -1008,6 +1159,15 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.003"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.025",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "base_version": "1.003"
       }
     ],
     "maxwell-dynamical-theory-of-gases-ja.html": [
@@ -1026,6 +1186,15 @@
         "date": "2026-12-03",
         "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
         "version": "1.010"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.041",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "base_version": "1.010"
       }
     ],
     "method-conditions.html": [
@@ -1035,6 +1204,15 @@
         "date": "2026-12-10",
         "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
         "version": "1.014"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.035",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "base_version": "1.014"
       }
     ],
     "method-design.html": [
@@ -1044,6 +1222,15 @@
         "date": "2026-12-10",
         "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
         "version": "1.008"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.035",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "base_version": "1.008"
       }
     ],
     "method-frameworks.html": [
@@ -1053,6 +1240,15 @@
         "date": "2026-12-10",
         "commit": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
         "version": "1.003"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.026",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "88aeca2a8c71ae944f18a1226d2d08724aa1ab99",
+        "base_version": "1.003"
       }
     ],
     "method-stages.html": [
@@ -1062,6 +1258,15 @@
         "commit": "43ad83d8ea0eb3c371c361b7c9a29fb2802d677a",
         "version": "1.023",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.047",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "43ad83d8ea0eb3c371c361b7c9a29fb2802d677a",
+        "base_version": "1.023"
       }
     ],
     "middle-voice.html": [
@@ -1107,6 +1312,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.011"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.039",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "base_version": "1.011"
       }
     ],
     "naegeli-abstammungslehre-ja.html": [
@@ -1125,6 +1339,15 @@
         "date": "2026-12-03",
         "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
         "version": "1.002"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.033",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "base_version": "1.002"
       }
     ],
     "newcomb-political-economy-ja.html": [
@@ -1177,6 +1400,15 @@
         "date": "2026-12-03",
         "commit": "793557989180cf30ca0a80af15d0ae80d4716678",
         "version": "1.005"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.033",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "793557989180cf30ca0a80af15d0ae80d4716678",
+        "base_version": "1.005"
       }
     ],
     "nonaka-complement.html": [
@@ -1213,6 +1445,15 @@
         "date": "2026-12-01",
         "commit": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
         "version": "1.005"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.034",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "f85f986ae9d15f2a00cd0550f7cbf97f4bef71d1",
+        "base_version": "1.005"
       }
     ],
     "peirce-evolutionary-love-ja.html": [
@@ -1431,6 +1672,15 @@
         "commit": "43ad83d8ea0eb3c371c361b7c9a29fb2802d677a",
         "version": "1.028",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.060",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "43ad83d8ea0eb3c371c361b7c9a29fb2802d677a",
+        "base_version": "1.028"
       }
     ],
     "psychological-well-being.html": [
@@ -1476,6 +1726,15 @@
         "date": "2026-12-02",
         "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
         "version": "1.020"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.050",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "82173fdc03968c7b923c91710cbdb60ff3807475",
+        "base_version": "1.020"
       }
     ],
     "rotation-multiplication.html": [
@@ -1512,6 +1771,15 @@
         "date": "2026-12-02",
         "commit": "82173fdc03968c7b923c91710cbdb60ff3807475",
         "version": "1.012"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.049",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "82173fdc03968c7b923c91710cbdb60ff3807475",
+        "base_version": "1.012"
       }
     ],
     "self-stage-circle.html": [
@@ -1636,6 +1904,15 @@
         "date": "2026-12-05",
         "commit": "7f9065e2180e2b443d2602744ab7aee618c681f5",
         "version": "1.006"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.033",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "7f9065e2180e2b443d2602744ab7aee618c681f5",
+        "base_version": "1.006"
       }
     ],
     "soft-skills.html": [
@@ -1645,6 +1922,15 @@
         "date": "2026-12-02",
         "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "version": "1.003"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.034",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "base_version": "1.003"
       }
     ],
     "stages-defense.html": [
@@ -1670,6 +1956,15 @@
         "date": "2026-12-04",
         "commit": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
         "version": "1.011"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.037",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "0c8cc06c3bacde9c568b5a25673c7d74dc06bbe0",
+        "base_version": "1.011"
       }
     ],
     "subtraction-kinds.html": [
@@ -1679,6 +1974,15 @@
         "date": "2026-12-02",
         "commit": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
         "version": "1.008"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.035",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "2361ba5afb82ee17688acdd35d8fe2501c215d55",
+        "base_version": "1.008"
       }
     ],
     "susumekata.html": [
@@ -1697,6 +2001,15 @@
         "date": "2026-12-02",
         "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "version": "1.004"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.034",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "base_version": "1.004"
       }
     ],
     "thinking.html": [
@@ -1713,6 +2026,14 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.047",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.072",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "ページの後半（前半は 12-14 の GPT-6.2 Astra）"
       }
     ],
     "thomson-heat-ja.html": [
@@ -1722,6 +2043,14 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.009",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.028",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "ページの後半（前半は 12-14 の GPT-6.2 Astra）"
       }
     ],
     "three-and-seven.html": [
@@ -1767,6 +2096,14 @@
         "commit": "13860dd2c62ab687117d5e320c07e89e7f951a7c",
         "version": "1.011",
         "model": "ChatGPT（GPT-6.2 Astra）"
+      },
+      {
+        "kind": "ai",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.039",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "note": "ページの後半（前半は 12-14 の GPT-6.2 Astra）"
       }
     ],
     "unsupported-ability-models.html": [
@@ -1776,6 +2113,15 @@
         "date": "2026-12-02",
         "commit": "eb09e8883b663b24918d9227b1d7adc98f429294",
         "version": "1.002"
+      },
+      {
+        "kind": "ai-diff",
+        "date": "2026-12-21",
+        "commit": "85816ef78684d2c4a83cc6da78e8c016e787898c",
+        "version": "1.026",
+        "model": "ChatGPT（GPT-6.2 Sol）",
+        "base": "eb09e8883b663b24918d9227b1d7adc98f429294",
+        "base_version": "1.002"
       }
     ],
     "via-vulnerability.html": [

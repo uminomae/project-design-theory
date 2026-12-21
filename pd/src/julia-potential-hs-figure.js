@@ -103,7 +103,7 @@
     timer = setInterval(() => {
       depth++; draw();
       cap.textContent = depth + ' 段さかのぼりました。「' + depth + ' 歩前」の候補は 2 の ' + depth + ' 乗（' + Math.pow(2, depth).toLocaleString() + ' 通り）に分かれます。';
-      if (depth >= 14) { stop(); cap.textContent = '14 段で 16,384 通り。実際に通ってきた一本のほかは、渦から離れて、ジュリア集合の込み入った境目のすぐ近くに散らばりました。'; }
+      if (depth >= 14) { stop(); cap.textContent = '14 段で 16,384 通り。その多くは、渦から離れて、ジュリア集合の込み入った境目のすぐ近くに散らばりました。'; }
     }, 450);
   };
   document.getElementById('jh-b-cloud').onclick = () => {

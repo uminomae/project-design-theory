@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「角度」
-- 性質（属性）：「読み方」「外角の和」「cos と sin」「一般角」「弧度法」「加法定理」
+- 性質（属性）：「読み方」「凸多角形の外角の和」「cos と sin」「一般角」「弧度法」「加法定理」
 - つながり（関連）：「オイラーの式」「回転の掛け算」「オイラーの等式がたたんだもの」「代数学の基本定理」
 - 制約：「顔ごとに別のものと読まない」
 - 下位の組（角度の顔）：「回転の大きさ」「図形の角」「三角比」「三角関数」「弧度法」「複素数の掛け算」「e^iθ」
@@ -25,9 +25,9 @@
 <text x="385.0" y="94" font-size="14" text-anchor="start" fill="#334155">«manifest»</text>
 <line x1="300.0" y1="178" x2="900.0" y2="178" stroke="#2e3a6e" stroke-width="2"/>
 <text x="318.0" y="219" font-size="19" text-anchor="start" fill="#0f172a">読み方：どれだけ回ったかの量</text>
-<a class="uml-link" href="#角度はどれだけ回ったかの量" aria-label="性質「外角の和」の章へ"><title>性質「外角の和」の章へ</title>
+<a class="uml-link" href="#角度はどれだけ回ったかの量" aria-label="性質「凸多角形の外角の和」の章へ"><title>性質「凸多角形の外角の和」の章へ</title>
 <rect class="uml-link__hit" x="306.0" y="241" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="318.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">外角の和：一周すると一回転（360 度）</text>
+<text class="uml-link__name" x="318.0" y="275" font-size="19" text-anchor="start" fill="#0f172a">凸多角形の外角の和：一周すると一回転（360 度）</text>
 </a>
 <a class="uml-link" href="#三角比は回した棒の先の横と縦" aria-label="性質「cos と sin」の章へ"><title>性質「cos と sin」の章へ</title>
 <rect class="uml-link__hit" x="306.0" y="297" width="588" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>

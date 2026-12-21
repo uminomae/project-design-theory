@@ -43,7 +43,7 @@
 <a class="uml-link" href="euler-unfolded.html" aria-label="オイラーの等式がたたんだもののページへ"><title>オイラーの等式がたたんだもののページへ</title>
 <rect x="20" y="224" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
 <text class="uml-link__name" x="145" y="252" font-size="14" text-anchor="middle" fill="#0f172a">オイラーの等式がたたんだもの</text>
-<text x="145" y="276" font-size="11" text-anchor="middle" fill="#334155">単位円を基本に並べ直して、等式がたたんでいたものを開く</text>
+<text x="145" y="276" font-size="11" text-anchor="middle" fill="#334155">四元数の側を基本に置いて並べ直し、等式がたたんでいたものを開く</text>
 <path transform="translate(250 228) scale(1.25)" d="M3 1.8h4l2.2 2.2v6.2H3zM7 1.8V4h2.2M4.6 6.2h2.8M4.6 8h2.8" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
 </a>
 <polyline points="270,257.0 335.0,257.0" fill="none" stroke="#334155" stroke-width="2"/>

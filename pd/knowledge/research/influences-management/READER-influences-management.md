@@ -73,7 +73,7 @@ pjdhiro が影響を受けてきた経営学の本を、一冊ずつ紹介しま
 
 🚧 工事中です。
 
-書誌：クレイトン・クリステンセン『イノベーションのジレンマ — 技術革新が巨大企業を滅ぼすとき』増補改訂版、玉田俊平太 監修、伊豆原弓 訳、翔泳社、2001 年（原書の初版は Christensen (1997) *The Innovator's Dilemma*, Harvard Business School Press。増補改訂版は、2000 年の原書の改訂版〔HarperBusiness〕に当たる）。
+書誌：クレイトン・クリステンセン『イノベーションのジレンマ — 技術革新が巨大企業を滅ぼすとき』増補改訂版、玉田俊平太 監修、伊豆原弓 訳、翔泳社、2001 年（原書の初版は Christensen (1997) *The Innovator's Dilemma*, Harvard Business School Press。増補改訂版は、2000 年の原書の改訂版に当たる）。
 
 ## 組織
 

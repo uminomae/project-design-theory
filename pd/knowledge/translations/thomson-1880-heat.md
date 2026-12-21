@@ -542,7 +542,7 @@ N を、目盛りの零の印までの球部と管の体積に含まれる度容
 
 > ［欄外：Different equally permissible thermometric assumptions.］［欄外：Each founded on a particular property of a particular substance.］§ 33. In §§ 12, 24, 25, 30, 31, 32, several distinct definitions of numerical reckoning of temperature have been given. In each of these the differences of temperature which are to be called equal are defined specially, and this is the essence of the thermometric scale in each case (the marking of 0° and 100° for the “freezing” and “boiling” points being common to all as a matter of practical usage and not an essential of the thermometric principle in any case). Thus in §§ 12, 31, and 32 differences of temperature are called equal which are produced by the communication of equal quantities of heat to a given quantity of the particular thermometric substance chosen—water, for example, or mercury; in other words (§ 68 below), this thermometric system is chosen so as to make the specific heat of a particular thermometric substance the same for all temperatures. Again in § 24 differences of temperature are called equal for which the differences of pressure are equal in air of the particular density which air has if its pressure is one atmo when its temperature is “freezing.” This is Regnault’s “normal thermometry.” In § 25 (1), (2), (3), (4), other reckonings of temperature differing essentially from this, though, as Regnault’s experiments proved, by but very small differences, are given simply by the substitution of air of other than Regnault’s normal density, and of other gases than air, for the air of Regnault’s normal thermometer. In § 25 (5) a thermometry founded on a complex coefficiency of change of pressure and volume of a gas and change of volume of some one particular glass vessel is defined and compared with Regnault’s normal thermometry; and in § 25 (6) and (7) the same is done for the ordinary mercury-in-glass thermometer, which depends on a coefficiency of glass and mercury leading to the reckoning of temperature defined in § 30. Again in § 26 and § 24 (I.) is indicated a system of thermometry founded on the absolute dilatation of some fluid, such as mercury or alcohol or butyrate of oxide of methyl or other permanent liquid or air, at some constant pressure, such as one atmo, with equal differences of temperature defined as those which give equal dilatations of the particular substance chosen as the thermometric fluid.
 
-［欄外：等しく許される、いくつもの温度測定の仮定。］［欄外：どれも、ある特定の物質のある特定の性質に基づく。］§ 33. §§ 12, 24, 25, 30, 31, 32 では、温度を数で数えることについて、いくつかの別々の定義を与えてきた。そのどれにおいても、等しいと呼ぶべき温度の差がそれぞれ特別に定められており、これがそれぞれの場合の温度の目盛り（thermometric scale）の本質である（「氷点」と「沸点」に 0° と 100° を付けることは、実用上の慣わしとしてすべてに共通しているが、どの場合でも温度測定の原理の本質ではない）。すなわち、§§ 12, 31, 32 では、選んだ特定の温度測定の物質（たとえば水、あるいは水銀）の一定量に、等しい熱量（quantity of heat）を与えて生じる温度の差を、等しいと呼ぶ。言い換えれば（下の § 68）、この温度測定の体系は、ある特定の温度測定の物質の比熱（specific heat）が、すべての温度で同じになるように選ばれている。また § 24 では、空気の圧力が、その温度が「氷点」のときに 1 アトモ（atmo）であるような、特定の密度の空気において、圧力の差が等しくなる温度の差を、等しいと呼ぶ。これがルニョー（Regnault）の「標準の温度測定」である。§ 25 の (1), (2), (3), (4) では、これと本質的に異なる、ほかの温度の数え方が与えられている。ただし、ルニョーの実験が示したとおり、その違いはごく小さい。それらは、ルニョーの標準の温度計の空気の代わりに、ルニョーの標準の密度と異なる密度の空気や、空気以外の気体を置くだけで得られる。§ 25 (5) では、気体の圧力と体積の変化と、ある一つの特定のガラスの容器の体積の変化とが複合した係わり合いに基づく温度測定を定め、ルニョーの標準の温度測定と比べた。§ 25 (6) と (7) では、ふつうのガラスの中の水銀の温度計について同じことをした。この温度計は、ガラスと水銀の係わり合いに依っており、§ 30 で定めた温度の数え方に導く。さらに § 26 と § 24 (I.) では、水銀・アルコール・メチルの酸化物の酪酸塩、そのほかの変わらない液体、あるいは空気のような、ある流体の、一定の圧力（たとえば 1 アトモ）のもとでの絶対的な膨張に基づく温度測定の体系を示した。そこでは、温度測定の流体として選んだ特定の物質に等しい膨張を与える温度の差を、等しい温度の差と定めている。
+［欄外：等しく許される、いくつもの温度測定の仮定。］［欄外：どれも、ある特定の物質のある特定の性質に基づく。］§ 33. §§ 12, 24, 25, 30, 31, 32 では、温度を数で数えることについて、いくつかの別々の定義を与えてきた。そのどれにおいても、等しいと呼ぶべき温度の差がそれぞれ特別に定められており、これがそれぞれの場合の温度の目盛り（thermometric scale）の本質である（「氷点」と「沸点」に 0° と 100° を付けることは、実用上の慣わしとしてすべてに共通しているが、どの場合でも温度測定の原理の本質ではない）。すなわち、§§ 12, 31, 32 では、選んだ特定の温度測定の物質（たとえば水、あるいは水銀）の一定量に、等しい熱量（quantity of heat）を与えて生じる温度の差を、等しいと呼ぶ。言い換えれば（下の § 68）、この温度測定の体系は、ある特定の温度測定の物質の比熱（specific heat）が、すべての温度で同じになるように選ばれている。また § 24 では、空気の圧力が、その温度が「氷点」のときに 1 アトモ（atmo）であるような、特定の密度の空気において、圧力の差が等しくなる温度の差を、等しいと呼ぶ。これがルニョー（Regnault）の「標準の温度測定」である。§ 25 の (1), (2), (3), (4) では、これと本質的に異なる、ほかの温度の数え方が与えられている。ただし、ルニョーの実験が示したとおり、その違いはごく小さい。それらは、ルニョーの標準の温度計の空気の代わりに、ルニョーの標準の密度と異なる密度の空気や、空気以外の気体を置くだけで得られる。§ 25 (5) では、気体の圧力と体積の変化と、ある一つの特定のガラスの容器の体積の変化とが複合した係わり合いに基づく温度測定を定め、ルニョーの標準の温度測定と比べた。§ 25 (6) と (7) では、ふつうのガラスの中の水銀の温度計について同じことをした。この温度計は、ガラスと水銀の係わり合いに依っており、§ 30 で定めた温度の数え方に導く。さらに § 26 と § 24 (I.) では、水銀・アルコール・酪酸メチル（butyrate of oxide of methyl）、そのほかの変わらない液体、あるいは空気のような、ある流体の、一定の圧力（たとえば 1 アトモ）のもとでの絶対的な膨張に基づく温度測定の体系を示した。そこでは、温度測定の流体として選んだ特定の物質に等しい膨張を与える温度の差を、等しい温度の差と定めている。
 
 訳注：「atmo」は誌面の語で、1 気圧にあたる圧力の単位の呼び名として「アトモ」と音で写した。「coefficiency」は「係わり合い（共同の作用）」と訳したが、「共働」とも訳せる。「§ 24 (I.)」は誌面ではローマ数字の I に見える（(1.) の意とも読める）。
 
@@ -580,7 +580,7 @@ N を、目盛りの零の印までの球部と管の体積に含まれる度容
 
 > § 38. To show how our definition of absolute temperature is to be applied in practice take the following examples. Example 1.—Any case in which the thermometric substance is part in one condition and the remainder in another of different density, as part solid and part vapour, or part solid and part liquid, or part liquid and part steam. In this last case, as explained above (§ 34), we suppose the stress to be uniform pressure in all directions.
 
-§ 38. 絶対温度の私たちの定義を実際にどう当てはめるかを示すため、次の例をとる。例 1.　温度測定の物質の一部がある状態にあり、残りが密度の異なる別の状態にある、どんな場合でもよい。たとえば一部が固体で一部が蒸気、一部が固体で一部が液体、あるいは一部が液体で一部が水蒸気（steam）の場合である。この最後の場合には、上で説明したとおり（§ 34）、応力はすべての方向に一様な圧力であるとする。
+§ 38. 絶対温度の私たちの定義を実際にどう当てはめるかを示すため、次の例をとる。例 1.　温度測定の物質の一部がある状態にあり、残りが密度の異なる別の状態にある、どんな場合でもよい。たとえば一部が固体で一部が蒸気、一部が固体で一部が液体、あるいは一部が液体で一部が蒸気（steam）の場合である。この最後の場合には、上で説明したとおり（§ 34）、応力はすべての方向に一様な圧力であるとする。
 
 ### ¶73　p.567
 
@@ -668,7 +668,7 @@ log (<i>t</i>/<i>t</i><sub>0</sub>) = ∫<sub><i>p</i><sub>0</sub></sub><sup><i>
 
 > ［欄外：High-pressure steam thermometer.］§ 42. At 230° C., the superior limit of Regnault’s high-pressure steam experiments, the pressure is 27·53 atmos, but there is no need for limiting our steam thermometer to this temperature and pressure. Suitable means can easily be found for measuring with all needful accuracy much higher pressures than 27 atmos. But at so high a temperature as 140°, vapour of mercury measured by a water column, as shown in the diagram (fig. 8), becomes available for purposes for which one millimetre to the degree is a sufficient sensibility. The mercury-steam-pressure thermometer, with pressure measured by water-column, of dimensions shown in the drawing, serves from 140° to 280° C., and will have very ample sensibility through the upper half of its scale. At 280° its sensibility will be about 4¾ centimetres to the degree! For temperatures above 280° sufficient sensibility for most purposes is obtained by substituting mercury for water in that simplest form of steam thermometer shown in fig. 6, in which the pressure of the steam is measured by a column of the liquid itself kept at a definite temperature. When the liquid is mercury there is no virtue in the particular temperature 0° C., and a stream of water as nearly as may be of atmospheric temperature will be the easiest as well as the most accurate way of keeping the mercury at a definite temperature. As the pressure of mercury steam is at all ordinary atmospheric temperatures quite imperceptible to the hydrostatic test when mercury itself is the balancing liquid, that which was the chief reason for fixing the temperature at the interface between liquid and vapour at the top of the pressure-measuring column when the balancing liquid was water (§ 40) has no weight in the present case; but, on the other hand, a much more precise definiteness than the ten degrees latitude allowed in the former case for the temperature of the main length of the manometric column is now necessary. In fact, a change of temperature of 2·2° in mercury at any atmospheric temperature produces about the same proportionate change of density as is produced in water by a change of temperature from 0° to 10°, that is to say, about 1/20 per cent.; but there is no difficulty in keeping, by means of a water jacket, the mercury column constant to some definite temperature within a vastly smaller margin of error than 2·2°, especially if we choose for the definite temperature something near the atmospheric temperature at the time, or the temperature of whatever abundant water supply may be available. If the vertical tube for the pressure-measuring mercury column be 830 centimetres long, the simple mercury-steam thermometer may be used up to 520° C., the highest temperature reached by Regnault in his experiments (Table V. below) on mercury-steam. By using an iron bulb and tube for the part of the thermometer exposed to the high temperature, and for the lower part of the measuring column to within a few metres of its top, with glass for the upper part to allow the mercury to be seen, a mercury-steam-pressure thermometer can with great ease be made which shall be applicable for temperatures giving pressures up to as many atmospheres as can be measured by the vertical height available. The apparatus may of course be simplified by dispensing with the Torricellian vacuum at the upper end of the tube, and opening the tube to the atmosphere, when the steam-pressure to be measured is so great that a rough and easy barometer observation gives with sufficient accuracy the air-pressure at the top of the measuring column. The easiest, and not necessarily in practice the least accurate, way of measuring very high pressures of mercury-steam will be by enclosing some air above the cool pressure-measuring column of mercury, and so making it into a compressed-air pressure-gauge, it being understood that the law of compression of the air under the pressures for which it is to be used [p.569] in the gauge is known by accurate independent experiments such as those of Regnault on the compressibility of air and other gases.
 
-［欄外：高い圧力の水蒸気の温度計。］§ 42. ルニョーの高い圧力の水蒸気の実験の上限である 230° C. では、圧力は 27·53 アトモ（atmos）である。しかし、私たちの水蒸気の温度計をこの温度と圧力に限る必要はない。27 アトモよりずっと高い圧力を、必要なだけの正確さで測る適当な手段は、たやすく見つけられる。ところで、140° ほどの高い温度になると、図（図 8）に示したように水柱で測る水銀の蒸気が、1 度につき 1 ミリメートルで十分な感度であるような目的に使えるようになる。図に示した寸法の、水柱で圧力を測る水銀の蒸気圧の温度計は、140° から 280° C. まで役に立ち、目盛りの上半分の全体にわたって、ごく十分な感度をもつ。280° では、その感度は 1 度につき約 4¾ センチメートルにもなる。280° より上の温度には、図 6 に示したもっとも簡単な形の水蒸気の温度計、すなわち定まった温度に保った液体そのものの柱で水蒸気の圧力を測るものにおいて、水の代わりに水銀を置くことで、たいていの目的に十分な感度が得られる。液体が水銀のときには、0° C. という特定の温度に取り柄はなく、できるだけ大気の温度に近い水の流れを使うのが、水銀を定まった温度に保ついちばんたやすく、またいちばん正確なやり方であろう。水銀そのものがつり合いの液体であるときには、水銀の蒸気の圧力は、ふつうの大気の温度ではどこでも静水圧の検査にまったく感じられない。そのため、つり合いの液体が水であったときに、圧力を測る柱の頂の液体と蒸気の境の面の温度を定めたいちばんの理由（§ 40）は、いまの場合には重みをもたない。しかし他方では、検圧の柱の主な長さの部分の温度について、前の場合に許した 10 度の幅よりも、ずっと精密に定まっていることが、いまは必要である。実際、どんな大気の温度でも、水銀の 2·2° の温度の変化は、水の 0° から 10° への温度の変化が生むのとほぼ同じ割合の密度の変化、すなわち約 1/20 パーセントの変化を生む。しかし、水の覆いを使って、水銀柱を、2·2° よりはるかに小さい誤差の幅のうちで、ある定まった温度に一定に保つのに困難はない。とくに、その定まった温度として、そのときの大気の温度に近いもの、あるいは使える豊かな水の供給の温度を選べばそうである。圧力を測る水銀柱のための鉛直の管が 830 センチメートルの長さなら、簡単な水銀の蒸気の温度計は、ルニョーが水銀の蒸気についての実験（下の表 V）で達したもっとも高い温度である 520° C. まで使える。高い温度にさらされる温度計の部分と、測る柱の下の部分の、頂から数メートルのところまでに鉄の球部と管を使い、上の部分には水銀が見えるようにガラスを使えば、使える鉛直の高さで測れるだけの気圧の数までの圧力を与える温度に当てはまる水銀の蒸気圧の温度計を、ごくたやすく作れる。もちろん、測るべき水蒸気の圧力が大きくて、大まかでたやすい気圧計の観測で、測る柱の頂の空気の圧力が十分な正確さで得られるときには、管の上端のトリチェリ（Torricelli）の真空をやめて、管を大気に開くことで、装置を簡単にしてよい。水銀の蒸気のごく高い圧力を測るいちばんたやすく、しかも実際には必ずしもいちばん不正確ではないやり方は、圧力を測る冷えた水銀柱の上にいくらかの空気を閉じ込め、それを圧縮空気の圧力計にすることであろう。ただし、その空気が [p.569] 圧力計の中で使われる圧力のもとでの空気の圧縮の法則が、空気やほかの気体の圧縮率についてのルニョーの実験のような、正確な独立の実験によって知られていることが前提である。
+［欄外：高い圧力の水蒸気の温度計。］§ 42. ルニョーの高い圧力の水蒸気の実験の上限である 230° C. では、圧力は 27·53 アトモ（atmos）である。しかし、私たちの水蒸気の温度計をこの温度と圧力に限る必要はない。27 アトモよりずっと高い圧力を、必要なだけの正確さで測る適当な手段は、たやすく見つけられる。ところで、140° ほどの高い温度になると、図（図 8）に示したように水柱で測る水銀の蒸気が、1 度につき 1 ミリメートルで十分な感度であるような目的に使えるようになる。図に示した寸法の、水柱で圧力を測る水銀の蒸気圧の温度計は、140° から 280° C. まで役に立ち、目盛りの上半分の全体にわたって、ごく十分な感度をもつ。280° では、その感度は 1 度につき約 4¾ センチメートルにもなる。280° より上の温度には、図 6 に示したもっとも簡単な形の水蒸気の温度計、すなわち定まった温度に保った液体そのものの柱で水蒸気の圧力を測るものにおいて、水の代わりに水銀を置くことで、たいていの目的に十分な感度が得られる。液体が水銀のときには、0° C. という特定の温度に取り柄はなく、できるだけ大気の温度に近い水の流れを使うのが、水銀を定まった温度に保ついちばんたやすく、またいちばん正確なやり方であろう。水銀そのものがつり合いの液体であるときには、水銀の蒸気の圧力は、ふつうの大気の温度ではどこでも静水圧の検査にまったく感じられない。そのため、つり合いの液体が水であったときに、圧力を測る柱の頂の液体と蒸気の境の面の温度を定めたいちばんの理由（§ 40）は、いまの場合には重みをもたない。しかし他方では、検圧の柱の主な長さの部分の温度について、前の場合に許した 10 度の幅よりも、ずっと精密に定まっていることが、いまは必要である。実際、どんな大気の温度でも、水銀の 2·2° の温度の変化は、水の 0° から 10° への温度の変化が生むのとほぼ同じ割合の密度の変化、すなわち約 1/20 パーセントの変化を生む。しかし、水の覆いを使って、水銀柱を、2·2° よりはるかに小さい誤差の幅のうちで、ある定まった温度に一定に保つのに困難はない。とくに、その定まった温度として、そのときの大気の温度に近いもの、あるいは使える豊かな水の供給の温度を選べばそうである。圧力を測る水銀柱のための鉛直の管が 830 センチメートルの長さなら、簡単な水銀の蒸気の温度計は、ルニョーが水銀の蒸気についての実験（下の表 V）で達したもっとも高い温度である 520° C. まで使える。高い温度にさらされる温度計の部分と、測る柱の下の部分の、頂から数メートルのところまでに鉄の球部と管を使い、上の部分には水銀が見えるようにガラスを使えば、使える鉛直の高さで測れるだけの気圧の数までの圧力を与える温度に当てはまる水銀の蒸気圧の温度計を、ごくたやすく作れる。もちろん、測るべき蒸気の圧力が大きくて、大まかでたやすい気圧計の観測で、測る柱の頂の空気の圧力が十分な正確さで得られるときには、管の上端のトリチェリ（Torricelli）の真空をやめて、管を大気に開くことで、装置を簡単にしてよい。水銀の蒸気のごく高い圧力を測るいちばんたやすく、しかも実際には必ずしもいちばん不正確ではないやり方は、圧力を測る冷えた水銀柱の上にいくらかの空気を閉じ込め、それを圧縮空気の圧力計にすることであろう。ただし、その空気が [p.569] 圧力計の中で使われる圧力のもとでの空気の圧縮の法則が、空気やほかの気体の圧縮率についてのルニョーの実験のような、正確な独立の実験によって知られていることが前提である。
 
 訳注：段の途中の誌面のこの所（p.568 右段）に図 8 がある（水柱で圧力を測る水銀の蒸気圧の温度計。熱い湯に浸した鉄の器の水銀、10 センチメートルの寸法、鉄の管でつないだ水と水銀の器、内径 0.2 センチメートルの管、220 センチメートルの寸法を描く）。「sensibility」は「感度」と訳した。
 
@@ -678,7 +678,7 @@ log (<i>t</i>/<i>t</i><sub>0</sub>) = ∫<sub><i>p</i><sub>0</sub></sub><sup><i>
 
 § 43. 水蒸気温度計（water-steam thermometer）は、凝固点より下の温度にも使えなくはないが、やや心もとない。水は、とくにこの温度計の球部にある水のように閉じこめられ守られていると、凍らないまま凝固点より何度も下まで冷えることがあるからである。しかし、水のこの特別な状態が不確かで不安定であることは言わないとしても、凝固点より 2 度か 3 度以上低い温度では、温度を測る感度（thermometric sensibility）が足りないために、この器具は満足のいくものにならない。そこで、そのような温度のための蒸気温度計を作るには、水とは別の物質を用いるべきであり、その目的には亜硫酸（sulphurous acid）よりよく合うものはないと思われる。亜硫酸は、寸法を書き込んだ添えの図（図 9）に示す装置に入れると、+ 20° から − 30° よりずっと下までの温度について、見事に便利で感度のよい温度計になる。このことは、ルニョー（Regnault）の測定の結果（下の表 VI）からわかる。
 
-訳注：誌面のこの段から次の段にかけて、右に図 9（亜硫酸ガスを封じた U 字の管と水銀柱で作る温度計。−30° から +20° の目盛り、長さ 246 cm・150 cm の書き込み、「SULPHUROUS ACID GAS」「MERCURY」の字、図の下に「Fig. 9.」）がある。sulphurous acid は誌面の語のまま「亜硫酸」と訳す。「亜硫酸ガス」とも訳せる。
+訳注：誌面のこの段から次の段にかけて、右に図 9（亜硫酸ガスを封じた U 字の管と水銀柱で作る温度計。−30° から +20° の目盛り、長さ 246 cm・150 cm の書き込み、「SULPHUROUS ACID GAS」「MERCURY」の字、図の下に「Fig. 9.」）がある。sulphurous acid は誌面の語のまま「亜硫酸」と訳す。「亜硫酸ガス」とも訳せる。今の名では二酸化硫黄（SO<sub>2</sub>）で、水に溶かした亜硫酸のことではない。
 
 ### ¶82　p.569
 
@@ -692,7 +692,7 @@ log (<i>t</i>/<i>t</i><sub>0</sub>) = ∫<sub><i>p</i><sub>0</sub></sub><sup><i>
 
 > § 45. Merely viewed as a continuous intrinsic thermoscope, the steam thermometer, in one or other of the forms described above to suit different parts of the entire range from the lowest temperatures to temperatures somewhat above 520°, is no doubt superior in the conditions for accuracy specified in § 16 to every other thermoscope of any of the different kinds hitherto in use; and it may be trusted more surely for accuracy than any other as a thermometric standard when once it has been graduated according to the absolute scale, whether by practical experiments on steam, or indirectly by experiments on air or other gases. In fact, the use of steam-pressure measured in definite units of pressure, as a thermoscopic effect, in the steam thermometer is simply a continuous extension to every temperature of the principle already practically adopted for fixing the temperature which is called 100° on the centigrade scale; and it stands on precisely the same theoretical footing as an air thermometer, or a mercury-in-glass thermometer, or an alcohol thermometer, or a methyl butyrate thermometer, in respect to the graduation of its scale according to absolute temperature. Any one intrinsic thermoscope may be so graduated ideally by thermodynamic experiments on the substance itself without the aid of any other thermometer or any other thermometric substance; but the steam-pressure thermometer has the great practical advantage over all others, except the air thermometer, that these experiments are easily realizable with great accuracy instead of being, though ideally possible, hardly to be considered possible as a practical means of attaining to thermodynamic thermometry. In fact, for water-steam it is only the most easily obtained of experimental data, the measurement of the density of the steam at different pressures, that has not already been actually obtained by direct experiment. Whether or not, when this lacuna has been filled up by direct experiments, the data from water-steam alone may yield more accurate thermodynamic thermometry than we have at present from the hydrogen or nitrogen gas thermometer (§§ 64 . . 69 below), we are unable at present to judge. But when once we have the means, directly from itself, or indirectly from comparison with hydrogen or nitrogen or air thermometers, of graduating once for all a sulphurous acid steam thermometer, water-steam thermometer, or mercury-steam thermometer, that is to say, when once we have a table of the absolute thermodynamic temperatures corresponding to the different steam pressures of the substances sulphurous acid, water, and mercury, we have a much more accurate and more easily reproducible standard than either the air or gas thermometer of any form, or the mercury thermometer, or any liquid thermometer can give. [p.570] In fact, the series of steam thermometers for the whole range from the lowest temperatures can be reproduced with the greatest ease in any part of the world by a person commencing with no other material than a piece of sulphur and air to burn it in,[注27] some pure water, and some pure mercury, and with no other apparatus than can be made by a moderately skilled glass-blower, and with no other standard of physical measurement of any kind than an accurate linear measure. He may assume the force of gravity to be that calculated for his latitude, with the ordinary rough allowance for his elevation above the sea, and his omission to measure with higher accuracy the actual force of gravity in his locality can lead him into no thermometric error which is not incomparably less than the inevitable errors in the reproduction and use of the air thermometer, or of mercury or other liquid thermometers. ［欄外：Deville’s accurate pyrometer.］ In temperatures above the highest for which mercury-steam pressure is not too great to be practically available, nothing hitherto invented but Deville’s air thermometer with hard porcelain bulb suited to resist the high temperature is available for accurate thermometry.
 
-§ 45. ただ連続の内在的な感温器として見るなら、蒸気温度計は、最も低い温度から 520° を少し超える温度までの全範囲の、それぞれの部分に合わせて上に述べたいずれかの形にすれば、§ 16 で挙げた精度の条件において、これまで使われてきたどの種類のほかの感温器よりも、疑いなくすぐれている。そして、水蒸気についての実際の実験によってであれ、空気やほかの気体についての実験による間接の方法によってであれ、ひとたび絶対目盛りに従って目盛りを付けられれば、温度測定の標準として、ほかのどれよりも確かに精度を信頼できる。実際、蒸気温度計で、定まった圧力の単位で測った蒸気の圧力を感温の効果（thermoscopic effect）として使うことは、摂氏の目盛りで 100° と呼ばれる温度を定めるのに、すでに実地に採られている原理を、すべての温度へ連続に広げたものにすぎない。そして、絶対温度に従ってその目盛りを刻むことに関しては、空気温度計、ガラス管入りの水銀温度計、アルコール温度計、酪酸メチル温度計と、理論の上でまったく同じ足場に立っている。どの一つの内在的な感温器も、ほかの温度計やほかの温度を測る物質の助けを借りずに、その物質そのものについての熱力学の実験によって、理想的にはこのように目盛りを付けることができる。しかし蒸気圧温度計には、空気温度計を除くほかのすべてに対して、実地の上で大きな利点がある。すなわち、これらの実験が、理想としては可能でも熱力学的な温度測定に達する実際の手段としてはほとんど可能とみなせない、というのではなく、高い精度で容易に実現できるのである。実際、水蒸気について、直接の実験でまだ実際に得られていないのは、実験の資料のうち最も得やすいもの、すなわちいろいろな圧力での水蒸気の密度の測定だけである。直接の実験でこの欠け（lacuna）が埋められたとき、水蒸気だけからの資料が、いま水素や窒素の気体温度計（下の §§ 64 . . 69）から得ているものより正確な熱力学的な温度測定をもたらすかどうかは、いまのところ判断できない。しかし、亜硫酸の蒸気温度計、水蒸気温度計、水銀蒸気温度計に、それ自身から直接に、あるいは水素・窒素・空気の温度計との比較から間接に、一度で済むように目盛りを付ける手段をひとたび得れば、すなわち、亜硫酸・水・水銀という物質のいろいろな蒸気圧に対応する熱力学的な絶対温度の表をひとたび得れば、どの形の空気温度計や気体温度計、水銀温度計、どの液体温度計が与えうるものよりも、はるかに正確で、はるかに再現しやすい標準が手に入る。[p.570] 実際、最も低い温度からの全範囲のための蒸気温度計の系列は、一片の硫黄とそれを燃やす空気[注27]、いくらかの純粋な水、いくらかの純粋な水銀のほかに材料を持たず、ほどほどの腕のガラス吹き職人が作れるもののほかに器具を持たず、正確な長さの物差しのほかにはどんな種類の物理測定の標準も持たない人が、世界のどこででも、きわめて容易に作り直すことができる。重力の強さは、自分のいる緯度に対して計算した値とし、海抜の高さについて普通の粗い補正をしておけばよい。その土地の実際の重力の強さをより高い精度で測らなかったことで生じうる温度測定の誤差は、空気温度計や、水銀その他の液体の温度計を作り直し使うときに避けられない誤差に比べて、比べものにならないほど小さい。［欄外：ドヴィル（Deville）の精確な高温計。］水銀蒸気の圧力が実地に使えないほど大きくはならない最も高い温度より上では、高温に耐えるのに適した硬い磁器の球部を持つドヴィルの空気温度計のほかに、精確な温度測定に使えるものは、これまでに何も発明されていない。
+§ 45. ただ連続の内在的な感温器として見るなら、蒸気温度計は、最も低い温度から 520° を少し超える温度までの全範囲の、それぞれの部分に合わせて上に述べたいずれかの形にすれば、§ 16 で挙げた精度の条件において、これまで使われてきたどの種類のほかの感温器よりも、疑いなくすぐれている。そして、蒸気についての実際の実験によってであれ、空気やほかの気体についての実験による間接の方法によってであれ、ひとたび絶対目盛りに従って目盛りを付けられれば、温度測定の標準として、ほかのどれよりも確かに精度を信頼できる。実際、蒸気温度計で、定まった圧力の単位で測った蒸気の圧力を感温の効果（thermoscopic effect）として使うことは、摂氏の目盛りで 100° と呼ばれる温度を定めるのに、すでに実地に採られている原理を、すべての温度へ連続に広げたものにすぎない。そして、絶対温度に従ってその目盛りを刻むことに関しては、空気温度計、ガラス管入りの水銀温度計、アルコール温度計、酪酸メチル温度計と、理論の上でまったく同じ足場に立っている。どの一つの内在的な感温器も、ほかの温度計やほかの温度を測る物質の助けを借りずに、その物質そのものについての熱力学の実験によって、理想的にはこのように目盛りを付けることができる。しかし蒸気圧温度計には、空気温度計を除くほかのすべてに対して、実地の上で大きな利点がある。すなわち、これらの実験が、理想としては可能でも熱力学的な温度測定に達する実際の手段としてはほとんど可能とみなせない、というのではなく、高い精度で容易に実現できるのである。実際、水蒸気について、直接の実験でまだ実際に得られていないのは、実験の資料のうち最も得やすいもの、すなわちいろいろな圧力での水蒸気の密度の測定だけである。直接の実験でこの欠け（lacuna）が埋められたとき、水蒸気だけからの資料が、いま水素や窒素の気体温度計（下の §§ 64 . . 69）から得ているものより正確な熱力学的な温度測定をもたらすかどうかは、いまのところ判断できない。しかし、亜硫酸の蒸気温度計、水蒸気温度計、水銀蒸気温度計に、それ自身から直接に、あるいは水素・窒素・空気の温度計との比較から間接に、一度で済むように目盛りを付ける手段をひとたび得れば、すなわち、亜硫酸・水・水銀という物質のいろいろな蒸気圧に対応する熱力学的な絶対温度の表をひとたび得れば、どの形の空気温度計や気体温度計、水銀温度計、どの液体温度計が与えうるものよりも、はるかに正確で、はるかに再現しやすい標準が手に入る。[p.570] 実際、最も低い温度からの全範囲のための蒸気温度計の系列は、一片の硫黄とそれを燃やす空気[注27]、いくらかの純粋な水、いくらかの純粋な水銀のほかに材料を持たず、ほどほどの腕のガラス吹き職人が作れるもののほかに器具を持たず、正確な長さの物差しのほかにはどんな種類の物理測定の標準も持たない人が、世界のどこででも、きわめて容易に作り直すことができる。重力の強さは、自分のいる緯度に対して計算した値とし、海抜の高さについて普通の粗い補正をしておけばよい。その土地の実際の重力の強さをより高い精度で測らなかったことで生じうる温度測定の誤差は、空気温度計や、水銀その他の液体の温度計を作り直し使うときに避けられない誤差に比べて、比べものにならないほど小さい。［欄外：ドヴィル（Deville）の精確な高温計。］水銀蒸気の圧力が実地に使えないほど大きくはならない最も高い温度より上では、高温に耐えるのに適した硬い磁器の球部を持つドヴィルの空気温度計のほかに、精確な温度測定に使えるものは、これまでに何も発明されていない。
 
 訳注：p.569 の段の終わり「can give.」のあと、p.570 の頭の「In fact,」は字下げが無く、同じ段の続きである。p.569 右段の末の下に「XI. — 72」（巻の番号と折の印）がある。誌面では欄外の見出しは「hitherto invented but Deville’s …」の行の脇にあるが、文の切れ目に置いた。methyl butyrate は「酪酸メチル」。
 
@@ -1035,7 +1035,7 @@ or　<i>t</i> = (<i>p</i> + <i>de</i>/<i>dv</i>)/(<i>d</i>φ/<i>dv</i>) = (<i>de
 
 (<i>v</i>/<i>t</i>)・(<i>dt</i>/<i>dv</i>) = 1/(1 + (JK/<i>v</i>)・(δ<i>t</i>/δ<i>p</i>)) . . . . . . (26)
 
-実験は、δ<i>t</i> が δ<i>p</i> に単純に比例することを、圧力の差が無限小のときだけでなく、5 ないし 6 アトモまでの圧力について示した。水素の場合[注30]、観測された熱する効果は、水銀柱 100 インチあたり、摂氏 4° ないし 5° の温度で摂氏 ·100 度、摂氏 89° から 93° の温度で摂氏 ·155 度であった。この調べは、この効果が温度によってどう変わるかの法則を与えるほど細かくは行われず、高い温度のほうが低い温度より大きいことさえ確実には示されなかった。この事情では、高い温度と低い温度の結果の平均、たとえば水銀柱 100 インチあたり ·13、すなわち 1 アトモあたり ·039 をとってよい。したがって、「1 アトモ（one atmo）」と呼ぶ圧力での単位面積あたりの力を Π で表すなら、次が成り立つ。
+実験は、δ<i>t</i> が δ<i>p</i> に単純に比例することを、圧力の差が無限小のときだけでなく、5 ないし 6 アトモまでの圧力について示した。水素の場合[注30]、観測された熱する効果は、水銀柱 100 インチあたり、摂氏 4° ないし 5° の温度で摂氏 ·100 度、摂氏 89° から 93° の温度で摂氏 ·155 度であった。この調べは、この効果が温度によってどう変わるかの法則を与えるほど細かくは行われず、この効果が低い温度より高い温度のほうで大きいことさえ確実には示されなかった。この事情では、高い温度と低い温度の結果の平均、たとえば水銀柱 100 インチあたり ·13、すなわち 1 アトモあたり ·039 をとってよい。したがって、「1 アトモ（one atmo）」と呼ぶ圧力での単位面積あたりの力を Π で表すなら、次が成り立つ。
 
 δ<i>t</i>/δ<i>p</i> = − ·039/Π ,
 
@@ -1383,7 +1383,7 @@ E = ·3662(1 + (V<sub>0</sub>/<i>v</i><sub>0</sub>) ·0126<i>m</i>) . . . . . (4
 >
 > ｜ 1/6 ｜ 6 ｜ ·4019 ｜ ...
 
-これらの式は、0 から 6 アトモまでのすべての圧力について、真の値にきわめて近いに違いない。この範囲では、ジュールとトムソンの実験の熱的な効果は、栓の両側の圧力の差にごく近似的に単純に比例していたからである。0 から 6 アトモまでのいくつかの圧力について (43) から計算した結果の次の表は興味深い。これは、異なる場合についてこのように異なる膨張を示しており、それらは、ルニョーの比熱の測定と、ジュールとトムソンによる彼らの特定の熱的な効果の測定とから、熱力学の理論によって決めたものだからである。膨張を直接に測ったものは、表の第 5 列の三つめに示した、1 アトモでの普通の空気のもの一つのほかは、まったく無い。第 5 列のほかの五つの値は、我々の理論的な結果と、ルニョーによる、ただそれだけしかない直接の測定とのあいだに、かなりの一致を示している。より広く比べられるよう、直接の測定がもっとあることが大いに望まれる。
+これらの式は、0 から 6 アトモまでのすべての圧力について、真の値にきわめて近いに違いない。この範囲では、ジュールとトムソンの実験の熱的な効果は、栓の両側の圧力の差にごく近似的に単純に比例していたからである。0 から 6 アトモまでのいくつかの圧力について (43) から計算した結果の次の表は興味深い。これは、異なる場合についてこのように異なる膨張を示しており、それらは、ルニョーの比熱の測定と、ジュールとトムソンによる彼らの特定の熱的な効果の測定とから、熱力学の理論によって決めたものだからである。しかもその決定には、膨張を直接に測った値を、表の第 5 列の三つめに示した、1 アトモでの普通の空気のもの一つのほかは、まったく使っていない。第 5 列のほかの五つの値は、我々の理論的な結果と、ルニョーによる、ただそれだけしかない直接の測定とのあいだに、かなりの一致を示している。より広く比べられるよう、直接の測定がもっとあることが大いに望まれる。
 
 気体の名 ｜ 0° C. での体積と、同じ温度で圧力が 1 アトモであるとしたときの体積との比。<i>v</i><sub>0</sub>/V<sub>0</sub> ｜ 0° C. での密度と、同じ温度で圧力が 1 アトモであるとしたときの密度との比。V<sub>0</sub>/<i>v</i><sub>0</sub> ｜ 0° から 100° C. までの、定圧での膨張。理論による ｜ 0° から 100° C. までの、定圧での膨張。ルニョーの直接の実験による
 
@@ -1516,7 +1516,7 @@ E = ·3662(1 + (V<sub>0</sub>/<i>v</i><sub>0</sub>) ·0126<i>m</i>) . . . . . (4
 
 > ［欄外：“Their capacities” and “specific heats.”］*Definition* 1.—The thermal capacity of a body (whether it be a portion of matter homogeneous throughout or of homogeneous substance in two different conditions as liquid and steam, or solid and vapour of solid, or a piece of apparatus consisting of different parts as glass and metals, and containing as the case may be liquids or gases,—subject only to the condition that the whole matter considered is at one temperature) is the quantity of heat required to raise its temperature by one degree on the absolute thermodynamic scale.
 
-［欄外：「その容量」と「比熱」］*定義* 1.——物体の熱容量とは、その温度を熱力学的な絶対目盛り（absolute thermodynamic scale）で一度上げるのに要る熱量（quantity of heat）である。ここで物体とは、全体にわたって一様な物質のひとまとまりでも、液体と水蒸気、あるいは固体とその固体の蒸気のように二つの違う状態にある一様な物質でも、ガラスと金属のような違う部分からなり、場合によって液体や気体を入れた器械の一つでもよい。条件はただ一つ、考える物質の全体が一つの温度にあることである。
+［欄外：「その容量」と「比熱」］*定義* 1.——物体の熱容量とは、その温度を熱力学的な絶対目盛り（absolute thermodynamic scale）で一度上げるのに要る熱量（quantity of heat）である。ここで物体とは、全体にわたって一様な物質のひとまとまりでも、液体と蒸気、あるいは固体とその固体の蒸気のように二つの違う状態にある一様な物質でも、ガラスと金属のような違う部分からなり、場合によって液体や気体を入れた器械の一つでもよい。条件はただ一つ、考える物質の全体が一つの温度にあることである。
 
 訳注：欄外の見出しは誌面のとおり「“Their capacities”」（本文の語からは “Thermal capacities” の誤植とも見える）。
 
@@ -1584,7 +1584,7 @@ E = ·3662(1 + (V<sub>0</sub>/<i>v</i><sub>0</sub>) ·0126<i>m</i>) . . . . . (4
 
 > § 72. Returning to the conduction of heat, we have first to say that the theory of it was discovered by Fourier and given to the world through the French Academy in his *Théorie Analytique de la Chaleur*,[注34] with solutions of problems naturally arising from it, of which it is difficult to say whether their uniquely original quality, or their transcendently intense mathematical interest, or their perennially important instructiveness for physical science, is most to be praised. Here we can but give the very slightest sketch of the elementary law of conduction in an isotropic substance, the mathematical expression for it in terms of orthogonal plane or curved coordinates, and a few of the elementary solutions in Fourier’s theory.
 
-§ 72. 熱の伝導（conduction）に戻ると、まず言っておかなければならないのは、その理論はフーリエ（Fourier）が発見し、フランスのアカデミー（French Academy）を通じて、その著『熱の解析的理論』（*Théorie Analytique de la Chaleur*）[注34]によって世に出したということである。そこには、その理論から自然に生じる問題の解が添えられていた。それらの解について、比類のない独創性、際立って深い数学的な面白さ、物理科学にとっていつまでも変わらない教えの大きさのうち、どれを最も称えるべきかは言いにくい。ここでは、等方的な物質における伝導の基本の法則と、直交する平面座標または曲線座標によるその数学的な表し方、そしてフーリエの理論の基本の解のいくつかを、ごく簡単に描くことしかできない。
+§ 72. 熱の伝導（conduction）に戻ると、まず言っておかなければならないのは、その理論はフーリエ（Fourier）が発見し、フランスのアカデミー（French Academy）を通じて、その著『熱の解析的理論』（*Théorie Analytique de la Chaleur*）[注34]によって世に出したということである。そこには、その理論から自然に生じる問題の解が添えられていた。それらの解について、比類のない独創性、際立って深い数学的な面白さ、物理科学にとっていつまでも変わらない教えの大きさのうち、どれを最も称えるべきかは言いにくい。ここでは、等方的な物質における伝導の基本の法則と、互いに直交する平面または曲面による座標でのその数学的な表し方、そしてフーリエの理論の基本の解のいくつかを、ごく簡単に描くことしかできない。
 
 ### ¶135　p.578
 
@@ -1624,7 +1624,7 @@ Q<i>a</i>/(A(<i>v</i> − <i>v</i>′)) . . . . . . . . . (1)
 > ·178, ,, ,, Péclet.[注37]
 > 1·1, ,, ,, Angström.
 
-§ 75. この条件が満たされないために損なわれた熱伝導率の実験から、科学の文献にどれほどひどい混乱が行きわたっているかは、エヴェレット（Everett）『単位と物理定数』（*Units and Physical Constants*・ロンドン、1879 年）に引かれた結果によく表れている。そこには、銅の伝導率として、ペクレ（Péclet）によれば ·19、オングストローム（Ångström）によれば 1·1（これが正しいことは今ではわかっている）とある。ペクレとオングストロームの元の論文に当たると、混乱はさらにひどくなる。ペクレは「熱による金属の伝導率の係数の決定についての論文」（*Mémoire sur la détermination des coefficients de conductibilité des métaux par la chaleur*）[注35]で、クレマン（Clément）の古い実験と、それより新しいトマ（Thomas）とローラン（Laurent）の実験を引き、それらについていくつかの詳しいことを述べている。オングストロームは、疑いなくペクレの論文から情報を取って、自分より前の実験者たちによる銅の伝導率を記している[注36]。それを、C. G. S. に直すために小数点を二桁左へずらすと、次のとおりである。
+§ 75. この条件が満たされないために損なわれた熱伝導率の実験から、科学の文献にどれほどひどい混乱が行きわたっているかは、エヴェレット（Everett）『単位と物理定数』（*Units and Physical Constants*・ロンドン、1879 年）に引かれた結果によく表れている。そこには、銅の伝導率として、ペクレ（Péclet）によれば ·19、オングストローム（Ångström）によれば 1·1（これが正しいことは今ではわかっている）とある。ペクレとオングストロームの元の論文に当たると、混乱はさらにひどくなる。ペクレは「金属の熱伝導の係数の決定についての論文」（*Mémoire sur la détermination des coefficients de conductibilité des métaux par la chaleur*）[注35]で、クレマン（Clément）の古い実験と、それより新しいトマ（Thomas）とローラン（Laurent）の実験を引き、それらについていくつかの詳しいことを述べている。オングストロームは、疑いなくペクレの論文から情報を取って、自分より前の実験者たちによる銅の伝導率を記している[注36]。それを、C. G. S. に直すために小数点を二桁左へずらすと、次のとおりである。
 
 Clément, .................................................. ｜ ·00231
 Thomas and Laurent, .............................. ｜ ·0122
@@ -1845,14 +1845,17 @@ Péclet, ..................................................... ｜ ·178
 
 § 80. 前の一覧の五つの金属についてのテイト（Tait）の結果の絶対値は、われわれの総まとめの表に C. G. S. 単位で示してある。伝導率が温度とともに変わることについては、オングストローム（Ångström）の実験の結果とテイトの実験の結果のあいだに食い違いがある。テイトは、0° から 300° C. までの広い温度の範囲で、銅の伝導率にほとんど違いを見いださず、しかもその違いは、次の結果に示すように、高い温度で減るのでなく増えている（ここで *t* は 0° C. から測る）[注39]。
 
-> Copper, Crown ｜ 0·076 (1+0·0004<i>t</i>)
-> ,, C. ｜ 0·054 (1+0·00055<i>t</i>)
-> Iron ｜ 0·015 (1—0·00144<i>t</i>)
+Copper, Crown ｜ 0·076 (1+0·0004<i>t</i>)
+
+,, C. ｜ 0·054 (1+0·00055<i>t</i>)
+
+Iron ｜ 0·015 (1—0·00144<i>t</i>)
 
 これに対して、オングストロームは、上に挙げた彼の二つめの論文に述べた実験から、28°·8 から 71°·5 C. までの平均温度で、銅について、C.G.S. に直すと次のようになる結果を得ている。
 
-> Copper ｜ ·982 (1 − ·001519<i>t</i>)
-> Iron ｜ ·199 (1 − ·002874<i>t</i>)
+Copper ｜ ·982 (1 − ·001519<i>t</i>)
+
+Iron ｜ ·199 (1 − ·002874<i>t</i>)
 
 訳注：表の行の名は「銅（クラウン）」「同（C）」「鉄」で、原文のまま置いた。誌面の行は名と数のあいだを点線でつなぐ。二行めの「,,」は上の行と同じことを示す印である。テイトの銅（クラウン）と鉄の数を銅（C）の数で割ると 1·41・0·28 となり、§ 79 の引用の表の熱の列（1·41・0·29）とほぼ合う。鉄の行の「1—0·00144<i>t</i>」は誌面で長い棒に見えるとおりに置いた（引き算の符号）。discrepance は誌面のとおり（discrepancy の古い形）。
 
@@ -1868,7 +1871,7 @@ Péclet, ..................................................... ｜ ·178
 
 > ［欄外：Diffusion of heat.］［欄外：Investigations of thermal conductivity by “uniform motion of heat.”］［欄外：By diffusion of heat.］§ 81. Fourier’s ninth chapter is entitled “De la Diffusion de la Chaleur.” The idea embodied in this title is the spreading of heat in a solid tending to ultimate equalization of temperature throughout it, instead of the transference of heat from one body to another by conduction through the solid considered. Though Fourier makes the special subject of his chapter on “Diffusion” the conduction of heat through an infinite solid, we may conveniently regard as coming under the several designations “Diffusion of Heat” every case of thermal conduction in which the heat conducted across any part of the solid has the effect of warming contiguous parts on one side of it, or of leaving contiguous parts on the other side cooler,—in other words, every case in which the temperature of the body through which the conduction of heat takes place is varying with time, as distinguished from what Fourier calls “Uniform Motion of Heat,” or the class of cases in which the temperature at every point of the body is constant. The experiments of Péclet, Despretz, Forbes and Tait, Wiedemann and Franz, were founded on the uniform conduction of heat across slabs or along bores, and their determinations of relative and absolute conductivities were made by comparing or by measuring absolutely quantities of heat that were *conducted out of the body tested.* On the other hand, it is the diffusion of heat that is used in the determinations of thermal conductivity in absolute measure by Forbes and William Thomson from the periodic variations of underground temperature; in those of Ångström, from his experiments on the spreading of periodic variations of temperature through bars of iron and copper, and a series of valuable experiments a year or two later by F. Neumann, applying the same general method to bars of brass, zinc, German silver, and iron; in experiments by F. Neumann on substances of lower conductivity (coal, cast sulphur, ice, snow, frozen earth, gritstone) formed into cubes or globes of 5 or 6 inches diameter, and heated uniformly, and then left to cool in an atmosphere of lower temperature, and from time to time during the cooling explored by thermo-electric junctions imbedded in them to show their internal distribution; in similar experiments on the cooling of globes of 14 cm. diameter of porphyritic trachyte by Ayrton and Perry in Japan; and in Kirchhoff and Hansemann’s recent experiments,[注40] to find the thermal conductivity of iron by the not well-chosen method of suddenly cooling one side of a cube of iron of 14 cm., and observing the temperatures by aid of thermo-electric junctions in several points of the line perpendicular to this side through its middle.
 
-［欄外：熱の拡散］［欄外：「熱の一様な運動」による熱伝導率の研究］［欄外：熱の拡散による〔研究〕］§ 81. フーリエ（Fourier）の第九章は「熱の拡散について（De la Diffusion de la Chaleur）」と題されている。この題にこめられた考えは、ある物体から別の物体へ、考えている固体を通る伝導によって熱が移ることではなく、固体の中で熱が広がり、やがて固体全体の温度が等しくなろうとすることである。フーリエは「拡散」の章で、とくに無限に広い固体を通る熱の伝導を主題にしているが、われわれは、固体のどこかの部分を横切って伝わる熱が、その片側の隣り合う部分を温めたり、反対側の隣り合う部分を冷たいままにしたりするはたらきをもつ熱伝導のあらゆる場合を、「熱の拡散（Diffusion of Heat）」といういくつかの呼び名のもとに入れて考えると都合がよい。言いかえれば、熱の伝導が起こっている物体の温度が時間とともに変わっているあらゆる場合であり、フーリエが「熱の一様な運動（Uniform Motion of Heat）」と呼ぶもの、すなわち物体のどの点でも温度が一定である場合の類とは区別される。ペクレ（Péclet）、デプレ（Despretz）、フォーブズ（Forbes）とテイト、ヴィーデマンとフランツの実験は、板を横切る、あるいは穴に沿う、熱の一様な伝導に基づいており、彼らの相対的な伝導率や絶対的な伝導率の決定は、*調べる物体から外へ伝導された*熱量を比べるか、絶対的に測るかして行われた。これに対して、熱の拡散が使われているのは、次のような決定である。フォーブズとウィリアム・トムソン（William Thomson）が地下の温度の周期的な変動から絶対単位で熱伝導率を決めたもの。オングストロームが、鉄と銅の棒を通って温度の周期的な変動が広がることについての実験から決めたもの。その一、二年後に F. ノイマン（F. Neumann）が、同じ一般的な方法を真鍮・亜鉛・洋銀（German silver）・鉄の棒に当てはめた一連の貴重な実験。F. ノイマンが、伝導率のもっと低い物質（石炭・鋳た硫黄・氷・雪・凍った土・砂岩〔gritstone〕）を、直径 5 ないし 6 インチの立方体や球にし、一様に熱してから、もっと温度の低い大気の中で冷えるにまかせ、冷えるあいだに、ときどき、中に埋めこんだ熱電対の接点で内部の分布を探った実験。日本でエアトン（Ayrton）とペリー（Perry）が、斑状の粗面岩（porphyritic trachyte）でできた直径 14 cm. の球の冷え方について行った同様の実験。そして、キルヒホフ（Kirchhoff）とハンゼマン（Hansemann）の最近の実験[注40]。これは、14 cm. の鉄の立方体の一つの面を急に冷やし、その面の中央を通って面に垂直な線上のいくつかの点で、熱電対の接点の助けを借りて温度を観測するという、よく選ばれたとはいえない方法で、鉄の熱伝導率を求めようとしたものである。
+［欄外：熱の拡散］［欄外：「熱の一様な運動」による熱伝導率の研究］［欄外：熱の拡散による〔研究〕］§ 81. フーリエ（Fourier）の第九章は「熱の拡散について（De la Diffusion de la Chaleur）」と題されている。この題にこめられた考えは、ある物体から別の物体へ、考えている固体を通る伝導によって熱が移ることではなく、固体の中で熱が広がり、やがて固体全体の温度が等しくなろうとすることである。フーリエは「拡散」の章で、とくに無限に広い固体を通る熱の伝導を主題にしているが、われわれは、固体のどこかの部分を横切って伝わる熱が、その片側の隣り合う部分を温めたり、反対側の隣り合う部分を前より冷たくしたりするはたらきをもつ熱伝導のあらゆる場合を、「熱の拡散（Diffusion of Heat）」といういくつかの呼び名のもとに入れて考えると都合がよい。言いかえれば、熱の伝導が起こっている物体の温度が時間とともに変わっているあらゆる場合であり、フーリエが「熱の一様な運動（Uniform Motion of Heat）」と呼ぶもの、すなわち物体のどの点でも温度が一定である場合の類とは区別される。ペクレ（Péclet）、デプレ（Despretz）、フォーブズ（Forbes）とテイト、ヴィーデマンとフランツの実験は、板を横切る、あるいは穴に沿う、熱の一様な伝導に基づいており、彼らの相対的な伝導率や絶対的な伝導率の決定は、*調べる物体から外へ伝導された*熱量を比べるか、絶対的に測るかして行われた。これに対して、熱の拡散が使われているのは、次のような決定である。フォーブズとウィリアム・トムソン（William Thomson）が地下の温度の周期的な変動から絶対単位で熱伝導率を決めたもの。オングストロームが、鉄と銅の棒を通って温度の周期的な変動が広がることについての実験から決めたもの。その一、二年後に F. ノイマン（F. Neumann）が、同じ一般的な方法を真鍮・亜鉛・洋銀（German silver）・鉄の棒に当てはめた一連の貴重な実験。F. ノイマンが、伝導率のもっと低い物質（石炭・鋳た硫黄・氷・雪・凍った土・砂岩〔gritstone〕）を、直径 5 ないし 6 インチの立方体や球にし、一様に熱してから、もっと温度の低い大気の中で冷えるにまかせ、冷えるあいだに、ときどき、中に埋めこんだ熱電対の接点で内部の分布を探った実験。日本でエアトン（Ayrton）とペリー（Perry）が、斑状の粗面岩（porphyritic trachyte）でできた直径 14 cm. の球の冷え方について行った同様の実験。そして、キルヒホフ（Kirchhoff）とハンゼマン（Hansemann）の最近の実験[注40]。これは、14 cm. の鉄の立方体の一つの面を急に冷やし、その面の中央を通って面に垂直な線上のいくつかの点で、熱電対の接点の助けを借りて温度を観測するという、よく選ばれたとはいえない方法で、鉄の熱伝導率を求めようとしたものである。
 
 訳注：欄外の見出しは誌面で三つあり、一つめは左段の § 81 の頭の脇に、二つめと三つめは右段の段の中ほどの脇にある。三つめの欄外は「〔熱伝導率の研究〕熱の拡散による」と、二つめに続けて読む形である。「several designations」は「いくつかの呼び名」と字のとおりに訳した（文意は「熱の拡散」の呼び名のもとに、の意と読める）。thermo-electric junctions は「熱電対の接点」と訳した（「熱電気の接合点」とも訳せる）。imbedded・sulphur は誌面のとおり。
 
@@ -1876,7 +1879,7 @@ Péclet, ..................................................... ｜ ·178
 
 > ［欄外：Thermal diffusivity.］§ 82. When the effect of heat conducted across any part of a body in heating the substance on one side or leaving the substance on the other side cooler is to be reckoned, it is convenient to measure the thermal conductivity in terms, not of the ordinary general gramme water-unit of heat, but of a special unit, the quantity required to raise unit bulk of the substance in 1°. In other words, if *k* be the conductivity in terms of any thermal unit, and *c* the thermal capacity of unit bulk of the substance, it is *k*/*c*, not merely *k*, that expresses the quantity of the substance on which the phenomenon chiefly depends. We therefore propose to give to *k*/*c* the name of thermal diffusivity (or simply diffusivity when heat is understood to be the subject), while still using the word thermal conductivity to denote the conducting power as defined in § 73, without restriction as to the thermal unit employed. It is interesting and important to remark that “diffusivity” is essentially to be reckoned in units of area per unit of time, that its “dimensions” are L<sup>2</sup>/T (see DIMENSIONS). Its regular C.G.S. reckoning is therefore in square centimetres per second. In the article DIFFUSION the relation between diffusion of heat and diffusion of matter is explained. We have added diffusion of electricity through a submarine cable, which has been shown[注41] to follow the same law as the [p.582] “linear” diffusion of heat, as Fourier calls the diffusion of heat when the isothermal surfaces are parallel planes. The curves of the following diagram and Tables A, B, and C show in a practically useful way the result in the course of the times noted, of from fractions of a second to thousands of millions of years, of linear diffusion of two different qualities in an infinite line from an initial condition in which there is sudden transition from one quality to the other, in the thoroughly practical cases specified in the accompanying explanations.
 
-［欄外：熱の拡散率］§ 82. 物体のどこかの部分を横切って伝わる熱が、片側の物質を温めたり、反対側の物質を冷たいままにしたりするはたらきを見積もるときには、熱伝導率を、ふつうの一般的なグラムの水の熱の単位でなく、特別な単位、すなわちその物質の単位の体積（unit bulk）を 1° 上げるのに要る熱量で測ると都合がよい。言いかえれば、*k* をなんらかの熱の単位で表した伝導率とし、*c* をその物質の単位の体積の熱容量とすると、現象がおもに左右される、その物質についての量（quantity）を表すのは、ただの *k* ではなく *k*/*c* である。そこでわれわれは、*k*/*c* に熱の拡散率（thermal diffusivity）（熱が主題であるとわかっているときは、ただ拡散率〔diffusivity〕）という名を与えることを提案する。そして、熱伝導率という語は、使う熱の単位を限らずに、§ 73 で定義した伝導する力を表すのに引き続き使う。「拡散率」は本来、単位時間あたりの面積の単位で見積もるべきもので、その「次元」は L<sup>2</sup>/T である（DIMENSIONS の項を見よ）ことに注意するのは、興味深く大切である。したがって、C.G.S. でのきまった見積もりは、毎秒の平方センチメートルである。DIFFUSION の項では、熱の拡散と物質の拡散の関係を説明している。われわれは、海底電線（submarine cable）を通る電気の拡散を加えた。これは、[p.582] フーリエが、等温面が平行な平面であるときの熱の拡散を呼ぶ「線状の（linear）」熱の拡散と同じ法則に従うことが示されている[注41]。次の図の曲線と表 A・B・C は、いっしょに付けた説明に挙げた、まったく実際的な場合について、一つの性質から別の性質へ急に移る初めの状態から、無限の直線の中で二つの異なる性質が線状に拡散するとき、一秒の何分の一から数十億年までの記した時間のうちにどうなるかを、実際に役立つ形で示している。
+［欄外：熱の拡散率］§ 82. 物体のどこかの部分を横切って伝わる熱が、片側の物質を温めたり、反対側の物質を前より冷たくしたりするはたらきを見積もるときには、熱伝導率を、ふつうの一般的なグラムの水の熱の単位でなく、特別な単位、すなわち単位の体積（unit bulk）の物質の温度を 1° 上げるのに要る熱量で測ると都合がよい。言いかえれば、*k* をなんらかの熱の単位で表した伝導率とし、*c* をその物質の単位の体積の熱容量とすると、現象がおもに左右される、その物質についての量（quantity）を表すのは、ただの *k* ではなく *k*/*c* である。そこでわれわれは、*k*/*c* に熱の拡散率（thermal diffusivity）（熱が主題であるとわかっているときは、ただ拡散率〔diffusivity〕）という名を与えることを提案する。そして、熱伝導率という語は、使う熱の単位を限らずに、§ 73 で定義した伝導する力を表すのに引き続き使う。「拡散率」は本来、単位時間あたりの面積の単位で見積もるべきもので、その「次元」は L<sup>2</sup>/T である（DIMENSIONS の項を見よ）ことに注意するのは、興味深く大切である。したがって、C.G.S. でのきまった見積もりは、毎秒の平方センチメートルである。DIFFUSION の項では、熱の拡散と物質の拡散の関係を説明している。われわれは、海底電線（submarine cable）を通る電気の拡散を加えた。これは、[p.582] フーリエが、等温面が平行な平面であるときの熱の拡散を呼ぶ「線状の（linear）」熱の拡散と同じ法則に従うことが示されている[注41]。次の図の曲線と表 A・B・C は、いっしょに付けた説明に挙げた、まったく実際的な場合について、一つの性質から別の性質へ急に移る初めの状態から、無限の直線の中で二つの異なる性質が線状に拡散するとき、一秒の何分の一から数十億年までの記した時間のうちにどうなるかを、実際に役立つ形で示している。
 
 訳注：段の終わり近くの「two different qualities」は「二つの異なる性質」と訳した（温度や溶けた物質の量などの、二つの異なる値の状態を指すと読める）。§ 73 と DIMENSIONS・DIFFUSION（事典の別の項）は誌面のとおり。誌面ではこの段のあとに図 11 がある（下の段）。
 
@@ -1934,21 +1937,35 @@ No. 2 の式は
 
 **拡散。表 A**
 
-> 物質 ｜ 拡散が始まってから、実際の目盛り（<i>b</i>=2 センチメートル）で曲線の表す状態に達するまでの、秒で表した時間
-> Carbonic acid through air ｜ 6·97 seconds.
-> Heat through hydrogen ｜ ·89 of a second.
-> ,, ,, copper ｜ ·93 ,,
-> ,, ,, iron ｜ 5·5 seconds.
-> ,, ,, air ｜ 6·25 ,,
-> ,, ,, underground strata ｜ 100·0 ,,
-> ,, ,, wood ｜ 770 ,,
-> Common salt through water ｜ 87150 ,,
-> Electricity through Suez-Aden cable ｜ 1·087 × 10<sup>−16</sup> of a second.
-> ,, ,, Aden-Bombay cable ｜ 0·739 × 10<sup>−16</sup> ,,
-> ,, ,, Persian Gulf cable ｜ 0·635 × 10<sup>−16</sup> ,,
-> ,, ,, Atlantic cable ｜ 0·440 × 10<sup>−16</sup> ,,
-> ,, ,, French Atlantic cable. ｜ 0·396 × 10<sup>−16</sup> ,,
-> ,, ,, Direct U.S. cable ｜ 0·340 × 10<sup>−16</sup> ,,
+物質 ｜ 拡散が始まってから、実際の目盛り（<i>b</i>=2 センチメートル）で曲線の表す状態に達するまでの、秒で表した時間
+
+Carbonic acid through air ｜ 6·97 seconds.
+
+Heat through hydrogen ｜ ·89 of a second.
+
+,, ,, copper ｜ ·93 ,,
+
+,, ,, iron ｜ 5·5 seconds.
+
+,, ,, air ｜ 6·25 ,,
+
+,, ,, underground strata ｜ 100·0 ,,
+
+,, ,, wood ｜ 770 ,,
+
+Common salt through water ｜ 87150 ,,
+
+Electricity through Suez-Aden cable ｜ 1·087 × 10<sup>−16</sup> of a second.
+
+,, ,, Aden-Bombay cable ｜ 0·739 × 10<sup>−16</sup> ,,
+
+,, ,, Persian Gulf cable ｜ 0·635 × 10<sup>−16</sup> ,,
+
+,, ,, Atlantic cable ｜ 0·440 × 10<sup>−16</sup> ,,
+
+,, ,, French Atlantic cable. ｜ 0·396 × 10<sup>−16</sup> ,,
+
+,, ,, Direct U.S. cable ｜ 0·340 × 10<sup>−16</sup> ,,
 
 訳注：行の名は順に、空気を通る炭酸（二酸化炭素）、水素・銅・鉄・空気・地下の地層・木を通る熱、水を通る食塩、スエズ–アデン・アデン–ボンベイ・ペルシア湾・大西洋・フランス大西洋・合衆国直通の各電線を通る電気である。「,,」は上の行と同じ語を示す印。表は罫で囲まれ、名と数のあいだは点線でつなぐ。
 
@@ -1968,17 +1985,25 @@ No. 2 の式は
 
 **拡散（長期）。表 B**
 
-> 物質 ｜ 拡散が始まってから、<i>b</i>=20 キロメートル、すなわち実際の目盛りの 1,000,000 倍の目盛りで曲線の表す状態に達するまでの、年で表した時間
-> Carbonic acid through air[注42] ｜ 220,000 years.
-> Heat through hydrogen ｜ 28,000 ,,
-> ,, ,, copper ｜ 29,000 ,,
-> ,, ,, iron ｜ 174,000 ,,
-> ,, ,, air ｜ 198,000 ,,
-> ,, ,, underground strata[注43] ｜ 317,000 ,,
-> ,, ,, wood ｜ 24,700,000 ,,
-> Common salt through water[注44] ｜ 2,760,000,000 ,,
+物質 ｜ 拡散が始まってから、<i>b</i>=20 キロメートル、すなわち実際の目盛りの 1,000,000 倍の目盛りで曲線の表す状態に達するまでの、年で表した時間
 
-訳注：Secular は「長期の」と訳した（「永年の」とも訳せる）。表 B の目盛りは表 A の 1,000,000 倍なので、時間は表 A の 10<sup>12</sup> 倍になる（1 年を約 3·156 × 10<sup>7</sup> 秒として、炭酸 6·97 秒は約 221,000 年、食塩 87150 秒は約 2,760,000,000 年で、誌面と合う）。地下の地層の行は誌面のとおり 317,000 年。計算では、表 A の 100·0 秒から約 3,170,000 年になり、桁が一つ違う。木の行は誌面のとおり 24,700,000 年。計算では、表 A の 770 秒から約 24,400,000 年になる。表の注 1–3 は表のすぐ下に組まれている（注10-d〜f）。
+Carbonic acid through air[注42] ｜ 220,000 years.
+
+Heat through hydrogen ｜ 28,000 ,,
+
+,, ,, copper ｜ 29,000 ,,
+
+,, ,, iron ｜ 174,000 ,,
+
+,, ,, air ｜ 198,000 ,,
+
+,, ,, underground strata[注43] ｜ 317,000 ,,
+
+,, ,, wood ｜ 24,700,000 ,,
+
+Common salt through water[注44] ｜ 2,760,000,000 ,,
+
+訳注：Secular は「長期の」と訳した（「永年の」とも訳せる）。表 B の目盛りは表 A の 1,000,000 倍なので、時間は表 A の 10<sup>12</sup> 倍になる（1 年を約 3·156 × 10<sup>7</sup> 秒として、炭酸 6·97 秒は約 221,000 年、食塩 87150 秒は約 2,760,000,000 年で、誌面と合う）。地下の地層の行は誌面のとおり 317,000 年。計算では、表 A の 100·0 秒から約 3,170,000 年になり、桁が一つ違う。木の行は誌面のとおり 24,700,000 年。計算では、表 A の 770 秒から約 24,400,000 年になる。表の注 1–3 は表のすぐ下に組まれている（注42〜44）。
 
 ### ¶155　p.582
 
@@ -1994,13 +2019,19 @@ No. 2 の式は
 
 **表 C**
 
-> 電線の名 ｜ 拡散が始まってから、<i>b</i>=1000 海里、すなわち実際の目盛りの 92,615,000 倍の目盛りで曲線の表す状態に達するまでの、秒で表した時間
-> Suez-Aden ｜ 0·932 of a second.
-> Aden-Bombay ｜ 0·634 ,,
-> Persian Gulf ｜ 0·545 ,,
-> Atlantic ｜ 0·377 ,,
-> French Atlantic ｜ 0·339 ,,
-> Direct United States ｜ 0·292 ,,
+電線の名 ｜ 拡散が始まってから、<i>b</i>=1000 海里、すなわち実際の目盛りの 92,615,000 倍の目盛りで曲線の表す状態に達するまでの、秒で表した時間
+
+Suez-Aden ｜ 0·932 of a second.
+
+Aden-Bombay ｜ 0·634 ,,
+
+Persian Gulf ｜ 0·545 ,,
+
+Atlantic ｜ 0·377 ,,
+
+French Atlantic ｜ 0·339 ,,
+
+Direct United States ｜ 0·292 ,,
 
 訳注：電線の名は表 A と同じ（スエズ–アデン・アデン–ボンベイ・ペルシア湾・大西洋・フランス大西洋・合衆国直通）。
 
@@ -2161,148 +2192,289 @@ No. 2 の式は
 
 表 I. **固体の線膨張**[注45]
 
-> 名 ｜ 記した範囲での 1 摂氏度あたりの平均の膨張 ｜ 範囲[注46] ｜ 典拠
-> Silver ｜ ·00002120 ｜ 0° to 100° ｜ Muschenbröck.
-> ,, ｜ ,, 1910 ｜ 0° ,, 100 ｜ Kupffer.
-> ,, ｜ ,, 1943 ｜ 0° ,, 100° ｜ Matthiessen.
-> Thallium ｜ ,, 3021 ｜ 40° ｜ ⎫
-> Sulphur, Sicily ｜ ,, 6413 ｜ 40° ｜ ⎬ Fizeau.
-> Selenium, cast ｜ ,, 3680 ｜ 40° ｜ ⎪
-> Tellurium, ,, ｜ ,, 1675 ｜ 40° ｜ ⎭
-> Lead ｜ ,, 2799 ｜ 0° to 100° ｜ Matthiessen.
-> ,, ｜ ,, 2924 ｜ 40° ｜ Fizeau.
-> Iron ｜ ,, 1156 ｜ 0° to 100° ｜ Borda.
-> ,, ｜ ,, 1190 ｜ 0° ,, 100° ｜ Calvert, Johnson, and Lowe.
-> Steel, annealed ｜ ,, 1220 ｜ 0° ,, 100° ｜ Muschenbröck.
-> ,, French cast, tempered ｜ ,, 1322 ｜ 40° ｜ ⎫
-> ,, French cast, annealed ｜ ,, 1101 ｜ 40° ｜ ⎬ Fizeau.
-> ,, English cast, annealed ｜ ,, 1095 ｜ 40° ｜ ⎭
-> Steel, soft ｜ ,, 103 ｜ … ｜ ⎫ Calvert, Johnson,
-> Cast iron ｜ ,, 112 ｜ 0° to 100° ｜ ⎭ and Lowe.
-> Cobalt, red by H. compressed ｜ ,, 1236 ｜ 40° ｜ ⎫ Fizeau.
-> Nickel, red by H. compressed ｜ ,, 1279 ｜ 40° ｜ ⎭
-> [p.583]
-> Name ｜ Mean Expansion per degree. ｜ Range. ｜ Authority.
-> Copper ｜ ·0000178 ｜ … ｜ Borda.
-> ,, ｜ ,, 1866 ｜ 0° to 100° ｜ Matthiessen.
-> ,, native L. Superior. ｜ ,, 169 ｜ 40° ｜ ⎫
-> ,, commercial ｜ ,, 1678 ｜ 40° ｜ ⎪
-> Ruthenium, semi-fused ｜ ,, 0963 ｜ 40° ｜ ⎬ Fizeau.
-> Rhodium, semi-fused ｜ ,, 0850 ｜ 40° ｜ ⎭
-> Palladium ｜ ,, 1104 ｜ … ｜ Matthiessen.
-> ,, forged ｜ ,, 1176 ｜ 40° ｜ Fizeau.
-> Platinum ｜ ,, 0857 ｜ 0° to 100° ｜ Borda.
-> ,, ｜ ,, 0680 ｜ 0° ,, 100° ｜ Calvert, Johnson, and Lowe.
-> ,, ｜ ,, 0886 ｜ 0° ,, 100° ｜ Matthiessen.
-> Iridium ｜ ,, 0700 ｜ 40° ｜ ⎫ Fizeau.
-> Osmium, semi-fused. ｜ ,, 0657 ｜ 40° ｜ ⎭
-> Zinc ｜ ,, 2200 ｜ 0° to 100° ｜ Calvert, Johnson, and Lowe.
-> ,, ｜ ,, 2976 ｜ 0° ,, 100° ｜ Matthiessen.
-> ,, distilled ｜ ,, 2918 ｜ 40° ｜ Fizeau.
-> Cadmium ｜ ,, 332 ｜ 0° to 100° ｜ Calvert, Johnson. and Lowe.
-> ,, ｜ ,, 3159 ｜ 0° ,, 100° ｜ Matthiessen.
-> ,, distilled ｜ ,, 3069 ｜ 40° ｜ ⎫
-> Magnesium, cast ｜ ,, 2694 ｜ 40° ｜ ⎬ Fizeau.
-> Indium, cast ｜ ,, 4170 ｜ 40° ｜ ⎪
-> Arsenic, sublimed ｜ ,, 0559 ｜ 40° ｜ ⎭
-> Antimony ｜ ,, 0980 ｜ 0° to 100° ｜ Calvert, Johnson, and Lowe.
-> ,, ｜ ,, 1056 ｜ 0° to 100° ｜ Matthiessen.
-> ,, along axis (Crystal.) ｜ ,, 1692 ｜ 40° ｜ ⎫
-> ,, normal to axis (Crystal.) ｜ ,, 0882 ｜ 40° ｜ ⎬ Fizeau.
-> ,, mean value (Crystal.) ｜ ,, 1152 ｜ 40° ｜ ⎭
-> Bismuth ｜ ,, 133 ｜ 0° to 100° ｜ Calvert, Johnson, and Lowe.
-> ,, ｜ ,, 1316 ｜ 0° ,, 100° ｜ Matthiessen.
-> ,, along axis (Crystal.) ｜ ,, 1621 ｜ 40° ｜ ⎫
-> ,, normal to axis (Crystal.) ｜ ,, 1208 ｜ 40° ｜ ⎬ Fizeau.
-> ,, mean value (Crystal.) ｜ ,, 1346 ｜ 40° ｜ ⎭
-> Gold, annealed ｜ ,, 1460 ｜ 0° to 100° ｜ Muschenbröck.
-> ,, ,, ｜ ,, 138 ｜ 0° ,, 100° ｜ Calvert, Johnson, and Lowe.
-> ,, ,, ｜ ,, 1470 ｜ 0° ,, 100° ｜ Matthiessen.
-> ,, cast ｜ ,, 1443 ｜ 40° ｜ ⎫
-> Carbon, diamond ｜ ,, 00000 ｜ −38°·8 ｜ ⎪
-> ,, ,, ｜ ,, 00562 ｜ 0° ｜ ⎪
-> ,, ,, ｜ ,, 00852 ｜ 20° ｜ ⎪
-> ,, ,, ｜ ,, 01286 ｜ 50° ｜ ⎬ Fizeau.
-> ,, graphite ｜ ,, 0786 ｜ 40° ｜ ⎪
-> ,, gas carbon ｜ ,, 0540 ｜ 40° ｜ ⎪
-> ,, anthracite ｜ ,, 2078 ｜ 40° ｜ ⎭
-> Tin ｜ ,, 2840 ｜ 0° to 100° ｜ Muschenbröck.
-> ,, ｜ ,, 273 ｜ 0° ,, 100° ｜ Calvert, Johnson, and Lowe.
-> ,, ｜ ,, 2296 ｜ 0° ,, 100° ｜ Matthiessen.
-> Aluminium, commercial ｜ ,, 222 ｜ 0° ,, 100° ｜ Calvert, Johnson, and Lowe.
-> Fluor spar, CaF<sub>2</sub> ｜ ,, 19504 ｜ 0° ,, 100° ｜ Pfaff.
-> Silver iodide, AgI, cylinder, precipitated and compressed— ｜ ｜ ｜ ⎫
-> Lengthwise ｜ ,, 0166 ｜ 40° ｜ ⎪
-> Transversely ｜ ,, 0122 ｜ 40° ｜ ⎪
-> Mean value ｜ ,, 0137 ｜ 40° ｜ ⎬ Fizeau.
-> Mercuric iodide, HgI<sub>2</sub> ｜ ,, 2387 ｜ 40° ｜ ⎪
-> Lead iodide, PbI<sub>2</sub>. ｜ ,, 3359 ｜ 40° ｜ ⎪
-> Cadmium iodide, CdI<sub>2</sub> ｜ ,, 2916 ｜ 40° ｜ ⎭
-> Ice, H<sub>2</sub>O ｜ ·002941 ｜ … ｜ Heinrich.
-> Hæmatite, Fe<sub>2</sub>O<sub>3</sub>, along axis ｜ ·00000829 ｜ 40° ｜ ⎫ Fizeau.
-> Hæmatite, Fe<sub>2</sub>O<sub>3</sub>. normal to axis ｜ ,, 0836 ｜ 40° ｜ ⎭
-> Magnetic oxide of iron, Fe<sub>3</sub>O<sub>4</sub> ｜ ,, 09540 ｜ 0° to 100° ｜ Pfaff.
-> Name. ｜ Mean Expansion per degree. ｜ Range. ｜ Authority.
-> Copper oxide, CuO ｜ − ·000000095 ｜ 0° ｜ ⎫
-> ,, ,, ｜ ,, 000000 ｜ 4°·1 ｜ ⎪
-> ,, ,, ｜ + ·000000136 ｜ 10° ｜ ⎪
-> ,, ,, ｜ ,, 00597 ｜ 30° ｜ ⎪
-> ,, ,, ｜ ,, 01059 ｜ 50° ｜ ⎬ Fizeau.
-> Zinc oxide, ZnO, along axis ｜ ,, 0316 ｜ 40° ｜ ⎪
-> Zincite, normal to axis ｜ ,, 0539 ｜ 40° ｜ ⎪
-> Quartz, SiO<sub>2</sub>, along axis ｜ ,, 0781 ｜ 40° ｜ ⎪
-> Quartz. SiO<sub>2</sub>, normal to axis ｜ ,, 1419 ｜ 40° ｜ ⎭
-> Pyrite, FeS<sub>2</sub> ｜ ,, 10084 ｜ 0° to 100° ｜ ⎫
-> Galena, PbS ｜ ,, 18594 ｜ 0° ,, 100° ｜ ⎬ Pfaff.
-> Beryl, longit. axis ｜ ,, 017214 ｜ 0° ,, 100° ｜ ⎪
-> ,, horiz. axis ｜ − ·0000001316 ｜ 0° ,, 100° ｜ ⎭
-> Emerald, along axis. ｜ + ·00000106 ｜ 40° ｜ ⎫ Fizeau.
-> ,, normal to axis ｜ ,, 0137 ｜ 40° ｜ ⎭
-> Topaz, lesser horiz. axis ｜ ,, 08325 ｜ 0° to 100° ｜ ⎫
-> Topaz, greater horiz. axis ｜ ,, 08362 ｜ 0° ,, 100° ｜ ⎪
-> Topaz. vertical horiz. axis ｜ ,, 04723 ｜ 0° ,, 100° ｜ ⎬ Pfaff.
-> Tourmaline, longit. axis ｜ ,, 09369 ｜ 0° ,, 100° ｜ ⎪
-> Tourmaline, horiz. axis ｜ ,, 077321 ｜ 0° ,, 100° ｜ ⎪
-> Garnet ｜ ,, 08478 ｜ 0° ,, 100° ｜ ⎭
-> Glass tube ｜ ,, 083333 ｜ 0° ,, 100° ｜ Smeaton.
-> ,, ,, ｜ ,, 08280 ｜ 0° ,, 100° ｜ Deluc.
-> ,, rod ｜ ,, 086130 ｜ 0° ,, 100° ｜ ⎫
-> ,, ｜ ,, 091827 ｜ 100° ,, 200° ｜ ⎬ Dulong and Petit.
-> ,, ｜ ,, 101114 ｜ 200° ,, 300° ｜ ⎭
-> ,, plate ｜ ,, 0890890 ｜ 0° ,, 100° ｜ ⎫
-> ,, ,, crown ｜ ,, 087572 ｜ 0° ,, 100° ｜ ⎬ Lavoisier and Laplace.
-> ,, ,, ,, ｜ ,, 089760 ｜ 0° ,, 100° ｜ ⎪
-> ,, ,, ,, ｜ ,, 091751 ｜ 0° ,, 100° ｜ ⎭
-> ,, white French ｜ ,, 08510 ｜ 0° ,, 100° ｜ …
-> ,, tube ｜ ,, 09498 ｜ … ｜ Hagen.
-> ,, soft Thuringian ｜ ,, 1195 ｜ … ｜ Weinhold.
-> Wedgewood ware ｜ ,, 08813 ｜ 16°·6 to 100° ｜ ⎫ Daniell.
-> ,, ,, ｜ ,, 08983 ｜ 16°·6 ,, 350° ｜ ⎭
-> Bayeux porcelain ｜ ,, 165 ｜ 1000° ,, 1400° ｜ Deville and Troost.
-> Platiniridium, one-tenth iridium ｜ ,, 0884 ｜ 40° ｜ Fizeau.
-> Lead and tin, solder—2 lead, 1 tin ｜ ,, 2508 ｜ 0° to 100° ｜ Smeaton.
-> Lead and antimony ｜ ,, 2033 ｜ 16°·6 ,, 100° ｜ ⎫ Daniell.
-> Type metal ｜ ,, 1952 ｜ 16°·6 ,, 264° ｜ ⎭
-> Zinc and tin—8 zinc, 1 tin ｜ ,, 2692 ｜ 0° ,, 100° ｜ ⎫
-> Copper and tin—8 copper, 1 tin ｜ ,, 1817 ｜ 0° ,, 100° ｜ ⎬ Smeaton.
-> Speculum metal ｜ ,, 1933 ｜ 0° ,, 100° ｜ ⎭
-> Bronze, ¼ tin ｜ ,, 1844 ｜ 16°·6 to 100° ｜ ⎫
-> ,, ,, ｜ ,, 2116 ｜ 16°·6 ,, 350° ｜ ⎬ Daniell.
-> ,, ,, ｜ ,, 1737 ｜ 16°·6 ,, 957° ｜ ⎭
-> Brass, cast ｜ ,, 1875 ｜ 0° ,, 100° ｜ ⎫ Smeaton.
-> ,, wire ｜ ,, 1930 ｜ 0° ,, 100° ｜ ⎭
-> ,, ｜ ,, 1783 ｜ 0° ,, 100° ｜ Borda.
-> ,, English ｜ ,, 1893 ｜ 0° ,, 100° ｜ ⎫ Roy.
-> ,, ,, ｜ ,, 1895 ｜ 0° ,, 100° ｜ ⎭
-> ,, ｜ ,, 1859 ｜ 40° ｜ ⎫ Fizeau.
-> Pewter ｜ ,, 2283 ｜ … ｜ ⎭
-> ,, ｜ ,, 2033 ｜ 16°·6 to 100° ｜ ⎫ Daniell
-> ,, ｜ ,, 1994 ｜ 16°·6 ,, 206° ｜ ⎭
-> Paraffin, Rangoon ｜ ·00027854 ｜ 40° ｜ ⎫ Fizeau.
-> Soft coal, Charleroi ｜ ·00002782 ｜ 40° ｜ ⎭
-> Ebonite ｜ ,, 770 ｜ 16°·7 to 25°·3 ｜ ⎫ Kohlrausch.
-> ,, ｜ ,, 842 ｜ 25°·3 ,, 35°·4 ｜ ⎭
-> Deal wood ｜ Equal to Glass. ｜ … ｜ Roy.
+名 ｜ 記した範囲での 1 摂氏度あたりの平均の膨張 ｜ 範囲[注46] ｜ 典拠
+
+Silver ｜ ·00002120 ｜ 0° to 100° ｜ Muschenbröck.
+
+,, ｜ ,, 1910 ｜ 0° ,, 100 ｜ Kupffer.
+
+,, ｜ ,, 1943 ｜ 0° ,, 100° ｜ Matthiessen.
+
+Thallium ｜ ,, 3021 ｜ 40° ｜ ⎫
+
+Sulphur, Sicily ｜ ,, 6413 ｜ 40° ｜ ⎬ Fizeau.
+
+Selenium, cast ｜ ,, 3680 ｜ 40° ｜ ⎪
+
+Tellurium, ,, ｜ ,, 1675 ｜ 40° ｜ ⎭
+
+Lead ｜ ,, 2799 ｜ 0° to 100° ｜ Matthiessen.
+
+,, ｜ ,, 2924 ｜ 40° ｜ Fizeau.
+
+Iron ｜ ,, 1156 ｜ 0° to 100° ｜ Borda.
+
+,, ｜ ,, 1190 ｜ 0° ,, 100° ｜ Calvert, Johnson, and Lowe.
+
+Steel, annealed ｜ ,, 1220 ｜ 0° ,, 100° ｜ Muschenbröck.
+
+,, French cast, tempered ｜ ,, 1322 ｜ 40° ｜ ⎫
+
+,, French cast, annealed ｜ ,, 1101 ｜ 40° ｜ ⎬ Fizeau.
+
+,, English cast, annealed ｜ ,, 1095 ｜ 40° ｜ ⎭
+
+Steel, soft ｜ ,, 103 ｜ … ｜ ⎫ Calvert, Johnson,
+
+Cast iron ｜ ,, 112 ｜ 0° to 100° ｜ ⎭ and Lowe.
+
+Cobalt, red by H. compressed ｜ ,, 1236 ｜ 40° ｜ ⎫ Fizeau.
+
+Nickel, red by H. compressed ｜ ,, 1279 ｜ 40° ｜ ⎭
+
+[p.583]
+
+Name ｜ Mean Expansion per degree. ｜ Range. ｜ Authority.
+
+Copper ｜ ·0000178 ｜ … ｜ Borda.
+
+,, ｜ ,, 1866 ｜ 0° to 100° ｜ Matthiessen.
+
+,, native L. Superior. ｜ ,, 169 ｜ 40° ｜ ⎫
+
+,, commercial ｜ ,, 1678 ｜ 40° ｜ ⎪
+
+Ruthenium, semi-fused ｜ ,, 0963 ｜ 40° ｜ ⎬ Fizeau.
+
+Rhodium, semi-fused ｜ ,, 0850 ｜ 40° ｜ ⎭
+
+Palladium ｜ ,, 1104 ｜ … ｜ Matthiessen.
+
+,, forged ｜ ,, 1176 ｜ 40° ｜ Fizeau.
+
+Platinum ｜ ,, 0857 ｜ 0° to 100° ｜ Borda.
+
+,, ｜ ,, 0680 ｜ 0° ,, 100° ｜ Calvert, Johnson, and Lowe.
+
+,, ｜ ,, 0886 ｜ 0° ,, 100° ｜ Matthiessen.
+
+Iridium ｜ ,, 0700 ｜ 40° ｜ ⎫ Fizeau.
+
+Osmium, semi-fused. ｜ ,, 0657 ｜ 40° ｜ ⎭
+
+Zinc ｜ ,, 2200 ｜ 0° to 100° ｜ Calvert, Johnson, and Lowe.
+
+,, ｜ ,, 2976 ｜ 0° ,, 100° ｜ Matthiessen.
+
+,, distilled ｜ ,, 2918 ｜ 40° ｜ Fizeau.
+
+Cadmium ｜ ,, 332 ｜ 0° to 100° ｜ Calvert, Johnson. and Lowe.
+
+,, ｜ ,, 3159 ｜ 0° ,, 100° ｜ Matthiessen.
+
+,, distilled ｜ ,, 3069 ｜ 40° ｜ ⎫
+
+Magnesium, cast ｜ ,, 2694 ｜ 40° ｜ ⎬ Fizeau.
+
+Indium, cast ｜ ,, 4170 ｜ 40° ｜ ⎪
+
+Arsenic, sublimed ｜ ,, 0559 ｜ 40° ｜ ⎭
+
+Antimony ｜ ,, 0980 ｜ 0° to 100° ｜ Calvert, Johnson, and Lowe.
+
+,, ｜ ,, 1056 ｜ 0° to 100° ｜ Matthiessen.
+
+,, along axis (Crystal.) ｜ ,, 1692 ｜ 40° ｜ ⎫
+
+,, normal to axis (Crystal.) ｜ ,, 0882 ｜ 40° ｜ ⎬ Fizeau.
+
+,, mean value (Crystal.) ｜ ,, 1152 ｜ 40° ｜ ⎭
+
+Bismuth ｜ ,, 133 ｜ 0° to 100° ｜ Calvert, Johnson, and Lowe.
+
+,, ｜ ,, 1316 ｜ 0° ,, 100° ｜ Matthiessen.
+
+,, along axis (Crystal.) ｜ ,, 1621 ｜ 40° ｜ ⎫
+
+,, normal to axis (Crystal.) ｜ ,, 1208 ｜ 40° ｜ ⎬ Fizeau.
+
+,, mean value (Crystal.) ｜ ,, 1346 ｜ 40° ｜ ⎭
+
+Gold, annealed ｜ ,, 1460 ｜ 0° to 100° ｜ Muschenbröck.
+
+,, ,, ｜ ,, 138 ｜ 0° ,, 100° ｜ Calvert, Johnson, and Lowe.
+
+,, ,, ｜ ,, 1470 ｜ 0° ,, 100° ｜ Matthiessen.
+
+,, cast ｜ ,, 1443 ｜ 40° ｜ ⎫
+
+Carbon, diamond ｜ ,, 00000 ｜ −38°·8 ｜ ⎪
+
+,, ,, ｜ ,, 00562 ｜ 0° ｜ ⎪
+
+,, ,, ｜ ,, 00852 ｜ 20° ｜ ⎪
+
+,, ,, ｜ ,, 01286 ｜ 50° ｜ ⎬ Fizeau.
+
+,, graphite ｜ ,, 0786 ｜ 40° ｜ ⎪
+
+,, gas carbon ｜ ,, 0540 ｜ 40° ｜ ⎪
+
+,, anthracite ｜ ,, 2078 ｜ 40° ｜ ⎭
+
+Tin ｜ ,, 2840 ｜ 0° to 100° ｜ Muschenbröck.
+
+,, ｜ ,, 273 ｜ 0° ,, 100° ｜ Calvert, Johnson, and Lowe.
+
+,, ｜ ,, 2296 ｜ 0° ,, 100° ｜ Matthiessen.
+
+Aluminium, commercial ｜ ,, 222 ｜ 0° ,, 100° ｜ Calvert, Johnson, and Lowe.
+
+Fluor spar, CaF<sub>2</sub> ｜ ,, 19504 ｜ 0° ,, 100° ｜ Pfaff.
+
+Silver iodide, AgI, cylinder, precipitated and compressed— ｜ ｜ ｜ ⎫
+
+Lengthwise ｜ ,, 0166 ｜ 40° ｜ ⎪
+
+Transversely ｜ ,, 0122 ｜ 40° ｜ ⎪
+
+Mean value ｜ ,, 0137 ｜ 40° ｜ ⎬ Fizeau.
+
+Mercuric iodide, HgI<sub>2</sub> ｜ ,, 2387 ｜ 40° ｜ ⎪
+
+Lead iodide, PbI<sub>2</sub>. ｜ ,, 3359 ｜ 40° ｜ ⎪
+
+Cadmium iodide, CdI<sub>2</sub> ｜ ,, 2916 ｜ 40° ｜ ⎭
+
+Ice, H<sub>2</sub>O ｜ ·002941 ｜ … ｜ Heinrich.
+
+Hæmatite, Fe<sub>2</sub>O<sub>3</sub>, along axis ｜ ·00000829 ｜ 40° ｜ ⎫ Fizeau.
+
+Hæmatite, Fe<sub>2</sub>O<sub>3</sub>. normal to axis ｜ ,, 0836 ｜ 40° ｜ ⎭
+
+Magnetic oxide of iron, Fe<sub>3</sub>O<sub>4</sub> ｜ ,, 09540 ｜ 0° to 100° ｜ Pfaff.
+
+Name. ｜ Mean Expansion per degree. ｜ Range. ｜ Authority.
+
+Copper oxide, CuO ｜ − ·000000095 ｜ 0° ｜ ⎫
+
+,, ,, ｜ ,, 000000 ｜ 4°·1 ｜ ⎪
+
+,, ,, ｜ + ·000000136 ｜ 10° ｜ ⎪
+
+,, ,, ｜ ,, 00597 ｜ 30° ｜ ⎪
+
+,, ,, ｜ ,, 01059 ｜ 50° ｜ ⎬ Fizeau.
+
+Zinc oxide, ZnO, along axis ｜ ,, 0316 ｜ 40° ｜ ⎪
+
+Zincite, normal to axis ｜ ,, 0539 ｜ 40° ｜ ⎪
+
+Quartz, SiO<sub>2</sub>, along axis ｜ ,, 0781 ｜ 40° ｜ ⎪
+
+Quartz. SiO<sub>2</sub>, normal to axis ｜ ,, 1419 ｜ 40° ｜ ⎭
+
+Pyrite, FeS<sub>2</sub> ｜ ,, 10084 ｜ 0° to 100° ｜ ⎫
+
+Galena, PbS ｜ ,, 18594 ｜ 0° ,, 100° ｜ ⎬ Pfaff.
+
+Beryl, longit. axis ｜ ,, 017214 ｜ 0° ,, 100° ｜ ⎪
+
+,, horiz. axis ｜ − ·0000001316 ｜ 0° ,, 100° ｜ ⎭
+
+Emerald, along axis. ｜ + ·00000106 ｜ 40° ｜ ⎫ Fizeau.
+
+,, normal to axis ｜ ,, 0137 ｜ 40° ｜ ⎭
+
+Topaz, lesser horiz. axis ｜ ,, 08325 ｜ 0° to 100° ｜ ⎫
+
+Topaz, greater horiz. axis ｜ ,, 08362 ｜ 0° ,, 100° ｜ ⎪
+
+Topaz. vertical horiz. axis ｜ ,, 04723 ｜ 0° ,, 100° ｜ ⎬ Pfaff.
+
+Tourmaline, longit. axis ｜ ,, 09369 ｜ 0° ,, 100° ｜ ⎪
+
+Tourmaline, horiz. axis ｜ ,, 077321 ｜ 0° ,, 100° ｜ ⎪
+
+Garnet ｜ ,, 08478 ｜ 0° ,, 100° ｜ ⎭
+
+Glass tube ｜ ,, 083333 ｜ 0° ,, 100° ｜ Smeaton.
+
+,, ,, ｜ ,, 08280 ｜ 0° ,, 100° ｜ Deluc.
+
+,, rod ｜ ,, 086130 ｜ 0° ,, 100° ｜ ⎫
+
+,, ｜ ,, 091827 ｜ 100° ,, 200° ｜ ⎬ Dulong and Petit.
+
+,, ｜ ,, 101114 ｜ 200° ,, 300° ｜ ⎭
+
+,, plate ｜ ,, 0890890 ｜ 0° ,, 100° ｜ ⎫
+
+,, ,, crown ｜ ,, 087572 ｜ 0° ,, 100° ｜ ⎬ Lavoisier and Laplace.
+
+,, ,, ,, ｜ ,, 089760 ｜ 0° ,, 100° ｜ ⎪
+
+,, ,, ,, ｜ ,, 091751 ｜ 0° ,, 100° ｜ ⎭
+
+,, white French ｜ ,, 08510 ｜ 0° ,, 100° ｜ …
+
+,, tube ｜ ,, 09498 ｜ … ｜ Hagen.
+
+,, soft Thuringian ｜ ,, 1195 ｜ … ｜ Weinhold.
+
+Wedgewood ware ｜ ,, 08813 ｜ 16°·6 to 100° ｜ ⎫ Daniell.
+
+,, ,, ｜ ,, 08983 ｜ 16°·6 ,, 350° ｜ ⎭
+
+Bayeux porcelain ｜ ,, 165 ｜ 1000° ,, 1400° ｜ Deville and Troost.
+
+Platiniridium, one-tenth iridium ｜ ,, 0884 ｜ 40° ｜ Fizeau.
+
+Lead and tin, solder—2 lead, 1 tin ｜ ,, 2508 ｜ 0° to 100° ｜ Smeaton.
+
+Lead and antimony ｜ ,, 2033 ｜ 16°·6 ,, 100° ｜ ⎫ Daniell.
+
+Type metal ｜ ,, 1952 ｜ 16°·6 ,, 264° ｜ ⎭
+
+Zinc and tin—8 zinc, 1 tin ｜ ,, 2692 ｜ 0° ,, 100° ｜ ⎫
+
+Copper and tin—8 copper, 1 tin ｜ ,, 1817 ｜ 0° ,, 100° ｜ ⎬ Smeaton.
+
+Speculum metal ｜ ,, 1933 ｜ 0° ,, 100° ｜ ⎭
+
+Bronze, ¼ tin ｜ ,, 1844 ｜ 16°·6 to 100° ｜ ⎫
+
+,, ,, ｜ ,, 2116 ｜ 16°·6 ,, 350° ｜ ⎬ Daniell.
+
+,, ,, ｜ ,, 1737 ｜ 16°·6 ,, 957° ｜ ⎭
+
+Brass, cast ｜ ,, 1875 ｜ 0° ,, 100° ｜ ⎫ Smeaton.
+
+,, wire ｜ ,, 1930 ｜ 0° ,, 100° ｜ ⎭
+
+,, ｜ ,, 1783 ｜ 0° ,, 100° ｜ Borda.
+
+,, English ｜ ,, 1893 ｜ 0° ,, 100° ｜ ⎫ Roy.
+
+,, ,, ｜ ,, 1895 ｜ 0° ,, 100° ｜ ⎭
+
+,, ｜ ,, 1859 ｜ 40° ｜ ⎫ Fizeau.
+
+Pewter ｜ ,, 2283 ｜ … ｜ ⎭
+
+,, ｜ ,, 2033 ｜ 16°·6 to 100° ｜ ⎫ Daniell
+
+,, ｜ ,, 1994 ｜ 16°·6 ,, 206° ｜ ⎭
+
+Paraffin, Rangoon ｜ ·00027854 ｜ 40° ｜ ⎫ Fizeau.
+
+Soft coal, Charleroi ｜ ·00002782 ｜ 40° ｜ ⎭
+
+Ebonite ｜ ,, 770 ｜ 16°·7 to 25°·3 ｜ ⎫ Kohlrausch.
+
+,, ｜ ,, 842 ｜ 25°·3 ,, 35°·4 ｜ ⎭
+
+Deal wood ｜ Equal to Glass. ｜ … ｜ Roy.
 
 訳注：行の名は順に、銀、タリウム、硫黄（シチリア産）、セレン（鋳たもの）、テルル（同）、鉛、鉄、鋼（焼きなましたもの）、同（フランスの鋳鋼・焼き入れしたもの）、同（フランスの鋳鋼・焼きなましたもの）、同（イギリスの鋳鋼・焼きなましたもの）、鋼（軟らかいもの）、鋳鉄、水素で還元して圧縮したコバルト、同じくニッケルである。「red by H.」は「reduced by hydrogen」の略と読める。「,,」は上の行と同じことを示す印で、数の列では先頭の「·0000」を、範囲の列では「to」を受ける（たとえば「,, 1910」は ·00001910）。典拠の列の ⎫⎬⎭ は、誌面で波括弧が複数の行をまとめて一つの典拠に掛けていることを示す。銀の二行めの範囲「100」に ° が無いのは誌面のとおり。Muschenbröck は誌面のとおり（ふつうの綴りは Musschenbroek）。鋼（軟らかいもの）の範囲は誌面で「…」（記載なし）。鋼（軟らかいもの）と鋳鉄の数「103」「112」など、Calvert, Johnson, and Lowe の行には桁が三つのものがあり（カドミウム 332、ビスマス 133、金 138、錫 273、アルミニウム 222）、ほかの行の四桁と違うが、誌面のとおりに置いた。表は p.583 の左段に続き、そこで見出しの行がもう一度組まれている（「Mean Expansion per degree.」と短い）。p.583 の行の名は順に、銅（スペリオル湖の自然銅・市販のもの）、ルテニウム・ロジウム（半ば溶かしたもの）、パラジウム（鍛えたもの）、白金、イリジウム、オスミウム、亜鉛（蒸留したもの）、カドミウム、マグネシウム・インジウム（鋳たもの）、ヒ素（昇華させたもの）、アンチモン・ビスマス（結晶の軸に沿って・軸に垂直に・平均）、金（焼きなましたもの・鋳たもの）、炭素（ダイヤモンド・黒鉛・ガス炭素・無煙炭）、錫、アルミニウム（市販のもの）、蛍石、ヨウ化銀（沈殿させて圧縮した円柱。長さの向き・横の向き・平均）、ヨウ化水銀、ヨウ化鉛、ヨウ化カドミウム、氷、赤鉄鉱（軸に沿って・軸に垂直に）、磁鉄鉱である。「(Crystal.)」は誌面で縦に組まれた「Crystal.」の字が三行を波括弧でまとめているのを、各行に添えて置いた。カドミウムの行の典拠「Calvert, Johnson. and Lowe.」のコンマが点になっているのは誌面のとおり。ダイヤモンドの一行めの範囲は誌面で潰れていて「−38°·8」と読んだ。赤鉄鉱の二行めの「Fe<sub>2</sub>O<sub>3</sub>.」の点も誌面のとおり。氷の値「·002941」は桁がほかと違うが、誌面のとおり。表は p.583 の右段にも続き、そこでも見出しの行が組まれ、木材（Deal wood）の行で終わる。右段の行の名は順に、酸化銅、酸化亜鉛（軸に沿って）・紅亜鉛鉱（軸に垂直に）、石英（軸に沿って・軸に垂直に）、黄鉄鉱、方鉛鉱、緑柱石（縦の軸・横の軸）、エメラルド（軸に沿って・軸に垂直に）、黄玉（小さいほうの横の軸・大きいほうの横の軸・縦の横の軸）、電気石（縦の軸・横の軸）、柘榴石、ガラス（管・棒・板・クラウン・フランスの白・管・チューリンゲンの軟らかいもの）、ウェッジウッドの焼き物、バイユーの磁器、白金イリジウム（イリジウム一割）、鉛と錫のはんだ（鉛 2・錫 1）、鉛とアンチモン、活字の合金、亜鉛と錫（亜鉛 8・錫 1）、銅と錫（銅 8・錫 1）、鏡の合金、青銅（錫 ¼）、真鍮（鋳たもの・針金・イギリス）、白目（しろめ）、パラフィン（ラングーン産）、軟らかい石炭（シャルルロワ産）、エボナイト、モミ・マツの板材（Deal wood）である。最後の行の数の列「Equal to Glass.」は「ガラスに等しい」。酸化銅と緑柱石とエメラルドの行の値の前の − と + は誌面のとおりで、負の膨張（縮み）を含む。「Topaz. vertical horiz. axis」「Quartz. SiO<sub>2</sub>」の点、「Wedgewood」の綴り（ふつうは Wedgwood）は誌面のとおり。Pewter の一行めの範囲は誌面で「…」。白いフランスのガラスの典拠は誌面で「…」。白目の二・三行めの典拠「Daniell」に点が無いのは誌面のとおり。Weinhold は誌面で「Weinhold」と読めるが n が潰れている。
 
@@ -2832,7 +3004,7 @@ No. 2 の式は
 
 <sup>1</sup> 15° から 80° まで。<sup>2</sup> 80° から 131°·8 まで。<sup>3</sup> 13° から 90° まで。<sup>4</sup> 90° から 118° まで。<sup>5</sup> 0° から 100° まで。<sup>6</sup> 100° から 175°·3 まで。<sup>7</sup> この液体では、<i>t</i> を、その凝固点である 20°.09 から数える。<sup>8</sup> 20°·09 から 100°·16 まで。<sup>9</sup> 100°·16 から 132°·6 まで。
 
-訳注：表の下の 1〜9 の注は、誌面では表のすぐ下に二行で組まれた表の注で、ここでは表の段の終わりに置いた。番号 4・12・16・23 の液体は、係数を温度の範囲ごとに二組持ち、係数 <i>a</i> の欄で中括弧で二行をまとめる。見出し「Value of Coeff. <i>a</i>.」のあとに小さな点のような印があるが、注の印と対応するものが無く、汚れとも見える。番号 13 の沸点「59 ·5」は誌面のとおりで、度の記号が落ちている。番号 15 の係数 <i>c</i>「0·000 017 923 6」、注 7 の「20°.09」（ほかの所は「20°·09」）、注 4 の「118°」の度の記号が欠けて見えることは誌面のとおり。注 6 の番号は、誌面では活字が欠けて「°」のように見える。「mms.」は圧力の単位の行で、誌面では「Observed Pressure of Boiling Point.」の欄の頭にある（誌面のとおり。値は 0·75 ほどの数で、ミリメートルでなくメートルで書いた数に見える）。物質名は今の呼び方に寄せて訳し、「Oxide of ethyl」は字のとおり「エチルの酸化物」とした。「Bichloride of tin」（SnCl<sub>2</sub>）・「Terchloride of silicon」（SiCl<sub>3</sub>）なども、名と式は誌面のとおり置き、訳は字のとおり「二塩化スズ」「三塩化ケイ素」とした。
+訳注：表の下の 1〜9 の注は、誌面では表のすぐ下に二行で組まれた表の注で、ここでは表の段の終わりに置いた。番号 4・12・16・23 の液体は、係数を温度の範囲ごとに二組持ち、係数 <i>a</i> の欄で中括弧で二行をまとめる。見出し「Value of Coeff. <i>a</i>.」のあとに小さな点のような印があるが、注の印と対応するものが無く、汚れとも見える。番号 13 の沸点「59 ·5」は誌面のとおりで、度の記号が落ちている。番号 15 の係数 <i>c</i>「0·000 017 923 6」、注 7 の「20°.09」（ほかの所は「20°·09」）、注 4 の「118°」の度の記号が欠けて見えることは誌面のとおり。注 6 の番号は、誌面では活字が欠けて「°」のように見える。「mms.」は圧力の単位の行で、誌面では「Observed Pressure of Boiling Point.」の欄の頭にある（誌面のとおり。値は 0·75 ほどの数で、ミリメートルでなくメートルで書いた数に見える）。物質名は今の呼び方に寄せて訳し、「Oxide of ethyl」は字のとおり「エチルの酸化物」とした。「Bichloride of tin」（SnCl<sub>2</sub>）・「Terchloride of silicon」（SiCl<sub>3</sub>）なども、名と式は誌面のとおり置き、訳は字のとおり「二塩化スズ」「三塩化ケイ素」とした。「Oxide of ethyl」は今の名でジエチルエーテルに当たる。番号 18・20・21 は、沸点（115°·4・59°·0・153°·4）から、今の名で四塩化スズ（SnCl<sub>4</sub>）・四塩化ケイ素（SiCl<sub>4</sub>）・四臭化ケイ素（SiBr<sub>4</sub>）に当たり、誌面の式は当時の書き方による。
 
 ### ¶161　p.585
 
@@ -3714,7 +3886,7 @@ No. 2 の式は
 
 塩化ナトリウム、,, ,, ｜ ·000 009 72
 
-硝酸ナトリウム、,, , ｜ ·000 006 94 ｜ シューマイスター（T. Schuhmeister）、*Wiener Sitzungsberichte*（『ウィーン会議報告』）、1879 年 4 月 3 日。
+硝酸ナトリウム、,, , ｜ ·000 006 94 ｜ シューマイスター（T. Schuhmeister）、*Wiener Sitzungsberichte*（『ウィーン〔帝国科学アカデミー〕会議報告』）、1879 年 4 月 3 日。
 
 炭酸ナトリウム、,, ,, ｜ ·000 004 63
 
@@ -3756,7 +3928,7 @@ No. 2 の式は
 
 一酸化炭素と水素 ｜ 0·642 2
 
-訳注：表 IX の続きで、中央に「*Material Diffusivities.*」の見出しが立つ。数の単位は表に書かれていない。典拠の中括弧は次のとおり：マッハはカラメルから塩酸までの六行、シューマイスターは塩化カリウムから硫酸マグネシウムまでの二十一行、ロシュミットは炭酸と空気から一酸化炭素と水素までの十行をまとめる。ここでは典拠を誌面で印字された行の辺りに置いた。塩の行の「,, ,,」は、一行目の「10 % solution」と「through water」を受ける上と同じの印で、行の終わりの「...」は点線である。誌面のとおり置いた（「Sodium nitrate」の行は二つめの印が「,」一つに見え、「Sodium bromide.」「Sodium sulphate.」はコンマでなくピリオド）。食塩の行の値の終わりの小さな「1」は脚注の印で、[注48] とした。「Imperial Academy of Sciences of Vienna」はウィーン帝国科学アカデミーとした。「marsh gas」は字のとおり「沼気」とした（メタンとも訳せる）。「Carbonic acid」「Sulphurous acid」は字に寄せて「炭酸」「亜硫酸」とした。
+訳注：表 IX の続きで、中央に「*Material Diffusivities.*」の見出しが立つ。数の単位は表に書かれていない。典拠の中括弧は次のとおり：マッハはカラメルから塩酸までの六行、シューマイスターは塩化カリウムから硫酸マグネシウムまでの二十一行、ロシュミットは炭酸と空気から一酸化炭素と水素までの十行をまとめる。ここでは典拠を誌面で印字された行の辺りに置いた。塩の行の「,, ,,」は、一行目の「10 % solution」と「through water」を受ける上と同じの印で、行の終わりの「...」は点線である。誌面のとおり置いた（「Sodium nitrate」の行は二つめの印が「,」一つに見え、「Sodium bromide.」「Sodium sulphate.」はコンマでなくピリオド）。食塩の行の値の終わりの小さな「1」は脚注の印で、[注48] とした。「Imperial Academy of Sciences of Vienna」はウィーン帝国科学アカデミーとした。「marsh gas」は字のとおり「沼気」とした（メタンとも訳せる）。「Carbonic acid」「Sulphurous acid」は字に寄せて「炭酸」「亜硫酸」とした。シューマイスターの頭文字「T.」は誌面のとおり。同アカデミーの記録では J. Schuhmeister である。
 
 ### ¶168　p.586
 
@@ -3796,7 +3968,7 @@ No. 2 の式は
 
 <sup>1</sup> オーム、すなわち英国協会（British Association）の抵抗の単位は、電磁 C.G.S. 単位の 10<sup>7</sup> に等しい。<sup>2</sup> 1 マイクロファラドは、ファラド、すなわち英国協会の静電容量の単位の百万分の一であり、電磁 C.G.S. 単位の容量の 10<sup>−15</sup> に等しい。
 
-訳注：表 IX の続きで、中央に「*Electric Diffusivities.*」の見出しが立つ。見出しの欄の名は縦に組まれている。1・2 の注は、誌面では表の右の端の欄に縦に組まれた表の注で、ここでは表の段の終わりに置いた。「Direct Uuited States Cable」は誌面のとおり（「United」の誤植）。ペルシャ湾のケーブルの「1·88×10<sup>−21</sup>」は、指数の字が欠けて見える（ほかの行に合わせて −21 と読んだ）。ケーブルの名は地名をつないだ名で、訳は「スエズ―アデン」の形にした。フランス大西洋の静電容量「2·232×10<sup>−21</sup>」は誌面のとおり。計算では 0·4295 マイクロファラドを 1 海里（185200 センチメートル）で割って 2·319×10<sup>−21</sup> になり、拡散率「2·528×10<sup>16</sup>」もこの値から出る。
+訳注：表 IX の続きで、中央に「*Electric Diffusivities.*」の見出しが立つ。見出しの欄の名は縦に組まれている。1・2 の注は、誌面では表の右の端の欄に縦に組まれた表の注で、ここでは表の段の終わりに置いた。「Direct Uuited States Cable」は誌面のとおり（「United」の誤植）。ペルシャ湾のケーブルの「1·88×10<sup>−21</sup>」は、指数の字が欠けて見える（ほかの行に合わせて −21 と読んだ）。ケーブルの名は地名をつないだ名で、訳は「スエズ―アデン」の形にした。フランス大西洋の静電容量「2·232×10<sup>−21</sup>」は誌面のとおり。計算では 0·4295 マイクロファラドを 1 海里（185200 センチメートル）で割って 2·319×10<sup>−21</sup> になり、拡散率「2·528×10<sup>16</sup>」もこの値から出る。表の注 1 の「10<sup>7</sup>」は誌面のとおり。オームは電磁 C.G.S. 単位の 10<sup>9</sup> で、表の <i>k</i> もこれで計算すると合う（スエズ―アデンの行では、10·42 オームを 1 海里〔185200 センチメートル〕で割り、10<sup>9</sup> を掛けた値の逆数が ·0000178 になる）。
 
 ### ¶169　p.586
 
@@ -3900,7 +4072,7 @@ No. 2 の式は
 
 > This, for the case of the uniform motion of heat (<i>dv</i>/<i>dt</i> = 0), was first given by Lamé, to whom the generalized system of curvilinear coordinates for a point is due (“Mémoire sur les Lois de l’Équilibre des Fluides Ethérés,” *Journal de l’École Polytechnique*, vol. iii., cahier xxiii.). He deduced it from Fourier’s equation [(3) below] in terms of plane rectangular coordinates by a laborious transformation. Equation (2) was first given, proved as above, as the direct expression of Fourier’s fundamental law of conduction, by W. Thomson (*Cambridge Mathematical Journal*, Nov. 1843).
 
-これは、熱の一様な運動の場合（<i>dv</i>/<i>dt</i> = 0）について、ラメ（Lamé）が初めて与えたものである。点を表す一般化された曲線座標の系はラメによる（「エーテル流体の平衡の法則についての覚え書き」〔“Mémoire sur les Lois de l’Équilibre des Fluides Ethérés”〕、『エコール・ポリテクニーク紀要』〔*Journal de l’École Polytechnique*〕第 3 巻・第 23 分冊）。ラメはこれを、平面の直交座標で書いたフーリエの方程式（下の (3)）から、骨の折れる変換によって導いた。式 (2) は、上のように証明して、フーリエの伝導の基本法則を直接に表すものとして、W. トムソン（W. Thomson）が初めて与えた（『ケンブリッジ数学雑誌』〔*Cambridge Mathematical Journal*〕1843 年 11 月）。
+これは、熱の一様な運動の場合（<i>dv</i>/<i>dt</i> = 0）について、ラメ（Lamé）が初めて与えたものである。点を表す一般化された曲線座標の系はラメによる（「エーテル流体の平衡の法則についての覚え書き」〔“Mémoire sur les Lois de l’Équilibre des Fluides Ethérés”〕、『エコール・ポリテクニーク紀要』〔*Journal de l’École Polytechnique*〕第 3 巻・第 23 分冊）。ラメはこれを、平面による直交座標で書いたフーリエの方程式（下の (3)）から、骨の折れる変換によって導いた。式 (2) は、上のように証明して、フーリエの伝導の基本法則を直接に表すものとして、W. トムソン（W. Thomson）が初めて与えた（『ケンブリッジ数学雑誌』〔*Cambridge Mathematical Journal*〕1843 年 11 月）。
 
 訳注：「Ethérés」は誌面のとおり（É でなく E）。
 
@@ -3918,7 +4090,7 @@ No. 2 の式は
 >
 > <i>dv</i>/<i>dt</i> = (1/(<i>cr</i><sup>2</sup>)) {(<i>d</i>/<i>dr</i>)(<i>kr</i><sup>2</sup>(<i>dv</i>/<i>dr</i>)) + (1/sinθ)(<i>d</i>/<i>d</i>θ)(<i>k</i> sinθ(<i>dv</i>/<i>d</i>θ)) + (1/sin<sup>2</sup>θ)(<i>d</i>/<i>d</i>φ)(<i>k</i>(<i>dv</i>/<i>d</i>φ))} (4).
 
-平面の直交座標では λ = μ = ν = 1 であり、この場合に ξ, η, ζ の代わりに <i>x</i>, <i>y</i>, <i>z</i> と置けば、(2) は
+平面による直交座標では λ = μ = ν = 1 であり、この場合に ξ, η, ζ の代わりに <i>x</i>, <i>y</i>, <i>z</i> と置けば、(2) は
 
 <i>dv</i>/<i>dt</i> = (1/<i>c</i>) {(<i>d</i>/<i>dx</i>)(<i>k</i>(<i>dv</i>/<i>dx</i>)) + (<i>d</i>/<i>dy</i>)(<i>k</i>(<i>dv</i>/<i>dy</i>)) + (<i>d</i>/<i>dz</i>)(<i>k</i>(<i>dv</i>/<i>dz</i>))} (3)
 
@@ -4562,7 +4734,7 @@ XVII. 円柱座標で書いた熱の移動の方程式、上の (7) からは、
 
 を得る。熱の問題を完全に解くための、この方程式とその積分（ベッセル関数である <i>u</i><sub>0</sub> から <i>i</i> 回の微分で導けることは明らかである）の扱いは、たいへん興味深く、純粋な解析にとっても大いに教えられ、示唆に富む。<i>m</i> = 0, <i>i</i> = 0 の場合については、フーリエがその第 6 章「固体の円柱の中の熱の運動」で見事に解き切った。まことに技芸の傑作である。それが 1821 年に印刷され、フーリエのほかの仕事とともにフランス・アカデミーの文書庫に十四年のあいだ生き埋めにされたのちに公刊されたとき、そしてベッセル（Bessel）がその中に、かくも徹底した研究と、「ベッセル関数」（“Besselsche Function”）のかくも際立って美しい応用とを見いだしたとき、「我らより先に我らの言葉を語った者たち」（“qui ante nos nostra dixerunt”）に向けるありふれた感情が、心からの賛嘆の喜びへと反転したことが想像できる。
 
-訳注：「columnar coordinates」は円柱座標（式 (7) の <i>r</i>, φ, <i>z</i>）と訳した。「qui ante nos nostra dixerunt」はラテン語の句で、そのまま残し、訳を添えた。「Besselsche Function」は誌面のとおり（ドイツ語と英語の混ざった綴り）。
+訳注：「columnar coordinates」は円柱座標（式 (7) の <i>r</i>, φ, <i>z</i>）と訳した。「qui ante nos nostra dixerunt」はラテン語の句で、そのまま残し、訳を添えた。「Besselsche Function」は誌面のとおり（当時のドイツ語の綴り）。
 
 ### 注1　p.554
 
@@ -4782,7 +4954,7 @@ XVII. 円柱座標で書いた熱の移動の方程式、上の (7) からは、
 
 > Common air is inadmissible because even at ordinary temperatures its oxygen attacks mercury. The film of oxide thus formed would be very inconvenient at the surface of the mercury caulking, round the base of the piston, and on the inner surface of the glass tube, to which it would adhere. Besides sooner or later the whole quantity of oxygen in the air must be diminished to a sensible degree by the loss of the part of it which combines with the mercury. So far as we know, Regnault did not complain of this evil in his use of common air in his normal air thermometer (see §§ 24, 25 above), nor in his experiments on the expansion of air (*Expériences*, vol. i.), though probably it has vitiated his results to some sensible degree. But he found it to produce such great irregularities when, instead of common air, he experimented on pure oxygen that from the results he could draw no conclusion as to the expansion of this gas (*Expériences*, vol. i. p. 77). Another reason for the avoidance of air or other gas containing free oxygen is to save the oil or other liquid which is interposed between it and the mercury of the manometer from being thickened or otherwise altered by oxidation.
 
-ふつうの空気は使えない。ふつうの温度でも、その酸素が水銀を侵すからである。そうしてできる酸化物の膜は、ピストンの根もとを囲む水銀の目止めの面と、ガラス管の内面（膜はそこに付く）とで、たいへん具合が悪い。そのうえ、遅かれ早かれ、空気の中の酸素の全量が、水銀と化合した分を失うことで、感じられるほど減るにちがいない。われわれの知るかぎり、ルニョー（Regnault）は、標準の空気温度計（上の §§ 24, 25 を見よ）でふつうの空気を使ったときにも、空気の膨張の実験（*Expériences*, 第 1 巻）でも、この害を訴えていない。ただし、おそらくそれは、彼の結果をいくらか感じられるほど損なっている。しかし彼は、ふつうの空気の代わりに純粋な酸素で実験したとき、この害がたいへん大きな不規則を生むことを見いだし、その結果からこの気体の膨張について何の結論も引き出せなかった（*Expériences*, 第 1 巻 p. 77）。空気など遊離の酸素を含む気体を避けるもう一つの理由は、気体と圧力計の水銀とのあいだにはさむ油などの液体が、酸化で濃くなったり、ほかに変わったりしないようにすることである。
+ふつうの空気は使えない。ふつうの温度でも、その酸素が水銀を侵すからである。そうしてできる酸化物の膜は、ピストンの根もとを囲む水銀の目止めの面と、ガラス管の内面（膜はそこに付く）とで、たいへん具合が悪い。そのうえ、遅かれ早かれ、空気の中の酸素の全量が、水銀と化合した分を失うことで、感じられるほど減るにちがいない。われわれの知るかぎり、ルニョー（Regnault）は、標準の空気温度計（上の §§ 24, 25 を見よ）でふつうの空気を使ったときにも、空気の膨張の実験（*Expériences*, 第 1 巻）でも、この害を訴えていない。ただし、おそらくそれは、彼の結果をいくらか感じられるほど損なっている。しかし彼は、ふつうの空気の代わりに純粋な酸素で実験したとき、この害がたいへん大きな不規則を生むことを見いだし、その結果からこの気体の膨張について何の結論も引き出せなかった（*Expériences*, 第 1 巻 p. 77）。空気など遊離の酸素を含む気体を避けるもう一つの理由は、気体と圧力計の水銀とのあいだにはさむ油などの液体が、酸化で粘りが増したり、ほかに変わったりしないようにすることである。
 
 ### 注33　p.575
 
@@ -4797,6 +4969,8 @@ XVII. 円柱座標で書いた熱の移動の方程式、上の (7) からは、
 > ¹ A translation into English by Freeman has been recently published, in 1 vol. 8vo, by the Cambridge University Press, 1879.
 
 フリーマン（Freeman）による英訳が、最近、ケンブリッジ大学出版局（Cambridge University Press）から八折判一巻で出された（1879 年）。
+
+訳注：1879 年は誌面のとおり。フリーマン訳の初版は 1878 年に出ている。
 
 ### 注35　p.578
 

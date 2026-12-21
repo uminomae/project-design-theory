@@ -1,3 +1,106 @@
+<details class="msw-word" data-yomi="きょうかん" data-updated="2026-12-22" data-page="8" data-page-title="共感とは" data-rows="8" data-basis="37"><summary><span class="msw-head">「共感」の受け取られ方<span class="msw-meta">共感とは・8 段階・最終更新 2026-12-22</span></span></summary>
+
+<div id="msw-word-empathy" data-peek-title="「共感」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="empathy.html">共感とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 「共感」の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>・<a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>・<a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-3">5 味方か敵か</a></li></ul> | <ul class="cell-list"><li>共感は、相手が何を欲しがっているかを読み取る力として掴まれるのかもしれない</li><li>読み取ったものは、自分が得をし、つけこまれないための手立てになる</li><li>逆に、自分の気持ちを分かられることは、弱みを握られることに感じられ、共感を向けられるほど身構えるのかもしれない</li><li>それでも孤立のさびしさは感じていて、味方と思えた相手には、強く気持ちが動くのかもしれない</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-1">2 集団の一員の頼り合い</a>・<a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-2">3 仲間か敵か</a>・<a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-3">6 期待されるふるまいで見る</a>・<a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-4">7 人に認められることにかかる値打ち</a></li></ul> | <ul class="cell-list"><li>共感は、相手と同じ気持ちになること、仲間と気持ちを合わせることとして受け取られるのかもしれない</li><li>仲間の喜びや悲しみに心が動くのは、守り合う一員だからでもあり、認められていたいからでもあるのかもしれない</li><li>相手の気持ちだと思っているものが、自分の気持ちを相手に当てたものでも、本人には見分けにくいのかもしれない</li><li>共感は仲間の内に向きやすく、外の人には向きにくい</li><li>共感しないことは、冷たさや、仲間から外れることに見えるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-1">1 自分の考えと基準に見合うか</a>・<a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-2">3 批判に傷つく</a>・<a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-3">6 意見を足して上に立つ</a>・<a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-4">8 弱みを見せない</a></li></ul> | <ul class="cell-list"><li>共感は、相手の話をいったん受けとめる聞き方の技として掴まれるのかもしれない</li><li>同じ専門や基準を分かち合う人、自分の腕を認めてくれる人には、心が動きやすいのかもしれない</li><li>一方で、相手の気持ちに寄ることは、自分の考えを曲げることや、正しさより気持ちを先にする甘さに見え、人の群れに引き戻されるおそれから、退けられることもあるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-3">2 怒りを変えるための動きに</a>・<a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-4">3 忠誠は信念や理想に向く</a>・<a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-2">5 気持ちや動機を目標に生かす</a>・<a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-5">6 「どんな感じですか」</a></li></ul> | <ul class="cell-list"><li>共感は、一つの形では受け取られないのかもしれない</li><li>同じ志や理想を持つ人に心が動くこと、相手が何を感じ、なぜそう動くのかを聞いて知りたくなること、理不尽な目に遭う人を前に怒りが湧いて動くことが、どれも共感と呼ばれうる</li><li>分かった気持ちは、ともに目標に届くための手がかりにもなる</li><li>一方で、相手の気持ちに呑まれて同じになることは、自分を失うことに見えて、遠ざけられるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-2">1 場面によって違うふるまい</a>・<a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-3">3 裁くことが少なくなる</a>・<a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-4">4 自分の見方も解釈の一つ</a>・<a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-5">6 共感し、受け容れる力が増す</a></li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-pluralist-emotion" data-peek-remote data-peek-mark="sf-plu-emo-1">8 今ここの体験・感覚を頼る</a>・<a href="stage-descriptions.html#sf-pluralist-emotion" data-peek-remote data-peek-mark="sf-plu-emo-2">9 気持ちと考えと体の感覚</a></li></ul> | <ul class="cell-list"><li>共感は、それぞれの人の見方を、その人の側から感じ取り、違いを裁かずに受け容れることとして受け取られるのかもしれない</li><li>体で感じ取ることも、共感に入るのかもしれない</li><li>声を上げられなかった人の声が聞かれる場面には、とくに心が動くのかもしれない</li><li>評価や上下づけは、共感が欠けているしるしに見えることがあり、見方の違う近しい人には、共感してほしいのにされない、という痛みが生まれるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-1">1 幅広い人を包む</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-2">2 加害者でも被害者でもありうる</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-3">3 人が育つのを助けたい</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-4">4 強い気持ちを分かち合う</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-5">5 それぞれの人生の劇の役者</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-6">8 原理に立った怒り</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-7">9 相手の自律を認める</a></li></ul> | <ul class="cell-list"><li>共感は、自分と相手の良い面も難しい面も受け容れたうえで、相手の人生の劇に心を動かされることとして掴まれるのかもしれない</li><li>相手の育ちを助けたい思い、不正への怒り、同じ原理を持つ人への共鳴が、どれも共感の源になりうる</li><li>一方で、相手が自分の見込みどおりに育たないとき、共感は苛立ちに変わることもあるのかもしれない</li><li>批判してくれる人がいることも、共感と並んで、互いが育つのに要るものとして見られるのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-1">1 すぐ裁く癖を妨げと感じる</a>・<a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-2">2 分かってくれる人はほとんどいない</a>・<a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-3">3 深く共感的に共にいる</a>・<a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-4">4 弱さを見せてつながる</a>・<a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-5">6 傷を負った癒し手</a></li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-construct-aware-emotion" data-peek-remote data-peek-mark="sf-ca-emo-2">9 感情の確かさを問い直す</a></li></ul> | <ul class="cell-list"><li>共感は、相手を分かりきることではなく、分かりきれないと知ったまま、相手が意味をつくる過程のそばにいることとして受け取られるのかもしれない</li><li>自分の傷や弱さを知っていることが、人の痛みに心が動く源になるのかもしれない</li><li>共感されたいのにされない孤独を知っていることも、共感の深さと結びつくのかもしれない</li><li>湧いた共感そのものも、感じたそばから確かかと問われ、「共感」の語も人の作った区切りの一つとして見られるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-1">1 開いた境</a>・<a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-2">2 求めない濃い関係</a>・<a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-3">5 生きるもの全てとつながる</a></li></ul> | <ul class="cell-list"><li>共感は、自分と相手を分けてから近づくことというより、つながりと、別であることが、張りつめずに同時にある所に湧くものとして掴まれるのかもしれない</li><li>共に生きてもがくものとしての共感は、人に限らず、生きるもの全てに向くのかもしれない</li><li>どの段階の「共感」も、その所から見れば筋が通ったものとして、相手に変わることを求めずに見届けられるのかもしれない</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を「共感」の語に当てたものです。
+
+根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、自分と他人の境に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「共感」の語に当てた Claude の推測です。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
+
+この章で見た発達の原典のどれも、同じ「共感」の語が、段階ごとに違うものを指す、とは書いていません。原典が書いているのは、段階ごとに自分と他人の境の持ち方が違うことと、共感する力が増すのは多元の段階だ、のように、段階の説明の中で共感の語を使うところまでです。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="しさくやるーる" data-updated="2026-12-22" data-page="9" data-page-title="心理的安全性とは" data-rows="7" data-basis="27"><summary><span class="msw-head">「心理的安全性を高めよう」が、施策やルールになりやすい形<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-22</span></span></summary>
+
+<div id="msw-word-psychological-safety-policy" data-peek-title="「心理的安全性を高めよう」が、施策やルールになりやすい形">
+
+<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="psychological-safety.html">心理的安全性とは</a>」（概念ページ）</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | 施策やルールがなりやすい形（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-self-protective-rules" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-self-protective-defense" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a></li></ul> | <ul class="cell-list"><li>罰と監視で守らせる規則</li><li>破った人を探す仕組み</li></ul> |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules">14 規則を問わずに従う</a>・<a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules-2">16 自分たちのやり方が正しい</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main">20 属せない・追い出される</a>・<a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main-2">21 大事な人に認められない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-conformist-defense" data-peek-remote data-peek-mark="sf-conf-def">23 投影と取り入れ・否認</a></li></ul> | <ul class="cell-list"><li>「みんなで仲良く」「波風を立てない」を正解とするルール</li><li>異論を、和を乱すものとして扱う</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-rules">13 唯一の正しいやり方</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main">17 自分の特別さを失う</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-expert-defense" data-peek-remote data-peek-mark="sf-ex-def">21 知性化・合理化・言い逃れ</a></li></ul> | <ul class="cell-list"><li>一つの正しい手順やチェックリストとしての施策</li><li>手順どおりかで評価する</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-achiever-rules" data-peek-remote data-peek-mark="sf-ach-rules">15 理由を添えて規則を曲げる</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear">22 依存と服従へ引き戻される</a>・<a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear-2">23 前進と統制を失う</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-achiever-defense" data-peek-remote data-peek-mark="sf-ach-def">24 知性化・合理化・影の抑え込み</a></li></ul> | <ul class="cell-list"><li>成果を上げるための指標としての施策</li><li>数値の目標を置いて高める</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-rules">12 どの見方も等しい</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-box">17 慣習の枠へ引き戻される</a>・<a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-parts">18 自分の中の違う部分</a>・<a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-text">23 誰も先に立って決めなくなる</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-pluralist-defense" data-peek-remote data-peek-mark="sf-pl-def">24 皮肉と虚無</a></li></ul> | <ul class="cell-list"><li>全員の声を等しく聞く場づくり</li><li>どの見方も等しく見るので、施策の良し悪しを評価する拠り所を置きにくい</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-strategist-rules" data-peek-remote data-peek-mark="sf-st-rules">17 いくつもの見方を比べてまとめる</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main">24 可能性を果たせない</a>・<a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main-3">26 普遍的な原理に沿って生きられない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-strategist-defense" data-peek-remote data-peek-mark="sf-st-def">28 抑制・利他・ユーモア</a></li></ul> | <ul class="cell-list"><li>場面に合わせて形を変える施策</li><li>異論を、決めるための材料にする仕組み</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-construct-aware-rules" data-peek-remote data-peek-mark="sf-ca-rules">12 良い・悪いを判断する癖</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-construct-aware-fear" data-peek-remote data-peek-mark="sf-ca-main">18 理解してくれる人はいない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-construct-aware-defense" data-peek-remote data-peek-mark="sf-ca-def">21 昇華・ユーモア・括弧に入れる</a></li></ul> | <ul class="cell-list"><li>正解を置かない施策</li><li>言葉にしにくいものを残す余地</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた、不安・おそれ・防衛・規則や正しさとの関わりです。推測の列は、研究に書かれたものではありません。根拠の列から、Claude が整理したものです。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
+
+</details>
+
+</div>
+
+</details>
+
+<details class="msw-word" data-yomi="らぶ" data-updated="2026-12-22" data-page="13" data-page-title="Love駆動開発と呼びたいもの β" data-rows="9" data-basis="26"><summary><span class="msw-head">「Love」の受け取られ方<span class="msw-meta">Love駆動開発と呼びたいもの β・9 段階・最終更新 2026-12-22</span></span></summary>
+
+<div id="msw-word-love" data-peek-title="「Love」の受け取られ方">
+
+<p class="msw-where"><span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
+
+<div class="tablefit ks-stack">
+
+| 段階 | 根拠にした原典の記述（番号と見出し） | Love の受け取られ方（推測） |
+|---|---|---|
+| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>・<a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a></li></ul> | <ul class="cell-list"><li>Love は、相手に自分の望みを握られ、つけこまれる入口のように受け取られるのかもしれない</li><li>愛を向けられても、操ろうとしているのではないか、と警戒されるのかもしれない</li></ul> |
+| 規則志向（自己保護と順応のあいだ） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-ro-trust">1 決まりに従えば守られる</a></li></ul> | Love は、決まりを守っていれば受け入れられ、守ってもらえることとして受け取られるのかもしれない |
+| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-1">2 集団の一員の頼り合い</a>・<a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-3">6 期待されるふるまいで見る</a>・<a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-love-ex">8 愛する人の世話に喜ぶ</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main-2">21 大事な人に認められない</a></li></ul> | <ul class="cell-list"><li>Love は、仲間の中で分け合い、守り合い、頼り合うこととして受け取られるのかもしれない</li><li>大事な人に認められないこと、見捨てられることへのおそれと裏表になり、相手の期待に応えるふるまいで示すものと見られるのかもしれない</li><li>愛する人の世話をすること自体に喜びを見いだすもの、としても受け取られるのかもしれない</li></ul> |
+| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-5">2 自分の望みを言い表し始める</a>・<a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-6">4 特別であるから受け入れられたい</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main">17 自分の特別さを失う</a>・<a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main-2">18 群れへ引き戻される</a></li></ul> | <ul class="cell-list"><li>Love は、皆と同じ一人としてでなく、人と違う特別な自分のまま受け入れられることとして受け取られるのかもしれない</li><li>つながりは求めても、相手に合わせて近づきすぎると、見つけたばかりの自分が人の群れに呑み込まれるように感じ、一歩引いた所に立ち続けるのかもしれない</li></ul> |
+| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-4">3 忠誠は信念や理想に向く</a>・<a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-2">5 気持ちや動機を目標に生かす</a></li></ul> | <ul class="cell-list"><li>Love は、相手を、自分の求めとは別の一人として尊び、気持ちと考えを表し合うこととして受け取られるのかもしれない</li><li>同じ志や理想を分け合うことと結びつけて見られるのかもしれない</li></ul> |
+| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-4">4 自分の見方も解釈の一つ</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-love">15 力のある立場と愛</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-dep-d">22 慣習を越えて育つ悩み</a></li></ul> | <ul class="cell-list"><li>Love は、平等と並ぶ最も深い価値で、すべてを癒やすものとして受け取られるのかもしれない</li><li>その分、力のある立場に就くことは、Love に背くことのように見えるのかもしれない</li><li>一方で、親しい関係では、近しい人にも自分のようになってほしいと願い、張りつめが生まれることがあるのかもしれない</li></ul> |
+| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-4">4 強い気持ちを分かち合う</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-love">6 在ることとしての愛</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-loved">23 もう必要とされない</a></li></ul> | <ul class="cell-list"><li>Love は、相手を自分のものにせず、違う一人として尊ぶこととして受け取られるのかもしれない</li><li>思いやってくれる人だけでなく、批判してくれる人との関わりも、自分を磨く関わりとして大切にされるのかもしれない</li><li>退く年が近づくと、思っていたほど愛され、敬われているか、が問いになることもあるのかもしれない</li></ul> |
+| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-4">4 弱さを見せてつながる</a>・<a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-5">6 傷を負った癒し手</a></li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-construct-aware-emotion" data-peek-remote data-peek-mark="sf-ca-emo-2">9 感情の確かさを問い直す</a></li></ul> | <ul class="cell-list"><li>Love も、感じたそばから、その確かさが問い直されるのかもしれない</li><li>相手を全部分かれるとは思わないまま、弱さを見せてつながることや、誇りでなく傷を負った癒し手として差し出すことが、Love に近いものとして受け取られるのかもしれない</li></ul> |
+| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-1">1 開いた境</a>・<a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-2">2 求めない濃い関係</a>・<a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-3">5 生きるもの全てとつながる</a></li></ul> | <ul class="cell-list"><li>Love は、相手を変えようとせず、違いのまま尊び、相手に求めない濃い関わりとして受け取られるのかもしれない</li><li>人に限らず、生き延びようともがく生きるもの全てに向くものとして感じられるのかもしれない</li></ul> |
+
+</div>
+
+<details class="msw-notes"><summary>この表について</summary>
+
+クック＝グロイター（2013 年）は、力・フィードバック・時間・愛・誠実さ・真理のような、ほとんどどの概念との関わり方も、発達につれて変わると書いています（p.10）。この表は、その見方を Love（愛）の語に当て、段階の記述を根拠に、受け取られ方を推測したものです。
+
+段階の説明の中で愛（love）の語が出てくるのは、多元（すべてを癒やすものとしての愛。注の p.95）と戦略家（相手を自分のものにしない愛・思っていたほど愛され、敬われていない感じ）です。多元の段階の、親しい関係（intimate relationships）と近しい人（loved ones）の記述も根拠にしました。順応の段階では、例に挙げた人物が愛する人の世話を喜ぶ、という一文も根拠にしました（p.35）。原典はその人物がこの段階に典型でない面も持つと添えているので、根拠の列にもその断りを書いています。ほかの段階の行は、その段階の、自分と他人の関わり方や感情の扱いの記述を根拠にしました。根拠の列の頭にある面の名（自分と他人・不安・おそれ など）が、どの特徴を根拠にしたかを示します。
+
+推測の列は、同じ行の根拠を Love の語に当てた Claude の推測です。原典にこの形の表はありません。表が見るのは、Love の語が読む人にどう受け取られうるかで、Love駆動開発が「Love と呼びたいもの」と書くものの定義ではありません。
+
+規則志向は、原典が自己保護と順応のあいだに置く段階です。段階の特徴では、その記述を順応の段階に入れています。
+
+</details>
+
+</div>
+
+</details>
+
 <details class="msw-word" data-yomi="かんじょう" data-updated="2026-12-19" data-page="10" data-page-title="感情とは" data-rows="8" data-basis="17"><summary><span class="msw-head">「感情」の受け取られ方<span class="msw-meta">感情とは・8 段階・最終更新 2026-12-19</span></span></summary>
 
 <div id="msw-word-emotion" data-peek-title="「感情」の受け取られ方">
@@ -26,41 +129,6 @@
 根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、自分の感情の扱い（どこまで気づき、言い表し、対象として見られるか）に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「感情」の語に当てた Claude の推測です。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
 
 クック＝グロイターが段階ごとに書いているのは、感情の扱われ方の違いです。「感情」という語について、段階ごとにどう受け取られるかを書いたわけではありません。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="きょうかん" data-updated="2026-12-19" data-page="8" data-page-title="共感とは" data-rows="8" data-basis="37"><summary><span class="msw-head">「共感」の受け取られ方<span class="msw-meta">共感とは・8 段階・最終更新 2026-12-19</span></span></summary>
-
-<div id="msw-word-empathy" data-peek-title="「共感」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="empathy.html">共感とは</a>」（概念ページ）｜<span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 「共感」の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>・<a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a>・<a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-3">5 味方か敵か</a></li></ul> | <ul class="cell-list"><li>共感は、相手が何を欲しがっているかを読み取る力として掴まれるのかもしれない</li><li>読み取ったものは、自分が得をし、つけこまれないための手立てになる</li><li>逆に、自分の気持ちを分かられることは、弱みを握られることに感じられ、共感を向けられるほど身構えるのかもしれない</li><li>それでも孤立のさびしさは感じていて、味方と思えた相手には、強く気持ちが動くのかもしれない</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-1">2 集団の一員の頼り合い</a>・<a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-2">3 仲間か敵か</a>・<a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-3">6 期待されるふるまいで見る</a>・<a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-4">7 人に認められることにかかる値打ち</a></li></ul> | <ul class="cell-list"><li>共感は、相手と同じ気持ちになること、仲間と気持ちを合わせることとして受け取られるのかもしれない</li><li>仲間の喜びや悲しみに心が動くのは、守り合う一員だからでもあり、認められていたいからでもあるのかもしれない</li><li>相手の気持ちだと思っているものが、自分の気持ちを相手に当てたものでも、本人には見分けにくいのかもしれない</li><li>共感は仲間の内に向きやすく、外の人には向きにくい</li><li>共感しないことは、冷たさや、仲間から外れることに見えるのかもしれない</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-1">1 自分の考えと基準に見合うか</a>・<a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-2">3 批判に傷つく</a>・<a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-3">6 意見を足して上に立つ</a>・<a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-4">8 弱みを見せない</a></li></ul> | <ul class="cell-list"><li>共感は、相手の話をいったん受けとめる聞き方の技として掴まれるのかもしれない</li><li>同じ専門や基準を分かち合う人、自分の腕を認めてくれる人には、心が動きやすいのかもしれない</li><li>一方で、相手の気持ちに寄ることは、自分の考えを曲げることや、正しさより気持ちを先にする甘さに見え、人の群れに引き戻されるおそれから、退けられることもあるのかもしれない</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-3">2 怒りを変えるための動きに</a>・<a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-4">3 忠誠は信念や理想に向く</a>・<a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-2">5 気持ちや動機を目標に生かす</a>・<a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-5">6 「どんな感じですか」</a></li></ul> | <ul class="cell-list"><li>共感は、一つの形では受け取られないのかもしれない</li><li>同じ志や理想を持つ人に心が動くこと、相手が何を感じ、なぜそう動くのかを聞いて知りたくなること、理不尽な目に遭う人を前に怒りが湧いて動くことが、どれも共感と呼ばれうる</li><li>分かった気持ちは、ともに目標に届くための手がかりにもなる</li><li>一方で、相手の気持ちに呑まれて同じになることは、自分を失うことに見えて、遠ざけられるのかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-2">1 場面によって違うふるまい</a>・<a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-3">3 裁くことが少なくなる</a>・<a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-4">4 自分の見方も解釈の一つ</a>・<a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-5">6 共感し、受け容れる力が増す</a></li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-pluralist-emotion" data-peek-remote data-peek-mark="sf-plu-emo-1">8 今ここの体験・感覚を頼る</a>・<a href="stage-descriptions.html#sf-pluralist-emotion" data-peek-remote data-peek-mark="sf-plu-emo-2">9 気持ちと考えと体の感覚</a></li></ul> | <ul class="cell-list"><li>共感は、それぞれの人の見方を、その人の側から感じ取り、違いを裁かずに受け容れることとして受け取られるのかもしれない</li><li>体で感じ取ることも、共感に入るのかもしれない</li><li>声を上げられなかった人の声が聞かれる場面には、とくに心が動くのかもしれない</li><li>評価や上下づけは、共感が欠けているしるしに見えることがあり、見方の違う近しい人には、共感してほしいのにされない、という痛みが生まれるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-1">1 幅広い人を包む</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-2">2 加害者でも被害者でもありうる</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-3">3 人が育つのを助けたい</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-4">4 強い気持ちを分かち合う</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-5">5 それぞれの人生の劇の役者</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-6">8 原理に立った怒り</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-7">9 相手の自律を認める</a></li></ul> | <ul class="cell-list"><li>共感は、自分と相手の良い面も難しい面も受け容れたうえで、相手の人生の劇に心を動かされることとして掴まれるのかもしれない</li><li>相手の育ちを助けたい思い、不正への怒り、同じ原理を持つ人への共鳴が、どれも共感の源になりうる</li><li>一方で、相手が自分の見込みどおりに育たないとき、共感は苛立ちに変わることもあるのかもしれない</li><li>批判してくれる人がいることも、共感と並んで、互いが育つのに要るものとして見られるのかもしれない</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-1">1 すぐ裁く癖を妨げと感じる</a>・<a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-2">2 分かってくれる人はほとんどいない</a>・<a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-3">3 深く共感的に共にいる</a>・<a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-4">4 弱さを見せてつながる</a>・<a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-5">6 傷を負った癒し手</a></li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-construct-aware-emotion" data-peek-remote data-peek-mark="sf-ca-emo-2">9 感情の確かさを問い直す</a></li></ul> | <ul class="cell-list"><li>共感は、相手を分かりきることではなく、分かりきれないと知ったまま、相手が意味をつくる過程のそばにいることとして受け取られるのかもしれない</li><li>自分の傷や弱さを知っていることが、人の痛みに心が動く源になるのかもしれない</li><li>共感されたいのにされない孤独を知っていることも、共感の深さと結びつくのかもしれない</li><li>湧いた共感そのものも、感じたそばから確かかと問われ、「共感」の語も人の作った区切りの一つとして見られるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-1">1 開いた境</a>・<a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-2">2 求めない濃い関係</a>・<a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-3">5 生きるもの全てとつながる</a></li></ul> | <ul class="cell-list"><li>共感は、自分と相手を分けてから近づくことというより、つながりと、別であることが、張りつめずに同時にある所に湧くものとして掴まれるのかもしれない</li><li>共に生きてもがくものとしての共感は、人に限らず、生きるもの全てに向くのかもしれない</li><li>どの段階の「共感」も、その所から見れば筋が通ったものとして、相手に変わることを求めずに見届けられるのかもしれない</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」）。この表は、その仮説を「共感」の語に当てたものです。
-
-根拠の列は、クック＝グロイター（2013 年）の段階ごとの説明から、自分と他人の境に触れた所を拾い、Claude が訳して並べたものです。原典にこの形の表はありません。推測の列は、同じ行の根拠を「共感」の語に当てた Claude の推測です。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
-
-この章で見た発達の原典のどれも、同じ「共感」の語が、段階ごとに違うものを指す、とは書いていません。原典が書いているのは、段階ごとに自分と他人の境の持ち方が違うことと、共感する力が増すのは多元の段階だ、のように、段階の説明の中で共感の語を使うところまでです。
 
 </details>
 
@@ -124,36 +192,6 @@
 同じ言葉が、受け取る人の発達の段階によって違うものとして受け取られる、というのは、このサイトの読み物が置いている基本の仮説です（「[発達段階とは](developmental-stages.html#同じ言葉が段階で違って受け取られる)」の章「同じ言葉が、段階で違って受け取られる」）。クック＝グロイターも、ほとんどどんな概念との関わり方も、発達の道のりに沿って違って見える、と書き、その例に時間を挙げています（2013 年、p.10）。この表は、その仮説を構想という語に当て、成人の発達の研究から推測したものです。研究者が「構想」という語について書いたものではありません。
 
 根拠の列は、クック＝グロイター（2013 年）の段階ごとの記述のうち、先の時間に関わるものと、不安・おそれを、面の名を添えて並べたものです。達成者の行だけ、オファロン（2020 年）の記述も入れています。推測の列は、同じ行の根拠を構想に当てた Claude の推測です。クック＝グロイターは、不安やおそれを、段階によって「主な不安」「抑うつ」「おそれ」と違う見出しで書いています。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="しさくやるーる" data-updated="2026-12-19" data-page="9" data-page-title="心理的安全性とは" data-rows="7" data-basis="27"><summary><span class="msw-head">「心理的安全性を高めよう」が、施策やルールになりやすい形<span class="msw-meta">心理的安全性とは・7 段階・最終更新 2026-12-19</span></span></summary>
-
-<div id="msw-word-psychological-safety-policy" data-peek-title="「心理的安全性を高めよう」が、施策やルールになりやすい形">
-
-<p class="msw-where"><span class="msw-where__k">載っている</span>「<a href="psychological-safety.html">心理的安全性とは</a>」（概念ページ）</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | 施策やルールがなりやすい形（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-self-protective-rules" data-peek-remote data-peek-mark="sf-sp-rules">11 目先の得か罰を避けるために守る</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-main">13 滅ぼされる・隷属させられる</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-self-protective-defense" data-peek-remote data-peek-mark="sf-sp-def">16 人のせいにする・投影</a></li></ul> | <ul class="cell-list"><li>罰と監視で守らせる規則</li><li>破った人を探す仕組み</li></ul> |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules">14 規則を問わずに従う</a>・<a href="stage-descriptions.html#sf-conformist-rules" data-peek-remote data-peek-mark="sf-conf-rules-2">16 自分たちのやり方が正しい</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main">20 属せない・追い出される</a>・<a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main-2">21 大事な人に認められない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-conformist-defense" data-peek-remote data-peek-mark="sf-conf-def">23 投影と取り入れ・否認</a></li></ul> | <ul class="cell-list"><li>「みんなで仲良く」「波風を立てない」を正解とするルール</li><li>異論を、和を乱すものとして扱う</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-expert-rules" data-peek-remote data-peek-mark="sf-ex-rules">13 唯一の正しいやり方</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main">17 自分の特別さを失う</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-expert-defense" data-peek-remote data-peek-mark="sf-ex-def">21 知性化・合理化・言い逃れ</a></li></ul> | <ul class="cell-list"><li>一つの正しい手順やチェックリストとしての施策</li><li>手順どおりかで評価する</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-achiever-rules" data-peek-remote data-peek-mark="sf-ach-rules">15 理由を添えて規則を曲げる</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear">22 依存と服従へ引き戻される</a>・<a href="stage-descriptions.html#sf-achiever-fear" data-peek-remote data-peek-mark="sf-ach-fear-2">23 前進と統制を失う</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-achiever-defense" data-peek-remote data-peek-mark="sf-ach-def">24 知性化・合理化・影の抑え込み</a></li></ul> | <ul class="cell-list"><li>成果を上げるための指標としての施策</li><li>数値の目標を置いて高める</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-rules">12 どの見方も等しい</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-box">17 慣習の枠へ引き戻される</a>・<a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-parts">18 自分の中の違う部分</a>・<a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-text">23 誰も先に立って決めなくなる</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-pluralist-defense" data-peek-remote data-peek-mark="sf-pl-def">24 皮肉と虚無</a></li></ul> | <ul class="cell-list"><li>全員の声を等しく聞く場づくり</li><li>どの見方も等しく見るので、施策の良し悪しを評価する拠り所を置きにくい</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-strategist-rules" data-peek-remote data-peek-mark="sf-st-rules">17 いくつもの見方を比べてまとめる</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main">24 可能性を果たせない</a>・<a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-main-3">26 普遍的な原理に沿って生きられない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-strategist-defense" data-peek-remote data-peek-mark="sf-st-def">28 抑制・利他・ユーモア</a></li></ul> | <ul class="cell-list"><li>場面に合わせて形を変える施策</li><li>異論を、決めるための材料にする仕組み</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-construct-aware-rules" data-peek-remote data-peek-mark="sf-ca-rules">12 良い・悪いを判断する癖</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-construct-aware-fear" data-peek-remote data-peek-mark="sf-ca-main">18 理解してくれる人はいない</a></li><li><span class="cell-list__k">防衛</span><a href="stage-descriptions.html#sf-construct-aware-defense" data-peek-remote data-peek-mark="sf-ca-def">21 昇華・ユーモア・括弧に入れる</a></li></ul> | <ul class="cell-list"><li>正解を置かない施策</li><li>言葉にしにくいものを残す余地</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた、不安・おそれ・防衛・規則や正しさとの関わりです。推測の列は、研究に書かれたものではありません。根拠の列から、Claude が整理したものです。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。
 
 </details>
 
@@ -479,44 +517,6 @@
 <details class="msw-notes"><summary>この表について</summary>
 
 根拠の列は、クック＝グロイター（2013 年）が段階ごとに書いた記述（不安・おそれ・先の時間・規則や正しさ・統制と不確かさ・自分と他人・防衛）のうち、同じ行の推測の元にしたものです。括弧の中の面の分け方は、このサイトが付けました。著者は、最後の二段階（構成への気づき・ユニティブ）の記述は、該当する人が少なく、文章完成の検査に拠るため、戦略家までより暫定的だと書いています（p.74）。推測の列は、同じ行の根拠からこのページが推測したものです。一つの段階の中にも、いくつもの受け取り方がありえます。ユニティブは、原典が主な不安を挙げていないので、ほかの面の記述を入れています。
-
-</details>
-
-</div>
-
-</details>
-
-<details class="msw-word" data-yomi="らぶ" data-updated="2026-12-19" data-page="13" data-page-title="Love駆動開発と呼びたいもの β" data-rows="9" data-basis="26"><summary><span class="msw-head">「Love」の受け取られ方<span class="msw-meta">Love駆動開発と呼びたいもの β・9 段階・最終更新 2026-12-19</span></span></summary>
-
-<div id="msw-word-love" data-peek-title="「Love」の受け取られ方">
-
-<p class="msw-where"><span class="msw-where__k">小窓</span>「<a href="love-driven-dev.html">Love駆動開発と呼びたいもの β</a>」</p>
-
-<div class="tablefit ks-stack">
-
-| 段階 | 根拠にした原典の記述（番号と見出し） | Love の受け取られ方（推測） |
-|---|---|---|
-| 自己保護 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-1">1 分かれば思うように動かせる</a>・<a href="stage-descriptions.html#sf-self-protective-other" data-peek-remote data-peek-mark="sf-sp-oth-2">4 知られるほどつけこまれる</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-self-protective-fear" data-peek-remote data-peek-mark="sf-sp-preocc">14 支配され、操られ、だまされる</a></li></ul> | <ul class="cell-list"><li>Love は、相手に自分の望みを握られ、つけこまれる入口のように受け取られるのかもしれない</li><li>愛を向けられても、操ろうとしているのではないか、と警戒されるのかもしれない</li></ul> |
-| 規則志向（自己保護と順応のあいだ） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-ro-trust">1 決まりに従えば守られる</a></li></ul> | Love は、決まりを守っていれば受け入れられ、守ってもらえることとして受け取られるのかもしれない |
-| 順応 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-1">2 集団の一員の頼り合い</a>・<a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-oth-3">6 期待されるふるまいで見る</a>・<a href="stage-descriptions.html#sf-conformist-other" data-peek-remote data-peek-mark="sf-conf-love-ex">8 愛する人の世話に喜ぶ</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-conformist-fear" data-peek-remote data-peek-mark="sf-conf-main-2">21 大事な人に認められない</a></li></ul> | <ul class="cell-list"><li>Love は、仲間の中で分け合い、守り合い、頼り合うこととして受け取られるのかもしれない</li><li>大事な人に認められないこと、見捨てられることへのおそれと裏表になり、相手の期待に応えるふるまいで示すものと見られるのかもしれない</li><li>愛する人の世話をすること自体に喜びを見いだすもの、としても受け取られるのかもしれない</li></ul> |
-| 専門家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-5">2 自分の望みを言い表し始める</a>・<a href="stage-descriptions.html#sf-expert-other" data-peek-remote data-peek-mark="sf-ex-oth-6">4 特別であるから受け入れられたい</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main">17 自分の特別さを失う</a>・<a href="stage-descriptions.html#sf-expert-fear" data-peek-remote data-peek-mark="sf-ex-main-2">18 群れへ引き戻される</a></li></ul> | <ul class="cell-list"><li>Love は、皆と同じ一人としてでなく、人と違う特別な自分のまま受け入れられることとして受け取られるのかもしれない</li><li>つながりは求めても、相手に合わせて近づきすぎると、見つけたばかりの自分が人の群れに呑み込まれるように感じ、一歩引いた所に立ち続けるのかもしれない</li></ul> |
-| 達成者 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-4">3 忠誠は信念や理想に向く</a>・<a href="stage-descriptions.html#sf-achiever-other" data-peek-remote data-peek-mark="sf-ach-oth-2">5 気持ちや動機を目標に生かす</a></li></ul> | <ul class="cell-list"><li>Love は、相手を、自分の求めとは別の一人として尊び、気持ちと考えを表し合うこととして受け取られるのかもしれない</li><li>同じ志や理想を分け合うことと結びつけて見られるのかもしれない</li></ul> |
-| 多元 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-pluralist-other" data-peek-remote data-peek-mark="sf-pl-oth-4">4 自分の見方も解釈の一つ</a></li><li><span class="cell-list__k">規則や正しさ</span><a href="stage-descriptions.html#sf-pluralist-rules" data-peek-remote data-peek-mark="sf-pl-love">15 力のある立場と愛</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-pluralist-fear" data-peek-remote data-peek-mark="sf-pl-dep-d">22 慣習を越えて育つ悩み</a></li></ul> | <ul class="cell-list"><li>Love は、平等と並ぶ最も深い価値で、すべてを癒やすものとして受け取られるのかもしれない</li><li>その分、力のある立場に就くことは、Love に背くことのように見えるのかもしれない</li><li>一方で、親しい関係では、近しい人にも自分のようになってほしいと願い、張りつめが生まれることがあるのかもしれない</li></ul> |
-| 戦略家 | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-oth-4">4 強い気持ちを分かち合う</a>・<a href="stage-descriptions.html#sf-strategist-other" data-peek-remote data-peek-mark="sf-st-love">6 在ることとしての愛</a></li><li><span class="cell-list__k">不安・おそれ</span><a href="stage-descriptions.html#sf-strategist-fear" data-peek-remote data-peek-mark="sf-st-loved">23 もう必要とされない</a></li></ul> | <ul class="cell-list"><li>Love は、相手を自分のものにせず、違う一人として尊ぶこととして受け取られるのかもしれない</li><li>思いやってくれる人だけでなく、批判してくれる人との関わりも、自分を磨く関わりとして大切にされるのかもしれない</li><li>退く年が近づくと、思っていたほど愛され、敬われているか、が問いになることもあるのかもしれない</li></ul> |
-| 構成への気づき（Construct-aware／Ego-aware） | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-4">4 弱さを見せてつながる</a>・<a href="stage-descriptions.html#sf-construct-aware-other" data-peek-remote data-peek-mark="sf-ca-oth-5">6 傷を負った癒し手</a></li><li><span class="cell-list__k">感情</span><a href="stage-descriptions.html#sf-construct-aware-emotion" data-peek-remote data-peek-mark="sf-ca-emo-2">9 感情の確かさを問い直す</a></li></ul> | <ul class="cell-list"><li>Love も、感じたそばから、その確かさが問い直されるのかもしれない</li><li>相手を全部分かれるとは思わないまま、弱さを見せてつながることや、誇りでなく傷を負った癒し手として差し出すことが、Love に近いものとして受け取られるのかもしれない</li></ul> |
-| ユニティブ | <ul class="cell-list cell-list--basis"><li><span class="cell-list__k">自分と他人</span><a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-1">1 開いた境</a>・<a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-2">2 求めない濃い関係</a>・<a href="stage-descriptions.html#sf-unitive-other" data-peek-remote data-peek-mark="sf-un-oth-3">5 生きるもの全てとつながる</a></li></ul> | <ul class="cell-list"><li>Love は、相手を変えようとせず、違いのまま尊び、相手に求めない濃い関わりとして受け取られるのかもしれない</li><li>人に限らず、生き延びようともがく生きるもの全てに向くものとして感じられるのかもしれない</li></ul> |
-
-</div>
-
-<details class="msw-notes"><summary>この表について</summary>
-
-クック＝グロイター（2013 年）は、力・フィードバック・時間・愛・誠実さ・真理のような、ほとんどどの概念との関わり方も、発達につれて変わると書いています（p.10）。この表は、その見方を Love（愛）の語に当て、段階の記述を根拠に、受け取られ方を推測したものです。
-
-段階の説明の中で愛（love）の語が出てくるのは、多元（すべてを癒やすものとしての愛。注の p.95）と戦略家（相手を自分のものにしない愛・思っていたほど愛され、敬われていない感じ）です。多元の段階の、親しい関係（intimate relationships）と近しい人（loved ones）の記述も根拠にしました。順応の段階では、例に挙げた人物が愛する人の世話を喜ぶ、という一文も根拠にしました（p.35）。原典はその人物がこの段階に典型でない面も持つと添えているので、根拠の列にもその断りを書いています。ほかの段階の行は、その段階の、自分と他人の関わり方や感情の扱いの記述を根拠にしました。根拠の列の頭にある面の名（自分と他人・不安・おそれ など）が、どの特徴を根拠にしたかを示します。
-
-推測の列は、同じ行の根拠を Love の語に当てた Claude の推測です。原典にこの形の表はありません。表が見るのは、Love の語が読む人にどう受け取られうるかで、Love駆動開発が「Love と呼びたいもの」と書くものの定義ではありません。
-
-規則志向は、原典が自己保護と順応のあいだに置く段階です。段階の特徴では、その記述を順応の段階に入れています。
 
 </details>
 

@@ -3,7 +3,7 @@
 <div class="reader-lead glow-card" id="ca-gist"><span class="reader-lead__label">ざっくりいうと</span>
 <p>このページは、pjdhiro の問いに Claude が出典を調べて答え、知能という概念を、知能検査の点を分けてきた整理から解説しています。</p>
 <p>問い：知能検査の点は、どんな整理で分けられてきたのでしょうか。</p>
-<p>今のところの答え：一般因子から流動性と結晶性の区別を経て、いまは三つの層で並べる CHC の整理が、最も広く認められています。</p>
+<p>今のところの答え：一般因子から流動性と結晶性の区別を経て、いまは CHC の能力の分類が、最も広く認められています。CHC のもとの一つのキャロルの論は、能力を三つの層で並べます。</p>
 <p>骨格：スピアマンの一般因子から始め、流動性知能と結晶性知能の区別を経て、三つの層で並べる CHC の整理へと進みます。</p>
 </div>
 
@@ -14,7 +14,7 @@
 このページは、「[頭脳の能力とされてきたもの](cognitive-abilities.html)」から呼ばれるページの一つです。
 
 <div class="reader-lead"><span class="reader-lead__label">今の答え</span>
-いちばん長く研究が積み重ねられてきたのは、知能検査の点の相関から能力を分ける整理です。スピアマンは 1904 年に、どの試験にも共通の働きが顔を出すと書きました。のちに、その場で新しい問題を解く流動性知能と、身につけた知識の結晶性知能が分けられ、いまは、狭い能力・広い能力・一般の能力の三つの層で並べる CHC と呼ばれる整理が、この分野で最も広く認められた分類になっています。
+いちばん長く研究が積み重ねられてきたのは、知能検査の点の相関から能力を分ける整理です。スピアマンは 1904 年に、どの試験にも共通の働きが顔を出すと書きました。のちに、その場で新しい問題を解く流動性知能と、身につけた知識の結晶性知能が分けられ、いまは、それらを重ねた CHC と呼ばれる能力の分類が、この分野で最も広く認められています。CHC のもとの一つのキャロルの論は、狭い能力・広い能力・一般の能力の三つの層で並べます。
 <ul class="reader-lead__list">
 <li><b><a href="#ca-g">一つの働きが、どの試験にも顔を出す</a></b>：スピアマンの一般因子です。</li>
 <li><b><a href="#ca-gfgc">新しい問題を解く力と、身につけた知識</a></b>：流動性知能と結晶性知能です。</li>
@@ -35,7 +35,7 @@
 
 <a id="ca-g"></a>たとえば、国語のよくできる生徒が、数学もそこそこできる、ということはよくあります。科目は違うのに、点どうしが同じ向きにそろう。頭の能力の分け方の研究は、ふつう、この「そろい方」を調べたスピアマンに始まるとされます。
 
-心理学者のスピアマンは、1904 年の論文で、学校の生徒の古典語・フランス語・英語で行う授業（歴史・地理など）・数学の成績と、音の高さなどを聞き分ける感覚の弁別の成績とのあいだの相関を調べました。そして、互いに違う種類の知的な活動どうしなら、それらの相関は、みな共通の根本の働き（または働きの群）を、それぞれ違う程度に含んでいることから来ている、と書きました。個々の試験は、その一つの大きな共通の働きを、別々に見積もったものだ、というのです。残りの部分は、活動ごとに違う特殊な要素だとしました。ただ、ラテン語の二科目のようによく似た活動どうしには、その組だけが共有する部分もあると書いています。
+心理学者のスピアマンは、1904 年の論文で、学校の生徒の古典語・フランス語・英語で行う授業（歴史・地理など）・数学の成績と、音の高さなどを聞き分ける感覚の弁別の成績とのあいだの相関を調べました。そして、互いに違う種類の知的な活動どうしなら、それらの相関は、みな共通の根本の働き（または働きの群）を、それぞれ違う程度に含んでいることから来ているように見える、と書きました。個々の試験は、その一つの大きな共通の働きを、別々に見積もったものだ、というのです。残りの部分は、活動ごとに違う特殊な要素だとしました。ただ、ラテン語の二科目のようによく似た活動どうしには、その組だけが共有する部分もあると書いています。
 
 この共通の働きは、のちに一般因子、記号で g と呼ばれるようになります。ただ、スピアマン自身は、この論文の結論で、その働きの物理的な性質を論じるのは、もっと事実が分かるまで控える、と書いています。本文でも、共通の働きを「一つ（または働きの群）」と書いています。
 
@@ -70,7 +70,7 @@
 
 <details><summary>出典</summary>
 
-出典：Carpenter, P. A., Just, M. A., & Shell, P. ([1990](https://doi.org/10.1037/0033-295X.97.3.404)) What one intelligence test measures: A theoretical account of the processing in the Raven Progressive Matrices Test. *Psychological Review* 97(3), 404–431（同じ題の技術報告 ONR90-1〔Carnegie Mellon 大学・1990-04-03・公開の許し付き〕を、米国国防技術情報センター〔DTIC〕に置かれた版の [Wayback の記録](https://web.archive.org/web/20210408070750/https://apps.dtic.mil/sti/pdfs/ADA221448.pdf)で本文照合済。頁は報告の頁。流動性知能と結晶性知能の紹介は p.2、「visual analogy problems」は p.3（課題の分析の節）、測っているものの結論は p.33）。Gf と Gc の今の定義は、次の章の McGrew (2009) の表 1（p.5）。キャッテルの 1963 年の論文そのものは、出版社の有料の版のほかに、無料で読める版が見つからず、読んでいません。
+出典：Carpenter, P. A., Just, M. A., & Shell, P. ([1990](https://doi.org/10.1037/0033-295X.97.3.404)) What one intelligence test measures: A theoretical account of the processing in the Raven Progressive Matrices Test. *Psychological Review* 97(3), 404–431（同じ題の技術報告 ONR90-1〔Carnegie Mellon 大学・1990-04-03・公開の許し付き〕を、米国国防技術情報センター〔DTIC〕に置かれた版の [Wayback の記録](https://web.archive.org/web/20210408070750/https://apps.dtic.mil/sti/pdfs/ADA221448.pdf)で本文照合済。頁は報告の頁。流動性知能と結晶性知能の紹介は p.2、「visual analogy problems」は p.4（Part I の冒頭、課題の分析の節）、測っているものの結論は p.33）。Gf と Gc の今の定義は、次の章の McGrew (2009) の表 1（p.5）。キャッテルの 1963 年の論文そのものは、出版社の有料の版のほかに、無料で読める版が見つからず、読んでいません。
 
 </details>
 
@@ -118,7 +118,7 @@ CHC の表で、創造性の研究に関わるとされているのは、長期�
 
 <details><summary>出典</summary>
 
-出典：McGrew, K. S. ([2009](https://doi.org/10.1016/j.intell.2008.08.004)) CHC theory and the human cognitive abilities project: Standing on the shoulders of the giants of psychometric intelligence research. *Intelligence* 37(1), 1–10（著者の研究所のサイトに置かれた出版社の版の [Wayback の記録](https://web.archive.org/web/20120423142925/http://www.iapsych.com/articles/mcgrew2009.pdf)で本文照合済。合意の模型は p.1 の要旨、第三層の g の有無は p.3、Gf・Gc・Glr の定義と狭い能力の名は表 1〔pp.5–6〕、創造性の研究の一文は p.6）。McGrew, K. S. CHC broad and narrow cognitive ability definitions（作業稿「3rd draft; 3-11-09」。著者の研究所のサイトの写しの [Wayback の記録](https://web.archive.org/web/20171215033954/http://www.iapsych.com:80/articles/chcdefs031109.pdf)で本文照合済。Gf の下の五つ〔I・RG・RQ・RP・RE〕は p.1、FI・FO・SP は pp.5–6）。McGrew, K. S. ([2023](https://doi.org/10.3390/jintelligence11020032)) Carroll's three-stratum (3S) cognitive ability theory at 30 years: Impact, 3S-CHC theory clarification, structural replication, and cognitive–achievement psychometric network analysis extension. *Journal of Intelligence* 11(2), 32（CC BY 4.0。[PMC の全文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9959556/)で本文照合済。最も広く認められた分類は §1、Gl と Gr の分割と、着想を出す力と創造性の課題は §2、ホーンと g・「CHC theories」は §2.3、ウッドコック・ジョンソンの分析での帰納の課題と言葉の類推の課題の負荷は §3.1・§3.2）。Carroll, J. B. ([1993](https://doi.org/10.1017/CBO9780511571312)) *Human cognitive abilities: A survey of factor-analytic studies*. Cambridge University Press（出版社が無料で置いた前付け〔目次と序文〕の [PDF](https://assets.cambridge.org/97805213/82755/frontmatter/9780521382755_frontmatter.pdf)で本文照合済。460 を超えるデータの分析し直しと、探索的な因子分析を使ったことは序文 p.vi、g を含む高次の因子が第 15 章で、三つの層の論が第 16 章で出されることは序文 p.v と目次。第 16 章の本文は無料で読める版が見つからず、三つの層の中身はマグルーの論文で書きました）。
+出典：McGrew, K. S. ([2009](https://doi.org/10.1016/j.intell.2008.08.004)) CHC theory and the human cognitive abilities project: Standing on the shoulders of the giants of psychometric intelligence research. *Intelligence* 37(1), 1–10（著者の研究所のサイトに置かれた出版社の版の [Wayback の記録](https://web.archive.org/web/20120423142925/http://www.iapsych.com/articles/mcgrew2009.pdf)で本文照合済。合意の模型は p.1 の要旨、第三層の g の有無は p.3、Gf・Gc・Glr の定義と狭い能力の名は表 1〔pp.5–6〕、創造性の研究の一文は p.6）。McGrew, K. S. CHC broad and narrow cognitive ability definitions（作業稿「3rd draft; 3-11-09」。著者の研究所のサイトの写しの [Wayback の記録](https://web.archive.org/web/20171215033954/http://www.iapsych.com:80/articles/chcdefs031109.pdf)で本文照合済。Gf の下の五つ〔I・RG・RQ・RP・RE〕は p.1、FI・FO・SP は pp.5–6）。McGrew, K. S. ([2023](https://doi.org/10.3390/jintelligence11020032)) Carroll's three-stratum (3S) cognitive ability theory at 30 years: Impact, 3S-CHC theory clarification, structural replication, and cognitive–achievement psychometric network analysis extension. *Journal of Intelligence* 11(2), 32（CC BY 4.0。[PMC の全文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9959556/)で本文照合済。最も広く認められた分類は §2 の冒頭、Gl と Gr の分割と、着想を出す力と創造性の課題は §2、ホーンと g・「CHC theories」は §2.3、ウッドコック・ジョンソンの分析での帰納の課題と言葉の類推の課題の負荷は §3.1・§3.2）。Carroll, J. B. ([1993](https://doi.org/10.1017/CBO9780511571312)) *Human cognitive abilities: A survey of factor-analytic studies*. Cambridge University Press（出版社が無料で置いた前付け〔目次と序文〕の [PDF](https://assets.cambridge.org/97805213/82755/frontmatter/9780521382755_frontmatter.pdf)で本文照合済。460 を超えるデータの分析し直しと、探索的な因子分析を使ったことは序文 p.vi、g を含む高次の因子が第 15 章で、三つの層の論が第 16 章で出されることは序文 p.v と目次。第 16 章の本文は無料で読める版が見つからず、三つの層の中身はマグルーの論文で書きました）。
 
 </details>
 
