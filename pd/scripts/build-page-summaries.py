@@ -12,7 +12,9 @@
   2. 持っていなければ、頭（本文の始めから最初の章の手前まで）にある主な解説の図（hidden でない figure の中の静止画の img）。alt はその img の alt。
   3. どちらも無ければ持たない（小窓は文だけのまま）。図を見せるページ（design-flow.js の FIGURE_PAGES）も、小窓の側で画像を出さない。
 使うところ：pd/src/ui/design-flow.js の図のリンク（モーダル）。ほかのページのモーダルも、この JSON を引けばよい。
-再生成：python3 -I pd/scripts/build-page-summaries.py（読み物を作り直したあとに回す）
+対象（2026-12-22・#253）：部品表 pd/pages.json と同じ公開ページ（日本語）。訳・cs・ks の頁・blog も入る。
+再生成：python3 -I pd/scripts/build-page-summaries.py（読み物を作り直したあとに回す。build-reader-lp.py の終わりでも回る）
+点検：python3 -I pd/scripts/build-page-summaries.py --check（食い違えば 1。check.sh が回す）
 """
 from __future__ import annotations
 
@@ -20,6 +22,7 @@ import html
 import json
 import posixpath
 import re
+import sys
 from pathlib import Path
 
 PD = Path(__file__).resolve().parent.parent
@@ -165,24 +168,62 @@ def entry(path: Path) -> dict:
     return item
 
 
-def main() -> None:
-    pages: dict[str, dict] = {}
-    # AI協働のノートは ai-collab/ にある（2026-12-18）
-    for path in sorted((PD / "reader").glob("*.html")) + sorted((PD / "ai-collab").glob("*.html")):
-        if path.name.endswith("-en.html"):
+def public_pages() -> list[Path]:
+    """部品表（scripts/build-pages-json.py）と同じ公開ページ。種類の外（outside）・英語のページ・転送だけのページは除く（2026-12-22・#253）。"""
+    import importlib.util
+    import os
+    spec = importlib.util.spec_from_file_location("check_page_kinds", REPO / "scripts" / "check-page-kinds.py")
+    cpk = importlib.util.module_from_spec(spec)
+    cwd = os.getcwd()
+    spec.loader.exec_module(cpk)
+    rels = ["pd/" + f for f in cpk.files()] + cpk.other_files()
+    os.chdir(cwd)
+    out = []
+    for rel in rels:
+        path = REPO / rel
+        src = path.read_text(encoding="utf-8")
+        kt = re.findall(r'<meta name="pd-knowledge-type" content="([^"]*)">', src)
+        if len(kt) != 1 or kt[0] == "outside":
             continue
-        if 'http-equiv="refresh"' in path.read_text(encoding="utf-8")[:4000]:
+        lang = re.search(r'<html[^>]*(?<![\w-])lang="([^"]+)"', src)
+        if lang and lang.group(1).startswith("en"):
+            continue
+        if 'http-equiv="refresh"' in src[:4000]:
             continue  # 転送だけのページは概要を持たない
-        pages[f"{path.parent.name}/{path.name}"] = entry(path)
-    for key, path in SIBLINGS.items():
-        if path.exists():
-            pages[key] = entry(path)
+        out.append(path)
+    return out
+
+
+def key_of(path: Path) -> str:
+    """JSON の鍵：サイトの根からの道。兄弟の探究の頭（cs・as・ks の index.html）だけは「cs/」の形（design-flow.js の鍵に合わせる）。"""
+    rel = site_path(path)
+    for key in SIBLINGS:
+        if rel == key + "index.html":
+            return key
+    return rel
+
+
+def build() -> str:
+    pages: dict[str, dict] = {}
+    for path in sorted(public_pages(), key=key_of):
+        pages[key_of(path)] = entry(path)
     data = {
         "_about": "ページの概要（モーダルで出す所）。生成物で、手で直さない。正本は各ページ、作るのは pd/scripts/build-page-summaries.py。",
         "pages": pages,
     }
-    new = json.dumps(data, ensure_ascii=False, indent=1) + "\n"
+    return json.dumps(data, ensure_ascii=False, indent=1) + "\n"
+
+
+def main() -> None:
+    new = build()
+    pages = json.loads(new)["pages"]
     old = OUT.read_text(encoding="utf-8") if OUT.exists() else ""
+    if "--check" in sys.argv[1:]:
+        if new != old:
+            print(f"OLD: {OUT.relative_to(REPO)} が今のページと食い違う。python3 -I pd/scripts/build-page-summaries.py で作り直す")
+            sys.exit(1)
+        print(f"OK: {OUT.relative_to(REPO)}（{len(pages)} ページ）")
+        return
     if new != old:
         OUT.write_text(new, encoding="utf-8")
         print(f"WROTE: {OUT.relative_to(REPO)}（{len(pages)} ページ）")
