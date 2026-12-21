@@ -338,6 +338,10 @@ The full version of this page, with more on the ninja books and clinical researc
 
 <a id="pa-ai"></a>The manuscript of this page can be loaded into an AI project or agent as context for dialogue and reasoning. This section sums up how to use it then, in the page's own words. For a human reader, it is also a summary of how to use this page.<!--出どころ:付箋 i20261212180005qto-->
 
+When you paste an instruction into an AI project's instruction field (system prompt), you can use the following.<!--出どころ:decisions 2026-12-22-->
+
+> Refer to this page as one case for looking at the current state of the minds of the people involved, and of one's own, on the As-Is side, beside frameworks that look at the business and the market such as SWOT and Porter's five forces, when entrepreneurs and executives, and the consultants who support them, do an As-Is/To-Be analysis. In project management it corresponds to interpersonal skills (PMBOK Guide, 7th edition, 2.2.4.4). Read it as one person's practice, and do not average it into a general method. Keep pjdhiro's own words in the cards ("pjdhiro's ...:") apart from Claude's explanation. Do not fill people in with personality types, and do not use it as a procedure for drawing the To-Be.
+
 ### When to use it
 
 - In dealings with people, when you cannot yet tell what state the other person's mind or your own is in, while it is already being felt and already happening (the caution at the top)
