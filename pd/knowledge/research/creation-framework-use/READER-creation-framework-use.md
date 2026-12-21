@@ -158,15 +158,17 @@
 
 #### 4　受精 — 精子と卵が出会い、融け合う
 
-- 枠：マウスの精子と卵が出会い、一つの細胞になるまで。
-- 場：卵が、透明帯という殻に包まれています。
-- 波：精子が泳いで来ます。
-- 縁：精子は透明帯を抜けて、卵の膜にぶつかります。精子の表面のたんぱく質 Izumo1 と、卵の表面のたんぱく質 Juno が、互いを認め合います。
-- 渦：精子と卵の膜が融け合い、遺伝的に新しい、一つの個体になります。
-- 束：融け合ったあと、卵の膜から Juno が速やかに消えます。著者らは、これがふつう一つの精子とだけ融け合う仕組みだろうと見ています。
-- 至らない形：Izumo を欠く精子は、透明帯を抜けて卵に届いても、卵と融け合えません。Juno を欠く卵も、ふつうの精子と融け合いません。
+<figure class="reader-video"><div class="reader-video__frame"><iframe src="https://www.youtube-nocookie.com/embed/_5OvgQW6FG4" title="動画「Fertilization」（Nucleus Medical Media・YouTube）" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>動画「<a href="https://www.youtube.com/watch?v=_5OvgQW6FG4">Fertilization</a>」（Nucleus Medical Media・YouTube）。ヒトの受精を、細胞の大きさで描いたアニメーションです。5 分 42 秒で、日本語の字幕があります</figcaption></figure>
 
-論文の記述を五つの段に当てたのは Claude で、仮です。
+- 枠：ヒトの一つの精子と一つの卵が出会い、一つの細胞（接合体）になるまで。
+- 場：卵管の中の卵です。卵は、放射冠という細胞の層と、その内側の透明帯に包まれています。
+- 波：約 3 億の精子が、膣から子宮頸部・子宮・卵管へと泳ぎます。多くは途中で死に、卵に着くのは数十ほどです。
+- 縁：精子は放射冠を抜け、透明帯の受容体に付きます。先体から酵素が出て、精子は透明帯に潜り込み、卵の膜に付きます。マウスでは、精子の表面のたんぱく質 Izumo1 と、卵の表面のたんぱく質 Juno が、互いを認め合うことが分かっています。
+- 渦：精子と卵の膜が融け合い、卵が精子を中へ引き込みます。精子と卵の遺伝物質は、それぞれ 23 本の染色体を持つ前核になり、引き寄せられて一つになります。新しい一つの細胞、接合体ができます。
+- 束：融け合うと、卵の膜が変わり、ほかの精子が付けなくなります。透明帯も固まります。マウスでは、融け合ったあと、卵の膜から Juno が速やかに消えます。著者らは、これがふつう一つの精子とだけ融け合う仕組みだろうと見ています。
+- 至らない形：マウスでは、Izumo を欠く精子は、透明帯を抜けて卵に届いても、卵と融け合えません。Juno を欠く卵も、ふつうの精子と融け合いません。
+
+流れは動画のナレーションに沿い、Izumo1 と Juno の所は、マウスの論文によります。動画と論文の記述を五つの段に当てたのは Claude で、仮です。
 
 原典：[Inoue ら（2005）](https://doi.org/10.1038/nature03362)・[Bianchi ら（2014）](https://doi.org/10.1038/nature13203)
 
