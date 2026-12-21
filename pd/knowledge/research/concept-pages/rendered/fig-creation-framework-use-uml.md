@@ -1,4 +1,4 @@
-<details id="fig-creation-framework-use-uml-props" data-peek hidden><summary>創造の現状分析フレームワークで物事を見るときの図のプロパティ</summary>
+<details id="fig-creation-framework-use-uml-props" data-peek hidden><summary>創造の現状分析フレームワーク（私の場合）ときの図のプロパティ</summary>
 
 - 図の種類：UML のクラス図（クラスの操作と、操作が頼るページ）
 - ページの種類（ナレッジタイプ）：やり方（proc）
@@ -9,9 +9,9 @@
 
 </details>
 
-<p class="fig-title"><b>創造の現状分析フレームワークで物事を見るときの図</b> <a class="info-i" href="#fig-creation-framework-use-uml-props" aria-label="創造の現状分析フレームワークで物事を見るときの図のプロパティ"></a></p>
+<p class="fig-title"><b>創造の現状分析フレームワーク（私の場合）ときの図</b> <a class="info-i" href="#fig-creation-framework-use-uml-props" aria-label="創造の現状分析フレームワーク（私の場合）ときの図のプロパティ"></a></p>
 
-<figure class="glow-card reader-figure concept-figure" id="fig-creation-framework-use-uml" data-zoom data-zoom-title="創造の現状分析フレームワークで物事を見るときの図">
+<figure class="glow-card reader-figure concept-figure" id="fig-creation-framework-use-uml" data-zoom data-zoom-title="創造の現状分析フレームワーク（私の場合）ときの図">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 280" font-family="Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif" role="group" aria-label="創造の現状分析フレームワークの三つの手順（スケールを決める・五つの語に当てる・気づきを置く）と、考え方を書いたページの図。">
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="180" y="40" font-size="17" text-anchor="middle" fill="#64748b">関連（考え方を書いたページ）2 枚</text>

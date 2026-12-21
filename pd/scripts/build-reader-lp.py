@@ -1529,7 +1529,7 @@ PAGES = [
         "flow",
     ),
     (
-        # 創造の現状分析フレームワークで物事を見る（工事中）。スケールを決め、五つの語に当て、気づきを置く
+        # 創造の現状分析フレームワーク（私の場合）（工事中）。スケールを決め、五つの語に当て、気づきを置く
         # やり方のページ（proc）。枠の定義は creation-framework.html（2026-12-21）
         ROOT / "knowledge/research/creation-framework-use/READER-creation-framework-use.md",
         ROOT / "scripts/reader-creation-framework-use-template.html",
