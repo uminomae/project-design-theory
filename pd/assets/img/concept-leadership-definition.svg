@@ -20,13 +20,13 @@
 <rect class="uml-link__hit" x="369.5" y="297" width="461" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="381.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">まとめるもの：人の動きと関わり</text>
 </a>
-<a class="uml-link" href="#リーダーシップはこれまでどう言われてきたか" aria-label="性質「二つの働き」の章へ"><title>性質「二つの働き」の章へ</title>
-<rect class="uml-link__hit" x="369.5" y="353" width="461" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="381.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">二つの働き：目標の達成（P）と集団の維持（M）</text>
-</a>
 <a class="uml-link" href="#リーダーシップを一旦どう定義するか" aria-label="性質「働く所」の章へ"><title>性質「働く所」の章へ</title>
+<rect class="uml-link__hit" x="369.5" y="353" width="461" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="381.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">働く所：率いる人と集団のあいだ</text>
+</a>
+<a class="uml-link" href="#リーダーシップはこれまでどう言われてきたか" aria-label="性質「二つの働き」の章へ"><title>性質「二つの働き」の章へ</title>
 <rect class="uml-link__hit" x="369.5" y="409" width="461" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="381.5" y="443" font-size="19" text-anchor="start" fill="#0f172a">働く所：率いる人と集団のあいだ</text>
+<text class="uml-link__name" x="381.5" y="443" font-size="19" text-anchor="start" fill="#0f172a">二つの働き：目標の達成（P）と集団の維持（M）</text>
 </a>
 <a class="uml-link" href="developmental-stages.html" aria-label="自我の発達段階のページへ"><title>自我の発達段階のページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -95,7 +95,7 @@
 <text class="uml-link__name" x="1005.0" y="585" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="700">このサイトの一旦の定義</text>
 </a>
 <rect x="20" y="640" width="1160" height="88" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{段階と変容の結びつきを、統計で確かめたと読まない}</text>
-<text x="36" y="706" font-size="17" text-anchor="start" fill="#0f172a">{率いる人ひとりの性質と読まない}</text>
+<text x="36" y="674" font-size="17" text-anchor="start" fill="#0f172a">{率いる人ひとりの性質と読まない}</text>
+<text x="36" y="706" font-size="17" text-anchor="start" fill="#0f172a">{段階と変容の結びつきを、統計で確かめたと読まない}</text>
 <polyline points="836.5,448 1192,448 1192,684.0 1180,684.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 4"/>
 </svg>

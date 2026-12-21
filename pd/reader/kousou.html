@@ -53,7 +53,7 @@
     <meta name="twitter:title" content="構想とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-11-28">
-    <meta property="article:modified_time" content="2026-12-21">
+    <meta property="article:modified_time" content="2026-12-22">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -74,7 +74,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "構想", "url": "https://uminomae.github.io/project-design-theory/reader/kousou.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-11-28",
-          "dateModified": "2026-12-21",
+          "dateModified": "2026-12-22",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "構想"}, {"@type": "Thing", "name": "自我の発達段階"}, {"@type": "Thing", "name": "駆動源"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -99,14 +99,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-21<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-22<br>
                 最終レビュー：ChatGPT（GPT-6.2 Astra）・2026-12-14・<a href="https://github.com/uminomae/project-design-theory/blob/13860dd2c62ab687117d5e320c07e89e7f951a7c/pd/knowledge/research/kousou/READER-kousou.md">ver. 1.042</a>。そのあとに更新があります。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/kousou/READER-kousou.md">GitHub の原稿</a><br>
                 注記：まだ中途半端なページで、作品のほかに都市や事業についても構想の語が使われてきた道筋と、事業構想の分野での定義は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>構想とは <span class="reader-version" data-reader-version="1.067" title="版。直すたびに 0.001 上がります">ver. 1.067</span></h1>
+                <h1>構想とは <span class="reader-version" data-reader-version="1.068" title="版。直すたびに 0.001 上がります">ver. 1.068</span></h1>
                 <p class="reader-subtitle">これまでの言われ方と、自我の発達段階ごとの読みを照らし合わせる</p>
             </header>
             <article class="reader-article prose-block">
@@ -114,7 +114,7 @@
 <p>このページは、pjdhiro の問いに Claude が出典を調べて答え、構想という概念を解説し、自我の発達段階ごとの受け取られ方と照らし合わせます。</p>
 <p>問い：構想という言葉は、誰にとっても同じものを指しているのでしょうか。</p>
 <p>今のところの答え：同じ構想の語でも、聞く人の発達の段階によって、向かう先の道筋や、人が組み立てた物語といった違う面を指しているのかもしれません。</p>
-<p>骨格：これまでの言われ方と語の来歴から始め、切り出された訳、陰に隠れる事柄、一旦の定義、照らし合わせて見えるもの、五段階、Love と呼びたいものとの関わりを経て、発達段階ごとの受け取られ方へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、言われ方と語の来歴、切り出された訳、陰に隠れる事柄、照らし合わせて見えるもの、五段階、Love と呼びたいものとの関わりを経て、段階ごとの受け取られ方へと進みます。</p>
 </div>
 
 <p class="reader-summary__title" id="overview">概要</p>
@@ -131,7 +131,7 @@
 <li>図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）</li>
 <li>ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）</li>
 <li>クラス：「構想」</li>
-<li>性質（属性）：「向き」「中身」「始め方」「見積もり方」「もたらすもの」「二つの側」</li>
+<li>性質（属性）：「向き」「中身」「二つの側」「始め方」「見積もり方」「もたらすもの」</li>
 <li>つながり（関連）：「デザイン」「Love駆動開発」「自我の発達段階」</li>
 <li>区別するもの：「計画」「構想力」</li>
 <li>制約：「構想の出どころを、一つに決めて読まない」「段階の上下を、優劣と読まない」</li>
@@ -162,21 +162,21 @@
 <rect class="uml-link__hit" x="350.5" y="241" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="362.5" y="275" font-size="19" text-anchor="start" fill="#0f172a">中身：中身と道筋を、先に組み立てて思い描く</text>
 </a>
-<a class="uml-link" href="#構想の陰に隠れる細かな事柄" aria-label="性質「始め方」の章へ"><title>性質「始め方」の章へ</title>
+<a class="uml-link" href="#構想を一旦どう定義するか" aria-label="性質「二つの側」の章へ"><title>性質「二つの側」の章へ</title>
 <rect class="uml-link__hit" x="350.5" y="297" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">始め方：市場の予測からも、手元の手段からも</text>
+<text class="uml-link__name" x="362.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">二つの側：組み立てる働きと、思い描かれた像</text>
+</a>
+<a class="uml-link" href="#構想の陰に隠れる細かな事柄" aria-label="性質「始め方」の章へ"><title>性質「始め方」の章へ</title>
+<rect class="uml-link__hit" x="350.5" y="353" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="362.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">始め方：市場の予測からも、手元の手段からも</text>
 </a>
 <a class="uml-link" href="#構想の陰に隠れる細かな事柄" aria-label="性質「見積もり方」の章へ"><title>性質「見積もり方」の章へ</title>
-<rect class="uml-link__hit" x="350.5" y="353" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">見積もり方：計画の中身からも、似た事例の分布からも</text>
+<rect class="uml-link__hit" x="350.5" y="409" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="362.5" y="443" font-size="19" text-anchor="start" fill="#0f172a">見積もり方：計画の中身からも、似た事例の分布からも</text>
 </a>
 <a class="uml-link" href="#構想の陰に隠れる細かな事柄" aria-label="性質「もたらすもの」の章へ"><title>性質「もたらすもの」の章へ</title>
-<rect class="uml-link__hit" x="350.5" y="409" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="443" font-size="19" text-anchor="start" fill="#0f172a">もたらすもの：誤った認識にも、創造的な認識にも</text>
-</a>
-<a class="uml-link" href="#構想を一旦どう定義するか" aria-label="性質「二つの側」の章へ"><title>性質「二つの側」の章へ</title>
 <rect class="uml-link__hit" x="350.5" y="465" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="499" font-size="19" text-anchor="start" fill="#0f172a">二つの側：組み立てる働きと、思い描かれた像</text>
+<text class="uml-link__name" x="362.5" y="499" font-size="19" text-anchor="start" fill="#0f172a">もたらすもの：誤った認識にも、創造的な認識にも</text>
 </a>
 <a class="uml-link" href="design.html" aria-label="デザインのページへ"><title>デザインのページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
@@ -284,7 +284,15 @@
 </details>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="構想はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">構想は、これまでどう言われてきたか</h2></summary><div class="secbody">
+<details class="sec" id="構想を一旦どう定義するか" open><summary><h2 class="sec-h2">構想を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<p>辞書の言葉を合わせて、このページでは、構想をひとまず次のように置きます。</p>
+<p class="reader-lead"><span class="reader-lead__label">一旦の定義</span>構想とは、これからすることの中身と道筋を、先に組み立てて思い描くこと、またその像。</p>
+
+<p>「これからすること」は、大辞泉の「これからしようとする物事」から取りました。「中身と道筋」は内容・規模・実現方法を、「組み立てて」は骨組みをまとめることと日本国語大辞典の一つめの意味を受けています。「思い描く」は、二つめの意味の想像を受けています。「先に」は辞書の言葉には無く、動く前に組み立てる順番として、このページが足した語です。</p>
+<p>組み立てる働きと、思い描かれた像とを、一つの文に入れたままにしています。どちらの辞書も「また、その考え」と、働きと出来たものを一つの見出しに並べているからです。このあとの章で見るように、構想を働きの側から見るか、像の側から見るかで、見えるものが変わります。</p>
+</div></details><details class="sec" id="構想はこれまでどう言われてきたか" open><summary><h2 class="sec-h2">構想は、これまでどう言われてきたか</h2></summary><div class="secbody">
 
 
 <h3 id="辞書は構想をどう書いているか">辞書は、構想をどう書いているか</h3>
@@ -331,14 +339,6 @@
 <li>像をどう見積もるか：計画の中身から見ることも、似た事例の結果の分布から見ることもあります（カーネマンとトヴェルスキー）</li>
 <li>像が何をもたらすか：前の体験をもとに新しい像を思い浮かべる力は、誤った認識の原因にも、創造的な認識の源にもなります（日本大百科全書の「構想力」）</li>
 </ul>
-</div></details><details class="sec" id="構想を一旦どう定義するか" open><summary><h2 class="sec-h2">構想を、一旦どう定義するか</h2></summary><div class="secbody">
-
-
-<p>辞書の言葉を合わせて、このページでは、構想をひとまず次のように置きます。</p>
-<p class="reader-lead"><span class="reader-lead__label">一旦の定義</span>構想とは、これからすることの中身と道筋を、先に組み立てて思い描くこと、またその像。</p>
-
-<p>「これからすること」は、大辞泉の「これからしようとする物事」から取りました。「中身と道筋」は内容・規模・実現方法を、「組み立てて」は骨組みをまとめることと日本国語大辞典の一つめの意味を受けています。「思い描く」は、二つめの意味の想像を受けています。「先に」は辞書の言葉には無く、動く前に組み立てる順番として、このページが足した語です。</p>
-<p>組み立てる働きと、思い描かれた像とを、一つの文に入れたままにしています。どちらの辞書も「また、その考え」と、働きと出来たものを一つの見出しに並べているからです。このあとの章で見るように、構想を働きの側から見るか、像の側から見るかで、見えるものが変わります。</p>
 </div></details><details class="sec" id="照らし合わせると構想は何に見えるか" open><summary><h2 class="sec-h2">照らし合わせると、構想は何に見えるか</h2></summary><div class="secbody">
 
 

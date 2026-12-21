@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の見方を Claude が出典と照らしてまとめ、恐れの種類という見方を解説しています。</p>
 <p>問い：発達の段階と性格の型は、何でつながっているのでしょうか。</p>
 <p>今のところの答え：二つは、心が無意識に守ろうとする弱いところ（守りたい穴）への恐れでつながっているのではないか、と見ています。</p>
-<p>骨格：恐れの種類のこれまでの言われ方と来歴から始め、一旦の定義、二つの発達の物差しの違い、段階と性格のつながりへと進み、型とレベルを掛けた見取りで終えます。</p>
+<p>骨格：一旦の定義を先に置き、恐れの種類のこれまでの言われ方と来歴、二つの発達の物差しの違い、段階と性格のつながりへと進み、型とレベルを掛けた見取りで終えます。</p>
 </div>
 
 性格の見方の全体は、性格とはにあります。
@@ -40,6 +40,30 @@
 | 発達のレベル（リソ） | 一つの型の中の健全さの九つの段。日ごと刻々と動く。このサイトの自我の発達段階とは別の並び |
 
 </div>
+
+</details>
+
+## 恐れの種類を、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+<!--UML:general 恐れ | 守りたい穴のようなものを恐れと呼ぶ-->
+<!--UML:attr 型 | どの穴を守るか-->
+<!--UML:attr レベル | 守りの重さ。日ごと刻々と動く-->
+
+<div class="reader-lead" id="ph-definition"><span class="reader-lead__label">一旦の定義</span>
+<p>恐れの種類は、心が無意識に守ろうとする弱いところ（守りたい穴）が、どれかという違いです。穴に触れそうになると、本人の気づかないうちに防衛機制が働きます。恐れという語は、信頼と同じように、定義がはっきりしない語です。このページは、曖昧なことを承知のうえで、守りたい穴のようなものを恐れと呼びます。</p>
+</div>
+
+リソとハドソンは、人は一つの基本の型から別の型へは移らない、と書いています。一方で、人は日ごと刻々と、自分の型のレベルを上下する、とも書いています。このページは、レベルが動く、という書き方のほうを借ります。
+
+<!--FIGURE:protected-holes-levels-move-->
+
+健全の方へ上がると、防衛の構造への囚われがゆるむ、とエニアグラム研究所の解説は書いています。九つのレベルの名前と解説の全体は、「エニアグラムとは」の章「型の中の、健全さの九つのレベル」にあります。
+
+<details><summary>出典</summary>
+
+出典：Riso, D. R., & Hudson, R. (1996)（本文で確認。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso) で読める。基本の型は変わらない：第 3 章 pp.30–31／レベルを日ごと刻々と上下する：第 13 章 pp.419–420）／The Enneagram Institute「[How the Enneagram System Works](https://www.enneagraminstitute.com/how-the-enneagram-system-works)」の「The Levels of Development」の節（本文で確認。上がると囚われがゆるむ）
 
 </details>
 
@@ -107,30 +131,6 @@
 <details><summary>出典</summary>
 
 出典：Riso, D. R., & Hudson, R. (1996). *Personality Types: Using the Enneagram for Self-Discovery* (Revised ed.). Houghton Mifflin（本文で確認。型と DSM-IV の障害の対応の表と、ごく大まかな近似という断り：第 14 章 Table 14.3・pp.444–445。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso) で読める）／DSM-5 の十の型＝[Alexander & Schnipke (2020)](https://doi.org/10.1176/appi.ajp-rj.2020.150301)（[Wayback に残る出版社の PDF の写し](https://web.archive.org/web/20210416115858/https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp-rj.2020.150301)で確認。p.4）
-
-</details>
-
-## 恐れの種類を、一旦どう定義するか
-
-<!--CP:definition-->
-<!--OPEN-->
-<!--UML:general 恐れ | 守りたい穴のようなものを恐れと呼ぶ-->
-<!--UML:attr 型 | どの穴を守るか-->
-<!--UML:attr レベル | 守りの重さ。日ごと刻々と動く-->
-
-<div class="reader-lead" id="ph-definition"><span class="reader-lead__label">一旦の定義</span>
-<p>恐れの種類は、心が無意識に守ろうとする弱いところ（守りたい穴）が、どれかという違いです。穴に触れそうになると、本人の気づかないうちに防衛機制が働きます。恐れという語は、信頼と同じように、定義がはっきりしない語です。このページは、曖昧なことを承知のうえで、守りたい穴のようなものを恐れと呼びます。</p>
-</div>
-
-リソとハドソンは、人は一つの基本の型から別の型へは移らない、と書いています。一方で、人は日ごと刻々と、自分の型のレベルを上下する、とも書いています。このページは、レベルが動く、という書き方のほうを借ります。
-
-<!--FIGURE:protected-holes-levels-move-->
-
-健全の方へ上がると、防衛の構造への囚われがゆるむ、とエニアグラム研究所の解説は書いています。九つのレベルの名前と解説の全体は、「エニアグラムとは」の章「型の中の、健全さの九つのレベル」にあります。
-
-<details><summary>出典</summary>
-
-出典：Riso, D. R., & Hudson, R. (1996)（本文で確認。無料では [Internet Archive の貸し出し](https://archive.org/details/personalitytypes0000riso) で読める。基本の型は変わらない：第 3 章 pp.30–31／レベルを日ごと刻々と上下する：第 13 章 pp.419–420）／The Enneagram Institute「[How the Enneagram System Works](https://www.enneagraminstitute.com/how-the-enneagram-system-works)」の「The Levels of Development」の節（本文で確認。上がると囚われがゆるむ）
 
 </details>
 

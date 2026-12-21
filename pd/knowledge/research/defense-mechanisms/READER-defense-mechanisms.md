@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の問いに Claude が出典を調べて答え、心理的防衛機制という概念を解説しています。</p>
 <p>問い：心は、何から、どうやって自分を守っているのでしょうか。</p>
 <p>今のところの答え：心は不安や苦痛から、多くは本人に見えない動きで自分を守っていて、その守り方には未熟から成熟までの水準があります。</p>
-<p>骨格：防衛を不随意の動きと見ることから始め、守る弱点、種類と水準、ゆるむこと、性格と人格の型を経て、心理的安全性との関わりへと進みます。</p>
+<p>骨格：一旦の定義を先に置き、防衛を不随意の動きと見て、守る弱点、種類と水準、ゆるむこと、性格と人格の型を経て、心理的安全性との関わりへと進みます。</p>
 </div>
 
 <p class="reader-summary__title">概要</p>
@@ -55,6 +55,13 @@
 </div>
 
 </details>
+
+## 防衛機制を、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+🚧 工事中
 
 <!--PART:第一部|心は、何から、どう自分を守るのか-->
 
@@ -286,13 +293,6 @@ ICD-11 は、パーソナリティ障害を型で分ける分類をやめ、重�
 出典：[Vaillant (2011)](https://doi.org/10.31887/DCNS.2011.13.2/gvaillant)（本文で確認。節「Classification of defenses」）／[Zanarini, Weingeroff & Frankenburg (2009)](https://doi.org/10.1521/pedi.2009.23.2.113) *Journal of Personality Disorders* 23(2):113–121（[PMC3203733](https://pmc.ncbi.nlm.nih.gov/articles/PMC3203733/) の著者稿の本文で確認）／[Granieri et al. (2017)](https://doi.org/10.3389/fpsyg.2017.01926) *Frontiers in Psychology* 8:1926（本文で確認。pp.6, 9）／[Cilliers (2012)](https://doi.org/10.4102/sajip.v38i2.994) *SA Journal of Industrial Psychology* 38(2), Art. 994（本文で確認）／[Sui et al. (2026)](https://doi.org/10.3389/fpsyg.2026.1738277) *Frontiers in Psychology* 17:1738277（本文で確認。pp.1, 7–8）／[Braun et al. (2025)](https://doi.org/10.1007/s10551-024-05805-w) *Journal of Business Ethics* 202:707–725（要旨と本文で確認）
 
 </details>
-
-## 防衛機制を、一旦どう定義するか
-
-<!--CP:definition-->
-<!--OPEN-->
-
-🚧 工事中
 
 ## 創造の5段階にあてはめると
 

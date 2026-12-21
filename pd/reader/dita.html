@@ -51,7 +51,7 @@
     <meta name="twitter:title" content="DITA とは">
     <meta property="og:locale" content="ja_JP">
     <meta property="article:published_time" content="2026-12-17">
-    <meta property="article:modified_time" content="2026-12-19">
+    <meta property="article:modified_time" content="2026-12-22">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
           "mainEntity": {"@type": "DefinedTerm", "name": "DITA", "url": "https://uminomae.github.io/project-design-theory/reader/dita.html", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "プロジェクトデザイン論の概念ページ", "url": "https://uminomae.github.io/project-design-theory/reader/glossary.html"}},
           "inLanguage": "ja",
           "datePublished": "2026-12-17",
-          "dateModified": "2026-12-19",
+          "dateModified": "2026-12-22",
           "creativeWorkStatus": "Draft",
           "about": [{"@type": "Thing", "name": "DITA"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
@@ -96,14 +96,14 @@
     <div id="content">
         <div class="reader-wrap">
             <div class="draft-banner">
-                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-19<br>
+                <b>この記事は AI（Claude Opus 5.5 ほか）が調査し、判断し、執筆しています。</b>最終更新：2026-12-22<br>
                 最終レビュー：まだ受けていません。<br>
                 状態：🚧 <b>工事中</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/dita/READER-dita.md">GitHub の原稿</a><br>
                 注記：まだ部品の多くが工事中のページです。
             </div>
             <header class="reader-hero">
-                <h1>DITA とは <span class="reader-version" data-reader-version="1.020" title="版。直すたびに 0.001 上がります">ver. 1.020</span></h1>
+                <h1>DITA とは <span class="reader-version" data-reader-version="1.021" title="版。直すたびに 0.001 上がります">ver. 1.021</span></h1>
                 <p class="reader-subtitle">技術文書を、型を持つ部品に分けて書く仕組み</p>
             </header>
             <article class="reader-article prose-block">
@@ -111,7 +111,7 @@
 <p>このページは、pjdhiro の依頼で Claude が原典を調べ、OASIS が仕様を出している DITA という、技術文書を型のある部品に分けて書く仕組みを解説しています。</p>
 <p>問い：DITA とは、何を決める、どんな仕組みなのでしょうか。</p>
 <p>今のところの答え：技術文書を、型を持つ小さな部品に分けて書き、束ねて使い回すための仕組みです。</p>
-<p>骨格：言われ方と語の来歴から始め、切り出されたわけと陰に隠れる事柄を見て、一旦の定義を置き、五段階、このサイトの中で何を描くか、発達の段階へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、言われ方と語の来歴、切り出されたわけと陰に隠れる事柄を見て、五段階、このサイトの中で何を描くか、発達の段階へと進みます。</p>
 </div>
 
 <p>このサイトのページに DITA の型を当てた結果は、次のページにあります。</p>
@@ -221,7 +221,12 @@
 </details>
 
 <div class="reader-overview-end" role="separator" aria-label="本文"><span>本文</span></div>
-<details class="sec" id="dita-はどう言われてきたか" open><summary><h2 class="sec-h2">DITA は、どう言われてきたか</h2></summary><div class="secbody">
+<details class="sec" id="dita-を一旦どう定義するか" open><summary><h2 class="sec-h2">DITA を、一旦どう定義するか</h2></summary><div class="secbody">
+
+
+<div><p>このページでは、DITA を、技術文書を型を持つ topic に分けて XML で書き、map で束ねて使い回すための仕組み、と一旦置きます。仕様の定義と、部品の表を短くしたものです。</p></div>
+
+</div></details><details class="sec" id="dita-はどう言われてきたか" open><summary><h2 class="sec-h2">DITA は、どう言われてきたか</h2></summary><div class="secbody">
 
 
 <div><p>仕様（DITA 1.3）は、DITA を次のように定義します。</p><blockquote class="reader-callout">"The Darwin Information Typing Architecture (DITA) is an XML-based architecture for authoring, producing, and delivering topic-oriented, information-typed content that can be reused and single-sourced in a variety of ways."（<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/introduction-to-dita.html">§2.1</a>）</blockquote><p>主題ごとにまとまり、情報の型を持つ中身を、書き、作り、届けるための、XML による仕組みで、その中身はいろいろな形で使い回せ、一つの原稿からいくつもの出力を作れる、という定義です（日本語は Claude の訳）。</p><p>🚧 仕様の外での言われ方は工事中</p></div>
@@ -246,11 +251,6 @@
 
 <h3 id="型を足す決まり">型を足す決まり</h3>
 <div><p>新しい型は、既にある型から特殊化して足します。仕様は、足し方を次のように決めています。</p><ul><li>足した型は「is a」の関係で、元の型の意味と既定の処理を受け継ぐ。task から足した型は、今も task（<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/specialization-overview.html">§2.5.3.1</a>）。</li><li>足した要素の中身の決まりは、元と同じか、元より含むものが少ない。属性も元と同じか、その一部（<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/specialization-rules-elements.html">§2.5.3.4</a>）。ここから、このサイトでは、元の型に無い場所は作らず、元の型の中の場所に意味の名を付け直す、と読みます。</li><li>要素を減らすだけなら、特殊化でなく制約（constraint）を使う（<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/specialization-overview.html">§2.5.3.1</a>）。</li><li>既にある型が中身に合うなら、その型を、そのまま使うか、特殊化の元として使う。既にある型を一つも使わなくてもよい（<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/information-typing.html">§2.2.1.4</a>）。</li></ul></div>
-
-</div></details><details class="sec" id="dita-を一旦どう定義するか" open><summary><h2 class="sec-h2">DITA を、一旦どう定義するか</h2></summary><div class="secbody">
-
-
-<div><p>このページでは、DITA を、技術文書を型を持つ topic に分けて XML で書き、map で束ねて使い回すための仕組み、と一旦置きます。仕様の定義と、部品の表を短くしたものです。</p></div>
 
 </div></details><details class="sec" id="創造の5段階" open><summary><h2 class="sec-h2">創造の5段階にあてはめると</h2></summary><div class="secbody">
 

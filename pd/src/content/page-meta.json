@@ -99,6 +99,12 @@
   "reader/conflict.html": [
    "class"
   ],
+  "reader/creation-framework-use.html": [
+   "operations"
+  ],
+  "reader/creation-framework.html": [
+   "class"
+  ],
   "reader/creative-thinking-en.html": [
    "class"
   ],
@@ -147,6 +153,9 @@
   "reader/emotional-processing.html": [
    "class"
   ],
+  "reader/empathy-interpersonal.html": [
+   "interface"
+  ],
   "reader/empathy.html": [
    "class"
   ],
@@ -191,6 +200,9 @@
   ],
   "reader/holding.html": [
    "class"
+  ],
+  "reader/human-information-processing.html": [
+   "interface"
   ],
   "reader/hypothesis-thinking.html": [
    "class"
@@ -375,10 +387,16 @@
   "reader/psychological-safety-en.html": [
    "class"
   ],
+  "reader/psychological-safety-interpersonal.html": [
+   "interface"
+  ],
   "reader/psychological-safety.html": [
    "class"
   ],
   "reader/psychological-well-being.html": [
+   "class"
+  ],
+  "reader/quantum-field-theory.html": [
    "class"
   ],
   "reader/reasoning.html": [
@@ -452,6 +470,9 @@
   ],
   "reader/to-james.html": [
    "instances"
+  ],
+  "reader/trust-interpersonal.html": [
+   "interface"
   ],
   "reader/trust.html": [
    "class"

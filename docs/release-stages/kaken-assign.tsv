@@ -42,6 +42,8 @@ page	talent-management	-	reader/talent-management.html	道案内（人材管理�
 page	complex-plane	-	reader/complex-plane.html	目次のページ（複素数の法則十七）
 page	creative-thinking	10020 09010 01010	reader/creative-thinking.html	PISA の定義・創造性の心理
 page	creative-thinking-en	-	reader/creative-thinking-en.html	英語版（区分は日本語版に合わせる）
+page	creation-framework	-	reader/creation-framework.html	創造の五段階を現状分析に使う枠の定義（主に扱う小区分は置かない）
+page	creation-framework-use	-	reader/creation-framework-use.html	やり方のページ（主に扱う小区分は置かない）
 page	hypothesis-thinking	01010 01080	reader/hypothesis-thinking.html	仮説思考とは（ヒューウェル・パース・デューイ・アブダクションと仮説演繹法の言い方、駆動源）
 page	darwin-historical-sketch-ja	45020 01080	translations/darwin-historical-sketch-ja.html	対訳
 page	darwin-wallace-1858-ja	45020 01080	translations/darwin-wallace-1858-ja.html	対訳
@@ -66,6 +68,9 @@ page	herschel-quetelet-probabilities-ja	01080 12030 12010	translations/herschel-
 page	influences-management	-	reader/influences-management.html	並びのページ（影響を受けた経営学の本の並び。中身は呼ぶ先のページの側）
 page	influences-psychology	10030 10020	reader/influences-psychology.html	影響を受けた心理学
 page	interpersonal-abilities	10010 10020 07060	reader/interpersonal-abilities.html	社会的知能・情動知能・社会情動的スキル・集団の知能（社会心理学・知能と性格の測定・組織のチーム）
+page	trust-interpersonal	10010 10020	reader/trust-interpersonal.html	信頼・人間関係のスキル
+page	psychological-safety-interpersonal	10010 10020	reader/psychological-safety-interpersonal.html	心理的安全性・人間関係のスキル
+page	empathy-interpersonal	10010 10020	reader/empathy-interpersonal.html	共感・人間関係のスキル
 page	intrinsic-motivation	10020 10010	reader/intrinsic-motivation.html	自己決定理論
 page	intrinsic-motivation-misreadings	10020 10010	reader/intrinsic-motivation-misreadings.html	自己決定理論
 page	james-substance-and-shadow-ja	01030 01040	translations/james-substance-and-shadow-ja.html	対訳
@@ -170,6 +175,7 @@ page	nonaka-complement-hs	07060	reader/nonaka-complement-hs.html	知識創造の
 page	inseparable-abilities	01010 10040 80030	reader/inseparable-abilities.html	暗黙知・技能習得・身体化された認知・内受容・東洋の身体論（哲学・実験心理学・経営学の知識創造・体育学）
 page	einstein-rosen-bridge	16010	reader/einstein-rosen-bridge.html	アインシュタイン＝ローゼン橋・解の延長・ER＝EPR（Claude の読み・2026-11-28）
 page	looking-closer	13010 16010	reader/looking-closer.html	電子の大きさ・コンプトン波長と対生成・デコヒーレンス（Claude の読み・2026-11-28）
+page	quantum-field-theory	16010	reader/quantum-field-theory.html	場をもとに置き粒子を場の励起として描く枠組み・粒子の数が保たれないこと・スピンと統計（Claude の読み・2026-12-21）
 page	negative-capability	02030	reader/negative-capability.html	キーツの書簡（Claude の読み・2026-11-28）
 page	holding	-	reader/holding.html	違和感を問いとして抱え保つこと（抱持）を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	three-axes	-	reader/three-axes.html	互いに遠い三つの見方から照らし、引き合う所として概念を指すやり方を定義する概念（工事中のため、区分は中身が入ってから当てる）
@@ -210,6 +216,7 @@ page	value	-	reader/value.html	感情処理の処理の段の語を定義する�
 page	acceptance	-	reader/acceptance.html	感情処理の処理の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	interpretation	-	reader/interpretation.html	感情処理の出力の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
 page	compassion	-	reader/compassion.html	感情処理の出力の段の語を定義する概念（工事中のため、区分は中身が入ってから当てる）
+page	human-information-processing	-	reader/human-information-processing.html	外の語（認知・情動と感情・神経の信号・内受容）を、信号と情報処理の切り口に読み替えるアダプタ（工事中・読者に出すと決まってから区分を当てる）
 page	symbolic-processing	-	reader/symbolic-processing.html	記号の面を主に見た情報処理を定義する概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）
 page	information-processing-patterns	-	reader/information-processing-patterns.html	情報処理の型を記号の面から解説する読み物（工事中・骨組みだけのため、区分は中身が入ってから当てる）
 page	trust	-	reader/trust.html	信頼を分野ごとの言われ方で並べる概念（工事中・骨組みだけのため、区分は中身が入ってから当てる）

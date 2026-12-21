@@ -1148,6 +1148,27 @@ PAGES = [
         "flow",
     ),
     (
+        # 信頼を、人間関係のスキルの四つの段で読む（工事中・アダプタ）。概念ページ「信頼とは」と人間関係のスキルの定義をつなぐ（2026-12-21）
+        ROOT / "knowledge/research/trust/READER-trust-interpersonal.md",
+        ROOT / "scripts/reader-trust-interpersonal-template.html",
+        ROOT / "reader/trust-interpersonal.html",
+        "flow",
+    ),
+    (
+        # 心理的安全性を、人間関係のスキルの四つの段で読む（工事中・アダプタ）。概念ページ「心理的安全性とは」と人間関係のスキルの定義をつなぐ（2026-12-22）
+        ROOT / "knowledge/research/psychological-safety/READER-psychological-safety-interpersonal.md",
+        ROOT / "scripts/reader-psychological-safety-interpersonal-template.html",
+        ROOT / "reader/psychological-safety-interpersonal.html",
+        "flow",
+    ),
+    (
+        # 共感を、人間関係のスキルの四つの段で読む（工事中・アダプタ）。概念ページ「共感とは」と人間関係のスキルの定義をつなぐ（2026-12-22）
+        ROOT / "knowledge/research/empathy/READER-empathy-interpersonal.md",
+        ROOT / "scripts/reader-empathy-interpersonal-template.html",
+        ROOT / "reader/empathy-interpersonal.html",
+        "flow",
+    ),
+    (
         ROOT / "knowledge/research/defense-mechanisms/READER-stages-defense.md",
         ROOT / "scripts/reader-stages-defense-template.html",
         ROOT / "reader/stages-defense.html",
@@ -1521,6 +1542,22 @@ PAGES = [
         "flow",
     ),
     (
+        # 創造の現状分析フレームワークとは（工事中・呼び名は仮）。場・波・縁・渦・束を物事を見る枠として使う、pjdhiro の
+        # 思考の枠組みを定義する自作ライブラリの概念ページ。段階の仮説と検証は cs が持つ（2026-12-21）
+        ROOT / "knowledge/research/creation-framework/READER-creation-framework.md",
+        ROOT / "scripts/reader-creation-framework-template.html",
+        ROOT / "reader/creation-framework.html",
+        "flow",
+    ),
+    (
+        # 創造の現状分析フレームワーク（やり方）（工事中）。スケールを決め、五つの語に当て、気づきを置く
+        # やり方のページ（proc）。枠の定義は creation-framework.html（2026-12-21）
+        ROOT / "knowledge/research/creation-framework-use/READER-creation-framework-use.md",
+        ROOT / "scripts/reader-creation-framework-use-template.html",
+        ROOT / "reader/creation-framework-use.html",
+        "flow",
+    ),
+    (
         # 洞察とは（工事中）。洞察という語を定義する標準ライブラリの概念ページ。これまでの言われ方を原典で並べ、
         # このサイトの使い方（言葉にし得ない所を指し示すやり方）を仮の定義として置く（#271・2026-12-18）
         ROOT / "knowledge/research/insight/READER-insight.md",
@@ -1581,6 +1618,14 @@ PAGES = [
         ROOT / "knowledge/research/heart-sutra/READER-heart-sutra.md",
         ROOT / "scripts/reader-heart-sutra-template.html",
         ROOT / "reader/heart-sutra.html",
+        "flow",
+    ),
+    (
+        # 場の量子論とは（工事中）。場をもとに置き、粒子を場の励起として描く物理の枠組みを、Tong の講義ノートを原典に
+        # 定義する外部ライブラリの概念ページ。やり方のページ creation-framework-use.html の事例 1 から呼ばれる（2026-12-21）
+        ROOT / "knowledge/research/quantum-field-theory/READER-quantum-field-theory.md",
+        ROOT / "scripts/reader-quantum-field-theory-template.html",
+        ROOT / "reader/quantum-field-theory.html",
         "flow",
     ),
     (
@@ -1647,6 +1692,14 @@ PAGES = [
         ROOT / "knowledge/research/compassion/READER-compassion.md",
         ROOT / "scripts/reader-compassion-template.html",
         ROOT / "reader/compassion.html",
+        "flow",
+    ),
+    (
+        # 人の情報処理とは（アダプタ・工事中）。外の語（認知・情動と感情・神経の信号・内受容感覚）を、信号と情報処理の概念に読み替える概念ページ（2026-12-20・#278）。
+        # 名と、情報処理とはと別のページに立てることは pjdhiro が決めた（2026-12-21）。HOME の棚は情報処理とはの子
+        ROOT / "knowledge/research/human-information-processing/READER-human-information-processing.md",
+        ROOT / "scripts/reader-human-information-processing-template.html",
+        ROOT / "reader/human-information-processing.html",
         "flow",
     ),
     (

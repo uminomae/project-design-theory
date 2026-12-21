@@ -3,7 +3,7 @@
 - 図の種類：UML のクラス図（一つの概念を、一つのクラスとして描く）
 - ページの種類（ナレッジタイプ）：標準ライブラリ（std-lib）
 - クラス：「構想」
-- 性質（属性）：「向き」「中身」「始め方」「見積もり方」「もたらすもの」「二つの側」
+- 性質（属性）：「向き」「中身」「二つの側」「始め方」「見積もり方」「もたらすもの」
 - つながり（関連）：「デザイン」「Love駆動開発」「自我の発達段階」
 - 区別するもの：「計画」「構想力」
 - 制約：「構想の出どころを、一つに決めて読まない」「段階の上下を、優劣と読まない」
@@ -34,21 +34,21 @@
 <rect class="uml-link__hit" x="350.5" y="241" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
 <text class="uml-link__name" x="362.5" y="275" font-size="19" text-anchor="start" fill="#0f172a">中身：中身と道筋を、先に組み立てて思い描く</text>
 </a>
-<a class="uml-link" href="#構想の陰に隠れる細かな事柄" aria-label="性質「始め方」の章へ"><title>性質「始め方」の章へ</title>
+<a class="uml-link" href="#構想を一旦どう定義するか" aria-label="性質「二つの側」の章へ"><title>性質「二つの側」の章へ</title>
 <rect class="uml-link__hit" x="350.5" y="297" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">始め方：市場の予測からも、手元の手段からも</text>
+<text class="uml-link__name" x="362.5" y="331" font-size="19" text-anchor="start" fill="#0f172a">二つの側：組み立てる働きと、思い描かれた像</text>
+</a>
+<a class="uml-link" href="#構想の陰に隠れる細かな事柄" aria-label="性質「始め方」の章へ"><title>性質「始め方」の章へ</title>
+<rect class="uml-link__hit" x="350.5" y="353" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="362.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">始め方：市場の予測からも、手元の手段からも</text>
 </a>
 <a class="uml-link" href="#構想の陰に隠れる細かな事柄" aria-label="性質「見積もり方」の章へ"><title>性質「見積もり方」の章へ</title>
-<rect class="uml-link__hit" x="350.5" y="353" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="387" font-size="19" text-anchor="start" fill="#0f172a">見積もり方：計画の中身からも、似た事例の分布からも</text>
+<rect class="uml-link__hit" x="350.5" y="409" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
+<text class="uml-link__name" x="362.5" y="443" font-size="19" text-anchor="start" fill="#0f172a">見積もり方：計画の中身からも、似た事例の分布からも</text>
 </a>
 <a class="uml-link" href="#構想の陰に隠れる細かな事柄" aria-label="性質「もたらすもの」の章へ"><title>性質「もたらすもの」の章へ</title>
-<rect class="uml-link__hit" x="350.5" y="409" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="443" font-size="19" text-anchor="start" fill="#0f172a">もたらすもの：誤った認識にも、創造的な認識にも</text>
-</a>
-<a class="uml-link" href="#構想を一旦どう定義するか" aria-label="性質「二つの側」の章へ"><title>性質「二つの側」の章へ</title>
 <rect class="uml-link__hit" x="350.5" y="465" width="499" height="54" rx="4" fill="#ffffff" fill-opacity="0"/>
-<text class="uml-link__name" x="362.5" y="499" font-size="19" text-anchor="start" fill="#0f172a">二つの側：組み立てる働きと、思い描かれた像</text>
+<text class="uml-link__name" x="362.5" y="499" font-size="19" text-anchor="start" fill="#0f172a">もたらすもの：誤った認識にも、創造的な認識にも</text>
 </a>
 <a class="uml-link" href="design.html" aria-label="デザインのページへ"><title>デザインのページへ</title>
 <rect x="20" y="40" width="250" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>

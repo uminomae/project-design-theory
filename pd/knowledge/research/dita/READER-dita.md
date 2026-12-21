@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の依頼で Claude が原典を調べ、OASIS が仕様を出している DITA という、技術文書を型のある部品に分けて書く仕組みを解説しています。</p>
 <p>問い：DITA とは、何を決める、どんな仕組みなのでしょうか。</p>
 <p>今のところの答え：技術文書を、型を持つ小さな部品に分けて書き、束ねて使い回すための仕組みです。</p>
-<p>骨格：言われ方と語の来歴から始め、切り出されたわけと陰に隠れる事柄を見て、一旦の定義を置き、五段階、このサイトの中で何を描くか、発達の段階へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、言われ方と語の来歴、切り出されたわけと陰に隠れる事柄を見て、五段階、このサイトの中で何を描くか、発達の段階へと進みます。</p>
 </div>
 
 このサイトのページに DITA の型を当てた結果は、次のページにあります。
@@ -36,6 +36,13 @@
 🚧 工事中
 
 </details>
+
+## DITA を、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+<div><p>このページでは、DITA を、技術文書を型を持つ topic に分けて XML で書き、map で束ねて使い回すための仕組み、と一旦置きます。仕様の定義と、部品の表を短くしたものです。</p></div>
 
 ## DITA は、どう言われてきたか
 
@@ -75,14 +82,6 @@
 ### 型を足す決まり
 
 <div><p>新しい型は、既にある型から特殊化して足します。仕様は、足し方を次のように決めています。</p><ul><li>足した型は「is a」の関係で、元の型の意味と既定の処理を受け継ぐ。task から足した型は、今も task（<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/specialization-overview.html">§2.5.3.1</a>）。</li><li>足した要素の中身の決まりは、元と同じか、元より含むものが少ない。属性も元と同じか、その一部（<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/specialization-rules-elements.html">§2.5.3.4</a>）。ここから、このサイトでは、元の型に無い場所は作らず、元の型の中の場所に意味の名を付け直す、と読みます。</li><li>要素を減らすだけなら、特殊化でなく制約（constraint）を使う（<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/specialization-overview.html">§2.5.3.1</a>）。</li><li>既にある型が中身に合うなら、その型を、そのまま使うか、特殊化の元として使う。既にある型を一つも使わなくてもよい（<a href="https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/information-typing.html">§2.2.1.4</a>）。</li></ul></div>
-
-
-## DITA を、一旦どう定義するか
-
-<!--CP:definition-->
-<!--OPEN-->
-
-<div><p>このページでは、DITA を、技術文書を型を持つ topic に分けて XML で書き、map で束ねて使い回すための仕組み、と一旦置きます。仕様の定義と、部品の表を短くしたものです。</p></div>
 
 ## 創造の5段階にあてはめると
 

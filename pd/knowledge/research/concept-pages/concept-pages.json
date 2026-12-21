@@ -636,6 +636,19 @@
       }
     },
     {
+      "id": "creation-framework",
+      "title": "創造の現状分析フレームワークとは",
+      "type": "concept",
+      "src": "pd/knowledge/research/creation-framework/READER-creation-framework.md",
+      "html": "pd/reader/creation-framework.html",
+      "words": [],
+      "figure_now": "no",
+      "override": {
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"}
+      },
+      "auto": {"gist": "yes", "caution": "no", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "yes", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"}
+    },
+    {
       "id": "insight",
       "title": "洞察とは",
       "type": "concept",
@@ -729,6 +742,20 @@
       "figure_now": "no",
       "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "yes", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
       "override": {}
+    },
+    {
+      "id": "quantum-field-theory",
+      "title": "場の量子論とは",
+      "type": "concept",
+      "src": "pd/knowledge/research/quantum-field-theory/READER-quantum-field-theory.md",
+      "html": "pd/reader/quantum-field-theory.html",
+      "words": [],
+      "figure_now": "no",
+      "auto": {"gist": "yes", "caution": "yes", "question": "yes", "answer": "yes", "definition-figure": "yes", "summary": "yes", "outline": "no", "sayings": "yes", "origin": "yes", "why-cut-out": "yes", "research": "no", "neighbors": "no", "shadow-details": "yes", "definition": "yes", "facets": "no", "five-stages": "yes", "in-this-site": "yes", "stage-reception": "yes", "misreadings": "no", "fact-vs-metaphor": "no", "figure-slot": "yes", "figure-reading": "no", "open-questions": "yes", "used-where": "no", "reading-order": "no", "how-made": "yes", "sources": "yes", "aside": "no"},
+      "override": {
+        "origin": {"value": "partial", "note": "英語の名前と略だけ。初めて使われた時期と人は「🚧 工事中」（2026-12-21）"},
+        "stage-reception": {"value": "no", "note": "章はあるが「🚧 工事中」だけ（2026-12-21）"}
+      }
     },
     {
       "id": "enneagram",

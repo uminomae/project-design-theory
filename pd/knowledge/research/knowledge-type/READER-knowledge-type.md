@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の見方を Claude が出典と照らしてまとめ、このサイトが立てたナレッジタイプという語を解説しています。</p>
 <p>問い：ナレッジタイプとは、ページの何を、どう分けた種類なのでしょうか。</p>
 <p>今のところの答え：ページをプログラムの部品にたとえ、サイトのどの部分かと、その中で何をするかの二つの層で付けた種類で、手順があるかを大事な目にします。</p>
-<p>骨格：これまでの言われ方と語の来歴から始め、切り出された訳、陰に隠れる事柄、隣の見方との違い、一旦の定義、五段階、サイトの中での意味、発達の段階、事実とたとえの境へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、言われ方と語の来歴、切り出された訳、陰に隠れる事柄、隣の見方との違い、五段階、サイトの中での意味、発達の段階、事実とたとえの境へと進みます。</p>
 </div>
 
 このサイトの全部のページに、どの種類が何枚あるかは、次のページにあります。
@@ -35,6 +35,15 @@
 🚧 工事中
 
 </details>
+
+## ナレッジタイプを、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+<div><p>このページでは、ナレッジタイプを、一枚のページを、プログラムの部品にたとえて二つの層で付けた種類、と一旦置きます。層 1 は置き場で、次の六つです。</p><div class="tablefit ks-stack"><table><tr><th>置き場</th><th>印の値</th><th>何を書くか</th><th>repo の置き場でいえば</th></tr> <tr><td>説明</td><td><code>readme</code></td><td>このサイトが何で、どう読み、どこに何があるか</td><td>根の <code>README.md</code></td></tr> <tr><td>設計の文書</td><td><code>docs</code></td><td>サイトそのものの設計・構造・外の枠組みとの対応</td><td><code>docs/</code></td></tr> <tr><td>本体</td><td><code>src</code></td><td>論・語・手順・記録</td><td><code>src/</code></td></tr> <tr><td>原典</td><td><code>vendor</code></td><td>外の著者の文そのもの（原典の訳・写し）。このサイトの読みは注で分ける</td><td><code>vendor/</code>（外から取り込んだソース）</td></tr> <tr><td>道具</td><td><code>bin</code></td><td>入力を受けて結果を返すもの</td><td><code>bin/</code>（動かせるもの）</td></tr> <tr><td>外</td><td><code>outside</code></td><td>古い URL からの転送など</td><td>本体の外</td></tr></table></div><p>層 2 は働きで、次の十です。意味は層 1 との組で読みます。たとえば同じテストコードでも、設計の文書の中では外の物差しでサイトを点検するページ、説明の中では読む前に当てる取り違えの注意です。</p><div class="tablefit ks-stack"><table><tr><th>ナレッジタイプ</th><th>印の値</th><th>コードのたとえ</th><th>repo の置き場でいえば</th></tr> <tr><td>目次</td><td><code>map</code></td><td>ファサード（中の部品をまとめて見せる窓口）。ライブラリの索引（用語集）も含む</td><td>入口の <code>index</code>（中身を持たず、下を並べる）</td></tr> <tr><td>やり方</td><td><code>proc</code></td><td>実装（関数本体）。手順が書いてある</td><td><code>src/</code> の関数本体</td></tr> <tr><td>標準ライブラリ</td><td><code>std-lib</code></td><td>一般の語の意味。名前だけで実装は無い</td><td>言語に付いてくる標準ライブラリ</td></tr> <tr><td>自作ライブラリ</td><td><code>own-lib</code></td><td>このサイトが立てた語・見立て・仮説</td><td>自分で書いた <code>lib/</code></td></tr> <tr><td>外部ライブラリ</td><td><code>ext-lib</code></td><td>外の著者の語と論を持ち込んだもの。原典の置き場では訳・写し、本体では一つの論の語を書いた概念ページ</td><td>外から入れたライブラリ（サードパーティ）</td></tr> <tr><td>アダプタ</td><td><code>adapter</code></td><td>外の論や一般の語を、このサイトの切り口で使えるようにつなぐ</td><td><code>adapters/</code>（外のものをつなぐ層）</td></tr> <tr><td>テストコード</td><td><code>test</code></td><td>使う前の条件・当てる問い・取り違え</td><td><code>tests/</code></td></tr> <tr><td>記録</td><td><code>log</code></td><td>体験・作業・読書のログ</td><td><code>logs/</code>・<code>CHANGELOG</code></td></tr> <tr><td>その他</td><td><code>other</code></td><td>どれにも当たらない</td><td>―</td></tr> <tr><td>種類の外</td><td><code>outside</code></td><td>転送・404・しまったもの・開発用の見本・生成の記録。層 1 の外と組になる</td><td>古い置き場からの転送など、本体の外</td></tr></table></div><p>「repo の置き場でいえば」の列は、ソフトウェアの repo でよく見るフォルダやファイルの名を借りて、どこに置く情報かをイメージしやすくしたものです。たとえで、実際のフォルダの名ではありません。</p><p>種類を分ける大事な目は、手順があるかです。手順でなければ、どれだけ知識を書いても実行できません。ライブラリのページはやり方を書かず、やり方のページから呼ばれます。一方で、すでに実行している人にとっては、していることに付く共通の名前として役に立ちます。</p></div>
+<!--UML:genset 層 2 の働き | 目次・やり方・ライブラリ・アダプタ・テストコード・記録-->
+<!--UML:constraint 置き場を、repo の実際のフォルダと読まない-->
 
 ## ナレッジタイプは、どう言われてきたか
 
@@ -76,15 +85,6 @@
 <!--UML:distinct UML | ファイルを置く所-->
 <!--UML:distinct C4 モデル | ファイルを置く所-->
 <!--UML:distinct DITA | 一枚の中身の型と骨組み-->
-
-## ナレッジタイプを、一旦どう定義するか
-
-<!--CP:definition-->
-<!--OPEN-->
-
-<div><p>このページでは、ナレッジタイプを、一枚のページを、プログラムの部品にたとえて二つの層で付けた種類、と一旦置きます。層 1 は置き場で、次の六つです。</p><div class="tablefit ks-stack"><table><tr><th>置き場</th><th>印の値</th><th>何を書くか</th><th>repo の置き場でいえば</th></tr> <tr><td>説明</td><td><code>readme</code></td><td>このサイトが何で、どう読み、どこに何があるか</td><td>根の <code>README.md</code></td></tr> <tr><td>設計の文書</td><td><code>docs</code></td><td>サイトそのものの設計・構造・外の枠組みとの対応</td><td><code>docs/</code></td></tr> <tr><td>本体</td><td><code>src</code></td><td>論・語・手順・記録</td><td><code>src/</code></td></tr> <tr><td>原典</td><td><code>vendor</code></td><td>外の著者の文そのもの（原典の訳・写し）。このサイトの読みは注で分ける</td><td><code>vendor/</code>（外から取り込んだソース）</td></tr> <tr><td>道具</td><td><code>bin</code></td><td>入力を受けて結果を返すもの</td><td><code>bin/</code>（動かせるもの）</td></tr> <tr><td>外</td><td><code>outside</code></td><td>古い URL からの転送など</td><td>本体の外</td></tr></table></div><p>層 2 は働きで、次の十です。意味は層 1 との組で読みます。たとえば同じテストコードでも、設計の文書の中では外の物差しでサイトを点検するページ、説明の中では読む前に当てる取り違えの注意です。</p><div class="tablefit ks-stack"><table><tr><th>ナレッジタイプ</th><th>印の値</th><th>コードのたとえ</th><th>repo の置き場でいえば</th></tr> <tr><td>目次</td><td><code>map</code></td><td>ファサード（中の部品をまとめて見せる窓口）。ライブラリの索引（用語集）も含む</td><td>入口の <code>index</code>（中身を持たず、下を並べる）</td></tr> <tr><td>やり方</td><td><code>proc</code></td><td>実装（関数本体）。手順が書いてある</td><td><code>src/</code> の関数本体</td></tr> <tr><td>標準ライブラリ</td><td><code>std-lib</code></td><td>一般の語の意味。名前だけで実装は無い</td><td>言語に付いてくる標準ライブラリ</td></tr> <tr><td>自作ライブラリ</td><td><code>own-lib</code></td><td>このサイトが立てた語・見立て・仮説</td><td>自分で書いた <code>lib/</code></td></tr> <tr><td>外部ライブラリ</td><td><code>ext-lib</code></td><td>外の著者の語と論を持ち込んだもの。原典の置き場では訳・写し、本体では一つの論の語を書いた概念ページ</td><td>外から入れたライブラリ（サードパーティ）</td></tr> <tr><td>アダプタ</td><td><code>adapter</code></td><td>外の論や一般の語を、このサイトの切り口で使えるようにつなぐ</td><td><code>adapters/</code>（外のものをつなぐ層）</td></tr> <tr><td>テストコード</td><td><code>test</code></td><td>使う前の条件・当てる問い・取り違え</td><td><code>tests/</code></td></tr> <tr><td>記録</td><td><code>log</code></td><td>体験・作業・読書のログ</td><td><code>logs/</code>・<code>CHANGELOG</code></td></tr> <tr><td>その他</td><td><code>other</code></td><td>どれにも当たらない</td><td>―</td></tr> <tr><td>種類の外</td><td><code>outside</code></td><td>転送・404・しまったもの・開発用の見本・生成の記録。層 1 の外と組になる</td><td>古い置き場からの転送など、本体の外</td></tr></table></div><p>「repo の置き場でいえば」の列は、ソフトウェアの repo でよく見るフォルダやファイルの名を借りて、どこに置く情報かをイメージしやすくしたものです。たとえで、実際のフォルダの名ではありません。</p><p>種類を分ける大事な目は、手順があるかです。手順でなければ、どれだけ知識を書いても実行できません。ライブラリのページはやり方を書かず、やり方のページから呼ばれます。一方で、すでに実行している人にとっては、していることに付く共通の名前として役に立ちます。</p></div>
-<!--UML:genset 層 2 の働き | 目次・やり方・ライブラリ・アダプタ・テストコード・記録-->
-<!--UML:constraint 置き場を、repo の実際のフォルダと読まない-->
 
 ## 創造の5段階にあてはめると
 

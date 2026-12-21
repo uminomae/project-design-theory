@@ -113,3 +113,9 @@ pd/ai-collab/shelf-ai-collab-en.html	2026-12-20	-	c8a509779243b3b49ea29563e04f62
 pd/reader/what-is-project-design.html	2026-12-20	1.004	a206e2f75694b965ce5040f5c36be53ed269447f	題に副題「語の使われ方と、一つの定義」、説明文を問い・使われ方・pjdhiro の今のところの定義の順に、DefinedTerm に description と alternateName、contributor、twitter:description を足した
 pd/index.html	2026-12-20	-	a206e2f75694b965ce5040f5c36be53ed269447f	題の頭から「とは」を外し（着地は概念ページ）、FAQ の二つの答えから概念ページを指した
 pd/reader/ldd-concept.html	2026-12-21	1.002	b43079b363e1ea7e575402068de72563769f59cc	noindex を外して検索に出し、題・説明文・og・twitter・JSON-LD・llms を「Love駆動開発」で着く概念ページとしてそろえた
+pd/reader/psyche-asis.html	2026-12-22	1.269	9ed4e33eda9dc8f1b2a8268103cb55502df25059	読み手を起業家・経営者（それを支えるコンサルタント）の As-Is/To-Be 分析へ向け直した：説明文の頭の問い・keywords・機械向けの要約・llms
+pd/reader/psyche-asis-en.html	2026-12-22	-	9ed4e33eda9dc8f1b2a8268103cb55502df25059	読み手を起業家・経営者（それを支えるコンサルタント）の As-Is/To-Be 分析へ向け直した：説明文の頭の問い・keywords・機械向けの要約・llms
+pd/reader/psyche-asis-summary.html	2026-12-22	1.037	9ed4e33eda9dc8f1b2a8268103cb55502df25059	読み手を起業家・経営者（それを支えるコンサルタント）の As-Is/To-Be 分析へ向け直した：説明文の頭の問い・keywords・機械向けの要約・llms
+pd/reader/psyche-asis.html	2026-12-22	1.270	21474e9941d36a9eae4227b0b156052331b91259	巻末の AI がこのページを使うときの頭に、指示の欄に貼る一文を日英で置いた
+pd/reader/creation-framework.html	2026-12-22	1.006	d84c0850355264856e3c5cf822c4ddb45deb806a	題に副題を足し、後ろの名をプロジェクトデザインに揃えた
+pd/reader/creation-framework-use.html	2026-12-22	1.010	d84c0850355264856e3c5cf822c4ddb45deb806a	題に副題を足し、後ろの名をプロジェクトデザインに揃え、章題を単独で読める形にした

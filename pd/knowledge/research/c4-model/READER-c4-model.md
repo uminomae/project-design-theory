@@ -4,7 +4,7 @@
 <p>このページは、pjdhiro の依頼で Claude が原典を調べ、Simon Brown が作った C4 モデルという、ソフトウェアの設計を図にする方法を解説しています。</p>
 <p>問い：C4 モデルとは、何を描く、どんな方法なのでしょうか。</p>
 <p>今のところの答え：ソフトウェアの作りを細かさの違う段に分け、段ごとに図を描く方法です。</p>
-<p>骨格：言われ方と語の来歴から始め、切り出されたわけと陰に隠れる事柄を見て、一旦の定義を置き、五段階、このサイトの中で何を描くか、発達の段階へと進みます。</p>
+<p>骨格：一旦の定義を先に置き、言われ方と語の来歴、切り出されたわけと陰に隠れる事柄を見て、五段階、このサイトの中で何を描くか、発達の段階へと進みます。</p>
 </div>
 
 このサイトに当てはめた図は、次のページにあります。
@@ -35,6 +35,13 @@
 🚧 工事中
 
 </details>
+
+## C4 モデルを、一旦どう定義するか
+
+<!--CP:definition-->
+<!--OPEN-->
+
+<div><p>このページでは、C4 モデルを、ソフトウェアの作りを software system・container・component・code の段に分け、段ごとの図で描く方法、と一旦置きます。公式のサイトの紹介と、部品の表を短くしたものです。</p></div>
 
 ## C4 モデルは、どう言われてきたか
 
@@ -78,13 +85,6 @@
 
 <div><p>読んだ公式のページ（下の四つの出典）には、UML のプロファイルのような決まった拡張の仕組みは見当たりません。それらのページが書くのは次の四つです。</p><ul><li>段の語は替えてよい。ただし皆がはっきり分かるようにする："Feel free to modify the terminology that you use to describe software architecture at different levels of abstraction. Just make sure that everybody explicitly understands it."（<a href="https://c4model.com/abstractions/faq">/abstractions/faq</a>）</li><li>本当に要るなら、段を足してよい。ただし上級の手として扱い、足した段を正確に定義しないと、語の不正確さから場当たりの段を描いた図に戻る（<a href="https://c4model.com/abstractions/faq">/abstractions/faq</a>）。</li><li>C4 が描くのは、システムをつくる静的な構造。ほかの面は、UML・ER 図などで補う（<a href="https://c4model.com/faq">/faq</a>）。ライブラリや枠組みを文書にするなら UML のようなもののほうがよいかもしれない、とも書く。</li><li>記号は決まっていない。色も自由。ただし、どの図にも凡例を付け、要素の型を明示する（<a href="https://c4model.com/diagrams/notation">/diagrams/notation</a>）。</li></ul><p>日本語は Claude の訳です。</p></div>
 <!--UML:attr 勧めること | 題と凡例・要素の型・技術を書く-->
-
-## C4 モデルを、一旦どう定義するか
-
-<!--CP:definition-->
-<!--OPEN-->
-
-<div><p>このページでは、C4 モデルを、ソフトウェアの作りを software system・container・component・code の段に分け、段ごとの図で描く方法、と一旦置きます。公式のサイトの紹介と、部品の表を短くしたものです。</p></div>
 
 ## 創造の5段階にあてはめると
 

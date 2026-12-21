@@ -121,6 +121,12 @@
 </tbody></table></div></div>
 </div>
 
+<!-- ===== 出所の小窓 ===== -->
+<div class="ds-tag" data-component="source-note"><b>出所の小窓（ほかのページの表を指す一文）</b>クラス 本文の <code>a[data-source-note]</code>、開く小窓 <code>dialog.peek.source-note</code>／置き場 <code>reader-flow.css</code>・<code>src/source-note.js</code>・中身は <code>src/content/source-notes.json</code>（正本 md の表から <code>pd/scripts/build-source-notes.py</code> が作る）／ページ名のリンクを押すと表を小窓で開き、右下に「詳細はこちら」を置く</div>
+<div class="ds-sample">
+<p>段階の呼び名は、読み物「<a href="reader/developmental-stages.html#発達の段階は一般にどう分けられているか" data-source-note="stage-names">自我の発達段階とは</a>」の表によります。</p>
+</div>
+
 <!-- ===== 概要と本文の区切り ===== -->
 <div class="ds-tag" data-component="overview-end"><b>概要と本文の区切り</b>クラス <code>.reader-overview-end</code>／置き場 <code>reader-flow.css</code>／冒頭の概要のあと、最初の部か章の前に、build（<code>mark_overview_end</code>）が一つだけ置く。中央の短い金の線に挟んだ小さな「本文」（英語版は Main text）</div>
 <div class="ds-sample">
@@ -136,5 +142,6 @@
             </article>
         </div>
     </div>
+<script type="module" src="src/source-note.js"></script>
 </body>
 </html>

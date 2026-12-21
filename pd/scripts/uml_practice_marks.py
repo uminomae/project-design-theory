@@ -3,7 +3,12 @@
 形のある所は形から読み、手の印は形から読めない意味だけに使う。
 - ページに置く印は一行：<!--UML:operations クラスの名-->。このページの章は、そのクラスの操作（Operation）の中身を書く。
   クラスの定義は、別の概念ページが <!--UML:class クラスの名--> で形にする。
-- 章（## の見出し）のうち、表を持つものが一つの操作。名は見出しの「 — 」の前。表の行（問い）が操作の中身。
+- 章（## の見出し）のうち、目印の表を持つものが一つの操作。名は見出しの「 — 」の前。表の行（問い）が操作の中身。
+  目印は、表を包む div の class「uml-ops」（例：<div class="tablefit ks-stack uml-ops">）。目印の無い表
+  （段階ごとの読まれ方の表など）は読まない。決まりの列を持つのに目印の無い表は、誤りとして止める（2026-12-21）。
+- 表は、表から描けるときに使う一つの形でしかない（pjdhiro・2026-12-21）。表を持つ章が無いページは、
+  章「## 手順」（「三つの手順」のように「手順」で終わる章題も）の中の「### N　名 — …」の節を、順のある操作として読む。問いは、節の中の「確かめる問い」に
+  続く箇条。節の中のリンクは、どの列かが無いので関連として読む。
 - 表の列と線の種類の対応は、ここで一度だけ決める（COLUMNS）。ページごとには書かない。
   やり方を書いたページ → «use»（その操作をするとき頼るやり方）
   考え方を書いたページ → 関連（Association）
@@ -16,9 +21,15 @@ import sys
 from pathlib import Path
 
 MARK = re.compile(r"<!--UML:operations (.+?)-->")
+UML_OPS = re.compile(r'<div class="[^"]*\buml-ops\b[^"]*">(.*?)</div>', re.S)
 COLUMNS = {"やり方を書いたページ": "use", "考え方を書いたページ": "assoc"}
 # 同じ置き場のページ（名.html）も、ほかの置き場のページ（../reader/名.html）も、名で読む（2026-12-20）
 LINK = re.compile(r"\]\((?:\.\./[a-z0-9-]+/)?([a-z0-9-]+)\.html")
+# 「手順 N」の章は、ほかの置き場の下のページ（../cs/reader/名.html）も名で読む（2026-12-21）
+DEEP = re.compile(r"\]\((?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html")
+# 小窓で呼ぶリンク（<a href="名.html#…" data-import=…>）も、手順の節の関連として読む（2026-12-21）
+HREF = re.compile(r'<a href="(?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html')
+ROOT = Path(__file__).resolve().parents[2]
 FONT = "Hiragino Kaku Gothic ProN, Noto Sans JP, Meiryo, sans-serif"
 
 
@@ -31,13 +42,34 @@ def parse(md):
     m = MARK.findall(md)
     if len(m) != 1:
         raise ValueError(f"<!--UML:operations …--> が {len(m)} 個（ページに一つ）")
+    # 箱の題は、ページそのものを指すリンクの字を先に取り、章（#）を指すリンクの字は無いときだけ使う。
+    # 小窓で呼ぶ <a href="名.html#…" data-import=…> の形も読む（2026-12-21）
+    found = []
+    for mm in re.finditer(r"\[([^\]]+?)\]\((?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html(#?)", md):
+        found.append((mm.start(), mm.group(3) == "#", mm.group(2), mm.group(1)))
+    for mm in re.finditer(r'<a href="(?:\.\./(?:[a-z0-9-]+/)+)?([a-z0-9-]+)\.html(#?)[^"]*"[^>]*>([^<]+)</a>', md):
+        found.append((mm.start(), mm.group(2) == "#", mm.group(1), mm.group(3)))
     titles = {}
-    for t, p in re.findall(r"\[([^\]]+?)\]\((?:\.\./[a-z0-9-]+/)?([a-z0-9-]+)\.html", md):
+    for _, sect, p, t in sorted(found, key=lambda x: (x[1], x[0])):
         titles.setdefault(p, t.split("：")[0])
+    # 関連の箱がクラスの名と同じ字になって行き先が読めないときは、行き先のページの題を使う（2026-12-21）
+    for p, t in list(titles.items()):
+        if t.strip() == m[0].strip():
+            page = ROOT / "pd" / "reader" / f"{p}.html"
+            if page.exists():
+                tt = re.search(r"<title>([^<|]+)", page.read_text(encoding="utf-8"))
+                if tt:
+                    titles[p] = tt.group(1).strip()
     ops = []
     for sec in re.split(r"\n## ", md)[1:]:
         head = sec.split("\n", 1)[0]
-        lines = [ln for ln in sec.split("\n") if ln.startswith("| ")]
+        # 読むのは、目印の class「uml-ops」を持つ div の中の表だけ（2026-12-21）
+        marked = "\n".join(UML_OPS.findall(sec))
+        lines = [ln for ln in marked.split("\n") if ln.startswith("| ")]
+        rest = UML_OPS.sub("", sec)
+        stray = [ln for ln in rest.split("\n") if ln.startswith("| ") and any(n in ln for n in COLUMNS)]
+        if stray:
+            raise ValueError(f"章「{head}」に、決まりの列を持つのに目印（div の class「uml-ops」）の無い表がある")
         if not lines:
             continue
         cols = cells(lines[0])
@@ -53,8 +85,36 @@ def parse(md):
         # 章の番号（「1　」）は操作の名に入れない（2026-12-20）
         ops.append((re.sub(r"^\d+[　 ]+", "", head.split(" — ")[0].strip()), len(rows), links))
     if not ops:
-        raise ValueError("表を持つ章が無い")
+        ops = steps(md)
+    if not ops:
+        raise ValueError("表を持つ章も、章「手順」の番号の節も無い")
     return {"class": m[0].strip(), "ops": ops, "titles": titles}
+
+
+def steps(md):
+    """表の無いやり方のページ：章「## 手順」の中の「### N　名 — …」を、順のある操作として読む（2026-12-21）"""
+    ops = []
+    sec = next((s for s in re.split(r"\n## ", md)[1:] if s.split("\n", 1)[0].strip().endswith("手順")), None)
+    if sec is None:
+        return ops
+    for sub in re.split(r"\n### ", sec)[1:]:
+        head = sub.split("\n", 1)[0]
+        h = re.match(r"(\d+)[　 ]+(.+)", head)
+        if not h:
+            continue
+        k, seen = 0, False
+        for ln in sub.split("\n"):
+            if "確かめる問い" in ln:
+                seen, k = True, 0
+                continue
+            if seen:
+                if ln.startswith("- "):
+                    k += 1
+                elif ln.strip() and k:
+                    break
+        links = {"use": set(), "assoc": set(DEEP.findall(sub)) | set(HREF.findall(sub))}
+        ops.append((f"{h.group(1)}. " + h.group(2).split(" — ")[0].strip(), k, links))
+    return ops
 
 
 def draw(m):
