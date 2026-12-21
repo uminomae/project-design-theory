@@ -5,13 +5,13 @@
   再生成: python3 scripts/build-reader-lp.py
   手順:   reader/README.md
   デザイン制約: docs/DESIGN-RULES.md §0a ＋ §13（flow レイアウト）＋ §14（トップと同じ Menu）
-  - 工事中のあいだは noindex。外すときは、sitemap.xml・llms.txt に入れる
+  - 随時更新中のページ。index する（2026-12-21 に noindex を外した。sitemap.xml・llms.txt に入れてある）
 -->
 <!--
   ============================================================================
   LLM READER ORIENTATION（文脈ゼロの LLM への案内・人間には非表示）
   ============================================================================
-この文書は「創造の現状分析フレームワークとは」のページです（工事中）。場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組み（創造の現状分析フレームワーク）を定義する概念ページ。創造には段階がある、という仮説とその検証は「創造とは」が持つ。
+この文書は「創造の現状分析フレームワークとは」のページです（随時更新中・ベータ版）。場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組み（創造の現状分析フレームワーク）を定義する概念ページ。創造には段階がある、という仮説とその検証は「創造とは」が持つ。
   引いた外の出典は McGinnis & Ostrom (2014)・Gale et al. (2013)・Wallas (1926) で、Claude が本文を確かめた。定義の文は Claude の案。
   文責は Claude。
   ============================================================================
@@ -34,14 +34,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="pd-knowledge-place" content="src">
     <meta name="pd-knowledge-authorship" content="pjdhiro-view">
-    <meta name="pd-page-status" content="draft">
+    <meta name="pd-page-status" content="beta">
     <meta name="pd-knowledge-type" content="own-lib">
     <meta name="pd-dita-type" content="pdTerm">
     <meta name="pd-dita-note" content="機械：概念ページの台帳に載る">
     <title>創造の現状分析フレームワークとは | Project Design</title>
     <link rel="canonical" href="https://uminomae.github.io/project-design-theory/reader/creation-framework.html">
     <link rel="icon" href="../favicon.ico">
-    <meta name="robots" content="noindex">
     <meta name="description" content="場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組み（創造の現状分析フレームワーク）を定義する概念ページ。創造には段階がある、という仮説とその検証は「創造とは」が持つ。">
     <meta property="og:title" content="創造の現状分析フレームワークとは">
     <meta property="og:description" content="場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組み（創造の現状分析フレームワーク）を定義する概念ページ。創造には段階がある、という仮説とその検証は「創造とは」が持つ。">
@@ -74,7 +73,7 @@
           "inLanguage": "ja",
           "datePublished": "2026-12-21",
           "dateModified": "2026-12-21",
-          "creativeWorkStatus": "Draft",
+          "creativeWorkStatus": "Published",
           "about": [{"@type": "Thing", "name": "創造の現状分析フレームワーク"}],
           "author": {"@type": "Person", "name": "Claude", "description": "Anthropic の AI。本文の文責"},
                     "isPartOf": {"@type": "WebSite", "name": "Project Design - pjdhiro", "url": "https://uminomae.github.io/project-design-theory/"}
@@ -91,7 +90,7 @@
     <nav class="site-menu" id="site-menu" aria-label="Site menu"></nav>
     <div id="llm-summary" class="visually-hidden" aria-hidden="true">
         <h2>このページの機械可読要約（文脈ゼロの LLM 向け・人間には非表示）</h2>
-        <p>これは「創造の現状分析フレームワークとは」のページです（工事中）。場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組み（創造の現状分析フレームワーク）を定義する概念ページ。創造には段階がある、という仮説とその検証は「創造とは」が持つ。</p>
+        <p>これは「創造の現状分析フレームワークとは」のページです（随時更新中・ベータ版）。場・波・縁・渦・束という五つの語を、物事が生まれる動きを見る枠として持ち、目の前の物事に当てて、いまどこで何が起きているかを捉える、pjdhiro の思考の枠組み（創造の現状分析フレームワーク）を定義する概念ページ。創造には段階がある、という仮説とその検証は「創造とは」が持つ。</p>
     </div>
     <div id="webgl-container" aria-hidden="true"></div>
     <div id="content">
@@ -99,12 +98,12 @@
             <div class="draft-banner">
                 <b>この記事は AI（Claude Opus 5.5）が調査し、判断し、執筆しています。</b>最終更新：2026-12-21<br>
                 最終レビュー：まだ受けていません。<br>
-                状態：🚧 <b>工事中</b>です。<br>
+                状態：<b>随時更新中（ベータ版）</b>です。<br>
                 正本：<a href="https://github.com/uminomae/project-design-theory/blob/main/pd/knowledge/research/creation-framework/READER-creation-framework.md">GitHub の原稿</a><br>
                 注記：まだ中途半端なページです。定義の文は仮です。五つの段への当てはめ、段階の受け取られ方は工事中です。
             </div>
             <header class="reader-hero">
-                <h1>創造の現状分析フレームワークとは <span class="reader-version" data-reader-version="1.001" title="版。直すたびに 0.001 上がります">ver. 1.001</span></h1>
+                <h1>創造の現状分析フレームワークとは <span class="reader-version" data-reader-version="1.002" title="版。直すたびに 0.001 上がります">ver. 1.002</span></h1>
                 <p class="reader-subtitle">物事が生まれる動きを、場・波・縁・渦・束の五つの語で見る枠</p>
             </header>
             <article class="reader-article prose-block">

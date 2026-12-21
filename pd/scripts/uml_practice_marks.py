@@ -3,7 +3,9 @@
 形のある所は形から読み、手の印は形から読めない意味だけに使う。
 - ページに置く印は一行：<!--UML:operations クラスの名-->。このページの章は、そのクラスの操作（Operation）の中身を書く。
   クラスの定義は、別の概念ページが <!--UML:class クラスの名--> で形にする。
-- 章（## の見出し）のうち、表を持つものが一つの操作。名は見出しの「 — 」の前。表の行（問い）が操作の中身。
+- 章（## の見出し）のうち、目印の表を持つものが一つの操作。名は見出しの「 — 」の前。表の行（問い）が操作の中身。
+  目印は、表を包む div の class「uml-ops」（例：<div class="tablefit ks-stack uml-ops">）。目印の無い表
+  （段階ごとの読まれ方の表など）は読まない。決まりの列を持つのに目印の無い表は、誤りとして止める（2026-12-21）。
 - 表は、表から描けるときに使う一つの形でしかない（pjdhiro・2026-12-21）。表を持つ章が無いページは、
   章「## 手順」の中の「### N　名 — …」の節を、順のある操作として読む。問いは、節の中の「確かめる問い」に
   続く箇条。節の中のリンクは、どの列かが無いので関連として読む。
@@ -19,6 +21,7 @@ import sys
 from pathlib import Path
 
 MARK = re.compile(r"<!--UML:operations (.+?)-->")
+UML_OPS = re.compile(r'<div class="[^"]*\buml-ops\b[^"]*">(.*?)</div>', re.S)
 COLUMNS = {"やり方を書いたページ": "use", "考え方を書いたページ": "assoc"}
 # 同じ置き場のページ（名.html）も、ほかの置き場のページ（../reader/名.html）も、名で読む（2026-12-20）
 LINK = re.compile(r"\]\((?:\.\./[a-z0-9-]+/)?([a-z0-9-]+)\.html")
@@ -42,7 +45,13 @@ def parse(md):
     ops = []
     for sec in re.split(r"\n## ", md)[1:]:
         head = sec.split("\n", 1)[0]
-        lines = [ln for ln in sec.split("\n") if ln.startswith("| ")]
+        # 読むのは、目印の class「uml-ops」を持つ div の中の表だけ（2026-12-21）
+        marked = "\n".join(UML_OPS.findall(sec))
+        lines = [ln for ln in marked.split("\n") if ln.startswith("| ")]
+        rest = UML_OPS.sub("", sec)
+        stray = [ln for ln in rest.split("\n") if ln.startswith("| ") and any(n in ln for n in COLUMNS)]
+        if stray:
+            raise ValueError(f"章「{head}」に、決まりの列を持つのに目印（div の class「uml-ops」）の無い表がある")
         if not lines:
             continue
         cols = cells(lines[0])

@@ -36,6 +36,8 @@
 
 <!--OPEN-->
 
+<div class="uml-ops">
+
 | 手がかり | やり方を書いたページ | 考え方を書いたページ |
 |---|---|---|
 | 防衛の出方から、逆に読む | — | [心理的防衛機制とは](defense-mechanisms.html) |
@@ -43,6 +45,8 @@
 | 安心できる関係をつくる | — | [心理的安全性とは](psychological-safety.html)・[不安とは](anxiety.html)・[安心とは](anshin.html) |
 | 自分を鍛える | — | [止観とは](shikan.html) |
 | 人と関わる力 | — | [人と関わる力は、どう研究されてきたか](interpersonal-abilities.html)・[ソフトスキル・非認知能力とは](soft-skills.html)・[メタ認知とは](metacognition.html) |
+
+</div>
 
 表は、下の段のリンクを手がかりごとにまとめたものです。
 
